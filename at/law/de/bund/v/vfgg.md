@@ -325,45 +325,44 @@ Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
 § 36. Für Exekutionen, die auf Grund des Art. 146 Abs. 1 des Bundes-Verfassungsgesetzes durchzuführen sind, bildet das Erkenntnis des Verfassungsgerichtshofes den Exekutionstitel.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR12004540","since":"1981-08-01","amended_by":"BGBl. Nr. 353/1981"} -->
+<!-- {"label":"§ 36a","id":"NOR12014155","since":"1993-07-31","amended_by":"BGBl. Nr. 510/1993"} -->
 
 2. Besondere Vorschriften
-A. Bei Meinungsverschiedenheiten zwischen dem Rechnungshof oder der Volksanwaltschaft und der Bundesregierung, einem Bundesminister oder einer Landesregierung (Art. 126a und 148f des Bundes-Verfassungsgesetzes).
-§ 36a. (1) Bei Meinungsverschiedenheiten zwischen dem Rechnungshof und der Bundesregierung oder einem Bundesminister über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeiten des Rechnungshofes regeln, kann die Bundesregierung oder der Rechnungshof den Antrag auf Entscheidung durch den Verfassungsgerichtshof stellen.
-(2) Der Antrag ist binnen der unerstreckbaren Frist von vier Wochen zu stellen; diese Frist beginnt für die Bundesregierung nach Ablauf des Tages, an dem sie amtlich Kenntnis davon erhält, daß der Rechnungshof seine Zuständigkeit zu einer in Angriff genommenen oder von ihm beabsichtigten Amtshandlung entgegen dem Einspruch der Bundesregierung oder des zuständigen Bundesministers für sich in Anspruch nimmt und auf der Fortsetzung der begonnenen oder auf dem Vollzug der beabsichtigten Amtshandlung besteht oder aber, daß der Rechnungshof eine Gebarungsüberprüfung, um deren Vornahme er gemäß Art. 126b Abs. 4 des Bundes-Verfassungsgesetzes ersucht wurde, als nicht in seinen Wirkungsbereich fallend ablehnt; für den Rechnungshof beginnt die Frist nach Ablauf des Tages, an dem er amtlich Kenntnis von der endgültigen ablehnenden Stellungnahme der Bundesregierung erhält oder an dem er an dem Vollzug der strittigen Amtshandlung mit Kenntnis der Bundesregierung behindert wird.
-(3) Wurde der Antrag von der Bundesregierung eingebracht, so hat ihn diese dem Rechnungshof, wurde er aber vom Rechnungshof eingebracht, so hat ihn dieser der Bundesregierung sofort zur Kenntnis zu bringen.
+A. Bei Meinungsverschiedenheiten zwischen dem Rechnungshof und einem Rechtsträger oder der Volksanwaltschaft und der Bundesregierung, einem Bundesminister oder einer Landesregierung (Art. 126a und 148f des Bundes-Verfassungsgesetzes).
+§ 36a. (1) Bei Meinungsverschiedenheiten zwischen dem Rechnungshof und einem Rechtsträger (Art. 121 Abs. 1 B-VG) über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Rechnungshofes regeln, können der Rechnungshof sowie in Angelegenheiten der Bundesgebarung die Bundesregierung und in Angelegenheiten der Länder-, Gemeindeverbände- und Gemeindegebarung die Landesregierung den Antrag auf Entscheidung durch den Verfassungsgerichtshof stellen. Eine Meinungsverschiedenheit liegt vor, wenn ein Rechtsträger die Zuständigkeit des Rechnungshofes zur Gebarungsüberprüfung ausdrücklich bestreitet oder die Gebarungsüberprüfung tatsächlich nicht zuläßt, oder aber der Rechnungshof sich weigert, besondere Akte der Gebarungsüberprüfung durchzuführen.
+(2) Ein Antrag ist nicht mehr zulässig, wenn seit dem Auftreten der Meinungsverschiedenheit ein Jahr vergangen ist.
 
 ## § 36b
-<!-- {"label":"§ 36b","id":"NOR12004541","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
+<!-- {"label":"§ 36b","id":"NOR12014156","since":"1993-07-31","amended_by":"BGBl. Nr. 510/1993"} -->
 
-§ 36b. Die Anrufung des Verfassungsgerichtshofes hat den Aufschub oder die Unterbrechung der bezüglichen Amtshandlung des Rechnungshofes bis zur Entscheidung durch den Verfassungsgerichtshof zur Folge.
+§ 36b. Wird der Verfassungsgerichtshof angerufen, so hat dies den Aufschub oder die Unterbrechung der betreffenden Amtshandlung des Rechnungshofes bis zur Entscheidung durch den Verfassungsgerichtshof zur Folge.
 
 ## § 36c
-<!-- {"label":"§ 36c","id":"NOR12004542","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
+<!-- {"label":"§ 36c","id":"NOR12014157","since":"1993-07-31","amended_by":"BGBl. Nr. 510/1993"} -->
 
-§ 36c. Zur Verhandlung, die nicht öffentlich ist, sind die Bundesregierung und der Rechnungshof zu laden.
+§ 36c. (1) Parteien des Verfahrens sind der Antragsteller und der Rechtsträger, mit dem eine Meinungsverschiedenheit über die Zuständigkeit des Rechnungshofes entstanden ist.
+(2) Hat sich die Meinungsverschiedenheit mit einem Rechtsträger ergeben, der nicht eine Gebietskörperschaft ist, so sind im Falle einer Unternehmung jene Gebietskörperschaften, die an dieser beteiligt sind, wenn es sich jedoch um einen anderen Rechtsträger handelt, jene Gebietskörperschaften, in deren Gebarungsbereich der betreffende Rechtsträger fällt, vom Verfassungsgerichtshof zu einer Stellungnahme aufzufordern und als mitbeteiligte Parteien dem Verfahren beizuziehen.
 
 ## § 36d
-<!-- {"label":"§ 36d","id":"NOR12004543","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
+<!-- {"label":"§ 36d","id":"NOR12014158","since":"1993-07-31","amended_by":"BGBl. Nr. 510/1993"} -->
 
-§ 36d. Das Erkenntnis des Verfassungsgerichtshofes ist tunlichst binnen einem Monat nach Einlangen des Antrages zu fällen und sowohl der Bundesregierung als auch dem Rechnungshof zuzustellen.
+§ 36d. In einem Erkenntnis, mit dem festgestellt wird, daß der Rechnungshof zur Überprüfung der Gebarung eines Rechtsträgers zuständig ist, der nicht eine Gebietskörperschaft ist, ist auch auszusprechen, daß der Rechtsträger schuldig ist, die Gebarungsüberprüfung bei sonstiger Exekution zu ermöglichen.
 
 ## § 36e
-<!-- {"label":"§ 36e","id":"NOR12004544","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
+<!-- {"label":"§ 36e","id":"NOR12014159","since":"1993-07-31","amended_by":"BGBl. Nr. 510/1993"} -->
 
-§ 36e. Die vorstehenden Bestimmungen gelten auch bei Meinungsverschiedenheiten zwischen dem Rechnungshof und einer Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Rechnungshofes bezüglich der Gebarungskontrolle gegenüber den Ländern regeln, mit der Maßgabe, daß in diesen Fällen jene Stellung im Verfahren, die in den vorstehenden Bestimmungen der Bundesregierung eingeräumt ist, der Landesregierung zukommt.
+§ 36e. Das Erkenntnis des Verfassungsgerichtshofes ist tunlichst binnen sechs Monaten nach Einlangen des Antrages zu fällen und den Parteien des Verfahrens zuzustellen.
 
 ## § 36f
-<!-- {"label":"§ 36f","id":"NOR12004545","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
+<!-- {"label":"§ 36f","id":"NOR12014160","since":"1993-07-31","amended_by":"BGBl. Nr. 510/1993"} -->
 
-§ 36f. (1) Bei den Verhandlungen vor dem Verfassungsgerichtshof in den Fällen des Art. 126a des Bundes-Verfassungsgesetzes ist zur Beschlußfähigkeit die Anwesenheit des Vorsitzenden und von wenigstens acht Stimmführern erforderlich.
-(2) Die Bestimmungen des § 12 dieses Bundesgesetzes sind sinngemäß anzuwenden.
-(3) Im übrigen finden die allgemeinen Vorschriften des Zweiten Abschnittes dieses Bundesgesetzes sinngemäß Anwendung. Ein Kostenzuspruch findet nicht statt.
+§ 36f. (1) In Verfahren über eine Meinungsverschiedenheit zwischen einer Gebietskörperschaft und dem Rechnungshof werden Kosten nicht zugesprochen.
+(2) In Verfahren über eine Meinungsverschiedenheit zwischen anderen Rechtsträgern und dem Rechnungshof kann der unterlegenen Partei sowie einer Partei, die ihren Antrag vor der mündlichen Verhandlung zurückgezogen hat, auf Antrag der Ersatz der Prozeßkosten auferlegt werden.
 
 ## § 36g
-<!-- {"label":"§ 36g","id":"NOR12004546","since":"1977-07-01","amended_by":"BGBl. Nr. 298/1977"} -->
+<!-- {"label":"§ 36g","id":"NOR12014161","since":"1993-07-31"} -->
 
-§ 36g. Die §§ 36a bis 36f sind sinngemäß auf Verfahren anzuwenden, in denen Meinungsverschiedenheiten zwischen der Volksanwaltschaft und der Bundesregierung, einem Bundesminister oder einer Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft regeln, durch den Verfassungsgerichtshof zu entscheiden sind.
+§ 36g. Die §§ 36a bis 36e sind auf Verfahren, in denen eine Meinungsverschiedenheit zwischen der Volksanwaltschaft und der Bundesregierung, einem Bundesminister oder einer Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft regeln, durch den Verfassungsgerichtshof zu entscheiden sind, mit der Maßgabe anzuwenden, daß an die Stelle des Rechnungshofes die Volksanwaltschaft und an die Stelle des Gebarungsbereiches der Vollzugsbereich tritt.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12004591","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
@@ -744,15 +743,17 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 
 § 88. Der Partei, die unterliegt oder die den Beschwerdeführer klaglos gestellt hat, kann auf Antrag der Ersatz der Prozeßkosten auferlegt werden. Das gleiche gilt sinngemäß für den Fall, daß der Beschwerdeführer die Beschwerde vor der mündlichen Verhandlung zurückzieht, ohne klaglos gestellt worden zu sein.
 
-## § 88a
-<!-- {"label":"§ 88a","id":"NOR12014556","since":"1993-05-27","amended_by":"BGBl. Nr. 334/1993"} -->
-
-§ 88a. § 5h in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 tritt mit 1. Juli 1993 in Kraft.
-
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12004643","since":"1976-07-01","amended_by":"BGBl. Nr. 311/1976"} -->
+<!-- {"label":"§ 89","id":"NOR12014162","since":"1993-07-31","amended_by":"BGBl. Nr. 510/1993"} -->
 
-§ 89. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
+**Dritter Abschnitt**
+**Schlußbestimmungen**
+§ 89. § 5h in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 tritt mit 1. Juli 1993 in Kraft.
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR12014163","since":"1993-07-31","amended_by":"BGBl. Nr. 510/1993"} -->
+
+§ 90. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160057","since":"1991-01-01"} -->
