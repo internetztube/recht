@@ -303,6 +303,33 @@ Anwendung des UWG
 (3) Ist der Kreditvermittler nur auf Veranlassung des Kreditwerbers tätig geworden, so gilt der Abs. 2 Z 2 nicht. Hat infolgedessen der Kreditnehmer mehr zu zahlen, als er bei dessen Geltung zu zahlen hätte, so hat der Kreditvermittler den Kreditwerber von der Pflicht zur Zahlung dieser Mehrbeträge an den Kreditgeber zu befreien beziehungsweise dem Kreditnehmer bereits gezahlte Beträge zu vergüten.
 (4) Die Rechtsbeziehungen zwischen dem Kreditgeber und dem Kreditvermittler bleiben davon unberührt.
 
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR12031402","since":"1986-01-01"} -->
+
+Kreditgeschäfte
+§ 31a. (1) Unternehmer, deren Unternehmensgegenstand die Gewährung oder die Vermittlung von Krediten ist, haben Ehegatten, die als Verbraucher gemeinsam einen Kredit aufnehmen, mag auch einer die Haftung nur als Bürge eingehen, oder einem Ehegatten, der als Verbraucher die Haftung für eine bestehende Kreditverbindlichkeit des anderen übernimmt, durch die Übergabe einer gesonderten Urkunde darüber zu belehren,
+- a) daß, falls die Ehegatten solidarisch haften, von jedem der Schuldner in beliebiger Reihenfolge der volle Schuldbetrag verlangt werden kann, ohne Rücksicht darauf, wem von ihnen die Kreditsumme zugekommen ist,
+- b) daß die Haftung auch bei Auflösung der Ehe aufrecht bleibt sowie
+- c) daß nur das Gericht im Fall der Scheidung die Haftung eines der Ehegatten gemäß § 98 Ehegesetz auf eine Ausfallsbürgschaft beschränken kann, was binnen eines Jahres nach Eintritt der Rechtskraft der Scheidung beantragt werden müßte.
+(2) Sind Ehegatten oder geschiedene Ehegatten Solidarschuldner (§ 891 ABGB) eines Kredites im Sinn des Abs. 1, so hat der Gläubiger jede Mahnung oder sonstige Erklärung wegen einer Säumigkeit der Schuldner beiden zuzustellen.
+(3) Ist ein Ehegatte oder ein geschiedener Ehegatte Bürge einer Kreditverbindlichkeit des anderen im Sinn des Abs. 1 und wird dieser säumig, so hat der Gläubiger den Bürgen davon in angemessener Frist zu verständigen. Unterläßt er dies, so haftet ihm der Bürge nicht für die Zinsen und Kosten, die ab der Kenntnis des Gläubigers von der Säumigkeit des Hauptschuldners bis zu einem Verzug des Bürgen selbst entstehen.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12031514","since":"1986-01-01","amended_by":"BGBl. Nr. 481/1985"} -->
+
+**Strafbestimmungen**
+§ 32. (1) Eine Verwaltungsübertretung begeht - sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet - der Unternehmer, in den Fällen des § 18 auch der Geldgeber, oder ein für diese Personen handelnder Vertreter, der
+- 1. es unterläßt,
+  - a) einen Ratenbrief (§ 24 Abs. 1) beziehungsweise eine in den §§ 25 Abs. 1 bis 3 und § 26 Abs. 1 vorgesehene Urkunde zu errichten,
+  - b) in diese die im § 24 Abs. 1, im § 25 Abs. 2 und 3 und im § 26 Abs. 2 vorgeschriebenen Angaben aufzunehmen oder
+  - c) Kreditnehmer dem § 31a entsprechend zu belehren beziehungsweise zu benachrichtigen,
+- 2. dem § 24 Abs. 2 oder dem § 26 Abs. 3,
+- 3. dem § 11 Abs. 1 oder
+- 4. dem § 12 Abs. 1 zuwiderhandelt,
+und ist mit einer Geldstrafe bis 20 000 S zu bestrafen.
+(2) Macht im Fall des Abs. 1 Z 3 ein Dritter gegen den Verbraucher oder dessen Bürgen die Wechselschuld wechselmäßig oder im Fall des Abs. 1 Z 4 der Unternehmer oder ein Dritter die abgetretene Lohn- oder Gehaltsforderung gegen den Dienstgeber geltend, so kann die Obergrenze der Geldstrafe bis zum Betrag der Wechselsumme beziehungsweise dem Betrag, dessen Zahlung vom Dienstgeber verlangt worden ist, jedenfalls aber bis zum Doppelten überschritten werden.
+(3) Die Verjährungsfrist beginnt in den Fällen des Abs. 1 Z 3 und 4 - je nachdem, welcher Zeitpunkt früher liegt - mit der wechselmäßigen Geltendmachung oder mit der Rückstellung oder Vernichtung des Wechsels beziehungsweise mit der Geltendmachung der abgetretenen Lohn- oder Gehaltsforderung gegenüber dem Dienstgeber oder mit dem Zeitpunkt zu laufen, an dem die Abtretung rückgängig gemacht wird.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12031519","since":"1979-10-01"} -->
 
@@ -346,3 +373,10 @@ Anwendung des UWG
 - 1. Dieses Bundesgesetz tritt mit 1. Jänner 1985 in Kraft.
 - 2. Dieses Bundesgesetz ist auf Verträge, die vor seinem Inkrafttreten geschlossen worden sind, nicht anzuwenden.
 - 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 4 § 2
+<!-- {"label":"Art. 4 § 2","id":"NOR12160238","since":"1986-01-01"} -->
+
+**(Anm.: aus BGBl. Nr. 481/1985, zu BGBl. Nr. 140/1979)**
+§ 2. (1) Die Art. I und II sind nur anzuwenden, wenn das Scheidungsverfahren nach dem Inkrafttreten dieses Bundesgesetzes eingeleitet worden ist.
+(Anm.: Abs. 2 Zu den §§ 31a und 32 Abs. 1 Z 1 lit. c des Konsumentenschutzgesetzes, BGBl. Nr. 140/1979) Der Art. III ist nur auf Verträge anzuwenden, die nach dem Inkrafttreten dieses Bundesgesetzes geschlossen werden.
