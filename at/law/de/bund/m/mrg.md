@@ -567,3 +567,11 @@ Von zwei Drittel des Betrages, der sich für den Mietgegenstand bei Zugrundelegu
 - 9. Die Bestimmungen des § 14d des Wohnungsgemeinnützigkeitsgesetzes sind – mit Ausnahme des Abs. 5 – auch auf jene Erhaltungsbeiträge anzuwenden, deren Vorschreibung auf § 14d des Wohnungsgemeinnützigkeitsgesetzes in der am 1. Jänner 1985 in Geltung gestandenen Fassung beruht.
 - 10. Soweit in anderen bundesgesetzlichen Rechtsvorschriften die Begriffe „Erhaltungsbeitrag“ und „Erhaltungsbeiträge“ vorkommen, treten an deren Stelle die Begriffe „Erhaltungs- und Verbesserungsbeitrag“ und „Erhaltungs- und Verbesserungsbeiträge“.
 - 11. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 5 § 2
+<!-- {"label":"Art. 5 § 2","id":"NOR12160247","since":"1990-01-01"} -->
+
+**Artikel V**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 654/1989, zu § 37, BGBl. Nr. 520/1981)**
+§ 2. Die Art. I bis III sind anzuwenden, wenn das Datum der Entscheidung der zweiten Instanz nach dem 31. Dezember 1989 liegt.
