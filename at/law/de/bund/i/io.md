@@ -702,10 +702,10 @@ Antrag eines Gläubigers §70.
 (2) Der Antrag des Gläubigers ist erst dann nach §71a Abs.2 abzuweisen, wenn die organschaftlichen Vertreter weder einen Kostenvorschuß erlegen noch ein Vermögen feststeht, aus dem er hereingebracht werden kann.
 
 ## § 72a
-<!-- {"label":"§ 72a","id":"NOR12039489","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 72a","id":"NOR40021805","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Organschaftliche Vertreter**
-§72a. (1) Die organschaftlichen Vertreter einer juristischen Person sind zur Leistung eines Kostenvorschusses für die Anlaufkosten, höchstens jedoch zu 50000S, zur ungeteilten Hand verpflichtet.
+§72a. (1) Die organschaftlichen Vertreter einer juristischen Person sind zur Leistung eines Kostenvorschusses für die Anlaufkosten, höchstens jedoch zu 4000 Euro, zur ungeteilten Hand verpflichtet.
 (2) Zur Leistung dieses Kostenvorschusses sind auch sämtliche Personen, die innerhalb der letzten drei Monate vor der Einbringung des Antrags auf Konkurseröffnung organschaftliche Vertreter des Schuldners waren, verpflichtet, nicht jedoch Notgeschäftsführer.
 
 ## § 72b
@@ -846,35 +846,33 @@ Organe des Konkursverfahrens.
 - 2. ob ein Zwangsausgleich dem gemeinsamen Interesse der Konkursgläubiger entspricht und ob dessen Erfüllung voraussichtlich möglich sein wird.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12040944","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 82","id":"NOR40021806","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Entlohnung des Masseverwalters
-§82. (1) Der Masseverwalter hat Anspruch auf eine Entlohnung
-zuzüglich Umsatzsteuer sowie auf Ersatz seiner Barauslagen. Die
-Entlohnung beträgt in der Regel
-von den ersten 300000S der Bemessungsgrundlage ............ 20%,
-von dem Mehrbetrag bis zu 1 400000S ....................... 15%,
-von dem Mehrbetrag bis zu 7000000S ....................... 10%,
-von dem Mehrbetrag bis zu 14000000S ...................... 8%,
-von dem Mehrbetrag bis zu 28000000S ...................... 6%,
-von dem Mehrbetrag bis zu 42000000S ...................... 4%,
-von dem Mehrbetrag bis zu 84000000S ...................... 2%
-und von dem darüber hinausgehenden Betrag ................... 1%,
-mindestens jedoch 28000S.
+**Entlohnung des Masseverwalters**
+§82. (1) Der Masseverwalter hat Anspruch auf eine Entlohnung zuzüglich Umsatzsteuer sowie auf Ersatz seiner Barauslagen. Die Entlohnung beträgt in der Regel
+von den ersten 22000Euro der Bemessungsgrundlage .......... 20%,
+von dem Mehrbetrag bis zu 100000Euro .............................. 15%,
+von dem Mehrbetrag bis zu 500000Euro .............................. 10%,
+von dem Mehrbetrag bis zu 1000000Euro ............................ 8%,
+von dem Mehrbetrag bis zu 2000000Euro ............................ 6%,
+von dem Mehrbetrag bis zu 3000000Euro ............................ 4%,
+von dem Mehrbetrag bis zu 6000000Euro ............................ 2%,
+und von dem darüber hinausgehenden Betrag .......................... 1%,
+mindestens jedoch 2000 Euro.
 (2) Bemessungsgrundlage nach Abs.1 ist der bei der Verwertung erzielte Bruttoerlös, um dessen Einbringlichmachung sich der Masseverwalter verdient gemacht hat, einschließlich der bei Verwertung von Sondermassen der Konkursmasse zufließenden Beträge und unter Abzug der Beträge, die aus der Masse an den Masseverwalter oder an Dritte (§81 Abs.4) geleistet wurden.
 (3) Für die Fortführung des Unternehmens gebührt dem Masseverwalter ab Vorlage des Kostenvoranschlags eine besondere Entlohnung, die den vom Masseverwalter nach §125a angesprochenen Betrag nicht um mehr als 15% überschreiten darf.
 (4) Der Masseverwalter kann den Ersatz von Auslagen, die ihm dadurch erwachsen sind, daß er Dritte (§81 Abs.4) heranzieht, nur verlangen, wenn das Gericht zugestimmt hat.
 
 ## § 82a
-<!-- {"label":"§ 82a","id":"NOR12040945","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 82a","id":"NOR40021807","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Entlohnung bei Zwangsausgleich**
 § 82a. (1) Bei Annahme eines Zwangsausgleichs beträgt die Entlohnung des Masseverwalters in der Regel
-von den ersten 700 000 S des zur Befriedigung der Konkursgläubiger erforderlichen Betrags... 4%,
-von dem Mehrbetrag bis zu 7 000 000 S ...................................................................................... 3%,
-von dem Mehrbetrag bis zu 21 000 000 S .................................................................................... 2%
-und von dem darüber hinausgehenden Betrag .............................................................................. 1%,
-mindestens jedoch 28 000 S.
+von den ersten 50 000 Euro des zur Befriedigung der Konkursgläubiger erforderlichen Betrags ..... 4%,
+von dem Mehrbetrag bis zu 500 000 Euro .......................................................................................... 3%,
+von dem Mehrbetrag bis zu 1 500 000 Euro ....................................................................................... 2%,
+und von dem darüber hinausgehenden Betrag .................................................................................... 1%,
+mindestens jedoch 2 000 Euro.
 (2) Wurden auch Erlöse im Sinn des § 82 erzielt, so gebührt dem Masseverwalter auch eine Entlohnung nach § 82. Die Mindestentlohnung nach § 82 Abs. 1 steht ihm jedoch nicht zu.
 
 ## § 82b
@@ -898,24 +896,16 @@ mindestens jedoch 28 000 S.
 - 4. die Tatsache, daß der erzielte Erfolg nicht auf die Tätigkeit des Masseverwalters zurückzuführen war, sondern auf Leistungen des Gemeinschuldners oder Dritter.
 
 ## § 82d
-<!-- {"label":"§ 82d","id":"NOR12040948","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 82d","id":"NOR40021808","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Entlohnung bei Verwertung einer Sondermasse
-§82d. Für die besondere Verwaltung, Verwertung und Verteilung
-einer Sondermasse gebührt dem Masseverwalter eine besondere
-Entlohnung. Sie beträgt in der Regel
-1. bei gerichtlicher Veräußerung von den ersten
-3 500000S des bei der Verwertung der Sondermasse
-erzielten, nicht in die gemeinschaftliche Konkursmasse
-fließenden Erlöses ................................... 3%,
-von dem Mehrbetrag bis zu 14000000S ............... 2%
-und von dem darüber hinausgehenden Betrag ............ 1%;
-2. bei anderer Verwertungsart von den ersten 3 500000 S
-des bei der Verwertung der Sondermasse erzielten,
-nicht in die gemeinschaftliche Konkursmasse fließenden
-Erlöses .............................................. 4%,
-von dem Mehrbetrag bis zu 14000000S ............... 2,75%
-und von dem darüber hinausgehenden Betrag ............ 1,5%.
+**Entlohnung bei Verwertung einer Sondermasse**
+§82d. Für die besondere Verwaltung, Verwertung und Verteilung einer Sondermasse gebührt dem Masseverwalter eine besondere Entlohnung. Sie beträgt in der Regel
+- 1. bei gerichtlicher Veräußerung von den ersten 250000Euro des bei der Verwertung der Sondermasse erzielten, nicht in die gemeinschaftliche Konkursmasse fließenden Erlöses ...... 3%,
+von dem Mehrbetrag bis zu 1000000Euro ............................................................................. 2%,
+und von dem darüber hinausgehenden Betrag ........................................................................... 1%;
+- 2. bei anderer Verwertungsart von den ersten 250000Euro des bei der Verwertung der Sondermasse erzielten, nicht in die gemeinschaftliche Konkursmasse fließenden Erlöses ..… 4%,
+von dem Mehrbetrag bis zu 1000000Euro ......................................................................... 2,75%,
+und von dem darüber hinausgehenden Betrag ........................................................................ 1,5%.
 §§82b und 82c gelten sinngemäß.
 
 ## § 83
@@ -1261,13 +1251,13 @@ Die Bestimmungen der §§110 und 112 gelten auch für die Fortsetzung und Entsch
 (4) Das Konkursgericht hat die Schließung eines Unternehmens jedenfalls ein Jahr nach Konkurseröffnung anzuordnen oder zu bewilligen, wenn nicht innerhalb dieser Frist ein Zwangsausgleichsvorschlag angenommen wurde. Die Frist ist auf Antrag des Masseverwalters zu erstrecken, wenn die Schließung dem gemeinsamen Interesse der Gläubiger widerspricht oder andere gleich wichtige Gründe vorliegen. Die Frist kann auch mehrmals, jedoch höchstens insgesamt um ein Jahr erstreckt werden.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR12023358","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 116","id":"NOR40021809","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Der Genehmigung des Gläubigerausschusses**
 vorbehaltene Geschäfte,
 - a) mit Rücksicht auf den Wert des Gegenstandes.
 §116.
-Der Genehmigung des Gläubigerausschusses bedarf, wenn es sich um einen Wert von mehr als 500000S handelt, die Entscheidung:
+Der Genehmigung des Gläubigerausschusses bedarf, wenn es sich um einen Wert von mehr als 35000Euro handelt, die Entscheidung:
 - 1. über die freiwillige Veräußerung einer unbeweglichen Sache, eines Seeschiffes oder von Gerechtsamen des Gemeinschuldners;
 - 2. über den Abschluß von Vergleichen oder von Schiedsverträgen;
 - 3. über die Verwertung von Ansprüchen auf fortlaufende Bezüge, Renten und wiederkehrende Leistungen von unbestimmter Dauer;
@@ -1476,14 +1466,14 @@ Der Vollzug jeder Verteilung ist dem Konkursgericht vom Masseverwalter nachzuwei
 (3) Gläubiger, die gemäß §132, Absatz 4, nur mit dem Ausfalle ihrer Forderung zu befriedigen sind, werden bei der Schlußverteilung nur dann berücksichtigt, wenn die Höhe ihres Ausfalles dem Masseverwalter vor Ablauf der für die Erinnerungen festgesetzten Frist nachgewiesen und vom Konkursgericht genehmigt worden ist.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR12039515","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 138","id":"NOR40021810","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-Nach der Schlußverteilung freiwerdendes oder zum Vorschein kommendes Konkursvermögen.
-§138.
+**Nach der Schlußverteilung freiwerdendes oder zum Vorschein kommendes Konkursvermögen.**
+**§138.**
 (1) Wenn nach dem Vollzuge der Schlußverteilung Beträge, die bei Gericht erlegt worden sind, für die Masse frei werden oder wenn sonst bezahlte Beträge in die Masse zurückfließen, so sind sie auf Grund des Schlußverteilungsentwurfes vom Masseverwalter mit Genehmigung des Konkursgerichts zu verteilen. Der Nachweis darüber ist dem Konkursgericht vorzulegen.
 (2) Das Gleiche gilt, wenn nach der Schlußverteilung oder nach der Aufhebung des Konkurses Vermögensstücke ermittelt werden, die zur Konkursmasse gehören.
 (3) Das Konkursgericht kann von einer nachträglichen Verteilung nach allfälliger Einvernehmung des Masseverwalters und des Gläubigerausschusses absehen und den zur Verfügung stehenden Betrag dem Gemeinschuldner überlassen, wenn dies mit Rücksicht auf die Geringfügigkeit des Betrages und die Kosten einer nachträglichen Verteilung entsprechend erscheint.
-(4) Konkursgläubiger, die weniger als 100S erhalten würden, sind nicht zu berücksichtigen. Dieser Betrag erhöht die den anderen Konkursgläubigern zukommenden Beträge.
+(4) Konkursgläubiger, die weniger als 10Euro erhalten würden, sind nicht zu berücksichtigen. Dieser Betrag erhöht die den anderen Konkursgläubigern zukommenden Beträge.
 
 ## § 139
 <!-- {"label":"§ 139","id":"NOR12040957","since":"2000-01-01","amended_by":"BGBl. I Nr. 73/1999"} -->
@@ -1846,13 +1836,13 @@ Ausgleich im Konkurs eines persönlich haftenden Gesellschafters.
 Für die Aufhebung des Konkurses gemäß §§166 oder 167 gelten die Vorschriften des §79.
 
 ## § 169
-<!-- {"label":"§ 169","id":"NOR12023421","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 169","id":"NOR40021812","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Zweites Hauptstück.**
-Geringfügige Konkurse.
-Geringfügigkeit der Konkurse.
-§169.
-(1) Als geringfügig ist ein Konkurs anzusehen, wenn das zur Konkursmasse gehörige Vermögen voraussichtlich nicht mehr als 500000S beträgt.
+**Geringfügige Konkurse.**
+**Geringfügigkeit der Konkurse.**
+**§169.**
+(1) Als geringfügig ist ein Konkurs anzusehen, wenn das zur Konkursmasse gehörige Vermögen voraussichtlich nicht mehr als 50000Euro beträgt.
 (2) Ob ein Konkurs als geringfügig anzusehen ist, entscheidet das Konkursgericht bei der Konkurseröffnung. Die Entscheidung kann, wenn erhebliche Vorteile für das Ergebnis des Konkursverfahrens zu erwarten sind, noch im Laufe des ordentlichen Konkursverfahrens getroffen werden.
 (3) Stellt sich heraus, daß der Konkurs nicht als geringfügig anzusehen ist, so ist der nach Abs.1 gefaßte Beschluß abzuändern.
 (4) Rechtsmittel gegen die Entscheidung des Konkursgerichtes über die Art des Verfahrens sind unzulässig.
@@ -2057,11 +2047,10 @@ zu ersetzen. Sie sind wie die ihnen zugrunde liegenden Forderungen zu behandeln.
 (3) Die nach diesem Gesetz dem Masseverwalter zugewiesenen Obliegenheiten sind, soweit ein Masseverwalter nicht bestellt ist und auch der Schuldner hiezu nicht befugt ist, vom Gericht wahrzunehmen. Insbesondere kann das Konkursgericht eine unbewegliche Sache der Konkursmasse selbst veräußern oder das hiefür zuständige Exekutionsgericht um die gerichtliche Veräußerung ersuchen.
 
 ## § 191
-<!-- {"label":"§ 191","id":"NOR12040965","since":"1999-05-01","amended_by":"BGBl. I Nr. 73/1999"} -->
+<!-- {"label":"§ 191","id":"NOR40021814","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-**Entlohnung des Masseverwalters und der bevorrechteten**
-**Gläubigerschutzverbände**
-§191. (1) Die Entlohnung des Masseverwalters beträgt mindestens 10 500S.
+**Entlohnung des Masseverwalters und der bevorrechteten Gläubigerschutzverbände**
+§191. (1) Die Entlohnung des Masseverwalters beträgt mindestens 750 Euro.
 (2) Für die Belohnung der bevorrechteten Gläubigerschutzverbände gilt §87a Abs.1 Satz 1.
 
 ## § 192
@@ -2179,10 +2168,10 @@ Rechnung zu legen.
 (4) §§84 und 87 gelten entsprechend, §87 jedoch mit der Maßgabe, daß die Enthebung von jedem Konkursgläubiger beantragt werden kann.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR12037285","since":"1995-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
+<!-- {"label":"§ 204","id":"NOR40021815","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Vergütung des Treuhänders**
-§204. (1) Die Vergütung des Treuhänders beträgt für die Tätigkeit nach §203 Abs.1 und 3, soweit er nicht höhere Kosten nachweist, 150S monatlich. Der Treuhänder kann diese Vergütung von den nach §203 Abs.1 eingehenden Beträgen einbehalten.
+§204. (1) Die Vergütung des Treuhänders beträgt für die Tätigkeit nach §203 Abs.1 und 3, soweit er nicht höhere Kosten nachweist, 11Euro monatlich. Der Treuhänder kann diese Vergütung von den nach §203 Abs.1 eingehenden Beträgen einbehalten.
 (2) Beantragt der Treuhänder eine höhere Vergütung als nach Abs.1 oder ist die Vergütung höher als die eingehenden Beträge, so gilt
 §125.
 
@@ -2403,3 +2392,22 @@ nicht berührt.
 (Anm.: Z 9 bis 13 betreffen andere Gesetzesnovellen.)
 - 14. Der Art. XVI Z 2 (§ 169 KO) ist auf Konkurs- und Anschlußkonkursverfahren anzuwenden, die nach dem 31. Juli 1989 eröffnet worden sind; im Fall der Wiederaufnahme eines Konkurses (§ 158 Abs. 2 KO) ist der Tag des Wiederaufnahmebeschlusses maßgebend.
 (Anm.: Z 15 bis 18 betreffen andere Gesetzesnovellen.)
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40021816","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu den §§ 72a, 82, 82a, 82d, 116, 138, 169, 191 und 204, RGBl. Nr. 337/1914)**
+- 1. Die Bestimmungen dieses Abschnitts treten soweit im Folgenden nichts anderes bestimmt ist mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 bis 4 betreffen andere Rechtsvorschriften)
+- 5. Die Art. 37 Z 1 und 2 (§§ 42 Abs. 1 Z 1, 44 Abs. 2 ASGG), 49
+Z 3 (§ 66 Abs. 2 EO), 63 Z 6 (§ 138 Abs. 4 KO) sowie Art. 94 Z 7, 8, 13, 17 und 18 (§§ 332 Abs. 1 und Abs. 2, 440 Abs. 6, 501 Abs. 1, 517 Abs. 1, 518 Abs. 3 ZPO) sind anzuwenden, wenn das Datum der Entscheidung erster Instanz nach dem 31. Dezember 2001 liegt.
+(Anm.: Z 6 und 7 betreffen andere Rechtsvorschriften)
+- 8. Die Art. 40 (Ausgleichsordnung) sowie 63 Z 2 bis 4 und 8 (§§ 82 Abs. 1, 82a Abs. 1, 82d, 191 Abs. 1 KO) sind auf die Entlohnung von Masse- oder Ausgleichsverwaltern anzuwenden, die nach dem 31. Dezember 2001 bestellt worden sind.
+(Anm.: Z 9 bis 20 betreffen andere Rechtsvorschriften)
+- 21. Der Art. 63 Z 1 (§ 72a Abs. 1 KO) ist anzuwenden, wenn der Konkursantrag nach dem 31. Dezember 2001 bei Gericht eingelangt ist.
+- 22. Der Art. 63 Z 5 (§ 116 KO) ist auf Geschäfte anzuwenden, die nach dem 31. Dezember 2001 abgeschlossen werden.
+- 23. Der Art. 63 Z 7 (§ 169 Abs. 1 KO) ist auf Verfahren (Konkurs, Anschlusskonkurs) anzuwenden, die nach dem 31. Dezember 2001 eröffnet werden.
+- 24. Der Art. 63 Z 9 (§ 204 Abs. 1 KO) ist auf Tätigkeiten anzuwenden, die nach dem 31. Dezember 2001 erbracht werden.
+(Anm.: Z 25 bis 30 betreffen andere Rechtsvorschriften)
