@@ -88,9 +88,9 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 ## Art. 2 § 6
 <!-- {"label":"Art. 2 § 6","id":"NOR40059651","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
-ARTIKEL II
-Leistungen
-§ 6. (1) Als Leistungen der Arbeitslosenversicherung werden gewährt:
+**ARTIKEL II**
+**Leistungen**
+§ 6. (1) Als Geldleistungen aus der Arbeitslosenversicherung werden gewährt:
 - 1. Arbeitslosengeld;
 - 2. Notstandshilfe;
 - 3. Bevorschussung von Leistungen aus der Pensionsversicherung;
@@ -98,7 +98,16 @@ Leistungen
 - 5. Altersteilzeitgeld;
 - 6. Übergangsgeld nach Altersteilzeit;
 - 7. Übergangsgeld.
-(2) Die Bezieher der Leistungen nach Abs. 1 Z 1 bis 4 sowie 6 und 7 sind krankenversichert.
+(2) Als Versicherungen aus der Arbeitslosenversicherung werden gewährt:
+- 1. Krankenversicherung für Bezieher der Leistungen nach Abs. 1 Z 1 bis 4 sowie 6 und 7;
+- 2. Unfallversicherung für Bezieher der Leistungen nach Abs. 1 Z 1, 2 und 4 nach Maßgabe des § 40a;
+- 3. Pensionsversicherung für Bezieher der Leistungen nach Abs. 1 Z 1, 2, 4, 6 und 7;
+- 4. Pensionsversicherung für Personen, die ausschließlich wegen Anrechnung des Einkommens des Partners oder der Partnerin keine Notstandshilfe erhalten.
+(3) Als Versicherungen aus Mitteln der Arbeitslosenversicherung werden gewährt:
+- 1. Krankenversicherung, Unfallversicherung und Pensionsversicherung für Bezieher einer Beihilfe zur Deckung des Lebensunterhaltes nach dem Arbeitsmarktservicegesetz (AMSG), BGBl. Nr. 313/1994;
+- 2. Krankenversicherung für Dienstnehmer und Arbeitslose bei Sterbebegleitung und bei Begleitung von schwerst erkrankten Kindern nach Maßgabe der §§ 29 bis 32.
+(4) Als Versicherungen aus Mitteln des Bundes werden gewährt:
+Pensionsversicherung für Dienstnehmer und Arbeitslose bei Sterbebegleitung und bei Begleitung von schwerst erkrankten Kindern nach Maßgabe der §§ 29 bis 32.
 
 ## Art. 2 § 7
 <!-- {"label":"Art. 2 § 7","id":"NOR40051210","since":"2004-05-01","amended_by":"BGBl. I Nr. 28/2004"} -->
@@ -247,7 +256,7 @@ Anwartschaft
 **Ruhen des Arbeitslosengeldes**
 § 16. (1) Der Anspruch auf Arbeitslosengeld ruht während
 - a) des Bezuges von Kranken- oder Wochengeld sowie bei Nichtgewährung von Krankengeld gemäß § 142 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes,
-- b) des Bezuges von Sonderunterstützung nach den Bestimmungen des Mutterschutzgesetzes,
+(Anm.: lit. b aufgehoben durch BGBl. I Nr. 142/2004)
 - c) der Unterbringung des Arbeitslosen in einer Heil- oder Pflegeanstalt,
 - d) des Zeitraumes, für den Schadenersatz nach § 25 Abs. 2 der Konkursordnung (KO), RGBl. Nr. 337/1914, gebührt,
 - e) des Zeitraumes, für den Schadenersatz nach § 20d der Ausgleichsordnung (AO), BGBl. II Nr. 221/1934, gebührt,
@@ -353,7 +362,7 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 <!-- {"label":"Art. 2 § 22","id":"NOR40059653","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 Ausschluss bei Anspruch auf Alterspension
-§ 22. (1) Arbeitslose, die eine Leistung aus einem der Versicherungsfälle des Alters aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 560/1978, dem Bauern-Sozialversicherungsgesetz oder dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, ein Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz, BGBl. Nr. 354/1981, oder einen Ruhegenuss aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen oder die Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters erfüllen, haben keinen Anspruch auf Arbeitslosengeld.
+§ 22. (1) Arbeitslose, die eine Leistung aus einem der Versicherungsfälle des Alters aus der Pensionsversicherung nach dem Allgemeinen Pensionsgesetz (APG), BGBl. I Nr. 142/2004, dem Allgemeinen Sozialversicherungsgesetz (ASVG), dem Gewerblichen Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978, dem Bauern-Sozialversicherungsgesetz (BSVG) oder dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger (FSVG), BGBl. Nr. 624/1978, ein Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz (NSchG), BGBl. Nr. 354/1981, oder einen Ruhegenuss aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen oder die Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters erfüllen, haben keinen Anspruch auf Arbeitslosengeld. Für Personen, die das letzte Dienstverhältnis nicht selbst oder einvernehmlich gelöst haben, steht jedoch die Erfüllung der Anspruchsvoraussetzungen für den Bezug einer Korridorpension gemäß § 4 Abs. 2 APG dem Anspruch auf Leistungen nach diesem Bundesgesetz für den Zeitraum von einem Jahr, längstens bis zur Erreichung der Anspruchsvoraussetzungen für eine vorzeitige Alterspension bei langer Versicherungsdauer, nicht entgegen.
 (2) Das gleiche gilt für die Zeit eines laufenden Verfahrens auf Zuerkennung einer im Abs. 1 genannten Leistung. Wird ein derartiger Antrag rechtskräftig abgelehnt, ist eine allfällige gemäß § 23 Abs. 1 gewährte Leistung in Arbeitslosengeld oder Notstandshilfe umzuwandeln.
 (3) Der Ausschluss des Anspruches gemäß Abs. 1 gilt auch bei Bezug vergleichbarer ausländischer Leistungen, wenn diese hinsichtlich der Zuerkennung einer Ausgleichszulage inländischen Leistungen gleich gestellt sind oder diese (insgesamt) monatlich mindestens die Höhe des Ausgleichszulagenrichtsatzes gemäß § 293 Abs. 1 lit. a ASVG erreichen.
 
@@ -401,14 +410,14 @@ Abschnitt 2
 Leistungen zur Beschäftigungsförderung
 Weiterbildungsgeld
 § 26. (1) Personen, die eine Bildungskarenz gemäß § 11 oder eine Freistellung gegen Entfall des Arbeitsentgeltes gemäß § 12 des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, in Anspruch nehmen, und die Anwartschaft erfüllen, gebührt für diese Zeit ein Weiterbildungsgeld in der Höhe des Kinderbetreuungsgeldes gemäß § 3 Abs. 1 KBGG bei Erfüllung der nachstehenden Voraussetzungen:
-- 1. Bei einer Bildungskarenz gemäß § 11 AVRAG muß die Teilnahme an einer Weiterbildungsmaßnahme nachgewiesen werden.
+- 1. Bei einer Bildungskarenz gemäß § 11 AVRAG muss die Teilnahme an einer Weiterbildungsmaßnahme im Ausmaß von mindestens 16 Wochenstunden oder eine vergleichbare zeitliche Belastung nachgewiesen werden.
 - 2. Bei einer Freistellung gegen Entfall des Arbeitsentgeltes gemäß § 12 AVRAG muß die Einstellung einer nicht nur geringfügig beschäftigten Ersatzarbeitskraft, die zuvor Arbeitslosengeld oder Notstandshilfe bezogen hat, nachgewiesen werden.
 (2) Zeiten, die für die Beurteilung der Anwartschaft auf Arbeitslosengeld oder Karenzgeld herangezogen wurden, können bei der Beurteilung der Anwartschaft nicht nochmals berücksichtigt werden.
 (3) Bei Vorliegen einer Beschäftigung oder einer selbständigen Erwerbstätigkeit gebührt kein Weiterbildungsgeld, es sei denn, daß § 12 Abs. 6 lit. a, b, c, d oder e (Geringfügigkeit) zutrifft.
 (4) Die Lösung des Dienstverhältnisses durch den Arbeitgeber während der Inanspruchnahme einer Bildungskarenz steht der Gewährung von Weiterbildungsgeld nicht entgegen.
 (5) Eine Bildungskarenz nach gleichartigen bundes- oder landesgesetzlichen Regelungen ist wie eine Bildungskarenz gemäß § 11 AVRAG zu behandeln. Eine Freistellung gegen Entfall des Arbeitsentgeltes nach gleichartigen bundes- oder landesgesetzlichen Regelungen ist wie eine Freistellung gegen Entfall des Arbeitsentgeltes gemäß § 12 AVRAG zu behandeln. Die Zahlung eines Zuschusses zu den Weiterbildungskosten durch den Arbeitgeber steht der Gewährung von Weiterbildungsgeld nicht entgegen.
 (6) Wer nicht arbeitsfähig ist, eine Freiheitsstrafe verbüßt oder auf behördliche Anordnung in anderer Weise angehalten wird, hat keinen Anspruch auf Weiterbildungsgeld.
-(7) § 16 (Ruhen des Anspruches) mit Ausnahme des Abs. 1 lit. g (Auslandsaufenthalt), § 17 (Beginn des Anspruches), § 19 Abs. 1 erster Satz (Fortbezug), § 24 (Berichtigung), § 25 Abs. 1 erster Satz, Abs. 3 mit der Maßgabe, daß die Ersatzpflicht auch bei leichter Fahrlässigkeit eintritt, und Abs. 4 bis 8 (Rückforderung) sowie Artikel III (Verfahren) mit Ausnahme des § 49 (Kontrollmeldungen), sind mit der Maßgabe, daß an die Stelle des Arbeitslosengeldes das Weiterbildungsgeld tritt, anzuwenden. Werden Ersatzkräfte aus Verschulden des Arbeitgebers nicht beschäftigt, so hat dieser dem Arbeitsmarktservice die dadurch entstehenden Aufwendungen zu ersetzen.
+(7) § 16 (Ruhen des Anspruches) mit Ausnahme des Abs. 1 lit. g (Auslandsaufenthalt), § 17 (Beginn des Anspruches), § 19 Abs. 1 erster Satz (Fortbezug), § 22 (Ausschluss bei Anspruch auf Alterspension), § 24 (Berichtigung), § 25 Abs. 1 erster Satz, Abs. 3 mit der Maßgabe, daß die Ersatzpflicht auch bei leichter Fahrlässigkeit eintritt, und Abs. 4 bis 8 (Rückforderung) sowie Artikel III (Verfahren) mit Ausnahme des § 49 (Kontrollmeldungen), sind mit der Maßgabe, daß an die Stelle des Arbeitslosengeldes das Weiterbildungsgeld tritt, anzuwenden. Werden Ersatzkräfte aus Verschulden des Arbeitgebers nicht beschäftigt, so hat dieser dem Arbeitsmarktservice die dadurch entstehenden Aufwendungen zu ersetzen.
 (8) Das Weiterbildungsgeld gilt als Ersatzleistung gemäß § 3 Abs. 1 Z 5 lit. a des Einkommensteuergesetzes 1988, BGBl. Nr. 400.
 
 ## Art. 2 § 26a
@@ -421,7 +430,7 @@ Weiterbildungsgeld
 
 **Altersteilzeitgeld**
 § 27. (1) Ein Arbeitgeber, der ältere ArbeitnehmerInnen beschäftigt, die ihre Arbeitszeit verringern, und diesen einen Lohnausgleich gewährt, hat Anspruch auf Altersteilzeitgeld.
-(2) Altersteilzeitgeld gebührt längstens fünf Jahre für Personen, die nach spätestens fünf Jahren das Mindestalter für eine Alterspension vollenden und die
+(2) Altersteilzeitgeld gebührt längstens fünf Jahre für Personen, die nach spätestens fünf Jahren das Regelpensionsalter vollenden und die
 - 1. in den letzten 25 Jahren vor der Geltendmachung des Anspruches (Rahmenfrist) 780 Wochen arbeitslosenversicherungspflichtig beschäftigt waren, wobei auf die Anwartschaft anzurechnende Zeiten gemäß § 14 Abs. 4 und 5 berücksichtigt und die Rahmenfrist um arbeitslosenversicherungsfreie Zeiten der Betreuung von Kindern bis zur Vollendung des 15. Lebensjahres erstreckt werden,
 - 2. auf Grund einer vertraglichen Vereinbarung ihre Normalarbeitszeit, die im letzten Jahr der gesetzlichen oder kollektivvertraglich geregelten Normalarbeitszeit entsprochen oder diese höchstens um 20 vH unterschritten hat, auf 40 bis 60 vH verringert haben,
 - 3. auf Grund eines Kollektivvertrages, einer Betriebsvereinbarung oder einer vertraglichen Vereinbarung
@@ -451,10 +460,13 @@ Weiterbildungsgeld
 **Kranken- und Pensionsversicherung bei Sterbebegleitung und bei Begleitung von schwersterkrankten Kindern**
 **Kranken- und Pensionsversicherung für Dienstnehmer**
 § 29. (1) Personen, die in einem privatrechtlichen Dienstverhältnis stehen und gemäß § 14a oder § 14b AVRAG oder einer gleichartigen Regelung eine Herabsetzung, eine Änderung der Lage der Normalarbeitszeit oder eine Freistellung gegen Entfall des Arbeitsentgelts zum Zwecke der Sterbebegleitung eines nahen Verwandten oder der Begleitung eines schwersterkrankten Kindes in Anspruch nehmen, bleiben jedenfalls nach den jeweils auf Grund dieses Dienstverhältnisses anzuwendenden Rechtsvorschriften kranken- und pensionsversichert.
-(2) Besteht die Pflichtversicherung nur auf Grund des Abs. 1 weiter, so ist als Beitragsgrundlage der Richtsatz gemäß § 293 Abs. 1 lit. a sublit. bb ASVG heranzuziehen, wenn jedoch die letzte Beitragsgrundlage vor der Sterbebegleitung oder Begleitung eines schwerst erkrankten Kindes niedriger war, diese. In der Krankenversicherung besteht nur Anspruch auf Sachleistungen, in der Pensionsversicherung werden Beitragszeiten der Pflichtversicherung erworben.
+(2) Besteht die Pflichtversicherung nur auf Grund des Abs. 1 weiter, so ist als Beitragsgrundlage für die Krankenversicherung der Richtsatz gemäß § 293 Abs. 1 lit. a sublit. bb ASVG und als Beitragsgrundlage für die Pensionsversicherung der im § 44 Abs. 1 Z 18 ASVG genannte Betrag heranzuziehen. In der Krankenversicherung besteht nur Anspruch auf Sachleistungen, in der Pensionsversicherung werden Beitragszeiten der Pflichtversicherung erworben.
 (3) Besteht die Pflichtversicherung auch ohne Anwendung des Abs. 1 weiter, so ist die monatliche Beitragsgrundlage für die Pensionsversicherung auf die gemäß Abs. 2 maßgebliche Beitragsgrundlage aufzustocken. Der Aufstockungsbeitrag beträgt 22,8% des Unterschiedsbetrages zwischen der Beitragsgrundlage gemäß Abs. 2 und der Beitragsgrundlage auf Grund des Dienstverhältnisses.
 (4) Zuständig für die Durchführung der Versicherung ist entsprechend der Meldung des Dienstgebers der auf Grund des Dienstverhältnisses jeweils zuständige Kranken- bzw. Pensionsversicherungsträger.
-(5) Die Beiträge zur Kranken- und Pensionsversicherung gemäß Abs. 1, soweit diese nach Abs. 2 zu berechnen sind, und der Aufstockungsbeitrag gemäß Abs. 3 sind aus Mitteln der Arbeitslosenversicherung zu tragen und jährlich im Nachhinein abzurechnen.
+(5) Die nach Abs. 2 zu berechnenden Beiträge zur Kranken- und Pensionsversicherung gemäß Abs. 1 und der Aufstockungsbeitrag gemäß Abs. 3 sind,
+- 1. soweit es sich um Krankenversicherungsbeiträge handelt, aus Mitteln der Arbeitslosenversicherung und,
+- 2. soweit es sich um Pensionsversicherungsbeiträge handelt, vom Bund
+zu tragen und jährlich im Nachhinein abzurechnen.
 (6) Das Arbeitsmarktservice, der Hauptverband der österreichischen Sozialversicherungsträger und die anderen betroffenen Rechtsträger sind berechtigt, geeignete Vereinbarungen zur Durchführung dieser Bestimmungen zu treffen.
 
 ## Art. 2 § 30
@@ -496,9 +508,8 @@ Kranken- und Pensionsversicherung für Arbeitslose
 ## Art. 2 § 34
 <!-- {"label":"Art. 2 § 34","id":"NOR40059660","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
-Sicherung der Ersatzzeiten in der Pensionsversicherung
-§ 34. (1) Wer wegen der Berücksichtigung des Einkommens des Ehepartners (des Lebensgefährten bzw. der Lebensgefährtin) mangels Notlage keinen Anspruch auf Notstandshilfe hat und als Arbeitsloser im Jahr 2000 dem Jahrgang 1940, im Jahr 2001 dem Jahrgang 1940 oder 1941 und im Jahr 2002 dem Jahrgang 1940, 1941 oder 1942 angehört und als Arbeitslose im Jahr 2000 dem Jahrgang 1945, im Jahr 2001 dem Jahrgang 1945 oder 1946 und im Jahr 2002 dem Jahrgang 1945, 1946 oder 1947 angehört, erwirbt für die Dauer der Erfüllung der übrigen Voraussetzungen für die Notstandshilfe eine Ersatzzeit und eine Anspruchsvoraussetzung für die vorzeitige Alterspension bei Arbeitslosigkeit in der Pensionsversicherung aus dem Titel einer Geldleistung aus der Arbeitslosenversicherung.
-(2) Zur Abgeltung der Wirkung als Ersatzzeit in der Pensionsversicherung ist für jede Arbeitslose bzw. für jeden Arbeitslosen an den Ausgleichsfonds der Pensionsversicherungsträger für jeden Tag eines solchen Anspruches ein Beitrag in der Höhe von 22,8 vH des durchschnittlichen Tagsatzes der Notstandshilfe des Vorjahres zu überweisen.
+**Pensionsversicherungsanspruch**
+§ 34. Wer ausschließlich wegen der Berücksichtigung des Einkommens des Ehepartners (der Ehepartnerin, des Lebensgefährten, der Lebensgefährtin) mangels Notlage keinen Anspruch auf Notstandshilfe hat, hat für die Dauer der Erfüllung der übrigen Voraussetzungen für den Bezug von Notstandshilfe Anspruch auf Pensionsversicherung wie während des Bezuges von Notstandshilfe. Auf den Anspruch auf Pensionsversicherung sind insbesondere § 7, mit Ausnahme des Abs. 1 Z 2 und 3, sowie die §§ 8 bis 13, 16, 17, 22, 24, 46, 47, 49 und 50 mit der Maßgabe anzuwenden, dass an die Stelle des Arbeitslosengeldes der Pensionsversicherungsanspruch tritt. Bei der Beurteilung, ob die Voraussetzungen für den Fortbezug von Notstandshilfe gemäß § 37 erfüllt sind, sind Zeiträume mit Anspruch auf Pensionsversicherung Zeiträumen des Bezuges von Notstandshilfe gleich zu stellen. Die Pensionsversicherung ist jeweils für einen bestimmten, jedoch 52 Wochen nicht übersteigenden Zeitraum zu gewähren.
 
 ## Art. 2 § 35
 <!-- {"label":"Art. 2 § 35","id":"NOR12098201","since":"1993-01-01","amended_by":"BGBl. Nr. 18/1993"} -->
@@ -511,7 +522,7 @@ Sicherung der Ersatzzeiten in der Pensionsversicherung
 <!-- {"label":"Art. 2 § 36","id":"NOR40059661","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 § 36. (1) Der Bundesminister für Wirtschaft und Arbeit erlässt nach Anhörung der gesetzlichen Interessenvertretungen der Dienstgeber und der Dienstnehmer Richtlinien über das Ausmaß der Notstandshilfe. In diesen Richtlinien kann das Ausmaß insbesondere nach Familienstand, Sorgepflichten, Alter des Arbeitslosen und Dauer der Arbeitslosigkeit abgestuft werden. Die Notstandshilfe darf jedoch mit keinem höheren Betrag als dem des Arbeitslosengeldes festgesetzt werden und unbeschadet der Bestimmungen des Abs. 2 nicht unter 75 vH des Arbeitslosengeldes sinken.
-(2) In den nach Abs. 1 zu erlassenden Richtlinien sind auch die näheren Voraussetzungen im Sinne des § 33 Abs. 4 festzulegen, unter denen Notlage als gegeben anzusehen ist. Bei der Beurteilung der Notlage sind die gesamten wirtschaftlichen Verhältnisse des (der) Arbeitslosen selbst sowie des mit dem Arbeitslosen (der Arbeitslosen) im gemeinsamen Haushalt lebenden Ehepartners (des Lebensgefährten bzw. der Lebensgefährtin) zu berücksichtigen. Durch eine vorübergehende Abwesenheit (Kur-, Krankenhausaufenthalt, Arbeitsverrichtung an einem anderen Ort u. a.) wird der gemeinsame Haushalt nicht aufgelöst. Weiters sind unter Beachtung der vorstehenden Grundsätze Bestimmungen darüber zu treffen, inwieweit für den Fall, daß das der Beurteilung zugrundeliegende Einkommen nicht ausreicht, um die Befriedigung der notwendigen Lebensbedürfnisse des Arbeitslosen sicherzustellen, Notstandshilfe unter Anrechnung des Einkommens mit einem Teilbetrag gewährt werden kann. Bei der Anrechnung von Notstandshilfe auf Notstandshilfe ist sicherzustellen, daß die Anrechnung nicht wechselseitig erfolgt.
+(2) In den nach Abs. 1 zu erlassenden Richtlinien sind auch die näheren Voraussetzungen im Sinne des § 33 Abs. 3 festzulegen, unter denen Notlage als gegeben anzusehen ist. Bei der Beurteilung der Notlage sind die gesamten wirtschaftlichen Verhältnisse des (der) Arbeitslosen selbst sowie des mit dem Arbeitslosen (der Arbeitslosen) im gemeinsamen Haushalt lebenden Ehepartners (des Lebensgefährten bzw. der Lebensgefährtin) zu berücksichtigen. Durch eine vorübergehende Abwesenheit (Kur-, Krankenhausaufenthalt, Arbeitsverrichtung an einem anderen Ort u. a.) wird der gemeinsame Haushalt nicht aufgelöst. Weiters sind unter Beachtung der vorstehenden Grundsätze Bestimmungen darüber zu treffen, inwieweit für den Fall, daß das der Beurteilung zugrundeliegende Einkommen nicht ausreicht, um die Befriedigung der notwendigen Lebensbedürfnisse des Arbeitslosen sicherzustellen, Notstandshilfe unter Anrechnung des Einkommens mit einem Teilbetrag gewährt werden kann. Bei der Anrechnung von Notstandshilfe auf Notstandshilfe ist sicherzustellen, daß die Anrechnung nicht wechselseitig erfolgt. Wird an Stelle einer Notstandshilfe Krankengeld bezogen, so ist dieses nur anzurechnen, wenn auch die Notstandshilfe anzurechnen wäre.
 (3) Im einzelnen ist bei der Erlassung der Richtlinien folgendes zu beachten:
 A. Berücksichtigung des Einkommens des Arbeitslosen:
 Das in einem Kalendermonat erzielte und ohne Auswirkung auf den Leistungsanspruch in diesem Kalendermonat gebliebene Einkommen des Arbeitslosen ist im Folgemonat nach Abzug des zur Erzielung des Einkommens notwendigen Aufwandes auf die Notstandshilfe anzurechnen. Ausgenommen ist ein Einkommen aus einer Erwerbstätigkeit, das den der Geringfügigkeitsgrenze gemäß § 5 Abs. 2 ASVG für den Kalendermonat entsprechenden Betrag nicht übersteigt.
@@ -525,7 +536,7 @@ B. Berücksichtigung des Einkommens des Ehepartners (des Lebensgefährten bzw. d
 (6) Abweichend von Abs. 1 ist bei der Festsetzung des Betrages der Notstandshilfe für Zuerkennungen auf Notstandshilfe bzw. Verlängerungen der Notstandshilfe ab 1. Mai 1996 wie folgt vorzugehen:
 Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 20 Wochen (§ 18 Abs. 1 erster Satz) anschließt, darf der Grundbetrag der Notstandshilfe nach Einkommensanrechnung mit keinem höheren Betrag als dem Ausgleichszulagenrichtsatz (§ 293 Abs. 1 lit. a lit. bb ASVG) festgelegt werden; wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 30 Wochen (§ 18 Abs. 1 zweiter Satz) anschließt, darf der Grundbetrag der Notstandshilfe nach Einkommensanrechnung mit keinem höheren Betrag als dem Existenzminimum gemäß § 291a Abs. 2 Z 1 der Exekutionsordnung, RGBl. Nr. 79/1896, festgelegt werden. Bei Anschluß von Notstandshilfe an Karenzgeld oder Arbeitslosengeld gemäß § 18 Abs. 8 ist jenes Ausmaß des Arbeitslosengeldes maßgeblich, das gebührt hätte, wenn anstelle des Karenzgeldes Arbeitslosengeld oder anstelle des Arbeitslosengeldes gemäß § 18 Abs. 8 Arbeitslosengeld gemäß § 18 Abs. 1 beantragt worden wäre. Bei erstmaligen Anträgen auf Notstandshilfe im Anschluß an den Bezug von Arbeitslosengeld bzw. Karenzgeld ist diese Bestimmung erst ab dem ersten Tag des Monats, der auf den Zeitraum von sechs Monaten nach dem Anfallstag folgt, anzuwenden. Der Beurteilung der Bezugsdauer des zugrundeliegenden Arbeitslosengeldes ist § 18 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. Nr. 364/1989 zugrunde zu legen. Hat der Arbeitslose das 45. Lebensjahr vollendet, so ist der Bemessung der Notstandshilfe die längste zuerkannte Bezugsdauer von Arbeitslosengeld zu Grunde zu legen.
 (7) § 21a ist mit der Maßgabe anzuwenden, daß an die Stelle des Arbeitslosengeldes die Notstandshilfe tritt.
-(8) Bei Arbeitslosen, die eine Leistung aus einem der Versicherungsfälle des Alters aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz oder dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, ein Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz, oder einen Ruhegenuss aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen oder die Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters erfüllen, liegt keine Notlage vor. Dies gilt auch für den Bezug einer entsprechenden ausländischen Alterspension, Altersrente oder einer anderen gleichartigen Leistung.
+(8) Bei Arbeitslosen, die eine Leistung aus einem der Versicherungsfälle des Alters aus der Pensionsversicherung nach dem Allgemeinen Pensionsgesetz, dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz oder dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, ein Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz, oder einen Ruhegenuss aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen oder die Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters erfüllen, liegt keine Notlage vor. Dies gilt auch für den Bezug einer entsprechenden ausländischen Alterspension, Altersrente oder einer anderen gleichartigen Leistung.
 
 ## Art. 2 § 36a
 <!-- {"label":"Art. 2 § 36a","id":"NOR40047345","since":"2004-01-01","amended_by":"BGBl. I Nr. 128/2003"} -->
@@ -1032,20 +1043,36 @@ nach dem 31. Dezember 2001, ist der gemäß § 21 Abs. 3 in der Fassung des Bund
 ## Art. 7 § 82
 <!-- {"label":"Art. 7 § 82","id":"NOR40059671","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
-Übergangsregelungen für Altersteilzeitvereinbarungen
+**Übergangsregelungen für Altersteilzeitvereinbarungen**
 § 82. (1) Einem Arbeitgeber, der auf Grund einer Altersteilzeitvereinbarung, die nach dem 31. März 2003 und vor dem 1. Jänner 2004 wirksam geworden ist, Anspruch auf Altersteilzeitgeld gemäß § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 hat, gebührt Altersteilzeitgeld für Personen, die auf Grund der Erhöhung des für einen Anspruch auf Alterspension erforderlichen Mindestalters nicht mit dem Ende der ursprünglichen Altersteilzeitvereinbarung in Pension gehen können, bei Verlängerung der Altersteilzeitvereinbarung und Erfüllung der übrigen Voraussetzungen nach der bisherigen Rechtslage längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters.
 (2) Abweichend von § 27 Abs. 2 (Einleitungssatz) in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 gebührt Altersteilzeitgeld bei Vorliegen der Voraussetzungen des § 27 Abs. 2 Z 1 bis 4
-- 1. im Jahr 2004 für Frauen, die den 606. und für Männer, die den 666. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
-- 2. im Jahr 2005 für Frauen, die den 612. und für Männer, die den 672. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
-- 3. im Jahr 2006 für Frauen, die den 618. und für Männer, die den 678. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
-- 4. im Jahr 2007 für Frauen, die den 624. und für Männer, die den 684. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
-- 5. im Jahr 2008 für Frauen, die den 630. und für Männer, die den 690. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
-- 6. im Jahr 2009 für Frauen, die den 636. und für Männer, die den 696. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
-- 7. im Jahr 2010 für Frauen, die den 642. und für Männer, die den 702. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
-- 8. im Jahr 2011 für Frauen, die den 648. und für Männer, die den 708. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
-- 9. im Jahr 2012 für Frauen, die den 654. und für Männer, die den 714. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters.
+- 1. im Jahr 2004 für Frauen, die den 606. und für Männer, die den
+- 666. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
+- 2. im Jahr 2005 für Frauen, die den 612. und für Männer, die den
+- 672. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
+- 3. im Jahr 2006 für Frauen, die den 618. und für Männer, die den
+- 678. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
+- 4. im Jahr 2007 für Frauen, die den 624. und für Männer, die den
+- 684. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
+- 5. im Jahr 2008 für Frauen, die den 630. und für Männer, die den
+- 690. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
+- 6. im Jahr 2009 für Frauen, die den 636. und für Männer, die den
+- 696. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
+- 7. im Jahr 2010 für Frauen, die den 642. und für Männer, die den
+- 702. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
+- 8. im Jahr 2011 für Frauen, die den 648. und für Männer, die den
+- 708. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters,
+- 9. im Jahr 2012 für Frauen, die den 654. und für Männer, die den
+- 714. Lebensmonat vollendet haben, längstens bis zum Ablauf des Kalendermonates nach Erreichung des frühestmöglichen Pensionsanfallsalters.
 (3) Bei unterschiedlichen wöchentlichen Normalarbeitszeiten oder einer unterschiedlichen Verteilung der wöchentlichen Normalarbeitszeit kann eine Übergangsregelung gemäß Abs. 2 nur in Anspruch genommen werden, wenn die Freizeitphase nicht mehr als zweieinhalb Jahre beträgt.
-(4) Liegen die Anspruchsvoraussetzungen für eine Leistung aus der gesetzlichen Pensionsversicherung aus dem Versicherungsfall des Alters nur auf Grund des § 607 Abs. 12 und 14 ASVG, des § 298 Abs. 12 und 13a GSVG oder des § 287 Abs. 12 und 13a BSVG vor und wird eine derartige Leistung aber nicht bezogen, so steht § 27 Abs. 3 dem Anspruch auf Altersteilzeitgeld auf Grund einer Altersteilzeitvereinbarung, die vor dem 1. Jänner 2004 wirksam geworden ist, nicht entgegen.
+(4) Liegen die Anspruchsvoraussetzungen für eine Leistung aus der gesetzlichen Pensionsversicherung aus dem Versicherungsfall des Alters nur auf Grund des § 607 Abs. 12 und 14 ASVG, des § 298 Abs. 12 und 13a GSVG oder des § 287 Abs. 12 und 13a BSVG vor und wird eine derartige Leistung aber nicht bezogen, so steht § 27 Abs. 3 dem Anspruch auf Altersteilzeitgeld auf Grund einer Altersteilzeitvereinbarung, die vor dem 1. Jänner 2005 wirksam geworden ist, nicht entgegen. Bei später wirksam gewordenen Altersteilzeitvereinbarungen gilt das nur dann, wenn das Ende der Laufzeit der Altersteilzeitvereinbarung auf Grund des zum Zeitpunkt des Abschlusses der Vereinbarung bestehenden voraussichtlichen frühestmöglichen Pensionsstichtages festgelegt wurde.
+(5) Liegen die Anspruchsvoraussetzungen für eine Leistung aus der gesetzlichen Pensionsversicherung aus dem Versicherungsfall des Alters auf Grund des § 4 Abs. 2 oder 3 APG vor und wird eine derartige Korridorpension oder Schwerarbeitspension aber nicht bezogen, so steht § 27 Abs. 3 dem Anspruch auf Altersteilzeitgeld nicht entgegen, wenn das Ende der Laufzeit der Altersteilzeitvereinbarung auf Grund des zum Zeitpunkt des Abschlusses der Vereinbarung bestehenden voraussichtlichen frühestmöglichen Pensionsstichtages festgelegt wurde.
+
+## Art. 7 § 83
+<!-- {"label":"Art. 7 § 83","id":"NOR40059672","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+Evaluierung
+§ 83. Der Bundesminister für Wirtschaft und Arbeit hat dafür zu sorgen, dass die Auswirkungen der Änderung des § 22 Abs. 1 durch das Bundesgesetz BGBl. I Nr. 142/2004 bis zum Ende des Jahres 2007 evaluiert werden.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12161615","since":"1997-04-25","amended_by":"BGBl. I Nr. 47/1997"} -->
