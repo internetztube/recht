@@ -257,7 +257,7 @@ Weiters ist anzugeben, ob die Maßnahmen direkt wirken oder von der Behörde (§
 (3) Für Anlagen gemäß § 2 Abs. 10, die nach dem Stand der Luftreinhaltetechnik genehmigt oder saniert worden sind, ist hinsichtlich Maßnahmen, die die Erstellung eines Sanierungskonzepts gemäß § 19 oder den entsprechenden Vorschriften in den Artikeln II bis V dieses Bundesgesetzes erforderlich machen, eine Frist von mindestens fünf und höchstens sieben Jahren festzulegen. Wenn es aus technischen oder volkswirtschaftlichen Gründen geboten erscheint, kann der Landeshauptmann die Frist um höchstens fünf Jahre verlängern.
 
 ## Art. 1 § 13
-<!-- {"label":"Art. 1 § 13","id":"NOR12140710","since":"1998-04-01"} -->
+<!-- {"label":"Art. 1 § 13","id":"NOR40033000","since":"2002-11-02","amended_by":"BGBl. I Nr. 102/2002"} -->
 
 **Maßnahmen für Anlagen**
 § 13. (1) Im Maßnahmenkatalog (§ 10) können für Anlagen oder Anlagenkategorien gemäß § 2 Abs. 10 folgende Maßnahmen angeordnet werden:
@@ -267,7 +267,7 @@ Weiters ist anzugeben, ob die Maßnahmen direkt wirken oder von der Behörde (§
   - b) die Erstellung von Immissionsschutzplänen,
   - c) die Vorschreibung eines maximalen Massenstroms oder
   - d) Beschränkungen oder Verbote des Einsatzes von Maschinen, Geräten und sonstigen mobilen technischen Einrichtungen mit hohen spezifischen Emissionen.
-(2) Abs. 1 Z 1 und Z 2 lit. c und d sind auf Anlagen, für die der Stand der Luftreinhaltetechnik in einem Gesetz oder in einer Verordnung, insbesondere gemäß § 82 Gewerbeordnung 1994, BGBl. Nr. 194, § 205 Berggesetz 1975, BGBl. Nr. 259, § 12 Luftreinhaltegesetz für Kesselanlagen, BGBl. Nr. 380/1988, § 29 Abs. 18 und 19 Abfallwirtschaftsgesetz, BGBl. Nr. 325/1990, sowie in einem Bescheid nach einem Verfahren gemäß §§ 79 ff. Gewerbeordnung 1994, § 203 Berggesetz 1975 und § 4 Abs. 14 Luftreinhaltegesetz für Kesselanlagen festgelegt ist, nicht anzuwenden.
+(2) Abs. 1 Z 1 und Z 2 lit. c und d sind auf Anlagen, für die der Stand der Luftreinhaltetechnik in einem Gesetz oder in einer Verordnung, insbesondere gemäß § 82 Gewerbeordnung 1994, BGBl. Nr. 194, § 205 Berggesetz 1975, BGBl. Nr. 259, § 12 Luftreinhaltegesetz für Kesselanlagen, BGBl. Nr. 380/1988, § 65 Abs. 1 Abfallwirtschaftsgesetz 2002, BGBl. I Nr. xx (Anm.: richtig: BGBl. I Nr. 102), sowie in einem Bescheid nach einem Verfahren gemäß §§ 79 ff. Gewerbeordnung 1994, § 203 Berggesetz 1975 und § 4 Abs. 14 Luftreinhaltegesetz für Kesselanlagen festgelegt ist, nicht anzuwenden.
 
 ## Art. 1 § 14
 <!-- {"label":"Art. 1 § 14","id":"NOR12140711","since":"1998-04-01"} -->
@@ -329,22 +329,22 @@ dienen. Weitere Ausnahmen sind erforderlichenfalls vom Landeshauptmann festzuleg
 (4) Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörde oder des Landeshauptmannes entscheidet der unabhängige Verwaltungssenat, sofern nicht nach den gemäß Abs. 1 für die Zuständigkeit anzuwendenden Verwaltungsvorschriften eine andere Rechtsmittelbehörde zuständig ist.
 
 ## Art. 1 § 18
-<!-- {"label":"Art. 1 § 18","id":"NOR12140715","since":"1998-04-01"} -->
+<!-- {"label":"Art. 1 § 18","id":"NOR40033001","since":"2002-11-02","amended_by":"BGBl. I Nr. 102/2002"} -->
 
 **Zusätzliche Genehmigungsvoraussetzungen im Sanierungsgebiet**
 § 18. (1) Im Sanierungsgebiet sind bei der Genehmigung von nach bundesrechtlichen Vorschriften genehmigungspflichtigen Anlagen die für diese Anlagen in Betracht kommenden Bestimmungen des Maßnahmenkatalogs (§ 10) anzuwenden. Die Genehmigungsvoraussetzungen des § 20 Abs. 2 und 3 sind einzuhalten.
-(2) Abs. 1 gilt nicht für Anlagen, die der Gewerbeordnung 1994, dem Luftreinhaltegesetz für Kesselanlagen, dem Berggesetz 1975 oder dem Abfallwirtschaftsgesetz unterliegen.
+(2) Abs. 1 gilt nicht für Anlagen, die der Gewerbeordnung 1994, dem Luftreinhaltegesetz für Kesselanlagen oder dem Berggesetz 1975 unterliegen.
 
 ## Art. 1 § 19
-<!-- {"label":"Art. 1 § 19","id":"NOR12140716","since":"1998-04-01"} -->
+<!-- {"label":"Art. 1 § 19","id":"NOR40033002","since":"2002-11-02"} -->
 
 **Sanierung**
 § 19. (1) Die Behörde hat dem Inhaber einer Anlage gemäß § 2 Abs. 10 Z 1, die nach einer Verordnung gemäß § 10 in einem Sanierungsgebiet liegt und von Anordnungen des Maßnahmenkatalogs betroffen ist, mit Bescheid aufzutragen, zur Erfüllung dieser Anordnungen innerhalb einer dem hiefür erforderlichen Zeitaufwand angemessenen Frist ein Sanierungskonzept für die Anlage vorzulegen.
 (2) Ist das Sanierungskonzept (Abs. 1) zur Erfüllung der im Maßnahmenkatalog festgelegten Anforderungen geeignet, ist es von der Behörde erforderlichenfalls unter Vorschreibung bestimmter geeigneter Auflagen zu genehmigen. Weiters sind die für eine Änderung der Anlage geltenden Bestimmungen der Verwaltungsvorschriften anzuwenden. In den Fällen des § 17 Abs. 2 ist die nach den Verwaltungsvorschriften zuständige Behörde zu hören. Gleichzeitig ist dem Inhaber der Anlage die Verwirklichung des genehmigten Konzepts innerhalb der sich aus dem Maßnahmenkatalog ergebenden Frist aufzutragen.
-(3) Abs. 1 und 2 gelten nicht für Anlagen, die der Gewerbeordnung 1994, dem Luftreinhaltegesetz für Kesselanlagen, dem Berggesetz 1975 oder dem Abfallwirtschaftsgesetz unterliegen.
+(3) Abs. 1 und 2 gelten nicht für Anlagen, die der Gewerbeordnung 1994, dem Luftreinhaltegesetz für Kesselanlagen oder dem Berggesetz 1975 unterliegen.
 
 ## Art. 1 § 20
-<!-- {"label":"Art. 1 § 20","id":"NOR40019221","since":"2001-07-07","amended_by":"BGBl. I Nr. 62/2001"} -->
+<!-- {"label":"Art. 1 § 20","id":"NOR40033003","since":"2002-11-02","amended_by":"BGBl. I Nr. 102/2002"} -->
 
 **6. Abschnitt**
 **Vorsorge, Berichtspflichten, Kontrolle**
@@ -352,16 +352,16 @@ dienen. Weitere Ausnahmen sind erforderlichenfalls vom Landeshauptmann festzuleg
 § 20. (1) Anlagen gemäß § 2 Abs. 10, die nach den anzuwendenden Verwaltungsvorschriften des Bundes einer Genehmigungspflicht unterliegen, bedürfen keiner gesonderten luftreinhalterechtlichen Genehmigung und es gelten die Bestimmungen der Abs. 2 und 3 als zusätzliche Genehmigungsvoraussetzungen. Sind im Zuge des Neubaus von Straßen oder Straßenabschnitten Schadstoffkonzentrationen auf Grund straßenbaulicher Maßnahmen zu erwarten, ist die Einhaltung der in den Anlagen 1 und 2 oder in einer Verordnung nach § 3 Abs. 3 festgelegten Immissionsgrenzwerte anzustreben.
 (2) Emissionen von Luftschadstoffen sind nach dem Stand der Technik (§ 71a Gewerbeordnung 1994) zu begrenzen.
 (3) Die Einhaltung der in den Anlagen 1 und 2 oder in einer Verordnung nach § 3 Abs. 3 festgelegten Immissionsgrenzwerte ist anzustreben.
-(4) Die Bestimmungen der Abs. 1 bis 3 gelten nicht für Anlagen, die der Gewerbeordnung 1994, dem Luftreinhaltegesetz für Kesselanlagen, dem Berggesetz 1975 oder dem Abfallwirtschaftsgesetz unterliegen.
+(4) Die Bestimmungen der Abs. 1 bis 3 gelten nicht für Anlagen, die der Gewerbeordnung 1994, dem Luftreinhaltegesetz für Kesselanlagen oder dem Berggesetz 1975 unterliegen.
 
 ## Art. 1 § 21
-<!-- {"label":"Art. 1 § 21","id":"NOR12140718","since":"1998-04-01"} -->
+<!-- {"label":"Art. 1 § 21","id":"NOR40033004","since":"2002-11-02","amended_by":"BGBl. I Nr. 102/2002"} -->
 
 **Genehmigungspflicht**
 § 21. (1) Anlagen gemäß § 2 Abs. 10 Z 1, die keiner bundesgesetzlichen Genehmigungspflicht unterliegen, jedoch geeignet sind, erhebliche Mengen an Luftschadstoffen zu emittieren, und unter eine Verordnung gemäß Abs. 2 fallen, bedürfen bei der Errichtung und Inbetriebnahme oder bei einer wesentlichen Änderung einer luftreinhalterechtlichen Genehmigung.
 (2) Der Bundesminister für Umwelt, Jugend und Familie kann mit Verordnung bestimmte Kategorien von Anlagen, die gemäß Abs. 1 genehmigungspflichtig sind, hinsichtlich ihrer Art, Produktionskapazität, thermischen Leistung oder Massenströme festlegen. Bei der Erlassung dieser Verordnung ist von den Grundsätzen des § 11 auszugehen. Bei Anlagen der Land- und Forstwirtschaft ist das Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft herzustellen.
 (3) Die Genehmigung gemäß Abs. 1 ist, erforderlichenfalls unter Vorschreibung bestimmter geeigneter Auflagen, zu erteilen, wenn die Voraussetzungen des § 20 Abs. 2 und 3 erfüllt sind.
-(4) Die Bestimmungen der Abs. 1 bis 3 gelten nicht für Anlagen, die der Gewerbeordnung 1994, dem Luftreinhaltegesetz für Kesselanlagen, dem Berggesetz 1975 oder dem Abfallwirtschaftsgesetz unterliegen.
+(4) Die Bestimmungen der Abs. 1 bis 3 gelten nicht für Anlagen, die der Gewerbeordnung 1994, dem Luftreinhaltegesetz für Kesselanlagen oder dem Berggesetz 1975 unterliegen.
 
 ## Art. 1 § 22
 <!-- {"label":"Art. 1 § 22","id":"NOR12140719","since":"1998-04-01"} -->
