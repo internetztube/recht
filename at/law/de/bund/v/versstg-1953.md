@@ -29,25 +29,25 @@ language_status: "official"
 - 2. wenn ein Gegenstand versichert ist, der zur Zeit der Begründung des Versicherungsverhältnisses im Inland gelegen war.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12042369","since":"1953-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR12056042","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-§ 2. Versicherungsverträge.
-(1) Als Versicherungsvertrag im Sinne dieses Gesetzes gilt auch eine Vereinbarung zwischen mehreren Personen oder Personenvereinigungen, solche Verluste oder Schäden gemeinsam zu tragen, die den Gegenstand einer Versicherung bilden können.
+**Versicherungsverträge**
+§ 2. (1) Als Versicherungsvertrag im Sinne dieses Gesetzes gilt auch eine Vereinbarung zwischen mehreren Personen oder Personenvereinigungen, solche Verluste oder Schäden gemeinsam zu tragen, die den Gegenstand einer Versicherung bilden können.
 (2) Als Versicherungsvertrag gilt nicht ein Vertrag, durch den der Versicherer sich verpflichtet, für den Versicherungsnehmer Bürgschaft oder sonstige Sicherheit zu leisten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12050945","since":"1990-07-01","amended_by":"BGBl. Nr. 281/1990"} -->
+<!-- {"label":"§ 3","id":"NOR12056043","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-§ 3. Versicherungsentgelt.
-(1) Versicherungsentgelt im Sinne dieses Gesetzes ist jede Leistung, die für die Begründung und zur Durchführung des Versicherungsverhältnisses an den Versicherer zu bewirken ist (Beispiele: Prämien, Beiträge, Vorbeiträge, Vorschüsse, Nachschüsse, Umlagen, außerdem Eintrittsgelder, Kosten für die Ausfertigung des Versicherungsscheines und sonstige Nebenkosten). Als Versicherungsentgelt gelten weiters Pensionskassenbeiträge an Pensionskassen im Sinne des Pensionskassengesetzes, ausgenommen die Überweisung des Deckungserfordernisses gemäß § 48 des Pensionskassengesetzes. Zum Versicherungsentgelt gehört nicht die Feuerschutzsteuer, die der Versicherer dem Versicherungsnehmer gesondert in Rechnung stellt, ferner nicht dasjenige, was zur Abgeltung einer Sonderleistung des Versicherers oder aus einem sonstigen in der Person des einzelnen Versicherungsnehmers liegenden Grund gezahlt wird (Beispiele: Kosten für die Ausstellung einer Ersatzurkunde, Mahnkosten).
+**Versicherungsentgelt**
+§ 3. (1) Versicherungsentgelt im Sinne dieses Gesetzes ist jede Leistung, die für die Begründung und zur Durchführung des Versicherungsverhältnisses an den Versicherer zu bewirken ist (Beispiele: Prämien, Beiträge, Vorbeiträge, Vorschüsse, Nachschüsse, Umlagen, außerdem Eintrittsgelder, Kosten für die Ausfertigung des Versicherungsscheines und sonstige Nebenkosten). Als Versicherungsentgelt gelten weiters Pensionskassenbeiträge an Pensionskassen im Sinne des Pensionskassengesetzes, ausgenommen die Überweisung des Deckungserfordernisses gemäß § 48 des Pensionskassengesetzes. Zum Versicherungsentgelt gehört nicht die Feuerschutzsteuer, die der Versicherer dem Versicherungsnehmer gesondert in Rechnung stellt, ferner nicht dasjenige, was zur Abgeltung einer Sonderleistung des Versicherers oder aus einem sonstigen in der Person des einzelnen Versicherungsnehmers liegenden Grund gezahlt wird (Beispiele: Kosten für die Ausstellung einer Ersatzurkunde, Mahnkosten).
 (2) Wird auf die Prämie ein Gewinnanteil verrechnet und nur der Unterschied zwischen Prämie und Gewinnanteil an den Versicherer gezahlt, so ist dieser Unterschiedsbetrag Versicherungsentgelt. Als Gewinnanteil gilt auch die Rückvergütung eines Teiles der Prämie für schadenfreien Verlauf (Bonus).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12055703","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 4","id":"NOR12056044","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-**§ 4. Ausnahmen von der Besteuerung.**
-(1) Von der Besteuerung ausgenommen ist die Zahlung des Versicherungsentgeltes
-(Anm.: Z 1 aufgehoben durch BGBl. Nr. 797/1996)
+**Ausnahmen von der Besteuerung**
+§ 4. (1) Von der Besteuerung ausgenommen ist die Zahlung des Versicherungsentgeltes
+- 1. (Anm.: aufgehoben durch BGBl. Nr. 797/1996)
   - 2. a) für Versicherungen, die nach den sozialversicherungsrechtlichen Vorschriften zu behandeln sind,
   - b) für Alters-, Invaliditäts-, Hinterbliebenen-, Unfall- und Krankenversicherungen, die bei Versorgungseinrichtungen der Kammern selbständig Erwerbstätiger sowie bei der Pharmazeutischen Gehaltskasse für Österreich eingegangen werden,
   - c) für Alters-, Invaliditäts-, Hinterbliebenen-, Unfall- und Krankenversicherungen, die bei von Gebietskörperschaften für ihre Bediensteten geschaffenen Versorgungseinrichtungen eingegangen werden, soweit auf Grund öffentlich-rechtlicher Vorschriften eine Verpflichtung zum Eingehen einer solchen Versicherung besteht;
@@ -81,10 +81,10 @@ language_status: "official"
 (4) Bei Wegfall der Voraussetzungen für die Ausnahme von der Besteuerung gemäß Abs. 3 tritt Steuerpflicht ein; hievon hat der Versicherungsnehmer den Versicherer unverzüglich in Kenntnis zu setzen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12054980","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 5","id":"NOR12056045","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-§ 5. Steuerberechnung.
-(1) Die Steuer wird für jede einzelne Versicherung berechnet. Die Bemessungsgrundlage ist
+**Steuerberechnung**
+§ 5. (1) Die Steuer wird für jede einzelne Versicherung berechnet. Die Bemessungsgrundlage ist
 - 1. regelmäßig das Versicherungsentgelt;
 - 2. bei der Hagelversicherung und bei der im Betrieb der Landwirtschaft oder Gärtnerei genommenen Versicherung von Glasdeckungen über Bodenerzeugnisse gegen Hagelschaden für jedes Versicherungsjahr die Versicherungssumme;
 - 3. bei Versicherungsverträgen, die gemäß § 59 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung abgeschlossen werden, neben dem Versicherungsentgelt
@@ -98,10 +98,10 @@ language_status: "official"
 (7) Bei der Berechnung der Steuer für die einzelne Versicherung sind die vom Versicherungsentgelt und von der Versicherungssumme zu berechnende Versicherungssteuer sowie die motorbezogene Versicherungssteuer jeweils auf einen vollen Schillingbetrag zu runden; hiebei werden Beträge von weniger als 50 Groschen abgerundet. Beträge ab einschließlich 50 Groschen aufgerundet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12055704","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 6","id":"NOR12056046","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-§ 6. Steuersatz.
-(1) Die Steuer beträgt:
+**Steuersatz**
+§ 6. (1) Die Steuer beträgt:
 - 1. bei der Lebens- und Invaliditätsversicherung (Kapital- und Rentenversicherungen aller Art) und bei ähnlichen Versicherungen:
   - a) 11 vH des Versicherungsentgeltes für Kapitalversicherungen einschließlich fondsgebundene Lebensversicherungen auf den Er- oder den Er- und Ablebensfall mit einer Höchstlaufzeit von weniger als zehn Jahren, wenn keine laufende, im wesentlichen gleichbleibende Prämienzahlung vereinbart ist,
   - b) 4 vH des Versicherungsentgeltes in allen übrigen Fällen,
@@ -137,20 +137,21 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 (5) Der Bundesminister für Finanzen kann aus allgemeinen handels- oder wirtschaftspolitischen Gründen Ausnahmen von der Bestimmung des Abs. 4 zulassen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12054982","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 7","id":"NOR12056047","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-§ 7. Steuerschuldner.
-(1) Steuerschuldner ist der Versicherungsnehmer. Für die Steuer haftet der Versicherer. Er hat die Steuer für Rechnung des Versicherungsnehmers zu entrichten. Ist die Steuerentrichtung einem zur Entgegennahme des Versicherungsentgeltes Bevollmächtigten übertragen, so haftet auch der Bevollmächtigte für die Steuer. Hat der Versicherer im Inland keinen Wohnsitz (Sitz), kann der Versicherungsnehmer unmittelbar in Anspruch genommen werden, wenn die Steuer vom Versicherer nicht dem Gesetz entsprechend entrichtet wurde.
+**Steuerschuldner**
+§ 7. (1) Steuerschuldner ist der Versicherungsnehmer. Für die Steuer haftet der Versicherer. Er hat die Steuer für Rechnung des Versicherungsnehmers zu entrichten. Ist die Steuerentrichtung einem zur Entgegennahme des Versicherungsentgeltes Bevollmächtigten übertragen, so haftet auch der Bevollmächtigte für die Steuer. Hat der Versicherer im Inland keinen Wohnsitz (Sitz), kann der Versicherungsnehmer unmittelbar in Anspruch genommen werden, wenn die Steuer vom Versicherer nicht dem Gesetz entsprechend entrichtet wurde.
 (1a) Versicherer mit Sitz in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum außerhalb Österreichs, die im Dienstleistungsverkehr (§ 14 Abs. 1 Versicherungsaufsichtsgesetz, BGBl. Nr. 569/1978, in der jeweils geltenden Fassung) Versicherungsverträge abschließen, für die die Zahlung des Versicherungsentgeltes der Steuer gemäß § 1 Abs. 2 unterliegt, sind verpflichtet, einen Bevollmächtigten (Fiskalvertreter), der auch Zustellungsbevollmächtigter sein muß, zu beauftragen und dem für die Erhebung der Abgabe zuständigen Finanzamt bekanntzugeben. Der Fiskalvertreter hat die abgabenrechtlichen Pflichten zu erfüllen, die dem von ihm Vertretenen obliegen. Er ist befugt, die dem Versicherer zustehenden Rechte wahrzunehmen. Als Fiskalvertreter können nur Wirtschaftstreuhänder, Rechtsanwälte und Notare mit Wohnsitz oder Sitz im Inland sowie inländische Versicherungsunternehmen (§ 1 Abs. 1 Versicherungsaufsichtsgesetz, BGBl. Nr. 569/1978, in der jeweils geltenden Fassung) bestellt werden. Der Versicherer ist verpflichtet, dem Fiskalvertreter den Abschluß von Versicherungsverträgen gemäß dem ersten Satz unter Angabe aller für die Erhebung der Versicherungssteuer bedeutsamen Umstände unverzüglich bekanntzugeben.
 (2) Hat der Versicherer in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum keinen Wohnsitz (Sitz), ist aber ein Bevollmächtigter zur Entgegennahme des Versicherungsentgeltes bestellt, so haftet auch dieser für die Steuer. In diesem Fall hat der Bevollmächtigte die Steuer für Rechnung des Versicherungsnehmers zu entrichten.
 (3) Hat der Versicherer in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum weder seinen Wohnsitz (Sitz) noch einen Bevollmächtigten zur Entgegennahme des Versicherungsentgeltes, so hat der Versicherungsnehmer die Steuer zu entrichten.
 (4) Im Verhältnis zwischen dem Versicherer und dem Versicherungsnehmer gilt die Steuer als Teil des Versicherungsentgeltes, insbesondere soweit es sich um dessen Einziehung und Geltendmachung im Rechtsweg handelt. Zahlungen des Versicherungsnehmers auf das Versicherungsentgelt gelten als verhältnismäßig auf die Steuer und die dem Versicherer sonst zustehenden Forderungen (§ 3 Abs. 1) geleistet. Der Versicherungsnehmer hat die motorbezogene Versicherungssteuer entsprechend der für das Versicherungsentgelt vereinbarten Zahlungsweise an den Versicherer zu zahlen. Für vom Versicherungsnehmer nicht vollständig gezahlte motorbezogene Versicherungssteuer besteht keine Haftung des Versicherers (§ 7 Abs. 1) oder des Bevollmächtigten (§ 7 Abs. 1 und 2), wenn dieser die ihm zumutbaren Schritte zur Geltendmachung seines Anspruches unternommen hat.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12054983","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 8","id":"NOR12056048","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
 **Steuererhebung**
-§ 8. (1) Der Versicherer (§ 7 Abs. 1) oder der Bevollmächtigte (§ 7 Abs. 1 und 2) hat spätestens am zwanzigsten Tag (Fälligkeitstag) des auf ein Kalendervierteljahr (Anmeldungszeitraum) folgenden Kalendermonates die Steuer für den Anmeldungszeitraum nach den Prämieneinnahmen selbst zu berechnen. Stehen die Prämieneinnahmen der Höhe nach noch nicht fest, so ist die Steuer nach dem wahrscheinlichen Prämienverlauf zu berechnen. Weicht die zeitgerecht entrichtete Abgabe von der auf die tatsächlichen Einnahmen entfallenden Abgabe um nicht mehr als ein Prozent ab, so bleibt diese Differenz für die Verpflichtung zur Entrichtung eines Säumniszuschlages außer Betracht. Die Steuer ist spätestens am Fälligkeitstag zu entrichten.
+§ 8. (1) Der Versicherer (§ 7 Abs. 1) oder der Bevollmächtigte (§ 7 Abs. 1 und 2) hat spätestens am 15. Tag (Fälligkeitstag) des auf einen Kalendermonat (Anmeldungszeitraum) zweitfolgenden Kalendermonates die Steuer für den Anmeldungszeitraum nach den Prämieneinnahmen selbst zu berechnen. Stehen die Prämieneinnahmen der Höhe nach noch nicht fest, so ist die Steuer nach dem wahrscheinlichen Prämienverlauf zu berechnen. Weicht die zeitgerecht entrichtete Abgabe von der auf die tatsächlichen Einnahmen entfallenden Abgabe um nicht mehr als ein Prozent ab, so bleibt diese Differenz für die Verpflichtung zur Entrichtung eines Säumniszuschlages außer Betracht. Die Steuer ist spätestens am Fälligkeitstag zu entrichten.
+(1a) Der Versicherer (§ 7 Abs. 1) oder der Bevollmächtigte (§ 7 Abs. 1 und 2) hat spätestens am 15. Dezember (Fälligkeitstag) eines jeden Kalenderjahres eine Sondervorauszahlung in Höhe von einem Zwölftel der Summe der selbstberechneten und der Abgabenbehörde bekanntgegebenen zuzüglich der mit Haftungsbescheid geltend gemachten Steuerbeträge der letzten zwölf, dem Anmeldungszeitraum November unmittelbar vorangegangenen Anmeldungszeiträume selbst zu berechnen und zu entrichten. Die Sondervorauszahlung ist auf die Steuerschuld für den Anmeldungszeitraum November des laufenden Kalenderjahres (Fälligkeitstag 15. Jänner des folgenden Kalenderjahres) anzurechnen. Die Verpflichtung zur Entrichtung der Sondervorauszahlung entfällt, wenn die Steuer für den Anmeldungszeitraum November spätestens am darauf folgenden 15. Dezember selbst berechnet und bis zu diesem Tag in der selbstberechneten Höhe entrichtet wird.
 (2) Der Versicherer (§ 7 Abs. 1) oder der Bevollmächtigte (§ 7 Abs. 1 und 2) hat bis zum 30. April eine Jahressteuererklärung für das abgelaufene Kalenderjahr beim Finanzamt einzureichen.
 (3) Ist der Versicherungsnehmer zur Entrichtung der Steuer verpflichtet (§ 7 Abs. 3), so hat er spätestens am zehnten Tag (Fälligkeitstag) des auf einen Kalendermonat folgenden Kalendermonates, in dem das Versicherungsentgelt entrichtet worden ist, eine Steuererklärung beim Finanzamt einzureichen, in welcher er die Steuer selbst zu berechnen hat; die Steuer ist spätestens am Fälligkeitstag zu entrichten.
 (4) Eine nach § 201 BAO festgesetzte oder gemäß § 202 BAO geltend gemachte Steuer hat den in Abs. 1 oder 3 genannten Fälligkeitstag.
@@ -158,10 +159,10 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 (6) Der Versicherer (§ 7 Abs. 1) oder der Bevollmächtigte (§ 7 Abs. 1 und 2) ist verpflichtet, zur Feststellung der Steuer und der Grundlage ihrer Berechnung im Inland Aufzeichungen zu führen. Diese müssen alle Angaben enthalten, die für die Berechnung der Steuer von Bedeutung sind. Ausländische Versicherer, die im Inland gelegene Risken versichern (§ 1 Abs. 2 und 3), haben auf Anforderung dem Finanzamt für Gebühren und Verkehrsteuern in Wien ein vollständiges Verzeichnis dieser Versicherungsverhältnisse mit allen Angaben, die für die Berechnung der Steuer von Bedeutung sind, zu übermitteln. Diese Verpflichtung besteht auch dann, wenn der Versicherer die Voraussetzungen für die Steuerpflicht oder für die Steuerentrichtung nicht für gegeben hält.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12042374","since":"1953-09-01"} -->
+<!-- {"label":"§ 9","id":"NOR12056049","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-§ 9. Erstattung der Steuer.
-(1) Wird das Versicherungsentgelt ganz oder zum Teil zurückgezahlt, weil die Versicherung vorzeitig aufhört oder das Versicherungsentgelt oder die Versicherungssumme herabgesetzt worden ist, so wird die Steuer auf Antrag insoweit erstattet, als sie bei Berücksichtigung dieser Umstände nicht zu erheben gewesen wäre.
+**Erstattung der Steuer**
+§ 9. (1) Wird das Versicherungsentgelt ganz oder zum Teil zurückgezahlt, weil die Versicherung vorzeitig aufhört oder das Versicherungsentgelt oder die Versicherungssumme herabgesetzt worden ist, so wird die Steuer auf Antrag insoweit erstattet, als sie bei Berücksichtigung dieser Umstände nicht zu erheben gewesen wäre.
 (2) Die Steuer wird nicht erstattet:
 - 1. bei Erstattung der Prämienreserve im Falle des § 176 des Gesetzes über den Versicherungsvertrag;
 - 2. in sonstigen Fällen der Erstattung von Prämienreserve;
@@ -169,23 +170,23 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 (3) Ist bei der Zahlung eines Versicherungsentgeltes für eine Rentenversicherung der Versicherungsnehmer über 60 Jahre alt oder erwerbsunfähig oder nicht nur vorübergehend verhindert, seinen Lebensunterhalt durch eigenen Erwerb zu bestreiten, so wird die Steuer für dieses Versicherungsentgelt auf Antrag erstattet, wenn die versicherte Jahresrente den Betrag von 4800 S nicht übersteigt. Die Erstattung ist ausgeschlossen, wenn der Versicherungsnehmer bei demselben Versicherer mehrere Rentenversicherungen abgeschlossen hat und der Gesamtbetrag der versicherten Jahresrenten 4800 S übersteigt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12042375","since":"1953-09-01"} -->
+<!-- {"label":"§ 10","id":"NOR12056050","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-§ 10. Steueraufsicht.
-(1) Die Versicherer und solche Personen, die gewerbsmäßig Versicherungen vermitteln oder ermächtigt sind, für den Versicherer Zahlungen entgegenzunehmen, unterliegen der Steueraufsicht.
+**Steueraufsicht**
+§ 10. (1) Die Versicherer und solche Personen, die gewerbsmäßig Versicherungen vermitteln oder ermächtigt sind, für den Versicherer Zahlungen entgegenzunehmen, unterliegen der Steueraufsicht.
 (2) Der Steueraufsicht unterliegen auch diejenigen Personen und Personenvereinigungen, die Versicherungsverträge im Sinne des § 2 Abs. 1 geschlossen haben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12042376","since":"1953-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR12056051","since":"1997-11-29"} -->
 
-§ 11. Gebührenpflicht der Versicherungsurkunden.
-Versicherungsscheine, die von inländischen oder von den zum Geschäftsbetrieb im Inlande zugelassenen ausländischen Versicherern ausgestellt werden, unterliegen nicht der im Gebührengesetz in seiner jeweils geltenden Fassung für Versicherungsscheine festgesetzten Gebühr.
+**Gebührenpflicht der Versicherungsurkunden**
+§ 11. Versicherungsscheine, die von inländischen oder von den zum Geschäftsbetrieb im Inlande zugelassenen ausländischen Versicherern ausgestellt werden, unterliegen nicht der im Gebührengesetz in seiner jeweils geltenden Fassung für Versicherungsscheine festgesetzten Gebühr.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12055705","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 12","id":"NOR12056052","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-§ 12. Vollziehung und Aufhebung bisher geltender Rechtsvorschriften.
-(1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+**Vollziehung und Aufhebung bisher geltender Rechtsvorschriften**
+§ 12. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Versicherungsteuergesetz vom 9. Juli 1937, Deutsches RGBl. I S. 793, in der Fassung der Verordnung zur Änderung des Versicherungsteuergesetzes vom 31. August 1944, Deutsches RGBl. I S. 208, der Verkehrsteuernovelle 1948, BGBl. Nr. 57/1948, und der Versicherungsteuernovelle 1952, BGBl. Nr. 109/1952, außer Kraft.
 (3) 1. Der § 8 in der Fassung des Bundesgesetzes BGBl. Nr. 449/1992 ist ab dem 1. Jänner 1993 anzuwenden.
 - 2. Die §§ 4 Abs. 3; 5 Abs. 1, 5 und 6; 6 Abs. 3 bis 5; 7 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 449/1992, unter Berücksichtigung der durch das Bundesgesetz BGBl. Nr. 254/1993 getroffenen Änderung (§ 6 Abs. 3 Z 1 lit. b), sowie § 6 Abs. 3 Z 8 in der Fassung des Bundesgesetzes BGBl. Nr. 254/1993, sind hinsichtlich der motorbezogenen Versicherungssteuer auf alle Zahlungen von Versicherungsentgelten anzuwenden, die nach dem 30. April 1993 fällig werden.
@@ -202,6 +203,8 @@ Versicherungsscheine, die von inländischen oder von den zum Geschäftsbetrieb i
   - c) haftpflichtversicherte Kraftfahrzeuge mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen der in § 59 Abs. 2 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung angeführten Fahrzeugbesitzer,
 die vor dem 1. Jänner 1997 fällig geworden sind, sind die Bestimmungen über die motorbezogene Versicherungssteuer in der am 1. Jänner 1997 geltenden Fassung auch dann und soweit anzuwenden, als die Zahlung des Versicherungsentgeltes Versicherungszeiträume betrifft, die nach dem 31. Dezember 1996 liegen. Der Versicherungsnehmer hat die auf diese Versicherungszeiträume entfallende motorbezogene Versicherungssteuer bei Aufforderung an den Versicherer zu bezahlen. Die §§ 38 und 39 Versicherungsvertragsgesetz, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung gelten entsprechend. Die Aufforderung hat so rechtzeitig zu ergehen, daß die Versicherungssteuer vom Versicherungsnehmer bis 25. März 1997 entrichtet werden kann. Der Versicherer haftet für die auf diese Versicherungszeiträume entfallende motorbezogene Versicherungssteuer; die Haftung entfällt, wenn der Versicherer gemäß § 38 Versicherungsvertragsgesetz, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung vom Versicherungsvertrag zurückgetreten ist oder dem Versicherungsnehmer eine Zahlungsfrist im Sinne des § 39 Abs. 1 Versicherungsvertragsgesetz bestimmt hat.
 - 11. § 4 Abs. 1 Z 1 in der Fassung vor dem Bundesgesetz BGBl. Nr. 797/1996 ist auf die Zahlung von Versicherungsentgelten für Versicherungsverträge anzuwenden, die vor dem 1. Jänner 1997 abgeschlossen wurden. § 6 Abs. 1 Z 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 ist auf die Zahlung von Versicherungsentgelten anzuwenden, die nach dem 31. Mai 1996 fällig wurden. § 6 Abs. 1a erster Satz ist auf Versicherungsverträge anzuwenden, die nach dem 31. Oktober 1996 abgeschlossen worden sind; § 6 Abs. 1a zweiter und dritter Satz ist auf die Zahlung von Versicherungsentgelten anzuwenden, die nach dem 31. Oktober 1996 erfolgen.
+- 12. § 8 Abs. 1 erster Satz in der Fassung vor dem Bundesgesetz
+BGBl. I Nr. 130/1997 ist letztmalig auf Versicherungsentgelte anzuwenden, die vor dem 1. Jänner 1998 vereinnahmt werden. § 8 Abs. 1a ist erstmalig auf Anmeldungszeiträume anzuwenden, die nach dem 31. Oktober 1999 beginnen.
 (4) Die §§ 1, 6 Abs. 4 und 5, 7 Abs. 1 bis 3, 8 Abs. 6 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten unter Berücksichtigung der im § 6 Abs. 4 durch das Bundesgesetz BGBl. Nr. 818/1993 getroffenen Änderung gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
