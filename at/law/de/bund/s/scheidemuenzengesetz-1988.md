@@ -161,7 +161,7 @@ die Anwendung der für Goldmünzen bestehenden devisenrechtlichen Bestimmungen a
 § 18. Der Bundesminister für Finanzen hat auf Antrag festzustellen, ob eine Verwechslungsgefahr im Sinne des § 17 Abs. 1 Z 3 besteht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12050037","since":"1989-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR12051533","since":"1992-01-11","amended_by":"BGBl. Nr. 22/1992"} -->
 
 **Übergangs- und Schlußbestimmungen**
 § 19. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1989 in Kraft.
@@ -170,6 +170,7 @@ die Anwendung der für Goldmünzen bestehenden devisenrechtlichen Bestimmungen a
 - 1. Das Bundesgesetz über die Ausprägung und Ausgabe von Scheidemünzen, BGBl. Nr. 178/1963 (Scheidemünzengesetz 1963) in der Fassung der Bundesgesetze BGBl. Nr. 154/1967, 276/1969, 331/1970, 115/1973, 773/1974, 118/1980 und 264/1988;
 - 2. das Bundesgesetz, BGBl. Nr. 303/1976, über die Ausprägung von Goldmünzen (Bundesgoldmünzengesetz 1976);
 - 3. das Bundesgesetz, BGBl. Nr. 133/1964, über die Ausprägung von Goldmünzen (Goldmünzengesetz).
+(4) Die §§ 11 Abs. 2 und 21 in der Fassung des Bundesgesetzes BGBl. Nr. 22/1992 treten mit 1. Jänner 1989 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12050039","since":"1989-01-01"} -->
