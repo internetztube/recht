@@ -39,7 +39,7 @@ genannten Organe oder Funktionäre,
 wenn das Erwerbseinkommen die jeweils geltende Geringfügigkeitsgrenze gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, übersteigt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40020545","since":"2001-01-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40020841","since":"2002-01-01","amended_by":"BGBl. I Nr. 86/2001"} -->
 
 **2. Abschnitt**
 **Zusammentreffen von Pension und Erwerbseinkommen**
@@ -74,11 +74,11 @@ von allen weiteren Beträgen ........................... 50%.
 (3) Mit Ablauf des Monates, in dem die Pensionistin oder der Pensionist sein 65. Lebensjahr vollendet, wandelt sich der Anspruch auf Teilpension wieder in einen Anspruch auf Vollpension.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12112857","since":"2001-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40014025","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Berechnung der Pension und des Erwerbseinkommens**
 § 3. (1) Beträge, die für einen größeren Zeitraum als den Kalendermonat gebühren (zB Sonderzahlungen), zählen nicht zur Vollpension.
-(2) Als Erwerbseinkommen aus selbständiger Erwerbstätigkeit gilt für jeden Kalendermonat ein Zwölftel des im selben Kalenderjahr aus dieser Tätigkeit erzielten Einkommens. Solange das Jahreseinkommen nicht feststeht, ist vorläufig das letzte feststehende Erwerbseinkommen heranzuziehen. Wird eine selbständige Erwerbstätigkeit neu aufgenommen, so ist der Berechnung der Teilpension vorläufig ein monatliches Erwerbseinkommen von 10 000 S zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit ausübt, nicht glaubhaft macht, daß im betreffenden Kalenderjahr voraussichtlich kein Einkommen aus der selbständigen Erwerbstätigkeit erzielt werden wird.
+(2) Als Erwerbseinkommen aus selbständiger Erwerbstätigkeit gilt für jeden Kalendermonat ein Zwölftel des im selben Kalenderjahr aus dieser Tätigkeit erzielten Einkommens. Solange das Jahreseinkommen nicht feststeht, ist vorläufig das letzte feststehende Erwerbseinkommen heranzuziehen. Wird eine selbständige Erwerbstätigkeit neu aufgenommen, so ist der Berechnung der Teilpension vorläufig ein monatliches Erwerbseinkommen von 726,7 Euro zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit ausübt, nicht glaubhaft macht, daß im betreffenden Kalenderjahr voraussichtlich kein Einkommen aus der selbständigen Erwerbstätigkeit erzielt werden wird.
 (3) Als Einkommen aus unselbständiger Erwerbstätigkeit gilt das aus dieser Tätigkeit gebührende Entgelt. Bezüge, die für einen größeren Zeitraum als den Kalendermonat gebühren (zB Weihnachts- und Urlaubsgeld, Sonderzahlungen, Belohnungen), zählen nicht zum Einkommen.
 
 ## § 4
