@@ -13,20 +13,20 @@ language_status: "official"
 # Agrarverfahrensgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12064429","since":"1994-01-01","amended_by":"BGBl. Nr. 901/1993"} -->
+<!-- {"label":"§ 1","id":"NOR12066880","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
 **Abschnitt I.**
 Allgemeine Bestimmungen für das Verfahren der Agrarbehörden.
 **Anwendung des Allgemeinen Verwaltungsverfahrensgesetzes.**
 § 1. (1) Im Verfahren in den Angelegenheiten der Bodenreform vor den Agrarbehörden (Agrarbezirksbehörden, Ämter der Landesregierungen, Agrarsenate) gilt, soweit im folgenden nichts anderes bestimmt ist, das Allgemeine Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, mit Ausnahme der §§ 64a und 78.
-(2) Im Berufungsverfahren in Verwaltungsstrafsachen vor den Agrarbehörden gilt der 5. Abschnitt des II. Teils des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, mit Ausnahme des § 51 Abs. 1 und der §§ 51b und 51c.
+(2) Im Berufungsverfahren in Verwaltungsstrafsachen vor den Agrarbehörden gilt der 5. Abschnitt des II. Teils des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, mit Ausnahme des §§ 51 Abs. 1 und 51c.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12064430","since":"1994-01-01","amended_by":"BGBl. Nr. 901/1993"} -->
+<!-- {"label":"§ 2","id":"NOR12066881","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
 
 **Behörden.**
 § 2. (1) Behörden im Sinne dieses Bundesgesetzes sind die im § 1 bezeichneten Behörden.
-(2) Im Verhältnisse zu den Agrarbezirksbehörden und dem Amt der Landesregierung ist der Landes-Agrarsenat, im Verhältnisse zu den Landes-Agrarsenaten der Oberste Agrarsenat die sachlich in Betracht kommende Oberbehörde im Sinne des AVG. 1950.
+(2) Im Verhältnisse zu den Agrarbezirksbehörden und dem Amt der Landesregierung ist der Landes-Agrarsenat, im Verhältnisse zu den Landes-Agrarsenaten der Oberste Agrarsenat die sachlich in Betracht kommende Oberbehörde im Sinne des AVG.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12058510","since":"1950-09-01"} -->
@@ -83,16 +83,16 @@ unterworfenen Grundstückes kann von der Behörde aufgetragen werden, innerhalb 
 (3) Für die Geldausgleichungen und die Kosten der Kennzeichnung der Grenzen und der gemeinsamen Anlagen und Maßnahmen gelten die Verwaltungsvorschriften.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12064435","since":"1994-01-01","amended_by":"BGBl. Nr. 901/1993"} -->
+<!-- {"label":"§ 9","id":"NOR12066882","since":"1999-01-01"} -->
 
 **Abschnitt II.**
-Besondere Bestimmungen für das Verfahren vor den Agrarsenaten.
+**Besondere Bestimmungen für das Verfahren vor den Agrarsenaten.**
 **Zuziehung der Parteien.**
 § 9. (1) Die Agrarsenate entscheiden nach öffentlicher mündlicher Verhandlung unter Zuziehung der Parteien.
 (2) Von der Zuziehung der Parteien kann jedoch abgesehen werden:
-- a) wenn Parteienanträgen stattgegeben wird, welchen nicht andere Parteienanträge entgegenstehen, sofern dadurch die Rechte dritter Personen nicht berührt werden;
-- b) wenn das Parteienbegehren wegen offenbarer Unzulässigkeit, Unzuständigkeit oder wegen Versäumung der gesetzlichen Frist zurückzuweisen ist;
-- c) wenn der Bescheid gemäß § 66 Abs. 2 AVG behoben und die Angelegenheit zur neuerlichen Verhandlung und Erlassung eines neuen Bescheides an die Behörde unterer Instanz verwiesen wird.
+- 1. wenn Parteienanträgen stattgegeben wird, welchen nicht andere Parteienanträge entgegenstehen, sofern dadurch die Rechte dritter Personen nicht berührt werden;
+- 2. wenn das Parteienbegehren wegen offenbarer Unzulässigkeit, Unzuständigkeit oder wegen Versäumung der gesetzlichen Frist zurückzuweisen ist;
+- 3. wenn der Bescheid gemäß § 66 Abs. 2 AVG behoben und die Angelegenheit zur neuerlichen Verhandlung und Erlassung eines neuen Bescheides an die Behörde unterer Instanz zurückverwiesen wird.
 (3) Sind Parteien einer Verhandlung zuzuziehen, so hat sie der Vorsitzende des Agrarsenates von der Anberaumung der Verhandlung mit dem Beifügen zu verständigen, daß es ihnen freisteht, ihre Angelegenheit vor dem Senate mündlich selbst zu vertreten oder durch einen ausgewiesenen Bevollmächtigten vertreten zu lassen, daß aber das Ausbleiben der Parteien oder ihrer Vertreter der Verhandlung und Entscheidung nicht im Wege steht. Wenn jedoch die Zahl der Beteiligten, deren Rechtsinteressen bei der mündlichen Verhandlung gleichgerichtet sind, mehr als fünf beträgt, kann der Vorsitzende des Senates in der Verständigung anordnen, daß für diese Gruppe von Beteiligten nicht mehr als fünf Vertreter erscheinen dürfen. Die hiezu von den Beteiligten abzuordnenden Vertreter sind auf Grund einer von jenen zu treffenden Vereinbarung dem Vorsitzenden vor der mündlichen Verhandlung bekanntzugeben; andere Vertreter für diese Gruppe sind nur zuzulassen, wenn ein besonderes Interesse hiefür glaubhaft gemacht wird.
 (4) Die Anberaumung der Verhandlung und die Verständigung der Parteien hat unmittelbar durch den Vorsitzenden des Senates oder seinen Stellvertreter derart zu erfolgen, daß zwischen der Zustellung der Verständigung und der Verhandlung ein Zeitraum von zwei Wochen liegt. In dringenden Fällen kann diese Frist bis auf fünf Tage abgekürzt werden.
 (5) (Anm.: aufgehoben durch BGBl. Nr. 901/1993)
