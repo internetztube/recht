@@ -3092,10 +3092,22 @@ Gemeinschaftliche Rechte der Theilhaber.
 
 § 849. Was bisher von der Gemeinschaft überhaupt bestimmt worden ist, läßt sich auch auf die einer Familie, als einer Gemeinschaft, zustehenden Rechte und Sachen, z. B. Stiftungen, Fideicommisse u. dgl. anwenden.
 
+## § 850
+<!-- {"label":"§ 850","id":"NOR12018574","since":"1915-07-25","amended_by":"RGBl. Nr. 208/1915"} -->
+
+**Erneuerung und Berichtigung der Grenzen**
+§ 850. Wenn die Grenzzeichen zwischen zwei Grundstücken durch was immer für Umstände so verletzt worden sind, daß sie ganz unkenntlich werden könnten, oder wenn die Grenzen wirklich unkennbar oder streitig sind, so hat jeder der Nachbarn das Recht, die gerichtliche Erneuerung oder Berichtigung der Grenze zu verlangen. Zu diesem Behufe sind die Nachbarn zu einer Verhandlung im Verfahren außer Streitsachen mit dem Bedeuten zu laden, daß trotz Ausbleibens des Geladenen die Grenze festgesetzt und vermarkt werden wird.
+
 ## § 852
 <!-- {"label":"§ 852","id":"NOR12018576","since":"1812-08-01"} -->
 
 § 852. Die wichtigsten Behelfe bey einer Gränzberichtigung sind: die Ausmessung und Beschreibung, oder auch die Abzeichnung des streitigen Grundes; dann, die sich darauf beziehenden öffentlichen Bücher und andere Urkunden; endlich, die Aussagen sachkündiger Zeugen, und das von Sachverständigen nach vorgenommenem Augenscheine gegebene Gutachten.
+
+## § 853
+<!-- {"label":"§ 853","id":"NOR12018577","since":"1915-07-25","amended_by":"RGBl. Nr. 208/1915"} -->
+
+§ 853. (1) Die Kosten des Verfahrens sind von den Nachbarn nach Maß ihrer Grenzlinien zu bestreiten. Der Antragsteller hat die Kosten des Verfahrens zu tragen, wenn sich aus der Verhandlung ergibt, daß die Grenzerneuerung oder Grenzberichtigung nicht notwendig war, weil die Grenze nicht bestritten oder hinlänglich kenntlich gewesen ist, oder weil die anderen Beteiligten zur außergerichtlichen Vermarkung bereit waren. Die Kosten einer Vertretung hat der Vertretene selbst zu tragen.
+(2) Wenn das Verfahren durch Störung des ruhigen Besitzes veranlaßt wurde, kann das Gericht die Kosten ganz oder teilweise der Partei auferlegen, die den Streit veranlaßt hat.
 
 ## § 854
 <!-- {"label":"§ 854","id":"NOR12019264","since":"1812-01-01"} -->
