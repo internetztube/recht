@@ -79,17 +79,17 @@ Zahl der Bundesministerien
 (BGBl. Nr. 617/1983, Art. I Z 2)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40005064","since":"2000-04-01","amended_by":"BGBl. I Nr. 16/2000"} -->
+<!-- {"label":"§ 7","id":"NOR40020059","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Abschnitt III
 Einrichtung der Bundesministerien
 1. Geschäftseinteilung
 § 7. (1) Die Bundesministerien gliedern sich in Sektionen, diese wieder in Abteilungen. Alle zum Wirkungsbereich eines Bundesministeriums gehörenden Geschäfte sind unter Bedachtnahme auf ihre Bedeutung und ihren Umfang nach Gegenstand und sachlichem Zusammenhang auf die einzelnen Sektionen und Abteilungen aufzuteilen. Dabei ist insbesondere darauf zu achten, daß zur Besorgung von Geschäften, die sachlich eine Einheit darstellen, stets nur eine einzige Sektion und eine einzige Abteilung führend zuständig sind. Geschäfte, die regelmäßig nur in einem geringen Umfang anfallen, sind mit sachverwandten Aufgaben zusammenzufassen und einer Abteilung zur gemeinsamen Besorgung zuzuweisen.
 (2) Mehrere Abteilungen können zu einer Gruppe zusammengefaßt werden, wenn dies im Interesse des besseren Zusammenwirkens notwendig ist. Eine Abteilung kann in Referate untergliedert werden.
-(3) Unbeschadet der Abs. 1 und 2 können zur zusammenfassenden Behandlung aller zum Wirkungsbereich des Bundesministeriums gehörenden Geschäfte, insbesondere von Geschäften, die den Wirkungsbereich zweier oder mehrerer Sektionen berühren, sowie zur Beratung und Unterstützung des Bundesministers bei den ihm obliegenden Entscheidungen auf dem Gebiet der allgemeinen Regierungspolitik sonstige organisatorische Einrichtungen geschaffen werden.
+(3) Unbeschadet der Abs. 1 und 2 können zur zusammenfassenden Behandlung aller zum Wirkungsbereich des Bundesministeriums gehörenden Geschäfte, insbesondere von Geschäften, die den Wirkungsbereich zweier oder mehrerer Sektionen berühren, sowie zur Beratung und Unterstützung des Bundesministers bei den ihm obliegenden Entscheidungen auf dem Gebiet der allgemeinen Regierungspolitik sonstige organisatorische Einrichtungen, auch in Form von Gruppen oder Abteilungen, geschaffen werden.
 (4) Die Abs. 1 und 2 stehen auch der Schaffung von Einrichtungen nicht entgegen, die für den Bereich eines ganzen Bundesministeriums oder eines Teiles eines solchen zur inneren Revision der Verwaltung und zur Sicherstellung einer gesetzmäßigen Vollziehung sowie einer sparsamen und zweckmäßigen Gebarung geschaffen werden.
 (5) Für die Besorgung von Geschäften in Angelegenheiten, in denen der Bund als Träger von Privatrechten tätig wird, kann eine von den Abs. 1 und 2 abweichende Organisation vorgesehen werden, soweit dadurch diese Aufgaben zweckmäßiger, wirtschaftlicher und sparsamer erfüllt werden.
-(6) Die Abs. 1 und 2 stehen der Einrichtung von Behördenbibliotheken und Registraturen, von Buchhaltungen sowie von Ein- und Abgangs-, Kanzlei-, Schreib- und sonstigen Hilfsstellen für den Bereich mehrerer Bundesministerien nicht entgegen. In diesem Fall haben die mit der Leitung dieser Bundesministerien betrauten Bundesminister, unbeschadet der Zuständigkeit jedes dieser Bundesministerien zur Ausübung der Fachaufsicht (Z 8 des Teiles 1 der Anlage), für die Angelegenheiten ihres Wirkungsbereiches durch Verordnung zu bestimmen, welches dieser Bundesministerien die in den Z 3 bis 7 und 9 bis 13 sowie in Z 16 des Teiles 1 der Anlage genannten Geschäfte hinsichtlich dieser Einrichtungen oder Stellen wahrnimmt.
+(6) Die Abs. 1 und 2 stehen der Einrichtung von Behördenbibliotheken und Registraturen, von Buchhandlungen, von Ein- und Abgangs-, Kanzlei-, Schreib- und sonstigen Hilfsstellen sowie von anderen Organisationseinheiten, die für mehrere Bundesministerien Dienstleistungen erbringen, für den Bereich mehrerer Bundesministerien nicht entgegen. In diesem Fall haben die mit der Leitung dieser Bundesministerien betrauten Bundesminister, unbeschadet der Zuständigkeit jedes dieser Bundesministerien zur Ausübung der Fachaufsicht (Z 8 des Teiles 1 der Anlage), für die Angelegenheiten ihres Wirkungsbereiches durch Verordnung zu bestimmen, welches dieser Bundesministerien die in den Z 3 bis 7 und 9 bis 13 sowie in Z 16 des Teiles 1 der Anlage genannten Geschäfte hinsichtlich dieser Einrichtungen oder Stellen wahrnimmt.
 (7) Auf die Einrichtung der Buchhaltungen der Bundesministerien sind das Bundeshaushaltsgesetz, BGBl. Nr. 213/1986, und die auf Grund dessen erlassenen Verordnungen anzuwenden.
 (8) Die Zahl der Sektionen und Abteilungen sowie allenfalls die Einrichtung von Gruppen, Referaten und von Einrichtungen gemäß den Abs. 3 bis 6 und die Aufteilung der Geschäfte auf sie ist in der Geschäftseinteilung jedes Bundesministeriums festzusetzen. Die Geschäftseinteilung ist vom Bundesminister für das von ihm geleitete Bundesministerium zu erlassen und zur öffentlichen Einsicht aufzulegen, wobei die Zuteilung der Bediensteten zu den Sektionen, Gruppen, Abteilungen und Referaten mindestens einmal jährlich auszuweisen ist.
 (9) Der Bundesminister für Inneres kann für die in seinem Bereich bestehende Generaldirektion für die öffentliche Sicherheit (§ 6 Abs. 1 des Sicherheitspolizeigesetzes, BGBl. Nr. 566/1991) insoweit Ausnahmen von den Abs. 1 bis 4 verfügen, als dies zur wirkungsvollen Erfüllung der Aufgaben der Generaldirektion für die öffentliche Sicherheit auf dem Gebiet der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit notwendig ist.
@@ -105,10 +105,10 @@ Einrichtung der Bundesministerien
 (3) Die Abs. 1 und 2 lassen die den gesetzlichen beruflichen Interessenvertretungen gesetzlich übertragenen Aufgaben unberührt und stehen der Zuziehung von Sachverständigen durch die Bundesminister bei Besorgung der einzelnen Geschäfte nicht entgegen, die den von ihnen geleiteten Bundesministerien obliegen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12017384","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 9","id":"NOR40020060","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
-2. Geschäftsordnung
-§ 9. (1) Der Bundesminister hat mit der Leitung der Sektionen, Gruppen und Abteilungen geeignete Bedienstete zu betrauen und ihre Vertretung bei ihrer Verhinderung zu regeln.
+**2. Geschäftsordnung**
+§ 9. (1) Der Bundesminister hat mit der Leitung der Sektionen, Gruppen und Abteilungen geeignete Bedienstete zu betrauen und ihre Vertretung zu regeln. Auf die Ausschreibung eines Stellvertreters im Sinne der Anlage 1 Z 1.4.4 lit. a BDG 1979, BGBl. Nr. 333, ist § 15b Abs. 2 letzter Satz des Ausschreibungsgesetzes, BGBl. Nr. 85/1989, nicht anzuwenden.
 (2) Vertragsbedienstete, die mit der Leitung einer Sektion oder einer Botschaft betraut sind, sind auf ihren Antrag in das öffentlich-rechtliche Dienstverhältnis aufzunehmen.
 (3) Der Bundesminister kann jene Gruppen- und Abteilungsleiterfunktionen der Funktionsgruppen 5, 6 oder 7 der Verwendungsgruppe A 1 festlegen, denen eine besonders wichtige Aufgabenstellung zukommt. Vertragsbedienstete, die mit einer solchen Funktion betraut sind, sind auf ihren Antrag in das öffentlich-rechtliche Dienstverhältnis aufzunehmen.
 
@@ -127,10 +127,10 @@ Einrichtung der Bundesministerien
 § 11. Soweit ein Bundesminister einen Staatssekretär mit der Besorgung bestimmter Geschäfte betraut hat, ist der Staatssekretär berechtigt, Weisungen zu erteilen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12011682","since":"1986-02-21"} -->
+<!-- {"label":"§ 12","id":"NOR40020061","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 3. Kanzleiordnung
-§ 12. Die formale Behandlung der von den Bundesministerien zu besorgenden Geschäfte ist von der Bundesregierung in einer für alle Bundesministerien einheitlichen Kanzleiordnung festzulegen.
+§ 12. Die formale Behandlung der von den Bundesministerien zu besorgenden Geschäfte ist von der Bundesregierung in einer für alle Bundesministerien einheitlichen Kanzleiordnung festzulegen. Desgleichen sind die notwendigen Maßnahmen zum Schutz personenbezogener Daten anzuordnen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12011683","since":"1986-02-21"} -->
