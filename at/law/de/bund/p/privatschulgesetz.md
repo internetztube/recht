@@ -298,6 +298,13 @@ Im Zeitpunkte des Inkrafttretens dieses Bundesgesetzes bestehende Privatschulen,
 - b) die §§ 68 bis 73 des Gesetzes vom 14. Mai 1869, RGBl. Nr. 62 (Reichsvolksschulgesetz), und
 - c) die §§ 187 bis 203 der Verordnung des Ministeriums für Kultus und Unterricht vom 29. September 1905, RGBl. Nr. 159 (Schul- und Unterrichtsordnung für allgemeine Volksschulen und für Bürgerschulen).
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR12118610","since":"1994-06-17","amended_by":"BGBl. Nr. 448/1994"} -->
+
+§ 29.
+(1) Dieses Bundesgesetz tritt am 1. November 1962 in Kraft.
+(2) § 2 Abs. 4, § 2a, § 4 Abs. 1 und 2, § 5 Abs. 1, 4 und 5, § 14 Abs. 2, § 23 Abs. 2 und 4, § 29 Abs. 1 sowie § 30 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 448/1994 treten mit 1. Jänner 1994 in Kraft.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12118611","since":"1994-01-01","amended_by":"BGBl. Nr. 448/1994"} -->
 
