@@ -40,6 +40,15 @@ Ersatz zu Unrecht empfangener Leistungen
 (4) Soweit die Ersatzforderung des Bundes durch Abzug hereinzubringen ist, geht sie den Forderungen anderer Personen vor.
 (5) Aus berücksichtigungswürdigen Gründen kann die Rückzahlung gestundet werden. Von der Hereinbringung rückforderbarer Leistungen kann vom zuständigen Bundesministerium im Einvernehmen mit dem Bundesministerium für Finanzen Abstand genommen werden, wenn die Hereinbringung eine besondere Härte bedeuten würde oder wenn das Verfahren zur Hereinbringung mit Kosten und Weiterungen verbunden wäre, die in keinem Verhältnis zum Rückforderungsbetrag stehen würden.
 
+## § 13b
+<!-- {"label":"§ 13b","id":"NOR12096521","since":"1973-07-07","amended_by":"BGBl. Nr. 318/1973"} -->
+
+**Verjährung**
+§ 13b. (1) Der Anspruch auf Leistungen verjährt, wenn er nicht innerhalb von drei Jahren geltend gemacht wird, nachdem die anspruchsbegründende Leistung erbracht worden oder der anspruchsbegründende Aufwand entstanden ist.
+(2) Das Recht auf Rückforderung zu Unrecht entrichteter Leistungen (§ 13a) verjährt nach drei Jahren ab ihrer Entrichtung.
+(3) Was trotz Verjährung geleistet worden ist, kann nicht zurückgefordert werden.
+(4) Die Bestimmungen des bürgerlichen Rechtes über die Hemmung und Unterbrechung der Verjährung sind mit der Maßgabe anzuwenden, daß die Geltendmachung eines Anspruches im Verwaltungsverfahren einer Klage gleichzuhalten ist.
+
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR12096362","since":"1972-12-01","amended_by":"BGBl. Nr. 214/1972"} -->
 
