@@ -13,7 +13,7 @@ language_status: "official"
 # Lehrbeauftragtengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40026542","since":"2001-09-01","amended_by":"BGBl. I Nr. 10/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40026543","since":"2002-01-01","amended_by":"BGBl. I Nr. 10/2002"} -->
 
 § 1. (1) Dieses Bundesgesetz gilt für die Lehrbeauftragten, deren Einsatz durch das Bundesgesetz BGBl. Nr. 242/1962 über die Schulorganisation (Schulorganisationsgesetz), durch das Bundesgesetz vom 6. Februar 1974, BGBl. Nr. 140, über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern oder durch das Land- und forstwirtschaftliche Bundesschulgesetz, BGBl. Nr. 175/1966, vorgesehen ist. Weiters gilt dieses Gesetz für Besuchskindergärtner (innen) und Besuchserzieher, die die Schüler der Bildungsanstalten für Kindergartenpädagogik sowie der Bildungsanstalten für Sozialpädagogik im Rahmen der lehrplanmäßig vorgesehenen Praxis an den Besuchspraxisstätten dieser Bildungsanstalten während des Unterrichtsjahres zu betreuen haben.
 (2) Für die Lehrbeauftragten und Veranstaltungsleiter an Privatschulen gilt dieses Bundesgesetz nur im Rahmen der Voraussetzungen der §§ 18 und 21 des Privatschulgesetzes, BGBl. Nr. 244/1962, in der jeweils geltenden Fassung, soweit es sich um Schulen mit gesetzlich geregelter Schulartbezeichnung oder um Privatschulen mit Organisationsstatut handelt, welche mit den im Abs. 1 genannten gesetzlich geregelten Schulen hinsichtlich Bildungshöhe, Bildungsinhalt und Organisation vergleichbar sind.
@@ -22,7 +22,7 @@ language_status: "official"
 Lehrveranstaltungs- bzw. Unterrichtsstunde
 1. für Lehr- bzw. Unterrichtsveranstaltungen,
 für die eine LPA-Verwendungsgruppe vorgesehen
-ist ......................................... 566 S
+ist ......................................... 41,1 €
 2. für fachwissenschaftliche und fachdidaktische
 Lehr- bzw. Unterrichtsveranstaltungen, soweit
 sie nicht unter Z 1 fallen, für Lehr- bzw.
@@ -30,18 +30,18 @@ Unterrichtsveranstaltungen der Schulpraxis
 sowie für didaktische Lehrveranstaltungen im
 Rahmen der Akademielehrgänge für
 Unterrichtspraktikanten an Pädagogischen
-Instituten .................................. 404 S
+Instituten .................................. 29,4 €
 3. für die Lehrtätigkeit bzw. den Unterricht in
 einer praktischen Lehr- bzw.
 Unterrichtsveranstaltung oder in einer
-Fertigkeit .................................. 278 S.
+Fertigkeit .................................. 20,2 €.
 (5) Die Vergütung für Veranstaltungsleiter für
 Fortbildungsveranstaltungen an den Pädagogischen und
 Religionspädagogischen Instituten sowie an den land- und
 forstwirtschaftlichen berufspädagogischen Lehranstalten beträgt
-für den ersten bis dritten Halbtag je .................... S 300,-
-für den vierten bis sechsten Halbtag je .................. S 230,-
-für den siebenten und die folgenden Halbtage je .......... S 200,-.
+für den ersten bis dritten Halbtag je .................... 21,8 €
+für den vierten bis sechsten Halbtag je .................. 16,7 €
+für den siebenten und die folgenden Halbtage je .......... 14,5 €.
 Ein Halbtag im Sinne der vorstehenden Bestimmungen ist dann gegeben,
 wenn die Veranstaltungsleitung an diesem Halbtag mindestens vier
 Stunden umfaßt; der Anspruch auf Vergütung für den letzten Halbtag
@@ -53,12 +53,12 @@ Kindergartenpädagogik sowie der Bildungsanstalten für Erzieher im
 Rahmen der lehrplanmäßig vorgesehenen Praxis an den
 Besuchspraxisstätten dieser Bildungsanstalten während des
 Unterrichtsjahres zu betreuen haben, beträgt
-für eine Praxisstunde mit einem Schüler .......... S 20,-
-für eine Praxisstunde mit zwei Schülern .......... S 30,-
+für eine Praxisstunde mit einem Schüler .......... 1,5 €
+für eine Praxisstunde mit zwei Schülern .......... 2,2 €
 und für eine Praxisstunde mit drei oder
-mehr Schülern .................................... S 40,-.
+mehr Schülern .................................... 2,9 €.
 (7) Die in den Abs. 4 bis 6 angeführten Beträge erhöhen sich jeweils zum 1. September eines Jahres um den Hundertsatz, um den das Gehalt eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V einschließlich einer allfälligen Teuerungszulage in dem dem jeweiligen 1. September vorangegangenen Jahr ansteigt.
-(8) Die sich nach den Abs. 7 und 8 ergebenden Beträge sind in der Weise auf volle Schillingbeträge zu runden, daß Restbeträge unter 50 Groschen vernachlässigt und Restbeträge von 50 und mehr Groschen auf den nächsten vollen Schillingbetrag aufgefüllt werden. Der Berechnung einer allfälligen weiteren Erhöhung sind jedoch die ungerundeten Beträge zugrunde zu legen.
+(8) Ergeben sich bei der Ermittlung der Beträge gemäß Abs. 7 Beträge, die nicht durch 10 Cent teilbar sind, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr auf volle 10 Cent aufzurunden ("kaufmännische Rundung"). Der Berechnung einer allfälligen Erhöhung sind jedoch die ungerundeten Beträge zugrunde zu legen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12122162","since":"1988-01-01"} -->
