@@ -77,10 +77,27 @@ language_status: "official"
 (3) Bei Personen, die zur Einkommensteuer veranlagt werden, ist zur Feststellung des Einkommens der Einkommensteuerbescheid oder die Einkommensteuererklärung des Jahres heranzuziehen, das vor dem Jahr liegt, für das der Antrag auf Familienzuschlag gestellt wird. Wenn diese Unterlagen noch nicht vorliegen, hat der Antragsteller die Höhe des Einkommens glaubhaft zu machen.
 (4) Ein Verlustausgleich zwischen den Einkünften der im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten ist nicht zulässig. Unterhaltsleistungen zwischen geschiedenen Ehegatten gelten beim Leistungsempfänger insoweit als Einkommen nach Abs. 1, als sie mehr als 40 000 S jährlich betragen.
 
+## § 9c
+<!-- {"label":"§ 9c","id":"NOR12095372","since":"1991-07-11"} -->
+
+§ 9c. (1) Der Familienzuschlag wird auf Antrag gewährt. Für den Antrag sind amtliche Vordrucke aufzulegen und zu verwenden. Der Antrag ist in zweifacher Ausfertigung im Wege des Dienstgebers oder der auszahlenden Stelle (§ 17 Abs. 2) beim Wohnsitzfinanzamt einzubringen. In dem Antrag hat der Antragsteller zu erklären, daß im abgelaufenen Kalenderjahr die Einkommensgrenzen gemäß § 9a nicht überschritten wurden. Eine Ausfertigung hat der Dienstgeber oder die auszahlende Stelle dem Wohnsitzfinanzamt, versehen mit der Angabe über die Höhe des laufenden Bruttomonatsbezuges des Antragstellers, zu übermitteln. Auf der zweiten Ausfertigung hat der Dienstgeber oder die auszahlende Stelle die Weiterleitung des Antrages an das Wohnsitzfinanzamt zu vermerken; diese Ausfertigung verbleibt bei der Familienbeihilfenkarte In den Fällen des § 24 und in den Fällen, in denen der Familienzuschlag für abgelaufene Kalenderjahre beantragt wird, sind die Anträge unmittelbar beim Wohnsitzfinanzamt einzubringen.
+(2) Auf Grund des Antrages und der Erklärung des Antragstellers (Abs. 1) haben die Dienstgeber und auszahlenden Stellen den Familienzuschlag gemeinsam mit der Familienbeihilfe auszuzahlen. Gleiches gilt für die Abgabenbehörden) die die Familienbeihilfe gemäß § 24 auszahlen. Die Dienstgeber haben den Eingang und die Weiterleitung des Antrages an das Wohnsitzfinanzamt auf dem Lohnkonto zu vermerken.
+(3) Der Familienzuschlag ist für jedes Kalenderjahr gesondert zu beantragen; er wird höchstens für fünf Jahre rückwirkend vom Beginn des Monats der Antragstellung gewährt.
+(4) Personen, denen auf Grund ihres Antrages der Familienzuschlag ausgezahlt wird, haben über Aufforderung des Finanzamtes das Vorliegen der Voraussetzungen für den Anspruch nachzuweisen.
+
 ## § 9d
 <!-- {"label":"§ 9d","id":"NOR12095373","since":"1990-01-01"} -->
 
 § 9d. Auf den Familienzuschlag sind die Bestimmungen der Abschnitte I und III dieses Bundesgesetzes betreffend die Familienbeihilfe sinngemäß anzuwenden, soweit in den §§ 9 bis 9c nicht anderes bestimmt ist.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12095374","since":"1991-07-11","amended_by":"BGBl. Nr. 367/1991"} -->
+
+§ 10. (1) Die Familienbeihilfe wird nur auf Antrag gewährt; die Erhöhung der Familienbeihilfe für ein erheblich behindertes Kind (§ 8 Abs. 4) ist besonders zu beantragen.
+(2) Die Familienbeihilfe wird vom Beginn des Monats gewährt, in dem die Voraussetzungen für den Anspruch erfüllt werden. Der Anspruch auf Familienbeihilfe erlischt mit Ablauf des Monats, in dem eine Anspruchsvoraussetzung wegfällt oder ein Ausschließungsgrund hinzukommt.
+(3) Die Familienbeihilfe und die erhöhte Familienbeihilfe für ein erheblich behindertes Kind (§ 8 Abs. 4) werden höchstens für fünf Jahre rückwirkend vom Beginn des Monats der Antragstellung gewährt.
+(4) Für einen Monat gebührt Familienbeihilfe nur einmal.
+(5) Minderjährige, die das 16. Lebensjahr vollendet haben, bedürfen zur Geltendmachung des Anspruches auf die Familienbeihilfe und zur Empfangnahme der Familienbeihilfe nicht der Einwilligung des gesetzlichen Vertreters.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12095375","since":"1978-01-01"} -->
@@ -368,6 +385,19 @@ so zu behandeln, als ob das Öffentlichkeitsrecht bereits verliehen wäre.
 (4) Die gemäß § 42 von der Leistung des Dienstgeberbeitrages befreiten Dienstgeber sind verpflichtet, ihren Empfängern von Dienstbezügen sowie von Ruhe- und Versorgungsgenüssen die Geburtenbeihilfe und die Sonderzahlung auszuzahlen. Über die Auszahlungsverpflichtung entscheidet das nach Abs. 2 zuständige Finanzamt.
 (5) Minderjährige, die das 15. Lebensjahr vollendet haben, bedürfen zur Geltendmachung des Anspruches auf die Geburtenbeihilfe und auf die Sonderzahlung und zur Empfangnahme der Geburtenbeihilfe und der Sonderzahlung nicht der Einwilligung des gesetzlichen Vertreters, solange dem Finanzamt keine gegenteilige Anordnung des gesetzlichen Vertreters bezüglich der Auszahlung vorliegt.
 
+## § 35
+<!-- {"label":"§ 35","id":"NOR12095420","since":"1991-07-11","amended_by":"BGBl. Nr. 367/1991"} -->
+
+§ 35. (1) Die im § 32 Abs. 5 vorgesehenen ärztlichen Untersuchungen sind von den Trägern der gesetzlichen Krankenversicherung durchzuführen, und zwar
+- a) bei Personen, die in der gesetzlichen Krankenversicherung pflichtversichert oder freiwillig versichert sind, vom Träger dieser Krankenversicherung, bei mehrfacher Krankenversicherung von dem Versicherungsträger, der zuerst in Anspruch genommen wird;
+- b) bei Personen, für die als Angehörige ein Anspruch auf Leistungen der gesetzlichen Krankenversicherung besteht, von dem Versicherungsträger, gegen den sich dieser Leistungsanspruch richtet;
+- c) bei allen übrigen Personen von der nach dem Wohnsitz zuständigen Gebietskrankenkasse.
+(2) Für die Durchführung der Untersuchungen kommen insbesondere Vertragsärzte, Einrichtungen der Vertragsärzte oder sonstige Vertragspartner, Schwangeren- oder Mütterberatungsstellen der Länder oder eigene Einrichtungen der Krankenversicherungsträger in Betracht.
+(3) Zwischen dem Hauptverband der österreichischen Sozialversicherungsträger und der Österreichischen Ärztekammer mit Vollmacht und mit Zustimmung der Ärztekammern in den Bundesländern ist ein Gesamtvertrag abzuschließen, der die Durchführung der im § 32 Abs. 5 vorgesehenen ärztlichen Untersuchungen und die Vergütung der ärztlichen Leistungen regelt. Der Gesamtvertrag bedarf nicht der Zustimmung der Träger der gesetzlichen Krankenversicherung. Die Bestimmungen der §§ 338 bis 351 des Allgemeinen Sozialversicherungsgesetzes, des § 181 des Bauern-Sozialversicherungsgesetzes, BGBl. Nr. 559/1978, des § 193 des Gewerblichen Sozialversicherungsgesetzes, BGBl. Nr. 560/1978, und des § 128 des Beamten-Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967, gelten sinngemäß. Der Gesamtvertrag bedarf zu seiner Gültigkeit der Genehmigung des Bundesministers für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie. Die Genehmigung ist zu versagen, wenn die im Vertrag vorgesehene Vergütung der ärztlichen Leistungen, gemessen an der Vergütung vergleichbarer Leistungen in der gesetzlichen Krankenversicherung, unangemessen ist.
+(4) Die Kosten für die im § 32 Abs. 5 vorgesehenen ärztlichen Untersuchungen sind für die im Abs. 1 lit. c genannten Personen zur Gänze vom Bundesminister für Gesundheit, Sport und Konsumentenschutz zu tragen; für die übrigen Personen sind die Untersuchungskosten zu zwei Drittel vom Bundesminister für Gesundheit, Sport und Konsumentenschutz und zu einem Drittel von den Trägern der gesetzlichen Krankenversicherung zu tragen. Die vom Bundesminister für Gesundheit, Sport und Konsumentenschutz zu tragenden Kosten sind gegen Rechnungslegung dem Hauptverband der österreichischen Sozialversicherungsträger zu überweisen, welcher die Aufteilung auf die einzelnen Träger der gesetzlichen Krankenversicherung vorzunehmen hat. Der vom Bundesminister für Gesundheit, Sport und Konsumentenschutz zu leistende Kostenersatz kann im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie pauschaliert werden. Auf den Kostenersatz können angemessene Vorschüsse geleistet werden.
+(5) Die im § 32 Abs. 5 vorgesehenen ärztlichen Untersuchungen können bei den im § 2 Abs. 1 Z 2 des Beamten-Kranken- und Unfallversicherungsgesetzes genannten Personen und deren Angehörigen, für die Krankenfürsorge seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers vorgesehen ist, auch von dieser durchgeführt werden. Die Kosten für die Untersuchungen werden den Krankenfürsorgeeinrichtungen zu zwei Drittel vom Bundesminister für Gesundheit, Sport und Konsumentenschutz ersetzt, soweit sie die zwischen dem Hauptverband der österreichischen Sozialversicherungsträger und der Österreichischen Ärztekammer vereinbarten Untersuchungskosten nicht überschreiten (Abs. 3). Der vom Bundesminister für Gesundheit, Sport und Konsumentenschutz zu leistende Kostenersatz kann im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie pauschaliert werden. Auf den Kostenersatz können angemessene Vorschüsse geleistet werden.
+(Anm.: Abs. 6 aufgehoben durch BGBl. Nr. 367/1991)
+
 ## § 35a
 <!-- {"label":"§ 35a","id":"NOR12095421","since":"1991-01-01"} -->
 
@@ -464,6 +494,17 @@ bezieht.
 
 § 38c. Der Bundesminister für Umwelt, Jugend und Familie hat Richtlinien zu erlassen, in denen das Nähere bestimmt wird. Die Richtlinien sind im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
 
+## § 39a
+<!-- {"label":"§ 39a","id":"NOR12095434","since":"1991-07-11","amended_by":"BGBl. Nr. 367/1991"} -->
+
+§ 39a. (1) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist an die Allgemeine Unfallversicherungsanstalt für die gesetzliche Unfallversicherung der Schüler und Studenten (§ 8 Abs. 1 Z 3 lit. h und i des Allgemeinen Sozialversicherungsgesetzes) ab dem Jahr 1991 ein jährlicher Beitrag von 60 Millionen Schilling zu zahlen.
+(2) Der Beitrag ist in dem Jahr zu zahlen, für welches er bestimmt ist.
+(3) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind den Trägern der gesetzlichen Krankenversicherung 50 vH der Aufwendungen für das Wochengeld (§ 162 des Allgemeinen Sozialversicherungsgesetzes, § 41 des Arbeitslosenversicherungsgesetzes 1977 und § 25c des Arbeitsmarktförderungsgesetzes) zu ersetzen.
+(4) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind der Sozialversicherungsanstalt der gewerblichen Wirtschaft und der Sozialversicherungsanstalt der Bauern der Aufwand für die Teilzeitbeihilfen zur Gänze sowie 50 vH der Aufwendungen für die übrigen Leistungen nach dem Bundesgesetz über die Gewährung der Leistung der Betriebshilfe (des Wochengeldes) an Mütter, die in der gewerblichen Wirtschaft oder in der Land- und Forstwirtschaft selbständig erwerbstätig sind, zu ersetzen.
+(5) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind die Pensionsbeiträge für die nach § 18a des Allgemeinen Sozialversicherungsgesetzes Selbstversicherten den Trägern der gesetzlichen Pensionsversicherung zu zahlen.
+(6) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind die Pensionsbeiträge für Ersatzzeiten, die während des Bezuges von Karenzurlaubsgeld und Teilzeitbeihilfe gemäß § 227 Abs. 1 Z 4 des Allgemeinen Sozialversicherungsgesetzes erworben werden, dem Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) zu zahlen.
+(7) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist der Aufwand für die Wiedereinstellungsbeihilfe nach Art. XXI des Karenzurlaubserweiterungsgesetzes, BGBl. Nr. 408/1990, zu leisten.
+
 ## § 39b
 <!-- {"label":"§ 39b","id":"NOR12095435","since":"1987-01-01","amended_by":"BGBl. Nr. 604/1987"} -->
 
@@ -478,6 +519,11 @@ bezieht.
 <!-- {"label":"§ 39d","id":"NOR12095437","since":"1990-07-14"} -->
 
 § 39d. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen wird für Kinder von Asylwerbern, die sich in Bundesbetreuung befinden und ein Ansuchen um Anerkennung als Flüchtling im Sinne der Genfer Flüchtlingskonvention gestellt haben, der notwendige Aufwand für die Beförderung dieser Schüler zu und von einer Schule im Sinne des § 30a getragen.
+
+## § 39e
+<!-- {"label":"§ 39e","id":"NOR12095438","since":"1991-07-11","amended_by":"BGBl. Nr. 367/1991"} -->
+
+§ 39e. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind dem Bundesminister für Gesundheit, Sport und Konsumentenschutz die von diesem nach § 35 Abs. 4 und 5 zu tragenden Kosten für Untersuchungen nach dem Mutter-Kind-Paß und die Kosten für die Auflage des Mutter-Kind-Passes zu überweisen. Die Überweisung durch den Bundesminister für Umwelt, Jugend und Familie hat innerhalb von vier Wochen nach Antragstellung durch den Bundesminister für Gesundheit, Sport und Konsumentenschutz zu erfolgen. Der Antrag hat den Nachweis über die Angemessenheit allfällig zu leistender Vorschüsse an den Hauptverband der österreichischen Sozialversicherungsträger bzw. über die Fälligkeit der mit diesem abgerechneten Beträge zu enthalten; die Kosten für die Auflage des Mutter-Kind-Passes sind durch Vorlage der Rechnungskopie nachzuweisen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12095439","since":"1985-11-27","amended_by":"BGBl. Nr. 479/1985"} -->
@@ -568,6 +614,17 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 <!-- {"label":"§ 50","id":"NOR12095452","since":"1968-01-01"} -->
 
 § 50. Dieses Bundesgesetz tritt am 1. Jänner 1968 in Kraft.
+
+## § 50a
+<!-- {"label":"§ 50a","id":"NOR12095453","since":"1991-07-11","amended_by":"BGBl. Nr. 367/1991"} -->
+
+§ 50a. (1) Die §§ 9a, 9b Abs. 1 und 35a bis 35f in der Fassung des Bundesgesetzes BGBl. Nr. 367/1991 treten mit 1. Jänner 1991 in Kraft.
+(2) Die §§ 30a Abs. 1 und 2 sowie 30b Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 367/1991 treten mit 1. September 1991 in Kraft.
+(3) Die §§ 2a, 3 Abs. 3 und 24 in der Fassung des Bundesgesetzes BGBl. Nr. 367/1991 treten mit 1. Jänner 1992 in Kraft.
+(4) Die §§ 9b Abs. 4, 9c Abs. 1 und 3, 10 Abs. 3, 35 Abs. 3 vierter Satz, 35 Abs. 4 und 5, 39a Abs. 1 und 39e in der Fassung des Bundesgesetzes BGBl. Nr. 367/1991 treten an dem der Kundmachung des Bundesgesetzes BGBl. Nr. 367/1991 folgenden Tag in Kraft.
+(5) § 11 tritt mit 31. Dezember 1991 außer Kraft.
+(6) § 35 Abs. 6 tritt mit dem der Kundmachung des Bundesgesetzes BGBl. Nr. 367/1991 folgenden Tag außer Kraft.
+(7) § 2a Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 367/1991 tritt mit 31. Dezember 1994 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161166","since":"1986-10-22"} -->
