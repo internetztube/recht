@@ -69,6 +69,7 @@ language_status: "official"
 § 10. Die Sondereinheiten haben von ihrem Einschreiten die örtlich zuständige Sicherheitsdirektion zu verständigen, soweit dies erforderlich ist, um die Erfüllung der Aufgabe sicherzustellen und um Doppelgleisigkeiten zu vermeiden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12066592","since":"1998-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR40027992","since":"2002-01-05","amended_by":"BGBl. II Nr. 1/2002"} -->
 
-§ 11. Diese Verordnung tritt mit 1. Juli 1998 in Kraft. Mit Inkrafttreten dieser Verordnung tritt die Sondereinheiten-Verordnung, BGBl. Nr. 267/1993, außer Kraft.
+§ 11. (1) Diese Verordnung tritt mit 1. Juli 1998 in Kraft. Mit Inkrafttreten dieser Verordnung tritt die Sondereinheiten-Verordnung, BGBl. Nr. 267/1993, außer Kraft.
+(2) Die §§ 1, 2, 3, 4, 6, 7 und 8 in der Fassung der Verordnung BGBl. II Nr. 1/2002 treten mit 1. Jänner 2002 in Kraft.
