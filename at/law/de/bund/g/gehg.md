@@ -813,24 +813,44 @@ b) ab dem sechsten Jahr ........................... 105 677 S.
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12109208","since":"1995-01-01"} -->
 
-Zeitvorrückung
-§ 32. (1) Durch die Zeitvorrückung erreicht der Beamte der Allgemeinen Verwaltung den Gehalt der nächsthöheren Dienstklasse, ohne zum Beamten dieser Dienstklasse ernannt zu werden.
-(2) Im Wege der Zeitvorrückung erreicht der Beamte der Verwendungsgruppe C - die Dienstklasse IV,
-der Verwendungsgruppe B - die Dienstklassen IV und V,
-der Verwendungsgruppe A - die Dienstklassen IV bis VI.
-(3) Die Zeitvorrückung tritt nach zwei Jahren, die der Beamte in der höchsten Gehaltsstufe einer Dienstklasse verbracht hat, ein. Die Bestimmungen der §§ 8 und 10 sind sinngemäß anzuwenden.
-(4) Ist der Gehalt der niedrigsten in der neuen Dienstklasse für die Verwendungsgruppe des Beamten vorgesehenen Gehaltsstufe niedriger als der bisherige Gehalt oder ist er diesem gleich, so gebührt dem Beamten der in der neuen Dienstklasse vorgesehene nächsthöhere Gehalt.
+Ruhegenußfähigkeit des Fixgehaltes
+§ 32. (1) In den ersten vier Jahren ist das Fixgehalt nicht ruhegenußfähig. Scheidet der Beamte während dieser Zeit aus dem Dienststand aus, ist der Ruhegenuß nach dem ruhegenußfähigen Monatsbezug zu bemessen, der dem Beamten zum Zeitpunkt des Ausscheidens aus dem Dienststand gebührt hätte, wenn er in der Funktion geblieben wäre, die er unmittelbar vor der Betrauung einer mit einem Fixgehalt ausgestatteten Funktion bekleidet hat.
+(2) In diesem Fall sind der Bemessung des Ruhegenusses jedoch mindestens das Gehalt und die Funktionszulage für eine Planstelle der Funktionsgruppe 5 der Verwendungsgruppe A 1 zugrunde zu legen. In allen Fällen ist von jener Funktionsstufe auszugehen, die der Beamte auf Grund der für die Vorrückung anrechenbaren Dienstzeit erreicht hätte.
+(3) Hat der Beamte im letzten Monat des Aktivstandes Anspruch auf ein Fixgehalt und besteht dieser Anspruch durch wenigstens vier Jahre, ist das Fixgehalt ruhegenußfähig
+- 1. bei einer Anspruchsdauer von
+  - a) vier Jahren unter Abzug von 50%,
+  - b) fünf Jahren unter Abzug von 40%,
+  - c) sechs Jahren unter Abzug von 30%,
+  - d) sieben Jahren unter Abzug von 20%,
+  - e) acht Jahren unter Abzug von 10%
+des Unterschiedsbetrages zwischen dem ruhegenußfähigen Monatsbezug für die Vorfunktion gemäß den Abs. 1 und 2, auf den er beim Ausscheiden aus dem Dienststand Anspruch hätte, einerseits und dem Fixgehalt andererseits und
+- 2. bei einer Anspruchsdauer von neun Jahren im vollen Ausmaß.
+(4) In die für das Ausmaß der Ruhegenußfähigkeit maßgebende Zeit sind alle Zeiten einzurechnen, in denen der Beamte im Bundesdienst in einer Verwendung gestanden ist, die der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe A 1 zugeordnet ist oder zuzuordnen wäre.
+(5) Hat der Beamte im letzten Monat des Dienststandes keinen Anspruch auf ein Fixgehalt oder auf ein Gehalt nach § 66 Abs. 2 letzter Satz des Richterdienstgesetzes oder nach § 42 Abs. 1 letzter Satz oder nach § 103 Abs. 5, so ist das Fixgehalt dennoch anstelle aller übrigen Bezüge des Beamten der Pensionsbemessung zugrunde zu legen, wenn er
+- 1. gemäß Abs. 3 Z 2 die volle Ruhegenußfähigkeit des Fixgehaltes erreicht hat und
+- 2. der letzte Bezug eines Fixgehaltes - ausgehend vom letzten Tag des Dienststandes - nicht länger als drei Jahre zurückliegt.
+In diesem Fall ist das Fixgehalt jener Funktionsgruppe der Pensionsbemessung zugrunde zu legen, in der der Beamte zuletzt ein Fixgehalt bezogen hat.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12109209","since":"1995-01-01"} -->
 
-Beförderung
-§ 33. (1) Beförderung ist die Ernennung eines Beamten der Allgemeinen Verwaltung zum Beamten der nächsthöheren Dienstklasse seiner Verwendungsgruppe.
-(2) Für Beamte der Verwendungsgruppen D, C, B und A kann eine Beförderung in die Dienstklasse IV frühestens mit einer für die Vorrückung maßgebenden Dienstzeit erfolgen, die nach zwei in der höchsten Gehaltsstufe ihrer Verwendungsgruppe in der Dienstklasse III verbrachten Jahren erreicht wird. Die §§ 8 und 10 sind sinngemäß anzuwenden.
-(3) Ist das Gehalt der niedrigsten in der neuen Dienstklasse für die Verwendungsgruppe eines Beamten vorgesehenen Gehaltsstufe niedriger als das bisherige Gehalt, so erhält der Beamte die dem bisherigen Gehalt entsprechende Gehaltsstufe, wenn aber ein solches Gehalt nicht vorgesehen ist, die Gehaltsstufe mit dem nächsthöheren Gehalt.
-(4) Nach einer Beförderung rückt der Beamte in dem Zeitpunkt vor, in dem er nach Abs. 3 in der bisherigen Dienstklasse die Voraussetzung für das Erreichen der nächsthöheren Gehaltsstufe der neuen Dienstklasse erfüllt hätte, spätestens aber nach zwei Jahren. Eine in der höchsten Gehaltsstufe einer Dienstklasse verbrachte Zeit wird bis zum Ausmaß von vier Jahren angerechnet. Abweichend hievon wird in jenen Fällen, in denen für die Beförderung in eine höhere Dienstklasse zwingend die Zurücklegung von zwei Jahren in der höchsten Gehaltsstufe der niedrigsten Dienstklasse vorgeschrieben ist, die in der höchsten Gehaltsstufe dieser Dienstklasse verbrachte Zeit bis zum Ausmaß von vier Jahren angerechnet, soweit sie die zwingend in dieser Gehaltsstufe zurückzulegende Zeit übersteigt. Die §§ 8 und 10 sind sinngemäß anzuwenden.
-(5) Hat der Beamte das Gehalt der Dienstklasse, in die er ernannt wird, im Wege der Zeitvorrückung bereits erreicht, so ändern sich mit der Beförderung die Gehaltsstufe und der nächste Vorrückungstermin nicht.
-(6) Wird ein Beamter der Verwendungsgruppe C in die Dienstklasse V befördert, so wird abweichend vom Abs. 4 auch die in der Gehaltsstufe 8 der Dienstklasse IV zurückgelegte Dienstzeit angerechnet. Die §§ 8 und 10 sind sinngemäß anzuwenden.
+Ruhegenußfähigkeit einer Funktionszulage oder des Fixgehaltes in
+besonderen Fällen
+§ 33. (1) Eine Funktionszulage nach § 30 Abs. 4 ist auch dann ruhegenußfähig, wenn
+- 1. der Beamte während der letzten zwölf Jahre vor seinem Übertritt oder seiner Versetzung in den Ruhestand in einem bestimmten Dienstbereich gemäß § 41 BDG 1979 verwendet wurde und in diesem Zeitraum insgesamt 96 Monate hindurch Anspruch auf eine solche Funktionszulage oder auf ein Fixgehalt nach § 31 gehabt hat, und
+- 2. für den Beamten im letzten Monat des Dienststandes
+  - a) keiner dieser Ansprüche besteht und auch
+  - b) keine Ansprüche auf ein Gehalt nach § 66 Abs. 2 letzter Satz des Richterdienstgesetzes oder nach § 42 Abs. 1 letzter Satz oder nach § 103 Abs. 5 bestehen.
+(2) Abs. 1 ist nur anzuwenden, wenn diese Funktionszulagen in dem in Abs. 1 angeführten Zeitraum durchwegs in einer Verwendungsgruppe bezogen wurden, die der Verwendungsgruppe zumindest gleichwertig ist, der der Beamte beim Ausscheiden aus dem Dienststand angehört hat. In diesem Fall ist die Funktionszulage nach den der letzten Bemessung zugrundeliegenden Kriterien (Verwendungsgruppe, Funktionsgruppe und Funktionsstufe) ruhegenußfähig, soweit sie eine allfällige andere
+- 1. nicht unter die Voraussetzungen des Abs. 1 fallende und
+- 2. zum Zeitpunkt des Ausscheidens aus dem Dienststand gebührende Funktionszulage übersteigt.
+(3) Ein Fixgehalt nach § 31 ist auch dann ruhegenußfähig, wenn
+- 1. der Beamte während der letzten acht Jahre vor seinem Übertritt oder seiner Versetzung in den Ruhestand in einem bestimmten Dienstbereich gemäß § 41 BDG 1979 verwendet wurde und in diesem Zeitraum insgesamt 48 Monate hindurch Anspruch auf ein solches Fixgehalt gehabt hat, und
+- 2. für den Beamten im letzten Monat des Dienststandes
+  - a) kein solcher Anspruch besteht und auch
+  - b) keine Ansprüche auf ein Gehalt nach § 66 Abs. 2 letzter Satz des Richterdienstgesetzes oder nach § 42 Abs. 1 letzter Satz oder nach § 103 Abs. 5 bestehen.
+(4) Bei Anwendung des Abs. 3 ist vom Fixgehalt jener Funktionsgruppe auszugehen, auf das der Beamte zuletzt Anspruch gehabt hat. Das Fixgehalt ist in dem sich aus § 32 ergebenden Ausmaß ruhegenußfähig. Bei der Anwendung des § 32 Abs. 3 ist als Unterschiedsbetrag der Betrag heranzuziehen, um den dieses Fixgehalt den für die Bemessung des Ruhegenusses maßgebenden Monatsbezug übersteigt.
+(5) Die Anwendung der Abs. 3 und 4 schließt eine Anwendung der Abs. 1 und 2 aus.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12110161","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
@@ -2295,283 +2315,6 @@ Die Verordnung bedarf der Zustimmung des Bundeskanzlers.
 (7) Die für die nebengebührenzulagenrechtliche Behandlung der Gefahrenzulage maßgebenden Bestimmungen des Nebengebührenzulagengesetzes sind auch auf den Erhöhungsbetrag nach den Abs. 2 und 4 anzuwenden.
 (8) Die Abs. 1 bis 7 sind auf die Teilnehmer an der kursmäßigen Grundausbildung an der Justizwachschule nicht anzuwenden.
 
-## § 82a
-<!-- {"label":"§ 82a","id":"NOR12117416","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
-
-ABSCHNITT IX
-Beamte der Post- und Telegraphenverwaltung
-------------------------------------------
-Anwendungsbereich und Gehalt
-§ 82a. (1) Dieser Abschnitt ist auf die Beamten der Post- und Telegraphenverwaltung und auf die Beamten in der Fernmeldehoheitsverwaltung im Fernmeldezentralbüro, in den nachgeordneten Fernmeldebüros sowie im Frequenz- und Zulassungsbüro anzuwenden.
-(2) Das Gehalt des Beamten der Post- und Telegraphenverwaltung wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt:
----------------------------------------------------------------------
-in in der Verwendungsgruppe
-der --------------------------------------------------------------
-Ge- PT 9 PT 8 PT 7 PT 6 PT 5 PT 4 PT 3 PT 2 PT 1
-halts- --------------------------------------------------------------
-stufe Schilling
----------------------------------------------------------------------
-1 13529 14105 14239 14709 14709 16604 16604 16604 20158
-2 13644 14246 14427 14871 14871 16966 16966 16966 20158
-3 13765 14413 14637 15086 15840 17399 17399 17399 20158
-4 13894 14605 14873 15358 15891 17902 17914 17914 21221
-5 14032 14824 15134 15678 16040 18472 18512 18964 22347
-6 14174 15068 15420 16056 16288 19107 19190 19656 23535
-7 14325 15335 15732 16493 16648 19805 19955 20454 24791
-8 14482 15631 16069 16999 17108 20567 20798 21353 26109
-9 14646 15952 16438 17559 17674 21394 21725 22360 27489
-10 14818 16296 16839 18174 18339 22287 22732 23472 28933
-11 14998 16681 17267 18846 19106 23241 23825 24687 30444
-12 15183 17095 17722 19575 19977 24260 25002 26008 32014
-13 15377 17536 18204 20357 20950 25342 26259 27436 33652
-14 15576 18001 18710 21196 22025 26487 27594 28965 35354
-15 15784 18495 19241 22092 23201 27697 29014 30603 37116
-16 16000 19014 19800 23043 24481 28974 30518 32347 38943
-17 16221 19559 20384 24050 25860 30313 32104 34192 40836
-(3) Den im § 229 Abs. 4 BDG 1979 angeführten Beamten gebührt während der Zeit ihrer innerbetrieblichen Ausbildung zu dem gemäß Abs. 2 in Betracht kommenden Gehalt eine ruhegenußfähige Ergänzungszulage von 2 827 S. Diese Ergänzungszulage erhöht sich nach zweijähriger Verwendung auf 3 082 S.
-(4) Das Gehalt des Beamten der Post- und Telegraphenverwaltung beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann dem Beamten der Post- und Telegraphenverwaltung bei der Anstellung durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und die künftige Verwendung des Beamten Bedacht zu nehmen.
-(5) An Stelle des im Abs. 2 für die Verwendungsgruppe PT 1 vorgesehenen Gehaltes gebührt
-- 1. den Leitern einer Gruppe der Generaldirektion für die Post- und Telegraphenverwaltung und dem Leiter der Post- und Telegraphendirektion für Wien, Niederösterreich und Burgenland ein Gehalt im Ausmaß von 93 430 S und
-- 2. den Leitern der übrigen Post- und Telegraphendirektionen ein Gehalt im Ausmaß von 88 720 S.
-(6) Für die im Abs. 5 Z 1 oder 2 angeführten Beamten gelten durch das Gehalt alle Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Für diese Beamten gelten 20 vH des Gehaltes als Abgeltung für zeitliche Mehrleistungen. Die §§ 82b bis 82d sind auf diese Beamten nicht anzuwenden.
-(7) Wird ein im Abs. 5 Z 1 oder 2 angeführter Beamter auf eine andere Planstelle ernannt oder übergeleitet, so kommt für ihn eine allfällige Ergänzungszulage nach § 12b nicht in Betracht.
-
-## § 82b
-<!-- {"label":"§ 82b","id":"NOR12117417","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
-
-Außerordentliche Vorrückung und Dienstalterszulage
-§ 82b. (1) Dem Beamten, der fünf Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine außerordentliche Vorrückung in der Höhe des letzten Vorrückungsbetrages seiner Verwendungsgruppe. Diese außerordentliche Vorrückung gilt als Vorrückung im Sinne des § 5 Abs. 2 des Pensionsgesetzes 1965.
-(2) Dem Beamten, der fünf Jahre Anspruch auf die außerordentliche Vorrückung gehabt hat, gebührt eine ruhegenußfähige Dienstalterszulage im Ausmaß des Eineinhalbfachen der außerordentlichen Vorrückung.
-(3) Die §§ 8 und 10 sind sinngemäß anzuwenden.
-
-## § 82c
-<!-- {"label":"§ 82c","id":"NOR12100156","since":"1984-01-01","amended_by":"BGBl. Nr. 656/1983"} -->
-
-Dienstzulage, Dienstabgeltung
-§ 82c. (1) Dem Beamten der Post- und Telegraphenverwaltung, der dauernd mit der Ausübung einer im Abs. 2 oder in einer Verordnung gemäß Abs. 3 angeführten Funktion betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
----------------------------------------------------------------------
-auf Arbeits- in den Gehaltsstufen ab der Gehalts-
-plätzen der in der Dienst- ---------------------- stufe 15
-Verwendungs- zulagengruppe 1 bis 10 11 bis 14
-gruppe ---------------------------------------
-Schilling
----------------------------------------------------------------------
-S 13 216 25 233 40 373
-1 11 640 14 549 26 188
-1b 8 729 14 549 26 188
-PT 1 2 8 729 11 640 23 276
-3 8 001 10 912 14 549
-3b 7 272 10 185 14 549
----------------------------------------------------------------------
-S 11 978 17 005 21 134
-1 7 272 10 185 12 367
-1b 1 456 6 547 12 367
-2 2 910 6 547 8 729
-PT 2 2b 1 019 2 910 8 729
-3 1 456 2 910 5 820
-3b 1 019 2 910 5 820
----------------------------------------------------------------------
-1 1 456 2 910 4 366
-1b 1 019 2 910 4 366
-PT 3 2 1 019 2 037 3 054
-3 726 1 164 1 599
----------------------------------------------------------------------
-PT 4 1 650 946 1 380
----------------------------------------------------------------------
-PT 5 1 291 436 584
----------------------------------------------------------------------
-(2) Den Dienstzulagengruppen werden folgende Richtfunktionen zugewiesen:
-1. in der Verwendungsgruppe PT 1:
-1.1. in der Dienstzulagengruppe S:
-1.1.1. im Verwaltungsdienst:
-Leiter einer Gruppe in einer Post- und Telegraphendirektion,
-1.1.2. im Fernmeldedienst:
-Leiter des Fernmeldetechnischen Zentralamtes,
-1.1.3. in der Fernmeldehoheitsverwaltung:
-Leiter einer Abteilung im Fernmeldezentralbüro,
-1.2. in der Dienstzulagengruppe 1:
-1.2.1. im Postautodienst:
-Leiter der Postautoleitung Wien,
-1.2.2. im Fernmeldedienst:
-Leiter des Fernmeldebetriebsamtes Wien, Graz oder Linz,
-1.3. in der Dienstzulagengruppe 1b:
-1.3.1. im Verwaltungsdienst:
-Leiter eines Referates in der Generaldirektion für die Post- und Telegraphenverwaltung,
-1.3.2. in der Fernmeldehoheitsverwaltung:
-Leiter eines Referates im Fernmeldezentralbüro,
-1.4. in der Dienstzulagengruppe 2:
-1.4.1. im Verwaltungsdienst:
-Leiter einer Abteilung in einer Post- und Telegraphendirektion,
-1.4.2. im Postautodienst:
-Leiter einer Postautoleitung (ausgenommen Wien),
-1.4.3. im Fernmeldedienst:
-Leiter eines Fernmeldebetriebsamtes (ausgenommen Wien, Graz, Linz),
-1.4.4. in der Fernmeldehoheitsverwaltung:
-Leiter eines Fernmeldebüros,
-1.5. in der Dienstzulagengruppe 3:
-1.5.1. im Verwaltungsdienst:
-Referent A in der Generaldirektion für die Post- und Telegraphenverwaltung,
-1.5.2. im Postautodienst:
-Postautodienst - Controller A,
-1.5.3. im Fernmeldedienst:
-Stellvertreter des Leiters eines Fernmeldebetriebsamtes,
-1.5.4. in der Fernmeldehoheitsverwaltung:
-Referent A im Fernmeldezentralbüro,
-1.6. in der Dienstzulagengruppe 3b:
-1.6.1. im Verwaltungsdienst:
-Leiter eines Referates in einer Abteilung einer Post- und Telegraphendirektion,
-2. in der Verwendungsgruppe PT 2:
-2.1. in der Dienstzulagengruppe S:
-2.1.1. im Verwaltungsdienst:
-Leiter des Fernmeldegebührenamtes,
-2.2. in der Dienstzulagengruppe 1:
-2.2.1. im Verwaltungsdienst:
-Referent A in einer Post- und Telegraphendirektion,
-2.2.2. im Postdienst:
-Leiter eines Postamtes I. Klasse, erster Stufe,
-2.2.3. im Postautodienst:
-Leiter einer Abteilung in einer Postautoleitung
-2.2.4. im Fernmeldedienst:
-Leiter der Technischen Stelle in einem Fernmeldebetriebsamt,
-2.2.5. in der Fernmeldehoheitsverwaltung:
-Referent A im Fernmeldebüro,
-2.3. in der Dienstzulagengruppe 1b:
-2.3.1. im Verwaltungsdienst:
-Referent B in der Generaldirektion für die Post- und Telegraphenverwaltung und Referent B 1 in einer Post- und Telegraphendirektion,
-2.3.2. in der Fernmeldehoheitsverwaltung:
-Referent B im Fernmeldezentralbüro,
-2.4. in der Dienstzulagengruppe 2:
-2.4.1. im Verwaltungsdienst:
-Stellvertreter des Leiters des Rechenzentrums,
-2.4.2. im Postdienst:
-Leiter eines Postamtes I. Klasse, zweiter Stufe,
-2.4.3. im Postautodienst:
-Leiter einer Postautostelle I,
-2.4.4. im Fernmeldedienst:
-Leiter eines Betriebsbezirkes mit mehr als 15 000 Teilnehmern oder eines Betriebsbezirkes B in einem Fernmeldebetriebsamt,
-2.4.5. in der Fernmeldehoheitsverwaltung:
-Leiter der Funküberwachungsstelle Wien,
-2.5. in der Dienstzulagengruppe 2b:
-2.5.1. im Verwaltungsdienst:
-Referent B 2 in einer Post- und Telegraphendirektion,
-2.5.2. im Fernmeldedienst:
-Referent in gehobener technischer Verwendung im Fernmeldetechnischen Zentralamt,
-2.5.3. in der Fernmeldehoheitsverwaltung:
-Referent B in gehobener technischer Verwendung im Frequenzbüro und im Zulassungsbüro,
-2.6. in der Dienstzulagengruppe 3:
-2.6.1. im Verwaltungsdienst:
-Leiter der RZ-Planung,
-2.6.2. im Postdienst:
-Leiter eines Postamtes I. Klasse, dritter Stufe,
-2.6.3. im Postautodienst:
-Leiter einer Postautostelle II,
-2.6.4. im Fernmeldedienst:
-Leiter eines Kabelmeß- und -instandhaltungsdienstes,
-2.6.5. in der Fernmeldehoheitsverwaltung:
-Leiter einer Funküberwachungsstelle (ausgenommen Wien),
-2.7. in der Dienstzulagengruppe 3b:
-2.7.1. im Verwaltungsdienst:
-Referent B 3 in einer Post- und Telegraphendirektion,
-2.7.2. in der Fernmeldehoheitsverwaltung:
-Referent B in einem Fernmeldebüro,
-3. in der Verwendungsgruppe PT 3:
-3.1. in der Dienstzulagengruppe 1:
-3.1.1. im Verwaltungsdienst:
-Anwendungsorganisator im Rechenzentrum,
-3.1.2. im Postdienst:
-Leiter eines Postamtes II. Klasse, erster Stufe,
-3.1.3. im Postautodienst:
-Leiter einer Postautostelle III,
-3.1.4. im Fernmeldedienst:
-Leiter einer Planungsgruppe in einer Bau- und Planungsstelle für Kommunikationstechnik,
-3.1.5. in der Fernmeldehoheitsverwaltung:
-Leiter eines Funküberwachungsbereiches,
-3.2. in der Dienstzulagengruppe 1b:
-3.2.1. im Verwaltungsdienst:
-Referent B 4 in einer Post- und Telegraphendirektion,
-3.3. in der Dienstzulagengruppe 2:
-3.3.1. im Verwaltungsdienst:
-Programmierer im Rechenzentrum,
-3.3.2. im Postdienst:
-Leiter eines Postamtes II. Klasse, zweiter Stufe,
-3.3.3. im Postautodienst:
-Leiter einer Postautostelle IV,
-3.3.4. im Fernmeldedienst:
-Meßspezialist,
-3.3.5. in der Fernmeldehoheitsverwaltung:
-Leiter der EDV- und Evidenzstelle in einer Funküberwachungsstelle,
-3.4. in der Dienstzulagengruppe 3:
-3.4.1. im Postdienst:
-Leiter eines Postamtes II. Klasse, dritter Stufe,
-3.4.2. im Postautodienst:
-Leiter einer Postautostelle V,
-3.4.3. im Fernmeldedienst:
-Systemtechniker/OES im Turnusdienst mit regelmäßigem Nachtdienst,
-4. in der Verwendungsgruppe PT 4:
-4.1. in der Dienstzulagengruppe 1:
-4.1.1. im Postdienst:
-Leiter eines Postamtes II. Klasse, Stufe 4b,
-4.1.2. im Fernmeldedienst:
-Heimaufsicht in einem Lehrlingswohnheim,
-5. in der Verwendungsgruppe PT 5:
-5.1. in der Dienstzulagengruppe 1:
-5.1.1. im Postdienst:
-Leiter eines Postamtes III. Klasse.
-(3) Durch Verordnung sind den Dienstzulagengruppen weitere Funktionen zuzuordnen, die den im Abs. 2 angeführten Richtfunktionen hinsichtlich ihrer Bedeutung und der mit ihrer Ausübung verbundenen Verantwortung gleichzuhalten sind. Bei der Zuordnung der Funktionen sind insbesondere Art und Schwierigkeit der Tätigkeit, der Umfang des Aufgabenbereiches, die dem Arbeitsplatzinhaber in seinem Aufgabenbereich eingeräumte Selbständigkeit, die Verfügungsberechtigung, die Eigenverantwortlichkeit der Tätigkeit und die organisatorische Stellung des Arbeitsplatzes zu berücksichtigen. Diese Verordnung ist vom Bundesminister für Verkehr im Einvernehmen mit dem Bundeskanzler zu erlassen.
-(4) Durch die für die Verwendungsgruppe PT 1 und für die Dienstzulagengruppe S der Verwendungsgruppe PT 2 vorgesehene Dienstzulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Jeweils die Hälfte dieser Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
-(5) Dem Beamten der Post- und Telegraphenverwaltung, der dauernd mit der Ausübung einer der nachstehend angeführten Verwendungen betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
----------------------------------------------------------------------
-in der in der für die
-Verwendungs- Dienstzulagen- Verwendung Schilling
-gruppe gruppe als (im)
----------------------------------------------------------------------
-A Bautruppführer 872
--------------------------------------------------------
-PT 5 B Lehrmeister in einer
-Lehrwerkstätte 1 938
----------------------------------------------------------------------
-Dienst des Facharbeiters
-als Vorarbeiter, der im
-einschlägigen Lehrberuf
-A verwendet wird und mit 436
-PT 7 der Überwachung der
-Tätigkeit anderer
-Arbeiter beauftragt ist
--------------------------------------------------------
-B Omnibuslenkerdienst 2 123
----------------------------------------------------------------------
-A Omnibuslenkerdienst 2 123
--------------------------------------------------------
-PT 8 Landzustelldienst,
-B Codierer bei 436
-automatischen
-Verteilanlagen
-Die für den Omnibuslenkerdienst vorgesehene Dienstzulage gebührt auch dann, wenn der Beamte infolge eines im Omnibuslenkerdienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann.
-(6) Durch Verordnung können weitere Verwendungen der Verwendungsgruppe PT 5 der Anwendung des Abs. 5 unterstellt werden, wenn sie hinsichtlich ihrer Bedeutung und der mit ihrer Ausübung verbundenen Verantwortung der im Abs. 5 angeführten Verwendung eines Bautruppführers gleichzuhalten sind. Diese Verordnung ist vom Bundesminister für Verkehr im Einvernehmen mit dem Bundeskanzler zu erlassen. Abs. 3 zweiter Satz ist sinngemäß anzuwenden.
-(7) Übt ein Beamter der Post- und Telegraphenverwaltung eine im Abs. 2 oder 5 angeführte oder gemäß Verordnung nach Abs. 3 oder 6 gleichzuhaltende Verwendung nicht dauernd, aber mindestens während eines Kalendermonates aus, so gebührt ihm hiefür eine nicht ruhegenußfähige Dienstabgeltung im Ausmaß der Dienstzulage, die sich gemäß den entsprechenden Bestimmungen des Abs. 2 beziehungsweise Abs. 5 ergibt. Hat der Beamte bereits Anspruch auf eine Dienstzulage, so gebührt die Dienstabgeltung nur in dem diese Dienstzulage übersteigenden Ausmaß. Abs. 4 ist sinngemäß anzuwenden.
-(8) Auf Beamte, die mit der vertretungsweisen Wahrnehmung wechselnder Arbeitsplätze betraut sind, sind Abs. 7 und gegebenenfalls § 82d Abs. 3 mit der Maßgabe anzuwenden, daß die verschiedenen Vertretungstätigkeiten wie eine durchgehende Vertretungstätigkeit zu werten sind. Die Höhe der Dienstabgeltung und einer allfälligen Verwendungsabgeltung nach § 82d Abs. 3 ist je nach ausgeübter Tätigkeit anteilsmäßig zu ermitteln. Arbeitsfreie Tage sind hiebei der unmittelbar zuvor ausgeübten Tätigkeit zuzurechnen.
-(9) Die Abs. 1 bis 8 sind nicht auf Zeiten anzuwenden, in denen die vom Beamten ausgeübte Verwendung einer niedrigeren Verwendungsgruppe zugeordnet ist als jener, der der Beamte angehört.
-(10) Übt ein Beamter der Post- und Telegraphenverwaltung eine im § 82a Abs. 5 angeführte Funktion nicht dauernd, aber mindestens während eines Kalendermonates aus, so gebührt ihm hiefür eine nicht ruhegenußfähige Dienstabgeltung in der Höhe von 50% des Unterschiedsbetrages von
-- 1. seinem Gehalt (einschließlich einer allfälligen Dienstzulage und der nach § 12b zu berücksichtigenden Zulagen) oder
-- 2. seinem Fixgehalt
-und dem für die vertretungsweise ausgeübte Funktion vorgesehenen, insgesamt höheren Fixgehalt.
-
-## § 82d
-<!-- {"label":"§ 82d","id":"NOR12100157","since":"1984-01-01","amended_by":"BGBl. Nr. 656/1983"} -->
-
-Verwendungszulage, Verwendungsabgeltung und Ergänzungszulage
-§ 82d. (1) Dem Beamten der Post- und Telegraphenverwaltung
-gebührt eine ruhegenußfähige Verwendungszulage, wenn er dauernd auf einem Arbeitsplatz einer höherwertigen Verwendungsgruppe verwendet wird, ohne in diese ernannt zu sein. Diese Verwendungszulage beträgt - außer im Falle des Abs. 2 - 50 vH des Betrages, um den das Gehalt des Beamten vom Gehalt derselben Gehaltsstufe der höherwertigen Verwendungsgruppe überschritten wird.
-(2) Ist für die dauernde Verwendung in der Verwendungsgruppe PT 2 eine niedrigere Dienstzulage als jene, die dem Beamten in der niedrigeren Verwendungsgruppe gebührt, vorgesehen, so beträgt die ruhegenußfähige Verwendungszulage 50 vH des Betrages, der sich aus dem Unterschiedsbetrag zwischen den Gehältern nach Abs. 1 nach Abzug des Unterschiedsbetrages zwischen den Dienstzulagenansprüchen der niedrigeren und der höheren Verwendungsgruppe ergibt.
-(3) Abs. 1 ist auf Beamte, die solche Tätigkeiten oder eine im § 82 a Abs. 5 angeführte Tätigkeit nicht dauernd, aber mindestens während eines Kalendermonates ausüben, mit der Maßgabe anzuwenden, daß hiefür an Stelle der Verwendungszulage eine nicht ruhegenußfähige Verwendungsabgeltung in derselben Höhe gebührt. Eine in der niedrigeren Verwendungsgruppe gebührende Dienstzulage ist vor Ermittlung des Differenzbetrages dem Gehalt der niedrigeren Verwendungsgruppe zuzuzählen.
-(4) Wird ein Beamter, der vorübergehend auf einem Arbeitsplatz einer höheren Verwendungsgruppe seiner Besoldungsgruppe verwendet wurde, unmittelbar daran anschließend auf diesem Arbeitsplatz dauernd verwendet und würde der für die dauernde Verwendung vorgesehene Monatsbezug den für die bisherige vorübergehende Verwendung vorgesehenen Monatsbezug (zuzüglich Verwendungsabgeltung) unterschreiten, so gebührt dem Beamten eine nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende, für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage im Ausmaß des Unterschiedsbetrages.
-
-## § 82e
-<!-- {"label":"§ 82e","id":"NOR12100319","since":"1984-01-01","amended_by":"BGBl. Nr. 656/1983"} -->
-
-Überstellung
-§ 82e. Wird ein Beamter einer anderen Besoldungsgruppe in die Besoldungsgruppe der Beamten der Post- und Telegraphenverwaltung überstellt, so richtet sich seine besoldungsrechtliche Stellung nach seinem geltenden Vorrückungsstichtag. Soweit jedoch Zeiten bei der Ermittlung des Vorrückungsstichtages gemäß § 12 Abs. 6 oder 7 gekürzt worden sind, ist die besoldungsrechtliche Stellung von dem um diese bisher weggefallenen Zeiträume verbesserten Vorrückungsstichtag herzuleiten. Die §§ 8 und 10 sind in allen Fällen sinngemäß anzuwenden.
-
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12110189","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
@@ -2591,67 +2334,9 @@ Diese Verminderung wird für den Zeitraum wirksam, für den die Maßnahme nach d
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12109250","since":"1995-01-01"} -->
 
-Gehalt
-§ 84. (1) Das Gehalt des Beamten des Krankenpflegedienstes wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt:
----------------------------------------------------------------------
-in der Verwendungsgruppe
-in der -----------------------------------------------------
-Gehalts- K 6 K 5 K 4 K 3 K 2 K 1
-stufe -----------------------------------------------------
-Schilling
----------------------------------------------------------------------
-1 15 016 16 397 16 889 19 774 17 962 20 066
-2 15 301 16 842 17 350 20 315 18 488 20 658
-3 15 583 17 291 17 813 20 858 19 015 21 248
-4 15 870 17 738 18 274 21 399 19 543 21 838
-5 16 155 18 185 18 736 21 942 20 071 22 429
-6 16 445 18 633 19 196 22 484 21 157 23 647
-7 16 741 19 080 19 658 23 027 22 245 24 864
-8 17 120 19 656 20 251 23 723 23 333 26 083
-9 17 499 20 231 20 843 24 420 24 420 27 302
-10 17 878 20 807 21 437 25 117 25 508 28 519
-11 18 258 21 382 22 030 25 815 26 595 29 737
-12 18 637 21 958 22 625 26 510 27 683 30 955
-13 19 015 22 532 23 216 27 207 28 771 32 172
-14 19 394 23 252 23 960 28 078 29 857 33 390
-15 19 774 23 971 24 699 28 952 30 947 34 610
-16 20 152 24 691 25 442 29 822 32 033 35 828
-17 20 533 25 410 26 183 30 693 33 121 37 046
-18 20 911 26 130 26 925 31 566 34 209 38 263
-19 21 289 26 849 27 665 32 435 35 296 39 481
-20 21 669 27 566 28 407 33 306 36 383 40 698
-(2) Das Gehalt beginnt mit der Gehaltsstufe 1.
-
-## § 84a
-<!-- {"label":"§ 84a","id":"NOR12105541","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
-
-Dienstalterszulage
-§ 84a. Dem Beamten des Krankenpflegedienstes gebührt nach zwei Jahren, die er in der höchsten Gehaltsstufe seiner Verwendungsgruppe verbracht hat, eine ruhegenußfähige Dienstalterszulage im Ausmaß eines Vorrückungsbetrages seiner Verwendungsgruppe. Die Dienstalterszulage erhöht sich nach vier in der höchsten Gehaltsstufe verbrachten Jahren auf das Ausmaß von zweieinhalb Vorrückungsbeträgen seiner Verwendungsgruppe. Die §§ 8 und 10 sind auf die Zeiträume von zwei und vier Jahren anzuwenden.
-
-## § 84b
-<!-- {"label":"§ 84b","id":"NOR12105542","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
-
-Pflegedienst-Chargenzulage
-§ 84b. (1) Beamten des Krankenpflegedienstes gebührt für die Dauer der Ausübung einer der im Abs. 2 angeführten Funktionen eine ruhegenußfähige Pflegedienst-Chargenzulage.
-(2) Die Pflegedienst-Chargenzulage beträgt monatlich
-- 1. für Stationsschwestern (Stationspfleger) und Stationsassistenten 2 135 S,
-- 2. für Oberschwestern (Oberpfleger), Lehrhebammen und Medizinischtechnische Oberassistentinnen (Medizinisch-technische Oberassistenten) 2 747 S,
-- 3. für Oberinnen (Pflegevorsteher) und Leitende medizinischtechnische Oberassistentinnen (Leitende medizinisch-technische Oberassistenten) 3 357 S.
-
-## § 84c
-<!-- {"label":"§ 84c","id":"NOR12106051","since":"1991-01-01","amended_by":"BGBl. Nr. 314/1992"} -->
-
-Vergütung für Beamte des Krankenpflegedienstes
-§ 84c. (1) Den Beamten des Krankenpflegedienstes gebührt für die mit ihrer Dienstleistung verbundenen besonderen Belastungen eine monatliche Vergütung. Diese Vergütung beträgt
-- 1. 1 576 S in den Gehaltsstufen 1 bis 7 und im ersten Jahr in der Gehaltsstufe 8,
-- 2. 1 793 S im zweiten Jahr in der Gehaltsstufe 8 und in den höheren Gehaltsstufen.
-(2) Auf die Vergütung nach Abs. 1 sind die für die nebengebührenzulagenrechtliche Behandlung der Erschwerniszulagen maßgebenden Bestimmungen des Nebengebührenzulagengesetzes anzuwenden.
-(3) Der Anspruch auf die Vergütung nach Abs. 1 wird durch einen Urlaub, während dessen der Beamte den Anspruch auf Monatsbezüge behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalles nicht berührt. Ist der Beamte aus einem anderen Grund länger als einen Monat vom Dienst abwesend, so ruht die Vergütung von dem auf den Ablauf dieser Frist folgenden Monatsersten bis zum Letzten des Monates, in dem der Beamte den Dienst wieder antritt. Anspruch auf die Vergütung nach Abs. 1 kann jedoch immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Gehalt besteht.
-(4) Die Vergütung nach Abs. 1 gebührt dem Beamten
-- 1. bei Herabsetzung der Wochendienstzeit auf die Hälfte nach den §§ 50a oder 50b BDG 1979,
-- 2. bei Teilzeitbeschäftigung nach § 15c MSchG oder
-- 3. bei Teilzeitbeschäftigung nach § 8 EKUG
-in dem Ausmaß, das der Arbeitszeit entspricht.
+**Überstellung**
+§ 84. (1) Bei einer Überstellung aus einer Verwendungsgruppe des Exekutivdienstes in eine andere Verwendungsgruppe des Exekutivdienstes ändern sich die Gehaltsstufenbezeichnung und der nächste Vorrückungstermin nicht.
+(2) Wird ein Beamter einer anderen Besoldungsgruppe in die Besoldungsgruppe des Exekutivdienstes überstellt, so richtet sich seine besoldungsrechtliche Stellung nach seinem geltenden Vorrückungsstichtag. Soweit jedoch Zeiten bei der Ermittlung des Vorrückungsstichtages gemäß § 12 Abs. 6 oder 7 gekürzt worden sind, ist die besoldungsrechtliche Stellung von dem um diese bisher weggefallenen Zeiträume verbesserten Vorrückungsstichtag herzuleiten. Die §§ 8 und 10 sind in allen Fällen anzuwenden.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR12110190","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
@@ -2690,12 +2375,6 @@ Schilling
 19 49 687 35 669 25 782 21 717
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
 (3) § 13 Abs. 1 ist auf Berufsmilitärpersonen mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 80 bis 84 des Heeresdisziplinargesetzes 1994, BGBl. Nr. 522, an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
-
-## § 85b
-<!-- {"label":"§ 85b","id":"NOR12100158","since":"1984-01-01","amended_by":"BGBl. Nr. 656/1983"} -->
-
-§ 85b. (1) Die Dienstzulage gemäß § 58 Abs. 6 erhöht sich für Fremdsprachlehrer der Verwendungsgruppe L 3 mit der Lehrbefähigung für den Fremdsprachenunterricht an Volks- und Hauptschulen um 478 S.
-(2) Übungskindergärtnerinnen der Verwendungsgruppe L 3 gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage im Ausmaß der Dienstzulage gemäß § 58 Abs. 6.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12109252","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -2864,14 +2543,6 @@ der betreffenden Verwendungsgruppe ergibt.
 - 2. dem Gehalt der niedrigeren Verwendungsgruppe die Funktionszulage der Funktionsgruppe und der Funktionsstufe, der die Militärperson angehört.
 (4) Ist der Arbeitsplatz, auf dem die Militärperson gemäß Abs. 1 verwendet wird, der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe M BO 1 zugeordnet, so gebührt der Militärperson eine ruhegenußfähige Verwendungszulage in der Höhe von 50% des Unterschiedsbetrages von ihrem Gehalt (zuzüglich einer allfälligen Funktionszulage und der nach § 12b Abs. 3 zu berücksichtigenden Zulagen) und dem für diesen Arbeitsplatz vorgesehenen höheren Fixgehalt.
 (5) Durch eine Verwendungszulage nach Abs. 4 gelten alle Mehrleistungen der Militärperson in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 35% dieser Verwendungszulage gelten als Abgeltung für zeitliche Mehrleistungen.
-
-## § 92a
-<!-- {"label":"§ 92a","id":"NOR12106053","since":"1992-09-01","amended_by":"BGBl. Nr. 314/1992"} -->
-
-§ 92a. (1) Für Lehrer, die sich am 1. September 1992 im Dienststand befinden, ist auf deren Antrag der Vorrückungsstichtag gemäß § 12 neu festzusetzen, wenn dieser Vorrückungsstichtag unter Anwendung der Anlage 1 Z 23.1 Abs. 2 BDG 1979 in der ab 1. September 1992 geltenden Fassung günstiger ist als der auf Grund der bisherigen Bestimmungen geltende Vorrückungsstichtag.
-(2) Diese Maßnahme wird wirksam:
-- 1. mit 1. September 1992, wenn der Antrag vor Ablauf des Jahres 1992 gestellt wird,
-- 2. mit dem auf die Antragstellung folgenden Monatsersten, wenn der Antrag später gestellt wird.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12114591","since":"1995-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
@@ -3797,6 +3468,18 @@ Pflegedienst-Chargenzulage
 - 3. Beförderung (§ 127),
 - 4. Überstellung in eine höhere Verwendungsgruppe (§ 12a Abs. 1 bis 4 und § 128) und
 - 5. Neufestsetzung der besoldungsrechtlichen Stellung (§ 12a Abs. 5).
+
+## § 126
+<!-- {"label":"§ 126","id":"NOR12109278","since":"1995-01-01"} -->
+
+**Zeitvorrückung**
+§ 126. (1) Durch die Zeitvorrückung erreichen der Beamte der Allgemeinen Verwaltung und der Beamte in handwerklicher Verwendung das Gehalt der nächsthöheren Dienstklasse, ohne zum Beamten dieser Dienstklasse ernannt zu werden.
+(2) Im Wege der Zeitvorrückung erreicht der Beamte
+der Verwendungsgruppen C und P 1 die Dienstklasse IV,
+der Verwendungsgruppe B die Dienstklassen IV und V,
+der Verwendungsgruppe A die Dienstklassen IV bis VI.
+(3) Die Zeitvorrückung tritt nach zwei Jahren, die der Beamte in der höchsten Gehaltsstufe einer Dienstklasse verbracht hat, ein. Die §§ 8 und 10 sind auf diese Zeiten anzuwenden.
+(4) Ist das Gehalt der niedrigsten in der neuen Dienstklasse für die Verwendungsgruppe des Beamten vorgesehenen Gehaltsstufe niedriger als das bisherige Gehalt oder ist es diesem gleich, so gebührt dem Beamten das in der neuen Dienstklasse vorgesehene nächsthöhere Gehalt.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12109279","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -4982,7 +4665,7 @@ Artikel XXI
 - 6. - für die Unterrichtserteilung in der 4. Schulstufe - Art. XII mit 1. September 1984.
 (2) (Anm.: Änderung der 41. Gehaltsgesetz-Novelle, BGBl. Nr. 656/1983)
 (3) (Anm.: Zu § 59 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Für eine gemeinsame Unterrichtserteilung in der (un)verbindlichen Übung "Lebende Fremdsprache" für die 3. und 4. Schulstufe innerhalb derselben Volksschulklasse ist Art. XII ab 1. September 1984 anzuwenden. Diese gemeinsame Unterrichtserteilung ist im Schuljahr 1983/84 letztmalig nach den für den Schulversuch "Lebende Fremdsprache" an Volksschulen maßgebenden Bestimmungen abzugelten.
-(4) (Anm.: Zu den §§ 82a bis 82e des Gehaltsgesetzes 1956, BGBl. Nr. 54) Verordnungen auf Grund dieses Bundesgesetzes können ab dem Tag seiner Kundmachung erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
+(4) (Anm.: aufgehoben durch BGBl. Nr. 43/1995)
 (5) (Anm.: Vollziehungsklausel)
 
 ## Art. 24
