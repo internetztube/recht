@@ -12,6 +12,22 @@ language_status: "official"
 
 # Sonderunterstützungsgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12096591","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+
+**Voraussetzungen des Anspruches**
+§ 1. (1) Anspruch auf Sonderunterstützung nach diesem Bundesgesetz haben Personen, denen das Arbeitsmarktservice auch unter weitestmöglichem Einsatz von Förderungsmaßnahmen keine zumutbare Beschäftigung vermitteln kann und die
+  - 1. a) im Zeitpunkt der Beendigung des Dienstverhältnisses das 55.Lebensjahr, Frauen das 50. Lebensjahr, vollendet haben und
+  - b) vor dem Eintritt der Arbeitslosigkeit in einem Dienstverhältnis standen, das wegen Einschränkung oder Stillegung des Betriebes im Zusammenhang mit wirtschaftlichen Schwierigkeiten als Folge des Abschlusses der Abkommen zwischen der Republik Österreich und den Europäischen Gemeinschaften oder bedeutender Veränderungen der internationalen Wettbewerbsverhältnisse oder einer Strukturbereinigung geendet hat und der Betrieb zu einem Wirtschaftszweig gehört, hinsichtlich dessen eine Feststellung gemäß Abs. 3 vorliegt, oder
+  - 2. a) das 59. Lebensjahr, Frauen das 54. Lebensjahr, vollendet haben und
+  - b) in den letzten 25 Jahren vor Geltendmachung des Anspruches mindestens 180 Monate arbeitslosenversicherungspflichtig beschäftigt waren sowie die Anwartschaft auf Arbeitslosengeld erfüllen; § 14 Abs. 6 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609, ist nicht anzuwenden.
+Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, daß die Personen arbeitsfähig, arbeitswillig und arbeitslos sind und an dem der Beendigung des Dienstverhältnisses folgenden Monatsersten (Stichtag) die Wartezeit für eine Leistung aus einem Versicherungsfall des Alters, ausgenommen den Knappschaftssold, gemäß § 236 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, bzw. gemäß § 120 des Gewerblichen Sozialversicherungsgesetzes, BGBl. Nr. 560/1978, bzw. gemäß § 111 des Bauern-Sozialversicherungsgesetzes, BGBl. Nr. 559/1978, erfüllen; hiebei gelten § 251a Abs. 7 Z 1 des Allgemeinen Sozialversicherungsgesetzes, § 129 Abs. 7 Z 1 des Gewerblichen Sozialversicherungsgesetzes und § 120 Abs. 7 Z 1 des Bauern-Sozialversicherungsgesetzes sinngemäß.
+(2) Zumutbar im Sinne dieses Bundesgesetzes ist eine Beschäftigung, die den körperlichen Fähigkeiten des Arbeitslosen angemessen ist, seine Gesundheit und Sittlichkeit nicht gefährdet und angemessen entlohnt ist. Bei der Beurteilung der Zumutbarkeit einer Beschäftigung ist weiters auf das Alter des Arbeitslosen, auf die noch zu erwartende Dauer der Berufstätigkeit, auf die allfällige Notwendigkeit zu übersiedeln oder zu pendeln sowie auf die Dauer einer allfälligen Arbeitsmarktausbildung Bedacht zu nehmen. Im übrigen finden die Bestimmungen des § 9 Abs. 3 und 4 des Arbeitslosenversicherungsgesetzes 1977 sinngemäß Anwendung.
+(3) Der Bundesminister für Arbeit und Soziales stellt nach Anhörung des Verwaltungsrates des Arbeitsmarktservice im Einvernehmen mit den Bundesministern für Finanzen und wirtschaftliche Angelegenheiten fest, in welchen Wirtschaftszweigen bei der Einschränkung oder Stillegung von Betrieben anzunehmen ist, daß diese mit wirtschaftlichen Schwierigkeiten im Sinne des Abs. 1 Z 1 lit. b im Zusammenhang stehen.
+(4) Wenn unterschiedliche Verhältnisse in einem Wirtschaftszweig es erforderlich erscheinen lassen, hat der Bundesminister für soziale Verwaltung in der gemäß Abs. 3 zu treffenden Feststellung auszusprechen, daß vor der Einschränkung oder Stillegung eines Betriebes das örtlich zuständige Landesdirektorium des Arbeitsmarktservice festzustellen hat, ob die Einschränkung oder Stillegung mit wirtschaftlichen Schwierigkeiten im Sinne des Abs. 1 Z 1 lit. b im Zusammenhang steht.
+(5) Wirtschaftliche Schwierigkeiten im Sinne des Abs. 1 Z 1 lit. b sind in einem Wirtschaftszweig jedenfalls gegeben, wenn die einschlägigen Produkte zwar unter die Abkommen zwischen der Republik Österreich und den Europäischen Gemeinschaften fallen, aber dem normalen Zollabbauschema der Abkommen nicht unterliegen.
+(6) Eine Betriebseinschränkung oder eine Betriebsstillegung infolge der Abkommen zwischen der Republik Österreich und den Europäischen Gemeinschaften begründet einen Anspruch auf Sonderunterstützung nur dann, wenn die Betriebseinschränkung oder die Betriebsstillegung bis spätestens zum Ablauf von drei Jahren nach Abschluß des Zollabbaues erfolgt.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12096614","since":"1986-01-01","amended_by":"BGBl. Nr. 568/1985"} -->
 
@@ -101,6 +117,11 @@ Sozialversicherungsgesetzes bzw. § 120 des Bauern-Sozialversicherungsgesetzes l
 
 **Anwendung der Vorschriften des Arbeitslosenversicherungsgesetzes 1958**
 § 13. Im übrigen gelten die §§ 1, 8, 9 Abs. 1, 3 und 4, 10 bis 15, 17 Abs. 2, 22 Abs. 1, 24, 25, 44 bis 48, 49 Abs. 2, 50 bis 55, 57 sowie 67 bis 73 des Arbeitslosenversicherungsgesetzes 1977 sinngemäß.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12096603","since":"1994-07-01"} -->
+
+§ 14 (Anm.: aufgehoben durch BGBl. Nr. 314/1994)
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12096604","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
