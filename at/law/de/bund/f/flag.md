@@ -293,7 +293,7 @@ sofern die Tat nicht nach anderen Vorschriften strenger zu ahnden ist. Bei beson
 - a) eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Schule im Inland als ordentlicher Schüler besucht oder
 - b) eine gleichartige Schule im grenznahen Gebiet im Ausland als ordentlicher Schüler besucht, die für das Kind günstiger zu erreichen ist als eine inländische Schule, wenn bei Pflichtschulen hiefür die schulbehördliche Bewilligung vorliegt, oder
 - c) eine im Bundesgesetz vom 22. März 1961, BGBl. Nr. 102, betreffend die Regelung des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste geregelte Schule oder eine Bundeshebammenlehranstalt (Hebammengesetz 1963, BGBl. Nr. 3/1964) besucht und
-der kürzeste Weg zwischen Wohnung und Schule in einer Richtung (Schulweg) mindestens 2 km lang ist. Für ein behindertes Kind besteht Anspruch auf Schulfahrtbeihilfe auch dann, wenn der Schulweg weniger als 2 km lang ist und dem Kind die Zurücklegung dieses Weges ohne Benutzung eines Verkehrsmittels nicht zumutbar ist.
+der kürzeste Weg zwischen der Wohnung im Inland und der Schule in einer Richtung (Schulweg) mindestens 2 km lang ist. Für ein behindertes Kind besteht Anspruch auf Schulfahrtbeihilfe auch dann, wenn der Schulweg weniger als 2 km lang ist und dem Kind die Zurücklegung dieses Weges ohne Benutzung eines Verkehrsmittels nicht zumutbar ist.
 (2) Anspruch auf Schulfahrtbeihilfe haben auch Vollwaisen, denen Familienbeihilfe gewährt wird (§ 6) oder die nur deswegen keinen Anspruch auf Familienbeihilfe haben, weil sie Anspruch auf eine gleichartige ausländische Beihilfe haben (§ 4 Abs. 1), wenn die Vollwaise
 - a) eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Schule im Inland als ordentlicher Schüler besucht oder
 - b) eine gleichartige Schule im grenznahen Gebiet im Ausland als ordentlicher Schüler besucht, die günstiger zu erreichen ist als eine inländische Schule, wenn bei Pflichtschulen hiefür die schulbehördliche Bewilligung vorliegt, oder
@@ -322,7 +322,7 @@ und der Schulweg mindestens 2 km lang ist. Behinderte Vollwaisen haben auch dann
 - b) an drei oder vier Schultagen in der Woche zurückgelegt wird, monatlich 180 S,
 - c) an mehr als vier Schultagen in der Woche zurückgelegt wird, monatlich 270 S.
 (3) Werden für die Benutzung eines öffentlichen Verkehrsmittels durch den Schüler höhere Kosten als die in den Abs. 1 und 2 vorgesehenen Pauschbeträge nachgewiesen, so richtet sich die monatliche Schulfahrtbeihilfe nach der Höhe der in einem Kalendermonat aufgelaufenen, notwendigen tarifmäßigen Kosten. Steht ein geeignetes öffentliches Verkehrsmittel nicht zur Verfügung, erhöhen sich die in den Abs. 1 und 2 vorgesehenen Pauschbeträge um 100 vH.
-(4) Die Schulfahrtbeihilfe beträgt, wenn der Schüler für Zwecke des Schulbesuches eine Zweitunterkunft außerhalb seines Hauptwohnortes am Schulort oder in der Nähe des Schulortes bewohnt, bei einer Entfernung zwischen der Wohnung im Hauptwohnort und der Zweitunterkunft
+(4) Die Schulfahrtbeihilfe beträgt, wenn der Schüler für Zwecke des Schulbesuches eine Zweitunterkunft außerhalb seines inländischen Hauptwohnortes am Schulort oder in der Nähe des Schulortes bewohnt, bei einer Entfernung zwischen der Wohnung im Hauptwohnort und der Zweitunterkunft
 - a) bis einschließlich 50 km monatlich 260 S,
 - b) über 50 km bis einschließlich 100 km monatlich 440 S,
 - c) über 100 km bis einschließlich 200 km monatlich 520 S,
@@ -336,12 +336,12 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 <!-- {"label":"§ 30d","id":"NOR12109678","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
 
 § 30d. (1) Die Schulfahrtbeihilfe wird für ein Kind nur einmal gewährt. Wird die Familienbeihilfe für ein Kind gemäß § 12 einer anderen Person als dem Anspruchsberechtigten ausgezahlt, so ist die Schulfahrtbeihilfe für das Kind der Person zu gewähren, der die Familienbeihilfe ausgezahlt wird.
-(2) Die Schulfahrtbeihilfe wird für jeden Monat gewährt, in dem der Schüler die Schule besucht, in einem Schuljahr (Studienjahr) jedoch höchstens für 10 Monate. Liegen in einem Monat die Voraussetzungen für die Gewährung verschieden hoher Pauschbeträge vor, so ist die Schulfahrtbeihilfe in Höhe des höheren Pauschbetrages zu gewähren.
+(2) Die Schulfahrtbeihilfe wird für jeden Monat gewährt, in dem der Schüler die Schule besucht, in einem Schuljahr (Studienjahr) jedoch höchstens für zehn Monate. Die Schulfahrtbeihilfe gemäß § 30c Abs. 4 wird für einen Monat nicht gewährt, in dem der Unterrichtsbetrieb in der ersten Woche dieses Monats endet oder in der letzten Woche dieses Monats beginnt. Liegen in einem Monat die Voraussetzungen für die Gewährung verschieden hoher Pauschbeträge vor, so ist die Schulfahrtbeihilfe in Höhe des höheren Pauschbetrages zu gewähren.
 
 ## § 30e
 <!-- {"label":"§ 30e","id":"NOR12109679","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
 
-§ 30e. (1) Die Schulfahrtbeihilfe ist nur auf Antrag zu gewähren. Der Antrag ist bei dem nach Abs. 2 zuständigen Finanzamt bis 31. Dezember des Kalenderjahres einzubringen, in dem das Schuljahr (Studienjahr) endet, für welches die Schulfahrtbeihilfe begehrt wird. § 10 Abs. 5 ist sinngemäß anzuwenden.
+§ 30e. (1) Die Schulfahrtbeihilfe ist nur auf Antrag zu gewähren. Der Antrag ist bei dem nach Abs. 2 zuständigen Finanzamt bis 30. Juni des Kalenderjahres einzubringen, das dem Kalenderjahr folgt, in dem das Schuljahr (Studienjahr) endet, für welches die Schulfahrtbeihilfe begehrt wird. § 10 Abs. 5 ist sinngemäß anzuwenden.
 (2) Zur Entscheidung über einen Antrag auf Gewährung der Schulfahrtbeihilfe ist das Finanzamt zuständig, das für die Gewährung der Familienbeihilfe zuständig ist (§ 13). Insoweit einem Antrag nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
 (3) Die Schulfahrtbeihilfe ist nur zu gewähren, wenn der Antragsteller eine Bestätigung der Schule vorlegt, aus der die Staatsbürgerschaft des Schülers, der Schulbesuch und der Wohnort des Schülers hervorgehen.
 (4) Die Schulfahrtbeihilfe wird für ein Schuljahr (Studienjahr) nur einmal, nach Ablauf des Unterrichtsjahres (Sommersemesters) gewährt.
@@ -368,7 +368,7 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 <!-- {"label":"§ 30h","id":"NOR12109680","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
 
 § 30h. (1) Zu Unrecht bezogene Schulfahrtbeihilfe ist zurückzuzahlen.
-(2) Der Schüler hat den von der Republik Österreich für eine Schülerfreifahrt geleisteten Fahrpreis (§ 30f Abs. 1 und 2) zu ersetzen, wenn er die Schülerfreifahrt durch unwahre Angaben erlangt hat. Für diese Ersatzpflicht des Schülers haftet der Erziehungsberechtigte, wenn der Schüler noch minderjährig ist. Über die Verpflichtung zum Ersatz entscheidet die nach dem Wohnsitz oder gewöhnlichen Aufenthalt des Schülers zuständige Finanzlandesdirektion, gegen deren Entscheidung die Berufung an das Bundesministerium für Familie, Jugend und Konsumentenschutz zulässig ist. Die Bestimmungen der Bundesabgabenordnung sind sinngemäß anzuwenden.
+(2) Der Schüler hat den von der Republik Österreich für eine Schülerfreifahrt geleisteten Fahrpreis (§ 30f Abs. 1 und 2) zu ersetzen, wenn er die Schülerfreifahrt durch unwahre Angaben erlangt hat oder weiter in Anspruch genommen hat, obwohl die Voraussetzungen weggefallen sind. Für diese Ersatzpflicht des Schülers haftet der Erziehungsberechtigte, wenn der Schüler noch minderjährig ist. Über die Verpflichtung zum Ersatz entscheidet die nach dem Wohnsitz oder gewöhnlichen Aufenthalt des Schülers zuständige Finanzlandesdirektion, gegen deren Entscheidung die Berufung an das Bundesministerium für Familie, Jugend und Konsumentenschutz zulässig ist. Die Bestimmungen der Bundesabgabenordnung sind sinngemäß anzuwenden.
 (3) Die Oberbehörden sind ermächtigt, in Ausübung des Aufsichtsrechtes die nachgeordneten Abgabenbehörden anzuweisen, von der Rückforderung der zu Unrecht bezogenen Schulfahrtbeihilfe (Abs. 1) sowie vom Ersatz des für eine Schülerfreifahrt geleisteten Fahrpreises (Abs. 2) abzusehen, wenn die Rückforderung bzw. die Geltendmachung des Ersatzanspruches unbillig wäre.
 (4) Wer vorsätzlich oder grob fahrlässig Schulfahrtbeihilfe zu Unrecht bezieht oder durch unwahre Angaben einen Schülerfreifahrausweis zu Unrecht erlangt, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür mit einer Geldstrafe bis zu 5000 S zu bestrafen. Der Versuch ist strafbar. Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1950) beträgt zwei Jahre.
 
@@ -382,7 +382,7 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 <!-- {"label":"§ 30j","id":"NOR12109681","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
 
 **Abschnitt Ib**
-**Freifahrten für Lehrlinge**
+**Freifahrten und Fahrtenbeihilfe für Lehrlinge**
 § 30j. (1) Der Bundesminister für Umwelt, Jugend und Familie ist ermächtigt, mit Verkehrsunternehmen des öffentlichen Verkehrs Verträge abzuschließen, wonach der Bund den Verkehrsunternehmen die im Tarif jeweils vorgesehenen Fahrpreise für die Beförderung der Lehrlinge zwischen der Wohnung und der betrieblichen Ausbildungsstätte ersetzt, wenn sich die Verkehrsunternehmen zur freien Beförderung der Lehrlinge unter der Voraussetzung verpflichten, daß die am 1. Mai 1992 geltenden Lehrlingstarife prozentuell nur in dem Verhältnis geändert werden, wie der Preis für den Einzelfahrschein geändert wird, höchstens jedoch im Ausmaß der prozentuellen Fahrpreisänderung für die Schülerzeitkarte. Der zu ersetzende Fahrpreis ist nach den für die in Betracht kommenden Benützer des öffentlichen Verkehrsmittels jeweils vorgesehenen weitestgehenden Ermäßigungen zu ermitteln; eine Pauschalierung ist zulässig. Soweit der Fahrpreisersatz nicht der Umsatzsteuer nach dem Umsatzsteuergesetz 1972 unterliegt, vermindert er sich um den entsprechenden Betrag.
 (2) Der Fahrpreisersatz darf nur für Lehrlinge in einem gesetzlich anerkannten Lehrverhältnis geleistet werden, die eine betriebliche Ausbildungsstätte im Bundesgebiet oder im grenznahen Gebiet im Ausland besuchen und für die Familienbeihilfe bezogen wird. Die Leistung des Fahrpreisersatzes ist bei Lehrlingen, die nicht die österreichische Staatsbürgerschaft besitzen, überdies davon abhängig zu machen, daß eine Bestätigung des Finanzamtes beigebracht wird, wonach für den Lehrling Familienbeihilfe bezogen wird.
 
@@ -396,6 +396,43 @@ Die Entfernung ist nach der Wegstrecke des zwischen der Wohnung im Hauptwohnort 
 <!-- {"label":"§ 30l","id":"NOR12095407","since":"1992-09-01","amended_by":"BGBl. Nr. 311/1992"} -->
 
 § 30l. § 30h ist sinngemäß anzuwenden.
+
+## § 30m
+<!-- {"label":"§ 30m","id":"NOR12109682","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
+
+§ 30m. (1) Anspruch auf Fahrtenbeihilfe für Lehrlinge haben Personen für Kinder, für die ihnen Familienbeihilfe gewährt oder ausgezahlt (§ 12) wird oder für die sie nur deswegen keinen Anspruch auf Familienbeihilfe haben, weil sie Anspruch auf eine gleichartige ausländische Beihilfe haben (§ 4 Abs. 1), wenn das Kind als Lehrling in einem gesetzlich anerkannten Lehrverhältnis steht und eine betriebliche Ausbildungsstätte im Bundesgebiet oder im grenznahen Gebiet im Ausland besucht.
+(2) Anspruch auf Fahrtenbeihilfe für Lehrlinge haben auch Vollwaisen in einem gesetzlich anerkannten Lehrverhältnis, denen Familienbeihilfe gewährt wird (§ 6) oder die nur deswegen keinen Anspruch auf Familienbeihilfe haben, weil sie Anspruch auf eine gleichartige ausländische Beihilfe haben (§ 4 Abs. 1), wenn die Vollwaise eine betriebliche Ausbildungsstätte im Bundesgebiet oder im grenznahen Gebiet im Ausland besucht.
+(3) Die Fahrtenbeihilfe wird gewährt, wenn der kürzeste Weg zwischen der Wohnung und der betrieblichen Ausbildungsstätte in einer Richtung mindestens 2 km lang ist; für einen behinderten Lehrling wird eine Fahrtenbeihilfe auch dann gewährt, wenn dieser Weg weniger als 2 km lang ist und dem Lehrling die Zurücklegung dieses Weges nur mit Benutzung eines Verkehrsmittels möglich ist.
+(4) Wird der Lehrling im Rahmen seiner Ausbildung in verschiedenen Ausbildungsstätten desselben Unternehmens abwechselnd eingesetzt, gilt als maßgeblicher Weg zwischen der Wohnung und der betrieblichen Ausbildungsstätte der Weg zwischen der Wohnung und der im Lehrvertrag ausgewiesenen betrieblichen Ausbildungsstätte. Sind im Lehrvertrag mehrere betriebliche Ausbildungsstätten ausgewiesen, ist jene Betriebsstätte maßgebend, in welcher die Ausbildung des Lehrlings überwiegend erfolgt ist.
+(5) Kein Anspruch auf Fahrtenbeihilfe besteht für Lehrlinge, welche eine unentgeltliche Beförderung auf dem Weg zwischen der Wohnung und der betrieblichen Ausbildungsstätte oder auf einem Teil dieses Weges in Anspruch nehmen können. Kein Anspruch auf Fahrtenbeihilfe besteht für behinderte Lehrlinge, welche eine unentgeltliche Beförderung auf dem Weg zwischen der Wohnung und der betrieblichen Ausbildungsstätte in Anspruch nehmen können.
+(6) Kein Anspruch auf Fahrtenbeihilfe besteht für den fallweisen Besuch von betrieblichen Ausbildungsstätten.
+
+## § 30n
+<!-- {"label":"§ 30n","id":"NOR12109683","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
+
+§ 30n. Die Fahrtenbeihilfe für Lehrlinge beträgt, wenn der Weg zwischen der Wohnung und der betrieblichen Ausbildungsstätte in jeder Richtung wenigstens dreimal pro Woche zurückgelegt wird, bei einer Wegstrecke in einer Richtung
+- a) bis 10 km oder wenn der Weg innerhalb eines Ortsgebietes zurückgelegt wird monatlich 70 S,
+- b) über 10 km monatlich 100 S.
+
+## § 30o
+<!-- {"label":"§ 30o","id":"NOR12109684","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
+
+§ 30o. (1) Die Fahrtenbeihilfe wird für einen Lehrling nur einmal gewährt. Wird die Familienbeihilfe für den Lehrling gemäß § 12 einer anderen Person als dem Anspruchsberechtigten ausgezahlt, so ist die Fahrtenbeihilfe der Person zu gewähren, der die Familienbeihilfe ausgezahlt wird.
+(2) Die Fahrtenbeihilfe für Lehrlinge wird für jeden Monat gewährt, in dem der Lehrling auf Grund eines gültigen Lehrverhältnisses in Ausbildung steht, in einem Kalenderjahr jedoch höchstens für neun Monate. Liegen infolge Wechsels des Lehrverhältnisses in einem Monat die Voraussetzungen für die Gewährung verschieden hoher Pauschbeträge gemäß § 30n vor, so ist die jeweilige Fahrtenbeihilfe in Höhe des höheren Pauschbetrages zu gewähren.
+
+## § 30p
+<!-- {"label":"§ 30p","id":"NOR12109685","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
+
+§ 30p. (1) Die Fahrtenbeihilfe für Lehrlinge ist nur auf Antrag zu gewähren. § 10 Abs. 5 ist sinngemäß anzuwenden. Der Antrag ist bei dem nach § 30e Abs. 2 zuständigen Finanzamt für jedes Kalenderjahr nach Ablauf dieses Kalenderjahres, längstens bis 30. Juni des nachfolgenden Kalenderjahres einzubringen.
+(2) Die Fahrtenbeihilfe für Lehrlinge ist nur zu gewähren, wenn der Antragsteller eine Bestätigung des Lehrberechtigten des Lehrlings vorlegt, aus der hervorgeht, an welcher Ausbildungsstätte und über welchen Zeitraum der Lehrling ausgebildet wurde.
+(3) Zur Entscheidung über einen Antrag auf Gewährung der Fahrtenbeihilfe für Lehrlinge ist das Finanzamt zuständig, das für die Gewährung der Familienbeihilfe zuständig ist (§ 13). Insoweit einem Antrag nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
+(4) Die Fahrtenbeihilfe wird für ein Kalenderjahr nur einmal, nach Ablauf des Kalenderjahres, gewährt. § 30h ist sinngemäß anzuwenden.
+
+## § 30q
+<!-- {"label":"§ 30q","id":"NOR12109686","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
+
+§ 30q. (1) Der Anspruch auf die Fahrtenbeihilfe für Lehrlinge ist nicht pfändbar.
+(2) Die zur Durchführung von Verfahren nach den Bestimmungen dieses Abschnittes erforderlichen Schriften sowie Bestätigungen der Lehrberechtigten gemäß § 30p Abs. 2 sind von den Stempelgebühren befreit.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12095408","since":"1987-01-01","amended_by":"BGBl. Nr. 652/1989"} -->
@@ -628,7 +665,7 @@ bezieht.
 (3) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen wird ein Beitrag zum Karenzurlaubsgeld nach dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, in Höhe von 50 vH, im Jahr 1993 in Höhe von 58 vH, im Jahr 1994 und den Folgejahren in Höhe von 70 vH des Gesamtaufwandes (Barleistung einschließlich der hierauf entfallenden Krankenversicherungsbeiträge) für Karenzurlaubsgeld an die Arbeitslosenversicherung geleistet. Weiters ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen der Aufwand für die Teilzeitbeihilfe (Barleistung einschließlich Krankenversicherungsbeiträge) nach dem Arbeitslosenversicherungsgesetz 1977 zur Gänze zu tragen. Der Beitrag zum Karenzurlaubsgeld und der Aufwand für die Teilzeitbeihilfe sind für jedes Jahr auf Grund des im jeweiligen Rechnungsabschluß des Bundes ausgewiesenen Gebarungsergebnisses der Arbeitslosenversicherung im nachhinein zu leisten; es können hierauf Vorschüsse geleistet werden.
 (4) Die Mittel des Ausgleichsfonds für Familienbeihilfen, Sektion A, werden durch Beiträge der Dienstgeber (Dienstgeberbeitrag) aufgebracht.
 (5) Die Mittel des Ausgleichsfonds für Familienbeihilfen, Sektion B, werden wie folgt aufgebracht:
-- a) Vom Aufkommen an Einkommensteuer sind jährlich 9 500 Millionen Schilling vor Abzug aller im jeweiligen Finanzausgleichsgesetz vorgesehenen Ertragsanteile dem Ausgleichsfonds für Familienbeihilfen zuzuweisen, wobei die Zuweisung zu 25 vH zu Lasten des Aufkommens an veranlagter Einkommensteuer und zu 75 vH zu Lasten des Aufkommens an Lohnsteuer zu erfolgen hat. Die Zuweisung aus dem Aufkommen an veranlagter Einkommensteuer hat in Teilbeträgen von je 593 750 000 Schilling in den Monaten März, Juni, September und Dezember zu erfolgen. Die Zuweisung aus dem Aufkommen an Lohnsteuer hat monatlich in Teilbeträgen von je 593 750 000 Schilling zu erfolgen. Die länderweise Aufteilung hat verhältnismäßig dem in den einzelnen Ländern im vorhergehenden Kalenderjahr erzielten Aufkommen an veranlagter Einkommensteuer bzw. an Lohnsteuer zu entsprechen;
+- a) Vom Aufkommen an Einkommensteuer sind jährlich 9 500 Millionen Schilling vor Abzug aller im jeweiligen Finanzausgleichsgesetz vorgesehenen Ertragsanteile dem Ausgleichsfonds für Familienbeihilfen zuzuweisen, wobei die Zuweisung zu 25 vH zu Lasten des Aufkommens an veranlagter Einkommensteuer und zu 75 vH zu Lasten des Aufkommens an Lohnsteuer zu erfolgen hat. Die Zuweisung aus dem Aufkommen an veranlagter Einkommensteuer hat in Teilbeträgen von je 593 750 000 Schilling in den Monaten Februar, Mai, August und November zu erfolgen. Die Zuweisung aus dem Aufkommen an Lohnsteuer hat monatlich in Teilbeträgen von je 593 750 000 Schilling zu erfolgen. Die länderweise Aufteilung hat verhältnismäßig dem in den einzelnen Ländern im vorhergehenden Kalenderjahr erzielten Aufkommen an veranlagter Einkommensteuer bzw. an Lohnsteuer zu entsprechen;
 - b) durch Anteile am Aufkommen an Körperschaftsteuer und an Einkommensteuer in Höhe von 2,29 vH;
 - c) durch Beiträge von land- und forstwirtschaftlichen Betrieben;
 - d) durch Beiträge der Länder (Länderbeitrag);
@@ -855,7 +892,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 - 1. hinsichtlich des § 12 Abs. 2 und des § 28, soweit es sich um die Befreiung von den Gerichts- und Justizverwaltungsgebühren handelt, der Bundesminister für Justiz,
 - 2. hinsichtlich des § 30g Abs. 1 der Bundesminister für Unterricht und Kunst, hinsichtlich der Universitäten und Hochschulen der Bundesminister für Wissenschaft und Forschung, hinsichtlich der im § 30a Abs. 1 lit. c genannten Schulen der Bundesminister für Gesundheit und Umweltschutz, jeweils im Einvernehmen mit dem Bundesminister für Familie, Jugend und Konsumentenschutz,
 - 3. hinsichtlich des § 31c Abs. 3 der Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Familie, Jugend und Konsumentenschutz,
-- 4. hinsichtlich der §§ 28, 30i Abs. 2, 31f und 37 Abs. 2, soweit es sich um die Befreiung von den Stempelgebühren handelt, sowie hinsichtlich des § 39 Abs. 5 lit. a, § 45 Abs. 1 zweiter Satz und § 46a Abs. 3 der Bundesminister für Finanzen,
+- 4. hinsichtlich der §§ 28, 30i Abs. 2, 30q Abs. 2, 31f und 37 Abs. 2, soweit es sich um die Befreiung von den Stempelgebühren handelt, sowie hinsichtlich des § 39 Abs. 5 lit. a, § 45 Abs. 1 zweiter Satz und § 46a Abs. 3 der Bundesminister für Finanzen,
 - 5. hinsichtlich des § 8 Abs. 6, soweit es sich um die Begutachtung durch ein Landesinvalidenamt handelt, der Bundesminister für Arbeit und Soziales,
 - 6. im übrigen der Bundesminister für Familie, Jugend und Konsumentenschutz.
 
