@@ -13,7 +13,7 @@ language_status: "official"
 # Ausländerbeschäftigungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40033750","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40048084","since":"2004-01-01","amended_by":"BGBl. I Nr. 133/2003"} -->
 
 Abschnitt I
 Allgemeine Bestimmungen
@@ -25,7 +25,7 @@ Geltungsbereich
 - c) Ausländer hinsichtlich ihrer Tätigkeiten in diplomatischen oder berufskonsularischen Vertretungen oder in mit diplomatischen Vorrechten ausgestatteten zwischenstaatlichen Organisationen oder in ständigen Vertretungen bei solchen Organisationen oder hinsichtlich ihrer Tätigkeiten als Bedienstete solcher Ausländer;
 - d) Ausländer hinsichtlich ihrer seelsorgerischen Tätigkeiten im Rahmen von gesetzlich anerkannten Kirchen und Religionsgesellschaften;
 - e) Ausländer hinsichtlich ihrer Tätigkeiten als Besatzungsmitglieder von See- und Binnenschiffen, es sei denn, sie üben eine Tätigkeit bei einem Unternehmen mit Sitz im Bundesgebiet aus;
-- f) (Anm.: aufgehoben durch BGBl. Nr. 895/1995)
+- f) besondere Führungskräfte (§ 2 Abs. 5a), ihre drittstaatsangehörigen Ehegatten und Kinder (lit. l) sowie ihre ausländischen Bediensteten, die seit mindestens einem Jahr in einem direkten und rechtmäßigen Arbeitsverhältnis zur besonderen Führungskraft stehen und deren Weiterbeschäftigung unter Einhaltung der geltenden Lohn- und Arbeitsbedingungen sowie der sozialversicherungsrechtlichen Vorschriften zur Unterstützung der Führungskraft erforderlich ist;
 - g) Ausländer hinsichtlich ihrer Tätigkeiten als Berichterstatter für ausländische Medien in Wort, Ton und Bild für die Dauer ihrer Akkreditierung als Auslandskorrespondenten beim Bundeskanzleramt sowie Ausländer hinsichtlich ihrer für die Erfüllung der Aufgaben dieser Berichterstatter unbedingt erforderlichen Tätigkeiten für die Dauer ihrer Notifikation beim Bundeskanzleramt;
 - h) (Anm.: aufgehoben durch BGBl. I Nr. 78/1997)
 - i) Ausländer hinsichtlich ihrer Tätigkeit als Honorarprofessoren, Gastprofessoren, Lektoren, Instruktoren, Lehrbeauftragte oder Vertragsassistenten an österreichischen Universitäten, an der Akademie der bildenden Künste oder an Kunsthochschulen;
@@ -38,7 +38,7 @@ Geltungsbereich
 (5) Die Bundesregierung kann auf Vorschlag des Bundesministers für Wirtschaft und Arbeit durch Vereinbarungen mit Nachbarstaaten auf der Grundlage dieses Bundesgesetzes und auf Basis der Gegenseitigkeit Kontingente für die Beschäftigung von Schlüsselkräften (§ 2 Abs. 5) und Pendlern (§ 2 Abs. 8) festlegen. Sie hat dabei die Lage und Entwicklung des Arbeitsmarktes zu berücksichtigen und die Interessenvertretungen der Arbeitgeber und der Arbeitnehmer anzuhören. Die Bundesländer können Vorschläge zum Abschluss solcher Vereinbarungen erstatten. Die in der Niederlassungsverordnung (§ 18 FrG) festgelegte Anzahl von Quotenplätzen wird durch derartige Vereinbarungen nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40033751","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
+<!-- {"label":"§ 2","id":"NOR40048085","since":"2004-01-01","amended_by":"BGBl. I Nr. 133/2003"} -->
 
 Begriffsbestimmungen
 § 2. (1) Als Ausländer im Sinne dieses Bundesgesetzes gilt, wer nicht die österreichische Staatsbürgerschaft besitzt.
@@ -63,6 +63,7 @@ Arbeitsleistungen für die Gesellschaft erbringt, die typischerweise in einem Ar
 - 3. der Ausländer übt einen maßgeblichen Einfluss auf die Führung des Betriebes (Führungskraft) aus oder
 - 4. die beabsichtigte Beschäftigung hat einen Transfer von Investitionskapital nach Österreich zur Folge oder
 - 5. der Ausländer verfügt über einen Abschluss einer Hochschul- oder Fachhochschulausbildung oder einer sonstigen fachlich besonders anerkannten Ausbildung.
+(5a) Als besondere Führungskräfte gelten Ausländer, die leitende Positionen auf der Vorstands- oder Geschäftsleitungsebene in international tätigen Konzernen oder Unternehmen innehaben oder international anerkannte Forscher sind und deren Beschäftigung der Erschließung oder dem Ausbau nachhaltiger Wirtschaftsbeziehungen oder der Schaffung oder Sicherung qualifizierter Arbeitsplätze im Bundesgebiet dient und die eine monatliche Bruttoentlohnung von durchwegs mindestens 120 vH der Höchstbeitragsgrundlage gemäß § 108 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes (ASVG) zuzüglich Sonderzahlungen erhalten.
 (6) EWR-Bürger sind Ausländer, die Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) sind.
 (7) Grenzgänger sind Ausländer, die ihren Wohnsitz in einem Nachbarstaat haben, in den sie täglich zurückkehren, und die sich zur Ausübung einer Erwerbstätigkeit in einem unmittelbar an diesen Staat grenzenden politischen Bezirk in Österreich oder in den Freistädten Eisenstadt oder Rust aufhalten.
 (8) Pendler sind Ausländer, die einen Wohnsitz in einem Nachbarstaat haben, dessen Staatsangehörigkeit sie besitzen, in den sie zumindest einmal wöchentlich zurückkehren, und die sich zur Ausübung einer Erwerbstätigkeit in Österreich aufhalten.
@@ -98,7 +99,7 @@ beschäftigt werden, bedürfen keiner Beschäftigungsbewilligung. Verrichten Aus
 (10) Die Anzeigebestätigung gemäß Abs. 5 ist zu widerrufen, wenn der Antragsteller anläßlich der Anzeige des Volontariates oder des Ferial- oder Berufspraktikums über wesentliche Tatsachen wissentlich falsche Angaben gemacht oder solche Tatsachen verschwiegen hat oder wenn der Ausländer Tätigkeiten verrichtet, die nicht einem Volontariat gemäß Abs. 5 oder Abs. 9 oder dem von der Bildungseinrichtung vorgeschriebenen Ferial- oder Berufspraktikum entsprechen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40033753","since":"2003-01-01","amended_by":"BGBl. I Nr. 126/2002"} -->
+<!-- {"label":"§ 4","id":"NOR40048086","since":"2004-01-01","amended_by":"BGBl. I Nr. 133/2003"} -->
 
 Abschnitt II
 Beschäftigungsbewilligung
@@ -132,6 +133,7 @@ es sei denn, der Arbeitgeber macht glaubhaft, daß die Kündigung oder die Ableh
 - 2. die Beschäftigung des Ausländers im Hinblick auf seine fortgeschrittene Integration geboten erscheint oder
 - 3. die Beschäftigung im Rahmen eines Kontingents gemäß § 5 ausgeübt werden soll oder
 - 4. der Ausländer die Voraussetzungen des § 2 Abs. 5 erfüllt oder
+- 4a. der Ausländer Ehegatte oder Kind einer Schlüsselkraft gemäß § 2 Abs. 5 ist oder
 - 5. die Beschäftigung auf Grund einer zwischenstaatlichen Vereinbarung ausgeübt werden soll oder
 - 6. der Ausländer einer Personengruppe angehört, die auch nach Überziehung der Bundeshöchstzahl zu einer Beschäftigung zugelassen werden darf (§ 12a Abs. 2).
 (7) Sofern der Bundesminister für Wirtschaft und Arbeit keine Verordnung zur Überziehung der Bundeshöchstzahl erlassen hat (§ 12a Abs. 2), dürfen nach Überziehung der Bundeshöchstzahl weitere Beschäftigungsbewilligungen nur mehr für Ausländer erteilt werden, die Anspruch auf Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609, haben oder auf Grund eines Bundesgesetzes, allgemein anerkannter Regeln des Völkerrechts oder sonstiger zwischenstaatlicher Vereinbarungen zu einer Beschäftigung in Österreich zuzulassen sind.
