@@ -351,7 +351,7 @@ erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete l
 (3) Die Abs. 1 und 2 sind auch auf die Hinterbliebenen nach den in Abs. 1 angeführten Ballett- und Chormitgliedern anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12112854","since":"1997-12-30","amended_by":"BGBl. I Nr. 138/1997"} -->
+<!-- {"label":"§ 22","id":"NOR12114778","since":"1998-08-15","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 **Wirksamkeitsbeginn.**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. September 1958 in Kraft.
@@ -377,6 +377,12 @@ erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete l
 - 1. § 5a samt Überschrift mit 1. Jänner 1998,
 - 2. § 11 samt Überschrift mit 1. Jänner 2000,
 - 3. § 5 samt Überschrift, § 6 Abs. 3 Z 1, § 6a Abs. 3 und 4, § 8 Abs. 1, § 10 Abs. 1 und 3, § 10a, § 18c samt Überschrift und § 21a Abs. 2 mit 1. Jänner 2003.
+(14) In der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 treten in Kraft:
+- 1. § 10 Abs. 6 mit 1. August 1997,
+- 2. § 5 samt Überschrift in der Fassung des Art. XX Z 1, § 6 Abs. 3 in der Fassung des Art. XX Z 3, § 6a Abs. 4 in der Fassung des Art. XX Z 6, § 8 Abs. 1 in der Fassung des Art. XX Z 8, § 10 Abs. 1 und 3 in der Fassung der Art. XX Z 10 und 13, § 11 und § 18c Abs. 4 und 5 mit 1. Jänner 1998,
+- 3. § 18c Abs. 6 und 7 mit 1. Jänner 2000,
+- 4. die §§ 5 bis 5b samt Überschriften in der Fassung des Art. XX Z 2, § 6 Abs. 3 in der Fassung des Art. XX Z 4, § 6a Abs. 3, § 6a Abs. 4 in der Fassung des Art. XX Z 7, § 8 Abs. 1 in der Fassung des Art. XX Z 9, § 10 Abs. 1 bis 3 in der Fassung des Art. XX Z 11, 12 und 14 und § 18c Abs. 1 bis 3 mit 1. Jänner 2003.
+(15) Die §§ 18d bis 18f samt Überschrift treten mit 1. Jänner 2003 in Kraft und mit Ablauf des 31. Dezember 2019 außer Kraft. Sie sind auf Ruhegenüsse und auf nach im Dienststand verstorbenen Bundestheaterbediensteten gebührende Versorgungsgenüsse, die in diesem Zeitraum erstmalig gebühren, über den Zeitpunkt des Außerkrafttretens hinaus weiter anzuwenden.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
