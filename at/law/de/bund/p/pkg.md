@@ -13,7 +13,7 @@ language_status: "official"
 # Pensionskassengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12088326","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 1","id":"NOR12089064","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Eine Pensionskasse ist ein Unternehmen, das nach diesem Bundesgesetz berechtigt ist, Pensionskassengeschäfte zu betreiben.
@@ -23,6 +23,11 @@ language_status: "official"
 (2a) Der in Abs. 2 genannte Abfindungsgrenzbetrag von 120 000 S vermindert oder erhöht sich jeweils dann in Schritten zu 5 000 S, wenn seine Veränderung auf Grund Valorisierung mit dem entsprechend dem vom Österreichischen Statistischen Zentralamt für den Monat Juli eines Kalenderjahres verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Indexes gegenüber dem 1. Jänner 1997 den Betrag von 5 000 S übersteigt oder unterschreitet. Der neue Abfindungsgrenzbetrag gilt ab 1. Jänner des auf die Anpassung folgenden Kalenderjahres. Der Bundesminister für Finanzen hat den neuen Abfindungsgrenzbetrag sowie den Zeitpunkt, ab dem dieser wirksam wird, im Amtsblatt der Österreichischen Finanzverwaltung kundzumachen.
 (3) Pensionskassen dürfen keine Geschäfte betreiben, die nicht mit der Verwaltung von Pensionskassen zusammenhängen.
 (4) Die Bestimmungen dieses Bundesgesetzes finden für Unternehmen der Vertragsversicherung mit Ausnahme des § 43 insoweit keine Anwendung, als sie den Pensionskassengeschäften ähnliche Geschäfte betreiben, die zu den ihnen eigentümlichen Geschäften gehören.
+(5) Für Pensionszusagen an Personen, die dem Bundesbezügegesetz (BBG) oder gleichartigen landesgesetzlichen Vorschriften unterliegen, ist das PKG mit folgenden Abweichungen anzuwenden:
+- 1. An die Stelle des Arbeitnehmers treten die in § 1 BBG oder einer gleichartigen landesgesetzlichen Vorschrift genannten Personen;
+- 2. an die Stelle des Arbeitgebers tritt der Bund oder eine andere Gebietskörperschaft;
+- 3. an die Stelle der Beendigung des Arbeitsverhältnisses tritt das Ende des Anspruches auf einen Bezug nach dem BBG oder einer gleichartigen landesgesetzlichen Vorschrift;
+- 4. an die Stelle des § 5 Betriebspensionsgesetz (BPG) tritt § 7 Pensionskassenvorsorgegesetz (PKVG) oder eine gleichartige landesgesetzliche Vorschrift.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12088327","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
@@ -45,7 +50,7 @@ language_status: "official"
 § 4. Überbetriebliche Pensionskassen sind berechtigt, Pensionskassengeschäfte für Anwartschafts- und Leistungsberechtigte mehrerer Arbeitgeber durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12088328","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 5","id":"NOR12089065","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
 **Begriffsbestimmungen**
 § 5. Im Sinne dieses Bundesgesetzes sind:
@@ -56,6 +61,7 @@ language_status: "official"
 in Folge von Beiträgen des Arbeitgebers und allenfalls auch eigener Beiträge einen Anspruch auf eine zukünftige Leistung entsprechend dem Pensionskassenvertrag haben oder
   - b) als Arbeitgeber den Arbeitnehmern seines Betriebes eine Beteiligung am Pensionskassensystem ermöglicht haben und für sich selbst Pensionskassenbeiträge leisten oder geleistet haben oder
   - c) als Mitglieder von Vertretungsorganen juristischer Personen des Privatrechts aus dieser Tätigkeit andere Einkünfte als solche aus nicht selbstständiger Tätigkeit gemäß § 25 EStG 1988 beziehen, wenn der Arbeitgeber Träger einer betrieblichen Pensionskasse ist oder zugunsten seiner Arbeitnehmer einer überbetrieblichen Pensionskasse beigetreten ist;
+  - d) auf Grund des BBG oder gleichartiger landesgesetzlicher Vorschriften einen Anspruch auf eine zukünftige Leistung entsprechend dem PKVG oder gleichartigen landesgesetzlichen Vorschriften haben;
 - 2. Leistungsberechtigte: diejenigen natürlichen Personen, denen die Pensionskasse entsprechend dem Pensionskassenvertrag bereits folgende Pensionen zu erbringen hat:
   - a) Eigenpensionen (insbesonders Alters- und Invaliditätspension) oder
   - b) Hinterbliebenenpensionen (Witwer-, Witwen- und Waisenpension) nach dem Ableben eines Anwartschaftsberechtigten oder Berechtigten aus einer Eigenpension;
@@ -246,6 +252,13 @@ Die Trennung oder Zusammenlegung von Veranlagungs- und Risikogemeinschaften ist 
 das Ausscheiden aus der Funktion im Sinne des § 5 Z 1 lit. b oder c ist einer Beendigung des Dienstverhältnisses gleichzusetzen;
   - d) § 6 BPG hinsichtlich des Einstellens, Aussetzens oder Einschränkens der Beitragsleistung.
 
+## § 15b
+<!-- {"label":"§ 15b","id":"NOR12089066","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+
+§ 15b. (1) Für Pensionskassenverträge zwischen dem Bund oder einer Gebietskörperschaft und einer Pensionskasse im Sinne des § 3 Abs. 1 PKVG oder einer gleichartigen landesgesetzlichen Vorschrift tritt an die Stelle der in § 15 Abs. 1 genannten Vereinbarungen nach dem BPG die Erklärung gemäß § 3 Abs. 2 PKVG oder einer gleichartigen landesgesetzlichen Vorschrift.
+(2) Pensionskassenverträge gemäß Abs. 1 dürfen dem PKVG oder einer gleichartigen landesgesetzlichen Vorschrift nicht widersprechen. § 3 BPG ist auf solche Pensionskassenverträge nicht anzuwenden.
+(3) Die Z 12, 14 und 18 des § 15 Abs. 3 sind auf Pensionskassenverträge gemäß Abs. 1 nicht anzuwenden.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12076918","since":"1990-07-01"} -->
 
@@ -400,7 +413,7 @@ eine zusätzliche Zuweisung zur Schwankungsrückstellung zu beschließen.
 Abweichend von Z 1 kann in einer Veranlagungs- und Risikogemeinschaft gemäß § 24 Abs. 2 Z 1 lit. d auch für Anwartschaftsberechtigte Z 2 angewendet werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12088347","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 25","id":"NOR12089067","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
 **Veranlagungsvorschriften**
 § 25. (1) Die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens darf nur in folgenden Vermögensgegenständen erfolgen:
@@ -429,7 +442,7 @@ Abweichend von Z 1 kann in einer Veranlagungs- und Risikogemeinschaft gemäß §
 - 7. Veranlagungen in Vermögenswerten gemäß Abs. 1 Z 2, die einem Aussteller im Sinne der Z 6 zuzuordnen sind, sind mit höchstens 4 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
 - 8. Veranlagungen in Wertpapieren über Optionsrechte sind mit insgesamt 3 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt;
 - 9. Veranlagungen in Aktien einer Aktiengesellschaft sind mit höchstens 5 vH des Grundkapitals dieser Aktiengesellschaft begrenzt;
-- 10. die Rückveranlagung bei Arbeitgebern, die Beiträge zur Veranlagungs- und Risikogemeinschaft leisten, ist mit insgesamt höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt und darf nur
+- 10. mit Ausnahme von Veranlagungen in Vermögenswerten des Bundes und der Länder ist die Rückveranlagung bei Arbeitgebern, die Beiträge zur Veranlagungs- und Risikogemeinschaft leisten, mit insgesamt höchstens 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt und darf nur
   - a) in Wertpapieren gemäß Abs. 1 Z 1 lit. a und Z 2, die die Bedingungen von Abs. 2 Z 1 lit. a oder b erfüllen,
   - b) in Darlehen gemäß Abs. 1 Z 1 lit. b sublit. aa bis dd,
   - c) in Guthaben gemäß Abs. 1 Z 1 lit. c und
@@ -732,10 +745,10 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (2) Der Täter ist nur auf Antrag des Bundesministers für Finanzen zu verfolgen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12088362","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"§ 48","id":"NOR12089068","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
 
 **Übertragung**
-§ 48. (1) Die Übertragung von Anwartschaften und Leistungsverpflichtungen aus direkten Leistungszusagen auf eine Pensionskasse im Sinn dieses Bundesgesetzes ist unter folgenden Voraussetzungen zulässig:
+§ 48. (1) Die Übertragung von Anwartschaften und Leistungsverpflichtungen aus direkten Leistungszusagen oder von Ansprüchen aus dem Bezügegesetz, BGBl. Nr. 273/1972, in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 oder auf Grund gleichartiger landesgesetzlicher Regelungen, auf eine Pensionskasse im Sinne dieses Bundesgesetzes ist unter folgenden Voraussetzungen zulässig:
 - 1. Die Überweisung des Deckungserfordernisses zuzüglich der Rechnungszinsen an die Pensionskasse hat ab dem Zeitpunkt der Übertragung binnen längstens zehn Jahren zu erfolgen;
 - 2. die Überweisung des Deckungserfordernisses zuzüglich der Rechnungszinsen hat jährlich mindestens mit je einem Zehntel zu erfolgen; vorzeitige Überweisungen sind zulässig;
 - 3. die übernommene Verpflichtung des Arbeitgebers, das Deckungserfordernis in Raten zu übertragen, bleibt durch
