@@ -85,21 +85,21 @@ Das laufende Entgelt für die Dienstverträge einschließlich aller Abgaben und 
 (4) Der Präsident des Nationalrates entscheidet, ob für den gestellten Antrag die gesetzlichen Anspruchsvoraussetzungen vorliegen. Auf das Verfahren ist das Allgemeine Verwaltungsverfahrensgesetz, BGBl. Nr. 51/1991, anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12013832","since":"1992-06-15"} -->
+<!-- {"label":"§ 8","id":"NOR12016034","since":"1997-01-01","amended_by":"BGBl. Nr. 758/1996"} -->
 
 **Beauftragung eines Wirtschaftstreuhänders**
-§ 8. (1) Der Präsident des Nationalrates kann nach Befassung der Präsidialkonferenz des Nationalrates (§ 8 Geschäftsordnungsgesetz 1975, BGBl. Nr. 410) einen Wirtschaftstreuhänder mit der Prüfung der Voraussetzungen für den Vergütungsanspruch und mit der Durchführung der Sozialversicherungs- und Steuerberechnung für die Zahlbarstellung durch das Bundesrechenamt beauftragen.
+§ 8. (1) Der Präsident des Nationalrates kann nach Befassung der Präsidialkonferenz des Nationalrates (§ 8 Geschäftsordnungsgesetz 1975, BGBl. Nr. 410) einen Wirtschaftstreuhänder mit der Prüfung der Voraussetzungen für den Vergütungsanspruch und mit der Durchführung der Sozialversicherungs- und Steuerberechnung für die Zahlbarstellung durch das Bundespensionsamt beauftragen.
 (2) Die vom Wirtschaftstreuhänder vorgenommene Beurteilung der gesetzlichen Voraussetzungen für einen Vergütungsanspruch ist von ihm eigenhändig zu unterfertigen.
 (3) Wird vom Wirtschaftstreuhänder festgestellt, daß die gesetzlichen Voraussetzungen für einen Anspruch nicht vorliegen, so hat er dies unter Anführung der Gründe unverzüglich dem Präsidenten des Nationalrates schriftlich mitzuteilen.
 (4) Der vom Präsidenten des Nationalrates gemäß Abs. 1 beauftragte Wirtschaftstreuhänder ist gemäß § 35 Abs. 3 Allgemeines Sozialversicherungsgesetz, BGBl. Nr. 189/1955, zur Erstattung der erforderlichen Meldungen an die Sozialversicherung bevollmächtigt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12013833","since":"1992-06-15"} -->
+<!-- {"label":"§ 9","id":"NOR12016035","since":"1997-01-01","amended_by":"BGBl. Nr. 758/1996"} -->
 
 **Abwicklung der Zahlungen**
-§ 9. (1) Nach der Zuerkennung eines Anspruches durch den Präsidenten des Nationalrates erfolgt die Zahlbarstellung auf Grund eines Zahlungs- und Verrechnungsauftrages durch das Bundesrechenamt direkt an den parlamentarischen Mitarbeiter. Dabei ist bei Dienstverträgen, deren Aufwendungen (§ 3 Abs. 2) in der Vergütung des Mitgliedes des Nationalrates bzw. der Mitglieder einer Arbeitsgemeinschaft (§ 4) ihre Deckung finden, die Abrechnung in der Weise vorzunehmen, daß im Namen des Mitgliedes des Nationalrates (der Arbeitsgemeinschaft) das auf Grund des Dienstverhältnisses zu leistende Entgelt an den parlamentarischen Mitarbeiter und die vom Entgelt einbehaltenen Beträge, Steuern und Umlagen sowie Abgaben und sonstige Kosten, die dem Mitglied des Nationalrates im Zusammenhang mit dem Dienstverhältnis kraft Gesetzes erwachsen, direkt abgeführt werden. Desgleichen ist bei Werkverträgen das zu leistende Honorar einschließlich Umsatzsteuer an den Auftragnehmer zu leisten.
-(2) Bei Dienstverträgen, die den Höchstbetrag im Sinne des § 3 Abs. 1 überschreiten, ist eine Zahlbarstellung und Verrechnung durch das Bundesrechenamt analog zu Abs. 1 unter Heranziehung der nach dem Bezügegesetz, BGBl. Nr. 273/1972, bestehenden Ansprüche vorzunehmen.
-(3) Der Wirtschaftstreuhänder (§ 8) hat dem jeweiligen Mitglied des Nationalrates und seinem parlamentarischen Mitarbeiter eine schriftliche Bestätigung über die zur Zahlbarstellung durch das Bundesrechenamt errechneten Beträge bzw. die abzuführenden Steuern und Sozialabgaben zu übermitteln. Eine Abschrift dieser Bestätigung ergeht an die Parlamentsdirektion.
+§ 9. (1) Nach der Zuerkennung eines Anspruches durch den Präsidenten des Nationalrates erfolgt die Zahlbarstellung auf Grund eines Zahlungs- und Verrechnungsauftrages durch das Bundespensionsamt direkt an den parlamentarischen Mitarbeiter. Dabei ist bei Dienstverträgen, deren Aufwendungen (§ 3 Abs. 2) in der Vergütung des Mitgliedes des Nationalrates bzw. der Mitglieder einer Arbeitsgemeinschaft (§ 4) ihre Deckung finden, die Abrechnung in der Weise vorzunehmen, daß im Namen des Mitgliedes des Nationalrates (der Arbeitsgemeinschaft) das auf Grund des Dienstverhältnisses zu leistende Entgelt an den parlamentarischen Mitarbeiter und die vom Entgelt einbehaltenen Beträge, Steuern und Umlagen sowie Abgaben und sonstige Kosten, die dem Mitglied des Nationalrates im Zusammenhang mit dem Dienstverhältnis kraft Gesetzes erwachsen, direkt abgeführt werden. Desgleichen ist bei Werkverträgen das zu leistende Honorar einschließlich Umsatzsteuer an den Auftragnehmer zu leisten.
+(2) Bei Dienstverträgen, die den Höchstbetrag im Sinne des § 3 Abs. 1 überschreiten, ist eine Zahlbarstellung und Verrechnung durch das Bundespensionsamt analog zu Abs. 1 unter Heranziehung der nach dem Bezügegesetz, BGBl. Nr. 273/1972, bestehenden Ansprüche vorzunehmen.
+(3) Der Wirtschaftstreuhänder (§ 8) hat dem jeweiligen Mitglied des Nationalrates und seinem parlamentarischen Mitarbeiter eine schriftliche Bestätigung über die zur Zahlbarstellung durch das Bundespensionsamt errechneten Beträge bzw. die abzuführenden Steuern und Sozialabgaben zu übermitteln. Eine Abschrift dieser Bestätigung ergeht an die Parlamentsdirektion.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12013834","since":"1992-06-15"} -->
@@ -132,11 +132,11 @@ Das laufende Entgelt für die Dienstverträge einschließlich aller Abgaben und 
 § 13. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12013838","since":"1992-06-15"} -->
+<!-- {"label":"§ 14","id":"NOR12016036","since":"1997-01-01","amended_by":"BGBl. Nr. 758/1996"} -->
 
 **Vollziehung**
 § 14. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Präsident des Nationalrates betraut, soweit sich aus Abs. 2 nichts anderes ergibt.
-(2) Mit der Vollziehung des § 6 und des § 8 Abs. 4 ist der Bundesminister für Arbeit und Soziales betraut. Hinsichtlich der Vollziehung der dem Bundesrechenamt zukommenden Aufgaben gemäß § 8 Abs. 1 und § 9 sowie mit der Vollziehung des § 11 ist der Bundesminister für Finanzen betraut.
+(2) Mit der Vollziehung des § 6 und des § 8 Abs. 4 ist der Bundesminister für Arbeit und Soziales betraut. Hinsichtlich der Vollziehung der dem Bundespensionsamt zukommenden Aufgaben gemäß § 8 Abs. 1 und § 9 sowie mit der Vollziehung des § 11 ist der Bundesminister für Finanzen betraut.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12015880","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
