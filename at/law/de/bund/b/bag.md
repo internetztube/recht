@@ -262,7 +262,7 @@ Vorzeitige Auflösung des Lehrverhältnisses
 - e) der Betrieb oder die Werkstätte auf Dauer in eine andere Gemeinde verlegt wird und dem Lehrling die Zurücklegung eines längeren Weges zur Ausbildungsstätte nicht zugemutet werden kann, während der ersten zwei Monate nach der Verlegung; das gleiche gilt bei einer Übersiedlung des Lehrlings in eine andere Gemeinde;
 - f) der Lehrling von seinen Eltern oder sonstigen Erziehungsberechtigten wegen wesentlicher Änderung ihrer Verhältnisse zu ihrer Unterstützung oder zur vorwiegenden Verwendung in ihrem Betrieb benötigt wird; oder
 - g) der Lehrling seinen Lehrberuf aufgibt.
-(5) Bei einvernehmlicher Auflösung des Lehrverhältnisses nach Ablauf der gemäß Abs. 2 zutreffenden Frist muß eine Bescheinigung eines Einigungsamtes oder einer Kammer für Arbeiter und Angestellte vorliegen, aus der hervorgeht, daß der Lehrling über die Bestimmungen betreffend die Endigung und die vorzeitige Auflösung des Lehrverhältnisses belehrt wurde.
+(5) Bei einvernehmlicher Auflösung des Lehrverhältnisses nach Ablauf der gemäß Abs. 2 zutreffenden Frist muß eine Amtsbestätigung eines Gerichts (§ 92 ASGG) oder eine Bescheinigung einer Kammer für Arbeiter und Angestellte vorliegen, aus der hervorgeht, daß der Lehrling über die Bestimmungen betreffend die Endigung und die vorzeitige Auflösung des Lehrverhältnisses belehrt wurde.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12071861","since":"1978-08-01","amended_by":"BGBl. Nr. 232/1978"} -->
