@@ -114,6 +114,15 @@ angegebene Zeitpunkt.
 
 § 13. Juristische Personen, die dem Willen eines anderen Unternehmens (Unternehmers) derart untergeordnet sind, daß sie keinen eigenen Willen haben (Organgesellschaft), haften für diejenigen Abgaben des beherrschenden Unternehmens (Unternehmers), bei denen die Abgabepflicht sich auf den Betrieb des beherrschten Unternehmens gründet.
 
+## § 14
+<!-- {"label":"§ 14","id":"NOR12051689","since":"1992-07-31","amended_by":"BGBl. Nr. 448/1992"} -->
+
+§14. (1) Wird ein Unternehmen oder ein im Rahmen eines Unternehmens gesondert geführter Betrieb im Ganzen übereignet, so haftet der Erwerber
+- a) für Abgaben, bei denen die Abgabepflicht sich auf den Betrieb des Unternehmens gründet, soweit die Abgaben auf die Zeit seit dem Beginn des letzten, vor der Übereignung liegenden Kalenderjahres entfallen;
+- b) für Steuerabzugsbeträge, die seit dem Beginn des letzten, vor der Übereignung liegenden Kalenderjahres abzuführen waren.
+Dies gilt nur insoweit, als der Erwerber im Zeitpunkt der Übereignung die in Betracht kommenden Schulden kannte oder kennen mußte und insoweit, als er an solchen Abgabenschuldigkeiten nicht schon so viel entrichtet hat, wie der Wert der übertragenen Gegenstände und Rechte (Besitzposten) ohne Abzug übernommener Schulden beträgt.
+(2) Die Bestimmungen des Abs.1 gelten nicht bei einem Erwerb im Zuge eines Vollstreckungsverfahrens, bei einem Erwerb aus einer Konkursmasse, im Weg des Ausgleichsverfahrens (auch des fortgesetzten Verfahrens) oder der Überwachung des Schuldners durch Sachwalter der Gläubiger.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12043786","since":"1962-01-01"} -->
 
@@ -476,10 +485,10 @@ A. Abgabenbehörden.
 (2) Unterliegt ein einheitlicher Erwerbsvorgang teils der Grunderwerbsteuer, teils der Erbschafts- und Schenkungssteuer so richtet sich die örtliche Zuständigkeit nach den Bestimmungen des Abs.1.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12043838","since":"1973-01-01","amended_by":"BGBl. Nr. 224/1972"} -->
+<!-- {"label":"§ 65","id":"NOR12051690","since":"1992-07-31"} -->
 
-§65. (1) Unbeschadet der Bestimmung des Abs.2 ist für die Erhebung der Kraftfahrzeugsteuer das Finanzamt, in dessen Bereich die Zulassung zum Verkehr zuletzt erfolgt ist, örtlich zuständig. Bei widerrechtlicher Benützung eines Kraftfahrzeuges ist das Finanzamt örtlich zuständig, das als erstes davon Kenntnis erlangt.
-(2) Im grenzüberschreitenden Verkehr mit nicht im Inland zugelassenen Kraftfahrzeugen sind die Grenzzollämter für die Erhebung der Kraftfahrzeugsteuer zuständig.
+§65. (1) Unbeschadet der Bestimmung des Abs.2 ist für die Erhebung der Kraftfahrzeugsteuer nach dem Kraftfahrzeugsteuergesetz1952 das Finanzamt, in dessen Bereich die Zulassung zum Verkehr zuletzt erfolgt ist, örtlich zuständig. Bei widerrechtlicher Benützung eines Kraftfahrzeuges ist das Finanzamt örtlich zuständig, das als erstes davon Kenntnis erlangt.
+(2) Im grenzüberschreitenden Verkehr mit nicht im Inland zugelassenen Kraftfahrzeugen sind die Grenzzollämter für die Erhebung der Kraftfahrzeugsteuer nach dem Kraftfahrzeugsteuergesetz1952 zuständig.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12043839","since":"1962-01-01"} -->
