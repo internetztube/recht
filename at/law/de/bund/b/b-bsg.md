@@ -1324,13 +1324,14 @@ ADSV.
 - 2. die auf Grund des Bundes-Bedienstetenschutzgesetzes erlassenen Verordnungen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40010284","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 107","id":"NOR40020058","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 **Inkrafttreten**
 § 107. (1) (Verfassungsbestimmung) § 11 Abs. 2 und § 73 Abs. 3 treten mit 1. Juni 1999 in Kraft.
 (2) Die übrigen Bestimmungen dieses Bundesgesetzes treten mit 1. Juni 1999 in Kraft, soweit im 9. Abschnitt nicht anderes bestimmt wird.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits vor dem in Abs. 1 und 2 genannten Zeitpunkt erlassen werden, sie treten aber frühestens mit diesem Zeitpunkt in Kraft.
 (4) § 56 Abs. 1 und 2, § 63 Abs. 1 Z 2 und 3, § 73 Abs. 1 Z 3 und Abs. 2, § 76 Abs. 2, § 90 Abs. 1 und 2, § 91 Abs. 4, § 92, § 99 Abs. 3 und § 108 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 treten mit 1. April 2000 in Kraft.
+(5) § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 tritt mit 30. September 2001 in Kraft.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40010285","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
