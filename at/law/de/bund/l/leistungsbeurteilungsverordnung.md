@@ -70,9 +70,9 @@ Bei der Mitarbeit sind Leistungen zu berücksichtigen, die der Schüler in Allei
 (3) Aufzeichnungen über diese Leistungen sind so oft und so eingehend vorzunehmen, wie dies für die Leistungsbeurteilung erforderlich ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12126766","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
+<!-- {"label":"§ 5","id":"NOR12126767","since":"1997-09-01","amended_by":"BGBl. II Nr. 35/1997"} -->
 
-Mündliche Prüfungen
+**Mündliche Prüfungen**
 § 5. (1) Mündliche Prüfungen bestehen aus mindestens zwei voneinander möglichst unabhängigen an einen bestimmten Schüler gerichteten Fragen, die dem Schüler die Möglichkeit bieten, seine Kenntnisse auf einem oder mehreren Stoffgebieten darzulegen oder anzuwenden.
 (2) Auf Wunsch des Schülers ist in jedem Pflichtgegenstand (ausgenommen in den im Abs. 11 genannten Pflichtgegenständen) einmal im Semester, in saisonmäßigen und lehrgangsmäßigen Berufsschulen einmal im Unterrichtsjahr, eine mündliche Prüfung durchzuführen. Die Anmeldung zur Prüfung hat so zeitgerecht zu erfolgen, daß die Durchführung der Prüfung möglich ist.
 (3) Mündliche Prüfungen dürfen nur während der Unterrichtszeit vorgenommen werden und sind dem Schüler spätestens zwei Unterrichtstage vorher, in ganzjährigen oder saisonmäßigen Berufsschulen jedoch spätestens am letzten Unterrichtstag der vorhergehenden Woche bekanntzugeben.
@@ -88,7 +88,7 @@ Mündliche Prüfungen
   - aa) in der 1. bis 4. Schulstufe in allen Unterrichtsgegenständen,
   - bb) in der 5. bis 8. Schulstufe in Bildnerischer Erziehung, Leibesübungen, Werkerziehung (Technisches Werken, Textiles Werken) und Geometrischem Zeichnen,
 - b) in der Hauptschule in Bildnerischer Erziehung, Schreiben, Geometrischem Zeichnen, Leibesübungen, Werkerziehung (Technisches Werken, Textiles Werken), Maschinschreiben und Kurzschrift,
-- c) im Polytechnischen Lehrgang in Leibesübungen, Technischem Zeichnen, Werkerziehung, Stenotypie, Maschinschreiben und Kurzschrift,
+- c) in der Polytechnischen Schule in Leibesübungen, Technischem Zeichnen, Werkerziehung, Stenotypie, Maschinschreiben und Kurzschrift,
 - d) in den allgemeinbildenden höheren Schulen in Geometrischem Zeichnen, Leibesübungen und Werkerziehung (Technisches Werken, Textiles Werken) sowie in der Unterstufe in Bildnerischer Erziehung (ausgenommen in allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen Ausbildung, soweit Bildnerische Erziehung schwerpunktbildend ist), Kurzschrift, Maschinschreiben, Bildnerisches Gestalten und Werkerziehung (ausgenommen in allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen Ausbildung, soweit Bildnerische Erziehung schwerpunktbildend ist),
 - e) in den berufsbildenden Schulen in Leibesübungen und
 - f) in den Bildungsanstalten für Kindergartenpädagogik und in den Bildungsanstalten für Sozialpädagogik in Kindergartenpraxis, Hortpraxis und Heimpraxis.
@@ -125,7 +125,7 @@ vorgesehen sind. Unbeschadet der lit. b und c kann der Schulleiter in besonders 
 (11) Wenn die Leistungen von mehr als der Hälfte der Schüler bei einer Schularbeit mit „Nicht genügend“ zu beurteilen sind, so ist die Schularbeit mit neuer Aufgabenstellung aus demselben Lehrstoffgebiet einmal zu wiederholen. Als Grundlage für die Beurteilung ist in diesem Fall jene Schularbeit heranzuziehen, bei der der Schüler die bessere Leistung erbracht hat. Die Wiederholung der Schularbeit ist innerhalb von zwei Wochen, in lehrgangsmäßigen Berufsschulen innerhalb einer Woche, nach Rückgabe der Schularbeit durch den Lehrer durchzuführen; diese Frist verlängert sich um die in diese Frist fallenden unmittelbar aufeinanderfolgenden schulfreien Tage. Der Termin der neuerlichen Schularbeit ist bei der Rückgabe der zu wiederholenden Schularbeit bekanntzugeben und im Klassenbuch zu vermerken.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12126768","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
+<!-- {"label":"§ 8","id":"NOR12126769","since":"1997-09-01","amended_by":"BGBl. II Nr. 35/1997"} -->
 
 **Schriftliche Überprüfungen**
 § 8. (1) Schriftliche Überprüfungen umfassen ein in sich abgeschlossenes kleineres Stoffgebiet. Folgende Formen schriftlicher Überprüfungen sind zulässig:
@@ -149,7 +149,7 @@ vorgesehen sind. Unbeschadet der lit. b und c kann der Schulleiter in besonders 
 (11) Schriftliche Überprüfungen sind unzulässig:
 - a) in der Volksschule in Bildnerischer Erziehung, Leibesübungen, Werkerziehung (Technisches Werken, Textiles Werken) und Geometrischem Zeichnen,
 - b) in der Hauptschule in Bildnerischer Erziehung, Geometrischem Zeichnen, Leibesübungen und Werkerziehung (Technisches Werken, Textiles Werken),
-- c) im Polytechnischen Lehrgang in Leibesübungen, Technischem Zeichnen und Werkerziehung,
+- c) in der Polytechnischen Schule in Leibesübungen, Technischem Zeichnen und Werkerziehung,
 - d) in den allgemeinbildenden höheren Schulen in Darstellender Geometrie, Fremdsprachlicher Konversation, Geometrischem Zeichnen, Leibesübungen und Werkerziehung (Technisches Werken, Textiles Werken) sowie in der 1. bis 5. Klasse in Bildnerischer Erziehung,
 - e) in Berufsschulen in Leibesübungen und Praktischer Arbeit und
 - f) in den berufsbildenden mittleren und höheren Schulen in Leibesübungen.
@@ -195,21 +195,21 @@ vorgesehen sind. Unbeschadet der lit. b und c kann der Schulleiter in besonders 
 (12) Die Leistungsbeurteilung in den Praktika während des Unterrichtsjahres, aber außerhalb des Unterrichtes obliegt dem praxisbetreuenden Lehrer; dieser hat dazu die Stellungnahme der betreffenden Praxiseinrichtung einzuholen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12126771","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
+<!-- {"label":"§ 12","id":"NOR12126772","since":"1997-09-01","amended_by":"BGBl. II Nr. 35/1997"} -->
 
 **Äußere Form der Arbeit als Bestandteil der Leistung**
 § 12. (1) Die äußere Form der Arbeit ist als ein wesentlicher Bestandteil der Leistung bei der Leistungsbeurteilung für die nachstehenden Unterrichtsgegenstände mit zu berücksichtigen, soweit Abs. 2 nicht anderes bestimmt, und zwar
 - 1. In der Volksschule in
   - a) Bildnerischer Erziehung,
-  - b) Hauswirtschaft,
+  - b) Ernährung und Haushalt,
   - c) Kurzschrift,
   - d) Maschinschreiben,
   - e) Schreiben,
   - f) Werkerziehung (Technisches Werken, Textiles Werken),
   - g) Geometrischem Zeichnen;
-- 2. in der Hauptschule und im Polytechnischen Lehrgang in
+- 2. in der Hauptschule und in der Polytechnischen Schule in
   - a) Geometrischem Zeichnen bzw. Technischem Zeichnen,
-  - b) Hauswirtschaft (und Kinderpflege),
+  - b) Ernährung und Haushalt, Hauswirtschaft und Kinderpflege,
   - c) Kurzschrift,
   - d) Maschinschreiben,
   - e) Mathematik, soweit es sich um geometrische Zeichnungen handelt,
@@ -398,7 +398,7 @@ Nicht zufriedenstellend.
 (11) Die Wiederholung einer Feststellungsprüfung ist nicht zulässig. Auf Antrag des Schülers ist dieser zu einer einmaligen Wiederholung der Nachtragsprüfung innerhalb von zwei Wochen zuzulassen; die Abs. 1 bis 9 finden Anwendung.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12126777","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
+<!-- {"label":"§ 22","id":"NOR12126778","since":"1997-09-01","amended_by":"BGBl. II Nr. 35/1997"} -->
 
 **Durchführung von Wiederholungsprüfungen**
 § 22. (1) Wiederholungsprüfungen bestehen nach Maßgabe des Lehrplanes
@@ -413,7 +413,7 @@ Nicht zufriedenstellend.
 (5) Die Wiederholungsprüfung besteht
 - a) in den allgemeinbildenden Pflichtschulen
   - aa) aus einer schriftlichen und einer mündlichen Teilprüfung in Deutsch, Lebender Fremdsprache und Mathematik,
-  - bb) aus einer praktischen Teilprüfung in Bildnerischer Erziehung, Geometrischem Zeichnen, Hauswirtschaft (und Kinderpflege), Leibesübungen, Maschinschreiben, Schreiben sowie Werkerziehung (Technisches Werken, Textiles Werken),
+  - bb) aus einer praktischen Teilprüfung in Bildnerischer Erziehung, Geometrischem Zeichnen, Ernährung und Haushalt, Hauswirtschaft und Kinderpflege, Leibesübungen, Maschinschreiben, Schreiben sowie Werkerziehung (Technisches Werken, Textiles Werken),
   - cc) aus einer mündlichen und praktischen Teilprüfung in Musikerziehung und Technischem Zeichnen,
   - dd) aus einer mündlichen Teilprüfung in allen übrigen Unterrichtsgegenständen;
 - b) in den allgemeinbildenden höheren Schulen, den berufsbildenden Schulen, den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Sozialpädagogik
@@ -432,11 +432,10 @@ Nicht zufriedenstellend.
 (13) Eine Wiederholung einer Wiederholungsprüfung ist nicht zulässig.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12119650","since":"1989-09-01","amended_by":"BGBl. Nr. 395/1989"} -->
+<!-- {"label":"§ 23","id":"NOR40171357","since":"1997-09-01","amended_by":"BGBl. Nr. 395/1989"} -->
 
 **6. ABSCHNITT**
-**Verbesserung vorangegangener Leistungsbeurteilungen durch den erfolgreichen Besuch des Polytechnischen Lehrganges**
-§ 23. Die im Polytechnischen Lehrgang in den Pflichtgegenständen Deutsch, Mathematik und Lebende Fremdsprache erreichte Beurteilungsstufe (Note) der gleichen oder einer höheren Leistungsgruppe gilt auch für die entsprechenden Pflichtgegenstände einer allgemeinbildenden Pflichtschule auf der 8. Schulstufe, wenn sich daraus eine Verbesserung der Leistungsbeurteilung ergibt; dies ist der Fall, wenn entweder eine höhere Leistungsgruppe oder eine bessere Note erreicht wurde. Dies gilt auch für die 4. Klasse der allgemeinbildenden höheren Schule, sofern die bessere Note in der ersten Leistungsgruppe erreicht wurde.
+(Anm.: § 23 samt Überschrift ist mit Ablauf des 31. August 1997 außer Kraft getreten (vgl. § 25))
 
 ## § 23a
 <!-- {"label":"§ 23a","id":"NOR12126779","since":"1997-02-01","amended_by":"BGBl. II Nr. 35/1997"} -->
