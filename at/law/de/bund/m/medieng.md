@@ -33,6 +33,53 @@ language_status: "official"
 **Kein Veröffentlichungszwang**
 § 4. Die vorstehenden Bestimmungen räumen dem Medienmitarbeiter nicht das Recht ein, die Veröffentlichung eines von ihm verfaßten Beitrages oder einer Darbietung, an deren inhaltlichen Gestaltung er mitgewirkt hat, zu erzwingen.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12014310","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+
+**Gegendarstellung**
+§ 9. (1) Jede durch eine Tatsachenmitteilung, die in einem periodischen Medium verbreitet worden ist, nicht bloß allgemein betroffene natürliche oder juristische Person (Behörde) hat Anspruch auf unentgeltliche Veröffentlichung einer Gegendarstellung in diesem Medium, es sei denn, daß die Gegendarstellung unwahr oder ihre Veröffentlichung aus anderen Gründen ausgeschlossen ist.
+(2) Einer Gegendarstellung zugängliche Tatsachenmitteilungen sind Angaben, die ihrer Art nach einer Prüfung auf ihre Richtigkeit und Vollständigkeit zugänglich sind und deren wesentliche Aussage nicht bloß in einer persönlichen Meinungsäußerung, einer Wertung oder einer Warnung vor dem zukünftigen Verhalten eines anderen besteht.
+(3) In der Gegendarstellung ist in knapper Weise auszuführen, daß und inwieweit die Tatsachenmitteilung unrichtig oder unvollständig sei und woraus sich dies ergebe. Die Gegendarstellung kann sprachlich frei gestaltet werden. Sie muß entweder die Tatsachen anführen, die im Gegensatz zur Tatsachenmitteilung richtig seien oder letztere in einem erheblichen Punkt ergänzen, oder sich sonst unmittelbar auf die Tatsachenmitteilung und deren Unrichtigkeit oder irreführende Unvollständigkeit beziehen. Ihr Umfang darf nicht außer Verhältnis zu dem der Tatsachenmitteilung stehen. Sie muß in der Sprache der Veröffentlichung, auf die sie sich bezieht, abgefaßt sein.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12014315","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+
+**Nachträgliche Fortsetzung des Verfahrens**
+§ 16. (1) Soweit das Gericht im Urteil nach § 15 Abs. 3 auch über die Einwendung der Unwahrheit der Gegendarstellung entschieden hat, ist das Verfahren auf Verlangen des Antragstellers oder des Antragsgegners fortzusetzen. Der Antrag muß binnen sechs Wochen vom Eintritt der Rechtskraft des Urteils an gestellt werden. Das fortgesetzte Verfahren hat sich auf die Einwendung, die Gegendarstellung sei unwahr, sowie auf die vorbehaltene Entscheidung über die Geldbuße zu beschränken; dazu können neue Beweismittel vorgebracht werden. Über den Antrag ist nach öffentlicher mündlicher Verhandlung durch Urteil zu erkennen.
+(2) Ergibt das fortgesetzte Verfahren, daß das Begehren nach Veröffentlichung der Gegendarstellung ganz oder zu einem Teil abzuweisen gewesen wäre, so ist das frühere Urteil für aufgehoben zu erklären und der Antragsgegner, wenn er die Gegendarstellung veröffentlicht hat, auf sein Verlangen zu ermächtigen, binnen einer angemessenen Frist jene Teile des Urteils in einer dem § 13 entsprechenden Form zu veröffentlichen, deren Mitteilung zur Unterrichtung der Öffentlichkeit erforderlich ist. Die zur Veröffentlichung bestimmten Teile des Urteils sind im Urteilsspruch anzuführen. Hiebei kann das Gericht, soweit dies zur leichteren Verständlichkeit des Urteilsinhalts oder zur Beschränkung des Umfangs der Veröffentlichung geboten erscheint, den Wortlaut von Teilen des Urteils durch eine gedrängte Darstellung ersetzen.
+(3) Im Urteil nach Abs. 2 sind dem Antragsteller ferner die Zahlung eines angemessenen Einschaltungsentgelts für diese Urteilsveröffentlichung und für die auf Grund des früheren Urteils erfolgte Veröffentlichung sowie der Rückersatz der Verfahrenskosten an den Antragsgegner aufzuerlegen. Über die Höhe dieser Kosten ist auf Antrag mit Beschluß zu entscheiden, wobei eine Leistungsfrist von vierzehn Tagen festzusetzen ist. In Härtefällen kann das Gericht das Einschaltungsentgelt nach billigem Ermessen mäßigen und eine längere, ein Jahr nicht übersteigende Leistungsfrist festsetzen. Der Beschluß ist ein Exekutionstitel im Sinn des § 1 EO.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12014316","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+
+**Gerichtliche Anordnung der Veröffentlichung**
+§ 17. (1) Auf Veröffentlichung der Gegendarstellung oder der nachträglichen Mitteilung ist zu erkennen, wenn sie zu Unrecht nicht oder nicht gehörig veröffentlicht worden ist. Entsprechen einzelne Teile der Gegendarstellung oder der nachträglichen Mitteilung nicht den gesetzlichen Voraussetzungen, so hat das Gericht zu entscheiden, welche Teile der Gegendarstellung oder der nachträglichen Mitteilung zu veröffentlichen sind. Entsprechen Teile der Gegendarstellung oder der nachträglichen Mitteilung nicht den gesetzlichen Voraussetzungen, sind sie aber durch Änderung ihres Wortlauts ohne Änderung des Sinngehaltes verbesserungsfähig, so hat das Gericht den Antragsteller in der Verhandlung anzuleiten, die Gegendarstellung oder die nachträgliche Mitteilung zu verbessern, und sodann auf Veröffentlichung in dieser verbesserten Form zu erkennen. Soweit nicht auf Veröffentlichung erkannt wird, ist der Antrag auf Veröffentlichung abzuweisen.
+(2) Ist auf Veröffentlichung in verbesserter Form erkannt worden und können Zweifel über den Wortlaut der Veröffentlichung bestehen, so hat das Gericht bei der Urteilsverkündung dem Antragsgegner auf Verlangen den Wortlaut schriftlich zur Verfügung zu stellen.
+(3) Die vom Gericht angeordnete Veröffentlichung hat in sinngemäßer Anwendung des § 13 zu geschehen.
+(4) Wurde auf Grund eines Urteils erster Instanz eine Gegendarstellung oder eine nachträgliche Mitteilung veröffentlicht und wird einer gegen das Urteil erhobenen Berufung ganz oder teilweise Folge gegeben, so ist der Antragsgegner auf sein Verlangen zu ermächtigen, binnen einer angemessenen Frist jene Teile des Berufungsurteils in einer dem § 13 entsprechenden Form zu veröffentlichen, deren Mitteilung zur Unterrichtung der Öffentlichkeit erforderlich ist. Die zur Veröffentlichung bestimmten Teile des Urteils sind im Urteilsspruch anzuführen. Hiebei kann das Gericht, soweit dies zur leichteren Verständlichkeit des Urteilsinhalts oder zur Beschränkung des Umfangs der Veröffentlichung geboten erscheint, den Wortlaut von Teilen des Urteils durch eine gedrängte Darstellung ersetzen.
+(5) Ferner hat das Berufungsgericht den Antragsteller zur Zahlung eines Einschaltungsentgelts für die zu Unrecht erwirkte Veröffentlichung der Gegendarstellung oder der nachträglichen Mitteilung und für die Veröffentlichung des Berufungsurteils zu verurteilen. Über die Höhe dieser Kosten ist auf Antrag mit Beschluß zu entscheiden, wobei eine Leistungsfrist von vierzehn Tagen festzusetzen ist. In Härtefällen kann das Gericht das Einschaltungsentgelt nach billigem Ermessen mäßigen und eine längere, ein Jahr nicht übersteigende Leistungsfrist festsetzen. Der Beschluß ist ein Exekutionstitel im Sinn des § 1 EO.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12014318","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+
+**Verfahrenskosten**
+§ 19. (1) Die Kosten des Verfahrens sind dem Antragsgegner aufzuerlegen, wenn der Antragsteller mit seinem Antrag auf Veröffentlichung zur Gänze obsiegt.
+(2) Das Gericht entscheidet nach billigem Ermessen, von wem und in welchem Verhältnis die Kosten des Verfahrens zu ersetzen sind, wenn
+- 1. auf Veröffentlichung der Gegendarstellung oder der nachträglichen Mitteilung nach Verbesserungen erkannt wird;
+- 2. auf Veröffentlichung nur eines Teiles der Gegendarstellung oder der nachträglichen Mitteilung erkannt wird; oder
+- 3. der Veröffentlichungsantrag deshalb abgewiesen wird, weil die Gegendarstellung oder nachträgliche Mitteilung oder eine gleichwertige redaktionelle Richtigstellung, Ergänzung oder Mitteilung (§ 12 Abs. 2) zwar gehörig veröffentlicht worden ist, der Antragsteller jedoch vor der Antragstellung von der Veröffentlichung nicht verständigt worden ist.
+(3) In allen anderen Fällen sind die Kosten des Verfahrens dem Antragsteller aufzuerlegen.
+(4) Die vorstehenden Bestimmungen sind dem Sinne nach in dem Verfahren zur nachträglichen Festsetzung einer Geldbuße anzuwenden.
+(5) Vor Schluß der Verhandlung haben die Parteien nach Aufforderung des Richters Kostenverzeichnisse vorzulegen. Hiebei kann die Höhe der Kostenersatzansprüche erörtert werden.
+(6) Im Urteil ist auszusprechen, welche Partei in welchem Ausmaß einer anderen Kostenersatz zu leisten hat. Das verkündete Urteil kann die ziffernmäßige Festsetzung der Kostenbeträge der schriftlichen Ausfertigung vorbehalten. Der § 54 der Zivilprozeßordnung gilt sinngemäß.
+(7) Die Abs. 5 und 6 sind im Berufungsverfahren sinngemäß anzuwenden.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12014320","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+
+**Verbot von Fernseh-, Hörfunk-, Film- und Fotoaufnahmen**
+§ 22. Fernseh- und Hörfunkaufnahmen und übertragungen sowie Film- und Fotoaufnahmen von Verhandlungen der Gerichte und unabhängigen Verwaltungssenate sind unzulässig.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12010106","since":"1982-01-01"} -->
 
@@ -113,37 +160,81 @@ Redaktionsstatuten
 (4) Allgemeine Grundsätze von Redaktionsstatuten können von den kollektivvertragsfähigen Körperschaften der im Medienwesen tätigen Arbeitnehmer und Arbeitgeber vereinbart werden.
 
 ## Art. 1 § 6
-<!-- {"label":"Art. 1 § 6","id":"NOR12010086","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 6","id":"NOR12014304","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
 Dritter Abschnitt
 Persönlichkeitsschutz
-Üble Nachrede, Verspottung und Verleumdung
-§ 6. (1) Wird in einem Medium der objektive Tatbestand der üblen Nachrede, der Verspottung oder der Verleumdung hergestellt, so hat der Betroffene gegen den Medieninhaber (Verleger) Anspruch auf eine Entschädigung für die erlittene Kränkung. Bei der Bestimmung der Höhe des Entschädigungsbetrages ist einerseits auf Umfang und Auswirkungen der Veröffentlichung, andererseits auf die Wahrung der wirtschaftlichen Existenz des Medienunternehmens Bedacht zu nehmen. Der Entschädigungsbetrag darf 50 000 S, bei einer Verleumdung oder bei besonders schwerwiegenden Auswirkungen einer üblen Nachrede 100 000 S nicht übersteigen.
+Üble Nachrede, Beschimpfung, Verspottung und
+Verleumdung
+§ 6. (1) Wird in einem Medium der objektive Tatbestand der üblen Nachrede, der Beschimpfung, der Verspottung oder der Verleumdung hergestellt, so hat der Betroffene gegen den Medieninhaber (Verleger) Anspruch auf eine Entschädigung für die erlittene Kränkung. Die Höhe des Entschädigungsbetrages ist nach Maßgabe des Umfangs und der Auswirkungen der Veröffentlichung, insbesondere auch der Art und des Ausmaßes der Verbreitung des Mediums, zu bestimmen; auf die Wahrung der wirtschaftlichen Existenz des Medienunternehmens ist Bedacht zu nehmen. Der Entschädigungsbetrag darf 200 000 S, bei einer Verleumdung oder bei besonders schwerwiegenden Auswirkungen einer üblen Nachrede 500 000 S nicht übersteigen.
 (2) Der Anspruch nach Abs. 1 besteht nicht, wenn
 - 1. es sich um einen wahrheitsgetreuen Bericht über eine Verhandlung in einer öffentlichen Sitzung des Nationalrates, des Bundesrates, der Bundesversammlung, eines Landtages oder eines Ausschusses eines dieser allgemeinen Vertretungskörper handelt,
 - 2. im Falle einer üblen Nachrede
   - a) die Veröffentlichung wahr ist oder
-  - b) ein überwiegendes Interesse der Öffentlichkeit an der Veröffentlichung bestanden hat und auch bei Aufwendung der gebotenen journalistischen Sorgfalt für den Verfasser hinreichende Gründe vorgelegen sind, die Behauptung für wahr zu halten.
-(3) Bezieht sich die Veröffentlichung auf den höchstpersönlichen Lebensbereich, so ist der Anspruch nach Abs. 1 nur aus dem Grunde des Abs. 2 Z 1 oder des Abs. 2 Z 2 Buchst. a ausgeschlossen, im letztgenannten Fall aber nur, wenn die veröffentlichten Tatsachen in unmittelbarem Zusammenhang mit dem öffentlichen Leben stehen.
+  - b) ein überwiegendes Interesse der Öffentlichkeit an der Veröffentlichung bestanden hat und auch bei Aufwendung der gebotenen journalistischen Sorgfalt hinreichende Gründe vorgelegen sind, die Behauptung für wahr zu halten,
+- 3. es sich um eine unmittelbare Ausstrahlung im Rundfunk (Live-Sendung) handelt, ohne daß ein Mitarbeiter oder Beauftragter des Rundfunks die gebotene journalistische Sorgfalt außer acht gelassen hat, oder
+- 4. es sich um eine wahrheitsgetreue Wiedergabe der Äußerung eines Dritten handelt und ein überwiegendes Interesse der Öffentlichkeit an der Kenntnis der zitierten Äußerung bestanden hat.
+(3) Bezieht sich die Veröffentlichung auf den höchstpersönlichen Lebensbereich, so ist der Anspruch nach Abs. 1 nur aus dem Grunde des Abs. 2 Z 1, des Abs. 2 Z 2 lit. a oder des Abs. 2 Z 3 ausgeschlossen, im Falle des Abs. 2 Z 2 lit. a aber nur, wenn die veröffentlichten Tatsachen in unmittelbarem Zusammenhang mit dem öffentlichen Leben stehen.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR12010087","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR12014305","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
 Verletzung des höchstpersönlichen Lebensbereiches
-§ 7. (1) Wird in einem Medium der höchstpersönliche Lebensbereich eines Menschen in einer Weise erörtert oder dargestellt, die geeignet ist, ihn in der Öffentlichkeit bloßzustellen, so hat der Betroffene gegen den Medieninhaber (Verleger) Anspruch auf eine Entschädigung für die erlittene Kränkung. Der Entschädigungsbetrag darf 50 000 S nicht übersteigen; im übrigen ist § 6 Abs. 1 zweiter Satz anzuwenden.
+§ 7. (1) Wird in einem Medium der höchstpersönliche Lebensbereich eines Menschen in einer Weise erörtert oder dargestellt, die geeignet ist, ihn in der Öffentlichkeit bloßzustellen, so hat der Betroffene gegen den Medieninhaber (Verleger) Anspruch auf eine Entschädigung für die erlittene Kränkung. Der Entschädigungsbetrag darf 200 000 S nicht übersteigen; im übrigen ist § 6 Abs. 1 zweiter Satz anzuwenden.
 (2) Der Anspruch nach Abs. 1 besteht nicht, wenn
-- 1. dem Betroffenen ein Anspruch nach § 6 zusteht,
-- 2. es sich um einen wahrheitsgetreuen Bericht über eine Verhandlung in einer öffentlichen Sitzung des Nationalrates, des Bundesrates, der Bundesversammlung, eines Landtages oder eines Ausschusses eines dieser allgemeinen Vertretungskörper handelt,
-- 3. die Veröffentlichung wahr ist und in unmittelbarem Zusammenhang mit dem öffentlichen Leben steht oder
-- 4. nach den Umständen angenommen werden konnte, daß der Betroffene mit der Veröffentlichung einverstanden war.
+- 1. es sich um einen wahrheitsgetreuen Bericht über eine Verhandlung in einer öffentlichen Sitzung des Nationalrates, des Bundesrates, der Bundesversammlung, eines Landtages oder eines Ausschusses eines dieser allgemeinen Vertretungskörper handelt,
+- 2. die Veröffentlichung wahr ist und in unmittelbarem Zusammenhang mit dem öffentlichen Leben steht,
+- 3. nach den Umständen angenommen werden konnte, daß der Betroffene mit der Veröffentlichung einverstanden war, oder
+- 4. es sich um eine unmittelbare Ausstrahlung im Rundfunk (Live-Sendung) handelt, ohne daß ein Mitarbeiter oder Beauftragter des Rundfunks die gebotene journalistische Sorgfalt außer acht gelassen hat.
+
+## Art. 1 § 7a
+<!-- {"label":"Art. 1 § 7a","id":"NOR12014306","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+
+Schutz vor Bekanntgabe der Identität in
+besonderen Fällen
+§ 7a. (1) Werden in einem Medium der Name, das Bild oder andere Angaben veröffentlicht, die geeignet sind, in einem nicht unmittelbar informierten größeren Personenkreis zum Bekanntwerden der Identität einer Person zu führen, die
+- 1. Opfer einer gerichtlich strafbaren Handlung geworden ist oder
+- 2. einer gerichtlich strafbaren Handlung verdächtig ist oder wegen einer solchen verurteilt wurde,
+und werden hiedurch schutzwürdige Interessen dieser Person verletzt, ohne daß wegen deren Stellung in der Öffentlichkeit, wegen eines sonstigen Zusammenhanges mit dem öffentlichen Leben oder aus anderen Gründen ein überwiegendes Interesse der Öffentlichkeit an der Veröffentlichung dieser Angaben bestanden hat, so hat der Betroffene gegen den Medieninhaber (Verleger) Anspruch auf Entschädigung für die erlittene Kränkung. Der Entschädigungsbetrag darf 200 000 S nicht übersteigen; im übrigen ist § 6 Abs. 1 zweiter Satz anzuwenden.
+(2) Schutzwürdige Interessen des Betroffenen werden jedenfalls verletzt, wenn die Veröffentlichung
+- 1. im Fall des Abs. 1 Z 1 geeignet ist, einen Eingriff in den höchstpersönlichen Lebensbereich oder eine Bloßstellung des Opfers herbeizuführen,
+- 2. im Fall des Abs. 1 Z 2 sich auf einen Jugendlichen oder bloß auf ein Vergehen bezieht oder das Fortkommen des Betroffenen unverhältnismäßig beeinträchtigen kann.
+(3) Der Anspruch nach Abs. 1 besteht nicht, wenn
+- 1. es sich um einen wahrheitsgetreuen Bericht über eine Verhandlung in einer öffentlichen Sitzung des Nationalrates, des Bundesrates, der Bundesversammlung, eines Landtages oder eines Ausschusses eines dieser allgemeinen Vertretungskörper handelt,
+- 2. die Veröffentlichung der Angaben zur Person amtlich veranlaßt war, insbesondere für Zwecke der Strafrechtspflege oder der Sicherheitspolizei,
+- 3. der Betroffene mit der Veröffentlichung einverstanden war oder diese auf einer Mitteilung des Betroffenen gegenüber einem Medium beruht oder
+- 4. es sich um eine unmittelbare Ausstrahlung im Rundfunk (Live-Sendung) handelt, ohne daß ein Mitarbeiter oder Beauftragter des Rundfunks die gebotene journalistische Sorgfalt außer acht gelassen hat.
+
+## Art. 1 § 7b
+<!-- {"label":"Art. 1 § 7b","id":"NOR12014307","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+
+Schutz der Unschuldsvermutung
+§ 7b. (1) Wird in einem Medium eine Person, die einer gerichtlich strafbaren Handlung verdächtig, aber nicht rechtskräftig verurteilt ist, als überführt oder schuldig hingestellt oder als Täter dieser strafbaren Handlung und nicht bloß als tatverdächtig bezeichnet, so hat der Betroffene gegen den Medieninhaber (Verleger) Anspruch auf eine Entschädigung für die erlittene Kränkung. Der Entschädigungsbetrag darf 200 000 S nicht übersteigen; im übrigen ist § 6 Abs. 1 zweiter Satz anzuwenden.
+(2) Der Anspruch nach Abs. 1 besteht nicht, wenn
+- 1. es sich um einen wahrheitsgetreuen Bericht über eine Verhandlung in einer öffentlichen Sitzung des Nationalrates, des Bundesrates, der Bundesversammlung, eines Landtages oder eines Ausschusses eines dieser allgemeinen Vertretungskörper handelt,
+- 2. es sich um einen wahrheitsgetreuen Bericht über ein Strafurteil erster Instanz handelt und dabei zum Ausdruck gebracht wird, daß das Urteil nicht rechtskräftig ist,
+- 3. der Betroffene öffentlich oder gegenüber einem Medium die Tat eingestanden und dies nicht widerrufen hat,
+- 4. es sich um eine unmittelbare Ausstrahlung im Rundfunk (Live-Sendung) handelt, ohne daß ein Mitarbeiter oder Beauftragter des Rundfunks die gebotene journalistische Sorgfalt außer acht gelassen hat, oder
+- 5. es sich um eine wahrheitsgetreue Wiedergabe der Äußerung eines Dritten handelt und ein überwiegendes Interesse der Öffentlichkeit an der Kenntnis der zitierten Äußerung bestanden hat.
 
 ## Art. 1 § 8
-<!-- {"label":"Art. 1 § 8","id":"NOR12010088","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 8","id":"NOR12014308","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
 Gemeinsame Bestimmungen
-§ 8. (1) Den Anspruch auf einen Entschädigungsbetrag nach § 6 oder § 7 kann der Betroffene in dem strafgerichtlichen Verfahren geltend machen, an dem der Medieninhaber (Verleger) als Beschuldigter oder nach dem § 41 Abs. 5 beteiligt ist; und zwar bis zum Schluß der Hauptverhandlung oder Verhandlung. Kommt es nicht zu einem solchen strafgerichtlichen Verfahren, so kann der Anspruch mit einem selbständigen Antrag bei dem nach § 41 Abs. 2 zuständigen Strafgericht geltend gemacht werden. Die Verhandlung und Entscheidung in erster Instanz obliegen dem Einzelrichter. Der Antrag muß binnen sechs Monaten nach Beginn der dem Anspruch zugrunde liegenden Verbreitung eingebracht werden.
-(2) Das Vorliegen der Ausschlußgründe nach § 6 Abs. 2 und § 7 Abs. 2 Z 2 bis 4 hat der Medieninhaber (Verleger) zu beweisen. Beweise darüber sind nur aufzunehmen, wenn sich der Medieninhaber (Verleger) auf einen solchen Ausschlußgrund beruft.
-(3) Im Verfahren über einen selbständigen Antrag hat der Antragsteller die Rechte des Privatanklägers, der Antragsgegner die Rechte des Beschuldigten. Die Öffentlichkeit der Verhandlung ist auch auf Verlangen des Antragstellers auszuschließen, insoweit Tatsachen des höchstpersönlichen Lebensbereiches erörtert werden. Im Urteil, in dem ein Entschädigungsbetrag zuerkannt wird, ist eine Leistungsfrist von vierzehn Tagen festzusetzen. Das Urteil kann dem Grunde und der Höhe nach mit Berufung angefochten werden. Die Zuerkennung ist ein Exekutionstitel im Sinn des § 1 EO. Im übrigen sind auf den selbständigen Antrag die Bestimmungen für das strafgerichtliche Verfahren auf Grund einer Privatanklage dem Sinne nach anzuwenden.
+§ 8. (1) Den Anspruch auf einen Entschädigungsbetrag nach den §§ 6, 7, 7a oder 7b kann der Betroffene in dem strafgerichtlichen Verfahren, an dem der Medieninhaber (Verleger) als Beschuldigter oder nach dem § 41 Abs. 6 beteiligt ist, bis zum Schluß der Hauptverhandlung oder Verhandlung geltend machen. Kommt es nicht zu einem solchen strafgerichtlichen Verfahren, so kann der Anspruch mit einem selbständigen Antrag geltend gemacht werden.
+(2) Das Gericht ist bei der Entscheidung über einen Entschädigungsanspruch nach den §§ 6, 7, 7a oder 7b an die rechtliche Beurteilung des Betroffenen nicht gebunden. Hat ein Betroffener auf Grund einer Veröffentlichung nach mehreren Bestimmungen Anspruch auf Entschädigung, so ist ein einziger Entschädigungsbetrag zu bestimmen, der das Höchstmaß des höchsten in Betracht kommenden Entschädigungsanspruchs nicht übersteigen darf; das Zusammentreffen mehrerer Ansprüche ist bei der Bemessung zu berücksichtigen.
+(3) Das Vorliegen der Ausschlußgründe nach § 6 Abs. 2, § 7 Abs. 2, § 7a Abs. 3 und § 7b Abs. 2 hat der Medieninhaber (Verleger) zu beweisen. Beweise darüber sind nur aufzunehmen, wenn sich der Medieninhaber (Verleger) auf einen solchen Ausschlußgrund beruft.
+
+## Art. 1 § 8a
+<!-- {"label":"Art. 1 § 8a","id":"NOR12014309","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+
+Selbständiges Entschädigungsverfahren
+§ 8a. (1) Für das Verfahren über einen selbständigen Antrag gelten, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, die Bestimmungen für das strafgerichtliche Verfahren auf Grund einer Privatanklage dem Sinne nach.
+(2) Der selbständige Antrag muß bei sonstigem Verlust des Anspruchs binnen sechs Monaten nach Beginn der dem Anspruch zugrundeliegenden Verbreitung bei dem nach § 41 Abs. 2 zuständigen Strafgericht eingebracht werden. Die Verhandlung und die Entscheidung in erster Instanz obliegen dem Einzelrichter. Dieser hat auch die sonst der Ratskammer nach den §§ 485 und 486 StPO zukommenden Entscheidungen zu treffen; gegen eine Entscheidung, womit das Verfahren eingestellt wird, steht dem Antragsteller die Beschwerde an den übergeordneten Gerichtshof zu. Die Öffentlichkeit der Verhandlung ist auf Verlangen des Antragstellers jedenfalls auszuschließen, soweit Tatsachen des höchstpersönlichen Lebensbereiches erörtert werden.
+(3) Im Verfahren über einen selbständigen Antrag sind die Bestimmungen der Zivilprozeßordnung (§§ 63 bis 73 ZPO) über die Verfahrenshilfe mit der Maßgabe sinngemäß anzuwenden, daß den Parteien gegen Beschlüsse in Verfahrenshilfeangelegenheiten die Beschwerde an den übergeordneten Gerichtshof zusteht.
+(4) Im Urteil, in dem ein Entschädigungsbetrag zuerkannt wird, ist eine Leistungsfrist von vierzehn Tagen festzusetzen. Das Urteil kann dem Grunde und der Höhe nach mit Berufung angefochten werden. Die Zuerkennung ist ein Exekutionstitel im Sinn des § 1 EO.
+(5) Im Verfahren über einen selbständigen Antrag auf Entschädigung nach den §§ 6, 7, 7a oder 7b hat das Gericht auf Antrag des Betroffenen die Veröffentlichung einer kurzen Mitteilung über das eingeleitete Verfahren anzuordnen, wenn anzunehmen ist, daß die Anspruchsvoraussetzungen vorliegen; im übrigen ist § 37 sinngemäß anzuwenden. Ist eine solche Veröffentlichung erfolgt und das Verfahren beendet worden, ohne daß dem Antragsteller eine Entschädigung zuerkannt worden ist, so ist § 39 Abs. 2 bis 6 sinngemäß anzuwenden.
+(6) Im Urteil, in dem auf Grund eines selbständigen Antrags eine Entschädigung nach den §§ 6, 7, 7a oder 7b zuerkannt wird, ist auf Antrag des Betroffenen auf Urteilsveröffentlichung zu erkennen; § 34 ist sinngemäß anzuwenden.
 
 ## Art. 1 § 9
 <!-- {"label":"Art. 1 § 9","id":"NOR12010089","since":"1982-01-01"} -->
@@ -162,58 +253,63 @@ Nachträgliche Mitteilung über den Ausgang eines Strafverfahrens
 (3) Die Richtigkeit einer nachträglichen Mitteilung ist durch Vorlage einer Ausfertigung der das Verfahren beendigenden Entscheidung oder durch ein besonderes Amtszeugnis nachzuweisen. Zur Ausstellung eines solchen Amtszeugnisses auf Antrag ist im Fall der Zurücklegung der Anzeige der Staatsanwalt, sonst das Strafgericht verpflichtet.
 
 ## Art. 1 § 11
-<!-- {"label":"Art. 1 § 11","id":"NOR12010091","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 11","id":"NOR12014311","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
 Ausschluß der Veröffentlichungspflicht
-§ 11. (1) Die Pflicht zur Veröffentlichung einer Entgegnung oder nachträglichen Mitteilung besteht nicht,
-- 1. wenn die Entgegnung oder nachträgliche Mitteilung einen wahrheitsgetreuen Bericht über eine Verhandlung in einer öffentlichen Sitzung des Nationalrates, des Bundesrates, der Bundesversammlung, eines Landtages oder eines Ausschusses eines dieser allgemeinen Vertretungskörper betrifft;
-- 2. wenn die Entgegnung eine als solche gehörig gekennzeichnete Anzeige, die dem geschäftlichen Verkehr dient, betrifft;
-- 3. wenn die Entgegnung oder nachträgliche Mitteilung eine Tatsachenmitteilung betrifft, zu deren Veröffentlichung eine gesetzliche Pflicht bestanden hat;
-- 4. wenn die begehrte Entgegnung, sei es auch nur in einzelnen Teilen, ihrem Inhalt nach unwahr ist;
+§ 11. (1) Die Pflicht zur Veröffentlichung einer Gegendarstellung oder nachträglichen Mitteilung besteht nicht,
+- 1. wenn die Gegendarstellung oder nachträgliche Mitteilung einen wahrheitsgetreuen Bericht über eine Verhandlung in einer öffentlichen Sitzung des Nationalrates, des Bundesrates, der Bundesversammlung, eines Landtages oder eines Ausschusses eines dieser allgemeinen Vertretungskörper betrifft;
+- 2. wenn die Gegendarstellung eine als solche gehörig gekennzeichnete Anzeige, die dem geschäftlichen Verkehr dient, betrifft;
+- 3. wenn die Gegendarstellung oder nachträgliche Mitteilung eine Tatsachenmitteilung betrifft, zu deren Veröffentlichung eine gesetzliche Pflicht bestanden hat;
+- 4. wenn die begehrte Gegendarstellung, sei es auch nur in einzelnen Teilen, ihrem Inhalt nach unwahr ist;
 - 5. wenn die Tatsachenmitteilung für den Betroffenen unerheblich ist;
-- 6. wenn die Veröffentlichung, auf die sich die Entgegnung bezieht, auch die Behauptung des Betroffenen wiedergibt und diese Wiedergabe einer Entgegnung gleichwertig ist;
-- 7. wenn dem Betroffenen zu einer Gegendarstellung in derselben oder einer anderen gleichwertigen Veröffentlichung angemessen Gelegenheit geboten worden ist, er davon aber keinen Gebrauch gemacht hat;
-- 8. wenn vor Einlangen der Entgegnung bereits eine gleichwertige redaktionelle Richtigstellung oder Ergänzung veröffentlicht worden ist;
-- 9. wenn, auf wessen Verlangen immer, bereits die gleichwertige Veröffentlichung einer im wesentlichen inhaltsgleichen gesetzesgemäßen Entgegnung erwirkt worden ist, mag die Veröffentlichung auch verspätet geschehen sein; oder
-- 10. wenn die Entgegnung nicht binnen zwei Monaten nach Ablauf des Tages, an dem die Tatsachenmitteilung veröffentlicht worden ist, die nachträgliche Mitteilung nicht binnen zwei Monaten nach Ablauf des Tages, an dem der Betroffene von der Zurücklegung der Anzeige oder der Beendigung des Verfahrens Kenntnis erhalten hat, beim Medieninhaber (Verleger) oder in der Redaktion des Medienunternehmens eingelangt ist. Enthält ein periodisches Medienwerk Angaben über den Tag des Erscheinens, so ist das Begehren jedenfalls rechtzeitig gestellt, wenn es binnen zwei Monaten nach Ablauf des auf der Nummer angegebenen Tages einlangt.
-(2) Die Veröffentlichung der Entgegnung ist zu verweigern, wenn die Verbreitung der Gegendarstellung den objektiven Tatbestand einer mit gerichtlicher Strafe bedrohten Handlung herstellen oder eine Verletzung des höchstpersönlichen Lebensbereiches darstellen würde.
+- 6. wenn die Veröffentlichung, auf die sich die Gegendarstellung bezieht, auch die Behauptung des Betroffenen wiedergibt und diese Wiedergabe einer Gegendarstellung gleichwertig ist;
+- 7. wenn dem Betroffenen zu einer Stellungnahme in derselben oder einer anderen gleichwertigen Veröffentlichung angemessen Gelegenheit geboten worden ist, er davon aber keinen Gebrauch gemacht hat;
+- 8. wenn vor Einlangen der Gegendarstellung bereits eine gleichwertige redaktionelle Richtigstellung oder Ergänzung veröffentlicht worden ist;
+- 9. wenn, auf wessen Verlangen immer, bereits die gleichwertige Veröffentlichung einer im wesentlichen inhaltsgleichen gesetzesgemäßen Gegendarstellung erwirkt worden ist, mag die Veröffentlichung auch verspätet geschehen sein; oder
+- 10. wenn die Gegendarstellung nicht binnen zwei Monaten nach Ablauf des Tages, an dem die Tatsachenmitteilung veröffentlicht worden ist, die nachträgliche Mitteilung nicht binnen zwei Monaten nach Ablauf des Tages, an dem der Betroffene von der Zurücklegung der Anzeige oder der Beendigung des Verfahrens Kenntnis erhalten hat, beim Medieninhaber (Verleger) oder in der Redaktion des Medienunternehmens eingelangt ist. Enthält ein periodisches Medienwerk Angaben über den Tag des Erscheinens, so ist das Begehren jedenfalls rechtzeitig gestellt, wenn es binnen zwei Monaten nach Ablauf des auf der Nummer angegebenen Tages einlangt.
+(2) Die Veröffentlichung der Gegendarstellung ist zu verweigern, wenn ihre Verbreitung den objektiven Tatbestand einer mit gerichtlicher Strafe bedrohten Handlung herstellen oder eine Verletzung des höchstpersönlichen Lebensbereiches darstellen würde.
 
 ## Art. 1 § 12
-<!-- {"label":"Art. 1 § 12","id":"NOR12010092","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 12","id":"NOR12014557","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
 Veröffentlichungsbegehren
-§ 12. (1) Das Veröffentlichungsbegehren ist schriftlich an den Medieninhaber (Verleger) oder an die Redaktion des Medienunternehmens zu richten. Wird zur Entgegnung die Veröffentlichung eines Stand- oder Laufbildes begehrt, so kann dem Begehren ein hiefür geeignetes Bild beigelegt werden.
+§ 12. (1) Das Veröffentlichungsbegehren ist schriftlich an den Medieninhaber (Verleger) oder an die Redaktion des Medienunternehmens zu richten. Wird zur Gegendarstellung die Veröffentlichung eines Stand- oder Laufbildes begehrt, so kann dem Begehren ein hiefür geeignetes Bild beigelegt werden.
 (2) Dem Veröffentlichungsbegehren kann auch dadurch entsprochen werden, daß in dem Medium spätestens zu dem im § 13 bezeichneten Zeitpunkt eine gleichwertige redaktionelle Richtigstellung, Ergänzung oder Mitteilung veröffentlicht wird. Der Medieninhaber (Verleger) oder die Redaktion hat den Betroffenen davon schriftlich in Kenntnis zu setzen.
 
 ## Art. 1 § 13
-<!-- {"label":"Art. 1 § 13","id":"NOR12010093","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 13","id":"NOR12014312","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
 Zeitpunkt und Form der Veröffentlichung
-§ 13. (1) Die Entgegnung oder nachträgliche Mitteilung ist, wenn das periodische Medium täglich oder mindestens fünfmal in der Woche erscheint oder ausgestrahlt wird, spätestens am fünften Werktag, sonst in der ersten oder zweiten Nummer oder Programmausstrahlung nach dem Tag des Einlangens zu veröffentlichen. Die Entgegnung oder nachträgliche Mitteilung ist zu einem späteren Zeitpunkt zu veröffentlichen, wenn nur auf diese Weise dem ausdrücklichen Verlangen des Betroffenen nach Veröffentlichung in der gleichen Beilage, Artikelserie oder Sendereihe entsprochen werden kann.
-(2) Die Veröffentlichung ist als "Entgegnung" oder "Nachträgliche Mitteilung" zu bezeichnen. Sie hat den Namen des Betroffenen und einen Hinweis darauf zu enthalten, auf welche Nummer oder Sendung sie sich bezieht.
-(3) Die Entgegnung oder die nachträgliche Mitteilung ist so zu veröffentlichen, daß ihre Wiedergabe den gleichen Veröffentlichungswert hat wie die Veröffentlichung, auf die sie sich bezieht. Erscheint das periodische Medium in mehreren Ausgaben oder wird es in mehreren Programmen ausgestrahlt, so hat die Veröffentlichung in den Ausgaben oder in den Programmen zu geschehen, in denen die Tatsachenmitteilung, auf die sie sich bezieht, verbreitet worden ist.
-(4) Bei Veröffentlichung in einem periodischen Druckwerk ist ein gleicher Veröffentlichungswert jedenfalls dann gegeben, wenn die Entgegnung oder die nachträgliche Mitteilung im selben Teil und in der gleichen Schrift wie die Tatsachenmitteilung wiedergegeben wird.
-(5) Die Veröffentlichung im Rundfunk oder in anderen in technischer Hinsicht gleichen Medien hat durch Verlesung des Textes durch einen Sprecher zu geschehen. Ist eine Tatsachenmitteilung in einem Programm wiederholt verbreitet worden, so genügt die einmalige Veröffentlichung der Entgegnung oder der nachträglichen Mitteilung zu jenem der in Betracht kommenden Zeitpunkte, zu dem sie den größten Veröffentlichungswert hat.
-(6) Eine Entgegnung ist in Form eines Stand- oder Laufbildes zu veröffentlichen, wenn die Tatsachenmitteilung gleichfalls in Form einer bildlichen Darstellung verbreitet worden ist und der mit der Entgegnung angestrebte Rechtsschutz nur mit dieser Veröffentlichungsform erreicht werden kann.
+§ 13. (1) Die Gegendarstellung oder nachträgliche Mitteilung ist,
+- 1. wenn das periodische Medium täglich oder mindestens fünfmal in der Woche erscheint oder ausgestrahlt wird, spätestens am fünften Werktag,
+- 2. wenn das periodische Medium monatlich oder in längeren Zeitabschnitten erscheint oder ausgestrahlt wird und die Gegendarstellung mindestens vierzehn Tage vor dem Erscheinen oder der Ausstrahlung einlangt, in der ersten Nummer oder Programmausstrahlung,
+- 3. in allen anderen Fällen spätestens in der zweiten Nummer oder Programmausstrahlung
+nach dem Tag des Einlangens zu veröffentlichen. Die Entgegnung oder nachträgliche Mitteilung ist zu einem späteren Zeitpunkt zu veröffentlichen, wenn nur auf diese Weise dem ausdrücklichen Verlangen des Betroffenen nach Veröffentlichung in der gleichen Beilage, Artikelserie oder Sendereihe entsprochen werden kann.
+(2) Die Veröffentlichung ist als "Gegendarstellung" oder "Nachträgliche Mitteilung" zu bezeichnen. Sie hat den Namen des Betroffenen und einen Hinweis darauf zu enthalten, auf welche Nummer oder Sendung sie sich bezieht.
+(3) Die Gegendarstellung oder die nachträgliche Mitteilung ist so zu veröffentlichen, daß ihre Wiedergabe den gleichen Veröffentlichungswert hat wie die Veröffentlichung, auf die sie sich bezieht. Erscheint das periodische Medium in mehreren Ausgaben oder wird es in mehreren Programmen ausgestrahlt, so hat die Veröffentlichung in den Ausgaben oder in den Programmen zu geschehen, in denen die Tatsachenmitteilung, auf die sie sich bezieht, verbreitet worden ist.
+(4) Bei Veröffentlichung in einem periodischen Druckwerk ist ein gleicher Veröffentlichungswert jedenfalls dann gegeben, wenn die Gegendarstellung oder die nachträgliche Mitteilung im selben Teil und in der gleichen Schrift wie die Tatsachenmitteilung wiedergegeben wird. Bei einer Tatsachenmitteilung auf der Titelseite eines periodischen Druckwerks genügt auf der Titelseite eine Verweisung auf die Gegendarstellung im Blattinneren. Die Verweisung muß den Gegenstand der Gegendarstellung und den Umstand, daß es sich um eine solche handelt, deutlich erkennen lassen sowie, wenn der Name des Betroffenen in der Tatsachenmitteilung enthalten war, auch diesen enthalten. Soweit die Tatsachenmitteilung in einer Überschrift enthalten war, ist ein gleicher Veröffentlichungswert auch dann gegeben, wenn die Überschrift der Gegendarstellung oder die Verweisung den gleichen Raum wie die von ihr betroffene Überschrift einnimmt. Bei der Veröffentlichung von Gegendarstellungen zu Tatsachenmitteilungen in Überschriften oder auf Titelseiten periodischer Druckwerke kann statt des Wortes „Gegendarstellung'' das Wort „Entgegnung'' oder unter Nennung des Betroffenen der Ausdruck „... entgegnet'' verwendet werden.
+(5) Die Veröffentlichung im Rundfunk oder in anderen in technischer Hinsicht gleichen Medien hat durch Verlesung des Textes durch einen Sprecher zu geschehen. Ist eine Tatsachenmitteilung in einem Programm wiederholt verbreitet worden, so genügt die einmalige Veröffentlichung der Gegendarstellung oder der nachträglichen Mitteilung zu jenem der in Betracht kommenden Zeitpunkte, zu dem sie den größten Veröffentlichungswert hat.
+(6) Eine Gegendarstellung ist in Form eines Stand- oder Laufbildes zu veröffentlichen, wenn die Tatsachenmitteilung gleichfalls in Form einer bildlichen Darstellung verbreitet worden ist und der mit der Gegendarstellung angestrebte Rechtsschutz nur mit dieser Veröffentlichungsform erreicht werden kann.
 (7) Die Veröffentlichung hat ohne Einschränkungen und Weglassungen zu geschehen. Ein Zusatz hat sich von ihr deutlich abzuheben.
+(8) Der Medieninhaber (Verleger) oder die Redaktion hat den Betroffenen von der Veröffentlichung der Gegendarstellung oder nachträglichen Mitteilung unter Hinweis auf die Nummer oder Sendung, in der sie erfolgt, oder von der Verweigerung der Veröffentlichung unverzüglich in Kenntnis zu setzen.
 
 ## Art. 1 § 14
-<!-- {"label":"Art. 1 § 14","id":"NOR12010094","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 14","id":"NOR12014313","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
 Gerichtliches Verfahren
-§ 14. (1) Wird die Entgegnung oder die nachträgliche Mitteilung nicht oder nicht gehörig veröffentlicht, so kann der Betroffene binnen sechs Wochen bei Gericht einen Antrag gegen den Medieninhaber (Verleger) als Antragsgegner auf Anordnung der Veröffentlichung der Entgegnung oder der nachträglichen Mitteilung stellen. Diese Frist beginnt mit dem Zeitpunkt, zu dem dem Betroffenen die schriftliche Verweigerung der Veröffentlichung zugekommen oder die Entgegnung oder nachträgliche Mitteilung nicht gehörig veröffentlicht worden ist oder spätestens hätte veröffentlicht werden sollen.
+§ 14. (1) Wird die Gegendarstellung oder die nachträgliche Mitteilung nicht oder nicht gehörig veröffentlicht, so kann der Betroffene binnen sechs Wochen bei Gericht einen Antrag gegen den Medieninhaber (Verleger) als Antragsgegner auf Anordnung der Veröffentlichung der Gegendarstellung oder der nachträglichen Mitteilung stellen. Diese Frist beginnt mit dem Zeitpunkt, zu dem dem Betroffenen die schriftliche Verweigerung der Veröffentlichung zugekommen oder die Gegendarstellung oder nachträgliche Mitteilung nicht gehörig veröffentlicht worden ist oder spätestens hätte veröffentlicht werden sollen.
 (2) Ein Antrag nach Abs. 1 ist bei dem im § 41 Abs. 2 bezeichneten Gericht zu stellen. Die Verhandlung und die Entscheidung in erster Instanz obliegen dem Einzelrichter.
-(3) In dem Verfahren über einen Antrag nach Abs. 1 hat der Antragsteller die Rechte des Privatanklägers, der Antragsgegner die Rechte des Beschuldigten. § 455 Abs. 3 StPO ist anzuwenden. Auch im übrigen gelten für das Verfahren über einen Antrag nach Abs. 1, soweit im folgenden nichts anderes bestimmt ist, die Bestimmungen der Strafprozeßordnung 1975 für das Verfahren auf Grund einer Privatanklage dem Sinne nach.
+(3) In dem Verfahren über einen Antrag nach Abs. 1 hat der Antragsteller die Rechte des Privatanklägers, der Antragsgegner die Rechte des Beschuldigten. § 455 Abs. 3 StPO ist anzuwenden. Auch im übrigen gelten für das Verfahren über einen Antrag nach Abs. 1, soweit im folgenden nichts anderes bestimmt ist, die Bestimmungen der Strafprozeßordnung 1975 für das Verfahren auf Grund einer Privatanklage dem Sinne nach mit der Maßgabe, daß eine Delegierung nur im fortgesetzten Verfahren (§ 16) zulässig ist.
 (4) Das Gericht hat den Antrag unverzüglich dem Antragsgegner mit der Aufforderung zuzustellen, binnen fünf Werktagen Einwendungen und Beweismittel dem Gericht schriftlich bekanntzugeben, widrigenfalls dem Antrag Folge gegeben werde. Allfällige Einwendungen sind dem Antragsteller zu einer Gegenäußerung und zur Bekanntgabe von Beweismitteln, wofür ihm eine Frist von fünf Werktagen zu setzen ist, zuzustellen.
 
 ## Art. 1 § 15
-<!-- {"label":"Art. 1 § 15","id":"NOR12010095","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 15","id":"NOR12014314","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
-§ 15. (1) Das Gericht hat, wenn Einwendungen innerhalb der gesetzlichen Frist nicht erhoben wurden, binnen fünf Werktagen nach Ablauf der Frist ohne Verhandlung durch Beschluß antragsgemäß zu entscheiden; es sei denn offensichtlich, daß der Veröffentlichungsantrag nicht berechtigt ist.
+§ 15. (1) Wurden Einwendungen innerhalb der gesetzlichen Frist nicht erhoben, so hat der Einzelrichter binnen fünf Werktagen nach Ablauf der Frist ohne Verhandlung durch Beschluß zu entscheiden. Dem Antrag ist stattzugeben, es sei denn, daß er offensichtlich nicht berechtigt ist. Gegen die Entscheidung des Einzelrichters steht die Beschwerde an den übergeordneten Gerichtshof zu. Die Beschwerde hat keine aufschiebende Wirkung.
 (2) War der Antragsgegner ohne sein oder seines Vertreters Verschulden durch unabwendbare Umstände gehindert, rechtzeitig Einwendungen vorzubringen, so ist auf sein Verlangen die Wiedereinsetzung in den vorigen Stand zu bewilligen; § 364 StPO ist mit der Maßgabe sinngemäß anzuwenden, daß um die Wiedereinsetzung innerhalb von fünf Werktagen ab Zustellung des Beschlusses nach Abs. 1 anzusuchen ist und über die Wiedereinsetzung das Gericht zu entscheiden hat, das diesen Beschluß gefaßt hat.
-(3) Werden Einwendungen erhoben, so hat das Gericht über den Antrag binnen vierzehn Tagen nach Einlangen der Gegenäußerung oder nach Ablauf der hiefür gesetzten Frist nach öffentlicher mündlicher Verhandlung durch Urteil zu erkennen. Die Öffentlichkeit der Verhandlung ist auch auf Verlangen des Antragstellers auszuschließen, insoweit Tatsachen des höchstpersönlichen Lebensbereiches erörtert werden.
-(4) Der Antragsgegner hat zu beweisen, daß die Pflicht zur Veröffentlichung nicht bestanden hat. Hat der Antragsgegner eingewendet, die Entgegnung sei ihrem Inhalt nach unwahr, so steht diese Einwendung einer Entscheidung auf vollständige oder teilweise Veröffentlichung der Entgegnung nicht entgegen, wenn die dazu angebotenen Beweise entweder nicht innerhalb der für eine Entscheidung gesetzten Frist aufgenommen werden können oder nicht ausreichen, als erwiesen anzunehmen, daß die Entgegnung zur Gänze oder zum Teil unwahr ist.
-(5) Das Urteil kann nur insoweit mit Berufung angefochten werden, als es nicht die Entscheidung über die Einwendung der Unwahrheit der Entgegnung betrifft. Die Berufung hat, insoweit auf Veröffentlichung der Entgegnung oder nachträglichen Mitteilung erkannt worden ist, keine aufschiebende Wirkung.
+(3) Werden Einwendungen erhoben, so hat das Gericht über den Antrag binnen vierzehn Tagen nach Einlangen der Gegenäußerung oder nach Ablauf der hiefür gesetzten Frist nach öffentlicher mündlicher Verhandlung durch Urteil zu erkennen. Die Öffentlichkeit der Verhandlung ist auf Verlangen des Antragstellers jedenfalls auszuschließen, soweit Tatsachen des höchstpersönlichen Lebensbereiches erörtert werden.
+(4) Der Antragsgegner hat zu beweisen, daß die Pflicht zur Veröffentlichung nicht bestanden hat. Hat der Antragsgegner eingewendet, die Gegendarstellung sei ihrem Inhalt nach unwahr, so steht diese Einwendung einer Entscheidung auf vollständige oder teilweise Veröffentlichung der Gegendarstellung nicht entgegen, wenn die dazu angebotenen Beweise entweder nicht innerhalb der für eine Entscheidung gesetzten Frist aufgenommen werden können oder nicht ausreichen, als erwiesen anzunehmen, daß die Gegendarstellung zur Gänze oder zum Teil unwahr ist.
+(5) Das Urteil kann nur insoweit mit Berufung angefochten werden, als es nicht die Entscheidung über die Einwendung der Unwahrheit der Gegendarstellung betrifft. Die Berufung hat, insoweit auf Veröffentlichung der Gegendarstellung oder nachträglichen Mitteilung erkannt worden ist, keine aufschiebende Wirkung.
 
 ## Art. 1 § 16
 <!-- {"label":"Art. 1 § 16","id":"NOR12010096","since":"1982-01-01"} -->
@@ -232,12 +328,12 @@ Gerichtliche Anordnung der Veröffentlichung
 (4) Wurde auf Grund eines Urteils erster Instanz eine Entgegnung oder eine nachträgliche Mitteilung veröffentlicht und wird einer gegen das Urteil erhobenen Berufung ganz oder teilweise Folge gegeben, so ist der Antragsgegner zu ermächtigen, das Berufungsurteil in einer dem § 13 entsprechenden Form zu veröffentlichen. Das Gericht hat ferner den Antragsteller zur Zahlung eines Einschaltungsentgelts für die zu Unrecht erwirkte Veröffentlichung der Entgegnung oder der nachträglichen Mitteilung und für die Veröffentlichung des Berufungsurteils zu verurteilen. In Härtefällen kann das Gericht das Einschaltungsentgelt nach billigem Ermessen mäßigen. § 16 Abs. 2 vorletzter und letzter Satz sind anzuwenden.
 
 ## Art. 1 § 18
-<!-- {"label":"Art. 1 § 18","id":"NOR12010098","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 18","id":"NOR12014317","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
 Geldbuße
-§ 18. (1) Auf Verlangen des Antragstellers ist dem Antragsgegner die Zahlung einer Geldbuße an den Antragsteller aufzuerlegen, wenn die Entgegnung zu Unrecht nicht oder nicht gehörig oder verspätet veröffentlicht worden ist, es sei denn, daß weder den Medieninhaber (Verleger) noch den mit der Veröffentlichung Beauftragten ein Verschulden trifft. Diesen Umstand hat der Antragsgegner zu beweisen.
-(2) Über die Geldbuße ist in der Entscheidung über den Antrag auf Veröffentlichung der Entgegnung zu erkennen. Ist aber nach § 15 Abs. 4 zweiter Satz eingewendet worden, die Entgegnung sei ihrem Inhalt nach unwahr, so ist die Entscheidung über eine begehrte Geldbuße dem Urteil in dem allenfalls fortgesetzten Verfahren vorzubehalten. Über die Geldbuße wegen verspäteter Veröffentlichung hat das Gericht in sinngemäßer Anwendung des § 14 Abs. 4 durch Beschluß zu entscheiden. Wird über die Geldbuße durch Beschluß entschieden, so steht die Beschwerde an den übergeordneten Gerichtshof zu.
-(3) Bei Bestimmung der Höhe der Geldbuße ist einerseits auf den Grad des Verschuldens, die Auswirkungen der Verbreitung der Tatsachenmitteilung und das Ausmaß der Verzögerung und andererseits auf die wirtschaftliche Leistungsfähigkeit des Medienunternehmens Bedacht zu nehmen. Die Geldbuße darf bei verspäteter Veröffentlichung und wenn über die Geldbuße im Verfahren nach § 15 Abs. 1 entschieden wird, 5 000 S, sonst 25 000 S nicht übersteigen.
+§ 18. (1) Auf Verlangen des Antragstellers ist dem Antragsgegner die Zahlung einer Geldbuße an den Antragsteller aufzuerlegen, wenn die Gegendarstellung zu Unrecht nicht oder nicht gehörig oder verspätet veröffentlicht worden ist, es sei denn, daß weder den Medieninhaber (Verleger) noch den mit der Veröffentlichung Beauftragten ein Verschulden trifft. Diesen Umstand hat der Antragsgegner zu beweisen.
+(2) Über die Geldbuße ist in der Entscheidung über den Antrag auf Veröffentlichung der Gegendarstellung zu erkennen. Ist aber nach § 15 Abs. 4 zweiter Satz eingewendet worden, die Gegendarstellung sei ihrem Inhalt nach unwahr, so ist die Entscheidung über die begehrte Geldbuße dem Urteil in dem allenfalls fortgesetzten Verfahren vorzubehalten, sofern das Verlangen nicht aus anderen Gründen abzuweisen ist. Über die Geldbuße wegen verspäteter Veröffentlichung hat das Gericht in sinngemäßer Anwendung des § 14 Abs. 4 durch Beschluß zu entscheiden. Wird über die Geldbuße durch Beschluß entschieden, so steht die Beschwerde an den übergeordneten Gerichtshof zu.
+(3) Die Höhe der Geldbuße ist nach Maßgabe des Grades des Verschuldens, des Umfangs und der Auswirkungen der Verbreitung der Tatsachenmitteilung sowie des Ausmaßes der Verzögerung zu bestimmen; auf die Wahrung der wirtschaftlichen Existenz des Medienunternehmens ist Bedacht zu nehmen. Die Geldbuße darf bei verspäteter Veröffentlichung und wenn über die Geldbuße im Verfahren nach § 15 Abs. 1 entschieden wird, 10 000 S, sonst 50 000 S nicht übersteigen.
 (4) Für die Zahlung der Geldbuße ist eine Leistungsfrist von vierzehn Tagen zu bestimmen. Die Zuerkennung ist ein Exekutionstitel im Sinn des § 1 EO.
 
 ## Art. 1 § 19
@@ -253,18 +349,20 @@ Verfahrenskosten
 (4) Die vorstehenden Bestimmungen sind dem Sinne nach in dem Verfahren zur nachträglichen Festsetzung einer Geldbuße anzuwenden.
 
 ## Art. 1 § 20
-<!-- {"label":"Art. 1 § 20","id":"NOR12010100","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 20","id":"NOR12014319","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
 Durchsetzung der Veröffentlichung
-§ 20. (1) Wurde auf Veröffentlichung einer Entgegnung oder einer nachträglichen Mitteilung erkannt und dem gerichtlichen Veröffentlichungsauftrag nicht rechtzeitig oder nicht gehörig entsprochen, so hat das Gericht auf Verlangen des Antragstellers nach Anhörung des Antragsgegners durch Beschluß zu entscheiden, daß dem Antragsgegner für das Erscheinen jeder Nummer oder für jeden Sendetag ohne gehörige Veröffentlichung der Entgegnung oder nachträglichen Mitteilung nach dem im § 13 Abs. 1 (§ 17 Abs. 3) bezeichneten Zeitpunkt die Zahlung einer Geldbuße bis 5 000 S an den Antragsteller auferlegt wird. Das Verlangen muß binnen sechs Wochen vom Zeitpunkt an, in dem die Entgegnung oder nachträgliche Mitteilung spätestens hätte veröffentlicht werden sollen oder in dem sie nicht gehörig veröffentlicht worden ist, gestellt werden.
-(2) Sobald die Entgegnung oder nachträgliche Mitteilung gehörig veröffentlicht worden ist, kann das Gericht in berücksichtigungswürdigen Fällen auf Antrag des Antragsgegners noch nicht gezahlte Geldbußen nachsehen.
+§ 20. (1) Wurde auf Veröffentlichung einer Gegendarstellung oder einer nachträglichen Mitteilung erkannt und dem gerichtlichen Veröffentlichungsauftrag nicht rechtzeitig oder nicht gehörig entsprochen, so hat das Gericht auf Verlangen des Antragstellers nach Anhörung des Antragsgegners durch Beschluß dem Antragsgegner die Zahlung einer Geldbuße an den Antragsteller aufzuerlegen. Eine Geldbuße bis zu 10 000 S gebührt für jede erschienene Nummer oder für jeden Sendetag ab dem im § 13 Abs. 1 (§ 17 Abs. 3) bezeichneten Zeitpunkt, in dem eine gehörige Veröffentlichung der Gegendarstellung oder nachträglichen Mitteilung hätte erfolgen sollen. Für die Bestimmung der Höhe der Geldbuße gilt § 18 Abs. 3 erster Satz.
+(2) Das Verlangen muß binnen sechs Wochen gestellt werden. Diese Frist beginnt im Falle nicht rechtzeitiger Veröffentlichung ab dem Zeitpunkt zu laufen, in dem dem Veröffentlichungsantrag spätestens hätte entsprochen werden sollen, im Falle einer nicht gehörigen Veröffentlichung ab dem Veröffentlichungstag, und zwar auch dann, wenn in diesem Zeitpunkt die Veröffentlichungsfrist noch nicht abgelaufen war. Der Antrag, eine Geldbuße wegen nicht gehöriger Veröffentlichung aufzuerlegen, ist abzuweisen, soweit er Mängel betrifft, die vom Antragsteller schon in einem früher gestellten Antrag hätten geltend gemacht werden können.
+(3) Sobald die Gegendarstellung oder nachträgliche Mitteilung gehörig veröffentlicht worden ist, kann das Gericht in berücksichtigungswürdigen Fällen auf Antrag des Antragsgegners von der Auferlegung von Geldbußen absehen und noch nicht gezahlte Geldbußen nachsehen. Soweit das der Fall ist, sind die Kosten des Durchsetzungsverfahrens dennoch dem Antragsgegner aufzuerlegen.
+(4) Gegen Beschlüsse des Gerichtes über die Auferlegung oder Nachsicht von Geldbußen steht die Beschwerde an den übergeordneten Gerichtshof zu. Wurde eine Geldbuße auferlegt, weil die Veröffentlichung nicht gehörig erfolgt sei, und wurde gegen den Beschluß über die Geldbuße Beschwerde erhoben, so sind für die Dauer des Beschwerdeverfahrens keine weiteren Geldbußen aufzuerlegen, wenn die Veröffentlichung, deren Gehörigkeit strittig ist, in einer Weise erfolgte, die einer gehörigen Veröffentlichung nahekommt.
 
 ## Art. 1 § 21
-<!-- {"label":"Art. 1 § 21","id":"NOR12010101","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 21","id":"NOR12014558","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
 Belangsendungen
-§ 21. Auf Entgegnungen oder nachträgliche Mitteilungen zu Belangsendungen im Sinne des § 5 des Bundesgesetzes vom 10. Juli 1974, BGBl. Nr. 397, über die Aufgaben und die Einrichtung des Österreichischen Rundfunks, sind die §§ 9 bis 20 nach Maßgabe der folgenden Bestimmungen anzuwenden:
-- 1. Die Entgegnung oder nachträgliche Mitteilung zu einer Belangsendung ist innerhalb der Sendezeit zu veröffentlichen, die dem Gestalter der Belangsendung zur Verfügung steht, und zwar zum ersten oder zweiten nach Einlangen des Begehrens zustehenden Sendetermin, liegt jedoch keiner dieser Termine innerhalb von acht Tagen nach Einlangen des Begehrens, zum nächstfolgenden Termin.
+§ 21. Auf Gegendarstellungen oder nachträgliche Mitteilungen zu Belangsendungen im Sinne des § 5 des Bundesgesetzes vom 10. Juli 1974, BGBl. Nr. 397, über die Aufgaben und die Einrichtung des Österreichischen Rundfunks, sind die §§ 9 bis 20 nach Maßgabe der folgenden Bestimmungen anzuwenden:
+- 1. Die Gegendarstellung oder nachträgliche Mitteilung zu einer Belangsendung ist innerhalb der Sendezeit zu veröffentlichen, die dem Gestalter der Belangsendung zur Verfügung steht, und zwar zum ersten oder zweiten nach Einlangen des Begehrens zustehenden Sendetermin, liegt jedoch keiner dieser Termine innerhalb von acht Tagen nach Einlangen des Begehrens, zum nächstfolgenden Termin.
 - 2. Antragsgegner im Sinn des § 14 Abs. 1 ist die politische Partei oder der Interessenverband, der die Belangsendung gestaltet hat.
 - 3. An die Stelle des Sendetages im Sinn des § 20 Abs. 1 tritt der Sendetermin, der dem Antragsgegner zur Verfügung steht.
 
@@ -300,10 +398,10 @@ Offenlegung
 (4) Zu veröffentlichen ist ferner eine Erklärung über die grundlegende Richtung des periodischen Mediums. Im Sinn des § 2 werden Änderungen und Ergänzungen der grundlegenden Richtung erst wirksam, sobald sie veröffentlicht worden sind.
 
 ## Art. 1 § 27
-<!-- {"label":"Art. 1 § 27","id":"NOR12010107","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 27","id":"NOR12014321","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
 Verwaltungsübertretung
-§ 27 (1) Eine Verwaltungsübertretung begeht und ist hiefür von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 10 000 S zu bestrafen, wer
+§ 27. (1) Eine Verwaltungsübertretung begeht und ist hiefür von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 30 000 S zu bestrafen, wer
 - 1. der ihm obliegenden Pflicht zur Veröffentlichung eines Impressums oder der im § 25 Abs. 2 und 3 bezeichneten Angaben nicht oder nicht rechtzeitig nachkommt oder bei Veröffentlichung unrichtige oder unvollständige Angaben macht oder seine Auskunftspflicht verletzt;
 - 2. als Medieninhaber (Verleger) oder verantwortlicher Beauftragter bewirkt, daß Ankündigungen, Empfehlungen, sonstige Beiträge und Berichte entgegen den Vorschriften des § 26 veröffentlicht werden.
 (2) Für die örtliche Zuständigkeit ist im Fall der Verletzung des § 24 der Herstellungsort, sonst der Sitz des Medienunternehmens, wenn aber das Medium nicht von einem Medienunternehmen verbreitet wird, der Verlagsort maßgeblich.
@@ -326,31 +424,32 @@ Schutz des Redaktionsgeheimnisses
 (3) Die Überwachung des Fernmeldeverkehrs von Anlagen eines Medienunternehmens nach § 149a Abs. 1 Z 2 StPO ist überdies nur zulässig, wenn sich das Strafverfahren auf eine strafbare Handlung bezieht, die mit lebenslanger Freiheitsstrafe oder mit einer zeitlichen Freiheitsstrafe, deren Untergrenze nicht weniger als fünf Jahre und deren Obergrenze mehr als zehn Jahre beträgt, bedroht ist.
 
 ## Art. 1 § 33
-<!-- {"label":"Art. 1 § 33","id":"NOR12010113","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 33","id":"NOR12014322","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
 Einziehung
 § 33. (1) Im Strafurteil wegen eines Medieninhaltsdelikts ist auf Antrag des Anklägers auf die Einziehung der zur Verbreitung bestimmten Medienstücke zu erkennen. Gleiches gilt, unbeschadet des § 446 StPO, für freisprechende Urteile nach § 29 Abs. 3.
-(2) Auf Antrag des Anklägers ist auf Einziehung in einem selbständigen Verfahren zu erkennen, wenn in einem Medium der objektive Tatbestand einer strafbaren Handlung hergestellt worden ist und die Verfolgung einer bestimmten Person nicht durchführbar oder ihre Verurteilung wegen des Vorhandenseins von Gründen, die eine Bestrafung ausschließen, nicht möglich ist. Wäre der Täter bei erbrachtem Wahrheitsbeweis nicht strafbar, so steht dieser Beweis nach Maßgabe des § 29 auch dem Medieninhaber (Verleger) als Beteiligtem (§ 41 Abs. 5) offen.
+(2) Auf Antrag des Anklägers oder des zur Anklage Berechtigten ist auf Einziehung in einem selbständigen Verfahren zu erkennen, wenn in einem Medium der objektive Tatbestand einer strafbaren Handlung hergestellt worden ist und die Verfolgung einer bestimmten Person nicht durchführbar ist, nicht beantragt oder nicht aufrechterhalten wird oder die Verurteilung aus Gründen, die eine Bestrafung ausschließen, nicht möglich ist. Wäre der Täter bei erbrachtem Wahrheitsbeweis nicht strafbar, so steht dieser Beweis nach Maßgabe des § 29 auch dem Medieninhaber (Verleger) als Beteiligtem (§ 41 Abs. 5) offen.
 (3) Das Recht des zur Privatanklage Berechtigten, die Einziehung im selbständigen Verfahren zu begehren, erlischt nach sechs Wochen von dem Tage an, an dem ihm die strafbare Handlung und der Umstand bekanntgeworden sind, daß keine bestimmte Person verfolgt oder verurteilt werden kann.
 (4) An Stelle der Einziehung ist dem Medieninhaber (Verleger) auf seinen Antrag hin aufzutragen, innerhalb einer ihm zu setzenden angemessenen Frist durch Abtrennung von Teilen, Überklebung oder auf eine andere geeignete Weise dafür zu sorgen, daß die die strafbare Handlung begründenden Stellen bei einer weiteren Verbreitung der Medienstücke nicht mehr wahrnehmbar sind.
 (5) Wird auf Einziehung im selbständigen Verfahren erkannt, so treffen die Kosten des Verfahrens den Medieninhaber (Verleger).
 
 ## Art. 1 § 34
-<!-- {"label":"Art. 1 § 34","id":"NOR12010114","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 34","id":"NOR12014323","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
 Urteilsveröffentlichung
-§ 34. (1) Im Strafurteil wegen eines Medieninhaltsdelikts ist auf Antrag des Anklägers auf die Veröffentlichung der Teile des Urteils zu erkennen, deren Mitteilung zur Unterrichtung der Öffentlichkeit über die strafbare Handlung und ihre Aburteilung erforderlich ist. Die zu veröffentlichenden Teile des Urteils sind im Urteilsspruch anzuführen.
+§ 34. (1) Im Strafurteil wegen eines Medieninhaltsdelikts ist auf Antrag des Anklägers auf die Veröffentlichung der Teile des Urteils zu erkennen, deren Mitteilung zur Unterrichtung der Öffentlichkeit über die strafbare Handlung und ihre Aburteilung erforderlich ist. Die zu veröffentlichenden Teile des Urteils sind im Urteilsspruch anzuführen. Hiebei kann das Gericht, soweit dies zur leichteren Verständlichkeit des Urteilsinhalts oder zur Beschränkung des Umfangs der Veröffentlichung geboten erscheint, den Wortlaut von Teilen des Urteils durch eine gedrängte Darstellung ersetzen.
 (2) Bei einer Verleumdung, einer strafbaren Handlung gegen die Ehre oder wenn eine andere mit Strafe bedrohte Handlung Umstände oder Tatsachen des Privat- oder Familienlebens betrifft, darf auf Urteilsveröffentlichung nur mit Zustimmung des Verletzten erkannt werden, auch wenn zur Verfolgung der strafbaren Handlung eine Ermächtigung nicht erforderlich oder bereits erteilt worden ist.
-(3) Auf Antrag des Anklägers ist auf Urteilsveröffentlichung in einem selbständigen Verfahren zu erkennen, wenn die Verfolgung einer bestimmten Person nicht durchführbar oder ihre Verurteilung wegen des Vorhandenseins von Gründen, die eine Bestrafung ausschließen, nicht möglich ist. § 33 Abs. 2 zweiter Satz und Abs. 3 sind anzuwenden.
+(3) Auf Antrag des Anklägers oder des zur Anklage Berechtigten ist auf Urteilsveröffentlichung in einem selbständigen Verfahren zu erkennen, wenn in einem Medium der objektive Tatbestand einer strafbaren Handlung hergestellt worden ist und die Verfolgung einer bestimmten Person nicht durchführbar ist, nicht beantragt oder nicht aufrechterhalten wird oder die Verurteilung aus Gründen, die eine Bestrafung ausschließen, nicht möglich ist. § 33 Abs. 2 zweiter Satz und Abs. 3 sind anzuwenden.
 (4) Ist das Medieninhaltsdelikt in einem periodischen Medium begangen worden, so hat die Urteilsveröffentlichung in diesem Medium in sinngemäßer Anwendung des § 13 zu erfolgen, wobei die Veröffentlichungsfrist beginnt, sobald das Urteil in Rechtskraft erwachsen und zugestellt worden ist. Für die Durchsetzung gilt § 20 sinngemäß.
 (5) Auf Veröffentlichung in einem anderen periodischen Medium ist zu erkennen, wenn das periodische Medium, in dem das Medieninhaltsdelikt begangen worden ist, nicht mehr besteht oder wenn das Medieninhaltsdelikt in einem anderen als einem periodischen oder in einem ausländischen Medium begangen worden ist. Die Kosten einer solchen Urteilsveröffentlichung gehören zu den Kosten des Strafverfahrens. Hinsichtlich der Durchsetzung gilt § 46.
+(6) Wird auf Urteilsveröffentlichung im selbständigen Verfahren erkannt, so treffen die Kosten des Verfahrens den Medieninhaber (Verleger).
 
 ## Art. 1 § 35
-<!-- {"label":"Art. 1 § 35","id":"NOR12010115","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 35","id":"NOR12014324","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
 Haftung
 § 35. (1) Im Strafurteil wegen eines Medieninhaltsdelikts ist die Haftung des Medieninhabers (Verlegers) eines periodischen Mediums zur ungeteilten Hand mit dem Verurteilten für die Geldstrafe und die Kosten des Verfahrens einschließlich der Kosten der Urteilsveröffentlichung auszusprechen.
-(2) Wenn nach Fällung des Urteils, mit dem diese Haftung ausgesprochen wird, oder eines Urteils nach § 8 in der Person des Medieninhabers (Verlegers) ein Wechsel eintritt, haftet der neue Medieninhaber (Verleger) zur ungeteilten Hand mit dem früheren.
+(2) Wenn nach Fällung des Urteils, mit dem diese Haftung ausgesprochen wird, oder eines Urteils im selbständigen Entschädigungsverfahren in der Person des Medieninhabers (Verlegers) ein Wechsel eintritt, haftet der neue Medieninhaber (Verleger) zur ungeteilten Hand mit dem früheren.
 (3) Eine Ersatzfreiheitsstrafe (§ 19 Abs. 3 StGB) ist nur zu vollziehen, soweit die Geldstrafe auch bei dem Medieninhaber (Verleger) nicht eingebracht werden kann.
 
 ## Art. 1 § 36
@@ -364,24 +463,26 @@ Beschlagnahme von Medienwerken
 (5) Eine neuerliche Beschlagnahme desselben Medienwerkes wegen einer anderen Veröffentlichung auf Antrag desselben Berechtigten ist nicht zulässig.
 
 ## Art. 1 § 37
-<!-- {"label":"Art. 1 § 37","id":"NOR12010117","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 37","id":"NOR12014325","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
 Veröffentlichung einer Mitteilung über das Verfahren
-§ 37. (1) Ist eine Beschlagnahme nach § 36 Abs. 1 zweiter Satz unzulässig, so hat das Gericht auf Antrag des Anklägers oder Antragstellers im selbständigen Verfahren mit Beschluß die Veröffentlichung einer kurzen Mitteilung über das eingeleitete strafgerichtliche Verfahren anzuordnen. Die Veröffentlichung kann auch eine Sachverhaltsdarstellung umfassen, soweit diese zur Unterrichtung der Öffentlichkeit erforderlich ist.
-(2) Der nach Abs. 1 zur Antragstellung Berechtigte kann auch von vornherein statt der Beschlagnahme des Medienwerkes eine Veröffentlichung im Sinn des Abs. 1 begehren.
+§ 37. (1) Auf Antrag des Anklägers oder des Antragstellers in einem selbständigen Verfahren hat das Gericht mit Beschluß die Veröffentlichung einer kurzen Mitteilung über das eingeleitete Verfahren anzuordnen, wenn anzunehmen ist, daß der objektive Tatbestand eines Medieninhaltsdelikts hergestellt worden ist. Die Veröffentlichung kann auch eine Sachverhaltsdarstellung umfassen, soweit diese zur Unterrichtung der Öffentlichkeit erforderlich ist.
+(2) Ein Beschluß nach Abs. 1 ist unzulässig, wenn die Beschlagnahme des Medienwerkes angeordnet wird.
 (3) Die §§ 34 und 36 Abs. 4 gelten sinngemäß.
 
 ## Art. 1 § 39
-<!-- {"label":"Art. 1 § 39","id":"NOR12010119","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 39","id":"NOR12014326","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
-Entschädigung für ungerechtfertigte Beschlagnahme
-§ 39. (1) Wenn die Beschlagnahme vom Gericht aufgehoben wird, ohne daß auf Einziehung erkannt wird, hat der Bund dem Medieninhaber (Verleger) auf Verlangen die durch die Beschlagnahme und das Verbreitungsverbot entstandenen vermögensrechtlichen Nachteile in Geld zu ersetzen.
-(2) Ist eine Veröffentlichung nach § 37 erfolgt und das darin erwähnte Verfahren, ohne daß auf Einziehung erkannt worden ist, beendet worden, so ist der Medieninhaber (Verleger) zu ermächtigen, eine kurze Mitteilung darüber zu veröffentlichen. Die Veröffentlichung hat in einer dem § 13 entsprechenden Form zu geschehen. Die Kosten der Veröffentlichung hat der Bund zu tragen. Er hat ferner das übliche Einschaltungsentgelt für die Veröffentlichung nach § 37 zu entrichten.
-(3) Wurde auf Beschlagnahme oder auf Veröffentlichung nach § 37 auf Grund des Antrages eines Privatanklägers erkannt und handelte dieser bei seiner Antragstellung wider besseres Wissen oder unterließ er die Weiterverfolgung seines Strafanspruches oder die Stellung eines Antrages auf Einziehung, so hat der Bund gegen den Privatankläger Anspruch auf Rückersatz, wenn er dem Geschädigten nach dem Abs. 1 oder 2 Ersatz geleistet hat.
-(4) Im übrigen sind die §§ 5, 6 Abs. 2, 7, 8, 9 Abs. 1 und 2 und 10 Abs. 1 und 3 des Amtshaftungsgesetzes, BGBl. Nr. 20/1949, mit der Maßgabe sinngemäß anzuwenden, daß
-- 1. der Medieninhaber (Verleger) seine Aufforderung bei sonstigem Verlust des Anspruchs binnen drei Monaten nach rechtskräftiger Beendigung des Strafverfahrens oder selbständigen Verfahrens an die Finanzprokuratur zu richten hat und
+Entschädigung für ungerechtfertigte
+Beschlagnahme oder Veröffentlichung
+§ 39. (1) Wenn die Beschlagnahme vom Gericht aufgehoben wird, ohne daß ein Schuldspruch ergangen oder auf Einziehung im selbständigen Verfahren erkannt worden ist, hat der Bund dem Medieninhaber (Verleger) auf Verlangen die durch die Beschlagnahme und das Verbreitungsverbot entstandenen vermögensrechtlichen Nachteile in Geld zu ersetzen.
+(2) Ist eine Veröffentlichung nach § 37 erfolgt und das darin erwähnte Verfahren beendet worden, ohne daß ein Schuldspruch ergangen oder auf Einziehung oder auf Urteilsveröffentlichung im selbständigen Verfahren erkannt worden ist, so ist der Medieninhaber (Verleger) auf sein Verlangen zu ermächtigen, eine kurze Mitteilung darüber in einer dem § 13 entsprechenden Form zu veröffentlichen. Die Kosten der Veröffentlichung hat der Bund zu tragen. Er hat ferner das übliche Einschaltungsentgelt für die Veröffentlichung der Mitteilung nach § 37 zu entrichten.
+(3) Abs. 2 ist auch anzuwenden, wenn eine Veröffentlichung nach § 37 erfolgt und auf Einziehung oder Urteilsveröffentlichung erkannt worden ist, es sich aber entweder um eine unmittelbare Ausstrahlung im Rundfunk im Sinn des § 6 Abs. 2 Z 3 oder um eine Wiedergabe der Äußerung eines Dritten im Sinn des § 6 Abs. 2 Z 4 gehandelt hat.
+(4) Wurde auf Beschlagnahme oder auf Veröffentlichung nach § 37 auf Grund des Antrags eines Privatanklägers oder Antragstellers erkannt und handelte dieser bei seiner Antragstellung wider besseres Wissens oder unterließ er die Weiterverfolgung seines Anspruchs, so hat der Bund gegen den Privatankläger oder Antragsteller Anspruch auf Rückersatz, wenn er dem Geschädigten nach dem Abs. 1 oder 2 Ersatz geleistet hat. Hat der Bund dem Geschädigten nach dem Abs. 3 Ersatz geleistet, so hat er Anspruch auf Rückersatz gegen den Urheber des Medieninhaltsdelikts.
+(5) Im übrigen sind die §§ 5, 6 Abs. 2, 7, 8, 9 Abs. 1 und 2 und 10 Abs. 1 und 3 des Amtshaftungsgesetzes, BGBl. Nr. 20/1949, mit der Maßgabe sinngemäß anzuwenden, daß
+- 1. der Medieninhaber (Verleger) seine Aufforderung bei sonstigem Verlust des Anspruchs binnen sechs Monaten nach rechtskräftiger Beendigung des Strafverfahrens oder selbständigen Verfahrens an die Finanzprokuratur zu richten hat und
 - 2. der Entschädigungsanspruch drei Monate nach Ablauf des Tages verjährt, an dem dem Medieninhaber (Verleger) die Ablehnungserklärung der Finanzprokuratur zu eigenen Handen zugestellt worden oder die dreimonatige Erklärungsfrist abgelaufen ist.
-(5) Die Bestimmungen des Amtshaftungsgesetzes werden durch die vorstehenden Bestimmungen nicht berührt.
+(6) Die Bestimmungen des Amtshaftungsgesetzes werden durch die vorstehenden Bestimmungen nicht berührt.
 
 ## Art. 1 § 40
 <!-- {"label":"Art. 1 § 40","id":"NOR12010120","since":"1982-01-01"} -->
@@ -392,7 +493,7 @@ Ort der Begehung
 (3) Unbeschadet der Abs. 1 und 2 gilt als Tatort für ein in einem Film begangenes Medieninhaltsdelikt jeder Ort, an dem der Film im Inland öffentlich vorgeführt worden ist.
 
 ## Art. 1 § 41
-<!-- {"label":"Art. 1 § 41","id":"NOR12014361","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"Art. 1 § 41","id":"NOR12014362","since":"1993-07-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
 Ergänzende Verfahrensbestimmungen
 § 41. (1) Für das Strafverfahren und das selbständige Verfahren wegen eines Medieninhaltsdelikts gelten, soweit im folgenden nichts anderes bestimmt ist, die Bestimmungen der Strafprozeßordnung 1975.
@@ -422,21 +523,21 @@ Anbietungs- und Ablieferungspflicht
 (4) Bei Bestimmung der Bibliotheken und der Stückzahl ist auf die Aufgaben der Archivierung und Information und die Interessen von Wissenschaft, Forschung, Lehre und Unterricht sowie auf die bundesstaatliche Gliederung der Republik Österreich Bedacht zu nehmen. Unter diesen Gesichtspunkten kann auch die Ablieferung bestimmter Arten von Druckwerken der im § 50 Z 4 bezeichneten Beschaffenheit wegen ihres über den unmittelbaren Tageszweck hinausgehenden Informationsgehalts an die Österreichische Nationalbibliothek angeordnet, und es können Druckwerke aus bestimmten Fachgebieten oder bestimmter Art von der Ablieferung an bestimmte Bibliotheken ausgenommen werden, wenn diese solche Druckwerke zur Erfüllung ihrer Aufgaben nicht benötigen. Die Stückzahl darf insgesamt bei periodischen Druckwerken nicht mehr als zwölf, sonst nicht mehr als sieben betragen.
 
 ## Art. 1 § 44
-<!-- {"label":"Art. 1 § 44","id":"NOR12010124","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 44","id":"NOR12014328","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
 Ablieferung und Vergütung
 § 44. (1) Der Ablieferungspflicht nach § 43 Abs. 1 Z 1 hat der Medieninhaber (Verleger) binnen einem Monat nach Beginn der Verbreitung, der Hersteller in den Fällen des § 43 Abs. 2 binnen einem Monat ab Herstellung nachzukommen. Gleiches gilt für die Anbietungspflicht nach § 43 Abs. 1 Z 2; dem Verlangen der Bibliotheken nach Übermittlung des angebotenen Druckwerkes ist binnen einem weiteren Monat ab Einlangen der Aufforderung zu entsprechen.
-(2) In den Fällen des § 43 Abs. 2 genügt die Ablieferung oder Übermittlung von Stücken der vom Hersteller ausgelieferten Art. (3) Werden Druckwerke, deren Ladenpreis den Betrag von 1 200 S übersteigt, nicht binnen sechs Wochen zurückgestellt, so hat die empfangsberechtigte Stelle die Hälfte des Ladenpreises zu vergüten. Bei Werken, die aus zwei oder mehreren einzeln verkäuflichen Teilen bestehen, ist eine Vergütung für jeden dieser Werkteile zu leisten, dessen Ladenpreis den angegebenen Betrag übersteigt.
+(2) In den Fällen des § 43 Abs. 2 genügt die Ablieferung oder Übermittlung von Stücken der vom Hersteller ausgelieferten Art. (3) Werden Druckwerke, deren Ladenpreis den Betrag von 1 600 S übersteigt, nicht binnen sechs Wochen zurückgestellt, so hat die empfangsberechtigte Stelle die Hälfte des Ladenpreises zu vergüten. Bei Werken, die aus zwei oder mehreren einzeln verkäuflichen Teilen bestehen, ist eine Vergütung für jeden dieser Werkteile zu leisten, dessen Ladenpreis den angegebenen Betrag übersteigt.
 
 ## Art. 1 § 45
-<!-- {"label":"Art. 1 § 45","id":"NOR12010125","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 45","id":"NOR12014329","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
 Durchsetzung
 § 45. (1) Werden Bibliotheksstücke nicht rechtzeitig abgeliefert oder angeboten oder wird dem Verlangen auf Übermittlung der angebotenen Stücke nicht rechtzeitig entsprochen, so können die empfangsberechtigten Stellen zur Durchsetzung ihres Anspruches die Erlassung eines Bescheides durch die im Abs. 2 bezeichneten Behörden begehren, in dem die Ablieferung dem nach § 43 dazu Verpflichteten aufgetragen wird.
-(2) Wer der ihm nach § 43 obliegenden Ablieferungs- oder Anbietungspflicht nicht nachkommt, begeht eine Verwaltungsübertretung und ist hiefür von der nach dem Verlags- oder Herstellungsort zuständigen Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 10 000 S zu bestrafen.
+(2) Wer der ihm nach § 43 obliegenden Ablieferungs- oder Anbietungspflicht nicht nachkommt, begeht eine Verwaltungsübertretung und ist hiefür von der nach dem Verlags- oder Herstellungsort zuständigen Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 30 000 S zu bestrafen.
 
 ## Art. 1 § 46
-<!-- {"label":"Art. 1 § 46","id":"NOR12010126","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 46","id":"NOR12014330","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
 Siebenter Abschnitt
 Veröffentlichung von Anordnungen und Entscheidungen
@@ -447,13 +548,13 @@ Veröffentlichungspflicht
 in der gesamten Ausgabe gegen Vergütung des üblichen Einschaltungsentgeltes veröffentlicht werden.
 (2) In den Programmen des Rundfunks sind nur solche gerichtliche Entscheidungen zu veröffentlichen, die sich auf eine Veröffentlichung in einer Sendung des betreffenden Programms beziehen. Soweit die bundesgesetzlichen Vorschriften, auf Grund deren auf die Veröffentlichung erkannt wird, nicht anderes bestimmen, hat die Veröffentlichung binnen acht Tagen nach Einsendung an das Medienunternehmen durch Verlesung des Textes zu geschehen. § 5 Abs. 2 des Bundesgesetzes BGBl. Nr. 397/1974 bleibt unberührt.
 (3) Die Veröffentlichung gerichtlicher Entscheidungen hat ohne Einschaltungen und Weglassungen zu geschehen. Ein Zusatz hat sich von ihr deutlich abzuheben. § 26 gilt für solche Veröffentlichungen nicht. Der Medieninhaber (Verleger) hat die erfolgte Veröffentlichung binnen acht Tagen von dem Zeitpunkt an, bis zu dem sie nach Abs. 1 oder 2 zu geschehen hat, dem Gericht nachzuweisen, das in erster Instanz erkannt hat.
-(4) Der Medieninhaber (Verleger), der der Veröffentlichungspflicht nicht nachkommt, begeht eine Verwaltungsübertretung und ist hiefür von der nach dem Sitz des Medienunternehmens oder dem Verlagsort zuständigen Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 10 000 S zu bestrafen.
+(4) Der Medieninhaber (Verleger), der der Veröffentlichungspflicht nicht nachkommt, begeht eine Verwaltungsübertretung und ist hiefür von der nach dem Sitz des Medienunternehmens oder dem Verlagsort zuständigen Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 30 000 S zu bestrafen.
 
 ## Art. 1 § 49
-<!-- {"label":"Art. 1 § 49","id":"NOR12010129","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 49","id":"NOR12014331","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
 
 Verwaltungsübertretung
-§ 49. Wer einer der Bestimmungen der §§ 47 und 48 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 10 000 S zu bestrafen.
+§ 49. Wer einer der Bestimmungen der §§ 47 und 48 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 30 000 S zu bestrafen.
 
 ## Art. 1 § 50
 <!-- {"label":"Art. 1 § 50","id":"NOR12010130","since":"1982-01-01"} -->
@@ -472,6 +573,19 @@ Verwaltungsübertretung
 ARTIKEL II
 Begutachtungsrecht der Medien
 Den kollektivvertragsfähigen Körperschaften der im Medienwesen tätigen Arbeitnehmer und Arbeitgeber ist unter Einräumung einer angemessenen Frist Gelegenheit zu geben, zu Gesetzes- und Verordnungsentwürfen, die das Medienwesen betreffen, Stellung zu nehmen.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12160080","since":"1993-07-01"} -->
+
+**Artikel III**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 20/1993, zu den §§ 6-9, 11, 13-20, 22, 27, 33-35, 37, 39, 41, 44, 45, 46 und 49, BGBl. Nr. 314/1981)**
+(1) Dieses Bundesgesetz tritt mit 1. Juli 1993 in Kraft.
+(2) Die Bestimmungen des Art. I über Entschädigungsansprüche (§§ 6, 7, 7a, 7b, 8 Abs. 2 des Mediengesetzes) gelten für Veröffentlichungen nach dem Inkrafttreten dieses Bundesgesetzes.
+(3) Die Bestimmungen des Art. I über die Gegendarstellung sind anzuwenden, wenn das Verlangen nach Veröffentlichung der Gegendarstellung nach dem Inkrafttreten dieses Bundesgesetzes gestellt wird.
+(4) Die verfahrensrechtlichen Änderungen durch Art. I dieses Bundesgesetzes sind auch in Verfahren anzuwenden, die im Zeitpunkt des Inkrafttretens bereits anhängig sind. Änderungen der Zuständigkeit sowie der § 41 Abs. 5 des Mediengesetzes in der Fassung des Art. I haben jedoch auf anhängige Verfahren keinen Einfluß.
+(5) Die Erhöhung des Höchstmaßes der Geldstrafe in den §§ 27, 45 Abs. 2, 46 Abs. 4 und 49 des Mediengesetzes durch Art. I dieses Bundesgesetzes gilt nur für Verwaltungsübertretungen, die nach dem Inkrafttreten begangen werden.
+(Anm.: Abs. 6 betrifft das Rechtsanwaltstarifgesetz)
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12010135","since":"1982-01-01"} -->
