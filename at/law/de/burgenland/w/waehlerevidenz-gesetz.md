@@ -36,10 +36,10 @@ Landes-Wählerevidenz
 (6) Ist eine Person, die über mehrere Wohnsitze im Burgenland verfügt, in die Landes-Wählerevidenz einer Gemeinde einzutragen, so hat diese Gemeinde die Gemeinden, in denen diese Person über weitere Wohnsitze verfügt, von der Eintragung unverzüglich und nachweislich in Kenntnis zu setzen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40000287","since":"2000-01-19","amended_by":"LGBl. Nr. 7/2000"} -->
+<!-- {"label":"§ 3","id":"LBG40002785","since":"2002-06-25","amended_by":"LGBl. Nr. 65/2002"} -->
 
 **Gemeinde-Wählerevidenz**
-§ 3. (1) In die Gemeinde-Wählerevidenz einer Gemeinde sind alle österreichischen Staatsbürger einzutragen, die vor dem Tag der Eintragung das 18. Lebensjahr vollendet haben, vom Wahlrecht zum Gemeinderat nicht ausgeschlossen sind und in der Gemeinde gemäß § 17 der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, ihren Wohnsitz haben. Bei Vorliegen der übrigen Voraussetzungen gemäß dem ersten Satz sind auf schriftlichen Antrag in die Gemeinde-Wählerevidenz auch diejenigen Angehörigen eines anderen Mitgliedsstaates der Europäischen Union einzutragen, die in der Gemeinde ihren Wohnsitz haben. Im Antrag, dem die zu seiner Begründung notwendigen Belege anzuschließen sind, sind der Familien- und Vorname, das Geschlecht, das Geburtsdatum, die Staatsangehörigkeit und die Wohnadresse sowie die letzte Wohnadresse im Herkunftsmitgliedsstaat anzugeben. Im Antrag sind der Familien- und Vorname, das Geschlecht, das Geburtsdatum, die Staatsangehörigkeit und die Wohnadresse anzugeben. Auf Verlangen der Gemeinde hat der Antragsteller seine Identität durch einen mit einem Lichtbild versehenen amtlichen Ausweis nachzuweisen. Unionsbürger, die bereits einmal aufgrund eines Antrages gemäß dem zweiten Satz in einer Gemeinde-Wählerevidenz eingetragen waren, sind im Falle einer Wohnsitzverlegung innerhalb des Burgenlandes ohne neuerlichen Antrag in die Gemeinde-Wählerevidenz der nunmehrigen Wohnsitzgemeinde einzutragen.
+§ 3. (1) In die Gemeinde-Wählerevidenz einer Gemeinde sind alle österreichischen Staatsbürger einzutragen, die vor dem Tag der Eintragung das 16. Lebensjahr vollendet haben, vom Wahlrecht zum Gemeinderat nicht ausgeschlossen sind und in der Gemeinde gemäß § 17 der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, ihren Wohnsitz haben. Bei Vorliegen der übrigen Voraussetzungen gemäß dem ersten Satz sind auf schriftlichen Antrag in die Gemeinde-Wählerevidenz auch diejenigen Angehörigen eines anderen Mitgliedsstaates der Europäischen Union einzutragen, die in der Gemeinde ihren Wohnsitz haben. Angehörige eines anderen Mitgliedsstaates der Europäischen Union, die auf Grund eines Antrags bereits in einer österreichischen Gemeinde in die dortige Gemeinde-Wählerevidenz eingetragen waren, sind im Falle der Begründung eines (neuen) Wohnsitzes im Burgenland - ohne das Erfordernis der Stellung eines neuerlichen Antrags - in die Gemeinde-Wählerevidenz der nunmehrigen Wohnsitzgemeinde einzutragen. Im Antrag, dem die zu seiner Begründung notwendigen Belege anzuschließen sind, sind der Familien- und Vorname, das Geschlecht, das Geburtsdatum, die Staatsangehörigkeit und die Wohnadresse sowie die letzte Wohnadresse im Herkunftsmitgliedsstaat anzugeben. Im Antrag sind der Familien- und Vorname, das Geschlecht, das Geburtsdatum, die Staatsangehörigkeit und die Wohnadresse anzugeben. Auf Verlangen der Gemeinde hat der Antragsteller seine Identität durch einen mit einem Lichtbild versehenen amtlichen Ausweis nachzuweisen.
 (2) Aus der Gemeinde-Wählerevidenz sind unverzüglich jene Personen zu streichen, bei denen die Voraussetzungen für die Eintragung weggefallen sind.
 (3) Die Eintragung einer Person in die Landes-Wählerevidenz oder die Gemeinde-Wählerevidenz einer anderen Gemeinde schließt die Aufnahme in die Gemeinde-Wählerevidenz nicht aus.
 (4) Im Falle der Aufnahme oder der Streichung oder einer Nichteintragung nach Antrag (Abs. 1 zweiter Satz) einer Person sowie einer Änderung der Eintragung ist, abgesehen vom Falle der Streichung wegen Todesfall, der Betroffene von der Gemeinde zu verständigen.
@@ -143,11 +143,11 @@ Die in diesem Gesetz verwendeten personenbezogenen Ausdrücke beziehen sich glei
 Dieses Gesetz tritt mit 1. Jänner 1996 in Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"LBG40012336","since":"2000-01-19","amended_by":"LGBl. Nr. 7/2000"} -->
+<!-- {"label":"Art. 2","id":"LBG40012335","since":"2002-06-25","amended_by":"LGBl. Nr. 65/2002"} -->
 
-**Artikel II**
-**(laut LGBl. Nr. 7/2000)**
-Artikel I Z 2, 3 und 4 ergeht in Umsetzung der Richtlinie 94/80/EG des Rates vom 19. Dezember 1994 über die Einzelheiten der ausübung des aktiven und passiven Wahlrechts bei den Kommunalwahlen für Unionsbürger mit wohnsitz in einem Mitgliedstaat, dessen Angehörigkeit sie nicht besitzen, Abl. 1994 Nr. L 368, S 38, in der Fassung der Richtlinie 96/30/EG des Rates vom 13. Mai 1996, Abl. 1996 Nr. l 122, S 14.
+**Arikel 2**
+**(laut LGBl. Nr. 65/2002)**
+Dieses Gesetz tritt mit dem Tag seiner verlautbarung im Landesgesetzblatt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40012334","since":"1996-01-01"} -->
