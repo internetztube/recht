@@ -391,11 +391,9 @@ so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit
 <!-- {"label":"Art. 6 § 44a","id":"NOR12014550","since":"1993-07-01","amended_by":"BGBl. Nr. 334/1993"} -->
 
 Artikel VIa
-§ 44a. (1) Wird neben einem Ruhebezug nach Art. IV oder VI ein Erwerbseinkommen bezogen, so ist auf den Ruhebezug § 40a des Pensionsgesetzes 1965 anzuwenden. Dies gilt nicht, wenn gleichzeitig Anspruch besteht auf
-- a) einen höheren Ruhebezug nach diesem Bundesgesetz, auf den § 40a des Pensionsgesetzes 1965 anzuwenden ist, oder
-- b) einen anderen Ruhebezug, auf den § 40a des Pensionsgesetzes 1965 anzuwenden ist, oder
-- c) einen Ruhebezug nach der Bundesbahn-Pensionsordnung 1966.
-(2) Abs. 1 ist auf Witwenversorgungsbezüge nach diesem Bundesgesetz sinngemäß anzuwenden.
+§ 44a. Die Bestimmungen über die Festsetzung, die Höhe und die Entrichtung des Pensionssicherungsbeitrages gemäß den §§ 13a bis 13d des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind mit folgenden Maßgaben anzuwenden:
+- 1. An die Stelle des Ausdrucks ,monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz' tritt der Ausdruck ,monatlich wiederkehrende Geldleistungen nach den Art. IV bis VI dieses Bundesgesetzes'.
+- 2. An die Stelle des Ausdrucks ,der Beamte des Ruhestandes und der ehemalige Beamte des Ruhestandes' tritt der Ausdruck ,Bezieher von Ruhe- und Versorgungsbezügen nach diesem Bundesgesetz'.
 
 ## Art. 7 § 45
 <!-- {"label":"Art. 7 § 45","id":"NOR12014551","since":"1993-05-27","amended_by":"BGBl. Nr. 334/1993"} -->
@@ -407,6 +405,16 @@ Artikel VII
 (2) Es treten in Kraft:
 - 1. Die §§ 44a, 45a und 45b in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Juli 1993,
 - 2. die §§ 29 bis 29b, § 34 Abs. 3, § 43 und § 49b in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1995.
+
+## Art. 7 § 45a
+<!-- {"label":"Art. 7 § 45a","id":"NOR12014552","since":"1993-07-01","amended_by":"BGBl. Nr. 334/1993"} -->
+
+§ 45a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese - soweit nicht ausdrücklich anderes angeordnet wird - in ihrer jeweils geltenden Fassung anzuwenden.
+
+## Art. 7 § 45b
+<!-- {"label":"Art. 7 § 45b","id":"NOR12014553","since":"1993-07-01","amended_by":"BGBl. Nr. 334/1993"} -->
+
+§ 45b. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen dürfen frühestens mit dem Tag in Kraft gesetzt werden, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## Art. 7 § 46
 <!-- {"label":"Art. 7 § 46","id":"NOR12007595","since":"1972-07-01"} -->
