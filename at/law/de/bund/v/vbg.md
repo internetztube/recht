@@ -13,7 +13,7 @@ language_status: "official"
 # Vertragsbedienstetengesetz 1948
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12103217","since":"1988-03-19","amended_by":"BGBl. Nr. 147/1988"} -->
+<!-- {"label":"§ 1","id":"NOR12103194","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
 ABSCHNITT I
 Allgemeine Bestimmungen
@@ -23,18 +23,16 @@ Anwendungsbereich
 (2) Auf Personen, die in einem Dienstverhältnis zu Fonds, Stiftungen oder Anstalten stehen, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind, sind die Bestimmungen dieses Bundesgesetzes dem Sinne nach soweit anzuwenden, als nicht etwas anderes bestimmt ist.
 (3) Dieses Bundesgesetz findet keine Anwendung
 - a) auf Personen, deren Dienstverhältnis durch das Gehaltskassengesetz 1959, BGBl. Nr. 254, das Schauspielergesetz, BGBl. Nr. 441/1922, oder das Hausbesorgergesetz, BGBl. Nr. 16/1970, geregelt ist;
-- b) auf Personen, deren Dienstverhältnis durch die Kunsthochschul-Dienstordnung, BGBl. Nr. 77/1972, geregelt ist;
-- c) auf wissenschaftliche Hilfskräfte, Demonstratoren und Vertragsassistenten;
-- d) auf Personen, die in einem Dienstverhältnis zum Dorotheum stehen;
-- e) auf Personen, die unverhältnismäßig kurze Zeit, wenn auch regelmäßig, oder die nur fallweise verwendet werden; als unverhältnismäßig kurze Zeit gilt eine Beschäftigung im Ausmaße von weniger als einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung. Das zuständige Bundesministerium kann jedoch, falls es dienstliche oder örtliche Verhältnisse erfordern, im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen auch mit Personen, deren Beschäftigungsausmaß unter einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung liegt, einen Dienstvertrag nach den Bestimmungen dieses Bundesgesetzes abschließen;
-- f) auf Land- und Forstarbeiter;
-- g) auf Bauarbeiter im Sinne des Bauarbeiter-Urlaubsgesetzes 1957, BGBl. Nr. 128;
-- h) auf die in Berufsausbildung stehenden Ärzte (§ 3 Abs. 2 des Ärztegesetzes 1984, BGBl. Nr. 373);
-- i) auf Schulärzte und Theaterärzte;
-- j) auf das technische Personal der Bundestheater;
-- k) auf Lehrlinge;
-- l) auf Personen, die nicht österreichische Staatsbürger sind und die bei einer im Ausland gelegenen Dienststelle des Bundes verwendet werden;
-- m) auf Personen, die im Bereich der Post- und Telegraphenverwaltung fallweise jeweils bis zu acht Wochen, insbesondere zur Erleichterung der Urlaubsabwicklung aufgenommen werden (Urlaubsersatzkräfte). Dies gilt nicht für solche Kräfte, die regelmäßig wiederkehrend als Ersatz für die Dauer der Dienstabwesenheit von Bediensteten aufgenommen werden.
+- b) auf Personen, die in einem Dienstverhältnis zum Dorotheum stehen;
+- c) auf Personen, die unverhältnismäßig kurze Zeit, wenn auch regelmäßig, oder die nur fallweise verwendet werden; als unverhältnismäßig kurze Zeit gilt eine Beschäftigung im Ausmaße von weniger als einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung. Das zuständige Bundesministerium kann jedoch, falls es dienstliche oder örtliche Verhältnisse erfordern, im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen auch mit Personen, deren Beschäftigungsausmaß unter einem Drittel der für Vollbeschäftigung vorgeschriebenen Wochendienstleistung liegt, einen Dienstvertrag nach den Bestimmungen dieses Bundesgesetzes abschließen;
+- d) auf Land- und Forstarbeiter;
+- e) auf Bauarbeiter im Sinne des Bauarbeiter-Urlaubsgesetzes 1957, BGBl. Nr. 128;
+- f) auf die in Berufsausbildung stehenden Ärzte (§ 3 Abs. 2 des Ärztegesetzes 1984, BGBl. Nr. 373);
+- g) auf Schulärzte und Theaterärzte;
+- h) auf das technische Personal der Bundestheater;
+- i) auf Lehrlinge;
+- j) auf Personen, die nicht österreichische Staatsbürger sind und die bei einer im Ausland gelegenen Dienststelle des Bundes verwendet werden;
+- k) auf Personen, die im Bereich der Post- und Telegraphenverwaltung fallweise jeweils bis zu acht Wochen, insbesondere zur Erleichterung der Urlaubsabwicklung aufgenommen werden (Urlaubsersatzkräfte). Dies gilt nicht für solche Kräfte, die regelmäßig wiederkehrend als Ersatz für die Dauer der Dienstabwesenheit von Bediensteten aufgenommen werden.
 (4) Für die Vertragsbediensteten der Österreichischen Salinen, der Österreichischen Bundesbahnen, der "Österreichischen Bundesforste" und des Dorotheums, für die besondere Dienstordnungen bestehen, bleiben diese Dienstordnungen in Geltung. Sie können abgeändert oder durch neue Dienstordnungen ersetzt werden. Auf die unter eine solche Dienstordnung fallenden Vertragsbediensteten finden die Bestimmungen dieses Bundesgesetzes keine Anwendung.
 (5) Durch Verordnung der Bundesregierung können weitere Gruppen von Vertragsbediensteten des Bundes von der Anwendung dieses Bundesgesetzes ausgenommen und von der Anwendung ausgenommene Gruppen der Anwendung dieses Bundesgesetzes unterstellt werden.
 
@@ -388,7 +386,7 @@ Entlohnung der nicht vollbeschäftigten Vertragsbediensteten
 § 21. Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil des Monatsentgeltes und der Haushaltszulage.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12103456","since":"1988-07-01","amended_by":"BGBl. Nr. 289/1988"} -->
+<!-- {"label":"§ 22","id":"NOR12103195","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
 Nebengebühren und Zulagen
 § 22. (1) Für die Nebengebühren gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes (und der Haushaltszulage) zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht.
@@ -454,7 +452,7 @@ Vorschuß und Geldaushilfe
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12103458","since":"1988-09-01","amended_by":"BGBl. Nr. 289/1988"} -->
+<!-- {"label":"§ 26","id":"NOR12103196","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 und 8 - dem Tag der Anstellung vorangesetzt werden:
 - a) die im Abs. 2 angeführten Zeiten zur Gänze;
@@ -469,8 +467,9 @@ Vorschuß und Geldaushilfe
   - c) der nach dem Ärztegesetz 1984, BGBl. Nr. 373, zur ärztlichen Berufsausübung vorgeschriebenen praktischen Tätigkeit an einer zugelassenen Ausbildungsstätte,
   - d) der Eignungsausbildung nach den §§ 2b bis 2d, soweit sie in einer Beschäftigung mit mindestens der Hälfte des für vollbeschäftigte Dienstnehmer vorgeschriebenen Ausmaßes zurückgelegt wurde,
   - e) einer Tätigkeit oder Ausbildung bei einer inländischen Gebietskörperschaft, soweit auf sie die arbeitsmarktpolitischen Förderungsmaßnahmen des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, anzuwenden waren und diese Zeit in einer Beschäftigung mit mindestens der Hälfte des für vollbeschäftigte Dienstnehmer vorgeschriebenen Ausmaßes zurückgelegt wurde;
-- 5. die Zeit einer Verwendung oder Ausbildung, wenn sie für entsprechend eingestufte Beamte in der Anlage 1 des Beamten-Dienstrechtsgesetzes 1979, in einer Verordnung zu diesem Bundesgesetz oder in einer gemäß § 186 Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 weiter anzuwendenden Rechtsvorschrift für die Verwendung des Beamten
-  - a) in einer der Verwendungsgruppen A, L PA oder L 1 über das Erfordernis der abgeschlossenen Hochschulbildung hinaus vorgeschrieben ist;
+- 5. die Zeit einer Verwendung oder Ausbildung, wenn sie für entsprechend eingestufte Beamte in der Anlage 1 des Beamten-Dienstrechtsgesetzes 1979, in einer Verordnung zu diesem Bundesgesetz oder in einer gemäß § 233 Abs. 4 BDG 1979 weiter anzuwendenden Rechtsvorschrift für die Verwendung des Beamten a) in einer der Verwendungsgruppen A,
+L PA oder L 1 über
+das Erfordernis der abgeschlossenen Hochschulbildung hinaus vorgeschrieben ist;
   - b) in einer der Verwendungsgruppen B oder L 2b über das Erfordernis der erfolgreichen Ablegung der Reifeprüfung an einer höheren Schule hinaus vorgeschrieben ist;
 ferner die nach der Erlangung des Reifezeugnisses einer höheren Schule für die Ausbildung zur Ablegung der Befähigungsprüfung für den Fremdsprachunterricht aufgewendeten Zeit, soweit sie ein Jahr nicht übersteigt;
 - 6. bei Vertragsbediensteten, die in die Entlohnungsgruppen a, b, l pa, l 1 oder l 2 aufgenommen werden, die Zeit des erfolgreichen Studiums an einer höheren Schule bis zu dem Zeitpunkt, an dem der Vertragsbedienstete den Abschluß dieser Ausbildung auf Grund der schulrechtlichen Vorschriften frühestens hätte erreichen können; mögliche schulrechtliche Ausnahmegenehmigungen sind nicht zu berücksichtigen. Als Zeitpunkt des möglichen Schulabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzunehmen;
@@ -519,7 +518,7 @@ Ausmaß des Erholungsurlaubes
 (7) Ist dem Dienstverhältnis eine Eignungsausbildung im Sinne der §§ 2b bis 2d unmittelbar vorangegangen, so ist bei der Anwendung des Abs. 2 so vorzugehen, als ob das Dienstverhältnis mit dem ersten Tag der Eignungsausbildung begonnen hätte. Die Zahl der Tage, die der Vertragsbedienstete während der Eignungsausbildung im Sinne des § 2c Abs. 10 freigestellt war, ist in diesem Fall vom gesamten Urlaubsanspruch abzuziehen.
 
 ## § 27b
-<!-- {"label":"§ 27b","id":"NOR12100056","since":"1983-01-01","amended_by":"BGBl. Nr. 137/1983"} -->
+<!-- {"label":"§ 27b","id":"NOR12103460","since":"1988-10-01","amended_by":"BGBl. Nr. 289/1988"} -->
 
 Erhöhung des Urlaubsausmaßes für Invalide
 § 27b. (1) Der Vertragsbedienstete hat Anspruch auf Erhöhung des ihm gemäß § 27a gebührenden Urlaubsausmaßes um zwei Werktage, wenn am Stichtag (§ 27a Abs. 5) eine der folgenden Voraussetzungen gegeben ist:
@@ -772,14 +771,15 @@ Sonderverträge
 § 36. In Ausnahmefällen können im Dienstvertrag Regelungen getroffen werden, die von den Bestimmungen dieses Bundesgesetzes abweichen. Solche Dienstverträge sind als Sonderverträge zu bezeichnen und bedürfen der Genehmigung des Bundeskanzleramtes und des Bundesministeriums für Finanzen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12096523","since":"1973-07-07","amended_by":"BGBl. Nr. 319/1973"} -->
+<!-- {"label":"§ 37","id":"NOR12103197","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
 ABSCHNITT II
 Sonderbestimmungen für Vertragsbedienstete im Lehramt
 -----------------------------------------------------
 Anwendungsbereich
 § 37. (1) Die Bestimmungen dieses Abschnittes gelten für Vertragslehrer des Bundes. Vertragslehrer im Sinne dieses Abschnittes sind Vertragsbedienstete, die im Lehramt oder an Bundeserziehungsanstalten, Bundeskonvikten, Blindeninstituten, Taubstummeninstituten oder an gleichartigen Anstalten als Erzieher verwendet werden.
-(2) Auf Vertragslehrer finden, soweit in diesem Abschnitt nicht anderes bestimmt ist, die Bestimmungen des Abschnittes I - ausgenommen § 1 Abs. 3 lit. e - Anwendung.
+(2) Auf Vertragslehrer finden, soweit in diesem Abschnitt nicht anderes bestimmt ist, die Bestimmungen des Abschnittes I - ausgenommen § 1 Abs. 3 lit. c - Anwendung.
+(3) Soll ein Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L an Schulen bzw. Schülerheimen auch an Universitäten (Hochschulen) verwendet werden, so ist § 201 BDG 1979 sinngemäß anzuwenden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12099893","since":"1981-09-01","amended_by":"BGBl. Nr. 350/1982"} -->
@@ -797,11 +797,11 @@ Einreihung in Entlohnungsschemas
 (2) Vertragslehrer, die nur zur Vertretung oder sonst für eine vorübergehende Verwendung aufgenommen werden (§ 38 Abs. 3), sind in das Entlohnungsschema II L einzureihen. Ebenso sind Vertragslehrer an Volks-, Haupt- und Sonderschulen, an Polytechnischen Lehrgängen, an Berufsschulen und an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, die nicht für eine dauernde Beschäftigung mit mehr als zehn Wochenstunden aufgenommen werden, in das Entlohnungsschema II L einzureihen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12103463","since":"1988-09-01","amended_by":"BGBl. Nr. 289/1988"} -->
+<!-- {"label":"§ 40","id":"NOR12103198","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
 Entlohnungsgruppen des Entlohnungsschemas I L
 § 40. (1) Das Entlohnungsschema I L umfaßt die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 3, l 2b 2, l 2b 1 und l 3.
-(2) Die im § 161 des Beamten-Dienstrechtsgesetzes 1979 sowie in den hiezu ergangenen Übergangsregelungen und in der Anlage 1 zum Beamten-Dienstrechtsgesetz 1979 enthaltenen Bestimmungen über die Ernennungserfordernisse für Lehrer gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen l pa, l 1, l 2 und l 3. Hiebei entsprechen
+(2) Die im § 202 BDG 1979 und in der Anlage 1 zum BDG 1979 sowie in den hiezu ergangenen Übergangsregelungen enthaltenen Bestimmungen über die Ernennungserfordernisse für Lehrer gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen l pa, l 1, l 2 und l 3. Hiebei entsprechen
 der Verwendungsgruppe L PA die Entlohnungsgruppe l pa,
 der Verwendungsgruppe L 1 die Entlohnungsgruppe l 1,
 der Verwendungsgruppe L 2a 2 die Entlohnungsgruppe l 2a 2,
@@ -979,10 +979,10 @@ Ansprüche bei Dienstverhinderung
 (8) Die Bestimmungen des § 24a sind mit der Abweichung anzuwenden, daß die Dienstbefreiung als Dienstverhinderung im Sinne des § 46 Abs. 2 bis 6 gilt.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12099096","since":"1980-01-01","amended_by":"BGBl. Nr. 562/1979"} -->
+<!-- {"label":"§ 47","id":"NOR12103199","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
 Ferien und Urlaub
-§ 47. Auf Ferien und Urlaub der Vertragslehrer sind an Stelle der §§ 27 bis 28c die Bestimmungen des § 177 des Beamten-Dienstrechtsgesetzes 1979 sinngemäß anzuwenden.
+§ 47. Auf Ferien und Urlaub der Vertragslehrer sind an Stelle der §§ 27 bis 28c die Bestimmungen des § 219 BDG 1979 sinngemäß anzuwenden.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12094516","since":"1961-07-01","amended_by":"BGBl. Nr. 165/1961"} -->
@@ -1000,58 +1000,148 @@ Abfertigung der Vertragslehrer
 (3) Bei Vertragslehrern sind der Bemessung der Abfertigung an Stelle des für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Haushaltszulage das Monatsentgelt und die Haushaltszulage zu Grunde zu legen, die sich - bei Anwendung der für den letzten Monat des Dienstverhältnisses maßgebenden Entgeltansätze - aus dem Durchschnitt der Wochenstundenzahl der letzten 24 Kalendermonate ergeben.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12092803","since":"1948-07-01"} -->
+<!-- {"label":"§ 50","id":"NOR12103200","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
-ABSCHNITT III
-Übergangs- und Schlußbestimmungen
----------------------------------
-§ 50. Dieses Bundesgesetz tritt einen Monat nach seiner Kundmachung in Kraft. Die auf Grund dieses Bundesgesetzes zu erlassenden Verordnungen können schon von dem auf die Kundmachung dieses Bundesgesetzes folgenden Tage an erlassen werden; sie treten jedoch frühestens gleichzeitig mit dem Inkrafttreten dieses Bundesgesetzes in Kraft.
+Abschnitt III
+Sonderbestimmungen für Vertragslehrer und Vertragsassistenten an
+Universitäten (Hochschulen)
+Vertragslehrer
+§ 50. (1) Die §§ 155 bis 160, der Unterabschnitt E des 6. Abschnittes des Besonderen Teiles sowie die Anlage 1 Z 21a des BDG 1979 sind auf Vertragslehrer, die ausschließlich an Universitäten (Hochschulen) verwendet werden, sinngemäß mit der Maßgabe anzuwenden, daß der Verwendungsgruppe L 1 die Entlohnungsgruppe l 1 des Entlohnungsschemas I L entspricht.
+(2) Auf die im Abs. 1 angeführten Vertragslehrer sind, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I - ausgenommen § 1 Abs. 3 lit. c - und die für Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L geltenden Bestimmungen der §§ 38, 40 Abs. 4, 41, 45 und 49 anzuwenden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12092804","since":"1948-07-01"} -->
+<!-- {"label":"§ 51","id":"NOR12103201","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
-§ 51. Vom Zeitpunkt des Inkrafttretens dieses Bundesgesetzes an dürfen in seinem Anwendungsbereich (§ 1) Dienstverträge nach anderen Bestimmungen nicht mehr abgeschlossen werden.
+Vertragsassistenten
+§ 51. (1) Vertragsassistenten sind auf bestimmte Zeit aufgenommene Vertragsbedienstete des Bundes. Auf sie ist der Abschnitt I mit Ausnahme des § 4 Abs. 4 insoweit sinngemäß anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
+(2) Als Vertragsassistenten können nur Personen aufgenommen werden, die die Erfordernisse für die Ernennung zum Universitäts(Hochschul)assistenten erfüllen.
+(3) Die Aufnahme ist nur zulässig
+- 1. als teilbeschäftigter Vertragsassistent,
+- 2. für eine vorübergehende Verwendung zu Lasten einer von einem anderen Bundesbediensteten besetzten Planstelle, die nach den Bestimmungen des Stellenplanes für die Dauer eines Karenzurlaubes oder einer anderen Abwesenheit besetzt werden darf und die für eine Verwendung bestimmt ist, die zumindest der Verwendung eines Universitäts(Hochschul)assistenten oder eines Beamten des höheren Dienstes in wissenschaftlicher Verwendung entspricht, oder
+- 3. für eine vorübergehende Verwendung, für die der Personalaufwand nicht vom Bund, sondern von einem Dritten getragen wird.
+(4) Eine Beschäftigung als teilbeschäftigter Vertragsassistent ist nur zulässig, wenn es besondere Umstände in Forschung (Erschließung der Künste) und Lehre erfordern oder nur ein Teil einer Planstelle zur Verfügung steht. Das Beschäftigungsausmaß darf nicht unter der Hälfte und nicht über drei Viertel des für Vollbeschäftigte vorgesehenen Ausmaßes liegen.
+(5) Außer in den Fällen des Abs. 3 können Personen als Vertragsassistenten abweichend von § 3 mit Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen aufgenommen werden, die die österreichische Staatsbürgerschaft nicht besitzen. Dies jedoch nur dann, wenn die Aufnahme im Hinblick auf die vom Vertragsassistenten zu erfüllenden Aufgaben erforderlich ist und der aufzunehmende Vertragsassistent eine Vorbildung aufweist, die der für einen Universitäts(Hochschul)assistenten vorgeschriebenen Ausbildung inhaltlich gleichwertig ist; eine formelle Nostrifizierung (§ 40 des Allgemeinen Hochschul-Studiengesetzes, § 49 des Kunsthochschul-Studiengesetzes, BGBl. Nr. 187/1983) ist nicht erforderlich.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12092805","since":"1948-07-01"} -->
+<!-- {"label":"§ 52","id":"NOR12103202","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
-§ 52. (1) Im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Dienstverhältnisse, die in den Anwendungsbereich des Bundesgesetzes fallen (§ 1), können bis zu einem durch Verordnung der Bundesregierung festzusetzenden Zeitpunkt nach den Bestimmungen dieses Bundesgesetzes erneuert werden. Die Erneuerung erfolgt durch den Abschluß eines schriftlich auszufertigenden Vertrages (§ 4). Gleichzeitig mit dem Abschluß des neuen Vertrages ist die Übernahme auf einen Dienstposten der neugebildeten Personalstände nach den Vorschriften des Beamten-Überleitungsgesetzes, StGBl. Nr. 134/1945 (§ 7 im Zusammenhalt mit § 12), vorzunehmen. Bis dahin sind auf das Dienstverhältnis die für dasselbe bisher geltenden Bestimmungen weiter anzuwenden.
+Verwendungsdauer
+§ 52. (1) Das Dienstverhältnis des Vertragsassistenten ist jeweils mit zwei Jahren zu befristen. Eine kürzere Dauer des Dienstverhältnisses kann vereinbart werden. Sie ist jedenfalls dann zu vereinbaren, wenn dies auf Grund anderer gesetzlicher Bestimmungen erforderlich ist. Eine Weiterbestellung ist nach Maßgabe der wissenschaftlichen oder künstlerischen Eignung des Vertragsassistenten möglich.
+(2) Das Höchstausmaß der Gesamtverwendungsdauer des Vertragsassistenten beträgt vier Jahre. In die Gesamtverwendungsdauer sind bis zu einem Höchstausmaß von einem Jahr Zeiten
+- 1. eines Beschäftigungsverbotes nach den §§ 3 und 5 Abs. 1 sowie eines Karenzurlaubes nach § 15 des Mutterschutzgesetzes 1979 und
+- 2. der Ableistung des ordentlichen Präsenz- und Zivildienstes
+nicht einzurechnen.
+(3) Die Weiterbestellung eines gemäß § 51 Abs. 5 aufgenommenen Vertragsassistenten bedarf der Zustimmung des Bundesministers für Wissenschaft und Forschung.
+
+## § 52a
+<!-- {"label":"§ 52a","id":"NOR12113061","since":"1996-10-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+
+52a. Vertragsbediensteten, die nach § 11 des Wehrgesetzes zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine Heeresdienstzulage und eine Truppendienstzulage in der im § 85d des Gehaltsgesetzes 1956 in der jeweils geltenden Fassung festgesetzten Höhe. Auf die im ersten Satz angeführten Vertragsbediensteten sind die für vergleichbare Bundesbeamte (§ 85d des Gehaltsgesetzes 1956) geltenden Bestimmungen über die Pflegedienstzulage und die Pflegedienst-Chargenzulage sinngemäß mit der Maßgabe anzuwenden, daß Vertragsbediensteten, deren Ausbildung und Tätigkeit der Ausbildung für den Krankenpflegefachdienst und der Tätigkeit in diesem Dienst entspricht, bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12103203","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+
+Anwendung von Bestimmungen des BDG 1979
+§ 53. Von den für Universitäts(Hochschul)assistenten geltenden Bestimmungen des 6. Abschnittes des Besonderen Teiles des BDG 1979 sind auf Vertragsassistenten sinngemäß anzuwenden:
+- 1. Die §§ 155 bis 160, 179, 182, 183, 184 Abs. 2, 186 Abs. 1 und 4, 187 Abs. 1 Z 4 und 189 Abs. 3;
+- 2. die §§ 180 und 181 mit der Einschränkung, daß § 180 Abs. 3 Z 1 und § 181 Abs. 1 Z 1 nur insoweit anzuwenden sind, als dies in der vom Vertragsassistenten geforderten Qualifikation begründet ist;
+- 3. § 186 Abs. 2 mit der Erweiterung, daß auch Planstellen für Universitäts(Hochschul)assistenten und für Bundeslehrer an Universitäten (Hochschulen) in Betracht kommen.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12103204","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+
+Monatsentgelt
+§ 54. (1) Das Monatsentgelt des vollbeschäftigten Vertragsassistenten beträgt:
+---------------------------------------------------------------------
+in der Entlohnungsstufe Schilling
+---------------------------------------------------------------------
+1 16 887
+2 17 473
+3 18 060
+4 18 718
+5 20 138
+6 21 630
+7 23 122
+8 24 563
+(2) Vertragsassistenten, die zu einer verantwortlichen Mitarbeit bei Pflichtlehrveranstaltungen herangezogen werden, gebührt eine Kollegiengeldabgeltung unter sinngemäßer Anwendung des § 51 Abs. 8 bzw. des § 51a Abs. 2 Z 2 des Gehaltsgesetzes 1956.
+
+## § 55
+<!-- {"label":"§ 55","id":"NOR12103205","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+
+Abfertigung des Vertragsassistenten
+§ 55. § 35 Abs. 2 Z 1 ist nicht anzuwenden, wenn die tatsächliche Verwendung als Vertragsassistent ununterbrochen wenigstens vier Jahre gedauert hat. Wurde die tatsächliche Verwendung als Vertragsassistent jedoch deshalb unterbrochen, weil eine dieser Verwendung entsprechende Planstelle vorübergehend nicht zur Verfügung stand, und betragen solche Unterbrechungen nicht mehr als insgesamt drei Monate, so gilt dies nicht als Unterbrechung im Sinne des ersten Satzes. Die Unterbrechungszeiträume sind jedoch in die für den Abfertigungsanspruch und für die Höhe der Abfertigung maßgebende Dauer des Dienstverhältnisses nicht einzurechnen. Bei einer einverständlichen Auflösung des Dienstverhältnisses ist eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den im § 35 Abs. 3 Z 1 angeführten Voraussetzungen einverständlich aufgelöst wurde und das Dienstverhältnis wenigstens vier Jahre gedauert hat.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12103206","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+
+Abschnitt IV
+Sonderbestimmungen für Mitarbeiter im Lehrbetrieb an Universitäten
+(Hochschulen)
+§ 56. (1) Mitarbeiter im Lehrbetrieb sind:
+- 1. Studienassistenten (wissenschaftliche oder künstlerische Hilfskräfte) und
+- 2. Demonstratoren.
+(2) Als Mitarbeiter im Lehrbetrieb können Studierende aufgenommen werden, die die für die Verwendung in Betracht kommenden Prüfungen oder wesentliche Teile derselben schon abgelegt haben.
+(3) Auf Mitarbeiter im Lehrbetrieb ist der Abschnitt I mit Ausnahme des § 4 Abs. 4 und der §§ 26 und 35 insoweit sinngemäß anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt. Die Verwendung der Mitarbeiter im Lehrbetrieb bestimmt sich nach den Organisationsvorschriften.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR12103207","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+
+Verwendungsdauer und Beschäftigungsausmaß
+§ 57. (1) Das Dienstverhältnis der Mitarbeiter im Lehrbetrieb ist jeweils mit einem Jahr zu befristen; eine kürzere Dauer des Dienstverhältnisses kann vereinbart werden. Das Dienstverhältnis darf insgesamt höchstens bis zu einer Gesamtverwendungsdauer von vier Jahren verlängert werden.
+(2) In die Gesamtverwendungsdauer nach Abs. 1 zweiter Satz sind bis zu einem Höchstausmaß von einem Jahr Zeiten
+- 1. eines Beschäftigungsverbotes nach den §§ 3 und 5 Abs. 1 sowie eines Karenzurlaubes nach § 15 des Mutterschutzgesetzes 1979 und
+- 2. der Ableistung des ordentlichen Präsenz- und Zivildienstes
+nicht einzurechnen.
+(3) Das Beschäftigungsausmaß der Mitarbeiter im Lehrbetrieb darf
+- 1. bei Studienassistenten (wissenschaftlichen oder künstlerischen Hilfskräften) die Hälfte des für Vollbeschäftige vorgeschriebenen Ausmaßes und
+- 2. bei Demonstratoren ein Drittel des für Vollbeschäftigte vorgeschriebenen Ausmaßes
+nicht übersteigen. Das Beschäftigungsausmaß der Studienassistenten (wissenschaftlichen oder künstlerischen Hilfskräfte) hat mindestens ein Viertel des für Vollbeschäftigte vorgeschriebenen Beschäftigungsausmaßes zu betragen.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12103208","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+
+Monatsentgelt
+§ 58. (1) Das Monatsentgelt der Mitarbeiter im Lehrbetrieb ist unter Anwendung des § 21 von dem Betrag zu ermitteln, der bei Vollbeschäftigung 67,69 vH des Gehaltes eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V zuzüglich allfälliger Teuerungszulagen entspricht.
+(2) Bei Anwendung des Abs. 1 sind Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden und Restbeträge von weniger als 50 g zu vernachlässigen.''
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12103209","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+
+ABSCHNITT V
+Übergangs- und Schlußbestimmungen
+---------------------------------
+§ 59. Dieses Bundesgesetz tritt einen Monat nach seiner Kundmachung in Kraft. Die auf Grund dieses Bundesgesetzes zu erlassenden Verordnungen können schon von dem auf die Kundmachung dieses Bundesgesetzes folgenden Tage an erlassen werden; sie treten jedoch frühestens gleichzeitig mit dem Inkrafttreten dieses Bundesgesetzes in Kraft.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12103210","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+
+§ 60. Vom Zeitpunkt des Inkrafttretens dieses Bundesgesetzes an dürfen in seinem Anwendungsbereich (§ 1) Dienstverträge nach anderen Bestimmungen nicht mehr abgeschlossen werden.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR12103211","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+
+§ 61. (1) Im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Dienstverhältnisse, die in den Anwendungsbereich des Bundesgesetzes fallen (§ 1), können bis zu einem durch Verordnung der Bundesregierung festzusetzenden Zeitpunkt nach den Bestimmungen dieses Bundesgesetzes erneuert werden. Die Erneuerung erfolgt durch den Abschluß eines schriftlich auszufertigenden Vertrages (§ 4). Gleichzeitig mit dem Abschluß des neuen Vertrages ist die Übernahme auf einen Dienstposten der neugebildeten Personalstände nach den Vorschriften des Beamten-Überleitungsgesetzes, StGBl. Nr. 134/1945 (§ 7 im Zusammenhalt mit § 12), vorzunehmen. Bis dahin sind auf das Dienstverhältnis die für dasselbe bisher geltenden Bestimmungen weiter anzuwenden.
 (2) Bei der Erneuerung des Vertrages sind, sofern es sich nicht um eine der im § 13 Abs. 1, bezeichneten Beschäftigungsarten handelt, die Entlohnungsgruppen 1, 2 und 3 des Bundesgesetzes vom 26. Oktober 1934, BGBl. II Nr. 312, den Entlohnungsgruppen e, d und b dieses Bundesgesetzes gleichzuhalten. Bei der Erneuerung von Sonderverträgen können deren Bestimmungen als Sondervertrag im Sinne des § 36 dieses Bundesgesetzes übernommen werden; doch sind hiebei Bedienstete mit voller Hochschulbildung und einer dieser Bildung entsprechenden Verwendung auf ihr Verlangen unter Wegfall der Sonderbestimmungen in das allgemeine Vertragsverhältnis mit Einreihung in die Entlohnungsgruppe a zu übernehmen.
 (3) Ist das Dienstverhältnis nach Maßgabe des ersten Absatzes erneuert worden, so gilt es als Fortsetzung des unmittelbar vorangehenden Dienstverhältnisses, soweit dieses in die Zeit nach dem 26. April 1945 fällt. Vordienstzeiten werden nach Maßgabe der hiefür geltenden Vorschriften angerechnet.
 (4) Bediensteten, die in einem nicht öffentlich-rechtlichen Dienstverhältnis zum Bund einen Anspruch auf einen Ruhe- oder Versorgungsgenuß erworben haben, bleibt dieser Anspruch gewahrt. Das Ausmaß des beim Ausscheiden aus dem Dienst gebührenden Ruhe- oder Versorgungsgenusses richtet sich nach den für das Dienstverhältnis jeweils geltenden Vorschriften über die Bemessung des Ruhe- oder Versorgungsgenusses.
 (5) und (6) (Anm.: Gegenstandslos)
 
-## § 52a
-<!-- {"label":"§ 52a","id":"NOR12103379","since":"1988-07-01","amended_by":"BGBl. Nr. 342/1988"} -->
+## § 63
+<!-- {"label":"§ 63","id":"NOR12103213","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
-52a. Vertragsbediensteten, die nach § 11 des Wehrgesetzes zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine Heeresdienstzulage und eine Truppendienstzulage in der im § 85d des Gehaltsgesetzes 1956 in der jeweils geltenden Fassung festgesetzten Höhe. Auf die im ersten Satz angeführten Vertragsbediensteten sind die für vergleichbare Bundesbeamte (§ 85d des Gehaltsgesetzes 1956) geltenden Bestimmungen über die Pflegedienstzulage und die Pflegedienst-Chargenzulage sinngemäß mit der Maßgabe anzuwenden, daß Vertragsbediensteten, deren Ausbildung und Tätigkeit der Ausbildung für den Krankenpflegefachdienst und der Tätigkeit in diesem Dienst entspricht, bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
-
-## § 53
-<!-- {"label":"§ 53","id":"NOR12161235","since":"1972-12-01","amended_by":"BGBl. Nr. 215/1972"} -->
-
-§ 53. (1) bis (3) (Anm.: Gegenstandslos)
+§ 63. (1) bis (3) (Anm.: Gegenstandslos)
 (4) Sofern es zur Anpassung des Monatsentgeltes und der im § 8a Abs. 1 angeführten Zulagen an geänderte Lebenshaltungskosten notwendig ist, können durch Verordnung der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates Teuerungszulagen gewährt werden. Diese Teuerungszulagen sind in Hundertsätzen festzulegen. Sie können für das Monatsentgelt und die einzelnen im § 8a Abs. 1 angeführten Zulagen auch verschieden hoch festgesetzt werden.
 (5) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles der Bezüge, zu dem sie gewährt werden.
 
-## § 54
-<!-- {"label":"§ 54","id":"NOR12094498","since":"1961-01-01","amended_by":"BGBl. Nr. 282/1960"} -->
+## § 65
+<!-- {"label":"§ 65","id":"NOR12103215","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
-§ 54. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr. 282/1960)
+§ 65. (Anm.: Gegenstandslos)
 
-## § 55
-<!-- {"label":"§ 55","id":"NOR12092806","since":"1948-07-01"} -->
+## § 66
+<!-- {"label":"§ 66","id":"NOR12103216","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
-§ 55. (Anm.: Gegenstandslos)
-
-## § 56
-<!-- {"label":"§ 56","id":"NOR12092807","since":"1948-07-01"} -->
-
-§ 56. (Anm.: Gegenstandslos)
-
-## § 57
-<!-- {"label":"§ 57","id":"NOR12092808","since":"1948-07-01"} -->
-
-§ 57. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur ein Bundesministerium betreffen, dieses Bundesministerium betraut.
+§ 66. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur ein Bundesministerium betreffen, dieses Bundesministerium betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
@@ -1061,7 +1151,7 @@ ABSCHNITT III
 Das Vertragsbedienstetengesetz 1948 ist in der jeweils geltenden Fassung auf Dienstverträge, die nach diesem Gesetz vor dem Inkrafttreten des Art. I Z 1 mit den im § 1 Abs. 3 lit. l des Vertragsbedienstetengesetzes 1948 in der Fassung des Art. I angeführten Personen abgeschlossen wurden, so lange weiteranzuwenden, als keine Unterstellung unter eine andere Rechtsvorschrift vereinbart wird.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161457","since":"1988-09-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161458","since":"1988-10-01"} -->
 
 Artikel III
 (Anm.: Zu §§ 54a und 54b VBG)
@@ -1169,11 +1259,23 @@ durchzuführen.
 (2) Religionslehrern an Volksschulen des Entlohnungsschemas II L der Entlohnungsgruppe l 2a 1, die die Ernennungserfordernisse für die Verwendungsgruppe L 2a 2 gemäß Anlage Artikel II Abschnitt 2 Z 4 LDG 1984 oder gemäß Anlage 1 Z 24.8 Abs. 1 BDG 1979 erfüllen, gebührt eine Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen ihrer Jahresentlohnung und der Jahresentlohnung in der Entlohnungsgruppe l 2a 2.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12161508","since":"1988-09-01"} -->
+<!-- {"label":"Art. 10","id":"NOR12161466","since":"1988-10-01"} -->
 
 **Artikel X**
-**(Anm.: aus BGBl. Nr. 372/1989, zu § 41 Abs. 1, BGBl. Nr. 86/1948)**
-Ergänzungszulagen gemäß Artikel VII, VIII und IX treten an die Stelle allfälliger Dienstzulagen, die in einem Unterschiedsbetrag zwischen dem Gehalt (Monatsentgelt) der Verwendungs(Entlohnungs)gruppe L 2a 1 (l 2a 1) und dem Gehalt (Monatsentgelt) der Verwendungs(Entlohnungs)gruppe L 2a 2 (l 2a 2) bemessen sind.
+**Übergangsbestimmungen für Bedienstete in einem vertraglichen Dienstverhältnis an Universitäten (Hochschulen)**
+**(Anm.: aus BGBl. Nr. 148/1988, zu §§ 50, 51 und 56, BGBl. Nr. 86/1948)**
+(1) Mit 1. Oktober 1988 sind in einem vertraglichen Dienstverhältnis stehende Lehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L, die an diesem Tage an einer Universität (an der Akademie der bildenden Künste) in Verwendung stehen, Vertragslehrer im Sinne des Abschnittes III des Vertragsbedienstetengesetzes 1948.
+(2) Den Bediensteten, mit denen am 1. Oktober 1988 ein Sondervertrag nach § 36 des Vertragsbedienstetengesetzes 1948 besteht und die als Vertragslehrer an Universitäten (an der Akademie der bildenden Künste) in einer Verwendung stehen, die zumindest der Verwendung eines Lehrers der Verwendungsgruppe L 1 entspricht, sind spätestens bis zum Ablauf des 30. September 1989 Dienstverträge nach Abschnitt III des Vertragsbedienstetengesetzes 1948 anzubieten. Bei solchen Vertragslehrern, die die Erfordernisse für die Aufnahme nach der Anlage 1 zum BDG 1979 nicht erfüllen, aber seit mindestens zwei Jahren in einer Verwendung als Sondervertragslehrer stehen, gelten die Aufnahmeerfordernisse durch diese Verwendung als erfüllt. Der Vertragslehrer hat innerhalb von zwei Monaten zu erklären, ob er das Angebot annimmt. Nimmt der Vertragslehrer innerhalb dieser Frist den angebotenen Vertrag nicht an, so endet das Dienstverhältnis mit Ablauf des Studienjahres, in das das Ende der gestellten Zweimonatsfrist fällt.
+(3) Mit 1. Oktober 1988 sind Vertragsassistenten im Sinne des Abschnittes IV des Hochschulassistentengesetzes 1962 Vertragsassistenten im Sinne des Abschnittes III des Vertragsbedienstetengesetzes 1948. Vertragsassistenten, auf die bisher nur § 21 Abs. 2 des Hochschulassistentengesetzes 1962 anzuwenden war, können die Entlohnungsstufen 6 bis 8 nach Maßgabe des für sie geltenden Vorrückungsstichtages erreichen, jedoch die Entlohnungsstufe 7 frühestens mit 1. Jänner 1990 und die Entlohnungsstufe 8 frühestens mit 1. Jänner 1992.
+(4) Mit 1. Oktober 1988 sind wissenschaftliche Hilfskräfte und Demonstratoren im Sinne des Abschnittes III des Hochschulassistentengesetzes 1962 je nach ihrer Verwendung
+- 1. Studienassistenten (wissenschaftliche oder künstlerische Hilfskräfte) oder
+- 2. Demonstratoren
+im Sinne des Abschnittes IV des Vertragsbedienstetengesetzes 1948.
+(5) Durch die Überleitung nach den Abs. 1, 3 und 4 wird die Bestellungsdauer und das Beschäftigungsausmaß im laufenden Dienstverhältnis nicht verändert. Die Überleitung bedarf keines Nachtrages zum Dienstvertrag.
+(6) Das Beschäftigungsausmaß für die in den Abs. 3 bis 5 angeführten Vertragsassistenten und Mitarbeiter im Lehrbetrieb kann auch im Falle ihrer Weiterbestellung in dem vor dem 1. Oktober 1988 geltenden Umfang beibehalten werden. § 52 Abs. 2 des Vertragsbedienstetengesetzes 1948 ist auf diese Vertragsassistenten nicht anzuwenden.
+(7) Auf Vertragslehrer der Entlohnungsgruppe l 1 des Entlohnungsschemas I L an Universitäten und Hochschulen ist Art. VII Abs. 2 sinngemäß anzuwenden.
+(8) Auf Vertragslehrer der Entlohnungsgruppen l 2 und l 3 des Entlohnungsschemas I L an Universitäten ist Art. VIII sinngemäß anzuwenden.
+(9) Den Vertragslehrern nach der Kunsthochschul-Dienstordnung, BGBl. Nr. 77/1972, sind spätestens bis zum Ablauf des 30. September 1989 Dienstverträge nach Abschnitt III des Vertragsbedienstetengesetzes 1948 anzubieten. Bei solchen Vertragslehrern, die die Erfordernisse für die Aufnahme nach der Anlage 1 zum BDG 1979 nicht erfüllen, aber seit mindestens zwei Jahren in einer Verwendung als Vertragslehrer nach der Kunsthochschul-Dienstordnung stehen, gelten die Ernennungserfordernisse durch diese Verwendung als erfüllt. Der Vertragslehrer hat innerhalb von zwei Monaten zu erklären, ob er das Angebot annimmt. Nimmt der Vertragslehrer innerhalb dieser Frist den angebotenen Vertrag nicht an, so endet das Dienstverhältnis mit Ablauf des Studienjahres, in das das Ende der gestellten Zweimonatsfrist fällt.
 
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR12161509","since":"1988-09-01"} -->
