@@ -173,11 +173,27 @@ Benennung des Auctors.
 **§. 25.**
 Die Zustellung der in den §§. 18, 21 und 22 bezeichneten Schriftsätze wird vom Vorsitzenden ohne vorgängige Beschlussfassung des Senates verfügt.
 
+## § 26
+<!-- {"label":"§ 26","id":"NOR12020157","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+**Vierter Titel.**
+**Bevollmächtigte.**
+**§. 26.**
+(1) Die Parteien können, sofern in diesem Gesetze nicht etwas anderes bestimmt ist, Processhandlungen entweder in Person oder durch Bevollmächtigte vornehmen.
+(2) Die Vertretung durch einen Bevollmächtigten schließt auch in jenen Fällen, in welchen die Vertretung durch Rechtsanwalt geboten ist, nicht aus, dass die Partei in Begleitung ihres Bevollmächtigten vor Gericht erscheint und daselbst neben diesem mündliche Erklärungen abgibt.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12020163","since":"1898-01-01"} -->
 
 **§. 32.**
 Eine Beschränkung des gesetzlichen Umfanges der Processvollmacht hat, auch wenn sie in der Urkunde ausgedrückt ist, dem Gegner gegenüber nur insoweit rechtliche Wirkung, als die Beschränkung die im §. 31, Z 2 und 3, bezeichneten Befugnisse betrifft und dem Gegner besonders bekannt gegeben wurde.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12020164","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+**§. 33.**
+(1) Personen, welche nicht Rechtsanwälte sind, kann die Partei entweder eine Processvollmacht ertheilen, oder sie kann dieselben auch nur für einzelne bestimmte Processhandlungen bevollmächtigen.
+(2) Umfang, Wirkung und Dauer der Processvollmacht sind nach den Bestimmungen dieses Gesetzes, Umfang, Wirkung und Dauer einer Vollmacht zu einzelnen Processhandlungen aber, sofern im folgenden nichts anderes angeordnet ist, nach dem Inhalte dieser Vollmacht und nach den Vorschriften des bürgerlichen Rechtes zu beurtheilen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12020165","since":"1898-01-01"} -->
@@ -191,6 +207,13 @@ Die auf Grund einer Processvollmacht von dem Bevollmächtigten vorgenommenen Pro
 **§. 35.**
 (1) Die Processvollmacht wird weder durch den Tod des Vollmachtgebers noch durch eine Veränderung in Betreff seiner Processfähigkeit oder seiner gesetzlichen Vertretung aufgehoben.
 (2) Die Rechtsnachfolge des Vollmachtgebers, der für die processunfähig gewordene Partei bestellte gesetzliche Vertreter und der an Stelle des bisherigen gesetzlichen Vertreters neu eintretende gesetzliche Vertreter einer Partei können jedoch die Processvollmacht jederzeit widerrufen.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12020167","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+**§. 36.**
+(1) Die durch Widerruf oder Kündigung herbeigeführte Aufhebung der Vollmacht zur Processführung oder zur Vornahme einzelner Processhandlungen erlangt dem Processgegner gegenüber erst dann rechtliche Wirksamkeit, wenn ihm das Erlöschen der Vollmacht, in Rechtssachen aber, in welchen die Vertretung durch Rechtsanwälte geboten ist, die Bestellung eines anderen Rechtsanwalts von der Partei angezeigt wird. Diese Anzeige hat durch Zustellung eines Schriftsatzes zu geschehen. In Bezug auf diese Zustellung gilt die Vorschrift des §. 25.
+(2) Nach Kündigung der Vollmacht bleibt der Bevollmächtigte noch durch vierzehn Tage berechtigt und verpflichtet, für den Vollmachtgeber zu handeln, soweit dies nöthig ist, um letzteren vor Rechtsnachtheilen zu schützen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12020169","since":"1898-01-01"} -->
@@ -214,6 +237,14 @@ Soweit dieses Gesetz nicht unterscheidet, sind dessen Bestimmungen über die Par
 **§. 40.**
 (1) Jede Partei hat die durch ihre Processhandlungen verursachten Kosten zunächst selbst zu bestreiten. Die Kosten solcher gerichtlicher Handlungen, welche von beiden Parteien gemeinschaftlich veranlasst oder vom Gerichte im Interesse beider Parteien auf Antrag oder von amtswegen vorgenommen werden, sind von beiden Parteien gemeinschaftlich zu bestreiten.
 (2) Inwieferne den Parteien ein Anspruch auf Ersatz der von ihnen bestrittenen Kosten zusteht, ist, soweit dieses Gesetz nicht besondere Anordnungen enthält, nach den Bestimmungen dieses Titels zu beurtheilen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12020172","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+**§. 41.**
+(1) Die in dem Rechtsstreite vollständig unterliegende Partei hat ihrem Gegner, sowie dem diesem beigetretenen Nebenintervenienten alle durch die Processführung verursachten, zur zweckentsprechenden Rechtsverfolgung oder Rechtsvertheidigung nothwendigen Kosten zu ersetzen. Welche Kosten als nothwendig anzusehen sind, hat das Gericht bei Feststellung des Kostenbetrages ohne Zulassung eines Beweisverfahrens nach seinem von sorgfältiger Würdigung aller Umstände geleiteten Ermessen zu bestimmen.
+(2) Soweit das Maß der Entlohnung des Rechtsanwalts oder sonst die Höhe der Kosten durch Tarife geregelt ist, hat die Feststellung des Kostenbetrages nach diesen Tarifen zu geschehen.
+(3) Die Vorschriften des ersten Absatzes gelten insbesondere auch hinsichtlich der Kosten, welche durch die Zuziehung eines nicht am Sitze des Processgerichtes oder des ersuchten Richters wohnenden Rechtsanwalts entstanden sind. Die Kosten, welche dadurch verursacht wurden, dass für die nämliche Partei mehrere Rechtsanwälte beigezogen wurden, sind jedenfalls nur insoweit zu erstatten, als sie die Kosten der Beiziehung eines Rechtsanwalts nicht übersteigen, oder als in der Person des Rechtsanwalts ein Wechsel eintreten musste.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12020175","since":"1898-01-01"} -->
@@ -326,6 +357,15 @@ Der Beklagte kann auch dann Sicherheitsleistung verlangen, wenn der Kläger wäh
 **§. 74.**
 Die eine Streitsache betreffenden, außerhalb der mündlichen Verhandlung vorzubringenden Anträge, Gesuche oder Mittheilungen erfolgen, soweit das Gesetz nicht ein Anbringen zu Protokoll gestattet, mittels Schriftsätzen.
 
+## § 75
+<!-- {"label":"§ 75","id":"NOR12020208","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+**§. 75.**
+Jeder Schriftsatz hat zu enthalten:
+- 1. die Bezeichnung des Gerichtes, dann der Parteien nach Namen (Vor- und Zuname), Beschäftigung, Wohnort und Parteistellung, die Angabe der für die Parteien handelnden Vertreter und die Bezeichnung des Streitgegenstandes;
+- 2. die Bezeichnung der Beilagen und ihrer Zahl sowie die Angabe, ob die Beilagen in Urschrift oder Abschrift angeschlossen sind;
+- 3. die Unterschrift der Partei selbst oder ihres gesetzlichen Vertreters oder Bevollmächtigten, im Anwaltsprocesse aber, wenn nicht die Bestimmung des §. 28 Absatz 1, zur Anwendung kommt, die Unterschrift des Rechtsanwalts.
+
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12020209","since":"1898-01-01"} -->
 
@@ -360,6 +400,13 @@ In jedem Schriftsatze sind ferner die thatsächlichen Verhältnisse, durch welch
 **§. 82.**
 (1) Wenn eine Partei in einem Schriftsatze auf in ihren Händen befindliche Urkunden Bezug genommen hat, ist sie auf Verlangen des Gegners verpflichtet, diese Urkunden in Urschrift innerhalb drei Tagen bei Gericht niederzulegen und den Gegner hievon zu benachrichtigen. Der Gegner kann sodann die Urkunden innerhalb drei Tagen nach empfangener Benachrichtigung einsehen und davon Abschrift nehmen.
 (2) Die Frist zur Einsichtnahme kann, wenn die Partei die Urkunde erweislich dringend benöthigt, vom Gerichte und im Verfahren vor Gerichtshöfen vom Vorsitzenden des Senates, dem die Rechtssache zugewiesen ist, auf Antrag entsprechend abgekürzt werden. Gegen den über einen solchen Antrag ergehenden Beschluss findet ein Rechtsmittel nicht statt.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR12020216","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+**§. 83**
+(1) Rechtsanwälten steht es frei, die Mittheilung der Urschriften von Urkunden von Hand zu Hand gegen Empfangsbescheinigung vorzunehmen.
+(2) Gibt ein Rechtsanwalt die ihm eingehändigte Urkunde nicht binnen der vereinbarten Frist und mangels einer Vereinbarung binnen drei Tagen nach Empfang zurück, so ist er auf Antrag nach vorgängiger mündlicher oder schriftlicher Einvernehmung durch Beschluss zu unverzüglicher Zurückgabe zu verhalten. In Bezug auf diesen Beschluss haben die Bestimmungen des §. 82, Absatz 2, zu gelten. Der Beschluss ist sofort vollstreckbar.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12020224","since":"1898-01-01"} -->
@@ -443,12 +490,28 @@ Der Lauf einer richterlichen Frist beginnt, sofern nicht bei Festsetzung derselb
 (1) Die Anberaumung von Tagsatzungen erfolgt, sofern das Gesetz nichts anderes anordnet, auf Antrag einer Partei. Vorbehaltlich besonderer in diesem Gesetze enthaltener Bestimmungen obliegt die Anberaumung der Tagsatzung einschließlich der Festsetzung von Ort, Tag und Stunde der Tagsatzung dem Gerichte.
 (2) Die Anberaumung einer Tagsatzung, sowie jede Ladung zu einer Tagsatzung kann durch ein abgesondertes Rechtsmittel nicht angefochten werden.
 
+## § 131
+<!-- {"label":"§ 131","id":"NOR12020264","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+**§. 131.**
+(1) Die Verständigung von der Anberaumung der Tagsatzung und Aufforderung zum Erscheinen bei derselben (Ladung) erfolgt an die Partei, welche um die Anberaumung der Tagsatzung angesucht hat, mittels Rubrik, an die Gegenpartei durch Zustellung eines mit der Ausfertigung der Ladung versehenen Exemplares des Schriftsatzes oder der Protokollsabschrift. Bei einer von amtswegen erfolgenden Anberaumung der Tagsatzung sind beide Parteien durch Zustellung von Rubriken zu laden.
+(2) Im Anwaltsprocesse muss die erste Ladung zur mündlichen Verhandlung, sofern dieselbe nicht bereits an einen Rechtsanwalt ergeht, insbesondere auch die Aufforderung enthalten, rechtzeitig einen Rechtsanwalt als Vertreter zu bestellen, und den Parteien bekanntgeben, welche Nachtheile das Gesetz mit der Nichtbestellung eines Rechtsanwalts und mit dem Versäumen der Tagsatzung verbindet.
+(3) Zu Tagsatzungen, welche in mündlich verkündeten gerichtlichen Entscheidungen anberaumt werden, sind die Parteien nur insoweit besonders zu laden, als weder sie noch ihre Vertreter oder Bevollmächtigten bei der Verkündung anwesend waren.
+
 ## § 132
 <!-- {"label":"§ 132","id":"NOR12020265","since":"1898-01-01"} -->
 
 §. 132.
 (1) Die Tagsatzungen werden, sofern das Gesetz nichts anderes bestimmt, im Gerichtshause abgehalten.
 (2) Tagsatzungen zur mündlichen Verhandlung können an einem Orte außerhalb des Gerichtshauses anberaumt werden, wenn die Verhandlung an diesem Orte leichter durchgeführt oder hiedurch ein größerer Kostenaufwand vermieden werden kann.
+
+## § 133
+<!-- {"label":"§ 133","id":"NOR12020266","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+**§. 133.**
+(1) Die Tagsatzung beginnt mit dem Aufrufe der Sache.
+(2) Die Tagsatzung ist von einer Partei versäumt, wenn die Partei zu der für die Tagsatzung anberaumten Zeit nicht erscheint oder, wenn erschienen, ungeachtet richterlicher Aufforderung nicht verhandelt oder nach dem Aufrufe der Sache sich wieder entfernt.
+(3) Als versäumt gilt die Tagsatzung auch dann, wenn die Partei bei denjenigen Processhandlungen, für welche die Beiziehung eines Rechtsanwalts im Gesetze vorgeschrieben ist, ohne Rechtsanwalt erscheint.
 
 ## § 134
 <!-- {"label":"§ 134","id":"NOR12020267","since":"1898-01-01"} -->
@@ -487,6 +550,12 @@ Tagsatzungen können nur durch richterliche Entscheidung verlegt werden (Erstrec
 
 **§. 138.**
 Wenn nicht wegen einer Veränderung in der Besetzung des Gerichtes eine neuerliche Verhandlung stattfinden muss, hat im Falle der Erstreckung einer Tagsatzung der Richter oder der Vorsitzende des Senates, vor welchem die Verhandlung stattfindet, bei der späteren Tagsatzung die wesentlichen Ergebnisse der früheren mündlichen Verhandlung auf Grund des Verhandlungsprotokolles und der sonst zu berücksichtigenden Processacten mündlich vorzuführen und die Fortsetzung der abgebrochenen Verhandlung hieran anzuknüpfen.
+
+## § 139
+<!-- {"label":"§ 139","id":"NOR12020272","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+**§. 139.**
+Wenn die Zustellung eines vorbereitenden Schriftsatzes oder einer Protokollsabschrift, über welche eine Ladung erging, derart verzögert wird, dass die zwischen der Zustellung der Ladung und der anberaumten Tagsatzung liegende Frist dem Gegner eine genügende Vorbereitung für die mündliche Verhandlung oder in den Fällen des Anwaltsprocesses die rechtzeitige Bestellung eines Rechtsanwalts nicht mehr gestattet, und wenn zugleich der Gegner an dieser Verzögerung der Zustellung keine Schuld trägt, so hat das Gericht oder im Verfahren vor Gerichtshöfen der Vorsitzende des Senates, vor welchem die Verhandlung stattfinden soll, die anberaumte Tagsatzung auf Antrag oder von amtswegen, noch vor ihrer Abhaltung zu erstrecken. Hievon sind alle zur Tagsatzung geladenen Personen ohne Aufschub zu verständigen.
 
 ## § 140
 <!-- {"label":"§ 140","id":"NOR12020273","since":"1898-01-01"} -->
@@ -579,6 +648,15 @@ Der Partei, welche die Wiedereinsetzung beantragt hat, ist ohne Rücksicht darau
 
 **§. 157.**
 Wenn die geladenen Rechtsnachfolger oder einzelne derselben bei der Tagsatzung erscheinen und die Verpflichtung, in den Process einzutreten, bestreiten, hat das Gericht hierüber nach mündlicher Verhandlung zu entscheiden. Falls das Gericht im Sinne einer Verpflichtung zur Aufnahme des Verfahrens entscheidet, kann nach Verkündung dieser Entscheidung in der nämlichen Tagsatzung nach Lage der Sache das Verfahren in der Hauptsache aufgenommen oder fortgesetzt werden. Dies hat insbesondere zu gelten, wenn ein Recurs gegen den verkündeten Beschluss voraussichtlich ohne Erfolg bleiben dürfte.
+
+## § 158
+<!-- {"label":"§ 158","id":"NOR12020291","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+**Verlust der Processfähigkeit, Wechsel in der Person des gesetzlichen Vertreters.**
+**§. 158.**
+(1) Wenn eine Partei die Processfähigkeit verliert, oder wenn der gesetzliche Vertreter einer Partei stirbt oder dessen Vertretungsbefugnis aufhört, ohne dass die Partei processfähig geworden ist, wird das Verfahren nur dann unterbrochen, wenn die von diesen Veränderungen betroffene Partei weder durch einen Rechtsanwalt noch durch eine andere mit Processvollmacht ausgestatteten Person vertreten ist.
+(2) Die Unterbrechung dauert in diesen Fällen so lange, bis der gesetzliche Vertreter oder der neue gesetzliche Vertreter von seiner Bestellung dem Gegner Anzeige macht und das Verfahren aufnimmt.
+(3) Um eine solche Aufnahme zu bewirken, kann auch der Gegner die Ladung des gesetzlichen Vertreters der processunfähig gewordenen Partei oder des neuen gesetzlichen Vertreters beantragen.
 
 ## § 159
 <!-- {"label":"§ 159","id":"NOR12020292","since":"1898-01-01"} -->
@@ -686,12 +764,28 @@ Erster Titel.
 (1) Die Verhandlung über einen Antrag auf Ausschließung der Öffentlichkeit erfolgt in nicht öffentlicher Sitzung.
 (2) Der Beschluss über die Ausschließung der Öffentlichkeit muss öffentlich verkündet werden. Gegen denselben ist ein abgesondertes Rechtsmittel nicht zulässig.
 
+## § 174
+<!-- {"label":"§ 174","id":"NOR12020307","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+**§. 174.**
+(1) Wird die Öffentlichkeit ausgeschlossen, so kann jede Partei verlangen, dass außer ihrem Bevollmächtigten drei Personen ihres Vertrauens die Anwesenheit bei der Verhandlung gestattet werde.
+(2) Wirklich angestellten Richtern, dann Conceptsbeamten der Staatsanwaltschaft und des Justizministeriums, sowie Rechtsanwälten bleibt trotz Ausschlusses der Öffentlichkeit der Zutritt gestattet, sofern die Öffentlichkeit nicht aus dem im §. 172, Absatz 2, angeführten Grunde ausgeschlossen wurde.
+
 ## § 175
 <!-- {"label":"§ 175","id":"NOR12020308","since":"1898-01-01"} -->
 
 **§. 175.**
 (1) Das Erfordernis der Öffentlichkeit der Verhandlung gilt nicht für die nach den Vorschriften dieses Gesetzes der Beschlussfassung über einen Antrag vorausgehende Einvernehmung oder Anhörung einer oder beider Parteien.
 (2) Die außerhalb einer Verhandlung vor dem erkennenden Gerichte stattfindende Einvernehmung von Parteien, Zeugen, Sachverständigen und anderen Personen erfolgt gleichfalls mit Ausschließung der Öffentlichkeit.
+
+## § 176
+<!-- {"label":"§ 176","id":"NOR12020309","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+**Zweiter Titel.**
+**Vorträge der Parteien und Processleitung.**
+**Vorträge der Parteien.**
+**§. 176.**
+Vor dem erkennenden Gerichte verhandeln die Parteien über den Rechtsstreit mündlich. In Rechtssachen, in welchen die Vertretung durch Rechtsanwälte geboten ist, wird die mündliche Verhandlung durch Schriftsätze vorbereitet. Außerdem ist die Überreichung vorbereitender Schriftsätze nur in den in diesem Gesetze besonders bezeichneten Fällen nothwendig.
 
 ## § 177
 <!-- {"label":"§ 177","id":"NOR12020310","since":"1898-01-01"} -->
@@ -705,6 +799,13 @@ Erster Titel.
 
 §. 178.
 Jede Partei hat in ihren Vorträgen alle im einzelnen Falle zur Begründung ihrer Anträge erforderlichen thatsächlichen Umstände der Wahrheit gemäß vollständig und bestimmt anzugeben, die zur Feststellung ihrer Angaben nöthigen Beweise anzubieten, sich über die von ihrem Gegner vorgebrachten thatsächlichen Angaben und angebotenen Beweise mit Bestimmtheit zu erklären, die Ergebnisse der geführten Beweise darzulegen und sich auch über die bezüglichen Ausführungen ihres Gegners mit Bestimmtheit auszusprechen.
+
+## § 179
+<!-- {"label":"§ 179","id":"NOR12020312","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+§. 179.
+(1) Die Parteien können bis zum Schlusse der mündlichen Verhandlung neue auf den Gegenstand dieser Verhandlung bezügliche thatsächliche Behauptungen und Beweismittel vorbringen. Solches Vorbringen kann jedoch vom Gerichte auf Antrag oder von amtswegen als unstatthaft erklärt werden, wenn die neuen Angaben und Beweise offenbar in der Absicht, den Process zu verschleppen, nicht früher vorgebracht wurden und deren Zulassung die Erledigung des Processes erheblich verzögern würde.
+(2) Dafern hiebei auch dem Rechtsanwalt der Partei ein grobes Verschulden zur Last fällt, kann außerdem gegen denselben eine Ordnungsstrafe verhängt werden.
 
 ## § 180
 <!-- {"label":"§ 180","id":"NOR12020313","since":"1898-01-01"} -->
@@ -729,6 +830,13 @@ Processleitung.
 **§. 184.**
 (1) Jede Partei kann zur Aufklärung des Sachverhaltes über alle den Gegenstand des Rechtsstreites oder der mündlichen Verhandlung betreffenden, für die Processführung erheblichen Umstände und insbesondere auch über das Vorhandensein und die Beschaffenheit der zur Processführung dienlichen Urkunden, Auskunftssachen und Augenscheinsgegenstände an die anwesende Gegenpartei oder deren Vertreter Fragen durch den Vorsitzenden stellen lassen oder mit dessen Zustimmung unmittelbar selbst stellen.
 (2) Wird eine Frage vom Vorsitzenden als unangemessen zurückgewiesen oder die Zulässigkeit einer Frage vom Gegner bestritten, so kann die Partei darüber die Entscheidung des Senates begehren.
+
+## § 185
+<!-- {"label":"§ 185","id":"NOR12020318","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+§. 185.
+(1) Ist eine ohne Bevollmächtigten zur mündlichen Verhandlung erschienene Partei einer verständlichen Äußerung über den Gegenstand des Rechtsstreites oder der mündlichen Verhandlung nicht fähig, so ist die Tagsatzung vom Vorsitzenden auf thunlichst kurze Zeit zu erstrecken und die betreffende Partei anzuweisen, bei der neuerlichen Tagsatzung unter Vertretung eines geeigneten Bevollmächtigten, erforderlichenfalls eines Rechtsanwalts zu erscheinen, widrigens sie als ausgeblieben angesehen werden würde. Eine wiederholte Erstreckung der Tagsatzung kann aus diesem Grunde nicht stattfinden.
+(2) Die vorstehenden Bestimmungen haben auch dann sinngemäße Anwendung zu finden, wenn der Bevollmächtigte einer Partei einer verständlichen Äußerung über den Gegenstand des Rechtsstreites oder der mündlichen Verhandlung unfähig ist und entweder die Partei selbst nicht anwesend ist oder die Verhandlung mit ihr mit Rücksicht auf die Bestimmungen des §. 27, Absatz 1, nicht durchgeführt werden kann. Wenn ein solches Hindernis in Bezug auf den gesetzlichen Vertreter einer Partei eintritt, hat der Vorsitzende zugleich wegen Bestellung eines geeigneten Bevollmächtigten die erforderlichen Aufträge zu ertheilen.
 
 ## § 186
 <!-- {"label":"§ 186","id":"NOR12020319","since":"1898-01-01"} -->
@@ -1423,6 +1531,13 @@ Als Zeugen dürfen nicht vernommen werden:
 (1) Ein Zeuge, welcher die Aussage ganz oder über einzelne Fragen verweigern will, hat die Gründe der Weigerung mündlich oder schriftlich vor der zu seiner Vernehmung bestimmten Tagsatzung oder bei dieser Tagsatzung selbst anzugeben, und wenn ein Widerspruch erfolgt, glaubhaft zu machen.
 (2) Im ersteren Falle ist ein solches Vorbringen des Zeugen den Parteien, soweit thunlich, noch vor der zur Vernehmung bestimmten Tagsatzung bekannt zu geben.
 
+## § 324
+<!-- {"label":"§ 324","id":"NOR12020460","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+**§. 324.**
+(1) Über die Rechtmäßigkeit der Weigerung hat, wenn die Weigerung vor dem erkennenden Gerichte vorgebracht wurde, dieses selbst, sonst aber der beauftragte oder ersuchte Richter, vor welchem die Weigerung erfolgte, mittels Beschluss zu entscheiden. Vor der Entscheidung kann das Gericht die Parteien hören.
+(2) Bei etwaigen Verhandlungen über die Rechtmäßigkeit der Weigerung braucht sich der Zeuge nicht durch einen Rechtsanwalt vertreten zu lassen. Hat er seine Weigerung schriftlich oder zu gerichtlichem Protokoll erklärt, so ist sein Vorbringen bei der Entscheidung auch dann zu berücksichtigen, wenn er bei der zu seiner Einvernehmung anberaumten Tagsatzung nicht erscheint.
+
 ## § 325
 <!-- {"label":"§ 325","id":"NOR12020461","since":"1898-01-01"} -->
 
@@ -1971,6 +2086,13 @@ In Ansehung der Ertheilung von Ausfertigungen und Auszügen, dann der Berichtigu
 (1) Auf das Verfahren vor den Bezirksgerichten finden, sofern nichts anderes bestimmt ist, die Vorschriften über das Verfahren vor den Gerichtshöfen erster Instanz Anwendung.
 (2) Die durch die Vorschriften des zweiten Theiles für den Senat oder dessen Vorsitzenden begründeten Befugnisse und Obliegenheiten sind im Verfahren vor Bezirksgerichten durch den Einzelrichter auszuüben.
 
+## § 432
+<!-- {"label":"§ 432","id":"NOR12020570","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+§. 432.
+(1) Der Richter hat Parteien, welche rechtsunkundig und nicht durch Rechtsanwälte vertreten sind, erforderlichenfalls die zur Vornahme ihrer Processhandlungen nöthige Anleitung zu geben und dieselben über die mit ihren Handlungen oder Unterlassungen verbundenen Rechtsfolgen zu belehren.
+(2) Insbesondere hat der Richter solche Parteien bei Verkündung seiner Entscheidungen auf die Frist, binnen welcher eine Entscheidung durch ein Rechtsmittel angefochten werden kann, und auf die gesetzlichen Bestimmungen, welche die Bestellung eines Rechtsanwalts als Processbevollmächtigten für die Ergreifung des Rechtsmittels vorschreiben, aufmerksam zu machen.
+
 ## § 433
 <!-- {"label":"§ 433","id":"NOR12020571","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
 
@@ -2062,11 +2184,30 @@ Der Richter kann während der Verhandlung die Anwendung einer oder mehrerer der 
 (1) Das Berufungsgericht überprüft die Entscheidung des Gerichtes erster Instanz innerhalb der Grenzen der Berufungsanträge.
 (2) Der Beurtheilung des Berufungsgerichtes unterliegen jedoch gleichzeitig auch diejenigen Beschlüsse, welche in dem dem Urtheile vorausgegangenen Verfahren erlassen wurden, sofern nicht deren Anfechtung nach dem Gesetze ausgeschlossen ist oder dieselben infolge Unterlassung der rechtzeitigen Rüge (§. 196), des Recurses oder durch die über den eingebrachten Recurs ergangene Entscheidung unabänderlich geworden sind.
 
+## § 463
+<!-- {"label":"§ 463","id":"NOR12020604","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+**Allgemeine Bestimmungen über das Berufungsverfahren.**
+**§. 463.**
+(1) Auf das Berufungsverfahren sind die Vorschriften über das Verfahren vor Gerichtshöfen erster Instanz insoweit anzuwenden, als sich nicht aus den nachfolgenden Bestimmungen Abweichungen ergeben.
+(2) Im Berufungsverfahren müssen die Parteien durch Rechtsanwälte vertreten sein.
+
 ## § 466
 <!-- {"label":"§ 466","id":"NOR12020607","since":"1898-01-01"} -->
 
 **§. 466.**
 Durch die rechtzeitige Erhebung der Berufung wird der Eintritt der Rechtskraft und Vollstreckbarkeit des angefochtenen Urtheiles im Umfange der Berufungsanträge bis zur Erledigung des Rechtsmittels gehemmt.
+
+## § 467
+<!-- {"label":"§ 467","id":"NOR12020608","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+§. 467.
+Die Berufungsschrift muss nebst den allgemeinen Erfordernissen eines vorbereitenden Schriftsatzes enthalten:
+- 1. die Bezeichnung des Berufungsgerichtes;
+- 2. die Bezeichnung des Urtheiles, gegen welches Berufung erhoben wird;
+- 3. die bestimmte Erklärung, inwieweit das Urtheil angefochten wird, die ebenso bestimmte kurze Bezeichnung der Gründe der Anfechtung (Berufungsgründe), und die Erklärung, ob die Aufhebung oder eine Abänderung des Urtheiles, und welche beantragt werde (Berufungsantrag);
+- 4. das thatsächliche Vorbringen und die Beweismittel, durch welche die Wahrheit der Berufungsgründe erwiesen werden kann;
+- 5. sofern der Berufungsantrag nicht zu Protokoll gegeben ist (§. 465 Absatz 2), die Unterschrift eines Rechtsanwalts.
 
 ## § 470
 <!-- {"label":"§ 470","id":"NOR12020611","since":"1898-01-01"} -->
@@ -2116,6 +2257,15 @@ Auf Grund dieser Prüfung ist die Berufung, ohne dass zunächst eine Tagsatzung 
 **§. 479.**
 (1) Wenn die Rechtssache gemäß §. 478 an ein Gericht erster Instanz verwiesen wird, so hat dieses die Tagsatzung zur mündlichen Verhandlung von amtswegen anzuberaumen. Mit der Anberaumung der Tagsatzung ist jedoch bis nach Eintritt der Rechtskraft der Entscheidung des Berufungsgerichtes zu warten, wenn letzteres ausgesprochen hat, dass das Verfahren in erster Instanz erst nach eingetretener Rechtskraft der Berufungsentscheidung aufzunehmen oder fortzusetzen sei. Ein solcher Ausspruch kann von amtswegen oder auf Antrag erfolgen; gegen denselben ist ein abgesondertes Rechtsmittel nicht zulässig.
 (2) Desgleichen ist im Falle des §. 474 Absatz 1, nach eingetretener Rechtskraft der Entscheidung des Berufungsgerichtes wegen Fortsetzung des Verfahrens vor dem zuständigen Berufungsgerichte von diesem das Erforderliche von amtswegen anzuordnen.
+
+## § 480
+<!-- {"label":"§ 480","id":"NOR12020622","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+Anberaumung der Berufungsverhandlung.
+§. 480.
+(1) Fehlt es an den Voraussetzungen für die Einholung einer Entscheidung des Berufungssenates oder wurde vom Berufungssenate die Berufungsschrift als zur Bestimmung einer Tagsatzung zur mündlichen Berufungsverhandlung geeignet befunden, so ist letztere vom Vorsitzenden des Berufungssenates so anzuberaumen, dass zwischen der Zustellung der Ladung an die Parteien und der Tagsatzung ungefähr der Zeitraum von vierzehn Tagen liegt. In dringenden Fällen kann diese Frist auch abgekürzt werden.
+(2) Die Anordnung einer Tagsatzung zur mündlichen Berufungsverhandlung hat auch dann zu erfolgen, wenn die wegen irriger Annahme einer Versäumung, wegen Unzuständigkeit des Gerichts, wegen der Entscheidung über die Streitanhängigkeit oder Rechtskraft oder wegen Nichtigkeit erhobene Berufung in nicht öffentlicher Sitzung vom Berufungsgerichte verworfen wurde, in der Berufungsschrift aber auch noch andere, der mündlichen Verhandlung vorbehaltene Anfechtungsgründe geltend gemacht sind.
+(3) Haben die Parteien bereits die im Berufungsverfahren sie vertretenden Rechtsanwälte namhaft gemacht, so ist die Ladung zur mündlichen Verhandlung an letztere zu richten.
 
 ## § 481
 <!-- {"label":"§ 481","id":"NOR12020623","since":"1898-01-01"} -->

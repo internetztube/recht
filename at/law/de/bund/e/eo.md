@@ -93,6 +93,12 @@ Die gesetzlichen Bestimmungen über die Beiziehung eines fachmännischen Laienri
 **§. 51.**
 Die im gegenwärtigen Gesetze angeordneten Gerichtsstände sind ausschließliche. Vereinbarungen der Parteien über die Zuständigkeit der Gerichte im Executionsverfahren sind wirkungslos.
 
+## § 52
+<!-- {"label":"§ 52","id":"NOR12020974","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+**§. 52.**
+Im Executionsverfahren können die Parteien und sonstigen Betheiligten sowohl in Person, als durch Bevollmächtigte handeln. Die Vertretung durch Rechtsanwälte ist im Executionsverfahren weder vor den Bezirksgerichten noch vor den Gerichtshöfen erster Instanz geboten.
+
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12020984","since":"1898-01-01"} -->
 
@@ -354,6 +360,16 @@ Für Personen, an welche die Zustellung der Edictsausfertigung voraussichtlich n
 
 §. 175.
 Das Gericht hat sich spätestens vierzehn Tage vor dem Versteigerungstermine durch Prüfung der Urkunden, welche zum Beweise der Kundmachung und der Zustellung zu dienen haben, die Gewissheit zu verschaffen, dass die in Beziehung auf die Bekanntmachung und Zustellung des Versteigerungsedictes ertheilten Anordnungen befolgt wurden. Bei wahrgenommenen Mängeln sind die erforderlichen Berichtigungen, Ergänzungen und Curatorsbestellungen in der Art zu verfügen, dass die Versteigerung in dem für sie bestimmten Termine ungehindert vorgenommen werden kann.
+
+## § 180
+<!-- {"label":"§ 180","id":"NOR12021103","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+§. 180.
+(1) Der Verpflichtete ist vom Bieten im eigenen und im fremden Namen ausgeschlossen. Gleiches gilt von dem den Termin leitenden Richter, dem Schriftführer und Ausrufer.
+(2) Anbote eines Vertreters dürfen nur zugelassen werden, wenn dessen Vertretungsbefugnis durch öffentliche Urkunden oder durch öffentlich beglaubigte Vollmacht nachgewiesen ist. Diese Urkunden sind bei den Gerichtsacten zurückzubehalten. Wenn dieser Nachweis dem Richter vor Beginn der Versteigerung erbracht wird, kann er auf Antrag beim Vorhandensein erheblicher Gründe gestatten, dass der Name des Vollmachtgebers erst nach Schluss der Versteigerung öffentlich bekanntgegeben werde. Der Beglaubigung der Vollmacht bedarf es nicht, wenn als Bevollmächtigter ein dem Gerichte bekannter Rechtsanwalt oder Notar einschreitet, der die Echtheit der Unterschrift unter Berufung auf seinen Amtseid bestätigt.
+(3) Vertreter des Verpflichteten sind zum Bieten nicht zuzulassen.
+(4) Anbote, welche den festgestellten Versteigerungsbedingungen nicht entsprechen, insbesondere die Anbote von Personen, welche, ohne vom Erlage eines Vadiums befreit zu sein, das in den Versteigerungsbedingungen geforderte Vadium nicht erlegt haben, sind nicht zuzulassen.
+(5) Jeder Bieter, dessen Anbot von dem den Termin leitenden Richter zugelassen wurde, bleibt an dasselbe gebunden, bis ein höheres Anbot abgegeben wird. Durch Einstellung des Verfahrens wird der Bieter von seiner Verpflichtung frei.
 
 ## § 187
 <!-- {"label":"§ 187","id":"NOR12021110","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->

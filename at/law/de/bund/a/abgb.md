@@ -6787,6 +6787,18 @@ Insonderheit durch Verzögerung der Zahlung.
 § 1485. (1) In Rücksicht der in dem § 1472 begünstigten Personen werden, wie zur Ersitzung, also auch zur Verjährung, vierzig Jahre erfordert.
 (2) Die allgemeine Regel, daß ein Recht wegen des Nichtgebrauches erst nach Verlauf von dreißig oder vierzig Jahren verloren gehe, ist nur auf diejenigen Fälle anwendbar, für welche das Gesetz nicht einen kürzeren Zeitraum ausgemessen hat (§ 1465).
 
+## § 1486
+<!-- {"label":"§ 1486","id":"NOR12019232","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+
+**Besondere Verjährungszeit**
+§1486. In drei Jahren sind verjährt: die Forderungen
+- 1. für Lieferung von Sachen oder Ausführung von Arbeiten oder sonstige Leistungen in einem gewerblichen, kaufmännischen oder sonstigen geschäftlichen Betriebe;
+- 2. für Lieferung land- und forstwirtschaftlicher Erzeugnisse in einem Betriebe der Land- und Forstwirtschaft;
+- 3. für die Übernahme zur Beköstigung, Pflege, Heilung, zur Erziehung oder zum Unterricht durch Personen, die sich damit befassen, oder in Anstalten, die diesem Zwecke dienen;
+- 4. von Miet- und Pachtzinsen;
+- 5. der Dienstnehmer wegen des Entgelts und des Auslagenersatzes aus den Dienstverträgen von Hilfsarbeitern, Taglöhnern, Dienstboten und allen Privatbediensteten, sowie der Dienstgeber wegen der auf solche Forderungen gewährten Vorschüsse;
+- 6. der Ärzte, Tierärzte, Hebammen, der Privatlehrer, der Rechtsanwälte, Notare, Patentanwälte und aller anderen zur Besorgung gewisser Angelegenheiten öffentlich bestellten Personen wegen Entlohnung ihrer Leistungen und Ersatzes ihrer Auslagen, sowie der Parteien wegen der Vorschüsse an diese Personen.
+
 ## § 1487
 <!-- {"label":"§ 1487","id":"NOR12019234","since":"1916-04-01","amended_by":"RGBl. Nr. 69/1916"} -->
 
