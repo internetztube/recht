@@ -172,13 +172,13 @@ vorgezogene Klasse B (§ 19).
 - 3. die theoretische Fahrprüfung darf frühestens mit Vollendung des 17. Lebensjahres, die praktische Fahrprüfung frühestens vier Monate vor Vollendung des 18. Lebensjahres abgelegt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12157927","since":"1997-11-01"} -->
+<!-- {"label":"§ 7","id":"NOR12158935","since":"1998-01-06","amended_by":"BGBl. I Nr. 2/1998"} -->
 
 **Verkehrszuverlässigkeit**
 § 7. (1) Als verkehrszuverlässig gilt eine Person, wenn nicht auf Grund erwiesener bestimmter Tatsachen (Abs. 3) und ihrer Wertung (Abs. 5) angenommen werden muß, daß sie wegen ihrer Sinnesart beim Lenken von Kraftfahrzeugen die Verkehrssicherheit gefährden wird, insbesondere durch rücksichtsloses Verhalten im Straßenverkehr, Trunkenheit oder einen durch Suchtgift oder durch Medikamente beeinträchtigten Zustand.
 (2) Als nicht verkehrszuverlässig gilt eine Person, wenn auf Grund erwiesener bestimmter Tatsachen (Abs. 4) und ihrer Wertung (Abs. 5) angenommen werden muß, daß sie wegen ihrer Sinnesart sich weiterer schwerer strafbarer Handlungen schuldig machen wird, die durch das Lenken von Kraftfahrzeugen erleichtert werden.
 (3) Als bestimmte Tatsache im Sinne des Abs. 1 hat insbesondere zu gelten, wenn jemand:
-- 1. ein Kraftfahrzeug gelenkt oder in Betrieb genommen und hiebei eine Übertretung gemäß § 99 Abs. 1 bis 1b StVO 1960 begangen hat, auch wenn die Tat nach § 83 Sicherheitspolizeigesetz - SPG, BGBl. Nr. 566/1991, zu beurteilen ist;
+- 1. ein Kraftfahrzeug gelenkt oder in Betrieb genommen und hiebei eine Übertretung gemäß § 99 Abs. 1 StVO 1960 begangen hat, auch wenn die Tat nach § 83 Sicherheitspolizeigesetz - SPG, BGBl. Nr. 566/1991, zu beurteilen ist;
 - 2. beim Lenken eines Kraftfahrzeuges in einem durch Alkohol oder Suchtgift beeinträchtigten Zustand auch einen Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung verwirklicht hat und diese Tat daher auf Grund des § 99 Abs. 6 lit. c StVO 1960 nicht als Verwaltungsübertretung zu ahnden ist;
 - 3. als Lenker eines Kraftfahrzeuges durch Übertretung von Verkehrsvorschriften ein Verhalten setzt, das an sich geeignet ist, besonders gefährliche Verhältnisse herbeizuführen, oder mit besonderer Rücksichtslosigkeit gegen die für das Lenken eines Kraftfahrzeuges maßgebenden Verkehrsvorschriften verstoßen hat; als Verhalten, das geeignet ist, besonders gefährliche Verhältnisse herbeizuführen, gelten insbesondere erhebliche Überschreitungen der jeweils zulässigen Höchstgeschwindigkeit vor Schulen, Kindergärten und vergleichbaren Einrichtungen sowie auf Schutzwegen oder Radfahrerüberfahrten, das Übertreten von Überholverboten bei besonders schlechten oder bei weitem nicht ausreichenden Sichtverhältnissen oder das Fahren gegen die Fahrtrichtung auf Autobahnen;
 - 4. die jeweils zulässige Höchstgeschwindigkeit im Ortsgebiet um mehr als 40 km/h oder außerhalb des Ortsgebiets um mehr als 50 km/h überschritten hat und diese Überschreitung mit einem technischen Hilfsmittel festgestellt wurde;
@@ -311,7 +311,7 @@ Die Prüfung für die Unterklasse C1 kann auch auf einem Kraftfahrzeug der Klass
 - 5. die Fälschungssicherheitsmerkmale.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12157934","since":"1997-11-01"} -->
+<!-- {"label":"§ 14","id":"NOR12158936","since":"1998-01-06","amended_by":"BGBl. I Nr. 2/1998"} -->
 
 **Pflichten des Kraftfahrzeuglenkers**
 § 14. (1) Jeder Lenker eines Kraftfahrzeuges hat unbeschadet der Bestimmungen des § 102 Abs. 5 KFG 1967 auf Fahrten mitzuführen
@@ -326,6 +326,7 @@ und auf Verlangen die entsprechenden Dokumente den gemäß § 35 Abs. 2 zuständ
 - 2. eine Änderung des Ortes seines Hauptwohnsitzes binnen sechs Wochen der nunmehr örtlich zuständigen Führerscheinbehörde anzuzeigen.
 (6) Besitzer eines in einem EWR-Staat ausgestellten Führerscheines, die ihren Hauptwohnsitz nach Österreich verlegen, haben anläßlich ihrer ersten Anmeldung in Österreich (§ 3 Abs. 1 Meldegesetz 1991) der Meldebehörde eine Fotokopie ihres Führerscheines zu übermitteln. Die Meldebehörde hat diese zusammen mit der Meldeanschrift an die für das örtliche Führerscheinregister zuständige Behörde (§ 16) weiterzuleiten.
 (7) Eine Person, die im Besitz mehrerer in einem EWR-Staat ausgestellter Führerscheine ist, hat alle bis auf den zuletzt ausgestellten Führerschein bei ihrer Wohnsitzbehörde abzuliefern. Die abgelieferten Führerscheine sind der jeweiligen Ausstellungsbehörde zurückzustellen.
+(8) Ein Kraftfahrzeug darf nur in Betrieb genommen oder gelenkt werden, wenn beim Lenker der Alkoholgehalt des Blutes weniger als 0,5 g/l (0,5 Promille) oder der Alkoholgehalt der Atemluft weniger als 0,25 mg/l beträgt. Bestimmungen, die für den betreffenden Lenker geringere Alkoholgrenzwerte festsetzen, bleiben unberührt.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12157935","since":"1997-11-01"} -->
@@ -460,7 +461,7 @@ Diese Einschränkung gilt nicht für das Lenken von:
 (3) Bei einer Entziehung wegen mangelnder Verkehrszuverlässigkeit (§ 7) ist eine Entziehungsdauer von mindestens drei Monaten festzusetzen. Wurden begleitende Maßnahmen gemäß § 24 Abs. 3 angeordnet, so endet die Entziehungsdauer nicht vor Befolgung der Anordnung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12158937","since":"1997-11-01","amended_by":"BGBl. I Nr. 2/1998"} -->
+<!-- {"label":"§ 26","id":"NOR12158938","since":"1998-01-06","amended_by":"BGBl. I Nr. 2/1998"} -->
 
 **Sonderfälle der Entziehung**
 § 26. (1) Wird beim Lenken eines Kraftfahrzeuges erstmalig eine Übertretung gemäß § 99 Abs. 1 lit. a StVO 1960 begangen, so ist, wenn es sich nicht um einen Lenker eines Kraftfahrzeuges der Klasse C oder D handelt, die Lenkberechtigung für die Dauer von vier Wochen zu entziehen. Wenn jedoch
@@ -492,12 +493,12 @@ so ist die Lenkberechtigung für die Dauer von mindestens vier Monaten zu entzie
 (2) Die Personenstandsbehörden haben Todesfälle von Personen über 16 Jahre dem örtlichen Führerscheinregister gemäß § 38 Abs. 1 Personenstandsgesetz, BGBl. Nr. 60/1983, zu melden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12157949","since":"1997-11-01"} -->
+<!-- {"label":"§ 28","id":"NOR12158939","since":"1998-01-06","amended_by":"BGBl. I Nr. 2/1998"} -->
 
 **Ablauf der Entziehungsdauer**
 § 28. (1) Der Führerschein ist nach Ablauf der Entziehungsdauer auf Antrag wieder auszufolgen, wenn die gemäß Abs. 2 angeordneten Nachweise erbracht wurden, keine Gründe für eine Entziehung mehr gegeben sind und die Entziehungsdauer kürzer als 18 Monate war.
 (2) Die Behörde hat, entsprechend den Erfordernissen der Verkehrssicherheit und unter Berücksichtigung der Gründe, die für die Entziehung maßgebend waren, vor der Wiederausfolgung des Führerscheines vom Lenker einen oder mehrere der folgenden Nachweise zu verlangen:
-- 1. eine verkehrspsychologische Untersuchung, wenn die Entziehungsgründe auf eine mangelnde Bereitschaft zur Verkehrsanpassung schließen lassen und eine solche Untersuchung nicht innerhalb der letzten 12 Monate vor der Wiederausfolgung erbracht wurde,
+- 1. eine verkehrspsychologische Untersuchung, wenn die Entziehungsgründe auf eine mangelnde Bereitschaft zur Verkehrsanpassung schließen lassen und die verkehrspsychologische Eignung nicht innerhalb der letzten zwölf Monate durch eine solche Untersuchung nachgewiesen wurde,
 - 2. ein amtsärztliches Gutachten über die gesundheitliche Eignung (§ 8), wenn Zweifel an der gesundheitlichen Eignung bestehen,
 - 3. ein Gutachten über die fachliche Befähigung (§ 10), wenn die Entziehungsgründe auf eine mangelnde fachliche Befähigung schließen lassen.
 
@@ -618,7 +619,7 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 (4) Die Ermächtigung ist zu widerrufen, wenn die Voraussetzungen für die Erteilung nicht mehr gegeben sind oder die Aufgaben nicht vorschriftsmäßig durchgeführt werden oder es zur Wahrung öffentlicher Interessen notwendig ist.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12157958","since":"1997-11-01"} -->
+<!-- {"label":"§ 37","id":"NOR12158940","since":"1998-01-06","amended_by":"BGBl. I Nr. 2/1998"} -->
 
 **8. Abschnitt**
 **Strafbestimmungen**
@@ -628,14 +629,19 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 (3) Eine Mindeststrafe von 5 000 S ist zu verhängen für das Lenken
 - 1. eines Kraftfahrzeuges entgegen der Bestimmung des § 1 Abs. 3,
 - 2. eines Kraftfahrzeuges, obwohl der Führerschein gemäß § 39 wegen Beeinträchtigung durch Alkohol oder Suchtmittel vorläufig abgenommen wurde oder
-- 3. eines Kraftfahrzeuges der Klasse D entgegen der Bestimmung des § 21 Abs. 3, sofern nicht auch ein Verstoß gegen § 99 Abs. 1 bis 1b StVO 1960 vorliegt.
+- 3. eines Kraftfahrzeuges der Klasse D entgegen der Bestimmung des § 21 Abs. 3, sofern nicht auch ein Verstoß gegen § 99 Abs. 1 StVO 1960 vorliegt.
 (4) Eine Mindeststrafe von 10 000 S ist zu verhängen für das Lenken eines Kraftfahrzeuges, obwohl
 - 1. die Lenkberechtigung entzogen wurde oder
 - 2. gemäß § 30 Abs. 1 ein Lenkverbot ausgesprochen wurde.
-(5) Bei einer Verwaltungsübertretung nach Abs. 3 Z 2 oder Abs. 4 finden die Bestimmungen der §§ 20, 21 und 50 VStG, BGBl. Nr. 52/1991, keine Anwendung.
+(5) Bei einer Verwaltungsübertretung nach Abs. 3 Z 2 und 3, nach Abs. 4, sowie nach § 37a finden die Bestimmungen der §§ 21 und 50 VStG, BGBl. Nr. 52/1991, keine Anwendung.
 (6) Bei Übertretung der in §§ 14 Abs. 1, 3, 4 und 6, 19 Abs. 5 zweiter Satz, 20 Abs. 6, 21 Abs. 4 und 22 Abs. 2 enthaltenen Bestimmungen sowie bei Nichterfüllung von im Führerschein eingetragenen Auflagen kann § 50 VStG mit der Maßgabe angewendet werden, daß Geldstrafen bis 1 000 S sofort eingehoben werden können.
 (7) Beim Verdacht einer Übertretung der Vorschriften dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen kann von den Organen des öffentlichen Sicherheitsdienstes und der Straßenaufsicht als vorläufige Sicherheit gemäß § 37a VStG ein Betrag bis 10 000 S festgesetzt werden.
 (8) Die eingehobenen Strafgelder fließen der Gebietskörperschaft zu, die den Aufwand jener Behörde zu tragen hat, die das Strafverfahren in erster Instanz durchführt. Sie sind für die Vollziehung dieses Bundesgesetzes zu verwenden.
+
+## § 37a
+<!-- {"label":"§ 37a","id":"NOR12158941","since":"1998-01-06","amended_by":"BGBl. I Nr. 2/1998"} -->
+
+§ 37a. Wer entgegen der Bestimmung des § 14 Abs. 8 ein Kraftfahrzeug in Betrieb nimmt oder lenkt, begeht eine Verwaltungsübertretung und ist, sofern nicht auch ein Verstoß gegen § 99 Abs. 1 StVO 1960 vorliegt, mit einer Geldstrafe von 3 000 S bis 50 000 S, im Falle ihrer Uneinbringlichkeit mit einer Ersatzfreiheitsstrafe bis zu sechs Wochen zu bestrafen. Bei der Strafbemessung sind auch der Grad der Alkoholisierung und die Häufigkeit der Verstöße zu berücksichtigen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12157959","since":"1997-11-01"} -->
@@ -699,7 +705,7 @@ In dem nach diesem Bundesgesetz ausgestellten Führerschein sind alle bisherigen
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12157964","since":"1997-11-01"} -->
+<!-- {"label":"§ 43","id":"NOR12158942","since":"1998-01-06","amended_by":"BGBl. I Nr. 2/1998"} -->
 
 **Inkrafttreten und Aufhebung**
 § 43. (1) Dieses Bundesgesetz tritt mit 1. November 1997 in Kraft, sofern in den folgenden Absätzen nichts anderes bestimmt ist.
@@ -708,6 +714,7 @@ In dem nach diesem Bundesgesetz ausgestellten Führerschein sind alle bisherigen
 (4) § 122b des Kraftfahrgesetzes 1967, BGBl. Nr. 267, tritt mit Ablauf des 28. Februar 1999 außer Kraft.
 (5) § 78 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, samt Überschrift tritt am Tag nach Kundmachung der gemäß § 41 Abs. 4 erlassenen Verordnung des Bundesministers für Wissenschaft und Verkehr außer Kraft.
 (6) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft treten.
+(7) § 4 Abs. 8, § 26 Abs. 1 bis 3 und § 26 Abs. 5 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/1998 treten mit 1. November 1997 in Kraft.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12157965","since":"1997-11-01"} -->
