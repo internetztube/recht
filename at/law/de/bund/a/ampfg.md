@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12113806","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
+<!-- {"label":"§ 1","id":"NOR12115439","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Gebarung Arbeitsmarktpolitik
 § 1. (1) Durch die Einnahmen aus
@@ -66,7 +66,7 @@ Arbeitslosenversicherungsbeitrag
 (2) Eine Verordnung gemäß Abs. 1 bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12108424","since":"1995-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR12115440","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Einhebung des Arbeitslosenversicherungsbeitrages
 § 4. (1) Für den Arbeitslosenversicherungsbeitrag (§ 2 Abs. 1) und für den Sonderbeitrag (§ 2 Abs. 2) gelten die Vorschriften der gesetzlichen Krankenversicherung über den Abzug des Versicherungsbeitrages vom Entgelt.
@@ -74,11 +74,11 @@ Einhebung des Arbeitslosenversicherungsbeitrages
 (3) Für die Zeit des Präsenz- oder Zivildienstes ist kein Beitrag zur Arbeitslosenversicherung zu leisten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12108425","since":"1995-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR12112689","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 § 5. (1) Die Beiträge gemäß § 2 sind durch die Träger der gesetzlichen Krankenversicherung gemeinsam mit dem Beitrag zur Krankenversicherung einzuheben. Für diese Beiträge gelten die Vorschriften der gesetzlichen Krankenversicherung über die Berechnung, Fälligkeit, Einzahlung, Eintreibung, Beitragszuschläge, Sicherung, Verjährung und Rückforderung der Pflichtbeiträge entsprechend, soweit sich aus bundesgesetzlichen Vorschriften nichts Abweichendes ergibt.
 (2) Die Träger der Krankenversicherung haben die Beiträge an die vom Bundesminister für Arbeit und Soziales bestimmte Stelle abzuführen. Die näheren Bestimmungen über das Verfahren bei Verrechnung, Abfuhr und Aufrechnung der Beiträge werden durch Verordnung des Bundesministers für Arbeit und Soziales getroffen.
-(3) Soweit die Träger der Krankenversicherung, ausgenommen die Betriebskrankenkassen, an der Durchführung der Einhebung des Arbeitslosenversicherungsbeitrages mitwirken, erhalten sie zur Abgeltung der ihnen daraus erwachsenden Kosten eine Vergütung aus den Beiträgen zur Arbeitslosenversicherung in der Höhe eines Hundertsatzes der abgeführten Beiträge. Das Nähere wird in der Verordnung des Bundesministers für Arbeit und Soziales zu § 82 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes geregelt. Dabei ist die Höhe des Hundertsatzes unter Zugrundelegung der Kostenrechnung festzusetzen.
+(3) Soweit die Träger der Krankenversicherung, ausgenommen die Betriebskrankenkassen, an der Einhebung des Arbeitslosenversicherungsbeitrages und des Zuschlages gemäß § 12 Abs. 1 Z 4 des Insolvenz-Entgeltsicherungsgesetzes (IESG), BGBl. Nr. 324/1977, mitwirken, erhalten sie zur Abgeltung der ihnen daraus erwachsenden Kosten eine Vergütung. Der Bundesminister für Arbeit, Gesundheit und Soziales hat die Höhe der Vergütung und die Zahlungsweise nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger auf der Grundlage der bisher geleisteten Einhebungsvergütung und der zu erwartenden Kostenentwicklung nach den Grundsätzen der Einfachheit, Zweckmäßigkeit und Sparsamkeit durch Verordnung festzusetzen.
 (4) Der Bundesminister für Arbeit und Soziales kann durch Beauftragte bei den Trägern der Krankenversicherung in alle Aufzeichnungen Einsicht nehmen, die sich auf die Standesführung der Arbeitslosenversicherten und die Gebarung mit den Arbeitslosenversicherungsbeiträgen beziehen.
 
 ## § 5a
@@ -110,28 +110,28 @@ Arbeitslosenversicherungsbeitrag bei Freisetzung Älterer
 (2) Die Beiträge gemäß § 5b sind vom Dienstgeber binnen vier Wochen nach Beendigung des Dienstverhältnisses zu entrichten. Im Falle der Einbringung einer Klage über die Berechtigung der Beendigung des Dienstverhältnisses ist die Verjährung der Beiträge ab der Klagseinbringung bis zur Zustellung der Ausfertigung der Entscheidung des Gerichtes an den zuständigen Krankenversicherungsträger gemäß § 68 ASVG gehemmt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12112701","since":"1997-07-01","amended_by":"BGBl. I Nr. 107/1997"} -->
+<!-- {"label":"§ 6","id":"NOR12112690","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 Sonstige Beiträge und Überweisungen
-§ 6. (1) Der Beitrag gemäß § 1 Abs. 1 Z 2 ist jährlich in Höhe von 2 500 Millionen Schilling zu leisten. Dieser Betrag ist jährlich, beginnend mit dem Beitrag für 1998, entsprechend dem vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index zu erhöhen. Basis für die Anpassung ist der Gesamtindex für 1993. Die Erhöhung des genannten Betrages erfolgt jeweils in dem Verhältnis, in dem der Gesamtindex des vorangegangenen Jahres den Gesamtindex des Jahres 1993 übersteigt.
+§ 6. (1) Der Beitrag gemäß § 1 Abs. 1 Z 2 ist jährlich in Höhe von 2 500 Millionen Schilling zu leisten. Dieser Betrag ist jährlich, beginnend mit dem Beitrag für 2000, entsprechend dem vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index zu erhöhen. Basis für die Anpassung ist der Gesamtindex für 1993. Die Erhöhung des genannten Betrages erfolgt jeweils in dem Verhältnis, in dem der Gesamtindex des vorangegangenen Jahres den Gesamtindex des Jahres 1993 übersteigt.
 (2) Für den Beitrag gemäß § 1 Abs. 1 Z 3 gelten hinsichtlich Höhe, Fälligkeit und Abrechnung die Bestimmungen des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376.
 (3) Der Beitrag gemäß § 1 Abs. 1 Z 4 ist, soweit es die Vermögenslage des Arbeitsmarktservice unter Hinzurechnung der Kreditaufnahmemöglichkeiten gemäß § 48 des Arbeitsmarktservicegesetzes zuläßt, zum Ausgleich der Gebarung Arbeitsmarktpolitik in der Höhe zu leisten, wie in einem Kalenderjahr die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 9, die Einnahmen gemäß § 1 Abs. 1, ausgenommen Z 4, übersteigen.
 (4) Die Überweisungen an das Arbeitsmarktservice gemäß § 1 Abs. 2 Z 9 sind zum Ausgleich der Gebarung Arbeitsmarktpolitik in der Höhe zu leisten, wie in einem Kalenderjahr die Einnahmen gemäß § 1 Abs. 1 Z 1, ausgenommen Z 4, die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 9, übersteigen.
 (5) Für den Beitrag gemäß § 1 Abs. 1 Z 5 gelten hinsichtlich der Höhe, Fälligkeit und Abrechnung die Bestimmungen des Karenzgeldgesetzes.
 (6) Die Gemeinden haben ein Drittel der Ausgaben für die Sondernotstandshilfe (Leistungsaufwand inklusive Sozialversicherungsbeitrag), die an Mütter und Väter in der jeweiligen Gemeinde ausbezahlt wird, zu tragen. Die Überweisung hat im nachhinein auf Grund der Vorschreibung des Arbeitsmarktservice quartalsweise binnen zwei Wochen zu erfolgen. Wird die Vorschreibung binnen 14 Tagen von der Gemeinde nicht bestritten, so ist die Vorschreibung ein vollstreckbarer Titel. Für die Abrechnung sind zwei Stichtage pro Jahr festzulegen. Wird die Vorschreibung von der Gemeinde bestritten, hat die regionale Geschäftsstelle des Arbeitsmarktservice einen Bescheid zu erlassen. Gegen diesen Bescheid kann die Gemeinde Berufung an den Landeshauptmann erheben, worin sie auch die mangelnde Voraussetzung für die Gewährung der Sondernotstandshilfe wegen Vorliegen einer geeigneten Unterbringungsmöglichkeit für das Kind geltend machen kann. Dieser entscheidet endgültig. In diesem Verfahren kommt der Landesgeschäftsstelle des Arbeitsmarktservice Parteistellung und das Recht der Beschwerde an den Verwaltungs- und den Verfassungsgerichtshof zu. Die näheren Regelungen über die Abwicklung der Vorschreibung und Überweisung hat der Bundesminister für Arbeit und Soziales durch Verordnung festzulegen.
 (7) Das Arbeitsmarktservice hat im Jahre 1995 aus der Gebarung Arbeitsmarktpolitik 871 Millionen Schilling an den Bund zu überweisen. Zu diesem Zweck sind am 1. Juli und 1. Oktober je 300 Millionen Schilling und am 1. Dezember 271 Millionen Schilling zu überweisen.
-(8) Das Arbeitsmarktservice hat jährlich 4 900 Millionen Schilling aus der Gebarung Arbeitsmarktpolitik an den beim Hauptverband der Sozialversicherungsträger eingerichteten Ausgleichsfonds der Träger der Pensionsversicherung (§ 447g ASVG) zu überweisen. Für die Überweisung im Jahre 1996 ist auch der mit Ende des Jahres 1995 in der Höhe von 939 Millionen Schilling beim Arbeitsmarktservice entstandene Überschuß heranzuziehen.
+(8) Das Arbeitsmarktservice hat jährlich 4 900 Millionen Schilling aus der Gebarung Arbeitsmarktpolitik an den beim Hauptverband der Sozialversicherungsträger eingerichteten Ausgleichsfonds der Träger der Pensionsversicherung (§ 447g ASVG) zu überweisen. Für die Überweisung im Jahre 1996 ist auch der mit Ende des Jahres 1995 in der Höhe von 939 Millionen Schilling beim Arbeitsmarktservice entstandene Überschuß heranzuziehen. Das Arbeitsmarktservice hat überdies im Jahr 1998 2 048 Millionen Schilling und im Jahr 1999 2 818 Millionen Schilling aus der Gebarung Arbeitsmarktpolitik an den Ausgleichsfonds der Träger der Pensionsversicherung zu überweisen.
 (9) Wenn in einem Jahr durch die Überweisung gemäß Absatz 8 ein Abgang in der Gebarung Arbeitsmarktpolitik entsteht, ist er vom Bund zu tragen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12112698","since":"1997-01-01","amended_by":"BGBl. I Nr. 107/1997"} -->
+<!-- {"label":"§ 7","id":"NOR12112691","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 Vorschußpflichten und Abrechnung
 § 7. (1) Der Bund bestreitet die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 9, vorschußweise. Dem Bund fließen die Einnahmen gemäß § 1 Abs. 1, ausgenommen Z 2 und 4, zu.
 (2) Der Beitrag gemäß § 1 Abs. 1 Z 4 ist wie folgt zu bevorschussen: Auf der Grundlage des Ergebnisses der Gebarung Arbeitsmarktpolitik des 1. bis 3. Quartals ist eine Prognose des Gebarungsergebnisses des Finanzjahres zu erstellen und ist der voraussichtliche Beitrag in der entsprechenden Höhe zu bevorschussen.
 (3) Die Abgeltung der Personal- und Sachausgaben (§ 1 Abs. 2 Z 1) ist dem Arbeitsmarktservice vorschußweise in monatlichen Teilbeträgen jeweils in Höhe eines Zwölftels des entsprechenden bundesfinanzgesetzlichen Ansatzes jeweils bis zum Fünften des Monats zu überweisen. Am Ende eines Kalenderjahres ist vom Arbeitsmarktservice dem Bund unverzüglich eine vorläufige Abrechnung der Personal- und Sachausgaben zu übermitteln, auf deren Grundlage der vorläufige Ausgleich der Verpflichtungen zwischen Bund und Arbeitsmarktservice zu erfolgen hat.
 (4) Die Ersatzleistungen des Bundes an das Arbeitsmarktservice gemäß § 1 Abs. 2 Z 8 sind so rechtzeitig anzuweisen, daß der zwischen dem Arbeitsmarktservice und dem jeweiligen Kreditgeber vereinbarte Tilgungsplan erfüllt werden kann.
-(5) Der Beitrag gemäß § 1 Abs. 1 Z 4 beziehungsweise der Überweisungsbetrag gemäß § 1 Abs. 2 Z 9 wird am Ende eines Finanzjahres im Zuge der Erstellung des vorläufigen Bundesrechnungsabschlusses der Gebarung Arbeitsmarktpolitik bemessen und wird sodann unverzüglich der Gebarungsausgleich durch Tätigung der Überweisungen durchgeführt. Die endgültige Abrechnung der Gebarung Arbeitsmarktpolitik hat auf Grund des Bundesrechnungsabschlusses zu erfolgen. Diese Überweisungen sind so rechtzeitig zu leisten, daß sie nach den Bestimmungen des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, noch jenem Finanzjahr zugerechnet werden können, für die sie zu leisten sind.
+(5) Der Beitrag gemäß § 1 Abs. 1 Z 4 beziehungsweise der Überweisungsbetrag gemäß § 1 Abs. 2 Z 9 oder gemäß § 6 Abs. 9 wird am Ende eines Finanzjahres im Zuge der Erstellung des vorläufigen Bundesrechnungsabschlusses der Gebarung Arbeitsmarktpolitik bemessen und wird sodann unverzüglich der Gebarungsausgleich durch Tätigung der Überweisungen durchgeführt. Die endgültige Abrechnung der Gebarung Arbeitsmarktpolitik hat auf Grund des Bundesrechnungsabschlusses zu erfolgen. Diese Überweisungen sind so rechtzeitig zu leisten, daß sie nach den Bestimmungen des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, noch jenem Finanzjahr zugerechnet werden können, für die sie zu leisten sind.
 (6) Verbleibt in der Gebarung Arbeitsmarktpolitik trotz Anwendung der Bestimmungen des § 1 Abs. 1 Z 4 in Verbindung mit § 6 Abs. 3 ein Abgang, so ist dieser zunächst vom Bund zu tragen und dem Bund aus künftigen Gebarungsüberschüssen zu ersetzen. Zu diesem Zweck sind die Bestimmungen des § 1 Abs. 2 Z 9 in Verbindung mit § 6 Abs. 4 in den Folgejahren soweit nicht anzuwenden, soweit die vom Bund vorläufig getragenen Abgangsbeträge aus den Vorjahren nicht vollständig rückerstattet sind.
 
 ## § 8
