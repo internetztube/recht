@@ -506,7 +506,7 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 § 54. Auf die Auswahl der Aufgabenstellungen, die Durchführung der schriftlichen und der mündlichen Prüfung, die Beurteilung der Leistungen bei der Aufnahmsprüfung, die Verhinderung und den Rücktritt des Prüfungskandidaten und das Zeugnis finden die §§ 8 bis 14 Anwendung, § 10 jedoch nur insoweit, als er sich auf die mündliche Prüfung bezieht, § 12 Abs. 1 mit der Einschränkung, daß die dort angeführten Bestimmungen des § 12 Abs. 1 Z 4 und des § 13 der Verordnung BGBl. Nr. 371/1974 über die Leistungsbeurteilung in Pflichtschulen sowie mittleren und höheren Schulen nicht anzuwenden sind.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12127038","since":"1997-04-01","amended_by":"BGBl. II Nr. 110/1997"} -->
+<!-- {"label":"§ 55","id":"NOR12128725","since":"1999-06-05","amended_by":"BGBl. II Nr. 172/1999"} -->
 
 **10. ABSCHNITT**
 **Inkrafttreten**
@@ -514,6 +514,7 @@ Sofern schriftliche Prüfungen mit „Nicht genügend“ beurteilt werden, ist i
 (2) § 5a dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 575/1994 tritt mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft.
 (3) § 1, § 2, der Entfall des § 3 samt Überschrift, § 4, § 5 Abs. 1 und 2, § 12 Abs. 1, § 14a samt Überschrift, der 3. und der
 4. Abschnitt, § 26, § 27 Abs. 1, die Überschrift des 6. Abschnittes, § 30, § 31 Abs. 1, § 37 Abs. 1, § 40 samt Überschrift, § 52, § 53 Abs. 1 und 2 und § 55 Abs. 3 sowie der Entfall der Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 110/1997 treten mit 1. April 1997 in Kraft.
+(4) § 4 Z 3, § 5 samt Überschrift, § 6 samt Überschrift, § 12 Abs. 4, § 14b samt Überschrift, § 19 Abs. 2 und § 40 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 172/1999 treten mit 1. Mai 1999 in Kraft. § 5a sowie § 7 jeweils samt Überschrift treten mit Ablauf des 30. April 1999 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12119944","since":"1975-06-05"} -->
