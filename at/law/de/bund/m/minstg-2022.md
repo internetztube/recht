@@ -821,13 +821,18 @@ zu erstatten oder zu vergüten.
 (2) § 3 und § 24 Abs. 4 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 sind weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. Jänner 2002 entstanden ist. § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 ist auf Waren anzuwenden, für welche die Steuerschuld nach dem 31. Dezember 2001 entsteht. § 5 Abs. 4 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 sind auf Waren anzuwenden, für welche die Erstattung oder Vergütung nach dem 31. Dezember 2000 beantragt wird. § 6 Abs. 1, § 7 Abs. 1, § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 sind auf Waren anzuwenden, für welche die Vergütung nach dem 31. Dezember 2001 beantragt wird.
 
 ## § 64f
-<!-- {"label":"§ 64f","id":"NOR40043763","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 64f","id":"NOR40051956","since":"2004-06-05","amended_by":"BGBl. I Nr. 57/2004"} -->
 
 § 64f. (1) § 3, § 6 Abs. 1 Z 1 und Z 2, § 7 Abs. 1, § 8 Abs. 1 und § 26 Abs. 3 Z 5 in der Fassung des BGBl. I Nr. 71/2003 treten mit 1. Jänner 2004 in Kraft.
 (2) Sofern nicht Abs. 3 und Abs. 4 Anwendung finden, sind § 3, § 6 Abs. 1 Z 1 und Z 2, § 7 Abs. 1, § 8 Abs. 1 und § 26 Abs. 3 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 auf Waren anzuwenden, für welche die Steuerschuld nach dem 31. Dezember 2003 entsteht.
 (3) Die Anwendung von § 3 Abs. 1 Z 1, Z 2, Z 4 und Z 7 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 setzt das Vorliegen einer Ermächtigung durch das Recht der Europäischen Gemeinschaft voraus. Sollte diese Ermächtigung bis 1. Jänner 2004 nicht vorliegen, ist § 3 Abs. 1 Z 1 lit. a auch auf die in § 3 Abs. 1 Z 1 lit. b genannten Waren, § 3 Abs. 1 Z 2 lit. a auch auf die in § 3 Abs. 1 Z 2 lit. b genannten Waren, § 3 Abs. 1 Z 4 lit. a auch auf die in § 3 Abs. 1 Z 4 lit. b sowie § 3 Abs. 1 Z 7 lit. b sublit. aa auch auf die in § 3 Abs. 1 Z 7 lit. b sublit. bb genannten Waren anzuwenden.
-(4) Liegt in den Fällen des Abs. 3 die Ermächtigung vor, sind § 3 Abs. 1 Z 1 lit. b, Z 2 lit. b, Z 4 lit. b und Z 7 lit. b sublit. bb in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 auf Mineralöle anzuwenden, für welche die Steuerschuld nach Ablauf des Kalendermonats entsteht, in dem die Ermächtigung erteilt wurde. Die Erteilung der Ermächtigung ist vom Bundesminister für Finanzen im Bundesgesetzblatt kund zu machen.
+(4) Liegt in den Fällen des Abs. 3 die Ermächtigung vor, sind § 3 Abs. 1 Z 1 lit. b, Z 2 lit. b, Z 4 lit. b und Z 7 lit. b sublit. bb in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 auf Mineralöle anzuwenden, für welche die Steuerschuld nach Ablauf des Kalendermonats entsteht, in dem die Ermächtigung erteilt wurde.
 (5) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 ist weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. Jänner 2004 entstanden ist. § 6 Abs. 1 Z 1, § 7 Abs. 1 und § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 sind weiterhin auf Waren anzuwenden, für welche die Steuerschuld in Höhe der Steuersätze von § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 entstanden ist.
+
+## § 64g
+<!-- {"label":"§ 64g","id":"NOR40051957","since":"2004-06-05","amended_by":"BGBl. I Nr. 57/2004"} -->
+
+§ 64g. § 7a tritt am 1. Jänner 2005 in Kraft.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12053747","since":"1995-01-01"} -->
