@@ -39,11 +39,11 @@ Zur Begutachtung von Filmen, die in Österreich zur Aufführung gelangen sollen,
 (5) Eine Begutachtung ist weiters zu wiederholen, wenn es der Antragsteller innerhalb von zwei Wochen nach Bekanntgabe des Begutachtungsergebnisses unter Angabe von Gründen schriftlich begehrt.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"LBG40010417","since":"1991-01-04","amended_by":"LGBl. Nr. 46/1991"} -->
+<!-- {"label":"Art. 4","id":"LBG40010418","since":"1996-02-04","amended_by":"LGBl. Nr. 16/1996"} -->
 
 **Artikel 4**
-**Geschäftstelle**
-Die Geschäfte der Kommission werden durch den Verein “Aktion Film Österreich” in Wien besorgt besorgt. Der Geschäftsstelle obliegt insbesondere die Entgegennahme der Anträge auf Begutachtung von Filmen, die Vorbereitung der Begutachtungen, die Protokollführung, die Weiterleitung der Begutachtungsergebnisse sowie der sonstige damit im Zusammenhang stehende Schriftverkehr.
+**Geschäftsstelle**
+Die Geschäfte der Kommission werden durch den Fachverband der Lichtspieltheater und Audivisionsveranstalter und en Fachverband der Audivisions- und Filmindustrie, Verband der Filmverleih- und Vertriebsgesellschaften, in Wien besorgt. Der Geschäftsstelle obliegt insbesondere die Entgegennahme der Anträge auf Begutachtung von Filmen, die Vorbereitung der Begutachtungen, die Protokollführung, die Weiterleitung der Begutachtungsergebnisse sowie der sonstige damit im Zusammenhang stehende Schriftverkehr.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"LBG12002252","since":"1978-09-19"} -->
