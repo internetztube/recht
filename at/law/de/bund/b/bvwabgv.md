@@ -99,7 +99,7 @@ legen ist ........................................... 30
 im Privatinteresse der Partei gelegen ist ........... 30
 
 ## Anl. 2/01
-<!-- {"label":"Anl. 2/01","id":"NOR12062879","since":"1990-12-08","amended_by":"BGBl. Nr. 740/1990"} -->
+<!-- {"label":"Anl. 2/01","id":"NOR12063739","since":"1992-03-21","amended_by":"BGBl. Nr. 151/1992"} -->
 
 **B. Besonderer Teil**
 **I. Paßwesen, Fremdenpolizeiwesen, Meldewesen,**
@@ -168,10 +168,14 @@ verbotes (§ 6 Abs. 2 Fremdenpolizeigesetz) ........... 150
 16. Erteilung einer Bewilligung nach § 6 Abs. 1
 Fremdenpolizeigesetz ................................. 150
 17. Erteilung
-a) einer Meldeauskunft (§ 12 Meldegesetz 1972,
-BGBl. Nr. 30/1973) ................................ 10
-b) einer Meldebestätigung (§ 13 Meldegesetz
-1972) ............................................. 20
+a) einer Meldeauskunft (§ 18 Meldegesetz 1991,
+BGBl. Nr. 9/1992) .................................. 20
+b) einer Meldebestätigung (§ 19 Meldegesetz 1991) ..... 20
+c) einer Auskunft gemäß § 20 Meldegesetz 1991
+aa) für die erste in die Auskunft aufzunehmende
+Person ......................................... 50
+bb) für jede weitere in die Auskunft aufzunehmende
+Person ......................................... 20
 18. Beurkundung eines im Ausland oder auf hoher
 See eingetretenen Personenstandsfalles
 (§ 2 Abs. 2 und 3 Personenstandsgesetz -
