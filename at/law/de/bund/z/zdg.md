@@ -241,6 +241,13 @@ ist - sofern Erfordernisse des Zivildienstes nicht entgegenstehen - auf deren An
 - 2. die Zeit, während der der Zivildienstpflichtige aus sonstigen Gründen, die er selbst vorsätzlich oder grob fahrlässig verschuldet hat, keinen Zivildienst geleistet hat. (BGBl. Nr. 496/1980, Art. II Z 17)
 (3) Der Bundesminister für Inneres hat die nach Abs. 2 nicht einrechenbaren Zeiten festzustellen.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR12064609","since":"1994-06-01","amended_by":"BGBl. Nr. 187/1994"} -->
+
+§ 16. (1) Der Bundesminister für Inneres kann mit Bescheid den ordentlichen Zivildienst eines Zivildienstleistenden um bis zu drei Wochen verlängern, wenn dieser durch wiederholte schwere Verstöße gegen seine Dienstpflichten bewirkt hat, daß nicht bloß kurzfristig die von ihm auf diesem Zivildienstplatz zu erwartende Leistung erheblich unterschritten wurde.
+(2) Eine Verlängerung des ordentlichen Zivildienstes kann mehrere Male erfolgen, sie darf jedoch insgesamt für nicht länger als drei Wochen angeordnet werden.
+(3) Von den Verfügungen nach den Abs. 1 und 2 bleibt die Anwendung des Abschnittes X unberührt.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12061632","since":"1986-12-24"} -->
 
@@ -276,17 +283,24 @@ ist - sofern Erfordernisse des Zivildienstes nicht entgegenstehen - auf deren An
 (3) Wenn im Falle des § 18 die Voraussetzungen der Z 1, 2 oder 3 vorliegen, eine geeignete andere Einrichtung aber nicht zu finden ist, hat der Bundesminister für Inneres den Dienst des Zivildienstleistenden zu unterbrechen. Für die verbleibende Dienstzeit hat sobald wie möglich eine weitere Zuweisung zu erfolgen.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR12062047","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 19a","id":"NOR12064610","since":"1994-06-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
-§ 19a. (1) Zivildienstleistende, deren Dienstunfähigkeit von dem gemäß § 19 Abs. 2 zuständigen Amtsarzt festgestellt wird, sind mit Ablauf des Tages dieser Feststellung vorzeitig aus dem Zivildienst zu entlassen.
+§ 19a. (1) Zivildienstleistende, deren Dienstunfähigkeit offenkundig ist oder vom Amtsarzt (§ 19 Abs. 2) festgestellt wird, sind vorzeitig aus dem Zivildienst zu entlassen. In dem Bescheid, in dem die Entlassung verfügt wird, ist der Tag des Eintritts der Dienstunfähigkeit festzustellen.
 (2) Als dienstunfähig gilt, wer geistig oder körperlich zu jedem Zivildienst
 - 1. dauernd oder
 - 2. vorübergehend
 unfähig ist.
-(3) Vorübergehende Dienstunfähigkeit (Abs. 2 Z 2) ist anzunehmen, wenn die Herstellung der Dienstfähigkeit innerhalb von 30 Tagen ab dem Tag der Feststellung nach Abs. 1, sofern aber der Zivildienst früher endet bis zu diesem Zeitpunkt, nicht zu erwarten ist.
+(3) Vorübergehende Dienstunfähigkeit (Abs. 2 Z 2) ist anzunehmen, wenn die Herstellung der Dienstfähigkeit innerhalb von 24 Tagen ab dem Tag der Feststellung nach Abs. 1, sofern aber der Zivildienst früher endet bis zu diesem Zeitpunkt, nicht zu erwarten ist.
 (4) Ist die angeführte Dienstunfähigkeit auf eine Gesundheitsschädigung infolge des Zivildienstes zurückzuführen, so findet Abs. 1 nur dann Anwendung, wenn der betroffene Zivildienstleistende mit seinem unverzüglichen Ausscheiden aus dem Zivildienst einverstanden ist.
 (5) Für die verbleibende Dienstzeit hat nach Wegfall des Entlassungsgrundes sobald wie möglich eine weitere Zuweisung zu erfolgen.
 (6) Zivildienstpflichtige, die aus dem Zivildienst vorzeitig entlassen worden sind, haben den Wegfall der Voraussetzungen für die vorzeitige Entlassung unverzüglich dem Bundesministerium für Inneres mitzuteilen.
+
+## § 19b
+<!-- {"label":"§ 19b","id":"NOR12064611","since":"1994-06-01","amended_by":"BGBl. Nr. 187/1994"} -->
+
+§ 19b. (1) Der Bundesminister für Inneres kann einen Zivildienstleistenden vorzeitig aus dem Zivildienst entlassen, wenn der Betroffene trotz Aufforderung zur ordnungsgemäßen Dienstleistung durch den Vorgesetzten durch sein Verhalten zu erkennen gibt, daß er nicht gewillt ist, den Zivildienst ordnungsgemäß abzuleisten.
+(2) Der Bundesminister für Inneres hat zugleich mit einer Entscheidung gemäß Abs. 1 festzustellen, für welchen Zeitraum der Betroffene zur Ableistung der verbleibenden Dienstzeit zurückgestellt wird.
+(3) Von den Verfügungen nach Abs. 1 und 2 bleibt die Anwendung des Abschnittes X unberührt.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12061637","since":"1986-12-24"} -->
@@ -345,11 +359,12 @@ Außerordentlicher Zivildienst
 (3) Außer den in den Abs. 1 und 2 geregelten Dienstfreistellungen kann Zivildienstleistenden vom Vorgesetzten in dringenden Fällen, insbesondere aus familiären oder sonstigen persönlichen Gründen, eine Dienstfreistellung im unbedingt notwendigen Ausmaß bis zu einer Woche gewährt werden; eine längere Dienstfreistellung, höchstens jedoch bis zu zwei Wochen, kann mit Zustimmung des Bundesministers für Inneres bewilligt werden.
 
 ## § 23b
-<!-- {"label":"§ 23b","id":"NOR12061643","since":"1986-12-24"} -->
+<!-- {"label":"§ 23b","id":"NOR12064614","since":"1994-06-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
 § 23b. (1) Ist ein Zivildienstleistender verhindert, seinen Dienst zu versehen, so hat er die hiefür maßgebenden Gründe sobald wie möglich seinem Vorgesetzten (§ 38 Abs. 5) oder einer hiefür von der Einrichtung beauftragten Person anzuzeigen und den Grund der Verhinderung in entsprechender Weise glaubhaft zu machen.
-(2) Im Falle der Dienstverhinderung durch Krankheit ist der Zivildienstleistende verpflichtet, sich an dem dem Beginn der Dienstverhinderung nächstfolgenden Werktag einer ärztlichen Untersuchung zu unterziehen und eine Bescheinigung über die Art und die voraussichtliche Dauer der Erkrankung der Einrichtung binnen längstens drei Tagen zu übermitteln.
-(BGBl. Nr. 459/1984, Art. II Z 12)
+(2) Im Falle der Dienstverhinderung durch Krankheit ist der Zivildienstleistende verpflichtet,
+- 1. seinem Vorgesetzten den Ort seines Aufenthaltes während der Dienstverhinderung bekanntzugeben und
+- 2. sich an dem Beginn der Dienstverhinderung nächstfolgenden Werktag einer ärztlichen Untersuchung zu unterziehen und eine Bescheinigung über die Art und die voraussichtliche Dauer der Erkrankung der Einrichtung binnen längstens drei Tagen zu übermitteln.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12061644","since":"1986-12-24"} -->
@@ -378,37 +393,19 @@ Außerordentlicher Zivildienst
 (5) Die Exekutionsordnung, RGBl. Nr. 79/1896, regelt, inwieweit Ansprüche nach diesem Bundesgesetz pfändbar sind.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR12063578","since":"1992-07-01","amended_by":"BGBl. Nr. 424/1992"} -->
+<!-- {"label":"§ 25a","id":"NOR12064615","since":"1994-06-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
-§ 25a. (1) Dem Zivildienstleistenden gebührt an Stelle der dem Wehrmann nach dem Heeresgebührengesetz 1992 - HGG 1992, BGBl. Nr. 422, zustehenden Ansprüche für Monatsgeld, Prämie im Grundwehrdienst, Unterbringung, Bekleidung und Reinigung der Bekleidung eine Pauschalvergütung (Grundvergütung und Zuschlag).
-(2) Die Grundvergütung nach Abs. 1 beträgt monatlich:
-1. Bei einem ordentlichen Zivildienst nach § 8
-Abs. 1 und § 8a Abs. 1 sowie bei einem daran
-anschließenden außerordentlichen Zivildienst
-nach § 8a Abs. 6 ............................ 3 102 S
-und
-2. bei einem außerordentlichen Zivildienst nach
-§ 21 Abs. 1 ................................. 2 922 S.
-(3) Der Zuschlag nach Abs. 1 zur
-Grundvergütung beträgt bei Einsätzen
-nach § 8a Abs. 1, § 8a Abs. 6 und § 21
-Abs. 1 monatlich ................................. 1 500 S.
-(4) Soweit der Bund oder der Rechtsträger der Einrichtung für die
-nachstehenden Leistungen sorgt, ist die Grundvergütung gemäß Abs. 2
-nach Maßgabe der §§ 27 bis 30 für jeden vollen Monat wie folgt zu
-kürzen:
-1. für die Arbeitskleidung um .................. 370 S,
-2. für die Leibwäsche um ....................... 88 S,
-3. für die Reinigung der Arbeitskleidung um .... 250 S
-und
-4. für die Reinigung der Leibwäsche um ......... 350 S.
-(5) Erstreckt sich der Anspruch nach den Abs. 2 bis 4 nur auf Bruchteile eines Monats, so steht er dem Zivildienstleistenden mit je einem Dreißigstel für jeden Kalendertag dieser Bruchteile zu. Das gilt jedoch nicht, wenn der Zivildienst bis längstens zum 5. des Monats angetreten wird, für die zwischen dem ersten und dem fünften liegenden Tage. In diesem Fall gebührt der Anspruch auch für diese Tage.
+§ 25a. (1) Dem Zivildienstleistenden gebührt eine Pauschalvergütung (Grundvergütung und Zuschlag).
+(2) Die Höhe der monatlichen Pauschalvergütung (Grundvergütung und Zuschlag) bestimmt sich nach dem Gehalt einschließlich allfälliger Teuerungszulagen eines Beamten der Dienstklasse V, Gehaltsstufe 2, des Gehaltsgesetzes 1956, BGBl. Nr. 54, und beträgt
+- 1. für die Grundvergütung bei ordentlichem oder außerordentlichem Zivildienst 9,52 vH und
+- 2. für den Zuschlag zur Grundvergütung bei Einsätzen nach § 8a Abs. 6 und § 21 7,05 vH dieses Gehaltsansatzes.
+(3) Erstreckt sich der Anspruch nach Abs. 2 nur auf Bruchteile eines Monats, so steht er dem Zivildienstleistenden für jeden Kalendertag mit je einem Dreißigstel dieser Bruchteile zu. Das gilt jedoch nicht, wenn der Zivildienst bis längstens zum 5. des Monats angetreten wird, für die zwischen dem ersten und dem fünften liegenden Tage. In diesem Fall gebührt der Anspruch auch für diese Tage.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12063483","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 26","id":"NOR12064616","since":"1994-06-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
-§ 26. (1) Die Beträge nach § 25a Abs. 2 bis 4 werden wertbeständig gehalten. Als Maß zur Berechnung der Wertbeständigkeit dient das jeweilige Gehalt einschließlich allfälliger Teuerungszulagen eines Beamten der Dienstklasse V, Gehaltsstufe 2, des Gehaltsgesetzes 1956, BGBl. Nr. 54, oder eine an seine Stelle tretende Gehaltsregelung. Änderungen auf Grund dieser Wertsicherung treten mit dem Zeitpunkt und in dem Verhältnis ein, in dem sich das vorangeführte Gehalt ändert. Sofern dabei Beträge der Pauschalvergütung (§ 25a Abs. 2 bis 4) nicht auf volle Schillingbeträge lauten, sind Bruchteile dieser Beträge auf den nächsten vollen Schillingbetrag aufzurunden.
-(2) Die jeweilige Höhe und der Zeitpunkt des Wirksamwerdens der durch die Wertsicherung nach Abs. 1 eingetretenen Änderungen sind durch Verordnung des Bundesministers für Inneres festzustellen.
+§ 26. (1) Die jeweilige Höhe und der Zeitpunkt des Wirksamwerdens einer durch die Bindung an das Gehalt eines Beamten eingetretenen Änderungen der in § 25a Abs. 2 festgelegten Vergütungen sind durch Verordnung des Bundesministers für Inneres festzustellen.
+(2) Sofern bei der Berechnung nach Abs. 1 ein Betrag nicht auf einen vollen Schillingbetrag lautet, sind Bruchteile dieses Betrages auf den nächsten vollen Schillingbetrag aufzurunden.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12063484","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
@@ -419,28 +416,26 @@ und
 (2) Dauern die täglichen Fahrten des Zivildienstleistenden nach Abs. 1 Z 1 nicht mehr als zwei Stunden, so hat der Zivildienstleistende die eigene Wohnung zu benützen. In diesem Falle gebührt ihm eine Fahrtkostenvergütung nach § 31 Abs. 1 Z 7.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12063485","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 28","id":"NOR12064617","since":"1994-06-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
 § 28. (1) Der Zivildienstleistende hat Anspruch
 auf unentgeltliche Verpflegung. Er ist verpflichtet, an dieser Verpflegung teilzunehmen, sofern nicht unter Berücksichtigung von Interessen des Zivildienstes oder von in der Person des Zivildienstpflichtigen gelegenen Gründen davon Ausnahmen zugelassen werden.
-(2) Der Rechtsträger der Einrichtung hat für die Verpflegung des Zivildienstleistenden entweder durch einen Küchenbetrieb oder durch Abschluß eines Vertrages mit einem Dritten zu sorgen.
-(3) Ist es dem Rechtsträger nicht möglich, für die Verpflegung zur Gänze oder zum Teil zu sorgen, so hat er in diesen Fällen dem Zivildienstleistenden eine Abfindung zu gewähren. Gleiches gilt, wenn dem Zivildienstleistenden die Teilnahme an der Verpflegung nicht möglich ist.
-(4) Die Höhe dieser Abfindung (Abs. 3) ist nach den durchschnittlichen Kosten der in Abs. 2 angeführten Art der Beistellung der Verpflegung zu bestimmen.
-(5) Für die Zeit des Grundlehrganges (§ 18a Abs. 4) hat der Rechtsträger, dem die Durchführung von Grundlehrgängen übertragen worden ist (§ 18a Abs. 2), gegen Vergütung der ihm erwachsenden Kosten (§ 18a Abs. 3), für die Verpflegung der Grundlehrgangsteilnehmer zu sorgen.
+(2) Der Rechtsträger der Einrichtung hat für die Verpflegung des Zivildienstleistenden durch einen Küchenbetrieb, durch Abschluß eines Vertrages mit einem Dritten oder durch Bereitstellung von Lebensmittel zu sorgen.
+(3) Ist es dem Rechtsträger nicht möglich, wegen Dienstverhinderung durch Krankheit des Zivildienstleistenden für dessen Verpflegung zur Gänze oder zum Teil zu sorgen, so hat er, sofern für die Krankheit eine amtsärztliche Bestätigung vorliegt, dem Zivildienstleistenden eine angemessene Abfindung zu gewähren.
+(4) Für die Zeit des Grundlehrganges (§ 18a Abs. 4) hat der Rechtsträger, dem die Durchführung von Grundlehrgängen übertragen worden ist (§ 18a Abs. 2), gegen Vergütung der ihm erwachsenden Kosten (§ 18a Abs. 3), für die Verpflegung der Grundlehrgangsteilnehmer zu sorgen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12063486","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 29","id":"NOR12064618","since":"1994-06-01"} -->
 
-§ 29. (1) Der Bund oder der Rechtsträger der Einrichtung hat für die Bekleidung (Arbeitskleidung und Leibwäsche) des Zivildienstleistenden zu sorgen, wenn es die Art der Dienstleistung oder die des Einsatzes erfordert. In diesen Fällen ist die in Betracht kommende Grundvergütung nach § 25a Abs. 2 um den im § 25a Abs. 4 Z 1 und/oder 2 festgesetzten Betrag zu kürzen.
+§ 29. (1) Der Bund oder der Rechtsträger der Einrichtung hat für die Bekleidung (Arbeitskleidung und Leibwäsche) des Zivildienstleistenden zu sorgen, wenn es die Art der Dienstleistung oder die des Einsatzes erfordert.
 (2) Der Bundesminister für Inneres hat über Art, Umfang und Tragdauer der nach Abs. 1 dem Zivildienstleistenden zuzuweisenden Bekleidung (Arbeitskleidung und Leibwäsche) nach Anhörung des Zivildienstrates durch Verordnung Richtlinien zu erlassen. Hiebei ist möglichst auf die nach § 3 in Betracht kommende Art der Dienstleistung sowie auf eine einfache, strapazfähige und der Jahreszeit angepaßte Bekleidung Bedacht zu nehmen.
 (3) Die Beistellung einer Schutzbekleidung für den Zivildienstleistenden richtet sich nach § 38 Abs. 4.
 (4) Der Zivildienstleistende ist verpflichtet, die ihm nach Abs. 1 zugewiesene Arbeitskleidung und die ihm nach Abs. 3 beigestellte Schutzbekleidung unter den Bedingungen des Abs. 1 zu tragen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12063487","since":"1992-06-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 30","id":"NOR12064619","since":"1994-06-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
-§ 30. (1) Der Bund oder der Rechtsträger der Einrichtung hat in den in § 29 Abs. 1 angegebenen Fällen für die Reinigung der dem Zivildienstleistenden zugewiesenen Bekleidung (Arbeitskleidung und Leibwäsche) zu sorgen.
-(2) In diesen Fällen ist die in Betracht kommende Grundvergütung nach § 25a Abs. 2 um den in § 25a Abs. 4 Z 3 und/oder 4 festgesetzten Betrag zu kürzen.
+§ 30. Der Bund oder der Rechtsträger der Einrichtung hat in den in § 29 Abs. 1 angegebenen Fällen für die Reinigung der dem Zivildienstleistenden zugewiesenen Bekleidung (Arbeitskleidung und Leibwäsche) zu sorgen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12063579","since":"1992-07-01","amended_by":"BGBl. Nr. 424/1992"} -->
@@ -468,7 +463,7 @@ auf unentgeltliche Verpflegung. Er ist verpflichtet, an dieser Verpflegung teilz
 Die Abs. 5 und 6 sind sinngemäß anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12064620","since":"1994-03-11","amended_by":"BGBl. Nr. 187/1994"} -->
+<!-- {"label":"§ 32","id":"NOR12064621","since":"1994-06-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
 § 32. (1) Die nach den §§ 25a, 27 und 31 Abs. 1 Z 1 bis 7 und Abs. 8 gebührenden Beträge sind vom Bund zu tragen. Das Bundesministerium für Inneres hat sie zu berechnen, zahlbar zu stellen, auszuzahlen und zu verrechnen. Auf Verlangen des Bundesministeriums für Inneres ist der Rechtsträger der Einrichtung verpflichtet, die Auszahlung durchzuführen.
 (2) Die Pauschalvergütung (Grundvergütung und Zuschläge) ist am Dienstantrittstag für den laufenden Monat, für die übrige Zeit jeweils am ersten jeden Monats im voraus auszuzahlen. § 49 Abs. 1 bis 3 HGG 1992 ist anzuwenden.
@@ -608,7 +603,7 @@ Beziehungen zum Bund sowie Pflichten des Vorgesetzten
 (7) Der Bundesminister für Inneres kann die Art, den Umfang und die Dauer der Belehrung und der Einschulung nach Abs. 1 Z 1 und 2 durch Verordnung näher bestimmen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12063496","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 39","id":"NOR12064624","since":"1994-06-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
 § 39. (1) Der Rechtsträger der Einrichtung ist - unbeschadet der Bestimmungen des § 65 - verpflichtet,
 - 1. unverzüglich das Bundesministerium für Inneres zu verständigen, wenn der Zivildienstleistende die ihm nach den §§ 22 und 23 obliegenden Pflichten vernachlässigt oder wenn die Voraussetzungen für eine Änderung des Zuweisungsbescheides nach den §§ 17 und 18 eintreten,
@@ -616,6 +611,7 @@ Beziehungen zum Bund sowie Pflichten des Vorgesetzten
 - 3. nach Maßgabe des § 37d Abs. 7 und 8 bei der Wahl des Vertrauensmannes (des Stellvertreters) sowie bei der Wahrnehmung der Aufgaben durch diese mitzuwirken.
 (2) Der Vorgesetzte des Zivildienstleistenden (§ 38 Abs. 5) ist verpflichtet, dem Rechtsträger entsprechende Wahrnehmungen zu melden.
 (3) Der Vorgesetzte (§ 38 Abs. 5), der eine Dienstpflichtverletzung eines ihm unterstellten Zivildienstleistenden selbst wahrnimmt oder auf Grund eines vor ihm abgelegten Geständnisses von einer solchen Kenntnis erlangt, ist den anzeigeberechtigten Organen des § 47 Abs. 1 Verwaltungsstrafgesetz 1991 - VStG, BGBl. Nr. 52, gleichgestellt.
+(4) Der Vorgesetzte ist verpflichtet, die Dienstverhinderung eines Zivildienstleistenden durch Krankheit unverzüglich jener Bezirksverwaltungsbehörde anzuzeigen, in deren Sprengel sich der Zivildienstleistende aufhält. Diese hat unverzüglich für eine Untersuchung durch einen Amtsarzt oder einen sonst von ihr beauftragten Arzt Sorge zu tragen. Die von dem Arzt erstellte Bescheinigung über die Art und die voraussichtliche Dauer der Erkrankung ist von der Behörde binnen drei Tagen der Einrichtung zu übermitteln.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12062068","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
@@ -623,14 +619,12 @@ Beziehungen zum Bund sowie Pflichten des Vorgesetzten
 § 40. Der Rechtsträger der Einrichtung hat den Organen der zuständigen Überwachungsbehörden (§ 55) Einblick in die Durchführung des Zivildienstes zu gewähren und ihnen alle erforderlichen Auskünfte kostenlos zu erteilen, die es der Behörde ermöglichen, die Einhaltung der dem Zivildienstleistenden und dem Rechtsträger der Einrichtung obliegenden Pflichten (§§ 22, 23, 23a, 23b, 38 und 39) zu überwachen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12063498","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 41","id":"NOR12064625","since":"1994-06-01","amended_by":"BGBl. Nr. 187/1994"} -->
 
 § 41. (1) Der Rechtsträger der Einrichtung hat dem Bund eine angemessene Vergütung zu leisten. Hiebei ist insbesondere der Wert zu berücksichtigen, den die Dienstleistung für den Rechtsträger hat.
 (2) Der Bund hat folgenden Rechtsträgern die Kosten zu ersetzen, die diesen durch nachstehend angeführte Leistungen erwachsen:
-- 1. Den Rechtsträgern nach § 4 Abs. 1
-  - a) für Leistungen nach § 27 Abs. 1, § 29 Abs. 1, § 30 Abs. 1, § 37c Abs. 3 lit. d sowie § 38 Abs. 1 Z 1 und 2 und
-  - b) für Leistungen nach § 28 Abs. 2 und 3, wobei sich bei dieser Vergütung die Höhe nach den durchschnittlichen Kosten der in § 28 Abs. 2 angeführten Art der Beistellung der Verpflegung richtet und
-- 2. den Rechtsträgern nach § 18a Abs. 2 für Leistungen nach § 18a Abs. 3.
+- 1. Den Rechtsträgern nach § 4 Abs. 1 für Leistungen nach § 27 Abs. 1, § 28 Abs. 2 und 3, § 29 Abs. 1, § 30, § 37c Abs. 3 lit. d und § 38 Abs. 1 Z 1 und 2 sowie
+- 2. den Rechtsträgern nach § 18a Abs. 2 für Leistungen nach § 18a Abs. 3 und § 28 Abs. 2 und 4.
 (3) Der Bund hat mit den anderen Rechtsträgern über die sich aus den Abs. 1 und 2 ergebenden gegenseitigen finanziellen Beziehungen Verträge nach bürgerlichem Recht abzuschließen. Die Vereinbarung von Pauschalbeträgen ist zulässig.
 (4) Die Höhe der Vergütung nach Abs. 1 ist auf jeden Fall vor der Zuweisung des Zivildienstpflichtigen zu vereinbaren.
 (5) Der Bundesminister für Inneres kann durch Verordnung Grundsätze festlegen, nach denen bei der Bestimmung der Höhe der Vergütungen nach den Abs. 1 und 2 sowie bei der Pauschalierung nach Abs. 3 vorzugehen ist. Diese Verordnung hat insbesondere zu enthalten:
