@@ -499,18 +499,18 @@ Besondere Eingliederungsbeihilfe
 (2) Der Verwaltungsrat hat über Vorschlag des Vorstandes Grundsätze hinsichtlich der näheren Voraussetzungen sowie der Art, Höhe und Dauer der Besonderen Eingliederungsbeihilfen festzulegen. Die Richtlinien bedürfen der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12108634","since":"1994-07-01"} -->
+<!-- {"label":"§ 35","id":"NOR40043992","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 2. ABSCHNITT
 Besondere Vorschriften für Beihilfen zur Deckung
 des Lebensunterhaltes
 Zweck und Leistungsumfang
 § 35. (1) Ist Zweck der Beihilfe die Sicherung des Lebensunterhaltes während einer beruflichen Aus- oder Weiterbildung oder der Vorbereitung auf eine Arbeitsaufnahme (§ 34 Abs. 2 Z 2), kann eine Beihilfe in Form wiederkehrender Zahlungen zuerkannt werden (Beihilfe zur Deckung des Lebensunterhaltes).
-(2) Personen, die eine Beihilfe zur Deckung des Lebensunterhaltes beziehen, sind in der Arbeitslosen-, Kranken-, Unfall- und Pensionsversicherung pflichtversichert. Für diese Versicherungen gelten die Vorschriften des Arbeitslosenversicherungsgesetzes 1977 und des Allgemeinen Sozialversicherungsgesetzes über die gesetzliche Kranken-, Unfall- und Pensionsversicherung für Pflichtversicherte.
-(3) Der Beitrag zur Arbeitslosen-, Kranken-, Unfall- und Pensionsversicherung für nach Abs. 2 Versicherte ist mit dem Hundertsatz der Allgemeinen Beitragsgrundlage zu bemessen, wie er jeweils für Dienstnehmer festgesetzt ist, die der Pensionsversicherung der Arbeiter zugehören.
+(2) Personen, die eine Beihilfe zur Deckung des Lebensunterhaltes beziehen, sind in der Kranken-, Unfall- und Pensionsversicherung pflichtversichert. Für diese Versicherungen gelten die Vorschriften des Allgemeinen Sozialversicherungsgesetzes über die gesetzliche Kranken-, Unfall- und Pensionsversicherung für Pflichtversicherte.
+(3) Der Beitrag zur Kranken-, Unfall- und Pensionsversicherung für nach Abs. 2 Versicherte ist mit dem Hundertsatz der Allgemeinen Beitragsgrundlage zu bemessen, wie er jeweils für Dienstnehmer festgesetzt ist, die der Pensionsversicherung der Arbeiter zugehören.
 (4) Als allgemeine Beitragsgrundlage für nach Abs. 2 Versicherte gilt für die Krankenversicherung der doppelte Betrag und für die übrige Pflichtversicherung der einfache Betrag der Beihilfe.
 (5) Die Beiträge zur Pflichtversicherung von Beihilfenbeziehern gemäß Abs. 2 sind vom Arbeitsmarktservice zu tragen.
-(6) Meldungen, die nach den Vorschriften der gesetzlichen Krankenversicherung dem Dienstgeber obliegen, hat das Arbeitsmarktservice zu erstatten. Der Bundesminister für Arbeit und Soziales kann durch Verordnung Bestimmungen über die Vereinfachung des Meldewesens und über die Art der Entrichtung der Beiträge zur Arbeitslosen-, Kranken-, Unfall- und Pensionsversicherung erlassen.
+(6) Meldungen, die nach den Vorschriften der gesetzlichen Krankenversicherung dem Dienstgeber obliegen, hat das Arbeitsmarktservice zu erstatten. Der Bundesminister für Arbeit und Soziales kann durch Verordnung Bestimmungen über die Vereinfachung des Meldewesens und über die Art der Entrichtung der Beiträge zur Kranken-, Unfall- und Pensionsversicherung erlassen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12108635","since":"1994-07-01"} -->
@@ -912,7 +912,7 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 - 1. Satz, § 62 Abs. 1, 2 und 3 und § 70 der Bundesminister für Finanzen, hinsichtlich § 61 Abs. 2, § 62 Abs. 4 und § 66 Abs. 2 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich § 61 Abs. 1, soweit es Gerichts- und Justizverwaltungsabgaben betrifft, und § 62 Abs. 5 der Bundesminister für Justiz, hinsichtlich § 61 Abs. 1, soweit es Bundesverwaltungsabgaben betrifft, und § 65 der Bundeskanzler, hinsichtlich § 40 Abs. 2, § 43 Abs. 4, 5 und 6, § 44 Abs. 2, § 45 Abs. 2, § 47 Abs. 2 und 3 und § 48 Abs. 2 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40013478","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 78","id":"NOR40043995","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 5 Abs. 4, 7 Abs. 4 Z 5 und 6, 13 Abs. 1, 15 Abs. 2, 20 Abs. 2, 54 Abs. 3 und 4, 62 Abs. 2 bis 4, 69 und 75 am 1. Juli 1994 in Kraft.
@@ -927,6 +927,7 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 (10) Die §§ 37a und 37b in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit 1. Jänner 2000 in Kraft (Anm.: In der Aufzählung fehlt die Umbenennung des 3. Abschnittes.).
 (11) § 37a Abs. 1 Z 1 und § 37b Abs. 2 Z 3 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2000 treten mit 1. Jänner 2000 in Kraft.
 (12) Die §§ 48 Abs. 1 Z 1, 50 und 51 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
+(13) § 35 Abs. 2, 3 und 6, § 38a und § 38b samt Überschriften sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Jänner 2004 in Kraft.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12116497","since":"1999-08-20","amended_by":"BGBl. I Nr. 179/1999"} -->
