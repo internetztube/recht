@@ -27,6 +27,11 @@ language_status: "official"
 
 § 3. Wer, um das Zustandekommen, die Verbreitung oder die zwangsweise Durchführung einer der in dem §. 2 bezeichneten Verabredungen zu bewirken, Arbeitgeber oder Arbeitnehmer an der Ausführung ihres freien Entschlusses, Arbeit zu geben oder zu nehmen, durch Mittel der Einschüchterung oder Gewalt hindert oder zu hindern versucht, ist, sofern seine Handlung nicht unter eine strengere Bestimmung des Strafgesetzes fällt, einer Uebertretung schuldig und von dem Gerichte mit Arrest von acht Tagen bis zu drei Monaten zu bestrafen.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12019838","since":"1973-01-01"} -->
+
+§ 4. Die in den §§. 2 und 3 enthaltenen Bestimmungen finden auch auf Verabredungen von Gewerbsleuten zu dem Zwecke, um den Preis einer Waare zum Nachtheile des Publikums zu erhöhen, Anwendung.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12019839","since":"1870-04-09"} -->
 
