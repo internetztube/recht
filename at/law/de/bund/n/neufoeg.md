@@ -62,23 +62,25 @@ language_status: "official"
 § 5. Wird der neugegründete Betrieb im Sinne des § 2 Z 5 erweitert, so entfällt nachträglich (rückwirkend) der Eintritt der Wirkungen des § 1. Der Betriebsinhaber ist verpflichtet, diesen Umstand allen vom Wegfall der Wirkungen betroffenen Behörden unverzüglich mitzuteilen.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40029950","since":"2002-04-27","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 5a","id":"NOR40034632","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
 
 **Betriebsübertragung**
 § 5a. (1) Eine Betriebsübertragung liegt vor, wenn
 - 1. bloß ein Wechsel in der Person des die Betriebsführung beherrschenden Betriebsinhabers in Bezug auf einen bereits vorhandenen Betrieb (Teilbetrieb) durch eine entgeltliche oder unentgeltliche Übertragung des Betriebes (Teilbetrieb) erfolgt (§ 2 Z 4) und
 - 2. die nach der Übertragung die Betriebsführung beherrschende Person (Betriebsinhaber) sich bisher nicht in vergleichbarer Art beherrschend betrieblich betätigt hat.
 (2) Für Betriebsübertragungen gilt Folgendes:
-- 1. Die Bestimmungen des § 1 Z 1 und Z 3 bis 5 sowie der §§ 3, 4, 5 und 7 sind sinngemäß anzuwenden.
-- 2. Die Grunderwerbsteuer von steuerbaren Vorgängen, die mit einer Betriebsübertragung im Sinne der Z 1 und 2 in unmittelbarem Zusammenhang stehen, wird nicht erhoben, soweit der für die Berechnung der Steuer maßgebende Wert 75 000 Euro nicht übersteigt.
+- 1. Die Bestimmungen des § 1 Z 1 und Z 3 bis 5 sowie der §§ 3, 4 und 7 sind sinngemäß anzuwenden.
+- 2. Die Grunderwerbsteuer von steuerbaren Vorgängen, die mit einer Betriebsübertragung im Sinne des Abs. 1 in unmittelbarem Zusammenhang stehen, wird nicht erhoben, soweit der für die Steuerberechnung maßgebende Wert 75 000 Euro nicht übersteigt.
+- 3. Der Eintritt der Wirkungen der Z 2 sowie des § 1 Z 1 und Z 3 bis 5 entfällt nachträglich (rückwirkend), wenn der Betriebsinhaber innerhalb von fünf Jahren nach der Übergabe den übernommenen Betrieb oder wesentliche Grundlagen davon entgeltlich oder unentgeltlich überträgt, betriebsfremden Zwecken zuführt oder wenn der Betrieb aufgegeben wird. Der Betriebsinhaber ist verpflichtet, diesen Umstand allen vom Wegfall der Wirkungen betroffenen Behörden unverzüglich mitzuteilen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40029951","since":"2002-04-27","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 6","id":"NOR40034633","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
 
-Zeitlicher Anwendungsbereich
-§ 6. Dieses Bundesgesetz ist anzuwenden auf
+**Zeitlicher Anwendungsbereich**
+§ 6. (1) Dieses Bundesgesetz ist anzuwenden auf
 - 1. Neugründungen, die nach dem 1. Mai 1999 erfolgen;
 - 2. Betriebsübertragungen, die nach dem 31. Dezember 2001 erfolgen.
+(2) § 5a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2002 ist auf Betriebsübertragungen nach dem 31. Dezember 2001 anzuwenden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12057932","since":"1999-07-15"} -->
