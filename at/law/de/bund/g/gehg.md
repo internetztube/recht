@@ -593,7 +593,7 @@ Sachleistungen
 (3) und (4) (Anm.: Aufgehoben durch BGBl. Nr. 387/1986 Art. I Z 3)
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR12116717","since":"1997-04-01","amended_by":"BGBl. I Nr. 6/1999"} -->
+<!-- {"label":"§ 24a","id":"NOR12116718","since":"1998-04-01","amended_by":"BGBl. I Nr. 6/1999"} -->
 
 Vergütung für Dienst- und Naturalwohnungen
 § 24a. (1) Der Beamte hat für eine Wohnung oder eine sonstige Räumlichkeit, die ihm nach § 80 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen überlassen oder zugewiesen worden ist, eine monatliche Vergütung zu leisten. Die Vergütung besteht aus der Grundvergütung und den auf die Wohnung oder die sonstige Räumlichkeit entfallenden Anteilen an den Betriebskosten und den öffentlichen Abgaben sowie an den Nebenkosten.
@@ -3124,6 +3124,48 @@ Haushaltszulage und Kinderzulage
 
 Berücksichtigung von Karenzurlauben für die Vorrückung
 § 112b. Auf Karenzurlaube, die vor dem 1. Mai 1995 angetreten worden sind, ist § 10 in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden.
+
+## § 112c
+<!-- {"label":"§ 112c","id":"NOR12114596","since":"1998-04-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+
+Vergütung für Dienst- und Naturalwohnungen
+§ 112c. (1) Grundvergütungen, die vor dem 1. Jänner 1987 für Dienst- oder Naturalwohnungen (nicht jedoch für die im § 24b Abs. 6 genannten Dienstwohnungen) mit rechtskräftigem Bescheid festgelegt worden sind, bleiben unverändert.
+(2) Ist für eine Dienst- oder Naturalwohnung, die dem Beamten vor dem 1. Jänner 1987 überlassen oder zugewiesen worden ist, die Grundvergütung bis zum 1. Jänner 1987 noch nicht mit rechtskräftigem Bescheid festgesetzt worden, so ist die Grundvergütung nach den Bemessungsgrundlagen festzusetzen, die am Tage der Überlassung oder Zuweisung der Dienst- oder Naturalwohnung maßgebend gewesen sind.
+(3) Die Höhe der nach Abs. 1 oder 2 ermittelten oder festgesetzten Grundvergütung bildet zum Stichtag 1. Jänner 1987 für die Zeit
+- 1. vom 1. Jänner 1987 bis zum 31. März 1998 die Basis für die im § 24a Abs. 4 und
+- 2. vom 1. April 1998 bis zum 30. Juni 1998 die Basis für die im § 24a Abs. 4 und 4a und
+- 3. ab dem 1. Juli 1998 die Basis für die im § 24a Abs. 5 und 6
+vorgesehene Wertsicherung.
+
+## § 112d
+<!-- {"label":"§ 112d","id":"NOR12114598","since":"1998-04-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+
+§ 112d. Solange es militärische Rücksichten erfordern, ist bei vom Bund gemieteten Wohnungen abweichend vom § 24a Abs. 2 Z 1 und Abs. 4 als Bemessungsgrundlage für die Grundvergütung der gemittelte Wert jener Hauptmietzinse heranzuziehen, die der Bund jeweils bei Neuvermietung von im Eigentum des Bundes stehenden Wohnungen erster und zweiter Qualität üblicherweise erhalten würde.
+
+## § 112e
+<!-- {"label":"§ 112e","id":"NOR12114600","since":"1998-04-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+
+§ 112e. (1) Für eine im Ausland gelegene Dienstwohnung oder sonstige Räumlichkeit, die einem bei einer österreichischen Dienststelle im Ausland verwendeten Beamten überlassen oder zugewiesen worden ist, sind die Grundvergütung, die Anteile an den Betriebskosten und an den öffentlichen Abgaben sowie an den Nebenkosten nach Maßgabe der folgenden Absätze festzusetzen.
+(2) Die Bemessungsgrundlage für die Grundvergütung ist abweichend vom § 24a Abs. 2 und 4 jener Betrag, der sich aus
+- 1. dem Wert, den der Bund jeweils bei Neuvermietung einer Wohnung erster Qualität mit einer bestimmten Wohnnutzfläche im Inland üblicherweise erhalten würde, und
+- 2. nach einer Bemessung dieses Wertes unter sinngemäßer Anwendung des § 21 Abs. 2
+ergibt.
+(3) Die Wohnnutzfläche gemäß Abs. 2 wird für
+- 1. Leiter einer Dienststelle mit 120 m2,
+- 2. zugeteiltes diplomatisches und konsularisches Personal mit 90 m2,
+- 3. technisches und administratives Personal mit 60 m2 und
+- 4. Hilfspersonal mit 40 m2
+bestimmt.
+(4) Die auf die Wohnung oder die sonstige Räumlichkeit entfallenden Anteile an den Betriebskosten, den öffentlichen Abgaben sowie an den Nebenkosten sind gemäß § 24b Abs. 5 und nach einer Bemessung nach Abs. 2 Z 2 in monatlichen Pauschalbeträgen festzusetzen.
+(5) Das Benützungsentgelt gemäß § 24a Abs. 5 ist ebenfalls erst nach einer Bemessung nach Abs. 2 Z 2 vorzuschreiben.
+
+## § 112g
+<!-- {"label":"§ 112g","id":"NOR12114603","since":"1998-04-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+
+§ 112g. Für die Zeit vom 1. April 1998 bis zum 31. März 2005 sind die §§ 24a und 112d auf Beamte des Dienststandes mit folgenden Abweichungen anzuwenden:
+- 1. Für einen Beamten, dessen Monatsbezug höchstens 80 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung ausmacht, darf die Grundvergütung für die Dienst- oder Naturalwohnung 20 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung nicht übersteigen.
+- 2. Für einen Beamten, dessen Monatsbezug mehr als 80 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung, aber höchstens 90 vH dieses Gehaltes ausmacht, darf die Grundvergütung für die Dienst- oder Naturalwohnung 22,5 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung nicht übersteigen.
+- 3. Für einen Beamten, dessen Monatsbezug mehr als 90 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung, aber höchstens 100 vH dieses Gehaltes ausmacht, darf die Grundvergütung für die Dienst- oder Naturalwohnung 25 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung nicht übersteigen.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR40031185","since":"1995-05-01","amended_by":"BGBl. I Nr. 87/2002"} -->
