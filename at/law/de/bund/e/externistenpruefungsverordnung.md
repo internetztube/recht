@@ -125,6 +125,11 @@ Beurteilung der Leistungen bei den Externistenprüfungen
 
 § 23. Bis zum Inkrafttreten der 11. Schulorganisationsgesetz-Novelle, BGBl. Nr. 327/1988, ist unter dem Begriff Wirtschaftskundliches Realgymnasium auch das Wirtschaftskundliche Gymnasium für Mädchen zu verstehen.
 
+## § 24
+<!-- {"label":"§ 24","id":"NOR12120575","since":"1992-10-10"} -->
+
+§ 24. Externistenprüfungen, für die die Zulassung vor dem 1. September 1992 erfolgt ist, können auch nach den Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 643/1992 fortgesetzt werden.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12120576","since":"1989-03-17","amended_by":"BGBl. Nr. 130/1989"} -->
 
