@@ -111,8 +111,8 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 <!-- {"label":"§ 4","id":"NOR40103811","since":"2005-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 **Ruhegenussberechnungsgrundlage**
-§ 4. Die Ruhegenussberechnungsgrundlage ist wie folgt zu ermitteln:
-- 1. Für jeden Beitragsmonat - das ist jeder Monat der ruhegenussfähigen Beamtendienstzeit, für den ein Pensionsbeitrag geleistet wurde - ist die Beitragsgrundlage zu ermitteln. Diese besteht aus den für die Bemessung des Pensionsbeitrages relevanten Bestandteilen des Monatsentgeltes (= Gehalt sowie allfällige ruhegenussfähige Zulagen). Sonderzahlungen und der Nebengebührendurchschnittssatz bleiben dabei außer Betracht. Ebenfalls bleiben Zeiten außer Betracht, die zwar zur ruhegenussfähigen Gesamtdienstzeit zählen, für die jedoch kein Pensionsbeitrag - wenn auch allenfalls ein besonderer Pensionsbeitrag - geleistet wurde, und zwar
+§ 4. (1) Die Ruhegenussberechnungsgrundlage ist wie folgt zu ermitteln:
+- 1. Für jeden Beitragsmonat das ist jeder Monat der ruhegenussfähigen Beamtendienstzeit, für den ein Pensionsbeitrag geleistet wurde ist die Beitragsgrundlage zu ermitteln. Diese besteht aus den für die Bemessung des Pensionsbeitrages relevanten Bestandteilen des Monatsentgeltes (= Gehalt sowie allfällige ruhegenussfähige Zulagen). Sonderzahlungen und der Nebengebührendurchschnittssatz bleiben dabei außer Betracht. Ebenfalls bleiben Zeiten außer Betracht, die zwar zur ruhegenussfähigen Gesamtdienstzeit zählen, für die jedoch kein Pensionsbeitrag wenn auch allenfalls ein besonderer Pensionsbeitrag geleistet wurde, und zwar
   - a) angerechnete Ruhegenussvordienstzeiten,
   - b) angerechnete Ruhestandszeiten und
   - c) zugerechnete Zeiträume.
@@ -121,6 +121,8 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 - 4. Zeiten der Kindererziehung gemäß § 25a Abs. 3 und 7 des Pensionsgesetzes 1965 (PG 1965), BGBl. Nr. 340, verringern die Anzahl der zur Ermittlung der Ruhegenussberechnungsgrundlage heranzuziehenden Beitragsmonate um höchstens 36 pro Kind, wobei sich überlagernde Zeiten der Kindererziehung abweichend von § 25a Abs. 3 zweiter Satz PG 1965 für jedes Kind gesondert zählen. Die Anzahl von 180 Beitragsmonaten darf dadurch nicht unterschritten werden.
 - 5. Zeiten einer Dienstfreistellung auf Grund einer Familienhospizkarenz verringern die zur Ermittlung der Ruhegenussberechnungsgrundlage heranzuziehenden Beitragsmonate um die Anzahl der vollen Monate der Dienstfreistellung. Die Anzahl von 180 Beitragsmonaten darf dadurch nicht unterschritten werden.
 - 6. Liegen weniger als die nach Z 3 bis 5, allenfalls in Verbindung mit § 53a Abs. 2, jeweils zu berücksichtigenden Beitragsmonate vor, so ist die Ruhegenussberechnungsgrundlage die Summe aller vorhandenen Beitragsgrundlagen, geteilt durch die Anzahl der vorhandenen Beitragsmonate.
+(2) Die Beitragsgrundlage für die Zeit einer gänzlichen Freistellung gegen Entfall des Arbeitsentgelts im Rahmen einer Familienhospizkarenz im Sinne des § 29 des Arbeitslosenversicherungsgesetzes 1977 (AlVG), BGBl. Nr. 609, beträgt für jeden vollen Kalendermonat der Freistellung 1 350 Euro und für jeden restlichen Tag der Freistellung den verhältnismäßigen Teil hievon. Die Beitragsgrundlage für die restlichen Tage ist zur Beitragsgrundlage nach Abs. 1 Z 1 zu addieren. Die Beitragsgrundlage für Kalendermonate, in denen die Normalarbeitszeit gemäß § 29 AlVG herabgesetzt ist, beträgt mindestens 1 350 Euro, wenn die Herabsetzung mehr als die Hälfte der Tage eines Kalendermonats umfasst.
+(3) An die Stelle des in Abs. 2 angeführten Betrages von 1 350 Euro tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2006, der unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl vervielfachte Betrag.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40058610","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
