@@ -88,6 +88,12 @@ Verpflichtende Bekanntmachung und Registereintragung
 Zuständigkeit für Sicherungsmaßnahmen
 § 9. Für Sicherungsmaßnahmen nach Art. 38 der EU-Insolvenzverordnung ist das in § 63 KO bezeichnete Gericht zuständig.
 
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR12039548","since":"2002-12-31","amended_by":"BGBl. I Nr. 114/1997"} -->
+
+Vorabentscheidungsersuchen
+§ 9a. Einem Vorabentscheidungsersuchen des Obersten Gerichtshofs, des Verfassungsgerichtshofs, des Verwaltungsgerichtshofs oder eines Rechtsmittelgerichts kommt keine aufschiebende Wirkung zu.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12039549","since":"1997-10-01"} -->
 
