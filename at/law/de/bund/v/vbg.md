@@ -2064,7 +2064,9 @@ Ausbildungsphase
 auf die Zeit der Ausbildungsphase angerechnet werden, soweit sie für die Verwendung des Vertragsbediensteten von besonderer Bedeutung und dazu geeignet sind, die erforderliche Ausbildungszeit ganz oder teilweise zu ersetzen.
 (4) In der Ausbildungsphase sind Vertragsbedienstete - ausgenommen Ersatzkräfte - nicht zu Vertretungstätigkeiten heranzuziehen, solange nicht zwingende Gründe eine Ausnahme erfordern. Probeweise Verwendungen auf wechselnden Arbeitsplätzen gelten nicht als eine Vertretungstätigkeit.
 (5) Der Ablauf der Ausbildungsphase wird gehemmt, solange der Vertragsbedienstete eine für seine gegenwärtige Verwendung vorgeschriebene Grundausbildung noch nicht erfolgreich absolviert hat. Dies gilt nicht hinsichtlich der im § 21 der Verordnung über die Grundausbildung für die Verwendungsgruppe A, BGBl. Nr. 468/1980, für die Verwendung im Rechnungshof vorgesehenen zusätzlichen Ausbildung.
-(6) Die Abs. 1 bis 5 sind auf Vertragsbedienstete, die im Wege eines Ausschreibungsverfahrens mit einer Leitungsfunktion betraut sind, nicht anzuwenden.
+(6) Die Abs. 1 bis 5 sind nicht anzuwenden auf
+- 1. Vertragsbedienstete, die im Wege eines Ausschreibungsverfahrens mit einer Leitungsfunktion betraut sind, oder
+- 2. Vertragsbedienstete während ihrer Verwendung im Kabinett eines Bundesministers oder im Büro eines Staatssekretärs oder im Büro eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes angeführten obersten Organs des Bundes.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12117498","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -2425,7 +2427,7 @@ gilt § 4a Abs. 4 mit der Maßgabe, daß Zeiten, die vor dem Beginn des Jahres 1
 (5) Auf Vertragsbedienstete, die
 - 1. vor dem 1. Mai 1995 in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft eingetreten und
 - 2. seither ohne Unterbrechung in einem Dienstverhältnis oder in mehreren Dienstverhältnissen zu einer inländischen Gebietskörperschaft oder zu inländischen Gebietskörperschaften gestanden
-sind, sind die Regelungen des § 26 über die Berücksichtigung sonstiger Zeiten in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden.
+sind, sind die Regelungen des § 26 über die Berücksichtigung sonstiger Zeiten in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden. Ausschließlich durch arbeitsfreie Tage bewirkte Unterbrechungen gelten nicht als Unterbrechung im Sinne der Z 2.
 (6) Für die Anwendung des Abs. 5 sind folgende Beschäftigungs- und Ausbildungsverhältnisse zum Bund einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gleichgestellt:
 - 1. Wehrdienst als Zeitsoldat nach § 32 des Wehrgesetzes 1990,
 - 2. Teilnahme an der Eignungsausbildung nach § 2b des Vertragsbedienstetengesetzes 1948,
