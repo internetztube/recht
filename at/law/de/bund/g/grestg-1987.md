@@ -43,11 +43,11 @@ language_status: "official"
 (3) Bezieht sich ein Rechtsvorgang auf mehrere Grundstücke, die zu einer wirtschaftlichen Einheit gehören, so werden diese Grundstücke als ein Grundstück behandelt. Bezieht sich ein Rechtsvorgang auf einen oder mehrere Teile eines Grundstückes, so werden diese Teile als ein Grundstück behandelt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12049299","since":"1987-07-17"} -->
+<!-- {"label":"§ 3","id":"NOR40019037","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 **Ausnahmen von der Besteuerung**
 § 3. (1) Von der Besteuerung sind ausgenommen:
-- 1. der Erwerb eines Grundstückes, wenn der für die Berechnung der Steuer maßgebende Wert 15 000 S nicht übersteigt,
+- 1. der Erwerb eines Grundstückes, wenn der für die Berechnung der Steuer maßgebende Wert 1 100 Euro nicht übersteigt,
 - 2. der Grundstückserwerb von Todes wegen und Grundstücksschenkungen unter Lebenden im Sinne des Erbschafts- und Schenkungssteuergesetzes 1955, BGBl. Nr. 141, in der jeweils geltenden Fassung. Schenkungen unter einer Auflage sowie Rechtsgeschäfte unter Lebenden, die teils entgeltlich und teils unentgeltlich sind, sind nur insoweit von der Besteuerung ausgenommen, als der Wert des Grundstückes den Wert der Auflage oder der Gegenleistung übersteigt,
 - 3. der Erwerb eines zum Nachlaß gehörigen Grundstückes durch Miterben zur Teilung des Nachlasses,
 - 4. der Erwerb eines Grundstückes im Wege eines Zusammenlegungsverfahrens im Sinne des I. Hauptstückes,
@@ -212,7 +212,7 @@ Nichtfestsetzung oder Abänderung der Steuer
 (5) Anträge nach Abs. 1 bis 4 sind bis zum Ablauf des fünften Kalenderjahres zu stellen, das auf das Jahr folgt, in dem das den Anspruch auf Nichtfestsetzung oder Abänderung der Steuer begründende Ereignis eingetreten ist. Die Frist endet keinesfalls jedoch vor Ablauf eines Jahres nach Wirksamwerden der Festsetzung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40013795","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 18","id":"NOR40019047","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 Übergangsbestimmungen und Aufhebung
 bisheriger Rechtsvorschriften
@@ -221,6 +221,7 @@ bisheriger Rechtsvorschriften
 (2a) Die §§ 11 Abs. 1, 13 Abs. 1 und 14 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 28/1999, sind auf Erwerbsvorgänge anzuwenden, für die die Selbstberechnung nach dem 30. Juni 1999 erfolgt.
 (2b) § 11 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 ist auf Erwerbsvorgänge anzuwenden, die nach dem 31. Dezember 1999 verwirklicht werden.
 (2c) § 6 Abs. 1, Abs. 2 erster Satz und Abs. 3 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 ist auf Erwerbsvorgänge anzuwenden, die nach dem 31. Dezember 2000 verwirklicht werden.
+(2c) § 3 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2001 ist auf Erwerbsvorgänge anzuwenden, die nach dem 31. Dezember 2001 verwirklicht werden.
 (3) Wird in anderen bundesgesetzlichen Vorschriften auf Bestimmungen des Grunderwerbsteuergesetzes 1955, BGBl. Nr. 140, zuletzt geändert durch die Kundmachung BGBl. Nr. 175/1987, verwiesen, bezieht sich diese Verweisung bei Erwerbsvorgängen, die nach dem 30. Juni 1987 verwirklicht werden, auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
 (4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
