@@ -114,9 +114,3 @@ Das Grundbuchsgericht hat über alle Baurechtseinlagen ein alphabetisches Verzei
 | Eingelangt am 26. Juli 1912, T. Z. 8427. |
 | 1 | Auf Grund des Baurechtsvertrages vom 30. Juni 1912 wird die Verbindlichkeit zur Zahlung eines jährlichen Bauzinses von hundert Kronen, |
 | 2 | zur Herstellung von Kleinwohnungen im Sinne des § 6 des Gesetzes vom 22. Dezember 1910, R. G. Bl. Nr. 242, als Reallast zugunsten der Gemeinde Wien einverleibt. |
-
-## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12023205","since":"1912-07-27"} -->
-
-**Beilage 3.**
-(Anm.: gegenstandslos infolge Aufhebung des § 12)
