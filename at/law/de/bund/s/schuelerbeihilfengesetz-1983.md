@@ -27,12 +27,13 @@ Die Erlassung und Aufhebung von Vorschriften, wie sie in diesem Bundesgesetz ent
 Sonstige Bezüge gemäß § 67 Abs. 1 EStG 1972 in der Höhe bis zu 8 500 S sowie steuerfreie Zulagen und Zuschläge gemäß § 68 EStG 1972 gelten nicht als Einkünfte im Sinne dieses Bundesgesetzes.
 
 ## Art. 2 § 1
-<!-- {"label":"Art. 2 § 1","id":"NOR12126116","since":"1995-09-01","amended_by":"BGBl. Nr. 853/1995"} -->
+<!-- {"label":"Art. 2 § 1","id":"NOR12126997","since":"1997-03-01","amended_by":"BGBl. I Nr. 34/1997"} -->
 
 **ARTIKEL II**
 **Anspruchsberechtigte und Arten der Beihilfen**
 §1. (1) Österreichische Staatsbürger, die nach erfolgreichem Abschluß der 8. Schulstufe in der 9. Schulstufe einen Polytechnischen Lehrgang, eine mittlere Schule oder eine höhere Schule als ordentliche Schüler besuchen, haben nach Maßgabe dieses Bundesgesetzes Anspruch auf Heimbeihilfen (einschließlich der Fahrtkostenbeihilfe).
 (2) Österreichische Staatsbürger, die eine mittlere oder höhere Schule ab der 10. Schulstufe oder eine Schule für Berufstätige als ordentliche Schüler oder eine Schule für den medizinisch-technischen Fachdienst oder eine Bundeshebammenlehranstalt besuchen, haben nach Maßgabe dieses Bundesgesetzes Anspruch auf Schulbeihilfen und Heimbeihilfen (einschließlich Fahrtkostenbeihilfen).
+(2a) An Schulen für Berufstätige entspricht ein Semester einer Schulstufe im Sinne dieses Bundesgesetzes.
 (3) Die Gewährung von Beihilfen berührt den Anspruch auf Unterhalt weder dem Grunde noch der Höhe nach.
 (4) Als Polytechnische Lehrgänge, mittlere Schulen und höhere Schulen im Sinne dieses Bundesgesetzes gelten die entsprechenden öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen einer im Schulorganisationsgesetz, BGBl. Nr.242/1962, oder im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr.175/1966, geregelten Schulart einschließlich der Sonderformen der höheren Schulen sowie die Forstfachschulen im Sinne des Forstgesetzes1975, BGBl. Nr.440. Ferner gelten als Schulen im Sinne dieses Bundesgesetzes die öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Sonderformen der mittleren Schulen im Sinne des Schulorganisationsgesetzes, die öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten land- und forstwirtschaftlichen Fachschulen im Sinne des Art.14a Abs.2 lit.c des Bundes-Verfassungsgesetzes in der Fassung von 1929 und des Bundesgesetzes betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen, BGBl. Nr.320/1975, die öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen im Sinne des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern, BGBl. Nr.140/1974, sowie die den mittleren und höheren Schulen vergleichbaren mit dem Öffentlichkeitsrecht ausgestatteten Privatschulen mit Organisationsstatut (§14 Abs.2 des Privatschulgesetzes, BGBl. Nr.224/1962), jeweils unter der Voraussetzung, daß sie entweder in einem Unterrichtsjahr mindestens acht Monate mit mindestens 30 Wochenstunden oder in mehreren Unterrichtsjahren insgesamt mindestens 1 200 Unterrichtsstunden, hievon in jedem vollen Unterrichtsjahr jedoch mindestens 500 Unterrichtsstunden, in den Pflichtgegenständen umfassen.
 (5) Wenn für eine Privatschule
@@ -109,16 +110,16 @@ des Schülers, seiner Eltern und seines Ehegatten.
 - 3. bei Einkünften aus selbständiger Arbeit oder Gewerbebetrieb 10 Prozent dieser Einkünfte.
 
 ## Art. 2 § 8
-<!-- {"label":"Art. 2 § 8","id":"NOR12124668","since":"1994-01-01","amended_by":"BGBl. Nr. 186/1993"} -->
+<!-- {"label":"Art. 2 § 8","id":"NOR12127001","since":"1997-03-01","amended_by":"BGBl. I Nr. 34/1997"} -->
 
 **Günstiger Schulerfolg**
-§ 8. (1) Der günstige Schulerfolg ist gegeben:
+§8. (1) Der günstige Schulerfolg ist gegeben:
 - 1. für die Schulbeihilfe, wenn der Schüler im Jahreszeugnis über die der besuchten Schulstufe jeweils vorangehende Schulstufe keinen schlechteren Notendurchschnitt in den Pflichtgegenständen als 2,8 hat,
 - 2. für die Heimbeihilfe, wenn der Schüler im Jahreszeugnis über die der besuchten Schulstufe jeweils vorangehende Schulstufe keinen schlechteren Notendurchschnitt in den Pflichtgegenständen als 3,1 hat.
-(2) Beim Besuch eines Gymnasiums oder Realgymnasiums oder Wirtschaftskundlichen Realgymnasiums für Berufstätige ist der günstige Schulerfolg für das erste Sommersemester und das allenfalls diesem vorangehende Wintersemester gegeben, wenn das Jahreszeugnis über die 8. Schulstufe den Bestimmungen des Abs. 1 entspricht. In der Folge sind für die Beurteilung des günstigen Schulerfolges jeweils das Winter- und Sommersemester zusammenzufassen, wobei der günstige Schulerfolg durch die Ablegung der in den genannten Zeitraum fallenden Abschlußprüfungen mit einem Notendurchschnitt von höchstens 3,1 und der uneingeschränkten Eignung zum Aufsteigen in das nächstfolgende Wintersemester erbracht wird; liegt für die Feststellung des Schulerfolges nur eine Abschlußprüfung vor, so genügt deren positive Ablegung und die uneingeschränkte Eignung zum Aufsteigen in das nächstfolgende Wintersemester.
-(3) Der günstige Schulerfolg für den Bezug einer Beihilfe im ersten Jahr des Besuches einer berufsbildenden Schule für Berufstätige ist gegeben, wenn das Jahreszeugnis über die 8. Schulstufe den Bestimmungen des Abs. 1 entspricht.
+(2) Beim Besuch einer Schule für Berufstätige ist der günstige Schulerfolg für das erste Semester gegeben, wenn das Jahreszeugnis über die 8. Schulstufe den Bestimmungen des Abs.1 entspricht.
+(3) (Anm.: aufgehoben durch BGBl.I Nr.34/1997)
 (4) An den Schulen für den medizinisch-technischen Fachdienst sowie an Bundeshebammenlehranstalten ist der Nachweis des günstigen Schulerfolges zu erbringen:
-- 1. im ersten Jahr der Ausbildung durch Vorlage eines Jahreszeugnisses über die neunte Schulstufe, das den Bestimmungen des Abs. 1 entspricht;
+- 1. im ersten Jahr der Ausbildung durch Vorlage eines Jahreszeugnisses über die neunte Schulstufe, das den Bestimmungen des Abs.1 entspricht;
 - 2. im zweiten bzw. dritten Jahr der Ausbildung durch Vorlage einer Bestätigung der Schulleitung über die jeweils im vorangegangenen Jahr der Ausbildung abgelegten Einzelprüfungen, deren Notendurchschnitt
   - a) für die Schulbeihilfe nicht schlechter als 2,8,
   - b) für die Heimbeihilfe nicht schlechter als 3,1 sein darf;
@@ -168,7 +169,7 @@ An die Stelle des Wohnortes der Eltern tritt bei Halbwaisen der Wohnort eines El
 §11a. Bezieher von Heimbeihilfen haben Anspruch auf eine Fahrtkostenbeihilfe von 1000S.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR12125575","since":"1994-09-01","amended_by":"BGBl. Nr. 640/1994"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR12127005","since":"1997-03-01","amended_by":"BGBl. I Nr. 34/1997"} -->
 
 **Erhöhung und Verminderung der Grundbeträge**
 §12. (1) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen oder vermindern sich nach Maßgabe der Abs.2 bis 8; steht nur die Schulbeihilfe oder nur die Heimbeihilfe zu, erhöht bzw. vermindert sich der jeweilige Grundbetrag nur um die Hälfte der sich aus den Abs.2 bis 8 ergebenden Beträge.
@@ -178,7 +179,7 @@ An die Stelle des Wohnortes der Eltern tritt bei Halbwaisen der Wohnort eines El
 - 3. der Schüler eine sonstige unter §1 fallende Schule besucht und sich vor der ersten Zuerkennung einer Schul- oder Heimbeihilfe durch eigene Einkünfte im Sinne dieses Bundesgesetzes vier Jahre zur Gänze selbst erhalten hat oder
 - 4. der Schüler verheiratet ist und weder mit einem leiblichen Elternteil (Wahlelternteil) noch mit einem leiblichen Elternteil (Wahlelternteil) seines Ehepartners im gemeinsamen Haushalt lebt.
 (3) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen sich weiters um insgesamt 14000S, sofern es sich beim Schüler um ein erheblich behindertes Kind im Sinne des Familienlastenausgleichsgesetzes1967, BGBl. Nr.376, handelt.
-(4) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen sich weiters um insgesamt 3 800S, wenn der Schüler die für die Beurteilung des günstigen Schulerfolges gemäß §8 maßgebende Schulstufe mit Auszeichnung im Sinne der Vorschriften über die Leistungsbeurteilung für eine Schulstufe abgeschlossen hat. Der ausgezeichnete Schulerfolg im Gymnasium oder Realgymnasium für Berufstätige ist in gleicher Weise wie der günstige Schulerfolg gemäß §8 Abs.2 nachzuweisen, doch darf keine Abschlußprüfungsnote schlechter als 3 sein, bei mehreren maßgeblichen Abschlußprüfungen der Notendurchschnitt 2,5 nicht übersteigen. Ein ausgezeichneter Schulerfolg in den Schulen für den medizinisch-technischen Fachdienst und den Bundeshebammenlehranstalten ist gegeben, wenn die Prüfungsergebnisse im jeweils vorangegangenen Jahr der Ausbildung im Sinne der Vorschriften über die Leistungsbeurteilung für eine Schulstufe mit „ausgezeichnet“ zu bewerten sind.
+(4) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen sich weiters um 3 800S, wenn der Schüler die für die Beurteilung des günstigen Schulerfolges gemäß §8 maßgebende Schulstufe unter Anwendung des §22 Abs.2 lit.g des Schulunterrichtsgesetzes mit Auszeichnung abgeschlossen hat. Ein ausgezeichneter Schulerfolg in den Schulen für den medizinisch-technischen Fachdienst ist gegeben, wenn die Prüfungsergebnisse im jeweils vorangegangenen Jahr der Ausbildung im Sinne der Vorschriften über die Leistungsbeurteilung für eine Schulstufe mit ,ausgezeichnet' zu bewerten sind.
 (5) Die Grundbeträge für die Schul- und Heimbeihilfe vermindern sich um
 - 1. die gemäß Abs.6 zu errechnende zumutbare Unterhaltsleistung der leiblichen Eltern (Wahleltern), sofern nicht Abs.2 Z2 oder 3 anzuwenden ist;
 - 2. die 23000S übersteigende Hälfte
@@ -242,11 +243,11 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 (5) Die Abgabenbehörden haben für Personen, deren Einkommen und Vermögen zur Beurteilung der Bedürftigkeit im Sinne des §3 heranzuziehen ist, im Rahmen ihres Wirkungsbereiches im Ermittlungsverfahren festgestellte und für die Abgabenfestsetzung bedeutsame Daten über Anfrage der in §13 angeführten Behörden bekanntzugeben, sofern der Beihilfenwerber seiner Mitwirkungsverpflichtung im Verfahren vor den Schülerbeihilfenbehörden nicht oder nicht ausreichend nachgekommen ist. Die abgabenrechtliche Geheimhaltungspflicht des §48a der Bundesabgabenordnung gilt für die in §13 angeführten Behörden sinngemäß. Die Auskunftspflicht der Abgabenbehörden erstreckt sich nicht auf solche Daten, die aus vorgelegten Abgabenbescheiden ersichtlich sind.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR12124672","since":"1994-01-01","amended_by":"BGBl. Nr. 186/1993"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR12127009","since":"1997-03-01","amended_by":"BGBl. I Nr. 34/1997"} -->
 
 **Besondere Verfahrensvorschriften**
-§ 16. (1) Die Beihilfen gemäß §§ 9 und 11 sind jeweils für ein Schuljahr zu gewähren. Bei den Schulen für den medizinisch-technischen Fachdienst und den Bundeshebammenlehranstalten gilt jeweils ein Jahr der Ausbildung als Schuljahr.
-(2) Die Anwendung des § 57 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 ist auch ohne Vorliegen der dort angeführten Voraussetzungen auf Verfahren auf Grund dieses Bundesgesetzes zulässig.
+§16. (1) Die Beihilfen gemäß §§9 und 11 sind jeweils für ein Schuljahr, an Schulen für Berufstätige für ein Halbjahr, zu gewähren. Bei den Schulen für den medizinisch-technischen Fachdienst gilt ein Jahr der Ausbildung als Schuljahr.
+(2) Die Anwendung des §57 des Allgemeinen Verwaltungsverfahrensgesetzes1991 ist auch ohne Vorliegen der dort angeführten Voraussetzungen auf Verfahren auf Grund dieses Bundesgesetzes zulässig.
 (3) Ausfertigungen, die in Lochkartentechnik oder in einem ähnlichen Verfahren hergestellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung.
 (4) Berufungen gegen Bescheide, in denen das Erlöschen und das Sinken des Anspruches auf Beihilfe bei geänderter Bedürftigkeit festgestellt wird, haben keine aufschiebende Wirkung.
 (5) Wird der Bezug einer Beihilfe erschlichen, so ist der Bescheid, mit dem sie zuerkannt wird, nichtig.
@@ -260,12 +261,12 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 (2) Im Falle eines Anspruches auf Erhöhung der Beihilfe gebührt je ein zehntel der erhöhten Beihilfe für jeden auf den Eintritt des maßgeblichen Ereignisses folgenden Monat, wobei Monate, in denen der Unterricht weniger als die Hälfte des Monats umfaßt, nicht zu berücksichtigen sind. Für den betreffenden Zeitraum bereits gewährte Beihilfen gleicher Art sind anzurechnen.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR12126119","since":"1995-09-01","amended_by":"BGBl. Nr. 853/1995"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR12127010","since":"1997-03-01","amended_by":"BGBl. I Nr. 34/1997"} -->
 
 **Auszahlung und Ausmaß der Beihilfen**
-§18. (1) Die Beihilfen sind in der für das Schuljahr gebührenden Höhe unverzüglich nach ihrer Zuerkennung zu überweisen.
-(2) Die Beihilfen gemäß §§9, 11 und 11a gebühren bei Ableben des Schülers, Abbruch des einen Beihilfenanspruchs begründenden Schulbesuches sowie bei Wegfall der Voraussetzung des §1 Abs.7 nur bis zum Ablauf jenes Monats, in dem eines der erwähnten Ereignisse eintritt. In gleicher Weise erlischt der Anspruch auf Heimbeihilfe (einschließlich der Fahrtkostenbeihilfe) bei Wegfall der Voraussetzungen des §11 Abs.1. In den angeführten Fällen gebührt für jeden Monat ein Zehntel der Beihilfe gemäß §§9, 11 und 11a.
-(3) Die Beihilfen gemäß §§9, 11 und 11a gebühren im vollen Ausmaß bzw. gemäß Abs.2 in dem dort genannten Ausmaß, sofern der Antrag bis zum Ende des auf den Beginn des Unterrichtsjahres folgenden Dezember eingebracht wird. In den anderen Fällen entfällt der anteilsmäßige Anspruch für die vor der Einbringung des Antrages liegenden Monate.
+§18. (1) Die Beihilfen sind in der für das Schuljahr gebührenden Höhe (an Schulen für Berufstätige für ein Halbjahr im halben Ausmaß der für ein Schuljahr gebührenden Höhe) unverzüglich nach ihrer Zuerkennung zu überweisen.
+(2) Die Beihilfen gemäß §§9, 11 und 11a gebühren bei Ableben des Schülers, Abbruch des einen Beihilfenanspruchs begründenden Schulbesuches sowie bei Wegfall der Voraussetzung des §1 Abs.7 nur bis zum Ablauf jenes Monats, in dem eines der erwähnten Ereignisse eintritt. In gleicher Weise erlischt der Anspruch auf Heimbeihilfe (einschließlich der Fahrtkostenbeihilfe) bei Wegfall der Voraussetzungen des §11 Abs.1. In den angeführten Fällen gebührt für jeden Monat ein Zehntel der für das Schuljahr bzw. an Schulen für Berufstätige für jeden Monat ein Fünftel der für das Halbjahr zugestandenen Beihilfe gemäß §§9, 11 und 11a.
+(3) Die Beihilfen gemäß §§9, 11 und 11a gebühren im vollen Ausmaß bzw. gemäß Abs.2 in dem dort genannten Ausmaß, sofern der Antrag bis zum Ende des auf den Beginn des Unterrichtsjahres folgenden Dezember bzw. an Schulen für Berufstätige bis zum Ende des auf den Beginn des Halbjahres folgenden Dezember oder Mai eingebracht wird. In den anderen Fällen entfällt der anteilsmäßige Anspruch für die vor der Einbringung des Antrages liegenden Monate.
 (4) Die besondere Schulbeihilfe gemäß §10 ist möglichst in dem Monat auszuzahlen, für den sie gebührt.
 (5) Die einem minderjährigen Schüler gebührenden Beihilfen sind dem Erziehungsberechtigten auszuzahlen, zu dessen Haushalt der Schüler gehört; mit der schriftlichen Zustimmung dieses Erziehungsberechtigten sind sie dem Schüler selbst oder der natürlichen oder juristischen Person auszuzahlen, bei der der Schüler wohnt.
 
@@ -329,6 +330,12 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 <!-- {"label":"Art. 2 § 24a","id":"NOR12125577","since":"1994-09-01"} -->
 
 §24a. Für die Beurteilung der Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1994 gelten §3 Abs.3, §5 und §6 in der bis zum 31.August 1994 geltenden Fassung weiterhin.
+
+## Art. 2 § 24b
+<!-- {"label":"Art. 2 § 24b","id":"NOR12127011","since":"1997-03-01"} -->
+
+§24b. (1) Abweichend von §8 Abs.1 erfolgt beim Besuch eines Gymnasiums oder Realgymnasiums oder Wirtschaftskundlichen Realgymnasiums für Berufstätige der Nachweis des günstigen Schulerfolges für das Sommersemester 1997 durch die Ablegung der in das vorhergehende Wintersemester fallenden Abschlußprüfungen mit einem Notendurchschnitt von höchstens 3,1 und der uneingeschränkten Eignung zum Aufsteigen in das nächstfolgende Wintersemester; liegt für die Feststellung des Schulerfolges nur eine Abschlußprüfung vor, so genügt deren positive Ablegung und die uneingeschränkte Eignung zum Aufsteigen in das nächstfolgende Wintersemester.
+(2) Abweichend von §12 Abs.4 ist im Gymnasium oder Realgymnasium oder Wirtschaftskundlichen Realgymnasium für Berufstätige der ausgezeichnete Schulerfolg für das Sommersemester 1997 in gleicher Weise wie der günstige Schulerfolg gemäß Abs.1 nachzuweisen, doch darf keine Abschlußprüfungsnote schlechter als drei sein, bei mehreren maßgeblichen Abschlußprüfungen der Notendurchschnitt 2,5 nicht übersteigen.
 
 ## Art. 2 § 25
 <!-- {"label":"Art. 2 § 25","id":"NOR12124674","since":"1994-01-01","amended_by":"BGBl. Nr. 186/1993"} -->
