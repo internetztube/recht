@@ -13,10 +13,10 @@ language_status: "official"
 # Bauträgervertragsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12039315","since":"1997-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40021384","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Geltungsbereich**
-§ 1. (1) Dieses Bundesgesetz ist auf Bauträgerverträge anzuwenden, bei denen der Erwerber vor der Fertigstellung vereinbarungsgemäß Zahlungen von mehr als 2 000 S pro Quadratmeter Nutzfläche (§ 6 WEG 1975) zu leisten hat.
+§ 1. (1) Dieses Bundesgesetz ist auf Bauträgerverträge anzuwenden, bei denen der Erwerber vor der Fertigstellung vereinbarungsgemäß Zahlungen von mehr als 145 Euro pro Quadratmeter Nutzfläche (§ 6 WEG 1975) zu leisten hat.
 (2) Andere Vorschriften, die für den Erwerber günstiger sind, bleiben unberührt. Die Bestimmungen dieses Bundesgesetzes können nicht zum Nachteil des Erwerbers abbedungen werden, wenn dieser Verbraucher (§ 1 Abs. 1 Z 2 KSchG) ist.
 
 ## § 2
@@ -158,10 +158,10 @@ vereinbarter vorzeitiger Übernahme des Gebäudes oder der Wohnung.
 (3) Zur Feststellung der ausreichenden Deckung eines vom Bauträger gemäß § 11 angebotenen Pfandrechts sowie zur Feststellung des Wertes der zu bebauenden Liegenschaft im Sinn des § 10 Abs. 3 kann der Treuhänder einen allgemein beeideten gerichtlichen Sachverständigen für das Immobilienwesen beiziehen. Dieser haftet dem Erwerber unmittelbar; er gilt nicht als Erfüllungsgehilfe des Treuhänders.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12039328","since":"1997-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40021385","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Rückforderungsansprüche des Erwerbers bei vorzeitiger Zahlung**
-§ 14. (1) Der Erwerber kann alle Leistungen, die er oder der Treuhänder für ihn entgegen den Bestimmungen dieses Bundesgesetzes erbracht hat, zurückfordern. Der Bauträger hat für Rückforderungsansprüche Zinsen ab dem Zahlungstag in einer den jeweiligen Diskontsatz der Oesterreichischen Nationalbank um sechs Prozentpunkte übersteigenden Höhe zu zahlen.
+§ 14. (1) Der Erwerber kann alle Leistungen, die er oder der Treuhänder für ihn entgegen den Bestimmungen dieses Bundesgesetzes erbracht hat, zurückfordern. Der Bauträger hat für Rückforderungsansprüche Zinsen ab dem Zahlungstag in einer den jeweiligen Basiszinssatz um sechs Prozentpunkte übersteigenden Höhe zu zahlen.
 (2) Der Rückforderungsanspruch verjährt in drei Jahren. Auf ihn kann im voraus nicht wirksam verzichtet werden.
 (3) Rückforderungsansprüche nach anderen Vorschriften bleiben unberührt.
 
@@ -178,19 +178,21 @@ vereinbarter vorzeitiger Übernahme des Gebäudes oder der Wohnung.
 § 16. Ist die Durchsetzung von Gewährleistungs- und Schadenersatzansprüchen auf Grund mangelhafter Leistung gegen den Bauträger durch Eröffnung des Konkurses über sein Vermögen oder aus anderen Gründen unmöglich oder erheblich erschwert, so kann der Erwerber die Abtretung der dem Bauträger gegen Dritte zustehenden Gewährleistungs- und Schadenersatzansprüche auf Grund mangelhafter Leistung verlangen. Der Rechtsübergang tritt mit dem Einlangen des auf die Abtretung gerichteten schriftlichen Verlangens des Erwerbers beim Bauträger ein; für den Dritten gelten die §§ 1395 und 1396 ABGB.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12039331","since":"1997-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40021386","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Strafbestimmungen**
 § 17. Ein Bauträger, der
 - 1. es unterläßt, einen den § 3 Abs. 1 oder § 4 Abs. 1 entsprechenden Vertrag zu errichten,
 - 2. Zahlungen entgegen den Bestimmungen dieses Bundesgesetzes vereinbart, fordert oder entgegennimmt oder
 - 3. es entgegen dem § 12 unterläßt, von der Vertragsschließung bis zum Ende der Sicherungspflicht (§ 7 Abs. 5) einen Treuhänder beizuziehen,
-begeht - sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Handlung erfüllt - eine Verwaltungsübertretung und ist im Fall der Z 1 mit einer Geldstrafe bis zu 200 000 S, in den Fällen der Z 2 und 3 mit einer solchen bis zu 400 000 S zu bestrafen.
+begeht – sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Handlung erfüllt – eine Verwaltungsübertretung und ist im Fall der Z 1 mit einer Geldstrafe bis zu 14 000 Euro, in den Fällen der Z 2 und 3 mit einer solchen bis zu 28 000 Euro zu bestrafen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12039332","since":"1997-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40021387","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Inkrafttreten, Verweisungen und Vollziehungsklausel**
 § 18. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1997 in Kraft. Es ist auf nach seinem Inkrafttreten geschlossene Bauträgerverträge über Bauvorhaben anzuwenden, bei denen der Baubeginn nach dem 30. November 1996 der Baubehörde angezeigt worden ist.
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (3) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 17 der Bundesminister für Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Justiz und im übrigen der Bundesminister für Justiz betraut.
+(4) Die §§ 1, 14, 17 und 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
+(5) § 1 in der in Abs. 4 genannten Fassung ist auf Bauträgerverträge anzuwenden, die nach dem 31. Dezember 2001 abgeschlossen worden sind. § 17 in der in Abs. 4 genannten Fassung ist auf strafbare Handlungen anzuwenden, die nach dem 31. Dezember 2001 begangen worden sind.

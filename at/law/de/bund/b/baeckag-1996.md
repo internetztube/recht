@@ -197,10 +197,10 @@ nicht überschreiten.
 - 3. von dieser Vereinbarung nicht abgewichen wird.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12112088","since":"1996-07-01"} -->
+<!-- {"label":"§ 20","id":"NOR40022379","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Strafbestimmungen**
-§ 20. Arbeitgeber/innen und deren Bevollmächtigte, die den Vorschriften der §§ 2, 3, 6 bis 12, 14, 15 Abs. 1 sowie 17 bis 19 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit Geldstrafen von 300 S bis 15 000 S, im Wiederholungsfalle von 2 000 S bis 30 000 S zu bestrafen.
+§ 20. Arbeitgeber/innen und deren Bevollmächtigte, die den Vorschriften der §§ 2, 3, 6 bis 12, 14, 15 Abs. 1 sowie 17 bis 19 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit Geldstrafen von 20 Euro bis 1 090 Euro, im Wiederholungsfalle von 145 Euro bis 2 180 Euro zu bestrafen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12112089","since":"1996-07-01"} -->

@@ -13,10 +13,10 @@ language_status: "official"
 # Haftung der Gastwirte und anderer Unternehmer
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12039840","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 1","id":"NOR40021398","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 1.
-(1) Die im § 970, Absatz 1 und 3, a. b. G. B. den Gastwirten und Badeanstaltsbesitzern auferlegte Haftung wird bis auf weiteres auf den Höchstbetrag von 15 000 S beschränkt, es sei denn, daß die Sachen dem Unternehmer besonders zur Aufbewahrung übergeben worden sind oder daß der Schaden von ihm selbst oder seinen Leuten verschuldet ist.
+**§ 1.**
+(1) Die im § 970, Absatz 1 und 3, a. b. G. B. den Gastwirten und Badeanstaltsbesitzern auferlegte Haftung wird bis auf weiteres auf den Höchstbetrag von 1 100 Euro beschränkt, es sei denn, daß die Sachen dem Unternehmer besonders zur Aufbewahrung übergeben worden sind oder daß der Schaden von ihm selbst oder seinen Leuten verschuldet ist.
 (2) Auf die Haftung von Unternehmern, die Stallungen und Aufbewahrungsräume halten, für die bei ihnen eingestellten Tiere und Fahrnisse und die auf diesen befindlichen Sachen (§ 970, Absatz 2, a. b. G. B.) findet die Vorschrift des Absatzes 1 keine Anwendung.
 
 ## § 2
@@ -61,3 +61,14 @@ Vereinbarungen, wodurch die Haftung unter das in den §§ 1 und 2 genannte Maß 
 (Anm.:Z 2 betrifft Allgemeines bürgerliches Gesetzbuch, JGS Nr. 946/1811)
 - 3. Die Art. I Z 4 (§ 970 a ABGB), IV (ReichshaftpflichtG), XVII (Gastwirtehaftung), XIX (LuftverkehrsG), XXVI (EKHG) und XXXIII (RohrleitungsG) sind auf Schadensereignisse anzuwenden, die sich nach dem 31. Juli 1989 ereignet haben.
 (Anm.:Z 4 bis Z 19 betrifft andere Rechtsvorschriften)
+
+## Art. 96
+<!-- {"label":"Art. 96","id":"NOR40021399","since":"2002-01-01"} -->
+
+**Artikel 96**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 98/2001, zu § 1, BGBl. Nr. 638/1921)**
+- 1. Die Bestimmungen dieses Abschnitts treten – soweit im Folgenden nichts anderes bestimmt ist – mit 1. Jänner 2002 in Kraft.
+(Anm.: Z 2 betrifft andere Rechtsvorschrift)
+- 3. Die Art. 35 Z 7 (§ 970a ABGB), 45 (Bundesgesetz über die Haftung der Gastwirte und anderer Unternehmer), 78 (Reichshaftpflichtgesetz) und 80 (Rohrleitungsgesetz) sind auf Schadensereignisse anzuwenden, die sich nach dem 31. Dezember 2001 ereignet haben.
+(Anm.: Z 4 bis 30 betrifft andere Rechtsvorschriften)
