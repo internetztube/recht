@@ -33,6 +33,18 @@ Allgemeine Bestimmungen
 - b) Zuwendungen anderer Gebietskörperschaften und von gesetzlichen Interessenvertretungen nach Maßgabe der Beschlüsse ihrer zuständigen Organe;
 - c) sonstige Zuwendungen.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12120757","since":"1993-02-13","amended_by":"BGBl. Nr. 102/1993"} -->
+
+ABSCHNITT II
+Fonds zur Förderung der wissenschaftlichen Forschung
+§ 4. (1) Dem Fonds zur Förderung der wissenschaftlichen Forschung (in diesem Abschnitt im folgenden "Fonds" genannt) obliegen nachstehende Aufgaben:
+- a) Förderung von Forschungsvorhaben einzelner oder mehrerer natürlicher Personen (Förderungswerber) einschließlich der Gewährung von Forschungsbeihilfen für Forschungsvorhaben des wissenschaftlichen Nachwuchses auf dem Gebiete der wissenschaftlichen Forschung (§ 2 Abs. 1); die Förderung hat durch den Fonds als Träger von Privatrechten auf jede geeignete Weise, insbesondere durch Gewährung von Förderungsbeiträgen oder Darlehen für bestimmte, genau umschriebene Forschungsvorhaben, einschließlich der Ausstattung mit Forschungseinrichtungen, wenn diese unmittelbare Bedingung für ein bestimmtes Forschungsvorhaben sind, zu erfolgen;
+- b) widmungsgemäße Verwaltung der dem Fonds zufließenden Mittel (§ 3);
+- c) jährliche Erstattung eines Berichtes über die Tätigkeit des Fonds im abgelaufenen Kalenderjahr und über die Lage der wissenschaftlichen Forschung (§ 2 Abs. 1) sowie ihre für das jeweils nächste Kalenderjahr zu erwartenden Bedürfnisse einschließlich einer längerfristigen Vorausschau über die Bedürfnisse der wissenschaftlichen Forschung, insbesondere unter Bedachtnahme auf deren kulturelle, soziale, wirtschaftliche und ökologische Bedeutung; der Bericht ist dem Bundesminister für Wissenschaft und Forschung bis 31. März eines jeden Jahres vorzulegen;
+- d) Unterrichtung der Öffentlichkeit über die Bedeutung der wissenschaftlichen Forschung und ihrer Förderung.
+(2) Der Fonds kann die Zuwendung von Förderungsbeiträgen oder Darlehen von Bedingungen abhängig machen.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12120758","since":"1982-09-04"} -->
 
@@ -40,6 +52,46 @@ Allgemeine Bestimmungen
 - a) die Delegiertenversammlung (§ 6),
 - b) das Kuratorium (§ 7),
 - c) das Präsidium (§ 8).
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12120759","since":"1993-02-13","amended_by":"BGBl. Nr. 102/1993"} -->
+
+§ 6. (1) Der Delegiertenversammlung gehören als stimmberechtigte Mitglieder an:
+- a) die Mitglieder des Präsidiums (§ 8),
+- b) Vertreter der Universitäten (§ 11 des Universitäts-Organisationsgesetzes); jede Universität mit Fakultätsgliederung hat einen Vertreter jeder ihrer Fakultäten zu entsenden; die Universitäten ohne Fakultätsgliederung haben je einen Vertreter zu entsenden,
+- c) je ein wirkliches Mitglied der philosophisch-historischen und der mathematisch-naturwissenschaftlichen Klasse der Österreichischen Akademie der Wissenschaften,
+- d) je ein Vertreter der Akademie der Bildenden Künste und jeder Kunsthochschule,
+- e) vier vom Bundesminister für Wissenschaft und Forschung ernannte Vertreter, von denen zwei dem Kreis der wissenschaftlichen Einrichtungen, die Art. 1 § 36 des Forschungsorganisationsgesetzes zuzurechnen sind, und zwei dem Kreis der Vertreter der Arbeitnehmer außeruniversitärer Forschungseinrichtungen anzugehören haben,
+- f) ein Vertreter der Bundeskonferenz des wissenschaftlichen und künstlerischen Personals (§ 106 des Universitäts-Organisationsgesetzes),
+- g) ein Vertreter der Österreichischen Hochschülerschaft,
+- h) je ein Vertreter des Österreichischen Arbeiterkammertages, der Bundeskammer der gewerblichen Wirtschaft, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und des Österreichischen Gewerkschaftsbundes.
+Die in den lit. b bis h angeführten Vertreter sind für jeweils drei Jahre zu entsenden. Für jedes dieser Mitglieder der Delegiertenversammlung ist ein Stellvertreter gleichfalls für je drei Jahre zu entsenden. Jedes Mitglied und jeder Stellvertreter kann seine Funktion nur durch drei aufeinanderfolgende Funktionsperioden ausüben; die Wiederentsendung für eine spätere Funktionsperiode ist zulässig.
+(2) Je ein Vertreter der Bundesministerien für Wissenschaft und Forschung und für Finanzen sowie zwei Vertreter des Forschungsförderungsfonds für die gewerbliche Wirtschaft gehören der Delegiertenversammlung mit beratender Stimme an. Je ein Vertreter der zwei vom Forschungsförderungsfonds für die gewerbliche Wirtschaft zu entsendenden Personen ist von der Bundeskammer der gewerblichen Wirtschaft aus dem Kreis der von ihr entsandten Kuratoriumsmitglieder des Forschungsförderungsfonds für die gewerbliche Wirtschaft bzw. vom Österreichischen Arbeiterkammertag gemeinsam mit dem Österreichischen Gewerkschaftsbund aus dem Kreis der von ihnen entsandten Kuratoriumsmitglieder des Forschungsförderungsfonds für die gewerbliche Wirtschaft zu bestellen.
+(3) Der Delegiertenversammlung obliegt:
+- a) die Beschlußfassung über die Geschäftsordnung der Organe des Fonds;
+- b) die Beschlußfassung über den Bericht nach § 4 Abs. 1 lit. c;
+- c) die Beschlußfassung über den Jahresvoranschlag und den Rechnungsabschluß;
+- d) die Wahl des Präsidenten und der beiden Vizepräsidenten sowie die Beschlußfassung über die Gewährung einer angemessenen Aufwandsentschädigung an diese Mitglieder des Präsidiums;
+- e) die Entsendung der im § 7 Abs. 1 lit. b, c und d angeführten Vertreter
+(4) Die Delegiertenversammlung ist vom Präsidium mindestens einmal im Jahr einzuberufen, ferner, wenn es ein Drittel der Mitglieder verlangt. Sie ist bei Anwesenheit von mindestens der Hälfte der stimmberechtigten Mitglieder beschlußfähig. Die Delegiertenversammlung faßt ihre Beschlüsse, unbeschadet des § 8 Abs. 3, mit einfacher Stimmenmehrheit der anwesenden stimmberechtigten Mitglieder. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12120760","since":"1993-02-13","amended_by":"BGBl. Nr. 102/1993"} -->
+
+§ 7. (1) Dem Kuratorium gehören als stimmberechtigte Mitglieder an:
+- a) die Mitglieder des Präsidiums (§ 8);
+- b) je ein Vertreter jeder Universität und der Österreichischen Akademie der Wissenschaften (§ 6 Abs. 1 lit. b und c);
+- c) je ein Vertreter aus dem Bereich der Akademie der Bildenden Künste und der Kunsthochschulen (§ 6 Abs. 1 lit. d);
+- d) je ein Vertreter aus dem Kreise der wissenschaftlichen Einrichtungen, die Art. I § 36 zuzurechnen sind, und aus dem Kreise der Arbeitnehmer außeruniversitärer Forschungseinrichtungen (§ 6 Abs. 1 lit. e);
+- e) der Vertreter der Bundeskonferenz des wissenschaftlichen und künstlerischen Personals (§ 6 Abs. 1 lit. f);
+- f) der Vertreter der Österreichischen Hochschülerschaft (§ 6 Abs. 1 lit. g);
+- g) die Vertreter des Österreichischen Arbeiterkammertages, der Bundeskammer der gewerblichen Wirtschaft, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und des Österreichischen Gewerkschaftsbundes (§ 6 Abs. 1 lit. h).
+Die in lit. b, c und d angeführten Mitglieder des Kuratoriums sind von der Delegiertenversammlung aus dem Kreise der ihr angehörenden Vertreter der betreffenden Universitäten, der Österreichischen Akademie der Wissenschaften, der Akademie der Bildenden Künste, der Kunsthochschulen, der Einrichtungen gemäß Art. I § 36 des Forschungsorganisationsgesetzes und der Arbeitnehmer außeruniversitärer Forschungseinrichtungen auf drei Jahre zu entsenden. Für jeder (Anm: Richtig: jedes) der in lit. b, c und d angeführten Mitglieder ist ein Stellvertreter gleichfalls für jeweils 3 Jahre zu entsenden, für jedes der in lit. e, f und g genannten Mitglieder gilt der Stellvertreter nach § 6 Abs. 1 als Stellvertreter. Jedes Mitglied und jeder Stellvertreter kann seine Funktion nur durch drei aufeinanderfolgende Funktionsperioden ausüben; die Wiederentsendung für eine spätere Funktionsperiode ist zulässig.
+(2) Die Vertreter der Bundesministerien für Wissenschaft und Forschung und für Finanzen sowie die beiden Vertreter des Forschungsförderungsfonds für die gewerbliche Wirtschaft (§ 6 Abs. 2) gehören auch dem Kuratorium mit beratender Stimme an.
+(3) Dem Kuratorium obliegt:
+- a) die Entscheidung über die Förderung von Forschungsvorhaben;
+- b) die Vorberatung der der Delegiertenversammlung gemäß § 6 Abs. 3 lit. b und c zur Beschlußfassung vorzulegenden Angelegenheiten.
+(4) Das Kuratorium ist vom Präsidium bei Bedarf einzuberufen. Es ist bei Anwesenheit von mindestens der Hälfte der stimmberechtigten Mitglieder beschlußfähig. Das Kuratorium faßt seine Beschlüsse mit einfacher Stimmenmehrheit der anwesenden stimmberechtigten Mitglieder. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12120761","since":"1982-09-04"} -->
@@ -68,12 +120,35 @@ Allgemeine Bestimmungen
 
 § 10. Das Präsidium hat sich bei Besorgung aller Geschäfte eines Sekretariates zu bedienen, das nach den Weisungen des Präsidenten tätig wird.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR12120764","since":"1993-02-13","amended_by":"BGBl. Nr. 102/1993"} -->
+
+ABSCHNITT III
+Forschungsförderungsfonds für die gewerbliche Wirtschaft
+§ 11. (1) Dem Forschungsförderungsfonds für die gewerbliche Wirtschaft (in diesem Abschnitt im folgenden "Fonds" genannt) obliegen nachstehende Aufgaben:
+- a) Förderung von Forschungs- und Entwicklungsvorhaben natürlicher und juristischer Personen (Förderungswerber) einschließlich der Gewährung von Forschungsbeihilfen für Forschungsvorhaben des wissenschaftlichen Nachwuchses; die Förderung hat durch den Fonds als Träger von Privatrechten auf jede geeignete Weise, insbesondere durch Gewährung von Förderungsbeiträgen oder Darlehen für bestimmte, genau umschriebene Forschungsvorhaben, einschließlich der Ausstattung mit Forschungseinrichtungen, wenn diese unmittelbare Bedingung für ein bestimmtes Forschungsvorhaben sind, zu erfolgen;
+- b) widmungsgemäße Verwaltung der dem Fonds zufließenden Mittel (§ 3);
+- c) jährliche Erstattung eines Berichtes über die Tätigkeit des Fonds im abgelaufenen Kalenderjahr und über die Lage der Forschung im Bereich der gewerblichen Wirtschaft sowie die auf diesem Gebiet für das jeweils nächste Kalenderjahr zu erwartenden Bedürfnisse einschließlich einer längerfristigen Vorausschau über die Bedürfnisse der Forschung im Bereich der gewerblichen Wirtschaft, insbesondere unter Bedachtnahme auf die wirtschaftliche, soziale, kulturelle und ökologische Bedeutung dieser Angelegenheiten; der Bericht ist dem Bundesminister für Wissenschaft und Forschung bis 31. März eines jeden Jahres vorzulegen;
+- d) Unterrichtung der Öffentlichkeit über die Bedeutung der Forschung im Bereiche der gewerblichen Wirtschaft und ihrer Förderung.
+(2) Der Fonds kann die Gewährung von Förderungsbeiträgen oder Darlehen von Bedingungen abhängig machen. Bei Forschungsvorhaben von unmittelbarem wirtschaftlichem Nutzen für den Förderungswerber hat dieser einen angemessenen Beitrag zur Deckung der Kosten zu leisten.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12120765","since":"1982-09-04"} -->
 
 § 12. Die Organe des Fonds sind:
 - a) das Kuratorium (§ 13),
 - b) das Präsidium (§ 14).
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12120766","since":"1993-02-13","amended_by":"BGBl. Nr. 102/1993"} -->
+
+§ 13. (1) Dem Kuratorium gehören als stimmberechtigte Mitglieder vierundzwanzig Personen an, von denen fünfzehn von der Bundeskammer der gewerblichen Wirtschaft und je drei vom Österreichischen Arbeiterkammertag, von der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und dem Österreichischen Gewerkschaftsbund für jeweils drei Jahre zu entsenden sind. Für jedes stimmberechtigte Mitglied ist ein Stellvertreter gleichfalls für jeweils drei Jahre zu entsenden. Jedes Mitglied und jeder Stellvertreter kann seine Funktion nur durch drei aufeinanderfolgende Funktionsperioden ausüben; die Wiederentsendung für eine spätere Funktionsperiode ist zulässig. Je ein Vertreter der Bundesministerien für Wissenschaft und Forschung, für Handel, Gewerbe und Industrie, für Bauten und Technik und für Finanzen sowie drei Vertreter des Fonds zur Förderung der wissenschaftlichen Forschung gehören dem Kuratorium mit beratender Stimme an.
+(2) Dem Kuratorium obliegt:
+- a) die Beschlußfassung über die Geschäftsordnung für die Fondsverwaltung;
+- b) die Beschlußfassung über den Bericht nach § 11 Abs. 1 lit. c;
+- c) die Beschlußfassung über den Jahresvoranschlag und den Rechnungsabschluß;
+- d) die Wahl der stimmberechtigten Mitglieder (Stellvertreter) des Präsidiums.
+(3) Das Kuratorium ist vom Präsidium mindestens einmal im Jahr einzuberufen, ferner, wenn es ein Drittel der Mitglieder verlangt. Das Kuratorium ist bei Anwesenheit von mindestens der Hälfte der stimmberechtigten Mitglieder beschlußfähig. Es faßt seine Beschlüsse mit einfacher Stimmenmehrheit der anwesenden stimmberechtigten Mitglieder. Bei Stimmengleichheit gibt die Stimme des Präsidenten, bei dessen Verhinderung die Stimme des von ihm mit dem Vorsitz betrauten Vizepräsidenten den Ausschlag.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12120767","since":"1982-09-04"} -->
@@ -98,6 +173,22 @@ Allgemeine Bestimmungen
 
 § 16. Das Präsidium hat sich bei Besorgung aller Geschäfte eines Sekretariates zu bedienen, das nach den Weisungen des Präsidenten tätig wird.
 
+## § 17
+<!-- {"label":"§ 17","id":"NOR12120770","since":"1993-02-13","amended_by":"BGBl. Nr. 102/1993"} -->
+
+ABSCHNITT IV
+Forschungsförderungsrat
+§ 17. (1) Der Fonds zur Förderung der wissenschaftlichen Forschung und der Forschungsförderungsfonds für die gewerbliche Wirtschaft bilden den "Forschungsförderungsrat". Der Forschungsförderungsrat besteht aus folgenden zwei Kurien:
+- a) aus dem Präsidenten und den Vizepräsidenten des Fonds zur Förderung der wissenschaftlichen Forschung,
+- b) aus dem Präsidenten und den Vizepräsidenten des Forschungsförderungsfonds für die gewerbliche Wirtschaft. Für jedes dieser Mitglieder des Forschungsförderungsrates ist vom betreffenden Fonds für jeweils drei Jahre ein Stellvertreter zu entsenden. Die Entsendung hat für die unter lit. a genannte Kurie durch die Delegiertenversammlung (§ 6), für die unter lit. b genannte Kurie durch das Präsidium (§ 14) aus dem Kreise der Mitglieder dieser Organe zu erfolgen.
+(2) Der Fonds zur Förderung der wissenschaftlichen Forschung und der Forschungsförderungsfonds für die gewerbliche Wirtschaft wechseln jährlich im Vorsitz des Forschungsförderungsrates. Als Vorsitzender fungiert der Präsident des jeweils den Vorsitz ausübenden Fonds, als Vorsitzender-Stellvertreter der Präsident des anderen Fonds.
+(3) Der Forschungsförderungsrat ist bei Anwesenheit von mehr als der Hälfte der Mitglieder beschlußfähig. Er faßt seine Beschlüsse mit einfacher Mehrheit der anwesenden Mitglieder, doch kann gegen die Mehrheit der anwesenden Mitglieder einer Kurie kein Beschluß zustande kommen.
+(4) Dem Forschungsförderungsrat obliegt:
+- a) die Behandlung gemeinsamer Angelegenheiten der beiden Fonds, insbesondere auch die Behandlung von Fragen der Verwertung von Forschungsergebnissen bei beiden Fonds,
+- b) die Erstattung von Vorschlägen und Berichten in Forschungsförderungsfragen, insbesondere hinsichtlich der Festlegung von Förderungsschwerpunkten, an den Bundesminister für Wissenschaft und Forschung und den Österreichischen Rat für Wissenschaft und Forschung auf deren Ersuchen oder aus eigenem,
+- c) die Entscheidung, welcher der beiden Fonds für die Behandlung einer bestimmten Forschungsangelegenheit zuständig ist, sofern es zwischen den beiden Fonds zu keiner gütlichen Einigung kommt.
+(5) Die Bürogeschäfte des Forschungsförderungsrates werden jeweils vom Sekretariat des den Vorsitz ausübenden Fonds geführt.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12120771","since":"1982-09-04"} -->
 
@@ -118,6 +209,18 @@ Gemeinsame Bestimmungen
 
 § 20. Zur fachlichen Beurteilung der einzelnen Förderungsanträge sind bei Bedarf Sachverständige heranzuziehen.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR12120774","since":"1993-02-13","amended_by":"BGBl. Nr. 102/1993"} -->
+
+§ 21. (1) Anläßlich der Gewährung einer Förderung hat der betreffende Fonds vorzubehalten, daß ein Förderungsbeitrag zu ersetzen ist oder ein noch nicht zurückgezahltes Darlehen nach Kündigung vorzeitig fällig wird und beide vom Tage der Auszahlung an mit 3% über dem Diskontsatz der Oesterreichischen Nationalbank zu verzinsen sind, wenn
+- a) der Fonds über wesentliche Umstände getäuscht oder unvollständig unterrichtet worden ist oder
+- b) das Forschungsvorhaben durch ein Verschulden des Förderungsempfängers nicht oder nicht rechtzeitig durchgeführt worden ist oder
+- c) die Förderung widmungswidrig verwendet wird oder den Erfolg des Vorhabens sichernde Auflagen oder Bedingungen aus Verschulden des Förderungsempfängers nicht eingehalten oder vorgesehene Berichte nicht erstattet oder Nachweise nicht beigebracht werden.
+(2) Ein Darlehen kann unter Berücksichtigung des § 11 Abs. 2 ganz oder teilweise in einen Förderungsbeitrag umgewandelt werden, wenn der mit der Förderung angestrebte Erfolg wegen nachfolgender ohne Verschulden des Förderungsempfängers eintretender Ereignisse nur so erreicht werden kann oder nicht erreicht werden konnte.
+(3) Die widmungsgemäße Verwendung der Förderungsbeiträge und Darlehen ist laufend sowie nach Abschluß des Forschungsvorhabens zu überprüfen.
+(4) Forschungsgeräte, die ausschließlich aus nicht rückzahlbaren Fondsmitteln angeschafft wurden, sind vom Förderungsempfänger nach Abschluß seines Forschungsvorhabens für weitere, durch den betreffenden Fonds geförderte Forschungsvorhaben zur Verfügung zu halten. Solche Geräte dürfen nur mit Zustimmung des Fonds veräußert werden; der hieraus erzielte Erlös ist an den Fonds abzuführen.
+(5) Planstellen der zweckgebundenen Gebarung des Bundes (§ 17 Abs. 5 Bundeshaushaltsgesetz) an Universitäten, Kunsthochschulen und der Akademie der bildenden Künste in Wien sind nicht öffentlich auszuschreiben, wenn sie zur Gänze aus Förderungsmitteln der Fonds refundiert werden und ausschließlich für die Durchführung von Arbeiten im Rahmen von Forschungsprojekten, die von den Fonds gefördert werden, gewidmet sind.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12120775","since":"1982-09-04"} -->
 
@@ -137,6 +240,18 @@ Gemeinsame Bestimmungen
 § 24. Die Organe sowie die Dienststellen des Bundes und der Länder, die gesetzlichen Interessenvertretungen und die Universitäten sind verpflichtet, dem Fonds zur Förderung der wissenschaftlichen Forschung, dem Forschungsförderungsfonds für die gewerbliche Wirtschaft und dem Forschungsförderungsrat auf Verlangen die zur Erfüllung ihrer Obliegenheiten erforderlichen Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen. Die beiden Fonds und der Forschungsförderungsrat sind gegenüber diesen Stellen zu dem gleichen Verhalten verpflichtet.
 (BGBl. Nr. 341/1981, Art.II Z 1 und 16)
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR12120778","since":"1993-02-13","amended_by":"BGBl. Nr. 102/1993"} -->
+
+§ 25. (1) Der Fonds zur Förderung der wissenschaftlichen Forschung und der Forschungsförderungsfonds für die gewerbliche Wirtschaft werden bei ihrer Geschäftsführung und Gebarung vom Bundesminister für Wissenschaft und Forschung beaufsichtigt. Die Aufsicht umfaßt die Sorge für die Gesetzmäßigkeit der Führung der Geschäfte und die Aufrechterhaltung des ordnungsgemäßen Ganges der Verwaltung sowie die Kontrolle der Gebarung. Die Aufsichtsbehörde hat Beschlüsse der Organe der Fonds, die nicht ihrer Genehmigung bedürfen, aufzuheben, wenn sie bestehenden Vorschriften widersprechen. Die Organe der Fonds sind in einem solchen Falle verhalten, den der Rechtsanschauung der Aufsichtsbehörde entsprechenden Rechtszustand mit den ihnen rechtlich zu Gebote stehenden Mitteln unverzüglich herzustellen.
+(2) In folgenden Angelegenheiten bedürfen die Beschlüsse der Organe der Fonds der Genehmigung der Aufsichtsbehörde:
+- a) Rechnungsabschluß (§ 6 Abs. 3 lit. c und § 13 Abs. 2 lit. c),
+- b) Abschluß von Rechtsgeschäften, die eine dauernde oder mehrjährige Belastung des Fonds zum Gegenstand haben, sofern diese Verpflichtungen nicht aus Rückflüssen von Darlehensgewährungen oder aus dem sonstigen Vermögen des Fonds bedeckbar sind.
+- c) Geschäftsordnung (§ 6 Abs. 3 lit. a und § 13 Abs. 2 lit. a).
+Die Genehmigung ist zu erteilen, wenn der Beschluß den gesetzlichen Vorschriften entspricht.
+(3) Der Jahresvoranschlag und die Protokolle über die Sitzungen der Organe der Fonds sind der Aufsichtsbehörde unverzüglich zur Kenntnis zu bringen. Der Aufsichtsbehörde sind auf ihren Wunsch die Akten über die von ihr bezeichneten Gegenstände vorzulegen und die von ihr gewünschten Auskünfte zu erteilen.
+(4) Der Forschungsförderungsrat wird vom Bundesminister für Wissenschaft und Forschung beaufsichtigt. Die Abs. 1 und 3 sind entsprechend anzuwenden.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12120779","since":"1982-09-04"} -->
 
@@ -150,6 +265,11 @@ ABSCHNITT VI
 Straf- und Schlußbestimmungen
 § 27. Wer vorsätzlich eine Tatsache, die ihm als Mitglied eines der in den §§ 5, 12 und 17 Abs. 1 angeführten Organe, als Sachverständigem (§ 20) oder als Angestelltem des Fonds zur Förderung der wissenschaftlichen Forschung oder des Forschungsförderungsfonds für die gewerbliche Wirtschaft bekanntgeworden ist und deren Geheimhaltung im berechtigten Interesse eines der beiden Fonds oder des Forschungsförderungsrates oder eines Förderungswerbers geboten ist, unbefugt offenbart oder zu seinem oder eines Dritten Vorteil verwertet, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (BGBl. Nr. 422/1974, Art. II, III und IV; BGBl. Nr. 341/1981, Art. II Z 1 und 16)
+
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR12120781","since":"1993-02-13"} -->
+
+§ 27a. Die zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. Nr. 102/1993 laufende Funktionsperiode des Präsidiums des Forschungsförderungsfonds für die gewerbliche Wirtschaft (§ 12 lit. b) endet am 31. Jänner 1995.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12120782","since":"1982-09-04"} -->
