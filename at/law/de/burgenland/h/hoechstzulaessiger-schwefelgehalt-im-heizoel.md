@@ -24,18 +24,16 @@ language_status: "official"
 (3) Die Vertragsparteien stimmen überein, Abweichungen von Art. 2 Abs. 1 nur dann zuzulassen, wenn das mit der Vereinbarung angestrebte Ziel nicht beeinträchtigt wird.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"LBG40010424","since":"1989-07-18","amended_by":"LGBl. Nr. 41/1989"} -->
+<!-- {"label":"Art. 2","id":"LBG12002757","since":"1994-02-04","amended_by":"LGBl. Nr. 13/1994"} -->
 
-Artikel 2
-Höchstzulässiger Schwefelgehalt im Heizöl
+**Artikel 2**
+**Höchstzulässiger Schwefelgehalt im Heizöl**
 (1) Die Vertragsparteien stimmen überein, daß der höchstzulässige Schwefelgehalt im Heizöl, soweit nicht Art. 1 Abs. 2 und 3 anderes bestimmt, mit folgenden prozentuellen Massenanteilen festgelegt wird:
-1. bei Heizöl extra leicht - Ofenheizöl ...... 0,20 %,
-2. bei Heizöl leicht ......................... 0,30 %,
-3. bei Heizöl mittel ......................... 0,60 %,
-4. bei Heizöl schwer
-a) bis einschließlich 31. Dezember 1991 ... 2,00 %,
-b) ab 1. Jänner 1992 ...................... 1,00 %.
-(2) Die Vertragsparteien stimmen überein, daß strengere Bestimmungen, die von den Vertragsparteien im Rahmen ihrer Rechtsvorschriften für örtliche Teilbereiche wegen deren besonderer Schutzwürdigkeit oder Gefährdung erlassen werden, den allgemeinen Vorschriften des Art. 1 nicht entgegenstehen.
+- 1. Bei Heizöl extraleicht - Ofenheizöl 0,10 %
+- 2. Bei Heizöl leicht 0,20 %
+- 3. Bei Heizöl mittel 0,60 %
+- 4. Bei Heizöl schwer 1,00 %.
+(2) Die Vertragsparteien stimmen überein, daß strengere Bestimmun gen, die von den Vertragsparteien im Rahmen ihrer Rechtsvorschriften für örtliche Teilbereiche wegen deren besonderer Schutzwürdigkeit oder Gefährdung erlassen werden, den allgemeinen Vorschriften des Art. 1 nicht entgegenstehen.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"LBG12002758","since":"1983-07-12"} -->
