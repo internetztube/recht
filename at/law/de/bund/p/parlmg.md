@@ -41,10 +41,10 @@ language_status: "official"
 (5) Seitens des parlamentarischen Mitarbeiters bestehen gegenüber dem Bund keine wie immer gearteten Rechtsansprüche aus seinem Vertrag mit dem Mitglied des Nationalrates. Durch die ausbezahlte Vergütung wird die Republik Österreich auch nicht Dienstgeber.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12016248","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 3","id":"NOR12016183","since":"1998-01-01","amended_by":"BGBl. I Nr. 138/1997"} -->
 
 **Vergütungsfähige Aufwendungen**
-§ 3. (1) Der monatliche Vergütungsanspruch für die Aufwendungen nach Abs. 2 ist der Höhe nach begrenzt mit 35 vH des monatlichen Gehaltes eines Bundesbeamten der allgemeinen Verwaltung, Dienstklasse IX, Gehaltsstufe 6 zuzüglich der anteiligen Sonderzahlungen.
+§ 3. (1) Der monatliche Vergütungsanspruch für die Aufwendungen nach Abs. 2 ist der Höhe nach begrenzt mit 100 vH des monatlichen Gehalts eines Bundesbeamten der allgemeinen Verwaltung, Dienstklasse V, Gehaltsstufe 9 zuzüglich der anteiligen Sonderzahlungen.
 (2) Bis zum Höchstbetrag im Sinne des Abs. 1 werden für den Zeitraum eines Jahres vergütet:
 Das laufende Entgelt für die Dienstverträge einschließlich aller Abgaben und sonstigen Kosten, die dem Mitglied des Nationalrates im Zusammenhang mit dem Dienstverhältnis kraft Gesetzes erwachsen sowie Honorare aus Werkverträgen einschließlich der Umsatzsteuer und anderer, dem Mitglied aus dem Vertrag erwachsenden Steuern und Abgaben. Die Vergütung gebührt längstens bis zum Ende des Monats, in dem das Mitglied aus dem Nationalrat ausscheidet; beim Ausscheiden des Mitgliedes des Nationalrates gebührt die monatliche Vergütung insoweit und so lange weiter, als Ansprüche aus einer gesetzlich einzuhaltenden Kündigungsfrist eines Dienstvertrages (§ 5) bzw. für Leistungen aus einem Werkvertrag bis zum dreifachen Höchstbetrag gemäß Abs. 1 bestehen.
 (3) Zusätzlich und soweit das laufende Entgelt einschließlich der Nebenkosten im Sinne des Abs. 2 innerhalb der Höchstgrenze gemäß Abs. 2 seine Deckung gefunden hat, werden vergütet:
