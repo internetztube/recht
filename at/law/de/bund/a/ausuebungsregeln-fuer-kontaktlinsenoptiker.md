@@ -23,11 +23,6 @@ language_status: "official"
 
 § 2. Das Anpassen von Kontaktlinsen darf nur dann vorgenommen werden, wenn bezüglich jener Person, der Kontaktlinsen angepaßt werden sollen, eine schriftliche Bestätigung eines Facharztes für Augenheilkunde vorliegt, daß keine Krankheit oder kein Zustand des Auges festgestellt worden ist, die das Anpassen von Kontaktlinsen ausschließen.
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR12071060","since":"1977-01-01"} -->
-
-§ 3. Eine Werbung für den Kleinhandel mit Kontaktlinsen und das Anpassen der Kontaktlinsen darf nur derart erfolgen, daß Kontaktlinsen mit einem die vorerwähnten Tätigkeiten betreffenden schriftlichen Hinweis in den Schaufenstern und Betriebsräumen der Gewerbetreibenden und auf Ausstellungen anläßlich von Fachkongressen zur Schau gestellt werden. Außerdem sind fachliche Informationen in Fachzeitschriften zulässig.
-
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12071061","since":"1977-01-01"} -->
 
