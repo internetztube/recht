@@ -2133,6 +2133,20 @@ Ereignisse im Bergbaubetrieb.
 Fahrbuch.
 § 351. Bei jedem Bergbau sind sämtliche bergpolizeilichen Verfügungen der Berghauptmannschaft, die den Bergbau betreffen, in einem eigenen Buche (Fahrbuch) zu sammeln.
 
+## § 352
+<!-- {"label":"§ 352","id":"NOR40008952","since":"1995-08-05","amended_by":"BGBl. Nr. 518/1995"} -->
+
+**Anwendung einschlägiger Vorschriften.**
+§ 352. (1) Soweit diese Verordnung im einzelnen Falle keine Regelung trifft, sind unter Berücksichtigung der besonderen Verhältnisse im Bergbau von der Verordnung zum Schutze der bei Erzeugung von Bleiverbindungen, Bleilegierungen und Bleiwaren beschäftigten Personen, BGBl. Nr. 184/1923,
+Verordnung zum Schutze der mit Anstreicher-, Lackierer- und Malerarbeiten beschäftigten Personen, BGBl. Nr. 186/1923,
+Verordnung über die Lagerung von brennbaren Flüssigkeiten in gewerblichen Betrieben, BGBl. Nr. 49/1930,
+Benzolverordnung, BGBl. Nr. 205/1934, Azetylenverordnung, BGBl. Nr. 75/1951,
+Allgemeinen Dienstnehmerschutzverordnung, BGBl. Nr. 265/1951, Maschinen-Schutzvorrichtungsverordnung, BGBl. Nr. 266/1951, Verordnung über Vorschriften zum Schutze des Lebens und der Gesundheit von Dienstnehmern bei Ausführung von Bauarbeiten, BGBl. Nr. 267/1954,
+Verordnung über den Schutz des Lebens und der Gesundheit von Dienstnehmern in Eisen- und Stahlhüttenbetrieben, BGBl. Nr. 122/1955,
+Verordnung über den Schutz der Dienstnehmer beim Betrieb von Steinbrüchen, Lehm-, Ton-, Sand- und Kiesgruben sowie bei Haldenabtragungen, BGBl. Nr. 253/1955,
+Bauordnung des betreffenden Bundeslandes und Feuerpolizeiordnung des betreffenden Bundeslandes in der jeweils geltenden Fassung die Bestimmungen zum Schutze des Lebens und der Gesundheit von Personen und zum Schutze von Sachen sinngemäß anzuwenden.
+(2) Im übrigen sind die anerkannten Regeln der Technik einzuhalten.
+
 ## § 353
 <!-- {"label":"§ 353","id":"NOR40008953","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
@@ -2169,3 +2183,11 @@ Ausnahmen.
 (4) Für den Geltungsbereich dieser Verordnung wird gleichzeitig außer Kraft gesetzt:
 die Verordnung, betreffend den Verkehr mit Mineralölen, RGBl. Nr. 12/1901,
 die Polizeiverordnung vom 23. Mai 1940, Deutsches RGBl. I S. 819, über ärztliche Anlegeuntersuchungen im Bergbau.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR40008960","since":"1995-08-05"} -->
+
+**Artikel III**
+**(Anm.: aus BGBl. Nr. 518/1995, zu § 352, BGBl. Nr. 114/1959)**
+(1) (Anm.: Inkrafttretensbestimmung)
+(2) § 352 Abs. 1 der als Bundesgesetz in Geltung stehenden Allgemeinen Bergpolizeiverordnung, BGBl. Nr. 114/1959, tritt, soweit danach die Verordnung zum Schutze der bei Erzeugung von Bleiverbindungen, Bleilegierungen und Bleiwaren beschäftigten Personen, BGBl. Nr. 184/1923, die Verordnung zum Schutze der mit Anstreicher-, Lackierer- und Malerarbeiten beschäftigten Personen, BGBl. Nr. 186/1923, die Benzolverordnung, BGBl. Nr. 205/1934, die Allgemeine Dienstnehmerschutzverordnung, BGBl. Nr. 265/1951, die Maschinen-Schutzvorrichtungsverordnung, BGBl. Nr. 266/1951, und die Verordnung über den Schutz des Lebens und der Gesundheit von Dienstnehmern in Eisen- und Stahlhüttenbetrieben, BGBl. Nr. 122/1955, in der jeweils geltenden Fassung sinngemäß anzuwenden sind, außer Kraft.
