@@ -12,6 +12,21 @@ language_status: "official"
 
 # Erlassung der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Friedhofs- und Ziergärtner
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12073361","since":"1982-04-27","amended_by":"BGBl. Nr. 183/1982"} -->
+
+**Gliederung der Lehrabschlußprüfung**
+§ 1. (1) Die Lehrabschlußprüfung im Lehrberuf Friedhofs- und Ziergärtner gliedert sich in eine praktische und in eine theoretische Prüfung.
+(2) Die praktische Prüfung umfaßt die Gegenstände
+- a) Prüfarbeit,
+- b) Fachgespräch.
+(3) Die theoretische Prüfung umfaßt die Gegenstände
+- a) Fachrechnen,
+- b) Fachkunde,
+- c) Pflanzenkunde.
+Die Prüfung in den Gegenständen a) bis c) erfolgt schriftlich.
+(4) Die Gegenstände der theoretischen Prüfung sind nicht zu prüfen, wenn der Prüfling die Erreichung des Lehrzieles der letzten Klasse der fachlichen Berufsschule gemäß § 4 Abs. 1 der Verordnung BGBl. Nr. 170/1974 nachgewiesen hat.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12069634","since":"1974-05-15"} -->
 
@@ -63,3 +78,20 @@ handelsübliche Pflanzen.
 § 4. (1) Die Lehrabschlußprüfung kann wiederholt werden, wenn sie nicht bestanden wurde.
 (2) Wenn mehr als drei Prüfungsgegenstände mit „nichtgenügend“ bewertet wurden, ist die gesamte Prüfung zu wiederholen; andernfalls ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken.
 (3) Ist die Wiederholungsprüfung auf die mit „nichtgenügend“ bewerteten Gegenstände zu beschränken, hat die Prüfungskommission unter Berücksichtigung der festgestellten Mängel an Fertigkeiten und Kenntnissen eine Wiederholungsprüfung zuzulassen, die frühestens drei, spätestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung zu liegen hat. Ansonsten darf die Wiederholungsprüfung frühestens sechs Monate nach der nichtbestandenen Lehrabschlußprüfung liegen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12073362","since":"1982-04-27","amended_by":"BGBl. Nr. 183/1982"} -->
+
+**Zusatzprüfung**
+§ 5. (1) Nach erfolgreich abgelegter Lehrabschlußprüfung im Lehrberuf Landschaftsgärtner (Garten- und Grünflächengestalter) kann eine Zusatzprüfung im Lehrberuf Friedhofs- und Ziergärtner abgelegt werden. Diese hat den Gegenstand „Fachgespräch“ zu umfassen.
+(2) Nach erfolgreich abgelegter Lehrabschlußprüfung im Lehrberuf „Blumenbinder und -händler (Florist)“ kann eine Zusatzprüfung im Lehrberuf Friedhofs- und Ziergärtner abgelegt werden. Diese hat die Gegenstände „Prüfarbeit“ und „Fachgespräch“ zu umfassen.
+(3) Für die Zusatzprüfung gemäß Abs. 1 gilt § 2 Abs. 4 bis 6 sinngemäß.
+(4) Für die Zusatzprüfung gemäß Abs. 2 gilt § 2 sinngemäß.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12073363","since":"1982-04-27","amended_by":"BGBl. Nr. 183/1982"} -->
+
+**Schlußbestimmungen**
+§ 6. (1) Auf die Durchführung der Lehrabschlußprüfung im Lehrberuf Friedhofs- und Ziergärtner ist im übrigen die Verordnung BGBl. Nr. 170/1974 anzuwenden.
+(2) Diese Verordnung tritt mit 15. Mai 1974 in Kraft.
+(3) Hinsichtlich der Personen, die vor dem 15. Mai 1974 zur Lehrabschlußprüfung angetreten sind, diese nicht bestanden haben und die bis 31. Dezember 1974 zu einer Wiederholungsprüfung antreten, tritt diese Verordnung mit 1. Jänner 1975 in Kraft.
