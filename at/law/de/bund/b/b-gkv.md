@@ -13,16 +13,16 @@ language_status: "official"
 # Bundes-Grenzwerteverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40036297","since":"2002-11-01"} -->
+<!-- {"label":"§ 1","id":"NOR40040629","since":"2003-10-01","amended_by":"BGBl. II Nr. 231/2003"} -->
 
-Anwendung von Bestimmungen der GKV 2001
-§ 1. (1) Die Bestimmungen des § 1 Abs. 2 bis 5, der Abschnitte 1 bis 3 sowie der Anhänge der Verordnung des Bundesministers für Wirtschaft und Arbeit über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe (Grenzwerteverordnung 2001 - GKV 2001), BGBl. II Nr. 253/2001, sind in den Dienststellen des Bundes mit Ausnahme von Betrieben des Bundes mit der Maßgabe anzuwenden, dass
+Anwendung von Bestimmungen der GKV 2003
+§ 1. (1) Die Bestimmungen des § 1 Abs. 2 bis 5, der Abschnitte 1 bis 3 sowie der Anhänge der Verordnung des Bundesministers für Wirtschaft und Arbeit über Grenzwerte für Arbeitsstoffe und über krebserzeugende Arbeitsstoffe (Grenzwerteverordnung 2003 - GKV 2003), BGBl. II Nr. 253/2001 in der Fassung BGBl. II Nr. 184/2003, sind in den Dienststellen des Bundes mit Ausnahme von Betrieben des Bundes mit der Maßgabe anzuwenden, dass
 - 1. in allen Zitaten an die Stelle des Ausdruckes "ASchG" der Ausdruck "B-BSG",
 - 2. an die Stelle der Begriffe "Arbeitnehmerin" oder "Arbeitnehmer" der Begriff "Bedienstete" oder "Bediensteter" und
 - 3. an die Stelle des Begriffes "Arbeitgeber" oder "Arbeitgeberin" der Begriff "Dienstgeber"
 im jeweils richtigen grammatikalischen Zusammenhang tritt.
-(2) § 11 GKV 2001 ist mit der Maßgabe anzuwenden, dass an die Stelle des Zitates "§ 95 Abs. 2" das Zitat "§ 87 Abs. 2" tritt.
-(3) Verweise auf die GKV 2001 beziehen sich auf die in Abs. 1 angeführte Fassung.
+(2) § 11 GKV 2003 ist mit der Maßgabe anzuwenden, dass an die Stelle des Zitates "§ 95 Abs. 2" das Zitat "§ 87 Abs. 2" tritt.
+(3) Verweise auf die GKV 2003 beziehen sich auf die in Abs. 1 angeführte Fassung.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40040631","since":"2003-04-26","amended_by":"BGBl. II Nr. 231/2003"} -->
