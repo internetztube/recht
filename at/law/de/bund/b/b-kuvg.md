@@ -260,11 +260,11 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
   - a) das Gehalt oder der sonstige monatliche Bezug,
   - b) die Haushaltszulage sowie die Kinderzulage,
   - c) die ruhegenußfähigen (pensionsfähigen) Zulagen,
-  - d) die Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971,
+  - d) die Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Pensionsgesetzes 1965,
   - e) allfällige Teuerungszulagen,
   - f) Vergütungen auf Grund einer Nebentätigkeit nach § 25 des Gehaltsgesetzes 1956 oder einer vergleichbaren landesgesetzlichen Regelung und Vergütungen für andere Tätigkeiten, zu denen der Versicherte durch den Dienstgeber oder dessen Beauftragten herangezogen wurde,
   - g) finanzielle Zuwendungen, die eine (ausgegliederte) Einrichtung ihr zur Dienstleistung zugewiesenen Bundes-(Landes-, Gemeinde)Bediensteten gewährt;
-- 2. für die in § 1 Abs. 1 Z 7 und 14 lit. b genannten Versicherten die dort bezeichneten Pensionsleistungen, ausgenommen die Nebengebührenzulage im Sinne des Nebengebührenzulagengesetzes;
+- 2. für die in § 1 Abs. 1 Z 7 und 14 lit. b genannten Versicherten die dort bezeichneten Pensionsleistungen, ausgenommen die Nebengebührenzulage im Sinne des Pensionsgesetzes 1965;
 - 3. für die in § 1 Abs. 1 Z 8 bis 11 und 16 genannten Versicherten der auf den Kalendermonat entfallende Teil der Entschädigung, die auf Grund der in Betracht kommenden gesetzlichen Vorschrift gebührt;
 - 4. für die in § 1 Abs. 1 Z. 12 genannten Versicherten die dort bezeichneten Leistungen;
 - 5. für die im § 1 Abs. 1 Z 17 genannten Versicherten das Entgelt im Sinne des § 49 ASVG sowie Vergütungen für sonstige Tätigkeiten, zu denen der Versicherte durch den Dienstgeber oder dessen Beauftragten herangezogen wurde;
@@ -383,7 +383,7 @@ Der Beitrag ist von der die Zusatzpensionsleistung auszahlenden Stelle einzubeha
 - 1. für die in § 1 Abs. 1 Z. 1, 2, 4, 5 und 14 lit. a genannten Versicherten
   - a) das Gehalt oder der sonstige monatliche Bezug,
   - b) die ruhegenußfähigen (pensionsfähigen) Zulagen,
-  - c) die Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Nebengebührenzulagengesetzes,
+  - c) die Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Pensionsgesetzes 1965,
   - d) allfällige Teuerungszulagen,
   - e) finanzielle Zuwendungen, die eine (ausgegliederte) Einrichtung ihr zur Dienstleistung zugewiesenen Bundes-(Landes-, Gemeinde)Bediensteten gewährt;
 - 2. für die in § 1 Abs. 1 Z. 3 genannten Versicherten die Dienstbezüge, soweit diese nach den Bestimmungen des Bundestheaterpensionsgesetzes als Ruhegenußermittlungsgrundlage gelten;
@@ -1178,7 +1178,7 @@ Wochengeld gemäß den §§ 162 sowie 165 bis 168.
 <!-- {"label":"§ 93","id":"NOR40120575","since":"2003-01-01","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Bemessungsgrundlage**
-§ 93. (1) Bemessungsgrundlage ist unbeschadet der Bestimmungen der Abs. 2, 3, 3a und 3b das Gehalt (der sonstige monatliche Bezug) bzw. die Entschädigung des Versicherten im Zeitpunkt des Eintrittes des Versicherungsfalles einschließlich der ruhegenußfähigen (pensionsfähigen) Zulagen, der Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, allfällige Teuerungszulagen und finanzielle Zuwendungen einer (ausgegliederten) Einrichtung, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Nebengebührenzulagengesetzes. Kürzungen des Gehaltes (des sonstigen monatlichen Bezuges) im Einzelfall auf Grund dienstrechtlicher Vorschriften bleiben außer Betracht.
+§ 93. (1) Bemessungsgrundlage ist unbeschadet der Bestimmungen der Abs. 2, 3, 3a und 3b das Gehalt (der sonstige monatliche Bezug) bzw. die Entschädigung des Versicherten im Zeitpunkt des Eintrittes des Versicherungsfalles einschließlich der ruhegenußfähigen (pensionsfähigen) Zulagen, der Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, allfällige Teuerungszulagen und finanzielle Zuwendungen einer (ausgegliederten) Einrichtung, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Pensionsgesetzes 1965. Kürzungen des Gehaltes (des sonstigen monatlichen Bezuges) im Einzelfall auf Grund dienstrechtlicher Vorschriften bleiben außer Betracht.
 (2) Bemessungsgrundlage für die im § 1 Abs. 1 Z. 3 genannten Versicherten ist ihr Dienstbezug im Zeitpunkt des Eintrittes des Versicherungsfalles, soweit dieser nach den Bestimmungen des Bundestheaterpensionsgesetzes, BGBl. Nr. 159/1958, als Ruhegenußermittlungsgrundlage gilt.
 (3) Bemessungsgrundlage für die in § 1 Abs. 1 Z. 10 lit. b, 13 und 15 genannten Versicherten ist der Betrag von 188,95 €.
 (3a) Bemessungsgrundlage für die im § 1 Abs. 1 Z 17 genannten Versicherten ist ihr Entgelt im Sinne des § 49 ASVG im Monat des Eintrittes des Versicherungsfalles.
