@@ -4345,7 +4345,7 @@ der Gesamtbemessungsgrundlage begrenzt mit 60% der Gesamtbemessungsgrundlage geb
 - 1a. mit 1. Jänner 2002 § 93 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001;
 - 2. rückwirkend mit 1. Oktober 2000 § 258 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001.
 (2) Die §§ 24b und 258 Abs. 3 treten mit Ablauf des 31. Dezember 2000 außer Kraft.
-(3) Mit Ablauf des 31. Dezember 2004 treten § 170a und die in § 258 Abs. 2 genannten Bestimmungen in der am 31. Dezember 2004 geltenden Fassung außer Kraft und in der am 31. Dezember 1996 in Geltung gestandenen Fassung – mit Ausnahme des § 170a – wieder in Kraft.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 71/2005)
 (4) Der Behandlungsbeitrag-Ambulanz nach § 85a ist für das Jahr 2001 erst für Behandlungsfälle ab dem 1. März 2001 einzuheben. Bis zu diesem Zeitpunkt ist § 80 Abs. 2 in der am 31. Dezember 2000 geltenden Fassung weiterhin anzuwenden.
 (5) Am 31. Dezember 2000 geltende, nach § 149 ASVG vertraglich festgelegte Verpflegskosten pro Tag für Privatkrankenanstalten, die vom Vertrag zwischen Hauptverband und Wirtschaftskammer Österreich erfasst sind, sind für das Jahr 2001 um 3,3% zu erhöhen.
 
