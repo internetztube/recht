@@ -69,7 +69,7 @@ Diese Einrichtungen gelten nicht als Erwerber im Sinne des Abs. 2 Z 2. Die Abs. 
 Art. 2. Wer im Inland ein neues Fahrzeug liefert, das bei der Lieferung in das übrige Gemeinschaftsgebiet gelangt, wird, wenn er nicht Unternehmer im Sinne des § 2 ist, für diese Lieferung wie ein Unternehmer behandelt. Dasselbe gilt, wenn der Lieferer eines neuen Fahrzeugs Unternehmer im Sinne des § 2 ist und die Lieferung nicht im Rahmen des Unternehmens ausführt.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12054191","since":"1995-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12054649","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
 **Lieferung**
 Art. 3. (1) Als Lieferung gegen Entgelt gilt:
@@ -77,7 +77,7 @@ Art. 3. (1) Als Lieferung gegen Entgelt gilt:
   - a) zur Ausführung einer Werklieferung oder einer Lieferung, bei der sich der Lieferort nach Art. 3 Abs. 3 bestimmt;
   - b) zur Ausführung einer Lieferung, deren Lieferort sich nach § 3 Abs. 11 bestimmt;
   - c) zur Ausführung einer steuerfreien Lieferung im Sinne des § 7 oder Art. 7;
-  - d) zur Materialgestellung zur Ausführung einer sonstigen Leistung im Sinne der Z 2;
+  - d) zur Materialgestellung zur Ausführung einer sonstigen Leistung im Sinne des Art. 1 Abs. 3 Z 2;
   - e) damit an dem Gegenstand durch einen anderen Unternehmer eine sonstige Leistung erbracht wird;
   - f) vorübergehend zur Ausführung einer sonstigen Leistung und der Unternehmer im Inland einen Wohnsitz oder Sitz hat;
   - g) während höchstens 24 Monaten in dem Gebiet eines anderen Mitgliedstaats, in dem für die Einfuhr des gleichen Gegenstands aus einem Drittland im Hinblick auf eine vorübergehende Verwendung die Regelung über die vollständige Befreiung von Eingangsabgaben bei der vorübergehenden Einfuhr gelten würde.
@@ -102,15 +102,16 @@ Ort des innergemeinschaftlichen Erwerbs
 (8) Der innergemeinschaftliche Erwerb wird in dem Gebiet des Mitgliedstaates bewirkt, in dem sich der Gegenstand am Ende der Beförderung oder Versendung befindet. Verwendet der Erwerber gegenüber dem Lieferer eine ihm von einem anderen Mitgliedstaat erteilte Umsatzsteuer-Identifikationsnummer, so gilt der Erwerb solange in dem Gebiet dieses Mitgliedstaates als bewirkt, bis der Erwerber nachweist, daß der Erwerb durch den im ersten Satz bezeichneten Mitgliedstaat besteuert worden ist. Im Falle des Nachweises gilt § 16 sinngemäß.
 
 ## Art. 3a
-<!-- {"label":"Art. 3a","id":"NOR12054192","since":"1995-01-01"} -->
+<!-- {"label":"Art. 3a","id":"NOR12054638","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
-**Sonstige Leistung**
+Sonstige Leistung
 Vermittlungsleistungen
 Art. 3a. (1) Verwendet bei einer Vermittlungsleistung der Leistungsempfänger gegenüber dem Vermittler eine ihm von einem anderen Mitgliedstaat erteilte Umsatzsteuer-Identifikationsnummer, so gilt die unter dieser Nummer in Anspruch genommene Vermittlungsleistung als in dem Gebiet des anderen Mitgliedstaates ausgeführt. Diese Regelung gilt nicht für die unter § 3a Abs. 6 und Abs. 10 Z 11 fallenden Vermittlungsleistungen.
 Beförderungsleistungen und damit zusammenhängende sonstige Leistungen
 (2) Die Beförderung eines Gegenstandes, die in dem Gebiet eines Mitgliedstaates beginnt und in dem Gebiete eines anderen Mitgliedstaates endet (innergemeinschaftliche Beförderung eines Gegenstandes), wird an dem Ort ausgeführt, an dem die Beförderung des Gegenstandes beginnt. Verwendet der Leistungsempfänger gegenüber dem Beförderungsunternehmer eine ihm von einem anderen Mitgliedstaat erteilte Umsatzsteuer-Identifikationsnummer, so gilt die unter dieser Nummer in Anspruch genommene Beförderungsleistung als in dem Gebiet des anderen Mitgliedstaates ausgeführt.
 (3) Für in § 3a Abs. 8 lit. b bezeichnete Leistungen, die im Zusammenhang mit der innergemeinschaftlichen Beförderung eines Gegenstandes stehen, gilt Abs. 1 erster Satz entsprechend.
 (4) Die Vermittlung der innergemeinschaftlichen Beförderung eines Gegenstandes wird an dem Ort erbracht, an dem die Beförderung des Gegenstandes beginnt.
+(5) Im Falle einer unfreien Versendung (§ 12 Abs. 2 Z 3) gilt die Beförderung als für das Unternehmen des Empfängers der Sendung ausgeführt, wenn diesem die Rechnung über die Beförderung erteilt wird.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12054193","since":"1995-01-01"} -->
@@ -120,23 +121,29 @@ Art. 4. (1) Bei dem innergemeinschaftlichen Erwerb sind Verbrauchsteuern, die vo
 (2) Der Umsatz wird bei Verbringen eines Gegenstandes im Sinne des Art. 1 Abs. 3 Z 1 und Art. 3 Abs. 1 Z 1 gemäß § 4 Abs. 8 lit. a bemessen.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12054195","since":"1995-01-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12054639","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
 **Steuerbefreiungen**
-Art. 6. (1) Steuerfrei sind die innergemeinschaftlichen Lieferungen (Art. 7).
+Art. 6. (1) Steuerfrei sind:
+- 1. die innergemeinschaftlichen Lieferungen;
+- 2. folgende sonstige Leistungen an einen Unternehmer, der keinen Wohnsitz (Sitz) im Inland hat, wenn dieser eine ihm von einem anderen Mitgliedstaat erteilte Umsatzsteuer-Identifikationsnummer verwendet und im Fall der Steuerpflicht dieser Leistungen den Vorsteuerabzug voll in Anspruch nehmen könnte:
+  - a) die nicht als innergemeinschaftliche Lieferung (Art. 3 Abs. 1 Z 2) geltende Bearbeitung oder Verarbeitung eines beweglichen Gegenstandes auf Grund eines Werkvertrages sowie die Begutachtung eines derartigen Gegenstandes,
+  - b) die inländische Beförderung eines Gegenstandes und die damit in Zusammenhang stehenden in § 3a Abs. 8 lit. b bezeichneten Leistungen, wenn die Beförderung in unmittelbarem Zusammenhang mit einer innergemeinschaftlichen Beförderung dieses Gegenstandes erfolgt.
+Die Voraussetzungen der Steuerbefreiung müssen vom Unternehmer buchmäßig nachgewiesen sein. In den Fällen der lit. a muß der Unternehmer insbesondere durch behördliche Bescheinigung des Staates, in dem der Leistungsempfänger ansässig ist, nachweisen, daß dieser als Unternehmer unter einer Steuernummer eingetragen ist; diese Bescheinigung darf im Zeitpunkt der Ausführung der Leistung nicht älter als ein Jahr sein.
 (2) Steuerfrei ist der innergemeinschaftliche Erwerb
-- 1. der in § 6 Abs. 1 Z 8 lit. f und j sowie in Z 21 bezeichneten Gegenstände,
+- 1. der in § 6 Abs. 1 Z 8 lit. f bis k sowie in Z 21 bezeichneten Gegenstände,
 - 2. der in § 6 Abs. 1 Z 4 und Z 8 lit. b und d, in § 9 Abs. 1 Z 1, 2 und 3 sowie der in § 9 Abs. 2 Z 1, 2 und 3 bezeichneten Gegenstände unter den in diesen Vorschriften bezeichneten Voraussetzungen,
 - 3. der Gegenstände, deren Einfuhr (§ 1 Abs. 1 Z 3) nach den für die Einfuhrumsatzsteuer geltenden Vorschriften steuerfrei wäre,
 - 4. der Gegenstände, die zur Ausführung von steuerfreien Umsätzen verwendet werden, für die der Ausschluß vom Vorsteuerabzug nach § 12 Abs. 3 nicht eintritt.
 (3) Steuerfrei ist die Einfuhr der Gegenstände, die vom Anmelder im Anschluß an die Einfuhr unmittelbar zur Ausführung von innergemeinschaftlichen Lieferungen (Art. 7) verwendet werden; der Anmelder hat das Vorliegen der Voraussetzungen des Art. 7 buchmäßig nachzuweisen.
 (4) § 6 Abs. 1 Z 3 lit. a und Z 5 lit. a gilt nicht für die innergemeinschaftlichen Beförderungen von Gegenständen (Art. 3a Abs. 2) und die Vermittlung dieser Umsätze, ausgenommen die Beförderungen nach und von den Inseln, die die autonomen Regionen Azoren und Madeira bilden.
+(5) § 6 Abs. 1 Z 27 gilt nicht für die innergemeinschaftliche Lieferung neuer Fahrzeuge.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12054196","since":"1995-01-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12054640","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
 **Innergemeinschaftliche Lieferung**
-Art. 7. (1) Eine innergemeinschaftliche Lieferung (Art. 6 Abs. 1) liegt vor, wenn bei einer Lieferung die folgenden Voraussetzungen erfüllt sind:
+Art. 7. (1) Eine innergemeinschaftliche Lieferung (Art. 6 Abs. 1 Z 1) liegt vor, wenn bei einer Lieferung die folgenden Voraussetzungen vorliegen:
 - 1. Der Unternehmer oder der Abnehmer hat den Gegenstand der Lieferung in das übrige Gemeinschaftsgebiet befördert oder versendet;
 - 2. der Abnehmer ist
   - a) ein Unternehmer, der den Gegenstand der Lieferung für sein Unternehmen erworben hat,
@@ -151,53 +158,66 @@ Der Gegenstand der Lieferung kann durch Beauftragte vor der Beförderung oder Ve
 (4) Hat der Unternehmer eine Lieferung als steuerfrei behandelt, obwohl die Voraussetzungen nach Abs. 1 nicht vorliegen, so ist die Lieferung dennoch als steuerfrei anzusehen, wenn die Inanspruchnahme der Steuerbefreiung auf unrichtigen Angaben des Abnehmers beruht und der Unternehmer die Unrichtigkeit dieser Angaben auch bei Beachtung der Sorgfalt eines ordentlichen Kaufmanns nicht erkennen konnte. In diesem Fall schuldet der Abnehmer die entgangene Steuer. In Abholfällen hat der Unternehmer die Identität des Abholenden festzuhalten.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR12054200","since":"1995-01-01"} -->
+<!-- {"label":"Art. 11","id":"NOR12054641","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
 **Ausstellung von Rechnungen in besonderen Fällen**
-Art. 11. (1) Führt der Unternehmer steuerfreie Lieferungen im Sinne des Art. 6 Abs. 1 aus, so ist er zur Ausstellung von Rechnungen verpflichtet, in denen er auf die Steuerfreiheit hinweist. Soweit Unternehmer Lieferungen im Sinne des Art. 3 Abs. 3 und sonstige Leistungen im Sinne des Art. 3a Abs. 1 bis 5 im Inland ausführen, sind sie zur Ausstellung von Rechnungen mit gesondertem Ausweis der Steuer verpflichtet. Der erste Satz gilt auch für Fahrzeuglieferer (Art. 2).
-(2) Wird in Rechnungen über steuerfreie Lieferungen im Sinne des Art. 7 oder über sonstige Leistungen im Sinne des Art. 3a Abs. 1 bis 5 abgerechnet, so sind die Umsatzsteuer-Identifikationsnummer des Unternehmers und die des Leistungsempfängers anzugeben. Das gilt nicht in den Fällen des Art. 1 Abs. 7 und des Art. 2.
+Art. 11. (1) Führt der Unternehmer steuerfreie Lieferungen im Sinne des Art. 6 Abs. 1 aus, so ist er zur Ausstellung von Rechnungen verpflichtet, in denen er auf die Steuerfreiheit hinweist. Soweit Unternehmer Lieferungen im Sinne des Art. 3 Abs. 3 und sonstige Leistungen im Sinne des Art. 3a Abs. 1 bis 4 im Inland ausführen, sind sie zur Ausstellung von Rechnungen mit gesondertem Ausweis der Steuer verpflichtet. Der erste Satz gilt auch für Fahrzeuglieferer (Art. 2).
+(2) Wird in Rechnungen über steuerfreie Lieferungen im Sinne des Art. 7 oder über sonstige Leistungen im Sinne des Art. 3a Abs. 1 bis 4 abgerechnet, so sind die Umsatzsteuer-Identifikationsnummer des Unternehmers und die des Leistungsempfängers anzugeben. Das gilt nicht in den Fällen des Art. 1 Abs. 7 und des Art. 2.
 (3) Rechnungen über die innergemeinschaftlichen Lieferungen von neuen Fahrzeugen an die nicht in Art. 1 Abs. 2 Z 2 genannten Erwerber müssen die in Art. 1 Abs. 8 und 9 bezeichneten Merkmale enthalten. Das gilt auch in den Fällen des Art. 2.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR12054201","since":"1995-01-01"} -->
+<!-- {"label":"Art. 12","id":"NOR12054642","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
 **Vorsteuerabzug**
-Art. 12. (1) Der Unternehmer kann neben den in § 12 Abs. 1 Z 1 und 2 genannten Vorsteuerbeträgen auch die Steuer für den innergemeinschaftlichen Erwerb von Gegenständen für sein Unternehmen abziehen.
-(2) Der Ausschluß vom Vorsteuerabzug (§ 12 Abs. 3) tritt nicht ein, wenn die Umsätze nach Art. 7 steuerfrei sind oder steuerfrei wären.
+Art. 12. (1) Der Unternehmer kann neben den in § 12 Abs. 1 Z 1 und 2 genannten Vorsteuerbeträgen folgende Beträge abziehen:
+- 1. Die Steuer für den innergemeinschaftlichen Erwerb von Gegenständen für sein Unternehmen. Das gilt nicht für die sich auf Grund des Abs. 4 ergebende Steuer für den innergemeinschaftlichen Erwerb;
+- 2. die gemäß Art. 25 Abs. 5 geschuldeten Beträge für Lieferungen, die im Inland für sein Unternehmen ausgeführt worden sind;“
+- 3. die gemäß Art. 19 Abs. 1 Z 3 geschuldeten Beträge für sonstige Leistungen, die im Inland für sein Unternehmen ausgeführt worden sind.
+(2) Der Ausschluß vom Vorsteuerabzug (§ 12 Abs. 3) tritt nicht ein, wenn die Umsätze nach Art. 6 Abs. 1 steuerfrei sind oder steuerfrei wären.
 (3) Für Fahrzeuglieferer (Art. 2) gelten folgende Einschränkungen des Vorsteuerabzugs:
 - 1. Abziehbar ist nur die auf die Lieferung, die Einfuhr oder den innergemeinschaftlichen Erwerb des neuen Fahrzeugs entfallende Steuer.
 - 2. Die Steuer kann nur bis zu dem Betrag abgezogen werden, der für die Lieferung des neuen Fahrzeugs geschuldet würde, wenn die Lieferung nicht steuerfrei wäre.
 - 3. Die Steuer kann erst in dem Zeitpunkt abgezogen werden, in dem der Fahrzeuglieferer die innergemeinschaftliche Lieferung des neuen Fahrzeugs ausführt.
+(4) § 12 Abs. 2 Z 2 gilt nicht für den innergemeinschaftlichen Erwerb.
 
 ## Art. 18
-<!-- {"label":"Art. 18","id":"NOR12054207","since":"1995-01-01"} -->
+<!-- {"label":"Art. 18","id":"NOR12054643","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
 **Aufzeichnungspflichten**
-Art. 18. (1) Aus den Aufzeichnungen müssen die Bemessungsgrundlagen für den innergemeinschaftlichen Erwerb von Gegenständen sowie die hierauf entfallenden Steuerbeträge zu ersehen sein.
+Art. 18. (1) Aus den Aufzeichnungen müssen die Bemessungsgrundlagen
+- – für den innergemeinschaftlichen Erwerb von
+Gegenständen und
+- – für die Lieferungen und sonstigen Leistungen,
+für die die Steuer gemäß Art. 19 Abs. 1 Z 3 und Art. 25 Abs. 5 geschuldet wird,
+jeweils getrennt nach Steuersätzen, sowie die hierauf entfallenden Steuerbeträge zu ersehen sein.
 (2) Gegenstände, die der Unternehmer zu seiner Verfügung vom Inland in das übrige Gemeinschaftsgebiet verbringt, müssen aufgezeichnet werden, wenn es sich um eine vorübergehende Verwendung im Sinne des Art. 3 Abs. 1 Z 1 lit. d bis g handelt.
 (3) Gegenstände, die der Unternehmer zur Ausführung einer sonstigen Leistung im Sinne des Art. 3 Abs. 1 Z 2 vom Auftraggeber erhält, müssen aufgezeichnet werden.
 
 ## Art. 19
-<!-- {"label":"Art. 19","id":"NOR12054208","since":"1995-01-01"} -->
+<!-- {"label":"Art. 19","id":"NOR12054644","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
 **Steuerschuldner, Entstehung der Steuerschuld**
 Art. 19. (1) Steuerschuldner ist in den Fällen
 - 1. des Art. 1 der Erwerber und
-- 2. des Art. 7 Abs. 4 der Abnehmer.
+- 2. des Art. 7 Abs. 4 der Abnehmer;
+- 3. Bei den im Art. 3a genannten Leistungen wird die Steuer vom Empfänger der Leistung geschuldet, wenn
+  - – der leistende Unternehmer im Inland weder einen Wohnsitz (Sitz) noch seinen gewöhnlichen Aufenthalt oder eine Betriebsstätte hat und
+  - – der Leistungsempfänger Unternehmer ist und im Inland Wohnsitz (Sitz), gewöhnlichen Aufenthalt oder eine Betriebsstätte hat.
+Der leistende Unternehmer haftet für diese Steuer.
 (2) Die Steuerschuld entsteht
 - 1. für den innergemeinschaftlichen Erwerb im Sinne des Art. 1 Abs. 1 bis 6 mit Ausstellung der Rechnung, spätestens jedoch am 15. Tag des dem Erwerb folgenden Kalendermonates;
 - 2. für den innergemeinschaftlichen Erwerb von neuen Fahrzeugen im Sinne des Art. 1 Abs. 7 am Tag des Erwerbs;
 - 3. im Fall des Art. 7 Abs. 4 zweiter Satz in dem Zeitpunkt, in dem die Lieferung ausgeführt wird.
 
 ## Art. 20
-<!-- {"label":"Art. 20","id":"NOR12054209","since":"1995-01-01"} -->
+<!-- {"label":"Art. 20","id":"NOR12054645","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
 **Veranlagungszeitraum und Einzelbesteuerung**
-Art. 20. (1) Bei der Berechnung der Steuer ist die Summe der Umsätze gem. Art. 1 Abs. 1, für welche die Steuerschuld im Laufe eines Veranlagungszeitraumes entstanden ist, zu berücksichtigen. Dem ermittelten Betrag ist der nach Art. 7 Abs. 4 zweiter Satz und der auf Grund eines Dreiecksgeschäfts geschuldete Betrag hinzuzurechnen.
+Art. 20. (1) Bei der Berechnung der Steuer ist die Summe der Umsätze gem. Art. 1 Abs. 1, für welche die Steuerschuld im Laufe eines Veranlagungszeitraumes entstanden ist, zu berücksichtigen. Dem ermittelten Betrag sind die nach Art. 7 Abs. 4 zweiter Satz und gemäß Art. 19 Abs. 1 Z 3 geschuldeten Beträge hinzuzurechnen.
 (2) Beim innergemeinschaftlichen Erwerb neuer Fahrzeuge durch andere Erwerber als die in Art. 1 Abs. 2 Z 2 genannten Personen ist die Steuer für jeden einzelnen steuerpflichtigen Erwerb zu berechnen (Fahrzeugeinzelbesteuerung).
 
 ## Art. 21
-<!-- {"label":"Art. 21","id":"NOR12054210","since":"1995-01-01"} -->
+<!-- {"label":"Art. 21","id":"NOR12054646","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
 Voranmeldung und Vorauszahlung, Veranlagung
 **Nichtunternehmer**
@@ -205,7 +225,7 @@ Art. 21. (1) Die Bestimmung des § 21 gilt sinngemäß auch für juristische Per
 **Fahrzeugeinzelbesteuerung**
 (2) In den Fällen der Fahrzeugeinzelbesteuerung (Art. 20 Abs. 2) hat der Erwerber spätestens bis zum Ablauf eines Monates, nach dem die Steuerschuld entstanden ist (Fälligkeitstag), eine Steuererklärung auf amtlichem Vordruck abzugeben, in der er die zu entrichtende Steuer selbst zu berechnen hat (Steueranmeldung). Gibt der Erwerber die Steueranmeldung nicht ab oder erweist sich die Selbstberechnung als nicht richtig, so kann das Finanzamt die Steuer festsetzen. Die Steuer ist spätestens am Fälligkeitstag zu entrichten.
 **Zusammenfassende Meldung**
-(3) Der Unternehmer im Sinne des § 2 hat bis zum Ablauf des auf jedes Kalendervierteljahr (Meldezeitraum) folgenden Kalendermonates, in dem er innergemeinschaftliche Warenlieferungen oder innergemeinschaftliche Warenbewegungen ausgeführt hat, beim Finanzamt eine Meldung auf amtlichem Vordruck abzugeben (Zusammenfassende Meldung), in der er die Angaben nach Abs. 6 zu machen hat. Für die Anwendung dieser Vorschrift gelten auch nichtselbständige juristische Personen im Sinne des § 2 Abs. 2 Z 2 als Unternehmer, sofern sie eine eigene Umsatzsteuer-Identifikationsnummer haben.
+(3) Der Unternehmer im Sinne des § 2 hat bis zum Ablauf des auf jedes Kalendervierteljahr (Meldezeitraum) folgenden Kalendermonates, in dem er innergemeinschaftliche Warenlieferungen oder innergemeinschaftliche Warenbewegungen ausgeführt hat, beim Finanzamt eine Meldung auf amtlichem Vordruck abzugeben (Zusammenfassende Meldung), in der er die Angaben nach Abs. 6 zu machen hat. Für die Anwendung dieser Vorschrift gelten auch nichtselbständige juristische Personen im Sinne des § 2 Abs. 2 Z 2 als Unternehmer, sofern sie eine eigene Umsatzsteuer-Identifikationsnummer haben. Die Zuständigkeit in Angelegenheiten der Zusammenfassenden Meldung richtet sich nach der Zuständigkeit für die Festsetzung der Umsatzsteuer des Unternehmers.
 (4) Eine innergemeinschaftliche Warenlieferung im Sinne dieser Vorschrift ist
 - 1. eine innergemeinschaftliche Lieferung im Sinne des Art. 7 Abs. 1 mit Ausnahme der Lieferungen neuer Fahrzeuge an Abnehmer ohne Umsatzsteuer-Identifikationsnummer;
 - 2. eine innergemeinschaftliche Lieferung im Sinne des Art. 7 Abs. 2 Z 1;
@@ -230,13 +250,13 @@ Auf Lieferungen im Sinne des Art. 3 Abs. 1 Z 2 ist hinzuweisen;
 (11) Der Unternehmer im Sinne des § 2 hat für jeden Voranmeldungszeitraum in der Voranmeldung (§ 21 Abs. 1 und 2) die Bemessungsgrundlagen seiner innergemeinschaftlichen Lieferungen gesondert zu erklären. Die Angaben sind in dem Voranmeldungszeitraum zu machen, in dem die Rechnung für die innergemeinschaftliche Lieferung ausgestellt wird, spätestens jedoch in dem Voranmeldungszeitraum, in dem der auf die Ausführung der innergemeinschaftlichen Lieferung folgende Monat endet. Der zweite Satz gilt für die Steuererklärung (§ 21 Abs. 4) entsprechend.
 
 ## Art. 24
-<!-- {"label":"Art. 24","id":"NOR12054213","since":"1995-01-01"} -->
+<!-- {"label":"Art. 24","id":"NOR12054647","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
-**Innergemeinschaftlicher Warenverkehr mit Gebrauchtgegenständen, Kunstgegenständen, Sammlungsstücken und Antiquitäten**
+**Innergemeinschaftlicher Warenverkehr mit Gebrauchtgegenständen,Kunstgegenständen, Sammlungsstücken und Antiquitäten**
 Art. 24. (1) Die Differenzbesteuerung gemäß § 24 findet keine Anwendung,
 - a) auf die Lieferung und den Eigenverbrauch eines Gegenstandes, den der Wiederverkäufer innergemeinschaftlich erworben hat, wenn auf die Lieferung des Gegenstandes an den Wiederverkäufer die Steuerbefreiung für innergemeinschaftliche Lieferungen im übrigen Gemeinschaftsgebiet angewendet worden ist,
 - b) auf die innergemeinschaftliche Lieferung neuer Fahrzeuge im Sinne des Art. 1 Abs. 8 und 9.
-(2) Der innergemeinschaftliche Erwerb unterliegt nicht der Umsatzsteuer, wenn auf die Lieferung der Gegenstände an den Wiederverkäufer im übrigen Gemeinschaftsgebiet die Differenzbesteuerung (§ 24) angewendet worden ist.
+(2) Der innergemeinschaftliche Erwerb unterliegt nicht der Umsatzsteuer, wenn auf die Lieferung der Gegenstände an den Erwerber im Sinne des Art. 1 Abs. 2 im übrigen Gemeinschaftsgebiet die Differenzbesteuerung (§ 24) angewendet worden ist.
 (3) Die Anwendung des Art. 3 Abs. 3 und die Steuerbefreiung für innergemeinschaftliche Lieferungen (Art. 7 Abs. 1) sind bei der Differenzbesteuerung (§ 24) ausgeschlossen.
 
 ## Art. 25
@@ -270,7 +290,7 @@ Pflichten des Empfängers
 (7) Bei der Berechnung der Steuer gemäß § 20 ist dem ermittelten Betrag der nach Abs. 5 geschuldete Betrag hinzuzurechnen.
 
 ## Art. 27
-<!-- {"label":"Art. 27","id":"NOR12054216","since":"1995-01-01"} -->
+<!-- {"label":"Art. 27","id":"NOR12054648","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
 
 Besondere Aufsichtsmaßnahmen zur Sicherung des Steueranspruches
 Meldepflicht bei Land- und Luftfahrzeuge
@@ -319,8 +339,8 @@ Meldepflicht bei der Lieferung neuer Fahrzeuge
 Vorlage von Urkunden
 (3) Für Erhebungen zur Erfüllung der Auskunftsverpflichtung nach der Verordnung (EWG) Nr. 218/92 des Rates vom 27. Januar 1992 über die Zusammenarbeit der Verwaltungsbehörden auf dem Gebiet der indirekten Besteuerung (MWSt.) (ABl. EG 1992 Nr. L 24 5. 1) gilt die Bundesabgabenordnung sinngemäß.
 Fiskalvertreter
-(4) Ein Unternehmer, der im Inland weder Wohnsitz, noch Sitz oder Betriebsstätte hat und der innergemeinschaftliche Lieferungen, innergemeinschaftliche Erwerbe oder steuerpflichtige Umsätze im Inland tätigt, ausgenommen solche, für die der Leistungsempfänger gemäß § 27 Abs. 4 haftet, hat einen nach Abs. 5 zugelassenen Bevollmächtigten (Fiskalvertreter), der auch Zustellungsbevollmächtigter sein muß, zu beauftragen und dem Finanzamt bekanntzugeben. Der Fiskalvertreter hat alle abgabenrechtlichen Pflichten zu erfüllen, die dem von ihm Vertretenen obliegen. Er ist befugt, die dem ausländischen Unternehmer zustehenden Rechte wahrzunehmen. Er haftet für die Umsatzsteuerschulden des ausländischen Unternehmers, die ab dem Zeitpunkt der Beauftragung entstehen.
-(5) Zugelassene Fiskalvertreter sind Wirtschaftstreuhänder, Rechtsanwälte und Notare mit Wohnsitz oder Sitz im Inland sowie Spediteure, die Mitglieder des Fachverbandes der Spediteure der Wirtschaftskammer Österreichs sind. Weiters ist jeder Unternehmer mit Wohnsitz oder Sitz im Inland über seinen Antrag vom Finanzamt als Fiskalvertreter unter dem Vorbehalt des jeder- zeitigen Widerrufes zuzulassen, wenn er ausreichend zahlungsfähig und in der Lage ist, den abgabenrechtlichen Pflichten nachzukommen. Für das Zulassungsverfahren ist das Finanzamt Graz-Stadt zuständig.
+(4) § 27 Abs. 7 gilt auch für Unternehmer, die innergemeinschaftliche Lieferungen und innergemeinschaftliche Erwerbe ausführen.
+(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 21/1995)
 
 ## Art. 28
 <!-- {"label":"Art. 28","id":"NOR12054217","since":"1995-01-01"} -->
