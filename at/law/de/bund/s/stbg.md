@@ -248,16 +248,14 @@ sofern die Kinder minderjährig, ledig und nicht infolge der Entziehung der Staa
 §24. Die Wiederaufnahme eines Verleihungsverfahrens darf aus den im §69 Abs.1 lit.b und c AVG1950, BGBl. Nr.172, genannten Gründen nur bewilligt oder verfügt werden, wenn der Betroffene hiedurch nicht staatenlos wird.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12061373","since":"1985-07-31"} -->
+<!-- {"label":"§ 25","id":"NOR12066118","since":"1997-08-20","amended_by":"BGBl. I Nr. 109/1997"} -->
 
-**Dienstantritt als Ordentlicher Universitätsprofessor oder als Ordentlicher Hochschulprofessor**
-**(BGBl. Nr. 202/1985, Art. I Z 10)**
-§ 25. (1) (Verfassungsbestimmung) Ein Fremder erwirbt die Staatsbürgerschaft durch den Dienstantritt als Ordentlicher Universitätsprofessor an einer inländischen Universität oder als Ordentlicher Hochschulprofessor an der Akademie der bildenden Künste oder an einer inländischen Kunsthochschule. (BGBl. Nr. 202/1985, Art. I Z 11)
+**Dienstantritt als Universitätsprofessor, als Ordentlicher Universitätsprofessor oder als Ordentlicher Hochschulprofessor**
+§ 25. (1) (Verfassungsbestimmung) Ein Fremder, der nicht die Staatsangehörigkeit eines Landes besitzt, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgern, erwirbt die Staatsbürgerschaft durch den Eintritt in ein öffentlich-rechtliches Dienstverhältnis als Universitätsprofessor (§ 21 des Bundesgesetzes über die Organisation der Universitäten, BGBl. Nr. 805/1993) oder als Ordentlicher Universitätsprofessor (§ 26 des Universitäts-Organisationsgesetzes, BGBl. Nr. 258/1975) an einer inländischen Universität oder als Ordentlicher Hochschulprofessor an der Akademie der bildenden Künste in Wien oder an einer inländischen Kunsthochschule.
 (2) Unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 8 erwerben durch die Erklärung, der Republik als getreue Staatsbürger angehören zu wollen, vom Dienstantritt des Universitäts-(Hochschul)Professors an die Staatsbürgerschaft
 - 1. sein Ehegatte, wenn die Ehe weder von Tisch und Bett noch sonst ohne Auflösung des Ehebandes gerichtlich geschieden ist und dieser nicht infolge der Entziehung der Staatsbürgerschaft nach § 33 Fremder ist;
 - 2. seine Kinder, wenn im Falle einer Verleihung der Staatsbürgerschaft diese nach § 17 auf sie hätte erstreckt werden können.
-(3) Die Erklärungen nach Abs. 2 sind innerhalb eines Jahres, nachdem der Universitäts-(Hochschul)Professor seinen Dienst angetreten hat, schriftlich bei der nach § 39 zuständigen Behörde abzugeben. § 19 Abs. 2 zweiter und dritter Satz ist sinngemäß anzuwenden. Liegen die Voraussetzungen vor, so hat die Behörde mit schriftlichem Bescheid festzustellen, daß die Staatsbürgerschaft mit dem Tag des Dienstantrittes des Universitäts-(Hochschul)Professors erworben wurde. (BGBl. Nr. 202/1985, Art. I Z 12)
-(BGBl. Nr. 170/1983, Art. I Z 20)
+(3) Die Erklärungen nach Abs. 2 sind innerhalb eines Jahres, nachdem der Universitäts-(Hochschul)Professor seinen Dienst angetreten hat, schriftlich bei der nach § 39 zuständigen Behörde abzugeben. § 19 Abs. 2 zweiter und dritter Satz ist sinngemäß anzuwenden. Liegen die Voraussetzungen vor, so hat die Behörde mit schriftlichem Bescheid festzustellen, daß die Staatsbürgerschaft mit dem Tag des Dienstantrittes des Universitäts-(Hochschul)Professors erworben wurde.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12061374","since":"1985-07-31"} -->
