@@ -1,0 +1,90 @@
+---
+title: "Bundesfinanzierungsgesetz"
+short: "BFinG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 763/1992"
+source_id: "10004716"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Bundesfinanzierungsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12051468","since":"1992-12-05"} -->
+
+**Österreichische Bundesfinanzierungsagentur**
+§ 1. (1) (Verfassungsbestimmung) Der Bundesminister für Finanzen ist ermächtigt, zur Durchführung der in § 2 bezeichneten Aufgaben eine Gesellschaft mit beschränkter Haftung zu gründen, die zur Gänze im Eigentum des Bundes steht. Der Sitz der Gesellschaft mit beschränkter Haftung ist Wien. Das Stammkapital beträgt eine Million Schilling.
+(2) Die Gesellschaft mit beschränkter Haftung führt die Firma „Österreichische Bundesfinanzierungsagentur“ (ÖBFA) und ist berechtigt, das Bundeswappen zu führen. Eine Gründermehrheit ist nicht erforderlich. Das GmbH-Gesetz ist auf die ÖBFA mit Ausnahme des § 5 Abs. 2 GmbH-Gesetz nach Maßgabe der Bestimmungen dieses Bundesgesetzes anzuwenden. § 30j Abs. 5 des GmbH-Gesetzes findet auf von der ÖBFA gemäß § 2 im Namen und auf Rechnung des Bundes zu besorgende Aufgaben keine Anwendung.
+(3) Die Bestimmungen des Kreditwesengesetzes und der Gewerbeordnung sind auf die ÖBFA nicht anzuwenden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12051470","since":"1992-12-05"} -->
+
+**Vorstand**
+§ 3. (1) Der Vorstand der ÖBFA besteht aus mindestens zwei vom Bundesminister für Finanzen zu bestellenden Geschäftsführern. Zu Geschäftsführern dürfen nur in den Bereichen des Kredit- oder des Haushaltswesens fachkundige Personen bestellt werden.
+(2) Der Bundesminister für Finanzen kann den Geschäftsführern der ÖBFA Weisungen betreffend die Besorgungen der Aufgaben gemäß § 2 Abs. 1 erteilen.
+(3) Der Bundesminister für Finanzen hat die Bestellung zum Geschäftsführer zu widerrufen, wenn ein Geschäftsführer eine Weisung gemäß Abs. 2 nicht befolgt. In diesen Fällen ist unverzüglich ein neuer Geschäftsführer zu bestellen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12051471","since":"1992-12-05"} -->
+
+§ 4. (1) Jeder der Geschäftsführer ist für sich alleine zur Geschäftsführung berufen. Wenn einer der Geschäftsführer gegen die Vornahme einer zur Geschäftsführung gehörenden Handlung Widerspruch erhebt, so muß dieselbe vorerst unterbleiben und ist die Entscheidung des Aufsichtsrates einzuholen.
+(2) In den folgenden Angelegenheiten hat die Vornahme von Handlungen der Geschäftsführung einstimmig mit Zustimmung des Aufsichtsrates zu erfolgen:
+- 1. Auswahl der Währungen und Finanzierungsinstrumente,
+- 2. Auswahl der Verzinsungsform,
+- 3. Beurteilung (Rating) der Vertragspartner bei Währungstauschverträgen,
+- 4. Neustrukturierungs- und Umschuldungsmaßnahmen,
+- 5. monatliche Festsetzung der Liquidität des Bundes,
+- 6. Festlegung der Veranlagungsrichtlinien und des Ratings der Schuldner bei Agenden gemäß § 2 Z 2 bis 4 und
+- 7. die Durchführung sonstiger Kreditoperationen.
+(3) Der Vorstand hat dem Bundesminister für Finanzen und dem Aufsichtsrat jährlich Bericht über die Erfüllung der Aufgaben der ÖBFA gemäß § 2 Abs. 1 sowie vierteljährlich Zwischenbericht jeweils binnen vier Wochen nach Ablauf des Berichtszeitraumes zu erstatten.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12051472","since":"1992-12-05"} -->
+
+**Aufsichtsrat**
+§ 5. (1) Der Aufsichtsrat besteht aus fünf Mitgliedern. Es dürfen nur in den Bereichen des Kredit- oder des Haushaltswesens fachkundige Personen bestellt werden.
+(2) Außer den in § 30a bis j GmbH-G genannten Personen dürfen auch folgende Personen nicht zu Mitgliedern des Aufsichtsrates bestellt werden:
+- 1. Mitglieder des Nationalrates, des Bundesrates, eines Landtages, der Bundesregierung oder einer Landesregierung sowie
+- 2. Personen, die in Bezug auf die Aufgaben der ÖBFA in einem Interessenkonflikt zu den Interessen des Bundes stehen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12051473","since":"1992-12-05"} -->
+
+§ 6. (1) Außerordentliche Aufsichtsratssitzungen sind auf Antrag des Bundesministers für Finanzen unverzüglich einzuberufen.
+(2) Die Niederschrift über die Aufsichtsratssitzung ist dem Bundesminister für Finanzen unverzüglich zu übermitteln.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12051474","since":"1992-12-05"} -->
+
+§ 7. Der Bund hat die Aufwendungen der ÖBFA unter Einrechnung allfällig geleisteter Vorschüsse in dem Ausmaß abzudecken, in dem diese die Erträge der ÖBFA übersteigen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12051475","since":"1992-12-05"} -->
+
+§ 8. (1) Der Bundesminister für Finanzen ist berechtigt,
+- 1. von der ÖBFA Auskünfte über alle Geschäftsfälle und die Vorlage von Ausweisen in bestimmter Form und Gliederung zu verlangen,
+- 2. jederzeit in die Bücher, Schriftstücke und Datenträger der ÖBFA Einschau zu nehmen und hiezu auch Überprüfungen an Ort und Stelle vorzunehmen und
+- 3. den Abschlußprüfer der ÖBFA und sonstige sachkundige Personen mit Überprüfungen im Sinne der Z 2 zu beauftragen.
+(2) Der geprüfte Jahresabschluß und der Prüfungsbericht über den Jahresabschluß mit Anhang und Lagebericht sind dem Bundesminister für Finanzen binnen sechs Monaten nach Ablauf des Geschäftsjahres zu übermitteln.
+(3) Die ÖBFA hat eine Innenrevision einzurichten und kann sich dabei eines Wirtschaftstreuhänders bedienen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12051476","since":"1992-12-05"} -->
+
+§ 9. Die ÖBFA ist abgabenrechtlich wie eine Körperschaft öffentlichen Rechts zu behandeln, die im Rahmen ihres gesetzlichen Aufgabenbereiches keine Erwerbszwecke verfolgt.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12051477","since":"1992-12-05"} -->
+
+**Schlußbestimmungen**
+§ 10. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12051478","since":"1992-12-05"} -->
+
+§ 11. (1) § 2 tritt mit 1. Jänner 1993 in Kraft.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
