@@ -479,8 +479,14 @@ Unterlassungsanspruch
 § 28. (1) Wer im geschäftlichen Verkehr in Allgemeinen Geschäftsbedingungen, die er von ihm geschlossenen Verträgen zugrunde legt, oder in hiebei verwendeten Formblättern für Verträge Bedingungen vorsieht, die gegen ein gesetzliches Verbot oder gegen die guten Sitten verstoßen, oder wer solche Bedingungen für den geschäftlichen Verkehr empfiehlt, kann auf Unterlassung geklagt werden. Dieses Verbot schließt auch das Verbot ein, sich auf eine solche Bedingung zu berufen, soweit sie unzulässigerweise vereinbart worden ist.
 (2) Die Gefahr einer Verwendung und Empfehlung derartiger Bedingungen besteht nicht mehr, wenn der Unternehmer nach Abmahnung durch eine gemäß § 29 klageberechtigte Einrichtung binnen angemessener Frist eine mit angemessener Konventionalstrafe (§ 1336 ABGB) besicherte Unterlassungserklärung abgibt.
 
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR12041212","since":"2001-01-01","amended_by":"BGBl. I Nr. 185/1999"} -->
+
+§ 28a. (1) Wer im geschäftlichen Verkehr mit Verbrauchern im Zusammenhang mit Haustürgeschäften, Verbraucherkreditverhältnissen, Pauschalreisevereinbarungen, Teilzeitnutzungsrechtsverhältnissen, Abschlüssen im Fernabsatz oder der Vereinbarung von mißbräuchlichen Vertragsklauseln gegen ein gesetzliches Gebot oder Verbot verstößt und dadurch die allgemeinen Interessen der Verbraucher beeinträchtigt, kann unbeschadet des § 28 Abs. 1 auf Unterlassung geklagt werden.
+(2) § 28 Abs. 2 ist anzuwenden.
+
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12041213","since":"1999-08-20","amended_by":"BGBl. I Nr. 185/1999"} -->
+<!-- {"label":"§ 29","id":"NOR12041214","since":"2001-01-01","amended_by":"BGBl. I Nr. 185/1999"} -->
 
 Klageberechtigung
 § 29. (1) Der Anspruch kann von der Wirtschaftskammer Österreich, der Bundesarbeitskammer, dem Österreichischen Landarbeiterkammertag, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, dem Österreichischen Gewerkschaftsbund, dem Verein für Konsumenteninformation und dem Österreichischen Seniorenrat geltend gemacht werden.
