@@ -64,6 +64,12 @@ Unberührt bleiben die Vorschriften des bürgerlichen Rechtes:
 **Artikel VIII.**
 Unberührt bleiben die Bestimmungen der Staatsverträge, nach welchen die Consularfunctionäre auswärtiger Staaten als Zeugen in ihrer Wohnung abzuhören oder zur schriftlichen Abgabe des Zeugnisses zugelassen sind.
 
+## Art. 11
+<!-- {"label":"Art. 11","id":"NOR12020083","since":"1958-06-01"} -->
+
+**Artikel XI.**
+(Anm.: aufgehoben durch § 4 Abs. 2 Z 1 BGBl. Nr. 257/1957)
+
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12020084","since":"1895-09-23"} -->
 
