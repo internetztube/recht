@@ -608,6 +608,15 @@ Jahresabschluß und Wochenausweis
 **Besondere Rechte der Bank**
 § 71. Gesetzliche Vorschriften, durch die die Höhe des Zinsfußes beschränkt wird, gelten nicht für die Oesterreichische Nationalbank.
 
+## Art. 13 § 72
+<!-- {"label":"Art. 13 § 72","id":"NOR12048339","since":"1991-01-01","amended_by":"BGBl. Nr. 697/1991"} -->
+
+§ 72. (1) Das geschäftliche Ergebnis des gemäß § 67 unter Beachtung von § 69 Abs. 1 erstellten Jahresabschlusses ist als Einkommen im Sinne des § 22 Abs. 1 des Körperschaftsteuergesetzes 1988 der Steuerbemessung zugrunde zu legen. Die Körperschaftsteuer ist beim Einkommen nicht zu berücksichtigen.
+(2) Die unter die §§ 8, 54 und 84 dieses Bundesgesetzes fallenden Rechtsvorgänge sind von den Kapitalverkehrssteuern befreit.
+(3) Die von der Oesterreichischen Nationalbank gemäß § 2 Abs. 2 dieses Bundesgesetzes sowie die von ihr im ausschließlich öffentlichen Interesse abgeschlossenen Rechtsgeschäfte und ausgestellten Schriften sind von den Stempel- und Rechtsgebühren befreit.
+(4) Die Bank ist ferner hinsichtlich der Ein- oder Ausfuhr von Gold von der Entrichtung der Außenhandelsförderungsbeiträge befreit.
+(5) Die Bank genießt ferner die volle Befreiung von der Entrichtung der Postgebühren für die Geldsendungen ihrer Bankanstalten untereinander und im Verkehr mit öffentlichen Kassen und Ämtern.
+
 ## Art. 13 § 73
 <!-- {"label":"Art. 13 § 73","id":"NOR12048340","since":"1984-02-01"} -->
 
