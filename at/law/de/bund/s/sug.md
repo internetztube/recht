@@ -71,6 +71,13 @@ Ausmaß der Sonderunterstützung für den Personenkreis gemäß § 1 Abs. 1 Z 2
 - 4. für die Leistungen aus der Krankenversicherung der Anspruch auf Sonderunterstützung dem Bezug einer Pension gleichsteht.
 (2) Für die Zeit von der Antragstellung auf Zuerkennung der Sonderunterstützung bis zum Erhalt der darüber ergangenen Erledigung sind die §§ 10 Abs. 7, 12 Abs. 5 zweiter Satz und 79 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes, der § 6 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes bzw. der § 6 Abs. 2 des Bauern-Sozialversicherungsgesetzes über die vorläufige Krankenversicherung mit der Maßgabe anzuwenden, daß die Bescheinigung vom zuständigen Arbeitsamt auszustellen ist.
 
+## § 8
+<!-- {"label":"§ 8","id":"NOR12096616","since":"1992-07-01","amended_by":"BGBl. Nr. 416/1992"} -->
+
+**Verfahren**
+§ 8. (1) Über Anträge auf Zuerkennung der Sonderunterstützung entscheidet das nach dem Wohnsitz, mangels eines solchen das nach dem gewöhnlichen Aufenthaltsort des Antragstellers zuständige Arbeitsamt. Bei Streit über den Anspruch auf Sonderunterstützung oder ihre Höhe sind die Bestimmungen über das Verfahren in Leistungssachen nach dem siebenten Teil Abschnitt II des Allgemeinen Sozialversicherungsgesetzes sinngemäß anzuwenden. Dabei tritt an die Stelle des Versicherungsträgers das Arbeitsamt, das den Bescheid erlassen hat oder zu erlassen hätte.
+(2) Ist auf Grund internationaler Verträge bei einem Wohnsitz im Ausland der Bezug von Sonderunterstützung im Inland zulässig, so ist das Arbeitsamt zuständig, in dessen Bezirk der Arbeitslose zuletzt beschäftigt war. Dies gilt auch für die Geltendmachung des Anspruches, die Einhaltung der Kontrollmeldungen und die Erfüllung der Meldepflicht. Für die Krankenversicherung des Leistungsbeziehers (§ 7 Abs. 1 Z 1) ist die Gebietskrankenkasse nach dem Sitz des Arbeitsamtes zuständig.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12096599","since":"1986-01-01","amended_by":"BGBl. Nr. 568/1985"} -->
 
