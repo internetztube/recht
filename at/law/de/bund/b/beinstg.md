@@ -21,11 +21,13 @@ language_status: "official"
 (2) Die Bestimmungen dieses Artikels treten am 31. Mai 1970 in Kraft; sie treten mit Ablauf des 31. Dezember 1989 außer Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161211","since":"1979-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161212","since":"1982-08-01"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 111/1979, zu § 1, BGBl. Nr. 22/1970)**
-Der Bundesminister für soziale Verwaltung ist ermächtigt, Dienstgebern, die gemäß Art. I Z. 1 (§ 1 Abs. 1 zweiter Satz) privilegiert sind, die vor Inkrafttreten dieses Bundesgesetzes rechtskräftig vorgeschriebenen und noch nicht gezahlten Ausgleichstaxen (§ 9 Abs. 2) nachzulassen.
+**INKRAFTTRETEN UND VOLLZIEHUNG**
+**(Anm.: aus BGBl. Nr. 360/1982, zu § 5, BGBl. Nr. 22/1970)**
+(1) Die Z 9 des Art. I, soweit sie sich auf § 10 Abs. 2 und 3 bezieht, tritt am 1. Jänner 1983, die Z 14 des Art. I tritt am 1. Juni 1985 und die übrigen Bestimmungen des Art. I dieses Bundesgesetzes treten am 1. August 1982 mit der Maßgabe in Kraft, daß Art. I Z 2 und 8 erstmalig für die Berechnung der Prämien und Ausgleichstaxen für das Kalenderjahr 1982 anzuwenden sind.
+(Anm.: Abs. 2 Vollziehungsklausel)
 
 ## Art. 2 § 17
 <!-- {"label":"Art. 2 § 17","id":"NOR12096116","since":"1970-01-21"} -->
@@ -46,6 +48,13 @@ Der Bundesminister für soziale Verwaltung ist ermächtigt, Dienstgebern, die ge
 
 **Verschwiegenheitspflicht**
 § 20. Die zur Einholung von Auskünften (§ 16) befugten oder mit der Überwachung (§ 17) betrauten oder sonst an der Durchführung dieses Bundesgesetzes beteiligten Organe sind zur Geheimhaltung der zu ihrer Kenntnis gelangenden Geschäfts- und Betriebsverhältnisse verpflichtet.
+
+## Art. 2 § 23
+<!-- {"label":"Art. 2 § 23","id":"NOR12096125","since":"1982-08-01","amended_by":"BGBl. Nr. 360/1982"} -->
+
+**Gebührenfreiheit**
+§ 23. (1) Alle zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben, Vollmachten, Zeugnisse, Urkunden über Rechtsgeschäfte zum Zwecke der Fürsorge oder Förderung gemäß § 10a sowie Vermögensübertragungen sind von bundesgesetzlich geregelten Gebühren, Verkehrsteuern und Verwaltungsabgaben befreit.
+(2) Der Ausgleichstaxfonds ist auch von den Gerichts- und Justizverwaltungsgebühren befreit.
 
 ## Art. 3 § 24
 <!-- {"label":"Art. 3 § 24","id":"NOR12096127","since":"1970-06-01"} -->
