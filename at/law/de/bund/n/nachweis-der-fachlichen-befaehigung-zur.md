@@ -13,11 +13,12 @@ language_status: "official"
 # Nachweis der fachlichen Befähigung zur Ausführung von Montage- und Wartungsarbeiten durch Rauchfangkehrer
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12082150","since":"1994-01-26"} -->
+<!-- {"label":"§ 1","id":"NOR12085030","since":"1995-09-08","amended_by":"BGBl. Nr. 611/1995"} -->
 
 § 1. Personen, die den Nachweis der fachlichen Befähigung gemäß § 109 Abs.5 der Gewerbeordnung 1973 nicht im Rahmen der Ablegung der Meisterprüfung für das Rauchfangkehrergewerbe erbracht haben, haben diesen Nachweis durch Belege folgender Art zu erbringen:
 - 1. das Zeugnis über die erfolgreich abgelegte Meisterprüfung für das Rauchfangkehrergewerbe und das Zeugnis über den erfolgreichen Besuch des in der Anlage festgesetzten Lehrganges für Rauchfangkehrer oder
-- 2. das Zeugnis über die erfolgreich abgelegte Lehrabschlußprüfung im Lehrberuf Rauchfangkehrer und das Zeugnis über den erfolgreichen Besuch des in der Anlage festgesetzten Lehrganges für Rauchfangkehrer oder
+  - 2. a) das Zeugnis über die erfolgreich abgelegte Lehrabschlußprüfung auf Grund der „Rauchfangkehrer-Ausbildungsverordnung“, BGBl. Nr. 610/1995 oder
+  - b) das Zeugnis über die erfolgreich abgelegte Lehrabschlußprüfung im Lehrberuf Rauchfangkehrer auf Grund der Prüfungsordnung für die Lehrabschlußprüfung im Lehrberuf Rauchfangkehrer, BGBl. Nr. 212/1976, und das Zeugnis über den erfolgreichen Besuch des in der Anlage festgesetzten Lehrganges für Rauchfangkehrer oder
 - 3. das Zeugnis über den Nachweis der Befähigung für das Gewerbe der Zentralheizungsbauer oder der Gas- und Wasserleitungsinstallateure.
 
 ## Anl. 1
