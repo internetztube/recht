@@ -2187,15 +2187,15 @@ Richteramtsanwärter.
 Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40020408","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"Art. 6","id":"NOR40048342","since":"2003-05-01"} -->
 
-Artikel VI
-Automationsunterstützte Datenverarbeitung
+**Artikel VI**
+**Automationsunterstützte Datenverarbeitung**
 (1) Der Bundesminister für Justiz ist ermächtigt, die dienstrechtlichen, besoldungsrechtlichen, ausbildungsbezogenen und sonstigen mit dem Dienstverhältnis in unmittelbarem Zusammenhang stehenden personenbezogenen Daten der Richter und Richteramtsanwärter automationsunterstützt zu verarbeiten.
 Soweit eine derartige Verarbeitung nicht als Standardanwendung im Sinne des § 17 Abs. 2 Z 6 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, zu melden ist, darf sie erst nach ihrer Registrierung im Datenverarbeitungsregister aufgenommen werden.
-(2) Der Bundesminister für öffentliche Leistung und Sport ist ermächtigt, soweit dies zur Wahrnehmung der ihm in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von Abs. 1 erfaßten Personaldatensysteme direkt Einsicht zu nehmen.
-(3) Der Bundesminister für öffentliche Leistung und Sport und der Bundesminister für Finanzen sind ermächtigt, Daten aus den von Abs. 1 erfassten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
-(4) Der Bundesminister für öffentliche Leistung und Sport ist weiters ermächtigt, nach Vorabinformation des Bundesministers für Justiz aus den von Abs. 1 erfassten Personaldatensystemen Adressdaten für Benachrichtigungen oder Befragungen zu verwenden, wenn angesichts der Auswahlkriterien für den Kreis der Betroffenen und des Gegenstandes der Benachrichtigung oder Befragung eine Beeinträchtigung der Geheimhaltungsinteressen der Betroffenen nicht zu erwarten ist.
+(2) Der Bundeskanzler ist ermächtigt, soweit dies zur Wahrnehmung der ihm in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von Abs. 1 erfaßten Personaldatensysteme direkt Einsicht zu nehmen.
+(3) Der Bundeskanzler und der Bundesminister für Finanzen sind ermächtigt, Daten aus den von Abs. 1 erfassten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
+(4) Der Bundeskanzler ist weiters ermächtigt, nach Vorabinformation des Bundesministers für Justiz aus den von Abs. 1 erfassten Personaldatensystemen Adressdaten für Benachrichtigungen oder Befragungen zu verwenden, wenn angesichts der Auswahlkriterien für den Kreis der Betroffenen und des Gegenstandes der Benachrichtigung oder Befragung eine Beeinträchtigung der Geheimhaltungsinteressen der Betroffenen nicht zu erwarten ist.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40031343","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
