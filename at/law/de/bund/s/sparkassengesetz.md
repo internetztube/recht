@@ -263,7 +263,7 @@ Jahresergebnis
 (Anm.: Abs. 4 aufgehoben durch Art. I Z 26, BGBl. Nr. 326/1986.)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40016903","since":"2001-04-01","amended_by":"BGBl. I Nr. 15/2001"} -->
+<!-- {"label":"§ 24","id":"NOR40020780","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 Sparkassen-Prüfungsverband
 § 24. (1) Der nach diesem Bundesgesetz zu errichtende Sparkassen-Prüfungsverband (Prüfungsverband) ist eine Körperschaft des öffentlichen Rechts mit dem Sitz in Wien. Dem Prüfungsverband gehören alle Sparkassen, Sparkassen Aktiengesellschaften und Privatstiftungen gemäß § 27a als seine ausschließlichen Mitglieder an; er hat den Zweck, eine Prüfungsstelle (§ 1 der Anlage zu § 24 - Prüfungsordnung) zur Vornahme der gesetzlichen Prüfungen nach Abs. 2 und jener Prüfungen zu unterhalten, deren Durchführung ihm nach anderen bundesgesetzlichen Bestimmungen aufgetragen oder ermöglicht ist. Die Prüfungsstelle hat darüber hinaus in Verbindung mit der Einlagensicherung gemäß § 93 BWG Aufgaben im Rahmen eines Früherkennungssystems der Sparkassen wahrzunehmen.
@@ -289,7 +289,7 @@ Sparkassen-Prüfungsverband
 - 3. die Wahl der Mitglieder des Verwaltungsrats;
 - 4. die Festsetzung der Beiträge und der Gebührensätze;
 - 5. die Beschlußfassung über den jährlichen Voranschlag, den Tätigkeitsbericht und den Rechnungsabschluß des Prüfungsverbands sowie die Entlastung des Vorstands und des Verwaltungsrats.
-(13) Jede Sparkasse hat in der Hauptversammlung für je begonnene 100 Millionen Schilling Bilanzsumme (Abs. 4) eine Stimme. Die Mitglieder üben das Stimmrecht durch einen schriftlich bevollmächtigten Vertreter aus, der Organmitglied der ihn entsendenden Sparkasse sein muß.
+(13) Jede Sparkasse hat in der Hauptversammlung für je begonnene 7 Millionen Euro Bilanzsumme (Abs. 4) eine Stimme. Die Mitglieder üben das Stimmrecht durch einen schriftlich bevollmächtigten Vertreter aus, der Organmitglied der ihn entsendenden Sparkasse sein muß.
 (14) Die ordnungsgemäß einberufene Hauptversammlung ist beschlußfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist und diese insgesamt mindestens über die Hälfte der gemäß Abs. 13 ermittelten Stimmen verfügen. Ist dies nicht der Fall, so beginnt die Hauptversammlung erst eine Stunde nach dem in der Einberufung festgesetzten Zeitpunkt. Sie ist dann ohne Rücksicht auf die Anzahl der Mitglieder und Stimmen beschlußfähig, sofern in der Einberufung auf diesen Umstand hingewiesen wurde. Die Hauptversammlung faßt ihre Beschlüsse mit einfacher Mehrheit der abgegebenen gültigen Stimmen; Stimmenthaltung gilt nicht als Stimmabgabe. Bei Stimmengleichheit gilt der Antrag als abgelehnt. Für Beschlüsse gemäß Abs. 12 Z 1 und 2 ist eine Zweidrittelmehrheit der abgegebenen gültigen Stimmen erforderlich.
 (15) Der Prüfungsverband unterliegt der Aufsicht des Bundesministers für Finanzen, dem auf Verlangen jederzeit alle Unterlagen vorzulegen und Auskünfte zu erteilen sind sowie in die Bücher und Schriften Einsicht zu gewähren ist.
 (16) Der Bundesminister für Finanzen hat beim Prüfungsverband einen Staatskommissär (Stellvertreter) zu bestellen, der zu allen Sitzungen des Verwaltungsrats und der Hauptversammlung zeitgerecht schriftlich zu laden ist; § 29 ist sinngemäß anzuwenden.
@@ -389,11 +389,11 @@ Firmenbucheintragungen
 § 30. Der Vorstand hat die Änderung jeder in das Firmenbuch eingetragenen Tatsache und jede Änderung der Satzung dem Firmenbuchgericht unverzüglich bekanntzugeben; die Aufsichtsbehörden haben diesbezügliche Bescheide dem Firmenbuchgericht abschriftlich zu übermitteln. § 204 zweiter Satz des Aktiengesetzes 1965 gilt sinngemäß.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12047024","since":"1987-01-01","amended_by":"BGBl. Nr. 326/1986"} -->
+<!-- {"label":"§ 31","id":"NOR40020790","since":"2002-01-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 **Zwangsstrafe**
 § 31. (1) Erfüllt eine Sparkasse eine in diesem Bundesgesetz begründete Verpflichtung innerhalb einer angemessenen Frist nicht, so ist sie mit Bescheid aufzufordern, ihrer Verpflichtung nachzukommen. Dieser Bescheid ist vom Landeshauptmann, in den dem Bundesminister für Finanzen zur Entscheidung vorbehaltenen Fällen von diesem zu erlassen.
-(2) Für die Vollstreckung eines Bescheides nach Abs. 1 tritt an die Stelle des im § 5 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950, BGBl. Nr. 172, vorgesehenen Betrags der Betrag von 150 000 S.
+(2) Für die Vollstreckung eines Bescheides nach Abs. 1 tritt an die Stelle des im § 5 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1950, BGBl. Nr. 172, vorgesehenen Betrags der Betrag von 10 000 Euro.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12047031","since":"1979-03-01"} -->
