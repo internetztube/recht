@@ -96,7 +96,7 @@ Dienststellenausschüsse
 (4) Ein Bundesbediensteter gehört im Sinne dieses Bundesgesetzes jener Dienststelle an, der er zur dauernden Dienstleistung zugewiesen ist. Der vom Dienst befreite, enthobene, vorübergehend einer anderen Dienststelle zur Dienstleistung zugewiesene oder sonst abwesende Bundesbedienstete bleibt Angehöriger dieser Dienststelle.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12114016","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 9","id":"NOR12116646","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 § 9. (1) Der Dienststellenausschuß ist zur Erfüllung aller jener im § 2 umschriebenen Aufgaben berufen, die nicht ausdrücklich anderen Einrichtungen der Personalvertretung vorbehalten sind. Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung mit dem Ziel einer Verständigung rechtzeitig und eingehend mit dem Dienststellenausschuß zu verhandeln. In diesem Sinne obliegt dem Dienststellenausschuß insbesondere die Mitwirkung:
 - a) bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz und die Sozialversicherung; in diesen Belangen kann erforderlichenfalls die zuständige Aufsichtsbehörde angerufen werden;
@@ -104,7 +104,7 @@ Dienststellenausschüsse
 - c) bei der Vergabe einer Wohnung durch die Dienstbehörde (Dienstgeber);
 - d) bei der Auswahl der Bediensteten für eine Aus- oder Fortbildung;
 - e) bei Maßnahmen, die im Interesse der Gesundheit der Bediensteten gelegen sind;
-- f) bei der Gewährung von Vorschüssen und Aushilfen, bei anderen Maßnahmen der sozialen Betreuung der Bediensteten und bei der Erstellung von Grundsätzen über die Gewährung von Belohnungen;
+- f) bei der Gewährung von Vorschüssen und Aushilfen, bei anderen Maßnahmen der sozialen Betreuung der Bediensteten und bei der Erstellung von Grundsätzen über die Gewährung von Belohnungen und Leistungsprämien;
 - g) bei der Gewährung von Sonderurlauben in der Dauer von mehr als drei Tagen und Karenzurlauben ohne gesetzlichen Anspruch;
 - h) bei der Anordnung von Überstunden
   - - für mehrere Bedienstete,
@@ -135,12 +135,13 @@ bei der Anordnung von mehr als zwölf Überstunden für einen Bediensteten, wenn
 - c) die beabsichtigte Erstattung einer Disziplinaranzeige oder die beabsichtigte Erlassung einer Disziplinarverfügung und die Art der Beendigung des Disziplinarverfahrens;
 - d) eine Unfallsanzeige;
 - e) die Versetzung eines Bediensteten in den Ruhestand, sofern sie gesetzlich vorgeschrieben ist;
-- f) die gewährten Belohnungen;
+- f) die gewährten Belohnungen und Leistungsprämien;
 - g) die beabsichtigte Ausschreibung einer Funktion oder eines Arbeitsplatzes nach § 5 des Ausschreibungsgesetzes 1989 (AusG), BGBl. Nr. 85, sowie der Wortlaut der Ausschreibung;
 - h) die Verständigung von einer Ausschreibung nach § 23 AusG oder einer sonstigen Ausschreibung, mit der eine Aufnahme in den Bundesdienst herbeigeführt werden soll und die nicht von der lit. g erfaßt ist, in Form einer Kopie des Ausschreibungstextes;
 - i) in jedem Kalenderjahr einmal das Personalverzeichnis oder die automationsunterstützt aufgezeichneten Dienstnehmerdaten im Umfang der im Personalverzeichnis enthaltenen Daten;
-- j) die Bediensteten, die sich zur Leistung von über die zulässige Wochendienstzeit hinausgehenden längeren Diensten bereit erklärt haben.
-Die Mitteilung hat in den Fällen der lit. a, b und e spätestens zwei Wochen vorher, in Dringlichkeitsfällen jedoch spätestens am Tage ihres Wirksamkeitsbeginnes zu erfolgen.
+- j) die Bediensteten, die sich zur Leistung von über die zulässige Wochendienstzeit hinausgehenden längeren Diensten bereit erklärt haben;
+- k) die Verständigung vom Angebot eines Ersatzarbeitsplatzes bei einer wegen Bedarfsmangels möglichen Kündigung.
+Die Mitteilung einer beabsichtigten Versetzung hat spätestens zwei Wochen vor ihrer Durchführung zu erfolgen; in den übrigen Fällen der lit. a sowie in den Fällen der lit. b und e hat die Mitteilung spätestens zwei Wochen vor ihrer Durchführung, in Dringlichkeitsfällen jedoch spätestens am Tage ihres Wirksamkeitsbeginnes zu erfolgen.
 (4) Weiters obliegt es dem Dienststellenausschuß:
 - a) Anregungen zu geben und Vorschläge zu erstatten, mit dem Ziele, zum allgemeinen Nutzen und im Interesse der Bediensteten den Dienstbetrieb zu fördern;
 - b) sofern dies von einem Bediensteten für seine Person verlangt wird, diesen in Einzelpersonalangelegenheiten, und zwar auch in Fällen, in denen sich der Bedienstete nicht auf ein ihm aus dem Dienstverhältnis zustehendes Recht berufen kann, zu vertreten; die dienstrechtlichen Vorschriften über die Befugnis zur Disziplinarverteidigung bleiben unberührt;
@@ -269,7 +270,7 @@ je einer für
 (2) Im Falle des Abs. 1 lit. a, g und h ist § 10 anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12110692","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 15","id":"NOR12116647","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 Berufung der Mitglieder der Dienststellenausschüsse
 § 15. (1) Die Mitglieder der Dienststellenausschüsse werden durch unmittelbare geheime Wahl auf die Dauer von vier Jahren - vom Tage der Wahl an gerechnet - berufen. Die Wahl ist nach den Grundsätzen des Verhältniswahlrechtes durchzuführen.
@@ -281,7 +282,7 @@ Berufung der Mitglieder der Dienststellenausschüsse
 - 2. sich mindestens sechs Monate im Bundesdienst befinden und
   - 3. a) die österreichische Staatsbürgerschaft oder
   - b) die Staatsangehörigkeit eines Landes besitzen, dessen Angehörigen Österreich auf Grund eines Staatsvertrages im Rahmen der europäischen Integration dieselben Rechte für den Berufszugang zu gewähren hat wie österreichischen Staatsbürgern (Inländern).
-(5a) Im Fall des Abs. 5 Z 3 lit. b besteht die Wählbarkeit nicht für Organe, deren Wirkungsbereich zumindest einen Bediensteten in gemäß § 42a BDG 1979, BGBl. Nr. 333, oder § 6b des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, Inländern vorbehaltener Verwendung umfaßt.
+(5a) Im Fall des Abs. 5 Z 3 lit. b besteht die Wählbarkeit nicht für Organe, deren Wirkungsbereich zumindest einen Bediensteten in gemäß § 42a BDG 1979, BGBl. Nr. 333, oder § 6c des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, Inländern vorbehaltener Verwendung umfaßt.
 (6) Vom passiven Wahlrecht sind ausgeschlossen:
 - a) die Mitglieder der Bundesregierung, die Staatssekretäre, der Präsident und der Vizepräsident des Rechnungshofes sowie die Mitglieder einer Landesregierung (des Wiener Stadtsenates),
 - b) anläßlich der Wahl der Dienststellenausschüsse die Leiter jener Dienststellen, bei denen der Dienststellenausschuß errichtet ist, anläßlich der Wahl der Fachausschüsse die Leiter jener Dienststellen, bei denen die Fachausschüsse errichtet sind, und anläßlich der Wahl der Zentralausschüsse die Leiter jener Dienststellen, bei denen die Zentralausschüsse errichtet sind, sowie die ständigen Vertreter dieser Dienststellenleiter, weiters Bedienstete, die als Repräsentanten der Dienstbehörde (des Dienstgebers) gegenüber den Dienststellenangehörigen fungieren (Personalreferenten), alle diese, soweit sie maßgebenden Einfluß auf Personalangelegenheiten haben.
@@ -426,10 +427,10 @@ Rechte und Pflichten der Personalvertreter
 (5) Die Vorschriften des Abs. 4 finden auf die Mitglieder der Wahlausschüsse mit der Maßgabe sinngemäße Anwendung, daß dem Mitgliede des Zentralwahlausschusses, das beschuldigt ist, die ihm obliegende Verschwiegenheitspflicht verletzt zu haben, bei der Abstimmung dieses Ausschusses kein Stimmrecht zukommt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12111939","since":"1996-10-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 27","id":"NOR12116648","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 § 27. (1) Ein Personalvertreter und ein Mitglied eines Wahlausschusses dürfen während der Dauer ihrer Funktion nur mit ihrem Willen zu einer anderen Dienststelle versetzt oder einer anderen Dienststelle zugeteilt werden. Gesetzliche Vorschriften über die Versetzung auf Grund eines Disziplinarverfahrens bleiben unberührt.
-(2) Ein Personalvertreter (Mitglied eines Wahlausschusses), der (das) in einem provisorischen öffentlich-rechtlichen oder in einem vertraglichen Dienstverhältnis steht oder Militärperson auf Zeit ist, darf ferner nur mit Zustimmung des Ausschusses, dem er (es) angehört, gekündigt oder entlassen werden, es sei denn, auf den Vertragsbediensteten trifft der Kündigungsgrund des § 32 Abs. 2 lit. i des Vertragsbedienstetengesetzes 1948 zu.
+(2) Ein Personalvertreter (Mitglied eines Wahlausschusses), der (das) in einem provisorischen öffentlich-rechtlichen oder in einem vertraglichen Dienstverhältnis steht oder Militärperson auf Zeit ist, darf ferner nur mit Zustimmung des Ausschusses, dem er (es) angehört, gekündigt oder entlassen werden, es sei denn, auf den Vertragsbediensteten trifft der Kündigungsgrund des § 32 Abs. 2 Z 9 des Vertragsbedienstetengesetzes 1948 zu.
 (3) Die Abs. 1 und 2 sind
 - 1. für die Dauer der Vertretung eines Mitgliedes des Personalvertretungsorganes und
 - 2. bis zum Ablauf von drei Monaten nach Beendigung dieser Tätigkeit
@@ -526,10 +527,10 @@ Hochschulen künstlerischer Richtung
 (2) Wahlberechtigte Bedienstete bei österreichischen Dienststellen im Ausland dürfen ihre Stimme entweder auf dem Weg durch die Post nach § 20 Abs. 7 oder unter Benützung der Dienst- oder Kurierpost abgeben.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR12114681","since":"1998-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 37a","id":"NOR12116649","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 § 37a. (1) Bedienstete mit österreichischer Staatsbürgerschaft, die am Tage der Ausschreibung der Wahl
-- 1. gemäß § 39a BDG 1979 oder gemäß § 6a des Vertragsbedienstetengesetzes 1948 zu einer im Rahmen der europäischen Integration oder der OECD bestehenden Einrichtung entsandt sind oder
+- 1. gemäß § 39a BDG 1979 oder gemäß § 6b des Vertragsbedienstetengesetzes 1948 zu einer im Rahmen der europäischen Integration oder der OECD bestehenden Einrichtung entsandt sind oder
 - 2. gemäß § 1 des Bundesverfassungsgesetzes über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, entsendet sind,
 sind für jene Organe der Personalvertretung wahlberechtigt, für die sie im Falle des Verbleibens an ihrer Dienststelle im Inland wahlberechtigt wären.
 (2) Diese Bediensteten dürfen ihre Stimme entweder auf dem Postweg oder - wenn die Verwendung im Ausland erfolgt - unter Benützung der Dienst- oder Kurierpost abgeben.
