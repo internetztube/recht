@@ -27,7 +27,7 @@ language_status: "official"
 (2) Abs. 1 gilt nicht für Waren, die als Medizinprodukte im Sinne des Medizinproduktegesetzes, BGBl. Nr. 657/1996, einzustufen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40027425","since":"2002-04-20"} -->
+<!-- {"label":"§ 2","id":"NOR40051415","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 **Einfuhrbewilligung und Meldung**
 § 2. (1) Die Einfuhr von Waren im Sinne des § 1 Abs. 1 Z 1 bis 4 in das Bundesgebiet dosiert oder in Aufmachung für den Kleinverkauf, ist, soweit dieses Bundesgesetz nichts anderes bestimmt, nur zulässig, wenn dafür eine Einfuhrbewilligung erteilt oder in den Fällen der Abs. 6 und Abs. 7 bis 11 eine Meldung an das Bundesministerium für soziale Sicherheit und Generationen erfolgt ist.
@@ -41,10 +41,10 @@ language_status: "official"
 (4) Die Einfuhrbewilligung ist nur zu erteilen, wenn gegen die Einfuhr der betreffenden Arzneiwaren aus gesundheitlichen Gründen keine Bedenken bestehen.
 (5) Einem Antrag auf Erteilung einer Einfuhrbewilligung einer Arzneiware im Sinne des Abs. 3 Z 3 lit. b ist eine fachliche Begründung für das Vorliegen der Voraussetzungen des Abs. 3 Z 3 lit. b durch den Arzt beizufügen, der die Arzneiware benötigt.
 (6) Für die Einfuhr von Waren im Sinne des § 1 Abs. 1 Z 1 bis 4, die
-- 1. in einer anderen Vertragspartei des Europäischen Wirtschaftsraumes zugelassen sind und aus dieser Vertragspartei des Europäischen Wirtschaftsraumes nach Österreich verbracht werden,
-- 2. in einer anderen Vertragspartei des Europäischen Wirtschaftsraumes zugelassen sind und aus dieser Vertragspartei des Europäischen Wirtschaftsraumes zum Zwecke der Wiederausfuhr in der für den Zielstaat bestimmten Aufmachung nach Österreich verbracht werden oder
+- 1. in einer anderen Vertragspartei des Europäischen Wirtschaftsraumes zugelassen sind und aus einer Vertragspartei des Europäischen Wirtschaftsraumes nach Österreich verbracht werden,
+- 2. in einer anderen Vertragspartei des Europäischen Wirtschaftsraumes zugelassen sind und aus einer Vertragspartei des Europäischen Wirtschaftsraumes zum Zwecke der Wiederausfuhr in der für den Zielstaat bestimmten Aufmachung nach Österreich verbracht werden, oder
 - 3. für die klinische oder nichtklinische Prüfung bestimmt sind und in einer Vertragspartei des Europäischen Wirtschaftsraumes hergestellt worden sind und aus einer Vertragspartei des Europäischen Wirtschaftsraumes nach Österreich verbracht werden,
-ist in den Fällen des Abs. 3 eine Einfuhrbewilligung nicht erforderlich. Über die getätigte Einfuhr hat binnen zwei Wochen eine Meldung an das Bundesministerium für soziale Sicherheit und Generationen zu erfolgen. Die Meldung hat die Bezeichnung und Menge der einzuführenden Arzneispezialität, deren Chargennummer, Angaben zur näheren Zweckbestimmung der jeweiligen Einfuhr sowie die für den Anwender bestimmte Gebrauchsanweisung zu enthalten. Im Fall der Z 2 sind der Zielstaat, im Falle der Z 3 die Prüfzentren, für die die jeweiligen Arzneispezialitäten bestimmt sind, zu benennen.
+ist in den Fällen des Abs. 3 eine Einfuhrbewilligung nicht erforderlich. Über die getätigte Einfuhr hat binnen sechs Monaten eine Meldung an das Bundesministerium für Gesundheit und Frauen zu erfolgen. Die Meldung hat die Bezeichnung und Menge der einzuführenden Arzneispezialität, Angaben zur näheren Zweckbestimmung der jeweiligen Einfuhr sowie die für den Anwender bestimmte Gebrauchsanweisung zu enthalten. Im Fall der Z 2 sind der Zielstaat, im Falle der Z 3 die Prüfzentren, für die die jeweiligen Arzneispezialitäten bestimmt sind, zu benennen.
 (7) Die Einfuhr von Tierarzneispezialitäten durch hausapothekenführende Tierärzte für den Eigenverbrauch (einschließlich der Abgabe im Rahmen eines ständigen Betreuungsverhältnisses im Sinne des § 24 Abs. 3 des Tierärztegesetzes bzw. des § 7 des Tierarzneimittelkontrollgesetzes, BGBl. I Nr. 28/2002), bedarf
 - 1. bei Tierarzneispezialitäten im Sinne des Abs. 3 Z 3 lit. b aus einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum,
 - 2. bei Tierarzneispezialitäten, die in einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum zugelassen sind und im Bundesgebiet zugelassenen Tierarzneispezialitäten entsprechen, abweichend von den in § 20a Arzneimittelgesetz angeführten Bestimmungen
@@ -59,11 +59,11 @@ lediglich einer Meldung an das Bundesministerium für soziale Sicherheit und Gen
 (12) Die Einfuhr von Waren im Sinne des § 1 Abs. 1 Z 7 ist - wenn diese im Inland unter Anführung medizinischer Indikationen in Verkehr gebracht werden sollen - nur zulässig, wenn dafür eine Einfuhrbewilligung erteilt worden ist. Die Einfuhrbewilligung ist zu erteilen, wenn gegen die Gewinnung, die Lagerung, den Transport, die Indikationen, die Zusammensetzung und die therapeutischen Anwendungsformen aus gesundheitlicher Sicht keine Bedenken bestehen. Die Einfuhrbewilligung ist auf einen Zeitraum von fünf Jahren zu befristen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40027426","since":"2002-01-16"} -->
+<!-- {"label":"§ 3","id":"NOR40051416","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 **Berechtigung zur Antragstellung und Meldung**
 § 3. (1) Zur Antragstellung auf Erteilung einer Einfuhrbewilligung und zur Meldung im Sinne des § 2 Abs. 1 bis 6 sind nur öffentliche Apotheken, Anstaltsapotheken sowie andere in einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) zum Vertrieb von Arzneiwaren befugte pharmazeutische Unternehmen berechtigt. Zur Meldung im Sinne des § 2 Abs. 7 bis 11 sind nur hausapothekenführende Tierärzte berechtigt.
-(2) Anträge auf Erteilung einer Einfuhrbewilligung sind unter Verwendung der dafür amtlich aufzulegenden Formblätter einzubringen. Der Antrag und die angeschlossenen Unterlagen müssen alle für die Entscheidung erforderlichen Angaben enthalten.
+(2) Anträge auf Erteilung einer Einfuhrbewilligung - ausgenommen § 2 Abs. 12 - sind unter Verwendung der amtlichen Formblätter einzubringen. Der Antrag und die angeschlossenen Unterlagen müssen alle für die Entscheidung erforderlichen Angaben enthalten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40027428","since":"2002-04-20"} -->
@@ -74,7 +74,7 @@ lediglich einer Meldung an das Bundesministerium für soziale Sicherheit und Gen
 (3) Wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis liegt, kann der Bundesminister für soziale Sicherheit und Generationen die Landeshauptmänner auch im Hinblick auf § 2 Abs. 1 bis 5 ermächtigen, Einfuhrbewilligungen an Antragsteller zu erteilen, die ihren Sitz in dem betreffenden Bundesland haben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40027430","since":"2002-04-20"} -->
+<!-- {"label":"§ 5","id":"NOR40051417","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 **Ausnahmen**
 § 5. (1) Einfuhrbewilligungen oder Meldungen gemäß § 2 Abs. 1 bis 11 sind nicht erforderlich für
@@ -103,7 +103,7 @@ lediglich einer Meldung an das Bundesministerium für soziale Sicherheit und Gen
 (5) Durch die Ausnahmen gemäß Abs. 1 Z 7 und 8 wird das Verbot des Versandhandels gemäß § 59 Abs. 9 des Arzneimittelgesetzes und das Verbot der Werbung für den Bezug im Versandhandel gemäß § 53 Z 14 des Arzneimittelgesetzes nicht berührt. Die Ausnahmen gemäß Abs. 1 Z 7 und 8 gelten darüber hinaus nicht, wenn die eingeführte Menge drei für die Abgabe an Privatpersonen vorgesehene Handelspackungen einer Arzneispezialität übersteigt, es sei denn, die Einfuhr erfolgt unter folgenden Voraussetzungen über eine inländische öffentliche Apotheke:
 - 1. im Zeitpunkt der Einfuhr in das Bundesgebiet steht fest, dass die Arzneispezialitäten zur Weitergabe an bestimmte Personen zu deren persönlichen Bedarf bestimmt sind, und die für eine Person bestimmte Menge drei für die Abgabe an Privatpersonen vorgesehene Handelspackungen einer Arzneispezialität nicht übersteigt, und
 - 2. das Vorliegen der Voraussetzungen der Z 1 bei der Einfuhr in das Bundesgebiet
-  - a) aus einem Mitgliedstaat der Europäischen Union im Zusammenhang mit einer Überprüfung im Sinne des Abs. 6 nachgewiesen oder zumindest glaubhaft gemacht wird, beziehungsweise
+  - a) aus einem Mitgliedstaat der Europäischen Union im Zusammenhang mit einer Überprüfung im Sinne des § 6 Abs. 3 nachgewiesen oder zumindest glaubhaft gemacht wird, beziehungsweise
   - b) aus einem Staat außerhalb der Europäischen Union den Organen des Zollamtes nachgewiesen oder zumindest glaubhaft gemacht wird.
 (6) Eine Einfuhrbewilligung gemäß § 2 Abs. 12 ist nicht erforderlich für
 - 1. Ursprungsprodukte einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, die im Ursprungsland in Verkehr gebracht werden dürfen,
@@ -111,10 +111,10 @@ lediglich einer Meldung an das Bundesministerium für soziale Sicherheit und Gen
 - 3. die Einfuhr von Produkten im Sinne des § 1 Z 7 für den Eigenbedarf der einführenden Person.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40027431","since":"2002-01-16"} -->
+<!-- {"label":"§ 6","id":"NOR40051418","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 **Nachweispflichten**
-§ 6. (1) Bei einem Transport von Arzneiwaren im Rahmen der Einfuhr gemäß § 2 ist eine Kopie der Einfuhrbewilligung oder der Nachweis der erfolgten Meldung mitzuführen und den Kontrollorganen auf Verlangen vorzuweisen.
+§ 6. (1) Bei einem Transport von Arzneiwaren im Rahmen der Einfuhr gemäß § 2 ist eine Kopie der Einfuhrbewilligung oder der Nachweis der erfolgten Meldung gemäß § 2 Abs. 7 mitzuführen und den Kontrollorganen auf Verlangen vorzuweisen.
 (2) Über Einfuhren gemäß § 2 Abs. 3 und 6 hat der pharmazeutische Unternehmer Aufzeichnungen zu führen, die eine genaue Dokumentation der Einfuhr und des Bestellvorganges sowie folgende Angaben aufweisen müssen:
 - 1. Bezeichnung der Arzneiware, Zulassungsinhaber und Chargenbezeichnung,
 - 2. Anzahl der eingeführten Packungen unter Angabe der Packungsgrößen,
