@@ -77,3 +77,11 @@ language_status: "official"
 
 **Steuerliche Bestimmungen.**
 § 9. Der entrichtete Wohnbauförderungsbeitrag bildet bei der Ermittlung der steuerpflichtigen Einkünfte aus nichtselbständiger Arbeit eine Abzugspost. Diese Abzugspost ist beim Steuerabzug vom Arbeitslohn vor Anwendung des Lohnsteuertarifes vom Arbeitslohn abzuziehen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12145441","since":"1996-11-01","amended_by":"BGBl. Nr. 600/1996"} -->
+
+**Wirksamkeitsbeginn und Vollziehung.**
+§ 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1952 in Kraft. Der Beitrag ist, soweit er wöchentlich zu leisten ist, erstmals für die Woche zu leisten, in die der 1. Jänner 1952 fällt. § 3 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 600/1996 tritt mit 1. Jänner 1997 in Kraft.
+(2) (Verfassungsbestimmung.) Die Vollziehung dieses Bundesgesetzes in seiner jeweiligen Fassung – soweit es die Einhebung eines Wohnbauförderungsbeitrages zum Gegenstand hat – ist auch in den Belangen Bundessache, hinsichtlich deren das Bundes-Verfassungsgesetz etwas anderes bestimmt.
+(3) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für soziale Verwaltung betraut.
