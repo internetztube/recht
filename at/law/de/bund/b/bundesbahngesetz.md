@@ -294,13 +294,14 @@ Vollziehung
 öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich § 2 Abs. 2, 4 und 6, § 3 Abs. 1 sowie § 17 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 18, § 19 Abs. 1 Z 1 und 3, § 19 Abs. 2 und 4 und § 21 Abs. 1 zweiter bis vierter Satz der Bundesminister für Finanzen, hinsichtlich § 21 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, hinsichtlich der übrigen Bestimmungen der Bundesminister für öffentliche Wirtschaft und Verkehr betraut.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12092176","since":"1999-08-20","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 25","id":"NOR40007771","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
 
-4. Teil
-Inkrafttreten
+**4. Teil**
+**Inkrafttreten**
 § 25. (1) Dieses Bundesgesetz tritt hinsichtlich der §§ 1, 4 bis 12, 14, 15, 18, 19 Abs. 1 und Abs. 3 bis 6, 20, 21 Abs. 1, 22 sowie 23 mit 1. Jänner 1993, hinsichtlich der §§ 2, 3, 13, 16, 17, 19 Abs. 2 sowie 21 Abs. 2 und 3 mit 1. Jänner 1994 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes nach Maßgabe des Abs. 1 tritt das Bundesbahngesetz, BGBl. Nr. 137/1969, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 151/1984, außer Kraft.
 (3) § 21 Abs. 1 und § 24 in der Fassung des Bundesgesetzes BGBl. Nr. 182/1996 treten mit 1. April 1996 in Kraft.
 (3) Die §§ 2 Abs. 2 und 4, 15 Abs. 1, 21 Abs. 3 sowie § 24 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Juli 1996 in Kraft.
 (4) § 21 Abs. 2 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/1998 tritt mit 1. Jänner 1998 in Kraft.
 (5) § 2 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 166/1999 tritt mit 1. Jänner 2000 in Kraft; die vom Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen gemäß § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/1998 festgelegten Kriterien sind bis zum Wirksamwerden der Festsetzung der Benützungsentgeltkategorien und Benützungsentgeltsätze nach § 2 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 166/1999 anzuwenden.
+(6) § 2 Abs. 6 letzter Satz und § 2 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 treten mit 1. Jänner 2000 in Kraft.
