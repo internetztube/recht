@@ -1005,7 +1005,7 @@ gewährt werden.
 § 77. Der Versicherte hat Anspruch auf die Leistungen für sich und seine Angehörigen (§ 78), wenn der Versicherungsfall während der Versicherung eingetreten ist. Die Leistungen aus dem Versicherungsfall der Krankheit werden auch gewährt, wenn die Krankheit im Zeitpunkt des Beginnes der Versicherung bereits bestanden hat. Die Leistungen sind in beiden Fällen auch über das Ende der Versicherung hinaus weiter zu gewähren, solange die Voraussetzungen für den Anspruch gegeben sind.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40006100","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 78","id":"NOR40011652","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Anspruchsberechtigung für Angehörige**
 § 78. (1) Anspruch auf die Leistungen besteht für Angehörige,
@@ -1031,7 +1031,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (5) Kommt eine mehrfache Angehörigeneigenschaft nach diesem und einem anderen Bundesgesetz in Betracht, so wird die Leistung nur einmal gewährt. Leistungspflichtig ist der Versicherungsträger bei dem die Leistung zuerst in Anspruch genommen wird.
 (6) Eine im Abs. 2 Z 1 sowie Abs. 7 genannte Person gilt nur als Angehöriger, soweit es sich nicht um eine Person handelt, die
 - a) einer Berufsgruppe angehört, die gemäß § 5 Abs. 1 GSVG von der Pflichtversicherung ausgenommen ist oder
-- b) zu den im § 4 Abs. 2 Z 6 GSVG genannten Personen gehört oder
+- b) zu den im § 4 Abs. 2 Z 2 GSVG genannten Personen gehört oder
 - c) im § 2 Abs. 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, in der am 31. Dezember 1997 geltenden Fassung angeführt ist oder
 - d) eine Pension nach dem in lit. c genannten Bundesgesetz bezieht, oder
 - e) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht.
@@ -1785,7 +1785,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (3) Ein Antrag auf Alterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit (§ 122a), eine vorzeitige Alterspension bei langer Versicherungsdauer (§ 122) oder eine Gleitpension (§ 122b) besteht.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40006164","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 122","id":"NOR40011703","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Vorzeitige Alterspension bei langer Versicherungsdauer**
 § 122. (1) Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
@@ -1794,13 +1794,16 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
   - b) 420 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung erworben sind,
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 201/1996)
 - 4. der (die) Versicherte am Stichtag (§ 104 Abs. 2) weder der Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz und (oder) dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger unterliegt noch aus sonstigen selbständigen oder unselbständigen Erwerbstätigkeiten ein Erwerbseinkommen bezieht, das das gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes jeweils in Betracht kommende Monatseinkommen übersteigt. Eine Pflichtversicherung auf Grund einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes bleibt hiebei außer Betracht, sofern das aus dieser Beschäftigung erzielte Entgelt das nach § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes jeweils in Betracht kommende Monatseinkommen nicht übersteigt; das gleiche gilt für eine Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz, wenn der Einheitswert des land(forst)wirtschaftlichen Betriebes 33 000 S nicht übersteigt. Eine Pflichtversicherung für die Zeit des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung gemäß § 11 Abs. 2 zweiter Satz des Allgemeinen Sozialversicherungsgesetzes bleibt ebenfalls außer Betracht.
-(2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Versicherungsträger erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf.
+(2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Versicherungsträger erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. Zeiten, in denen die Pflichtversicherung in der Pensionsversicherung
+- 1. nach § 471h ASVG trotz Nichtüberschreitung der Geringfügigkeitsgrenze (§ 5 Abs. 2 ASVG) oder
+- 2. nach § 2 Abs. 1 Z 4 GSVG trotz Nichtüberschreitung des zwölffachen Betrages nach § 5 Abs. 2 Z 2 ASVG bei Einkünften nach § 25 Abs. 1 GSVG aus dieser Erwerbstätigkeit
+(weiter) besteht, führen nicht zum Wegfall der Pension; in den Fällen der Z 2 gilt dies jedoch nur dann, wenn sowohl die Aufnahme der Ausübung der Erwerbstätigkeit als auch deren Unterbrechung oder Beendigung rechtzeitig (§ 18 GSVG) gemeldet wird.
 (3) Als Zeiten einer Erwerbstätigkeit im Sinne des Abs. 2 gelten auch Zeiten des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung.
 (4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 130 ermittelte Pension zu diesem Zeitpunkt gemäß § 134 zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 121 Abs. 1.
 (5) Ein Antrag auf vorzeitige Alterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
 ## § 122a
-<!-- {"label":"§ 122a","id":"NOR40006165","since":"1998-08-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 122a","id":"NOR40011663","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Vorzeitige Alterspension bei Arbeitslosigkeit**
 § 122a. (1) Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
@@ -1817,12 +1820,12 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 - 6. Zeiten des Bezuges einer Beihilfe zur Deckung des Lebensunterhaltes gemäß § 20 Abs. 2 lit. c in Verbindung mit § 25 Abs. 1 des Arbeitsmarktförderungsgesetzes oder eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice,
 - 7. das Vorliegen einer neutralen Zeit gemäß § 234 Abs. 1 Z 6 lit. b des Allgemeinen Sozialversicherungsgesetzes, wenn der (die) Versicherte innerhalb der letzten 300 Kalendermonate vor dem Stichtag mindestens 180 Beitragsmonate der Pflichtversicherung erworben hat.
 (2a) Fallen in den Zeitraum der letzten 15 Monate vor dem Stichtag gemäß Abs. 1 Z 3 Monate des Bezuges einer Gleitpension, so verlängert sich der Zeitraum um diese Bezugsmonate.
-(3) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 122 Abs. 1 Z 4 ausschließen würde. Ist die Pension wegen Aufnahme einer Erwerbstätigkeit weggefallen und endet diese Erwerbstätigkeit, so lebt die Pension auf die dem Versicherungsträger erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. § 122 Abs. 3 ist anzuwenden.
+(3) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 122 Abs. 1 Z 4 ausschließen würde. Ist die Pension wegen Aufnahme einer Erwerbstätigkeit weggefallen und endet diese Erwerbstätigkeit, so lebt die Pension auf die dem Versicherungsträger erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. § 122 Abs. 2 letzter Satz und Abs. 3 ist anzuwenden.
 (4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 130 ermittelte Pension zu diesem Zeitpunkt gemäß § 134 zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 121 Abs. 1.
 (5) Ein Antrag auf vorzeitige Alterspension bei Arbeitslosigkeit gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht. Dies gilt nicht für einen Anspruch auf Gleitpension gemäß § 122b Abs. 1 Z 1 lit. b.
 
 ## § 122b
-<!-- {"label":"§ 122b","id":"NOR40027139","since":"2000-01-01","amended_by":"BGBl. I Nr. 3/2002"} -->
+<!-- {"label":"§ 122b","id":"NOR40027140","since":"2000-08-25","amended_by":"BGBl. I Nr. 3/2002"} -->
 
 **Gleitpension**
 § 122b. (1) Anspruch auf Gleitpension hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
@@ -2136,10 +2139,10 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 2 215,78 €)
 (3) Die Witwe (Der Witwer) hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe nach § 137 Abs. 2 wieder auflebt.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40006191","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 140","id":"NOR40011675","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **3. Unterabschnitt**
-**Ausgleichszulage**
+**Ausgleichszulage und Wertausgleich**
 **Voraussetzungen für den Anspruch auf Ausgleichszulage**
 § 140. (1) Erreicht die Pension zuzüglich eines aus übrigen Einkünften des Pensionsberechtigten erwachsenden Nettoeinkommens und der gemäß § 142 zu berücksichtigenden Beträge nicht die Höhe des für ihn geltenden Richtsatzes (§ 141), so hat der Pensionsberechtigte, solange er seinen gewöhnlichen Aufenthalt im Inland hat, nach Maßgabe der Bestimmungen dieses Unterabschnittes Anspruch auf eine Ausgleichszulage zur Pension. Dies gilt nicht im Falle des Bezuges einer Gleitpension.
 (2) Bei Feststellung des Anspruches gemäß Abs. 1 ist auch das gesamte Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) unter Bedachtnahme auf § 142 Abs. 4 zu berücksichtigen.
@@ -4380,7 +4383,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 (4) Bezieht eine Person zwei oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, so ist der Erhöhungsbetrag nach Abs. 2 auf die einzelne Pension im Verhältnis der Pensionen zueinander aufzuteilen.
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR40015904","since":"2000-07-08","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 274","id":"NOR40015905","since":"2000-08-25","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Schlussbestimmungen zu Art. 3 des Sozialversicherungs-Änderungsgesetzes 2000, BGBl. I Nr. 43**
 § 274. (1) Die §§ 103 Abs. 1 Z 1 lit. d, 111 Abs. 6 Z 2, 121 Abs. 3, 124 Abs. 2, 134 Abs. 2, 183 Abs. 3, 186 Abs. 1 bis 4, 191 Abs. 1 und 2, 201 Abs. 3, 5 und 6, 202 Abs. 4, 202b Abs. 4, 202e Abs. 3 und 4 sowie 213 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2000 treten mit 1. Juli 2000 in Kraft.
@@ -4398,6 +4401,65 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 
 **Schlussbestimmung zu Art. 14 des Bundesgesetzes BGBl. I Nr. 44/2000**
 § 275. Die §§ 122 Abs. 1 Z 4 und Abs. 3 sowie 122a Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 treten mit 1. Jänner 2001 in Kraft.
+
+## § 276
+<!-- {"label":"§ 276","id":"NOR40011706","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
+
+**Schlussbestimmungen zu Art. 3 des Sozialrechts-Änderungsgesetzes 2000, BGBl. I Nr. 92**
+§ 276. (1) Es treten in Kraft:
+- 1. mit 1. Oktober 2000 die §§ 45 samt Überschrift, 56 Abs. 2 in der Fassung der Z 3a, 57 Abs. 1, 80 Abs. 2 in der Fassung der Z 4b, 86 Abs. 3 und 5, 122 Abs. 1, 122a Abs. 1, 122b Abs. 1, 130 Abs. 4 und 5, 134 Abs. 1, 134a Abs. 1, 136 Abs. 1 Z 1 und 2, Abs. 2, 6, 6a und 7a, 141 Abs. 2 und 147a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 2. mit 1. Jänner 2001 die §§ 2 Abs. 1 Z 3 und Z 4, 6 Z 1, 7 Z 1, 16, 23 Abs. 1, Abs. 6 Z 3 und 4, Abs. 9 lit. b und c sowie Abs. 10 lit. a, b, d und e, 24 Abs. 2, 26 Abs. 1 und 2, 29a samt Überschrift, 33 Abs. 1, 56 Abs. 2 in der Fassung der Z 3b, 80 Abs. 2 in der Fassung der Z 4a und Abs. 5, 85a samt Überschrift, 130 Abs. 3, 140 Abs. 7, 183 samt Überschrift, 184 Z 4, 185 Abs. 5 Z 2, 188 Abs. 2, 191 Abs. 1 und 2, 192 Abs. 4, 195 Abs. 1, 196 samt Überschrift, 200 Abs. 1, 201 Abs. 6, 202 Abs. 4 Z 2 und 218 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 3. mit 1. Jänner 2003 § 41 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 4. rückwirkend mit 1. Jänner 2000 § 23 Abs. 6 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 5. rückwirkend mit 1. Juli 2000 § 186 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 6. rückwirkend mit 1. Juli 1996 die §§ 107 Abs. 7 und 136 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000.
+(2) Es treten außer Kraft:
+- 1. mit Ablauf des 30. September 2000 die §§ 49, 98 Abs. 7, 120 Abs. 7 Z 3 und 121 Abs. 2;
+- 2. mit Ablauf des 31. Dezember 2000 § 31 Abs. 1.
+(2a) § 98 Abs. 7 in der am 30. September 2000 geltenden Fassung ist für Geburten weiterhin anzuwenden, die vor dem 1. Jänner 2001 erfolgen.
+(3) § 107 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 gilt auch für Fälle, in denen über einen nach dem 30. Juni 1996 gestellten Antrag auf Beitragsentrichtung nach § 107 Abs. 9 und 10 bereits entschieden worden ist, wenn eine neuerliche Entscheidung über die Beitragsentrichtung beantragt wird. Die Rechtskraft der ergangenen Entscheidung steht dem nicht entgegen.
+(4) Die §§ 122 Abs. 1, 122a Abs. 1, 122b Abs. 1 und 136 Abs. 1 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt, jedoch tritt jeweils
+- 1. an die Stelle des 738. Lebensmonates, wenn der Versicherte das 60. Lebensjahr vollendet
+bis einschließlich 30. September 2000 der 720. Lebensmonat,
+im Oktober oder November oder Dezember 2000 der 722. Lebensmonat,
+im Jänner oder Februar oder März 2001 der 724. Lebensmonat,
+im April oder Mai oder Juni 2001 der 726. Lebensmonat,
+im Juli oder August oder September 2001 der 728. Lebensmonat,
+im Oktober oder November oder Dezember 2001 der 730. Lebensmonat,
+im Jänner oder Februar oder März 2002 der 732. Lebensmonat,
+im April oder Mai oder Juni 2002 der 734. Lebensmonat,
+im Juli oder August oder September 2002 der 736. Lebensmonat;
+- 2. an die Stelle des 678. Lebensmonates, wenn die Versicherte das 55. Lebensjahr vollendet
+bis einschließlich 30. September 2000 der 660. Lebensmonat,
+im Oktober oder November oder Dezember 2000 der 662. Lebensmonat,
+im Jänner oder Februar oder März 2001 der 664. Lebensmonat,
+im April oder Mai oder Juni 2001 der 666. Lebensmonat,
+im Juli oder August oder September 2001 der 668. Lebensmonat,
+im Oktober oder November oder Dezember 2001 der 670. Lebensmonat,
+im Jänner oder Februar oder März 2002 der 672. Lebensmonat,
+im April oder Mai oder Juni 2002 der 674. Lebensmonat,
+im Juli oder August oder September 2002 der 676. Lebensmonat.
+(5) Auf männliche Versicherte, die vor dem 1. Oktober 1945 geboren sind, und auf weibliche Versicherte, die vor dem 1. Oktober 1950 geboren sind, sind die §§ 122 Abs. 1, 122a Abs. 1 und 122b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 so anzuwenden, dass
+- 1. an die Stelle des 738. Lebensmonates das 60. Lebensjahr tritt, wenn und sobald der Versicherte 540 Beitragsmonate erworben hat,
+- 2. an die Stelle des 678. Lebensmonates das 55. Lebensjahr tritt, wenn und sobald die Versicherte 480 Beitragsmonate erworben hat;
+dabei sind auch zu berücksichtigen:
+- – bis zu 60 Ersatzmonate nach den §§ 107a oder 107b dieses Bundesgesetzes oder nach den §§ 227a oder 228a ASVG oder nach den §§ 116a oder 116b GSVG, wenn sie sich nicht mit Beitragsmonaten decken,
+- – bis zu zwölf Ersatzmonate nach § 107 Abs. 1 Z 3 dieses Bundesgesetzes oder nach § 227 Abs. 1 Z 7 und 8 ASVG oder nach § 116 Abs. 1 Z 3 GSVG, soweit es sich um Zeiten des Präsenz- oder Zivildienstes handelt.
+§ 130 Abs. 4 ist so anzuwenden, dass das Höchstausmaß der Verminderung höchstens zehn Steigerungspunkte beträgt.
+(5a) Der Pensionsversicherungsträger wird in den Jahren 2001 und 2002 ermächtigt, in den Richtlinien nach § 42 Abs. 4 zum Ausgleich besonderer Härten durch die Anhebung des Pensionsanfallsalters vorzusehen, dass dem (der) Versicherten auf Antrag eine Unterstützung nach pflichtgemäßem Ermessen des Versicherungsträgers und durch Beschluss der Selbstverwaltung zuerkannt wird. Die Höhe dieser Unterstützung ist im Einzelfall unter sinngemäßer Anwendung des § 156, die Dauer mit dem Zeitraum, der sich jeweils aus der Anhebung des Anfallsalters nach Abs. 4 ergibt, zu begrenzen. Abweichend von § 42 Abs. 2 können in diesen Jahren zusätzliche Mittel an den Unterstützungsfonds im Höchstausmaß von 0,5 vT der Erträge an Beiträgen für Versicherte überwiesen werden.
+(6) § 130 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt. Für männliche Versicherte, die das 60. Lebensjahr, für weibliche Versicherte, die das 55. Lebensjahr vor dem 1. Oktober 2002 vollenden, ist das Ausmaß der Verminderung (§ 130 Abs. 4 erster bis vierter Satz) in jenem Verhältnis zu kürzen, das sich aus der Gegenüberstellung von zehn Steigerungspunkten zur Zahl der Steigerungspunkte ergibt, die sich als Ausmaß der Verminderung beim jeweils frühestmöglichen Antritt einer vorzeitigen Alterspension nach Abs. 4 ohne Berücksichtigung eines Höchstausmaßes errechnet. Das Höchstausmaß der Verminderung beträgt 15% der nach § 130 Abs. 2 ermittelten Summe der Steigerungspunkte.
+(7) § 130 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist so anzuwenden, dass die Erwerbsunfähigkeitspension für je zwölf Versicherungsmonate mindestens im Ausmaß von
+- 1. 1,78% bei Stichtagen im Jahr 2001,
+- 2. 1,76% bei Stichtagen im Jahr 2002,
+- 3. 1,74% bei Stichtagen im Jahr 2003,
+- 4. 1,72% bei Stichtagen im Jahr 2004
+der Gesamtbemessungsgrundlage begrenzt mit 60% der Gesamtbemessungsgrundlage gebührt. § 130 Abs. 2 dritter und vierter Satz sind anzuwenden.
+(8) § 136 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt. Auf Witwen-(Witwer-)Pensionen mit Stichtag vor dem 1. Oktober 2000 ist § 136 in der vor dem 1. Oktober 2000 geltenden Fassung weiterhin anzuwenden.
+(Anm.: Abs. 9 wurde nicht vergeben)
+(10) § 274 Abs. 6 ist mit der Maßgabe anzuwenden, dass die Neubestellung gemäß § 186 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 zu erfolgen hat.
+(11) § 274 Abs. 7 ist mit der Maßgabe anzuwenden, dass sich die Verlängerung der Amtsdauer nicht auf die Landesstellenausschüsse bezieht.
+(12) Die Versicherungsvertreter in den Landesstellenausschüssen gelten mit Ablauf des 31. Dezember 2000 von diesem Amt als enthoben.
+(13) Die am 31. Dezember 2000 den Landesstellen übertragenen Aufgaben sind so lange durch die jeweiligen Regionalbüros wahrzunehmen, bis der Vorstand einen neuen Anhang zur Geschäftsordnung (§ 215a) beschließt.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
