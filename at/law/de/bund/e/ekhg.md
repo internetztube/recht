@@ -123,63 +123,27 @@ ist für die Zukunft durch Entrichtung einer Geldrente zu leisten.
 (4) Der Anspruch auf Geldrente wird nicht dadurch ausgeschlossen, daß ein Dritter dem Ersatzberechtigten Unterhalt zu gewähren hat.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12026266","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 15","id":"NOR12039849","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 Haftungshöchstbeträge.
-§ 15. (1) Die in diesem Bundesgesetz festgesetzte Haftung für Tötung und Verletzung von Menschen ist der Höhe nach mit folgenden Beträgen begrenzt:
-1. bei einem Unfall aus dem Betrieb einer Eisenbahn mit Ausnahme
-der Haupt- und Kleinseilbahnen, der Schlepplifte, der
-Oberleitungs-Omnibusbetriebe und der nicht öffentlichen Eisenbahnen
-mit
-einem Kapitalsbetrag von ............... 2 000 000 S
-oder mit einem Rentenbetrag von
-jährlich ................................. 150 000 S
-für den einzelnen Verletzten;
-2. bei einem Unfall aus dem Betrieb einer Haupt- oder
-Kleinseilbahn, eines Schleppliftes, eines
-Oberleitungs-Omnibusbetriebes, einer nicht-öffentlichen Eisenbahn
-oder eines Kraftfahrzeugs einschließlich eines
-Oberleitungs-Kraftfahrzeugs mit
-einem Kapitalbetrag von ................ 2 000 000 S
-oder mit einem Rentbetrag von
-jährlich .................................. 90 000 S
-für den einzelnen Verletzten.
+§ 15. (1) Die in diesem Bundesgesetz festgesetzte Haftung für Tötung und Verletzung von Menschen ist der Höhe nach mit
+- 1. einem Kapitalsbetrag von 4 000 000 S oder
+- 2. einem jährlichen Rentenbetrag von 240 000 S
+für den einzelnen Verletzten begrenzt.
 (2) Treffen Schäden, die mit einem Kapitalsbetrag abzufinden sind, mit Schäden zusammen, für die eine Rente zu gewähren ist, so kürzt sich der im Abs. 1 für die Rente festgesetzte Höchstbetrag um den Hundertsatz, den der zu leistende Kapitalsbetrag vom Kapitalshöchstbetrag ausmacht.
-(3) Im Falle der Tötung oder der Verletzung mehrerer Menschen durch dasselbe Ereignis haftet der Halter eines Kraftfahrzeugs insgesamt nur bis zu den im folgenden genannten Höchstbeträgen. Hierbei bleiben hinsichtlich der einzelnen Verletzten die im Abs. 1 Z. 2 genannten Höchstbeträge unberührt. Übersteigen die mehreren Menschen zu leistenden Ersätze (Abs. 1 Z. 2) die nachstehenden Höchstbeträge, so verringern sich die einzelnen Ersätze in dem Verhältnis, in dem ihr Gesamtbetrag zum Höchstbetrag steht. Die Gesamthöchstbeträge sind:
-- 1. für den Halter eines jeden Kraftfahrzeugs das Dreifache der im Abs. 1 Z. 2 genannten Höchstbeträge;
-- 2. für den Halter eines Kraftfahrzeugs, das ausschließlich oder vorwiegend zur Beförderung gefährlicher Güter im Sinne der jeweiligen Interntionalen Ordnung für die Beförderung gefährlicher Güter mit der Eisenbahn (RID) (derzeit BGBl. Nr. 137/1967) bestimmt ist und entsprechend der Gefährlichkeit sowie der Menge der zu befördernden Güter gebaut, ausgerüstet und ausgestattet sein muß, bezüglich des Schadens, der auf die gefährliche Beschaffenheit des Gutes zurückzuführen ist, überdies das Siebenfache der im Abs. 1 Z. 2 genannten Höchstbeträge;
-- 3. für den Halter eines Omnibusses mit nicht mehr als 19 Plätzen außer dem Lenkerplatz bezüglich der beförderten Menschen überdies das Dreifache und eines Omnibusses mit mehr als 19 Plätzen außer dem Lenkerplatz bezüglich der beförderten Menschen für je angefangene weitere 5 Plätze zusätzlich das Eineinhalbfache der im Abs. 1 Z. 2 genannten Höchstbeträge. Diese zusätzlichen Beträge gelten auch für den Halter eines Lastkraftwagens, der nach den kraftfahrrechtlichen Vorschriften zur Beförderung von mindestens 8 Menschen außer dem Lenker verwendet werden darf, bezüglich der beförderten Menschen.
+(3) Im Falle der Tötung oder der Verletzung mehrerer Menschen durch dasselbe Ereignis haftet der Halter eines Kraftfahrzeugs insgesamt nur bis zu den im folgenden genannten Höchstbeträgen. Hierbei bleiben hinsichtlich der einzelnen Verletzten die in Abs. 1 genannten Höchstbeträge unberührt. Übersteigen die mehreren Menschen zu leistenden Ersätze die nachstehenden Höchstbeträge, so verringern sich die einzelnen Ersätze in dem Verhältnis, in dem ihr Gesamtbetrag zum Höchstbetrag steht. Die Gesamthöchstbeträge sind:
+- 1. für den Halter eines jeden Kraftfahrzeugs 12 000 000 S;
+- 2. für den Halter eines Omnibusses mit nicht mehr als 19 Plätzen (Sitz- und Stehplätzen) außer dem Lenkerplatz sowie für den Halter eines Lastkraftwagens mit mehr als acht, jedoch nicht mehr als 19 Plätzen außer dem Lenkerplatz überdies 12 000 000 S bezüglich der beförderten Menschen, für den Halter eines Omnibusses und den Halter eines Lastkraftwagens mit mehr als 19 Plätzen außer dem Lenkerplatz für je weitere angefangene fünf Plätze überdies je 6 000 000 S bezüglich der beförderten Menschen;
+- 3. für den Halter eines Kraftfahrzeugs zur Beförderung gefährlicher Güter überdies 18 000 000 S für Schäden infolge der gefährlichen Beschaffenheit des Gutes; für Kraftfahrzeuge, die nicht ausschließlich oder überwiegend zur Beförderung gefährlicher Güter bestimmt sind, gilt dies nur für die Dauer des Transports gefährlicher Güter.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12026267","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 16","id":"NOR12039850","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§ 16. (1) Die in diesem Bundesgesetz festgesetzte Haftung für Schäden an Sachen ist der Höhe nach mit folgenden Beträgen begrenzt:
-1. bei einem Unfall aus dem Betrieb einer Eisenbahn mit Ausnahme
-der Haupt- und Kleinseilbahnen, der Schlepplifte, der
-Oberleitungs-Omnibusbetriebe und der nicht-öffentlichen Eisenbahnen
-mit
-einem Betrag von ................... 750 000 S
-2. bei einem Unfall aus dem Betrieb einer Haupt- oder
-Kleinseilbahn, eines Schleppliftes, eines
-Oberleitungs-Omnibusbetriebes, einer nicht-öffentlichen Eisenbahn
-oder eines Kraftfahrzeugs einschließlich eines
-Oberleitungs-Kraftfahrzeugs, mit Ausnahme der in der Z. 3 genannten
-Schäden, mit
-einem Betrag von ................... 450 000 S
-3. bei einem Unfall aus dem Betrieb eines Kraftfahrzeugs, das
-ausschließlich oder vorwiegend zur Beförderung gefährlicher Güter im
-Sinne der jeweiligen Internationalen Ordnung für die Beförderung
-gefährlicher Güter mit der Eisenbahn (RID) (derzeit
-BGBl. Nr. 137/1967) bestimmt ist und entsprechend der Gefährlichkeit
-sowie der Menge der zu befördernden Güter gebaut, ausgerüstet und
-ausgestattet sein muß, bezüglich des Schadens, der auf die
-gefährliche Beschaffenheit des Gutes zurückzuführen ist, überdies
-mit
-einem Betrag von ................... 660 000 S
-in allen diesem Fällen auch dann, wenn durch dasselbe Ereignis
-mehrere Sachen beschädigt werden.
+§ 16. (1) Die in diesem Bundesgesetz festgesetzte Haftung für Schäden an Sachen ist, selbst wenn durch dasselbe Ereignis mehrere Sachen beschädigt werden, der Höhe nach mit folgenden Beträgen begrenzt:
+- 1. für den Halter eines jeden Kraftfahrzeugs oder den Betriebsunternehmer einer Eisenbahn (§ 2) bei einem Unfall aus dem Betrieb des Kraftfahrzeugs oder der Eisenbahn mit 2 000 000 S;
+- 2. für den Halter eines Kraftfahrzeugs zur Beförderung gefährlicher Güter überdies mit 18 000 000 S für Schäden infolge der gefährlichen Beschaffenheit des Gutes; für Kraftfahrzeuge, die nicht ausschließlich oder überwiegend zur Beförderung gefährlicher Güter bestimmt sind, gilt dies nur für die Dauer des Transports gefährlicher Güter.
 (2) Sind auf Grund desselben Ereignisses an mehrere Geschädigte Ersätze zu leisten, die insgesamt die im Abs. 1 genannten Höchstbeträge übersteigen, so verringern sich die einzelnen Ersätze in dem Verhältnis, in dem ihr Gesamtbetrag zum Höchstbetrag steht.
-(3) Die im Abs. 1 Z. 1 und 2 vorgesehenen Begrenzungen, ausgenommen die für Kraftfahrzeuge, gelten nicht für Schäden an Liegenschaften.
+(3) Für Schäden an Liegenschaften durch einen Unfall aus dem Betrieb einer Eisenbahn gelten die Haftungsbegrenzungen des Abs. 1 nicht.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12026268","since":"1959-06-01"} -->
