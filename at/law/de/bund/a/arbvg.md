@@ -2225,12 +2225,12 @@ ist ein Europäischer Betriebsrat nach den Bestimmungen dieses Hauptstückes zu 
 binnen sechs Wochen ab Kenntnis von der Übertretung und der Person des Täters bei der zuständigen Bezirksverwaltungsbehörde einen Strafantrag stellt (Privatankläger).
 (3) Auf das Strafverfahren ist §56 Abs.2 bis 4 des Verwaltungsstrafgesetzes1991, BGBl. Nr.52, anzuwenden.
 
-## § 208
-<!-- {"label":"§ 208","id":"NOR40047755","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
+## § 254
+<!-- {"label":"§ 254","id":"NOR40053907","since":"2004-07-16","amended_by":"BGBl. I Nr. 82/2004"} -->
 
-VI. Teil
+VII. Teil
 Wirksamkeitsbeginn und Vollziehung
-§ 208. (1) § 167 dieses Bundesgesetzes tritt mit Ablauf des Tages der Kundmachung, die übrigen Bestimmungen dieses Bundesgesetzes treten mit 1. Juli 1974 in Kraft. §§ 23, 50 Abs. 3, 55 Abs. 4a, 69 Abs. 2 und Abs. 3, 80 Abs. 2, 81 Abs. 3, 88a Abs. 2 letzter Satz, 97 Abs. 1 Z 25, 125 Abs. 4 und 131b Abs. 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
+§ 254. (1) § 167 dieses Bundesgesetzes tritt mit Ablauf des Tages der Kundmachung, die übrigen Bestimmungen dieses Bundesgesetzes treten mit 1. Juli 1974 in Kraft. §§ 23, 50 Abs. 3, 55 Abs. 4a, 69 Abs. 2 und Abs. 3, 80 Abs. 2, 81 Abs. 3, 88a Abs. 2 letzter Satz, 97 Abs. 1 Z 25, 125 Abs. 4 und 131b Abs. 4 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
 (1a) Die §§ 97 Abs. 1 Z 6a und 105 Abs. 3 Z 2, in der Fassung des Bundesgesetzes BGBl. Nr. 473/1992 treten mit 1. Jänner 1993 in Kraft.
 (1b) § 105 Abs. 3 Z 2 und § 109 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 502/1993 treten mit 1. August 1993 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich
@@ -2258,6 +2258,7 @@ Wirksamkeitsbeginn und Vollziehung
 (13) § 97 Abs. 1 Z 1b und Z 26 sowie § 113 Abs. 4 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft.
 (14) § 105 Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt mit 1. Jänner 2004 in Kraft und gilt für Arbeitnehmer, die nach dem 31. Dezember 2003 eingestellt wurden.
 (15) § 33 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2003 tritt mit 1. Jänner 2004 in Kraft.
+(16) § 40 Abs. 4c, § 110 Abs. 6, § 113 Abs. 2 Z 8 und 9, Abs. 4 Z 7 und 8, Abs. 5 Z 7 und 8 sowie die Bestimmungen des VI. Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2004 treten mit 8. Oktober 2004 in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird
 zu einem späteren Zeitpunkt erfolgen
