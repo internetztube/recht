@@ -1674,7 +1674,7 @@ Verfahren
 (4) Davon, daß eine bedingte Entlassung endgültig geworden ist, ist die Sicherheitsbehörde des Aufenthaltsortes des Entlassenen zu benachrichtigen.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40033877","since":"2002-08-14","amended_by":"BGBl. I Nr. 134/2002"} -->
+<!-- {"label":"§ 181","id":"NOR40050436","since":"2004-03-02","amended_by":"BGBl. I Nr. 15/2004"} -->
 
 **SECHSTER TEIL**
 **Schlußbestimmungen**
@@ -1689,6 +1689,7 @@ Verfahren
 (9) Die §§ 9 Abs. 1 und 2, 17 Abs. 5, 52 Abs. 1 und 2, 131 Abs. 1 und 153 sowie die Überschrift des Dritten und Vierten Abschnittes im Dritten Teil in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2000 treten mit 1. Jänner 2001 in Kraft, die §§ 11 bis 14, 107 Abs. 4, 116 Abs. 1, 120 und 121 Abs. 1 bis 3a und 5 mit 1. Jänner 2002.
 (10) Die §§ 32a Abs. 2 erster Satz, 52 Abs. 1 und 2, 54a Abs. 2, 113 sowie § 180 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2001 treten mit 1. Jänner 2002 in Kraft.
 (11) Die §§ 38 Abs. 2, 71 Abs. 2, 90b Abs. 4, 126 Abs. 4, 167a Abs. 3 und 179a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2002 treten mit 1. Oktober 2002 in Kraft.
+(12) Die §§ 6 Abs. 1, 11h, 15c und 116 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2004 treten mit 1. Mai 2004 in Kraft.
 
 ## § 182
 <!-- {"label":"§ 182","id":"NOR12037164","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
@@ -1696,6 +1697,14 @@ Verfahren
 § 182. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut. Der Bundesminister für Justiz hat bei der Vollziehung
 - a) der §§ 44 bis 55 und 75 bis 84 das Einvernehmen mit dem Bundesminister für Arbeit und Soziales,
 - b) der §§ 66 bis 74 und 164 bis 170 das Einvernehmen mit dem Bundesminister für Gesundheit, Sport und Konsumentenschutz zu pflegen.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR40050437","since":"2004-03-02"} -->
+
+**Artikel VII**
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. I Nr. 15/2004, zu den §§ 6, 11h, 15c und 116, BGBl. Nr. 144/1969)**
+Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40033878","since":"2002-08-14"} -->
