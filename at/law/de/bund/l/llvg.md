@@ -46,3 +46,9 @@ language_status: "official"
 
 §5. (1) Dieses Bundesgesetz tritt am 1.September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12095835","since":"1970-09-01","amended_by":"BGBl. Nr. 250/1970"} -->
+
+§6. (1) Mit der Wahrnehmung der dem Bund gemäß Art.15 Abs.8 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist das Bundesministerium für Land- und Forstwirtschaft betraut.
+(2) Verordnungen auf Grund dieses Bundesgesetzes sind vom Bundesministerium für Land- und Forstwirtschaft im Einvernehmen mit dem Bundeskanzleramt, soweit ihre Bestimmungen finanzielle Auswirkungen für den Bund nach sich ziehen, außerdem im Einvernehmen mit dem Bundesministerium für Finanzen zu erlassen. Sofern für die Erlassung von Verordnungen auf Grund von Bundesgesetzen, die gemäß §1 auf Landesvertragslehrer anwendbar sind, die Bundesregierung oder die Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates zuständig ist, gilt dies auch im Anwendungsbereich dieses Bundesgesetzes.
