@@ -308,6 +308,13 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 **Waisenpension**
 § 129. Anspruch auf Waisenpension haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 119 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird eine Waisenpension nur auf besonderen Antrag gewährt.
 
+## § 143
+<!-- {"label":"§ 143","id":"NOR40006194","since":"1991-04-01","amended_by":"BGBl. Nr. 157/1991"} -->
+
+**Anwendung der Bestimmungen über die Pensionen auf die Ausgleichszulage**
+§ 143. (1) Soweit in diesem Bundesgesetz nichts anderes bestimmt ist, sind auf die Ausgleichszulage, auf das bei der Feststellung der Ausgleichszulage zu beobachtende Verfahren und auf das Leistungsstreitverfahren über die Ausgleichszulage die Bestimmungen dieses Bundesgesetzes über die Pensionen aus der Pensionsversicherung anzuwenden.
+(2) Bei Anwendung der Bestimmungen der §§ 57a, 58 und 59 ist die Ausgleichszulage außer Betracht zu lassen.
+
 ## § 145
 <!-- {"label":"§ 145","id":"NOR40006196","since":"1979-01-01"} -->
 
@@ -337,6 +344,12 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 **Angehörige**
 § 151. (1) Als Angehörige gelten der Ehegatte und die Kinder im Sinne des § 78.
 (2) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
+
+## § 163
+<!-- {"label":"§ 163","id":"NOR40006260","since":"1991-04-01","amended_by":"BGBl. Nr. 157/1991"} -->
+
+**Pension und Maßnahmen der Gesundheitsvorsorge**
+§ 163. Der Anspruch auf Pension wird unbeschadet eines allfälligen Ruhens nach § 57a durch die Unterbringung des Erkrankten in einer der im § 161 Abs. 2 genannten Einrichtungen nicht berührt. Familien- und Taggeld nach § 162 werden Pensionisten aus eigener Versicherung (ausgenommen Pensionsberechtigte, die in der Pensionsversicherung pflichtversichert sind oder deren Pension gemäß § 57a ruht) nicht gewährt.
 
 ## § 169d
 <!-- {"label":"§ 169d","id":"NOR40006270","since":"1980-01-01","amended_by":"BGBl. Nr. 532/1979"} -->
@@ -647,6 +660,17 @@ die im Monat Juli bezogen werden, gebührt eine außerordentliche Sonderzahlung.
 | für das Jahr 1985 | 10,0 vH, |
 | für das Jahr 1986 | 10,3 vH. |
 (3) Art. IV Abs. 3 der 7. Novelle zum Bauern-Sozialversicherungsgesetz, BGBl. Nr. 592/1983, wird aufgehoben.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR40006469","since":"1991-04-01"} -->
+
+**Artikel V**
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 157/1991, zu BGBl. Nr. 559/1978)**
+(1) bis (7) ...
+(8) § 63 Abs. 3 Z 2 und 3 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. III Z 4 gilt nur für jene Pensionen aus dem Versicherungsfall des Alters, deren Stichtag nach dem 31. März 1991 liegt.
+(9) Die §§ 121 Abs. 1, 122 Abs. 1 und 123 Abs. 1 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. III Z 6 lit. a, 7 und 8 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. März 1991 liegt.
+(10) § 121 Abs. 1 Z 2 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. III Z 6 lit. a ist in den Fällen des § 121 Abs. 4 des Bauern-Sozialversicherungsgesetzes nicht anzuwenden, wenn der Stichtag der vorzeitigen Alterspension bei langer Versicherungsdauer vor dem 1. April 1991 liegt.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR40006436","since":"1987-01-01"} -->
