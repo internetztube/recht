@@ -121,7 +121,7 @@ Dienstreisen
 (4) Der Fahrpreis wird nach den jeweils geltenden Tarifen vergütet. Von bestehenden allgemeinen Tarifermäßigungen ist Gebrauch zu machen. Für Strecken, auf denen der Beamte, aus welchem Titel immer, zur freien Fahrt mit dem benützten Massenbeförderungsmittel berechtigt ist, gebührt keine Vergütung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12095289","since":"1967-04-01","amended_by":"BGBl. Nr. 158/1967"} -->
+<!-- {"label":"§ 7","id":"NOR12104278","since":"1988-07-01","amended_by":"BGBl. Nr. 344/1989"} -->
 
 §7. (1) Für Strecken, die mit der Eisenbahn zurückgelegt werden, gebührt, sofern in den folgenden Absätzen nichts anderes bestimmt ist,
 - a) den in die Gebührenstufen 3 bis 5 eingereihten Beamten der Ersatz des Fahrpreises der ersten Wagenklasse;
@@ -143,10 +143,10 @@ Dienstreisen
 § 9. Bei Benützung eines Flugzeuges wird der Flugpreis für das zur Benützung vorgeschriebene Flugzeug vergütet.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12101759","since":"1985-02-01","amended_by":"BGBl. Nr. 180/1985"} -->
+<!-- {"label":"§ 10","id":"NOR12103438","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
 §10. (1) Die Benützung von Beförderungsmitteln, die nicht Massenbeförderungsmittel im Sinne des §6 Abs.1 sind, ist zulässig, wenn nur durch die Benützung dieses Beförderungsmittels der Ort der Dienstverrichtung zeitgerecht erreicht und so der Zweck der Dienstverrichtung erfüllt werden kann. Hiebei gebührt dem Beamten, soweit nicht in den folgenden Absätzen etwas anderes bestimmt ist, der Ersatz der tatsächlich aufgelaufenen Kosten. Reisen in einem solchen Falle mehrere Beamte gemeinsam, so haben sie das Beförderungsmittel nach Maßgabe der vorhandenen Sitzplätze gemeinsam zu benützen.
-(2) Der Beamte erhält für die Benützung eines eigenen Kraftfahrzeuges eine besondere Entschädigung an Stelle der sonst in Betracht kommenden Reisekostenvergütung nur dann, wenn die vorgesetzte Dienststelle bestätigt, daß die Benützung des eigenen Kraftfahrzeuges im Dienstesinteresse liegt. Sind die Voraussetzungen des ersten Satzes nicht gegeben, so erhält der Beamte den Ersatz des Fahrpreises der nach §7 Abs.1 in Betracht kommenden Wagenklasse der Eisenbahn oder eines sonstigen Massenbeförderungsmittels.
+(2) Der Beamte erhält für die Benützung eines eigenen Kraftfahrzeuges eine besondere Entschädigung an Stelle der sonst in Betracht kommenden Reisekostenvergütung nur dann, wenn die vorgesetzte Dienststelle bestätigt, daß die Benützung des eigenen Kraftfahrzeuges im Dienstesinteresse liegt. Sind die Voraussetzungen des ersten Satzes nicht gegeben, so steht dem Beamten der Reisekostenersatz in der aus §7 sich ergebenden Höhe oder der Ersatz des Fahrpreises eines sonstigen Massenbeförderungsmittels zu.
 (3) Die besondere Entschädigung gemäß Abs.2 beträgt:
 a) Für Motorfahrräder und Motorräder mit einem
 Hubraum bis 250 cm3 je Fahrkilometer ........... 1,16S,
@@ -311,9 +311,9 @@ Dienstverrichtungen im Dienstort
 (5) Der Anspruch auf Nächtigungsgebühr nach §22 Abs.2 entfällt, wenn dem Beamten aus Anlaß eines Kursbesuches von Amts wegen unentgeltlich eine Unterkunft angewiesen wird.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12093287","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 24","id":"NOR12103439","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
-§24. Im Bezug eines Haushaltungszuschusses stehende Beamte, die länger als drei Monate dienstzugeteilt sind, erhalten nach je 90 Tagen der Dienstzuteilung eine Reisebeihilfe. Diese besteht aus der Reisekostenvergütung für die Strecke zwischen dem Wohnort und dem Zuteilungsort für den Beamten oder ein Familienmitglied. Dem Familienmitglied gebührt dieselbe Wagen(Schiffs)klasse wie dem Beamten.
+§24. Sind Beamte, die den Grundbetrag der Haushaltszulage beziehen, länger als drei Monate dienstzugeteilt, so steht ihnen nach je 90 Tagen der Dienstzuteilung eine Reisebeihilfe zu. Diese besteht aus der Reisekostenvergütung für die Strecke zwischen dem Wohnort und dem Zuteilungsort für den Beamten oder ein Familienmitglied. Auf das Familienmitglied sind die §§7 und 8 mit der Maßgabe anzuwenden, daß dem Familienmitglied dieselbe Wagen- oder Schiffsklasse gebührt wie dem Beamten.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12101762","since":"1985-04-01","amended_by":"BGBl. Nr. 180/1985"} -->
@@ -333,19 +333,19 @@ anzuwenden.
 (4) Als Dienstreisen im Sinne des Abs.1 lit.c gelten auch Dienstreisen in ein Zollausschlußgebiet.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR12099383","since":"1980-11-01","amended_by":"BGBl. Nr. 595/1980"} -->
+<!-- {"label":"§ 25a","id":"NOR12103440","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
 §25a. (1) Bei Dienstreisen und Dienstzuteilungen nach §25 Abs.1 sind dem Beamten folgende Nebenkosten zu ersetzen:
 - a) die notwendigen Anschaffungskosten für den Reisepaß;
 - b) die Kosten der Sichtvermerke;
 - c) die Kosten medizinischer Untersuchungen und gesundheitspolizeilich vorgeschriebener Impfungen;
 - d) die Kosten der Lichtbilder für die Reisedokumente mit dem Betrag von 30S je Lichtbild.
-(2) Der Ersatz der im Abs.1 aufgezählten Nebenkosten gebührt dem Beamten auch für die Familienmitglieder, für die er nach §29 Abs.1 lit.b, §35b oder §35c Anspruch auf Reisekostenersatz hat.
+(2) Der Ersatz der im Abs.1 aufgezählten Nebenkosten gebührt dem Beamten auch für die Familienmitglieder, für die er nach §29 Abs.1 Z2, §35b oder §35c Anspruch auf Reisekostenersatz hat.
 
 ## § 25b
-<!-- {"label":"§ 25b","id":"NOR12100071","since":"1983-01-01","amended_by":"BGBl. Nr. 177/1983"} -->
+<!-- {"label":"§ 25b","id":"NOR12103441","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
-§25b. (1) Wenn die Besonderheit des Dienstauftrages oder die Verhältnisse des Landes, in das die Dienstreise führt oder das bei der Dienstreise durchfahren wird, es erfordern, hat das zuständige Bundesministerium Beamten, die Anspruch auf Ersatz des Fahrpreises der zweiten Wagenklasse der Eisenbahnen oder der niedrigeren Schiffsklasse haben (§7 Abs.1 lit.b und §8), den Anspruch auf Ersatz des Fahrpreises der höheren Wagen- oder Schiffsklasse zuzuerkennen. Die Benützung der höheren Wagen- oder Schiffsklasse ist in diesem Fall nachzuweisen.
+§25b. (1) Wenn die Besonderheit des Dienstauftrages oder die Verhältnisse des Landes, in das die Dienstreise führt oder das bei der Dienstreise durchfahren wird, es erfordern, hat der zuständige Bundesminister Beamten, deren Reisekostenvergütung nach der zweiten Klasse der Eisenbahn oder der niedrigeren Schiffsklasse zu erfolgen hat, den Ersatz des Fahrpreises der ersten Klasse der Eisenbahn oder der höheren Schiffsklasse zuzuerkennen. Die Benützung der höheren Wagen- oder Schiffsklasse hat der Beamte nachzuweisen.
 (2) Bei Auslandsreisen nach §25 Abs.1 lit.a und b gebührt dem Beamten an Stelle der in §5 Abs.3 und in §12 Abs.4 vorgesehenen Vergütungen ungeachtet der Dauer der Dienstreise für den Weg vom und zum Bahnhof im Ausland sowie für die Beförderung des Reisegepäcks auf dieser Wegstrecke ein Bauschbetrag von je 75S und für den Weg vom und zum Flugplatz im Ausland sowie für die Beförderung des Reisegepäcks auf dieser Wegstrecke ein Bauschbetrag von je 150S.
 (3) Muß der Ehegatte eines Beamten aus dienstlichen Gründen an einer Dienstreise nach §25 Abs.1 lit.a oder b teilnehmen, so gebührt dem Beamten die Reisekostenvergütung auch für den mitreisenden Ehegatten.
 
@@ -396,11 +396,11 @@ Versetzung
 - d) die Mietzinsentschädigung.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12096234","since":"1971-05-01","amended_by":"BGBl. Nr. 192/1971"} -->
+<!-- {"label":"§ 29","id":"NOR12103442","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
 §29. (1) Als Reisekostenersatz gebührt dem Beamten
-- a) für seine Person die Reisekostenvergütung und die Reisezulage für die Reise vom bisherigen Dienstort in den neuen Dienstort,
-- b) für den Ehegatten und die Kinder, für die dem Beamten gemäß §4 des Gehaltsgesetzes1956, Steigerungsbeträge gebühren, der Ersatz des tarifmäßigen Fahrpreises des Massenbeförderungsmittels nach der dem Beamten zustehenden Wagen(Schiffs)klasse für die Strecke vom bisherigen Wohnort in den neuen Wohnort.
+- 1. für seine Person die Reisekostenvergütung gemäß den §§7 und 8 und die Reisezulage für die Reise vom bisherigen Dienstort in den neuen Dienstort,
+- 2. für den Ehegatten und die Kinder, für die dem Beamten gemäß §4 des Gehaltsgesetzes1956 Steigerungsbeträge gebühren, die Reisekostenvergütung für die Strecke vom bisherigen Wohnort in den neuen Wohnort; die §§7 und 8 sind mit der Maßgabe anzuwenden, daß dem Familienmitglied dieselbe Wagen- oder Schiffsklasse gebührt wie dem Beamten.
 (2) Verheirateten Beamten gebührt, wenn kein Anspruch auf Trennungsgebühr entstanden ist, zum Reisekostenersatz ein Zuschuß in der Höhe einer Tagesgebühr nach Tarif I und einer Nächtigungsgebühr.
 
 ## § 30
@@ -474,18 +474,18 @@ des Monatsbezuges, der für den Monat gebührt, in dem die Übersiedlung stattfi
 §35a. Bei Versetzungen vom Inland in das Ausland, vom Ausland in das Inland oder im Ausland sind, soweit in diesem Abschnitt nicht etwas anderes bestimmt ist, die Bestimmungen des Abschnittes VII mit Ausnahme des §35 anzuwenden.
 
 ## § 35b
-<!-- {"label":"§ 35b","id":"NOR12096238","since":"1971-04-01","amended_by":"BGBl. Nr. 192/1971"} -->
+<!-- {"label":"§ 35b","id":"NOR12103443","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
-§35b. (1) Der Reisekostenersatz nach §29 Abs.1 lit.b gebührt außerdem
+§35b. (1) Der Reisekostenersatz nach §29 Abs.1 Z2 gebührt außerdem
 - a) für ein Kind, für das der Beamte nicht mehr Anspruch auf einen Steigerungsbetrag nach §4 des Gehaltsgesetzes1956 hat, vorausgesetzt, daß der Beamte anläßlich der Versetzung in den bisherigen Dienstort den Reisekostenersatz für dieses Kind erhalten hat und das Kind in den Dienstort (Wohnort) des Beamten übersiedelt;
 - b) für die Ehefrau auch dann, wenn sich der Beamte erst nach der Versetzung an seinen Dienstort verehelicht hat und die Ehefrau in den Dienstort des Beamten übersiedelt ist.
 (2) Der Zuschuß zum Reisekostenersatz gemäß §29 Abs.2 ist von der Reisezulage für das Land zu bemessen, in dem der künftige Dienstort des Beamten liegt.
 
 ## § 35c
-<!-- {"label":"§ 35c","id":"NOR12101764","since":"1985-04-01","amended_by":"BGBl. Nr. 180/1985"} -->
+<!-- {"label":"§ 35c","id":"NOR12103444","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
-§35c. (1) Wenn außerordentliche Ereignisse im Aufenthaltsland es erfordern, daß die Familienmitglieder des Beamten den Dienstort (Wohnort) verlassen, gebührt dem Beamten für die Familienmitglieder der Reisekostenersatz gemäß §29 Abs.1 lit.b und der Ersatz der Kosten für die Beförderung des Reisegepäcks gemäß §12 vom Dienstort (Wohnort) an den für den zeitweiligen Aufenthalt in Betracht kommenden Ort und zurück, höchstens aber im Ausmaß der Kosten, die entstehen würden, wenn die Familienmitglieder an den letzten Dienstort (Wohnort) im Inland reisen würden.
-(2) Wird der Beamte, dessen Familienmitglieder den Dienstort (Wohnort) verlassen mußten, vor Antritt der Rückreise der Familienmitglieder an einen anderen Dienstort versetzt, so tritt an die Stelle des Kostenersatzes nach Abs.1 der Reisekostenersatz nach §29 Abs.1 lit.b für die Strecke vom Aufenthaltsort der Familienmitglieder an den neuen Dienstort.
+§35c. (1) Wenn außerordentliche Ereignisse im Aufenthaltsland es erfordern, daß die Familienmitglieder des Beamten den Dienstort (Wohnort) verlassen, gebührt dem Beamten für die Familienmitglieder der Reisekostenersatz gemäß §29 Abs.1 Z2 und der Ersatz der Kosten für die Beförderung des Reisegepäcks gemäß §12 vom Dienstort (Wohnort) an den für den zeitweiligen Aufenthalt in Betracht kommenden Ort und zurück, höchstens aber im Ausmaß der Kosten, die entstehen würden, wenn die Familienmitglieder an den letzten Dienstort (Wohnort) im Inland reisen würden.
+(2) Wird der Beamte, dessen Familienmitglieder den Dienstort (Wohnort) verlassen mußten, vor Antritt der Rückreise der Familienmitglieder an einen anderen Dienstort versetzt, so tritt an die Stelle des Kostenersatzes nach Abs.1 der Reisekostenersatz nach §29 Abs.1 Z2 für die Strecke vom Aufenthaltsort der Familienmitglieder an den neuen Dienstort.
 (3) Bezieht der Beamte für ein einziges Kind einen Steigerungsbetrag gemäß §4 des Gehaltsgesetzes1956, so gebührt ihm für die Reise dieses Kindes zum Beamten einmal in jedem Kalenderjahr eine Entschädigung, wenn
 - 1. der Beamte seinen Dienstort im Ausland hat und
 - 2. sich das Kind aus Gründen der Erziehung, einer Ausbildung, einer Krankheit oder eines Gebrechens
@@ -531,11 +531,11 @@ zuerkannt werden. Das Gewicht oder die Ladefläche der anläßlich der Übersied
 zugrunde zu legen.
 
 ## § 35h
-<!-- {"label":"§ 35h","id":"NOR12100176","since":"1984-01-01","amended_by":"BGBl. Nr. 658/1983"} -->
+<!-- {"label":"§ 35h","id":"NOR12103445","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
-§35h. (1) Stirbt ein Beamter im ausländischen Dienstort, so sind die Kosten der Überführung seiner Leiche an den Bestattungsort im Inland vom Bund zu tragen. Wird die Leiche an einen Bestattungsort im Ausland überführt, so werden die Kosten der Überführung bis zu dem Betrag ersetzt, der aufzuwenden wäre, wenn der Bestattungsort der letzte Dienstort des Verstorbenen im Inland wäre. Die vorstehenden Bestimmungen gelten auch im Falle des Ablebens einer Person im Ausland, für die der Beamte im Zeitpunkt ihres Ablebens im Versetzungsfalle Anspruch auf Reisekostenersatz hätte.
-(2) Wenn die im §29 Abs.1 lit.b und im §35b Abs.1 lit.a genannten Personen nach dem Ableben des Beamten vom letzten Dienstort (Wohnort) im Ausland in das Inland übersiedeln, gebühren ihnen zur ungeteilten Hand der Reisekostenersatz nach §29 Abs.1 lit.b sowie der Frachtkostenersatz nach §30.
-(3) Stirbt der Beamte im Ausland, ohne eine nach Abs.2 anspruchsberechtigte Person zu hinterlassen, so werden über einen von den Erben binnen sechs Monaten nach erfolgter Einantwortung bei der letzten Dienstbehörde des Verstorbenen einzubringenden Antrag die tatsächlichen Kosten für die Überbringung seines Nachlasses ins Inland insoweit vom Bund getragen, als sie die im §30 Abs.1 festgesetzte Höchstgrenze nicht übersteigen.
+§ 35h. (1) Stirbt ein Beamter im ausländischen Dienstort, so sind die Kosten der Überführung seiner Leiche an den Bestattungsort im Inland vom Bund zu tragen. Wird die Leiche an einen Bestattungsort im Ausland überführt, so werden die Kosten der Überführung bis zu dem Betrag ersetzt, der aufzuwenden wäre, wenn der Bestattungsort der letzte Dienstort des Verstorbenen im Inland wäre. Die vorstehenden Bestimmungen gelten auch im Falle des Ablebens einer Person im Ausland, für die der Beamte im Zeitpunkt ihres Ablebens im Versetzungsfalle Anspruch auf Reisekostenersatz hätte.
+(2) Wenn die im § 29 Abs. 1 Z 2 und im § 35b Abs. 1 lit. a genannten Personen nach dem Ableben des Beamten vom letzten Dienstort (Wohnort) im Ausland in das Inland übersiedeln, gebühren ihnen zur ungeteilten Hand der Reisekostenersatz nach § 29 Abs. 1 Z 2 sowie der Frachtkostenersatz nach § 30.
+(3) Stirbt der Beamte im Ausland, ohne eine nach Abs. 2 anspruchsberechtigte Person zu hinterlassen, so werden über einen von den Erben binnen sechs Monaten nach erfolgter Einantwortung bei der letzten Dienstbehörde des Verstorbenen einzubringenden Antrag die tatsächlichen Kosten für die Überbringung seines Nachlasses ins Inland insoweit vom Bund getragen, als sie die im § 30 Abs. 1 festgesetzte Höchstgrenze nicht übersteigen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12097726","since":"1975-01-01","amended_by":"BGBl. Nr. 304/1975"} -->
@@ -560,12 +560,20 @@ zugrunde zu legen.
 §38. Die anweisende Dienststelle überprüft die Reiserechnung und veranlaßt ohne Verzug die Auszahlung des gebührlich befundenen Betrages.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12093293","since":"1965-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 39","id":"NOR12103446","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
-II. HAUPTSTÜCK
-Sonderbestimmungen
-Gendarmeriedienst
-§39. Der normale Sicherheitsdienst und Patrouillendienst im Überwachungsrayon begründet einen Anspruch auf Tagesgebühr nur dann, wenn die mit der Dienstleistung verbundene Dauer der Abwesenheit von der Dienststelle acht Stunden übersteigt; hiebei gebührt für jede in Anspruch genommene Nachtunterkunft eine Nächtigungsgebühr.
+**Gendarmeriedienst**
+§39. (1) Für den normalen Sicherheits- und Patrouillendienst, den Funkpatrouillendienst und den motorisierten Verkehrsdienst sowie andere regelmäßig zu leistende und in der Natur des Dienstes gelegene Dienstverrichtungen außerhalb des Dienstortes im Überwachungsrayon der Bezirksgendarmeriekommanden, Gendarmerieposten, Außenstellen der Gendarmerieposten, Verkehrsposten, Motorbootstationen und Außenstellen der Verkehrsabteilungen gebührt anstelle der Tagesgebühren nach dem I. Hauptstück eine monatliche Pauschalvergütung. Für jede in Anspruch genommene Nachtunterkunft gebührt eine Nächtigungsgebühr.
+(2) Die Pauschalvergütung nach Abs.1 beträgt:
+1. Für die Bezirksgendarmeriekommandanten, deren
+Stellvertreter und die Beamten der Außenstellen der
+Verkehrsabteilungen .................................... 910S,
+2. Für die übrigen Beamten ................................ 455S.
+(3) Als Überwachungsrayon im Sinne des Abs.1 gilt:
+- 1. für die Beamten der Bezirksgendarmeriekommanden, Gendarmerieposten, deren Außenstellen und der Verkehrsposten der Bereich der zuständigen Bezirksverwaltungsbehörde,
+- 2. für die Beamten der Stromgendarmerieposten, Motorbootstationen und Außenstellen der Verkehrsabteilungen der dauernd zugewiesene Überwachungsbereich.
+(4) Die Pauschalvergütung nach Abs.1 entfällt für Zeiten, für die ein Gendarmeriebeamter Gebühren nach den §§22 und 34 erhält. Werden die Gebühren nach den §§22 und 34 nur für einen Teil des Monats bezogen, gebührt für den restlichen Teil des Monats je Tag ein Dreißigstel der Pauschalvergütung. Ist der sich bei dieser Teilung ergebende Betrag nicht durch 0,10S teilbar, so ist er auf den nächsthöheren durch 0,10S teilbaren Betrag aufzurunden. Im übrigen ist auf den Anspruch und das Ruhen dieser Pauschalvergütung §15 Abs.5 des Gehaltsgesetzes1956 sinngemäß anzuwenden.
+(5) Werden diese Gendarmeriebeamten zu einem Einsatz herangezogen, der nicht zum normalen Sicherheits- und Patrouillendienst gehört, so ist das I. Hauptstück anzuwenden. Als solche Einsätze gelten Dienstleistungen bei alpinen Rettungs- und Bergungsaktionen, Elementarereignissen, Großbränden, Unfällen im Eisenbahn-, Schiffs- und Flugverkehr und besondere Wachdienste sowie Dienstleistungen (Kommandierungen) aus besonderen Anlässen zur Verstärkung oder Unterstützung anderer Gendarmeriedienststellen, sofern diese außerhalb des eigenen Dienstortes liegen und nicht §22 anzuwenden ist.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12093294","since":"1965-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
@@ -573,9 +581,9 @@ Gendarmeriedienst
 §40. Die im §4 festgesetzten Gebühren kommen dem Gendarmeriebeamten nach Maßgabe der besonderen, hinsichtlich der Benützung des Vorspannes und der vorübergehenden Einquartierung jeweils geltenden Verfügungen zu.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12093295","since":"1965-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 41","id":"NOR12103447","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
-§41. Einlieferungen und Vorführungen sind in der niedrigsten Wagen(Schiffs)klasse des Massenbeförderungsmittels zu bewirken. Zur Rückreise nach der Einlieferung oder Vorführung gebührt dem Gendarmeriebeamten die seiner Gebührenstufe zukommende Wagen(Schiffs)klasse.
+§41. Gendarmeriebeamte, die bei einer Einlieferung oder Vorführung die Eisenbahn oder ein Schiff zu benützen haben, haben dies in der niedrigsten Wagen- oder Schiffsklasse zu tun. Die Reisekostenvergütung für die Rückreise nach der Einlieferung oder Vorführung hat entsprechend der Einreihung in die Gebührenstufen zu erfolgen. In allen Fällen ist auf die §§7 und 8 Bedacht zu nehmen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12095292","since":"1967-04-01","amended_by":"BGBl. Nr. 158/1967"} -->
@@ -606,17 +614,17 @@ Organe der Bundespolizeibehörden
 §46. Die Übersiedlungsgebühren und die Trennungsgebühr (der Trennungszuschuß) entfallen, wenn ein Richter in Vollziehung der über ihn verhängten Disziplinarstrafe der Versetzung an einen anderen Dienstort (§104 Abs.1 lit.d RDG) ernannt wurde.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12093300","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 47","id":"NOR12103448","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
 **Justizwachebeamte und Jugenderzieher an Justizanstalten**
 §47. (1) Für die mit dem regelmäßigen Dienstbetriebe der Justizanstalt, und zwar sowohl bei der Gefangenenaufsicht als auch im Wirtschafts- und Arbeitsbetriebe verbundenen Gänge und auswärtigen Dienstverrichtungen besteht in der Regel kein Anspruch auf Gebühren nach §4.
 (2) Die für diese Dienste allenfalls anfallenden Gebühren sind in besonderen Vorschriften geregelt.
-(3) Wenn ausnahmsweise die Benützung eines Massenbeförderungsmittels bewilligt und dieses auch tatsächlich benützt wird, gebührt der Ersatz des Fahrpreises für die niedrigste Klasse dieses Massenbeförderungsmittels.
+(3) Wenn ausnahmsweise die Benützung eines Massenbeförderungsmittels bewilligt und dieses auch tatsächlich benützt wird, so hat die Reisekostenvergütung nach der niedrigsten Klasse des Massenbeförderungsmittels zu erfolgen, wobei auf die §§7 und 8 Bedacht zu nehmen ist.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12093301","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 48","id":"NOR12103449","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
-§48. Eskorten sind in der niedrigsten Wagen(Schiffs)klasse des Massenbeförderungsmittels zu bewirken; zur Rückreise nach Durchführung der Eskorte gebührt dem Beamten die seiner Gebührenstufe zukommende Wagen(Schiffs)klasse.
+§48. Strafvollzugsbedienstete an Justizanstalten, die bei einer Eskorte die Eisenbahn oder ein Schiff zu benützen haben, haben dies in der niedrigsten Wagen- oder Schiffsklasse zu tun. Die Reisekostenvergütung für die Rückreise nach Durchführung der Eskorte hat entsprechend der Einreihung in die Gebührenstufen zu erfolgen. In allen Fällen ist auf die §§7 und 8 Bedacht zu nehmen.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12093302","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
@@ -819,9 +827,9 @@ IV. HAUPTSTÜCK
 §75. (Aufgehoben durch das Bundesgesetz BGBl. Nr.192/1971)
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12093330","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 76","id":"NOR12103450","since":"1988-07-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
-§76. Die auf Grund des §3 des Gesetzes vom 22.August 1945, StGBl. Nr.134 (Beamten-Überleitungsgesetz), den Beamten flüssiggemachten Vorschüsse auf die Reise- und Übersiedlungsgebühren gelten die Ansprüche nach dieser Verordnung für die Zeit bis zu ihrem Inkrafttreten ab.
+§ 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12093331","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
