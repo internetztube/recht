@@ -102,6 +102,11 @@ Artikel IV
 
 § 30. Hat ein Mitglied des Nationalrates oder des Bundesrates, das im Jahre 1934 einer dieser Körperschaften angehört hat, infolge politischer oder rassischer Verfolgung (§ 1 des Opferfürsorgegesetzes) den Tod gefunden, so gebühren seinen Hinterbliebenen Versorgungsbezüge unter voller Anrechnung der Zeit vom Ausscheiden aus der Körperschaft im Jahre 1934 bis zum 26. April 1945.
 
+## Art. 4 § 31
+<!-- {"label":"Art. 4 § 31","id":"NOR12007579","since":"1977-03-12","amended_by":"BGBl. Nr. 122/1977"} -->
+
+§ 31. Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 20 Abs. 1, 2, 5 und 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sind sinngemäß anzuwenden. Die sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen des § 32 auszuzahlende Ruhebezug zu bilden hat.
+
 ## Art. 6 § 37
 <!-- {"label":"Art. 6 § 37","id":"NOR12007585","since":"1972-07-01"} -->
 
@@ -123,6 +128,12 @@ Artikel IV
 
 § 43. (1) Der Witwenversorgungsbezug beträgt 60 v. H., der Waisenversorgungsbezug für eine Halbwaise 12 v. H. und der Waisenversorgungsbezug für eine Vollwaise 30 v. H. des Ruhebezuges des obersten Organs.
 (2) Auf die Versorgungsbezüge der Witwe und der Waisen sind die Bestimmungen des § 38 sinngemäß mit der Maßgabe anzuwenden, daß der im § 38 vorgesehenen Vergleichsberechnung bei der Witwe 60 v. H., bei einer Vollwaise 30 v. H. und bei einer Halbwaise 12 v. H. des Bezuges nach § 35 Abs. 2 zugrunde zu legen sind.
+
+## Art. 6 § 44
+<!-- {"label":"Art. 6 § 44","id":"NOR12007592","since":"1977-03-12","amended_by":"BGBl. Nr. 122/1977"} -->
+
+§ 44. (1) Bei der in diesem Artikel geregelten Versorgung sind die Bestimmungen der §§ 11, 13, 16 Abs. 1, 20 Abs. 2, 5 und 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sinngemäß anzuwenden.
+(2) Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat. Die sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen des § 38 auszuzahlende Ruhebezug zu bilden hat.
 
 ## Art. 7 § 45
 <!-- {"label":"Art. 7 § 45","id":"NOR12007594","since":"1972-07-01"} -->
