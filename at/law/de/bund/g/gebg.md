@@ -548,14 +548,14 @@ in dem für im Inland errichtete Urkunden maßgeblichen Zeitpunkt; wenn jedoch d
 (3) Enthält eine Schrift (Urkunde) mehrere Gegenstände, von denen jeder einer festen Gebühr unterliegt oder die teils festen und teils Hundertsatzgebühren unterliegen, so sind, unbeschadet der Bestimmungen der Abs. 1 und 2, alle Gebühren nebeneinander zu entrichten.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12049840","since":"1988-07-30","amended_by":"BGBl. Nr. 407/1988"} -->
+<!-- {"label":"§ 20","id":"NOR12050911","since":"1990-07-01","amended_by":"BGBl. Nr. 281/1990"} -->
 
 § 20. Der Gebührenpflicht unterliegen nicht
 - 1. die am Schluß einer Urkunde über ein durch einen Bevollmächtigten eingegangenes Geschäft beigesetzte Genehmigung (Ratifikation) des Machtgebers;
 - 2. die den Vollmachten beigefügten Erklärungen betreffend Stellvertretung und deren Annahme;
 - 3. die Bestätigung des Handzeichens eines Schreibunfähigen durch den Namensfertiger und durch den (die) Zeugen;
 - 4. die von dem abgetretenen Schuldner an Kreditunternehmen abgegebene Bestätigung, daß ihm die Abtretung der Forderung und der neue Gläubiger mitgeteilt wurden, sowie die Anerkennung der Richtigkeit (Liquidität) von seiten des Schuldners gegenüber einer Bank;
-- 5. Sicherungs- und Erfüllungsgeschäfte - ausgenommen Wechsel - zu Darlehensverträgen (§ 33 TP 8), Kreditverträgen (§ 33 TP 19) und Haftungs- und Garantiekreditverträgen mit Banken, der Oesterreichischen Nationalbank, den Versicherungsunternehmen und den Bausparkassen, sofern über die genannten Verträge spätestens gleichzeitig mit der Beurkundung des Nebengeschäftes eine Urkunde in einer für das Entstehen der Gebührenschuld maßgeblichen Weise errichtet worden ist;
+- 5. Sicherungs- und Erfüllungsgeschäfte - ausgenommen Wechsel - zu Darlehensverträgen (§ 33 TP 8), Kreditverträgen (§ 33 TP 19) und Haftungs- und Garantiekreditverträgen mit Banken, der Oesterreichischen Nationalbank, den Versicherungsunternehmen, den Pensionskassen im Sinne des Pensionskassengesetzes und den Bausparkassen, sofern über die genannten Verträge spätestens gleichzeitig mit der Beurkundung des Nebengeschäftes eine Urkunde in einer für das Entstehen der Gebührenschuld maßgeblichen Weise errichtet worden ist;
 - 6. Rechtsgeschäfte, über die eine Urkunde im Ausland errichtet wurde, solange keine andere Voraussetzung für das Entstehen der Gebührenschuld gegeben ist als die Verwendung der Urkunde (beglaubigten Abschrift) bei einem Gericht (Schiedsgericht), das nur auf Grund einer Vereinbarung eines inländischen Gerichtsstandes zuständig ist.
 
 ## § 21
@@ -641,7 +641,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12050445","since":"1989-12-30","amended_by":"BGBl. Nr. 661/1989"} -->
+<!-- {"label":"§ 33","id":"NOR12050912","since":"1990-07-01","amended_by":"BGBl. Nr. 281/1990"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost
@@ -963,8 +963,9 @@ Anteile ........................................... 2 vH.
 (2) Wurde über die Abtretung eines Anteiles an einer Gesellschaft mit beschränkter Haftung keine Urkunde in einer für das Entstehen der Gebührenschuld maßgeblichen Weise errichtet, so ist die Mitteilung des Überganges des Geschäftsanteiles an das Handelsgericht, insbesondere auch die beim Handelsgericht eingereichte Liste der Gesellschafter, als Urkunde über das Rechtsgeschäft anzusehen.
 (3) Der Gebühr unterliegen nicht:
 - 1. Zessionen an Gebietskörperschaften zur Sicherung rückständiger öffentlicher Abgaben;
-- 2. Zessionen von Forderungen zwischen Banken, der Oesterreichischen Nationalbank und den Bausparkassen sowie Zessionen von Forderungen gegen Gebietskörperschaften zwischen den genannten Instituten einerseits und Versicherungsunternehmen andererseits;
-- 3. Zessionen von Forderungen zur Erfüllung eines Factoringvertrages, in dem eine gemäß § 33 Tarifpost 19 Abs. 3 gebührenpflichtige Rahmenvereinbarung getroffen wurde;
+- 2. Zessionen von Forderungen zwischen Banken, der Oesterreichischen Nationalbank und den Bausparkassen sowie Zessionen von Forderungen gegen Gebietskörperschaften zwischen den genannten Instituten einerseits und Versicherungsunternehmen oder Pensionskassen im Sinne des Pensionskassengesetzes andererseits;
+- 3. Zessionen von
+Forderungen zur Erfüllung eines Factoringvertrages, in dem eine gemäß § 33 Tarifpost 19 Abs. 3 gebührenpflichtige Rahmenvereinbarung getroffen wurde;
 - 4. Zessionen der Exporteure von Forderungen aus Ausfuhrgeschäften,
 soweit dafür der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1964 übernommen hat;
 - 5. Zessionen von Forderungen, für die der Bundesminister für
