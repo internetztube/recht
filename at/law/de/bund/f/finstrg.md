@@ -61,7 +61,7 @@ Keine Strafe ohne Schuld.
 (2) Bis zum gesetzlichen Nachweis seiner Schuld wird vermutet, daß der eines Finanzvergehens Verdächtige unschuldig ist.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR12043038","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR12049659","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
 Zurechnungsunfähigkeit.
 § 7. (1) Wer zur Zeit der Tat wegen einer Geisteskrankheit, wegen Schwachsinns, wegen einer tiefgreifenden Bewußtseinsstörung oder wegen einer anderen schweren, einem dieser Zustände gleichwertigen seelischen Störung unfähig ist, das Unrecht seiner Tat einzusehen oder nach dieser Einsicht zu handeln, handelt nicht schuldhaft.
@@ -210,7 +210,7 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 (5) Für die Anrechnung der Vorhaft auf die Geldstrafe und den Wertersatz sind die an deren Stelle tretenden Ersatzfreiheitsstrafen maßgebend.
 
 ## Art. 1 § 24
-<!-- {"label":"Art. 1 § 24","id":"NOR12043055","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 24","id":"NOR12049661","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
 Sonderbestimmungen für Jugendstraftaten.
 § 24. (1) Für Jugendstraftaten (§ 1 Z. 3 des Jugendgerichtsgesetzes 1961), die vom Gericht zu ahnden sind, gelten neben den Bestimmungen dieses Hauptstückes die §§ 2, 3, 12, 13, 17 und 21 des Jugendgerichtsgesetzes 1961 mit der Maßgabe, daß im Sinne des § 13 des Jugendgerichtsgesetzes 1961 die Strafe des Wertersatzes einer Geldstrafe gleichsteht.
@@ -226,7 +226,7 @@ Strafwürdigkeit der Tat.
 (3) Für Finanzvergehen, die vom Gericht zu ahnden sind, gilt § 42 StGB.
 
 ## Art. 1 § 26
-<!-- {"label":"Art. 1 § 26","id":"NOR12043057","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 26","id":"NOR12049663","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
 Bedingte Strafnachsicht; bedingte Entlassung.
 § 26. (1) Für die bedingte Nachsicht der durch die Gerichte für Finanzvergehen verhängten Geldstrafen und Freiheitsstrafen sowie für die bedingte Entlassung aus einer solchen Freiheitsstrafe gelten die §§ 43, 44 Abs. 1, 46, 48 bis 53, 55 und 56 StGB dem Sinne nach. Die Strafen des Verfalls und des Wertersatzes dürfen nicht bedingt nachgesehen werden.
@@ -388,7 +388,7 @@ Wertzeichenvergehen.
 § 40. Wer verwendete inländische Stempelwertzeichen fahrlässig wiederverwendet, macht sich eines Finanzvergehens schuldig und wird mit einer Geldstrafe bis zu 100.000 S bestraft.
 
 ## Art. 1 § 41
-<!-- {"label":"Art. 1 § 41","id":"NOR12043072","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 41","id":"NOR12049665","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
 Strafschärfung bei Rückfall.
 § 41. (1) Ist der Täter schon zweimal wegen eines der in den §§ 33, 35 oder 37 Abs. 1 bezeichneten Finanzvergehen bestraft worden und wurden die Strafen wenigstens zum Teil, wenn auch nur durch Anrechnung einer Vorhaft, vollzogen, so kann, wenn er nach Vollendung des achtzehnten Lebensjahres neuerlich ein solches Finanzvergehen begeht, das Höchstmaß der angedrohten Freiheitsstrafe oder Geldstrafe um die Hälfte überschritten werden.
@@ -458,7 +458,7 @@ Auf Verfall ist nach Maßgabe des § 17 zu erkennen; er umfaßt auch die Branntw
 (4) Die Monopolhehlerei ist ohne Rücksicht darauf strafbar, ob die Verkürzung von Monopoleinnahmen oder der Eingriff in Monopolrechte geahndet werden kann.
 
 ## Art. 1 § 47
-<!-- {"label":"Art. 1 § 47","id":"NOR12043078","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 47","id":"NOR12049667","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
 Strafschärfung bei Rückfall.
 § 47. (1) Ist der Täter schon zweimal wegen eines der in den §§ 42, 44 oder 46 Abs. 1 bezeichneten Finanzvergehen bestraft worden und wurden die Strafen wenigstens zum Teil, wenn auch nur durch Anrechnung einer Vorhaft, vollzogen, so kann, wenn er nach Vollendung des achtzehnten Lebensjahres neuerlich ein solches Finanzvergehen begeht, das Höchstmaß der angedrohten Freiheitsstrafe oder Geldstrafe um die Hälfte überschritten werden.
@@ -1572,7 +1572,7 @@ Vollzug der Freiheitsstrafen (Ersatzfreiheitsstrafen).
 (2) Die Ersatzfreiheitsstrafe darf nur in dem Umfang vollzogen werden, der dem nicht bezahlten oder nicht eingebrachten Teil der Geldstrafe oder des Wertersatzes entspricht. Das gleiche gilt auch dann, wenn die Bezahlung oder Einbringung der Geldstrafe oder des Wertersatzes erst nach Strafantritt erfolgt.
 
 ## Art. 1 § 180
-<!-- {"label":"Art. 1 § 180","id":"NOR12043210","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 180","id":"NOR12049669","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
 X. Hauptstück.
 Sonderbestimmungen für das Verfahren gegen Jugendliche.
@@ -1580,7 +1580,7 @@ Sonderbestimmungen für das Verfahren gegen Jugendliche.
 (2) Einem jugendlichen Beschuldigten ist von Amts wegen ein Verteidiger zu bestellen, wenn sein gesetzlicher Vertreter an der strafbaren Tat beteiligt ist oder wenn es wegen der geringeren geistigen Entwicklung des Beschuldigten notwendig oder zweckmäßig ist und die Verteidigung durch den gesetzlichen Vertreter aus irgend einem Grund nicht Platz greifen kann. Dieser Verteidiger hat die Rechte des gesetzlichen Vertreters. Als Verteidiger kann ein Beamter der Finanzstrafbehörde erster Instanz oder eine andere geeignete Person bestellt werden.
 
 ## Art. 1 § 181
-<!-- {"label":"Art. 1 § 181","id":"NOR12043211","since":"1959-01-01"} -->
+<!-- {"label":"Art. 1 § 181","id":"NOR12049671","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
 § 181. (1) Bei Jugendlichen ist die Untersuchungshaft nur zulässig, wenn ihr Zweck nicht durch andere Maßregeln, insbesondere durch Unterbringung in einer Anstalt oder bei einer vertrauenswürdigen Familie, erreicht werden kann.
 (2) Wird die Untersuchungshaft verhängt, so ist sie möglichst abgesondert von Häftlingen der polizeilichen und gerichtlichen Strafrechtspflege und von Erwachsenen zu vollziehen. Der Jugendliche ist während der Untersuchungshaft zu beschäftigen.
@@ -1600,12 +1600,12 @@ Sonderbestimmungen für das Verfahren gegen Jugendliche.
 § 183. Die Finanzstrafbehörde hat dem Pflegschaftsgericht eine Abschrift des Erkenntnisses (der Strafverfügung) zu übersenden und Umstände mitzuteilen, die eine pflegschaftsbehördliche Maßnahme erfordern.
 
 ## Art. 1 § 184
-<!-- {"label":"Art. 1 § 184","id":"NOR12043214","since":"1986-01-01","amended_by":"BGBl. Nr. 571/1985"} -->
+<!-- {"label":"Art. 1 § 184","id":"NOR12049673","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
 § 184. Für Personen, die zum Zeitpunkt des Antrittes einer Ersatzfreiheitsstrafe das 18. Lebensjahr noch nicht vollendet haben, gelten die Bestimmungen über den Jugendstrafvollzug im IX. Hauptstück des Jugendgerichtsgesetzes 1961 sinngemäß.
 
 ## Art. 1 § 185
-<!-- {"label":"Art. 1 § 185","id":"NOR12043215","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 185","id":"NOR12049675","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
 XI. Hauptstück.
 Kosten des Strafverfahrens und des Strafvollzuges.
@@ -1676,9 +1676,9 @@ Die in lit. b und c bezeichneten Kosten sind nur insoweit zu ersetzen, als sie d
 § 191. Der Entschädigungsanspruch verjährt in drei Jahren. Die Verjährungsfrist beginnt nach Ablauf des Jahres, in dem sämtliche den Entschädigungsanspruch begründenden Voraussetzungen (§ 188 Abs. 2) vorlagen.
 
 ## Art. 1 § 192
-<!-- {"label":"Art. 1 § 192","id":"NOR12043222","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
+<!-- {"label":"Art. 1 § 192","id":"NOR12049684","since":"1989-01-01","amended_by":"BGBl. Nr. 233/1988"} -->
 
-§ 192. (1) Zur Entscheidung über Rechtsstreitigkeiten, die einen Entschädigungsanspruch betreffen, ist das mit der Ausübung der Gerichtsbarkeit in bürgerlichen Rechtssachen betraute Landesgericht jenes Bundeslandes ausschließlich zuständig, in dem der einen Entschädigungsanspruch bewirkende Freiheitsentzug oder Verfallsausspruch erfolgt ist; ist der Freiheitsentzug oder Verfallsausspruch in Niederösterreich erfolgt, so ist das Landesgericht für Zivilrechtssachen Wien zuständig. Ist die örtliche Zuständigkeit im Inland nicht begründet, so ist gleichfalls das Landesgericht für Zivilrechtssachen Wien zuständig.
+§ 192. (1) Zur Entscheidung über Rechtsstreitigkeiten, die einen Entschädigungsanspruch betreffen, ist das mit der Ausübung der Gerichtsbarkeit in bürgerlichen Rechtssachen betraute Landesgericht jenes Bundeslandes ausschließlich zuständig, in dem der einen Entschädigungsanspruch bewirkende Freiheitsentzug oder Verfallsausspruch erfolgt ist. Ist die örtliche Zuständigkeit im Inland nicht begründet, so ist das Landesgericht für Zivilrechtssachen Wien zuständig.
 (2) Die Gerichtsbarkeit wird unbeschadet des § 7a der Jurisdiktionsnorm ohne Rücksicht auf den Wert des Streitgegenstandes durch Senate ausgeübt.
 
 ## Art. 1 § 193
@@ -2205,3 +2205,19 @@ Artikel IV.
 
 **(Anm.: aus BGBl. Nr. 335/1975, zu BGBl. Nr. 129/1958)**
 § 4. Soweit in anderen Bundesgesetzen auf Bestimmungen verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen in der Fassung dieses Bundesgesetzes.
+
+## Art. 8 § 2
+<!-- {"label":"Art. 8 § 2","id":"NOR12160590","since":"1989-01-01"} -->
+
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 233/1988, zu § 192, BGBl. Nr. 129/1958)**
+§ 2. (1) Auf Verfahren, die vor dem 1. Jänner 1989 anhängig geworden sind, sind die bisherigen Vorschriften anzuwenden. Dies gilt auch für Entscheidungen und Verfügungen, die nach der rechtskräftigen Beendigung dieser Verfahren etwa auch infolge einer Nichtigkeits- oder Wiederaufnahmsklage zu treffen sind.
+(2) Wird aber ein vom Landesgericht für Strafsachen Wien rechtskräftig beendetes Strafverfahren nach dem 31. Dezember 1988 erneuert (§§ 292, 359, 362 StPO), so richtet sich die Zuständigkeit für dieses Verfahren nach dem Art. VII.
+(3) Soweit in anderen Vorschriften als in den Art. I bis VII auf die Zuständigkeitsbereiche des Landesgerichtes für Zivilrechtssachen Wien, des Landesgerichtes für Strafsachen Wien oder des Handelsgerichtes Wien verwiesen wird, sind die bisher geltenden Bestimmungen anzuwenden.
+
+## Art. 8 § 3
+<!-- {"label":"Art. 8 § 3","id":"NOR12160591","since":"1989-01-01"} -->
+
+**Verwaltungsmaßnahmen**
+**(Anm.: aus BGBl. Nr. 233/1988, zu § 192, BGBl. Nr. 129/1958)**
+§ 3. Bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag (Anm.: Das ist der 12. Mai 1988) an können organisatorische und personelle Maßnahmen im Zusammenhang mit den Art. I bis VII vorbereitet und Durchführungsverordnungen erlassen werden; sie dürfen aber erst mit dem im § 1 genannten Zeitpunkt (Anm.: Das ist der 1. Jänner 1989) in Wirksamkeit gesetzt werden.
