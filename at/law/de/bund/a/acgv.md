@@ -42,10 +42,11 @@ language_status: "official"
 § 5. Die Gebühr ist auch dann zu entrichten, wenn die bei der in Betracht kommenden Tarifpost angegebenen Rechtsvorschriften zwar geändert wurden, die gebührenpflichtige Tätigkeit jedoch ihrem Wesen und Inhalt nach unverändert geblieben ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12082069","since":"1994-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR12084955","since":"1995-07-15","amended_by":"BGBl. Nr. 453/1995"} -->
 
-Schlußbestimmungen
-§ 6. Diese Verordnung tritt am 1. Jänner 1994 in Kraft.
+**Schlußbestimmungen**
+§ 6. (1) Diese Verordnung tritt am 1. Jänner 1994 in Kraft.
+(2) § 1 und TP 28 in der Fassung der Verordnung BGBl. Nr. 453/1995 treten am 1. Juli 1995 in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12082070","since":"1994-01-01"} -->
