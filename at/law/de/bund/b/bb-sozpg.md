@@ -46,11 +46,11 @@ language_status: "official"
 (3) Während einer sonstigen für zeitabhängige Rechte anrechenbaren Dienstfreistellung (Karenzurlaub, Außerdienststellung) ist von der ausgegliederten Einrichtung an den Bund ein bundesgesetzlich vorgesehener Beitrag zur Deckung des Pensionsaufwandes in der jeweils vorgesehenen Höhe weiterhin zu leisten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40014679","since":"2001-01-01","amended_by":"BGBl. I Nr. 6/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40020052","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 **Vorruhestandsgeld**
 § 5. (1) Die ausgegliederte Einrichtung hat einem nach § 3 karenzierten Beamten ein monatliches Vorruhestandsgeld in Höhe von 80% des Monatsbezugs zu zahlen, der der besoldungsrechtlichen Stellung des Beamten bei Antritt des Karenzurlaubes entspricht. § 3 Abs. 3 und § 7 des Gehaltsgesetzes 1956, BGBl. Nr. 54, sind mit der Maßgabe anzuwenden, dass an die Stelle des Monatsbezuges das Vorruhestandsgeld tritt.
-(2) § 7 des Beamten-Kranken- und Unfallversicherungsgesetzes (B-KUVG), BGBl. Nr. 200/1967, ist nicht anzuwenden. Auf die Beitragsgrundlage ist § 19 Abs. 4 erster Satz B-KUVG anzuwenden. Dienstnehmerbeiträge zur Krankenversicherung und sonstige auf den Dienstnehmer entfallende Beiträge sind vom Vorruhestandsgeld abzuführen. Nach § 3 karenzierte Beamte sind von der Unfallversicherung nach dem B-KUVG ausgenommen. Das Vorruhestandsgeld begründet keine Pflichtversicherung des karenzierten Beamten in der gesetzlichen Pensionsversicherung.
+(2) § 7 des Beamten-Kranken- und Unfallversicherungsgesetzes (B-KUVG), BGBl. Nr. 200/1967, ist nicht anzuwenden. Auf die Beitragsgrundlage ist § 19 Abs. 4 erster Satz B-KUVG anzuwenden. Dienstnehmerbeiträge zur Krankenversicherung und sonstige auf den Dienstnehmer entfallende Beiträge sind vom Vorruhestandsgeld abzuführen. Nach § 3 karenzierte Beamte sind von der Unfallversicherung nach dem B-KUVG ausgenommen. Das Vorruhestandsgeld begründet keine Pflichtversicherung des karenzierten Beamten in der gesetzlichen Pensionsversicherung. Die Pflichten des Dienstgebers gemäß § 23 B-KUVG sind von der ausgegliederten Einrichtung wahrzunehmen.
 (3) Das Teilpensionsgesetz, BGBl. I Nr. 138/1997, ist mit den Maßgaben anzuwenden, dass das Vorruhestandsgeld als Pension, die Karenzierung als Versetzung in den Ruhestand und nach § 3 karenzierte Beamte als Pensionisten gelten. § 6 Abs. 3 des Teilpensionsgesetzes ist nicht anzuwenden.
 (4) Der Bund haftet den nach § 3 karenzierten Beamten für die Befriedigung ihrer nach Abs. 1 gegen die ausgegliederte Einrichtung erwachsenden Forderungen wie ein Ausfallbürge (§ 1356 ABGB).
 (5) Für die Dauer des Karenzurlaubes nach § 3 entfällt die Verpflichtung zur Leistung des Pensionsbeitrages nach § 22 des Gehaltsgesetzes 1956 und entsprechenden Regelungen. Für die Bemessung von Pensionen nach dem Pensionsgesetz 1965, BGBl. Nr. 340, in der ab 1. Jänner 2003 geltenden Fassung sind jedoch diejenigen Beitragsgrundlagen maßgeblich, die sich bei Anwendung des § 22 des Gehaltsgesetzes 1956 und der entsprechenden Regelungen ergeben hätten.
@@ -208,10 +208,11 @@ Karenzurlaub vor einverständlicher Auflösung des Dienstverhältnisses
 § 23. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese - sofern nicht ausdrücklich anderes angeordnet wird - in der jeweils geltenden Fassung anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40014698","since":"2001-01-01","amended_by":"BGBl. I Nr. 6/2001"} -->
+<!-- {"label":"§ 24","id":"NOR40020054","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 **Inkrafttreten**
-§ 24. Der Gesetzestitel und die Abschnitte 1 bis 6 samt Überschriften treten mit 1. Jänner 2001 in Kraft.
+§ 24. (1) Der Gesetzestitel und die Abschnitte 1 bis 6 samt Überschriften treten mit 1. Jänner 2001 in Kraft.
+(2) § 10 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 tritt mit 1. Jänner 2001 in Kraft.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40014699","since":"2001-01-01","amended_by":"BGBl. I Nr. 6/2001"} -->
