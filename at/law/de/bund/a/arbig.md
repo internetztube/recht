@@ -271,11 +271,12 @@ language_status: "official"
 (3) Abs. 1 ist nicht anzuwenden, wenn die Übertretung von einem Organ einer Gebietskörperschaft oder eines Gemeindeverbandes begangen wurde. In solchen Fällen ist gemäß § 9 Abs. 5 vorzugehen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12106847","since":"1993-04-01"} -->
+<!-- {"label":"§ 25","id":"NOR40023854","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 **Inkrafttreten**
 § 25. (1) Dieses Bundesgesetz tritt mit 1. April 1993 in Kraft.
 (2) Verordnungen gemäß § 14 Abs. 4 dürfen bereits vor dem 1. April 1993 erlassen werden, sie dürfen jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
+(3) § 24 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12106848","since":"1993-04-01"} -->
