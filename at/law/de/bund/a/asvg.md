@@ -8654,6 +8654,12 @@ Das Darlehen ist von den in den Z 1 bis 6 genannten Trägern längstens bis 1. O
 § 603. (1) Die §§ 53b samt Überschrift, 57a samt Überschrift und 575 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2002 treten mit 1. Oktober 2002 in Kraft.
 (2) § 135a Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2002 tritt mit 1. Oktober 2002 in Kraft und ist auf alle anhängigen Fälle, weiters über Antrag des Versicherten auch auf Fälle, in denen der Behandlungsbeitrag-Ambulanz bereits entrichtet wurde, sowie auf Rückerstattungsanträge nach § 135a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2002 anzuwenden.
 
+## § 604
+<!-- {"label":"§ 604","id":"NOR40038775","since":"2003-02-15","amended_by":"BGBl. I Nr. 8/2003"} -->
+
+**Schlussbestimmung zu Art. 1 des Sozialversicherungs-Änderungsgesetzes 2003, BGBl. I Nr. 8/2003**
+§ 604. § 293 Abs. 1 lit. a sublit. aa in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2003 tritt mit 1. Jänner 2003 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
