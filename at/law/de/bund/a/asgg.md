@@ -563,10 +563,10 @@ Revision und Rekurs an den Obersten Gerichtshof
 § 49. Für Arbeitsrechtssachen gelten neben dem I. Abschnitt die Besonderheiten dieses Abschnitts.
 
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR40021317","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 49a","id":"NOR40034188","since":"2002-08-01","amended_by":"BGBl. I Nr. 118/2002"} -->
 
-Zinsen
-§ 49a. Die gesetzlichen Zinsen für Forderungen im Zusammenhang mit einem Arbeitsverhältnis (§ 50 Abs. 1) betragen sechs von Hundert pro Jahr über dem am Tag nach dem Eintritt der Fälligkeit geltenden Basiszinssatz. Beruht aber die Verzögerung der Zahlung auf einer vertretbaren Rechtsansicht des Schuldners, so sind nur die sonstigen Bestimmungen über die gesetzlichen Zinsen anzuwenden.
+**Zinsen**
+§ 49a. Die gesetzlichen Zinsen für Forderungen im Zusammenhang mit einem Arbeitsverhältnis (§ 50 Abs. 1) betragen acht vom Hundert pro Jahr über dem am Tag nach dem Eintritt der Fälligkeit geltenden Basiszinssatz. Beruht aber die Verzögerung der Zahlung auf einer vertretbaren Rechtsansicht des Schuldners, so sind nur die sonstigen Bestimmungen über die gesetzlichen Zinsen anzuwenden.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12015968","since":"1996-09-22","amended_by":"BGBl. Nr. 601/1996"} -->
