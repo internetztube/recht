@@ -1,0 +1,342 @@
+---
+title: "Bundesgesetz gegen den unlauteren Wettbewerb"
+short: "UWG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 448/1984"
+source_id: "10002665"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Bundesgesetz gegen den unlauteren Wettbewerb
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12033573","since":"1984-11-23"} -->
+
+**I. ABSCHNITT**
+ZIVILRECHTLICHE UND STRAFRECHTLICHE BESTIMMUNGEN
+1. Handlungen unlauteren Wettbewerbes Handlungen gegen die guten Sitten
+§ 1. Wer im geschäftlichen Verkehr zu Zwecken des Wettbewerbes Handlungen vornimmt, die gegen die guten Sitten verstoßen, kann auf Unterlassung und Schadenersatz in Anspruch genommen werden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12033575","since":"1984-11-23"} -->
+
+§ 3. (1) Ist die zur Irreführung geeignete Angabe in einer durch eine Zeitung veröffentlichten Mitteilung enthalten, die sich als eine von der Schriftleitung ausgehende Empfehlung des Unternehmens eines anderen darstellt, so besteht gegen den Herausgeber oder Eigentümer der Zeitung ein Anspruch auf Unterlassung der Veröffentlichung der Mitteilung.
+(2) Die Anspruchsberechtigung (§ 14 erster Satz) richtet sich nach dem Unternehmen, auf das sich die empfehlende Mitteilung bezieht.
+(BGBl. Nr. 74/1971, Art. I Z 2)
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12033576","since":"1984-11-23"} -->
+
+§ 4. (1) Wer im geschäftlichen Verkehr zu Zwecken des Wettbewerbes in öffentlichen Bekanntmachungen oder anderen Mitteilungen, die für einen größeren Kreis von Personen bestimmt sind, über geschäftliche Verhältnisse wissentlich zur Irreführung geeignete Angaben (§ 2) macht, ist vom Gericht mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen. (BGBl. Nr. 120/1980, Art. I Z 1)
+(2) Werden Angaben der im Abs. 1 erwähnten Art als Ankündigungen durch Druckwerke veröffentlicht, so sind die preßrechtlich verantwortlichen Personen nicht verpflichtet, ihre Wahrheit zu prüfen, sofern die Ankündigungen als entgeltliche deutlich zu erkennen sind.
+(3) Die Verfolgung findet nur auf Verlangen eines nach § 14 erster Satz zur Geltendmachung des Unterlassungsanspruches Berechtigten statt. Zum Verfahren sind die in Preßsachen zuständigen Gerichte berufen. (BGBl. Nr. 74/1971, Art. I Z 3)
+(4) Daß eine Handlung unter Abs. 1 fällt, schließt die Anwendung anderer Strafbestimmungen nicht aus. (BGBl. Nr. 74/1971, Art. I Z 3)
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12033577","since":"1984-11-23"} -->
+
+§ 5. (1) Auf Antrag des Anklägers ist im Strafurteil auf die Beseitigung und den Verfall der die Angaben (§ 4 Abs. 1) enthaltenden Bekanntmachung oder Mitteilung, wenn aber diese Beseitigung nicht möglich ist, auf den Verfall des die Bekanntmachung oder Mitteilung tragenden Gegenstandes zu erkennen, soweit dem Verurteilten oder einer anderen an der gerichtlich strafbaren Handlung beteiligten Person noch die Verfügung darüber zusteht.
+(2) Liegt der objektive Tatbestand einer gerichtlich strafbaren Handlung nach § 4 vor, ohne daß eine bestimmte Person verfolgt oder verurteilt werden könnte, so sind auf Antrag des zur Anklage Berechtigten die im Abs. 1 bezeichneten Maßnahmen im freisprechenden Erkenntnis oder in einem selbständigen Verfahren zu treffen. Im selbständigen Verfahren erkennt über den Antrag das zur Entscheidung in der Hauptsache zuständige Gericht, nachdem die etwa erforderlichen Erhebungen gepflogen worden sind, nach mündlicher Verhandlung durch Urteil. Auf die Verhandlung, die Entscheidung und deren Anfechtung sind die Vorschriften sinngemäß anzuwenden, die für die Entscheidung in der Hauptsache zu gelten hätten.
+(3) In beiden Fällen sind, soweit es möglich ist, Personen, die ein Recht an den im Abs. 1 bezeichneten Sachen geltend machen, auch wenn sie nicht Beschuldigte sind, zur Verhandlung zu laden. Sie sind, soweit es sich um die gesetzlichen Voraussetzungen der im Abs. 1 bezeichneten Maßnahmen handelt, berechtigt, tatsächliche Umstände vorzubringen, Anträge zu stellen und gegen die Entscheidung die nach der Strafprozeßordnung zulässigen Rechtsmittel zu ergreifen. Wegen Nichtigkeit können sie das Urteil auch dann anfechten, wenn das Gericht die ihm nach Abs. 1 zustehenden Befugnisse überschritten hat. Sie können ihre Sache selbst oder durch einen Bevollmächtigten führen und sich eines Rechtsbeistandes aus der Zahl der in die Verteidigerliste eingetragenen Personen bedienen. Gegen ein in ihrer Abwesenheit gefälltes Urteil können sie nicht Einspruch erheben.
+(4) Zum Ersatz der besonderen durch den Antrag auf Beseitigung oder Verfall verursachten Kosten sind im Falle der Stattgebung alle Personen zu verurteilen (§ 389 StPO), gegen die das Urteil vollstreckbar ist. Wird der Antrag abgewiesen, so ist dem Antragsteller der Ersatz dieser Kosten durch Beschluß des Gerichtes aufzuerlegen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12033578","since":"1984-11-23"} -->
+
+§ 6. (1) Die Verwendung von Namen, die im geschäftlichen Verkehr zur Benennung gewisser Waren oder Leistungen dienen, ohne deren Herkunft bezeichnen zu sollen, fällt nicht unter die §§ 2 bis 4.
+(2) Über die Frage, ob ein Name im geschäftlichen Verkehr eine solche Bedeutung hat, hat das Gericht ein Gutachten der Bundeskammer der gewerblichen Wirtschaft einzuholen. Bei Einholung des Gutachtens ist der Bundeskammer eine angemessene Frist zu bestimmen. Wird die Frist nicht eingehalten, so ist das Verfahren ohne weiteres Zuwarten fortzusetzen oder zu beenden. (BGBl. Nr. 74/1971, Art. I Z 4)
+(3) Die Abs. 1 und 2 sind auf Namen, die nach Maßgabe bestehender Vorschriften nur zur Kennzeichnung der Herkunft gebraucht werden dürfen, nicht anzuwenden.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR12033579","since":"1984-11-23"} -->
+
+**Mogelpackung**
+§ 6a. Wer zu Zwecken des Wettbewerbes Fertigpackungen in den geschäftlichen Verkehr bringt, bei denen das Mißverhältnis zwischen Verpackungsgröße und Füllmenge nicht durch die Eigenart der Ware oder durch verpackungstechnische Gründe bedingt ist, kann auf Unterlassung und unter den Voraussetzungen des § 2 Abs. 1 auf Schadenersatz in Anspruch genommen werden.
+(BGBl. Nr. 120/1980, Art. I Z 2)
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12033580","since":"1984-11-23"} -->
+
+**Herabsetzung eines Unternehmens**
+§ 7. (1) Wer zu Zwecken des Wettbewerbes über das Unternehmen eines anderen, über die Person des Inhabers oder Leiters des Unternehmens, über die Waren oder Leistungen eines anderen Tatsachen behauptet oder verbreitet, die geeignet sind, den Betrieb des Unternehmens oder den Kredit des Inhabers zu schädigen, ist, sofern die Tatsachen nicht erweislich wahr sind, dem Verletzten zum Schadenersatz verpflichtet. Der Verletzte kann auch den Anspruch geltend machen, daß die Behauptung oder Verbreitung der Tatsachen unterbleibe. Er kann ferner den Widerruf und dessen Veröffentlichung verlangen.
+(2) Handelt es sich um vertrauliche Mitteilungen und hat der Mitteilende oder der Empfänger der Mitteilung an ihr ein berechtigtes Interesse, so ist der Anspruch auf Unterlassung nur zulässig, wenn die Tatsachen der Wahrheit zuwider behauptet oder verbreitet sind. Der Anspruch auf Schadenersatz kann nur geltend gemacht werden, wenn der Mitteilende die Unrichtigkeit der Tatsachen kannte oder kennen mußte.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12033581","since":"1984-11-23"} -->
+
+§ 8. (Entfällt; BGBl. Nr. 120/1980, Art. I Z 3)
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12033582","since":"1984-11-23"} -->
+
+**Mißbrauch von Kennzeichen eines Unternehmens**
+§ 9. (1) Wer im geschäftlichen Verkehr einen Namen, eine Firma oder die besondere Bezeichnung eines Unternehmens oder eines Druckwerkes, für das § 80 des Urheberrechtsgesetzes nicht gilt, in einer Weise benützt, die geeignet ist, Verwechslungen mit dem Namen, der Firma oder der besonderen Bezeichnung hervorzurufen, deren sich ein anderer befugterweise bedient, kann von diesem auf Unterlassung der Benützung in Anspruch genommen werden. (BGBl. Nr. 111/1936, § 113 Abs. 3)
+(2) Der Benützende ist dem Verletzten zum Ersatz des Schadens verpflichtet, wenn er wußte oder wissen mußte, daß die mißbräuchliche Art der Benützung geeignet war, Verwechslungen hervorzurufen.
+(3) Der besonderen Bezeichnung eines Unternehmens stehen registrierte Marken, ferner solche Geschäftsabzeichen und sonstige zur Unterscheidung des Unternehmens von anderen Unternehmen bestimmte Einrichtungen, insbesondere auch Ausstattungen von Waren, ihrer Verpackung oder Umhüllung und von Geschäftspapieren, gleich, die innerhalb beteiligter Verkehrskreise als Kennzeichen des Unternehmens gelten.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12033583","since":"1984-11-23"} -->
+
+**Bestechung von Bediensteten oder Beauftragten**
+§ 10. (1) Wer im geschäftlichen Verkehr zu Zwecken des Wettbewerbes dem Bediensteten oder Beauftragten eines Unternehmens Geschenke oder andere Vorteile anbietet, verspricht oder gewährt, um durch unlauteres Verhalten des Bediensteten oder Beauftragten bei dem Bezug von Waren oder Leistungen eine Bevorzugung für sich oder einen Dritten zu erlangen, ist vom Gericht mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen. (BGBl. Nr. 120/1980, Art. I Z 4)
+(2) Die gleiche Strafe trifft den Bediensteten oder Beauftragten eines Unternehmens, der im geschäftlichen Verkehr Geschenke oder andere Vorteile fordert, sich versprechen läßt oder annimmt, damit er durch unlauteres Verhalten einem anderen beim Bezug von Waren oder Leistungen im Wettbewerb eine Bevorzugung verschaffe.
+(3) Die Abs. 1 und 2 sind nicht anzuwenden, wenn die Tat nach anderen Bestimmungen mit gleicher oder strengerer Strafe bedroht ist. (BGBl. Nr. 120/1980, Art. I Z 5)
+(4) Die Verfolgung findet nur auf Verlangen eines nach § 14 erster Satz zur Geltendmachung des Unterlassungsanspruches Berechtigten statt. (BGBl. Nr. 74/1971, Art. I Z 5)
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12033584","since":"1984-11-23"} -->
+
+**Verletzung von Geschäfts- oder Betriebsgeheimnissen. Mißbrauch anvertrauter Vorlagen**
+§ 11. (1) Wer als Bediensteter eines Unternehmens Geschäfts- oder Betriebsgeheimnisse, die ihm vermöge des Dienstverhältnisses anvertraut oder sonst zugänglich geworden sind, während der Geltungsdauer des Dienstverhältnisses unbefugt anderen zu Zwecken des Wettbewerbes mitteilt, ist vom Gericht mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen. (BGBl. Nr. 120/1980, Art. I Z 6)
+(2) Die gleiche Strafe trifft den, der Geschäfts- oder Betriebsgeheimnisse, deren Kenntnis er durch eine der im Abs. 1 bezeichneten Mitteilungen oder durch eine gegen das Gesetz oder die guten Sitten verstoßende eigene Handlung erlangt hat, zu Zwecken des Wettbewerbes unbefugt verwertet oder an andere mitteilt.
+(3) Die Verfolgung findet nur auf Verlangen des Verletzten statt.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12033585","since":"1984-11-23"} -->
+
+§ 12. (1) Wer die ihm im geschäftlichen Verkehr anvertrauten Vorlagen oder Vorschriften technischer Art zu Zwecken des Wettbewerbes unbefugt verwertet oder anderen mitteilt, ist vom Gericht mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen. (BGBl. Nr. 120/1980, Art. I Z 7)
+(2) Abs. 1 ist nicht anzuwenden, wenn die Vorlagen oder Vorschriften vom Inhaber eines Unternehmens seinem Bediensteten anvertraut worden sind.
+(3) Die Verfolgung findet nur auf Verlangen des Verletzten statt.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12033586","since":"1984-11-23"} -->
+
+**Zivilrechtliche Ansprüche in den Fällen der §§ 10 bis 12**
+§ 13. Wer den §§ 10 bis 12 zuwiderhandelt, kann außerdem auf Unterlassung und Schadenersatz in Anspruch genommen werden.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12033587","since":"1984-11-23"} -->
+
+2. Allgemeine Bestimmungen
+Anspruch auf Unterlassung
+§ 14. In den Fällen der §§ 1, 2, 3, 6a und 10 kann der Anspruch auf Unterlassung von jedem Unternehmer, der Waren oder Leistungen gleicher oder verwandter Art herstellt oder in den geschäftlichen Verkehr bringt (Mitbewerber), oder von Vereinigungen zur Förderung wirtschaftlicher Interessen von Unternehmern geltend gemacht werden, soweit diese Vereinigungen Interessen vertreten, die durch die Handlung berührt werden. In den Fällen der §§ 1, 2 und 6a kann der Anspruch auf Unterlassung auch vom Österreichischen Arbeiterkammertag, von der Präsidentenkonferenz der Landwirtschaftskammern Österreichs oder vom Österreichischen Gewerkschaftsbund geltend gemacht werden.
+(BGBl. Nr. 120/1980, Art. I Z 8)
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12033588","since":"1984-11-23"} -->
+
+§ 15. Der Anspruch auf Unterlassung umfaßt auch das Recht, die Beseitigung des den Vorschriften des Gesetzes widerstreitenden Zustandes vom Verpflichteten, soweit ihm die Verfügung hierüber zusteht, zu verlangen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12033589","since":"1984-11-23"} -->
+
+**Umfang der Schadenersatzpflicht**
+§ 16. (1) Wer auf Grund dieses Gesetzes berechtigt ist, einen Anspruch auf Schadenersatz zu stellen, kann auch den Ersatz des entgangenen Gewinns fordern.
+(2) Außerdem kann das Gericht einen angemessenen Geldbetrag als Vergütung für erlittene Kränkungen oder andere persönliche Nachteile zusprechen, wenn dies in den besonderen Umständen des Falles begründet ist.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12033590","since":"1984-11-23"} -->
+
+**Haftung mehrerer für einen Schaden verantwortlicher Personen**
+§ 17. Sind für einen Schaden, dessen Ersatz auf Grund dieses Gesetzes zu leisten ist, mehrere Personen verantwortlich, so haften sie zur ungeteilten Hand.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12033591","since":"1984-11-23"} -->
+
+**Bestimmungen über die Haftung für Handlungen im Betrieb eines**
+**Unternehmens**
+§ 18. Der Inhaber eines Unternehmens kann wegen einer nach den §§ 1, 2, 6a, 7, 9, 10 Abs. 1, 11 Abs. 2, 12 unzulässigen Handlung auch dann auf Unterlassung in Anspruch genommen werden, wenn die Handlung im Betrieb seines Unternehmens von einer anderen Person begangen worden ist. Er haftet in diesen Fällen für Schadenersatz, wenn ihm die Handlung bekannt war oder bekannt sein mußte.
+(BGBl. Nr. 120/1980, Art. I Z 9)
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12033592","since":"1984-11-23"} -->
+
+§ 19. (1) Die Strafen, die auf die in den §§ 4, 10 Abs. 1, 11 Abs. 2, 12 mit Strafe bedrohten Handlungen gesetzt sind, treffen den Inhaber eines Unternehmens auch dann, wenn er vorsätzlich die im Betrieb seines Unternehmens von einer anderen Person begangene Handlung nicht gehindert hat. (BGBl. Nr. 120/1980, Art. I Z 10)
+(2) Ist der Inhaber des Unternehmens eine Gesellschaft, eine Genossenschaft, ein Verein oder ein anderes, nicht zu den physischen Personen gehöriges Rechtssubjekt, so ist Abs. 1 auf die Organe des Unternehmens anzuwenden, die sich einer solchen Unterlassung schuldig gemacht haben.
+(3) Die im Abs. 1 bezeichneten Strafbestimmungen sind auf Bedienstete nicht anzuwenden, die die Handlung im Auftrag ihres Dienstgebers vorgenommen haben, sofern ihnen wegen ihrer wirtschaftlichen Abhängigkeit nicht zugemutet werden konnte, die Vornahme dieser Handlung abzulehnen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12033593","since":"1984-11-23"} -->
+
+**Verjährung zivilrechtlicher Ansprüche**
+§ 20. (1) Unterlassungsansprüche nach diesem Gesetz verjähren sechs Monate, nachdem der Anspruchsberechtigte von der Gesetzesverletzung und von der Person des Verpflichteten erfahren hat; ohne Rücksicht darauf drei Jahre nach der Gesetzesverletzung.
+(2) Solange ein gesetzwidriger Zustand fortbesteht, bleibt der Anspruch auf seine Beseitigung (§ 15) und auf Unterlassung der Gesetzesverletzung gewahrt.
+(BGBl. Nr. 120/1980, Art. I Z 11)
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12033594","since":"1984-11-23"} -->
+
+**Einstellung unerlaubter Mitteilungen in Druckwerken**
+§ 21. (1) Wenn eine geschäftliche Kundgebung oder eine Mitteilung, in Ansehung deren ein Exekutionstitel auf Unterlassung im Sinne der §§ 2, 7, 9 vorliegt, in einem nicht der Verfügung des Verpflichteten unterliegenden Druckwerk erscheint, kann auf Antrag des betreibenden Gläubigers von dem zur Bewilligung der Exekution zuständigen Gericht an den Inhaber des mit dem Verlag oder der Verbreitung des Druckwerkes befaßten Unternehmens (Herausgeber oder Eigentümer der Zeitung) das Gebot (§ 355 EO) erlassen werden, das fernere Erscheinen der Kundgebung oder Mitteilung in den nach Zustellung des Gebotes erscheinenden Nummern, Ausgaben oder Auflagen des Druckwerkes oder, wenn das Druckwerk nur diese Kundgebung oder Mitteilung enthält, seine fernere Verbreitung einzustellen.
+(2) Diese Maßregel kann auch als einstweilige Verfügung im Sinne des § 382 EO nach Maßgabe der Bestimmungen der Exekutionsordnung auf Antrag einer gefährdeten Partei angeordnet werden. § 24 ist anzuwenden.
+(3) Auf den dem Antragsteller wegen Zuwiderhandlungen gegen das Gebot (§ 355 EO) zustehenden Schadenersatzanspruch ist § 16 anzuwenden.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12033595","since":"1984-11-23"} -->
+
+§ 22. (Entfallen samt Überschrift; BGBl. Nr. 135/1983, Art. XVII § 3 Z 3; Art. V Abs. 2 der Kundmachung)
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12033596","since":"1984-11-23"} -->
+
+§ 23. (Entfallen samt Überschrift; BGBl. Nr. 135/1983, Art. XVII § 3 Z 3; Art. V Abs. 2 der Kundmachung)
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12033597","since":"1984-11-23"} -->
+
+**Einstweilige Verfügungen**
+§ 24. Zur Sicherung der in diesem Gesetz bezeichneten Ansprüche auf Unterlassung können einstweilige Verfügungen erlassen werden, auch wenn die im § 381 EO bezeichneten Voraussetzungen nicht zutreffen. (BGBl. Nr. 135/1983, Art. XVII § 3 Z 3)
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12033598","since":"1984-11-23"} -->
+
+**Urteilsveröffentlichung**
+§ 25. (1) In den Fällen der §§ 4 und 10 kann angeordnet werden, daß das verurteilende Erkenntnis auf Kosten des Verurteilten zu veröffentlichen sei.
+(2) In den Fällen der §§ 4 und 10 kann das Gericht dem freigesprochenen Angeklagten auf seinen Antrag die Befugnis zusprechen, das freisprechende Urteil innerhalb bestimmter Frist auf Kosten des Privatanklägers zu veröffentlichen. (BGBl. Nr. 120/1980, Art. I Z 12)
+(3) Wird, ausgenommen die Fälle der §§ 11 und 12, auf Unterlassung geklagt, so hat das Gericht der obsiegenden Partei, wenn diese daran ein berechtigtes Interesse hat, auf Antrag die Befugnis zuzusprechen, das Urteil innerhalb bestimmter Frist auf Kosten des Gegners zu veröffentlichen. (BGBl. Nr. 120/1980, Art. I Z 12)
+(4) Die Veröffentlichung umfaßt den Urteilsspruch. Die Art der Veröffentlichung ist im Urteil zu bestimmen. (BGBl. Nr. 120/1980, Art. I Z 12)
+(5) Im Zivilverfahren kann das Gericht auf Antrag der obsiegenden Partei einen vom Urteilsspruch nach Umfang oder Wortlaut abweichenden oder ihn ergänzenden Inhalt der Veröffentlichung bestimmen. Dieser Antrag ist spätestens vier Wochen nach Rechtskraft des Urteils zu stellen. Ist der Antrag erst nach Schluß der mündlichen Streitverhandlung gestellt worden, so hat hierüber das Erstgericht nach Rechtskraft des Urteils mit Beschluß zu entscheiden. (BGBl. Nr. 120/1980, Art. I Z 12)
+(6) Das Gericht erster Instanz hat auf Antrag der obsiegenden Partei die Kosten der Veröffentlichung festzusetzen und deren Ersatz dem Gegner aufzutragen. (BGBl. Nr. 120/1980, Art. I Z 12)
+(7) Die Veröffentlichung auf Grund eines rechtskräftigen Urteils oder eines anderen vollstreckbaren Exekutionstitels ist vom Medienunternehmer ohne unnötigen Aufschub vorzunehmen. (BGBl. Nr. 120/1980, Art. I Z 12)
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12033599","since":"1984-11-23"} -->
+
+**Ausschließung der Öffentlichkeit der Verhandlung**
+§ 26. Die Öffentlichkeit der Verhandlung über eine Anklage oder einen zivilrechtlichen Anspruch auf Grund dieses Gesetzes kann auf Antrag ausgeschlossen werden, wenn durch die Öffentlichkeit der Verhandlung ein Geschäfts- oder Betriebsgeheimnis gefährdet würde.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12033600","since":"1984-11-23"} -->
+
+**II. ABSCHNITT**
+VERWALTUNGSRECHTLICHE BESTIMMUNGEN
+1. Verbot des Abschlusses von Verträgen nach dem Schneeballsystem und glückspielartiger Formen des Vertriebes von Waren
+§ 27. (1) Es ist untersagt, in einem Geschäftsbetrieb Verträge nach dem sogenannten Schneeballsystem abzuschließen.
+(2) Unter dieser Bezeichnung sind Vereinbarungen zu verstehen, durch die einem Kunden gegen ein unbedingt zu leistendes Entgelt die Lieferung einer Ware oder die Verrichtung einer Leistung unter der Bedingung zugesichert wird, daß der Kunde mittels der ihm übergebenen Anweisungen oder Scheine dem Unternehmen des Zusichernden oder eines anderen weitere Abnehmer zuführt, die mit diesem Unternehmen in ein gleiches Vertragsverhältnis treten.
+(3) Verträge dieser Art, die zwischen dem Geschäftsmann und dem Kunden oder zwischen diesem und einem Dritten geschlossen werden, sind nichtig.
+(4) Das vom Kunden Geleistete kann gegen Verzicht auf die Lieferung der Ware oder auf die Verrichtung der Leistung oder gegen Rückstellung der schon empfangenen Ware zurückgefordert werden.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12033601","since":"1984-11-23"} -->
+
+§ 28. Es ist verboten, Waren oder Leistungen in der Form zu vertreiben, daß die Lieferung der Ware oder die Verrichtung der Leistung oder eine neben der Ware oder Leistung zu gewährende Zuwendung (Prämie) vom Ergebnis einer Verlosung oder einem anderen Zufall abhängig gemacht ist.
+(BGBl. Nr. 74/1971, Art. I Z 7)
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12033602","since":"1984-11-23"} -->
+
+§ 29. (1) Es ist untersagt, im geschäftlichen Verkehr durch Zusenden von Einladungen, Berechtigungsscheinen u. dgl. oder überhaupt durch schriftliche Mitteilungen, die für einen größeren Kreis von Personen bestimmt sind, zum Abschluß der in den §§ 27 und 28 verbotenen Verträge aufzufordern.
+(2) Zuwiderhandlungen gegen dieses Verbot oder gegen die in den §§ 27 und 28 ausgesprochenen Verbote sind von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 15 000 S oder mit Arrest bis zu drei Monaten zu bestrafen. Bei erschwerenden Umständen können diese Strafen auch nebeneinander verhängt werden.
+(BGBl. Nr. 74/1971, Art. I Z 8)
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12033603","since":"1984-11-23"} -->
+
+2. Verbot des Hinweises auf eine Konkursmasse beim Verkauf von Waren
+§ 30. (1) Wird in öffentlichen Bekanntmachungen oder in Mitteilungen, die für einen größeren Kreis von Personen bestimmt sind, der Verkauf von Waren angekündigt, die aus einer Konkursmasse stammen, aber nicht mehr zum Bestand der Konkursmasse gehören, so ist dabei jede Bezugnahme auf die Herkunft der Ware aus einer Konkursmasse verboten.
+(2) Zuwiderhandlungen gegen dieses Verbot sind von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 15 000 S oder mit Arrest bis zu drei Monaten zu bestrafen. Bei erschwerenden Umständen können diese Strafen auch nebeneinander verhängt werden. (BGBl. Nr. 74/1971, Art. I Z 9 und 10)
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12033604","since":"1984-11-23"} -->
+
+3. Anmaßung von Auszeichnungen und Vorrechten
+§ 31. (1) Es ist untersagt, beim Betrieb eines Unternehmens dem Inhaber oder dem Unternehmen eine ihnen nicht zustehende Auszeichnung beizulegen oder fälschlich den Besitz einer von einer Behörde anerkannten oder verliehenen Befähigung, Befugnis oder Berechtigung zuzuschreiben oder eine Auszeichnung oder eine auf eines der erwähnten Vorrechte hinweisende Bezeichnung in einer Weise zu gebrauchen, die zur Täuschung über den Anlaß oder Grund der Verleihung der Auszeichnung oder über den Umfang des Vorrechts geeignet ist.
+(2) Mit Verordnung können Vorschriften darüber erlassen werden, welche Auszeichnungen und welche die im Abs. 1 angeführten Vorrechte betreffenden Bezeichnungen beim Betrieb eines Unternehmens geführt werden dürfen und in welcher Art und Weise der gestattete Gebrauch zulässig ist.
+(3) Übertretungen des im Abs. 1 ausgesprochenen Verbotes und der Anordnungen der auf Grund des Abs. 2 erlassenen Verordnungen sind von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 15 000 S oder mit Arrest bis zu drei Monaten zu bestrafen. Bei erschwerenden Umständen können diese Strafen auch nebeneinander verhängt werden. (BGBl. Nr. 74/1971, Art. I Z 9 und 10)
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12033605","since":"1984-11-23"} -->
+
+4. Vorschriften über Kennzeichnungen (BGBl. Nr. 120/1980, Art. I Z 13)
+§ 32. (1) Mit Verordnung kann angeordnet werden, daß bestimmte Waren
+- 1. nur in vorgeschriebenen Mengen, Verpackungen oder unter Einhaltung eines bestimmten Verhältnisses zwischen Verpackungsgröße und Füllmenge,
+- 2. nur unter Ersichtlichmachung
+  - a) des Namens (Firma) und des Geschäftssitzes des Erzeugers oder Händlers,
+  - b) der Menge (Gewicht, Maß, Zahl),
+  - c) der Beschaffenheit (einschließlich der für die Verwendung wesentlichen Angaben),
+  - d) der für den ordnungsgemäßen Gebrauch und die Pflege wesentlichen Angaben,
+  - e) des Preises (auch in Beziehung auf bestimmte Gewichts- oder Mengeneinheiten) sowie
+  - f) der örtlichen Herkunft
+gewerbsmäßig feilgehalten oder sonst in Verkehr gesetzt werden dürfen.
+(2) Mit Verordnung kann angeordnet werden, daß bestimmte Dienstleistungen
+- 1. nur in vorgeschriebenen Mengeneinheiten (insbesondere Leistungs-, Maß- oder Zeiteinheiten),
+- 2. nur unter Ersichtlichmachung
+  - a) des Namens (Firma) und des Geschäftssitzes desjenigen, der die Dienstleistung anbietet oder erbringt,
+  - b) der Menge (insbesondere Leistung, Maß, Zeit) sowie
+  - c) der Beschaffenheit (einschließlich der für den Empfänger der Dienstleistung wesentlichen Angaben)
+gewerbsmäßig angeboten oder erbracht werden dürfen.
+(3) Die Verordnungen nach den Abs. 1 oder 2 können angeben, wie die Beschaffenheitsmerkmale festzustellen sind; dabei ist auf den jeweiligen Stand der Technik Bedacht zu nehmen. Die Verordnungen können auch bestimmen, wie, wo (bei Waren nach Tunlichkeit auf diesen) und wann die vorgeschriebenen Kennzeichnungen anzubringen sind, und deren Inhalt sowie die wegen der Beschaffenheit der Waren oder Dienstleistungen oder besonderer Verhältnisse gestatteten Abweichungen oder Ausnahmen sowie die zur Einhaltung der Verordnung geeigneten Überwachungsmaßregeln festlegen. Je nach Art der Waren oder Dienstleistungen können sich die Verordnungen auf alle oder auch nur auf einzelne Kennzeichnungsmerkmale beziehen. Weiters können Verordnungen nach Abs. 1 auf Waren beschränkt werden, die zur Entnahme durch Kunden bestimmt sind. In Vorschriften über Warenkennzeichnung kann auch vorgesehen werden, daß für ihre Einhaltung nur der Hersteller oder Importeur verantwortlich ist.
+(4) In Verordnungen nach Abs. 1 können für Waren, deren Gewicht oder Größe sich infolge ihrer natürlichen Beschaffenheit während des Aufbewahrens in der Regel verringert, die hiefür statthaften Grenzen besonders festgesetzt werden.
+(5) Mit Verordnung können auch bestimmte Bezeichnungen für Waren und Dienstleistungen vorgeschrieben, zugelassen oder verboten werden. Die vorstehenden Absätze gelten, soweit sie anwendbar sind, auch für diese Verordnung.
+(6) Die Abs. 1, 3 und 5 sind auf Lebensmittel, Verzehrprodukte und Zusatzstoffe nur insoweit anzuwenden, als durch Verordnung angeordnet werden kann, daß diese Waren nur in vorgeschriebenen Mengeneinheiten oder nur unter Ersichtlichmachung des Preises (auch in Beziehung auf bestimmte Gewichts- oder Mengeneinheiten) feilgehalten oder sonst in Verkehr gesetzt werden dürfen.
+(BGBl. Nr. 120/1980, Art. I Z 13)
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR12033606","since":"1984-11-23"} -->
+
+§ 33. (1) Wer den Vorschriften einer auf Grund des § 32 erlassenen Verordnung zuwiderhandelt, ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 15 000 S oder mit Arrest bis zu drei Monaten zu bestrafen. Bei erschwerenden Umständen können diese Strafen auch nebeneinander verhängt werden. (BGBl. Nr. 74/1971, Art. I Z 9 und 10)
+(2) Im Fall der Bestrafung wegen Verstoßes gegen eine nach § 32 erlassene Kennzeichnungsverordnung ist auf Anbringung der fehlenden vorschriftsmäßigen Kennzeichnung auf den der Verfügung des Bestraften unterliegenden Gegenständen, gegebenenfalls unter Beseitigung der vorhandenen unrichtigen oder vorschriftswidrigen Kennzeichnung oder nach Erfordernis der diese tragenden Umhüllung oder Verpackung, oder, wenn eines oder das andere nicht möglich ist, auf den Verfall dieser Gegenstände zu erkennen. (BGBl. Nr. 120/1980, Art. I Z 14)
+(3) Wenn einer nach § 32 Abs. 5 erlassenen Verordnung zuwidergehandelt wurde, ist im Fall der Bestrafung die Beseitigung der unrichtigen oder vorschriftswidrigen oder die Anbringung der fehlenden vorschriftsmäßigen Bezeichnung der der Verfügung des Bestraften unterliegenden Gegenstände oder, wenn dies nicht möglich ist, deren Verfall anzuordnen. (BGBl. Nr. 120/1980, Art. I Z 14)
+(4) Zur Sicherung dieser Maßregeln, die auf Kosten des Verurteilten zu vollziehen sind, kann die Bezirksverwaltungsbehörde schon während des Verfahrens die Beschlagnahme der Gegenstände verfügen, durch deren den Anordnungen der Verordnung nicht entsprechende Beschaffenheit die Übertretung begangen wurde.
+(5) Ist die Verfolgung oder Verurteilung einer bestimmten Person nicht zulässig oder nicht ausführbar, so können die nach den Abs. 2 bis 4 zulässigen Verfügungen hinsichtlich der für den geschäftlichen Verkehr bestimmten Gegenstände selbständig getroffen werden. Gegen die Verfügung, die allen Beteiligten bekanntzugeben ist, steht jedem Beteiligten die Beschwerde zu.
+(6) Einer gegen die Beschlagnahme (Abs. 4 oder 5) erhobenen Beschwerde kommt keine aufschiebende Wirkung zu.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12033607","since":"1984-11-23"} -->
+
+5. Allgemeine Bestimmungen zu den §§ 27 bis 33
+§ 34. (1) Den in diesem Abschnitt dem Täter angedrohten Strafen unterliegt auch, wer einen anderen zu der Handlung anstiftet oder wer ihm dazu Beihilfe leistet. § 19 ist entsprechend anzuwenden.
+(2) Eine Verwaltungsübertretung liegt nicht vor, wenn eine in den §§ 29 Abs. 2, 30 Abs. 2, 31 Abs. 3 oder 33 Abs. 1 bezeichnete Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet. (BGBl. Nr. 120/1980, Art. I Z 15)
+(3) Wer den Vorschriften dieses Abschnittes zuwiderhandelt, kann unbeschadet der Strafverfolgung auf Unterlassung und bei Verschulden auf Schadenersatz in Anspruch genommen werden. Der Anspruch kann nur im ordentlichen Rechtsweg geltend gemacht werden. Die §§ 14 bis 18 und 20 bis 26 sind entsprechend anzuwenden. (BGBl. Nr. 88/1975, Art. I Z 5)
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12033608","since":"1984-11-23"} -->
+
+**6. Zurückbehaltung von Waren durch die Zollämter**
+§ 35. Die Zollämter können nach Maßgabe näherer, mit Verordnung zu erlassender Bestimmungen Waren, die einer auf Grund des § 32 erlassenen Verordnung nicht entsprechen, bei der Einfuhr oder Ausfuhr bis zur Verfügung der Bezirksverwaltungsbehörde zurückbehalten. (BGBl. Nr. 74/1971, Art. I Z 9)
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12033609","since":"1984-11-23"} -->
+
+§ 36. (1) Die Zollämter können nach Maßgabe näherer, mit Verordnung zu erlassender Bestimmungen Waren, die auf sich selbst oder auf ihrer Verpackung oder Umhüllung Bezeichnungen oder Aufschriften tragen, die falsche Angaben über die örtliche Herkunft oder die Beschaffenheit der Ware darstellen, auch wenn für sie eine auf Grund des § 32 erlassene Bezeichnungsvorschrift nicht besteht, bei der Einfuhr oder Ausfuhr zum Zwecke der Beseitigung der falschen Bezeichnung oder der Aufschrift bis zur Verfügung der Bezirksverwaltungsbehörde (Abs. 2) zurückbehalten. (BGBl. Nr. Nr. 74/1971, Art. I Z 9)
+(2) Die Beseitigung der Bezeichnung oder der Aufschrift wird von der Bezirksverwaltungsbehörde, in deren Bezirk die Ware zurückbehalten wurde, angeordnet und vollzogen. § 33 Abs. 3 bis 6 ist entsprechend anzuwenden. Die näheren Vorschriften über den von der Bezirksverwaltungsbehörde zu beobachtenden Vorgang werden mit Verordnung erlassen. (BGBl. Nr. 74/1971, Art. I Z 9)
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12033610","since":"1984-11-23"} -->
+
+§ 37. (1) Das Zollamt hat dem über die Ware Verfügungsberechtigten die Gelegenheit zu geben, innerhalb angemessener Frist den für die Zurückbehaltung auf Grund der §§ 35 und 36 ursächlichen Mangel zu beheben. (BGBl. Nr. 120/1980, Art. I Z 16)
+(2) Wird der Mangel rechtzeitig behoben, so ist die Ware freizugeben. Anderenfalls ist die Zurückbehaltung unverzüglich der Bezirksverwaltungsbehörde, in deren Bezirk die Ware zurückbehalten wurde, unter Mitteilung des Sachverhaltes anzuzeigen. (BGBl. Nr. 120/1980, Art. I Z 16)
+(3) Die Bezirksverwaltungsbehörde hat von den über eine solche Anzeige getroffenen Verfügungen das Zollamt, das die Ware zurückbehalten hat, sofort in Kenntnis zu setzen. (BGBl. Nr. 74/1971, Art. I Z 9; BGBl. Nr. 120/1980, Art. I Z 17)
+(4) Die Anwendung der Bestimmungen über die Bestrafung der Zollzuwiderhandlungen bleibt unberührt. (BGBl. Nr. 120/1980, Art. I Z 17)
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12033611","since":"1984-11-23"} -->
+
+**III. ABSCHNITT**
+**GEMEINSAME UND SCHLUSSBESTIMMUNGEN**
+**Anwendbarkeit des Gesetzes auf land- und forstwirtschaftliche Erzeugnisse und Leistungen**
+§ 38. Unter Waren im Sinne dieses Gesetzes sind auch land- und forstwirtschaftliche Erzeugnisse, unter Leistungen und wirtschaftlichen Interessen auch land- und forstwirtschaftliche zu verstehen.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12033612","since":"1984-11-23"} -->
+
+**Bildliche Darstellungen und sonstige Veranstaltungen**
+§ 39. (1) Als Behauptungen und Angaben im Sinne dieses Gesetzes sind auch bildliche Darstellungen und sonstige Veranstaltungen anzusehen, die wörtliche Angaben zu ersetzen bestimmt und geeignet sind.
+(2) Zusätze, Weglassungen, Einschränkungen, Abänderungen und sonstige Veranstaltungen in solcher Art oder Form, daß sie ohne Anwendung besonderer Aufmerksamkeit der Wahrnehmung oder Beachtung entgehen, schließen bei den durch dieses Gesetz untersagten Handlungen die Anwendung dieses Gesetzes nicht aus.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12033613","since":"1984-11-23"} -->
+
+**Schutz von Ausländern**
+§ 40. Angehörige ausländischer Staaten, die im Inland eine Hauptniederlassung nicht besitzen, haben, sofern nicht zwischenstaatliche Vereinbarungen bestehen, auf den Schutz dieses Gesetzes nur insoweit Anspruch, als in dem Staat, in dem sich ihre Hauptniederlassung befindet, österreichische Staatsbürger nach einer im Bundesgesetzblatt verlautbarten Kundmachung entsprechenden Schutz genießen. (BGBl. Nr. 74/1971, Art. I Z 12)
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12033614","since":"1984-11-23"} -->
+
+**Vergeltungsrecht**
+§ 41. Wenn im Ausland Waren, die aus dem Geltungsgebiet dieses Gesetzes stammen, bei der Einfuhr oder Durchfuhr hinsichtlich der Bezeichnung ungünstiger als die Waren anderer Länder behandelt werden, kann mit Verordnung der Bundesregierung ein Vergeltungsrecht in Anwendung gebracht werden.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12033615","since":"1984-11-23"} -->
+
+**Vollziehung**
+§ 42. (Entfällt; Art. IV der Kundmachung)
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12033616","since":"1984-11-23"} -->
+
+§ 43. (1) Mit der Vollziehung dieses Gesetzes sind die Bundesminister für Handel, Gewerbe und Industrie, für Finanzen, für Land- und Forstwirtschaft und für Justiz betraut; hinsichtlich der Erlassung von Verordnungen gemäß § 32, soweit es sich um Lebensmittel, Verzehrprodukte und Zusatzstoffe handelt, jedoch im Einvernehmen mit dem Bundesminister für Gesundheit und Umweltschutz. (BGBl. Nr. 74/1971, Art. I Z 13; BGBl. Nr. 88/1975, Art. I Z 6)
+(2) Der Erlassung einer Verordnung auf Grund des zweiten Abschnittes dieses Gesetzes hat die Anhörung der Körperschaften voranzugehen, denen gesetzlich die Vertretung der in Betracht kommenden Interessen obliegt.
