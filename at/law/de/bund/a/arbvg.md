@@ -1223,7 +1223,7 @@ Die Information nach Z1 bis 4 hat schriftlich zu erfolgen. Die Informations- und
 (3) Bringt eine Betriebsänderung im Sinne des Abs.1 Z1 bis 6 wesentliche Nachteile für alle oder erhebliche Teile der Arbeitnehmerschaft mit sich, so können in Betrieben, in denen dauernd mindestens 20 Arbeitnehmer beschäftigt sind, Maßnahmen zur Verhinderung, Beseitigung oder Milderung dieser Folgen durch Betriebsvereinbarung geregelt werden. Sind mit einer solchen Betriebsänderung Kündigungen von Arbeitnehmern verbunden, so soll die Betriebsvereinbarung auf die Interessen von älteren Arbeitnehmern besonders Bedacht nehmen. Kommt zwischen Betriebsinhaber und Betriebsrat über den Abschluß, die Abänderung oder Aufhebung einer solchen Betriebsvereinbarung eine Einigung nicht zustande, so entscheidet - insoweit eine Regelung durch Kollektivvertrag oder Satzung nicht vorliegt - auf Antrag eines der Streitteile die Schlichtungsstelle. Bei der Entscheidung der Schlichtungsstelle ist eine allfällige verspätete oder mangelhafte Information des Betriebsrates (Abs.1) bei der Festsetzung der Maßnahmen zugunsten der Arbeitnehmer in der Weise zu berücksichtigen, daß Nachteile, die die Arbeitnehmer durch die verspätete oder mangelhafte Information erleiden, zusätzlich abzugelten sind.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR12112281","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
+<!-- {"label":"§ 110","id":"NOR40019451","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
 
 Mitwirkung im Aufsichtsrat
 § 110. (1) In Unternehmen, die in der Rechtsform einer Aktiengesellschaft geführt werden, entsendet der Zentralbetriebsrat oder, sofern nur ein Betrieb besteht, der Betriebsrat aus dem Kreise der Betriebsratsmitglieder, denen das aktive Wahlrecht zum Betriebsrat zusteht, für je zwei nach dem Aktiengesetz 1965, BGBl. Nr. 98/1965, oder der Satzung bestellte Aufsichtsratsmitglieder einen Arbeitnehmervertreter in den Aufsichtsrat. Ist die Zahl der nach dem Aktiengesetz 1965 oder der Satzung bestellten Aufsichtsratsmitglieder eine ungerade, ist ein weiterer Arbeitnehmervertreter zu entsenden.
@@ -1245,7 +1245,7 @@ einheitlich leitet (§ 15 Abs. 1 Aktiengesetz 1965) oder auf Grund einer unmitte
 (6a) Abs. 6 gilt auch für herrschende Unternehmen, in denen kein Betriebsrat zu errichten ist, wenn deren Tätigkeit sich nicht nur auf die Verwaltung von Unternehmensanteilen der beherrschten Unternehmen beschränkt. Die Arbeitnehmervertreter im Aufsichtsrat sind von der Gesamtheit der in den beherrschten Unternehmen bestellten Betriebsräte nach Maßgabe der Bestimmungen des Abs. 6 vorletzter Satz zu wählen.
 (6b) Ist in einem Konzern im Sinne der Abs. 6 und 6a eine Konzernvertretung (§ 88a) errichtet, so hat diese die Arbeitnehmervertreter in den Aufsichtsrat des herrschenden Unternehmens zu entsenden. Die aus dem Zentralbetriebsrat (Betriebsrat) des herrschenden Unternehmens stammenden Konzernvertretungsmitglieder haben das Recht, so viele Arbeitnehmervertreter vorzuschlagen, wie dem Verhältnis der Zahl der im herrschenden Unternehmen beschäftigten Arbeitnehmer zur Zahl der in den beherrschten Unternehmen beschäftigten Arbeitnehmer entspricht, mindestens jedoch einen Arbeitnehmervertreter. Abs. 6 dritter Satz ist sinngemäß anzuwenden. Die übrigen Arbeitnehmervertreter werden von den aus den Zentralbetriebsräten (Betriebsräten) der beherrschten Unternehmen stammenden Konzernvertretungsmitgliedern vorgeschlagen. Für die Ausübung des Vorschlagsrechts innerhalb der jeweiligen Gruppe der Konzernvertretungsmitglieder gilt Abs. 2 sinngemäß.
 (7) Ist in einer Gesellschaft mit beschränkter Haftung, die persönlich haftender Gesellschafter in einer Kommanditgesellschaft ist, nach Gesetz oder Gesellschaftsvertrag ein Aufsichtsrat zu bestellen, so sind die Arbeitnehmervertreter im Aufsichtsrat der Gesellschaft mit beschränkter Haftung von der Gesamtheit der Mitglieder aller in den Unternehmen der Gesellschaft mit beschränkter Haftung und der Kommanditgesellschaft errichteten Betriebsräte aus dem Kreise der Betriebsratsmitglied, denen das aktive Wahlrecht zum Betriebsrat zusteht, nach den Grundsätzen des Verhältniswahlrechtes geheim zu wählen. Die Bestimmungen der §§ 51 Abs. 3, 54 Abs. 2, 56 Abs. 1, 57, 59, 60, 62 Z 2 bis 5, 64 Abs. 1, Z 1 bis 3 und Abs. 4, 65 Abs. 1 erster Satz und Abs. 2, 78 Abs. 4, 81 Abs. 1 zweiter Satz, Abs. 2 und Abs. 4 sowie 82 Abs. 1 erster Satz sind sinngemäß anzuwenden.
-(8) Die Mitwirkung von Arbeitnehmern im Kuratorium des Österreichischen Rundfunks richtet sich nach den Bestimmungen des Rundfunkgesetzes.
+(8) Die Mitwirkung von Arbeitnehmern im Stiftungsrat des Österreichischen Rundfunks richtet sich nach den Bestimmungen des ORF-Gesetzes.
 (9) (Anm.: aufgehoben durch Art. IV Abs. 1, BGBl. Nr. 321/1987)
 
 ## § 111
@@ -1614,10 +1614,10 @@ Vorbereitung und Durchführung der Wahl des Jugendvertrauensrates
 (6) Im übrigen sind in Theaterunternehmen die Bestimmungen der §§40 Abs.4, 78 bis 88 und 110 bis 112 nicht anzuwenden. §109 Abs.3 zweiter Satz ist nur insoweit anzuwenden, als es sich um Betriebsänderungen im Sinne des §109 Abs.1 Z5 und 6 handelt und hiedurch künstlerische Belange nicht betroffen werden.
 
 ## § 133a
-<!-- {"label":"§ 133a","id":"NOR12097115","since":"1982-02-01","amended_by":"BGBl. Nr. 48/1982"} -->
+<!-- {"label":"§ 133a","id":"NOR40019473","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
 
-Betriebe des Österreichischen Rundfunks
-§ 133a. In Betrieben des Österreichischen Rundfunks, in denen Arbeitsverhältnisse mit journalistischen und programmgestaltenden Mitarbeitern gemäß § 17 Abs. 5 des Rundfunkgesetzes, BGBl. Nr. 397/1974, jeweils nur auf bestimmte Dauer abgeschlossen werden, endet ein solches Arbeitsverhältnis eines Betriebsratsmitgliedes, das diesem Personenkreis angehört, ohne seine Zustimmung nicht vor Ablauf der Tätigkeitsdauer des Betriebsrates. Die Bestimmungen der §§ 62, 64 sowie 120 bis 122 bleiben unberührt.
+**Betriebe des Österreichischen Rundfunks**
+§ 133a. In Betrieben des Österreichischen Rundfunks, in denen Arbeitsverhältnisse mit journalistischen und programmgestaltenden Mitarbeitern gemäß § 32 Abs. 5 des ORF-Gesetzes jeweils nur auf bestimmte Dauer abgeschlossen werden, endet ein solches Arbeitsverhältnis eines Betriebsratsmitgliedes, das diesem Personenkreis angehört, ohne seine Zustimmung nicht vor Ablauf der Tätigkeitsdauer des Betriebsrates. Die Bestimmungen der §§ 62, 64 sowie 120 bis 122 bleiben unberührt.
 
 ## § 134
 <!-- {"label":"§ 134","id":"NOR12097116","since":"1974-07-01"} -->
@@ -1786,7 +1786,7 @@ gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1; Arbeitsst�
 § 159. In allen Angelegenheiten, in denen das Gesetz bei Nichtzustandekommen einer Einigung über den Abschluß, die Aufhebung oder die Abänderung einer Betriebsvereinbarung die Anrufung der Schlichtungsstelle zuläßt, hat diese zwischen den Streitteilen zu vermitteln, Vorschläge zur Beilegung der Streitfragen zu erstatten und auf eine Vereinbarung der Streitteile hinzuwirken; falls erforderlich, hat sie eine Entscheidung zu fällen.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR12112273","since":"1996-10-01","amended_by":"BGBl. Nr. 601/1996"} -->
+<!-- {"label":"§ 160","id":"NOR40022245","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 IV. TEIL
 Schluß- und Übergangsbestimmungen
@@ -2208,7 +2208,7 @@ ist ein Europäischer Betriebsrat nach den Bestimmungen dieses Hauptstückes zu 
 (8) Auf Vereinbarungen gemäß Abs.7 sind die Abs.2 bis 6 anzuwenden, wobei an die Stelle des in Abs.1 genannten Stichtages der in Abs.7 genannte Stichtag tritt.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR12112322","since":"1996-09-22","amended_by":"BGBl. Nr. 601/1996"} -->
+<!-- {"label":"§ 207","id":"NOR40022246","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 Strafbestimmungen
 § 207. (1) Wer den Bestimmungen der §§ 174 Z 1 und 2, 177 Abs. 2 und 3, 181 Abs. 1 und 4, 190 Abs. 2, 204 Abs. 1 und 206 Abs. 2 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 30 000 S zu bestrafen.
