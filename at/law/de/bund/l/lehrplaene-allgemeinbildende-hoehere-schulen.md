@@ -63,23 +63,6 @@ Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr.
 **Bekanntmachung**
 Die in den Anlagen jeweils im fünften Teil wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekannt gemacht.
 
-## Anl. 1/i
-<!-- {"label":"Anl. 1/i","id":"NOR40072861","since":"2003-06-14"} -->
-
-Anlage A/i
-----------
-LEHRPLAN DER HÖHEREN INTERNATSSCHULE
-(Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
-
-## Anl. 1/me
-<!-- {"label":"Anl. 1/me","id":"NOR40072960","since":"2003-06-14"} -->
-
-Anlage A/me
-_______________
-**LEHRPLAN DES REALGYMNASIUMS MIT ZUSÄTZLICHER AUSBILDUNG IN**
-METALLURGIE AM BUNDESREALGYMNASIUM IN REUTTE/TIROL
-(Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
-
 ## Anl. 4/M
 <!-- {"label":"Anl. 4/M","id":"NOR40073026","since":"2003-06-14","amended_by":"BGBl. II Nr. 283/2003"} -->
 
