@@ -3722,6 +3722,14 @@ gebührt zu der für Jänner 1999 auszuzahlenden Pension eine zusätzliche Ausgl
 § 268. (1) Personen, die im Juni 1999 Anspruch auf eine oder mehrere Pensionen haben, gebührt zu der (höchsten) für Juni 1999 auszuzahlenden Pension eine besondere Pensionszulage; diese beträgt bei Anspruch auf eine Ausgleichszulage 300 S, sonst 3,5% des Gesamtpensionseinkommens, höchstens jedoch 300 S.
 (2) Als Gesamtpensionseinkommen im Sinne des Abs. 1 gilt die Summe aller Pensionen aus der gesetzlichen Pensionsversicherung.
 
+## § 269
+<!-- {"label":"§ 269","id":"NOR40006384","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+
+**Schlußbestimmungen zu Art. XX des Bundesgesetzes BGBl. I Nr. 106/1999**
+§ 269. (1) Die §§ 44 Abs. 1 und 67 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 treten mit 1. Oktober 1999 in Kraft.
+(2) § 44 Abs. 2 tritt mit Ablauf des 30. September 1999 außer Kraft.
+(3) § 44 Abs. 1 und 2 in der am 30. September 1999 geltenden Fassung ist dann weiterhin auf zivilgerichtliche Verfahren oder auf Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes) anzuwenden, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift oder der Exekutionsantrag vor dem 1. Oktober 1999 bei Gericht angebracht wurde.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
