@@ -134,7 +134,7 @@ sofern dieser Tätigkeit eine Bewilligung gemäß § 7a Abs. 2 zugrunde liegt.
 (4) Der medizinisch-technische Laboratoriumsdienst und der radiologisch-technische Dienst dürfen auch im Dienstverhältnis zu Einrichtungen der Forschung, Wissenschaft, Industrie und Veterinärmedizin ausgeübt werden.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40029504","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 7a","id":"NOR40037547","since":"2003-04-01","amended_by":"BGBl. I Nr. 169/2002"} -->
 
 Freiberufliche Berufsausübung
 § 7a. (1) Freiberuflich dürfen
@@ -147,7 +147,7 @@ Freiberufliche Berufsausübung
 - 2. eine Strafregisterbescheinigung oder bei EWR-Staatsangehörigen ein gleichwertiger Nachweis des Heimat- oder Herkunftsstaates, die bzw. der nicht älter als drei Monate ist, und
 - 3. ein ärztliches Zeugnis über die körperliche und geistige Eignung, das nicht älter als drei Monate ist.
 (3) Anlässlich der Meldung gemäß Abs. 2 hat die Bezirksverwaltungsbehörde das Vorliegen der Voraussetzungen für die Berufsausübung zu prüfen und die freiberufliche Berufsausübung unverzüglich, längstens binnen drei Monaten, zu untersagen, sofern eine oder mehrere Voraussetzungen nicht vorliegen. Im Falle der Untersagung der freiberuflichen Berufsausübung ist unverzüglich ein Verfahren betreffend die Entziehung der Berufsberechtigung gemäß § 12 einzuleiten.
-(4) Die freiberufliche Berufsausübung hat persönlich und unmittelbar zu erfolgen.
+(4) Die freiberufliche Berufsausübung hat persönlich und unmittelbar zu erfolgen. Die freiberufliche Berufsausübung darf auch in Zusammenarbeit mit anderen gehobenen medizinisch-technischen Diensten oder sonstigen Angehörigen von Gesundheitsberufen erfolgen.
 (5) Gegen eine Untersagung gemäß Abs. 3 kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
 
 ## § 7b
