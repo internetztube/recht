@@ -1983,7 +1983,7 @@ In der Gehaltsstufe 16 ............................ 615 S.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12116652","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 173","id":"NOR12116672","since":"1999-01-09","amended_by":"BGBl. I Nr. 9/1999"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -2039,6 +2039,12 @@ des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Jänner 1997.
 (20) In der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 treten in Kraft:
 - 1. § 62a Abs. 1 lit. a und Abs. 3 mit 1. Juli 1998,
 - 2. § 89a samt Überschrift mit 1. September 1998.
+(Anm.: Abs. 21 wurde nicht vergeben)
+(22) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 5/1999 in Kraft:
+- 1. Art. I, II, IV Abs. 3 und VII, § 5 letzter Satz, § 9a Abs. 8, § 9b Abs. 1, § 28 Abs. 2, § 29 Abs. 1 zweiter Satz, § 33 Abs. 2, § 57 Abs. 1 erster Satz, §§ 65 bis 68c, § 70a Abs. 2a, § 70a Abs. 3 Z 1, § 70a Abs. 4a, § 70a Abs. 5 letzter Satz, § 76b Abs. 1, § 76d Abs. 1 und 5, § 77 Abs. 3 letzter Satz, § 77 Abs. 8, § 82 Abs. 2, §§ 83 und 84, § 86 Abs. 1, §§ 87 und 88, § 91 Abs. 1 und 2, § 100 Abs. 4 erster Satz, § 101 Abs. 4, § 107, § 108 Abs. 2, § 111, § 114 Abs. 1 letzter Satz, § 115 Abs. 2 letzter Satz, § 120 Abs. 1, § 143, § 166, §§ 167 bis 170b, § 171 Abs. 1 und 2, § 173 Abs. 1, § 174 und die Aufhebung der §§ 53 Abs. 4, 68d und 68e mit 1. Jänner 1999,
+- 2. § 77 Abs. 3 zweiter und dritter Satz sowie Abs. 6 erster Satz mit 1. Februar 2001,
+- 3. § 100 Abs. 1 Z 5 und 6 am ersten Tag des zweiten Monats nach Ablauf des Monats, in dem die Kundmachung des EUB-SVG erfolgt.
+(23) § 66 Abs. 1, § 67, § 68, § 168 Abs. 2, § 168a Abs. 2, § 169a und § 170 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/1999 treten mit 1. Jänner 1999 in Kraft.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12116631","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
