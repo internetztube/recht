@@ -13,15 +13,15 @@ language_status: "official"
 # Fernsprechentgeltzuschussverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40016618","since":"2001-02-21"} -->
+<!-- {"label":"§ 1","id":"NOR40024889","since":"2002-01-01","amended_by":"BGBl. II Nr. 388/2001"} -->
 
-Höhe der Zuschussleistung
-§ 1. Dem einzelnen Anspruchsberechtigten steht monatlich eine Zuschussleistung in der Höhe von 190 S zu.
+**Höhe der Zuschussleistung**
+§ 1. Dem einzelnen Anspruchsberechtigten steht monatlich eine Zuschussleistung in der Höhe von 13,81 Euro zu.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40016619","since":"2001-02-21"} -->
+<!-- {"label":"§ 2","id":"NOR40024890","since":"2002-01-01","amended_by":"BGBl. II Nr. 388/2001"} -->
 
-§ 2. (1) Der Gebühren Info Service GmbH gebührt für die im Fernsprechentgeltzuschussgesetz genannten Tätigkeiten eine Abgeltung in Höhe von 180 S je bescheidmäßiger Erledigung. Für Zwecke der Umsatzsteuer gilt diese Verordnung nicht als Entgelt.
+§ 2. (1) Der Gebühren Info Service GmbH gebührt für die im Fernsprechentgeltzuschussgesetz genannten Tätigkeiten eine Abgeltung in Höhe von 13,08 Euro je bescheidmäßiger Erledigung. Für Zwecke der Umsatzsteuer gilt diese Verordnung nicht als Entgelt.
 (2) Die Abgeltung erfolgt bei Nachweis der Anspruchsgrundlagen durch den Bundesminister für Finanzen.
 
 ## § 3
