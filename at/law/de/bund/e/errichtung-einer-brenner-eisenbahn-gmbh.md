@@ -13,9 +13,9 @@ language_status: "official"
 # Errichtung einer „Brenner Eisenbahn GmbH“
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12092048","since":"1999-06-01","amended_by":"BGBl. I Nr. 81/1999"} -->
+<!-- {"label":"§ 1","id":"NOR40026656","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
-§ 1. (1) Für die Planung und den Bau der Hochleistungsstrecke Staatsgrenze bei Kufstein-Innsbruck-Staatsgrenze am Brenner ist eine Kapitalgesellschaft in Form einer Gesellschaft mit beschränkter Haftung mit einem Stammkapital von fünf Millionen Schilling, dem Firmenwortlaut „Brenner Eisenbahn GmbH“ - im folgenden als Gesellschaft bezeichnet - und dem Sitz in Innsbruck zu errichten, deren Anteile dem Bund zu mindestens 51% vorbehalten sind.
+§ 1. (1) Für die Planung und den Bau der Hochleistungsstrecke Staatsgrenze bei Kufstein-Innsbruck-Staatsgrenze am Brenner ist eine Kapitalgesellschaft in Form einer Gesellschaft mit beschränkter Haftung mit einem Stammkapital von 363 364 Euro, dem Firmenwortlaut „Brenner Eisenbahn GmbH” - im folgenden als Gesellschaft bezeichnet - und dem Sitz in Innsbruck zu errichten, deren Anteile dem Bund zu mindestens 51% vorbehalten sind.
 (2) Die Gesellschaft kann sich als Mitglied an einer Europäischen wirtschaftlichen Interessenvereinigung (Verordnung (EWG) Nr. 2137/85 über die Schaffung einer Europäischen wirtschaftlichen Interessenvereinigung (EWIV), ABl. Nr. L 199 vom 31. Juli 1985 S. 1) oder an sonstigen Gesellschaften als Gesellschafter oder Aktionär beteiligen, wenn dies für die Planung oder den Bau der Hochleistungsstrecke Staatsgrenze bei Kufstein-Innsbruck-Staatsgrenze am Brenner oder von Teilen derselben zweckmäßig ist.
 (3) Die Gesellschaft ist überdies berechtigt, im Zusammenhang mit durch Verordnung übertragenen Aufgaben ergänzende Projekte und Projektsteile zu planen und zu bauen, sofern hiefür die Kostentragung sichergestellt ist.
 
