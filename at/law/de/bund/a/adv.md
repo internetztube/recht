@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Die Allgemeinen Dienstvorschriften gelten für alle Soldaten. Für Soldaten, die dem Bundesheer auf Grund eines Dienstverhältnisses angehören, gelten die Allgemeinen Dienstvorschriften jedoch nur insoweit, als in den dienstrechtlichen Vorschriften nicht anderes bestimmt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12060351","since":"1979-03-01"} -->
+<!-- {"label":"§ 2","id":"NOR12067007","since":"1998-01-16","amended_by":"BGBl. II Nr. 7/1998"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung gelten als
@@ -28,16 +28,19 @@ language_status: "official"
 - 3. Einsatz: Dienst in den Fällen des § 2 Abs. 1 des Wehrgesetzes 1978, einschließlich der Bereitstellung und des Anmarsches zu einem solchen Dienst, sowie Dienst bei voller Bereitschaft;
 - 4. Befehle: alle von Vorgesetzten gegenüber Untergebenen getroffenen Anordnungen (Gebote und Verbote) zu einem bestimmten Verhalten;
 - 5. Vorgesetzter: wem auf Grund besonderer Anordnung (Gesetze, Verordnungen, Organisationsvorschriften, Dienstanweisungen und Befehle) das Recht der Befehlsgebung gegenüber jenen Soldaten zusteht, die auf Grund dieser Anordnung an seine Befehle gebunden sind (Untergebene);
-- 6. Ranghöherer: ein Soldat, der im Verhältnis zu einem anderen Soldaten einen höheren Dienstgrad führt; bei gleichem Dienstgrad
-  - a) der Soldat, der dem Bundesheer auf Grund eines Dienstverhältnisses angehört, gegenüber Soldaten, die Präsenzdienst leisten,
-  - b) bei Soldaten, die dem Bundesheer auf Grund eines Dienstverhältnisses angehören, im Verhältnis zu anderen derartigen Soldaten jener Soldat, der die höhere dienstrechtliche Stellung aufweist, bei gleicher dienstrechtlicher Stellung der an Lebensjahren Ältere,
-  - c) bei Soldaten, die Präsenzdienst leisten, im Verhältnis zu anderen derartigen Soldaten der im Dienstgrad Ältere, bei gleichem Dienstgradalter der an Lebensjahren Ältere;
+- 6. Ranghöherer: ein Soldat, der im Verhältnis zu einem anderen Soldaten einen höheren Dienstgrad führt; bei gleichem Dienstgrad der im Dienstgrad Ältere, bei gleichem Dienstgradalter der an Lebensjahren Ältere;
 - 7. Heereskörper: Korps, Divisionen, Brigaden und gleichwertige Organisationseinrichtungen;
 - 8. Truppenkörper: Regimenter, selbständige Bataillone, Geschwader und gleichwertige Organisationseinrichtungen;
 - 9. Einheit: Kompanien, Batterien, Fliegerstaffeln und gleichwertige Organisationseinrichtungen;
 - 10. Einheitskommandant: der Kommandant einer Einheit oder ein diesem gleichgestellter Kommandant;
 - 11. Garnisonsort: der durch besondere Vorschriften bestimmte territoriale Bereich, in dem Teile des Bundesheeres ständig untergebracht sind;
 - 12. Garnison: die Gesamtheit der in einem Garnisonsort ständig untergebrachten Teile des Bundesheeres.
+
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR12067009","since":"1998-01-16","amended_by":"BGBl. II Nr. 7/1998"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 2a. Die in dieser Verordnung verwendeten personenbezogenen Ausdrücke betreffen, soweit dies inhaltlich in Betracht kommt, Frauen und Männer gleichermaßen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12060384","since":"1979-03-01"} -->
@@ -128,7 +131,7 @@ Vollzugsmeldung
 (7) Der Vollzug eines Befehls ist nur dann zu melden, wenn dies ausdrücklich angeordnet ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12060356","since":"1979-03-01"} -->
+<!-- {"label":"§ 8","id":"NOR12067011","since":"1998-01-16","amended_by":"BGBl. II Nr. 7/1998"} -->
 
 **Militärischer Gruß und dienstliche Anrede**
 Militärischer Gruß
@@ -140,7 +143,7 @@ Erwiderungspflicht
 Entfall der Grußpflicht
 (4) Die Grußpflicht entfällt, wenn dies nach den gegebenen Umständen mit einer Gefährdung verbunden wäre oder unangebracht erscheint, insbesondere beim Lenken von Fahrzeugen, im Gefechtsdienst oder in Sanitär- und Freizeiträumen.
 Dienstliche Anrede
-(5) Die Soldaten haben bei der dienstlichen Anrede das „Sie“ zu gebrauchen. Soldaten gleichen Dienstgrades, die zueinander in einem Befehlsverhältnis stehen, sowie Soldaten verschiedener Dienstgrade haben einander bei der dienstlichen Anrede mit „Herr“ und Dienstgrad anzusprechen; die Beifügung des Familiennamens ist zulässig. Die in besonderen Vorschriften festgelegten funktionsbezogenen Befehls-, Kommando- oder sonstigen Anreden bleiben unberührt.
+(5) Die Soldaten haben bei der dienstlichen Anrede das „Sie“ zu gebrauchen. Soldaten gleichen Dienstgrades, die zueinander in einem Befehlsverhältnis stehen, sowie Soldaten verschiedener Dienstgrade haben einander bei der dienstlichen Anrede mit „Herr“ oder „Frau“ und Dienstgrad anzusprechen; die Beifügung des Familiennamens ist zulässig. Die in besonderen Vorschriften festgelegten funktionsbezogenen Befehls-, Kommando- oder sonstigen Anreden bleiben unberührt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12060357","since":"1979-03-01"} -->
@@ -157,15 +160,15 @@ Besondere Meldepflicht
 (3) Betreten Vorgesetzte während des Dienstes den Dienstbereich einer Truppe, so hat der Kommandant der Truppe, in seiner Abwesenheit der Ranghöchste, auf Verlangen des Vorgesetzten Meldung über Art des Dienstes und über seinen Auftrag zu erstatten. Das gleiche gilt für Soldaten, die außerhalb einer Truppe einen dienstlichen Auftrag erfüllen. Die Meldepflicht nach Abs. 1 bleibt hievon unberührt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12060358","since":"1979-03-01"} -->
+<!-- {"label":"§ 10","id":"NOR12067013","since":"1998-01-16","amended_by":"BGBl. II Nr. 7/1998"} -->
 
 **Verhalten bei Erkrankungen und Verletzungen**
 Ärztliche Betreuung der Soldaten
-§ 10. (1) Präsenzdienst leistende Soldaten, die einer ärztlichen Betreuung bedürfen, sind verpflichtet, nach Maßgabe der gesetzlichen Bestimmungen die militärmedizinischen Einrichtungen des Bundesheeres in Anspruch zu nehmen. Soldaten, die dem Bundesheer auf Grund eines Dienstverhältnisses angehören, können eine militärärztliche Behandlung nach Maßgabe der für sie geltenden besonderen Bestimmungen in Anspruch nehmen.
+§ 10. (1) Präsenz- oder Ausbildungsdienst leistende Soldaten, die einer ärztlichen Betreuung bedürfen, sind verpflichtet, nach Maßgabe der gesetzlichen Bestimmungen die militärmedizinischen Einrichtungen des Bundesheeres in Anspruch zu nehmen. Soldaten, die dem Bundesheer auf Grund eines Dienstverhältnisses angehören, können eine militärärztliche Behandlung nach Maßgabe der für sie geltenden besonderen Bestimmungen in Anspruch nehmen.
 Überprüfung der Dienstfähigkeit
-(2) Die Beurteilung der Dienstfähigkeit aller Soldaten obliegt den Militärärzten. Die Dienstfähigkeit der Soldaten, die Präsenzdienst leisten, ist am Beginn und am Ende des Präsenzdienstes, darüber hinaus nach den jeweiligen militärischen Erfordernissen zu überprüfen.
+(2) Die Beurteilung der Dienstfähigkeit aller Soldaten obliegt den Militärärzten. Die Dienstfähigkeit der Soldaten, die Präsenz- oder Ausbildungsdienst leisten, ist am Beginn und am Ende der jeweiligen Wehrdienstleistung, darüber hinaus nach den jeweiligen militärischen Erfordernissen zu überprüfen.
 Truppenkrankenbuch
-(3) Bei jeder Einheit ist ein Truppenkrankenbuch zu führen, in dem Merkmale der gesundheitlichen Beeinträchtigung und der Grad der Dienstfähigkeit eines erkrankten oder verletzten, Präsenzdienst leistenden Soldaten festzuhalten sind. Diese Eintragungen sind vom zuständigen Kommandanten zu beachten.
+(3) Bei jeder Einheit ist ein Truppenkrankenbuch zu führen, in dem Merkmale der gesundheitlichen Beeinträchtigung und der Grad der Dienstfähigkeit eines erkrankten oder verletzten, Präsenz- oder Ausbildungsdienst leistenden Soldaten festzuhalten sind. Diese Eintragungen sind vom zuständigen Kommandanten zu beachten.
 Unfälle und plötzliche Erkrankungen
 (4) Wenn ein Soldat in der Kaserne oder im Dienst außerhalb der Kaserne verunglückt oder plötzlich schwer erkrankt, ist unverzüglich der nächste erreichbare Arzt, nach Möglichkeit der Militärarzt, zu rufen. Hiezu sind in erster Linie die Kommandanten, sonst die Soldaten vom Tag, in deren Abwesenheit alle Kameraden verpflichtet. Verunglückten ist Erste Hilfe zu leisten. Dem vorgesetzten Kommando ist unverzüglich Meldung zu erstatten.
 Erhebungen
@@ -174,10 +177,10 @@ Erhebungen
 (6) Liegt bei einem Unfall im Dienst nach ärztlichem Gutachten eine schwere Verletzung vor, so ist vom Militärarzt eine ärztliche Meldung über das zuständige Militärkommando an das Bundesministerium für Landesverteidigung zu erstatten.
 Besondere Meldepflichten der Soldaten
 (7) Kann ein Soldat infolge einer Verletzung oder einer plötzlichen Erkrankung außerhalb der Kaserne nicht in diese zurückkehren, so hat er dies, sobald er hiezu in der Lage ist, seiner Einheit zu melden oder eine solche Meldung zu veranlassen.
-(8) Nimmt ein Soldat, der Präsenzdienst leistet, in einem der im Abs. 7 umschriebenen Fälle nach Maßgabe der gesetzlichen Bestimmungen eine andere als die militärärztliche Krankenbehandlung oder eine Anstaltspflege außerhalb heereseigener Sanitätseinrichtungen in Anspruch, so hat er dies, sobald er hiezu in der Lage ist, seiner Einheit zu melden oder eine solche Meldung zu veranlassen.
+(8) Nimmt ein Soldat, der Präsenz- oder Ausbildungsdienst leistet, in einem der im Abs. 7 umschriebenen Fälle nach Maßgabe der gesetzlichen Bestimmungen eine andere als die militärärztliche Krankenbehandlung oder eine Anstaltspflege außerhalb heereseigener Sanitätseinrichtungen in Anspruch, so hat er dies, sobald er hiezu in der Lage ist, seiner Einheit zu melden oder eine solche Meldung zu veranlassen.
 (9) Meldungen nach den Abs. 7 und 8 sind umgehend dem Militärarzt zuzuleiten. Dieser hat die Übernahme des Soldaten in die Krankenbehandlung durch einen Militärarzt oder in heereseigenen Sanitätseinrichtungen zu veranlassen, sobald der Gesundheitszustand des Soldaten dies zuläßt.
 Erkrankung während der dienstfreien Zeit
-(10) Präsenzdienst leistende Soldaten, die in anderen als den im Abs. 7 umschriebenen Fällen in der dienstfreien Zeit eine Krankenbehandlung benötigen, haben sich an die nächstgelegenen heereseigenen Sanitätseinrichtungen zu wenden. Für die Inanspruchnahme einer anderen als der militärärztlichen Krankenbehandlung oder einer Anstaltspflege außerhalb heereseigener Sanitätseinrichtungen haben sie die Bewilligung ihrer militärischen Dienststelle einzuholen. Kann die Bewilligung nicht rechtzeitig eingeholt werden, gelten die Bestimmungen der Abs. 8 und 9 sinngemäß. Der Anspruch auf Fortsetzung einer vor Antritt des Präsenzdienstes begonnenen ärztlichen Behandlung (§ 14 Abs. 3 des Heeresgebührengesetzes, BGBl. Nr. 152/1956, in der Fassung des Bundesgesetzes BGBl. Nr. 313/1976) bleibt von den Bestimmungen dieses Absatzes unberührt.
+(10) Präsenz- oder Ausbildungsdienst leistende Soldaten, die in anderen als den im Abs. 7 umschriebenen Fällen in der dienstfreien Zeit eine Krankenbehandlung benötigen, haben sich an die nächstgelegenen heereseigenen Sanitätseinrichtungen zu wenden. Für die Inanspruchnahme einer anderen als der militärärztlichen Krankenbehandlung oder einer Anstaltspflege außerhalb heereseigener Sanitätseinrichtungen haben sie die Bewilligung ihrer militärischen Dienststelle einzuholen. Kann die Bewilligung nicht rechtzeitig eingeholt werden, gelten die Bestimmungen der Abs. 8 und 9 sinngemäß. Der gesetzliche Anspruch auf Fortsetzung einer vor Antritt des Präsenz- oder Ausbildungsdienstes begonnenen ärztlichen Behandlung beim Arzt des Vertrauens bleibt unberührt.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12060359","since":"1979-03-01"} -->
@@ -326,7 +329,7 @@ Einsatzbestimmung
 (9) Im Einsatz, bei der Vorbereitung eines Einsatzes sowie bei einsatzähnlichen Übungen ist Abs. 6 nur insoweit anzuwenden, als die Einhaltung seiner Bestimmungen mit dem Einsatz- oder Übungszweck vereinbar ist.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12060368","since":"1979-03-01"} -->
+<!-- {"label":"§ 20","id":"NOR12067017","since":"1998-01-16","amended_by":"BGBl. II Nr. 7/1998"} -->
 
 **Dienst vom Tag**
 Zweck
@@ -335,7 +338,7 @@ Stärke
 (2) Die Zahl der Soldaten vom Tag ist auf den notwendigen Bedarf zu beschränken. In der Regel genügen
 - 1. je Garnisonsort, in dem sich das Kommando eines Heereskörpers befindet, ein Offizier als Garnisonsoffizier vom Tag,
 - 2. je Kaserne ein Offizier oder ein Unteroffizier als Offizier vom Tag,
-- 3. je Einheit zwei Chargen oder Wehrmänner als Chargen vom Tag.
+- 3. je Einheit zwei Chargen oder Rekruten als Chargen vom Tag.
 Erweist es sich zur Unterstützung der genannten Soldaten vom Tag als notwendig, so ist für mehrere Einheiten in einer Kaserne ein Unteroffizier oder ein Zugsführer als Unteroffizier vom Tag einzuteilen.
 Festlegung und Einteilung
 (3) Die Festlegung des Dienstes vom Tag und die Einteilung der Soldaten vom Tag obliegt hinsichtlich
@@ -482,11 +485,11 @@ Ausnahme
 § 28. Im Einsatz, bei der Vorbereitung eines Einsatzes sowie bei einsatzähnlichen Übungen sind die Abs. 2, 5, 7, 8 und 9 des § 22, die Abs. 4 und 5 des § 24 sowie § 25 nur insoweit anzuwenden, als die Einhaltung dieser Bestimmungen mit dem Einsatz- oder Übungszweck vereinbar ist.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12060377","since":"1979-03-01"} -->
+<!-- {"label":"§ 29","id":"NOR12067015","since":"1998-01-16","amended_by":"BGBl. II Nr. 7/1998"} -->
 
 **Zeitordnung**
 Dauer der dienstlichen Inanspruchnahme
-§ 29. (1) Die Dauer der dienstlichen Inanspruchnahme der Soldaten, die Präsenzdienst leisten, darf nach Abzug der für die morgendliche Vorbereitung zum Dienst sowie der für die Einnahme der Mahlzeiten und zur Erholung vorgesehenen Zeit von Montag bis Freitag acht Stunden täglich, an Samstagen fünf Stunden nicht überschreiten; diese Zeiten dürfen nur aus triftigen Gründen geringfügig überschritten werden. Sonn- und Feiertage sind dienstfrei zu halten. Für die Einnahme der Mahlzeiten ist den Soldaten eine angemessene Zeit einzuräumen.
+§ 29. (1) Die Dauer der dienstlichen Inanspruchnahme der Soldaten, die Präsenz- oder Ausbildungsdienst leisten, darf nach Abzug der für die morgendliche Vorbereitung zum Dienst sowie der für die Einnahme der Mahlzeiten und zur Erholung vorgesehenen Zeit von Montag bis Freitag acht Stunden täglich, an Samstagen fünf Stunden nicht überschreiten; diese Zeiten dürfen nur aus triftigen Gründen geringfügig überschritten werden. Sonn- und Feiertage sind dienstfrei zu halten. Für die Einnahme der Mahlzeiten ist den Soldaten eine angemessene Zeit einzuräumen.
 (2) Erfordert die Eigenart einer militärischen Verwendung regelmäßig eine dienstliche Inanspruchnahme abweichend von den Bestimmungen des Abs. 1, so darf die durchschnittliche Wochendienstzeit innerhalb eines Zeitraumes von höchstens sechs Wochen das Ausmaß von 45 Stunden nicht überschreiten. Eine dienstliche Inanspruchnahme an Sonn- und Feiertagen ist, soweit es die dienstlichen Erfordernisse ermöglichen, durch dienstfreie Zeiten auszugleichen.
 (3) Die in den Abs. 1 und 2 genannten Zeiten einer dienstlichen Inanspruchnahme können überschritten werden, wenn dies die Erreichung des Ausbildungszieles (z. B. bei Nachtübungen oder Waffenübungen) oder die Aufrechterhaltung des militärischen Dienstbetriebes erfordert; in jedem Fall ist eine Überschreitung jedoch nur zulässig, wenn dies weder durch organisatorische noch durch andere geeignete Maßnahmen vermieden werden kann.
 Besondere Dienste
@@ -497,7 +500,7 @@ Einsatzbestimmung
 (6) Im Einsatz sowie bei der Vorbereitung eines Einsatzes sind die Abs. 1 bis 5 nicht anzuwenden. Abs. 5 ist auch bei einsatzähnlichen Übungen nicht anzuwenden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12060378","since":"1979-03-01"} -->
+<!-- {"label":"§ 30","id":"NOR12067019","since":"1998-01-16","amended_by":"BGBl. II Nr. 7/1998"} -->
 
 **Tagwache, Nachtruhe und Zapfenstreich**
 Tagwache
@@ -511,7 +514,10 @@ Abänderungsrecht
 Ausbleiben über den Zapfenstreich
 (5) Über den Zapfenstreich dürfen ausbleiben:
 - 1. Soldaten, die dem Bundesheer auf Grund eines Dienstverhältnisses angehören, bis zum Dienstbeginn, sofern nicht aus den im Abs. 4 genannten Gründen in Verbindung mit den dienstrechtlichen Vorschriften anderes befohlen ist;
-- 2. Offiziere und Unteroffiziere, die Präsenzdienst leisten, sowie Chargen, die einen freiwillig verlängerten Grundwehrdienst leisten oder geleistet haben, bis zum Dienstbeginn, sofern nicht aus den im Abs. 4 genannten Gründen anderes befohlen ist;
+- 2. Offiziere und Unteroffiziere, die Präsenz- oder Ausbildungsdienst leisten, sowie Chargen, die
+  - a) einen Wehrdienst als Zeitsoldat leisten oder geleistet haben oder
+  - b) den Ausbildungsdienst ab dem siebenten Monat dieses Wehrdienstes oder den Ausbildungsdienst im Rahmen der Nachhollaufbahn leisten,
+sofern nicht aus den im Abs. 4 genannten Gründen anderes befohlen ist;
 - 3. Soldaten, denen eine Bewilligung nach Abs. 6 erteilt wurde, im bewilligten Ausmaß.
 (6) Auf Wunsch eines Soldaten hat der Einheitskommandant diesem das Ausbleiben über den Zapfenstreich im notwendigen zeitlichen Ausmaß zu bewilligen, sofern wichtige persönliche Gründe oder sonstige rücksichtswürdige Interessen des Soldaten vorliegen und dienstliche Erfordernisse nicht entgegenstehen. Darüber hinaus kann der Einheitskommandant fallweise einzelnen Soldaten oder der gesamten Einheit die Bewilligung zum Ausbleiben über den Zapfenstreich als Anerkennung, insbesondere in Fällen außergewöhnlicher Bewährung im Dienst, erteilen; der militärische Dienstbetrieb darf dadurch nicht beeinträchtigt werden.
 (7) Bewilligungen zum Ausbleiben über den Zapfenstreich sind listenmäßig zu erfassen. Die rechtzeitige Rückkehr der Soldaten in die Unterkunft ist von den Chargen vom Tag zu überwachen, Verspätungen sind dem Einheitskommandanten zu melden.
@@ -519,11 +525,11 @@ Einsatzbestimmung
 (8) Im Einsatz, bei der Vorbereitung eines Einsatzes sowie bei einsatzähnlichen Übungen sind die Abs. 1 bis 7 nur insoweit anzuwenden, als die Einhaltung dieser Bestimmungen mit dem Einsatz- oder Übungszweck vereinbar ist.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12060379","since":"1979-03-01"} -->
+<!-- {"label":"§ 31","id":"NOR12067021","since":"1998-01-16","amended_by":"BGBl. II Nr. 7/1998"} -->
 
 **Ausgang**
 § 31. (1) Den Soldaten steht das Recht zu, die Kaserne nach Dienstschluß zu verlassen. An dienstfreien Tagen ist der Ausgang nach Beendigung der Nachtruhe und Herstellung der Ordnung in der Unterkunft gestattet.
-(2) Das Recht zum Ausgang steht den Soldaten in Uniform oder in Zivilkleidung zu. Wehrmännern, die den Grundwehrdienst leisten, ist der erstmalige Ausgang in Uniform ab dem Ende der zweiten Ausbildungswoche gestattet.
+(2) Das Recht zum Ausgang steht den Soldaten in Uniform oder in Zivilkleidung zu. Rekruten, die den Grundwehr- oder Ausbildungsdienst leisten, ist der erstmalige Ausgang in Uniform ab dem Ende der zweiten Ausbildungswoche gestattet.
 Beschränkungen
 (3) Bei einem bevorstehenden Einsatz oder bei sonstigen außergewöhnlichen Verhältnissen sind die Kommandanten vom Einheitskommandanten aufwärts berechtigt anzuordnen, daß der Ausgang
 - 1. nur in Gruppen,
