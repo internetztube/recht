@@ -272,12 +272,6 @@ In der Hausapotheke dürfen Hilfskräfte zum selbständigen Dispensieren von Arz
 Der Arzt darf die zur Einrichtung und Ergänzung seiner Hausapotheke erforderlichen Drogen, chemischen und pharmazeutischen Präparate, sowie sonstige arzneiliche Zubereitungen nur aus einer inländischen öffentlichen Apotheke beziehen.
 Die Bestimmungen der §§ 6, erster und dritter Absatz, und 7 finden auf ärztliche Hausapotheken analoge Anwendung.
 
-## § 32
-<!-- {"label":"§ 32","id":"NOR12128944","since":"1985-01-01"} -->
-
-§ 32.
-(Anm.: Aufgehoben durch Art. I Z 28, BGBl. Nr. 502/1984.)
-
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12128946","since":"1907-01-10"} -->
 
@@ -334,18 +328,6 @@ Strafbestimmungen.
 **Strafen.**
 § 41. (1) Wer den Bestimmungen dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung zuwiderhandelt, begeht, wenn die Tat nicht mit gerichtlicher Strafe bedroht ist, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 60 000 S zu bestrafen.
 (2) Die Geldstrafen fließen dem Wohlfahrts- und Unterstützungsfonds der Pharmazeutischen Gehaltskasse für Österreich zu.
-
-## § 42
-<!-- {"label":"§ 42","id":"NOR12128954","since":"1985-01-01"} -->
-
-§ 42.
-(Anm.: Aufgehoben durch Art. I Z 32, BGBl. Nr. 502/1984.)
-
-## § 43
-<!-- {"label":"§ 43","id":"NOR12128955","since":"1985-01-01"} -->
-
-§ 43.
-(Anm.: Aufgehoben durch Art. I Z 32, BGBl. Nr. 502/1984.)
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12128956","since":"1907-01-10"} -->
@@ -442,12 +424,6 @@ In dem im § 29, vorletzter Absatz, vorgesehenen Falle ist die Schätzung der br
 Die Schätzung erfolgt unter der Leitung eines Vertreters dieser Behörde durch zwei von derselben zu bestellenden Sachverständige; dem Schätzungsakte sind der Inhaber der öffentlichen und der Hausapotheke oder deren Vertreter beizuziehen.
 Der Schätzung der Vorräte sind die Marktpreise der betreffenden Artikel zu Grunde zu legen.
 
-## § 58
-<!-- {"label":"§ 58","id":"NOR12128970","since":"1985-01-01"} -->
-
-§ 58.
-(Anm.: Aufgehoben durch Art I Z 42, BGBl. Nr. 502/1984.)
-
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12128971","since":"1907-01-10"} -->
 
@@ -480,30 +456,6 @@ Nähere Bestimmungen über die Handhabung des staatlichen Aufsichtsrechtes könn
 **Aufrechterhaltung erworbener Rechte.**
 Die auf Grund der früheren Vorschriften erworbenen Rechte zum Betriebe von Apotheken für eigene oder fremde Rechnung bleiben aufrecht.
 
-## § 62
-<!-- {"label":"§ 62","id":"NOR12128975","since":"1985-01-01"} -->
-
-§ 62.
-(Anm.: Aufgehoben durch Art I Z 42, BGBl. Nr. 502/1984.)
-
-## § 63
-<!-- {"label":"§ 63","id":"NOR12128976","since":"1985-01-01"} -->
-
-§ 63.
-(Anm.: Aufgehoben durch Art I Z 42, BGBl. Nr. 502/1984.)
-
-## § 64
-<!-- {"label":"§ 64","id":"NOR12128977","since":"1985-01-01"} -->
-
-§ 64.
-(Anm.: Aufgehoben durch Art I Z 42, BGBl. Nr. 502/1984.)
-
-## § 65
-<!-- {"label":"§ 65","id":"NOR12128978","since":"1985-01-01"} -->
-
-§ 65.
-(Anm.: Aufgehoben durch Art I Z 42, BGBl. Nr. 502/1984.)
-
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12128979","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
 
@@ -511,12 +463,6 @@ Die auf Grund der früheren Vorschriften erworbenen Rechte zum Betriebe von Apot
 **Beziehung zu anderen Vorschriften.**
 Die für den Bedarf der bewaffneten Macht hinsichtlich des Arzneiwesens erlassenen Vorschriften sowie die Vorschriften über die an Bord der Seehandelsschiffe zu führenden Arzneikasten werden durch dieses Gesetz nicht berührt; ebenso bleiben die Bestimmungen des allgemeinen Strafgesetzes, insoweit sie nicht durch die Anordnung des § 67 eine Änderung erfahren, ferner die Bestimmungen der Exekutionsordnung sowie des Gesetzes vom 30. April 1870, R. G. Bl. Nr. 68, betreffend die Organisation des öffentlichen Sanitätsdienstes, in Kraft.
 (Anm.: Abs. 2 aufgehoben durch Art. I Z 42, BGBl. Nr. 502/1984)
-
-## § 67
-<!-- {"label":"§ 67","id":"NOR12128980","since":"1985-01-01"} -->
-
-§ 67.
-(Anm.: Aufgehoben durch Art I Z 42, BGBl. Nr. 502/1984.)
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12128981","since":"1907-01-10"} -->
