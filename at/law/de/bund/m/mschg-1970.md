@@ -352,12 +352,11 @@ kann sich der Markeninhaber jedoch nicht berufen, sofern der Löschungsantrag in
 (2) Vorbereitende Verfügungen des Referenten und Zwischenentscheidungen können nicht durch ein abgesondertes Rechtsmittel angefochten werden, doch kann ihre Abänderung bei der betreffenden Abteilung beantragt werden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12028561","since":"1970-12-01"} -->
+<!-- {"label":"§ 39","id":"NOR40059560","since":"2004-12-31","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 § 39. (1) Gegen die Endentscheidungen der Nichtigkeitsabteilung steht die Berufung an den Obersten Patent- und Markensenat als oberste Instanz offen. § 74 des Patentgesetzes 1970 findet Anwendung.
-(2) Der Oberste Patent- und Markensenat verhandelt und entscheidet unter dem Vorsitz des Präsidenten oder, im Fall seiner Verhinderung, des Vizepräsidenten in aus fünf Mitgliedern bestehenden Senaten, die aus dem Vorsitzenden, drei rechtskundigen Mitgliedern (§ 74 Abs. 3 des Patentgesetzes 1970) und einem fachtechnischen Mitglied (§ 74 Abs. 4 des Patentgesetzes 1970) bestehen. Die Senate sind vom Vorsitzenden derart zusammenzusetzen, daß ihnen ein rechtskundiger Beamter der Verwendungsgruppe A und mindestens ein Richter angehören. Der rechtskundige Beamte ist Referent, der Vorsitzende kann nötigenfalls weitere Senatsmitglieder zu Mitreferenten bestellen.
+(2) Der Oberste Patent- und Markensenat verhandelt und entscheidet unter dem Vorsitz des Präsidenten oder, im Fall seiner Verhinderung, des Vizepräsidenten in aus fünf Mitgliedern bestehenden Senaten, die aus dem Vorsitzenden, drei rechtskundigen Mitgliedern (§ 74 Abs. 3 des Patentgesetzes 1970) und einem fachtechnischen Mitglied (§ 74 Abs. 4 des Patentgesetzes 1970) bestehen. Die Senate sind vom Vorsitzenden derart zusammenzusetzen, dass ihnen ein rechtskundiger Bundesbediensteter und mindestens ein Richter angehören. Der Vorsitzende hat ein Senatsmitglied zum Referenten zu bestellen. Der Vorsitzende kann nötigenfalls weitere Senatsmitglieder zu Mitreferenten bestellen.
 (3) Die Bestimmung des § 75 Abs. 2 des Patentgesetzes 1970 findet Anwendung.
-(BGBl. Nr. 226/1965, Art. I Z. 1)
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40024990","since":"2002-01-01"} -->
@@ -755,13 +754,15 @@ Besondere Gebühren
 - 5. hinsichtlich aller übrigen Bestimmungen der Bundesminister für wirtschaftliche Angelegenheiten.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40024997","since":"2001-12-19","amended_by":"BGBl. I Nr. 143/2001"} -->
+<!-- {"label":"§ 81","id":"NOR40059575","since":"2004-12-31","amended_by":"BGBl. I Nr. 149/2004"} -->
 
 § 81. (1) § 18 Abs. 1, 2 und 4, § 40 Abs. 1, §§ 42, 61, 69 Abs. 1, § 70 sowie die Überschrift des IX. Abschnittes in der Fassung des Bundesgesetzes BGBl. Nr. 418/1992 treten mit Beginn des vierten auf die Kundmachung des Bundesgesetzes BGBl. Nr. 418/1992 folgenden Monats in Kraft.
 (2) § 4 Abs. 1 Z 2, §§ 9, 10a, 16 Abs. 2, § 17 Abs. 4, §§ 18 (Anm.: richtig: § 18 Abs. 1), 22 Abs. 3, §§ 26 (Anm.: richtig: § 26 Abs. 1), 28 Abs. 2, §§ 30, 30a, 31 Abs. 3, §§ 32, 33, 33a Abs. 3 und 6, §§ 33b, 33c, 37, 42 (Anm.: richtig: § 42 Abs. 1), 60 Abs. 1, § 62 Abs. 3, §§ 70 (Anm.: richtig: § 70 Abs. 1), 71 und 72 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 773/1992 treten gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
 (3) § 2 Abs. 3, § 4 Abs. 1 Z 9, § 17 Abs. 2 Z 1, § 24 Abs. 1 sowie der VIII. Abschnitt mit Ausnahme des § 69d in der Fassung des Bundesgesetzes BGBl. I Nr. 111/1999 treten rückwirkend mit 1. Jänner 1996 in Kraft.
 (4) § 17 Abs. 2 Z 2, § 18 Abs. 4 sowie der IX. Abschnitt in der Fassung des Bundesgesetzes BGBl. I Nr. 111/1999 treten mit dem Inkrafttreten des Protokolls zum Madrider Abkommen über die internationale Registrierung von Marken für die Republik Österreich, BGBl. III Nr. 32/1999, in Kraft.
 (5) § 6 Abs. 3, § 18 Abs. 1, 2 und 4, § 19 Abs. 2, § 28 Abs. 4, § 40 Abs. 1, §§ 60c, 68 Abs. 2, § 71 Abs. 1 und § 72 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2001 treten mit 1. Jänner 2002 in Kraft.
+(6) § 19, § 20 Abs. 2, § 24 Abs. 3, § 27 Abs. 3, § 28 Abs. 4 und 5, § 35 Abs. 4, § 38 Abs. 2, § 39 Abs. 1, § 41 Abs. 4, § 42 Abs. 1 und 2, § 54 Abs. 2 und 3, §§ 55a, 63, 65, die Überschrift des VII. Abschnittes, §§ 68, 68c, 68f Abs. 4, § 68g Abs. 2, § 69b Abs. 2 Z 1, §§ 77a und 80 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 treten mit Beginn des siebenten auf die Kundmachung des genannten Bundesgesetzes folgenden Monats in Kraft. Zugleich treten §§ 18, 22 Abs. 3 und 4, § 28 Abs. 4, §§ 40, der XI. Abschnitt und § 80 Z 4 in der bisher geltenden Fassung außer Kraft.
+(7) § 39 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 149/2004 tritt mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
