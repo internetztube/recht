@@ -31,6 +31,12 @@ language_status: "official"
 **Anwendung der gesetzlichen Abfertigungsbestimmungen**
 Bei Anwendung der Abfertigungsbestimmungen des § 23a Abs. 1 Angestelltengesetz, BGBl. Nr. 292/1921, und des § 2 Abs. 1 Arbeiter-Abfertigungsgesetz, BGBl. Nr. 107/1979, ist die Inanspruchnahme des Sonderruhegeldes (Art. X) der Inanspruchnahme der vorzeitigen Alterspension bei langer Versicherungsdauer nach dem Allgemeinen Sozialversicherungsgesetz gleichzuhalten.
 
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12099774","since":"1982-11-20"} -->
+
+**ARTIKEL V**
+**(Anm.: aufgehoben durch BGBl. Nr. 544/1982)**
+
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12099775","since":"1981-07-01"} -->
 
