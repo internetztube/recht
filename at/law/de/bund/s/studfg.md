@@ -284,9 +284,10 @@ Studienerfolg an Theologischen Lehranstalten
 <!-- {"label":"§ 22a","id":"NOR12126285","since":"1996-09-01","amended_by":"BGBl. Nr. 377/1996"} -->
 
 Studienerfolg in Fachhochschul-Studiengängen
-§ 22a. Für Fachhochschul-Studiengänge ist der Nachweis des günstigen Studienerfolges zu erbringen:
+§ 22a. (1) Für Fachhochschul-Studiengänge ist der Nachweis des günstigen Studienerfolges wie folgt zu erbringen:
 - 1. im ersten Ausbildungsjahr durch die Aufnahme als Studierender des Fachhochschul-Studienganges;
-- 2. nach jedem Ausbildungsjahr durch die Vorlage von Zeugnissen über Prüfungen und Lehrveranstaltungen im Umfang von mindestens 300 Stunden aus den Pflicht- und Wahlgegenständen des jeweils vorangegangenen Ausbildungsjahres, deren Notendurchschnitt nicht schlechter als 2,5 sein darf.
+- 2. nach jedem Ausbildungsjahr durch die Vorlage von Zeugnissen über Prüfungen und Lehrveranstaltungen im Umfang von mindestens 500 Stunden aus den Pflicht- und Wahlfächern des jeweils vorangegangenen Ausbildungsjahres.
+(2) Ein günstiger Studienerfolg liegt nicht vor, wenn ein vorgeschriebenes Berufspraktikum ohne Erfolg absolviert oder wenn ein Studierender wegen Nichterreichens des Ausbildungszieles vom weiteren Besuch des Fachhochschul-Studienganges ausgeschlossen wurde.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12123984","since":"1992-09-01"} -->
@@ -633,6 +634,7 @@ Erlöschen des Anspruches
 (3) Für Studierende an Universitäten, Kunsthochschulen und Theologischen Lehranstalten gelten als letzter Monat des Wintersemesters der Februar und als letzter Monat des Sommersemesters der Juli. Als letzter Monat eines halben Ausbildungsjahres eines Fachhochschul-Studienganges gilt der Februar. Für Studierende an Akademien und Konservatorien gelten als letzter Monat des Wintersemesters der Jänner und als letzter Monat des Sommersemesters der Juni.
 (4) Bei Studierenden an medizinisch-technischen Akademien erlischt der Anspruch auf Studienbeihilfe mit Ende des Monats, in dem der Studierende gemäß § 17 Abs. 3 MTD-Gesetz vom weiteren Besuch der medizinisch-technischen Akademie ausgeschlossen wurde.
 (5) Bei Studierenden an Hebammenakademien erlischt der Anspruch auf Studienbeihilfe mit Ende des Monats, in dem der Studierende gemäß § 31 Abs. 1 HebG vom weiteren Besuch der Hebammenakademie ausgeschlossen wurde.
+(5) Bei Studierenden an Fachhochschul-Studiengängen erlischt der Anspruch auf Studienbeihilfe mit Ende des Monats, in dem ein vorgeschriebenes Berufspraktikum negativ beurteilt wurde oder in dem der Studierende vom weiteren Besuch des Fachhochschul-Studienganges ausgeschlossen wurde.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12126261","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -906,6 +908,11 @@ Strafbestimmungen
 (5) Ansprüche auf Studienförderungsmaßnahmen, die vor Inkrafttreten dieses Bundesgesetzes geltend gemacht wurden, sind nach den Bestimmungen des Studienförderungsgesetzes 1983 zu beurteilen.
 (6) Das Studienförderungsgesetz 1983 ist mit der Abkürzung StudFG 1983 zu zitieren.
 (7) Für die Beurteilung von Anträgen auf Beihilfen für ein Auslandsstudium ist abweichend von § 1 Abs. 4 die Rechtslage zum Zeitpunkt der Erledigung maßgeblich.
+(8) Auf Studierende, welche das Studium, für das sie Studienbeihilfe beantragen, vor dem Studienjahr 1996/97 aufgenommen haben, oder zur darauf vorbereitenden Studienberechtigungsprüfung vor Beginn des Studienjahres 1996/97 zugelassen worden sind, ist § 6 Z 4 in der bis 31. August 1996 geltenden Fassung weiterhin anzuwenden. Auf Studierende, welche die Voraussetzungen für die Zulassung zum Studium vor Beginn des Studienjahres 1996/97 erlangt haben, ist § 6 Z 4 in der bis 31. August 1996 geltenden Fassung weiterhin hinsichtlich eines Studiums anzuwenden, das im Wintersemester 1996/97 aufgenommen wurde.
+Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 als Voraussetzung für die Gewährung einer Studienbeihilfe, daß der Studierende das Studium, für das Studienbeihilfe beantragt wird, vor Vollendung des 35. Lebensjahres begonnen hat.
+(9) Studienwechsel vor dem Studienjahr 1996/97, die gemäß § 17 in der bis 31. August 1996 geltenden Fassung nicht den Verlust des Anspruches auf Studienbeihilfe bewirkt haben, bewirken auch nach Inkrafttreten dieses Bundesgesetzes keinen Verlust des Anspruches auf Studienbeihilfe.
+(10) Für Studierende, die ein Doktoratsstudium nach Abschluß eines Diplomstudiums vor dem Studienjahr 1996/97 aufgenommen haben, ist § 48 Abs. 1 nicht anzuwenden.
+(11) Studierende an Fachhochschul-Studiengängen können im Studienjahr 1996/97 den Studienerfolg auch nach den Bestimmungen des § 22a in der bis zum 31. August 1996 geltenden Fassung nachweisen.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12125541","since":"1994-09-01","amended_by":"BGBl. Nr. 619/1994"} -->
@@ -935,3 +942,4 @@ Vollziehung
 (5) Der § 3 Abs. 1, der § 5 Abs. 1, der § 6, der § 7 Abs. 1 und 2, der § 8 Abs. 1, 2 und 4, der § 9, der § 10, der § 11, der § 12, der § 14, der § 19 Abs. 6, der § 20 Abs. 1, der § 25a, der § 26 Abs. 1 und 2, der § 27 Abs. 1, der § 28, der § 30 Abs. 3, der § 31 Abs. 1 und 3, der § 32 Abs. 1, 2 und 4, der § 37 Abs. 1 und 3, der § 38, der § 39 Abs. 2 und 8, der § 46 Abs. 1, der § 47 Abs. 1, der § 48, der § 49, der § 50 Abs. 2 und 5, der § 51 Abs. 1 und 3, der § 53 Abs. 1, der § 53a, der § 54, der § 55, der § 56, der § 56a, der § 63, der § 66, der § 67 Abs. 3, der § 68a, der § 75 Abs. 1 und 7, der § 76 Abs. 1 und der § 78 Abs. 2 und 5 in der Fassung des Bundesgesetzes BGBl. Nr. 619/1994 treten mit 1. September 1994 mit der Maßgabe in Kraft, daß die höheren Beträge für die Höchststudienbeihilfen (§ 26 Abs. 1 und 2, § 27 Abs. 1, § 28) erst ab 1. September 1995 zur Berechnung der Studienbeihilfe heranzuziehen sind. Für Studienbeihilfenbezieher, die auf Grund eines Antrages im Sommersemester 1994 auch im Wintersemester 1994/95 Anspruch auf Studienbeihilfe haben, ist die Studienbeihilfe ohne weiteres Ermittlungsverfahren unter Berücksichtigung der erhöhten Bemessungsgrundlagen (§ 31 Abs. 1 und 3) und Absetzbeträge (§ 32 Abs. 1 und 2) für das Wintersemester 1994/95 neu zu berechnen.
 (6) Der § 27 Abs. 1, der § 28, der § 39 Abs. 4, der § 40 Abs. 1, 5, 6 und 7, der § 52 und der § 78 Abs. 6 in der Fassung des Bundesgesetzes BGBl. Nr. 513/1995 treten mit 1. September 1995 in Kraft.
 (7) § 1, § 6, § 8 Abs. 2, § 11 Abs. 1, § 12 Abs. 4, § 16 Abs. 1 und Abs. 2, § 17, § 19 Abs. 9, § 35 Abs. 1 und 2, § 39 Abs. 2 und Abs. 7, § 40 Abs. 1, § 41 Abs. 1, § 47 Abs. 1 und 2, § 48 Abs. 1, § 51 Abs. 1 Z 5, § 52, § 53, § 58 Abs. 1, § 62 Abs. 1, § 63, § 75 Abs. 8 bis 10 und § 77 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. September 1996 in Kraft.
+(8) Der § 22a, der § 50 Abs. 5, der § 75 Abs. 8 und 11 und der § 78 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 377/1996 treten mit 1. September 1996 in Kraft.
