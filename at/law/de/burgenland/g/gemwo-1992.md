@@ -171,27 +171,29 @@ Die Zusammensetzung der Landeswahlbehörde und Bezirkswahlbehörden ist vom Land
 Wenn ungeachtet der ordnungsgemäßen Einberufung eine Wahlbehörde, insbesondere am Wahltag, nicht in beschlußfähiger Anzahl zusammentritt oder während einer Amtshandlung beschlußunfähig wird und deren Dringlichkeit einen Aufschub nicht zuläßt, hat der Wahlleiter die Amtshandlung selbständig durchzuführen. In diesem Falle hat er nach Möglichkeit und unter Berücksichtigung der Stärkeverhältnisse der Parteien Vertrauenspersonen heranzuziehen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40000284","since":"2000-01-14","amended_by":"LGBl. Nr. 1/2000"} -->
+<!-- {"label":"§ 16","id":"LBG40002782","since":"2002-06-24","amended_by":"LGBl. Nr. 64/2002"} -->
 
 **3. Abschnitt**
 **Wahlrecht und Wählbarkeit**
 **§ 16**
 **Wahlberechtigung**
-(1) Zur Wahl des Gemeinderates und zur Wahl des Bürgermeisters sind alle Männer und Frauen wahlberechtigt, die die österreichische Staatsbürgerschaft besitzen oder Angehörige eines anderen Mitgliedsstaates der Europäischen Union sind (sofern die letzteren nach den Bestimmungen des Burgenländischen Wählerevidenz-Gesetzes, LGBl. Nr. 5/1996, in der jeweils geltenden Fassung, in die Gemeinde-Wählerevidenz der Gemeinde eingetragen sind), am Stichtag oder zwischen Stichtag und dem 1. Jänner des Jahres der Wahl das 18. Lebensjahr vollendet haben, vom Wahlrecht nicht ausgeschlossen sind und in der Gemeinde ihren Wohnsitz (§ 17) haben.
+(1) Zur Wahl des Gemeinderates und zur Wahl des Bürgermeisters sind alle Männer und Frauen wahlberechtigt, die die österreichische Staatsbürgerschaft besitzen oder Angehörige eines anderen Mitgliedsstaates der Europäischen Union sind, am Stichtag der Wahl das 16. Lebensjahr vollendet haben, vom Wahlrecht nicht ausgeschlossen sind und in der Gemeinde ihren Wohnsitz (§ 17) haben. Für Angehörige eines Mitgliedsstaates der Europäischen Union gilt die Wahlberechtigung nur, sofern sie nach den Bestimmungen des Burgenländischen Wählerevidenz-Gesetzes, LGBl. Nr. 5/1996, in der jeweils geltenden Fassung, in die Gemeinde-Wählerevidenz eingetragen sind.
 (2) Ob die Voraussetzungen der österreichischen Staatsbürgerschaft, der Eintragung von Angehörigen eines anderen Mitgliedsstaates der Europäischen Union in die Gemeinde-Wählerevidenz, des Nichtausschlusses vom Wahlrecht und des Wohnsitzes vorliegen, ist nach dem Stichtag (§ 3) zu beurteilen. Für die Eintragung von Angehörigen eines anderen Mitgliedsstaates der Europäischen Union in die Gemeinde-Wählerevidenz ist die im vorangegangenen Satz genannte Voraussetzung für den Stichtag dann erfüllt, wenn sie spätestens am Stichtag einen Antrag gemäß § 3 Abs. 1 zweiter Satz des Burgenländischen Wählerevidenz-Gesetzes eingebracht haben.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG12006552","since":"1997-07-30","amended_by":"LGBl. Nr. 49/1997"} -->
+<!-- {"label":"§ 17","id":"LBG40002783","since":"2002-06-24","amended_by":"LGBl. Nr. 64/2002"} -->
 
 **§ 17**
-**Wohnsitz**
-**(Verfassungsbestimmung)**
+**Wohnsitz (Verfassungsbestimmung)**
 (1) Der Wohnsitz einer Person im Sinne dieses Gesetzes ist jedenfalls an dem Ort begründet, an dem sie ihren Hauptwohnsitz hat.
 (2) Ein Wohnsitz im Sinne dieses Gesetzes ist auch an dem Ort begründet, an dem sich die Person in der erweislichen oder aus den Umständen hervorgehenden Absicht niedergelassen hat, diesen zu einem Mittelpunkt ihrer wirtschaftlichen, beruflichen, familiären oder gesellschaftlichen Lebensverhältnisse zu machen, wobei zumindest zwei dieser Kriterien erfüllt sein müssen. Dabei genügt es, daß der Ort nur bis auf weiteres zu diesem Mittelpunkt frei gewählt worden ist.
-(3) Ein Wohnsitz gilt jedenfalls dann nicht als begründet, wenn der Aufenthalt
-- 1. bloß der Erholung oder Wiederherstellung der Gesundheit dient,
-- 2. lediglich zu Urlaubszwecken gewählt wurde oder
-- 3. aus anderen Gründen offensichtlich nur vorübergehend ist.
+(3) Ein Wohnsitz gilt jedenfalls dann nicht als begründet, wenn
+- 1. der Aufenthalt
+  - a) bloß der Erholung oder Wiederherstellung der Gesundheit dient,
+  - b) lediglich zu Urlaubszwecken gewählt wurde oder
+  - c) aus anderen Gründen offensichtlich nur vorübergehend ist;
+oder
+- 2. die Person in der Gemeinde nach melderechtlichen Vorschriften nicht gemeldet ist.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG12004398","since":"1992-07-01"} -->
@@ -201,11 +203,11 @@ Wenn ungeachtet der ordnungsgemäßen Einberufung eine Wahlbehörde, insbesonder
 Vom Wahlrecht zum Gemeinderat und zum Bürgermeister ist ausgeschlossen, wer vom Wahlrecht in den Burgenländischen Landtag ausgeschlossen ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG12005919","since":"1992-07-01","amended_by":"LGBl. Nr. 9/1996"} -->
+<!-- {"label":"§ 19","id":"LBG40002784","since":"2002-06-24","amended_by":"LGBl. Nr. 64/2002"} -->
 
 **§ 19**
 **Wählbarkeit**
-(1) In den Gemeinderat wählbar sind alle gemäß § 16 wahlberechtigten Männer und Frauen, die am Stichtag (§ 3) oder zwischen Stichtag und dem 1. Jänner des Jahres der Wahl das 19. Lebensjahr vollendet haben.
+(1) In den Gemeinderat wählbar sind alle gemäß § 16 wahlberechtigten Männer und Frauen, die am Stichtag (§ 3) das 18. Lebensjahr vollendet haben.
 (2) Bewerber für die Wahl zum Gemeinderat, die die österreichische Staatsbürgerschaft nicht besitzen und Angehörige eines anderen Mitgliedsstaates der Europäischen Union sind, haben im Zuge der Einbringung der Wahlvorschläge (§ 31) schriftlich zu erklären, daß sie in ihrem Herkunftsmitgliedsstaat ihre Wählbarkeit bei Kommunalwahlen nicht verloren haben. Hegt die Gemeindewahlbehörde Zweifel am Inhalt einer solchen Erklärung, so kann sie den betreffenden Bewerber auffordern, eine Bescheinigung der zuständigen Verwaltungsbehörde seines Herkunftsmitgliedsstaates vorzulegen, in der bestätigt wird, daß er in diesem Mitgliedsstaat seine Wählbarkeit bei Kommunalwahlen nicht verloren hat oder daß dieser Behörde ein solcher Verlust nicht bekannt ist.
 (3) Zum Bürgermeister wählbar sind alle nach Abs. 1 wählbaren Männer und Frauen, die die österreichische Staatsbürgerschaft besitzen.
 
