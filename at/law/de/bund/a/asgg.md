@@ -20,20 +20,20 @@ language_status: "official"
 § 1. Dieses Bundesgesetz ist auf Arbeitsrechtssachen nach § 50 und Sozialrechtssachen nach § 65 anzuwenden, soweit nichts anderes angeordnet ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12011262","since":"1987-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12014408","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
 § 2. (1) Zur Entscheidung über Arbeits- und Sozialrechtssachen sind die ordentlichen Gerichte berufen; soweit nichts anderes angeordnet ist, sind die für die Gerichtsbarkeit in bürgerlichen Rechtssachen geltenden Vorschriften anzuwenden.
 (2) In Wien wird ein Gerichtshof erster Instanz errichtet, der die Bezeichnung „Arbeits- und Sozialgericht Wien“ führt.
 (3) Der Sprengel des Arbeits- und Sozialgerichts Wien umfaßt das Gebiet des Sprengels des Landesgerichts für Zivilrechtssachen Wien.
-(4) Soweit nichts anderes angeordnet ist, sind die Vorschriften für die Landes- und Kreisgerichte auch auf das Arbeits- und Sozialgericht Wien anzuwenden.
+(4) Soweit nichts anderes angeordnet ist, sind die Vorschriften für die Landesgerichte auch auf das Arbeits- und Sozialgericht Wien anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12011263","since":"1987-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR12014409","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
 **ZWEITES HAUPTSTÜCK**
 **I. Abschnitt – Zuständigkeit**
 **1. Sachliche Zuständigkeit**
-§ 3. In erster Instanz sind die Landes- und Kreisgerichte, für den Sprengel des Landesgerichts für Zivilrechtssachen Wien das Arbeits- und Sozialgericht Wien zur Entscheidung in Arbeits- und Sozialrechtssachen zuständig.
+§ 3. In erster Instanz sind die Landesgerichte, für den Sprengel des Landesgerichts für Zivilrechtssachen Wien das Arbeits- und Sozialgericht Wien zur Entscheidung in Arbeits- und Sozialrechtssachen zuständig.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12011264","since":"1987-01-01"} -->
@@ -83,11 +83,11 @@ language_status: "official"
 (2) Unter diesen Voraussetzungen kann bei dem im Abs. 1 bezeichneten Gericht auch ein anderer zivilrechtlicher Anspruch zwischen einem Arbeitgeber und einem Arbeitnehmer, zwischen einem Arbeitgeber und einem Dritten oder einem Arbeitnehmer und einem Dritten eingeklagt werden, sofern für die Geltendmachung dieses Anspruchs nicht eine ausschließliche Zuständigkeit eines anderen Gerichts gegeben ist, die auch durch eine Parteienvereinbarung nicht geändert werden könnte.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12011269","since":"1987-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR12014757","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
 4. Zuständigkeits- und Schiedsgerichtsvereinbarungen
 § 9. (1) In Arbeits- und Sozialrechtssachen kann durch Parteienvereinbarung die sachliche Zuständigkeit nicht, die örtliche Zuständigkeit nur für einen bestimmten einzelnen Rechtsstreit der im § 50 Abs. 1 Z 1 bis 3 genannten Art sowie für besondere Feststellungsverfahren nach § 54 Abs. 1 geändert werden.
-(2) Eine Vereinbarung der Parteien, wonach ein Rechtsstreit durch einen oder mehrere Schiedsrichter entschieden werden soll, ist in Arbeitsrechtssachen nach § 50 Abs. 2 und in Sozialrechtssachen unwirksam; in Arbeitsrechtssachen nach § 50 Abs. 1 ist eine solche Vereinbarung nur für bereits entstandene Streitigkeiten wirksam; zur Aufhebung von Schiedssprüchen ist das zuständige Landes(Kreis)gericht als Arbeits- und Sozialgericht (§ 36) berufen.
+(2) Eine Vereinbarung der Parteien, wonach ein Rechtsstreit durch einen oder mehrere Schiedsrichter entschieden werden soll, ist in Arbeitsrechtssachen nach § 50 Abs. 2 und in Sozialrechtssachen unwirksam; in Arbeitsrechtssachen nach § 50 Abs. 1 ist eine solche Vereinbarung nur für bereits entstandene Streitigkeiten wirksam; zur Aufhebung von Schiedssprüchen ist das zuständige Landesgericht als Arbeits- und Sozialgericht (§ 36) berufen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12011270","since":"1987-01-01"} -->
@@ -160,19 +160,19 @@ Amtsdauer der fachkundigen Laienrichter
 (2) Diese Mitteilung hat von dem während der folgenden Amtsdauer zu erwartenden Anfall und der Geschäftsverteilung auszugehen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12011279","since":"1987-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR12014410","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
-Aktives Wahlrecht
-§ 19. (1) Die gesetzlichen beruflichen Vertretungen (§§ 20 und 21 Abs. 1 bis 3) sowie die Zentralausschüsse nach dem Bundes-Personalvertretungsgesetz, BGBl. Nr. 133/1967, und die landesgesetzlich eingerichteten Personalvertretungen der Landesbediensteten in den Ländern und der Gemeinde(Magistrats)bediensteten in denjenigen Gemeinden, in denen ein Landes- oder Kreisgericht seinen Sitz hat oder regelmäßig einen Gerichtstag abhält, haben die fachkundigen Laienrichter durch die vorgesehenen Wahlkörper zu wählen.
-(2) Die Wahlkörper der gesetzlichen beruflichen Vertretungen auf Bundesebene sind zur Wahl der fachkundigen Laienrichter für die Oberlandesgerichte und den Obersten Gerichtshof, diejenigen auf Landesebene zur Wahl der fachkundigen Laienrichter für die jeweiligen Landes- und Kreisgerichte berufen.
-(3) Soweit Wahlkörper von gesetzlichen beruflichen Vertretungen auf Landesebene nicht vorgesehen sind, sind die Wahlkörper auf Bundesebene auch zur Wahl der fachkundigen Laienrichter für die Landes- und Kreisgerichte berufen.
+**Aktives Wahlrecht**
+§ 19. (1) Die gesetzlichen beruflichen Vertretungen (§§ 20 und 21 Abs. 1 bis 3) sowie die Zentralausschüsse nach dem Bundes-Personalvertretungsgesetz, BGBl. Nr. 133/1967, und die landesgesetzlich eingerichteten Personalvertretungen der Landesbediensteten in den Ländern und der Gemeinde(Magistrats)bediensteten in denjenigen Gemeinden, in denen ein Landesgericht seinen Sitz hat oder regelmäßig einen Gerichtstag abhält, haben die fachkundigen Laienrichter durch die vorgesehenen Wahlkörper zu wählen.
+(2) Die Wahlkörper der gesetzlichen beruflichen Vertretungen auf Bundesebene sind zur Wahl der fachkundigen Laienrichter für die Oberlandesgerichte und den Obersten Gerichtshof, diejenigen auf Landesebene zur Wahl der fachkundigen Laienrichter für die jeweiligen Landesgerichte berufen.
+(3) Soweit Wahlkörper von gesetzlichen beruflichen Vertretungen auf Landesebene nicht vorgesehen sind, sind die Wahlkörper auf Bundesebene auch zur Wahl der fachkundigen Laienrichter für die Landesgerichte berufen.
 (4) Es sind zur Wahl der fachkundigen Laienrichter für den Obersten Gerichtshof sowie für diejenigen Gerichtshöfe erster und zweiter Instanz, die für das betreffende Land zuständig sind, berufen:
 - 1. in Tirol die Sektionsversammlungen der Sektion Dienstgeber und der Sektion Dienstnehmer in der Landwirtschaftskammer;
 - 2. in Vorarlberg die Sektionsversammlungen der Landwirte und der land- und fortswirtschaftlichen Dienstnehmer in der Landwirtschaftskammer;
 - 3. in den übrigen Ländern die Vollversammlung der jeweiligen Landwirtschaftskammer;
 - 4. in Niederösterreich, Oberösterreich, Salzburg, Kärnten und Steiermark die Vollversammlung der jeweiligen Landarbeiterkammer;
 - 5. im Burgenland und in Wien die Vollversammlung der jeweiligen Kammer für Arbeiter und Angestellte.
-(5) Die Zentralausschüsse nach dem Bundes-Personalvertretungsgesetz sind - mit Ausnahme der Zentralausschüsse der Landeslehrer - zur Wahl der fachkundigen Laienrichter für sämtliche Gerichtshöfe berufen, die Zentralausschüsse der Landeslehrer nach dem Bundes-Personalvertretungsgesetz sowie die landesgesetzlich eingerichteten Personalvertretungen der Landesbediensteten in den Ländern und der Gemeinde(Magistrats)bediensteten in denjenigen Gemeinden, in denen ein Landes- oder Kreisgericht seinen Sitz hat oder regelmäßig einen Gerichtstag abhält, für den Obersten Gerichtshof und diejenigen Gerichtshöfe erster und zweiter Instanz, die für das betreffende Land zuständig sind.
+(5) Die Zentralausschüsse nach dem Bundes-Personalvertretungsgesetz sind - mit Ausnahme der Zentralausschüsse der Landeslehrer - zur Wahl der fachkundigen Laienrichter für sämtliche Gerichtshöfe berufen, die Zentralausschüsse der Landeslehrer nach dem Bundes-Personalvertretungsgesetz sowie die landesgesetzlich eingerichteten Personalvertretungen der Landesbediensteten in den Ländern und der Gemeinde(Magistrats)bediensteten in denjenigen Gemeinden, in denen ein Landesgericht seinen Sitz hat oder regelmäßig einen Gerichtstag abhält, für den Obersten Gerichtshof und diejenigen Gerichtshöfe erster und zweiter Instanz, die für das betreffende Land zuständig sind.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12011280","since":"1987-01-01"} -->
@@ -204,7 +204,7 @@ Wahlkörper der Arbeitgeber
 - 3. in den übrigen Ländern die Vollversammlung der jeweiligen Landwirtschaftskammer.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12011281","since":"1987-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR12014411","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
 Wahlkörper der Arbeitnehmer
 § 21. (1) Wahlkörper der Arbeitnehmer auf Bundesebene für die in der Anlage 1 genannten Berufsgruppen 5 bis 7 ist die Hauptversammlung des Österreichischen Arbeiterkammertags.
@@ -214,7 +214,7 @@ Wahlkörper der Arbeitnehmer
 - 2. in Tirol die Sektionsversammlung der Sektion Dienstnehmer in der Landwirtschaftskammer,
 - 3. in Vorarlberg die Sektionsversammlung der land- und forstwirtschaftlichen Dienstnehmer in der Landwirtschaftskammer,
 - 4. in den übrigen Ländern die Vollversammlung der jeweiligen Landarbeiterkammer.
-(4) Wahlkörper für die Arbeitnehmer der Berufsgruppe 9 sind für die im § 19 Abs. 5 genannten Bereiche die Zentralausschüsse nach dem Bundes-Personalvertretungsgesetz sowie die landesgesetzlich eingerichteten Personalvertretungen der Landesbediensteten in den Ländern und der Gemeinde(Magistrats)bediensteten in denjenigen Gemeinden, in denen ein Landes- oder Kreisgericht seinen Sitz hat oder regelmäßig einen Gerichtstag abhält.
+(4) Wahlkörper für die Arbeitnehmer der Berufsgruppe 9 sind für die im § 19 Abs. 5 genannten Bereiche die Zentralausschüsse nach dem Bundes-Personalvertretungsgesetz sowie die landesgesetzlich eingerichteten Personalvertretungen der Landesbediensteten in den Ländern und der Gemeinde(Magistrats)bediensteten in denjenigen Gemeinden, in denen ein Landesgericht seinen Sitz hat oder regelmäßig einen Gerichtstag abhält.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12011282","since":"1987-01-01"} -->
@@ -241,11 +241,10 @@ Passives Wahlrecht
 - 4. die Voraussetzungen für das Wahlrecht zum Nationalrat erfüllen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12011285","since":"1987-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR12014412","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
-Entsendung von fachkundigen Laienrichtern durch Gebietskörperschaften
-als Arbeitgeber
-§ 25. (1) Der Bund, die Länder und diejenigen Gemeinden, in denen ein Landes- oder Kreisgericht seinen Sitz hat, haben die fachkundigen Laienrichter für die Berufsgruppe 4 zu entsenden; für den Bund obliegt diese Entsendung dem Bundeskanzler.
+**Entsendung von fachkundigen Laienrichtern durch Gebietskörperschaften als Arbeitgeber**
+§ 25. (1) Der Bund, die Länder und diejenigen Gemeinden, in denen ein Landesgericht seinen Sitz hat, haben die fachkundigen Laienrichter für die Berufsgruppe 4 zu entsenden; für den Bund obliegt diese Entsendung dem Bundeskanzler.
 (2) Der § 24 Z 1, 2 und 4 gilt sinngemäß; außerdem darf nur eine solche Person als fachkundiger Laienrichter entsandt werden, die in einem aufrechten Dienstverhältnis zur entsendenden Gebietskörperschaft steht.
 
 ## § 26
@@ -345,30 +344,30 @@ Listen der fachkundigen Laienrichter - Einsichtsrecht
 § 34. Fachkundige Laienrichter können auch deshalb abgelehnt werden, weil sie im Zeitpunkt ihrer Wahl (Entsendung) oder danach vom passiven Wahlrecht nach § 24 Abs. 1 Z 2 bis 4 ausgeschlossen waren (die diesbezüglichen Entsendungsvoraussetzungen nach § 25 Abs. 2 nicht erfüllt haben) oder weil Umstände vorliegen, mit denen das Amt eines fachkundigen Laienrichters unvereinbar ist.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12011295","since":"1987-01-01"} -->
+<!-- {"label":"§ 35","id":"NOR12014758","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
 IV. Abschnitt - Gerichtstage, Orte der Berufungsverhandlungen
 § 35. (1) Der Bundesminister für Justiz hat die Abhaltung regelmäßiger Gerichtstage in Arbeits- und Sozialrechtssachen am Sitz eines Bezirksgerichts durch Verordnung anzuordnen, wenn
-- 1. für die Personen, die sich im Sprengel dieses oder eines benachbarten Bezirksgerichts aufhalten, das Erscheinen vor dem Landes(Kreis)gericht mit Schwierigkeiten verbunden wäre und
+- 1. für die Personen, die sich im Sprengel dieses oder eines benachbarten Bezirksgerichts aufhalten, das Erscheinen vor dem Landesgericht mit Schwierigkeiten verbunden wäre und
 - 2. der aus dem Bezirksgerichtssprengel sowie allenfalls aus seinen benachbarten Bezirksgerichtssprengeln zu erwartende Geschäftsanfall es für zweckmäßig erscheinen läßt.
 (2) Die Bezirksgerichtssprengel, auf die sich die Gerichtstage erstrecken (Gerichtstagsbereich), die Anzahl der Gerichtstage und die Wochentage, an denen diese abzuhalten sind, sind unter Bedachtnahme auf den jeweiligen Bedarf festzusetzen.
 (3) Vor Erlassung der Verordnung ist den in den §§ 20, 21 Abs. 1 bis 3 genannten gesetzlichen beruflichen Vertretungen Gelegenheit zur Stellungnahme zu geben.
-(4) Die genaue Zeit, während der die regelmäßigen Gerichtstage abzuhalten sind, ist vom Präsidenten des Oberlandesgerichts zu bestimmen; sie ist vor Ablauf jeden Jahres für das nächstfolgende Jahr durch Anschläge an den Gerichtstafeln des Landes(Kreis)gerichts und derjenigen Bezirksgerichte, deren Sprengel im Gerichtstagsbereich liegen, zu verlautbaren und außerdem in allen Gemeinden dieser Bezirksgerichtssprengel in ortsüblicher Weise kundzumachen.
+(4) Die genaue Zeit, während der die regelmäßigen Gerichtstage abzuhalten sind, ist vom Präsidenten des Oberlandesgerichts zu bestimmen; sie ist vor Ablauf jeden Jahres für das nächstfolgende Jahr durch Anschläge an den Gerichtstafeln des Landesgerichts und derjenigen Bezirksgerichte, deren Sprengel im Gerichtstagsbereich liegen, zu verlautbaren und außerdem in allen Gemeinden dieser Bezirksgerichtssprengel in ortsüblicher Weise kundzumachen.
 (5) Im Fall eines vorübergehenden zusätzlichen Bedarfs kann der Bundesminister für Justiz für diesen Zeitraum die Abhaltung außerordentlicher Gerichtstage am Sitz eines Bezirksgerichts durch Verordnung anordnen. Die Abs. 1, 2 und 4 sind sinngemäß anzuwenden.
 (6) Die angeordneten Gerichtstage sind von denjenigen Vorsitzenden oder Senaten durchzuführen, die mit Arbeits- und Sozialrechtssachen betraut sind.
 (7) Liegt der für die örtliche Zuständigkeit maßgebende Ort in einem Gerichtstagsbereich, so ist die Rechtsstreitigkeit ausschließlich im Rahmen angeordneter Gerichtstage zu verhandeln. Kommen mehr Orte für die örtliche Zuständigkeit in Betracht und liegen diese in verschiedenen Gerichtstagsbereichen oder einzelne in Bezirksgerichtssprengeln, für die keine Gerichtstage angeordnet sind, so richtet sich der Verhandlungsort nach der vom Kläger in der Klage getroffenen Wahl; hat er eine solche nicht getroffen, so ist für den Verhandlungsort jener Ort maßgebend, der von den gegebenen in der Reihenfolge der §§ 4 bis 6 oder 7 an erster Stelle steht. Die Bestimmungen dieses Absatzes sind nicht anzuwenden, wenn die Parteien Gegenteiliges beantragen.
-(8) Auch beim Bezirksgericht des maßgebenden Gerichtstagsorts können Schriftsätze angebracht oder Anträge zu Protokoll erklärt werden. Diese sind unverzüglich an das zuständige Landes(Kreis)gericht als Arbeits- und Sozialgericht weiterzuleiten.
+(8) Auch beim Bezirksgericht des maßgebenden Gerichtstagsorts können Schriftsätze angebracht oder Anträge zu Protokoll erklärt werden. Diese sind unverzüglich an das zuständige Landesgericht als Arbeits- und Sozialgericht weiterzuleiten.
 (9) Befinden sich die Sitze des Gerichtshofs erster Instanz und des Berufungsgerichts nicht am selben Ort, so sind, sofern die Parteien nicht übereinstimmend Gegenteiliges beantragen, die Berufungsverhandlungen am Sitz des Gerichtshofs erster Instanz durchzuführen, wenn dadurch weder das Verfahren verzögert noch der Kostenaufwand erhöht wird.
 (10) Eine Verletzung der Abs. 7 und 9 kann durch ein Rechtsmittel nicht geltend gemacht werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12011296","since":"1987-01-01"} -->
+<!-- {"label":"§ 36","id":"NOR12014413","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
-DRITTES HAUPTSTÜCK
-Besondere Verfahrensbestimmungen
-I. Abschnitt - Allgemeines
-Bezeichnung
-§ 36. In Ausübung der Gerichtsbarkeit in Arbeits- und Sozialrechtssachen haben die Landes- und Kreisgerichte ihrer Bezeichnung den Zusatz „als Arbeits- und Sozialgericht'', die Oberlandesgerichte und der Oberste Gerichtshof den Zusatz „in Arbeits- und Sozialrechtssachen'' beizufügen. Das gilt nicht für das Arbeits- und Sozialgericht Wien.
+**DRITTES HAUPTSTÜCK**
+**Besondere Verfahrensbestimmungen**
+**I. Abschnitt – Allgemeines**
+**Bezeichnung**
+§ 36. In Ausübung der Gerichtsbarkeit in Arbeits- und Sozialrechtssachen haben die Landesgerichte ihrer Bezeichnung den Zusatz „als Arbeits- und Sozialgericht“, die Oberlandesgerichte und der Oberste Gerichtshof den Zusatz „in Arbeits- und Sozialrechtssachen“ beizufügen. Das gilt nicht für das Arbeits- und Sozialgericht Wien.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12011297","since":"1987-01-01"} -->
@@ -379,23 +378,23 @@ Unrichtige Gerichtsbesetzung
 (3) Wird die Richtigkeit der Gerichtsbesetzung bezweifelt, so hat das Gericht, sofern nicht nach Abs. 1 eine Heilung eingetreten ist, mit Beschluß auszusprechen, in welcher Gerichtsbesetzung das Verfahren fortzuführen ist. Gleichzeitig mit der Verkündung dieses Beschlusses kann der Senat anordnen, daß sogleich in der Hauptsache verhandelt wird; der § 261 Abs. 2 zweiter und dritter Satz sowie Abs. 3 ZPO ist sinngemäß anzuwenden. Ändert sich nach dem Beschluß die Gerichtsbesetzung, so ist § 412 Abs. 2 ZPO anzuwenden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12011298","since":"1987-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR12014759","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
 Wahrnehmung von Unzuständigkeiten
 § 38. (1) Soweit im folgenden nichts anderes bestimmt ist, haben die Gerichte ihre sachliche und örtliche Unzuständigkeit in jeder Lage des Verfahrens von Amts wegen wahrzunehmen. Die Unzuständigkeit wird jedoch nach § 104 Abs. 3 JN - gegebenenfalls im Zusammenhalt mit § 40 Abs. 3 - geheilt.
 (2) Ist für eine Rechtsstreitigkeit anstelle des angerufenen Gerichts ein anderes Gericht als Arbeits- und Sozialgericht zuständig, so hat sie das angerufene Gericht, sofern seine Unzuständigkeit nicht geheilt ist, nach Anhörung des Klägers an das nicht offenbar unzuständige Gericht von Amts wegen zu überweisen.
 (3) Eine Änderung der Zuständigkeit nach § 7 Abs. 3 ist nur zu beachten, wenn der Versicherte sie unverzüglich, spätestens jedoch am Beginn der nächsten Tagsatzung zur mündlichen Streitverhandlung, geltend macht. In diesem Fall ist die Rechtsstreitigkeit an das nunmehr zuständige Gericht zu überweisen.
 (4) Das Gericht, an das die Rechtsstreitigkeit überwiesen worden ist, ist an den rechtskräftigen Ausspruch über die sachliche Zuständigkeit gebunden; seine örtliche Unzuständigkeit darf es nicht mit der Begründung aussprechen, daß doch das überweisende Gericht zuständig ist.
-(5) Erklären sich in einer Sozialrechtssache (§ 65) mehrere Landes(Kreis)gerichte als Arbeits- und Sozialgerichte für zuständig, so hat dasjenige den Vorrang, bei dem die Rechtssache als erstem anhängig gemacht worden ist.
+(5) Erklären sich in einer Sozialrechtssache (§ 65) mehrere Landesgerichte als Arbeits- und Sozialgerichte für zuständig, so hat dasjenige den Vorrang, bei dem die Rechtssache als erstem anhängig gemacht worden ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12011299","since":"1987-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR12014760","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
 Verfahrensbesonderheiten
 § 39. (1) Das Verfahren ist besonders rasch durchzuführen; Ladungen und Entscheidungen sind unverzüglich auszufertigen. Der § 439 ZPO ist anzuwenden.
 (2) Ist eine Partei nicht Versicherungsträger und wird sie auch nicht durch eine qualifizierte Person (§ 40 Abs. 1) vertreten, so sind darüber hinaus anzuwenden:
 - 1. die Bestimmungen über die richterliche Anleitungs- und Belehrungspflicht (§§ 432, 435 ZPO); hiebei hat der Vorsitzende die Parteien über die bei derartigen Arbeits- und Sozialrechtssachen in Betracht kommenden besonderen Vorbringen und Beweisanbietungen zu belehren, die zur zweckentsprechenden Rechtsverfolgung (Rechtsverteidigung) dienen können, und sie zur Vornahme der sich anbietenden derartigen Prozeßhandlungen anzuleiten;
-- 2. die Bestimmungen über die Möglichkeit des Anbringens zu Protokoll (§§ 434, 520 ZPO); liegt der Wohnsitz, der Aufenthalts- oder der Beschäftigungsort der Partei außerhalb des Bezirksgerichtssprengels (des Ortes), in dem das für das Verfahren zuständige Landes(Kreis)gericht seinen Sitz hat, so können die Anbringen auch beim Bezirksgericht des Wohnsitzes, des Aufenthalts- oder des Beschäftigungsorts der Partei zu Protokoll gegeben werden; das Bezirksgericht hat das Protokoll unverzüglich an das zuständige Landes(Kreis)gericht als Arbeits- und Sozialgericht weiterzuleiten;
+- 2. die Bestimmungen über die Möglichkeit des Anbringens zu Protokoll (§§ 434, 520 ZPO); liegt der Wohnsitz, der Aufenthalts- oder der Beschäftigungsort der Partei außerhalb des Bezirksgerichtssprengels (des Ortes), in dem das für das Verfahren zuständige Landesgericht seinen Sitz hat, so können die Anbringen auch beim Bezirksgericht des Wohnsitzes, des Aufenthalts- oder des Beschäftigungsorts der Partei zu Protokoll gegeben werden; das Bezirksgericht hat das Protokoll unverzüglich an das zuständige Landesgericht als Arbeits-und Sozialgericht weiterzuleiten;
 - 3. die Bestimmungen über die Ladung des Klägers beziehungsweise des Beklagten (§§ 437, 438 ZPO).
 (3) Vor den Gerichten erster Instanz müssen sich die Parteien nicht vertreten lassen.
 (4) Die Bestimmungen über die Gerichtsferien (§§ 222 bis 225 ZPO) sind nicht anzuwenden.
@@ -438,11 +437,11 @@ Sachverständigengebühren
 - 2. in Sozialrechtssachen in keinem Fall zuzustellen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12011303","since":"1987-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR12014761","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
-Kollektivrechtliche Normen
+**Kollektivrechtliche Normen**
 § 43. (1) Die Behörde, bei der Kollektivverträge, Mindestlohntarife, zur Satzung erklärte Kollektivverträge und Festsetzungen von Lehrlingsentschädigungen zu hinterlegen sind, hat von diesen, soweit sie nach Inkrafttreten dieses Bundesgesetzes hinterlegt worden sind, nach der Kundmachung allen für Arbeits- und Sozialrechtssachen zuständigen Gerichtshöfen Ausfertigungen zu übermitteln.
-(2) Die Landes(Kreis)gerichte haben als Arbeits- und Sozialgerichte jedermann in die ihnen übermittelten kollektivrechtlichen Normen Einsicht zu gewähren.
+(2) Die Landesgerichte haben als Arbeits- und Sozialgerichte jedermann in die ihnen übermittelten kollektivrechtlichen Normen Einsicht zu gewähren.
 (3) Der Inhalt kollektivrechtlicher Normen ist von Amts wegen zu ermitteln, wenn sich eine Partei auf sie beruft; dies gilt auch für das Rechtsmittelverfahren.
 
 ## § 44
@@ -577,7 +576,7 @@ Mahnverfahren
 (4) Im übrigen sind die Bestimmungen über den Kostenersatz (§§ 40 bis 55 und 528 Abs. 2 Z 3 ZPO) sinngemäß anzuwenden.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12011319","since":"1987-01-01"} -->
+<!-- {"label":"§ 59","id":"NOR12014414","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
 2. Unterabschnitt - Verfahren erster Instanz
 Verfahrensvereinfachungen
@@ -588,7 +587,7 @@ Verfahrensvereinfachungen
 - 4. die Versäumungsurteile und die Widersprüche gegen diese (§§ 442, 442a ZPO);
 - 5. die Belehrung über den Vertretungszwang in Rechsmittelverfahren (§ 447 ZPO) mit der Maßgabe, daß sich die Parteien im Verfahren vor der zweiten Instanz außer eines Rechtsanwaltes auch einer anderen qualifizierten Person bedienen können und
 - 6. die Besitzstörungsklagen (§§ 454 bis 459 ZPO).
-(2) Bezirksgerichte, in deren Sprengel ein Landes- oder Kreisgericht seinen Sitz hat oder für deren Sprengel es als Arbeits- und Sozialgericht Gerichtstage abhält, haben nur nach Belehrung der Partei über diesen Umstand und auf Grund eines dennoch von ihr gestellten Antrags Ladungen zum Vergleichsversuch vorzunehmen.
+(2) Bezirksgerichte, in deren Sprengel ein Landesgericht seinen Sitz hat oder für deren Sprengel es als Arbeits- und Sozialgericht Gerichtstage abhält, haben nur nach Belehrung der Partei über diesen Umstand und auf Grund eines dennoch von ihr gestellten Antrags Ladungen zum Vergleichsversuch vorzunehmen.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12011320","since":"1987-01-01"} -->
@@ -861,13 +860,12 @@ Leistungsanspruch des Versicherten auf Grund eines Berufungsurteils
 (6) Auf Zeiten des Bezuges einer vom Berufungsgericht zugesprochenen Leistung (Abs. 1 und 2) ist § 234 Abs. 1 Z 2 lit. a oder b oder Z 5 ASVG (§ 121 Z 6 lit. a oder b GSVG, § 112 Z 4 lit. a oder b BSVG) sinngemäß anzuwenden.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12011352","since":"1987-01-01"} -->
+<!-- {"label":"§ 92","id":"NOR12014415","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
-VIERTES HAUPTSTÜCK
-Ergänzende Bestimmungen
-Rechtsbelehrungen, Amtsbestätigungen, Verein-
-barungen
-§ 92. (1) In erster Instanz sind die Landes- und Kreisgerichte als Arbeits- und Sozialgerichte beziehungsweise das Arbeits- und Sozialgericht Wien (§§ 2 und 3) auch dazu berufen, außerhalb von Rechtsstreitigkeiten nach besonderen gesetzlichen Vorschriften vorgesehene Rechtsbelehrungen zu erteilen, Amtsbestätigungen auszustellen und Vereinbarungen zu protokollieren; jedes der genannten Gerichte ist hiefür örtlich zuständig.
+**VIERTES HAUPTSTÜCK**
+**Ergänzende Bestimmungen**
+**Rechtsbelehrungen, Amtsbestätigungen, Vereinbarungen**
+§ 92. (1) In erster Instanz sind die Landesgerichte als Arbeits- und Sozialgerichte beziehungsweise das Arbeits- und Sozialgericht Wien (§§ 2 und 3) auch dazu berufen, außerhalb von Rechtsstreitigkeiten nach besonderen gesetzlichen Vorschriften vorgesehene Rechtsbelehrungen zu erteilen, Amtsbestätigungen auszustellen und Vereinbarungen zu protokollieren; jedes der genannten Gerichte ist hiefür örtlich zuständig.
 (2) In Angelegenheiten nach Abs. 1 gelten die allgemeinen Bestimmungen über das Verfahren außer Streitsachen; deren Durchführung obliegt dem Vorsitzenden.
 (3) In Angelegenheiten nach Abs. 1 sind die Schriften und Amtshandlungen von den Gerichts-, Justizverwaltungs- und Stempelgebühren befreit.
 
@@ -933,26 +931,27 @@ Inkrafttreten
 § 100. Soweit in anderen Rechtsvorschriften auf die Arbeitsgerichte, die Schiedsgerichte der Sozialversicherung, auf Bestimmungen des Arbeitsgerichtsgesetzes oder auf die das Leistungsstreitverfahren erster und zweiter Instanz betreffenden Bestimmungen der Sozialversicherungsgesetze (besonders der §§ 96 Z 8, 99 Z 3 bis 6) verwiesen wird, erhalten die Verweisungen ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR12011356","since":"1987-01-01"} -->
+<!-- {"label":"§ 101","id":"NOR12014416","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
-Übergang von Rechtssachen
+**Übergang von Rechtssachen**
 § 101. (1) Mit dem Inkrafttreten dieses Bundesgesetzes gelten als überwiesen
-- 1. die bei den Arbeitsgerichten anhängigen Rechtssachen an diejenigen Landes(Kreis)gerichte, in deren Sprengel die betreffenden Arbeitsgerichte ihren jeweiligen Sitz gehabt haben;
-- 2. die bei den Schiedsgerichten der Sozialversicherung anhängigen Rechtssachen an diejenigen Landes(Kreis)gerichte, in deren Sprengel der Versicherte seinen Wohnsitz (gewöhnlichen Aufenthalt), sonst der Beklagte seinen Sitz hat;
-- 3. die bei den Landes- und Kreisgerichten anhängigen Rechtsmittel gegen Entscheidungen von Arbeitsgerichten an diejenigen Oberlandesgerichte, in deren Sprengel die betreffenden Landes(Kreis)gerichte ihren jeweiligen Sitz haben;
+- 1. die bei den Arbeitsgerichten anhängigen Rechtssachen an diejenigen Landesgerichte, in deren Sprengel die betreffenden Arbeitsgerichte ihren jeweiligen Sitz gehabt haben;
+- 2. die bei den Schiedsgerichten der Sozialversicherung anhängigen Rechtssachen an diejenigen Landesgerichte, in deren Sprengel der Versicherte seinen Wohnsitz (gewöhnlichen Aufenthalt), sonst der Beklagte seinen Sitz hat;
+- 3. die bei den Landesgerichten anhängigen Rechtsmittel gegen Entscheidungen von Arbeitsgerichten an diejenigen Oberlandesgerichte, in deren Sprengel die betreffenden Landesgerichte ihren jeweiligen Sitz haben;
 - 4. die beim Oberlandesgericht Wien anhängigen Rechtsmittel gegen Entscheidungen der Schiedsgerichte der Sozialversicherung für Oberösterreich, Salzburg, Steiermark, Kärnten, Tirol und Vorarlberg an diejenigen Oberlandesgerichte, in deren Sprengel die genannten Schiedsgerichte ihren jeweiligen Sitz gehabt haben.
 (2) Für die Zulässigkeit von Rechtsmitteln und die Gründe, die mit ihnen geltend gemacht werden können, sind die bis 31. Dezember 1986 hiefür geltenden Vorschriften maßgebend, wenn das Datum der Entscheidung vor dem 1. Jänner 1987 liegt.
 (3) Auf die vor dem Inkrafttreten dieses Bundesgesetzes bei den Landesgerichten nach dem Amtshaftungsgesetz gegen schuldtragende Organe auf Rückersatz oder nach dem Organhaftpflichtgesetz anhängig gewordenen Verfahren sind die bisherigen Verfahrensvorschriften anzuwenden.
 (4) Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bei den Einigungsämtern, Arbeitsämtern oder beim Verwaltungsgerichtshof anhängigen Verfahren sind von diesen nach den bisherigen Vorschriften zu Ende zu führen.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR12011357","since":"1987-01-01"} -->
+<!-- {"label":"§ 102","id":"NOR12014417","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
 
-Übergangsbestimmungen für die Beisitzer
-§ 102. (1) Bis zur Leistung des Gelöbnisses der für die Landes- und Kreisgerichte jeweils zu wählenden (zu entsendenden) fachkundigen Laienrichter haben dieses Amt bei diesen Gerichten auszuüben:
-- 1. in Arbeitsrechtssachen die auf Grund des Arbeitsgerichtsgesetzes bestellten Beisitzer bei denjenigen Landes- und Kreisgerichten, in deren Sprengel die Arbeitsgerichte ihren Sitz gehabt haben, für die die Beisitzer jeweils bestellt worden waren;
-- 2. in Sozialrechtssachen die auf Grund der Bestimmungen der im § 100 genannten Gesetze bestellten Beisitzer bei sämtlichen Landes- und Kreisgerichten, die ihren Sitz im ehemaligen Sprengel des jeweiligen Schiedsgerichts der Sozialversicherung haben.
-(2) Bis zur Leistung des Gelöbnisses der für die Oberlandesgerichte jeweils zu wählenden (zu entsendenden) fachkundigen Laienrichter haben dieses Amt die auf Grund des Arbeitsgerichtsgesetzes für die im jeweiligen Oberlandesgerichtssprengel gelegenen Landes- und Kreisgerichte bestellten Beisitzer auszuüben.
+**Übergangsbestimmungen für die Beisitzer**
+§ 102. (1) Bis zur Leistung des Gelöbnisses der für die Landesgerichte jeweils zu wählenden (zu entsendenden) fachkundigen Laienrichter haben dieses Amt bei diesen Gerichten auszuüben:
+- 1. in Arbeitsrechtssachen die auf Grund des Arbeitsgerichtsgesetzes bestellten Beisitzer bei denjenigen Landesgerichten, in deren Sprengel die Arbeitsgerichte ihren Sitz gehabt haben, für die die Beisitzer jeweils bestellt worden waren;
+- 2. in Sozialrechtssachen die auf Grund der Bestimmungen der im § 100 genannten Gesetze bestellten Beisitzer bei sämtlichen Landesgerichten, die ihren Sitz im ehemaligen
+Sprengel des jeweiligen Schiedsgerichts der Sozialversicherung haben.
+(2) Bis zur Leistung des Gelöbnisses der für die Oberlandesgerichte jeweils zu wählenden (zu entsendenden) fachkundigen Laienrichter haben dieses Amt die auf Grund des Arbeitsgerichtsgesetzes für die im jeweiligen Oberlandesgerichtssprengel gelegenen Landesgerichte bestellten Beisitzer auszuüben.
 (3) Bis zur Leistung des Gelöbnisses der für den Obersten Gerichtshof zu wählenden (zu entsendenden) fachkundigen Laienrichter haben dieses Amt die für diesen Gerichtshof auf Grund des Arbeitsgerichtsgesetzes bestellten Beisitzer auszuüben.
 (4) Beisitzer, die für andere als die in der Anlage 1 aufgezählten Berufsgruppen (Untergruppen) bestellt worden sind, sind von einer weiteren Amtsausübung (Abs. 1 bis 3) ausgeschlossen.
 
