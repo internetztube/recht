@@ -2847,7 +2847,7 @@ Schilling
 (5) An Stelle des im Abs. 2 für die Verwendungsgruppe PT 1 vorgesehenen Gehaltes gebührt
 - 1. den Leitern einer Gruppe der Generaldirektion der Post und Telekom Austria Aktiengesellschaft (PTA) und dem Leiter der Direktion der PTA für Wien, Niederösterreich und Burgenland ein Gehalt im Ausmaß von 96 111 S und
 - 2. den Leitern der übrigen Direktionen der PTA ein Gehalt im Ausmaß von 91 266 S.
-(6) Für die im Abs. 5 Z 1 oder 2 angeführten Beamten gelten durch das Gehalt alle Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Für diese Beamten gelten 20 vH des Gehaltes als Abgeltung für zeitliche Mehrleistungen. Die §§ 104 bis 106 sind auf diese Beamten nicht anzuwenden.
+(6) Für die im Abs. 5 Z 1 oder 2 angeführten Beamten gelten durch das Gehalt alle Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Für diese Beamten gelten 20% des Gehaltes als Abgeltung für zeitliche Mehrleistungen. Die §§ 104 bis 106 sind auf diese Beamten nicht anzuwenden.
 (7) Wird ein im Abs. 5 Z 1 oder 2 angeführter Beamter auf eine andere Planstelle ernannt oder übergeleitet, so kommt für ihn eine allfällige Ergänzungszulage nach § 12b nicht in Betracht.
 
 ## § 104
@@ -3256,9 +3256,34 @@ nicht auf die dreijährige Verjährungsfrist des § 13b dieses Bundesgesetzes un
 <!-- {"label":"§ 113a","id":"NOR12111224","since":"1996-06-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Nebengebühren
-(1) (Anm.: tritt mit 1. 6. 1996 in Kraft)
-(2) (Anm.: tritt mit 1. 6. 1996 in Kraft)
-(3) (Anm.: tritt mit 1. 6. 1996 in Kraft)
+§ 113a. (1) Die Verordnung des Bundesministers für Justiz über die Pauschalierung der Überstunden- und der Sonn- und Feiertagsvergütung für die in der Bewährungshilfe tätigen Bediensteten der Dienstzweige „Höherer Dienst in Justizanstalten und in der Bewährungshilfe'' und „Gehobener sozialer Betreuungsdienst'', BGBl. Nr. 49/1976, gilt als Bundesgesetz weiter, bis eine auf Grund des § 15 Abs. 2 erlassene, ihren Gegenstand regelnde Pauschalierungsverordnung in Kraft tritt.
+(2) § 2 der gemäß Abs. 1 auf Gesetzesstufe gehobenen Verordnung lautet für die Zeit vom 1. Juni 1996 bis zum Ablauf des 31. Dezember 1996:
+„§ 2. Die pauschalierten Überstunden- und Sonn- und Feiertagsvergütungen werden in Hundertsätzen des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung für die nachgenannten Gruppen wie folgt festgesetzt:
+A. für die Verwendungsgruppe B (Entlohnungsgruppe b):
+1. nach Absolvierung der Lehranstalt für gehobene Sozialberufe oder
+mit Dienstprüfung
+a) Überstundenentschädigung ......................... 8,86%
+b) Sonn- und Feiertagsentschädigung ................. 1,57%
+2. nach einer vierjährigen praktischen Tätigkeit als
+Sozialarbeiter
+a) Überstundenentschädigung ......................... 10,89%
+b) Sonn- und Feiertagsentschädigung ................. 1,94%
+3. nach einer achtjährigen praktischen Tätigkeit als
+Sozialarbeiter
+a) Überstundenentschädigung ......................... 12,92%
+b) Sonn- und Feiertagsentschädigung ................. 2,29%
+B. für die Verwendungsgruppe A (Entlohnungsgruppe a):
+1. a) Überstundenentschädigung ......................... 13,82%
+b) Sonn- und Feiertagsentschädigung ................. 2,05%
+2. nach einer vierjährigen praktischen Tätigkeit als
+Sozialarbeiter
+a) Überstundenentschädigung ......................... 17,01%
+b) Sonn- und Feiertagsentschädigung ................. 2,52%
+3. nach einer achtjährigen praktischen Tätigkeit als
+Sozialarbeiter
+a) Überstundenentschädigung ......................... 20,21%
+b) Sonn- und Feiertagsentschädigung ................. 2,99%.''
+(3) (Anm.: tritt mit 1. 1. 1997 in Kraft)
 (4) Verordnungen über Nebengebühren, die auf Grund dieses Bundesgesetzes für Beamte der Allgemeinen Verwaltung, Beamte in handwerklicher Verwendung, Wachebeamte oder Berufsoffiziere erlassen worden sind, gelten bei Erfüllung aller übrigen Voraussetzungen auch für die Beamten jener Besoldungsgruppen, in die die von der jeweiligen Verordnung erfaßten Beamten gemäß den §§ 254, 262 oder 269 BDG 1979 auf Antrag überzuleiten wären. Soweit dabei Ansprüche von der Zugehörigkeit zu bestimmten Verwendungsgruppen abhängen, gebühren sie auch für die gemäß § 139 Abs. 2, § 144 Abs. 1 oder § 149 Abs. 2 BDG 1979 entsprechenden Verwendungsgruppen. Nebengebühren für zeit- oder mengenmäßige Mehrleistungen gebühren jedoch nicht, wenn der Beamte ein Fixgehalt oder eine Zulage bezieht, die den Anspruch auf Abgeltung zeit- und mengenmäßiger Mehrleistungen durch Nebengebühren ausschließt.
 
 ## § 113b
@@ -3562,7 +3587,7 @@ so sind die Bemessungsvorschriften des ersten und zweiten Satzes ab dem Tag der 
 Verwendungsabgeltung
 § 122. (1) Leistet der Beamte die im § 121 Abs. 1 erwähnten Dienste nicht dauernd, aber mindestens durch 29 aufeinanderfolgende Kalendertage, so gebührt ihm hiefür eine nicht ruhegenußfähige Verwendungsabgeltung.
 (2) Die Frist von 29 Kalendertagen beginnt mit dem ersten Tag der tatsächlichen Funktionsausübung nach Abs. 1 zu laufen.
-(3) Auf die Bemessung der Verwendungsabgeltung ist § 121 Abs. 2 bis 4a, auf die Abgeltung zeit- und mengenmäßiger Mehrleistungen durch die Verwendungsabgeltung ist § 121 Abs. 5 anzuwenden.
+(3) Auf die Bemessung der Verwendungsabgeltung ist § 121 Abs. 2 bis 4b, auf die Abgeltung zeit- und mengenmäßiger Mehrleistungen durch die Verwendungsabgeltung ist § 121 Abs. 5 anzuwenden.
 (4) Gebührt die Verwendungsabgeltung nur für einen Teil des Monates oder ändert sich im Laufe des Monates die Höhe der Verwendungsabgeltung, so entfällt auf jeden Kalendertag ein Dreißigstel der entsprechenden Verwendungsabgeltung.
 
 ## § 123
