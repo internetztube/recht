@@ -1076,8 +1076,8 @@ Artikel 97. (1) Zu einem Landesgesetz sind der Beschluss des Landtages, die Beur
 ## Art. 98
 <!-- {"label":"Art. 98","id":"NOR40045810","since":"2004-01-01"} -->
 
-Artikel 98. (1) Alle Gesetzesbeschlüsse der Landtage sind unmittelbar nach der Beschlußfassung des Landtages vor ihrer Kundmachung vom Landeshauptmann dem Bundeskanzleramt bekanntzugeben.
-(2) Wegen Gefährdung von Bundesinteressen kann die Bundesregierung gegen den Gesetzesbeschluß eines Landtages binnen acht Wochen von dem Tag, an dem der Gesetzesbeschluß beim Bundeskanzleramt eingelangt ist, einen mit Gründen versehenen Einspruch erheben. Wenn dem Bund vor Einleitung des Gesetzgebungsverfahrens über den Gesetzesbeschluß Gelegenheit zur Stellungnahme zum zugrunde liegenden Entwurf gegeben worden ist, darf sich der Einspruch nur auf einen behaupteten Eingriff in die Zuständigkeit des Bundes gründen. Im Falle eines Einspruches darf der Gesetzesbeschluß nur kundgemacht werden, wenn ihn der Landtag bei Anwesenheit von mindestens der Hälfte der Mitglieder wiederholt.
+Artikel 98. (1) Alle Gesetzesbeschlüsse der Landtage sind unmittelbar nach der Beschlussfassung des Landtages vor ihrer Kundmachung vom Landeshauptmann dem Bundeskanzleramt bekanntzugeben.
+(2) Wegen Gefährdung von Bundesinteressen kann die Bundesregierung gegen den Gesetzesbeschluss eines Landtages binnen acht Wochen von dem Tag, an dem der Gesetzesbeschluss beim Bundeskanzleramt eingelangt ist, einen mit Gründen versehenen Einspruch erheben. Wenn dem Bund vor Einleitung des Gesetzgebungsverfahrens über den Gesetzesbeschluss Gelegenheit zur Stellungnahme zum zugrunde liegenden Entwurf gegeben worden ist, darf sich der Einspruch nur auf einen behaupteten Eingriff in die Zuständigkeit des Bundes gründen. Im Falle eines Einspruches darf der Gesetzesbeschluss nur kundgemacht werden, wenn ihn der Landtag bei Anwesenheit von mindestens der Hälfte der Mitglieder wiederholt.
 (3) Vor Ablauf der Einspruchsfrist ist die Kundmachung nur zulässig, wenn die Bundesregierung ausdrücklich zustimmt.
 (4) Für Gesetzesbeschlüsse der Landtage, die Abgaben zum Gegenstand haben, gelten die Bestimmungen des Finanz-Verfassungsgesetzes.
 
@@ -1627,7 +1627,7 @@ Artikel 148d. Die Volksanwaltschaft hat dem Nationalrat und dem Bundesrat jährl
 ## Art. 148e
 <!-- {"label":"Art. 148e","id":"NOR40045863","since":"2004-01-01"} -->
 
-Art. 148e. Auf Antrag der Volksanwaltschaft erkennt der Verfassungsgerichtshof über Gesetzwidrigkeit von Verordnungen einer Bundesbehörde.
+Artikel 148e. Auf Antrag der Volksanwaltschaft erkennt der Verfassungsgerichtshof über Gesetzwidrigkeit von Verordnungen einer Bundesbehörde.
 
 ## Art. 148f
 <!-- {"label":"Art. 148f","id":"NOR40045864","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
