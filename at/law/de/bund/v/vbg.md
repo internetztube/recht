@@ -1033,11 +1033,6 @@ Verwendungsdauer
 nicht einzurechnen.
 (3) Die Weiterbestellung eines gemäß § 51 Abs. 5 aufgenommenen Vertragsassistenten bedarf der Zustimmung des Bundesministers für Wissenschaft und Forschung.
 
-## § 52a
-<!-- {"label":"§ 52a","id":"NOR12113061","since":"1996-10-01","amended_by":"BGBl. I Nr. 61/1997"} -->
-
-52a. Vertragsbediensteten, die nach § 11 des Wehrgesetzes zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine Heeresdienstzulage und eine Truppendienstzulage in der im § 85d des Gehaltsgesetzes 1956 in der jeweils geltenden Fassung festgesetzten Höhe. Auf die im ersten Satz angeführten Vertragsbediensteten sind die für vergleichbare Bundesbeamte (§ 85d des Gehaltsgesetzes 1956) geltenden Bestimmungen über die Pflegedienstzulage und die Pflegedienst-Chargenzulage sinngemäß mit der Maßgabe anzuwenden, daß Vertragsbediensteten, deren Ausbildung und Tätigkeit der Ausbildung für den Krankenpflegefachdienst und der Tätigkeit in diesem Dienst entspricht, bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
-
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12103203","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
 
