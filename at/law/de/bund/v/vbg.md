@@ -3091,7 +3091,7 @@ wenn er am 1. Juli 2003 Anspruch auf Monatsentgelt oder Ausbildungsbeitrag hat.
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40038835","since":"2003-02-15","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 100","id":"NOR40042891","since":"2003-08-15","amended_by":"BGBl. I Nr. 65/2003"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 100. (1) Es treten in Kraft:
@@ -3235,6 +3235,8 @@ mit 30. September 2001,
 (35) In der Fassung des Bundesgesetzes BGBl. I Nr. 7/2003 treten in Kraft:
 - 1. § 49j Abs. 1 mit 1. Jänner 2002,
 - 2. § 2c Abs. 2, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 41 Abs. 1, § 44, § 44a Abs. 2 bis 9, § 44b, § 44c Abs. 1, § 49q Abs. 1 und 1a, § 49v Abs.1, § 54, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61 Abs. 1, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2 und § 95 Abs. 1 bis 3 mit 1. Jänner 2003.
+(36) (Anm.: Abs. 36 wurde nicht vergeben)
+(37) § 29c Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2003 tritt mit 1. Jänner 2004 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
