@@ -1805,12 +1805,6 @@ Sittliche Gefährdung von Personen unter sechzehn Jahren
 Gleichgeschlechtliche Unzucht mit Personen unter achtzehn Jahren
 § 209. Eine Person männlichen Geschlechtes, die nach Vollendung des neunzehnten Lebensjahres mit einer Person, die das vierzehnte, aber noch nicht das achtzehnte Lebensjahr vollendet hat, gleichgeschlechtliche Unzucht treibt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
-## § 210
-<!-- {"label":"§ 210","id":"NOR12029759","since":"1989-07-01"} -->
-
-Gewerbsmäßige gleichgeschlechtliche Unzucht
-§ 210. (Anm.: Aufgehoben durch Art. I, BGBl. Nr. 243/1989.)
-
 ## § 211
 <!-- {"label":"§ 211","id":"NOR12029760","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
 
