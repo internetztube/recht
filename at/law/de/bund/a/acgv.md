@@ -42,11 +42,12 @@ language_status: "official"
 § 5. Die Gebühr ist auch dann zu entrichten, wenn die bei der in Betracht kommenden Tarifpost angegebenen Rechtsvorschriften zwar geändert wurden, die gebührenpflichtige Tätigkeit jedoch ihrem Wesen und Inhalt nach unverändert geblieben ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12084955","since":"1995-07-15","amended_by":"BGBl. Nr. 453/1995"} -->
+<!-- {"label":"§ 6","id":"NOR40001057","since":"1999-10-01","amended_by":"BGBl. II Nr. 364/1999"} -->
 
 **Schlußbestimmungen**
 § 6. (1) Diese Verordnung tritt am 1. Jänner 1994 in Kraft.
 (2) § 1 und TP 28 in der Fassung der Verordnung BGBl. Nr. 453/1995 treten am 1. Juli 1995 in Kraft.
+(3) Die Tarifposten 24, 25, 29 und 31 in der Fassung der Verordnung BGBl. II Nr. 364/1999 treten mit 1. Oktober 1999 in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12082070","since":"1994-01-01"} -->
@@ -54,7 +55,7 @@ language_status: "official"
 § 7. Sie ist auf zum Zeitpunkt ihres Inkrafttretens anhängige Verwaltungsverfahren nicht anzuwenden. In diesen Fällen gelten die §§ 77 und 78 AVG 1991, BGBl. Nr. 51, in der Fassung BGBl. Nr. 866/1992.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12084954","since":"1995-08-01","amended_by":"BGBl. Nr. 453/1995"} -->
+<!-- {"label":"Anl. 1","id":"NOR40001060","since":"1999-10-01","amended_by":"BGBl. II Nr. 364/1999"} -->
 
 **II. Abschnitt**
 Gebühr
@@ -196,8 +197,8 @@ r) Rettungsgeräte .............................. 1 000
 s) Fesselballone über 20 kg, Flugmodelle über
 20 kg und Drachen über 7,5 kg ............... 1 000
 t) Ausrüstung .................................. 2 000
-24. Anerkennung ausländischer Zulassungen
-(§ 18 LFG) für
+24. Anerkennung ausländischer Bestätigungen der
+zulässigen Verwendung (§ 18 LFG) für
 a) Segelflugzeuge und Freiballone .............. 1 000
 b) Motorluftfahrzeuge bis 500 kg ............... 1 100
 c) Motorluftfahrzeuge von 501 bis 1.000 kg ..... 1 200
@@ -210,9 +211,7 @@ i) Motorluftfahrzeuge von 25.001 bis 50.000 kg . 3 500
 j) Motorluftfahrzeuge von 50.001 bis 100.000 kg 4 000
 k) Motorluftfahrzeuge von 100.001 bis 200.000 kg 5 000
 l) Motorluftfahrzeuge über 200.000 kg .......... 6 000
-25. Erteilung der Genehmigung für die vorübergehende
-Verwendung von Luftfahrzeugen zu einem Zweck, für
-den sie nicht zugelassen sind (§ 132 LFG) ...... 2 000
+25. Erteilung der Genehmigung gemäß § 132 LFG ...... 2 000
 26. Prüfung der Lärmzulässigkeit und Ausstellung der
 Lärmzulässigkeitsbescheinigung (§§ 2, 4 ZLZV) .. 3 000
 27. Nachprüfung der Lärmzulässigkeit (§ 5 ZLZV) .... 2 000
@@ -251,13 +250,17 @@ w) Luftfahrzeuge, welche vom Antragsteller
 konstruiert und in Eigenbau hergestellt
 wurden (inklusive der Gebühren gemäß den
 TP 48 bis 51) ............................... 24 000
-29. Erstzulassung, beinhaltend die Stückprüfung
-(§ 37 ZLLV), die Ausstellung des
-Lufttüchtigkeitszeugnisses bzw. Prüfscheines
-(§ 27 ZLLV), sowie gegebenenfalls der
-Lärmzulässigkeitsbescheinigung und die
-Ausstellung des Zulassungs- bzw. Prüfscheines
-(§ 46 ZLLV) für
+29. Prüfung für die erstmalige zulässige Verwendung
+im Fluge in Form einer Stückprüfung (§ 37 ZLLV),
+Anerkennung einer Stückprüfung (§ 39 ZLLV) oder
+Einfuhrnachprüfung (§ 40 Abs. 1 Z 9 ZLLV) samt
+Ausstellung des Lufttüchtigkeitszeugnisses bzw.
+des Prüfscheines, jeweils einschließlich einer
+Verwendungsnachprüfung und Ausstellung einer
+Verwendungsbescheinigung (§ 40 Abs. 1 Z 8 ZLLV),
+Ausstellung der Nachprüfungsbescheinigung
+(§ 30 ZLLV) sowie gegebenenfalls der
+Lärmzulässigkeitsbescheinigung für
 a) Segelflugzeuge und Freiballone .............. 8 000
 b) Motorluftfahrzeuge bis 500 kg ............... 10 000
 c) Motorluftfahrzeuge von 501 bis 1.000 kg ..... 12 000
@@ -310,8 +313,9 @@ u) Ausrüstung .................................. 1 500
 Zivilluftfahrtgerät (gemäß § 40 Abs. 1 Z 1, 2,
 3, 4, 6 oder 7 ZLLV) ein Drittel der in TP 30
 genannten Beträge
-31. Änderung der Zulassungsarten im
-Lufttüchtigkeitszeugnis (§ 30 ZLLV) ............ 1 000
+31. Änderung der Verwendungs-, Einsatz-, oder
+Navigationsart in der Verwendungsbescheinigung
+(§ 40 Abs. 1 Z 8 ZLLV) ......................... 1 000
 32. Ausstellung eines Lufttüchtigkeitszeugnisses oder
 Prüfscheines bzw. einer Prüfungsbescheinigung für
 die Ausfuhr (§ 27 ZLLV) ........................ 1 000
