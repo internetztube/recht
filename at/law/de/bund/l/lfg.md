@@ -1237,12 +1237,14 @@ Insbesondere sind zu regeln:
 durch Verordnung zu regeln.
 
 ## § 134a
-<!-- {"label":"§ 134a","id":"NOR40044248","since":"2003-08-22","amended_by":"BGBl. I Nr. 73/2003"} -->
+<!-- {"label":"§ 134a","id":"NOR40059842","since":"2005-03-01","amended_by":"BGBl. I Nr. 173/2004"} -->
 
 Sicherheitsmaßnahmen im Bereich der Zivilluftfahrt
 § 134a. (1) Genehmigungen gemäß der Verordnung (EG) Nr. 2320/2002 für Flugplatzhalter, Luftverkehrsunternehmen, reglementierte Beauftragte oder reglementierte Postbehörden/-verwaltungen sind auf Antrag bei Vorliegen aller Voraussetzungen vom Bundesminister für Verkehr, Innovation und Technologie zu erteilen, soweit diese Genehmigungen nicht vom Vollzugsbereich des Bundesministers für Inneres oder des Bundesministers für Landesverteidigung umfasst sind. Die vom Bundesminister für Verkehr, Innovation und Technologie zu erteilenden Genehmigungen sind insoweit befristet, bedingt oder mit Auflagen zu erlassen, als dies im Interesse der Luftsicherheit im Sinne der Verordnung (EG) Nr. 2320/2002 erforderlich ist. Diese Genehmigungen sind vom Bundesminister für Verkehr, Innovation und Technologie zu widerrufen, wenn eine der Genehmigungsvoraussetzungen nicht oder nicht mehr vorliegt oder gegen Auflagen verstoßen wurde.
 (2) Alle natürlichen und juristischen Personen, die gemäß der Verordnung (EG) Nr. 2320/2002 und/oder den Durchführungsvorschriften der Kommission Sicherheitsmaßnahmen umzusetzen bzw. einzuhalten haben, unterliegen diesbezüglich, unbeschadet anderer gesetzlicher Bestimmungen, der Aufsicht des Bundesministers für Verkehr, Innovation und Technologie, soweit diese Aufsicht nicht vom Vollzugsbereich des Bundesministers für Inneres oder des Bundesministers für Landesverteidigung umfasst ist. § 141 Abs. 2 und 3 ist sinngemäß anzuwenden.
 (3) Wird durch die Genehmigungen bzw. Aufsichtsmaßnahmen des Bundesministers für Verkehr, Innovation und Technologie gemäß Abs. 1 und 2 der Vollzugsbereich des Bundesministers für Inneres oder des Bundesministers für Landesverteidigung berührt, ist diesbezüglich das Einvernehmen mit diesen herzustellen.
+(4) Der Flughafenausweis für Personal, das Zugang zu den Sicherheitsbereichen eines Flughafens haben muss, darf nur jenen Personen ausgestellt werden, die sich einer Zuverlässigkeitsüberprüfung im Sinne der Verordnung (EG) Nr. 2320/2002 unterzogen haben. Zu diesem Zweck hat der Zivilflugplatzhalter die Daten jener Personen, die sich bei ihm um die Ausstellung eines Flughafenausweises beworben haben, mindestens vier Wochen vor der beabsichtigten Aufnahme der Tätigkeit dem Bundesminister für Verkehr, Innovation und Technologie vorzulegen. Diese Daten haben den Vor- und Familiennamen, das Geburtsdatum, den Geburtsort, die Staatsangehörigkeit, den Hauptwohnsitz und die Zustimmung zur Überprüfung der Zuverlässigkeit zu enthalten. Der Bundesminister für Verkehr, Innovation und Technologie hat diese Daten unverzüglich den Sicherheitsbehörden zu übermitteln. Der Zivilflugplatzhalter darf den Flughafenausweis nur ausstellen, wenn der Bundesminister für Verkehr, Innovation und Technologie nicht spätestens bis zum Zeitpunkt der beabsichtigten Aufnahme der Tätigkeit mitgeteilt hat, dass gegen die überprüfte Person Bedenken im Sinne der Verordnung (EG) Nr. 2320/2002 bestehen. Bei Vorliegen von Anhaltspunkten, wonach eine Person nicht mehr zuverlässig sein könnte, ist die Überprüfung der Zuverlässigkeit zu wiederholen.
+(5) Der Flughafenausweis ist jeweils auf höchstens fünf Jahre zu befristen. Eine Verlängerung ist nur zulässig, wenn sich die betreffende Person einer erneuten Zuverlässigkeitsüberprüfung unterzogen hat. Bei Beendigung der Tätigkeit, die den Zugang zu den Sicherheitsbereichen erforderlich gemacht hat, ist der Flughafenausweis dem Zivilflugplatzhalter unverzüglich zurückzustellen. Der Verlust oder Diebstahl des Flughafenausweises ist von jener Person, auf deren Namen der Flughafenausweis ausgestellt worden ist, unverzüglich dem Zivilflugplatzhalter zu melden. Der Flughafenausweis ist im Sicherheitsbereich deutlich sichtbar zu tragen. Andere mittels Verordnung gemäß § 74 Abs. 1 festgelegte Bestimmungen über das Betreten oder Befahren der nicht allgemein zugänglichen Teile eines Zivilflugplatzes sowie die Rechte des Zivilflugplatzhalters, jedem das Betreten oder Befahren der nicht allgemein zugänglichen Teile des Zivilflugplatzes zu verweigern, bleiben unberührt.
 
 ## § 135
 <!-- {"label":"§ 135","id":"NOR40059843","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
@@ -1333,6 +1335,14 @@ Die Bestimmungen der Abs. 2 bis 4 sind sinngemäß anzuwenden.
 <!-- {"label":"§ 140c","id":"NOR40059849","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
 
 § 140c. Der Bundesminister für Verkehr, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung für seinen Vollzugsbereich kostenpflichtige Tatbestände und die Höhe der Gebühren festlegen. Bei der Ermittlung der Höhe der Gebühren ist unter Anwendung des Äquivalenzprinzips das Kostendeckungsprinzip zu beachten.
+
+## § 140d
+<!-- {"label":"§ 140d","id":"NOR40059850","since":"2005-03-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+
+**Mitwirkung der Sicherheitsbehörden**
+§140d. (1) Die Sicherheitsbehörden (§4 SPG) haben bei der Zuverlässigkeitsüberprüfung einer Person im Sinne der Verordnung (EG) Nr.2320/2002 mitzuwirken.
+(2) Im Rahmen der Überprüfung der Zuverlässigkeit von Personen sind die Sicherheitsbehörden ermächtigt, personenbezogene Daten, die sie bei der Vollziehung von Bundes- oder Landesgesetzen über die Person ermittelt haben, zu verwenden, und das Ergebnis der Überprüfung dem Bundesminister für Verkehr, Innovation und Technologie zu übermitteln.
+(3) Für die Überprüfung der Zuverlässigkeit gebührt dem Bund von den Unternehmen, für die diese Personen tätig werden, als Ersatz ein Pauschalbetrag. Hierzu hat der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Inneres durch Verordnung einen Pauschalbetrag festzusetzen, der sich nach den durchschnittlichen Aufwendungen der Sicherheitsbehörden zu richten hat.
 
 ## § 141
 <!-- {"label":"§ 141","id":"NOR40059851","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
@@ -1692,7 +1702,7 @@ Bezugnahme auf Richtlinien
 § 174a. Mit diesem Bundesgesetz wird die Richtlinie 96/82/EG zur Beherrschung der Gefahren bei schweren Unfällen mit gefährlichen Stoffen, ABl. Nr. L 10 vom 14. Jänner 1997, S 13, umgesetzt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40062551","since":"2005-01-01","amended_by":"BGBl. I Nr. 173/2004"} -->
+<!-- {"label":"§ 175","id":"NOR40059861","since":"2005-03-01","amended_by":"BGBl. I Nr. 173/2004"} -->
 
 Vollziehung
 § 175. (1) Mit der Vollziehung dieses Bundesgesetzes sind, soweit nichts anderes bestimmt ist, für den Bereich der Zivilluftfahrt der Bundesminister für Verkehr, Innovation und Technologie und für den Bereich der Militärluftfahrt der Bundesminister für Landesverteidigung betraut.
