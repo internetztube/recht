@@ -62,37 +62,11 @@ language_status: "official"
 § 6. (1) Wird das Ausgleichsverfahren über eine Anstalt eröffnet, welche bevorrechtete Schuldverschreibungen ausgegeben und bestimmte Vermögensstücke zu deren vorzugsweiser Deckung gewidmet hat, so ist ein Kurator im Sinne des § 3 des Gesetzes vom 24. April 1874, R. G. Bl. Nr. 48, durch das Ausgleichsgericht von Amts wegen zu bestellen.
 (2) Die Bestimmungen des Artikels V dieser Kaiserlichen Verordnung und des § 39, Absatz 3, der Ausgleichsordnung finden entsprechende Anwendung.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR40030030","since":"2002-05-31"} -->
-
-EU-Insolvenzverordnung - Insolvenzedikt
-§ 7. (1) Öffentliche Bekanntmachungen nach der Verordnung (EG) Nr. 1346/2000 vom 29. Mai 2000 über Insolvenzverfahren (EU-Insolvenzverordnung) sind an das Handelsgericht Wien zu richten, das die bekannt gegebenen Daten in die Insolvenzdatei aufzunehmen hat.
-(2) Die öffentliche Bekanntmachung der Eröffnung eines Insolvenzverfahrens hat zu enthalten:
-- 1. die Bezeichnung des Gerichts der Verfahrenseröffnung samt Adresse;
-- 2. Namen (Firma) und Wohnort des Schuldners, Sitz des Unternehmens (der Niederlassung) sowie gegebenenfalls die Firmenbuchnummer und das Geburtsdatum;
-- 3. den wesentlichen Inhalt der Entscheidung über die Verfahrenseröffnung unter Angabe, ob sich die Zuständigkeit aus Art. 3 Abs. 1 oder aus Art. 3 Abs. 2 der EU-Insolvenzverordnung ergibt;
-- 4. Namen, Anschrift, Telefon- und Telefaxnummer sowie E-Mail-Adresse des Verwalters und, wenn eine juristische Person bestellt wurde, der Person, die sie bei Ausübung der Verwaltung vertritt;
-- 5. die Aufforderung an die Gläubiger, ihre Forderungen innerhalb einer bestimmten Frist anzumelden.
-
-## § 8
-<!-- {"label":"§ 8","id":"NOR40030031","since":"2002-05-31"} -->
-
-Verpflichtende Bekanntmachung und Registereintragung
-§ 8. (1) Wird auf Grund der EU-Insolvenzverordnung ein Hauptinsolvenzverfahren im Ausland eröffnet und hat der Schuldner im Inland eine Niederlassung, so ist die Eröffnung des Hauptinsolvenzverfahrens im Inland öffentlich bekannt zu machen.
-(2) Hat der Schuldner im Inland unbewegliches Vermögen oder eine Niederlassung, so hat der im Rahmen des Hauptinsolvenzverfahrens bestellte Verwalter oder die nach dem Recht des Staates der Verfahrenseröffnung zuständige Stelle die Eröffnung des Verfahrens dem Grundbuchs- bzw. Firmenbuchgericht bekanntzugeben. Das Grundbuchs- bzw. Firmenbuchgericht hat die Eröffnung des Verfahrens einzutragen.
-(3) Der im Rahmen eines ausländischen Hauptinsolvenzverfahrens bestellte Verwalter ist allen Beteiligten für Vermögensnachteile, die ihnen durch Verletzung seiner Pflichten nach Abs. 1 und Abs. 2 entstehen, verantwortlich.
-
-## § 9
-<!-- {"label":"§ 9","id":"NOR40030032","since":"2002-05-31"} -->
-
-Zuständigkeit für Sicherungsmaßnahmen
-§ 9. Für Sicherungsmaßnahmen nach Art. 38 der EU-Insolvenzverordnung ist das in § 63 KO bezeichnete Gericht zuständig.
-
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR12039548","since":"2002-12-31","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 9a","id":"NOR40041898","since":"2003-07-01"} -->
 
-Vorabentscheidungsersuchen
-§ 9a. Einem Vorabentscheidungsersuchen des Obersten Gerichtshofs, des Verfassungsgerichtshofs, des Verwaltungsgerichtshofs oder eines Rechtsmittelgerichts kommt keine aufschiebende Wirkung zu.
+**Vorabentscheidungsersuchen**
+§9a. Einem Vorabentscheidungsersuchen kommt keine aufschiebende Wirkung zu.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12039549","since":"1997-10-01"} -->
