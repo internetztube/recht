@@ -693,7 +693,7 @@ Artikel 65. (1) Der Bundespräsident vertritt die Republik nach außen, empfäng
 (3) Inwieweit dem Bundespräsidenten außerdem noch Befugnisse hinsichtlich Gewährung von Ehrenrechten, außerordentlichen Zuwendungen, Zulagen und Versorgungsgenüssen, Ernennungs- oder Bestätigungsrechten und sonstigen Befugnissen in Personalangelegenheiten zustehen, bestimmen besondere Gesetze.
 
 ## Art. 66
-<!-- {"label":"Art. 66","id":"NOR12012629","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 66","id":"NOR12014765","since":"1994-07-09","amended_by":"BGBl. Nr. 506/1994"} -->
 
 Artikel 66. (1) Der Bundespräsident kann das ihm zustehende Recht der Ernennung von Bundesbeamten bestimmter Kategorien den zuständigen Mitgliedern der Bundesregierung übertragen.
 (2) Der Bundespräsident kann zum Abschluß bestimmter Kategorien von Staatsverträgen, die weder unter Art. 16 Abs. 1 noch unter Art. 50 fallen, die Bundesregierung oder die zuständigen Mitglieder der Bundesregierung ermächtigen; eine solche Ermächtigung erstreckt sich auch auf die Befugnis zur Anordnung, daß diese Staatsverträge durch Erlassung von Verordnungen zu erfüllen sind.
@@ -952,14 +952,14 @@ Artikel 93. Amnestien wegen gerichtlich strafbarer Handlungen werden durch Bunde
 Artikel 94. Die Justiz ist von der Verwaltung in allen Instanzen getrennt.
 
 ## Art. 95
-<!-- {"label":"Art. 95","id":"NOR12014044","since":"1993-05-01","amended_by":"BGBl. Nr. 470/1992"} -->
+<!-- {"label":"Art. 95","id":"NOR12014989","since":"1994-07-09","amended_by":"BGBl. Nr. 504/1994"} -->
 
 Viertes Hauptstück.
 Gesetzgebung und Vollziehung der Länder.
 A. Allgemeine Bestimmungen.
 Artikel 95. (1) Die Gesetzgebung der Länder wird von den Landtagen ausgeübt. Deren Mitglieder werden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechtes aller nach den Landtagswahlordnungen wahlberechtigten männlichen und weiblichen Landesbürger gewählt. Durch Landesgesetz werden die näheren Bestimmungen über das Wahlverfahren und über die allfällige Wahlpflicht getroffen. In diesem Landesgesetz sind insbesondere auch die Gründe festzusetzen, aus denen eine Nichtteilnahme an der Wahl trotz Wahlpflicht als entschuldigt gilt.
 (2) Die Landtagswahlordnungen dürfen die Bedingungen des aktiven und passiven Wahlrechtes nicht enger ziehen als die Bundesverfassung für Wahlen zum Nationalrat.
-(3) Die Wähler üben ihr Wahlrecht in Wahlkreisen aus, von denen jeder ein geschlossenes Gebiet umfassen muß. Die Zahl der Abgeordneten ist auf die Wahlkreise im Verhältnis der Bürgerzahl zu verteilen. Die Landtagswahlordnung kann ein abschließendes Ermittlungsverfahren im gesamten Landesgebiet vorsehen, durch das sowohl ein Ausgleich der den wahlwerbenden Parteien in den Wahlkreisen zugeteilten als auch eine Aufteilung der noch nicht zugeteilten Mandate nach den Grundsätzen der Verhältniswahl erfolgt. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
+(3) Die Wähler üben ihr Wahlrecht in Wahlkreisen aus, von denen jeder ein geschlossenes Gebiet umfassen muß und die in räumlich geschlossene Regionalwahlkreise unterteilt werden können. Die Zahl der Abgeordneten ist auf die Wahlkreise im Verhältnis der Bürgerzahl zu verteilen. Die Landtagswahlordnung kann ein abschließendes Ermittlungsverfahren im gesamten Landesgebiet vorsehen, durch das sowohl ein Ausgleich der den wahlwerbenden Parteien in den Wahlkreisen zugeteilten als auch eine Aufteilung der noch nicht zugeteilten Mandate nach den Grundsätzen der Verhältniswahl erfolgt. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
 (4) Öffentlichen Bediensteten, die sich um ein Mandat im Landtag bewerben oder die zu Abgeordneten eines Landtages gewählt werden, ist die für die Bewerbung um das Mandat oder für die Ausübung des Mandates erforderliche freie Zeit zu gewähren. Durch Landesverfassungsgesetz kann für solche öffentlichen Bedienstete auch im übrigen eine dem Art. 59a entsprechende Regelung getroffen werden.
 
 ## Art. 96
@@ -1059,10 +1059,10 @@ Artikel 109. In den Angelegenheiten der mittelbaren Bundesverwaltung geht der In
 Artikel 111. In den Angelegenheiten des Bauwesens und des Abgabenwesens steht die Entscheidung in oberster Instanz besonderen Kollegialbehörden zu. Die Zusammensetzung und Bestellung dieser Kollegialbehörden wird landesgesetzlich geregelt.
 
 ## Art. 112
-<!-- {"label":"Art. 112","id":"NOR12006157","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
+<!-- {"label":"Art. 112","id":"NOR12014990","since":"1994-07-09","amended_by":"BGBl. Nr. 504/1994"} -->
 
 Artikel 112.
-Nach Maßgabe der Artikel 108 bis 111 gelten für die Bundeshauptstadt Wien im übrigen die Bestimmungen des Abschnittes C dieses Hauptstückes mit Ausnahme des Artikels 119 Absatz 4 und des Artikels 119a. Artikel 142 Absatz 2 lit. d findet auch auf die Führung des vom Bund der Bundeshauptstadt Wien übertragenen Wirkungsbereiches Anwendung.
+Nach Maßgabe der Art. 108 bis 111 gelten für die Bundeshauptstadt Wien im übrigen die Bestimmungen des Abschnittes C dieses Hauptstückes mit Ausnahme des Art. 117 Abs. 6 zweiter Satz, des Art. 119 Abs. 4 und des Art. 119a. Artikel 142 Absatz 2 lit. d findet auch auf die Führung des vom Bund der Bundeshauptstadt Wien übertragenen Wirkungsbereiches Anwendung.
 
 ## Art. 115
 <!-- {"label":"Art. 115","id":"NOR12012633","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
@@ -1094,19 +1094,20 @@ Art. 116a. (1) Zur Besorgung einzelner Aufgaben des eigenen Wirkungsbereiches k�
 (5) Die Zuständigkeit zur Regelung der von den Gemeindeverbänden zu besorgenden Angelegenheiten bestimmt sich nach den allgemeinen Vorschriften dieses Bundesverfassungsgesetzes.
 
 ## Art. 117
-<!-- {"label":"Art. 117","id":"NOR12010788","since":"1985-01-01","amended_by":"BGBl. Nr. 490/1984"} -->
+<!-- {"label":"Art. 117","id":"NOR12014991","since":"1994-07-09","amended_by":"BGBl. Nr. 504/1994"} -->
 
 **Artikel117.**
 (1) Als Organe der Gemeinde sind jedenfalls vorzusehen:
 - a) der Gemeinderat, das ist ein von den Wahlberechtigten der Gemeinde zu wählender allgemeiner Vertretungskörper;
 - b) der Gemeindevorstand (Stadtrat), bei Städten mit eigenem Statut der Stadtsenat;
 - c) der Bürgermeister.
-(2) Die Wahlen in den Gemeinderat finden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechtes aller Staatsbürger statt, die in der Gemeinde ihren ordentlichen Wohnsitz haben. In der Wahlordnung dürfen die Bedingungen des aktiven und passiven Wahlrechtes nicht enger gezogen sein als in der Wahlordnung zum Landtag. Es kann jedoch bestimmt werden, daß das aktive und passive Wahlrecht in den Gemeinderat Personen, die sich noch nicht ein Jahr in der Gemeinde aufhalten, dann nicht zukommt, wenn ihr Aufenthalt in der Gemeinde offensichtlich nur vorübergehend ist. Die Bestimmungen über die Wahlpflicht bei den Wahlen zum Landtag (Artikel95 Absatz 1 letzter Satz) finden für die Wahlen in den Gemeinderat sinngemäß Anwendung. Die Wahlordnung kann bestimmen, daß die Wähler ihr Wahlrecht in Wahlkreisen ausüben, von denen jeder ein geschlossenes Gebiet umfassen muß. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
+(2) Die Wahlen in den Gemeinderat finden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechtes aller Staatsbürger statt, die in der Gemeinde ihren ordentlichen Wohnsitz haben. In der Wahlordnung dürfen die Bedingungen des aktiven und passiven Wahlrechtes nicht enger gezogen sein als in der Wahlordnung zum Landtag. Es kann jedoch bestimmt werden, daß das aktive und passive Wahlrecht in den Gemeinderat Personen, die sich noch nicht ein Jahr in der Gemeinde aufhalten dann nicht zukommt, wenn ihr Aufenthalt in der Gemeinde offensichtlich nur vorübergehend ist. Die Bestimmungen über die Wahlpflicht bei den Wahlen zum Landtag (Art.95 Abs.1 letzter Satz) finden für die Wahlen in den Gemeinderat sinngemäß Anwendung. Die Wahlordnung kann bestimmen, daß die Wähler ihr Wahlrecht in Wahlkreisen ausüben, von denen jeder ein geschlossenes Gebiet umfassen muß. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig. Für den Fall, daß keine Wahlvorschläge eingebracht werden, kann in der Wahlordnung bestimmt werden, daß Personen als gewählt gelten, deren Namen auf den Stimmzetteln am häufigsten genannt werden.
 (3) Zu einem Beschluß des Gemeinderates ist die einfache Mehrheit der in beschlußfähiger Anzahl anwesenden Mitglieder desselben erforderlich; es können jedoch für bestimmte Angelegenheiten andere Beschlußfassungserfordernisse vorgesehen werden.
 (4) Die Sitzungen des Gemeinderates sind öffentlich, es können jedoch Ausnahmen vorgesehen werden. Wenn der Gemeindevoranschlag oder der Gemeinderechnungsabschluß behandelt wird, darf die Öffentlichkeit nicht ausgeschlossen werden.
 (5) Im Gemeinderat vertretene Wahlparteien haben nach Maßgabe ihrer Stärke Anspruch auf Vertretung im Gemeindevorstand.
-(6) Die Geschäfte der Gemeinden werden durch das Gemeindeamt (Stadtamt), jene der Städte mit eigenem Statut durch den Magistrat besorgt. Zum Leiter des inneren Dienstes des Magistrates ist ein rechtskundiger Verwaltungsbeamter als Magistratsdirektor zu bestellen.
-(7) In Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde kann der Landesgesetzgeber die unmittelbare Teilnahme und Mitwirkung der zum Gemeinderat Wahlberechtigten vorsehen.
+(6) Der Bürgermeister wird vom Gemeinderat gewählt. In der Landesverfassung kann vorgesehen werden, daß die Staatsbürger, die zur Wahl des Gemeinderates berechtigt sind, den Bürgermeister wählen.
+(7) Die Geschäfte der Gemeinden werden durch das Gemeindeamt (Stadtamt), jene der Städte mit eigenem Statut durch den Magistrat besorgt. Zum Leiter des inneren Dienstes des Magistrates ist ein rechtskundiger Verwaltungsbeamter als Magistratsdirektor zu bestellen.
+(8) In Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde kann der Landesgesetzgeber die unmittelbare Teilnahme und Mitwirkung der zum Gemeinderat Wahlberechtigten vorsehen.
 
 ## Art. 118
 <!-- {"label":"Art. 118","id":"NOR12013623","since":"1992-01-01","amended_by":"BGBl. Nr. 565/1991"} -->
@@ -1561,7 +1562,7 @@ Abschnitt V des III. Teiles des Staatsvertrages von Saint-Germain vom 10. Septem
 Artikel 150. Der Übergang zu der durch dieses Gesetz eingeführten bundesstaatlichen Verfassung wird durch ein eigenes, zugleich mit diesem Gesetz in Kraft tretendes Verfassungsgesetz geregelt.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR12014933","since":"1994-04-09","amended_by":"BGBl. Nr. 268/1994"} -->
+<!-- {"label":"Art. 151","id":"NOR12014768","since":"1994-07-09","amended_by":"BGBl. Nr. 506/1994"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
