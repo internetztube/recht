@@ -4373,30 +4373,12 @@ wirksam sind.
 ## § 138
 <!-- {"label":"§ 138","id":"NOR40031194","since":"2000-08-12","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-UNTERABSCHNITT F
-Wachebeamte
-Gehalt
-§ 138. (1) Für die Wachebeamten der Verwendungsgruppe W 3 ist die
-Dienstklasse III vorgesehen. Das Gehalt dieser Wachebeamten beträgt
-____________________________________________________________________
-in der Gehaltsstufe Schilling
-____________________________________________________________________
-1 13 833
-2 14 012
-3 14 191
-4 14 370
-5 14 548
-6 14 984
-7 15 273
-8 15 564
-9 15 850
-10 16 139
-(2) Im übrigen gilt für das Gehalt der Wachebeamten der Unterabschnitt E mit der Abweichung, daß
+**UNTERABSCHNITT F**
+**Wachebeamte**
+**Gehalt**
+§ 138. Für das Gehalt der Wachebeamten gilt der Unterabschnitt E mit der Abweichung, dass
 - 1. die Verwendungsgruppe W 2 der Verwendungsgruppe C und die Verwendungsgruppe W 1 der Verwendungsgruppe B entspricht und
 - 2. für Wachebeamte der Verwendungsgruppe W 1 die Dienstklassen III bis VIII in Betracht kommen.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 123/1998)
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 123/1998)
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 123/1998)
 
 ## § 139
 <!-- {"label":"§ 139","id":"NOR12110486","since":"1995-01-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -5139,7 +5121,7 @@ nicht übersteigen.
 (5) Durch schriftliche Erklärung können Lehrer, die
 - 1. gemäß Abs. 1 mit der Funktion eines Beamten des Schulaufsichtsdienstes betraut sind oder
 - 2. gemäß Abs. 2 lediglich hinsichtlich eines Teiles ihres Beschäftigungsausmaßes mit der Fachinspektion für einzelne Gegenstände betraut sind oder
-- 3. lediglich vertretungsweise mit der Funktion als Fachinspektoren betraut sind,
+- 3. mit der Funktion eines Fachinspektors für Religion betraut sind,
 bewirken, daß auf sie statt der Abs. 1 bis 4 die Besoldungsregelung des § 71 anzuwenden ist.
 (6) Eine solche schriftliche Erklärung kann rechtswirksam frühestens am 1. April 1999 abgegeben werden. Sie ist rechtsunwirksam, wenn ihr der Lehrer eine Bedingung beigefügt hat.
 (7) Wird die schriftliche Erklärung bis spätestens zum 31. Dezember 1999 abgegeben, wird die Maßnahme nach Abs. 5 mit 1. September 1999 wirksam. Erfüllt jedoch ein Lehrer die Voraussetzungen für eine Maßnahme nach Abs. 5 erst ab einem nach dem 1. September gelegenen Tag des Jahres 1999, wird die Maßnahme mit diesem späteren Tag wirksam. Ist dieser Tag kein Monatserster, wird die Maßnahme nach Abs. 5 mit dem darauffolgenden Monatsersten wirksam.
