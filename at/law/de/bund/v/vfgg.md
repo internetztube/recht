@@ -108,11 +108,11 @@ Der Ruhebezug darf 50% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 (2) Im Falle der Verhinderung eines Mitgliedes ist ein Ersatzmitglied zu laden. Dabei ist tunlichst darauf Rücksicht zu nehmen, ob das verhinderte Mitglied auf Vorschlag der Bundesregierung, auf Vorschlag des Nationalrates oder auf Vorschlag des Bundesrates ernannt worden ist. Das gleiche gilt, falls die Stelle eines Mitgliedes frei geworden ist, bis zu ihrer Besetzung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12013210","since":"1991-01-01","amended_by":"BGBl. Nr. 329/1990"} -->
+<!-- {"label":"§ 7","id":"NOR40034390","since":"2002-10-01","amended_by":"BGBl. I Nr. 123/2002"} -->
 
 § 7. (1) Der Verfassungsgerichtshof ist beschlußfähig, wenn der Vorsitzende und wenigstens acht Stimmführer anwesend sind.
 (2) Bei der Verhandlung über folgende Angelegenheiten genügt zur Beschlußfähigkeit die Anwesenheit des Vorsitzenden und von vier Stimmführern:
-- a) über vermögensrechtliche Ansprüche an den Bund, an die Länder, die Bezirke, die Gemeinden und Gemeindeverbände, die weder im ordentlichen Rechtsweg auszutragen, noch durch Bescheid einer Verwaltungsbehörde zu erledigen sind (Art. 137 des Bundes-Verfassungsgesetzes in der Fassung der Verfassungs- und Verwaltungsgerichtsbarkeits-Novelle 1946 vom 9. Oktober 1946, BGBl. Nr. 211);
+- a) über vermögensrechtliche Ansprüche an den Bund, an die Länder, die Bezirke, die Gemeinden und Gemeindeverbände, die weder im ordentlichen Rechtsweg auszutragen, noch durch Bescheid einer Verwaltungsbehörde zu erledigen sind (Art. 137 des Bundes-Verfassungsgesetzes);
 - b) über Kompetenzkonflikte zwischen Gerichten und Verwaltungsbehörden (Art. 138 Abs. 1 lit. a des Bundes-Verfassungsgesetzes);
 - c) über alle Fälle, die in nichtöffentlicher Sitzung erledigt werden, mit Ausnahme der Fälle des § 10 Abs. 2 und 4;
 - d) auf Antrag des Referenten mit Zustimmung des Vorsitzenden bei der Behandlung von Beschwerden in Rechtssachen, in denen die Rechtsfrage durch die bisherige Rechtsprechung bereits genügend klargestellt ist.
@@ -159,10 +159,10 @@ Der Ruhebezug darf 50% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 (6) Ob ein Ausschließungsgrund vorliegt, entscheidet der Verfassungsgerichtshof selbst, und zwar in nichtöffentlicher Sitzung.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12004567","since":"1953-07-05"} -->
+<!-- {"label":"§ 13","id":"NOR40034300","since":"2002-10-01","amended_by":"BGBl. I Nr. 123/2002"} -->
 
-§ 13. (1) Die Angelegenheiten, die das dem Verfassungsgerichtshof angehörende Verwaltungspersonal und die sachlichen Erfordernisse betreffen, werden unter der Verantwortlichkeit des Bundeskanzlers geführt.
-(2) Vor allen Ernennungen, die das Verwaltungspersonal betreffen, ist der aus dem Präsidenten, dem Vizepräsidenten und den ständigen Referenten des Verfassungsgerichtshofes bestehende Personalsenat zu hören.
+§ 13. (1) Unbeschadet des Art. 65 Abs. 2 lit. a B-VG werden die Angelegenheiten, die das dem Verfassungsgerichtshof angehörende Verwaltungspersonal und die sachlichen Erfordernisse betreffen, vom Präsidenten geführt.
+(2) Vor wichtigen Personalmaßnahmen, insbesondere vor Aufnahmen in den Personalstand und vor der Betrauung von Angehörigen des Verwaltungspersonals mit leitenden Funktionen, ist der aus dem Präsidenten, dem Vizepräsidenten und den ständigen Referenten des Verfassungsgerichtshofes bestehende Personalsenat zu hören.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR12004539","since":"1976-07-01","amended_by":"BGBl. Nr. 311/1976"} -->
@@ -376,11 +376,10 @@ A. Bei Meinungsverschiedenheiten zwischen dem Rechnungshof und einem Rechtsträg
 § 36g. Die §§ 36a bis 36e sind auf Verfahren, in denen eine Meinungsverschiedenheit zwischen der Volksanwaltschaft und der Bundesregierung, einem Bundesminister oder einer Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft regeln, durch den Verfassungsgerichtshof zu entscheiden sind, mit der Maßgabe anzuwenden, daß an die Stelle des Rechnungshofes die Volksanwaltschaft und an die Stelle des Gebarungsbereiches der Vollzugsbereich tritt.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12004591","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
+<!-- {"label":"§ 37","id":"NOR40034301","since":"2002-10-01","amended_by":"BGBl. I Nr. 123/2002"} -->
 
-B. Bei vermögensrechtlichen Ansprüchen gegen den Bund, die Länder, Bezirke, Gemeinden und Gemeindeverbände, die weder im ordentlichen Rechtsweg auszutragen, noch durch Bescheid einer Verwaltungsbehörde zu erledigen sind (Art. 137 des Bundes-Verfassungsgesetzes in der Fassung der Verfassungs- und Verwaltungsgerichtsbarkeits-Novelle 1946
-vom 9. Oktober 1946, BGBl. Nr. 211).
-(BGBl. Nr. 132/1947, Art. I Z 4.)
+B. Bei vermögensrechtlichen Ansprüchen an den Bund, die Länder, die Bezirke, die Gemeinden und Gemeindeverbände, die weder im
+ordentlichen Rechtsweg auszutragen noch durch Bescheid einer Verwaltungsbehörde zu erledigen sind (Art. 137 des Bundes-Verfassungsgesetzes)
 § 37. Das Begehren ist in einer Klage zu stellen, die gegen den Bund, gegen ein Land, gegen einen Bezirk oder gegen eine Gemeinde als beklagte Partei gerichtet wird.
 
 ## § 38
@@ -628,29 +627,29 @@ H. Bei Anfechtung von Wahlen, Volksbegehren, Volksbefragungen und Volksabstimmun
 (5) In den Fällen der Abs. 1 bis 3 ist das Erkenntnis des Verfassungsgerichtshofes dem Vorsitzenden des betreffenden Vertretungskörpers (der gesetzlichen beruflichen Vertretung selbst) unverzüglich zuzustellen. Jene Personen, deren Wahl durch das Erkenntnis als aufgehoben oder als nichtig erklärt anzusehen ist, haben von dem dieser Zustellung folgenden Tag an den Beratungen des betreffenden Vertretungskörpers fernzubleiben und sich der Führung der Geschäfte in der Landesregierung (im Gemeindevorstand, in der gesetzlichen beruflichen Vertretung) zu enthalten. Ist jedoch auf Grund des aufhebenden Erkenntnisses des Verfassungsgerichtshofes die teilweise oder gänzliche Wiederholung der Wahl zu einem allgemeinen Vertretungskörper oder zu einem satzungsgebenden Organ der gesetzlichen beruflichen Vertretungen erforderlich, so verlieren die betroffenen Mitglieder dieser Vertretungskörper ihr Mandat erst im Zeitpunkt der Übernahme desselben durch die in der Wiederholungswahl gewählten Mitglieder.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12004625","since":"1958-02-08","amended_by":"BGBl. Nr. 18/1958"} -->
+<!-- {"label":"§ 71","id":"NOR40034302","since":"2002-10-01","amended_by":"BGBl. I Nr. 123/2002"} -->
 
 § 71. (1) Die allgemeinen Vertretungskörper können jederzeit beim Verfassungsgerichtshof den Antrag stellen, ein Mitglied des Vertretungskörpers aus einem gesetzlich vorgesehenen Grund seines Mandates für verlustig zu erklären. Dies gilt entsprechend für die Gemeindevertretungen gegenüber den Mitgliedern des Gemeindevorstandes hinsichtlich dieser Funktion und für die in den Wahlordnungen der gesetzlichen beruflichen Vertretungen hiezu bestimmten Organe gegenüber den satzungsgebenden Organen (Vertretungskörpern) einer gesetzlichen beruflichen Vertretung. Wird ein solcher Beschluß von einem dieser Vertretungskörper gefaßt, so hat dessen Vorsitzender, wenn es sich aber um ihn selbst handelt, sein Stellvertreter den Antrag namens des Vertretungskörpers beim Verfassungsgerichtshof einzubringen.
 (2) Tritt der Verlust der Wählbarkeit infolge strafgerichtlicher Verurteilung ein, ist der Verfassungsgerichtshof an das rechtskräftige Strafurteil gebunden.
 (3) Auf das Verfahren finden die Bestimmungen über Wahlanfechtungen sinngemäß Anwendung. Zur öffentlichen mündlichen Verhandlung ist auch diejenige Person, die ihres Mandates verlustig erklärt werden soll, zu laden.
-(4) Die Bestimmungen der Abs. 1 bis 3 sind sinngemäß anzuwenden, wenn der Antrag auf Mandatsverlust gemäß §§ 7 und 8 des Unvereinbarkeitsgesetzes vom 30. Juli 1925, BGBl. Nr. 294, in der Fassung BGBl. Nr. 100/1931 gestellt wird. (BGBl. Nr. 100/1931.)
+(4) Die Abs. 1 bis 3 sind sinngemäß anzuwenden, wenn der Antrag auf Mandatsverlust gemäß den §§ 9 und 10 des Unvereinbarkeitsgesetzes 1983, BGBl. Nr. 330, gestellt wird.
 
 ## § 71a
-<!-- {"label":"§ 71a","id":"NOR12004652","since":"1976-07-01","amended_by":"BGBl. Nr. 311/1976"} -->
+<!-- {"label":"§ 71a","id":"NOR40034303","since":"2002-10-01","amended_by":"BGBl. I Nr. 123/2002"} -->
 
 § 71a. (1) Die Anfechtung des Bescheides einer Verwaltungsbehörde, mit dem der Verlust des Mandates in einem allgemeinen Vertretungskörper, der Funktion in einem Gemeindevorstand oder in einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlichen beruflichen Vertretung ausgesprochen wird, kann nur nach Erschöpfung des administrativen Instanzenzuges innerhalb einer Frist von sechs Wochen nach Zustellung des in letzter Instanz ergangenen Bescheides erhoben werden.
 (2) In dem Verfahren vor dem Verfassungsgerichtshof hat auch der Vertretungskörper (die gesetzliche berufliche Vertretung) Parteistellung.
 (3) Die Anfechtung hat aufschiebende Wirkung.
 (4) Der Verfassungsgerichtshof hat der Anfechtung stattzugeben und den angefochtenen Bescheid aufzuheben, wenn die behauptete Rechtswidrigkeit stattgefunden hat.
-(5) Auf das Verfahren sind im übrigen die Bestimmungen des § 82 Abs. 3 und 4, der §§ 83, 84 Abs. 1, 86 und 88 sinngemäß anzuwenden. Zur öffentlichen mündlichen Verhandlung sind der Anfechtungswerber sowie die Behörde zu laden.
+(5) Auf das Verfahren sind im übrigen die §§ 82 Abs. 2 und 3, 83, 84 Abs. 1, 86 und 88 sinngemäß anzuwenden. Zur öffentlichen mündlichen Verhandlung sind der Anfechtungswerber sowie die Behörde zu laden.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12013218","since":"1991-01-01","amended_by":"BGBl. Nr. 329/1990"} -->
+<!-- {"label":"§ 72","id":"NOR40034304","since":"2002-10-01","amended_by":"BGBl. I Nr. 123/2002"} -->
 
 I. Bei Anklagen, mit denen die verfassungsmäßige Verantwortlichkeit der obersten Bundes- und Landesorgane für die durch ihre Amtstätigkeit erfolgten schuldhaften Rechtsverletzungen geltend gemacht wird (Art. 142 und 143 des Bundes-Verfassungsgesetzes).
 § 72. (1) Die von der Bundesversammlung, von dem Nationalrat oder von einem Landtag beschlossenen Anklagen werden beim Verfassungsgerichtshofe durch Übermittlung einer beglaubigten Abschrift des Protokolls über die Sitzung erhoben, in der der Anklagebeschluß gefaßt worden ist.
 (2) Der betreffende Vertretungskörper hat zugleich die Mitglieder zu bezeichnen, die mit der Vertretung der Anklage vor dem Verfassungsgerichtshofe beauftragt sind.
-(3) Bei einer Anklage gemäß Art. 142 Abs. 2 lit. d bis g des Bundes-Verfassungsgesetzes muß der vom Bundeskanzler eingebrachten Anklage die beglaubigte Abschrift der Stellen des Ministerratsprotokolls beigelegt werden, aus denen der Beschluß der Bundesregierung auf Erhebung der Anklage hervorgeht. Das gilt sinngemäß auch für den Fall der nachträglichen Ausdehnung der Anklage auf ein nach Art. 103 Abs. 2 des Bundes-Verfassungsgesetzes mit Angelegenheiten der mittelbaren Bundesverwaltung befaßtes Mitglied der Landesregierung.
+(3) Bei einer Anklage gemäß Art. 142 Abs. 2 lit. e bis h des Bundes-Verfassungsgesetzes muß der vom Bundeskanzler eingebrachten Anklage die beglaubigte Abschrift der Stellen des Ministerratsprotokolls beigelegt werden, aus denen der Beschluß der Bundesregierung auf Erhebung der Anklage hervorgeht. Das gilt sinngemäß auch für den Fall der nachträglichen Ausdehnung der Anklage auf ein nach Art. 103 Abs. 2 des Bundes-Verfassungsgesetzes mit Angelegenheiten der mittelbaren Bundesverwaltung befaßtes Mitglied der Landesregierung.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12004627","since":"1953-07-05"} -->
@@ -658,13 +657,13 @@ I. Bei Anklagen, mit denen die verfassungsmäßige Verantwortlichkeit der oberst
 § 73. Wird eine Anklage auch gemäß Art. 143 des Bundes-Verfassungsgesetzes erhoben, so sind in der Anklageschrift die dem Beschuldigten zur Last gelegten strafbaren Handlungen nach allen ihren gesetzlichen, die Anwendung eines bestimmten Strafsatzes bedingenden Merkmalen, ihre gesetzliche Benennung und die Stellen des Strafgesetzes, deren Anwendung beantragt wird, anzuführen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12013219","since":"1991-01-01","amended_by":"BGBl. Nr. 329/1990"} -->
+<!-- {"label":"§ 74","id":"NOR40034306","since":"2002-10-01","amended_by":"BGBl. I Nr. 123/2002"} -->
 
 § 74. (1) Der Anordnung der öffentlichen mündlichen Verhandlung hat eine Voruntersuchung voranzugehen.
 (2) Diese Voruntersuchung führt ein vom Präsidenten aus den Mitgliedern des Verfassungsgerichtshofes bestellter Untersuchungsrichter.
 (3) Beamte sind bei ihrer Vernehmung durch den Untersuchungsrichter und in der öffentlichen mündlichen Verhandlung der Pflicht zur Amtsverschwiegenheit entbunden.
 (4) Die Untersuchung ist mit tunlichster Beschleunigung durchzuführen.
-(5) Die Voruntersuchung ist einzustellen, wenn der Vertretungskörper, der die Anklage erhoben hat, oder bei einer Anklage nach Art. 142 Abs. 2 lit. d bis g des Bundes-Verfassungsgesetzes die Bundesregierung die Zurückziehung der Anklage beschlossen hat. Hierüber entscheidet der Verfassungsgerichtshof in nichtöffentlicher Sitzung.
+(5) Die Voruntersuchung ist einzustellen, wenn der Vertretungskörper, der die Anklage erhoben hat, oder bei einer Anklage nach Art. 142 Abs. 2 lit. e bis h des Bundes-Verfassungsgesetzes die Bundesregierung die Zurückziehung der Anklage beschlossen hat. Hierüber entscheidet der Verfassungsgerichtshof in nichtöffentlicher Sitzung.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12013220","since":"1991-01-01","amended_by":"BGBl. Nr. 329/1990"} -->
@@ -695,11 +694,11 @@ I. Bei Anklagen, mit denen die verfassungsmäßige Verantwortlichkeit der oberst
 (2) Das Urteil kann sich darauf beschränken, die Verpflichtung zur Ersatzleistung auszusprechen und die Feststellung des Betrages dem ordentlichen Rechtsweg vorzubehalten.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12013221","since":"1991-01-01","amended_by":"BGBl. Nr. 329/1990"} -->
+<!-- {"label":"§ 80","id":"NOR40034308","since":"2002-10-01","amended_by":"BGBl. I Nr. 123/2002"} -->
 
 § 80. (1) Die Anklage muß beim Verfassungsgerichtshofe binnen einem Jahr nach dem Tag erhoben werden, an dem die beschuldigte Person aus der Amtstätigkeit geschieden ist, auf die sich die zu erhebende Anklage beziehen würde.
-(2) In die einjährige Frist ist in den Fällen des Art. 142 Abs. 2 lit. a bis c des Bundes-Verfassungsgesetzes die Zeit von dem Tag, an dem der Antrag auf Erhebung der Anklage in dem zuständigen Vertretungskörper gestellt worden ist, bis zur endgültigen Beschlußfassung über diesen Antrag - jedoch höchstens in der Dauer von sechs Monaten - nicht einzurechnen.
-(3) Das Verfahren über eine beschlossene Anklage wird durch den Ablauf der Gesetzgebungsperiode des betreffenden Vertretungskörpers und bei einer Anklage nach Art. 142 Abs. 2 lit. d bis g des Bundes-Verfassungsgesetzes durch das Ausscheiden der Bundesregierung aus dem Amte nicht gehindert.
+(2) In die einjährige Frist ist in den Fällen des Art. 142 Abs. 2 lit. a bis d des Bundes-Verfassungsgesetzes die Zeit von dem Tag, an dem der Antrag auf Erhebung der Anklage in dem zuständigen Vertretungskörper gestellt worden ist, bis zur endgültigen Beschlußfassung über diesen Antrag - jedoch höchstens in der Dauer von sechs Monaten - nicht einzurechnen.
+(3) Das Verfahren über eine beschlossene Anklage wird durch den Ablauf der Gesetzgebungsperiode des betreffenden Vertretungskörpers und bei einer Anklage nach Art. 142 Abs. 2 lit. e bis h des Bundes-Verfassungsgesetzes durch das Ausscheiden der Bundesregierung aus dem Amte nicht gehindert.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12013222","since":"1991-01-01","amended_by":"BGBl. Nr. 329/1990"} -->
@@ -707,14 +706,12 @@ I. Bei Anklagen, mit denen die verfassungsmäßige Verantwortlichkeit der oberst
 § 81. Für Verfahren über die nach Art. 142 und 143 des Bundes-Verfassungsgesetzes erhobenen Anklagen gilt, soweit in diesem Gesetz keine abweichende Bestimmung getroffen ist, die Strafprozeßordnung sinngemäß.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12013223","since":"1991-01-01","amended_by":"BGBl. Nr. 329/1990"} -->
+<!-- {"label":"§ 82","id":"NOR40034310","since":"2002-10-01","amended_by":"BGBl. I Nr. 123/2002"} -->
 
 J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Rechte oder Rechtsverletzungen wegen Anwendung einer gesetzwidrigen Verordnung, eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages (Art. 144 des Bundes-Verfassungsgesetzes)
 § 82. (1) Die Beschwerde gemäß Art. 144 Abs. 1 des Bundes-Verfassungsgesetzes gegen einen Bescheid kann nur nach Erschöpfung des administrativen Instanzenzuges innerhalb einer Frist von sechs Wochen nach Zustellung des in letzter Instanz ergangenen Bescheides erhoben werden.
 (2) Die Beschwerde hat den Sachverhalt genau darzulegen und anzugeben, ob sich der Beschwerdeführer in einem verfassungsgesetzlich gewährleisteten Recht oder wegen Anwendung einer gesetzwidrigen Verordnung, eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt erachtet. Die für verfassungs- oder gesetzwidrig erachtete Rechtsvorschrift ist zu bezeichnen.
-(3) (Anm.: fehlt)
-(4) Der angefochtene Bescheid ist in Urschrift, Gleichschrift, Abschrift oder Kopie anzuschließen; der Tag seiner Zustellung ist anzugeben.
-(5) (Anm.: Aufgehoben durch BGBl. Nr. 297/1984)
+(3) Der angefochtene Bescheid ist in Urschrift, Gleichschrift, Abschrift oder Kopie anzuschließen; der Tag seiner Zustellung ist anzugeben.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12013224","since":"1991-01-01","amended_by":"BGBl. Nr. 329/1990"} -->
@@ -780,9 +777,9 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 (15) § 7 Abs. 2 lit. a, § 13, die Überschrift zu den §§ 37 bis 41, § 71 Abs. 4, § 71a Abs. 5, § 72 Abs. 3, § 74 Abs. 5, § 80 Abs. 2 und 3, § 82 Abs. 3 und § 90 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2002 treten mit 1. Oktober 2002 in Kraft.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12016155","since":"1997-08-01","amended_by":"BGBl. I Nr. 88/1997"} -->
+<!-- {"label":"§ 90","id":"NOR40034312","since":"2002-10-01","amended_by":"BGBl. I Nr. 123/2002"} -->
 
-§ 90. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 17a, soweit dessen Abs. 2 nicht anderes bestimmt, der Bundesminister für Finanzen, im übrigen der Bundeskanzler betraut.
+§ 90. Soweit in den vorstehenden Bestimmungen nichts anderes vorgesehen ist, ist mit der Vollziehung dieses Bundesgesetzes der Präsident des Verfassungsgerichtshofes betraut.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40023546","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
