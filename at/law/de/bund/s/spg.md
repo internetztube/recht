@@ -203,16 +203,16 @@ Mitglieder des Menschenrechtsbeirates
 (6) Der Bundesminister für Inneres hat nach Anhörung des Beirates mit Verordnung eine Geschäftsordnung des Menschenrechtsbeirates zu erlassen und hiebei vorzusehen, daß bei Stimmengleichheit dem Vorsitz die entscheidende Stimme zukommt; im übrigen regelt die Geschäftsordnung insbesondere die Einberufung, den Ablauf und die Protokollierung von Sitzungen, die Willensbildung bei der Erstattung von Empfehlungen, die Kriterien für das Vorliegen einer qualifizierten Mindermeinung und die Durchführung von Besuchen bei Dienststellen durch Delegationen und Kommissionen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12066012","since":"1998-01-01","amended_by":"BGBl. I Nr. 112/1997"} -->
+<!-- {"label":"§ 16","id":"NOR40010881","since":"2000-10-01","amended_by":"BGBl. I Nr. 85/2000"} -->
 
 **3. Hauptstück**
 **Begriffsbestimmungen**
 **Allgemeine Gefahr; gefährlicher Angriff; Gefahrenerforschung**
 § 16. (1) Eine allgemeine Gefahr besteht
 - 1. bei einem gefährlichen Angriff (Abs. 2 und 3) oder
-- 2. sobald sich drei oder mehr Menschen mit dem Vorsatz verbinden, fortgesetzt gerichtlich strafbare Handlungen zu begehen (bandenmäßige oder organisierte Kriminalität).
+- 2. sobald sich drei oder mehr Menschen mit dem Vorsatz verbinden, fortgesetzt gerichtlich strafbare Handlungen zu begehen (kriminelle Verbindung).
 (2) Ein gefährlicher Angriff ist die Bedrohung eines Rechtsgutes durch die rechtswidrige Verwirklichung des Tatbestandes einer gerichtlich strafbaren Handlung, die vorsätzlich begangen und nicht bloß auf Begehren eines Beteiligten verfolgt wird, sofern es sich um einen Straftatbestand
-- 1. nach dem Strafgesetzbuch (StGB), BGBl. Nr. 60/1974, oder
+- 1. nach dem Strafgesetzbuch (StGB), BGBl. Nr. 60/1974, ausgenommen die Tatbestände nach den §§ 278 und 278a Abs. 1 StGB, oder
 - 2. nach dem Verbotsgesetz, StGBl. Nr. 13/1945, oder
 - 3. nach dem Suchtmittelgesetz (SMG), BGBl. I Nr. 112/1997,
 handelt, es sei denn um den Erwerb oder Besitz eines Suchtmittels zum eigenen Gebrauch.
@@ -220,10 +220,10 @@ handelt, es sei denn um den Erwerb oder Besitz eines Suchtmittels zum eigenen Ge
 (4) Gefahrenerforschung ist die Feststellung einer Gefahrenquelle und des für die Abwehr einer Gefahr sonst maßgeblichen Sachverhaltes.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12063319","since":"1993-05-01"} -->
+<!-- {"label":"§ 17","id":"NOR40010882","since":"2000-10-01","amended_by":"BGBl. I Nr. 85/2000"} -->
 
-Mit beträchtlicher Strafe bedrohte Handlung
-§ 17. Mit beträchtlicher Strafe bedroht sind gerichtlich strafbare Handlungen, die mit mehr als sechsmonatiger Freiheitsstrafe bedroht sind.
+**Mit beträchtlicher Strafe bedrohte Handlung**
+§ 17. Mit beträchtlicher Strafe bedroht sind gerichtlich strafbare Handlungen, die mit mehr als einjähriger Freiheitsstrafe bedroht sind.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12063320","since":"1993-05-01"} -->
@@ -258,11 +258,12 @@ Mit beträchtlicher Strafe bedrohte Handlung
 § 20. Die Aufrechterhaltung der öffentlichen Sicherheit umfaßt die Gefahrenabwehr, den vorbeugenden Schutz von Rechtsgütern, die Fahndung, die kriminalpolizeiliche Beratung und die Streitschlichtung.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12063323","since":"1993-05-01"} -->
+<!-- {"label":"§ 21","id":"NOR40010883","since":"2000-10-01","amended_by":"BGBl. I Nr. 85/2000"} -->
 
-Gefahrenabwehr
+**Gefahrenabwehr**
 § 21. (1) Den Sicherheitsbehörden obliegt die Abwehr allgemeiner Gefahren.
 (2) Die Sicherheitsbehörden haben gefährlichen Angriffen unverzüglich ein Ende zu setzen. Hiefür ist dieses Bundesgesetz auch dann maßgeblich, wenn bereits ein bestimmter Mensch der strafbaren Handlung verdächtig ist.
+(3) Den Sicherheitsbehörden obliegt die Beobachtung von Gruppierungen, wenn im Hinblick auf deren bestehende Strukturen und auf zu gewärtigende Entwicklungen in deren Umfeld damit zu rechnen ist, dass es zu mit schwerer Gefahr für die öffentliche Sicherheit verbundener Kriminalität, insbesondere zu weltanschaulich oder religiös motivierter Gewalt, kommt (erweiterte Gefahrenerforschung).
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40010884","since":"2000-08-11","amended_by":"BGBl. I Nr. 85/2000"} -->
@@ -332,22 +333,28 @@ Kriminalpolizeiliche Beratung
 § 27a. Den Sicherheitsbehörden obliegt im Rahmen des Streifen- und Überwachungsdienstes (§ 5 Abs. 3) die besondere Überwachung gefährdeter Vorhaben, Menschen oder Sachen in dem Maße, in dem der Gefährdete oder der für das Vorhaben oder die Sache Verantwortliche nicht bereit oder in der Lage ist, durch zumutbare Vorkehrungen den erforderlichen Schutz zu gewährleisten und die dadurch entstehende Gefahr im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit nicht hingenommen werden kann.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12063330","since":"1993-05-01"} -->
+<!-- {"label":"§ 28","id":"NOR40010885","since":"2000-10-01","amended_by":"BGBl. I Nr. 85/2000"} -->
 
 **3. Teil**
 **Befugnisse der Sicherheitsbehörden und der Organe des öffentlichen Sicherheitsdienstes im Rahmen der Sicherheitspolizei**
 **1. Hauptstück**
 **Allgemeines**
-**Aufgabenerfüllung**
-§ 28. (1) Bei der Erfüllung ihrer Aufgaben haben die Sicherheitsbehörden und die Organe des öffentlichen Sicherheitsdienstes dem Schutz des Lebens und der Gesundheit von Menschen vor dem Schutz anderer Güter Vorrang einzuräumen.
-(2) Sie dürfen zur Erfüllung der ihnen in diesem Bundesgesetz übertragenen Aufgaben alle rechtlich zulässigen Mittel einsetzen, die nicht in die Rechte eines Menschen eingreifen.
-(3) In die Rechte eines Menschen dürfen sie bei der Erfüllung dieser Aufgaben nur dann eingreifen, wenn eine solche Befugnis in diesem Bundesgesetz vorgesehen ist und wenn entweder andere Mittel zur Erfüllung dieser Aufgaben nicht ausreichen oder wenn ihr Einsatz außer Verhältnis zum sonst gebotenen Eingriff steht.
+**Vorrang der Sicherheit von Menschen**
+§ 28. Bei der Erfüllung ihrer Aufgaben haben die Sicherheitsbehörden und die Organe des öffentlichen Sicherheitsdienstes dem Schutz des Lebens und der Gesundheit von Menschen vor dem Schutz anderer Güter Vorrang einzuräumen.
+
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR40010886","since":"2000-10-01","amended_by":"BGBl. I Nr. 85/2000"} -->
+
+**Sicherheitspolizeiliche Aufgabenerfüllung**
+§ 28a. (1) Wenn bestimmte Tatsachen die Annahme einer Gefahrensituation rechtfertigen, obliegt den Sicherheitsbehörden, soweit ihnen die Abwehr solcher Gefahren aufgetragen ist, die Gefahrenerforschung.
+(2) Die Sicherheitsbehörden und die Organe des öffentlichen Sicherheitsdienstes dürfen zur Erfüllung der ihnen in diesem Bundesgesetz übertragenen Aufgaben alle rechtlich zulässigen Mittel einsetzen, die nicht in die Rechte eines Menschen eingreifen.
+(3) In die Rechte eines Menschen dürfen sie bei der Erfüllung dieser Aufgaben nur dann eingreifen, wenn eine solche Befugnis in diesem Bundesgesetz vorgesehen ist und wenn entweder andere Mittel zur Erfüllung dieser Aufgaben nicht ausreichen oder wenn der Einsatz anderer Mittel außer Verhältnis zum sonst gebotenen Eingriff steht.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12063331","since":"1993-05-01"} -->
+<!-- {"label":"§ 29","id":"NOR40010887","since":"2000-10-01","amended_by":"BGBl. I Nr. 85/2000"} -->
 
-Verhältnismäßigkeit
-§ 29. (1) Erweist sich ein Eingriff in Rechte von Menschen als erforderlich (§ 28 Abs. 3), so darf er dennoch nur geschehen, soweit er die Verhältnismäßigkeit zum Anlaß und zum angestrebten Erfolg wahrt.
+**Verhältnismäßigkeit**
+§ 29. (1) Erweist sich ein Eingriff in Rechte von Menschen als erforderlich (§ 28a Abs. 3), so darf er dennoch nur geschehen, soweit er die Verhältnismäßigkeit zum Anlaß und zum angestrebten Erfolg wahrt.
 (2) Insbesondere haben die Sicherheitsbehörden und die Organe des öffentlichen Sicherheitsdienstes
 - 1. von mehreren zielführenden Befugnissen jene auszuwählen, die voraussichtlich die Betroffenen am wenigsten beeinträchtigt;
 - 2. darauf Bedacht zu nehmen, ob sich die Maßnahme gegen einen Unbeteiligten oder gegen denjenigen richtet, von dem die Gefahr ausgeht oder dem sie zuzurechnen ist;
@@ -428,16 +435,17 @@ Identitätsfeststellung
 (3) Die Organe des öffentlichen Sicherheitsdienstes haben Menschen, deren Identität festgestellt werden soll, hievon in Kenntnis zu setzen. Jeder Betroffene ist verpflichtet, an der Feststellung seiner Identität mitzuwirken und die unmittelbare Durchsetzung der Identitätsfeststellung zu dulden.
 
 ## § 35a
-<!-- {"label":"§ 35a","id":"NOR12067200","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+<!-- {"label":"§ 35a","id":"NOR40010888","since":"2000-10-01","amended_by":"BGBl. I Nr. 85/2000"} -->
 
-Identitätsausweis
-§ 35a. (1) Auf Antrag haben Bundespolizeidirektionen und - außerhalb deren örtlichen Wirkungsbereiches - Bezirksverwaltungsbehörden Staatsbürgern, die ihren Hauptwohnsitz (Art. 6 Abs. 3 B-VG) in ihrem Sprengel haben, einen Identitätsausweis auszustellen, der deren Namen, Geschlecht, Geburtsdatum und Geburtsort (Identitätsdaten) sowie Lichtbild und den Ort des Hauptwohnsitzes zum Zeitpunkt der Ausstellung des Ausweises enthält. Die nähere Gestaltung dieses Identitätsausweises hat der Bundesminister für Inneres durch Verordnung zu regeln.
+**Identitätsausweis**
+§ 35a. (1) Auf Antrag haben Bundespolizeidirektionen und - außerhalb deren örtlichen Wirkungsbereiches - Bezirksverwaltungsbehörden Staatsbürgern, die ihren Hauptwohnsitz (Art. 6 Abs. 3 B-VG) in ihrem Sprengel haben, einen Identitätsausweis auszustellen, der deren Namen, Geschlecht, Geburtsdatum und Geburtsort (Identitätsdaten) sowie Lichtbild, Körpergröße, Farbe der Augen, Unterschrift und den Ort des Hauptwohnsitzes zum Zeitpunkt der Ausstellung des Ausweises enthält. Die nähere Gestaltung dieses Identitätsausweises hat der Bundesminister für Inneres durch Verordnung zu regeln.
 (2) Der Inhaber eines Identitätsausweises ist verpflichtet, diesen unverzüglich der Behörde abzuliefern, wenn
 - 1. im Ausweis die behördlichen Eintragungen, Unterschriften oder Stempel unkenntlich geworden sind,
 - 2. das Lichtbild fehlt oder den Inhaber nicht mehr einwandfrei erkennen läßt oder
 - 3. sich Name oder Geschlecht des Inhabers geändert haben.
 (3) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, ihnen vorgewiesene Identitätsausweise dem Inhaber abzunehmen, wenn der Identitätsausweis gemäß Abs. 2 abzuliefern ist oder ein Identitätsdatum (Abs. 1) offenkundig falsch wiedergibt; das Dokument ist unverzüglich der Bundespolizeidirektion oder Bezirksverwaltungsbehörde vorzulegen, in deren Sprengel das Organ eingeschritten ist.
 (4) Sofern ein von einer Abnahme nach Abs. 3 Betroffener nach den Umständen dringend einen Identitätsausweis benötigt und die nach Abs. 1 erforderlichen Daten feststehen, kann mit Zustimmung der örtlich zuständigen Behörde ein Identitätsausweis von jeder anderen Behörde nach Abs. 1 ausgestellt werden.
+(5) Die Bundespolizeidirektionen und Bezirksverwaltungsbehörden sowie von diesen herangezogene Dienstleister sind ermächtigt, bei Verfahren zur Ausstellung des Identitätsausweises personenbezogene Daten automationsunterstützt zu verarbeiten. Verfahrensdaten sind zu löschen, sobald sie nicht mehr benötigt werden, spätestens aber fünf Jahre nach Eintritt der Rechtskraft der Entscheidung oder Erledigung eines Antrages.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12063338","since":"1993-05-01"} -->
@@ -630,7 +638,7 @@ Unmittelbare Zwangsgewalt
 § 52. Personenbezogene Daten dürfen von den Sicherheitsbehörden gemäß diesem Hauptstück nur verwendet werden, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist. Ermächtigungen nach anderen Bundesgesetzen bleiben unberührt.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40011472","since":"2000-08-11","amended_by":"BGBl. I Nr. 85/2000"} -->
+<!-- {"label":"§ 53","id":"NOR40010889","since":"2000-10-01","amended_by":"BGBl. I Nr. 85/2000"} -->
 
 Zulässigkeit der Ermittlung und Verarbeitung
 § 53. (1) Die Sicherheitsbehörden dürfen personenbezogene Daten ermitteln und verarbeiten
@@ -645,13 +653,19 @@ Zulässigkeit der Ermittlung und Verarbeitung
 (4) Im übrigen sind die Sicherheitsbehörden für Zwecke des Abs. 1 berechtigt, personenbezogene Daten aus allen anderen verfügbaren Quellen durch Einsatz geeigneter Mittel, wie insbesondere durch Zugriff auf allgemein zugängliche Daten, Einholen von Auskünften, Beobachten und durch Einsatz von Bild- und Tonaufzeichnungsgeräten, zu ermitteln.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12063356","since":"1993-05-01"} -->
+<!-- {"label":"§ 54","id":"NOR40010890","since":"2000-10-01","amended_by":"BGBl. I Nr. 85/2000"} -->
 
 Besondere Bestimmungen für die Ermittlung
 § 54. (1) Sollen personenbezogene Daten durch Einholen von Auskünften ermittelt werden, so haben die Sicherheitsbehörden auf den amtlichen Charakter sowie auf die Freiwilligkeit der Mitwirkung hinzuweisen. Der Hinweis kann unterbleiben, wenn wegen wiederholter Kontakte über diese Umstände kein Zweifel besteht.
-(2) Die Ermittlung personenbezogener Daten durch Beobachten (Observation) ist zulässig, um eine von einem bestimmten Menschen geplante strafbare Handlung gegen Leben, Gesundheit, Sittlichkeit, Freiheit, Vermögen oder Umwelt noch während ihrer Vorbereitung (§ 16 Abs. 3) verhindern zu können.
-(3) Darüber hinaus sind das Einholen von Auskünften ohne Hinweis gemäß Abs. 1 sowie die Observation zulässig, wenn sonst die Abwehr gefährlicher Angriffe oder die Abwehr bandenmäßiger oder organisierter Kriminalität gefährdet oder erheblich erschwert werden würde (verdeckte Ermittlung).
-(4) Die Ermittlung personenbezogener Daten mit Bild- und Tonaufzeichnungsgeräten ist nur für die Abwehr gefährlicher Angriffe oder für die Abwehr bandenmäßiger oder organisierter Kriminalität zulässig; sie darf unter den Voraussetzungen des Abs. 3 auch verdeckt erfolgen. § 120 Abs. 1 StGB und das Fernmeldegeheimnis bleiben jedoch unberührt.
+(2) Die Ermittlung personenbezogener Daten durch Beobachten (Observation) ist zulässig
+- 1. zur erweiterten Gefahrenerforschung (§ 21 Abs. 3);
+- 2. um eine von einem bestimmten Menschen geplante strafbare Handlung gegen Leben, Gesundheit, Sittlichkeit, Freiheit, Vermögen oder Umwelt noch während ihrer Vorbereitung (§ 16 Abs. 3) verhindern zu können;
+- 3. wenn sonst die Abwehr gefährlicher Angriffe oder krimineller Verbindungen gefährdet oder erheblich erschwert wäre.
+(3) Das Einholen von Auskünften ohne Hinweis gemäß Abs. 1 (verdeckte Ermittlung) ist zulässig, wenn sonst die Abwehr gefährlicher Angriffe oder krimineller Verbindungen gefährdet oder erheblich erschwert wäre.
+(4) Die Ermittlung personenbezogener Daten mit Bild- und Tonaufzeichnungsgeräten ist nur für die Abwehr gefährlicher Angriffe oder krimineller Verbindungen zulässig; sie darf unter den Voraussetzungen des Abs. 3 auch verdeckt erfolgen. Das Fernmeldegeheimnis bleibt unberührt. Unzulässig ist die Ermittlung personenbezogener Daten jedoch
+- 1. mit Tonaufzeichnungsgeräten, um nichtöffentliche und nicht in Anwesenheit eines Ermittelnden erfolgende Äußerungen aufzuzeichnen;
+- 2. mit Bildaufzeichnungsgeräten, um nichtöffentliches und nicht im Wahrnehmungsbereich eines Ermittelnden erfolgendes Verhalten aufzuzeichnen.
+(4a) Die verdeckte Ermittlung (Abs. 3) und der Einsatz von Bild- und Tonaufzeichnungsgeräten (Abs. 4) sind zur Abwehr einer kriminellen Verbindung nur zulässig, wenn die Begehung von mit beträchtlicher Strafe bedrohten Handlungen (§ 17) zu erwarten ist. Bei jeglichem Einsatz von Bild- und Tonaufzeichnungsgeräten ist besonders darauf zu achten, dass Eingriffe in die Privatsphäre der Betroffenen die Verhältnismäßigkeit (§ 29) zum Anlass wahren.
 (5) Ist zu befürchten, daß es bei einer Zusammenkunft zahlreicher Menschen zu gefährlichen Angriffen gegen Leben, Gesundheit oder Eigentum von Menschen kommen werde, so dürfen die Sicherheitsbehörden zur Vorbeugung solcher Angriffe personenbezogene Daten Anwesender mit Bild- und Tonaufzeichnungsgeräten ermitteln; sie haben dies jedoch zuvor auf solche Weise anzukündigen, daß es einem möglichst weiten Kreis potentieller Betroffener bekannt wird. Die auf diese Weise ermittelten Daten dürfen auch zur Abwehr und Aufklärung gefährlicher Angriffe, die sich während der Zusammenkunft ereignen, verarbeitet werden.
 
 ## § 54a
@@ -784,13 +798,13 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 § 61. Die Sicherheitsbehörden sind ermächtigt, die von ihnen verwendeten personenbezogenen Daten zu aktualisieren, wenn sie aktuellere Daten rechtmäßig ermittelt haben.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12066016","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 62","id":"NOR40010891","since":"2000-10-01","amended_by":"BGBl. I Nr. 85/2000"} -->
 
 **Auskunftsrecht**
 § 62. (1) § 11 des Datenschutzgesetzes findet auf alle nach diesem Hauptstück, nach § 149d Abs. 1 Z 1 StPO sowie zur Verhinderung von strafbaren Handlungen nach § 149d Abs. 1 Z 3 StPO ermittelten und verarbeiteten personenbezogenen Daten Anwendung. Insoweit Daten nicht automationsunterstützt verarbeitet wurden oder Protokolldaten gemäß § 56 Abs. 2 betroffen sind, ist die Auskunft binnen drei Monaten zu erteilen.
 (2) In jenen Fällen, in denen
 - 1. die Behörde keine Daten des Antragstellers ermittelt oder verarbeitet hat oder
-- 2. das Wissen des Betroffenen um die Existenz oder den Inhalt des Datensatzes, die Fahndung, die Abwehr gefährlicher Angriffe oder die Abwehr bandenmäßiger oder organisierter Kriminalität gefährden oder erheblich erschweren würde,
+- 2. das Wissen des Betroffenen um die Existenz oder den Inhalt des Datensatzes die Fahndung, die Abwehr gefährlicher Angriffe, die Abwehr krimineller Verbindungen oder die erweiterte Gefahrenerforschung gefährden oder erheblich erschweren würde,
 hat die Auskunft zu lauten: „Es wurden keine der Auskunftspflicht unterliegenden Daten ermittelt oder verarbeitet.“
 (3) In jenen Fällen, in denen die Behörde über die Daten des Betroffenen
 - 1. vollständig oder
@@ -799,6 +813,25 @@ hat die Auskunft mit dem Satz zu enden: „Im übrigen wurden keine der Auskunft
 (4) Der Adressat einer Auskunft kann bei der Datenschutzkommission den Antrag stellen, die Gesetzmäßigkeit der Auskunft zu prüfen. Hat die Datenschutzkommission gegen die Gesetzmäßigkeit der erteilten Auskunft Bedenken, so hat sie ein Verfahren nach § 41 des Datenschutzgesetzes einzuleiten und den Antragsteller vom Ergebnis der Prüfung zu verständigen. Dies gilt auch für den Fall, daß die Behörde binnen drei Monaten keine Auskunft erteilt.
 (5) Vertritt die Datenschutzkommission in ihrer Empfehlung (§ 41 des Datenschutzgesetzes) die Auffassung, daß die Auskunft der Behörde dem Gesetz nicht entspricht, und kommt der Bundesminister für Inneres der Empfehlung der Datenschutzkommission, die Auskunft zu erteilen, nicht nach, dann hat die Datenschutzkommission nach Abwägung der in der Stellungnahme vorgebrachten Gründe die gesetzmäßige Auskunft zu erteilen.
 (6) Eingaben gemäß Abs. 1 und 4 sowie die daraufhin ergehenden Erledigungen sind von Stempelgebühren und Verwaltungsabgaben befreit.
+
+## § 62a
+<!-- {"label":"§ 62a","id":"NOR40010892","since":"2000-10-01","amended_by":"BGBl. I Nr. 85/2000"} -->
+
+Unterrichtung von Ermittlungen
+§ 62a. Die Sicherheitsbehörden sind verpflichtet, den Rechtsschutzbeauftragten (§ 62b) von der Ermittlung personenbezogener Daten durch verdeckte Ermittlung (§ 54 Abs. 3) oder durch den verdeckten Einsatz von Bild- oder Tonaufzeichnungsgeräten (§ 54 Abs. 4) unter Angabe der für die Ermittlung wesentlichen Gründe in Kenntnis zu setzen, sofern die Identität des Betroffenen bekannt ist. Die Unterrichtung hat ohne unvertretbaren Verwaltungsaufwand zu erfolgen; dem Rechtsschutzbeauftragten sind die erforderlichen Auskünfte zu erteilen.
+
+## § 62b
+<!-- {"label":"§ 62b","id":"NOR40010893","since":"2000-10-01"} -->
+
+Besonderer Rechtsschutz im Ermittlungsdienst
+§ 62b. (1) Der Bundesminister für Inneres bestellt nach Anhörung der Präsidenten des Nationalrates sowie der Präsidenten des Verfassungsgerichtshofes und des Verwaltungsgerichtshofes einen Rechtsschutzbeauftragten und zwei Stellvertreter für die Dauer von zwei Jahren; Wiederbestellungen sind zulässig.
+(2) Der Rechtsschutzbeauftragte muss besondere Kenntnisse und Erfahrungen auf dem Gebiet der Grund- und Freiheitsrechte aufweisen und mindestens fünf Jahre in einem Beruf tätig gewesen sein, in dem der Abschluss des Studiums der Rechtswissenschaften Berufsvoraussetzung ist. Richter und Staatsanwälte des Dienststandes, Rechtsanwälte, die in die Liste der Rechtsanwälte eingetragen sind, und andere Personen, die vom Amt eines Geschworenen oder Schöffen ausgeschlossen oder zu diesem nicht zu berufen sind (§§ 2 und 3 des Geschworenen- und Schöffengesetzes 1990) dürfen nicht bestellt werden.
+(3) Die Bestellung des Rechtsschutzbeauftragten erlischt bei Verzicht, im Todesfall oder mit Ende der Bestellungsdauer. Wenn ein Grund besteht, die volle Unbefangenheit des Rechtsschutzbeauftragten oder eines Stellvertreters in Zweifel zu ziehen, hat sich dieser des Einschreitens in der Sache zu enthalten.
+(4) Der Rechtsschutzbeauftragte ist in Ausübung seines Amtes unabhängig und an keine Weisungen gebunden. Er unterliegt der Amtsverschwiegenheit. Der Bundesminister für Inneres stellt dem Rechtsschutzbeauftragten die zur Bewältigung der administrativen Tätigkeit notwendigen Personal- und Sacherfordernisse zur Verfügung. Dem Rechtsschutzbeauftragten und seinen Stellvertretern gebührt für die Erfüllung ihrer Aufgaben eine Entschädigung; der Bundesminister für Inneres ist ermächtigt, mit Verordnung Pauschalsätze für die Bemessung dieser Entschädigung festzusetzen.
+(5) Der Rechtsschutzbeauftragte ist zur rechtlichen Kontrolle der erweiterten Gefahrenerforschung (§ 21 Abs. 3) berufen. Hiefür sind ihm Einblick in alle erforderlichen Unterlagen zu gewähren und die erforderlichen Auskünfte zu erteilen; insofern kann ihm gegenüber Amtsverschwiegenheit nicht geltend gemacht werden. Dies gilt jedoch nicht für Auskünfte und Unterlagen, insbesondere über Quellen, deren Bekanntwerden die nationale Sicherheit oder die Sicherheit von Menschen gefährden würde.
+(6) Der Rechtsschutzbeauftragte erstattet dem Bundesminister für Inneres jährlich einen Bericht über die Wahrnehmung der erweiterten Gefahrenerforschung durch die Sicherheitsbehörden. Diesen Bericht hat der Bundesminister für Inneres dem ständigen Unterausschuss des Ausschusses für innere Angelegenheiten zur Überprüfung von Maßnahmen zum Schutz der verfassungsmäßigen Einrichtungen und ihrer Handlungsfähigkeit auf dessen Verlangen im Rahmen des Auskunfts- und Einsichtsrechtes nach Art. 52a Abs. 2 B-VG zugänglich zu machen.
+(7) Sicherheitsbehörden, denen sich eine Aufgabe gemäß § 21 Abs. 3 stellt, haben unverzüglich den Bundesminister für Inneres zu verständigen. Dieser hat dem Rechtsschutzbeauftragten Gelegenheit zur Äußerung zu geben, sofern der Rechtsschutzbeauftragte ein entsprechendes Verlangen gestellt hat.
+(8) Nimmt der Rechtsschutzbeauftragte wahr, dass durch Verwenden personenbezogener Daten Rechte von Betroffenen verletzt worden sind, die von dieser Datenverwendung keine Kenntnis haben, so ist er zu deren Information oder, sofern eine solche aus den Gründen des § 62 Abs. 2 Z 2 nicht erfolgen kann, zur Erhebung einer Beschwerde an die Datenschutzkommission nach § 90 befugt. Im gesamten Verfahren ist auf § 62 Abs. 2 Z 2 Bedacht zu nehmen.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12063365","since":"1993-05-01"} -->
