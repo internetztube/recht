@@ -178,7 +178,7 @@ Wissenschaftliche Beiräte für Gesundheit und Ernährungssicherheit
 (8) Zur Beratung der Agentur, des Bundesministers für Gesundheit und Frauen sowie des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in fachübergreifenden Angelegenheiten kann eine Konferenz der wissenschaftlichen Beiräte für Gesundheit und Ernährungssicherheit einberufen werden, in die jeder Beirat zwei Mitglieder entsendet.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40044430","since":"2003-08-27","amended_by":"BGBl. I Nr. 78/2003"} -->
+<!-- {"label":"§ 12","id":"NOR40054052","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 Bundesmittel
 § 12. (1) Der Bund hat der Agentur für die Aufwendungen, die ihr im Zusammenhang mit der Erfüllung der in den §§ 6 und 8 angeführten Aufgaben entstehen,
@@ -193,7 +193,7 @@ zu leisten.
 (4) Darüber hinaus hat der Bund der Agentur für die Rückzahlung zum 1. Juni 2002 bestehender Verbindlichkeiten aus der Bauträgerfinanzierung betreffend die in § 18 angeführten nachgeordneten Dienststellenbereiche für das Jahr 2002 5,3778 Millionen Euro, für das Jahr 2003 5,3778 Millionen Euro sowie für das Jahr 2004 6,0246 Millionen Euro, und zwar jeweils nach Maßgabe der Tilgungsfälligkeiten, zu leisten.
 (5) Zusätzlich zu der Zuwendung gemäß Abs. 1 kann der Bund nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel, insbesondere auf Grund der Übertragung weiterer Aufgaben gemäß § 19 Abs. 2, die Erhöhung der Aufwendungen gemäß Abs. 1 unter der Voraussetzung vergüten, dass dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung der Agentur und wirtschaftlicher Führung der Geschäfte und unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
 (6) Im Jahre 2004, jedoch längstens bis zum 30. Juni des genannten Jahres, ist die wirtschaftliche Entwicklung der Agentur anhand geeigneter von der Agentur vorzulegender Unterlagen zu überprüfen. Entsprechend dem Ergebnis der Bewertung der wirtschaftlichen Entwicklung, die durch den Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Gesundheit und Frauen und dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft vorzunehmen ist, hat erforderlichenfalls eine Kürzung oder Erhöhung der Basiszuwendung zu erfolgen.
-(7) Die in den Abs. 1 bis 6 genannten Beträge sind jeweils je zur Hälfte vom Bundesministerium für Gesundheit und Frauen und vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu tragen.
+(7) Die in den Abs. 1 bis 6 genannten Beträge sind jeweils je zur Hälfte vom Bundesministerium für Gesundheit und Frauen und vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu tragen. Beträge gemäß Abs. 5, die aufgrund der Übertragung weiterer Aufgaben gemäß § 19 Abs. 2 vergütet werden, sind jedoch zur Gänze vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu tragen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40044431","since":"2003-08-27","amended_by":"BGBl. I Nr. 78/2003"} -->
@@ -283,7 +283,7 @@ Vermögensübertragung
 (9) Die Bestimmungen des Arbeitsinspektionsgesetzes 1993 - ArbIG, BGBl. Nr. 27/1993, finden auf die Arbeitsstätten der Agentur erst ab 1. Jänner 2005 Anwendung.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40029392","since":"2002-04-20"} -->
+<!-- {"label":"§ 19","id":"NOR40054053","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 Schlussbestimmungen
 § 19. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
@@ -304,6 +304,7 @@ Schlussbestimmungen
 (14) Die Bestimmungen des Bundesbediensteten-Sozialplangesetzes, BGBl. I Nr. 6/2001, finden auf die Vertragsbediensteten gemäß § 13 Abs. 7 bis 9 sinngemäß Anwendung.
 (15) Einnahmen aus Tätigkeiten gemäß den §§ 6 und 8, wie insbesondere Gebühreneinnahmen, sind Einnahmen der Agentur. Die Agentur hat die Bücher in Bezug auf die Aufgaben gemäß § 8 Abs. 7 in einem gesonderten Rechnungskreis und kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss der Agentur dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen.
 (16) Die Agentur hat sicherzustellen, dass die Entlohnung ihrer Dienstnehmer nicht von der Anzahl oder dem Ergebnis von oder von den Einnahmen aus Untersuchungen für Privatpersonen gemäß § 45 Lebensmittelgesetz 1975 oder aus vergleichbarer Untersuchungstätigkeit im Veterinärbereich (§ 8 Abs. 2 Z 7) abhängt.
+(17) Die Untersuchung und Begutachtung von Proben, die nach den aufgrund des Pflanzenschutzgrundsatzgesetzes, BGBl. I Nr. 140/1999, erlassenen Pflanzenschutzgesetzen der Länder in amtlicher Probenahme gezogen und an die Agentur zur Untersuchung und Begutachtung übermittelt werden, gilt als amtliche Feststellung im Sinne des Artikels 2 Abs. 1 lit. i der Richtlinie 2000/29/EG über Maßnahmen zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse (ABl. Nr. L 169 vom 10. Juli 2000, S 1).
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40044434","since":"2003-08-27","amended_by":"BGBl. I Nr. 78/2003"} -->
