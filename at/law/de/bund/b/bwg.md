@@ -69,7 +69,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt.
 (5) Bei der Entscheidung von Rechtsstreitigkeiten aus Bankgeschäften ist der Einwand, daß dem Anspruch ein als Spiel oder Wette zu beurteilendes Differenzgeschäft zugrunde liegt, unzulässig, sofern zumindest eine Vertragspartei zur gewerblichen Durchführung solcher Bankgeschäfte berechtigt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40033123","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 2","id":"NOR40053539","since":"2004-07-15","amended_by":"BGBl. I Nr. 70/2004"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind:
@@ -141,7 +141,7 @@ eine Zweigstelle betreiben oder Dienstleistungen erbringen;
   - f) in § 93 Abs. 5 Z 1;
 - 25. Finanz-Holdinggesellschaft: eine juristische Person oder ein Unternehmen,
   - a) die bzw. das kein Kreditinstitut ist,
-  - b) deren bzw. dessen Haupttätigkeit darin besteht, Beteiligungen zu erwerben oder zu halten oder eines oder mehrere der Geschäfte zu betreiben, die in den Ziffern 2 bis 12 der Liste im Anhang der Richtlinie 89/646/EWG angeführt sind,
+  - b) deren bzw. dessen Haupttätigkeit darin besteht, Beteiligungen zu erwerben oder zu halten oder eines oder mehrere der Geschäfte zu betreiben, die in den Ziffern 2 bis 12 der Liste im Anhang 1 der Richtlinie 2000/12/EG angeführt sind,
   - c) deren bzw. dessen nachgeordnete Institute (§ 30) ausschließlich oder überwiegend Kreditinstitute, Wertpapierfirmen oder Finanzinstitute sind, wobei nicht auf die Anzahl der nachgeordneten Institute, sondern auf wirtschaftliche Kriterien, insbesondere Bilanzsumme, Höhe des Eigenkapitals, Buchwert der Beteiligung, abzustellen ist, und
   - d) von deren bzw. dessen nachgeordneten Instituten mindestens eines ein Kreditinstitut oder eine Wertpapierfirma ist;
 - 26. gemischtes Unternehmen: eine juristische Person oder ein Unternehmen (worunter jede juristische Person zu verstehen ist), das weder ein Kreditinstitut, eine Wertpapierfirma noch eine Finanz-Holdinggesellschaft ist, und zu dessen Tochterunternehmen mindestens ein Kreditinstitut oder eine Wertpapierfirma gehört;
@@ -526,7 +526,7 @@ Aufsicht im Rahmen der Niederlassungs- und Dienstleistungsfreiheit
 § 19. Bei der Zustellung von Schriftstücken der zuständigen Behörde eines Aufnahmemitgliedstaates, die Aufforderungen im Sinne der §§ 16 Abs. 1 und 18 Abs. 1 enthalten, kann der Empfänger die Annahme gemäß § 12 Abs. 2 ZustellG nur dann verweigern, wenn diese Schriftstücke nicht in der Amtssprache eines Mitgliedstaates abgefaßt sind.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40020586","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 20","id":"NOR40053543","since":"2004-07-15","amended_by":"BGBl. I Nr. 70/2004"} -->
 
 **IV. Eigentümerbestimmungen und Bewilligungen**
 **Qualifizierte Beteiligungen an Kreditinstituten**
@@ -547,11 +547,11 @@ der Gerichtshof entscheidet im Verfahren außer Streitsachen.
 - 2. bis zur Feststellung der FMA, daß der Grund für die erfolgte Untersagung nicht mehr besteht.
 (7a) Verfügt ein Gerichtshof das Ruhen der Stimmrechte gemäß Abs. 6, so hat der Gerichtshof gleichzeitig einen Treuhänder zu bestellen, der den Anforderungen des § 5 Abs. 1 Z 3 zu entsprechen hat, und ihm die Ausübung der Stimmrechte zu übertragen. Im Fall des Abs. 7 hat die FMA beim gemäß Abs. 6 zuständigen Gerichtshof die Bestellung eines Treuhänders unverzüglich zu beantragen, wenn ihr bekannt wird, dass die Stimmrechte ruhen. Der Treuhänder hat Anspruch auf Ersatz seiner Auslagen und auf Vergütung für seine Tätigkeit, deren Höhe vom Gericht festzusetzen ist. Das Kreditinstitut und die betreffenden Aktionäre und sonstigen Anteilseigner haften dafür zur ungeteilten Hand. Gegen Beschlüsse, womit die Höhe der Vergütung des Treuhänders und der ihm zu ersetzenden Auslagen bestimmt wird, steht den Verpflichteten der Rekurs offen. Gegen die Entscheidung des Oberlandesgerichtes findet ein weiterer Rechtszug nicht statt.
 (8) Die FMA hat vor der Entscheidung über eine allfällige Untersagung eines Beteiligungserwerbes die zuständigen Behörden eines anderen Mitgliedstaates zu informieren, wenn es sich bei dem Erwerber der in Abs. 1 und 2 genannten Beteiligungen
-- 1. um ein in einem anderen Mitgliedstaat zugelassenes Kreditinstitut im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG oder
+- 1. um ein in einem anderen Mitgliedstaat zugelassenes Kreditinstitut im Sinne von Art. 1 Nummer 1 der Richtlinie 2000/12/EG in der Fassung der Richtlinie 2000/28/EG oder
 - 2. um eine in einem anderen Mitgliedstaat zugelassene Wertpapierfirma oder
-- 3. um ein Mutterunternehmen eines in einem anderen Mitgliedstaat zugelassenen Kreditinstitutes im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG oder
+- 3. um ein Mutterunternehmen eines in einem anderen Mitgliedstaat zugelassenen Kreditinstitutes im Sinne von Art. 1 Nummer 1 der Richtlinie 2000/12/EG in der Fassung der Richtlinie 2000/28/EG oder
 - 4. um ein Mutterunternehmen einer in einem anderen Mitgliedstaat zugelassenen Wertpapierfirma oder
-- 5. um jemanden handelt, der ein in einem anderen Mitgliedstaat zugelassenes Kreditinstitut im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG oder eine in einem anderen Mitgliedstaat zugelassene Wertpapierfirma kontrolliert, und wenn auf Grund des Erwerbes das Kreditinstitut oder die Wertpapierfirma, an dem oder an der der Erwerber eine Beteiligung zu halten beabsichtigt, zu einem Tochterunternehmen wird oder vom Erwerber kontrolliert wird.
+- 5. um jemanden handelt, der ein in einem anderen Mitgliedstaat zugelassenes Kreditinstitut im Sinne von Art. 1 Nummer 1 der Richtlinie 2000/12/EG in der Fassung der Richtlinie 2000/28/EG oder eine in einem anderen Mitgliedstaat zugelassene Wertpapierfirma kontrolliert, und wenn auf Grund des Erwerbes das Kreditinstitut oder die Wertpapierfirma, an dem oder an der der Erwerber eine Beteiligung zu halten beabsichtigt, zu einem Tochterunternehmen wird oder vom Erwerber kontrolliert wird.
 (9) Soweit Vorgänge im Sinne von Abs. 1 und 2 gemäß § 21 Abs. 1 Z 1 bis 4 bewilligungspflichtig sind, sind die Abs. 1 bis 4 und 5 erster Satz nicht anzuwenden.
 
 ## § 21
@@ -1550,7 +1550,7 @@ keine qualifizierte Beteiligung halten, deren Buchwert 15 vH ihrer anrechenbaren
 (4) Werden die in den Abs. 1 und 2 festgelegten Grenzen überschritten, so sind in Höhe der über diese Grenzen hinausgehenden qualifizierten Beteiligungen anrechenbare Eigenmittel zu halten. Werden sowohl die Grenze des Abs. 1 als auch des Abs. 2 überschritten, so ist nur die höhere der beiden Überschreitungen maßgeblich.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40034337","since":"2002-09-01","amended_by":"BGBl. I Nr. 131/2002"} -->
+<!-- {"label":"§ 30","id":"NOR40053547","since":"2004-07-15","amended_by":"BGBl. I Nr. 70/2004"} -->
 
 **VI. Kreditinstitutsgruppe**
 § 30. (1) Eine Kreditinstitutsgruppe liegt vor, wenn ein übergeordnetes Institut (Kreditinstitut oder eine Finanz-Holdinggesellschaft) mit Sitz im Inland bei einem oder mehreren Kreditinstituten, Finanzinstituten, Wertpapierfirmen oder Unternehmen mit bankbezogenen Hilfsdiensten (nachgeordnete Institute) mit Sitz im Inland oder Ausland
@@ -1561,11 +1561,11 @@ keine qualifizierte Beteiligung halten, deren Buchwert 15 vH ihrer anrechenbaren
 - 5. tatsächlich beherrschenden Einfluß ausübt,
 - 6. auf Grund eines Vertrages mit einem oder mehreren Gesellschaftern des Unternehmens das Recht zur Entscheidung besitzt, wie Stimmrechte der Gesellschafter, soweit sie mit seinen eigenen Stimmrechten zur Erreichung der Mehrheit aller Stimmen erforderlich sind, bei Bestellung oder Abberufung der Mehrheit der Mitglieder des Leitungs- oder Aufsichtsorgans auszuüben sind, oder
 - 7. mindestens 20 vH der Stimmrechte oder des Kapitals des nachgeordneten Instituts direkt oder indirekt hält, und diese Beteiligung von einem gruppenangehörigen Unternehmen gemeinsam mit einem oder mehreren Unternehmen geleitet wird, die nicht der Kreditinstitutsgruppe angehören.
-Als Finanzinstitute im Sinne dieser Bestimmung gelten auch Unternehmen, die als gemeinnützige Bauvereinigungen anerkannt sind, und Unternehmen, die gemäß Art. 2 der Richtlinie 77/780/EWG dauernd von der Anwendung der für Kreditinstitute geltenden Richtlinien ausgeschlossen sind. Zentralbanken der Mitgliedstaaten gelten nicht als Finanzinstitute.
+Als Finanzinstitute im Sinne dieser Bestimmung gelten auch Unternehmen, die als gemeinnützige Bauvereinigungen anerkannt sind, und Unternehmen, die im Sinne von Art. 2 der Richtlinie 2000/12/EG dauernd von der Anwendung der für Kreditinstitute geltenden Richtlinien ausgeschlossen sind. Zentralbanken der Mitgliedstaaten gelten nicht als Finanzinstitute.
 (2) Ergänzend zu Abs. 1 liegt eine Kreditinstitutsgruppe vor, wenn eine Finanz-Holdinggesellschaft ihren Sitz in einem anderen Mitgliedstaat hat und
 - 1. der Finanz-Holdinggesellschaft mindestens ein Kreditinstitut mit Sitz im Inland nachgeordnet ist (Abs. 1 Z 1 bis 7),
-- 2. der Gruppe jedoch kein in einem Mitgliedstaat zugelassenes Kreditinstitut im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG, das seinen Sitz im Sitzstaat der Finanz-Holdinggesellschaft hat, als nachgeordnetes Institut angehört, und
-- 3. das Kreditinstitut mit Sitz im Inland eine höhere Jahresbilanzsumme hat als jedes andere in einem Mitgliedstaat zugelassene gruppenangehörige Kreditinstitut im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG; bei gleich hoher Bilanzsumme entscheidet, wer zuerst die Zulassung erhalten hat.
+- 2. der Gruppe jedoch kein in einem Mitgliedstaat zugelassenes Kreditinstitut im Sinne von Art. 1 Nummer 1 der Richtlinie 2000/12/EG in der Fassung der Richtlinie 2000/28/EG, das seinen Sitz im Sitzstaat der Finanz-Holdinggesellschaft hat, als nachgeordnetes Institut angehört, und
+- 3. das Kreditinstitut mit Sitz im Inland eine höhere Jahresbilanzsumme hat als jedes andere in einem Mitgliedstaat zugelassene gruppenangehörige Kreditinstitut im Sinne von Art. 1 Nummer 1 der Richtlinie 2000/12/EG in der Fassung der Richtlinie 2000/28/EG; bei gleich hoher Bilanzsumme entscheidet, wer zuerst die Zulassung erhalten hat.
 (2a) Ergänzend zu Abs. 1 und 2 liegt eine Kreditinstitutsgruppe vor, wenn sich ein Zentralinstitut und Institute, die dem Zentralinstitut im Sinne des § 23 Abs. 13 Z 6 angeschlossen sind, vertraglich verpflichtet haben,
 - 1. ein Früherkennungssystem in sinngemäßer Anwendung des § 61 Abs. 1 für wirtschaftliche Fehlentwicklungen einzurichten,
 - 2. einander bei wirtschaftlichen Schwierigkeiten durch finanzielle oder sonstige Maßnahmen zu unterstützen,
@@ -1576,7 +1576,7 @@ Die Errichtung des Früherkennungssystems und die Unterstützung bei wirtschaftl
 (4) Eine Kreditinstitutsgruppe liegt hinsichtlich folgender übergeordneter Institute nicht vor:
 - 1. Das Kreditinstitut mit Sitz im Inland ist gleichzeitig einem anderen Kreditinstitut mit Sitz im Inland nachgeordnet;
 - 2. die Finanz-Holdinggesellschaft mit Sitz im Inland ist gleichzeitig einem Kreditinstitut mit Sitz im Inland oder einer Finanz-Holdinggesellschaft mit Sitz im Inland nachgeordnet;
-- 3. die Finanz-Holdinggesellschaft mit Sitz im Inland ist gleichzeitig nachgeordnetes Institut eines in einem Mitgliedstaat zugelassenen Kreditinstitutes im Sinne von Art. 1 erster Gedankenstrich der Richtlinie 77/780/EWG.
+- 3. die Finanz-Holdinggesellschaft mit Sitz im Inland ist gleichzeitig nachgeordnetes Institut eines in einem Mitgliedstaat zugelassenen Kreditinstitutes im Sinne von Art. 1 Nummer 1 der Richtlinie 2000/12/EG in der Fassung der Richtlinie 2000/28/EG.
 (5) Übergeordnetes Kreditinstitut einer Kreditinstitutsgruppe ist jenes Kreditinstitut mit Sitz im Inland, das selbst keinem anderen gruppenangehörigen Kreditinstitut mit Sitz im Inland nachgeordnet ist. Erfüllen mehrere Kreditinstitute diese Voraussetzung, so gilt dasjenige von ihnen als übergeordnetes Kreditinstitut, das die höchste Bilanzsumme hat. Übergeordnetes Kreditinstitut einer Kreditinstitutsgruppe gemäß Abs. 2a ist das Zentralinstitut.
 (6) Das übergeordnete Kreditinstitut ist für die Einhaltung der Bestimmungen dieses Bundesgesetzes, die für die Kreditinstitutsgruppe gelten, verantwortlich.
 (7) Die Institute der Kreditinstitutsgruppe haben angemessene interne Kontrollverfahren einzurichten und dem übergeordneten Kreditinstitut alle für die Konsolidierung erforderlichen Unterlagen zu übermitteln und Auskünfte zu erteilen. Sie haben einander außerdem alle erforderlich erscheinenden Informationen zu geben, um auch für die Kreditinstitutsgruppe eine angemessene Risikobegrenzung im Sinne des § 39 sicherzustellen. Ferner haben Unternehmen, an denen ein Kreditinstitut beteiligt ist, Auskünfte über jene Beteiligungen zu erteilen, die zur Feststellung der Konsolidierungspflicht des übergeordneten Kreditinstitutes in bezug auf indirekte Beteiligungen erforderlich sind.
@@ -2374,7 +2374,7 @@ Die Weiterleitung dieser Auskünfte kann auch über die Europäische Zentralbank
 (9) Dem Staatskommissär und dessen Stellvertreter ist vom Bundesministerium für Finanzen eine Vergütung (Funktionsgebühr) zu leisten, die in einem angemessenen Verhältnis zu der mit der Aufsicht verbundenen Arbeit und zu den Aufwendungen hiefür steht. Jedem Kreditinstitut, bei dem ein Staatskommissär und dessen Stellvertreter bestellt sind, ist ein vom Bundesministerium für Finanzen zu bestimmender und an das Bundesministerium für Finanzen zu entrichtender jährlicher Pauschalbetrag (Aufsichtsgebühr) vorzuschreiben. Die Aufsichtsgebühr hat in einem angemessenen Verhältnis zu den mit der Aufsicht verbundenen Aufwendungen zu stehen.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40020677","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 77","id":"NOR40053556","since":"2004-07-15","amended_by":"BGBl. I Nr. 70/2004"} -->
 
 **Internationale Zusammenarbeit und Datenverarbeitung**
 § 77. (1) Die Erteilung von amtlichen Auskünften durch die FMA an ausländische Bankaufsichtsbehörden ist zulässig, wenn
@@ -2402,40 +2402,41 @@ Die Weiterleitung dieser Auskünfte kann auch über die Europäische Zentralbank
 - 16. Großkreditevidenz und vergleichbare Einrichtungen im Ausland;
 - 17. Einlagensicherung und Anlegerentschädigung;
 - 18. Maßnahmen gemäß § 70 Abs. 2, den Eintritt von Überschuldung oder Zahlungsunfähigkeit, Geschäftsaufsicht, Konkurs und Abwicklung;
-- 19. Meldungen, die von zuständigen Behörden von Mitgliedstaaten gemäß § 2 Z 5 und von solchen Drittländern, mit denen der Rat der Europäischen Union in Anwendung des Art. 8 der Richtlinie 92/30/EWG ein Abkommen geschlossen hat, im Rahmen der Zusammenarbeit gemäß den in Abs. 5 genannten Richtlinienbestimmungen oder Abkommen eingelangt sind sowie
+- 19. Meldungen, die von zuständigen Behörden von Mitgliedstaaten gemäß § 2 Z 5 und von solchen Drittländern, mit denen der Rat der Europäischen Union in Anwendung des Art. 25 der Richtlinie 2000/12/EG ein Abkommen geschlossen hat, im Rahmen der Zusammenarbeit gemäß den in Abs. 5 genannten Richtlinienbestimmungen oder Abkommen eingelangt sind sowie
 - 20. Auskünfte, die gemäß Abs. 2 oder gemäß einer zwischenstaatlichen Vereinbarung gemäß § 77a erteilt wurden.
 (5) Die Erteilung von Auskünften und die Übermittlung von Unterlagen einschließlich der Weiterleitung von Daten gemäß Abs. 4 ist im Rahmen der Amtshilfe zulässig sowie an
 - 1. zuständige Behörden von Mitgliedstaaten gemäß § 2 Z 5;
-- 2. zuständige Behörden von Drittländern, mit denen der Rat der Europäischen Union in Anwendung des Art. 8 der Richtlinie 92/30/EWG ein Abkommen geschlossen hat;
+- 2. zuständige Behörden von Drittländern, mit denen der Rat der Europäischen Union in Anwendung des Art. 25 der Richtlinie 2000/12/EG ein Abkommen geschlossen hat;
 - 3. zuständige Behörden von sonstigen Drittländern, soweit die Zusammenarbeit auch im österreichischen bankaufsichtlichen Interesse erforderlich ist und internationalen Gepflogenheiten entspricht.
-Die Auskunftserteilung und Informationsübermittlung gemäß Z 1 bis 3 ist jeweils zulässig, soweit dies für die Erfüllung der Aufgaben der zuständigen Behörden gemäß Art. 7 Abs. 1 der Richtlinie 77/780/EWG, Art. 12 Abs. 2 der Richtlinie 77/780/EWG in der Fassung der Richtlinie 89/646/EWG und Art. 7 der Richtlinie 92/30/EWG, jeweils in der Fassung der Richtlinie 95/26/EG, erforderlich ist, wobei der Informationsaustausch mit zuständigen Behörden gemäß Z 2 und 3 der Erfüllung von Aufsichtsaufgaben gemäß Art. 12 Abs. 3 der Richtlinie 77/780/EWG in der Fassung der Richtlinie 98/33/EG dienen muss. Die zuständigen Behörden gemäß Z 2 und 3 müssen überdies einem Art. 12 Abs. 1 der Richtlinie 77/780/EWG entsprechenden Berufsgeheimnis unterliegen. Die FMA darf Informationen gemäß Abs. 4 Z 19 in allen Fällen nur weiterleiten, wenn dies von der zuständigen Behörde, die die betreffende Information übermittelt hat, ausdrücklich gestattet wurde.
+Die Auskunftserteilung und Informationsübermittlung gemäß Z 1 bis 3 ist jeweils zulässig, soweit dies für die Erfüllung der Aufgaben der zuständigen Behörden gemäß Art. 28, 30 Abs. 2 und 56 der Richtlinie 2000/12/EG in der Fassung der Richtlinie 2002/87/EG oder Art. 11 Abs. 1 der Richtlinie 2002/87/EG erforderlich ist. Der Informationsaustausch mit den zuständigen Behörden gemäß Z 2 und 3 muss im Sinne des Art. 30 Abs. 3 der Richtlinie 2000/12/EG, unter der Bedingung eines mit Art. 30 Abs. 1 der Richtlinie 2000/12/EG gleichwertigen Berufsgeheimnisses, der Erfüllung von Aufsichtsaufgaben der zuständigen Behörden dienen. Die FMA darf Informationen gemäß Abs. 4 Z 19 nur weiterleiten, wenn dies von der zuständigen Behörde, die die betreffende Information übermittelt hat, ausdrücklich gestattet wurde.
 (6) Wird die FMA von einer zuständigen Behörde eines Mitgliedstaates oder eines Drittlandes gemäß Abs. 5 Z 2 oder 3 ersucht, dieser Behörde vorliegende Informationen über
 - 1. ein Kreditinstitut,
 - 2. eine Finanz-Holdinggesellschaft,
 - 3. ein Finanzinstitut,
 - 4. eine Wertpapierfirma,
 - 5. ein Unternehmen mit bankbezogenen Hilfsdiensten,
-- 6. ein gemischtes Unternehmen oder
-- 7. ein Tochterunternehmen der in Z 1 bis 6 genannten Unternehmen,
-jeweils mit Sitz im Inland, nachzuprüfen, so ist sie ermächtigt, die Durchführung der Prüfung durch die zuständige Behörde des Mitgliedstaates oder des Drittlandes zu gestatten, diese Prüfung selbst durchzuführen, andere Behörden in Anwendung des § 72 Abs. 1 im Wege der Amtshilfe darum zu ersuchen oder die Prüfung der Oesterreichischen Nationalbank bei Vorliegen der Voraussetzungen des § 70 Abs. 1 Z 3 zu übertragen. § 71 ist anzuwenden. Ferner können Wirtschaftsprüfer, der Bankprüfer, die zuständigen Prüfungs- und Revisionsverbände oder sonstige vom zu prüfenden Unternehmen unabhängige Sachverständige mit der Prüfung beauftragt werden. Die Durchführung der Prüfung durch die zuständige Behörde des Drittlandes darf nur zur Erfüllung der in Abs. 5 genannten Aufsichtsaufgaben und unter Wahrung des Berufsgeheimnisses gestattet werden.
+- 6. ein gemischtes Unternehmen,
+- 7. ein Tochterunternehmen der in Z 1 bis 6 genannten Unternehmen, oder
+- 8. eine gemischte Finanz-Holdinggesellschaft,
+jeweils mit Sitz im Inland, nachzuprüfen, so ist sie ermächtigt, die Durchführung der Prüfung durch die zuständige Behörde des Mitgliedstaates oder des Drittlandes zu gestatten, diese Prüfung selbst durchzuführen, andere Behörden in Anwendung des § 72 Abs. 1 im Wege der Amtshilfe darum zu ersuchen oder die Prüfung der Oesterreichischen Nationalbank bei Vorliegen der Voraussetzungen des § 70 Abs. 1 Z 3 zu übertragen. § 71 ist anzuwenden. Ferner können Wirtschaftsprüfer, der Bankprüfer, die zuständigen Prüfungs- und Revisionsverbände oder sonstige vom zu prüfenden Unternehmen unabhängige Sachverständige mit der Prüfung beauftragt werden. Die Durchführung der Prüfung durch die zuständige Behörde des Drittlandes darf nur zur Erfüllung der in Abs. 5 genannten Aufsichtsaufgaben und unter Wahrung des Berufsgeheimnisses gestattet werden. Nimmt die ersuchende Behörde die Prüfung nicht selbst vor, darf sie auf eigenen Wunsch dennoch bei der Prüfung anwesend sein.
 (7) Falls die zuständigen Behörden
 - 1. des Mitgliedstaates oder
 - 2. des Drittlandes gemäß Abs. 5 Z 2 oder 3,
-in dem das Mutterunternehmen seinen Sitz hat, die Beaufsichtigung auf konsolidierter Basis nicht selbst durchführen, können amtliche Auskünfte auch dann erteilt werden und Abkommen nach § 77a geschlossen werden, wenn Informationen an die Behörden weitergeleitet werden, die die Beaufsichtigung auf konsolidierter Basis selbst durchführen. Die Weitergabe solcher Informationen sowie gemäß § 77a Abs. 3 Z 2 ist jedoch nur zulässig, wenn sie ausschließlich Zwecken der konsolidierten Aufsicht dient, und ein dem Berufsgeheimnis gemäß Art. 12 Abs. 1 der Richtlinie 77/780/EWG entsprechender Geheimnisschutz besteht.
+in dem das Mutterunternehmen seinen Sitz hat, die Beaufsichtigung auf konsolidierter Basis nicht selbst durchführen, können amtliche Auskünfte auch dann erteilt werden und Abkommen nach § 77a geschlossen werden, wenn Informationen an die Behörden weitergeleitet werden, die die Beaufsichtigung auf konsolidierter Basis selbst durchführen. Die Weitergabe solcher Informationen sowie gemäß § 77a Abs. 3 Z 2 ist jedoch nur zulässig, wenn sie ausschließlich Zwecken der konsolidierten Aufsicht dient, und ein im Sinne von Art. 30 Abs. 1 der Richtlinie 2000/12/EG gleichwertiges Berufsgeheimnis besteht.
 (8) (Anm.: aufgehoben durch BGBl. I Nr. 97/2001)
 
 ## § 77a
-<!-- {"label":"§ 77a","id":"NOR40028730","since":"2002-04-01","amended_by":"BGBl. I Nr. 45/2002"} -->
+<!-- {"label":"§ 77a","id":"NOR40053558","since":"2004-07-15","amended_by":"BGBl. I Nr. 70/2004"} -->
 
 § 77a. (1) Der Bundesminister für Finanzen kann auf Vorschlag der FMA und nach Anhörung der Oesterreichischen Nationalbank folgende Abkommen mit zuständigen Behörden über die Vorgangsweise bei der Zusammenarbeit mit der FMA zur Überwachung und Beaufsichtigung der Kreditinstitute gemäß den §§ 69 bis 71 und 77 schließen, sofern der Bundesminister für Finanzen zum Abschluss von Übereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist:
 - 1. Abkommen mit zuständigen Behörden anderer Mitgliedstaaten;
-- 2. Abkommen mit zuständigen Behörden von Drittländern gemäß § 77 Abs. 5 Z 2 und 3, sofern der Informationsaustausch mit diesen zuständigen Behörden der Erfüllung von Aufsichtsaufgaben gemäß Art. 12 Abs. 3 der Richtlinie 77/780/EWG in der Fassung der Richtlinie 98/33/EG dient und die zuständigen Behörden einem Art. 12 Abs. 1 der Richtlinie 77/780/EWG entsprechenden Berufsgeheimnis unterliegen.
-(2) In den Abkommen gemäß Abs. 1 Z 1 ist insbesondere die Zusammenarbeit der FMA mit den zuständigen Behörden der Mitgliedstaaten hinsichtlich des in Art. 7 Abs. 1 der Richtlinie 77/780/EWG, in Art. 12 Abs. 2 der Richtlinie 77/780/EWG in der Fassung der Richtlinie 89/646/EWG und in Art. 7 der Richtlinie 92/30/EWG, jeweils in der Fassung der Richtlinie 95/26/EG, genannten Informationsaustausches zu regeln.
+- 2. Abkommen mit zuständigen Behörden von Drittländern gemäß § 77 Abs. 5 Z 2 und 3, sofern der Informationsaustausch mit diesen zuständigen Behörden im Sinne des Art. 30 Abs. 3 der Richtlinie 2000/12/EG, unter der Bedingung eines Art. 30 Abs. 1 der Richtlinie 2000/12/EG gleichwertigen Berufsgeheimnisses, der Erfüllung von Aufsichtsaufgaben dieser zuständigen Behörden dient.
+(2) In den Abkommen gemäß Abs. 1 Z 1 ist insbesondere die Zusammenarbeit der FMA mit den zuständigen Behörden der Mitgliedsstaaten hinsichtlich des in Art. 28, 30 Abs. 2 und 56 der Richtlinie 2000/12/EG in der Fassung der Richtlinie 2002/87/EG oder des in Art. 11 Abs. 1 der Richtlinie 2002/87/EG genannten Informationsaustausches zu regeln.
 (3) In den Abkommen gemäß Abs. 1 Z 2 ist insbesondere zu regeln:
 - 1. Der Erhalt der Informationen der FMA, die erforderlich sind, um Kreditinstitute oder Finanz-Holdinggesellschaften, die in Österreich niedergelassen sind und in einem Drittland eine Tochtergesellschaft in Form eines Kredit- oder Finanzinstituts haben oder an solchen Kredit- und Finanzinstituten eine Beteiligung halten, auf der Basis der konsolidierten Finanzlage zu beaufsichtigen;
 - 2. die Information der zuständigen Behörden von Drittländern, die erforderlich ist, um Mutterunternehmen mit Sitz in diesen Drittländern zu beaufsichtigen, die in Österreich eine Tochtergesellschaft in Form eines Kredit- oder Finanzinstitutes haben oder Beteiligungen an solchen Kredit- oder Finanzinstituten halten und
 - 3. die Voraussetzungen und die Zulässigkeit der Prüfung von auf konsolidierter Basis beaufsichtigten verbundenen Unternehmen in einem Abkommensstaat eines Kreditinstitutes oder einer Finanz-Holdinggesellschaft mit Sitz in dem anderen Abkommensstaat durch die zuständige Behörde des zuletzt genannten Abkommensstaates.
-(4) Sofern der Rat der Europäischen Union in Anwendung des Artikels 8 der Richtlinie 92/30/EWG mit Drittländern ein Rahmenabkommen geschlossen hat, sind die darin enthaltenen Grundsätze beim Abschluss von Abkommen gemäß Abs. 3 zu berücksichtigen.
+(4) Sofern der Rat der Europäischen Union in Anwendung des Art. 25 der Richtlinie 2000/12/EG mit Drittländern ein Rahmenabkommen geschlossen hat, sind die darin enthaltenen Grundsätze beim Abschluss von Abkommen gemäß Abs. 3 zu berücksichtigen.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40028731","since":"2002-04-01","amended_by":"BGBl. I Nr. 45/2002"} -->
@@ -2932,7 +2933,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (8) Der Bankprüfer hat die ordnungsmäßige Abwicklung der Einziehung, insbesondere die korrekte Ermittlung der Zuzahlung gemäß Abs. 3 und des Abfindungsbetrages gemäß Abs. 4 sowie die Erfüllung des Abs. 7 zu bestätigen.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40041852","since":"2004-01-01","amended_by":"BGBl. I Nr. 35/2003"} -->
+<!-- {"label":"§ 103","id":"NOR40053559","since":"2004-07-15","amended_by":"BGBl. I Nr. 70/2004"} -->
 
 **XXIV. Übergangs- und Schlußbestimmungen**
 **Übergangsbestimmungen**
@@ -3065,6 +3066,7 @@ Bis zum 31. Dezember 1999 hat das übergeordnete Kreditinstitut auch für Mutter
 Revisoren, die gemäß den bis zum Inkrafttreten dieser Bestimmung geltenden Vorschriften zur Bankprüfung befugt waren und diese Pflichtprüfungstätigkeit tatsächlich ausgeübt haben, gelten als zugelassene Revisoren im Sinne des § 13 GenRevG 1997. Diese Zulassung als Bankprüfer ist von den Revisoren bis zum 30. September 1999 unter Nachweis der bisherigen Tätigkeit dem Bundesministerium für Justiz zu melden und von diesem in der Liste der zugelassenen Revisoren (§ 13 Abs. 2 GenRevG 1997) ersichtlich zu machen. Die zur Bankprüfung berechtigten Revisoren sind bei der Eintragung in die Liste der zugelassenen Revisoren mit einem Zusatz zu kennzeichnen, der auf die Berechtigung zur Bankprüfung gemäß § 61 BWG hinweist.
 - 29. (zu § 63 Abs. 1)
 § 63 Abs. 1 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1994 beginnen.
+- 29a. § 23 Abs. 13 , § 23 Abs. 14 Z 8, § 24 Abs. 1, § 30 Abs. 7a, § 30 Abs. 9a, § 63 Abs. 4 Z 2b, § 69, § 70 Abs. 4, § 70a Abs. 5 und § 73 Abs. 3 sind erstmals für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2004 beginnen.
 - 30. (zu § 64 Abs. 1 Z 4)
 § 64 Abs. 1 Z 4 ist erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1995 beginnen. Für Geschäftsjahre, die vor dem 31. Dezember 1996 enden, gilt folgende Regelung:
 Die Gliederung der im § 64 Abs. 1 Z 4 bestimmten Forderungen und Verbindlichkeiten hat auf der Grundlage der ursprünglich vereinbarten Laufzeit oder Kündigungsfrist zu erfolgen.
@@ -3167,7 +3169,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40043675","since":"2003-08-27","amended_by":"BGBl. I Nr. 80/2003"} -->
+<!-- {"label":"§ 107","id":"NOR40053560","since":"2004-07-15","amended_by":"BGBl. I Nr. 70/2004"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3214,6 +3216,9 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (38) Die Abschnittsbezeichnung des XVI. und XVII. Abschnittes und die Bestimmungen der §§ 6 Abs. 2, 7a, 70 Abs. 2b, § 73 Abs. 1 Z 1, §§ 81, 81a bis 81m und § 83 Abs. 4 bis Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2003 treten mit 5. Mai 2004 in Kraft; § 7 Abs. 1 Z 4 und 5 und die Abschnittsbezeichnung vor § 82 treten mit 5. Mai 2004 außer Kraft.
 (39) § 1 Abs. 1 Z 13a, § 3 Abs. 2 Z 4, § 69 und § 70 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2003 treten mit 1. September 2003 in Kraft.
 (40) § 3 Abs. 4 in der Fassung des BGBl. I Nr. 80/2003 tritt mit 13. Februar 2004 in Kraft.
+(41) § 76 Abs. 2 Z 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2004 tritt mit 1. August 2004 in Kraft.
+(42) § 3 Abs. 1 Z 8 in der Fassung BGBl. I Nr. 70/2004 tritt mit 1. September 2004 in Kraft.
+(43) § 2 Z 25 lit. c bis e, § 2 Z 26, § 4 Abs. 5, § 20 Abs. 2a, § 23 Abs. 13, § 23 Abs. 14, § 24 Abs. 1, § 30 Abs. 7a, § 30 Abs. 9a, § 63 Abs. 4 Z 2b, § 69, § 70 Abs. 1 Z 3, § 70 Abs. 4, § 70a Abs. 5, § 73 Abs. 3, § 74 Abs. 3 und § 77 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2004 treten mit 1. Jänner 2005 in Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
