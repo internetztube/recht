@@ -1023,17 +1023,11 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (3) Zur Hereinbringung der nach Abs. 1 zu erstattenden Beträge kann mangels anderweitiger ausreichender Deckung auf rückständige Rentenbeträge und auf solche für die Zeit des vollständigen Unterhalts in einer Anstalt bis zu ihrer vollen Höhe, auf andere Rentenbeträge bis zu ihrer halben Höhe gegriffen werden. Kinderzuschüsse und Waisenrenten dürfen nicht herangezogen werden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160999","since":"1963-08-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161001","since":"1963-09-01"} -->
 
 **Artikel II.**
-**Übergangsbestimmungen.**
-**(Anm.: aus BGBl. Nr. 184/1963, zu BGBl. Nr. 189/1955)**
-(1) Die Bestimmung des Art. I Z. 4 dieses Bundesgesetzes ist auf Antrag ab 1. August 1963 auch anzuwenden, wenn Anspruch auf die Leistungen der Krankenversicherung für Angehörige am 31. Juli 1963 nur deswegen nicht bestanden hat, weil der Angehörige an diesem Tage das 24. Lebensjahr bereits überschritten hatte.
-(2) Die Bestimmung des Art. I Z. 7 dieses Bundesgesetzes ist auf Antrag auch auf Versicherungsfälle anzuwenden, die vor dem 1. August 1963 eingetreten sind.
-(3) Die Bestimmung des Art I Z. 8 dieses Bundesgesetzes ist auf Antrag auch auf Versicherungsfälle anzuwenden, in denen der Stichtag vor dem 1. August 1963 liegt beziehungsweise der Versicherungsfall vor dem 1. Jänner 1956 eingetreten ist.
-(4) In den Fällen der Abs. 2 und 3 gebührt die Leistung ab 1. August 1963, wenn der Antrag bis 31. Dezember 1963 gestellt wird, sonst ab dem auf die Antragstellung folgenden Monatsersten.
-(5) Der gemäß § 472 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes durch die Satzung der Versicherungsanstalt der österreichischen Eisenbahnen festgesetzte Beitragssatz erhöht sich ab 1. August 1963 auf 5,5 v. H. der Bemessungsgrundlage. Diese Erhöhung steht einer Änderung des Beitragssatzes durch den Versicherungsträger im Rahmen der Bestimmung des § 472 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes nicht entgegen.
-(6) Personen, die aus einem der im § 500 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, angeführten Gründe in der Zeit zwischen dem 13. März 1938 und dem 9. Mai 1945 daran gehindert waren, die ihnen nach den jeweils in Geltung gestandenen Bestimmungen zustehenden Leistungsansprüche aus dem Versicherungsfall des Alters (einschließlich der Altersfürsorge) geltend zu machen, ist diese Leistung für die Zeit, ab der sie bei rechtzeitiger Antragsstellung gebührt hätte, bis zum 9. Mai 1945 auf Antrag nachzuzahlen. Das gleiche gilt für Leistungen aus dem Versicherungsfall des Todes, wenn auf den Verstorbenen die Voraussetzungen des § 500 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes zutreffen.
+**(Anm.: aus BGBl. Nr. 253/1963, zu BGBl. Nr. 189/1955)**
+Die auf Grund der Bestimmungen des Artikels I gebührende Ausgleichszulage ist von Amts wegen festzustellen.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161000","since":"1963-08-01"} -->
