@@ -23,7 +23,7 @@ language_status: "official"
 (2) Die Gebühren sind entweder feste Gebühren oder Hundert(Tausend)satzgebühren. Als feste Gebühren gelten auch die mit einem bestimmten Betrag festgesetzten Pauschalgebühren.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40023405","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40030316","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 Entstehung der Gebührenpflicht
 § 2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
@@ -51,6 +51,7 @@ Urkunden (§§ 434 bis 437, 451 Abs. 2 ABGB), die pfandweise Beschreibung (§§ 
 - 6. hinsichtlich der Pauschalgebühren, die in Tarifpost 14 Z 1 und 6 angeführt sind, mit der Abgabe der Erledigung des Antrags an die Geschäftsstelle zur Ausfertigung;
 - 7. hinsichtlich der in Tarifpost 14 Z 3, 4 und 5 angeführten
 Anträge mit deren Überreichung, bei Protokollaranträgen mit dem Beginn der Niederschrift;
+- 7a. hinsichtlich der in der Tarifpost 14 Z 7 angeführten Pauschalgebühren für die Veröffentlichung in der Insolvenzverwalterliste bei der Gebühr für die erstmalige Eintragung mit deren Vornahme und bei der Gebühr für die Aufrechterhaltung der Eintragung mit dem Beginn des Verlängerungszeitraums;
 - 8. bei Abschriften (Duplikaten, Abschriften aus der Urkundensammlung und den Hilfsverzeichnissen, der Urkundensammlung des Firmenbuchs sowie aus den Firmenbuch- und Schiffsregisterakten), Amtsbestätigungen (Zeugnissen) sowie bei Grundbuchs-, Firmenbuch- und Schiffsregisterauszügen mit deren Bestellung (Veranlassung);
 - 9. bei allen sonstigen Amtshandlungen und Verfahren mit deren
 Beginn.
@@ -64,7 +65,7 @@ Beginn.
 (3) Die im Tarif „für jede Seite“ festgesetzte Gebühr ist im vollen Betrag zu bezahlen, auch wenn die Seite nur teilweise beschrieben ist. Unbeschriebene Seiten sind bei der Berechnung der Gebühr nicht zu berücksichtigen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40023406","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40030317","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 II. Art der Gebührenentrichtung
 § 4. (1) Wird der Anspruch des Bundes auf die Gebühren mit der Überreichung der Eingabe (§ 2 Z 1 lit. a bis e und h, Z 2 und 7) begründet, so können die Gebühren durch Verwendung von Bankkarten mit Bankomatfunktion oder Kreditkarten, durch Einzahlung auf das Postscheck-(Sonder)Konto des Gerichts, bei dem die Eingabe eingebracht wird, oder durch Bareinzahlung bei diesem Gericht entrichtet werden. Wird zur Abfrage aus einer Datenbank eine Übermittlungsstelle in Anspruch genommen, so hat die Verordnung, die die Gebühren bestimmt, auch Art und Zeitpunkt der Entrichtung zu bestimmen; in diesem Fall sind die Gebühren dem Gebührenschuldner von der Übermittlungsstelle (gemeinsam mit deren Kosten) in Rechnung zu stellen und dem Bund gutzuschreiben.
@@ -75,7 +76,7 @@ II. Art der Gebührenentrichtung
 (4) Gebühren können auch durch Abbuchung und Einziehung entrichtet werden, wenn die kontoführende Stelle (Kreditinstitut, Postsparkasse) zur Abbuchung der Gebühren auf das dafür bestimmte Justizkonto ermächtigt ist und die Eingabe einen Hinweis auf die erteilte Abbuchungsermächtigung, die Angabe des Kontos, von dem die Gebühren einzuziehen sind, und allenfalls den höchstens abzubuchenden Betrag enthält. Wird eine Eingabe im Weg des elektronischen Rechtsverkehrs (§§ 89a bis 89d GOG) eingebracht, so sind die Gebühren durch Abbuchung und Einziehung zu entrichten; in diesem Fall darf ein höchstens abzubuchender Betrag nicht angegeben werden.
 (5) Der Bundesminister für Justiz hat nach den Grundsätzen einer einfachen und sparsamen Verwaltung durch Verordnung die näheren Umstände des Abbuchungs- und Einziehungsverfahrens zu regeln, hiefür ein Justizkonto zu bestimmen und nach Maßgabe der technischen Möglichkeiten den Zeitpunkt festzulegen, ab dem Gebühren durch Abbuchung und Einziehung entrichtet werden können.
 (5a) In den Fällen der Selbstberechnung (§ 11 Grunderwerbsteuergesetz 1987, § 23a Erbschafts- und Schenkungssteuergesetz 1955) ist die gerichtliche Eintragungsgebühr bei dem für die Erhebung der jeweiligen Steuer zuständigen Finanzamt zu entrichten; wurde aber die Eintragungsgebühr nicht oder in zu geringer Höhe entrichtet, so ist der Fehlbetrag und der im § 31 Abs. 5 angeführte Mehrbetrag abweichend von dieser Regelung nach den Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962 einzubringen.
-(6) Die festen Gebühren, die in den Tarifposten 9 lit. d (Abschriftgebühr), 10 III (Firmenbuch- und Schiffsregisterauszüge), 11 (Beglaubigungen und Beurkundungen), 14 Z 3 (Justizverwaltungsgebühren) und 15 (Abschriften und Amtsbestätigungen) angeführt sind, sind durch Bareinzahlung bei Gericht oder durch Verwendung von Bankkarten mit Bankomatfunktion oder Kreditkarten zu entrichten; bei Erteilung der Abbuchungsermächtigung können sie auch durch Abbuchung und Einziehung entrichtet werden.
+(6) Die festen Gebühren, die in den Tarifposten 9 lit. d (Abschriftgebühr), 10 III (Firmenbuch- und Schiffsregisterauszüge), 11 (Beglaubigungen und Beurkundungen), 14 Z 2 (Justizverwaltungsgebühren) und 15 (Abschriften und Amtsbestätigungen) angeführt sind, sind durch Bareinzahlung bei Gericht oder durch Verwendung von Bankkarten mit Bankomatfunktion oder Kreditkarten zu entrichten; bei Erteilung der Abbuchungsermächtigung können sie auch durch Abbuchung und Einziehung entrichtet werden.
 (7) Ist bereits ein Zahlungsauftrag erlassen worden, so können die Gebühren durch Einzahlung oder durch Überweisung auf das Postscheckkonto des Gerichtes oder der Einbringungsstelle entrichtet werden.
 
 ## Art. 1 § 6
@@ -112,13 +113,12 @@ bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2
 (4) Trifft die Verpflichtung zur Entrichtung desselben Gebührenbetrages zwei oder mehrere Personen, so sind sie zur ungeteilten Hand zahlungspflichtig.
 
 ## Art. 1 § 8
-<!-- {"label":"Art. 1 § 8","id":"NOR12035834","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"Art. 1 § 8","id":"NOR40030318","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
-V. Gebührenfreiheit
-Persönliche Gebührenfreiheit auf Grund der Verfahrenshilfe;
-Voraussetzungen
+**V. Gebührenfreiheit**
+**Persönliche Gebührenfreiheit auf Grund der Verfahrenshilfe; Voraussetzungen**
 § 8. (1) Die Bestimmungen über die Verfahrenshilfe im Zivilprozeß (§§ 63 bis 73 ZPO) sind hinsichtlich der Gebührenfreiheit auch außerhalb des Zivilprozesses in allen anderen Verfahrensarten einschließlich im Strafverfahren auf Grund von Privatanklagen sinngemäß anzuwenden.
-(2) Die Gebührenfreiheit erstreckt sich nicht auf die Gebühren für bücherliche Eintragungen nach Tarifpost 9 lit. b, auf die Gebühren für Grundbuchsauszüge (Ergänzungen, Abschriften) nach Tarifpost 9 lit. c, auf die Abschriftgebühr nach Tarifpost 9 lit. d sowie auf die Gebühren für Firmenbuch- und Schiffsregisterauszüge (Ergänzungen, Abschriften) nach Tarifpost 10 III.
+(2) Die Gebührenfreiheit erstreckt sich nicht auf die Gebühren für bücherliche Eintragungen nach Tarifpost 9 lit. b, auf die Abschriftgebühr nach Tarifpost 9 lit. d sowie auf die Gebühren für Firmenbuch- und Schiffsregisterauszüge (Ergänzungen, Abschriften) nach Tarifpost 10 III.
 
 ## Art. 1 § 9
 <!-- {"label":"Art. 1 § 9","id":"NOR12033545","since":"1985-01-01"} -->
@@ -376,7 +376,7 @@ E. FEHLBETRÄGE UND HAFTUNG
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 363 360 Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40023425","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40030319","since":"2002-07-01","amended_by":"BGBl. I Nr. 75/2002"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -537,20 +537,20 @@ I a) für das Konkursverfahren I
 I 1. im Falle der Beendigung des I
 I Konkurses durch Verteilung I
 I (§ 139 KO) oder durch Zwangs- I
-I ausgleich (§ 157 KO), I 15 vH der Belohnung
+I ausgleich (§ 157 KO), I 15 vH der Entlohnung
 I I des Masseverwalters,
 I I mindestens jedoch
 I I 331 Euro
 I 2. im Falle der Beendigung des I
 I Konkurses mit Einverständnis I
 I der Gläubiger (§ 167 KO); I
-I I 15 vH der Belohnung
+I I 15 vH der Entlohnung
 I I des Masseverwalters,
 I I mindestens jedoch
 I I 331 Euro
 I b) für das Ausgleichsverfahren im I
 I Falle der gerichtlichen Bestäti- I
-I gung des Ausgleiches (§ 49 AO) I 15 vH der Belohnung
+I gung des Ausgleiches (§ 49 AO) I 15 vH der Entlohnung
 I I des
 I I Ausgleichsverwalters,
 I I mindestens jedoch
@@ -893,7 +893,7 @@ Anmerkungen
 gegeben werden (Kollektivzeichnung), so ist nur die einfache Beglaubigungsgebühr nach Tarifpost 11 lit. a Z 1 zu entrichten.
   - 7. Für die Beglaubigung einer Unterschrift auf einer Urkunde, aus
 der sich der Wert des Gegenstandes nicht unmittelbar ergibt, ist die Gebühr nach Tarifpost 11 lit. a Z 2 zu bemessen.
-  - 7a. Für die Beglaubigung einer Unterschrift ist zusätzlich zu der Gebühr nach Tarifpost 11 lit. a eine wertunabhängige weitere Gebühr von 13 Euro zu entrichten.
+  - 7a. Für die Beglaubigung einer Unterschrift ist zusätzlich zu der Gebühr nach Tarifpost 11 lit. a eine wertunabhängige weitere Gebühr von 13 Euro zu entrichten. Die Zusatzgebühr fällt auch dann bloß einmal an, wenn gleichzeitig die Unterschriften mehrerer Personen auf einer Urkunde beglaubigt werden.
   - 8. Bei Bemessung der Gebühr nach Tarifpost 11 lit. b wird eine
 angefangene Seite als voll gerechnet.
   - 9. Für die Beglaubigung von Ziffernausweisen ist die doppelte
@@ -1045,12 +1045,18 @@ I zugelassenen Revisoren (§ 13 Abs. 2 I
 I GenRevG 1997), I 69 Euro
 I 6. für die Entscheidung über den Antrag auf I
 I Anerkennung als Revisionsverband (§ 19 Abs. 1 I
-I GenRevG 1997). 960 Euro.
-I I
+I GenRevG 1997). I 960 Euro
+7. für Veröffentlichungen in der
+Insolvenzverwalterliste (§ 15 des
+Insolvenzrechtseinführungsgesetzes)
+a) für die Eintragung während des ersten
+Kalenderjahres ............................ 150 Euro
+b) für jede Verlängerung der Eintragung um ein
+Kalenderjahr .............................. 30 Euro
 Anmerkungen
-  - 1. Die in der Tarifpost 14 Z 3 angeführte Amtshandlung wird erst
+  - 1. Die in der Tarifpost 14 Z 2 angeführte Amtshandlung wird erst
 vorgenommen, wenn die Gebühr hiefür beigebracht wird.
-  - 2. Die Gebühr nach Tarifpost 14 Z 3 ist nur einmal zu entrichten,
+  - 2. Die Gebühr nach Tarifpost 14 Z 2 ist nur einmal zu entrichten,
 auch wenn eine weitere Beglaubigung durch eine vorgesetzte Behörde erforderlich ist.
   - 3. Für Rechtsmittel gegen Entscheidungen in Justizverwaltungsangelegenheiten ist keine Gebühr zu entrichten.
   - 4. Neben den Gebühren nach Tarifpost 14 sind keine weiteren
@@ -1079,7 +1085,7 @@ I I I
 Anmerkungen
   - 1. Beglaubigungen nach § 289 AußStrG sind als Amtsbestätigungen
 anzusehen.
-  - 2. Grundbuchsabschriften und Auszüge aus dem Hinterlegungsmassebuch unterliegen der Gebühr nach Tarifpost 9 lit. c; Abschriften aus dem Firmenbuch sowie Abschriften aus dem Schiffsregister unterliegen der Gebühr nach Tarifpost 10 III.
+  - 2. Grundbuchsabschriften und Auszüge aus dem Hinterlegungsmassebuch unterliegen der Gebühr nach Tarifpost 9 lit. d; Abschriften aus dem Firmenbuch sowie Abschriften aus dem Schiffsregister unterliegen der Gebühr nach Tarifpost 10 III.
   - 3. Gebührenfrei sind:
     - a) die erste Ausfertigung einer Entscheidung oder eines Vergleiches, die einer Partei von Amts wegen oder auf Antrag erteilt wird;
     - b) die erste Ausfertigung des Grundbuchsbeschlusses für jene Personen und Behörden, die nach den Zustellvorschriften (§§ 118 ff. GBG 1955) zu verständigen sind;
