@@ -885,7 +885,7 @@ Mitwirkung des Bundesrechenamtes
 - 1. Satz, § 62 Abs. 1, 2 und 3 und § 70 der Bundesminister für Finanzen, hinsichtlich § 61 Abs. 2, § 62 Abs. 4 und § 66 Abs. 2 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich § 61 Abs. 1, soweit es Gerichts- und Justizverwaltungsabgaben betrifft, und § 62 Abs. 5 der Bundesminister für Justiz, hinsichtlich § 61 Abs. 1, soweit es Bundesverwaltungsabgaben betrifft, und § 65 der Bundeskanzler, hinsichtlich § 40 Abs. 2, § 43 Abs. 4, 5 und 6, § 44 Abs. 2, § 45 Abs. 2, § 47 Abs. 2 und 3 und § 48 Abs. 2 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12111469","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 78","id":"NOR12111335","since":"1996-12-31","amended_by":"BGBl. Nr. 764/1996"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 5 Abs. 4, 7 Abs. 4 Z 5 und 6, 13 Abs. 1, 15 Abs. 2, 20 Abs. 2, 54 Abs. 3 und 4, 62 Abs. 2 bis 4, 69 und 75 am 1. Juli 1994 in Kraft.
@@ -894,9 +894,10 @@ Mitwirkung des Bundesrechenamtes
 (4) § 75 Abs. 4 und 5 tritt mit Ablauf des 30. Juni 1995 außer Kraft.
 (5) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden; sie dürfen jedoch erst mit 1. Juli 1994 in Kraft treten.
 (6) § 26 Abs. 3 tritt mit 1. Mai 1996 in Kraft.
+(7) § 34a tritt mit 1. Jänner 1997 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12110283","since":"1995-02-23","amended_by":"BGBl. Nr. 133/1995"} -->
+<!-- {"label":"Anl. 1","id":"NOR12112101","since":"1996-08-21","amended_by":"BGBl. Nr. 411/1996"} -->
 
 Anlage
 ----------
