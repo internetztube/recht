@@ -113,7 +113,7 @@ language_status: "official"
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12049839","since":"1988-01-01","amended_by":"BGBl. Nr. 407/1988"} -->
+<!-- {"label":"§ 14","id":"NOR12050418","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -229,22 +229,15 @@ Art, wenn sie einer gebührenpflichtigen Eingabe (einem
 Protokolle) beigelegt werden, von jedem Bogen feste
 Gebühr ................................................ S 30.-,
 jedoch nicht mehr als 180 S je Beilage.
-(2) Die nach diesem oder einem früheren Gesetze
-vorschriftsmäßig gestempelten oder versteuerten
-Schriften unterliegen bei ihrer Verwendung oder
-Wiederverwendung als Beilagen keiner weiteren Gebühr.
+(2) Die Beilagengebühr entfällt, wenn eine Schrift bei einer früheren Verwendung als Beilage bereits vorschriftsmäßig gestempelt wurde oder für sie eine Gebühr nach einer anderen Bestimmung dieses Bundesgesetzes entrichtet wurde oder festzusetzen ist.
 (3) Von der Beilagengebühr sind befreit
-1. Armutszeugnisse;
-2. die in- und ausländischen öffentlichen
+- 1. Armutszeugnisse;
+- 2. die in- und ausländischen öffentlichen
 Kreditpapiere, deren Kupons und Talons und die
 geldvertretenden Papiere.
 Tarifpost
 6 Eingaben
-(1) Eingaben von Privatpersonen (natürlichen und
-juristischen Personen) an Organe der
-Gebietskörperschaften in Angelegenheiten ihres
-öffentlich-rechtlichen Wirkungskreises, die die
-Privatinteressen der Einschreiter betreffen, feste
+(1) Eingaben von Privatpersonen (natürlichen und juristischen Personen) an Organe der Gebietskörperschaften in Angelegenheiten ihres öffentlich-rechtlichen Wirkungskreises, die die Privatinteressen der Einschreiter betreffen, feste
 Gebühr ................................................ S 120.-.
 (2) Der erhöhten Eingabengebühr von 400 S unterliegen
 - 1. Ansuchen um Erteilung einer Befugnis oder die Anerkennung einer Befähigung oder sonstigen
@@ -648,7 +641,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12049841","since":"1988-07-30","amended_by":"BGBl. Nr. 407/1988"} -->
+<!-- {"label":"§ 33","id":"NOR12050445","since":"1989-12-30","amended_by":"BGBl. Nr. 661/1989"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost
@@ -1014,11 +1007,11 @@ Tarifpost
 § 38. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160595","since":"1988-07-30"} -->
+<!-- {"label":"Art. 2","id":"NOR12160605","since":"1989-12-30"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 407/1988, zu § 20 und § 33 TP 16, 17, 20 und 22, BGBl. Nr. 267/1957)**
-Artikel I Z 1 und 5 treten mit 1. Jänner 1988 in Kraft. Die übrigen Bestimmungen des Artikels I sind auf alle Sachverhalte anzuwenden, für die die Gebührenschuld nach dem 31. Juli 1988 entsteht.
+**(Anm.: aus BGBl. Nr. 660/1989, zu § 14 TP 5 und 33 TP 21, BGBl. Nr. 267/1957)**
+Artikel I ist auf alle Sachverhalte anzuwenden, für die die Gebührenschuld nach dem 31. Dezember 1989 entsteht.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160462","since":"1983-09-01"} -->
