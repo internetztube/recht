@@ -13,30 +13,38 @@ language_status: "official"
 # Auffangorganisationengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40255923","since":"1957-03-29"} -->
+<!-- {"label":"§ 1","id":"NOR40025363","since":"1958-12-30","amended_by":"BGBl. Nr. 285/1958"} -->
 
-§ 1. Die in Artikel 26 § 2 des Staatsvertrages betreffend die Wiederherstellung eines unabhängigen und demokratischen Österreich, BGBl. Nr. 152/1955, genannten Vermögenschaften, gesetzlichen Rechte und Interessen in Österreich werden mit 26. Jänner 1957 zwei „Sammelstellen“, die als juristische Personen des Privatrechtes errichtet werden, nach Maßgabe der nachstehenden Bestimmungen übertragen.
+§ 1. Die in Artikel 26 § 2 des Staatsvertrages betreffend die Wiederherstellung eines unabhängigen und demokratischen Österreich, BGBl. Nr. 152/1955, genannten Vermögenschaften, gesetzlichen Rechte und Interessen werden mit 26. Jänner 1957 zwei,Sammelstellenʻ, die als juristische Personen des Privatrechtes errichtet werden, nach Maßgabe der nachstehenden Bestimmungen übertragen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40255924","since":"1957-03-29"} -->
+<!-- {"label":"§ 2","id":"NOR40025364","since":"1958-12-30","amended_by":"BGBl. Nr. 285/1958"} -->
 
 § 2. (1) Der „Sammelstelle A“ werden alle Ansprüche auf Vermögenschaften, gesetzliche Rechte und Interessen im Sinne des Artikels 26 § 2 des Staatsvertrages übertragen, die Personen zustanden, die am 31. Dezember 1937 der israelitischen Religionsgemeinschaft angehört haben.
 (2) Der „Sammelstelle B“ werden alle Ansprüche auf Vermögenschaften, gesetzliche Rechte und Interessen im Sinne des Artikels 26 § 2 des Staatsvertrages übertragen, die anderen als den in Abs. 1 genannten Personen zustanden.
+(3) Wird in einem von einer,Sammelstelleʻ anhängig gemachten Verfahren eingewendet, daß zur Erhebung des Antrages die andere,Sammelstellenʻ berechtigt wäre, so ist auf diese Einrede nur dann Bedacht zu nehmen, wenn nicht binnen zwei Wochen die schriftliche Zustimmung der anderen,Sammelstellenʻ zur Durchführung dieses Verfahrens vorgelegt wird.
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR40255925","since":"1957-03-29"} -->
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40255929","since":"1958-12-30","amended_by":"BGBl. Nr. 285/1958"} -->
 
-§ 3. Die Art der Geltendmachung und der Umfang der Ansprüche, die sich aus der Übertragung (§ 1) ergeben, werden bundesgesetzlich geregelt werden.
+§ 3a. (1) An folgenden in der Verwaltung des Bundesministeriums für Finanzen stehenden Vermögen (Vermögenswerten) geht das Eigentum mit 31. Dezember 1956 zur gesamten Hand auf beide ,Sammelstellenʻ über:
+- a) an den aus der Liquidation jüdischer Unternehmungen herrührenden Guthaben, die insbesondere unter den Bezeichnungen Konto 93, Konto 10 und Konto 90 bei inländischen Kreditinstituten eingerichtet wurden,
+- b) an jenen Guthaben und Depots, die während der deutschen Besetzung Österreichs für die Geheime Staatspolizei oder für sonstige Behörden oder deren Bevollmächtigte eröffnet worden sind und die von Vermögen herrühren, die ihren Eigentümern entzogen worden sind, sofern am 1. Dezember 1958 der Anspruchsberechtigte nicht bekannt ist,
+- c) an Vermögen (Vermögenswerten), die vom Deutschen Reich auf Grund von aufgehobenen reichsrechtlichen Vorschriften (§ 1 Abs. 2 Rechts-Überleitungsgesetz) oder durch verwaltungsbehördliche Verfügung aus den im § 1 des Gesetzes vom 10. Mai 1945, StGBl. Nr. 10, genannten Gründen entzogen worden sind und derzeit von Dienststellen des Bundes oder der Bundesländer auf Grund der Bestimmungen des Behörden-Überleitungsgesetzes verwaltet werden (§ 1 Abs. 1 des Ersten Rückstellungsgesetzes),
+- d) an offensichtlich entzogenen Vermögen (Vermögenswerten), die am 8. Mai 1945 — bei Außerachtlassung der Nichtigkeit der behaupteten Entziehung — im Eigentum des Deutschen Reiches oder einer seiner Einrichtungen gestanden sind (§ 30 Abs. 1 des 1. Staatsvertragsdurchführungsgesetzes, BGBl. Nr. 165/1956), hinsichtlich der zu c) und d) genannten Vermögen (Vermögenswerte) jedoch unbeschadet der Bestimmungen der Abs. 3 und 4 des § 23 des Dritten Rückstellungsgesetzes und der Abs. 2 und 3 des § 3 dieses Bundesgesetzes und nur dann, wenn vom geschädigten Eigentümer innerhalb der hiefür vorgesehenen Frist keine Rückstellungsansprüche geltend gemacht worden sind.
+(2) Die zuständige Finanzlandesdirektion hat in einem Bescheid unter Anwendung der Bestimmungen des Ersten Rückstellungsgesetzes hinsichtlich der im Abs. 1 lit. c und d genannten Vermögen (Vermögenswerte) von Amts wegen das Zutreffen dieser Voraussetzungen festzustellen. Gleichzeitig ist für sämtliche von einer Finanzlandesdirektion behandelten derartigen Fälle unter Anwendung der Bestimmungen des Zweiten Rückstellungsgesetzes eine einheitliche Abrechnung durchzuführen.
+(3) Hinsichtlich der in einem solchen Bescheid (Abs. 2) nicht verzeichneten entzogenen Vermögen, auf die die Voraussetzungen des § 3 dieses Bundesgesetzes Anwendung zu finden haben, können die ,Sammelstellenʻ Rückstellungsansprüche im Sinne des Ersten Rückstellungsgesetzes beziehungsweise des § 30 Abs. 1 des 1. Staatsvertragsdurchführungsgesetzes stellen; über die Abrechnung (Abs. 2) ist nach den Bestimmungen des Zweiten Rückstellungsgesetzes zu entscheiden.
+(4) Die Verteilung der in Abs. 1 genannten Vermögen (Vermögenswerte) wird durch das im § 8 dieses Bundesgesetzes in Aussicht gestellte Bundesgesetz geregelt, wenn die beiden ,Sammelstellenʻ sich nicht schon vorher über die Aufteilung geeinigt haben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40255930","since":"1957-03-29"} -->
+<!-- {"label":"§ 4","id":"NOR40025366","since":"1958-12-30","amended_by":"BGBl. Nr. 285/1958"} -->
 
 § 4. (1) Jede „Sammelstellen“ wird durch ein Kuratorium vertreten und verwaltet, das aus acht Mitgliedern besteht. Mindestens drei Viertel der Mitglieder müssen die österreichische Staatsbürgerschaft besitzen.
 (2) Die Mitglieder des Kuratoriums der „Sammelstelle A“ werden von der Bundesregierung nach Anhörung der israelitischen Kultusgemeinden Österreichs, die der „Sammelstelle B“ nach Anhörung der Organisationen der durch den Nationalsozialismus Geschädigten bestellt und abberufen. Die Namen der Mitglieder sind im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen. Sie haben ihre Funktion bis zu ihrer Abberufung fortzuführen.
 (3) Das Kuratorium wählt aus seiner Mitte einen Vorsitzenden und zwei Stellvertreter des Vorsitzenden.
 (4) Das Kuratorium wird nach außen vom Vorsitzenden, in dessen Verhinderung von einem seiner Stellvertreter vertreten. Das Nähere regelt die Geschäftsordnung (§ 5 Abs. 1).
 (5) Für jede „Sammelstellen“ wird in der Weise rechtsgültig gezeichnet, daß entweder der Vorsitzende oder einer seiner Stellvertreter gemeinsam mit einem zweiten Mitglied des Kuratoriums der Bezeichnung „Sammelstelle A“ beziehungsweise „Sammelstelle B“ ihre Unterschrift beisetzen.
-(6) Das Kuratorium hat mindestens zwei Geschäftsführer zu bestellen, denen die Geschäftsführung der ,Sammelstelleʻ obliegt; ihre Zeichnungsberechtigung ist durch die Geschäftsordnung (§ 5 Abs. 1) festzusetzen. Die Bezüge der Geschäftsführer werden durch das Kuratorium bestimmt.
+(6) Das Kuratorium hat einen Geschäftsführer, dem die Geschäftsführung der,Sammelstelleʻ obliegt, erforderlichenfalls auch einen Stellvertreter zu bestellen. Die Zeichnungsberechtigung des Geschäftsführers ist durch die Geschäftsordnung (§ 5 Abs. 1) festzusetzen. Die Bezüge des Geschäftsführers (Stellvertreters) werden durch das Kuratorium bestimmt.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40025367","since":"1957-03-29"} -->
