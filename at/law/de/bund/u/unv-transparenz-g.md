@@ -42,6 +42,17 @@ erteilt werden.
 (4) Der Unvereinbarkeitsausschuß des Nationalrates (§ 6) hat dem Bundeskanzler jene Unternehmen und freiberuflich tätigen Personen im Sinne des Abs. 2 mitzuteilen, an die keine Aufträge erteilt werden dürfen. Der Bundeskanzler hat diese Mitteilung im Amtsblatt zur Wiener Zeitung kundzumachen. Diese Bestimmung ist im Bereich der Länder sinngemäß anzuwenden.
 (BGBl. Nr. 545/1980, Art. I Z 3)
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR12010553","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+
+§ 3a. (Verfassungsbestimmung) (1) Die Mitglieder der Bundesregierung, die Staatssekretäre, die Mitglieder der Landesregierungen und in Wien der Bürgermeister sowie die weiteren Mitglieder des Stadtsenates sind verpflichtet, jedes zweite Jahr sowie innerhalb von drei Monaten nach Amtsantritt und nach Ausscheiden aus ihrem Amt dem Präsidenten des Rechnungshofes ihre Vermögensverhältnisse offenzulegen.
+(2) Offenzulegen sind:
+- 1. Liegenschaften unter genauer Bezeichnung der Einlagezahl und der Katastralgemeinde;
+- 2. das Kapitalvermögen im Sinne des § 69 Abs. 1 Z 1 des Bewertungsgesetzes 1955 in einer Summe;
+- 3. Unternehmen und Anteilsrechte an Unternehmen unter Bezeichnung der Firma;
+- 4. die Verbindlichkeiten in einer Summe.
+(3) Der Präsident des Rechnungshofes hat im Fall außergewöhnlicher Vermögenszuwächse dem Präsidenten des Nationalrates beziehungsweise dem Präsidenten des Landtages zu berichten; diese können auch vom Präsidenten des Rechnungshofes jederzeit eine Berichterstattung verlangen. Zum Zweck der Berichterstattung kann der Präsident des Rechnungshofes die Vorlage des Vermögenssteuerbescheides einer der im Abs. 1 genannten Personen verlangen.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12010554","since":"1983-06-24"} -->
 
