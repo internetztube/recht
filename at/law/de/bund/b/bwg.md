@@ -1403,7 +1403,7 @@ verlangen.
 
 **Staatskommissär**
 § 76. (1) Sofern gesetzlich nichts anderes bestimmt ist, hat der Bundesminister für Finanzen zur Ausübung seines Aufsichtsrechtes bei Kreditinstituten, deren Bilanzsumme 5 Milliarden Schilling übersteigt, einen Staatskommissär und dessen Stellvertreter zu bestellen. Sie sind in dieser Funktion den Weisungen des Bundesministers für Finanzen unterworfen.
-(2) Zum Staatskommissär und zu dessen Stellvertreter dürfen nur eigenberechtigte natürliche Personen mit ordentlichem Wohnsitz im Inland bestellt werden, die
+(2) Zum Staatskommissär und zu dessen Stellvertreter dürfen nur eigenberechtigte natürliche Personen mit Hauptwohnsitz im Inland bestellt werden, die
 - 1. Beamte des Aktivstandes oder Vertragsbedienstete einer österreichischen Gebietskörperschaft sind,
 - 2. weder einem Organ des Kreditinstitutes angehören noch in einem Abhängigkeitsverhältnis zu diesem stehen und
 - 3. die auf Grund ihrer Ausbildung und ihres beruflichen Werdeganges die erforderlichen Sachkenntnisse besitzen.
