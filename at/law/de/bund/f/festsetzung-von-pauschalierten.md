@@ -39,9 +39,9 @@ gruppe W 3 ......................................... 120 S
 § 3. Weiters gebührt den im § 1 genannten Beamten für jede dienstliche Tätigkeit während der Nachtzeit (22.00 bis 06.00 Uhr) eine zusätzliche Aufwandsentschädigung (Nachtdienstgeld).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12104244","since":"1989-05-01","amended_by":"BGBl. Nr. 170/1989"} -->
+<!-- {"label":"§ 4","id":"NOR12105884","since":"1991-12-01","amended_by":"BGBl. Nr. 646/1991"} -->
 
-§ 4. Die Aufwandsentschädigung nach § 3 beträgt für jede Stunde der Dienstleistung 15 S. Für Bruchteile einer Stunde gebührt der verhältnismäßige Teil des vollen Stundensatzes.
+§ 4. Die Aufwandsentschädigung nach § 3 beträgt für jede Stunde der Dienstleistung 17,- S. Für Bruchteile einer Stunde gebührt der verhältnismäßige Teil des vollen Stundensatzes.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12096479","since":"1973-05-01"} -->
