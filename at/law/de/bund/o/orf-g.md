@@ -357,10 +357,10 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 (5) Die Entscheidungen der Kommission unterliegen nicht der Aufhebung oder Abänderung im Verwaltungsweg.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12010910","since":"1984-09-29"} -->
+<!-- {"label":"§ 30","id":"NOR12014176","since":"1993-07-31","amended_by":"BGBl. Nr. 505/1993"} -->
 
-§ 30. (1) Auf das Verfahren der Kommission ist – soweit in diesem Bundesgesetz nicht anderes bestimmt ist – das Allgemeine Verwaltungsverfahrensgesetz 1950 anzuwenden. Dem Generalintendanten oder einem von ihm bestellten Vertreter kommt jedenfalls Parteistellung zur Wahrung der Rechte des Österreichischen Rundfunks zu.
-(2) Bei Beschwerden an die Kommission werden die Tage des Postenlaufs in die Frist nicht eingerechnet. (BGBl. Nr. 352/1981, Art. I Z 2)
+§ 30. (1) Auf das Verfahren der Kommission ist – soweit in diesem Bundesgesetz nicht anderes bestimmt ist – das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden. Dem Generalintendanten oder einem von ihm bestellten Vertreter kommt jedenfalls Parteistellung zur Wahrung der Rechte des Österreichischen Rundfunks zu.
+(2) Bei Beschwerden an die Kommission werden die Tage des Postenlaufs in die Frist nicht eingerechnet.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12010911","since":"1984-09-29"} -->
@@ -384,14 +384,23 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 § 32. Die Umwandlung der „Österreichischer Rundfunk Gesellschaft m. b. H.“ in den im § 1 Abs. 1 bezeichneten eigenen Wirtschaftskörper ist von allen bundesgesetzlich geregelten Gebühren und Abgaben befreit.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12011433","since":"1986-01-01","amended_by":"BGBl. Nr. 563/1985"} -->
+<!-- {"label":"§ 33","id":"NOR12014177","since":"1993-07-31","amended_by":"BGBl. Nr. 505/1993"} -->
 
 § 33. (1) Mit der Vollziehung dieses Bundesgesetzes sind, soweit sie nicht der Bundesregierung obliegt, nach Maßgabe des Bundesministeriengesetzes 1973 der Bundeskanzler, der Bundesminister für Finanzen, der Bundesminister für Justiz, der Bundesminister für soziale Verwaltung und der Bundesminister für öffentliche Wirtschaft und Verkehr betraut.
 (2) Für die Vorbereitung und Durchführung der Beschlüsse der Bundesregierung ist der Bundeskanzler zuständig.
+(3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(4) § 2a, § 2b, § 2c, § 2d, § 5 Abs. 4 bis 8, § 5a, § 5b, § 5c, § 5d, § 5e, § 5f und § 5g in der Fassung des Bundesgesetzes BGBl. Nr. 505/1993. treten gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
+---------------------------------------------------------------------
+*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160025","since":"1987-12-23"} -->
+<!-- {"label":"Art. 2","id":"NOR12160079","since":"1993-07-31"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 606/1987, zu § 1 Abs. 3, BGBl. Nr. 379/1984)**
-Artikel I ist erstmalig bei der Veranlagung für das Kalenderjahr 1988, hinsichtlich der Lohnsummensteuer erstmalig für den Monat Jänner 1988 anzuwenden.
+**(Anm.: aus BGBl. Nr. 505/1993, zu § 5, BGBl. Nr. 379/1984)**
+(Anm.: Z 1 Änderung des § 5 des Rundfunkgesetzes)
+- 2. Mit Wirkung vom 1. Jänner 1997 ist in § 5 Abs. 6 die Wortfolge „25 Minuten pro Programm“ durch die Wortfolge „30 Minuten pro Programm“ zu ersetzen.
+- 3. Mit Wirkung vom 1. Jänner 1999 ist in § 5 Abs. 6 die Wortfolge „30 Minuten pro Programm“ durch die Wortfolge „35 Minuten pro Programm“ zu ersetzen.
+- 4. Mit Wirkung vom 1. Jänner 2001 gilt § 5 Abs. 6 mit der Maßgabe, daß Fernsehwerbung im Wochendurchschnitt die Dauer von 5 vH der täglichen Sendezeit pro Programm nicht überschreiten darf, wobei für die Ermittlung der Dauer der zulässigen Fernsehwerbung die tägliche Sendezeit unabhängig vom tatsächlichen Ausmaß mit höchstens 14 Stunden pro Tag und Programm angenommen wird.
+- 5. Mit Wirkung vom 1. Jänner 2000 entfällt in § 5 Abs. 4 der Satz „Werden im Hörfunk dieselben Werbesendungen zur gleichen Zeit in mehreren Programmen gesendet, so sind sie nicht mehrfach zu zählen.“ und ist in § 5 Abs. 5 die Wortfolge „die tägliche Dauer von insgesamt 120 Minuten“ durch die Wortfolge „die tägliche Dauer von insgesamt 172 Minuten“ zu ersetzen und folgender Satz 3 anzufügen:
+„In einem Programm dürfen Werbesendungen im Wochendurchschnitt 8 vH der täglichen Sendezeit nicht überschreiten.“
