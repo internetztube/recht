@@ -61,7 +61,7 @@ aus, so erstreckt sich ihre Pflichtversicherung in der Kranken- und Pensionsvers
 (5) Soweit es sich nicht um einen Pflichtversicherten im Sinne des § 2 Abs. 1 und 2 handelt, stehen den Pflichtversicherten in der Pensionsversicherung gemäß § 2 Abs. 1 Personen gleich, denen im Rahmen beruflicher Maßnahmen der Rehabilitation gemäß § 161 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40011978","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 4","id":"NOR40017987","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Ausnahmen von der Pflichtversicherung**
 § 4. (1) Von der Pflichtversicherung in der Kranken- und Pensionsversicherung sind ausgenommen:
@@ -402,7 +402,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40011979","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 25","id":"NOR40017988","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Beitragsgrundlage**
 § 25. (1) Für die Ermittlung der Beitragsgrundlage für Pflichtversicherte gemäß § 2 Abs. 1 sind, soweit im folgenden nichts anderes bestimmt wird, die im jeweiligen Kalenderjahr auf einen Kalendermonat der Erwerbstätigkeit im Durchschnitt entfallenden Einkünfte aus einer oder mehreren Erwerbstätigkeiten, die der Pflichtversicherung nach diesem Bundesgesetz, unbeschadet einer Ausnahme gemäß § 4 Abs. 1 Z 5 und 6, unterliegen, heranzuziehen; als Einkünfte gelten die Einkünfte im Sinne des Einkommensteuergesetzes 1988. Als Einkünfte aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gelten auch die Einkünfte als Geschäftsführer und die Einkünfte des zu einem Geschäftsführer bestellten Gesellschafters der Gesellschaft mit beschränkter Haftung.
@@ -412,10 +412,10 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 3. vermindert um die auf Veräußerungsgewinne nach den Vorschriften des EStG 1988 entfallenden Beträge im Durchschnitt der Monate der Erwerbstätigkeit; diese Minderung tritt jedoch nur dann ein, wenn der Versicherte es beantragt und nur soweit, als der auf derartige Gewinne entfallende Betrag dem Sachanlagevermögen eines Betriebes des Versicherten oder einer Gesellschaft mit beschränkter Haftung, an der der Versicherte mit mehr als 25% beteiligt ist, zugeführt worden ist; diese Minderung ist bei der Feststellung der Ausnahme von der Pflichtversicherung gemäß § 4 Abs. 1 Z 5 und 6 nicht zu berücksichtigen; ein Antrag auf Minderung ist binnen einem Jahr ab dem Zeitpunkt des Eintritts der Fälligkeit des ersten Teilbetrags (§ 35 Abs. 3) der endgültigen Beiträge für jenen Zeitraum, für den eine Verminderung um den Veräußerungsgewinn begehrt wird, zu stellen.
 (3) Hat der Pflichtversicherte Einkünfte aus mehreren die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeiten, so ist die Summe der Einkünfte aus diesen Erwerbstätigkeiten für die Ermittlung der Beitragsgrundlage heranzuziehen.
 (4) Die Beitragsgrundlage gemäß Abs. 2 beträgt für jeden Beitragsmonat
-- 1. für Pflichtversicherte gemäß § 2 Abs. 1 Z 1 bis 3 mindestens 13 789 S. Im Kalenderjahr des erstmaligen Eintritts einer Pflichtversicherung gemäß § 2 Abs. 1 Z 1 bis 3 oder § 3 Abs. 3 und in den darauffolgenden zwei Kalenderjahren tritt an die Stelle des Betrages von 13 789 S der in Z 2 lit. a genannte Betrag;
+- 1. für Pflichtversicherte gemäß § 2 Abs. 1 Z 1 bis 3 mindestens 13 789 S (Anm. 1). Im Kalenderjahr des erstmaligen Eintritts einer Pflichtversicherung gemäß § 2 Abs. 1 Z 1 bis 3 oder § 3 Abs. 3 und in den darauffolgenden zwei Kalenderjahren tritt an die Stelle des Betrages von 13 789 S (Anm. 1) der in Z 2 lit. a genannte Betrag;
 - 2. für Pflichtversicherte gemäß § 2 Abs. 1 Z 4
   - a) sofern sie ausschließlich eine betriebliche Tätigkeit ausüben, mindestens 7 400 S;
-  - b) sofern sie sonstige Erwerbstätigkeiten ausüben oder Leistungen im Sinne des § 4 Abs. 1 Z 6 lit. b beziehen, mindestens 3 830 S;
+  - b) sofern sie sonstige Erwerbstätigkeiten ausüben oder Leistungen im Sinne des § 4 Abs. 1 Z 6 lit. b beziehen, mindestens 3 830 S (Anm. 2);
 - 3. für Pflichtversicherte gemäß § 3 Abs. 1 Z 2 mindestens 7 400 S.
 Besteht für einen Beitragsmonat eine Pflichtversicherung gemäß § 2 Abs. 1 Z 1 bis 3 bzw. § 3 Abs. 3 und § 2 Abs. 1 Z 4, gilt die Mindestbeitragsgrundlage eines Pflichtversicherten gemäß § 2 Abs. 1 Z 1 bis 3 bzw. § 3 Abs. 3. An die Stelle der Beträge gemäß Z 1 und Z 2 lit. b treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge.
 (5) Die Beitragsgrundlage darf die Höchstbeitragsgrundlage nicht überschreiten. Höchstbeitragsgrundlage für den Beitragsmonat ist der gemäß § 48 jeweils festgesetzte Betrag.
@@ -425,8 +425,12 @@ Besteht für einen Beitragsmonat eine Pflichtversicherung gemäß § 2 Abs. 1 Z 
 (9) Beitragsgrundlage für die gemäß § 3 Abs. 2 und 5 Pflichtversicherten ist das Dreißigfache des Betrages gemäß § 44 Abs. 6 lit. a des Allgemeinen Sozialversicherungsgesetzes.
 (10) Als Beitragsmonat gilt jeweils der Kalendermonat, für den Beiträge zu entrichten sind.
 (_________________
-Anm. 1: gemäß BGBl. II Nr. 455/1998 für 1999: 3 899 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 3 977 S)
+Anm. 1: gemäß BGBl. II Nr. 455/1998 für 1999: 14 009 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 14 289 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 14 134 S
+Anm. 2: für 1999: 3 899 S
+für 2000: 3 977 S
+für 2001: 4 076 S)
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR12116018","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
@@ -458,7 +462,7 @@ Die vorläufige Beitragsgrundlage darf die in § 25 Abs. 4 und 5 genannten Betr�
 (5) Erreicht in den Fällen des Abs. 3 Z 2 und 3 die Summe aus der Beitragsgrundlage nach diesem Bundesgesetz gemäß § 25 Abs. 2, aus der Beitragsgrundlage nach dem Freiberuflichen Sozialversicherungsgesetz und aus dem Teil der Jahresbeitragsgrundlage für Beitragszeiten der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz, der auf einen Beitragsmonat der Pflichtversicherung entfällt, nicht den in Betracht kommenden Betrag gemäß § 25 Abs. 4, so sind die Beitragsgrundlage nach diesem Bundesgesetz gemäß § 25 Abs. 2 und die Beitragsgrundlage nach dem Freiberuflichen Sozialversicherungsgesetz verhältnismäßig entsprechend dem Anteil der maßgeblichen Einkünfte aus diesen versicherungspflichtigen Erwerbstätigkeiten soweit zu erhöhen, bis die Summe aller Beitragsgrundlagen den in Betracht kommenden Betrag gemäß § 25 Abs. 4 ergibt. Für die Ermittlung dieser Erhöhung ist der Betrag gemäß § 25 Abs. 4 heranzuziehen, wenn er auch nur in einer der beteiligten Versicherungen anzuwenden war. Beitragsgrundlage nach diesem Bundesgesetz und nach dem Freiberuflichen Sozialversicherungsgesetz ist der anteilsmäßig erhöhte Betrag.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40011990","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 27","id":"NOR40017989","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Beiträge zur Pflichtversicherung**
 § 27. (1) Die Pflichtversicherten
@@ -704,7 +708,7 @@ nicht übersteigen.
 (4) Das Disziplinarverfahren gegen Bedienstete des Versicherungsträgers ist von den Stempel- und Rechtsgebühren befreit.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40011992","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 47","id":"NOR40017991","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Abschnitt VII**
 **Pensionsanpassung**
@@ -849,7 +853,7 @@ erforderlich, es sei denn, der (die) Versicherte bezieht ein Pflegegeld ab Stufe
 § 59. Für die Dauer des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 ruht der Anspruch des Versicherten auf Leistungen der Krankenversicherung für seine Person.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40011994","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 60","id":"NOR40017992","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Berücksichtigung von Erwerbseinkommen bei Leistungen**
 § 60. (1) Als Erwerbseinkommen gilt, sofern in diesem Bundesgesetz nicht anderes bestimmt wird, bei einer
@@ -859,7 +863,7 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 (2) Bei der Anwendung der §§ 131b Abs. 2 und 3 sowie 132 Abs. 5 bis 7 ist ein im Anschluss an einen Entgeltbezug bestehender Anspruch auf Krankengeld dem Erwerbseinkommen im Ausmaß des vorher bezogenen Entgeltes gleichgestellt; weiters zählen bei der Anwendung dieser Bestimmungen Beträge, die für einen größeren Zeitraum als den Kalendermonat gebühren (zB Weihnachts- und Urlaubsgeld, Sonderzahlungen, Belohnungen), nicht zum Erwerbseinkommen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40011995","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 61","id":"NOR40017993","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Jahresausgleich bei Anspruch auf Teilpension**
 § 61. (1) Besteht in einem Kalenderjahr Anspruch auf Teilpension, so ist deren Höhe unter Berücksichtigung des während des gesamten Kalenderjahres erzielten Erwerbseinkommens – nach den in Betracht kommenden Bestimmungen über die Teilpension – von Amts wegen neu zu ermitteln, wenn der (die) Pensionsberechtigte in Kalendermonaten, in denen Anspruch auf Teilpension bestand, ein unterschiedlich hohes Erwerbseinkommen erzielte. Als monatlich erzieltes Erwerbseinkommen gilt dabei das durchschnittliche Erwerbseinkommen aus jenen Kalendermonaten, in denen Teilpensionsanspruch bestand.
@@ -1071,7 +1075,7 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 (5) Für Pflichtversicherte (§§ 2 und 3 Abs. 1 und 2), für deren mitversicherte Familienangehörige (§ 10) und für Angehörige (§ 83) besteht über das Ende der Versicherung hinaus ein Anspruch auf Pflichtleistungen aus den Versicherungsfällen der Krankheit und der Mutterschaft bis zur vorgesehenen Höchstdauer, längstens jedoch durch 13 Wochen, wenn der Versicherungsfall vor dem Ende der Versicherung eingetreten ist, sofern kein anderweitiger Anspruch auf Leistungen einer gesetzlichen Krankenversicherung bzw. Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers gegeben ist.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40011996","since":"2000-08-25","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 83","id":"NOR40017994","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Anspruchsberechtigung für Angehörige**
 § 83. (1) Anspruch auf die Leistungen der Krankenversicherung besteht für Angehörige,
@@ -1132,7 +1136,7 @@ Die Höhe der baren Leistungen darf 80 vH der dem Versicherten tatsächlich erwa
 - 3. deren Beitragsschuld gemäß § 35 Abs. 7 gestundet ist.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40022541","since":"2001-03-01","amended_by":"BGBl. I Nr. 35/2001"} -->
+<!-- {"label":"§ 86","id":"NOR40017996","since":"2001-04-18","amended_by":"BGBl. I Nr. 35/2001"} -->
 
 **Kostenbeteiligung**
 § 86. (1) Für die vom Versicherungsträger gewährten Sachleistungen mit Ausnahme der Anstaltspflege hat der Versicherte, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, 20 vH der dem Versicherungsträger erwachsenden Kosten als Kostenanteil zu ersetzen. Für ambulante Leistungen, die durch Zahlungen der Landesfonds abgegolten werden, ist der Kostenanteil in der Höhe von 20% von einem Pauschalbetrag zu ermitteln, dessen Höhe in der Satzung bestimmt wird. Die Satzung kann bei der Erbringung der Leistungen für Kieferregulierungen, skelettierte Metallprothesen und Vollmetallkronen an Klammerzähnen bei Teilprothesen anstelle der 20%igen Kostenbeteiligung höhere Zuzahlungen durch den Versicherten vorsehen.
@@ -1213,7 +1217,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (3) Bei Inanspruchnahme ärztlicher Hilfe als Sachleistung hat der Erkrankte die Anspruchsberechtigung nachzuweisen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40011999","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 92","id":"NOR40017997","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Heilmittel**
 § 92. (1) Heilmittel werden gegen ärztliche Verordnung ohne zeitliche Begrenzung als Pflichtleistung unbeschadet der Bestimmungen des Abs. 3 gewährt.
@@ -1221,9 +1225,11 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 - a) die notwendigen Arzneien und
 - b) die sonstigen Mittel, die zur Beseitigung oder Linderung der Krankheit oder zur Sicherung des Heilerfolges dienen,
 soweit sie von Ärzten verschrieben und in Apotheken bzw. von Hausapotheken führenden Ärzten bezogen werden.
-(3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist als Kostenbeteiligung eine Rezeptgebühr in der Höhe von 55 S zu zahlen. An die Stelle des Betrages von 55 S tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle für Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
+(3) Für jedes auf einem Rezept verordnete und auf Rechnung des Versicherungsträgers bezogene Heilmittel ist als Kostenbeteiligung eine Rezeptgebühr in der Höhe von 55 S (Anm. 1) zu zahlen. An die Stelle des Betrages von 55 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. Die Rezeptgebühr ist bei Abgabe des Heilmittels an die abgebende Stelle für Rechnung des Versicherungsträgers zu zahlen. Die Zahlung ist von dieser Stelle auf dem Rezept zu vermerken.
 (4) Bei anzeigepflichtigen übertragbaren Krankheiten darf eine Rezeptgebühr nicht eingehoben werden. Der Versicherungsträger hat für diese Fälle besondere Rezeptvordrucke aufzulegen, die mit dem Vermerk „rezeptgebührenfrei“ zu versehen sind.
 (5) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten nach Maßgabe der vom Hauptverband der österreichischen Sozialversicherungsträger hiezu erlassenen Richtlinien von der Einhebung der Rezeptgebühr abzusehen.
+(_____________
+Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 56 S)
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12098571","since":"1993-07-01","amended_by":"BGBl. Nr. 412/1996"} -->
@@ -1387,7 +1393,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 203 S)
 (5) Betriebshilfe bzw. Wochengeld (§ 102a) und Teilzeitbeihilfe (§ 102b) gebühren weiblichen Personen, die auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert sind.
 
 ## § 102a
-<!-- {"label":"§ 102a","id":"NOR40012003","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 102a","id":"NOR40017998","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Betriebshilfe (Wochengeld)**
 § 102a. (1) Den Anspruchsberechtigten nach § 102 Abs. 5 gebührt für die Dauer der letzten acht Wochen vor der Entbindung, für den Entbindungstag selbst und für die ersten acht Wochen nach der Entbindung eine Betriebshilfe nach Maßgabe der Abs. 2 und 3; Müttern nach Frühgeburten, Mehrlingsgeburten und Kaiserschnittentbindungen gebührt diese Leistung nach der Entbindung durch zwölf Wochen. Die Achtwochenfrist vor der voraussichtlichen Entbindung ist auf Grund eines ärztlichen Zeugnisses zu berechnen. Erfolgt die Entbindung zu einem anderen als dem vom Arzt angenommenen Zeitpunkt, so verkürzt oder verlängert sich die Frist vor der Entbindung entsprechend. Die Frist nach der Entbindung verlängert sich jedoch in jedem Fall bis zu dem Zeitpunkt, in dem unter der Annahme der Geltung der Vorschriften des Mutterschutzrechtes ein Beschäftigungsverbot enden würde. Über die Frist von acht Wochen vor der Entbindung hinaus gebührt die Leistung der Betriebshilfe, wenn bei Fortdauer der Tätigkeit Leben oder Gesundheit von Mutter oder Kind gefährdet wäre und dies durch ein amtsärztliches Zeugnis nachgewiesen wird.
@@ -1403,9 +1409,8 @@ von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 (6) Der Eintritt der Schwangerschaft ist dem Versicherungsträger spätestens am Beginn des dritten Monates vor der voraussichtlichen Entbindung unter Anschluß eines ärztlichen Zeugnisses über den Zeitpunkt der voraussichtlichen Entbindung zu melden. Der Versicherungsträger hat aufgrund dieser Meldung – abgesehen von den Fällen des Abs. 4 – Vorkehrungen für die Beistellung einer Hilfe im Sinne des Abs. 3 zu treffen, sofern dies nach den besonderen Umständen des Falles geboten erscheint.
 (Anm.: Abs. 7 aufgehoben durch Art. 2 Z 9, BGBl. I Nr. 101/2000)
 (8) Stirbt eine Wöchnerin bei der Entbindung oder während des Bestehens eines Anspruches auf Betriebshilfe oder Wochengeld, so ist die Leistung bis zum Ablauf der Leistungsdauer nach Abs. 1 an denjenigen weiterzugewähren, der für den Unterhalt des Kindes sorgt.
-(__________
-Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 307 S
-gemäß BGBl. II Nr. 421/2000 für 2001: 309 S)
+(________________
+Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 309 S)
 
 ## § 102b
 <!-- {"label":"§ 102b","id":"NOR12113572","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -1552,7 +1557,7 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 (5) In den Kalenderjahren 1956 und 1957 erworbene Beitragszeiten der Pensionsversicherung selbständiger bildender Künstler nach dem Allgemeinen Sozialversicherungsgesetz werden in die Pensionsversicherung nach diesem Bundesgesetz übernommen.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40012007","since":"2000-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 116","id":"NOR40017999","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Ersatzzeiten**
 § 116. (1) Als Ersatzzeiten gelten, soweit sie nicht als Beitragszeiten anzusehen sind:
@@ -1833,7 +1838,7 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40012009","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 129","id":"NOR40018001","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Leistungszugehörigkeit des Versicherten und Berücksichtigung von Zeiten und Beiträgen bei Erwerb von Versicherungsmonaten auch in anderen Pensionsversicherungen (Wanderversicherung, Mehrfachversicherung)**
 § 129. (1) Hat ein Versicherter Versicherungsmonate sowohl in der Gewerblichen Selbständigen-Pensionsversicherung als auch in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz und (oder) in der Bauern-Pensionsversicherung erworben, so kommen für ihn die Leistungen aus der Pensionsversicherung in Betracht, der er zugehörig ist. Die Zugehörigkeit des Versicherten richtet sich für Leistungen aus den Versicherungsfällen des Alters, der Erwerbsunfähigkeit und des Todes sowie für Maßnahmen der Rehabilitation in Fällen des § 361 Abs. 1 letzter Satz des Allgemeinen Sozialversicherungsgesetzes nach den Abs. 2 bis 5, für sonstige Fälle der Rehabilitation und für Maßnahmen der Gesundheitsvorsorge nach dem Abs. 6.
@@ -1863,7 +1868,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 101/2000)
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR40012010","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 130","id":"NOR40018002","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **2. Unterabschnitt:**
 **Besondere Bestimmungen**
@@ -1873,7 +1878,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (3) Ein Antrag auf Alterspension gemäß Abs. 1 ist nicht zulässig, wenn bereits Anspruch auf eine vorzeitige Alterspension bei Arbeitslosigkeit (§ 131a), eine vorzeitige Alterspension bei langer Versicherungsdauer (§ 131) oder eine Gleitpension (§ 131b) besteht.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40012013","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 131","id":"NOR40018003","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Vorzeitige Alterspension bei langer Versicherungsdauer**
 § 131. (1) Anspruch auf vorzeitige Alterspension bei langer Versicherungsdauer hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
@@ -1891,7 +1896,7 @@ Ist ein Pensionist gleichzeitig Versicherter, so gilt er für die Feststellung d
 (5) Ein Antrag auf vorzeitige Alterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
 ## § 131a
-<!-- {"label":"§ 131a","id":"NOR40012016","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 131a","id":"NOR40018004","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Vorzeitige Alterspension bei Arbeitslosigkeit**
 § 131a. (1) Anspruch auf vorzeitige Alterspension bei Arbeitslosigkeit hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
@@ -1913,7 +1918,7 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 (5) Ein Antrag auf vorzeitige Alterspension bei Arbeitslosigkeit gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht. Dies gilt nicht für einen Anspruch auf Gleitpension gemäß § 131b Abs. 1 Z 1 lit. b.
 
 ## § 131b
-<!-- {"label":"§ 131b","id":"NOR40012018","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 131b","id":"NOR40018005","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Gleitpension**
 § 131b. (1) Anspruch auf Gleitpension hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
@@ -1943,12 +1948,16 @@ An die Stelle dieser Schillingbeträge treten ab 1. Jänner eines jeden Jahres, 
 (_______________________
 Anm. 1: gemäß BGBl. II Nr. 455/1998 für 1999: 12 180 S
 gemäß BGBl. II Nr. 513/1999 für 2000: 12 253 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 12 351 S
 Anm. 2: für 1999: 16 240 S
 für 2000: 16 337 S
+für 2001: 16 468 S
 Anm. 3: für 1999: 20 300 S
 für 2000: 20 422 S
+für 2001: 20 585 S
 Anm. 4: für 1999: 24 360 S
-für 2000: 24 506 S)
+für 2000: 24 506 S
+für 2001: 24 702 S)
 (3) Der Prozentsatz der Teilpension gemäß Abs. 2 ist erstmalig auf Grund des Pensionsantrages festzustellen. Neufeststellungen dieses Prozentsatzes erfolgen sodann
 - 1. aus Anlaß jeder Anpassung von Pensionen gemäß § 50;
 - 2. bei jeder Neuaufnahme einer Erwerbstätigkeit;
@@ -2070,7 +2079,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 138. Anspruch auf Waisenpension haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 128 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird Waisenpension nur auf besonderen Antrag gewährt.
 
 ## § 139
-<!-- {"label":"§ 139","id":"NOR40012020","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 139","id":"NOR40018006","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Alters(Erwerbsunfähigkeits)pension, Ausmaß**
 § 139. (1) Die Leistungen aus den Versicherungsfällen des Alters und die Erwerbsunfähigkeitspension bestehen aus dem Steigerungsbetrag, bei Vorliegen einer Höherversicherung auch aus dem besonderen Steigerungsbetrag gemäß § 141 Abs. 1. Der Steigerungsbetrag ist ein Prozentsatz der Gesamtbemessungsgrundlage (§ 125).
@@ -2099,7 +2108,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 § 142. Beiträge zur freiwilligen Versicherung in der Pensionsversicherung, die für Monate entrichtet wurden, die zum Stichtag auch Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz, Beitragsmonate nach § 115 Abs. 1 Z 2 oder leistungswirksame Ersatzmonate nach diesem oder einem anderen Bundesgesetz sind, gelten als Beiträge zur Höherversicherung. Dies gilt nicht, wenn es sich um Ersatzmonate gemäß § 116a oder § 116b handelt.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40012021","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 143","id":"NOR40018007","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Erhöhung von Leistungen aus dem Versicherungsfall des Alters bei Inanspruchnahme einer Teilpension bzw. bei Wegfall der Pension**
 § 143. (1) Wird in den Fällen des § 131b Abs. 9, in denen eine Teilpension gewährt wurde, die neben dem Pensionsbezug ausgeübte Erwerbstätigkeit eingestellt, so gebührt dem (der) Versicherten ein erhöhter Steigerungsbetrag, der nach den Abs. 3 und 4 zu berechnen ist.
@@ -2115,7 +2124,7 @@ zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 
 (6) Der erhöhte Steigerungsbetrag ist der Hundertsatz gemäß Abs. 5 der zum auf die Vollendung des 65. Lebensjahres bei männlichen Versicherten, auf die Vollendung des 60. Lebensjahres bei weiblichen Versicherten folgenden Monatsersten zu ermittelnden Gesamtbemessungsgrundlage. Er darf den jeweiligen zu erhöhenden Steigerungsbetrag nicht unterschreiten. Er darf überdies 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 122 Abs. 1, 123 Abs. 1, 126) nicht übersteigen.
 
 ## § 143a
-<!-- {"label":"§ 143a","id":"NOR40012022","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 143a","id":"NOR40018008","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Erhöhung der Alterspension bei Aufschub der Geltendmachung des Anspruches**
 § 143a. (1) Anspruch auf erhöhte Alterspension haben Versicherte, die die Alterspension nach § 130 Abs. 1 nicht schon mit der Erreichung des Regelpensionsalters, sondern erst zu einem späteren Zeitpunkt in Anspruch nehmen, wenn vor diesem Zeitpunkt nicht schon ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung – ausgenommen Pensionen aus dem Versicherungsfall des Todes – besteht oder bestand. Für je zwölf Monate der späteren Inanspruchnahme der Alterspension gebührt frühestens ab dem Zeitpunkt der Erfüllung der Wartezeit (§ 120) zum Steigerungsbetrag nach § 139 eine Erhöhung um 4% der Gesamtbemessungsgrundlage (§ 125). Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Erhöhung für jeden Restmonat ein Zwölftel von 4%. Der Prozentsatz ist auf drei Dezimalstellen zu runden. § 139 Abs. 6 ist so anzuwenden, dass sich der Prozentsatz von 80 für je sechs volle Monate der späteren Inanspruchnahme der Alterspension um 1 bis zum Höchstausmaß von 90 erhöht.
@@ -2129,7 +2138,7 @@ zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 
 (2) Der Kinderzuschuß beträgt 400 S monatlich.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40012029","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 145","id":"NOR40018009","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 145. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -2220,7 +2229,7 @@ Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 20 160 S)
 (3) Die Witwe (Der Witwer) hat keinen Anspruch auf Abfindung, wenn für sie (ihn) ein Witwen(Witwer)pensionsanspruch aus früherer Ehe nach § 146 Abs. 2 wieder auflebt.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40012031","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 149","id":"NOR40018010","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **3. Unterabschnitt**
 **Ausgleichszulage und Wertausgleich**
@@ -2258,14 +2267,13 @@ Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 2 983 S
 Anm. 2: für 2001: 2 057 S)
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40012032","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 150","id":"NOR40018011","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
 **Richtsätze**
 § 150. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
 - a) für Pensionsberechtigte aus eigener Pensionsversicherung,
   - aa) wenn sie mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben 11 859 S (Anm. 1),
-  - bb) wenn die Voraussetzungen nach
-  - aa) nicht zutreffen 8 312 S (Anm. 2),
+  - bb) wenn die Voraussetzungen nach aa) nicht zutreffen 8 312 S (Anm. 2),
 - b) für Pensionsberechtigte auf Witwen(Witwer)pension 8 312 S (Anm. 2),
 - c) für Pensionsberechtigte auf Waisenpension:
   - aa) bis zur Vollendung des 24. Lebensjahres 3 104 S (Anm. 3),
@@ -2345,7 +2353,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 (4) Die näheren Bestimmungen zur Durchführung der Abs. 1 bis 3 trifft der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 156a
-<!-- {"label":"§ 156a","id":"NOR40012033","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 156a","id":"NOR40018012","since":"2001-04-18"} -->
 
 **Wertausgleich**
 § 156a. (1) Zur Wertsicherung der Pensionen kann PensionsbezieherInnen ohne Anspruch auf Ausgleichszulage, die ihren gewöhnlichen Aufenthalt im Inland haben, ein Wertausgleich gewährt werden, wenn die Erhöhung der Pensionen auf Grund der Anpassung mit dem Anpassungsfaktor die Erhöhung der Verbraucherpreise nach § 299a Abs. 2 ASVG nicht erreicht. Der Wertausgleich ist eine Einmalzahlung zur Pension aus der Pensionsversicherung.
@@ -3991,21 +3999,21 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 § 285. Die §§ 131 Abs. 1 Z 4 und Abs. 3 sowie 131a Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 treten mit 1. Jänner 2001 in Kraft.
 
 ## § 286
-<!-- {"label":"§ 286","id":"NOR40012036","since":"2000-09-08","amended_by":"BGBl. I Nr. 102/2000"} -->
+<!-- {"label":"§ 286","id":"NOR40018013","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
 
-**Schlussbestimmungen zu Art. 2 des Sozialrechts-Änderungsgesetzes 2000, BGBl. I Nr. 101**
+**Schlussbestimmungen zu Art. 2 des Sozialrechts-Änderungsgesetzes 2000, BGBl. I Nr. 92**
 § 286. (1) Es treten in Kraft:
-- 1. mit 1. Oktober 2000 die §§ 47 samt Überschrift, 60 Abs. 2 in der Fassung der Z 6a, 61 Abs. 1, 92 Abs. 3, 131 Abs. 1, 131a Abs. 1, 131b Abs. 1, 139 Abs. 4 und 5, 143 Abs. 1, 143a Abs. 1, 145 Abs. 1 Z 1 und 2, Abs. 2, 6, 6a und 7a, 150 Abs. 2 sowie 156a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000;
-- 2. mit 1. Jänner 2001 die §§ 25 Abs. 4, 27 Abs. 1 Z 1 und 2, 60 Abs. 2 in der Fassung der Z 6b, 86 Abs. 1, 91a samt Überschrift, 139 Abs. 3 und 149 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000;
-- 3. mit 1. Jänner 2003 § 43 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000;
-- 4. rückwirkend mit 1. Jänner 1998 § 4 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000;
-- 5. rückwirkend mit 1. Juli 1996 die §§ 116 Abs. 7 und 145 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000.
+- 1. mit 1. Oktober 2000 die §§ 47 samt Überschrift, 60 Abs. 2 in der Fassung der Z 6a, 61 Abs. 1, 92 Abs. 3, 131 Abs. 1, 131a Abs. 1, 131b Abs. 1, 139 Abs. 4 und 5, 143 Abs. 1, 143a Abs. 1, 145 Abs. 1 Z 1 und 2, Abs. 2, 6, 6a und 7a, 150 Abs. 2 sowie 156a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 2. mit 1. Jänner 2001 die §§ 25 Abs. 4, 27 Abs. 1 Z 1 und 2, 60 Abs. 2 in der Fassung der Z 6b, 86 Abs. 1, 91a samt Überschrift, 139 Abs. 3 und 149 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 3. mit 1. Jänner 2003 § 43 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 4. rückwirkend mit 1. Jänner 1998 § 4 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000;
+- 5. rückwirkend mit 1. Juli 1996 die §§ 116 Abs. 7 und 145 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000.
 (2) Es treten außer Kraft:
 - 1. mit Ablauf des 30. September 2000 die §§ 53, 102a Abs. 7, 129 Abs. 7 Z 3 und 130 Abs. 2;
 - 2. mit 1. Jänner 1998 § 27 Abs. 8.
 (2a) § 102a Abs. 7 in der am 30. September 2000 geltenden Fassung ist für Geburten weiterhin anzuwenden, die vor dem 1. Jänner 2001 erfolgen.
-(3) § 116 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 gilt auch für Fälle, in denen über einen nach dem 30. Juni 1996 gestellten Antrag auf Beitragsentrichtung nach § 116 Abs. 9 und 10 bereits entschieden worden ist, wenn eine neuerliche Entscheidung über die Beitragsentrichtung beantragt wird. Die Rechtskraft der ergangenen Entscheidung steht dem nicht entgegen.
-(4) Die §§ 131 Abs. 1, 131a Abs. 1, 131b Abs. 1 sowie 145 Abs. 1 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt, jedoch tritt jeweils
+(3) § 116 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 gilt auch für Fälle, in denen über einen nach dem 30. Juni 1996 gestellten Antrag auf Beitragsentrichtung nach § 116 Abs. 9 und 10 bereits entschieden worden ist, wenn eine neuerliche Entscheidung über die Beitragsentrichtung beantragt wird. Die Rechtskraft der ergangenen Entscheidung steht dem nicht entgegen.
+(4) Die §§ 131 Abs. 1, 131a Abs. 1, 131b Abs. 1 sowie 145 Abs. 1 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt, jedoch tritt jeweils
 - 1. an die Stelle des 738. Lebensmonates, wenn der Versicherte das 60. Lebensjahr vollendet
 bis einschließlich 30. September 2000 der 720. Lebensmonat,
 im Oktober oder November oder Dezember 2000 der 722. Lebensmonat,
@@ -4026,7 +4034,7 @@ im Oktober oder November oder Dezember 2001 der 670. Lebensmonat,
 im Jänner oder Februar oder März 2002 der 672. Lebensmonat,
 im April oder Mai oder Juni 2002 der 674. Lebensmonat,
 im Juli oder August oder September 2002 der 676. Lebensmonat.
-(5) Auf männliche Versicherte, die vor dem 1. Oktober 1945 geboren sind, und auf weibliche Versicherte, die vor dem 1. Oktober 1950 geboren sind, sind die §§ 131 Abs. 1, 131a Abs. 1 und 131b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 so anzuwenden, dass
+(5) Auf männliche Versicherte, die vor dem 1. Oktober 1945 geboren sind, und auf weibliche Versicherte, die vor dem 1. Oktober 1950 geboren sind, sind die §§ 131 Abs. 1, 131a Abs. 1 und 131b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 so anzuwenden, dass
 - 1. an die Stelle des 738. Lebensmonates das 60. Lebensjahr tritt, wenn und sobald der Versicherte 540 Beitragsmonate erworben hat,
 - 2. an die Stelle des 678. Lebensmonates das 55. Lebensjahr tritt, wenn und sobald die Versicherte 480 Beitragsmonate erworben hat;
 dabei sind auch zu berücksichtigen:
@@ -4034,14 +4042,14 @@ dabei sind auch zu berücksichtigen:
 - – bis zu zwölf Ersatzmonate nach § 116 Abs. 1 Z 3 dieses Bundesgesetzes oder nach § 227 Abs. 1 Z 7 und 8 ASVG oder nach § 107 Abs. 1 Z 3 BSVG, soweit es sich um Zeiten des Präsenz- oder Zivildienstes handelt.
 § 139 Abs. 4 ist so anzuwenden, dass das Höchstausmaß der Verminderung höchstens zehn Steigerungspunkte beträgt.
 (5a) Der Pensionsversicherungsträger wird in den Jahren 2001 und 2002 ermächtigt, in den Richtlinien nach § 44 Abs. 4 zum Ausgleich besonderer Härten durch die Anhebung des Pensionsanfallsalters vorzusehen, dass dem (der) Versicherten auf Antrag eine Unterstützung nach pflichtgemäßem Ermessen des Versicherungsträgers und durch Beschluss der Selbstverwaltung zuerkannt wird. Die Höhe dieser Unterstützung ist im Einzelfall unter sinngemäßer Anwendung des § 164, die Dauer mit dem Zeitraum, der sich jeweils aus der Anhebung des Anfallsalters nach Abs. 4 ergibt, zu begrenzen. Abweichend von § 44 Abs. 2 können in diesen Jahren zusätzliche Mittel an den Unterstützungsfonds im Höchstausmaß von 0,5 vT der Erträge an Beiträgen für Versicherte überwiesen werden.
-(6) § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt. Für männliche Versicherte, die das 60. Lebensjahr, für weibliche Versicherte, die das 55. Lebensjahr vor dem 1. Oktober 2002 vollenden, ist das Ausmaß der Verminderung (§ 139 Abs. 4 erster bis vierter Satz) in jenem Verhältnis zu kürzen, das sich aus der Gegenüberstellung von zehn Steigerungspunkten zur Zahl der Steigerungspunkte ergibt, die sich als Ausmaß der Verminderung beim jeweils frühestmöglichen Antritt einer vorzeitigen Alterspension nach Abs. 4 ohne Berücksichtigung eines Höchstausmaßes errechnet. Das Höchstausmaß der Verminderung beträgt 15% der nach § 139 Abs. 2 ermittelten Summe der Steigerungspunkte.
-(7) § 139 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 ist so anzuwenden, dass die Erwerbsunfähigkeitspension für je zwölf Versicherungsmonate mindestens im Ausmaß von
+(6) § 139 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt. Für männliche Versicherte, die das 60. Lebensjahr, für weibliche Versicherte, die das 55. Lebensjahr vor dem 1. Oktober 2002 vollenden, ist das Ausmaß der Verminderung (§ 139 Abs. 4 erster bis vierter Satz) in jenem Verhältnis zu kürzen, das sich aus der Gegenüberstellung von zehn Steigerungspunkten zur Zahl der Steigerungspunkte ergibt, die sich als Ausmaß der Verminderung beim jeweils frühestmöglichen Antritt einer vorzeitigen Alterspension nach Abs. 4 ohne Berücksichtigung eines Höchstausmaßes errechnet. Das Höchstausmaß der Verminderung beträgt 15% der nach § 139 Abs. 2 ermittelten Summe der Steigerungspunkte.
+(7) § 139 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist so anzuwenden, dass die Erwerbsunfähigkeitspension für je zwölf Versicherungsmonate mindestens im Ausmaß von
 - 1. 1,78% bei Stichtagen im Jahr 2001,
 - 2. 1,76% bei Stichtagen im Jahr 2002,
 - 3. 1,74% bei Stichtagen im Jahr 2003,
 - 4. 1,72% bei Stichtagen im Jahr 2004
 der Gesamtbemessungsgrundlage begrenzt mit 60% der Gesamtbemessungsgrundlage gebührt. § 139 Abs. 2 dritter und vierter Satz sind anzuwenden.
-(8) § 145 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt. Auf Witwen-(Witwer-)Pensionen mit Stichtag vor dem 1. Oktober 2000 ist § 145 in der vor dem 1. Oktober 2000 geltenden Fassung weiterhin anzuwenden.
+(8) § 145 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt. Auf Witwen-(Witwer)Pensionen mit Stichtag vor dem 1. Oktober 2000 ist § 145 in der vor dem 1. Oktober 2000 geltenden Fassung weiterhin anzuwenden.
 
 ## § 287
 <!-- {"label":"§ 287","id":"NOR40015879","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
