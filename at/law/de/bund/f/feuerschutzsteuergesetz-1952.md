@@ -13,7 +13,7 @@ language_status: "official"
 # Feuerschutzsteuergesetz 1952
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12052206","since":"1993-01-13","amended_by":"BGBl. Nr. 13/1993"} -->
+<!-- {"label":"§ 1","id":"NOR12052254","since":"1994-01-01","amended_by":"BGBl. Nr. 13/1993"} -->
 
 Gegenstand der Steuer.
 § 1. (1) Der Steuer unterliegt die Entgegennahme von Versicherungsentgelten aus Feuerversicherungen, wenn die versicherten Gegenstände bei der Entgegennahme des Versicherungsentgeltes im Inland sind. Als Feuerversicherungen gelten auch Versicherungen, wenn das Versicherungsentgelt teilweise auf Gefahren entfällt, die Gegenstand einer Feuerversicherung sein können, unabhängig davon, ob das Versicherungsentgelt dem Versicherungsnehmer in einem Gesamtbetrag oder in Teilbeträgen in Rechnung gestellt wird.
@@ -43,13 +43,13 @@ Steuersatz.
 (BGBl. Nr. 57/1948, Art. II lit. d.)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12052324","since":"1993-05-01","amended_by":"BGBl. Nr. 254/1993"} -->
+<!-- {"label":"§ 5","id":"NOR12052209","since":"1994-01-01","amended_by":"BGBl. Nr. 13/1993"} -->
 
 Steuerschuldner.
 § 5. (1) Steuerschuldner ist der Versicherer.
-(2) Hat der Versicherer im Inland keinen Wohnsitz (Sitz), ist aber ein Bevollmächtigter zur Entgegennahme des Versicherungsentgeltes bestellt, so haftet dieser für die Steuer.
+(2) Hat der Versicherer keinen Wohnsitz (Sitz) in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, ist aber ein Bevollmächtigter zur Entgegennahme des Versicherungsentgeltes bestellt, so haftet dieser für die Steuer.
 (3) Der Steuerschuldner ist berechtigt, die Steuer bis zur Höhe von 4 vH des Versicherungsentgeltes neben dem Versicherungsentgelt vom Versicherungsnehmer gesondert anzufordern. Nimmt er Rückversicherung, ist er berechtigt, das an den Rückversicherer zu entrichtende Entgelt um jenen entsprechenden Hundertsatz der Steuer zu kürzen, den er vom Versicherungsnehmer nicht gesondert angefordert hat. Dies gilt auch für den Rückversicherer, der seinerseits Rückversicherung nimmt.
-(4) Die Steuer, die vom Versicherungsnehmer neben dem Versicherungsentgelt gesondert angefordert wird (Abs. 3) ist jeweils auf einen vollen Schillingbetrag zu runden; hiebei werden Beträge von weniger als 50 Groschen abgerundet; Beträge ab einschließlich 30 Groschen aufgerundet.
+(4) Die Steuer, die vom Versicherungsnehmer neben dem Versicherungsentgelt gesondert angefordert wird (Abs. 3) ist jeweils auf einen vollen Schillingbetrag zu runden; hiebei werden Beträge von weniger als 50 Groschen abgerundet; Beträge ab einschließlich 50 Groschen aufgerundet.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12052210","since":"1993-01-01","amended_by":"BGBl. Nr. 13/1993"} -->
