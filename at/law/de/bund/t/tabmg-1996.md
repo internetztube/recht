@@ -549,3 +549,8 @@ des Nettopreises.
 
 § 47a. (1) § 40 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt am 1. Jänner 2001 in Kraft. § 8 Abs. 4 und § 27 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten am 1. Jänner 2002 in Kraft.
 (2) § 8 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 ist auf Fälle anzuwenden, in denen die Zustellung nach dem 31. Dezember 2001 erfolgt. § 27 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 ist auf Fälle anzuwenden, in denen die Verhängung der Geldstrafe nach dem 31. Dezember 2001 erfolgt.
+
+## § 47b
+<!-- {"label":"§ 47b","id":"NOR40043961","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+§ 47b. Die §§ 6 Abs. 2 Z 3, 24 Abs. 3, 38 Abs. 5 und 40 Abs. 1 in der Fasssung des BGBl. I Nr. 71/2003 treten mit 1. Jänner 2004 in Kraft.

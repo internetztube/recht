@@ -75,7 +75,7 @@ Erbringung von Leistungen und Schaffung der dafür erforderlichen Voraussetzunge
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 24/2000)
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40043523","since":"2001-03-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 17","id":"NOR40043524","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Übernahme der Beamten und der Ruhe- und Versorgungsgenußempfänger**
 § 17. (1) Die bisher bei der Post- und Telegraphenverwaltung beschäftigten aktiven Beamten werden auf die Dauer ihres Dienststandes der Post und Telekom Austria Aktiengesellschaft oder ihrer Rechtsnachfolgerin oder einem der Unternehmen, die durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus der Post und Telekom Austria Aktiengesellschaft hervorgegangen sind und an denen sie oder die Post und Telekombeteiligungsverwaltungsgesellschaft direkt oder indirekt einen Anteil von mehr als 25% hält, zur Dienstleistung zugewiesen. Der Anwendungsbereich von Rechtsvorschriften des Bundes in ihrer jeweils geltenden Fassung, die auf Rechtsverhältnisse dieser Beamten abstellen, bleibt mit der Maßgabe unberührt, daß im § 24 Abs. 5 Z 2 sowie im ersten Satz des § 229 Abs. 3 des Beamten-Dienstrechtsgesetzes 1979 und jeweils im letzten Satz des § 105 Abs. 3 und 6 des Gehaltsgesetzes 1956 die Worte „im Einvernehmen mit dem Bundeskanzler”, und die Zustimmung des Bundeskanzlers oder des Bundesministers für Finanzen im § 15 des Gehaltsgesetzes 1956, im § 75 des Beamten-Dienstrechtsgesetzes 1979 und im § 68 der Reisegebührenvorschrift 1955 entfallen, soweit damit nicht Belastungen des Bundeshaushaltes verbunden sind.
@@ -127,7 +127,7 @@ des Aufwandes an Aktivbezügen für die unter Abs. 1a fallenden Beamten. Im Fall
 (10) § 41c des Beamten-Dienstrechtsgesetzes 1979 gilt mit der Maßgabe, dass für die einem Unternehmen nach Abs. 1a Z 1 bis 3 zugewiesenen Beamten jeweils eigene Senate einzurichten sind, deren als Vertreter des Dienstgebers bestellte Senatsmitglieder dem jeweiligen Unternehmen zugewiesene Beamte sein müssen. Diese Senatsmitglieder sollen nach Möglichkeit rechtskundige Beamte der Verwendungsgruppen PT1 oder PT2 sein.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40010473","since":"1999-08-18","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 17a","id":"NOR40043525","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Dienstrecht für Beamte**
 § 17a. (1) Für die gemäß § 17 Abs. 1a zugewiesenen Beamten bleibt der Anwendungsbereich von Rechtsvorschriften des Bundes, die auf Rechtsverhältnisse der Beamten abstellen, in ihrer jeweils geltenden Fassung mit den in den folgenden Absätzen enthaltenen Abweichungen unberührt.
@@ -141,6 +141,7 @@ des Aufwandes an Aktivbezügen für die unter Abs. 1a fallenden Beamten. Im Fall
 (7) Die in den Dienstrechtsgesetzen vorgesehene Mitwirkung (Genehmigung, Zustimmung) eines obersten Organes bei der Vollziehung von Dienstrechtsangelegenheiten oder bei der Erlassung einer Verordnung entfällt.
 (8) Betriebe im Sinne des § 4 Abs. 1 des Post-Betriebsverfassungsgesetzes, BGBl. Nr. 326/1996, gelten als Dienststellen im Sinne des § 273 Abs. 1 des Beamten-Dienstrechtsgesetzes 1979.
 (9) In Dienstrechtsangelegenheiten der gemäß § 17 Abs. 1a zugewiesenen Beamten gelten auch betriebliche Interessen (betriebliche Gründe) als dienstliche Interessen (dienstliche Gründe).
+(9a) Bei einer Versetzung oder der einer Versetzung gleich zu haltenden Abberufung von nach § 17 Abs. 1a zugewiesenen Beamten von ihrer bisherigen Verwendung (§§ 38 und 40 des Beamten-Dienstrechtsgesetzes 1979) hat das Personalvertretungsorgan nicht gemäß § 72 Abs. 1 des Post-Betriebsverfassungsgesetzes in Verbindung mit § 101 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, sondern gemäß § 72 Abs. 3 des Post-Betriebsverfassungsgesetzes mitzuwirken. Der Abschluss von Betriebsvereinbarungen ist in diesen Angelegenheiten nicht zulässig.
 (10) § 7 des Angestelltengesetzes, BGBl. Nr. 292/1921, gilt für gemäß § 17 Abs. 1a zugewiesene Beamte mit den Maßgaben, daß
 - 1. jeweils an die Stelle des Dienstgebers das Unternehmen tritt, dem der Beamte zur Dienstleistung zugewiesen ist, und
 - 2. daß das Verbot, ohne Bewilligung des Dienstgebers ein selbständiges kaufmännisches Unternehmen zu betreiben, nur für die Geschäftszweige gilt, die von einem Unternehmen nach § 17 Abs. 1a betrieben werden.
@@ -207,7 +208,7 @@ des Aufwandes an Aktivbezügen für die unter Abs. 1a fallenden Beamten. Im Fall
 § 23a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40020556","since":"2001-08-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+<!-- {"label":"§ 24","id":"NOR40043526","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Inkrafttreten**
 § 24. (1) Dieses Bundesgesetz tritt mit 1. Mai 1996 in Kraft. § 11 Abs. 3 und § 14 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 797/1996 treten mit 1. Mai 1996 in Kraft.
@@ -216,3 +217,6 @@ des Aufwandes an Aktivbezügen für die unter Abs. 1a fallenden Beamten. Im Fall
 - 2. § 17 Abs. 3, 9 und 10, § 21 und § 23a samt Überschrift mit 1. Jänner 1999.
 (3) § 17a Abs. 11 und 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 tritt mit 18. August 1999 in Kraft.
 (4) § 17 Abs. 7 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2001 tritt mit 1. Oktober 2000 in Kraft.
+(5) In der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten in Kraft:
+- 1. § 17 Abs. 6a mit 1. Mai 1996,
+- 2. § 17 Abs. 7 bis 7c mit dem Tag nach der Kundmachung des Bundesgesetzes BGBl. I Nr. 71/2003.
