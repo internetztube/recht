@@ -23,6 +23,11 @@ language_status: "official"
 § 2. (1) Die Bundesbehörden haben den land- und forstwirtschaftlichen Hauptkörperschaften (§ 1 und 3) auf Verlangen die zur Erfüllung ihrer Obliegenheit erforderlichen Auskünfte zu erteilen und diese Organisation in ihrer Wirksamkeit zu unterstützen.
 (2) Die land- und forstwirtschaftlichen Hauptkörperschaften sind verpflichtet, den Bundesbehörden innerhalb ihres Wirkungskreises auf Verlangen die gewünschten Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12129199","since":"1933-08-27","amended_by":"BGBl. Nr. 381/1933"} -->
+
+§ 3. Wo die land- und forstwirtschaftlichen Hauptkörperschaften nicht auf Grund eines eigenen Landesgesetzes gebildet wurden, hat die Namhaftmachung jener Körperschaften, auf die das Gesetz Anwendung findet, mit Wirksamkeit bis zur landesgesetzlichen Regelung im Verordnungswege zu erfolgen.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12129200","since":"1924-07-25"} -->
 
