@@ -152,6 +152,21 @@ Fehlgeldentschädigung
 § 20a. (1) Dem Beamten, der in erheblichem Ausmaß mit der Annahme oder Auszahlung von Bargeld, mit dem Verschleiß von Wertzeichen oder mit der Einlösung von Wertpapieren und Zinsscheinen beschäftigt ist, gebührt zum Ausgleich von Verlusten, die ihm durch entschuldbare Fehlleistungen im Verkehr mit Parteien und im inneren Amtsverkehr entstehen können, eine Fehlgeldentschädigung.
 (2) Die Fehlgeldentschädigung ist unter Zugrundelegung von Erfahrungswerten nach Billigkeit zu bemessen. Die Bemessung bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
 
+## § 20c
+<!-- {"label":"§ 20c","id":"NOR12098810","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+
+Jubiläumszuwendung
+§ 20c. (1) Dem Beamten kann aus Anlaß der Vollendung einer Dienstzeit von 25 und 40 Jahren für treue Dienste eine Jubiläumszuwendung gewährt werden. Die Jubiläumszuwendung beträgt bei einer Dienstzeit von 25 Jahren 100 vH und bei einer Dienstzeit von 40 Jahren 200 vH des Monatsbezuges, der dem Beamten für den Monat gebührt, in den das Dienstjubiläum fällt.
+(2) Zur Dienstzeit im Sinne des Abs. 1 zählen:
+- 1. die im bestehenden Dienstverhältnis zurückgelegte Zeit, soweit sie für die Vorrückung wirksam ist, einschließlich der als Richteramtsanwärter zurückgelegten Zeit, die gemäß § 66 Abs. 3 erster Satz des Richterdienstgesetzes für die Vorrückung nicht wirksam ist,
+- 2. die im § 12 Abs. 2 angeführten Zeiten, soweit sie für die Ermittlung des Vorrückungsstichtages berücksichtigt wurden,
+- 3. die in Teilbeschäftigung in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft zurückgelegten Zeiten, soweit sie für die Vorrückung wirksam sind,
+- 4. die im Ausbildungs- oder Dienstverhältnis zu einer inländischen Gebietskörperschaft zurückgelegten Zeiten, die für die Vorrückung bloß deshalb nicht wirksam sind, weil sie vor der Vollendung des 18. Lebensjahres liegen oder durch die Anwendung der Überstellungsbestimmungen für die Vorrückung unwirksam geworden sind,
+- 5. Dienstzeiten als Universitäts(Hochschul)assistent, die gemäß § 49 für die Vorrückung nicht wirksam sind.
+- 6. die in einem Unternehmen zurückgelegte Zeit, wenn das Unternehmen vom Bund übernommen worden und der Bund gegenüber den Dienstnehmern in die Rechte des Dienstgebers eingetreten ist.
+(3) Die Jubiläumszuwendung im Ausmaß von 200 vH des Monatsbezuges kann auch gewährt werden, wenn der Beamte nach einer Dienstzeit von mindestens 35 Jahren aus dem Dienststand ausscheidet. In diesem Fall ist der Jubiläumszuwendung der Monatsbezug im Zeitraum des Ausscheidens aus dem Dienststand zugrunde zu legen.
+(4) Hat der Beamte die Voraussetzung für die Gewährung einer Jubiläumszuwendung erfüllt und ist er gestorben, ehe die Jubiläumszuwendung ausgezahlt worden ist, so kann die Jubiläumszuwendung seinen versorgungsberechtigten Hinterbliebenen zur ungeteilten Hand ausgezahlt werden.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12095817","since":"1969-09-01","amended_by":"BGBl. Nr. 198/1969"} -->
 
@@ -183,6 +198,35 @@ Vorrückung (§§ 8 und 10),
 Zeitvorrückung (§ 32),
 Beförderung (§ 33),
 Überstellung in eine höhere Verwendungsgruppe (§ 12a Abs. 1 bis 4 und § 34) und Neufestsetzung der besoldungsrechtlichen Stellung (§ 12a Abs. 5).
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12098811","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+
+ABSCHNITT III
+Richteramtsanwärter, Richter und Staatsanwälte
+----------------------------------------------
+UNTERABSCHNITT A
+Richteramtsanwärter und Richter
+-------------------------------
+§ 41. Die besoldungsrechtlichen Sonderbestimmungen für Richteramtsanwärter und Richter sind im Richterdienstgesetz geregelt.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12098812","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+
+Dienstzulage
+§ 44. (1) Dem Leiter der Staatsanwaltschaft gebührt eine ruhegenußfähige Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 13 der Gehaltsgruppe II. Befindet er sich in einer höheren Gehaltsstufe als der Gehaltsstufe 13, so gebührt ihm diese Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II.
+(2) Dem Leiter der Oberstaatsanwaltschaft gebührt eine ruhegenußfähige Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe III.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12098813","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+
+Überstellung
+§ 46. Wird ein Richter zum Staatsanwalt ernannt, so ändern sich seine Gehaltsstufe und sein nächster Vorrückungstermin nicht, sofern sich nicht aus § 42 Abs. 1 letzter Satz, Abs. 4 oder 5 anderes ergibt.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12098814","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+
+§ 47. Wird ein Beamter einer anderen Besoldungsgruppe zum Staatsanwalt ernannt, so richten sich seine Gehaltsstufe und sein allfälliger Anspruch auf eine Dienstalterszulage nach der Zeit, die für seine Vorrückung als Staatsanwalt gemäß § 42 Abs. 6 maßgebend gewesen wäre.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12098081","since":"1977-06-18"} -->
@@ -532,7 +576,7 @@ Artikel V
 Werden eine Verbesserung der besoldungsrechtlichen Stellung auf Grund des Art. III Abs. 1 bis 9 und 11 der 19. Gehaltsgesetz-Novelle bzw. des Art. X der 20. Gehaltsgesetz-Novelle und eine Beförderung oder Ernennung auf einen anderen Dienstposten mit demselben Tag wirksam, so ist der Beamte so zu behandeln, als ob die angeführte Verbesserung der besoldungsrechtlichen Stellung zuerst wirksam geworden wäre. Art. III Abs. 10 der 19. Gehaltsgesetz-Novelle ist anzuwenden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161257","since":"1978-01-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161319","since":"1979-07-01"} -->
 
 **Artikel VI**
 **(Anm.: aus BGBl. Nr. 662/1977, zu den §§ 57 bis 59, BGBl. Nr. 54/1956)**
