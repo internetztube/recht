@@ -342,6 +342,14 @@ ist, wenn die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht 
 (5) Die vorstehenden Absätze sind nicht anzuwenden, wenn die Tat nach anderen Bestimmungen mit strengerer Strafe bedroht ist; sind die vorstehenden Bestimmungen anzuwenden, so ist die gleichzeitige Anwendung einer anderen Strafbestimmung dieses Bundesgesetzes ausgeschlossen.
 (6) Einem verwerflichen Beweggrund steht es gleich, wenn der Täter aus Furcht vor persönlicher Gefahr handelt, obwohl er nach seinen soldatischen Pflichten dazu verhalten ist, sich der Gefahr auszusetzen.
 
+## § 39
+<!-- {"label":"§ 39","id":"NOR12059561","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+III. HAUPTSTÜCK
+Schluß- und Übergangsbestimmungen
+Inkrafttreten
+§ 39. § 2 Z 1 und 2, § 5, § 6 Abs. 1, § 7, § 9, § 10 Abs. 2, § 11 Abs. 2 und § 38 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR12059553","since":"1971-01-01"} -->
 
