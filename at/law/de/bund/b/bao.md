@@ -818,14 +818,14 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 **J. Zwangs-, Ordnungs- und Mutwillensstrafen**
 §111. (1) Die Abgabenbehörden sind berechtigt, die Befolgung ihrer auf Grund gesetzlicher Befugnisse getroffenen Anordnungen zur Erbringung von Leistungen, die sich wegen ihrer besonderen Beschaffenheit durch einen Dritten nicht bewerkstelligen lassen, durch Verhängung einer Zwangsstrafe zu erzwingen.
 (2) Bevor eine Zwangsstrafe festgesetzt wird, muß der Verpflichtete unter Androhung der Zwangsstrafe mit Setzung einer angemessenen Frist zur Erbringung der von ihm verlangten Leistung aufgefordert werden. Die Aufforderung und die Androhung müssen schriftlich erfolgen, außer wenn Gefahr im Verzug ist.
-(3) Die einzelne Zwangsstrafe darf den Betrag von 30000S nicht übersteigen.
+(3) Die einzelne Zwangsstrafe darf den Betrag von 2 180Euro nicht übersteigen.
 (4) Gegen die Androhung einer Zwangsstrafe ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 112
 <!-- {"label":"§ 112","id":"NOR40025133","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
 §112. (1) Das Organ einer Abgabenbehörde, das eine Amtshandlung leitet, hat für die Aufrechterhaltung der Ordnung und für die Wahrung des Anstandes zu sorgen.
-(2) Personen, die die Amtshandlung stören oder durch ungeziemendes Benehmen den Anstand verletzen, sind zu ermahnen; bleibt die Ermahnung erfolglos, so kann ihnen nach vorausgegangener Androhung das Wort entzogen, ihre Entfernung verfügt und ihnen die Bestellung eines Bevollmächtigten aufgetragen oder gegen sie eine Ordnungsstrafe bis 2000S verhängt werden.
+(2) Personen, die die Amtshandlung stören oder durch ungeziemendes Benehmen den Anstand verletzen, sind zu ermahnen; bleibt die Ermahnung erfolglos, so kann ihnen nach vorausgegangener Androhung das Wort entzogen, ihre Entfernung verfügt und ihnen die Bestellung eines Bevollmächtigten aufgetragen oder gegen sie eine Ordnungsstrafe bis 145Euro verhängt werden.
 (3) Die gleiche Ordnungsstrafe kann die Abgabenbehörde gegen Personen verhängen, die sich in schriftlichen Eingaben einer beleidigenden Schreibweise bedienen.
 (4) Die Verhängung einer Ordnungsstrafe schließt die strafgerichtliche Verfolgung wegen derselben Handlung nicht aus.
 (5) Gegen öffentliche Organe, die in Ausübung ihres Amtes als Vertreter einschreiten, und gegen Bevollmächtigte, die zur berufsmäßigen Parteienvertretung befugt sind, ist, wenn sie einem Disziplinarrecht unterstehen, keine Ordnungsstrafe zu verhängen, sondern die Anzeige an die Disziplinarbehörde zu erstatten.
@@ -833,7 +833,7 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 ## § 112a
 <!-- {"label":"§ 112a","id":"NOR40025134","since":"2002-01-01","amended_by":"BGBl. I Nr. 144/2001"} -->
 
-§112a. Gegen Personen, die offenbar mutwillig die Tätigkeit der Abgabenbehörde in Anspruch nehmen oder in der Absicht der Verschleppung der Angelegenheit unrichtige Angaben machen, kann die Abgabenbehörde eine Mutwillensstrafe bis 5000S verhängen.
+§112a. Gegen Personen, die offenbar mutwillig die Tätigkeit der Abgabenbehörde in Anspruch nehmen oder in der Absicht der Verschleppung der Angelegenheit unrichtige Angaben machen, kann die Abgabenbehörde eine Mutwillensstrafe bis 363Euro verhängen.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR12043886","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
