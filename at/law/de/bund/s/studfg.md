@@ -926,6 +926,11 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (13) Für bis Ende September 1997 durchgeführte Ferialtätigkeiten ist § 8 Abs. 4 Z 4 in der bisher geltenden Fassung anzuwenden.
 (14) § 49 Abs. 4 ist auf Berufstätigkeiten anzuwenden, die ab dem 1. Oktober 1997 erfolgen.
 (15) Die gesamte Anspruchsdauer gemäß § 18 Abs. 1 verlängert sich durch den Übertritt auf neue Studienpläne gemäß § 80 Abs. 3 UniStG nur insoweit, als sich dies aus der längeren Studiendauer oder der höheren Zahl von Studienabschnitten ergibt.
+(16) (Anm.: tritt mit 1. 3. 1999 in Kraft)
+(17) (Anm.: tritt mit 1. 9. 1999 in Kraft)
+(18) (Anm.: tritt mit 1. 9. 1999 in Kraft)
+(19) (Anm.: tritt mit 1. 3. 1999 in Kraft)
+(20) (Anm.: tritt mit 13. 1. 1999 außer Kraft)
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12125541","since":"1994-09-01","amended_by":"BGBl. Nr. 619/1994"} -->
@@ -957,9 +962,8 @@ Vollziehung
 (7) § 1, § 6, § 8 Abs. 2, § 11 Abs. 1, § 12 Abs. 4, § 16 Abs. 1 und Abs. 2, § 17, § 19 Abs. 9, § 35 Abs. 1 und 2, § 39 Abs. 2 und Abs. 7, § 40 Abs. 1, § 41 Abs. 1, § 47 Abs. 1 und 2, § 48 Abs. 1, § 51 Abs. 1 Z 5, § 52, § 53, § 58 Abs. 1, § 62 Abs. 1, § 63, § 75 Abs. 8 bis 10 und § 77 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. September 1996 in Kraft.
 (8) Der § 22a, der § 50 Abs. 5, der § 75 Abs. 8 und 11 und der § 78 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 377/1996 treten mit 1. September 1996 in Kraft.
 (9) Der § 3 Abs. 5, der § 8 Abs. 4, der § 12 Abs. 3, der § 13 Abs. 1, der § 15, der § 17 Abs. 2, der § 18 Abs. 3, der § 19 Abs. 6, der § 19 Abs. 10, der § 20 Abs. 1 und 3 bis 6, der § 21 Abs. 7, der § 31 Abs. 2, der § 38 Abs. 4, der § 39, der § 41 Abs. 5, der § 49, der § 50 Abs. 2, 4, 5 und 6, der § 51 Abs. 2, der § 54 Abs. 1, der § 55 Z 3, der § 56 Abs. 3, der § 61 Abs. 3, der § 67 Abs. 2, der § 70, der § 75 Abs. 12 und 13 und der § 78 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/1997 treten mit 1. August 1997 in Kraft.
-(9) Die §§ 27 Abs. 3 und 49 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
-(10) Der § 3 Abs. 5, der § 20 Abs. 1, der § 49 Abs. 1 und der § 78 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/1998 treten mit 1. März 1998 in Kraft.
-(11) Der § 6 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/1998 tritt mit 1. September 1998 in Kraft.
-(12) Der § 30 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/1998 tritt mit 1. Jänner 1999 in Kraft.
-(Anm.: Abs. 13 tritt mit 13.1.1999 in Kraft)
+(10) Die §§ 27 Abs. 3 und 49 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
+(11) Der § 3 Abs. 5, der § 20 Abs. 1, der § 49 Abs. 1 und der § 78 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 39/1998 treten mit 1. März 1998 in Kraft.
+(12) Der § 6 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/1998 tritt mit 1. September 1998 in Kraft.
+(13) Der § 30 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/1998 tritt mit 1. Jänner 1999 in Kraft.
 (14) Der § 17 Abs. 3, § 75 Abs. 15 und der § 78 Abs. 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/1999 treten mit 1. Oktober 1998 in Kraft.
