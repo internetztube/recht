@@ -1227,6 +1227,15 @@ Eintragungen in das Handels- oder Genossenschaftsregister sind nur auf Grund ein
 (2) Die mit der Sache befaßte Geschäftsabteilung hat Sendungen, die verschlossen abgehen sollen, vor der Abfertigung mit Umschlägen und die Umschläge mit Anschriften zu versehen. Das Verschließen der Umschläge kann der Vollzugsabteilung überlassen bleiben. Geschäftsstücke, die als eingeschriebene Sendungen, als Eilsendungen, als Rohrpostsendungen oder freigemacht aufgegeben werden sollen, sind der Vollzugsabteilung von den anderen Stücken abgesondert zu übergeben und auf dem Umschlag entsprechend zu bezeichnen.
 (3) Die vom Richter erledigten Geschäftsstücke sollen, wenn sie dringlich sind oder wenn sie keine längere Ausfertigung erheischen, sofort bearbeitet und abgefertigt werden. Geschäftsstücke, die vom besonderen Schreibdienst auszufertigen sind, sollen längstens binnen 48 Stunden, bei größerem Umfang längstens binnen neun Tagen nach ihrer Erledigung durch den Richter abgefertigt sein (§ 46). In Sachen des Grundbuches (des Handels-, Genossenschafts- oder Schiffsregisters) beginnen diese Fristen mit dem Tage des Vollzuges im Grundbuch (Register).
 
+## § 138
+<!-- {"label":"§ 138","id":"NOR12003983","since":"1964-01-01","amended_by":"BGBl. Nr. 334/1963"} -->
+
+**§ 138. Zustellausweise.**
+(1) Für Geschäftsstücke, die gegen Ausweis zuzustellen sind, hat die Geschäftsstelle Zustellausweise vorzubereiten; diese haben den Namen des Empfängers und die Geschäftszahl des zuzustellenden Stückes (§ 377 Abs. 1) zu enthalten, so daß Empfänger und Zusteller nur Tagesangabe und Unterschrift beizusetzen haben.
+(2) Die bei der Postzustellung zu verwendenden Rückscheine (§ 126 Abs. 1) sind mit den Briefumschlägen und Kartenbriefen zu einem Stück verbunden. Es stehen vier Arten von Rückscheinumschlägen und Rückscheinkartenbriefen zur Verfügung. GeoForm. Nr. 30 und 30a sind aus weißem Papier hergestellt, tragen die Bezeichnung RSb und sind für Sendungen bestimmt, bei denen Ersatzzustellung zulässig ist. GeoForm. Nr. 31 und 31a sind aus blauem Papier hergestellt, tragen die Bezeichnung RSa und den Vermerk “Nicht an Postbevollmächtigte” und sind für Sendungen bestimmt, die zu eigenen Handen zugestellt werden müssen.
+(3) GeoForm. Nr. 30 und 31 tragen den Vermerk “Postgebühr beim Empfänger einheben”, GeoForm. Nr. 30a und 31a tragen den Vermerk “Postgebühr bar bezahlt”.
+(4) Für Zustellungen, die nicht durch die Post bewirkt werden, stehen ebenfalls vier Formblätter (Zustellscheine) zur Verfügung. GeoForm. Nr. 32 und 33 dienen für Zustellungen durch Gerichtsbedienstete und durch die Ortsgemeinde, GeoForm. Nr. 34 und 35 für Zustellungen im Auslande. GeoForm. Nr. 32 und 34 sind aus weißem Papier hergestellt und zu verwenden, wenn Ersatzzustellung zulässig ist, GeoForm. Nr. 33 und 35 sind aus blauem Papier hergestellt und für Zustellungen zu eigenen Handen bestimmt.
+
 ## § 139
 <!-- {"label":"§ 139","id":"NOR12003984","since":"1953-01-01"} -->
 
@@ -1755,6 +1764,11 @@ Sodann hat der Gerichtsvorsteher, falls er nicht eine Stellvertretung anzuordnen
 (2) Als Dienststellen im Sinne des § 202 Abs. 2 und § 205 Abs. 2 sind alle Dienststellen des Bundes, der Länder, der Bezirke und der Gemeinden, auch die von ihnen errichteten Jugendämter, ferner die im jeweiligen Bundesfinanzgesetz als Monopole und Bundesbetriebe bezeichneten Verwaltungszweige anzusehen, jedoch nicht die erwerbswirtschaftlichen Unternehmungen der Länder, Bezirke und Gemeinden, ebenso nicht die Rechtsanwalts- und Notariatskammern. Hingegen sind die öffentlichen Notare in ihrer Eigenschaft als Gerichtskommissäre den Dienststellen des Bundes gleichgestellt.
 (3) Unter “Briefsendungen” werden im folgenden Briefe, auch Rückscheinbriefe, Postkarten, Geschäftspapiere, Drucksachen und Warenproben des inländischen Verkehres verstanden, wobei zwischen nicht eingeschriebenen (gewöhnlichen) Briefsendungen und eingeschriebenen Briefsendungen unterschieden wird.
 
+## § 202
+<!-- {"label":"§ 202","id":"NOR12004047","since":"1964-01-01"} -->
+
+§ 202. (Anm.: Aufgehoben durch Art. I, Z 1, BGBl. Nr. 334/1963)
+
 ## § 203
 <!-- {"label":"§ 203","id":"NOR12004048","since":"1953-01-01"} -->
 
@@ -1781,6 +1795,17 @@ B. Postsendungen an Gerichte.
 - a) die von Dienstellen (§ 201 Abs. 2) mit monatlicher Gebührenstundung aufgegebenen Briefsendungen;
 - b) Antwortschreiben auf amtliche Sendungen, die ausschließlich oder überwiegend das von der empfangenden Justizbehörde vertretene Interesse betreffen und nicht von Dienststellen (§ 201 Abs. 2) aufgegeben werden.
 (3) Im Falle des Abs. 2 lit. b hat die Justizbehörde dieser Sendung einen Briefumschlag beizulegen, der auf der Aufschriftseite die amtliche Benennung der Justizbehörde, die Geschäftszahl und den Vermerk “Postgebühr beim Empfänger einheben” trägt. Ausgenommen sind gewöhnliche Briefsendungen und Postkarten, für die Eilzustellung oder Rohrpostbeförderung verlangt wird. Diese müssen vollständig freigemacht werden.
+
+## § 206
+<!-- {"label":"§ 206","id":"NOR12004051","since":"1964-01-01","amended_by":"BGBl. Nr. 334/1963"} -->
+
+§ 206. 2. Berichtigung von Nachgebühren durch das Gericht.
+(1) Das Gericht darf die Annahme einer Briefsendung oder die Rücknahme einer eigenen zurücklangenden Briefsendung nicht deshalb verweigern, weil sie mit Postnachgebühren belastet ist; diese sind vielmehr im Wege der Gebührenstundung zu entrichten.
+(2) Die Sendungen, für die Nachgebühren gestundet werden, werden nicht mit Nachmarken beklebt; die Nachgebühr wird vielmehr auf der Sendung vom Postbediensteten vermerkt. Die Zahl dieser Sendungen und die Summe der gestundeten Nachgebühren wird vom Abgabepostamt, getrennt für jedes Gericht, in eine “Nachweisung gestundeter Nachgebühren” eingetragen. Der abholende Bedienstete hat bei Entgegennahme der Sendungen im Postamte die Nachgebühren durch seine Unterschrift in der Nachweisung anzuerkennen. Die Sendungen sind vom Gericht in das “Verzeichnis der mit Nachgebühren belasteten Sendungen” einzutragen (§ 104). Die gestundeten Nachgebühren werden vom Postamt in die “Berechnung der gestundeten Postbeförderungs- und Nachgebühren” (§ 203 Abs. 4) aufgenommen und mit dieser dem Gerichte bekanntgegeben. Für das weitere Verfahren gelten die Bestimmungen des § 203 Abs. 4. Die Überprüfung erfolgt an Hand des Verzeichnisses der mit Nachgebühren belasteten Sendungen.
+(3) Zu den mit Nachgebühren belasteten Sendungen gehören insbesondere:
+- 1. alle im § 205 Abs. 2 lit. b angeführten Sendungen;
+- 2. (Anm.: Aufgehoben durch Art. I, Z 1, BGBl. Nr. 334/1963)
+- 3. (Anm.: Aufgehoben durch Art. I, Z 1, BGBl. Nr. 334/1963)
 
 ## § 207
 <!-- {"label":"§ 207","id":"NOR12004052","since":"1953-01-01"} -->
@@ -1874,6 +1899,15 @@ solche Zahlungsaufforderung soll vor allem dann ergehen, wenn mit der Entrichtun
 (2) Zum Leiter der Einbringungsstelle und dessen Stellvertreter, zu den mit der Führung der Kostenvorschreibungsbücher betrauten Beamten und zum Rechnungsführer sind Beamte des gehobenen Fachdienstes zu bestellen (§ 29 Abs. 3 lit. f, g und i). Der Leiter der Einbringungsstelle und dessen Stellvertreter müssen mit den Verrechnungsvorschriften besonders vertraut sein; die mit der Führung der Kostenvorschreibungsbücher betrauten Beamten müssen im Exekutions- und Grundbuchsverfahren besondere Erfahrungen besitzen.
 (3) Die Einbringungsstelle ist dem Scheckverkehr des Postsparkassenamtes angeschlossen. Sie besitzt ein eigenes, von der Verwahrungsabteilung getrenntes Konto. Von ihrem Konto wird am 10., 20. und Letzten jedes Monates das Kontoguthaben in auf ganze Hunderter abgerundeten Beträgen vom Postsparkassenamte selbsttätig auf das Postschecksubkonto des zuständigen Oberlandesgerichtspräsidiums übertragen. Fallt einer dieser Tage auf einen Sonntag oder gesetzlichen Feiertag, so wird die Abbuchung am folgenden Werktag durchgeführt. Die abgebuchten Beträge sind als Überweisung an das Präsidium des Oberlandesgerichtes zu verrechnen.
 (4) Über das Postscheckkonto dürfen außer dem Leiter der Einbringungsstelle und seinem Stellvertreter nur jene Beamten verfügen, die vom Präsidenten des Oberlandesgerichtes als zeichnungsberechtigt erklärt werden; von der Zeichnungsberechtigung sind jene Beamten ausgeschlossen, die mit der Ausgabenverrechnung betraut und. Zu einer Verfügung über das Konto ist die gemeinsame Unterschrift von zwei Zeichnungsberechtigten erforderlich. Die verfügungsberechtigten Personen haben bei allen Unterschriften im Scheckverkehr das Siegel der Einbringungsstelle beizusetzen; auf die Siegel der Einbringungsstelle sind die Bestimmungen des § 68 Abs. 1 und 3 sinngemäß anzuwenden. Im übrigen gelten für den Postscheckverkehr der Einbringungsstelle die Bestimmungen des 5. Kapitels sinngemäß.
+
+## § 220
+<!-- {"label":"§ 220","id":"NOR12004065","since":"1964-01-01"} -->
+
+§ 220. Einhebung.
+(1) Das Gericht hat sämtliche Ausfertigungen des Zahlungsauftrages der Einbringungsstelle zu übersenden. Diese prüft, ob der Zahlungsauftrag ordnungsgemäß ausgefertigt ist; weist er Mängel auf, so hat die Einbringungsstelle alle Ausfertigungen dem Kostenbeamten zur Verbesserung zurückzustellen. Entspricht der Zahlungsauftrag den Vorschriften, so trägt die Einbringungsstelle den einzubringenden Betrag, entsprechend seiner Zugehörigkeit zu einer der in § 218 Abs. 1 genannten Gruppen, in einer der drei Abteilungen des Kostenvorschreibungsbuches (§ 221) ein und vermerkt in Spalte 5 Name und Anschrift des allenfalls berechtigten Dritten. Eine Ausfertigung des Zahlungsauftrages wird durch Stampiglienaufdruck mit dem Aktenzeichen der Einbringungsstelle (§ 229) versehen und dem Gericht zurückgestellt; der Kostenbeamte legt sie ohne Ordnungsnummer und Seitenzahl vorne im Akt ein und merkt das Einlangen im Verzeichnis (§ 218 Abs. 3) an.
+(2) Der mit der Erledigung betraute Bedienstete unterfertigt die mit dem Rückschein versehene Ausfertigung unter der Stampiglie der Einbringungsstelle, setzt auf dem Rückschein das Aktenzeichen der Einbringungsstelle (§ 229) bei und stellt diese Ausfertigung unter Anschluß eines mit dem Aktenzeichen versehenen Erlagscheines der Einbringungsstelle dem Zahlungspflichtigen zu; Der Zahlungsauftrag wird mit der Zustellung wirksam.
+(3) Die mit den Angaben nach § 216 Abs. 4 versehene Ausfertigung wird von der Einbringungsstelle vorläufig zurückbehalten.
+(4) Kann der Zahlungsauftrag dem Zahlungspflichtigen nicht zugestellt werden, so hat die Einbringungsstelle dessen Ausforschung einzuleiten. Bleibt diese ergebnislos, so ist diese Post des Kostenvorschreibungsbuches nach Ablauf des auf die Eintragung folgenden Jahres zu löschen (§ 227 Abs. 1 lit. a), sofern auch späterhin der Aufenthalt nicht bekannt wird. Ist eine dritte Person empfangsberechtigt, so ist diese von dem Zustellhindernis durch die Einbringungsstelle zu verständigen.
 
 ## § 221
 <!-- {"label":"§ 221","id":"NOR12004066","since":"1953-01-01"} -->
