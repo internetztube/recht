@@ -26,7 +26,7 @@ Umgründungen
 - 1. Verschmelzungen auf Grund handelsrechtlicher Vorschriften,
 - 2. Verschmelzungen im Sinne handelsrechtlicher Vorschriften auf Grund anderer Gesetze,
 - 3. Vermögensübertragungen im Sinne des § 236 des Aktiengesetzes und des § 60 des Versicherungsaufsichtsgesetzes und
-- 4. Verschmelzungen ausländischer Körperschaften im Ausland auf Grund vergleichbarer Vorschriften hinsichtlich inländischer Betriebsstätten,
+- 4. Verschmelzungen ausländischer Körperschaften im Ausland auf Grund vergleichbarer Vorschriften hinsichtlich inländischer Betriebsstätten und sonstiger Vermögensteile,
 wenn die Möglichkeit der Besteuerung der stillen Reserven beim Rechtsnachfolger nicht eingeschränkt wird.
 (2) Auf Verschmelzungen sind die §§ 2 bis 6 anzuwenden.
 
@@ -37,7 +37,7 @@ wenn die Möglichkeit der Besteuerung der stillen Reserven beim Rechtsnachfolger
 § 2. (1) Bei der Ermittlung des Gewinnes ist für das mit dem Verschmelzungsstichtag endende Wirtschaftsjahr das Betriebsvermögen mit dem Wert anzusetzen, der sich nach den steuerrechtlichen Vorschriften über die Gewinnermittlung ergibt.
 (2) Abweichend von Abs. 1 kann
 - 1. bei Verschmelzungen im Sinne des § 1 Abs. 1 Z 1 bis 3 das ausländische Vermögen und
-- 2. bei Verschmelzungen im Sinne des § 1 Abs. 1 Z 4 das Betriebsvermögen
+- 2. bei Verschmelzungen im Sinne des § 1 Abs. 1 Z 4 das Betriebsvermögen und sonstige Vermögensteile
 mit dem sich aus § 20 des Körperschaftsteuergesetzes 1988 ergebenden Wert angesetzt werden, wenn die Verschmelzung im Ausland zur Gewinnverwirklichung führt und mit dem in Betracht kommenden ausländischen Staat ein Doppelbesteuerungsabkommen besteht, das dafür die Anrechnungsmethode vorsieht, oder eine vergleichbare innerstaatliche Maßnahme zur Vermeidung der Doppelbesteuerung getroffen wurde.
 (3) Das Einkommen der übertragenden Körperschaft ist so zu ermitteln, als ob der Vermögensübergang mit Ablauf des Verschmelzungsstichtages erfolgt wäre.
 (4) Abs. 3 gilt nicht für Gewinnausschüttungen der übertragenden Körperschaft auf Grund von Beschlüssen nach dem Verschmelzungsstichtag und für Einlagen im Sinne des § 8 Abs. 1 des Körperschaftsteuergesetzes 1988 in der Zeit zwischen dem Verschmelzungsstichtag und dem Tag des Abschlusses des Verschmelzungsvertrages.
@@ -101,9 +101,12 @@ Der Firmenwert darf insoweit nicht angesetzt werden, als für die erworbenen Ant
 **Umwandlung**
 **Anwendungsbereich**
 § 7. (1) Umwandlungen im Sinne dieses Bundesgesetzes sind
-- 1. errichtende und verschmelzende Umwandlungen nach dem Umwandlungsgesetz, BGBl. Nr. 187/1954, und
-- 2. vergleichbare Umwandlungen ausländischer Körperschaften im Ausland hinsichtlich inländischer Betriebsstätten,
-wenn ein Betrieb übertragen wird und die Möglichkeit der Besteuerung der stillen Reserven beim Rechtsnachfolger nicht eingeschränkt wird.
+- 1. errichtende Umwandlungen nach dem Umwandlungsgesetz, BGBl. Nr. 187/1954, wenn ein Betrieb übertragen wird,
+- 2. verschmelzende Umwandlungen nach dem Umwandlungsgesetz, BGBl. Nr. 187/1954, wenn
+  - - ein Betrieb übertragen wird oder
+  - - Hauptgesellschafter eine unter § 7 Abs. 3 des Körperschaftsteuergesetzes 1988 fallende Körperschaft oder eine ausländische Gesellschaft eines Mitgliedstaates der Europäischen Union, die die in der Anlage zu diesem Bundesgesetz vorgesehenen Voraussetzungen des Artikels 3 der Richtlinie Nr. 90/434/EWG des Rates vom 23. Juli 1990 (ABl. EG Nr. L 225 S. 1) in der Fassung des Vertrages über den Beitritt Österreichs zur Europäischen Union erfüllt, ist; inländisches Vermögen ist dabei stets wie Betriebsvermögen behandeln,
+- 3. vergleichbare Umwandlungen ausländischer Körperschaften im Ausland hinsichtlich inländischer Betriebsstätten oder sonstiger Vermögensteile.
+Voraussetzung ist, daß die Möglichkeit der Besteuerung der stillen Reserven beim Rechtsnachfolger nicht eingeschränkt wird oder daß der Rechtsnachfolger eine ausländische Gesellschaft eines Mitgliedstaates der Europäischen Union. die die in der Anlage zu diesem Bundesgesetz vorgesehenen Voraussetzungen des Artikels 3 der Richtlinie Nr. 90/434/EWG des Rates vom 23. Juli 1990 (ABl. EG Nr. L 225 S. 1) in der Fassung des Vertrages über den Beitritt Österreichs zur Europäischen Union erfüllt, ist.
 (2) Rechtsnachfolger sind der Hauptgesellschafter (§ 2 Abs. 1 des Umwandlungsgesetzes 1954), beziehungsweise dessen Gesellschafter (Mitunternehmer), oder die Gesellschafter (Mitunternehmer) der errichteten Personengesellschaft (§ 7 Abs. 1 des Umwandlungsgesetzes 1954).
 (3) Auf Umwandlungen sind die §§ 8 bis 11 anzuwenden.
 
@@ -167,10 +170,12 @@ erworben worden sind, sofern die Verluste nicht erst in Wirtschaftsjahren entsta
 (2) Zum Vermögen zählen nur
 - 1. Betriebe und Teilbetriebe, die der Einkunftserzielung gemäß § 2 Abs. 3 Z 1 bis 3 des Einkommensteuergesetzes 1988 dienen, wenn sie zu einem Stichtag eingebracht werden, zu dem eine Bilanz (§ 4 Abs. 1 des Einkommensteuergesetzes 1988) für den gesamten Betrieb des Einbringenden vorliegt,
 - 2. Mitunternehmeranteile, das sind Anteile an Gesellschaften, bei denen die Gesellschafter als Mitunternehmer anzusehen sind, wenn sie zu einem Stichtag eingebracht werden, zu dem eine Bilanz (§ 4 Abs. 1 des Einkommensteuergesetzes 1988) der Mitunternehmerschaft vorliegt, an der die Beteiligung besteht,
-- 3. Kapitalanteile, das sind Anteile an Kapitalgesellschaften und an Erwerbs- und Wirtschaftsgenossenschaften, wenn sie mindestens ein Viertel des gesamten Nennkapitals umfassen.
+- 3. Kapitalanteile, das sind Anteile an inländischen und vergleichbaren ausländischen Kapitalgesellschaften sowie Erwerbs- und Wirtschaftsgenossenschaften, weiters an anderen ausländischen Gesellschaften eines Mitgliedstaates der Europäischen Union, die die in der Anlage zu diesem Bundesgesetz vorgesehenen Voraussetzungen des Artikels 3 der Richtlinie Nr. 90/434/EWG des Rates vom 23. Juli 1990 (ABl. EG Nr. L 225 S. 1) in der Fassung des Vertrages über den Beitritt Österreichs zur Europäischen Union erfüllen,
+  - - wenn sie mindestens ein Viertel des gesamten Nennkapitals oder des rechnerischen Wertes der Gesamtanteile umfassen oder
+  - - wenn die eingebrachten Anteile der übernehmenden Gesellschaft für sich oder gemeinsam mit ihr bereits vor der Einbringung gehörenden Anteilen unmittelbar die Mehrheit der Stimmrechte an der Gesellschaft, deren Anteile eingebracht werden, vermitteln oder erweitern.
 (3) Übernehmende Körperschaften können sein:
 - 1. Unbeschränkt steuerpflichtige Kapitalgesellschaften oder Erwerbs- und Wirtschaftsgenossenschaften (§ 1 Abs. 2 des Körperschaftsteuergesetzes 1988).
-- 2. Ausländische Körperschaften, die mit einer inländischen Kapitalgesellschaft oder Erwerbs- und Wirtschaftsgenossenschaft vergleichbar sind, wenn mit dem in Betracht kommenden ausländischen Staat ein Doppelbesteuerungsabkommen besteht.
+- 2. Ausländische Körperschaften, die mit einer inländischen Kapitalgesellschaft oder Erwerbs- und Wirtschaftsgenossenschaft vergleichbar sind, wenn mit dem in Betracht kommenden ausländischen Staat ein Doppelbesteuerungsabkommen besteht sowie andere ausländische Gesellschaften eines Mitgliedstaates der Europäischen Union, die die in der Anlage zu diesem Bundesgesetz vorgesehenen Voraussetzungen des Artikels 3 der Richtlinie Nr. 90/434/EWG des Rates vom 23. Juli 1990 (ABl. EG Nr. L 225 S. 1) in der Fassung des Vertrages über den Beitritt Österreichs zur Europäischen Union erfüllen.
 (4) Auf Einbringungen sind die §§ 13 bis 22 anzuwenden.
 
 ## § 13
@@ -201,17 +206,20 @@ wird. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gilt d
 
 **Bewertung von Betriebsvermögen**
 § 16. (1) Der Einbringende hat das in § 15 genannte Vermögen in der Einbringungsbilanz und einzubringende Kapitalanteile im Einbringungsvertrag mit den in § 14 Abs. 1 genannten Werten anzusetzen (Buchwerteinbringung).
-(2) Abweichend von Abs. 1 haben Personen, bei denen das Besteuerungsrecht der Republik Österreich im Verhältnis zu anderen Staaten hinsichtlich der in Kapitalanteilen enthaltenen stillen Reserven eingeschränkt ist, die nach § 6 Z 14 des Einkommensteuergesetzes 1988 maßgebenden Werte anzusetzen.
-(3) Abweichend von Abs. 1 gilt bei der Einbringung von ausländischem Vermögen folgendes:
-- 1. Alle nicht unter Abs. 2 fallenden Personen können vorbehaltlich des Abs. 4 das ausländische Vermögen mit dem nach § 6 Z 14 des Einkommensteuergesetzes 1988 maßgebenden Wert ansetzen, wenn die Einbringung im Ausland zur Gewinnverwirklichung führt und mit dem in Betracht kommenden ausländischen Staat ein Doppelbesteuerungsabkommen besteht, das dafür die Anrechnungsmethode vorsieht, oder eine vergleichbare innerstaatliche Maßnahme zur Vermeidung der Doppelbesteuerung getroffen wurde.
-- 2. Zum ausländischen Vermögen zählen ausländische Betriebe oder Teilbetriebe, Anteile an ausländischen Mitunternehmerschaften und mindestens ein Viertel des gesamten Nennkapitals umfassende Kapitalanteile an ausländischen Körperschaften, die mit einer inländischen Kapitalgesellschaft oder Erwerbs- und Wirtschaftsgenossenschaft vergleichbar sind.
+(2) Für Personen, bei denen das Besteuerungsrecht der Republik Österrreich (Anm.: richtig: Österreich) im Verhältnis zu anderen Staaten hinsichtlich der in Kapitalanteilen enthaltenen stillen Reserven eingeschränkt ist, gilt folgendes:
+- 1. Wird das Besteuerungsrecht im Verhältnis zu anderen Mitgliedstaaten der Europäischen Union eingeschränkt, sind auf das inländische und das ausländische Vermögen die Abs. 1 und 3 anzuwenden.
+- 2. Wird das Besteuerungsrecht im Verhältnis zu anderen als in Z 1 angeführten Staaten eingeschränkt, sind für das inländische und das ausländische Vermögen die nach § 6 Z 14 des Einkommensteuergesetzes 1988 maßgebenden Werte anzusetzen.
+(3) Abweichend von Abs. 1 gilt bei der Einbringung von inländischem und ausländischem Vermögen folgendes:
+- 1. Alle unter Abs. 2 Z 1 fallende Personen können vorbehaltlich des Abs. 4 das inländische und das ausländische Vermögen mit dem nach § 6 Z 14 des Einkommensteuergesetzes 1988 maßgebenden Wert ansetzen, wenn die Einbringung im Ausland zur Gewinnverwirklichung führt und mit dem in Betracht kommenden ausländischen Staat ein Doppelbesteuerungsabkommen besteht, das dafür die Anrechnungsmethode vorsieht oder eine vergleichbare innerstaatliche Maßnahme zur Vermeidung der Doppelbesteuerung getroffen wurde.
+- 2. Alle nicht unter Abs. 2 fallenden Personen können vorbehaltlich des Abs. 4 das ausländische Vermögen mit dem nach § 6 Z 14 des Einkommensteuergesetzes 1988 maßgebenden Wert ansetzen, wenn die Einbringung im Ausland zur Gewinnverwirklichung führt und mit dem in Betracht kommenden ausländischen Staat ein Doppelbesteuerungsabkommen besteht, das dafür die Anrechnungsmethode vorsieht oder eine vergleichbare innerstaatliche Maßnahme zur Vermeidung der Doppelbesteuerung getroffen wurde.
+- 3. Zum ausländischen Vermögen zählen ausländische Betriebe, Teilbetriebe, Anteile an ausländischen Mitunternehmerschaften und mindestens ein Viertel des gesamten Nennkapitals umfassende Kapitalanteile an ausländischen Körperschaften, die mit einer inländischen Kapitalgesellschaft oder Erwerbs- und Wirtschaftsgenossenschaft vergleichbar sind. Inländisches Vermögen ist das übrige Vermögen im Sinne des § 12 Abs. 2.
 (4) Bringt eine Gesellschaft, bei der die Gesellschafter als Mitunternehmer anzusehen sind, Vermögen ein, gilt folgendes:
 - 1. Der jeweils nach Abs. 1 bis 3 in Betracht kommende Wertansatz ist für alle Mitunternehmer maßgebend.
-- 2. Fallen nicht sämtliche Mitunternehmer unter Abs. 1 oder unter Abs. 2, ist abweichend von Z 1 für sämtliche Mitunternehmer Abs. 1 maßgebend. Unabhängig vom Wertansatz in der Einbringungsbilanz ist für die unter Abs. 2 fallenden Mitunternehmer und für die im Falle der gemeinsamen Ausübung des Wahlrechtes unter Abs. 3 fallenden Mitunternehmer § 6 Z 14 des Einkommensteuergesetzes 1988 anzuwenden. Die übernehmende Körperschaft hat den Betrag, der sich als Unterschied zwischen dem Buchwertanteil und dem nach § 6 Z 14 des Einkommensteuergesetzes 1988 maßgebenden Wert ergibt, wie einen Firmenwert im Sinne des § 8 Abs. 3 des Einkommensteuergesetzes 1988 zu behandeln und ab dem dem Einbringungsstichtag folgenden Wirtschaftsjahr außerbilanzmäßig abzusetzen.
+- 2. Fallen nicht sämtliche Mitunternehmer unter Abs. 1 oder unter Abs. 2 Z 2, ist abweichend von Z 1 für sämtliche Mitunternehmer Abs. 1 maßgebend. Unabhängig vom Wertansatz in der Einbringungsbilanz ist für die unter Abs. 2 Z 2 fallenden Mitunternehmer und für die im Falle der gemeinsamen Ausübung des Wahlrechtes unter Abs. 3 fallenden Mitunternehmer § 6 Z 14 des Einkommensteuergesetzes 1988 anzuwenden. Die übernehmende Körperschaft hat den Betrag, der sich als Unterschied zwischen dem Buchwertanteil und dem nach § 6 Z 14 des Einkommensteuergesetzes 1988 maßgebenden Wert ergibt, wie einen Firmenwert im Sinne des § 8 Abs. 3 des Einkommensteuergesetzes 1988 zu behandeln und ab dem dem Einbringungsstichtag folgenden Wirtschaftsjahr außerbilanzmäßig abzusetzen.
 (5) Abweichend von § 14 Abs. 2 kann bei der Einbringung von Betrieben, Teilbetrieben oder Mitunternehmeranteilen das nach § 14 Abs. 1 anzusetzende Vermögen, sofern die Voraussetzungen des § 12 gewahrt bleiben, in folgender Weise verändert werden:
 - 1. Entnahmen und Einlagen, die in der Zeit zwischen dem Einbringungsstichtag und dem Tag des Abschlusses des Einbringungsvertrages getätigt werden, können an Stelle der Erfassung als Verrechnungsforderung oder -verbindlichkeit gegenüber der übernehmenden Körperschaft zurückbezogen werden. Diese Vorgänge gelten als mit Ablauf des Einbringungsstichtages getätigt, wenn sie in der Einbringungsbilanz durch den Ansatz einer Passivpost für Entnahmen oder einer Aktivpost für Einlagen berücksichtigt werden.
 - 2. Die in Z 1 genannte Passivpost kann den Gesamtbetrag der getätigten Entnahmen insoweit übersteigen, als nach Abzug dieser Passivpost ein positiver Verkehrswert verbleibt. In diesem Fall gilt der übersteigende Teil, soweit er zusammen mit den getätigten Entnahmen 75% des positiven Verkehrswertes des Vermögens am Einbringungsstichtag nicht übersteigt, als mit Ablauf des Einbringungsstichtages entnommen.
-- 3. Bis zum Tag des Abschlusses des Einbringungsvertrages vorhandene Wirtschaftsgüter des Anlagevermögens können zurückbehalten werden. Sie gelten durch die Nichtaufnahme in die Einbringungsbilanz als mit Ablauf des Einbringungsstichtages entnommen, sofern der Vorgang nicht unter Z 3 fällt.
+- 3. Bis zum Tag des Abschlusses des Einbringungsvertrages vorhandene Wirtschaftsgüter des Anlagevermögens können zurückbehalten werden. Sie gelten durch die Nichtaufnahme in die Einbringungsbilanz als mit Ablauf des Einbringungsstichtages entnommen, sofern der Vorgang nicht unter Z 4 fällt.
 - 4. Wirtschaftsgüter können im verbleibenden Betrieb des Einbringenden zurückbehalten oder aus demselben zugeführt werden. Diese Vorgänge gelten durch die Nichtaufnahme bzw. Einbeziehung in die Einbringungsbilanz als mit Ablauf des Einbringungsstichtages getätigt.
 - 5. Gewinnausschüttungen einbringender Körperschaften und Einlagen im Sinne des § 8 Abs. 1 des Körperschaftsteuergesetzes 1988 in dem in Z 1 genannten Zeitraum können auf das einzubringende Vermögen bezogen werden.
 
@@ -377,7 +385,7 @@ wird. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gilt d
 (3) Eine Abspaltung im Sinne des Abs. 1 Z 2 liegt in folgenden Fällen vor:
 - 1. Die spaltende Körperschaft bringt Vermögen (§ 12 Abs. 2) in eine oder mehrere übernehmende Körperschaften, die nicht an der spaltenden Körperschaft beteiligt sind, nach Art. III ein. Die spaltende Körperschaft überträgt die Anteile an der übernehmenden Körperschaft (§ 20) an ihre Anteilsinhaber im Verhältnis ihrer Beteiligungen (verhältniswahrende Spaltung) oder nach Maßgabe des § 37.
 - 2. Die spaltende Körperschaft bringt Vermögen (§ 12 Abs. 2) in eine oder mehrere übernehmende Körperschaften nach Art. III ein, wobei die Gewährung von Anteilen nach § 19 Abs. 2 Z 5 unterbleibt, weil die Anteile an der spaltenden und übernehmenden Körperschaft in einer Hand vereinigt sind (verhältniswahrende Spaltung). Die Anteilsinhaber der spaltenden Körperschaft tauschen Anteile nach Maßgabe des § 37.
-(4) Spaltende und übernehmende Körperschaften können nur unbeschränkt steuerpflichtige Kapitalgesellschaften, Erwerbs- und Wirtschaftsgenossenschaften und Versicherungsvereine auf Gegenseitigkeit (§ 1 Abs. 2 des Körperschaftsteuergesetzes 1988) sein.
+(4) Spaltende und übernehmende Körperschaften können unbeschränkt steuerpflichtige Kapitalgesellschaften, Erwerbs- und Wirtschaftsgenossenschaften und Versicherungsvereine auf Gegenseitigkeit (§ 1 Abs. 2 des Körperschaftsteuergesetzes 1988) und ausländische Gesellschaften eines Mitgliedstaates der Europäischen Union, die die in der Anlage zu diesem Bundesgesetz vorgesehenen Voraussetzungen des Artikels 3 der Richtlinie Nr. 90/434/EWG des Rates vom 23. Juli 1990 (ABl. EG Nr. L 225 S. 1) in der Fassung des Vertrages über den Beitritt Österreichs zur Europäischen Union erfüllen, sein.
 (5) Auf Spaltungen sind die §§ 33 bis 38 anzuwenden.
 
 ## § 33
@@ -483,6 +491,18 @@ Mißbräuchliche Umgründungen
 Verweisung auf andere Bundesgesetze
 § 45. Soweit im ersten Hauptstück auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12160710","since":"1994-08-27"} -->
+
+**Artikel III**
+**Umgründungssteuergesetz**
+**(Anm.: aus BGBl. Nr. 681/1994, zu den §§ 1, 2, 7, 12, 16, 32 und Anlage 3, BGBl. Nr. 699/1991)**
+Das Umgründungssteuergesetz, zuletzt geändert durch BGBl. Nr. 680/1994, wird wie folgt geändert:
+(Anm.: Z 1 bis 6 betreffen die Änderungen des Umgründungssteuergesetzes)
+- 7. Z 1 bis 6 sind auf Umgründungen anzuwenden, wenn die zugrundeliegenden Beschlüsse oder Verträge nach dem Inkrafttreten des Vertrages über den Beitritt Österreichs zur Europäischen Union 1) zustande gekommen sind.
+_____________________________________
+1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160681","since":"1993-12-01"} -->
 
@@ -514,3 +534,53 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
 **4. TEIL**
 **VOLLZIEHUNG**
 Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR12054050","since":"1994-08-27","amended_by":"BGBl. Nr. 681/1994"} -->
+
+Anlage
+-------------------------------
+(zu Art. I, II, III und VI)
+Gesellschaften im Sinne des Artikels 3 der Richtlinie Nr. 90/434/EWG des Rates vom 23. Juli 1990 (ABl. EG Nr. L 225 S. 1) über das gemeinsame Steuersystem für Fusionen, Spaltungen, die Einbringung von Unternehmensteilen und den Austausch von Anteilen, die Gesellschaften verschiedener Mitgliedstaaten betreffen
+Gesellschaften im Sinne des Artikels 3 der genannten Richtlinie ist jede Gesellschaft, die
+- 1. eine der angeführten Formen aufweist:
+  - a) Die Gesellschaften belgischen Rechts mit der Bezeichnung:
+naamloze vennootschap/societe anonyme, commenditaire vennootschap op aandelen/societe en commandite par actions, besloten vennootschap mit beperkte aansprakelijkheid/societe privee a responsabilite limitiee sowie öffentlich-rechtliche Körperschaften, deren Tätigkeit unter das Privatrecht fällt;
+  - b) die Gesellschaften dänischen Rechts mit der Bezeichnung:
+aktieselskab, anpartsselskab;
+  - c) die Gesellschaften deutschen Rechts mit der Bezeichnung:
+Aktiengesellschaft, Kommanditgesellschaft auf Aktien, Gesellschaft mit beschränkter Haftung, bergrechtliche Gewerkschaft;
+  - d) die Gesellschaften griechischen Rechts mit der Bezeichnung:
+anonymi etairia;
+  - e) die Gesellschaften spanischen Rechts mit der Bezeichnung:
+sociedad anonima, sociedad comanditaria por acciones, sociedad de responsabilidad limitada sowie öffentlich-rechtliche Körperschaften, deren Tätigkeit unter das Privatrecht fällt;
+  - f) die Gesellschaften französischen Rechts mit der Bezeichnung:
+societe anonyme, societe en commandite par actions, societe a responsabilite limitiee sowie die staatlichen Industrie- und Handelsbetriebe und -unternehmen;
+  - g) die Gesellschaften irischen Rechts mit der Bezeichnung:
+public companies limited by shares or by guarantee, private companies limited by shares or by guarantee, gemäß den Industrial and Provident Societies Acts eingetragene Einrichtungen oder gemäß den Building Societies Acts eingetragene „building societies'';
+  - h) die Gesellschaften italienischen Rechts mit der Bezeichnung:
+societa per azioni, societa in accomandita per azioni, societa a responsabilita limitata sowie die staatlichen und privaten Industrie- und Handelsunternehmen;
+  - i) die Gesellschaften luxemburgischen Rechts mit der Bezeichnung: societe anonyme, societe en commandite par actions, societe a responsabilite limitiee;
+  - j) die Gesellschaften niederländischen Rechts mit der Bezeichnung: naamloze vennootschap, besloten vennootschap met beperkte aansprakelijkheid;
+  - k) die Gesellschaften portugiesischen Rechts in Form von Handelsgesellschaften oder zivilrechtlichen Handelsgesellschaften oder andere nach portugiesischem Recht gegründete juristische Personen, die Industrie- und Handelsunternehmen sind;
+  - l) die nach dem Recht des Vereinigten Königreichs gegründeten Gesellschaften;
+  - m) die Gesellschaften österreichischen Rechts mit der Bezeichnung: Aktiengesellschaft, Gesellschaft mit beschränkter Haftung;
+  - n) die Gesellschaften finnischen Rechts mit der Bezeichnung:
+osakeyhtiö/aktiebolag, osuuskunta/andelslag, säästöpankki/sparbank und vakuutusyhtiö/försäkringsbolag;
+  - o) die Gesellschaften norwegischen Rechts mit der Bezeichnung:
+aksjeselskap;
+  - p) die Gesellschaften schwedischen Rechts mit der Bezeichnung:
+aktiebolag, bankaktiebolag, försäkringsaktiebolag.
+- 2. nach dem Steuerrecht eines Mitgliedstaats der Europäischen Gemeinschaften als in diesem Staat ansässig und nicht auf Grund eines Doppelbesteuerungsabkommens mit einem dritten Staat als außerhalb der Gemeinschaft ansässig anzusehen ist und
+- 3. ohne Wahlmöglichkeit einer der nachstehenden Steuern vennootschapsbelasting/impot des societes in Belgien, selskabsskat in Dänemark,
+Körperschaftsteuer in Deutschland,
+foros eisodimatos nomikon prosopon kerdoskopikoy charaktira in Griechenland,
+impuesto sobre sociedades in Spanien,
+impot sur les societes in Frankreich,
+corporation tax in Irland,
+imposta sul reddito delle persone giuridiche in Italien, impot sur le revenu des collectivites in Luxemburg, vennootschapsbelasting in den Niederlanden,
+imposto sobre o rendimento das pessoas colectivas in Portugal, corporation tax im Vereinigten Königreich, Körperschaftsteuer in Österreich,
+Yhteisöjen tulovero/inkomstskatten för samfund in Finnland,
+Skatt av alminnelig inntekt in Norwegen,
+Statlig inkomstskatt in Schweden,
+oder irgendeiner Steuer, die eine dieser Steuern ersetzt, unterliegt, ohne davon befreit zu sein.
