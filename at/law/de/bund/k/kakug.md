@@ -478,15 +478,13 @@ zum Zwecke der Transplantation
 (3) Die Vollziehung des Art. II Z 43 (§ 46) obliegt dem Bundesminister für Wissenschaft und Forschung, des Art. II Z 44 (§ 50) dem Bundesminister für Justiz und des Art. II Z 45 und 46 (§ 60 und § 62d) dem Bundesminister für Gesundheit, Sport und Konsumentenschutz.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40011631","since":"1989-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR40011646","since":"1995-07-22"} -->
 
 **Artikel IV**
-**Inkrafttreten und Vollziehung**
-**(aus BGBl. Nr. 745/1998, zu § 7a, BGBl. Nr. 1/1957)**
-(1) Dieses Bundesgesetz tritt mit 1. Jänner 1989 in Kraft.
-(2) Die Länder haben Ausführungsgesetze zu Art. II bis 1. August 1989 zu erlassen.
-(3) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der Art. I und III der Bundesminister für Wissenschaft und Forschung betraut.
-(4) Hinsichtlich Art. II ist mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG der Bundeskanzler betraut.
+**(aus BGBl. Nr. 474/1995, zu § 28a, BGBl. Nr. 1/1957)**
+(1) Die Länder haben die Ausführungsgesetze zu Art. I Z 1 bis 3 sowie zu Art. II innerhalb von sechs Monaten vom Tag der Kundmachung dieses Bundesgesetzes zu erlassen. Die Ausführungsbestimmungen zu Art. 1 Z 1 bis 3 sind mit 1. Jänner 1991 in Kraft zu setzen. Die Ausführungsbestimmungen zu Art. II sind mit dem Zeitpunkt des Außerkrafttretens der im Art. III Abs. 2 genannten Vereinbarung in Kraft zu setzen.
+(2) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG ist hinsichtlich Art. 1 Z 1 bis 3 und Art. II der Bundesminister für Gesundheit und Konsumentenschutz betraut.
+(3) Die Vollziehung des Art. 1 Z 4 und 5 obliegt dem Bundesminister für Gesundheit und Konsumentenschutz.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR40011636","since":"1988-06-16"} -->
