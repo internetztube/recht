@@ -13,66 +13,89 @@ language_status: "official"
 # Sachverständigen- und Dolmetschergesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12040640","since":"1999-01-01","amended_by":"BGBl. I Nr. 168/1998"} -->
+<!-- {"label":"§ 1","id":"NOR40047096","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
 
 I. ABSCHNITT
 Anwendungsbereich
-§ 1. Dieses Bundesgesetz bezieht sich auf die allgemeine Beeidigung und Zertifizierung von Sachverständigen und Dolmetschern für ihre Tätigkeit vor Gerichten und auf ihre Erfassung in Listen.
+§ 1. Dieses Bundesgesetz bezieht sich auf die allgemeine Beeidigung und Zertifizierung von Sachverständigen und Dolmetschern für ihre Tätigkeit vor Gerichten und auf ihre Erfassung in Listen (in der elektronischen Liste der allgemein beeideten und gerichtlich zertifizierten Sachverständigen und Dolmetscher sowie in den Listen der allgemein beeideten gerichtlichen Sachverständigen für nur einen Bezirksgerichtssprengel).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12040641","since":"1999-01-01","amended_by":"BGBl. I Nr. 168/1998"} -->
+<!-- {"label":"§ 2","id":"NOR40047097","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
 
-II. Abschnitt
-Allgemein beeidete und gerichtlich zertifizierte Sachverständige
-Voraussetzungen für die Eintragung in die Sachverständigenliste
-§ 2. (1) Die allgemein beeideten und gerichtlich zertifizierten Sachverständigen sind in die von den Präsidenten der Gerichtshöfe I. Instanz (§ 3) als Zertifizierungsstellen zu führenden Sachverständigenlisten einzutragen.
-(2) Für die Eintragung in die Sachverständigenliste für ein bestimmtes Fachgebiet müssen folgende Voraussetzungen gegeben sein:
+**II. Abschnitt**
+**Allgemein beeidete und gerichtlich zertifizierte Sachverständige**
+**Voraussetzungen für die Eintragung in die Liste der allgemein beeideten und gerichtlich zertifizierten Sachverständigen und Dolmetscher**
+§ 2. (1) Die allgemein beeideten und gerichtlich zertifizierten Sachverständigen sind von den Präsidenten der Landesgerichte (§ 3) als Zertifizierungsstellen in die elektronische Liste der allgemein beeideten und gerichtlich zertifzierten Sachverständigen und Dolmetscher (Gerichtssachverständigen- und Gerichtsdolmetscherliste) einzutragen.
+(2) Für die Eintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste für ein bestimmtes Fachgebiet müssen folgende Voraussetzungen gegeben sein:
 - 1. in der Person des Bewerbers
   - a) Sachkunde und Kenntnisse über die wichtigsten Vorschriften des Verfahrensrechts, über das Sachverständigenwesen, über die Befundaufnahme sowie über den Aufbau eines schlüssigen und nachvollziehbaren Gutachtens,
   - b) zehnjährige, möglichst berufliche Tätigkeit in verantwortlicher Stellung auf dem bestimmten oder einem verwandten Fachgebiet unmittelbar vor der Eintragung; eine fünfjährige Tätigkeit solcher Art genügt, wenn der Bewerber als Berufsvorbildung ein entsprechendes Hochschulstudium oder Studium an einer berufsbildenden höheren Schule erfolgreich abgeschlossen hat,
   - c) volle Geschäftsfähigkeit,
   - d) körperliche und geistige Eignung,
   - e) Vertrauenswürdigkeit,
-  - f) österreichische Staatsbürgerschaft oder die Staatsangehörigkeit einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum,
-  - g) gewöhnlicher Aufenthalt oder Ort der beruflichen Tätigkeit im Sprengel des Gerichtshofs 1. Instanz, bei dessen Präsidenten der Bewerber die Eintragung beantragt, und
+  - f) österreichische Staatsbürgerschaft oder die Staatsangehörigkeit eines Mitgliedstaats der Europäischen Union und der anderen Vertragsstaaten des Abkommens über den europäischen Wirtschaftsraum sowie der Schweizerischen Eidgenossenschaft,
+  - g) gewöhnlicher Aufenthalt oder Ort der beruflichen Tätigkeit im Sprengel des Landesgerichts, bei dessen Präsidenten der Bewerber die Eintragung beantragt, und
   - h) geordnete wirtschaftliche Verhältnisse,
   - i) der Abschluß einer Haftpflichtversicherung nach § 2a;
 - 1a. die ausreichende Ausstattung mit der für eine Gutachtenserstattung im betreffenden Fachgebiet erforderlichen Ausrüstung;
-- 2. der Bedarf an allgemein beeideten gerichtlichen Sachverständigen
-für das Fachgebiet des Bewerbers.
+- 2. der Bedarf an allgemein beeideten und gerichtlich zertifizierten Sachverständigen für das Fachgebiet des Bewerbers.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40023535","since":"2002-01-01","amended_by":"BGBl. I Nr. 133/2001"} -->
+<!-- {"label":"§ 2a","id":"NOR40047099","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
 
-§ 2a. (1) Jeder Sachverständige ist verpflichtet, vor Eintragung in die Liste dem die Liste führenden Präsidenten nachzuweisen, daß zur Deckung der aus seiner gerichtlichen Sachverständigentätigkeit gegen ihn entstehenden Schadenersatzansprüche eine Haftpflichtversicherung bei einem zum Geschäftsbetrieb in Österreich berechtigten Versicherer besteht. Er hat die Versicherung während der Dauer seiner Eintragung in die Liste aufrechtzuerhalten und dies dem die Liste führenden Präsidenten auf Verlangen nachzuweisen.
+§ 2a. (1) Jeder Bewerber ist verpflichtet vor Eintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste dem für seine Eintragung in diese Liste zuständigen Landesgerichtspräsidenten (§ 3) nachzuweisen, dass zur Deckung der aus seiner gerichtlichen Sachverständigentätigkeit gegen ihn entstehenden Schadenersatzansprüche eine Haftpflichtversicherung bei einem zum Geschäftsbetrieb in Österreich berechtigten Versicherer besteht. Er hat die Versicherung während der Dauer seiner Eintragung in diese Liste aufrecht zu erhalten und dies dem zuständigen Präsidenten auf Verlangen nachzuweisen.
 (2) Die Mindestversicherungssumme hat 400 000 € für jeden Versicherungsfall zu betragen.
 (3) Der Ausschluß oder eine zeitliche Begrenzung der Nachhaftung des Versicherers ist unzulässig.
-(4) Die Versicherer sind verpflichtet, dem die Liste führenden Präsidenten unaufgefordert und umgehend jeden Umstand zu melden, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, und auf Verlangen über solche Umstände Auskunft zu erteilen.
+(4) Die Versicherer sind verpflichtet, dem aus der Gerichtssachverständigen- und Gerichtsdolmetscherliste ersichtlichen Landesgerichtspräsidenten (§ 3) unaufgefordert und umgehend jeden Umstand zu melden, der eine Beendigung oder Einschränkung des Versicherungsschutzes oder eine Abweichung von der ursprünglichen Versicherungsbestätigung bedeutet oder bedeuten kann, und auf Verlangen über solche Umstände Auskunft zu erteilen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12040643","since":"1999-01-01","amended_by":"BGBl. I Nr. 168/1998"} -->
+<!-- {"label":"§ 3","id":"NOR40047101","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
 
-Führung der Sachverständigenlisten
-§ 3. (1) Die Sachverständigenlisten sind von den Präsidenten der Gerichtshöfe I. Instanz mit Ausnahme des Landesgerichts für Strafsachen Wien, des Jugendgerichtshofs Wien und des Landesgerichts für Strafsachen Graz zu führen.
-(2) In Wien sind in die vom Präsidenten des Handelsgerichts Wien geführte Liste die Sachverständigen auf den Gebieten des Handels, des Gewerbes, der Industrie und der sonstigen Wirtschaftszweige, in die vom Präsidenten des Landesgerichts für Zivilrechtssachen Wien geführte Liste alle übrigen Sachverständigen einzutragen; im Zweifel darüber, in welche der beiden Listen ein bestimmtes Fachgebiet einzuordnen ist, hat der Präsident des Oberlandesgerichts Wien zu entscheiden.
-(3) In den Listen sind die Sachverständigen nach Fachgebieten und innerhalb der Fachgebiete nach dem allenfalls besonderen sachlichen oder eingeschränkten örtlichen Wirkungsbereich zu gliedern. Der Sachverständige ist mit Vor- und Familiennamen, Geburtsdatum, Beruf und Anschrift, unter der er erreichbar ist, sowie mit den vom Sachverständigen angegebenen weiteren Daten, die seine Erreichbarkeit erleichtern, zu verzeichnen. Allfällige Änderungen sind dem listenführenden Präsidenten unverzüglich bekanntzugeben.
+**Führung der Gerichtssachverständigen- und Gerichtsdolmetscherliste**
+§ 3. (1) Die Gerichtssachverständigen- und Gerichtsdolmetscherliste ist von den Präsidenten der Landesgerichte (einschließlich des Präsidenten des Handelsgerichts Wien, jedoch mit Ausnahme der Präsidenten des Landesgerichts für Strafsachen Wien, des Arbeits- und Sozialgerichts Wien und des Landesgerichts für Strafsachen Graz) für diejenigen Sachverständigen zu führen, für die sich ihre Zuständigkeit aus den nachfolgenden Bestimmungen ergibt. Für jeden Sachverständigen ist jeweils nur ein Präsident ausschließlich zuständig.
+(2) In Wien ist der Präsident des Handelsgerichts Wien für die allgemein beeideten und gerichtlich zertifizierten Sachverständigen auf den Gebieten des Handels, des Gewerbes, der Industrie und der sonstigen Wirtschaftszweige sachlich zuständig, für alle übrigen der Präsident des Landesgerichts für Zivilrechtssachen Wien. Bestehen Zweifel darüber, welcher der beiden Präsidenten für ein bestimmtes Fachgebiet sachlich zuständig ist, so ist die Entscheidung des Präsidenten des Oberlandesgerichts Wien einzuholen. Soll der Bewerber gleichzeitig in Fachgebiete beider Präsidenten eingetragen werden, so bestimmt sich die Zuständigkeit nach dem zahlenmäßigen Überwiegen der Fachgebiete eines der beiden Präsidenten, mangels eines solchen nach jenem Fachgebiet, das der Bewerber im Antrag auf Eintragung zuerst genannt hat. Spätere Fachgebietsänderungen bleiben für die Ermittlung der sachlichen Zuständigkeit so lange unbeachtlich, solange der Sachverständige noch für ein Fachgebiet des bisher zuständigen Präsidenten eingetragen ist.
+(3) Die örtliche Zuständigkeit des Landesgerichtspräsidenten bestimmt sich nach Wahl des Bewerbers im Antrag auf Eintragung entweder nach dem gewöhnlichen Aufenthalt oder dem Ort der beruflichen Tätigkeit des Eintragungswerbers. Dieser Landesgerichtspräsident bleibt für sämtliche Eintragungen des allgemein beeideten und gerichtlich zertifizierten Sachverständigen ausschließlich zuständig. Gibt der Sachverständige später einen neuen Ort des gewöhnlichen Aufenthalts oder der beruflichen Tätigkeit bekannt, der nicht mehr im Sprengel dieses Landesgerichts liegt, so geht die örtliche Zuständigkeit mit der Bekanntgabe auf den Präsidenten jenes Landesgerichts über, in dessen Sprengel sich der neu bekannt gegebene Ort befindet. Der bisher zuständige Landesgerichtspräsident hat sämtliche Akten und offenen Anträge in Ansehung dieses Sachverständigen an den nunmehr zuständigen Präsidenten abzutreten.
+(4) Gibt der allgemein beeidete und gerichtlich zertifizierte Sachverständige Wien als neuen Ort des gewöhnlichen Aufenthalts oder der beruflichen Tätigkeit bekannt, so bestimmt sich die sachliche Zuständigkeit nach dem zahlenmäßigen Überwiegen der Fachgebiete (Abs. 2), mangels eines solchen nach jenem Fachgebiet, dessen Eintragung am weitesten zurückliegt, bei gleichzeitiger Eintragung mehrerer Fachgebiete nach dem Fachgebiet, das der Bewerber im Antrag auf Eintragung zuerst genannt hat.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40047103","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
+
+§ 3a. (1) In der Gerichtssachverständigen- und Gerichtsdolmetscherliste sind die allgemein beeideten und gerichtlich zertifizierten Sachverständigen nach Fachgruppen und innerhalb der Fachgruppen nach Fachgebieten unter Anführung eines allenfalls eingeschränkten sachlichen Wirkungsbereichs einzutragen.
+(2) Die allgemein beeideten und gerichtlich zertifizierten Sachverständigen sind mit Vor- und Familiennamen, Datum der Geburt, Beruf und Zustellanschrift, Telefonnummer, den von der Zertifizierung umfassten Fachgruppen und Fachgebieten samt den sich aus der Zertifizierung ergebenden Beschränkungen und der Zertifizierungsdauer einzutragen.
+(3) Auf Ersuchen der allgemein beeideten und gerichtlich zertifizierten Sachverständigen können
+- 1. eine allfällige Spezialisierung innerhalb ihres Fachgebiets,
+- 2. eine zweite Zustellanschrift,
+- 3. weitere Telefon- und Telefaxnummern, E-Mail-Adressen sowie Angaben, die ihre Erreichbarkeit erleichtern, und
+- 4. eine Einschränkung des örtlichen Wirkungsbereichs auf den Sprengel eines oder mehrerer Landesgerichte
+eingetragen werden.
+(4) Allfällige Änderungen, die ihre Namen, ihre Erreichbarkeit sowie ihre Tätigkeit als allgemein beeidete und gerichtlich zertifizierte Sachverständige und deren Voraussetzungen betreffen, haben die allgemein beeideten und gerichtlich zertifizierten Sachverständigen dem zuständigen Präsidenten unverzüglich bekanntzugeben. Änderungen der Zustellanschrift, Telefonnummer und der in Abs. 3 Z 2 bis 4 genannten weiteren Daten können sie unter Verwendung eines geeigneten Zertifikats (§ 2 Z 8 SigG) auch selbstständig eintragen.
+(5) Gegen Entrichtung der hierfür in Tarifpost 14 Z 3a GGG vorgesehenen Jahresgebühr können die allgemein beeideten und gerichtlich zertifizierten Sachverständigen in dem dafür vorgesehenen Bereich der Gerichtssachverständigen- und Gerichtsdolmetscherliste Daten betreffend ihre Ausbildung und berufliche Laufbahn, zur Infrastruktur ihrer Sachverständigentätigkeit und über den Umfang ihrer bisherigen Tätigkeit als Sachverständige (insbesondere zur Anzahl ihrer Bestellungen und zum Gegenstand ihrer Gutachten) selbstständig eintragen und jederzeit ändern (Zusatzeintragung). In diesem Fall können sie zur näheren Darstellung solcher Daten auch einen Link auf ihre Homepage als allgemein beeidete und gerichtlich zertifizierte Sachverständige setzen. Solange sie nicht ausdrücklich erklären, auf die einmal in Anspruch genommene Zusatzeintragung zu verzichten, wird die Jahresgebühr für die Folgejahre jeweils ab Beginn des Kalenderjahres bis spätestens 31. März jeden Jahres automatisch vom bekannt gegebenen Konto eingezogen. Der Verzicht kann jeweils nur mit Wirkung für das folgende Kalenderjahr erklärt werden.
+(6) Die gemäß Abs. 5 vorzunehmenden Eintragungen haben elektronisch unter Verwendung eines geeigneten Zertifikats (§ 2 Z 8 SigG) zu erfolgen.
+(7) Die von allgemein beeideten und gerichtlich zertifizierten Sachverständigen eingetragenen Daten sowie der Inhalt der verlinkten Homepage dürfen weder gegen gesetzliche Ge- und Verbote noch gegen die guten Sitten verstoßen (verbotene Inhalte). Den guten Sitten widersprechen auch die Verletzung von Standesregeln und Berufspflichten, insbesondere wahrheitswidrige Angaben und der Standesauffassung widersprechende Werbung, sowie die Hervorhebung von Kenntnissen und Fähigkeiten, welche von der Zertifizierung nicht umfasst sind.
+
+## § 3b
+<!-- {"label":"§ 3b","id":"NOR40047105","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
+
+§ 3b. (1) Der Bundesminister für Justiz hat eine allgemein zugängliche Datenbank (Gerichtssachverständigen- und Gerichtsdolmetscherliste) einzurichten. Fehler von Dateneingaben in diese Liste und fehlerhafte Abfragemöglichkeiten sind auf Antrag oder von Amts wegen von dem zuständigen Präsidenten zu berichtigen. Der Antrag kann von jedem gestellt werden, der von einem Fehler der Dateneingabe oder ihrer Abfragbarkeit betroffen ist.
+(2) Für die durch den Einsatz der automationsunterstützten Datenverarbeitung verursachten Schäden aus Fehlern bei der Führung der Gerichtssachverständigen- und Gerichtsdolmetscherliste haftet der Bund. Die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einen Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht. Im Übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
+(3) Die Haftung des Bundes ist weiters für Inhalte ausgeschlossen, die die allgemein beeideten und gerichtlich zertifizierten Sachverständigen gemäß § 3a Abs. 4 und 5 in die Gerichtssachverständigen- und Gerichtsdolmetscherliste eingetragen oder über diese Liste mittels Link zugänglich gemacht haben. Diese Daten stehen in der alleinigen Verantwortung des allgemein beeideten und gerichtlich zertifizierten Sachverständigen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12040644","since":"1999-01-01","amended_by":"BGBl. I Nr. 168/1998"} -->
+<!-- {"label":"§ 4","id":"NOR40047106","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
 
-Eintragungsverfahren
-§ 4. (1) Der Sachverständige darf nur in eine einzige Liste und nur auf Grund eines schriftlichen Antrags des Bewerbers eingetragen werden. Im Antrag sind das Fachgebiet und der allenfalls angestrebte besondere sachliche oder eingeschränkte örtliche Wirkungsbereich anzugeben.
+**Eintragungsverfahren**
+§ 4. (1) Die Eintragung des allgemein beeideten und gerichtlich zertifizierten Sachverständigen darf nur auf Grund eines schriftlichen Antrags vorgenommen werden. Im Antrag sind die Angaben nach § 3a Abs. 2 zwingend anzuführen. Angaben nach § 3a Abs. 3 können gemacht werden. Eintragungen nach § 3a Abs. 5 kann der allgemein beeidete und gerichtlich zertifizierte Sachverständige erst nach seiner Eintragung in der Gerichtssachverständigen- und Gerichtsdolmetscherliste vornehmen.
 (2) Der Bewerber hat die Voraussetzungen nach § 2 Abs. 2 Z 1 Buchstaben a, b, f, g und i sowie Z 1a nachzuweisen. Hat der entscheidende Präsident Zweifel am Vorliegen der Voraussetzungen nach § 2 Abs. 2 Z 1 Buchstaben c, d, e oder h, so hat er dem Bewerber die Bescheinigung dieser Voraussetzungen aufzutragen. Über das Vorliegen der Voraussetzungen nach § 2 Abs. 2 Z 1 Buchstaben a und b sowie Z 1a hat der entscheidende Präsident ein Gutachten einer Kommission (§ 4a) einzuholen.
 (3) Der entscheidende Präsident hat über das Gutachten der Kommission hinaus alle ihm erforderlich scheinenden Ermittlungen anzustellen. Der Bewerber hat keinen Anspruch auf Eintragung.
-(4) Bewirbt sich ein bereits eingetragener Sachverständiger nur deshalb um die Eintragung in die vom Präsidenten eines anderen Gerichtshofs I. Instanz geführte Liste, weil er seinen gewöhnlichen Aufenthalt oder seine berufliche Tätigkeit an einen anderen Ort verlegt hat, so kann der entscheidende Präsident von den in Abs. 2 und 3 genannten Beweisen, Bescheinigungen und Ermittlungen absehen. Der bereits abgelegte Sachverständigeneid behält seine Wirkung. Eine nach § 6 begonnene Frist ist anzurechnen.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 115/2003)
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR12040645","since":"1999-01-01","amended_by":"BGBl. I Nr. 168/1998"} -->
+<!-- {"label":"§ 4a","id":"NOR40047107","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
 
 § 4a. (1) Den Vorsitz der in § 4 Abs. 2 genannten Kommission führt ein vom entscheidenden Präsidenten zu bestimmender - allenfalls auch im Ruhestand befindlicher - Richter, der auch einem anderen Gerichtssprengel angehören kann. Erforderlichenfalls hat der entscheidende Präsident mehrere Richter zu bestellen, welche in gleichmäßiger Reihenfolge heranzuziehen sind. Der Vorsitzende hat unter Beachtung allfälliger Befangenheitsgründe in ausgewogener Weise mindestens zwei weitere qualifizierte und unabhängige Fachleute in die Kommission zu berufen, die
-- 1. nach Möglichkeit für das betreffende Fachgebiet in eine Sachverständigenliste eingetragen sind und
-- 2. von der Kammer (gesetzlichen Interessensvertretung), zu der das betreffende Fachgebiet gehört, sowie vom Hauptverband der allgemein beeideten gerichtlichen Sachverständigen Österreichs oder von einer anderen Vereinigung, die sich die Wahrnehmung der Belange der Sachverständigen zahlreicher Fachgebiete zur Aufgabe macht und eine große Anzahl der Sachverständigen des Fachgebiets des Bewerbers als Mitglieder in sich vereinigt, namhaft gemacht wurden.
-(2) Die Kommissionsmitglieder haben ihre Tätigkeit unparteiisch auszuüben. Die Kommission hat den Bewerber grundsätzlich mündlich zu prüfen. Wenn dies zweckmäßig ist, ist der Bewerber auch schriftlich zu prüfen, wobei ihm insbesondere die Erstattung eines Probegutachtens aufgetragen werden kann. Die Kommission hat die Prüfungsschritte zu dokumentieren und ein Gutachten zu erstatten. Sie entscheidet mit Stimmenmehrheit; bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Hat ein Bewerber eine Lehrbefugnis für das betreffende wissenschaftliche Fach an einer in einem EWR-Vertragsstaat gelegenen Hochschule oder ist er befugt, einen Beruf auszuüben, zu dem nach der gesetzlichen Berufsordnung auch die Erstattung von Gutachten gehört, so ist das Vorliegen der Voraussetzung der Sachkunde nach § 2 Abs. 2 Z 1 Buchstabe a nicht zu prüfen.
+- 1. nach Möglichkeit für das betreffende Fachgebiet in die Gerichtssachverständigen- und Gerichtsdolmetscherliste eingetragen sind und
+- 2. von der Kammer (gesetzlichen Interessensvertretung), zu der das betreffende Fachgebiet gehört, sowie vom Hauptverband der allgemein beeideten und gerichtlich zertifizierten Sachverständigen Österreichs (Hauptverband der Gerichtssachverständigen) oder von einer anderen Vereinigung, die sich die Wahrnehmung der Belange der allgemein beeideten und gerichtlich zertifizierten Sachverständigen zahlreicher Fachgebiete zur Aufgabe macht und eine große Anzahl dieser Sachverständigen für das Fachgebiet des Bewerbers als Mitglieder in sich vereinigt, namhaft gemacht wurden.
+(2) Die Kommissionsmitglieder haben ihre Tätigkeit unparteiisch auszuüben. Die Kommission hat den Bewerber grundsätzlich mündlich zu prüfen. Wenn dies zweckmäßig ist, ist der Bewerber auch schriftlich zu prüfen, wobei ihm insbesondere die Erstattung eines Probegutachtens aufgetragen werden kann. Die Kommission hat die Prüfungsschritte zu dokumentieren und ein Gutachten zu erstatten. Sie entscheidet mit Stimmenmehrheit; bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Hat ein Bewerber eine Lehrbefugnis für das betreffende wissenschaftliche Fach an einer in einem Mitgliedstaat der Europäischen Union, einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft gelegenen Hochschule oder ist er befugt, einen Beruf auszuüben, zu dem nach der gesetzlichen Berufsordnung auch die Erstattung von Gutachten gehört, so ist das Vorliegen der Voraussetzung der Sachkunde nach § 2 Abs. 2 Z 1 Buchstabe a nicht zu prüfen.
 (3) Beauftragt der entscheidende Präsident die Kommission mit der Erstattung eines Gutachtens, so hat der Bewerber oder der Verlängerungswerber (§ 6) vor Ablegung der Prüfung Prüfungsgebühren (Justizverwaltungsgebühren) zu entrichten. Die Mitglieder der Kommission erhalten für ihre Tätigkeit Vergütungen. Die Höhe der Prüfungsgebühren und der Vergütungen hat der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzusetzen. Dabei ist auf die Art und den Umfang der Tätigkeit der Kommissionsmitglieder sowie auf den mit der Vorbereitung und Durchführung der Prüfungen verbundenen Aufwand Bedacht zu nehmen.
 
 ## § 5
@@ -83,18 +106,20 @@ Eintragungsverfahren
 (2) Die Ablegung dieses Eides hat die Wirkung, daß der Sachverständige, solange er in der Sachverständigenliste eingetragen ist, bei seiner Tätigkeit vor den Gerichten nicht besonders zu beeiden ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12040646","since":"1999-01-01","amended_by":"BGBl. I Nr. 168/1998"} -->
+<!-- {"label":"§ 6","id":"NOR40047109","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
 
-Befristung des Eintrags
-§ 6. (1) Der Eintrag in die Sachverständigenliste ist zunächst mit dem Ende des fünften auf die Eintragung folgenden Kalenderjahres befristet und kann danach auf Antrag um jeweils zehn Jahre verlängert werden. Der Zeitpunkt des Fristablaufs ist in die Sachverständigenliste einzutragen.
-(2) Der Antrag des Sachverständigen auf Verlängerung des Eintrags ist frühestens ein Jahr und spätestens drei Monate vor Ablauf der jeweiligen Frist schriftlich zu stellen. Der Sachverständige bleibt über den Zeitpunkt des Fristablaufs hinaus jedenfalls bis zur Entscheidung über den fristgerechten Verlängerungsantrag in die Liste eingetragen. Der Eintrag kann verlängert werden, wenn die Voraussetzungen nach § 2 Abs. 2, mit Ausnahme der Z 1 Buchstabe b und der Z 2, sowie nach § 2a nach wie vor gegeben sind. Auf die Verlängerung des Eintrags besteht kein Anspruch.
+**Befristung des Eintrags**
+§ 6. (1) Die Eintragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste ist zunächst mit dem Ende des fünften auf die Eintragung für das jeweilige Fachgebiet folgenden Kalenderjahres befristet und kann danach auf Antrag um jeweils zehn Jahre verlängert werden (Rezertifizierung).
+(2) Der Antrag auf Rezertifizierung ist frühestens ein Jahr und spätestens drei Monate vor Ablauf der jeweiligen Frist zu stellen (§ 4 Abs. 1 erster Satz). Der allgemein beeidete und gerichtlich zertifizierte Sachverständige bleibt über den Fristablauf hinaus jedenfalls bis zur Entscheidung über einen fristgerecht gestellten Verlängerungsantrag in die Liste eingetragen. Die Rezertifizierung kann erfolgen, wenn die Voraussetzungen nach § 2 Abs. 2, mit Ausnahme der Z 1 lit. b und der Z 2, sowie nach § 2a weiterhin gegeben sind. Auf Rezertifizierung besteht kein Anspruch.
 (3) Im Antrag sind die gerichtlichen Verfahren, in denen der Sachverständige seit seiner Eintragung, bei häufiger Heranziehung in einem maßgeblichen Zeitraum unmittelbar vor der Antragstellung, tätig geworden ist, mit Aktenzeichen und Gericht anzuführen. Ist der Sachverständige dem entscheidenden Präsidenten hinsichtlich seiner Eignung nicht ohnehin - besonders wegen seiner häufigen Heranziehung als Sachverständiger - bekannt, so sind Kopien des Antrags zur Erhebung von Stichproben Leitern von Gerichtsabteilungen, denen die vom Sachverständigen angeführten Verfahren zur Erledigung zugewiesen sind oder waren, zur schriftlichen Stellungnahme über die Eignung des Sachverständigen, besonders zur Äußerung über die Sorgfalt der Befundaufnahme, über die Rechtzeitigkeit der Gutachtenserstattung sowie über die Schlüssigkeit, die Nachvollziehbarkeit und den richtigen Aufbau seiner Gutachten, zu übermitteln. Der entscheidende Präsident hat auf Grund der ihm vorgelegten Berichte die weitere Eignung des Sachverständigen zu prüfen. Zu diesem Zweck kann er weitere Ermittlungen anstellen und ein Gutachten der Kommission (§ 4a) einholen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12040647","since":"1999-01-01","amended_by":"BGBl. I Nr. 168/1998"} -->
+<!-- {"label":"§ 7","id":"NOR40047110","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
 
-Mitteilung der Sachverständigenliste
-§ 7. Die Präsidenten der Gerichtshöfe I. Instanz haben die von ihnen geführten Listen erstmalig zum 30. September 1975 vollständig, später die darauf bezüglichen Veränderungen alle zwei Jahre jeweils zum 30. September dem Präsidenten des übergeordneten Oberlandesgerichts zu berichten. Der Präsident des Oberlandesgerichts hat den unterstellten Gerichten und den anderen Oberlandesgerichten jeweils spätestens zum folgenden 31. Dezember ein vollständiges, nach Fachgebieten und innerhalb der Fachgebiete nach dem allenfalls besonderen sachlichen oder eingeschränkten örtlichen Wirkungsbereich gegliedertes und die Befristung des Eintrags ausweisendes Verzeichnis aller Sachverständigen des Sprengels mitzuteilen.
+**Veröffentlichung der Gerichtssachverständigen- und Gerichtsdolmetscherliste**
+§ 7. (1) Die Gerichtssachverständigen- und Gerichtsdolmetscherliste ist im Internet unter der auf der Homepage der Justiz ersichtlichen Internetadresse allgemein zugänglich zu veröffentlichen und laufend zu aktualisieren. Die Einsicht in die aktuelle Gerichtssachverständigen- und Gerichtsdolmetscherliste im Internet ist für jedermann kostenfrei.
+(2) Gelöschte Eintragungen müssen für die zuständigen Präsidenten weiter abfragbar bleiben. Diese haben anderen Gerichten und Behörden auf Anfrage über die gelöschten Daten Auskunft zu erteilen. Im Übrigen ist jedermann auf Antrag von dem derzeit oder zuletzt für den angefragten Sachverständigen zuständigen Präsidenten Auskunft darüber zu erteilen, ob und welche Eintragungen für den Sachverständigen zu einer bestimmten Zeit in der Gerichtssachverständigen- und Gerichtsdolmetscherliste bestanden haben.
+(3) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann beim Bezirksgericht im Wege des Parteienverkehrs Einsicht in die Gerichtssachverständigen- und Gerichtsdolmetscherliste zu gewähren.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12040648","since":"1999-01-01","amended_by":"BGBl. I Nr. 168/1998"} -->
@@ -106,26 +131,28 @@ Ausweis, Siegel
 (4) Der Sachverständige hat bei der Unterfertigung schriftlicher Gutachten ein Rundsiegel zu verwenden, das den Namen des Sachverständigen sowie die Bezeichnung „Allgemein beeideter und gerichtlich zertifizierter Sachverständiger'' enthält. Nach Eintragung in die Liste hat der Sachverständige dem die Liste führenden Präsidenten einen Siegelabdruck vorzulegen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12040649","since":"1999-01-01","amended_by":"BGBl. I Nr. 168/1998"} -->
+<!-- {"label":"§ 9","id":"NOR40047112","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
 
-Erlöschen der Eigenschaft
-§ 9. (1) Die Eigenschaft als allgemein beeideter und gerichtlich zertifizierter Sachverständiger erlischt
-- 1. bei Nichtverlängerung der Befristung des Eintrags mit Fristablauf oder der darüber ergangenen späteren Entscheidung (§ 6);
-- 2. mit dem Eingang einer Verzichtserklärung.
+**Erlöschen der Eigenschaft**
+§ 9. (1) Die Eigenschaft als allgemein beeideter und gerichtlich zertifizierter Sachverständiger erlischt mit der Löschung aus der Gerichtssachverständigen- und Gerichtsdolmetscherliste. Der zuständige Präsident hat die Löschung vorzunehmen, wenn
+- 1. der Eingetragene ausdrücklich auf die Ausübung der Tätigkeit als allgemein beeideter und gerichtlich zertifizierter Sachverständiger verzichtet;
+- 2. die notwendige Rezertifizierung nicht erfolgt ist;
+- 3. dem allgemein beeideten und gerichtlich zertifizierten Sachverständigen diese Eigenschaft entzogen wird;
+- 4. der allgemein beeidete und gerichtlich zertifizierte Sachverständige verstorben ist.
 (2) Das Erlöschen der Eigenschaft als allgemein beeideter und gerichtlich zertifizierter Sachverständiger während der Tätigkeit des Sachverständigen in einem bestimmten Verfahren hat keine Wirkung auf dieses Verfahren.
-(3) Der die Liste führende Präsident hat die Fälle des Erlöschens dem Präsidenten des Oberlandesgerichts zu berichten. Dieser hat sie jeweils zum Ende jedes Kalendervierteljahres gesammelt den unterstellten Gerichten und den anderen Oberlandesgerichten mitzuteilen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 115/2003)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12040650","since":"1999-01-01","amended_by":"BGBl. I Nr. 168/1998"} -->
+<!-- {"label":"§ 10","id":"NOR40047113","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
 
 Entziehung der Eigenschaft
-§ 10. (1) Die Eigenschaft als allgemein beeideter und gerichtlich zertifizierter Sachverständiger ist vom Präsidenten des Gerichtshofs
-I. Instanz durch Bescheid zu entziehen,
-- 1. wenn sich herausstellt, daß die Voraussetzungen für die Eintragung, mit Ausnahme der nach § 2 Abs. 2 Z. 2, seinerzeit nicht gegeben gewesen oder später weggefallen sind;
-- 2. wenn sich der Sachverständige wiederholt ungerechtfertigt weigert, zum Sachverständigen bestellt zu werden, oder
-- 3. wenn er wiederholt die Aufnahme des Befundes oder die Erstattung des Gutachtens über Gebühr hinauszögert.
+§ 10. (1) Die Eigenschaft als allgemein beeideter und gerichtlich zertifizierter Sachverständiger ist vom Präsidenten des Landesgerichts (§ 3) durch Bescheid zu entziehen,
+- 1. wenn sich herausstellt, dass die Voraussetzungen für die Eintragung, mit Ausnahme der nach § 2 Abs. 2 Z 2, seinerzeit nicht gegeben gewesen oder später weggefallen sind,
+- 2. wenn sich der Sachverständige wiederholt ungerechtfertigt weigert, zum Sachverständigen bestellt zu werden,
+- 3. wenn er wiederholt die Aufnahme des Befundes oder die Erstattung des Gutachtens über Gebühr hinauszögert oder
+- 4. wenn er beharrlich gegen das Verbot des § 3a Abs. 7 verstößt oder Inhalte öffentlich zugänglich macht, die geeignet sind, das Ansehen der Justiz zu schädigen.
 (2) Ergibt sich in einem bestimmten Verfahren der Verdacht, daß einer der im Abs. 1 genannten Entziehungstatbestände gegeben ist, so hat das Gericht oder die staatsanwaltschaftliche Behörde hiervon dem zur Entziehung berufenen Präsidenten Mitteilung zu machen.
-(3) Der § 9 Abs. 2 und 3 gilt für die Fälle der Entziehung sinngemäß.
+(3) Der § 9 Abs. 2 gilt für die Fälle der Entziehung sinngemäß.
 (4) Im Entziehungsverfahren wegen Wegfalls der Voraussetzungen nach § 2 Abs. 2 Z 1 Buchstabe a und Z 1a kann der Präsident auch ein Gutachten der Kommission (§ 4a) einholen.
 
 ## § 11
@@ -135,14 +162,12 @@ I. Instanz durch Bescheid zu entziehen,
 § 11. Gegen den Bescheid, mit dem die Eigenschaft als allgemein beeideter und gerichtlich zertifizierter Sachverständiger entzogen wird, steht dem Sachverständigen die Berufung an den Präsidenten des Oberlandesgerichts zu. Die Berufung hat keine aufschiebende Wirkung. Sonst ist ein ordentliches Rechtsmittel unzulässig.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12040652","since":"1999-01-01","amended_by":"BGBl. I Nr. 168/1998"} -->
+<!-- {"label":"§ 12","id":"NOR40047114","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
 
-Streichung
-§ 12. Der Sachverständige ist aus der Liste zu streichen
-- 1. im Fall seines Todes,
-- 2. bei späterer Eintragung in eine andere Liste,
-- 3. bei Erlöschen seiner Eigenschaft als allgemein beeideter und gerichtlich zertifizierter Sachverständiger (§ 9) und
-- 4. bei Entziehung dieser Eigenschaft (§ 10).
+**Sperre wegen verbotener Inhalte**
+§ 12. (1) Die öffentliche Abrufbarkeit von Informationen, die der allgemein beeidete und gerichtlich zertifizierte Sachverständige selbstständig in der Gerichtssachverständigen- und Gerichtsdolmetscherliste (und über diese auf der verlinkten Homepage) öffentlich zugänglich gemacht hat (§ 3a Abs. 4 und 5), ist vom zuständigen Landesgerichtspräsidenten zu unterbinden, wenn sich darin verbotene Inhalte (§ 3a Abs. 7) finden. Der Landesgerichtspräsident ist jedoch nicht verpflichtet, die vom Sachverständigen selbstständig zugänglich gemachten Informationen von Amts wegen auf verbotene Inhalte zu prüfen.
+(2) Erlangt der für den Sachverständigen zuständige Landesgerichtspräsident davon Kenntnis, dass sich in der Gerichtssachverständigen- und Gerichtsdolmetscherliste (einschließlich der verlinkten Homepage) in Ansehung dieses Sachverständigen verbotene Inhalte befinden, so hat er bei Gefahr im Verzug oder wenn es das öffentliche Interesse dringend erfordert, die öffentliche Abrufbarkeit der davon betroffenen Datenbereiche (einschließlich des Links) umgehend zu unterbinden und den Sachverständigen unverzüglich davon zu informieren. Besteht keine unmittelbare Gefährdung, so hat er dem Sachverständigen und sonstigen Betroffenen vor seiner Entscheidung Gelegenheit zur Äußerung zu geben. Die öffentliche Abrufbarkeit der Zusatzeintragung (einschließlich des Links) ist erst dann wieder herzustellen, wenn der Sachverständige dem zuständigen Präsidenten nachweist, dass der Inhalt dieser Datenbereiche von ihm geändert wurde und nunmehr unbedenklich ist.
+(3) Verstößt der Sachverständige schwerwiegend gegen § 3a Abs. 7, so hat der zuständige Präsident auch zu prüfen, ob die Voraussetzung des § 2 Abs. 2 Z 1 lit. e noch gegeben ist.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12040653","since":"1999-01-01","amended_by":"BGBl. I Nr. 168/1998"} -->
@@ -153,55 +178,29 @@ Streichung
 § 13. Unter dem Dolmetscher im Sinn dieses Bundesgesetzes ist auch der Übersetzer zu verstehen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12040654","since":"1999-01-01","amended_by":"BGBl. I Nr. 168/1998"} -->
+<!-- {"label":"§ 14","id":"NOR40047115","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
 
-Sinngemäße Anwendung von Bestimmungen über die allgemein
-beeideten und gerichtlich zertifizierten Sachverständigen
+**Sinngemäße Anwendung von Bestimmungen über die allgemein**
+**beeideten und gerichtlich zertifizierten Sachverständigen**
 § 14. Für den Dolmetscher gilt der II. Abschnitt mit Ausnahme des § 2 Abs. 2 Z 1 Buchstaben b, f und i sowie des § 2a mit den Besonderheiten sinngemäß,
-- 1. daß der Bewerber eine fünfjährige Übersetzer- und Dolmetschertätigkeit unmittelbar vor der Eintragung nachzuweisen hat; eine zweijährige Tätigkeit solcher Art genügt, wenn der Bewerber das Diplomstudium der Studienrichtung „Übersetzer- und Dolmetscherausbildung'' oder ein gleichwertiges ausländisches Studium absolviert hat;
-- 2. daß an die Stelle des im § 4a genannten „Hauptverbands der allgemein beeideten gerichtlichen Sachverständigen Österreichs'' der „Österreichische Verband der Gerichtsdolmetscher'' tritt;
-3. daß der vom Bewerber zu leistende Eid den folgenden Wortlaut
-hat: "Ich schwöre bei Gott dem Allmächtigen und Allwissenden einen
-reinen Eid, daß ich aus der ...... Sprache in die deutsche und aus
-der deutschen Sprache in die ...... Sprache stets nach bestem Wissen
-und Gewissen dolmetschen und übersetzen werde; so wahr mir Gott helfe!" und
-- 4. daß das Verzeichnis auch dem Bundesministerium für Justiz mitzuteilen ist.
+- 1. daß der Bewerber eine fünfjährige Übersetzer- und Dolmetschertätigkeit unmittelbar vor der Eintragung nachzuweisen hat; eine zweijährige Tätigkeit solcher Art genügt, wenn der Bewerber das Diplomstudium der Studienrichtung “Übersetzer- und Dolmetscherausbildung” oder ein gleichwertiges ausländisches Studium absolviert hat;
+- 2. daß an die Stelle des im § 4a genannten “Hauptverbands der allgemein beeideten und gerichtlich zertifizierten Sachverständigen Österreichs (Hauptverband der Gerichtssachverständigen)” der “Österreichische Verband der allgemein beeideten und gerichtlich zertifizierten Dolmetscher” tritt;
+- 3. daß der vom Bewerber zu leistende Eid den folgenden Wortlaut hat: “Ich schwöre bei Gott dem Allmächtigen und Allwissenden einen reinen Eid, daß ich aus der ...... Sprache in die deutsche und aus der deutschen Sprache in die ...... Sprache stets nach bestem Wissen und Gewissen dolmetschen und übersetzen werde; so wahr mir Gott helfe!”;
+- 4. dass jegliche Anführung von Sprachkenntnissen, welche von der Zertifizierung des Dolmetschers nicht umfasst sind, jedenfalls verbotene Inhalte im Sinne des § 3a Abs. 7 darstellen, gleiches gilt für das Anbot zur (entgeltlichen) Vermittlung von Gerichtsaufträgen;
+- 5. dass die allgemein beeideten und gerichtlich zertifizierten Dolmetscher nach Sprachen geordnet in die Gerichtssachverständigen- und Gerichtsdolmetscherliste einzutragen sind; eine Beschränkung des sachlichen Wirkungsbereichs ist ausgeschlossen;
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR12040655","since":"1999-01-01","amended_by":"BGBl. I Nr. 168/1998"} -->
+<!-- {"label":"§ 14a","id":"NOR40047119","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
 
-IV. Abschnitt
-Bestimmungen für die ADV-Sachverständigen- und Dolmetscherlisten
-Umstellung der Sachverständigen- und Dolmetscherlisten auf ADV
-§ 14a. Der Bundesminister für Justiz wird ermächtigt, die Umstellung der Sachverständigen- und Dolmetscherlisten auf automationsunterstützte Datenverarbeitung (ADV) nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit anzuordnen.
-
-## § 14b
-<!-- {"label":"§ 14b","id":"NOR12040656","since":"1999-01-01"} -->
-
-Datenbank der Sachverständigen- und Dolmetscherlisten
-§ 14b. (1) Die Sachverständigen- und Dolmetscherlisten sind durch Speicherung der Eintragungen in einer Datenbank zu führen.
-(2) In dieser Datenbank sind die Sachverständigen und Dolmetscher jeweils unter einer bundesweit fortlaufenden Nummer zu führen.
-(3) Zu löschende Eintragungen sind in dieser Datenbank entsprechend zu kennzeichnen und müssen weiter abfragbar bleiben.
-
-## § 14c
-<!-- {"label":"§ 14c","id":"NOR12040657","since":"1999-01-01"} -->
-
-Auszüge und Einsichtnahme bei Gericht
-§ 14c. (1) Die Einsicht in die Sachverständigen- und Dolmetscherlisten ist durch Ausdrucke (Datenbankauszüge) von jedem Gerichtshof und von jedem Bezirksgericht zu gewähren.
-(2) Die Einsicht in gelöschte Eintragungen ist grundsätzlich nur zu amtlichen Zwecken zulässig. Auf Antrag von Privatpersonen ist aber von dem die Liste führenden Präsidenten aus gelöschten Eintragungen Auskunft darüber zu erteilen, ob und für welches Fachgebiet ein bestimmter Sachverständiger zu einer bestimmten Zeit eingetragen war.
-
-## § 14d
-<!-- {"label":"§ 14d","id":"NOR12040658","since":"1999-01-01"} -->
-
-Datenbankabfrage
-§ 14d. (1) Nach Maßgabe der technischen und personellen Möglichkeit ist jedermann zur Einzelabfrage aus der Datenbank der Sachverständigen- und Dolmetscherlisten mittels automationsunterstützter Datenübermittlung befugt.
-(2) Zur Einzelabfrage dürfen als Suchkriterien auch der Name des Sachverständigen oder Dolmetschers, auch ergänzt durch dessen Geburtsdatum, verwendet werden.
-
-## § 14e
-<!-- {"label":"§ 14e","id":"NOR12040659","since":"1999-01-01"} -->
-
-Gebühren
-§ 14e. Für die Abfrage der Sachverständigen- und Dolmetscherlisten nach § 14d gelten die für die Abfrage des Firmenbuchs geltenden Gebührenbestimmungen sinngemäß.
+**IV. Abschnitt**
+**Allgemein beeidete gerichtliche Sachverständige für nur einen Bezirksgerichtssprengel**
+§ 14a. Für die Fachgebiete Alt- und Gebrauchtwarenhandel, Kleinere landwirtschaftliche Liegenschaften, Kleinere forstwirtschaftliche Liegenschaften und Kleinere Wohnhäuser kann der Präsident des Landesgerichts (§ 3 Abs. 1) auf Antrag bei dringendem Bedarf Sachverständige nur für ein auch mit Zivilrechtssachen befasstes Bezirksgericht seines Sprengels allgemein gerichtlich beeiden und in die von ihm zu führende Liste der allgemein beeideten gerichtlichen Sachverständigen dieses Bezirksgerichts aufnehmen. Der Tätigkeitsbereich des Sachverständigen ist auf dieses Bezirksgericht beschränkt. Für diese Sachverständigen gelten § 1, § 2 Abs. 2 Z 1 lit. a bis f und h sowie Z 1a, § 3 Abs. 3, § 5, § 6 Abs. 1, § 9, § 10 Abs. 1 bis 3 (ausgenommen Abs. 1 Z 4) und § 11 mit den Besonderheiten sinngemäß, dass
+- 1. sich der zuständige Präsident auf geeignete Weise vom Vorliegen der Sachkunde und der Kenntnisse über die wichtigsten Vorschriften des Sachverständigenwesens, die Befundaufnahme und Gutachtenserstattung sowie vom Vorliegen der anderen Eintragungsvoraussetzungen zu überzeugen hat;
+- 2. der Sachverständige seinen gewöhnlichen Aufenthalt oder Ort der beruflichen Tätigkeit im Sprengel des Bezirksgerichts hat, in dessen Liste er die Eintragung beantragt;
+- 3. die Eintragung nur mit Wirkung für ein einziges Bezirksgericht und nur auf Grund eines schriftlichen Antrags des Bewerbers vorgenommen werden darf;
+- 4. der zuständige Präsident dem Sachverständigen anlässlich seiner Eintragung eine Legitimationsurkunde ausstellt; diese hat der Sachverständige bei seiner Tätigkeit mit sich zu führen und auf Verlangen vorzuweisen;
+- 5. der Sachverständige bei der Unterfertigung schriftlicher Gutachten kein Siegel zu verwenden hat; unter der Unterschrift hat er seinen Namen und seine Eigenschaft zu bezeichnen;
+- 6. die Listen der allgemein beeideten gerichtlichen Sachverständigen der einzelnen Bezirksgerichte nicht allgemein zugänglich zu veröffentlichen sind; diese Listen sind den jeweils betroffenen Bezirksgerichten für deren Wirkungsbereich bis zum 31. Dezember eines jeden Jahres mitzuteilen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12040660","since":"1999-01-01","amended_by":"BGBl. I Nr. 168/1998"} -->
@@ -229,21 +228,20 @@ Inkrafttreten. Außerkrafttreten
 (3) Diejenigen Sachverständigen und Dolmetscher, die die im Abs. 2 vorgesehene Erklärung abgegeben haben, sind in die neuen Listen – allenfalls mit einem angestrebten beschränkten sachlichen oder örtlichen Wirkungsbereich – zu übertragen. Die bisher bei den Bezirksgerichten eingetragen gewesenen Sachverständigen sind mit der örtlichen Beschränkung auf den Sprengel dieses Bezirksgerichts zu übertragen. Anläßlich der Übertragung ist den Sachverständigen und Dolmetschern ein Ausweis im Sinn des § 8 auszustellen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR12040662","since":"1999-01-01","amended_by":"BGBl. I Nr. 168/1998"} -->
+<!-- {"label":"§ 16a","id":"NOR40047122","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
 
 § 16a. (1) Die im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 168/1998 in eine Liste eingetragenen allgemein beeideten gerichtlichen Sachverständigen und Dolmetscher gelten als allgemein beeidete und gerichtlich zertifizierte Sachverständige und Dolmetscher im Sinn dieses Bundesgesetzes. Die im genannten Zeitpunkt bestehenden Eintragungen auf unbestimmte Zeit gelten als mit dem Ende des neunten darauf folgenden Kalenderjahres befristet.
-(2) Sachverständige mit auf den Sprengel eines Bezirksgerichts beschränktem örtlichen Wirkungsbereich für die Fachgebiete Alt- und Gebrauchtwarenhandel, Schätzung von Gebrauchsgegenständen, Kleinere landwirtschaftliche Liegenschaften, Kleinere forstwirtschaftliche Liegenschaften und Kleinere Wohnhäuser (Baugründe) gelten nicht als gerichtlich zertifizierte, sondern weiterhin als allgemein beeidete gerichtliche Sachverständige und sind in der Liste gesondert ersichtlich zu machen. Für derartige Sachverständige finden auch bei Neueintragung in die Liste die Bestimmungen des § 2 Abs. 2 Z 1 Buchstaben a (ausgenommen die Voraussetzung der Sachkunde) und i, Z 1a sowie § 2a und die Bestimmungen über das vom entscheidenden Präsidenten einzuholende Kommissionsgutachten (§ 4 Abs. 2, § 4a, § 6 Abs. 3 und § 10 Abs. 4) keine Anwendung. Der entscheidende Präsident hat sich in diesen Fällen auf andere geeignete Weise vom Vorliegen der Eintragungsvoraussetzungen zu überzeugen.
+(2) Sachverständige mit auf den Sprengel eines Bezirksgerichts beschränktem örtlichen Wirkungsbereich für die Fachgebiete Alt- und Gebrauchtwarenhandel, Kleinere landwirtschaftliche Liegenschaften, Kleinere forstwirtschaftliche Liegenschaften und Kleinere Wohnhäuser gelten nicht als gerichtlich zertifizierte, sondern weiterhin als allgemein beeidete gerichtliche Sachverständige (§ 14a).
 
 ## § 16b
-<!-- {"label":"§ 16b","id":"NOR12040663","since":"1999-01-01","amended_by":"BGBl. I Nr. 168/1998"} -->
+<!-- {"label":"§ 16b","id":"NOR40047124","since":"2004-01-01","amended_by":"BGBl. I Nr. 115/2003"} -->
 
-Übergangsbestimmungen für die ADV-Sachverständigen- und
-Dolmetscherlisten
-§ 16b. (1) Der die Liste führende Präsident hat die erfolgte Umstellung der Sachverständigen- und Dolmetscherliste auf ADV mit Edikt kundzumachen.
-(2) Aus den noch nicht auf ADV umgestellten Sachverständigen- und Dolmetscherlisten sind die aufrechten Eintragungen in die Datenbank der Sachverständigen- und Dolmetscherlisten zu übertragen. Bereits gelöschte Eintragungen dürfen in diese Datenbank übertragen werden; der Umfang dieser Übertragung ist nach § 3 Abs. 3 zu bestimmen.
-(3) Ab dem in Abs. 1 bestimmten Zeitpunkt sind § 7, § 9 Abs. 3 und § 14 Z 4 nicht mehr anzuwenden.
-(4) Mit diesem Zeitpunkt ist dem Sachverständigen oder Dolmetscher ein Auszug mit dem Beifügen zuzustellen, daß er binnen vier Wochen die Berichtigung seiner Eintragung oder von Erfassungsfehlern begehren kann. Die Berichtigung umfaßt auch die Aufnahme fehlender Eintragungen.
-(5) Die Tatsache, daß die Berichtigungsfrist noch nicht abgelaufen ist, ist in der Datenbank zu vermerken.
+§ 16b. (1) Die §§ 1, 2, 2a, 3, 3a, 3b, 4, 4a, 6, 7, 9, 10, 12, 14 Z 2 bis 5, 14a, 16a und 16b in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2003 treten mit 1. Jänner 2004 in Kraft; sie sind auf alle offenen Anträge und Eintragungen anzuwenden. Alle allgemein beeideten und gerichtlich zertifizierten Sachverständigen und Dolmetscher und jene, die im Sinne des § 16a Abs. 1 als solche gelten, sind von Amts wegen bis 1. Jänner 2004 in die Gerichtssachverständigen- und Gerichtsdolmetscherliste zu übertragen.
+(2) In Wien ist für jene Sachverständigen, die bisher sowohl in die Liste des Präsidenten des Landesgerichts für Zivilrechtssachen Wien als auch in die Liste des Präsidenten des Handelsgerichts Wien eingetragen gewesen sind, mit Übertragung in die Gerichtssachverständigen- und Gerichtsdolmetscherliste ab 1. Jänner 2004 ausschließlich jener Präsident sachlich zuständig, dessen Fachgebiete zahlenmäßig überwiegen. Mangels eines zahlenmäßigen Überwiegens richtet sich die sachliche Zuständigkeit nach jenem Fachgebiet, dessen Eintragung am weitesten zurückliegt, bei gleichzeitiger Eintragung mehrerer Fachgebiete nach dem Fachgebiet, das der Bewerber im Antrag auf Eintragung zuerst genannt hat.
+(3) Die allgemein beeideten und gerichtlich zertifizierten Sachverständigen und Dolmetscher können bis zum 31. März 2004 gegen unrichtige oder fehlende Eintragungen in der Gerichtssachverständigen- und Gerichtsdolmetscherliste Einspruch beim zuständigen Präsidenten erheben. Schreib- und Übertragungsfehler sowie andere offenbare Unrichtigkeiten können jederzeit von Amts wegen berichtigt werden.
+(4) Die allgemein beeideten gerichtlichen Sachverständigen, die nicht als allgemein beeidet und gerichtlich zertifiziert gelten (§ 16a Abs. 2), sind auf Antrag in die Liste jenes Bezirksgerichts zu übertragen, auf das sich ihr Wirkungsbereich beschränkt. Ihre Eigenschaft als allgemein beeideter gerichtlicher Sachverständiger erlischt, wenn sie die Übertragung nicht spätestens bis zum 31. August 2004 beantragen.
+(5) Die §§ 8 und 14 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2003 treten mit 1. Jänner 2005 in Kraft.
+(6) Die §§ 14b bis 14e treten mit 31. Dezember 2003 außer Kraft.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12030180","since":"1975-05-01"} -->
