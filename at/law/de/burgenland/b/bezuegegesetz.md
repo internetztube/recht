@@ -316,15 +316,9 @@ Zeiten, während welcher eine im Artikel 58 L-VG genannte Person mit der Fortfü
 (2) Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat. Die sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen des § 31 auszuzahlende Ruhebezug zu bilden hat.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"LBG40012467","since":"1986-03-01","amended_by":"LGBl. Nr. 6/1986"} -->
+<!-- {"label":"§ 37a","id":"LBG40012502","since":"1988-07-01"} -->
 
-**Artikel Va**
-**§ 37a**
-(1) Wird neben einem Ruhebezug nach Art. IV oder V ein Erwerbseinkommen bezogen, so ist auf den Ruhebezug § 40a des Pensionsgesetzes 1965 in der für die landesbeamten jeweils geltenden Fassung anzuwenden. Dieses gilt nicht, wenn gleichzeitig Anspruch besteht auf
-- a) einen höheren Ruhebezug nach diesem Gesetz, auf den § 40a des Pensionsgesetzes 1965 anzuwenden ist, oder
-- b) einen anderen Ruhebezug, auf den § 40a des Pensionsgesetzes 1965 anzuwenden ist, oder
-- c) einen Ruhebezug nach der Bundesbahn-Pensionsordnung 1966.
-(2) Abs. 1 ist auf Witwenversorgungsbezüge nach diesem Gesetz sinngemäß anzuwenden.
+Artikel Va entfällt laut LGBl. Nr. 52/1988.
 
 ## § 38
 <!-- {"label":"§ 38","id":"LBG40012408","since":"1972-07-01"} -->
@@ -361,3 +355,16 @@ Die Ruhebezüge gebühren auch vor Vollendung des 55. Lebensjahres. Der für die
 
 **§ 42**
 Personen, denen auf Grund dieses Gesetzes keine Ruhe-(Versorgungs-)bezüge gebühren, weil sie einen Anspruch auf Ruhe-(Versorgungs-)bezüge nach dem Bundesgesetz vom 9. Juli 1972, BGBl. Nr. 273, erworben haben, haben die seit 1. Juli 1972 auf Grund des Gesetzes vom 23. Juli 1965, LGBl. Nr. 30, ihnen ausbezahlten Ruhe-(Versorgungs-)bezüge dem Land zurückzuzahlen. Die Zurückzahlungsverpflichtung entfällt, wenn die Person vor dem Zeitpunkt der Beschlußfassung dieses Gesetzes verstorben ist.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"LBG40012498","since":"1988-07-01","amended_by":"LGBl. Nr. 52/1988"} -->
+
+**Änderung des Burgenländischen Bezügegesetzes**
+**Gesetz vom 16. Juni 1988, LGBl. Nr. 52, mit dem das Burgenländische Bezügegesetz geändert wird.**
+**Artikel I**
+Das Burgenländische Bezügegesetz, LGBl. Nr. 14/1973, zuletzt geändert durch das Landesgesetz LGBl. Nr. 6/1986, wird wie folgt geändert:
+1. (1) Die Bezüge, die den im § 1 Abs. 1 des Burgenländischen Bezügegesetzes genannten obersten Organen gebühren, sind für die Zeit vom 1. Juli 1988 bis zum 31. Dezember 1988 auf der Bemessungsgrundlage des Gehaltes eines Landesbeamten des Dienstandes der Allgemeinen Verwaltung, Dienstklasse IX im Jahre 1987 zu ermitteln.
+(2) Abs. 1 ist bei der Ermittlung der Reisezulagen gemäß § 14 des Burgenländischen Bezügegesetzes und bei der Ermittlung der Ruhe- und Versorgungsbezüge, die gemäß Abschnitt II des Burgenländischen Bezügegesetzes gebühren, sinngemäß anzuwenden.
+2. (Im Text des Gesetzes bereits eingearbeitet)
+**Artikel II**
+Dieses Gesetz tritt mit 1. Juli 1988 in Kraft.
