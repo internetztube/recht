@@ -15,8 +15,8 @@ language_status: "official"
 ## § 1
 <!-- {"label":"§ 1","id":"NOR40031415","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-ABSCHNITT I.
-Allgemeine Bestimmungen.
+**ABSCHNITT I.**
+**Allgemeine Bestimmungen.**
 **Anwendungsbereich**
 § 1. (1) Dieses Bundesgesetz regelt die Pensionsansprüche der in Vollbeschäftigung und ständiger Verwendung stehenden Bundesbediensteten österreichischer Staatsbürgerschaft, deren Dienstverhältnis durch
 - a) das Schauspielergesetz, BGBl. Nr. 441/1922, oder
@@ -47,7 +47,7 @@ Allgemeine Bestimmungen.
   - bb) Orchester- oder Chormitglied das 35. Lebensjahr,
   - cc) mit einem sonstigen Bühnendienstvertrag verpflichtetes Mitglied das 50. Lebensjahr oder als
   - dd) Angehöriger des technischen Personals das 38. Lebensjahr vollendet oder überschritten haben;
-- o) Bedienstete, die zur Vertretung von Bundestheaterbediensteten aufgenommen wurden, wenn diese wegen Karenzurlaubes, Krankheit, Beschäftigungsverbotes nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, oder auf Grund des Wehrgesetzes 1990, BGBl. Nr. 305, oder des Zivildienstgesetzes 1986, BGBl. Nr. 679, an der Diensterfüllung verhindert sind.
+- o) Bedienstete, die zur Vertretung von Bundestheaterbediensteten aufgenommen werden, wenn diese wegen Karenzurlaubes, Karenz, Krankheit, Beschäftigungsverbotes nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, oder auf Grund des Wehrgesetzes 2001 (WG 2001), BGBl. I Nr. 146, oder des Zivildienstgesetzes 1986, BGBl. Nr. 679, an der Diensterfüllung verhindert sind.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 127/1999)
 
 ## § 1a
@@ -347,13 +347,16 @@ Versetzung in den Ruhestand
 - 2. bedingt oder unbedingt angerechnete Ruhegenussvordienstzeiten, für die ein Überweisungsbetrag nach § 308 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, nach § 172 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder nach § 164 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, in Höhe von 7% der Berechnungsgrundlage nach § 308 Abs. 6 ASVG, § 172 Abs. 6 GSVG oder § 164 Abs. 6 BSVG zu leisten war oder ist oder für die der Bundestheaterbedienstete einen besonderen Pensionsbeitrag geleistet oder noch zu leisten hat,
 - 3. Zeiten des Präsenz- oder Zivildienstes bis zum Höchstausmaß von zwölf Monaten,
 - 4. Zeiten der Beschäftigung als Komparse, Statist, Kleindarsteller, Orchestersubstitut oder Zusatzchorsänger bei den Österreichischen Bundestheatern,
-- 5. Zeiten der Kindererziehung im Sinne der §§ 227a und 228a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Dienstzeit nach § 7 Abs. 1 Z 1 zählende Zeiten eines Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG oder nach den entsprechenden Bestimmungen in früheren Fassungen dieser Bundesgesetze, sowie
+- 5. Zeiten der Kindererziehung im Sinne der §§ 227a und 228a ASVG, soweit sich diese Zeiten nicht mit Zeiten nach Z 1 bis 3 decken, bis zum Höchstausmaß von 60 Monaten; dieses Höchstausmaß verkürzt sich um beitragsfrei zur ruhegenussfähigen Dienstzeit nach § 7 Abs. 1 Z 1 zählende Zeiten einer Karenz nach dem MSchG oder dem VKG oder nach den entsprechenden Bestimmungen in früheren Fassungen dieser Bundesgesetze, sowie
 - 6. nach den Abs. 3 bis 5 nachgekaufte Zeiten.
 (3) Der Bundestheaterbedienstete des Dienststandes kann durch nachträgliche Entrichtung eines besonderen Pensionsbeitrages bewirken, dass beitragsfrei angerechnete Ruhegenussvordienstzeiten nach § 53 Abs. 2 lit. h und i des Pensionsgesetzes 1965 als nachgekaufte Zeiten zur beitragsgedeckten Gesamtdienstzeit zählen.
-(4) Die Bemessungsgrundlage des besonderen Pensionsbeitrages nach Abs. 3 beträgt
-- 1. für Zeiten nach § 53 Abs. 2 lit. h des Pensionsgesetzes 1965 25 000 S und
-- 2. für Zeiten nach § 53 Abs. 2 lit. i des Pensionsgesetzes 1965 50 000 S.
-Ändert sich der Gehaltsansatz V/2 eines Beamten der Allgemeinen Verwaltung, so sind die in Z 1 und 2 genannten Beträge jeweils mit demselben Faktor zu vervielfachen. Für die Ermittlung der Bemessungsgrundlage ist das Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages maßgeblich.
+(4) Die Bemessungsgrundlage des besonderen Pensionsbeitrages nach
+Abs. 3 beträgt
+1. für Zeiten nach § 53 Abs. 2 lit. h des
+Pensionsgesetzes 1965 .................... 1 868,3 Euro und
+2. für Zeiten nach § 53 Abs. 2 lit. i des
+Pensionsgesetzes 1965 .................... 3 736,6 Euro.
+Ändert sich nach dem 1. Jänner 2002 das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage, sind die in Z 1 und 2 genannten Beträge jeweils mit demselben Faktor zu vervielfachen. Für die Ermittlung der Bemessungsgrundlage ist das Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages maßgeblich.
 (5) Der besondere Pensionsbeitrag beträgt für jeden vollen Monat der nach Abs. 3 nachgekauften Zeiten jenen Prozentsatz der Bemessungsgrundlage, der sich aus § 10 Abs. 2 in der zum Zeitpunkt der Antragstellung geltenden Fassung ergibt.
 (6) Bundestheaterbedienstete des Dienststandes können eine Feststellung ihrer beitragsgedeckten Gesamtdienstzeit zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen. Dieses Antragsrecht wird mit Rechtskraft der Feststellung konsumiert.
 (7) Auf Antrag des vor dem 1. Oktober 1945 geborenen Bundestheaterbediensteten des Dienststandes sind Ruhegenussvordienstzeiten nachträglich anzurechnen, die er gemäß § 54 Abs. 3 des Pensionsgesetzes 1965 von der Anrechnung ausgeschlossen hat. Der für die Anrechnung dieser Zeiten zu entrichtende besondere Pensionsbeitrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Tag, an dem das Dienstverhältnis des Bundestheaterbediensteten begonnen hat, bis zum Tag der Rechtskraft des Bemessungsbescheides erhöht hat.
