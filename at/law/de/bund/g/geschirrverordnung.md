@@ -13,14 +13,14 @@ language_status: "official"
 # Geschirrverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40256873","since":"1961-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40256874","since":"1975-07-01","amended_by":"BGBl. Nr. 86/1975"} -->
 
 § 1. Den in dieser Verordnung enthaltenen Verboten und Beschränkungen unterliegen
 - a) alle Geschirre und Geräte, die zur Gewinnung, Herstellung, Aufnahme, Aufbewahrung oder zum Transport von Lebensmitteln bestimmt sind, soweit sie mit Lebensmitteln in unmittelbare Berührung kommen,
 - b) Kinderspielzeug, das eine Nachbildung von Eß-, Trink- und Kochgeschirren darstellt, sowie Kinderspielzeug für Säuglinge und Kleinkinder (§ 9).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40256875","since":"1961-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12130809","since":"1975-07-01","amended_by":"BGBl. Nr. 86/1975"} -->
 
 § 2. (1) Es ist verboten, Geschirre und Geräte aus
 - 1. Blei und Bleilegierungen mit Ausnahme der im Abs. 2 angeführten Legierungen,
@@ -34,7 +34,7 @@ herzustellen, gewerbsmäßig feilzuhalten, zu verkaufen oder zu gebrauchen.
 (5) Es ist verboten, Behältnisse der im Abs. 4 bezeichneten Beschaffenheit beim Verkehr mit Backwaren (Brot, Semmeln u. dgl.) und Gemüse zu anderen Zwecken als zum Feilhalten oder zum kurzfristigen Transport dieser Lebensmittel zu verwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40256876","since":"1961-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR12130810","since":"1993-12-24","amended_by":"BGBl. Nr. 893/1993"} -->
 
 § 3. Es ist verboten, Geschirre und Geräte herzustellen, gewerbsmäßig feilzuhalten, zu verkaufen oder zu gebrauchen,
 - a) die an den mit Lebensmitteln in Berührung kommenden Stellen mit einem Überzug (zum Beispiel Glasur oder Email) versehen sind, der
@@ -43,11 +43,11 @@ herzustellen, gewerbsmäßig feilzuhalten, zu verkaufen oder zu gebrauchen.
   - cc) nach dreimaligem Kochen durch je eine halbe Stunde mit 4 v. H. Essigsäure bei Geschirren mit weniger als einem Liter Inhalt mehr als 2 mg Blei pro Gefäß, bei Geschirren von einem Liter Inhalt und darüber, mehr als 2 mg Blei pro Liter Gefäßinhalt,
 an die betreffende Säure abgibt,
 - b) deren Überzug (zum Beispiel Glasur oder Email) mit der Unterlage nicht gut verschmolzen ist oder von dieser leicht absplittert,
-- c) die als Keramiken zufolge ihrer Beschaffenheit nicht stärker erhitzt werden können, wenn die Glasur nach 24 Stunden langem Stehen bei Zimmertemperatur nach Einwirkung von 4 v. H. Essigsäure Barium oder Zink, nach Einwirkung von 4 v. H. Weinsäure Antimon oder nach Einwirkung von 4 v. H. Essigsäure bei Geschirren mit weniger als einem Liter Inhalt mehr als 2 mg Blei pro Gefäß, bei Geschirren von einem Liter Inhalt und darüber mehr als 2 mg Blei pro Liter Gefäßinhalt, an die betreffende Säure abgibt,
+(Anm.: lit. c aufgehoben durch BGBl. Nr. 893/1993)
 - d) von deren Oberfläche Glasteilchen (insbesondere auch Überglas) leicht absplittern.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40256887","since":"1961-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR12130811","since":"1975-07-01","amended_by":"BGBl. Nr. 86/1975"} -->
 
 § 4. (1) Es ist verboten, Geschirre und Geräte
 - a) an ihren für die Berührung mit Lebensmitteln bestimmten Stellen mit anderem als technisch reinem Zinn (Abs. 4) zu verzinnen,
@@ -58,7 +58,7 @@ an die betreffende Säure abgibt,
 (4) Unter technisch reinem Zinn im Sinne des Abs. 1 lit. a ist Zinn zu verstehen, das höchstens 1 v. H. gesundheitsschädliche Verunreinigungen einschließlich Blei enthält.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40256888","since":"1961-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR12130812","since":"1975-07-01","amended_by":"BGBl. Nr. 86/1975"} -->
 
 § 5. (1) Es ist verboten, zum Verkauf bestimmte Lebensmittel
 - a) in Zinntuben oder Folien aus nicht technisch reinem Zinn auch dann, wenn diese Tuben oder Folien mit technisch reinem Zinn (§ 4 Abs. 4) verzinnt oder innenseitig mit einer Schutzschichte aus Lack, Paraffin oder Papier u. dgl. versehen sind,
@@ -68,42 +68,42 @@ aufzubewahren oder zu verpacken.
 (2) Die Aufbewahrung oder Verpackung zum Verkauf bestimmter Lebensmittel in antimonhaltigen Zinntuben oder antimonhaltigen Zinnfolien ist verboten. Dieses Verbot gilt jedoch nicht für Käse, soweit der Antimongehalt der Zinntuben oder -folien 3 v. H. nicht überschreitet und der Käse durch eine Schutzschicht von Papier oder durch eine andere gesundheitsunschädliche Schichte auf der Innenseite der Tuben oder Folien geschützt ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40256889","since":"1961-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR12130813","since":"1975-07-01","amended_by":"BGBl. Nr. 86/1975"} -->
 
 § 6. (1) Es ist verboten, zur Herstellung von Geschirren und Geräten Kupfer mit gesundheitsschädlichen Verunreinigungen von mehr als 0,5 v. H. zu verwenden; hiebei darf der Arsengehalt 0,03 v. H. nicht überschreiten.
 (2) Der gewerbsmäßige Gebrauch von Geschirren und Geräten aus Kupfer oder Kupferlegierungen ist verboten, wenn nicht gewährleistet ist, daß eine Abgabe von Kupferverbindungen in einem gesundheitsgefährdenden Ausmaß an das Lebensmittel ausgeschlossen ist.
 (3) Es ist verboten, Geschirre und Geräte aus Kupfer oder Kupferlegierungen gewerbsmäßig zu verwenden, wenn sie an der mit Lebensmitteln unmittelbar in Berührung kommenden Fläche nicht so blank (frei von löslichen Kupferverbindungen) als technisch möglich gehalten werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40256890","since":"1961-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR12130814","since":"1975-07-01","amended_by":"BGBl. Nr. 86/1975"} -->
 
 § 7. (1) Es ist verboten, Geschirre und Geräte aus Kautschuk oder synthetischem Kautschuk, der Blei oder mehr als 1 v. H. Zink enthält oder bei 24stündiger Einwirkung von 4 v. H. Weinsäure bei Zimmertemperatur Antimon an die Weinsäure abgibt, herzustellen, gewerbsmäßig feilzuhalten, zu verkaufen oder zu gebrauchen.
 (2) Verboten ist insbesondere die Herstellung, das gewerbsmäßige Feilhalten oder Verkaufen von Saugringen, Warzenhütchen, Mundstücken für Saugflaschen sowie die Herstellung, das gewerbsmäßige Feilhalten, Verkaufen oder Gebrauchen von Schläuchen für flüssige Lebensmittel, von Dichtungsringen (für Konservendosen, Koch- und Eßgeschirre, Speisenbehälter) aus Kautschuk von der im Abs. 1 bezeichneten Beschaffenheit.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40256891","since":"1961-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR12130815","since":"1975-07-01","amended_by":"BGBl. Nr. 86/1975"} -->
 
 § 8. Es ist verboten, Geschirre und Geräte aus Kautschuk oder Kunststoffen herzustellen, gewerbsmäßig feilzuhalten, zu verkaufen oder zu gebrauchen, wenn sie die Lebensmittel in einer Weise verändern, daß diese die menschliche Gesundheit gefährden können.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40256892","since":"1961-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR12130816","since":"1975-07-01"} -->
 
 § 9. (1) Die im § 2 Abs. 1, im § 3 und im § 4 Abs. 1 für Geschirre und Geräte vorgesehenen Verbote finden auf die Herstellung, das gewerbsmäßige Feilhalten und Verkaufen von Kinderspielzeug, das eine Nachbildung von Eß-, Trink- und Kochgeschirren darstellt, Anwendung.
 (2) Es ist verboten, Kinderspielzeug im Sinne des Abs. 1 aus Zink, Zinklegierungen oder verzinktem Metall herzustellen, gewerbsmäßig feilzuhalten oder zu verkaufen.
 (3) Es ist verboten, Spielzeug für Säuglinge und Kleinkinder aus Kautschuk oder synthetischem Kautschuk der im § 7 Abs. 1 beschriebenen Beschaffenheit herzustellen, gewerbsmäßig feilzuhalten oder zu verkaufen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40256893","since":"1961-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR12130817","since":"1975-07-01","amended_by":"BGBl. Nr. 86/1975"} -->
 
 § 10. Die Bestimmungen der Verordnung der Ministerien des Innern und des Handels vom 13. Oktober 1897, RGBl. Nr. 237, betreffend die Verwendung von Druckapparaten beim gewerbsmäßigen Ausschank des Bieres, in der Fassung der Verordnung vom 11. Juli 1905, RGBl. Nr. 112, werden durch diese Verordnung nicht berührt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40256894","since":"1961-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR12130818","since":"1975-07-01","amended_by":"BGBl. Nr. 86/1975"} -->
 
 § 11. Diese Verordnung tritt am 1. Jänner 1961 in Kraft.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40256895","since":"1961-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR12130819","since":"1975-07-01","amended_by":"BGBl. Nr. 86/1975"} -->
 
 § 12. Mit dem Wirksamwerden dieser Verordnung treten außer Kraft:
 - a) die Verordnung vom 13. Oktober 1897, RGBl. Nr. 235, womit Bestimmungen über die Erzeugung oder Zurichtung von Eß- und Trinkgeschirren, dann Geschirren und Geräten, die zur Aufbewahrung von Lebensmitteln oder zur Verwendung bei denselben bestimmt sind, sowie über den Verkehr mit denselben erlassen werden;
