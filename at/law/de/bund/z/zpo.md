@@ -3012,6 +3012,25 @@ In den Ausfertigungen der Urtheile ist insbesondere hervorzuheben, dass für die
 (2) Der Zahlungsbefehl ist dem Beklagten mit der Klage zuzustellen.
 (3) Gegen die Erlassung des Zahlungsbefehls ist ein Rechtsmittel nicht zulässig, doch kann die im Zahlungsbefehl enthaltene Kostenentscheidung mit Rekurs angefochten werden.
 
+## § 453
+<!-- {"label":"§ 453","id":"NOR12020593","since":"1986-03-01","amended_by":"BGBl. Nr. 71/1986"} -->
+
+§ 453. (1) Das Mahnverfahren kann mit Hilfe automationsunterstützter Datenverarbeitung durchgeführt werden.
+(2) Der Bundesminister für Justiz wird ermächtigt, im Einvernehmen mit dem Hauptausschuß des Nationalrates nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit mit Verordnung diejenigen Gerichte zu bestimmen, bei denen das Mahnverfahren mit Hilfe automationsunterstützter Datenverarbeitung durchzuführen ist. Diese Verordnung wird für die einzelnen darin angeführten Gerichte mit demjenigen Zeitpunkt wirksam, in dem die technischen und personellen Voraussetzungen bei diesem Gericht erfüllt sind; dieser Zeitpunkt ist vom Gerichtsvorsteher durch Edikt festzustellen; dieses Edikt ist spätestens 14 Tage vorher im Amtsblatt zur Wiener Zeitung zu verlautbaren und der zuständigen Rechtsanwaltskammer zuzustellen.
+(3) Der Bundesminister für Justiz wird ferner ermächtigt, zur Ermöglichung einer zweckmäßigeren Behandlung der Eingaben (§ 74) im Mahnverfahren mit Verordnung Formblätter einzuführen, deren sich der Kläger bei solchen Eingaben an ein Gericht, das das Mahnverfahren mit Hilfe automationsunterstützter Datenverarbeitung durchführt, zu bedienen hat; diese Formblätter sind so auszugestalten, daß sie der Kläger auch leicht und sicher verwenden kann.
+
+## § 453a
+<!-- {"label":"§ 453a","id":"NOR12020594","since":"1986-03-01"} -->
+
+§ 453a. Für das Mahnverfahren, das mit Hilfe automationsunterstützter Datenverarbeitung durchgeführt wird, gelten folgende Besonderheiten:
+- 1. Klagen und andere Schriftsätze im Mahnverfahren können in einfacher Ausfertigung und ohne Beibringung von Rubriken überreicht werden; § 81 Abs. 1 bleibt unberührt;
+- 2. an die Stelle der Zustellung der Klage tritt die Zustellung des Zahlungsbefehls, wenn dieser den Klagsinhalt vollständig wiedergibt oder ihm eine Abschrift der Klage sowie die vom Kläger vorzulegenden (§ 81 Abs. 1) Abschriften ihrer Beilagen angeschlossen sind; das gilt sinngemäß für andere Anträge im Mahnverfahren und die hierüber ergehenden Beschlüsse;
+- 3. (Anm.: Aufgehoben durch Artikel II Abs. 3 lit. c, BGBl. Nr. 71/1986)
+- 4. ergeht ein Auftrag zur Verbesserung einer Eingabe (§ 84), weil sich der Kläger nicht des hiefür eingeführten Formblatts bedient hat, so ist diesem Auftrag das entsprechende Formblatt anzuschließen;
+- 5. die §§ 11, 12 und 47 Abs. 4 zweiter und dritter Satz des Datenschutzgesetzes, BGBl. Nr. 565/1978, sind nicht anzuwenden;
+die Betriebsordnung gemäß § 10 des Datenschutzgesetzes ist vom Bundesminister für Justiz zu erlassen;
+- 6. der Bund haftet für durch den Einsatz der automationsunterstützten Datenverarbeitung verursachte Schäden aus Fehlern bei der Durchführung des Mahnverfahrens; die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht; im übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
+
 ## § 454
 <!-- {"label":"§ 454","id":"NOR12020595","since":"1898-01-01"} -->
 
@@ -3380,6 +3399,26 @@ Soweit sich nicht aus den Bestimmungen dieses Abschnittes Abweichungen ergeben, 
 
 **§. 515.**
 In den Fällen, in welchen nach den Bestimmungen dieses Gesetzes gegen einen Beschluss ein abgesondertes Rechtsmittel versagt ist, können die Parteien ihre Beschwerden gegen diesen Beschluss mit dem gegen die nächstfolgende anfechtbare Entscheidung eingebrachten Rechtsmittel zur Geltung bringen.
+
+## § 517
+<!-- {"label":"§ 517","id":"NOR12020661","since":"1986-03-01","amended_by":"BGBl. Nr. 71/1986"} -->
+
+§. 517.
+(1) Übersteigt der Streitgegenstand an Geld oder Geldeswert nicht den Betrag von 15 000 S, so kann nur gegen die folgenden Beschlüsse erster Instanz Rekurs ergriffen werden:
+- 1. wenn die Einleitung oder Fortsetzung des gesetzmäßigen Verfahrens über die Klage verweigert wurde;
+- 2. wenn über den Antrag auf Bestellung einer Sicherheit für die Processkosten oder auf Ergänzung dieser Sicherheit entschieden wurde;
+- 3. wenn dem Begehren um Erstreckung einer Tagsatzung unter Verletzung der Bestimmungen des §. 134 stattgegeben wurde und der Beschluss zugleich gemäß §. 141 anfechtbar ist;
+- 4. wenn ein Antrag auf Bewilligung der Wiedereinsetzung in den vorigen Stand wegen Versäumung einer Tagsatzung oder wegen Verstreichens der Frist zur Erhebung eines Rechtsmittels abgewiesen wurde;
+- 5. wenn über Prozeßkosten entschieden worden ist;
+- 6. wenn über die Aufhebung der Bestätigung der Vollstreckbarkeit entschieden worden ist (§ 7 Abs. 3 EO).
+(2) (Anm.: Aufgehoben durch Art. IV Z 107 lit. b BGBl. Nr. 135/1983)
+
+## § 521
+<!-- {"label":"§ 521","id":"NOR12020665","since":"1986-03-01","amended_by":"BGBl. Nr. 71/1986"} -->
+
+§ 521. (1) Die Rekursfrist beträgt vierzehn Tage, wenn jedoch das Rekursverfahren zweiseitig ist (§ 521a), vier Wochen; sie kann nicht verlängert werden.
+(2) Die Frist beginnt mit der Zustellung der schriftlichen Ausfertigung des anzufechtenden Beschlusses oder der Rekursentscheidung.
+(3) Der § 464 Abs. 3 ist sinngemäß anzuwenden.
 
 ## § 522
 <!-- {"label":"§ 522","id":"NOR12020667","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -3919,6 +3958,18 @@ Aufhebung des Schiedsspruches
 §. 599.
 (1) Die Vorschriften dieses Abschnittes finden auf Schiedsgerichte sinngemäße Anwendung, die in gesetzlich zulässiger Weise durch letztwillige oder andere nicht auf Vereinbarung der streitenden Theile beruhende Verfügungen oder durch Statuten angeordnet werden. Die Anwendung der §§. 586, 592 und 595 kann auch nicht durch einseitige Verfügungen oder durch Statutenbestimmungen wirksam ausgeschlossen werden.
 (2) Die in Gemäßheit des Gesetzes vom 15. November 1867, R. G. Bl. Nr. 134, zur Schlichtung von Streitigkeiten aus dem Vereinsverhältnisse errichteten Schiedsgerichte sind den Bestimmungen dieses Abschnittes nicht unterworfen.
+
+## Art. 8 § 2
+<!-- {"label":"Art. 8 § 2","id":"NOR12160148","since":"1986-03-01"} -->
+
+**Artikel VIII**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 71/1986, zu den §§ 517, 518,521, RGBl. Nr. 113/1895)**
+§ 2. Es sind anzuwenden
+- 1. betrifft die JN, RGBl. Nr. 111/1895;
+- 2. der Art. II Z 5 bis 7, der Art. III Z 2 und 4 sowie der Art. V, wenn die Frist zur Einbringung des Rechtsmittels nach dem 28. Feber 1986 zu laufen beginnt;
+- 3. betrifft die EO, RGBl. Nr. 79/1896;
+- 4. betrifft das ASVG, BGBl. Nr. 189/1955.
 
 ## Art. 8 § 3
 <!-- {"label":"Art. 8 § 3","id":"NOR12160146","since":"1973-12-01"} -->

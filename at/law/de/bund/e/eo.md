@@ -241,6 +241,14 @@ Der Beschluss, durch welchen die Execution bewilligt wird, hat insbesondere zu e
 - 4. bei einer Execution in das Vermögen des Verpflichteten die Bezeichnung der zum Zwecke der Befriedigung des betreibenden Gläubigers heranzuziehenden Vermögenstheile;
 - 5. die Bezeichnung des Executionsgerichtes.
 
+## § 65
+<!-- {"label":"§ 65","id":"NOR12020988","since":"1986-03-01","amended_by":"BGBl. Nr. 71/1986"} -->
+
+Recurs.
+§. 65.
+(1) Wider die im Executionsverfahren ergehenden gerichtlichen Beschlüsse ist das Rechtsmittel des Recurses zulässig, soweit das gegenwärtige Gesetz dieselben weder für unanfechtbar erklärt, noch ein abgesondertes Rechtsmittel wider sie versagt.
+(2) § 517 ZPO gilt nicht für die Exekution auf das unbewegliche Vermögen, für Beschlüsse, mit denen über die Bewilligung, Einstellung, Aufschiebung oder Fortsetzung der Exekution, eine Geldstrafe oder eine Haft entschieden wird, sowie für die im § 402 aufgezählten Beschlüsse.
+
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12020989","since":"1898-01-01"} -->
 
