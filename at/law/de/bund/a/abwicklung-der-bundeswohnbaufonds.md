@@ -38,6 +38,12 @@ Rechnungslegung
 (3) Der Jahresabschluß ist unter Einbeziehung der Buchführung durch einen oder mehrere sachverständige Prüfer (Abschlußprüfer) zu prüfen. Die Abschlußprüfer werden durch die Fonds gemeinsam bestellt. Als Abschlußprüfer dürfen nur beeidete Wirtschaftsprüfer und Steuerberater oder Wirtschaftsprüfungs- und Steuerberatungsgesellschaften bestellt werden. Die Abschlußprüfer haben unter sinngemäßer Anwendung des § 139 des Aktiengesetzes 1965, BGBl. Nr. 98, über das Ergebnis der Prüfung schriftlich zu berichten. Sind nach dem abschließenden Ergebnis der Prüfung keine Einwendungen zu erheben, so haben die Abschlußprüfer dies durch einen Vermerk zu bestätigen, der zu datieren ist. Sind Einwendungen zu erheben, so haben die Abschlußprüfer die Bestätigung zu versagen oder einzuschränken. Die Verantwortlichkeit der Abschlußprüfer richtet sich sinngemäß nach § 141 des Aktiengesetzes 1965.
 (4) Der geprüfte und mit einem Bestätigungsvermerk versehene Jahresabschluß sowie der Prüfungsbericht sind bis zum 30. Juni des Folgejahres dem Bundesminister für Finanzen und den Ländern zur Kenntnis zu bringen.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12151567","since":"1990-01-01"} -->
+
+Verfügung über Jahresüberschüsse
+§ 3. Ein sich aus dem jeweiligen Jahresabschluß gemäß § 2 ergebender Jahresüberschuß ist nach Ausgleich mit einem allfälligen Verlustvortrag bis längstens 31. Juli eines jeden Jahres zu einem Drittel an den Bund und zu zwei Dritteln an die Länder zu überweisen. Der auf die Länder entfallende Betrag ist nach dem im Jahr der Überweisung geltenden Schlüssel gemäß § 2 Abs. 2 des Wohnbauförderungs-Zweckzuschußgesetzes 1989, BGBl. Nr. 691/1988, auf die Länder aufzuteilen.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12151568","since":"1989-01-01"} -->
 
