@@ -1788,18 +1788,6 @@ Ladung.
 **§. 345.**
 Die Partei kann auf einen Zeugen, welchen sie vorgeschlagen hat, verzichten. Der Gegner kann jedoch verlangen, dass der Zeuge, falls er bereits zur Vernehmung erschienen ist, ungeachtet dieses Verzichtes vernommen oder dessen Vernehmung, wenn sie bereits begonnen hat, fortgesetzt werde.
 
-## § 346
-<!-- {"label":"§ 346","id":"NOR12020482","since":"1958-03-01"} -->
-
-§. 346.
-(Anm.: Aufgehoben durch Art. III § 43 Z 1, BGBl. Nr. 2/1958)
-
-## § 347
-<!-- {"label":"§ 347","id":"NOR12020483","since":"1958-03-01"} -->
-
-§. 347.
-(Anm.: Aufgehoben durch Art. III § 43 Z 1, BGBl. Nr. 2/1958)
-
 ## § 348
 <!-- {"label":"§ 348","id":"NOR12020484","since":"1898-01-01"} -->
 
