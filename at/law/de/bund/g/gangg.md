@@ -85,6 +85,15 @@ language_status: "official"
 
 § 15b. Der Dienstnehmer verliert den Anspruch auf Urlaub, wenn er ohne wichtigen Grund vorzeitig austritt oder wenn ihn ein Verschulden an der vorzeitigen Entlassung trifft.
 
+## § 15c
+<!-- {"label":"§ 15c","id":"NOR12092550","since":"1958-06-07"} -->
+
+§ 15c. (1) Der Dienstgeber hat Aufzeichnungen zu führen, aus denen hervorgeht
+  - a) der Zeitpunkt des Dienstantrittes des Dienstnehmers und die Dauer des dem Dienstnehmer zustehenden bezahlten Jahresurlaubes,
+  - b) die Zeit, in der der Dienstnehmer seinen bezahlten Jahresurlaub genommen hat, und
+  - c) das Entgelt, das der Dienstnehmer für die Dauer des bezahlten Jahresurlaubes erhalten hat.
+(2) Die Verpflichtung nach Abs. 1 ist auch dann erfüllt, wenn die dort verlangten Angaben aus Aufzeichnungen hervorgehen, die der Dienstgeber zum Nachweis der Erfüllung anderer Verpflichtungen führt.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12092519","since":"1923-11-01"} -->
 
