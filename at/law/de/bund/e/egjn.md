@@ -103,13 +103,6 @@ Als Inland im Sinne der Jurisdictionsnorm gilt das Gebiet der im Reichsrathe ver
 **Artikel XI.**
 Der Oberste Gerichtshof hat bis zum Inkrafttreten neuer gesetzlicher Bestimmungen über seinen Wirkungskreis, über die Bildung der Senate und über die innere Geschäftsbehandlung die Gerichtsbarkeit in bürgerlichen Rechtssachen, sofern nicht in der Jurisdictionsnorm, in der Civilprocessordnung und in der Executionsordnung etwas anderes angeordnet ist, nach den Vorschriften des kaiserlichen Patentes vom 7. August 1850, R. G. Bl. Nr. 325, auszuüben.
 
-## Art. 12
-<!-- {"label":"Art. 12","id":"NOR12020763","since":"1949-02-01"} -->
-
-**Artikel XII.**
-**(Anm.: Abs. 1 aufgehoben durch § 15, BGBl. Nr. 20/1949.)**
-Die zur Einführung der Vollstreckungsbeamten, zur Regelung ihrer Bezüge und zur Einrichtung ihres Dienstes erforderlichen Vorschriften sind im Verordnungswege zu erlassen.
-
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR12020764","since":"1898-01-01"} -->
 
