@@ -26,6 +26,15 @@ language_status: "official"
   - b) an lehrgangsmäßigen Berufsschulen jeweils ein Fachkoordinator bei mindestens fünf Schülergruppen in den einzelnen Pflichtgegenständen in einem Lehrgang oder mindestens zwölf Schülergruppen in den einzelnen Pflichtgegenständen in allen Lehrgängen eines Schuljahres, wobei die Bestellung bereits zu Beginn des Schuljahres erfolgen darf, sofern nach der auf Grund der Anzahl der Berufsschulpflichtigen erfolgten Lehrgangseinteilung die Einrichtung der Schülergruppen in der erwähnten Mindestzahl anzunehmen ist.
 An Schulen, an denen sowohl ganzjähriger als auch lehrgangsmäßiger Unterricht geführt wird, sind die während eines Schuljahres geführten Schülergruppen zusammenzuzählen und ist nach lit. a vorzugehen. In Fachkunde dürfen für einen Lehrberuf oder eine Gruppe von Lehrberufen, wenn diese an der betreffenden Schule gemeinsam geführt werden, nur ein Fachkoordinator, ab 17 Schülergruppen an ganzjährigen und saisonmäßigen Berufsschulen zwei Fachkoordinatoren bestellt werden.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12121542","since":"1986-02-28","amended_by":"BGBl. Nr. 95/1985"} -->
+
+§ 2. (1) Als Fachkoordinatoren an Schulen mit besonderer Berücksichtigung der musischen oder sportlichen Ausbildung sind vom Schulleiter nach Maßgabe der Abs. 2 bis 4 jeweils Lehrer, die einen oder mehrere den Schwerpunkt betreffende Pflichtgegenstände unterrichten, zu bestellen.
+(2) Ein Fachkoordinator im Sinne des Abs. 1 darf nur bestellt werden, sofern der Unterricht an der betreffenden Schule in den den Schwerpunkt betreffenden Gegenständen in mindestens vier Klassen erfolgt.
+(3) An Schulen, an denen die schwerpunktmäßige Ausbildung mehrere Unterrichtsgegenstände umfaßt (zB Musikerziehung und Instrumentalmusik), ist nach Maßgabe der Voraussetzung des Abs. 2 nur ein Fachkoordinator für die gesamte schwerpunktmäßige Ausbildung zu bestellen. Wenn jedoch an einer Schule mit musischem Schwerpunkt sowohl die bildnerische als auch die musikalische Ausbildung schwerpunktmäßig erfolgt, ist für jede dieser Ausbildungen nach Maßgabe der Voraussetzungen des Abs. 2 die Bestellung jeweils eines Fachkoordinators zulässig.
+(4) An Schulen, an denen sowohl die sportliche als auch die musische Ausbildung schwerpunktmäßig geführt werden, ist nach Maßgabe der Voraussetzung des Abs. 2 die Bestellung jeweils eines Fachkoordinators für jede dieser Ausbildungen zulässig.
+(5) An Schulen, die mit der besonderen Berücksichtigung der musischen oder sportlichen Ausbildung beginnen, ist die Bestellung eines Fachkoordinators auch zulässig, wenn der Unterricht an der betreffenden Schule im ersten und zweiten Jahr in den den Schwerpunkt betreffenden Gegenständen in mindestens zwei Klassen und im dritten Jahr in mindestens drei Klassen erfolgt.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12121543","since":"1985-09-01"} -->
 
