@@ -92,6 +92,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Beitragspflicht**
 § 18. Die Mittel zur Bestreitung der Aufwendungen in der Krankenversicherung nach diesem Bundesgesetz werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber und der Dienstnehmer aufgebracht.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR12095482","since":"1994-11-26","amended_by":"BGBl. Nr. 923/1994"} -->
+
+**Allgemeine Beiträge**
+§ 20. (1) Allgemeiner Beitrag ist ein einheitlicher Hundertsatz der Beitragsgrundlage (§ 19). Der Hundertsatz beträgt ab dem Jahre 1992 6,6.
+(2) Abweichend von Abs. 1 vermindert sich der Beitrag im Jahr 1992 in den Fällen, in denen der Beitrag vom Versicherten und vom Dienstgeber zu gleichen Teilen zu tragen ist, um je 0,7 Prozentpunkte; die Verminderung des Beitrages für den Versicherten im Jahr 1992 um 0,7 Prozentpunkte gilt nicht in den Fällen, in denen der Versicherte Anspruch auf eine Pensionsleistung gemäß § 1 Abs. 1 Z 12 oder 14 lit. b hat. In den Fällen, in denen der Beitrag vom Versicherten bzw. Dienstgeber allein zu tragen ist, vermindert sich der Beitrag im Jahr 1992 um 1,4 Prozentpunkte.
+
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR12095483","since":"1992-01-01"} -->
 
