@@ -38,10 +38,10 @@ language_status: "official"
 § 4. Welcher Vorgang bei der Einfuhr von Handfeuerwaffen und von höchstbeanspruchten Teilen von Handfeuerwaffen einzuhalten ist und welche Beschußzeichen von ausländischen Beschußämtern inländischen Beschußzeichen gleichzuachten sind, wird durch Verordnung geregelt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40255091","since":"1951-08-01"} -->
+<!-- {"label":"§ 5","id":"NOR12145405","since":"1971-07-08","amended_by":"BGBl. Nr. 241/1971"} -->
 
 § 5. (1) Erprobt wird durch Beschuß der fertigen Waffe mit verstärkter Ladung (Endbeschuß). Höchstbeanspruchte Teile sind zu diesem Zweck durch Ergänzung fehlender Bestandteile zu fertigen Waffen zusammenzusetzen.
-(2) Dem Endbeschuß muß bei Flinten und mehrläufigen Gewehren ein Beschuß der vorbearbeiteten Läufe vorangegangen sein (Vorbeschuß).
+(2) Dem Endbeschuß muß bei Flinten und mehrläufigen Gewehren ein Beschuß der vorbearbeiteten Läufe oder eine zerstörungsfreie Werkstoffprüfung vorausgegangen sein (Vorbeschuß).
 (3) Hat die Erprobung nach Abs. 1 und 2 keine Beanstandung ergeben, so wird dies durch Anbringung von amtlichen Beschußzeichen an der Waffe kenntlich gemacht.
 (4) Die Erprobungsergebnisse aller zum Beschuß vorgelegten Waffen sind in einem Verzeichnis festzuhalten.
 (5) Auf Verlangen der Partei ist ihr ein Auszug aus diesem Verzeichnis (Bestätigung des Beschusses) auszuhändigen.
@@ -54,9 +54,9 @@ language_status: "official"
 (2) Ferner haben die Handfeuerwaffen Kennzeichen aufzuweisen, welche über den Ursprung der Waffe, über die Qualität des verwendeten Laufmaterials und über die Patronenart Aufschluß geben, für die die Waffe eingerichtet ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40255092","since":"1951-08-01"} -->
+<!-- {"label":"§ 7","id":"NOR40255093","since":"1971-07-08","amended_by":"BGBl. Nr. 241/1971"} -->
 
-§ 7. (1) Zeigt die Waffe nach dem Endbeschuß die Sicherheit beeinträchtigende Mängel, so wird sie ohne Beschußzeichen zurückgegeben.
+§ 7. (1) Zeigt die Waffe nach dem Endbeschuß die Sicherheit beeinträchtigende Mängel, so ist sie ohne Beschußzeichen, jedoch mit der Protokollnummer versehen, zurückzugeben (§ 3).
 (2) Sind die Mängel derart, daß sie ohne Gefahr für die Haltbarkeit der Waffe nicht behoben werden können, so sind die mangelhaften Waffenteile vor der Rückgabe unbrauchbar zu machen.
 
 ## § 8
@@ -147,6 +147,11 @@ language_status: "official"
 § 22. Die Beschußämter werden dem Bundesministerium für Handel und Wiederaufbau mit Wirkung vom 1. Jänner 1952 unterstellt. Bis zu diesem Zeitpunkt unterstehen sie dem Bundesamt für Eich- und Vermessungswesen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40255097","since":"1951-08-01"} -->
+<!-- {"label":"§ 23","id":"NOR40255098","since":"1971-07-08","amended_by":"BGBl. Nr. 241/1971"} -->
 
-§ 23. Dieses Bundesgesetz tritt mit dem seiner Kundmachung folgenden Monatsersten in Kraft. Mit seiner Vollziehung ist das Bundesministerium für Handel und Wiederaufbau, hinsichtlich § 19 im Einvernehmen mit dem Bundesministerium für Inneres, betraut.
+§ 23. Der Bundesminister für Bauten und Technik kann im Bereich dieses Gesetzes ÖNORMEN oder Teile von ihnen für verbindlich erklären.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40255099","since":"1971-07-08","amended_by":"BGBl. Nr. 241/1971"} -->
+
+§ 24. Dieses Bundesgesetz tritt mit dem seiner Kundmachung folgenden Monatsersten in Kraft. Mit seiner Vollziehung ist der Bundesminister für Bauten und Technik, hinsichtlich § 19 im Einvernehmen mit dem Bundesminister für Inneres, betraut.
