@@ -360,6 +360,11 @@ Straf- und Schlußbestimmungen
 
 § 27c. § 11a Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 treten mit 1. Jänner 2002 in Kraft.
 
+## § 27d
+<!-- {"label":"§ 27d","id":"NOR40043989","since":"2003-08-21"} -->
+
+§ 27d. §§ 16a bis 16e in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Juli 2003 in Kraft.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40009391","since":"2000-07-12","amended_by":"BGBl. I Nr. 48/2000"} -->
 
