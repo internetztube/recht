@@ -125,10 +125,10 @@ Auf Grund der Zahlung von Beiträgen, die gemäß der Beitragsberechnung geleist
 Während des Konkursverfahrens kann auch der Masseverwalter eine Generalversammlung der Genossenschaft einberufen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40277838","since":"1918-04-01"} -->
+<!-- {"label":"§ 17","id":"NOR12023457","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 § 17.
-Ein Ausgleichsverfahren ist auch bei Erwerbs- und Wirtschaftsgenossenschaften zulässig. Die Bestimmung des § 16 findet sinngemäß Anwendung. Die Eröffnung des Ausgleichsverfahrens ist im Genossenschaftsregister anzumerken. Im Vermögensverzeichnisse (§ 2 Ausgl. O.) sind auch die Beträge, mit denen die einzelnen Genossenschafter für die Deckung eines Abganges haften, und die voraussichtlich aus der Haftung einbringlichen Beträge anzugeben.
+Ein Ausgleichsverfahren ist auch bei Erwerbs- und Wirtschaftsgenossenschaften zulässig. Die Bestimmung des § 16 findet sinngemäß Anwendung. Im Vermögensverzeichnisse (§ 2 Ausgl. O.) sind auch die Beträge, mit denen die einzelnen Genossenschafter für die Deckung eines Abganges haften, und die voraussichtlich aus der Haftung einbringlichen Beträge anzugeben.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12023458","since":"1983-01-01","amended_by":"BGBl. Nr. 371/1982"} -->
