@@ -53,6 +53,16 @@ Auf Grund einer Entscheidung, in der mehrere von einander unabhängige Ansprüch
 **§. 15.**
 Gegen eine Gemeinde oder gegen eine durch Ausspruch einer Verwaltungsbehörde als öffentlich und gemeinnützig erklärte Anstalt kann die Execution zum Zwecke der Hereinbringung von Geldforderungen, falls es sich nicht um die Verwirklichung eines vertragsmäßigen Pfandrechtes handelt, nur in Ansehung solcher Vermögensbestandtheile bewilligt werden, welche ohne Beeinträchtigung der durch die Gemeinde oder jene Anstalt zu wahrenden öffentlichen Interessen zur Befriedigung des Gläubigers verwendet werden können. Zur Abgabe der Erklärung, inwieweit letzteres hinsichtlich bestimmter Vermögensbestandtheile zutrifft, sind die staatlichen Verwaltungsbehörden berufen.
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR12020940","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+
+**§. 18.**
+Sofern im gegenwärtigen Gesetze nichts anderes angeordnet wird, ist als Executionsgericht einzuschreiten berufen:
+- 1. wenn die Exekution auf ein im Inlande gelegenes und in einem öffentlichen Buche eingetragenes unbewegliches Gut durch Zwangsverwaltung oder durch Zwangsversteigerung oder auf bücherlich eingetragene Rechte an einem solchen Gut geführt wird, das Bezirksgericht, bei dem sich die Einlage des betreffenden unbeweglichen Gutes befindet, wenn jedoch die Exekution durch zwangsweise Pfandrechtsbegründung geführt wird, stets das Bezirksgericht, bei welchem sich die Einlage oder die Haupteinlage befindet (§§ 106 bis 114 des Allgemeinen Grundbuchsgesetzes 1955);
+- 2. wenn die Execution auf im Inlande gelegene, jedoch in einem öffentlichen Buche nicht eingetragene, unbewegliche oder gesetzlich für unbeweglich erklärte Sachen, auf eben daselbst befindliche Schiffmühlen oder auf Schiffen errichtete Bauwerke geführt wird, das Bezirksgericht, in dessen Sprengel die Sache, und zwar bei Schiffmühlen und auf Schiffen errichteten Bauwerken bei Beginn des Executionsvollzuges, gelegen ist;
+- 3. bei der Exekution auf Forderungen, sofern sie nicht bücherlich sichergestellt sind (Z. 1), das Bezirksgericht, bei welchem der Verpflichtete seinen allgemeinen Gerichtsstand in Streitsachen hat, und, wenn ein solcher im Inlande nicht begründet ist, das Bezirksgericht, in dessen Sprengel sich der Wohnsitz, Sitz oder Aufenthalt des Drittschuldners oder, wenn dieser unbekannt oder nicht im Inlande gelegen wäre, das für die Forderung eingeräumte Pfand befindet;
+- 4. in allen übrigen Fällen dasjenige inländische Bezirksgericht, in dessen Sprengel sich bei Beginn des Executionsvollzuges die Sachen befinden, auf welche Execution geführt wird, oder in Ermangelung solcher Sachen das Bezirksgericht, in dessen Sprengel die erste Executionshandlung thatsächlich vorzunehmen ist.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12020941","since":"1945-10-13","amended_by":"StGBl. Nr. 188/1945"} -->
 
@@ -249,6 +259,24 @@ Bewilligung und Vollzug.
 §. 87.
 Zu Gunsten einer vollstreckbaren Geldforderung kann auf Antrag des betreibenden Gläubigers ein Pfandrecht an einer Liegenschaft des Verpflichteten oder einem diesem gehörigen Liegenschaftsantheile begründet werden.
 
+## § 88
+<!-- {"label":"§ 88","id":"NOR12021011","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+
+1. In einem öffentlichen Buche eingetragene Liegenschaften.
+§. 88.
+(1) Sofern die Liegenschaft in einem öffentlichen Buche eingetragen ist, erfolgt die Pfandrechtsbegründung durch bücherliche Einverleibung des Pfandrechtes.
+(2) Für die Bewilligung und den Vollzug der Einverleibung gelten die Bestimmungen des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39, mit der Maßgabe, dass:
+- 1. zur Bewilligung der Einverleibung nach Verschiedenheit des Exekutionstitels eines der im § 4 Z. 1, 3 und 4, bezeichneten Gerichte oder das Gericht zuständig ist, bei dem sich die Einlage befindet, in der die Einverleibung erfolgen soll.
+- 2. die Frist zur Einbringung von Recursen vierzehn Tage beträgt.
+(3) Bei der bücherlichen Einverleibung des Pfandrechtes ist die Forderung, für die das Pfandrecht eingetragen wird, als vollstreckbare zu bezeichnen. Diese Einverleibung hat die Wirkung, dass wegen der vollstreckbaren Forderung auf die Liegenschaft oder den Liegenschaftsantheil unmittelbar gegen jeden späteren Erwerber derselben Execution geführt werden kann.
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR12021012","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+
+**§. 89.**
+(1) Ist eine Forderung vollstreckbar geworden, für die schon auf Grund einer dem Eintritte der Vollstreckbarkeit vorausgehenden Bestellung ein Pfandrecht einverleibt war, so ist auf Antrag des betreibenden Gläubigers die bücherliche Anmerkung der Vollstreckbarkeit zu bewilligen.
+(2) In Ansehung der Bewilligung und des Vollzuges der Anmerkung haben die Bestimmungen des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39, mit den in §. 88 angeführten Abweichungen zu gelten. Durch diese Anmerkung erlangt die Forderung unmittelbare Vollstreckbarkeit gegen jeden späteren Erwerber der Liegenschaft oder des Liegenschaftsantheiles.
+
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12021014","since":"1898-01-01"} -->
 
@@ -291,6 +319,13 @@ Anwendbarkeit der Zwangsverwaltung.
 
 §. 101.
 Ist die Zwangsverwaltung nach dem Stande des öffentlichen Buches undurchführbar, so hat das Executionsgericht von amtswegen oder auf Anzeige der Buchbehörde nach Beschaffenheit des Falles entweder das Verfahren einzustellen oder dem betreibenden Gläubiger aufzutragen, innerhalb einer nach Ermessen zu bestimmenden Frist die Beseitigung des wahrgenommenen Hindernisses darzuthun. Nach fruchtlosem Ablaufe dieser Frist ist das Verfahren von amtswegen einzustellen.
+
+## § 104
+<!-- {"label":"§ 104","id":"NOR12021027","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+
+§. 104.
+(1) Für die Priorität des Befriedigungsrechtes des betreibenden Gläubigers ist bei bücherlich eingetragenen Liegenschaften der Zeitpunkt maßgebend, in welchem das Ersuchen um den Vollzug der Anmerkung bei der Buchbehörde eingelangt ist, oder wenn die Buchbehörde selbst zur Bewilligung der Zwangsverwaltung berufen war, der Zeitpunkt der Anbringung des Antrages auf Zwangsverwaltung (§ 29 Allgemeines Grundbuchsgesetz 1955). Der betreibende Gläubiger, zu dessen Gunsten die Anmerkung erfolgt, geht in Bezug auf die Befriedigung seiner vollstreckbaren Forderung sammt Nebengebüren aus den Erträgnissen allen Personen vor, die erst nach diesem Zeitpunkte bücherliche Rechte an der Liegenschaft erwerben oder die Zwangsverwaltung erwirken.
+(2) Bei Liegenschaften, die in einem öffentlichen Buche nicht eingetragen sind, bestimmt sich diese Priorität nach dem Zeitpunkte, in dem das Ersuchen um den Vollzug der Zwangsverwaltung beim Executionsgerichte eingelangt ist, oder, wenn das Executionsgericht selbst zur Bewilligung der Zwangsverwaltung berufen war, nach dem Zeitpunkte, in dem der Antrag auf Zwangsverwaltung gestellt wurde. Wird das Executionsgericht am nämlichen Tage um den Vollzug der Zwangsverwaltung derselben Liegenschaft zu Gunsten verschiedener Gläubiger ersucht oder wird von verschiedenen Gläubigern am nämlichen Tage der Antrag auf Bewilligung der Zwangsverwaltung bei dem zu dieser Bewilligung berufenen Executionsgerichte gestellt, so stehen die Befriedigungsrechte dieser Gläubiger in gleicher Rangordnung.
 
 ## § 107
 <!-- {"label":"§ 107","id":"NOR12021030","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
@@ -349,6 +384,12 @@ Gegen die in den §§. 99 und 100 bezeichneten Beschlüsse, sowie gegen die Besc
 - 5. ein neuer Verwalter ernannt (§. 114 Absatz 3) oder
 - 6. der Zeitpunkt der Vertheilung der Ertragsüberschüsse bestimmt wird (§. 122),
 findet ein Recurs nicht statt.
+
+## § 135
+<!-- {"label":"§ 135","id":"NOR12021058","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+
+§. 135.
+Die Anmerkung der Einleitung des Versteigerungsverfahrens hat die Folge, dass die bewilligte Versteigerung gegen jeden späteren Erwerber der Liegenschaft durchgeführt werden kann, und dass der Gläubiger zu dessen Gunsten die Anmerkung erfolgt, in Bezug auf die Befriedigung seiner vollstreckbaren Forderung sammt Nebengebüren aus dem Versteigerungserlöse allen Personen vorgeht, welche erst später bücherliche Rechte an der Liegenschaft erwerben oder die Versteigerung dieser Liegenschaft erwirken. Für die Priorität des Befriedigungsrechtes des betreibenden Gläubigers ist der Zeitpunkt maßgebend, in welchem das Ersuchen um den Vollzug der Anmerkung bei der Buchbehörde eingelangt ist, oder wenn die Buchbehörde selbst zur Bewilligung der Versteigerung berufen war, der Zeitpunkt der Anbringung des Versteigerungsantrages (§ 29 Allgemeines Grundbuchsgesetz 1955).
 
 ## § 137
 <!-- {"label":"§ 137","id":"NOR12021060","since":"1898-01-01"} -->
@@ -424,6 +465,25 @@ Das Gericht hat sich spätestens vierzehn Tage vor dem Versteigerungstermine dur
 (4) Anbote, welche den festgestellten Versteigerungsbedingungen nicht entsprechen, insbesondere die Anbote von Personen, welche, ohne vom Erlage eines Vadiums befreit zu sein, das in den Versteigerungsbedingungen geforderte Vadium nicht erlegt haben, sind nicht zuzulassen.
 (5) Jeder Bieter, dessen Anbot von dem den Termin leitenden Richter zugelassen wurde, bleibt an dasselbe gebunden, bis ein höheres Anbot abgegeben wird. Durch Einstellung des Verfahrens wird der Bieter von seiner Verpflichtung frei.
 
+## § 183
+<!-- {"label":"§ 183","id":"NOR12021106","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+
+Ertheilung des Zuschlages.
+§. 183.
+(1) Wird kein Widerspruch erhoben, so ist dem Meistbietenden, dessen Anbot der Richter für zulässig befunden hat, der Zuschlag gleich im Versteigerungstermine mittels Beschlusses zu ertheilen und dieser Beschluss zu verkünden. Der Beschluss ist überdies dem Verpflichteten, dem betreibenden Gläubiger und dem Meistbietenden innerhalb acht Tagen nach dem Versteigerungstermine in schriftlicher Ausfertigung zuzustellen.
+(2) In dieser Ausfertigung sind die versteigerte Liegenschaft, das auf den Ersteher übergehende Zubehör, der Ersteher, das Gebot, für welches, und die Bedingungen, unter welchen der Zuschlag ertheilt wurde, zu bezeichnen. Die Angabe des Zubehörs kann durch Bezugnahme auf die bei Gericht liegenden Beschreibungs- und Schätzungsprotokolle, die Angabe der Bedingungen des Zuschlages durch Bezugnahme auf die gerichtlich festgestellten Versteigerungsbedingungen geschehen.
+(3) Die Ertheilung des Zuschlages ist innerhalb acht Tagen nach dem Versteigerungstermine durch Anschlag an der Gerichtstafel zu verlautbaren und im öffentlichen Buche anzumerken (§ 72 Allgemeines Grundbuchsgesetz 1955). In der Verlautbarung der Zuschlagsertheilung ist die Höhe des erzielten Meistbotes, die für die Überreichung von Überboten offenstehende Frist und der Mindestbetrag des zulässigen Überbotes bekanntzumachen.
+(4) Wer vom Versteigerungstermine zu verständigen war, kann beantragen, dass diese Verlautbarung auf seine Kosten in die für amtliche Kundmachungen im Lande bestimmte Zeitung eingeschaltet werde.
+(5) Die Bestimmungen der Absätze 3 und 4 kommen auch dann zur Anwendung, wenn der Zuschlag unter Abweisung eines erhobenen Widerspruches ertheilt wird.
+
+## § 186
+<!-- {"label":"§ 186","id":"NOR12021109","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+
+§. 186.
+(1) Der Zuschlag ist zu versagen, wenn ein begründeter Widerspruch erhoben wurde oder wenn das Vorhandensein der im §. 184 Abs. 1 Z. 2, 3, 4, 6 und 7 angegebenen Mängel auf eine andere Weise offenbar wurde.
+(2) Wegen des im §. 184 Abs. 1 Z. 3 angeführten Umstandes ist der Zuschlag nicht zu versagen, wenn die nicht geladenen Personen dessenungeachtet im Versteigerungstermine erschienen sind oder zu demselben einen Vertreter entsendet haben. Auf den Mangel eines gesetzmäßigen Vadiums, sowie auf das Fehlen des Nachweises der Vertretungsbefugnis oder Bevollmächtigung ist trotz Widerspruches nicht Rücksicht zu nehmen, wenn diese Mängel vor Entscheidung über den Zuschlag durch nachträglichen Erlag oder Ergänzung der Sicherheit oder durch nachträgliche Beibringung der im §. 180 bezeichneten Urkunden beseitigt werden.
+(3) Die Versagung des Zuschlages ist im öffentlichen Buche anzumerken. Diese Anmerkung hat die Folge, dass im Falle der Aufhebung des Beschlusses in höherer Instanz die Rechtswirkungen der Anmerkung der Versteigerung (§ 72 Allgemeines Grundbuchsgesetz 1955), auf den Zeitpunkt der Anmerkung der Zuschlagsversagung zurückbezogen werden.
+
 ## § 187
 <!-- {"label":"§ 187","id":"NOR12021110","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
 
@@ -452,6 +512,15 @@ Wird infolge des Widerspruches der Zuschlag versagt, so ist nach Rechtskraft des
 §. 197.
 Von jedem Überbote ist der Ersteher zu verständigen. Er kann die angebrachten Überbote dadurch entkräften, dass er innerhalb dreier Tage, nachdem ihm das letzte rechtzeitig eingelangte Überbot mitgetheilt wurde, sein Meistbot auf den Betrag des höchsten Überbots erhöht. Die Erklärung darüber ist beim Executionsgerichte mittels Schriftsatz oder zu Protokoll abzugeben; sobald der Schriftsatz beim Executionsgerichte eingelangt oder das Protokoll geschlossen ist, kann die Erklärung nicht mehr zurückgezogen werden.
 
+## § 199
+<!-- {"label":"§ 199","id":"NOR12021122","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+
+§. 199.
+(1) Mit Eintritt der Rechtskraft einer gerichtlichen Überbotsannahme verliert die frühere Versteigerung ihre Wirksamkeit. Das Gericht hat von amtswegen den früheren Zuschlag aufzuheben und dem Überbieter den Zuschlag zu ertheilen. Dieser Beschluss ist dem Überbieter, dessen Überbot angenommen wurde, dem Verpflichteten, dem betreibenden Gläubiger und dem früheren Ersteher innerhalb acht Tagen nach Rechtskraft der Überbotsannahme in schriftlicher Ausfertigung zuzustellen (§. 183 Absatz 2). Binnen derselben Frist ist die Ertheilung des Zuschlages durch Anschlag an der Gerichtstafel zu verlautbaren und im öffentlichen Buche anzumerken; dieser Anmerkung kommt die Rechtswirkung einer Anmerkung der Versteigerung (§ 72 Allgemeines Grundbuchsgesetz 1955) zu. Gegen den Beschluss, durch welchen der Zuschlag ertheilt wird, ist ein weiteres Überbot unzulässig.
+(2) Der Überbieter, dessen Überbot angenommen wurde, gilt von dem Tage der Ertheilung des Zuschlages an als Ersteher und hat alle in Gemäßheit der Vorschriften dieses Gesetzes und der Versteigerungsbedingungen dem Ersteher obliegenden Verpflichtungen zu erfüllen, dagegen hat er von diesem Tage auf alle Nutzungen Anspruch, die dem Ersteher nach den Vorschriften dieses Gesetzes oder nach den Versteigerungsbedingungen vom Tage der Zuschlagsertheilung an gebüren.
+(3) Das in gerichtlicher Verwahrung befindliche Vadium des früheren Erstehers sammt den aufgelaufenen Zinsen, die von ihm schon erlegten Meistbotsraten sammt den hinzugekommenen Zinsen und die von den nicht zugelassenen Überbietern erlegten Gelder und Wertpapiere sind zurückzustellen; in Ansehung der als Vadium dienenden Hypothekarforderungen ist gemäß §. 188 Absatz 1, vorzugehen.
+(4) Eine nach §. 158 bewilligte einstweilige Verwaltung der Liegenschaft findet von Ertheilung des Zuschlages an zu Gunsten des Überbieters statt. War die Liegenschaft schon dem Ersteher übergeben, so hat das Executionsgericht von amtswegen eine einstweilige Verwaltung (§§. 159 ff.) anzuordnen.
+
 ## § 200
 <!-- {"label":"§ 200","id":"NOR12021123","since":"1898-01-01"} -->
 
@@ -477,6 +546,14 @@ Außer den sonst in diesem Gesetze bezeichneten Fällen ist das Versteigerungsve
 §. 207.
 (1) Nach Ablauf von vierzehn Tagen seit rechtskräftiger Einstellung eines Versteigerungsverfahrens hat das Executionsgericht von amtswegen die Löschung aller auf dieses Versteigerungsverfahren sich beziehenden bücherlichen Anmerkungen zu veranlassen. Von der rechtskräftigen Einstellung ist auch der gemäß §§. 158 oder 199 bestellte Verwalter der Liegenschaft zu verständigen.
 (2) Erfolgt die Einstellung des Versteigerungsverfahrens nur in Ansehung eines oder einzelner Gläubiger, so sind nur diejenigen bücherlichen Anmerkungen zu löschen, welche zu Gunsten des aus dem Versteigerungsverfahren ausscheidenden Gläubigers eingetragen sind.
+
+## § 208
+<!-- {"label":"§ 208","id":"NOR12021131","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+
+§. 208.
+(1) Innerhalb der im §. 207 Absatz 1, angegebenen Frist können alle Gläubiger, zu deren Gunsten die Einleitung des Versteigerungsverfahrens im öffentlichen Buche angemerkt wurde (§. 134), beim Executionsgerichte den Antrag stellen, dass in der Rangordnung dieser Anmerkung für ihre vollstreckbare Forderung das Pfandrecht auf die in Execution gezogene Liegenschaft einverleibt werde.
+(2) Für die Bewilligung und den Vollzug dieser Einverleibung gelten die Bestimmungen des Allgemeinen Grundbuchsgesetzes 1955. BGBl. Nr. 39, mit der im §. 88 Abs. 2 Z. 2 des gegenwärtigen Gesetzes vorgeschriebenen Abweichung. Einer solchen Einverleibung des Pfandrechtes steht nicht entgegen, dass die Liegenschaft inzwischen vom Verpflichteten veräußert oder belastet wurde.
+(3) Dagegen kann einem nach Absatz 1 gestellten Antrage nicht Folge gegeben werden, wenn das Versteigerungsverfahren deshalb eingestellt wurde, weil ein Executionsverfahren zu Gunsten der bestimmten Forderung überhaupt unzulässig ist, weil der Executionstitel rechtskräftig aufgehoben oder unwirksam erklärt wurde oder weil der zu vollstreckende Anspruch berichtigt oder dem Gläubiger rechtskräftig aberkannt wurde.
 
 ## § 210
 <!-- {"label":"§ 210","id":"NOR12021133","since":"1898-01-01"} -->
@@ -772,6 +849,16 @@ Gegen Beschlüsse, durch welche die Verwahrung gepfändeter Gegenstände, deren 
 **§. 316.**
 Durch die Überweisung der gepfändeten Forderung an Zahlungsstatt geht die Forderung im Umfange dieser Überweisung auf den betreibenden Gläubiger mit der Wirkung einer vom Verpflichteten vorgenommenen entgeltlichen Abtretung über. Vorbehaltlich der dem Verpflichteten nach den Vorschriften des bürgerlichen Rechtes obliegenden Haftung (§. 1397 ff. a. b. G. B.) ist der Gläubiger mit der Überweisung in Betreff seiner Forderung als befriedigt anzusehen.
 
+## § 320
+<!-- {"label":"§ 320","id":"NOR12021270","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+
+**Besondere Bestimmungen über die Execution auf bücherlich sichergestellte Forderungen.**
+**§. 320.**
+(1) Wird auf Forderungen Execution geführt, für die auf einer Liegenschaft oder einem Liegenschaftsantheile ein Pfandrecht bücherlich einverleibt ist, so ist zu deren Pfändung die Einverleibung des Pfandrechtes in dem öffentlichen Buche erforderlich. Wenn zu Gunsten der zu vollstreckenden Forderung auf Grund einer früheren Bestellung ein Pfandrecht an der bücherlich sichergestellten Forderung einverleibt ist, genügt zur Pfändung die bücherliche Anmerkung der Vollstreckbarkeit.
+(2) Der Antrag auf Bewilligung der Pfändung einer bücherlich sichergestellten Forderung schließt den Antrag auf Bewilligung der bücherlichen Pfandrechtseinverleibung in sich; das die Pfändung bewilligende Gericht hat das zum Vollzuge dieser Einverleibung Erforderliche gleichzeitig mit der Pfändungsbewilligung zu verfügen. Bei Einverleibung dieses Pfandrechtes ist anzugeben, dass dasselbe zum Zwecke der Execution einer vollstreckbaren Geldforderung vom Gerichte bewilligt wird.
+(3) Wenn von mehreren Gläubigern die Pfändung derselben bücherlich sichergestellten Forderung erwirkt wird, so kommen in Betreff der Rangordnung der Pfandrechte die Bestimmungen des Allgemeinen Grundbuchsgesetzes 1955 in Anwendung.
+(4) Zugleich mit der Bewilligung der Einverleibung des Pfandrechtes oder der Anmerkung der Vollstreckbarkeit hat das Gericht an den Verpflichteten, sowie an den Drittschuldner die im §. 294 angeführten Verbote zu erlassen.
+
 ## § 326
 <!-- {"label":"§ 326","id":"NOR12021276","since":"1898-01-01"} -->
 
@@ -814,6 +901,19 @@ Die Zwangsverwaltung endet mit Ablauf der Zeit, auf welche das gepfändete Recht
 
 **§. 344.**
 Bei Zwangsverwaltung von gewerblichen Unternehmungen, Fabriksetablissements, Handelsbetrieben und ähnlichen wirtschaftlichen Unternehmungen hat der Verwalter die während der Zwangsverwaltung fällig werdenden und die aus dem letzten Jahre vor deren Bewilligung rückständigen Beträge an Lohn, Kostgeld und anderen Dienstbezügen der beim Betriebe des verwalteten Unternehmens verwendeten Personen aus den Erträgnissen ohne weiteres Verfahren zu berichtigen.
+
+## § 350
+<!-- {"label":"§ 350","id":"NOR12021300","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+
+**Einräumung oder Aufhebung bücherlicher Rechte.**
+**§. 350.**
+(1) Die Execution eines Anspruches, welcher auf Einräumung, Übertragung, Beschränkung oder Aufhebung eines bücherlichen Rechtes gerichtet ist, geschieht durch die Vornahme der bezüglichen bücherlichen Eintragung.
+(2) Der betreibende Gläubiger kann auf Grund des Executionstitels die Einverleibung als Eigenthümer der ihm zugesprochenen Liegenschaft oder Liegenschaftsantheile oder die bücherliche Übertragung eines ihm zugesprochenen bücherlichen Rechtes auf seine Person verlangen, wenngleich der Verpflichtete bis dahin als Eigenthümer der Liegenschaft oder des bücherlichen Rechtes noch nicht eingetragen ist. Das Executionsgesuch muss in diesem Falle die gemäß § 22 des Allgemeinen Grundbuchsgesetzes 1955 nothwendige Nachweisung der Vormänner enthalten.
+(3) Wenn kraft des Executionstitels Eintragungen auf Liegenschaften oder Liegenschaftsantheile des Verpflichteten erfolgen sollen, in Ansehung deren der Verpflichtete noch nicht als Eigenthümer einverleibt oder vorgemerkt ist, oder wenn im Wege der Eintragung Rechte des Verpflichteten belastet werden sollen, die für diesen noch nicht einverleibt oder vorgemerkt sind, so kann der betreibende Gläubiger unter Nachweisung des Rechtserwerbes des Verpflichteten zugleich mit der Execution die bücherliche Eintragung des Eigenthums oder des fraglichen bücherlichen Rechtes zu Gunsten des Verpflichteten begehren.
+(4) Das zur Bewilligung der Execution zuständige Gericht hat wegen des Vollzuges der beantragten Eintragungen das Erforderliche zu veranlassen.
+(5) Die nach den Vorschriften des Allgemeinen Grundbuchsgesetzes 1955 zum Zwecke solcher Eintragungen erforderlichen Erklärungen des Verpflichteten werden durch den Ausspruch des die Execution bewilligenden Gerichtes ersetzt.
+(6) Soll nebst der bücherlichen Begründung des Rechtes die Übergabe der Liegenschaft an den betreibenden Gläubiger oder dessen Einführung in den Besitz des Rechtes stattfinden, so ist zugleich gemäß §. 349 vorzugehen.
+(Anm.: Abs. 7 gegenstandslos)
 
 ## § 357
 <!-- {"label":"§ 357","id":"NOR12021308","since":"1898-01-01"} -->
