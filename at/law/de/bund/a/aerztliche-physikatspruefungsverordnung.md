@@ -12,11 +12,41 @@ language_status: "official"
 
 # Ärztliche Physikatsprüfungsverordnung
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12092495","since":"1923-02-02","amended_by":"BGBl. Nr. 60/1923"} -->
+
+**A. Allgemeine Bestimmungen**
+§ 1. Zur Erlangung einer bleibenden Anstellung im öffentlichen Sanitätsdienste bei den politischen Behörden als Arzt ist der Nachweis einer mit günstigem Erfolge abgelegten besonderen Prüfung erforderlich.
+Von jenen Ärzten, welche zur Zeit der Erlassung dieser Verordnung im öffentlichen Sanitätsdienste der politischen Behörden bereits bleibend angestellt sind, wird auch bei Beförderungen diese Prüfung nicht verlangt.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12092496","since":"1923-02-02","amended_by":"BGBl. Nr. 60/1923"} -->
+
+§ 2. In jeder Stadt, in welcher sich eine medizinische Fakultät befindet, wird für die ärztliche besondere Prüfung eine eigene Prüfungskommission eingesetzt.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12092497","since":"1923-02-02","amended_by":"BGBl. Nr. 60/1923"} -->
+
+§ 3. Die Mitglieder der ärztlichen Prüfungskommission werden vom Minister des Innern im Einvernehmen mit dem Unterrichtsminister über Vorschlag des Landeschefs jedes Jahr ernannt und können nach Ablauf des Funktionsjahres wieder ernannt werden.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12096431","since":"1873-03-22"} -->
 
 § 4. Die Prüfungen finden alljährlich im Frühling und im Spätherbste statt.
 Die erste Prüfung wird im Oktober 1873 vorgenommen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12092498","since":"1923-02-02","amended_by":"BGBl. Nr. 60/1923"} -->
+
+§ 5. Diejenigen Ärzte, welche zur Prüfung behufs der Erlangung einer bleibenden Anstellung im öffentlichen Staatsdienste bei den politischen Behörden zugelassen werden wollen, haben ihre gehörig instruierten Gesuche bei Beginn eines Studien-Semesters an jene Landesbehörde zu richten, in deren Verwaltungsgebiete sie die Prüfung ablegen wollen.
+Die politische Landesbehörde entscheidet über die Zulassung oder Abweisung der Kandidaten und teilt denselben im zustimmenden Falle die Tage mit, an welchen sie die Prüfung abzulegen haben.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12092499","since":"1923-02-02","amended_by":"BGBl. Nr. 60/1923"} -->
+
+§ 6. Die Zensuren bei der ärztlichen Prüfung sind: mit Auszeichnung befähigt; befähigt; nicht befähigt.
+Auf Grund der beiden ersten Zensuren wird von der politischen Landesbehörde dem Kandidaten das Befähigungszeugnis zur Anstellung als Arzt im öffentlichen Sanitätsdienste bei den politischen Behörden nach dem Formulare (Beilage I) erteilt.
+Die letzte Zensur hat die Abweisung des Kandidaten zur Folge.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12096432","since":"1873-03-22"} -->
@@ -95,49 +125,3 @@ Eine zweite Wiederholung ist nicht gestattet.
 <!-- {"label":"§ 16","id":"NOR12096438","since":"1873-03-22"} -->
 
 (Anm.: § 16 gegenstandslos)
-
-## § 17
-<!-- {"label":"§ 17","id":"NOR12092500","since":"1923-02-01"} -->
-
-§ 17. (Anm.: Aufgehoben durch die Verordnung BGBl. Nr. 60/1923)
-
-## § 18
-<!-- {"label":"§ 18","id":"NOR12092501","since":"1923-02-01"} -->
-
-§ 18. (Anm.: Aufgehoben durch die Verordnung BGBl. Nr. 60/1923)
-
-## § 19
-<!-- {"label":"§ 19","id":"NOR12092502","since":"1923-02-01"} -->
-
-§ 19. (Anm.: Aufgehoben durch die Verordnung BGBl. Nr. 60/1923)
-
-## § 20
-<!-- {"label":"§ 20","id":"NOR12092503","since":"1923-02-01"} -->
-
-§ 20. (Anm.: Aufgehoben durch die Verordnung BGBl. Nr. 60/1923)
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR12092490","since":"1923-02-01"} -->
-
-§ 21. (Anm.: Aufgehoben durch die Verordnung BGBl. Nr. 60/1923)
-
-## § 22
-<!-- {"label":"§ 22","id":"NOR12092491","since":"1923-02-01"} -->
-
-§ 22. (Anm.: Aufgehoben durch die Verordnung BGBl. Nr. 60/1923)
-
-## § 23
-<!-- {"label":"§ 23","id":"NOR12092492","since":"1923-02-01"} -->
-
-§ 23. (Anm.: Aufgehoben durch die Verordnung BGBl. Nr. 60/1923)
-
-## § 24
-<!-- {"label":"§ 24","id":"NOR12092493","since":"1923-02-01"} -->
-
-§ 24. (Anm.: Aufgehoben durch die Verordnung BGBl. Nr. 60/1923)
-
-## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12092494","since":"1923-02-01"} -->
-
-Beilage B
-(Anm.: Aufgehoben durch die Verordnung BGBl. Nr. 60/1923)
