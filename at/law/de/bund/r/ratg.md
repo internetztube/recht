@@ -27,20 +27,20 @@ language_status: "official"
 (2) Auch wenn eine Entlohnung nicht vereinbart wurde, kann der Rechtsanwalt einen durch besondere Umstände oder durch eine von seiner Partei veranlaßte besondere Inanspruchnahme gerechtfertigten höheren Anspruch als im Tarif vorgesehen gegen diese Partei geltend machen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40016642","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 3","id":"NOR40047098","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
 
-Bemessungsgrundlage
-§ 3. Der für die Anwendung eines bestimmten Tarifsatzes maßgebende Betrag (Bemessungsgrundlage) ist im Zivilprozeß nach dem Wert des Streitgegenstandes, im Exekutions(Sicherungs)verfahren nach dem Wert des Anspruches (§ 13), im Konkurs- und Ausgleichsverfahren für einen Gläubiger nach der Höhe der angemeldeten Forderung samt Nebengebühren, im außerstreitigen Verfahren nach dem Wert des Gegenstandes, auf den sich die Leistung bezieht, zu berechnen.
+**Bemessungsgrundlage**
+§ 3. Der für die Anwendung eines bestimmten Tarifsatzes maßgebende Betrag (Bemessungsgrundlage) ist im Zivilprozeß nach dem Wert des Streitgegenstandes, im Exekutions(Sicherungs)verfahren nach dem Wert des Anspruches (§ 13), im Konkurs- und Ausgleichsverfahren für einen Gläubiger nach der Höhe der angemeldeten Forderung samt Nebengebühren, im außerstreitigen Verfahren nach dem Wert des Verfahrensgegenstandes zu berechnen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40016643","since":"1969-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40047100","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
 
-§ 4. Die Bemessungsgrundlage (§ 3) richtet sich, soweit im folgenden nicht anderes bestimmt wird, nach den Vorschriften der §§ 54 bis 59 der Jurisdiktionsnorm.
+§ 4. Soweit im Folgenden nicht anderes bestimmt wird, richtet sich die Bemessungsgrundlage (§ 3) nach den Vorschriften der §§ 54 bis 59 der Jurisdiktionsnorm, im außerstreitigen Verfahren, wenn der Gegenstand nicht aus einem Geldbetrag besteht, jedoch nach dem Wert, den die Partei in ihrem Antrag als Wert des Verfahrensgegenstandes bezeichnet hat.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40016644","since":"1969-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40047102","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
 
-§ 5. (1) Wird nur ein Teil einer Kapitalsforderung begehrt, so ist nur der eingeklagte Teil maßgebend. Wird der Überschuß in Anspruch genommen, der sich aus der Vergleichung der Forderungen ergibt, die beiden Parteien gegeneinander zustehen, so ist der Betrag des eingeklagten Überschusses maßgebend.
+§ 5. (1) Wird nur ein Teil einer Kapitalsforderung begehrt, so ist nur der begehrte Teil maßgebend. Wird der Überschuß in Anspruch genommen, der sich aus der Vergleichung der Forderungen ergibt, die beiden Parteien gegeneinander zustehen, so ist der Betrag des begehrten Überschusses maßgebend.
 (2) Streitigkeiten nach § 37 der Exekutionsordnung sind nach dem Wert des Anspruches (§ 13) zu bewerten, wegen dessen Exekution geführt wird, wenn aber die in Exekution gezogenen Sachen einen geringeren Wert haben, nach diesem. Richtet sich die Klage gegen mehrere Beklagte und wird über die Verpflichtung zum Kostenersatz in einer Entscheidung erkannt, so hat für gemeinschaftliche Leistungen als Bemessungsgrundlage der höchste der Ansprüche, wenn aber der Wert der in Exekution gezogenen Sachen geringer ist, dieser zu gelten. Die Kosten sind nach dem Verhältnis der für die einzelnen Beklagten maßgebenden Streitwerte aufzuteilen.
 
 ## § 6
@@ -49,16 +49,17 @@ Bemessungsgrundlage
 § 6. Ansprüche in ausländischer Währung sind nach dem Kurs im Zeitpunkt der Entscheidung oder des Vergleiches über die Verpflichtung zum Kostenersatz zu bewerten.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40016646","since":"1969-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR40047104","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
 
-§ 7. Findet der Beklagte die Bewertung des Streitgegenstandes nach den §§ 56 oder 59 der Jurisdiktionsnorm durch den Kläger zu hoch oder zu niedrig, so kann er spätestens bei der ersten zu mündlichen Streitverhandlung bestimmten Tagsatzung die Bewertung bemängeln. Das Gericht hat mangels einer Einigung der Parteien, möglichst ohne weitere Erhebungen und ohne die Erledigung wesentlich zu verzögern oder Kosten zu verursachen, den Streitgegenstand für die Anwendung dieses Bundesgesetzes im Rahmen der von den Parteien behaupteten Beträge zu bewerten. Dieser Beschluß kann durch ein Rechtsmittel nicht angefochten werden.
+§ 7. (1) Findet der Beklagte die Bewertung des Streitgegenstandes nach den §§ 56 oder 59 der Jurisdiktionsnorm durch den Kläger zu hoch oder zu niedrig, so kann er spätestens bei der ersten zur mündlichen Streitverhandlung bestimmten Tagsatzung die Bewertung bemängeln. Wird der Wert des Verfahrensgegenstandes im außerstreitigen Verfahren von den Parteien unterschiedlich bezeichnet, so ist dies einer Bemängelung der Bewertung gleichzuhalten.
+(2) Mangels einer Einigung der Parteien hat das Gericht möglichst ohne weitere Erhebungen und ohne die Erledigung wesentlich zu verzögern oder Kosten zu verursachen, den Streitgegenstand für die Anwendung dieses Bundesgesetzes im Rahmen der von den Parteien behaupteten Beträge zu bewerten. Gleiches gilt im außerstreitigen Verfahren für die Bewertung des Verfahrensgegenstandes. Dieser Beschluss kann durch ein Rechtsmittel nicht angefochten werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40016647","since":"1969-07-01"} -->
+<!-- {"label":"§ 8","id":"NOR40047108","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
 
-§ 8. (1) Ändert sich im Lauf eines Prozesses der Wert eines nicht in Geld bestehenden Streitgegenstandes derart, daß die vom Kläger nach den §§ 56 oder 59 der Jurisdiktionsnorm vorgenommene Bewertung den gegenwärtigen Wertverhältnissen offenbar nicht mehr entspricht, so ist mangels einer Einigung der Parteien die Bemessungsgrundlage auf Antrag einer Partei vom Gericht nach § 7 neu festzusetzen. Im Verfahren vor dem Revisionsgericht kann dieser Antrag in der Revisionsschrift oder in der Revisionsbeantwortung gestellt werden; wenn der Antrag in der Revisionsbeantwortung gestellt wird, kann das Revisionsgericht eine Äußerung des Revisionswerbers einholen.
-(2) Wurde im Lauf eines Prozesses die Bemessungsgrundlage nach Abs. 1 geändert, so ist bei Bestimmung der Kosten des gesamten dieser Kostenbestimmung vorangegangenen Verfahrens der im Zeitpunkt der Entscheidung oder des Vergleiches über die Verpflichtung zum Kostenersatz geltende Streitwert maßgebend.
-(3) Abs. 2 gilt auch im Rechtsmittelverfahren, für die Kosten der im Instanzenzug untergeordneten Gerichte jedoch nur dann, wenn diese Kosten von dem Gericht höherer Instanz bestimmt werden. Wurden die Entscheidungen untergeordneter Gerichte im Instanzenzug ganz oder teilweise aufgehoben, so ist der neuen Entscheidung über die Hauptsache auch bei der Bestimmung der Kosten jener Gerichte, deren Entscheidungen aufgehoben worden sind, der zuletzt festgesetzte Streitwert zugrunde zu legen.
+§ 8. (1) Ändert sich im Lauf eines Prozesses oder außerstreitigen Verfahrens der Wert eines nicht in Geld bestehenden Streitgegenstandes oder Verfahrensgegenstandes derart, dass die vorgenommene Bewertung den gegenwärtigen Wertverhältnissen offenbar nicht mehr entspricht, so ist mangels einer Einigung der Parteien die Bemessungsgrundlage auf Antrag einer Partei vom Gericht nach § 7 neu festzusetzen. Im Verfahren vor dem Revisions- oder Revisionsrekursgericht kann dieser Antrag in der Revisions- oder Revisionsrekursbeantwortung gestellt werden; wenn der Antrag in der Revisions- oder Revisionsrekursbeantwortung gestellt wird, kann das Revisions- oder Revisionsrekursgericht eine Äußerung des Revisions- oder Revisionsrekurswerbers einholen.
+(2) Wurde im Lauf eines Verfahrens die Bemessungsgrundlage nach Abs. 1 geändert, so ist bei Bestimmung der Kosten des gesamten dieser Kostenbestimmung vorangegangenen Verfahrens der im Zeitpunkt der Entscheidung oder des Vergleiches über die Verpflichtung zum Kostenersatz geltende Streitwert maßgebend.
+(3) Abs. 2 gilt auch im Rechtsmittelverfahren, für die Kosten der im Instanzenzug untergeordneten Gerichte jedoch nur dann, wenn diese Kosten von dem Gericht höherer Instanz bestimmt werden. Wurden die Entscheidungen untergeordneter Gerichte im Instanzenzug ganz oder teilweise aufgehoben, so ist der neuen Entscheidung über die Hauptsache auch bei der Bestimmung der Kosten jener Gerichte, deren Entscheidungen aufgehoben worden sind, der zuletzt festgesetzte Streitwert oder Verfahrenswert zugrunde zu legen.
 (4) Abs. 3 gilt auch dann, wenn der nach § 6 für die Bewertung maßgebende Umrechnungskurs sich während des Instanzenzuges geändert hat.
 
 ## § 9
@@ -69,7 +70,7 @@ Bemessungsgrundlage
 (3) Ansprüche auf Leistung von Ehegattenunterhalt oder Kindesunterhalt einschließlich der Ansprüche auf Leistung des einstweiligen Unterhalts sind mit dem Einfachen der Jahresleistung zu bewerten. Abs. 1 letzter Satz und Abs. 2 gelten sinngemäß.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40023514","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
+<!-- {"label":"§ 10","id":"NOR40058254","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 10. Der Gegenstand ist zu bewerten:
 1. in Streitigkeiten über Besitzstörungsklagen . mit 580 Euro;
@@ -137,30 +138,26 @@ Bezirksgerichte fallen ...................... mit 2 180 Euro,
 b) wegen anderer Vergehen und wegen Verbrechen . mit 4 360 Euro.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40023516","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40047118","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
 
-§ 11. Bei Anträgen auf Kostenbestimmung und bei Kostenrekursen dient als Bemessungsgrundlage gegenüber dem Gegner der Kostenbetrag, dessen Zuspruch oder Aberkennung ersiegt wird, gegenüber der eigenen Partei der Betrag, dessen Zuspruch oder Aberkennung beantragt wird. Übersteigt der ersiegte oder aberkannte Kostenbetrag nicht 100 Euro, so besteht gegenüber dem Gegner nur ein Anspruch auf Ersatz der Barauslagen. Erster und zweiter Satz gelten sinngemäß auch für Kostenrekursbeantwortungen.
+§ 11. Soweit die Kosten nicht gegeneinander aufzuheben sind, dient bei Verfahren über Anträge auf Kostenbestimmung und über Kostenrekurse der Kostenbetrag, dessen Zuspruch oder Aberkennung ersiegt wird, als Bemessungsgrundlage gegenüber dem Gegner, gegenüber der eigenen Partei der Betrag, dessen Zuspruch oder Aberkennung beantragt wird. Übersteigt der begehrte Betrag nicht 100 Euro, so besteht nur ein Anspruch auf Ersatz der Barauslagen im Verhältnis des Obsiegens.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40023518","since":"2002-01-01","amended_by":"BGBl. I Nr. 132/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40047120","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
 
 § 12. (1) Bei Geltendmachung mehrerer Ansprüche in derselben Klage sind die Werte der Streitgegenstände zusammenzurechnen. Dasselbe gilt für die Dauer der Verbindung mehrerer Rechtsstreite und für die Verbindung von Klage und Widerklage zur gemeinsamen Verhandlung.
 (2) Wird über mehrere in derselben Klage erhobene Ansprüche getrennt verhandelt, so ist während der Dauer der Trennung für jede der getrennten Verhandlungen der entsprechende Teilwert maßgebend.
-(3) Eine Änderung in dem Wert des Streitgegenstandes infolge einer Änderung einer Klage, infolge einer Einschränkung des Klagebegehrens oder infolge einer teilweisen Erledigung des Streites ist für die der Wertänderung nachfolgenden Leistungen und, sofern die Änderung durch eine Parteierklärung bewirkt wird, auch schon für den betreffenden Schriftsatz zu berücksichtigen. Wird der Streitwert während einer Tagsatzung geändert, so ist die Änderung bereits für jene Stunde der Tagsatzung, in der die Änderung eintritt, zu berücksichtigen.
-(4) Wird das Klagebegehren auf Nebengebühren eingeschränkt, so sind folgende Streitwerte, jedoch nie mehr als die Hälfte des ursprünglichen Streitwertes, anzunehmen:
-a) in Streitigkeiten vor dem Gerichtshof, die vor dem
-Senat verhandelt werden, .......................... 1 450 Euro,
-b) in Streitigkeiten vor dem Gerichtshof, die vor dem
-Einzelrichter verhandelt werden, .................. 730 Euro,
-c) in Streitigkeiten vor dem Bezirksgericht .......... 150 Euro.
-Das gleiche gilt, wenn das Klagebegehren
-a) in Streitigkeiten vor dem Gerichtshof, die vor dem
-Senat verhandelt werden, auf weniger als .......... 1 450 Euro,
-b) in Streitigkeiten vor dem Gerichtshof, die vor dem
-Einzelrichter verhandelt werden, auf weniger als .. 730 Euro,
-c) in Streitigkeiten vor dem Bezirksgericht auf
-weniger als ....................................... 150 Euro
-eigeschränkt wird.
+(2a) Abs. 1 und 2 sind auch auf die Geltendmachung mehrerer Ansprüche in demselben außerstreitigen Verfahren und auf die Verbindung mehrerer außerstreitiger Verfahren sinngemäß anzuwenden.
+(3) Eine Änderung in dem Wert des Streitgegenstandes infolge einer Änderung einer Klage, infolge einer Einschränkung des Klagebegehrens oder infolge einer teilweisen Erledigung des Streites ist für die der Wertänderung nachfolgenden Leistungen und, sofern die Änderung durch eine Parteierklärung bewirkt wird, auch schon für den betreffenden Schriftsatz zu berücksichtigen. Wird der Streitwert während einer Tagsatzung geändert, so ist die Änderung bereits für jene Stunde der Tagsatzung, in der die Änderung eintritt, zu berücksichtigen. Gleiches gilt in sinngemäßer Anwendung auch für Änderungen des Verfahrensgegenstandes im außerstreitigen Verfahren.
+(4) Wird das Begehren auf Nebengebühren eingeschränkt, so sind folgende Streitwerte oder Verfahrenswerte, jedoch nie mehr als die Hälfte des ursprünglichen Wertes, anzunehmen:
+- a) in Rechtssachen vor dem Gerichtshof, die vom Senat zu entscheiden sind, 1 450 Euro,
+- b) in Rechtssachen vor dem Gerichtshof, die vom Einzelrichter zu entscheiden sind, 730 Euro,
+- c) in Rechtssachen vor dem Bezirksgericht 150 Euro.
+Das Gleiche gilt, wenn das Begehren
+- a) in Rechtssachen vor dem Gerichtshof, die vom Senat zu entscheiden sind, auf weniger als 1 450 Euro,
+- b) in Rechtssachen vor dem Gerichtshof, die vom Einzelrichter zu entscheiden sind, auf weniger als 730 Euro,
+- c) in Rechtssachen vor dem Bezirksgericht auf weniger als 150 Euro
+eingeschränkt wird.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40016652","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
@@ -190,10 +187,10 @@ eigeschränkt wird.
 jedoch nie mehr als insgesamt 50 v. H. der Verdienstsumme einschließlich des Einheitssatzes; Reisekosten, Entschädigung für Zeitversäumnis und sonstige Auslagen zählen hiebei nicht zur Verdienstsumme.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40045481","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"§ 16","id":"NOR40047121","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
 
-Auslagen
-§ 16. Die Auslagen für Gerichts-, Stempel- und Postgebühren sowie andere Auslagen, einschließlich der Umsatzsteuer, sind, soweit § 23 nicht anderes bestimmt, gesondert zu vergüten. Ebenso gesondert zu vergüten sind zusätzliche Auslagen, die einer Partei durch Beiziehung eines Einvernehmensrechtsanwalts nach § 5 Abs. 1 EuRAG entstehen, jedoch nicht mehr als 25 vH der Verdienstsumme einschließlich des Einheitssatzes; Reisekosten, Entschädigung für Zeitversäumnis und sonstige Auslagen zählen hiebei nicht zur Verdienstsumme.
+**Auslagen**
+§16. Die Auslagen für Gerichtsgebühren, Postentgelte und andere Auslagen, einschließlich der Umsatzsteuer, sind, soweit §23 nicht anderes bestimmt, gesondert zu vergüten. Ebenso gesondert zu vergüten sind zusätzliche Auslagen, die einer Partei durch Beiziehung eines Einvernehmensrechtsanwalts nach §5 Abs.1 EuRAG entstehen, jedoch nicht mehr als 25vH der Verdienstsumme einschließlich des Einheitssatzes; Reisekosten, Entschädigung für Zeitversäumnis und sonstige Auslagen zählen hiebei nicht zur Verdienstsumme.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40016656","since":"1969-07-01"} -->
@@ -227,13 +224,13 @@ Auslagen
 (2) Unter die Ansätze des Tarifs darf, auch bei gerichtlicher Bestimmung der Entlohnung für Leistungen gleicher oder ähnlicher Art, die dem Tarif nicht unterliegen, nur heruntergegangen werden, wenn der Rechtsanwalt keine höhere Entlohnung verlangt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40016661","since":"1969-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR40047123","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
 
 **Abgesonderte Schriftsätze**
-§ 22. Im Zivilprozeß und im Exekutions(Sicherungs)verfahren werden Schriftsätze nur dann abgesondert entlohnt, wenn sie mit anderen Schriftsätzen nicht verbunden werden können oder das Gericht ihre abgesonderte Anbringung als notwendig oder als zweckmäßig erkennt.
+§ 22. Im zivilgerichtlichen Verfahren und im Exekutions(Sicherungs)verfahren werden Schriftsätze nur dann abgesondert entlohnt, wenn sie mit anderen Schriftsätzen nicht verbunden werden können oder das Gericht ihre abgesonderte Anbringung als notwendig oder als zweckmäßig erkennt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40058255","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 23","id":"NOR40058257","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 Einheitssatz für Nebenleistungen
 § 23. (1) Bei Entlohnung von Leistungen, die unter die Tarifposten 1, 2, 3, 4 oder 7 fallen, gebührt an Stelle aller unter die Tarifposten 5, 6 und 8 fallenden Nebenleistungen und an Stelle des Ersatzes für die Postgebühren im Inland ein Einheitssatz.
@@ -308,6 +305,15 @@ Schluß- und Übergangsbestimmungen
 - 9. Art. II Z 8 (TP 3D Rechtsanwaltstarifgesetz) ist auf Verfahren anzuwenden, bei denen der Scheidungsantrag nach dem 31. Mai 1999 bei Gericht eingebracht wurde.
 (Anm.: Z 10 und 11 betreffen andere Rechtsvorschriften)
 
+## Art. 10 § 2
+<!-- {"label":"Art. 10 § 2","id":"NOR40047128","since":"2005-01-01"} -->
+
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 113/2003, zu den §§ 3, 4, 5, 7, 8, 10, 11, 12, 16, 22, 23 und Anl. 1, BGBl. Nr. 189/1969)**
+§ 2. (1) Dieses Bundesgesetz ist – soweit im Folgenden nicht anderes bestimmt wird – auch auf Verfahren anzuwenden, die vor seinem In-Kraft-Treten anhängig geworden sind.
+(Anm.: Abs. 2 und 3 betreffen andere Rechtsvorschriften)
+(4) §§ 3, 4, 5 Abs. 1, 7, 8, 10 Z 2 und 3, 11, 12, 16, 22 und 23 sowie Tarifpost 1, Tarifpost 2 und Tarifpost 3 einschließlich der Anmerkungen zu Tarifpost 3 des Rechtsanwaltstarifgesetzes in der Fassung dieses Bundesgesetzes sind nur dann anzuwenden, wenn die Sache nach dem 31. Dezember 2004 anhängig geworden ist. Auf alle vorher anhängig gewordenen Verfahren sind diese Bestimmungen in ihrer bisher in Geltung gestandenen Fassung weiter anzuwenden.
+
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40022114","since":"2002-01-01"} -->
 
@@ -320,7 +326,7 @@ Schluß- und Übergangsbestimmungen
 (Anm.: Z 27 bis 30 betrifft andere Rechtsvorschriften)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40045484","since":"2003-10-29","amended_by":"BGBl. I Nr. 93/2003"} -->
+<!-- {"label":"Anl. 1","id":"NOR40047127","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
 
 **Tarif**
 **Tarifpost 1**
@@ -342,11 +348,16 @@ II. im Zivilprozeß:
 - g) Anträge auf Berichtigung von Urteilen oder Beschlüssen;
 - h) schriftliche Berufungsanmeldungen;
 - i) Berufungsbeantwortungen, die bloß den Antrag auf Anberaumung einer mündlichen Berufungsverhandlung ohne weitere Ausführungen zum Gegenstand enthalten;
+IIa. im außerstreitigen Verfahren:
+- a) Anträge auf Bestellung eines Kurators;
+- b) Anträge auf Änderung der Bemessungsgrundlage nach den §§ 7 und 8 und Äußerungen hiezu;
+- c) Anträge auf Aufnahme eines ruhenden oder unterbrochenen Verfahrens sowie nach Ablauf der Zeit des Innehaltens;
+- d) Anträge auf Berichtigung von Beschlüssen;
 III. im Exekutionsverfahren:
 - a) Anträge auf Vollzug der Exekution auf bewegliche körperliche Sachen nach § 14 Abs. 2 EO;
 - b) Anträge auf neuerlichen Exekutionsvollzug oder auf Anberaumung einer neuerlichen Versteigerung;
 - c) Erklärungen, durch die bloß einem Vorschlag zugestimmt wird, und Erklärungen über die Barzahlung nach § 171 Abs. 2 der Exekutionsordnung;
-(Anm.: lit. d aufgehoben durch BGBl. Nr. 519/1995)
+- d) (Anm.: aufgehoben durch BGBl. Nr. 519/1995)
 - e) Äußerungen des Drittschuldners über Bestand und Höhe des gepfändeten Anspruches;
 - f) Einstellungsanträge nach § 39 Abs. 1 Z 6 oder § 200 Z 3 der Exekutionsordnung;
 - g) Anträge nach § 47 oder 48 der Exekutionsordnung;
@@ -392,6 +403,9 @@ für alle Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
   - a) kurze Eingaben um Eintragungen im Grundbuch oder in öffentlichen Registern;
   - b) Anträge auf Einleitung des Verfahrens zur Kraftloserklärung von Urkunden;
   - c) Erlagsgesuche und Ausfolgungsanträge;
+  - d) verfahrenseinleitende Anträge, sofern eine kurze Darstellung des Sachverhalts möglich ist;
+  - e) Äußerungen zu verfahrenseinleitenden Anträgen, die sich auf die bloße Bestreitung des Vorbringens im Antrag und das Begehren auf Abweisung beschränken;
+  - f) sonstige Schriftsätze, die nicht in Tarifpost 1 oder 3 genannt sind;
 - 4. im Konkurs- und Ausgleichsverfahren:
 für alle Schriftsätze eine Gläubigers, die nicht in den Tarifposten 1 oder 3 genannt sind:
 bei einer Bemessungsgrundlage
@@ -420,7 +434,7 @@ um 11,90 Euro mehr,
 jedoch nie mehr als 1 039,70 Euro;
 II. für folgende Tagsatzungen:
 - 1. im Zivilprozeß:
-(Anm.: lit. a aufgehoben durch BGBl. I Nr. 93/2003)
+(Anm.: lit a) aufgehoben durch BGBl. I Nr. 93/2003)
   - b) Tagsatzungen, die erstreckt werden, ehe es zu einer Verhandlung gekommen ist;
   - c) Tagsatzungen, die, ehe es zur Erörterung des Sachverhaltes gekommen ist, zu einem Versäumungs-, Anerkenntnis- oder Verzichtsurteil oder zum Abschluß eines Vergleiches führen;
   - d) Tagsatzungen, die bloß zum Zweck eines Vergleichsabschlusses angeordnet worden sind;
@@ -429,7 +443,9 @@ II. für folgende Tagsatzungen:
   - a) Tagsatzungen, bei denen die Parteien außerhalb der Verhandlung lediglich vernommen werden und die nicht der Beweisaufnahme dienen, soweit sie nicht unter Tarifpost 3 fallen;
   - b) Tagsatzungen, bei denen das Vermögensverzeichnis unterschrieben werden soll;
 - 3. im außerstreitigen Verfahren:
-Tagsatzungen, bei denen die Parteien bloß vernommen werden und die nicht Beweiszwecken dienen, soweit sie nicht unter Tarifpost 3 fallen;
+  - a) Tagsatzungen, die erstreckt werden, ehe es zu einer Verhandlung gekommen ist;
+  - b) Tagsatzungen, die bloß einem Vergleichsabschluss dienen;
+  - c) Tagsatzungen vor dem ersuchten oder beauftragten Richter, bei denen die Durchführung der Beweisaufnahme wegen Nichterscheinens der zu vernehmenden Personen unterblieben ist;
 - 4. im Konkurs- und Ausgleichsverfahren:
 Tagsatzungen, bei denen der Rechtsanwalt als Vertreter des Gläubigers auftritt:
 für die erste Stunde jeder Tagsatzung die im Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 1 039,70 Euro, für jede weitere, wenn auch nur begonnene Stunde einer Tagsatzung die Hälfte dieser Entlohnung, jedoch nie mehr als 520 Euro.
@@ -443,13 +459,16 @@ I. Für folgende Schriftsätze:
 - 1. im Zivilprozeß:
   - a) Klagen, soweit sie nicht unter Tarifpost 2 fallen;
   - b) Beantwortungen von Klagen, Widersprüche gegen Versäumungsurteile, Einsprüche gegen Zahlungsbefehle und Einwendungen gegen Zahlungsaufträge, soweit diese Schriftsätze weder unter Tarifpost 1 noch unter Tarifpost 2 fallen;
-  - c) Aufkündigungen und Anträge nach § 567 der Zivilprozeßordnung sowie Einwendungen dagegen, soweit sie nicht unter Tarifpost 2 fallen;
+  - c) Aufkündigungen und Anträge nach § 567 der Zivilprozeßordnung
+sowie Einwendungen dagegen, soweit sie nicht unter Tarifpost 2 fallen;
   - d) vorbereitende Schriftsätze, die nach § 257 Abs. 3 der Zivilprozeßordnung zulässig sind oder vom Gericht aufgetragen werden;
   - e) Anträge auf Sicherung von Beweisen;
 - 2. im Exekutionsverfahren:
 Anträge auf Vollstreckbarerklärung von Akten und Urkunden, die im Ausland errichtet worden sind, wenn sie mit einem Exekutionsantrag verbunden sind, und Widersprüche gegen die Vollstreckbarerklärung.
 - 3. im außerstreitigen Verfahren:
-alle Schriftsätze, soweit sie nicht unter Tarifpost 1 oder 2 fallen;
+  - a) verfahrenseinleitende Schriftsätze, soweit sie nicht unter Tarifpost 2 fallen;
+  - b) Äußerungen zu verfahrenseinleitenden Schriftsätzen, soweit sie nicht unter Tarifpost 2 fallen;
+  - c) aufgetragene Schriftsätze und Schriftsätze, die Sachvorbringen enthalten, soweit nicht jeweils eine kurze Darstellung des Sachverhalts möglich ist oder sich das Vorbringen auf die bloße Bestreitung und den Antrag auf Abweisung beschränkt;
 - 4. im Konkurs- und Ausgleichsverfahren:
   - a) Anträge auf Eröffnung eines Ausgleichsverfahrens;
   - b) Schriftsätze, in denen ein Absonderungs- oder ein Aussonderungsrecht geltend gemacht wird;
@@ -481,15 +500,15 @@ um 23,30 Euro mehr,
 über 363 360 Euro 0,5 vT,
 jedoch nie mehr als 13 860,20 Euro;
 II. für folgende Tagsatzungen:
-- 1. im Zivilprozeß:
+- 1. im Zivilprozess und im außerstreitigen Verfahren:
 für alle Tagsatzungen, soweit sie nicht unter Tarifpost 2 fallen;
-- 2. im Exekutionsverfahren und im außerstreitigen Verfahren:
+- 2. im Exekutionsverfahren:
   - a) Tagsatzungen mit Beweisaufnahmen;
   - b) Tagsatzungen, an denen mehrere nicht durch denselben Rechtsanwalt vertretene Parteien oder Beteiligte teilnehmen oder bei denen über widerstreitende Anträge verhandelt wird:
 für die erste Stunde jeder Tagsatzung die im Abschnitt I festgesetzte Entlohnung, jedoch nie mehr als 13 860,20 Euro,
 für jede weitere, wenn auch nur begonnene Stunde einer Tagsatzung die Hälfte dieser Entlohnung, jedoch nie mehr als 6 930,20 Euro.
 **B**
-I. Für Berufungen, Berufungsbeantwortungen, soweit diese nicht unter Tarifpost 1 fallen, Vorstellungen, Rekurse und Rekursbeantwortungen, soweit sie nicht unter Abschnitt A oder C fallen, sowie Beschwerden:
+I. Für Berufungen, Berufungsbeantwortungen, soweit diese nicht unter Tarifpost 1 fallen, Rekurse und Rekursbeantwortungen, soweit sie nicht unter Teil A oder C fallen, sowie Beschwerden:
 bei einer Bemessungsgrundlage
 bis einschließlich 40 Euro 29,10 Euro,
 über 40 Euro bis einschließlich 70 Euro 43,50 Euro,
@@ -501,7 +520,7 @@ bis einschließlich 40 Euro 29,10 Euro,
 über 1 090 Euro bis einschließlich 1 820 Euro 130,10 Euro,
 über 1 820 Euro bis einschließlich 3 630 Euro 144,60 Euro,
 über 3 630 Euro bis einschließlich 5 450 Euro 173,50 Euro,
-über 5 450 Euro bis einschließlich 270 Euro 216,70 Euro,
+über 5 450 Euro bis einschließlich 7 270 Euro 216,70 Euro,
 über 7 270 Euro bis einschließlich 10 170 Euro 289,00 Euro,
 über 10 170 Euro bis einschließlich 34 820 Euro
 für je angefangene weitere 1 450 Euro um 29,10 Euro mehr,
@@ -515,11 +534,11 @@ um 29,10 Euro mehr,
 über 363 360 Euro 0,625 vT,
 jedoch nie mehr als 17 325,30 Euro;
 Ia. für Schriftsätze nach § 473a ZPO die Hälfte der in der Z I festgesetzten Entlohnung;
-II. für mündliche Verhandlungen über eine Berufung:
+II. für mündliche Verhandlungen über eine Berufung oder einen Rekurs:
 für die erste Stunde einer jeden Verhandlung die in Z I festgesetzte Entlohnung, jedoch nie mehr als 17 325,30 Euro,
 für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung die Hälfte dieser Entlohnung, jedoch nie mehr als 8 662,70 Euro.
 **C**
-I. Für Revisionen, Revisionsbeantwortungen sowie Rekurse und Rekursbeantwortungen an den Obersten Gerichtshof:
+I. Für Revisionen, Revisionsbeantwortungen, Revisionsrekurse, Revisionsrekursbeantwortungen sowie Rekurse und Rekursbeantwortungen an den Obersten Gerichtshof:
 bei einer Bemessungsgrundlage
 bis einschließlich 40 Euro 34,90 Euro,
 über 40 Euro bis einschließlich 70 Euro 52,30 Euro,
@@ -544,17 +563,15 @@ um 34,90 Euro mehr,
 überdies vom Mehrbetrag
 über 363 360 Euro 0,75 vT,
 jedoch nie mehr als 20 790,40 Euro;
-II. für mündliche Verhandlungen über Revisionen:
+II. für mündliche Verhandlungen über Revisionen oder Revisionsrekurse:
 für die erste Stunde einer jeden Verhandlung die in Z I festgesetzte Entlohnung, jedoch nie mehr als 20 790,40 Euro,
 für jede weitere, wenn auch nur begonnene Stunde einer Verhandlung die Hälfte dieser Entlohnung, jedoch nie mehr als 10 395,20 Euro;
 III. für mündliche Verhandlungen in Vorabentscheidungsverfahren vor dem Gerichtshof der Europäischen Gemeinschaften der doppelte Betrag der sich nach Abschnitt II ergebenden Entlohnung.
-**D**
-In Verfahren über die Scheidung einer Ehe nach § 55a EheG, in denen ein Rechtsanwalt beide Parteien vertritt, gebührt dem Rechtsanwalt, sofern der Scheidung durchschnittliche familien- und vermögensrechtliche Verhältnisse zugrunde liegen, die nach Art und Umfang durchschnittliche rechtsanwaltliche Leistungen erfordern, insgesamt gegenüber beiden Parteien für die Verfassung der schriftlichen Vereinbarung nach § 55a EheG und des Scheidungsantrags, für die Verrichtung der mündlichen Verhandlung sowie für die im Zusammenhang damit vorgenommenen Nebenleistungen nach den Tarifposten 5 bis 8 eine Entlohnung von 1 145 Euro zuzüglich Umsatzsteuer und Barauslagen. Ist Gegenstand eines derartigen Verfahrens auch eine durchschnittlichen Vermögensverhältnissen entsprechende Liegenschaft, so gebührt dem Rechtsanwalt eine Entlohnung von 2 290 Euro zuzüglich Umsatzsteuer und Barauslagen, die auch die einfache grundbücherliche Durchführung der Vereinbarung einschließlich der dafür erforderlichen abgabenrechtlichen Abwicklung umfaßt.
 Anmerkungen zu Tarifpost 3:
 - 1. Die in Tarifpost 3 C genannten Beträge umfassen auch die Entlohnung für an das Berufungs- oder Rekursgericht gestellte Anträge auf Abänderung des Ausspruchs über die Zulässigkeit des Rechtsmittels.
 - 2. Für die Zeit des Zuwartens zu einer in Tarifpost 3 genannten Tagsatzung nach einer halben Stunde Wartezeit bis zur Vornahme der Amtshandlung gebührt für jede weitere, wenn auch nur begonnene halbe Stunde ein Viertel der Entlohnung nach Tarifpost 2, jedoch nie mehr als 11,90 Euro für die halbe Stunde; die Zeit der Beratung des Gerichtshofes ist in die Wartezeit einzurechnen.
 - 3. Ist der Rechtsanwalt zu einer in Tarifpost 3 genannten Tagsatzung erschienen, von deren Abberaumung er nicht rechtzeitig verständigt oder die mangels Zustellausweises nicht abgehalten worden ist, so gebührt die Hälfte der Entlohnung nach Tarifpost 2, jedoch nie mehr als 23,30 Euro.
-- 4. Bei Verbindung des Antrages auf Erlassung einstweiliger Verfügungen mit der Klage oder mit einem Exekutionsantrag gebührt bei Anträgen auf Bewilligung des abgesonderten Wohnortes in Ehesachen eine Erhöhung um 10 v. H., bei anderen Anträgen um 25 v. H. der auf den Schriftsatz entfallenden Entlohnung.
+- 4. Bei Verbindung des Antrages auf Erlassung einstweiliger Verfügungen mit der Klage, mit einem verfahrenseinleitenden Antrag oder mit einem Exekutionsantrag gebührt bei Anträgen auf Bewilligung des abgesonderten Wohnortes in Ehesachen eine Erhöhung um 10 v. H., bei anderen Anträgen um 25 v. H. der auf den Schriftsatz entfallenden Entlohnung.
 - 5. Bei Verbindung der Anregung auf Einholung einer Vorabentscheidung durch den Gerichtshof der Europäischen Gemeinschaften mit einem Rechtsmittelschriftsatz gebührt, wenn die Anregung eingehend rechtlich begründet ist, eine Erhöhung um 50 vH der auf den Schriftsatz entfallenden Entlohnung.
 **Tarifpost 4**
 I.) Im strafgerichtlichen Verfahren über eine Privatanklage sowie über Anträge nach dem Mediengesetz:
@@ -618,7 +635,7 @@ bis einschließlich 70 Euro 9,70 Euro,
 über 730 Euro bis einschließlich 1 820 Euro 34,90 Euro,
 über 1 820 Euro bis einschließlich 20 670 Euro
 für je angefangene weitere 1 450 Euro um 7,30 Euro mehr,
-über 20 670 Euro bis einschließlich 2 800 Euro
+über 20 670 Euro bis einschließlich 21 800 Euro
 um 7,30 Euro mehr,
 über 21 800 Euro
 für je angefangene weitere 1 450 Euro um 3,80 Euro mehr,
