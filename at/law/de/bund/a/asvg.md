@@ -873,6 +873,12 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 (3) Die Aufnahme eines Dienstverhältnisses mit geringerer Entlohnung bzw. die Aufnahme einer selbständigen Erwerbstätigkeit mit geringeren Einkünften ist dann anzunehmen, wenn die durchschnittlichen monatlichen Beitragsgrundlagen von Beitragsmonaten der Pflichtversicherung des Jahres, das auf das Jahr der Aufnahme des neuen Dienstverhältnisses bzw. der selbständigen Erwerbstätigkeit folgt, kleiner sind als die durchschnittlichen monatlichen Beitragsgrundlagen von Beitragsmonaten der Pflichtversicherung des Jahres, das vor dem Jahr des Ausscheidens aus dem Dienstverhältnis liegt. Die Bestimmungen der §§ 242 Abs. 4 und 5 und 244a dieses Bundesgesetzes, 127 Abs. 4 des Gewerblichen Sozialversicherungsgesetzes und 118 Abs. 5 des Bauern-Sozialversicherungsgesetzes sind entsprechend anzuwenden.
 (4) Die Bemessungsgrundlage ist unter entsprechender Anwendung des § 238 mit der Maßgabe zu ermitteln, daß als Bemessungszeitpunkt der 1. Jänner des Jahres herangezogen wird, in dem der Versicherte aus dem Dienstverhältnis im Sinne des Abs. 1 ausgeschieden ist.
 
+## § 241a
+<!-- {"label":"§ 241a","id":"NOR12093744","since":"1991-04-01"} -->
+
+**Bemessungsgrundlage für die erhöhte Alterspension (Knappschaftsalterspension)**
+§ 241a. Hat der Versicherte einen Anspruch auf die erhöhte Alterspension gemäß § 261b oder auf die erhöhte Knappschaftsalterspension gemäß § 284b erworben, so gebühren, wenn es für ihn günstiger ist, die auf die Zeit bis zum Beginn des Pensionsaufschubes entfallenden Steigerungsbeträge und der Leistungszuschlag von der Bemessungsgrundlage, die sich bei Beginn des Pensionsaufschubes nach den am Stichtag der erhöhten Alterspension (Knappschaftsalterspension) in Geltung gestandenen Rechtsvorschriften ergeben hätte.
+
 ## § 246
 <!-- {"label":"§ 246","id":"NOR12093750","since":"1956-01-01"} -->
 
@@ -899,6 +905,12 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 (4) Zeiten, für die nach § 114 Abs. 4 des Sozialversicherungs-Überleitungsgesetzes 1953 in der Fassung der 3. Novelle, BGBl. Nr. 165/1954, oder nach § 502 Abs. 4 oder 5 Beiträge entrichtet oder die auf Grund dieser Bestimmungen beitragsfrei berücksichtigt wurden, gelten als Beitragszeiten der Pflichtversicherung in dem Zweig der Pensionsversicherung, in dem der Versicherte vor der Auswanderung zuletzt Beitrags- oder Ersatzzeiten nachweist; lassen sich auf Grund dieser Bestimmung die Beitragszeiten keinem Zweig der Pensionsversicherung zuordnen, gelten sie als Beitragszeiten der Pensionsversicherung der Angestellten. Als Beitragsgrundlage gilt in jedem Fall 7 S für den Kalendertag (210 S für den Kalendermonat).
 (5) Die Vorschriften des Abs. 4 gelten auch, wenn der Versicherungsfall schon vor dem 1. Jänner 1956 eingetreten ist.
 
+## § 255a
+<!-- {"label":"§ 255a","id":"NOR12093768","since":"1991-04-01"} -->
+
+**Feststellung der Invalidität**
+§ 255a. Insoweit in einem Verfahren auf Zuerkennung einer Invaliditätspension nicht entschieden worden ist, weil der (die) Versicherte am Stichtag (§ 223 Abs. 2) entweder in der Pensionsversicherung nach diesem Bundesgesetz oder in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz oder in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz pflichtversichert ist oder Anspruch auf einen der im § 23 Abs. 2 des Bezügegesetzes bezeichneten Bezüge hat, ist er (sie) berechtigt, einen Antrag auf Feststellung der Invalidität zu stellen, über den der Versicherungsträger in einem gesonderten Verfahren (§ 354 Z 4) zu entscheiden hat.
+
 ## § 257
 <!-- {"label":"§ 257","id":"NOR12093770","since":"1985-01-01","amended_by":"BGBl. Nr. 484/1984"} -->
 
@@ -910,6 +922,12 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 
 **Waisenrente.**
 § 260. Anspruch auf Waisenrente haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 252 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird Waisenrente nur auf besonderen Antrag gewährt.
+
+## § 273a
+<!-- {"label":"§ 273a","id":"NOR12093791","since":"1991-04-01"} -->
+
+**Feststellung der Berufsunfähigkeit**
+§ 273a. Insoweit in einem Verfahren auf Zuerkennung einer Berufsunfähigkeitspension nicht entschieden worden ist, weil der (die) Versicherte am Stichtag (§ 223 Abs. 2) entweder in der Pensionsversicherung nach diesem Bundesgesetz oder in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz oder in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz pflichtversichert ist oder Anspruch auf einen der im § 23 Abs. 2 des Bezügegesetzes bezeichneten Bezüge hat, ist er (sie) berechtigt, einen Antrag auf Feststellung der Berufsunfähigkeit zu stellen, über den der Versicherungsträger in einem gesonderten Verfahren (§ 354 Z 4) zu entscheiden hat.
 
 ## § 275
 <!-- {"label":"§ 275","id":"NOR12093793","since":"1985-01-01","amended_by":"BGBl. Nr. 484/1984"} -->
