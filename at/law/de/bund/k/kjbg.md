@@ -417,7 +417,7 @@ beschäftigt werden, gelten die Bestimmungen der Abschnitte 3 bis 5 für Jugendl
 §33. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 2 § 34
-<!-- {"label":"Art. 2 § 34","id":"NOR12113254","since":"1997-07-01","amended_by":"BGBl. I Nr. 79/1997"} -->
+<!-- {"label":"Art. 2 § 34","id":"NOR12113255","since":"1997-07-15","amended_by":"BGBl. I Nr. 79/1997"} -->
 
 **Vollziehung**
 §34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
@@ -430,3 +430,4 @@ beschäftigt werden, gelten die Bestimmungen der Abschnitte 3 bis 5 für Jugendl
 (2) Die §§18 Abs.3a, 19 Abs.2 und 3 sowie §27a, in der Fassung des Bundesgesetzes BGBl. Nr.175/1992, treten mit 1.Mai 1992 in Kraft.
 (3) §6 Abs.8 in der Fassung des Bundesgesetzes BGBl. Nr.257/1993 tritt mit 1.Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren ist er jedoch noch nicht anzuwenden.
 (4) §1 Abs.4 in der Fassung des Bundesgesetzes BGBl. Nr.410/1996 tritt mit 1.Juli 1996 in Kraft. Mit diesem Zeitpunkt tritt §17 Abs.5 außer Kraft.
+(5) §1 Abs.1 und 1a, §2 Abs.1 und 1a, §3, §5a Abs.1, §6 Abs.1, §7 Abs.2 Z3, §11 Abs.2, 2a, 2b, 3 und 8, §11a, §12 Abs.3, §13, §15 Abs.1 und 2, §16, §17 Abs.3a bis 7, §19, §19a, §20, §23 Abs.1, 1a, 1b und 2, §24, §25 Abs.1 und 1a, §27b, §29 und §33 und §34 Abs.1 Z2a in der Fassung des Bundesgesetzes BGBl.I Nr.79/1997 treten mit 1.Juli 1997 in Kraft.
