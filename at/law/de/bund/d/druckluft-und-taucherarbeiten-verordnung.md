@@ -36,10 +36,10 @@ language_status: "official"
 - g) Kombinierte Schleusen Räume, in denen die Druckänderung für das Ein- und Ausschleusen von Personen vorgenommen wird und die auch mit Einrichtungen ausgestattet sind, um Material und Gerät in die Arbeitskammer oder aus dieser heraus zu bringen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12096634","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 5","id":"NOR40058276","since":"2002-01-01","amended_by":"BGBl. I Nr. 159/2001"} -->
 
 Fachkundige Aufsicht
-§ 5. Arbeiten in Druckluft dürfen nur unter Aufsicht einer zuverlässigen Person ausgeführt werden, die die hiefür notwendigen Fachkenntnisse und Berufserfahrungen besitzt und in gesundheitlicher Hinsicht für die Ausübung ihrer Tätigkeit in Druckluft geeignet ist; bei Abwesenheit der fachkundigen Person obliegt die Aufsicht ihrem Stellvertreter, der den gleichen Anforderungen entsprechen muß. Die fachkundige Person und deren Stellvertreter müssen das Vorliegen der Fachkenntnisse und Berufserfahrungen sowie ihre gesundheitliche Eignung jenem Arbeitsinspektorat nachweisen, das für die Wahrnehmung des Schutzes der Arbeitnehmer bei den beabsichtigten Arbeiten in Druckluft zuständig ist.
+§ 5. Arbeiten in Druckluft dürfen nur unter Aufsicht einer zuverlässigen Person ausgeführt werden, die die hiefür notwendigen Fachkenntnisse und Berufserfahrungen besitzt und in gesundheitlicher Hinsicht für die Ausübung ihrer Tätigkeit in Druckluft geeignet ist; bei Abwesenheit der fachkundigen Person obliegt die Aufsicht ihrem Stellvertreter, der den gleichen Anforderungen entsprechen muß.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12096635","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
