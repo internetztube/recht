@@ -48,9 +48,9 @@ language_status: "official"
 § 5. § 4 des Verwaltergesetzes 1952, BGBl. Nr. 100/1953, wird aufgehoben.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40268445","since":"1957-06-30"} -->
+<!-- {"label":"§ 6","id":"NOR12005621","since":"1958-02-07","amended_by":"BGBl. Nr. 16/1958"} -->
 
-§ 6. Wer einer ihm gemäß § 2 obliegenden Anmeldepflicht nicht oder nicht rechtzeitig nachkommt, begeht eine Verwaltungsübertretung und wird von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 30.000 S bestraft.
+§ 6. Wer einer ihm gemäß § 2 obliegenden Anmeldepflicht nicht oder nicht rechtzeitig nachkommt, begeht eine Verwaltungsübertretung und wird von der Bezirksverwaltungsbehörde mit Geld bis zum Werte der nicht oder nicht rechtzeitig angemeldeten Verbindlichkeit bestraft.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12005622","since":"1957-06-30","amended_by":"BGBl. Nr. 16/1958"} -->
