@@ -246,13 +246,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Der allgemeine Gerichtsstand des Versicherungsträgers ist das sachlich und örtlich zuständige Gericht seines Sitzes.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40018017","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 16","id":"NOR40022552","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **ABSCHNITT IV**
 **Meldungen und Auskunftspflicht**
 **Meldungen der Pflichtversicherten**
 § 16. (1) Die im § 2 Abs. 1 Z. 1 genannten Personen haben für sich selbst und für die im § 2 Abs. 1 Z 2 bis 4 bezeichneten Personen binnen einem Monat nach Eintritt der Voraussetzungen für die Pflichtversicherung beim Versicherungsträger eine Anmeldung zu erstatten und die angemeldeten Personen binnen einem Monat nach dem Ende der Pflichtversicherung abzumelden.
-(2) Die Meldepflichtigen haben während des Bestandes der Pflichtversicherung jede für diese Versicherung bedeutsame Änderung innerhalb der im Abs. 1 festgesetzten Frist dem Versicherungsträger zu melden.
+(2) Die Meldepflichtigen haben während des Bestandes der Pflichtversicherung – ungeachtet einer Beitragsgrundlagenoption – jede für diese Versicherung bedeutsame Änderung innerhalb der im Abs. 1 festgesetzten Frist dem Versicherungsträger zu melden.
 (3) Die Meldepflichtigen können die Erfüllung der ihnen gemäß den Abs. 1 und 2 obliegenden Pflichten auf Bevollmächtigte übertragen. Name und Anschrift dieser Bevollmächtigten sind unter deren Mitfertigung dem Versicherungsträger bekanntzugeben.
 (4) Die Meldepflichten für die im § 2 Abs. 6 genannten Pflichtversicherten obliegen dem Träger der Einrichtung, in der die Ausbildung erfolgt.
 
@@ -297,6 +297,15 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 
 **Aufzeichnungspflicht**
 § 20a. Die im § 2 Abs. 1 Z 1 genannten Personen haben die zur Ermittlung der Beitragsgrundlage gemäß § 23 Abs. 4b erforderlichen Aufzeichnungen über die Einnahmen aus den entsprechenden Tätigkeiten zu führen.
+
+## § 20b
+<!-- {"label":"§ 20b","id":"NOR40022555","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
+
+**Auskunftspflicht der Auftraggeber von land-(forst-)wirtschaftlichen Nebentätigkeiten**
+§ 20b. (1) Unternehmen und Körperschaften, die Dienstleistungen im Sinne der Anlage 2 in Auftrag gegeben haben, haben auf Anfrage des Versicherungsträgers binnen zwei Wochen über Personen, die für sie solche Leistungen erbracht haben, Folgendes mitzuteilen:
+- 1. Name und Anschrift des Auftragnehmers;
+- 2. Art der erbrachten Leistung.
+(2) Personen, die Dienstleistungen im Sinne der Anlage 2 erbracht haben, sind verpflichtet, den in Abs. 1 genannten Unternehmen und Körperschaften alle Auskünfte zu erteilen, welche diese zur Erfüllung ihrer Auskunftspflicht benötigen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40006032","since":"1979-01-01"} -->
@@ -581,7 +590,7 @@ außer Betracht zu lassen.
 (4) Der dem Versicherten zu erstattende Betrag ist nach dem Verhältnis der Summen aller Beitragsgrundlagen der Pflichtversicherung nach diesem Bundesgesetz bzw. aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen nach dem Allgemeinen Sozialversicherungsgesetz aufzuteilen. Die Sozialversicherungsanstalt der Bauern hat Anspruch auf Ersatz des Anteils des Krankenversicherungsträgers nach dem Allgemeinen Sozialversicherungsgesetz.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40006052","since":"1996-08-01","amended_by":"BGBl. Nr. 413/1996"} -->
+<!-- {"label":"§ 34","id":"NOR40022588","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **Beitragszuschlag**
 § 34. (1) Wird die Anmeldung zur Pflichtversicherung nicht oder verspätet erstattet, kann der Versicherungsträger den gemäß § 16 meldepflichtigen Personen folgenden Beitragszuschlag vorschreiben:
@@ -590,6 +599,7 @@ außer Betracht zu lassen.
 Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbesondere die wirtschaftlichen Verhältnisse des Beitragsschuldners und die Art des Meldeverstoßes zu berücksichtigen. Der Beitragszuschlag darf jedoch die Höhe der Verzugszinsen gemäß § 59 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes nicht unterschreiten.
 (2) Werden die Beiträge zur Pflichtversicherung nicht innerhalb von zwei Wochen nach der Fälligkeit eingezahlt, ist der rückständige Betrag einzumahnen. Die Mahnung wird durch Zustellung eines Mahnschreibens (Postauftrages) vollzogen, in dem der Beitragsschuldner unter Hinweis auf die eingetretene Vollstreckbarkeit aufgefordert wird, den Beitragsrückstand binnen zwei Wochen, von der Zustellung an gerechnet, zu bezahlen. Ein Nachweis der Zustellung des Mahnschreibens ist nicht erforderlich; bei Postversand wird die Zustellung des Mahnschreibens am dritten Tag nach der Aufgabe zur Post vermutet.
 (3) Nach erfolgloser Mahnung gemäß Abs. 2 hat der Versicherungsträger einen Beitragszuschlag im Ausmaß von 5 v. H. des eingemahnten Beitrages vorzuschreiben. Der Beitragszuschlag kann bis zum Ausmaß des eingemahnten Beitrages erhöht werden.
+(4) Erfolgt die Bekanntgabe der Einnahmen nach § 20 Abs. 2 Z 2 nicht bis zu der in dieser Bestimmung genannten Frist, kann der Versicherungsträger einen Beitragszuschlag im Ausmaß von 10% des nachzuzahlenden Betrages vorschreiben.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40006053","since":"1979-01-01"} -->
@@ -656,10 +666,11 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 (5) Die Rückforderung ungebührlich entrichteter Beiträge steht dem Beitragsschuldner (§ 33 Abs. 2), in den Fällen des § 2 Abs. 5 und § 3 Abs. 3 der Verlassenschaft zu.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40006059","since":"1990-07-01","amended_by":"BGBl. Nr. 296/1990"} -->
+<!-- {"label":"§ 41","id":"NOR40022589","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **Verwendung der Mittel**
-§ 41. Die Mittel der Versicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit des Versicherungsträgers auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen.
+§ 41. (1) Die Mittel der Versicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit des Versicherungsträgers auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen.
+(2) Zulässig ist auch die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung im Rahmen von Finanzierungs- und Betreibermodellen, wenn sie der Verbesserung der Servicequalität oder der Erzielung von Einsparungen dient; dabei können auch Gebietskörperschaften einbezogen werden. Unter den gleichen Voraussetzungen ist die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die vom Versicherungsträger errichtet (gegründet) wurden, zulässig.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40027114","since":"2001-01-01","amended_by":"BGBl. I Nr. 3/2002"} -->
@@ -913,7 +924,7 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 592/1983)
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40006089","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 68","id":"NOR40022592","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **Auszahlung der Leistungen**
 § 68. (1) Die Geldleistungen aus der Krankenversicherung sowie einmalige Geldleistungen aus der Unfall- und Pensionsversicherung sind binnen zwei Wochen nach der Feststellung der Anspruchsberechtigung auszuzahlen.
@@ -922,6 +933,7 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 (4) Alle Pensions- und Rentenzahlungen können auf volle 10 Groschen, alle übrigen Zahlungen auf volle Schilling gerundet werden.
 (5) Auf Verlangen des Versicherungsträgers haben die Anspruchsberechtigten Lebens- oder Witwen(Witwer)schaftsbestätigungen beizubringen. Solange diese Bestätigungen nicht beigebracht sind, können die Renten (Pensionen) zurückgehalten werden.
 (6) Die Renten (Pensionen) und das Übergangsgeld aus der Unfall- und Pensionsversicherung sowie das Versehrtengeld sind in der Regel im Wege der Postsparkasse zu zahlen. Gebühren für die Auszahlung (Überweisung) von Geldleistungen aus der Unfall- und Pensionsversicherung einschließlich des Übergangsgeldes sind vom Versicherungsträger zu tragen. Das gleiche gilt in der Krankenversicherung für die Auszahlung (Überweisung) der Geldleistungen.
+(7) Der Versicherungsträger kann sich verpflichten, Geldleistungen der Länder (zB Heizkostenzuschüsse) gegen entsprechende Abgeltung der vollen Kosten zusammen mit den Pensionen auszuzahlen.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40006090","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -980,7 +992,7 @@ so tritt an die Stelle der Voraussetzung nach Abs. 4 das Erfordernis einer gemei
 (2) Der Anspruch auf Kostenersatz gemäß § 80 Abs. 2, auf Pflegekostenzuschuß gemäß § 93 sowie auf Kosten(Teil)ersätze für Ersatzarbeitskräfte gemäß §§ 148u und 148y Abs. 1 Z 2 steht nach dem Tod eines Versicherten den im Abs. 1 genannten Personen bzw. denjenigen Personen zu, die die Kosten an Stelle des Versicherten getragen haben.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40006095","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
+<!-- {"label":"§ 74","id":"NOR40022594","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **ABSCHNITT II**
 **Leistungen der Krankenversicherung**
@@ -997,7 +1009,7 @@ so tritt an die Stelle der Voraussetzung nach Abs. 4 das Erfordernis einer gemei
 - 1. Maßnahmen zur Festigung der Gesundheit (§ 100) und
 - 2. Maßnahmen zur Krankheitsverhütung (§ 101)
 gewährt werden.
-(3) Mittel der Krankenversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die der Verhütung oder Früherkennung von Krankheiten, der Verhütung von Unfällen, ausgenommen Arbeitsunfälle, der Sicherstellung der Leistung ärztlicher Hilfe oder der Betreuung von Kranken dienen, sowie zur Förderung der Niederlassung von Vertragsärzten in medizinisch schlecht versorgten Gebieten und zur Aufrechterhaltung der Praxis in solchen Gebieten verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
+(3) Mittel der Krankenversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die der Verhütung oder Früherkennung von Krankheiten, der Verhütung von Unfällen, ausgenommen Arbeitsunfälle, der Sicherstellung der Leistung ärztlicher Hilfe oder der Betreuung von Kranken dienen, sowie zur Förderung der Niederlassung von Vertragsärzten (Vertrags-Gruppenpraxen) in medizinisch schlecht versorgten Gebieten und zur Aufrechterhaltung der Praxis in solchen Gebieten verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
 (4) Mittel der Krankenversicherung können auch zur Erforschung von Krankheits- bzw. Unfallursachen (ausgenommen Arbeitsunfälle) verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
 (5) Beim Tod eines Versicherten oder eines Angehörigen (§ 78) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 6 000 S gezahlt werden.
 
@@ -1033,7 +1045,7 @@ gewährt werden.
 § 77. Der Versicherte hat Anspruch auf die Leistungen für sich und seine Angehörigen (§ 78), wenn der Versicherungsfall während der Versicherung eingetreten ist. Die Leistungen aus dem Versicherungsfall der Krankheit werden auch gewährt, wenn die Krankheit im Zeitpunkt des Beginnes der Versicherung bereits bestanden hat. Die Leistungen sind in beiden Fällen auch über das Ende der Versicherung hinaus weiter zu gewähren, solange die Voraussetzungen für den Anspruch gegeben sind.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40015900","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 78","id":"NOR40022597","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **Anspruchsberechtigung für Angehörige**
 § 78. (1) Anspruch auf die Leistungen besteht für Angehörige,
@@ -1054,7 +1066,8 @@ Die ständige Hausgemeinschaft im Sinne der Z. 5 besteht weiter, wenn sich das K
 - 1. sich in einer Schul- oder Berufsausbildung befinden, die ihre Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Angehörigeneigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, verlängert sich nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992, betreiben;
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes
   - a) infolge Krankheit oder Gebrechen erwerbsunfähig sind oder
-  - b) erwerbslos sind.
+  - b) erwerbslos sind;
+- 3. an einem Programm der Europäischen Gemeinschaften zur Förderung der Mobilität junger Menschen teilnehmen, längstens bis zur Vollendung des 27. Lebensjahres.
 Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für die Dauer von 24 Monaten ab den in Z 2 genannten Zeitpunkten gewahrt.
 (5) Kommt eine mehrfache Angehörigeneigenschaft nach diesem und einem anderen Bundesgesetz in Betracht, so wird die Leistung nur einmal gewährt. Leistungspflichtig ist der Versicherungsträger bei dem die Leistung zuerst in Anspruch genommen wird.
 (6) Eine im Abs. 2 Z 1 sowie Abs. 7 genannte Person gilt nur als Angehöriger, soweit es sich nicht um eine Person handelt, die
@@ -1066,7 +1079,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (7) Durch die Satzung kann nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers bestimmt werden, dass eine Person den im Abs. 2 genannten Personen gleichgestellt ist,
 - 1. die mit dem (der) Versicherten nicht verwandt und nicht verschwägert ist und die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt und ein im gemeinsamen Haushalt lebender Ehegatte nicht vorhanden ist; Angehörige(r) aus diesem Grund kann nur eine einzige und andersgeschlechtliche Person sein;
 - 2. die ihren Lebensunterhalt überwiegend aus dem Ertrag des Betriebes bestreitet und hauptberuflich keiner Beschäftigung außerhalb des Betriebes nachgeht oder die von einem gemäß § 4 Z 1 Pflichtversicherten überwiegend erhalten wird.
-(8) Eine im Abs. 2 Z 1 sowie im Abs. 7 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet.
+(8) Eine im Abs. 2 Z 1, Abs. 4 Z 3 sowie im Abs. 7 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet.
 (9) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten im Rahmen der Altersgrenzen des Abs. 4 Z 1 auch dann als Angehörige, wenn sie sich im Ausland in einer Schul- oder Berufsausbildung befinden; dies gilt auch bei nur vorübergehendem Aufenthalt im Inland.
 (10) Als Pflegekinder gemäß Abs. 2 Z 6 gelten auch Kinder, die von einem (einer) Versicherten gepflegt und erzogen werden, wenn sie mit dem (der) Versicherten
 - 1. bis zum dritten Grad verwandt oder verschwägert sind und
@@ -1079,7 +1092,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 § 79. Ist der Pensionist (§ 4 Z. 1) oder ein Angehöriger des Pensionisten (§ 78) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40034960","since":"2001-03-01","amended_by":"BGBl. I Nr. 142/2002"} -->
+<!-- {"label":"§ 80","id":"NOR40034962","since":"2001-08-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Arten der Erbringung der Leistungen, Kostenbeteiligung**
 § 80. (1) Die Leistungen werden als Sachleistungen, als Geldleistungen durch Kostenerstattung oder durch Kostenzuschüsse erbracht.
@@ -1108,12 +1121,12 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 § 80a. Bei mehrfacher Krankenversicherung nach den Bestimmungen dieses oder eines anderen Bundesgesetzes sind die Sachleistungen (die Erstattung von Kosten anstelle von Sachleistungen) für ein und denselben Versicherungsfall nur einmal zu gewähren, und zwar von dem Versicherungsträger, den der (die) Versicherte zuerst in Anspruch nimmt. Die Barleistungen gebühren aus jeder der in Betracht kommenden Versicherungen.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40006105","since":"2000-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 81","id":"NOR40022602","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **2. Unterabschnitt**
 **Leistungen der Krankenversicherung im besonderen**
 **Jugendlichenuntersuchungen**
-§ 81. (1) Der Versicherungsträger hat die bei ihm pflichtversicherten Jugendlichen, zwecks Überwachung ihres Gesundheitszustandes jährlich mindestens einmal einer ärztlichen Untersuchung zu unterziehen. Für die Durchführung der Untersuchungen kommen insbesondere Vertragsärzte, Einrichtungen der Vertragsärzte und sonstiger Vertragspartner sowie eigene Einrichtungen in Betracht.
+§ 81. (1) Der Versicherungsträger hat die bei ihm pflichtversicherten Jugendlichen, zwecks Überwachung ihres Gesundheitszustandes jährlich mindestens einmal einer ärztlichen Untersuchung zu unterziehen. Für die Durchführung der Untersuchungen kommen insbesondere Vertragsärzte, Einrichtungen der Vertragsärzte und sonstiger Vertragspartner, Vertrags-Gruppenpraxen sowie eigene Einrichtungen in Betracht.
 (2) Als Jugendliche im Sinne des Abs. 1 gelten Personen nach Vollendung des 15. Lebensjahres, soweit sie aber das 15. Lebensjahr vor Beendigung der allgemeinen Schulpflicht vollendet haben, nach dem Ablauf des letzten Schuljahres, alle diese, solange sie das 19. Lebensjahr noch nicht vollendet haben.
 (3) Der Versicherungsträger hat dem Jugendlichen die im Zusammenhang mit der Untersuchung entstehenden Fahrtkosten nach Maßgabe der Bestimmungen des § 85 Abs. 4 zu ersetzen.
 (4) Der Bund ersetzt dem Versicherungsträger 50 v. H. der tatsächlich entstandenen, nachgewiesenen Untersuchungskosten gemäß Abs. 1 sowie 60 v. H. des Aufwandes gemäß Abs. 3. Wenn dies der Verwaltungsvereinfachung dient, kann der Ersatz des Bundes durch einen Pauschbetrag abgegolten werden, der vom Bundesminister für soziale Verwaltung unter Bedachtnahme auf die Zahl der vom Versicherungsträger vorzunehmenden Untersuchungen, die durchschnittlichen Kosten der Untersuchungen und die durchschnittliche Höhe der entstehenden Fahrtkosten festzusetzen ist.
@@ -1153,19 +1166,19 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (3) Wird im Falle des Abs. 2 während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit der Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung versicherungszuständig, so geht die Zuständigkeit zur Erbringung von Leistungen aus dem betreffenden Versicherungsfall auf den versicherungszuständig gewordenen Träger der Krankenversicherung mit der Maßgabe über, daß dieser die Leistungen nach den für ihn geltenden Vorschriften weiterzugewähren hat.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40006110","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 85","id":"NOR40022603","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **Ärztliche Hilfe**
-§ 85. (1) Die ärztliche Hilfe wird durch Vertragsärzte oder durch Ärzte in eigenen hiefür ausgestatteten Einrichtungen der Bauernkrankenversicherung oder in Vertragseinrichtungen gemäß den Bestimmungen des § 80 gewährt. Die Satzung kann unter Bedachtnahme auf die finanzielle Leistungsfähigkeit des Versicherungsträgers und das wirtschaftliche Bedürfnis der Versicherten für alle oder bestimmte Gruppen von Versicherten an Stelle der Sachleistungen eine Kostenerstattung vorsehen. Im Rahmen der Krankenbehandlung (§ 83 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
+§ 85. (1) Die ärztliche Hilfe wird durch Vertragsärzte und Vertrags-Gruppenpraxen, durch Wahlärzte und Wahl-Gruppenpraxen (§ 88 Abs. 1) sowie durch Ärzte in eigenen Einrichtungen des Versicherungsträgers und in Vertragseinrichtungen (§ 80) gewährt. Die Satzung kann unter Bedachtnahme auf die finanzielle Leistungsfähigkeit des Versicherungsträgers und das wirtschaftliche Bedürfnis der Versicherten für alle oder bestimmte Gruppen von Versicherten an Stelle der Sachleistungen eine Kostenerstattung vorsehen. Im Rahmen der Krankenbehandlung (§ 83 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
 - 1. eine auf Grund ärztlicher Verschreibung erforderliche
   - a) physiotherapeutische,
   - b) logopädisch-phoniatrisch-audiologische oder
   - c) ergotherapeutische
 Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste, BGBl. Nr. 460/1992, zur freiberuflichen Ausübung des physiotherapeutischen Dienstes, des logopädisch-phoniatrisch-audiologischen Dienstes bzw. des ergotherapeutischen Dienstes berechtigt sind;
 - 2. eine auf Grund ärztlicher Verschreibung oder psychotherapeutischer Zuweisung erforderliche diagnostische Leistung eines klinischen Psychologen (einer klinischen Psychologin) gemäß § 12 Abs. 1 Z 2 des Psychologengesetzes, BGBl. Nr. 360/1990, der (die) zur selbständigen Ausübung des psychologischen Berufes gemäß § 10 Abs. 1 des Psychologengesetzes berechtigt ist;
-- 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 1 Abs. 2 Z 1 des Ärztegesetzes 1984, BGBl. Nr. 373) stattgefunden hat.
-(2) In der Regel soll die Auswahl zwischen mindestens zwei zur Behandlung berufenen, für den Erkrankten in angemessener Zeit erreichbaren Ärzten freigestellt sein. Hat der Versicherungsträger eigene Einrichtungen für die Gewährung der ärztlichen Hilfe oder wird diese durch Vertragseinrichtungen gewährt, muß die Wahl der Behandlung zwischen einer dieser Einrichtungen und einem oder mehreren Vertragsärzten unter gleichen Bedingungen freigestellt sein. Insoweit Zuzahlungen zu den Leistungen vorgesehen sind, müssen diese in den Ambulatorien und bei den freiberuflich tätigen Vertragsärzten gleich hoch sein.
-(3) Bei der Inanspruchnahme ärztlicher Hilfe durch einen Vertragsarzt oder in eigenen Einrichtungen (Vertragseinrichtungen) der Bauernkrankenversicherung hat der Erkrankte einen Krankenschein im Sinne des § 135 Abs. 3 erster und zweiter Satz ASVG vorzulegen.
+- 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 2 Abs. 2 Z 1 des Ärztegesetzes 1998) stattgefunden hat.
+(2) In der Regel soll die Auswahl zwischen mindestens zwei zur Behandlung berufenen, für den Erkrankten in angemessener Zeit erreichbaren Ärzten oder Gruppenpraxen freigestellt sein. Hat der Versicherungsträger eigene Einrichtungen für die Gewährung der ärztlichen Hilfe oder wird diese durch Vertragseinrichtungen gewährt, muß die Wahl der Behandlung zwischen einer dieser Einrichtungen und einem oder mehreren Vertragsärzten (Wahlärzten) bzw. einer oder mehreren Vertrags-Gruppenpraxen (Wahl-Gruppenpraxen) unter gleichen Bedingungen freigestellt sein. Insoweit Zuzahlungen zu den Leistungen vorgesehen sind, müssen diese in den Ambulatorien, bei den freiberuflich tätigen Vertragsärzten und in den Vertrags-Gruppenpraxen gleich hoch sein.
+(3) Bei der Inanspruchnahme ärztlicher Hilfe durch einen Vertragsarzt, in einer Vertrags-Gruppenpraxis oder in eigenen Einrichtungen (Vertragseinrichtungen) der Bauernkrankenversicherung hat der Erkrankte einen Krankenschein im Sinne des § 135 Abs. 3 erster und zweiter Satz ASVG vorzulegen.
 (4) Im Falle der Notwendigkeit der Inanspruchnahme ärztlicher Hilfe kann der Ersatz der Reise(Fahrt)kosten nach Maßgabe der Bestimmungen der Satzung gewährt werden. Bei der Festsetzung des Ausmaßes des Kostenersatzes ist auf die örtlichen Verhältnisse, auf den dem Versicherten für sich bzw. seinen Angehörigen bei Benützung des billigsten öffentlichen Verkehrsmittels erwachsenden Reisekostenaufwand und auf § 80 Bedacht zu nehmen; dies gilt auch bei Benützung eines Privatfahrzeuges. Die Satzung kann überdies bestimmen, daß nach diesen Grundsätzen festgestellte Reise(Fahrt)kosten bei Kindern und gebrechlichen Personen auch für eine Begleitperson gewährt werden. Die tatsächliche Inanspruchnahme der Behandlungsstelle ist in jedem Fall nachzuweisen.
 (5) Die Satzung bestimmt unter Bedachtnahme auf Abs. 4, unter welchen Voraussetzungen für gehunfähig erkrankte Versicherte und Angehörige der Transport mit einem Krankentransportwagen zur Inanspruchnahme ärztlicher Hilfe sowie der Ersatz der Kosten für die Inanspruchnahme eines Lohnfuhrwerkes bzw. privaten Kraftfahrzeuges gewährt werden können. Die medizinische Notwendigkeit eines solchen Transportes muß ärztlich bescheinigt sein.
 
@@ -1200,14 +1213,14 @@ Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 56 S)
 (9) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Heilbehelfen erwachsen, gilt § 85 Abs. 4 und 5 entsprechend.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40006113","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 88","id":"NOR40022604","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **Zuschüsse zu den Kosten der Krankenbehandlung**
 § 88. (1) Nimmt der Anspruchsberechtigte nicht die Vertragspartner, die eigenen Einrichtungen oder Vertragseinrichtungen der Bauernkrankenversicherung zur Erbringung der Leistungen der Krankenbehandlung (ärztliche Hilfe, Heilmittel, Heilbehelfe) in Anspruch, so gebührt ihm ein Kostenzuschuß (§ 80) zu einer anderweitigen Krankenbehandlung in der Höhe des Betrages, der bei Inanspruchnahme der entsprechenden Vertragspartner aufzuwenden gewesen wäre. Um eine bundesweit einheitliche Bemessung von Kostenzuschüssen bei ärztlicher Hilfe und Zahnbehandlung bei Inanspruchnahme freiberuflich tätiger Wahlärzte bzw. Dentisten zu gewährleisten, können in der Satzung Tarife für Einzelleistungen festgesetzt werden. In diesen Fällen beträgt der Kostenzuschuß 80% des jeweiligen Satzungstarifes. Wird die Vergütung für die Tätigkeit des entsprechenden Vertragspartners nicht nach den erbrachten Einzelleistungen bestimmt, hat die Satzung Pauschbeträge für die Kostenzuschüsse festzusetzen.
 (2) Durch die Krankenordnung kann die Zuschußleistung ausgeschlossen werden, wenn der Versicherte in demselben Versicherungsfall einen Vertragspartner oder eine eigene Einrichtung (Vertragseinrichtung) der Bauernkrankenversicherung in Anspruch nimmt.
-(3) Bei im Inland eintretenden Unfällen, plötzlichen Erkrankungen und ähnlichen Ereignissen kann der nächst erreichbare Arzt, erforderlichenfalls auch die nächst erreichbare Krankenanstalt in Anspruch genommen werden, falls ein Vertragsarzt bzw. eine Vertragskrankenanstalt oder eine Einrichtung der Bauernkrankenversicherung für die ärztliche Hilfe (Anstaltspflege) nicht rechtzeitig die notwendige Hilfe leisten kann. Der Versicherungsträger hat in solchen Fällen zu den dem Versicherten tatsächlich erwachsenden Kosten (Arztkosten, Heilmittelkosten, Kosten der Anstaltspflege und Transportkosten) den in der Satzung festgesetzten Zuschuß zu leisten. Darüber hinaus können nach Maßgabe der Satzung auch die notwendigen Reise(Fahrt)kosten übernommen werden. Für die weitere Behandlung ist, sofern der Versicherte nicht eine anderweitige Krankenbehandlung im Sinne des Abs. 1 in Anspruch nimmt, so bald wie möglich ein Vertragspartner oder eine eigene Einrichtung (Vertragseinrichtung) der Bauernkrankenversicherung heranzuziehen, wenn der Zustand des Erkrankten (Verletzten) dies ohne Gefahr einer Verschlimmerung zuläßt.
+(3) Bei im Inland eingetretenen Unfällen, plötzlichen Erkrankungen und ähnlichen Ereignissen kann der nächsterreichbare Arzt (Dentist) oder die nächsterreichbare Gruppenpraxis, erforderlichenfalls auch die nächsterreichbare Krankenanstalt in Anspruch genommen werden, falls ein Vertragsarzt (Vertragsdentist), eine Vertrags-Gruppenpraxis, eine Vertragskrankenanstalt oder eine eigene Einrichtung des Versicherungsträgers für die ärztliche Hilfe (Anstaltspflege) nicht rechtzeitig die notwendige Hilfe leisten kann. Der Versicherungsträger hat in solchen Fällen zu den dem Versicherten tatsächlich erwachsenden Kosten (Arztkosten, Heilmittelkosten, Kosten der Anstaltspflege und Transportkosten) den in der Satzung festgesetzten Zuschuß zu leisten. Darüber hinaus können nach Maßgabe der Satzung auch die notwendigen Reise(Fahrt)kosten übernommen werden. Für die weitere Behandlung ist, sofern der Versicherte nicht eine anderweitige Krankenbehandlung im Sinne des Abs. 1 in Anspruch nimmt, so bald wie möglich ein Vertragspartner oder eine eigene Einrichtung (Vertragseinrichtung) der Bauernkrankenversicherung heranzuziehen, wenn der Zustand des Erkrankten (Verletzten) dies ohne Gefahr einer Verschlimmerung zuläßt.
 (4) Zu Bergungskosten und zu den Kosten der Beförderung bis ins Tal werden bei Unfällen in Ausübung von Sport und Touristik keine Zuschüsse geleistet.
-(5) Ein Kostenzuschuß für die Hilfe eines selbständig tätigen approbierten Arztes (§ 3c des Ärztegesetzes 1984), der nicht gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben hat, den ärztlichen Beruf als praktischer Arzt im Rahmen eines Sozialversicherungssystems auszuüben, ist ausgeschlossen.
+(5) Ein Kostenzuschuß für die Hilfe eines selbständig tätigen approbierten Arztes (§ 44 Abs. 1 des Ärztegesetzes 1998), der nicht gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben, ist ausgeschlossen.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR40006114","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
@@ -1269,14 +1282,14 @@ Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 56 S)
 (6) Medizinische Hauskrankenpflege wird nicht gewährt, wenn der (die) Anspruchsberechtigte in einer der im § 89 Abs. 4 bezeichneten Einrichtungen untergebracht ist.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40006122","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 95","id":"NOR40022607","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **Zahnbehandlung und Zahnersatz**
 § 95. (1) Als Leistungen der Zahnbehandlung sind chirurgische Zahnbehandlung, konservierende Zahnbehandlung und Kieferregulierungen zu gewähren.
-(2) Chirurgische und konservierende Zahnbehandlung, Kieferregulierungen und der unentbehrliche Zahnersatz werden durch Vertragsärzte, nach den Bestimmungen des Dentistengesetzes, BGBl. Nr. 90/1949, auch durch Vertragsdentisten, in eigenen hiefür ausgestatteten Einrichtungen der Bauernkrankenversicherung oder in Vertragseinrichtungen gemäß den Bestimmungen des § 80 gewährt. Die Satzung kann unter Bedachtnahme auf die finanzielle Leistungsfähigkeit des Versicherungsträgers und das wirtschaftliche Bedürfnis der Versicherten für alle oder bestimmte Gruppen von Versicherten an Stelle der Sachleistungen eine Kostenerstattung vorsehen. § 85 Abs. 2 gilt entsprechend.
+(2) Chirurgische und konservierende Zahnbehandlungen, Kieferregulierungen und der unentbehrliche Zahnersatz werden durch Vertragsärzte oder Vertrags-Gruppenpraxen, Wahlärzte oder Wahl-Gruppenpraxen (§ 88 Abs. 1), Vertragsdentisten, Wahldentisten (§ 88 Abs. 1) sowie in eigenen Einrichtungen (Ambulatorien) des Versicherungsträgers und in Vertragseinrichtungen (§ 80) gewährt. Die Satzung kann unter Bedachtnahme auf die finanzielle Leistungsfähigkeit des Versicherungsträgers und das wirtschaftliche Bedürfnis der Versicherten für alle oder bestimmte Gruppen von Versicherten an Stelle der Sachleistungen eine Kostenerstattung vorsehen. § 85 Abs. 2 gilt entsprechend.
 (3) Die Krankenordnung kann eine Gebrauchsdauer für den unentbehrlichen Zahnersatz vorsehen.
-(4) Die Kostenerstattung und die Kostenzuschüsse müssen für die entsprechenden Leistungen in den eigenen Einrichtungen, den Vertragseinrichtungen und bei den Vertragsärzten und Vertragsdentisten gleich hoch sein. In gesamtvertraglichen Vereinbarungen (§§ 341, 343c Abs. 1 Z 1 ASVG) nicht vorgesehene Leistungen dürfen in den Zahnambulatorien nicht erbracht werden; in den Zahnambulatorien dürfen aber jedenfalls jene Leistungen erbracht werden, die Gegenstand des letztgültigen Vertrages gemäß § 341 bzw. § 343c Abs. 1 Z 1 ASVG sind oder waren.
-(5) Bei der Inanspruchnahme eines Vertragszahnarztes, Vertragsdentisten, einer eigenen Einrichtung oder Vertragseinrichtung ist ein Zahnbehandlungsschein im Sinne des § 153 Abs. 4 erster und zweiter Satz ASVG vorzulegen.
+(4) Die Kostenerstattung und die Kostenzuschüsse müssen für die entsprechenden Leistungen in den eigenen Einrichtungen, den Vertragseinrichtungen, bei den Vertragsärzten und Vertragsdentisten sowie bei den Vertrags-Gruppenpraxen gleich hoch sein. In gesamtvertraglichen Vereinbarungen (§§ 341, 343c Abs. 1 Z 1 ASVG) nicht vorgesehene Leistungen dürfen in den Zahnambulatorien nicht erbracht werden; in den Zahnambulatorien dürfen aber jedenfalls jene Leistungen erbracht werden, die Gegenstand des letztgültigen Vertrages gemäß § 341 bzw. § 343c Abs. 1 Z 1 ASVG sind oder waren.
+(5) Bei der Inanspruchnahme eines Vertragszahnarztes, Vertragsdentisten, einer Gruppenpraxis, einer eigenen Einrichtung des Versicherungsträgers sowie einer Vertragseinrichtung ist ein Zahnbehandlungsschein im Sinne des § 153 Abs. 4 erster und zweiter Satz ASVG vorzulegen.
 (6) Nimmt der Anspruchsberechtigte nicht die Vertragspartner, die eigenen Einrichtungen oder Vertragseinrichtungen der Bauernkrankenversicherung zur Erbringung der Leistungen der Zahnbehandlung und des Zahnersatzes in Anspruch, gilt § 88 Abs. 1 bis 3 entsprechend.
 (7) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten gilt § 85 Abs. 4 und 5 entsprechend.
 
@@ -2226,16 +2239,15 @@ Der Richtsatz nach lit. a erhöht sich um 885 S für jedes Kind (§ 119), dessen
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 413/1996)
 
 ## § 142
-<!-- {"label":"§ 142","id":"NOR40006193","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
+<!-- {"label":"§ 142","id":"NOR40022611","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **Unterhaltsansprüche und Nettoeinkommen**
 § 142. (1) Bei Anwendung des § 140 sind Unterhaltsansprüche des Pensionsberechtigten gegen
-- a) den Ehegatten (die Ehegattin), sofern er (sie) mit dem Pensionsberechtigten nicht im gemeinsamen Haushalt lebt,
-- b) den geschiedenen Ehegatten (die geschiedene Ehegattin),
+(Anm.: lit. a und b aufgehoben durch BGBl. I Nr. 101/2001)
 - c) die Eltern, sofern sie mit dem Pensionsberechtigten im gemeinsamen Haushalt leben,
-gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht wird, dadurch zu berücksichtigen, daß dem Nettoeinkommen des Pensionsberechtigten in den Fällen der lit. a 25 vH und in den Fällen der lit. b und c 12,5 vH des monatlichen Nettoeinkommens der dort genannten Personen zuzurechnen sind. Der so festgestellte Betrag vermindert sich jedoch in dem Ausmaß, in dem das dem Verpflichteten verbleibende Nettoeinkommen den Richtsatz gemäß § 141 Abs. 1 lit. b unterschreitet.
+gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht wird, dadurch zu berücksichtigen, daß dem Nettoeinkommen des Pensionsberechtigten in den Fällen der lit. c 12,5 vH des monatlichen Nettoeinkommens der dort genannten Personen zuzurechnen sind. Der so festgestellte Betrag vermindert sich jedoch in dem Ausmaß, in dem das dem Verpflichteten verbleibende Nettoeinkommen den Richtsatz gemäß § 141 Abs. 1 lit. b unterschreitet.
 (2) Ist eine der im Abs. 1 angeführten Personen auch gegenüber anderen Angehörigen als dem Pensionsberechtigten unterhaltspflichtig, so ist der gemäß Abs. 1 in Betracht kommende Hundertsatz des monatlichen Nettoeinkommens für jeden dieser Unterhaltsberechtigten um 2 v. H. zu vermindern.
-(3) Wenn und solange das Nettoeinkommen des Unterhaltspflichtigen in den Fällen des Abs. 1 lit. a und b nicht nachgewiesen wird, ist anzunehmen, daß die Höhe der monatlichen Unterhaltsverpflichtung 25 vH der Höchstbeitragsgrundlage gemäß § 48 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes beträgt. Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die nach Abs. 1 und 2 berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos oder offenbar unzumutbar ist.
+(3) Wenn und solange das Nettoeinkommen des Unterhaltspflichtigen nicht nachgewiesen wird, ist anzunehmen, daß die Höhe der monatlichen Unterhaltsverpflichtung 25 vH der Höchstbeitragsgrundlage gemäß § 48 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes beträgt. Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die nach Abs. 1 und 2 berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos oder offenbar unzumutbar ist.
 (4) Wenn und solange das Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) (§ 140 Abs. 2) nicht nachgewiesen wird, ist es in der Höhe der Höchstbeitragsgrundlage gemäß § 48 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes anzunehmen.
 (5) Eine Anrechnung nach Abs. 1 erfolgt nicht, wenn die Ehe aus dem Verschulden des anderen Ehegatten geschieden wurde, eine Unterhaltsleistung aus dieser Scheidung auf Grund eines Unterhaltsverzichtes nicht erbracht wird und dieser Verzicht spätestens 10 Jahre vor dem Stichtag abgegeben wurde.
 
@@ -2653,19 +2665,21 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 122 S)
 (2) Ist zu erwarten, daß nur eine vorläufige Betriebsrente zu gewähren ist, so kann der Versicherungsträger den Versehrten durch eine Gesamtvergütung in der Höhe des voraussichtlichen Rentenaufwandes abfinden. Nach Ablauf des dieser Vergütung zugrunde gelegten Zeitraumes ist auf Antrag unter den Voraussetzungen des § 149d die entsprechende Betriebsrente zu gewähren, und zwar ab dem auf den Ablauf dieses Zeitraumes folgenden Tag, wenn der Antrag innerhalb von zwei Jahren gestellt wird, ansonsten ab dem Tag der Antragstellung.
 
 ## § 149l
-<!-- {"label":"§ 149l","id":"NOR40006238","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
+<!-- {"label":"§ 149l","id":"NOR40022612","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **Entschädigung aus mehreren Versicherungsfällen**
-§ 149l. (1) Wird ein Versehrter neuerlich durch einen Arbeitsunfall oder eine Berufskrankheit geschädigt und beträgt die durch diese neuerliche Schädigung allein verursachte Minderung der Erwerbsfähigkeit mindestens 10%, so ist die Entschädigung aus diesen mehreren Versicherungsfällen nach Maßgabe der Abs. 2 bis 3 festzustellen, sofern die Gesamtminderung der Erwerbsfähigkeit 20% (bei Mitberücksichtigung einer Berufskrankheit im Sinne des § 148e Abs. 2 50%) erreicht. Bei der Feststellung der Gesamtminderung der Erwerbsfähigkeit sind, sofern im Zusammenhang mit dem neuerlichen Arbeitsunfall oder der neuerlichen Berufskrankheit dadurch eine zusätzliche Beeinträchtigung bewirkt wird, auch zu berücksichtigen:
-- a) ein Arbeitsunfall oder eine Berufskrankheit nach den §§ 175 bis 177 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955;
-- b) ein Dienstunfall oder eine Berufskrankheit nach den §§ 90 bis 92 des Beamten-Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967;
-- c) eine anerkannte Schädigung nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, bzw. dem Opferfürsorgegesetz, BGBl. Nr. 183/1947;
-- d) eine anerkannte Schädigung nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972,
-- e) ein Unfall bzw. eine Krankheit nach § 76 Abs. 2 bis 4 des Strafvollzugsgesetzes, BGBl. Nr. 144/1969;
-- f) Schäden, für die nach Maßgabe des Impfschadengesetzes, BGBl. Nr. 371/1993, Entschädigung zu leisten ist;
-- g) Schädigungen, die von einer auf landesgesetzlichen Vorschriften beruhenden Unfallfürsorgeeinrichtung anerkannt sind.
-(2) Spätestens vom Beginn des dritten Jahres nach dem Eintritt des neuerlichen Versicherungsfalles nach diesem Bundesgesetz an ist die Rente nach dem Grad der durch alle Versicherungsfälle nach diesem Bundesgesetz verursachten Minderung der Erwerbsfähigkeit festzustellen. Bei einer verspäteten Feststellung der Gesamtrente sind die bis zur Wirksamkeit der Gesamtrentenbildung ausbezahlten Betriebsrenten als zurecht erbracht anzusehen. Die Gesamtrentenfeststellung setzt eine Änderung der Verhältnisse (§ 148h Abs. 1) nicht voraus und ist an die Grundlagen für die Berechnung der vorläufigen Rente nicht gebunden. Eine abgefundene Betriebsrente ist bei Bildung der Gesamtrente so zu berücksichtigen, daß die Gesamtrente um den Betrag gekürzt wird, der dem Grad der der abgefundenen Rente zugrundegelegten Minderung der Erwerbsfähigkeit entspricht.
-(3) Eine Gesamtrente gemäß Abs. 2 ist auch zu bilden, wenn neben einer Versehrtenrente für einen vor dem 1. Jänner 1999 eingetretenen Versicherungsfall, für den gemäß § 28 ASVG die Sozialversicherungsanstalt der Bauern leistungszuständig ist, ein Anspruch auf eine Betriebsrente besteht. Liegt die Leistungshöhe der in die Gesamtrente einzubeziehenden Versehrtenrente über der Leistungshöhe der nach den Regeln des Abs. 2 ermittelten Gesamtrente, gebührt die Gesamtrente in der Höhe der Versehrtenrente.
+§ 149l. (1) Wird ein Versehrter neuerlich durch einen Arbeitsunfall oder eine Berufskrankheit geschädigt und erreicht die Gesamtminderung der Erwerbsfähigkeit aus Versicherungsfällen nach diesem Bundesgesetz mindestens 20% (bei einer Berufskrankheit im Sinne des § 148e Abs. 2 50%), so ist spätestens vom Beginn des dritten Jahres nach dem Eintritt des letzten Versicherungsfalles an die Gesamtrente festzustellen. Bei einer verspäteten Feststellung der Gesamtrente sind die bis zur Wirksamkeit der Gesamtrentenbildung ausbezahlten Betriebsrenten als zu Recht erbracht anzusehen. Liegt die Leistungshöhe der in die Gesamtrente einzubeziehenden Betriebsrente über der Leistungshöhe der Gesamtrente, so gebührt die Gesamtrente in der Höhe dieser Betriebsrente. Eine abgefundene Betriebsrente ist bei Bildung der Gesamtrente so zu berücksichtigen, dass die Gesamtrente um den Betrag gekürzt wird, der dem Grad der der abgefundenen Rente zu Grunde gelegten Minderung der Erwerbsfähigkeit entspricht.
+(2) Eine Gesamtrente gemäß Abs. 1 ist auch zu bilden, wenn neben einer Betriebsrente ein Anspruch auf eine Versehrtenrente besteht, für die gemäß § 28 ASVG die Sozialversicherungsanstalt der Bauern leistungszuständig ist. Abs. 1 vorletzter Satz ist entsprechend anzuwenden.
+(3) Wird das rentenbegründende Gesamtausmaß der Minderung der Erwerbsfähigkeit für die erstmalige Feststellung einer Dauerrente oder einer Gesamtrente zwar nicht aus Versicherungsfällen nach diesem Bundesgesetz, aber unter Berücksichtigung
+- a) eines Arbeitsunfalles oder einer Berufskrankheit nach den §§ 175 bis 177 ASVG oder
+- b) eines Dienstunfalles oder einer Berufskrankheit nach den §§ 90 bis 93 B-KUVG oder
+- c) einer anerkannten Schädigung nach dem KOVG 1957 oder nach dem HVG oder nach dem Opferfürsorgegesetz oder
+- d) einer anerkannten Schädigung nach dem Verbrechensopfergesetz oder
+- e) eines Unfalles oder einer Krankheit nach § 76 Abs. 2 bis 4 des Strafvollzugsgesetzes oder
+- f) von Schäden, für die nach Maßgabe des Impfschadengesetzes Entschädigung zu leisten ist, oder
+- g) von Schädigungen, die von einer auf landesgesetzlichen Vorschriften beruhenden Unfallfürsorgeeinrichtung anerkannt sind,
+erreicht, sind solche Versicherungsfälle nach diesem Bundesgesetz auf Antrag ab dem Zeitpunkt, zu dem eine Dauerrente (Gesamtrente) spätestens festzustellen gewesen wäre, gesondert zu entschädigen.
+(4) Bis zur Feststellung einer Gesamtrente nach Abs. 1 ist der letzte Versicherungsfall gesondert zu entschädigen, wenn und solange er eine Minderung der Erwerbsfähigkeit im rentenbegründenden Ausmaß (§ 149d Abs. 1 und 2) verursacht hat. Hat der neuerliche Versicherungsfall für sich allein keine Minderung der Erwerbsfähigkeit im rentenbegründenden Ausmaß verursacht, so ist dieser Versicherungsfall rückwirkend unter Bedachtnahme auf § 149d Abs. 3 zu entschädigen, wenn er zum Zeitpunkt der Feststellung der Gesamtrente zu einer Erhöhung der Gesamtminderung der Erwerbsfähigkeit um mindestens 5% geführt hat. Dies gilt jeweils auch, wenn nur ein Versicherungsfall (Arbeitsunfall oder Berufskrankheit) vorliegt und diesem eine anerkannte Schädigung nach einer der im Abs. 3 angeführten gesetzlichen Vorschriften vorangegangen ist.
 
 ## § 149m
 <!-- {"label":"§ 149m","id":"NOR40006239","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -3098,12 +3112,12 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 § 180. Für die Verjährung der Ersatzansprüche nach diesem Bundesgesetz gelten die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40006283","since":"1998-07-01","amended_by":"BGBl. I Nr. 176/1999"} -->
+<!-- {"label":"§ 181","id":"NOR40022616","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **ABSCHNITT IV**
 **Beziehungen zu den Vertragspartnern**
-§ 181. Hinsichtlich der Beziehungen des Versicherungsträgers zu den Ärzten, Dentisten, Hebammen, Apothekern, freiberuflich tätigen klinischen Psychologen bzw. freiberuflich tätigen Psychotherapeuten, Krankenanstalten und anderen Vertragspartnern gelten die Bestimmungen des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
-- 1. für die Beziehungen des Versicherungsträgers zu den freiberuflich tätigen Ärzten ein zwischen dem Hauptverband der österreichischen Sozialversicherungsträger namens einer Gebietskrankenkasse (§ 26 Abs. 1 Z 1 ASVG) und der örtlich zuständigen Ärztekammer abgeschlossener Gesamtvertrag bindend ist und der Versicherungsträger kraft Gesetzes zur Vertragspartei wird;
+§ 181. Hinsichtlich der Beziehungen des Versicherungsträgers zu den Ärzten, Dentisten, Hebammen, Apothekern, freiberuflich tätigen klinischen Psychologen bzw. freiberuflich tätigen Psychotherapeuten, Gruppenpraxen, Krankenanstalten und anderen Vertragspartnern gelten die Bestimmungen des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
+- 1. für die Beziehungen des Versicherungsträgers zu den freiberuflich tätigen Ärzten und zu den Gruppenpraxen ein zwischen dem Hauptverband der österreichischen Sozialversicherungsträger namens einer Gebietskrankenkasse (§ 26 Abs. 1 Z 1 ASVG) und der örtlich zuständigen Ärztekammer jeweils abgeschlossener Gesamtvertrag bindend ist und der Versicherungsträger kraft Gesetzes zur Vertragspartei wird;
 - 2. für die Beziehungen des Versicherungsträgers zu den freiberuflich tätigen Dentisten ein zwischen dem Hauptverband der österreichischen Sozialversicherungsträger namens der Gebietskrankenkassen (§ 26 Abs. 1 Z 1 ASVG) und der Österreichischen Dentistenkammer abgeschlossener Gesamtvertrag bindend ist und der Versicherungsträger kraft Gesetzes zur Vertragspartei wird;
 - 3. § 343 Abs. 1 zweiter Satz des Allgemeinen Sozialversicherungsgesetzes für die im § 85 Abs. 1 Z 1 bis 3 des Bauern-Sozialversicherungsgesetzes den Ärzten Gleichgestellten nicht anzuwenden ist;
 - 4. die Bestimmungen des § 343a des Allgemeinen Sozialversicherungsgesetzes entsprechend auch auf die Durchführung der Untersuchungen bzw. Maßnahmen gemäß den §§ 81, 82 und 82a anzuwenden sind;
@@ -3285,7 +3299,7 @@ soweit nicht die Besorgung darauf Bezug nehmender bestimmter laufender Angelegen
 (6) Beschließt die Generalversammlung ungeachtet eines Antrages der Kontrollversammlung auf Verfolgung von Ansprüchen gegen Mitglieder des Vorstandes von einer Verfolgung abzusehen, so hat die Kontrollversammlung hievon die Aufsichtsbehörde in Kenntnis zu setzen. Diese kann in einem solchen Fall auf Antrag der Kontrollversammlung deren Vorsitzenden beauftragen, die Verfolgung namens des Versicherungsträgers einzuleiten.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40006300","since":"1994-01-01","amended_by":"BGBl. Nr. 22/1994"} -->
+<!-- {"label":"§ 198","id":"NOR40022618","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **Zustimmung der Kontrollversammlung**
 § 198. (1) In folgenden Angelegenheiten bedürfen Beschlüsse des Vorstandes zu ihrer Wirksamkeit der Zustimmung der Kontrollversammlung:
@@ -3295,7 +3309,8 @@ soweit nicht die Besorgung darauf Bezug nehmender bestimmter laufender Angelegen
 - 4. die Beschlußfassung über die Bestellung, Kündigung und Entlassung des leitenden Angestellten und des leitenden Arztes sowie deren ständigen Stellvertreter;
 - 5. die Regelung der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten und die Erstellung von Dienstpostenplänen;
 - 6. der Abschluß von Verträgen mit den im Dritten Teil dieses Bundesgesetzes bezeichneten und sonstigen Vertragspartnern, wenn diese Verträge eine wesentliche dauernde Belastung des Versicherungsträgers herbeiführen;
-- 7. die Erlassung von Richtlinien gemäß § 42 Abs. 4 über die Verwendung der Mittel des Unterstützungsfonds.
+- 7. die Erlassung von Richtlinien gemäß § 42 Abs. 4 über die Verwendung der Mittel des Unterstützungsfonds;
+- 8. die Beschlussfassung über die Errichtung (Gründung) von oder die Beteiligung an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung und die Beschlussfassung über die Beteiligung von natürlichen oder juristischen Personen an Vereinen, Fonds und Gesellschaften mit beschränkter Haftung, die vom Versicherungsträger errichtet (gegründet) wurden, nach § 41 Abs. 2.
 (2) Stimmt die Kontrollversammlung in den in Abs. 1 bezeichneten Angelegenheiten dem Beschluß des Vorstandes nicht zu, so hat eine außerordentliche Generalversammlung hierüber zu beschließen und diesen Beschluß der Kontrollversammlung zu seiner Wirksamkeit zur Zustimmung vorzulegen. Die außerordentliche Generalversammlung ist innerhalb einer angemessenen Frist vom Obmann einzuberufen.
 (3) Stimmt die Kontrollversammlung auch dem Beschluß der außerordentlichen Generalversammlung gemäß Abs. 2 nicht zu, so hat sie den Obmann unverzüglich in Kenntnis zu setzen und die Angelegenheit dem Bundesminister für Arbeit und Soziales zur Entscheidung vorzulegen. Dieser hat diesen Beschluß der außerordentlichen Generalversammlung entweder zu bestätigen oder aufzuheben. Ein bestätigter Beschluß der außerordentlichen Generalversammlung ist zu vollziehen.
 
@@ -3425,10 +3440,10 @@ soweit nicht die Besorgung darauf Bezug nehmender bestimmter laufender Angelegen
 (2) Beschlüsse der Verwaltungskörper über von den Vorschriften des Abs. 1 abweichende Vermögensanlagen bedürfen zu ihrer Wirksamkeit der Genehmigung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Gegenstand solcher Beschlüsse können sowohl konkrete Vermögensanlagen in einem einzelnen Fall als auch durch gemeinsame Gruppenmerkmale gekennzeichnete und voraussichtlich vorzunehmende Vermögensanlagen sein; letzterenfalls sind die wesentlichen Gruppenmerkmale (zB die Art und die sonstigen näheren Umstände der beabsichtigten Vermögensanlagen, insbesondere auch der vorzusehende Mindestertrag) im Beschlußwortlaut festzulegen.
 
 ## § 206a
-<!-- {"label":"§ 206a","id":"NOR40006314","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
+<!-- {"label":"§ 206a","id":"NOR40022620","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **Genehmigung der Beteiligung an fremden Einrichtungen**
-§ 206a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß § 13 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
+§ 206a. Beschlüsse der Verwaltungskörper über eine Beteiligung an fremden Einrichtungen gemäß § 13 Abs. 2 bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Das Gleiche gilt für Beschlüsse der Verwaltungskörper über Finanzierungs- und Betreibermodelle im Sinne des § 41 Abs. 2.
 
 ## § 207
 <!-- {"label":"§ 207","id":"NOR40006315","since":"1998-08-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -4237,11 +4252,11 @@ der gemäß § 130 ohne den besonderen Steigerungsbetrag (§ 132) ermittelten Pe
 (19) § 147 ist für die zusätzliche Ausgleichszulage nicht anzuwenden. Der Aufwand ist vom Bund zu tragen.
 
 ## § 263
-<!-- {"label":"§ 263","id":"NOR40006378","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
+<!-- {"label":"§ 263","id":"NOR40022630","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **Schlußbestimmungen zu Art. 10, Abschnitt II des Arbeits- und SozialrechtsÄnderungsgesetzes 1997, BGBl. I Nr. 139 (Abschnitt II der 21. Novelle)**
 § 263. (1) § 2a Abs. 1 und 2, § 2b samt Überschrift, § 5 Abs. 2 und die §§ 23 Abs. 6, 23 Abs. 10 lit. d, 33b samt Überschrift, 33c, 71 Abs. 7 Z 1 bis 6, 81 Abs. 1 und 97 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 2000 in Kraft.
-(1a) § 80a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 2002 in Kraft.
+(1a) § 80a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 2003 in Kraft.
 (2) Die §§ 2a Abs. 3 und 98 Abs. 8 treten mit Ablauf des 31. Dezember 1999 außer Kraft.
 (3) Personen, deren Beitragsgrundlage ab dem Inkrafttreten des § 2a Abs. 1 und 2 in der Fassung der Z 1 bis 2 des Bundesgesetzes BGBl. I Nr. 139/1997, gemäß § 23 Abs. 6 in der Fassung der Z 6 des Bundesgesetzes BGBl. I Nr. 139/1997 festgestellt wird und die am 31. Dezember 1999 nach § 2a in der zu diesem Zeitpunkt in Geltung gestandenen Fassung pflichtversichert waren, können bis 31. Dezember 2002 bei der Sozialversicherungsanstalt der Bauern beantragen, daß ihre jeweilige Beitragsgrundlage mit dem gesamten Versicherungswert des land(forst)wirtschaftlichen Betriebes festgestellt wird. Diese Erhöhung der Beitragsgrundlage auf den gesamten Versicherungswert ist bis zur erstmaligen Anwendung des § 23 Abs. 6 in der Fassung der Z 6 des Bundesgesetzes BGBl. I Nr. 139/1997 rückwirkend zu beantragen. Ein solcher Antrag kann nicht widerrufen werden und wirkt bis zum Stichtag der erstmaligen Zuerkennung einer Leistung aus der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz, solange der land(forst)wirtschaftliche Betrieb zum 31. Dezember 1999 auf gemeinsame Rechnung und Gefahr geführt wird und einer der Ehegatten nach § 2a Abs. 1 und 2 pflichtversichert ist.
 (4) Bezieher einer Pension (Übergangspension) nach diesem Bundesgesetz, die am 31. Dezember 1999 gemäß § 5 Abs. 2 Z 2 oder 3 von der Krankenversicherung nach diesem Bundesgesetz ausgenommen sind, bleiben ausgenommen, solange jener Sachverhalt unverändert bleibt, der für die Ausnahme von der Krankenversicherung am 31. Dezember 1999 maßgeblich war.
@@ -4325,7 +4340,7 @@ gebührt zu der für Jänner 1999 auszuzahlenden Pension eine zusätzliche Ausgl
 (3) § 44 Abs. 1 und 2 in der am 30. September 1999 geltenden Fassung ist dann weiterhin auf zivilgerichtliche Verfahren oder auf Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes) anzuwenden, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift oder der Exekutionsantrag vor dem 1. Oktober 1999 bei Gericht angebracht wurde.
 
 ## § 270
-<!-- {"label":"§ 270","id":"NOR40022695","since":"1999-08-20","amended_by":"BGBl. I Nr. 101/2001"} -->
+<!-- {"label":"§ 270","id":"NOR40022696","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 176/1999**
 § 270. (1) Es treten in Kraft:
