@@ -109,6 +109,16 @@ zu Heilzwecken nach ärztlicher Anordnung unter Anleitung und Aufsicht eines Arz
 - 3. anderer als der gesetzlich zugelassenen Berufsbezeichnungen
 ist verboten.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR40037417","since":"2003-04-01"} -->
+
+**Meldepflicht**
+§ 7. Ergibt sich für den medizinischen Masseur in Ausübung seines Berufs der Verdacht, dass
+- 1. durch eine gerichtlich strafbare Handlung der Tod oder eine schwere Körperverletzung herbeigeführt wurde,
+- 2. eine volljährige Person, die ihre Interessen nicht selbst wahrzunehmen vermag, misshandelt, gequält, vernachlässigt oder exuell missbraucht worden ist,
+- 3. ein Minderjähriger misshandelt, gequält, vernachlässigt oder sexuell missbraucht worden ist,
+so hat der medizinische Masseur unverzüglich Meldung an den Dienstgeber zu erstatten.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40037418","since":"2003-04-01"} -->
 
@@ -362,6 +372,19 @@ erfolgreich absolviert wurden, sind auf die Prüfungen und Praktika einer Ausbil
 sind berechtigt, eine verkürzte Ausbildung zum medizinischen Masseur zu absolvieren.
 (2) Die Ausbildung besteht aus einer praktischen Ausbildung im Rahmen der Ausbildung zum medizinischen Masseur im Gesamtumfang von 875 Stunden.
 (3) Personen, die die praktische Ausbildung gemäß Abs. 2 mit Erfolg abgelegt haben, ist durch den fachspezifischen und organisatorischen Leiter der Ausbildung ein Zeugnis, in dem der Erfolg sowie die Berufsbezeichnung “medizinischer Masseur”/”medizinische Masseurin” anzuführen sind, auszustellen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40037437","since":"2003-04-01"} -->
+
+**Verkürzte Ausbildung für diplomierte medizinisch-technische Fachkräfte**
+§ 27. (1) Diplomierte medizinisch-technische Fachkräfte sind berechtigt, eine verkürzte Ausbildung zum medizinischen Masseur zu absolvieren.
+(2) Die Ausbildung besteht
+- 1. aus einer theoretischen Ausbildung einschließlich praktischer Übungen im Rahmen der Ausbildung zum medizinischen Masseur, insbesondere in den Fächern “Massagetechniken zu Heilzwecken” und “Pathologie” im Gesamtumfang von 370 Stunden, wobei praktische Übungen ohne Patientenkontakt im Ausmaß von 75 Stunden durchzuführen sind, und
+- 2. aus einer praktischen Ausbildung im Rahmen der Ausbildung zum medizinischen Masseur in der Dauer von 430 Stunden
+unter Berücksichtigung der im Rahmen der Ausbildung im medizinischtechnischen Fachdienst erworbenen Kenntnisse und Fertigkeiten.
+(3) Eine durch die medizinisch-technische Fachkraft abgeleistete praktische Tätigkeit im Bereich der physikalischen Medizin kann auf die praktische Ausbildung durch den fachspezifischen und organisatorischen Leiter der Ausbildung im Umfang ihrer Gleichwertigkeit angerechnet werden.
+(4) Nach erfolgreicher Absolvierung der verkürzten Ausbildung ist die kommissionelle Prüfung zum medizinischen Masseur (§ 24) zu absolvieren.
+(5) Personen, die die kommissionelle Prüfung mit Erfolg abgelegt haben, ist ein Prüfungszeugnis, in dem der Prüfungserfolg sowie die Berufsbezeichnung “medizinischer Masseur”/”medizinische Masseurin” anzuführen sind, auszustellen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40037438","since":"2003-04-01"} -->
@@ -1080,6 +1103,18 @@ beantragt werden. Die Bewilligung ist durch den Landeshauptmann zu erteilen, wen
 - 3. einer oder mehreren in § 1 Abs. 2, § 2, § 3, § 4, § 6 Abs. 3, § 31 Abs. 4, § 32, § 33, § 34, § 35 Abs. 1, § 44, § 46 Abs. 4, 5 oder 6 oder § 61 Abs. 4
 enthaltenen Anordnungen oder Verboten zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 5 000 Euro zu bestrafen. Der Versuch ist strafbar.
 (2) Wer den Anordnungen zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 5 000 Euro zu bestrafen. Der Versuch ist strafbar.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR40037489","since":"2003-04-01"} -->
+
+**2. Abschnitt**
+**Gewerberechtliche Bestimmungen**
+**Gewerberechtliche Berechtigung**
+§ 79. (1) Personen, die einen Qualifikationsnachweis
+- 1. im physiotherapeutischen Dienst oder
+- 2. als Heilmasseur
+erworben haben, erbringen nach Ablegung der Unternehmerprüfung gemäß § 23 GewO 1994 den Befähigungsnachweis für das reglementierte Gewerbe der Massage (§ 94 Z 48 GewO 1994).
+(2) Unbeschadet § 23 Abs. 2 GewO 1994 entfällt für Personen gemäß Abs. 1 bei Nachweis einer ununterbrochenen dreijährigen freiberuflichen Tätigkeit als diplomierter Physiotherapeut oder als Heilmasseur die Unternehmerprüfung.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40037490","since":"2003-04-01"} -->
