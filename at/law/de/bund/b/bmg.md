@@ -13,7 +13,7 @@ language_status: "official"
 # Bundesministeriengesetz 1986
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12015849","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 1","id":"NOR12016107","since":"1997-02-15","amended_by":"BGBl. I Nr. 21/1997"} -->
 
 Abschnitt I
 Zahl der Bundesministerien
@@ -21,16 +21,15 @@ Zahl der Bundesministerien
 - 1. das Bundeskanzleramt,
 - 2. das Bundesministerium für auswärtige Angelegenheiten,
 - 3. das Bundesministerium für wirtschaftliche Angelegenheiten,
-- 4. das Bundesministerium für Arbeit und Soziales,
+- 4. das Bundesministerium für Arbeit, Gesundheit und Soziales,
 - 5. das Bundesministerium für Finanzen,
-- 6. das Bundesministerium für Gesundheit und Konsumentenschutz,
-- 7. das Bundesministerium für Inneres,
-- 8. das Bundesministerium für Justiz,
-- 9. das Bundesministerium für Landesverteidigung,
-- 10. das Bundesministerium für Land- und Forstwirtschaft,
-- 11. das Bundesministerium für Umwelt, Jugend und Familie,
-- 12. das Bundesministerium für Unterricht und kulturelle Angelegenheiten,
-- 13. das Bundesministerium für Wissenschaft, Verkehr und Kunst.
+- 6. das Bundesministerium für Inneres,
+- 7. das Bundesministerium für Justiz,
+- 8. das Bundesministerium für Landesverteidigung,
+- 9. das Bundesministerium für Land- und Forstwirtschaft,
+- 10. das Bundesministerium für Umwelt, Jugend und Familie,
+- 11. das Bundesministerium für Unterricht und kulturelle Angelegenheiten und
+- 12. das Bundesministerium für Wissenschaft und Verkehr.
 (2) Soweit der Bundespräsident mit Entschließung gemäß Art. 77 Abs. 3 B-VG die sachliche Leitung bestimmter, zum Wirkungsbereich des Bundeskanzleramtes gehörender Angelegenheiten einem eigenen Bundesminister überträgt, führt dieser einen auf die ihm übertragenen Angelegenheiten hinweisenden Titel.
 
 ## § 2
@@ -80,7 +79,7 @@ Zahl der Bundesministerien
 (BGBl. Nr. 617/1983, Art. I Z 2)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12011928","since":"1987-04-01","amended_by":"BGBl. Nr. 78/1987"} -->
+<!-- {"label":"§ 7","id":"NOR12160095","since":"1997-02-15","amended_by":"BGBl. I Nr. 21/1997"} -->
 
 Abschnitt III
 Einrichtung der Bundesministerien
@@ -93,7 +92,7 @@ Einrichtung der Bundesministerien
 (6) Die Abs. 1 und 2 stehen der Einrichtung von Behördenbibliotheken und Registraturen, von Buchhaltungen sowie von Ein- und Abgangs-, Kanzlei-, Schreib- und sonstigen Hilfsstellen für den Bereich mehrerer Bundesministerien nicht entgegen. In diesem Fall haben die mit der Leitung dieser Bundesministerien betrauten Bundesminister, unbeschadet der Zuständigkeit jedes dieser Bundesministerien zur Ausübung der Fachaufsicht (Z 8 des Teiles 1 der Anlage), für die Angelegenheiten ihres Wirkungsbereiches durch Verordnung zu bestimmen, welches dieser Bundesministerien die in den Z 3 bis 7 und 9 bis 13 sowie in Z 16 des Teiles 1 der Anlage genannten Geschäfte hinsichtlich dieser Einrichtungen oder Stellen wahrnimmt.
 (7) Auf die Einrichtung der Buchhaltungen der Bundesministerien sind das Bundeshaushaltsgesetz, BGBl. Nr. 213/1986, und die auf Grund dessen erlassenen Verordnungen anzuwenden.
 (8) Die Zahl der Sektionen und Abteilungen sowie allenfalls die Einrichtung von Gruppen, Referaten und von Einrichtungen gemäß den Abs. 3 bis 6 und die Aufteilung der Geschäfte auf sie ist in der Geschäftseinteilung jedes Bundesministeriums festzusetzen. Die Geschäftseinteilung ist vom Bundesminister für das von ihm geleitete Bundesministerium zu erlassen und zur öffentlichen Einsicht aufzulegen, wobei die Zuteilung der Bediensteten zu den Sektionen, Gruppen, Abteilungen und Referaten mindestens einmal jährlich auszuweisen ist.
-(9) Der Bundesminister für Inneres kann für die in seinem Bereich bestehende Generaldirektion für die öffentliche Sicherheit (§ 15 Abs. 1 des Behörden-Überleitungsgesetzes, StGBl. Nr. 94/1945) insoweit Ausnahmen von den Abs. 1 bis 4 verfügen, als dies zur wirkungsvollen Erfüllung der Aufgaben der Generaldirektion für die öffentliche Sicherheit auf dem Gebiet der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit notwendig ist.
+(9) Der Bundesminister für Inneres kann für die in seinem Bereich bestehende Generaldirektion für die öffentliche Sicherheit (§ 6 Abs. 1 des Sicherheitspolizeigesetzes, BGBl. Nr. 566/1991) insoweit Ausnahmen von den Abs. 1 bis 4 verfügen, als dies zur wirkungsvollen Erfüllung der Aufgaben der Generaldirektion für die öffentliche Sicherheit auf dem Gebiet der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit notwendig ist.
 (10) Der Bundesminister für Landesverteidigung kann für den Bereich seines Bundesministeriums insoweit Ausnahmen von den Abs. 1 bis 4 verfügen, als dies zur wirkungsvollen Erfüllung der dem Bundesheer obliegenden Aufgaben notwendig ist.
 (11) Der Bundesminister für Auswärtige Angelegenheiten kann mit der zusammenfassenden Behandlung aller zum Wirkungsbereich des Bundesministeriums für Auswärtige Angelegenheiten gehörenden Geschäfte einen Generalsekretär für Auswärtige Angelegenheiten betrauen.
 (12) Auf Grund der Geschäftseinteilung kann niemand ein Recht geltend machen.
@@ -190,7 +189,7 @@ Schlußbestimmungen
 § 16a. Wenn auf Grund von Änderungen dieses Bundesgesetzes Änderungen im Wirkungsbereich der Bundesministerien vorgesehen sind, so gelten Zuständigkeitsvorschriften in besonderen Bundesgesetzen als entsprechend geändert.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12014335","since":"1993-01-01","amended_by":"BGBl. Nr. 25/1993"} -->
+<!-- {"label":"§ 17","id":"NOR12016108","since":"1997-02-15","amended_by":"BGBl. I Nr. 21/1997"} -->
 
 § 17. (1) (Entfällt; Abschnitt A Art. III der Kundmachung)
 (2) Mit Ablauf des 31. Dezember 1973 treten alle die Zahl, den allgemeinen Wirkungsbereich und die Einrichtung der Bundesministerien regelnden bundesgesetzlichen und als Bundesgesetze geltenden Rechtsvorschriften sowie die in Durchführung dazu erlassenen Bestimmungen außer Kraft; insbesondere verlieren die nachstehenden Rechtsvorschriften, soweit sie noch in Kraft stehen, ihre Wirksamkeit:
@@ -246,7 +245,7 @@ Schlußbestimmungen
 - 50. §§ 1 bis 5, § 6 Abs. 1 erster Satz sowie Abs. 2 und 3, §§ 7 bis 15 und §§ 18 bis 28 des Bundesgesetzes vom 25. Mai 1966, BGBl. Nr. 70, über die Errichtung eines Bundesministeriums für Bauten und Technik und über die Neuordnung des Wirkungsbereiches einiger Bundesministerien.
 - 51. §§ 1, 2 und 3, § 4 Z 1 und Z 2 lit. a, b und d, §§ 5, 6 und 7 sowie § 8 Abs. 1 lit. a des Bundesgesetzes vom 9. Juli 1970, BGBl. Nr. 205, über die Errichtung eines Bundesministeriums für Wissenschaft und Forschung und über die Neuordnung des Wirkungsbereiches einiger Bundesministerien sowie § 11 dieses Bundesgesetzes, soweit er sich auf die genannten Paragraphen bezieht.
 - 52. Artikel 1 §§ 1 bis 3 des Bundesgesetzes vom 21. Jänner 1972, BGBl. Nr. 25, über die Errichtung eines Bundesministeriums für Gesundheit und Umweltschutz.
-(3) Das Bundesgesetz über den Wirtschaftskörper ,Österreichische Bundesforste, BGBl. Nr. 610/1977, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 367/1981, und § 58 Abs. 8 des Patentgesetzes 1970, BGBl. Nr. 259, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 418/1992, werden nicht berührt.
+(3) § 58 Abs. 8 des Patentgesetzes 1970, BGBl. Nr. 259, bleibt unberührt.
 (4) § 52 Abs. 2 des Behörden-Überleitungsgesetzes, StGBl. Nr. 94/1945, gilt mit der Maßgabe, daß auf dem Gebiet des Fernmeldewesens die Erteilung der Betriebsgenehmigungen, die Überwachung der Zulassungen und der verbindlichen Spezifikationen, die Zuteilung der Frequenzen und die Überwachung der Nutzungsbedingungen von einer von der Generaldirektion für die Post- und Telegraphenverwaltung unabhängigen Sektion des Bundesministeriums für öffentliche Wirtschaft und Verkehr wahrgenommen wird.
 
 ## § 17a
@@ -257,7 +256,7 @@ Schlußbestimmungen
 (2) § 9 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 tritt mit 1. Jänner 1995 in Kraft.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR12015850","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 17b","id":"NOR12016109","since":"1997-02-15","amended_by":"BGBl. I Nr. 21/1997"} -->
 
 § 17b. (1) § 1 Abs. 1, §§ 16 und 16a, § 17b Abs. 3 sowie im Teil 2 der Anlage zu § 2 der sechste und siebente Tatbestand in Z 1 und die Z 13 im Abschnitt A, die Anfügung der Tatbestände im Abschnitt B, die Z 9, die Ersetzung eines Begriffes in Z 17 und die Z 25 im Abschnitt C, die Überschrift, der Entfall der Z 6 und die Neubezeichnung der bisherigen Z 7 im Abschnitt F, Abschnitt H, die Neubezeichnungen der bisherigen Abschnitte H bis J, die Neubezeichnung des bisherigen Abschnittes K einschließlich der Überschrift und der Entfall der Z 3 bis 7 und Z 9 bis 12, die Neubezeichnung des bisherigen Abschnittes L einschließlich der Überschrift und der Z 2 dieses Abschnittes, die Neubezeichnung des bisherigen Abschnittes M, die Z 10 sowie die Neubezeichnung des bisherigen Abschnittes N einschließlich der Überschrift, der Anfügung in Z 2 und Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 (2) Bescheide und Dienstgebererklärungen auf Grund des § 16 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 können bereits ab seiner Kundmachung erlassen oder abgegeben werden, sie dürfen jedoch frühestens mit 1. Jänner 1995 in Kraft gesetzt werden.
@@ -271,6 +270,9 @@ In der Zeit bis zum Ablauf des 31. Dezember 1997 kann auch die erstmalige Betrau
 (6) Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 820/1995 tritt mit 1. Jänner 1996 in Kraft.
 (7) § 1 Abs. 1, § 17b Abs. 8, ferner im Teil 2 der Anlage zu § 2 die Ersetzungen in Abschnitt A Z 10, Abschnitt C Z 1, 25 und 28 sowie in Abschnitt D Z 3, die Anfügung in Abschnitt E Z 6, Abschnitt F, der Entfall des Abschnittes H, die drei letzten Tatbestände in Abschnitt J, Abschnitt L, Abschnitt N sowie der Entfall des Abschnittes O in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten am 1. Mai 1996 in Kraft.
 (8) Der Bundesminister für Wissenschaft, Verkehr und Kunst hat mit Bescheid festzustellen, welche Beamten des bisherigen Bundesministeriums für öffentliche Wirtschaft und Verkehr ausschließlich oder überwiegend Aufgaben besorgen, welche ab 1. Mai 1996 in den Wirkungsbereich eines anderen Bundesministeriums fallen. Für vertraglich Bedienstete gilt dies mit der Maßgabe, daß an die Stelle des Bescheides eine Dienstgebererklärung tritt.
+(9) § 1 Abs. 1, § 7 Abs. 9, § 17 Abs. 3, Abs. 10 und 11 dieses Paragraphen sowie Abschnitt A Z 5, 6, 10 und 15 bis 21, Abschnitt C Z 1, 25 und 28, die Überschrift des Abschnittes D, Abschnitt D Z 3, 7 und 8, Abschnitt E Z 9, 9a und 9b, die Bezeichnungen der bisherigen Abschnitte G bis N (der neu bezeichneten Abschnitte F bis M), der bisherige Abschnitt L Z 1 (der neubezeichnete Abschnitt K Z 1), der bisherige Abschnitt G Z 12 und 13 (der neubezeichnete Abschnitt F Z 12 und 13), der bisherige Abschnitt M Z 2 (der neubezeichnete Abschnitt L Z 2) und die Überschrift des bisherigen Abschnittes N (des neubezeichneten Abschnittes M) des Teiles 2 der Anlage zu § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/1997 treten mit 15. Februar 1997 in Kraft. Zugleich treten Abschnitt F und der bisherige Abschnitt N Z 16 in der zu diesem Zeitpunkt geltenden Fassung außer Kraft.
+(10) Der Bundesminister für Arbeit, Gesundheit und Soziales hat mit Bescheid festzustellen, welche Beamten des bisherigen Bundesministeriums für Gesundheit und Konsumentenschutz Aufgaben besorgen, die ab 15. Februar 1997 in den Wirkungsbereich des Bundesministeriums für Arbeit, Gesundheit und Soziales fallen, und welche Beamten Aufgaben besorgen, die ab diesem Zeitpunkt in den Wirkungsbereich des Bundeskanzleramtes fallen. Für vertraglich Bedienstete gilt dies mit der Maßgabe, daß an die Stelle des Bescheides eine Dienstgebererklärung tritt.
+(11) Die beim Bundesministerium für Gesundheit und Konsumentenschutz eingerichteten Personalvertretungsorgane gelten bis zum Ablauf ihrer Funktionsdauer als beim Bundeskanzleramt eingerichtete Personalvertretungsorgane. Ihr Wirkungsbereich erstreckt sich auf die Bediensteten im Planstellenbereich des Bundeskanzleramtes oder des Bundesministeriums für Arbeit, Gesundheit und Soziales, die Aufgaben besorgen, die bis zum Ablauf des 14. Februar 1997 in den Wirkungsbereich des Bundesministeriums für Gesundheit und Konsumentenschutz gefallen sind.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12011688","since":"1986-02-21"} -->
@@ -384,7 +386,7 @@ TEIL 1
 - 17. Legalisierung (Überbeglaubigung) von Urkunden, deren Ausstellung in den Ressortbereich fällt.
 
 ## Anl. 2a
-<!-- {"label":"Anl. 2a","id":"NOR12015851","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Anl. 2a","id":"NOR12016110","since":"1997-02-15","amended_by":"BGBl. I Nr. 21/1997"} -->
 
 Anlage zu § 2
 -------------
@@ -411,28 +413,44 @@ Angelegenheiten staatlicher Hoheitszeichen, soweit sie nicht in die Zuständigke
 Angelegenheiten der Landesverfassungen.
 Allgemeine Angelegenheiten der Landesgesetzgebung.
 - 4. Personelle Angelegenheiten der obersten Organe der Vollziehung mit Ausnahme des Bundespräsidenten.
-- 5. Allgemeine Angelegenheiten der staatlichen Verwaltung.
+- 5. Allgemeine Angelegenheiten der staatlichen Verwaltung, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Finanzen fallen.
 Dazu gehören insbesondere auch:
-Allgemeine Angelegenheiten der Rechtsordnung, der Legistik und der Gesetzessprache einschließlich der Wahrung der Einheitlichkeit der die Rechtsetzung des Bundes vorbereitenden Tätigkeit der Bundesministerien.
-Allgemeine Angelegenheiten der Organisation und des Verfahrens der Verwaltungsbehörden, Ämter und sonstigen Einrichtungen, die Aufgaben der staatlichen Verwaltung besorgen. Allgemeine Angelegenheiten der Sicherung einer bürgernahen, wirtschaftlichen, sparsamen und zweckmäßigen Verwaltungsorganisation.
-Allgemeine Angelegenheiten des Verwaltungsrechts einschließlich des Verwaltungsstrafrechts und des Verwaltungsvollstreckungsrechts.
-Allgemeine Angelegenheiten der Verwaltungsreform. Allgemeine Angelegenheiten der Hilfsmittel der Verwaltung. Allgemeine Angelegenheiten des Formularwesens. Allgemeine Angelegenheiten der inneren Revision. Allgemeine Angelegenheiten der automationsunterstützten Datenverarbeitung einschließlich der Koordination ihrer Planung und ihres Einsatzes sowie der Beurteilung von Anwendungen der automationsunterstützten Datenverarbeitung unter Gesichtspunkten der Wirtschaftlichkeit, Zweckmäßigkeit und Sparsamkeit sowie der Verwaltungsreform und des Datenschutzes. Angelegenheiten eines Ausweichrechenzentrums des Bundes. Allgemeine Angelegenheiten der Registraturen, der Behördenbibliotheken und der Statistik.
+Allgemeine Angelegenheiten der Rechtsordnung, der Legistik und der Gesetzessprache einschließlich der Wahrung der Einheitlichkeit der die Rechtsetzung des Bundes vorbereitenden Tätigkeit der Bundesministerien; Angelegenheiten der Rechtsbereinigung.
+Allgemeine Angelegenheiten der Organisation und des Verfahrens der Verwaltungsbehörden, Ämter und sonstigen Einrichtungen, die Aufgaben der staatlichen Verwaltung besorgen. Allgemeine Angelegenheiten des Verwaltungsrechts einschließlich des Verwaltungsstrafrechts und des Verwaltungsvollstreckungsrechts.
+Allgemeine Angelegenheiten der automationsunterstützten Datenverarbeitung einschließlich der Koordination ihrer Planung und ihres Einsatzes sowie der Beurteilung von Anwendungen der automationsunterstützten Datenverarbeitung unter Gesichtspunkten der Wirtschaftlichkeit, Zweckmäßigkeit und Sparsamkeit sowie der Verwaltungsreform und des Datenschutzes.
+Angelegenheiten eines Ausweichrechenzentrums des Bundes. Allgemeine Angelegenheiten der Registraturen, der Behördenbibliotheken und der Statistik.
 Zusammenfassende Behandlung und Koordination in Angelegenheiten, die den Wirkungsbereich zweier oder mehrerer Bundesministerien berühren.
-- 6. Allgemeine Personalangelegenheiten von öffentlich Bediensteten, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Finanzen fallen.
-Dazu gehören insbesondere auch:
-Dienst- und Besoldungsrecht, Pensionsrecht, Dienstrechtsverfahren und dienstrechtliche Organisationsmaßnahmen, Stellenplan des Bundes. Allgemeine Angelegenheiten der Aus- und Weiterbildung von öffentlich Bediensteten.
-Allgemeine Angelegenheiten der Dienstprüfungen. Allgemeine Angelegenheiten der beruflichen Vertretung von öffentlich Bediensteten.
-Hinwirkung auf die einheitliche Gestaltung der Dienstverhältnisse der öffentlich Bediensteten des Bundes, der Länder und der Gemeinden.
-Allgemeine Angelegenheiten der Anwerbung von Bediensteten des Bundes.
+- 6. Angelegenheiten der Verwaltungsakademie des Bundes, der Personalvertretungs-Aufsichtskommission sowie der Disziplinaroberkommission und der Berufungskommission.
 - 7. Angelegenheiten österreichischer staatlicher Auszeichnungen und Titel, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für auswärtige Angelegenheiten fallen, sowie Angelegenheiten des innerstaatlichen Zeremoniells.
 - 8. Führung der Kanzleigeschäfte der Bundesregierung und sonstiger Kollegialorgane, in denen der Bundeskanzler den Vorsitz führt.
 - 9. Angelegenheiten der OECD und der in ihrem Rahmen errichteten Organisationen, Einrichtungen und Unternehmungen sowie des Verkehrs mit diesen, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 Dazu gehören insbesondere auch die Angelegenheiten der österreichischen Delegation bei der OECD in Paris.
-- 10. Angelegenheiten des Hörfunks und des Fernsehens, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft, Verkehr und Kunst fallen; sonstige Medienangelegenheiten mit Ausnahme des gerichtlichen Medienrechts.
+- 10. Angelegenheiten des Hörfunks und des Fernsehens, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft und Verkehr fallen; sonstige Medienangelegenheiten mit Ausnahme des gerichtlichen Medienrechts.
 - 11. Allgemeine Angelegenheiten der Information und Dokumentation sowie des Datenschutzes.
 - 12. Angelegenheiten der Archive.
 - 13. Angelegenheiten des Sports.
 - 14. Angelegenheiten der Gleichbehandlungskommission.
+- 15. Angelegenheiten der Konsumentenpolitik einschließlich des Konsumentenschutzes, soweit dieser nicht in den Wirkungsbereich des Bundesministeriums für Justiz fällt; Koordination der Konsumentenpolitik.
+Dazu gehören insbesondere auch:
+Beschwerden in Konsumentenangelegenheiten.
+Angelegenheiten des Konsumentenpolitischen Beirates. Angelegenheiten des Schutzes vor gefährlichen Produkten, soweit es sich nicht um gewerbe- oder wettbewerbsrechtliche Angelegenheiten handelt.
+- 16. Angelegenheiten der Nahrungsmittelkontrolle.
+Dazu gehören insbesondere auch:
+Angelegenheiten des Verkehrs mit Lebensmitteln, Verzehrprodukten, Zusatzstoffen, kosmetischen Mitteln und Gebrauchsgegenständen.
+Nahrungsmittelhygiene.
+Aus-, Fort- und Weiterbildung des Personals der öffentlichen
+Nahrungsmittelkontrolle.
+- 17. Angelegenheiten des Veterinärwesens mit Ausnahme der Angelegenheiten, die vom Bundesamt für Agrarbiologie zu besorgen sind.
+Dazu gehören insbesondere auch:
+Angelegenheiten des Verkehrs mit tierärztlichen Mitteln, Desinfektionsmitteln und Tierimpfstoffen; Preisregelungen auf diesem Gebiet.
+Angelegenheiten der Futtermittelhygiene und -kontrolle. Angelegenheiten der Schlachttier- und Fleischuntersuchung. Angelegenheiten der Tierkörperbeseitigung.
+Aus-, Fort- und Weiterbildung des Personals der öffentlichen Veterinärverwaltung.
+Angelegenheiten der Tierärzte und der sonstigen Veterinärpersonen einschließlich der Angelegenheiten ihrer beruflichen Vertretung.
+Aus-, Fort- und Weiterbildung der Tierärzte nach ihrer Graduierung und der sonstigen Veterinärpersonen.
+- 18. Angelegenheiten des Giftverkehrs.
+- 19. Allgemeine Angelegenheiten des Schutzes vor ionisierenden Strahlen.
+- 20. Allgemeine Angelegenheiten der Gentechnologie.
+- 21. Angelegenheiten der Kunst; Bundestheater.
 
 ## Anl. 2b
 <!-- {"label":"Anl. 2b","id":"NOR12015153","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
@@ -459,11 +477,11 @@ Verwaltung aller Bauten und Liegenschaften der dem Bundesministerium für auswä
 Angelegenheiten der Zusammenarbeit mit dem UNHCR und dem IKRK.
 
 ## Anl. 2c
-<!-- {"label":"Anl. 2c","id":"NOR12015852","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Anl. 2c","id":"NOR12016111","since":"1997-02-15","amended_by":"BGBl. I Nr. 21/1997"} -->
 
 **Anlage zu § 2**
 **C. BUNDESMINISTERIUM FÜR WIRTSCHAFTLICHE ANGELEGENHEITEN**
-- 1. Angelegenheiten des Gewerbes und der Industrie, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Wissenschaft, Verkehr und Kunst und des Bundesministeriums für Arbeit und Soziales fallen.
+- 1. Angelegenheiten des Gewerbes und der Industrie, soweit sie nicht in den Wirkungsbereich des Bundesministeriums für Wissenschaft und Verkehr und des Bundesministeriums für Arbeit, Gesundheit und Soziales fallen.
 Dazu gehören insbesondere auch:
 Angelegenheiten des Handels und der Verrichtung von
 Dienstleistungen.
@@ -474,8 +492,10 @@ Gewerbliche und industrielle Forschung.
 Angelegenheiten der betrieblichen Berufsausbildung und Berufsfortbildung.
 - 2. Angelegenheiten des Bergwesens.
 Dazu gehören insbesondere auch:
-Lenkungs- und Bewirtschaftungsmaßnahmen hinsichtlich Kohle, Erdöl und Erdgas.
-Angelegenheiten des Arbeitnehmerschutzes für Arbeitnehmer im Bergbau.
+Lenkungs- und Bewirtschaftungsmaßnahmen hinsichtlich Kohle,
+Erdöl und Erdgas.
+Angelegenheiten des Arbeitnehmerschutzes für
+Arbeitnehmer im Bergbau.
 - 3. Angelegenheiten der Wirtschafts- und Strukturpolitik auf Sachgebieten, die in die Zuständigkeit des Bundesministeriums für wirtschaftliche Angelegenheiten fallen.
 - 4. Ordnung des Binnenmarktes, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Land- und Forstwirtschaft oder unter Z 3 und 5 fällt.
 - 5. Angelegenheiten der Preisregelung, Preisüberwachung und Preistreiberei, soweit sie nicht in den Wirkungsbereich des Bundeskanzleramtes fallen.
@@ -507,7 +527,7 @@ Angelegenheiten des Wiederaufbaues der durch die Kriegsereignisse zerstörten Ba
 Volkswohnungswesen und Kleingartenwesen.
 Enteignung zum Zweck der Assanierung und andere Assanierungsmaßnahmen.
 Bautechnische Angelegenheiten des Zivilschutzes sowie der Raum- und Landesplanung.
-- 25. Angelegenheiten der wirtschaftlich-technischen Forschung, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft, Verkehr und Kunst fallen.
+- 25. Angelegenheiten der wirtschaftlich-technischen Forschung, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft und Verkehr fallen.
 Dazu gehören insbesondere auch:
 Angelegenheiten des Forschungsförderungsfonds für die
 gewerbliche Wirtschaft.
@@ -517,21 +537,21 @@ Maß-, Gewichts-, Eich- und Vermessungswesen.
 Angelegenheiten aller anderen technischen Prüf- und Sicherheitszeichen mit Ausnahme des Punzierungswesens. Normenwesen.
 - 26. Angelegenheiten der Normalisierung und Typisierung elektrischer Anlagen und Einrichtungen sowie Sicherheitsmaßnahmen auf diesem Gebiet.
 - 27. Vermarkung und Vermessung der Staatsgrenzen.
-- 28. Angelegenheiten des Maschinenwesens einschließlich des Dampfkesselwesens, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft, Verkehr und Kunst fallen.
+- 28. Angelegenheiten des Maschinenwesens einschließlich des Dampfkesselwesens, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft und Verkehr fallen.
 - 29. Angelegenheiten des Ingenieur- und Ziviltechnikerwesens einschließlich der Angelegenheiten ihrer beruflichen Vertretungen.
 - 30. Angelegenheiten der Unternehmungen, die durch Bundesgesetz mit dem Bau und der Erhaltung von Bundesstraßen betraut sind.
 Dazu gehören insbesondere auch:
 Die Verwaltung der Anteilsrechte des Bundes an der Brenner Autobahn AG, der Tauernautobahn AG, der Pyhrn Autobahn AG, der Arlberg Straßentunnel AG und der Autobahnen- und Schnellstraßen AG.
 
 ## Anl. 2d
-<!-- {"label":"Anl. 2d","id":"NOR12015853","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Anl. 2d","id":"NOR12016112","since":"1997-02-15","amended_by":"BGBl. I Nr. 21/1997"} -->
 
 Anlage zu § 2
 -------------
-D. BUNDESMINISTERIUM FÜR ARBEIT UND SOZIALES
+D. BUNDESMINISTERIUM FÜR ARBEIT, GESUNDHEIT UND SOZIALES
 - 1. Allgemeine Sozialpolitik.
 - 2. Angelegenheiten der Sozialversicherung einschließlich der Arbeitslosenversicherung.
-- 3. Angelegenheiten des Arbeitsrechts, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Justiz, des Bundesministeriums für wirtschaftliche Angelegenheiten oder des Bundesministeriums für Wissenschaft, Verkehr und Kunst fallen, mit Ausnahme des Arbeitnehmerschutzes im Bergbau und in Verkehrsbetrieben.
+- 3. Angelegenheiten des Arbeitsrechts, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Justiz, des Bundesministeriums für wirtschaftliche Angelegenheiten oder des Bundesministeriums für Wissenschaft und Verkehr fallen, mit Ausnahme des Arbeitnehmerschutzes im Bergbau und in Verkehrsbetrieben.
 Dazu gehören insbesondere auch:
   - a) Arbeitsvertragsrecht.
 Dazu gehören insbesondere auch:
@@ -555,9 +575,29 @@ Lohntarifen.
 - 4. Angelegenheiten des Arbeitsmarktes.
 - 5. Angelegenheiten der allgemeinen und der besonderen Fürsorge, soweit es sich nicht um die Mutterschafts- und Säuglingsfürsorge handelt.
 - 6. Angelegenheiten der Behindertenhilfe.
+- 7. Angelegenheiten des Gesundheitswesens.
+Dazu gehören insbesondere auch:
+Allgemeine Gesundheitspolitik.
+Schutz vor Gefahren für den allgemeinen Gesundheitszustand der Bevölkerung.
+Angelegenheiten der Gesundheitspflege, Gesundheitserziehung
+und Gesundheitsberatung.
+Angelegenheiten des Mutter-Kind-Passes.
+Angelegenheiten der Gesundheitsvorsorge einschließlich der Gesundheitsvorsorge für die schulbesuchende Jugend.
+Angelegenheiten der Arbeitsmedizin.
+Angelegenheiten der Sportmedizin.
+Hygienewesen und Impfwesen.
+Überwachung und Bekämpfung übertragbarer Krankheiten. Angelegenheiten der Strahlenhygiene, des medizinischen Strahlenschutzes und der medizinischen Radiologie; medizinische Beurteilung der Anwendung ionisierender und nichtionisierender Strahlen sowie der Radiopharmaka. Angelegenheiten der Kurorte und der natürlichen Heilvorkommen, der Heil- und Pflegeanstalten und der Volkspflegestätten. Betriebswirtschaftliche Angelegenheiten sowie Angelegenheiten der Kostenbeteiligung des Bundes an der Errichtung, Ausgestaltung und dem Betrieb von Universitätskliniken. Medizinische Angelegenheiten des Behindertenwesens. Überwachung und Bekämpfung des Mißbrauches von Alkohol und Suchtgiften.
+Apotheken- und Arzneimittelwesen; Preisregelung auf diesem Gebiet.
+Angelegenheiten des Gesundheitsschutzes in bezug auf
+Heilbehelfe und Gebrauchsgegenstände.
+Angelegenheiten des Suchtgiftverkehrs.
+Angelegenheiten des Leichen- und Bestattungswesens. Aus-, Fort- und Weiterbildung des Personals der öffentlichen Gesundheitsverwaltung.
+- 8. Angelegenheiten des Sanitätspersonals.
+Dazu gehören insbesondere auch:
+Angelegenheiten der Ärzte, Apotheker, Dentisten, Hebammen und der sonstigen Sanitätspersonen einschließlich der Angelegenheiten ihrer beruflichen Vertretung. Aus-, Fort- und Weiterbildung der Ärzte und Pharmazeuten nach ihrer Graduierung sowie der sonstigen Sanitätspersonen.
 
 ## Anl. 2e
-<!-- {"label":"Anl. 2e","id":"NOR12015854","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Anl. 2e","id":"NOR12016113","since":"1997-02-15","amended_by":"BGBl. I Nr. 21/1997"} -->
 
 Anlage zu § 2
 -------------
@@ -589,61 +629,28 @@ Angelegenheiten der ÖIAG und deren Beteiligungen.
 Dazu gehören insbesondere auch:
 Kriegs-, Besatzungs- und Kriegsfolgeschäden am österreichischen Vermögen im In- und Ausland sowie an ausländischem Vermögen in Österreich.
 Angelegenheiten der finanziellen Durchführung des Staatsvertrages vom 15. Mai 1955.
-- 9. Finanzielle Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter.
+- 9. Allgemeine Angelegenheiten des Verwaltungsmanagements.
+Dazu gehören insbesondere auch:
+Allgemeine Angelegenheiten der Sicherung einer bürgernahen, wirtschaftlichen, sparsamen und zweckmäßigen Verwaltungsorganisation.
+Allgemeine Angelegenheiten der Verwaltungsreform mit Ausnahme der Angelegenheiten der Rechtsbereinigung.
+Allgemeine Angelegenheiten der Hilfsmittel der Verwaltung. Allgemeine Angelegenheiten des Formularwesens. Allgemeine Angelegenheiten der inneren Revision.
+- 9a. Allgemeine Personalangelegenheiten von öffentlich Bediensteten.
+Dazu gehören insbesondere auch:
+Dienst- und Besoldungsrecht, Pensionsrecht, Dienstrechtsverfahren und dienstrechtliche Organisationsmaßnahmen.
+Stellenplan des Bundes und Arbeitsplatzbewertung. Allgemeine Angelegenheiten der Aus- und Weiterbildung von öffentlich Bediensteten.
+Allgemeine Angelegenheiten der Dienstprüfungen. Allgemeine Angelegenheiten der beruflichen Vertretung von öffentlich Bediensteten.
+Hinwirkung auf die einheitliche Gestaltung der Dienstverhältnisse der öffentlich Bediensteten des Bundes, der Länder und der Gemeinden.
+Allgemeine Angelegenheiten der Anwerbung von Bediensteten des Bundes.
+- 9b. Finanzielle Angelegenheiten des Dienstverhältnisses von öffentlich Bediensteten.
 - 10. Angelegenheiten der öffentlichen Verwaltung und öffentlichen Aufsicht einschließlich der Verwertung unter öffentlicher Verwaltung oder öffentlicher Aufsicht stehender Vermögenschaften.
 - 11. Verhandlungen über die Aufnahme von Anleihen bei der Internationalen Bank für Wiederaufbau und Entwicklung oder bei sonstigen Völkerrechtssubjekten. Verhandlungen über die Gewährung von Staatskrediten. Angelegenheiten internationaler Finanzinstitutionen und des Rates für die Zusammenarbeit auf dem Gebiet des Zollwesens sowie des Verkehrs mit diesen.
 
 ## Anl. 2f
-<!-- {"label":"Anl. 2f","id":"NOR12015855","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"Anl. 2f","id":"NOR12016114","since":"1997-02-15","amended_by":"BGBl. I Nr. 21/1997"} -->
 
 Anlage zu § 2
 -------------
-F. Bundesministerium für Gesundheit und Konsumentenschutz
-- 1. Angelegenheiten des Gesundheitswesens.
-Dazu gehören insbesondere auch:
-Allgemeine Gesundheitspolitik.
-Schutz vor Gefahren für den allgemeinen Gesundheitszustand der Bevölkerung.
-Angelegenheiten der Gesundheitspflege, Gesundheitserziehung und Gesundheitsberatung.
-Angelegenheiten des Mutter-Kind-Passes.
-Angelegenheiten der Gesundheitsvorsorge einschließlich der Gesundheitsvorsorge für die schulbesuchende Jugend, soweit es sich nicht um Angelegenheiten der Sozialversicherung handelt.
-Angelegenheiten der Arbeitsmedizin, soweit es sich nicht um Angelegenheiten der Sozialversicherung oder des Arbeitnehmerschutzes handelt.
-Angelegenheiten der Sportmedizin.
-Hygienewesen und Impfwesen.
-Überwachung und Bekämpfung übertragbarer Krankheiten. Allgemeine Angelegenheiten des Schutzes vor ionisierenden Strahlen.
-Angelegenheiten der Kurorte und der natürlichen Heilvorkommen, der Heil- und Pflegeanstalten und der Volkspflegestätten.
-Betriebswirtschaftliche Angelegenheiten sowie Angelegenheiten der Kostenbeteiligung des Bundes an der Errichtung, Ausgestaltung und dem Betrieb von Universitätskliniken.
-Medizinische Angelegenheiten des Behindertenwesens, soweit es sich nicht um Angelegenheiten der Sozialversicherung handelt.
-Überwachung und Bekämpfung des Mißbrauches von Alkohol und Suchtgiften.
-Apotheken- und Arzneimittelwesen, Angelegenheiten des Verkehrs mit tierärztlichen Mitteln und Desinfektionsmitteln; Preisregelung auf diesem Gebiet.
-Angelegenheiten des Gesundheitsschutzes in bezug auf Heilbehelfe und Gebrauchsgegenstände.
-Angelegenheiten des Suchtgift- und des Giftverkehrs. Angelegenheiten des Leichen- und Bestattungswesens.
-Aus-, Fort- und Weiterbildung des Personals der öffentlichen Gesundheitsverwaltung.
-- 2. Angelegenheiten des Veterinärwesens mit Ausnahme der Angelegenheiten, die von der Bundesanstalt für Fortpflanzung und Besamung von Haustieren zu besorgen sind.
-Dazu gehören insbesondere auch:
-Angelegenheiten der Schlachttier- und Fleischuntersuchung. Angelegenheiten der Futtermittelhygiene und -kontrolle. Angelegenheiten der Tierkörperbeseitigung.
-Aus-, Fort- und Weiterbildung des Personals der öffentlichen Veterinärverwaltung.
-- 3. Angelegenheiten der Nahrungsmittelkontrolle.
-Dazu gehören insbesondere auch:
-Angelegenheiten des Verkehrs mit Lebensmitteln, Verzehrprodukten, Zusatzstoffen, kosmetischen Mitteln und Gebrauchsgegenständen.
-Nahrungsmittelhygiene.
-Aus-, Fort- und Weiterbildung des Personals der öffentlichen Nahrungsmittelkontrolle.
-- 4. Angelegenheiten des Sanitäts- und Veterinärpersonals.
-Dazu gehören insbesondere auch:
-Angelegenheiten der Ärzte, Tierärzte, Apotheker, Dentisten, Hebammen und sonstiger Sanitäts- und Veterinärpersonen einschließlich der Angelegenheiten ihrer beruflichen Vertretung.
-Aus-, Fort- und Weiterbildung der Ärzte, Tierärzte und Pharmazeuten nach ihrer Graduierung sowie der sonstigen Sanitätspersonen.
-- 5. Allgemeine Angelegenheiten der Gentechnologie.
-- 6. Angelegenheiten der Konsumentenpolitik einschließlich des Konsumentenschutzes, soweit dieser nicht in den Wirkungsbereich des Bundesministeriums für Justiz fällt; Koordination der Konsumentenpolitik.
-Dazu gehören insbesondere auch:
-Beschwerden in Konsumentenangelegenheiten.
-Angelegenheiten des Konsumentenpolitischen Beirates.
-Angelegenheiten des Schutzes vor gefährlichen Produkten, soweit es sich nicht um gewerbe- oder wettbewerbsrechtliche Angelegenheiten handelt.
-
-## Anl. 2g
-<!-- {"label":"Anl. 2g","id":"NOR12013430","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
-
-Anlage zu § 2
--------------
-G. BUNDESMINISTERIUM FÜR INNERES
+F. BUNDESMINISTERIUM FÜR INNERES
 - 1. Angelegenheiten des Sicherheitswesens, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 Dazu gehören insbesondere auch:
 Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit.
@@ -671,13 +678,14 @@ Angelegenheiten des Namensrechts, Führung der Personenstandsverzeichnisse und a
 - 9. Angelegenheiten des Stiftungs- und Fondswesens, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 - 10. Angelegenheiten der Kriegsgräberfürsorge.
 - 11. Angelegenheiten des Zivildienstes.
-- 12. Angelegenheiten der staatlichen Verwaltung, die nicht ausdrücklich einem anderen Bundesministerium zugewiesen sind.
+- 12. Führung des öffentlichen Denkmals und Museums Mauthausen (Gedenkstätte Mauthausen).
+- 13. Angelegenheiten der staatlichen Verwaltung, die nicht ausdrücklich einem anderen Bundesministerium zugewiesen sind.
 
-## Anl. 2i
-<!-- {"label":"Anl. 2i","id":"NOR12015157","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
+## Anl. 2h
+<!-- {"label":"Anl. 2h","id":"NOR12016115","since":"1997-02-15","amended_by":"BGBl. I Nr. 21/1997"} -->
 
 **Anlage zu § 2**
-**I. BUNDESMINISTERIUM FÜR JUSTIZ**
+**H. BUNDESMINISTERIUM FÜR JUSTIZ**
 - 1. Angelegenheiten des Zivilrechts, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 Dazu gehören insbesondere auch:
 Angelegenheiten des bürgerlichen Rechts mit Ausnahme des Arbeitsvertragsrechts, jedoch einschließlich arbeitsvertragsrechtlicher Regelungen, bei denen andere Gegenstände des bürgerlichen Rechts im Vordergrund stehen. Angelegenheiten des Handelsrechts einschließlich des Gesellschafts- und des Genossenschaftsrechts sowie des Wechsel- und Scheckrechts.
@@ -704,12 +712,12 @@ Angelegenheiten des Dienstbetriebes der Justizwache. Angelegenheiten der Auslief
 - 10. Angelegenheiten der Rechtsanwälte und Notare einschließlich ihrer beruflichen Vertretung sowie der Verteidiger in Strafsachen.
 - 11. Angelegenheiten der Gerichts- und Justizverwaltungsgebühren.
 
-## Anl. 2j
-<!-- {"label":"Anl. 2j","id":"NOR12015856","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+## Anl. 2i
+<!-- {"label":"Anl. 2i","id":"NOR12016116","since":"1997-02-15","amended_by":"BGBl. I Nr. 21/1997"} -->
 
 Anlage zu § 2
 -------------
-J. BUNDESMINISTERIUM FÜR LANDESVERTEIDIGUNG
+I. BUNDESMINISTERIUM FÜR LANDESVERTEIDIGUNG
 Militärische Angelegenheiten.
 Dazu gehören insbesondere auch:
 Angelegenheiten der Besorgung der verfassungsgesetzlich
@@ -724,12 +732,12 @@ Angelegenheiten des Schutzes der Gesundheit der Angehörigen des Bundesheeres ei
 Angelegenheiten der Schiffahrt, des Kraftfahrwesens, des Fernmelde- und des Vermessungswesens im militärischen Bereich. Führung des Heeresgeschichtlichen Museums (Militärhistorisches Institut).
 Angelegenheiten der militärischen Stiftungen und Fonds. Angelegenheiten der Heeresforstverwaltung Allentsteig.
 
-## Anl. 2k
-<!-- {"label":"Anl. 2k","id":"NOR12015159","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
+## Anl. 2j
+<!-- {"label":"Anl. 2j","id":"NOR12016117","since":"1997-02-15","amended_by":"BGBl. I Nr. 21/1997"} -->
 
 Anlage zu § 2
 -------------
-K. BUNDESMINISTERIUM FÜR LAND- UND FORSTWIRTSCHAFT
+J. BUNDESMINISTERIUM FÜR LAND- UND FORSTWIRTSCHAFT
 - 1. Angelegenheiten der Agrarpolitik und des Landwirtschaftsrechts, Ernährungswesen.
 Dazu gehören insbesondere auch:
 Landwirtschaftliches Forschungs-, Versuchs-, Prüfungs- und Kontrollwesen.
@@ -760,12 +768,12 @@ Verwaltung des öffentlichen Wassergutes, soweit diese nicht in die Zuständigke
 - 14. Angelegenheiten der Jagd und der Fischerei.
 - 15. Wahrung der wasserrechtlichen und wasserwirtschaftlichen Belange bezüglich aller Grenzgewässer und der wasserbautechnischen Belange bezüglich der Grenzgewässer gegenüber dem Ausland, soweit es sich dabei nicht um die schiffbaren Flüsse Donau und March und die Thaya von der Staatsgrenze bei Bernhardsthal bis zur Mündung in die March handelt.
 
-## Anl. 2l
-<!-- {"label":"Anl. 2l","id":"NOR12015857","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+## Anl. 2k
+<!-- {"label":"Anl. 2k","id":"NOR12016118","since":"1997-02-15","amended_by":"BGBl. I Nr. 21/1997"} -->
 
 Anlage zu § 2
 -------------
-L. Bundesministerium für Umwelt, Jugend und Familie
+K. Bundesministerium für Umwelt, Jugend und Familie
 - 1. Allgemeine Angelegenheiten des Umweltschutzes.
 Dazu gehören insbesondere auch:
 Allgemeine Umweltschutzpolitik.
@@ -774,7 +782,7 @@ Allgemeine Angelegenheiten des Umweltschutzes auf dem Gebiet des Schutzes vor io
 Angelegenheiten der Umweltanwaltschaft.
 Allgemeine Angelegenheiten der Umweltverträglichkeitsprüfung.
 Angelegenheiten des Meß-, Auswerte- und Dokumentationswesens auf dem Gebiet des Umweltschutzes.
-Forschung auf dem Gebiet des Umweltschutzes, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft, Verkehr und Kunst fällt.
+Forschung auf dem Gebiet des Umweltschutzes, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft und Verkehr fällt.
 Aus-, Fort- und Weiterbildung des Personals der öffentlichen Umweltschutzverwaltung.
 - 2. Angelegenheiten des Natur- und Landschaftsschutzes sowie der Naturhöhlen.
 - 3. Allgemeine Angelegenheiten der Familienpolitik einschließlich der Koordination der Familienpolitik und der Familienförderung.
@@ -799,25 +807,25 @@ Allgemeine Angelegenheiten und Koordination der Jugendpolitik.
 Ideelle und finanzielle Förderung von Einrichtungen und Veranstaltungen der außerschulischen Jugenderziehung.
 Ausbildung und Fortbildung von Mitarbeitern der außerschulischen Jugenderziehung, soweit sie nicht in Schulen erfolgt.
 
-## Anl. 2m
-<!-- {"label":"Anl. 2m","id":"NOR12015161","since":"1995-01-01","amended_by":"BGBl. Nr. 1105/1994"} -->
+## Anl. 2l
+<!-- {"label":"Anl. 2l","id":"NOR12016119","since":"1997-02-15","amended_by":"BGBl. I Nr. 21/1997"} -->
 
 Anlage zu § 2
 -------------
-M. BUNDESMINISTERIUM FÜR UNTERRICHT UND KULTURELLE ANGELEGENHEITEN
+L. BUNDESMINISTERIUM FÜR UNTERRICHT UND KULTURELLE ANGELEGENHEITEN
 - 1. Schulwesen einschließlich Schulerhaltung, Schulerrichtung und Schulauflassung mit Ausnahme der Schulerhaltung, Schulerrichtung und Schulauflassung der land- und forstwirtschaftlichen Bundesschulen, Erziehungswesen in den Angelegenheiten der Schülerheime; Aus- und Weiterbildung sowie Dienstprüfung der Lehrer, soweit diese nicht schon durch Z 3 des Teiles 1 erfaßt ist; Mitwirkung des Bundes in Angelegenheiten des Dienstrechts und der Erstellung der Stellenpläne für Landeslehrer, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Land- und Forstwirtschaft fällt; Kindergarten- und Hortwesen.
-- 2. Angelegenheiten der Museen, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Landesverteidigung fallen, Angelegenheiten des Denkmalschutzes; Angelegenheiten der Österreichischen Nationalbibliothek, der Österreichischen Phonothek und der Hofmusikkapelle.
+- 2. Angelegenheiten der Museen, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Inneres oder des Bundesministeriums für Landesverteidigung fallen; Angelegenheiten des Denkmalschutzes; Angelegenheiten der Österreichischen Nationalbibliothek, der Österreichischen Phonothek und der Hofmusikkapelle.
 - 3. Angelegenheiten des Kultus.
 - 4. Angelegenheiten der Volksbildung.
 - 5. Angelegenheiten der schulischen, kulturellen und kirchlichen Stiftungen und Fonds.
 - 6. Angelegenheiten der Förderung der Schul- und Kulturfilme.
 
-## Anl. 2n
-<!-- {"label":"Anl. 2n","id":"NOR12015858","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+## Anl. 2m
+<!-- {"label":"Anl. 2m","id":"NOR12016120","since":"1997-02-15"} -->
 
 Anlage zu § 2
 -------------
-N. Bundesministerium für Wissenschaft, Verkehr und Kunst
+M. Bundesministerium für Wissenschaft und Verkehr
 - 1. Verkehrspolitik.
 - 2. Angelegenheiten des Verkehrswesens bezüglich der Eisenbahnen, der Schiffahrt und der Luftfahrt.
 Dazu gehören insbesondere auch:
@@ -842,7 +850,7 @@ Dazu gehören insbesondere auch die Angelegenheiten des Verkehrs-Arbeitsinspekto
 - 15. Angelegenheiten der Wissenschaften, insbesondere der wissenschaftlichen Forschung und Lehre.
 Dazu gehören insbesondere auch:
 Angelegenheiten der wissenschaftlichen und künstlerischen Hochschulen sowie anderer wissenschaftlicher Anstalten und Forschungseinrichtungen einschließlich der österreichischen Akademie der Wissenschaften, die Angelegenheiten der wissenschaftlichen Berufsvorbildung, Berufsausbildung und Berufsfortbildung, des wissenschaftlichen Bibliotheks-, Dokumentations- und Informationswesens, der studentischen Interessenvertretung und der Studienbeihilfen und Stipendien, die Förderung des Baues von Studentenheimen sowie die Angelegenheiten der wissenschaftlichen Sammlungen und Einrichtungen, ausgenommen die Angelegenheiten der österreichischen Nationalbibliothek und der österreichischen Phonothek.
-- 16. Angelegenheiten der Kunst; Bundestheater.
+- 16. (Anm.: aufgehoben durch BGBl. I Nr. 21/1997)
 - 17. Angelegenheiten der wissenschaftlichen Stiftungen und Fonds.
 - 18. Angelegenheiten der Bundesversuchs- und Forschungsanstalt Arsenal.
 - 19. Förderung von Ersatzmethoden zum Tierversuch.
