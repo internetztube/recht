@@ -28,6 +28,12 @@ Für die Bildungsanstalt für Sozialpädagogik und ihre Sonderformen werden die 
 **ARTIKEL II**
 Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr. 244/1965, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 518/1993, werden die Unterrichtsgegenstände der in den Anlagen enthaltenen Lehrpläne, soweit sie nicht schon in den Anlagen 1 bis 6 leg. cit. erfaßt sind, im Einvernehmen mit dem Bundeskanzler in die in der Rubrik „Lehrverpflichtungsgruppe“ der Stundentafel der Lehrpläne angeführten Lehrverpflichtungsgruppen eingereiht. Hinsichtlich jener Unterrichtsgegenstände, die bereits in den Anlagen 1 bis 6 leg. cit. erfaßt sind, wird in der Stundentafel die Lehrverpflichtungsgruppe in Klammern gesetzt.
 
+## Art. 2a
+<!-- {"label":"Art. 2a","id":"NOR40042158","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
+
+**Artikel IIa**
+Soweit an einer Schule die erforderlichen schulautonomen Lehrplanbestimmungen nicht beschlossen werden, sind diese von der Schulbehörde erster Instanz zu erlassen.
+
 ## Art. 3 § 1
 <!-- {"label":"Art. 3 § 1","id":"NOR12117190","since":"1999-05-12","amended_by":"BGBl. II Nr. 149/1999"} -->
 
@@ -70,7 +76,7 @@ außer Kraft.
 Die in den Anlagen I bis III jeweils unter Abschnitt V wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekanntgemacht.
 
 ## Anl. 1/01
-<!-- {"label":"Anl. 1/01","id":"NOR12115207","since":"1999-09-01","amended_by":"BGBl. II Nr. 427/1998"} -->
+<!-- {"label":"Anl. 1/01","id":"NOR40042160","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 Anlage I
 --------
@@ -126,24 +132,23 @@ In allen Unterrichtsgegenständen können in der Unterrichtsplanung berücksicht
 - - die Einbeziehung von Eltern und Experten in den Unterricht.
 Gemeinsame Planung mit Lehrern des eigenen Unterrichtsgegenstandes oder anderer Unterrichtsgegenstände sind wünschenswert.
 - 4. Schulautonome Lehrplanbestimmungen
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichtes (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Lernorganisation.
-Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einem bestimmten Schulstandort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schüler und Schülerinnen, der Schulpartner insgesamt sowie des schulischen Umfeldes orientierten Konzeptes.
-Abweichungen von der Stundentafel können durch schulautonome Lehrplanbestimmungen unter Beachtung der folgenden Einschränkungen vorgenommen werden:
-- 1. Der Pflichtgegenständ (Anm.: richtig: Pflichtgegenstand) „Religion“ ist von der autonomen Gestaltung ausgenommen,
-- 2. von den Summen der Wochenstundenzahlen der einzelnen Pflichtgegenstände und verbindlichen Übungen kann in einem Ausmaß von insgesamt zwölf Stunden abgewichen werden,
-- 3. die Summen der Wochenstundenzahlen der praktischen Pflichtgegenstände (Praxis) dürfen nicht unterschritten werden,
-- 4. die in der Stundentafel vorgesehene Gesamtwochenstundenzahl aller Pflichtgegenstände und verbindlichen Übungen der fünfjährigen Ausbildung darf nicht überschritten werden,
-- 5. die Gesamtwochenstundenzahl der von der Autonomieregelung betroffenen Pflichtgegenstände und verbindlichen Übungen darf auf nicht weniger als vier Wochenstunden reduziert werden und
-- 6. die Summe der Wochenstunden der Pflichtgegenstände und verbindlichen Übungen pro Klasse darf 39 Wochenstunden nicht überschreiten.
-Im Rahmen der obgenannten Freiräume können durch schulautonome Lehrplanbestimmungen im Pflichtgegenstand „Instrumentalunterricht“ zusätzlich zu den vom Schulleiter festgelegten Instrumenten als Alternative für den Schüler weitere im Lehrplan vorgesehene Instrumente festgelegt werden. Die Bildungs- und Lehraufgaben, die Aufteilung des Lehrstoffes sowie die didaktischen Grundsätze der schulautonom zusätzlich festgelegten Instrumente sind dem VI. Abschnitt zu entnehmen. Ferner können auch zusätzliche Pflichtgegenstände und verbindliche Übungen im Ausmaß von bis zu zwei Wochenstunden pro Klasse vorgesehen werden. Weiters können im Rahmen der lehrplanmäßig festgelegten Lehrstoffe Schwerpunkte gesetzt werden, darüber hinaus kann der Unterricht teilweise in geblockter Form angeboten werden.
+4.1 Allgemeine Bestimmungen
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen in der Stundentafel Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand “Religion”), der verbindlichen Übungen, der Freigegenstände, der unverbindlichen Übungen sowie des Förderunterrichts, der Lern- und Arbeitsformen sowie der Lernorganisation.
+Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einen bestimmten Schulstandort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen Umfeldes orientierten Konzeptes.
+Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
+4.2 Schulautonome Abweichungen von der Stundentafel
+In der Stundentafel ist für die einzelnen Klassen im Bereich der Pflichtgegenstände und verbindlichen Übungen die Gesamtwochenstundenzahl in einem Rahmen vorgegeben. Durch schulautonome Lehrplanbestimmungen sind die Wochenstunden der einzelnen Pflichtgegenstände und verbindlichen Übungen in den einzelnen Klassen innerhalb des in der Stundentafel für diese Klasse vorgesehenen Rahmens so festzulegen, dass die Gesamtwochenstundenzahl der Ausbildung erreicht wird.
+Dabei ist auf Basis eines pädagogischen Konzeptes sowie unter Abstimmung auf pädagogische Schwerpunktsetzungen vorzugehen. Die schulautonomen Lehrplanbestimmungen haben bei der Neufestsetzung der Wochenstundenaufteilung das allgemeine Bildungsziel des Lehrplans und die Erhaltung der Übertrittsmöglichkeiten zu beachten.
+Die in der Stundentafel festgelegte Verteilung der Wochenstunden aller Pflichtgegenstände und verbindlichen Übungen kann nach Maßgabe folgender Bestimmungen schulautonom abgeändert werden:
+- 1. Der Pflichtgegenstand “Religion” ist von der schulautonomen Gestaltung ausgenommen,
+- 2. ein Pflichtgegenstand mit bis zu vier Gesamtwochenstunden (Summe der einzelnen Klassen) darf um höchstens eine Wochenstunde, ein Pflichtgegenstand mit mehr als vier Gesamtwochenstunden (Summe der einzelnen Klassen) um höchstens zwei Wochenstunden, der Pflichtgegenstand “Hort- und Heimpraxis” um höchstens drei Wochenstunden vermindert werden, wobei kein Pflichtgegenstand zur Gänze entfallen darf. Die in der Stundentafel festgelegte Verteilung der Wochenstunden aller Pflichtgegenstände auf die einzelnen Klassen kann schulautonom abgeändert werden;
+Unterrichtsgegenstände mit nur einer Gesamtwochenstundenzahl sind zu vermeiden.
+Wird das Wochenstundenausmaß von Pflichtgegenständen abgeändert, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu ändern.
+Die schulautonome Stundentafel ist für einen gesamten Ausbildungsgang (1. bis 5. Klasse) festzulegen und über den gesamten Ausbildungsgang beizubehalten.
+Im Rahmen der obgenannten Freiräume können durch schulautonome Lehrplanbestimmungen im Pflichtgegenstand “Instrumentalunterricht” zusätzlich zu den vom Schulleiter festgelegten Instrumenten als Alternative für den Schüler weitere im Lehrplan vorgesehene Instrumente festgelegt werden. Die Bildungs- und Lehraufgaben, die Aufteilung des Lehrstoffes sowie die didaktischen Grundsätze der schulautonom zusätzlich festgelegten Instrumente sind dem VI. Abschnitt zu entnehmen. Ferner können im Rahmen der lehrplanmäßig festgelegten Lehrstoffe Schwerpunkte gesetzt werden, darüber hinaus kann der Unterricht teilweise in geblockter Form angeboten werden.
 Durch schulautonome Lehrplanbestimmungen kann die Praxis darüber hinaus unter Berücksichtigung der regionalen Gegebenheiten und der zur Verfügung stehenden Praxis- und Besuchsstätten zum Teil geblockt werden.
 Ferner können durch schulautonome Lehrplanbestimmungen zusätzliche Freigegenstände und unverbindliche Übungen, ein zusätzlicher Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden. Der Förderunterricht kann in allen Pflichtgegenständen auch geblockt angeboten werden.
-Soweit im Rahmen schulautonomer Lehrplanbestimmungen lehrstoffmäßige Schwerpunktsetzungen im Bereich der Pflichtgegenstände und verbindlichen Übungen vorgenommen werden oder in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden, haben die schulautonomen Lehrplanbestimmungen auch die Bildungs- und Lehraufgabe, die Lehrstoffumschreibung und die didaktischen Grundsätze zu enthalten. Sofern durch die schulautonomen Lehrplanbestimmungen ein höheres Stundenausmaß vorgesehen wird, als für den Fall des Nichtbestehens schulautonomer Lehrplanbestimmungen in diesem Lehrplan vorgeschrieben wird, können durch die zusätzlichen Lehrplanbestimmungen zusätzliche Bildungs- und Lehraufgaben, didaktische Grundsätze und Lehrstoffumschreibungen vorgenommen werden. In diesem Zusammenhang sind folgende Gesichtspunkte von grundsätzlicher Bedeutung:
-- 1. Bei der Setzung von Schwerpunkten im Bereich der verbindlichen Übungen kommt der Bildungsaufgabe der Bildungsanstalt für Sozialpädagogik besondere Bedeutung zu.
-- 2. Bei der Erweiterung des Lernangebotes im Rahmen bestehender Unterrichtsgegenstände hat es sich um eine vertiefende, besondere Interessen und Begabungen der Schüler sowie Bereiche des späteren Berufsfeldes berücksichtigende Erweiterung zu handeln.
-- 3. Bei der Schaffung von Unterrichtsgegenständen mit interdisziplinärem Charakter (Unterrichtsgegenstände, die Lernfelder mit fachübergreifendem Charakter umfassen, die im Rahmen der sonst angebotenen Unterrichtsgegenstände nicht oder innerhalb eines längeren Zeitraumes nicht systematisch angeboten werden können) ist wegen des gegebenen Zusammenhanges mit bestehenden Unterrichtsgegenständen auf die Vermeidung von Stoffwiederholungen zu achten und sind Entlastungsmöglichkeiten durch eine fächerübergreifende Abstimmung des Lehrstoffangebotes zu nützen.
-- 4. Bei der Schaffung von Unterrichtsgegenständen mit eigenständigem Charakter ist auf das Bildungsziel der Bildungsanstalt für Sozialpädagogik Bedacht zu nehmen.
-Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
+Soweit im Rahmen schulautonomer Lehrplanbestimmungen lehrstoffmäßige Schwerpunktsetzungen im Bereich der Pflichtgegenstände und verbindlichen Übungen vorgenommen werden, haben die schulautonomen Lehrplanbestimmungen auch die Bildungs- und Lehraufgabe, die Lehrstoffumschreibung und die didaktischen Grundsätze zu enthalten.
 
 ## Anl. 1/03
 <!-- {"label":"Anl. 1/03","id":"NOR12107637","since":"1993-09-01","amended_by":"BGBl. Nr. 701/1993"} -->
@@ -183,7 +188,7 @@ Zur Sicherung des Lernertrags eignen sich auch mündliche und schriftliche nachb
 Die Lernkontrolle und die Beobachtung der Schülerleistungen geben den Lehrenden Hinweise auf die Wirksamkeit ihrer Unterrichtsarbeit und auf Maßnahmen zu deren Verbesserung. Die Kontrolle des Unterrichtsertrags dient aber auch der Motivation der Schüler und informiert diese und deren Erziehungsberechtigte über den Leistungsstand und über Lernfortschritte. Mit den Erziehungsberechtigten hat der Lehrer auch in dieser Hinsicht die erforderlichen Kontakte zu pflegen.
 
 ## Anl. 1/04
-<!-- {"label":"Anl. 1/04","id":"NOR12115209","since":"1999-09-01","amended_by":"BGBl. II Nr. 427/1998"} -->
+<!-- {"label":"Anl. 1/04","id":"NOR40042164","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 IV. STUNDENTAFEL
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
@@ -199,52 +204,53 @@ Religion ......................... 2 2 2 2 2 10 (III)
 Pädagogik (einschließlich
 Pädagogische Psychologie,
 Pädagogische Soziologie,
-Philosophie) ..................... - 2 3 3 3 11 II
-Heil- und Sonderpädagogik ........ - - - 1 2 3 II
+Philosophie) ..................... - 2 3 3 3 II
+Heil- und Sonderpädagogik ........ - - - 1 2 II
 Didaktik (insbesondere )
 Didaktik der Hort- und )
-Heimerziehung) ................... ) 2 3 3 3 12 II
+Heimerziehung) ................... ) 2 3 3 3 II
 ) 2
-Hort- und Heimpraxis *1) *6) ..... ) 2 5 5 4 17 III
+Hort- und Heimpraxis *1) *6) ..... ) 2 5 5 4 III
 Deutsch (einschließlich
 Sprecherziehung, Kinder- und
-Jugendliteratur) ................. 4 3 3 3 3 16 I
-Lebende Fremdsprache ............. 3 3 2 2 3 13 (I)
-Geschichte und Sozialkunde ....... 2 2 1 1 1 7 (III)
-Geographie und Wirtschaftskunde .. 2 2 1 1 1 7 (III)
+Jugendliteratur) ................. 4 3 3 3 3 I
+Lebende Fremdsprache ............. 3 3 2 2 3 (I)
+Geschichte und Sozialkunde ....... 2 2 1 1 1 (III)
+Geographie und Wirtschaftskunde .. 2 2 1 1 1 (III)
 Rechtskunde und Politische
-Bildung .......................... - - - - 2 2 III
-Mathematik ....................... 3 2 2 2 2 11 (II)
-Physik ........................... - - 2 1 2 5 (III)
-Chemie ........................... - 2 2 - - 4 (III)
-Biologie und Umweltkunde ......... 2 2 1 1 1 7 III
-Gesundheitslehre ................. - - - 1 - 1 (III)
-Musikerziehung ................... 2 2 1 2 2 9 (Iva)
+Bildung .......................... - - - - 2 III
+Mathematik ....................... 3 2 2 2 2 (II)
+Physik ........................... - - 2 1 2 (III)
+Chemie ........................... - 2 2 - - (III)
+Biologie und Umweltkunde ......... 2 2 1 1 1 III
+Gesundheitslehre ................. - - - 1 - (III)
+Musikerziehung ................... 2 2 1 2 2 (Iva)
 Instrumentalunterricht
 1. Instrument *3)
-(Gitarre/Klavier) *2) ......... 2 1 1 0/1 - 4/5 IV
+(Gitarre/Klavier) *2) ......... 2 1 1 0/1 - IV
 2. Instrument *3)
-(Flöte/Akkordeon/Violine) *2) . - 1 1 1/0 - 3/2 IV
+(Flöte/Akkordeon/Violine) *2) . - 1 1 1/0 - IV
 Rhythmisch-musikalische
-Erziehung ........................ - 1 1 - - 2 IV
-Bildnerische Erziehung *3) ....... 2 2 2 2 0/2 8/10 (Iva)
-Werkerziehung *3) ................ 4 2 2 2 2/0 12/10 (IV)
-Leibeserziehung .................. 3 2 2 3 2 12 (IVa)
+Erziehung ........................ - 1 1 - - IV
+Bildnerische Erziehung *3) ....... 2 2 2 2 0/2 (Iva)
+Werkerziehung *3) ................ 4 2 2 2 2/0 (IV)
+Leibeserziehung .................. 3 2 2 3 2 (IVa)
 ---------------------------------------------------------------------
 B. Verbindliche Übungen *6)
 ---------------------------------------------------------------------
 Ergänzende berufskundliche
 Unterrichtsveranstaltungen
-Verkehrserziehung ................ 1 - - - - 1 IV
-Informatik ....................... 2 - - - - 2 II
+Verkehrserziehung ................ 1 - - - - IV
+Informatik ....................... 2 - - - - II
 Hauswirtschaftlich-
-gesundheitlicher Bereich ......... - 2 - - - 2 V
-Lernhilfe für die Grundschule .... - 1 - - - 1 III
+gesundheitlicher Bereich ......... - 2 - - - V
+Lernhilfe für die Grundschule .... - 1 - - - III
 Kommunikationstechniken und
-Gruppendynamik ................... - - - 1 - 1 III
-Buchhhaltung ..................... - - - - 1 1 III
+Gruppendynamik ................... - - - 1 - III
+Buchhhaltung ..................... - - - - 1 III
 ---------------------------------------------------------------------
-Gesamtwochenstundenzahl ... 36 38 37 37 36 184
+Gesamtwochenstundenzahl 33- 35- 34- 34- 34- 174 *6a)
+36 38 37 37 36
 ---------------------------------------------------------------------
 Wochenstundenzahl Lehrver-
 c) Freigegenstände *6) Klasse Summe pflich-
@@ -293,11 +299,12 @@ Musikerziehung ............ 2 2 - - - 4 (IVa)
 ---------------------------------------------------------------------
 *1) Praxiswochen: Acht Wochen, auf die einzelnen Klassen laut Lehrplan verteilt. Dazu drei Wochen Ferialpraktikum in der 3. Klasse und drei Wochen Ferialpraktikum in der 4.Klasse.
 *2) Der Schulleiter hat eines der in Klammer vorgesehenen Instrumente festzulegen.
-*3) In der 4. Klasse das „1. Instrument“ oder das
-- „2. Instrument“ und in der 5. Klasse Bildnerische Erziehung oder
+*3) In der 4. Klasse das „1. Instrument” oder das
+- „2. Instrument” und in der 5. Klasse Bildnerische Erziehung oder
 Werkerziehung nach Wahl der Schüler.
 *4) Kann auch als Mehrklassenkurs geführt werden. *5) Kann nur einmal im Rahmen der Ausbildung besucht werden. *6) Zur Erlassung schulautonomer Lehrplanbestimmungen siehe
 Abschnitt I Z 4.
+*6a) Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel abgewichen werden; die im Hinblick auf die Gesamtwochenstundenzahl erforderlichen Abweichungen von der Wochenstundenaufteilung in den einzelnen Pflichtgegenständen sind festzulegen; siehe Abschnitt I Z 4.
 *7) Als Klassen- oder Mehrklassenkurs durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf in jedem der in dieser Rubrik angeführten Unterrichtsgegenstände je Unterrichtsjahr und Klasse höchstens insgesamt dreimal für eine Kursdauer von jeweils höchstens 8 Wochen eingerichtet werden. Ein Schüler darf je Unterrichtsjahr höchstens insgesamt vier Kurse besuchen.
 
 ## Anl. 1/06
@@ -3080,7 +3087,7 @@ Bildungs- und Lehraufgabe, Lehrstoff, Didaktische Grundsätze:
 Ziel des Förderunterrichtes ist die Wiederholung und Einübung des vorauszusetzenden oder des im Unterricht des betreffenden Pflichtgegenstandes in der jeweiligen Klassen durchgenommenen Lehrstoffs für die Schüler, die vorübergehend von einem Leistungsabfall betroffen oder bedroht sind, wobei von der Voraussetzung auszugehen ist, daß es sich um geeignete und leistungswillige Schüler handelt. Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichts in dem betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 2/01
-<!-- {"label":"Anl. 2/01","id":"NOR12115213","since":"1999-09-01","amended_by":"BGBl. II Nr. 427/1998"} -->
+<!-- {"label":"Anl. 2/01","id":"NOR40042166","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 Anlage II
 -----------
@@ -3140,27 +3147,26 @@ In allen Unterrichtsgegenständen können in der Unterrichtsplanung berücksicht
 - - die Einbeziehung von Eltern und Experten in den Unterricht.
 Gemeinsame Planung mit Lehrern des eigenen Unterrichtsgegenstandes oder anderer Unterrichtsgegenstände sind wünschenswert.
 - 4. Schulautonome Lehrplanbestimmungen
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichtes (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lehr- und Arbeitsformen sowie der Lernorganisation.
-Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einem bestimmten Schulstandort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf einer an den Bedürfnissen der Schüler, der Schulpartner insgesamt sowie des schulischen Umfeldes orientierten Konzeptes.
-Abweichungen von der Stundentafel können durch schulautonome Lehrplanbestimmungen unter Beachtung der folgenden Einschränkungen vorgenommen werden:
-- 1. Der Pflichtgegenstand „Religion“ sowie diejenigen Pflichtgegenstände bzw. Lehrstoffe, die nicht bereits in dem vor dem Kolleg zurückgelegten Bildungsgang vorgesehen waren, sind von der autonomen Gestaltung ausgenommen,
-- 2. von den Summen der Wochenstundenzahlen der einzelnen Pflichtgegenstände und verbindlichen Übungen kann in einem Ausmaß von insgesamt höchstens sechs Wochenstunden abgewichen werden,
-- 3. die Summe der Wochenstundenzahlen des Pflichtgegenstandes Hort- und Heimpraxis darf nicht unterschritten werden,
-- 4. die in der Stundentafel vorgesehene Gesamtwochenstundenzahl aller Pflichtgegenstände und verbindlichen Übungen der viersemestrigen Kollegausbildung darf nicht überschritten werden,
-- 5. die Gesamtwochenstundenzahl der von der Autonomieregelung betroffenen Pflichtgegenstände und verbindlichen Übungen darf nicht auf weniger als vier Wochenstunden reduziert werden und
-- 6. die Summe der Wochenstunden der Pflichtgegenstände und verbindlichen Übungen pro Semester darf 40 Wochenstunden nicht überschreiten.
-Darüber hinaus kann die Ausbildungsdauer von Kollegs für Berufstätige um bis zu zwei Semester verlängert werden; diesfalls sind vorbehaltlich der sonstigen Möglichkeiten der schulautonomen Gestaltung des Lehrplanes jedenfalls die Wochenstunden und die Lehrstoffe auf die einzelnen Semester aufzuteilen. An den Kollegs für Berufstätige kann der Unterricht in geblockter Form angeboten werden.
-An Kollegs für Berufstätige kann durch schulautonome Lehrplanbestimmungen im Bereich der Pflichtgegenstände festgelegt werden, daß die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes erfolgt. In diesem Fall ist das Ausmaß des Fernunterrichtes entsprechend den regionalen Gegebenheiten und fachlichen Erfordernissen festzulegen; dabei soll die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertreffen.
-Die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes ist in einer Sozial- und in einer Individualphase so durchzuführen, daß die für diesen Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können. Die Individualphase hat grundsätzlich der selbständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der während der Sozialphase vorgestellten Materialien und Unterlagen in Form des Selbststudiums zu dienen, wobei die Schüler fachlich und andragogisch zu betreuen sind. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
-Im Rahmen der obgenannten Freiräume können durch schulautonome Lehrplanbestimmungen im Pflichtgegenstand „Instrumentalunterricht“ zusätzlich zu dem vom Schulleiter festgelegten Instrument als Alternative für den Schüler weitere im Lehrplan vorgesehene Instrumente festgelegt werden. Die Bildungs- und Lehraufgaben, die Aufteilung des Lehrstoffes sowie die didaktischen Grundsätze der schulautonom zusätzlich festgelegten Instrumente sind dem VI. Abschnitt zu entnehmen. Ferner können auch zusätzliche Pflichtgegenstände und verbindliche Übungen im Ausmaß von bis zu einer Wochenstunde pro Semester vorgesehen werden. Weiters können im Rahmen der lehrplanmäßig festgelegten Lehrstoffe Schwerpunkte sowie seminaristische Unterrichtsformen und Blockungen vorgesehen werden.
-Ferner können durch schulautonome Lehrplanbestimmungen zusätzliche Freigegenstände und unverbindliche Übungen sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen und unverbindlichen Übungen festgelegt werden, wobei das Bildungsziel des Kollegs für Sozialpädagogik, besondere einschlägige Interessen der Schüler sowie Bereiche des späteren Berufsfeldes zu beachten sind.
-Soweit im Rahmen schulautonomer Lehrplanbestimmungen lehrstoffmäßige Schwerpunktsetzungen im Bereich der Pflichtgegenstände und verbindlichen Übungen vorgenommen werden oder in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden, haben die schulautonomen Lehrplanbestimmungen auch die Bildungs- und Lehraufgabe, die Lehrstoffumschreibung und die didaktischen Grundsätze zu enthalten. Sofern durch die schulautonomen Lehrplanbestimmungen ein höheres Stundenausmaß vorgesehen wird, als für den Fall des Nichtbestehens schulautonomer Lehrplanbestimmungen in diesem Lehrplan vorgeschrieben wird, können durch die zusätzlichen Lehrplanbestimmungen zusätzliche Bildungs- und Lehraufgaben, didaktische Grundsätze und Lehrstoffumschreibungen vorgenommen werden.
-In diesem Zusammenhang sind folgende Gesichtspunkte von grundsätzlicher Bedeutung:
-- 1. Auf die Bildungsaufgabe der Bildungsanstalt für Sozialpädagogik ist Bedacht zu nehmen.
-- 2. Bei der Erweiterung des Lernangebotes im Rahmen bestehender Unterrichtsgegenstände hat es sich um eine vertiefende, besondere Interessen und Begabungen der Schüler sowie Bereiche des späteren Berufsfeldes berücksichtigende Erweiterung zu handeln.
-- 3. Bei der Schaffung von Unterrichtsgegenständen mit interdisziplinärem Charakter (Unterrichtsgegenstände, die Lernfelder mit fachübergreifendem Charakter umfassen, die im Rahmen der sonst angebotenen Unterrichtsgegenstände nicht oder innerhalb eines längeren Zeitraumes nicht systematisch angeboten werden können) ist wegen des gegebenen Zusammenhanges mit bestehenden Unterrichtsgegenständen auf die Vermeidung von Stoffwiederholungen zu achten und sind Entlastungsmöglichkeiten durch eine fächerübergreifende Abstimmung des Lehrstoffangebotes zu nützen.
-- 4. Bei der Schaffung von Unterrichtsgegenständen mit eigenständigem Charakter kommt der Unterordnung unter das Bildungsziel der Bildungsanstalt für Sozialpädagogik besondere Bedeutung zu.
-Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und Möglichkeiten der räumlichen und austattungsmäßigen Gegebenheiten der Schule zu beachten.
+4.1 Allgemeine Bestimmungen
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen in der Stundentafel Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand “Religion”), der verbindlichen Übungen, der Freigegenstände, der unverbindlichen Übungen sowie des Förderunterrichts, der Lern- und Arbeitsformen sowie der Lernorganisation.
+Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einen bestimmten Schulstandort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen Umfeldes orientierten Konzeptes.
+Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
+4.2 Schulautonome Abweichungen von der Stundentafel
+In der Stundentafel ist für die einzelnen Semester im Bereich der Pflichtgegenstände und verbindlichen Übungen die Gesamtwochenstundenzahl in einem Rahmen vorgegeben. Durch schulautonome Lehrplanbestimmungen sind die Wochenstunden der einzelnen Pflichtgegenstände und verbindlichen Übungen in den einzelnen Semestern innerhalb des in der Stundentafel für dieses Semester vorgesehenen Rahmens so festzulegen, dass die Gesamtwochenstundenzahl der Ausbildung erreicht wird.
+Dabei ist auf Basis eines pädagogischen Konzeptes sowie unter Abstimmung auf pädagogische Schwerpunktsetzungen vorzugehen. Die schulautonomen Lehrplanbestimmungen haben bei der Neufestsetzung der Wochenstundenaufteilung das allgemeine Bildungsziel des Lehrplans zu beachten.
+Die in der Stundentafel festgelegte Verteilung der Wochenstunden aller Pflichtgegenstände und verbindlichen Übungen kann nach Maßgabe folgender Bestimmungen schulautonom abgeändert werden:
+- 1. Der Pflichtgegenstand “Religion” ist von der schulautonomen Gestaltung ausgenommen,
+- 2. ein Pflichtgegenstand mit bis zu vier Gesamtwochenstunden (Summe der einzelnen Semester) darf um höchstens eine Wochenstunde, ein Pflichtgegenstand mit mehr als vier Gesamtwochenstunden (Summe der einzelnen Semester) um höchstens zwei Wochenstunden vermindert werden, wobei kein Pflichtgegenstand zur Gänze entfallen darf.
+Die in der Stundentafel festgelegte Verteilung der Wochenstunden aller Pflichtgegenstände auf die einzelnen Semester kann schulautonom abgeändert werden;
+Unterrichtsgegenstände mit nur einer Gesamtwochenstundenzahl sind zu vermeiden.
+Wird das Wochenstundenausmaß von Pflichtgegenständen abgeändert, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu ändern.
+Die schulautonome Stundentafel ist für einen gesamten Ausbildungsgang (1. bis 4. Semester) festzulegen und über den gesamten Ausbildungsgang beizubehalten.
+Darüber hinaus kann die Ausbildungsdauer von Kollegs für Berufstätige um bis zu zwei Semester verlängert werden; diesfalls sind vorbehaltlich der sonstigen Möglichkeiten der schulautonomen Gestaltung des Lehrplans jedenfalls die Wochenstunden und die Lehrstoffe auf die einzelnen Semester aufzuteilen. An den Kollegs für Berufstätige kann der Unterricht in geblockter Form angeboten werden.
+An Kollegs für Berufstätige kann durch schulautonome Lehrplanbestimmungen im Bereich der Pflichtgegenstände festgelegt werden, dass die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes erfolgt. In diesem Fall ist das Ausmaß des Fernunterrichtes entsprechend den regionalen Gegebenheiten und fachlichen Erfordernissen festzulegen; dabei soll die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertreffen.
+Die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes ist in einer Sozial- und in einer Individualphase so durchzuführen, dass die für diesen Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können. Die Individualphase hat grundsätzlich der selbständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der während der Sozialphase vorgestellten Materialien und Unterlagen in Form des Selbststudiums zu dienen, wobei die Schüler fachlich und andragogisch zu betreuen sind. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
+Im Rahmen der obgenannten Freiräume können durch schulautonome Lehrplanbestimmungen im Pflichtgegenstand “Instrumentalunterricht” zusätzlich zu den vom Schulleiter festgelegten Instrumenten als Alternative für den Schüler weitere im Lehrplan vorgesehene Instrumente festgelegt werden. Die Bildungs- und Lehraufgaben, die Aufteilung des Lehrstoffes sowie die didaktischen Grundsätze der schulautonom zusätzlich festgelegten Instrumente sind dem VI. Abschnitt zu entnehmen. Ferner können im Rahmen der lehrplanmäßig festgelegten Lehrstoffe Schwerpunkte gesetzt werden, darüber hinaus kann der Unterricht teilweise in geblockter Form angeboten werden.
+Ferner können durch schulautonome Lehrplanbestimmungen zusätzliche Freigegenstände und unverbindlichen Übungen sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen und unverbindlichen Übungen festgelegt werden wobei das Bildungsziel des Kollegs für Sozialpädagogik besonders einschlägige Interessen der Schüler sowie Bereiche des späteren Berufsfeldes zu beachten sind.
+Soweit im Rahmen schulautonomer Lehrplanbestimmungen lehrstoffmäßige Schwerpunktsetzungen im Bereich der Pflichtgegenstände und verbindlichen Übungen vorgenommen werden, haben die schulautonomen Lehrplanbestimmungen auch die Bildungs- und Lehraufgabe, die Lehrstoffumschreibung und die didaktischen Grundsätze zu enthalten.
 
 ## Anl. 2/02
 <!-- {"label":"Anl. 2/02","id":"NOR12112046","since":"1996-09-01","amended_by":"BGBl. Nr. 328/1996"} -->
@@ -3203,7 +3209,7 @@ Der Lernende soll laufend Auskunft über seinen jeweils momentanen Wissensstand 
 Die Erfolgskontrolle kann mündlich, schriftlich (auch in Form von Hausarbeiten) bzw. anonym als Selbstkontrolle der Lernenden, als Beobachtung zB bei Fertigkeiten in neuen Situationen oder in der Gruppenarbeit und/oder am Gegenstand selbst, bei der Herstellung eines Werkstückes erfolgen.
 
 ## Anl. 2/04
-<!-- {"label":"Anl. 2/04","id":"NOR12115215","since":"1999-09-01","amended_by":"BGBl. II Nr. 427/1998"} -->
+<!-- {"label":"Anl. 2/04","id":"NOR40042168","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 **IV. STUNDENTAFEL**
 **(Gesamtstundenzahl und Stundenausmaß der einzelnen**
@@ -3222,39 +3228,39 @@ Pädagogische
 Psychiologie,
 Pädagogische
 Soziologie,
-Philosophie) *2) ..... 4(+2) 4(+2) 4 4 16(+4) II *2)
-*2) *2) *2)
+Philosophie) *2) ..... 4(+2) 4(+2) 4 4 II *2)
+*2) *2)
 Heil- und
-Sonderpädagogik ...... 1 1 2 2 6 II
-Didaktik ............. 5 5 6 6 22 II
+Sonderpädagogik ...... 1 1 2 2 II
+Didaktik ............. 5 5 6 6 II
 Hort- und
-Heimpraxis *3) ....... 6 6 6 6 24 III
+Heimpraxis *3) ....... 6 6 6 6 III
 Deutsch (Lernhilfe,
 Sprecherziehung,
 Kinder- und
-Jugendliteratur) ..... 3 3 2 2 10 I
+Jugendliteratur) ..... 3 3 2 2 I
 Lebende Fremdsprache
-(Lernhilfe) .......... 1 1 1 1 4 (I)
+(Lernhilfe) .......... 1 1 1 1 (I)
 Rechtskunde und
-Politische Bildung ... - - 2 2 4 III
+Politische Bildung ... - - 2 2 III
 Mathematik
-(Lernhilfe) .......... 1 1 1 1 4 (II)
+(Lernhilfe) .......... 1 1 1 1 (II)
 Biologie und
-Umweltkunde *2) ...... (2) (2) (2) (2) (8) III
-*2) *2) *2) *2) *2)
-Gesundheitslehre ..... - 1 1 1 3 (III)
-Musikerziehung ....... 2 2 2 2 8 (Iva)
+Umweltkunde *2) ...... (2) (2) (2) (2) III
+*2) *2) *2) *2)
+Gesundheitslehre ..... - 1 1 1 (III)
+Musikerziehung ....... 2 2 2 2 (Iva)
 Instrumentalunterricht
 (Gitarre/Klavier/
 Akkordeon/Flöte/
-Violine) *3a) ........ 2 2 1 1 6 IV
+Violine) *3a) ........ 2 2 1 1 IV
 IVRhythmisch-
 musikalische
-Erziehung ............ 1 1 1 1 4 IV
+Erziehung ............ 1 1 1 1 IV
 Bildnerische
-Erziehung ............ 2 2 2 2 8 (Iva)
-Werkerziehung ........ 5 4 2 2 13 (IV)
-Leibeserziehung ...... 2 2 2 2 8 (Iva)
+Erziehung ............ 2 2 2 2 (Iva)
+Werkerziehung ........ 5 4 2 2 (IV)
+Leibeserziehung ...... 2 2 2 2 (Iva)
 ---------------------------------------------------------------------
 B. Verbindliche
 Übungen *1)
@@ -3266,21 +3272,24 @@ veranstaltungen
 Hauswirt-
 schaftlich-
 gesundheitlicher
-Bereich ............ 2 - - - 2 V
+Bereich ............ 2 - - - V
 Kommunikations-
 techniken und
 Gruppendynamik/
 Verkehrserziehung
-*9) ................ - 1 - - 1 III/IV
-Buchführung ........ - - 1 - 1 II
+*9) ................ - 1 - - III/IV
+Buchführung ........ - - 1 - II
 Spezielle
 fächerüber-
 greifende
-Aspekte ............ - - - 1 1 IV
+Aspekte ............ - - - 1 IV
 ---------------------------------------------------------------------
-Gesamtwochenstunden-
-zahl *2) 39(+4) 38(+4) 38(+2) 38(+2) 153(+12)
-*2) *2) *2) *2) *2)
+Gesamtwochen-
+stundenzahl *2) 35-39 (+4) *2) (Anm.: 1. Klasse)
+34-38 (+4) *2) (Anm.: 2. Klasse)
+34-38 (+2) *2) (Anm.: 3. Klasse)
+34-38 (+2) *2) (Anm.: 4. Klasse)
+149 *2a) (+12) *2) (Anm.: Summe)
 ---------------------------------------------------------------------
 C. Freigegenstände *1)
 ---------------------------------------------------------------------
@@ -3327,6 +3336,7 @@ Lernhilfe *8) ........ 1 1 1 1 4 III
 ---------------------------------------------------------------------
 *1) Zur Erlassung schulautonomer Lehrpläne siehe Abschnitt I Z 4. *2) Falls der Unterrichtsgegenstand bzw. der Lehrstoff nicht
 bereits in dem vor dem Kolleg zurückgelegten Bildungsgang vorgesehen war (Philosophie: LVG III).
+*2a) Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel abgewichen werden; die im Hinblick auf die Gesamtwochenstundenzahl erforderlichen Abweichungen von der Wochenstundenaufteilung in den einzelnen Pflichtgegenständen und verbindlichen Übungen sind festzulegen; siehe Abschnitt I Z 4.
 *3) Praxiswochen: Sieben Wochen, auf die einzelnen Semester laut Lehrplan verteilt, dazu drei Wochen Ferialpraxis.
 *3a) Der Schulleiter hat eines der in Klammer vorgesehenen Instrumente festzulegen.
 *4) Kann nur einmal im Rahmen der Ausbildung im 1. und 2. oder 3. und 4. Semester besucht werden.
@@ -4766,7 +4776,7 @@ Bildungs- und Lehraufgabe, Lehrstoff, Didaktische Grundsätze:
 Ziel des Förderunterrichtes ist die Wiederholung und Einübung des vorauszusetzenden oder des im Unterricht des betreffenden Pflichtgegenstandes „Musikerziehung” oder des Lernhilfebereiches im jeweiligen Semester durchgenommenen Lehrstoffs für die Schüler, die vorübergehend von einem Leistungsabfall betroffen oder bedroht sind, wobei von der Voraussetzung auszugehen ist, daß es sich um geeignete und leistungswillige Schüler handelt. Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichts in dem betreffenden Pflichtgegenstand verwendet werden, soll jedoch die Vorbildung der Kollegschüler berücksichtigen.
 
 ## Anl. 3/1
-<!-- {"label":"Anl. 3/1","id":"NOR12112055","since":"1996-09-01","amended_by":"BGBl. Nr. 328/1996"} -->
+<!-- {"label":"Anl. 3/1","id":"NOR40042169","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 Anlage III
 ------------
@@ -4781,21 +4791,27 @@ Siehe den Lehrplan des Kollegs für Sozialpädagogik.
 - 3. Unterrichtsplanung
 Siehe den Lehrplan des Kollegs für Sozialpädagogik.
 - 4. Schulautonome Lehrplanbestimmungen
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichtes (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lehr- und Arbeitsformen sowie der Lernorganisation.
-Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einem bestimmten Schulstandort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf einer an den Bedürfnissen der Schüler, der Schulpartner insgesamt sowie des schulischen Umfeldes orientierten Konzeptes.
-In diesem Sinne können - ausgenommen im Pflichtgegenstand „Religion“ - durch schulautonome Lehrplanbestimmungen abweichend von der Stundentafel und von der Lehrstoffumschreibung in den einzelnen Pflichtgegenständen Verschiebungen der Anzahl der Semesterwochenstunden und Lehrinhalte allenfalls mit lehrstoffmäßigen Schwerpunktsetzungen sowie seminaristische Unterrichtsformen und Blockungen vorgesehen werden. Des weiteren können, bei gleichzeitiger Herabsetzung von schon bestehenden Pflichtgegenständen, zusätzliche Pflichtgegenstände und verbindliche Übungen geschaffen werden. Die gänzliche Streichung eines in der Stundentafel vorgesehenen Pflichtgegenstandes ist unzulässig. Die Summe der Wochenstunden in den einzelnen Semestern darf hiebei um höchstens zwei Wochenstunden gegenüber der in der Stundentafel vorgesehenen Summe der Wochenstunden pro Semester abweichen. Die Summe der Pflichtgegenstände (einschließlich allfälliger verbindlicher Übungen) darf die im Abschnitt IV (Stundentafel) ausgewiesenen Gesamtwochenstunden nicht überschreiten.
-Darüber hinaus kann die Ausbildungsdauer des Lehrganges zur Ausbildung von Erziehern zu Sondererziehern für Berufstätige um bis zu zwei Semester verlängert werden; diesfalls sind vorbehaltlich der sonstigen Möglichkeiten der schulautonomen Gestaltung des Lehrplanes jedenfalls die Wochenstunden und die Lehrstoffe auf die einzelnen Semester aufzuteilen. An dem Lehrgang zur Ausbildung von Sondererziehern für Berufstätige kann der Unterricht in geblockter Form angeboten werden.
-Durch schulautonome Lehrplanbestimmungen kann im Bereich der Pflichtgegenstände festgelegt werden, daß die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes erfolgt. In diesem Fall ist das Ausmaß des Fernunterrichtes entsprechend den regionalen Gegebenheiten und fachlichen Erfordernissen festzulegen; dabei soll die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertreffen.
-Die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes ist in einer Sozial- und in einer Individualphase so durchzuführen, daß die für diesen Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können. Die Individualphase hat grundsätzlich der selbständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der während der Sozialphase vorgestellten Materialien und Unterlagen in Form des Selbststudiums zu dienen, wobei die Schüler fachlich und andragogisch zu betreuen sind. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
-Ferner können durch schulautonome Lehrplanbestimmungen zusätzliche Freigegenstände und unverbindliche Übungen sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen und unverbindlichen Übungen festgelegt werden, wobei das Bildungsziel des Lehrganges zur Ausbildung von Sondererziehern, besondere einschlägige Interessen der Schüler sowie Bereiche des späteren Berufsfeldes zu beachten sind.
-Soweit im Rahmen schulautonomer Lehrplanbestimmungen lehrstoffmäßige Schwerpunktsetzungen im Bereich der Pflichtgegenstände vorgenommen werden oder in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden, haben die schulautonomen Lehrplanbestimmungen auch die Bildungs- und Lehraufgabe, die Lehrstoffumschreibung und die didaktischen Grundsätze zu enthalten. Sofern durch die schulautonomen Lehrplanbestimmungen ein höheres Stundenausmaß in einzelnen Unterrichtsgegenständen vorgesehen wird als für den Fall des Nichtbestehens schulautonomer Lehrplanbestimmungen in diesem Lehrplan vorgeschrieben wird, können durch die zusätzlichen Lehrplanbestimmungen zusätzliche Bildungs- und Lehraufgaben, didaktische Grundsätze und Lehrstoffumschreibungen vorgenommen werden.
-In diesem Zusammenhang sind folgende Gesichtspunkte von grundsätzlicher Bedeutung:
-- 1. Auf die Bildungsaufgabe des Lehrganges zur Ausbildung von Erziehern zu Sondererziehern ist Bedacht zu nehmen.
-- 2. Bei der Erweiterung des Lernangebotes im Rahmen bestehender Unterrichtsgegenstände hat es sich um eine vertiefende, besondere Interessen und Begabungen der Schüler sowie Bereiche des späteren Berufsfeldes berücksichtigende Erweiterung zu handeln.
-- 3. Bei der Schaffung von Unterrichtsgegenständen mit interdisziplinärem Charakter (Unterrichtsgegenstände, die Lernfelder mit fachübergreifendem Charakter umfassen, die im Rahmen der sonst angebotenen Unterrichtsgegenstände nicht oder innerhalb eines längeren Zeitraumes nicht systematisch angeboten werden können) ist wegen des gegebenen Zusammenhanges mit bestehenden Unterrichtsgegenständen auf die Vermeidung von Stoffwiederholungen zu achten und sind Entlastungsmöglichkeiten durch eine fächerübergreifende Abstimmung des Lehrstoffangebotes zu nützen.
-- 4. Bei der Schaffung von Unterrichtsgegenständen mit eigenständigem
-Charakter kommt der Unterordnung unter das Bildungsziel des Lehrganges zur Ausbildung von Erziehern zu Sondererziehern besondere Bedeutung zu.
-Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
+4.1 Allgemeine Bestimmungen
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen in der Stundentafel Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand “Religion”), der Freigegenstände, der unverbindlichen Übungen der Lern- und Arbeitsformen sowie der Lernorganisation.
+Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einen bestimmten Schulstandort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen Umfeldes orientierten Konzeptes.
+Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
+4.2 Schulautonome Abweichungen von der Stundentafel
+In der Stundentafel ist für die einzelnen Semester im Bereich der Pflichtgegenstände die Gesamtwochenstundenzahl in einem Rahmen vorgegeben. Durch schulautonome Lehrplanbestimmungen sind die Wochenstunden der einzelnen Pflichtgegenstände in den einzelnen Semestern innerhalb des in der Stundentafel für dieses Semester vorgesehenen Rahmens so festzulegen, dass die Gesamtwochenstundenzahl der Ausbildung erreicht wird.
+Dabei ist auf Basis eines pädagogischen Konzepts sowie unter Abstimmung auf pädagogische Schwerpunktsetzungen vorzugehen. Die schulautonomen Lehrplanbestimmungen haben bei der Neufestsetzung der Wochenstundenaufteilung das allgemeine Bildungsziel des Lehrplans zu beachten.
+Die in der Stundentafel festgelegte Verteilung der Wochenstunden aller Pflichtgegenstände kann nach Maßgabe folgender Bestimmungen schulautonom abgeändert werden:
+- 1. Der Pflichtgegenstand “Religion” ist von der schulautonomen Gestaltung ausgenommen,
+- 2. ein Pflichtgegenstand mit bis zu vier Gesamtwochenstunden (Summe der einzelnen Semester) darf um höchstens eine Wochenstunde, ein Pflichtgegenstand mit mehr als vier Gesamtwochenstunden (Summe der einzelnen Semester) um höchstens zwei Wochenstunden vermindert werden, wobei kein Pflichtgegenstand zur Gänze entfallen darf.
+Die in der Stundentafel festgelegte Verteilung der Wochenstunden aller Pflichtgegenstände auf die einzelnen Semester kann schulautonom abgeändert werden;
+Unterrichtsgegenstände mit nur einer Gesamtwochenstundenzahl sind zu vermeiden.
+Wird das Wochenstundenausmaß von Pflichtgegenständen abgeändert, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu ändern.
+Die schulautonome Stundentafel ist für einen gesamten Ausbildungsgang (1. bis 4. Semester) festzulegen und über den gesamten Ausbildungsgang beizubehalten.
+Darüber hinaus kann die Ausbildungsdauer des Lehrganges zur Ausbildung von Erziehern zu Sondererziehern für Berufstätige um bis zu zwei Semester verlängert werden; diesfalls sind vorbehaltlich der sonstigen Möglichkeiten der schulautonomen Gestaltung des Lehrplanes jedenfalls die Wochenstunden und die Lehrstoffe auf die einzelnen Semester aufzuteilen. An dem Lehrgang zur Ausbildung von Erziehern zu Sondererziehern für Berufstätige kann der Unterricht in geblockter Form angeboten werden.
+Durch schulautonome Lehrplanbestimmungen kann im Bereich der Pflichtgegenstände festgelegt werden, dass die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes erfolgt. In diesem Fall ist das Ausmaß des Fernunterrichtes entsprechend den regionalen Gegebenheiten und fachlichen Erfordernissen festzulegen; dabei soll die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertreffen.
+Die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes ist in einer Sozial- und in einer Individualphase so durchzuführen, dass die für diesen Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können. Die Individualphase hat grundsätzlich der selbständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der während der Sozialphase vorgestellten Materialien und Unterlagen in Form des Selbststudiums zu dienen, wobei die Schüler fachlich und andragogisch zu betreuen sind. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
+Im Rahmen der obgenannten Freiräume können durch schulautonome Lehrplanbestimmungen im Pflichtgegenstand “Instrumentalunterricht” zusätzlich zu den vom Schulleiter festgelegten Instrumenten als Alternative für den Schüler weitere im Lehrplan vorgesehene Instrumente festgelegt werden. Die Bildungs- und Lehraufgaben, die Aufteilung des Lehrstoffes sowie die didaktischen Grundsätze der schulautonom zusätzlich festgelegten Instrumente sind dem VI. Abschnitt zu entnehmen. Ferner können im Rahmen der lehrplanmäßig festgelegten Lehrstoffe Schwerpunkte gesetzt werden, darüber hinaus kann der Unterricht teilweise in geblockter Form angeboten werden.
+Durch schulautonome Lehrplanbestimmungen kann die Praxis darüber hinaus unter Berücksichtigung der regionalen Gegebenheiten und der zur Verfügung stehenden Praxis- und Besuchsstätten zum Teil geblockt werden.
+Ferner können durch schulautonome Lehrplanbestimmungen zusätzliche Freigegenstände und unverbindliche Übungen sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen und unverbindlichen Übungen festgelegt werden, wobei das Bildungsziel des Lehrgangs zur Ausbildung von Erziehern zu Sondererziehern, besonders einschlägige Interessen der Schüler sowie Bereiche des späteren Berufsfeldes zu beachten sind.
+Soweit im Rahmen schulautonomer Lehrplanbestimmungen lehrstoffmäßige Schwerpunktsetzungen im Bereich der Pflichtgegenstände vorgenommen werden, haben die schulautonomen Lehrplanbestimmungen auch die Bildungs- und Lehraufgabe, die Lehrstoffumschreibung und die didaktischen Grundsätze zu enthalten.
 
 ## Anl. 3/2
 <!-- {"label":"Anl. 3/2","id":"NOR12112056","since":"1996-09-01","amended_by":"BGBl. Nr. 328/1996"} -->
@@ -4810,7 +4826,7 @@ III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 Siehe den Lehrplan des Kollegs für Sozialpädagogik.
 
 ## Anl. 3/4
-<!-- {"label":"Anl. 3/4","id":"NOR12112058","since":"1996-09-01","amended_by":"BGBl. Nr. 328/1996"} -->
+<!-- {"label":"Anl. 3/4","id":"NOR40042170","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 **IV. STUNDENTAFEL**
 **(Gesamtstundenzahl und Stundenausmaß der einzelnen**
@@ -4826,50 +4842,50 @@ Religion .................. 1 1 1 1 4 (III)
 ---------------------------------------------------------------------
 Ausbildungsbereich A
 ---------------------------------------------------------------------
-Heil- und Sonderpädagogik . 2 2 2 2 8 II
+Heil- und Sonderpädagogik . 2 2 2 2 II
 Grundprobleme der
-Behindertenpädagogik ...... 4 - - - 4 II
+Behindertenpädagogik ...... 4 - - - II
 Heil- und
 sonderpädagogische
-Einrichtungen ............. 2 2 1 1 6 III
+Einrichtungen ............. 2 2 1 1 III
 Biologisch-medizinische
-Grundlagen ................ 4 - - - 4 II
+Grundlagen ................ 4 - - - II
 Aspekte der
-Entwicklungspsychologie ... - - 2 2 4 II
+Entwicklungspsychologie ... - - 2 2 II
 Aspekte der
-Tiefenpsychologie ......... - - 2 2 4 II
+Tiefenpsychologie ......... - - 2 2 II
 Aspekte der
-Sozialpädagogik ........... - - 2 2 4 II
-Spezielle Rechtskunde ..... - - - 2 2 III
+Sozialpädagogik ........... - - 2 2 II
+Spezielle Rechtskunde ..... - - - 2 III
 ---------------------------------------------------------------------
 Ausbildungsbereich B
 ---------------------------------------------------------------------
-Spezielle Didaktik ........ 3 3 3 3 12 II
+Spezielle Didaktik ........ 3 3 3 3 II
 Arbeitsweisen
 einschlägiger
-Facheinrichtungen ......... 4 4 2 2 12 IV
-Sonderschulpädagogik ...... - 1 - - 1 III
+Facheinrichtungen ......... 4 4 2 2 IV
+Sonderschulpädagogik ...... - 1 - - III
 Psychologische und
 psychotherapeutische
-Behandlungsmethoden ....... 4 - - - 4 III
+Behandlungsmethoden ....... 4 - - - III
 Methoden der Heil- und
-Sondererziehung ........... - 2 - - 2 III
+Sondererziehung ........... - 2 - - III
 Einführung in funktionell
 therapeutische Methoden:
-Kognitives Training ..... - - 3 - 3 IV
-Bewegungstherapie ....... - - 3 - 3 IV
-Ergotherapie ............ - 3 - - 3 IV
-Musiktherapie ........... - - 3 - 3 IV
+Kognitives Training ..... - - 3 - IV
+Bewegungstherapie ....... - - 3 - IV
+Ergotherapie ............ - 3 - - IV
+Musiktherapie ........... - - 3 - IV
 Rhythmisch-musikalische
-Erziehung ............... - 3 - - 3 IV
-Logopädie ............... - 3 - - 3 IV
+Erziehung ............... - 3 - - IV
+Logopädie ............... - 3 - - IV
 ---------------------------------------------------------------------
 Ausbildungsbereich C
 ---------------------------------------------------------------------
 Spezielle Hort- und
-Heimpraxis ................ 6 6 6 6 24 III
+Heimpraxis ................ 6 6 6 6 III
 ---------------------------------------------------------------------
-Gesamtwochenstundenzahl ... 30 30 30 23 113
+Gesamtwochenstundenzahl 26-30 27-30 27-30 20-23 109 *2)
 ---------------------------------------------------------------------
 B. Freigegenstände *1)
 ---------------------------------------------------------------------
@@ -4889,7 +4905,7 @@ Seminar ................... - - 1 1 2 IV
 Spezielle Erste Hilfe ..... 2 - - - 2 IV
 Spezielle Leibeserziehung . - 2 - - 2 (IVa)
 ---------------------------------------------------------------------
-*1) Zur Erlassung schulautonomer Lehrpläne siehe Abschnitt I Z 4.
+*1) Zur Erlassung schulautonomer Lehrpläne siehe Abschnitt I Z 4. *2) Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel abgewichen werden; die im Hinblick auf die Gesamtwochenstundenzahl erforderlichen Abweichungen von der Wochenstundenaufteilung in den einzelnen Pflichtgegenständen sind festzulegen; siehe Abschnitt I Z 4.
 
 ## Anl. 3/5
 <!-- {"label":"Anl. 3/5","id":"NOR12112059","since":"1996-09-01","amended_by":"BGBl. Nr. 328/1996"} -->
