@@ -3982,6 +3982,13 @@ Sicherung des dringenden Wohnbedürfnisses eines Ehegatten
 (3) Von der Anhörung des Antragsgegners vor Erlassung der einstweiligen Verfügung ist insbesondere abzusehen, wenn zu besorgen ist, daß dadurch der Zweck der einstweiligen Verfügung vereitelt würde.
 (4) Die Zeit, für die die einstweilige Verfügung getroffen wird, darf über den Zeitpunkt nicht hinausgehen, ab dem ein die Ehewohnung betreffender Anspruch im Zusammenhang mit einem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe nicht mehr geltend gemacht werden kann oder ein Verfahren darüber rechtskräftig beendet ist.
 
+## § 382f
+<!-- {"label":"§ 382f","id":"NOR40046914","since":"2005-01-01","amended_by":"BGBl. I Nr. 113/2003"} -->
+
+**Einstweiliger Mietzins**
+§ 382f. (1) Ist zwischen den Parteien eines dem Mietrechtsgesetz gänzlich unterliegenden Hauptmietvertrags über eine Wohnung oder eine Geschäftsräumlichkeit ein Verfahren über eine Kündigung nach § 30 Abs. 2 Z 1 MRG oder über eine Räumungsklage wegen Mietzinsrückstandes gemäß § 1118 ABGB anhängig, so hat das Gericht auf Antrag des Vermieters dem Hauptmieter die Zahlung eines einstweiligen Mietzinses aufzutragen, sofern der Vermieter bescheinigt, dass der Mieter seine Pflicht zur Bezahlung des vertraglich vereinbarten oder des nach den Bestimmungen des Mietrechtsgesetzes erhöhten Hauptmietzinses zuzüglich Betriebskosten und öffentlicher Abgaben verletzt.
+(2) Der einstweilige Mietzins nach Abs. 1 ist mit dem in § 45 Abs. 1 oder 2 MRG für den jeweiligen Mietgegenstand vorgesehenen Betrag zuzüglich des im Antragszeitpunkt für den Mietgegenstand vorgeschriebenen gleichbleibenden Teilbetrags an Betriebskosten und öffentlichen Abgaben nach § 21 Abs. 3 MRG festzusetzen. Liegt aber der vertraglich vereinbarte Hauptmietzins unter dem für den Mietgegenstand geltenden Betrag nach § 45 Abs. 1 oder 2 MRG, so ist der Festsetzung des einstweiligen Mietzinses die Mietzinsvereinbarung zugrunde zu legen. § 15 Abs. 2 MRG ist anzuwenden. Bei einer Wohnung ist für die Bescheinigung der Ausstattungskategorie deren Anführung in der Mietvertragsurkunde ausreichend.
+
 ## § 383
 <!-- {"label":"§ 383","id":"NOR40009626","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
@@ -4269,13 +4276,10 @@ In-Kraft-Treten und Übergangsbestimmungen zur EO-Novelle 2003
 ## Art. 10 § 2
 <!-- {"label":"Art. 10 § 2","id":"NOR40048047","since":"2005-01-01"} -->
 
-**(Anm.: Zu den §§ 1, 35, 36 und 299, RGBl. Nr. 79/1896)**
-§ 2. Es sind anzuwenden
-- 1. die Art. I Z 1 (§ 5a ASGG), 2 (§ 7 ASGG), 16 lit. a (§ 39 Abs. 5 ASGG), 17 lit. a (§ 40 Abs. 2 ASGG), 18 (hinsichtlich des § 44 Abs. 2 ASGG), 26 (§ 72 ASGG) und 28 lit. a (§ 75 Abs. 1 ASGG), III Z 3 (§ 35 EO) und 4 (§ 36 EO), IV Z 1 (§ 111 KO), 3 (§ 178 KO) und 4 (§ 179 KO) und IX (GGG) auf Verfahren, in denen die Klage nach dem 31. Dezember 1994 bei Gericht eingelangt ist;
-(Anm.: Z 2 bis 17 betreffen andere Rechtsvorschriften)
-- 18. der Art. III Z 1 (§ 1 Z 11 EO) auch auf Bescheide der Versicherungsträger, die vor dem 1. Jänner 1995 erlassen worden sind;
-- 19. der Art. III Z 7 (§ 299 EO), wenn der Unterbrechungsgrund nach dem 30. September 1994 eingetreten ist;
-(Anm.: Z 20 und 21 betreffen andere Rechtsvorschriften)
+**Übergangsbestimmungen**
+**(Anm.: Zu § 382f, RGBl. Nr. 79/1896)**
+§ 2. (1) Dieses Bundesgesetz ist – soweit im Folgenden nicht anderes bestimmt wird – auch auf Verfahren anzuwenden, die vor seinem In-Kraft-Treten anhängig geworden sind.
+(Anm.: Abs. 2 bis 4 betreffen andere Rechtsvorschriften)
 
 ## Art. 10 § 3
 <!-- {"label":"Art. 10 § 3","id":"NOR12160306","since":"1995-01-01"} -->
