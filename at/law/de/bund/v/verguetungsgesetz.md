@@ -222,6 +222,12 @@ ABSCHNITT IV.
 **Übergangs- und Schlußbestimmungen.**
 § 29. Unbeschadet der Bestimmungen des § 30 und des § 32 können gegen den Bund wegen oder infolge einer Inanspruchnahme von Sachen durch die Streitkräfte oder Dienststellen einer Besatzungsmacht und deren Angehörige oder aus dem Abschluß von Verträgen nach § 13 andere Ansprüche als die auf Vergütung nach diesem Bundesgesetz nicht geltend gemacht werden, gleichviel ob eine Inanspruchnahme auf Grund bundesrechtlicher Vorschriften erfolgt ist oder nicht. Den Verträgen gemäß § 13 sind Verträge gleichzuhalten, die der Bund mit den Streitkräften oder Dienststellen der Vereinigten Staaten von Amerika vor dem Inkrafttreten dieses Bundesgesetzes über in Anspruch genommene Sachen abgeschlossen hat.
 
+## § 30
+<!-- {"label":"§ 30","id":"NOR40026640","since":"1957-07-31","amended_by":"BGBl. Nr. 168/1957"} -->
+
+§ 30. (1) Sind Sachen vor Inkrafttreten dieses Bundesgesetzes auf Grund bundesrechtlicher Vorschriften in Anspruch genommen worden, so sind auf Vergütungsansprüche für die Zeit bis zum Inkrafttreten dieses Bundesgesetzes die bisher geltenden Vorschriften anzuwenden; handelt es sich aber um Vergütungsansprüche wegen der Inanspruchnahme von Sachen für Zwecke einer Besatzungsmacht, so ist § 18 Abs. 2, erster Satz, anzuwenden.
+(2) Die Geltendmachung von Ansprüchen auf Entschädigung für Schäden, die wegen oder infolge einer Inanspruchnahme durch eine Besatzungsmacht verursacht worden sind, wird durch ein besonderes Bundesgesetz geregelt; sie können im Verwaltungsverfahren auch dann nicht geltend gemacht werden, wenn eine Inanspruchnahme nach bundesrechtlichen Vorschriften erfolgt ist.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40026641","since":"1955-04-01"} -->
 
