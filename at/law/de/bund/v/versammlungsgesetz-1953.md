@@ -17,6 +17,11 @@ language_status: "official"
 
 § 1. Versammlungen sind nach Maßgabe der Bestimmungen dieses Gesetzes gestattet.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12006447","since":"1965-04-14","amended_by":"BGBl. Nr. 69/1965"} -->
+
+§ 3. (Anm.: aufgehoben durch den Verfassungsgerichtshof, BGBl. Nr. 69/1965)
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12004655","since":"1953-08-08"} -->
 
