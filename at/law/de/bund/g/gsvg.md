@@ -1967,7 +1967,7 @@ Anm. 4: für 1999: 24 360 S)
 (2) Nach Anfall einer Pension aus einem Versicherungsfall des Alters nach diesem Bundesgesetz, nach dem Allgemeinen Sozialversicherungsgesetz mit Ausnahme des Knappschaftssoldes oder nach dem Bauern-Sozialversicherungsgesetz sowie nach dem Anfall einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit nach dem Allgemeinen Sozialversicherungsgesetz oder aus dem Versicherungsfall der Erwerbsunfähigkeit nach dem Bauern-Sozialversicherungsgesetz kann ein Anspruch auf Erwerbsunfähigkeitspension nicht mehr entstehen.
 (3) Ein Pensionsbezieher, dem Maßnahmen der Rehabilitation gewährt worden sind (§ 157 Abs. 1), hat Anspruch auf Erwerbsunfähigkeitspension, wenn
 - 1. durch diese Maßnahmen das im § 157 Abs. 3 angestrebte Ziel erreicht wurde;
-- 2. er als erwerbsunfähig im Sinne des § 133 Abs. 3 gilt;
+- 2. er als erwerbsunfähig im Sinne des § 133 Abs. 4 gilt;
 - 3. er während des Anspruches auf Pension mindestens 36 Beitragsmonate der Pflichtversicherung durch eine selbständige Erwerbstätigkeit erworben hat und
 - 4. er zu dieser Erwerbstätigkeit durch die Rehabilitation in der Unfallversicherung nach dem Allgemeinen Sozialversicherungsgesetz oder in der Pensionsversicherung nach diesem Bundesgesetz befähigt wurde.
 Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 113 Abs. 1 Z. 2 entsprechend.
@@ -3656,7 +3656,7 @@ gebührt zu der im Jänner 1997 bzw. Juli 1997 auszuzahlenden Pension eine zusä
 (17) § 156 ist für die zusätzliche Ausgleichszulage nicht anzuwenden. Der Aufwand ist vom Bund zu tragen.
 (18) Für Personen, die am 1. September 1996 das 60. Lebensjahr (bei Männern) bzw. das 55. Lebensjahr (bei Frauen) bereits vollendet haben, sind die Bestimmungen über die Pensionsberechnung nach der am 31. August 1996 geltenden Rechtslage weiterhin anzuwenden, sofern dies für den Versicherten (die Versicherte) günstiger ist.
 (19) Bei Versicherungsfällen mit einem Stichtag vom 1. September 1996 bis zum 1. Dezember 1996 ist § 259 Abs. 6 in der Fassung des Bundesgesetzes BGBl. Nr. 336/1993 mit der Maßgabe anzuwenden, daß an die Stelle der für die Bemessung der Pension maßgeblichen Bestimmungen, die ab 1. Juli 1993 gegolten haben, jene Bestimmungen treten, die am 1. September 1996 gemäß dem Bundesgesetz BGBl. Nr. 201/1996 in Kraft treten; § 259 Abs. 7 in der Fassung des Bundesgesetzes BGBl. Nr. 336/1993 ist mit der Maßgabe anzuwenden, daß anstelle der Pension, die auf Grund der ab 1. Juli 1993 geltenden Rechtslage gebühren würde, jene Pension tritt, die ab 1. September 1996 gebühren würde.
-(20) Für weibliche Versicherte, die am 1. September 1996 das 55. Lebensjahr bereits vollendet haben, ist § 131c in Verbindung mit § 120 in der am 31. August 1996 geltenden Fassung weiterhin anzuwenden.
+(Anm.: Abs. 20 aufgehoben durch BGBl. I Nr. 100/2001)
 (21) Für Personen, denen vor dem 1. Jänner 1996 ein Arbeitslosengeld gemäß § 18 Abs. 2 lit. c des Arbeitslosenversicherungsgesetzes 1977 in der am 31. Juli 1993 geltenden Fassung zuerkannt wurde, ist § 131c Abs. 1 in der am 31. August 1996 geltenden Fassung weiterhin anzuwenden.
 
 ## § 267
