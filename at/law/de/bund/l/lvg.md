@@ -70,11 +70,3 @@ Nr.201/1969)
 Auf ... Landesvertragslehrer (§1 des Landesvertragslehrergesetzes
 1966, BGBl. Nr.172) ... sind die §§17 bis 19 BDG1979 und §13
 Abs.5 bis 9 des Gehaltsgesetzes1956 sinngemäß mit der Maßgabe anzuwenden, daß der Bemessung der Dienstbezüge nach §13 Abs.6 des Gehaltsgesetzes1956 das Ausmaß der Ruhebezüge zugrunde zu legen ist, das sich für sie bei Anwendung des Pensionsgesetzes, BGBl. Nr.340/1965, und des Nebengebührenzulagengesetzes ergäbe. Bei der Anwendung aller sozialversicherungsrechtlichen Vorschriften ist von jener Bezugshöhe auszugehen, die sich ohne die Anwendung des §13 Abs.5 und 6 des Gehaltsgesetzes1956 oder ohne die Anwendung gleichartiger landesgesetzlicher Regelungen ergeben hätte.
-
-## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12161346","since":"1983-09-01"} -->
-
-**ArtikelVIII**
-(1) (Zum Landeslehrer-Dienstgesetz, BGBl. Nr.245/1962, und zum Land- und forstwirtschaftlichen Landeslehrer-Dienstgesetz, BGBl. Nr.176/1966)
-(2) (Zum Landesvertragslehrergesetz1966, BGBl. Nr.172)
-Die Art.II, VI und VII sind auf Landesvertragslehrer (§1 des Landesvertragslehrergesetzes1966, BGBl. Nr.172) ... sinngemäß anzuwenden.

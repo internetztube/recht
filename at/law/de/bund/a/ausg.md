@@ -13,7 +13,7 @@ language_status: "official"
 # Ausschreibungsgesetz 1989
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12104152","since":"1990-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR12108831","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
 
 Abschnitt I
 Bewerbung um die Aufnahme in den Bundesdienst und um Funktionen und Arbeitsplätze
@@ -35,7 +35,7 @@ Auszuschreibende Funktionen und Arbeitsplätze
 (3) Abweichend von Abs. 1 und § 4 Abs. 6 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12107435","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"§ 3","id":"NOR12108285","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
 - 1. im Bereich des Bundeskanzleramtes:
@@ -110,9 +110,7 @@ Generalsekretariat des Österreichischen Bundestheaterverbandes;
   - h) Geologische Bundesanstalt,
   - i) Archäologisches Institut;
 - 14. im Bereich sämtlicher Ressorts:
-Leitung einer in Z 1 bis 13 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für
-  - a) den Wirtschaftskörper „Österreichische Bundesbahnen'' und
-  - b) die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
+Leitung einer in den Z 1 bis 13 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12104158","since":"1990-01-01"} -->
@@ -178,7 +176,7 @@ Leiter einer Buchhaltung in nachgeordneten Dienststellen mit mehr als 20 Bediens
 (6) Vor der Betrauung einer Person mit der Leitung eines Referates in einer Zentralstelle ist diese Funktion auszuschreiben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12104160","since":"1990-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR12108832","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
 
 Abschnitt III
 Ausschreibung und Bewerbung
@@ -324,7 +322,7 @@ Ausschreibungspflicht
 - 3. sowohl die Ausschreibung als auch das Aufnahmeverfahren einer anderen sachlich geeigneten Dienststelle des Ressorts übertragen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12105044","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 22","id":"NOR12108833","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
 
 Inhalt der Ausschreibung
 § 22. (1) In der Ausschreibung sind alle Erfordernisse anzuführen, die die Rechtsvorschriften für die mit der ausgeschriebenen Planstelle verbundene Verwendung (Einstufung) vorsehen.
