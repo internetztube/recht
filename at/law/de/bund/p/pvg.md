@@ -193,7 +193,7 @@ hinsichtlich derer der Dienststellenausschuß Einwendungen oder Gegenvorschläge
 (3) Die Einsichtnahme in einen Personalakt und in automationsunterstützt aufgezeichnete Dienstnehmerdaten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung des betroffenen Bediensteten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12117574","since":"1999-07-24","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 11","id":"NOR40054309","since":"2004-05-01","amended_by":"BGBl. I Nr. 76/2004"} -->
 
 Fachausschüsse
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
@@ -213,9 +213,12 @@ Fachausschüsse
 - 6. beim Bundesministerium für Arbeit, Gesundheit und Soziales zwei, und zwar je einer für
   - a) die Bediensteten des Zentralarbeitsinspektorates und der Arbeitsinspektorate und
   - b) die Bediensteten der Bundesstaatlichen bakteriologisch-serologischen Untersuchungsanstalten und des Bundesinstitutes für Arzneimittel,
-- 7. bei den Finanzlandesdirektionen je zwei, und zwar je einer für
-  - a) die Bediensteten der Finanzverwaltung und
-  - b) die Bediensteten des Zollwachdienstes,
+- 7. beim Bundesministerium für Finanzen fünf, und zwar je einer für die Bediensteten der der Steuer- und Zollkoordination unterstehenden Dienststellen in der
+  - a) Region Wien,
+  - b) Region Ost (Burgenland und Niederösterreich),
+  - c) Region Süd (Kärnten und Steiermark),
+  - d) Region Mitte (Salzburg und Oberösterreich),
+  - e) Region West (Vorarlberg und Tirol).
 - 8. beim Bundesministerium für wirtschaftliche Angelegenheiten zwei, und zwar je einer für
   - a) die Bediensteten der Bundesbaudirektion Wien für Wien, Niederösterreich und Burgenland, der Burghauptmannschaft und Schloßverwaltungen samt Tiergarten und
   - b) die Bediensteten der Bundesgebäudeverwaltungen II,
@@ -241,7 +244,7 @@ Fachausschüsse
 (2) Im Falle des Abs. 1 lit. a und e ist § 10 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40019963","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 13","id":"NOR40054311","since":"2004-05-01","amended_by":"BGBl. I Nr. 76/2004"} -->
 
 Zentralausschüsse
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -259,9 +262,7 @@ Zentralausschüsse
   - b) die Bundeslehrer an berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung mit Ausnahme der lit. c und die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
   - c) die Bundeslehrer an Pädagogischen Akademien, Berufspädagogischen Akademien, Pädagogischen Instituten, land- und forstwirtschaftlichen Berufspädagogischen Akademien und Berufspädagogischen Instituten nach dem Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, sowie an Religionspädagogischen Akademien und Religionspädagogischen Instituten im Sinne des § 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962,
   - d) die beim Bundesministerium für Unterricht und kulturelle Angelegenheiten und den nachgeordneten Dienststellen verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrer und Bundeserzieher,
-- 4. beim Bundesministerium für Finanzen zwei, und zwar je einer für
-  - a) die Bediensteten der Finanzverwaltung und
-  - b) die Bediensteten des Zollwachdienstes,
+- 4. (Anm.: aufgehoben durch BGBl. I Nr. 76/2004)
 - 5. beim Bundesministerium für Wissenschaft und Verkehr vier, und zwar einer für
   - a) die Universitätslehrer (Bedienstete gemäß § 154 BDG 1979 und Abschnitte IIa und III Vertragsbedienstetengesetz 1948),
   - b) die Bediensteten des Verkehrswesens,
