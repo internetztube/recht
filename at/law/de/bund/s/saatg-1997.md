@@ -593,7 +593,7 @@ zu bedienen.
 (2) Die Saatgutverkehrskontrolle ist ausschließlich von fachlich befähigten Personen der Saatgutanerkennungsbehörden durchzuführen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12140859","since":"1997-07-01"} -->
+<!-- {"label":"§ 39","id":"NOR12140905","since":"1998-07-01"} -->
 
 **Fachlich befähigte Personen**
 § 39. (1) Als fachlich befähigt gelten Personen, die
@@ -605,7 +605,7 @@ zu bedienen.
 - 2. an von den Saatgutanerkennungsbehörden abgehaltenen Ausbildungskursen und den erforderlichen Nachschulungskursen erfolgreich teilgenommen haben.
 (2) Die Ausbildungs- und Nachschulungskurse haben dem Stand der Wissenschaft und Technik entsprechende Kenntnisse, insbesondere über die in den Methoden festgesetzten Anforderungen, zu vermitteln. Die Saatgutanerkennungsbehörden haben nach erfolgreicher Teilnahme an den Kursen eine Bescheinigung über die fachliche Befähigung auszustellen.
 (3) Der Bundesminister für Finanzen kann durch Verordnung festsetzen, daß bestimmte auf Grund des 2. Teiles dieses Bundesgesetzes durchzuführende Aufgaben durch Zollstellen vorzunehmen sind, soweit dies der zweckmäßigen, einfachen und kostensparenden Durchführung dieser Aufgaben dient und die Zollorgane fachlich befähigt sind. Auf das Verfahren der Zollstellen findet das Zollrecht sinngemäß Anwendung.
-(Anm.: Abs. 4 tritt spätestens am 1.7.1998 in Kraft, vgl. § 80 Abs. 1)
+(4) (Verfassungsbestimmung) Der Bundesminister für Land- und Forstwirtschaft kann durch Verordnung festsetzen, daß zur Durchführung einzelner auf Grund des 2. Teiles dieses Bundesgesetzes durchzuführender Aufgaben geeignete Rechtsträger herangezogen werden, soweit dies der zweckmäßigen, einfachen und kostensparenden Durchführung dieser Aufgaben dient und die in Betracht kommenden Personen fachlich befähigt sind. Der Bundesminister für Land- und Forstwirtschaft hat durch Verordnung die Höhe der Abgeltung für die Durchführung dieser Aufgaben in einem Tarif festzusetzen.
 (5) Der Bundesminister für Land- und Forstwirtschaft hat nach Vorlage der Bescheinigung gemäß Abs. 2 für jedes Überwachungs- und Aufsichtsorgan eine Ausweisurkunde, aus der sich dessen Identität und Befugnisse ergeben, auszustellen und die Saatgutanerkennungsbehörden davon in Kenntnis zu setzen. Bei der Übergabe der Ausweisurkunde hat die fachlich befähigte Person die getreuliche Erfüllung ihrer Pflichten und die Einhaltung ihrer Befugnisse zu geloben. Bei Widerruf der Bestellung ist die Ausweisurkunde unverzüglich zurückzustellen.
 (6) Als Überwachungs- oder Aufsichtsorgane dürfen nicht bestellt werden, wer
 - 1. ein Unternehmen betreibt, das Saatgut herstellt, behandelt oder in Verkehr bringt,
