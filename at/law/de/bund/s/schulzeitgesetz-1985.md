@@ -1,0 +1,124 @@
+---
+title: "Schulzeitgesetz 1985"
+short: "Schulzeitgesetz 1985"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 77/1985"
+source_id: "10009575"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Schulzeitgesetz 1985
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12121547","since":"1985-02-22"} -->
+
+ABSCHNITT I
+Geltungsbereich
+§ 1. Der Abschnitt I gilt für die im Schulorganisationsgesetz, BGBl. Nr. 242/1962, geregelten öffentlichen mittleren Schulen, höheren Schulen und Akademien, für die im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, geregelten öffentlichen höheren land- und forstwirtschaftlichen Lehranstalten und land- und forstwirtschaftlichen berufspädagogischen Lehranstalten, für die land- und forstwirtschaftlichen Fachschulen des Bundes im Sinne des Art. 14a Abs. 2 lit. c B-VG sowie für die im Forstgesetz 1975, BGBl. Nr. 440, geregelte Forstfachschule. Ferner gilt der Abschnitt I für die öffentlichen Übungsschulen, die einer öffentlichen Schule zum Zweck lehrplanmäßiger Übungen eingegliedert sind, für das Bundes-Blindenerziehungsinstitut in Wien, das Bundesinstitut für Gehörlosenbildung in Wien sowie für die Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich.
+(BGBl. Nr. 142/1978, Art. I Z 1; BGBl. Nr. 369/1982, Art. I Z 1)
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12121549","since":"1985-02-22"} -->
+
+Schultag
+§ 3. (1) Die durch den Lehrplan bestimmte Gesamtwochenstundenzahl ist vom Schulleiter möglichst gleichmäßig auf die einzelnen Tage der Woche aufzuteilen. Die Zahl der Unterrichtsstunden an einem Schultag darf einschließlich der Freigegenstände für Schüler der 5. bis 8. Schulstufe höchstens acht, für Schüler ab der 9. Schulstufe höchstens zehn betragen.
+(2) Der Unterricht darf in der Regel nicht vor 8 Uhr beginnen und am Vormittag, wenn der Nachmittag unterrichtsfrei ist, höchstens sechs, wenn am Nachmittag Unterricht erteilt wird, höchstens fünf Unterrichtsstunden dauern. Eine Vorverlegung des Unterrichtsbeginnes auf frühestens 7 Uhr und eine Verlängerung des Vormittagsunterrichtes auf sieben bzw. sechs Unterrichtsstunden ist mit Zustimmung der Schulbehörde erster Instanz zulässig, die nur erteilt werden darf, wenn diese Abweichung vom ersten Satz mit Rücksicht auf Fahrschüler oder aus anderen wichtigen Gründen, die durch die Stundenplangestaltung nicht beseitigt werden können, notwendig ist. Zwischen dem Vormittags- und dem Nachmittagsunterricht hat ein Zeitraum von mindestens einer Unterrichtsstunde zuzüglich der dazugehörigen Pause zu liegen. Der Nachmittagsunterricht darf nicht länger als bis 18 Uhr, ab der 9. Schulstufe nicht länger als bis 19 Uhr dauern. Am Samstag darf der Unterricht längstens bis 12 Uhr 30 dauern. (BGBl. Nr. 468/1974, Art. I Z 2)
+(3) Wird in den letzten Unterrichtsstunden am Vormittag ein Unterricht erteilt, innerhalb dessen die Schüler zu Mittag essen, so kann der Vormittagsunterricht um eine Unterrichtsstunde länger dauern, als im Abs. 2 bestimmt ist. Ferner kann in diesem Fall der Zeitraum zwischen dem Vormittags- und dem Nachmittagsunterricht bis auf eine halbe Stunde herabgesetzt werden.
+(4) Aus zwingenden Gründen, die durch die Stundenplangestaltung der betreffenden Schule nicht beseitigt werden können - insbesondere, wenn aus Raummangel an einer Schule wechselweise am Vormittag und am Nachmittag unterrichtet wird (Wechselunterricht) -, kann die Schulbehörde erster Instanz in Einzelfällen ausnahmsweise ein Abweichen vom Abs. 2 verordnen. Dabei ist darauf Bedacht zu nehmen, daß jedenfalls eine Überanstrengung der Schüler vermieden wird.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12121550","since":"1985-02-22"} -->
+
+**Unterrichtsstunden und Pausen**
+§ 4. (1) Eine Unterrichtsstunde hat 50 Minuten zu dauern. Wenn es jedoch aus zwingenden Gründen - insbesondere wegen der Notwendigkeit von Wechselunterricht (§ 3 Abs. 4) - erforderlich ist, kann der Bundesminister für Unterricht, Kunst und Sport die Dauer aller oder einzelner Unterrichtsstunden für einzelne Schulen durch Verordnung mit 45 Minuten festsetzen. (BGBl. Nr. 468/1974, Art. I Z 3)
+(2) Zwischen den einzelnen Unterrichtsstunden sind ausreichende Pausen in der Dauer von mindestens 5 und höchstens 20 Minuten vorzusehen. Wenn es die Art des Unterrichtsgegenstandes oder die Stundenplangestaltung erfordern, können bis zur 8. Schulstufe höchstens zwei, ab der 9. Schulstufe höchstens drei Unterrichtsstunden ohne Pause aneinander anschließen; die Dauer der hierauf folgenden Pause hat mindestens 10 Minuten zu betragen.
+(3) Unterrichtsstunden, in denen die Schüler praktisch tätig sind, können in dem nach der Art des Unterrichtsgegenstandes notwendigen Ausmaß und ohne Verlängerung der darauffolgenden Pause aneinander anschließen; in diesem Falle sind den Schülern jedoch Ruhepausen im Ausmaß der sonst auf die Pausen entfallenden Zeit entsprechend dem Arbeitsablauf einzeln oder in Gruppen zu gewähren.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12121552","since":"1985-02-22"} -->
+
+**Schulversuche**
+§ 6. Der Bundesminister für Unterricht, Kunst und Sport oder mit dessen Zustimmung der Landesschulrat (Kollegium) können, wenn dies zur Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen erforderlich ist, an Schulen der im § 1 genannten Arten Schulversuche durchführen, bei denen vom Abschnitt I abgewichen wird. Die Anzahl der Klassen, an denen solche Schulversuche durchgeführt werden, darf 5 vH der Anzahl der Klassen an gleichartigen Schulen im Bundesgebiet nicht übersteigen.
+(BGBl. Nr. 468/1974, Art. I Z 5)
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12121554","since":"1985-02-22"} -->
+
+§ 9. (1) Eine Unterrichtsstunde hat 50 Minuten zu dauern. Wenn es jedoch aus zwingenden Gründen - insbesondere wegen der Notwendigkeit von Wechselunterricht (§ 3 Abs. 4) - erforderlich ist, kann die Dauer aller oder einzelner Unterrichtsstunden für einzelne Schulen mit 45 Minuten festgesetzt werden. In erforderlicher Anzahl sind ausreichende Pausen vorzusehen.
+(2) Die Zahl der Unterrichtsstunden an einem Tag ist unter Bedachtnahme auf die im Lehrplan vorgesehene Wochenstundenzahl, die durchschnittliche Belastbarkeit der Schüler und die örtlichen Gegebenheiten festzusetzen.
+(3) Der Unterricht darf nicht vor 7 Uhr beginnen. Die Ansetzung des Beginnes von Unterrichtsstunden vor 8 Uhr bedarf der Zustimmung der ausführungsgesetzlich hiezu berufenen Behörde. Der Unterricht darf nicht nach 17 Uhr enden; in Ausnahmsfällen darf er ab der
+5. Schulstufe bis 18 Uhr dauern.
+(4) Der Unterricht kann als ungeteilter Unterricht an Vormittagen oder ausnahmsweise an Nachmittagen oder als geteilter Unterricht an Vormittagen und Nachmittagen geführt werden. Beim geteilten Unterricht hat zwischen dem Vormittags- und dem Nachmittagsunterricht ein Zeitraum von mindestens einer Stunde zu liegen. Wird in den letzten Unterrichtsstunden am Vormittag ein Unterricht erteilt, innerhalb dessen die Schüler auch zu Mittag essen, so kann der Zeitraum zwischen dem Vormittags- und dem Nachmittagsunterricht bis auf eine halbe Stunde herabgesetzt werden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12121555","since":"1985-02-22"} -->
+
+Unterabschnitt B
+Grundsätze für Berufsschulen (einschließlich der hauswirtschaftlichen Berufsschulen)
+(BGBl. Nr. 142/1978, Art. I Z 8)
+§ 10. (1) Das Schuljahr hat im September zu beginnen und bis zum Beginn des nächsten Schuljahres zu dauern. Es besteht aus dem Unterrichtsjahr und den Hauptferien. Das Unterrichtsjahr beginnt mit dem Schuljahr und endet mit dem Beginn der Hauptferien. Es besteht an ganzjährigen Berufsschulen aus zwei Semestern. (BGBl. Nr. 468/1974, Art. I Z 8 lit. a)
+(2) Die Hauptferien dauern mindestens sieben, höchstens neun zusammenhängende Wochen am Ende des Schuljahres.
+(3) Schultage sind
+- 1. an ganzjährigen Berufsschulen mindestens ein voller Tag oder mindestens zwei halbe Tage in der Woche,
+- 2. an lehrgangsmäßigen Berufsschulen die innerhalb der Lehrgangsdauer liegenden Tage und
+- 3. an saisonmäßigen Berufsschulen mindestens zwei volle Tage in der Woche innerhalb des Teiles des Jahres, auf den der Unterricht zusammengezogen wird,
+soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
+(4) Schulfrei sind die Sonntage und die gesetzlichen Feiertage, der Allerseelentag, der 24. und 31. Dezember, die letzten drei Tage der Karwoche, in jedem Bundesland der Festtag des Landespatrons sowie der Landesfeiertag, wenn ein solcher in dem betreffenden Bundesland arbeitsfrei begangen wird. (BGBl. Nr. 468/1974, Art. I Z 8 lit. b)
+(5) Über den Abs. 4 hinaus können in der Zeit vom 23. Dezember bis einschließlich 7. Jänner, in der Zeit vom Samstag vor dem Palmsonntag bis einschließlich Dienstag nach Ostern und in der Zeit vom Samstag vor bis einschließlich Dienstag nach Pfingsten alle oder einzelne Tage schulfrei erklärt werden. Ferner können anläßlich des Abschlusses des ersten Semesters an ganzjährigen Berufsschulen an diesen sowie an saisonmäßigen und lehrgangsmäßigen Berufsschulen einzelne Tage bis zu einer Woche schulfrei erklärt werden. Außerdem kann der einem gemäß Abs. 4 schulfreien Freitag unmittelbar folgende Samstag schulfrei erklärt werden; dies gilt auch für Samstag, den 8. Jänner, wenn der vorangehende Freitag schulfrei erklärt ist. (BGBl. Nr. 468/1974, Art. I Z 8 lit. b)
+(6) Außerdem können in jedem Unterrichtsjahr ein oder zwei Tage aus Anlässen des schulischen oder sonstigen öffentlichen Lebens, in besonderen Fällen bis zu zwei weitere Tage schulfrei erklärt werden. (BGBl. Nr. 468/1974, Art. I Z 8 lit. b)
+(7) Eine Unterrichtsstunde hat 50 Minuten zu dauern. In erforderlicher Anzahl sind ausreichende Pausen vorzusehen. Wenn es aus zwingenden Gründen erforderlich ist, kann die Dauer aller oder einzelner Unterrichtsstunden für einzelne Schulen mit 45 Minuten festgesetzt werden. (BGBl. Nr. 468/1974, Art. I Z 8 lit. c)
+(8) Die Zahl der Unterrichtsstunden an einem Tag ist unter Bedachtnahme auf die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für eine Schulstufe, die durchschnittliche Belastbarkeit der Schüler und die örtlichen Gegebenheiten festzusetzen. Die Zahl der Unterrichtsstunden in den Pflichtgegenständen an einem Tag darf neun (in Ländern mit dem Pflichtgegenstand Religion an den Tagen, an welchen Religion unterrichtet wird, zehn) nicht übersteigen. (BGBl. Nr. 369/1982, Art. I Z 5)
+(9) Die Dauer der Haupt-, der Weihnachts-, der Semester-, der Oster- und der Pfingstferien ist so zu bestimmen, daß die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für eine Schulstufe durch Tage, die nach den Abs. 4 bis 6 schulfrei sind, um nicht mehr als ein Zehntel unterschritten wird. Bei lehrgangsmäßigen Berufsschulen sind Lehrgänge insoweit zu verlängern, als durch Ferien, allenfalls im Zusammenhang mit anderen schulfreien Tagen, die im Lehrplan vorgesehene Zahl an Unterrichtsstunden für die jeweilige Schulstufe um mehr als ein Zehntel unterschritten würde. (BGBl. Nr. 369/1982, Art. I Z 5)
+(10) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen und aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann die unumgänglich notwendige Zeit schulfrei erklärt werden. Die Landesgesetzgebung hat vorzusehen, daß in diesen Fällen die Einbringung der hiedurch entfallenen Schulzeit angeordnet werden kann und ab welchem Ausmaß die Einbringung anzuordnen ist; die Einbringung ist jedenfalls anzuordnen, wenn die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für eine Schulstufe um mehr als ein Zehntel unterschritten werden würde. Durch die Anordnung der Einbringung von Schulzeit dürfen die Hauptferien um nicht mehr als zwei Wochen verkürzt werden. (BGBl. Nr. 369/1982, Art. I Z 5)
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12121556","since":"1985-02-22"} -->
+
+**Unterabschnitt C**
+**Gemeinsame Bestimmungen**
+§ 11. Die Ausführungsgesetzgebung hat vorzusehen, daß die nach dem Ausführungsgesetz zuständige Behörde zur Erprobung von Schulzeitregelungen an Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) Schulversuche durchführen kann, bei denen von den ausführungsgesetzlichen Bestimmungen über die Unterrichtszeit abgewichen wird. Die Anzahl der Klassen an Pflichtschulen, an denen solche Schulversuche durchgeführt werden, darf 5 vH der Anzahl der Klassen an gleichartigen Pflichtschulen im betreffenden Bundesland nicht übersteigen. Derartige Schulversuche dürfen nur soweit durchgeführt werden, als dadurch in die Vollziehung des Bundes fallende Angelegenheiten nicht berührt werden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12121557","since":"1985-02-22"} -->
+
+§ 12. Vor der Erlassung von Verordnungen auf Grund der Ausführungsgesetze ist der Landesschulrat zu hören.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12121558","since":"1985-02-22"} -->
+
+**ABSCHNITT III**
+**Befreiung vom Schulbesuch aus religiösen Gründen**
+§ 13. (1) Schüler, die der evangelischen Kirche A. B. oder H. B. angehören, sind am 31. Oktober vom Schulbesuch befreit.
+(2) Schüler, die der israelitischen Religionsgesellschaft angehören, sind an den beiden ersten und den beiden letzten Tagen des Passahfestes, den beiden Tagen des Offenbarungsfestes, den beiden Tagen des Neujahrsfestes, dem Versöhnungstag sowie an den beiden ersten und den beiden letzten Tagen des Laubhüttenfestes vom Schulbesuch befreit.
+(3) Schüler, die einem Religionsbekenntnis angehören, nach dem der Schulbesuch am Samstag oder bestimmte Tätigkeiten an diesem Tag für seine Anhänger unzulässig sind, sind auf Verlangen ihrer Erziehungsberechtigten durch den Schulleiter vom Schulbesuch oder von den betreffenden Tätigkeiten zu befreien. Bei welchen Religionsbekenntnissen und in welchem Ausmaß dieser Anspruch besteht, hat der Bundesminister für Unterricht, Kunst und Sport bei gesetzlich anerkannten Kirchen und Religionsgesellschaften auf deren Antrag, sonst auf Antrag der Erziehungsberechtigten zu bestimmen; die Erziehungsberechtigten haben dabei glaubhaft zu machen, daß es sich um ein allgemeines Glaubensgut des betreffenden Religionsbekenntnisses handelt. (BGBl. Nr. 468/1974, Art. I Z 9)
+(4) Wenn für eine Schulart eine Mindestzahl der zu besuchenden Unterrichtsstunden festgesetzt wird, bei deren Unterschreitung die betreffende Schulstufe als nicht erfolgreich abgeschlossen gilt, so gelten die durch die Inanspruchnahme der sich aus den Abs. 1 bis 3 ergebenden Rechte versäumten Unterrichtsstunden für diese Feststellung als nicht versäumt.
+(5) Die Schüler haben den Lehrstoff, den sie durch die Inanspruchnahme der sich aus den Abs. 1 bis 3 ergebenden Rechte versäumt haben, selbst nachzuholen; die Beurteilung der Erreichung des Lehrzieles der besuchten Schulstufe hat ohne Rücksicht auf die Tatsache der Befreiung zu erfolgen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12121559","since":"1985-02-22"} -->
+
+**Letztes Schuljahr der allgemeinen Schulpflicht**
+§ 14. Das letzte Schuljahr der allgemeinen Schulpflicht im Sinne des Schulpflichtgesetzes, BGBl. Nr. 76/1985, endet für die betreffenden Schüler mit dem Ende des letzten Unterrichtsjahres.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12121560","since":"1985-02-22"} -->
+
+Anwendung auf Privatschulen
+§ 15. (1) Soweit gesetzliche Vorschriften über die Unterrichtszeit gemäß § 13 Abs. 2 lit. c des Privatschulgesetzes, BGBl. Nr. 244/1962, bzw. gemäß dieser Bestimmung in Verbindung mit § 1 des Land- und forstwirtschaftlichen Privatschulgesetzes, BGBl. Nr. 318/1975, auf Privatschulen mit Öffentlichkeitsrecht anzuwenden sind, gilt die Einschränkung, daß bei gleichem Ausmaß der tatsächlich gehaltenen Unterrichtsstunden geringfügige Abweichungen von den für öffentliche Schulen gleicher Art geltenden Bestimmungen zulässig sind. (BGBl. Nr. 142/1978, Art. I Z 9)
+(2) An Privatschulen mit Öffentlichkeitsrecht bedarf ein vom Schulerhalter beabsichtigter Schulversuch bezüglich der Schulzeit der Bewilligung des Bundesministers für Unterricht, Kunst und Sport, um die im Wege des Landesschulrates anzusuchen ist. Die Bewilligung ist zu erteilen, wenn der Zweck des Schulversuches die Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen ist und die Anzahl der Klassen an privaten Schulen mit Öffentlichkeitsrecht, an denen Schulversuche durchgeführt werden, 5 vH der Anzahl der Klassen an gleichartigen privaten Schulen mit Öffentlichkeitsrecht im Bundesgebiet, wenn es sich aber um Pflichtschulen handelt, im jeweiligen Bundesland, nicht übersteigt. (BGBl. Nr. 468/1974, Art. I Z 10)
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12121561","since":"1985-02-22"} -->
+
+ABSCHNITT IV
+§ 16. (1) Dieses Bundesgesetz bezieht sich auf das Verhältnis zwischen Schule und Schüler. Unberührt davon bleiben die Regelungen über die Arbeitszeit der Lehrer und der sonstigen den Schulen zur Dienstleistung zugewiesenen Personen.
+(2) Auf Schullandwochen, Schulschikurse und ähnliche Veranstaltungen, bei denen die Schüler außerhalb ihres gewöhnlichen Aufenthaltes untergebracht werden, findet dieses Gesetz keine Anwendung.
+(3) (Grundsatzbestimmung) Die Abs. 1 und 2 gelten bezüglich der öffentlichen Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) als Grundsatzbestimmungen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12121562","since":"1985-02-22"} -->
+
+§ 17. Mit der Vollziehung dieses Bundesgesetzes, soweit sie in die Zuständigkeit des Bundes fällt, sowie mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 B-VG zustehenden Rechte auf dem durch dieses Bundesgesetz geregelten Gebiet ist der Bundesminister für Unterricht, Kunst und Sport betraut. (BGBl. Nr. 468/1974, Art. I Z 11)
