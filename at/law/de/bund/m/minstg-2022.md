@@ -117,7 +117,7 @@ Verordnung
 - 4. die Mineralölsteuer von der Eingangsabgabenfreiheit nach § 2 Abs. 1 des Zollrechts-Durchführungsgesetzes auszunehmen, soweit dies zur Umsetzung der von der Europäischen Gemeinschaft erlassenen Rechtsvorschriften oder zur Gewährleistung der Gleichmäßigkeit der Besteuerung erforderlich ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40014003","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 5","id":"NOR40047788","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 **Steuererstattung oder Steuervergütung im Steuergebiet**
 § 5. (1) Die entrichtete Steuer wird auf Antrag erstattet oder vergütet
@@ -133,8 +133,8 @@ Verordnung
 (4) Wurde für Mineralöle, Kraftstoffe oder Heizstoffe, die nach § 4 Abs. 1 Z 5, 6 oder 9 steuerfrei sind, die Mineralölsteuer entrichtet, so ist sie auf Antrag des Verwenders zu erstatten oder zu vergüten. Im Falle der nach § 4 Abs. 1 Z 5 steuerfreien Waren hat die Inanspruchnahme durch die betreffende Vertretung und im Falle einer Begünstigung des Personals einer internationalen Einrichtung durch diese Einrichtung unter Anschluss der Belege zu erfolgen.
 (5) Die Erstattung oder Vergütung der Mineralölsteuer obliegt
 - 1. in den Fällen des Abs. 1 Z 1 dem Zollamt, in dessen Bereich sich das Steuerlager befindet,
-- 2. in den Fällen des Abs. 4 in Verbindung mit § 4 Abs. 1 Z 5 dem Hauptzollamt Wien,
-- 3. in den übrigen Fällen dem Zollamt, in dessen Bereich sich der Betrieb oder der Geschäfts- oder Wohnsitz des Verwenders befindet, in Ermangelung eines solchen, dem Hauptzollamt Innsbruck.
+- 2. in den Fällen des Abs. 4 in Verbindung mit § 4 Abs. 1 Z 5 dem Zollamt Wien,
+- 3. in den übrigen Fällen dem Zollamt, in dessen Bereich sich der Betrieb oder der Geschäfts- oder Wohnsitz des Verwenders befindet, in Ermangelung eines solchen, dem Zollamt Innsbruck.
 (6) Erstattungs- und Vergütungsanträge sind nur für volle Kalendermonate zulässig. Sie sind bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Aufnahme oder die Verwendung des Mineralöls, Kraftstoffs oder Heizstoffs folgenden Kalenderjahres zu stellen.
 (7) Soweit einem Vergütungsantrag nach Abs. 4 in Verbindung mit § 4 Abs. 1 Z 5 entsprochen wird, unterbleibt eine schriftliche Erledigung. Der Vergütungsbetrag ist an die betreffende Vertretung oder internationale Einrichtung zu leisten.
 
@@ -157,10 +157,10 @@ zu erstatten oder zu vergüten.
 (6) Werden biogenen Stoffen außerhalb eines Steuerlagers Mineralöle oder andere Stoffe beigemischt, findet § 21 Abs. 1 Z 5 und 6 auf das Gemisch keine Anwendung, wenn dieses vom Verbraucher oder bei der Abgabe an den Verbraucher hergestellt wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40043760","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 7","id":"NOR40047789","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 **Begünstigung für Schienenfahrzeuge**
-§ 7. (1) Für Gasöl der Unterposition 2710 00 69 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet und das von Eisenbahnunternehmen zum Antrieb von Schienenfahrzeugen verwendet wurde, ist auf Antrag des Eisenbahnunternehmens vom Hauptzollamt Wien ein Betrag von 0,204 € je Liter zu vergüten. Der Antrag ist nur für volle Kalendermonate zulässig und bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verwendung folgenden Kalenderjahres beim Hauptzollamt Wien zu stellen.
+§ 7. (1) Für Gasöl der Unterposition 2710 00 69 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet und das von Eisenbahnunternehmen zum Antrieb von Schienenfahrzeugen verwendet wurde, ist auf Antrag des Eisenbahnunternehmens vom Zollamt Wien ein Betrag von 0,204 € je Liter zu vergüten. Der Antrag ist nur für volle Kalendermonate zulässig und bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verwendung folgenden Kalenderjahres beim Zollamt Wien zu stellen.
 (2) Eisenbahnunternehmen im Sinne des Abs. 1 sind Betreiber von Haupt- und Nebenbahnen.
 (3) Eine Vergütung ist ausgeschlossen für Gasöl, das von Schienenfahrzeugen verwendet wurde, die auch zum Einsatz im nicht schienengebundenen Verkehr geeignet sind.
 
@@ -511,7 +511,7 @@ verwendet werden.
 (5) Der Inhaber des Steuerlagers hat das Mineralöl unverzüglich auszuführen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40014050","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 38","id":"NOR40047790","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 9. Unregelmäßigkeiten im Verkehr unter Steueraussetzung
 § 38. (1) Wird Mineralöl während der Beförderung nach den §§ 30, 31, 37 oder 40 im Steuergebiet dem Steueraussetzungsverfahren entzogen, entsteht die Steuerschuld, es sei denn, dass es nachweislich untergegangen ist. Schwund steht dem Untergang gleich. Mineralöl gilt als entzogen, wenn es in den Fällen des § 30 Abs. 3, des § 31 Abs. 2, des § 37 Abs. 5 oder des § 40 Abs. 2 nicht bestimmungsgemäß in das Steuerlager oder den Betrieb im Steuergebiet aufgenommen, in ein Zollverfahren übergeführt oder aus dem Steuergebiet ausgeführt wird.
@@ -526,7 +526,7 @@ gilt es als im Steuergebiet dem Steueraussetzungsverfahren entzogen.
 - 1. der Versender,
 - 2. neben dem Versender auch der Empfänger im Steuergebiet, wenn er vor Entstehung der Steuerschuld die Gewahrsame am Mineralöl erlangt hat,
 - 3. neben dem Versender auch der Beförderer oder Eigentümer des Mineralöls, sofern dieser für das innergemeinschaftliche Steuerversandverfahren an Stelle des Versenders Sicherheit geleistet hat.
-Im Falle des Abs. 1 ist auch Steuerschuldner, wer das Mineralöl entzogen hat. Die Steuer ist unverzüglich bei dem Zollamt schriftlich anzumelden und zu entrichten, in dessen Bereich der Steuerschuldner seinen Betrieb, Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Hauptzollamt Innsbruck. Wird für Mineralöl, das im Steuergebiet dem Steueraussetzungsverfahren entzogen wurde, im Einzelfall nachgewiesen, dass das betreffende Mineralöl an Personen im Steuergebiet abgegeben wurde, die zum Bezug von steuerfreiem Mineralöl oder von Mineralöl unter Steueraussetzung berechtigt sind, kann das Zollamt zur Vermeidung unnötigen Verwaltungsaufwandes die nach Abs. 1 entstandene Steuer auf Antrag nicht erheben.
+Im Falle des Abs. 1 ist auch Steuerschuldner, wer das Mineralöl entzogen hat. Die Steuer ist unverzüglich bei dem Zollamt schriftlich anzumelden und zu entrichten, in dessen Bereich der Steuerschuldner seinen Betrieb, Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Zollamt Innsbruck. Wird für Mineralöl, das im Steuergebiet dem Steueraussetzungsverfahren entzogen wurde, im Einzelfall nachgewiesen, dass das betreffende Mineralöl an Personen im Steuergebiet abgegeben wurde, die zum Bezug von steuerfreiem Mineralöl oder von Mineralöl unter Steueraussetzung berechtigt sind, kann das Zollamt zur Vermeidung unnötigen Verwaltungsaufwandes die nach Abs. 1 entstandene Steuer auf Antrag nicht erheben.
 (6) Wird in den Fällen der Abs. 2 und 3 vor Ablauf einer Frist von drei Jahren ab dem Tag der Ausfertigung des innergemeinschaftlichen Begleitdokuments festgestellt, daß die Unregelmäßigkeit, welche die Steuerschuld ausgelöst hat, in einem anderen Mitgliedstaat eingetreten und die Steuer in diesem Mitgliedstaat erhoben oder dass das Mineralöl nachweislich aus dem EG-Verbrauchsteuergebiet ausgeführt worden ist, ist die im Steuergebiet entrichtete Steuer auf Antrag zu erstatten. Die Erstattung obliegt dem Zollamt, bei dem der zu erstattende Betrag entrichtet wurde.
 
 ## § 39
@@ -542,7 +542,7 @@ Im Falle des Abs. 1 ist auch Steuerschuldner, wer das Mineralöl entzogen hat. D
 (2) Das Mineralöl ist unverzüglich in das Steuerlager oder den Verwendungsbetrieb zu verbringen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40014053","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 41","id":"NOR40047791","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 11. Verbringen außerhalb des Steueraussetzungsverfahrens Bezug zu gewerblichen Zwecken
 § 41. (1) Wird Mineralöl aus dem freien Verkehr eines Mitgliedstaates zu gewerblichen Zwecken bezogen, entsteht die Steuerschuld dadurch, daß der Bezieher
@@ -550,9 +550,9 @@ Im Falle des Abs. 1 ist auch Steuerschuldner, wer das Mineralöl entzogen hat. D
 - 2. das außerhalb des Steuergebietes in Empfang genommene Mineralöl in das Steuergebiet verbringt oder verbringen läßt.
 Steuerschuldner ist der Bezieher. Der Bezug durch eine Einrichtung des öffentlichen Rechts steht dem Bezug zu gewerblichen Zwecken gleich.
 (2) Wird Mineralöl aus dem freien Verkehr eines Mitgliedstaates in anderen als den in Abs. 1 genannten Fällen in das Steuergebiet verbracht, entsteht die Steuerschuld dadurch, daß es erstmals im Steuergebiet zu gewerblichen Zwecken in Gewahrsame gehalten oder verwendet wird. Steuerschuldner ist, wer es in Gewahrsame hält oder verwendet. Der erste Satz gilt nicht für Treibstoffe in Hauptbehältern von Beförderungsmitteln, Spezialcontainern, Arbeitsmaschinen und -geräten, land- und forstwirtschaftlichen Fahrzeugen sowie Kühl- und Klimaanlagen.
-(3) Wer Mineralöl nach den Abs. 1 oder 2 beziehen, in Gewahrsame halten oder verwenden will, hat dies dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, vorher anzuzeigen und für die Steuer Sicherheit zu leisten. Hat der Anzeigepflichtige keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist die Anzeige beim Hauptzollamt Innsbruck zu erstatten. Der erste Satz gilt nicht für Treibstoffe nach Abs. 2 dritter Satz.
+(3) Wer Mineralöl nach den Abs. 1 oder 2 beziehen, in Gewahrsame halten oder verwenden will, hat dies dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, vorher anzuzeigen und für die Steuer Sicherheit zu leisten. Hat der Anzeigepflichtige keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist die Anzeige beim Zollamt Innsbruck zu erstatten. Der erste Satz gilt nicht für Treibstoffe nach Abs. 2 dritter Satz.
 (4) In der Anzeige sind die Art, die voraussichtlich benötigte Menge des Mineralöls und der Zweck anzugeben, für den das Mineralöl bezogen, in Gewahrsame gehalten oder verwendet werden soll; dabei ist auch anzugeben, ob gleichartige Mineralöle des freien Verkehrs gehandelt, gelagert oder verwendet werden. Soll das bezogene Mineralöl für einen nach § 4 Abs. 1 Z 9 begünstigten Zweck verwendet werden, ist der Freischein beizufügen.
-(5) Der Steuerschuldner hat für das Mineralöl, für das die Steuerschuld entstanden und das nicht steuerfrei ist, unverzüglich bei dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen, beim Hauptzollamt Innsbruck, eine Steueranmeldung abzugeben, die Steuer zu berechnen und diese bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten. Hat in diesen Fällen der Steuerschuldner keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist das als erstes befasste Zollamt zuständig.
+(5) Der Steuerschuldner hat für das Mineralöl, für das die Steuerschuld entstanden und das nicht steuerfrei ist, unverzüglich bei dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen, beim Zollamt Innsbruck, eine Steueranmeldung abzugeben, die Steuer zu berechnen und diese bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten. Hat in diesen Fällen der Steuerschuldner keinen Geschäfts- oder Wohnsitz im Steuergebiet, ist das als erstes befasste Zollamt zuständig.
 (6) Hauptbehälter im Sinne dieses Bundesgesetzes sind
 - 1. die vom Hersteller für alle Kraftfahrzeuge desselben Typs fest eingebauten Behälter, die die unmittelbare Verwendung des Treibstoffs für den Antrieb der Kraftfahrzeuge und gegebenenfalls für das Funktionieren der Kühlanlage oder sonstigen Anlagen während des Transports ermöglichen. Als Hauptbehälter gelten auch Gasbehälter in Kraftfahrzeugen, die unmittelbar mit Gas betrieben werden können, sowie die Behälter für sonstige Einrichtungen, mit denen die Fahrzeuge gegebenenfalls ausgerüstet sind, und
 - 2. die vom Hersteller in alle Container desselben Typs fest eingebauten Behälter, die die unmittelbare Verwendung des Treibstoffs für das Funktionieren der Kühlanlage oder sonstiger Anlagen von Spezialcontainern während des Transports ermöglichen.
@@ -576,7 +576,7 @@ Der zweite Satz gilt auch, wenn die Mineralöle auf Rechnung der natürlichen Pe
 (2) Die Steuerschuld für Mineralöl, das nicht steuerfrei ist, entsteht mit dem Verbringen in das Steuergebiet. Steuerschuldner ist die natürliche Person, die das Mineralöl in das Steuergebiet verbringt oder durch einen nicht gewerblich tätig werdenden Beförderer verbringen läßt. Es gelten die Bestimmungen des § 41 Abs. 3 bis 5.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40014055","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 44","id":"NOR40047792","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 **Versandhandel**
 § 44. (1) Versandhandel betreibt, wer Mineralöl aus dem freien Verkehr des Mitgliedstaates, in dem er seinen Geschäftssitz hat, an Privatpersonen in anderen Mitgliedstaaten liefert und den Versand des Mineralöls an den Erwerber selbst durchführt oder durch andere durchführen läßt (Versandhändler). Als Privatpersonen im Sinne dieser Bestimmung gelten alle Erwerber, die sich gegenüber dem Versandhändler nicht als Abnehmer ausweisen, deren innergemeinschaftliche Erwerbe nach den Vorschriften des Umsatzsteuergesetzes der Umsatzsteuer unterliegen.
@@ -585,22 +585,21 @@ Der zweite Satz gilt auch, wenn die Mineralöle auf Rechnung der natürlichen Pe
 (4) Der Steuerschuldner hat für das Mineralöl, für das die Steuerschuld entstanden ist, unverzüglich bei dem im Abs. 3 genannten Zollamt eine Steueranmeldung abzugeben und darin die Steuer selbst zu berechnen. Die Steuer ist bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats zu entrichten. Wird das Verfahren nach Abs. 3 nicht eingehalten, ist die Steuer unverzüglich zu entrichten. Wurde ein Beauftragter zugelassen (Abs. 5), richtet sich die Zuständigkeit nach Abs. 6.
 (5) Auf Antrag des Versandhändlers kann eine im Steuergebiet ansässige Person oder Personenvereinigung als Beauftragter zugelassen werden, wenn sie ordnungsgemäß kaufmännische Bücher führt, rechtzeitig Jahresabschlüsse aufstellt, Aufzeichnungen über die Lieferungen des Antragstellers in das Steuergebiet führt und gegen ihre steuerliche Zuverlässigkeit keine Bedenken bestehen. Der Beauftragte wird neben dem Versandhändler Steuerschuldner und hat die sonstigen steuerlichen Pflichten des Versandhändlers zu erfüllen.
 (6) Der Antrag (Abs. 5) ist bei dem Zollamt schriftlich einzubringen, in dessen Bereich sich der Geschäftssitz des Beauftragten befindet. Der Antrag muß alle für die Erteilung der Bewilligung geforderten Voraussetzungen enthalten; beizufügen sind die Unterlagen über den Nachweis oder die Glaubhaftmachung der Angaben. Anzugeben sind der Name oder die Firma, die Anschrift, der Geschäftssitz des Versandhändlers und des Beauftragten, die Art und die Menge des zu liefernden Mineralöls sowie die Höhe der voraussichtlich während zweier Kalendermonate entstehenden Steuer. Weiters ist die Erklärung des Beauftragten vorzulegen, daß dieser mit der Antragstellung einverstanden ist.
-(7) Soll Mineralöl nicht nur gelegentlich im Versandhandel geliefert werden, kann das Hauptzollamt Innsbruck auf Antrag des Versandhändlers oder des Beauftragten die Zulassung zu Lieferungen in das Steuergebiet allgemein erteilen und bewilligen, daß die Steueranmeldung zusammengefaßt für alle Lieferungen in einem Kalendermonat bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats abgegeben wird.
+(7) Soll Mineralöl nicht nur gelegentlich im Versandhandel geliefert werden, kann das Zollamt Innsbruck auf Antrag des Versandhändlers oder des Beauftragten die Zulassung zu Lieferungen in das Steuergebiet allgemein erteilen und bewilligen, daß die Steueranmeldung zusammengefaßt für alle Lieferungen in einem Kalendermonat bis zum 25. des auf das Entstehen der Steuerschuld folgenden Kalendermonats abgegeben wird.
 (8) Für die Anmeldung und Entrichtung der Steuer gilt § 23 sinngemäß, soweit in diesem Bundesgesetz nicht anderes bestimmt ist.
 (9) Wer beabsichtigt, Mineralöl des freien Verkehrs als Versandhändler mit Geschäftssitz im Steuergebiet in einen anderen Mitgliedstaat zu liefern, hat dies schriftlich bei dem Zollamt anzuzeigen, in dessen Bereich er seinen Geschäftssitz hat. In der Anzeige sind die Art und die Menge des Mineralöls und, soweit sie im Zeitpunkt der Anzeige bereits bekannt sind, Name und Anschrift des Empfängers oder der Empfänger sowie der Tag der jeweiligen Lieferung anzugeben.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12055296","since":"1996-09-01","amended_by":"BGBl. Nr. 427/1996"} -->
+<!-- {"label":"§ 45","id":"NOR40047793","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-**Verbringen zu gewerblichen Zwecken in andere Mitgliedstaaten**
-**oder über das Gebiet anderer Mitgliedstaaten**
+**Verbringen zu gewerblichen Zwecken in andere Mitgliedstaaten oder über das Gebiet anderer Mitgliedstaaten**
 § 45. (1) Wer Mineralöl des freien Verkehrs zu gewerblichen Zwecken, ausgenommen im Versandhandel, in andere Mitgliedstaaten verbringen will, hat das vereinfachte Begleitdokument (§ 42) auszufertigen. Der Lieferer hat die erste Ausfertigung des Begleitdokuments zu seinen Aufzeichnungen zu nehmen. Der Beförderer hat die zweite und dritte Ausfertigung des Begleitdokuments bei der Beförderung des Mineralöls mitzuführen.
-(2) In den Fällen des Abs. 1 hat der Lieferer vor der ersten derartigen Verbringung dies dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Hauptzollamt Innsbruck schriftlich anzuzeigen.
-(3) Wird Mineralöl des freien Verkehrs von einem Ort des Steuergebietes auf einem geeigneten Transportweg durch das Gebiet eines anderen Mitgliedstaates zu einem Bestimmungsort im Steuergebiet befördert, ist das Begleitdokument nach § 42 Abs. 1 zu verwenden. Weiters hat der Lieferer die beabsichtigte Beförderung dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Hauptzollamt Innsbruck schriftlich anzuzeigen. Der Empfänger hat den Empfang des Mineralöls auf dem Begleitdokument zu bestätigen und das Dokument zu seinen Aufzeichnungen zu nehmen.
+(2) In den Fällen des Abs. 1 hat der Lieferer vor der ersten derartigen Verbringung dies dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Zollamt Innsbruck schriftlich anzuzeigen.
+(3) Wird Mineralöl des freien Verkehrs von einem Ort des Steuergebietes auf einem geeigneten Transportweg durch das Gebiet eines anderen Mitgliedstaates zu einem Bestimmungsort im Steuergebiet befördert, ist das Begleitdokument nach § 42 Abs. 1 zu verwenden. Weiters hat der Lieferer die beabsichtigte Beförderung dem Zollamt, in dessen Bereich er seinen Geschäfts- oder Wohnsitz hat, in Ermangelung eines solchen im Steuergebiet, beim Zollamt Innsbruck schriftlich anzuzeigen. Der Empfänger hat den Empfang des Mineralöls auf dem Begleitdokument zu bestätigen und das Dokument zu seinen Aufzeichnungen zu nehmen.
 (4) Der Bundesminister für Finanzen wird ermächtigt, mit anderen Mitgliedstaaten bilaterale Vereinbarungen zu schließen, durch die für häufige und regelmäßige Verbringungen im Sinne des Abs. 3 Vereinfachungsmaßnahmen vorgesehen werden, wenn durch diese Vereinbarungen die Gegenseitigkeit gewährleistet und eine Beeinträchtigung steuerlicher Interessen der Republik Österreich nicht zu befürchten ist.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40047794","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 46","id":"NOR40047795","since":"2004-05-01","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 Steuererstattung oder Steuervergütung bei Verbringen zu gewerblichen
 Zwecken in andere Mitgliedstaaten oder Drittländer
