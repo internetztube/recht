@@ -47,6 +47,12 @@ language_status: "official"
 § 15. (1) Die Sozialversicherungsanstalt der Bauern ist eine Körperschaft des öffentlichen Rechtes und hat Rechtspersönlichkeit. Sie ist berechtigt, das Wappen der Republik Österreich in Siegeln, Drucksorten und Aufschriften zu führen.
 (2) Der allgemeine Gerichtsstand des Versicherungsträgers ist das sachlich und örtlich zuständige Gericht seines Sitzes.
 
+## § 17
+<!-- {"label":"§ 17","id":"NOR40006027","since":"1980-01-01","amended_by":"BGBl. Nr. 532/1979"} -->
+
+**Meldungen der freiwillig Versicherten**
+§ 17. Die gemäß den §§ 8 und 9 Weiterversicherten sowie die gemäß § 11 Selbstversicherten haben alle für die Versicherung bedeutsamen Änderungen dem Versicherungsträger binnen einem Monat zu melden.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40006032","since":"1979-01-01"} -->
 
@@ -160,6 +166,20 @@ Die Witwerpension gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftig
 (2) Der Versicherungsträger hat jeden Pensionsberechtigten, der eine Ausgleichszulage bezieht, innerhalb von jeweils drei Jahren mindestens einmal zu einer Meldung seines Nettoeinkommens und seiner Unterhaltsansprüche sowie aller Umstände, die für die Höhe des Richtsatzes maßgebend sind, zu verhalten. Kommt der Pensionsberechtigte der Aufforderung des Versicherungsträgers innerhalb von zwei Monaten nach ihrer Zustellung nicht nach, so hat der Versicherungsträger die Ausgleichszulage mit dem dem Ablauf von weiteren zwei Monaten folgenden Monatsersten zurückzuhalten. Die Ausgleichszulage ist, sofern sie nicht wegzufallen hat, unter Bedachtnahme auf die Bestimmungen des § 144 nachzuzahlen, wenn der Pensionsberechtigte seine Meldepflicht erfüllt oder der Versicherungsträger auf andere Weise von der maßgebenden Sachlage Kenntnis erhalten hat.
 (3) Die Träger der Sozialhilfe haben bezüglich aller Bezieher einer Ausgleichszulage, die sich gewöhnlich in ihrem Zuständigkeitsbereich aufhalten, ihnen bekanntgewordene Änderungen des Nettoeinkommens oder der Umstände, die eine Änderung des Richtsatzes bedingen, dem Versicherungsträger mitzuteilen.
 
+## § 169d
+<!-- {"label":"§ 169d","id":"NOR40006270","since":"1980-01-01","amended_by":"BGBl. Nr. 532/1979"} -->
+
+**Geltendmachung des Ersatzanspruches**
+§ 169d. (1) Findet die gegenseitige Abgeltung der Ersatzansprüche im Wege der Einzelabrechnung statt, so sind diese Ersatzansprüche nach Maßgabe der Bestimmungen des Abs. 2 vom ersatzberechtigten Versicherungsträger jeweils geltend zu machen.
+(2) Der Ersatzanspruch ist ausgeschlossen, wenn er nicht spätestens sechs Monate nach Beendigung der Leistungen bei dem zum Ersatz Verpflichteten geltend gemacht wird. Hat der Ersatzberechtigte ohne sein Verschulden erst nach Ablauf dieser Zeit davon Kenntnis erhalten, daß die Voraussetzungen für einen Ersatzanspruch zutreffen, so kann er noch innerhalb zweier Wochen nach dem Tag, an dem er diese Kenntnis erlangt hat, den Anspruch geltend machen.
+
+## § 170
+<!-- {"label":"§ 170","id":"NOR40006271","since":"1980-01-01","amended_by":"BGBl. Nr. 532/1979"} -->
+
+**2. Unterabschnitt**
+**Sonstige Ersatzansprüche der Versicherungsträger untereinander**
+§ 170. Ersatzansprüche der Versicherungsträger untereinander sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, bei sonstigem Verlust des Anspruches binnen sechs Jahren von dem Tag an, an dem der Versicherungsträger die letzte Leistung erbracht hat, geltend zu machen.
+
 ## § 170a
 <!-- {"label":"§ 170a","id":"NOR40006272","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
 
@@ -257,6 +277,22 @@ Die Witwerpension gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftig
 
 **Höherversicherung**
 § 223. Versicherte, die nach den Bestimmungen des Landwirtschaftlichen Zuschußrentenversicherungsgesetzes bzw. des Bauern-Pensionsversicherungsgesetzes einen Beitrag zur Höherversicherung wirksam entrichtet haben, sind ohne Rücksicht auf ihr Lebensalter berechtigt, Beiträge zur Höherversicherung nach diesem Bundesgesetz zu entrichten. Bei der Anwendung des § 132 sind auch Beiträge zur Höherversicherung zu berücksichtigen, die nach dem Landwirtschaftlichen Zuschußrentenversicherungsgesetz bzw. nach dem Bauern-Pensionsversicherungsgesetz entrichtet worden sind.
+
+## § 225
+<!-- {"label":"§ 225","id":"NOR40006337","since":"1980-01-01","amended_by":"BGBl. Nr. 532/1979"} -->
+
+**2. Unterabschnitt**
+**Übergangsbestimmungen zum Zweiten Teil**
+**Anwendung des Leistungsrechtes**
+§ 225. (1) Für Leistungen aus der Pensionsversicherung, auf die am 31. Dezember 1978 Anspruch besteht, mit Ausnahme der Übergangspensionen, gelten ab 1. Jänner 1979 die Bestimmungen dieses Bundesgesetzes.
+(2) Für Übergangspensionen, auf die nach den bisherigen Vorschriften Anspruch besteht oder bei Weitergeltung dieser Vorschriften Anspruch bestünde, sind weiterhin die bisherigen Vorschriften anzuwenden; soweit in diesen Vorschriften auf Bestimmungen des Bauern-Pensionsversicherungsgesetzes verwiesen wird, die in diesem Bundesgesetz eine entsprechende Regelung gefunden haben, treten an deren Stelle die Bestimmungen dieses Bundesgesetzes.
+(3) Besteht am 31. Dezember 1978 auf Grund von Übergangsbestimmungen im Bereich der Bauern-Pensionsversicherung Anspruch auf eine Leistung, die höher ist als die sich nach den Bestimmungen dieses Bundesgesetzes ergebende entsprechende Leistung, so ist die Leistung ab 1. Jänner 1979 in dem sich auf Grund der bisherigen Bestimmungen jeweils ergebenden Ausmaß weiter zu gewähren, und zwar so lange, als sie die Leistung übersteigt, die nach den Bestimmungen dieses Bundesgesetzes gebührt.
+(4) Die Bestimmungen des § 119 Abs. 1 sind auf Antrag ab 1. Jänner 1979 auch auf Versicherungsfälle anzuwenden, in denen der Stichtag vor dem 1. Jänner 1979 liegt. Die Leistung gebührt ab 1. Jänner 1979, wenn der Antrag bis 31. Dezember 1979 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
+(5) Bei den gemäß § 221 dieses Bundesgesetzes und bei den gemäß § 233 des Gewerblichen Sozialversicherungsgesetzes von der Pflichtversicherung in der jeweiligen Pensionsversicherung befreiten Personen gilt § 122 mit der Maßgabe, daß an die Stelle der in dessen Abs. 1 lit. c vorgesehenen Beitragsmonate der Pflichtversicherung in der Pensionsversicherung Beitragsmonate der freiwilligen Versicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz treten, sofern während dieser Zeit eine Erwerbstätigkeit ausgeübt wurde, die an sich die Pflichtversicherung nach diesem Bundesgesetz bzw. nach dem Gewerblichen Sozialversicherungsgesetz begründen würde.
+(6) § 127 Abs. 2 gilt nicht, wenn
+- a) der Eheschließung eine nach dem 1. Juli 1978 erfolgte Scheidung gemäß § 55 des Ehegesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 303/1978 vorangegangen ist und
+- b) diese darauffolgende Ehe in der Zeit vom 1. Juli 1978 bis 31. Dezember 1981 geschlossen worden ist und der Altersunterschied der Ehegatten nicht mehr als 25 Jahre betragen hat.
+(7) § 112 Z. 3 ist in den Fällen, in denen der land(forst)wirtschaftliche Betrieb vor dem 1. Jänner 1971 aufgegeben oder übergeben worden ist, mit der Maßgabe anzuwenden, daß sich der Zeitraum der letzten 120 bzw. 240 Kalendermonate auch um die Zeiten verlängert, die vor der Vollendung des 55. Lebensjahres, bei Frauen des 50. Lebensjahres liegen.
 
 ## § 226
 <!-- {"label":"§ 226","id":"NOR40006338","since":"1979-01-01"} -->
