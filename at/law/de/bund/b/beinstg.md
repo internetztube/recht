@@ -472,11 +472,12 @@ Der Verzicht auf eine Forderung ist zu widerrufen, wenn er durch Fälschung eine
 (Anm.: Abs. 7 Vollziehungsklausel)
 
 ## Art. 3 § 25
-<!-- {"label":"Art. 3 § 25","id":"NOR40256377","since":"1989-01-01","amended_by":"BGBl. Nr. 96/1975"} -->
+<!-- {"label":"Art. 3 § 25","id":"NOR12108755","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **Artikel III**
 **Übergangs- und Schlußbestimmungen**
-§ 25. Alle bis einschließlich 31. Dezember 1974 bewilligten Abänderungen der Pflichtzahl gemäß § 1 Abs. 4 sind letztmals für die Berechnung der Ausgleichstaxe für das Kalenderjahr 1974 anzuwenden und verlieren mit dem Inkrafttreten dieses Bundesgesetzes ihre Wirksamkeit.
+**Inkrafttreten**
+§ 25. Die §§ 6 Abs. 1 und 5, 11 Abs. 5, 12 Abs. 2 lit. b, 15 Abs. 1 und 2, 16 Abs. 2 und 22 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
 
 ## Art. 3 § 26
 <!-- {"label":"Art. 3 § 26","id":"NOR12096129","since":"1989-01-01","amended_by":"BGBl. Nr. 721/1988"} -->
