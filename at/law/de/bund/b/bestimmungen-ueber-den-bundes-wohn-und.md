@@ -12,11 +12,6 @@ language_status: "official"
 
 # Bestimmungen über den Bundes-Wohn- und Siedlungsfonds und den Wohnhaus-Wiederaufbau- und Stadterneuerungsfonds
 
-## § 4
-<!-- {"label":"§ 4","id":"NOR12151382","since":"1989-01-01"} -->
-
-§ 4. Im Interesse der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit können die Fonds auch geeignete physische oder juristische Personen mit der Abwicklung der Verwertung der Forderungen beauftragen. Die hiefür zu leistenden Ausgaben sind aus Fondsmitteln zu bedecken.
-
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12151383","since":"1988-07-16"} -->
 
