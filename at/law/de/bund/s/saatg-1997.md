@@ -13,19 +13,19 @@ language_status: "official"
 # Saatgutgesetz 1997
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40009103","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 1","id":"NOR40053975","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 **1. Teil**
 **ALLGEMEINE BESTIMMUNGEN**
 **Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz dient der Umsetzung
-- 1. der Richtlinie 366L0400 des Rates vom 14. Juni 1966 über den Verkehr mit Betarübensaatgut (ABl. Nr. L 125 vom 11. Juli 1966, S 2290),
-- 2. der Richtlinie 366L0401 des Rates vom 14. Juni 1966 über den Verkehr mit Futterpflanzensaatgut (ABl. Nr. L 125 vom 11. Juli 1966, S 2298),
-- 3. der Richtlinie 366L0402 des Rates vom 14. Juni 1966 über den Verkehr mit Getreidesaatgut (ABl. Nr. L 125 vom 11. Juli 1966, S 2309),
-- 4. der Richtlinie 366L0403 des Rates vom 14. Juni 1966 über den Verkehr mit Pflanzkartoffeln (ABl. Nr. L 125 vom 11. Juli 1966, S 2390),
-- 5. der Richtlinie 369L0208 des Rates vom 30. Juni 1969 über den Verkehr mit Saatgut von Öl- und Faserpflanzen (ABl. Nr. L 169 vom 10. Juli 1969, S 3),
-- 6. der Richtlinie 370L0457 des Rates vom 29. September 1970 über einen Gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten (ABl. Nr. L 225 vom 12. Oktober 1970, S 1),
-- 7. der Richtlinie 370L0458 des Rates vom 29. September 1970 über den Verkehr mit Gemüsesaatgut (ABl. Nr. L 225 vom 12. Oktober 1970, S 7) sowie
+- 1. der Richtlinie 66/401/EWG über den Verkehr mit Futterpflanzensaatgut (ABl. Nr. L 125 vom 11.7.1966, S. 2298),
+- 2. der Richtlinie 66/402/EWG über den Verkehr mit Getreidesaatgut (ABl. Nr. L 125 vom 11.7.1966, S. 2309),
+- 3. der Richtlinie 2002/53/EG über einen gemeinsamen Sortenkatalog für landwirtschaftliche Pflanzenarten (ABl. Nr. L 193 vom 20.7.2002, S. 1),
+- 4. der Richtlinie 2002/54/EG über den Verkehr mit Betarübensaatgut (ABl. Nr. L 193 vom 20.7.2002, S. 12),
+- 5. der Richtlinie 2002/55/EG über den Verkehr mit Gemüsesaatgut (ABl. Nr. L 193 vom 20.7.2002, S. 33),
+- 6. der Richtlinie 2002/56/EG über den Verkehr mit Pflanzkartoffeln (ABl. Nr. L 193 vom 20.7.2002, S. 60),
+- 7. der Richtlinie 2002/57/EG über den Verkehr mit Saatgut von Öl- und Faserpflanzen (ABl. Nr. L 193 vom 20.7.2002, S. 74) sowie
 - 8. sämtlicher auf diesen Richtlinien basierenden Folgerichtlinien.
 (2) Dieses Bundesgesetz gilt nicht für
 - 1. Pflanzgut von Obstarten, Zierpflanzen und Gemüsearten im Sinne des Pflanzgutgesetzes 1997, BGBl. I Nr. 73,
@@ -33,59 +33,58 @@ language_status: "official"
 - 3. forstliches Vermehrungsgut.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40009118","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40053976","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes sind:
-- 1. „Saatgut”:
+- 1. „Saatgut“:
   - a) Samen, die zur Erzeugung von Pflanzen bestimmt sind,
   - b) Pflanzgut von Kartoffeln;
-- 2. „Plombierung”: Kennzeichnung, Verpackung und Verschließung von Saatgut einschließlich der Probenahme;
-- 3. „Saatgutkategorien”: Vorstufensaatgut, Basissaatgut, Zertifiziertes Saatgut, Standardsaatgut, Handelssaatgut und Behelfssaatgut; diesen Saatgutkategorien stehen jeweils Vorstufenpflanzgut, Basispflanzgut, Zertifiziertes Pflanzgut oder Behelfspflanzgut gleich;
-- 4. „Vorstufensaatgut”: Saatgut, das nach den Grundsätzen systematischer Erhaltungszüchtung vom Züchter oder unter dessen Aufsicht und nach dessen Anweisung gewonnen wurde und von einer Generation stammt, welche dem „Basissaatgut” vorausgeht;
-- 5. „Basissaatgut”:
+- 2. „Plombierung“: Kennzeichnung, Verpackung und Verschließung von Saatgut einschließlich der Probenahme;
+- 3. „Saatgutkategorien“: Vorstufensaatgut, Basissaatgut, Zertifiziertes Saatgut, Standardsaatgut, Handelssaatgut und Behelfssaatgut; diesen Saatgutkategorien stehen jeweils Vorstufenpflanzgut, Basispflanzgut, Zertifiziertes Pflanzgut oder Behelfspflanzgut gleich;
+- 4. „Vorstufensaatgut“: Saatgut, das nach den Grundsätzen systematischer Erhaltungszüchtung vom Züchter oder unter dessen Aufsicht und nach dessen Anweisung gewonnen wurde und von einer Generation stammt, welche dem „Basissaatgut“ vorausgeht;
+- 5. „Basissaatgut“:
   - a) Saatgut, das unmittelbar aus Vorstufensaatgut erwachsen, als Basissaatgut anerkannt und zur Erzeugung einer weiteren Generation Basissaatgut oder Zertifiziertem Saatgut bestimmt ist oder
   - b) Saatgut, das nach den Grundsätzen systematischer Erhaltungszüchtung von einem Züchter oder unter dessen Aufsicht und nach dessen Anweisung gewonnen, als Basissaatgut anerkannt und zur Erzeugung einer weiteren Generation Basissaatgut oder von Zertifiziertem Saatgut bestimmt ist;
-- 6. „Zertifiziertes Saatgut”: Saatgut, das unmittelbar aus Basissaatgut oder unmittelbar aus anerkanntem Vorstufensaatgut erwachsen und als Zertifiziertes Saatgut anerkannt ist und von dem keine Erzeugung einer weiteren Generation von Saatgut erfolgt;
-- 7. „Zertifiziertes Saatgut erster Generation”: Saatgut, das unmittelbar aus Basissaatgut oder unmittelbar aus anerkanntem Vorstufensaatgut erwachsen und als Zertifiziertes Saatgut erster Generation anerkannt ist;
-- 8. „Zertifiziertes Saatgut zweiter Generation”: Saatgut, das aus Zertifiziertem Saatgut erster Generation oder aus anerkanntem Saatgut einer vorangegangenen Kategorie erwachsen und als Zertifiziertes Saatgut zweiter Generation anerkannt ist;
-- 9. „Vermehrungssaatgut”: Saatgut der Kategorien „Vorstufensaatgut” oder „Basissaatgut” oder im Falle von Saatgut einer bestimmten Generation auch das Saatgut einer vorhergehenden Generation;
-- 10. „Standardsaatgut”: Saatgut einer zugelassenen oder im Gemeinsamen Sortenkatalog für Gemüsearten veröffentlichten Gemüsesorte, das den Anforderungen des § 29 entspricht;
-- 11. „Handelssaatgut”: Saatgut bestimmter Arten außer Gemüsearten, das artenecht und als Handelssaatgut zugelassen ist;
-- 12. „Behelfssaatgut”: Saatgut, das artenecht ist und den Anforderungen des § 24 entspricht;
-- 13. „Saatgutmischungen”: Saatgut verschiedener Arten, Sorten oder Kategorien in Mischungen untereinander sowie in Mischungen mit Saatgut von Arten, die nicht im Artenverzeichnis enthalten sind;
-- 14. „Versuchssaatgut”: Saatgut einer noch nicht zugelassenen Sorte, das gemäß § 28 in Verkehr gebracht werden darf;
-- 15. „Anerkennung von Saatgut”: die behördliche Genehmigung des Inverkehrbringens von den in Z 4 bis Z 8 genannten Saatgutkategorien;
-- 16. „Zulassung von Saatgut”: die behördliche Genehmigung des Inverkehrbringens von Saatgut der in Z 11 bis 14 genannten Saatgutkategorien;
-- 17. „Arten”: Pflanzenarten sowie Zusammenfassungen und Unterteilungen von Pflanzenarten;
-- 18. „Erbkomponenten”: Sorten oder Zuchtlinien, die zur Erzeugung einer anderen Sorte verwendet werden sollen;
-- 19. „Sorte”: eine pflanzliche Gesamtheit innerhalb eines einzigen botanischen Taxons der untersten bekannten Rangstufe, die
+- 6. „Zertifiziertes Saatgut“: Saatgut, das unmittelbar aus Basissaatgut oder unmittelbar aus anerkanntem Vorstufensaatgut erwachsen und als Zertifiziertes Saatgut anerkannt ist und von dem keine Erzeugung einer weiteren Generation von Saatgut erfolgt;
+- 7. „Zertifiziertes Saatgut erster Generation“: Saatgut, das unmittelbar aus Basissaatgut oder unmittelbar aus anerkanntem Vorstufensaatgut erwachsen und als Zertifiziertes Saatgut erster Generation anerkannt ist;
+- 8. „Zertifiziertes Saatgut zweiter Generation“: Saatgut, das aus Zertifiziertem Saatgut erster Generation oder aus anerkanntem Saatgut einer vorangegangenen Kategorie erwachsen und als Zertifiziertes Saatgut zweiter Generation anerkannt ist;
+- 9. „Vermehrungssaatgut“: Saatgut der Kategorien „Vorstufensaatgut“ oder „Basissaatgut“ oder im Falle von Saatgut einer bestimmten Generation auch das Saatgut einer vorhergehenden Generation;
+- 10. „Standardsaatgut“: Saatgut einer zugelassenen oder im Gemeinsamen Sortenkatalog für Gemüsearten veröffentlichten Gemüsesorte, das den Anforderungen des § 29 entspricht;
+- 11. „Handelssaatgut“: Saatgut bestimmter Arten außer Gemüsearten, das artenecht und als Handelssaatgut zugelassen ist;
+- 12. „Behelfssaatgut“: Saatgut, das artenecht ist und den Anforderungen des § 24 entspricht;
+- 13. „Saatgutmischungen“: Saatgut verschiedener Arten, Sorten oder Kategorien in Mischungen untereinander sowie in Mischungen mit Saatgut von Arten, die nicht im Artenverzeichnis enthalten sind;
+- 14. „Versuchssaatgut“: Saatgut einer noch nicht zugelassenen Sorte, das gemäß § 28 in Verkehr gebracht werden darf;
+- 15. „Anerkennung von Saatgut“: die behördliche Genehmigung des Inverkehrbringens von den in Z 4 bis Z 8 genannten Saatgutkategorien;
+- 16. „Zulassung von Saatgut“: die behördliche Genehmigung des Inverkehrbringens von Saatgut der in Z 11 bis 14 genannten Saatgutkategorien;
+- 17. „Arten“: Pflanzenarten sowie Zusammenfassungen und Unterteilungen von Pflanzenarten;
+- 18. „Erbkomponenten“: Sorten oder Zuchtlinien, die zur Erzeugung einer anderen Sorte verwendet werden sollen;
+- 19. „Sorte“: eine pflanzliche Gesamtheit innerhalb eines einzigen botanischen Taxons der untersten bekannten Rangstufe, die
   - a) durch die sich aus einem bestimmten Genotyp oder einer bestimmten Kombination von Genotypen ergebende Ausprägung der Merkmale definiert werden kann,
   - b) zumindest durch die Ausprägung eines der erwähnten Merkmale von jeder anderen pflanzlichen Gesamtheit unterschieden werden kann und
   - c) in Anbetracht ihrer Eignung, unverändert vermehrt zu werden, als Einheit angesehen werden kann;
-- 20. „Züchter”: derjenige, der eine Sorte entwickelt oder die Erhaltungszüchtung einer Sorte nach den Grundsätzen systematischer Erhaltungszüchtung selbst durchführt oder unter seiner Verantwortung durchführen läßt;
-- 21. „Registerprüfung”: Prüfung einer Sorte auf Unterscheidbarkeit, Homogenität und Beständigkeit im Rahmen des Sortenzulassungsverfahrens;
-- 22. „Wertprüfung”: Prüfung einer Sorte auf den landeskulturellen Wert im Rahmen des Sortenzulassungsverfahrens;
-- 23. „Mitgliedstaaten”: Mitgliedstaaten der Europäischen Gemeinschaft (EG);
-- 24. „Vertragsstaaten”: Staaten, die Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum (EWR), BGBl. Nr. 909/1993, sind;
-- 25. „Drittstaaten”: Staaten, die weder Vertragsstaaten noch Mitgliedstaaten sind;
-- 26. „Verbandsstaaten”: Mitgliedstaaten des Internationalen Übereinkommens zum Schutz von Pflanzenzüchtungen (UPOV), BGBl. Nr. 603/1994;
-- 27. „Gemeinsame Sortenkataloge”: die Gemeinsamen Sortenkataloge gemäß
+- 20. „Züchter“: derjenige, der eine Sorte entwickelt oder die Erhaltungszüchtung einer Sorte nach den Grundsätzen systematischer Erhaltungszüchtung selbst durchführt oder unter seiner Verantwortung durchführen läßt;
+- 21. „Registerprüfung“: Prüfung einer Sorte auf Unterscheidbarkeit, Homogenität und Beständigkeit im Rahmen des Sortenzulassungsverfahrens;
+- 22. „Wertprüfung“: Prüfung einer Sorte auf den landeskulturellen Wert im Rahmen des Sortenzulassungsverfahrens;
+- 23. „Mitgliedstaaten“: Mitgliedstaaten der Europäischen Gemeinschaft (EG);
+- 24. „Vertragsstaaten“: Staaten, die Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum (EWR), BGBl. Nr. 909/1993, sind;
+- 25. „Drittstaaten“: Staaten, die weder Vertragsstaaten noch Mitgliedstaaten sind;
+- 26. „Verbandsstaaten“: Mitgliedstaaten des Internationalen Übereinkommens zum Schutz von Pflanzenzüchtungen (UPOV), BGBl. Nr. 603/1994;
+- 27. „Gemeinsame Sortenkataloge“: die Gemeinsamen Sortenkataloge gemäß
   - a) der Richtlinie 370L0457 und
   - b) der Richtlinie 370L0458;
-- 28. “Gentechnisch veränderte Sorten”: Sorten, die gentechnisch veränderte Organismen im Sinne der RL 90/220/EWG sind;
-- 29. “Gentechnisch verändertes Saatgut”: Saatgut von gentechnisch veränderten Organismen;
-- 30. “Pflanzengenetische Ressourcen”: Saatgut, das von Saatgut herkömmlicher Sorten im Sinne der Z 19 hinsichtlich der Kriterien für die Sortenzulassung abweicht und das an die natürlichen, örtlichen oder regionalen Gegebenheiten angepasst ist, von genetischer Erosion bedroht ist und zum Zwecke der Erhaltung in situ und zur nachhaltigen Nutzung dient;
-- 31. “Erhaltungssorte”: Pflanzengenetische Ressource, die in einem geeigneten Verfahren als Erhaltungssorte zugelassen wird;
-- 32. “RL 90/220/EWG”: Richtlinie 90/220/EWG des Rates vom 23. April 1990 über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt (ABl. L 117 vom 8. 5. 1990, S 15).
-- 33. “VO (EG) Nr. 258/97”: Verordnung (EG) Nr. 258/97 des Europäischen Parlamentes und des Rates vom 27. 1. 1997 über neuartige Lebensmittel und neuartige Lebensmittelzutaten (ABl. L 43 vom 14. 2. 1997, S 1).
-(2) „Inverkehrbringen” ist das Vorrätighalten zum Verkauf, das Feilhalten, das Verkaufen und jedes sonstige Überlassen im geschäftlichen Verkehr. Dem Inverkehrbringen steht gleich:
+- 28. „genetisch veränderte Sorten“: Sorten, die genetisch veränderte Organismen im Sinne der Richtlinie 2001/18/EG über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG (ABl. Nr. L 106 vom 17.4.2001, S. 1) sind;
+- 29. „genetisch verändertes Saatgut“: Saatgut von genetisch veränderten Organismen;
+- 30. „Pflanzengenetische Ressourcen“: Saatgut, das von Saatgut herkömmlicher Sorten im Sinne der Z 19 hinsichtlich der Kriterien für die Sortenzulassung abweicht und das an die natürlichen, örtlichen oder regionalen Gegebenheiten angepasst ist, von genetischer Erosion bedroht ist und zum Zwecke der Erhaltung in situ und zur nachhaltigen Nutzung dient;
+- 31. „Erhaltungssorte“: Pflanzengenetische Ressource, die in einem geeigneten Verfahren als Erhaltungssorte zugelassen wird;
+(Anm.: Z 32 und 33 aufgehoben durch BGBl. I Nr. 83/2004)
+(2) „Inverkehrbringen“ ist das Vorrätighalten zum Verkauf, das Feilhalten, das Verkaufen und jedes sonstige Überlassen im geschäftlichen Verkehr. Dem Inverkehrbringen steht gleich:
 - 1. die Abgabe von Saatgut in Genossenschaften oder sonstigen Personenvereinigungen an deren Mitglieder,
 - 2. das Verbringen von Saatgut aus Vertrags- oder Mitgliedstaaten, das den Anforderungen des Gemeinschaftsrechts entspricht und in einem Vertrags- oder Mitgliedstaat erzeugt wurde.
-(3) Unter „Inverkehrbringen” ist nicht zu verstehen
+(3) Unter „Inverkehrbringen“ ist nicht zu verstehen
 - 1. die Einfuhr aus Drittstaaten und die nachweisliche Durch- und Ausfuhr,
 - 2. die Abgabe von Vorstufensaatgut, das
-  - a) einer Art angehört, für die im Artenverzeichnis die Anerkennung als „Vorstufensaatgut” nicht als Mindesterfordernis festgesetzt ist, oder
+  - a) einer Art angehört, für die im Artenverzeichnis die Anerkennung als „Vorstufensaatgut“ nicht als Mindesterfordernis festgesetzt ist, oder
   - b) nachweislich nicht zur Herstellung von Zertifiziertem Saatgut bestimmt ist,
 - 3. die Abgabe von Saatgut, das nachweislich für Züchtungs-, Forschungs- oder Ausstellungszwecke bestimmt ist,
 - 4. die Anwendung von Saatgut durch einen Landwirt, wenn das Saatgut aus eigenem Anbau des Landwirtes stammt und für den Eigenbedarf bestimmt ist,
@@ -95,14 +94,10 @@ language_status: "official"
 (4) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung die Voraussetzungen festzusetzen, unter welchen der Austausch zwischen Landwirten und Saatgutanwendern von Saatgut nicht zugelassener Sorten, Ökotypen oder Herkünften zum Schutz pflanzengenetischer Ressourcen zulässig ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40033410","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40053977","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
-**Zuständigkeit und Verfahrensrecht**
-§ 3. (1) Die nach diesem Bundesgesetz zuständige Behörde ist das Bundesamt für Ernährungssicherheit.
-(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat über Berufungen gegen Entscheidungen der Behörden zu entscheiden.
-(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist gegenüber den Behörden erster Instanz die sachlich in Betracht kommende Oberbehörde im Sinne des AVG.
-(4) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, haben die Behörden das AVG anzuwenden.
-(5) Die Saatgutverkehrskontrolle wird vom Bundesamt für Ernährungssicherheit durchgeführt.
+**Zuständigkeit**
+§ 3. Die nach diesem Bundesgesetz zuständige Behörde ist das Bundesamt für Ernährungssicherheit.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40009120","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
@@ -117,7 +112,7 @@ language_status: "official"
   - c) Zertifiziertes Saatgut unmittelbar aus Zertifiziertem Saatgut erwachsen sein darf, das unmittelbar aus Basissaatgut oder anerkanntem Vorstufensaatgut erwachsen ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40033411","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 5","id":"NOR40053978","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 **Methoden für Saatgut und Sorten**
 § 5. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat die Standards, technischen Vorschriften und technischen Verfahren hinsichtlich der Anforderungen an
@@ -125,7 +120,7 @@ language_status: "official"
 - 2. Probenahme, Untersuchungen und Nachprüfungen,
 - 3. Kennzeichnung, Verpackung und Verschließung und
 - 4. Register- und Wertprüfung (Sortenprüfung)
-in den Methoden für Saatgut und Sorten (in der Folge „Methoden”) festzusetzen.
+in den Methoden für Saatgut und Sorten (in der Folge „Methoden“) festzusetzen.
 (2) Die Methoden sind gemäß dem Gemeinschaftsrecht und in Übereinstimmung mit den international üblichen Methoden vom Bundesamt für Ernährungssicherheit auszuarbeiten.
 (3) Während der Amtsstunden kann jeder bei den Behörden in die Methoden Einsicht nehmen und an Ort und Stelle Abschriften selbst anfertigen oder nach Maßgabe der vorhandenen Möglichkeiten auf eigene Kosten Auszüge anfertigen lassen. Weiters können die Methoden gegen Kostenersatz käuflich erworben werden.
 (4) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung die Voraussetzungen für das Inverkehrbringen von
@@ -134,7 +129,7 @@ in den Methoden für Saatgut und Sorten (in der Folge „Methoden”) festzusetz
 - 3. für den ökologischen Landbau geeignetem Saatgut
 festzusetzen.
 (5) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung festzulegen, dass Saatgut bestimmter Arten neben den in § 15 Abs. 3 und 4 genannten Verpackungen und Formen auch in anderen geeigneten Verpackungen und Formen in Verkehr gebracht werden darf.
-(6) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung festzulegen, dass gentechnisch verändertes Saatgut auf jedem Etikett oder Begleitpapier, das an der Saatgutpartie befestigt oder dieser beigelegt ist, klar als gentechnisch verändert zu kennzeichnen ist.
+(6) Das In-Verkehr-Bringen und die Zulassung von genetisch verändertem Saatgut und genetisch veränderten Sorten hat nach den gentechnikrechtlichen Vorschriften der Europäischen Gemeinschaft, insbesondere der Richtlinie 2001/18/EG, zu erfolgen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat zur Umsetzung und Durchführung von Rechtsvorschriften der Europäischen Gemeinschaft durch Verordnung Vorschriften für das In-Verkehr-Bringen von genetisch verändertem Saatgut und genetisch veränderten Sorten festzulegen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40033412","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
@@ -157,7 +152,7 @@ festzusetzen.
 - 5. Angaben über gentechnisch verändertes Saatgut und Sorten sowie pflanzengenetische Ressourcen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40009123","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 7","id":"NOR40054008","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 **2. Teil**
 **Saatgutordnung**
@@ -174,15 +169,12 @@ festzusetzen.
 anerkannt ist,
 - 2. es als Standardsaatgut den in den Methoden festgesetzten Anforderungen entspricht,
 - 3. es als
-  - a) Handelssaatgut,
-  - b) Versuchssaatgut,
-  - c) Saatgutmischung,
-  - d) Behelfssaatgut
-zugelassen ist,
+  - a) Handelssaatgut, Versuchssaatgut oder Behelfssaatgut zugelassen ist,
+  - b) Saatgutmischung den Anforderungen der §§ 25 bis 27 entspricht,
 - 4. eine Bewilligung gemäß § 8 vorliegt,
 - 5. es für eine Bearbeitung, insbesondere die Aufbereitung, bestimmt ist,
 - 6. es Saatgut betrifft, das in Z 1 bis 5 nicht angeführt ist und das Gemeinschaftsrecht dem nicht entgegensteht oder
-- 7. es gemäß § 32 Abs. 1 oder § 33 Abs. 1 bis 3 eingeführt werden darf oder
+- 7. es gemäß § 32 oder § 33 eingeführt werden darf oder
 - 8. es als pflanzengenetische Ressource den in den Methoden festgesetzten Anforderungen entspricht.
 
 ## § 8
@@ -202,7 +194,7 @@ zugelassen ist,
 - 2. nach Abschluß des Anerkennungs- oder Zulassungsverfahrens die Voraussetzungen für das Inverkehrbringen des Saatgutes nicht mehr vorliegen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12140829","since":"1997-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR40054009","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 **Melde- und Aufzeichnungspflichten**
 § 9. (1) Wer beabsichtigt, Saatgut zu erzeugen, abzufüllen oder für andere zu bearbeiten und erstmalig oder wiederverschlossen in Verkehr zu bringen, hat
@@ -214,12 +206,13 @@ zugelassen ist,
   - d) Menge und Identität des im eigenen Betrieb verwendeten Saatgutes und
   - e) Verbleib des Erntegutes, für das der Antrag auf Anerkennung oder Zulassung abgewiesen oder zurückgezogen worden ist.
 (2) Die Aufzeichnungen und die dazugehörigen Belege sind sieben Jahre aufzubewahren und den Behörden auf Verlangen zur Verfügung zu stellen.
+(3) Die Rückverfolgbarkeit genetisch veränderten Saatgutes ist in allen Produktions-, Verarbeitungs- und Vertriebsstufen sicherzustellen. Zum Zwecke der Rückverfolgbarkeit sind die für die Kontrolle maßgeblichen Unterlagen über Lieferanten und Abnehmer zu führen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40033413","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 10","id":"NOR40054010","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 **2. HAUPTSTÜCK**
-Anerkennung oder Zulassung von Saatgut und Standardsaatgut
+**Anerkennung oder Zulassung von Saatgut und Standardsaatgut**
 **1. Abschnitt**
 **Verfahren zur Anerkennung oder Zulassung von Saatgut**
 **Antrag**
@@ -239,7 +232,7 @@ Anerkennung oder Zulassung von Saatgut und Standardsaatgut
   - a) die Sorte in einem Vertrags- oder Mitgliedstaat zugelassen ist oder
   - b) die Voraussetzungen des § 18 vorliegen, wenn die Sorte nicht in der Sortenliste oder in einem der Gemeinsamen Sortenkataloge eingetragen ist,
 - 9. Nachweise über den rechtmäßigen Erwerb des anerkannten Vermehrungssaatgutes,
-- 10. im Falle von gentechnisch verändertem Saatgut alle relevanten Angaben und Unterlagen über das Vorliegen des gentechnisch veränderten Organismus und über die bereits erfolgte Zulassung nach der RL 90/220/EWG und, sofern dieses Saatgut für ein neuartiges Lebensmittel oder neuartige Lebensmittelzutat bestimmt ist, über die bereits erfolgte Zulassung nach der VO (EG) Nr. 258/97.
+(Anm.: Z 10 aufgehoben durch BGBl. I Nr. 83/2004)
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung unter Beachtung des artspezifischen Vegetationsablaufes und der Kontrollmöglichkeit des Feldbestandes für die einzelnen Arten, Artengruppen oder deren Unterteilungen die Termine für die Antragstellung festzusetzen. Das Bundesamt für Ernährungssicherheit hat in begründeten Fällen Ausnahmen von diesen Terminen zu gewähren und diese im Sorten- und Saatgutblatt zu veröffentlichen.
 
 ## § 11
@@ -287,7 +280,7 @@ Anerkennung oder Zulassung von Saatgut und Standardsaatgut
 - 7. aller Eigenschaften, die für die widmungsgemäße Nutzung als Saatgut, die Anbautechnik und die Lagerfähigkeit des Saatgutes von Bedeutung sind.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40033417","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 15","id":"NOR40054011","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 **Kennzeichnung, Verpackung und Verschließung**
 § 15. (1) Saatgut ist entsprechend den Methoden an der Außenseite der Verpackung oder des Behältnisses deutlich sichtbar, lesbar, dauerhaft, in zumindest einer der Amtssprachen der EG und in lateinischen Buchstaben auf Etiketten insbesondere mit folgenden Angaben zu kennzeichnen:
@@ -300,7 +293,8 @@ Anerkennung oder Zulassung von Saatgut und Standardsaatgut
 - 7. die chemische oder biologische Behandlung des Saatgutes,
 - 8. die Bezeichnung und Adresse der für die Anerkennung oder Zulassung zuständigen Behörde oder
 - 9. der Name oder die Firma sowie die Adresse des Erzeugers oder desjenigen, der das Saatgut erstmalig oder wiederverschlossen in Verkehr bringt,
-- 10. Angaben über die Verschließung.
+- 10. Angaben über die Verschließung,
+- 11. bei Saatgutmischungen für landwirtschaftliche Zwecke Angaben über den Verwendungs- und Nutzungszweck.
 (2) Farbe, Form und Größe der Etiketten sind in den Methoden festzusetzen. Die vorgeschriebene Kennzeichnung muß sich deutlich von anderen Angaben, soweit nicht in den Methoden Ausnahmen vorgesehen sind, unterscheiden und hat eine Verwechslung mit anderen Angaben auszuschließen.
 (3) Saatgut darf nur in handelsüblichen, bei bestimmten in den Methoden festgesetzten Arten oder Kategorien nur in ungebrauchten oder besonders behandelten, ordnungsgemäß gekennzeichneten und verschlossenen Verpackungen oder Behältnissen in Verkehr gebracht werden.
 (4) Die Abgabe von Saatgut in Kleinpackungen oder in kleinen Mengen an den Letztverbraucher ist zulässig, wenn die in den Methoden festgesetzten Anforderungen an die Kennzeichnung und Verschließung erfüllt werden.
@@ -325,7 +319,7 @@ Anerkennung oder Zulassung von Saatgut und Standardsaatgut
 (2) Soweit die Republik Österreich entsprechend dem Gemeinschaftsrecht oder den Bestimmungen der OECD dazu verpflichtet ist, hat das Bundesamt für Ernährungssicherheit Proben für Nachprüfungen in Vertrags- oder Mitgliedstaaten zur Verfügung zu stellen oder Untersuchungen selbst durchzuführen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40033420","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 18","id":"NOR40054012","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 **3. Abschnitt**
 **Anerkanntes Saatgut**
@@ -335,7 +329,7 @@ Anerkennung oder Zulassung von Saatgut und Standardsaatgut
   - b) die Sorte in einem der Gemeinsamen Sortenkataloge eingetragen ist oder
   - c) die Sorte in einem der Sortenliste entsprechenden Verzeichnis eines Vertrags- oder Mitgliedstaates eingetragen ist und Unterlagen vorliegen, die für die Anerkennung die gleichen Informationen ermöglichen wie bei zugelassenen Sorten oder
   - d) die Erstreckungsfrist gemäß § 59 Abs. 3 für die Sorte noch nicht abgelaufen ist,
-  - e) im Falle von gentechnisch verändertem Saatgut alle relevanten Angaben und Unterlagen über das Vorliegen des gentechnisch veränderten Organismus und über die bereits erfolgte Zulassung nach der RL 90/220/EWG und, sofern dieses Saatgut für ein neuartiges Lebensmittel oder für eine neuartige Lebensmittelzutat bestimmt ist, über die bereits erfolgte Zulassung nach der VO (EG) Nr. 258/97, vorgelegt wurden,
+(Anm.: lit. e aufgehoben durch BGBl. I Nr. 83/2004)
 - 2. die mit der Sortenzulassung an die Erzeugung und das Inverkehrbringen von Saatgut verbundenen Auflagen und Bedingungen erfüllt sind,
 - 3. die in den Methoden festgesetzten Anforderungen für die Erzeugung von Saatgut betreffend den Vermehrungsbetrieb und die Vermehrungsfläche vorliegen,
 - 4. Saatgut bestimmter Arten aus einem geschlossenen Anbaugebiet stammt, wenn dies gemäß Abs. 3 festgesetzt ist,
@@ -349,17 +343,17 @@ Anerkennung oder Zulassung von Saatgut und Standardsaatgut
 (4) Für Sorten, die noch nicht in einem der gemeinschaftlichen Sortenkataloge oder die ausschließlich in einem amtlichen Verzeichnis eines Drittstaates eingetragen sind, ist eine Sortenbeschreibung vorzulegen, die die gleiche Information über die Anerkennung und die Nachprüfung beinhaltet wie bei zugelassenen Sorten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40033421","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 19","id":"NOR40054013","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
-Anforderungen an den Vermehrungsbetrieb und die Vermehrungsfläche
+**Anforderungen an den Vermehrungsbetrieb und die Vermehrungsfläche**
 § 19. (1) Der Vermehrungsbetrieb und die Vermehrungsfläche haben zur Förderung einer hochwertigen Beschaffenheit, der wirtschaftlichen Erzeugung und Anwendung den in den Methoden festgesetzten Anforderungen an die sachgerechte Erzeugung von Saatgut zu entsprechen, insbesondere daß
 - 1. in einem Betrieb nur Saatgut bestimmter Arten oder Kategorien oder eine bestimmte Anzahl von Sorten vermehrt, gelagert oder aufbereitet werden darf,
 - 2. die Mindestgrößen der Vermehrungsflächen einzuhalten sind,
 - 3. die Vermehrungsfläche nicht mit Schadorganismen in einem solchen Ausmaß befallen ist, daß die Beschaffenheit des Saatgutes beeinträchtigt wird oder die Gefahr der Verbreitung von Schadorganismen besteht,
 - 4. nach den Vorfruchtverhältnissen anzunehmen ist, daß auf der Vermehrungsfläche keine Pflanzen anderer Arten, Sorten oder Kategorien vorhanden sind, die zur Fremdbefruchtung oder Sortenvermischung führen können, und
 - 5. bei Kartoffelpflanzgut die phytosanitären Anforderungen erfüllt werden,
-- 6. im Falle von gentechnisch verändertem Saatgut alle in der Zulassung für die Erzeugung gemäß der RL 90/220/EWG vorgesehenen Auflagen und Sicherheitsmaßnahmen erfüllt werden.
-(2) Das Bundesamt für Ernährungssicherheit kann auf Antrag eine Ausnahmegenehmigung von den Anforderungen gemäß Abs. 1 erteilen, wenn keine Beeinträchtigung der Saatgutbeschaffenheit zu erwarten ist. Im Falle von Abs. 1 Z 6 kann keine Ausnahmegenehmigung erteilt werden.
+(Anm.: Z 6 aufgehoben durch BGBl. I Nr. 83/2004)
+(2) Das Bundesamt für Ernährungssicherheit kann auf Antrag eine Ausnahmegenehmigung von den Anforderungen gemäß Abs. 1 erteilen, wenn keine Beeinträchtigung der Saatgutbeschaffenheit zu erwarten ist.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40033422","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
@@ -378,10 +372,10 @@ eingehalten werden.
 (4) Wird bei der Feldbesichtigung festgestellt, daß die in den Methoden festgesetzten Anforderungen an den Feldbestand nicht erfüllt werden und macht der Antragsteller glaubhaft, daß das Ergebnis dieser Überprüfung nicht den tatsächlichen Verhältnissen entspricht, so hat das Bundesamt für Ernährungssicherheit innerhalb einer angemessenen Frist eine Wiederholung der Feldbesichtigung durchzuführen. In diesem Fall ist ab Ausfolgung des Feldprotokolls eine Veränderung des Feldbestandes nicht zulässig. Über die Wiederholungsbesichtigung ist unverzüglich mit Bescheid zu entscheiden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40033451","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 21","id":"NOR40054014","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 **Anerkennung von noch nicht endgültig anerkanntem Saatgut**
-§ 21. (1) Wird die Prüfung des Feldbestandes von einer Saatgutanerkennungsbehörde im Ausland durchgeführt, so darf es nur anerkannt werden, wenn die Prüfung des Feldbestandes ergeben hat, daß der Feldbestand den in den Methoden festgesetzten Anforderungen entspricht und Nachweise im Falle von gentechnisch verändertem Saatgut alle relevanten Angaben und Unterlagen über das Vorliegen des gentechnisch veränderten Organismus und über die bereits erfolgte Zulassung nach der RL 90/220/EWG und, sofern dieses Saatgut für ein neuartiges Lebensmittel oder für eine neuartige Lebensmittelzutat bestimmt ist, über die bereits erfolgte Zulassung nach der VO (EG) Nr. 258/97 darüber vorgelegt werden.
+§ 21. (1) Wird die Prüfung des Feldbestandes von einer Saatgutanerkennungsbehörde im Ausland durchgeführt, so darf es nur anerkannt werden, wenn die Prüfung des Feldbestandes ergeben hat, dass der Feldbestand den in den Methoden festgesetzten Anforderungen entspricht.
 (2) Der Prüfung der in den Methoden festgesetzten Anforderungen an den Feldbestand ist eine amtliche Prüfung gleichwertig, die
 - 1. in einem Vertrags- oder Mitgliedstaat durchgeführt wurde oder
 - 2. in einem Drittstaat durchgeführt wurde und gemäß dem Gemeinschaftsrecht gleichgestellt ist.
@@ -416,51 +410,49 @@ eingehalten werden.
 (2) Für den Antragsteller und den Inverkehrbringer von Behelfssaatgut gelten die Pflichten des Antragstellers und des Inverkehrbringers jener Saatgutkategorie, an deren Stelle das Behelfssaatgut tritt.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40033455","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 25","id":"NOR40054015","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 **5. Abschnitt**
 **Saatgutmischungen**
-**Zulassung von Saatgutmischungen**
-§ 25. (1) Das Bundesamt für Ernährungssicherheit hat Saatgutmischungen auf Antrag zuzulassen, wenn
-  - 1. a) die Saatgutmischungen, die für Verwendungszwecke in der Landwirtschaft bestimmt sind, im Inland plombiert werden oder
-  - b) die Saatgutmischungen, die für Verwendungszwecke außerhalb der Landwirtschaft bestimmt sind, in einem Vertrags- oder Mitgliedstaat plombiert werden, oder
-  - c) die Saatgutmischungen, die zur Erhaltung von pflanzengenetischen Ressourcen bestimmt sind,
-- 2. sie Saatgut von im Artenverzeichnis angeführten Arten enthalten und sie den in den Methoden festgesetzten Anforderungen entsprechen,
-- 3. das Saatgut vor dem Mischen
-  - a) anerkannt wurde oder
-  - b) als Handels- oder Behelfssaatgut zugelassen wurde oder
-  - c) als Standardsaatgut in Verkehr gebracht werden darf,
-- 4. im Falle von gentechnisch verändertem Saatgut alle relevanten Angaben und Unterlagen über das Vorliegen des gentechnisch veränderten Organismus und über die bereits erfolgte Zulassung nach der RL 90/220/EWG und, sofern dieses Saatgut für ein neuartiges Lebensmittel oder für eine neuartige Lebensmittelzutat bestimmt ist, über die bereits erfolgte Zulassung nach der VO (EG) Nr. 258/97 vorgelegt wurden.
-(2) Saatgutmischungen, die für Verwendungszwecke in der Landwirtschaft bestimmt sind, dürfen überdies nur zugelassen werden, wenn
-- 1. die Prüfung der Mischungsanweisung ergeben hat, daß die Saatgutmischung für den angegebenen Nutzungszweck brauchbar ist und die Dauer der Verwendbarkeit den in den Methoden festgesetzten Anforderungen entspricht und
-- 2. der Aufwuchs
-  - a) zur Futternutzung außer Körnernutzung bestimmt ist und die Mischung nur Saatgut von Getreide, Futterpflanzen oder Öl- und Faserpflanzen, jedoch kein Saatgut von Gräsersorten enthält, bei denen der Aufwuchs nicht zur Nutzung als Futterpflanze bestimmt ist und kein Saatgut von in der Sortenliste nicht eingetragenen Gräsersorten enthält, die im Gemeinsamen Sortenkatalog als „Nicht zur Futternutzung bestimmt” gekennzeichnet sind oder
-  - b) zur Körnernutzung bestimmt ist und die Saatgutmischung nur Saatgut von Getreide oder Leguminosen landwirtschaftlicher Arten enthält oder
-  - c) zur Gründüngung bestimmt ist und die Saatgutmischung nur Saatgut von Getreide, Futterpflanzen oder Öl- und Faserpflanzen enthält.
-(3) Saatgutmischungen, die Saatgut enthalten, dessen Anerkennung oder Zulassung zu unterschiedlichen Zeitpunkten abläuft oder das als Standardsaatgut in Verkehr gebracht werden darf, dürfen nur bis zum Ablauf der kürzesten der für ihre Einzelbestandteile geltenden Frist zugelassen werden.
-(4) Saatgutmischungen, die nur Saatgut von Öl- und Faserpflanzen, Rüben oder Gemüsearten enthalten, dürfen nicht zugelassen werden.
+**Saatgutmischungen**
+§ 25. (1) Wer Saatgutmischungen, die für Verwendungszwecke in der Landwirtschaft, für Verwendungszwecke außerhalb der Landwirtschaft oder zur Erhaltung pflanzengenetischer Ressourcen bestimmt sind, erzeugt, abfüllt oder für andere bearbeitet und erstmalig oder wieder verschlossen in Verkehr bringt, hat der Behörde mitzuteilen:
+- 1. die Zusammensetzung der Saatgutmischung in Gewichtsprozent der einzelnen Komponenten nach Art und Sorte,
+- 2. die Bezeichnung der Saatgutmischung,
+- 3. den Verwendungszweck, bei Saatgutmischungen für Verwendungszwecke in der Landwirtschaft auch der Nutzungszweck und
+- 4. die Kontroll-, Referenz- oder Bezugsnummer.
+(2) Saatgutmischungen, die Saatgut enthalten, dessen Anerkennung oder Zulassung zu unterschiedlichen Zeitpunkten abläuft oder das als Standardsaatgut in Verkehr gebracht werden darf, dürfen nur bis zum Ablauf der kürzesten der für ihre Einzelbestandteile geltenden Frist hergestellt werden.
+(3) Saatgutmischungen, die nur Saatgut von Öl- und Faserpflanzen, Rüben oder Gemüsearten enthalten, dürfen nicht hergestellt werden.
+(4) Das Bundesamt für Ernährungssicherheit hat ein Verzeichnis der gemeldeten Saatgutmischungen zu führen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40033456","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 26","id":"NOR40054016","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
-**Zulassungsverfahren**
-§ 26. (1) Wer beabsichtigt, eine Saatgutmischung herzustellen oder abzufüllen und erstmalig oder wiederverschlossen in Verkehr zu bringen, hat beim Bundesamt für Ernährungssicherheit
-- 1. unter Anschluß der Mischungsanweisung einen Antrag zu deren Eintragung in das Mischungsregister und
-- 2. nach Zuteilung einer Registernummer für die den Methoden entsprechende Mischungsanweisung für jede Partie der Saatgutmischung einen Antrag auf Plombierung
-zu stellen.
-(2) Das Bundesamt für Ernährungssicherheit hat die in den Methoden festgesetzten Anforderungen für die Zulassung von Saatgutmischungen zu überprüfen und dem Antragsteller die Registernummer mitzuteilen.
-(3) Das Bundesamt für Ernährungssicherheit hat ein nicht öffentliches Mischungsregister zu führen, aus dem insbesondere die zugelassenen Mischungsanweisungen hervorgehen.
+**Komponenten von Saatgutmischungen**
+§ 26. (1) Saatgut der Komponenten von Saatgutmischungen der im Artenverzeichnis angeführten Arten muss den in den Methoden festgesetzten Anforderungen entsprechen und vor dem Mischen
+- 1. anerkannt sein,
+- 2. als Handels- oder Behelfssaatgut zugelassen sein oder
+- 3. den Anforderungen an Standardsaatgut oder pflanzengenetischer Ressourcen entsprechen.
+(2) Die Sorten der einzelnen Komponenten müssen
+- 1. gemäß § 46 zugelassen sein oder
+- 2. in einem der Gemeinsamen Sortenkataloge eingetragen sein und dürfen keinen Verkehrsbeschränkungen nach dem Gemeinschaftsrecht unterliegen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40009162","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 27","id":"NOR40054017","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
-**Verbringen von Saatgutmischungen ins Inland**
-§ 27. (1) Saatgutmischungen, die für Verwendungszwecke in der Landwirtschaft bestimmt sind, dürfen nicht ins Inland verbracht werden.
-(2) Saatgutmischungen, die für Verwendungszwecke außerhalb der Landwirtschaft bestimmt sind, dürfen nur ins Inland verbracht werden, wenn sie in einem Vertrags- oder Mitgliedstaat plombiert worden sind.
-(3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung das Verbringen von Saatgutmischungen, die für Verwendungszwecke außerhalb der Landwirtschaft bestimmt sind, aus Vertrags- und Mitgliedstaaten, in denen die Herstellung oder das Inverkehrbringen dieser Saatgutmischungen untersagt ist, zu verbieten.
+**Saatgutmischungen für Verwendungszwecke in der Landwirtschaft**
+§ 27. (1) Die Erzeugung, Abfüllung oder die Bearbeitung für andere und das erstmalige oder wieder verschlossene In-Verkehr-Bringen von Saatgutmischungen für Verwendungszwecke in der Landwirtschaft setzt voraus:
+- 1. die Verwendung von Mischungseinrichtungen, die gewährleisten, dass die endgültige Mischung homogen ist,
+- 2. geeignete Verfahren für alle Mischvorgänge,
+- 3. die Namhaftmachung eines verantwortlichen Beauftragten für die Mischvorgänge und
+- 4. die Führung eines chargenbezogenen Mischungsregisters.
+(2) Die Herstellung von Saatgutmischungen für Verwendungszwecke in der Landwirtschaft ist überdies nur zulässig, wenn der Aufwuchs
+- 1. zur Futternutzung außer Körnernutzung bestimmt ist und die Mischung nur Saatgut von Getreide, Futterpflanzen oder Öl- und Faserpflanzen, jedoch kein Saatgut von Gräsersorten enthält, bei denen der Aufwuchs nicht zur Nutzung als Futterpflanze bestimmt ist und kein Saatgut von in der Sortenliste nicht eingetragenen Gräsersorten enthält, die im Gemeinsamen Sortenkatalog als „Nicht zur Futternutzung bestimmt“ gekennzeichnet sind oder
+- 2. zur Körnernutzung bestimmt ist und die Saatgutmischung nur Saatgut von Getreide oder Leguminosen landwirtschaftlicher Arten enthält oder
+- 3. zur Gründüngung bestimmt ist und die Saatgutmischung nur Saatgut von Getreide, Futterpflanzen oder Öl- und Faserpflanzen enthält.
+(3) Saatgutmischungen für Verwendungszwecke in der Landwirtschaft dürfen nur dann als Saatgutmischungen gemäß den in den Methoden festgelegten Anforderungen für Mischungsrahmen gekennzeichnet werden, wenn die Prüfung der Mischungsanweisung ergeben hat, dass die Saatgutmischung für den angegebenen Nutzungszweck geeignet ist und der Dauer der Verwendbarkeit entspricht.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40033457","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 28","id":"NOR40054018","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 **6. Abschnitt**
 **Versuchssaatgut**
@@ -477,12 +469,10 @@ zu stellen.
 - 3. es formecht ist und es in der Bezeichnung der Bewilligung gemäß Abs. 1 entspricht,
 - 4. eine amtliche Probenahme durchgeführt wird und
 - 5. es den in den Methoden festgesetzten Anforderungen an die Beschaffenheit entspricht.
-(4) Die Zulassung gemäß Abs. 3 ist im Falle von gentechnisch veränderten Sorten nur dann zu erteilen, wenn
-- 1. im Falle von gentechnisch verändertem Saatgut alle relevanten Angaben und Unterlagen über das Vorliegen des gentechnisch veränderten Organismus und über die bereits erfolgte Zulassung nach der RL 90/220/EWG und, sofern dieses Saatgut für ein neuartiges Lebensmittel oder für eine neuartige Lebensmittelzutat bestimmt ist, über die bereits erfolgte Zulassung nach der VO (EG) Nr. 258/97 vorgelegt wurden und
-- 2. alle Maßnahmen gemäß der RL 90/220/EWG getroffen worden sind, um nachteilige Auswirkungen auf die menschliche Gesundheit und Umwelt zu vermeiden.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 83/2004)
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40009164","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 29","id":"NOR40054019","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 **7. Abschnitt**
 **Standardsaatgut**
@@ -497,7 +487,7 @@ zu stellen.
 - 4. das Saatgut den in den Methoden festgesetzten Anforderungen entspricht,
 - 5. die Melde- und Aufzeichnungspflichten gemäß § 9 erfüllt werden und
 - 6. der Erzeuger oder derjenige, der Saatgut erstmalig oder wiederverschlossen in Verkehr bringt, über eine Berechtigung verfügt,
-- 7. im Falle von gentechnisch verändertem Saatgut alle relevanten Angaben und Unterlagen über das Vorliegen des gentechnisch veränderten Organismus und über die bereits erfolgte Zulassung nach der RL 90/220/EWG und, sofern dieses Saatgut für ein neuartiges Lebensmittel oder für eine neuartige Lebensmittelzutat bestimmt ist, über die bereits erfolgte Zulassung nach der VO (EG) Nr. 258/97 vorgelegt wurden.
+(Anm.: Z 7 aufgehoben durch BGBl. I Nr. 83/2004)
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40033458","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
@@ -540,13 +530,13 @@ unentgeltlich zu dulden und
 - 3. eine Einfuhrbescheinigung, soweit § 37 Abs. 2 nichts anderes vorsieht, vorliegt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12140853","since":"1997-07-01"} -->
+<!-- {"label":"§ 33","id":"NOR40054020","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 **Handelssaatgut, Behelfssaatgut, Versuchssaatgut und Saatgutmischungen**
 § 33. (1) Saatgut darf als Handelssaatgut nur dann eingeführt werden, wenn eine Einfuhrbescheinigung vorliegt und das Saatgut zugelassen worden ist.
 (2) Saatgut darf als Behelfssaatgut nur dann eingeführt werden, wenn das Gemeinschaftsrecht dem nicht entgegensteht und eine Einfuhrbescheinigung vorliegt.
 (3) Saatgut darf als Versuchssaatgut nur dann eingeführt werden, wenn es § 28 entspricht und eine Einfuhrbescheinigung vorliegt.
-(4) Saatgutmischungen dürfen nicht eingeführt werden.
+(4) Saatgutmischungen dürfen eingeführt werden, wenn sie den Anforderungen der §§ 25 bis 27 entsprechen, das Gemeinschaftsrecht dem nicht entgegensteht und eine Einfuhrbescheinigung vorliegt.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40009165","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
@@ -660,7 +650,7 @@ zu bedienen.
 (5) Entspricht Saatgut auf Grund einer Zuwiderhandlung einer ermächtigten Person gegen die Bestimmungen über die amtlichen Prüfungen nicht den Anforderungen für die Anerkennung oder Zulassung oder der Sortenzulassung, so ist eine bereits erfolgte Anerkennung oder Zulassung für dieses Saatgut oder die Sortenzulassung von Amts wegen aufzuheben.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40033466","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 41","id":"NOR40054021","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 **2. HAUPTSTÜCK**
 **Befugnisse und Pflichten bei der Überwachung und Saatgutverkehrskontrolle**
@@ -671,7 +661,8 @@ zu bedienen.
 - 3. partierepräsentative Proben im in den Methoden festgesetzten Ausmaß einschließlich seiner Verpackung, Etiketten und Werbematerial zu nehmen und diese dem Bundesamt für Ernährungssicherheit unverzüglich zu übermitteln und dem Antragsteller oder dem Geschäfts- oder Betriebsinhaber oder dessen Beauftragten auf Verlangen eine Gegenprobe auszuhändigen,
 - 4. die erforderlichen Auskünfte zu verlangen,
 - 5. in die Geschäftsbücher und in die erforderlichen Aufzeichnungen Einsicht zu nehmen,
-- 6. die in den Methoden festgesetzten Anforderungen an den Feldbestand und die Beschaffenheit des Saatgutes zu prüfen.
+- 6. die in den Methoden festgesetzten Anforderungen an den Feldbestand und die Beschaffenheit des Saatgutes zu prüfen,
+- 7. ansonsten die in diesem Bundesgesetz und der darauf beruhenden Verordnungen festgesetzten Anforderungen an Saatgut zu prüfen.
 (2) Die Überwachungs- und Aufsichtsorgane haben
 - 1. eine Ausweisurkunde mit sich zu führen und diese auf Verlangen vorzuweisen,
 - 2. über jede Amtshandlung eine Niederschrift anzufertigen und je eine Ausfertigung dem Bundesamt für Ernährungssicherheit unverzüglich zu übermitteln und dem Antragsteller oder dem Geschäfts- oder Betriebsinhaber oder dessen Beauftragten auszuhändigen,
@@ -736,7 +727,7 @@ Das vorläufig beschlagnahmte oder das beschlagnahmte Saatgut ist so zu verschli
 (2) Soweit das Bundesamt für Ernährungssicherheit außenstehende fachkundige Personen, Institute oder Anstalten zur Prüfung oder Begutachtung heranzieht, hat sie in ihrem Gutachten darauf ausdrücklich hinzuweisen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40033471","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 46","id":"NOR40054022","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 **4. Teil**
 **SORTENORDNUNG**
@@ -754,12 +745,7 @@ Das vorläufig beschlagnahmte oder das beschlagnahmte Saatgut ist so zu verschli
 - 1. Sorten von Gemüse ausgenommen Wurzel-Zichorie und Ölkürbis,
 - 2. Sorten von Gräsern, bei denen der Aufwuchs des Saatgutes nicht zur Nutzung als Futterpflanze bestimmt ist und
 - 3. Sorten, die ausschließlich zur Verwendung als Erbkomponenten bestimmt sind.
-(3) Das Bundesamt für Ernährungssicherheit hat eine gentechnisch veränderte Sorte zusätzlich zu den Anforderungen des Abs. 1 Z 1 bis 3 nur zuzulassen, wenn
-- 1. alle entsprechenden Maßnahmen getroffen wurden, um nachteilige Auswirkungen auf die menschliche Gesundheit und die Umwelt zu vermeiden,
-- 2. sie einer Umweltverträglichkeitsprüfung gemäß der RL 90/220/EWG unterzogen wurde und
-- 3. eine Zulassung gemäß der RL 90/220/EWG für das Inverkehrbringen bereits vorliegt.
-(4) Eine gentechnisch veränderte Sorte, die für ein neuartiges Lebensmittel oder eine neuartige Lebensmittelzutat bestimmt ist, darf nur zugelassen werden, wenn das Lebensmittel oder die Lebensmittelzutat bereits auf Grund der VO (EG) Nr. 258/97 zugelassen wurde.
-(5) Die Sortenzulassungsbehörde kann zur Erhaltung in situ und zur nachhaltigen Nutzung Landsorten und Sorten, die an die natürlichen, örtlichen und regionalen Gegebenheiten angepasst und von genetischer Erosion bedroht sind, gemäß den Anforderungen des Abs. 1 Z 1 und 3 als Erhaltungssorte zulassen.
+(3) Die Sortenzulassungsbehörde kann zur Erhaltung in situ und zur nachhaltigen Nutzung Landsorten und Sorten, die an die natürlichen, örtlichen und regionalen Gegebenheiten angepasst und von genetischer Erosion bedroht sind, gemäß den Anforderungen des Abs. 1 Z 1 und 3 als Erhaltungssorte zulassen.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12140867","since":"1997-07-01"} -->
@@ -812,7 +798,7 @@ Das vorläufig beschlagnahmte oder das beschlagnahmte Saatgut ist so zu verschli
 (5) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft legt in den Methoden die weiteren Bestimmungen über die Sortenbezeichnungen fest, insbesondere um Verwechslungen mit anderen ähnlichen Sortenbezeichnungen zu vermeiden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40033473","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 52","id":"NOR40054023","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 **2. HAUPTSTÜCK**
 **Sortenzulassungsverfahren**
@@ -836,7 +822,7 @@ Das vorläufig beschlagnahmte oder das beschlagnahmte Saatgut ist so zu verschli
 - 7. eine für die Sortenzulassungsprüfung ausreichende Saatgutmenge, die entweder
   - a) dem Antrag anzuschließen ist oder
   - b) wenn dies für die betreffende Art im Sorten- und Saatgutblatt bekanntgegeben wurde, dem Bundesamt für Ernährungssicherheit zu übermitteln ist,
-- 8. im Falle von gentechnisch verändertem Saatgut alle relevanten Angaben und Unterlagen über das Vorliegen des gentechnisch veränderten Organismus und über die bereits erfolgte Zulassung nach der RL 90/220/EWG und, sofern diese Sorte für ein neuartiges Lebensmittel oder für eine neuartige Lebensmittelzutat bestimmt ist, über die bereits erfolgte Zulassung nach der VO (EG) Nr. 258/97 vorgelegt wurden.
+(Anm.: Z 8 aufgehoben durch BGBl. I Nr. 83/2004)
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40033474","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
@@ -952,7 +938,7 @@ so ist die Anerkennung oder Zulassung und das Inverkehrbringen von Saatgut diese
 - 2. der Züchter seiner Verpflichtung zur Sortenerhaltung trotz Aufforderung des BFL nicht nachkommt.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40033485","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 65","id":"NOR40054024","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 **3. HAUPTSTÜCK**
 **Sortenliste**
@@ -967,7 +953,7 @@ so ist die Anerkennung oder Zulassung und das Inverkehrbringen von Saatgut diese
 - 3. für die Nutzung und die Saatgutproduktion wichtige Angaben,
 - 4. Zeitpunkt des Beginns und der Beendigung der Sortenzulassung sowie Beendigungsgrund und Erstreckungsfrist und
 - 5. Auflagen und Bedingungen der Sortenzulassung,
-- 6. im Falle von gentechnisch veränderten Sorten alle relevanten Angaben und Unterlagen über das Vorliegen des gentechnisch veränderten Organismus und über die bereits erfolgte Zulassung nach der RL 90/220/EWG und, sofern diese Sorte für ein neuartiges Lebensmittel oder für eine neuartige Lebensmittelzutat bestimmt ist, über die bereits erfolgte Zulassung nach der VO (EG) Nr. 258/97 und eine klare Kennzeichnung der Sorte als gentechnisch verändert.
+- 6. im Falle einer genetisch veränderten Sorte die Angaben über das genetische Konstrukt.
 (3) Als ergänzender Bestandteil des öffentlichen Teils der Sortenliste sind in einer Beschreibenden Sortenliste aufzunehmen:
 - 1. die Ausprägung der für die Unterscheidbarkeit wichtigen Merkmale oder Unterlagen, aus denen die Ausprägungen hervorgehen,
 - 2. bei Sorten, deren Pflanzen durch Kreuzung bestimmter Erbkomponenten erzeugt werden, der Hinweis hierauf,
@@ -1013,11 +999,10 @@ so ist die Anerkennung oder Zulassung und das Inverkehrbringen von Saatgut diese
 (2) Wurden bei der Saatgutverkehrskontrolle Zuwiderhandlungen gegen Bestimmungen dieses Bundesgesetzes festgestellt, so hat der Beschuldigte die Kosten der Saatgutverkehrskontrolle zu tragen. Im Verwaltungsstrafverfahren ist im Straferkenntnis dem Beschuldigten neben einer Verwaltungsstrafe gemäß § 71 der Ersatz der Kosten für die Saatgutverkehrskontrolle vorzuschreiben. Diese sind unmittelbar an das Bundesamt für Ernährungssicherheit zu entrichten.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40033487","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
+<!-- {"label":"§ 69","id":"NOR40054025","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 **Datenverkehr**
-§ 69. (1) Soweit das Gemeinschaftsrecht die Übermittlung von Daten an die EG oder Dienststellen anderer Vertrags- und Mitgliedstaaten oder Drittstaaten vorsieht, so erfolgt dies durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
-(2) Das Bundesamt für Ernährungssicherheit übermittelt sich gegenseitig diejenigen Daten, die für die Vollziehung ihrer Aufgaben notwendig sind.
+§ 69. Soweit das Gemeinschaftsrecht die Übermittlung von Daten an die EG oder Dienststellen anderer Vertrags- und Mitgliedstaaten oder Drittstaaten vorsieht, so erfolgt dies durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12140890","since":"1997-07-01"} -->
@@ -1028,7 +1013,7 @@ so ist die Anerkennung oder Zulassung und das Inverkehrbringen von Saatgut diese
 (3) Erntegut, das nicht als Saatgut in Verkehr gebracht werden darf, darf nicht unter einer Bezeichnung, Angabe oder Aufmachung in Verkehr gebracht werden, die es als Saatgut verwendbar erscheinen läßt.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40023153","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 71","id":"NOR40054026","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 **2. HAUPTSTÜCK**
 **Strafbestimmungen und Sicherungsmaßnahmen**
@@ -1046,14 +1031,14 @@ so ist die Anerkennung oder Zulassung und das Inverkehrbringen von Saatgut diese
   - i) § 43 Abs. 2 vorläufig beschlagnahmtes Saatgut nicht im Betrieb beläßt,
   - j) § 43 Abs. 4 über vorläufig beschlagnahmtes Saatgut verfügt sowie
   - k) § 70 Abs. 3 Erntegut in Verkehr bringt,
-  - l. § 5 Abs. 6 gentechnisch verändertes Saatgut kennzeichnet,
+  - l) § 5 Abs. 6 genetisch verändertes Saatgut in Verkehr bringt,
 - 2. mit einer Geldstrafe bis zu 3 630 €, im Wiederholungsfall bis zu 7 270 €, wer entgegen
   - a) § 7 Z 5 und 6 Saatgut in Verkehr bringt,
   - b) § 9 seinen Melde- und Aufzeichnungspflichten nicht nachkommt,
   - c) § 15 Abs. 1 Saatgut kennzeichnet,
   - d) § 15 Abs. 2 Saatgut verpackt,
   - e) § 15 Abs. 3 Saatgut verschließt,
-  - f) § 27 Saatgutmischungen ins Inland verbringt,
+  - f) § 14 Saatgut, das nicht den in den Methoden festgesetzten Anforderungen an die Beschaffenheit entspricht, in Verkehr bringt,
   - g) § 31 seinen Pflichten nicht nachkommt,
   - h) § 44 Abs. 1 und 2 seinen Pflichten bei der Überwachung oder Saatgutverkehrskontrolle nicht nachkommt,
   - i) § 70 Abs. 1 für Saatgut und Sorten wirbt oder
@@ -1111,13 +1096,13 @@ so ist die Anerkennung oder Zulassung und das Inverkehrbringen von Saatgut diese
 § 78. Soweit in diesem Bundesgesetz auf andere Rechtsvorschriften verwiesen wird, ist dies in der jeweils geltenden Fassung zu verstehen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12140899","since":"1997-07-01"} -->
+<!-- {"label":"§ 79","id":"NOR40054027","since":"2004-07-16","amended_by":"BGBl. I Nr. 83/2004"} -->
 
 **Vollziehung**
 § 79. Mit der Vollziehung dieses Bundesgesetzes ist
 - 1. der Bundesminister für Land- und Forstwirtschaft, und zwar
   - a) hinsichtlich des § 44 Abs. 4 im Einvernehmen mit dem Bundesminister für Inneres,
-  - b) hinsichtlich des § 51 Abs. 4 im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten,
+  - b) hinsichtlich des § 51 Abs. 4 im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie,
   - c) hinsichtlich des § 39 Abs. 4 und des § 68 Abs. 1 mit dem Bundesminister für Finanzen,
 - 2. hinsichtlich des § 37 und des § 39 Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft
 betraut.
