@@ -43,6 +43,12 @@ language_status: "official"
 (2) Unter Bogen ist Papier zu verstehen, dessen Seitengröße das Ausmaß von zweimal 210 mm X 297 mm nach einer oder nach beiden Richtungen nicht überschreitet. Für dieses Ausmaß überschreitende Papierblätter sind die festen Stempelgebühren im zweifachen Betrage zu entrichten.
 (3) Die in den Tarifbestimmungen “für jeden Bogen” festgesetzte Gebühr ist im vollen Betrage zu entrichten, auch wenn zu der bezüglichen Schrift weniger als ein Bogen verwendet wird.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR12042951","since":"1983-12-14","amended_by":"BGBl. Nr. 587/1983"} -->
+
+§ 6. (1) Bei den einer festen Gebühr unterliegenden Schriften sind der zweite und jeder weitere Bogen mit dem für den ersten Bogen vorgeschriebenen Stempel zu versehen; beträgt jedoch die feste Gebühr für den ersten Bogen mehr als 120 S, so unterliegt jeder weitere Bogen der festen Gebühr von 120 S.
+(2) Bei Rechtsgeschäften, die einer Hundertsatzgebühr unterliegen, ist für den zweiten und jeden weiteren Bogen der bezüglichen Schrift (Urkunde) eine feste Gebühr von je 120 S in Stempelmarken zu entrichten. Ist diese Urkunde ein Annahmeschreiben, so sind für die Entrichtung der Bogengebühr die Anzahl der Bogen des Annahmeschreibens und eines bezüglichen Anbotschreibens maßgeblich; die Gebühr ist in diesem Falle zur Gänze auf dem ersten Bogen des Annahmeschreibens zu entrichten.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12042952","since":"1957-12-20"} -->
 
@@ -162,6 +168,11 @@ in dem für im Inland errichtete Urkunden maßgeblichen Zeitpunkt; wenn jedoch d
 
 § 22. Ist eine Leistung nicht mit einem bestimmten Betrage, wohl aber deren höchstes Ausmaß ausgedrückt oder ist zwischen zwei oder mehreren Rechten oder Verbindlichkeiten eine Wahl bedungen, so ist die Gebühr im ersteren Falle nach dem Höchstbetrag, im letzteren Falle nach dem größeren Geldwerte der zur Wahl gestellten Leistungen zu entrichten.
 
+## § 23
+<!-- {"label":"§ 23","id":"NOR12042968","since":"1983-12-14","amended_by":"BGBl. Nr. 587/1983"} -->
+
+§ 23. Sind in einer Urkunde über ein Rechtsgeschäft schätzbare und unschätzbare Leistungen bedungen, so bleiben für die Gebührenermittlung die unschätzbaren Leistungen außer Anschlag; die Gebühr für das Rechtsgeschäft beträgt jedoch mindestens 120 S.
+
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12042969","since":"1957-12-20"} -->
 
@@ -244,12 +255,11 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 38. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160461","since":"1981-02-11"} -->
+<!-- {"label":"Art. 2","id":"NOR12160463","since":"1983-12-14"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 48/1981, zu den §§ 3, 14 (Tarifpost 1, 6 und 14 ), 16, 18, 20, 21, 31 und 33 (Tarifpost 2, 3, 5, 6, 8, 13, 16, 19, 20, 21 und 22), BGBl. Nr. 267/1957)**
-(1) Dieses Bundesgesetz ist auf alle Tatbestände anzuwenden, die nach dem 31. März 1981 verwirklicht werden.
-(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+**(Anm.: aus BGBl. Nr. 587/1983, zu den §§ 6, 14 und 23 (feste Gebührensätze), BGBl. Nr. 267/1957)**
+Art. I findet auf jene Tatbestände Anwendung, für die die Gebührenschuld nach dem 31. Dezember 1983 entsteht.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160462","since":"1983-09-01"} -->
