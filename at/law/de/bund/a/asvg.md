@@ -4389,17 +4389,17 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
   - b) nachgewiesen wird, daß Teilzeit im Ausmaß von höchstens 28 Wochenstunden oder – im Fall einer Teilzeitbeschäftigung im letzten Jahr vor dem Stichtag – von höchstens 70% der zuletzt geleisteten Arbeitszeit (lit. a) während des Bezuges der Knappschaftsgleitpension ohne Verpflichtung zur Mehrarbeit über diese Höchstgrenzen hinaus vereinbart worden ist bzw. in Anspruch genommen wird.
 (2) Die Knappschaftsgleitpension gebührt bis zum Zeitpunkt der Erreichung des Regelpensionsalters (§ 276 Abs. 1) als Teilpension, deren Höhe wie folgt ermittelt wird:
 - 1. Zunächst ist das Gesamteinkommen zu ermitteln, das ist die Summe aus der nach § 284 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension und dem Erwerbseinkommen.
-- 2. Wenn das Gesamteinkommen 12 000 S nicht übersteigt, gebührt die Teilpension
+- 2. Wenn das Gesamteinkommen 12 000 S (Anm. 1) nicht übersteigt, gebührt die Teilpension
   - a) in den Fällen des Abs. 1 Z 1 lit. a im Ausmaß von 80%,
   - b) in den Fällen des Abs. 1 Z 1 lit. b im Ausmaß von 60%
 der nach § 284 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension; andernfalls ist die nach § 284 ohne den besonderen Steigerungsbetrag (§ 248) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
 - 3. Der Anrechnungsbetrag gemäß Z 2 setzt sich aus Teilen des Gesamteinkommens zusammen: Für Gesamteinkommensteile von
-  - a) über 12 000 S bis 16 000 S sind 30%,
-  - b) über 16 000 S bis 20 000 S sind 40%,
-  - c) über 20 000 S bis 24 000 S sind 50% und
-  - d) über 24 000 S sind 60%
+  - a) über 12 000 S (Anm. 1) bis 16 000 S (Anm. 2) sind 30%,
+  - b) über 16 000 S (Anm. 2) bis 20 000 S (Anm. 3) sind 40%,
+  - c) über 20 000 S (Anm. 3) bis 24 000 S (Anm. 4) sind 50% und
+  - d) über 24 000 S (Anm. 4) sind 60%
 dieser Gesamteinkommensteile anzurechnen. Der Anrechnungsbetrag darf jedoch das Ausmaß des Erwerbseinkommens nicht überschreiten.
-- 4. Die Teilpension gebührt jedoch im Ausmaß von mindestens 40% und
+- 4. Die Teilpension gebührt jedoch im Ausmaß von mindestens 50% und
   - a) in den Fällen des Abs. 1 Z 1 lit. a von höchstens 80%,
   - b) in den Fällen des Abs. 1 Z 1 lit. b von höchstens 60%
 der gemäß § 284 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension.
@@ -4411,14 +4411,15 @@ An die Stelle dieser Schillingbeträge treten ab 1. Jänner eines jeden Jahres, 
 (4) Für das zulässige Höchstausmaß der Arbeitszeit während des Bezuges der Knappschaftsgleitpension ist die im letzten Jahr vor dem Stichtag überwiegende Tätigkeit maßgebend.
 (5) Für unselbständig Erwerbstätige, auf deren Beschäftigungsverhältnis im letzten Jahr vor dem Stichtag keine zwingenden Arbeitszeitbestimmungen Anwendung gefunden haben oder die im letzten Jahr vor dem Stichtag nicht erwerbstätig waren, ist jenes Ausmaß der höchstzulässigen Teilzeitarbeit während des Bezuges der Knappschaftsgleitpension anzuwenden, das für Versicherte maßgeblich ist, die vor dem Stichtag bei Normalarbeitszeitverpflichtung unselbständig erwerbstätig waren; das gleiche gilt für Zeiten der Ausübung einer versicherungspflichtigen selbständigen Erwerbstätigkeit.
 (6) Wird während des Bezuges von Knappschaftsgleitpension die Arbeitszeit gemäß Abs. 1 Z 3 lit. b auf Grund einer oder mehrerer die Pflichtversicherung begründenden unselbständigen Erwerbstätigkeiten im Durchschnitt eines Kalendermonates überschritten oder besteht eine die Pflichtversicherung begründende selbständige Erwerbstätigkeit, so fällt die Knappschaftsgleitpension in diesem Kalendermonat weg.
-(7) Stellt der (die) Versicherte in den Fällen des Abs. 1 Z 1 lit. a vor dem Zeitpunkt der Erreichung des Regelpensionsalters (§ 276 Abs. 1) die Erwerbstätigkeit ein und verzichtet er (sie) auf die Knappschaftsgleitpension, so gebührt die nach § 284 ermittelte Pension ab dem folgenden Kalenderjahr als vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer. Verzichtet er (sie) nicht, so ist ab dem Zeitpunkt der Einstellung der Erwerbstätigkeit die Knappschaftsgleitpension als Teilpension im Ausmaß von bis zu 80% der gemäß § 284 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension weiterzugewähren; dasselbe gilt für den zwischen den Zeitpunkten des Verzichtes und des Anfalles der vorzeitigen Alterspension bei langer Versicherungsdauer liegenden Zeitraum. Sonstige Erwerbseinkommen sind hiebei unter Bedachtnahme auf Abs. 2 zu berücksichtigen.
+(7) Stellt der (die) Versicherte in den Fällen des Abs. 1 Z 1 lit. a vor dem Zeitpunkt der Erreichung des Regelpensionsalters (§ 276 Abs. 1) die Erwerbstätigkeit ein und verzichtet er (sie) auf die Knappschaftsgleitpension, so gebührt die nach § 284 ermittelte Pension als vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer. Verzichtet er (sie) nicht, so ist ab dem Zeitpunkt der Einstellung der Erwerbstätigkeit die Knappschaftsgleitpension als Teilpension im Ausmaß von bis zu 80% der gemäß § 284 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension weiterzugewähren. Sonstige Erwerbseinkommen sind hiebei unter Bedachtnahme auf Abs. 2 zu berücksichtigen.
 (8) Stellt der (die) Versicherte in den Fällen des Abs. 1 Z 1 lit. b vor dem Zeitpunkt der Erreichung des Regelpensionsalters (§ 276 Abs. 1) die Erwerbstätigkeit ein und verzichtet er (sie) auf die Knappschaftsgleitpension, so besteht Anspruch auf eine vorzeitige Knappschaftsalterspension bei Arbeitslosigkeit erst dann, wenn die Anspruchsvoraussetzungen gemäß § 276a Abs. 1 Z 3 erfüllt sind und bei Anspruch auf Arbeitslosengeld dessen Bezugsdauer erschöpft ist. Die vorzeitige Knappschaftsalterspension bei Arbeitslosigkeit gebührt in der Höhe der für die Knappschaftsgleitpension nach § 284 ermittelten Pension. Verzichtet er (sie) nicht, so ist ab dem Zeitpunkt der Einstellung der Erwerbstätigkeit die Knappschaftsgleitpension als Teilpension im Ausmaß von bis zu 60% der gemäß § 284 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension weiterzugewähren. Sonstige Erwerbseinkommen sind hiebei unter Bedachtnahme auf Abs. 2 zu berücksichtigen.
-(9) Zum Zeitpunkt der Erreichung des Regelpensionsalters ist die nach § 284 ermittelte Pension gemäß § 284b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Knappschaftsalterspension gemäß § 276 Abs. 1.
-(10) Bei einem Verzicht auf die Knappschaftsgleitpension gemäß Abs. 7 gebührt die daran anschließend gewährte vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer ab dem der Erreichung des Regelpensionsalters folgenden Monatsersten als Knappschaftsalterspension gemäß § 276 Abs. 1, wobei § 284b nicht anzuwenden ist.
-(11) Bei einem Verzicht auf die Knappschaftsgleitpension gemäß Abs. 8 gebührt
-- 1. eine allenfalls gewährte vorzeitige Knappschaftsalterspension bei Arbeitslosigkeit ab dem der Erreichung des Regelpensionsalters folgenden Monatsersten als Knappschaftsalterspension gemäß § 276 Abs. 1, wobei § 284b nicht anzuwenden ist;
-- 2. bei einem Antrag auf Knappschaftsalterspension gemäß § 276 Abs. 1 die Knappschaftsalterspension in der Höhe der für die Knappschaftsgleitpension nach § 284 ermittelten Pension, wobei § 284b nicht anzuwenden ist.
-(12) Ein Antrag auf Knappschaftsgleitpension ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
+(9) Bei einem Verzicht auf die Knappschaftsgleitpension gemäß Abs. 7 oder Abs. 8 oder bei Erreichung des Regelpensionsalters ist die gemäß § 284 ermittelte Pension nach § 284b zu erhöhen. Sie gebührt ab dem folgenden Monatsersten als (vorzeitige) Knappschaftsalterspension.
+(10) Ein Antrag auf Knappschaftsgleitpension ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
+(_________________
+Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 12 253 S
+Anm. 2: für 2000: 16 337 S
+Anm. 3: für 2000: 20 422 S
+Anm. 4: für 2000: 24 506 S)
 
 ## § 276d
 <!-- {"label":"§ 276d","id":"NOR12115929","since":"1998-01-01"} -->
@@ -6639,7 +6640,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 **Leistungen aus der Pensionsversicherung.**
 § 470. (1) Jeder Kalendermonat, für den im Ausweis mindestens 15 Arbeitstage (§ 462 Abs. 3) eingetragen sind, zählt als Beitragsmonat der Pflichtversicherung. Sind in einem Kalendermonat weniger als 15 Arbeitstage im Ausweis eingetragen, so werden diese Arbeitstage den Arbeitstagen in einem nachfolgenden Kalendermonat desselben Kalenderjahres zugeschlagen, wenn in diesem Kalendermonat ebenfalls weniger als 15 Arbeitstage eingetragen sind. Dieser Kalendermonat zählt sodann als Beitragsmonat. Der letzte in diesem Kalenderjahr liegende Kalendermonat, in dem auch nach dem Zuzählen von Arbeitstagen aus vorangegangenen Kalendermonaten weniger als 15 Arbeitstage vorliegen, zählt jedenfalls als Beitragsmonat.
 (2) Kalendermonate, für welche die Beiträge nach § 467 Abs. 1 berechnet werden, zählen jedenfalls als Beitragsmonate der Pflichtversicherung.
-(3) Bei der Ermittlung der Beitragsgrundlagen zur Bildung der Bemessungsgrundlage sind die Bestimmungen des § 242 mit der Maßgabe anzuwenden, daß die Summe der Beitragsgrundlagen der Pflichtversicherung (§ 242 Abs. 1 Z 1) aus den in Betracht kommenden Tagesarbeitsverdiensten (§ 466 Abs. 2) gebildet wird.
+(3) Bei der Ermittlung der Beitragsgrundlagen zur Bildung der Bemessungsgrundlage sind die Bestimmungen des § 242 mit der Maßgabe anzuwenden, daß die Summe der Beitragsgrundlagen der Pflichtversicherung (§ 242 Abs. 2 Z 1) aus den in Betracht kommenden Tagesarbeitsverdiensten (§ 466 Abs. 2) gebildet wird.
 
 ## § 471
 <!-- {"label":"§ 471","id":"NOR12094049","since":"1974-01-01"} -->
