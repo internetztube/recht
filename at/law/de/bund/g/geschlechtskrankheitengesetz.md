@@ -100,11 +100,11 @@ die Ankündigung von Mitteln, Gegenständen oder Verfahren zur Heilung oder Lind
 (4) Durch Verordnung des Staatsamtes für soziale Verwaltung können ferner Vorschriften über die Zulassung und Inverkehrbringung von Mitteln, Gegenständen oder von Einrichtungen erlassen werden, die der Verhütung der Übertragung von Geschlechtskrankheiten dienen sollen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12129679","since":"1945-12-02","amended_by":"StGBl. Nr. 231/1945"} -->
+<!-- {"label":"§ 12","id":"NOR40021262","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Strafbestimmungen.**
-§ 12. (1) Übertretungen der in § 9, Abs. (1), dieses Gesetzes ausgesprochenen Verbote werden, sofern nicht nach anderen Vorschriften eine strengere Bestrafung stattfindet, als Verwaltungsübertretung von der Bezirksverwaltungsbehörde (in Orten, wo eine staatliche Polizeibehörde besteht, von dieser) mit Geld bis zu 5000 S oder mit Arrest bis zu sechs Monaten bestraft. Bei erschwerenden Umständen können Arrest und Geldstrafen nebeneinander verhängt werden.
-(2) Übertretungen der sonstigen Vorschriften dieses Gesetzes, der auf Grund desselben ergehenden Verordnungen und Bescheide werden, sofern nicht nach anderen Vorschriften eine strengere Bestrafung stattfindet, als Verwaltungsübertretung von der Bezirksverwaltungsbehörde (in Orten, wo eine staatliche Polizeibehörde besteht, von dieser) mit Geld bis zu 1000 S oder mit Arrest bis zu zwei Monaten bestraft. Bei erschwerenden Umständen können Arrest und Geldstrafen nebeneinander verhängt werden.
+§ 12. (1) Übertretungen der in § 9, Abs. (1), dieses Gesetzes ausgesprochenen Verbote werden, sofern nicht nach anderen Vorschriften eine strengere Bestrafung stattfindet, als Verwaltungsübertretung von der Bezirksverwaltungsbehörde (in Orten, wo eine staatliche Polizeibehörde besteht, von dieser) mit Geld bis zu 360 Euro oder mit Arrest bis zu sechs Monaten bestraft. Bei erschwerenden Umständen können Arrest und Geldstrafen nebeneinander verhängt werden.
+(2) Übertretungen der sonstigen Vorschriften dieses Gesetzes, der auf Grund desselben ergehenden Verordnungen und Bescheide werden, sofern nicht nach anderen Vorschriften eine strengere Bestrafung stattfindet, als Verwaltungsübertretung von der Bezirksverwaltungsbehörde (in Orten, wo eine staatliche Polizeibehörde besteht, von dieser) mit Geld bis zu 70 Euro oder mit Arrest bis zu zwei Monaten bestraft. Bei erschwerenden Umständen können Arrest und Geldstrafen nebeneinander verhängt werden.
 
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR12129680","since":"1946-03-31","amended_by":"BGBl. Nr. 54/1946"} -->
