@@ -227,6 +227,13 @@ vorweist.
 § 37. (1) Der Bund trägt die Kosten der Behandlung einer Erkrankung an Tuberkulose, so lange beim Erkrankten zumindest ein sicheres Aktivitätszeichen vorliegt.
 (2) Behandlungskosten sind über den im Abs. 1 genannten Zeitpunkt hinaus nach Maßgabe der in der Anlage vorgesehenen Fristen zu übernehmen, wenn dies zur Vermeidung von Rückfällen oder zur Durchführung von Rehabilitationsmaßnahmen erforderlich ist.
 
+## § 38
+<!-- {"label":"§ 38","id":"NOR12131307","since":"1992-03-01","amended_by":"BGBl. Nr. 344/1993"} -->
+
+§ 38. (1) In den im § 37 Abs. 1 und 2 genannten Zeiträumen sind auch die Kosten der Behandlung anderer Erkrankungen zu übernehmen, sofern diese im Zusammenhang mit der Erkrankung an Tuberkulose stehen oder zur Vermeidung einer Reaktivierung der Tuberkulose notwendig sind.
+(2) Hat der Bund Leistungen erbracht, auf die der Erkrankte einen Anspruch gegenüber einem Träger der Sozialversicherung hatte, so bestimmt sich der Ersatzanspruch des Bundes nach Maßgabe der sozialversicherungsrechtlichen Bestimmungen über die Beziehungen der Versicherungsträger zu den Fürsorgeträgern. Der Anspruch des Bundes gegenüber den Trägern der Sozialversicherung verjährt nach 30 Jahren.
+(3) Eine Übernahme der Behandlungskosten durch den Bund entfällt, sofern hiefür ein Träger der Sozialversicherung, eine Krankenfürsorgeanstalt oder eine private Krankenversicherung aufzukommen hat. Ansprüche auf Übernahme der Behandlungskosten aus dem Titel der Kriegsopferversorgung, Heeresversorgung oder Opferfürsorge gehen einer Kostenübernahme nach diesem Gesetz vor.
+
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12131308","since":"1992-01-11","amended_by":"BGBl. Nr. 17/1992"} -->
 
