@@ -979,36 +979,6 @@ gelten in ihrer Gesamtheit als ein Betrieb im Sinne des § 34 Abs. 1; Arbeitsst�
 § 134b. (1) Werden Häuser eines Hauseigentümers gemeinsam verwaltet, so bilden diese Häuser einen Betrieb im Sinne des § 34 Abs. 1. Die vom Hauseigentümer in diesen Häusern beschäftigten Hausbesorger sowie die für diese Häuser beschäftigten Hausbetreuer sind im Sinne des § 36 Arbeitnehmer dieses Betriebes. Werden in diesem Betrieb dauernd mindestens 20 Hausbesorger und Hausbetreuer beschäftigt, so ist von diesen ein eigener Betriebsrat zu errichten. Hinsichtlich der Hausbetreuer bleibt § 40 unberührt.
 (2) Die sich aus der Bestellung eines Betriebsrates ergebenden Kosten treffen alle Häuser im Sinne des Abs. 1 zu gleichen Teilen. Diese Kosten gelten als Beitrag für die Hausbesorgerarbeiten gemäß § 23 des Mietrechtsgesetzes, BGBl. Nr. 520/1981.
 
-## § 135
-<!-- {"label":"§ 135","id":"NOR12097119","since":"1987-01-01"} -->
-
-§ 135. (Anm.: aufgehoben durch Art. I Z 35, BGBl. Nr. 563/1986)
-
-## § 136
-<!-- {"label":"§ 136","id":"NOR12097120","since":"1987-01-01"} -->
-
-§ 136. (Anm.: aufgehoben durch Art. I Z 35, BGBl. Nr. 563/1986)
-
-## § 137
-<!-- {"label":"§ 137","id":"NOR12097121","since":"1987-01-01"} -->
-
-§ 137. (Anm.: aufgehoben durch Art. I Z 35, BGBl. Nr. 563/1986)
-
-## § 138
-<!-- {"label":"§ 138","id":"NOR12097122","since":"1987-01-01"} -->
-
-§ 138. (Anm.: aufgehoben durch Art. I Z 35, BGBl. Nr. 563/1986)
-
-## § 139
-<!-- {"label":"§ 139","id":"NOR12097123","since":"1987-01-01"} -->
-
-§ 139. (Anm.: aufgehoben durch Art. I Z 35, BGBl. Nr. 563/1986)
-
-## § 140
-<!-- {"label":"§ 140","id":"NOR12097124","since":"1987-01-01"} -->
-
-§ 140. (Anm.: aufgehoben durch Art. I Z 35, BGBl. Nr. 563/1986)
-
 ## § 141
 <!-- {"label":"§ 141","id":"NOR12097125","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
 
@@ -1034,11 +1004,6 @@ Errichtung und Zusammensetzung
 (2) Ein Senat des Bundeseinigungsamtes ist verhandlungs- und beschlußfähig, wenn außer dem Vorsitzenden oder dessen Stellvertreter je zwei Mitglieder aus der Gruppe der Arbeitgeber und der Arbeitnehmer anwesend sind.
 (3) Sind die Mitglieder einer Gruppe in der Überzahl, so haben in dieser Gruppe die dem Alter nach jüngsten Mitglieder, soweit sie überzählig sind, kein Stimmrecht. Die Beschlüsse werden mit einfacher Mehrheit der Stimmberechtigten gefaßt; der Vorsitzende gibt seine Stimme als letzter ab. Der Vorsitzende darf sich der Stimme nicht enthalten.
 (4) Das Bundeseinigungsamt kann zu den Verhandlungen Sachverständige und Auskunftspersonen beiziehen.
-
-## § 143
-<!-- {"label":"§ 143","id":"NOR12097127","since":"1987-01-01"} -->
-
-§ 143. (Anm.: aufgehoben durch Art. I Z 39, BGBl. Nr. 563/1986)
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR12097128","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
@@ -1091,23 +1056,11 @@ Verhandlung und Beschlußfassung
 § 150. (1) Die im Verfahren vor dem Bundeseinigungsamt und den Schlichtungsstellen erforderlichen Schriften und Amtshandlungen sind von den Stempelgebühren und den Bundesverwaltungsabgaben befreit.
 (2) Barauslagen gemäß § 76 Abs. 1 AVG, die im Verfahren vor dem Bundeseinigungsamt und vor der Schlichtungsstelle erwachsen, sind von Amts wegen zu tragen.
 
-## § 150a
-<!-- {"label":"§ 150a","id":"NOR12097135","since":"1987-01-01"} -->
-
-§ 150a. (Anm.: aufgehoben durch Art. I Z 49, BGBl. Nr. 563/1986)
-
 ## § 151
 <!-- {"label":"§ 151","id":"NOR12097136","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
 
 **Amtshilfe**
 § 151. Alle Behörden, die gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer sowie der Träger der Sozialversicherung haben das Bundeseinigungsamt und die Schlichtungsstellen bei Erfüllung ihrer Aufgaben zu unterstützten.
-
-## § 152
-<!-- {"label":"§ 152","id":"NOR12097137","since":"1987-01-01"} -->
-
-2. HAUPTSTÜCK
-BEHÖRDENZUSTÄNDIGKEIT
-§ 152. (Anm.: aufgehoben durch Art. I Z 51, BGBl. Nr. 563/1986)
 
 ## § 153
 <!-- {"label":"§ 153","id":"NOR12097138","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
@@ -1128,16 +1081,6 @@ BEHÖRDENZUSTÄNDIGKEIT
 
 **Schiedssprüche**
 § 155. Das Bundeseinigungsamt kann zur Beilegung von Streitigkeiten gemäß § 154 einen Schiedsspruch nur fällen, wenn die Streitteile vorher eine schriftliche Erklärung abgeben, daß sie sich dem Schiedsspruch unterwerfen. Schiedssprüche gelten als Kollektivverträge.
-
-## § 156
-<!-- {"label":"§ 156","id":"NOR12097141","since":"1987-01-01"} -->
-
-§ 156. (Anm.: aufgehoben durch Art. I Z 55, BGBl. Nr. 563/1986)
-
-## § 157
-<!-- {"label":"§ 157","id":"NOR12097142","since":"1987-01-01"} -->
-
-§ 157. (Anm.: aufgehoben durch Art. I Z 55, BGBl. Nr. 563/1986)
 
 ## § 158
 <!-- {"label":"§ 158","id":"NOR12097143","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
