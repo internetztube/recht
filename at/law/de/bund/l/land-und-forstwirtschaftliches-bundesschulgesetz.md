@@ -417,7 +417,7 @@ Bundeslehranstalten
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40019470","since":"2001-07-13","amended_by":"BGBl. I Nr. 79/2001"} -->
+<!-- {"label":"§ 35","id":"NOR40055311","since":"2004-08-11","amended_by":"BGBl. I Nr. 112/2004"} -->
 
 Inkrafttreten
 § 35. (1) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 647/1994 treten in Kraft:
@@ -436,6 +436,11 @@ Inkrafttreten
 (3c) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2001 treten wie folgt in Kraft bzw. außer Kraft:
 - 1. § 4 Abs. 3 und 4, § 5 samt Überschrift, § 6 Abs. 1, 3, 4, 4a, 5, 7 und 8, § 7 Z 2a, § 8a Abs. 1, 2 und 4, § 8b Abs. 2, die Überschrift des § 8c, § 8c Abs. 1 und 4, § 9, § 13 Abs. 2, § 15, § 18 Abs. 1, die Überschrift des Teil B, § 21, § 22 Abs. 1 Z 1 und 2, § 24 Z 2, § 25 samt Überschrift, die Überschrift des § 26, § 26 Abs. 1 und 2, § 28 Abs. 1, § 29, die Überschrift des § 30, § 30 Abs. 1, § 31c Abs. 4, § 32 Abs. 1 und 2, § 33 sowie § 36 Z 1, 2, 4, 5 und 6 treten mit 1. September 2001 in Kraft,
 - 2. § 22 Abs. 4, § 23 samt Überschrift sowie § 36 Z 3 treten mit 1. September 2001 außer Kraft.
+(3d) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2004 treten wie folgt in bzw. außer Kraft:
+- 1. § 11 Abs. 1 Z 1, 4, 4a und 6 sowie § 17 Abs. 1 lit. a treten hinsichtlich des I. Jahrganges mit 1. September 2004 und hinsichtlich der weiteren Jahrgänge jeweils mit 1. September der Folgejahre in Kraft;
+- 2. § 11 Abs. 1 Z 2 tritt hinsichtlich des I. Jahrganges mit Ablauf des 31. August 2004 und hinsichtlich der weiteren Jahrgänge jeweils mit Ablauf des 31. August der Folgejahre außer Kraft;
+- 3. § 19 samt Überschrift tritt mit 1. Jänner 2005 in Kraft;
+- 4. § 37 samt Überschrift tritt mit 1. Jänner 2005 in Kraft und mit Ablauf des 31. August 2008 außer Kraft.
 (4) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft gesetzt werden.
 
 ## § 36
