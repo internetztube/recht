@@ -73,7 +73,8 @@ Artikel I
 (4) Mit der Vollziehung der §§ 7 und 8 ist der Bundesminister für Finanzen betraut.
 
 ## Art. 3 § 11
-<!-- {"label":"Art. 3 § 11","id":"NOR12113993","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"Art. 3 § 11","id":"NOR40010278","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 § 11. (1) Die §§ 1, 2 bis 4, 5 Abs. 1, 6, 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 treten mit 1. Juli 1997 in Kraft. Für Ansprüche auf Karenzurlaubshilfe auf Grund von Geburten vor dem 1. Juli 1997 gilt dieses Bundesgesetz weiterhin in der Fassung der Kundmachung BGBl. Nr. 300/1993.
 (2) § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit 1. Juli 1997 in Kraft.
+(3) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 tritt mit 1. April 2000 in Kraft.
