@@ -41,6 +41,19 @@ language_status: "official"
 § 9. (1) Das Strafverfahren wegen aller im Sprengel eines Oberlandesgerichtes begangenen, in den §§ 1 und 2 mit Strafe bedrohten Handlungen steht dem Landesgericht am Sitze des Oberlandesgerichtes, im Sprengel des Oberlandesgerichtes Wien aber dem Jugendgerichtshof zu. Über die Anklage entscheidet das Schöffengericht in der im § 22 des Jugendgerichtsgesetzes 1949 angeordneten Besetzung. Liegt dem Beschuldigten auch ein Verbrechen zur Last, dessen Aburteilung dem Schwurgericht zukommt, so ist das Strafverfahren wegen dieses Verbrechens abgesondert zu führen.
 (2) Die Vorschriften des XXVII. Hauptstückes der Strafprozeßordnung über das vereinfachte Verfahren in Verbrechens- und Vergehensfällen sind in solchen Verfahren nicht anzuwenden.
 
+## Art. 2 § 11
+<!-- {"label":"Art. 2 § 11","id":"NOR12058556","since":"1952-08-31","amended_by":"BGBl. Nr. 158/1952"} -->
+
+§ 11. (1) Die Bezirksverwaltungsbehörde hat über einen im § 10 Abs. 1 bezeichneten Antrag innerhalb von drei Tagen zu entscheiden und hierüber sowie über jede von Amts wegen angeordnete Verbreitungsbeschränkung unverzüglich dem Landeshauptmann zu berichten.
+(2) Der Landeshauptmann kann auch unmittelbar von Amts wegen oder auf Antrag der im § 10 Abs. 1 genannten Behörden oder Personen die im § 10 vorgesehenen Verbreitungsbeschränkungen für das ganze Bundesland anordnen.
+(3) In gleicher Weise kann das Bundesministerium für Inneres im Einvernehmen mit dem Bundesministerium für Unterricht Verbreitungsbeschränkungen für das gesamte Bundesgebiet anordnen.
+
+## Art. 2 § 12
+<!-- {"label":"Art. 2 § 12","id":"NOR12058557","since":"1952-08-31","amended_by":"BGBl. Nr. 158/1952"} -->
+
+§ 12. (1) Gegen eine von der Bezirksverwaltungsbehörde angeordnete Verbreitungsbeschränkung kann vom betroffenen Herausgeber oder Verleger Berufung erhoben werden, die keine aufschiebende Wirkung hat.
+(2) Die vom Landeshauptmann getroffenen Entscheidungen (Abs. 1 und § 11 Abs. 2) sind endgültig. Die Bestimmungen des Art. 109 des Bundes-Verfassungsgesetzes in der Fassung von 1929 bleiben hiedurch unberührt.
+
 ## Art. 2 § 13
 <!-- {"label":"Art. 2 § 13","id":"NOR12058558","since":"1950-05-14"} -->
 
@@ -66,3 +79,13 @@ language_status: "official"
 <!-- {"label":"Art. 4 § 17","id":"NOR12058562","since":"1950-05-14"} -->
 
 § 17. Die Bestimmungen dieses Bundesgesetzes sind auch auf strafbare Handlungen anzuwenden, die vor seinem Wirksamkeitsbeginn begangen worden sind, wenn diese dadurch nicht einer strengeren Behandlung unterliegen als nach den bisher in Geltung gestandenen Vorschriften.
+
+## Art. 4 § 18
+<!-- {"label":"Art. 4 § 18","id":"NOR12058563","since":"1952-08-31","amended_by":"BGBl. Nr. 158/1952"} -->
+
+§ 18. Bis zum Inkrafttreten des im § 1 des Bundesverfassungsgesetzes, BGBl. Nr. 142/1946, angekündigten Bundesverfassungsgesetzes sind die Aufgaben, die nach § 11 Abs. 1 und 2 und nach § 12 Abs. 2 dem Landeshauptmann zukommen, von den Sicherheitsdirektionen zu besorgen.
+
+## Art. 4 § 19
+<!-- {"label":"Art. 4 § 19","id":"NOR12058564","since":"1952-08-31","amended_by":"BGBl. Nr. 158/1952"} -->
+
+§ 19. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich der §§ 1 bis 4, 6 bis 9 und 15, 16 lit. a und 17 das Bundesministerium für Justiz, hinsichtlich des § 5 das Bundesministerium für Justiz und das Bundesministerium für Handel und Wiederaufbau, je nach ihrem Wirkungskreis, hinsichtlich der §§ 10 bis 12 und 18 das Bundesministerium für Inneres im Einvernehmen mit dem Bundesministerium für Unterricht, hinsichtlich der §§ 13 und 14 das Bundesministerium für Inneres und hinsichtlich des § 16 lit. b die Bundesregierung betraut.
