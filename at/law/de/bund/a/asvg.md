@@ -2047,6 +2047,27 @@ beträgt.
 (14) Soweit nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei Änderungen dieser Einheitswerte anläßlich der Hauptfeststellung (§ 20 des Bewertungsgesetzes 1955, BGBl. Nr. 148) zum 1. Jänner 1979 für die Zeit vor dem 1. Jänner 1983 nicht zu berücksichtigen.
 (15) Reicht im Geschäftsjahr 1982 bei einem Träger der Krankenversicherung die gesonderte Rücklage zur Deckung der Aufwendungen der Jugendlichen- und Gesundenuntersuchungen einschließlich der Kosten für die Errichtung und den Betrieb der hiezu erforderlichen eigenen Einrichtungen bzw. der Bereitstellung entsprechender Vertragseinrichtungen nicht aus, so sind ihm für das Jahr 1982 die übersteigenden Aufwendungen, höchstens aber 1 vH der Beitragseinnahmen, aus der Rücklage des Ausgleichsfonds der Krankenversicherungsträger (§ 447a Abs. 5 des Allgemeinen Sozialversicherungsgesetzes) zur Verfügung zu stellen.
 
+## Art. 8 § 2
+<!-- {"label":"Art. 8 § 2","id":"NOR40266716","since":"1988-01-01"} -->
+
+§ 2. (1) Alle von den Krankenversicherungsträgern an den Ausgleichsfonds der Krankenversicherungsträger zu überweisenden Beträge sind so zu überweisen, daß die betreffenden Beträge beim Hauptverband am jeweils letzten Bankarbeitstag vor dem Fälligkeitstermin bereits eingetroffen sind. Der Hauptverband hat diese Beträge innerhalb von sieben Tagen an den Krankenanstalten-Zusammenarbeitsfonds zu überweisen.
+(2) Der Bundesminister für Arbeit und Soziales hat nach Anhörung des Hauptverbandes Weisungen für die Erfassung und Aufbewahrung der vom Hauptverband bei der Berechnung der Überweisungen benötigten Daten zu erlassen.
+
+## Art. 8 § 3
+<!-- {"label":"Art. 8 § 3","id":"NOR40266717","since":"1988-01-01"} -->
+
+**Stützbeträge aus dem Ausgleichsfonds der Krankenversicherungsträger**
+§ 3. (1) Die Gebietskrankenkassen, die Versicherungsanstalt des österreichischen Bergbaues und die Sozialversicherungsanstalt der gewerblichen Wirtschaft als Träger der Krankenversicherung erhalten aus der gesonderten Rücklage des Ausgleichsfonds der Krankenversicherungsträger gemäß Abs. 3 für das Geschäftsjahr 1990 Stützbeträge von insgesamt 300 Millionen Schilling.
+(2) Der jedem Träger der Krankenversicherung gemäß Abs. 1 gebührende Anteil an den Stützbeträgen richtet sich nach dem Verhältnis seiner Überweisungen gemäß § 1 Abs. 2 an den Ausgleichsfonds der Krankenversicherungsträger zur Gesamtüberweisung aller im Abs. 1 bezeichneten Träger der Krankenversicherung in den Jahren 1988 bis 1990. Der Stützbetrag ist bis Ende Oktober 1990 auf der Basis der Überweisungen in den Jahren 1988 und 1989 zu bevorschussen, die endgültige Abrechnung ist bis Ende Oktober 1991 vorzunehmen.
+(3) Aus der Rücklage gemäß § 447a Abs. 4 des Allgemeinen Sozialversicherungsgesetzes sind jeweils am 1. April der Jahre 1988 bis 1990 je 100 Millionen Schilling einer gesonderten Rücklage zuzuführen. Diese Rücklage ist ausschließlich für die Stützbeträge gemäß Abs. 1 zu verwenden.
+
+## Art. 8 § 4
+<!-- {"label":"Art. 8 § 4","id":"NOR40266718","since":"1988-01-01"} -->
+
+**Jahresausgleichszahlung an Rechtsträger von Krankenanstalten**
+§ 4. (1) Wenn in einem Finanzjahr die Zahl jener in den Krankenanstalten im Sinne des § 1 Abs. 1 des Bundesgesetzes über die Errichtung eines Krankenanstalten-Zusammenarbeitsfonds, BGBl. Nr. 281/1988, auf Rechnung eines Krankenversicherungsträgers geleisteten Pflegetage unter die Anzahl der entsprechenden Pflegetage des Jahres 1987 sinkt, hat der Hauptverband den Rechtsträgern der Krankenanstalten, bei denen ein solches Sinken der Zahl der genannten Pflegetage eingetreten ist, eine Jahresausgleichszahlung in der Höhe der Differenz zwischen den von allen Krankenanstalten tatsächlich geleisteten Pflegetagen und der Zahl der entsprechenden Pflegetage des Jahres 1987 zu leisten. Diese Jahresausgleichszahlung ist aber um die Aufwendungen der Krankenversicherungsträger für solche Pflegetage zu vermindern, die dadurch entstanden sind, daß in einer Krankenanstalt die Anzahl der Betten nach dem 31. Dezember 1984 erhöht wurde, obwohl diesbezüglich kein einstimmiger Beschluß in der Fondsversammlung des Krankenanstalten-Zusammenarbeitsfonds zustande gekommen ist. Die Jahresausgleichszahlung ist an den Krankenanstalten-Zusammenarbeitsfonds zu überweisen.
+(2) Die Aufteilung dieser Jahresausgleichszahlung hat auf die Rechtsträger der genannten Krankenanstalten im Verhältnis ihrer Pflegetageverminderung und entsprechend den für sie gültigen Pflegegebührenersätzen zu erfolgen. Die Abwicklung der Jahresausgleichszahlung hat durch die Geschäftsstelle des Krankenanstalten-Zusammenarbeitsfonds zu erfolgen, und zwar auch für das Jahr vor dem Außerkrafttreten dieser Vereinbarung. Der für die Jahresausgleichszahlung erforderliche Betrag ist von allen Krankenversicherungsträgern im Verhältnis des Schlüssels gemäß § 1 Abs. 2 aufzubringen. Den dem Ausgleichsfonds der Krankenversicherungsträger angehörenden Krankenversicherungsträgern ist ihr Aufwand für die Jahresausgleichszahlung aus Mitteln der Rücklage gemäß § 447a Abs. 4 des Allgemeinen Sozialversicherungsgesetzes zu ersetzen.
+
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12161086","since":"1985-01-01"} -->
 
@@ -2066,9 +2087,12 @@ Art. I Z 1, 2, 4 lit. b, 5, 7, 8 lit. b, 9 lit. a, 10, 11, 13, 14, 19, 21 bis 27
 <!-- {"label":"Art. 10","id":"NOR12161099","since":"1988-01-01"} -->
 
 **Artikel X**
-**Anwendung des Abgabenänderungsgesetzes 1976**
-**(Anm.: aus BGBl. Nr. 704/1976, zu BGBl. Nr. 189/1955)**
-Soweit nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei für Zeiträume ab 1. Jänner 1977 jeweils auch Erhöhungen dieser Einheitswerte nach dem Abgabenänderungsgesetz 1976, BGBl. Nr. 143, zu berücksichtigen.
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 283/1988, zu BGBl. Nr. 189/1955)**
+(1) Abweichend von § 54 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes sind für die Berechnung der Sonderbeiträge in der Krankenversicherung für das Kalenderjahr 1988 Sonderzahlungen, die bis zum Ende des Beitragszeitraumes Juni 1988 fällig werden, bis zum Betrag von 45 600 S zu berücksichtigen. Werden weitere Sonderzahlungen nach dem Beitragszeitraum Juni 1988 fällig, so sind alle im Kalenderjahr 1988 fällig werdenden Sonderzahlungen bis zum Betrag von 50 400 S zu berücksichtigen.
+(2) Abweichend von § 21 des Beamten-Kranken- und Unfallversicherungsgesetzes sind für die Berechnung der Sonderbeiträge in der Krankenversicherung für das Kalenderjahr 1988 Sonderzahlungen, die bis zum 30. Juni 1988 fällig werden, bis zum Betrag von 40 400 S zu berücksichtigen. Werden weitere Sonderzahlungen nach dem 30. Juni 1988 fällig, so sind alle im Kalenderjahr 1988 fällig werdenden Sonderzahlungen bis zum Betrag von 47 800 S zu berücksichtigen.
+(3) Die Abgeltungsbeträge gemäß § 43a des Arbeitslosenversicherungsgesetzes 1977 in der Fassung des Art. IX werden für das Kalenderjahr 1988 derart festgesetzt, daß die für das letzte Quartal des Kalenderjahres 1988 berechneten Beträge mit 4 zu vervielfachen sind.
+(4) Die Selbstversicherung gemäß § 16 des Allgemeinen Sozialversicherungsgesetzes von Personen, die während der Zeit der Selbstversicherung auch die Voraussetzungen gemäß § 122 Abs. 2 Z 2 lit. b des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 9 erfüllen, ist für den Zeitraum, in dem diese Voraussetzungen erfüllt sind, unwirksam. Die für diesen Zeitraum entrichteten Beiträge zur Selbstversicherung gelten als zur Ungebühr entrichtet und können vom Versicherten auf Antrag zurückgefordert oder vom zuständigen Krankenversicherungsträger von Amts wegen rückerstattet werden. Das Recht auf Rückforderung verjährt nach Ablauf von drei Jahren nach deren Zahlung. § 107 des Allgemeinen Sozialversicherungsgesetzes findet dabei keine Anwendung.
 
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR12161055","since":"1978-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
