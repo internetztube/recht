@@ -789,7 +789,8 @@ zumindest drei ganze Richterplanstellen
 systemisiert sind ........................... 9,38
 2. a) Vorsteher eines Bezirksgerichtes, bei dem
 zumindest zehn ganze Richterplanstellen
-systemisiert sind,
+systemisiert sind, und Vorsteher des
+Exekutionsgerichtes Wien,
 b) Vizepräsidenten eines Gerichtshofes erster
 Instanz, die dauernd im erheblichen Ausmaß
 Justizverwaltungsaufgaben wahrnehmen,
