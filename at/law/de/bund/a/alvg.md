@@ -90,6 +90,18 @@ language_status: "official"
 (2) Der Arbeitslose ist, wenn sich Zweifel über die Arbeitsfähigkeit ergeben, verpflichtet, sich auf Anordnung des Arbeitsamtes ärztlich untersuchen zu lassen. Weigert er sich, dieser Anordnung Folge zu leisten, so erhält er für die Dauer der Weigerung kein Arbeitslosengeld. (BGBl. Nr. 17/1962, Art. I Z. 11)
 (3) Die ärztlichen Gutachten der Arbeitsämter einerseits und der Sozialversicherungsträger anderseits sind, soweit es sich um die Beurteilung der Arbeitsfähigkeit handelt, gegenseitig anzuerkennen. Die erforderlichen Maßnahmen trifft der Bundesminister für soziale Verwaltung nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger. (BGBl. Nr. 17/1962, Art. I Z. 11)
 
+## Art. 2 § 9
+<!-- {"label":"Art. 2 § 9","id":"NOR12098171","since":"1992-01-01","amended_by":"BGBl. Nr. 682/1991"} -->
+
+**Arbeitswilligkeit**
+§ 9. (1) Arbeitswillig ist, wer bereit ist, eine durch das Arbeitsamt vermittelte zumutbare Beschäftigung anzunehmen oder sich zum Zwecke beruflicher Ausbildung nach- und umschulen zu lassen oder von einer sonst sich bietenden Arbeitsmöglichkeit Gebrauch zu machen.
+(2) Zumutbar ist eine Beschäftigung, die den körperlichen Fähigkeiten des Arbeitslosen angemessen ist, seine Gesundheit und Sittlichkeit nicht gefährdet, angemessen entlohnt ist und dem Arbeitslosen eine künftige Verwendung in seinem Beruf nicht wesentlich erschwert. Die letzte Voraussetzung bleibt bei der Beurteilung, ob die Beschäftigung zumutbar ist, außer Betracht, wenn der Anspruch auf den Bezug des Arbeitslosengeldes erschöpft ist und keine Aussicht besteht, daß der Arbeitslose in absehbarer Zeit in seinem Beruf eine Beschäftigung findet.
+(3) Eine Beschäftigung außerhalb des Wohn- oder Aufenthaltsortes des Arbeitslosen ist zumutbar, wenn hiedurch die Versorgung seiner Familienangehörigen, zu deren Unterhalt er verpflichtet ist, nicht gefährdet wird und am Orte der Beschäftigung, wenn eine tägliche Rückkehr an den Wohnort nicht möglich ist, entsprechende Unterkunftsmöglichkeiten bestehen.
+(4) Als zumutbar gilt nicht die Beschäftigung in einem von Streik oder Aussperrung betroffenen Betrieb.
+(5) Zumutbar ist eine vom Arbeitsamt vermittelte Beschäftigung auch dann, wenn dem Arbeitslosen eine Wiedereinstellungszusage von einem früheren Arbeitgeber erteilt wurde oder sich der Arbeitslose schon zur Aufnahme einer Beschäftigung in Zukunft verpflichtet hat (Einstellungsvereinbarung).
+(6) Der Arbeitslose ist zum Ersatz eines allfälligen Schadens der aus der Nichterfüllung der Einstellungsvereinbarung wegen Antritt einer anderen Beschäftigung entstanden ist, nicht verpflichtet. Er soll dem früheren Arbeitgeber sein Abstandnehmen vom Wiederantritt der Beschäftigung vor dem Wiederantrittstermin bekanntgeben. Ansprüche aus einem früheren Arbeitsverhältnis, auf die der Arbeitslose anläßlich der Beendigung nur wegen der erteilten Wiedereinstellungszusage oder nur wegen der geschlossenen Wiedereinstellungsvereinbarung verzichtet hat, leben wieder auf, wenn der Arbeitslose dem früheren Arbeitgeber sein Abstandnehmen vom Wiederantritt der Beschäftigung vor dem Wiederantrittstermin bekanntgibt.
+(7) Wenn infolge eines Wiedereinstellungsvertrages oder einer Wiedereinstellungszusage Ansprüche aus dem beendeten Arbeitsverhältnis nicht oder nicht zur Gänze erfüllt worden sind, so werden diese spätestens zu jenem Zeitpunkt fällig, zu dem der Arbeitnehmer seine Beschäftigung gemäß dem Wiedereinstellungsvertrag (Wiedereinstellungszusage) hätte aufnehmen müssen, sofern durch Gesetz nicht anderes bestimmt ist. Verjährungs- und Verfallsfristen verlängern sich um den Zeitraum zwischen Beendigung des Arbeitsverhältnisses und dem vereinbarten Zeitpunkt der Wiederaufnahme der Beschäftigung.
+
 ## Art. 2 § 10
 <!-- {"label":"Art. 2 § 10","id":"NOR12098172","since":"1989-08-01","amended_by":"BGBl. Nr. 364/1989"} -->
 
@@ -184,6 +196,14 @@ ein Anspruch auf Wochengeld entstanden ist.
 **Allgemeine Bestimmungen**
 § 38. Soweit in diesem Abschnitt nichts anderes bestimmt ist, sind auf die Notstandshilfe die Bestimmungen des Abschnittes 1 sinngemäß anzuwenden.
 
+## Art. 2 § 40
+<!-- {"label":"Art. 2 § 40","id":"NOR12098206","since":"1992-01-01","amended_by":"BGBl. Nr. 682/1991"} -->
+
+**Abschnitt 5**
+**Krankenversicherung der Leistungsbezieher**
+§ 40. (1) Die Bezieher von Leistungen nach diesem Bundesgesetz sind während des Leistungsbezuges bei der Gebietskrankenkasse ihres Wohnortes krankenversichert. Für diese Versicherung gelten die Vorschriften des Allgemeinen Sozialversicherungsgesetzes über die gesetzliche Krankenversicherung für Pflichtversicherte, soweit sich nicht aus den folgenden Bestimmungen Abweichendes ergibt.
+(2) Abweichend von Abs. 1 sind während der Bezugsdauer von Arbeitslosengeld gemäß § 18 Abs. 2 lit. c und eines auf diesem Arbeitslosengeldbezug beruhenden Notstandshilfebezuges sowie während der Bezugsdauer von Arbeitslosengeld gemäß § 18 Abs. 5 Bezieher, die während ihres letzten Dienstverhältnisses bei der Versicherungsanstalt des österreichischen Bergbaues krankenversichert waren, bei dieser Versicherungsanstalt, Bezieher, die während des letzten Dienstverhältnisses bei einer Betriebskrankenkasse krankenversichert waren, bei dieser Betriebskrankenkasse krankenversichert.
+
 ## Art. 2 § 42
 <!-- {"label":"Art. 2 § 42","id":"NOR12098209","since":"1977-12-22"} -->
 
@@ -207,6 +227,17 @@ ein Anspruch auf Wochengeld entstanden ist.
 - 2. tägliche Beitragsgrundlage gemäß § 44 Abs. 6 lit. b des Allgemeinen Sozialversicherungsgesetzes und
 - 3. davon der Beitrag gemäß § 51 Abs. 1 Z 1 lit. d des Allgemeinen Sozialversicherungsgesetzes.
 (2) Abs. 1 gilt sinngemäß zur Abgeltung des Aufwandes der Träger der Krankenversicherung auf Grund des § 122 Abs. 2 Z 2 lit. c des Allgemeinen Sozialversicherungsgesetzes.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12161263","since":"1992-01-01"} -->
+
+**Artikel III**
+**Übergangsbestimmung und Inkrafttreten**
+**(Anm.: aus BGBl. Nr. 682/1991, zu den §§ 14, 18 und 61, BGBl. Nr. 609/1977)**
+(1) Durch die Änderung des Art. I Z 2 und 3 werden vor dem Inkrafttreten dieses Bundesgesetzes erfolgreich geltend gemachte Ansprüche nicht berührt.
+(2) Der Bundesminister für Arbeit und Soziales kann durch Verordnung den Beitrag gemäß § 61 Abs. 1 und 2 dieses Bundesgesetzes mit Beginn des Beitragszeitraumes November 1991 rückwirkend festsetzen. Wenn der Dienstnehmer vor Kundmachung dieser Verordnung aus dem Dienstverhältnis ausgeschieden ist und sein Entgelt bereits ausgezahlt wurde, ist der Dienstgeber nicht verpflichtet, den Arbeitnehmeranteil des Arbeitslosenversicherungsbeitrages für den Zeitraum der nachträglichen Beitragserhöhung zu bezahlen.
+(3) Die Bestimmungen des Abs. 2 treten mit Beginn der Beitragsperiode November 1991 in Kraft.
+(4) Dieses Bundesgesetz tritt, soweit nicht anderes bestimmt ist, mit 1. Jänner 1992 in Kraft.
 
 ## Art. 3 § 45
 <!-- {"label":"Art. 3 § 45","id":"NOR12098213","since":"1977-12-22"} -->
