@@ -139,6 +139,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (3) Der Versicherungsträger hat dem Jugendlichen die im Zusammenhang mit der Untersuchung entstehenden Fahrtkosten nach Maßgabe der Bestimmungen des § 103 zu ersetzen.
 (4) Der Bund ersetzt dem Versicherungsträger 50 v. H. der tatsächlich entstandenen, nachgewiesenen Untersuchungskosten gemäß Abs. 1 sowie 60 v. H. des Aufwandes gemäß Abs. 3. Wenn dies der Verwaltungsvereinfachung dient, kann der Ersatz des Bundes durch einen Pauschbetrag abgegolten werden, der vom Bundesminister für soziale Verwaltung unter Bedachtnahme auf die Zahl der vom Versicherungsträger vorzunehmenden Untersuchungen, die durchschnittlichen Kosten der Untersuchungen und die durchschnittliche Höhe der entstehenden Fahrtkosten festzusetzen ist.
 
+## § 138
+<!-- {"label":"§ 138","id":"NOR12098633","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**Waisenpension**
+§ 138. Anspruch auf Waisenpension haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 128 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird Waisenpension nur auf besonderen Antrag gewährt.
+
 ## § 154
 <!-- {"label":"§ 154","id":"NOR12098651","since":"1979-01-01"} -->
 
@@ -212,6 +218,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Sonstige Ersatzansprüche der Versicherungsträger untereinander**
 § 182. Ersatzansprüche der Versicherungsträger untereinander sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, bei sonstigem Verlust des Anspruches binnen sechs Jahren von dem Tag an, an dem der Versicherungsträger die letzte Leistung erbracht hat, geltend zu machen.
 
+## § 182a
+<!-- {"label":"§ 182a","id":"NOR12098680","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**Belastungsausgleich für den Aufwand für Anstalts(Entbindungsheim)pflege**
+§ 182a. Für den Ausgleich der sich aus der Durchführung der Bestimmungen des § 28 des Krankenanstaltengesetzes ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger ist § 322a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden.
+
 ## § 184
 <!-- {"label":"§ 184","id":"NOR12098682","since":"1979-01-01"} -->
 
@@ -272,6 +284,21 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 228. (1) Der Versicherungsträger hat für jeden Versicherten, für den er Beiträge zur Pensionsversicherung einhebt, die Versicherungsunterlagen, die zur Feststellung der Leistungen der Pensionsversicherung erforderlich sind, genau aufzuzeichnen, diese Aufzeichnungen durch eine im Verordnungsweg zu bestimmende Frist aufzubewahren und auf Verlangen dem Hauptverband der österreichischen Sozialversicherungsträger bekanntzugeben.
 (2) Der Bundesminister für soziale Verwaltung hat nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger nähere Vorschriften über den Umfang, den Inhalt und die Form der vom Versicherungsträger zu führenden Aufzeichnungen zu erlassen.
 
+## § 232
+<!-- {"label":"§ 232","id":"NOR12098741","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**FÜNFTER TEIL**
+**Übergangs- und Schlußbestimmungen**
+**ABSCHNITT I**
+**Übergangsbestimmungen**
+**1. Unterabschnitt**
+**Übergangsbestimmungen zum Ersten Teil**
+**Fortdauer einer nach früherer Vorschrift bestehenden Pflichtversicherung; Einbeziehung in die Pflichtversicherung**
+§ 232. (1) Personen, die am 31. Dezember 1978 nach den in diesem Zeitpunkt geltenden Vorschriften pflichtversichert waren, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr pflichtversichert wären, bleiben pflichtversichert, solange die für den Bestand der Pflichtversicherung nach den bisherigen Vorschriften maßgeblichen Voraussetzungen weiterhin zutreffen. Im übrigen sind auf eine solche Pflichtversicherung auch die Bestimmungen dieses Bundesgesetzes anzuwenden, jedoch kann der Versicherte den Antrag stellen, aus der Pflichtversicherung ausgeschieden zu werden; einem solchen Antrag hat der Versicherungsträger mit Wirkung von dem auf den Antrag folgenden Ersten eines Kalendervierteljahres zu entsprechen.
+(2) Personen, die nach den Bestimmungen dieses Bundesgesetzes als Pflichtversicherte in die Krankenversicherung einbezogen werden, haben sich bis 30. Juni 1979 beim Versicherungsträger anzumelden und den für die Feststellung der Beitragsgrundlage maßgebenden rechtskräftigen Einkommensteuerbescheid zur Einsicht vorzulegen. Zur Feststellung der Beitragsgrundlage ist § 25 mit der Maßgabe anzuwenden, daß den Einkünften aus einer die Pflichtversicherung begründenden Erwerbstätigkeit die Einkünfte gleichzuhalten sind, die aus der Erwerbstätigkeit erzielt wurden, die bei früherem Wirksamkeitsbeginn der Bestimmungen über die Pflichtversicherung diese begründet hätte; das gleiche hinsichtlich der Feststellung der Beitragsgrundlage gilt für Personen, die vor dem 1. Jänner 1979 eine Erwerbstätigkeit ausgeübt haben, die bei früherem Wirksamkeitsbeginn des § 2 Abs. 1 Z. 3 die Pflichtversicherung begründet hätte, die jedoch nach diesem Zeitpunkt einer Pflichtversicherung gemäß § 2 Abs. 1 Z. 1 oder 2 unterliegen.
+(3) Für Personen, die nach den Bestimmungen dieses Bundesgesetzes als Pflichtversicherte in die Krankenversicherung einbezogen werden und die zum Zeitpunkt des Eintrittes der Pflichtversicherung bei einem Versicherungsunternehmen vertragsmäßig krankenversichert sind, beginnt die Pflichtversicherung erst mit dem Tag, an dem die Vertragsdauer endet, wenn der Vertrag, sofern er nicht bereits früher gekündigt wurde, zum ersten vertragsmäßig in Betracht kommenden Zeitpunkt nach dem Eintritt der Pflichtversicherung gekündigt wird. Die Pflichtversicherung beginnt jedoch unabhängig von dieser Regelung spätestens nach Ablauf eines Jahres nach dem Eintritt der Voraussetzungen für die Pflichtversicherung. Für diesen Zeitpunkt kann der Versicherungsvertrag mit einmonatiger Kündigungsfrist gekündigt werden. Die Begünstigung kommt nur solchen Personen zugute, die ihren Versicherungsvertrag dem Versicherungsträger binnen drei Monaten nach Eintritt der Pflichtversicherung unter Vorlage einer Versicherungsbestätigung schriftlich anzeigen.
+(4) Versicherungsunternehmen, die das Versicherungsgeschäft betreiben, können jene Teile der versicherungstechnischen Rückstellungen, die zufolge Kündigung gemäß Abs. 3 aufzulösen sind, steuerfrei auf eine Sonderrücklage für die Umstellung des Geschäftsbetriebes übertragen. Diese Rücklage ist in den folgenden Geschäftsjahren mit einem Teilbetrag von je 20 v. H. gewinnerhöhend (verlustmindernd) aufzulösen.
+
 ## § 234
 <!-- {"label":"§ 234","id":"NOR12098743","since":"1979-01-01"} -->
 
@@ -285,6 +312,21 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Höherversicherung**
 § 235. Versicherte, die nach den Bestimmungen des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes Beiträge zur Höherversicherung wirksam entrichtet haben, sind ohne Rücksicht auf ihr Lebensalter berechtigt, Beiträge zur Höherversicherung nach diesem Bundesgesetz zu entrichten. Bei der Anwendung des § 141 sind auch Beiträge zu berücksichtigen, die nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz entrichtet worden sind.
 
+## § 238
+<!-- {"label":"§ 238","id":"NOR12098747","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**2. Unterabschnitt**
+**Übergangsbestimmungen zum Zweiten Teil**
+**Anwendung des Leistungsrechtes**
+§ 238. (1) Für Leistungen aus der Pensionsversicherung, auf die am 31. Dezember 1978 Anspruch besteht, mit Ausnahme der Übergangspensionen, gelten ab 1. Jänner 1979 die Bestimmungen dieses Bundesgesetzes.
+(2) Für Übergangspensionen, auf die nach den bisherigen Vorschriften Anspruch besteht, oder bei Weitergeltung dieser Vorschriften Anspruch bestünde, sind weiterhin die bisherigen Vorschriften anzuwenden; soweit in diesen Vorschriften auf Bestimmungen des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes verwiesen wird, die im Gewerblichen Sozialversicherungsgesetz eine entsprechende Regelung gefunden haben, treten an deren Stelle die Bestimmungen des Gewerblichen Sozialversicherungsgesetzes.
+(3) Besteht am 31. Dezember 1978 auf Grund von Übergangsbestimmungen im Bereich der Gewerblichen Selbständigen-Pensionsversicherung Anspruch auf eine Leistung, die höher ist als die sich nach den Bestimmungen dieses Bundesgesetzes ergebende entsprechende Leistung, so ist die Leistung ab 1. Jänner 1979 in dem sich auf Grund der bisherigen Bestimmungen jeweils ergebenden Ausmaß weiter zu gewähren, und zwar solange, als sie die Leistung übersteigt, die nach den Bestimmungen dieses Bundesgesetzes gebührt.
+(4) Die Bestimmungen des § 128 Abs. 1 sind auf Antrag ab 1. Jänner 1979 auch auf Versicherungsfälle anzuwenden, in denen der Stichtag vor dem 1. Jänner 1979 liegt. Die Leistung gebührt ab 1. Jänner 1979, wenn der Antrag bis 31. Dezember 1979 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
+(5) Bei den gemäß § 233 dieses Bundesgesetzes und bei den gemäß § 221 des Bauern-Sozialversicherungsgesetzes von der Pflichtversicherung in der jeweiligen Pensionsversicherung befreiten Personen gilt § 131 mit der Maßgabe, daß an die Stelle der in dessen Abs. 1 lit. c vorgesehenen Beitragsmonate der Pflichtversicherung in der Pensionsversicherung Beitragsmonate der freiwilligen Versicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz treten, sofern während dieser Zeit eine Erwerbstätigkeit ausgeübt wurde, die an sich die Pflichtversicherung nach diesem Bundesgesetz bzw. nach dem Bauern-Sozialversicherungsgesetz begründen würde.
+(6) § 136 Abs. 2 gilt nicht, wenn
+- a) der Eheschließung eine nach dem 1. Juli 1978 erfolgte Scheidung gemäß § 55 des Ehegesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 303/1978 vorangegangen ist und
+- b) diese darauffolgende Ehe in der Zeit vom 1. Juli 1978 bis 31. Dezember 1981 geschlossen worden ist und der Altersunterschied der Ehegatten nicht mehr als 25 Jahre betragen hat.
+
 ## § 240
 <!-- {"label":"§ 240","id":"NOR12098749","since":"1979-01-01"} -->
 
@@ -292,6 +334,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 240. (1) Die Bestimmungen des § 129 gelten nur für Leistungen, bei denen der Stichtag nach dem 31. Dezember 1978 liegt. Sie gelten nicht für Leistungen aus dem Versicherungsfall des Todes, wenn der Stichtag zwar nach dem 31. Dezember 1978 liegt, aber im Zeitpunkt des Todes ein zu einem Stichtag vor dem 1. Jänner 1979 bescheidmäßig zuerkannter Anspruch auf eine Leistung (Gesamtleistung) aus eigener Pensionsversicherung nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz, dem Allgemeinen Sozialversicherungsgesetz mit Ausnahme des Knappschaftssoldes und der Knappschaftspension oder dem Bauern-Pensionsversicherungsgesetz besteht oder ein solcher Anspruch auf Grund eines vor dem 1. Jänner 1979 eingeleiteten Verfahrens nachträglich für die Zeit bis zum Tode zuerkannt wird; wurden in der Leistung aus eigener Pensionsversicherung, für die der Stichtag nach dem 30. Juni 1958 liegt, vor dem Stichtag liegende Versicherungszeiten nach dem Allgemeinen Sozialversicherungsgesetz und (oder) dem Bauern-Pensionsversicherungsgesetz nicht berücksichtigt, so ist vor Anwendung des § 145 Abs. 1 lit. b oder c die Leistung aus eigener Pensionsversicherung gemäß Abs. 2 neu zu bemessen. Sind bei Eintritt des Versicherungsfalles des Todes Ansprüche auf zwei oder mehrere Leistungen aus eigener Pensionsversicherung gegeben, ist vor Anwendung des § 145 Abs. 1 lit. b oder c Abs. 2 mit der Maßgabe anzuwenden, daß sich die Leistungszuständigkeit nach dem später liegenden Stichtag richtet und die höhere bzw. höchste Bemessungsgrundlage heranzuziehen ist.
 (2) Die Bestimmungen des § 129 Abs. 7 Z. 1, 2 und 5 sind auf Antrag auf jene Leistungen aus der Pensionsversicherung anzuwenden, die am 1. Jänner 1979 gebühren und für die der Stichtag nach dem 30. Juni 1958, aber vor dem 1. Jänner 1979 liegt, wenn vor dem Stichtag liegende Versicherungszeiten nach dem Allgemeinen Sozialversicherungsgesetz und (oder) dem Bauern-Pensionsversicherungsgesetz nicht berücksichtigt wurden. Stichtag für die Neubemessung der Leistung ist der Tag der Antragstellung, wenn sie an einem Monatsersten erfolgt, sonst der der Antragstellung folgende Monaterste. Bei der Neubemessung verbleibt es bei der bisherigen Leistungszuständigkeit und den bisherigen Bemessungsgrundlagen nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz; in der Pensionsversicherung, in der bereits Versicherungsmonate festgestellt worden sind, erfolgt keine Neufeststellung von Versicherungsmonaten; neu festgestellte Versicherungsmonate sind nur insoweit zu berücksichtigen, als sie sich nicht mit bereits festgestellten Versicherungsmonaten decken; ergibt sich bei der Neubemessung ein niedrigerer Betrag als der vorher gebührende, ist dieser weiter zu gewähren. Eine sich aus der Anwendung der Bestimmungen des § 129 Abs. 7 Z. 1, 2 und 5 ergebende Erhöhung gebührt ab 1. Jänner 1979, wenn der Antrag bis zum 31. Dezember 1979 gestellt wird, sonst ab dem auf die Antragstellung folgenden Monatsersten.
 (3) Handelt es sich bei der gemäß Abs. 2 neu festzustellenden Leistung um eine Leistung aus dem Versicherungsfall des Todes und hatte der Verstorbene im Zeitpunkt des Todes einen bescheidmäßig zuerkannten Anspruch auf eine Leistung (Gesamtleistung) aus eigener Pensionsversicherung nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz, dem Allgemeinen Sozialversicherungsgesetz oder dem Bauern-Pensionsversicherungsgesetz oder wurde ein solcher Anspruch auf Grund eines vor dem 1. Jänner 1979 eingeleiteten Verfahrens nachträglich für die Zeit bis zum Tode anerkannt, so gelten die Bestimmungen des Abs. 1 für die Neufeststellung der Leistung aus eigener Pensionsversicherung und die Leistungszuständigkeit entsprechend.
+
+## § 240a
+<!-- {"label":"§ 240a","id":"NOR12098750","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**Witwenpension**
+§ 240a. (1) Bei der Anwendung des § 145 Abs. 1 lit. c sind Zeiten der freiwilligen Versicherung, die vor dem 1. Jänner 1969 oder nach dem 31. Dezember 1968 auf Grund der Bestimmungen des Art. II Abs. 6 der 23. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 17/69, des Art. II Abs. 5 oder 6 der 18. Novelle zum Gewerblichen Selbständigen-Pensionsversicherungsgesetz, BGBl. Nr. 447/1969, oder des Art. II Abs. 1 der 13. Novelle zum Landwirtschaftlichen Zuschußrentenversicherungsgesetz, BGBl. Nr. 18/69, erworben worden sind, bei der Ermittlung der auf diese Beitragszeiten entfallenden Steigerungsbeträge den Beitragszeiten der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz, in der Gewerblichen Selbständigen-Pensionsversicherung oder in der Bauern-Pensionsversicherung gleichzuhalten.
+(2) Die Bestimmung des Abs. 1 ist auf Antrag ab 1. Jänner 1979 auch auf jene Versicherungsfälle anzuwenden, bei denen der Stichtag nach dem 31. Dezember 1972 liegt. In den Fällen, in denen der Antrag bis 31. Dezember 1979 gestellt wird, gebührt die Leistung bzw. die Erhöhung der Leistung ab 1. Jänner 1979, sonst ab dem auf die Antragstellung folgenden Monatsersten.
 
 ## § 241
 <!-- {"label":"§ 241","id":"NOR12098751","since":"1979-01-01"} -->
@@ -320,3 +369,77 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Übergangsbestimmungen zum Vierten Teil**
 **Verwaltungskörper**
 § 244. Die am 31. Dezember 1978 im Amt befindlichen Verwaltungskörper haben die Geschäfte solange weiterzuführen, bis die neuen Verwaltungskörper zusammentreten. Die Zeit der Weiterführung der Geschäfte durch die alten Verwaltungskörper zählt auf die fünfjährige Amtsdauer der neuen Verwaltungskörper.
+
+## § 246
+<!-- {"label":"§ 246","id":"NOR12098756","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**ABSCHNITT II**
+**Schlußbestimmungen**
+**Anwendung des Gewerblichen Sozialversicherungsgesetzes**
+§ 246. Wenn in anderen Gesetzen auf Bestimmungen des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes bzw. des Gewerblichen Selbständigen-Krankenversicherungsgesetzes verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
+
+## § 248
+<!-- {"label":"§ 248","id":"NOR12098759","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**Rechtsunwirksame Vereinbarungen**
+§ 248. Vereinbarungen, wonach die Anwendung der Bestimmungen dieses Bundesgesetzes zum Nachteil der Versicherten (ihrer Hinterbliebenen) im voraus ausgeschlossen oder beschränkt wird, sind ohne rechtliche Wirkung.
+
+## § 249
+<!-- {"label":"§ 249","id":"NOR12098760","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**Befreiung von der Einverleibungsgebühr**
+§ 249. Personen, die ihre Gewerbeberechtigung zum Zwecke der Erlangung einer Alters- oder Erwerbsunfähigkeitspension nach diesem Bundesgesetz oder dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz zurückgelegt haben, sind von der Bezahlung einer Einverleibungsgebühr bei der Landeskammer der gewerblichen Wirtschaft befreit, wenn sie ihr Gewerbe neuerlich betreiben wollen.
+
+## § 251
+<!-- {"label":"§ 251","id":"NOR12098762","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**Regelung der Beziehungen des Versicherungsträgers zu den Vertragspartnern**
+§ 251. Die im Zeitpunkt des Inkrafttretens der Bestimmungen dieses Bundesgesetzes in Geltung stehenden Verträge mit den Ärzten und anderen Vertragspartnern zur Erbringung der Leistungen der Krankenversicherung gelten als Verträge im Sinne der Bestimmungen dieses Bundesgesetzes.
+
+## § 252
+<!-- {"label":"§ 252","id":"NOR12098763","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**Anwendung des Abgabenänderungsgesetzes 1976**
+§ 252. Soweit nach den Bestimmungen dieses Bundesgesetzes Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei für Zeiträume ab 1. Jänner 1979 jeweils auch Erhöhungen dieser Einheitswerte nach dem Abgabenänderungsgesetz 1976, BGBl. Nr. 143, zu berücksichtigen.
+
+## § 253
+<!-- {"label":"§ 253","id":"NOR12098764","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
+
+**Aufhebung bisheriger Vorschriften**
+§ 253. Mit dem Wirksamkeitsbeginn dieses Bundesgesetzes treten, soweit nichts anderes bestimmt wird, alle bis dahin geltenden Bestimmungen über die Gewerbliche Selbständigen-Pensionsversicherung und die Gewerbliche Selbständigen-Krankenversicherung außer Kraft.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR12161268","since":"1979-01-01"} -->
+
+**Artikel X**
+**Übergangsbestimmung zu Art. IX**
+**(Anm.: aus BGBl. Nr. 684/1978, zu BGBl. Nr. 560/1978)**
+Die Bestimmungen des § 128 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. IX Z. 2 sind auf Antrag ab 1. Jänner 1979 auch auf Versicherungsfälle anzuwenden, in denen der Stichtag vor dem 1. Jänner 1979 liegt. Die Leistung gebührt ab 1. Jänner 1979, wenn der Antrag bis 31. Dezember 1979 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
+
+## Art. 13
+<!-- {"label":"Art. 13","id":"NOR12161269","since":"1979-01-01"} -->
+
+**Artikel XIII**
+**Änderungen im Bereich der Gewerblichen Selbständigen-Pensionsversicherung**
+**(Anm.: aus BGBl. Nr. 684/1978, zu BGBl. Nr. 560/1978)**
+(1) Zur Feststellung der Beitragsgrundlage für Personen, die nach den Bestimmungen des § 2 Abs. 1 Z. 3 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes in der Fassung der 25. Novelle zum GSPVG, BGBl. Nr. 619/1977, in die Pensionsversicherung einbezogen wurden, ist § 17 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes mit der Maßgabe anzuwenden, daß den Einkünften aus einer die Pflichtversicherung begründenden Erwerbstätigkeit die Einkünfte gleichzuhalten sind, die aus der Erwerbstätigkeit erzielt wurden, die bei früherem Wirksamkeitsbeginn der Bestimmungen über die Pflichtversicherung diese begründet hätte; das gleiche hinsichtlich der Feststellung der Beitragsgrundlage gilt für Personen, die vor dem 1. Jänner 1978 eine Erwerbstätigkeit ausgeübt haben, die bei früherem Wirksamkeitsbeginn des § 2 Abs. 1 Z. 3 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes in der Fassung der 25. Novelle zum GSPVG die Pflichtversicherung begründet hätte, die jedoch nach diesem Zeitpunkt einer Pflichtversicherung gemäß § 2 Abs. 1 Z. 1 oder 2 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes unterliegen.
+(2) Art. II Abs. 8 der 24. Novelle zum GSPVG, BGBl. Nr. 705/1976, hat zu lauten:
+„(8) Ergibt sich aus der Anwendung der Bestimmungen des Abschnittes III des Zweiten Teiles des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes, BGBl. Nr. 292/1957, ein aus der Summe von Pension und Ausgleichszulage bestehender niedrigerer Auszahlungsbetrag, als er nach den am 31. Dezember 1977 in Geltung gestandenen Rechtsvorschriften gebührte, so ist bei sonst unverändertem Sachverhalt ab dem Kalenderjahr 1978 die Ausgleichszulage in der Höhe des jeweiligen Unterschiedsbetrages zwischen dem Auszahlungsbetrag des Kalendermonates Dezember 1977 und der gebührenden Pension zu gewähren. Der Betrag an Ausgleichszulage mindert sich jedoch in dem Ausmaß, das sich aus einer Änderung des maßgebenden Sachverhaltes ergibt.“
+(3) Bei der Anwendung der Bestimmungen des Art. II Abs. 10 der 21. Novelle zum GSPVG, BGBl. Nr. 32/1973, sind für Zeiträume ab 1. Jänner 1977 Einheitswerte, die der Ermittlung des Nettoeinkommens des Pensionsberechtigten zugrunde gelegt wurden, um 10 v. H. zu erhöhen.
+(4) Bei den gemäß § 189 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes und bei den gemäß § 141 des Bauern-Pensionsversicherungsgesetzes sowie bei den nach Art. II Abs. 14 lit. b der 25. Novelle zum Gewerblichen Selbständigen-Pensionsversicherungsgesetz, BGBl. Nr. 619/1977, von der Pflichtversicherung in der jeweiligen Pensionsversicherung befreiten Personen gilt § 72a des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes mit der Maßgabe, daß
+- a) an die Stelle der im Abs. 1 lit. c vorgesehenen Beitragsmonate der Pflichtversicherung in der Pensionsversicherung Beitragsmonate der freiwilligen Weiterversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz treten, sofern während dieser Zeit eine Erwerbstätigkeit ausgeübt wurde, die an sich die Pflichtversicherung nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz bzw. nach dem Bauern-Pensionsversicherungsgesetz begründen würde und daß
+- b) neben der Voraussetzung des Abs. 1 lit. d die weitere Voraussetzung des § 72 Abs. 2 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes bzw. des § 68 Abs. 2 des Bauern-Pensionsversicherungsgesetzes erfüllt sein muß.
+(5) Die Bestimmung des Art. II Abs. 14 der 25. Novelle zum Gewerblichen Selbständigen-Pensionsversicherungsgesetz, BGBl. Nr. 619/1977, über die Befreiung von der Gewerblichen Selbständigen-Pensionsversicherung ist auch auf Personen anzuwenden, die vor dem 1. Jänner 1978 das 50. Lebensjahr vollendet haben, wenn ein diesbezüglicher Antrag bis längstens 31. Dezember 1979 bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft gestellt wird. Die Befreiung gilt rückwirkend ab 1. Jänner 1978. Die Entscheidung über den Befreiungsantrag obliegt der Sozialversicherungsanstalt der gewerblichen Wirtschaft.
+(6) Bei der Bestellung der Versicherungsvertreter für die am 1. Jänner 1979 beginnende Amtsdauer der Verwaltungskörper ist § 163 Abs. 2 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes mit der Maßgabe anzuwenden, daß die Berechnung der auf die einzelnen Stellen entfallenden Zahl von Versicherungsvertretern nach dem System d’Hondt zu erfolgen hat und die Wahlzahl in Dezimalzahlen zu errechnen ist. Haben nach dieser Berechnung mehrere Stellen den gleichen Anspruch auf einen Versicherungsvertreter, so entscheidet das Los.
+
+## Art. 21
+<!-- {"label":"Art. 21","id":"NOR12161270","since":"1979-01-01"} -->
+
+**Artikel XXI**
+**Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 684/1978, zu BGBl. Nr. 560/1978)**
+(Anm.: Abs. 1 bis 15 betreffen andere Rechtsvorschriften)
+(16) Bei den gemäß § 189 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes sowie den gemäß Art. II Abs. 14 lit. b der 25. Novelle zum Gewerblichen Selbständigen-Pensionsversicherungsgesetz, BGBl. Nr. 619/1977, und bei den gemäß § 141 des Bauern-Pensionsversicherungsgesetzes von der Pflichtversicherung in der jeweiligen Pensionsversicherung befreiten Personen gelten die §§ 253b bzw. 276b des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
+- a) an die Stelle der im Abs. 1 lit. c vorgesehenen Beitragsmonate der Pflichtversicherung in der Pensionsversicherung Beitragsmonate der freiwilligen Weiterversicherung in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz treten, sofern während dieser Zeit eine Erwerbstätigkeit ausgeübt wurde, die an sich die Pflichtversicherung nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz bzw. nach dem Bauern-Pensionsversicherungsgesetz begründen würde und daß
+- b) neben der Voraussetzung des Abs. 1 lit. d die weitere Voraussetzung des § 72 Abs. 2 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes bzw. des § 68 Abs. 2 des Bauern-Pensionsversicherungsgesetzes erfüllt sein muß.
+(Anm.: Abs. 17 bis 20 betreffen andere Rechtsvorschriften)
