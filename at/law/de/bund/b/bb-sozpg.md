@@ -33,6 +33,14 @@ language_status: "official"
 (4) Der Beamte kann die Erklärung nach Abs. 1 Z 2 nicht widerrufen. Er ist zu dem in der Erklärung angegebenen Datum in den Ruhestand zu versetzen.
 (5) Die Dienstbehörde hat nach § 2 karenzierte Beamte vor Antritt des Karenzurlaubes auf die Möglichkeit einer Aufrechterhaltung der Krankenversicherung gemäß § 7 Abs. 2 Z 3 des Beamten-Kranken- und Unfallversicherungsgesetzes (B-KUVG), BGBl. Nr. 200/1967, hinzuweisen.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR40010755","since":"1997-12-30","amended_by":"BGBl. I Nr. 94/2000"} -->
+
+**Beitrag zur Deckung des Pensionsaufwandes**
+§ 3. (1) Besteht eine bundesgesetzliche Verpflichtung der ausgegliederten Einrichtung, dem Bund einen Beitrag zur Deckung des Pensionsaufwandes der ihr zur Dienstleistung zugewiesenen Beamten zu leisten, so hat die ausgegliederte Einrichtung dem Bund anlässlich jeder Karenzierung nach § 2 anstelle der Weiterzahlung des Beitrages zur Deckung des Pensionsaufwandes einen Ersatzbetrag von 130 000 S zu leisten.
+(2) Ändert sich der Gehaltsansatz V/2 eines Beamten der Allgemeinen Verwaltung, so ist der in Abs. 1 genannte Ersatzbetrag jeweils mit demselben Faktor zu vervielfachen. Für die Höhe des einzelnen zu leistenden Ersatzbetrages sind die Verhältnisse zum Zeitpunkt der Zahlung maßgeblich.
+(3) Während einer sonstigen für zeitabhängige Rechte anrechenbaren Dienstfreistellung (Karenzurlaub, Außerdienststellung) ist von der ausgegliederten Einrichtung an den Bund ein bundesgesetzlich vorgesehener Beitrag zur Deckung des Pensionsaufwandes in der jeweils vorgesehenen Höhe weiterhin zu leisten.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12112867","since":"1997-12-30"} -->
 
