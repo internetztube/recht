@@ -75,9 +75,9 @@ Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 § 5e. Das Mitglied kann auf die Anwartschaft auf Ruhebezug (Zulage) nach den §§ 5b und 5c oder auf einen von beiden verzichten. Soweit ein solcher Verzicht nicht ausgesprochen wurde, hat das Mitglied 22,79% der jeweils gebührenden Geldentschädigung oder im Falle des Teilverzichtes von dem entsprechenden Teil der Geldentschädigung sowie von den Sonderzahlungen im Abzugswege zu entrichten. Ein Widerruf des Verzichts ist unzulässig.
 
 ## § 5f
-<!-- {"label":"§ 5f","id":"NOR40045923","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"§ 5f","id":"NOR40059921","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
 
-§ 5f. Stirbt ein Mitglied des Verfassungsgerichtshofes während der Amtstätigkeit oder stirbt der Empfänger eines Ruhebezuges gemäß § 5b, erhalten seine Hinterbliebenen eine Versorgung. Stirbt ein Mitglied des Verfassungsgerichtshofes während der Amtstätigkeit, gebührt seinen Hinterbliebenen ein Todesfallbeitrag. Auf den Todfallsbeitrag und die Versorgung sind die für Bundesbeamte und ihre Hinterbliebenen geltenden gleichartigen Bestimmungen anzuwenden. Der Bemessung der Versorgungsleistungen sind der Ruhebezug nach § 5b und die Zulage nach § 5c zugrunde zu legen.
+§ 5f. Stirbt ein Mitglied des Verfassungsgerichtshofes während der Amtstätigkeit oder stirbt der Empfänger eines Ruhebezuges gemäß § 5b, erhalten seine Hinterbliebenen eine Versorgung. Stirbt ein Mitglied des Verfassungsgerichtshofes während der Amtstätigkeit, gebührt seinen Hinterbliebenen ein Todesfallbeitrag. Auf den Todesfallbeitrag und die Versorgung sind die für Bundesbeamte und ihre Hinterbliebenen geltenden gleichartigen Bestimmungen anzuwenden. Der Bemessung der Versorgungsleistungen sind der Ruhebezug nach § 5b und die Zulage nach § 5c zugrunde zu legen.
 
 ## § 5g
 <!-- {"label":"§ 5g","id":"NOR40014186","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -802,7 +802,7 @@ Staatsvertrages (Art. 144 des Bundes-Verfassungsgesetzes)
 - 2. zwischen einem Landesvolksanwalt und der Landesregierung oder einem Mitglied der Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Landesvolksanwalts regeln (Art. 148i Abs. 2 B-VG).
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40054258","since":"2004-07-31","amended_by":"BGBl. I Nr. 89/2004"} -->
+<!-- {"label":"§ 94","id":"NOR40059922","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **3. Teil**
 **Schlussbestimmungen**
@@ -829,6 +829,7 @@ Staatsvertrages (Art. 144 des Bundes-Verfassungsgesetzes)
 (17) Die Überschrift zum 1. Teil (zum bisherigen Ersten Abschnitt), § 5a Abs. 2, § 7 Abs. 2 lit. a, § 12, die Überschriften zum 2. Teil (zum bisherigen Zweiten Abschnitt) und zu dessen 1. Hauptstück (zu den §§ 15 bis 36), § 17 Abs. 2, § 19 Abs. 1 und Abs. 4 Z 3, § 22, § 24 Abs. 1 bis 3, § 28 Abs. 4, § 36, die Überschriften zum 2. Hauptstück (zu den §§ 36a bis 88) und zu dessen Abschnitt A, § 36c Abs. 2, § 36d, die Überschrift zu Abschnitt B, § 37, die Überschrift zu Abschnitt E, § 57 Abs. 2 bis 4, § 58 Abs. 1, § 60 Abs. 1, der neu eingefügte Abschnitt F samt Überschrift, die Überschrift zu Abschnitt G (zum bisherigen Abschnitt F), § 62 Abs. 3 und 4, § 63 Abs. 1, die Überschrift zu Abschnitt H (zum bisherigen Abschnitt G), § 66 Einleitung und Z 1, die Überschriften zu den Abschnitten I und J (zu den bisherigen Abschnitten H und I), § 67 Abs. 1 erster Satz, § 70 Abs. 5 letzter Satz, § 71a Abs. 1, die Überschrift zu Abschnitt K (zum bisherigen Abschnitt J), § 82 Abs. 1 und 2, § 85 Abs. 3, § 87 Abs. 1, der neu eingefügte Abschnitt L samt Überschrift, die Überschrift zum 3. Teil (zum bisherigen Dritten Abschnitt), die Paragraphenbezeichnungen der §§ 94 bis 96 (der bisherigen §§ 89 bis 91) sowie die sonstigen Überschriften und Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2003 treten mit 1. Jänner 2004 in Kraft. Zugleich tritt § 36g außer Kraft.
 (18) § 15 Abs. 1, § 17a und § 24 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2004 treten mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft.
 (19) Soweit das Bundesgesetz, mit dem das Verfassungsgerichtshofgesetz geändert wird, BGBl. Nr. 329/1990, noch in Geltung steht, tritt es mit Ablauf des Monats der Kundmachung des Bundesgesetzes BGBl. I Nr. 89/2004 außer Kraft. Durch dieses Bundesgesetz geänderte gesetzliche Bestimmungen bleiben unberührt; durch dieses aufgehobene gesetzliche Bestimmungen treten nicht wieder in Kraft.
+(20) § 5b Abs. 3 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 tritt am 1. Jänner 2005 in Kraft.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR40045967","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
