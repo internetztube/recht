@@ -377,6 +377,12 @@ language_status: "official"
 **Festsetzung der Bemessungsgrundlage nach billigem Ermessen.**
 § 182. Kann die Bemessungsgrundlage nach den §§ 179 bis 181b nicht errechnet werden oder würde ihre Errechnung nach diesen Bestimmungen eine Unbilligkeit bedeuten, so ist sie nach billigem Ermessen festzustellen. Hiebei ist außer den Fähigkeiten, der Ausbildung und der Lebensstellung des Versehrten seine Erwerbstätigkeit zur Zeit des Eintrittes des Versicherungsfalles oder, soweit er nicht gegen Entgelt tätig war, eine gleichartige oder vergleichbare Erwerbstätigkeit zu berücksichtigen.
 
+## § 182a
+<!-- {"label":"§ 182a","id":"NOR12093672","since":"1981-06-01","amended_by":"BGBl. Nr. 282/1981"} -->
+
+**Ausmaß der monatlichen Rente**
+§ 182a. Die nach den Bestimmungen der §§ 205, 205a, 207, 215, 218 und 219 ermittelten Renten (Kinderzuschüsse) gebühren monatlich in der Höhe eines Vierzehntels des Jahresbetrages.
+
 ## § 185
 <!-- {"label":"§ 185","id":"NOR12093675","since":"1956-01-01"} -->
 
@@ -481,17 +487,13 @@ language_status: "official"
 § 209. (1) Kann die Versehrtenrente während der ersten zwei Jahre nach dem Eintritt des Versicherungsfalles wegen der noch nicht absehbaren Entwicklung der Folgen des Arbeitsunfalles oder der Berufskrankheit ihrer Höhe nach noch nicht als Dauerrente festgestellt werden, so hat der Träger der Unfallversicherung die Versehrtenrente als vorläufige Rente zu gewähren. Spätestens mit Ablauf des zweijährigen Zeitraumes ist die Versehrtenrente als Dauerrente festzustellen; diese Feststellung setzt eine Änderung der Verhältnisse (§ 183 Abs. 1) nicht voraus und ist an die Grundlagen für die Berechnung der vorläufigen Rente nicht gebunden.
 (2) Ist zu erwarten, daß nur eine vorläufige Versehrtenrente zu gewähren ist, so kann der Träger der Unfallversicherung den Versehrten durch eine Gesamtvergütung in der Höhe des voraussichtlichen Rentenaufwandes abfinden. Nach Ablauf des dieser Vergütung zugrunde gelegten Zeitraumes ist auf Antrag unter den Voraussetzungen des § 203 die entsprechende Versehrtenrente zu gewähren, und zwar ab dem auf den Ablauf dieses Zeitraumes folgenden Tag, wenn der Antrag innerhalb von zwei Jahren gestellt wird, ansonsten ab dem Tag der Antragstellung.
 
-## § 216
-<!-- {"label":"§ 216","id":"NOR12093712","since":"1979-01-01"} -->
+## § 213
+<!-- {"label":"§ 213","id":"NOR12093707","since":"1981-06-01","amended_by":"BGBl. Nr. 282/1981"} -->
 
-**Witwerrente.**
-§ 216. (1) Dem Witwer einer Versicherten, deren Tod durch einen Arbeitsunfall oder eine Berufskrankheit verursacht wurde, gebührt eine Witwerrente von jährlich 40 v. H. der Bemessungsgrundlage, wenn die Ehegattin seinen Lebensunterhalt überwiegend bestritten hat und er im Zeitpunkt des Todes erwerbsunfähig und bedürftig ist, solange die beiden letzten Voraussetzungen zutreffen.
-(2) Witwerrente in dem in Abs. 1 bezeichneten Ausmaß gebührt auch dem Mann, dessen Ehe mit der Versicherten geschieden worden ist, wenn
-- a) das auf Scheidung lautende Urteil den Ausspruch nach § 61 Abs. 3 Ehegesetz enthält,
-- b) die Ehe mindestens fünfzehn Jahre gedauert hat,
-- c) der Mann im Zeitpunkt der Einbringung der Klage der Frau auf Ehescheidung das 40. Lebensjahr vollendet hat oder seit diesem Zeitpunkt erwerbsunfähig ist und
-- d) der Mann im Zeitpunkt des Todes der Versicherten erwerbsunfähig und bedürftig ist und die Frau zu diesem Zeitpunkt seinen Lebensunterhalt überwiegend bestritten hat.
-Die Witwerrente gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftigkeit.
+**Witwen(Witwer)beihilfe**
+§ 213. (1) Hat die Witwe (der Witwer) eines (einer) Schwerversehrten keinen Anspruch auf Witwen(Witwer)rente, weil der Tod des (der) Versehrten nicht Folge eines Arbeitsunfalles oder einer Berufskrankheit war, so erhält sie (er) als einmalige Witwen(Witwer)beihilfe 40 vH der Bemessungsgrundlage.
+(2) Die Witwen(Witwer)beihilfe wird, wenn der (die) Verstorbene zur Zeit seines (ihres) Todes mehrere Versehrtenrenten bezogen hat, von dem Unfallversicherungsträger ohne Anspruch auf Ersatz gegen die anderen Unfallversicherungsträger gewährt, der die Rente nach der höchsten Bemessungsgrundlage zu leisten hatte.
+(3) § 217 ist entsprechend anzuwenden.
 
 ## § 217
 <!-- {"label":"§ 217","id":"NOR12093713","since":"1956-01-01"} -->
@@ -559,18 +561,6 @@ Die Witwerrente gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftigke
 
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei der Feststellung von Versicherungszeiten der Pensionsversicherung**
 § 247a. Ergibt sich nachträglich, daß die Feststellung von Versicherungszeiten gemäß § 247 bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zum Nachteil des Versicherten unrichtig war, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
-
-## § 259
-<!-- {"label":"§ 259","id":"NOR12093772","since":"1979-01-01"} -->
-
-**Witwerrente.**
-§ 259. (1) Witwerrente gebührt dem Ehegatten nach dem Tode seiner versicherten Ehegattin, wenn diese seinen Lebensunterhalt überwiegend bestritten hat und er im Zeitpunkt ihres Todes erwerbsunfähig und bedürftig ist, solange die beiden letzten Voraussetzungen zutreffen.
-(2) Witwerpension gebührt auch dem Mann, dessen Ehe mit der Versicherten geschieden worden ist, wenn
-- a) das auf Scheidung lautende Urteil den Ausspruch nach § 61 Abs. 3 Ehegesetz enthält,
-- b) die Ehe mindestens fünfzehn Jahre gedauert hat,
-- c) der Mann im Zeitpunkt der Einbringung der Klage der Frau auf Ehescheidung das 40. Lebensjahr vollendet hat oder seit diesem Zeitpunkt erwerbsunfähig ist und
-- d) der Mann im Zeitpunkt des Todes der Frau erwerbsunfähig und bedürftig ist und die Frau zu diesem Zeitpunkt seinen Lebensunterhalt überwiegend bestritten hat.
-Die Witwerpension gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftigkeit.
 
 ## § 260
 <!-- {"label":"§ 260","id":"NOR12093773","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
