@@ -912,6 +912,11 @@ Wechsel
 (2) Bis zur Neuregelung der Arbeitsvermittlung sind alle Rechtsgeschäfte, Schriften und Amtshandlungen, die mittelbar oder unmittelbar zur Begründung und Abwicklung der Rechtsverhältnisse zwischen den Behörden der Arbeitsvermittlung einerseits und den Arbeit(Dienst)gebern und Versicherten anderseits erforderlich sind, von den Stempel- und Rechtsgebühren befreit.
 (3) Die in der Nationalrats-Wahlordnung 1971, dem Volksabstimmungsgesetz 1972, dem Volksbegehrengesetz 1973, dem Wählerevidenzgesetz 1973 und dem Volksanwaltschaftsgesetz 1982 enthaltenen Gebührenbefreiungen für Schriften sind auch auf jene Schriften anzuwenden, die nach gleichartigen landesgesetzlichen Vorschriften erforderlich sind.
 
+## § 37
+<!-- {"label":"§ 37","id":"NOR12055825","since":"1997-08-14","amended_by":"BGBl. I Nr. 88/1997"} -->
+
+§ 37. § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
+
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
 
