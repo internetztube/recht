@@ -954,6 +954,13 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 **Abfindung.**
 § 291. § 269 ist entsprechend anzuwenden.
 
+## § 295
+<!-- {"label":"§ 295","id":"NOR12093820","since":"1991-04-01","amended_by":"BGBl. Nr. 157/1991"} -->
+
+**Anwendung der Bestimmungen über die Pensionen auf die Ausgleichszulage**
+§ 295. (1) Soweit in diesem Bundesgesetz nichts anderes bestimmt ist, sind auf die Ausgleichszulage, auf das bei der Feststellung der Ausgleichszulage zu beobachtende Verfahren und auf das Leistungsstreitverfahren über die Ausgleichszulage die Bestimmungen dieses Bundesgesetzes über die Pensionen aus der Pensionsversicherung anzuwenden.
+(2) Bei Anwendung der §§ 90, 95 und 96 ist die Ausgleichszulage außer Betracht zu lassen.
+
 ## § 296
 <!-- {"label":"§ 296","id":"NOR12093821","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
 
@@ -1029,6 +1036,12 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 
 **Anspruch auf Pension während der Rehabilitation**
 § 307. Für die Dauer der Gewährung von Maßnahmen der Rehabilitation besteht kein Anspruch auf eine Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit, ausgenommen der Anspruch auf Knappschaftspension. Der Anspruch auf eine solche vor der Gewährung von Maßnahmen der Rehabilitation angefallene Leistung wird hiedurch nicht berührt.
+
+## § 307f
+<!-- {"label":"§ 307f","id":"NOR12093838","since":"1991-04-01","amended_by":"BGBl. Nr. 157/1991"} -->
+
+**Pension und Maßnahmen der Gesundheitsvorsorge**
+§ 307f. Der Anspruch auf Pension wird unbeschadet eines allfälligen Ruhens nach § 90 durch die Unterbringung des Erkrankten in einer der im § 307d Abs. 2 genannten Einrichtungen nicht berührt. Familien- und Taggeld nach § 307e werden Pensionisten aus eigener Versicherung (ausgenommen Pensionsberechtigte die in der Pensionsversicherung pflichtversichert sind oder deren Pension gemäß § 90 ruht) und Beziehern von Sonderunterstützung nach dem Sonderunterstützungsgesetz nicht gewährt.
 
 ## § 314
 <!-- {"label":"§ 314","id":"NOR12093845","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
@@ -1951,6 +1964,45 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (5) Die nach § 1 der Zweiten Verordnung über Leistungsverbesserungen in der Rentenversicherung vom 12. Oktober 1943, Deutsches RGBl. I S. 565, und nach dem Bundesgesetz über die Gewährung von Zusatzrenten zu Renten aus der Angestelltenversicherung (Zusatzrentengesetz) vom 19. Mai 1949, BGBl. Nr. 115, gewährten Rententeile dürfen durch die Umrechnung nach Abs. 1 und 2 nicht geändert werden.
 (6) Die Umrechnung ist von Amts wegen vorzunehmen. Über die Umrechnung ist ein schriftlicher Bescheid nur zu erteilen, wenn der Berechtigte dies bis 31. Dezember 1961 beantragt.
 
+## § 522f
+<!-- {"label":"§ 522f","id":"NOR12094131","since":"1991-04-01","amended_by":"BGBl. Nr. 157/1991"} -->
+
+**Neubemessung von Renten aus der Pensionsversicherung der Arbeiter und aus der knappschaftlichen Pensionsversicherung, die nach den vor dem 1. Sozialversicherungs-Neuregelungsgesetz, BGBl. Nr. 86/1952, in Geltung gestandenen Bestimmungen bemessen wurden.**
+§ 522f. (1) Die Renten aus der Pensionsversicherung der Arbeiter und der knappschaftlichen Pensionsversicherung, für die die Bestimmungen des Vierten Teiles dieses Bundesgesetzes über die Leistungen der Pensionsversicherung gemäß § 522 Abs. 1 und 2 nicht gelten, sind, soweit sie nach den vor dem 1. Sozialversicherungs-Neuregelungsgesetz, BGBl. Nr. 86/1952, in Geltung gestandenen Bestimmungen bemessen worden sind, nach Maßgabe der folgenden Bestimmungen neu zu bemessen.
+(2) Bei Versichertenrenten wird der am 31. Dezember 1960 gebührende Rentenbetrag erhöht, und zwar
+- 1. in der Pensionsversicherung der Arbeiter
+  - a) um den Betrag, der sich aus der Vervielfachung des höchstens mit 600 S in Rechnung gestellten, um 452,10 S verminderten Rentenbetrages mit dem in Anlage 6 angegebenen, dem Anfallsjahr der Rente entsprechenden Faktor F1 ergibt, und
+  - b) um den Betrag, der sich aus der Vervielfachung des 600 S übersteigenden Rentenbetrages mit dem in Anlage 6 angegebenen, dem Anfallsjahr der Rente entsprechenden Faktor F2 ergibt,
+- 2. in der knappschaftlichen Pensionsversicherung mit Ausnahme des Knappschaftssoldes und der in Abs. 3 genannten Renten um den Betrag, der sich aus der Vervielfachung des um 524 S verminderten Rentenbetrages mit dem in Anlage 6 angegebenen, dem Anfallsjahr der Rente entsprechenden Faktor F3 ergibt.
+Für die Ermittlung des Erhöhungsbetrages nach Z. 1 lit. b und Z. 2 sind die Renten höchstens mit den in Anlage 7 angegebenen Beträgen heranzuziehen.
+(3) Die den Knappschaftsvoll- und Knappschaftsaltersrenten gleichgestellten Invalidenprovisionen sind, wenn ihnen weniger als 25 Versicherungsjahre zugrunde liegen, auf monatlich 1000 S, sonst auf monatlich 1400 S zu erhöhen. Die Knappschaftsrenten und die ihnen gleichgestellten Invalidenprovisionen sind zu erhöhen
+| bei einem Rentenanfall | um monatlich |
+| vor dem Jahre 1946 | 100 S |
+| in den Jahren 1946 bis 1949 | 80 S |
+| in den folgenden Jahren | 50 S. |
+(4) Hinterbliebenenrenten, ausgenommen Witwenprovisionen, Waisenprovisionen und Waisenrenten mit festen Sätzen, werden in entsprechender Anwendung des Abs. 2 mit der Maßgabe erhöht, daß
+- a) an die Stelle des Absetzbetrages
+  - 1. von 452,10 S in der Pensionsversicherung der Arbeiter
+bei Witwenrenten der Betrag von 256,30 S
+bei Waisenrenten der Betrag von 77,– S
+  - 2. von 524 S in der knappschaftlichen Pensionsversicherung
+bei Witwenrenten der Betrag von 318,80 S
+bei Waisenrenten der Betrag von 100,– S
+- b) an die Stelle des Grenzbetrages von 600 S in der Pensionsversicherung der Arbeiter
+bei Witwenrenten der Betrag von 300,– S
+bei Waisenrenten der Betrag von 120,– S
+tritt,
+- c) in den Fällen, in denen es sich um Hinterbliebenenrenten nach einem Rentenempfänger handelt, die Aufwertungsfaktoren anzuwenden sind, die für die Rente des Verstorbenen gegolten hätten, sonst die Aufwertungsfaktoren, die dem Todesjahr des Versicherten entsprechen.
+Witwenprovisionen sind, wenn ihnen weniger als 25 Versicherungsjahre zugrunde liegen, auf monatlich 600 S, sonst auf monatlich 800 S zu erhöhen. Waisenprovisionen und Waisenrenten mit festen Sätzen werden auf monatlich 200 S erhöht. Für die Ermittlung des Erhöhungsbetrages in entsprechender Anwendung des Abs. 2 sind die Witwenrenten in der Pensionsversicherung der Arbeiter höchstens mit 50 v. H., in der knappschaftlichen Pensionsversicherung höchstens mit 60 v. H., Waisenrenten höchstens mit 20 v. H. der in Anlage 7 angegebenen Beträge heranzuziehen.
+(5) Für die Ermittlung des Erhöhungsbetrages gemäß Abs. 2 und 4 ist die für den Monat Dezember 1960 gebührende Rente ohne Kinderzuschüsse, Hilflosenzuschuß, Ausgleichszulage und zusätzliche Steigerungsbeträge und vor Anwendung von Kürzungs- und Ruhensbestimmungen heranzuziehen.
+(6) Zu den nach den Abs. 1 bis 4 neu bemessenen Renten gebühren die nach Abs. 5 bei der Neubemessung außer Ansatz gelassenen zusätzlichen Steigerungsbeträge im bisherigen Ausmaß.
+(7) Bei Anwendung des § 95 gilt als Grundbetrag die Hälfte der nach Abs. 1 bis 5 neu bemessenen Rente ohne die besonderen Steigerungsbeträge für Höherversicherung. Hierunter sind die Steigerungsbeträge aus einer Höherversicherung nach den vor dem 1. Jänner 1956 in Geltung gestandenen Vorschriften zuzüglich ihrer Erhöhung in sinngemäßer Anwendung der auf das Anfallsjahr der Rente bezogenen Faktoren nach Anlage 5 zu verstehen.
+(8) Bezieher einer Invaliditäts(Knappschaftsvoll)rente, die nach den Bestimmungen der Abs. 1 bis 5 neu bemessen worden und nicht vor dem 1. Jänner 1977 weggefallen ist, können einen Anspruch auf eine Leistung aus einem der Versicherungsfälle des Alters nach diesem Bundesgesetz geltend machen, wenn der Stichtag (§ 223 Abs. 2) nach dem 31. Dezember 1976 liegt. Hiebei gilt die bisherige, nach den Bestimmungen der Abs. 1 bis 5 neu bemessenen Rente als Invaliditäts(Knappschaftsvoll)pension nach den Bestimmungen des Vierten Teiles dieses Bundesgesetzes.
+(9) Stirbt ein Rentenberechtigter, dessen Rente aus eigener Pensionsversicherung nach den Bestimmungen der Abs. 1 bis 5 neu bemessen worden und nicht bereits wegen des Anfalles einer Leistung aus einem der Versicherungsfälle des Alters weggefallen ist, nach dem 31. Dezember 1976, ist für die Berechnung der Witwenpension § 264 mit folgender Maßgabe anzuwenden:
+- a) Als Invaliditätspension gemäß § 264 Abs. 1 lit. c gilt die zum Zeitpunkt des Todes gebührende Leistung, jedoch ohne Berücksichtigung der nach den früheren Vorschriften gewährten zusätzlichen Steigerungsbeträge.
+- b) Auf Grund der während des Rentenbezuges erworbenen Beitragszeiten erhöht sich der Steigerungsbetrag der Invaliditäts(Alters)pension für je zwölf anrechenbare Beitragsmonate um 15 v. T. der Bemessungsgrundlage (lit. c). Ein Rest von weniger als zwölf Beitragsmonaten ist in sinngemäßer Anwendung der Bestimmung des § 261 Abs. 3 letzter Satz bzw. § 284 Abs. 3 letzter Satz zu berücksichtigen.
+- c) Als Bemessungsgrundlage gelten zehn Sechstel der Invaliditätspension nach lit. a.
+
 ## § 522g
 <!-- {"label":"§ 522g","id":"NOR12094132","since":"1966-01-01","amended_by":"BGBl. Nr. 96/1965"} -->
 
@@ -2201,29 +2253,23 @@ beträgt.
 <!-- {"label":"Art. 5","id":"NOR12161112","since":"1991-04-01"} -->
 
 **Artikel V**
-**Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 158/1987, zu BGBl. Nr. 189/1955)**
-(1) Die Allgemeine Unfallversicherungsanstalt hat an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) 400 Millionen Schilling am 20. September 1987 und 600 Millionen Schilling am 20. November 1987 zu überweisen.
-(2) Der Beitrag des Bundes zum Ausgleichsfonds der Krankenversicherungsträger (§ 447a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes) ist für das Geschäftsjahr 1987 nicht zu leisten.
-(3) Dem Art. III Abs. 6 der 10. Novelle zum Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 112/1986, wird folgendes angefügt:
-„Diese Beträge sind bei der Festsetzung der Aufteilungsschlüssel gemäß § 447g Abs. 8 des Allgemeinen Sozialversicherungsgesetzes für das Geschäftsjahr 1988 bei den Erträgen der Pensionsversicherung außer Betracht zu lassen.“
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 157/1991, zu BGBl. Nr. 189/1955)**
+(1) § 99 Abs. 3 Z 2 und 3 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 2 gilt nur für jene Pensionen aus dem Versicherungsfall des Alters, deren Stichtag nach dem 31. März 1991 liegt.
+(2) Die §§ 241a, 261b, 270 und 284b des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 5, 10, 11 und 18 sind auf Versicherungsfälle anzuwenden, in denen der Stichtag zwar nach dem 31. März 1991 liegt, der Zeitpunkt der Erreichung des Anfallsalters für die Alterspension bzw. die Knappschaftsalterspension gemäß § 253 bzw. § 276 des Allgemeinen Sozialversicherungsgesetzes aber vor dem 1. April 1991 liegt. Der Pensionsaufschub beginnt in diesen Fällen mit Erreichung des Anfallsalters bzw. mit der späteren Erfüllung der allgemeinen Anspruchsvoraussetzung.
+(3) Die §§ 253 Abs. 1, 253b Abs. 1, 254 Abs. 1, 271 Abs. 1, 276 Abs. 1 und 3, 276b Abs. 1 und 279 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 6 lit. a, 7, 8, 12, 14 lit. a und b, 15 und 16 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. März 1991 liegt.
+(4) § 253 Abs. 1 Z 2 bzw. § 276 Abs. 1 Z 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 6 lit. a und 14 lit. a ist in den Fällen des § 253 Abs. 3 bzw. § 276 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes nicht anzuwenden, wenn der Stichtag der vorzeitigen Alterspension (vorzeitigen Knappschaftsalterspension) bei langer Versicherungsdauer vor dem 1. April 1991 liegt.
+(Anm.: Abs. 5 bis 10 betreffen andere Rechtsvorschriften)
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12161113","since":"1991-04-01"} -->
 
 **Artikel VI**
-**Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 294/1990, zu BGBl. Nr. 189/1955)**
-(1) Der Anspruch auf die Leistungen der Krankenversicherung für Personen, die am 30. Juni 1990 als Angehörige galten, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr als Angehörige gelten, bleibt auch über das Ende der Angehörigeneigenschaft aufrecht, solange die Voraussetzungen für einen am 30. Juni 1990 bestandenen Leistungsanspruch gegeben sind.
-(2) Die Bestimmungen des § 18a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 7 gelten auch für jene Fälle, in denen die Selbstversicherung wegen Vollendung des 27. Lebensjahres des Kindes am 30. Juni 1990 bereits beendet war.
-(3) Die Bestimmungen des § 86 Abs. 3 Z 1 und Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 20 lit. b und c sind von Amts wegen auch auf Fälle anzuwenden, in denen der Versicherungsfall vor dem 1. Juli 1990 eingetreten ist.
-(4) Die Bestimmungen der §§ 108e Abs. 10 und 11 und 108f Abs. 1 bis 3 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 25 und 26 gelten mit der Maßgabe, daß sie erstmalig für die Festsetzung des Anpassungsfaktors für das Jahr 1991 anzuwenden sind.
-(5) Beiträge zur Weiterversicherung gemäß § 17 des Allgemeinen Sozialversicherungsgesetzes für Personen, die während der Zeit der Weiterversicherung auch die Voraussetzungen gemäß § 227 Abs. 1 Z 5 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 1 lit. b erfüllen, sind für den Zeitraum, in dem diese Voraussetzungen erfüllt sind, unwirksam. Die für diesen Zeitraum entrichteten Beiträge zur Weiterversicherung gelten als zur Ungebühr entrichtet und können vom Versicherten auf Antrag zurückgefordert oder vom zuständigen Pensionsversicherungsträger von Amts wegen rückerstattet werden. Das Recht auf Rückforderung verjährt nach Ablauf von fünf Jahren nach deren Zahlung.
-(6) Die Bestimmungen des § 238a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 5 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. Juni 1990 liegt.
-(7) Leidet ein Versicherter am 1. Juli 1990 an einer Krankheit, die erst auf Grund des Art. V Z 17 als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 30. Juni 1991 gestellt wird. Die Leistungen sind frühestens ab 1. Juli 1990 zu gewähren. Wird der Antrag später gestellt, so gebühren die Leistungen ab dem Tag der Antragstellung.
-(8) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst auf Grund des Art. V Z 17 als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 30. Juni 1991 gestellt wird. Die Leistungen sind frühestens ab 1. Juli 1990 zu gewähren. Wird der Antrag später gestellt, so gebühren die Leistungen ab dem Tag der Antragstellung.
-(9) Sind Beitragsgrundlagen gemäß § 17 Abs. 5 lit. a des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes oder § 25 Abs. 5 Z 1 des Gewerblichen Sozialversicherungsgesetzes in der bis 31. Dezember 1986 in Geltung gestandenen Fassung für die Bemessung der Pension maßgebend, so ist auf Antrag des Versicherten jene Beitragsgrundlage heranzuziehen, die sich aus der Anwendung des § 25a Abs. 3 und 4 des Gewerblichen Sozialversicherungsgesetzes ergeben hätte.
-(10) Abs. 9 ist auf Antrag des Versicherten auch auf bescheidmäßig zuerkannte Leistungsansprüche anzuwenden, die am 30. Juni 1990 bereits bestanden haben. Eine sich daraus ergebende Erhöhung des Leistungsanspruches gebührt ab 1. Juli 1990.
+**Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 157/1991, zu BGBl. Nr. 189/1955)**
+(1) Der Reservefonds gemäß § 64 des Arbeitslosenversicherungsgesetzes 1977 (AlVG), BGBl. Nr. 609, zuletzt geändert mit dem Bundesgesetz BGBl. Nr. 24/1991, hat an den Ausgleichsfonds der Träger der Pensionsversicherung (§ 447g des Allgemeinen Sozialversicherungsgesetzes) unbeschadet des § 64 Abs. 4 AlVG 1,25 Milliarden Schilling am 20. April 1991 und 1,25 Milliarden Schilling am 20. September 1991 zu überweisen.
+(2) Die Allgemeine Unfallversicherungsanstalt hat an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) 1 Milliarde Schilling am 20. November 1991 zu überweisen.
+(3) Abweichend von den Bestimmungen des § 51 Abs. 1 Z 2 des Allgemeinen Sozialversicherungsgesetzes beträgt ab Beginn des Beitragszeitraumes Juli 1991 bis zum Ende des Beitragszeitraumes Dezember 1992 der Beitragssatz in der Unfallversicherung 1,3 vH der allgemeinen Beitragsgrundlage.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161110","since":"1991-01-01"} -->
