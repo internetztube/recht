@@ -1126,7 +1126,6 @@ Gesetz vom 3. April 1919, St. G. Bl. Nr. 209, betreffend die Landesverweisung un
 Gesetz vom 3. April 1919, St. G. Bl. Nr. 211, über die Aufhebung des Adels, der weltlichen Ritter- und Damenorden und gewisser Titel und Würden;
 Gesetz vom 8. Mai 1919, St. G. Bl. Nr. 257, über das Staatswappen und das Staatssiegel der Republik Deutschösterreich mit den durch die Art. 2, 5 und 6 des Gesetzes vom 21. Oktober 1919, St. G. Bl. Nr. 484, bewirkten Änderungen;
 Abschnitt V des III. Teiles des Staatsvertrages von Saint-Germain vom 10. September 1919, St. G. Bl. Nr. 303 aus 1920.
-Verfassungsgesetz vom 30. November 1945, betreffend die Anwendung des Gesetzes zum Schutze der persönlichen Freiheit vom 27. Oktober 1862, R. G. Bl. Nr. 87, in dem Verfahren vor dem Volksgericht, BGBl. Nr. 6/1946.
 (2) Artikel 20 des Staatsgrundgesetzes vom 21. Dezember 1867, R. G. Bl. Nr. 142, sowie das auf Grund dieses Artikels erlassene Gesetz vom 5. Mai 1869, R. G. Bl. Nr. 66, treten außer Kraft.
 
 ## Art. 150
