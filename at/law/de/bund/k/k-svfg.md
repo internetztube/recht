@@ -335,11 +335,12 @@ Vorbereitende Maßnahmen
 § 29. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40014241","since":"2001-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR40023963","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 Inkrafttreten, Außerkrafttreten
 § 30. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
 (2) Mit Ablauf des 31. Dezember 2000 tritt die Verordnung BGBl. Nr. 55/1980, zuletzt geändert durch BGBl. Nr. 192/1994, außer Kraft.
+(3) § 18 Abs. 1 in der Fassung BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40014242","since":"2001-01-01"} -->
