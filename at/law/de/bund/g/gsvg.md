@@ -778,6 +778,17 @@ Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und d
 (2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
 
+## § 229b
+<!-- {"label":"§ 229b","id":"NOR12098736","since":"1992-09-01","amended_by":"BGBl. Nr. 474/1992"} -->
+
+**Mitwirkung der Abgabenbehörden des Bundes hinsichtlich des Bezuges einer Familienbeihilfe**
+§ 229b. (1) Die Abgabenbehörden des Bundes haben dem Versicherungsträger nach Maßgabe des Abs. 3 folgende Daten zu übermitteln:
+Name (Familienname und Vorname), Versicherungsnummer und Anschrift
+- 1. der Person, für die Anspruch auf Familienbeihilfe gemäß § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967 besteht, und
+- 2. des Anspruchsberechtigten gemäß § 2 Abs. 2 des Familienlastenausgleichsgesetzes 1967.
+(2) Die übermittelten Daten dürfen nur zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
+(3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von den in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
+
 ## § 231a
 <!-- {"label":"§ 231a","id":"NOR12098740","since":"1990-07-01","amended_by":"BGBl. Nr. 295/1990"} -->
 
@@ -976,6 +987,22 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 <!-- {"label":"§ 253a","id":"NOR12098765","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
 
 § 253a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, wenn nicht ausdrücklich anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 254
+<!-- {"label":"§ 254","id":"NOR12098766","since":"1992-09-01","amended_by":"BGBl. Nr. 474/1992"} -->
+
+**Vollziehung des Bundesgesetzes**
+§ 254. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
+- a) hinsichtlich der Bestimmungen des § 18 Abs. 4 und des § 249 der Bundesminister für Handel, Gewerbe und Industrie;
+- b) hinsichtlich der Bestimmung des § 28 Abs. 2 der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Landesverteidigung;
+- c) hinsichtlich der §§ 34, 34a in der Fassung des Bundesgesetzes BGBl. Nr. 677/1991, 156 Abs. 4, 217 Abs. 3 zweiter Satz, 218 Abs. 3, 218a in der Fassung des Bundesgesetzes BGBl. Nr. 677/1991, 219 Abs. 1, 220 Abs. 2 und 3 jeweils letzter Satz, 229, 229a in der Fassung des Bundesgesetzes BGBl. Nr. 677/1991 und 237 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen;
+- d) hinsichtlich der Bestimmung des § 45 und hinsichtlich der Bestimmungen des § 221 Abs. 2, 3 und 4, soweit sie sich auf die Wahrung der finanziellen Interessen des Bundes beziehen, der Bundesminister für Finanzen;
+- e) hinsichtlich der Bestimmung des § 46, soweit sie sich auf die Bundesverwaltungsabgaben bezieht, die Bundesregierung, soweit sie sich auf Gerichts- und Justizverwaltungsgebühren bezieht, der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, im übrigen der Bundesminister für Finanzen;
+- f) hinsichtlich der Bestimmungen der §§ 17 Abs. 2, 117 und 185 Abs. 4 der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Justiz;
+- g) hinsichtlich der Bestimmung des § 194, soweit sie sich auf das Leistungsstreitverfahren erster und zweiter Instanz bezieht, der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für soziale Verwaltung;
+- h) hinsichtlich der Bestimmungen des § 194 Abs. 2 über die Kommissionsgutachten für die freiberuflich tätigen bildenden Künstler der Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für soziale Verwaltung;
+- i) hinsichtlich der Bestimmung des § 229b in der Fassung des Bundesgesetzes BGBl. Nr. 474/1992 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales;
+- j) hinsichtlich aller übrigen Bestimmungen der Bundesminister für soziale Verwaltung.
 
 ## § 255
 <!-- {"label":"§ 255","id":"NOR12098767","since":"1991-12-28","amended_by":"BGBl. Nr. 677/1991"} -->
