@@ -8465,6 +8465,13 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 § 595. (1) Die §§ 8 Abs. 1 Z 1 lit. e und f, 10 Abs. 6a, 12 Abs. 5a, 120 Abs. 1, 138 Abs. 2 lit. f und g, 162 Abs. 1, 3a sowie 5 Z 2 und 3, 176 Abs. 1 Z 8, 227a Abs. 5 Z 1 und Abs. 6, 233, 236 Abs. 4a, 253a Abs. 1 Z 2, 253b Abs. 1 Z 2 lit. b, 253c Abs. 1 Z 1 lit. b, 292 Abs. 4, 447g Abs. 3 Z 1 lit. b und § 588 Abs. 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft.
 (2) Abweichend von § 447g Abs. 3 Z 1 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 sind für das Kalenderjahr 2002 123,54 Millionen €, für das Kalenderjahr 2003 130,81 Millionen € und für das Kalenderjahr 2004 196,22 Millionen € aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu zahlen.
 
+## § 596
+<!-- {"label":"§ 596","id":"NOR40024581","since":"2001-11-28","amended_by":"BGBl. I Nr. 131/2001"} -->
+
+**Schlussbestimmungen zu Art. 7 des Bundesgesetzes BGBl. I Nr. 131/2001**
+§ 596. (1) Die §§ 110 Abs. 1, 545 Abs. 1 und 582 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 treten mit 1. Jänner 2002 in Kraft.
+(2) § 110 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 ist auf alle Schriften und Amtshandlungen anzuwenden, bezüglich deren der Anspruch auf die Gebühr nach dem 31. Dezember 2001 begründet wird.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
