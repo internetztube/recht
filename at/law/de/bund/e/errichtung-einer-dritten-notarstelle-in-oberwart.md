@@ -1,0 +1,18 @@
+---
+title: "Errichtung einer dritten Notarstelle in Oberwart"
+short: "Errichtung einer dritten Notarstelle in Oberwart"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 227/2000"
+source_id: "20000798"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Errichtung einer dritten Notarstelle in Oberwart
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40009671","since":"2000-07-21"} -->
+
+Im Sprengel des Landesgerichtes Eisenstadt wird mit Wirksamkeit vom 1. Oktober 2000 eine weitere Notarstelle mit dem Amtssitz in Oberwart errichtet.
