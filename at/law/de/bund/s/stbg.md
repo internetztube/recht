@@ -537,6 +537,11 @@ der Dienstantritt eines Fremden als Ordentlicher Universitätsprofessor oder als
 §64. Wer einer Aufforderung nach §45 oder einer Verfügung nach §63 Abs.2 keine Folge leistet oder der ihm nach §56 obliegenden Verpflichtung nicht nachkommt, begeht eine Verwaltungsübertretung. Dies gilt nicht für Organe der inländischen Gebietskörperschaften.
 (BGBl. Nr.703/1974, Art.I Z8)
 
+## § 64a
+<!-- {"label":"§ 64a","id":"NOR12067048","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+§ 64a. § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
+
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12064227","since":"1993-07-31","amended_by":"BGBl. Nr. 521/1993"} -->
 
