@@ -12,6 +12,18 @@ language_status: "official"
 
 # Genossenschaftsgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12019860","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+I. Hauptstück.
+Allgemeine Bestimmungen.
+Erster Abschnitt.
+Von der Errichtung der Genossenschaften und dem Rechtsverhältnisse
+ihrer Mitglieder.
+§ 1. (1) Dieses Gesetz gilt für Vereine von nicht geschlossener Mitgliederzahl, die im wesentlichen der Förderung des Erwerbes oder der Wirtschaft ihrer Mitglieder dienen (Genossenschaften), wie für Kredit-, Einkauf-, Verkaufs-, Konsum-, Verwertungs-, Nutzungs,- Bau-, Wohnungs- und Siedlungsgenossenschaften.
+(2) Mittel zur Förderung kann auch die Beteiligung der Genossenschaft an juristischen Personen des Handels-, des Genossenschafts- und des Vereinsrechts sowie an Personengesellschaften des Handelsrechts sein, wenn diese Beteiligung der Erfüllung des satzungsmäßigen Zweckes der Genossenschaft und nicht überwiegend der Erzielung von Erträgnissen der Einlage dient.
+(3) Die Genossenschaften gelten, sofern für sie nach § 24 ein Aufsichtsrat bestellt werden muß, als Kaufleute im Sinne des Handelsgesetzbuches, dessen Bestimmungen auf sie anzuwenden sind, soweit dieses Gesetz keine abweichenden Vorschriften enthält.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12019861","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -19,6 +31,16 @@ language_status: "official"
 (1) Erwerbs- und Wirthschaftsgenossenschaften können entweder mit unbeschränkter oder mit beschränkter Haftung ihrer Mitglieder errichtet werden.
 (2) Im ersten Falle haftet jeder Genossenschafter für die Verbindlichkeiten der Genossenschaft solidarisch mit seinem ganzen Vermögen, im zweiten Falle nur bis zu einem bestimmten, im Voraus festgesetzten Betrage.
 (3) Bei Erwerbs- und Wirtschaftsgenossenschaften, welche die gemeinschaftliche Beschaffung von Lebensmitteln und anderen Waren für den Haushalt im großen und deren Absatz im kleinen zum Zwecke haben (Konsumvereine), kann die Haftung auf den Geschäftsanteil beschränkt werden, wenn dieser mindestens zehn Schilling beträgt und wenn die Abgabe von Waren sowie, falls der Konsumverein Spareinlagen übernimmt, auch die Übernahme solcher statutenmäßig auf die Mitglieder beschränkt ist.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12019862","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§. 3.**
+(1) Zur Gründung der Genossenschaft ist erforderlich:
+- 1. die Annahme einer Genossenschaftsfirma;
+- 2. die schriftliche Abfassung des Genossenschaftsvertrages (Statuts);
+- 3. die Eintragung dieses Vertrages in das Firmenbuch.
+(2) Der Beitritt der einzelnen Genossenschafter geschieht durch schriftliche Erklärung.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12019863","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -51,6 +73,52 @@ Der Genossenschaftsvertrag muß enthalten:
 § 5a. Der Aufnahme in den Genossenschaftsvertrag bedarf es, wenn die Genossenschaft zulassen will
 - 1. die Ausdehnung des Zweckgeschäfts auf Nichtmitglieder, wobei die sich aus dem § 1 Abs. 1 ergebende Beschränkung ausdrücklich aufzunehmen ist, oder
 - 2. die Beteiligung an juristischen Personen des Handels-, des Genossenschafts- oder des Vereinsrechts oder an Personengesellschaften des Handelsrechts.
+
+## § 5b
+<!-- {"label":"§ 5b","id":"NOR12019959","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 5b. Sofern bei Anmeldung der Genossenschaft ein Aufsichtsrat bestellt ist, ist der Anmeldung ein Verzeichnis seiner Mitglieder mit Angabe ihres Namens und Geburtsdatums beizuschließen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12019866","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§. 6.**
+(1) Der in das Firmenbuch eingetragene (registrirte) Genossenschaftsvertrag muß im Auszuge veröffentlicht werden.
+(2) Der Auszug muß enthalten:
+- 1. das Datum des Genossenschaftsvertrages;
+- 2. die Firma, den Sitz und die für Zustellungen maßgebliche Geschäftsanschrift der Genossenschaft;
+- 3. die Zeitdauer der Genossenschaft, im Falle dieselbe auf eine bestimmte Zeit beschränkt sein soll;
+- 4. Namen und Geburtsdaten der Mitglieder des Vorstandes, falls ein solcher schon in dem Genossenschaftsvertrag bestellt ist;
+- 5. die Art und Weise, in welcher die von der Genossenschaft ausgehenden Bekanntmachungen erfolgen;
+- 6. Die Angabe, ob die Haftung der Genossenschafter für die Verbindlichkeiten der Genossenschaft unbeschränkt, beschränkt oder auf den Geschäftsanteil eingeschränkt (§ 2, Absatz 3) ist, und im Falle der beschränkten Haftung, wenn die Haftung über das im § 76 bestimmte Maß ausgedehnt wird, die Angabe des Umfanges dieser Haftung.
+(3) Ist in dem Genossenschaftsvertrage eine Form bestimmt, in welcher der Vorstand seine Willenserklärungen kund gibt und für die Genossenschaft zeichnet, so ist auch diese Bestimmung zu veröffentlichen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12019867","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 7. (1) Bei allen Anmeldungen zur Eintragung in das Firmenbuch kann die gerichtliche oder notarielle Beglaubigung entfallen, wenn die Anmeldung oder die Vollmacht mit der firmenmäßigen Zeichnung der Genossenschaft versehen ist und die Unterschrift der Zeichnenden bei den Akten des Gerichtes (§ 120 JN) bereits in beglaubigter Form erliegen.
+(2) Zum Nachweis eines Beschlusses der Generalversammlung, des Vorstandes, des Aufsichtsrats oder eines anderen Organs der Genossenschaft genügt sofern der Genossenschaftsvertrag nichts anderes bestimmt die Vorlage einer von der Genossenschaft unter ihrer firmenmäßigen Zeichnung als richtig bestätigten Protokollabschrift, wenn die Unterschriften der Zeichnenden bei den Akten des Gerichtes (§ 120 JN) bereits in beglaubigter Form erliegen.
+(3) Von der Echtheit der Zeichnung hat sich das Gericht, wenn eine gerichtliche oder notarielle Beglaubigung der Unterschriften nicht vorliegt, durch Vergleich der Zeichnung mit den in den Akten erliegenden beglaubigten Unterschriften zu überzeugen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12019868","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§. 8.**
+Vor erfolgter Eintragung in das Firmenbuch besteht die Genossenschaft als solche nicht. Wenn vor erfolgter Eintragung im Namen der Genossenschaft gehandelt wird, so haften die Handelnden persönlich und solidarisch.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12019869","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§. 9.**
+(1) Jede Abänderung des Genossenschaftsvertrages muß schriftlich erfolgen und dem Handelsgerichte unter Beilegung einer Abschrift des Genossenschaftsbeschlusses angemeldet werden.
+(2) Mit dem Abänderungsbeschlusse wird in gleicher Weise wie mit dem ursprünglichen Vertrage verfahren. Eine Veröffentlichung desselben findet nur insoweit statt, als sich dadurch die in den früheren Bekanntmachungen enthaltenen Bestimmungen ändern.
+(3) Der Beschluß hat keine rechtliche Wirkung, bevor derselbe bei dem Handelsgerichte, in dessen Bezirk die Genossenschaft ihren Sitz hat, in das Firmenbuch eingetragen ist.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12019870","since":"1991-01-01"} -->
+
+§. 10.
+(Anm.: Aufgehoben durch BGBl. Nr. 10/1991, Art. V Z 5.)
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12019871","since":"1873-07-01"} -->
@@ -86,6 +154,12 @@ Von dem Vorstande, dem Aufsichtsrathe und der Generalversammlung.
 §. 15.
 (1) Jede Genossenschaft muß einen aus der Zahl der Genossenschafter zu wählenden Vorstand haben. Sie wird durch denselben gerichtlich und außergerichtlich vertreten.
 (2) Der Vorstand kann aus einem oder mehreren Mitgliedern bestehen, diese können besoldet oder unbesoldet sein. Ihre Bestellung ist zu jeder Zeit widerruflich, unbeschadet der Entschädigungsansprüche aus bestehenden Verträgen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12019876","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 16. (1) Name und Geburtsdatum der Mitglieder des Vorstandes, ihre Stellvertreter und deren Vertretungsbefugnis sind unverzüglich zur Eintragung in das Firmenbuch anzumelden. Der Anmeldung ist ihre Legitimation beizufügen. Sie haben ihre Namensunterschrift zur Aufbewahrung bei Gericht (§ 120 JN) zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
+(2) Eine vorläufige Entbindung durch den Aufsichtsrat (§ 24 Abs. 4) gilt als Änderung der Vertretungsbefugnis.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12019877","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -133,6 +207,28 @@ Zur Behändigung von Vorladungen und anderen Zustellungen an die Genossenschaft 
 
 **§. 23.**
 Mitglieder des Vorstandes, welche in dieser ihrer Eigenschaft außer den Gränzen ihres Auftrages oder den Vorschriften dieses Gesetzes oder des Genossenschaftsvertrages entgegen handeln, haften persönlich und solidarisch für den dadurch entstandenen Schaden.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12019884","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 24. (1) Die Genossenschaft hat einen Aufsichtsrat zu bestellen, wenn sie dauernd mindestens vierzig Arbeitnehmer beschäftigt. Dieser hat aus drei Mitgliedern zu bestehen, sofern nicht der Genossenschaftsvertrag eine höhere Anzahl festsetzt. Die Aufsichtsratsmitglieder sind von den Genossenschaftern aus ihrer Mitte, mit Ausschluß der Vorstandsmitglieder, zu wählen. Die Bestellung zum Aufsichtsratsmitglied kann jederzeit widerrufen werden.
+(2) Der Vorstand hat nach Maßgabe der folgenden Bestimmungen jeweils zum 1. Jänner festzustellen, ob die Genossenschaft dauernd mindestens vierzig Arbeitnehmer beschäftigt. Stellt er dies fest, so hat er es dem Firmenbuchgericht im Monat Jänner, in dem der vorgenannte Stichtag liegt, mitzuteilen; die nächste Feststellung der Arbeitnehmeranzahl ist jeweils drei Jahre nach dem im ersten Satz genannten Stichtag zum 1. Jänner durchzuführen. Eine Änderung der Arbeitnehmeranzahl innerhalb der jeweiligen drei Jahre ist auf die Notwendigkeit des Vorhandenseins eines Aufsichtsrats ohne Einfluß. Wird bei einer der Feststellungen ermittelt, daß die Arbeitnehmerzahl vierzig nicht erreicht, so ist die nächste Feststellung jeweils zum 1. Jänner der folgenden Jahre bis zur Feststellung des Erreichens der Zahl vierzig zu wiederholen.
+(3) In anderen Fällen als in dem im Abs. 1 erster Satz genannten Fall kann die Bestellung eines Aufsichtsrats im Genossenschaftsvertrag festgesetzt werden. Für diesen Aufsichtsrat gilt der Abs. 1 dritter und vierter Satz entsprechend.
+(4) Der Aufsichtsrat hat die Geschäftsführung der Genossenschaft in allen Zweigen der Verwaltung zu überwachen, er kann sich vom Gang der Angelegenheiten der Genossenschaft unterrichten, deren Bücher und Schriften jederzeit einsehen und den Bestand der Genossenschaftskasse prüfen. Prokura darf nur mit seiner Zustimmung erteilt werden. Er kann, sobald es ihm nothwendig erscheint, Vorstandsmitglieder und Beamte vorläufig, und zwar bis zur Entscheidung der demnächst zu berufenden Generalversammlung, von ihren Befugnissen entbinden und wegen einstweiliger Fortführung der Geschäfte die nöthigen Anstalten treffen.
+(5) Er hat die Rechnungen über die einzelnen Geschäftsperioden, insbesondere die Jahresrechnungen, die Bilanzen und die Vorschläge zur Gewinnvertheilung zu prüfen und darüber alljährlich der Generalversammlung Bericht zu erstatten.
+(6) Er hat eine Generalversammlung zu berufen, wenn dieß im Interesse der Genossenschaft erforderlich ist.
+(7) Die Mitglieder des Aufsichtsrathes haften für den Schaden, welchen sie durch die Nichterfüllung ihrer Obliegenheiten verursachen.
+
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR12019885","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 24a. (1) Ist im Fall des § 24 Abs. 1 erster Satz ein Aufsichtsrat nicht bestellt oder umfaßt er nicht wenigstens drei Mitglieder, so hat das Firmenbuchgericht von Amts wegen zur Bestellung oder Ergänzung des Aufsichtsrats eine dreimonatige Frist zu bestimmen und, wenn die Frist fruchtlos verstrichen ist, für die Zeit bis zur Vornahme der Wahl die erforderlichen Mitglieder des Aufsichtsrats aus der Mitte der Genossenschafter selbst zu ernennen.
+(2) Ist im Fall des § 24 Abs. 1 erster Satz im Genossenschaftsvertrag eine höhere Anzahl als drei Aufsichtsratsmitglieder festgesetzt, so hat das Firmenbuchgericht die im Abs. 1 vorgesehenen Verfügungen zur Ergänzung bezüglich der die Zahl 3 übersteigenden Aufsichtsratsmitglieder nur auf Antrag eines Genossenschafters zu treffen.
+
+## § 24b
+<!-- {"label":"§ 24b","id":"NOR12019960","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 24b. Der Vorstand hat jede Neubestellung und Abberufung von Aufsichtsratsmitgliedern unverzüglich nach § 5 Z 11 zu veröffentlichen und die Veröffentlichung zur Eintragung in das Firmenbuch anzumelden. Die Veröffentlichung muß die Angaben nach § 5b enthalten.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12019886","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -198,6 +294,12 @@ Zur Beschlußfähigkeit der Generalversammlung ist, insoferne der Genossenschaft
 (3) Generalversammlungsbeschlüsse auf Umwandlung der Haftungsart (§ 2) oder Herabsetzung der Haftung oder der Geschäftsanteile können nur mit einer Mehrheit von wenigstens zwei Dritteln der abgegebenen Stimmen gefaßt werden; zur Beschlußfassung ist bei dem erstmaligen Zusammentritte der Generalversammlung (§ 31) erforderlich, daß wenigstens ein Drittel der Mitglieder anwesend oder vertreten ist. Der Genossenschaftsvertrag kann weitergehende Erfordernisse aufstellen.
 (4) Beschlüsse auf eine Erhöhung der Haftung oder der Geschäftsanteile haben gegen Mitglieder, die bei der Generalversammlung weder anwesend noch vertreten waren oder die gegen den Beschluß gestimmt und noch vor Schluß der Generalversammlung dagegen Widerspruch zu Protokoll erklärt haben, keine rechtliche Wirkung, wenn sie spätestens am vierzehnten Tage nach der Eintragung des Beschlusses in das Protokollbuch die Mitgliedschaft kündigen und gemäß dieser Kündigung ausscheiden.
 
+## § 33a
+<!-- {"label":"§ 33a","id":"NOR12019895","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 33a. (1) Die Herabsetzung der Haftung oder der Geschäftsanteile ist nur innerhalb der gesetzlichen Grenzen (§ 2, Absatz 3, und § 76) und nur nach Durchführung eines Aufgebotsverfahrens zulässig. Der Generalversammlungsbeschluß ist vom Vorstande zur Anmerkung im Firmenbuch beim Handelsgericht anzumelden und von diesem mit dem Beifügen bekanntzumachen, daß die Genossenschaft allen Gläubigern für Forderungen, die am Tage der Veröffentlichung dieser Bekanntmachung bestehen, auf Verlangen Befriedigung oder Sicherstellung zu leisten bereit ist und daß Gläubiger, die sich nicht binnen drei Monaten nach dem bezeichneten Tage bei der Genossenschaft melden, als zustimmend erachtet würden. Bekannten Gläubigern hat die Genossenschaft diese Mitteilung unmittelbar zu machen.
+(2) Die Statutenänderung ist nach Ablauf der Anmeldungsfrist von sämtlichen Vorstandsmitgliedern zur Eintragung im Firmenbuch anzumelden. Mit der Anmeldung ist der Nachweis, daß die Gläubiger, die sich gemeldet haben, befriedigt oder sichergestellt sind, und die Erklärung beizubringen, daß sämtlichen bekannten Gläubigern die Mitteilung nach Absatz 1 gemacht worden ist und daß andere Gläubiger sich innerhalb der Frist nicht gemeldet haben. Ist der Nachweis oder die Erklärung falsch, so haften die Vorstandsmitglieder, denen dabei eine Außerachtlassung ihrer Obliegenheiten zur Last fällt, den Gläubigern, bezüglich deren eine falsche Angabe gemacht wurde, für den verursachten Schaden zur ungeteilten Hand.
+
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12019896","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -238,6 +340,19 @@ Die Genossenschaft wird aufgelöst:
 (1) Das Auflösungserkenntniß steht der politischen Landesstelle zu, in deren Gebiet die Genossenschaft ihren Sitz hat, und wenn sich die Wirksamkeit der Genossenschaft durch Zweigniederlassungen auf mehrere Länder erstreckt, jener politischen Landesstelle, in deren Gebiet sich das Hauptgeschäft befindet. Gegen das Auflösungserkenntniß kann binnen vier Wochen der Recurs an das Ministerium des Inneren ergriffen werden.
 (2) Die Befugnis der politischen Landesstelle, die Auflösung einer Genossenschaft auf Grund eines strafgerichtlichen Erkenntnisses (§. 37) zu verfügen, erlischt mit Ablauf von drei Monaten, nachdem dieses Erkenntnis in Rechtskraft erwachsen ist.
 
+## § 39
+<!-- {"label":"§ 39","id":"NOR12019901","since":"1991-01-01"} -->
+
+§. 39.
+Die von der Verwaltungsbehörde rechtskräftig verfügte Auflösung ist von Amtswegen dem Handelsgerichte zur Eintragung in das Firmenbuch und Bekanntmachung mitzutheilen.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12019902","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§. 40.**
+(1) Die Auflösung der Genossenschaft muß, wenn sie nicht eine Folge des eröffneten Concurses oder nicht von der Verwaltungsbehörde verfügt ist, durch den Vorstand zur Eintragung in das Firmenbuch angemeldet und durch die für die Bekanntmachung solcher Eintragungen bestimmten Blätter verlautbart werden.
+(2) Durch diese Bekanntmachung müssen die Gläubiger zugleich aufgefordert werden, sich bei der Genossenschaft zu melden.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12019903","since":"1873-07-01"} -->
 
@@ -245,6 +360,18 @@ Die Genossenschaft wird aufgelöst:
 **Von der Liquidation der Genossenschaft.**
 **§. 41.**
 Nach Auflösung der Genossenschaft außer dem Falle des Concurses erfolgt die Liquidation durch den Vorstand, wenn nicht dieselbe durch den Genossenschaftsvertrag oder einen Beschluß der Genossenschaft an andere Personen übertragen wird. Die Bestellung der Liquidatoren ist jederzeit widerruflich.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12019904","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 42. Die Bestellung und Änderung in den Personen der Liquidatoren und deren Vertretungsbefugnis sind vom Vorstand unverzüglich zur Eintragung in das Firmenbuch anzumelden. Die Liquidatoren haben ihre Namensunterschrift zur Aufbewahrung bei Gericht (§ 120 JN) zu zeichnen oder die Zeichnung in beglaubigter Form einzureichen.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12019905","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§. 43.**
+(1) (Anm.: Aufgehoben durch BGBl. Nr. 10/1991, Art. V Z 9.)
+(2) Sind mehrere Liquidatoren vorhanden, so können sie die zur Liquidation gehörenden Handlungen mit rechtlicher Wirkung nur in Gemeinschaft vornehmen, sofern nicht ausdrücklich bestimmt ist, daß sie einzeln handeln können.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12019906","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -316,6 +443,14 @@ Die bei Auflösung der Genossenschaft vorhandenen und die während der Liquidati
 (1) Jeder Genossenschafter hat das Recht, aus der Genossenschaft auszutreten, auch wenn der Genossenschaftsvertrag auf bestimmte Zeit geschlossen ist.
 (2) Ist über die Kündigungsfrist und den Zeitpunct des Austrittes im Genossenschaftsvertrage nichts festgesetzt, so findet der Austritt nur mit dem Schlusse des Geschäftsjahres nach vorheriger mindestens vierwöchentlicher Kündigung statt. Ferner erlischt die Mitgliedschaft durch den Tod, sofern der Genossenschaftsvertrag keine entgegengesetzten Bestimmungen enthält.
 
+## § 55
+<!-- {"label":"§ 55","id":"NOR12019917","since":"1991-01-01"} -->
+
+**§. 55.**
+(1) Die Forderungen an einen Genossenschafter aus seiner Deckungspflicht verjähren in drei Jahren. Diese Frist beginnt im Fall der Auflösung der Genossenschaft mit der Eintragung der Auflösung in das Firmenbuch, im Fall des vorherigen Ausscheidens des Genossenschafters mit der Eintragung seines Ausscheidens in das bei der Genossenschaft zu führende Register der Mitglieder (§ 14). Wird die Forderung eines Gläubigers, zu deren Befriedigung die Deckungspflicht eines Genossenschafters in Anspruch genommen wird, erst nach diesen Zeitpunkten fällig, so beginnt die Verjährung mit dem Eintritt der Fälligkeit oder dem frühesten Zeitpunkt, zu dem der Gläubiger seine Forderung fälligstellen kann.
+(2) Die Deckungspflicht vor der Auflösung der Genossenschaft ausgeschiedener Genossenschafter erstreckt sich auf alle Verbindlichkeiten der Genossenschaft, die vor dem Zeitpunkt entstanden sind, in dem ihr Ausscheiden in das Register der Mitglieder eingetragen worden ist.
+(3) Wenn der Genossenschaftsvertrag nichts Anderes bestimmt, haben sie an den Reservefond und an das sonst vorhandene Vermögen der Genossenschaft keinen Anspruch, sie sind nur berechtigt zu verlangen, daß ihnen ihr Geschäftsantheil, wie er sich nach dem Rechnungsabschlusse für das Jahr, in welchem der Genossenschafter ausgeschieden ist, darstellt, einen Monat nach Feststellung dieses Rechnungsabschlusses ausgezahlt werde, insoferne nicht bis dahin die Auflösung der Genossenschaft beschlossen oder verfügt ist.
+
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12019918","since":"1873-07-01"} -->
 
@@ -367,6 +502,12 @@ Jedes Mitglied einer mit beschränkter Haftung errichteten Genossenschaft haftet
 (2) Ebenso wird die Kündigung eines oder mehrerer Geschäftsantheile, ohne gleichzeitigen Austritt eines Genossenschafters, welcher mit anderen Geschäftsantheilen in der Genossenschaft verbleibt, nicht vor Ablauf des Geschäftsjahres wirksam und muß mindestens vier Wochen vorher erfolgen.
 (3) Jede Kündigung ist sogleich in das nach §. 14 zu führende Register der Mitglieder einzutragen.
 
+## § 78
+<!-- {"label":"§ 78","id":"NOR12019940","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 78. (1) Die Forderungen an einen Genossenschafter aus seiner Deckungspflicht verjähren in drei Jahren. Diese Frist beginnt im Fall der Auflösung der Genossenschaft mit der Eintragung der Auflösung in das Firmenbuch, im Fall des vorherigen Ausscheidens des Genossenschafters mit der Eintragung seines Ausscheidens in das bei der Genossenschaft zu führende Register der Mitglieder (§ 14). Wird die Forderung eines Gläubigers, zu deren Befriedigung die Deckungspflicht eines Genossenschafters in Anspruch genommen wird, erst nach diesen Zeitpunkten fällig, so beginnt die Verjährung mit dem Eintritt der Fälligkeit oder dem frühesten Zeitpunkt, zu dem der Gläubiger seine Forderung fälligstellen kann.
+(2) Die Deckungspflicht vor der Auflösung der Genossenschaft ausgeschiedener Genossenschafter erstreckt sich auf alle Verbindlichkeiten der Genossenschaft, die vor dem Zeitpunkt entstanden sind, in dem ihr Ausscheiden in das Register der Mitglieder eingetragen worden ist.
+
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12019941","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -413,6 +554,15 @@ Mitglieder des Vorstandes und Liquidatoren, welche den Vorschriften der §§. 79
 **Besondere Bestimmungen für Genossenschaften mit Geschäftsanteilshaftung**
 § 86a. Auf die Genossenschaften mit Geschäftsanteilshaftung finden die Bestimmungen über Genossenschaften mit beschränkter Haftung mit den Änderungen sinngemäß Anwendung, die sich aus der Beschränkung der Haftung auf den Geschäftsanteil ergeben.
 
+## § 87
+<!-- {"label":"§ 87","id":"NOR12019950","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+IV. Hauptstück.
+Strafbestimmungen.
+§. 87.
+(1) (Aufgehoben durch BGBl. Nr. 10/1991, Art. V Z 10.)
+(2) Die Nichtbefolgung der in den §§. 14, 22 (3. Absatz), 34 (2. Absatz), 35 (1. Absatz). 49, 61-69, 71 und 77 (3. Absatz) dieses Gesetzes enthaltenen Vorschriften, sowie Unrichtigkeiten in den durch dieses Gesetz angeordneten Nachweisungen und Mittheilungen sind von dem Handelsgerichte an den Mitgliedern des Vorstandes und Aufsichtsrathes, beziehungsweise den Liquidatoren mit Ordnungsstrafen bis zu 50.000 S zu ahnden. Auch diese Ordnungsstrafen gleichwie die im §. 29 und im §. 35 (2. Absatz) erwähnten Geldstrafen fließen in den Armenfond des Ortes, an welchem die Genossenschaft ihren Sitz hat und können nicht in Arreststrafen umgeändert werden.
+
 ## § 88
 <!-- {"label":"§ 88","id":"NOR12019951","since":"1975-01-01"} -->
 
@@ -431,6 +581,13 @@ Mitglieder des Vorstandes und des Aufsichtsrathes, ferner Liquidatoren und sonst
 **Schlußbestimmungen.**
 **§. 90.**
 Auf die in Gemäßheit dieses Gesetzes errichteten Erwerbs- und Wirthschaftsgenossenschaften findet das Vereinsgesetz vom 26. November 1852 (R. G. Bl. Nr. 253) keine Anwendung.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR12019954","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**§. 91.**
+(1) Auch die vor Beginn der Wirksamkeit dieses Gesetzes errichteten Vereine, welche die im §. 1 bezeichneten Zwecke verfolgen, sind, wenn ihre Statuten dem gegenwärtigen Gesetze entsprechen, oder mit demselben auf statutenmäßigem Wege in Uebereinstimmung gesetzt worden sind, auf ihr Ansuchen in das Firmenbuch einzutragen und sohin als Genossenschaften nach diesem Gesetze zu behandeln.
+(2) Aenderungen der Statuten von solchen Vereinen sind nur zu dem Zwecke zulässig, um dieselben mit dem gegenwärtigen Gesetze in Uebereinstimmung zu setzen, und bedürfen keiner staatlichen Genehmigung.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12019955","since":"1873-07-01"} -->
@@ -477,6 +634,29 @@ Durch dieses Bundesgesetz werden für Genossenschaften geltende Bestimmungen in 
 
 **(Anm.: aus BGBl. Nr. 81/1974, zu den §§ 55, 78 und 79, RGBl. Nr. 70/1873)**
 § 3. Der Art. I Z 9 bis 11 gilt nicht für Genossenschaften, die vor dem Inkrafttreten dieses Bundesgesetzes aufgelöst worden, und für Genossenschafter, die vor diesem Zeitpunkt ausgeschieden sind. Auf sie sind die diesbezüglichen bisherigen Bestimmungen anzuwenden.
+
+## Art. 23
+<!-- {"label":"Art. 23","id":"NOR12160142","since":"1991-01-01"} -->
+
+**Artikel XXIII**
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 10/1991, zu den §§ 5b, 6 und 24b, RGBl. Nr. 70/1873)**
+(1) Das Gericht hat den Beginn der Umstellung des Firmenbuchs auf ADV und den nach § 28 FBG angeordneten Umfang der Umstellung mit Edikt kundzumachen.
+(2) Ab diesem Zeitpunkt werden Neueintragungen nach §§ 3 ff. FBG ausschließlich in der Datenbank des Firmenbuchs (§ 29 FBG) vorgenommen, Folgeeintragungen nur dann, wenn der Rechtsträger nach § 2 FBG bereits zur Gänze in der Datenbank des Firmenbuchs eingetragen ist.
+(3) Das Edikt ist vor Beginn der Umstellung im „Amtsblatt zur Wiener Zeitung“ zu verlautbaren.
+(4) Aus dem noch nicht auf ADV umgestellten Firmenbuch, den bisher bei den Gerichten geführten Handels- und Genossenschaftsregistern sowie den hiezu geführten Akten sind die aufrechten samt den nach §§ 3 ff. FBG zusätzlich vorzunehmenden Eintragungen letztere nach Maßgabe der in den Akten vorhandenen Unterlagen in die Datenbank des Firmenbuchs zu übertragen (Datenersterfassung). Bereits gelöschte Eintragungen dürfen in die Datenbank des Firmenbuchs übertragen werden; der Umfang dieser Übertragung ist nach § 28 FBG zu bestimmen.
+(5) Sind die aufrechten Eintragungen eines Rechtsträgers nach § 2 FBG zur Gänze in die Datenbank des Firmenbuchs übertragen, so sind die Blätter im noch nicht auf ADV umgestellten Firmenbuch bzw. in den bisher bei den Gerichten geführten Handels- und Genossenschaftsregistern durch einen entsprechenden Vermerk abzuschließen. Die Einsicht in diese Register ist weiterhin jedermann gestattet.
+(6) Ab dem Zeitpunkt der vollständigen Übertragung eines Rechtsträgers (Abs. 5) sind Firmenbuchauszüge nur noch nach § 33 FBG auszufertigen.
+(7) Mit diesem Zeitpunkt ist weiters ein solcher Auszug (einschließlich der übertragenen gelöschten Eintragungen) dem Rechtsträger (§ 2 FBG) mit dem Beifügen zuzustellen, daß er binnen vier Wochen die Berichtigung von Erfassungsfehlern begehren kann. Die Berichtigung umfaßt auch die Aufnahme fehlender Eintragungen.
+(8) Ein solcher Auszug (Abs. 7) ist auch der zuständigen gesetzlichen Interessenvertretung und der zuständigen Gewerbebehörde zuzustellen, die sodann für den betreffenden Rechtsträger die Mitteilung nach § 13 Abs. 2 FBG zu machen hat.
+(9) Die Tatsache, daß die Berichtigungsfrist noch nicht abgelaufen ist, ist in der Datenbank des Firmenbuchs zu vermerken.
+(10) Das Bezirksgericht hat die Tatsache, daß die technischen Möglichkeiten nach § 33 Abs. 3 FBG gegeben sind, mit Edikt bekanntzumachen.
+(11) Die §§ 3 bis 11, 13 Abs. 2 und 29 bis 37 FBG, die §§ 9, 13, 13a des HGB in der Fassung des Art. II dieses Bundesgesetzes, die §§ 29 Abs. 2 Z 3, 33 Abs. 1 Z 3, 91, 233 Abs. 7, 240 Abs. 1 zweiter Satz, 249 des AktG in der Fassung des Art. III dieses Bundesgesetzes, die §§ 9 Abs. 2 Z 2, 3 und 4, 12 und 30f GmbHG in der Fassung des Art. IV dieses Bundesgesetzes, die §§ 5b, 6, 24b des Gesetzes über Erwerbs- und Wirtschaftsgenossenschaften in der Fassung des Art. V dieses Bundesgesetzes, Art. 6 Nr. 7 Abs. 2 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich in der Fassung des Art. VII dieses Bundesgesetzes, § 38 des VAG in der Fassung des Art. X dieses Bundesgesetzes, § 120 Abs. 2 und 3 der Jurisdiktionsnorm in der Fassung des Art. XII dieses Bundesgesetzes, § 55 des Gerichtsorganisationsgesetzes in der Fassung des Art. XIII dieses Bundesgesetzes sowie Art. XXII Abs. 3 dritter Satz sind auf einen Rechtsträger ab dem Zeitpunkt seiner vollständigen Übertragung (Abs. 5) anzuwenden.
+(12) § 14 HGB in der Fassung des Art. II Z 5 dieses Bundesgesetzes tritt mit 1. Jänner 1993 in Kraft, kann jedoch schon vor diesem Zeitpunkt vom Rechtsträger angewendet werden.
+(13) Die Liste nach § 26 Abs. 3 GmbHG ist letztmalig im Jänner 1991 vorzulegen.
+(14) Art. XX ist nur auf Amtshandlungen anzuwenden, bezüglich deren der Anspruch auf die Gebühr nach dem 1. Jänner 1991 begründet wird.
+(15) Eintragungen über Einzelkaufleute, Personengesellschaften des Handelsrechts und eingetragene Erwerbsgesellschaften, die in der Datenbank des Firmenbuchs vorgenommen wurden, gelten als bekanntgemacht und müssen nicht veröffentlicht werden.
+(16) Der Bundesminister für Justiz hat nach Anhörung der Österreichischen Notariatskammer unter Bedachtnahme auf den Fortschritt der Umstellung des Firmenbuchs auf automationsunterstützte Datenverarbeitung und die technischen Möglichkeiten für die einzelnen Amtsstellen von Amts wegen mit Bescheid den Zeitpunkt festzusetzen, bis zu dem die technischen Voraussetzungen für die Firmenbuchabfrage in der Amtsstelle geschaffen werden müssen.
 
 ## Art. 35
 <!-- {"label":"Art. 35","id":"NOR12160140","since":"1976-04-01"} -->
