@@ -44,12 +44,12 @@ language_status: "official"
 (4) Der mündliche Teil umfaßt schwerpunktmäßig die im Abs. 1 Z 1, 4 und 6 genannten Themenbereiche. Dem Kandidaten sind Verständnisfragen zu stellen, wobei mindestens ein Fallbeispiel zu erörtern ist. Er darf außer in begründeten Ausnahmefällen nicht kürzer als 20 Minuten und nicht länger als 40 Minuten dauern.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12081236","since":"1993-07-10"} -->
+<!-- {"label":"§ 4","id":"NOR40025193","since":"2002-01-01","amended_by":"BGBl. II Nr. 490/2001"} -->
 
-Prüfungsgebühr
+**Prüfungsgebühr**
 § 4. (1) Der Prüfungswerber hat als Kostenbeitrag zur Durchführung der Prüfung
 - 1. in vollem Umfang eine Prüfungsgebühr von 12 Prozent,
-- 2. im Fall einer auf einen Gegenstand eingeschränkten Wiederholungsprüfung eine Prüfungsgebühr von 8 Prozent des Gehaltes eines Bundesbeamten der Dienstklasse V, Gehaltsstufe 2 einschließlich einer allfälligen Teuerungszulage, aufgerundet auf einen durch fünfzig teilbaren Betrag, zu entrichten.
+- 2. im Fall einer auf einen Gegenstand eingeschränkten Wiederholungsprüfung eine Prüfungsgebühr von 8 Prozent des Gehaltes eines Bundesbeamten der Dienstklasse V, Gehaltsstufe 2 einschließlich einer allfälligen Teuerungszulage, aufgerundet auf einen vollen Eurobetrag, zu entrichten.
 (2) Wenn der Prüfungswerber die Prüfungsgebühr selbst zu tragen hat und nachweist, daß die Entrichtung der Prüfungsgebühr in der sich aus dem Abs. 1 ergebenden Höhe wegen seiner Einkommensverhältnisse oder Sorgepflichten eine erhebliche wirtschaftliche Härte darstellt, ist die Prüfungsgebühr entsprechend den Einkommensverhältnissen und Sorgepflichten des Prüfungswerbers bis auf zwei Fünftel der sich aus dem Abs. 1 ergebenden jeweiligen Prüfungsgebühr zu ermäßigen.
 (3) Den Mitgliedern der Prüfungskommissionen gebührt eine angemessene, ihrer Prüfungstätigkeit entsprechende Entschädigung, die die Prüfungsstelle aus neun Zehnteln der Einnahmen von Prüfungsgebühren zu bezahlen hat. Das verbleibende Zehntel ist zur Abdeckung des durch die Abhaltung der Prüfungen entstandenen sonstigen besonderen Verwaltungsaufwandes zu verwenden.
 (4) Die Prüfungsgebühr ist dem Prüfungswerber von der Prüfungsstelle zur Gänze zurückzuerstatten, wenn der Prüfungswerber
