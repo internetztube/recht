@@ -159,6 +159,19 @@ außer Ansatz. Wird nachgewiesen, in welchem Ausmaß Einkünfte vor Beginn oder 
 **Datenübermittlung**
 § 17. Die Krankenversicherungsträger haben den Abgabenbehörden die Daten, die für die Finanzämter zur Wahrnehmung der ihnen durch dieses Gesetz übertragenen Aufgaben eine wesentliche Voraussetzung bilden, im Wege automationsunterstützter Datenübermittlung mitzuteilen. Dies sind insbesondere Name, Sozialversicherungsnummer, Geschlecht und Adresse der bezugsberechtigten Person, Name und Sozialversicherungsnummer des Kindes, für welches Kinderbetreuungsgeld bezogen wird, Anspruchsvoraussetzung gemäß § 9, die Höhe des Auszahlungsbetrages, die Länge des Bezugszeitraumes dieser Leistung sowie Name, Geschlecht und Sozialversicherungsnummer des zweiten Elternteils bei Abgabepflicht gemäß § 18 Abs. 1 Z 1 und 2.
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR40021469","since":"2002-01-01"} -->
+
+**Abschnitt 4**
+**Rückzahlung ausbezahlter Zuschüsse zum Kinderbetreuungsgeld**
+**Abgabepflichtige**
+§ 18. (1) Eine Rückzahlung ausbezahlter Zuschüsse zum Kinderbetreuungsgeld haben zu leisten:
+- 1. Der Elternteil des Kindes, wenn an den anderen Elternteil ein Zuschuss gemäß § 9 Abs. 1 Z 1 ausbezahlt wurde.
+- 2. Die Eltern des Kindes, wenn an einen der beiden Elternteile ein Zuschuss gemäß § 9 Abs. 1 Z 2, 3 oder 4 ausbezahlt wurde.
+- 3. Der Elternteil des Kindes, der sich gemäß § 11 Abs. 3 zur Rückzahlung des Zuschusses verpflichtet hat.
+(2) Leben die Eltern in den Fällen des Abs. 1 Z 2 im Zeitpunkt der Entstehung des Abgabenanspruchs (§ 21) dauernd getrennt, so ist die Rückzahlung bei den Elternteilen insoweit zu erheben, als dies bei dem jeweiligen Elternteil billig ist. Dabei ist insbesondere auf die jeweiligen Einkommensverhältnisse der Elternteile sowie auf die Tragung der mit der Haushaltszugehörigkeit des Kindes verbundenen Lasten Bedacht zu nehmen.
+(3) Die Rückzahlung ist eine Abgabe im Sinne des § 1 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40104819","since":"2002-01-01","amended_by":"BGBl. I Nr. 76/2007"} -->
 
@@ -180,6 +193,29 @@ des Einkommens.
 (2) Als Einkommen für Zwecke der Rückzahlung ausbezahlter Zuschüsse zum Kinderbetreuungsgeld gilt das Einkommen gemäß § 2 Abs. 2 EStG 1988 zuzüglich steuerfreier Einkünfte im Sinne des § 3 Abs. 1 Z 5 lit. a bis d EStG 1988 und Beträge nach den §§ 10 und 12 EStG 1988, soweit sie bei der Ermittlung des Einkommens abgezogen wurden. Werden Gewinne nicht nach Führung ordnungsgemäßer Bücher und Aufzeichnungen, sondern nach Durchschnittssätzen (§ 17 EStG 1988) ermittelt, sind diese Einkünfte zu erhöhen. Die Erhöhung beträgt
 - 1. bei Einkünften aus Land- und Forstwirtschaft 40 vH des Einheitswertes des land- und forstwirtschaftlichen Vermögens,
 - 2. bei Einkünften aus Gewerbebetrieben 10 vH dieser Einkünfte.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40051328","since":"2002-01-01"} -->
+
+§ 20. Die Abgabe ist im Ausmaß des Zuschusses, der für den jeweiligen Anspruchsfall ausbezahlt wurde, zu erheben.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40104733","since":"2002-01-01"} -->
+
+**Entstehung des Abgabenanspruchs**
+§ 21. Der Abgabenanspruch entsteht mit Ablauf des Kalenderjahres, in dem die Einkommensgrenze gemäß § 19 erreicht wird, frühestens mit Ablauf des Kalenderjahres der Geburt des Kindes, letztmals mit Ablauf des auf die Geburt des Kindes folgenden 7. Kalenderjahres.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40021473","since":"2002-01-01"} -->
+
+**Zuständigkeit zur Erhebung**
+§ 22. Die Erhebung der Abgabe obliegt in den Fällen des § 18 Abs. 1 Z 1 und 3 dem für die Erhebung der Abgaben vom Einkommen zuständigen Finanzamt des Elternteiles, in den Fällen des § 18 Abs. 1 Z 2 dem für die Erhebung der Abgaben vom Einkommen des Vaters des Kindes, nach dem Tod des Vaters dem für die Erhebung der Abgaben vom Einkommen der Mutter des Kindes zuständigen Finanzamt.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40021474","since":"2002-01-01"} -->
+
+**Erklärungspflicht**
+§ 23. Jeder Abgabepflichtige (§ 18) ist verpflichtet, eine Abgabenerklärung über sein im Kalenderjahr erzieltes Einkommen im Sinne des § 19 Abs. 2 bis zum Ende des Monates März des Folgejahres einzureichen. § 134 Abs. 1 zweiter Satz BAO ist anzuwenden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40021722","since":"2002-01-01"} -->
@@ -348,6 +384,12 @@ Der Bundesminister für soziale Sicherheit und Generationen wird ermächtigt, im
 
 **Verrechnung**
 § 39. Der Ausgleichsfonds für Familienbeihilfen kann der Niederösterreichischen Gebietskrankenkasse die Aufwendungen aller zuständigen Krankenversicherungsträger für die Leistungen nach diesem Bundesgesetz bevorschussen. Die Endabrechnung ist jährlich im Nachhinein vorzunehmen.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR40021491","since":"2002-01-01"} -->
+
+**Abgabe für Zuschüsse**
+§ 40. Die Abgabe für Zuschüsse zum Kinderbetreuungsgeld fließt dem Ausgleichsfonds für Familienbeihilfen zu.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40021492","since":"2002-01-01"} -->
