@@ -95,6 +95,11 @@ Unberührt bleiben die Vorschriften des Allgemeinen Bürgerlichen Gesetzbuchs wo
 (1) Ist der Schaden durch mehrere im § 1a bezeichnete Anlagen verursacht worden und sind die Inhaber der Anlagen einem Dritten kraft Gesetzes zum Ersatz des Schadens verpflichtet, so hängt im Verhältnis der Inhaber zueinander die Verpflichtung zum Ersatz sowie der Umfang des zu leistenden Ersatzes von den Umständen, insbesondere davon ab, inwieweit der Schaden überwiegend durch die eine oder andere Anlage verursacht worden ist. Das gleiche gilt, wenn der Schaden einem der Inhaber entstanden ist, von der Haftpflicht, die einen anderen von ihnen trifft.
 (2) Abs. 1 gilt entsprechend, wenn neben der Haftung des Inhabers der Anlage die Haftung eines anderen für den Schaden durch Gesetz bestimmt ist.
 
+## § 9c
+<!-- {"label":"§ 9c","id":"NOR40055769","since":"2004-08-11","amended_by":"BGBl. I Nr. 115/2004"} -->
+
+§ 9c. Die §§ 7a und 7b in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2004 treten mit 1. Oktober 2004 in Kraft. Die geänderten Bestimmungen sind auf Schadensereignisse anzuwenden, die sich nach dem 30. September 2004 ereignet haben.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160134","since":"1943-09-01"} -->
 
