@@ -19,10 +19,10 @@ language_status: "official"
 Die Burgenländische Elektrizitätswirtschafts-Aktiengesellschaft (BEWAG) wird als Landesgesellschaft für die Allgemeinversorgung mit elektrischer Energie im Bereich des Burgenlandes autorisiert. Sie besorgt die Verbundwirtschaft im Landesgebiet und tauscht Energie mit benachbarten Gesellschaften aus.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12000436","since":"1959-12-24"} -->
+<!-- {"label":"§ 2","id":"LBG40010239","since":"1964-04-10","amended_by":"LGBl. Nr. 12/1964"} -->
 
 **§ 2**
-(1) Die Burgenländische Elektrizitätswirtschafts-Aktiengesellschaft (BEWAG) übernimmt mit dem Tage des Inkrafttretens dieses Gesetzes die bisher von der Niederösterreichischen Elektrizitätswerke-Aktiengesellschaft und der Steirischen Wasserkraft- und Elektrizitäts-Aktiengesellschaft im Bereiche des Bundeslandes Burgenland besorgte Aufgabe.
+(1) Die Burgenländische Elektrizitätswirtschafts-Aktiengesellschaft (BEWAG) übernimmt mit dem Tage des Inkrafttretens dieses Gesetzes die bisher von der Steirischen Wasserkraft- und Elektrizitäts-Aktiengesellschaft im Bereiche des Bundeslandes Burgenland besorgte Aufgabe.
 (2) Zu diesem Zwecke werden ihr zum gleichen Zeitpunkt die der Steirischen Wasserkraft- und Elektrizitäts-Aktiengesellschaft gehörenden, im Burgenland gelegenen Unternehmungen, Betriebe und Anlagen zur Erzeugung und Verteilung elektrischer Energie ins Eigentum übertragen.
 
 ## § 3
