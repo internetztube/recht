@@ -67,6 +67,14 @@ language_status: "official"
 
 § 5a. Für Rechtsstreitigkeiten, die sich auf die Konzernvertretung (§§ 88a, 88b ArbVG) beziehen, sind nur die Gerichte örtlich zuständig, in deren Sprengel ein Unternehmen des Konzerns seinen Sitz hat.
 
+## § 5b
+<!-- {"label":"§ 5b","id":"NOR12015967","since":"1996-09-22","amended_by":"BGBl. Nr. 601/1996"} -->
+
+§ 5b. (1) Für Rechtsstreitigkeiten, die sich auf das besondere Verhandlungsgremium (§§ 177 bis 188 ArbVG), auf den Europäischen Betriebsrat (§§ 189 und 191 bis 203 ArbVG), auf das Verfahren zur Unterrichtung und Anhörung der Arbeitnehmer (§ 190 ArbVG) oder auf Vereinbarungen gemäß § 206 ArbVG beziehen, sind nur die Gerichte örtlich zuständig, in deren Sprengel ein Unternehmen seinen Sitz hat. Hat kein Unternehmen seinen Sitz in Österreich, so sind nur die Gerichte örtlich zuständig, in deren Sprengel sich ein Betrieb befindet.
+(2) Die inländische Gerichtsbarkeit für die im Abs. 1 genannten Rechtsstreitigkeiten ist nur dann gegeben, wenn
+- 1. die zentrale Leitung (§ 171 Abs. 3 oder 4 ArbVG) im Inland liegt oder
+- 2. es sich um Angelegenheiten nach § 172 ArbVG handelt.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12011266","since":"1987-01-01"} -->
 
@@ -562,8 +570,9 @@ Zinsen
 § 49a. Die gesetzlichen Zinsen für Forderungen im Zusammenhang mit einem Arbeitsverhältnis (§ 50 Abs. 1) betragen zwei von Hundert pro Jahr über dem am Tag nach dem Eintritt der Fälligkeit geltenden Diskontsatz der Oesterreichischen Nationalbank (§ 48 Abs. 2 Nationalbankgesetz 1984, BGBl. Nr. 50, in der jeweils geltenden Fassung). Beruht aber die Verzögerung der Zahlung auf einer vertretbaren Rechtsansicht des Schuldners, so sind nur die sonstigen Bestimmungen über die gesetzlichen Zinsen anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12015238","since":"1996-05-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 50","id":"NOR12015968","since":"1996-09-22","amended_by":"BGBl. Nr. 601/1996"} -->
 
+Gegenstand der Arbeitsrechtssachen
 § 50. (1) Arbeitsrechtssachen sind bürgerliche Rechtsstreitigkeiten
 - 1. zwischen Arbeitgebern und Arbeitnehmern im Zusammenhang mit dem Arbeitsverhältnis oder mit dessen Anbahnung;
 - 2. zwischen Arbeitgebern oder Arbeitnehmern und Mitgliedern der Organe der Arbeitnehmerschaft im Zusammenhang mit deren Organtätigkeit sowie zwischen Arbeitgebern oder Arbeitnehmern und dem Betriebsratsfonds, soweit es sich nicht um Rechtsstreitigkeiten nach Abs. 2 handelt;
@@ -572,7 +581,7 @@ Zinsen
 - 5. über Ansprüche nach dem Bauarbeiter-Urlaubsgesetz 1972, BGBl. Nr. 414, zwischen der Urlaubskasse und Arbeitgebern oder Arbeitnehmern mit Ausnahme des im § 25 des Bauarbeiter-Urlaubsgesetzes 1972 geregelten Verfahrens;
 - 5a. Über Ansprüche nach dem Bauarbeiter-Schlechtwetterentschädigungsgesetz, BGBl. Nr. 129/1957, in der jeweils geltenden Fassung, zwischen der Urlaubs- und Abfertigungskasse und Arbeitgebern;
 - 6. über Ansprüche gegen die Gehaltskasse auf Zahlung der nach dem Gehaltskassengesetz 1959, BGBl. Nr. 254, gebührenden Bezüge.
-(2) Ferner sind Arbeitsrechtssachen Streitigkeiten über Rechte oder Rechtsverhältnisse, die sich aus dem II. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, (betriebsverfassungsrechtliche Streitigkeiten), oder aus gleichartigen bundesrechtlichen Bestimmungen ergeben.
+(2) Ferner sind Arbeitsrechtssachen Streitigkeiten über Rechte oder Rechtsverhältnisse, die sich aus dem II. oder V. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974 (betriebsverfassungsrechtliche Streitigkeiten), oder aus gleichartigen bundesrechtlichen Bestimmungen ergeben.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12011311","since":"1987-01-01"} -->
