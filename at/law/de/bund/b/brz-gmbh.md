@@ -23,7 +23,7 @@ language_status: "official"
 (4) Der Sitz der Gesellschaft ist Wien. Das Geschäftsjahr ist das Kalenderjahr. Die Gesellschaft ist berechtigt, ihrer Firma das Bundeswappen beizusetzen.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12016038","since":"1997-01-01"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR12016678","since":"1998-06-19","amended_by":"BGBl. I Nr. 79/1998"} -->
 
 **Gegenstand und Befugnisse**
 § 2. (1) Unternehmensgegenstand der Gesellschaft ist die Wahrnehmung von gesetzlich oder durch Verordnung übertragenen und von vertraglich übernommenen Aufgaben der Informations- und Kommunikationstechnologie (IT).
@@ -72,21 +72,24 @@ Standardverordnung, BGBl. Nr. 261/1987 idF BGBl. Nr. 400/1996, Anlage 2/Standard
 § 2 Abs. 3 und 4 der Verordnung des Bundesministers für Justiz über die Gebühren der Firmenbuchabfrage, BGBl. Nr. 780/1993;
 § 1 Abs. 2 und 3 und § 3 der Verordnung des Bundesministers für Finanzen über den Datenaustausch im Zollverfahren (Zoll Datenaustausch-Verordnung), BGBl. Nr. 873/1993;
 § 1 Abs. 1 und § 3 Abs. 2 der Verordnung des Bundesministers für Wissenschaft, Forschung und Kunst über die Durchführung des automationsunterstützten Datenverkehrs in Verfahren vor der Studienbeihilfenbehörde, BGBl. Nr. 699/1995.
+- 4. Ab 1. Jänner 1999 IT-Aufgaben, die das Bundesministerium für Unterricht und kulturelle Angelegenheiten (Zentralleitung) bis zum 31. Dezember 1998 wahrgenommen hat, wobei diese IT-Aufgaben in der gemäß § 6 zwischen der Bundesministerin für Unterricht und kulturelle Angelegenheiten und der Gesellschaft abzuschließenden Rahmenvereinbarung zu beschreiben sind.
 (4) Die im Abs. 3 angeführten Aufgaben sind der Gesellschaft jedenfalls auf die Dauer von fünf Jahren übertragen.
 (5) Bei der gesetzlichen Übertragung weiterer Aufgaben an die Gesellschaft besteht für die Gesellschaft Betriebspflicht, die unter dem Grundsatz der Gleichmäßigkeit der übertragenen Aufgabenabwicklung gegenüber allen Auftraggebern zu erfüllen ist.
 (6) Unbeschadet der Bestimmung des Abs. 3 kann der sachlich zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen, wenn dies zur Erfüllung von Aufgaben im hoheitlichen Bereich erforderlich oder sonst im öffentlichen Interesse gelegen ist, die Gesellschaft durch Verordnung mit IT-Aufgaben betrauen. In diesem Fall gilt Betriebspflicht.
 (7) Die Gesellschaft ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erreichung des Gesellschaftszweckes (Abs. 1) und zu einer innovativen Weiterentwicklung von Produkten und Dienstleistungen unter Berücksichtigung der Fortentwicklung der IT notwendig und nützlich erscheinen. Die Gesellschaft ist weiters berechtigt, IT-Leistungen im öffentlichen Wettbewerb national und international zu erbringen. Die Erfüllung der gemäß den Abs. 3 bis 6 übertragenen IT-Aufgaben darf dadurch nicht beeinträchtigt werden.
 (8) Die Gesellschaft hat bei der Vergabe von Aufträgen insbesondere die Bestimmungen des Übereinkommens über das öffentliche Beschaffungswesen, BGBl. Nr. 452/1981, des Bundesvergabegesetzes, BGBl. Nr. 462/1993, samt den hiezu ergangenen Verordnungen und der Richtlinie 92/50/EWG des Rates vom 18. Juni 1992 über die Koordinierung der Verfahren zur Vergabe öffentlicher Dienstleistungsaufträge anzuwenden.
-(9) Die Tätigkeit der Gesellschaft ist dem öffentlichen Bereich im Sinne des § 4 des Datenschutzgesetzes, BGBl. Nr. 565/1978, zuzurechnen.
+(9) Die Tätigkeit der Gesellschaft ist dem öffentlichen Bereich im Sinne des § 4 des Datenschutzgesetzes, BGBl. Nr. 565/1978, zuzurechnen. Die Gesellschaft ist Dienstleister im Sinne des § 3 Z 4
+DSG.
 (10) Die Verwendung von Daten durch die Gesellschaft als Dienstleister ist an die Weisungen des jeweiligen Auftraggebers gebunden.
 
 ## Art. 1 § 3
-<!-- {"label":"Art. 1 § 3","id":"NOR12016039","since":"1997-01-01"} -->
+<!-- {"label":"Art. 1 § 3","id":"NOR12016679","since":"1998-06-19","amended_by":"BGBl. I Nr. 79/1998"} -->
 
 **Vermögensübertragung**
-§ 3. (1) Das bisher im Eigentum des Bundes stehende und vom Bundesrechenamt verwaltete Vermögen, das zur Wahrnehmung der IT-Aufgaben erforderlich ist und vom Bundesrechenamt überwiegend genutzt wurde, geht einschließlich aller zugehörenden Rechte, Forderungen und Schulden mit Inkrafttreten dieses Bundesgesetzes im Wege der Gesamtrechtsnachfolge in das Eigentum der Gesellschaft über. Die Gesamtrechtsnachfolge ist im Firmenbuch einzutragen.
-(2) Vom Rechtsübergang nach Abs. 1 sind Werknutzungsrechte und -bewilligungen insbesondere an Computerprogrammen ausgenommen, die von Bediensteten des Bundesrechenamtes oder der Sektion VI des Bundesministeriums für Finanzen geschaffen worden sind, sofern dies nicht im Auftrag des Bundesministers für Finanzen geschehen ist.
-(3) Die Wertansätze für das übergegangene Vermögen sind anläßlich der Eröffnungsbilanz festzulegen, die binnen neun Monaten ab Inkrafttreten dieses Bundesgesetzes zu erstellen ist. Für die Bestimmung der Wertansätze in der Eröffnungsbilanz besteht keine Bindung an die Anschaffungs- und Herstellungskosten. Die Wertansätze der technischen Einrichtungen und Anlagen sind entsprechend ihrer Nutzungsmöglichkeit unter Berücksichtigung des gegenwärtigen Standes der Technik festzulegen. Die Eröffnungsbilanz hat die Besonderheiten der Datenverarbeitung zu berücksichtigen. Soweit der Wert des übergegangenen Vermögens (Sacheinlage) die Höhe des Stammkapitals gemäß § 1 Abs. 2 übersteigt, ist der Differenzbetrag in eine nicht gebundene Kapitalrücklage (§ 224 Abs. 3 A II 2 des Handelsgesetzbuches, dRGBl. S 219/1897) einzustellen. Die Eröffnungsbilanz hat als Anlage eine zusammenfassende Darstellung der Aktiven und Passiven des Bundesrechenamtes - Bereich Datenverarbeitung - zu enthalten, die nachvollziehbar und betriebsnotwendig diesem Bereich zuzuordnen sind, und aus der die übergehenden Gläubiger- und Schuldnerpositionen erkennbar sind. Die Anlage hat darüber hinaus alle nicht aus der Bilanz ersichtlichen Vermögenswerte und Haftungen zu enthalten, die zu dem übergegangenen Betrieb gehören. Die Eröffnungsbilanz ist durch einen gerichtlich bestellten Gründungsprüfer zu prüfen und zu bestätigen; der Prüfbericht gilt als Prüfbericht gemäß § 25 Abs. 2 bis 5 des Aktiengesetzes, BGBl. Nr. 98/1965. Die Eröffnungsbilanz ist in den Bekanntmachungsblättern zu veröffentlichen. Die Veröffentlichung ist zum Firmenbuch einzureichen.
+§ 3. (1) Das bisher im Eigentum des Bundes stehende und vom Bundesrechenamt verwaltete Vermögen, das zur Wahrnehmung der IT-Aufgaben erforderlich ist und vom Bundesrechenamt überwiegend genutzt wurde, geht einschließlich aller zugehörenden Rechte, Forderungen und Schulden mit Inkrafttreten dieses Bundesgesetzes im Wege der Gesamtrechtsnachfolge in das Eigentum der Gesellschaft über. Ebenso geht das bisher im Eigentum des Bundes stehende und vom Bundesministerium für Unterricht und kulturelle Angelegenheiten zum 31. Dezember 1998 verwaltete Vermögen, das zur Erbringung der Leistungen gemäß § 2 Abs. 3 Z 4 benötigt wird, einschließlich aller zugehörenden Rechte, Forderungen und Schulden mit 1. Jänner 1999 in das Eigentum der Gesellschaft über. Die Gesamtrechtsnachfolge ist im Firmenbuch einzutragen.
+(2) Vom Rechtsübergang nach Abs. 1 sind Werknutzungsrechte und bewilligungen insbesondere an Computerprogrammen ausgenommen, die von Bediensteten des Bundesrechenamtes, des Bundesministeriums für Unterricht und kulturelle Angelegenheiten oder der Sektion VI des Bundesministeriums für Finanzen geschaffen worden sind, sofern dies nicht im Auftrag des Bundesministers für Finanzen oder des Bundesministers für Unterricht und kulturelle Angelegenheiten geschehen ist.
+(3) Die Wertansätze für das übergegangene Vermögen sind anläßlich der Eröffnungsbilanz festzulegen, die binnen neun Monaten ab Inkrafttreten dieses Bundesgesetzes zu erstellen ist. Für die Bestimmung der Wertansätze in der Eröffnungsbilanz besteht keine Bindung an die Anschaffungs- und Herstellungskosten. Die Wertansätze der technischen Einrichtungen und Anlagen sind entsprechend ihrer Nutzungsmöglichkeit unter Berücksichtigung des gegenwärtigen Standes der Technik festzulegen. Die Eröffnungsbilanz hat die Besonderheiten der Datenverarbeitung zu berücksichtigen. Soweit der Wert des übergegangenen Vermögens (Sacheinlage) die Höhe des Stammkapitals gemäß § 1 Abs. 2 übersteigt, ist der Differenzbetrag in eine nicht gebundene Kapitalrücklage (§ 224 Abs. 3 A II 2 des Handelsgesetzbuches, dRGBl. S 219/1897) einzustellen. Die Eröffnungsbilanz hat als Anlage eine zusammenfassende Darstellung der Aktiven und Passiven des Bundesrechenamtes Bereich Datenverarbeitung zu enthalten, die nachvollziehbar und betriebsnotwendig diesem Bereich zuzuordnen sind, und aus der die übergehenden Gläubiger- und Schuldnerpositionen erkennbar sind. Die Anlage hat darüber hinaus alle nicht aus der Bilanz ersichtlichen Vermögenswerte und Haftungen zu enthalten, die zu dem übergegangenen Betrieb gehören. Die Eröffnungsbilanz ist durch einen gerichtlich bestellten Gründungsprüfer zu prüfen und zu bestätigen; der Prüfbericht gilt als Prüfbericht gemäß § 25 Abs. 2 bis 5 des Aktiengesetzes, BGBl. Nr. 98/1965. Die Eröffnungsbilanz ist in den Bekanntmachungsblättern zu veröffentlichen. Die Veröffentlichung ist zum Firmenbuch einzureichen.
+(4) Die Bewertung des vom Bundesministerium für Unterricht und kulturelle Angelegenheiten gemäß Abs. 1 letzter Satz auf die Gesellschaft übergegangenen Vermögens hat sinngemäß zu den Bestimmungen des Abs. 3 in der auf den Vermögensübergang nächstfolgenden Bilanz der Gesellschaft zu erfolgen. Der Wert ist in eine Rücklage einzustellen, die für eine Kapitalerhöhung aus Gesellschaftsmitteln verwendet werden kann.
 
 ## Art. 1 § 4
 <!-- {"label":"Art. 1 § 4","id":"NOR12016040","since":"1997-01-01"} -->
@@ -96,17 +99,18 @@ Standardverordnung, BGBl. Nr. 261/1987 idF BGBl. Nr. 400/1996, Anlage 2/Standard
 (2) Die Umsätze der Gesellschaft aus der Erbringung von Leistungen gemäß § 2 Abs. 3 bis 6 sind steuerfrei im Sinne des Umsatzsteuergesetzes 1994, BGBl. Nr. 663.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR12016041","since":"1997-01-01"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR12016680","since":"1998-06-19","amended_by":"BGBl. I Nr. 79/1998"} -->
 
 **Entgeltlichkeit**
 § 5. (1) Die Gesellschaft erbringt ihre Leistungen gegen Entgelt.
 (2) Die Höhe des Entgelts für Leistungen gemäß § 2 Abs. 3 bis 6 sind auf Grundlage einer transparenten internen Kostenrechnung unter Zugrundelegung der Prinzipien der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit nach dem Grundsatz der Kostendeckung festzulegen. Diese interne Kostenrechnung unterliegt der Überprüfung durch den Bundesminister für Finanzen.
+(3) Die Akteneinsicht in automationsunterstützter Form (§ 90a BAO) ist nur gegen Kostenersatz zu ermöglichen. Die Höhe dieses Kostenersatzes wird durch Verordnung des Bundesministers für Finanzen festgesetzt.
 
 ## Art. 1 § 6
-<!-- {"label":"Art. 1 § 6","id":"NOR12016042","since":"1997-01-01"} -->
+<!-- {"label":"Art. 1 § 6","id":"NOR12016681","since":"1998-06-19","amended_by":"BGBl. I Nr. 79/1998"} -->
 
 **Rahmenvereinbarung**
-§ 6. Der Bundesminister für Finanzen hat mit der Gesellschaft eine Rahmenvereinbarung über den Umfang der zu erfüllenden IT-Aufgaben, die Auftragsbedingungen, die zu erbringenden Leistungen und das dafür zu leistende Entgelt abzuschließen.
+§ 6. Der Bundesminister für Finanzen hat mit der Gesellschaft eine Rahmenvereinbarung über den Umfang der zu erfüllenden IT-Aufgaben, die Auftragsbedingungen, die zu erbringenden Leistungen und das dafür zu leistende Entgelt abzuschließen. Eine ebensolche Rahmenvereinbarung hat die Bundesministerin für Unterricht und kulturelle Angelegenheiten mit der Gesellschaft zu schließen.
 
 ## Art. 1 § 7
 <!-- {"label":"Art. 1 § 7","id":"NOR12016043","since":"1997-01-01"} -->
@@ -135,6 +139,11 @@ können durch Dienstgebererklärung bis längstens 31. Dezember 1997 der Gesells
 (12) Für die Arbeitnehmer der Gesellschaft gelten bis zum Abschluß eines Kollektivvertrages hinsichtlich der Dienstzeit die Bestimmungen der §§ 48 bis 50 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333.
 (13) Die Arbeitnehmer der Gesellschaft, die in ein Dienstverhältnis zum Bund wechseln, sind so zu behandeln, als ob es sich bei ihrem vorangegangenen Dienstverhältnis zur Gesellschaft um ein Dienstverhältnis zum Bund gehandelt hätte.
 (14) Für die Arbeitnehmer der Gesellschaft ist das Bundes-Gleichbehandlungsgesetz, BGBl. Nr. 100/1993, anzuwenden.
+
+## Art. 1 § 7a
+<!-- {"label":"Art. 1 § 7a","id":"NOR12016682","since":"1998-06-19","amended_by":"BGBl. I Nr. 79/1998"} -->
+
+§ 7a. Die Vertragsbediensteten des Bundesministeriums für Unterricht und kulturelle Angelegenheiten, die am 31. Dezember 1998 mit der Besorgung der Aufgaben gemäß § 2 Abs. 3 Z 4 betraut sind, werden mit 1. Jänner 1999 Arbeitnehmer der Gesellschaft. Welche Bediensteten dies sind, stellt die Bundesministerin für Unterricht und kulturelle Angelegenheiten mit Dienstgebererklärung fest. Im übrigen gelten die Bestimmungen des § 7 Abs. 4 und Abs. 7 bis 14 sinngemäß. Anstelle des 31. Dezember 1996 gilt für sie der 31. Dezember 1998.
 
 ## Art. 1 § 8
 <!-- {"label":"Art. 1 § 8","id":"NOR12016044","since":"1997-01-01"} -->
@@ -170,13 +179,14 @@ können durch Dienstgebererklärung bis längstens 31. Dezember 1997 der Gesells
 (3) Der Gesellschafter kann der Geschäftsführung und dem Aufsichtsrat eine Geschäftsordnung geben.
 
 ## Art. 1 § 13
-<!-- {"label":"Art. 1 § 13","id":"NOR12016049","since":"1997-01-01"} -->
+<!-- {"label":"Art. 1 § 13","id":"NOR12016683","since":"1998-06-19","amended_by":"BGBl. I Nr. 79/1998"} -->
 
 **Richtlinien für die Unternehmensführung**
 § 13. (1) Die Gesellschaft ist nach kaufmännischen Grundsätzen zu führen. Dies gilt, unter Beachtung des § 5, auch für die Pflicht zur Erbringung von Leistungen gemäß § 2 Abs. 3 bis 6.
 (2) Die Geschäftsführung der Gesellschaft hat ein Unternehmenskonzept zu erstellen. Dieses Konzept hat insbesondere die von der Gesellschaft angestrebten Unternehmensziele, die von ihr verfolgten Strategien, die der Gesellschaft zugrundeliegende Organisation einschließlich der Pläne für den Personal- und Sachmitteleinsatz sowie die von der Gesellschaft erbrachten Leistungen zu enthalten.
 (3) Im Unternehmenskonzept sind auch Maßnahmen zur Überbrückung längerdauernder Unterbrechungen und Störungen des ADV-Betriebes (Ausfallkonzept) vorzusehen. In solchen Fällen hat bis zur Wiederaufnahme des normalen Betriebes das Bundeskanzleramt die für die Fortführung des Betriebes erforderliche Kapazität im zentralen Ausweichsystem im Rahmen der verfügbaren Ressourcen der Gesellschaft gegen Entgelt zur Verfügung zu stellen.
 (4) Die Gesellschaft ist bei der Neu- und Weiterentwicklung von IT-Anwendungen und IT-Infrastruktur, die neben dem Bundesministerium für Finanzen auch andere Ministerien betreffen, an IT-Richtlinien des Bundesministers für Finanzen gebunden, die im Einvernehmen mit dem Bundeskanzler zu erlassen sind.
+(5) Die Geschäftsführung der Gesellschaft hat weiters für die Einrichtung eines Planungs- und Berichterstattungssystems zu sorgen, das die Erfüllung der Berichterstattungspflichten nach den gesetzlichen Vorschriften und nach den Vorgaben des Bundesministers für Finanzen hinsichtlich der Einrichtung eines Beteiligungs- und Finanzcontrollings gewährleistet.
 
 ## Art. 1 § 14
 <!-- {"label":"Art. 1 § 14","id":"NOR12016050","since":"1997-01-01"} -->
@@ -216,12 +226,11 @@ können durch Dienstgebererklärung bis längstens 31. Dezember 1997 der Gesells
 § 18. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## Art. 2 § 19
-<!-- {"label":"Art. 2 § 19","id":"NOR12016055","since":"1997-01-01"} -->
+<!-- {"label":"Art. 2 § 19","id":"NOR12016684","since":"1998-06-19","amended_by":"BGBl. I Nr. 79/1998"} -->
 
-Vollziehung
-§ 19. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich
-§ 2 Abs. 1 bis 3 der Bundesminister für Finanzen im Einvernehmen mit
-den betroffenen Bundesministern, hinsichtlich § 13 Abs. 3 und 4 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler und hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
+**Vollziehung**
+§ 19. (1) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 2 Abs. 1 bis 3 sowie hinsichtlich § 13 Abs. 5 der Bundesminister für Finanzen im Einvernehmen mit den betroffenen Bundesministern, hinsichtlich § 13 Abs. 3 und 4 der Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler und hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
+(2) In Angelegenheiten, die das Bundesministerium für Unterricht und kulturelle Angelegenheiten betreffen, ist mit der Vollziehung dieses Bundesgesetzes die Bundesministerin für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## Art. 2 § 20
 <!-- {"label":"Art. 2 § 20","id":"NOR12016056","since":"1997-01-01"} -->
