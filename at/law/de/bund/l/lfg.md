@@ -25,6 +25,13 @@ Zivilluftfahrt im Sinne dieses Bundesgesetzes ist die gesamte Luftfahrt mit Ausn
 § 2. Freiheit des Luftraumes.
 Die Benützung des Luftraumes durch Luftfahrzeuge und Luftfahrtgerät im Fluge ist frei, soweit sich aus diesem Bundesgesetz nichts anderes ergibt.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12145648","since":"1994-01-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+§ 3. Überwachte Lufträume.
+(1) Überwachter Luftraum ist ein allseits umgrenzter Luftraum, der vom Bundesamt für Zivilluftfahrt nach Maßgabe der gemäß § 124 zu erlassenden Verordnung überwacht wird und in dem Luftfahrzeuge nur unter Beachtung der für solche Lufträume erlassenen Verkehrsvorschriften verkehren dürfen.
+(2) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat im Einvernehmen mit dem Bundesminister für Landesverteidigung nach Maßgabe der Erfordernisse der Verkehrssicherheit überwachte Lufträume, deren Klassifizierung sowie allfällige besondere Verfahren in diesen Lufträumen durch Verordnung festzulegen. Diese Verordnung ist in luftfahrtüblicher Weise kundzumachen.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12145649","since":"1958-01-01"} -->
 
@@ -35,11 +42,38 @@ Die Benützung des Luftraumes durch Luftfahrzeuge und Luftfahrtgerät im Fluge i
 - c) der Hinweis darauf, daß der Durchflug mit Gefahren verbunden ist (Gefahrengebiete).
 (2) Luftraumbeschränkungsgebiete sind so anzuordnen, daß ihre seitliche Begrenzung mit Geländemerkmalen zusammenfällt, die aus der Luft leicht wahrzunehmen sind. Die obere Begrenzung des Luftraumbeschränkungsgebietes ist durch eine waagrechte Fläche zu bilden, deren absolute Höhe über dem Meeresspiegel anzugeben ist. Das gleiche gilt für die untere Begrenzungsfläche, sofern diese sich nicht nach der Erdoberfläche richtet oder mit ihr zusammenfällt.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12145650","since":"1994-01-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+§ 5. Zuständigkeit zur Festlegung von
+Luftraumbeschränkungen.
+(1) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat im Einvernehmen mit dem Bundesminister für Landesverteidigung und der sonstigen in ihrem Wirkungsbereich berührten Bundesminister durch Verordnung Luftraumbeschränkungen im Sinne des § 4 Abs. 1 lit. a und b festzulegen oder auf Gefahrengebiete im Sinne des § 4 Abs. 1 lit. c hinzuweisen, soweit dies erforderlich ist:
+- a) im Interesse der Sicherheit der Luftfahrt, oder
+- b) zur Fernhaltung störender Einwirkungen der Luftfahrt auf Personen oder Sachen oder
+- c) zur Sicherung von Such- und Rettungsmaßnahmen (§ 135), oder
+- d) zur Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit.
+(2) In den in Abs. 1 lit. b bezeichneten Fällen ist vor Erlassung der Verordnung der zuständigen Landesregierung Gelegenheit zur Stellungnahme zu geben.
+(3) Der Bundesminister für Landesverteidigung hat, sofern nicht in Abs. 4 etwas anderes bestimmt ist, im Einvernehmen mit dem Bundesminister für öffentliche Wirtschaft und Verkehr und den sonstigen in ihrem Wirkungsbereich berührten Bundesministerien durch Verordnung jene Luftraumbeschränkungen gemäß § 4 Abs. 1 lit. a und b festzulegen, die im Interesse der Landesverteidigung erforderlich sind.
+(4) Der Bundesminister für Landesverteidigung hat überdies Luftraumbeschränkungsgebiete festzulegen, soweit dies
+- a) der Einsatz zur Abwehr von Verletzungen der Lufthoheit, oder
+- b) die Vorbereitung eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a oder b des Wehrgesetzes, 1990, BGBl. Nr. 305 bei Gefahr im Verzug, oder
+- c) die Durchführung eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. b des Wehrgesetzes 1990 erfordern.
+(5) Luftraumbeschränkungsgebiete gemäß Abs. 4 können nur für die Dauer von höchstens zwei Wochen festgelegt werden.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12145651","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
 
 § 6. Kundmachung von Luftraumbeschränkungen.
 § 6. Die im § 5 bezeichneten Verordnungen über Luftraumbeschränkungen und Hinweise auf Gefahrengebiete sind in luftfahrtüblicher Weise kundzumachen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12145652","since":"1994-01-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+§ 7. Übungsbereiche und Erprobungsbereiche.
+(1) Übungsbereich ist ein allseits umgrenzter Luftraum, in dem die Führung von Luftfahrzeugen im Fluge durch Personen zulässig ist, die nicht Inhaber des hiefür erforderlichen Luftfahrerscheines (§ 29) sind.
+(2) Erprobungsbereich ist ein allseits umgrenzter Luftraum, in dem die Verwendung nicht zugelassener Luftfahrzeuge im Fluge zulässig ist.
+(3) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat im Einvernehmen mit dem Bundesminister für Landesverteidigung und unter Bedachtnahme auf öffentliche Interessen die für die Zivilluftfahrt erforderlichen Übungsbereiche und Erprobungsbereiche durch Verordnung festzulegen. Der Bundesminister für öffentlich Wirtschaft und Verkehr hat im Einvernehmen mit dem Bundesminister für Landesverteidigung nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt die Voraussetzungen, unter denen die in den Abs. 1 und 2 genannten Tätigkeiten von der Austro Control GmbH zu bewilligen sind, durch Verordnung festzulegen.
+(4) Der Bundesminister für Landesverteidigung hat im Einvernehmen mit dem Bundesminister für Verkehr und Elektrizitätswirtschaft und unter Bedachtnahme auf die Interessen der Landesverteidigung und auf sonstige öffentliche Interessen die für die Militärluftfahrt erforderlichen Übungsbereiche und Erprobungsbereiche durch Verordnung festzulegen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12145653","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
@@ -300,6 +334,14 @@ Für jede Art von Zivilluftfahrerscheinen ist, soweit sich aus § 34 Abs. 2 nich
 § 37. Zivilluftfahrer-Prüfordnung.
 (1) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat für die einzelnen Arten von Zivilluftfahrerscheinen (§ 29) nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt und dem jeweiligen Stande der Wissenschaft entsprechend durch Verordnung die an die körperliche und geistige Tauglichkeit (§ 33) und an die fachliche Befähigung (§ 34) zu stellenden Anforderungen sowie die Art ihrer Nachweisung festzulegen (Zivilluftfahrer-Prüfordnung).
 (2) Soweit die in Abs. 1 vorgesehene Verordnung die körperliche und geistige Tauglichkeit betrifft, ist sie im Einvernehmen mit dem Bundesministerium für soziale Verwaltung zu erlassen.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12145683","since":"1994-01-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+§ 38. Prüfungstaxen und Prüfervergütungen.
+(1) Wer sich einer Zivilluftfahrerprüfung unterzieht, hat eine Prüfungstaxe zu entrichten. Die Prüfungstaxen sind unter Bedachtnahme auf die Arten der Zivilluftfahrerscheine und den mit der Prüfung verbundenen Aufwand durch Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr festzulegen. Das Höchstausmaß der Prüfungstaxe darf 1500 S je Prüfungswerber nicht übersteigen.
+(2) Soweit in Abs. 3 nichts anderes bestimmt ist, gebührt den Prüfern für jede Prüfung eine Prüfervergütung, deren Höhe vom Bundesminister für öffentliche Wirtschaft und Verkehr unter Bedachtnahme auf den Umfang der Prüfungstätigkeit durch Verordnung zu bestimmen ist. Ferner haben die Prüfer Anspruch auf Ersatz der Reise- und Aufenthaltskosten sowie eines allfälligen Verdienstentganges nach den für Geschworene und Schöffen geltenden Bestimmungen.
+(3) Ob und inwieweit Bundesbediensteten für ihre Prüfertätigkeit eine Vergütung gebührt, richtet sich nach den dienstrechtlichen Vorschriften über die Zuerkennung von Entschädigungen für Nebentätigkeit.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12145684","since":"1958-01-01"} -->
@@ -956,11 +998,44 @@ Die Vermietungsbewilligung ist vom Landeshauptmann zu widerrufen, wenn
 - a) eine der Voraussetzungen gemäß § 117 Abs. 1 nicht mehr vorliegt oder im Zeitpunkt der Erteilung der Bewilligung nicht erfüllt war und dieser Mangel noch fortdauert, oder
 - b) der Betrieb länger als ein Jahr geruht hat.
 
+## § 119
+<!-- {"label":"§ 119","id":"NOR12145767","since":"1994-01-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+VIII. Teil: Sicherung der Luftfahrt.
+A. Flugsicherung.
+§ 119. Begriff der Flugsicherung.
+Die Flugsicherung umfaßt:
+- a) die Luftverkehrsregelung einschließlich der Bewegungslenkung auf Flugplätzen,
+- b) die flugsicherungstechnischen Dienste,
+- c) die Flugberatung,
+- d) den Flugwetterdienst,
+- e) die Überwachung der Einhaltung der im Luftverkehr geltenden Rechts- und Sicherheitsvorschriften,
+- f) die luftfahrtbehördliche Abfertigung der Luftfahrzeuge einschließlich ihrer Besatzung,
+- g) den Fernmeldeverkehr für Flugsicherungszwecke und
+- h) die Mitwirkung an dem der Luftfahrt dienenden Such- und Rettungsdienst, insbesondere den Alarmdienst.
+(2) (Anm.: aufgehoben durch BGBl. Nr. 898/1993)
+
+## § 120
+<!-- {"label":"§ 120","id":"NOR12145768","since":"1994-01-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+§ 120. Wahrnehmung der Flugsicherung.
+(1) Die Flugsicherung obliegt dem Bundesamt für Zivilluftfahrt. Dieses hat für Zwecke der Flugsicherung Außenstellen zu errichten, soweit dies zur sicheren und raschen Abwicklung des Luftverkehrs erforderlich ist (Flugsicherungsstellen).
+(2) Der Bundesminister für öffentliche Wirtschaft und Verkehr kann geeignete Personen, die nicht seinem Personalstand angehören, insbesondere Bedienstete der Flugplatzhalter oder mit Zustimmung des Bundesministers für Inneres Angehörige der Bundespolizei und der Bundesgendarmerie zur Wahrnehmung von Aufgaben auf dem Gebiet der Flugsicherung ermächtigen. Die Ermächtigung darf nur Personen erteilt werden, die für die in Betracht kommenden Aufgaben geschult sind. Personen, denen eine Ermächtigung erteilt wurde, sind zur Wahrnehmung der in der Ermächtigung bezeichneten Aufgaben verpflichtet. Sie unterstehen bei der Wahrnehmung dieser Aufgaben unmittelbar dem Bundesamt für Zivilluftfahrt.
+
 ## § 121
 <!-- {"label":"§ 121","id":"NOR12145769","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
 
 Bereich der Flugsicherung
 § 121. Die Flugsicherung erstreckt sich auf das ganze Bundesgebiet und den Luftraum über diesem mit Ausnahme jener Bereiche, die vom Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für öffentliche Wirtschaft und Verkehr unter Bedachtnahme auf die Interessen der Landesverteidigung und der Zivilluftfahrt durch Verordnung festgelegt werden (Ausnahmebereiche). Hinsichtlich der Kundmachung dieser Verordnung gilt § 6.
+
+## § 122
+<!-- {"label":"§ 122","id":"NOR12145770","since":"1994-01-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+Flugsicherungseinrichtungen
+§ 122. (1) Ortsfeste Anlagen für Zwecke der Flugsicherung (Flugsicherungsanlagen) dürfen nur errichtet und betrieben werden, wenn vom Bundesamt für Zivilluftfahrt auf Grund eines Ermittlungsverfahrens festgestellt worden ist, daß hiedurch die Sicherheit von Personen und Sachen nicht gefährdet wird. Die Bestimmungen des § 6 Abs 2 des Fernmeldegesetzes, BGBl. Nr. 170/1949, in der jeweils geltenden Fassung, bleiben unberührt.
+(2) Der Bundesminister für öffentliche Wirtschaft und Verkehr kann die Kosten (Anlagen und Personal) für die Inanspruchnahme von Diensten und Einrichtungen der Flugsicherung durch Verordnung festlegen und dem Halter des Luftfahrzeuges, welches diese Dienste in Anspruch nimmt, vorschreiben. Dabei sind die gebührenpflichtigen Tatbestände zu bestimmen und dafür feste Sätze oder Rahmensätze vorzusehen. Die Gebührensätze sind so zu bemessen, daß der mit der Flugsicherung verbundene Personal- und Sachaufwand gedeckt wird. Zwischenstaatliche und bundesgesetzliche Bestimmungen über Flugsicherungsstreckengebühren bleiben unberührt. Die Verordnung ist im Einvernehmen mit dem Bundesminister für Finanzen zu erlassen.
+(2a) Die Einhebung dieser Gebühren kann unter Zuhilfenahme der Flugplatzhalter erfolgen. Für einzelne Fälle kann aus verwaltungsökonomischen Gründen der Flugplatzhalter als Gebührenschuldner bestimmt werden. Im Falle der Bewilligung der Benützung eines Militärflugplatzes für Zwecke der Zivilluftfahrt gemäß § 62 tritt der Inhaber der Bewilligung an die Stelle des Flugplatzhalters. Die Höhe der Gebührensätze kann zeitlich abgestuft bis zum Erreichen der vollen Kostendeckung festgelegt werden. Für die Einbringung der Gebühr ist der Zivilrechtsweg vorzusehen.
+(3) Von der Bestimmung des Abs. 2 sind Einsatzflüge nach § 145 ausgenommen.
 
 ## § 123
 <!-- {"label":"§ 123","id":"NOR12145771","since":"1958-01-01"} -->
@@ -1016,6 +1091,16 @@ B. Verhalten im Luftverkehr.
 (2) Außerhalb von Sicherheitszonen ist für das Steigenlassen von Fesselballonen und Drachen eine Bewilligung des Landeshauptmannes erforderlich, wenn der Fesselballon oder der Drachen Steighöhen von mehr als 100 m ermöglicht.
 (3) Die Bewilligung ist zu erteilen, wenn durch das Steigenlassen des Fesselballons oder des Drachens weder der Luftverkehr noch Personen oder Sachen auf der Erde gefährdet werden können.
 (4) Die Bewilligung ist insoweit bedingt, befristet oder mit Auflagen zu erteilen, als dies zur Verhinderung von Gefährdungen erforderlich ist.
+
+## § 129
+<!-- {"label":"§ 129","id":"NOR12145777","since":"1994-01-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+§ 129. Modellflüge.
+(1) Für Modellflüge ist unbeschadet der Bestimmungen der §§ 22 und 23 eine Bewilligung erforderlich. Außerhalb von Sicherheitszonen gilt dies nur, wenn das Gewicht des Flugmodells 20 kg übersteigt.
+(2) Zuständig zur Erteilung der Bewilligung ist
+- a) innerhalb von Sicherheitszonen die zur Festlegung der Sicherheitszone zuständige Behörde (§ 87),
+- b) außerhalb von Sicherheitszonen der Landeshauptmann.
+(3) Die Bewilligung ist zu erteilen, wenn durch den Modellflug öffentliche Interessen nicht gefährdet werden können. Die Bestimmungen des § 128 Abs. 4 gelten sinngemäß.
 
 ## § 130
 <!-- {"label":"§ 130","id":"NOR12145778","since":"1992-11-11","amended_by":"BGBl. Nr. 691/1992"} -->
@@ -1104,6 +1189,22 @@ Flugunfallkommission
 § 138. Zulassung ausländischer Beobachter.
 Der Heimatstaat eines ausländischen Zivilluftfahrzeuges, das im Bundesgebiet verunglückt, ist berechtigt, einen Beobachter zu der Unfallsuntersuchung zu entsenden, wenn er bei Unfällen österreichischer Zivilluftfahrzeuge auf seinem Staatsgebiet einen österreichischen Beobachter zur Unfallsuntersuchung zuläßt. Anderslautende zwischenstaatliche Vereinbarungen bleiben unberührt.
 
+## § 139
+<!-- {"label":"§ 139","id":"NOR12145787","since":"1994-01-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+IX. Teil:
+Behörden und sonstige Verfahrensvorschriften
+Austro Control GmbH
+§ 139. Die Austro Control GmbH hat ihren Sitz in Wien. Sie ist dem Bundesminister für öffentliche Wirtschaft und Verkehr weisungsgebunden. Ihr örtlicher Wirkungsbereich umfaßt das ganze Bundesgebiet.
+
+## § 140
+<!-- {"label":"§ 140","id":"NOR12145788","since":"1994-01-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+§ 140. Oberbehörde und Instanzenzug.
+(1) Der Bundesminister für öffentliche Wirtschaft und Verkehr ist in den Angelegenheiten der Zivilluftfahrt im Verhältnis zum Landeshauptmann und zur Austro Control GmbH die sachlich in Betracht kommende Oberbehörde und im Instanzenzug unmittelbar übergeordnet.
+(2) Gegen eine Entscheidung des Landeshauptmannes ist in den Fällen der §§ 9, 126, 128, 129 und 133 eine Berufung nicht zulässig.
+(3) Wenn es im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist, kann der Bundesminister für öffentliche Wirtschaft und Verkehr das Bundesamt für Zivilluftfahrt zur Wahrnehmung von Aufgaben und Befugnissen einschließlich der Entscheidungsbefugnisse hinsichtlich der in den §§ 103 und 108 geregelten Angelegenheiten durch Verordnung ermächtigen.
+
 ## § 140a
 <!-- {"label":"§ 140a","id":"NOR12145789","since":"1969-12-31","amended_by":"BGBl. Nr. 20/1970"} -->
 
@@ -1120,6 +1221,15 @@ Eigener Wirkungsbereich der Gemeinde
 (4) Haupt- oder Generalversammlungen und Aufsichtsratssitzungen von Kapitalgesellschaften, die Zivilluftfahrerschulen, Zivilflugplätze oder Luftverkehrsunternehmen betreiben, sind der Aufsichtsbehörde rechtzeitig und unter Anschluß der für die Beurteilung der vorgesehenen Beschlüsse erforderlichen Unterlagen anzuzeigen.
 (5) Die Aufsichtsbehörde kann zu den in Abs. 4 bezeichneten Haupt- oder Generalversammlungen und Aufsichtsratssitzungen einen rechtskundigen Vertreter entsenden. Dieser ist berechtigt, an den Haupt- oder Generalversammlungen und Aufsichtsratssitzungen mit beratender Stimme teilzunehmen und alle Aufklärungen zu verlangen, die zur Beurteilung der vorgesehenen Beschlüsse erforderlich sind.
 (6) Im übrigen gelten die Bestimmungen des § 104 des Gesetzes vom 6. März 1906, RGBl. Nr. 58, über Gesellschaften mit beschränkter Haftung sinngemäß.
+
+## § 142
+<!-- {"label":"§ 142","id":"NOR12145792","since":"1994-01-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+Flugplankoordinator
+§ 142. (1) Die Flugplankoordinierung dient der vorausplanenden Verteilung nachgefragter Start- und Landezeiten auf die vorhandene Flugplatz- und Flugsicherungskapazität.
+(2) Flugplankoordinierung ist zulässig für Flughäfen im Sinne des § 64 des Luftfahrtgesetzes.
+(3) Wenn es die Verkehrssituation auf einem Flughafen im luftverkehrspolitischen Interesse geboten erscheinen läßt, kann der Bundesminister für öffentliche Wirtschaft und Verkehr für diesen Flughafen einen Flugplankoordinator einsetzen.
+(4) Der Bundesminister für öffentliche Wirtschaft und Verkehr hat unter Berücksichtigung luftverkehrspolitischer Interessen die näheren Voraussetzungen für die Tätigkeit des Flugplankoordinators durch Verordnung festzusetzen. Dabei sind die in der EG-Verordnung Nr. 95/93 vom 18. Jänner 1993 festgelegten Grundsätze zu beachten.
 
 ## § 143
 <!-- {"label":"§ 143","id":"NOR12145793","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
@@ -1142,6 +1252,23 @@ Eigener Wirkungsbereich der Gemeinde
 (1) Der Zivilluftfahrtbeirat ist vom Vorsitzenden mindestens einmal in jedem Kalendervierteljahr sowie außerdem dann einzuberufen, wenn dies die Hälfte der Beiratsmitglieder schriftlich verlangt. Die Beiratsmitglieder sind unter Bekanntgabe der Tagesordnung rechtzeitig einzuberufen.
 (2) Die Sitzungen des Zivilluftfahrtbeirates sind nicht öffentlich. Der Bundesminister für öffentliche Wirtschaft und Verkehr hat die Beiratsmitglieder anläßlich ihrer Bestellung und jedes Ersatzmitglied vor seiner erstmaligen Teilnahme an einer Sitzung mit Handschlag zu verpflichten, über die im Zusammenhang mit ihrer Tätigkeit im Zivilluftfahrtbeirat zu ihrer Kenntnis gelangten Angelegenheiten Stillschweigen zu bewahren.
 (3) Die Beschlüsse des Zivilluftfahrtbeirates werden mit Zweidrittelmehrheit gefaßt, wobei der Vorsitzende oder sein Vertreter nicht mitstimmt.
+
+## § 145
+<!-- {"label":"§ 145","id":"NOR12145795","since":"1994-01-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+§ 145. Einsatzflüge.
+(1) Für Militärluftfahrzeuge im Einsatz
+- a) gemäß § 2 Abs. 1 lit. a und b des Wehrgesetzes 1990, oder
+- b) gegen Luftfahrzeuge, welche die österreichische Lufthoheit verletzen,
+und für Zivilluftfahrzeuge des Bundes, die zur Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit eingesetzt sind, gelten die Bestimmungen betreffend überwachte Lufträume (§ 3), Luftraumbeschränkungen (§ 4), Außenlandungen und Außenabflüge (§ 9), die Zivilflugplatz-Betriebsordnung (§ 74 Abs. 1) und die Luftverkehrsregeln (§ 124) nicht.
+(2) Über den Einflug von Zivilluftfahrzeugen im Sinne des Abs. 1 in Luftraumbeschränkungsgebiete, die gemäß § 5 Abs. 4 zur Abwehr von Verletzungen der Lufthoheit oder zur Vorbereitung eines Einsatzes des Bundesheeres gemäß § 2 Abs. 1 lit. a des Wehrgesetzes, BGBl. Nr. 181/1955, bei Gefahr im Verzuge festgelegt werden, hat das Bundesministerium für Inneres das Einvernehmen mit dem Bundesminister für Landesverteidigung herzustellen.
+(3) Einsatzflüge gemäß Abs. 1 sind von jener Dienststelle, die den Einsatz angeordnet hat, unverzüglich der nächstgelegenen Flugsicherungsstelle (§ 120 Abs. 1) unter Angabe des wahrscheinlichen Flugbereiches anzuzeigen.
+
+## § 145a
+<!-- {"label":"§ 145a","id":"NOR12145796","since":"1994-01-01","amended_by":"BGBl. Nr. 898/1993"} -->
+
+Identifizierungsflüge
+§ 145a. Flüge mit Militärluftfahrzeugen zur Identifizierung von Luftfahrzeugen, die im Verdacht stehen, die österreichische Lufthoheit zu verletzen, sind von der Flugsicherung mit Vorrang zu behandeln.
 
 ## § 148
 <!-- {"label":"§ 148","id":"NOR12145800","since":"1993-12-29"} -->
