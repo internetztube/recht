@@ -385,6 +385,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Auskunftspflicht der Versicherten und der Leistungs(Zahlungs)empfänger**
 § 22. (1) Die Versicherten und die Leistungsempfänger bzw. Zahlungsempfänger (§ 75) haben dem Versicherungsträger auf Anfrage über alle Umstände, die für das Versicherungsverhältnis, die Anspruchsberechtigung sowie die Prüfung und Durchsetzung von Ansprüchen nach den §§ 190 ff. maßgeblich sind, längstens binnen zwei Wochen wahrheitsgemäß Auskunft zu erteilen. Sie haben innerhalb derselben Frist auf Verlangen des Versicherungsträgers auch alle Belege und Aufzeichnungen, die für diese Umstände von Bedeutung sind, zur Einsicht vorzulegen. Insbesondere haben sie alle für die Feststellung der Beiträge und für die Bemessung der Leistungen erforderlichen Auskünfte zu erteilen und die erforderlichen Steuerbescheide und sonstige Einkommensnachweise zur Einsicht vorzulegen.
 (2) Der Versicherungsträger ist berechtigt, die zuständigen Behörden zu verständigen, wenn er im Rahmen seiner Tätigkeit zu dem begründeten Verdacht gelangt, daß eine Übertretung arbeitsrechtlicher, gewerberechtlicher oder steuerrechtlicher Vorschriften vorliegt.
+(3) Die Versicherten sind verpflichtet, dem Versicherungsträger über alle für die Einhebung des Zusatzbeitrages für Angehörige (§ 27c) maßgebenden Umstände Auskunft zu erteilen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12098490","since":"1979-01-01"} -->
@@ -484,6 +485,19 @@ der Beitragsgrundlage zu leisten. Besteht für einen Beitragsmonat eine Pflichtv
 **Abfuhr der Zusatzbeiträge an den Ausgleichsfonds für die Krankenanstaltenfinanzierung**
 § 27b. Der Versicherungsträger hat die in einem Kalendervierteljahr bei ihm eingezahlten Zusatzbeiträge in der Krankenversicherung bis zum 20. des dem jeweiligen Kalendervierteljahr folgenden Kalendermonates an den Ausgleichsfonds für die Krankenanstaltenfinanzierung (§ 447f des Allgemeinen Sozialversicherungsgesetzes) abzuführen. Auf die Abfuhr dieser Zusatzbeiträge ist im übrigen § 63 des Allgemeinen Sozialversicherungsgesetzes anzuwenden.
 
+## § 27c
+<!-- {"label":"§ 27c","id":"NOR40015869","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+**Zusatzbeitrag für Angehörige**
+§ 27c. (1) Für Angehörige (§ 83) ist ein Zusatzbeitrag im Ausmaß von 3,4% der für den Versicherten (die Versicherte) heranzuziehenden Beitragsgrundlage (Pension) zu leisten, für deren Ermittlung § 21 AlVG sinngemäß anzuwenden ist. Der Zusatzbeitrag entfällt zur Gänze auf den (die) Versicherte(n).
+(2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, sofern nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden. Der (die) Versicherte schuldet jedoch den Zusatzbeitrag selbst und hat ihn auf seine (ihre) Gefahr und Kosten selbst einzuzahlen.
+(3) Kein Zusatzbeitrag nach Abs. 1 ist einzuheben
+- 1. für Personen nach § 83 Abs. 2 Z 2 bis 6 und Abs. 4;
+- 2. wenn und solange sich der (die) Angehörige der Erziehung eines oder mehrerer im gemeinsamen Haushalt lebender Kinder nach § 83 Abs. 4 erster Satz widmet oder durch mindestens vier Jahre hindurch gewidmet hat;
+- 3. wenn und solange der (die) Angehörige Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze hat;
+- 4. wenn und solange der (die) Angehörige den Versicherten (die Versicherte) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach dem Bundespflegegeldgesetz oder nach den Bestimmungen der Landespflegegeldgesetze pflegt.
+(4) Der Versicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 16a ASVG) von der Einhebung des Zusatzbeitrages nach Abs. 1 abzusehen oder diesen herabzusetzen. Eine besondere soziale Schutzbedürftigkeit liegt jedenfalls dann vor, wenn das Nettoeinkommen im Sinne des § 149 des (der) Versicherten den Richtsatz nach § 150 Abs. 1 lit. a sublit. aa nicht übersteigt.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12115463","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
@@ -496,7 +510,11 @@ der Beitragsgrundlage zu leisten. Besteht für einen Beitragsmonat eine Pflichtv
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
 § 29. (1) Von jeder an eine der im § 3 Abs. 1 Z 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 3 Abs. 1 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 3,75 vH einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 4 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
-(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 232%, in den Jahren 1999 und 2000 jeweils 250%, im Jahr 2001 220% und in den Jahren 2002 und 2003 jeweils 202%, der gemäß Abs. 1 einbehaltenen Beträge, soweit diese Beträge nicht von gemäß § 8 Abs. 1 Z 1 lit. d des Allgemeinen Sozialversicherungsgesetzes pflichtversicherten Pensionisten (Übergangsgeldbezieher) einbehalten werden, an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen.
+(1a) Personen nach Abs. 1, die Zusatzpensionsleistungen von regelmäßig aus öffentlichen Mitteln finanzierten Rechtsträgern beziehen, haben von diesen Zusatzpensionsleistungen einen Beitrag zu entrichten. Dabei ist
+- 1. der Beitragssatz nach Abs. 1 anzuwenden und
+- 2. die Zusatzpension nur in dem Ausmaß heranzuziehen, als sie zusammen mit der gesetzlichen Pension die monatliche Höchstbeitragsgrundlage nach § 48 nicht übersteigt.
+Der Beitrag ist von der die Zusatzpensionsleistung auszahlenden Stelle einzubehalten und am Ende eines jeden Kalenderjahres an den jeweils zuständigen Krankenversicherungsträger zu überweisen. Als öffentliche Mittel im Sinne des ersten Satzes gelten insbesondere Steuern, Abgaben, Pflichtbeiträge und Umlagen.
+(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 231%, in den Jahren 1999 und 2000 jeweils 250%, im Jahr 2001 219% und in den Jahren 2002 und 2003 jeweils 201%, der gemäß Abs. 1 einbehaltenen Beträge, soweit diese Beträge nicht von gemäß § 8 Abs. 1 Z 1 lit. d des Allgemeinen Sozialversicherungsgesetzes pflichtversicherten Pensionisten (Übergangsgeldbezieher) einbehalten werden, an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12116022","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1998"} -->
@@ -542,7 +560,7 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 (6) Die Weiterversicherten haben als Beitrag 22,8% der Beitragsgrundlage zu leisten, soweit im Abs. 9 nicht anderes bestimmt wird.
 (7) Für die Höherversicherung sind Beiträge in einer vom Versicherten gewählten Höhe zu entrichten; der jährliche Beitrag darf sechs Siebentel der doppelten Höchstbeitragsgrundlage gemäß § 48 Abs. 3 nicht übersteigen.
 (8) Die Beiträge nach den Abs. 6 und 7 sind vom Versicherten selbst zu tragen, soweit im folgenden Absatz nichts anderes bestimmt wird. Die Beiträge zur Weiterversicherung sind zu Beginn eines jeden Kalendermonates fällig. Die Beiträge zur Höherversicherung sind spätestens am 31. Dezember des Jahres einzuzahlen, für das sie gelten.
-(9) Weiterversicherte nach § 12, die aus einer Pflichtversicherung ausgeschieden sind, um einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld in Höhe der Stufe 5, 6 oder 7 gemäß § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter gänzlicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung zu pflegen, haben nur einen Beitragsteil in der Höhe von 10,25% der Beitragsgrundlage selbst zu tragen; der verbleibende Beitragsteil in der Höhe von 12,55% der Beitragsgrundlage ist aus Mitteln des Bundes zu tragen. Eine solche Beitragstragung durch den Bund kommt pro Pflegefall nur für eine einzige Person in Betracht und erfolgt auch während eines zeitweiligen stationären Pflegeaufenthaltes der pflegebedürftigen Person.
+(9) Weiterversicherte nach § 12, die aus einer Pflichtversicherung ausgeschieden sind, um einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter gänzlicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung zu pflegen, haben nur einen Beitragsteil in der Höhe von 10,25% der Beitragsgrundlage selbst zu tragen; der verbleibende Beitragsteil in der Höhe von 12,55% der Beitragsgrundlage ist aus Mitteln des Bundes zu tragen. Eine solche Beitragstragung durch den Bund kommt pro Pflegefall nur für eine einzige Person in Betracht und erfolgt auch während eines zeitweiligen stationären Pflegeaufenthaltes der pflegebedürftigen Person.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40022463","since":"2001-01-01","amended_by":"BGBl. I Nr. 100/2001"} -->
@@ -595,7 +613,7 @@ des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind 
 <!-- {"label":"§ 36","id":"NOR40015872","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Erstattung von Beiträgen in der Krankenversicherung**
-§ 36. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung, einschließlich der Sonderzahlungen, die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 48 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten vom leistungszuständigen Versicherungsträger mit 4% zu erstatten.
+§ 36. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung, einschließlich der Sonderzahlungen, die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 48 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so ist der Beitrag zur Krankenversicherung, der auf den Überschreitungsbetrag entfällt, dem Versicherten vom leistungszuständigen Versicherungsträger mit 4%, soweit jedoch ein Zusatzbeitrag nach § 27c geleistet wurde, mit 7,4% zu erstatten.
 (2) Als Monate der Pflichtversicherung in der Krankenversicherung gemäß Abs. 1 sind alle Kalendermonate zu zählen, in denen der (die) Versicherte zumindest für einen Tag in der Krankenversicherung pflichtversichert war.
 (3) Der (die) Versicherte kann bei sonstigem Ausschluß bis zum Ablauf des dem Beitragsjahr drittfolgenden Kalenderjahres für die im Beitragsjahr fällig gewordenen Beiträge bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft den Antrag auf Erstattung stellen. Ein Antrag kann auch für die folgenden Beitragsjahre gestellt werden.
 (4) Der dem Versicherten zu erstattende Betrag ist nach dem Verhältnis der Summen aller Beitragsgrundlagen der Pflichtversicherung nach diesem Bundesgesetz bzw. aller Beitragsgrundlagen der Pflichtversicherung einschließlich der Sonderzahlungen nach dem Allgemeinen Sozialversicherungsgesetz aufzuteilen. Die Sozialversicherungsanstalt der gewerblichen Wirtschaft hat Anspruch auf Ersatz des Anteils des Krankenversicherungsträgers nach dem Allgemeinen Sozialversicherungsgesetz.
@@ -2114,7 +2132,7 @@ zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 
 
 **Kinderzuschüsse**
 § 144. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und der Erwerbsunfähigkeit gebührt für jedes Kind (§ 128) ein Kinderzuschuß. Für die Dauer des Anspruches auf Kinderzuschuß gebührt für ein und dasselbe Kind kein weiterer Kinderzuschuß. Über das vollendete 18. Lebensjahr wird der Kinderzuschuß nur auf besonderen Antrag gewährt.
-(2) Der Kinderzuschuß beträgt 300 S monatlich.
+(2) Der Kinderzuschuß beträgt 400 S monatlich.
 
 ## § 145
 <!-- {"label":"§ 145","id":"NOR40012029","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
