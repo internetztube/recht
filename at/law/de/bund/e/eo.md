@@ -891,6 +891,14 @@ Eine Überweisung des gepfändeten Anspruches an Zahlungsstatt ist nicht zuläss
 **§. 329.**
 Die Bestimmung des §. 307 gilt auch in Bezug auf Ansprüche auf Herausgabe und Leistung körperlicher Sachen. Wenn sich die zu leistende Sache zu gerichtlichem Erlage nicht eignet, hat der Drittschuldner beim Executionsgerichte um Bestellung eines Verwahrers oder Verwalters einzuschreiten und letzterem die Sache herauszugeben.
 
+## § 330
+<!-- {"label":"§ 330","id":"NOR12021280","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+**Vierte Abtheilung.**
+**Execution auf andere Vermögensrechte.**
+**Der Execution entzogene Rechte.**
+§ 330. Der Anspruch auf Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse (§§ 81 bis 96 Ehegesetz) ist, soweit er nicht durch Vertrag oder Vergleich anerkannt oder gerichtlich geltend gemacht worden ist, der Pfändung nicht unterworfen.
+
 ## § 336
 <!-- {"label":"§ 336","id":"NOR12021286","since":"1898-01-01"} -->
 

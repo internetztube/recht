@@ -427,6 +427,14 @@ Besitzstörungsklagen (§. 49, Z 4 (Anm.: richtig: § 49 Abs. 2 Z 4)) können, s
 **§. 102.**
 Unter mehreren zuständigen Gerichten hat der Kläger die Wahl; dieselbe ist mit der Zustellung der Klage an den Beklagten vollzogen.
 
+## § 104a
+<!-- {"label":"§ 104a","id":"NOR12020894","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+**Dritter Theil.**
+**Von der Gerichtsbarkeit in Geschäften außer Streitsachen.**
+**Sachliche Zuständigkeit**
+§ 104a. Soweit nicht anderes bestimmt ist, sind in Geschäften außer Streitsachen die Bezirksgerichte sachlich zuständig.
+
 ## § 105
 <!-- {"label":"§ 105","id":"NOR12020896","since":"1920-04-02","amended_by":"StGBl. Nr. 116/1920"} -->
 

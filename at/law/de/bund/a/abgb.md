@@ -3309,6 +3309,14 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 **Abweichungen von der allgemeinen Erbfolgeordnung.**
 § 761. Die Abweichungen von der in diesem Hauptstücke bestimmten gesetzlichen Erbfolge in Rücksicht auf Bauerngüter, und die Verlassenschaft geistlicher Personen sind in den politischen Gesetzen enthalten.
 
+## § 762
+<!-- {"label":"§ 762","id":"NOR12018488","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+**Vierzehntes Hauptstück.**
+**Von dem Pflichttheile und der Anrechnung in den Pflicht- oder Erbtheil.**
+**Welchen Personen als Notherben ein Pflichttheil gebühre.**
+§ 762. Die Personen, die der Erblasser in der letzten Anordnung bedenken muß, sind seine Kinder, in Ermangelung solcher seine Eltern, und der Ehegatte.
+
 ## § 763
 <!-- {"label":"§ 763","id":"NOR12018489","since":"1812-01-01"} -->
 
@@ -3318,6 +3326,12 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 <!-- {"label":"§ 764","id":"NOR12018490","since":"1812-01-01"} -->
 
 § 764. Der Erbtheil, welchen diese Personen zu fordern berechtigt sind, heißt: Pflichttheil; sie selbst werden in dieser Rücksicht Notherben genannt.
+
+## § 765
+<!-- {"label":"§ 765","id":"NOR12018482","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+**In welchem Betrage,**
+§ 765. Als Pflichtteil gebührt jedem Kind und dem Ehegatten die Hälfte dessen, was ihm nach der gesetzlichen Erbfolge zugefallen wäre.
 
 ## § 766
 <!-- {"label":"§ 766","id":"NOR12018491","since":"1812-01-01"} -->
@@ -3388,6 +3402,11 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 
 § 780. Die Abstämmlinge eines enterbten Kindes sind bloß befugt, den Pflichttheil zu verlangen, dies aber auch, wenn der Enterbte den Erblasser überlebt hat.
 
+## § 781
+<!-- {"label":"§ 781","id":"NOR12018506","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+§ 781. Werden der Ehegatte oder die Eltern mit Stillschweigen übergangen, so können sie nur den Pflichtteil fordern.
+
 ## § 782
 <!-- {"label":"§ 782","id":"NOR12018507","since":"1812-01-01"} -->
 
@@ -3398,6 +3417,13 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 
 **Art der Ausmessung und Berechnung des Pflichttheiles;**
 § 784. Um den Pflichtteil richtig ausmessen zu können, werden alle zur Verlassenschaft gehörigen beweglichen und unbeweglichen Sachen, alle Rechte und Forderungen, welche der Erblasser auf seine Nachfolger frei zu vererben befugt war, selbst alles, was ein Erbe oder Legatar in die Masse schuldig ist, genau beschrieben und geschätzt. Den Noterben steht frei, der Schätzung beizuwohnen und ihre Erinnerungen dabei zu machen. Auf eine Feilbietung der Verlassenschaftsstücke zur Erhebung des wahren Wertes kann von ihnen nicht gedrungen werden. Schulden und andere Lasten, welche schon bei Lebzeiten des Erblassers auf dem Vermögen hafteten, werden von der Masse abgerechnet.
+
+## § 785
+<!-- {"label":"§ 785","id":"NOR12018510","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+§ 785. (1) Auf Verlangen eines pflichtteilsberechtigten Kindes oder des pflichtteilsberechtigten Ehegatten sind bei der Berechnung des Nachlasses Schenkungen des Erblassers in Anschlag zu bringen. Der Gegenstand der Schenkung ist dem Nachlaß mit dem Wert hinzuzurechnen, der für die Anrechnung nach § 794 maßgebend ist.
+(2) Das Recht nach Abs. 1 steht einem Kind nur hinsichtlich solcher Schenkungen zu, die der Erblasser zu einer Zeit gemacht hat, zu der er ein pflichtteilsberechtigtes Kind gehabt hat, dem Ehegatten nur hinsichtlich solcher Schenkungen, die während seiner Ehe mit dem Erblasser gemacht worden sind.
+(3) In jedem Fall bleiben Schenkungen unberücksichtigt, die der Erblasser aus Einkünften ohne Schmälerung seines Stammvermögens, zu gemeinnützigen Zwecken, in Entsprechung einer sittlichen Pflicht oder aus Rücksichten des Anstandes gemacht hat. Gleiches gilt für Schenkungen, die früher als zwei Jahre vor dem Tod des Erblassers an nicht pflichtteilsberechtigte Personen gemacht worden sind.
 
 ## § 786
 <!-- {"label":"§ 786","id":"NOR12018511","since":"1812-01-01"} -->
@@ -3410,6 +3436,11 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 **Anrechnung zum Pflichttheile;**
 § 787. (1) Alles, was die Notherben durch Legate oder andere Verfügungen des Erblassers wirklich aus der Verlassenschaft erhalten, wird bey Bestimmung ihres Pflichttheiles in Rechnung gebracht.
 (2) Wenn bei Bestimmung des Pflichtteiles Schenkungen in Anschlag zu bringen sind, muß sich jeder Noterbe auf die dadurch bewirkte Erhöhung seines Pflichtteiles die nach § 785 zum Nachlasse hinzuzurechnenden Geschenke anrechnen lassen, die er selbst vom Erblasser erhalten hat.
+
+## § 789
+<!-- {"label":"§ 789","id":"NOR12018514","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+§ 789. Überhaupt sind in den Pflichtteil die als Vorschuß darauf geleisteten Zuwendungen des Erblassers unter Lebenden einzurechnen; in den Pflichtteil des Ehegatten außerdem alles, was er als gesetzliches Vorausvermächtnis (§ 758) erhält.
 
 ## § 790
 <!-- {"label":"§ 790","id":"NOR12018515","since":"1812-01-01"} -->
@@ -3442,6 +3473,12 @@ daß jede spätere Anordnung überhaupt, oder, wenn sie nicht mit einem bestimmt
 
 **Anspruch des Notherben auf den notwendigen,**
 § 795. Einem Notherben, der von seinem Pflichttheile selbst gesetzmäßig ausgeschlossen wird, muß doch immer der nothwendige Unterhalt ausgemessen werden.
+
+## § 796
+<!-- {"label":"§ 796","id":"NOR12018521","since":"1978-07-01"} -->
+
+**und des Ehegatten auf den Unterhalt**
+§ 796. Der Ehegatte hat, außer in den Fällen der §§ 759 und 795, solange er sich nicht wiederverehelicht, an die Erben bis zum Wert der Verlassenschaft einen Anspruch auf Unterhalt nach den sinngemäß anzuwendenden Grundsätzen des § 94. In diesen Anspruch ist alles einzurechnen, was der Ehegatte nach dem Erblasser durch vertragliche oder letztwillige Zuwendung, als gesetzlichen Erbteil, als Pflichtteil, durch öffentlich-rechtliche oder privatrechtliche Leistung erhält; desgleichen eigenes Vermögen des Ehegatten oder Erträgnisse einer von ihm tatsächlich ausgeübten oder einer solchen Erwerbstätigkeit, die von ihm den Umständen nach erwartet werden kann.
 
 ## § 797
 <!-- {"label":"§ 797","id":"NOR12018522","since":"1812-01-01"} -->
@@ -5953,6 +5990,32 @@ Von den Ehe-Pacten.
 
 § 1236. Besitzt ein Ehegatte ein unbewegliches Gut, und wird das Recht des andern Ehegatten zur Gemeinschaft in die öffentlichen Bücher eingetragen; so erhält dieser durch die Eintragung auf die Hälfte der Substanz des Gutes ein dingliches Recht, vermöge dessen der eine Ehegatte über diese Hälfte keine Anordnung machen kann; auf die Nutzungen aber während der Ehe erhält er durch die Einverleibung keinen Anspruch. Nach dem Tode des Ehegatten gebührt dem überlebenden Theile sogleich das freye Eigenthum seines Antheiles. Doch kann eine solche Einverleibung den auf das Gut früher eingetragenen Gläubigern nicht zum Nachtheile gereichen.
 
+## § 1237
+<!-- {"label":"§ 1237","id":"NOR12018979","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+**5. Gesetzlicher ehelicher Güterstand.**
+§1237. Haben Eheleute über die Verwendung ihres Vermögens keine besondere Uebereinkunft getroffen, so behält jeder Ehegatte sein voriges Eigenthumsrecht, und auf das, was ein jeder Theil während der Ehe erwirbt, und auf was immer für eine Art überkommt, hat der andere keinen Anspruch.
+
+## § 1238
+<!-- {"label":"§ 1238","id":"NOR12018980","since":"1978-07-01"} -->
+
+§1238. (Anm.: Aufgehoben durch Art.I Z13 BGBl. Nr.280/1978.)
+
+## § 1239
+<!-- {"label":"§ 1239","id":"NOR12018981","since":"1978-07-01"} -->
+
+§1239. (Anm.: Aufgehoben durch Art.I Z13 BGBl. Nr.280/1978.)
+
+## § 1240
+<!-- {"label":"§ 1240","id":"NOR12018982","since":"1978-07-01"} -->
+
+§1240. (Anm.: Aufgehoben durch Art.I Z13 BGBl. Nr.280/1978.)
+
+## § 1241
+<!-- {"label":"§ 1241","id":"NOR12018983","since":"1978-07-01"} -->
+
+§1241. (Anm.: Aufgehoben durch Art.I Z13 BGBl. Nr.280/1078.)
+
 ## § 1242
 <!-- {"label":"§ 1242","id":"NOR12018984","since":"1812-01-01"} -->
 
@@ -7315,6 +7378,11 @@ Insonderheit durch Verzögerung der Zahlung.
 - 5. der Dienstnehmer wegen des Entgelts und des Auslagenersatzes aus den Dienstverträgen von Hilfsarbeitern, Taglöhnern, Dienstboten und allen Privatbediensteten, sowie der Dienstgeber wegen der auf solche Forderungen gewährten Vorschüsse;
 - 6. der Ärzte, Tierärzte, Hebammen, der Privatlehrer, der Rechtsanwälte, Notare, Patentanwälte und aller anderen zur Besorgung gewisser Angelegenheiten öffentlich bestellten Personen wegen Entlohnung ihrer Leistungen und Ersatzes ihrer Auslagen, sowie der Parteien wegen der Vorschüsse an diese Personen.
 
+## § 1486a
+<!-- {"label":"§ 1486a","id":"NOR12019233","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+§1486a. Der Anspruch eines Ehegatten auf Abgeltung seiner Mitwirkung im Erwerb des anderen (§98) verjährt in drei Jahren vom Ende des Monats, in dem die Leistung erbracht worden ist.
+
 ## § 1487
 <!-- {"label":"§ 1487","id":"NOR12019234","since":"1916-04-01","amended_by":"RGBl. Nr. 69/1916"} -->
 
@@ -7357,6 +7425,11 @@ Insonderheit durch Verzögerung der Zahlung.
 
 **Hemmung der Verjährung.**
 §1494. Gegen solche Personen, welche aus Mangel ihrer Geisteskräfte ihre Rechte selbst zu verwalten unfähig sind, wie gegen Pupillen, Wahn- oder Blödsinnige, kann die Ersitzungs- oder Verjährungszeit, dafern diesen Personen keine gesetzlichen Vertreter bestellt sind, nicht anfangen. Die einmahl angefangene Ersitzungs- oder Verjährungszeit läuft zwar fort; sie kann aber nie früher als binnen zwey Jahren nach den gehobenen Hindernissen vollendet werden.
+
+## § 1495
+<!-- {"label":"§ 1495","id":"NOR12019272","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
+
+§1495. Auch zwischen Ehegatten, dann zwischen Kindern oder Pflegebefohlenen, und ihren Aeltern oder Vormündern kann, so lange erstere in ehelicher Verbindung, letztere unter älterlicher oder vormundschaftlicher Gewalt stehen, die Ersitzung oder Verjährung weder angefangen, noch fortgesetzt werden. Das gilt nicht für die Ansprüche eines Ehegatten auf Abgeltung seiner Mitwirkung im Erwerb des anderen (§98); doch wird die Verjährung so lange gehemmt, als zwischen den Ehegatten ein gerichtliches Verfahren zur Entscheidung über einen Anspruch im Sinn des §100 anhängig ist und gehörig fortgesetzt wird.
 
 ## § 1496
 <!-- {"label":"§ 1496","id":"NOR12019243","since":"1812-01-01"} -->
