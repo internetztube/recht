@@ -1994,6 +1994,12 @@ Ursachen der Unfähigkeit zu testiren:
 **5) Ordensgelübde;**
 § 573. Ordenspersonen sind in der Regel nicht befugt, zu testiren: allein, wenn der Orden eine besondere Begünstigung, daß seine Glieder testiren können, erlangt hat; wenn Ordenspersonen die Auflösung von den Gelübden erhalten haben; wenn sie durch Aufhebung ihres Ordens, Stiftes oder Klosters aus ihrem Stande getreten sind; oder, wenn sie in einem solchen Verhältnisse angestellt sind, daß sie vermöge der politischen Verordnungen nicht mehr als Angehörige des Ordens, Stiftes oder Klosters angesehen werden, sondern vollständiges Eigenthum erwerben können; so ist es ihnen erlaubt, durch Erklärung des letzten Willens darüber zu verfügen.
 
+## § 574
+<!-- {"label":"§ 574","id":"NOR12018300","since":"1868-01-03"} -->
+
+6) Schwere Criminal-Strafe;
+§ 574. (Anm.: Aufgehoben durch § 5, RGBl. Nr. 131/1867)
+
 ## § 575
 <!-- {"label":"§ 575","id":"NOR12018301","since":"1812-01-01"} -->
 
@@ -3092,6 +3098,11 @@ Gemeinschaftliche Rechte der Theilhaber.
 <!-- {"label":"§ 867","id":"NOR12018590","since":"1812-01-01"} -->
 
 § 867. Was zur Gültigkeit eines Vertrages mit einer unter der besondern Vorsorge der öffentlichen Verwaltung stehenden Gemeinde, (§. 27) oder ihren einzelnen Gliedern und Stellvertretern erfordert werde, ist aus der Verfassung derselben und den politischen Gesetzen zu entnehmen (§ 290).
+
+## § 868
+<!-- {"label":"§ 868","id":"NOR12018591","since":"1868-01-03"} -->
+
+§ 868. (Anm.: Aufgehoben durch § 5, RGBl. Nr. 131/1867)
 
 ## § 869
 <!-- {"label":"§ 869","id":"NOR12018592","since":"1812-01-01"} -->
