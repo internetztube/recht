@@ -54,11 +54,11 @@ language_status: "official"
 § 6. Wird nur ein Teil eines Grundbesitzes enteignet, so ist bei der Ermittlung der Entschädigung nicht nur auf den Wert des abzutretenden Grundstückes, sondern auch auf die Verminderung des Wertes, die der zurückbleibende Teil des Grundbesitzes erleidet, Rücksicht zu nehmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12038003","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 7","id":"NOR12040617","since":"1999-07-01","amended_by":"BGBl. I Nr. 156/1998"} -->
 
 § 7. (1) Bei der Ermittlung der Entschädigung ist auf Verhältnisse keine Rücksicht zu nehmen, die ersichtlich in der Absicht hervorgerufen worden sind, sie als Grundlage für die Erhöhung der Ansprüche auf Entschädigung zu benützen.
 (2) Der Wert der besonderen Vorliebe, dann eine Werterhöhung, die der Gegenstand der Enteignung infolge der Anlage der Eisenbahn erfährt, bleiben bei der Berechnung der Entschädigung außer Betracht.
-(3) Dem Enteigneten gebührt zur Abgeltung von Aufwendungen, die ihm durch rechtsfreundliche Vertretung oder sachverständige Beratung im Verwaltungsverfahren entstehen können, eine Pauschalvergütung von 1,5 vH der Enteignungsentschädigung, mindestens aber 5 000 S, ohne daß es eines Nachweises bedarf.
+(Anm.: Abs. 3 aufgehoben durch VfGH, BGBl. I Nr. 156/1998)
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12025353","since":"1954-04-15"} -->
