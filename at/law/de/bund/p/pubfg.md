@@ -115,13 +115,13 @@ Ihm gehören an:
 (7) Der Beirat hat sich eine Geschäftsordnung zu geben, deren Zustandekommen einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen bedarf.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12010879","since":"1984-09-21"} -->
+<!-- {"label":"§ 10","id":"NOR12016988","since":"1998-01-31","amended_by":"BGBl. I Nr. 35/1998"} -->
 
-§ 10. (1) Verlegern periodischer Druckschriften, deren Förderung unter Bedachtnahme auf ein Gutachten des Beirates (§ 9) von der Bundesregierung beschlossen wird, gebühren nach Maßgabe der im jährlichen Bundsfinanzgesetz hiefür vorgesehenen Mittel - unbeschadet der Abs. 4 und 5 - Förderungsbeträge. Die Förderung wird jeweils nur für ein Finanzjahr bewilligt. (BGBl. Nr. 357/1982, Art. I Z 8)
-(2) Die Förderung beträgt mindestens 4 vT, höchstens jedoch 4 vH der im Bundesfinanzgesetz hiefür vorgesehenen Mittel. Sie ist im Einzelfall unter Bedachtnahme auf ein Gutachten des Beirates unter Berücksichtigung des Umfanges, der Auflage, der Ausstattung und der wirtschaftlichen Lage einer periodischen Druckschrift festzusetzen, wobei auf die Erhaltung der Vielfalt und Vielzahl zu achten ist. (BGBl. Nr. 357/1982, Art. I Z 9)
+§ 10. (1) Verlegern periodischer Druckschriften, deren Förderung unter Bedachtnahme auf ein Gutachten des Beirates (§ 9) von der Bundesregierung beschlossen wird, gebühren nach Maßgabe der im jährlichen Bundesfinanzgesetz hiefür vorgesehenen Mittel - unbeschadet der Abs. 4 und 5 - Förderungsbeträge. Die Förderung wird jeweils nur für ein Finanzjahr bewilligt.
+(2) Die Förderung beträgt mindestens 4 vT, höchstens jedoch 4 vH der im Bundesfinanzgesetz hiefür vorgesehenen Mittel. Sie ist im Einzelfall unter Bedachtnahme auf ein Gutachten des Beirates unter Berücksichtigung des Umfanges, der Auflage, der Ausstattung und der wirtschaftlichen Lage einer periodischen Druckschrift festzusetzen, wobei auf die Erhaltung der Vielfalt und Vielzahl zu achten ist.
 (3) (Entfällt; BGBl. Nr. 357/1982, Art. I Z 10)
-(4) Sollte der Gesamtbetrag der nach Abs. 2 zu gewährenden Zuwendungen an die als förderungswürdig festgestellten Verleger die Höhe der vorgesehenen Mittel überschreiten, so sind die gemäß Abs. 2 zu gewährenden Förderungsbeträge anteilsmäßig zu kürzen. (BGBl. Nr. 357/1982, Art. I Z 11)
-(5) Sollten die zur Förderung periodischer Druckschriften vorgesehenen Mittel den Gesamtbetrag der nach Abs. 2 zu gewährenden Zuwendungen übersteigen, so können die Förderungsbeträge entsprechend erhöht werden. (BGBl. Nr. 357/1982, Art. I Z 12)
+(4) Sollte der Gesamtbetrag der nach Abs. 2 zu gewährenden Zuwendungen an die als förderungswürdig festgestellten Verleger die Höhe der vorgesehenen Mittel überschreiten, so sind die gemäß Abs. 2 zu gewährenden Förderungsbeträge anteilsmäßig zu kürzen.
+(5) Sollten die zur Förderung periodischer Druckschriften vorgesehenen Mittel den Gesamtbetrag der nach Abs. 2 zu gewährenden Zuwendungen übersteigen, so können die Förderungsbeträge entsprechend erhöht werden.
 (6) § 4 Abs. 3 und § 5 sind sinngemäß anzuwenden.
 
 ## § 11
@@ -130,12 +130,12 @@ Ihm gehören an:
 § 11. Die Bundesregierung hat dem Hauptausschuß des Nationalrates jährlich, spätestens bis 31. März des folgenden Haushaltsjahres, die Gründe ihrer Beschlüsse vorzulegen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12016408","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 12","id":"NOR12016989","since":"1998-01-31","amended_by":"BGBl. I Nr. 35/1998"} -->
 
 **ABSCHNITT III**
 § 12. (1) § 2 Abs. 3 gilt in den Jahren 1973 bis 1978 mit der Maßgabe, daß bis zu 50 vH der den Rechtsträgern gewährten Förderungsmittel für unbewegliches Vermögen aufgewendet werden dürfen, das der Unterbringung dieser Rechtsträger dient.
 (2) § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Jänner 1996 in Kraft.
-(3) Der Titel, § 2 Abs. 2 letzter Satz, § 3 Abs. 2 zweiter Satz, § 7 Abs. 1 bis 4, § 9 Abs. 1 bis 7 und die Paragraphenbezeichnung des neuen § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997 treten mit 1. Jänner 1998 in Kraft.
+(3) Der Titel, § 2 Abs. 2 letzter Satz, § 3 Abs. 2 dritter Satz, § 7 Abs. 1 bis 4, § 9 Abs. 1 bis 7 und die Paragraphenbezeichnung des neuen § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997 treten mit 1. Jänner 1998 in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12016409","since":"1998-01-01","amended_by":"BGBl. I Nr. 130/1997"} -->
