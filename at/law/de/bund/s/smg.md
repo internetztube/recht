@@ -458,13 +458,14 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 § 46. Wird in anderen Bundesgesetzen auf eine Bestimmung des Suchtgiftgesetzes 1951 verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes eine neue Bestimmung wirksam wird, so ist dieser Verweis auf die entsprechende neue Bestimmung zu beziehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12141056","since":"1998-01-01"} -->
+<!-- {"label":"§ 47","id":"NOR12142287","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 § 47. (1) Dieses Bundesgesetz tritt, sofern Abs. 2 nicht anderes bestimmt, mit 1. Jänner 1998 in Kraft.
 (2) § 10 Abs. 2 tritt mit 1. Jänner 1998 oder, sofern Artikel 75 des Schengener Durchführungsübereinkommens von 1990 am 1. Jänner 1998 noch nicht in Kraft gesetzt ist, gleichzeitig mit dessen Inkraftsetzung in Kraft.
 (3) Das Suchtgiftgesetz 1951 tritt mit Ablauf des 31. Dezember 1997 außer Kraft.
 (4) Durchführungsverordnungen zu diesem Bundesgesetz dürfen bereits vor dem 1. Jänner 1998 erlassen werden. Sie dürfen jedoch, sofern Abs. 5 nicht anderes bestimmt, frühestens mit diesem Tag in Kraft gesetzt werden.
 (5) Regelungen gemäß § 10 Abs. 2 dürfen frühestens mit Inkraftsetzung des Artikels 75 des Schengener Durchführungsübereinkommens von 1990 in Kraft gesetzt werden.
+(6) Die §§ 13 Abs. 2 und 25 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12141057","since":"1998-01-01"} -->
