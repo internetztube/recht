@@ -12,6 +12,12 @@ language_status: "official"
 
 # Vorarlberger Grundbuchsanlegungsreichsgesetz
 
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12022788","since":"1925-01-01"} -->
+
+Artikel III.
+(Anm.: Aufgehoben durch § 1 PortfreiheitsaufhebungsG, BGBl. Nr. 462/1924.)
+
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12022789","since":"1900-03-15"} -->
 
