@@ -203,48 +203,48 @@ Bezüge
 (4) Außer den Monatsbezügen gebührt dem Bediensteten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Bediensteter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienstverhältnis jedenfalls der Monat des Ausscheidens.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12103772","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 21","id":"NOR12104643","since":"1990-04-01","amended_by":"BGBl. Nr. 180/1990"} -->
 
 Gehalt
 § 21. (1) Das Gehalt des Bediensteten wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt.
 (2) Das Gehalt beträgt:
-----------+----------------------------------------------------------
-I in der Verwendungsgruppe
-in der I----------------------------------------------------------
-Gehalts- I A B C D
-stufe I----------------------------------------------------------
-I Schilling
-----------+----------------------------------------------------------
-1 17 297 13 134 11 553 10 295
-2 17 699 13 414 11 754 10 478
-3 18 097 13 692 11 956 10 658
-4 18 498 13 983 12 157 10 841
-5 18 900 14 274 12 357 11 024
-6 19 482 14 886 12 790 11 387
-7 20 066 15 495 13 041 11 599
-8 20 643 16 107 13 289 11 808
-9 21 227 16 715 13 539 12 023
-10 21 807 17 326 13 791 12 232
-11 22 550 17 934 14 052 12 455
-12 23 292 18 412 14 311 12 680
-13 24 032 18 887 14 580 12 909
-14 24 774 19 362 14 857 13 137
-15 25 517 19 836 15 125 13 367
-16 26 259 20 312 15 401 13 594
-17 27 001 20 788 15 672 13 830
-18 27 744 21 264 15 943 14 065
-19 29 201 22 380 16 660 14 626
-20 30 663 23 498 17 377 15 201
+--------------------------------------------------------------------
+in der Verwendungsgruppe
+in der -------------------------------------------------------------
+Ge- A B C D
+halts- -------------------------------------------------------------
+stufe Schilling
+--------------------------------------------------------------------
+1 17 647 13 484 11 903 10 645
+2 18 049 13 764 12 104 10 828
+3 18 447 14 042 12 306 11 008
+4 18 848 14 333 12 507 11 191
+5 19 250 14 624 12 707 11 374
+6 19 832 15 236 13 140 11 737
+7 20 416 15 845 13 391 11 949
+8 20 993 16 457 13 639 12 158
+9 21 577 17 065 13 889 12 373
+10 22 157 17 676 14 141 12 582
+11 22 900 18 284 14 402 12 805
+12 23 642 18 762 14 661 13 030
+13 24 382 19 237 14 930 13 259
+14 25 124 19 712 15 207 13 487
+15 25 867 20 186 15 475 13 717
+16 26 609 20 662 15 751 13 944
+17 27 351 21 138 16 022 14 180
+18 28 094 21 614 16 293 14 415
+19 29 551 22 730 17 010 14 976
+20 31 013 23 848 17 727 15 551
 (3) Das Gehalt beginnt, soweit im folgenden nicht anderes bestimmt ist, mit der Gehaltsstufe 1.
 (4) Dem Bediensteten der Verwendungsgruppe D gebührt bis zur Vollendung des 18. Lebensjahres anstelle des Gehaltes nach den Abs. 1 und 2 ein Gehalt in nachstehender Höhe:
-------------------+-------------------------+------------------------
-vom I bis zum I
-------------------+-------------------------I
-vollendeten Lebensjahr I Schilling
-------------------+-------------------------+------------------------
-- I 16 I 5 079
-16 I 17 I 7 331
-17 I 18 I 9 555
+-------------------------------------------------------
+vom bis zum
+--------------------------- Schilling
+vollendeten Lebensjahr
+-------------------------------------------------------
+-- 16 5 429
+16 17 7 681
+17 18 9 905
 (5) Abweichend von den Abs. 1 bis 4 ist das Gehalt der sonstigen Bediensteten bis zur Vollendung des 18. Lebensjahres nach dem Gehalt der Gehaltsstufe 1 abzüglich des Unterschiedsbetrages zwischen den Gehaltsstufen 1 und 2 zu bemessen.
 
 ## § 22
@@ -1215,6 +1215,15 @@ I Schilling
 <!-- {"label":"§ 93","id":"NOR12102163","since":"1986-06-12"} -->
 
 § 93. Bedienstete, die am 13. März 1938 in einem Vertragsverhältnis bei einem Betrieb gestanden sind, der über den Eigentumsstand der Österreichischen Bundesforste am 13. März 1938 hinaus im Zuge der Liquidierung der Reichsforstverwaltung oder durch besondere Verfügung in das Eigentum oder in die Verwaltung der Österreichischen Bundesforste übernommen werden, sind auf ihr Verlangen so zu behandeln, als ob sie während ihrer gesamten Beschäftigung in diesem Betrieb in einem Dienstverhältnis zu den Österreichischen Bundesforsten gestanden wären. Stellen sie dieses Verlangen nicht, so können mit ihnen unter Berücksichtigung der bisherigen Vertragsbestimmungen von diesem Bundesgesetz abweichende Sondervereinbarungen getroffen werden.
+
+## § 93a
+<!-- {"label":"§ 93a","id":"NOR12104645","since":"1990-04-01","amended_by":"BGBl. Nr. 180/1990"} -->
+
+§ 93a. (1) Das monatliche Sonderentgelt (mit Ausnahme allfälliger Zulagen) jener vollbeschäftigten Bediensteten, mit denen vor dem 1. April 1990 gemäß § 70 ein Sondervertrag abgeschlossen worden ist, wird ab 1. April 1990 um 350 S erhöht. Das monatliche Sonderentgelt (mit Ausnahme allfälliger Zulagen) jener teilbeschäftigten Bediensteten, mit denen vor dem 1. April 1990 gemäß § 70 ein Sondervertrag abgeschlossen worden ist, wird ab 1. April 1990 um jenen Hundertsatz des Betrages von 350 S erhöht, der ihrem Beschäftigungsausmaß entspricht.
+(2) Ergeben sich bei der Anwendung des Abs. 1 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch im Endergebnis Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen. Die nach den Abs. 1 erforderlichen Maßnahmen bedürfen nicht der im § 70 vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
+(3) Eine Erhöhung nach Abs. 1 ist jedoch nur dann vorzunehmen, wenn
+- 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
+- 2. im Sondervertrag die Erhöhung des Sonderentgeltes nicht an andere Anlaßfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12102164","since":"1986-06-12"} -->
