@@ -98,14 +98,14 @@ language_status: "official"
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12052939","since":"1994-01-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
-§ 6. Steuersatz.
+**§ 6. Steuersatz.**
 (1) Die Steuer beträgt:
 - 1. bei der Lebens- und Invaliditätsversicherung (Kapital- und Rentenversicherungen aller Art) und bei ähnlichen Versicherungen 4 vH des Versicherungsentgeltes,
 - 2. bei der Alters-, Hinterbliebenen- und Invaliditätsversorgung im Sinne des Pensionskassengesetzes 2,5 vH der Beiträge,
 - 3. bei der Krankenversicherung 1 v. H. des Versicherungsentgeltes,
 - 4. bei den anderen Versicherungen mit Ausnahme der im Abs. 2 bezeichneten Versicherungen 11 vH des Versicherungsentgeltes.
 (2) Bei der Hagelversicherung und bei der im Betrieb der Landwirtschaft oder Gärtnerei genommenen Versicherung von Glasdeckungen über Bodenerzeugnissen gegen Hagelschaden beträgt die Steuer für jedes Versicherungsjahr 20 Groschen für je 1000 S der Versicherungssumme oder einen Teil davon.
-(3) 1. Bei der Kraftfahrzeug-Haftpflichtversicherung für im Inland zum Verkehr zugelassene Kraftfahrzeuge erhöht sich die nach § 5 Abs. 1 Z 1 ergebende Steuer für jeden Monat des Bestehens eines Versicherungsvertrages, der in Erfüllung der Versicherungspflicht gemäß § 59 Abs. 1 des Kraftfahrgesetzes 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, abgeschlossen wurde (motorbezogene Versicherungssteuer), bei
+(3) 1. Bei der Kraftfahrzeug-Haftpflichtversicherung für im Inland zum Verkehr zugelassene Kraftfahrzeuge erhöht sich die nach § 5 Abs. 1 Z 1 ergebende Steuer für jeden Monat des Bestehens eines Versicherungsvertrages, der in Erfüllung der Versicherungspflicht gemäß § 59 Abs. 1 des Kraftfahrgesetzes 1967 , BGBl. Nr. 267, in der jeweils geltenden Fassung, abgeschlossen wurde (motorbezogene Versicherungssteuer), bei
 - a) Krafträdern um 0,22 S je Kubikzentimeter Hubraum;
 - b) Personenkraftwagen und Kombinationskraftwagen um 5,50 S je Kilowatt der um 24 Kilowatt verringerten Motorleistung, mindestens aber um 55 S. Ausgenommen von der motorbezogenen Versicherungssteuer sind Kraftfahrzeuge, für die ein Wechselkennzeichen zugewiesen ist und wenigstens eines ein anderer Kraftwagen als ein Personenkraftwagen oder ein Kombinationskraftwagen ist. Für mit einem Fremdzündungsmotor ausgestattete Kraftwagen, die vor dem 1. Jänner 1987 erstmals im Inland zum Verkehr zugelassen wurden, erhöht sich die Steuer ab dem 1. Jänner 1995 um 20 vH, sofern nicht nachgewiesen wird, daß das Kraftfahrzeug die gemäß § 1d Abs. 1 Z 3 Kategorie A oder B der KDV 1967, BGBl. Nr. 399/1967, in der Fassung der 34. Novelle, BGBl. Nr. 579/1991, vorgeschriebenen Schadstoffgrenzwerte einhält.
 - 2. Die Steuer ermäßigt sich, wenn das Versicherungsentgelt
@@ -123,8 +123,8 @@ language_status: "official"
 - 6. Der Versicherungsnehmer hat dem Versicherer alle für den Bestand und Umfang der Abgabepflicht bedeutsamen Umstände vollständig und wahrheitsgemäß darzulegen.
 - 7. Der Versicherer hat unrichtige Berechnungen der motorbezogenen Versicherungssteuer zu berichtigen. Berichtigungen können nur für das laufende und die zwei vorangegangenen Kalenderjahre erfolgen. Nachforderungen auf Grund von Berichtigungen sind vom Versicherungsnehmer ab Aufforderung zu entrichten. Die §§ 38 und 39 Versicherungsvertragsgesetz, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung, gelten entsprechend. Lehnt der Versicherer eine vom Versicherungsnehmer verlangte Berichtigung ab, hat er dem Versicherungsnehmer eine Bescheinigung über die von ihm entrichtete motorbezogene Versicherungssteuer auszustellen. Der Versicherungsnehmer kann vom Finanzamt (§ 7 Abs. 1 Kraftfahrzeugsteuergesetz 1992, BGBl. Nr. 449) die Rückzahlung einer zu Unrecht entrichteten motorbezogenen Versicherungssteuer beantragen. Anträge können bis zum Ablauf des zweiten Jahres gestellt werden, in welchem das Verlangen auf Richtigstellung schriftlich gestellt wurde.
 - 8. Für die motorbezogene Versicherungssteuer gelten, sofern sich nichts anderes ergibt, die Bestimmungen über die vom Versicherungsentgelt zu berechnende Steuer.
-(4) Die unmittelbare oder mittelbare Zahlung des Versicherungsentgeltes an einen ausländischen Versicherer unterliegt mit Ausnahme der im § 4 Abs. 2 bezeichneten Fälle der Besteuerung nach den fünffachen Steuersätzen der Abs. 1 und 2, höchstens jedoch einer Besteuerung von 50%, es sei denn, daß der ausländische Versicherer zum Geschäftsbetrieb im Inland zugelassen ist und die Zahlung an die inländische Niederlassung erfolgt. Die im § 4 Abs. 1 unter Z 1 und Z 4 angeführten Ausnahmen von der Besteuerung gelten in diesem Falle nicht.
-(5) Für Versicherungszweige, die von befugten inländischen Versicherern nicht betrieben und durch Kundmachung des Bundesministeriums für Finanzen bekanntgemacht werden, können die im Abs. 4 vorgesehenen Steuersätze bis auf das in den Abs. 1 und 2 angegebene Ausmaß herabgesetzt werden. Außer diesen Fällen kann das Bundesministerium für Finanzen im Einvernehmen mit dem Bundesministerium für Handel und Wiederaufbau nur aus allgemeinen handels- oder wirtschaftspolitischen Gründen Ausnahmen von den Bestimmungen des Abs. 4 zulassen.
+(4) Die unmittelbare oder mittelbare Zahlung des Versicherungsentgeltes an einen Versicherer mit Sitz (Wohnsitz) außerhalb eines Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum unterliegt mit Ausnahme der im § 4 Abs. 2 bezeichneten Fälle der Besteuerung nach den fünffachen Steuersätzen der Abs. 1 und 2, höchstens jedoch einer Besteuerung von 50%, es sei denn, daß der Versicherer zum Geschäftsbetrieb in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum zugelassen ist und die Zahlung an diese Niederlassung erfolgt. Die im § 4 Abs. 1 unter Z 1 und Z 4 angeführten Ausnahmen von der Besteuerung gelten in diesem Falle nicht.
+(5) Der Bundesminister für Finanzen kann aus allgemeinen handels- oder wirtschaftspolitischen Gründen Ausnahmen von der Bestimmung des Abs. 4 zulassen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12052203","since":"1994-01-01","amended_by":"BGBl. Nr. 13/1993"} -->
@@ -173,8 +173,8 @@ Versicherungsscheine, die von inländischen oder von den zum Geschäftsbetrieb i
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12052941","since":"1994-01-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
-§ 12. Vollziehung und Aufhebung bisher geltender Rechtsvorschriften
-(1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, im Falle des § 6 Abs. 5 im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten betraut.
+§ 12. Vollziehung und Aufhebung bisher geltender Rechtsvorschriften.
+(1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Versicherungsteuergesetz vom 9. Juli 1937, Deutsches RGBl. I S. 793, in der Fassung der Verordnung zur Änderung des Versicherungsteuergesetzes vom 31. August 1944, Deutsches RGBl. I S. 208, der Verkehrsteuernovelle 1948, BGBl. Nr. 57/1948, und der Versicherungsteuernovelle 1952, BGBl. Nr. 109/1952, außer Kraft.
 (3) 1. Der § 8 in der Fassung des Bundesgesetzes BGBl. Nr. 449/1992 ist ab dem 1. Jänner 1993 anzuwenden.
 - 2. Die §§ 4 Abs. 3; 5 Abs. 1, 5 und 6; 6 Abs. 3 bis 5; 7 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 449/1992, unter Berücksichtigung der durch das Bundesgesetz BGBl. Nr. 254/1993 getroffenen Änderung (§ 6 Abs. 3 Z 1 lit. b), sowie § 6 Abs. 3 Z 8 in der Fassung des Bundesgesetzes BGBl. Nr. 254/1993, sind hinsichtlich der motorbezogenen Versicherungssteuer auf alle Zahlungen von Versicherungsentgelten anzuwenden, die nach dem 30. April 1993 fällig werden.
