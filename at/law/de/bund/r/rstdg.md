@@ -98,7 +98,7 @@ Dauer und Ablauf des Ausbildungsdienstes
 (5) Der Präsident des Oberlandesgerichtes hat im Einvernehmen mit den in Betracht kommenden Verwaltungsstellen dem Richteramtsanwärter Gelegenheit zu geben, die Einrichtungen und die Arbeitsweisen der Dienststellen des Bundes kennenzulernen, die für die Tätigkeit des Richters oder des Staatsanwaltes von Bedeutung sind. Zu diesem Zweck sind Exkursionen zu den betreffenden Dienststellen, verbunden mit Vorträgen durch Vertreter dieser Dienststellen, zu veranstalten.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40002028","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 9a","id":"NOR40031344","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Ausbildung beim Rechtsanwalt.
 § 9a. (1) Der Ausschuß der Rechtsanwaltskammer hat eine Liste der Rechtsanwälte zu führen, die bereit sind, einen Richteramtsanwärter in ihre Kanzlei aufzunehmen, und Gewähr für eine ordnungsgemäße Ausbildung des Richteramtsanwärters bieten. Der Ausschuß der Rechtsanwaltskammer hat dem örtlich zuständigen Präsidenten des Oberlandesgerichtes im Jänner jedes Jahres eine Ausfertigung dieser Liste zu übermitteln. Änderungen in dieser Liste sind vom Ausschuß der Rechtsanwaltskammer unverzüglich dem Präsidenten des Oberlandesgerichtes mitzuteilen.
@@ -143,7 +143,7 @@ Leitung des Ausbildungsdienstes.
 (3) Abs. 1 ist von der Finanzprokuratur, vom Rechtsanwalt und vom Notar mit der Maßgabe anzuwenden, daß die Gebiete, auf denen der Richteramtsanwärter verwendet wurde, in einer Verwendungsbestätigung kurz anzuführen sind und eine Beurteilung der Eignung für den Richterberuf zu unterbleiben hat. Die Vorlage der Verwendungsbestätigung hat unmittelbar an den Präsidenten des Oberlandesgerichtes zu erfolgen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12106083","since":"1992-07-01","amended_by":"BGBl. Nr. 315/1992"} -->
+<!-- {"label":"§ 13","id":"NOR40031345","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Dienstabwesenheit
 § 13. (1) Die Zeit, während der der Richteramtsanwärter aus anderen Gründen als wegen Erholungs- und Prüfungsurlaubes vom Dienst abwesend ist, ist bei der Berechnung der Dauer des Ausbildungsdienstes nicht zu berücksichtigen, soweit sie während eines Ausbildungsjahres insgesamt 30 Arbeitstage überschreitet.
@@ -385,7 +385,7 @@ Bildung der Personalsenate
 (4) Die Außensenatsmitglieder (Außensenatsersatzmitglieder) des Personalsenates des Obersten Gerichtshofes werden von den Wahlmitgliedern der Personalsenate der Oberlandesgerichte aus dem Kreis aller zum Stichtag (§ 37 Abs. 4) bei den Oberlandesgerichten und beim Obersten Gerichtshof wählbaren Richter gewählt.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12115525","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 37","id":"NOR40031346","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Wahlrecht
 § 37. (1) Wahlberechtigt sind - vorbehaltlich des Abs. 3 - beim Gerichtshof erster Instanz die bei diesem Gerichtshof und bei den ihm unterstellten Bezirksgerichten ernannten Richter, bei den anderen Gerichtshöfen die dort ernannten Richter. Die Richter für den Sprengel des Oberlandesgerichtes sind beim Oberlandesgericht wahlberechtigt.
@@ -759,7 +759,7 @@ Sprengelrichter
 (2) Für die Sprengelrichter dürfen keine eigenen Gerichtsabteilungen eröffnet werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40014190","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 66","id":"NOR40014196","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Gehalt des Richters
 § 66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
@@ -804,7 +804,7 @@ Ein festes Gehalt gebührt:
 (12) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt bis einschließlich der Gehaltsstufe 7 eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 7 der Gehaltsgruppe R 2 und in der Gehaltsstufe 8 auf das Gehalt der Gehaltsstufe 8 der Gehaltsgruppe R 2.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40014191","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 67","id":"NOR40014197","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Gehalt des Richteramtsanwärters
 § 67. Das Gehalt beträgt
@@ -813,28 +813,28 @@ Gehalt des Richteramtsanwärters
 § 66 Abs. 3 erster Satz ist anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40002032","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 68","id":"NOR40014198","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Dienstzulage
 § 68. Eine ruhegenußfähige Dienstzulage gebührt folgenden Richtern im nachgenannten Ausmaß:
 1. Vorsteher eines Bezirksgerichtes, bei dem zumindest
 eine ganze Richterplanstelle und 0,6
-Richterplanstellenanteile systemisiert sind .......... 1 561 S,
+Richterplanstellenanteile systemisiert sind ........ 114,3 Euro,
 2. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-drei ganze Richterplanstellen systemisiert sind ...... 2 289 S,
+drei ganze Richterplanstellen systemisiert sind .... 167,7 Euro,
 3. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-zehn ganze Richterplanstellen systemisiert sind ...... 3 537 S,
+zehn ganze Richterplanstellen systemisiert sind .... 259,1 Euro,
 4. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-20 ganze Richterplanstellen systemisiert sind ........ 4 162 S,
-5. Vorsteher des Bezirksgerichtes Innere Stadt Wien ..... 5 306 S,
-6. Vizepräsident eines Gerichtshofes erster Instanz ..... 3 537 S,
+20 ganze Richterplanstellen systemisiert sind ...... 304,9 Euro,
+5. Vorsteher des Bezirksgerichtes Innere Stadt Wien ... 388,7 Euro,
+6. Vizepräsident eines Gerichtshofes erster Instanz ... 259,1 Euro,
 7. Präsident eines Gerichtshofes erster Instanz,
-soweit er nicht unter Z 8 angeführt ist .............. 9 780 S,
+soweit er nicht unter Z 8 angeführt ist ............ 716,4 Euro,
 8. a) Präsident des Landesgerichtes für
 Zivilrechtssachen Wien,
 b) Präsident des Landesgerichtes für Strafsachen
-Wien ............................................. 12 173 S,
-9. Vizepräsident eines Oberlandesgerichtes .............. 8 947 S.
+Wien ............................................ 891,7 Euro,
+9. Vizepräsident eines Oberlandesgerichtes ............ 655,4 Euro.
 
 ## § 68a
 <!-- {"label":"§ 68a","id":"NOR12116596","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -849,7 +849,7 @@ Wien ............................................. 12 173 S,
 § 68b. Wird ein Beamter einer anderen Besoldungsgruppe zum Richter ernannt, so bestimmen sich seine Gehaltsstufe und sein Vorrückungstermin nach der Zeit, die für seine Vorrückung als Richter gemäß § 66 maßgebend gewesen wäre.
 
 ## § 68c
-<!-- {"label":"§ 68c","id":"NOR12116598","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 68c","id":"NOR40020409","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Aufwandsentschädigung
 § 68c. Den Richtern gebührt eine Aufwandsentschädigung. Sie
@@ -914,7 +914,7 @@ Urlaubsanspruch.
 (3) Die kalendermäßige Festlegung des Erholungsurlaubes ist unter Berücksichtigung der dienstlichen Interessen und der persönlichen Interessen des Richters so vorzunehmen, daß der Erholungsurlaub nach Möglichkeit ungeteilt verbraucht werden kann.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12117534","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 72","id":"NOR40031347","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Urlaubsausmaß.
 § 72. (1) Der Erholungsurlaub beträgt für jedes Kalenderjahr
@@ -1071,7 +1071,7 @@ auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 (4) § 76a Abs. 4 ist anzuwenden.
 
 ## § 76c
-<!-- {"label":"§ 76c","id":"NOR40002035","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 76c","id":"NOR40031351","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 § 76c. (1) Der Richter hat den Wegfall einer der Voraussetzungen für die Herabsetzung der Auslastung nach den §§ 76a oder 76b innerhalb von zwei Wochen zu melden.
 (2) Ist der Dienstbehörde der Wegfall einer der für die Herabsetzung der Auslastung maßgebenden Voraussetzungen zur Kenntnis gelangt, hat sie die Beendigung der Herabsetzung der Auslastung mit Ablauf des nächstfolgenden Kalendermonates zu verfügen.
@@ -1080,7 +1080,7 @@ auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 (5) Soweit für eine neuerliche Herabsetzung der Auslastung nur mehr weniger als ein Jahr zur Verfügung steht, kann abweichend vom § 76a Abs. 2 die Auslastung für diesen kürzeren Zeitraum herabgesetzt werden.
 
 ## § 76d
-<!-- {"label":"§ 76d","id":"NOR40002036","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 76d","id":"NOR40031352","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 § 76d. (1) Der Monatsbezug und die Aufwandsentschädigung des Richters nach den §§ 68c oder 170a gebühren im halben Ausmaß, wenn
 - 1. seine Auslastung nach den §§ 76a oder 76b auf die Hälfte herabgesetzt worden ist oder
@@ -1833,7 +1833,7 @@ Fristen.
 (3) Für Karenzurlaube nach § 75a Abs. 2 Z 2, die am Tag des In-Kraft-Tretens des § 75a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 bereits beendet waren, läuft die Frist für eine Antragstellung nach § 75a Abs. 3 bis 30. Juni 2002.
 
 ## § 166c
-<!-- {"label":"§ 166c","id":"NOR40020415","since":"2001-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 166c","id":"NOR40020416","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001
 Versetzung in den Ruhestand
@@ -1879,7 +1879,7 @@ bis einschließlich 1. Oktober 1940 ............... 720.
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40014195","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 168","id":"NOR40014201","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Planstellen und ihre Zuordnung zu den Gehaltsgruppen I bis III
 § 168. (1) Für die in den Gehaltsgruppen I bis III ernannten Richter sind folgende Planstellen vorgesehen:
@@ -1939,11 +1939,11 @@ ____________________________________________________________________
 (8) § 66 Abs. 5 bis 9 ist anzuwenden.
 
 ## § 168a
-<!-- {"label":"§ 168a","id":"NOR40002038","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 168a","id":"NOR40014202","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Begünstigungen für ehemals politisch Verfolgte
 § 168a. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
-(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Richter mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 3 874 S.
+(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Richter mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 283,8 Euro.
 
 ## § 169
 <!-- {"label":"§ 169","id":"NOR40031358","since":"2001-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -1974,30 +1974,30 @@ Begünstigungen für ehemals politisch Verfolgte
 | b) Präsidenten eines Gerichtshofes erster Instanz | 14,12. |
 
 ## § 169a
-<!-- {"label":"§ 169a","id":"NOR40002039","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 169a","id":"NOR40014203","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Dienstalterszulage der Richter der Gehaltsgruppen I bis III
-§ 169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 4 262 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 5 bis 8 sind auf diesen Zeitraum anzuwenden.
+§ 169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 312,2 Euro. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 5 bis 8 sind auf diesen Zeitraum anzuwenden.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR40002040","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 170","id":"NOR40014204","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Leistungsstrukturzulage für bestimmte Richter der
 Gehaltsgruppen I und II
 § 170. (1) Eine Leistungsstrukturzulage gebührt im nachgenannten Ausmaß:
 1. den Richtern der Gehaltsgruppe I
-in der Gehaltsstufe 10 ............................. 1 300 S,
-in der Gehaltsstufe 11 ............................. 1 197 S,
-in der Gehaltsstufe 12 ............................. 1 092 S,
-in der Gehaltsstufe 13 ............................. 989 S,
-in der Gehaltsstufe 14 ............................. 884 S,
-in der Gehaltsstufe 15 ............................. 781 S,
-in der Gehaltsstufe 16 ............................. 676 S,
+in der Gehaltsstufe 10 ........................... 95,2 Euro,
+in der Gehaltsstufe 11 ........................... 87,7 Euro,
+in der Gehaltsstufe 12 ........................... 80,0 Euro,
+in der Gehaltsstufe 13 ........................... 72,5 Euro,
+in der Gehaltsstufe 14 ........................... 64,8 Euro,
+in der Gehaltsstufe 15 ........................... 57,2 Euro,
+in der Gehaltsstufe 16 ........................... 49,5 Euro,
 2. den Richtern der Gehaltsgruppe II
-in der Gehaltsstufe 13 ............................. 937 S,
-in der Gehaltsstufe 14 ............................. 832 S,
-in der Gehaltsstufe 15 ............................. 729 S,
-in der Gehaltsstufe 16 ............................. 624 S.
+in der Gehaltsstufe 13 ........................... 68,6 Euro,
+in der Gehaltsstufe 14 ........................... 61,0 Euro,
+in der Gehaltsstufe 15 ........................... 53,4 Euro,
+in der Gehaltsstufe 16 ........................... 45,7 Euro.
 (2) Steht dem Richter die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 170a
