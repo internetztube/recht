@@ -1169,7 +1169,7 @@ in den jeweiligen Fächern.
 (4) Gegen Entscheidungen gemäß Abs. 1 ist eine Berufung nicht zulässig.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40043038","since":"2003-08-15","amended_by":"BGBl. I Nr. 66/2003"} -->
+<!-- {"label":"§ 84","id":"NOR40058769","since":"2004-12-13","amended_by":"BGBl. I Nr. 141/2004"} -->
 
 **Gewerbliche Masseure**
 § 84. (1) Personen, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes
@@ -1187,7 +1187,7 @@ sind berechtigt, bis zum Ablauf des 31. Dezember 2007 eine Aufschulung zum Heilm
 (4) Personen, die die kommissionelle Abschlussprüfung gemäß Abs. 3 Z 2 mit Erfolg abgelegt haben, ist ein Zeugnis, in dem jedenfalls die gesetzliche Grundlage für die Antrittsberechtigung, der Prüfungserfolg sowie die Berufsbezeichnung “Heilmasseur”/”Heilmasseurin” anzuführen sind, auszustellen.
 (5) Die Ausbildung und die kommissionelle Abschlussprüfung gemäß Abs. 3 dürfen zweimal wiederholt werden. Wird die zweite Wiederholungsprüfung nicht erfolgreich absolviert, ist die Absolvierung der verkürzten Ausbildung zum medizinischen Masseur gemäß § 26 und in weiterer Folge die Absolvierung des Aufschulungsmoduls zum Heilmasseur zulässig.
 (6) Ein Zeugnis gemäß Abs. 4 gilt als Qualifikationsnachweis gemäß § 36 Z 4.
-(7) Gewerbliche Masseure, deren qualifizierte Leistungserbringung durch direkte Abrechnung mit den gesetzlichen Krankenversicherungsträgern zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes nachgewiesen ist, können auch ohne Aufschulung eine Tätigkeit als Heilmasseur ausüben.
+(7) Gewerbliche Masseure, deren qualifizierte Leistungserbringung zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes nachgewiesen ist, können auch ohne Aufschulung eine Tätigkeit als Heilmasseur ausüben.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40037495","since":"2003-04-01"} -->
