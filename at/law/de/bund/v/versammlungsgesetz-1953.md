@@ -105,9 +105,9 @@ language_status: "official"
 § 17. Bei dringender Gefahr für die öffentliche Ordnung und Sicherheit ist jedoch auch jede andere Behörde, die für deren Aufrechterhaltung zu sorgen hat, berechtigt, eine Versammlung, die gegen die Vorschriften dieses Gesetzes veranstaltet oder abgehalten wird, zu untersagen oder aufzulösen, wovon die nach § 16 zuständige Behörde immer sogleich zu verständigen ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12004666","since":"1953-08-08"} -->
+<!-- {"label":"§ 18","id":"NOR12015842","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 18. Gegen alle Verfügungen der Unterbehörden kann an den Landeshauptmann und gegen jede Verfügung des letzteren an das Bundesministerium für Inneres die Berufung binnen zwei Wochen ergriffen werden. (AVG. 1950, § 63 Abs. 5.)
+§ 18. Über Berufungen gegen Verfügungen der Bezirksverwaltungsbehörden und Bundespolizeidirektionen entscheidet die Sicherheitsdirektion in letzter Instanz. Über Berufungen gegen Verfügungen der Sicherheitsdirektionen gemäß § 16 lit. b entscheidet der Bundesminister für Inneres.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12004667","since":"1953-08-08"} -->
