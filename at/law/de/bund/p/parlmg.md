@@ -1,0 +1,145 @@
+---
+title: "Parlamentsmitarbeiterinnen- und Parlamentsmitarbeitergesetz"
+short: "ParlMG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 288/1992"
+source_id: "10001185"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Parlamentsmitarbeiterinnen- und Parlamentsmitarbeitergesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12013825","since":"1992-06-15"} -->
+
+**Vergütungsanspruch für parlamentarische**
+**Mitarbeiter**
+§ 1. (1) Jedem Mitglied des Nationalrates, das zur Unterstützung seiner parlamentarischen Tätigkeit einen Dienstvertrag unter Berücksichtigung der Erfordernisse des § 5 oder einen Werkvertrag mit einer physischen Person (Parlamentarischer Mitarbeiter) abgeschlossen hat, gebührt nach den folgenden Bestimmungen eine Vergütung der aus dem Vertrag oder dessen Beendigung erwachsenden Aufwendungen.
+(2) Als parlamentarische Unterstützung im Sinne des Abs. 1 gelten insbesondere die Hilfestellungen im Zusammenhang mit
+- 1. der Vorbereitung aller Aufgaben in den Ausschuß- und Plenarsitzungen des Nationalrates einschließlich der damit zusammenhängenden Aktivitäten,
+- 2. der Wahrnehmung aller sich sonst aus dem Geschäftsordnungsgesetz 1975, BGBl. Nr. 410, oder aus anderen Bundesgesetzen ergebenden Rechte und Pflichten,
+- 3. der Wahrnehmung internationaler parlamentarischer Aufgaben und Kontakte,
+- 4. der Kontaktnahme mit den Bürgern sowie
+- 5. der Information der Öffentlichkeit über Tätigkeiten im Sinne der Ziffern 1-4.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12013826","since":"1992-06-15"} -->
+
+**Ausschluß des Vergütungsanspruches**
+§ 2. (1) Ein Vergütungsanspruch besteht nicht, wenn der parlamentarische Mitarbeiter des Mitgliedes des Nationalrates
+- 1. mit ihm in gerader Linie oder bis einschließlich zum dritten Grad der Seitenlinie verwandt oder verschwägert oder mit ihm verheiratet ist oder in einer eheähnlichen Gemeinschaft lebt oder in einem Wahlkindschaftsverhältnis steht;
+- 2. in einem Dienstverhältnis zu einer politischen Partei, zu einem Klub (Fraktion) eines allgemeinen Vertretungskörpers oder einer politischen Akademie steht;
+- 3. in einem anderen Dienstverhältnis zu einer Arbeitsleistung verpflichtet ist, die zusammen mit der zeitlichen Verpflichtung aus dem Dienstverhältnis zum Mitglied eine Wochenarbeitszeit von mehr als 50 Stunden ergibt;
+- 4. in einer Dienststelle einer Gebietskörperschaft oder einer anderen Körperschaft des öffentlichen Rechts tätig ist, in der das Mitglied des Nationalrates einen maßgeblichen Einfluß ausübt oder selbst beschäftigt ist;
+- 5. in einem Dienstverhältnis zu einem Unternehmen steht, das dem maßgeblichen Einfluß des Mitgliedes oder einer mit ihm in einer Beziehung gemäß Ziffer 1 stehenden Person unterliegt, oder in dem das Mitglied selbst beschäftigt ist.
+(2) Wenn der parlamentarische Mitarbeiter in einem Dienstverhältnis zu einer Gebietskörperschaft steht, ist für die Geltendmachung des Vergütungsanspruches eine Bestätigung der jeweiligen obersten Dienstbehörde vorzulegen, daß durch die beabsichtigte Tätigkeit als parlamentarischer Mitarbeiter keine Behinderung seiner dienstlichen Aufgaben gegeben ist, die Vermutung seiner Befangenheit nicht hervorgerufen wird oder sonstige dienstliche Interessen nicht gefährdet sind.
+(3) Ein Vergütungsanspruch, der wegen eines Dienstverhältnisses im Sinne des Abs. 1 Ziffer 4 und 5 ausgeschlossen ist, besteht dennoch, sofern eine Karenzierung vorgenommen wird, aus der keine laufenden finanziellen Ansprüche erwachsen.
+(4) Ferner besteht kein Vergütungsanspruch, wenn der parlamentarische Mitarbeiter bereits mit fünf anderen Mitgliedern des Nationalrates einen Vertrag abgeschlossen hat.
+(5) Seitens des parlamentarischen Mitarbeiters bestehen gegenüber dem Bund keine wie immer gearteten Rechtsansprüche aus seinem Vertrag mit dem Mitglied des Nationalrates. Durch die ausbezahlte Vergütung wird die Republik Österreich auch nicht Dienstgeber.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12013827","since":"1992-06-15"} -->
+
+**Vergütungsfähige Aufwendungen**
+§ 3. (1) Der monatliche Vergütungsanspruch für die Aufwendungen nach Abs. 2 ist der Höhe nach begrenzt mit 35 vH des monatlichen Gehaltes eines Bundesbeamten der allgemeinen Verwaltung, Dienstklasse IX, Gehaltsstufe 6 zuzüglich der anteiligen Sonderzahlungen.
+(2) Bis zum Höchstbetrag im Sinne des Abs. 1 werden für den Zeitraum eines Jahres vergütet:
+Das laufende Entgelt für die Dienstverträge einschließlich aller Abgaben und sonstigen Kosten, die dem Mitglied des Nationalrates im Zusammenhang mit dem Dienstverhältnis kraft Gesetzes erwachsen sowie Honorare aus Werkverträgen einschließlich der Umsatzsteuer und anderer, dem Mitglied aus dem Vertrag erwachsenden Steuern und Abgaben. Die Vergütung gebührt längstens bis zum Ende des Monats, in dem das Mitglied aus dem Nationalrat ausscheidet; beim Ausscheiden des Mitgliedes des Nationalrates gebührt die monatliche Vergütung insoweit und so lange weiter, als Ansprüche aus einer gesetzlich einzuhaltenden Kündigungsfrist eines Dienstvertrages (§ 5) bzw. für Leistungen aus einem Werkvertrag bis zum dreifachen Höchstbetrag gemäß Abs. 1 bestehen.
+(3) Zusätzlich und soweit das laufende Entgelt einschließlich der Nebenkosten im Sinne des Abs. 2 innerhalb der Höchstgrenze gemäß Abs. 2 seine Deckung gefunden hat, werden vergütet:
+- 1. Die Kündigungsentschädigung, wenn das Dienstverhältnis vor dem Ausscheiden des Mitgliedes aus dem Nationalrat durch begründeten vorzeitigen Austritt des Dienstnehmers endet und das Mitglied an der vorzeitigen Auflösung des Vertrages kein Verschulden trifft;
+- 2. die Abfertigung, die dem Dienstnehmer nach dem Angestelltengesetz für jenen Zeitraum gebührt, den er nach den Bestimmungen dieses Bundesgesetzes in den Diensten des Mitgliedes verbracht hat.
+(4) Für Aufwandersatz (insbesondere Reisekosten) wird ein Vergütungsanspruch nicht gewährt.
+(5) Auf Ansprüche nach diesem Bundesgesetz kann nicht rechtswirksam zugunsten anderer Personen verzichtet werden.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12013828","since":"1992-06-15"} -->
+
+**Arbeitsgemeinschaften**
+§ 4. (1) Wenn sich höchstens fünf Mitglieder des Nationalrates zwecks Abschluß eines oder mehrerer Dienstverträge zur Unterstützung ihrer parlamentarischen Tätigkeit durch einen oder mehrere parlamentarische Mitarbeiter zu einer Arbeitsgemeinschaft zusammengeschlossen haben, sind einem Mitglied dieser Arbeitsgemeinschaft die nach diesem Bundesgesetz geregelten Vergütungsansprüche der anderen dieser Arbeitsgemeinschaft angehörigen Mitglieder des Nationalrates im vereinbarten Ausmaß zu übertragen. Deren Recht zur Geltendmachung dieses Teiles des Vergütungsanspruches ruht so lange, als diese Übertragung aufrecht ist. Diese Übertragung ist dem Präsidenten des Nationalrates schriftlich und eigenhändig unterschrieben mitzuteilen.
+(2) Nach dem Ausscheiden aus einer solchen Arbeitsgemeinschaft ist der übertragene Vergütungsanspruch des einzelnen Mitgliedes des Nationalrates zuerst für die Finanzierung der Ansprüche aus den von dieser Arbeitsgemeinschaft abgeschlossenen Dienstverträgen mit parlamentarischen Mitarbeitern der in dieser Arbeitsgemeinschaft zusammengeschlossenen Mitglieder des Nationalrates zu verwenden, dies jedoch längstens auf die Dauer von sechs Monaten.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12013829","since":"1992-06-15"} -->
+
+**Vergütungsfähige Dienstverträge**
+§ 5. Aufwendungen aus Dienstverträgen mit parlamentarischen Mitarbeitern sind nur insoweit vergütungsfähig, als die folgenden Vereinbarungen enthalten sind:
+- 1. Befristung des Dienstvertrages längstens mit dem Ende der Gesetzgebungsperiode und
+- 2. beiderseitige Kündbarkeit des befristeten Vertrages während seiner Laufzeit mit den im Angestelltengesetz, BGBl. Nr. 292/1921, vorgesehenen Kündigungsfristen und Kündigungsterminen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12013830","since":"1992-06-15"} -->
+
+**Arbeitsrechtliche Bestimmungen**
+§ 6. (1) Auf die Dienstverhältnisse mit parlamentarischen Mitarbeitern im Sinne dieses Bundesgesetzes findet das Angestelltengesetz Anwendung.
+(2) Die Befristung eines Dienstvertrages mit einem parlamentarischen Mitarbeiter mit dem Ende der Gesetzgebungsperiode ist ebenso zulässig wie der mehrmalige Abschluß solcherart befristeter Dienstverträge, wenn sie unmittelbar aufeinanderfolgen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12013831","since":"1992-06-15"} -->
+
+**Geltendmachung des Vergütungsanspruches**
+§ 7. (1) Zur Geltendmachung des Vergütungsanspruches ist ein schriftlicher vom Mitglied des Nationalrates eigenhändig unterschriebener Antrag an den Präsidenten des Nationalrates zu richten. Diesem Antrag sind eine Beschreibung der in Aussicht genommenen Tätigkeit des parlamentarischen Mitarbeiters, eine Abschrift des Dienst- oder Werkvertrages sowie sonstiger Unterlagen, die zur Beurteilung des Vergütungsanspruches und zur Anmeldung bei der Sozialversicherung notwendig sind, anzuschließen.
+(2) Ebenso sind alle Angaben, die Veränderungen in der Beurteilung des Vergütungsanspruches, insbesondere für Meldungen bei der Sozialversicherung ergeben können, unverzüglich dem Präsidenten des Nationalrates zu übermitteln.
+(3) Bei Aufnahme eines Dienstverhältnisses wird die Vergütung frühestens ab dem Zeitpunkt gewährt, in dem der Antrag eingebracht wurde. Veränderungen sind bis spätestens 15. des Monats, für den die Vergütung gebührt, zu melden.
+(4) Der Präsident des Nationalrates entscheidet, ob für den gestellten Antrag die gesetzlichen Anspruchsvoraussetzungen vorliegen. Auf das Verfahren ist das Allgemeine Verwaltungsverfahrensgesetz, BGBl. Nr. 51/1991, anzuwenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12013832","since":"1992-06-15"} -->
+
+**Beauftragung eines Wirtschaftstreuhänders**
+§ 8. (1) Der Präsident des Nationalrates kann nach Befassung der Präsidialkonferenz des Nationalrates (§ 8 Geschäftsordnungsgesetz 1975, BGBl. Nr. 410) einen Wirtschaftstreuhänder mit der Prüfung der Voraussetzungen für den Vergütungsanspruch und mit der Durchführung der Sozialversicherungs- und Steuerberechnung für die Zahlbarstellung durch das Bundesrechenamt beauftragen.
+(2) Die vom Wirtschaftstreuhänder vorgenommene Beurteilung der gesetzlichen Voraussetzungen für einen Vergütungsanspruch ist von ihm eigenhändig zu unterfertigen.
+(3) Wird vom Wirtschaftstreuhänder festgestellt, daß die gesetzlichen Voraussetzungen für einen Anspruch nicht vorliegen, so hat er dies unter Anführung der Gründe unverzüglich dem Präsidenten des Nationalrates schriftlich mitzuteilen.
+(4) Der vom Präsidenten des Nationalrates gemäß Abs. 1 beauftragte Wirtschaftstreuhänder ist gemäß § 35 Abs. 3 Allgemeines Sozialversicherungsgesetz, BGBl. Nr. 189/1955, zur Erstattung der erforderlichen Meldungen an die Sozialversicherung bevollmächtigt.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12013833","since":"1992-06-15"} -->
+
+**Abwicklung der Zahlungen**
+§ 9. (1) Nach der Zuerkennung eines Anspruches durch den Präsidenten des Nationalrates erfolgt die Zahlbarstellung auf Grund eines Zahlungs- und Verrechnungsauftrages durch das Bundesrechenamt direkt an den parlamentarischen Mitarbeiter. Dabei ist bei Dienstverträgen, deren Aufwendungen (§ 3 Abs. 2) in der Vergütung des Mitgliedes des Nationalrates bzw. der Mitglieder einer Arbeitsgemeinschaft (§ 4) ihre Deckung finden, die Abrechnung in der Weise vorzunehmen, daß im Namen des Mitgliedes des Nationalrates (der Arbeitsgemeinschaft) das auf Grund des Dienstverhältnisses zu leistende Entgelt an den parlamentarischen Mitarbeiter und die vom Entgelt einbehaltenen Beträge, Steuern und Umlagen sowie Abgaben und sonstige Kosten, die dem Mitglied des Nationalrates im Zusammenhang mit dem Dienstverhältnis kraft Gesetzes erwachsen, direkt abgeführt werden. Desgleichen ist bei Werkverträgen das zu leistende Honorar einschließlich Umsatzsteuer an den Auftragnehmer zu leisten.
+(2) Bei Dienstverträgen, die den Höchstbetrag im Sinne des § 3 Abs. 1 überschreiten, ist eine Zahlbarstellung und Verrechnung durch das Bundesrechenamt analog zu Abs. 1 unter Heranziehung der nach dem Bezügegesetz, BGBl. Nr. 273/1972, bestehenden Ansprüche vorzunehmen.
+(3) Der Wirtschaftstreuhänder (§ 8) hat dem jeweiligen Mitglied des Nationalrates und seinem parlamentarischen Mitarbeiter eine schriftliche Bestätigung über die zur Zahlbarstellung durch das Bundesrechenamt errechneten Beträge bzw. die abzuführenden Steuern und Sozialabgaben zu übermitteln. Eine Abschrift dieser Bestätigung ergeht an die Parlamentsdirektion.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12013834","since":"1992-06-15"} -->
+
+**Rückforderung von zu Unrecht empfangenen Leistungen**
+§ 10. Vom Mitglied des Nationalrates zu Unrecht in Anspruch genommene Vergütungen sind von den Ansprüchen des Mitgliedes des Nationalrats nach dem Bezügegesetz einzubehalten.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12013835","since":"1992-06-15"} -->
+
+**Abgabenrechtliche Bestimmungen**
+§ 11. (1) Vergütungen im Sinne dieses Bundesgesetzes stellen keine Einnahmen im Sinne des Einkommensteuergesetzes 1988, BGBl. Nr. 400, dar.
+(2) Werden Ansprüche nach dem Bezügegesetz für eine Zahlbarstellung und Verrechnung im Sinne des § 9 Abs. 2 herangezogen, so sind diese dem Mitglied des Nationalrates insoweit nicht als Einnahmen im Sinne des Einkommensteuergesetzes 1988, BGBl. Nr. 400, zuzurechnen.
+(3) Der vom Präsidenten des Nationalrates gemäß § 8 Abs. 1 beauftragte Wirtschaftstreuhänder gilt hinsichtlich der nach diesem Bundesgesetz zahlbar gestellten und verrechneten Beträge als Arbeitgeber im Sinne des § 47 Einkommensteuergesetz 1988, BGBl. Nr. 400.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12013836","since":"1992-06-15"} -->
+
+**Beirat für Mitarbeiterfinanzierung**
+§ 12. (1) Zu seiner Beratung bei der Vollziehung dieses Bundesgesetzes wird vom Präsidenten des Nationalrates für die Dauer jeder Gesetzgebungsperiode ein Beirat aus sieben Mitgliedern des Nationalrates gebildet, unter denen sich je ein Mitglied jedes parlamentarischen Klubs (Geschäftsordungsgesetz (Anm.: richtig: Geschäftsordnungsgesetz) 1975, BGBl. Nr. 410) befinden muß. Die übrigen Mitglieder des Beirates sind nach den für die Wahl des Hauptausschusses des Nationalrates (§ 30 Geschäftsordnungsgesetz 1975, BGBl. Nr. 410) maßgeblichen Grundsätzen zu bestellen.
+(2) Die Mitglieder des Beirates bleiben auch nach Ablauf einer Gesetzgebungsperiode solange in ihrer Funktion, als nicht ein neuer Beirat bestellt wurde.
+(3) Der Beirat wird vom Präsidenten des Nationalrates unter Bekanntgabe der Tagesordnung zu seinen Sitzungen einberufen. Den Vorsitz im Beirat führt der Präsident des Nationalrates, der sich im Verhinderungsfall vom Zweiten bzw. Dritten Präsidenten vertreten lassen kann. Der Zweite und der Dritte Präsident sind auch sonst berechtigt an den Beratungen des Beirates teilzunehmen. In der konstituierenden Sitzung des Beirates nach Beginn jeder Gesetzgebungsperiode wählt der Beirat aus seiner Mitte zwei Schriftführer.
+(4) Über die Sitzung des Beirates ist von einem Beamten der Parlamentsdirektion ein Protokoll zu verfassen. Hiebei sind die für das Amtliche Protokoll über die Sitzungen der Ausschüsse des Nationalrates geltenden Grundsätze sinngemäß anzuwenden.
+(5) Für die Mitglieder des Beirates sowie für alle sonst an der Sitzung teilnehmenden Personen bestehen jene Verschwiegenheitsverpflichtungen, die vom Präsidenten des Nationalrates bei der Vollziehung dieses Bundesgesetzes zu beachten sind. Die Beratungen des Beirates sind vertraulich, soweit nicht auf Grund eines mit Stimmenmehrheit beschlossenen Vorschlages des Beirates vom Präsidenten die Vertraulichkeit aufgehoben wurde.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12013837","since":"1992-06-15"} -->
+
+**Verweisungen**
+§ 13. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12013838","since":"1992-06-15"} -->
+
+**Vollziehung**
+§ 14. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Präsident des Nationalrates betraut, soweit sich aus Abs. 2 nichts anderes ergibt.
+(2) Mit der Vollziehung des § 6 und des § 8 Abs. 4 ist der Bundesminister für Arbeit und Soziales betraut. Hinsichtlich der Vollziehung der dem Bundesrechenamt zukommenden Aufgaben gemäß § 8 Abs. 1 und § 9 sowie mit der Vollziehung des § 11 ist der Bundesminister für Finanzen betraut.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12013839","since":"1992-06-15"} -->
+
+**Inkrafttreten**
+§ 15. Dieses Bundesgesetz tritt mit 15. Juni 1992 in Kraft.
