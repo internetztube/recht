@@ -28,6 +28,23 @@ language_status: "official"
 bestimmt sind.
 (2) Ferner sind als Krankenanstalten auch Einrichtungen anzusehen, die zur ärztlichen Betreuung und besonderen Pflege von chronisch Kranken bestimmt sind.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12130337","since":"1995-11-04","amended_by":"BGBl. Nr. 732/1995"} -->
+
+§ 2. (1) Krankenanstalten im Sinne des § 1 sind:
+- 1. Allgemeine Krankenanstalten, das sind Krankenanstalten für Personen ohne Unterschied des Geschlechts, des Alters oder der Art der ärztlichen Betreuung (§ 1);
+- 2. Sonderkrankenanstalten, das sind Krankenanstalten für die Untersuchung und Behandlung von Personen mit bestimmten Krankheiten oder von Personen bestimmter Altersstufen oder für bestimmte Zwecke;
+- 3. Heime für Genesende, die ärztlicher Behandlung und besonderer Wartung bedürfen;
+- 4. Pflegeanstalten für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen;
+- 5. Gebäranstalten und Entbindungsheime;
+- 6. Sanatorien, das sind Krankenanstalten, die durch ihre besondere Ausstattung höheren Ansprüchen hinsichtlich Verpflegung und Unterbringung entsprechen;
+- 7. selbständige Ambulatorien (Röntgeninstitute, Zahnambulatorien und ähnliche Einrichtungen), das sind organisatorisch selbständige Einrichtungen, die der Untersuchung oder Behandlung von Personen dienen, die einer Aufnahme in Anstaltspflege nicht bedürfen. Der Verwendungszweck eines selbständigen Ambulatoriums erfährt dann keine Änderung, wenn dieses Ambulatorium über eine angemessene Zahl von Betten verfügt, die für eine kurzfristige Unterbringung zur Durchführung ambulanter diagnostischer und therapeutischer Maßnahmen unentbehrlich ist.
+(2) Als Krankenanstalten im Sinne des § 1 gelten nicht:
+- a) Anstalten, die für die Unterbringung geistig abnormer oder entwöhnungsbedürftiger Rechtsbrecher bestimmt sind, sowie Krankenabteilungen in Justizanstalten;
+- b) Einrichtungen, die von Betrieben für den Fall der Leistung Erster Hilfe bereitgehalten werden, sowie Einrichtungen der betriebsärztlichen Betreuung gemäß § 22 des Arbeitnehmerschutzgesetzes, BGBl. Nr. 234/1972, idF BGBl. Nr. 544/1982;
+- c) Einrichtungen zur Anwendung von medizinischen Behandlungsarten, die sich aus einem ortsgebundenen Heilvorkommen oder dessen Produkten ergeben, einschließlich der Anwendung von solchen Zusatztherapien, die zur Ergänzung der Kurbehandlung nach ärztlicher Anordnung angewendet werden und bei denen nach dem Stand der Wissenschaft davon auszugehen ist, daß die ärztliche Aufsicht über den Betrieb ausreicht, um schädliche Wirkungen auf das Leben oder die Gesundheit von Menschen auszuschließen.
+(3) Einrichtungen, die eine gleichzeitige Behandlung von mehreren Personen ermöglichen und deren Organisation der einer Anstalt entspricht, sind nicht als Ordinationsstätten von Ärzten anzusehen. Sie unterliegen den Bestimmungen dieses Bundesgesetzes.
+
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR12130340","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
 
@@ -460,13 +477,11 @@ zum Zwecke der Transplantation
 - 8. Abschnitt C der Ersten Ausführungsanordnung zur XVII. Verordnung zur Einführung steuergesetzlicher Vorschriften in Österreich, RMBliV Nr. 34/1939, S. 1727.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40011648","since":"1990-03-22"} -->
+<!-- {"label":"Art. 2","id":"NOR40011629","since":"1995-11-04"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 157/1990, zu den §§ 37, 38, 38a, 38b, 38c, 38e, 38f und 41, BGBl. Nr. 1/1957)**
-(1) Die Länder haben die Ausführungsgesetze zu Art. I Abschnitt 1 innerhalb eines Jahres zu erlassen.
-(2) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG ist hinsichtlich Art. I Z 1 bis 4 der Bundeskanzler betraut.
-(3) Art. I Abschnitt 2 tritt mit 1. Jänner 1991 in Kraft.
+**(Anm. aus BGBl. Nr. 732/1995, zu § 2, BGBl. Nr. 1/1957)**
+Die Länder haben die Ausführungsbestimmungen zu Art. I des Bundesgesetzes BGBl. Nr. 732/1995 innerhalb eines Jahres zu erlassen.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40011628","since":"1993-11-27"} -->
