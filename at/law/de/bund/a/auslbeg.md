@@ -536,7 +536,7 @@ Datenübermittlung
 (2) Die Arbeitsinspektion ist verpflichtet, den Geschäftsstellen des Arbeitsmarktservice alle zur Wahrnehmung der nach diesem Bundesgesetz übertragenen Aufgaben notwendigen Daten, die sie im Rahmen von Kontrollen oder bei der Führung der zentralen Verwaltungsstrafevidenz erhoben hat, in einer für das Arbeitsmarktservice technisch geeigneten Form zur Verfügung zu stellen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12117639","since":"2000-01-01","amended_by":"BGBl. I Nr. 120/1999"} -->
+<!-- {"label":"§ 28","id":"NOR40023625","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 **Strafbestimmungen**
 § 28. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen,
@@ -544,7 +544,7 @@ Datenübermittlung
   - a) entgegen dem § 3 einen Ausländer beschäftigt, für den weder eine Beschäftigungsbewilligung (§§ 4 und 4c) erteilt noch eine Anzeigebestätigung (§ 3 Abs. 5) oder eine Arbeitserlaubnis (§ 14a) oder ein Befreiungsschein (§ 15 und 4c) ausgestellt wurde, oder
   - b) entgegen dem § 18 die Arbeitsleistungen eines Ausländers, der von einem ausländischen Arbeitgeber ohne einen im Bundesgebiet vorhandenen Betriebssitz im Inland beschäftigt wird, in Anspruch nimmt, ohne daß für den Ausländer eine Beschäftigungsbewilligung oder Entsendebewilligung erteilt wurde, oder
   - c) entgegen der Untersagung der Beschäftigung eines Inhabers einer Arbeitserlaubnis (§ 14g) diesen beschäftigt,
-bei unberechtigter Beschäftigung von höchstens drei Ausländern für jeden unberechtigt beschäftigten Ausländer mit Geldstrafen von 10 000 S bis zu 60 000 S, im Falle der erstmaligen und weiteren Wiederholung von 20 000 S bis zu 120 000 S, bei unberechtigter Beschäftigung von mehr als drei Ausländern für jeden unberechtigt beschäftigten Ausländer mit Geldstrafe von 20 000 S bis zu 120 000 S, im Falle der erstmaligen und weiteren Wiederholung von 40 000 S bis zu 240 000 S;
+bei unberechtigter Beschäftigung von höchstens drei Ausländern für jeden unberechtigt beschäftigten Ausländer mit Geldstrafe von 726 € bis 4 360 €, im Falle der erstmaligen und weiteren Wiederholung von 1 450 € bis 8 710 €, bei unberechtigter Beschäftigung von mehr als drei Ausländern für jeden unberechtigten beschäftigten Ausländer mit Geldstrafe von 1 450 € bis 8 710 €, im Falle der erstmaligen und weiteren Wiederholung von 2 900 € bis 17 430 €;
 - 2. wer
   - a) entgegen dem § 3 Abs. 4 einen Ausländer beschäftigt, ohne die Beschäftigung der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice anzuzeigen,
   - b) entgegen dem § 18 Abs. 5 und 6 die Arbeitsleistungen eines Ausländers in Anspruch nimmt, ohne die Beschäftigung der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice rechtzeitig anzuzeigen,
@@ -552,17 +552,17 @@ bei unberechtigter Beschäftigung von höchstens drei Ausländern für jeden unb
   - d) entgegen dem § 26 Abs. 2 den im § 26 Abs. 1 genannten Behörden und Rechtsträgern den Zutritt zu den Betriebsstätten, Betriebsräumen, auswärtigen Arbeitsstellen, Aufenthaltsräumen der Arbeitnehmer, den vom Arbeitgeber den Arbeitnehmern beigestellten Wohnräumen oder Unterkünften nicht gewährt,
   - e) entgegen dem § 26 Abs. 3 die Durchführung der Amtshandlung beeinträchtigt, oder
   - f) entgegen § 26 Abs. 4 erster Satz als Arbeitgeber oder Auftraggeber seiner Verpflichtung, über die Identität von Personen Auskunft zu geben, nicht nachkommt,
-mit Geldstrafe von 2 000 S bis 30 000 S, im Fall der lit. c bis f von 30 000 S bis 50 000;
-- 3. wer die im § 14d Abs. 1 vorgesehenen Meldungen nicht erstattet mit einer Geldstrafe von 5 000 S bis 30 000 S;
+mit Geldstrafe von 145 € bis 2 180 €, im Falle der lit. c bis f von 2 180 € bis 3 600 €;
+- 3. wer die im § 14d Abs. 1 vorgesehenen Meldungen nicht erstattet mit Geldstrafe von 360 € bis 2 180 €;
 - 4. wer
   - a) entgegen dem § 3 Abs. 6 einen Ausländer beschäftigt, ohne den Bescheid über die für seine Beschäftigung erteilte Beschäftigungsbewilligung oder Entsendebewilligung oder ohne die Anzeigebestätigung gemäß § 3 Abs. 5 oder die EU-Entsendebestätigung gemäß § 18 Abs. 12 am Arbeitsplatz zur Einsichtnahme bereitzuhalten, oder
   - b) entgegen dem § 14f Abs. 3 eine Arbeitserlaubnis oder entgegen dem § 16 Abs. 3 einen Befreiungsschein (§ 15) nicht zurückstellt, oder
   - c) die im § 26 Abs. 5 vorgesehenen Meldungen nicht erstattet,
-mit Geldstrafe bis zu 10 000 S;
+mit Geldstrafe bis zu 726 €;
 - 5. wer
   - a) entgegen dem § 18 Abs. 12 bis 16 als Arbeitgeber mit Betriebssitz in einem Mitgliedstaat der Europäischen Union einen Ausländer ohne Staatsangehörigkeit eines Mitgliedstaates des EWR ohne EU-Entsendebestätigung im Inland beschäftigt, oder
   - b) entgegen dem § 18 Abs. 12 bis 16 Arbeitsleistungen eines Ausländers ohne Staatsangehörigkeit eines Mitgliedstaates des EWR in Anspruch nimmt, der von seinem Arbeitgeber mit Betriebssitz in einem Mitgliedstaat der Europäischen Union zur Arbeitsleistung nach Österreich entsandt wird, ohne daß für diesen eine EU-Entsendebestätigung ausgestellt wurde,
-mit Geldstrafe bis zu 15 000 S.
+mit Geldstrafe bis zu 1 090 €.
 (2) Die Verjährungsfrist (§ 31 Abs. 2 des Verwaltungsstrafgesetzes - VStG 1950, BGBl. Nr. 172) für Verwaltungsübertretungen gemäß Abs. 1 beträgt ein Jahr.
 (3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 (4) Abs. 1 ist nicht anzuwenden, wenn die Zuwiderhandlung vom Organ einer Gebietskörperschaft begangen worden ist. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtige Organ untersteht (Art. 20 Abs. 1 erster Satz B-VG), zu erstatten, in allen anderen Fällen aber an die Aufsichtsbehörde.

@@ -375,7 +375,7 @@ Offenlegung
 <!-- {"label":"Art. 1 § 27","id":"NOR40023228","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 Verwaltungsübertretung
-§ 27. (1) Eine Verwaltungsübertretung begeht und ist hiefür von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 30 000 S zu bestrafen, wer
+§ 27. (1) Eine Verwaltungsübertretung begeht und ist hiefür von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 2 180 Euro zu bestrafen, wer
 - 1. der ihm obliegenden Pflicht zur Veröffentlichung eines Impressums oder der im § 25 Abs. 2 und 3 bezeichneten Angaben nicht oder nicht rechtzeitig nachkommt oder bei Veröffentlichung unrichtige oder unvollständige Angaben macht oder seine Auskunftspflicht verletzt;
 - 2. als Medieninhaber (Verleger) oder verantwortlicher Beauftragter bewirkt, daß Ankündigungen, Empfehlungen, sonstige Beiträge und Berichte entgegen den Vorschriften des § 26 veröffentlicht werden.
 (2) Für die örtliche Zuständigkeit ist im Fall der Verletzung des § 24 der Herstellungsort, sonst der Sitz des Medienunternehmens, wenn aber das Medium nicht von einem Medienunternehmen verbreitet wird, der Verlagsort maßgeblich.
@@ -503,15 +503,15 @@ Anbietungs- und Ablieferungspflicht bei Druckwerken
 Ablieferung und Vergütung
 § 44. (1) Der Ablieferungspflicht nach § 43 Abs. 1 Z 1 und § 43a hat der Medieninhaber (Verleger) binnen einem Monat nach Beginn der Verbreitung, der Hersteller in den Fällen des § 43 Abs. 2 binnen einem Monat ab Herstellung nachzukommen. Gleiches gilt für die Anbietungspflichten nach § 43 Abs. 1 Z 2 und § 43a; dem Verlangen der Bibliotheken nach Übermittlung ist binnen einem weiteren Monat ab Einlangen der Aufforderung zu entsprechen.
 (2) In den Fällen des § 43 Abs. 2 genügt die Ablieferung oder Übermittlung von Stücken der vom Hersteller ausgelieferten Art. Gleiches gilt für Medienwerke gemäß § 43a.
-(3) Werden Druckwerke, deren Ladenpreis den Betrag von 2 000 S übersteigt, nicht binnen sechs Wochen zurückgestellt, so hat die empfangsberechtigte Stelle die Hälfte des Ladenpreises zu vergüten. Bei Werken, die aus zwei oder mehreren einzeln verkäuflichen Teilen bestehen, ist eine Vergütung für jeden dieser Werkteile zu leisten, dessen Ladenpreis den angegebenen Betrag übersteigt.
-(4) Werden sonstige Medienwerke, deren Ladenpreis den Betrag von 1 000 S übersteigt, nicht binnen sechs Wochen zurückgestellt, so hat die empfangsberechtigte Stelle die Hälfte des Ladenpreises zu vergüten. Bei Werken, die aus zwei oder mehreren einzeln verkäuflichen Teilen bestehen, ist eine Vergütung für jeden dieser Werkteile zu leisten, dessen Ladenpreis den angegebenen Betrag übersteigt. Werden sonstige Medienwerke, deren Ladenpreis den Betrag von 1 000 S nicht übersteigt, nicht zurückgestellt, so hat die empfangsberechtigte Stelle dem zur Ablieferung Verpflichteten, wenn für das abgelieferte Medienwerk nachweislich eine Vergütung an Dritte für die Einräumung von Lizenzen zu leisten war, diesen Aufwand zu ersetzen.
+(3) Werden Druckwerke, deren Ladenpreis den Betrag von 145 Euro übersteigt, nicht binnen sechs Wochen zurückgestellt, so hat die empfangsberechtigte Stelle die Hälfte des Ladenpreises zu vergüten. Bei Werken, die aus zwei oder mehreren einzeln verkäuflichen Teilen bestehen, ist eine Vergütung für jeden dieser Werkteile zu leisten, dessen Ladenpreis den angegebenen Betrag übersteigt.
+(4) Werden sonstige Medienwerke, deren Ladenpreis den Betrag von 72 Euro übersteigt, nicht binnen sechs Wochen zurückgestellt, so hat die empfangsberechtigte Stelle die Hälfte des Ladenpreises zu vergüten. Bei Werken, die aus zwei oder mehreren einzeln verkäuflichen Teilen bestehen, ist eine Vergütung für jeden dieser Werkteile zu leisten, dessen Ladenpreis den angegebenen Betrag übersteigt. Werden sonstige Medienwerke, deren Ladenpreis den Betrag von 72 Euro nicht übersteigt, nicht zurückgestellt, so hat die empfangsberechtigte Stelle dem zur Ablieferung Verpflichteten, wenn für das abgelieferte Medienwerk nachweislich eine Vergütung an Dritte für die Einräumung von Lizenzen zu leisten war, diesen Aufwand zu ersetzen.
 
 ## Art. 1 § 45
 <!-- {"label":"Art. 1 § 45","id":"NOR40023230","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 Durchsetzung
 § 45. (1) Werden Bibliotheksstücke nicht rechtzeitig abgeliefert oder angeboten oder wird dem Verlangen auf Übermittlung der angebotenen Stücke nicht rechtzeitig entsprochen, so können die empfangsberechtigten Stellen zur Durchsetzung ihres Anspruches die Erlassung eines Bescheides durch die im Abs. 2 bezeichneten Behörden begehren, in dem die Ablieferung dem nach § 43 oder § 43a dazu Verpflichteten aufgetragen wird.
-(2) Wer der ihm nach § 43 oder § 43a obliegenden Ablieferungs- oder Anbietungspflicht nicht nachkommt, begeht eine Verwaltungsübertretung und ist hiefür von der nach dem Verlags- oder Herstellungsort zuständigen Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 30 000 S zu bestrafen.
+(2) Wer der ihm nach § 43 oder § 43a obliegenden Ablieferungs- oder Anbietungspflicht nicht nachkommt, begeht eine Verwaltungsübertretung und ist hiefür von der nach dem Verlags- oder Herstellungsort zuständigen Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 2 180 Euro zu bestrafen.
 
 ## Art. 1 § 46
 <!-- {"label":"Art. 1 § 46","id":"NOR40023232","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
@@ -525,13 +525,13 @@ Veröffentlichungspflicht
 in der gesamten Ausgabe gegen Vergütung des üblichen Einschaltungsentgeltes veröffentlicht werden.
 (2) In den Programmen des Rundfunks sind nur solche gerichtliche Entscheidungen zu veröffentlichen, die sich auf eine Veröffentlichung in einer Sendung des betreffenden Programms beziehen. Soweit die bundesgesetzlichen Vorschriften, auf Grund deren auf die Veröffentlichung erkannt wird, nicht anderes bestimmen, hat die Veröffentlichung binnen acht Tagen nach Einsendung an das Medienunternehmen durch Verlesung des Textes zu geschehen. § 5 Abs. 2 des Bundesgesetzes BGBl. Nr. 397/1974 bleibt unberührt.
 (3) Die Veröffentlichung gerichtlicher Entscheidungen hat ohne Einschaltungen und Weglassungen zu geschehen. Ein Zusatz hat sich von ihr deutlich abzuheben. § 26 gilt für solche Veröffentlichungen nicht. Der Medieninhaber (Verleger) hat die erfolgte Veröffentlichung binnen acht Tagen von dem Zeitpunkt an, bis zu dem sie nach Abs. 1 oder 2 zu geschehen hat, dem Gericht nachzuweisen, das in erster Instanz erkannt hat.
-(4) Der Medieninhaber (Verleger), der der Veröffentlichungspflicht nicht nachkommt, begeht eine Verwaltungsübertretung und ist hiefür von der nach dem Sitz des Medienunternehmens oder dem Verlagsort zuständigen Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 30 000 S zu bestrafen.
+(4) Der Medieninhaber (Verleger), der der Veröffentlichungspflicht nicht nachkommt, begeht eine Verwaltungsübertretung und ist hiefür von der nach dem Sitz des Medienunternehmens oder dem Verlagsort zuständigen Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 2 180 Euro zu bestrafen.
 
 ## Art. 1 § 49
 <!-- {"label":"Art. 1 § 49","id":"NOR40023233","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 Verwaltungsübertretung
-§ 49. Wer einer der Bestimmungen der §§ 47 und 48 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 30 000 S zu bestrafen.
+§ 49. Wer einer der Bestimmungen der §§ 47 und 48 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde von dieser, mit Geldstrafe bis zu 2 180 Euro zu bestrafen.
 
 ## Art. 1 § 50
 <!-- {"label":"Art. 1 § 50","id":"NOR12010130","since":"1982-01-01"} -->

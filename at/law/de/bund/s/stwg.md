@@ -229,11 +229,11 @@ Behörde im Sinne dieses Bundesgesetzes ist soweit § 25 nichts anderes bestimmt
 Der Bundesminister für wirtschaftliche Angelegenheiten kann im Einzelfall die örtlich zuständigen Landeshauptmänner zur Vornahme von Amtshandlungen, insbesondere auch zur Erlassung von Bescheiden, ganz oder zum Teil ermächtigen, sofern dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist. Die Landeshauptmänner treten für den betreffenden Fall vollständig an die Stelle des Bundesministers für wirtschaftliche Angelegenheiten.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12069377","since":"1968-03-01"} -->
+<!-- {"label":"§ 26","id":"NOR40023560","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
-§ 26. Strafbestimmungen
-(1) Wer vorsätzlich oder grobfahrlässig der Bestimmung des § 3 zuwiderhandelt, begeht, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung. Diese ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis S 30.000,- oder mit Arrest bis zu sechs Wochen zu ahnden.
-(2) Wer vorsätzlich oder grobfahrlässig den Bestimmungen der §§ 8 und 9 Abs. 1 und 4 sowie des auf Grund des § 7 ergangenen Bescheides zuwiderhandelt, begeht, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung. Diese ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu S 10.000,- oder mit Arrest bis zu zwei Wochen zu ahnden.
+**§ 26. Strafbestimmungen**
+(1) Wer vorsätzlich oder grobfahrlässig der Bestimmung des § 3 zuwiderhandelt, begeht, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung. Diese ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 2 180 € oder mit Arrest bis zu sechs Wochen zu ahnden.
+(2) Wer vorsätzlich oder grobfahrlässig den Bestimmungen der §§ 8 und 9 Abs. 1 und 4 sowie des auf Grund des § 7 ergangenen Bescheides zuwiderhandelt, begeht, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, eine Verwaltungsübertretung. Diese ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 726 € oder mit Arrest bis zu zwei Wochen zu ahnden.
 (3) Wurde eine elektrische Leitungsanlage, deren Errichtung, Änderung oder Erweiterung bewilligungspflichtig ist, ohne Bewilligung errichtet, geändert oder erweitert, so beginnt die Verjährung erst nach Beseitigung des gesetzwidrigen Zustandes.
 
 ## § 27
