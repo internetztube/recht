@@ -166,7 +166,7 @@ beginnen.
 § 9a. Der Arbeitnehmer kann bei Inanspruchnahme einer Karenz nach §§ 2, 3, 5, 6 oder 9 bis spätestens drei Monate vor Ende der Karenz seinen vorzeitigen Austritt aus dem Arbeitsverhältnis erklären.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40033114","since":"2003-01-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 10","id":"NOR40048876","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Sonderbestimmungen für Bedienstete des öffentlichen Dienstes**
 § 10. (1) Für Bedienstete, die in einem
@@ -181,13 +181,13 @@ stehen, gelten die Abweichungen der folgenden Absätze.
 (6) § 4 Abs. 3 zweiter bis letzter Satz und Abs. 4 zweiter Satz ist auf Bundesbeamte, Landeslehrer (§ 1 LDG 1984), Land- und forstwirtschaftliche Landeslehrer (§ 1 LLDG 1985), Klassenlehrer, Richteramtsanwärter und Richter nicht anzuwenden.
 (7) Statt § 7 Abs. 3 sind die §§ 20 bis 22 MSchG anzuwenden.
 (8) §§ 7b Abs. 2, 8 und 8a sind auf Lehrer, die eine im § 8 Abs. 1 BDG 1979, BGBl. Nr. 333, im § 55 Abs. 4 oder 5 LDG 1984, BGBl. Nr. 302, oder im § 56 LLDG 1985, BGBl. Nr. 296, angeführte Leitungsfunktion ausüben oder mit einer Schulaufsichtsfunktion betraut sind, und auf Beamte des Schulaufsichtsdienstes nicht anzuwenden.
-(9) § 7b Abs. 2 ist auf Bundesbeamte, Landeslehrer (§ 1 LDG 1984), Land- und forstwirtschaftliche Landeslehrer (§ 1 LLDG 1985) und Klassenlehrer mit folgenden Abweichungen anzuwenden:
-- 1. Eine bis zur Hälfte der für eine Vollbeschäftigung vorgesehenen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) beantragte Beschäftigung ist während der gesamten Dauer des Bezuges von Kinderbetreuungsgeld oder eines Teiles derselben nur auf Grund eines mit dem Dienstgeber, zu dem das öffentlich-rechtliche Dienstverhältnis besteht, abzuschließenden befristeten Dienstverhältnisses zulässig. Für dieses gelten bei den einer ausgegliederten Einrichtung zur dauernden Dienstleistung zugewiesenen Beamten die bei dieser für Neueintretende geltenden Rechtsgrundlagen.
-- 2. Die Dienstbehörde kann eine derartige Vereinbarung aus wichtigen dienstlichen Gründen mit Bescheid ablehnen.
-- 3. Eine Beschäftigung im Sinne des § 7b Abs. 3 bedarf der Genehmigung durch die Dienstbehörde. § 56 Abs. 4 BDG 1979 ist anzuwenden.
+(9) Eine Beschäftigung im Sinne des § 7b Abs. 3 bedarf der Genehmigung durch die Dienstbehörde (Personalstelle). § 56 Abs. 4 BDG 1979 ist anzuwenden.
 (10) § 8 Abs. 1, 7 und 10 letzter Satz ist auf Bundesbeamte, Landeslehrer (§ 1 LDG 1984), Land- und forstwirtschaftliche Landeslehrer (§ 1 LLDG 1985) und Klassenlehrer nicht anzuwenden. Die übrigen Bestimmungen des § 8 sowie § 8a sind auf diese Beamten mit folgenden Abweichungen anzuwenden:
-- 1. Eine Teilzeitbeschäftigung ist nur im Ausmaß einer Herabsetzung bis auf die Hälfte der für eine Vollbeschäftigung vorgesehenen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) zulässig.
-- 2. Das Ausmaß der Herabsetzung ist so festzulegen, dass die verbleibende regelmäßige Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) ein ganzzahliges Stundenausmaß (bei Lehrern ganze Unterrichtsstunden) umfasst. Die verbleibende regelmäßige Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm)
+- 1. Eine Teilzeitbeschäftigung ist im Ausmaß einer Herabsetzung
+  - a) bis auf die Hälfte der für eine Vollbeschäftigung vorgesehenen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) oder
+  - b) unter die Hälfte der für eine Vollbeschäftigung vorgesehenen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) für die beantragte Dauer, während der der Vater Anspruch auf Kinderbetreuungsgeld hat,
+zu gewähren.
+- 2. Das Ausmaß der Herabsetzung ist so festzulegen, dass die verbleibende regelmäßige Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) ein ganzzahliges Stundenausmaß (bei Lehrerinnen ganze Unterrichtsstunden) umfasst. Die verbleibende regelmäßige Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) gemäß Z 1 lit. a
   - a) darf nicht unter der Hälfte der für eine Vollbeschäftigung erforderlichen regelmäßigen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm) und
   - b) muss unter der für eine Vollbeschäftigung erforderlichen regelmäßigen Wochendienstzeit (Lehrverpflichtung bzw. Jahresnorm)
 liegen.
