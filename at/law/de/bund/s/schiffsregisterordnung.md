@@ -264,6 +264,18 @@ Für den Eintragungsantrag sowie für die Vollmacht zur Stellung einer solchen g
 **§ 39**
 Erklärungen, durch die ein Eintragungsantrag zurückgenommen oder eine zur Stellung des Eintragungsantrages erteilte Vollmacht widerrufen wird, bedürfen der im § 37 Abs. 1 Satz 1 vorgeschriebenen Form; § 26 Abs. 3 der Reichsnotarordnung vom 13. Februar 1937 (Reichsgesetzbl. I S. 191) bleibt unberührt.
 
+## § 41
+<!-- {"label":"§ 41","id":"NOR12144811","since":"1941-01-01","amended_by":"dRGBl. I S 1609/1940"} -->
+
+**§ 41**
+Für Eintragungen in Ansehung eines zu einer Verlassenschaft gehörenden eingetragenen Schiffs oder eines Rechts hieran gelten die Vorschriften der §§ 177, 178 des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen sinngemäß.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12144813","since":"1941-01-01","amended_by":"dRGBl. I S 1609/1940"} -->
+
+**§ 43**
+Soll ein Nießbrauch an einem Schiff zum Zweck der Erfüllung einer Verpflichtung zur Bestellung des Nießbrauchs an einer Erbschaft oder an einem Bruchteil hiervon eingetragen werden, so hat die Abhandlungsbehörde eine Bestätigung im Sinne des § 178 des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen auszustellen.
+
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12144814","since":"1941-01-01"} -->
 
@@ -275,6 +287,14 @@ Kann eine Tatsache durch das Zeugnis des das Schiffsregister führenden Amtsgeri
 
 **§ 45**
 In den Fällen, in denen nach gesetzlicher Vorschrift eine Behörde befugt ist, das Registergericht um eine Eintragung zu ersuchen, erfolgt die Eintragung auf Grund des Ersuchens der Behörde; § 23 Abs. 1 Satz 2, 3 gilt sinngemäß.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12144816","since":"1941-01-01","amended_by":"dRGBl. I S 1609/1940"} -->
+
+**§ 46**
+(1) Eine Eintragung soll nur erfolgen, wenn der, dessen Recht durch sie betroffen wird, als der Berechtigte eingetragen ist.
+(2) Wird ein zu einer Verlassenschaft gehörendes eingetragenes Schiff oder ein solches Recht an einem eingetragenen Schiff übertragen, so ist dem Erwerber die Eintragung seines Rechts unmittelbar nach dem Erblasser zu bewilligen.
+(3) Inwiefern Gläubiger eines Erben die Sicherstellung auf ein diesem angefallenes Schiff des Erblassers oder auf ein Recht an einem solchen Schiff erwirken können, bestimmt § 822 des Allgemeinen Bürgerlichen Gesetzbuchs.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12144817","since":"1941-01-01"} -->
@@ -371,6 +391,14 @@ Für die Eintragung der Rechtsverhältnisse an einer Schiffspart gelten die §§
 
 **§ 61**
 Jede Eintragung in das Schiffsregister ist so bald als tunlich auf dem Schiffszertifikat oder dem Schiffsbrief zu vermerken. Dies gilt nicht für Eintragungen, welche die Belastung einer Schiffspart betreffen.
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12144832","since":"1941-01-01","amended_by":"dRGBl. I S 1609/1940"} -->
+
+**§ 62**
+(1) In den Fällen der §§ 17, 20 Abs. 1 Satz 2 sowie beim Übergang des Eigentums an dem Schiff oder beim Erwerb einer Schiffspart sind die im § 18 genannten Personen verpflichtet, das Schiffszertifikat oder den Schiffsbrief beim Registergericht einzureichen. Das gleiche gilt in den Fällen des § 17 von dem Auszug aus dem Schiffszertifikat. Zur Einreichung verpflichtet ist auch der Schiffer, sobald sich das Schiff im Heimathafen (Heimatort) oder in dem Hafen befindet, wo das Registergericht seinen Sitz hat. § 19 gilt entsprechend.
+(2) In anderen Fällen kann das Registergericht den Inhaber der Schiffsurkunde in den Reichsgauen der Ostmark nach § 19 des Gesetzes über das gerichtliche Verfahren in Rechtsangelegenheiten außer Streitsachen, im Reichsgau Sudetenland nach § 50 Abs. 6 des Gesetzes über die Grundbestimmungen des gerichtlichen Verfahrens außer Streitsachen zur Einreihung anhalten.
+(3) In den Fällen des § 20 Abs. 1, 3 ist das Schiffszertifikat oder der Schiffsbrief unbrauchbar zu machen.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12144833","since":"1941-01-01"} -->
@@ -559,6 +587,13 @@ Ergeben die Gründe der Beschwerdeentscheidung zwar eine Gesetzesverletzung, ist
 (1) Die weitere Beschwerde kann bei dem Registergericht, bei dem Landgericht oder bei dem Oberlandesgericht eingelegt werden. Wird sie durch Einreichung einer Beschwerdeschrift eingelegt, so muß diese von einem Rechtsanwalt unterzeichnet sein. Der Zuziehung eines Rechtsanwalts bedarf es nicht, wenn die Beschwerde von einer Behörde oder von dem Notar eingelegt wird, der nach § 25 den Eintragungsantrag gestellt hat.
 (2) Das Registergericht und das Landgericht sind nicht befugt, der weiteren Beschwerde abzuhelfen.
 (3) Im übrigen sind die Vorschriften über die Beschwerde entsprechend anzuwenden.
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR12144859","since":"1941-01-01","amended_by":"dRGBl. I S 1609/1940"} -->
+
+**§ 89**
+(1) Über Beschwerden entscheidet bei den Landgerichten ein Senat gemäß § 7 Abs. 1 der Jurisdiktionsnorm, bei den Oberlandesgerichten ein Senat gemäß § 8 der Jurisdiktionsnorm und bei dem Reichsgericht ein Zivilsenat.
+(2) Die Vorschriften der Zivilprozeßordnung über die Ausschließung und Ablehnung von Gerichtspersonen und die Vorschriften der §§ 136 bis 138 des Gerichtsverfassungsgesetzes sind entsprechend anzuwenden.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12144860","since":"1941-01-01"} -->
