@@ -589,6 +589,14 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 - 1. sich in einer Schul- oder Berufsausbildung befindet, die seine Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Kindeseigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, verlängert sich nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992, betreiben;
 - 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
 
+## § 124
+<!-- {"label":"§ 124","id":"NOR40006170","since":"1996-07-01","amended_by":"BGBl. Nr. 413/1996"} -->
+
+**Begriff der Erwerbsunfähigkeit**
+§ 124. (1) Als erwerbsunfähig gilt der (die) Versicherte, der (die) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einem regelmäßigen Erwerb nachzugehen.
+(Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 337/1993)
+(3) Wurden dem (der) Versicherten Maßnahmen der Rehabilitation gewährt, durch die das im § 149 Abs. 3 angestrebte Ziel erreicht worden ist, so gilt er (sie) auch als erwerbsunfähig, wenn seine (ihre) persönliche Arbeitsleistung zur Aufrechterhaltung des Betriebes notwendig war und er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, jener selbständigen Erwerbstätigkeit nachzugehen, zu der die Rehabilitation den Versicherten (die Versicherte) befähigt hat und die er (sie) zuletzt durch mindestens 36 Kalendermonate ausgeübt hat. Hiebei sind, soweit nicht ganze Kalendermonate dieser Erwerbstätigkeit vorliegen, jeweils 30 Kalendertage zu einem Kalendermonat zusammenzufassen.
+
 ## § 124a
 <!-- {"label":"§ 124a","id":"NOR40006171","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
 
@@ -602,6 +610,13 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 § 124b. (1) Die Erwerbsunfähigkeitspension nach § 123 Abs. 1 gebührt längstens für die Dauer von 24 Monaten ab dem Stichtag. Besteht nach Ablauf der Befristung Erwerbsunfähigkeit weiter, so ist die Pension jeweils für die Dauer von längstens 24 Monaten weiter zuzuerkennen, sofern die Weitergewährung der Pension spätestens innerhalb von drei Monaten nach deren Wegfall beantragt wurde.
 (2) Abweichend von Abs. 1 ist die Pension ohne zeitliche Befristung zuzuerkennen, wenn auf Grund des körperlichen oder geistigen Zustandes dauernde Erwerbsunfähigkeit anzunehmen ist.
 (3) Gegen den Ausspruch, daß die Pension zeitlich befristet zuerkannt oder weitergewährt wird, darf eine Klage an das Landesgericht als Arbeits- und Sozialgericht bzw. das Arbeits- und Sozialgericht Wien nicht erhoben werden.
+
+## § 125
+<!-- {"label":"§ 125","id":"NOR40006173","since":"1996-07-01","amended_by":"BGBl. Nr. 413/1996"} -->
+
+**Hinzurechnung von Versicherungszeiten für Witwen (Witwer), die den Betrieb des versicherten Ehegatten nach dessen Tod fortgeführt haben**
+§ 125. (1) Bei Witwen (Witwern), die den land(forst)wirtschaftlichen Betrieb des versicherten Ehegatten (der versicherten Ehegattin) fortgeführt haben, sind für einen Anspruch auf eine Leistung aus einem Versicherungsfall des Alters oder aus dem Versicherungsfall der Erwerbsunfähigkeit die Versicherungszeiten im Sinne des § 105, die von diesem (dieser) während des Bestandes der Ehe erworben worden sind, den aus der eigenen Pensionsversicherung der Witwe (des Witwers) erworbenen Versicherungszeiten hinzuzurechnen, wenn die Witwe (der Witwer) den Betrieb mindestens drei Jahre fortgeführt hat. Das Erfordernis der dreijährigen Fortführung entfällt, wenn die Witwe (der Witwer) im Zeitpunkt des Todes des Ehegatten den Betrieb auf gemeinsame Rechnung und Gefahr führte oder hauptberuflich im Betrieb des Ehegatten beschäftigt war. Wird die Witwen(Witwer)pension in Anspruch genommen, so ist eine Hinzurechnung der Versicherungszeiten des verstorbenen Ehegatten ausgeschlossen.
+(2) Überschneiden sich Zeiten der Kindererziehung (§§ 107a, 107b) der Witwe (des Witwers), die (der) den Betrieb des versicherten Ehegatten nach dessen Tod fortgeführt hat, mit Versicherungszeiten im Sinne des § 105, die der verstorbene Ehegatte während des Bestandes der Ehe erworben hat, ist § 114 Abs. 3 anzuwenden.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR40006174","since":"1981-06-01","amended_by":"BGBl. Nr. 284/1981"} -->
