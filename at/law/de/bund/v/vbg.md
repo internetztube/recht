@@ -327,7 +327,7 @@ Schilling
 (2) Für die Ermittlung des in der neuen Entlohnungsgruppe gebührenden Monatsentgelts werden die Entlohnungsgruppen wie folgt zusammengefaßt:
 - 1. Entlohnungsgruppen b, c, d, e, p 1 bis p 5, l 2b, l 3 und k 1 bis k 6;
 - 2. Entlohnungsgruppen l 2a;
-- 3. Entlohnungsgruppen a, l pa und l 1.
+- 3. Entlohnungsgruppen a, l pa und l 1, Vertragsassistenten an Universitäten und Hochschulen und Vertragsdozenten an Universitäten und Hochschulen.
 (3) Wird ein Vertragsbediensteter aus einer Entlohnungsgruppe in eine gleichwertige oder höhere Entlohnungsgruppe derselben Ziffer des Abs. 2 überstellt, so ändern sich seine Entlohnungsstufe und sein Vorrückungstermin nicht.
 (4) Wird ein Vertragsbediensteter aus einer Entlohnungsgruppe in eine höhere Entlohnungsgruppe einer anderen Ziffer des Abs. 2 überstellt, so gebühren ihm die Entlohnungsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in seiner bisherigen Entlohnungsgruppe maßgebend war, in dem Ausmaß in der neuen Entlohnungsgruppe zurückgelegt hätte, um das diese Zeit die in der folgenden Tabelle angeführten Zeiträume übersteigt:
 ---------------------+-------------------------------+-------------
