@@ -13,11 +13,11 @@ language_status: "official"
 # Zivilluftfahrt-Personalverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40045102","since":"2003-09-15","amended_by":"BGBl. II Nr. 442/2003"} -->
+<!-- {"label":"§ 1","id":"NOR40055997","since":"2004-09-15","amended_by":"BGBl. II Nr. 354/2004"} -->
 
 ALLGEMEINER TEIL.
 § 1. Arten von Ausweisen.
-(1) Das Bundesamt für Zivilluftfahrt hat nach Maßgabe des Luftfahrtgesetzes und dieser Verordnung auszustellen:
+(1) Die zuständige Behörde hat nach Maßgabe des Luftfahrtgesetzes und dieser Verordnung auszustellen:
 - a) Zivilluftfahrt-Personalausweise (§ 26 des Luftfahrtgesetzes) und
 - b) Flugschülerausweise (Zulassung zur praktischen Ausbildung gemäß § 51 des Luftfahrtgesetzes).
 - c) Anerkennungsscheine gemäß Abs. 5.
@@ -49,6 +49,10 @@ Hubschrauberpiloten ! Hubschrauber- !
 5. Segelflieger ! Segelfliegerschein ! rosa
 6. Fallschirmspringer ! Fallschirmspringer- !
 ! schein ! weiß
+6a. Piloten von ! Hängegleiterschein ! blau
+Hängegleitern ! !
+6b. Piloten von ! Paragleiterschein ! blau
+Paragleitern ! !
 7. Sonderpiloten ! Sonderpilotenschein ! weiß mit
 ! ! einem 1 cm
 ! ! breiten, von
@@ -81,29 +85,31 @@ Personal gemäß JAR-66 ! Freigabeberechtigtes !
 ! schein ! hellgrün
 ---------------------------------------------------------------------
 (4) Für Flugschülerausweise sind Formulare in rosa Papierfarbe mit einem 1 cm breiten, von links unten nach rechts oben führenden weißen Streifen zu verwenden.
-(5) Ausländische Zivilluftfahrerscheine sind vom Bundesamt für Zivilluftfahrt durch Ausstellung eines Anerkennungsscheines anzuerkennen, wenn der Bewerber nachweist, daß die im § 39 des Luftfahrtgesetzes angeführten Voraussetzungen gegeben sind. Für Anerkennungsscheine sind Formulare nach dem im Anhang II (Anm.: Anhang nicht darstellbar) enthaltenen Muster in grauer Papierfarbe zu verwenden.
-(6) Wer einen Ausweis im Sinne des Abs. 1 verliert, hat dies unverzüglich dem Bundesamt für Zivilluftfahrt zu melden. Dieses hat in Verlust geratene Ausweise für ungültig zu erklären und dies in geeigneter Weise kundzumachen.
-(7) Das Bundesamt für Zivilluftfahrt hat auf Antrag oder von amtswegen eine Zweitausfertigung eines Ausweises auszustellen, wenn
+(5) Ausländische Zivilluftfahrerscheine sind von der zuständigen Behörde durch Ausstellung eines Anerkennungsscheines anzuerkennen, wenn der Bewerber nachweist, daß die im § 39 des Luftfahrtgesetzes angeführten Voraussetzungen gegeben sind. Für Anerkennungsscheine sind Formulare nach dem im Anhang II (Anm.: Anhang nicht darstellbar) enthaltenen Muster in grauer Papierfarbe zu verwenden.
+(6) Wer einen Ausweis im Sinne des Abs. 1 verliert, hat dies unverzüglich der zuständigen Behörde zu melden. Dieses hat in Verlust geratene Ausweise für ungültig zu erklären und dies in geeigneter Weise kundzumachen.
+(7) Die zuständige Behörde hat auf Antrag oder von amtswegen eine Zweitausfertigung eines Ausweises auszustellen, wenn
 - a) der Ausweis als unbrauchbar anzusehen oder hinsichtlich mehrerer Eintragungen zu berichtigen ist und zurückgestellt wird oder
 - b) der Verlust des Ausweises glaubhaft gemacht wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12146352","since":"1958-10-16"} -->
+<!-- {"label":"§ 2","id":"NOR40055998","since":"2004-09-15"} -->
 
 § 2. Inhalt der Ausweise.
 (1) Zivilluftfahrt - Personalausweise und Flugschülerausweise haben zu enthalten:
-unter I. den Aufdruck „Republik Österreich (Republic of Austria)'' in Fettdruck sowie das Wappen der Republik Österreich,
+unter I. den Aufdruck "Republik Österreich (Republic of Austria)" in Fettdruck sowie das Wappen der Republik Österreich,
 unter II. die Bezeichnung des Ausweises in gesperrtem Fettdruck in deutscher und englischer Sprache und den Hinweis auf die bezughabenden Bestimmungen dieser Verordnung,
 unter III. die fortlaufende Nummer des Ausweises, unter IV. Vor- und Zunamen des Inhabers und dessen Geburtsdatum, unter V. die Anschrift des Inhabers,
 unter VI. die Staatsbürgerschaft des Inhabers,
 unter VII. die Unterschrift des Inhabers,
-unter VIII. den Aufdruck „Bundesamt für Zivilluftfahrt'',
+unter VIII. einen Aufdruck mit der Bezeichnung der zuständigen
+Behörde,
 unter IX. die Gültigkeitsdauer des Ausweises,
-unter X. die Unterschrift des ausstellenden Organs und das Datum der Ausstellung,
-unter XI. das Amtssiegel des Bundesamtes für Zivilluftfahrt, unter XII. Grundberechtigungen sowie Erweiterungen derselben, unter XIII. Besondere Berechtigungen, u. zw. Schleppflug-,
+unter X. die Unterschrift des ausstellenden Organs und das Datum
+der Ausstellung,
+unter XI. das Amtssiegel der zuständigen Behörde, unter XII. Grundberechtigungen sowie Erweiterungen derselben, unter XIII. Besondere Berechtigungen, u. zw. Schleppflug-,
 Kunstflug-, Sichtnachtflug-, Sprechfunk-, Instrumentenflug- und Lehrberechtigungen sowie die Startarten für Segelflugzeuge, soweit sie nicht unter XII einzutragen sind.
 (2) Anerkennungsscheine haben die in Abs. 1 unter I. bis VIII. und X. bezeichneten Angaben zu enthalten. Außerdem sind die Bezeichnung des ausländischen Zivilluftfahrt-Personalausweises, der anerkannt wird, dessen fortlaufende Nummer, der Staat, in dem der Ausweis ausgestellt worden ist, und die Behörde, die den anzuerkennenden Zivilluftfahrt-Personalausweis ausgestellt hat, einzutragen.
-(3) Ausweise im Sinne des § 1 Abs. 1 sind mit einem Lichtbild des Inhabers zu versehen. Das Lichtbild ist im Ausweis zu befestigen und vom Bundesamt für Zivilluftfahrt abzustempeln.
+(3) Ausweise im Sinne des § 1 Abs. 1 sind mit einem Lichtbild des Inhabers zu versehen. Das Lichtbild ist im Ausweis zu befestigen und von der zuständigen Behörde abzustempeln.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12146353","since":"1958-10-16"} -->
@@ -141,10 +147,10 @@ Kunstflug-, Sichtnachtflug-, Sprechfunk-, Instrumentenflug- und Lehrberechtigung
 (7) Die Bestimmungen dieses Paragraphen finden auf Bordnavigatoren-, Bordfunker-, Bordtelephonisten- und Flugdienstberaterscheine keine Anwendung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12146355","since":"1958-10-16"} -->
+<!-- {"label":"§ 5","id":"NOR40056001","since":"2004-09-15"} -->
 
 § 5. Anträge auf Ausstellung von Ausweisen.
-(1) Anträge auf Ausstellung von Ausweisen im Sinne des § 1 Abs. 1 sind unter Verwendung der vom Bundesamt für Zivilluftfahrt aufzulegenden Formulare einzubringen. Diesen Anträgen sind anzuschließen:
+(1) Anträge auf Ausstellung von Ausweisen im Sinne des § 1 Abs. 1 sind unter Verwendung der von der zuständigen Behörde aufzulegenden Formulare einzubringen. Diesen Anträgen sind anzuschließen:
 - 1. eine Geburtsurkunde in Urschrift oder beglaubigter Abschrift,
 - 2. ein Nachweis der Staatsbürgerschaft,
 - 3. bei nichteigenberechtigten Personen eine Zustimmungserklärung des gesetzlichen Vertreters,
@@ -152,15 +158,15 @@ Kunstflug-, Sichtnachtflug-, Sprechfunk-, Instrumentenflug- und Lehrberechtigung
 (2) Wer sich um die Ausstellung eines Zivilluftfahrerscheines bewirbt, hat eine Bestätigung einer Zivilluftfahrerschule über die durchgeführte Ausbildung beizubringen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40012277","since":"2000-10-18","amended_by":"BGBl. II Nr. 338/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40056002","since":"2004-09-15"} -->
 
 § 6. Mindestalter.
 (1) Es müssen vollendet haben:
-- 1. das 16. Lebensjahr: Segelflieger und Fallschirmspringer,
+- 1. das 16. Lebensjahr: Segelflieger, Fallschirmspringer und Piloten von Hänge- beziehungsweise Paragleitern,
 - 2. das 17. Lebensjahr: Privatpiloten, Privat-Hubschrauberpiloten und Freiballonfahrer
 - 3. das 18. Lebensjahr: Berufspiloten, Berufs-Hubschrauberpiloten, Bordfunker und Bordtelefonisten,
 - 4. das 21. Lebensjahr: Zivilluftfahrer mit einer Instrumentenflugberechtigung, Zivilfluglehrer, alle anderen Zivilluftfahrer und das sonstige zivile Luftfahrtpersonal.
-(2) Personen, die sich um eine Sonderberechtigung (§ 112) bewerben, müssen jenes Mindestalter erreicht haben, das für die Erteilung der betreffenden Sonderberechtigung mit Rücksicht auf die Besonderheiten des Zivilluftfahrzeuges und die Möglichkeiten seiner Verwendung nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt und dem jeweiligen Stand der Wissenschaft entsprechend vom Bundesamt für Zivilluftfahrt festzulegen ist.
+(2) Personen, die sich um eine Sonderberechtigung (§ 112) bewerben, müssen jenes Mindestalter erreicht haben, das für die Erteilung der betreffenden Sonderberechtigung mit Rücksicht auf die Besonderheiten des Zivilluftfahrzeuges und die Möglichkeiten seiner Verwendung nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt und dem jeweiligen Stand der Wissenschaft entsprechend von der zuständigen Behörde festzulegen ist.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12146357","since":"1958-10-16"} -->
@@ -170,9 +176,9 @@ Kunstflug-, Sichtnachtflug-, Sprechfunk-, Instrumentenflug- und Lehrberechtigung
 (2) Bei Vorliegen von Vorstrafen ist auf die seither verstrichene Zeit und auf das Verhalten des Bewerbers während dieser Zeit Bedacht zu nehmen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12146358","since":"1979-01-01","amended_by":"BGBl. Nr. 549/1978"} -->
+<!-- {"label":"§ 8","id":"NOR40056018","since":"2004-09-15","amended_by":"BGBl. II Nr. 354/2004"} -->
 
-§ 8. Tauglichkeit
+**§ 8. Tauglichkeit**
 (1) Im Sinne des Anhanges I zu dieser Verordnung müssen aufweisen:
 - a) den Tauglichkeitsgrad 1, den Sehtauglichkeitsgrad 1 und den Hörtauglichkeitsgrad 1:
 Berufspiloten,
@@ -184,49 +190,53 @@ Privatpiloten,
 Privat-Hubschrauberpiloten,
 Freiballonfahrer,
 Segelflieger,
-Fallschirmspringer und Flugschüler;
+Fallschirmspringer,
+Piloten von Hänge- beziehungsweise Paragleitern und Flugschüler;
 - c) den Tauglichkeitsgrad 2, den Sehtauglichkeitsgrad 2 und den Hörtauglichkeitsgrad 1:
 Bordfunker,
 Bordtelephonisten,
 Bordtechniker und Bordnavigatoren.
 (2) Hinsichtlich des Farbunterscheidungsvermögens müssen Zivilluftfahrer und Flugschüler den Tauglichkeitserfordernissen des Punktes 29 des Anhanges I entsprechen.
 (3) Wird die geforderte Sehschärfe nur durch Korrekturgläser erreicht, so ist der Zivilluftfahrer oder Flugschüler verpflichtet, bei der Ausübung seiner Berechtigungen entsprechende Korrekturgläser zu tragen und Ersatzkorrekturgläser mitzuführen.
-(4) Das Bundesamt für Zivilluftfahrt hat mit Zustimmung des Bundesministeriums für Gesundheit und Umweltschutz nach den im § 6 Abs. 2 angeführten Grundsätzen die Anforderungen an die Tauglichkeit festzusetzen, denen Bewerber um eine bestimmte Sonderberechtigung (§ 112) entsprechen müssen.
+(4) Die zuständige Behörde hat mit Zustimmung des Bundesministeriums für Gesundheit und Umweltschutz nach den im § 6 Abs. 2 angeführten Grundsätzen die Anforderungen an die Tauglichkeit festzusetzen, denen Bewerber um eine bestimmte Sonderberechtigung (§ 112) entsprechen müssen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12146359","since":"1992-05-01","amended_by":"BGBl. Nr. 227/1992"} -->
+<!-- {"label":"§ 9","id":"NOR40056019","since":"2004-09-15"} -->
 
 § 9. Fliegerärztliche Sachverständige.
-(1) Über die Tauglichkeit von Zivilluftfahrern und Flugschülern hat das Bundesamt für Zivilluftfahrt ein fliegerärztliches Sachverständigengutachten einzuholen.
-(2) Als fliegerärztliche Sachverständige sind unbeschadet der Bestimmungen des § 52 Abs. 1 Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG vom Bundesamt für Zivilluftfahrt Personen zu bestellen, die in Österreich zur selbständigen Ausübung des ärztlichen Berufes berechtigt sind und über Kenntnisse und Erfahrungen auf dem Gebiet der Luftfahrtmedizin verfügen. Die erforderlichen luftfahrtmedizinischen Kenntnisse sind in der Regel durch den erfolgreichen Abschluß eines entsprechenden Ausbildungslehrganges nachzuweisen.
-(3) Das Bundesamt für Zivilluftfahrt hat eine Liste der fliegerärztlichen Sachverständigen zu führen.
-(4) Fliegerärztliche Sachverständige sind vom Bundesamt für Zivilluftfahrt ihres Amtes zu entheben,
+(1) Über die Tauglichkeit von Zivilluftfahrern und Flugschülern hat die zuständige Behörde ein fliegerärztliches Sachverständigengutachten einzuholen.
+(2) Als fliegerärztliche Sachverständige sind unbeschadet der Bestimmungen des § 52 Abs. 1 Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG von der zuständigen Behörde Personen zu bestellen, die in Österreich zur selbständigen Ausübung des ärztlichen Berufes berechtigt sind und über Kenntnisse und Erfahrungen auf dem Gebiet der Luftfahrtmedizin verfügen. Die erforderlichen luftfahrtmedizinischen Kenntnisse sind in der Regel durch den erfolgreichen Abschluß eines entsprechenden Ausbildungslehrganges nachzuweisen.
+(3) Die zuständige Behörde hat eine Liste der fliegerärztlichen Sachverständigen zu führen.
+(4) Fliegerärztliche Sachverständige sind von der zuständigen Behörde ihres Amtes zu entheben,
 - a) wenn sie ihre Amtspflichten in schwerwiegender Weise verletzten, oder
 - b) wenn eine der Voraussetzungen für die Bestellung nicht mehr gegeben ist oder im Zeitpunkt der Bestellung nicht gegeben war und dieser Mangel noch fortdauert, oder
-- c) wenn sie innerhalb von drei Jahren nicht mindestens einmal an einem die Luftfahrtmedizin zum Gegenstand habenden Kurs, Seminar oder einer sonstigen einschlägigen Veranstaltung im Inland oder im Ausland teilgenommen haben. Der Nachweis über die erfolgreiche Teilnahme ist dem Bundesamt für Zivilluftfahrt zu erbringen.
+- c) wenn sie innerhalb von drei Jahren nicht mindestens einmal an einem die Luftfahrtmedizin zum Gegenstand habenden Kurs, Seminar oder einer sonstigen einschlägigen Veranstaltung im Inland oder im Ausland teilgenommen haben. Der Nachweis über die erfolgreiche Teilnahme ist der zuständigen Behörde zu erbringen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40012278","since":"2000-10-18","amended_by":"BGBl. II Nr. 338/2000"} -->
+<!-- {"label":"§ 10","id":"NOR40056020","since":"2004-09-15"} -->
 
 § 10. Gültigkeitsdauer der Ausweise.
 (1) Die Gültigkeitsdauer von Zivilluftfahrt-Personalausweisen und Flugschülerausweisen beträgt, vom Zeitpunkt der Ausstellung gerechnet,
-- a) 24 Monate für Privatpiloten, Privat-Hubschrauberpiloten, Freiballonfahrer, Segelflieger, Luftfahrzeugwarte, Luftfahrzeugwarte I. Klasse,
-Flugdienstberater und Flugschüler,
-- b) 12 Monate für Berufspiloten, Berufs-Hubschrauberpiloten, Luftschiffpiloten, Bordnavigatoren, Bordfunker, Bordtelephonisten und Bordtechniker,
-- c) 6 Monate für Berufspiloten I. Klasse und Linienpiloten.
+- 1. 60 Monate für Flugdienstberater,
+- 2. 36 Monate für Segelflieger,
+- 3. 24 Monate für Privatpiloten, Privat-Hubschrauberpiloten, Freiballonfahrer, Luftfahrzeugwarte, Luftfahrzeugwarte
+I. Klasse und Flugschüler,
+- 4. 12 Monate für Berufspiloten, Berufs-Hubschrauberpiloten, Luftschiffpiloten, Bordnavigatoren, Bordfunker, Bordtelefonisten und Bordtechniker,
+- 5. 6 Monate für Berufspiloten I. Klasse und Linienpiloten.
 (2) Die Gültigkeitsdauer der Instrumentenflugberechtigung beträgt für Berufspiloten I. Klasse und Linienpiloten sechs Monate, für alle übrigen Zivilluftfahrer zwölf Monate, vom Zeitpunkt der Erteilung gerechnet.
-(3) Die Gültigkeitsdauer einer Sonderberechtigung (§ 112) ist mit Rücksicht auf die Besonderheiten des Zivilluftfahrzeuges und die Möglichkeiten seiner Verwendung nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt und dem jeweiligen Stand der Wissenschaft entsprechend vom Bundesamt für Zivilluftfahrt festzulegen.
+(3) Die Gültigkeitsdauer einer Sonderberechtigung (§ 112) ist mit Rücksicht auf die Besonderheiten des Zivilluftfahrzeuges und die Möglichkeiten seiner Verwendung nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt und dem jeweiligen Stand der Wissenschaft entsprechend von der zuständigen Behörde festzulegen.
 (4) Anerkennungsscheine gelten unbeschadet der Bestimmungen des Abs. 1 nicht länger als der anerkannte ausländische Ausweis.
 (5) Bei Personen im Alter von mehr als 45 Jahren verkürzt sich die Gültigkeitsdauer der in Abs. 1 lit. a bezeichneten Ausweise mit Ausnahme von Luftfahrzeugwartscheinen, Luftfahrzeugwartscheinen I. Klasse und Flugdienstberaterscheinen auf zwölf Monate und der in Abs. 1 lit. b bezeichneten Ausweise auf sechs Monate.
-(6) Das Bundesamt für Zivilluftfahrt hat auch vor Ablauf der Gültigkeitsdauer eines Ausweises ein fliegerärztliches Sachverständigengutachten über die Tauglichkeit (§ 9 Abs. 1 und 2) oder von der zuständigen Prüfungskommission (§ 15) ein Gutachten über die fachliche Befähigung einzuholen, wenn begründete Zweifel an dem Weiterbestand der Tauglichkeit beziehungsweise der fachlichen Befähigung bestehen. Zivilluftfahrer haben das Vorliegen von Umständen, die es im Hinblick auf die Bestimmungen des Anhanges I zweifelhaft erscheinen lassen, ob ihre Tauglichkeit noch gegeben ist, unverzüglich dem Bundesamt für Zivilluftfahrt anzuzeigen, und die Bestimmungen im § 3 Abs. 2 Luftverkehrsregeln 1967 in der jeweils geltenden Fassung zu beachten.
+(6) Die zuständige Behörde hat auch vor Ablauf der Gültigkeitsdauer eines Ausweises ein fliegerärztliches Sachverständigengutachten über die Tauglichkeit (§ 9 Abs. 1 und 2) oder von der zuständigen Prüfungskommission (§ 15) ein Gutachten über die fachliche Befähigung einzuholen, wenn begründete Zweifel an dem Weiterbestand der Tauglichkeit beziehungsweise der fachlichen Befähigung bestehen. Zivilluftfahrer haben das Vorliegen von Umständen, die es im Hinblick auf die Bestimmungen des Anhanges I zweifelhaft erscheinen lassen, ob ihre Tauglichkeit noch gegeben ist, unverzüglich der zuständigen Behörde anzuzeigen, und die Bestimmungen im § 3 Abs. 2 Luftverkehrsregeln 1967 in der jeweils geltenden Fassung zu beachten.
 (7) Ein Fallschirmspringerschein ist so lange und insoweit gültig, als der Inhaber die in § 110 angeführten Voraussetzungen für eine Aufrechterhaltung der Berechtigungen nachweislich erfüllt. Inhaber von Berechtigungen gemäß §§ 109 und 111 haben darüber hinaus ein nicht mehr als 24 Monate altes fliegerärztliches Sachverständigengutachten, in dem die Tauglichkeit des Inhabers gemäß § 8 Abs. 1 lit. b bescheinigt ist, nachzuweisen.
+(8) Der Hänge- beziehungsweise Paragleiterschein ist so lange und insoweit gültig, als der Inhaber die in § 111j angeführten Voraussetzungen für eine Aufrechterhaltung der Berechtigungen erfüllt. Inhaber von Berechtigungen nach § 111f haben darüber hinaus ein nicht mehr als 3 Jahre altes fliegerärztliches Sachverständigengutachten, in dem die Tauglichkeit des Inhabers nach § 8 Abs. 1 lit. b bescheinigt ist, nachzuweisen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12146361","since":"1958-10-16"} -->
+<!-- {"label":"§ 11","id":"NOR40056021","since":"2004-09-15"} -->
 
 § 11. Verlängerung der Gültigkeitsdauer von
 Ausweisen und Berechtigungen.
-Die Gültigkeitsdauer von Ausweisen und Berechtigungen im Sinne dieser Verordnung ist vom Bundesamt für Zivilluftfahrt auf Antrag für die in § 10 bezeichneten Zeiträume zu verlängern, wenn
+Die Gültigkeitsdauer von Ausweisen und Berechtigungen im Sinne dieser Verordnung ist von der zuständigen Behörde auf Antrag für die in § 10 bezeichneten Zeiträume zu verlängern, wenn
 - a) die Voraussetzungen für die Erteilung weiterhin gegeben sind,
 - b) der Bewerber die Voraussetzungen für die Verlängerung nach den Bestimmungen des Besonderen Teiles nachweist, und
 - c) der Antrag auf Verlängerung vor Ablauf der Gültigkeitsdauer eingebracht worden ist.
@@ -239,13 +249,13 @@ Die Gültigkeitsdauer von Ausweisen und Berechtigungen im Sinne dieser Verordnun
 (2) Ruhende Berechtigungen für Berufspiloten, Berufspiloten I. Klasse, Linienpiloten, Berufs-Hubschrauberpiloten, Luftschiffpiloten und technisches Bedienungspersonal erlöschen drei Jahre, ruhende Berechtigungen für alle anderen Zivilluftfahrer und für das sonstige zivile Luftfahrtpersonal acht Jahre nach Ablauf der Gültigkeitsdauer endgültig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12146363","since":"1958-10-16"} -->
+<!-- {"label":"§ 13","id":"NOR40056022","since":"2004-09-15"} -->
 
 § 13. Erneuerung ruhender Berechtigungen.
-Ruhende Berechtigungen (§ 12 Abs. 1) sind innerhalb der Ruhenszeit (§ 12 Abs. 2) für die in § 10 bezeichneten Zeiträume vom Bundesamt für Zivilluftfahrt auf Antrag zu erneuern, wenn die Voraussetzungen für die Erteilung hinsichtlich der Verläßlichkeit und der Tauglichkeit weiterhin gegeben sind und der Bewerber nachweist, daß er die Voraussetzungen für die Verlängerung der Gültigkeitsdauer seiner Berechtigungen (§ 11) und, soweit im Besonderen Teil außerdem besondere Voraussetzungen für die Erneuerung der ruhenden Berechtigungen vorgesehen sind, auch diese erfüllt.
+Ruhende Berechtigungen (§ 12 Abs. 1) sind innerhalb der Ruhenszeit (§ 12 Abs. 2) für die in § 10 bezeichneten Zeiträume von der zuständigen Behörde auf Antrag zu erneuern, wenn die Voraussetzungen für die Erteilung hinsichtlich der Verläßlichkeit und der Tauglichkeit weiterhin gegeben sind und der Bewerber nachweist, daß er die Voraussetzungen für die Verlängerung der Gültigkeitsdauer seiner Berechtigungen (§ 11) und, soweit im Besonderen Teil außerdem besondere Voraussetzungen für die Erneuerung der ruhenden Berechtigungen vorgesehen sind, auch diese erfüllt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40012279","since":"2000-10-18","amended_by":"BGBl. II Nr. 338/2000"} -->
+<!-- {"label":"§ 14","id":"NOR40056024","since":"2004-09-15"} -->
 
 § 14. Flugschülerausweise.
 (1) Der Flugschülerausweis berechtigt den Flugschüler, unter unmittelbarer Aufsicht eines Zivilfluglehrers, der die vom Flugschüler angestrebte Berechtigung selbst besitzt,
@@ -257,13 +267,14 @@ Ruhende Berechtigungen (§ 12 Abs. 1) sind innerhalb der Ruhenszeit (§ 12 Abs. 
 - a) durch jeden gültigen, für den Bewerber ausgestellten Zivilluftfahrerschein oder
 - b) zur Ausführung der für die Erneuerung ruhender Berechtigungen erforderlichen Prüfungsflüge und Alleinflüge über Land (Abs. 4) durch den zu erneuernden Zivilluftfahrerschein oder
 - c) für Fallschirmabsprünge zu Schulungszwecken durch ein nicht mehr als zwölf Monate altes fliegerärztliches Sachverständigengutachten, in dem die Tauglichkeit des Bewerbers gemäß § 8 Abs. 1 lit. b bescheinigt ist.
-(4) Ist für die Erlangung eines Zivilluftfahrerscheines die Ausführung von Flügen allein an Bord (Alleinflügen) außerhalb eines Übungsbereiches (Alleinflügen über Land) erforderlich, so hat das Bundesamt für Zivilluftfahrt die Berechtigung zur Ausführung der erforderlichen Alleinflüge über Land innerhalb des Bundesgebietes auf dem Flugschülerausweis zu bescheinigen, wenn der Bewerber die zur Erlangung des angestrebten Ausweises erforderliche theoretische und praktische Prüfung abgelegt hat.
+- d) für Flüge mit Hänge- beziehungsweise Paragleitern zu Schulungszwecken die Bestätigung einer berechtigten Zivilluftfahrerschule über eine erfolgte Einweisung (Schulbestätigung für Hänge- beziehungsweise Paragleiter). Die Einweisung hat sicherzustellen, dass der Eingewiesene die Beherrschung von Start, Landung, Richtungsänderung und Landeeinteilung erlernt hat. Der Eingewiesene muss entsprechende theoretische Kenntnisse in den Gebieten Hängebeziehungsweise Paragleiterkunde, Flugpraxis einschließlich Geländekunde und Umweltschutz, Aerodynamik, Wetterkunde sowie Luftfahrtrecht erworben haben. Die Gültigkeitsdauer der Schulbestätigung beträgt, vom Zeitpunkt der Ausstellung an gerechnet, 3 Jahre.
+(4) Ist für die Erlangung eines Zivilluftfahrerscheines die Ausführung von Flügen allein an Bord (Alleinflügen) außerhalb eines Übungsbereiches (Alleinflügen über Land) erforderlich, so hat die zuständige Behörde die Berechtigung zur Ausführung der erforderlichen Alleinflüge über Land innerhalb des Bundesgebietes auf dem Flugschülerausweis zu bescheinigen, wenn der Bewerber die zur Erlangung des angestrebten Ausweises erforderliche theoretische und praktische Prüfung abgelegt hat.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40045103","since":"2003-09-15","amended_by":"BGBl. II Nr. 442/2003"} -->
+<!-- {"label":"§ 15","id":"NOR40056025","since":"2004-09-15","amended_by":"BGBl. II Nr. 354/2004"} -->
 
 § 15. Arten der Prüfungskommissionen.
-(1) Das Bundesministerium für Verkehr und Elektrizitätswirtschaft hat beim Bundesamt für Zivilluftfahrt folgende Prüfungskommissionen für Zivilluftfahrtpersonal zu bilden:
+(1) Der Bundesminister für Verkehr, Innovation und Technologie hat bei der zuständigen Behörde folgende Prüfungskommissionen für Zivilluftfahrtpersonal zu bilden:
 - a) eine Prüfungskommission für Privatpiloten,
 - b) eine Prüfungskommission für Berufspiloten,
 - c) eine Prüfungskommission für Berufspiloten I. Klasse,
@@ -282,7 +293,7 @@ Ruhende Berechtigungen (§ 12 Abs. 1) sind innerhalb der Ruhenszeit (§ 12 Abs. 
 - p) eine Prüfungskommission für Luftfahrzeugwarte I. Klasse,
 - q) eine Prüfungskommission für Flugdienstberater und
 - r) eine Prüfungskommission für freigabeberechtigtes Personal gemäß JAR-66/Part-66.
-(2) Das Bundesministerium für Verkehr und Elektrizitätswirtschaft hat beim Bundesamt für Zivilluftfahrt folgende Prüfungskommissionen für Zivilfluglehrer und Lehrer des sonstigen zivilen Luftfahrtpersonals zu bilden:
+(2) Der Bundesminister für Verkehr, Innovation und Technologie hat bei der zuständigen Behörde folgende Prüfungskommissionen für Zivilfluglehrer und Lehrer des sonstigen zivilen Luftfahrtpersonals zu bilden:
 - a) eine Prüfungskommission für Zivilfluglehrer von Motorflugzeugpiloten,
 - b) eine Prüfungskommission für Hubschrauberfluglehrer,
 - c) eine Prüfungskommission für Luftschifffluglehrer und Freiballonfluglehrer,
@@ -293,24 +304,24 @@ Ruhende Berechtigungen (§ 12 Abs. 1) sind innerhalb der Ruhenszeit (§ 12 Abs. 
 (3) Bei Bedarf sind mehrere Prüfungskommissionen der gleichen Art zu bilden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40045104","since":"2003-09-15","amended_by":"BGBl. II Nr. 442/2003"} -->
+<!-- {"label":"§ 16","id":"NOR40056026","since":"2004-09-15"} -->
 
 § 16. Zusammensetzung der Prüfungskommissionen.
 (1) Die im § 15 Abs. 1 unter lit. b, c, d, f, g, h und j bezeichneten Prüfungskommissionen bestehen aus je einem Vorsitzenden und vier sonstigen Prüfern. Die Prüfer dürfen an der Ausbildung des Bewerbers nicht teilgenommen haben.
 (2) Alle übrigen im § 15 Abs. 1 und 2 bezeichneten Prüfungskommissionen bestehen aus je einem Vorsitzenden und zwei sonstigen Prüfern. Von den Prüfern dürfen nicht mehr als einer an der Ausbildung des Bewerbers teilgenommen haben.
-(3) Die Zusammensetzung der Prüfungskommissionen muß eine genaue und gründliche Überprüfung der fachlichen Befähigung des Bewerbers gewährleisten. Mindestens ein Mitglied der Prüfungskommission muß die Lehrberechtigung für jene Berechtigung haben, die der Bewerber anstrebt. Bei den im § 15 Abs. 1 unter lit. i und k bis r bezeichneten Prüfungskommissionen genügt es, wenn mindestens ein Mitglied der Prüfungskommission die Berechtigung besitzt, die der Bewerber anstrebt. Die nichtbeamteten Prüfer der Prüfungskommissionen für Zivilfluglehrer müssen die Lehrberechtigung haben, die der Bewerber anstrebt.
+(3) Die Zusammensetzung der Prüfungskommissionen muß eine genaue und gründliche Überprüfung der fachlichen Befähigung des Bewerbers gewährleisten. Mindestens ein Mitglied der Prüfungskommission muß die Lehrberechtigung für jene Berechtigung haben, die der Bewerber anstrebt. Bei den im § 15 Abs. 1 unter lit. k bis r bezeichneten Prüfungskommissionen genügt es, wenn mindestens ein Mitglied der Prüfungskommission die Berechtigung besitzt, die der Bewerber anstrebt. Die nichtbeamteten Prüfer der Prüfungskommissionen für Zivilfluglehrer müssen die Lehrberechtigung haben, die der Bewerber anstrebt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12146367","since":"1958-10-16"} -->
+<!-- {"label":"§ 17","id":"NOR40056027","since":"2004-09-15"} -->
 
 § 17. Durchführung der Prüfungen.
-(1) Das Bundesamt für Zivilluftfahrt hat gleichzeitig mit dem Ersuchen an die Prüfungskommission um Erstattung eines Gutachtens Ort und Zeit der Abhaltung der Prüfung zu bestimmen und den Bewerber hievon in Kenntnis zu setzen. Wenn der Bewerber zur Prüfung nicht erscheint, ist sein Antrag (§ 5) abzuweisen. Die Bestimmungen der §§ 71 und 72 AVG. 1950 gelten in einem solchen Falle sinngemäß.
+(1) Die zuständige Behörde hat gleichzeitig mit dem Ersuchen an die Prüfungskommission um Erstattung eines Gutachtens Ort und Zeit der Abhaltung der Prüfung zu bestimmen und den Bewerber hievon in Kenntnis zu setzen. Wenn der Bewerber zur Prüfung nicht erscheint, ist sein Antrag (§ 5) abzuweisen. Die Bestimmungen der §§ 71 und 72 AVG. 1950 gelten in einem solchen Falle sinngemäß.
 (2) Es ist dafür zu sorgen, daß die Bewerber nicht ungebührlich lange auf die Abhaltung einer Prüfung warten müssen.
 (3) Jede Prüfung ist innerhalb eines Monates zu beenden. Bei den Prüfungen, die vor einer der im § 15 Abs. 1 lit. b, c, d, f, g, h und j angeführten Prüfungskommission abzulegen sind, ist die theoretische Prüfung vor der praktischen Prüfung abzulegen.
 (4) Über den Verlauf der Prüfung ist eine Niederschrift aufzunehmen. Mündliche Prüfungen sind öffentlich abzuhalten.
-(5) Im Gutachten der Prüfungskommission ist die Auffassung jedes einzelnen Prüfers gesondert festzuhalten. Das Gutachten ist mit der Prüfungsniederschrift binnen drei Tagen dem Bundesamt für Zivilluftfahrt zu übermitteln.
+(5) Im Gutachten der Prüfungskommission ist die Auffassung jedes einzelnen Prüfers gesondert festzuhalten. Das Gutachten ist mit der Prüfungsniederschrift binnen drei Tagen der zuständigen Behörde zu übermitteln.
 (6) Bei Zusatzprüfungen und bei Nachprüfungen (§ 22 Abs. 2) kann die Prüfungskommission unter Bedachtnahme auf die fachlichen Erfordernisse beschließen, daß die Prüfung durch ein vom Vorsitzenden der Prüfungskommission zu bestimmendes Mitglied der Prüfungskommission abzunehmen ist. Als Zusatzprüfungen gelten Prüfungen zur Erlangung einer Erweiterung einer Grundberechtigung oder zur Erlangung einer besonderen Berechtigung.
-(7) Mehrere Prüfungen, die ein Bewerber vor der gleichen Prüfungskommission abzulegen hat, können vom Bundesamt für Zivilluftfahrt unter Bedachtnahme auf die Bestimmung des Abs. 2 aus Vereinfachungsgründen miteinander verbunden werden.
+(7) Mehrere Prüfungen, die ein Bewerber vor der gleichen Prüfungskommission abzulegen hat, können von der zuständigen Behörde unter Bedachtnahme auf die Bestimmung des Abs. 2 aus Vereinfachungsgründen miteinander verbunden werden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12146368","since":"1958-10-16"} -->
@@ -323,16 +334,16 @@ und sonstiges ziviles Luftfahrtpersonal.
 (3) Nach Abschluß der schriftlichen Prüfungen können Zivilfluglehrer in die Prüfungsarbeiten ihrer Schüler Einsicht nehmen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40056028","since":"2004-09-11","amended_by":"BGBl. II Nr. 354/2004"} -->
+<!-- {"label":"§ 19","id":"NOR40056029","since":"2004-09-15"} -->
 
 § 19. Allgemeine Bestimmungen über die praktischen
 Prüfungen für Zivilluftfahrer.
 (1) Der Bewerber hat das Zivilluftfahrzeug beizustellen, auf dem eine praktische Prüfung nach den Bestimmungen des Besonderen Teiles abzulegen ist.
 (2) Soweit im Besonderen Teil nicht bestimmt wird, daß der Bewerber die Prüfungsflüge als Alleinflüge auszuführen hat, kann die Prüfungskommission unter Bedachtnahme auf die fachlichen Erfordernisse anordnen, daß ein Mitglied der Prüfungskommission, das die angestrebte Berechtigung besitzt, am Doppelsteuer mitfliegt. Sonstige Personen dürfen nur mitgenommen werden, wenn ein Mitglied der Prüfungskommission am Doppelsteuer mitfliegt. Prüfungsflüge sind auf die nach den Bestimmungen des Besonderen Teiles erforderlichen Flugzeiten als verantwortlicher Pilot voll anzurechnen.
-(3) Bei jedem Prüfungsflug und jedem Prüfungssprung sind zwei Versuche zulässig, soweit nicht im Besonderen Teil etwas anderes bestimmt ist.
-(4) Bei Ziellandungen darf das Zivilluftfahrzeug die Landefläche nicht außerhalb des vorgesehenen Rechteckes (Ziellandefläche) berühren. Während des Ausrollens oder Ausgleitens hat das Zivilluftfahrzeug die Anflugrichtung ohne wesentliche Abweichung beizubehalten. Vom Aufsetzen bis zum Stillstand des Zivilluftfahrzeuges muß es zur Gänze auf der Ziellandefläche verbleiben. Der Gebrauch von Bremsen und anderen Landehilfsmitteln ist gestattet.
-(5) Der Gleitflug hat bei Motorflugzeugen mit vollständig gedrosselten Motoren zu erfolgen, wobei jedoch oberhalb einer Höhe von 600 m über Platz zur Erwärmung des Motors kurz Gas gegeben werden kann.
-(6) Bei Signallandungen hat der Bewerber auf das vereinbarte Zeichen (Signal) hin sofort in Gleitflug überzugehen und die ihm gestellte Aufgabe zu lösen.
+(3) Bei jeder Übung des Prüfungsfluges und jedem Prüfungssprung sind zwei Versuche zulässig, soweit nicht im Besonderen Teil etwas anderes bestimmt ist.
+(4) Bei Ziellandungen darf das Zivilluftfahrzeug die Landefläche nicht außerhalb des vorgesehenen Rechteckes (Ziellandefläche) berühren. Während des Ausrollens oder Ausgleitens hat das Zivilluftfahrzeug die Anflugrichtung ohne wesentliche Abweichung beizubehalten.
+(5) Simulierte Notlandungen sind nur mit einmotorigen Flugzeugen durchzuführen. Der Gleitflug hat bei Motorflugzeugen mit vollständig gedrosselten Motoren zu erfolgen.
+(6) Bei simulierten Notlandungen hat der Bewerber auf das vereinbarte Zeichen (Signal) hin sofort in Gleitflug überzugehen und die ihm gestellte Aufgabe zu lösen.
 (7) Seitengleitflüge während des Anschwebens sind in der Anflugachse ohne erhebliche Richtungsänderung und ohne übermäßige Geschwindigkeitszunahme mindestens fünf Sekunden lang zu fliegen.
 (8) (Anm.: aufgehoben durch BGBl. II Nr. 354/2004)
 
@@ -353,20 +364,21 @@ Die Prüfungen für Zivilfluglehrer und Lehrer des sonstigen zivilen Luftfahrtpe
 (2) Die Prüfungskommission hat die Prüfung abzubrechen, wenn der Bewerber nach Ansicht der Prüfungskommission die erforderliche fachliche Befähigung nicht besitzt. Insbesondere ist die Prüfung abzubrechen, wenn das zur Prüfung verwendete Zivilluftfahrzeug durch einen Führungsfehler des Bewerbers beschädigt wird. Die zuständige Behörde hat die Fortsetzung der Prüfung anzuordnen, wenn bei voller Würdigung des Gutachtens der Prüfungskommission eine erfolgreiche Ablegung der Prüfung dennoch möglich erscheint.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12146372","since":"1958-10-16"} -->
+<!-- {"label":"§ 22","id":"NOR40056031","since":"2004-09-15"} -->
 
 § 22. Beurteilung der fachlichen Befähigung.
-(1) Das Bundesamt für Zivilluftfahrt hat auf Grund des Gutachtens der Prüfungskommission zu beurteilen, ob die fachliche Befähigung des Bewerbers (§§ 28, 34 und 50 des Luftfahrtgesetzes) gegeben ist. Ist sie nicht gegeben, so hat das Bundesamt für Zivilluftfahrt den Antrag auf Erteilung einer Berechtigung im Sinne dieser Verordnung durch Bescheid abzuweisen. In diesem Bescheid ist unter Bedachtnahme auf die fachlichen Mängel des Bewerbers ein Zeitraum von wenigstens drei Monaten und höchstens zwölf Monaten zu bestimmen, innerhalb dessen ein neuerlicher Antrag auf Erteilung der gleichen Berechtigung unzulässig ist.
-(2) Wenn auf Grund des Gutachtens der Prüfungskommission anzunehmen ist, daß die im Gutachten aufgezeigten fachlichen Mängel des Bewerbers innerhalb eines Zeitraumes von zwei Monaten behoben werden können, so hat das Bundesamt für Zivilluftfahrt nach Ablauf dieser Frist ein ergänzendes Gutachten einzuholen. Die Prüfungskommission hat das ergänzende Gutachten auf Grund einer Nachprüfung zu erstatten. Die Bestimmungen dieses Absatzes gelten nicht für die Prüfung von Zivilfluglehrern und Lehrern des sonstigen zivilen Luftfahrtpersonals.
+(1) Die zuständige Behörde hat auf Grund des Gutachtens der Prüfungskommission zu beurteilen, ob die fachliche Befähigung des Bewerbers (§§ 28, 34 und 50 des Luftfahrtgesetzes) gegeben ist. Ist sie nicht gegeben, so hat die zuständige Behörde den Antrag auf Erteilung einer Berechtigung im Sinne dieser Verordnung durch Bescheid abzuweisen. In diesem Bescheid ist unter Bedachtnahme auf die fachlichen Mängel des Bewerbers ein Zeitraum von wenigstens einem Monat und höchstens zwölf Monaten zu bestimmen, innerhalb dessen ein neuerlicher Antrag auf Erteilung der gleichen Berechtigung unzulässig ist.
+(2) Wenn auf Grund des Gutachtens der Prüfungskommission anzunehmen ist, daß die im Gutachten aufgezeigten fachlichen Mängel des Bewerbers innerhalb eines Zeitraumes von einem Monat behoben werden können, so hat die zuständige Behörde nach Ablauf dieser Frist ein ergänzendes Gutachten einzuholen. Die Prüfungskommission hat das ergänzende Gutachten auf Grund einer Nachprüfung zu erstatten. Die Bestimmungen dieses Absatzes gelten nicht für die Prüfung von Zivilfluglehrern und Lehrern des sonstigen zivilen Luftfahrtpersonals.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12146373","since":"1958-10-16"} -->
+<!-- {"label":"§ 23","id":"NOR40056032","since":"2004-09-15"} -->
 
-§ 23. Gutachten über die fachliche Befähigung
-von Segelfliegern.
-(1) Über die fachliche Befähigung von Segelfliegern hat das Bundesamt für Zivilluftfahrt das Gutachten zweier Segelfluglehrer einzuholen.
-(2) Für die Prüfung von Segelfliegern gelten die Bestimmungen der §§ 17 bis 19 sowie der §§ 21 und 22 sinngemäß.
-(3) Das Bundesamt für Zivilluftfahrt kann unter Bedachtnahme auf die fachlichen Erfordernisse anordnen, daß Zusatz- und Nachprüfungen nur von einem der beiden Prüfer abzunehmen sind.
+Gutachten über die fachliche Befähigung von Segelfliegern,
+Piloten von Hänge- beziehungsweise Paragleitern sowie
+Fallschirmspringern
+§ 23. (1) Über die fachliche Befähigung von Segelfliegern, Fallschirmspringern sowie von Piloten von Hänge- beziehungsweise Paragleitern hat die zuständige Behörde ein Gutachten zweier Fluglehrer einzuholen.
+(2) Für die in Abs. 1 genannten Prüfungen gelten die Bestimmungen der §§ 17 bis 19 sowie der §§ 21 und 22 sinngemäß.
+(3) Die zuständige Behörde kann unter Bedachtnahme auf die fachlichen Erfordernisse anordnen, dass Zusatz- und Nachprüfungen nur von einem der beiden Prüfer abzunehmen sind.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12146374","since":"1958-10-16"} -->
@@ -411,7 +423,7 @@ in Flugbüchern.
 (2) Die Richtigkeit von Eintragungen in Flugbüchern darf für Flüge, die ein Pilot im Betrieb eines Luftbeförderungsunternehmens (§ 102 Abs. 1 des Luftfahrtgesetzes) und mit Zivilluftfahrzeugen mit einem Gewicht von mehr als 2000 kg ausgeführt hat, durch das betreffende Luftbeförderungsunternehmen bescheinigt werden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40045105","since":"2003-09-15","amended_by":"BGBl. II Nr. 442/2003"} -->
+<!-- {"label":"§ 27","id":"NOR40056033","since":"2004-09-15","amended_by":"BGBl. II Nr. 354/2004"} -->
 
 § 27. Prüfungstaxen und Prüfervergütungen
 (1) Die Prüfungstaxe beträgt für die Prüfung von
@@ -448,7 +460,7 @@ Personal gemäß JAR-66/Part-66 und Zivilfluglehrern ..... 8 Euro
 6. Sonderpiloten nach Maßgabe der gemäß Abs. 1 Z 4
 festzusetzenden Prüfungstaxe und der Anzahl der
 Prüfer ..................................... 4 Euro bis 8 Euro.
-Den Vorsitzenden der Prüfungskommissionen gebührt das 11/2fache der jeweiligen Beträge. Nachprüfungen und Zusatzprüfungen sind in gleicher Weise zu vergüten wie die oben genannten Prüfungen.
+Den Vorsitzenden der Prüfungskommissionen gebührt das 11/2fache der jeweiligen Beträge. Nachprüfungen und Zusatzprüfungen sind in gleicher Weise zu vergüten wie die oben genannten Prüfungen. Die Prüfervergütung steht den Prüfern jeweils in gleicher Höhe für die Abnahme von Prüfungen zur Erlangung einer Grundberechtigung, einer Erweiterung der Grundberechtigung oder einer besonderen Berechtigung zu.
 (5) (Anm.: aufgehoben durch BGBl. Nr. 549/1978)
 
 ## § 28
@@ -464,62 +476,57 @@ Der Privatpilotenschein berechtigt, unentgeltlich und nichtgewerbsmäßig im Flu
 - b) Flugzeuge einer bestimmten Type der Gewichtsklasse B (Typenberechtigung B), jedoch nur dann, wenn die praktische Privatpilotenprüfung auf einem Flugzeug dieser Type abgelegt worden ist.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12146379","since":"1958-10-16"} -->
+<!-- {"label":"§ 29","id":"NOR40056034","since":"2004-09-15","amended_by":"BGBl. II Nr. 354/2004"} -->
 
-§ 29. Bewerbung um einen Privatpilotenschein.
-(1) Wer sich um einen Privatpilotenschein bewirbt, muß nachweisen, daß er innerhalb der letzten zwölf Monate vor der Antragstellung Motorflüge von insgesamt wenigstens 40 Stunden Dauer, hievon wenigstens 15 Stunden als Alleinflüge ausgeführt hat. Wenn die Ausbildung in einem Lehrgang von höchstens acht Wochen ohne Unterbrechung erfolgt ist, genügt es, wenn der Bewerber nachweist, daß er innerhalb der letzten neun Monate vor der Antragstellung Motorflüge von insgesamt wenigstens 30 Stunden Dauer, hievon wenigstens 15 Stunden als Alleinflüge, ausgeführt hat. Die gemäß § 32 erforderlichen Flüge sind auf diese Flugzeiten anzurechnen.
+**§ 29. Bewerbung um einen Privatpilotenschein.**
+(1) Wer sich um einen Privatpilotenschein bewirbt, muss nachweisen, dass er innerhalb der letzten zwölf Monate vor der Antragstellung Motorflüge von insgesamt wenigstens 40 Stunden Dauer, hievon wenigstens 10 Stunden als Alleinflüge, wobei höchstens 5 Stunden des Navigationsfluges (§ 32) angerechnet werden können, ausgeführt hat. Wenn die Ausbildung in einem Lehrgang von höchstens acht Wochen ohne Unterbrechung erfolgt ist, genügt es, wenn der Bewerber nachweist, daß er innerhalb der letzten neun Monate vor der Antragstellung Motorflüge von insgesamt wenigstens 30 Stunden Dauer, hievon wenigstens 15 Stunden als Alleinflüge, ausgeführt hat. Die gemäß § 32 erforderlichen Flüge sind auf diese Flugzeiten anzurechnen.
 (2) Auf Antrag sind vom Bewerber innerhalb der letzten 24 Monate vor der Antragstellung ausgeführte Segelflüge bis zum Ausmaß von zehn Stunden auf die gemäß Abs. 1 erforderlichen Flugzeiten voll anzurechnen. Die gemäß Abs. 1 erforderlichen Alleinflüge müssen jedoch als Motorflüge ausgeführt worden sein.
 (3) In der gemäß Abs. 1 erforderlichen Flugzeit müssen je zwei Landungen auf vier verschiedenen Flugplätzen und ein Alpen-Einführungsflug (Abs. 4) enthalten sein.
-(4) Beim Alpen-Einführungsflug ist der Alpenhauptkamm zwischen dem Großvenediger und der Veitschalpe wenigstens 30 Minuten lang zu überfliegen. Der Alpen-Einführungsflug ist mit einem Motorflugzeuglehrer am Doppelsteuer auszuführen.
+(4) Beim Alpen-Einführungsflug ist der Alpenhauptkamm zwischen dem Großvenediger und der Veitschalpe wenigstens 30 Minuten lang zu überfliegen und dabei eine Einweisung für das Fliegen in großer Höhe (Einweisungs-Höhenflug ohne Mindestdauer) in einer Höhe von mindestens 2000 Meter über Grund durchzuführen. Der Alpen-Einführungsflug ist mit einem Motorflugzeuglehrer am Doppelsteuer auszuführen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12146380","since":"1958-10-16"} -->
+<!-- {"label":"§ 30","id":"NOR40056035","since":"2004-09-15","amended_by":"BGBl. II Nr. 354/2004"} -->
 
-§ 30. Theoretische Privatpilotenprüfung.
-Gegenstände der theoretischen Prüfung (§ 18) für Privatpiloten sind insbesondere:
-- a) Motorflugzeugkunde unter besonderer Berücksichtigung der Type beziehungsweise der Klasse des bei der praktischen Prüfung verwendeten Motorflugzeuges (insbesondere Bauarten von Motorflugzeugen, Ausrüstung, Notausrüstung und technische Einrichtungen, Bedienung und Funktionsweise des Motorflugzeuges, insbesondere des Motors und der Luftschraube, Wartung des Motors, Erkennen von Störungen sowie Maßnahmen zu deren Beseitigung, Beurteilung der Flugklarheit der Motorflugzeuge, die Betriebssicherheitsgrenzen, Flugeigenschaften und Flugleistungen, Beladung und Gewichtsverteilung, deren Einfluß auf die Flugeigenschaften und die Leistung),
-- b) Verhaltensmaßregeln während des Fluges im allgemeinen und unter besonderen Umständen, insbesondere bei Notlandungen,
-- c) Luftnavigation für Sichtflug (insbesondere Kartenkunde, Kompaßkunde, Grundsätze der Koppelnavigation unter besonderer Berücksichtigung des Winddreieckes, Vorbereitung eines Überlandfluges),
-- d) Aerostatik und Aerodynamik,
-- e) Grundbegriffe der Flugwetterkunde (einschließlich der Kenntnis der Eigenschaften der Atmosphäre, Auswertung der Beratung durch den Flugwetterdienst für Überlandflüge, Kenntnis des Wetterschlüssels),
-- f) Organisation und Aufgaben der Flugsicherung,
-- g) Geographie Österreichs und seiner Nachbarstaaten,
-- h) Luftfahrtrecht in dem Umfang, wie es für Privatpiloten von Bedeutung ist (insbesondere die Luftverkehrsvorschriften und die Rechtsvorschriften über das Überfliegen fremden Staatsgebietes, Luftfahrthaftpflicht- und Luftfahrtversicherungsrecht),
-- i) erste Hilfe bei Unfällen.
+**Theoretische Privatpilotenprüfung**
+§ 30. Inhalt der theoretischen Prüfung (§ 18) für Privatpiloten sind die folgenden Gegenstände in dem Umfang, wie sie für Privatpiloten von Bedeutung sind:
+- 1. Luftfahrtrecht,
+- 2. Allgemeine Luftfahrzeugkenntnisse,
+- 3. Flugleistung und Flugplanung,
+- 4. Menschliches Leistungsvermögen,
+- 5. Meteorologie,
+- 6. Navigation,
+- 7. Flugbetriebliche Verfahren,
+- 8. Aerodynamik.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12146381","since":"1958-10-16"} -->
+<!-- {"label":"§ 31","id":"NOR40056036","since":"2004-09-15","amended_by":"BGBl. II Nr. 354/2004"} -->
 
-§ 31. Praktische Privatpilotenprüfung.
-(1) Bei der praktischen Prüfung (§ 19) für Privatpiloten hat der Bewerber eine Ziellandung mit Motorhilfe (Abs. 4), eine Signal-Ziellandung (Abs. 5) und zwei Figurenflüge (Abs. 6) auszuführen.
-(2) Die Prüfungsaufgaben sind auf einem einmotorigen Flugzeug mit einem Gewicht bis 5700 kg auszuführen.
-(3) Strebt der Bewerber die Grundberechtigung für Motorflugzeuge einer Type der Gewichtsklasse B an, so hat er die praktische Prüfung auf Motorflugzeugen dieser Type abzulegen.
-(4) Bei der Ziellandung mit Motorhilfe hat der Bewerber nach einer Runde über dem Flugplatz auf einer Ziellandefläche im Ausmaß von 300 x 50 m zu landen, wobei das Motorflugzeug innerhalb der ersten 50 m aufzusetzen ist.
-(5) Bei der Signal-Ziellandung hat der Bewerber aus einer Höhe von 600 m über Platz über Aufforderung (Signal) auf einer Ziellandefläche im Ausmaß von 300 x 50 m ohne Motorhilfe zu landen, wobei das Motorflugzeug innerhalb der ersten 100 m aufzusetzen ist.
-(6) Bei dem einen Figurenflug hat der Bewerber eine Linkskurve mit wenigstens 40 Grad Querneigung im Gleitflug in drei Drehungen (Spiralen) gleichmäßig zu fliegen und einen Seitengleitflug nach links auszuführen. Bei dem anderen Figurenflug hat der Bewerber eine Rechtsspirale in drei Drehungen zu fliegen und einen Seitengleitflug nach rechts auszuführen. Die Figurenflüge sind 1000 m über dem Platz zu beginnen. Das Motorflugzeug ist ohne Motorhilfe auf einer Ziellandefläche im Ausmaß von 300 x 50 m zu landen, wobei innerhalb der ersten 100 m aufzusetzen ist.
+**Praktische Privatpilotenprüfung**
+§ 31. (1) Bei der praktischen Prüfung (§ 19) für Privatpiloten hat der Bewerber die in Anhang IV-1 angegebenen Abschnitte in den vorgegebenen Toleranzen auszuführen.
+(2) Die Prüfungsaufgaben sind auf einem einmotorigen Flugzeug mit einem Gewicht bis zu 5700 kg auszuführen.
+(3) Strebt der Bewerber die Grundberechtigung für Motorflugzeuge einer Type der Gewichtsklasse B an, so hat er die praktische Prüfung auf einem Motorflugzeug dieser Type abzulegen.
+(4) Bei der Ziellandung mit Motorhilfe (Anhang IV-1 Abschnitt 4b) hat der Bewerber nach einer Platzrunde zu landen, wobei auf einer Ziellandefläche im Ausmaß von 50x50 m aufzusetzen ist.
+(5) Bei der simulierten Notlandeübung (Anhang IV-1 Abschnitt 5b) hat der Bewerber aus einer Höhe von 600 m über Platz nach Aufforderung (Signal) zu landen, wobei auf einer Ziellandefläche im Ausmaß von 100 x 50 m ohne Motorhilfe aufzusetzen ist.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12146382","since":"1958-10-16"} -->
+<!-- {"label":"§ 32","id":"NOR40056037","since":"2004-09-15","amended_by":"BGBl. II Nr. 354/2004"} -->
 
-§ 32. Navigations-Dreieckflug und Höhenflug
-vor Erteilung eines Privatpilotenscheines.
-(1) Der Bewerber um einen Privatpilotenschein hat außer den in § 29 angeführten Voraussetzungen nachzuweisen, daß er nach Ablegung der theoretischen und der praktischen Prüfung einen Navigations-Dreieckflug (Abs. 2) und einen Höhenflug (Abs. 3) durchgeführt hat.
-(2) Der Navigations-Dreieckflug ist über eine Strecke von wenigstens 300 km Luftlinie mit zwei vorher festgelegten Zwischenlandungen, und zwar womöglich an einem Tag, auszuführen.
-(3) Der Höhenflug muß durch wenigstens 30 Minuten in einer Höhe von wenigstens 3000 m oder, wenn die Betriebsvorschriften für das Motorflugzeug eine solche Höhe nicht zulassen, in der für das Motorflugzeug höchstzulässigen Höhe ausgeführt werden. Der Höhenflug kann gleichzeitig als Navigations-Dreieckflug durchgeführt werden.
-(4) Beim Navigations-Dreieckflug und beim Höhenflug muß sich der Bewerber allein an Bord des Motorflugzeuges befinden, ohne Anleitung fliegen und die gesamte Navigation einschließlich der Flugvorbereitung ohne Anleitung ausführen.
+**Navigationsflug vor Erteilung eines Privatpilotenscheines**
+§ 32. (1) Der Bewerber um einen Privatpilotenschein hat unbeschadet der in § 29 angeführten Voraussetzungen nachzuweisen, dass er nach Ablegung der theoretischen und praktischen Prüfung einen Navigationsflug durchgeführt hat.
+(2) Der Navigationsflug ist über eine Strecke von wenigstens 300 km Luftlinie mit zwei vorher festgelegten Zwischenlandungen, und zwar womöglich an einem Tag, auszuführen. Der Navigationsflug muss innerhalb eines Zeitraumes von längstens zwölf Monaten nach Abschluss der Privatpilotenprüfung durchgeführt werden.
+(3) Der Navigationsflug, bei dem sich der Bewerber allein an Bord eines Motorflugzeuges befinden muss, hat einschließlich der Flugvorbereitung im Rahmen einer Zivilluftfahrerschule zu erfolgen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12146383","since":"1958-10-16"} -->
+<!-- {"label":"§ 33","id":"NOR40056038","since":"2004-09-15","amended_by":"BGBl. II Nr. 354/2004"} -->
 
-§ 33. Erweiterungen der Grundberechtigung
-für Privatpiloten.
-(1) Die Grundberechtigung für Privatpiloten gemäß § 28 ist auf Antrag um die Berechtigung zu erweitern, Flugzeuge bestimmter Typen der Gewichtsklassen B und C im Fluge zu führen, wenn der Bewerber seine fachliche Befähigung hiefür bei einer Zusatzprüfung nach den Bestimmungen der Abs. 2 bis 4 nachgewiesen hat.
-(2) Die theoretische Zusatzprüfung umfaßt die in § 30 lit. a und b bezeichneten Gegenstände unter besonderer Berücksichtigung jener Motorflugzeugtypen, auf die sich die Erweiterung erstrecken soll.
-(3) Die praktische Zusatzprüfung besteht darin, daß der Bewerber auf einem Motorflugzeug jener Typen, für welche die Berechtigung angestrebt wird, je drei aufeinanderfolgende Landungen mit und ohne Motorhilfe mit der höchstzulässigen Nutzlast (volle Zuladung) und mit einer Zuladung von weniger als der halben höchstzulässigen Nutzlast (verringerte Zuladung) auszuführen hat. Je zwei Landungen müssen auf einer Ziellandefläche von 50 m Breite erfolgen, wobei das Motorflugzeug innerhalb der ersten 200 m der Längenausdehnung der Ziellandefläche aufzusetzen hat.
-(4) Wenn die Grundberechtigung um eine oder mehrere Typenberechtigungen C erweitert werden soll, so hat der Bewerber außerdem auf Flugzeugen dieser Typen mit einem abgestellten Motor in 800 m Höhe über Platz einen Vollkreis nach links und anschließend einen Vollkreis nach rechts zu fliegen.
+**§ 33. Erweiterungen der Grundberechtigung für Privatpiloten.**
+(1) Die Grundberechtigung für Privatpiloten gemäß § 28 ist auf Antrag um die Berechtigung zu erweitern, Flugzeuge bestimmter Typen der Gewichtsklassen B und C im Fluge zu führen, wenn der Bewerber seine fachliche Befähigung hiefür bei einer Zusatzprüfung nach den Bestimmungen der Abs. 2 und 3 nachgewiesen hat.
+(2) Die theoretische Zusatzprüfung für Privatpiloten umfasst die Kenntnis von Betriebsgrenzen, außergewöhnlichen Verfahren und Notverfahren, Zelle, Triebwerk, Systemen, Instrumentierung und Ausrüstung jener Motorflugzeugtype, auf die sich die Erweiterung erstrecken soll.
+(3) Bei der praktischen Zusatzprüfung für Privatpiloten hat der Bewerber auf einem Motorflugzeug jener Type, für welche die Berechtigung angestrebt wird, die im Anhang IV-1 angegebenen Abschnitte in den vorgegebenen Toleranzen auszuführen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 354/2004)
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40056040","since":"2004-09-11","amended_by":"BGBl. II Nr. 354/2004"} -->
+<!-- {"label":"§ 34","id":"NOR40056039","since":"2004-09-15","amended_by":"BGBl. II Nr. 354/2004"} -->
 
 § 34. Verlängerung und Erneuerung der Berechtigung
 für Privatpiloten.
@@ -543,73 +550,57 @@ für Privatpiloten.
 (4) Für die Verlängerung der Lehrberechtigung für Privatpiloten hat der Bewerber nachzuweisen, daß er während der Gültigkeitsdauer seines Privatpilotenscheines mindestens drei Flugschüler bis zur Erlangung des Privatpilotenscheines ausgebildet hat.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12146386","since":"1958-10-16"} -->
+<!-- {"label":"§ 36","id":"NOR40056041","since":"2004-09-15"} -->
 
 Berufspiloten.
 § 36. Grundberechtigung für Berufspiloten.
-(1) Der Berufspilotenschein berechtigt, unentgeltlich oder entgeltlich, nichtgewerbsmäßig oder gewerbsmäßig im Fluge zu führen (Grundberechtigung für Berufspiloten):
-- a) Flugzeuge der Gewichtsklassen A und B (Klassenberechtigungen A und B) auf jeden Fall, wobei die praktische Berufspilotenprüfung auf einem Flugzeug der Gewichtsklassen B, C oder D abzulegen ist,
-- b) Flugzeuge der Gewichtsklasse C (Klassenberechtigung C), jedoch nur dann, wenn die praktische Berufspilotenprüfung auf einem Flugzeug der Gewichtsklassen C oder D abgelegt worden ist,
-- c) Flugzeuge einer bestimmten Type der Gewichtsklasse D (Typenberechtigung D), jedoch nur dann, wenn die praktische Berufspilotenprüfung auf einem Flugzeug dieser Type abgelegt worden ist, und als verantwortlicher Pilot nur im nichtgewerbsmäßigen Luftverkehr.
-(2) Hat der Berufspilot bereits als Privatpilot eine oder mehrere Typenberechtigungen C erworben und legt er die praktische Berufspilotenprüfung auf einem Flugzeug der Gewichtsklasse B ab, so werden diese Typenberechtigungen Bestandteil seiner Grundberechtigung als Berufspilot.
+(1) Der Berufspilotenschein berechtigt, unentgeltlich oder entgeltlich, nichtgewerbsmäßig oder gewerbsmäßig folgende Motorflugzeuge im Fluge zu führen (Grundberechtigung für Berufspiloten), wobei diese Berechtigung im Rahmen von entgeltlicher oder gewerblicher Beförderung als verantwortlicher Pilot auf Luftfahrzeuge, die von einem Piloten im Fluge geführt werden dürfen, eingeschränkt ist:
+- 1. Motorflugzeuge der Gewichtsklasse A (Klassenberechtigung A) auf jeden Fall, wobei die praktische Berufspilotenprüfung auf einem Flugzeug der Gewichtsklassen A, B, C oder D abzulegen ist,
+- 2. Motorflugzeuge der Gewichtsklasse B (Klassenberechtigung B), jedoch nur dann, wenn die praktische Berufspilotenprüfung auf einem Flugzeug der Gewichtsklassen B, C oder D abgelegt worden ist,
+- 3. Motorflugzeuge der Gewichtsklasse C (Klassenberechtigung C), jedoch nur dann, wenn die praktische Berufspilotenprüfung auf einem Flugzeug der Gewichtsklassen C oder D abgelegt worden ist,
+- 4. Motorflugzeuge einer bestimmten Type der Gewichtsklasse D (Typenberechtigung D), wenn die praktische Berufspilotenprüfung auf einem Flugzeug dieser Type abgelegt worden ist.
+(2) Hat der Berufspilot bereits als Privatpilot eine oder mehrere Typenberechtigungen B oder C erworben und legt er die praktische Berufspilotenprüfung auf einem Flugzeug der Gewichtsklasse B ab, so werden diese Typenberechtigungen Bestandteil seiner Grundberechtigung als Berufspilot.
 (3) Der Berufspilot besitzt außerdem die beschränkte Sprechfunkberechtigung gemäß § 113 Abs. 2.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12146387","since":"1958-10-16"} -->
+<!-- {"label":"§ 37","id":"NOR40056042","since":"2004-09-15"} -->
 
 § 37. Bewerbung um einen Berufspilotenschein.
 (1) Wer sich um einen Berufspilotenschein bewirbt, muß nachweisen, daß er
-- a) einen gültigen Privatpilotenschein mit der Erweiterung der Grundberechtigung gemäß § 33 Abs. 1 besitzt,
-- b) eines der in § 2 Abs. 1 lit. a der Funker-Zeugnisverordnung, BGBl. Nr. 160/1957, bezeichneten Funker-Zeugnisse für den Flugdienst besitzt, und
+- a) einen gültigen Privatpilotenschein besitzt,
+- b) ein eingeschränktes Sprechfunkzeugnis für den beweglichen Flugfunkdienst (§ 4 Z 1 lit. b Funker-Zeugnisgesetz 1998) oder ein allgemeines Sprechfunkzeugnis für den beweglichen Flugfunkdienst (§ 4 Z 1 lit. c Funker-Zeugnisgesetz 1998) besitzt, und
 - c) innerhalb der letzten fünf Jahre vor der Antragstellung Motorflüge von insgesamt wenigstens 200 Stunden Dauer ausgeführt hat.
 (2) In der gemäß Abs. 1 lit. c erforderlichen Flugzeit müssen enthalten sein:
 - a) Motorflüge von insgesamt wenigstens 100 Stunden Dauer als verantwortlicher Pilot,
 - b) Überlandflüge von insgesamt wenigstens 20 Stunden Dauer als verantwortlicher Pilot, davon ein Navigationsflug über eine Gesamtstrecke von wenigstens 600 km, mit mindestens zwei Zwischenlandungen auf verschiedenen Flugplätzen. Mindestens ein Flugabschnitt des Navigationsfluges hat über eine Flugstrecke von wenigstens 200 km ohne Zwischenlandung zu führen,
-- c) Instrumentenflüge ohne Sicht von insgesamt wenigstens zehn Stunden Dauer unter der Aufsicht eines Motorflugzeugfluglehrers mit der Instrumentenflugberechtigung (§ 64 Abs. 1).
+- c) Instrumentenflüge ohne Sicht von insgesamt wenigstens zehn Stunden Dauer unter der Aufsicht eines Motorflugzeugfluglehrers mit der Instrumentenflugberechtigung (§ 64 Abs. 1). Übungszeiten auf einem Instrumentenflugübungsgerät sind bis zu einem Ausmaß von 5 Stunden voll anzurechnen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12146388","since":"1958-10-16"} -->
+<!-- {"label":"§ 38","id":"NOR40056043","since":"2004-09-15"} -->
 
-§ 38. Theoretische Berufspilotenprüfung.
-Gegenstände der theoretischen Prüfung (§ 18) für Berufspiloten sind insbesondere:
-- a) Motorflugzeugkunde unter besonderer Berücksichtigung der Type des bei der praktischen Prüfung verwendeten Motorflugzeuges sowie jener Motorflugzeugklassen, auf die sich die Berechtigung erstrecken soll (insbesondere Bauarten von Motorflugzeugen, Ausrüstung, Notausrüstung und technische Einrichtungen, Bedienung und Funktionsweise der Motorflugzeuge, insbesondere des Motors und der Luftschraube, Wartung des Motors, Erkennen von Störungen sowie Maßnahmen zu deren Beseitigung, Beurteilung der Flugklarheit der Motorflugzeuge, die Betriebssicherheitsgrenzen, Flugeigenschaften und Flugleistungen, Beladen und Gewichtsverteilung, deren Einfluß auf die Flugeigenschaften und die Leistung),
-- b) Luftnavigation (insbesondere Instrumentenkunde, Kartenkunde, Berechnung von Kompaßkursen, Bestimmung von Flugwegen mit Flugzeitberechnung, Erstellung von Flugplänen, Windberechnung während des Fluges, Korrektur der Abtrift) einschließlich Funknavigation (Kenntnis der gebräuchlichen Navigationsverfahren mit Hilfe der Bordfunkgeräte),
-- c) Flugwetterkunde (Grundbegriffe der Meteorologie, Elemente des Flugwetters, Luftdruckverteilung, Luftströmungen, Windarten, Wetterfronten, Wolkenformen, Wetterlagen und ihre Auswirkungen auf die Luftfahrt, Gefahren der Vereisung, Lesen von Wetterkarten, meteorologische Luftnavigation, Kenntnis des Wetterschlüssels),
-- d) Luftfahrtrecht in dem Umfang, wie es für Berufspiloten von Bedeutung ist (insbesondere die Luftverkehrsvorschriften und die Rechtsvorschriften für die Flugsicherung und das Überfliegen fremden Staatsgebietes, Luftfahrthaftpflicht- und Luftfahrtversicherungsrecht).
+Theoretische Berufspilotenprüfung
+§ 38. Inhalt der theoretischen Prüfung (§ 18) für Berufspiloten sind in dem Umfang, wie sie für Berufspiloten von Bedeutung sind, die in § 30 genannten Gegenstände.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12146389","since":"1958-10-16"} -->
+<!-- {"label":"§ 39","id":"NOR40056044","since":"2004-09-15"} -->
 
-§ 39. Praktische Berufspilotenprüfung.
-(1) Bei der praktischen Prüfung (§ 19) für Berufspiloten hat der Bewerber einen Überlandflug (Abs. 4) sowie,
-- a) wenn die Berechtigung für einmotorige Flugzeuge angestrebt wird, zwei Ziellandungen ohne Motorhilfe, eine Signalziellandung und eine Ziellandung mit Motorhilfe (Abs. 5), oder,
-- b) wenn die Berechtigung für ein- oder mehrmotorige Flugzeuge angestrebt wird, drei Ziellandungen mit Motorhilfe und einen Flug mit gedrosseltem Motor (Abs. 6)
-auszuführen.
-(2) Die Prüfungsaufgaben sind auf einem Motorflugzeug mit einem Gewicht von mehr als 2000 kg, jedoch höchstens 14.000 kg und einer Leistung von mindestens 145 PS auszuführen, und zwar
-- a) wenn die Berechtigung für einmotorige Flugzeuge angestrebt wird, auf einem einmotorigen Flugzeug, oder
-- b) wenn die Berechtigung für ein- oder mehrmotorige Flugzeuge angestrebt wird, auf einem zwei- oder mehrmotorigen Flugzeug.
-(3) Strebt der Bewerber eine Typenberechtigung D an, so hat er die praktische Prüfung auf Motorflugzeugen dieser Type abzulegen.
-(4) Der Bewerber hat einen Überlandflug von wenigstens zweieinhalb Stunden Dauer auszuführen. Bei diesem Flug muß sich ein Mitglied der Prüfungskommission an Bord des Motorflugzeuges befinden. Der Bewerber muß ohne Anleitung fliegen und die gesamte Navigation einschließlich der Flugvorbereitung ohne Anleitung ausführen. Er hat insbesondere auch die Flugdaten aufzuzeichnen, Kurs, Höhe und Geschwindigkeit nach Instrumenten wenigstens 15 Minuten lang einzuhalten, mit der Flugsicherungsstelle Funkverbindung aufzunehmen und wenigstens 15 Minuten lang aufrechtzuerhalten.
-(5) Wird die Prüfung für einmotorige Flugzeuge abgelegt, so hat der Bewerber folgende Prüfungsaufgaben auszuführen:
-- a) je eine Ziellandung ohne Motorhilfe aus einer Höhe von 600 m über Platz mit voller und mit verringerter Zuladung,
-- b) eine Signal-Ziellandung ohne Motorhilfe aus einer Höhe von 600 m über Platz,
-- c) eine Ziellandung mit Motorhilfe.
-(6) Wird die Prüfung für ein- und mehrmotorige Flugzeuge abgelegt, so hat der Bewerber folgende Prüfungsaufgaben auszuführen:
-- a) drei Ziellandungen mit Motorhilfe aus 600 m Höhe über Platz, und zwar mindestens einmal mit voller und mindestens einmal mit verringerter Zuladung,
-- b) einen Flug mit einem abgestellten Motor in 800 m Höhe über Platz, wobei je ein Vollkreis nach links und ein Vollkreis nach rechts zu fliegen sind. Der Flug ist mit einer Ziellandung zu beenden.
-(7) Bei der Ziellandung ist auf einer Ziellandefläche von 100 m Breite zu landen. Bei den in Abs. 5 lit. a und b bezeichneten Prüfungsaufgaben ist das Motorflugzeug innerhalb der ersten 200 m, bei der in Abs. 5 lit. c bezeichneten Prüfungsaufgabe innerhalb der ersten 100 m der Längenausdehnung der Ziellandefläche aufzusetzen. Bei den in Abs. 6 bezeichneten Prüfungsaufgaben hat die Prüfungskommission unter Berücksichtigung des verwendeten Motorflugzeuges das Ausmaß der Ziellandefläche im Einzelfall zu bestimmen und anzuordnen, innerhalb welcher Strecke, vom Beginn derselben gerechnet, das Motorflugzeug aufzusetzen ist.
+Praktische Berufspilotenprüfung
+§ 39. (1) Bei der praktischen Prüfung (§ 19) für Berufspiloten hat der Bewerber die in Anhang IV-2 oder, im Falle von Flugzeugen mit mehr als einem erforderlichen Piloten, die in Anhang IV-3 angegebenen Abschnitte in den vorgegebenen Toleranzen auszuführen.
+(2) Die Prüfungsaufgaben sind auf einem Motorflugzeug auszuführen, und zwar
+- 1. wenn die Berechtigung für einmotorige Motorflugzeuge angestrebt wird, auf einem einmotorigen Flugzeug, oder
+- 2. wenn die Berechtigung für ein- und mehrmotorige Motorflugzeuge angestrebt wird, auf einem mehrmotorigen Flugzeug.
+(3) Strebt der Bewerber eine Typenberechtigung der Gewichtsklasse D an, so hat er die praktische Prüfung auf einem Motorflugzeug dieser Type abzulegen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40045106","since":"2003-09-15","amended_by":"BGBl. II Nr. 442/2003"} -->
+<!-- {"label":"§ 40","id":"NOR40056045","since":"2004-09-15"} -->
 
-§ 40. Erweiterungen der Grundberechtigung
-für Berufspiloten.
-(1) Die Grundberechtigung für Berufspiloten gemäß § 36 Abs. 1 lit. a ist auf Antrag um die Berechtigung zu erweitern, Flugzeuge der Gewichtsklasse C im Fluge zu führen, wenn der Bewerber seine fachliche Befähigung bei einer Zusatzprüfung nach den Bestimmungen des Abs. 2 nachgewiesen hat.
-(2) Die theoretische Zusatzprüfung umfaßt die in § 38 lit. a bezeichneten Gegenstände unter besonderer Berücksichtigung der Flugzeuge der Gewichtsklasse C. Bei der praktischen Zusatzprüfung hat der Bewerber die in § 39 Abs. 6 bezeichneten Prüfungsaufgaben auf einem Flugzeug der Gewichtsklasse C auszuführen.
-(3) Die Grundberechtigung gemäß § 36 Abs. 1 lit. a oder b ist auf Antrag um die Berechtigung zu erweitern, Flugzeuge bestimmter Typen der Gewichtsklasse D im Fluge zu führen, wenn der Bewerber seine fachliche Befähigung bei einer Zusatzprüfung nach den Bestimmungen des Abs. 4 nachgewiesen hat. Der Berufspilot darf jedoch eine solche Typenberechtigung D als verantwortlicher Pilot nur im nichtgewerbsmäßigen Luftverkehr ausüben.
-(4) Die theoretische Zusatzprüfung umfaßt die in § 38 lit. a bezeichneten Gegenstände unter besonderer Berücksichtigung jener Motorflugzeugtype, auf die sich die Erweiterung erstrecken soll. Bei der praktischen Zusatzprüfung hat der Bewerber die in § 39 Abs. 5 beziehungsweise Abs. 6 bezeichneten Prüfungsaufgaben mit einem Motorflugzeug, jener Type auszuführen, für welche die Erweiterung angestrebt wird. Die praktische Zusatzprüfung kann mit Zustimmung des Vorsitzenden der Prüfungskommission auf einem entsprechenden Typensimulator abgelegt werden.
-(5) Wird die Zusatzprüfung gemäß Abs. 4 auf einem Flugzeug der Gewichtsklasse D abgelegt, so ist die Grundberechtigung, Flugzeuge der Gewichtsklassen A und B im Fluge zu führen, um die Berechtigung zu erweitern, Flugzeuge der Gewichtsklasse C im Fluge zu führen.
-(6) Die Bestimmungen des § 36 Abs. 3 gelten auch für Erweiterungen der Grundberechtigung.
+Erweiterungen der Grundberechtigung für Berufspiloten
+§ 40. (1) Die Grundberechtigung für Berufspiloten gemäß § 36 Abs. 1 Z 1 ist auf Antrag um die Berechtigung zu erweitern, Motorflugzeuge der Gewichtsklasse B und C im Fluge zu führen, sofern der Bewerber seine fachliche Befähigung bei einer Zusatzprüfung nach den Bestimmungen des Abs. 2 nachgewiesen hat. Diese erweiterte Berechtigung ist im Rahmen von entgeltlicher oder gewerblicher Beförderung als verantwortlicher Pilot auf Luftfahrzeuge, die von einem Piloten im Fluge geführt werden dürfen, eingeschränkt.
+(2) Die theoretische Zusatzprüfung für Berufspiloten gemäß Abs. 1 umfasst die Kenntnis von Betriebsgrenzen, außergewöhnlichen Verfahren und Notverfahren, Zelle, Triebwerk, Systemen, Instrumentierung und Ausrüstung jener Motorflugzeugtype, auf der die praktische Zusatzprüfung abgelegt werden soll. Bei der praktischen Zusatzprüfung hat der Bewerber auf einem Motorflugzeug der Gewichtsklasse B oder C die im Anhang IV-2 angegebenen Abschnitte in den vorgegebenen Toleranzen auszuführen. Wird die Zusatzprüfung auf einem Flugzeug der Gewichtsklasse B abgelegt, so ist die Grundberechtigung, Motorflugzeuge der Gewichtsklasse A im Fluge zu führen, lediglich um die Berechtigung zu erweitern, Motorflugzeuge der Gewichtsklasse B im Fluge zu führen.
+(3) Die Grundberechtigung für Berufspiloten gemäß § 36 Abs. 1 Z 1, 2 oder 3 ist auf Antrag um die Berechtigung zu erweitern, Motorflugzeuge bestimmter Typen der Gewichtsklasse D, sowie, wenn der Bewerber noch über keine Berechtigung gemäß § 36 Abs. 1 Z 3 verfügt, Motorflugzeuge der Gewichtsklasse C, im Fluge zu führen, wenn der Bewerber seine fachliche Befähigung bei einer Zusatzprüfung nach den Bestimmungen des Abs. 4 nachgewiesen hat. Diese erweiterte Berechtigung ist im Rahmen von entgeltlicher oder gewerblicher Beförderung als verantwortlicher Pilot auf Luftfahrzeuge, die von einem Piloten im Fluge geführt werden dürfen, eingeschränkt.
+(4) Die theoretische Zusatzprüfung für Berufspiloten gemäß Abs. 3 umfasst die Kenntnis von Betriebsgrenzen, außergewöhnlichen Verfahren und Notverfahren, Zelle, Triebwerk, Systemen, Instrumentierung und Ausrüstung jener Motorflugzeugtype, auf die sich die Erweiterung erstrecken soll. Bei der praktischen Zusatzprüfung hat der Bewerber auf einem Motorflugzeug jener Type, für welche die Berechtigung angestrebt wird, die im Anhang IV-2 oder, im Falle von Flugzeugen mit mehr als einem erforderlichen Piloten die im Anhang IV-3 angegebenen Abschnitte in den vorgegebenen Toleranzen auszuführen. Die praktische Zusatzprüfung kann mit Zustimmung des Vorsitzenden der Prüfungskommission auf einem entsprechenden Typensimulator abgelegt werden.
+(5) Die Grundberechtigung für Berufspiloten gemäß § 36 Abs. 1 ist auf Antrag um die Berechtigung zu erweitern, Motorflugzeuge bestimmter Typen der Gewichtsklassen E oder F als Kopilot im Fluge zu führen, wenn der Bewerber seine fachliche Befähigung bei einer Zusatzprüfung nach den Bestimmungen des Abs. 6 nachgewiesen hat.
+(6) Die theoretische Zusatzprüfung für Berufspiloten gemäß Abs. 5 umfasst die in § 30 bezeichneten Gegenstände in dem Umfang, wie sie für Linienpiloten von Bedeutung sind sowie die Kenntnis von Betriebsgrenzen, außergewöhnlichen Verfahren und Notverfahren, Zelle, Triebwerk, Systemen, Instrumentierung und Ausrüstung jener Motorflugzeugtype, auf die sich die Erweiterung erstrecken soll. Bei der praktischen Zusatzprüfung hat der Bewerber auf einem Motorflugzeug jener Type, für welche die Berechtigung angestrebt wird, die im Anhang IV-3 angegebenen Abschnitte in den vorgegebenen Toleranzen auszuführen. Alle Prüfungsaufgaben sind auf Motorflugzeugen derselben Type auszuführen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12146391","since":"1958-10-16"} -->
@@ -693,53 +684,50 @@ für Berufspiloten I. Klasse.
 (4) Für die Verlängerung der Lehrberechtigung für Berufspiloten I. Klasse hat der Bewerber nachzuweisen, daß er während der Gültigkeitsdauer seines Berufspilotenscheines I. Klasse erfolgreich als Berufspilotenfluglehrer I. Klasse tätig war.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12146399","since":"1958-10-16"} -->
+<!-- {"label":"§ 49","id":"NOR40056046","since":"2004-09-15"} -->
 
 Linienpiloten.
 § 49. Grundberechtigung für Linienpiloten.
-(1) Der Linienpilotenschein berechtigt, unentgeltlich oder entgeltlich, nichtgewerbsmäßig oder gewerbsmäßig, Flugzeuge der Gewichtsklassen A, B und C (Klassenberechtigungen A, B und C) und einer bestimmten Type der Gewichtsklassen E oder F (Typenberechtigungen E oder F) im Fluge zu führen, wobei die praktische Prüfung für Linienpiloten auf einem Flugzeug dieser Type abzulegen ist (Grundberechtigung für Linienpiloten).
+(1) Der Linienpilotenschein berechtigt, unentgeltlich oder entgeltlich, nichtgewerbsmäßig oder gewerbsmäßig, Motorflugzeuge der Gewichtsklassen A, B und C (Klassenberechtigungen A, B und C) und einer bestimmten Type der Gewichtsklassen D, E und F (Typenberechtigungen D, E oder F) im Fluge zu führen, wobei die praktische Prüfung für Linienpiloten auf einem Flugzeug dieser Type in Entsprechung mit § 51 Abs. 2 abzulegen ist (Grundberechtigung für Linienpiloten).
 (2) Hat der Linienpilot bereits als Berufspilot I. Klasse eine oder mehrere Typenberechtigungen D oder E erworben, und legt er die praktische Prüfung für Linienpiloten auf einem Flugzeug einer anderen Type der Gewichtsklasse E oder auf einem Flugzeug der Gewichtsklasse F ab, so werden die erstgenannten Typenberechtigungen Bestandteil seiner Grundberechtigung als Linienpilot.
 (3) Der Linienpilot besitzt außerdem die besondere Berechtigung,
-- a) den Funktelephoniedienst gemäß § 127 auszuüben (volle Sprechfunkberechtigung),
-- b) Sicht-Nachtflüge (§ 58) und Instrumentenflüge (§ 59) auszuführen, sowie
-- c) die Flugklarheit von Motorflugzeugen zu bescheinigen, die der Linienpilot im Fluge zu führen berechtigt ist.
+- 1. den Funktelephoniedienst gemäß § 127 (volle Sprechfunkberechtigung), sowie
+- 2. Sicht-Nachtflüge (§ 58) und
+- 3. Instrumentenflüge (§ 59) auszuführen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12146400","since":"1958-10-16"} -->
+<!-- {"label":"§ 50","id":"NOR40056047","since":"2004-09-15"} -->
 
 § 50. Bewerbung um einen Linienpilotenschein.
-(1) Wer sich um einen Linienpilotenschein bewirbt, muß nachweisen, daß er
-- a) einen gültigen Berufspilotenschein I. Klasse besitzt und
-- b) innerhalb der letzten sieben Jahre vor der Antragstellung Motorflüge von insgesamt wenigstens 1200 Stunden Dauer ausgeführt hat.
+(1) Wer sich um einen Linienpilotenschein bewirbt, muss nachweisen, dass er
+- 1. einen gültigen Berufspilotenschein mit Instrumentenflugberechtigung für Motorflugzeuge besitzt und
+- 2. Motorflüge von insgesamt wenigstens 1500 Stunden Dauer ausgeführt hat.
 (2) In der gemäß Abs. 1 lit. b erforderlichen Flugzeit müssen Flüge als verantwortlicher Pilot von insgesamt wenigstens 250 Stunden Dauer enthalten sein. Auf Antrag sind Motorflüge als zweiter Pilot bis zum Ausmaß von 200 Stunden Dauer auf die erforderliche Flugzeit als verantwortlicher Pilot zur Hälfte anzurechnen, wenn der Bewerber nachweist, daß er bei diesen Flügen die Aufgaben eines verantwortlichen Piloten unter der Aufsicht eines verantwortlichen Piloten ausgeführt hat, und wenn die Flüge auf einem Motorflugzeug ausgeführt worden sind, das mit einem zweiten Piloten geflogen werden muß.
-(3) In der gemäß Abs. 1 lit. b erforderlichen Flugzeit müssen außerdem enthalten sein:
-- a) Nachtflüge von insgesamt wenigstens 100 Stunden Dauer sowie
-- b) Instrumentenflüge von insgesamt wenigstens 75 Stunden Dauer, wobei Übungen auf einem Instrumentenflugübungsgerät bis zum Ausmaß von 25 Stunden voll anzurechnen sind.
+(3) In der gemäß Abs. 1 Z 2 erforderlichen Flugzeit müssen außerdem enthalten sein:
+- 1. Überlandflüge von wenigstens 200 Stunden Dauer, davon nicht weniger als 100 Stunden bei Nacht (§ 2 Luftverkehrsregeln 1967), sowie
+- 2. Instrumentenflüge von insgesamt wenigstens 75 Stunden Dauer, wobei Übungen auf einem Instrumentenflugübungsgerät bis zum Ausmaß von 25 Stunden voll anzurechnen sind.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12146401","since":"1958-10-16"} -->
+<!-- {"label":"§ 51","id":"NOR40056048","since":"2004-09-15"} -->
 
-§ 51. Linienpilotenprüfung.
-(1) Gegenstände der theoretischen Prüfung (§ 18) für Linienpiloten sind insbesondere:
-- a) die im § 38 bezeichneten Gegenstände in dem Umfang, wie sie für Linienpiloten von Bedeutung sind, und die in § 61 bezeichneten Gegenstände, sowie
-- b) Methoden und Verfahren der Überprüfung und der Wartung von Zivilluftfahrzeugen, Triebwerk, Flugwerk und Bordausrüstung.
-(2) Bei der praktischen Prüfung (§ 19) für Linienpiloten hat der Bewerber zunächst seine fachliche Befähigung auf einem Instrumentenflugübungsgerät nachzuweisen.
-(3) Die praktische Prüfung ist sodann auf einem Motorflugzeug jener Type der Gewichtsklassen E oder F, auf die sich die Berechtigung erstrecken soll, unter sinngemäßer Anwendung der Bestimmungen des § 62 fortzusetzen. Alle Prüfungsaufgaben sind auf Motorflugzeugen derselben Type auszuführen.
+Linienpilotenprüfung
+§ 51. (1) Inhalt der theoretischen Prüfung (§ 18) für Linienpiloten sind in dem Umfang, wie sie für Linienpiloten von Bedeutung sind, die in § 30 genannten Gegenstände.
+(2) Bei der praktischen Prüfung (§ 19) für Linienpiloten hat der Bewerber die im Anhang IV-3 angegebenen Abschnitte auf einem Motorflugzeug einer Type der Gewichtsklasse D, E oder F, für welche die Berechtigung angestrebt wird, in den vorgegeben Toleranzen auszuführen. Sind Berufspiloten mit Instrumentenflugberechtigung bereits Inhaber der angestrebten Typenberechtigung D, E oder F, so entfällt die praktische Linienpilotenprüfung.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40045107","since":"2003-09-15","amended_by":"BGBl. II Nr. 442/2003"} -->
+<!-- {"label":"§ 52","id":"NOR40056049","since":"2004-09-15"} -->
 
 § 52. Erweiterungen der Grundberechtigung für Linienpiloten.
 (1) Die Grundberechtigung gemäß § 49 ist auf Antrag um Typenberechtigungen D, E oder F zu erweitern, wenn der Bewerber seine fachliche Befähigung hiefür bei einer Zusatzprüfung nach den Bestimmungen des Abs. 2 nachgewiesen hat.
-(2) Die theoretische Zusatzprüfung umfaßt die in § 38 lit. a bezeichneten Gegenstände unter besonderer Berücksichtigung jener Motorflugzeugtypen, auf die sich die Erweiterung erstrecken soll. Bei der praktischen Zusatzprüfung hat der Bewerber die in § 62 bezeichneten Prüfungsaufgaben auf einem Motorflugzeug jener Typen auszuführen, für welche die Berechtigung angestrebt wird. Die praktische Zusatzprüfung kann mit Zustimmung des Vorsitzenden der Prüfungskommission auf einem entsprechenden Typensimulator abgelegt werden.
+(2) Die theoretische Zusatzprüfung für Linienpiloten umfasst die Kenntnis von Betriebsgrenzen, außergewöhnlichen Verfahren und Notverfahren, Zelle, Triebwerk, Systemen, Instrumentierung und Ausrüstung jener Motorflugzeugtype, auf die sich die Erweiterung erstrecken soll. Bei der praktischen Prüfung (§ 19) hat der Bewerber die im Anhang IV-3 angegebenen Abschnitte auf einem Motorflugzeug jener Type der Gewichtsklassen D, E oder F, für die die Erweiterung angestrebt wird, in den vorgegeben Toleranzen auszuführen. Die praktische Zusatzprüfung kann mit Zustimmung des Vorsitzenden der Prüfungskommission auf einem entsprechenden Typensimulator abgelegt werden.
 (3) Die Bestimmungen des § 49 Abs. 3 lit. b und c gelten auch für Erweiterungen der Grundberechtigung.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12146403","since":"1958-10-16"} -->
+<!-- {"label":"§ 53","id":"NOR40056050","since":"2004-09-15"} -->
 
 § 53. Verlängerung und Erneuerung der
 Berechtigungen für Linienpiloten.
-(1) Für die Verlängerung der in § 49 bezeichneten Grundberechtigung einschließlich allfälliger Erweiterungen auf Typen der Klassen D, E oder F hat der Bewerber nachzuweisen, daß er innerhalb der letzten sechs Monate vor der Antragstellung Motorflüge von insgesamt wenigstens 100 Stunden Dauer im Fluglinienverkehr ausgeführt hat. Außerdem hat der Bewerber nachzuweisen, daß er innerhalb des letzten Monates vor Antragstellung einen Instrumentenflug ohne Sicht in der Dauer von wenigstens 30 Minuten unter der Aufsicht eines Motorflugzeugfluglehrers mit der Instrumentenflug-Lehrberechtigung einwandfrei ausgeführt hat.
+(1) Für die Verlängerung der in § 49 bezeichneten Grundberechtigung einschließlich allfälliger Erweiterungen auf Typen der Klassen D, E oder F hat der Bewerber nachzuweisen, dass er innerhalb der letzten 6 Monate vor der Antragstellung Motorflüge von insgesamt wenigstens 50 Stunden Dauer einschließlich 10 Landungen ausgeführt hat. Außerdem hat der Bewerber nachzuweisen, dass er innerhalb des letzten Monates vor Antragstellung einen Instrumentenflug ohne Sicht von wenigstens 30 Minuten Dauer unter der Aufsicht eines Motorflugzeuglehrers mit der Instrumentenflug-Lehrberechtigung einwandfrei ausgeführt hat. Die für die Verlängerung erforderliche Flugzeit kann durch die Absolvierung eines entsprechenden durch die zuständige Behörde genehmigten Programmes auf einem dafür vorgesehenen Typensimulator ersetzt werden.
 (2) Für die Verlängerung jeder Typenberechtigung hat der Bewerber nachzuweisen, daß er innerhalb der letzten sechs Monate vor der Antragstellung Motorflüge von insgesamt wenigstens 20 Stunden Dauer mit Motorflugzeugen jeder Type ausgeführt hat, auf die sich die Berechtigung erstreckt. Diese Flüge sind auf die in Abs. 1 bezeichneten Flüge anzurechnen.
 (3) Für die Erneuerung ruhender Grundberechtigungen gemäß § 49 hat der Bewerber seine fachliche Befähigung bei einer theoretischen Prüfung nach den Bestimmungen der §§ 18, 38, 51 lit. b und 61 und einer praktischen Prüfung nach den Bestimmungen der §§ 19 und 62 nachzuweisen. Das gleiche gilt sinngemäß für die Erweiterung ruhender Berechtigungen gemäß § 52 Abs. 1 mit der Maßgabe, daß an die Stelle der theoretischen Prüfung gemäß § 38 eine Prüfung gemäß § 38 lit. a tritt.
 
@@ -818,74 +806,35 @@ Motorflugzeugpiloten.
 (5) Berufspiloten I. Klasse und Linienpiloten steht die Instrumentenflugberechtigung bereits auf Grund ihrer Pilotenberechtigung zu.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12146410","since":"1958-10-16"} -->
+<!-- {"label":"§ 60","id":"NOR40056051","since":"2004-09-15","amended_by":"BGBl. II Nr. 354/2004"} -->
 
-§ 60. Bewerbung um eine Instrumentenflugberechtigung.
+**§ 60. Bewerbung um eine Instrumentenflugberechtigung.**
 (1) Wer sich um eine Instrumentenflugberechtigung bewirbt, muß nachweisen, daß er
-- a) eines der in § 2 Abs. 1 lit. a der Funkerzeugnis-Verordnung, BGBl. Nr. 160/1957, bezeichneten Funker-Zeugnisse für den Flugdienst besitzt,
+- a) ein Allgemeines Sprechfunkzeugnis für den beweglichen Flugfunkdienst (§ 4 Z 1 lit. c Funker-Zeugnisgesetz 1998), besitzt,
 - b) eine gültige Sicht-Nachtflugberechtigung (§ 58) besitzt, und
 - c) Motorflüge von insgesamt wenigstens 150 Stunden Dauer, davon wenigstens 20 Stunden innerhalb der letzten zwölf Monate vor der Antragstellung, ausgeführt hat.
 (2) In der gemäß Abs. 1 erforderlichen Flugzeit müssen enthalten sein:
-- a) Überlandflüge von wenigstens 50 Stunden Dauer,
+- a) Überlandflüge von wenigstens 50 Stunden Dauer, davon wenigstens 10 Stunden mit Motorflugzeugen.
 - b) Instrumentenflüge unter Aufsicht eines Motorflugzeugfluglehrers mit der Instrumentenfluglehrerberechtigung von wenigstens 40 Stunden Dauer. Auf die erforderliche Instrumentenflugzeit sind Übungen auf einem Instrumentenflugübungsgerät bis zum Ausmaß von 20 Stunden voll anzurechnen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12146411","since":"1958-10-16"} -->
+<!-- {"label":"§ 61","id":"NOR40056052","since":"2004-09-15","amended_by":"BGBl. II Nr. 354/2004"} -->
 
-§ 61. Theoretische Instrumentenflugprüfung.
-Gegenstände der theoretischen Prüfung (§ 18) zur Erlangung einer Instrumentenflugberechtigung (theoretische Instrumentenflugprüfung) sind insbesondere:
-- a) Luftnavigation für Instrumentenflug (Fremd- und Eigenpeilung sowie deren Auswertung, Bedienung der Funkanlagen an Bord),
-- b) Geben und Aufnehmen von je 35 Morse- und Blinkzeichen in der Minute, Erkennen und Auswertung von Consolsignalen,
-- c) Auswertung von meteorologischen Auskünften für Instrumentenflüge,
-- d) Organisation und Aufgaben der Flugsicherung,
-- e) Rechtsvorschriften, soweit sie für Motorflugzeugpiloten mit einer Instrumentenflugberechtigung von Bedeutung sind,
-- f) Flugverfahren für Instrumentenflüge einschließlich der Anflugverfahren.
+**Theoretische Instrumentenflugprüfung**
+§ 61. Gegenstände der theoretischen Prüfung (§ 18) zur Erlangung einer Instrumentenflugberechtigung (theoretische Instrumentenflugprüfung) sind in dem Umfang, wie sie für Inhaber einer Instrumentenflugberechtigung von Bedeutung sind, die in § 30 genannten Gegenstände.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12146412","since":"1958-10-16"} -->
+<!-- {"label":"§ 62","id":"NOR40056053","since":"2004-09-15","amended_by":"BGBl. II Nr. 354/2004"} -->
 
-§ 62. Praktische Instrumentenflugprüfung.
-(1) Bei der praktischen Prüfung (§ 19) zur Erlangung einer Instrumentenflugberechtigung (praktische Instrumentenflugprüfung) hat der Bewerber zunächst seine fachliche Befähigung auf einem Instrumentenflugübungsgerät nachzuweisen.
-(2) Die praktische Instrumentenflugprüfung ist sodann auf einem Flugzeug mit einem Gewicht von mehr als 2000 kg mit voller Zuladung fortzusetzen. Sie umfaßt:
-- a) einen Instrumentenflug ohne Sicht in der Dauer von wenigstens 90 Minuten, und
-- b) zwei Platzanflüge unter Anwendung verschiedener Navigationsmittel und Navigationsverfahren.
-(3) Der Instrumentenprüfungsflug (Abs. 2 lit. a) ist ab einer Höhe von 60 m über Platz ohne Sicht auszuführen. Der Bewerber hat mit der Flugsicherungsstelle Funkverbindung aufzunehmen, während des Fluges aufrechtzuerhalten und nach Anordnung der Prüfungskommission folgende Prüfungsaufgaben auszuführen:
-- a) bei Verwendung aller Navigationsinstrumente:
-  - 1. einen Horizontalflug geradeaus unter Beibehaltung von Kurs, Höhe und Geschwindigkeit,
-  - 2. Geschwindigkeitsänderung im Horizontalflug geradeaus unter Beibehaltung von Kurs und Höhe,
-  - 3. je zwei zusammenhängende Vollkreise (720 Grad) im Horizontalflug nach links und nach rechts,
-  - 4. je einen Steig- und Sinkflug ohne Kursänderung unter Beibehaltung der Geschwindigkeit,
-  - 5. je einen Steig- und Sinkflug mit Kursänderung (Steig- und Gleitkurven) unter Beibehaltung der Geschwindigkeit.
-- b) bei Verwendung aller Navigationsinstrumente, mit einem abgestellten Motor jedoch nur, wenn die Prüfung auf einem zwei- oder mehrmotorigen Flugzeug abgelegt wird:
-  - 1. einen Horizontalflug geradeaus unter Beibehaltung von Kurs, Höhe und Geschwindigkeit,
-  - 2. Kursänderungen im Horizontalflug (Kurven) unter Beibehaltung von Höhe und Geschwindigkeit,
-  - 3. je einen Steig- und Sinkflug ohne Kursänderung unter Beibehaltung der Geschwindigkeit,
-  - 4. je eine Steig- und Sinkkurve unter Beibehaltung der Geschwindigkeit.
-- c) bei Abdeckung des künstlichen Horizontes, des Kurskreisels und des Kreiselkompasses (mit beschränktem Instrumentenbrett):
-  - 1. einen Horizontalflug geradeaus unter Beibehaltung von Kurs, Höhe und Geschwindigkeit,
-  - 2. Kurven im Horizontalflug unter Beibehaltung von Höhe und Geschwindigkeit,
-  - 3. Übergehen in den Horizontalflug geradeaus aus ungewöhnlichen Fluglagen und nach Überziehen.
-(4) Bei den in Abs. 3 bezeichneten Aufgaben sind im allgemeinen folgende Abweichungen und Geschwindigkeitsänderungen zulässig (Toleranzen):
-- a) bei Verwendung aller Navigationsinstrumente (Abs. 3 lit. a):
-  - 1. bei Geschwindigkeitsänderungen im Horizontalflug geradeaus (Abs. 3 lit. a Z. 2) Abweichungen von fünf Grad (Kurs) und 15 m (Höhe),
-  - 2. bei Steig- und Sinkflug ohne Kursänderung (Abs. 3 lit. a Z. 4) Geschwindigkeitsänderungen von fünf Knoten,
-  - 3. bei Steig- und Sinkkurven Geschwindigkeitsänderungen von fünf Knoten.
-- b) bei Verwendung aller Navigationsinstrumente, mit einem abgestellten Motor (Abs. 3 lit. b):
-  - 1. bei Kurven im Horizontalflug geradeaus (Abs. 3 lit. b Z. 2) Abweichungen von fünf Grad, 30 m und eine Geschwindigkeitszunahme von zehn Knoten oder eine Geschwindigkeitsabnahme von fünf Knoten,
-  - 2. bei Kurven im Horizontalflug (Abs. 3 lit. b Z. 2) Abweichungen von zehn Grad, 30 m und eine Geschwindigkeitszunahme von zehn Knoten oder eine Geschwindigkeitsabnahme von fünf Knoten,
-  - 3. beim Steigflug ohne Kursänderung (Abs. 3 lit. b Z. 3) von fünf Grad und eine Geschwindigkeitszunahme von zehn Knoten oder eine Geschwindigkeitsabnahme von fünf Knoten,
-  - 4. beim Sinkflug ohne Kursänderung (Abs. 3 lit. b Z. 3) Abweichungen von fünf Grad und Geschwindigkeitsänderungen von fünf Knoten,
-  - 5. bei Steig- und Sinkkurven (Abs. 3 lit. b Z. 4) Geschwindigkeitsänderungen von zehn Knoten.
-- c) mit beschränktem Instrumentenbrett (Abs. 3 lit. c):
-  - 1. beim Horizontalflug geradeaus (Abs. 3 lit. c Z. 1) Abweichungen von 30 m und Geschwindigkeitsänderungen von zehn Knoten,
-  - 2. bei Kurven im Horizontalflug Abweichungen von 30 m, Geschwindigkeitsänderungen von zehn Knoten, 10% der gestoppten Zeit und nach der ersten Korrektur zehn Grad.
+**Praktische Instrumentenflugprüfung**
+§ 62. Bei der praktischen Prüfung (§ 19) zur Erlangung einer Instrumentenflugberechtigung hat der Bewerber die in Anhang IV-4 angegebenen Abschnitte in den vorgegebenen Toleranzen auszuführen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12146413","since":"1958-10-16"} -->
+<!-- {"label":"§ 63","id":"NOR40056054","since":"2004-09-15","amended_by":"BGBl. II Nr. 354/2004"} -->
 
 § 63. Verlängerung und Erneuerung der
 Instrumentenflugberechtigung.
-(1) Für die Verlängerung einer der in § 59 bezeichneten Berechtigungen hat der Bewerber nachzuweisen, daß er innerhalb des letzten Monates vor der Antragstellung einen Instrumentenflug ohne Sicht von wenigstens 30 Minuten Dauer unter der Aufsicht eines Motorflugzeugfluglehrers mit der Instrumentenfluglehrberechtigung einwandfrei ausgeführt hat.
+(1) Für die Verlängerung der in § 59 bezeichneten Berechtigung hat der Bewerber nachzuweisen, dass er innerhalb der letzten Gültigkeitsperiode (§ 10 Abs. 2) einen einwandfreien Überprüfungsflug in Entsprechung mit Anhang IV-4 unter Aufsicht eines Motorflugzeuglehrers mit der Instrumentenflugberechtigung ausgeführt hat.
 (2) Für die Erneuerung einer ruhenden Berechtigung gemäß § 59 hat der Bewerber seine fachliche Befähigung hiefür bei einer theoretischen Prüfung nach den Bestimmungen der §§ 18 und 61 und bei einer praktischen Prüfung nach den Bestimmungen der §§ 19 und 62 nachzuweisen.
 
 ## § 64
@@ -917,20 +866,18 @@ Der Privat-Hubschrauberpilotenschein berechtigt, unentgeltlich und nichtgewerbsm
 - b) 15 Landungen auf fünf verschiedenen Plätzen.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12146417","since":"1958-10-16"} -->
+<!-- {"label":"§ 67","id":"NOR40056055","since":"2004-09-15"} -->
 
-§ 67. Theoretische Prüfung für Privat-Hubschrauberpiloten.
-Gegenstände der theoretischen Prüfung (§ 18) für Hubschrauberpiloten sind insbesondere:
-- a) Hubschrauberkunde unter besonderer Berücksichtigung jener Hubschraubertype, auf die sich die Berechtigung erstrecken soll, insbesondere die Bauarten von Hubschraubern, Ausrüstung, Notausrüstung und technische Einrichtungen, Bedienung und Funktionsweise der Hubschrauber, insbesondere des Motors, der Tragschraube und der Heckschraube, Wartung des Motors, Erkennen von Störungen sowie Maßnahmen zu deren Beseitigung, Beurteilung der Flugklarheit der Hubschrauber, die Betriebssicherheitsgrenzen, Flugeigenschaften und Flugleistungen, Beladung und Gewichtsverteilung sowie deren Einfluß auf die Flugeigenschaften und die Leistung),
-- b) Verhaltensmaßregeln während des Fluges im allgemeinen und unter besonderen Umständen, insbesondere bei Notlandungen,
-- c) Luftnavigation für Sichtflug (insbesondere Kartenkunde, Kompaßkunde, Grundsätze der Koppelnavigation unter besonderer Berücksichtigung des Winddreieckes, Vorbereitung eines Überlandfluges),
-- d) Aerostatik und Aerodynamik,
-- e) Grundbegriffe der Flugwetterkunde (einschließlich der Kenntnis der Eigenschaften der Atmosphäre, Auswertung der Beratung durch den Flugwetterdienst für Überlandflüge, Kenntnis des Wetterschlüssels),
-- f) Organisation und Aufgaben der Flugsicherung,
-- g) Geographie Österreichs und seiner Nachbarstaaten,
-- h) Luftfahrtrecht in dem Umfang, wie es für Privat-Hubschrauberpiloten von Bedeutung ist (insbesondere die Luftverkehrsvorschriften und die Rechtsvorschriften über das Überfliegen fremden Staatsgebietes, Luftfahrthaftpflicht- und Luftfahrtversicherungsrecht),
-- i) (Anm.: wurde nicht vergeben)
-- j) erste Hilfe bei Unfällen.
+Theoretische Prüfung für Privat-Hubschrauberpiloten
+§ 67. Inhalt der theoretischen Prüfung (§ 18) für Privat-Hubschrauberpiloten sind die folgenden Gegenstände in dem Umfang, wie sie für Privat-Hubschrauberpiloten von Bedeutung sind:
+- 1. Luftfahrtrecht,
+- 2. Allgemeine Luftfahrzeugkenntnisse,
+- 3. Flugleistung und Flugplanung,
+- 4. Menschliches Leistungsvermögen,
+- 5. Meteorologie,
+- 6. Navigation,
+- 7. Flugbetriebliche Verfahren,
+- 8. Aerodynamik.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12146418","since":"1958-10-16"} -->
@@ -996,14 +943,10 @@ Berufs-Hubschrauberpiloten.
 - b) Überlandflüge mit Hubschraubern als verantwortlicher Pilot von insgesamt mindestens zehn Stunden Dauer.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12146424","since":"1958-10-16"} -->
+<!-- {"label":"§ 74","id":"NOR40056057","since":"2004-09-15"} -->
 
-§ 74. Theoretische Prüfung für Berufs-Hubschrauberpiloten.
-Gegenstände der theoretischen Prüfung (§ 18) für Berufs-Hubschrauberpiloten sind insbesondere:
-- a) Hubschrauberkunde im Sinne des § 67 lit. a unter besonderer Berücksichtigung jener Typen, auf die sich die Grundberechtigung erstrecken soll,
-- b) Luftnavigation (insbesondere Instrumentenkunde, Kartenkunde, Berechnung von Kompaßkursen, Bestimmung von Flugwegen mit Flugzeitberechnung, Erstellung von Flugplänen, Windberechnung während des Fluges, Korrektur der Abtrift) einschließlich Funknavigation (Kenntnis der gebräuchlichen Navigationsverfahren mit Hilfe der Bordfunkgeräte),
-- c) Flugwetterkunde (insbesondere Grundbegriffe der Meteorologie, Elemente des Flugwetters, Luftdruckverteilung, Luftströmungen, Windarten, Wetterfronten, Wolkenformen, Wetterlagen und ihre Auswirkungen auf die Luftfahrt, Gefahren der Vereisung, Lesen von Wetterkarten, meteorologische Luftnavigation, Kenntnis des Wetterschlüssels),
-- d) Luftfahrtrecht in dem Umfang, wie es für Berufs-Hubschrauberpiloten von Bedeutung ist (insbesondere die Luftverkehrsvorschriften und die Rechtsvorschriften für die Flugsicherung und für das Überfliegen fremden Staatsgebietes, Luftfahrthaftpflicht- und Luftfahrtversicherungsrecht).
+Theoretische Prüfung für Berufs-Hubschrauberpiloten
+§ 74. Inhalt der theoretischen Prüfung (§ 18) für Berufs-Hubschrauberpiloten sind die in § 67 genannten Gegenstände in dem Umfang, wie sie für Berufs-Hubschrauberpiloten von Bedeutung sind.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12146425","since":"1958-10-16"} -->
@@ -1054,6 +997,54 @@ Hubschrauberpiloten.
 (2) Wer sich um die Sicht-Nachtflugberechtigung für Hubschrauberpiloten bewirbt, muß nachweisen, daß er Hubschrauberflüge von insgesamt wenigstens 50 Stunden Dauer ausgeführt hat. In der erforderlichen Flugzeit müssen Sicht-Nachtflüge von insgesamt wenigstens fünf Stunden Dauer mit mindestens 20 Nachtabflügen und 20 Nachtlandungen, davon mindestens zehn Nachtabflüge und zehn Nachtlandungen innerhalb der letzten zwölf Monate vor der Antragstellung, enthalten sein.
 (3) Die Zusatzprüfung besteht darin, daß der Bewerber einen Nachtüberlandflug nach Sichtflugregeln mit einer Zwischenlandung auf einem wenigstens 50 km entfernten Platz auszuführen hat.
 (4) Für die Verlängerung der Berechtigung gemäß Abs. 1 hat der Bewerber nachzuweisen, daß er innerhalb der Gültigkeitsdauer seiner Sicht-Nachtflugberechtigung Hubschrauberflüge bei Nacht nach Sichtflugregeln von insgesamt wenigstens zehn Stunden Dauer ausgeführt hat.
+
+## § 79a
+<!-- {"label":"§ 79a","id":"NOR40056061","since":"2004-09-15"} -->
+
+Instrumentenflugberechtigung für Hubschrauberpiloten
+§ 79a. (1) Hubschrauberpiloten ist auf Antrag die besondere Berechtigung, Instrumentenflüge auszuführen (Instrumentenflugberechtigung für Hubschrauberpiloten) und die volle Sprechfunkberechtigung gemäß § 127 zu erteilen, wenn sie die in § 79b angeführten Voraussetzungen erfüllen und ihre fachliche Befähigung bei einer Zusatzprüfung nach den Bestimmungen der §§ 79c und 79d nachgewiesen haben.
+(2) Wenn die praktische Zusatzprüfung auf einem einmotorigen Hubschrauber abgelegt worden ist, darf der Hubschrauberpilot Instrumentenflüge nur auf einmotorigen Hubschraubern ausführen. Ist die praktische Zusatzprüfung auf einem mehrmotorigen Hubschrauber abgelegt worden, so ist der Hubschrauberpilot berechtigt, Instrumentenflüge mit ein- und mehrmotorigen Hubschraubern auszuführen.
+
+## § 79b
+<!-- {"label":"§ 79b","id":"NOR40056062","since":"2004-09-15"} -->
+
+Bewerbung um eine Instrumentenflugberechtigung für
+Hubschrauberpiloten
+§ 79b. (1) Wer sich um eine Instrumentenflugberechtigung bewirbt, muss nachweisen, dass er
+- 1. ein Allgemeines Sprechfunkzeugnis für den beweglichen Flugfunkdienst (§ 4 Z 1 lit. c Funker-Zeugnisgesetz 1998) besitzt,
+- 2. eine gültige Sicht-Nachtflugberechtigung für Hubschrauber (§ 79) besitzt, und
+- 3. Hubschrauberflüge von insgesamt wenigstens 150 Stunden Dauer als verantwortlicher Pilot, davon wenigstens 20 Stunden innerhalb der letzten zwölf Monate vor der Antragstellung, ausgeführt hat.
+(2) In der gemäß Abs. 1 erforderlichen Flugzeit müssen enthalten sein oder sind zusätzlich nachzuweisen:
+- 1. Überlandflüge von wenigstens 50 Stunden Dauer als verantwortlicher Pilot, davon Hubschrauberflüge im Ausmaß von wenigstens 10 Stunden,
+- 2. Instrumentenflüge mit Hubschraubern unter Aufsicht eines Instrumentenfluglehrers für Hubschrauberpiloten von wenigstens 50 oder, wenn die praktische Prüfung auf einem mehrmotorigen Hubschrauber erfolgen soll, von wenigstens 55 Stunden Dauer, davon mindestens 15 Stunden mit mehrmotorigen Hubschraubern. Auf die erforderliche Instrumentenflugzeit sind Übungen auf einem Instrumentenflugübungsgerät für Hubschrauber bis zum Ausmaß von 20 Stunden voll anzurechnen.
+(3) Inhaber einer Instrumentenflugberechtigung für Motorflugzeugpiloten (§ 59) haben in Abweichung zu Abs. 2 Z 2 Instrumentenflüge mit Hubschraubern unter Aufsicht eines Instrumentenfluglehrers für Hubschrauberpiloten von wenigstens 10 Stunden nachzuweisen. Übungen auf einem Instrumentenflugübungsgerät für Hubschrauber können in diesem Fall nicht angerechnet werden.
+
+## § 79c
+<!-- {"label":"§ 79c","id":"NOR40056063","since":"2004-09-15"} -->
+
+Theoretische Instrumentenflugprüfung für Hubschrauberpiloten
+§ 79c. Inhalt der theoretischen Prüfung (§ 18) zur Erlangung einer Instrumentenflugberechtigung für Hubschrauberpiloten sind in dem Umfang, wie sie für Inhaber einer Instrumentenflugberechtigung für Hubschrauberpiloten von Bedeutung sind, die in § 67 genannten Gegenstände.
+
+## § 79d
+<!-- {"label":"§ 79d","id":"NOR40056064","since":"2004-09-15"} -->
+
+Praktische Instrumentenflugprüfung für Hubschrauberpiloten
+§ 79d. Bei der praktischen Prüfung (§ 19) zur Erlangung einer Instrumentenflugberechtigung für Hubschrauberpiloten hat der Bewerber die in Anhang IV-5 angegebenen Abschnitte in den vorgegebenen Toleranzen auszuführen.
+Verlängerung der Instrumentenflugberechtigung für
+
+## § 79e
+<!-- {"label":"§ 79e","id":"NOR40056065","since":"2004-09-15"} -->
+
+Hubschrauberpiloten
+§ 79e. (1) Für die Verlängerung der Berechtigung gemäß § 79a hat der Bewerber nachzuweisen, dass er innerhalb der letzten Gültigkeitsperiode (§ 10 Abs. 2) einen ordnungsgemäßen Überprüfungsflug unter sinngemäßer Anwendung von Anhang IV-5 unter der Aufsicht eines Instrumentenfluglehrers für Hubschrauberpiloten einwandfrei ausgeführt hat.
+(2) Für die Erneuerung einer ruhenden Berechtigung gemäß § 79a hat der Bewerber seine fachliche Befähigung hiefür bei einer theoretischen Prüfung nach den Bestimmungen der §§ 18 und 79c und bei einer praktischen Prüfung nach den Bestimmungen der §§ 19 und 79d nachzuweisen.
+
+## § 79f
+<!-- {"label":"§ 79f","id":"NOR40056066","since":"2004-09-15"} -->
+
+Instrumentenfluglehrberechtigung für Hubschrauberpiloten
+§ 79f. (1) Die Instrumentenfluglehrberechtigung für Hubschrauberpiloten ist auf Antrag zu erteilen, wenn der Bewerber eine Lehrberechtigung für Hubschrauberpiloten besitzt und Instrumentenflüge von wenigstens 250 Stunden Dauer, davon wenigstens 150 Stunden mit Hubschraubern, durchgeführt hat sowie seine fachliche Befähigung als Instrumentenfluglehrer für Hubschrauberpiloten bei einer Zusatzprüfung (§ 20) nachgewiesen hat (Instrumentenfluglehrerprüfung).
+(2) Für die Verlängerung der Instrumentenfluglehrberechtigung für Hubschrauberpiloten hat der Bewerber nachzuweisen, dass er während der Gültigkeitsdauer seiner Instrumentenflugberechtigung für Hubschrauber entsprechend als Instrumentenfluglehrer für Hubschrauberpiloten tätig war.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR12146430","since":"1958-10-16"} -->
@@ -1387,14 +1378,123 @@ Fallschirmsprunglehrer
 (5) Einem Bewerber ist auf Antrag die besondere Berechtigung zu erteilen, Fallschirmspringer zur Erlangung der besonderen Berechtigung nach § 109 auszubilden, wenn er die fachliche Befähigung dazu nachweist. Die Berechtigung ist auf jene Systeme zu beschränken, für die der Bewerber seine fachliche Befähigung nachgewiesen hat.
 (6) Für die Aufrechterhaltung der Lehrberechtigung für Fallschirmspringer hat der Fallschirmsprunglehrer nachzuweisen, dass er während der letzten 24 Monate theoretische und praktische Ausbildungstätigkeit durchgeführt hat. Eine besondere Berechtigung nach Abs. 4 gilt nur dann als weiterhin aufrecht, wenn der Fallschirmsprunglehrer während der letzten 24 Monate mindestens 30 Absprünge mit Flugschülern nach der entsprechenden Ausbildungsmethode durchgeführt hat oder den Fortbestand seiner fachlichen Befähigung bei einer Überprüfung durch einen Fallschirmsprunglehrer mit besonderer Berechtigung gemäß § 111 Abs. 4 nachgewiesen hat, der ihm darüber eine schriftliche Bestätigung auszustellen hat. Die besondere Berechtigung nach Abs. 5 bleibt nur solange aufrecht, als der Fallschirmsprunglehrer auch über eine gültige Berechtigung nach § 109 verfügt.
 
+## § 111a
+<!-- {"label":"§ 111a","id":"NOR40056067","since":"2004-09-15"} -->
+
+6a. Piloten von Hänge- beziehungsweise Paragleitern
+Grundberechtigung für Hänge- beziehungsweise Paragleiter
+§ 111a. (1) Der Hänge- beziehungsweise Paragleiterschein berechtigt, einsitzige nichtmotorisierte Hänge- beziehungsweise Paragleiter unter Mitführung eines Notschirmes im Fluge zu führen.
+(2) Der Inhaber eines Hängegleiterscheines ist zum Führen von Paragleitern berechtigt, wenn er neben einer gültigen Schulbestätigung für Paragleiter gemäß § 14 Abs. 3 lit. d die Durchführung von 15 Höhenflügen mit Paragleitern mit einem Höhenunterschied von mindestens 300 m in einer Zivilluftfahrerschule unter unmittelbarer Aufsicht eines berechtigten Fluglehrers nachweist.
+(3) Der Inhaber eines Paragleiterscheines ist zum Führen von Hängegleitern berechtigt, wenn er neben einer gültigen Schulbestätigung für Hängegleiter gemäß § 14 Abs. 3 lit. d die Durchführung von 15 Höhenflügen mit Hängegleitern mit einem Höhenunterschied von mindestens 300 m in einer Zivilluftfahrerschule unter unmittelbarer Aufsicht eines berechtigten Fluglehrers nachweist.
+
+## § 111b
+<!-- {"label":"§ 111b","id":"NOR40056068","since":"2004-09-15"} -->
+
+Bewerbung für einen Hänge- beziehungsweise Paragleiterschein
+§ 111b. Wer sich für einen Hänge- beziehungsweise Paragleiterschein bewirbt, muss nachweisen, dass er insgesamt 25 Höhenflüge von mindestens 300 m Höhenunterschied und 15 Höhenflüge von mindestens 500 m Höhenunterschied absolviert hat. Zusätzlich ist eine entsprechende, durch eine Zivilluftfahrerschule vorgenommene, Alpeneinweisung nachzuweisen.
+
+## § 111c
+<!-- {"label":"§ 111c","id":"NOR40056069","since":"2004-09-15"} -->
+
+Theoretische Hänge- beziehungsweise Paragleiterprüfung
+§ 111c. Gegenstände der theoretischen Prüfung (§ 18) für Piloten von Hänge- beziehungsweise Paragleitern sind insbesondere:
+- 1. Hänge- beziehungsweise Paragleiterkunde (besonders Auf- und Abbau sowie Sicherheitskontrollen),
+- 2. Flugpraxis einschließlich Geländekunde und Umweltschutz,
+- 3. Aerodynamik,
+- 4. Wetterkunde,
+- 5. Luftfahrtrecht,
+- 6. Erste Hilfe bei Unfällen sowie Flugmedizin.
+
+## § 111d
+<!-- {"label":"§ 111d","id":"NOR40056070","since":"2004-09-15"} -->
+
+Praktische Hänge- beziehungsweise Paragleiterprüfung
+§ 111d. Bei der praktischen Prüfung (§ 19) für Piloten von Hängebeziehungsweise Paragleitern hat der Bewerber einen einwandfreien Prüfungsflug mit einem Höhenunterschied von 500 m und einer korrekten Landung auf einem zugewiesenen Landeplatz mit einer Größe von etwa 60 m im Quadrat für Paragleiter und etwa 80 m im Quadrat für Hängegleiter auszuführen.
+
+## § 111e
+<!-- {"label":"§ 111e","id":"NOR40056071","since":"2004-09-15"} -->
+
+Überlandberechtigung für Hänge- beziehungsweise Paragleiter
+§ 111e. (1) Die Überlandberechtigung für Hänge- beziehungsweise Paragleiter berechtigt zur Durchführung von Streckenflügen unter Mitführung eines Notschirmes. Als Streckenflüge gelten Überlandflüge von einer Länge von mindestens 10 km für Paragleiter und 20 km für Hängegleiter.
+(2) Der Bewerber für eine Überlandberechtigung für Hängebeziehungsweise Paragleiter hat über eine gültige Grundberechtigung gemäß § 111a zu verfügen und die Absolvierung von 20 Höhenflügen mit einem Höhenunterschied von mindestens 300 m, davon mindestens 10 mit einem Höhenunterschied von mehr als 500 m und mindestens 10 mit einer Flugdauer von wenigstens je einer halben Stunde nachzuweisen. Mindestens 10 der Flüge haben in einer Zivilluftfahrerschule unter unmittelbarer Aufsicht und Anleitung eines berechtigten Fluglehrers stattzufinden, wobei entsprechende im Lehrplan vorgesehene Flugübungen durchzuführen sind. Die Flüge sind auf zumindest zwei verschiedenen Fluggeländen durchzuführen.
+(3) Gegenstände der theoretischen Prüfung für eine Überlandberechtigung für Hänge- beziehungsweise Paragleiter sind insbesondere:
+- 1. Navigation,
+- 2. Geographie,
+- 3. Wetterkunde,
+- 4. Luftfahrtrecht.
+(4) Bei der praktischen Prüfung für eine Überlandberechtigung für Hänge- beziehungsweise Paragleiter hat der Bewerber einen einwandfreien Streckenflug auf einer festgelegten Übungsstrecke einer Zivilluftfahrerschule durchzuführen.
+
+## § 111f
+<!-- {"label":"§ 111f","id":"NOR40056072","since":"2004-09-15"} -->
+
+Doppelsitzerberechtigung für Hänge- beziehungsweise Paragleiter
+§ 111f. (1) Die Doppelsitzerberechtigung für Hängebeziehungsweise Paragleiter berechtigt zur Führung von Hängebeziehungsweise Paragleitern mit Doppelsitz unter Mitführung eines Notschirmes als verantwortlicher Pilot.
+(2) Der Bewerber für eine Doppelsitzerberechtigung für Hängebeziehungsweise Paragleiter muss den Besitz der Grundberechtigung seit mindestens 12 Monaten sowie eine Flugerfahrung im Ausmaß von 100 Höhenflügen mit einem Höhenunterschied von wenigstens 300 m nachweisen.
+(3) Die praktische Ausbildung für Piloten mit einer Doppelsitzerberechtigung für Hänge- beziehungsweise Paragleiter hat mindestens 5 Flüge mit einem berechtigten Fluglehrer als Piloten und 10 Flüge mit einem Inhaber der Grundberechtigung gemäß § 111a als Passagier unter unmittelbarer Aufsicht und Anleitung eines berechtigten Fluglehrers, wobei entsprechende im Lehrplan vorgesehene Flugübungen einschließlich einer speziellen Gefahreneinweisung durchzuführen sind, zu umfassen. Zusätzlich sind mindestens 30 gemäß Flugauftrag einer Zivilluftfahrerschule durchgeführte Höhenflüge mit einem Höhenunterschied von wenigstens 300 m mit einem Inhaber der Grundberechtigung gemäß § 111a als Passagier nachzuweisen.
+(4) Gegenstände der theoretischen Ausbildung und Prüfung für eine Doppelsitzerberechtigung für Hänge- beziehungsweise Paragleiter sind insbesondere:
+- 1. Hänge- beziehungsweise Paragleiterkunde (Technik),
+- 2. Flugpraxis und Passagiereinweisung,
+- 3. Luftfahrtrecht.
+(5) Bei der praktischen Prüfung für eine Doppelsitzerberechtigung für Hänge- beziehungsweise Paragleiter hat der Bewerber einen einwandfreien Flug mit einem Inhaber der Grundberechtigung gemäß § 111a als Passagier durchzuführen.
+
+## § 111g
+<!-- {"label":"§ 111g","id":"NOR40056073","since":"2004-09-15"} -->
+
+Berechtigung für motorisierte Hänge- beziehungsweise Paragleiter
+§ 111g. (1) Die Berechtigung für motorisierte Hängebeziehungsweise Paragleiter berechtigt zur Führung von einsitzigen motorisierten Hänge- beziehungsweise Paragleitern unter Mitführung eines Notschirmes.
+(2) Der Bewerber für eine Berechtigung für motorisierte Hängebeziehungsweise Paragleiter hat neben einer gültigen Grundberechtigung gemäß § 111a sowie einer Überlandberechtigung gemäß § 111e Flüge mit nichtmotorisierten Hänge- und Paragleitern im Ausmaß von 100 Starts und Landungen einschließlich 15 Streckenflügen nachzuweisen.
+(3) Die theoretische Ausbildung und Prüfung für eine Berechtigung für motorisierte Hänge- beziehungsweise Paragleiter umfasst neben den in den §§ 111c und 111e genannten Gegenständen, wobei besonderes Augenmerk auf die Bereiche Flugsicherung einschließlich Luftraumgliederung und Umweltschutz zu legen ist, die Gebiete Motorkunde sowie die durch den Motorbetrieb geänderten Flugeigenschaften.
+(4) Die praktische Prüfung für eine Berechtigung für motorisierte Hänge- beziehungsweise Paragleiter hat nach einer praktischen Ausbildung unter unmittelbarer Aufsicht und Anleitung eines berechtigten Fluglehrers im Ausmaß von mindestens 10 Ausbildungsstunden zu erfolgen. Die erforderliche praktische Ausbildung kann bei Vorliegen von entsprechenden Vorkenntnissen vom praktischen Prüfer auf bis zu 5 Stunden verringert werden. Bei der praktischen Prüfung ist besonderes Augenmerk auf die Bedienung des Motors, die durch den Motorbetrieb geänderten Flugeigenschaften des jeweilig verwendeten Systems sowie Beachtung der Luftverkehrsregeln und Umweltschutz zu legen.
+(5) Für die Berechtigung zur Führung von motorisierten Hängebeziehungsweise Paragleitern mit Doppelsitz als verantwortlicher Pilot (Doppelsitzerberechtigung für motorisierte Hängebeziehungsweise Paragleiter) ist neben der Berechtigung gemäß Abs. 1 sowie einer Berechtigung gemäß § 111f eine Flugerfahrung im Ausmaß von 50 Stunden mit einsitzigen motorisierten Hänge- beziehungsweise Paragleitern sowie die Absolvierung eines entsprechenden Ausbildungslehrganges an einer Zivilluftfahrerschule nachzuweisen. Die erforderliche praktische Prüfung hat unter sinngemäßer Anwendung von § 111f Abs. 3 zu erfolgen.
+
+## § 111h
+<!-- {"label":"§ 111h","id":"NOR40056074","since":"2004-09-15"} -->
+
+Windenschleppstart-Berechtigung für Hänge- beziehungsweise
+Paragleiter
+§ 111h. (1) Die Windenschleppstart-Berechtigung für Hängebeziehungsweise Paragleiter berechtigt zum Start eines Hängebeziehungsweise Paragleiters mittels einer mobilen oder stationären Schleppwinde unter Mitwirkung eines Windenführers (§ 111i) und, falls dies zur Gewährleistung der Sicherheit notwendig ist, unter Mitwirkung eines Startleiters, welcher über eine Windenschleppstart-Berechtigung zu verfügen hat.
+(2) Der Bewerber für eine Windenschleppstart-Berechtigung für Hänge- beziehungsweise Paragleiter hat neben einer gültigen Grundberechtigung gemäß § 111a eine erfolgreiche theoretische und praktische Einweisung in einer Zivilluftfahrerschule nachzuweisen, welche von dieser durch Ausstellung einer Bestätigung zu beurkunden ist. Die theoretische Einweisung hat insbesondere in den Gegenständen Gerätekunde, Organisation des Schleppbetriebs, Verhalten in besonderen Fällen einschließlich einer Gefahreneinweisung sowie Luftfahrtrecht zu erfolgen. Die praktische Einweisung hat mindestens 20 Windenschleppstarts sowie 10 Startleitungen unter jeweils unmittelbarer Aufsicht und Anleitung eines berechtigten Fluglehrers zu beinhalten.
+(3) Für die Berechtigung zu Windenschleppstarts von Hängebeziehungsweise Paragleitern mit Doppelsitz als verantwortlicher Pilot (Doppelsitzerberechtigung für den Windenschleppstart) ist neben der Berechtigung gemäß Abs. 1 sowie der Berechtigung gemäß § 111f eine Flugerfahrung im Ausmaß von 50 Windenschleppstarts als verantwortlicher Pilot sowie eine entsprechende erfolgreiche theoretische und praktische Einweisung durch eine Zivilluftfahrerschule erforderlich, welche von dieser durch Ausstellung einer Bestätigung zu bestätigen ist, nachzuweisen. Die theoretische Einweisung hat insbesondere in den in Abs. 2 genannten Gegenständen zu erfolgen. Die praktische Einweisung hat mindestens 10 Windenschleppstarts im Doppelsitzerflug mit einem Inhaber der Grundberechtigung gemäß § 111a als Passagier unter jeweils unmittelbarer Aufsicht und Anleitung eines berechtigten Fluglehrers zu beinhalten.
+
+## § 111i
+<!-- {"label":"§ 111i","id":"NOR40056075","since":"2004-09-15"} -->
+
+Windenführerberechtigung für Hänge- beziehungsweise Paragleiter
+§ 111i. (1) Die Windenführerberechtigung für Hängebeziehungsweise Paragleiter berechtigt zur Tätigkeit als Führer einer mobilen oder stationären Schleppwinde im Zuge eines Starts eines Hänge- beziehungsweise Paragleiters in Entsprechung mit § 111h Abs. 1.
+(2) Der Bewerber für eine Windenführerberechtigung für Hängebeziehungsweise Paragleiter hat neben der Berechtigung gemäß § 111h Abs. 1 eine erfolgreiche theoretische und praktische Einweisung in einer Zivilluftfahrerschule nachzuweisen, welche von dieser durch Ausstellung einer Bestätigung in einem Windenfahrtenbuch zu beurkunden ist. Die theoretische Einweisung hat insbesondere in den in § 111h Abs. 2 genannten Gegenständen zu erfolgen. Die praktische Einweisung hat die Durchführung von mindestens 60 auf einer bestimmten Type durchgeführte Windenschlepps unter unmittelbarer Aufsicht und Anleitung eines berechtigten Fluglehrers zu beinhalten.
+(3) Die Windenführerberechtigung gilt unbefristet. Bei Änderung der Windentype, auf der die Einweisung erfolgte oder im Falle der Nichtausübung der Berechtigung über einem Zeitraum von mehr als 12 Monaten hat der Inhaber der Windenführerberechtigung eine theoretische Einweisung insbesondere mit Hilfe des Betriebshandbuches des Herstellers der entsprechenden Windentype durch eine Zivilluftfahrerschule nachzuweisen, welche von dieser im Windenfahrtenbuch zu beurkunden ist.
+
+## § 111j
+<!-- {"label":"§ 111j","id":"NOR40056076","since":"2004-09-15"} -->
+
+Aufrechterhaltung der Berechtigungen für Hänge- beziehungsweise
+Paragleiter
+§ 111j. (1) Der Inhaber einer Berechtigung für Hängebeziehungsweise Paragleiter hat alle 3 Jahre innerhalb der letzten 12 Monate vor Ablauf der Frist einen Überprüfungsflug mit einem Höhenunterschied von mindestens 300 m durchzuführen, dessen einwandfreie Durchführung von einer Zivilluftfahrerschule im Flugbuch zu beurkunden ist. Sollte der Überprüfungsflug nach Ablauf von 3 Jahren nicht durchgeführt worden sein, tritt Ruhen der Berechtigung ein. In diesem Fall hat für eine Erneuerung der Berechtigung zusätzlich zum Überprüfungsflug eine entsprechende Nachschulung in einer Zivilluftfahrerschule zu erfolgen.
+(2) Der Inhaber einer Zusatzberechtigung gemäß den §§ 111f, 111g und 111h hat den Überprüfungsflug gemäß Abs. 1 auf dem entsprechenden Luftfahrzeug beziehungsweise Luftfahrtgerät unter besonderer Berücksichtigung der Erfordernisse der jeweiligen Zusatzberechtigung durchzuführen. Für die Berechtigung gemäß § 111h entfällt das Erfordernis des Höhenunterschiedes von mindestens 300 m gemäß Abs. 1.
+
+## § 111k
+<!-- {"label":"§ 111k","id":"NOR40056077","since":"2004-09-15"} -->
+
+Lehrberechtigung für Hänge- beziehungsweise Paragleiter
+§ 111k. (1) Der Hänge- beziehungsweise Paragleiterlehrer ist, sofern nichts anderes ausdrücklich bestimmt ist, berechtigt, Piloten von Hänge- beziehungsweise Paragleitern auszubilden, und zwar hinsichtlich der Grundberechtigung sowie jener Zusatzberechtigungen, die er selbst besitzt.
+(2) Der Bewerber für eine Lehrberechtigung für Hängebeziehungsweise Paragleiter hat über eine Grundberechtigung sowie eine Überlandberechtigung zu verfügen. Zusätzlich ist eine Flugerfahrung im Ausmaß von 200 Höhenflügen mit einem Höhenunterschied von mindestens 300 m nachzuweisen.
+(3) Die theoretische und praktische Ausbildung für Hängebeziehungsweise Paragleiterlehrer hat die Absolvierung eines in einer Zivilluftfahrerschule nach einem bestandenen Vorauswahltest durchgeführten speziellen Fluglehrerlehrganges, die Tätigkeit in einer berechigten Zivilluftfahrerschule als Fluglehreranwärter unter unmittelbarer Aufsicht eines berechtigten Fluglehrers im Ausmaß von 30 Tagen sowie eine Fluglehrertätigkeit von weiteren 60 Tagen nach erfolgreicher Ablegung der theoretischen Fluglehrerprüfung zu beinhalten.
+(4) Die Prüfung für Hänge- beziehungsweise Paragleiterlehrer hat unter sinngemäßer Anwendung von § 20 zu erfolgen.
+(5) Dem Inhaber einer Lehrberechtigung für Hängegleiter ist die Lehrberechtigung für Paragleiter auf Antrag zu erteilen, wenn er die Durchführung von 200 Höhenflügen mit Paragleitern mit einem Höhenunterschied von mindestens 300 m sowie eine Fluglehrertätigkeit unter Aufsicht eines Fluglehrers mit Lehrberechtigung für Paragleiter in einer Paragleiterschule im Ausmaß von 60 Tagen nachweist.
+(6) Dem Inhaber einer Lehrberechtigung für Paragleiter ist die Lehrberechtigung für Hängegleiter auf Antrag zu erteilen, wenn er die Durchführung von 200 Höhenflügen mit Paragleitern mit einem Höhenunterschied von mindestens 300 m sowie eine Fluglehrertätigkeit unter Aufsicht eines Fluglehrers mit Lehrberechtigung für Hängegleiter in einer Hängegleiterschule im Ausmaß von 60 Tagen nachweist.
+(7) Dem Inhaber einer Lehrberechtigung für Hänge- beziehungsweise Paragleiter ist die Lehrberechtigung für motorisierte Hängebeziehungsweise Paragleiter auf Antrag zu erteilen, wenn dieser die Durchführung von 50 Streckenflügen mit motorisierten Hängebeziehungsweise Paragleitern als verantwortlicher Pilot sowie 10 einwandfreie Einweisungsflüge mit motorisierten Hängebeziehungsweise Paragleitern unter Aufsicht und Anleitung eines Fluglehrers mit Lehrberechtigung für motorisierte Hängebeziehungsweise Paragleiter nachweist.
+(8) Dem Inhaber einer Lehrberechtigung für Hänge- beziehungsweise Paragleiter ist die Lehrberechtigung für den Windenschleppstart mit Hänge- beziehungsweise Paragleitern auf Antrag zu erteilen, wenn dieser die Durchführung von 50 Flügen mit Windenschleppstart als verantwortlicher Pilot sowie 10 einwandfreie Einweisungsflüge unter Aufsicht und Anleitung eines berechtigten Fluglehrers nachweist.
+(9) Dem Inhaber einer Lehrberechtigung für Hänge- beziehungsweise Paragleiter ist die Lehrberechtigung für Windenführer auf Antrag zu erteilen, wenn dieser die Durchführung von 100 Windenschlepps als Windenführer sowie 20 einwandfreie Einweisungswindenschlepps unter Aufsicht und Anleitung eines berechtigten Fluglehrers nachweist.
+(10) Für die Aufrechterhaltung der Lehrberechtigung für Hänge- bzw. Paragleiter ist nachzuweisen, dass der Inhaber innerhalb der letzten 3 Jahre eine entsprechende theoretische und praktische Lehrtätigkeit durchgeführt oder einen Weiterbildungslehrgang für Fluglehrer an einer Zivilluftfahrerschule absolviert hat, widrigenfalls Ruhen der Lehrberechtigung eintritt. Zur Verlängerung einer ruhenden Berechtigung ist neben einem Weiterbildungslehrgang für Fluglehrer an einer Zivilluftfahrerschule eine Lehrpraxis im Ausmaß von 2 Wochen erforderlich.
+
 ## § 112
-<!-- {"label":"§ 112","id":"NOR12146462","since":"1958-10-16"} -->
+<!-- {"label":"§ 112","id":"NOR40056080","since":"2004-09-15"} -->
 
 7. Sonderpiloten.
 § 112. Sonderberechtigungen.
 (1) Der Sonderpilotenschein berechtigt, Zivilluftfahrzeuge einer bestimmten Type im Fluge zu führen, für die in dieser Verordnung keine Bestimmungen über die Berechtigung zum Führen im Fluge getroffen werden (Sonderberechtigung). Eine Sonderberechtigung kann auch als Erweiterung einer Grundberechtigung in einem gültigen Pilotenschein eingetragen werden.
-(2) Der Umfang der Sonderberechtigung ist unter Bedachtnahme auf die Besonderheiten des betreffenden Zivilluftfahrzeuges und die Möglichkeiten seiner Verwendung nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt und dem jeweiligen Stand der Wissenschaft entsprechend vom Bundesamt für Zivilluftfahrt festzulegen.
-(3) Das Bundesamt für Zivilluftfahrt hat nach den in Abs. 2 bezeichneten Grundsätzen die Voraussetzung für die Erteilung einer Sonderberechtigung festzulegen. Wenn diese Voraussetzungen erfüllt sind, ist die Sonderberechtigung zu erteilen.
+(2) Der Umfang der Sonderberechtigung ist unter Bedachtnahme auf die Besonderheiten des betreffenden Zivilluftfahrzeuges und die Möglichkeiten seiner Verwendung nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt und dem jeweiligen Stand der Wissenschaft entsprechend von der zuständigen Behörde festzulegen.
+(3) Die zuständige Behörde hat nach den in Abs. 2 bezeichneten Grundsätzen die Voraussetzung für die Erteilung einer Sonderberechtigung festzulegen. Wenn diese Voraussetzungen erfüllt sind, ist die Sonderberechtigung zu erteilen.
 (4) In Form eines Sonderpilotenscheines sind Sonderberechtigungen nur dann zu erteilen, wenn sie nicht als Erweiterung einer Grundberechtigung in einem gültigen Pilotenschein eingetragen werden können.
 (5) Für die Verlängerung und die Erneuerung von ruhenden Sonderberechtigungen gelten die Bestimmungen des Abs. 3 sinngemäß.
 
@@ -1784,10 +1884,10 @@ Berechtigung
 (6) Im Falle von gemäß JAR-66.1 lit. e vor dem 1. Juni 2001 begonnen und abgeschlossenen Grundlagen- oder Typenlehrgängen ist für die Ausstellung einer Berechtigung gemäß § 140, § 143, § 144, § 147, § 150 oder § 151 eine diesbezügliche Antragstellung vor dem 1. Juni 2001 erforderlich. Ab dem Zeitpunkt der Umwandlung einer Berechtigung gemäß § 140, § 143, § 144, § 147, § 150 oder § 151 in eine Berechtigung für freigabeberechtigtes Personal gemäß JAR-66.1 lit. g dürfen weitere Berechtigungen für Tätigkeiten, die in den Anwendungsbereich der JAR-66 fallen, nur mehr im Rahmen der JAR-66-Berechtigung erteilt werden.
 
 ## § 154b
-<!-- {"label":"§ 154b","id":"NOR40045113","since":"2003-09-15","amended_by":"BGBl. II Nr. 442/2003"} -->
+<!-- {"label":"§ 154b","id":"NOR40056081","since":"2004-09-15"} -->
 
 Ausbildungsbetriebe gemäß JAR-147
-§ 154b. (1) Für die Erteilung der Genehmigung von Ausbildungsbetrieben zur Durchführung der gemäß der JAR-66 erforderlichen Ausbildung sind von der Austro Control GmbH die Bestimmungen der Joint Aviation Authorities über genehmigte Ausbildungsbetriebe-Instandhaltung (JAR-147, Ausgabe 1. Juli 2002) und die diesbezüglichen von den Joint Aviation Authorities festgelegten Verfahren (JAA Administrative and Guidance Material, Section 2, Maintenance) anzuwenden. Der zeitliche und fachliche Umfang der Genehmigung sowie die Voraussetzungen für die Verlängerung und Erweiterung der Genehmigung richten sich nach den Bestimmungen der JAR-147 und den diesbezüglichen von den Joint Aviation Authorities festgelegten Verfahren (JAA Administrative and Guidance Material, Section 2, Maintenance).
+§ 154b. (1) Für die Erteilung der Genehmigung von Ausbildungsbetrieben zur Durchführung der gemäß der JAR-66 erforderlichen Ausbildung sind von der zuständigen Behörde die Bestimmungen der Joint Aviation Authorities über genehmigte Ausbildungsbetriebe-Instandhaltung (JAR-147, Ausgabe 1. Juli 2002) und die diesbezüglichen von den Joint Aviation Authorities festgelegten Verfahren (JAA Administrative and Guidance Material, Section 2, Maintenance) anzuwenden. Der zeitliche und fachliche Umfang der Genehmigung sowie die Voraussetzungen für die Verlängerung und Erweiterung der Genehmigung richten sich nach den Bestimmungen der JAR-147 und den diesbezüglichen von den Joint Aviation Authorities festgelegten Verfahren (JAA Administrative and Guidance Material, Section 2, Maintenance).
 (2) Die Genehmigung gemäß Abs. 1 ist auf Antrag des Ausbildungsbetriebes bei Vorliegen der entsprechenden Voraussetzungen auch auf die Berechtigung zur Erstattung von Gutachten über die fachliche Befähigung gemäß den Bestimmungen der JAR-66 zu erweitern. Diese Berechtigung darf nur im Rahmen des Genehmigungsumfanges gemäß Abs. 1 erteilt werden.
 (3) Bezüglich der Berechtigung gemäß Abs. 2 besteht Betriebspflicht.
 (4) Für den Widerruf der Berechtigung gemäß Abs. 1 und/oder Abs. 2 sind unbeschadet der Bestimmung des § 46 des Luftfahrtgesetzes die in der JAR-147 genannten Gründe maßgeblich.
@@ -1852,6 +1952,13 @@ Für die Verlängerung der Berechtigung für Flugdienstberater hat der Bewerber 
 - b) mindestens fünf Jahre als Flugdienstberater tätig war.
 (4) Für die Verlängerung der Lehrberechtigung für Flugdienstberater hat der Bewerber nachzuweisen, daß er während der Gültigkeitsdauer seines Flugdienstberaterscheines erfolgreich als Flugdienstberater-Lehrer tätig war.
 
+## § 159a
+<!-- {"label":"§ 159a","id":"NOR40056083","since":"2004-09-15"} -->
+
+Zuständigkeiten
+§ 159a. (1) Zuständige Behörde ist, sofern nichts anderes bestimmt ist, die Austro Control GmbH.
+(2) Der Österreichische Aero Club ist insoweit zuständige Behörde, als die Vollziehung in sein Aufgabengebiet gemäß der Verordnung des Bundesministers für Verkehr, Innovation und Technologie betreffend die Übertragung von Zuständigkeiten an den Österreichischen Aero Club, BGBl. Nr. 394/1994, in der jeweils geltenden Fassung, fällt.
+
 ## § 160
 <!-- {"label":"§ 160","id":"NOR12146510","since":"1958-10-16"} -->
 
@@ -1908,6 +2015,16 @@ Erteilung von Lehrberechtigungen.
 fliegerärztlicher Sachverständigengutachten.
 (1) Fliegerärztliche Sachverständigengutachten, die in der Zeit vom 1. Jänner 1958 bis zum Inkrafttreten dieser Verordnung abgegeben wurden, gelten als nach den Bestimmungen dieser Verordnung abgegeben.
 (2) Bis 30. Juni 1959 können fliegerärztliche Sachverständigengutachten wie bisher eingeholt werden. Für die Erstellung dieser Gutachten gelten jedoch die Bestimmungen dieser Verordnung.
+
+## § 166a
+<!-- {"label":"§ 166a","id":"NOR40056084","since":"2004-09-15"} -->
+
+Übergangsbestimmung betreffend Berechtigungen für Hänge-
+beziehungsweise Paragleiter
+§ 166a. (1) Vor dem 15. September 2004 erworbene Sonderpilotenscheine für Hänge- beziehungsweise Paragleiter gelten ab dem 15. September 2004 als Hänge- beziehungsweise Paragleiterscheine gemäß dieser Verordnung. Die zu diesem Zeitpunkt bestehenden einzelnen Berechtigungen für Hänge- beziehungsweise Paragleiter gelten ab diesem Zeitpunkt als Grundberechtigung beziehungsweise Zusatzberechtigung oder Lehrberechtigung gemäß den §§ 111a ff.
+(2) Die Verwendung der Bezeichnung "Sonderpilotenschein für Hängebeziehungsweise Paragleiter" ist weiter zulässig.
+(3) Die Tätigkeit als Fluglehrer in Bezug auf Berechtigungen gemäß den §§ 111g, 111h und 111i kann bis zum 15. September 2005 von Hängebeziehungsweise Paragleiterlehrern mit entsprechenden Zusatzkenntnissen in den jeweiligen Bereichen, die von der zuständigen Behörde zu bestimmen sind, durchgeführt werden.
+(4) Für die Berechtigungen gemäß den §§ 111g, 111h sowie 111i ist ein gesonderter Zivilluftfahrer-Ausweis, welcher in seiner äußeren Form dem Hänge- beziehungsweise Paragleiterschein gemäß Anhang II entspricht, zu verwenden.
 
 ## § 167
 <!-- {"label":"§ 167","id":"NOR40056085","since":"2004-09-11","amended_by":"BGBl. II Nr. 354/2004"} -->
@@ -2044,11 +2161,10 @@ Der Hörtauglichkeitsgrad 1 ist gegeben, wenn der Bewerber nachstehenden Anforde
 Der Hörtauglichkeitsgrad 2 ist gegeben, wenn der Bewerber fähig ist, mit beiden Ohren zugleich eine Stimme im Konversationston in einem ruhigen Raum in einem Abstand von 2 m vom Sprecher und mit dem Rücken zu diesem zu hören.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40045117","since":"2003-09-15","amended_by":"BGBl. II Nr. 442/2003"} -->
+<!-- {"label":"Anl. 2","id":"NOR40056094","since":"2004-09-15","amended_by":"BGBl. II Nr. 354/2004"} -->
 
 Anhang II
 --------------------------
-Größe einer Seite: Din A 6
 (Anm.: Anhang nicht darstellbar!)
 
 ## Anl. 3
@@ -2058,3 +2174,842 @@ Anhang III
 -------------------------
 Größe einer Seite: DIN A5
 (Anm.: Anhang III nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen)
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40056096","since":"2004-09-15"} -->
+
+Anhang IV
+- 1. Prüfungsprotokoll/Inhalt der praktischen Prüfung für den Erwerb eines Privatpilotenscheines
+____________________________________________________________________
+Abschnitt 1 Prüfung Wh. der
+Abflug Übung
+____________________________________________________________________
+Gebrauch der Checkliste, Verhalten als Pilot
+(Fliegen des Flugzeuges mit Sicht nach außen,
+Eisverhütungs-/Enteisungsverfahren etc.)
+gelten für alle Abschnitte:
+____________________________________________________________________
+a Flugvorbereitung einschließlich
+Dokumentation und Flugwetterberatung
+____________________________________________________________________
+b Berechnung von Masse, Schwerpunktlage
+und Flugleistung
+____________________________________________________________________
+c Kontrolle und Bereitstellung des
+Flugzeuges
+____________________________________________________________________
+d Anlassen der Triebwerke, Verfahren nach
+dem Anlassen
+____________________________________________________________________
+e Rollen, Flugplatzverfahren, Verfahren vor
+dem Start
+____________________________________________________________________
+f Start und Kontrollen nach dem Start
+____________________________________________________________________
+g Abflugverfahren
+____________________________________________________________________
+h Verbindung zur
+Flugverkehrskontrollstelle — Einhaltung
+der Flugverkehrsverfahren,
+Sprechfunkverfahren
+____________________________________________________________________
+Abschnitt 2 Prüfung Wh. der
+Allgemeine Flugübungen Prüfung Übung
+____________________________________________________________________
+a Verbindung zur
+Flugverkehrskontrollstelle — Einhaltung
+der Flugverkehrsverfahren,
+Sprechfunkverfahren
+____________________________________________________________________
+b Geradeaus- und Horizontalflug bei
+verschiedenen Geschwindigkeiten
+____________________________________________________________________
+Steigflug:
+i. Beste Steiggeschwindigkeit
+c ii. Steigflugkurven
+iii. Übergang zum Horizontalflug
+____________________________________________________________________
+d Kurven (mit 30° Querneigung)
+____________________________________________________________________
+Steilkurven (mit 45° Querneigung)
+e (einschließlich Erkennen und
+Beenden eines kritischen Flugzustandes)
+____________________________________________________________________
+Grenzflugzustände im unteren
+f Geschwindigkeitsbereich mit und
+ohne Landeklappen
+____________________________________________________________________
+Überzogener Flugzustand:
+i. Überzogener Flugzustand in
+Reiseflugkonfiguration und Beenden
+mit Motorhilfe
+g ii. Annäherung an den überzogenen
+Flugzustand in einer Sinkflugkurve
+mit 20° Querneigung,
+Anflugkonfiguration
+iii. Annäherung an den überzogenen
+Flugzustand in Landekonfiguration
+____________________________________________________________________
+Sinkflug:
+i. Mit und ohne Motorhilfe
+h ii. Sinkflugkurven (steile
+Gleitflugkurven)
+iii. Übergang zum Horizontalflug
+____________________________________________________________________
+Abschnitt 3 Prüfung Wh. der
+Überlandflug Übung
+____________________________________________________________________
+a Flugplan, Koppelnavigation, Gebrauch der
+Navigationskarten
+____________________________________________________________________
+b Einhalten von Flughöhe, Steuerkurs und
+Fluggeschwindigkeit
+____________________________________________________________________
+Orientierung, Berechnung und Korrektur
+c von voraussichtlichen Ankunftszeiten,
+Führen des Flugdurchführungsplanes
+____________________________________________________________________
+d Fliegen zum Ausweichflugplatz (Planung
+und Durchführung)
+____________________________________________________________________
+e Gebrauch von Funknavigationshilfen
+____________________________________________________________________
+Flug nach Instrumenten (180°-Kurve bei
+f simulierten Instrumentenflug-
+Wetterbedingungen)
+____________________________________________________________________
+Flugmanagement (Kontrollen,
+Kraftstoffversorgung und Prüfung
+auf Vergaservereisung etc.)
+g Verbindung zur
+Flugverkehrskontrollstelle —
+Einhaltung der Flugverkehrsverfahren,
+Sprechfunkverfahren
+____________________________________________________________________
+Abschnitt 4 Prüfung Wh. der
+Anflug und Landeverfahren Übung
+____________________________________________________________________
+a Anflugverfahren
+____________________________________________________________________
+*Ziellandung (Landung auf kurzen Pisten),
+b Seitenwindlandung, wenn entsprechende
+Bedingungen vorliegen
+____________________________________________________________________
+c *Landung ohne Landeklappen
+____________________________________________________________________
+d Landeanflug ohne Motorhilfe (nur
+einmotorige Flugzeuge)
+____________________________________________________________________
+e Aufsetzen und Durchstarten
+____________________________________________________________________
+f Durchstarten aus geringer Höhe
+____________________________________________________________________
+Verbindung zur
+g Flugverkehrskontrollstelle:
+Einhaltung der Flugverkehrsverfahren,
+Sprechfunkverfahren
+____________________________________________________________________
+h Tätigkeiten nach Beendigung des Fluges
+____________________________________________________________________
+Abschnitt 5
+Außergewöhnliche Verfahren und Notverfahren Prüfung Wh. der
+Übung
+____________________________________________________________________
+Dieser Abschnitt kann mit Abschnitt 1 bis 4 verbunden werden.
+____________________________________________________________________
+a Simulierter Triebwerksausfall
+nach dem Start (nur einmotorige
+Flugzeuge)
+____________________________________________________________________
+b *Simulierte Notlandung (nur einmotorige
+Flugzeuge)
+____________________________________________________________________
+c Simulierte Sicherheitslandung (nur
+einmotorige Flugzeuge)
+____________________________________________________________________
+d Simulierte Notfälle
+____________________________________________________________________
+Abschnitt 6 Prüfung Wh. der
+Simulierter Triebwerksausfall und Übung
+einschlägige, auf die Type
+bezogene Übungen
+____________________________________________________________________
+Dieser Abschnitt kann mit Abschnitt 1 bis 5 verbunden werden.
+____________________________________________________________________
+a Simulierter Triebwerksausfall während
+des Starts (in sicherer Höhe, sofern nicht
+in einem Flugsimulator durchgeführt)
+____________________________________________________________________
+b Anflug und Durchstarten mit simuliertem
+Triebwerksausfall
+____________________________________________________________________
+Anflug und Landung bis zum vollständigen
+c Stillstand mit simuliertem
+Triebwerksausfall
+____________________________________________________________________
+d Triebwerksausfall, Abstellen und
+Wiederanlassen
+____________________________________________________________________
+Verbindung zur
+e Flugverkehrskontrollstelle — Einhaltung
+der Flugverkehrsverfahren,
+Sprechfunkverfahren, Verhalten als
+Luftfahrer (airmanship)
+____________________________________________________________________
+Vom Flugprüfer festgelegt — einschlägige
+Übungen der praktischen
+Prüfung für den Erwerb Typenberechtigung;
+f darunter, soweit zutreffend:
+i. Flugzeugsysteme, einschließlich
+der Bedienung des Autopiloten
+ii. Betrieb der Druckkabine
+iii. Gebrauch der
+Eisverhütungs-/Enteisungsanlage
+____________________________________________________________________
+g Mündliche Prüfung
+____________________________________________________________________
+*Einige dieser Übungen können nach Ermessen des Prüfers kombiniert werden.
+Toleranzen
+Bei ruhigem Wetter sind folgende Toleranzen einzuhalten:
+Flughöhe
+Normalflug +-150 ft mit simuliertem
+Triebwerksausfall +-200 ft
+Steuerkurs/
+Einhalten
+einer
+Funkstandlinie
+Normalflug +-10° mit simuliertem
+Triebwerksausfall +-15°
+Geschwindigkeit
+Start und Anflug +15/-5 kts
+alle anderen +-15 kts
+Flugzustände
+Wenn starke Turbulenz die Einhaltung dieser Toleranzen nicht gestattet, so kann der Prüfer größere Werte akzeptieren und die Eignung des Kandidaten auf Grund der vorgenommenen Korrekturen beurteilen (Raschheit, Zweckmäßigkeit und Dosierung). Bei Ziellandungen hat das Aufsetzen innerhalb der vorgegebenen Ziellandefläche zu erfolgen.
+2. Prüfungsprotokoll/Inhalt der praktischen Prüfung für den Erwerb
+eines Berufspilotenscheines (Motorflugzeuge mit nicht mehr als
+einem erforderlichen Piloten)
+____________________________________________________________________
+Abschnitt 1 Prüfung Wh. der
+Abflug Übung
+____________________________________________________________________
+Gebrauch der Checkliste, Verhalten als Pilot
+(Fliegen des Flugzeuges mit Sicht nach außen,
+Eisverhütungs-/Enteisungsverfahren etc.)
+gelten für alle Abschnitte:
+____________________________________________________________________
+a Flugvorbereitung einschließlich
+Dokumentation, Bestimmung von
+Masse und Schwerpunktlage,
+Flugwetterberatung
+____________________________________________________________________
+b Kontrolle und Bereitstellung des
+Flugzeuges
+____________________________________________________________________
+c Rollen und Start
+____________________________________________________________________
+d Flugleistung und Trimmung
+____________________________________________________________________
+e Platzrundenverfahren
+____________________________________________________________________
+f Abflugverfahren, Höhenmessereinstellung,
+Verfahren zur Vermeidung von
+Zusammenstößen (Luftraumbeobachtung)
+____________________________________________________________________
+g Verbindung zur
+Flugverkehrskontrollstelle —
+Einhaltung der
+Flugverkehrsverfahren,
+Sprechfunkverfahren
+____________________________________________________________________
+Abschnitt 2 Prüfung Wh. der
+Flugübungen Übung
+____________________________________________________________________
+a Fliegen des Flugzeuges mit Sicht nach
+außen, einschließlich Geradeaus-
+und Horizontalflug, Steigflug,
+Sinkflug, Luftraumbeobachtung
+____________________________________________________________________
+b Grenzflugzustände im unteren
+Geschwindigkeitsbereich,
+einschließlich Erkennen und Beenden
+von beginnendem Strömungsabriss
+(Verlust der Steuerbarkeit)
+____________________________________________________________________
+c Kurven, einschließlich Kurven in
+Landekonfiguration. Steilkurven
+mit 45° Querneigung
+____________________________________________________________________
+d Grenzflugzustände im oberen
+Geschwindigkeitsbereich,
+einschließlich Erkennen und
+Beenden von Spiralsturzflugzuständen
+____________________________________________________________________
+e Fliegen des Flugzeuges
+ausschließlich nach
+Instrumenten, einschließlich:
+i. Horizontalflug,
+Reiseflugkonfiguration, Einhalten
+von Steuerkurs, Flughöhe und
+Fluggeschwindigkeit
+ii. Steig- und Sinkflugkurven mit 10° bis
+30° Querneigung
+iii. Beenden von ungewöhnlichen Fluglagen
+iv. Ausfall von Fluglageinstrumenten
+____________________________________________________________________
+f Verbindung zur Flugverkehrskontrollstelle —
+Einhaltung der Flugverkehrsverfahren,
+Sprechfunkverfahren
+____________________________________________________________________
+Abschnitt 3 Prüfung Wh. der
+Überlandflug Übung
+____________________________________________________________________
+a Fliegen des Flugzeuges mit Sicht
+nach außen, einschließlich
+Reiseflugkonfiguration
+Reichweite und Höchstflugdauer
+____________________________________________________________________
+b Orientierung, Gebrauch der
+Navigationskarten
+____________________________________________________________________
+c Einhalten von Flughöhe,
+Fluggeschwindigkeit und Steuerkurs,
+Luftraumbeobachtung
+____________________________________________________________________
+d Höhenmessereinstellung, Verbindung zur
+Flugverkehrskontrollstelle — Einhaltung
+der Flugverkehrsverfahren,
+Sprechfunkverfahren
+____________________________________________________________________
+e Überwachung des Flugverlaufs,
+Flugdurchführungsplan,
+Kraftstoffverbrauch,
+Feststellung von Kursabweichungen
+und Kurskorrektur
+____________________________________________________________________
+f Beobachtung des Wetters, Beurteilung der
+weiteren Wetterentwicklung, Planung von
+Ausweichstrecken
+____________________________________________________________________
+g Einhalten eines Kurses über Grund,
+Positionsbestimmung (NDB oder VOR)
+Identifizierung von
+Funknavigationseinrichtungen,
+Ausweichen zum Ausweichflugplatz
+____________________________________________________________________
+Abschnitt 4 Prüfung Wh. der
+Anflug und Landung Übung
+____________________________________________________________________
+a Anflugverfahren, Höhenmessereinstellung,
+Kontrollen, Luftraumbeobachtung
+____________________________________________________________________
+b Verbindung zur Flugverkehrskontrollstelle:
+Einhaltung der Flugverkehrsverfahren,
+Sprechfunkverfahren
+____________________________________________________________________
+c Durchstarten aus geringer Höhe
+____________________________________________________________________
+d Normale Landung, Seitenwindlandung,
+wenn entsprechende Bedingungen
+vorliegen
+____________________________________________________________________
+e Landung auf kurzen Pisten
+____________________________________________________________________
+f Anflug und Landung ohne Motorhilfe
+(nur einmotorige Flugzeuge)
+____________________________________________________________________
+g Landung ohne Landeklappen
+____________________________________________________________________
+h Tätigkeiten nach Beendigung des Fluges
+____________________________________________________________________
+Abschnitt 5 Prüfung Wh. der
+Außergewöhnliche Verfahren Übung
+und Notverfahren
+____________________________________________________________________
+Dieser Abschnitt kann mit Abschnitt 1 bis 4 verbunden werden.
+____________________________________________________________________
+a Simulierter Triebwerksausfall nach
+dem Start (in sicherer Höhe),
+Verfahren bei Ausbruch eines Feuers im
+Fluge
+____________________________________________________________________
+b Ausfall von Systemen, einschließlich
+Notausfahren des Fahrwerks, Ausfall der
+elektrischen Anlage und des Bremssystems
+____________________________________________________________________
+c Notlandung (simuliert)
+____________________________________________________________________
+d Verbindung zur
+Flugverkehrskontrollstelle:
+Einhaltung der Flugverkehrsverfahren,
+Sprechfunkverfahren
+____________________________________________________________________
+Abschnitt 6 Prüfung Wh. der
+Simulierter Triebwerksausfall und Übung
+einschlägige, auf die Klasse oder
+die Type bezogene Übungen
+____________________________________________________________________
+Dieser Abschnitt kann mit Abschnitt 1 bis 5 verbunden werden.
+____________________________________________________________________
+a Simulierter Triebwerksausfall während
+des Starts (in sicherer Höhe,
+sofern nicht in einem Flugsimulator
+durchgeführt)
+____________________________________________________________________
+b Anflug und Durchstarten mit simuliertem
+Triebwerksausfall
+____________________________________________________________________
+c Anflug und Landung bis zum vollständigen
+Stillstand mit simuliertem
+Triebwerksausfall
+____________________________________________________________________
+d Triebwerkausfall, Abstellen und
+Wiederanlassen
+____________________________________________________________________
+e Verbindung zur
+Flugverkehrskontrollstelle:
+Einhaltung der Flugverkehrsverfahren,
+Sprechfunkverfahren
+____________________________________________________________________
+f Vom Flugprüfer festgelegt —
+einschlägige Übungen der praktischen
+Prüfung für den Erwerb einer Klassen-
+oder Typenberechtigung; darunter,
+soweit zutreffend:
+i. Flugzeugsysteme, einschließlich der
+Bedienung des Autopiloten
+ii. Betrieb der Druckkabine
+iii. Gebrauch der Eisverhütung-/
+Enteisungsanlage
+g Mündliche Prüfung
+____________________________________________________________________
+Toleranzen
+Bei ruhigem Wetter sind folgende Toleranzen einzuhalten:
+Flughöhe
+Normalflug +-100 ft mit simuliertem
+Triebwerksausfall +-150 ft
+Einhalten einer +-5°
+Funkstandlinie
+Steuerkurs
+Normalflug +-10° mit simuliertem
+Triebwerksausfall +-15°
+Geschwindigkeit
+Start und Anflug +-5 kts
+Alle anderen +-10 kts
+Flugzustände
+Wenn starke Turbulenz die Einhaltung dieser Toleranzen nicht gestattet, so kann der Prüfer größere Werte akzeptieren und die Eignung des Kandidaten auf Grund der vorgenommenen Korrekturen beurteilen (Raschheit, Zweckmäßigkeit und Dosierung).
+- 3. Prüfungsprotokoll/Inhalt der Ausbildung und der praktischen
+Prüfung für Linienpiloten (Motorflugzeuge mit mehr als einem erforderlichen Piloten)
+  - 1. Die folgenden Zeichen bedeuten:
+P = Ausgebildet als verantwortlicher Pilot oder Copilot und als
+steuernder Pilot (Pilot Flying/PF) nd nicht steuernder Pilot
+(Pilot Non Flying/PNF oder Pilot Monitoring/PM) für den
+Erwerb einer Typenberechtigung.
+X = Soweit verfügbar, sind für diese Übungen Flugsimulatoren zu
+verwenden. Ein Flugzeug kann verwendet werden, wenn die Übung
+oder das Verfahren dafür geeignet ist.
+  - 2. Für die praktische Ausbildung sind mindestens Übungsgeräte der mit (P) bezeichneten Spalte oder höherwertigere, mit Pfeil gekennzeichnete Geräte zu verwenden.
+Die folgenden Abkürzungen werden verwendet, um das Übungsgerät zu bezeichnen:
+A = Flugzeug
+FS = Flugsimulator
+FTD = Flugübungsgerät
+OTD = Sonstige Übungsgeräte
+  - 1. Die mit Sternchen (*) gekennzeichneten Übungen in Verbindung mit den Buchstaben P oder M sind ausschließlich nach Instrumenten zu fliegen. Wird diese Bedingung während der praktischen Prüfung nicht erfüllt, wird die Typenberechtigung auf Flüge nach Sichtflugregeln beschränkt (VFR only).
+  - 2. Der Buchstabe „M“ in einer Spalte bedeutet, dass diese Übung für die praktische Prüfung verbindlich ist oder eine Auswahl aus mehreren aufgeführten Übungen getroffen werden muss.
+  - 3. Für die praktische Ausbildung und Prüfung ist ein Flugsimulator zu verwenden, wenn dieser Teil einer genehmigten Ausbildung zum Erwerb einer Typenberechtigung ist. Bei der Genehmigung eines solchen Lehrgangs wird Folgendes berücksichtigt:
+(a) die Einstufung des Flugsimulators oder FTD gemäß JAR-STD (b) die Qualifikation des Fluglehrers und Prüfers;
+(c) der Umfang der streckenflugbezogenen Ausbildung während des Lehrgangs;
+(d) die Qualifikation und Erfahrung im Streckenflugeinsatz des
+zu schulenden Piloten; und
+(e) die Streckenflugerfahrung unter Aufsicht, die nach
+Erteilung der neuen Typenberechtigung vorgesehen ist.
+(Anm.: Tabelle nicht darstellbar)
+Toleranzen
+Bei ruhigem Wetter sind folgende Toleranzen einzuhalten:
+Höhe
+- - allgemein +-100 ft
+- - Durchstarten bei Erreichung der Entscheidungshöhe + 50 ft/-0 ft
+- - Mindestsinkflughöhe/MAP/Höhe über NN + 50 ft/-0 ft
+Einhalten einer Funkstandlinie +-5°
+Präzisionsanflug Hälfte des
+Anzeigebereiches, Azimut
+und Gleitweg
+Steuerkurs
+- - alle Triebwerke in Betrieb +-5°
+- - mit simuliertem Triebwerksausfall +-10°
+Geschwindigkeit
+- - alle Triebwerke in Betrieb +-5 kts
+- - mit simuliertem Triebwerksausfall + 10 kts/-5 kts
+Wenn starke Turbulenz die Einhaltung dieser Toleranzen nicht gestattet, so kann der Prüfer größere Werte akzeptieren und die Eignung des Kandidaten auf Grund der vorgenommenen Korrekturen beurteilen (Raschheit, Zweckmäßigkeit und Dosierung).
+4. Prüfungsprotokoll/Inhalt der praktischen Prüfung für den Erwerb
+einer Instrumentenflugberechtigung für Motorflugzeuge
+____________________________________________________________________
+Abschnitt 1 Prüfung Wh. der
+Abflug Übung
+____________________________________________________________________
+Gebrauch der Checkliste, Verhalten als Pilot
+Eisverhütungs-/Enteisungsverfahren etc.)
+gelten für alle Abschnitte:
+____________________________________________________________________
+a Benutzung des Flughandbuchs (oder
+entsprechender Unterlagen), insbesondere
+Berechnung von Flugleistung, Masse und
+Schwerpunktlage
+____________________________________________________________________
+b Benutzung von Unterlagen der
+Flugverkehrsdienste und des Wetterdienstes
+____________________________________________________________________
+c Vorbereitung des ATC-Flugplans sowie des
+IFR-Flugdurchführungsplanes
+____________________________________________________________________
+d Vorflugkontrolle
+____________________________________________________________________
+e Wettermindestbedingungen
+____________________________________________________________________
+f Rollen
+____________________________________________________________________
+g Besprechung vor dem Start (TO/Briefing),
+Start
+____________________________________________________________________
+h Übergang zum Instrumentenflug
+____________________________________________________________________
+i Instrumentenabflugverfahren,
+Höhenmessereinstellung
+____________________________________________________________________
+j Verbindung zur Flugverkehrskontrollstelle —
+Einhaltung der Flugverkehrsverfahren,
+Sprechfunkverfahren
+____________________________________________________________________
+Abschnitt 2 Prüfung Wh. der
+Allgemeine Flugübungen Übung
+____________________________________________________________________
+a Fliegen des Flugzeuges ausschließlich nach
+Instrumenten, einschließlich:
+Horizontalflug bei verschiedenen
+Geschwindigkeiten, Trimmung
+____________________________________________________________________
+b Steig- und Sinkflugkurven unter Einhaltung
+einer Standardkurve (Rate one turn)
+____________________________________________________________________
+c Beenden von ungewöhnlichen Fluglagen,
+einschließlich Kurven mit gleichbleibender
+45°Querneigung und steilen Sinkflugkurven
+____________________________________________________________________
+d* Beenden des überzogenen Flugzustands im
+Horizontalflug, in Steig-/Sinkflugkurven
+und in Landekonfiguration
+____________________________________________________________________
+e Ausfall von Fluglageinstrumenten,
+stabilisierter Steig- oder Sinkflug im
+Kurvenflug (Rate one turn) auf bestimmte
+Steuerkurse, Beenden von ungewöhnlichen
+Fluglagen
+____________________________________________________________________
+Abschnitt 3 Prüfung Wh. der
+IFR-Streckenflugverfahren Übung
+____________________________________________________________________
+a Einhalten eines Kurses über Grund,
+einschließlich Anschneiden von
+Funkstandlinien, zum Beispiel NDB, VOR,
+RNAV
+____________________________________________________________________
+b Benutzung von Funknavigationshilfen
+____________________________________________________________________
+c Horizontalflug, Einhalten von Steuerkurs,
+Flughöhe und Fluggeschwindigkeit, Setzen
+der Triebwerksleistung, Trimmtechnik
+____________________________________________________________________
+d Höhenmessereinstellungen
+____________________________________________________________________
+e Berechnung und Korrektur der
+voraussichtlichen Ankunftszeiten
+(Warteverfahren — soweit erforderlich)
+____________________________________________________________________
+f Überwachung des Flugfortgangs,
+Flugdurchführungsplan, Kraftstoffverbrauch,
+Systemmanagement
+____________________________________________________________________
+g Eisverhütungs- und Enteisungsverfahren,
+wenn nötig simuliert
+____________________________________________________________________
+h Verbindung zur Flugverkehrskontrollstelle
+und Einhaltung von Flugverkehrsverfahren,
+Sprechfunkverfahren
+____________________________________________________________________
+Abschnitt 4 Prüfung Wh. der
+Präzisionsanflug Übung
+____________________________________________________________________
+a Einstellen, Überprüfen und Identifizieren
+von Navigationshilfen
+____________________________________________________________________
+b Anflugverfahren, Höhenmesserüberprüfung
+____________________________________________________________________
+c Besprechung des Anflugs und der Landung,
+Sinkflug-, Anflug- und Landekontrollen
+(APP/Briefing)
+____________________________________________________________________
+d*+ Warteverfahren
+____________________________________________________________________
+e Einhaltung des veröffentlichten
+Anflugverfahrens
+____________________________________________________________________
+f Zeitnahme für den Anflug
+____________________________________________________________________
+g Einhalten von Flughöhe, Fluggeschwindigkeit
+und Steuerkurs (stabilisierter Anflug)
+____________________________________________________________________
+h*+ Durchstartverfahren
+____________________________________________________________________
+i*+ Fehlanflugverfahren/Landung
+____________________________________________________________________
+j Verbindung zur Flugverkehrskontrollstelle
+und Einhaltung der Anweisungen,
+Sprechfunkverkehr
+____________________________________________________________________
+Abschnitt 5 Prüfung Wh. der
+Nichtpräzisionsanflug Übung
+____________________________________________________________________
+a Einstellen, Überprüfen und Identifizieren
+von Navigationshilfen
+____________________________________________________________________
+b Anflugverfahren, Höhenmessereinstellungen
+____________________________________________________________________
+c Besprechung des Anflugs und der Landung,
+Sinkflug-, Anflug- und Landekontrollen
+(APP/Briefing)
+____________________________________________________________________
+d* Warteverfahren
+____________________________________________________________________
+e Einhaltung des veröffentlichten
+Anflugverfahrens
+____________________________________________________________________
+f Zeitnahme für den Anflug
+____________________________________________________________________
+g Einhalten von Flughöhe, Fluggeschwindigkeit
+und Steuerkurs (stabilisierter Anflug)
+____________________________________________________________________
+h*+ Durchstartverfahren
+____________________________________________________________________
+i*+ Fehlanflugverfahren */Landung
+____________________________________________________________________
+j Verbindung zur Flugverkehrskontrollstelle —
+Einhaltung von Flugverkehrsverfahren,
+Sprechfunkverkehr
+____________________________________________________________________
+Abschnitt 6 (soweit zutreffend) Prüfung Wh. der
+Simulierter Triebwerksausfall Übung
+____________________________________________________________________
+a Simulierter Triebwerksausfall nach dem
+Start oder während des Durchstartens
+____________________________________________________________________
+b Anflug und Durchstartverfahren mit
+simuliertem Triebwerksausfall
+____________________________________________________________________
+c Anflug und Landung mit simuliertem
+Triebwerksausfall, Fehlanflugverfahren
+____________________________________________________________________
+d Verbindung zur Flugverkehrskontrollstelle —
+Einhaltung von Flugverkehrsverfahren,
+Sprechfunkverkehr
+____________________________________________________________________
+* kann in einem Flugsimulator oder FNPT II durchgeführt werden + kann wahlweise in Abschnitt 4 oder Abschnitt 5 durchgeführt werden
+Toleranzen
+Bei ruhigem Wetter sind folgende Toleranzen einzuhalten:
+Höhe
+- - allgemein +-100 ft
+- - Durchstarten bei Erreichung der Entscheidungshöhe + 50 ft/-0 ft
+- - Mindestsinkflughöhe/MAP/Höhe über NN + 50 ft/-0 ft
+Einhalten einer Funkstandlinie +-5°
+Präzisionsanflug Hälfte des
+Anzeigebereiches, Azimut
+und Gleitweg
+Steuerkurs
+- - alle Triebwerke in Betrieb +-5°
+- - mit simuliertem Triebwerksausfall +-10°
+Geschwindigkeit
+- - alle Triebwerke in Betrieb +-5 Knoten
+- - mit simuliertem Triebwerksausfall + 10 Knoten/-5 Knoten
+Wenn starke Turbulenz die Einhaltung dieser Toleranzen nicht gestattet, so kann der Prüfer größere Werte akzeptieren und die Eignung des Kandidaten auf Grund der vorgenommenen Korrekturen beurteilen (Raschheit, Zweckmäßigkeit und Dosierung).
+5. Prüfungsprotokoll/Inhalt der praktischen Prüfung für den Erwerb
+einer Instrumentenflugberechtigung für Hubschrauber
+____________________________________________________________________
+Abschnitt 1 Prüfung Wh. der
+Abflug Übung
+____________________________________________________________________
+a Benutzung des Flughandbuchs (oder
+entsprechender Unterlagen), insbesondere
+Berechnung von Flugleistung, Masse und
+Schwerpunktlage
+____________________________________________________________________
+b Benutzung von Unterlagen der
+Flugverkehrsdienste und des Wetterdienstes
+____________________________________________________________________
+c Vorbereitung des ATC-Flugplans sowie des
+IFR-Flugdurchführungsplanes
+____________________________________________________________________
+d Vorflugkontrolle
+____________________________________________________________________
+e Wettermindestbedingungen
+____________________________________________________________________
+f Rollen/Schwebeflug auf festgelegten
+Strecken unter Einhaltung der Anweisungen
+der Flugverkehrskontrollstelle oder des
+Lehrberechtigten
+____________________________________________________________________
+g Besprechung vor dem Start (TO/Briefing),
+Verfahren und Kontrollen
+____________________________________________________________________
+h Übergang zum Instrumentenflug
+____________________________________________________________________
+i Instrumentenabflugverfahren
+____________________________________________________________________
+Abschnitt 2 Prüfung Wh. der
+Allgemeine Flugübungen Übung
+____________________________________________________________________
+a Führen des Hubschraubers ausschließlich
+nach Instrumenten, einschließlich:
+____________________________________________________________________
+b Steig- und Sinkflugkurven unter Einhaltung
+einer Standardkurve (rate one turn)
+____________________________________________________________________
+c Aufrichten aus ungewöhnlichen Fluglagen,
+einschließlich Kurven unter Einhaltung
+30 Grad Querneigung und steilen
+Sinkflugkurven
+____________________________________________________________________
+Abschnitt 3 Prüfung Wh. der
+IFR-Streckenflugverfahren Übung
+____________________________________________________________________
+a Einhalten eines Kurses über Grund,
+einschließlich Anschneiden von
+Funkstandlinien, zum Beispiel NDB, VOR,
+RNAV
+____________________________________________________________________
+b Benutzung von Funknavigationshilfen
+____________________________________________________________________
+c Horizontalflug, Kontrolle des Steuerkurses,
+Flughöhe und Fluggeschwindigkeit, Setzen
+der Triebwerksleistung
+____________________________________________________________________
+d Höhenmessereinstellungen
+____________________________________________________________________
+e Berechnung und Korrektur der
+voraussichtlichen Ankunftszeiten
+____________________________________________________________________
+f Überwachung des Flugfortgangs,
+Flugdurchführungsplan, Kraftstoffverbrauch,
+Systemmanagement
+____________________________________________________________________
+g Eisverhütungs- und Enteisungsverfahren,
+wenn nötig simuliert und soweit anwendbar
+____________________________________________________________________
+h Verbindung zur Flugverkehrskontrollstelle
+und Einhaltung von Flugverkehrsverfahren,
+Sprechfunkverfahren
+____________________________________________________________________
+Abschnitt 4 Prüfung Wh. der
+Präzisionsanflug Übung
+____________________________________________________________________
+a Einstellen, Überprüfen und Identifizieren
+von Navigationshilfen
+____________________________________________________________________
+b Anflugverfahren, Höhenmesserüberprüfung
+____________________________________________________________________
+c Besprechung des Anflugs und der Landung,
+Sinkflug-, Anflug- und Landekontrollen
+____________________________________________________________________
+d* Warteverfahren
+____________________________________________________________________
+e Einhaltung des veröffentlichten
+Anflugverfahrens
+____________________________________________________________________
+f Zeitnahme für den Anflug
+____________________________________________________________________
+g Einhalten von Flughöhe, Fluggeschwindigkeit
+und Steuerkurs (stabilisierter Anflug)
+____________________________________________________________________
+h* Durchstartverfahren
+____________________________________________________________________
+i* Fehlanflugverfahren/Landung
+____________________________________________________________________
+j Verbindung zur Flugverkehrskontrollstelle
+und Einhaltung der Anweisungen,
+Sprechfunkverkehr
+____________________________________________________________________
+Abschnitt 5 Prüfung Wh. der
+Nichtpräzisionsanflug Übung
+____________________________________________________________________
+a Einstellen, Überprüfen und Identifizieren
+von Navigationshilfen
+____________________________________________________________________
+b Anflugverfahren, Höhenmesserüberprüfungen
+____________________________________________________________________
+c Besprechung des Anflugs und der Landung,
+Sinkflug-, Anflug- und Landekontrollen
+____________________________________________________________________
+d* Warteverfahren
+____________________________________________________________________
+e Einhaltung des veröffentlichten
+Anflugverfahrens
+____________________________________________________________________
+f Zeitnahme für den Anflug
+____________________________________________________________________
+g Höhe, Geschwindigkeit, Kontrolle des
+Steuerkurses (stabilisierter Anflug)
+____________________________________________________________________
+h* Durchstartverfahren
+____________________________________________________________________
+i* Fehlanflugverfahren/Landung
+____________________________________________________________________
+j Verbindung zur Flugverkehrskontrollstelle —
+Einhaltung der Anweisungen,
+Sprechfunkverkehr
+____________________________________________________________________
+Abschnitt 6 Prüfung Wh. der
+Außergewöhnliche Verfahren und Notverfahren Übung
+____________________________________________________________________
+Dieser Abschnitt kann mit Abschnitt 1 bis 5
+verbunden werden. Bei der Prüfung sind die
+Kontrolle über den Hubschrauber, die
+Identifizierung des ausgefallenen Triebwerkes,
+Sofortmaßnahmen (Handgriffe), anschließende
+Maßnahmen und Kontrollen und die
+Fluggenauigkeit in den nachfolgenden
+Situationen zu berücksichtigen:
+____________________________________________________________________
+a Simulierter Triebwerksausfall während Start
+und Anflug** (in sicherer Höhe, sofern
+nicht in einem FNTP II oder Flugsimulator
+durchgeführt)
+____________________________________________________________________
+b Ausfall von Stabilisierungsanlagen SAS oder
+Autopilot/Hydraulikanlage (soweit
+zutreffend)
+____________________________________________________________________
+c Ausfall von Fluglageinstrumenten
+____________________________________________________________________
+d Autorotationssinkflug und Abfangen mit
+Motorhilfe in einer vorgegebenen Höhe
+____________________________________________________________________
+e Manueller Präzisionsanflug ohne
+Flugkommandoanlage***
+Manueller Präzisionsanflug mit
+Flugkommandoanlage***
+____________________________________________________________________
+* kann wahlweise in Abschnitt 4 oder Abschnitt 5 durchgeführt werden ** nur mehrmotorige Hubschrauber
+*** nur eine dieser Übungen ist durchzuführen
+Toleranzen
+Bei ruhigem Wetter sind folgende Toleranzen einzuhalten:
+Höhe
+- - allgemein +-100 ft
+- - Durchstarten bei Erreichung der Entscheidungshöhe + 50 ft/-0 ft
+- - Mindestsinkflughöhe/MAP/Höhe über NN + 50 ft/-0 ft
+Einhalten einer Funkstandlinie +-5°
+Präzisionsanflug Hälfte des
+Anzeigebereiches, Azimut
+und Gleitweg
+Steuerkurs
+- - alle Triebwerke in Betrieb +-5°
+- - mit simuliertem Triebwerksausfall +-10°
+Geschwindigkeit
+- - alle Triebwerke in Betrieb +-5 Knoten
+- - mit simuliertem Triebwerksausfall + 10 Knoten/-5 Knoten
