@@ -1,0 +1,18 @@
+---
+title: "VfGH-Aufhebung V des Straßenverlaufes der A 2 Süd Autobahn"
+short: "VfGH-Aufhebung V des Straßenverlaufes der A 2 Süd Autobahn"
+type: "kundmachungen"
+first_published: "BGBl. Nr. 117/1992"
+source_id: "10001159"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# VfGH-Aufhebung V des Straßenverlaufes der A 2 Süd Autobahn
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR12013760","since":"1992-02-29"} -->
+
+Der Verfassungsgerichtshof hat mit Erkenntnis vom 13. Dezember 1991, V 159/90-12, dem Bundesminister für wirtschaftliche Angelegenheiten zugestellt am 16. Jänner 1992, ausgesprochen, daß die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten vom 22. August 1988, BGBl. Nr. 492, betreffend die Bestimmung des Straßenverlaufes der A 2 Süd Autobahn im Bereich der Gemeinden Arnoldstein und Hohenthurn gesetzwidrig war.
