@@ -116,16 +116,16 @@ anzuwenden. § 113c des Gehaltsgesetzes 1956 in der ab 1. Jänner 2003 geltenden
 § 11. Die Bestimmungen dieses Abschnitts gelten für Vertragsbedienstete, die auf Grund einer bundesgesetzlichen Regelung einer ausgegliederten Einrichtung zur dauernden Dienstleistung zugewiesen sind.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40024781","since":"2002-01-01","amended_by":"BGBl. I Nr. 155/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40033187","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
-Karenzurlaub vor einverständlicher Auflösung des Dienstverhältnisses
+**Karenzurlaub vor einverständlicher Auflösung des Dienstverhältnisses**
 § 12. (1) Ein einer ausgegliederten Einrichtung zur dauernden Dienstleistung zugewiesener Vertragsbediensteter kann frühestens mit dem Tag, der fünf Jahre vor dem frühestmöglichen Zeitpunkt liegt, zu dem er die gesetzlichen Voraussetzungen des Anspruchs auf eine vorzeitige Alterspension wegen langer Versicherungsdauer nach § 253b des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189, erfüllt, von Amts wegen unter Entfall der Bezüge beurlaubt (karenziert) werden, wenn keine wichtigen dienstlichen Gründe entgegenstehen und der Vertragsbedienstete vor Antritt des Karenzurlaubes
 - 1. der angebotenen Karenzierung und
 - 2. der einverständlichen Auflösung des Dienstverhältnisses zu demjenigen vor dem Stichtag (§ 253b Abs. 1 Z 1 lit. a ASVG), zu dem er die gesetzlichen Voraussetzungen des Anspruchs auf eine vorzeitige Alterspension wegen langer Versicherungsdauer nach § 253b ASVG erfüllt, liegenden Monatsletzten,
 schriftlich zustimmt. Der Zustimmung nach Z 1 beigefügte Bedingungen machen die Zustimmung rechtsunwirksam.
 (1a) Eine in Aussicht genommene Karenzierung nach Abs. 1 ist dem Vertragsbediensteten möglichst drei Monate vor dem beabsichtigten Zeitpunkt der Karenzierung mitzuteilen. Die Mitteilung hat den Hinweis zu enthalten, dass das Vorruhestandsgeld im Fall der schriftlichen Zustimmung zur Karenzierung innerhalb von 14 Tagen ab Zustellung der Mitteilung 80%, ansonsten 75% des Monatsbezugs beträgt.
 (2) Auf Karenzurlaube nach Abs. 1 sind die §§ 29b bis 29d des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, nicht anzuwenden. Sie sind für zeitabhängige Rechte zu berücksichtigen.
-(3) Der Vertragsbedienstete kann die Zustimmung zur einverständlichen Auflösung des Dienstverhältnisses nach Abs. 1 Z 2 nicht widerrufen. Das Dienstverhältnis gilt mit Ablauf des vor dem Stichtag liegenden Tages als einverständlich aufgelöst. Hinsichtlich der Abfertigung gilt die einverständliche Auflösung als Kündigung durch den Dienstnehmer im Sinne des § 35 Abs. 3b Z 1 lit. b des Vertragsbedienstetengesetzes 1948.
+(3) Der Vertragsbedienstete kann die Zustimmung zur einverständlichen Auflösung des Dienstverhältnisses nach Abs. 1 Z 2 nicht widerrufen. Das Dienstverhältnis gilt mit Ablauf des vor dem Stichtag liegenden Tages als einverständlich aufgelöst. Hinsichtlich der Abfertigung gilt die einverständliche Auflösung als Kündigung durch den Dienstnehmer im Sinne des § 84 Abs. 3b Z 1 lit. b des VBG.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40024782","since":"2002-01-01","amended_by":"BGBl. I Nr. 155/2001"} -->
@@ -205,9 +205,9 @@ anzuwenden. § 113c des Gehaltsgesetzes 1956 in der ab 1. Jänner 2003 geltenden
 § 19. Die Bestimmungen dieses Abschnitts gelten für Vertragsbedienstete, deren Arbeitsplätze infolge einer mit einer Ausgliederung zusammenhängenden Organisationsänderung auf Dauer aufgelassen werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40024786","since":"2002-01-01","amended_by":"BGBl. I Nr. 155/2001"} -->
+<!-- {"label":"§ 20","id":"NOR40033189","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
-Karenzurlaub vor einverständlicher Auflösung des Dienstverhältnisses
+**Karenzurlaub vor einverständlicher Auflösung des Dienstverhältnisses**
 § 20. (1) Ein Vertagsbediensteter kann frühestens mit dem Tag, der fünf Jahre vor dem frühestmöglichen Zeitpunkt liegt, zu dem er die gesetzlichen Voraussetzungen des Anspruchs auf eine vorzeitige Alterspension wegen langer Versicherungsdauer nach § 253b ASVG erfüllt, von Amts wegen unter Entfall der Bezüge beurlaubt (karenziert) werden, wenn
 - 1. sein Arbeitsplatz auf Grund der gänzlichen oder überwiegenden Übertragung dessen Aufgaben an eine ausgegliederte Einrichtung auf Dauer aufgelassen wird und ihm kein seiner bisherigen Verwendung entsprechender, mindestens gleichwertiger Arbeitsplatz in seinem Ressort zugewiesen werden kann,
 - 2. er vor Antritt des Karenzurlaubes der angebotenen Karenzierung schriftlich zustimmt und
@@ -215,7 +215,7 @@ Karenzurlaub vor einverständlicher Auflösung des Dienstverhältnisses
 Der Zustimmung nach Z 2 beigefügte Bedingungen machen die Zustimmung rechtsunwirksam.
 (1a) Eine in Aussicht genommene Karenzierung nach Abs. 1 ist dem Vertragsbediensteten möglichst drei Monate vor dem beabsichtigen Zeitpunkt der Karenzierung mitzuteilen. Die Mitteilung hat den Hinweis zu enthalten, dass das Vorruhestandsgeld im Fall der schriftlichen Zustimmung zur Karenzierung innerhalb von 14 Tagen ab Zustellung der Mitteilung 80%, ansonsten 75% des Monatsbezugs beträgt.
 (2) Auf Karenzurlaube nach Abs. 1 sind die §§ 29b bis 29d des Vertragsbedienstetengesetzes 1948 nicht anzuwenden. Sie sind für zeitabhängige Rechte zu berücksichtigen.
-(3) Der Vertragsbedienstete kann die Zustimmung zur einverständlichen Auflösung des Dienstverhältnisses nach Abs. 1 Z 3 nicht widerrufen. Das Dienstverhältnis gilt mit Ablauf des vor dem Stichtag liegenden Tages als einverständlich aufgelöst. Hinsichtlich der Abfertigung gilt die einverständliche Auflösung als Kündigung durch den Dienstnehmer im Sinne des § 35 Abs. 3b Z 1 lit. b des Vertragsbedienstetengesetzes 1948.
+(3) Der Vertragsbedienstete kann die Zustimmung zur einverständlichen Auflösung des Dienstverhältnisses nach Abs. 1 Z 3 nicht widerrufen. Das Dienstverhältnis gilt mit Ablauf des vor dem Stichtag liegenden Tages als einverständlich aufgelöst. Hinsichtlich der Abfertigung gilt die einverständliche Auflösung als Kündigung durch den Dienstnehmer im Sinne des § 84 Abs. 3b Z 1 lit. b des VBG.
 (4) Auf die Planstelle eines nach Abs. 1 karenzierten Vertragsbediensteten darf keine Aufnahme mehr erfolgen. Die Planstelle erlischt mit der Auflösung des Dienstverhältnisses des karenzierten Vertragsbediensteten.
 
 ## § 21
@@ -266,7 +266,7 @@ ab Zustellung der Mitteilung nach § 22a Abs. 2 zustimmt. § 3 Abs. 3 und § 7 d
 (2) Die §§ 17 Abs. 2 bis 4 und 17a sind anzuwenden.
 
 ## § 22c
-<!-- {"label":"§ 22c","id":"NOR40024790","since":"2001-12-29","amended_by":"BGBl. I Nr. 155/2001"} -->
+<!-- {"label":"§ 22c","id":"NOR40033191","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 **2. Unterabschnitt**
 **Vorruhestand für Vertragsbedienstete, deren Arbeitsplätze**
@@ -279,7 +279,7 @@ ab Zustellung der Mitteilung nach § 22a Abs. 2 zustimmt. § 3 Abs. 3 und § 7 d
 Der Zustimmung nach Z 2 oder 3 beigefügte Bedingungen machen die Zustimmung rechtsunwirksam.
 (2) Eine in Aussicht genommene Karenzierung nach Abs. 1 ist dem Vertragsbediensteten möglichst drei Monate vor dem beabsichtigten Zeitpunkt der Karenzierung mitzuteilen. Die Mitteilung hat den Hinweis zu enthalten, dass das Vorruhestandsgeld im Fall der schriftlichen Zustimmung zur Karenzierung innerhalb von 14 Tagen ab Zustellung der Mitteilung 80%, ansonsten 75% des Monatsbezugs beträgt.
 (3) Auf Karenzurlaube nach Abs. 1 sind die §§ 29b bis 29d des Vertragsbedienstetengesetzes 1948 nicht anzuwenden. Diese Karenzurlaube sind für zeitabhängige Rechte zu berücksichtigen.
-(4) Der Vertragsbedienstete kann die Zustimmung zur einverständlichen Auflösung des Dienstverhältnisses nach Abs. 1 Z 3 nicht widerrufen. Das Dienstverhältnis gilt mit Ablauf des vor dem Stichtag liegenden Monatsletzten als einverständlich aufgelöst. Hinsichtlich der Abfertigung gilt die einverständliche Auflösung als Kündigung durch den Dienstnehmer im Sinne des § 35 Abs. 3b Z 1 lit. b des Vertragsbedienstetengesetzes 1948.
+(4) Der Vertragsbedienstete kann die Zustimmung zur einverständlichen Auflösung des Dienstverhältnisses nach Abs. 1 Z 3 nicht widerrufen. Das Dienstverhältnis gilt mit Ablauf des vor dem Stichtag liegenden Monatsletzten als einverständlich aufgelöst. Hinsichtlich der Abfertigung gilt die einverständliche Auflösung als Kündigung durch den Dienstnehmer im Sinne des § 84 Abs. 3b Z 1 lit. b des VBG.
 (5) Auf die Planstelle eines nach Abs. 1 karenzierten Vertragsbediensteten darf keine Aufnahme mehr erfolgen. Die Planstelle erlischt mit der Auflösung des Dienstverhältnisses des karenzierten Vertragsbediensteten.
 
 ## § 22d
