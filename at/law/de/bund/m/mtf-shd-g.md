@@ -147,11 +147,98 @@ Berufsbezeichnungen.
 
 § 40. Hinsichtlich der Aufnahme in Schulen für den medizinischtechnischen Fachdienst und der Voraussetzungen hiefür gelten die Bestimmungen der §§ 8 und 9 Abs. 1 lit. a bis d sowie Abs. 2 bis 7 sinngemäß; ferner ist ein Lebensalter nicht unter 17 Jahre und die erfolgreiche Absolvierung der allgemeinen Schulpflicht nachzuweisen.
 
+## § 43a
+<!-- {"label":"§ 43a","id":"NOR12130864","since":"1990-07-27"} -->
+
+IV. TEIL.
+Sanitätshilfsdienste.
+1. Hauptstück.
+Pflegehelfer
+§ 43a. Der Beruf des Pflegehelfers umfaßt die Betreuung pflegebedürftiger Menschen zur Unterstützung und unter Führung von diplomierten Krankenpflegepersonen sowie zur Unterstützung der von Ärzten und diplomierten medizinisch-technischen Personal durchgeführten Behandlungen.
+
+## § 43b
+<!-- {"label":"§ 43b","id":"NOR12130865","since":"1990-07-27"} -->
+
+§ 43b. Die Ausbildung von Pflegehelfern hat in Lehrgängen zu erfolgen, die in Verbindung mit
+- 1. allgemeinen Krankenanstalten
+- 2. Krankenanstalten für chronisch Kranke oder Pflegeheimen und
+- 3. Institutionen, die Hauskrankenpflege anbieten, einzurichten sind.
+
+## § 43c
+<!-- {"label":"§ 43c","id":"NOR12130866","since":"1990-07-27"} -->
+
+§ 43c. (1) Als Pflegehelfer dürfen nur Personen ausgebildet werden, die den Voraussetzungen des § 9 Abs. 1 lit. a, c und d unter Bedachtnahme auf § 9 Abs. 3, 5 und 7 entsprechen. Das Lebensalter darf nicht unter 17 Jahre betragen.
+(2) Über die Aufnahme von Bewerbern in die Lehrgänge hat der Rechtsträger zu entscheiden, der die Lehrgänge veranstaltet. Übersteigt die Zahl der Bewerber die Zahl der verfügbaren Plätze, so sind jene Bewerber zuzulassen, die für die Berufsausübung als Pflegehelfer besonders geeignet sind.
+
+## § 43d
+<!-- {"label":"§ 43d","id":"NOR12130867","since":"1990-07-27"} -->
+
+§ 43d. (1) Die Lehrgänge gemäß § 43b haben eine theoretische und praktische Ausbildung in der Dauer von insgesamt 1 600 Stunden zu umfassen, wobei jeweils die Hälfte auf die theoretische und praktische Ausbildung zu entfallen hat.
+(2) Die theoretische und praktische Ausbildung hat unter Bedachtnahme auf § 10 Abs. 1 jene Kenntnisse, Fähigkeiten und Erfahrungen zu vermitteln, die für die Erfüllung der dem Pflegehelfer bei der Betreuung pflegebedürftiger Menschen zukommenden Aufgaben erforderlich sind, wobei insbesondere auch auf die geriatrischen, gerontologischen und gerontopsychiatrischen Belange Bedacht zu nehmen ist.
+(3) Die praktische Ausbildung hat sowohl
+- 1. im stationären Akutbereich in Krankenanstalten,
+- 2. im stationären Langzeitbereich in Krankenanstalten oder in Pflegeheimen sowie
+- 3. im Rahmen von Institutionen, die Hauskrankenpflege anbieten,
+zu erfolgen.
+
+## § 43g
+<!-- {"label":"§ 43g","id":"NOR12130870","since":"1990-07-27"} -->
+
+§ 43g. (1) Zur Beurteilung des Ausbildungserfolges sind Prüfungen von den Lehrkräften der betreffenden Unterrichtsfächer abzuhalten.
+(2) Am Ende des Lehrganges ist eine kommissionelle Prüfung abzunehmen. § 14 Abs. 3 bis 5 gilt sinngemäß.
+
+## § 43h
+<!-- {"label":"§ 43h","id":"NOR12130871","since":"1990-07-27"} -->
+
+§ 43h. (1) Zur kommissionellen Prüfung gemäß § 43g Abs. 2 können auch zugelassen werden:
+- 1. Personen, die ein Studium der Medizin abgeschlossen haben,
+- 2. Personen, die ein Zeugnis über eine erfolgreich abgeschlossene Ausbildung als Stationsgehilfe erworben haben,
+- 3. Personen, die eine öffentliche oder mit Öffentlichkeitsrecht ausgestattete Schule mit Erfolg besucht haben, die wesentliche Lehrinhalte der Ausbildung zum Pflegehelfer vermittelt hat, sofern die in Z 1 bis 3 genannten Personen eine ergänzende theoretische und/oder praktische Ausbildung absolviert haben.
+(2) Der Bundeskanzler hat durch Verordnung festzulegen:
+- 1. welche Schulen im Sinne des Abs. 1 Z 3 anerkannt werden,
+- 2. Art und Dauer der von den im Abs. 1 genannten Personen jeweils zu absolvierenden Ergänzungsausbildung, wobei auch auf die Dauer der Berufserfahrung Bedacht zu nehmen ist.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12130909","since":"1990-07-27","amended_by":"BGBl. Nr. 449/1990"} -->
+
+2. HAUPTSTÜCK
+Sonstige Sanitätshilfsdienste.
+§ 44. In das Gebiet der Sanitätshilfsdienste fallen ferner:
+- a) Tätigkeiten, die der Leistung Erster Hilfe dienen;
+- b) einfache Hilfsdienste in Krankenabteilungen der Krankenanstalten, in Ambulatorien sowie in Pflegeanstalten;
+- c) einfache Hilfsdienste und Handreichungen bei der Durchführung ärztlicher Eingriffe;
+- d) einfache Hilfsdienste in medizinischen Laboratorien;
+- e) Hilfsdienste bei der Durchführung von Leichenöffnungen;
+- f) einfache Hilfsdienste bei ärztlichen Verrichtungen im Rahmen ärztlicher Ordinationen, jedoch mit Ausnahme der Ordinationen von Fachärzten für Zahnheilkunde sowie von Dentisten;
+- g) einfache Hilfsdienste bei der Anwendung der Hydro- und Balneotherapie;
+- h) Tätigkeiten, welche sich auf die Anwendung der Thermo-, Hydro- und Balneotherapie sowie der Heilmassage im beschränkten Umfange erstrecken;
+- i) einfache Hilfsdienste bei der Behandlung von Menschen durch den Gebrauch von Handfertigkeiten und handwerklichen Tätigkeiten zu Zwecken der Heilung und Rehabilitation;
+- k) die Vornahme von Entseuchungen, sofern diese Tätigkeiten von Organen der Gebietskörperschaften als sanitätspolizeiliche Maßnahmen im Sinne der §§ 8 und 43 des Epidemiegesetzes 1950, BGBl. Nr. 186, oder des § 33 Abs. 1 des Tuberkulosegesetzes, BGBl. Nr. 127/1968, durchgeführt werden.
+
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12130875","since":"1961-09-01"} -->
 
 § 46. (1) Die Kosten der Kurse sind von der veranstaltenden Stelle zu tragen.
 (2) Den in Ausbildung stehenden Personen, die eine der im § 44 angeführten Tätigkeiten bereits berufsmäßig ausüben (§ 52 Abs. 2) ist von ihrem Dienstgeber die zum Besuch des einschlägigen Kurses erforderliche Zeit zu gewähren. Für die Zeit des Kursbesuches ist der Lohn weiterzuzahlen.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12130876","since":"1990-07-27","amended_by":"BGBl. Nr. 449/1990"} -->
+
+§ 47 (1) Die Ausbildung in den im § 44 angeführten Hilfsdiensten hat mit Ausnahme des im § 44 lit. g genannten Hilfsdienstes mindestens 130 und höchstens 210 Unterrichtsstunden zu umfassen. Die Ausbildung in dem im § 44 lit. g angeführten Hilfsdienst hat mindestens 70 Stunden zu umfassen.
+(2) Die Ausbildung in den im § 44 lit. a, b, c, e und f genannten Sanitätshilfsdiensten umfaßt einen theoretischen und praktischen Unterricht, insbesondere in den im § 10 Abs. 1 angeführten Fächern, deren Beherrschung für die jeweils auszuübende Tätigkeit von besonderer Bedeutung ist.
+(3) Die Ausbildung in dem im § 44 lit. d angeführten Sanitätshilfsdienst umfaßt die im § 31 Abs. 1 lit. d, f bis h sowie n und o genannten Unterrichtsgegenstände in ihren Grundzügen.
+(4) Die Ausbildung in dem im § 44 lit g. angeführten Sanitätshilfsdienst umfaßt als Unterrichtsgegenstände die im § 30 lit. g, h, l und m angeführten Fächer in ihren Grundzügen.
+(5) Die Ausbildung in dem im § 44 lit. h angeführten Sanitätshilfsdienst umfaßt als Unterrichtsgegenstände insbesondere die Thermo-, Hydro- und Balneotherapie, die Heilmassage sowie die im § 33 lit. b, c, h, l und m angeführten Fächer in ihren Grundzügen. Blinde werden bei gleicher Dauer der Ausbildung nur in der Heilmassage sowie in den im § 30 lit. b, c, h, l und m angeführten Fächern in ihren Grundzügen ausgebildet.
+(6) Die Ausbildung in dem im § 44 lit. l angeführten Sanitätshilfsdienst umfaßt insbesondere eine Einführung in die Grundlagen der Anatomie, die Leistung Erster Hilfe, eine Einführung in die Grundzüge der Arbeitsphysiologie und der Rehabilitation, die praktische Anwendung der Methoden der Arbeitstherapie und die Grundzüge des Sanitäts-, Arbeits- und Sozialversicherungsrechtes.
+(7) Die Ausbildung in dem im § 44 lit. k angeführten Sanitätshilfsdienst umfaßt insbesondere eine eingehende Unterweisung über die Beurteilung, Anwendung und Wirkung der bei Entseuchungen (Desinfektionen) erforderlichen Gifte und sonstigen Stoffe, die Handhabung der bei solchen Tätigkeiten anzuwendenden Geräte sowie die für die Ausübung dieser Tätigkeit geltenden Sicherheitsvorschriften.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12130877","since":"1990-07-27"} -->
+
+§ 48. (1) Zur Beurteilung des Erfolges einer kursmäßigen Ausbildung in den im § 44 angeführten Sanitätshilfsdiensten sind nach Beendigung der Kurse Kursabschlußprüfungen abzuhalten.
+(2) Eine Kursabschlußprüfung hat in jenen Unterrichtsfächern zu entfallen, in denen ein Kursteilnehmer in einer nach diesem Bundesgesetz geregelten Ausbildung eine gleichartige Prüfung bereits mit Erfolg abgelegt hat.
+(3) Die Kursabschlußprüfungen sind von einer Prüfungskommission abzunehmen. Die Prüfungskommission besteht aus dem leitenden Sanitätsbeamten des Landes oder dessen Stellvertreter als Vorsitzenden, dem Kursleiter, dem Vortragenden sowie einem Vertreter der gesetzlichen Interessenvertretung der Dienstnehmer als Mitglieder. Sie ist auf Vorschlag des Rechtsträgers der Anstalt, an der die Kurse abgehalten werden, vom Landeshauptmann zu bestellen. Im übrigen finden auf die Zugehörigkeit zur Kommission die Bestimmungen des § 14 Abs. 4 sinngemäß Anwendung.
+(4) Die Zulassung zu einer Kursabschlußprüfung in dem im § 44 lit. b angeführten Sanitätshilfsdienst darf nur erfolgen, wenn der Prüfungswerber eine mindestens sechsmonatige Tätigkeit in diesem Sanitätshilfsdienst nachweist.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12130879","since":"1961-09-01"} -->
@@ -203,3 +290,16 @@ Berufsbezeichnungen.
 
 § 67. (1) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für soziale Verwaltung, bezüglich der §§ 13, 16, 20, 22, 24, 36, 41, 42, 50, 58 und 63 im Einvernehmen mit dem Bundesministerium für Unterricht und bezüglich des § 12a Abs. 3 sowie des § 49 Abs. 1 letzter Satz im Einvernehmen mit dem Bundesministerium für Landesverteidigung betraut.
 (2) Dieses Bundesgesetz tritt am 1. September 1961 in Kraft. Die Durchführungsverordnungen können bereits von dem seiner Kundmachung nachfolgenden Tag an erlassen werden; sie treten frühestens zugleich mit diesem Bundesgesetz in Kraft.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161696","since":"1990-07-27"} -->
+
+**Artikel II**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 449/1990, zu BGBl. Nr. 102/1961)**
+(1) Dieses Bundesgesetz tritt
+- 1. hinsichtlich Art. l Z 11 mit 1. Jänner 1996,
+- 2. hinsichtlich der übrigen Bestimmungen des Art. I mit dem der Kundmachung folgenden Tag in Kraft.
+(2) Der Landeshauptmann hat Personen, die vor dem 1. Juli 1990 bereits eine mindestens 10jährige Berufstätigkeit als Stationsgehilfen ausgeübt und das 50. Lebensjahr vollendet haben, nach Absolvierung der gemäß § 43h Abs. 2 Z 2 festzusetzenden Ergänzungsausbildung auch ohne Ablegung einer Prüfung gemäß § 43g die Berechtigung zur Berufsausübung als Pflegehelfer zu erteilen.
+(3) Soweit dies im Falle eines Mangels an Pflegehelfern erforderlich ist, hat der Landeshauptmann auf Antrag des Rechtsträgers einer unter ärztlicher Leitung oder Aufsicht stehenden Kranken- oder Pflegeanstalt Personen, die am 31. Dezember 1995 den Beruf als Stationsgehilfen ausüben und ein gemäß § 49 ausgestelltes Zeugnis besitzen, die weitere Berufsausübung im bisherigen Umfang, längstens jedoch bis 31. Dezember 1997 zu erteilen.
+(4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
