@@ -121,6 +121,12 @@ Das Protokoll wird der Landesbehörde übergeben.
 Hat jedoch ein Kandidat bei einem Prüfungsakte aus mehr als einem Gegenstande nicht entsprochen, so hat derselbe zum obigen Zwecke in obigen Terminen den betreffenden ganzen Prüfungsakt zu wiederholen.
 Eine zweite Wiederholung ist nicht gestattet.
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR12092797","since":"1947-06-03","amended_by":"BGBl. Nr. 1/1947"} -->
+
+§ 15. Die Taxen, welche der Kandidat der ärztlichen Prüfung vor derselben zu erlegen hat, betragen 50 Schilling.
+Dieselben werden nach Maßgabe des Zeitverlustes, den die einzelnen Mitglieder der Kommission durch die Prüfung erleiden, unter dieselben verteilt.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12096438","since":"1873-03-22"} -->
 
