@@ -20,7 +20,7 @@ Anwendungsbereich
 § 1. Dieses Bundesgesetz bezieht sich auf die allgemeine Beeidigung von Sachverständigen und Dolmetschern für ihre Tätigkeit vor Gerichten und auf ihre Erfassung in Listen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12030165","since":"1975-05-01"} -->
+<!-- {"label":"§ 2","id":"NOR12037744","since":"1994-01-01","amended_by":"BGBl. Nr. 623/1994"} -->
 
 II. ABSCHNITT
 Allgemein beeideter gerichtlicher Sachverständiger
@@ -33,7 +33,7 @@ Voraussetzungen für die Eintragung in die Sachverständigenliste
   - c) volle Geschäftsfähigkeit,
   - d) körperliche und geistige Eignung,
   - e) Vertrauenswürdigkeit,
-  - f) österreichische Staatsbürgerschaft,
+  - f) österreichische Staatsbürgerschaft oder die Staatsangehörigkeit einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum,
   - g) gewöhnlicher Aufenthalt oder Ort der beruflichen Tätigkeit im Sprengel des Gerichtshofs 1. Instanz, bei dessen Präsidenten der Bewerber die Eintragung beantragt, und
   - h) geordnete wirtschaftliche Verhältnisse;
 - 2. der Bedarf an allgemein beeideten gerichtlichen Sachverständigen
