@@ -13,7 +13,7 @@ language_status: "official"
 # Bundesbahn-Pensionsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40020557","since":"2000-10-01"} -->
+<!-- {"label":"§ 1","id":"NOR40055197","since":"2004-08-10","amended_by":"BGBl. I Nr. 106/2004"} -->
 
 **Artikel 12**
 **Bundesgesetz über die Pensionsversorgung der Beamten der Österreichischen Bundesbahnen – Bundesbahn-Pensionsgesetz (BB-PG)**
@@ -39,6 +39,9 @@ Die Bestimmungen dieses Bundesgesetzes treten an die Stelle bisheriger und künf
 (8) Dieses Bundesgesetz ist auch auf Personen anzuwenden, die im § 1 der Bundesbahn-Pensionsüberleitungsverordnung, BGBl. Nr. 267/1949, angeführt und nicht schon durch die Bestimmung des Abs. 2 erfasst sind, sowie auf deren Hinterbliebene und Angehörige.
 (9) Ob und inwieweit dieses Bundesgesetz auf andere als in den Abs. 1 bis 8 genannte Bedienstete, auf ihre Hinterbliebenen und Angehörigen anzuwenden ist, wird jeweils im Dienstvertrag bestimmt.
 (10) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke wie zB “Beamter” umfassen Frauen und Männer gleichermaßen.
+(11) Unter “Österreichischen Bundesbahnen” im Sinne dieses Gesetzes sind zu verstehen:
+- 1. die Österreichischen Bundesbahnen und die in Art. I des Bundesbahnstrukturgesetzes 2003 angeführten Gesellschaften, deren Rechtsnachfolger und Unternehmen, die durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen sind, sowie
+- 2. Unternehmen, auf die die Dienstverhältnisse der am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigten Bediensteten infolge eines (auch mehrmaligen) Betriebsüberganges übergegangen sind.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40048628","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
