@@ -506,28 +506,29 @@ Frauenförderungspläne
 im Wirkungsbereich jeder Dienstbehörde festzulegen. Steht einer Verwendungsgruppe eine entsprechende Entlohnungsgruppe gegenüber, ist diese mit der Verwendungsgruppe gemeinsam zu behandeln.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12116417","since":"2000-01-01","amended_by":"BGBl. I Nr. 132/1999"} -->
+<!-- {"label":"§ 42","id":"NOR40019902","since":"2001-09-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
-Bevorzugte Aufnahme in den Bundesdienst
-§ 42. Bewerberinnen, die für die angestrebte Planstelle nicht geringer geeignet sind als der bestgeeignete Mitbewerber, sind entsprechend den Vorgaben des Frauenförderungsplanes so lange bevorzugt aufzunehmen, bis der Anteil der Frauen an der Gesamtzahl der dauernd Beschäftigten
+Vorrangige Aufnahme in den Bundesdienst
+§ 42. (1) Bewerberinnen, die für die angestrebte Planstelle gleich geeignet sind wie der bestgeeignete Mitbewerber, sind, sofern nicht in der Person eines Mitbewerbers liegende Gründe überwiegen, entsprechend den Vorgaben des Frauenförderungsplanes solange vorrangig aufzunehmen, bis der Anteil der Frauen an der Gesamtzahl der dauernd Beschäftigten
 - 1. in der betreffenden Besoldungsgruppe, im betreffenden Entlohnungsschema oder in der betreffenden Verwendungs- oder Entlohnungsgruppe oder
-- 2. - wenn eine Unterteilung in Funktionsgruppen (einschließlich Grundlaufbahn), Gehaltsgruppen oder Bewertungsgruppen besteht - in der betreffenden Gruppe,
+- 2. - wenn eine Unterteilung in Funktionsgruppen (einschließlich Grundlaufbahn), Gehaltsgruppen oder Bewertungsgruppen besteht - in der betreffenden Gruppe
 im Wirkungsbereich der jeweiligen Dienstbehörde mindestens 40% beträgt. Steht einer Verwendungsgruppe eine entsprechende Entlohnungsgruppe gegenüber, ist diese in den Vergleich miteinzubeziehen. Verwendungen gemäß § 1 Abs. 2 sind dabei nicht zu berücksichtigen.
+(2) Die in der Person eines Mitbewerbers liegenden Gründe gemäß Abs. 1 dürfen gegenüber Bewerberinnen keine unmittelbar oder mittelbar diskriminierende Wirkung haben.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12116418","since":"2000-01-01","amended_by":"BGBl. I Nr. 132/1999"} -->
+<!-- {"label":"§ 43","id":"NOR40019903","since":"2001-09-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
-Bevorzugung beim beruflichen Aufstieg
-§ 43. Bewerberinnen, die für die angestrebte hervorgehobene Verwendung (Funktion) nicht geringer geeignet sind, als der bestgeeignete Mitbewerber, sind entsprechend den Vorgaben des Frauenförderungsplanes solange bevorzugt zu bestellen, bis der Anteil der Frauen an der Gesamtzahl der dauernd Beschäftigten
+Vorrang beim beruflichen Aufstieg
+§ 43. Bewerberinnen, die für die angestrebte hervorgehobene Verwendung (Funktion) gleich geeignet sind wie der bestgeeignete Mitbewerber, sind, sofern nicht in der Person eines Mitbewerbers liegende Gründe überwiegen, entsprechend den Vorgaben des Frauenförderungsplanes solange vorrangig zu bestellen, bis der Anteil der Frauen an der Gesamtzahl der dauernd Beschäftigten
 - 1. in der betreffenden Funktionsgruppe (einschließlich Grundlaufbahn), Gehaltsgruppe oder Bewertungsgruppe oder
 - 2. in den sonstigen hervorgehobenen Verwendungen (Funktionen), welche auf die betreffende, nicht unterteilte Kategorie nach § 40 Abs. 2 Z 1 entfallen,
-im Wirkungsbereich der jeweiligen Dienstbehörde mindestens 40% beträgt. § 40 Abs. 2 zweiter und dritter Satz ist anzuwenden. Verwendungen (Funktionen) gemäß § 1 Abs. 2 sind dabei nicht zu berücksichtigen.
+im Wirkungsbereich der jeweiligen Dienstbehörde mindestens 40% beträgt. § 40 Abs. 2 zweiter und dritter Satz und § 42 Abs. 2 sind anzuwenden. Verwendungen (Funktionen) gemäß § 1 Abs. 2 sind dabei nicht zu berücksichtigen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12106972","since":"1993-02-13"} -->
+<!-- {"label":"§ 44","id":"NOR40019904","since":"2001-09-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
-Bevorzugung bei der Aus- und Weiterbildung
-§ 44. Frauen sind zur Teilnahme an Aus- und Weiterbildungsmaßnahmen, die zur Übernahme höherwertiger Verwendungen (Funktionen) qualifizieren, entsprechend den Vorgaben des Frauenförderungsplanes bevorzugt zuzulassen.
+Vorrang bei der Aus- und Weiterbildung
+§ 44. Frauen sind zur Teilnahme an Aus- und Weiterbildungsmaßnahmen, die zur Übernahme höherwertiger Verwendungen (Funktionen) qualifizieren, entsprechend den Vorgaben des Frauenförderungsplanes vorrangig zuzulassen.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12106973","since":"1993-02-13"} -->
