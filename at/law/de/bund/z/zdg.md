@@ -622,9 +622,9 @@ Beziehungen zum Bund sowie Pflichten des Vorgesetzten
 § 40. Der Rechtsträger der Einrichtung hat den Organen der zuständigen Überwachungsbehörden (§ 55) Einblick in die Durchführung des Zivildienstes zu gewähren und ihnen alle erforderlichen Auskünfte kostenlos zu erteilen, die es der Behörde ermöglichen, die Einhaltung der dem Zivildienstleistenden und dem Rechtsträger der Einrichtung obliegenden Pflichten (§§ 22, 23, 23a, 23b, 38 und 39) zu überwachen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12067042","since":"1998-01-01","amended_by":"BGBl. I Nr. 29/1998"} -->
+<!-- {"label":"§ 41","id":"NOR12067043","since":"1999-01-01","amended_by":"BGBl. I Nr. 29/1998"} -->
 
-§ 41. (1) Der Rechtsträger der Einrichtung hat dem Bund eine angemessene Vergütung zu leisten. Hiebei ist insbesondere der Wert zu berücksichtigen, den die Dienstleistung für den Rechtsträger hat.
+§ 41. (1) Der Rechtsträger der Einrichtung hat dem Bund eine angemessene, den Wert der Dienstleistung für den Rechtsträger berücksichtigende Vergütung zu leisten; diese hat mindestens 1 228 S für jeden Monat der Dienstleistung eines der Einrichtung zum ordentlichen Zivildienst zugewiesenen Zivildienstpflichtigen zu betragen. Dies gilt nicht für den Monat, in dem der Zivildienstpflichtige am Grundlehrgang teilnimmt.
 (2) Der Bund hat folgenden Rechtsträgern die Kosten zu ersetzen, die diesen durch nachstehend angeführte Leistungen erwachsen:
 - 1. Den Rechtsträgern nach § 4 Abs. 1 für Leistungen nach § 27 Abs. 1, § 28 Abs. 2 und 3, § 29 Abs. 1, § 30, § 37c Abs. 3 lit. d und § 38 Abs. 1 Z 1 und 2 sowie
 - 2. den Rechtsträgern nach § 18a Abs. 2 für Leistungen nach § 18a Abs. 3 und § 28 Abs. 2 und 4.
