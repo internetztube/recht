@@ -26,11 +26,11 @@ language_status: "official"
 2. Nicht als Umsätze im Sinne von Abs.1 Z2 gelten Umsätze aus der Gestellung von Arbeitskräften.
 
 ## Art. 62 § 2
-<!-- {"label":"Art. 62 § 2","id":"NOR12055728","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"Art. 62 § 2","id":"NOR12056478","since":"1998-01-10","amended_by":"BGBl. I Nr. 10/1998"} -->
 
 §2. (1) Ein Anspruch auf Vergütung besteht nur für Betriebe, deren Schwerpunkt nachweislich in der Herstellung körperlicher Wirtschaftsgüter besteht.
 (2) Über Antrag des Vergütungsberechtigten wird je Kalenderjahr (Wirtschftsjahr (Anm.: richtig: Wirtschaftsjahr)) der Betrag vergütet, der den in §1 genannten Anteil am Nettoproduktionswert übersteigt. Der Antrag hat die im Betrieb verbrauchte Menge an Erdgas und an Elektrizität und die in §1 genannten Beträge zu enthalten. Er ist spätestens bis zum Ablauf von fünf Jahren ab Vorliegen der Voraussetzungen für die Vergütung zu stellen. Der Antrag gilt als Steuererklärung. Der Antrag ist mit Bescheid zu erledigen und hat den Vergütungsbetrag in einer Summe auszuweisen. Der Vergütungsbetrag wird abzüglich eines Selbstbehaltes von höchstens 5000S gutgeschrieben.
-(3) Ein Anspruch auf Vergütung besteht auch insoweit, als für einen Produktionsprozeß Wärme (bzw. Dampf oder Warmwasser) bezogen wird und die Erzeugung dieser Wärme (bzw. des Dampfes oder des Warmwassers) aus Erdgas erfolgt und die verwendete Menge Erdgas vom Lieferer der Wärme (bzw. des Dampfes oder des Warmwassers) dem Empfänger mitgeteilt wird.
+(3) Ein Anspruch auf Vergütung besteht auch insoweit, als für einen Produktionsprozeß Wärme (bzw. Dampf oder Warmwasser) bezogen wird und die Erzeugung dieser Wärme (bzw. des Dampfes oder des Warmwassers) aus Erdgas (elektrische Energie) erfolgt und die verwendete Menge Erdgas (elektrische Energie) vom Lieferer der Wärme (bzw. des Dampfes oder des Warmwassers) dem Empfänger mitgeteilt wird.
 (4) Die Vergütung obliegt dem für die Erhebung der Umsatzsteuer zuständigen Finanzamt.
 
 ## Art. 62 § 3
