@@ -113,7 +113,7 @@ pro Fahrzeugkombination.
 Dieser Kostenersatz ist von einem von der Behörde bestimmten Organ oder von einem Zollorgan einzuheben. Wird der Kostenersatz nicht ohne weiteres vom Lenker entrichtet, so ist der Kostenersatz von der Behörde vorzuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40017960","since":"2001-07-01","amended_by":"BGBl. II Nr. 165/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40050457","since":"2004-03-02","amended_by":"BGBl. II Nr. 101/2004"} -->
 
 **2. Abschnitt**
 **Wiederkehrende Begutachtung**
@@ -122,12 +122,7 @@ Dieser Kostenersatz ist von einem von der Behörde bestimmten Organ oder von ein
 (2) Als geeignete Person im Sinne des Abs. 1 gilt eine Person, die den erfolgreichen Besuch der erforderlichen Schulungen gemäß Abs. 3 Z 1 bis 3 nachweist und bei der mindestens eine der folgenden Voraussetzungen gegeben ist:
 - 1. Diplom der Fakultät für Maschinenbau oder Elektrotechnik einer österreichischen Technischen Universität oder der Studienrichtung Montanmaschinenwesen der Montanuniversität, unbeschadet zwischenstaatlicher Vereinbarungen über die gegenseitige Anerkennung akademischer Grade, und mindestens einjährige fachliche Tätigkeit im Bereich der Fahrzeugtechnik;
 - 2. erfolgreicher Abschluss des Fachhochschul-Studienganges Fahrzeugtechnik und mindestens zweijährige fachliche Tätigkeit im Bereich der Fahrzeugtechnik;
-- 3. erfolgreich bestandene Reifeprüfung an einer österreichischen Höheren technischen Lehranstalt
-für Maschinenbau - Kraftfahrzeugbau,
-für Maschinenbau - Ausbildungszweig Kraftfahrzeugbau,
-für Maschinenbau - Motoren- und Kraftfahrzeugbau oder
-für Maschinenbau - Motoren- und Landmaschinenbau oder erfolgreich bestandene Reifeprüfung an einer österreichischen Höheren landwirtschaftlichen Bundesanstalt für Landtechnik, Fachrichtung Landtechnik, oder
-im Ausland erfolgreich bestandene Prüfung, die diesen Abschlüssen auf Grund einer völkerrechtlichen Vereinbarung oder auf Grund einer Nostrifikation gleichwertig ist, und jeweils mindestens zweijährige fachliche Tätigkeit im Bereich der Fahrzeugtechnik;
+- 3. erfolgreich bestandene Reifeprüfung an einer österreichischen Höheren technischen und gewerblichen Lehranstalt mit schwerpunktmäßiger Ausbildung in dem Bereich Maschinenbau, Maschineningenieurwesen, Elektrotechnik oder Mechatronik oder im Ausland erfolgreich bestandene Prüfung, die diesen Abschlüssen auf Grund einer völkerrechtlichen Vereinbarung oder auf Grund einer Nostrifikation gleichwertig ist und jeweils mindestens zweijährige fachliche Tätigkeit im Bereich der Fahrzeugtechnik;
 - 4. erfolgreich abgelegte Meisterprüfung im Kraftfahrzeugtechniker- oder Kraftfahrzeugmechanikerhandwerk oder
 für die Begutachtung von
   - a) Krafträdern bis 150 ccm Hubraum,
@@ -178,7 +173,7 @@ Die Weiterbildung gemäß Z 1 wird von der Bundeskammer der Architekten und Inge
 (3) Der Landeshauptmann hat den zur wiederkehrenden Begutachtung ermächtigten Stellen eine Begutachtungsstellennummer zuzuweisen. Weiters hat der Landeshauptmann auf Antrag diesen Stellen gegen Ersatz der Gestehungskosten einen Begutachtungsstellenstempel, aus dem die zugewiesene Begutachtungsstellennummer ersichtlich ist, auszufolgen. Der Begutachtungsstellenstempel muss dem Muster der Anlage 3 entsprechen und darf ausschließlich auf dem im Begutachtungsformblatt dafür vorgesehenen Raum verwendet werden. Im Falle der Zurücklegung oder des Widerrufes der Ermächtigung ist der Begutachtungsstellenstempel unverzüglich dem Landeshauptmann abzuliefern. Die Ablieferung begründet keinen Anspruch auf Entschädigung.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40017963","since":"2001-04-25","amended_by":"BGBl. II Nr. 165/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40050459","since":"2004-03-02","amended_by":"BGBl. II Nr. 101/2004"} -->
 
 **Begutachtungsplakette**
 § 6. (1) Die Begutachtungsplaketten gemäß § 57a Abs. 5 KFG 1967 müssen unbeschadet der Fälle des Abs. 2 nach dem Muster 1 der Anlage 4 (Anm.: Anlage 4 nicht darstellbar) (grün) ausgeführt sein.
@@ -186,24 +181,28 @@ Die Weiterbildung gemäß Z 1 wird von der Bundeskammer der Architekten und Inge
 - 1. Elektrofahrzeuge,
 - 2. Fahrzeuge der Klasse M1 und N1, die den Bestimmungen des § 1d Abs. 1 Z 3 der Kraftfahrgesetz-Durchführungsverordnung (KDV) 1967 in der Fassung der Verordnung BGBl. Nr. 214/1995 (40. Novelle zur KDV 1967) sowie
 - 3. Fahrzeuge der Klasse M1 und N1, die den Bestimmungen des § 1d Abs. 1 Z 3 Kategorie A der Kraftfahrgesetz-Durchführungsverordnung (KDV) 1967 in der Fassung der Verordnung BGBl. Nr. 362/1987 (22. Novelle zur KDV 1967), wobei für Fahrzeuge mit Selbstzündungsmotor, die vor dem 31. Dezember 1986 genehmigt worden sind, ein NOx-Wert von 0,93 g/km maßgebend ist, entsprechen,
-- 4. Krafträder und Kraftwagen der Klasse L2 und L5, die folgende Abgasgrenzwerte nicht überschreiten:
+- 4. Krafträder und Kraftwagen der Klassen L2 und L5, die folgende Abgasgrenzwerte nicht überschreiten:
+__________________________________________________
+gemessen nach CO HC NOx Absorptions-
+(g/km) (g/km) (g/km) beiwert *2)
+(m hoch -1)
 ____________________________________________________________________
-Kohlen- Kohlen- Absorp-
-gemessen monoxid wasser- Stick- tions-
-nach CO stoff oxid Beiwert
-HC NOx
-____________________________________________________________________
-Motorfahrräder und KDV
-vierrädrige Anlage 1,
-Leichtkraftfahrzeuge Kap. I 1,2 g/km 1,0 g/km 0,2 g/km 2,5 m
-(L1 und L2) *1) hoch -1
-*2)
-____________________________________________________________________
-Andere Krafträder und KDV
-vierrädrige Anlage 1,
-Kraftfahrzeuge iSd Kap. II 5,0 g/km 0,5 g/km 0,2 g/km 2,5 m
-RL 92/61/EWG (L3, L4 hoch -1
-und L5) *2)
+L1 97/24/EG 1,0 1,2 97/24/EG
+idF.2002/51/EG _____________________ idF.
+__________________ Kap. V 3,5 1,2 2002/51/EG
+L2 Anh. I Kap. V
+_______________________________________________________ Anh. III
+L3/L4 97/24/EG 5,5 1,2 0,3
+150ccm idF.2002/51/EG
+__________________ Kap. V _____________________ 2,5
+L3/L4 Anh. II 5,5 1,0 0,3
+≥150ccm
+__________________ _____________________
+L5 mit Fremd- 7,0 1,5 0,4
+zündungsmotor
+__________________ _____________________
+L5 mit Selbst- 2,0 1,0 0,65
+zündungsmotor
 ____________________________________________________________________
 - 5. Kraftfahrzeuge mit einem höchsten zulässigen Gesamtgewicht von mehr als 3 500 kg, die den Bestimmungen des § 1d Abs. 1 Z 5 der Kraftfahrgesetz-Durchführungsverordnung (KDV) 1967 in der Fassung der Verordnung BGBl. II Nr. 80/1997 (42. KDV- Novelle) entsprechen, und
 - 6. Anhänger
@@ -229,7 +228,7 @@ mit Dieselmotor
 - 7. sie muß die Prüfvorschrift nach Anlage 5 erfüllen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40017975","since":"2002-01-01","amended_by":"BGBl. II Nr. 165/2001"} -->
+<!-- {"label":"§ 8","id":"NOR40050679","since":"2004-03-02","amended_by":"BGBl. II Nr. 101/2004"} -->
 
 **Ermächtigung zur Herstellung von Begutachtungsplaketten**
 § 8. (1) Die Ermächtigung zur Herstellung von Begutachtungsplaketten (§ 57a Abs. 7 KFG 1967) kann nur erteilt werden, wenn der Antragsteller die Gewerbeberechtigung zur Ausübung des Gewerbes der Schilderhersteller und des Gewerbes der Kunststoffverarbeiter besitzt. Bei juristischen Personen muß der gewerberechtliche Geschäftsführer diese Voraussetzungen erfüllen.
@@ -241,7 +240,7 @@ mit Dieselmotor
 4.1 integrierte Serien- und Einzelproduktion,
 4.2 Organisation und Leitung von Produktionen, die hohen Sicherheitsanforderungen unterliegen,
 4.3 geordnete und kontrollierte Bestell- und Lieferorganisation.
-(3) Der Hersteller der Begutachtungsplakette hat in diese über Anordnung der bestellenden Behörde das Kennzeichen der mit der Begutachtungsplakette gemeinsam zu liefernden Kennzeichentafel in die Begutachtungsplakette einzuperforieren und der Kennzeichentafel beizupacken. Der Hersteller der Begutachtungsplakette hat den von ihm belieferten Behörden kostenlos eine Maschine zum Anbringen der Kennzeichenperforation beizustellen und diese kostenlos zu warten und betriebsfähig zu halten sowie für die Dauer dieser Arbeiten unentgeltlich eine Ersatzmaschine zur Verfügung zu stellen. Der Hersteller der Begutachtungsplakette hat weiters in angemessenem Zeitraum den ermächtigten Ziviltechnikern, Vereinen und Gewerbetreibenden kostenlos eine Software zur Erfassung der Daten des Begutachtungsformblattes zur Verfügung zu stellen. Diese Leistungen sind Bestandteil der Herstellungskosten.
+(3) Der Hersteller der Begutachtungsplakette hat in diese über Anordnung der bestellenden Behörde das Kennzeichen der mit der Begutachtungsplakette gemeinsam zu liefernden Kennzeichentafel in die Begutachtungsplakette einzuperforieren und der Kennzeichentafel beizupacken. Der Hersteller der Begutachtungsplakette hat den von ihm belieferten Behörden kostenlos eine Maschine zum Anbringen der Kennzeichenperforation beizustellen und diese kostenlos zu warten und betriebsfähig zu halten sowie für die Dauer dieser Arbeiten unentgeltlich eine Ersatzmaschine zur Verfügung zu stellen. Der Hersteller der Begutachtungsplakette hat weiters in angemessenem Zeitraum den ermächtigten Ziviltechnikern, Vereinen und Gewerbetreibenden kostenlos eine Software zur Erfassung der Daten des Begutachtungsformblattes zur Verfügung zu stellen. Diese Software muss auch die erforderlichen Applikationen für die im Rahmen der Qualitätssicherung durchzuführenden Revisionen des Landeshauptmannes aufweisen. Diese Leistungen sind Bestandteil der Herstellungskosten.
 (4) Das Entgelt für den Hersteller wird mit 1,45 Euro pro Begutachtungsplakette mit Chromhologramm festgesetzt.
 
 ## § 9
@@ -277,8 +276,14 @@ Diese Position ist nicht vorschriftsmäßig bzw. entspricht nicht dem genehmigte
 (4) Die Fahrzeugbegutachtung hat entsprechend einem vom Bundesminister für Verkehr, Innovation und Technologie genehmigten Mängelkatalog zu erfolgen. Dieser Mängelkatalog ist entsprechend dem jeweiligen Stand der Technik zu ergänzen. Die Beurteilung der festgestellten Mängel hat jedoch nach Anlage 6 zu erfolgen.
 (5) Bei Prüfungen an Ort und Stelle gemäß § 58 KFG 1967 ist bezüglich der Mängelbeurteilung nach Abs. 2 und 3 sowie Anlage 6 vorzugehen.
 
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR40050680","since":"2004-03-02","amended_by":"BGBl. II Nr. 101/2004"} -->
+
+**Technische Unterwegskontrollen**
+§ 10a. Bei technischen Unterwegskontrollen gemäß § 58 Abs. 2a KFG 1967 sind einer, mehrere oder alle der im Prüfbericht gemäß Anlage 6a vorgesehenen Prüfpunkte zu überprüfen. Die Zuordnung und Beurteilung festgestellter Mängel richtet sich nach § 10. Das Ergebnis der Prüfung ist im Prüfbericht festzuhalten. Die Inhalte des Prüfberichtes müssen dem Muster der Anlage 6a entsprechen. Werden bei der Überprüfung der Abgasemissionen oder der Bremsanlage auch Messungen durchgeführt, so sind auch die Messergebnisse im Prüfbericht festzuhalten. Die für die technischen Unterwegskontrollen eingesetzten Prüforgane müssen mindestens die persönlichen Voraussetzungen des § 3 für die geeigneten Personen erfüllen.
+
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40017969","since":"2001-04-25","amended_by":"BGBl. II Nr. 165/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40050681","since":"2004-03-02","amended_by":"BGBl. II Nr. 101/2004"} -->
 
 **4. Abschnitt**
 **Prüfung von Fahrtschreibern oder Kontrollgeräten und Geschwindigkeitsbegrenzern**
@@ -292,8 +297,10 @@ Diese Position ist nicht vorschriftsmäßig bzw. entspricht nicht dem genehmigte
 - 6. Prüfschablonen zur Feststellung von Schreibstiftverbiegungen,
 - 7. Plombiereinrichtungen mit dem Plombierungszeichen (Zange und Schlagwerkzeug),
 - 8. Reifenfüllanlage und geeichtes Reifenluftdruckmeßgerät und
-- 9. Werkzeuge und weitere Meßgeräte nach Angabe der Hersteller der zu prüfenden Fahrtschreibermarken.
-(2) Die für die ordnungsgemäße Durchführung der Prüfung geeigneten Personen müssen die hiefür erforderlichen Erfahrungen auf den Gebieten der Kraftfahrzeugtechnik, Elektronik und der Feinmechanik besitzen. Sie müssen nachweislich an einem mindestens zweitägigen Lehrgang (Aufbaulehrgang) eines Fahrtschreiber-Kontrollgeräteherstellers mit Erfolg teilgenommen haben. Die für die ordnungsgemäße Durchführung der Prüfungen geeigneten Personen müssen nach dem Aufbaulehrgang mindestens alle zwei Jahre an einem mindestens eintägigen Lehrgang über Aufbau, Funktion und Prüfung von Fahrtschreibern/Kontrollgeräten (Fortbildungslehrgang) mit Erfolg teilnehmen. Darüber ist der Behörde auf Verlangen ein Nachweis vorzulegen.
+- 9. Werkzeuge und weitere Meßgeräte nach Angabe der Hersteller der zu prüfenden Fahrtschreibermarken,
+- 10. für die Prüfung von digitalen Kontrollgeräten zusätzlich über geeignete, vom Kontrollgerätehersteller freigegebene Hard- und Software zum Kalibrieren der digitalen Kontrollgeräte und zum Herunterladen und Speichern der erforderlichen Daten sowie über die dafür notwendigen adäquaten Schnittstellen.
+(2) Die für die ordnungsgemäße Durchführung der Prüfung geeigneten Personen müssen die hiefür erforderlichen Erfahrungen auf den Gebieten der Kraftfahrzeugtechnik, Elektronik und der Feinmechanik besitzen. Sie müssen nachweislich an einem mindestens zweitägigen Lehrgang (Aufbaulehrgang) eines Fahrtschreiber- oder Kontrollgeräteherstellers oder eines Herstellers von Prüfgeräten für Fahrtschreiber oder Kontrollgeräte mit Erfolg teilgenommen haben. Die für die ordnungsgemäße Durchführung der Prüfungen geeigneten Personen müssen nach dem Aufbaulehrgang mindestens alle zwei Jahre an einem mindestens eintägigen Lehrgang über Aufbau, Funktion und Prüfung von Fahrtschreibern/Kontrollgeräten (Fortbildungslehrgang) eines Fahrtschreiber- oder Kontrollgeräteherstellers oder eines Herstellers von Prüfgeräten für Fahrtschreiber oder Kontrollgeräte mit Erfolg teilnehmen. Darüber ist der Behörde auf Verlangen ein Nachweis vorzulegen.
+(2a) Die für die ordnungsgemäße Durchführung der Prüfung von digitalen Kontrollgeräten geeigneten Personen müssen zusätzlich zu den Anforderungen des Abs. 2 nachweislich an einem mindestens dreitägigen Lehrgang (Aufbaulehrgang) eines Herstellers von digitalen Kontrollgeräten mit Erfolg teilgenommen haben. Nach dem Aufbaulehrgang müssen sie mindestens alle zwei Jahre an einem mindestens eintägigen Lehrgang über Aufbau, Funktion und Prüfung von digitalen Kontrollgeräten (Fortbildungslehrgang) eines Herstellers von digitalen Kontrollgeräten mit Erfolg teilnehmen. Darüber ist der Behörde auf Verlangen ein Nachweis vorzulegen.
 (3) Die Prüfung der Fahrtschreiberanlage gemäß § 24 Abs. 4 KFG 1967 bzw. des Kontrollgerätes gemäß § 24 Abs. 7 KFG 1967 hat jedenfalls zu umfassen:
 - 1. Prüfung des Fahrtschreibers/Kontrollgerätes:
 Der Fahrtschreiber muss einer als eichfähig anerkannten Type angehören.
@@ -321,7 +328,7 @@ Die Wegdrehzahl “w” muss an die Gerätekonstante “k” mit einer Abweichun
 des Fahrtschreibers/Kontrollgerätes anfahren (40 km/h, 80 km/h, 120 km/h für einen Messbereich von 125 km/h, bei anderen Messbereichen drei Geschwindigkeiten nach den Angaben des Herstellers des Fahrtschreibers/Kontrollgerätes),
 6.2 Leitliniendiagramm aufzeichnen: kurzzeitiges Hochfahren bis zum Messbereichsendwert, nach etwa 60 Sekunden möglichst schneller Abfall der Geschwindigkeit bis zum Stillstand, wieder Hochfahren bis zum Messbereichsendwert, anschließend auf drei Geschwindigkeiten absenken, wobei auf jeder etwa 60 Sekunden zu verharren ist. Sofern der Fernschreiber/das Kontrollgerät mit einer Selbstdiagnose ausgerüstet ist, ist diese nach den Angaben des Herstellers zu überprüfen.
 6.3 Prüfschaublatt durch Auswertgerät mit Lupe kontrollieren, ob die Aufschriebe auf dem Schaublatt innerhalb der vom Hersteller des Fahrtschreibers/Kontrollgerätes festgelegten Grenzen liegen.
-(4) Nach jeder Prüfung des Fahrtschreibers oder des Kontrollgerätes ist ein Prüfnachweis gemäß Anlage 7 (Anm.: Anlage 7 nicht darstellbar) auszustellen. Maßnahmen zur Verhinderung unerlaubter Eingriffe sind darin festzuhalten.
+(4) Nach jeder Prüfung des Fahrtschreibers oder des Kontrollgerätes ist ein Prüfnachweis auszustellen. Die Inhalte des Prüfnachweises müssen dem Muster der Anlage 7 (Anm.: Anlage 7 nicht darstellbar) entsprechen. Maßnahmen zur Verhinderung unerlaubter Eingriffe sind darin festzuhalten.
 (5) Fahrtschreiber/Kontrollgeräte sind nach jeder Prüfung mit einem leicht zugänglichen und gegen nachträgliche Abänderung gesicherten Einbauschild am Fahrtschreiber/Kontrollgerät zu versehen, welches gleichzeitig die Bescheinigung der Überprüfung darstellt. Bei Fahrtschreibern/Kontrollgeräten, auf denen die Anbringung nicht möglich oder die leichte Zugänglichkeit nicht gegeben ist, ist das Einbauschild an gut sichtbarer Stelle in der Nähe des Fahrtschreibers/Kontrollgerätes anzubringen und gegen nachträgliche Abänderung zu sichern. Das Einbauschild muss mindestens folgende Angaben aufweisen:
 1. Name, Anschrift oder Firmenzeichen des Ermächtigten mit Angabe
 des Plombierungszeichens,
@@ -342,30 +349,30 @@ oder “W= ... U/km”,
 Das Verzeichnis ist fünf Jahre aufzubewahren und dem zuständigen Organ auf Verlangen vorzulegen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12158736","since":"1998-03-13"} -->
+<!-- {"label":"§ 12","id":"NOR40050682","since":"2004-03-02","amended_by":"BGBl. II Nr. 101/2004"} -->
 
 **Ausrüstung und Personal der Prüfstellen für Geschwindigkeitsbegrenzer**
 § 12. (1) Die Ermächtigung zum nachträglichen Einbau (§ 24a Abs. 6 KFG 1967) und zur Prüfung (§ 24a Abs. 5 KFG 1967) von Geschwindigkeitsbegrenzern darf nur erteilt werden, wenn die Prüfstelle neben der bestehenden Ermächtigung zum Einbau und zur Prüfung von Fahrtschreiberanlagen und Kontrollgeräten auch über geeignetes Personal (Abs. 2) und die erforderlichen Einrichtungen (Abs. 4) verfügt.
-(2) Die für die ordnungsgemäße Durchführung der Einbauten oder Prüfung geeigneten Personen müssen die hiefür erforderlichen Erfahrungen auf den Gebieten der Kraftfahrzeugtechnik, Elektronik und der Feinmechanik besitzen. Sie müssen nachweislich an einem mindestens zweitägigen Lehrgang (Aufbaulehrgang) des Geschwindigkeitsbegrenzerherstellers mit nachstehenden Lehrinhalten mit Erfolg teilgenommen haben:
+(2) Die für die ordnungsgemäße Durchführung der Einbauten oder Prüfung geeigneten Personen müssen die hiefür erforderlichen Erfahrungen auf den Gebieten der Kraftfahrzeugtechnik, Elektronik und der Feinmechanik besitzen. Sie müssen nachweislich an einem mindestens zweitägigen Lehrgang (Aufbaulehrgang) des Geschwindigkeitsbegrenzerherstellers oder des Kontrollgeräteherstellers mit nachstehenden Lehrinhalten mit Erfolg teilgenommen haben:
 - - Gesetzliche Bestimmungen
 - - Aufbau, Funktion, Einbau und Prüfung von Geschwindigkeitsbegrenzern im Zusammenwirken mit spezifischen Fahrzeugteilen einzelner Fahrzeugmarken und Fahrzeugtypen
 - - Auswirkungen des Geschwindigkeitsbegrenzers auf die Umwelt und eventuell entstehende Sicherheitsrisiken.
 Die für die ordnungsgemäße Durchführung der Prüfungen geeigneten Personen müssen nach dem Aufbaulehrgang mindestens alle zwei Jahre an einem mindestens eintägigen Lehrgang über Aufbau, Funktion, Einbau und Prüfung von Geschwindigkeitsbegrenzern (Fortbildungslehrgang) mit Erfolg teilnehmen. Darüber ist der Behörde auf Verlangen ein Nachweis vorzulegen.
 (3) Die Prüfung darf nur hinsichtlich solcher Geschwindigkeitsbegrenzer und Fahrzeuge vorgenommen werden, für die das Personal entsprechend geschult ist (Abs. 2).
 (4) Folgende Prüfgeräte, Einrichtungen und Ausstattungen müssen neben der Ausrüstung nach § 11 zur Verfügung stehen:
-- - Prüfmittel für die Überprüfung der elektronischen und mechanischen Teile des zu prüfenden Geschwindigkeitsbegrenzers nach Angabe des jeweiligen Geschwindigkeitsbegrenzerherstellers oder des Fahrzeugherstellers
-- - Werkzeuge und weitere Meßgeräte nach Angabe des Geschwindigkeitsbegrenzerherstellers oder des Fahrzeugherstellers.
+- - Prüfmittel für die Überprüfung der elektronischen und mechanischen Teile des zu prüfenden Geschwindigkeitsbegrenzers nach Angabe des jeweiligen Geschwindigkeitsbegrenzerherstellers, Kontrollgeräteherstellers oder des Fahrzeugherstellers
+- - Werkzeuge und weitere Meßgeräte nach Angabe des Geschwindigkeitsbegrenzerherstellers, Kontrollgeräteherstellers oder des Fahrzeugherstellers.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40017970","since":"2001-04-25","amended_by":"BGBl. II Nr. 165/2001"} -->
+<!-- {"label":"§ 13","id":"NOR40050683","since":"2004-03-02","amended_by":"BGBl. II Nr. 101/2004"} -->
 
 **Prüfung von Geschwindigkeitsbegrenzern**
 § 13. (1) Jede Prüfung des Geschwindigkeitsbegrenzers im Sinne des § 24a Abs. 4 KFG 1967 hat sich darauf zu erstrecken, ob Einbau, Zustand, Meßgenauigkeit und Arbeitsweise des Geschwindigkeitsbegrenzers die richtige Wirkung ergeben.
-(2) Die Prüfung ist nach Vorgaben und unter Zuhilfenahme der Prüfgeräte des Geschwindigkeitsbegrenzerherstellers oder des Fahrzeugherstellers durchzuführen.
-(3) Nach jeder Prüfung des Geschwindigkeitsbegrenzers ist ein Prüfnachweis gemäß Anlage 7 (Anm.: Anlage 7 nicht darstellbar) auszustellen. Maßnahmen zur Verhinderung unerlaubter Eingriffe sind festzuhalten.
-(4) Die Bescheinigung über die Überprüfung des Geschwindigkeitsbegrenzers hat durch das am Fahrtschreiber/Kontrollgerät oder in dessen Nähe angebrachte, leicht zugängliche Einbauschild zu erfolgen. Dieses Einbauschild ist um die Angabe der eingestellten Geschwindigkeit v tief set zu ergänzen.
-(5) Bei Geschwindigkeitsbegrenzern, deren eingestellte Geschwindigkeit v tief set niedriger ist als die nach § 24a KFG 1967 zulässige, ist im Fahrerhaus an gut sichtbarer Stelle ein Schild mit der eingestellten Geschwindigkeit v tief set anzubringen.
-(6) Die überprüfende Stelle hat das Verzeichnis gemäß § 11 Abs. 5 mit der Angabe der eingestellten Geschwindigkeit v tief set zu ergänzen.
+(2) Die Prüfung ist nach Vorgaben und unter Zuhilfenahme der Prüfgeräte des Geschwindigkeitsbegrenzerherstellers, Kontrollgeräteherstellers oder des Fahrzeugherstellers durchzuführen.
+(3) Nach jeder Prüfung des Geschwindigkeitsbegrenzers ist ein Prüfnachweis auszustellen. Die Inhalte des Prüfnachweises müssen dem Muster der Anlage 7 entsprechen. Maßnahmen zur Verhinderung unerlaubter Eingriffe sind darin festzuhalten.
+(4) Die Bescheinigung über die Überprüfung des Geschwindigkeitsbegrenzers hat durch das am Fahrtschreiber/Kontrollgerät oder in dessen Nähe angebrachte, leicht zugängliche Einbauschild zu erfolgen. Dieses Einbauschild ist um die Angabe der eingestellten Geschwindigkeit vset zu ergänzen.
+(5) Bei Geschwindigkeitsbegrenzern, deren eingestellte Geschwindigkeit vset niedriger ist als die nach § 24a KFG 1967 zulässige, ist im Fahrerhaus an gut sichtbarer Stelle ein Schild mit der eingestellten Geschwindigkeit vset anzubringen.
+(6) Die überprüfende Stelle hat das Verzeichnis gemäß § 11 Abs. 5 mit der Angabe der eingestellten Geschwindigkeit vset zu ergänzen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40017971","since":"2001-04-25","amended_by":"BGBl. II Nr. 165/2001"} -->
@@ -402,13 +409,14 @@ Die für die ordnungsgemäße Durchführung der Prüfungen geeigneten Personen m
 (8) Zum Zeitpunkt des Inkrafttretens dieser Verordnung bereits gemäß § 57 Abs. 4 KFG 1967 oder gemäß § 57a Abs. 2 KFG 1967 ermächtigte Ziviltechniker, Vereine oder Gewerbetreibende müssen erst am 1. April 2002 über alle jeweils erforderlichen Einrichtungen gemäß Anlage 2a verfügen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40017974","since":"2001-04-25","amended_by":"BGBl. II Nr. 165/2001"} -->
+<!-- {"label":"§ 17","id":"NOR40050684","since":"2004-03-02","amended_by":"BGBl. II Nr. 101/2004"} -->
 
 **Inkrafttreten**
 § 17. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung, frühestens jedoch mit 1. März 1998 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung treten § 1d Abs. 2, 3 und 4, § 19c, § 19d Abs. 2 bis 7, § 19e sowie die §§ 26c und 28a einschließlich der Anlagen 3m, 4b, 4c, 4d und 4e der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399, idF BGBl. II Nr. 427/1997 außer Kraft und in § 67 Abs. 1 Z 1.11.1 und Z 1.11.2 der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399, idF BGBl. II Nr. 427/1997 entfällt jeweils die Wortfolge „gemäß § 19c Abs. 2”.
 (3) § 3 Abs. 2 und Abs. 3, jeweils in der Fassung BGBl. II Nr. 165/2001, treten mit 1. Juli 2001 in Kraft.
 (4) § 2 Abs. 1 und § 2 Abs. 2 erster Satz, jeweils in der Fassung BGBl. II Nr. 165/2001, treten mit 1. Jänner 2002 in Kraft. § 8 Abs. 4, in der Fassung BGBl. II Nr. 165/2001, tritt hinsichtlich der Anhebung auf 20 S mit 1. Mai 2001 und hinsichtlich der Umstellung auf Euro mit 1. Jänner 2002 in Kraft.
+(5) Anlage 6 in der Fassung BGBl. II Nr. 101/2004 tritt mit 1. März 2004 in Kraft. § 3 Abs. 1a in der Fassung BGBl. II Nr. 101/2004 tritt mit 1. Juli 2004 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12158740","since":"1998-03-13"} -->
@@ -425,7 +433,7 @@ gedruckte Form des BGBl. verwiesen.)
 gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 2a
-<!-- {"label":"Anl. 2a","id":"NOR40017976","since":"2001-04-25","amended_by":"BGBl. II Nr. 165/2001"} -->
+<!-- {"label":"Anl. 2a","id":"NOR40050685","since":"2004-03-02","amended_by":"BGBl. II Nr. 101/2004"} -->
 
 Anlage 2a
 (§ 1 Abs. 1, § 4)
@@ -446,7 +454,7 @@ Digital anzeigende Messgeräte sowie Speichereinrichtungen müssen in Messschrit
   - e) Reibungskoeffizient:
 Der Reibungskoeffizient zwischen den Rollen und den Fahrzeugrädern darf unter allen Betriebsbedingungen nicht kleiner als 0,5 sein.
 - 4. ein Rollenbremsprüfstand gemäß Z 3, bei dem jedoch die Registriermöglichkeit der Bremskräfte und die Anzeige der Pedalkraft oder des bei Druckluftbremsen eingesteuerten Überdruckes nicht erforderlich sind, oder ein wenigstens gleichwertiger Plattenbremsprüfstand; die Anzeige des Messwertes während der Prüfung eines Anhängers muss vom Lenkerplatz des Zugfahrzeuges aus nicht ablesbar sein; (nicht erforderlich für die besondere Überprüfung)
-- 5. ein Rollenbremsprüfstand gemäß Z 3, bei dem jedoch die Registriermöglichkeit der Bremskräfte nicht erforderlich ist, oder ein mindestens gleichwertiger Plattenbremsprüfstand; (nicht erforderlich für die besondere Überprüfung)
+- 5. ein Rollenbremsprüfstand gemäß Z 3, bei dem jedoch die Registriermöglichkeit der Bremskräfte und der Pedalkraft nicht erforderlich ist, oder ein mindestens gleichwertiger Plattenbremsprüfstand (nicht erforderlich für die besondere Überprüfung);
 - 6. ein schreibendes Bremsverzögerungsmessgerät; bei Messgeräten mit nicht kontinuierlicher Erfassung der Messgrößen müssen diese mindestens 10-mal pro Sekunde erfasst werden;
 - 7. Einrichtungen für die Prüfung von Druckluftbremsanlagen;
 - 8. eine Wiegeeinrichtung zur Bestimmung der Achslasten (wahlweise Wiegeeinrichtungen zur Bestimmung von zwei Radlasten);
@@ -458,7 +466,7 @@ Der Reibungskoeffizient zwischen den Rollen und den Fahrzeugrädern darf unter a
 - 14. ein zur Ermittlung des Absorptionsbeiwertes gemäß Z 8.2.2 des Mängelkataloges (Anlage 6) geeignetes Trübungsmessgerät, das einer vom Bundesminister für Verkehr, Innovation und Technologie als geeignet anerkannten Type oder einer Type mit EWG-Bauartzulassung angehört;
 - 15. ein Scheinwerfereinstellgerät, das die Einstellung und die Prüfung der Einstellung der Scheinwerfer nach den Bestimmungen für die Einstellung von Scheinwerfern an Kraftfahrzeugen erlaubt (Richtlinie 76/756/EWG); die Hell/Dunkelgrenze muss bei Tageslicht (ohne direkte Sonneneinstrahlung) leicht erkennbar sein;
 - 16. ein Gerät für das Messen der Profiltiefe der Reifen;
-- 17. ein Gerät zur Prüfung der Bremsflüssigkeit (optional);
+- 17. ein Gerät zur Prüfung der Bremsflüssigkeit;
 - 18. ein Plakettenstanzgerät.
 Geräte nach Z 11, Z 12 und Z 14 müssen durch einen vom Landeshauptmann anerkannten Fachbetrieb für die Wartung und Kalibrierung von solchen Geräten, durch einen befugten Ziviltechniker oder eine staatlich akkreditierte Prüfstelle, eine staatlich akkreditierte Überwachungsstelle oder eine staatlich akkreditierte Kalibrierstelle überprüft sein; die Überprüfung darf nicht mehr als ein Jahr zurückliegen. Für jedes Gerät ist ein Betriebsbuch zu führen, in das die Ergebnisse der Überprüfungen und Kalibrierungen einzutragen sind. Das Betriebsbuch ist zwei Jahre, gerechnet vom Tag der letzten Eintragung an, aufzubewahren und auf Verlangen der Ermächtigungsbehörde dieser vorzulegen.
 Geräte nach Z 10, Z 11 und Z 12 können zu einem Gerät zusammengefasst werden.
@@ -2295,6 +2303,12 @@ Fahrzeuggenehmigung
 entsprechend SM,VM
 Anmerkung:
 Eintragung von “-” unter Spalte “Anlage 2” wenn Position nicht vorgesehen
+
+## Anl. 6a
+<!-- {"label":"Anl. 6a","id":"NOR40050687","since":"2004-03-02","amended_by":"BGBl. II Nr. 101/2004"} -->
+
+**Anlage 6a**
+(Anm.: Anlage 6a ist als PDF dokumentiert.)
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR12158746","since":"1998-03-13"} -->
