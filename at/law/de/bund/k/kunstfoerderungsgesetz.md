@@ -33,7 +33,7 @@ language_status: "official"
 (4) Ein der Bedeutung der zeitgenössischen Kunst angemessener Anteil der Förderungsmittel ist für diesen Bereich des künstlerischen Schaffens und seine Veröffentlichung oder Präsentation zu verwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12122372","since":"1988-03-19"} -->
+<!-- {"label":"§ 3","id":"NOR12126790","since":"1997-08-15","amended_by":"BGBl. I Nr. 95/1997"} -->
 
 Arten der Förderung
 § 3. (1) Arten der Förderung im Sinne dieses Bundesgesetzes sind:
@@ -43,9 +43,10 @@ Arten der Förderung
 - 4. Annuitäten-, Zinsen- und Kreditkostenzuschüsse,
 - 5. die Vergabe von Stipendien (insbesondere von Studienaufenthalten im Ausland),
 - 6. die Erteilung von Aufträgen zur Herstellung von Werken der zeitgenössischen Kunst,
-- 7. die Vergabe von Staats-, Würdigungs- und Förderungspreisen sowie Prämien für hervorragende künstlerische Leistungen und
-- 8. sonstige Geld- und Sachzuwendungen.
+- 7. die Vergabe von Staats-, Würdigungs- und Förderungspreisen sowie Prämien und Preise für hervorragende künstlerische Leistungen
+und 8. sonstige Geld- und Sachzuwendungen.
 (2) Sofern Einrichtungen der Bundesschulen gegen jederzeitigen Widerruf für künstlerische Zwecke überlassen werden, darf diese Überlassung unentgeltlich erfolgen.
+(3) Stipendien im Sinne des Abs. 1 Z 5 und Preise im Sinne des Abs. 1 Z 7 sind von der Einkommensteuer befreit. Dies gilt auch für im Grunde und der Höhe nach vergleichbare Leistungen auf Grund von landesgesetzlichen Vorschriften sowie für Stipendien und Preise, die unter vergleichbaren Voraussetzungen von nationalen und internationalen Förderungsinstitutionen vergeben werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12122373","since":"1988-03-19"} -->
@@ -101,7 +102,15 @@ Arten der Förderung
 § 11. Die durch dieses Bundesgesetz unmittelbar veranlaßten Schriften sind von den Stempelgebühren befreit.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12122381","since":"1988-03-19"} -->
+<!-- {"label":"§ 12","id":"NOR12126791","since":"1997-08-15","amended_by":"BGBl. I Nr. 95/1997"} -->
 
-Vollziehung
-§ 12. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Unterricht, Kunst und Sport, hinsichtlich des § 8 der Bundesminister für Unterricht, Kunst und Sport im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich des § 11 der Bundesminister für Finanzen betraut.
+**Vollziehung**
+§ 12. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. Hinsichtlich des § 8 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen,
+- 2. hinsichtlich des § 3 Abs. 3, des § 11 und des § 13 der Bundesminister für Finanzen,
+- 3. im übrigen der Bundeskanzler.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12126792","since":"1997-08-15","amended_by":"BGBl. I Nr. 95/1997"} -->
+
+§ 13. § 3 Abs. 3 ist auf Zeiträume ab dem 1. Jänner 1991 anzuwenden.
