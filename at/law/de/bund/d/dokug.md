@@ -21,10 +21,10 @@ language_status: "official"
 (2) Die Träger von Krankenanstalten sind weiters zur Erfassung von ausgewählten medizinischen Einzelleistungen auf der Grundlage eines vom Bundesminister für soziale Sicherheit und Generationen unter Anpassung an den jeweiligen Stand der medizinischen Wissenschaft herauszugebenden Leistungskataloges verpflichtet. Umfang und Inhalt der Leistungserfassung haben den Erfordernissen der leistungsorientierten Krankenanstaltenfinanzierung Rechnung zu tragen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40015127","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 2","id":"NOR40048305","since":"2004-01-01","amended_by":"BGBl. I Nr. 144/2003"} -->
 
-§ 2. (1) Die Träger von Krankenanstalten haben auf der Grundlage der im § 1 Abs. 1 und 2 genannten Klassifikationen bis zum 31. März jeden Jahres für das vorangegangene Kalenderjahr dem Bundesministerium für soziale Sicherheit und Generationen einen Bericht vorzulegen.
-(2) Die Träger von Krankenanstalten, die über Landesfonds abgerechnet werden, haben keinen Bericht gemäß Abs. 1 vorzulegen. Diese Krankenanstalten haben zu den in den landesgesetzlichen Bestimmungen über die Finanzierung durch den Landesfonds festgelegten Terminen Berichte dem Land oder dem Landesfonds vorzulegen.
+§ 2. (1) Die Träger von Krankenanstalten, die nicht über Landesfonds abgerechnet werden, haben auf der Grundlage der im § 1 Abs. 1 und 2 genannten Klassifikationen bis zum 31. März jeden Jahres für das vorangegangene Kalenderjahr dem Bundesminister für Gesundheit und Frauen einen auf Vollständigkeit und Plausibilität geprüften Bericht gemeinsam mit dem Bericht gemäß § 8 des Hauptstückes C vorzulegen.
+(2) Die Träger von Krankenanstalten, die über Landesfonds abgerechnet werden, haben auf der Grundlage der im § 1 Abs. 1 und 2 genannten Klassifikationen bis zum 30. April jeden Jahres für das vorangegangene Kalenderjahr dem Landeshauptmann einen auf Vollständigkeit und Plausibilität geprüften Bericht gemeinsam mit den Berichten gemäß § 7 Abs. 2 des Hauptstückes C vorzulegen. Die Einbindung der Landesfonds in diese Datenübermittlung ist zulässig. Weiters haben diese Krankenanstalten zu den in den landesgesetzlichen Bestimmungen über die Finanzierung durch den Landesfonds festgelegten Terminen Berichte dem Land oder dem Landesfonds vorzulegen.
 (3) Die Berichte gemäß Abs. 1 und 2 und gemäß § 3 haben in maschinenlesbarer Form zu erfolgen und die Diagnosen der im Berichtszeitraum aus stationärer Behandlung entlassenen, verstorbenen oder in andere Krankenanstalten überstellten Pfleglinge sowie die während des stationären Aufenthaltes erbrachten ausgewählten medizinischen Einzelleistungen zu beinhalten. Weiters kann die Verordnung gemäß § 4 vorsehen, dass diese Berichte auch die Daten gemäß § 2 Abs. 4 Z 1 lit. a, b, d bis g, i und j sowie Z 2 lit. d für die am Ende eines Berichtzeitraumes in der Krankenanstalt verbleibenden Pfleglinge zu enthalten haben.
 (4) Der Bericht pro stationärem Krankenhausaufenthalt hat zu enthalten:
 - 1. Administrative Daten:
@@ -47,14 +47,13 @@ language_status: "official"
   - d) Verlegungen innerhalb der Krankenanstalt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40015128","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40048306","since":"2004-01-01","amended_by":"BGBl. I Nr. 144/2003"} -->
 
-§ 3. (1) Die Länder (Landesfonds) haben Diagnosen- und Leistungsberichte gemäß § 2 Abs. 3 und 4 der über den Landesfonds abgerechneten Krankenanstalten an das Bundesministerium für soziale Sicherheit und Generationen für folgende Berichtszeiträume spätestens zu folgenden Terminen zu übermitteln:
-- 1. einen Bericht über das erste Quartal bis 31. Mai des laufenden Jahres,
-- 2. einen Bericht über das erste Halbjahr bis 30. September des laufenden Jahres,
-- 3. einen vorläufigen Jahresbericht bis 31. März des Folgejahres und
-- 4. einen endgültigen Jahresbericht bis 30. November des Folgejahres.
-(2) Diese Berichte haben je stationärem Aufenthalt weiters die Ergebnisse der Bepunktung im LKF-Kernbereich auf Grundlage des österreichweit einheitlichen Systems der leistungsorientierten Diagnosenfallgruppen zu beinhalten.
+§ 3. (1) Die dem Landeshauptmann gemäß § 2 Abs. 2 vorzulegenden Diagnosen- und Leistungsberichte sind vom Landeshauptmann auf Vollständigkeit und Plausibilität zu prüfen, allenfalls richtigzustellen und von diesem gemeinsam mit den Berichten gemäß § 7 des Hauptstückes C dem Bundesminister für Gesundheit und Frauen bis 31. Mai jeden Jahres für das vorangegangene Kalenderjahr in maschinenlesbarer Form vorzulegen. Die Einbindung der Landesfonds in diese Datenübermittlung und die Prüfung dieser Daten ist zulässig.
+(2) Die Länder (Landesfonds) haben Diagnosen- und Leistungsberichte gemäß § 2 Abs. 3 und 4 der über den Landesfonds abgerechneten Krankenanstalten an den Bundesminister für Gesundheit und Frauen für folgende Berichtszeiträume spätestens zu folgenden Terminen zu übermitteln:
+- 1. einen Bericht über das erste Quartal bis 31. Mai des laufenden Jahres und
+- 2. einen Bericht über das erste Halbjahr bis 30. September des laufenden Jahres.
+(3) Die Berichte gemäß Abs. 1 und 2 haben je stationärem Aufenthalt weiters die Ergebnisse der Bepunktung im LKF-Kernbereich auf Grundlage des österreichweit einheitlichen Systems der leistungsorientierten Diagnosenfallgruppen zu beinhalten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40015129","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
@@ -62,9 +61,9 @@ language_status: "official"
 § 4. Der Bundesminister für soziale Sicherheit und Generationen hat durch Verordnung nähere Bestimmungen über die Art der von den Trägern der Krankenanstalten sowie von den Ländern (Landesfonds) vorzunehmenden Datenübermittlung sowie über die Gliederung der Merkmale der im § 2 Abs. 4 genannten Daten und den konkreten Datensatzaufbau einschließlich Formatierung zu erlassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40015130","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40048307","since":"2004-01-01","amended_by":"BGBl. I Nr. 144/2003"} -->
 
-§ 5. (1) Der Bundesminister für soziale Sicherheit und Generationen hat die vorgelegten Jahresberichte dem Österreichischen Statistischen Zentralamt in maschinenlesbarer Form zwecks Erstellung einer länderbezogenen Statistik über die Krankenbewegung und deren Veröffentlichung im Gesundheitsstatistischen Jahrbuch zu übermitteln. Die Statistik hat die Krankheitsarten, gegliedert nach Altersgruppen, Geschlecht und Entlassungsart, sowie ausgewählte medizinische Einzelleistungen zu enthalten. Zur Sicherstellung der Anonymität sind Einzelfallkategorien durch entsprechend erweiterte Gliederungsbreiten auszuschließen.
+§ 5. (1) Der Bundesminister für Gesundheit und Frauen hat die vorgelegten Jahresberichte ohne die Berichte gemäß Hauptstück C der Bundesanstalt “Statistik Österreich” in maschinenlesbarer Form zwecks Erstellung einer länderbezogenen Statistik über die Krankenbewegung und deren Veröffentlichung im Gesundheitsstatistischen Jahrbuch zu übermitteln. Die Statistik hat die Krankheitsarten, gegliedert nach Altersgruppen, Geschlecht und Entlassungsart, sowie ausgewählte medizinische Einzelleistungen zu enthalten. Zur Sicherstellung der Anonymität sind Einzelfallkategorien durch entsprechend erweiterte Gliederungsbreiten auszuschließen.
 (2) Der Bundesminister für soziale Sicherheit und Generationen hat die vorgelegten Berichte dem Strukturfonds, den Ländern, den Landesfonds, dem Hauptverband der österreichischen Sozialversicherungsträger und den Trägern der Sozialversicherung auf begründetes Verlangen insoweit zu übermitteln, als dies zur Wahrnehmung der diesen obliegenden gesetzlichen Aufgaben erforderlich ist.
 
 ## § 6
@@ -77,19 +76,20 @@ language_status: "official"
 (3) Soweit zur Beurteilung der Modellversuche und als Grundlage für die in Abs. 2 genannten Entwicklungsarbeiten die Übermittlung von Daten erforderlich ist, können diesbezüglich entsprechende Regelungen im Rahmen der Vereinbarungen mit den an den Modellversuchen teilnehmenden Einrichtungen getroffen werden. Dabei dürfen Datenübermittlungen nur in anonymisierter Form und nur im notwendigen Ausmaß vorgesehen werden. Im Rahmen dieser Regelungen sind insbesondere der notwendige Datenumfang, der Datensatzaufbau, die zu verwendenden Datenträger und die Form der Datenübermittlung zu konkretisieren.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40015132","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 7","id":"NOR40048308","since":"2004-01-01","amended_by":"BGBl. I Nr. 144/2003"} -->
 
 **Hauptstück C**
 **Dokumentation von Statistik- und Kostendaten in Krankenanstalten**
-§ 7. (1) Die Träger von Krankenanstalten, die über Landesfonds abgerechnet werden, haben Statistikdaten über ihre Krankenanstalten und deren Kostenstellen, die das beschäftigte Personal (gegliedert nach Gruppen), die medizinisch-technische Ausstattung, die Gebarung und weitere Leistungsdaten betreffen, sowie die Sammel-Kostennachweise der Krankenanstalten und Kostennachweise der Kostenstellen - gegliedert nach Kostenartengruppen und Kostenarten - jährlich zu erfassen. Dem Landeshauptmann sind für das vorangegangene Kalenderjahr die Statistikdaten sowie der Kostenstellenplan bis 31. März jeden Jahres und die Kostendaten bis 30. April jeden Jahres in maschinenlesbarer Form zu melden. Bis zu den gleichen Terminen eines jeden Jahres sind von den Trägern der Krankenanstalten diese Daten dem Bundesministerium für soziale Sicherheit und Generationen als vorläufige Datenmeldungen in maschinenlesbarer Form vorzulegen.
-(2) 1. Die Statistikdaten über die Krankenanstalten und deren Kostenstellen gemäß Abs. 1 und der Kostenstellenplan sind vom Landeshauptmann zu prüfen, allenfalls richtigzustellen und von diesem dem Bundesministerium für soziale Sicherheit und Generationen bis 30. April jeden Jahres für das vorangegangene Kalenderjahr in maschinenlesbarer Form vorzulegen.
-2. Die Sammel-Kostennachweise der Krankenanstalten, gegliedert nach Kostenartengruppen und Kostenarten, sowie über Verlangen des Bundesministeriums für soziale Sicherheit und Generationen die Kostennachweise der Kostenstellen, gegliedert nach Kostenartengruppen und Kostenarten, und die Kostenstellenbeschreibungen sind vom Landeshauptmann zu prüfen, allenfalls richtigzustellen und von diesem dem Bundesministerium für soziale Sicherheit und Generationen bis 31. Mai jeden Jahres für das vorangegangene Kalenderjahr in maschinenlesbarer Form vorzulegen.
-(3) Als Grundlage für die Erfassung und Meldung der Statistik- und Kostendaten haben die Träger der in Abs. 1 genannten Krankenanstalten ein bundeseinheitliches Statistik- und Kostenrechnungssystem anzuwenden. Der Bundesminister für soziale Sicherheit und Generationen hat durch Verordnung nähere Bestimmungen über dieses System zu erlassen. Weiters hat der Bundesminister für soziale Sicherheit und Generationen unter Bedachtnahme auf Realisierbarkeit, Zweckmäßigkeit und Wirtschaftlichkeit durch Verordnung nähere Bestimmungen über die zu meldenden Statistik- und Kostendaten sowie über die Art der von den Trägern der Krankenanstalten vorzunehmenden Datenübermittlung und den konkreten Datensatzaufbau einschließlich Formatierung zu erlassen.
+§ 7. (1) Die Träger von Krankenanstalten, die über Landesfonds abgerechnet werden, haben Statistikdaten über ihre Krankenanstalten und deren Kostenstellen, die das beschäftigte Personal (gegliedert nach Gruppen), die medizinisch-technische Ausstattung, die Gebarung und weitere Leistungsdaten betreffen sowie die Sammel-Kostennachweise der Krankenanstalten und Kostennachweise der Kostenstellen - gegliedert nach Kostenartengruppen und Kostenarten - und weiters die erforderlichen Daten für einen kalkulatorischen Anhang jährlich zu erfassen.
+(2) Dem Landeshauptmann sind von den Trägern der Krankenanstalten gemäß Abs. 1 für das vorangegangene Kalenderjahr die Statistikdaten über die Krankenanstalten und deren Kostenstellen, die Kostenstellenpläne, die Sammel-Kostennachweise der Krankenanstalten -
+gegliedert nach Kostenartengruppen und Kostenarten -, die Kostennachweise der Kostenstellen - gegliedert nach Kostenartengruppen - sowie die Daten zum kalkulatorischen Anhang auf Vollständigkeit und Plausibilität geprüft gemeinsam mit dem Bericht gemäß § 2 Abs. 2 des Hauptstückes A bis 30. April jeden Jahres in maschinenlesbarer Form zu melden. Auf Verlangen des Bundesministers für Gesundheit und Frauen sind dem Landeshauptmann weiters auch die Kostennachweise von Kostenstellen - gegliedert nach Kostenarten -, Kostenstellenbeschreibungen und ausgewählte Kostenarten des Sammel-Kostennachweises auch auf tieferen Gliederungsebenen zu melden. Der Landeshauptmann hat die ihm gemeldeten Daten auf Vollständigkeit und Plausibilität zu prüfen, allenfalls richtigzustellen und gemeinsam mit dem Bericht gemäß § 2 Abs. 2 des Hauptstückes A dem Bundesminister für Gesundheit und Frauen bis 31. Mai jeden Jahres für das vorangegangene Kalenderjahr in maschinenlesbarer Form vorzulegen. Die Einbindung der Landesfonds in diese Datenübermittlung und die Prüfung dieser Daten ist zulässig.
+(3) Dem Landeshauptmann sind von den Trägern der Krankenanstalten gemäß Abs. 1 für das vorangegangene Kalenderjahr die Daten zur Einnahmenstruktur und die Daten hinsichtlich der Gebarung laut Rechnungsabschluss auf Vollständigkeit und Plausibilität geprüft bis 30. Juni jeden Jahres in maschinenlesbarer Form zu melden. Der Landeshauptmann hat die ihm gemeldeten Daten auf Vollständigkeit und Plausibilität zu prüfen, allenfalls richtigzustellen und dem Bundesminister für Gesundheit und Frauen bis 31. Juli jeden Jahres für das vorangegangene Kalenderjahr in maschinenlesbarer Form vorzulegen. Die Einbindung der Landesfonds in diese Datenübermittlung und die Prüfung dieser Daten ist zulässig.
+(4) Als Grundlage für die Erfassung und Meldung der Statistik- und Kostendaten haben die Träger der in Abs. 1 genannten Krankenanstalten ein bundeseinheitliches Statistik- und Kostenrechnungssystem anzuwenden. Der Bundesminister für Gesundheit und Frauen hat unter Bedachtnahme auf Realisierbarkeit, Zweckmäßigkeit und Wirtschaftlichkeit durch Verordnung nähere Bestimmungen über die zu meldenden Statistik- und Kostendaten sowie über die Art der von den Trägern der Krankenanstalten vorzunehmenden Datenübermittlung und den konkreten Datensatzaufbau einschließlich Formatierung zu erlassen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40015133","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 8","id":"NOR40048309","since":"2004-01-01","amended_by":"BGBl. I Nr. 144/2003"} -->
 
-§ 8. (1) Die Träger von Krankenanstalten, die nicht unter die Bestimmungen des § 7 fallen, haben Statistikdaten über ihre Krankenanstalten, die das beschäftigte Personal (gegliedert nach Gruppen), die medizinisch-technische Ausstattung und weitere Leistungsdaten betreffen, jährlich zu erfassen und dem Bundesministerium für soziale Sicherheit und Generationen bis 28. Februar jeden Jahres für das vorangegangene Kalederjahr (Anm.: richtig: Kalenderjahr) einen entsprechenden Bericht in maschinenlesbarer Form vorzulegen.
+§ 8. (1) Die Träger von Krankenanstalten, die nicht unter die Bestimmungen des § 7 fallen, haben Statistikdaten über ihre Krankenanstalten, die das beschäftigte Personal (gegliedert nach Gruppen), die medizinisch-technische Ausstattung und weitere Leistungsdaten betreffen, jährlich zu erfassen und dem Bundesminister für Gesundheit und Frauen bis 31. März jeden Jahres für das vorangegangene Kalenderjahr einen entsprechenden auf Vollständigkeit und Plausibilität geprüften Bericht gemeinsam mit dem Bericht gemäß § 2 Abs. 1 des Hauptstückes A in maschinenlesbarer Form vorzulegen.
 (2) Der Bundesminister für soziale Sicherheit und Generationen hat durch Verordnung nähere Bestimmungen über die zu erfassenden und zu meldenden Statistikdaten sowie über die Art der von den Trägern der Krankenanstalten vorzunehmenden Datenübermittlung und den konkreten Datensatzaufbau einschließlich Formatierung zu erlassen.
 
 ## § 8a
@@ -107,11 +107,11 @@ language_status: "official"
 (3) Der Bundesminister für soziale Sicherheit und Generationen kann durch Verordnung nähere Bestimmungen über die zu erfassenden Daten, die zur Datenerfassung und -übermittlung Verpflichteten, die Form und die Termine für die Datenübermittlung erlassen sowie festlegen, an wen die Datenübermittlung zu erfolgen hat.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40015136","since":"2002-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 10","id":"NOR40048310","since":"2004-01-01","amended_by":"BGBl. I Nr. 144/2003"} -->
 
 **Hauptstück E**
 **Strafbestimmung**
-§ 10. Die Träger der Krankenanstalten, die den gemäß § 8 auferlegten Verpflichtungen nicht nachkommen, begehen, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und sind mit einer Geldstrafe bis zu 2 180 Euro zu bestrafen.
+§ 10. Die Träger von nicht über Landesfonds finanzierten Krankenanstalten, die den gemäß §§ 1, 2 oder 8 auferlegten Verpflichtungen oder den Verpflichtungen gemäß §§ 4 oder 8 des Privatkrankenanstalten-Finanzierungsfondsgesetzes, BGBl. I Nr. 42/2002, nicht nachkommen, begehen, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und sind mit einer Geldstrafe bis zu 5 000 Euro zu bestrafen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12140368","since":"1997-01-01"} -->
