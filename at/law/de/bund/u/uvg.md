@@ -126,13 +126,12 @@ language_status: "official"
 § 14. Der Beschluß, mit dem die Vorschüsse bewilligt werden, ist dem Kind, dem Jugendwohlfahrtsträger, soweit er das Kind nicht ohnedies vertritt, dem Unterhaltsschuldner, dem Präsidenten des Oberlandesgerichts und dem Zahlungsempfänger zuzustellen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40281691","since":"1985-11-07"} -->
+<!-- {"label":"§ 15","id":"NOR12033659","since":"1990-01-01","amended_by":"BGBl. Nr. 654/1989"} -->
 
 **Rechtsmittel**
 § 15. (1) Beschlüsse im Verfahren über die Gewährung von Vorschüssen können von den Beteiligten nur mit Rekurs angefochten werden. Der Bund übt sein Rekursrecht durch den Präsidenten des Oberlandesgerichts aus.
 (2) Der Rekurs kann nicht auf Umstände gestützt werden, die den Grund oder die Höhe des Unterhaltsanspruchs des Kindes betreffen, es sei denn, daß solche Umstände Tatbestandsmerkmale des § 4 Z 2 oder 3 oder des § 7 Abs. 1 sind.
-(3) Der Rekurs an den Obersten Gerichtshof ist unzulässig.
-(BGBl. Nr. 278/1980, Art. I Z 11)
+(3) Der Revisionsrekurs unterliegt nicht der Beschränkung des § 14 Abs. 2 Z 1 AußStrG.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12033660","since":"1985-11-07"} -->
