@@ -34,9 +34,9 @@ von der politischen Bezirksbehörde, im Amtsgebiet einer Bundespolizeibehörde v
 § 3. Der Kreditwerber kann das für die Vermittlung eines Darlehens Geleistete mit Ausnahme der notwendigen, mit seinem Einverständnis bestrittenen Barauslagen binnen einem Jahr zurückfordern, wenn die Kreditgewährung aus einem nicht auf Seite des Kreditwerbers liegenden Grund unterblieben ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40255291","since":"1933-03-21"} -->
+<!-- {"label":"§ 4","id":"NOR12041708","since":"1936-12-29","amended_by":"BGBl. Nr. 445/1936"} -->
 
-§ 4. (1) Gegenleistungen der im § 1, lit. a, bezeichneten Art können insoweit zurückgefordert werden, als sie im Verhältnis zur Leistung des Kreditgebers oder des Vermittlers übermäßig sind (§ 2). Der Rückforderungsanspruch verjährt in drei Jahren seit der letzten Zahlung.
+§ 4. (1) Gegenleistungen der im § 1, lit. a, bezeichneten Art können insoweit zurückgefordert werden, als sie im Verhältnis zur Leistung des Kreditgebers oder des Vermittlers übermäßig sind (§ 2). Der Rückforderungsanspruch verjährt in einem Jahr seit der letzten Zahlung.
 (2) Ist ein Rechtsstreit über einen Rückforderungsanspruch gegen den Kreditgeber anhängig und der Anspruch ausreichend bescheinigt oder ist ein Rückforderungsanspruch gegen den Kreditgeber mit Erfolg geltend gemacht worden, so kann der Kreditgeber seine Forderung durch Kündigung nicht früher fällig machen, als zwei Jahre vom Tage der gerichtlichen Geltendmachung des Rückforderungsanspruches an gerechnet, es sei denn, daß der Schuldner mit mehr als einer der vertragsmäßig wiederkehrenden Leistungen im Rückstand bleibt.
 (3) Ist ein Rechtsstreit über einen Rückforderungsanspruch anhängig und der Anspruch ausreichend bescheinigt, so kann ein gleichzeitig anhängiger Rechtsstreit zwischen den gleichen Parteien über eine Leistung aus dem Kreditgeschäft oder aus der Vermittlung unterbrochen und in einem vom Kreditgeber oder Vermittler gegen den Schuldner betriebenen Vollstreckungsverfahren wegen einer solchen Leistung die Exekution aufgeschoben werden, bis über den Rückforderungsanspruch rechtskräftig entschieden ist.
 
@@ -46,7 +46,7 @@ von der politischen Bezirksbehörde, im Amtsgebiet einer Bundespolizeibehörde v
 § 5. Abreden, wodurch die Geltendmachung eines Rückforderungsanspruches nach § 3 oder § 4 verhindert oder erschwert werden soll, sind nichtig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40255292","since":"1933-03-21"} -->
+<!-- {"label":"§ 6","id":"NOR12041710","since":"1936-12-29","amended_by":"BGBl. Nr. 445/1936"} -->
 
 § 6. (1) Die Bestimmung des § 1, lit. b, dieser Verordnung findet auf Handlungen, die nach dem Inkrafttreten der Verordnung begangen werden, auch dann Anwendung, wenn das dem Anspruch zugrunde liegende Rechtsgeschäft vor dem Inkrafttreten der Verordnung abgeschlossen worden ist.
-(2) Die Bestimmungen der §§ 4 und 5 sind dem Kreditgeber gegenüber auch auf Rechtsgeschäfte anzuwenden, die vor dem Inkrafttreten der Verordnung abgeschlossen worden sind; doch können länger als drei Jahre zurückliegende Gegenleistungen aus solchen Rechtsgeschäften nicht zurückgefordert werden.
+(2) Die Bestimmungen der §§ 4 und 5 sind dem Kreditgeber gegenüber auch auf Rechtsgeschäfte anzuwenden, die vor dem Inkrafttreten der Verordnung abgeschlossen worden sind; doch können vor dem Inkrafttreten dieser Verordnung zurückliegende Gegenleistungen aus solchen Rechtsgeschäften nicht zurückgefordert werden.
