@@ -59,21 +59,21 @@ Fachkundige Aufsicht
 (2) Die Meldung nach Abs. 1 hat Angaben über die genaue Lage der Arbeitsstelle, die Art und den Umfang der Arbeiten, den Zeitpunkt, an dem mit den Arbeiten begonnen werden soll, die ungefähre Zahl der Arbeitnehmer, die in Druckluft beschäftigt werden sollen, die voraussichtliche Dauer der Arbeiten und den höchsten Überdruck, unter dem voraussichtlich gearbeitet wird, zu enthalten. Ferner sind in der Meldung der Name der fachkundigen Aufsichtsperson sowie Name und Anschrift des ermächtigten Arztes anzugeben; dies gilt auch für den Stellvertreter jeder dieser Personen. Der Meldung sind Pläne und technische Beschreibungen anzuschließen, die einen Überblick über die Arbeitsstelle sowie über die Anlagen und Geräte für Arbeiten in Druckluft geben.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12096637","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 8","id":"NOR40057662","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Verwendung von Arbeitnehmern
-§ 8. (1) Zu Arbeiten in Druckluft dürfen nur männliche Arbeitnehmer herangezogen werden, die das 21. Lebensjahr vollendet haben und für diese Arbeiten in gesundheitlicher Hinsicht geeignet sind. Arbeitnehmer, die das 40. Lebensjahr vollendet und Arbeiten in Druckluft noch nicht ausgeführt haben, dürfen bei solchen Arbeiten nicht verwendet werden. Bei Arbeiten in Druckluft dürfen Arbeitnehmer, die das 45. Lebensjahr vollendet haben, nur beschäftigt werden, wenn sie nach Erreichung des 40. Lebensjahres wiederholt bei solchen Arbeiten tätig waren und der ermächtigte Arzt zustimmt. Nach Vollendung des 50. Lebensjahres dürfen Arbeitnehmer bei Arbeiten in Druckluft nicht mehr verwendet werden.
-(2) Auf Personen der fachkundigen Aufsicht und auf sonstige Aufsichtspersonen, die nach Erreichung des 40. Lebensjahres wiederholt bei solchen Arbeiten tätig waren, sind die Altersgrenzen nach Abs. 1 zweiter bis vierter Satz nicht anzuwenden, wenn der ermächtigte Arzt die Tätigkeit solcher Personen in Druckluft als unbedenklich bezeichnet. Soweit die gesundheitliche Eignung nach Abs. 1 gegeben ist, dürfen auch weibliche Arbeitnehmer, die das 21. Lebensjahr vollendet haben, als Aufsichtspersonen tätig sein oder andere Arbeiten, die zumindest keine höhere körperliche Beanspruchung erfordern, in Druckluft ausführen.
+**Verwendung von Arbeitnehmern**
+§ 8. (1) Zu Arbeiten in Druckluft dürfen nur Arbeitnehmer herangezogen werden, die das 21. Lebensjahr vollendet haben und für diese Arbeiten in gesundheitlicher Hinsicht geeignet sind. Arbeitnehmer, die das 40. Lebensjahr vollendet und Arbeiten in Druckluft noch nicht ausgeführt haben, dürfen bei solchen Arbeiten nicht verwendet werden. Bei Arbeiten in Druckluft dürfen Arbeitnehmer, die das 45. Lebensjahr vollendet haben, nur beschäftigt werden, wenn sie nach Erreichung des 40. Lebensjahres wiederholt bei solchen Arbeiten tätig waren und der ermächtigte Arzt zustimmt. Nach Vollendung des 50. Lebensjahres dürfen Arbeitnehmer bei Arbeiten in Druckluft nicht mehr verwendet werden.
+(2) Auf Personen der fachkundigen Aufsicht und auf sonstige Aufsichtspersonen, die nach Erreichung des 40. Lebensjahres wiederholt bei solchen Arbeiten tätig waren, sind die Altersgrenzen nach Abs. 1 zweiter bis vierter Satz nicht anzuwenden, wenn der ermächtigte Arzt die Tätigkeit solcher Personen in Druckluft als unbedenklich bezeichnet.
 (3) Vor Aufnahme der Arbeiten in Druckluft hat die fachkundige Aufsichtsperson oder deren Stellvertreter die Arbeitnehmer über ihr Verhalten bei diesen Arbeiten und über die mit diesen verbundenen Gefahren eingehend und in verständlicher Art zu unterweisen. Besonders ist auch darauf hinzuweisen, daß Arbeitnehmer nach Erkrankungen, insbesondere nach Drucklufterkrankungen oder Erkältungen, nur mit Zustimmung des ermächtigten Arztes die Arbeit in Druckluft wieder aufnehmen dürfen. Dies gilt auch in jenen Fällen, in denen Arbeitnehmer bei ihrer Arbeit von Unwohlsein befallen wurden. Nach Erfordernis, mindestens jedoch in Abständen von sechs Monaten, sowie insbesondere nach Ereignissen, die sich erfahrungsgemäß auf den gesundheitlichen Zustand der Arbeitnehmer nachteilig auszuwirken vermögen, ist die Unterweisung zu wiederholen. Über die Unterweisungen sind Aufzeichnungen zu führen.
-(4) Jedem Arbeitnehmer sind ein Merkblatt für Arbeiten in Druckluft, das mindestens die Ausführungen im Anhang 1 enthält und ein Ausweis über die Beschäftigung bei solchen Arbeiten nach Anhang 2 (Anm.: Anhang nicht darstellbar) auszuhändigen. Der Ausweis darf erst ausgestellt werden, wenn die schriftliche Bescheinigung des ermächtigten Arztes über die gesundheitliche Eignung für Arbeiten in Druckluft vorliegt. Die Arbeitnehmer haben diesen Ausweis, wenn sie sich außerhalb der Stelle befinden, an der Druckluftarbeiten ausgeführt werden, stets bei sich zu tragen.
+(4) Jedem Arbeitnehmer sind ein Merkblatt für Arbeiten in Druckluft, das mindestens die Ausführungen im Anhang 1 enthält und ein Ausweis über die Beschäftigung bei solchen Arbeiten nach Anhang 2 auszuhändigen. Der Ausweis darf erst ausgestellt werden, wenn die schriftliche Bescheinigung des ermächtigten Arztes über die gesundheitliche Eignung für Arbeiten in Druckluft vorliegt. Die Arbeitnehmer haben diesen Ausweis, wenn sie sich außerhalb der Stelle befinden, an der Druckluftarbeiten ausgeführt werden, stets bei sich zu tragen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12096638","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 9","id":"NOR40057663","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Gesundheitliche Eignung der Arbeitnehmer
+**Gesundheitliche Eignung der Arbeitnehmer**
 § 9. (1) Die gesundheitliche Eignung für Arbeiten in Druckluft ist vom ermächtigten Arzt nach durchgeführter Untersuchung (§ 49 Abs. 1) schriftlich zu bescheinigen. Wird zur abschließenden Beurteilung der gesundheitlichen Eignung eine Probeschleusung als notwendig erachtet, so ist zunächst eine Bescheinigung für diese auszustellen und erst nach ordnungsgemäßem Verlauf der Probeschleusung die endgültige Bescheinigung auszufertigen. Diese ärztlichen Bescheinigungen gelten jeweils für die Dauer von 12 Monaten und nur für Arbeiten, für die die Untersuchung vorgenommen wurde. Eine Weiterverwendung bei Arbeiten in Druckluft nach Ablauf dieses Zeitraumes ist nur gestattet, wenn die Eignung für diese Arbeiten durch eine neuerliche Untersuchung festgestellt wurde. Wird die Arbeit in Druckluft nicht innerhalb eines Monats nach Ausstellung der Bescheinigung aufgenommen, so muß vor Antritt der Arbeit eine Nachuntersuchung vorgenommen werden.
 (2) Eine Verwendung bei Arbeiten in Druckluft nach Abs. 1 ist nur soweit gestattet, als das zuständige Arbeitsinspektorat auf Grund des Ergebnisses der ärztlichen Untersuchung dagegen keinen Einwand erhebt.
-(3) Unterbricht ein Arbeitnehmer wegen einer Drucklufterkrankung die Arbeiten in Druckluft, so darf er zu solchen Arbeiten erst wieder herangezogen werden, nachdem der ermächtigte Arzt zugestimmt hat. Dies gilt auch bei anderen Erkrankungen oder Beschwerden, die sich auf die gesundheitliche Eignung nachteilig auswirken können.
+(3) Unterbricht ein Arbeitnehmer wegen einer Drucklufterkrankung die Arbeiten in Druckluft, so darf er zu solchen Arbeiten erst wieder herangezogen werden, nachdem der ermächtigte Arzt zugestimmt hat. Dies gilt auch bei anderen Erkrankungen oder Beschwerden, die sich auf die gesundheitliche Eignung nachteilig auswirken können. Dies gilt auch bei Unterbrechung infolge einer Schwangerschaft.
 (4) Jeder Arbeitnehmer ist bei Beendigung seiner Tätigkeit in Druckluft durch den ermächtigten Arzt auf seinen Gesundheitszustand zu untersuchen.
 (5) Für die Untersuchung und die sonstige ärztliche Betreuung der Arbeitnehmer muß ein geeigneter heizbarer Raum im Bereich der Stelle, an der Druckluftarbeiten ausgeführt werden, zur Verfügung stehen.
 
@@ -84,17 +84,17 @@ Beginn der Arbeiten in Druckluft
 § 10. Mit Arbeiten in Druckluft darf erst begonnen werden, nachdem alle zum Schutz des Lebens und der Gesundheit der Arbeitnehmer notwendigen Maßnahmen und Vorkehrungen getroffen wurden, dem Arbeitsinspektorat die Fachkenntnisse und Berufserfahrungen der fachkundigen Aufsicht nachgewiesen wurden und dieses die Kenntnisnahme der Meldung nach § 7 Abs. 1 bestätigt hat.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12096640","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 11","id":"NOR40057664","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-2. ABSCHNITT
-Anforderungen an Arbeitsstätten, Betriebseinrichtungen
-und Betriebsmittel
-Arbeitskammern
+**2. ABSCHNITT**
+**Anforderungen an Arbeitsstätten, Betriebseinrichtungen und Betriebsmittel**
+**Arbeitskammern**
 § 11. (1) Arbeitskammern müssen nach Möglichkeit so hoch sein, daß die Arbeitnehmer während der Arbeiten aufrecht stehen können; Maschinen und Geräte müssen ordnungsgemäß bedient werden können.
 (2) Beim Vortrieb von Tunneln unterhalb von Gewässern müssen die nach den örtlichen Verhältnissen notwendigen Maßnahmen getroffen werden, die es ermöglichen, daß sich Personen bei Wassereinbrüchen retten können.
-(3) Die Lufttemperatur in Arbeitskammern darf betriebsmäßig nicht unter 10 Grad C und nicht über 25 Grad C betragen. Für das Abblasen von Luft muß eine Einrichtung vorhanden sein.
+(3) Die Lufttemperatur in Arbeitskammern darf betriebsmäßig nicht unter 10 ºC und nicht über 25 ºC betragen. Für das Abblasen von Luft muß eine Einrichtung vorhanden sein.
 (4) Arbeitskammern sind sauber zu halten. Es ist eine zumindest durch Blenden gegen die Arbeitskammer abgeschirmte Abortanlage aufzustellen, die mindestens aus einem Abortkübel mit Deckel und geruchsbindenden Stoffen besteht. Jede Verunreinigung der Arbeitskammer durch Verrichten der Notdurft außerhalb der Abortanlage ist verboten.
-(5) In jeder Arbeitskammer müssen die notwendigen Mittel für erste Hilfeleistung in hygienisch einwandfreiem Zustand sowie geeignete Einrichtungen für die Beförderung von Verletzten oder Erkrankten aus der Kammer bereitgehalten werden. Ferner müssen mindestens zwei Feuerlöschgeräte vorhanden sein, die auch unter dem höchsten Druck in der Kammer funktionsfähig und auch sonst geeignet sind. Bei einem Überdruck in der Arbeitskammer von mehr als 1,1 kp/cm2 muß für den Fall eines Brandes für jeden in der Arbeitskammer Beschäftigten ein Atemfilter-Fluchtgerät zur Verfügung stehen.
+(5) Eine nach Geschlecht getrennte Benutzung der Abortanlage muss sichergestellt sein.
+(6) In jeder Arbeitskammer müssen die notwendigen Mittel für erste Hilfeleistung in hygienisch einwandfreiem Zustand sowie geeignete Einrichtungen für die Beförderung von Verletzten oder Erkrankten aus der Kammer bereitgehalten werden. Ferner müssen mindestens zwei Feuerlöschgeräte vorhanden sein, die auch unter dem höchsten Druck in der Kammer funktionsfähig und auch sonst geeignet sind. Bei einem Überdruck in der Arbeitskammer von mehr als 1,1 kp/cm2 muß für den Fall eines Brandes für jeden in der Arbeitskammer Beschäftigten ein Atemfilter-Fluchtgerät zur Verfügung stehen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12096641","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
@@ -116,13 +116,13 @@ Arbeitskammern
 (7) Bei Förderhosen müssen die inneren und äußeren Klappen durch den Luftdruck oder zwangsläufig so voneinander abhängig sein, daß eine Klappe nur geöffnet werden kann, wenn die andere geschlossen ist.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12096643","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 14","id":"NOR40057665","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Rekompressionskammern
+**Rekompressionskammern**
 § 14. (1) Bei einem Überdruck von mehr als 1,1 kp/cm2 ist eine Rekompressionskammer bereitzustellen, die bis zu einem Überdruck von 1,8 kp/cm2 für einen Betriebsdruck von mindestens 3,0 kp/cm2 und bei einem Überdruck von mehr als 1,8 kp/cm2 für einen solchen von mindestens 5,5 kp/cm2 geeignet sein muß. Das Fassungsvermögen von Rekompressionskammern muß in einem angemessenen Verhältnis zur Zahl der in den Arbeitskammern Beschäftigten stehen; die Behandlung von Erkrankten durch den Arzt muß in der Kammer möglich sein.
 (2) Jede Rekompressionskammer muß mindestens mit einem gegen Beschädigung geschützten Fenster aus gut durchsichtigem und genügend starkem Material ausgestattet sein; das Fenster muß so groß sein, daß eine Beobachtung der Erkrankten von außen möglich ist. Überdies müssen eine Gegensprechanlage sowie eine Personen- und eine Medikamentenschleuse vorhanden sein.
 (3) Heizung, Beleuchtung sowie Luftzu- und -abfuhr müssen, soweit sich aus Abs. 4 nicht anderes ergibt, von innerhalb und außerhalb der Kammer einzuschalten sowie zu regeln sein. Durch geeignete Einrichtungen muß in der Kammer möglichst rasch ein Druck von 3,0 bzw. 5,5 kp/cm2 erreicht und für die erforderliche Zeit aufrecht erhalten werden können. In der Zuluftleitung muß sich ein Öl- und Wasserabscheider sowie ein Schalldämpfer befinden.
-(4) In jeder Kammer müssen mindestens zwei Liegemöglichkeiten mit gepolsterter Unterlage sowie ein Abortkübel mit Deckel und geruchsbindenden Stoffen zur Verfügung stehen. Die erforderlichen Arzneimittel und eine betriebsbereite Einrichtung für die Beatmung mit Sauerstoff sind bereitzustellen; diese Einrichtung muß so ausgebildet sein, daß eine gefahrbringende Anreicherung von Sauerstoff in der Kammer vermieden wird. Die elektrische Anlage muß so ausgeführt sein, daß durch diese bei Austreten von Sauerstoff im Störungsfall keine Gefährdung verursacht wird; insbesondere müssen Schalter außerhalb der Kammer montiert sein und Beleuchtungskörper dichte Schutzgläser besitzen. In der Kammer dürfen nur Heizkörper verwendet werden, bei denen glühende Teile mit der Luft in der Kammer nicht in Berührung kommen. Auch ist innerhalb und außerhalb der Kammer Vorsorge für geeignete erste Löschhilfe (§ 11 Abs. 5) zu treffen.
+(4) In jeder Kammer müssen mindestens zwei Liegemöglichkeiten mit gepolsterter Unterlage sowie ein zumindest durch Blenden abgeschirmter Abortkübel mit Deckel und geruchsbindenden Stoffen zur Verfügung stehen; eine nach Geschlecht getrennte Benutzung muss sichergestellt sein. Die erforderlichen Arzneimittel und eine betriebsbereite Einrichtung für die Beatmung mit Sauerstoff sind bereitzustellen; diese Einrichtung muß so ausgebildet sein, daß eine gefahrbringende Anreicherung von Sauerstoff in der Kammer vermieden wird. Die elektrische Anlage muß so ausgeführt sein, daß durch diese bei Austreten von Sauerstoff im Störungsfall keine Gefährdung verursacht wird; insbesondere müssen Schalter außerhalb der Kammer montiert sein und Beleuchtungskörper dichte Schutzgläser besitzen. In der Kammer dürfen nur Heizkörper verwendet werden, bei denen glühende Teile mit der Luft in der Kammer nicht in Berührung kommen. Auch ist innerhalb und außerhalb der Kammer Vorsorge für geeignete erste Löschhilfe (§ 11 Abs. 5) zu treffen.
 (5) § 13 Abs. 2 erster Satz sowie Abs. 3 und 4 gelten entsprechend.
 
 ## § 15
@@ -185,13 +185,14 @@ Rekompressionskammern
 (6) Die in den Abs. 1 bis 4 angeführten Betriebseinrichtungen und Betriebsmittel dürfen nur verwendet werden, wenn die in diesen Absätzen geforderten Prüfungen durchgeführt wurden und sich die Einrichtungen und Mittel darnach in ordnungsgemäßem Zustand befinden. Die Ergebnisse dieser Prüfungen haben die mit deren Durchführung beauftragten Personen in die dafür bestimmten Vormerke einzutragen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12096651","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 22","id":"NOR40057666","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Umkleide- und Aufenthaltsräume
-§ 22. (1) In der Nähe der Personen- und der Kombinierten Schleuse muß für das Waschen und Umkleiden sowie für den Aufenthalt je ein geeigneter, gut heizbarer Raum vorhanden sein. Diese Räume müssen mindestens 2,40 m hoch sein; die Lufttemperatur in den Räumen muß mindestens 20 Grad C betragen. Die Größe und Ausstattung dieser Räume muß der Zahl der Arbeitnehmer angemessen sein, die diese Räume gleichzeitig benützen. Im Aufenthaltsraum müssen Liegemöglichkeiten und wärmende Decken zur Verfügung stehen.
+**Umkleide- und Aufenthaltsräume**
+§ 22. (1) In der Nähe der Personen- und der Kombinierten Schleuse muß für das Waschen und Umkleiden sowie für den Aufenthalt je ein geeigneter, gut heizbarer Raum vorhanden sein. Diese Räume müssen mindestens 2,40 m hoch sein; die Lufttemperatur in den Räumen muß mindestens 20 ºC betragen. Die Größe und Ausstattung dieser Räume muß der Zahl der Arbeitnehmer angemessen sein, die diese Räume gleichzeitig benützen. Im Aufenthaltsraum müssen Liegemöglichkeiten und wärmende Decken zur Verfügung stehen.
 (2) Es müssen Wasch- und Duschanlagen mit warmem Wasser vorhanden sein, wobei auf höchstens je drei Arbeitnehmer, die gleichzeitig ihre Arbeit beenden, ein Wasch- und Duschplatz entfallen muß.
 (3) Zum Trocknen nasser Arbeits- und Schutzkleidung muß ein besonderer Raum mit Trockeneinrichtungen vorhanden sein; es ist dafür zu sorgen, daß bei Arbeitsbeginn die notwendige Arbeits- und Schutzkleidung in trockenem Zustand zur Verfügung steht. Straßenkleidung ist getrennt von der Arbeits- und Schutzkleidung aufzubewahren.
 (4) In der Nähe des Aufenthaltsraumes muß sich eine den hygienischen Anforderungen entsprechende Abortanlage befinden.
+(5) Für die für das Waschen und Umkleiden vorgesehenen Räume und die Abortanlage muss eine nach Geschlecht getrennte Benutzung sichergestellt sein.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40056401","since":"2004-10-01","amended_by":"BGBl. II Nr. 358/2004"} -->
@@ -211,11 +212,11 @@ Umkleide- und Aufenthaltsräume
 (10) In Schachtrohren, die zum Ein- und Ausfahren von Personen und zum Fördern von Material und Gerät dienen, darf während des Ein- und Ausfahrens von Personen, Material und Gerät nur gefördert werden, wenn hiefür ein eigener Schachtabschnitt zur Verfügung steht und Ein- oder Ausfahrende nicht gefährdet werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12096653","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 24","id":"NOR40057667","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Schleusenwärter, erste Hilfeleistung
+**Schleusenwärter, erste Hilfeleistung**
 § 24. (1) Jede Personenschleuse ist von einem Schleusenwärter zu bedienen; dies gilt auch bei Kombinierten Schleusen für das Ein- und Ausschleusen von Personen. Schleusenwärter dürfen ihre Tätigkeit erst beenden, nachdem der ablösende Wärter die Arbeit ordnungsgemäß übernommen hat oder die betriebsmäßig unter einem Überdruck stehenden Räume von allen Personen verlassen wurden.
-(2) Als Schleusenwärter dürfen nur männliche Arbeitnehmer herangezogen werden, die das 21. Lebensjahr vollendet haben, die notwendigen Kenntnisse und Erfahrungen über Arbeiten in Druckluft dem zuständigen Arbeitsinspektorat nachgewiesen haben und für die Tätigkeit als Schleusenwärter in gesundheitlicher Hinsicht vom ermächtigten Arzt als geeignet befunden wurden. Schleusenwärter müssen von der fachkundigen Aufsicht und vom ermächtigten Arzt vor Aufnahme ihrer Tätigkeit über diese eingehend unterwiesen werden. Hiebei ist dem Schleusenwärter von der fachkundigen Aufsicht ein Merkblatt auszufolgen, das mindestens die Ausführungen im Anhang 3 enthält. Die Schleusenwärter haben das Merkblatt zu beachten.
+(2) Als Schleusenwärter dürfen nur Arbeitnehmer herangezogen werden, die das 21. Lebensjahr vollendet haben, die notwendigen Kenntnisse und Erfahrungen über Arbeiten in Druckluft dem zuständigen Arbeitsinspektorat nachgewiesen haben und für die Tätigkeit als Schleusenwärter in gesundheitlicher Hinsicht vom ermächtigten Arzt als geeignet befunden wurden. Schleusenwärter müssen von der fachkundigen Aufsicht und vom ermächtigten Arzt vor Aufnahme ihrer Tätigkeit über diese eingehend unterwiesen werden. Hiebei ist dem Schleusenwärter von der fachkundigen Aufsicht ein Merkblatt auszufolgen, das mindestens die Ausführungen im Anhang 3 enthält. Die Schleusenwärter haben das Merkblatt zu beachten.
 (3) Schleusenwärter dürfen Personen, die bei Arbeiten in Druckluft beschäftigt werden, nur einschleusen, wenn diese ihre Eignung für eine solche Beschäftigung entsprechend nachweisen. Andere Personen dürfen nur auf Grund einer Weisung der fachkundigen Aufsicht oder einer Bescheinigung des ermächtigten Arztes für eine Probeschleusung eingeschleust werden. Der Schleusenwärter hat Aufzeichnungen zu führen, in die alle Ein- und Ausschleusungen sowie Abweichungen vom normalen Betrieb, besonders alle Unfälle oder Fälle von gesundheitlichen Störungen, einzutragen sind. Die Vordrucke hiefür sind von der fachkundigen Aufsicht auszufolgen.
 (4) Die Betätigung der Vorrichtungen zum Ein- und Ausschleusen ist dem Schleusenwärter vorbehalten; lediglich beim Einschleusen dürfen die hiefür erforderlichen Vorrichtungen auch von Personen der fachkundigen Aufsicht betätigt werden, nachdem der Schleusenwärter hievon verständigt wurde. Wenn es der Umfang der Benützung einer Schleuse erfordert, kann der Schleusenwärter seine Tätigkeit während des Ein- und Ausschleusens auch von einer geeigneten Stelle außerhalb der Schleuse ausüben, sofern die Schleuse für eine Bedienung von außen eingerichtet ist. Zu diesem Zweck muß der gesamte Innenraum der Schleuse von außen durch Fenster beobachtet werden können; bei unterteilten Schleusen muß zumindest ein Durchblick durch die einzelnen Kammern möglich sein. Ferner muß eine funktionsfähige Gegensprechanlage vorhanden und eine unbefugte Betätigung der Vorrichtungen für die Druckregelung in der Schleuse zu verhindern sein. Jede Schleuse muß auch so eingerichtet sein, daß sich Personen, die sich darin aufhalten, selbst ausschleusen können. Die hiefür bestimmte Einrichtung darf nur im Notfall benützt werden.
 (5) Solange sich in den betriebsmäßig unter einem Überdruck stehenden Räumen Personen aufhalten, muß im Bereich der Arbeitsstelle eine dem Umfang derselben angemessene Zahl von Personen leicht erreichbar sein, die bei drucklufterkrankten Personen Erste Hilfe leisten können. Sie müssen hiefür vom ermächtigten Arzt eingehend unterrichtet worden sein. Bei ausgedehnten Arbeitsstellen kann die zuständige Behörde im Interesse des Schutzes der Gesundheit der in Druckluft beschäftigten Arbeitnehmer über Antrag des Arbeitsinspektorates vorschreiben, daß eine zur Leistung von Sanitätshilfsdiensten ausgebildete Person während der Ausführung von Druckluftarbeiten im Bereich der Arbeitsstelle anwesend sein muß.
@@ -267,24 +268,24 @@ Schleusenwärter, erste Hilfeleistung
 § 29. Taucherarbeiten sind dem für die Arbeitsstelle zuständigen Arbeitsinspektorat sobald als möglich, spätestens aber vor Beginn der Arbeiten, schriftlich zu melden. In der Meldung sind die genaue Lage der Arbeitsstelle sowie Art, ungefährer Umfang und Dauer der Arbeiten und der voraussichtliche Beginn derselben anzugeben. In Fällen, in denen Taucherarbeiten vorgenommen werden müssen, um eine Gefährdung abzuwenden oder zu beseitigen, ist die Meldung gleich nach Beginn der Arbeiten zu erstatten, wenn diese länger als einen Tag dauern.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12096659","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 30","id":"NOR40057668","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-2. ABSCHNITT
-Taucherarbeiten mit Schlauch-Helmtauchergeräten
-Tauchergruppe
-§ 30. (1) Taucherarbeiten dürfen nur von einer Tauchergruppe unter Aufsicht einer zuverlässigen fachkundigen Person ausgeführt werden. Die Zusammensetzung der Tauchergruppe ist dem Arbeitszweck und den voraussichtlichen Schwierigkeiten der Arbeiten anzupassen; sie muß jedoch mindestens aus zwei Tauchern und zwei weiteren Personen bestehen, von denen der einen die Signalgebung (Signalmann) und der anderen die Versorgung des Tauchers mit Atemgas (Gasmann) obliegt. Müssen für die fernmündliche Verständigung mit dem Taucher Sprech- und Hörgeräte von Hand gehalten werden, so muß der Tauchergruppe noch zusätzlich ein Telefonist angehören.
-(2) Weisungen für die Tauchergruppe dürfen nur von der fachkundigen Person erteilt werden. Fachkundige Personen sind solche, die mindestens eine Ausbildung als Taucher oder als Signalmann erhalten haben und entsprechende Berufserfahrungen besitzen. Als fachkundige Person kann auch jener Taucher tätig sein, der nicht eingesetzt ist. Auch für diesen Taucher muß eine vollständige Taucherausrüstung für den Einsatz im Notfall zur Verfügung stehen; bei schwierigen Arbeiten muß dieser Taucher zum sofortigen Einsatz bereitstehen. Ist der zweite Taucher mit der Aufsicht über die Tauchergruppe betraut, so obliegt die Aufsicht während eines Einsatzes beider Taucher dem Signalmann.
+**2. ABSCHNITT**
+**Taucherarbeiten mit Schlauch-Helmtauchergeräten**
+**Tauchergruppe**
+§ 30. (1) Taucherarbeiten dürfen nur von einer Tauchergruppe unter Aufsicht einer zuverlässigen fachkundigen Person ausgeführt werden. Die Zusammensetzung der Tauchergruppe ist dem Arbeitszweck und den voraussichtlichen Schwierigkeiten der Arbeiten anzupassen; sie muß jedoch mindestens aus zwei Tauchern und zwei weiteren Personen bestehen, von denen der einen die Signalgebung (Signalperson) und der anderen die Versorgung des Tauchers mit Atemgas (die für die Versorgung mit Atemgas zuständige Person) obliegt. Müssen für die fernmündliche Verständigung mit dem Taucher Sprech- und Hörgeräte von Hand gehalten werden, so muß der Tauchergruppe noch zusätzlich ein Telefonist angehören.
+(2) Weisungen für die Tauchergruppe dürfen nur von der fachkundigen Person erteilt werden. Fachkundige Personen sind solche, die mindestens eine Ausbildung als Taucher oder als Signalperson erhalten haben und entsprechende Berufserfahrungen besitzen. Als fachkundige Person kann auch jener Taucher tätig sein, der nicht eingesetzt ist. Auch für diesen Taucher muß eine vollständige Taucherausrüstung für den Einsatz im Notfall zur Verfügung stehen; bei schwierigen Arbeiten muß dieser Taucher zum sofortigen Einsatz bereitstehen. Ist der zweite Taucher mit der Aufsicht über die Tauchergruppe betraut, so obliegt die Aufsicht während eines Einsatzes beider Taucher der Signalperson.
 (3) Das Personal der Tauchergruppe muß für die ihm obliegenden Arbeiten in körperlicher und geistiger Hinsicht geeignet sein und aus hiefür ausgebildeten Personen bestehen. Alle Personen, die der Tauchergruppe angehören, müssen, soweit nachstehend nicht anderes bestimmt wird, mindestens das 19. Lebensjahr vollendet haben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12096660","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 31","id":"NOR40057669","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
 Taucher
-§ 31. (1) Als Taucher dürfen nur männliche Arbeitnehmer herangezogen werden, die das 21. Lebensjahr vollendet haben, für diese Arbeiten in gesundheitlicher Hinsicht geeignet sind und die vom Standpunkt des Arbeitnehmerschutzes notwendigen Fachkenntnisse und Berufserfahrungen besitzen. Arbeitnehmer, die das 40. Lebensjahr vollendet haben und als Taucher noch nicht verwendet worden sind, dürfen als solche nicht beschäftigt werden.
+§ 31. (1) Als Taucher dürfen nur Arbeitnehmer herangezogen werden, die das 21. Lebensjahr vollendet haben, für diese Arbeiten in gesundheitlicher Hinsicht geeignet sind und die vom Standpunkt des Arbeitnehmerschutzes notwendigen Fachkenntnisse und Berufserfahrungen besitzen. Arbeitnehmer, die das 40. Lebensjahr vollendet haben und als Taucher noch nicht verwendet worden sind, dürfen als solche nicht beschäftigt werden.
 (2) Die gesundheitliche Eignung für Taucherarbeiten ist von einem hiefür vom Bundesminister für soziale Verwaltung ermächtigten Arzt nach durchgeführter Untersuchung (§ 49 Abs. 1) zu bescheinigen. Eine Ermächtigung ist zu erteilen, wenn der betreffende Arzt entsprechende Kenntnisse über die Physiologie der Druckluftwirkung sowie über Tauchererkrankungen und deren Behandlung nachweist. Name, Anschrift und Fernsprechnummer des ermächtigten Arztes sind im Standort des Betriebes und auf jeder Arbeitsstelle, an der Taucherarbeiten ausgeführt werden, durch Aushang bekanntzugeben.
 (3) Bescheinigungen nach Abs. 2 gelten jeweils für die Dauer von 12 Monaten und nur für Arbeiten, für die die Untersuchung vorgenommen wurde. Eine Weiterverwendung als Taucher nach Ablauf dieses Zeitraumes ist nur gestattet, wenn die Eignung für diese Arbeiten durch eine neuerliche Untersuchung festgestellt wurde.
 (4) Eine Verwendung als Taucher nach Abs. 1 ist nur soweit gestattet, als das zuständige Arbeitsinspektorat auf Grund des Ergebnisses der ärztlichen Untersuchung dagegen keinen Einwand erhebt.
-(5) Unterbricht ein Arbeitnehmer wegen einer Tauchererkrankung die Arbeit, so darf er zu Taucherarbeiten erst wieder herangezogen werden, nachdem der ermächtigte Arzt zugestimmt hat. Dies gilt auch bei anderen Erkrankungen oder Beschwerden, die sich auf die gesundheitliche Eignung nachteilig auswirken können.
+(5) Unterbricht ein Arbeitnehmer wegen einer Tauchererkrankung die Arbeit, so darf er zu Taucherarbeiten erst wieder herangezogen werden, nachdem der ermächtigte Arzt zugestimmt hat. Dies gilt auch bei anderen Erkrankungen oder Beschwerden, die sich auf die gesundheitliche Eignung nachteilig auswirken können. Dies gilt auch bei Unterbrechung infolge einer Schwangerschaft.
 (6) Die Fachkenntnisse nach Abs. 1 müssen alle Bereiche umfassen, die für den Schutz von Leben und Gesundheit des Tauchers von grundsätzlicher Bedeutung sind. Insbesondere haben sich diese Kenntnisse zu erstrecken auf
 - 1. die physiologischen Vorgänge, die sich infolge der Einwirkung eines höheren als des atmosphärischen Druckes auf den menschlichen Organismus ergeben,
 - 2. die Maßnahmen zur Vermeidung einer Tauchererkrankung,
@@ -292,34 +293,34 @@ Taucher
 - 4. die Maßnahmen zur ersten Hilfeleistung und auf
 - 5. die Bestimmungen dieser Verordnung über Taucherarbeiten sowie sonstiger für diese Arbeiten wesentlicher Arbeitnehmerschutzvorschriften.
 (7) Die Fachkenntnisse sind durch ein Zeugnis einer Einrichtung, die vom Bundesminister für soziale Verwaltung nach § 6 Abs. 5 des Arbeitnehmerschutzgesetzes zur Ausstellung solcher Zeugnisse ermächtigt worden ist, oder durch ein anderes, nach § 6 Abs. 6 letzter Satz des genannten Bundesgesetzes vom Bundesminister für soziale Verwaltung anerkanntes Zeugnis nachzuweisen.
-(8) Die Berufserfahrungen nach Abs. 1 sind im Rahmen einer praktischen Ausbildung durch eine Verwendung im Ausmaß von mindestens 200 Stunden als Taucher unter Wasser zu erwerben. Zu einer solchen praktischen Ausbildung dürfen Arbeitnehmer abweichend vom Abs. 1 dann verwendet werden, wenn sie das 20. Lebensjahr vollendet haben, in gesundheitlicher Hinsicht hiefür geeignet sind, ihnen nachweislich die notwendigen Fachkenntnisse vermittelt worden sind und die Arbeiten unter Aufsicht eines Tauchers mit abgeschlossener Taucherausbildung durchgeführt werden. Die praktische Ausbildung ist durch den „Nachweis über Taucherarbeiten'' (Abs. 9) nachzuweisen.
-(9) Jeder Taucher hat einen „Nachweis über Taucherarbeiten'' nach Anhang 5 (Anm.: Anhang nicht darstellbar) zu führen. Die Eintragungen in diesen Nachweis sind mindestens einmal im Monat vom Arbeitgeber zur Kenntnis zu nehmen; er hat diese Kenntnisnahme durch seine Unterschrift zu bestätigen. Anläßlich der ärztlichen Untersuchungen gemäß Abs. 2, 3 und 5 ist der „Nachweis über Taucherarbeiten'' dem untersuchenden Arzt vorzulegen.
+(8) Die Berufserfahrungen nach Abs. 1 sind im Rahmen einer praktischen Ausbildung durch eine Verwendung im Ausmaß von mindestens 200 Stunden als Taucher unter Wasser zu erwerben. Zu einer solchen praktischen Ausbildung dürfen Arbeitnehmer abweichend vom Abs. 1 dann verwendet werden, wenn sie das 20. Lebensjahr vollendet haben, in gesundheitlicher Hinsicht hiefür geeignet sind, ihnen nachweislich die notwendigen Fachkenntnisse vermittelt worden sind und die Arbeiten unter Aufsicht eines Tauchers mit abgeschlossener Taucherausbildung durchgeführt werden. Die praktische Ausbildung ist durch den „Nachweis über Taucherarbeiten” (Abs. 9) nachzuweisen.
+(9) Jeder Taucher hat einen „Nachweis über Taucherarbeiten” nach Anhang 5 (Anm.: Anhang nicht darstellbar) zu führen. Die Eintragungen in diesen Nachweis sind mindestens einmal im Monat vom Arbeitgeber zur Kenntnis zu nehmen; er hat diese Kenntnisnahme durch seine Unterschrift zu bestätigen. Anläßlich der ärztlichen Untersuchungen gemäß Abs. 2, 3 und 5 ist der „Nachweis über Taucherarbeiten” dem untersuchenden Arzt vorzulegen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12096661","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 32","id":"NOR40057670","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Signalmänner
-§ 32. (1) Signalmänner müssen das 20. Lebensjahr vollendet haben und die für ihre Tätigkeit vom Standpunkt des Arbeitnehmerschutzes notwendigen Fachkenntnisse besitzen. Sie müssen ferner die verwendete Taucherausrüstung, die maßgebenden Vorschriften sowie die vorgeschriebenen und allenfalls zusätzlich vereinbarten Signale genau kennen und mit den Gefahren, die sich beim Tauchen, insbesondere durch Abstürzen oder Hochschießen des Tauchers ergeben können, sowie mit den Hilfsmaßnahmen in solchen Fällen vertraut sein.
+Signalpersonen
+§ 32. (1) Signalpersonen müssen das 20. Lebensjahr vollendet haben und die für ihre Tätigkeit vom Standpunkt des Arbeitnehmerschutzes notwendigen Fachkenntnisse besitzen. Sie müssen ferner die verwendete Taucherausrüstung, die maßgebenden Vorschriften sowie die vorgeschriebenen und allenfalls zusätzlich vereinbarten Signale genau kennen und mit den Gefahren, die sich beim Tauchen, insbesondere durch Abstürzen oder Hochschießen des Tauchers ergeben können, sowie mit den Hilfsmaßnahmen in solchen Fällen vertraut sein.
 (2) Für die Fachkenntnisse nach Abs. 1 und deren Nachweis gilt § 31 Abs. 6 und 7 sinngemäß.
-(3) Der Signalmann hat für das richtige Ankleiden des Tauchers und soweit als möglich für dessen Sicherheit beim Absteigen, während des Aufenthaltes unter Wasser und beim Auftauchen zu sorgen. Solange der Taucher unter Wasser ist, darf der Signalmann keine andere Tätigkeit ausüben; dies gilt auch für den Telefonisten, wenn Sprech- und Hörgeräte von Hand gehalten werden müssen.
-(4) Der Signalmann muß einen sicheren Standplatz haben und stets mit dem Taucher in Fühlung bleiben; er muß sein Verhalten so einrichten, daß er bei einem plötzlichen Abstürzen des Tauchers rasch eingreifen und dadurch ein weiteres Abstürzen desselben verhindern kann. In einem solchen Fall muß er den Taucher sogleich festhalten und mehr Luft zuführen lassen. Der Signalmann hat ferner darauf zu achten, daß Sicherheitsleine und Luftschlauch gleichmäßig gespannt sind, möglichst parallel verlaufen und in seinem Sichtbereich nicht über scharfe Kanten gezogen werden.
-(5) Jeder Signalmann hat einen „Nachweis über Taucherarbeiten'' zu führen, für den § 31 Abs. 9 sinngemäß gilt.
+(3) Die Signalperson hat für das richtige Ankleiden des Tauchers und soweit als möglich für dessen Sicherheit beim Absteigen, während des Aufenthaltes unter Wasser und beim Auftauchen zu sorgen. Solange der Taucher unter Wasser ist, darf die Signalperson keine andere Tätigkeit ausüben; dies gilt auch für den Telefonisten, wenn Sprech- und Hörgeräte von Hand gehalten werden müssen.
+(4) Die Signalperson muß einen sicheren Standplatz haben und stets mit dem Taucher in Fühlung bleiben; sie muß sein Verhalten so einrichten, daß sie bei einem plötzlichen Abstürzen des Tauchers rasch eingreifen und dadurch ein weiteres Abstürzen desselben verhindern kann. In einem solchen Fall muß sie den Taucher sogleich festhalten und mehr Luft zuführen lassen. Die Signalperson hat ferner darauf zu achten, daß Sicherheitsleine und Luftschlauch gleichmäßig gespannt sind, möglichst parallel verlaufen und in seinem Sichtbereich nicht über scharfe Kanten gezogen werden.
+(5) Jede Signalperson hat einen "Nachweis über Taucherarbeiten" zu führen, für den § 31 Abs. 9 sinngemäß gilt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12096662","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 33","id":"NOR40057671","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Signale
+**Signale**
 § 33. (1) Die Verständigung mit dem Taucher hat durch ein Telefongerät zu erfolgen. Bei Ausfall der Sprechverbindung oder in Notfällen sind Zeichen mit der Sicherheitsleine zu geben. Die Sicherheitsleine muß so fest sein, daß sie bei Belastung mit 500 kp nicht reißt; entspricht das Telefonkabel dieser Forderung, so kann es auch als Sicherheitsleine verwendet werden.
 (2) Zur Verständigung mittels Sicherheitsleine sind jedenfalls folgende Signale zu verwenden:
-Zahl der Züge: Bedeutung:
-1 „Halt!''
-2 „Weniger Luft!''
-3 „Mehr Luft!''
-4 „Fertig zum Auftauchen!''
-Rütteln Notsignal, „Auftauchen!''
+| Zahl der Züge: | Bedeutung: |
+| 1 | „Halt!“ |
+| 2 | „Weniger Luft!“ |
+| 3 | „Mehr Luft!“ |
+| 4 | „Fertig zum Auftauchen!“ |
+| Rütteln | Notsignal, „Auftauchen!“ |
 (3) Außer den im Abs. 2 angeführten Signalen können auch noch andere angewendet werden, wenn diese besonders vereinbart wurden.
-(4) Nächst dem Standplatz des Signalmannes muß in einem deutlich sichtbaren Anschlag die Bedeutung der auf der Tauchstelle nach Abs. 2 und 3 zur Anwendung kommenden Signale angegeben sein.
-(5) Der Signalmann und der Taucher haben durch Abgabe jedes von ihnen empfangenen Signales zu bestätigen, daß sie dieses richtig verstanden haben.
+(4) Nächst dem Standplatz der Signalperson muß in einem deutlich sichtbaren Anschlag die Bedeutung der auf der Tauchstelle nach Abs. 2 und 3 zur Anwendung kommenden Signale angegeben sein.
+(5) Die Signalperson und der Taucher haben durch Abgabe jedes von ihnen empfangenen Signales zu bestätigen, daß sie dieses richtig verstanden haben.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12096663","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
@@ -332,66 +333,66 @@ Rütteln Notsignal, „Auftauchen!''
 (5) Bei Tauchtiefen von mehr als 10 m ist dafür zu sorgen, daß ein Arzt leicht erreichbar ist; Name, Adresse und Fernsprechnummer dieses Arztes, nötigenfalls auch die Art, wie die Verständigung mit diesem möglich ist, müssen einem Aushang im Bereich der Tauchstelle zu entnehmen sein. Dieser Arzt muß mit den Symptomen der Tauchererkrankung sowie mit den Maßnahmen zu deren Verhütung und Behandlung vertraut sein.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12096664","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 35","id":"NOR40057672","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Versorgung mit Atemgas
-§ 35. (1) Dem Taucher ist reines Atemgas zuzuführen. Es ist darauf zu achten, daß angesaugte Luft durch Einwirkungen in der Nähe der Ansaugstelle nicht verunreinigt wird; nötigenfalls ist die angesaugte Luft zu reinigen. Die verdichtete Luft muß vor der Weiterleitung von Öl gereinigt und entsprechend gekühlt werden; sie muß möglichst trocken sein. Bei Versorgung des Tauchers mit Atemgas aus Druckluftflaschen dürfen nur solche Flaschen verwendet werden, die mit der Bezeichnung „Atemluft'' versehen sind.
+**Versorgung mit Atemgas**
+§ 35. (1) Dem Taucher ist reines Atemgas zuzuführen. Es ist darauf zu achten, daß angesaugte Luft durch Einwirkungen in der Nähe der Ansaugstelle nicht verunreinigt wird; nötigenfalls ist die angesaugte Luft zu reinigen. Die verdichtete Luft muß vor der Weiterleitung von Öl gereinigt und entsprechend gekühlt werden; sie muß möglichst trocken sein. Bei Versorgung des Tauchers mit Atemgas aus Druckluftflaschen dürfen nur solche Flaschen verwendet werden, die mit der Bezeichnung „Atemluft“ versehen sind.
 (2) Reiner Sauerstoff darf als Atemgas nicht verwendet werden. Bei einer Tauchtiefe von mehr als 60 m darf nur Atemgas in einer vom Bundesminister für soziale Verwaltung für den Einzelfall bewilligten Zusammensetzung verwendet werden.
 (3) Für die Versorgung des Tauchers mit Atemgas müssen zwei voneinander unabhängige, ständig einsatzbereite Einrichtungen vorhanden sein, sodaß bei Ausfall einer Einrichtung die Versorgung des Tauchers mit Atemgas nicht unterbrochen wird. Bei Tauchtiefen bis 5 m dürfen zwei von Hand betätigte Pumpen verwendet werden; bei größeren Tauchtiefen bis zu 20 m darf die zweite Einrichtung eine Handpumpe sein. Bei Tauchtiefen von mehr als 5 m muß die Versorgung des Tauchers mit Atemgas über ein automatisches Regulierventil erfolgen.
-(4) Der Gasmann hat darauf zu achten, daß der Taucher gleichmäßig und ausreichend mit Atemgas versorgt wird; die Zufuhr von Atemgas muß der Tauchtiefe angepaßt werden. Der Gasmann muß nachweislich eine geeignete Ausbildung mit Erfolg absolviert haben. Diese Ausbildung muß dem Umfang seiner Tätigkeit entsprechen und sich insbesondere auf die Geräte für die Versorgung des Tauchers mit Atemgas erstreckt haben. Er muß mit der Arbeitsweise der Geräte vertraut sein, die von ihm zu bedienen und zu überwachen sind.
-(5) Der Gasmann muß die Anlage zur Versorgung des Tauchers mit Atemgas auf deren ordnungsgemäße Funktion überwachen.
-(6) Solange sich der Taucher im geschlossenen Taucheranzug befindet, darf der Gasmann keine andere Tätigkeit ausüben; Handpumpen müssen ruhig und gleichmäßig bedient werden.
+(4) Die für die Versorgung mit Atemgas zuständige Person hat darauf zu achten, daß der Taucher gleichmäßig und ausreichend mit Atemgas versorgt wird; die Zufuhr von Atemgas muß der Tauchtiefe angepaßt werden. Die für die Versorgung mit Atemgas zuständige Person muß nachweislich eine geeignete Ausbildung mit Erfolg absolviert haben. Diese Ausbildung muß dem Umfang ihrer Tätigkeit entsprechen und sich insbesondere auf die Geräte für die Versorgung des Tauchers mit Atemgas erstreckt haben. Sie muß mit der Arbeitsweise der Geräte vertraut sein, die von ihr zu bedienen und zu überwachen sind.
+(5) Die für die Versorgung mit Atemgas zuständige Person muß die Anlage zur Versorgung des Tauchers mit Atemgas auf deren ordnungsgemäße Funktion überwachen.
+(6) Solange sich der Taucher im geschlossenen Taucheranzug befindet, darf die für die Versorgung mit Atemgas zuständige Person keine andere Tätigkeit ausüben; Handpumpen müssen ruhig und gleichmäßig bedient werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12096665","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 36","id":"NOR40057673","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Vorbereitung des Tauchers
+**Vorbereitung des Tauchers**
 § 36. (1) Vor Beginn der Taucherarbeiten ist der Taucher über Schiffsverkehr, bekannte Strömungs- und Grundverhältnisse sowie allfällige Gefahrenstellen, wie elektrische Unterwasserkabel, Saugrohrleitungen, Unterspülungen oder Hindernisse, die nicht beseitigt werden können, eingehend zu unterrichten.
 (2) Jeder Taucher muß stets ein Tauchermesser mitführen. Beim Tauchen in kaltem Wasser hat der Taucher die notwendigen warmen Kleidungsstücke zu tragen und, soweit es die Art der Arbeit gestattet, geeignete Handschuhe zu benützen. Bei Tauchtiefen von mehr als 10 m dürfen Taucheranzüge mit angearbeiteten Handschuhen nicht verwendet werden.
 (3) Taucher, die an Erkältungskrankheiten leiden, wie an Schnupfen, Katarrh oder Husten, dürfen Taucherarbeiten nicht ausführen.
-(4) Beim Anlegen des Taucheranzuges ist darauf zu achten, daß der Anzug richtig und sorgfältig zusammengesetzt wird; Taucher und Signalmann haben sich von der ordnungsgemäßen Funktion des Tauchergerätes zu überzeugen. Das Brustgewicht muß mit Druckluft von dem für dieses bestimmten Druck gefüllt und mit dem Taucherhelm verbunden sein; der Gasmann hat darauf besonders zu achten.
+(4) Beim Anlegen des Taucheranzuges ist darauf zu achten, daß der Anzug richtig und sorgfältig zusammengesetzt wird; Taucher und Signalperson haben sich von der ordnungsgemäßen Funktion des Tauchergerätes zu überzeugen. Das Brustgewicht muß mit Druckluft von dem für dieses bestimmten Druck gefüllt und mit dem Taucherhelm verbunden sein; die für die Versorgung mit Atemgas zuständige Person hat darauf besonders zu achten.
 (5) Die Sicherheitsleine muß am Taucheranzug so befestigt und der Luftzuführungsschlauch muß so geführt werden, daß sie vom Taucher stets leicht erreicht werden können.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12096666","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 37","id":"NOR40057674","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Absteigen des Tauchers
-§ 37. (1) Vor jedem ersten Abstieg an einer neuen Arbeitsstelle und bei Wechsel des Signalmannes hat der Taucher bei geöffnetem Helmfenster die Bedeutung der vorgeschriebenen und der vereinbarten Signale anzugeben.
+**Absteigen des Tauchers**
+§ 37. (1) Vor jedem ersten Abstieg an einer neuen Arbeitsstelle und bei Wechsel der Signalperson hat der Taucher bei geöffnetem Helmfenster die Bedeutung der vorgeschriebenen und der vereinbarten Signale anzugeben.
 (2) Zum Absteigen hat der Taucher, sofern hiefür keine andere geeignete Abstiegsmöglichkeit vorhanden ist, die Leiter (§ 34 Abs. 2) zu benützen; Hineinspringen in das Wasser ist verboten.
-(3) Der Signalmann muß beim Absteigen des Tauchers dessen Ausrüstung unmittelbar unter der Wasseroberfläche auf undichte Stellen beobachten. Sinkt der Taucher zu schnell, so muß ihn der Signalmann sofort festhalten; gibt der Taucher sodann nicht zu erkennen, daß er weiter absteigen will, so ist er unverzüglich heraufzuziehen.
+(3) Die Signalperson muß beim Absteigen des Tauchers dessen Ausrüstung unmittelbar unter der Wasseroberfläche auf undichte Stellen beobachten. Sinkt der Taucher zu schnell, so muß ihn die Signalperson sofort festhalten; gibt der Taucher sodann nicht zu erkennen, daß er weiter absteigen will, so ist er unverzüglich heraufzuziehen.
 (4) Über die Schnelligkeit des Absteigens entscheidet der Taucher nach seinem körperlichen Befinden. Verspürt er körperliche Beschwerden, so hat er zu erkennen zu geben, daß er auftauchen will und muß auch sofort damit beginnen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12096667","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 38","id":"NOR40057675","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Verhalten während des Tauchens
+**Verhalten während des Tauchens**
 § 38. (1) Unter Wasser hat der Taucher dafür zu sorgen, daß er nicht zuviel Auftrieb erhält und plötzlich hochschießt. Der Taucher hat nach Erfordernis auch Maßnahmen zu treffen, die einen Absturz unter Wasser möglichst verhindern.
-(2) Der Signalmann hat sich möglichst lotrecht über der Arbeitsstelle des Tauchers aufzuhalten. Er darf sich vom Gasmann nur so weit entfernen, daß seine Anordnungen von diesem leicht wahrgenommen werden können und er in der Lage ist, seine Tätigkeit ordnungsgemäß auszuüben.
+(2) Die Signalperson hat sich möglichst lotrecht über der Arbeitsstelle des Tauchers aufzuhalten. Sie darf sich von der für die Versorgung mit Atemgas zuständigen Person nur so weit entfernen, dass ihre Anordnungen von dieser leicht wahrgenommen werden können und diese in der Lage ist, ihre Tätigkeit ordnungsgemäß auszuüben.
 (3) Solange sich der Taucher unter Wasser befindet, darf im Bereich der Tauchstelle nichts abgeworfen und über diesem Bereich nichts befördert werden. Oberhalb dieses Bereiches darf nur dann gearbeitet werden, wenn durch entsprechende Vorkehrungen sichergestellt ist, daß Materialien, Werkzeuge und andere Gegenstände nicht herabfallen können. Auch muß Vorsorge getroffen werden, daß der Taucher durch im Wasser treibende Gegenstände nicht behindert wird.
-(4) Wird für die Fortbewegung des Tauchers unter Wasser ein Schleppgerät benützt, wie bei Such- und Kontrollarbeiten, so darf der Taucher vom Gerät erst absteigen, wenn sich dieses nicht mehr bewegt; bevor er absteigt hat er den Signalmann hievon zu verständigen.
-(5) Vor dem Heben oder Senken von Lasten haben sich Taucher und Signalmann zu verständigen; die Last darf unter Wasser nur auf Weisung des Tauchers bewegt werden. Vor dem Heben oder Senken von sperrigen, besonders schweren oder langen Lasten, durch die der Taucher gefährdet werden kann, wie Spundbohlen, Rohren, Rundeisen oder Blechen, ist zu veranlassen, daß der Taucher auftaucht.
+(4) Wird für die Fortbewegung des Tauchers unter Wasser ein Schleppgerät benützt, wie bei Such- und Kontrollarbeiten, so darf der Taucher vom Gerät erst absteigen, wenn sich dieses nicht mehr bewegt; bevor er absteigt hat er die Signalperson hievon zu verständigen.
+(5) Vor dem Heben oder Senken von Lasten haben sich Taucher und Signalperson zu verständigen; die Last darf unter Wasser nur auf Weisung des Tauchers bewegt werden. Vor dem Heben oder Senken von sperrigen, besonders schweren oder langen Lasten, durch die der Taucher gefährdet werden kann, wie Spundbohlen, Rohren, Rundeisen oder Blechen, ist zu veranlassen, daß der Taucher auftaucht.
 (6) Bei Aufkommen eines Gewitters oder eines Sturmes ist rechtzeitig das Auftauchen des Tauchers zu veranlassen.
-(7) Die Tauchzeit, das ist die Zeit vom Beginn des Absteigens bis zum Beginn des Auftauchens, ist vom körperlichen Befinden des Tauchers abhängig. Sie darf den im Anhang 6 (Anm.: Anhang nicht darstellbar), Auftauchzeiten, für die einzelnen Tauchtiefen über dem einfachen Strich angegebenen Wert im allgemeinen nicht überschreiten. Nur in Notfällen oder wenn Menschenleben in Gefahr sind, wie bei Hilfeleistungen bei Unfällen, bei Verklemmen des Tauchers oder Verhängen des Schlauches oder der Signalleine, ist eine Überschreitung zulässig, sofern der Taucher einer solchen zustimmt.
+(7) Die Tauchzeit, das ist die Zeit vom Beginn des Absteigens bis zum Beginn des Auftauchens, ist vom körperlichen Befinden des Tauchers abhängig. Sie darf den im Anhang 6, Auftauchzeiten, für die einzelnen Tauchtiefen über dem einfachen Strich angegebenen Wert im allgemeinen nicht überschreiten. Nur in Notfällen oder wenn Menschenleben in Gefahr sind, wie bei Hilfeleistungen bei Unfällen, bei Verklemmen des Tauchers oder Verhängen des Schlauches oder der Signalleine, ist eine Überschreitung zulässig, sofern der Taucher einer solchen zustimmt.
 (8) Stellen sich bei einem Taucher unter Wasser körperliche Beschwerden ein, so hat er aufzutauchen. Wiederholen sich diese Beschwerden, so darf der Taucher zu Taucherarbeiten erst wieder herangezogen werden, nachdem der gemäß § 31 Abs. 2 ermächtigte Arzt zugestimmt hat.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12096668","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 39","id":"NOR40057676","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Auftauchen des Tauchers
-§ 39. (1) Das Auftauchen aus mehr als 10 m Tiefe muß stufenweise unter Einhaltung der erforderlichen Auftauchzeiten vor sich gehen; die Haltezeiten in den einzelnen Auftauchstufen und die gesamte Auftauchzeit müssen mindestens den diesbezüglichen Angaben im Anhang 6 (Anm.: Anhang nicht darstellbar) entsprechen. Die Aufstiegsgeschwindigkeit zu den einzelnen Auftauchstufen hat etwa 18 m/min zu betragen. Bei Taucherarbeiten in Höhenlagen von mehr als 800 m muß die erforderliche Auftauchzeit jener Tauchtiefe entsprechen, die sich aus dem Produkt der tatsächlich erreichten Tauchtiefe und dem Quotienten aus dem Barometerstand auf Meereshöhe (760 mm) und dem Barometerstand auf der Tauchstelle ergibt. Die sich nach dieser fiktiven Tauchtiefe ergebenden Auftauchstufen sind mit dem reziproken Wert des nach der angegebenen Weise ermittelten Quotienten zu multiplizieren. In den so errechneten Auftauchstufen sind die der fiktiven Wassertiefe entsprechenden Haltezeiten einzuhalten. Die darnach für die verschiedenen Tauchtiefen sich ergebenden Auftauchzeiten, Auftauchstufen und Haltezeiten in diesen sind vor Beginn der Taucherarbeiten in einer Anweisung schriftlich festzuhalten; je eine Ausfertigung derselben ist der fachkundigen Person (§ 30 Abs. 2), dem Taucher und dem Signalmann auszuhändigen. Der Einsatz der Taucher ist so festzulegen, daß die sich nach Anhang 6 (Anm.: Anhang nicht darstellbar) ergebende gesamte Auftauchzeit 35 Minuten nicht übersteigt. Beträgt die Tauchtiefe mehr als 60 m, so sind die gesamten Auftauchzeiten und die Haltezeiten in den einzelnen Auftauchstufen auf Antrag vom Bundesminister für soziale Verwaltung für den Einzelfall festzusetzen.
-(2) Steigt ein Taucher in Tiefen von mehr als 10 m innerhalb eines Zeitraumes von 12 Stunden zweimal oder öfter ab, so sind die einzelnen Tauchzeiten zusammenzurechnen. Die für die einzelnen Tauchgänge erforderliche Auftauchzeit ist nach der Summe der einzelnen Tauchzeiten und der bei den Tauchgängen erreichten größten Tauchtiefen nach Abs. 1 zu bestimmen; die sich darnach ergebende gesamte Auftauchzeit (Anhang 6) (Anm.: Anhang nicht darstellbar) darf den für die größte Tauchtiefe über dem doppelten Strich angegebenen Wert im allgemeinen nicht überschreiten. Hinsichtlich einer Überschreitung gilt § 38 Abs. 7 entsprechend.
+**Auftauchen des Tauchers**
+§ 39. (1) Das Auftauchen aus mehr als 10 m Tiefe muß stufenweise unter Einhaltung der erforderlichen Auftauchzeiten vor sich gehen; die Haltezeiten in den einzelnen Auftauchstufen und die gesamte Auftauchzeit müssen mindestens den diesbezüglichen Angaben im Anhang 6 entsprechen. Die Aufstiegsgeschwindigkeit zu den einzelnen Auftauchstufen hat etwa 18 m/min zu betragen. Bei Taucherarbeiten in Höhenlagen von mehr als 800 m muß die erforderliche Auftauchzeit jener Tauchtiefe entsprechen, die sich aus dem Produkt der tatsächlich erreichten Tauchtiefe und dem Quotienten aus dem Barometerstand auf Meereshöhe (760 mm) und dem Barometerstand auf der Tauchstelle ergibt. Die sich nach dieser fiktiven Tauchtiefe ergebenden Auftauchstufen sind mit dem reziproken Wert des nach der angegebenen Weise ermittelten Quotienten zu multiplizieren. In den so errechneten Auftauchstufen sind die der fiktiven Wassertiefe entsprechenden Haltezeiten einzuhalten. Die darnach für die verschiedenen Tauchtiefen sich ergebenden Auftauchzeiten, Auftauchstufen und Haltezeiten in diesen sind vor Beginn der Taucherarbeiten in einer Anweisung schriftlich festzuhalten; je eine Ausfertigung derselben ist der fachkundigen Person (§ 30 Abs. 2), dem Taucher und der Signalperson auszuhändigen. Der Einsatz der Taucher ist so festzulegen, daß die sich nach Anhang 6 ergebende gesamte Auftauchzeit 35 Minuten nicht übersteigt. Beträgt die Tauchtiefe mehr als 60 m, so sind die gesamten Auftauchzeiten und die Haltezeiten in den einzelnen Auftauchstufen auf Antrag vom Bundesminister für soziale Verwaltung für den Einzelfall festzusetzen.
+(2) Steigt ein Taucher in Tiefen von mehr als 10 m innerhalb eines Zeitraumes von 12 Stunden zweimal oder öfter ab, so sind die einzelnen Tauchzeiten zusammenzurechnen. Die für die einzelnen Tauchgänge erforderliche Auftauchzeit ist nach der Summe der einzelnen Tauchzeiten und der bei den Tauchgängen erreichten größten Tauchtiefen nach Abs. 1 zu bestimmen; die sich darnach ergebende gesamte Auftauchzeit (Anhang 6) darf den für die größte Tauchtiefe über dem doppelten Strich angegebenen Wert im allgemeinen nicht überschreiten. Hinsichtlich einer Überschreitung gilt § 38 Abs. 7 entsprechend.
 (3) Klagt ein Taucher beim Auftauchen über Gliederschmerzen, so muß er auf die vorangegangene Auftauchstufe zurückgehen; beim Auftauchen sind sodann die Haltezeiten in den Auftauchstufen, wenn notwendig bis auf das Dreifache, zu erhöhen.
-(4) Über das Auftauchen aus Tauchtiefen von mehr als 18 m ist vom Signalmann ein „Auftauchprotokoll'' nach dem Muster des Anhanges 7 (Anm.: Anhang nicht darstellbar) zu führen. Nach dem Auftauchen hat der Taucher die Kenntnisnahme der Eintragungen im Protokoll durch seine Unterschrift zu bestätigen.
-(5) Bleibt der Taucher auf der Leiter außerhalb des Wassers stehen, so muß der Signalmann die Sicherheitsleine weiterhin halten und sie überdies sicher befestigen; das Helmfenster darf erst geöffnet werden, nachdem sich der Taucher auf dem Taucherfahrzeug oder auf einem festen Standplatz befindet. Der Taucher muß beim Umkleiden vor Zugluft geschützt sein.
+(4) Über das Auftauchen aus Tauchtiefen von mehr als 18 m ist von der Signalperson ein „Auftauchprotokoll“ nach dem Muster des Anhanges 7 zu führen. Nach dem Auftauchen hat der Taucher die Kenntnisnahme der Eintragungen im Protokoll durch seine Unterschrift zu bestätigen.
+(5) Bleibt der Taucher auf der Leiter außerhalb des Wassers stehen, so muß die Signalperson die Sicherheitsleine weiterhin halten und sie überdies sicher befestigen; das Helmfenster darf erst geöffnet werden, nachdem sich der Taucher auf dem Taucherfahrzeug oder auf einem festen Standplatz befindet. Der Taucher muß beim Umkleiden vor Zugluft geschützt sein.
 (6) Schießt der Taucher plötzlich hoch, sind Sicherheitsleine und Luftschlauch möglichst rasch einzuziehen. Muß der Taucher aus einer Tiefe von mehr als 10 m, in der er sich längere Zeit aufgehalten hat, plötzlich auftauchen oder schießt er aus einer solchen Tiefe plötzlich hoch, so muß er möglichst schnell auf eine Tauchtiefe gehen, die um 10 m größer ist als die der ursprünglichen Tauchtiefe entsprechende erste Auftauchstufe; nachdem sich der Taucher mindestens fünf Minuten in dieser Tiefe aufgehalten hat, darf er entsprechend Abs. 1 wieder auftauchen. Kann der Taucher jedoch nicht mehr unter Wasser gebracht werden oder klagt er über körperliche Beschwerden, die auf eine Tauchererkrankung schließen lassen, so ist er sofort unter einen Druck zu setzen, der mindestens der halben Tauchtiefe entspricht; dieser Druck ist entsprechend dem körperlichen Befinden des Tauchers allmählich zu verringern. Ist der Taucher beim plötzlichen Erreichen der Oberfläche bewußtlos, so darf er erst unter Druck gesetzt werden, nachdem er das Bewußtsein wiedererlangt hat oder wenigstens regelmäßig und kräftig atmet; dies gilt nicht in jenen Fällen, in denen das Unterdrucksetzen durch eine in medizinischer Hinsicht fachkundige Person überwacht wird.
 (7) Bei Tauchtiefen von mehr als 24 m müssen eine geeignete Druckkammer und für die Verwendung derselben ausgebildete Arbeitnehmer zur Verfügung stehen. Die Druckkammer muß für einen Überdruck von mindestens 5,5 kp/cm2 geeignet sein. Soweit dies mit Rücksicht auf die zur Verfügung stehenden Transportmittel und die Zugänglichkeit der Tauchstelle möglich ist, soll eine Druckkammer verwendet werden, die mindestens zwei Personen Platz bietet. Auch muß Vorsorge getroffen sein, daß die Druckkammer möglichst rasch unter Druck gesetzt und der notwendige Druck über die zur Behandlung Drucklufterkrankter erforderliche Zeit aufrecht erhalten werden kann. Die Druckkammer muß mit einer Medikamentenschleuse ausgestattet und so eingerichtet sein, daß eine Sauerstoffbeatmung möglich ist. Die Tauchergruppe muß ferner Kenntnis vom Standort der ihrer Tauchstelle nächstgelegenen ortsfesten Druckkammer besitzen, in der Tauchererkrankungen behandelt werden können. Auch muß vor Beginn der Arbeiten festgelegt werden, in welcher Weise mit der für die Inbetriebnahme dieser Druckkammer zuständigen Person im Bedarfsfall Verbindung aufgenommen werden kann; hierüber muß ein Vormerk im Bereich der Tauchstelle aufliegen.
 (8) Nach Abschluß der Taucherarbeiten ist das Tauchergerät auf seinen ordnungsgemäßen Zustand zu prüfen. Das Gerät darf erst wieder verwendet werden, wenn festgestellte Schäden behoben worden sind.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12096669","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 40","id":"NOR40057677","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Umkleideraum
-§ 40. (1) Im Bereich der Tauchstelle muß ein gut heizbarer und entsprechend eingerichteter Raum für das Umkleiden sowie für den Aufenthalt zur Verfügung stehen. Den Tauchern sind nötigenfalls für den Weg zum Umkleideraum wärmende Decken oder Mäntel zur Verfügung zu stellen.
+**Umkleideraum**
+§ 40. (1) Im Bereich der Tauchstelle muß ein gut heizbarer und entsprechend eingerichteter Raum für das Umkleiden sowie für den Aufenthalt zur Verfügung stehen. Den Tauchern sind nötigenfalls für den Weg zum Umkleideraum wärmende Decken oder Mäntel zur Verfügung zu stellen. Für den Umkleideraum muss eine nach Geschlecht getrennte Benutzung sichergestellt sein.
 (2) Zum Trocknen nasser oder feuchter Bekleidungsstücke muß eine geeignete Einrichtung vorhanden sein. Es ist dafür zu sorgen, daß bei Arbeitsbeginn die Bekleidungsstücke in trockenem Zustand zur Verfügung stehen.
 
 ## § 41
@@ -404,12 +405,12 @@ Umkleideraum
 (2) Vor jedem Abstieg ist bei Kreislaufgeräten eine neue Regenerationspatrone einzusetzen; dies ist nicht erforderlich, wenn der Taucher nur wenige Minuten auftaucht und den Taucheranzug nicht ablegt, sofern bei der weiteren Taucherarbeit die zulässige Einsatzdauer der Patrone nicht überschritten wird.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12096671","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 42","id":"NOR40057678","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Arbeiten mit schlauchlosen Helmtauchergeräten
+**Arbeiten mit schlauchlosen Helmtauchergeräten**
 § 42. (1) Für Arbeiten mit schlauchlosen Helmtauchergeräten gelten die Bestimmungen des 2. Abschnittes dieses Hauptstückes sinngemäß.
 (2) Für jeden Tauchereinsatz dürfen nur volle Druckluft- und Sauerstoffflaschen verwendet werden. Regenerationspatronen sind vor jedem Einsatz zu erneuern. Vor dem Abstieg ist dies zu prüfen und auch der Tauchereinsatz unter Berücksichtigung der vorhandenen Atemgasmenge und der Einsatzdauer der Regenerationspatronen vom Taucher im Einvernehmen mit der fachkundigen Person (§ 30 Abs. 2) unter Bedachtnahme auf § 39 Abs. 1 und 2 so festzulegen, daß die zum Auftauchen erforderliche Atemgasmenge unter Berücksichtigung einer Atemgasreserve von 30% zur Verfügung steht.
-(3) Der Taucher hat aufzutauchen, wenn ihm vom Signalmann angezeigt wird, daß nur mehr die zum vorschriftsmäßigen Auftauchen notwendige Atemgasmenge einschließlich der Reserve zur Verfügung steht.
+(3) Der Taucher hat aufzutauchen, wenn ihm von der Signalperson angezeigt wird, daß nur mehr die zum vorschriftsmäßigen Auftauchen notwendige Atemgasmenge einschließlich der Reserve zur Verfügung steht.
 (4) Vor dem Öffnen des Helmfensters müssen die Zirkulationsschläuche abgeschraubt werden.
 
 ## § 43
@@ -425,24 +426,24 @@ Arbeiten mit schlauchlosen Helmtauchergeräten
 (5) Bei jedem Tauchereinsatz muß der Taucher ein Rettungsgerät tragen, nach dessen Betätigung er im Falle der Gefahr an die Wasseroberfläche getrieben wird. Das Gerät muß sicherstellen, daß der Taucher mit seiner gesamten Ausrüstung auch bei Bewußtlosigkeit mit Mund und Nase über der Wasseroberfläche bleibt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12096673","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 44","id":"NOR40057679","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Arbeiten mit Leichten Tauchergeräten
+**Arbeiten mit Leichten Tauchergeräten**
 § 44. (1) Für Arbeiten mit Leichten Tauchergeräten gelten die Bestimmungen des 2. Abschnittes dieses Hauptstückes sinngemäß.
 (2) Für jeden Tauchereinsatz dürfen nur volle Druckluftflaschen verwendet werden.
-(3) Der Taucher hat aufzutauchen, wenn ihm vom Signalmann oder durch eine Einrichtung angezeigt wird, daß nur mehr die zum vorschriftsmäßigen Auftauchen notwendige Atemgasmenge einschließlich der Reserve zur Verfügung steht. Ferner muß er auftauchen, wenn es ihm nicht gelingt, in die Maske eingedrungenes Wasser durch das Entleerungsventil auszustoßen.
+(3) Der Taucher hat aufzutauchen, wenn ihm von der Signalperson oder durch eine Einrichtung angezeigt wird, daß nur mehr die zum vorschriftsmäßigen Auftauchen notwendige Atemgasmenge einschließlich der Reserve zur Verfügung steht. Ferner muß er auftauchen, wenn es ihm nicht gelingt, in die Maske eingedrungenes Wasser durch das Entleerungsventil auszustoßen.
 (4) Zu Arbeiten mit Leichten Tauchergeräten dürfen nur Arbeitnehmer verwendet werden, die schwimmen können. Bei solchen Arbeiten ist besonders darauf zu achten, daß eine Unterkühlung des Tauchers vermieden wird.
 (5) Autonome Leichte Tauchergeräte dürfen nur zu Arbeiten verwendet werden, bei denen nicht zu erwarten ist, daß sich der Taucher unter Wasser verfängt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12096675","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 46","id":"NOR40057680","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Unterwasserschweiß- und -schneidearbeiten
+**Unterwasserschweiß- und -schneidearbeiten**
 § 46. (1) Unterwasserschweiß- und -schneidearbeiten dürfen nur von Tauchern vorgenommen werden, welche die hiefür notwendigen Fachkenntnisse und Berufserfahrungen besitzen. Zu solchen Arbeiten sind Geräte mit flüssigen Brennstoffen, wie Benzin, soweit als möglich nicht zu verwenden. Unterwasserschweiß- und -schneidearbeiten dürfen an Wandungen von geschlossenen Behältern oder von Hohlkörpern nur ausgeführt werden, nachdem Vorkehrungen getroffen worden sind, die die Ansammlung zündfähiger Gemische im Inneren dieser Körper verhindern.
-(2) Armaturen der für Schweiß- und Schneidearbeiten verwendeten Gasflaschen sind während der Unterwasserarbeit des Tauchers von einer mit Schweiß- und Schneidearbeiten vertrauten Person zu beobachten. Hiezu darf der Signalmann oder der Gasmann nicht herangezogen werden.
+(2) Armaturen der für Schweiß- und Schneidearbeiten verwendeten Gasflaschen sind während der Unterwasserarbeit des Tauchers von einer mit Schweiß- und Schneidearbeiten vertrauten Person zu beobachten. Hiezu darf die Signalperson oder die für die Versorgung mit Atemgas zuständige Person nicht herangezogen werden.
 (3) Bei Elektroschweiß- und -schneidearbeiten unter Wasser müssen sämtliche Metallflächen und -teile an der Innen- und Außenseite des Taucherhelmes sowie das Schulterstück ausreichend elektrisch isoliert sein. Bei solchen Arbeiten müssen die Taucher elektrisch isolierende Handschuhe tragen.
 (4) Unterwasserschweiß- und -schneidearbeiten dürfen mit Leichten Tauchergeräten nur ausgeführt werden, wenn Maßnahmen gegen eine Beschädigung des Taucheranzuges bei solchen Arbeiten getroffen wurden.
-(5) Für Elektroschweiß- und -schneidearbeiten unter Wasser darf nur Gleichstrom verwendet werden. Die höchste, im Handbereich des Tauchers auftretende Spannung darf auch bei Leerlauf 65 Volt nicht überschreiten. Bei einer Leerlaufspannung von mehr als 42 Volt muß der Signalmann von seinem Standort aus jederzeit den Strom mit einem hiefür geeigneten Schalter abschalten können. Die stromführenden Teile der Elektrodenhalter müssen an allen, nicht zum Einspannen benützten Teilen eine dauerhaft isolierende Umkleidung besitzen. Es dürfen nur Schweiß- und Schneideelektroden mit einem geeigneten, wasserbeständigen, isolierenden Überzug benützt werden. Die Elektroden dürfen nur gewechselt werden, wenn der Elektrodenhalter spannungsfrei ist.
+(5) Für Elektroschweiß- und -schneidearbeiten unter Wasser darf nur Gleichstrom verwendet werden. Die höchste, im Handbereich des Tauchers auftretende Spannung darf auch bei Leerlauf 65 Volt nicht überschreiten. Bei einer Leerlaufspannung von mehr als 42 Volt muß die Signalperson von ihrem Standort aus jederzeit den Strom mit einem hiefür geeigneten Schalter abschalten können. Die stromführenden Teile der Elektrodenhalter müssen an allen, nicht zum Einspannen benützten Teilen eine dauerhaft isolierende Umkleidung besitzen. Es dürfen nur Schweiß- und Schneideelektroden mit einem geeigneten, wasserbeständigen, isolierenden Überzug benützt werden. Die Elektroden dürfen nur gewechselt werden, wenn der Elektrodenhalter spannungsfrei ist.
 (6) Schweißkabel und ihre Verbindungen müssen einwandfrei und dauerhaft isoliert sein. Diese Isolierung muß feuchtigkeitsbeständig und soweit erforderlich auch wasserdicht sein. Vor Beginn von Elektroschweiß- und -schneidearbeiten sind alle isolierenden, der äußeren Besichtigung zugänglichen Teile auf den Zustand ihrer Isolierung zu prüfen.
 
 ## § 47
@@ -491,45 +492,64 @@ Unterwasserschweiß- und -schneidearbeiten
 - 5. Tag der ärztlichen Untersuchung und Bescheinigung bzw. Vermerk des ermächtigten Arztes über die Eignung.
 (2) Die Eintragungen nach Abs. 1 Z 5 können entfallen, wenn hierüber eine schriftliche Mitteilung des ermächtigten Arztes oder des zuständigen Arbeitsinspektorates vorliegt.
 
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12096686","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+## § 50a
+<!-- {"label":"§ 50a","id":"NOR40057681","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Anhang 1
-------------
-MERKBLATT FÜR ARBEITEN IN DRUCKLUFT
-1. Gesundheitliche Eignung
-1.1 Arbeiten in Druckluft können Störungen des körperlichen Befindens, wie Muskel- oder Gliederschmerzen, in seltener Fällen auch Lähmungen oder Bewußtlosigkeit hervorrufen und bei unvorsichtigem Verhalten auch das Leben in Gefahr bringen. Es dürfen zu solchen Arbeiten nur männliche Arbeitnehmer herangezogen werden, die das 21. Lebensjahr vollendet haben und für diese Arbeiten in gesundheitlicher Hinsicht geeignet sind. Arbeitnehmer, die das 40. Lebensjahr vollendet und Arbeiten in Druckluft noch nicht ausgeführt haben, dürfen bei solchen Arbeiten nicht verwendet werden. Bei Arbeiten in Druckluft dürfen Arbeitnehmer, die das 45. Lebensjahr vollendet haben, nur beschäftigt werden, wenn sie nach Erreichung des 40. Lebensjahres wiederholt bei solchen Arbeiten tätig waren und der ermächtigte Arzt zustimmt. Nach Vollendung des 50. Lebensjahres dürfen Arbeitnehmer bei Arbeiten in Druckluft nicht mehr verwendet werden. Sonderregelungen gelten für Personen der fachkundigen Aufsicht, sonstige Aufsichtspersonen und weibliche Arbeitnehmer, die in Druckluft Arbeiten mit geringer körperlicher Beanspruchung ausführen.
-1.2 Die gesundheitliche Eignung für Arbeiten in Druckluft ist von einem vom Bundesminister für soziale Verwaltung hiezu ermächtigten Arzt nach durchgeführter Untersuchung schriftlich zu bescheinigen. Name und Anschrift dieses Arztes sind einem Aushang zu entnehmen, der auf der Baustelle an verschiedenen Orten, so auch im Büro der fachkundigen Aufsicht und in der Personenschleuse, angebracht sein muß.
-1.3 Die ärztlichen Bescheinigungen gelten jeweils für die Dauer von 12 Monaten und nur für Arbeiten, für die die Untersuchung vorgenommen wurde. Eine Weiterverwendung bei Arbeiten in Druckluft nach Ablauf dieses Zeitraumes ist nur gestattet, wenn die Eignung für diese Arbeiten durch eine neuerliche Untersuchung festgestellt wurde. Wird die Arbeit in Druckluft nicht innerhalb eines Monats nach Ausstellung der Bescheinigung aufgenommen, so muß vor Antritt der Arbeit eine Nachuntersuchung vorgenommen werden.
-1.4 Jedem bei Arbeiten in Druckluft Beschäftigten wird, nachdem die schriftliche Bescheinigung des ermächtigten Arztes über die gesundheitliche Eignung für Arbeiten in Druckluft vorliegt, ein „Ausweis über die Beschäftigung in Druckluft'' ausgestellt, den er bei sich zu tragen hat, wenn er sich außerhalb der Stelle befindet, an der Druckluftarbeiten ausgeführt werden. Bei Auftreten gesundheitlicher Störungen ist dieser Ausweis dem behandelnden Arzt oder anderen Personen, die Hilfe leisten, vorzulegen.
-1.5 Eine Verwendung bei Arbeiten in Druckluft nach 1.3 ist nur so weit gestattet, als das zuständige Arbeitsinspektorat auf Grund des Ergebnisses der ärztlichen Untersuchung dagegen keinen Einwand erhebt.
-1.6 Wird wegen einer Drucklufterkrankung die Arbeit in Druckluft unterbrochen, so darf der betreffende Arbeitnehmer zu solchen Arbeiten erst wieder herangezogen werden, nachdem der ermächtigte Arzt zugestimmt hat. Dies gilt auch bei anderen Erkrankungen oder Beschwerden, die sich auf die gesundheitliche Eignung nachteilig auswirken können.
-1.7 Bei Beendigung seiner Tätigkeit in Druckluft ist jeder Arbeitnehmer durch den ermächtigten Arzt auf seinen Gesundheitszustand zu untersuchen.
-2. Verhalten bei Arbeiten in Druckluft
-2.1 Arbeiten in Druckluft werden von einer fachkundigen Aufsichtsperson überwacht. Überdies ist in jeder Arbeitskammer mindestens ein Anordnungsbefugter anwesend.
-2.2 Mit Arbeiten in Druckluft dürfen Arbeitnehmer erst beginnen, nachdem sie von der fachkundigen Aufsichtsperson oder deren Stellvertreter über ihr Verhalten bei diesen Arbeiten und über die mit diesen verbundenen Gefahren eingehend unterwiesen wurden. Diese Unterweisungen sind in Zeitabständen von höchstens sechs Monaten zu wiederholen.
-2.3 Das Einnehmen großer Mahlzeiten ist während des Aufenthaltes in Druckluft verboten. Um Beschwerden zu vermeiden, darf die Arbeit weder mit leerem noch mit überfülltem Magen begonnen werden.
-2.4 Der Genuß alkoholischer oder stark kohlensäurehältiger Getränke und das Rauchen sind während des Aufenthaltes in Druckluft verboten.
-2.5 Personen, die beim Aufenthalt in Druckluft körperliche Beschwerden verspüren, haben dies dem Anordnungsbefugten mitzuteilen, der dafür zu sorgen hat, daß sie ausgeschleust werden.
-2.6 Für Arbeiten in Druckluft ist leichte, wärmende Unterkleidung besonders geeignet. Während des Ein- und Ausfahrens und des Aufenthaltes in der Arbeitskammer muß ein Schutzhelm getragen werden.
-2.7 Alle Personen, die sich in der Arbeitskammer aufhalten, haben durch ihr Verhalten dazu beizutragen, daß die Kammer nicht verunreinigt wird.
-3. Verhalten beim Ein- und Ausschleusen
-3.1 Nur vom Schleusenwärter oder der sonst hiezu befugten Person darf eingeschleust werden. Ausschleusen darf nur der Schleusenwärter. Die Anordnungen des Schleusenwärters oder der sonst befugten Person sind zu befolgen. Die unbefugte Bedienung der Druckluft-Regeleinrichtungen kann für alle Personen, die sich in der Schleuse befinden, eine Gefährdung der Gesundheit zur Folge haben.
-3.2 Personen, die beim Einschleusen Beschwerden in den Ohren verspüren, sollen sich bemühen, diese durch Schluckbewegungen oder kräftiges Atemholen zu beseitigen. Genügt dies nicht, so ist der Mund zu schließen, die Nase zuzuhalten und durch Aufblasen des Mundes die Luft von innen gegen das Trommelfell zu pressen. Kommt es auch auf diese Weise zu keinem Druckausgleich, so dürfen die betreffenden Personen nicht weiter eingeschleust werden.
-3.3 Personen, die beim Ein- oder Ausschleusen körperliche Beschwerden verspüren, haben dies sogleich dem Schleusenwärter oder der sonst zum Einschleusen befugten Person mitzuteilen.
-3.4 Die für das Ausschleusen im Notfall bestimmten Einrichtungen dürfen nur in einem solchen Fall benützt werden.
-3.5 Während des Ausschleusens ist nach Erfordernis durch wärmende Kleidung oder Decken eine Abkühlung zu vermeiden.
-4. Verhalten nach dem Ausschleusen
-4.1 Nach dem Ausschleusen sind ein Bad mit warmem Wasser, mäßige Bewegungen und der Genuß von Kaffee oder Tee zweckmäßig. Völlige Ruhe oder körperliche Anstrengungen unmittelbar nach dem Ausschleusen sind zu vermeiden.
-4.2 Bei Personen, die nach dem Ausschleusen körperliche Beschwerden verspüren, ist es zur Vermeidung von gesundheitlichen Störungen unbedingt notwendig, sie in einer Rekompressionskammer oder, wenn eine solche nicht vorhanden ist, in einer Personenschleuse wieder unter Drucklufteinwirkung zu setzen. Personen, die ihre Arbeitsstelle schon verlassen haben, sollen unverzüglich zu dieser wieder zurückkehren; ist dies nicht möglich und wird für die Hilfeleistung ein anderer als der ermächtigte Arzt in Anspruch genommen, so sind hievon dieser Arzt und die fachkundige Aufsichtsperson oder deren Stellvertreter zu unterrichten.
+§ 50a. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen (zB Arbeitgeber, Arbeitnehmer, Taucher, Schleusenwärter, Arzt) gilt die gewählte Form für beide Geschlechter.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40057682","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
+
+**Anhang 1**
+**MERKBLATT FÜR ARBEITEN IN DRUCKLUFT**
+- 1. Gesundheitliche Eignung
+- 1.1 Arbeiten in Druckluft können Störungen des körperlichen Befindens, wie Muskel- oder Gliederschmerzen, in seltener Fällen auch Lähmungen oder Bewußtlosigkeit hervorrufen und bei unvorsichtigem Verhalten auch das Leben in Gefahr bringen. Es dürfen zu solchen Arbeiten nur Arbeitnehmer herangezogen werden, die das 21. Lebensjahr vollendet haben und für diese Arbeiten in gesundheitlicher Hinsicht geeignet sind. Arbeitnehmer, die das 40. Lebensjahr vollendet und Arbeiten in Druckluft noch nicht ausgeführt haben, dürfen bei solchen Arbeiten nicht verwendet werden. Bei Arbeiten in Druckluft dürfen Arbeitnehmer, die das 45. Lebensjahr vollendet haben, nur beschäftigt werden, wenn sie nach Erreichung des 40. Lebensjahres wiederholt bei solchen Arbeiten tätig waren und der ermächtigte Arzt zustimmt. Nach Vollendung des 50. Lebensjahres dürfen Arbeitnehmer bei Arbeiten in Druckluft nicht mehr verwendet werden. Sonderregelungen gelten für Personen der fachkundigen Aufsicht und sonstige Aufsichtspersonen.
+- 1.2 Die gesundheitliche Eignung für Arbeiten in Druckluft ist von einem vom Bundesminister für soziale Verwaltung hiezu ermächtigten Arzt nach durchgeführter Untersuchung schriftlich zu bescheinigen. Name und Anschrift dieses Arztes sind einem Aushang zu entnehmen, der auf der Baustelle an verschiedenen Orten, so auch im Büro der fachkundigen Aufsicht und in der Personenschleuse, angebracht sein muß.
+- 1.3 Die ärztlichen Bescheinigungen gelten jeweils für die Dauer von 12 Monaten und nur für Arbeiten, für die die Untersuchung vorgenommen wurde. Eine Weiterverwendung bei Arbeiten in Druckluft nach Ablauf dieses Zeitraumes ist nur gestattet, wenn die Eignung für diese Arbeiten durch eine neuerliche Untersuchung festgestellt wurde. Wird die Arbeit in Druckluft nicht innerhalb eines Monats nach Ausstellung der Bescheinigung aufgenommen, so muß vor Antritt der Arbeit eine Nachuntersuchung vorgenommen werden.
+- 1.4 Jedem bei Arbeiten in Druckluft Beschäftigten wird, nachdem die schriftliche Bescheinigung des ermächtigten Arztes über die gesundheitliche Eignung für Arbeiten in Druckluft vorliegt, ein „Ausweis über die Beschäftigung in Druckluft“ ausgestellt, den er bei sich zu tragen hat, wenn er sich außerhalb der Stelle befindet, an der Druckluftarbeiten ausgeführt werden. Bei Auftreten gesundheitlicher Störungen ist dieser Ausweis dem behandelnden Arzt oder anderen Personen, die Hilfe leisten, vorzulegen.
+- 1.5 Eine Verwendung bei Arbeiten in Druckluft nach 1.3 ist nur so weit gestattet, als das zuständige Arbeitsinspektorat auf Grund des Ergebnisses der ärztlichen Untersuchung dagegen keinen Einwand erhebt.
+- 1.6 Wird wegen einer Drucklufterkrankung die Arbeit in Druckluft unterbrochen, so darf der betreffende Arbeitnehmer zu solchen Arbeiten erst wieder herangezogen werden, nachdem der ermächtigte Arzt zugestimmt hat. Dies gilt auch bei anderen Erkrankungen oder Beschwerden, die sich auf die gesundheitliche Eignung nachteilig auswirken können.
+- 1.7 Bei Beendigung seiner Tätigkeit in Druckluft ist jeder Arbeitnehmer durch den ermächtigten Arzt auf seinen Gesundheitszustand zu untersuchen.
+- 2. Verhalten bei Arbeiten in Druckluft
+- 2.1 Arbeiten in Druckluft werden von einer fachkundigen Aufsichtsperson überwacht. Überdies ist in jeder Arbeitskammer mindestens ein Anordnungsbefugter anwesend.
+- 2.2 Mit Arbeiten in Druckluft dürfen Arbeitnehmer erst beginnen, nachdem sie von der fachkundigen Aufsichtsperson oder deren Stellvertreter über ihr Verhalten bei diesen Arbeiten und über die mit diesen verbundenen Gefahren eingehend unterwiesen wurden. Diese Unterweisungen sind in Zeitabständen von höchstens sechs Monaten zu wiederholen.
+- 2.3 Das Einnehmen großer Mahlzeiten ist während des Aufenthaltes in Druckluft verboten. Um Beschwerden zu vermeiden, darf die Arbeit weder mit leerem noch mit überfülltem Magen begonnen werden.
+- 2.4 Der Genuß alkoholischer oder stark kohlensäurehältiger Getränke und das Rauchen sind während des Aufenthaltes in Druckluft verboten.
+- 2.5 Personen, die beim Aufenthalt in Druckluft körperliche Beschwerden verspüren, haben dies dem Anordnungsbefugten mitzuteilen, der dafür zu sorgen hat, daß sie ausgeschleust werden.
+- 2.6 Für Arbeiten in Druckluft ist leichte, wärmende Unterkleidung besonders geeignet. Während des Ein- und Ausfahrens und des Aufenthaltes in der Arbeitskammer muß ein Schutzhelm getragen werden.
+- 2.7 Alle Personen, die sich in der Arbeitskammer aufhalten, haben durch ihr Verhalten dazu beizutragen, daß die Kammer nicht verunreinigt wird.
+- 3. Verhalten beim Ein- und Ausschleusen
+- 3.1 Nur vom Schleusenwärter oder der sonst hiezu befugten Person darf eingeschleust werden. Ausschleusen darf nur der Schleusenwärter. Die Anordnungen des Schleusenwärters oder der sonst befugten Person sind zu befolgen. Die unbefugte Bedienung der Druckluft-Regeleinrichtungen kann für alle Personen, die sich in der Schleuse befinden, eine Gefährdung der Gesundheit zur Folge haben.
+- 3.2 Personen, die beim Einschleusen Beschwerden in den Ohren verspüren, sollen sich bemühen, diese durch Schluckbewegungen oder kräftiges Atemholen zu beseitigen. Genügt dies nicht, so ist der Mund zu schließen, die Nase zuzuhalten und durch Aufblasen des Mundes die Luft von innen gegen das Trommelfell zu pressen. Kommt es auch auf diese Weise zu keinem Druckausgleich, so dürfen die betreffenden Personen nicht weiter eingeschleust werden.
+- 3.3 Personen, die beim Ein- oder Ausschleusen körperliche Beschwerden verspüren, haben dies sogleich dem Schleusenwärter oder der sonst zum Einschleusen befugten Person mitzuteilen.
+- 3.4 Die für das Ausschleusen im Notfall bestimmten Einrichtungen dürfen nur in einem solchen Fall benützt werden.
+- 3.5 Während des Ausschleusens ist nach Erfordernis durch wärmende Kleidung oder Decken eine Abkühlung zu vermeiden.
+- 4. Verhalten nach dem Ausschleusen
+- 4.1 Nach dem Ausschleusen sind ein Bad mit warmem Wasser, mäßige Bewegungen und der Genuß von Kaffee oder Tee zweckmäßig. Völlige Ruhe oder körperliche Anstrengungen unmittelbar nach dem Ausschleusen sind zu vermeiden.
+- 4.2 Bei Personen, die nach dem Ausschleusen körperliche Beschwerden verspüren, ist es zur Vermeidung von gesundheitlichen Störungen unbedingt notwendig, sie in einer Rekompressionskammer oder, wenn eine solche nicht vorhanden ist, in einer Personenschleuse wieder unter Drucklufteinwirkung zu setzen. Personen, die ihre Arbeitsstelle schon verlassen haben, sollen unverzüglich zu dieser wieder zurückkehren; ist dies nicht möglich und wird für die Hilfeleistung ein anderer als der ermächtigte Arzt in Anspruch genommen, so sind hievon dieser Arzt und die fachkundige Aufsichtsperson oder deren Stellvertreter zu unterrichten.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12096687","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"Anl. 2","id":"NOR40057684","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Anhang 2
-------------
-Ausweis über die Beschäftigung in Druckluft
-(Anm.: Anhang nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen).
+**Anhang 2**
+| Ausweis über die Beschäftigung in Druckluft |
+| Herr ............................................................................................. | geb. am ................................................ |
+| wird auf der Baustelle ..................................................................................................................................... |
+| ...................................................................................................................... | Tel. Nr. .............................. |
+| bei Arbeiten in Druckluft beschäftigt. |
+| Bei Personen, die unter Druckluft arbeiten, können unter Umständen auch nach längerer Zeit nach dem Ausschleusen körperliche Beschwerden auftreten, die mit diesen Arbeiten im Zusammenhang stehen. Zur Behebung von Gesundheitsstörungen ist es unbedingt erforderlich, daß solche Personen möglichst bald wieder der Drucklufteinwirkung ausgesetzt werden. Sie sind daher, möglichst nach Rücksprache mit. einem Arzt, so rasch als möglich auf die Baustelle oder zu einer der auf der Rückseite dieses Ausweises angeführten Druckkammern zu bringen; die Baustelle ist hievon zu verständigen. |
+| Firmenbezeichnung: | Unterschrift: |
+| Rückseite des Ausweises: |
+| Aufstellungsorte von Druckkammern |
+| Anschrift | Tel. Nr. |
+| ................................................................................. | .................................................................................. |
+| ................................................................................. | .................................................................................. |
+| ................................................................................. | .................................................................................. |
+| ................................................................................. | .................................................................................. |
+| ................................................................................. | .................................................................................. |
+| ................................................................................. | .................................................................................. |
+| ................................................................................. | .................................................................................. |
+| ................................................................................. | .................................................................................. |
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR12096688","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
@@ -564,7 +584,7 @@ Ausschleuszeiten
 (Anm.: Anlage 4 ist als PDF dokumentiert.)
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12096690","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"Anl. 5","id":"NOR40057683","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
 Anhang 5
 ------------
@@ -579,9 +599,11 @@ Auftauchzeiten
 (Anm.: Anlage 6 ist als PDF dokumentiert.)
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR12096692","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"Anl. 7","id":"NOR40057685","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Anhang 7
-------------
+**Anhang 7**
 Auftauchprotokoll
-(Anm.: Anhang nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen).
+(Anm.: Anlage 7 ist als PDF dokumentiert.
+Die Novellierungsanweisungen der Z 9 und 10 der Novelle BGBl. I Nr. 123/2004 konnten nicht eingearbeitet werden und lauten:
+9. In den §§ 30, 32 samt Überschrift, 33, 36, 37, 38, 39, 42, 44, 46 und in Anhang 5 und 7 werden die Worte „Signalmann“ bzw. „Signalmänner“ durch die Worte „Signalperson“ bzw. „Signalpersonen“ in der jeweiligen grammatikalisch entsprechenden Form ersetzt und die jeweiligen Artikelwörter grammatikalisch angepasst.
+10. In den §§ 30, 35, 36, 38, 46 und im Anhang 7 wird das Wort „Gasmann“ durch die Bezeichnung „die für die Versorgung mit Atemgas zuständige Person“ in der jeweiligen grammatikalisch entsprechenden Form ersetzt.)
