@@ -121,12 +121,13 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 
 **Ende der Versicherung**
 § 6. (1) Die Versicherung endet
-- 1. bei den in § 1 Abs. 1 Z. 1 bis 5 genannten Versicherten mit dem Tag der Beendigung des die Versicherung begründenden Dienstverhältnisses, bei den in § 1 Abs. 1 Z. 14 lit. a genannten Versicherten mit dem Tag der Beendigung der die Versicherung begründenden Dienstleistung;
-- 2. bei den in § 1 Abs. 1 Z. 7, 12 und 14 lit. b genannten Versicherten mit dem Ablauf des Kalendermonates, für den letztmalig die dort bezeichneten Pensionsleistungen ausgezahlt werden;
+- 1. bei den in § 1 Abs. 1 Z 1 bis 5 und 17 genannten Versicherten mit dem Tag der Beendigung des die Versicherung begründenden Dienstverhältnisses, bei den in § 1 Abs. 1 Z. 14 lit. a genannten Versicherten mit dem Tag der Beendigung der die Versicherung begründenden Dienstleistung;
+- 2. bei den in § 1 Abs. 1 Z. 7, 12, 14 lit. b und 18 genannten Versicherten mit dem Ablauf des Kalendermonates, für den letztmalig die dort bezeichneten Pensionsleistungen ausgezahlt werden bzw. das Übergangsgeld ausgezahlt wird;
 - 3. bei den in § 1 Abs. 1 Z 6, 8 bis 11, 13, 15 und 16 genannten Versicherten, sofern im Abs. 3 nichts anderes bestimmt wird, mit dem Ende der die Versicherung begründenden Tätigkeit;
 - 4. bei den nach § 4 durch Verordnung einbezogenen Versicherten mit dem Tag der Beendigung des Dienstverhältnisses beziehungsweise mit dem Ablauf des Kalendermonates, für den letztmalig der Ruhe(Versorgungs)bezug ausgezahlt wird.
 (2) Die Unfallversicherung endet bei den in § 1 Abs. 1 Z. 1 und 2 genannten Versicherten überdies mit dem Tag des Wirksamwerdens der Versetzung oder des Übertrittes in den Ruhestand.
 (3) Bei den in § 1 Abs. 1 Z. 8 bis 11 genannten Versicherten bleibt die Versicherung auch nach Beendigung der die Versicherung begründenden Tätigkeit für die Zeit weiterbestehen, für die auf Grund dieser Tätigkeit eine Entschädigung weiter gewährt wird. Bei den in § 1 Abs. 1 Z 8 und 9 genannten Versicherten bleibt die Versicherung auch nach der Beendigung der die Versicherung begründenden Tätigkeit bis zum Ende des betreffenden Monats dann weiterbestehen, wenn ihnen oder ihren Hinterbliebenen ab Beginn des folgenden Monats auf Grund dieser Tätigkeit Ruhe- oder Versorgungsbezüge gebühren.
+(4) Abweichend von Abs. 1 Z 1 endet die Versicherung bei den in § 1 Abs. 1 Z 17 genannten Versicherten erst mit dem Ende des Entgeltanspruches, wenn der Zeitpunkt, in dem der Anspruch auf Entgelt endet, nicht mit dem Zeitpunkt des Endes des Dienstverhältnisses zusammenfällt.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12116997","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
@@ -325,7 +326,8 @@ der Beitragsgrundlage.
 (2) In den Fällen des § 7 Abs. 2 Z. 1 und 3 sind die Beiträge zur Gänze vom Versicherten, in den Fällen des § 7 Abs. 2 Z. 2 zur Gänze vom Dienstgeber zu tragen.
 (3) Der Dienstgeber hat überdies zur Bestreitung von Ausgaben der erweiterten Heilbehandlung (§ 70) sowie der medizinischen Maßnahmen der Rehabilitation (§ 65a) einen Zuschlag zu diesen Beiträgen in der Höhe von 0,4 vH der Beitragsgrundlage (§ 19) beziehungsweise der beitragspflichtigen Sonderzahlungen zu entrichten.
 (4) Bei Kürzung oder teilweisem oder gänzlichem Entfall der Bezüge – mit Ausnahme einer Verminderung der Bezüge auf Grund einer Herabsetzung der Dienstzeit (Teilzeitbeschäftigung) – hat der Dienstgeber den Beitrag, der auf den Unterschiedsbetrag zwischen dem Bezug des Versicherten und der letzten unmittelbar vor der Herabsetzung der Bezüge bestandenen Beitragsgrundlage (§ 19 Abs. 5) entfällt, zur Gänze allein zu tragen. Dies gilt auch bei teilweisem oder gänzlichem Verzicht auf die Bezüge.
-(5) Die auf die Versicherten und deren Dienstgeber entfallenden Beitragsteile sind in der Weise zu runden, daß Beträge unter 50 Groschen unberücksichtigt bleiben und solche von 50 oder mehr Groschen als ein voller Schilling gerechnet werden. Das gleiche gilt für die Zuschläge des Dienstgebers nach Abs. 3.
+(5) Erreichen die für die Ermittlung der Beitragsgrundlage heranzuziehenden Bezüge (§ 19) im Monat nicht den Betrag der Mindestbeitragsgrundlage, so hat der Dienstgeber den Beitrag, der auf den Unterschiedsbetrag zwischen den Bezügen des Versicherten und der Mindestbeitragsgrundlage entfällt, zur Gänze allein zu tragen.
+(6) Die auf die Versicherten und deren Dienstgeber entfallenden Beitragsteile sind in der Weise zu runden, daß Beträge unter 50 Groschen unberücksichtigt bleiben und solche von 50 oder mehr Groschen als ein voller Schilling gerechnet werden. Das gleiche gilt für die Zuschläge des Dienstgebers nach Abs. 3.
 
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR12115512","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
@@ -452,6 +454,22 @@ gemäß BGBl. II Nr. 408/2000 für 2001: 217 S)
 **ABSCHNITT V**
 **Befreiung von Abgaben**
 § 30. Für die Befreiung von Abgaben gelten die Bestimmungen der §§ 109 und 110 des Allgemeinen Sozialversicherungsgesetzes entsprechend.
+
+## § 30a
+<!-- {"label":"§ 30a","id":"NOR12117799","since":"1999-01-01","amended_by":"BGBl. I Nr. 174/1999"} -->
+
+**Abschnitt VI**
+**Sonderbestimmungen über das Versicherungs-, Melde- und Beitragsrecht der Versicherten gemäß § 1 Abs. 1 Z 17 und 18**
+**Anwendung von Bestimmungen der Abschnitte II, IV und V des Ersten Teiles des Allgemeinen Sozialversicherungsgesetzes**
+§ 30a. Unbeschadet der Geltung der Bestimmungen des Ersten Teiles für die gemäß § 1 Abs. 1 Z 17 und 18 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
+Verlängerung bzw. Weiterbestand der Pflichtversicherung gemäß § 11 Abs. 2,
+Wirkung der An- und Abmeldung der Pflichtversicherten gemäß § 33 Abs. 1 zweiter Satz,
+Beitragspflicht während einer Arbeitsunfähigkeit gemäß § 57,
+Fälligkeit und Einzahlung der Beiträge gemäß § 58 Abs. 1, 4 und 6,
+Entrichtung von Verzugszinsen gemäß § 59 Abs. 1,
+Abfuhr der Beiträge an die Träger der Pensionsversicherung gemäß § 63,
+Erstattung der Pensionsversicherungsbeiträge gemäß § 70 Abs. 2 bis 4 sowie
+Vergütung für die Mitwirkung an fremden Aufgaben gemäß § 82.
 
 ## § 30b
 <!-- {"label":"§ 30b","id":"NOR12117003","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
@@ -1059,6 +1077,38 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 (4) Bergungskosten und die Kosten der Beförderung bis ins Tal sind bei Unfällen in Ausübung von Sport und Touristik nicht zu ersetzen.
 (5) Durch die Satzung kann im Zusammenhang mit medizinischen Maßnahmen der Rehabilitation (§ 65a Abs. 2), mit Maßnahmen der erweiterten Heilbehandlung (§§ 70a Abs. 2 und 70b Abs. 1) und Maßnahmen der Krankheitsverhütung (§ 72 Abs. 1) die Übernahme von Reise-(Fahrt-) und Transportkosten als freiwillige Leistung unter Bedachtnahme auf Abs. 1 bis 3 sowie auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen vorgesehen werden.
 
+## § 84
+<!-- {"label":"§ 84","id":"NOR12117806","since":"1999-01-01","amended_by":"BGBl. I Nr. 174/1999"} -->
+
+**3. Unterabschnitt**
+**Sonderbestimmungen über das Leistungsrecht der Versicherten gemäß § 1 Abs. 1 Z 17 und 18**
+**Anwendung von Bestimmungen des Abschnittes VI des Ersten Teiles und des Zweiten Teiles des Allgemeinen Sozialversicherungsgesetzes**
+§ 84. Unbeschadet der Geltung der Bestimmungen des Zweiten Teiles für die gemäß § 1 Abs. 1 Z 17 und 18 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
+Verwirkung des Leistungsanspruches gemäß § 88,
+Ruhen des Leistungsanspruches bei Haft gemäß § 89 Abs. 1 Z 2,
+Zusammentreffen eines Pensionsanspruches aus eigener Pensionsversicherung mit einem Anspruch auf Krankengeld gemäß § 90,
+Berücksichtigung von Erwerbseinkommen bei Leistungen gemäß § 91,
+Entziehung von Leistungsansprüchen gemäß § 99,
+Erlöschen von Leistungsansprüchen gemäß § 100 Abs. 1 lit. a,
+Auszahlung der Leistungen gemäß § 104 Abs. 1,
+Aufgaben der Krankenversicherung für den Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit gemäß § 116 Abs. 1 Z 2,
+Leistungen der Krankenversicherung gemäß § 117 Z 1, 3 und Z 4 lit. d,
+Eintritt des Versicherungsfalles gemäß § 120 Abs. 1 Z 2 und 3,
+Ermächtigung für satzungsmäßige Mehrleistungen gemäß § 121 Abs. 3,
+Anrechnung von Zeiten auf die Wartezeit gemäß § 121 Abs. 4,
+Anspruchsberechtigung während der Dauer der Versicherung und nach dem Ausscheiden aus der Versicherung gemäß § 122,
+Satzungsermächtigung über das Verfahren zur Feststellung des Versicherungsfalles bei Arbeitsunfähigkeit infolge Krankheit gemäß § 131 Abs. 2 erster Satz,
+Jugendlichenuntersuchungen gemäß § 132a,
+Dauer der Krankenbehandlung gemäß § 134,
+Krankengeld gemäß den §§ 138 bis 143 und
+Wochengeld gemäß den §§ 162 sowie 165 bis 168.
+
+## § 85
+<!-- {"label":"§ 85","id":"NOR12117808","since":"1999-01-01","amended_by":"BGBl. I Nr. 174/1999"} -->
+
+**Grundlage für die Bemessung des Krankengeldes**
+§ 85. Abweichend von den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes ist Bemessungsgrundlage für das Krankengeld gemäß den §§ 138 ff ASVG ein Dreißigstel der um ein Sechstel erhöhten Beitragsgrundlage im letzten Monat mit vollem Entgeltanspruch. Kommt ein solcher Monat nicht in Betracht, so ist der Monat des Eintrittes des Versicherungsfalles maßgebend.
+
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12095567","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
 
@@ -1135,10 +1185,11 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 <!-- {"label":"§ 93","id":"NOR12117810","since":"1999-01-01","amended_by":"BGBl. I Nr. 174/1999"} -->
 
 **Bemessungsgrundlage**
-§ 93. (1) Bemessungsgrundlage ist unbeschadet der Bestimmungen der Abs. 2 und 3 das Gehalt (der sonstige monatliche Bezug) bzw. die Entschädigung des Versicherten im Zeitpunkt des Eintrittes des Versicherungsfalles einschließlich der ruhegenußfähigen (pensionsfähigen) Zulagen, der Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, und allfällige Teuerungszulagen, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Nebengebührenzulagengesetzes. Kürzungen des Gehaltes (des sonstigen monatlichen Bezuges) im Einzelfall auf Grund dienstrechtlicher Vorschriften bleiben außer Betracht.
+§ 93. (1) Bemessungsgrundlage ist unbeschadet der Bestimmungen der Abs. 2, 3 und 3a das Gehalt (der sonstige monatliche Bezug) bzw. die Entschädigung des Versicherten im Zeitpunkt des Eintrittes des Versicherungsfalles einschließlich der ruhegenußfähigen (pensionsfähigen) Zulagen, der Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, und allfällige Teuerungszulagen, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Nebengebührenzulagengesetzes. Kürzungen des Gehaltes (des sonstigen monatlichen Bezuges) im Einzelfall auf Grund dienstrechtlicher Vorschriften bleiben außer Betracht.
 (2) Bemessungsgrundlage für die im § 1 Abs. 1 Z. 3 genannten Versicherten ist ihr Dienstbezug im Zeitpunkt des Eintrittes des Versicherungsfalles, soweit dieser nach den Bestimmungen des Bundestheaterpensionsgesetzes, BGBl. Nr. 159/1958, als Ruhegenußermittlungsgrundlage gilt.
 (3) Bemessungsgrundlage für die in § 1 Abs. 1 Z. 10 lit. b, 13 und 15 genannten Versicherten ist der Betrag von 2600 S.
-(4) Die Bemessungsgrundlage nach Abs. 1 bis 3 ändert sich jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert. Die Renten sind unter Berücksichtigung der neuen Bemessungsgrundlage von Amts wegen festzustellen.
+(3a) Bemessungsgrundlage für die im § 1 Abs. 1 Z 17 genannten Versicherten ist ihr Entgelt im Sinne des § 49 ASVG im Monat des Eintrittes des Versicherungsfalles.
+(4) Die Bemessungsgrundlage nach Abs. 1 bis 3a ändert sich jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert. Die Renten sind unter Berücksichtigung der neuen Bemessungsgrundlage von Amts wegen festzustellen.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12095574","since":"1992-01-01","amended_by":"BGBl. Nr. 679/1991"} -->
