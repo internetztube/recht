@@ -13,7 +13,7 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010403","since":"2002-05-03","amended_by":"LGBl. Nr. 55/2002"} -->
+<!-- {"label":"§ 1","id":"LBG40010404","since":"2002-07-02","amended_by":"LGBl. Nr. 72/2002"} -->
 
 A. Im Bezirk Neusiedl am See
 Bahnhöfe
@@ -83,8 +83,7 @@ Von der Tatzmannsdorfer Bundesstraße, Günser Ast, bis zum Güterschuppen des B
 - 13. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
 E. Im Bezirk Oberwart.
 Bahnhöfe
-- 1. Rechnitz
-Von der Rechnitzer Landesstraße bei km. 16,3 bis zum Bahnhofvorplatz, 60 Meter, um 75 m vom Bahnhofsvorplatz bis zum Güterschuppen am Bahnhofsgelände Rechnitz verlängert. Die Länge der Eisenbahnzufahrtsstraße Rechnitz beträgt 135 m.
+- 1. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 72/2002)
 - 2. Schachendorf
 Von der Steinamangerer Bundesstraße bei km. 16,1 bis zum Bahnhofvorplatz, 23 Meter
 - 3. (aufgelassen gem. der Verordnung LGBl. Nr. 67/1988 und außer Kraft mit LGBl. Nr. 67/1988)
