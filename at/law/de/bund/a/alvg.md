@@ -1122,7 +1122,7 @@ Strafbestimmungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR12115107","since":"1998-11-11","amended_by":"BGBl. I Nr. 167/1998"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR12117764","since":"1999-08-18","amended_by":"BGBl. I Nr. 153/1999"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1170,18 +1170,21 @@ Strafbestimmungen
 (45) § 18 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 tritt mit 1. August 1998 in Kraft.
 (46) § 1 Abs. 1, § 12, § 15, § 16 Abs. 1, § 18 Abs. 7, 8 und 9, § 19 Abs. 1, § 21 Abs. 1 und 10, § 23, § 25 Abs. 1, § 26 Abs. 4, § 33 Abs. 4, § 36a, § 36b und § 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 treten mit 1. Oktober 1998 in Kraft.
 (47) § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 167/1998 tritt mit 1. April 1998 in Kraft und gilt bei erstmaliger Zuerkennung von Notstandshilfe nach Erschöpfung des Anspruches auf Arbeitslosengeld, Karenz(urlaubs)geld oder Notstandshilfe gemäß § 34 Abs. 4 in der Fassung vor dem 1. April 1998. § 33 Abs. 2 lit. a in der Fassung vor dem 1. April 1998 ist in diesen Fällen nicht anzuwenden. Wurde die Gewährung von Notstandshilfe auf Grund des Abs. 40 versagt, hat auf Antrag eine neuerliche Beurteilung zu erfolgen.
+(Anm.: Abs. 48 wurde nicht vergeben)
+(49) § 39 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/1999 tritt mit 1. Jänner 1999 in Kraft.
+(50) Die §§ 18 Abs. 8 Z 2, 33 Abs. 5 und 39 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/1999 treten mit 1. Jänner 2000 in Kraft und gelten für Ansprüche auf Grund von Geburten nach dem 31. Dezember 1999.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR12115455","since":"1998-01-10","amended_by":"BGBl. I Nr. 6/1998"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR12117765","since":"1999-08-18","amended_by":"BGBl. I Nr. 153/1999"} -->
 
-Außerkrafttreten
+**Außerkrafttreten**
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
 (2) § 1 Abs. 2 lit. c tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 (3) § 65 Abs. 4 bis 11 treten mit Ablauf des 31. Dezember 1993 außer Kraft.
 (4) Artikel IV tritt mit Ablauf des 31. Dezember 1994 außer Kraft.
 (5) § 32a ist auf Neuansprüche, die ab 1. Jänner 1996 geltend gemacht werden, nicht mehr anzuwenden und tritt mit Ablauf des 31. Dezember 1997 außer Kraft.
 (6) Abschnitt 2 (§§ 26 bis 32) und § 59 treten mit Ablauf des 30. Juni 1997 außer Kraft; sie sind jedoch für Ansprüche auf Grund von Geburten vor dem 1. Juli 1997 in der am 30. Juni 1997 geltenden Fassung mit Ausnahme des § 32 weiterhin anzuwenden. Soweit § 79 Abs. 39 Abweichendes bestimmt, gilt dieses.
-(7) § 12 Abs. 3 lit. g und § 21a in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1998 treten mit Ablauf des 31. Dezember 1999 außer Kraft. Damit treten die früheren Bestimmungen wieder in Kraft.
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 153/1999)
 
 ## Art. 7 § 81
 <!-- {"label":"Art. 7 § 81","id":"NOR12117220","since":"1999-06-25","amended_by":"BGBl. I Nr. 87/1999"} -->
