@@ -31,13 +31,13 @@ language_status: "official"
 - 2. Personenkraftwagen und andere hauptsächlich zur Personenbeförderung gebaute Kraftfahrzeuge (ausgenommen solche der Position 8702), einschließlich Kombinationskraftwagen und Rennwagen (Position 8703 der Kombinierten Nomenklatur).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12054298","since":"1995-01-01","amended_by":"BGBl. Nr. 21/1995"} -->
+<!-- {"label":"§ 3","id":"NOR40013798","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Steuerbefreiungen**
 § 3. Von der Normverbrauchsabgabe sind befreit:
 - 1. Ausfuhrlieferungen. § 6 Abs. 1 Z 1 und § 7 UStG 1994 sind mit der Maßgabe anzuwenden, daß als Ausfuhrlieferungen auch Lieferungen in das übrige Gemeinschaftsgebiet (§ 1 Abs. 1 UStG 1994) gelten.
-- 2. Vorgänge in Bezug auf Personenkraftwagen und andere hauptsächlich zur Personenbeförderung gebaute Kraftfahrzeuge (ausgenommen solche der Position 8702), einschließlich Kombinationskraftwagen und Rennwagen, wenn sie nur elektrisch oder elektrohydraulisch angetrieben werden (aus Unterpositionen 8703 10 90 und 8703 90 der Kombinierten Nomenklatur).
-- 3. Vorgänge in bezug auf Fahrschulkraftfahrzeuge, Miet- und Platzkraftwagen, Kraftfahrzeuge, die zur kurzfristigen Vermietung bestimmt sind, und Kraftfahrzeuge, die ohne Absicht auf die Erzielung eines Gewinnes für Zwecke der Krankenbeförderung und des Rettungswesens verwendet werden, im Wege einer Vergütung (§ 12 Abs. 1 Z 3). Voraussetzung ist, daß der begünstigte Verwendungszweck auf Grund des Zulassungsverfahrens nachgewiesen wird.
+- 2. Vorgänge in Bezug auf mehrspurige Kleinkrafträder der Klasse L 2 und in Bezug auf Personenkraftwagen und andere hauptsächlich zur Personenbeförderung gebaute Kraftfahrzeuge (ausgenommen solche der Position 8702) einschließlich Kombinationskraftwagen und Rennwagen, wenn sie nur elektrisch oder elektrohydraulisch angetrieben werden (aus Unterposition 8703 10 90 und 8703 90 der Kombinierten Nomenklatur).
+- 3. Vorgänge in Bezug auf Fahrschulkraftfahrzeuge, Miet-, Taxi- und Gästewagen, Kraftfahrzeuge, die zur kurzfristigen Vermietung, für Zwecke der Krankenbeförderung und des Rettungswesens verwendet werden, Leichenwagen und Einsatzfahrzeuge der Feuerwehren. Die Befreiung erfolgt im Wege der Vergütung (§ 12 Abs. 1 Z 3). Voraussetzung ist, dass der begünstigte Verwendungszweck auf Grund des Zulassungsverfahrens nachgewiesen wird.
   - 4. a) Vorgänge in den Fällen des § 1 Z 1 und 2 nach Maßgabe der folgenden Voraussetzungen im Wege der Vergütung: Personen und Einrichtungen, die nach dem Bundesgesetz, BGBl. Nr. 257/1976, über die Umsatzsteuervergütung an ausländische Vertretungsbehörden und ihre im diplomatischen oder berufskonsularischen Rang stehenden Mitglieder, oder nach anderen vergleichbaren gesetzlichen Vorschriften zur Entlastung von der Umsatzsteuer berechtigt sind, haben auch Anspruch auf eine Entlastung von der Normverbrauchsabgabe. Hinsichtlich des Verfahrens und der Bedingungen für die Entlastung gelten die Bestimmungen des Bundesgesetzes, BGBl. Nr. 257/1976.
   - b) Vorgänge in den Fällen des § 1 Z 3 nach Maßgabe der folgenden Voraussetzungen: Die Entlastung steht im Bereich völkerrechtlicher Privilegien Personen und Einrichtungen zu, soweit und solange eine Steuerbefreiung von der Einfuhrumsatzsteuer besteht.
 
@@ -50,11 +50,11 @@ language_status: "official"
 - 2. im Falle der erstmaligen Zulassung (§ 1 Z 3) derjenige, für den das Kraftfahrzeug zugelassen wird. Wird das Kraftfahrzeug für mehrere Personen zugelassen, so sind diese Gesamtschuldner (§ 6 Abs. 1 BAO).
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12051113","since":"1991-12-31"} -->
+<!-- {"label":"§ 5","id":"NOR40013799","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Bemessungsgrundlage**
 § 5. (1) Die Abgabe ist in den Fällen der Lieferung (§ 1 Z 1 und 4) nach dem Entgelt im Sinne des § 4 UStG 1972 zu bemessen.
-(2) Die Abgabe ist in allen anderen Fällen (§ 1 Z 2, Z 3 und Z 4) nach dem ohne Umsatzsteuerkomponente ermittelten gemeinen Wert des Kraftfahrzeuges zu bemessen.
+(2) Die Abgabe ist in allen anderen Fällen (§ 1 Z 2, Z 3 und Z 4) nach dem ohne Umsatzsteuerkomponente ermittelten gemeinen Wert des Kraftfahrzeuges zu bemessen. Wird das Fahrzeug im übrigen Gemeinschaftsgebiet bei einem befugten Fahrzeughändler erworben, dann gilt der Anschaffungspreis als gemeiner Wert.
 (3) Die Normverbrauchsabgabe gehört nicht zur Bemessungsgrundlage.
 
 ## § 6
