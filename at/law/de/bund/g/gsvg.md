@@ -502,7 +502,7 @@ der Beitragsgrundlage zu leisten. Zahlungen, die von einer Einrichtung zur wirts
 (2) Der Bund hat an den Versicherungsträger einen Pauschalbetrag (Zusatzbeitrag) für jeden Angehörigen gemäß § 83 des im Präsenz- oder Ausbildungsdienst stehenden Versicherten in der jeweils gemäß § 56a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes geltenden Höhe sowie für jeden Familienangehörigen des im Präsenz- oder Ausbildungsdienst stehenden Versicherten, für den eine Familienversicherung abgeschlossen wurde (§ 10), den Familienbeitrag in der bisherigen Höhe zu leisten.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40015870","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 29","id":"NOR40043293","since":"2003-04-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
 § 29. (1) Von jeder an eine der im § 3 Abs. 1 Z 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 3 Abs. 1 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 3,75 vH einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 4 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
@@ -1225,7 +1225,7 @@ festzusetzen, wobei der Kostenanteil 30% der dem Versicherungsträger erwachsend
 (4) Für Angehörige (§ 83), die sonst einen gesetzlichen Anspruch auf Krankenbehandlung haben, besteht kein Anspruch auf die Leistungen der Krankenbehandlung nach diesem Bundesgesetz.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40022479","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
+<!-- {"label":"§ 91","id":"NOR40037528","since":"2003-04-01","amended_by":"BGBl. I Nr. 169/2002"} -->
 
 **Ärztliche Hilfe**
 § 91. (1) Ärztliche Hilfe wird durch niedergelassene Ärzte, durch Ärzte in Gruppenpraxen oder in Einrichtungen des Versicherungsträgers bzw. in Vertragseinrichtungen für die Dauer der Krankheit ohne zeitliche Begrenzung als Pflichtleistung gewährt. Sie wird durch approbierte Ärzte (§ 44 Abs. 1 des Ärztegesetzes 1998) nur dann gewährt, wenn der Arzt gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben hat, den ärztlichen Beruf als Arzt für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben. Im Rahmen der Krankenbehandlung (§ 90 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -1235,7 +1235,8 @@ festzusetzen, wobei der Kostenanteil 30% der dem Versicherungsträger erwachsend
   - c) ergotherapeutische
 Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste, BGBl. Nr. 460/1992, zur freiberuflichen Ausübung des physiotherapeutischen Dienstes, des logopädisch-phoniatrisch-audiologischen Dienstes bzw. des ergotherapeutischen Dienstes berechtigt sind;
 - 2. eine auf Grund ärztlicher Verschreibung oder psychotherapeutischer Zuweisung erforderliche diagnostische Leistung eines klinischen Psychologen (einer klinischen Psychologin) gemäß § 12 Abs. 1 Z 2 des Psychologengesetzes, BGBl. Nr. 360/1990, der (die) zur selbständigen Ausübung des psychologischen Berufes gemäß § 10 Abs. 1 des Psychologengesetzes berechtigt ist;
-- 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 2 Abs. 2 Z 1 des Ärztegesetzes 1998) stattgefunden hat.
+- 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 2 Abs. 2 Z 1 des Ärztegesetzes 1998) stattgefunden hat;
+- 4. eine auf Grund ärztlicher Verschreibung erforderliche Leistung eines Heilmasseurs, der nach § 46 des Medizinischer Masseur- und Heilmasseurgesetzes, BGBl. I Nr. 169/2002, zur freiberuflichen Berufsausübung berechtigt ist.
 (2) Besondere Untersuchungen, ambulant durchzuführende Operationen und Behandlungen sowie physikalische Heilbehandlung werden auch durch Krankenanstalten, die durch Landesfonds finanziert werden (landesfondsfinanzierte Krankenanstalten) und Kuranstalten gewährt.
 (3) Bei Inanspruchnahme ärztlicher Hilfe als Sachleistung hat der Erkrankte die Anspruchsberechtigung nachzuweisen.
 
@@ -2814,11 +2815,11 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 § 192. Für die Verjährung der Ersatzansprüche nach diesem Bundesgesetz gelten die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
 ## § 193
-<!-- {"label":"§ 193","id":"NOR40022489","since":"2001-08-01","amended_by":"BGBl. I Nr. 100/2001"} -->
+<!-- {"label":"§ 193","id":"NOR40037530","since":"2003-04-01","amended_by":"BGBl. I Nr. 169/2002"} -->
 
 **ABSCHNITT IV**
 **Beziehungen zu den Vertragspartnern**
-§ 193. Hinsichtlich der Beziehungen des Versicherungsträgers zu den Ärzten, Dentisten, Hebammen, Apothekern, freiberuflich tätigen klinischen Psychologen bzw. freiberuflich tätigen Psychotherapeuten, Gruppenpraxen, Krankenanstalten und anderen Vertragspartnern gelten die Bestimmungen des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
+§ 193. Hinsichtlich der Beziehungen des Versicherungsträgers zu den Ärzten, Dentisten, Hebammen, Apothekern, freiberuflich tätigen klinischen Psychologen bzw. freiberuflich tätigen Psychotherapeuten, freiberuflich tätigen Heilmasseuren, Gruppenpraxen, Krankenanstalten und anderen Vertragspartnern gelten die Bestimmungen des Sechsten Teiles des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe, daß
 - 1. der gemäß § 340 des Allgemeinen Sozialversicherungsgesetzes eingerichtete Bundesärzteausschuß auch grundsätzliche Fragen, welche die Beziehungen zwischen dem Versicherungsträger und den freiberuflich tätigen Ärzten und Gruppenpraxen betreffen, insbesondere die jeweils abzuschließenden Gesamtverträge, zu beraten hat;
 - 2. die Beziehungen des Versicherungsträgers zu den freiberuflich tätigen Ärzten und Gruppenpraxen durch einen Gesamtvertrag geregelt werden, der für den Versicherungsträger durch den Hauptverband der österreichischen Sozialversicherungsträger mit der Österreichischen Ärztekammer abzuschließen ist und der Zustimmung des Versicherungsträgers bedarf;
 - 3. die gemäß § 342 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes zu treffenden Vereinbarungen über die Vergütung der ärztlichen Tätigkeit nach Einzelleistungen nach einem bundeseinheitlichen Tarif zu erfolgen haben;
