@@ -13,7 +13,7 @@ language_status: "official"
 # Auslandszulagen- und -hilfeleistungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40017120","since":"2001-04-01","amended_by":"BGBl. I Nr. 30/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40017121","since":"2002-01-01","amended_by":"BGBl. I Nr. 30/2001"} -->
 
 **1. Abschnitt**
 **Auslandszulage**
@@ -25,7 +25,7 @@ language_status: "official"
 - 4. ihrer Entsendung zu Übungen und Ausbildungsmaßnahmen gemäß § 1 Z 2 KSE-BVG.
 (2) Auf Bedienstete, denen eine Auslandszulage auf Grund des Abs. 1 Z 1 bis 3 gebührt, sind während der Dauer dieses Anspruches
 - 1. die §§ 16 bis 18, 19a bis 20b, 20d, 21, 82 bis 83, 144 und 145 des Gehaltsgesetzes 1956, BGBl. Nr. 54 (bei Vertragsbediensteten in Verbindung mit den §§ 22 Abs. 1 und 22a des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86),
-- 2. die Regelung betreffend den Freizeitausgleich gemäß § 49 Abs. 2 bis 8 BDG 1979, BGBl. Nr. 333 (bei Vertragsbediensteten in Verbindung mit § 20 des Vertragsbedienstetengesetzes 1948),
+- 2. die Regelung betreffend den Freizeitausgleich gemäß § 49 BDG 1979, BGBl. Nr. 333 (bei Vertragsbediensteten in Verbindung mit § 20 des Vertragsbedienstetengesetzes 1948),
 - 3. die Reisegebührenvorschrift 1955, BGBl. Nr. 133,
 nicht anzuwenden.
 (3) Auf Bedienstete, denen eine Auslandszulage auf Grund des Abs. 1 Z 4 gebührt, sind § 21 des Gehaltsgesetzes 1956 sowie die Reisegebührenvorschrift 1955 nicht anzuwenden.
@@ -162,7 +162,7 @@ Logistik (S 4) ........................... 3 Werteinheiten,
 § 11. Die Höhe des Unterkunfts- und Verpflegszuschlages ist nach Maßgabe des § 4 Z 7 durch den jeweils zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für öffentliche Leistung und Sport festzusetzen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12017520","since":"1999-04-01"} -->
+<!-- {"label":"§ 12","id":"NOR12017531","since":"2002-01-01"} -->
 
 **Auszahlung der Auslandszulage**
 § 12. (1) Die Auslandszulage ist monatlich im nachhinein auszuzahlen.
@@ -170,8 +170,8 @@ Logistik (S 4) ........................... 3 Werteinheiten,
 (3) Die Pfändbarkeit richtet sich nach der Exekutionsordnung, RGBl. Nr. 79/1896. Ausgenommen von der Pfändbarkeit sind folgende unpfändbaren Teile:
 - 1. der Unterkunfts- und Verpflegszuschlag gemäß § 11,
 - 2. 50% der nach Abzug von Z 1 verbleibenden Auslandszulage.
-(4) (Anm.: tritt mit 1. 1. 2002 in Kraft)
-(5) Lautet der Betrag der auszuzahlenden Geldleistung nicht auf volle Schilling, so ist der Restbetrag auf einen Schilling aufzurunden.
+(4) Ist der Betrag der auszuzahlenden Geldleistung nicht durch 10 Cent teilbar, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr als volle 10 Cent auszuzahlen („kaufmännische Rundung“).
+(5) (Anm.: tritt mit Ablauf des 31. 12. 2001 außer Kraft)
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12017521","since":"1999-04-01"} -->
