@@ -720,28 +720,28 @@ Die Zuständigkeit der bundesgesetzlich eingerichteten Volksanwaltschaft erstrec
 (2) Die Finanzkontrolle hat sich nicht nur auf den Rechnungsabschluß und dessen ziffernmäßige Richtigkeit und darauf zu beschränken, ob die Gebarung und die Rechnungsergebnisse in Übereinstimmung mit den bestehenden Vorschriften stehen, sondern hat auch die Zweckmäßigkeit, Sparsamkeit und Wirtschaftlichkeit der gesamten Gebarung zu überprüfen.
 
 ## Art. 75
-<!-- {"label":"Art. 75","id":"LBG40010631","since":"1982-10-04"} -->
+<!-- {"label":"Art. 75","id":"LBG40010637","since":"1992-03-03","amended_by":"LGBl. Nr. 19/1992"} -->
 
 Artikel 75
 Landeskontrollausschuß
-(1) Der Kontrollausschuß besteht aus dem Obmann, dem Obmann-Stellvertreter und fünf weiteren Mitgliedern, die vom Landtag aus seiner Mitte nach den Grundsätzen der Verhältniswahl wie folgt gewählt werden:
-- 1. Ist der Landeshauptmann auf Vorschlag der stärksten im Landtag vertretenen Partei gewählt bzw. gehört er dieser an, so wird der Obmann des Kontrollausschusses auf Vorschlag der zweitstärksten Partei, der Obmann-Stellvertreter auf Vorschlag der stärksten Partei gewählt. Gehört der Landeshauptmann nicht der stärksten im Landtag vertretenen Partei an, so ist der Obmann auf Vorschlag dieser Partei und der Obmann-Stellvertreter auf Vorschlag der zweitstärksten Partei zu wählen.
-- 2. Für die Wahl des Obmannes und des Obmann-Stellvertreters und der fünf weiteren Mitglieder gelten im übrigen die Bestimmungen des Artikels 53 sinngemäß.
+(1) Der Kontrollausschuß besteht aus dem Obmann, dem Obmann-Stellvertreter und sieben weiteren Mitgliedern. Diese werden vom Landtag aus seiner Mitte nach den Grundsätzen der Verhältniswahl unter Bedachtnahme darauf, daß dem Kontrollausschuß mindestens ein Mitglied jeder im Landtag vertretenen Partei angehören muß, wie folgt gewählt:
+- 1. Ist der Landeshauptmann auf Vorschlag der stärksten im Landtag vertretenen Partei gewählt bzw. gehört er dieser an, so wird der Obmann des Kontrollausschusses auf Vorschlag der zweitstärksten Partei, der Obmann-Stellvertreter auf Vorschlag der stärksten Partei gewählt. Gehört der Landeshauptmann nicht der stärksten im Landtag vertretenen Partei an bzw. ist er nicht auf Vorschlag dieser Partei gewählt, so ist der Obmann auf Vorschlag dieser Partei und der Obmann-Stellvertreter auf Vorschlag der zweitstärksten Partei zu wählen.
+- 2. Für die Wahl des Obmannes und des Obmann-Stellvertreters und der sieben weiteren Mitglieder gelten im übrigen die Bestimmungen des Artikels 53 sinngemäß.
 - 3. Für den Obmann, den Obmann-Stellvertreter sowie jedes weitere Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen. Der Kontrollausschuß wählt aus seiner Mitte einen Ersten und Zweiten Schriftführer.
 (2) Die Stellung eines Mitgliedes der Landesregierung ist mit der Stellung eines Mitgliedes oder eines Ersatzmitgliedes des Kontrollausschusses unvereinbar.
 (3) Der Kontrollausschuß ist nur dem Landtag verantwortlich. Seine Mitglieder sind zur Verschwiegenheit verpflichtet, insoferne sie davon nicht vom Ausschuß selbst entbunden sind.
 (4) Die Mitglieder des Kontrollausschusses behalten ihre Funktion, bis ein neugewählter Landtag den Kontrollausschuß gewählt hat. Der Kontrollausschuß ist in der ersten Sitzung des Landtages zu wählen.
 
 ## Art. 76
-<!-- {"label":"Art. 76","id":"LBG40010633","since":"1982-10-04"} -->
+<!-- {"label":"Art. 76","id":"LBG40010635","since":"1992-03-03","amended_by":"LGBl. Nr. 19/1992"} -->
 
 Artikel 76
 Landeskontrollamt
-(1) Zur Ausübung seiner Kontolltätigkeit bedient sich der Kontrollausschuß des Kontrollamtes unter der Leitung eines rechtskundigen Verwaltungsbeamten (Vorstand), der vom Kontrollausschuß mit einer Mehrheit von mindestens zwei Dritteln bestellt und abberufen wird. In gleicher Weise ist ein rechtskundiger Verwaltungsbeamter als Stellvertreter zu bestellen. Der Vorstand und der Vorstand-Stellvertreter sind nur dem Kontrollausschuß verantwortlich. Das erforderliche Personal für das Kontrollamt hat die Landesregierung über gemeinsamen Vorschlag des Obmannes und des Obmann-Stellvertreters des Kontrollausschusses beizustellen. Die Dienstaufsicht und das Weisungsrecht gegenüber den beim Kontrollamt verwendeten Bediensteten üben der Obmann und der Obmann-Stellvertreter des Kontrollausschusses gemeinsam aus.
-(2) Das Kontrollamt hat Überprüfungen im Sinne des Artikels 74 durchzuführen, wenn dies der Landtag oder der Kontrollausschuß beschließt oder drei seiner Mitglieder verlangen. Das Verlangen auf Überprüfung ist vom Obmann des Kontrollausschusses dem Kontrollamt zu übermitteln.
+(1) Zur Ausübung seiner Kontolltätigkeit bedient sich der Kontrollausschuß des Kontrollamtes unter der Leitung eines rechtskundigen Verwaltungsbeamten (Kontrollamtsdirektor), der vom Kontrollausschuß mit einer Mehrheit von mindestens zwei Dritteln bestellt und abberufen wird. In gleicher Weise ist ein rechtskundiger Verwaltungsbeamter als Stellvertreter zu bestellen. Der Kontrollamtsdirektor und der Kontrollamtsdirektor-Stellvertreter sind nur dem Kontrollausschuß verantwortlich. Das erforderliche Personal für das Kontrollamt hat die Landesregierung über gemeinsamen Vorschlag des Obmannes und des Obmann-Stellvertreters des Kontrollausschusses beizustellen. Die Dienstaufsicht und das Weisungsrecht gegenüber den beim Kontrollamt verwendeten Bediensteten übt der Obmann des Kontrollausschusses aus.
+(2) Das Kontrollamt hat Überprüfungen im Sinne des Artikels 74 durchzuführen, wenn dies der Landtag oder der Kontrollausschuß beschließt oder drei seiner Mitglieder verlangen. Die Prüfungsaufträge sind vom Obmann des Kontrollausschusses längstens innerhalb von vier Wochen dem Kontrollamt zu übermittlen. Sie sind entsprechend ihrem Einlangen, längstens jedoch innerhalb von drei Monaten in Behandlung zu nehmen.
 (3) Das Kontrollamt hat auf begründetes Ersuchen der Landesregierung in deren Wirkunsbereich fallende besondere akte der Gebarungsüberprüfung durchzuführen und das Ergebnis der Landesregierung und dem Kontrollausschuß mitzuteilen.
 (4) die der Überprüfung des Kontrollausschusses unterliegenden Einrichtungen (Artikel 74 Absatz 1) haben dem Kontrollamt alle verlangten Auskünfte zu erteilen und jedem Verlangen zu entsprechen, das das Kontrollamt zum Zwecke der Durchführung der Überprüfung im einzelnen Fall stehllt. Insbesondere sind über Verlangen die einschlägigen Bücher, Akten und Belege zur Einsichtnahme vorzulegen.
-(5) Das Kontrollamt hat dem Kontrollausschuß regelmäßig über seine Tätigkeit zu berichten. Über besondere Wahrnehmungen hat das Kontrollamt dem Kontrollausschuß unverzüglich Bericht zu erstatten. Die Geschäftsordnung des Kontrollamtes wird vom Kontrollausschuß beschlossen.
+(5) Das Kontrollamt hat dem Kontrollausschuß regelmäßig über seine Tätigkeit zu berichten. Über besondere Wahrnehmungen hat das Kontrollamt dem Kontrollausschuß unverzüglich Bericht zu erstatten. Die Geschäftsordnung des Kontrollamtes wird vom Kontrollausschuß mit einer Mehrheit von mindestens zwei Dritteln beschlossen.
 
 ## Art. 77
 <!-- {"label":"Art. 77","id":"LBG40010632","since":"1982-10-04"} -->
@@ -752,11 +752,11 @@ Berichtspflichten
 (2) Wird ein Beschluß über einen derartigen Bericht an den Landtag im Kontrollausschuß stimmenmehrheitlich gefaßt, haben mindestens zwei Mitglieder das Recht, einen Minderheitsbericht dem Landtag zur weiteren Behandlung vorzulegen. Dieser Minderheitsbericht ist spätestens eine Stunde vor Beginn der Sitzung des Landtages, in der der Ausschußbericht behandelt werden soll, der Landtagsdirektion zuzustellen.
 
 ## Art. 78
-<!-- {"label":"Art. 78","id":"LBG12002409","since":"1982-10-29"} -->
+<!-- {"label":"Art. 78","id":"LBG12004216","since":"1992-03-03","amended_by":"LGBl. Nr. 19/1992"} -->
 
 Artikel 78
 Einberufung und Beschlußfähigkeit
-(1) Der Kontrollausschuß ist nach Bedarf, mindestens aber einmal vierteljährlich, vom Obmann einzuberufen. Er ist verpflichtet, den Ausschuß zu einer Sitzung einzuberufen, wenn dies von mindestens zwei Mitgliedern des Kontrollausschusses verlangt oder vom Vorstand des Kontrollamtes beantragt wird.
+(1) Der Kontrollausschuß ist nach Bedarf, mindestens aber einmal vierteljährlich, vom Obmann einzuberufen. Er ist verpflichtet, den Ausschuß zu einer Sitzung einzuberufen, wenn dies von mindestens zwei Mitgliedern des Kontrollausschusses verlangt oder vom Kontrollamtsdirektor des Kontrollamtes beantragt wird.
 (2) Der Kontrollausschuß beschließt mit einfacher Stimmenmehrheit. Er ist beschlußfähig, wenn mindestens drei Mitglieder (Ersatzmitglieder) anwesend sind. Den Vorsitz führt der Obmann; im Fall seiner Verhinderung wird er vom Obmann-Stellvertreter vertreten.
 (3) Die Tagesordnung wird vom Obmann festgelegt.
 
@@ -802,11 +802,11 @@ Gegenstand der Staatsverträge und Vereinbarungen
 (4) Für Staatsverträge und Vereinbarungen im Sinne der Absätze 1 bis 3 gelten die Bestimmungen der Artikel 31 und 34 sinngemäß.
 
 ## Art. 84
-<!-- {"label":"Art. 84","id":"LBG12002415","since":"1982-10-04"} -->
+<!-- {"label":"Art. 84","id":"LBG12004217","since":"1992-03-03","amended_by":"LGBl. Nr. 19/1992"} -->
 
 Artikel 84
 Anwendung völkerrechtlichen Vertragsrechtes
-Auf Vereinbarungen im Sinne des Artikels 82 Absatz 1 sind die Grundsätze des völkerrechtlichen Vertragsrechtes anzuwenden; dies gilt auch für Vereinbarungen im Sinne des Artikels 82 Absatz 2, soweit nicht durch übereinstimmende Verfassungsgesetze der beteiligten Länder anderes bestimmt wird.
+Auf Vereinbarungen im Sinne des Artikel 82 Absatz 2 sind die Grundsätze des völkerrechtlichen Vertragsrechtes anzuwenden; dies gilt auch für Vereinbarungen im Sinne des Artikels 82 Absatz 3, soweit nicht durch übereinstimmende Verfassungsgesetze der beteiligten Länder anderes bestimmt wird.
 
 ## Art. 85
 <!-- {"label":"Art. 85","id":"LBG40002504","since":"1982-10-04"} -->
