@@ -141,7 +141,7 @@ in der Zeit zwischen dem Umwandlungsstichtag und dem Tag des Umwandlungsbeschlus
 
 **Verlustabzug**
 § 10. § 8 Abs. 4 Z 2 des Körperschaftsteuergesetzes 1988 ist nach Maßgabe folgender Bestimmungen anzuwenden:
-  - 1. a) Für Verluste der übertragenden Körperschaft ist § 4 Z 1 anzuwenden.
+  - 1. a) Für Verluste der übertragenden Körperschaft ist § 4 Z 1 lit. a, c und d anzuwenden.
   - b) Übergehende Verluste sind den Rechtsnachfolgern als Verluste gemäß § 18 Abs. 6 des Einkommensteuergesetzes 1988 oder § 8 Abs. 4 Z 2 des Körperschaftsteuergesetzes 1988 in jenem Ausmaß zuzurechnen, das sich aus der Höhe der Beteiligung an der umgewandelten Körperschaft im Zeitpunkt der Eintragung des Umwandlungsbeschlusses in das Firmenbuch ergibt. Dabei sind die Anteile abfindungsberechtigter Anteilsinhaber den Rechtsnachfolgern quotenmäßig zuzurechnen.
   - c) Das Ausmaß der nach lit. b maßgebenden Beteiligungen verringert sich um jene Anteile, die im Wege der Einzelrechtsnachfolge, ausgenommen
     - – die Kapitalerhöhung innerhalb des gesetzlichen Bezugsrechtes,
@@ -277,7 +277,7 @@ erfolgt. Erfolgt die Anmeldung oder Meldung nach Ablauf der genannten Frist, gil
 
 **Verlustabzug**
 § 21. § 18 Abs. 6 und 7 des Einkommensteuergesetzes 1988 und § 8 Abs. 4 Z 2 des Körperschaftsteuergesetzes 1988 sind nach Maßgabe der folgenden Bestimmungen anzuwenden:
-- 1. Verluste des Einbringenden, die bis zum Einbringungsstichtag entstanden und noch nicht verrechnet sind, gelten im Rahmen einer Buchwerteinbringung (§ 16 Abs. 1) ab dem dem Einbringungsstichtag folgenden Veranlagungszeitraum der übernehmenden Körperschaft insoweit als abzugsfähige Verluste dieser Körperschaft, als sie dem übertragenen Vermögen zugerechnet werden können. Voraussetzung ist weiters, daß das übertragene Vermögen am Einbringungsstichtag tatsächlich vorhanden ist. § 4 Z 1 ist anzuwenden. Im Falle der Einbringung durch eine Gesellschaft, bei der die Gesellschafter als Mitunternehmer anzusehen sind, gelten auch die Mitunternehmer als Einbringende.
+- 1. Verluste des Einbringenden, die bis zum Einbringungsstichtag entstanden und noch nicht verrechnet sind, gelten im Rahmen einer Buchwerteinbringung (§ 16 Abs. 1) ab dem dem Einbringungsstichtag folgenden Veranlagungszeitraum der übernehmenden Körperschaft insoweit als abzugsfähige Verluste dieser Körperschaft, als sie dem übertragenen Vermögen zugerechnet werden können. Voraussetzung ist weiters, daß das übertragene Vermögen am Einbringungsstichtag tatsächlich vorhanden ist. § 4 Z 1 lit. c und d ist anzuwenden. Im Falle der Einbringung durch eine Gesellschaft, bei der die Gesellschafter als Mitunternehmer anzusehen sind, gelten auch die Mitunternehmer als Einbringende.
 - 2. Für eigene Verluste der übernehmenden Körperschaft ist § 4 Z 1 lit. b und c anzuwenden.
 - 3. Die Bestimmung des § 4 Z 2 über den Mantelkauf ist zu beachten.
 
