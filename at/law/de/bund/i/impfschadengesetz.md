@@ -123,10 +123,11 @@ zu leisten.
 (3) Die Beträge gemäß Abs. 1 und 2 gelten nicht als Einkommen im Sinne des § 25 des Heeresversorgungsgesetzes.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12141075","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 9","id":"NOR12143355","since":"1999-01-13","amended_by":"BGBl. I Nr. 16/1999"} -->
 
 § 9. (1) Dieses Bundesgesetz tritt mit 1. August 1973 in Kraft.
 (2) § 8b in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 1998 in Kraft.
+(3) § 8c in der Fassung des Bundesgesetzes BGBl. I Nr. 16/1999 tritt mit 1. Jänner 1999 in Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12131787","since":"1992-01-01","amended_by":"BGBl. Nr. 278/1991"} -->
