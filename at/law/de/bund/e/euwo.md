@@ -748,14 +748,13 @@ zum Europäischen Parlament gleichzeitig mit anderen Wahlen
 (2) Die Tage des Postlaufes werden in die Frist eingerechnet.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12015739","since":"1996-03-15"} -->
+<!-- {"label":"§ 85","id":"NOR40042616","since":"2003-08-13","amended_by":"BGBl. I Nr. 54/2003"} -->
 
 **Wahlkosten**
-§ 85. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind die mit der Durchführung der Wahl verbundenen Kosten von den Gemeinden zu tragen; der Bund hat jedoch den Gemeinden die bei der Durchführung der Wahl entstehenden Kosten für Papier einschließlich jener der Drucksorten zur Gänze, die übrigen Kosten zu einem Drittel, in beiden Fällen nur nach ordnungsgemäßem Nachweis und insoweit zu ersetzen, als sie nicht bereits gemäß § 15 EuWEG abgegolten sind.
-(2) Ersatzfähig nach Abs. 1 sind Kosten, die für die Durchführung der Wahl unbedingt erforderlich waren. Nicht ersatzfähig sind Kosten, die den Gemeinden auch dann erwachsen wären, wenn keine Wahl stattgefunden hätte. Der Kostenersatz wird durch eine allenfalls gleichzeitig stattfindende Landtags- oder Gemeindevertretungswahl nicht berührt.
-(3) Die Gemeinden, mit Ausnahme der Stadt Wien, haben den Anspruch auf Ersatz der Kosten binnen 60 Tagen nach dem Wahltag beim Landeshauptmann geltend zu machen, der hierüber im Einvernehmen mit der zuständigen Finanzlandesbehörde entscheidet.
-(4) Gegen die Entscheidung ist eine Berufung nicht zulässig.
-(5) Ansprüche der Stadt Wien auf Ersatz der Kosten sind binnen der im Abs. 3 bezeichneten Frist unmittelbar beim Bundesminister für Inneres einzubringen, der im Einvernehmen mit dem Bundesminister für Finanzen entscheidet.
+§ 85. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind die mit der Durchführung der Wahl verbundenen Kosten von den Gemeinden zu tragen. Der Bund hat an die Gemeinden jedoch hierfür eine Pauschalentschädigung in der Höhe von 0,60 Euro pro Wahlberechtigten zu leisten.
+(2) Der in Abs. 1 festgesetzte Vergütungssatz vermindert oder erhöht sich, beginnend mit dem 1. Jänner 2004, jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index gegenüber der für Jänner 2003 verlautbarten Indexzahl ergibt, wobei Änderungen der Indexzahlen solange nicht zu berücksichtigen sind, als sie zehn Prozent der für Jänner 2002 verlautbarten Indexzahl oder der in der Folge als Bemessungsgrundlage für eine Änderung des Vergütungssatzes herangezogenen Indexzahl nicht übersteigen. Ändert sich der Vergütungssatz, so ist er im Bundesgesetzblatt kundzumachen.
+(3) Die Pauschalentschädigungen sind innerhalb von zwei Jahren nach dem Wahltag an die Landeshauptmänner anzuweisen. Die Landeshauptmänner haben die Pauschalentschädigungen unverzüglich an die Gemeinden weiterzuleiten.
+(4) Die Pauschalentschädigung für die Stadt Wien ist innerhalb der in Abs. 3 bezeichneten Frist vom Bundesminister für Inneres anzuweisen.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12015740","since":"1996-03-15"} -->
@@ -788,10 +787,10 @@ zum Europäischen Parlament gleichzeitig mit anderen Wahlen
 (7) Der Wahltag für die erste Wahl der von Österreich zu entsendenden Abgeordneten zum Europäischen Parlament wird auf den 13. Oktober 1996 festgesetzt.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12015744","since":"1996-03-15"} -->
+<!-- {"label":"§ 90","id":"NOR40042617","since":"2003-08-13","amended_by":"BGBl. I Nr. 54/2003"} -->
 
 **Vollziehung**
-§ 90. Mit der Vollziehung der §§ 2 Abs. 1 und 2 sowie 89 Abs. 7 ist die Bundesregierung, mit der Vollziehung des § 89 Abs. 1 bis 6 sind je nach ihrem Wirkungsbereich der Bundesminister für Inneres und der Bundesminister für auswärtige Angelegenheiten, mit der Vollziehung der übrigen Bestimmungen dieses Artikels mit Ausnahme des § 78 Abs. 5 letzter Halbsatz ist der Bundesminister für Inneres, hinsichtlich des § 46 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung und hinsichtlich des § 85 im Einvernehmen mit dem Bundesminister für Finanzen, betraut. Die Vollziehung des § 86 fällt bezüglich der Stempelgebühren in die Zuständigkeit des Bundesministers für Finanzen.
+§ 90. Mit der Vollziehung der §§ 2 Abs. 1 und 2 sowie 89 Abs. 7 ist die Bundesregierung, mit der Vollziehung des § 89 Abs. 1 bis 6 sind je nach ihrem Wirkungsbereich der Bundesminister für Inneres und der Bundesminister für auswärtige Angelegenheiten, mit der Vollziehung der übrigen Bestimmungen dieses Artikels mit Ausnahme des § 78 Abs. 5 letzter Halbsatz ist der Bundesminister für Inneres und hinsichtlich des § 46 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung betraut. Die Vollziehung des § 86 fällt bezüglich der Stempelgebühren in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40021139","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->

@@ -153,14 +153,14 @@ Zentrale Europa-Wählerevidenz
 § 14. Für die in diesem Bundesgesetz vorgesehenen Fristen gelten die §§ 32 und 33 AVG.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12015773","since":"1996-03-15"} -->
+<!-- {"label":"§ 15","id":"NOR40042620","since":"2003-08-13","amended_by":"BGBl. I Nr. 54/2003"} -->
 
 Kosten
-§ 15. (1) Die mit der Führung der Europa-Wählerevidenz verbundenen Kosten sind von den Gemeinden zu tragen; der Bund hat jedoch den Ländern und Gemeinden die durch die Übermittlung der Daten der Europa-Wählerevidenz an den Bundesminister für Inneres gemäß § 13 Abs. 2 bis 5 unmittelbar verursachten Kosten zur Gänze, die übrigen mit der Führung der Europa-Wählerevidenz verbundenen Kosten zu einem Drittel, in beiden Fällen nur nach ordnungsgemäßem Nachweis nach Maßgabe der Abs. 2 bis 5 zu ersetzen.
-(2) Ersatzfähig nach Abs. 1 sind Kosten, die für die Führung der Europa-Wählerevidenz oder die Übermittlung der Daten der Europa-Wählerevidenz an das Bundesministerium für Inneres unbedingt erforderlich waren. Nicht ersatzfähig sind Kosten, die den Gemeinden auch dann erwachsen wären, wenn die Europa-Wählerevidenz nicht zu führen wäre.
-(3) Die Gemeinden, mit Ausnahme der Stadt Wien, haben den Anspruch auf Ersatz der Kosten binnen drei Monaten nach Ablauf des Rechnungsjahres beim Landeshauptmann geltend zu machen, der hierüber im Einvernehmen mit der zuständigen Finanzlandesbehörde zu entscheiden hat.
-(4) Gegen die Entscheidung ist eine Berufung nicht zulässig.
-(5) Ansprüche der Länder auf Ersatz der Kosten sind binnen der im Abs. 3 bezeichneten Frist unmittelbar beim Bundesminister für Inneres einzubringen, der im Einvernehmen mit dem Bundesminister für Finanzen zu entscheiden hat.
+§ 15. (1) Die durch die Führung der Europa-Wählerevidenz und durch die Übermittlung der Daten an die Länder verursachten Kosten sind von den Gemeinden zu tragen. Der Bund hat an die Gemeinden jedoch hierfür jährlich eine Pauschalentschädigung in der Höhe von 0,40 Euro pro zum 31. Dezember des vorangegangenen Jahres wahlberechtigten Unionsbürger, der nicht die österreichische Staatsangehörigkeit besitzt, zu leisten.
+(2) Der in Abs. 1 festgesetzte Vergütungssatz vermindert oder erhöht sich, beginnend mit dem 1. Jänner 2004, jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index gegenüber der für Jänner 2003 verlautbarten Indexzahl ergibt, wobei Änderungen der Indexzahlen solange nicht zu berücksichtigen sind, als sie zehn Prozent der für Jänner 2002 verlautbarten Indexzahl oder der in der Folge als Bemessungsgrundlage für eine Änderung des Vergütungssatzes herangezogenen Indexzahl nicht übersteigen. Ändert sich der Vergütungssatz, so ist er im Bundesgesetzblatt kundzumachen.
+(3) Die Pauschalentschädigungen sind innerhalb von zwei Jahren nach dem in Abs. 1 genannten Zeitpunkt an die Landeshauptmänner anzuweisen. Die Landeshauptmänner haben die Pauschalentschädigungen unverzüglich an die Gemeinden weiterzuleiten.
+(4) Die Pauschalentschädigung für die Stadt Wien ist innerhalb der in Abs. 3 bezeichneten Frist vom Bundesminister für Inneres anzuweisen.
+(5) Der Bund hat den Ländern die durch die Übermittlung der Daten der Europa-Wählerevidenzen der Gemeinden an den Bundesminister für Inneres gemäß § 13 Abs. 5 unmittelbar verursachten Kosten nach ordnungsgemäßem Nachweis zu ersetzen. Ersatzfähig sind Kosten, die für die Übermittlung der Daten der Europa-Wählerevidenz an das Bundesministerium für Inneres unbedingt erforderlich waren. Ansprüche auf Ersatz der Kosten sind binnen drei Monaten nach Ablauf des Rechnungsjahres beim Bundesminister für Inneres einzubringen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12015774","since":"1996-03-15"} -->
@@ -189,10 +189,10 @@ Abgeordneten zum Europäischen Parlament
 (7) Bei der ersten Wahl der von Österreich zu entsendenden Abgeordneten zum Europäischen Parlament kann sich die Weitergabe von Informationen gemäß § 13 Abs. 2 auf jene Staaten beschränken, die gleichzeitig mit Österreich der Europäischen Union beigetreten sind und die erste Wahl zum Europäischen Parlament gleichzeitig mit Österreich oder nach Österreich durchführen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12015777","since":"1996-03-15"} -->
+<!-- {"label":"§ 19","id":"NOR40042621","since":"2003-08-13","amended_by":"BGBl. I Nr. 54/2003"} -->
 
 Vollziehung
-§ 19. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich der §§ 3, 12 Abs. 3 und 10 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich der §§ 4, 5 und 13 Abs. 7 und 18 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und hinsichtlich des § 15 im Einvernehmen mit dem Bundesminister für Finanzen, betraut. Die Vollziehung des § 16 Abs. 2 fällt bezüglich der Stempelgebühren in die Zuständigkeit des Bundesministers für Finanzen.
+§ 19. Mit der Vollziehung des Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich der §§ 3, 12 Abs. 3 und 10 im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der §§ 4, 5 und 13 Abs. 7 und 18 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten betraut. Die Vollziehung des § 16 Abs. 2 fällt bezüglich der Stempelgebühren in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40021130","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->

@@ -146,13 +146,12 @@ language_status: "official"
 (3) Soweit Termine, die in der NRWO festgesetzt sind, auch im Verfahren bei Volksbefragungen zur Anwendung gelangen, gelten für diese Termine die Bestimmungen des § 12 Abs. 6 NRWO.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12014560","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
+<!-- {"label":"§ 19","id":"NOR40042625","since":"2003-08-13","amended_by":"BGBl. I Nr. 54/2003"} -->
 
-§ 19. (1) Soweit in diesem Bundesgesetz nichts anderes bestimmt ist, sind die mit der Durchführung der Volksbefragung verbundenen Kosten von den Gemeinden zu tragen; der Bund hat den Gemeinden jedoch die bei der Durchführung der Volksbefragung entstehenden Kosten für Papier einschließlich jener der Drucksorten zur Gänze, die übrigen Kosten zu einem Drittel, in beiden Fällen nur nach ordnungsgemäßer Nachweisung und insoweit zu ersetzen, als sie nicht bereits gemäß § 12 des Wählerevidenzgesetzes 1973 abgegolten sind.
-(2) Ersatzfähig nach Abs. 1 sind Kosten, die für die Durchführung der Volksbefragung unbedingt erforderlich waren. Nicht ersatzfähig sind Kosten, die den Gemeinden auch dann erwachsen wären, wenn keine Volksbefragung stattgefunden hätte. Der Kostenersatz wird durch eine allenfalls gleichzeitig stattfindende Volksbefragung auf Grund landesrechtlicher Bestimmungen nicht berührt.
-(3) Die Gemeinden, mit Ausnahme der Stadt Wien, haben den Anspruch auf Ersatz der Kosten binnen sechzig Tagen nach dem Abstimmungstag beim Landeshauptmann geltend zu machen, der hierüber im Einvernehmen mit der zuständigen Finanzlandesbehörde entscheidet.
-(4) Gegen diese Entscheidung ist eine Berufung nicht zulässig.
-(5) Ansprüche der Stadt Wien auf Ersatz der Kosten sind binnen der im Abs. 3 bezeichneten Frist unmittelbar beim Bundesminister für Inneres einzubringen, der im Einvernehmen mit dem Bundesminister für Finanzen entscheidet.
+§ 19. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind die mit der Durchführung der Volksbefragung verbundenen Kosten von den Gemeinden zu tragen. Der Bund hat an die Gemeinden jedoch hierfür eine Pauschalentschädigung in der Höhe von 0,50 Euro pro Stimmberechtigten zu leisten.
+(2) Der in Abs. 1 festgesetzte Vergütungssatz vermindert oder erhöht sich, beginnend mit dem 1. Jänner 2004, jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index gegenüber der für Jänner 2003 verlautbarten Indexzahl ergibt, wobei Änderungen der Indexzahlen solange nicht zu berücksichtigen sind, als sie zehn Prozent der für Jänner 2002 verlautbarten Indexzahl oder der in der Folge als Bemessungsgrundlage für eine Änderung des Vergütungssatzes herangezogenen Indexzahl nicht übersteigen. Ändert sich der Vergütungssatz, so ist er im Bundesgesetzblatt kundzumachen.
+(3) Die Pauschalentschädigungen sind innerhalb von zwei Jahren nach dem Befragungstag an die Landeshauptmänner anzuweisen. Die Landeshauptmänner haben die Pauschalentschädigungen unverzüglich an die Gemeinden weiterzuleiten.
+(4) Die Pauschalentschädigung für die Stadt Wien ist innerhalb der im Abs. 3 bezeichneten Frist vom Bundesminister für Inneres anzuweisen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12014523","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
@@ -162,9 +161,9 @@ language_status: "official"
 (3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40021206","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 21","id":"NOR40042626","since":"2003-08-13","amended_by":"BGBl. I Nr. 54/2003"} -->
 
-§ 21. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 19 im Einvernehmen mit dem Bundesminister für Finanzen betraut; die Vollziehung des § 20 fällt bezüglich der Stempelgebühren und der Bundesverwaltungsabgaben in die Zuständigkeit des Bundesministers für Finanzen.
+§ 21. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres betraut; die Vollziehung des § 20 fällt bezüglich der Stempelgebühren und der Bundesverwaltungsabgaben in die Zuständigkeit des Bundesministers für Finanzen.
 (2) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## Anl. 1
