@@ -4015,6 +4015,18 @@ Anmeldungen zur Neueintragung eines Schiffes sind zunächst in einem besonderen 
 (5) Zu den Registerakten ist ein Verzeichnis der Namen der Eigentümer und Miteigentümer zu führen. Nach Löschung der Registereintragung ist die Eintragung im Namenverzeichnis und, wenn die Löschung sich nur auf einzelne von mehreren Registernummern bezieht, der Hinweis auf die einzelnen Registernummern, rot zu unterstreichen. Das Namenverzeichnis kann in Form einer Kartei geführt werden. Im übrigen sind die Bestimmungen der §§ 523 bis 525 anzuwenden.
 (6) Ansuchen um Ausfertigung von Registerauszügen und Amtsbestätigungen (Zeugnissen) oder um Erteilung von Auskünften oder Abschriften sind weder in ein Register einzutragen noch zu dem das Schiff betreffenden Akt zu nehmen. Sie sind bis zu ihrer Erledigung in einem Umschlag als “Zu erledigende Zuschriften”, nach der Erledigung als “Erledigte Zuschriften” aufzubewahren und nach angemessener Zeit zu vernichten. Derlei Geschäftsstücke werden nur mit dem auf die Registereintragung hinweisenden Aktenzeichen (ohne Ordnungsnummer) versehen.
 
+## § 448
+<!-- {"label":"§ 448","id":"NOR12004293","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**8. Kapitel.**
+**Grundbuchssachen.**
+**§ 448. Grundbuchsstücke.**
+(1) Alle bei einem Grundbuchsgericht einlangenden Eingaben und sonstigen Schriftstücke, in denen eine in den Grundbüchern dieses Gerichtes vorzunehmende Eintragung begehrt wird oder deren erste Erledigung zu einer solchen Eintragung führen kann (eigentliche Grundbuchsgesuche, Ersuchen anderer Gerichte um bücherliche Eintragungen, Rekurse und Rekurserledigungen in Grundbuchssachen, Klagen, die bücherlich anzumerken sind usw.), einschließlich der Eingaben, welche die Exekution auf Liegenschaften oder bücherlich eingetragene Rechte oder einstweilige Verfügungen in bezug auf solche Liegenschaften oder Rechte betreffen, sind Grundbuchsstücke, gleichviel, ob sie sich auf das eigentliche Grundbuch, die Landtafel, das Bergbuch oder das Eisenbahnbuch beziehen.
+(2) Grundbuchsstücke sind ferner die bei Gericht aufgenommenen Protokolle und Amtsberichte, in denen eine bücherliche Eintragung begehrt wird oder deren erste Erledigung zu einer solchen führen kann. Hieher gehören zum Beispiel Protokollaranträge, betreffend zwangsweise Pfandrechtsbegründung, Protokolle über den Versteigerungstermin, in denen die Erteilung des Zuschlages beurkundet ist, Amtsvermerke über den Ablauf der Frist nach § 29 LiegTeilG., ferner die Anmeldungsbogen, die unmittelbar (ohne vorläufige Erhebungen) durch eine grundbücherliche Eintragung erledigt werden.
+(3) Grundbuchsstücke sind endlich Beschlüsse, womit von Amts wegen eine Eintragung im Grundbuch des eigenen Gerichtes angeordnet wird, zum Beispiel die Löschung der Anmerkung der Minderjährigkeit.
+(4) Man unterscheidet zwischen reinen Grundbuchsstücken und solchen, die zu anderen Akten gehören (zu E-, A-Akten usw.). Reine Grundbuchsstücke werden von der Gerichtsabteilung erledigt, der die Grundbuchssachen zugewiesen sind (Grundbuchsabteilung).
+(5) (Anm.: aufgehoben durch Art. I Z 1 lit. b, BGBl. Nr. 423/1991)
+
 ## § 449
 <!-- {"label":"§ 449","id":"NOR12004294","since":"1953-01-01"} -->
 
@@ -4022,6 +4034,139 @@ Anmeldungen zur Neueintragung eines Schiffes sind zunächst in einem besonderen 
 (1) Alle Grundbuchsstücke müssen in der Einlaufstelle mit dem Eingangsvermerk (§ 103) versehen werden, wobei außer dem Tag, Monat und Jahr des Einlangens auch die Stunde und die Minute des Einlangens anzugeben ist. Zu diesem Zwecke sind Protokolle und Amtsberichte, die Grundbuchsstücke sind, nach ihrer Errichtung, Beschlüsse dieser Art vor Abgabe zur Ausfertigung in Urschrift unverweilt der Einlaufstelle zu übergeben. Ist die Einlaufstelle zur Zeit der Aufnahme solcher Protokolle (Amtsberichte) oder zur Zeit der Rückkehr des Richters, der am Gerichtstage Grundbuchsstücke übernommen hat, geschlossen, so ist dafür zu sorgen, daß die Grundbuchsstücke der Einlaufstelle bei der nächsten Eröffnung übergeben werden.
 (2) Gelangen mehrere Stücke, die sich auf denselben Grundbuchskörper beziehen, gleichzeitig in die Einlaufstelle, so ist bei jedem dieser Stücke im Eingangsvermerk auf die übrigen gleichzeitig eingelangten Grundbuchsstücke hinzuweisen, zum Beispiel “gleichzeitig mit der Eingabe des N. N. wegen Eigentumseinverleibung”.
 (3) Gleichzeitig eingelangt sind alle Stücke, die gleichzeitig in die Einlaufstelle überbracht werden, ferner die Stücke, die bei Eröffnung der Einlaufstelle vom Gerichtsbediensteten im Einlaufkasten gefunden werden.
+
+## § 450
+<!-- {"label":"§ 450","id":"NOR12004295","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**§ 450. Tagebuch für Grundbuchsstücke.**
+(1) Grundbuchsstücke sind aus der Einlaufstelle dem Fachdienst im Grundbuch zu übergeben. Von diesem oder unter seiner Leitung wird für alle Abteilungen des Gerichtes in der Grundstücksdatenbank ein Tagebuch für Grundbuchstücke geführt, in das alle Grundbuchsstücke einzutragen sind.
+(2) Für Sachen der Urkundenhinterlegung ist ein Tagebuch nach GeoForm. Nr. 106 zu führen.
+(3) Die Grundbuchsstücke sind genau in der durch den Eingangsvermerk bestimmten Reihenfolge des Einlangens, und zwar jedes Stück unter einer besonderen Zahl, in das Tagebuch einzutragen, auch wenn die Erledigung des Stückes nicht dem Grundbuchsrichter zusteht. Gleichzeitig eingelangte Eingaben, die sich auf denselben Grundbuchskörper beziehen, sind ebenfalls je unter einer besonderen Zahl einzutragen und durch den Vermerk “gleichzeitig mit.....”
+kenntlich zu machen.
+(4) Wurde bei einem Grundbuchsstück die Eintragung ins Tagebuch oder bei einem Protokoll (Amtsbericht) auch die Einholung des Eingangsvermerkes übersehen, so ist dies unverweilt nachzuholen. Die Einlaufstelle hat, falls der Eingangsvermerk fehlt, die Zeit des Einganges in der Einlaufstelle zu beurkunden.
+(5) Wenn sich zeigt, daß von mehreren Grundbuchsstücken, die sich auf dieselbe Einlage beziehen, das später eingelangte eine niedrigere Tagebuchzahl erhalten hat als das früher eingelangte, so ist, wenn die betreffende Eintragung im Hauptbuch noch nicht vollzogen wurde, die Tagebuchzahl des später eingelangten Stückes zu löschen und dieses mit einer neuen Tagebuchzahl zu versehen. Ist die Eintragung schon vollzogen, so ist gemäß § 104 Abs. 2 und 3 GBG. vorzugehen.
+
+## § 451
+<!-- {"label":"§ 451","id":"NOR12004296","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+§ 451. Nicht zum Tagebuch gehörige Sachen.
+(1) Ansuchen um Abschriften oder Amtsbestätigungen sind in das nach GeoForm. Nr. 104 zu führende Verzeichnis, Anfragen von Parteien und Behörden in das Nc-Register einzutragen; die bei Zustellung der Grundbuchsbeschlüsse sich ergebenden Fehlberichte sind unter der ursprünglichen Geschäftszahl zu erledigen.
+(2) Eingaben, betreffend die Aufnahme bisher nicht verbücherter Liegenschaften in das Grundbuch, sind ins Nc-Register einzutragen; eine Tagebuchzahl erhält ein solches Stück nur, wenn es gleichzeitig eine Eintragung in einer schon bestehenden Einlage betrifft.
+
+## § 452
+<!-- {"label":"§ 452","id":"NOR12004297","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**Eintragungen im Tagebuch**
+§ 452. In das Tagebuch sind einzutragen:
+- 1. die jährlich fortlaufende Zahl (Tagebuchzahl);
+- 2. der Tag des Einlangens des Grundbuchsstückes in der Einlaufstelle nach dem Eingangsvermerk;
+- 3. der Name der einschreitenden Partei(en) oder Behörde(n) und die Geschäftszahl der Behörde(n);
+- 4. die Bezeichnung aller Einlagen, auf die sich das Grundbuchsstück bezieht;
+- 5. zu jeder Einlage die schlagwortartige Bezeichnung des Gegenstandes des Grundbuchsstückes;
+- 6. zu jeder Einlage der Tag, an dem die bücherliche Eintragung vollzogen wurde; gegebenenfalls der Vermerk, daß keine Eintragung vollzogen wurde;
+- 7. etwaige Bemerkungen, insbesondere der Gleichzeitigkeitsvermerk nach § 450 Abs. 3, der Endpunkt der Fristen, deren Ablauf der Fachdienst im Grundbuch von Amts wegen zu überwachen hat, ferner die Tagebuchzahlen der Grundbuchsstücke, die sich auf dasselbe Begehren beziehen, zum Beispiel bei Rekursen die Tagebuchzahl des angefochtenen Grundbuchsbeschlusses und die Tagebuchzahl der Rekurserledigung, bei Abschreibungen die Tagebuchzahl der vorangegangenen Anmerkung der Abschreibung, bei dieser Anmerkung die Tagebuchzahl der späteren Abschreibung, bei Grundbuchsstücken, die zu anderen Akten gehören, die Geschäftszahl, unter der die Erledigung in der zuständigen Abteilung erfolgt, usw.
+
+## § 453
+<!-- {"label":"§ 453","id":"NOR12004298","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**Behandlung durch den Fachdienst im Grundbuch**
+§ 453. (1) Die im § 452 Z 2 bis 5 und 7 angeführten Eintragungen hat der Fachdienst im Grundbuch durch Eingabe in der Grundstücksdatenbank vorzunehmen, die übrigen Eintragungen sind automationsunterstützt vorzunehmen.
+(2) Wird eine Einlage nach § 452 Z 4 in das Tagebuch eingetragen, so ist im Wege der automationsunterstützten Datenverarbeitung in deren Aufschrift ein Hinweis auf die Tagebuchzahl unter Beifügung der Jahreszahl aufzunehmen (vorläufige Plombe).
+(3) Nach Eingabe der Eintragungen hat der Fachdienst im Grundbuch das Grundbuchsstück dem Rechtspfleger vorzulegen.
+
+## § 454
+<!-- {"label":"§ 454","id":"NOR12004299","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**Plombe und Buchstandsbericht**
+§ 454. (1) Der Rechtspfleger hat ohne unnötigen Aufschub die Plombe (§ 11 GUG) ersichtlich zu machen. Als Folge der Plombierung ist die vorläufige Plombe (§ 453 Abs. 2) im Wege der automationsunterstützten Datenverarbeitung zu entfernen.
+(2) Eine Plombe entfällt, wenn die Liegenschaft oder das Recht, auf das die Eintragung begehrt wird, aus dem Grundbuchsstück und dessen Beilagen nicht ersichtlich ist oder in den Grundbüchern nicht vorkommt. Solche Grundbuchsstücke sind sogleich mit der Eintragung in das Tagebuch automationsunterstützt abzustreichen.
+(3) Der Rechtspfleger hat eine Grundbuchsabschrift in dem für die Erledigung des Grundbuchsstückes maßgeblichen Umfang zum Akt zu nehmen (Buchstandsbericht).
+
+## § 455
+<!-- {"label":"§ 455","id":"NOR12004300","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**Vollzug und Abstreichen**
+§ 455. Sind auf Grund der Erledigung im Grundbuch Eintragungen vorzunehmen, so hat sie der Rechtspfleger vor der Ausfertigung des Beschlusses zu vollziehen. Danach ist das Grundbuchsstück im Tagebuch automationsunterstützt abzustreichen.
+
+## § 456
+<!-- {"label":"§ 456","id":"NOR12004301","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**Grundbuchsstücke ohne bücherliche Eintragung**
+§ 456. Ist bei einem Stück, das in das Tagebuch für Grundbuchsstücke eingetragen ist, zufolge der Erledigung keine Eintragung im Grundbuch vorzunehmen, so hat der Rechtspfleger (Richter) die Löschung der Plombe schriftlich anzuordnen. Das erledigte Grundbuchsstück steht der Erledigung späterer Grundbuchsstücke nicht mehr im Wege. Im Tagebuch ist die Sache automationsunterstützt abzustreichen.
+
+## § 457
+<!-- {"label":"§ 457","id":"NOR12004302","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**Ausdruck des Tagebuchs**
+§ 457. Die Eintragungen zu den Tagebuchzahlen jeweils eines Kalenderjahres können im darauffolgenden Jahr in der Grundstücksdatenbank gelöscht werden. Dem Grundbuchsgericht ist in diesem Umfang ein Ausdruck des Tagebuchs zur Verfügung zu stellen. Eintragungen, die nach diesem Zeitpunkt erforderlich werden, sind im Ausdruck vorzunehmen.
+
+## § 458
+<!-- {"label":"§ 458","id":"NOR12004303","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**Hilfsverzeichnisse**
+§ 458. (1) Als Grundstücks- und Anschriftenverzeichnis im Sinne des § 4 GUG dienen die entsprechenden in der Grundstücksdatenbank geführten Verzeichnisse des Grundsteuer- oder Grenzkatasters.
+(2) Das Personenverzeichnis hat jeweils für das Bundesland in alphabetischer Reihung die Eigentümer und Bauberechtigten, wie sie im Grundbuch eingetragen sind, und den Hinweis auf die Einlagen der Eintragung anzugeben.
+(3) Die nichtverbücherten Grundstücke sind für jede Katastralgemeinde gesammelt im A1-Blatt der Einlagezahlen 50 000 bis 50 002 des Grundbuchs über diese Katastralgemeinde wiederzugeben; diese Wiedergabe ist keine Grundbuchseintragung, sondern steht einer Eintragung in den Hilfsverzeichnissen gleich.
+
+## § 459
+<!-- {"label":"§ 459","id":"NOR12004304","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**Behandlung der Anmeldungsbogen**
+§ 459. (1) Die Anmeldungsbogen sind einzeln mit dem Eingangsvermerk zu versehen, in das Nc-Register einzutragen und dem Fachdienst im Grundbuch zu übergeben. Wenn der Anmeldungsbogen ein Grundbuchsstück ist (§ 448 Abs. 2), hat der Fachdienst im Grundbuch ihn in das Tagebuch einzutragen.
+(2) Die bücherliche Durchführung von Veränderungen nach den §§ 15 ff. LiegTeilG kann, wenn dies zweckmäßig ist, unter einer einzigen Tagebuchzahl in einem einzigen Grundbuchsbeschluß erledigt werden.
+
+## § 460
+<!-- {"label":"§ 460","id":"NOR12004305","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**Grundbuchsmappe**
+§ 460. (1) Die Grundbuchsmappe ist ein Abdruck der Katastralmappe.
+(2) Die Grundbuchsmappe ist öffentlich. Die Abnahme von Bleistiftskizzen aus freier Hand ist zulässig. Dagegen ist ein Abzeichnen unter Verwendung besonderer Behelfe (Zirkel, Pauspapier usw.) unzulässig. Die gerichtliche Beglaubigung zeichnerischer Darstellungen, die sich auf die Grundbuchsmappe oder die Katastralmappe stützen, ist nicht zulässig.
+
+## § 461
+<!-- {"label":"§ 461","id":"NOR12004306","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**§ 461. Anzeigen von Änderungen in der Person des Eigentümers.**
+(1) Wird eine Änderung in der Person des Eigentümers angezeigt (§ 28 LiegTeilG.) und sind nicht die Voraussetzungen der §§ 13 oder 15 ff. LiegTeilG. gegeben, so ist zunächst eine Tagsatzung zur Einvernehmung der Partei anzuordnen, um festzustellen, ob ein im Grundbuche noch nicht durchgeführtes Rechtsgeschäft vorliegt, bejahendenfalls welche Umstände auf die Dauer der vom Gerichte der säumigen Partei zur Ordnung des Grundbuchsstandes zu bestimmenden Frist von Einfluß sind. Wird ein Auftrag zur Herstellung der Grundbuchsordnung erteilt, so ist die Frist im Fristenvormerk zu überwachen.
+(2) Im Sinne des Abs. 1 ist auch vorzugehen, wenn das Buchgericht bei einer Abhandlung wahrnimmt, daß die bücherliche Eintragung des Eigentums unterblieben ist, oder als Exekutionsgericht wahrnimmt, daß der Ersteher mit dem Antrage auf Einverleibung seines Eigentums säumig ist. Sind Abhandlungs- oder Exekutionsgericht nicht Buchgericht, so haben sie das Buchgericht von solchen Wahrnehmungen zu verständigen.
+(3) Betrifft ein Anmeldungsbogen bloß eine Besitzveränderung an nicht verbücherten Liegenschaften oder Bauwerken, so hat sich das Gericht, wenn hinsichtlich der angezeigten Besitzveränderung noch keine Urkunde gerichtlich hinterlegt wurde, darauf zu beschränken, den Erwerber über die Bestimmungen der §§ 434 bis 437 ABGB. zu belehren und zur Hinterlegung der Erwerbsurkunde aufzufordern.
+(4) Bei Änderungen des Namens des Eigentümers infolge Verehelichung, Annahme an Kindes Statt, Ehelicherklärung usw. ist die Partei zur Stellung eines geeigneten Antrages anzuleiten und in der Beschaffung der dazu notwendigen Standesurkunden tunlichst zu unterstützen.
+
+## § 462
+<!-- {"label":"§ 462","id":"NOR12004307","since":"1991-09-01"} -->
+
+§ 462. Behandlung der Anmeldungsbogen, die ganz oder zum Teil den Wirkungskreis anderer Gerichte betreffen.
+**(Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 423/1991)**
+
+## § 463
+<!-- {"label":"§ 463","id":"NOR12004308","since":"1991-09-01"} -->
+
+§ 463. Die Grundbuchsmappe.
+(Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 423/1991)
+
+## § 464
+<!-- {"label":"§ 464","id":"NOR12004309","since":"1991-09-01"} -->
+
+§ 464. Grundstücksnummern.
+(Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 423/1991)
+
+## § 465
+<!-- {"label":"§ 465","id":"NOR12004310","since":"1991-09-01"} -->
+
+§ 465. Tagebuch für die Hinterlegung von Urkunden.
+**(Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 423/1991)**
+
+## § 466
+<!-- {"label":"§ 466","id":"NOR12004311","since":"1991-09-01"} -->
+
+§ 466. Namenverzeichnis zur Urkundenhinterlegung.
+**(Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 423/1991)**
+
+## § 467
+<!-- {"label":"§ 467","id":"NOR12004312","since":"1991-09-01"} -->
+
+§ 467. Ausstellung von Bestätigungen und Verzeichnissen über
+hinterlegte und eingereihte Urkunden, Erteilung von Abschriften.
+**(Anm.: Aufgehoben durch Art. I Z 6, BGBl. Nr. 423/1991)**
 
 ## § 468
 <!-- {"label":"§ 468","id":"NOR12004313","since":"1953-01-01"} -->
@@ -5044,6 +5189,129 @@ I. Instanz an das Amt der Landesregierung (den Wiener Magistrat, das Revierberga
 (1) Bei Verhängung der Haft (§ 360 EO., § 101 KO.) ist eine Ausfertigung des Beschlusses zunächst nur dem betreibenden Gläubiger oder der gefährdeten Partei zuzustellen. Dem Gegner ist der Haftbefehl erst nach Erlag des ersten Vorschusses für die Kosten des Haftvollzuges bei Vornahme der Verhaftung durch den Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) zuzustellen.
 (2) Die Haft kann, wenn bei Gericht ein Raum hiefür nicht vorhanden ist, in einem geeigneten Raume des Gemeindeamtes oder einer öffentlichen Anstalt (Krankenhaus, Feuerwehr, Wachraum) vollzogen werden. Steht ein solcher Raum nicht zur Verfügung, so muß ein Arrest verwendet, dabei aber die Haft so eingerichtet werden, daß jeder Verkehr mit Straf- und Untersuchungsgefangenen ausgeschlossen ist. In Wien, mit Ausnahme von Floridsdorf, ist die Haft beim Strafbezirksgericht Wien zu vollziehen.
 
+## § 571
+<!-- {"label":"§ 571","id":"NOR12004416","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**3. Kapitel.**
+**Durchführungsvorschriften zum Grundbuchsgesetz und zum Liegenschaftsteilungsgesetz.**
+**Reihenfolge der Eintragungen**
+§ 571. (1) Beim Vollzug der Eintragungen in das Hauptbuch ist in jeder Einlage nach der Reihenfolge der Tagebuchzahlen vorzugehen.
+
+## § 572
+<!-- {"label":"§ 572","id":"NOR12004417","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**Ordnung der Eintragungen**
+§ 572. (1) Eintragungen im A2-, B- und C-Blatt des Hauptbuchs sind nach Laufenden Nummern (LNR) und innerhalb der LNR nach Kleinbuchstaben zu ordnen. Eintragungen, die sich nicht unmittelbar auf eine andere Eintragung beziehen, sind grundsätzlich in der Reihenfolge der Tagebuchzahlen unter einer neuen LNR und dem Buchstaben a einzutragen. Eintragungen, die sich unmittelbar auf eine andere Eintragung beziehen, sind unter deren LNR unter einem neuen Buchstaben vorzunehmen.
+(2) Im B-Blatt ist jeder Eigentums- bzw. Baurechtsanteil sowie der Name, das Geburtsdatum und die Anschrift des Eigentümers bzw. Bauberechtigten unmittelbar unter einer LNR einzutragen, verbundene Anteile (Ehegattenwohnungseigentum) unter aufeinanderfolgenden LNR. Wird ein Anteil geteilt oder werden mehrere Anteile zusammengezogen, so sind die neuen Anteile jeweils unter neuen LNR einzutragen.
+
+## § 573
+<!-- {"label":"§ 573","id":"NOR12004418","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**Form und Inhalt der Eintragungen**
+§ 573. (1) Die Eintragungen im Hauptbuch sind in klarer, aber möglichst kurzer, schlagwortartiger Fassung vorzunehmen.
+(2) Zahlen sind nur in Ziffern zu schreiben; bei Geldbeträgen in Schilling hat die Angabe der Währung zu entfallen.
+(3) Bezieht sich eine Eintragung nur auf einen Miteigentumsanteil, so ist dieser in der Aufschrift der Eintragung durch die LNR anzugeben.
+
+## § 574
+<!-- {"label":"§ 574","id":"NOR12004419","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**Verzeichnis der gelöschten Eintragungen**
+§ 574. Wird ein Miteigentumsanteil wegen Teilung in zwei oder mehrere neue Anteile oder wegen Zusammenziehung mit anderen Anteilen in das Verzeichnis der gelöschten Eintragungen übertragen, so ist in der Übertragungseintragung durch den Vermerk „siehe LNR ...“ auf die neuen Anteile hinzuweisen; ebenso ist im Hinweis auf die Eintragung der neuen Anteile (§ 3 Abs. 5 GUG) durch den Vermerk „aus LNR ...“ auf die Anteile hinzuweisen, aus denen sie hervorgegangen sind.
+
+## § 575
+<!-- {"label":"§ 575","id":"NOR12004420","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+§ 575. Berichtigung fehlerhafter Eintragungen.
+(1) (Anm.: aufgehoben durch Art. I Z 8, BGBl. Nr. 423/1991).
+
+## § 576
+<!-- {"label":"§ 576","id":"NOR12004421","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**§ 576. Bestätigung des Vollzuges der Eintragung.**
+(1) Wenn nach dem Gesetz eine Ausfertigung mit der Bestätigung des Vollzuges der Eintragung zu versehen ist (§ 54 GBG. 1955), hat der Rechtspfleger (Richter) nötigenfalls durch eine Weisung an die für die Herstellung der Ausfertigung bestimmte Stelle dafür zu sorgen, daß die Ausfertigung dem Fachdienst im Grundbuch zu diesem Zwecke zukommt.
+(2) Die auf der Ausfertigung eines Rangordnungsbeschlusses nach §§ 56, 57 Abs. 3 GBG. 1955, §§ 3, 4 LiegTeilG anzubringenden Vermerke sind vom Rechtspfleger vor der Abfertigung beizusetzen.
+
+## § 577
+<!-- {"label":"§ 577","id":"NOR12004422","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**§ 577. Urkundenabschriften, Urkundensammlung.**
+(1) Nach Vollzug der Eintragung hat der Fachdienst im Grundbuch zu prüfen, ob für die Urkundensammlung Abschriften beigebracht wurden und ob sie brauchbar sind (Abs. 2). Wurde keine oder keine brauchbare Abschrift beigebracht, so ist die Partei mit GeoForm. Nr. 132 zu verständigen, daß die Urschrift der Urkunde zurückbehalten wird, daß sie gegen Beibringung einer brauchbaren Abschrift behoben werden kann und daß, wenn sie nicht bis zum 31. Mai des nächsten Kalenderjahres behoben wird, angenommen würde, daß die Partei auf die Rückstellung der Urkunde verzichtet. Ist die zurückbehaltene Urkunde zum Einbinden nicht geeignet, so ist von Amts wegen eine Abschrift gegen Einhebung der für gerichtliche Abschriften festgesetzten Gebühr anzufertigen und in die Urkundensammlung einzulegen; die Urschrift ist bei den Akten zu verwahren.
+(2) Die Abschriften müssen die üblichen Ausmaße besitzen (§ 371 Abs. 1), deutlich lesbar sein und am Seitenrand einen leeren Raum in der zum Einbinden nötigen Breite haben. Auf chemisch-mechanischem Wege hergestellte Abschriften sind zulässig, wenn sie dauerhaft sind; auch können sich die Abschriften mehrerer Urkunden auf demselben Bogen befinden.
+(3) Bei fremdsprachigen Urkunden, denen eine beglaubigte Übersetzung angeschlossen ist, genügt die Abschrift der Übersetzung. Wenn sich die Urschrift oder Abschrift einer Urkunde, auf Grund deren eine bücherliche Eintragung vorgenommen wurde, bereits in der Urkundensammlung befindet, ist die Einlegung einer weiteren Abschrift entbehrlich. An der Stelle der Urkundensammlung, wo die Urkunde einzureihen wär (Anm.: richtig: wäre), ist ein Verweisungsblatt einzulegen.
+(4) Die für die Urkundensammlung bestimmten Urschriften oder Abschriften der Urkunden sind mit der Tagebuchzahl des Grundbuchsstückes und den zwei letzten Ziffern der Jahreszahl zu bezeichnen. Sie sind, nach der Reihenfolge der Tagebuchzahlen geordnet, abgesondert von den anderen Grundbuchsakten unter steifen Deckeln zu verwahren, wobei die Urkunden, die die Landtafel, das Eisenbahnbuch und das Bergbuch betreffen, abgesondert werden können. Nach dem 31. Mai jedes Jahres sind die Urkunden des Vorjahres in Bänden von mäßiger Stärke zu binden.
+(5) Ist das Grundbuchsgericht Vollzugsgericht nach § 94 Abs. 2 GBG. 1955 und liegt die für die Urkundensammlung erforderliche Urkunde oder Urkundenabschrift nicht vor, so hat das Grundbuchsgericht die verlangte Eintragung anzuordnen und das ersuchende Gericht um Beschaffung der erforderlichen Urkunde oder Urkundenabschrift zu ersuchen.
+
+## § 578
+<!-- {"label":"§ 578","id":"NOR12004423","since":"1991-09-01"} -->
+
+**Teilungspläne.**
+§ 578. (Anm.: Aufgehoben durch Art. I Z 12, BGBl. Nr. 423/1991).
+
+## § 579
+<!-- {"label":"§ 579","id":"NOR12004424","since":"1991-09-01"} -->
+
+§ 579. (Anm.: Aufgehoben durch Art. I Z 12, BGBl. Nr. 423/1991).
+
+## § 580
+<!-- {"label":"§ 580","id":"NOR12004425","since":"1991-09-01"} -->
+
+§ 580. (Anm.: Aufgehoben durch Art. I Z 12, BGBl. Nr. 423/1991).
+
+## § 581
+<!-- {"label":"§ 581","id":"NOR12004426","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+§ 581. Abschreibung geringwertiger Trennstücke.
+(1) Die Beurkundung der Vermessungsbehörde im Sinne des § 13 LiegTeilG. hat nur den Antrag auf bücherliche Durchführung der Ab- und Zuschreibung und bei Übertragung des Eigentums auch den Titel des Eigentumserwerbes zu enthalten. Die weiteren im § 74 GBG. angeführten Voraussetzungen entfallen. Es genügt, wenn beurkundet wird, daß das auf der (Anm.: richtig: dem) Plan bezeichnete Trennstück durch Kauf, Tausch u. dgl. erworben wurde, ohne daß die weiteren Vertragsbedingungen angeführt werden müßten.
+(2) Die Vermessungsbehörde übersendet dem Gerichte den Anmeldungsbogen samt der (Anm.: richtig: dem) Plan und der Beurkundung gemäß Abs. 1 und teilt zugleich mit:
+- 1. Das Verhältnis des Flächeninhaltes des Trennstückes zu dem zusammenhängenden Teile des Grundbuchskörpers, von dem es abgeschrieben werden soll. Ist der Flächeninhalt des Trennstückes offenbar kleiner als ein Hundertstel dieser Fläche, so kann diese Angabe entweder ganz unterbleiben oder auf einige Grundstücke beschränkt werden, wenn sich schon hieraus ergibt, daß das im § 13 LiegTeilG. vorgesehene Größenverhältnis offenbar nicht überschritten ist.
+- 2. Die Wertverminderung, welche die bei dem Grundbuchskörper verbleibenden Grundstücke erfahren. Hiezu genügt die Feststellung, daß diese Wertverminderung den Betrag von 12 500 S offenbar nicht übersteigt.
+(3) Endlich teilt die Vermessungsbehörde auch mit, daß nach ihrer Feststellung durch die Abtrennung die Ausübung von Grunddienstbarkeiten nicht erschwert oder verhindert wird.
+(4) Wenn gegen die Feststellungen der Vermessungsbehörde keine Bedenken bestehen und wenn innerhalb der letzten fünf Jahre eine lastenfreie Abschreibung gemäß § 13 LiegTeilG. nicht vorgenommen wurde, ist die Ab- und Zuschreibung zu bewilligen. In den Beschluß sind die im Abs. 2 angeführten Feststellungen aufzunehmen.
+
+## § 582
+<!-- {"label":"§ 582","id":"NOR12004427","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**Zusammenziehung der Anteile**
+§ 582. Ist der Eigentumsstand unübersichtlich, so kann der Rechtspfleger (Richter) bei Erledigung eines Grundbuchsstückes oder auf Grund eines Amtsberichts von Amts wegen die Zusammenziehung der Anteile auf den kleinsten gemeinsamen Nenner anordnen. Hievon sind die Beteiligten zu verständigen.
+
+## § 583
+<!-- {"label":"§ 583","id":"NOR12004428","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**§ 583. Einsicht in Grundbuch und Grundbuchsakten.**
+(1) Jedermann kann in das Hauptbuch, das Verzeichnis der gelöschten Eintragungen, die Hilfsverzeichnisse, das Tagebuch, die Urkundensammlung und die Grundbuchsmappe nach Maßgabe des § 5 GUG Einsicht nehmen. Eine Einschränkung des Parteienverkehrs im Grundbuch auf gewisse Stunden (§ 24) ist durch einen Anschlag an der Türe des Raumes, wo die Grundbücher verwahrt werden, bekanntzugeben.
+(2) In die übrigen Grundbuchsakten ist nur den Personen Einsicht zu gewähren, die ein rechtliches Interesse daran darlegen. Im Zweifel entscheidet hierüber der Rechtspfleger (Richter).
+(3) Die Einsichtnahme darf nur unter Aufsicht eines Bediensteten stattfinden. Den Parteien ist nicht gestattet, das, was sie zu erfahren wünschen, in den Büchern, Behelfen oder Akten ohne Zuziehung des mit der Aufsicht beauftragten Bediensteten aufzusuchen. Auf Ersuchen sind den Parteien alle nötigen Aufklärungen, insbesondere auch die Auskünfte aus dem Tagebuche, zu erteilen, deren sie zur richtigen Beurteilung der Eintragungen bedürfen.
+(4) Wer bei Einsicht der Bücher, Behelfe oder Akten Aufschreibungen machen will, darf sich dabei der Tinte nicht bedienen.
+(5) Bei der Einsichtnahme sind die Parteien verpflichtet, den Weisungen des die Aufsicht führenden Bediensteten Folge zu leisten und die Bücher und Behelfe schonend zu behandeln. Geschieht dies nicht, so ist der mit der Aufsicht betraute Bedienstete berechtigt, der Partei die weitere Einsicht nicht mehr zu gestatten.
+(6) (Anm.: Aufgehoben durch Art. I Z 17, BGBl. Nr. 423/1991).
+
+## § 584
+<!-- {"label":"§ 584","id":"NOR12004429","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+§ 584. Bestellung von Abschriften und Amtsbestätigungen.
+(1) Jedermann ist berechtigt, vom Fachdienst im Grundbuch die Erteilung von Abschriften und Amtsbestätigungen aus dem Hauptbuch und dem Verzeichnis der gelöschten Eintragungen sowie Abschriften aus den Hilfsverzeichnissen, dem Tagebuch und der Urkundensammlung nach Maßgabe des § 5 GUG zu begehren. Aus den übrigen Grundbuchsakten sind Abschriften und Amtsbestätigungen nur den Personen zu erteilen, die ein rechtliches Interesse daran darlegen. Im Zweifel entscheidet hierüber der Rechtspfleger (Richter).
+(2) Abschriften und Amtsbestätigungen können schriftlich oder mündlich bestellt werden. Die Bestellung ist sogleich in das nach § 451 zu führende Verzeichnis einzutragen; Bestellungen über Grundbuchsabschriften und Abschriften aus dem Verzeichnis der gelöschten Eintragungen sind in dieses Verzeichnis jedoch nur dann einzutragen, wenn die Abschrift nicht am Tag der Bestellung an den Besteller ausgefolgt werden kann. Auf Verlangen ist der Partei über die Bestellung und die Beibringung der Gerichtskostenmarken eine Bestätigung zu erteilen.
+(3) Werden die Gerichtskostenmarken nicht oder in einem zu geringen Betrage beigebracht, so ist die Partei vom Fachdienst im Grundbuch zu verständigen, daß die Ausfertigung erst nach Beibringung der Marken stattfinden werde.
+(4) Die Bestellungen sind nach der Reihenfolge, in der sie gemacht wurden, zu vollziehen. Eine Ausnahme kann nur aus Gründen des öffentlichen Interesses oder bei besonderer Dringlichkeit stattfinden.
+
+## § 585
+<!-- {"label":"§ 585","id":"NOR12004430","since":"1991-09-01"} -->
+
+§ 585. Allgemeine und besondere Auszüge.
+(Anm.: Aufgehoben durch Art. I Z 21, BGBl. Nr. 423/1991).
+
+## § 586
+<!-- {"label":"§ 586","id":"NOR12004431","since":"1991-09-01","amended_by":"BGBl. Nr. 423/1991"} -->
+
+**§ 586. Fassung der Amtsbestätigungen.**
+Amtsbestätigungen sind vom Fachdienst im Grundbuch über Tatsachen, die sich aus den im § 584 bezeichneten Büchern und Akten mit voller Sicherheit ergeben, auszustellen. Soll eine Amtsbestätigung über eine Eintragung ausgestellt werden, die nicht mehr zu Recht besteht, zum Beispiel über den früheren Eigentümer, so muß dieser Umstand in der Amtsbestätigung vermerkt werden.
+
+## § 587
+<!-- {"label":"§ 587","id":"NOR12004432","since":"1991-09-01"} -->
+
+§ 587. Abschluß und Unterfertigung der Auszüge, Abschriften und Amtsbestätigungen; gemeinschaftliche und fortgesetzte Auszüge.
+**(Anm.: Aufgehoben durch Art. I Z 24, BGBl. Nr. 423/1991).**
+
 ## § 588
 <!-- {"label":"§ 588","id":"NOR12004433","since":"1953-01-01"} -->
 
@@ -5547,3 +5815,11 @@ Für die Verpflegung der Gefangenen gelten die dafür erlassenen besonderen Vors
 
 **D. Besondere Bestimmungen, betreffend bedingte Verurteilung, bedingte Entlassung, bedingte Begnadigung und Jugendsachen.**
 § 644. Die besonderen Bestimmungen, welche die Vorschriften über bedingte Verurteilung, bedingte Entlassung und bedingte Begnadigung sowie die zur Durchführung des Jugendgerichtsgesetzes erlassenen Vorschriften über Gegenstände dieser Geschäftsordnung enthalten, bleiben, soweit sie nicht schon früher außer Wirksamkeit getreten sind (Art. II B Z 3, 4, 5 der Einführungsbestimmungen zur Verordnung BGBl. Nr. 74/1930) oder hierüber in dieser Verordnung Vorschriften enthalten sind, unberührt.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12159999","since":"1991-09-01"} -->
+
+**Artikel II**
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 423/1991, zu den §§ 448, 450 bis 467, 571 bis 574, 576, 577, 581 584 und 586, BGBl. Nr. 264/1951)**
+§ 2. Der Art. 1 gilt nur für das umgestellte Grundbuch (§ 1 Abs. 2 Grundbuchsumstellungsgesetz, BGBl. Nr. 550/1980).
