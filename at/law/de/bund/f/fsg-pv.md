@@ -33,7 +33,7 @@ language_status: "official"
 (2) Alle richtigen Antworten aus den Teilbereichen „Allgemeine Fragen mit Verkehrszeichen und Vorrang“ sowie „Klassenspezifische Fragen“ sind getrennt auszuwerten. Die Prüfung gilt als bestanden, wenn insgesamt mindestens 80 Prozent und für die „Klassenspezifischen Fragen“ mindestens 60 Prozent der höchstmöglichen Punkteanzahl erreicht wurden; bei den „Klassenspezifischen Fragen“ der Klassen C, C+E, D, D+E sowie F (ausgenommen F in Verbindung mit anderen Klassen) und der Unterklassen C1 und C1+E müssen jedoch ebenfalls mindestens 80 Prozent der höchstmöglichen Punkteanzahl erreicht werden. Wurde die erforderliche Punkteanzahl auch nur in einem Teilbereich nicht erreicht, so gilt die gesamte Prüfung als nicht bestanden und muß zur Gänze wiederholt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12158900","since":"1998-05-25","amended_by":"BGBl. II Nr. 111/1998"} -->
+<!-- {"label":"§ 3","id":"NOR40010432","since":"2000-08-03","amended_by":"BGBl. II Nr. 246/2000"} -->
 
 **Abhaltung der theoretischen Fahrprüfung**
 § 3. (1) Die computerunterstützte theoretische Prüfung ist in gemäß § 36 Abs. 1 Z 1 lit. a des Bundesgesetzes über den Führerschein (Führerscheingesetz - FSG), BGBl. I Nr. 120/1997, ermächtigten Prüfungsstellen abzuhalten. Der Bundesminister für Wissenschaft und Verkehr hat die amtlich zugelassenen elektronischen Datenträger für die Prüfung beizustellen.
@@ -43,9 +43,10 @@ language_status: "official"
 - 3. mit wenigstens einem Drucker ausgestattet sind, um die Prüfungsergebnisse auszudrucken.
 (3) Im Bereich des Bundeslandes Wien kann ohne Ermächtigung zusätzlich eine Prüfungsstelle mit höchstens 15 Computerplätzen von der Bundespolizeidirektion Wien eingerichtet werden.
 (4) Eine gemäß § 36 Abs. 1 Z 1 lit. a FSG ermächtigte Prüfungsstelle ist verpflichtet, jeden von der Behörde zugewiesenen Prüfungskandidaten anzunehmen, unabhängig davon, in welcher Fahrschule dieser die Ausbildung absolviert hat. Diesem Kandidaten ist überdies rechtzeitig Gelegenheit zu geben, auf den Übungsgeräten der Fahrschule den Prüfungsablauf zu üben.
-(5) Für die theoretische Fahrprüfung hat der Landeshauptmann eine geeignete Aufsichtsperson aus dem Personalstand einer Gebietskörperschaft zu bestellen oder durch die Behörde bestellen zu lassen. Die Aufsichtsperson hat bei jedem Kandidaten die Identität festzustellen, bevor das Prüfprogramm beginnt. Nach Beendigung der Prüfung hat die Aufsichtsperson die Prüfungsergebnisse der Kandidaten einzusammeln, die Prüfsummen darauf zu überprüfen, den Ergebnisausdruck zu unterschreiben und den Kandidaten das Ergebnis bekanntzugeben. Ist die Prüfsumme auf einem Ergebnisausdruck eines Kandidaten falsch, so ist diesem die Prüfung nicht anzurechnen. Die Prüfungsergebnisse und der dazugehörige Datenträger sind der Behörde zu übermitteln, die die Ergebnisse im Akt festzuhalten hat.
+(5) Für die theoretische Fahrprüfung hat der Landeshauptmann eine geeignete Aufsichtsperson aus dem Personalstand einer Gebietskörperschaft oder der Liste der bestellten Fahrprüfer zu bestellen oder durch die Behörde bestellen zu lassen. Die Aufsichtsperson hat bei jedem Kandidaten die Identität festzustellen, bevor das Prüfprogramm beginnt. Nach Beendigung der Prüfung hat die Aufsichtsperson die Prüfungsergebnisse der Kandidaten einzusammeln, die Prüfsummen darauf zu überprüfen, den Ergebnisausdruck zu unterschreiben und den Kandidaten das Ergebnis bekanntzugeben. Ist die Prüfsumme auf einem Ergebnisausdruck eines Kandidaten falsch, so ist diesem die Prüfung nicht anzurechnen. Die Prüfungsergebnisse und der dazugehörige Datenträger sind der Behörde zu übermitteln, die die Ergebnisse im Akt festzuhalten hat.
 (6) Die Behörde hat einer Person mit Verständnis- oder Leseschwierigkeiten auf deren Antrag die mündliche Ablegung der Prüfung zu bewilligen, wenn der Antragsteller durch ein psychologisches Gutachten nachweist, daß er nicht lesen oder gelesene Texte nicht verstehen kann. Der Landeshauptmann hat hierbei einen Fahrprüfer beizustellen, der mit dem Kandidaten die für die Prüfung vorgegebenen Fragen am Bildschirm mündlich durchgeht und erforderlichenfalls die Eingaben für den Kandidaten vornimmt. Die Prüfungszeit ist für diese Form der Prüfung entsprechend zu verlängern. Der Kandidat hat die zusätzlichen Kosten dieses Fahrprüfers gemäß § 15 Abs. 1 Z 2 zu ersetzen. Durch dieses Prüfungsgespräch dürfen andere Kandidaten nicht bei ihrer Prüfung gestört werden.
 (7) Personen, die auf Grund körperlicher Behinderungen den Computer nicht bedienen können, ist eine geeignete Person beizustellen, die die Antworten entsprechend der Anweisung des Kandidaten eingibt.
+(8) Bei gehörlosen oder stark schwerhörigen Personen ist die Prüfungszeit entsprechend zu verlängern.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12157987","since":"1997-11-01"} -->
@@ -86,7 +87,7 @@ jeweils für Motor, Kraftübertragung, elektrische Anlagen, Rahmen, Aufbauten, F
 - 6. die Routenwahl und das Lesen von Straßenkarten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12158902","since":"1998-04-01","amended_by":"BGBl. II Nr. 111/1998"} -->
+<!-- {"label":"§ 6","id":"NOR40010440","since":"2000-08-03","amended_by":"BGBl. II Nr. 246/2000"} -->
 
 **Praktische Fahrprüfung**
 § 6. (1) Bei der praktischen Fahrprüfung ist festzustellen, ob der Kandidat imstande ist,
@@ -94,21 +95,21 @@ jeweils für Motor, Kraftübertragung, elektrische Anlagen, Rahmen, Aufbauten, F
 - 2. die für das Lenken des Fahrzeuges richtige Sitzstellung einzunehmen, den Motor in Gang zu setzen und die Lenkvorrichtung, die Bremsanlagen und die übrigen in Betracht kommenden Vorrichtungen richtig und sicher zu betätigen;
 - 3. eine gegebene Fahrtrichtung einzuhalten, auftauchenden Hindernissen auszuweichen, das Fahrzeug richtig einzuordnen, richtig zu überholen, mit der Betriebsbremsanlage des Fahrzeuges schnell anzuhalten, auf Steigungen und Gefällen anzufahren, rückwärts zu fahren und zu wenden sowie in Parklücken einzufahren und
 - 4. sich den Verkehrsvorschriften der Straßenverkehrsordnung entsprechend zu verhalten.
-(2) Fahrübungen gemäß § 11 Abs. 4 Z 2 FSG können auch auf einem geeigneten Übungsplatz durchgeführt werden. Die Prüfungsfahrt ist unter den am Prüfungsort und in seiner näheren Umgebung zur Verfügung stehenden Straßenverkehrsverhältnissen, wenn möglich auch auf Freilandstraßen oder auf Autobahnen, vorzunehmen. Bei der Prüfungsfahrt muß zumindest ein Fahrprüfer in dem Kraftwagen Platz nehmen. Wird die Prüfungsfahrt mit einer Zugmaschine, einem Kraftrad oder einem Kraftfahrzeug ohne geeigneten Sitz für zu befördernde Personen durchgeführt, so darf der Kandidat auch von einem anderen Fahrzeug aus oder sonst in geeigneter Weise überwacht werden. Der während der Prüfungsfahrt neben dem Kandidaten Sitzende muß die Lenkberechtigung für die Klasse, für die der Kandidat die Lenkberechtigung beantragt hat, besitzen.
+(2) Fahrübungen gemäß § 11 Abs. 4 Z 2 FSG können auch auf einem geeigneten Übungsplatz durchgeführt werden. Die Prüfungsfahrt ist unter den am Prüfungsort und in seiner näheren Umgebung zur Verfügung stehenden Straßenverkehrsverhältnissen, wenn möglich auch auf Freilandstraßen oder auf Autobahnen, vorzunehmen. Bei der Prüfungsfahrt muß zumindest ein Fahrprüfer in dem Kraftwagen Platz nehmen. Wird die Prüfungsfahrt mit einer Zugmaschine, einem Kraftrad oder einem Kraftfahrzeug ohne geeigneten Sitz für zu befördernde Personen durchgeführt, so darf der Kandidat auch von einem anderen Fahrzeug aus oder sonst in geeigneter Weise überwacht werden. Der während der Prüfungsfahrt neben dem Kandidaten Sitzende muß die Lenkberechtigung für die Klasse, für die der Kandidat die Lenkberechtigung beantragt hat, besitzen, wobei eine Lenkberechtigung für die Klasse C zur Teilnahme an Fahrprüfungen für die Klasse D berechtigt.
 (3) Der Fahrprüfer hat dem Kandidaten während der Prüfungsfahrt die zu fahrende Strecke jeweils rechtzeitig anzugeben. Er hat sein Augenmerk besonders darauf zu richten, ob der Kandidat die Betätigungsvorrichtungen richtig handhabt und eine entsprechende Bereitschaft zur Verkehrsanpassung und ausreichendes Verständnis für Partner im Verkehr zeigt sowie Verständnis für die verschiedenen Verkehrslagen besitzt. Hierbei ist insbesondere festzustellen, ob der Kandidat die im § 4 angeführten Vorschriften beim Lenken des Kraftfahrzeuges einzuhalten vermag. Die Weisungen des Fahrprüfers sind so deutlich zu erteilen, daß Mißverständnisse oder Verwechslungen nicht zu erwarten sind. Er darf nur Weisungen erteilen, durch deren Befolgung bei richtigem Verhalten des Kandidaten und anderer Straßenbenützer voraussichtlich eine Gefährdung der Verkehrssicherheit nicht eintreten kann. Die Befolgung eines Auftrages zu einem verbotenen Verhalten darf nicht zu Ungunsten des Kandidaten gewertet werden.
-(4) Im Zuge der praktischen Prüfung hat der Prüfer bei Zweifeln an einer ausreichenden Verkehrssinnbildung des Kandidaten auch konkret während der Prüfungsfahrt unmittelbar vorher erlebte Situationen aus dem Bereich Gefahrenlehre mit dem Kandidaten zu besprechen und die richtigen Verhaltensketten zu hinterfragen. Ist der Kandidat nicht in der Lage, im Gespräch die Zweifel des Prüfers zu beseitigen, so ist der Fahrfehler anzurechnen. Dies gilt auch für Personen, die die Fahrprüfung gemäß § 23 Abs. 3 Z 5 FSG ablegen und die deutsche Sprache nicht oder unzureichend beherrschen und auf die Beiziehung eines Dolmetschers verzichtet haben. Ein zusätzlicher Punkteabzug ist unzulässig. Für dieses Gespräch ist an geeigneter Stelle zu halten. Die Unterbrechung der Prüfungsfahrt darf höchstens fünf Minuten betragen und ist nicht auf die vorgeschriebene Fahrtdauer der Prüfungsfahrt anzurechnen.
-(5) Während der Fahrübungen und der Prüfungsfahrt hat der Fahrprüfer seine Eindrücke vom Verhalten des Kandidaten nachvollziehbar festzuhalten. Am Ende der Prüfung sind Prüfungsdauer und -strecke in das Prüfungsprotokoll gemäß der Anlage einzutragen sowie die Wertung „bestanden“ oder „nicht bestanden“. Im Falle des Nichtbestehens der praktischen Prüfung sind dem Kandidaten die Gründe für sein Nichtbestehen zu erläutern und ihm ein Durchschlag des Prüfungsprotokolls auszuhändigen.
+(4) Im Zuge der praktischen Prüfung hat der Prüfer bei Zweifeln an einer ausreichenden Verkehrssinnbildung des Kandidaten auch konkret während der Prüfungsfahrt unmittelbar vorher erlebte Situationen aus dem Bereich Gefahrenlehre mit dem Kandidaten zu besprechen und die richtigen Verhaltensketten zu hinterfragen. Ist der Kandidat nicht in der Lage, im Gespräch die Zweifel des Prüfers zu beseitigen, so ist der Fahrfehler anzurechnen. Dies gilt auch für Personen, die die Fahrprüfung gemäß § 23 Abs. 3 Z 5 FSG ablegen und die deutsche Sprache nicht oder unzureichend beherrschen und auf die Beiziehung eines Dolmetschers verzichtet haben. Für dieses Gespräch ist an geeigneter Stelle zu halten. Die Unterbrechung der Prüfungsfahrt darf höchstens fünf Minuten betragen und ist nicht auf die vorgeschriebene Fahrtdauer der Prüfungsfahrt anzurechnen.
+(5) Während der Fahrübungen und der Prüfungsfahrt hat der Fahrprüfer seine Eindrücke vom Verhalten des Kandidaten nachvollziehbar festzuhalten. Am Ende der Prüfung sind Prüfungsdauer und -strecke in das Prüfungsprotokoll gemäß der Anlage einzutragen sowie die Wertung „bestanden” oder „nicht bestanden”. Im Falle des Nichtbestehens der praktischen Prüfung sind dem Kandidaten die Gründe für sein Nichtbestehen zu erläutern und ihm ein Durchschlag des Prüfungsprotokolls auszuhändigen.
 (6) Die praktische Fahrprüfung darf vorzeitig abgebrochen werden:
 - 1. wenn der Kandidat durch seine Verhaltensweise (Verletzung von grundlegenden Verkehrsregeln) andere Verkehrsteilnehmer auf schwere Weise gefährdet hat oder eine solche Situation nur durch das Eingreifen des neben dem Kandidaten Sitzenden verhindert werden konnte;
 - 2. wenn sich die Gefährdung konkret ausgewirkt hat (Zusammenstoß);
 - 3. wenn berechtigte Zweifel an der gesundheitlichen Eignung bestehen;
 - 4. wenn der Kandidat es verlangt;
 - 5. zusätzlich bei Prüfungen für die Klasse A: wenn der Kandidat im Langsamfahrbereich stürzt oder so schwere Fahrfehler begeht, daß seine persönliche Sicherheit beim Fahren im Verkehr gefährdet erscheinen muß.
-(7) Die praktische Fahrprüfung ist abzubrechen, wenn dem Kandidaten nicht zugemutet werden kann, die Fahrt wegen eines unvorhergesehenen Ereignisses, wie etwa unverschuldeter Unfall, Witterungseinflüsse, Fahrzeugdefekt u. dgl., fortzusetzen. In diesem Fall kann der Kandidat bei der folgenden praktischen Prüfung verlangen, nur das Fahren im Verkehr zu wiederholen und die Ergebnisse der abgebrochenen Prüfung in den anderen Punkten angerechnet zu bekommen.
-(8) An der Prüfungsfahrt hat eine Lehrperson der Fahrschule, an der der Kandidat ausgebildet worden ist, teilzunehmen. Bei Kandidaten, die gemäß §§ 122 bis 122b KFG 1967 oder § 19 FSG ausgebildet wurden, haben der Ausbildner oder ein Begleiter teilzunehmen.
+(7) Die praktische Fahrprüfung ist abzubrechen, wenn dem Kandidaten nicht zugemutet werden kann, die Fahrt wegen eines unvorhergesehenen Ereignisses, wie etwa unverschuldeter Unfall, Witterungseinflüsse, Fahrzeugdefekt u. dgl., fortzusetzen. In diesem Fall kann der Kandidat bei der folgenden praktischen Prüfung verlangen, nur das Fahren im Verkehr zu wiederholen, falls die Überprüfungen am Fahrzeug und die Fahrübungen gemäß § 11 Abs. 4 Z 1 und 2 FSG abgelegt wurden.
+(8) An der Prüfungsfahrt hat eine Lehrperson der Fahrschule, an der der Kandidat ausgebildet worden ist, teilzunehmen. Bei Kandidaten, die gemäß §§ 122, 122a KFG 1967 oder § 19 FSG ausgebildet wurden, haben entweder eine Lehrperson der Fahrschule oder der Ausbildner oder ein Begleiter teilzunehmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12040337","since":"1998-04-01","amended_by":"BGBl. II Nr. 111/1998"} -->
+<!-- {"label":"§ 7","id":"NOR40010443","since":"2000-08-03","amended_by":"BGBl. II Nr. 246/2000"} -->
 
 **Prüfungsfahrzeuge**
 § 7. (1) Fahrzeuge, auf denen die Fahrprüfung abgelegt wird, müssen den nachstehenden Mindesterfordernissen genügen:
@@ -126,7 +127,7 @@ jeweils für Motor, Kraftübertragung, elektrische Anlagen, Rahmen, Aufbauten, F
 2. Klasse B: vierrädrige Fahrzeuge der Klasse B, mit einer Bauartgeschwindigkeit von mindestens 100 km/h;
 2.1. Klasse B+E: Fahrzeugkombinationen, bestehend aus
 - a) einem Prüfungsfahrzeug der Klasse B gemäß Z 2 und
-- b) einem Anhänger mit einer zulässigen Gesamtmasse von mindestens 1 000 kg und einer Beladung von 90 vH der höchsten zulässigen Gesamtmasse. Der Anhänger darf überdies nicht vom Berechtigungsumfang des jeweiligen Prüfungsfahrzeuges der Klasse B umfaßt sein.
+- b) einem Anhänger mit einer zulässigen Gesamtmasse von mindestens 1 000 kg und einer Beladung von mindestens 40% der zulässigen Nutzlast, wobei das Gesamtgewicht jedoch mindestens 500 kg betragen muss. Der Anhänger darf überdies nicht vom Berechtigungsumfang des jeweiligen Prüfungsfahrzeuges der Klasse B umfasst sein.
 - 3. Klasse C: Fahrzeuge der Klasse C mit
   - a) einer zulässigen Gesamtmasse von mindestens 10 000 kg,
   - b) einer Länge von mindestens 7 m,
@@ -153,16 +154,17 @@ jeweils für Motor, Kraftübertragung, elektrische Anlagen, Rahmen, Aufbauten, F
 (3) Die praktische Prüfung für die Klasse G ist auf dem Fahrzeug dieser Klasse, das der Kandidat nach Erwerb der Lenkberechtigung voraussichtlich häufig lenken wird, oder auf einem gleichartigen Fahrzeug abzunehmen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12157991","since":"1997-11-01"} -->
+<!-- {"label":"§ 8","id":"NOR40010448","since":"2000-08-03","amended_by":"BGBl. II Nr. 246/2000"} -->
 
 **2. Abschnitt**
 **Fahrprüfer**
 **Bestellung**
-§ 8. (1) Der Landeshauptmann hat auf Antrag zur Begutachtung der fachlichen Befähigung von Personen, Kraftfahrzeuge zu lenken, Fahrprüfer (Sachverständige) zu bestellen.
+§ 8. (1) Der Landeshauptmann hat zur Begutachtung der fachlichen Befähigung von Personen, Kraftfahrzeuge zu lenken, Fahrprüfer (Sachverständige) zu bestellen.
 (2) Fahrprüfer dürfen praktische Fahrprüfungen nur für jene Fahrzeugklassen abnehmen, für die sie selbst eine gültige Lenkberechtigung besitzen, wobei eine Lenkberechtigung für die Klasse C auch zur Abnahme von Prüfungen für die Klasse D berechtigt. Für die Abnahme der praktischen Fahrprüfung für die Klasse F genügt eine Lenkberechtigung für die Klasse B. Im Bestellungsdekret ist festzuhalten, für welche Klassen der Fahrprüfer die Fahrprüfung abnehmen darf.
 (3) Abs. 2 erster Satz gilt jedoch nicht für Fahrprüfer der Klassen C und D, die
 - 1. bereits gemäß § 126 KFG 1967 als Sachverständige für diese Klassen bestellt sind oder
 - 2. eine Lenkberechtigung für die Klassen C, C+E, D oder D+E durchgehend über einen Zeitraum von mehr als 15 Jahren besessen haben und praktische Fahrprüfungen für die Fahrzeugklassen C, C+E, D oder D+E über mehr als einen Bestellungszeitraum abgenommen haben.
+(4) Abs. 2 erster Satz gilt jedoch nicht für Fahrprüfer der Klasse A, die bereits gemäß § 126 KFG 1967 als Sachverständige für diese Klasse bestellt sind.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12158905","since":"1998-04-01","amended_by":"BGBl. II Nr. 111/1998"} -->
@@ -217,31 +219,31 @@ jeweils für Motor, Kraftübertragung, elektrische Anlagen, Rahmen, Aufbauten, F
 (2) Bei Verdacht auf schwere Unzulänglichkeiten bei der Abnahme einer praktischen Fahrprüfung durch einen Fahrprüfer oder wenn seine Prüfungsprotokolle mangelhaft begründet sind, ist der Fahrprüfer vom Landeshauptmann auf seine Eignung zu überprüfen und allenfalls seiner Funktion zu entheben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12158907","since":"1998-04-01","amended_by":"BGBl. II Nr. 111/1998"} -->
+<!-- {"label":"§ 14","id":"NOR40010449","since":"2000-08-03","amended_by":"BGBl. II Nr. 246/2000"} -->
 
 **3. Abschnitt**
 **Zulassung zur Fahrprüfung und Gebühren**
 **Zulassung zur praktischen Fahrprüfung**
-§ 14. (1) Zur Fahrprüfung wird nur ein Kandidat zugelassen, der folgende Nachweise erbringt:
-- 1. anläßlich der Anmeldung zur praktischen Fahrpüfung (Anm.: richtig: Fahrprüfung) die Entrichtung der Prüfungsgebühr gemäß § 15 Abs. 1 bei der Behörde oder bei der vom Landeshauptmann dafür bestellten Stelle;
-- 2. für die praktische Fahrprüfung den Nachweis der Identität gegenüber dem Fahrprüfer
+§ 14. (1) Zur theoretischen und praktischen Fahrprüfung ist ein Kandidat nur zuzulassen, wenn er seine Identität gegenüber dem Fahrprüfer oder der Aufsichtsperson und die Entrichtung der Prüfungsgebühr gemäß § 15 Abs. 1 nachweist. Die Behörde kann jedoch nach Maßgabe der technischen und organisatorischen Möglichkeiten gestatten, die Entrichtung der Prüfungsgebühr erst anlässlich der Ausfolgung des Führerscheines nachzuweisen; wird in einem solchen Fall die Prüfungsgebühr nicht ohne weiteres entrichtet, so ist sie von der Behörde vorzuschreiben.
 (2) Zur praktischen Fahrprüfung für die Klassen B+E, C+E, D+E oder für die Unterklasse C1+E ist nur zuzulassen, wer die praktische Fahrprüfung für die Klasse oder Unterklasse des Zugfahrzeuges bestanden hat.
 (3) (Anm.: aufgehoben durch BGBl. II Nr. 111/1998)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12158909","since":"1998-04-01","amended_by":"BGBl. II Nr. 111/1998"} -->
+<!-- {"label":"§ 15","id":"NOR40010450","since":"2000-08-03","amended_by":"BGBl. II Nr. 246/2000"} -->
 
 **Prüfungsgebühr**
 § 15. (1) Die Prüfungsgebühr beträgt
-1. für die praktische Fahrprüfung für die Klassen A, B, B+E, F und G je Klasse ................................. 450 S 2. für die praktische Fahrprüfung für die Klassen C (C1), D,
-C+E, C1+E und D+E je Klasse oder Unterklasse ........... 700 S
-(2) Sagt der Prüfungswerber sein Antreten zur Fahrprüfung nicht spätestens 48 Stunden, wobei Sonn- und Feiertage nicht mitgerechnet werden, vor dem angesetzten Prüfungstermin bei der Behörde oder der vom Landeshauptmann bestellten Stelle ab, so werden 50 vH der eingezahlten Prüfungsgebühr einbehalten, die restlichen 50 vH werden auf die Prüfungsgebühr für eine spätere Prüfung angerechnet. Ebenso werden 50 vH der eingezahlten Prüfungsgebühr auf die Prüfungsgebühr für eine spätere Prüfung angerechnet, wenn ein Abbruch der praktischen Fahrprüfung aus den in § 6 Abs. 7 genannten Gründen erfolgt ist.
+| 1. | für theoretische Fahrprüfung je Antritt | 100 S |
+| 2. | für die praktische Fahrprüfung für die Klassen A, B, B+E, F und G je Klasse | 450 S |
+| 3. | für die praktische Fahrprüfung für die Klassen C (C1), D, C+E, C1+E und D+E je Klasse oder Unterklasse | 700 S |
+(2) Sagt der Prüfungswerber sein Antreten zur praktischen Fahrprüfung nicht spätestens 48 Stunden, wobei Sonn- und Feiertage nicht mitgerechnet werden, vor dem angesetzten Prüfungstermin bei der Behörde oder der vom Landeshauptmann bestellten Stelle ab, so sind 50 vH der in Abs. 1 Z 2 und 3 genannten Prüfungsgebühr einzuheben oder einzubehalten. Ebenso sind 50 vH der in Abs. 1 Z 2 und 3 genannten Prüfungsgebühr zu entrichten oder einzubehalten, wenn ein Abbruch der praktischen Fahrprüfung aus den in § 6 Abs. 7 genannten Gründen erfolgt ist.
 (3) Aus den Prüfungsgebühren hat die Behörde oder die vom Landeshauptmann bestellte Stelle zu vergüten:
 - 1. Für die Gutachtertätigkeit:
-  - a) einem Fahrprüfer, der dem Personalstand einer Gebietskörperschaft angehört, nicht im Ruhestand ist und die Fahrprüfungen während seiner regelmäßigen Wochendienstzeit abnimmt, 25 vH der in Abs. 1 genannten Beträge, wobei der Gesamtbetrag für die Gutachtertätigkeit jährlich 80.000 S nicht überschreiten darf;
-  - b) einem Fahrprüfer, der nicht dem Personalstand einer Gebietskörperschaft angehört oder zwar diesem angehört, aber die Fahrprüfungen in seiner Freizeit abnimmt, 90 vH der in Abs. 1 genannten Beträge;
+  - a) einem Fahrprüfer, der dem Personalstand einer Gebietskörperschaft angehört, nicht im Ruhestand ist und die Fahrprüfungen während seiner regelmäßigen Wochendienstzeit abnimmt, 25 vH der in Abs. 1 Z 2 und 3 genannten Beträge, wobei der Gesamtbetrag für die Gutachtertätigkeit jährlich 80.000 S nicht überschreiten darf;
+  - b) einem Fahrprüfer, der nicht dem Personalstand einer Gebietskörperschaft angehört oder zwar diesem angehört, aber die Fahrprüfungen in seiner Freizeit abnimmt, 90 vH der in Abs. 1 Z 2 und 3 genannten Beträge;
 - 2. für den Zeitaufwand einem Fahrprüfer gemäß Z 1 lit. b 25 vH der gemäß Abs. 2 verfallenen Prüfungsgebühr;
-- 3. für die entgangenen Dienstleistungen eines Fahrprüfers, der die Tätigkeit während seiner Dienstzeit ausübt, der Gebietskörperschaft, der dieser angehört, 65 vH der Gebühren der in Abs. 1 genannten Beträge.
+- 3. für die entgangenen Dienstleistungen eines Fahrprüfers, der die Tätigkeit während seiner Dienstzeit ausübt, der Gebietskörperschaft, der dieser angehört, 65 vH der Gebühren der in Abs. 1 Z 2 und 3 genannten Beträge;
+- 4. für die Aufsicht über die theoretische Prüfung der Aufsichtsperson 20 vH der Gebühr gemäß Abs. 1 Z 1.
 (4) Für die Deckung des Aufwandes (Organisation, Gebührenabrechnung, Fahrprüferbestellung, Fahrprüferfortbildung) stehen dem Landeshauptmann oder der von diesem hiefür bestellten Stelle diejenigen Gebührenanteile zu, die nicht gemäß Abs. 3 anderweitig zuzuordnen sind, einschließlich der verfallenen Prüfungsgebühren.
 
 ## § 17
@@ -261,6 +263,6 @@ C+E, C1+E und D+E je Klasse oder Unterklasse ........... 700 S
 (4) § 16 dieser Verordnung tritt mit Ablauf des 31. Juli 1998 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12158002","since":"1997-11-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40010452","since":"2000-08-03","amended_by":"BGBl. II Nr. 246/2000"} -->
 
 (Anm.: Formular (Prüfungsprotokoll) nicht darstellbar)
