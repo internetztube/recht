@@ -179,6 +179,13 @@ Nach Antritt der Reise ist der Schiffsmann verpflichtet, bis zur Beendigung der 
 Wird das Dienstverhältnis vor der Ankunft des Schiffes am Bestimmungsorte während der Reise aufgehoben, so hat der Schiffsmann Anspruch auf die Kosten der Rückreise nach dem Orte, an welchem er in Dienst getreten ist. Diese Bestimmung findet keine Anwendung, wenn der Schiffsmann sich einer Handlung schuldig gemacht hat, welche geeignet ist, seine sofortige Entlassung zu rechtfertigen.
 Ist ein die sofortige Entlassung rechtfertigender Grund nicht vorhanden, so kann der Schiffsmann zwar jederzeit seines Dienstes enthoben werden, jedoch unbeschadet seiner Entschädigungsansprüche für die Zeit bis zum Ende der vertragsmäßigen Dauer des Dienstverhältnisses oder bis zum Ablaufe der Kündigungsfrist.
 
+## § 26
+<!-- {"label":"§ 26","id":"NOR12144098","since":"1990-07-28","amended_by":"BGBl. Nr. 459/1990"} -->
+
+**Vierter Abschnitt.**
+**Frachtgeschäft.**
+§ 26. Auf das Frachtgeschäft zur Beförderung von Gütern auf Flüssen und sonstigen Binnengewässern finden die Vorschriften der §§ 425 bis 427, 430 bis 436, 439, 440 bis 443, 445 bis 451 des Handelsgesetzbuchs Anwendung.
+
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12144099","since":"1940-01-01"} -->
 
