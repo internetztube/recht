@@ -116,7 +116,7 @@ language_status: "official"
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40007924","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 14","id":"NOR40007758","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -607,7 +607,7 @@ Tarifpost
 (3) Rechtsgeschäfte, die unter das Erbschafts- und Schenkungssteuergesetz, Grunderwerbsteuergesetz, Kapitalverkehrsteuergesetz (I. Teil Gesellschaftsteuer und II. Teil Wertpapiersteuer), Versicherungssteuergesetz oder Beförderungssteuergesetz fallen, sind von der Gebührenpflicht ausgenommen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12057831","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 16","id":"NOR40007951","since":"2000-06-01","amended_by":"BGBl. I Nr. 29/2000"} -->
 
 § 16. (1) Die Gebührenschuld entsteht, wenn die Urkunde über das Rechtsgeschäft im Inland errichtet wird,
 - 1. bei zweiseitig verbindlichen Rechtsgeschäften,
@@ -617,9 +617,9 @@ Tarifpost
   - a) wenn die Urkunde nur von dem unterzeichnet wird, der sich verbindet, im Zeitpunkte der Aushändigung (Übersendung) der Urkunde an den Berechtigten oder dessen Vertreter;
   - b) wenn die Urkunde auch von dem Berechtigten unterzeichnet wird, im Zeitpunkte der Unterzeichnung.
 (2) Wird über ein Rechtsgeschäft eine Urkunde im Ausland errichtet, so entsteht die Gebührenschuld,
-- 1. wenn mindestens eine Partei des Rechtsgeschäftes im Inland einen Wohnsitz (gewöhnlichen Aufenthalt), ihre Geschäftsleitung oder ihren Sitz hat oder eine inländische Betriebsstätte unterhält und
+- 1. wenn die Parteien des Rechtsgeschäftes im Inland einen Wohnsitz (gewöhnlichen Aufenthalt), ihre Geschäftsleitung oder ihren Sitz haben oder eine inländische Betriebsstätte unterhalten und
   - a) das Rechtsgeschäft eine im Inland befindliche Sache betrifft oder
-  - b) eine Partei im Inland zu einer Leistung auf Grund des Rechtsgeschäftes, ausgenommen das Rechtsgeschäft betrifft eine im Ausland befindliche Sache und eine Partei hat im Inland weder einen Wohnsitz (gewöhnlichen Aufenthalt), noch ihre Geschäftsleitung oder ihren Sitz oder eine Betriebsstätte, berechtigt oder verpflichtet ist, in dem für im Inland errichtete Urkunden maßgeblichen Zeitpunkt; wenn jedoch die in lit. a oder lit. b bezeichneten Erfordernisse erst im Zeitpunkt der Errichtung eines Zusatzes oder Nachtrages erfüllt sind, in diesem Zeitpunkt; im übrigen
+  - b) eine Partei im Inland zu einer Leistung auf Grund des Rechtsgeschäftes berechtigt oder verpflichtet ist, in dem für im Inland errichtete Urkunden maßgeblichen Zeitpunkt; wenn jedoch die in lit. a oder lit. b bezeichneten Erfordernisse erst im Zeitpunkt der Errichtung eines Zusatzes oder Nachtrages erfüllt sind, in diesem Zeitpunkt, im übrigen
 - 2. wenn die Urkunde (beglaubigte Abschrift) in das Inland gebracht wird und entweder
   - a) das Rechtsgeschäft ein in Z 1 lit. a oder lit. b bezeichnetes Erfordernis erfüllt, im Zeitpunkt der Einbringung der Urkunde in das Inland, oder
   - b) auf Grund des Rechtsgeschäftes im Inland eine rechtserhebliche Handlung vorgenommen oder von der Urkunde (Abschrift) ein amtlicher Gebrauch gemacht wird, mit der Vornahme dieser Handlungen.
@@ -755,7 +755,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40007759","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 33","id":"NOR40007952","since":"2000-06-01","amended_by":"BGBl. I Nr. 29/2000"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost 1
@@ -830,6 +830,7 @@ dargeliehenen Sache .................................... 0,8 v.H.
 - 2. Darlehensverträge gegen Faustpfand mit Pfandleihanstalten;
 - 3. Darlehensverträge, die den Voraussetzungen für die Gebührenfreiheit von Kreditverträgen gemäß § 33 Tarifpost 19 Abs. 4 sinngemäß entsprechen.
 (3) Erklärt der Darlehensschuldner in der Darlehensurkunde, die dargeliehenen Sachen erhalten zu haben, so wird bei Erhebung der Gebühr vermutet, daß der Darlehensvertrag gültig zustande gekommen ist; diese Vermutung kann durch die Einrede der nicht erfolgten Zuzählung der Darlehensvaluta nicht widerlegt werden.
+(3a) Wird über einen Darlehensvertrag eine Urkunde im Ausland errichtet, so entsteht die Gebührenschuld - abweichend von § 16 Abs. 2 Z 1 - in den für im Inland errichtete Urkunden maßgeblichen Zeitpunkt, wenn mindestens eine Partei des Darlehensvertrages im Inland einen Wohnsitz (gewöhnlichen Aufenthalt), ihre Geschäftsleitung oder ihren Sitz hat oder eine inländische Betriebsstätte unterhält und eine Partei im Inland zu einer Leistung auf Grund des Darlehensvertrages berechtigt oder verpflichtet ist; wenn jedoch dieses Erfordernis erst im Zeitpunkt der Errichtung eines Zusatzes oder Nachtrages erfüllt ist, in diesem Zeitpunkt.
 (4) Wurde über das Darlehen eines Gesellschafters an seine Gesellschaft keine Urkunde in einer für das Entstehen der Gebührenpflicht maßgeblichen Weise errichtet, so gelten die nach den abgabenrechtlichen Vorschriften im Inland zu führenden Bücher und Aufzeichnungen des Darlehensschuldners, in die das Darlehen aufgenommen wurde, als Urkunde. Der Darlehensschuldner hat die Gebühr selbst zu berechnen und innerhalb von drei Monaten nach dem Entstehen der Gebührenschuld bei dem Finanzamt, in dessen Amtsbereich sich die Geschäftsleitung des Darlehensschuldners befindet, zu entrichten. Ein Auszug aus den Büchern oder Aufzeichnungen ist innerhalb derselben Frist an dieses Finanzamt zu übersenden. Die Übersendung gilt als Gebührenanzeige gemäß § 31.
 (5) Bei Umschuldungen von Darlehensverträgen ist § 33 Tarifpost 19 Abs. 5 sinngemäß anzuwenden.
 Tarifpost 9
@@ -977,7 +978,8 @@ vereinbarten Kreditsumme,
 während einer bis zu fünf Jahren vereinbarten Dauer des
 Kreditvertrages mehrmals verfügen kann .................. 0,8 v.H.;
 2. im übrigen ......................................... 1,5 v.H.
-(2) Auf Kreditverträge von Gesellschaftern an ihre Gesellschaft sowie auf Kreditverträge mit Kreditgebern, die im Inland weder einen Wohnsitz oder den gewöhnlichen Aufenthalt noch ihre Geschäftsleitung oder ihren Sitz haben, sind die Bestimmungen des § 33 Tarifpost 8 Abs. 4 sinngemäß anzuwenden.
+(2) Auf Kreditverträge von Gesellschaftern an ihre Gesellschaft sind die Bestimmungen des § 33 Tarifpost 8 Abs. 4 sinngemäß anzuwenden.
+(2a) Wird über einen Kreditvertrag eine Urkunde im Ausland errichtet, ist § 33 TP 8 Abs. 3a sinngemäß anzuwenden.
 (3) 1. Den Kreditverträgen stehen die im Rahmen des Factoringgeschäftes (§ 1 Abs. 2 Z 12 KWG) getroffenen Vereinbarungen über die Gewährung eines Rahmens für die Inanspruchnahme von Anzahlungen gleich.
 2. Urkunden über Kreditauftragsverträge, durch die der Auftragnehmer verpflichtet wird, einem Dritten im eigenen Namen und auf eigene Rechnung Kredit zu gewähren, gelten als Urkunden über den Kreditvertrag mit dem aus dem Kreditverhältnis Begünstigten.
 (4) Gebührenfrei sind:
@@ -1021,14 +1023,10 @@ Zessionen
 (2) Der Gebühr unterliegen nicht:
 - 1. Zessionen an Gebietskörperschaften zur Sicherung rückständiger öffentlicher Abgaben;
 - 2. Zessionen von Forderungen zwischen Kreditinstituten, der Oesterreichischen Nationalbank und den Bausparkassen sowie Zessionen von Forderungen gegen Gebietskörperschaften zwischen den genannten Instituten einerseits und Versicherungsunternehmen oder Pensionskassen im Sinne des Pensionskassengesetzes andererseits;
-- 3. Zessionen von
-Forderungen zur Erfüllung eines Factoringvertrages, in dem eine gemäß § 33 Tarifpost 19 Abs. 3 gebührenpflichtige Rahmenvereinbarung getroffen wurde;
-- 4. Zessionen der Exporteure von Forderungen aus
-Ausfuhrgeschäften, soweit dafür der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat oder wenn die Forderungen an Personen zediert werden, die im Inland weder einen Wohnsitz (gewöhnlichen Aufenthalt), noch ihre Geschäftsleitung oder ihren Sitz oder eine Betriebsstätte haben und darüber eine Urkunde im Ausland errichtet wird;
-- 5. Zessionen von Forderungen, für die der Bundesminister für
-Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat, an den Bund nach Eintritt eines Haftungsfalles;
-- 6. Abtretungen von Anteilen an einer Gesellschaft mit
-beschränkter Haftung, Übertragungen von Geschäftsanteilen an einer Erwerbs- und Wirtschaftsgenossenschaft und Übertragungen der mit der Stellung eines Gesellschafters einer Personengesellschaft verbundenen Rechte und Pflichten.
+- 3. Zessionen von Forderungen zur Erfüllung eines Factoringvertrages, in dem eine gemäß § 33 Tarifpost 19 Abs. 3 gebührenpflichtige Rahmenvereinbarung getroffen wurde;
+- 4. Zessionen der Exporteure von Forderungen aus Ausfuhrgeschäften, soweit dafür der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat;
+- 5. Zessionen von Forderungen, für die der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat, an den Bund nach Eintritt eines Haftungsfalles;
+- 6. Abtretungen von Anteilen an einer Gesellschaft mit beschränkter Haftung, Übertragungen von Geschäftsanteilen an einer Erwerbs- und Wirtschaftsgenossenschaft und Übertragungen der mit der Stellung eines Gesellschafters einer Personengesellschaft verbundenen Rechte und Pflichten.
 Tarifpost 22
 Wechsel
 (1) Im Inland oder Ausland ausgestellte, gezogene und eigene Wechsel, sowohl mit bestimmter Zahlungsfrist als auch auf Sicht oder auf eine bestimmte Zeit nach Sicht unterliegen der Gebühr von 1/8 v. H. der Wechselsumme.
@@ -1061,7 +1059,7 @@ Wechsel
 (4) Bescheide, mit denen die Bewilligung zur Selbstberechnung der Hundertsatzgebühren gemäß § 3 Abs. 4 erteilt worden sind und die dem § 33 Tarifpost 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/1999 entgegenstehen, verlieren insoweit mit dessen Inkrafttreten ihre Wirkung.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40007760","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 37","id":"NOR40007953","since":"2000-06-01","amended_by":"BGBl. I Nr. 29/2000"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
@@ -1069,6 +1067,7 @@ Wechsel
 (4) §§ 3 Abs. 2 Z 1, 3 und 4; 9 Abs. 1; 14 Tarifpost 6 Abs. 5 Z 24, Tarifpost 8, 9 und 16, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 92/1999, treten mit 1. Juli 1999 in Kraft und sind auf alle Sachverhalte anzuwenden, bei denen die Eingabe um Ausstellung der betreffenden Schrift oder um Vornahme der betreffenden Amtshandlung nach dem 30. Juni 1999 eingebracht wird. § 3 Abs. 2 Z 2 tritt mit 1. Jänner 2000 in Kraft. § 14 Tarifpost 9 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 92/1999 ist auf alle Sachverhalte anzuwenden, bei denen die Eingabe um Ausstellung der betreffenden Schrift oder um Vornahme der betreffenden Amtshandlung vor dem 1. Juli 1999 eingebracht wird.
 (5) § 16 Abs. 2 Z 1 sowie § 33 Tarifpost 21 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 treten mit 1. Jänner 2000 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 31. Dezember 1999 verwirklicht werden.
 (6) § 14 Tarifpost 9 Abs. 1, 2 und 5 sowie Tarifpost 16 Abs. 1 bis 3 und 5, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000, treten mit 1. Juni 2000 in Kraft und sind auf alle Sachverhalte anzuwenden, bei denen die Eingabe um Ausstellung der betreffenden Schrift oder um Vornahme der betreffenden Amtshandlung nach dem 31. Mai 2000 eingebracht wird. § 14 Tarifpost 9 Abs. 1, 2 und 5 sowie Tarifpost 16 Abs. 1 bis 3 und 5, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 26/2000, sind letztmalig auf Sachverhalte anzuwenden, bei denen die Eingabe um Ausstellung der betreffenden Schrift oder um Vornahme der betreffenden Amtshandlung vor dem 1. Juni 2000 eingebracht wird.
+(6) § 14 Tarifpost 6 Abs. 5 Z 26 und Tarifpost 14 Abs. 2 Z 24 treten mit 1. Juli 2000 in Kraft und sind auf alle Sachverhalte anzuwenden, in denen die Gebührenschuld nach dem 30. Juni 2000 entsteht.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
