@@ -13,7 +13,7 @@ language_status: "official"
 # Studienstandortverordnung Universität Salzburg
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40019276","since":"2001-09-01","amended_by":"BGBl. II Nr. 259/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40032243","since":"2002-06-25","amended_by":"BGBl. II Nr. 231/2002"} -->
 
 §1. An der Universität Salzburg werden eingerichtet:
 (1) An der Geisteswissenschaftlichen Fakultät:
@@ -39,6 +39,34 @@ Kommunikations-
 wissenschaft”,
 abgekürzt jeweils
 “Mag. Komm.”
+____________________________________________________________________
+Deutsche Bakkalaureats- 6 “Bakkalaurea der
+Philologie studium Germanistik Philosophie” bzw.
+“Bakkalaureus der
+Philosophie”,
+abgekürzt jeweils
+“Bakk. phil.”
+____________________________________________________________________
+Magisterstudium 3 “Magistra der
+Germanistik Philosophie”
+bzw. “Magister der
+Philosophie”,
+abgekürzt jeweils
+“Mag. phil.”
+____________________________________________________________________
+Klassische Bakkalaureats- 6 “Bakkalaurea der
+Philologie - studium Philosophie” bzw.
+Griechisch Antike Literatur-, “Bakkalaureus der
+Geistes- und Philosophie”,
+Rezeptionsgeschichte abgekürzt jeweils
+“Bakk. phil.”
+____________________________________________________________________
+Klassische Magisterstudium 3 “Magistra der
+Philologie - Antike Literatur-, Philosophie” bzw.
+Latein Geistes- und “Magister der
+Rezeptionsgeschichte Philosophie”,
+abgekürzt jeweils
+“Mag. phil.”.
 ____________________________________________________________________
 (2) An der Naturwissenschaftlichen Fakultät:
 ___________________________________________________________________
