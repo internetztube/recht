@@ -13,7 +13,7 @@ language_status: "official"
 # Eisenbahn-ArbeitnehmerInnenschutzverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40002127","since":"2000-01-01","amended_by":"BGBl. II Nr. 444/1999"} -->
+<!-- {"label":"§ 1","id":"NOR40049799","since":"2004-02-13","amended_by":"BGBl. II Nr. 80/2004"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -22,7 +22,9 @@ language_status: "official"
 (2) Die Bestimmungen der Arbeitsstättenverordnung, BGBl. II Nr. 368/1998, gelten für die unter Abs. 1 angeführten Betriebe und Tätigkeiten, soweit diese Verordnung keine Abweichungen festlegt.
 (3) Für Betriebe und Tätigkeiten, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen, gelten für Bauarbeiten im Bereich von Gleisen von Haupt- und Nebenbahnen, Straßenbahnen und Anschlußbahnen gemäß § 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, die Bauarbeiterschutzverordnung 1994, BGBl. Nr. 340, und die Bestimmungen des 3. Abschnittes dieser Verordnung, soweit der
 4. Abschnitt dieser Verordnung keine Abweichungen vorsieht.
-(4) Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen (beispielsweise Arbeitgeber, Arbeitnehmer) gilt die gewählte Form für beide Geschlechter.
+(4) Die Bestimmungen des Anhangs 3 (Handzeichen) der Kennzeichnungsverordnung, BGBl. II Nr. 101/1997, gelten für die unter Abs. 1 angeführten Betriebe und Tätigkeiten, soweit der
+5. Abschnitt dieser Verordnung keine Abweichungen vorsieht.
+(5) Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen (beispielsweise Arbeitgeber, Arbeitnehmer) gilt die gewählte Form für beide Geschlechter.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40001329","since":"2000-01-01"} -->
@@ -403,39 +405,38 @@ Erforderlichenfalls sind zusätzliche betriebliche Maßnahmen vorzusehen.
 § 36. Werden Bauarbeiten in der Nähe des Gefahrenraumes von Gleisen durchgeführt, bei denen Arbeitnehmer oder Arbeitsmittel in den Gefahrenraum der Gleise geraten können, so sind die erforderlichen Maßnahmen gemäß §§ 25, 26 und 32 durchzuführen. Soweit dies möglich ist, ist ein Eindringen in den Gefahrenraum der Gleise durch technische Maßnahmen zu verhindern.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40002128","since":"2000-01-01","amended_by":"BGBl. II Nr. 444/1999"} -->
+<!-- {"label":"§ 37","id":"NOR40049802","since":"2004-02-13","amended_by":"BGBl. II Nr. 80/2004"} -->
 
 **5. Abschnitt**
+**Kennzeichnung**
+**Signale**
+§ 37. (1) Zur Regelung des Eisenbahnbetriebes auf Haupt- und Nebenbahnen gemäß § 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, sowie Anschlussbahnen gemäß § 7 des Eisenbahngesetzes 1957, BGBl. Nr. 60, sind die Signale gemäß Anlage 1 der Eisenbahnverordnung 2003, BGBl. II Nr. 209/2003, zu verwenden.
+(2) Zur Regelung des Straßenbahnbetriebes auf Straßenbahnen gemäß § 5 Abs. 1 und Abs. 2 des Eisenbahngesetzes 1957, BGBl. Nr. 60, sind die Signale Sh 3b, Sh 3c, Vb 1, Vb 2 und Vb 3 gemäß Anlage 2 der Straßenbahnverordnung 1999, BGBl. II Nr. 76/2000, zu verwenden.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40049800","since":"2004-02-13","amended_by":"BGBl. II Nr. 80/2004"} -->
+
+**6. Abschnitt**
 **Schlußbestimmungen**
 **Übergangsbestimmungen**
-§ 37. (1) Die Bestimmungen der § 5 Abs. 1 erster Satz, Abs. 2, Abs. 3 zweiter und dritter Satz und Abs. 4, § 6 Abs. 1 und Abs. 2 erster Satz, § 7 Abs. 6 sowie § 8 gelten nicht für Verkehrswege und Arbeitsplätze im Bereich von Gleisen, für die vor dem 1. Juli 2000 die eisenbahnrechtliche Baugenehmigung gemäß § 36 Abs. 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde. Dies gilt nicht für jene Bestimmungen, denen die genehmigte Ausführung bereits entspricht.
+§ 38. (1) Die Bestimmungen der § 5 Abs. 1 erster Satz, Abs. 2, Abs. 3 zweiter und dritter Satz und Abs. 4, § 6 Abs. 1 und Abs. 2 erster Satz, § 7 Abs. 6 sowie § 8 gelten nicht für Verkehrswege und Arbeitsplätze im Bereich von Gleisen, für die vor dem 1. Juli 2000 die eisenbahnrechtliche Baugenehmigung gemäß § 36 Abs. 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde. Dies gilt nicht für jene Bestimmungen, denen die genehmigte Ausführung bereits entspricht.
 (2) Bei Verkehrswegen und Arbeitsplätzen im Bereich von Gleisen, für die vor dem 1. Juli 2000 die eisenbahnrechtliche Baugenehmigung gemäß § 36 Abs. 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde und deren Ausführung in Abs. 1 angeführten Bestimmungen nicht entspricht, hat der Arbeitgeber durch andere Maßnahmen zu gewährleisten, daß für die Sicherheit und Gesundheit der Arbeitnehmer der gleiche Schutz erreicht wird wie bei Einhaltung der Bestimmungen dieser Verordnung.
 (3) Werden unter Abs. 1 erfaßte Teile von Verkehrswegen oder Arbeitsplätzen im Bereich von Gleisen erneuert oder verändert, so ist die Erneuerung oder Veränderung dieser Teile entsprechend den Bestimmungen dieser Verordnung vorzunehmen.
 (4) Abweichend von Abs. 3 dürfen bei Verkehrswegen und Arbeitsplätzen im Bereich von Gleisen, für die vor dem 1. Juli 2000 die eisenbahnrechtliche Baugenehmigung gemäß § 36 Abs. 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde, Einbauten in den Bedienungsraum erfolgen, wenn
 - 1. diese Einbauten dem Betrieb dienen,
-- 2. der Abstand von bewegten Schienenfahrzeugen mindestens 0,5 m
-beträgt,
-- 3. vorgesorgt ist, daß für die mit den Tätigkeiten an
-**Schienenfahrzeugen zusammenhängenden Tätigkeiten die**
-Geschwindigkeit dieser Schienenfahrzeuge auf höchstens 10 km/h
-beschränkt ist, und
-- 4. vorgesorgt ist, daß im Bereich der Einbauten kein Abspringen
-von bewegten Schienenfahrzeugen erfolgt.
+- 2. der Abstand von bewegten Schienenfahrzeugen mindestens 0,5 m beträgt,
+- 3. vorgesorgt ist, daß für die mit den Tätigkeiten an Schienenfahrzeugen zusammenhängenden Tätigkeiten die Geschwindigkeit dieser Schienenfahrzeuge auf höchstens 10 km/h beschränkt ist, und
+- 4. vorgesorgt ist, daß im Bereich der Einbauten kein Abspringen von bewegten Schienenfahrzeugen erfolgt.
 (5) In Tunneln, für die vor dem 1. Juli 2000 die eisenbahnrechtliche Baugenehmigung gemäß § 36 Abs. 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde und die nicht den Bestimmungen des § 8 entsprechen, müssen ab 1. Jänner 2010 entlang der Tunnelwände durchgehende ebene Standflächen vorhanden sein. Bei eingleisigen Tunneln genügt dies auf einer Seite.
 (6) In Tunneln mit einer Länge von mehr als 100 m, für die vor dem 1. Juli 2000 die eisenbahnrechtliche Baugenehmigung gemäß § 36 Abs. 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde und die nicht den Bestimmungen des § 8 entsprechen, gilt ab 1. Jänner 2010:
-- 1. Entlang der ebenen durchgehenden Standflächen gemäß Abs. 5 muß
-an der Tunnelwand ein Handlauf vorhanden sein.
-- 2. Die Tunnel müssen beleuchtbar sein, wobei in einem Abstand von
-**höchstens 50 m und bei allen Rettungsnischen eine Leuchte als**
-Orientierungshilfe sowie Leuchttaster gemäß § 8 Abs. 5 Z 2
-angebracht sein müssen. Dies gilt nicht für Tunnel bis zu einer
-Länge von 300 m, die durchblickbar sind.
+- 1. Entlang der ebenen durchgehenden Standflächen gemäß Abs. 5 muß an der Tunnelwand ein Handlauf vorhanden sein.
+- 2. Die Tunnel müssen beleuchtbar sein, wobei in einem Abstand von höchstens 50 m und bei allen Rettungsnischen eine Leuchte als Orientierungshilfe sowie Leuchttaster gemäß § 8 Abs. 5 Z 2 angebracht sein müssen. Dies gilt nicht für Tunnel bis zu einer Länge von 300 m, die durchblickbar sind.
 (7) In Tunneln mit einer Länge von mehr als 300 m, für die vor dem 1. Juli 2000 die eisenbahnrechtliche Baugenehmigung gemäß § 36 Abs. 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60, erteilt wurde, müssen ab 1. Jänner 2010 ortsfeste Anschlußmöglichkeiten für elektrisch betriebene Arbeitsmittel gemäß § 8 Abs. 6 vorhanden sein.
 (8) Die Bestimmungen der Abs. 1 bis Abs. 7 gelten auch für tunnelähnliche Bauwerke, beispielsweise Kreuzungsbauwerke.
 (9) Die Bestimmungen der Abs. 5 bis Abs. 7 gelten nicht für Straßenbahnen.
 
-## § 38
-<!-- {"label":"§ 38","id":"NOR40002153","since":"2000-01-01","amended_by":"BGBl. II Nr. 444/1999"} -->
+## § 39
+<!-- {"label":"§ 39","id":"NOR40049801","since":"2004-02-13","amended_by":"BGBl. II Nr. 80/2004"} -->
 
 **Inkrafttreten**
-§ 38. Diese Verordnung tritt mit 1. Jänner 2000 in Kraft.
+§ 39. Diese Verordnung tritt mit 1. Jänner 2000 in Kraft.
