@@ -681,13 +681,14 @@ zu bestellen. Die Sachverständigen müssen für diese Begutachtung besonders ge
 Sie unterstehen dabei in fachlicher Hinsicht der jeweils zuständigen Behörde.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40029626","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 36","id":"NOR40033616","since":"2002-08-14","amended_by":"BGBl. I Nr. 129/2002"} -->
 
 **Sonstige Zuständigkeiten**
 § 36. (1) Der Landeshauptmann ist zuständig für:
 - 1. die Erteilung von Ermächtigungen:
   - a) an Fahrschulen zur Abhaltung von theoretischen Fahrprüfungen gemäß § 11 (Prüfungsstellen),
-  - b) an geeignete Einrichtungen zur Ausstellung des Mopedausweises (§ 31) sowie eines Mopedausweises mit dem Vermerk “vierrädriges Leichtkraftfahrzeug” (§ 31a).
+  - b) an geeignete Einrichtungen zur Ausstellung des Mopedausweises (§ 31) sowie eines Mopedausweises mit dem Vermerk “vierrädriges Leichtkraftfahrzeug” (§ 31a),
+  - c) an Fahrschulen und Vereine gemäß § 4a Abs. 6 Z 1 zur Eintragung der Absolvierung von Perfektionsfahrten, Fahrsicherheitstrainings und verkehrspsychologischen Gruppengesprächen gemäß § 4c Abs. 1 im Zentralen Führerscheinregister, sofern die jeweils durchführende Stelle zur Durchführung dieser Maßnahme berechtigt ist;
 - 2. die Bestellung von Sachverständigen (§ 34).
 Über die gegen Bescheide des Landeshauptmannes eingebrachten Berufungen haben die unabhängigen Verwaltungssenate in den Ländern zu entscheiden.
 (2) Der Bundesminister für Wissenschaft und Verkehr ist zuständig für die Erteilung von Ermächtigungen
@@ -787,7 +788,7 @@ A auf Grund einer Lenkberechtigung für die Gruppe AL erteilt wurde, ist auf Ant
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40030495","since":"2002-05-25","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 43","id":"NOR40033618","since":"2002-08-14","amended_by":"BGBl. I Nr. 129/2002"} -->
 
 **Inkrafttreten und Aufhebung**
 § 43. (1) Dieses Bundesgesetz tritt mit 1. November 1997 in Kraft, sofern in den folgenden Absätzen nichts anderes bestimmt ist.
@@ -802,6 +803,7 @@ A auf Grund einer Lenkberechtigung für die Gruppe AL erteilt wurde, ist auf Ant
 (10) § 37 Abs. 1, § 37 Abs. 3, § 37 Abs. 4, § 37 Abs. 6, § 37 Abs. 7 und § 37a, jeweils in der Fassung BGBl. I Nr. 32/2002, treten mit 1. Jänner 2002 in Kraft.
 (11) § 35 Abs. 1 und § 36 Abs. 1 in der Fassung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, treten mit 1. Juli 2002, jedoch nicht vor dem vierten der Kundmachung des Verwaltungsreformgesetzes 2001 folgenden Monatsersten in Kraft. Die zu diesem Zeitpunkt anhängigen Verfahren sind nach der vorher geltenden Rechtslage weiterzuführen.
 (12) Das Inhaltsverzeichnis, § 1 Abs. 1a, 3, 4 und 6, § 2 Abs. 1 bis 4, § 3 Abs. 3, § 4 Abs. 1 bis 4, 7 und 8, § 5 Abs. 2, 5 und 6, § 6 Abs. 1, § 7, § 8 Abs. 1, 3 bis 6, § 10 Abs. 1 und 4, § 11 Abs. 1, 2, 6, 6a und 7, § 12 Abs. 2 und 3, § 13 Abs. 2, § 15 Abs. 1, § 16, § 17, § 18 Abs. 1, § 19 Abs. 6 bis 10, § 20 Abs. 6, § 21 Abs. 4, § 23 Abs. 1, 3, 5 und 6, § 24 Abs. 1 und 3 bis 5, § 25 Abs. 1 und 3, § 26 Abs. 1, 2 und 4 bis 8, § 27 Abs. 1, § 28, § 30 Abs. 3, § 31 Abs. 1, 3, 3a und 4, § 32 Abs. 1 und 2, § 32a Abs. 4, § 34 Abs. 1, § 36 Abs. 1 und 2, § 37 Abs. 1, 3 und 5, § 37a, § 38 Abs. 1, § 39 Abs. 1, 2 und 5, § 40 Abs. 1, § 41 Abs. 5 und § 43 Abs. 9 jeweils in der Fassung BGBl. I Nr. 81/2002 treten mit 1. Oktober 2002 in Kraft.
+(13) Das Inhaltsverzeichnis, §§ 4a bis 4c, § 22 Abs. 7, § 24 Abs. 3 sowie § 40 Abs. 8 in der Fassung BGBl. I Nr. 129/2002 treten mit 1. Jänner 2003 in Kraft. Verordnungen auf Grund der §§ 4a bis 4c in der Fassung BGBl. I Nr. 129/2002 können bereits von dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 129/2002 folgenden Tag an erlassen werden. Sie dürfen jedoch frühestens mit 1. Jänner 2003 in Kraft treten.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40030497","since":"2002-05-25","amended_by":"BGBl. I Nr. 81/2002"} -->
