@@ -294,6 +294,13 @@ Soweit dieses Gesetz nicht unterscheidet, sind dessen Bestimmungen über die Par
 (1) Für ihre persönlichen Bemühungen kann die Partei wie der Nebenintervenient bei Feststellung der Processkosten eine Vergütung nicht ansprechen. Wenn deren persönliches Erscheinen vor Gericht nothwendig war, und insbesondere wenn die Partei in dem Verfahren vor Bezirksgerichten ohne einen Bevollmächtigten erscheint, ist für den durch Zeitversäumnis etwa entstandenen Schaden, sowie für die Reiseauslagen Ersatz zu leisten.
 (2) Wird eine Partei durch Bevollmächtigte vertreten, welche nicht dem Rechtsanwalts- oder Notariatsstande angehören, so ist der unterliegende Gegner nur zum Ersatze der Stempel- und anderen Staatsgebüren und der durch die Processführung verursachten nothwendigen Barauslagen zu verhalten. Diese Bestimmung gilt jedoch nicht für die Kostenersatzansprüche der durch die Finanzprocuratur vertretenen Parteien; hiebei macht es keinen Unterschied, ob die Finanzprokuratur selbst einschreitet oder durch Verwaltungsbehörden oder Ämter vertreten wird.
 
+## § 43
+<!-- {"label":"§ 43","id":"NOR12020174","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+
+**§. 43.**
+(1) Wenn jede Partei theils obsiegt, theils unterliegt, so sind die Kosten gegeneinander aufzuheben oder verhältnismäßig zu theilen. Der zu ersetzende Theil kann ziffermäßig oder im Verhältnis zum Ganzen bestimmt werden. Die von der Partei getragenen Gerichtsgebühren und anderen bundesgesetzlich geregelten staatlichen Gebühren, Kosten von Amtshandlungen außerhalb des Gerichtes, Gebühren der Zeugen, Sachverständigen, Dolmetscher, Übersetzer und Beisitzer, Kosten der notwendigen Verlautbarungen sowie Kosten eines Kurators, die die Partei nach § 10 zu bestreiten hatte, sind ihr dabei verhältnismäßig mit dem Teil zuzusprechen, der dem Ausmaß ihres Obsiegens entspricht.
+(2) Das Gericht kann jedoch auch bei solchem Ausgange des Rechtsstreites der einen Partei den Ersatz der gesammten, dem Gegner und dessen Nebenintervenienten entstandenen Kosten auferlegen, wenn der Gegner nur mit einem verhältnismäßig geringfügigen Theile seines Anspruches, dessen Geltendmachung überdies besondere Kosten nicht veranlasst hat, unterlegen ist, oder wenn der Betrag der von ihm erhobenen Forderung von der Feststellung durch richterliches Ermessen, von der Ausmittlung durch Sachverständige, oder von einer gegenseitigen Abrechnung abhängig war.
+
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12020175","since":"1898-01-01"} -->
 
@@ -306,6 +313,13 @@ Soweit dieses Gesetz nicht unterscheidet, sind dessen Bestimmungen über die Par
 
 §. 45.
 Hat der Beklagte durch sein Verhalten zur Erhebung der Klage nicht Veranlassung gegeben und den in der Klage erhobenen Anspruch sofort bei der ersten Tagsatzung anerkannt, so fallen die Processkosten dem Kläger zur Last. Er hat auch die dem Beklagten durch das eingeleitete gerichtliche Verfahren verursachten Kosten zu ersetzen.
+
+## § 45a
+<!-- {"label":"§ 45a","id":"NOR12020177","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+
+**§ 45a**
+(1) Wird auf Scheidung oder Aufhebung der Ehe erkannt oder die Ehe für nichtig erklärt, ohne daß der unterlegene Teil hieran schuldig ist, so sind die Kosten gegeneinander aufzuheben. Hat eine Partei von den im § 43 Abs. 1 letzter Satz angeführten Barauslagen mehr als die Hälfte bestritten, so hat ihr der andere Ehegatte den Mehrbetrag zu ersetzen.
+(2) Wird die Ehe nach § 55 Ehegesetz geschieden und enthält das Scheidungsurteil einen Ausspruch über das Verschulden an der Zerrüttung, so hat der schuldige Ehegatte dem anderen die Kosten zu ersetzen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12020178","since":"1898-01-01"} -->
@@ -432,6 +446,25 @@ Der Beklagte kann auch dann Sicherheitsleistung verlangen, wenn der Kläger wäh
 (2) Einer juristischen Person oder einem sonstigen parteifähigen Gebilde ist die Verfahrenshilfe zu bewilligen, wenn die zur Führung des Verfahrens erforderlichen Mittel weder von ihr (ihm) noch von den an der Führung des Verfahrens wirtschaftlich Beteiligten aufgebracht werden können und die beabsichtigte Rechtsverfolgung oder Rechtsverteidigung nicht als offenbar mutwillig oder aussichtslos erscheint; das gleiche gilt für ein behördlich bestelltes Organ oder einen gesetzlichen Vertreter, die für eine Vermögensmasse auftreten, wenn die zur Führung des Verfahrens erforderlichen Mittel weder aus der Vermögensmasse noch von den an der Führung des Verfahrens wirtschaftlich Beteiligten aufgebracht werden können.
 (3) (Anm.: aufgehoben durch BGBl. Nr. 135/1983)
 (4) Die Bestimmungen über die Verfahrenshilfe gelten auch für den Nebenintervenienten.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12020197","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
+
+§ 64. (1) Die Verfahrenshilfe kann für einen bestimmten Rechtsstreit und ein spätestens innerhalb eines Jahres nach Abschluß des Rechtsstreits eingeleitetes Vollstreckungsverfahren die folgenden Begünstigungen umfassen:
+- 1. die einstweilige Befreiung von der Entrichtung
+  - a) der Gerichtsgebühren und anderen bundesgesetzlich geregelten staatlichen Gebühren;
+  - b) der Kosten von Amtshandlungen außerhalb des Gerichtes;
+  - c) der Gebühren der Zeugen, Sachverständigen, Dolmetscher, Übersetzer und Beisitzer;
+  - d) der Kosten der notwendigen Verlautbarungen;
+  - e) der Kosten eines Kurators, die die Partei nach § 10 zu bestreiten hätte;
+  - f) der notwendigen Barauslagen, die von dem vom Gericht bestellten gesetzlichen Vertreter oder von dem der Partei beigegebenen Rechtsanwalt oder Vertreter gemacht worden sind;
+die unter den Buchstaben b bis e und die unter diesem Buchstaben genannten Kosten, Gebühren und Auslagen werden vorläufig aus Amtsgeldern berichtigt;
+- 2. die Befreiung von der Sicherheitsleistung für die Prozeßkosten;
+- 3. sofern die Vertretung durch einen Rechtsanwalt gesetzlich
+geboten ist oder es nach der Lage des Falles erforderlich erscheint, die vorläufig unentgeltliche Beigebung eines Rechtsanwalts; dieser bedarf keiner Prozeßvollmacht, jedoch der Zustimmung der Partei zu einem Anerkenntnis, einem Verzicht oder der Schließung eines Vergleiches. § 31 Abs. 2 und 4 sind sinngemäß anzuwenden;
+- 4. sofern in einer Rechtssache, in der die Vertretung durch einen Rechtsanwalt gesetzlich nicht geboten ist und der Partei auch ein Rechtsanwalt nicht beigegeben wird, die Klage bei einem Gericht außerhalb des Bezirksgerichtssprengels angebracht werden soll, in dem die Partei ihren Aufenthalt hat, das Recht, die Klage gemeinsam mit dem Antrag auf Bewilligung der Verfahrenshilfe beim Bezirksgericht ihres Aufenthalts zu Protokoll zu erklären und zu begehren, daß dieses Protokoll dem Prozeßgericht übersendet, und daß von diesem für die Partei zur unentgeltlichen Wahrung ihrer Rechte bei der mündlichen Verhandlung ein Gerichtsbediensteter oder ein Rechtspraktikant als ihr Vertreter bestellt werde; deren Auswahl obliegt dem Vorsteher des Gerichtes.
+(2) Bei Bewilligung der Verfahrenshilfe ist auszusprechen, welche der im Abs. 1 aufgezählten Begünstigungen und in welchem Ausmaß sie gewährt werden. Die Begünstigung nach Abs. 1 Z. 3 darf nur im vollen Ausmaß und nur zusammen mit einer vollen Begünstigung nach Abs. 1 Z. 1 Buchstabe a gewährt werden.
+(3) Soweit die Verfahrenshilfe bewilligt wird, treten die Befreiungen und Rechte nach Abs. 1 mit dem Tag ein, an dem sie beantragt worden sind. Die Befreiungen nach Abs. 1 Z 1 Buchstaben b bis e können wirksam noch bis zur Entrichtung dieser Kosten und Gebühren beantragt werden.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12020198","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
