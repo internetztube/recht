@@ -636,13 +636,6 @@ Die Ehegatten können über die Unterhaltspflicht für die Zeit nach der Scheidu
 Müßte der Exekutionstitel im Ausland erwirkt oder müßten die angeführten Exekutionsmaßnahmen im Ausland durchgeführt werden, bedarf es ihrer nicht, soweit sie dem Gläubiger nicht möglich oder nicht zumutbar sind.
 (3) Überdies kann der Bürge, dem der Rechtsstreit gegen den Hauptschuldner rechtzeitig verkündet worden ist (§ 21 ZPO), dem Gläubiger Einwendungen, die nicht in seiner Person begründet sind, nur entgegenhalten, soweit sie auch der Hauptschuldner erheben kann.
 
-## § 99
-<!-- {"label":"§ 99","id":"NOR12041173","since":"2000-01-01"} -->
-
-IV. Mediation
-§ 99. (1) Ein zwischen Ehegatten zur Erzielung einer gütlichen Einigung über die Scheidung und deren Folgen berufsmäßig und auf der Grundlage einer fachlichen Ausbildung in Mediation vermittelnder Dritter (Mediator) ist zur Verschwiegenheit über die Tatsachen verpflichtet, die ihm bei den auf die gütliche Einigung abzielenden Gesprächen anvertraut oder sonst bekannt wurden. Durch solche Gespräche sind der Anfang und die Fortsetzung der Verjährung oder sonstige Fristen zur Geltendmachung von Ansprüchen im Zusammenhang mit der Scheidung der Ehe gehemmt.
-(2) Eine Verletzung der Verschwiegenheitspflicht nach Abs. 1 ist ebenso zu bestrafen wie eine verbotene Veröffentlichung nach § 301 Abs. 1 StGB, sofern dadurch ein berechtigtes Interesse verletzt wird und der in seinem Interesse Verletzte dies verlangt.
-
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12024843","since":"1984-07-01","amended_by":"BGBl. Nr. 136/1983"} -->
 
