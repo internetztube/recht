@@ -751,6 +751,7 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 Übersteigt die Beitragsgrundlage in einem Kalendermonat nicht den Betrag von 1 460 €, so verringert sie sich um 1 095 €.
 (5) Der Beitrag beträgt 4,5 vH der Beitragsgrundlage.
 (6) Der Dienstgeberbeitrag wird nach Maßgabe des Bundesgesetzes, mit dem die Neugründung von Betrieben gefördert wird, BGBl. I Nr. 106/1999, nicht erhoben.
+(7) Die Steuerbefreiung nach § 50 Abs. 2 des Bundesbahngesetzes, BGBl. Nr. 825/1992, ist in Bezug auf den Dienstgeberbeitrag nicht anzuwenden.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12095441","since":"1978-01-01"} -->
