@@ -36,10 +36,10 @@ language_status: "official"
 (5) Der Grundbetrag ist bis zum 15. Februar, der Zusatzbetrag sowie die zusätzlichen Förderungsmittel für internationale politische Bildungsarbeit sind bis zum 15. April auszuzahlen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40007693","since":"2000-01-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 3","id":"NOR40042673","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 3. (1) Die Feststellung, ob ein Rechtsträger die im § 1 Abs. 1 aufgezählten Voraussetzungen der Förderungswürdigkeit erfüllt und somit einen Förderungsanspruch hat, sowie die Festsetzung der Höhe der Zusatzbeträge gemäß § 2 Abs. 2 obliegt der Bundesregierung. Die Feststellung der Förderungswürdigkeit setzt einen Antrag der in Betracht kommenden politischen Partei (des Rechtsträgers) voraus. Die Feststellung ist zu widerrufen, wenn die Voraussetzungen nicht mehr gegeben sind. Die Förderung darf jeweils nur für ein Finanzjahr bewilligt werden.
-(2) Beim Bundeskanzleramt ist ein Beirat mit beratender Funktion einzurichten. Den Vorsitz führt der Bundeskanzler oder ein von ihm bestellter Vertreter. Dem Beirat gehören ferner je ein Vertreter des Bundesministeriums für auswärtige Angelegenheiten, des Bundesministeriums für Bildung, Wissenschaft und Kultur, des Bundesministeriums für Finanzen und des Bundesministeriums für öffentliche Leistung und Sport sowie je zwei Vertreter der politischen Parteien gemäß § 1 Abs. 1 Z 3 an.
+(2) Beim Bundeskanzleramt ist ein Beirat mit beratender Funktion einzurichten. Den Vorsitz führt der Bundeskanzler oder ein von ihm bestellter Vertreter. Dem Beirat gehören ferner je ein Vertreter des Bundesministeriums für auswärtige Angelegenheiten, des Bundesministeriums für Bildung, Wissenschaft und Kultur und des Bundesministeriums für Finanzen sowie je zwei Vertreter der politischen Parteien gemäß § 1 Abs. 1 Z 3 an.
 (3) Vor der Beschlußfassung der Bundesregierung über die Festsetzung des Zusatzbetrages sowie der zusätzlichen Förderungsmittel für internationale politische Bildungsarbeit und vor einem Widerruf der Feststellung der Förderungswürdigkeit gemäß § 1 ist dem Beirat Gelegenheit zur Stellungnahme zu geben.
 (4) Dem Beirat obliegt auch die Erstellung von Richtlinien für die Beurteilung der widmungsgemäßen Verwendung der Förderungsmittel durch die Rechtsträger im Sinne der im § 1 Abs. 1 Z 2 niedergelegten Ziele. Der Beirat gibt weiters auf Antrag eines Rechtsträgers oder des Vorsitzenden Gutachten darüber ab, ob eine bestimmte Tätigkeit des Rechtsträgers den genannten Zielen entspricht. Der Beirat hat solche Gutachten mit Zweidrittelmehrheit zu beschließen.
 (5) Der Beirat wird zu seinen Sitzungen vom Bundeskanzler einberufen. Das nähere Verfahren ist in einer Geschäftsordnung zu regeln, die mit einer Mehrheit von zwei Dritteln seiner Mitglieder beschlossen wird. Der Beirat ist beschlußfähig, wenn mindestens die Hälfte der Mitglieder anwesend ist.
@@ -94,7 +94,7 @@ richtig: bis 31. 12. 1997: § 7 Abs. 3, ab 1. 1. 1998: § 7 Abs. 4) genannte Ver
 (2) Die Verteilung der Förderungsmittel nach Maßgabe der Förderungswürdigkeit obliegt der Bundesregierung; diese hat bei der Zuteilung auf die Vorschläge des gemäß § 9 eingerichteten Beirates Bedacht zu nehmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12016407","since":"1998-01-01","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 9","id":"NOR40042674","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 § 9. (1) Beim Bundeskanzleramt ist ein weiterer Beirat einzurichten.
 Ihm gehören an:
@@ -104,7 +104,7 @@ Ihm gehören an:
 - 4. ein Vertreter der im § 7 Abs. 1 Z 3 genannten wissenschaftlichen Disziplinen;
 - 5. ein Vertreter aus dem Bereich der Volksbildung;
 - 6. ein Vertreter der gesetzlich anerkannten Kirchen und Religionsgesellschaften;
-- 7. je ein Vertreter des Bundeskanzleramtes, des Bundesministeriums für wirtschaftliche Angelegenheiten, des Bundesministeriums für Unterricht und kulturelle Angelegenheiten und des Bundesministeriums für Wissenschaft und Verkehr;
+- 7. je ein Vertreter des Bundeskanzleramtes, des Bundesministeriums für Wirtschaft und Arbeit und des Bundesministeriums für Bildung, Wissenschaft und Kultur.
 - 8. je ein Vertreter repräsentativer Vereinigungen österreichischer Zeitschriftenherausgeber, österreichischer Zeitschriftenverleger und freier Journalisten;
 - 9. ein Wirtschaftstreuhänder.
 (2) Die Mitglieder gemäß Abs. 1 Z 1 werden dem Bundeskanzler von den dort genannten Parteien, die Mitglieder gemäß Abs. 1 Z 2 werden dem Bundeskanzler von den dort genannten Rechtsträgern vorgeschlagen. Das Mitglied gemäß Abs. 1 Z 3 wird dem Bundeskanzler von einer gemeinsamen Konferenz aller Institute für Publizistikwissenschaften an den österreichischen Universitäten vorgeschlagen, in der alle an diesen Instituten Habilitierten sowie je ein Assistentenvertreter und ein Vertreter der Studierenden der publizistischen Wissenschaften, der von der Österreichischen Hochschülerschaft bestellt wird, stimmberechtigt sind. Der im Abs. 1 Z 4 genannte Vertreter wird von der Österreichischen Rektorenkonferenz einvernehmlich mit der Akademie der Wissenschaften vorgeschlagen. Der im Abs. 1 Z 5 genannte Vertreter wird dem Bundeskanzler von einer gemeinsamen Konferenz der mit Fragen der Volksbildung befaßten Einrichtungen Österreichs vorgeschlagen. Der im Abs. 1 Z 6 genannte Vertreter ist dem Bundeskanzler von den gesetzlich anerkannten Kirchen und Religionsgesellschaften einvernehmlich vorzuschlagen. Die Mitglieder gemäß Abs. 1 Z 8 werden dem Bundeskanzler von den dort genannten Vereinigungen vorgeschlagen. Das Mitglied gemäß Abs. 1 Z 9 wird dem Bundeskanzler vom Präsidenten der Kammer der Wirtschaftstreuhänder vorgeschlagen.
@@ -130,7 +130,7 @@ Ihm gehören an:
 § 11. Die Bundesregierung hat dem Hauptausschuß des Nationalrates jährlich, spätestens bis 31. März des folgenden Haushaltsjahres, die Gründe ihrer Beschlüsse vorzulegen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40042675","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 12","id":"NOR40042676","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **ABSCHNITT III**
 § 12. (1) § 2 Abs. 3 gilt in den Jahren 1973 bis 1978 mit der Maßgabe, daß bis zu 50 vH der den Rechtsträgern gewährten Förderungsmittel für unbewegliches Vermögen aufgewendet werden dürfen, das der Unterbringung dieser Rechtsträger dient.
