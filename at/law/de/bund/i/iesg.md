@@ -16,14 +16,13 @@ language_status: "official"
 <!-- {"label":"§ 1","id":"NOR40069328","since":"1997-10-01","amended_by":"BGBl. I Nr. 102/2005"} -->
 
 **Voraussetzungen des Anspruches**
-§ 1. (1) Anspruch auf Insolvenz-Ausfallgeld haben Arbeitnehmer, ehemalige Arbeitnehmer und ihre Hinterbliebenen sowie die Rechtsnachfolger von Todes wegen dieser Personen (Anspruchsberechtigte) für die nach Abs. 2 gesicherten Ansprüche, wenn über das Vermögen des Arbeitgebers (ehemaligen Arbeitgebers) im Inland der Konkurs eröffnet wird. Der Konkurseröffnung stehen gleich:
-- 1. die Eröffnung eines Ausgleichsverfahrens,
+§ 1. (1) Anspruch auf Insolvenz-Ausfallgeld haben Arbeitnehmer, Heimarbeiter und ihre Hinterbliebenen sowie ihre Rechtsnachfolger von Todes wegen (Anspruchsberechtigte) für die nach Abs. 2 gesicherten Ansprüche, wenn über das Vermögen des Arbeitgebers (Auftraggebers) im Inland der Konkurs eröffnet wird, auch wenn das Arbeitsverhältnis (Auftragsverhältnis) beendet ist. Der Konkurseröffnung stehen gleich:
+- 1. die Eröffnung des Ausgleichsverfahrens,
 - 2. die Anordnung der Geschäftsaufsicht,
 - 3. die Ablehnung eines Antrages auf Eröffnung des Konkurses mangels hinreichenden Vermögens,
 - 4. die Ablehnung der Eröffnung des Konkurses gemäß § 68 der Konkursordnung (KO), RGBl. Nr. 337/1914,
-- 5. die Einstellung des Verfahrens gemäß § 90 der Ausgleichsordnung (AO), BGBl. II Nr. 221/1934, wenn nicht von Amts wegen der Anschlußkonkurs eröffnet wird,
-- 6. die Zurückweisung des Antrages auf Eröffnung des Konkurses gemäß § 63 KO,
-- 7. der Beschluß gemäß § 72 Abs. 1 bzw. § 73 Abs. 1 des Außerstreitgesetzes (AußStrG), RGBl. Nr. 208/1854.
+- 5. die Zurückweisung des Antrages auf Eröffnung des Konkurses gemäß § 63 KO,
+- 6. der Beschluß gemäß § 72 Abs. 1 bzw. § 73 Abs. 1 des Außerstreitgesetzes (AußStrG), RGBl. Nr. 208/1854.
 Hat ein ausländisches Gericht eine derartige Entscheidung getroffen, die auf Grund von völkerrechtlichen Verträgen im Inland anerkannt wird, besteht nach Maßgabe dieses Bundesgesetzes gleichfalls Anspruch auf Insolvenz-Ausfallgeld.
 (2) Gesichert sind aufrechte, nicht verjährte und nicht ausgeschlossene Ansprüche (Abs. 3) aus dem Arbeitsverhältnis, auch wenn sie gepfändet, verpfändet oder übertragen worden sind, und zwar:
 - 1. Entgeltansprüche, insbesondere auf laufendes Entgelt und aus der Beendigung des Arbeitsverhältnisses,
@@ -40,9 +39,10 @@ Dies sind insbesondere:
   - g) tarifmäßige Verfahrenskosten und Barauslagen für eine nachträgliche Prüfungstagsatzung hinsichtlich von Forderungen, die nach der allgemeinen Prüfungstagsatzung entstanden oder fällig geworden sind.
 (3) Insolvenz-Ausfallgeld gebührt nicht (ausgeschlossener Anspruch):
 - 1. für Ansprüche nach Abs. 2, die durch eine im Sinne der Anfechtungsordnung, RGBl. Nr. 337/1914, bzw. der Konkursordnung anfechtbare Rechtshandlung erworben wurden;
-- 2. für Ansprüche, die auf einer Einzelvereinbarung beruhen, die
-  - a) nach dem Antrag auf Eröffnung des Konkurses, des Ausgleichsverfahrens, des Vorverfahrens oder auf Anordnung der Geschäftsaufsicht oder
-  - b) in den letzten sechs Monaten vor der Eröffnung des Konkurses, des Ausgleichsverfahrens oder der Anordnung der Geschäftsaufsicht bzw. vor der Kenntnis vom Beschluß nach Abs. 1 Z 3 bis 7 abgeschlossen wurde, soweit die Ansprüche über den durch Gesetz, Kollektivvertrag oder Betriebsvereinbarung (§ 97 Abs. 1 des Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974) zustehenden Anspruch oder die betriebsübliche Entlohnung hinausgehen oder auf sonstigen Besserstellungen beruhen, wenn die höhere Entlohnung sachlich nicht gerechtfertigt ist.
+- 2. Für Ansprüche, die auf einer Einzelvereinbarung beruhen, die
+  - a) nach dem Antrag auf Eröffnung des Konkurses, des Ausgleichsverfahrens oder auf Anordnung der Geschäftsaufsicht oder
+  - b) in den letzten sechs Monaten vor der Eröffnung des Konkurses, des Ausgleichsverfahrens oder der Anordnung der Geschäftsaufsicht bzw. vor der Kenntnis vom Beschluß nach Abs. 1 Z 3 bis 6
+abgeschlossen wurde, soweit die Ansprüche über den durch Gesetz, Kollektivvertrag oder Betriebsvereinbarung [§ 97 Abs. 1 des Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974] zustehenden Anspruch oder die betriebsübliche Entlohnung hinausgehen oder auf sonstigen Besserstellungen beruhen, wenn die höhere Entlohnung sachlich nicht gerechtfertigt ist;
 - 3. für Ansprüche auf Kündigungsentschädigung, sofern dieser Anspruch das Entgelt für den Zeitraum von drei Monaten übersteigt, hinsichtlich jenes Betrages, den der Arbeitnehmer infolge des Unterbleibens der Arbeitsleistung erspart oder durch anderweitige Verwendung erworben oder zu erwerben absichtlich versäumt hat;
 - 3a. für Ansprüche auf laufendes Entgelt, wenn für denselben Zeitraum Anspruch auf Kündigungsentschädigung nach Z 3 besteht, es sei denn, daß im Konkurs die Konkursmasse, ansonsten der Arbeitgeber nicht in der Lage ist, das laufende Entgelt zum Teil oder zur Gänze dem Anspruchsberechtigten zu zahlen, höchstens jedoch bis zum Zeitpunkt des arbeitsrechtlich frühestmöglichen Austritts wegen Vorenthaltung des gebührenden Entgeltes;
 - 4. für Entgeltansprüche - ausgenommen solche nach Abs. 4a -, wenn der als Insolvenz-Ausfallgeld begehrte Bruttobetrag im Zeitpunkt der bedungenen Zahlung den Grenzbetrag nach Maßgabe des Abs. 4 übersteigt.
@@ -55,13 +55,13 @@ Der jeweilige Grenzbetrag ist um die, vom Arbeitgeber bzw. der Masse auf den Ein
 (4a) Besteht Anspruch auf Abfertigung nach den §§ 23 und 23a AngG oder einer anderen gleichartigen österreichischen Rechtsvorschrift, gebührt Insolvenz-Ausfallgeld hiefür
 - a) bis zum Ausmaß der einfachen Höchstbeitragsgrundlage nach Abs. 4 pro Monatsbetrag Abfertigung in voller Höhe
 - b) und, soweit ein höherer Anspruch zusteht, bis zum Ausmaß der zweifachen Höchstbeitragsgrundlage nach Abs. 4 pro Monatsbetrag Abfertigung in halber Höhe.
-(5) Sofern der gesicherte Anspruch auf Grund der insolvenz-rechtlichen Vorschriften im eröffneten Konkurs (Ausgleichsverfahren) angemeldet werden kann, besteht der Anspruch auf Insolvenz-Ausfallgeld nur dann, wenn der gesicherte Anspruch als Forderung in einem solchen Insolvenzverfahren angemeldet wurde.
+(5) Sofern der gesicherte Anspruch auf Grund der insolvenzrechtlichen Vorschriften im Konkurs (Ausgleichsverfahren) angemeldet werden kann, besteht Anspruch auf Insolvenz-Ausfallgeld nur dann, wenn der gesicherte Anspruch als Forderung in einem solchen Insolvenzverfahren angemeldet worden ist, es sei denn, daß dem Anspruchsberechtigten die Anmeldung nicht möglich war.
 (6) Keinen Anspruch auf Insolvenz-Ausfallgeld haben:
 - 1. Arbeitnehmer, die in einem Dienstverhältnis zum Bund, zu einem Bundesland, zu einer Gemeinde, zu einem Gemeindeverband oder zu einem Arbeitgeber stehen, der entweder nach den allgemein anerkannten Regeln des Völkerrechtes oder gemäß völkerrechtlichen Verträgen oder auf Grund des Bundesgesetzes über die Einräumung von Privilegien und Immunitäten an internationale Organisationen, BGBl. Nr. 677/1977, Immunität genießt, aus diesem Dienstverhältnis;
 - 2. die Mitglieder des Organes einer juristischen Person, das zur gesetzlichen Vertretung der juristischen Person berufen ist;
 - 3. (Anm.: aufgehoben durch BGBl. I Nr. 102/2005)
 - 4. Gesellschafter, denen ein beherrschender Einfluß auf die Gesellschaft zusteht, auch wenn dieser Einfluß ausschließlich oder teilweise auf der treuhändigen Verfügung von Gesellschaftsanteilen Dritter beruht oder durch treuhändige Weitergabe von Gesellschaftsanteilen ausgeübt wird;
-- 5. Personen, die nach § 66a des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609, in der jeweils geltenden Fassung der Arbeitslosenversicherungspflicht unterliegen.
+- 5. Personen, die nach § 66a des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609 der Arbeitslosenversicherungspflicht unterliegen.
 
 ## § 1a
 <!-- {"label":"§ 1a","id":"NOR12112719","since":"1997-10-01","amended_by":"BGBl. I Nr. 107/1997"} -->
@@ -94,9 +94,17 @@ Ausmaß des Insolvenz-Ausfallgeldes
 
 Für laufendes Entgelt
 § 3a. (1) (Anm.: tritt am 1. 4. 1998 in Kraft)
-(2) (Anm.: tritt am 1. 10. 1997 in Kraft)
-(3) (Anm.: tritt am 1. 10. 1997 in Kraft)
-(4) (Anm.: tritt am 1. 10. 1997 in Kraft)
+bei Konkurseröffnung
+(2) Insolvenz-Ausfallgeld gebührt im Fall der Eröffnung des Konkurses oder Anschlußkonkurses für Ansprüche auf laufendes Entgelt einschließlich der gebührenden Sonderzahlungen
+- 1. bis zur Berichtstagsatzung (§ 91a KO);
+- 2. bis zum rechtlichen Ende des Arbeitsverhältnisses, wenn dieses vor der Berichtstagsatzung gelöst wird;
+- 3. bis zum Ende des Zeitraumes nach Abs. 5, wenn keine Berichtstagsatzung stattfindet;
+- 4. bis zum rechtlichen Ende des Arbeitsverhältnisses, wenn es innerhalb eines Monates nach der Berichtstagsatzung, auf der kein Beschluß über die unbefristete Fortführung des Unternehmens gefaßt wurde, nach § 25 KO gelöst wird;
+- 5. bis zum rechtlichen Ende des Arbeitsverhältnisses als Ausfallshaftung (Abs. 4), wenn nach der Berichtstagsatzung oder nach Ablauf des Zeitraumes nach Abs. 5 bis zur Aufhebung des Konkurses oder innerhalb des Erfüllungszeitraumes eines von den Gläubigern angenommenen Zwangsausgleichs der Arbeitnehmer infolge der ersten nicht vollständigen Zahlung des ihm zukommenden Entgelts wegen der ungebührlichen Schmälerung oder Vorenthaltung des gebührenden Entgelts seinen berechtigten vorzeitigen Austritt erklärt oder das Arbeitsverhältnis aus anderen Gründen gelöst wird. Abs. 4 findet jedoch keine Anwendung für jenes laufende Entgelt, wegen dessen ungebührlicher Schmälerung oder Vorenthaltung der Austritt erklärt wurde.
+bei Ausgleichseröffnung und Anordnung der Geschäftsaufsicht
+(3) Insolvenz-Ausfallgeld gebührt im Fall der Eröffnung des Ausgleichsverfahrens für Ansprüche auf laufendes Entgelt einschließlich der gebührenden Sonderzahlungen, die bis zum Ende des Monats, in dem die Ausgleichseröffnung erfolgt, entstehen. Ab diesem Zeitpunkt besteht Anspruch auf Insolvenz-Ausfallgeld für laufendes Entgelt einschließlich der anteiligen Sonderzahlungen gemäß § 3 Abs. 1 nur dann, wenn der Arbeitnehmer infolge der ersten nicht vollständigen Zahlung des ihm zukommenden Entgelts wegen ungebührlicher Schmälerung oder Vorenthaltung des gebührenden Entgelts seinen berechtigten vorzeitigen Austritt erklärt. Insolvenz-Ausfallgeld gebührt längstens bis zum Ablauf der Frist nach Abs. 5. Wird das Ausgleichsverfahren nach § 69 Abs. 1 AO eingestellt, so ist das Ende des hierauf folgenden dritten Monats maßgebend. Die vorstehenden Sätze gelten bei Anordnung der Geschäftsaufsicht entsprechend.
+als Ausfallshaftung bei Konkurs- und Ausgleichseröffnung
+(4) Anspruch auf Insolvenz-Ausfallgeld in den Fällen des Abs. 2 Z 5 und des Abs. 3 gebührt nur dann und insoweit, als der Masseverwalter oder Ausgleichsverwalter schriftlich erklärt, daß die Masse bzw. der Arbeitgeber zur Zahlung nicht oder nicht vollständig in der Lage ist.
 in den übrigen Fällen
 (5) Insolvenz-Ausfallgeld gebührt im Fall eines Beschlusses nach § 1 Abs. 1 Z 3 bis 6, soweit nicht anderes bestimmt ist, für laufendes Entgelt einschließlich der gebührenden Sonderzahlungen, die bis zum Ende des dritten Monats entstanden sind, der auf den Stichtag (§ 3 Abs. 1) folgt.
 
