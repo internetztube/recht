@@ -261,14 +261,14 @@ Bei Unterlagen, die keiner Sorte angehören, ist nur auf die betreffende Art ode
 (4) Das Begleitdokument oder das Pflanzengesundheitszeugnis, das die Anforderungen gemäß Abs. 1 und 2 erfüllt, bildet bei der zollamtlichen Abfertigung eine erforderliche Unterlage zur Anmeldung gemäß Art. 62 Abs. 2 der Verordnung (EWG) Nr. 2913/92 des Rates (Zollkodex) und Art. 218 Abs. 1 Buchstabe d der Verordnung (EWG) Nr. 2454/93 der Kommission (Zollkodex-Durchführungsverordnung).
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40009076","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 15","id":"NOR40022885","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 **Strafbestimmungen**
 § 15. (1) Wer
 - 1. Pflanzgut entgegen den §§ 3, 4 oder 5 in Verkehr bringt,
 - 2. als Versorger oder Inhaber eines Labors den in § 10 festgelegten Verpflichtungen nicht nachkommt oder
 - 3. Pflanzgut entgegen § 14 einführt,
-begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 100 000 S, im Wiederholungsfalle bis zu 300 000 S, zu bestrafen. Der Versuch ist strafbar.
+begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7 270 €, im Wiederholungsfalle bis zu 21 800 €, zu bestrafen. Der Versuch ist strafbar.
 (2) Der Verfall von Pflanzgut, auf das sich die strafbare Handlung bezieht, kann, wem immer es gehört, ausgesprochen werden.
 (3) Zur Sicherung des Verfalls kann das hievon betroffene Pflanzgut sowohl durch die Organe der jeweils zuständigen Behörde als auch durch Zollorgane beschlagnahmt werden. Diese Organe haben die Beschlagnahme der zur Strafverfolgung zuständigen Bezirksverwaltungsbehörde unverzüglich anzuzeigen.
 

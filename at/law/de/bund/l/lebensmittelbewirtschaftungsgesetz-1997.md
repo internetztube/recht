@@ -13,12 +13,12 @@ language_status: "official"
 # Lebensmittelbewirtschaftungsgesetz 1997
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12090262","since":"1999-01-01","amended_by":"BGBl. I Nr. 177/1998"} -->
+<!-- {"label":"Art. 1","id":"NOR40022851","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
 
 Artikel I
 (Verfassungsbestimmung)
-(1) Die Erlassung und Aufhebung von Vorschriften, wie sie im Artikel II dieses Bundesgesetzes enthalten sind, sowie die Vollziehung dieser Vorschriften sind bis zum Ablauf des 31. Dezember 2001 auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz etwas anderes vorsieht. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von Bundesbehörden versehen werden.
-(2) Dieser Artikel tritt mit 1. Jänner 1999 in Kraft und mit Ablauf des 31. Dezember 2001 außer Kraft.
+(1) Die Erlassung und Aufhebung von Vorschriften, wie sie im Art. II dieses Bundesgesetzes enthalten sind, sowie die Vollziehung dieser Vorschriften sind bis zum Ablauf des 31. Dezember 2006 auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes vorsieht. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von Bundesbehörden versehen werden.
+(2) Dieser Artikel tritt mit 1. Jänner 2002 in Kraft und mit Ablauf des 31. Dezember 2006 außer Kraft.
 (3) Mit der Vollziehung dieses Artikels ist die Bundesregierung betraut.
 
 ## Art. 2 § 1
@@ -204,16 +204,16 @@ Mitglieder
 (4) Die Geschäftsordnung des Bundeslenkungsausschusses ist vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und die Geschäftsordnung des jeweiligen Landeslenkungsausschusses vom zuständigen Landeshauptmann zu genehmigen. Die Genehmigung ist zu erteilen, wenn die Geschäftsordnung den Voraussetzungen der Abs. 1 bis 3 entspricht.
 
 ## Art. 2 § 22
-<!-- {"label":"Art. 2 § 22","id":"NOR12087339","since":"1997-01-01"} -->
+<!-- {"label":"Art. 2 § 22","id":"NOR40022881","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
 
-4. ABSCHNITT
-Verwaltungsübertretungen
-Strafbestimmungen
+**4. ABSCHNITT**
+**Verwaltungsübertretungen**
+**Strafbestimmungen**
 § 22. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
-- 1. mit Geldstrafe bis zu einer Million Schilling, wer
+- 1. mit Geldstrafe bis zu 72 670 €, wer
   - a) vorsätzlich oder grob fahrlässig Lenkungsmaßnahmen gemäß den §§ 3 bis 5 zuwiderhandelt,
   - b) vorsätzlich die Durchführung von Verboten und Geboten gemäß § 3 Abs. 1 Z 1 und 3, § 4 und § 5 erschwert oder unmöglich macht, sofern die Tat nicht nach lit. a zu bestrafen ist;
-- 2. mit Geldstrafe bis zu 200 000 S, wer den Bestimmungen des § 11 oder den auf Grund des § 3 Abs. 1 Z 4 erlassenen Verordnungen zuwiderhandelt.
+- 2. mit Geldstrafe bis zu 14 530 €, wer den Bestimmungen des § 11 oder den auf Grund des § 3 Abs. 1 Z 4 erlassenen Verordnungen zuwiderhandelt.
 (2) Der Versuch ist strafbar.
 (3) Bei vorsätzlich begangenen Verwaltungsübertretungen gemäß Abs. 1 können die den Gegenstand der strafbaren Handlung bildenden Waren, die dem Täter oder einem Beteiligten gehören, für verfallen erklärt werden. Der Wert der für verfallen erklärten Sachen darf jedoch nicht in einem Mißverhältnis zur Schwere der strafbaren Handlung stehen und nicht höher sein als die verhängte Geldstrafe.
 
