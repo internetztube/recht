@@ -310,6 +310,44 @@ betrag von S 500 zu entrichten.
 43. Bewilligung eines Schulversuches an Privat-
 schulen .............................................. 300
 
+## Anl. 2/04
+<!-- {"label":"Anl. 2/04","id":"NOR12060872","since":"1983-03-25","amended_by":"BGBl. Nr. 181/1983"} -->
+
+IV. Wirtschaftliches Assoziationswesen
+44. Erteilung der Konzession zum Betrieb der Ver-
+tragsversicherung (§§ 4 und 5 des Versicherungs-
+aufsichtsgesetzes, BGBl. Nr. 569/1978)
+a) an einen kleinen Versicherungsverein auf
+Gegenseitigkeit im Sinne des § 62 des
+Versicherungsaufsichtsgesetzes .................... 230
+b) an ein anderes Versicherungsunternehmen ........... 4 500
+45. Genehmigung des Geschäftsplanes (§ 8 des Ver-
+sicherungsaufsichtsgesetzes) und der Ände-
+rung des Geschäftsplanes (§ 10 des Versicher-
+ungsaufsichtsgesetzes)
+a) eines kleinen Versicherungsvereines auf
+Gegenseitigkeit im Sinne des § 62 des Ver-
+sicherungsaufsichtsgesetzes ....................... 60
+b) eines anderen Versicherungsunternehmens ........... 300
+46. Zulassung einer ausländischen Gesellschaft
+m. b. H. (§ 109 des Gesetzes über Ge-
+sellschaften mit beschränkter Haftung,
+RGBl. Nr. 58/1906) oder einer Aktien-
+gesellschaft (§ 254 des Aktiengesetzes 1965,
+BGBl. Nr. 98) zum inländischen Geschäfts-
+betrieb .............................................. 4 500
+47. Bewilligung zur Ausgabe von Schuldver-
+schreibungen (§ 1 des Wertpapier-Emissions-
+gesetzes, BGBl. Nr. 65/1979) ......................... 4 500
+48. Genehmigung der besonderen Geschäfte nach
+§ 93 Gesetz über die Erwerbs- und Wirtschafts-
+genossenschaften, RGBl. Nr. 70/1873, soweit
+sie nicht bereits unter Tarifpost 47 fällt ........... 450
+49. Gewährung der Nachsicht des Nachweises der Zu-
+gehörigkeit zu einem Revisionsverband an eine
+Genossenschaft (§ 2 Genossenschaftsnovelle
+1934, BGBl. II Nr. 195) .............................. 1 200
+
 ## Anl. 2/05
 <!-- {"label":"Anl. 2/05","id":"NOR12060873","since":"1983-03-01"} -->
 
@@ -367,6 +405,169 @@ zur Beteiligung an einer anderen Unternehmung
 des Bundesgesetzes BGBl. Nr. 171/1965) ............... 2 000
 64. Feststellung gemäß § 49 Abs. 1 Glücksspiel-
 gesetz ............................................... 500
+
+## Anl. 2/06
+<!-- {"label":"Anl. 2/06","id":"NOR12060874","since":"1983-03-25","amended_by":"BGBl. Nr. 181/1983"} -->
+
+VI. Gesundheitswesen und Lebensmittelkontrolle
+65. Erteilung der Niederlassungsbewilligung für
+eine Hebamme (§ 2 Hebammengesetz 1963, BGBl.
+Nr. 3/1964) .......................................... 120
+66. Genehmigung zur Niederlassung als selb-
+ständiger Dentist (§ 7 Abs. 1 bis 4 Dentisten-
+gesetz, BGBl. Nr. 90/1949, in der Fassung der
+Dentistengesetznovelle 1955, BGBl. Nr. 139) .......... 600
+67. Genehmigung der Verlegung der Berufstätigkeit
+als selbständiger Dentist (§ 7 Abs. 5 Dentisten-
+gesetz)
+a) außerhalb des bisherigen Niederlassungsortes ...... 300
+b) innerhalb des bisherigen Niederlassungsortes ...... 120
+68. Erteilung einer Genehmigung zur Berufstätigkeit
+als selbständiger Dentist an einem zweiten
+Niederlassungsort (§ 7a Dentistengesetz) ............. 300
+69. Anerkennung der Gleichwertigkeit ausländischer
+Zeugnisse gemäß § 15 Abs. 3, § 21 und § 42 Abs. 1
+des Bundesgesetzes betreffend die Regelung des
+Krankenpflegefachdienstes, der medizinisch-
+technischen Dienste und der Sanitätshilfsdienste,
+BGBl. Nr. 102/1961 ................................... 30
+70. Entscheidung über die Kenntnisse in der
+deutschen Sprache gemäß § 52 Abs. 1 des Bundes-
+gesetzes BGBl. Nr. 102/1961 in der Fassung
+des Bundesgesetzes BGBl. Nr. 257/1967 ................ 30
+71. Konzession zum Betrieb einer öffentlichen
+Apotheke, die nicht auf einem Realrecht
+beruht (§ 9 Apothekengesetz, RGBl. Nr. 5/1907) ....... 3 000
+72. Bewilligung zum Offenhalten einer Apotheke
+an Stelle der Dienstbereitschaft und umge-
+kehrt nach § 8 Abs. 4 des Apothekengesetzes .......... 70
+73. Konzession zum Betrieb einer Anstalts-
+Apotheke (§ 35 Apothekengesetz) ...................... 1 200
+74. Genehmigung der Betriebsanlage einer
+Apotheke und der Änderung oder Erweiterung
+einer solchen (§ 6 Apothekengesetz) .................. 600
+75. Genehmigung der Verlegung einer Apotheke
+innerhalb des festgesetzten Standortes (§ 14
+Apothekengesetz) ..................................... 1 200
+76. Genehmigung der Erweiterung des Standortes
+einer Apotheke (§ 9 Apothekengesetz) ................. 2 000
+77. Genehmigung eines Pachtvertrages, den der
+Inhaber einer Apotheke gemäß § 1 Abs. 2 Z 4
+Apothekenverpachtungsgesetz abschließt
+(§ 3 Apothekenverpachtungsgesetz, dRGBl. 1935
+I S 1445) ............................................ 1 000
+78. Genehmigung eines Pachtvertrages für eine auf
+Rechnung der Witwe oder der minderjährigen
+Kinder des verstorbenen Inhabers weiterge-
+führten Apotheke nach § 1 Abs. 1 Apotheken-
+verpachtungsgesetz ................................... 700
+79. Genehmigung des Verwalters nach § 8 Abs. 1 des
+Apothekenverpachtungsgesetzes ........................ 700
+80. Genehmigung der Bestellung
+a) eines verantwortlichen Leiters einer Apotheke
+(§§ 17 Abs. 1 und 37 Abs. 1 Apothekengesetz) ...... 1 000
+b) eines Stellvertreters des Konzessionsinhabers
+oder des verantwortlichen Leiters für die
+Dauer von mehr als sechs Wochen (§ 17 Abs. 4
+Apothekengesetz) .................................. 500
+sofern es sich nicht um eine durch die Witwe,
+durch Deszendenten oder für Rechnung der Masse
+während einer Konkurs- oder Verlassenschaftsab-
+handlung fortbetriebene Apotheke handelt.
+81. Bewilligung zur Errichtung
+a) einer Filial(Saison)Apotheke oder einer
+Dispensieranstalt (§§ 24, 25 und 26
+Apothekengesetz) .................................. 1 200
+b) einer ärztlichen Hausapotheke (§ 29
+Apothekengesetz) .................................. 600
+82. Genehmigung zur Führung einer Realapotheke
+(§ 22 Abs. 1 Apothekengesetz) ........................ 3 000
+83. Genehmigung der Verpachtung oder der Be-
+stellung eines verantwortlichen Leiters
+einer Realapotheke (§ 22 Abs. 2 Apotheken-
+gesetz) .............................................. 1 200
+84. Bewilligung zur Herstellung, Verarbeitung,
+zum Erwerbe und Besitze von Suchtgiften für
+Erzeuger und Großhändler (§ 3 Abs. 1 Z 1
+Suchtgiftgesetz 1951, BGBl. Nr. 234; § 2
+Suchtgiftverordnung 1979, BGBl. Nr. 390) ............. 2 000
+85. Ausstellung einer Bestätigung über die
+Berechtigung privater wissenschaftlicher
+Institute zum Bezug von Suchtgiften (§ 3
+Abs. 1 Z 2 Suchtgiftgesetz 1951; § 3 Abs. 2
+Suchtgiftverordnung 1979) ............................ 120
+86. Besondere Bewilligung zur Ein- und Ausfuhr
+von Suchtgiften (§ 18 Abs. 1 Suchtgiftver-
+ordnung 1979)
+a) bis 100 kg ........................................ 120
+b) über 100 kg ....................................... 250
+87. Ausstellung eines Giftbezugscheines (§ 4
+Giftgesetz 1951, BGBl. Nr. 235; § 16 Abs. 2
+Muster 3 Giftverordnung, BGBl. Nr. 362/1928) ......... 30
+88. Ausstellung einer Giftbezugslizenz (§ 4 Gift-
+gesetz 1951; § 16 Abs. 2 Muster 4 Giftver-
+ordnung) ............................................. 300
+89. Zulassung eines Schädlingsbekämpfungsmittels
+zur erleichterten Abgabe (§ 31 Abs. 3 Giftver-
+ordnung) ............................................. 500
+90. Zulassung eines Schädlingsbekämpfungsmittels
+zum freien Verkehr (§ 35 Giftverordnung) ............. 500
+91. Bewilligung zur erleichterten Abgabe von hiefür
+zugelassenen Schädlingsbekämpfungsmitteln
+(§ 32 Abs. 2 Giftverordnung) ......................... 300
+92. Zulassung einer pharmazeutischen Spezialität
+(§§ 1 und 7 Verordnung BGBl. Nr. 99/1947) ............ 250
+93. Zulassung von gesundheitsbezogenen Angaben
+(§ 9 Abs. 3 LMG 1975, BGBl. Nr. 86) .................. 150
+94. Zulassung von Zusatzstoffen (§ 12 Abs. 2
+LMG 1975) ............................................ 150
+95. Zulassung von Stoffen zur Herstellung von
+Gebrauchsgegenständen (§ 30 Abs. 2 LMG 1975) ......... 150
+96. Erweiterung des Betriebsumfanges einer Er-
+werbszwecken dienenden Privatuntersuchungs-
+anstalt (§ 50 LMG 1975) .............................. 900
+97. Räumliche Erweiterung einer Erwerbszwecken
+dienenden Privatuntersuchungsanstalt (§ 50
+LMG 1975) ............................................ 900
+98. Standortverlegung einer Erwerbszwecken
+dienenden Privatuntersuchungsanstalt (§ 50
+LMG 1975) ............................................ 900
+99. Bewilligung des Wechsels in der Person des
+Leiters einer Erwerbszwecken dienenden
+Privatuntersuchungsanstalt (§ 50 LMG 1975) ........... 900
+100. Bewilligung zur Durchführung von entgelt-
+lichen Untersuchungen und Erstattung von
+Gutachten (§ 50 LMG 1975) ............................ 1 800
+101. Bewilligung zur verantwortlichen Vornahme
+der Plasmapherese (§ 1 Abs. 3 des Plasma-
+pheresegesetzes, BGBl. Nr. 427/1975) ................. 1 800
+102. Erteilung einer Betriebsbewilligung für
+eine Plasmapheresestelle (§ 3 des Plasma-
+pheresegesetzes) ..................................... 1 800
+103. Erteilung einer Bewilligung zur Ausübung
+des ärztlichen Berufes als praktischer Arzt
+oder Facharzt in Österreich (§ 11 der
+Ärzte-Ausbildungsordnung, BGBl. Nr. 36/1974) ......... 900
+104. Ausstellung einer Unbedenklichkeitsbe-
+scheinigung (§ 22 Heilvorkommen- und Kur-
+ortegesetz, BGBl. Nr. 272/1958) ...................... 600
+105. Bewilligung der Errichtung oder des Betriebes
+von Hallenbädern und künstlichen Freibecken-
+bädern (§ 3 Abs. 1, § 4 Abs. 1 Bäderhygiene-
+gesetz, BGBl. Nr. 254/1976)
+a) bei Anlagen mit einer Beckengröße bis 130 m2 ...... 600
+b) bei Anlagen mit einer Beckengröße über 130 m2 ..... 1 200
+106. Bewilligung des Betriebes von Bädern an Ober-
+flächengewässern oder von Sauna-Anlagen
+(§ 5 Abs. 1 Bäderhygienegesetz) ...................... 600
+107. Bewilligung der Änderung oder Erweiterung von Bädern
+oder Sauna-Anlagen (§ 6 des Bäderhygienegesetzes) .. die Hälfte
+der im Falle
+der Bewilligung
+zu entrichten-
+den Abgabe
+108. Genehmigung gemäß § 2 der Süßstoffverordnung
+(dRGBl. 1939 I S 336) ................................ 150
 
 ## Anl. 2/07
 <!-- {"label":"Anl. 2/07","id":"NOR12060875","since":"1983-03-01"} -->
@@ -502,6 +703,117 @@ dann ausgefolgten Hundes (§ 41 Tierseuchengesetz) .... 600
 Katzen, die zu Tierausstellungen, Tierschauen
 u. dgl. oder in das Ausland verbracht werden
 (§ 9 Tierseuchengesetz), je Tier ..................... 90
+
+## Anl. 2/09
+<!-- {"label":"Anl. 2/09","id":"NOR12060877","since":"1983-03-25","amended_by":"BGBl. Nr. 181/1983"} -->
+
+IX. Wasserrecht
+121. Bewilligung der Benutzung der Gewässer zur Holz-
+trift nach den wasserrechtlichen Vorschriften
+(§ 7 Wasserrechtsgesetz 1959, BGBl. Nr. 215)
+a) bis zu 200 fm ...................................... 10
+b) über 200 fm bis 1 000 fm ........................... 100
+c) über 1 000 fm bis 5 000 fm ......................... 500
+d) über 5 000 fm ...................................... 1 000
+122. Wasserrechtliche Bewilligung für eine Anlage
+zur Ausnutzung der motorischen Kraft des
+Wassers (§ 9 Wasserrechtsgesetz 1959)
+a) bis 25 kW ......................................... 250
+b) über 25 bis 200 kW ................................ 600
+c) über 200 bis 2 000 kW ............................. 1 000
+d) über 2 000 kW ..................................... 3 000
+123. Wasserrechtliche Bewilligung für Nutzwasser-
+entnahmen (§§ 9 und 10 Wasserrechtsgesetz 1959)
+sowie für Einwirkungen auf die Beschaffenheit
+von Gewässern (§ 32 Wasserrechtsgesetz 1959)
+mit einer bewilligten täglichen Wassermenge
+a) bis 50 m3 ......................................... 150
+b) über 50 bis 200 m3 ................................ 400
+c) über 200 bis 1 000 m3 ............................. 1 000
+d) darüber ........................................... 3 000
+124. Wasserrechtliche Bewilligung für eine über den
+Gemeingebrauch hinausgehende Gewinnung von
+Erde, Sand, Schotter und Steinen aus öffentlichen
+Gewässern oder öffentlichem Wassergut (§ 9
+Wasserrechtsgesetz 1959) bei einer bewilligten Menge
+a) bis 50 m3 ......................................... 60
+b) über 50 bis 500 m3 ................................ 300
+c) über 500 bis 3 000 m3 ............................. 600
+d) über 3 000 bis 10 000 m3 .......................... 2 000
+e) darüber ........................................... 4 000
+125. Bewilligung für eine Staubeckenanlage
+(§ 9 Wasserrechtsgesetz 1959) ........................ 2 000
+126. Bewilligung für eine Talsperre (§ 9
+Wasserrechtsgesetz 1959) ............................. 4 500
+127. Bewilligung zur Errichtung von Anlagen
+für die Lagerung oder Leitung wasserge-
+fährdender Stoffe gemäß § 31a Abs. 1
+Wasserrechtsgesetz 1959, wenn nicht nach
+den Tarifposten 147, 429 oder 430 eine
+Verwaltungsabgabe zu entrichten ist .................. 120
+128. Wasserrechtliche Bewilligung
+a) für eine nach § 31a Abs. 2 oder § 32
+des Wasserrechtsgesetzes 1959 in der
+Fassung des Bundesgesetzes BGBl.
+Nr. 207/1969 bewilligungspflichtige Ge-
+winnung von Sand und Kies ........................ nach
+derselben
+Abstufung
+wie in
+Tarifpost 124
+b) für eine nach § 38 Wasserrechtsgesetz
+1959 genehmigungspflichtige Anlage zur Ge-
+winnung von Erde, Sand, Schotter und
+Steinen .......................................... wie lit. a
+c) für eine sonstige nach § 38 Wasserrechts-
+gesetz 1959 genehmigungspflichtige Anlage ......... 150
+129. Erstreckung der Baufrist (§ 112 Wasserrechts-
+gesetz 1959) für eine Anlage der in den Tarif-
+posten 122 und 123 sowie 125 bis 128 be-
+zeichneten Art,
+a) wenn hiedurch die Gesamtfrist 10 Jahre
+nicht überschreitet ............................. die Hälfte
+der im Falle
+der Bewilligung
+zu entrichtenden
+Abgaben
+b) wenn hiedurch die Gesamtfrist 10 Jahre
+überschreitet .................................. die gleiche
+Abgabe wie im
+Falle der
+Bewilligung
+130. a) Erklärung als bevorzugter Wasserbau
+gemäß § 100 Abs. 2 Wasserrechtsgesetz
+1959 .............................................. 4 000
+b) Erstreckung der Gültigkeit einer
+Erklärung nach lit. a ............................. 1 500
+131. Eintragung in das Wasserbuch (§ 125
+Wasserrechtsgesetz 1959)
+a) eines Wasserkraftnutzungsrechtes .................. wie
+Tarifpost 122
+b) eines Nutzwasserversorgungsrechtes
+oder eines Abwasserrechtes ........................ wie
+Tarifpost 123
+c) eines sonstigen Wasserbenutzungsrechtes
+bei Herstellungskosten
+1. bis 10 000 S ................................... 60
+2. über 10 000 bis 100 000 S ...................... 200
+3. über 100 000 bis 1 000 000 S ................... 600
+4. über 1 000 000 S ............................... 3 000
+d) von Änderungen eines Wasserbenutzungs-
+rechtes
+1. Änderung oder Erweiterung des Wasser-
+rechtes
+aa) innerhalb derselben Tarifpostenstufe ...... die halbe
+Gebühr
+bb) bei Überschreitung der Tarifposten-
+stufe ...................................... die
+Differenz
+zwischen
+den Stufen
+2. Einschränkung oder Erlöschen
+des Wasserrechtes sowie Wechsel
+der Wasserberechtigung ......................... frei
 
 ## Anl. 2/10
 <!-- {"label":"Anl. 2/10","id":"NOR12060878","since":"1983-03-01"} -->
