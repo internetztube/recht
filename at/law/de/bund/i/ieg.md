@@ -129,11 +129,20 @@ Artikel XI
 § 3. Die auf § 23a AO beruhenden Kundmachungen über die Erteilung oder den Widerruf eines Kostenvorrechts gelten als Kundmachungen nach Art. XI der Einführungsverordnung in der Fassung dieses Bundesgesetzes weiter. In Konkursen kann das Kostenvorrecht nur in Anspruch genommen werden, wenn die Voraussetzungen des § 2 Abs. 2 lit. c vorliegen.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR12023238","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+<!-- {"label":"Art. 12","id":"NOR12037300","since":"1994-01-01","amended_by":"BGBl. Nr. 974/1993"} -->
 
-Änderung der Strafprozeßordnung.
-Artikel XII.
-(Anm.: betrifft die Strafprozeßordnung, BGBl. Nr. 631/1975).
+Bevorrechtung einer Schuldnerberatungsstelle
+Art. XII. (1) Der Bundesminister für Justiz hat eine Schuldnerberatungsstelle auf Antrag mit Bescheid zu bevorrechten, wenn diese
+- 1. nicht auf Gewinn gerichtet ist,
+- 2. verläßlich ist,
+- 3. im Geschäftsjahr durchschnittlich mindestens drei Mitarbeiter ganztägig beschäftigt,
+- 4. über eine zeitgemäße technische Ausstattung verfügt und
+- 5. sich seit mindestens zwei Jahren auf dem Gebiet der Schuldnerberatung erfolgreich betätigt.
+Vor der Entscheidung ist eine Stellungnahme des Dachverbands der Schuldnerberatungsstellen einzuholen.
+(2) Das Vorrecht erlischt mit der Auflösung der Schuldnerberatungsstelle. Der Bundesminister für Justiz hat das Erlöschen mit Bescheid festzustellen.
+(3) Der Bundesminister für Justiz hat das Vorrecht mit Bescheid zu entziehen, wenn die Voraussetzungen wegfallen, unter denen es erteilt worden ist.
+(4) Der Bundesminister für Justiz hat die Erteilung, die Entziehung oder das Erlöschen des Vorrechts unverzüglich im „Amtsblatt der Österreichischen Justizverwaltung'' kundzumachen.
+(5) Die Erteilung, die Entziehung und das Erlöschen des Vorrechts werden mit dem Ablauf des Tages der Kundmachung wirksam.
 
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR12023239","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
