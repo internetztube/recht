@@ -1059,6 +1059,18 @@ Die in Z. 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit de
 Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 113 Abs. 1 Z. 2 entsprechend.
 (4) Wurden Maßnahmen der Rehabilitation gewährt und wurde durch diese Maßnahmen das im § 157 Abs. 3 angestrebte Ziel erreicht, fällt die Erwerbsunfähigkeitspension mit dem Monatsersten weg, ab dem das im Monat gebührende Erwerbseinkommen, zu der der Pensionsbezieher durch die Rehabilitation befähigt wurde, das Zweifache der Bemessungsgrundlage und die jeweils geltende Höchstbeitragsgrundlage (§ 48) übersteigt. Ist die Pension aus diesem Grund weggefallen, so lebt sie auf die dem Versicherungsträger erstattete Anzeige mit dem Ersten des Monats wieder auf, in dem das Erwerbseinkommen unter die genannten Grenzbeträge abgesunken ist.
 
+## § 133
+<!-- {"label":"§ 133","id":"NOR12098626","since":"1996-07-01","amended_by":"BGBl. Nr. 412/1996"} -->
+
+**Begriff der Erwerbsunfähigkeit**
+§ 133. (1) Als erwerbsunfähig gilt der (die) Versicherte, der (die) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einem regelmäßigen Erwerb nachzugehen.
+(2) Als erwerbsunfähig gilt auch der (die) Versicherte,
+- a) der (die) das 50. Lebensjahr vollendet hat, und
+- b) dessen (deren) persönliche Arbeitsleistung zur Aufrechterhaltung des Betriebes notwendig war,
+wenn er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, einer selbständigen Erwerbstätigkeit nachzugehen, die eine ähnliche Ausbildung sowie gleichwertige Kenntnisse und Fähigkeiten wie die Erwerbstätigkeit erfordert, die der (die) Versicherte zuletzt durch mindestens 60 Kalendermonate ausgeübt hat. Hiebei sind, soweit nicht ganze Kalendermonate dieser Erwerbstätigkeit vorliegen, jeweils 30 Kalendertage zu einem Kalendermonat zusammenzufassen.
+(3) Wurden dem (der) Versicherten Maßnahmen der Rehabilitation gewährt, durch die das im § 157 Abs. 3 angestrebte Ziel erreicht worden ist, so gilt er (sie) auch als erwerbsunfähig im Sinne des Abs. 2, wenn seine (ihre) persönliche Arbeitsleistung zur Aufrechterhaltung des Betriebes notwendig war und er (sie) infolge von Krankheit oder anderen Gebrechen oder Schwäche seiner (ihrer) körperlichen oder geistigen Kräfte außerstande ist, jener selbständigen Erwerbstätigkeit nachzugehen, zu der die Rehabilitation den Versicherten (die Versicherte) befähigt hat und die er (sie) zuletzt durch mindestens 36 Kalendermonate ausgeübt hat. Abs. 2 letzter Satz gilt entsprechend.
+(4) Abweichend von Abs. 2 ist dem (der) Versicherten jedenfalls eine Tätigkeit zumutbar, für die er (sie) unter Berücksichtigung der Dauer und des Umfanges seiner (ihrer) Ausbildung sowie der von ihm (ihr) bisher ausgeübten Tätigkeit durch Leistungen der beruflichen Rehabilitation mit Erfolg ausgebildet oder umgeschult worden ist.
+
 ## § 133a
 <!-- {"label":"§ 133a","id":"NOR12098627","since":"1988-01-01","amended_by":"BGBl. Nr. 610/1987"} -->
 
@@ -1085,6 +1097,32 @@ Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 113 Abs. 1 
 
 **Hinterbliebenenpensionen**
 § 135. Als Hinterbliebenenpensionen werden Witwenpensionen, Witwerpensionen und Waisenpensionen gewährt, wenn die Wartezeit (§ 120) und die besonderen Voraussetzungen gemäß den §§ 136 und 138 erfüllt sind. Die Wartezeit gilt jedenfalls als erfüllt, wenn der (die) Versicherte bis zum Tod Anspruch auf Pension aus der Pensionsversicherung nach diesem Bundesgesetz hatte.
+
+## § 136
+<!-- {"label":"§ 136","id":"NOR12098631","since":"1996-07-01","amended_by":"BGBl. Nr. 412/1996"} -->
+
+**Witwen(Witwer)pension**
+§ 136. (1) Anspruch auf Witwen(Witwer)pension hat die Witwe nach dem Tod des versicherten Ehegatten bzw. der Witwer nach dem Tod der versicherten Ehegattin. Nimmt die Witwe (der Witwer) die Alters(Erwerbsunfähigkeits)pension gemäß § 134 in Anspruch, so steht ihr (ihm) ein Anspruch auf Witwen(Witwer)pension nicht zu.
+(2) Die Pension nach Abs. 1 gebührt bis zum Ablauf von 30 Kalendermonaten nach dem Letzten des Monats des Todes des (der) versicherten Ehegatten (Ehegattin),
+- 1. wenn der überlebende Ehegatte bei Eintritt des Versicherungsfalles des Todes des (der) Versicherten das 35. Lebensjahr noch nicht vollendet hat, es wäre denn, daß die Ehe mindestens zehn Jahre gedauert hat;
+- 2. wenn der überlebende Ehegatte bei Eintritt des Versicherungsfalles des Todes des (der) Versicherten das 35. Lebensjahr bereits vollendet hat und die Ehe in einem Zeitpunkt geschlossen wurde, in dem der andere Ehegatte einen bescheidmäßig zuerkannten Anspruch auf eine Pension aus einem Versicherungsfall des Alters oder der geminderten Arbeitsfähigkeit mit Ausnahme des Knappschaftssoldes und der Knappschaftspension hatte, es wäre denn, daß
+  - a) die Ehe mindestens drei Jahre gedauert und der Altersunterschied der Ehegatten nicht mehr als 20 Jahre betragen hat oder
+  - b) die Ehe mindestens fünf Jahre gedauert und der Altersunterschied der Ehegatten nicht mehr als 25 Jahre betragen hat oder
+  - c) die Ehe mindestens zehn Jahre gedauert und der Altersunterschied der Ehegatten mehr als 25 Jahre betragen hat;
+- 3. wenn der überlebende Ehegatte bei Eintritt des Versicherungsfalles des Todes des (der) Versicherten das 35. Lebensjahr bereits vollendet hat und die Ehe in einem Zeitpunkt geschlossen wurde, in dem der Ehegatte bereits das 65. Lebensjahr (die Ehegattin bereits das 60. Lebensjahr) überschritten und keinen bescheidmäßig zuerkannten Anspruch auf eine in Z 2 bezeichnete Pension hatte, es wäre denn, daß die Ehe zwei Jahre gedauert hat.
+Wäre der überlebende Ehegatte im Zeitpunkt des Ablaufs der Frist, für die die Pension zuerkannt wurde, in sinngemäßer Anwendung der §§ 254 Abs. 1 Z 1 und 255 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes als invalid anzusehen und wurde die Weitergewährung der Pension spätestens innerhalb eines Monats nach deren Wegfall beantragt, so ist die Pension für die weitere Dauer der Invalidität zuzuerkennen. Der Anspruch auf eine befristet zuerkannte bzw. für die Dauer der Invalidität weitergewährte Witwen(Witwer)pension erlischt ohne weiteres Verfahren, wenn sich der Bezieher (die Bezieherin) einer solchen Pension wiederverehelicht.
+(3) Abs. 2 gilt nicht,
+- 1. wenn in der Ehe ein Kind geboren oder durch die Ehe ein Kind legitimiert wurde oder die Witwe sich im Zeitpunkt des Todes des Ehegatten erwiesenermaßen im Zustand der Schwangerschaft befunden hatte oder in diesem Zeitpunkt dem Haushalt der Witwe (des Witwers) ein Kind des (der) Verstorbenen angehörte, das Anspruch auf Waisenpension hat;
+- 2. wenn die Ehe von Personen geschlossen wurde, die bereits früher miteinander verheiratet gewesen sind und bei Fortdauer der früheren Ehe der Witwen(Witwer)pensionsanspruch nicht ausgeschlossen gewesen wäre.
+(4) Die Pension nach Abs. 1 gebührt nach Maßgabe der Abs. 2 und 3 auch
+- 1. der Frau,
+- 2. dem Mann,
+deren (dessen) Ehe mit dem (der) Versicherten für nichtig erklärt, aufgehoben oder geschieden worden ist, wenn ihr (ihm) der (die) Versicherte zur Zeit seines (ihres) Todes Unterhalt (einen Unterhaltsbeitrag) zu leisten hatte bzw. Unterhalt geleistet hat, und zwar
+- a) auf Grund eines gerichtlichen Urteiles,
+- b) auf Grund eines gerichtlichen Vergleiches,
+- c) auf Grund einer vor Auflösung (Nichtigerklärung) der Ehe eingegangenen vertraglichen Verpflichtung,
+- d) regelmäßig zur Deckung des Unterhaltsbedarfs ab einem Zeitpunkt nach der Rechtskraft der Scheidung bis zu seinem (ihrem) Tod, mindestens während der Dauer des letzten Jahres vor seinem (ihrem) Tod, wenn die Ehe mindestens zehn Jahre gedauert hat,
+sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 
 ## § 138
 <!-- {"label":"§ 138","id":"NOR12098633","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
