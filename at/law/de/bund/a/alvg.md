@@ -265,7 +265,7 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
 (BGBl. Nr. 289/1976, Art. I Z. 9)
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR12109083","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR12110281","since":"1995-02-23","amended_by":"BGBl. Nr. 133/1995"} -->
 
 **Dauer des Bezuges**
 § 18. (1) Das Arbeitslosengeld wird für 20 Wochen gewährt. Es wird für 30 Wochen gewährt, wenn in den letzten fünf Jahren vor Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen in der Dauer von 156 Wochen nachgewiesen werden.
@@ -286,13 +286,15 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
 - e) dem Arbeitslosen eine Zuschußleistung vom Träger der Einrichtung während seiner Zugehörigkeit zu ihr gewährt wird.
 Die Maßnahme ist mit Bescheid anzuerkennen, wobei nur das betreffende Unternehmen oder die Einrichtung, sofern sie Rechtspersönlichkeit besitzt, Parteistellung hat.
 (7) Die Voraussetzungen nach Abs. 6 lit. a und e sind auch erfüllt, wenn
-- a) die Einrichtung ersatzweise, falls das Unternehmen infolge von Insolvenztatbeständen im Sinne des § 1 Abs. 1 des Insolvenz-Entgeltsicherungsgesetzes, BGBl. Nr. 324/1977, dazu nicht in der Lage ist, durch eine Gebietskörperschaft oder eine andere geeignete juristische Person bereitgestellt wird und
-- b) dem Arbeitslosen in diesen Fällen eine Zuschußleistung vom Träger der Einrichtung während seiner Zugehörigkeit zu ihr gewährt wird. Vor Festsetzung dieser Zuschußleistung sind die in Betracht kommenden kollektivvertragsfähigen Körperschaften der Dienstgeber und Dienstnehmer anzuhören.
+- a) die Einrichtung, falls ein Unternehmen infolge von Insolvenztatbeständen im Sinne des § 1 Abs. 1 des Insolvenz-Entgeltsicherungsgesetzes, BGBl. Nr. 324/1977, dazu nicht in der Lage ist, durch eine Gebietskörperschaft oder eine andere geeignete juristische Person bereitgestellt wird oder
+- b) die Einrichtung durch die gesetzliche Interessenvertretung der Arbeitgeber im Zusammenhang mit Auswirkungen des EU-Beitrittes auf einen gesamten Wirtschaftszweig, die bis 31. Dezember 1997 eintreten, bereitgestellt wird und
+- c) dem Arbeitslosen in den Fällen der lit. a und b eine Zuschußleistung vom Träger der Einrichtung während seiner Zugehörigkeit zu ihr gewährt wird. Vor Festsetzung dieser Zuschußleistung sind die in Betracht kommenden kollektivvertraglichen Körperschaften der Dienstgeber und Dienstnehmer anzuhören.
 (8) Das Arbeitslosengeld wird für die Dauer einer Ausbildung maximal für 26 Wochen gewährt, wenn
 - a) ein Arbeitsloser nach einem Karenzurlaub aus Anlaß der Elternschaft und einem Bezug von Karenzurlaubsgeld die Beschäftigung bei seinem Arbeitgeber wieder aufgenommen hat,
 - b) diese Beschäftigung nach Ablauf des arbeitsrechtlichen Kündigungsschutzes vom Arbeitgeber gekündigt wurde und ein Anspruch auf Arbeitslosengeld nach den vorstehenden Absätzen nicht gegeben ist,
 - c) der Arbeitslose sich ohne Verzug, spätestens binnen einer Woche arbeitslos meldet und keine zumutbare Beschäftigung vermittelt werden kann und
 - d) der Arbeitslose sich einer Ausbildung im Rahmen der Arbeitsmarktförderung unterzieht oder deshalb nicht unterzieht, weil vom Arbeitsmarktservice keine geeignete Ausbildung angeboten werden kann.
+(9) An die gemäß Abs. 6 lit. a in Verbindung mit Abs. 7 lit. b zu errichtende Einrichtung für die Nahrungs- und Genußmittelbranche sind von der Wirtschaftskammer Österreich für zuletzt in Betrieben mit höchstens 20 Arbeitnehmern beschäftigte Arbeitslose insgesamt 12,5 Millionen Schilling und für zuletzt in Betrieben mit mehr als 20 Arbeitnehmern beschäftigte Arbeitslose insgesamt 60 Millionen Schilling bis 31. Oktober 1995 einzuzahlen. Der Eintritt in Maßnahmen der Einrichtung für die Nahrungs- und Genußmittelbranche kann bis 31. Dezember 1997 erfolgen.
 
 ## Art. 2 § 19
 <!-- {"label":"Art. 2 § 19","id":"NOR12098181","since":"1992-07-01","amended_by":"BGBl. Nr. 416/1992"} -->
@@ -1138,7 +1140,7 @@ Kontrollmeldungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR12107784","since":"1994-06-18","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR12110282","since":"1995-02-23","amended_by":"BGBl. Nr. 133/1995"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1157,6 +1159,7 @@ Kontrollmeldungen
 (14) § 40 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 450/1994 tritt mit 1. Juli 1994 in Kraft und ist auf Neuansprüche ab 1. Juli 1994 anzuwenden.
 (15) § 51 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 450/1994 tritt mit 1. Juli 1994 in Kraft.
 (16) § 66a Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 tritt mit 1. Jänner 1995 in Kraft.
+(17) § 18 Abs. 7 und 9 in der Fassung des Bundesgesetzes BGBl. Nr. 133/1995 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR12109105","since":"1994-04-29","amended_by":"BGBl. Nr. 314/1994"} -->
