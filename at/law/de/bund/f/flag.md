@@ -129,6 +129,15 @@ Die Aufzeichnungen können auf den Lohnkonten der betreffenden Anspruchsberechti
 sofern die Tat nicht nach anderen Vorschriften strenger zu ahnden ist. Bei besonders erschwerenden Umständen können beide Strafen nebeneinander verhängt werden.
 (2) Die Verjährungsfrist (§ 31 Verwaltungsstrafgesetz 1950) beträgt bei den im Abs. 1 angeführten Verwaltungsübertretungen drei Jahre.
 
+## § 30
+<!-- {"label":"§ 30","id":"NOR12095395","since":"1984-01-01"} -->
+
+§ 30. (1) Das Bundesministerium für Familie, Jugend und Konsumentenschutz ist ermächtigt, zu Kontrollzwecken anzuordnen, daß
+- a) ausgestellte Familienbeihilfenkarten allgemein oder einzelner Gruppen von Anspruchsberechtigten ihre Gültigkeit verlieren,
+- b) allgemein oder für einzelne Gruppen von Anspruchsberechtigten neue Familienbeihilfenkarten ausgestellt werden,
+- c) die ungültigen Familienbeihilfenkarten einzuziehen sind.
+(2) Die Gemeinden haben bei der Erfassung der Anspruchsberechtigten und bei der Ausstellung neuer Familienbeihilfenkarten nach Abs. 1 mitzuwirken.
+
 ## § 30c
 <!-- {"label":"§ 30c","id":"NOR12095398","since":"1984-01-01","amended_by":"BGBl. Nr. 479/1985"} -->
 
