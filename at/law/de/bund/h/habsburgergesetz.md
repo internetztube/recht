@@ -20,6 +20,11 @@ language_status: "official"
 1. Alle Herrscherrechte und sonstige Vorrechte des Hauses Habsburg-Lothringen sowie aller Mitglieder dieses Hauses sind in Österreich für immerwährende Zeiten aufgehoben.
 2. Verträge über den Anfall von Herrscherrechten über das Gebiet der Republik Österreich sind ungültig.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12000691","since":"1963-07-27","amended_by":"BGBl. Nr. 172/1963"} -->
+
+§ 2. Im Interesse der Sicherheit der Republik werden der ehemalige Träger der Krone und die sonstigen Mitglieder des Hauses Habsburg-Lothringen, diese, soweit sie nicht auf ihre Mitgliedschaft zu diesem Hause und auf alle aus ihr gefolgerten Herrschaftsansprüche ausdrücklich verzichtet und sich als getreue Staatsbürger der Republik bekannt haben, des Landes verwiesen. Die Festsetzung, ob diese Erklärung als ausreichend zu erkennen sei, steht der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates zu.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12000692","since":"1920-11-10","amended_by":"BGBl. Nr. 1/1920"} -->
 
