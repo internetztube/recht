@@ -398,12 +398,11 @@ sofern diese Schußwaffen in einem von deren Wohnsitzstaat ausgestellten Europä
 (3) Ausländischen Staatsoberhäuptern, Regierungsmitgliedern, diesen vergleichbaren Persönlichkeiten und deren Begleitpersonen, die in ihrem Wohnsitzstaat zum Besitz der genehmigungspflichtigen Schußwaffen samt Munition berechtigt sind, kann mit Zustimmung des Bundesministers für Inneres anläßlich der Erteilung einer Bewilligung gemäß § 38 Abs. 5 oder § 39 Abs. 3 auch die Bewilligung zum Führen dieser Waffen (Abs. 1) mit Wirksamkeit ab Grenzübertritt erteilt werden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12066078","since":"1997-07-01"} -->
+<!-- {"label":"§ 41","id":"NOR40033886","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 **7. Abschnitt**
 **Gemeinsame Bestimmungen**
-**Besondere Bestimmungen für die Verwahrung einer größeren Zahl**
-**von Schußwaffen**
+**Besondere Bestimmungen für die Verwahrung einer großen Anzahl von Schußwaffen**
 § 41. (1) Wer - aus welchem Grunde immer - 20 oder mehr Schußwaffen in einem räumlichen Naheverhältnis zueinander oder Munition in großem Umfang verwahrt, hat darüber die für den Verwahrungsort zuständige Behörde in Kenntnis zu setzen und ihr mitzuteilen, durch welche Maßnahmen für eine sichere Verwahrung und für Schutz vor unberechtigtem Zugriff Sorge getragen ist. Eine weitere derartige Meldung ist erforderlich, wenn sich die Anzahl der verwahrten Waffen seit der letzten Mitteilung an die Behörde verdoppelt hat. (Anm. 1)
 (2) Sofern die gemäß Abs. 1 bekanntgegebenen Sicherungsmaßnahmen im Hinblick auf die Zahl der verwahrten Waffen oder die Menge der verwahrten Munition nicht ausreichen, hat die Behörde die notwendigen Ergänzungen mit Bescheid vorzuschreiben. Hierbei ist eine angemessene Frist vorzusehen, innerhalb der die Sicherungsmaßnahmen zu verwirklichen sind.
 (3) Werden die gemäß Abs. 2 vorgeschriebenen Sicherungsmaßnahmen nicht fristgerecht gesetzt oder erhält die Behörde nicht Zutritt zum Verwahrungsort, so kann sie nach den Umständen des Einzelfalles mit Ersatzvornahmen vorgehen, eine Überprüfung gemäß § 25 Abs. 2 vornehmen oder dem Betroffenen mit Bescheid die Verwahrung von 20 oder mehr Schußwaffen oder von Munition in großem Umfang an dieser Örtlichkeit untersagen; einer Berufung gegen einen solchen Bescheid kommt keine aufschiebende Wirkung zu.
@@ -484,7 +483,7 @@ sind lediglich die §§ 1, 2, 6 bis 17, 35 bis 38, 40, 44 bis 49, 50 Abs. 1 Z 2,
 zur Beförderung oder Aufbewahrung von Gütern befugt sind.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12066084","since":"1997-07-01"} -->
+<!-- {"label":"§ 47","id":"NOR40033887","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 **Ausnahmebestimmungen für bestimmte Personen**
 § 47. (1) Dieses Bundesgesetz ist nicht anzuwenden
@@ -496,6 +495,7 @@ zur Beförderung oder Aufbewahrung von Gütern befugt sind.
 (2) Personen, die nach den gewerberechtlichen Vorschriften befugt sind, im Bundesgebiet Waffen und Munition zu erzeugen, zu bearbeiten, instandzusetzen, zu vermieten oder Handel mit diesen zu treiben sowie die bei diesen beschäftigten Menschen, unterliegen hinsichtlich des Erwerbes, Besitzes, der Einfuhr und der Verwahrung von Waffen und Munition, die den Gegenstand ihrer Geschäftstätigkeit bilden, nicht diesem Bundesgesetz. §§ 17 und 37 bleiben unberührt.
 (3) Der Abs. 2 und § 46 Z 2 lit. b sind auf die Inhaber ausländischer entsprechender Gewerbeberechtigungen und die bei diesen beschäftigten Menschen nur dann anzuwenden, wenn sie im Besitz einer Bestätigung der zuständigen österreichischen Vertretungsbehörde über den Inhalt der Gewerbeberechtigung sind. Die Bestätigung ist mit einer Gültigkeitsdauer bis zu einem Jahr auszustellen. Bei der Durchführung des Verfahrens ist das AVG - mit Ausnahme der §§ 76 bis 78 - anzuwenden. Gegen die Ablehnung des Antrages ist keine Berufung zulässig.
 (4) Auf Menschen, die nachweisen, daß ihnen im Rahmen eines Dienstverhältnisses zu einer Gebietskörperschaft von dieser genehmigungspflichtige Schußwaffen als Dienstwaffen zugeteilt worden sind, ist § 8 Abs. 7 nur anzuwenden, wenn Anhaltspunkte dafür vorliegen, der Berechtigte könnte aus einem der in § 8 Abs. 2 genannten Gründe nicht mehr verläßlich sein oder weil er insbesondere unter psychischer Belastung dazu neigt, mit Waffen unvorsichtig umzugehen oder sie leichtfertig zu verwenden.
+(5) Der Bundesminister für Inneres ist ermächtigt, durch Verordnung Ausnahmebestimmungen für die Einfuhr, den Besitz und das Führen von Schusswaffen durch Organe ausländischer Sicherheitsbehörden in Fällen festzusetzen, in denen glaubhaft gemacht wird, dass sie diese im Zusammenhang mit der Ausübung ihres Amtes oder Dienstes benötigen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12066085","since":"1997-07-01"} -->
@@ -513,7 +513,7 @@ zur Beförderung oder Aufbewahrung von Gütern befugt sind.
 § 49. Über Berufungen gegen Bescheide der Behörde hat die Sicherheitsdirektion in letzter Instanz zu entscheiden. Gegen andere Entscheidungen der Sicherheitsdirektion ist keine Berufung zulässig.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12066087","since":"1997-07-01"} -->
+<!-- {"label":"§ 50","id":"NOR40033888","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 **10. Abschnitt**
 **Strafbestimmungen und Durchsuchungsermächtigung**
@@ -525,15 +525,16 @@ zur Beförderung oder Aufbewahrung von Gütern befugt sind.
 - 4. Kriegsmaterial (ausgenommen Gewehrpatronen mit Vollmantelgeschoß) unbefugt erwirbt, besitzt oder führt;
 - 5. genehmigungspflichtige Schußwaffen, verbotene Waffen oder Kriegsmaterial (ausgenommen Gewehrpatronen mit Vollmantelgeschoß) einem Menschen überläßt, der zu deren Besitz nicht befugt ist,
 ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(1a) Mit Freiheitsstrafe bis zu zwei Jahren ist zu bestrafen, wer vorsätzlich eine oder mehrere der in Abs. 1 mit Strafe bedrohten Handlungen in Bezug auf eine größere Zahl von Schusswaffen oder Kriegsmaterial begeht. Ebenso ist zu bestrafen, wer die nach Abs. 1 Z 5 mit Strafe bedrohte Handlung in der Absicht begeht, sich durch die wiederkehrende Begehung der Tat eine fortlaufende Einnahme zu verschaffen.
 (2) Abs. 1 ist auf den unbefugten Besitz von Teilen von Schußwaffen (§ 2 Abs. 2) nicht anzuwenden.
-(3) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig, bevor eine zur Strafverfolgung berufene Behörde (§ 151 Abs. 3 des Strafgesetzbuches, BGBl. Nr. 60/1974) von seinem Verschulden erfahren hat, die Waffen oder sonstigen Gegenstände der Behörde (§ 48) abliefert.
+(3) Nach Abs. 1 und Abs. 1a ist nicht zu bestrafen, wer freiwillig, bevor eine zur Strafverfolgung berufene Behörde (§ 151 Abs. 3 des Strafgesetzbuches, BGBl. Nr. 60/1974) von seinem Verschulden erfahren hat, die Waffen oder sonstigen Gegenstände der Behörde (§ 48) abliefert.
 (4) Gemäß Abs. 3 abgelieferte Waffen oder Gegenstände gelten als verfallen. Sie sind dem Betroffenen jedoch wieder auszufolgen, sofern dieser innerhalb von sechs Monaten die Erlangung der für den Besitz dieser Waffen oder Gegenstände erforderlichen behördlichen Bewilligung nachweist. § 43 Abs. 3 gilt mit der Maßgabe, daß keine Entschädigung gebührt, wenn sie dem zustehen würde, der das tatbestandmäßige Verhalten verwirklicht hat oder an diesem beteiligt war.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40021213","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 51","id":"NOR40033889","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 **Verwaltungsübertretungen**
-§ 51. (1) Sofern das Verhalten nicht nach § 50 Abs. 1 zu bestrafen ist, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 600 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen, wer entgegen diesem Bundesgesetz oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung
+§ 51. (1) Sofern das Verhalten nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 600 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen, wer entgegen diesem Bundesgesetz oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung
 - 1. Schußwaffen führt;
 - 2. verbotene Waffen (§ 17), die er besitzen darf, führt;
 - 3. Waffen oder Munition besitzt, obwohl ihm dies gemäß § 13 Abs. 4 verboten ist;

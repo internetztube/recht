@@ -152,18 +152,18 @@ Geldstrafen
 (4) (Anm.: aufgehoben durch BGBl. Nr. 762/1996)
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12039028","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 20","id":"NOR40033801","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
-Abschöpfung der Bereicherung
-§ 20. (1) Wer
+**Abschöpfung der Bereicherung**
+§20. (1) Wer
 - 1. eine mit Strafe bedrohte Handlung begangen und dadurch Vermögensvorteile erlangt hat oder
 - 2. Vermögensvorteile für die Begehung einer mit Strafe bedrohten Handlung empfangen hat,
 ist zur Zahlung eines Geldbetrages in Höhe der dabei eingetretenen unrechtmäßigen Bereicherung zu verurteilen. Soweit das Ausmaß der Bereicherung nicht oder nur mit unverhältnismäßigem Aufwand ermittelt werden kann, hat das Gericht den abzuschöpfenden Betrag nach seiner Überzeugung festzusetzen.
 (2) Wenn
-- 1. der Täter fortgesetzt oder wiederkehrend Verbrechen (§ 17) begangen und Vermögensvorteile durch deren Begehung erlangt oder für diese empfangen hat und
+- 1. der Täter fortgesetzt oder wiederkehrend Verbrechen (§17) begangen und Vermögensvorteile durch deren Begehung erlangt oder für diese empfangen hat und
 - 2. ihm im zeitlichen Zusammenhang mit den begangenen Verbrechen weitere Vermögensvorteile zugeflossen sind, bei denen die Annahme naheliegt, daß sie aus weiteren Verbrechen dieser Art stammen, und deren rechtmäßige Herkunft nicht glaubhaft gemacht werden kann,
 sind auch diese Vermögensvorteile bei der Festsetzung des abzuschöpfenden Betrages zu berücksichtigen.
-(3) Zur Zahlung eines Geldbetrages, den das Gericht in Höhe der eingetretenen Bereicherung nach seiner Überzeugung festsetzt, ist der Täter zu verurteilen, dem im zeitlichen Zusammenhang mit seiner Mitgliedschaft in einer kriminellen Organisation (§ 278a) Vermögensvorteile zugeflossen sind, bei denen die Annahme naheliegt, daß sie aus strafbaren Handlungen stammen, und deren rechtmäßige Herkunft nicht glaubhaft gemacht werden kann.
+(3) Zur Zahlung eines Geldbetrages, den das Gericht in Höhe der eingetretenen Bereicherung nach seiner Überzeugung festsetzt, ist der Täter zu verurteilen, dem im zeitlichen Zusammenhang mit seiner Mitgliedschaft in einer kriminellen Organisation (§278a) oder einer terroristischen Vereinigung (§278b) Vermögensvorteile zugeflossen sind, bei denen die Annahme naheliegt, daß sie aus strafbaren Handlungen stammen, und deren rechtmäßige Herkunft nicht glaubhaft gemacht werden kann.
 (4) Wer durch die mit Strafe bedrohte Handlung eines anderen oder durch einen für deren Begehung zugewendeten Vermögensvorteil unmittelbar und unrechtmäßig bereichert worden ist, ist zur Zahlung eines Geldbetrages in Höhe dieser Bereicherung zu verurteilen. Ist eine juristische Person oder eine Personengesellschaft bereichert worden, so ist sie zu dieser Zahlung zu verurteilen.
 (5) Ist ein unmittelbar Bereicherter verstorben oder besteht eine unmittelbar bereicherte juristische Person oder Personengesellschaft nicht mehr, so ist die Bereicherung beim Rechtsnachfolger abzuschöpfen, soweit sie beim Rechtsübergang noch vorhanden war.
 (6) Mehrere Bereicherte sind nach ihrem Anteil an der Bereicherung zu verurteilen. Läßt sich dieser Anteil nicht feststellen, so hat ihn das Gericht nach seiner Überzeugung festzusetzen.
@@ -179,11 +179,11 @@ sind auch diese Vermögensvorteile bei der Festsetzung des abzuschöpfenden Betr
 - 3. soweit die Zahlung des Geldbetrages das Fortkommen des Bereicherten unverhältnismäßig erschweren oder ihn unbillig hart treffen würde, insbesondere weil die Bereicherung im Zeitpunkt der Anordnung nicht mehr vorhanden ist; aus einer Verurteilung erwachsende andere nachteilige Folgen sind zu berücksichtigen.
 
 ## § 20b
-<!-- {"label":"§ 20b","id":"NOR12039030","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 20b","id":"NOR40033802","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
-Verfall
-§ 20b. (1) Vermögenswerte, die der Verfügungsmacht einer kriminellen Organisation (§ 278a) unterliegen, sind für verfallen zu erklären.
-(2) Vermögenswerte, die aus einer mit Strafe bedrohten Handlung stammen, sind für verfallen zu erklären, wenn die Tat, aus der sie herrühren, auch durch die Gesetze des Tatorts mit Strafe bedroht ist, aber nach den §§ 62 bis 65 nicht den österreichischen Strafgesetzen unterliegt.
+**Verfall**
+§20b. (1) Vermögenswerte, die der Verfügungsmacht einer kriminellen Organisation (§278a) oder einer terroristischen Vereinigung (§278b) unterliegen oder als Mittel der Terrorismusfinanzierung (§278d) bereitgestellt oder gesammelt wurden, sind für verfallen zu erklären.
+(2) Vermögenswerte, die aus einer mit Strafe bedrohten Handlung stammen, sind für verfallen zu erklären, wenn die Tat, aus der sie herrühren, auch durch die Gesetze des Tatorts mit Strafe bedroht ist, aber nach den §§62 bis 65 nicht den österreichischen Strafgesetzen unterliegt.
 
 ## § 20c
 <!-- {"label":"§ 20c","id":"NOR12039031","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
@@ -397,16 +397,15 @@ erlitten hat, und zwar in beiden Fällen nur soweit die Haft nicht bereits auf e
 (3) Die §§ 43 und 43a können auch angewendet werden, wenn auf eine Freiheitsstrafe von mehr als zwei beziehungsweise drei, aber nicht mehr als fünf Jahren erkannt wird oder zu erkennen wäre, sofern die Milderungsgründe die Erschwerungsgründe beträchtlich überwiegen und begründete Aussicht besteht, dass der Täter auch bei Verhängung einer solchen Strafe keine weiteren strafbaren Handlungen begehen werde.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR12039401","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 41a","id":"NOR40033803","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
-Außerordentliche Strafmilderung bei Zusammenarbeit mit den
-Strafverfolgungsbehörden
-§ 41a. (1) Offenbart der Täter einer nach den §§ 277, 278 oder 278a strafbaren Handlung oder einer strafbaren Handlung, die mit einer solchen Verabredung, Verbindung oder Organisation im Zusammenhang steht, einer Strafverfolgungsbehörde sein Wissen über Tatsachen, deren Kenntnis wesentlich dazu beiträgt,
-- 1. die aus der Verabredung, Verbindung oder Organisation entstandene Gefahr zu beseitigen oder erheblich zu vermindern,
+**Außerordentliche Strafmilderung bei Zusammenarbeit mit den Strafverfolgungsbehörden**
+§ 41a. (1) Offenbart der Täter einer nach den §§ 277, 278, 278a oder 278b strafbaren Handlung oder einer strafbaren Handlung, die mit einer solchen Verabredung, Vereinigung oder Organisation im Zusammenhang steht, einer Strafverfolgungsbehörde sein Wissen über Tatsachen, deren Kenntnis wesentlich dazu beiträgt,
+- 1. die aus der Verabredung, Vereinigung oder Organisation entstandene Gefahr zu beseitigen oder erheblich zu vermindern,
 - 2. die Aufklärung einer solchen strafbaren Handlung über seinen eigenen Tatbeitrag hinaus zu fördern oder
-- 3. eine Person auszuforschen, die an einer solchen Verabredung führend teilgenommen hat oder in einer solchen Verbindung oder Organisation führend tätig war,
+- 3. eine Person auszuforschen, die an einer solchen Verabredung führend teilgenommen hat oder in einer solchen Vereinigung oder Organisation führend tätig war,
 so kann ein gesetzliches Mindestmaß der Strafe nach Maßgabe des § 41 unterschritten werden, wenn dies der Bedeutung der geoffenbarten Tatsachen im Verhältnis zur Schuld des Täters entspricht. § 41 Abs. 3 gilt entsprechend.
-(2) Abs. 1 gilt für den Beteiligten einer Verabredung, Verbindung oder Organisation, die nach dem Verbotsgesetz strafbar ist, und für den Täter einer strafbaren Handlung, die mit einer solchen Verabredung, Verbindung oder Organisation im Zusammenhang steht, entsprechend.
+(2) Abs. 1 gilt für den Beteiligten einer Verabredung, Verbindung (Anm.: richtig: Vereinigung) oder Organisation, die nach dem Verbotsgesetz strafbar ist, und für den Täter einer strafbaren Handlung, die mit einer solchen Verabredung, Verbindung (Anm.: richtig: Vereinigung) oder Organisation im Zusammenhang steht, entsprechend.
 (3) Bezieht sich das Wissen des Täters auf strafbare Handlungen, für die die österreichischen Strafgesetze nicht gelten, so ist Abs. 1 gleichwohl anzuwenden, soweit die Leistung von Rechtshilfe zulässig wäre.
 
 ## § 42
@@ -638,7 +637,7 @@ in allen übrigen Fällen.
 § 63. Die österreichischen Strafgesetze gelten auch für Taten, die auf einem österreichischen Schiff oder Luftfahrzeug begangen worden sind, unabhängig davon, wo sich dieses befindet.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40008251","since":"2000-07-01","amended_by":"BGBl. I Nr. 34/2000"} -->
+<!-- {"label":"§ 64","id":"NOR40033804","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze
 des Tatorts bestraft werden
@@ -658,7 +657,17 @@ des Tatorts bestraft werden
 auch wenn sie im Ausland begangen worden sind, unabhängig von den Strafgesetzen des Tatorts verpflichtet ist;
 - 7. strafbare Handlungen, die ein Österreicher gegen einen Österreicher begeht, wenn beide ihren Wohnsitz oder gewöhnlichen Aufenthalt im Inland haben;
 - 8. Beteiligung (§ 12) an einer strafbaren Handlung, die der
-unmittelbare Täter im Inland begangen hat, sowie Hehlerei (§ 164) und Geldwäscherei (§§ 165, 278a Abs. 2) in bezug auf eine im Inland begangene Tat.
+unmittelbare Täter im Inland begangen hat, sowie Hehlerei (§ 164) und Geldwäscherei (§ 165) in bezug auf eine im Inland begangene Tat;
+- 9. terroristische Vereinigung (§ 278b) und terroristische Straftaten (§ 278c) sowie damit im Zusammenhang begangene strafbare Handlungen nach den §§ 128 bis 131, 144 und 145 sowie 223 und 224, wenn
+  - a) der Täter zur Zeit der Tat Österreicher war oder wenn er die österreichische Staatsbürgerschaft später erworben hat und zur Zeit der Einleitung des Strafverfahrens noch besitzt,
+  - b) der Täter seinen Wohnsitz oder gewöhnlichen Aufenthalt im Inland hat,
+  - c) die Tat zugunsten einer juristischen Person mit Sitz in Österreich begangen wurde,
+  - d) die Tat gegen den Nationalrat, den Bundesrat, die Bundesversammlung, die Bundesregierung, einen Landtag, eine Landesregierung, den Verfassungsgerichtshof, den Verwaltungsgerichtshof, den Obersten Gerichtshof, sonst ein Gericht oder eine Behörde oder gegen die Bevölkerung der Republik Österreich begangen wurde,
+  - e) die Tat gegen ein Organ der Europäischen Union oder eine gemäß den Verträgen zur Gründung der Europäischen Gemeinschaften oder dem Vertrag über die Europäische Union geschaffene Einrichtung mit Sitz in der Republik Österreich begangen wurde oder
+  - f) der Täter zur Zeit der Tat Ausländer war, sich in Österreich aufhält und nicht ausgeliefert werden kann;
+- 10. Terrorismusfinanzierung (§ 278d), wenn
+  - a) der Täter zur Zeit der Tat Österreicher war oder wenn er die österreichische Staatsbürgerschaft später erworben hat und zur Zeit der Einleitung des Strafverfahrens noch besitzt oder
+  - b) der Täter zur Zeit der Tat Ausländer war, sich in Österreich aufhält und nicht ausgeliefert werden kann.
 (2) Können die im Abs. 1 genannten Strafgesetze bloß deshalb nicht angewendet werden, weil sich die Tat als eine mit strengerer Strafe bedrohte Handlung darstellt, so ist die im Ausland begangene Tat gleichwohl unabhängig von den Strafgesetzen des Tatorts nach den österreichischen Strafgesetzen zu bestrafen.
 
 ## § 65
@@ -736,10 +745,10 @@ unmittelbare Täter im Inland begangen hat, sowie Hehlerei (§ 164) und Geldwäs
 § 73. Sofern das Gesetz nicht ausdrücklich auf die Verurteilung durch ein inländisches Gericht abstellt, stehen ausländische Verurteilungen inländischen gleich, wenn sie den Rechtsbrecher wegen einer Tat schuldig sprechen, die auch nach österreichischem Recht gerichtlich strafbar ist, und in einem den Grundsätzen des Art. 6 der europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren ergangen sind.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40017132","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
+<!-- {"label":"§ 74","id":"NOR40033805","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 Andere Begriffsbestimmungen
-§ 74. Im Sinn dieses Bundesgesetzes ist
+§ 74. (1) Im Sinn dieses Bundesgesetzes ist
 - 1. unmündig: wer das vierzehnte Lebensjahr noch nicht vollendet hat;
 - 2. (Anm.: aufgehoben durch BGBl. I Nr. 19/2001)
 - 3. minderjährig: wer das achtzehnte Lebensjahr noch nicht vollendet hat;
@@ -749,7 +758,9 @@ Andere Begriffsbestimmungen
 - 4c. ausländischer Beamter: jeder, der in einem anderen Staat ein Amt in der Gesetzgebung, Verwaltung oder Justiz innehat, der eine öffentliche Aufgabe für einen anderen Staat oder eine Behörde oder ein öffentliches Unternehmen eines solchen wahrnimmt oder der Beamter oder Bevollmächtigter einer internationalen Organisation ist;
 - 5. gefährliche Drohung: eine Drohung mit einer Verletzung an Körper, Freiheit, Ehre oder Vermögen, die geeignet ist, dem Bedrohten mit Rücksicht auf die Verhältnisse und seine persönliche Beschaffenheit oder die Wichtigkeit des angedrohten Übels begründete Besorgnisse einzuflößen, ohne Unterschied, ob das angedrohte Übel gegen den Bedrohten selbst, gegen dessen Angehörige oder gegen andere unter seinen Schutz gestellte oder ihm persönlich nahestehende Personen gerichtet ist;
 - 6. Entgelt: jede einer Bewertung in Geld zugängliche Gegenleistung, auch wenn sie einer anderen Person zugute kommen soll als der, der sie angeboten oder gegeben wird;
-- 7. Urkunde: eine Schrift, die errichtet worden ist, um ein Recht oder ein Rechtsverhältnis zu begründen, abzuändern oder aufzuheben oder eine Tatsache von rechtlicher Bedeutung zu beweisen.
+- 7. Urkunde: eine Schrift, die errichtet worden ist, um ein Recht oder ein Rechtsverhältnis zu begründen, abzuändern oder aufzuheben oder eine Tatsache von rechtlicher Bedeutung zu beweisen;
+- 8. Computersystem: sowohl einzelne als auch verbundene Vorrichtungen, die der automationsunterstützten Datenverarbeitung dienen.
+(2) Im Sinne dieses Bundesgesetzes sind Daten sowohl personenbezogene und nicht personenbezogene Daten als auch Programme.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12029618","since":"1975-01-01"} -->
@@ -1114,20 +1125,34 @@ Verletzung des Briefgeheimnisses und Unterdrückung von Briefen
 (3) Ebenso ist zu bestrafen, wer einen Brief oder ein anderes Schriftstück (Abs. 1) vor Kenntnisnahme durch den Empfänger unterschlägt oder sonst unterdrückt.
 (4) Der Täter ist nur auf Verlangen des Verletzten zu verfolgen. Wird die Tat jedoch von einem Beamten in Ausübung seines Amtes oder unter Ausnützung der ihm durch seine Amtstätigkeit gebotenen Gelegenheit begangen, so hat der öffentliche Ankläger den Täter mit Ermächtigung des Verletzten zu verfolgen.
 
-## § 119
-<!-- {"label":"§ 119","id":"NOR12029662","since":"1975-01-01"} -->
+## § 118a
+<!-- {"label":"§ 118a","id":"NOR40033806","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
-Verletzung des Fernmeldegeheimnisses
-§ 119. (1) Wer in der Absicht, sich oder einem anderen Unbefugten von einer durch eine Fernmeldeanlage übermittelten und nicht für ihn bestimmten Mitteilung Kenntnis zu verschaffen, eine Vorrichtung an einer Fernmeldeanlage anbringt oder sonst empfangsbereit macht, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Ebenso ist zu bestrafen, wer eine Vorrichtung, die an einer Fernmeldeanlage angebracht oder sonst empfangsbereit gemacht worden ist, in der im Abs. 1 bezeichneten Absicht benützt.
-(3) Der Täter ist nur auf Verlangen des Verletzten zu verfolgen. Wird die Tat jedoch von einem Beamten in Ausübung seines Amtes oder unter Ausnützung der ihm durch seine Amtstätigkeit gebotenen Gelegenheit begangen, so hat der öffentliche Ankläger den Täter mit Ermächtigung des Verletzten zu verfolgen.
+Widerrechtlicher Zugriff auf ein Computersystem
+§ 118a. (1) Wer sich in der Absicht, sich oder einem anderen Unbefugten von in einem Computersystem gespeicherten und nicht für ihn bestimmten Daten Kenntnis zu verschaffen und dadurch, dass er die Daten selbst benützt, einem anderen, für den sie nicht bestimmt sind, zugänglich macht oder veröffentlicht, sich oder einem anderen einen Vermögensvorteil zuzuwenden oder einem anderen einen Nachteil zuzufügen, zu einem Computersystem, über das er nicht oder nicht allein verfügen darf, oder zu einem Teil eines solchen Zugang verschafft, indem er spezifische Sicherheitsvorkehrungen im Computersystem verletzt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Der Täter ist nur mit Ermächtigung des Verletzten zu verfolgen.
+
+## § 119
+<!-- {"label":"§ 119","id":"NOR40033807","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+
+Verletzung des Telekommunikationsgeheimnisses
+§ 119. (1) Wer in der Absicht, sich oder einem anderen Unbefugten vom Inhalt einer im Wege einer Telekommunikation (§ 3 Z 13 TKG) oder eines Computersystems übermittelten und nicht für ihn bestimmten Nachricht Kenntnis zu verschaffen, eine Vorrichtung, die an der Telekommunikationsanlage oder an dem Computersystem angebracht oder sonst empfangsbereit gemacht wurde, benützt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Der Täter ist nur mit Ermächtigung des Verletzten zu verfolgen.
+
+## § 119a
+<!-- {"label":"§ 119a","id":"NOR40033808","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+
+**Missbräuchliches Abfangen von Daten**
+§ 119a. (1) Wer in der Absicht, sich oder einem anderen Unbefugten von im Wege eines Computersystems übermittelten und nicht für ihn bestimmten Daten Kenntnis zu verschaffen und dadurch, dass er die Daten selbst benützt, einem anderen, für den sie nicht bestimmt sind, zugänglich macht oder veröffentlicht, sich oder einem anderen einen Vermögensvorteil zuzuwenden oder einem anderen einen Nachteil zuzufügen, eine Vorrichtung, die an dem Computersystem angebracht oder sonst empfangsbereit gemacht wurde, benützt oder die elektromagnetische Abstrahlung eines Computersystems auffängt, ist, wenn die Tat nicht nach § 119 mit Strafe bedroht ist, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Der Täter ist nur mit Ermächtigung des Verletzten zu verfolgen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR12039404","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 120","id":"NOR40033809","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 Mißbrauch von Tonaufnahme- oder Abhörgeräten
 § 120. (1) Wer ein Tonaufnahmegerät oder ein Abhörgerät benützt, um sich oder einem anderen Unbefugten von einer nicht öffentlichen und nicht zu seiner Kenntnisnahme bestimmten Äußerung eines anderen Kenntnis zu verschaffen, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer ohne Einverständnis des Sprechenden die Tonaufnahme einer nicht öffentlichen Äußerung eines anderen einem Dritten, für den sie nicht bestimmt ist, zugänglich macht oder eine solche Aufnahme veröffentlicht.
+(2a) Wer eine im Wege einer Telekommunikation (§ 3 Z 13 TKG) übermittelte und nicht für ihn bestimmte Nachricht in der Absicht, sich oder einem anderen Unbefugten vom Inhalt dieser Nachricht Kenntnis zu verschaffen, aufzeichnet, einem anderen Unbefugten zugänglich macht oder veröffentlicht, ist, wenn die Tat nicht nach den vorstehenden Bestimmungen oder nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
 (3) Der Täter ist nur mit Ermächtigung des Verletzten zu verfolgen.
 
 ## § 121
@@ -1188,12 +1213,27 @@ Schwere Sachbeschädigung
 (2) Wer durch die Tat an der Sache einen 40 000 Euro übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 126a
-<!-- {"label":"§ 126a","id":"NOR40023111","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 126a","id":"NOR40033810","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 Datenbeschädigung
 § 126a. (1) Wer einen anderen dadurch schädigt, daß er automationsunterstützt verarbeitete, übermittelte oder überlassene Daten, über die er nicht oder nicht allein verfügen darf, verändert, löscht oder sonst unbrauchbar macht oder unterdrückt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Unter Daten im Sinn des Abs. 1 sind sowohl personenbezogene und nicht personenbezoge Daten als auch Programme zu verstehen.
-(3) Wer durch die Tat an den Daten einen 2 000 Euro übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen, wer einen 40 000 Euro übersteigenden Schaden herbeiführt, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(2) Wer durch die Tat an den Daten einen 2 000 Euro übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen, wer einen 40 000 Euro übersteigenden Schaden herbeiführt, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+
+## § 126b
+<!-- {"label":"§ 126b","id":"NOR40033811","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+
+Störung der Funktionsfähigkeit eines Computersystems
+§ 126b. Wer die Funktionsfähigkeit eines Computersystems, über das er nicht oder nicht allein verfügen darf, dadurch schwer stört, dass er Daten eingibt oder übermittelt, ist, wenn die Tat nicht nach § 126a mit Strafe bedroht ist, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+
+## § 126c
+<!-- {"label":"§ 126c","id":"NOR40033812","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+
+Missbrauch von Computerprogrammen oder Zugangsdaten
+§ 126c. (1) Wer
+- 1. ein Computerprogramm, das nach seiner besonderen Beschaffenheit ersichtlich zur Begehung eines widerrechtlichen Zugriffs auf ein Computersystem (§ 118a), einer Verletzung des Telekommunikationsgeheimnisses (§ 119), eines missbräuchlichen Abfangens von Daten (§ 119a), einer Datenbeschädigung (§ 126a) oder einer Störung der Funktionsfähigkeit eines Computersystems (§ 126b) geschaffen oder adaptiert worden ist, oder eine vergleichbare solche Vorrichtung oder
+- 2. ein Computerpasswort, einen Zugangscode oder vergleichbare Daten, die den Zugriff auf ein Computersystem oder einen Teil davon ermöglichen,
+mit dem Vorsatz herstellt, einführt, vertreibt, veräußert oder sonst zugänglich macht, dass sie zur Begehung einer der in Z 1 genannten strafbaren Handlungen gebraucht werden, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig verhindert, dass das in Abs. 1 genannte Computerprogramm oder die damit vergleichbare Vorrichtung oder das Passwort, der Zugangscode oder die damit vergleichbaren Daten in der in den §§ 118a, 119, 119a, 126a oder 126b bezeichneten Weise gebraucht werden. Besteht die Gefahr eines solchen Gebrauches nicht oder ist sie ohne Zutun des Täters beseitigt worden, so ist er nicht zu bestrafen, wenn er sich in Unkenntnis dessen freiwillig und ernstlich bemüht, sie zu beseitigen.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12029671","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -1223,10 +1263,10 @@ Schwerer Diebstahl
 - 4. bei dem er oder mit seinem Wissen ein anderer Beteiligter (§ 12) eine Waffe oder ein anderes Mittel bei sich führt, um den Widerstand einer Person zu überwinden oder zu verhindern.
 
 ## § 130
-<!-- {"label":"§ 130","id":"NOR12029674","since":"1975-01-01"} -->
+<!-- {"label":"§ 130","id":"NOR40033813","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
-Gewerbsmäßiger Diebstahl und Bandendiebstahl
-§ 130. Wer einen Diebstahl gewerbsmäßig oder als Mitglied einer Bande unter Mitwirkung (§ 12) eines anderen Bandenmitglieds begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Wer einen schweren Diebstahl (§ 128) oder einen Diebstahl durch Einbruch oder mit Waffen (§ 129) in der Absicht begeht, sich durch die wiederkehrende Begehung der Tat eine fortlaufende Einnahme zu verschaffen, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+**Gewerbsmäßiger Diebstahl und Diebstahl im Rahmen einer kriminellen Vereinigung**
+§ 130. Wer einen Diebstahl gewerbsmäßig oder als Mitglied einer kriminellen Vereinigung unter Mitwirkung (§ 12) eines anderen Mitglieds dieser Vereinigung begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Wer einen schweren Diebstahl (§ 128) oder einen Diebstahl durch Einbruch oder mit Waffen (§ 129) in der Absicht begeht, sich durch die wiederkehrende Begehung der Tat eine fortlaufende Einnahme zu verschaffen, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 ## § 131
 <!-- {"label":"§ 131","id":"NOR12029675","since":"1975-01-01"} -->
@@ -1318,10 +1358,10 @@ begeht.
 (2) Wer einen Raub ohne Anwendung erheblicher Gewalt an einer Sache geringen Wertes begeht, ist, wenn die Tat nur unbedeutende Folgen nach sich gezogen hat und es sich um keinen schweren Raub (§ 143) handelt, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR12029687","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 143","id":"NOR40033814","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
-Schwerer Raub
-§ 143. Wer einen Raub als Mitglied einer Bande unter Mitwirkung (§ 12) eines anderen Bandenmitglieds begeht oder wer einen Raub unter Verwendung einer Waffe verübt, ist mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen. Ebenso ist der Täter zu bestrafen, wenn durch die ausgeübte Gewalt jemand schwer verletzt wird (§ 84 Abs. 1). Hat die Gewaltanwendung jedoch eine Körperverletzung mit schweren Dauerfolgen (§ 85) zur Folge, ist der Täter mit Freiheitsstrafe von zehn bis zu zwanzig Jahren, hat sie aber den Tod eines Menschen zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
+**Schwerer Raub**
+§ 143. Wer einen Raub als Mitglied einer kriminellen Vereinigung unter Mitwirkung (§ 12) eines anderen Mitglieds dieser Vereinigung begeht oder wer einen Raub unter Verwendung einer Waffe verübt, ist mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen. Ebenso ist der Täter zu bestrafen, wenn durch die ausgeübte Gewalt jemand schwer verletzt wird (§ 84 Abs. 1). Hat die Gewaltanwendung jedoch eine Körperverletzung mit schweren Dauerfolgen (§ 85) zur Folge, ist der Täter mit Freiheitsstrafe von zehn bis zu zwanzig Jahren, hat sie aber den Tod eines Menschen zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR12029688","since":"1975-01-01"} -->
@@ -1350,11 +1390,11 @@ ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 § 146. Wer mit dem Vorsatz, durch das Verhalten des Getäuschten sich oder einen Dritten unrechtmäßig zu bereichern, jemanden durch Täuschung über Tatsachen zu einer Handlung, Duldung oder Unterlassung verleitet, die diesen oder einen anderen am Vermögen schädigt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR40023120","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 147","id":"NOR40033815","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 Schwerer Betrug
 § 147. (1) Wer einen Betrug begeht, indem er zur Täuschung
-- 1. eine falsche oder verfälschte Urkunde, ein anderes solches Beweismittel oder ein unrichtiges Meßgerät benützt,
+- 1. eine falsche oder verfälschte Urkunde, falsche oder verfälschte Daten, ein anderes solches Beweismittel oder ein unrichtiges Meßgerät benützt,
 - 2. ein zur Bezeichnung der Grenze oder des Wasserstands bestimmtes Zeichen unrichtig setzt, verrückt, beseitigt oder unkenntlich macht oder
 - 3. sich fälschlich für einen Beamten ausgibt,
 ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
@@ -1368,10 +1408,10 @@ ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 § 148. Wer einen Betrug gewerbsmäßig begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren, wer jedoch einen schweren Betrug in der Absicht begeht, sich durch dessen wiederkehrende Begehung eine fortlaufende Einnahme zu verschaffen, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 ## § 148a
-<!-- {"label":"§ 148a","id":"NOR40023122","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 148a","id":"NOR40033816","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 Betrügerischer Datenverarbeitungsmißbrauch
-§ 148a. (1) Wer mit dem Vorsatz, sich oder einen Dritten unrechtmäßig zu bereichern, einen anderen dadurch am Vermögen schädigt, daß er das Ergebnis einer automationsunterstützten Datenverarbeitung durch Gestaltung des Programms, durch Eingabe, Veränderung oder Löschung von Daten (§ 126a Abs. 2) oder sonst durch Einwirkung auf den Ablauf des Verarbeitungsvorgangs beeinflußt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+§ 148a. (1) Wer mit dem Vorsatz, sich oder einen Dritten unrechtmäßig zu bereichern, einen anderen dadurch am Vermögen schädigt, daß er das Ergebnis einer automationsunterstützten Datenverarbeitung durch Gestaltung des Programms, durch Eingabe, Veränderung, Löschung oder Unterdrückung von Daten (§ 126a Abs. 2) oder sonst durch Einwirkung auf den Ablauf des Verarbeitungsvorgangs beeinflußt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Wer die Tat gewerbsmäßig begeht oder durch die Tat einen 2 000 Euro übersteigenden Schaden herbeiführt, ist mit Freiheitsstrafe bis zu drei Jahren, wer durch die Tat einen 40 000 Euro übersteigenden Schaden herbeiführt, mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 ## § 149
@@ -1527,13 +1567,14 @@ Hehlerei
 (4) Wer eine Sache im Wert von mehr als 40 000 Euro verhehlt oder wer die Hehlerei gewerbsmäßig betreibt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Ebenso ist der Hehler zu bestrafen, wenn die mit Strafe bedrohte Handlung, durch die die Sache erlangt worden ist, aus einem anderen Grund als wegen gewerbsmäßiger Begehung mit einer Freiheitsstrafe bedroht ist, die fünf Jahre erreicht oder übersteigt, und der Hehler die Umstände kennt, die diese Strafdrohung begründen.
 
 ## § 165
-<!-- {"label":"§ 165","id":"NOR40023130","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 165","id":"NOR40033817","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 Geldwäscherei
-§ 165. (1) Wer Vermögensbestandteile, die aus einem Verbrechen, einem Vergehen nach den §§ 304 bis 308 oder einem in die Zuständigkeit der Gerichte fallenden Finanzvergehen des Schmuggels oder der Hinterziehung von Eingangs- oder Ausgangsabgaben eines anderen herrühren, verbirgt oder ihre Herkunft verschleiert, insbesondere, indem er im Rechtsverkehr über den Ursprung oder die wahre Beschaffenheit dieser Vermögensbestandteile, das Eigentum oder sonstige Rechte an ihnen, die Verfügungsbefugnis über sie, ihre Übertragung oder darüber, wo sie sich befinden, falsche Angaben macht, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+§ 165. (1) Wer Vermögensbestandteile, die aus einem Verbrechen, einem Vergehen nach den §§ 223, 224, 225, 229, 230, 269, 278, 278d, 288, 289, 293, 295 oder 304 bis 308 oder einem in die Zuständigkeit der Gerichte fallenden Finanzvergehen des Schmuggels oder der Hinterziehung von Eingangs- oder Ausgangsabgaben eines anderen herrühren, verbirgt oder ihre Herkunft verschleiert, insbesondere, indem er im Rechtsverkehr über den Ursprung oder die wahre Beschaffenheit dieser Vermögensbestandteile, das Eigentum oder sonstige Rechte an ihnen, die Verfügungsbefugnis über sie, ihre Übertragung oder darüber, wo sie sich befinden, falsche Angaben macht, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer wissentlich solche Vermögensbestandteile an sich bringt, verwahrt, anlegt, verwaltet, umwandelt, verwertet oder einem Dritten überträgt.
-(3) Wer die Tat in bezug auf einen 40 000 Euro übersteigenden Wert oder als Mitglied einer Bande begeht, die sich zur fortgesetzten Geldwäscherei verbunden hat, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(3) Wer die Tat in bezug auf einen 40 000 Euro übersteigenden Wert oder als Mitglied einer kriminellen Vereinigung begeht, die sich zur fortgesetzten Geldwäscherei verbunden hat, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (4) Ein Vermögensbestandteil rührt aus einer strafbaren Handlung her, wenn ihn der Täter der strafbaren Handlung durch die Tat erlangt oder für ihre Begehung empfangen hat oder wenn sich in ihm der Wert des ursprünglich erlangten oder empfangenen Vermögenswertes verkörpert.
+(5) Wer wissentlich Bestandteile des Vermögens einer kriminellen Organisation (§ 278a) oder einer terroristischen Vereinigung (§ 278b) in deren Auftrag oder Interesse an sich bringt, verwahrt, anlegt, verwaltet, umwandelt, verwertet oder einem Dritten überträgt, ist mit Freiheitsstrafe bis zu drei Jahren, wer die Tat in Bezug auf einen 40 000 Euro übersteigenden Wert begeht, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 165a
 <!-- {"label":"§ 165a","id":"NOR12036318","since":"1993-10-01","amended_by":"BGBl. Nr. 527/1993"} -->
@@ -1543,18 +1584,18 @@ Geldwäscherei
 (2) Wenn ohne Zutun des Täters wesentliche Vermögensbestandteile, auf die sich die Geldwäscherei bezogen hat, sichergestellt werden, ist der Täter nicht zu bestrafen, wenn er sich in Unkenntnis dessen freiwillig und ernstlich um die Sicherstellung bemüht hat.
 
 ## § 166
-<!-- {"label":"§ 166","id":"NOR12029712","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 166","id":"NOR40033818","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
-Begehung im Familienkreis
-§ 166. (1) Wer eine Sachbeschädigung, eine Datenbeschädigung, einen Diebstahl mit Ausnahme der in den §§ 129 Z. 4, 131 genannten Fälle, eine Entziehung von Energie, eine Veruntreuung, eine Unterschlagung, eine dauernde Sachentziehung, einen Eingriff in fremdes Jagd- oder Fischereirecht mit Ausnahme der in den §§ 138 Z. 2 und 3, 140 genannten Fälle, einen Betrug, einen betrügerischen Datenverarbeitungsmißbrauch, eine Untreue, eine Geschenkannahme durch Machthaber oder eine Hehlerei zum Nachteil seines Ehegatten, eines Verwandten in gerader Linie, seines Bruders oder seiner Schwester oder zum Nachteil eines anderen Angehörigen begeht, sofern er mit diesem in Hausgemeinschaft lebt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen, wenn die Tat jedoch sonst mit einer Freiheitsstrafe bedroht wäre, die drei Jahre erreicht oder übersteigt, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Ein Vormund, Kurator oder Sachwalter, der zum Nachteil desjenigen handelt, für den er bestellt worden ist, wird jedoch nicht begünstigt.
-(2) Ebenso ist zu bestrafen, wer sich an der Tat bloß zum Vorteil eines anderen beteiligt (§ 12), der zum Verletzten in einer der genannten Beziehungen steht.
+**Begehung im Familienkreis**
+§166. (1) Wer eine Sachbeschädigung, eine Datenbeschädigung, eine Störung der Funktionsfähigkeit eines Computersystems, einen Diebstahl mit Ausnahme der in den §§129 Z4, 131 genannten Fälle, eine Entziehung von Energie, eine Veruntreuung, eine Unterschlagung, eine dauernde Sachentziehung, einen Eingriff in fremdes Jagd- oder Fischereirecht mit Ausnahme der in den §§138 Z2 und 3, 140 genannten Fälle, einen Betrug, einen betrügerischen Datenverarbeitungsmißbrauch, eine Untreue, eine Geschenkannahme durch Machthaber oder eine Hehlerei zum Nachteil seines Ehegatten, eines Verwandten in gerader Linie, seines Bruders oder seiner Schwester oder zum Nachteil eines anderen Angehörigen begeht, sofern er mit diesem in Hausgemeinschaft lebt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen, wenn die Tat jedoch sonst mit einer Freiheitsstrafe bedroht wäre, die drei Jahre erreicht oder übersteigt, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Ein Vormund, Kurator oder Sachwalter, der zum Nachteil desjenigen handelt, für den er bestellt worden ist, wird jedoch nicht begünstigt.
+(2) Ebenso ist zu bestrafen, wer sich an der Tat bloß zum Vorteil eines anderen beteiligt (§12), der zum Verletzten in einer der genannten Beziehungen steht.
 (3) Der Täter ist nur auf Verlangen des Verletzten zu verfolgen.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40009472","since":"2000-08-01","amended_by":"BGBl. I Nr. 58/2000"} -->
+<!-- {"label":"§ 167","id":"NOR40033819","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 Tätige Reue
-§ 167. (1) Die Strafbarkeit wegen Sachbeschädigung, Datenbeschädigung, Diebstahls, Entziehung von Energie, Veruntreuung, Unterschlagung, dauernder Sachentziehung, Eingriffs in fremdes Jagd- oder Fischereirecht, Entwendung, Betrugs, betrügerischen Datenverarbeitungsmißbrauchs, Erschleichung einer Leistung, Notbetrugs, Untreue, Geschenkannahme durch Machthaber, Förderungsmißbrauchs, Wuchers, betrügerischer Krida, Schädigung fremder Gläubiger, Begünstigung eines Gläubigers, grob fahrlässiger Beeinträchtigung von Gläubigerinteressen, Vollstreckungsvereitelung und Hehlerei wird durch tätige Reue aufgehoben.
+§ 167. (1) Die Strafbarkeit wegen Sachbeschädigung, Datenbeschädigung, Störung der Funktionsfähigkeit eines Computersystems, Diebstahls, Entziehung von Energie, Veruntreuung, Unterschlagung, dauernder Sachentziehung, Eingriffs in fremdes Jagd- oder Fischereirecht, Entwendung, Betrugs, betrügerischen Datenverarbeitungsmißbrauchs, Erschleichung einer Leistung, Notbetrugs, Untreue, Geschenkannahme durch Machthaber, Förderungsmißbrauchs, Wuchers, betrügerischer Krida, Schädigung fremder Gläubiger, Begünstigung eines Gläubigers, grob fahrlässiger Beeinträchtigung von Gläubigerinteressen, Vollstreckungsvereitelung und Hehlerei wird durch tätige Reue aufgehoben.
 (2) Dem Täter kommt tätige Reue zustatten, wenn er, bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, wenngleich auf Andringen des Verletzten, so doch ohne hiezu gezwungen zu sein,
 - 1. den ganzen aus seiner Tat entstandenen Schaden gutmacht oder
 - 2. sich vertraglich verpflichtet, dem Verletzten binnen einer bestimmten Zeit solche Schadensgutmachung zu leisten. In letzterem Fall lebt die Strafbarkeit wieder auf, wenn der Täter seine Verpflichtung nicht einhält.
@@ -1930,14 +1971,14 @@ Sexueller Mißbrauch von Unmündigen
 (4) Übersteigt das Alter des Täters das Alter der unmündigen Person nicht um mehr als vier Jahre und ist keine der Folgen des Abs. 3 eingetreten, so ist der Täter nach Abs. 1 und 2 nicht zu bestrafen, es sei denn, die unmündige Person hätte das zwölfte Lebensjahr noch nicht vollendet.
 
 ## § 207a
-<!-- {"label":"§ 207a","id":"NOR12039059","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 207a","id":"NOR40033820","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 Pornographische Darstellungen mit Unmündigen
 § 207a. (1) Wer eine bildliche Darstellung einer geschlechtlichen Handlung an einer unmündigen Person oder einer unmündigen Person an sich selbst, an einer anderen Person oder mit einem Tier, deren Betrachtung nach den Umständen den Eindruck vermittelt, daß es bei ihrer Herstellung zu einer solchen geschlechtlichen Handlung gekommen ist,
 - 1. herstellt oder zum Zweck der Verbreitung einführt, befördert oder ausführt oder
 - 2. einem anderen anbietet, verschafft, überläßt, vorführt oder sonst zugänglich macht,
 ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(2) Mit Freiheitsstrafe bis zu drei Jahren ist zu bestrafen, wer die im Abs. 1 bezeichnete Tat gewerbsmäßig oder als Mitglied einer Bande begeht.
+(2) Mit Freiheitsstrafe bis zu drei Jahren ist zu bestrafen, wer die im Abs. 1 bezeichnete Tat gewerbsmäßig oder als Mitglied einer kriminellen Vereinigung begeht.
 (3) Wer sich eine pornographische Darstellung mit Unmündigen (Abs. 1) verschafft oder eine solche besitzt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (4) Der Täter ist nach Abs. 1, 2 und 3 nicht zu bestrafen, wenn die Tat nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
 
@@ -1994,12 +2035,12 @@ Förderung gewerbsmäßiger Unzucht
 § 215. Wer eine Person der gewerbsmäßigen Unzucht zuführt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 
 ## § 216
-<!-- {"label":"§ 216","id":"NOR12029765","since":"1984-08-01","amended_by":"BGBl. Nr. 295/1984"} -->
+<!-- {"label":"§ 216","id":"NOR40033822","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 Zuhälterei
 § 216. (1) Wer mit dem Vorsatz, sich aus der gewerbsmäßigen Unzucht einer anderen Person eine fortlaufende Einnahme zu verschaffen, diese Person ausnützt, ist mit Freiheitsstrafe bis zu sechs Monaten zu bestrafen.
 (2) Wer mit dem Vorsatz, sich aus der gewerbsmäßigen Unzucht einer anderen Person eine fortlaufende Einnahme zu verschaffen, diese Person ausbeutet, sie einschüchtert, ihr die Bedingungen der Ausübung der Unzucht vorschreibt oder mehrere solche Personen zugleich ausnützt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
-(3) Wer eine nach den vorstehenden Bestimmungen mit Strafe bedrohte Handlung als Mitglied einer Bande begeht, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(3) Wer eine nach den vorstehenden Bestimmungen mit Strafe bedrohte Handlung als Mitglied einer kriminellen Vereinigung begeht, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (4) Mit Freiheitsstrafe bis zu zwei Jahren ist auch zu bestrafen, wer durch Einschüchterung eine Person abhält, die gewerbsmäßige Unzucht aufzugeben.
 
 ## § 217
@@ -2028,13 +2069,18 @@ Menschenhandel
 § 220a. Wer in einem Druckwerk, in einem Laufbild oder sonst öffentlich zur Unzucht mit Tieren auffordert oder sie in einer Art gutheißt, die geeignet ist, solche Unzuchtshandlungen nahezulegen, ist, sofern er nicht als Beteiligter (§ 12) mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 222
-<!-- {"label":"§ 222","id":"NOR12029771","since":"1975-01-01"} -->
+<!-- {"label":"§ 222","id":"NOR40033823","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
-Elfter Abschnitt
-Tierquälerei
-Tierquälerei
-§ 222. (1) Wer ein Tier roh mißhandelt oder ihm unnötige Qualen zufügt, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Ebenso ist zu bestrafen, wer, wenn auch nur fahrlässig, im Zusammenhang mit der Beförderung einer größeren Zahl von Tieren diese dadurch, daß er Fütterung oder Tränke unterläßt, oder auf andere Weise längere Zeit hindurch einem qualvollen Zustand aussetzt.
+**Elfter Abschnitt**
+**Tierquälerei**
+**Tierquälerei**
+§ 222. (1) Wer ein Tier
+- 1. roh misshandelt oder ihm unnötige Qualen zufügt,
+- 2. aussetzt, obwohl es in der Freiheit zu leben unfähig ist, oder
+- 3. mit dem Vorsatz, dass ein Tier Qualen erleide, auf ein anderes Tier hetzt,
+ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer, wenn auch nur fahrlässig, im Zusammenhang mit der Beförderung mehrerer Tiere diese dadurch, dass er Fütterung oder Tränke unterlässt, oder auf andere Weise längere Zeit hindurch einem qualvollen Zustand aussetzt.
+(3) Ebenso ist zu bestrafen, wer ein Wirbeltier mutwillig tötet.
 
 ## § 223
 <!-- {"label":"§ 223","id":"NOR12029772","since":"1975-01-01"} -->
@@ -2059,11 +2105,17 @@ Tierquälerei
 (2) Ebenso ist zu bestrafen, wer eine mit einem nachgemachten oder verfälschten öffentlichen Beglaubigungszeichen versehene, eine einem öffentlichen Beglaubigungszeichen unterschobene oder eine nach der Anbringung eines solchen Zeichens wesentlich veränderte Sache im Rechtsverkehr gebraucht.
 (3) Als öffentliches Beglaubigungszeichen gilt jedes Zeichen, das ein Beamter innerhalb seiner Amtsbefugnisse oder eine mit öffentlichem Glauben versehene Person innerhalb des ihr zugewiesenen Geschäftskreises an einer Sache in der vorgeschriebenen Form angebracht hat, um eine auf die Sache bezügliche Tatsache zu bestätigen.
 
-## § 226
-<!-- {"label":"§ 226","id":"NOR12029775","since":"1975-01-01"} -->
+## § 225a
+<!-- {"label":"§ 225a","id":"NOR40033824","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
-Tätige Reue
-§ 226. (1) Nach den §§ 223 bis 225 ist nicht zu bestrafen, wer freiwillig, bevor die falsche oder verfälschte Urkunde oder die mit dem nachgemachten oder verfälschten öffentlichen Beglaubigungszeichen versehene oder die einem öffentlichen Beglaubigungszeichen unterschobene oder die nach Anbringung eines solchen Zeichens wesentlich veränderte Sache im Rechtsverkehr gebraucht worden ist, durch Vernichtung der Urkunde oder des Beglaubigungszeichens oder auf andere Art die Gefahr beseitigt, daß die Urkunde oder die Sache in der in den §§ 223 bis 225 bezeichneten Weise gebraucht werde.
+**Datenfälschung**
+§ 225a. Wer durch Eingabe, Veränderung, Löschung oder Unterdrückung von Daten falsche Daten mit dem Vorsatz herstellt oder echte Daten mit dem Vorsatz verfälscht, dass sie im Rechtsverkehr zum Beweis eines Rechtes, eines Rechtsverhältnisses oder einer Tatsache gebraucht werden, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+
+## § 226
+<!-- {"label":"§ 226","id":"NOR40033825","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+
+**Tätige Reue**
+§ 226. (1) Nach den §§ 223 bis 225a ist nicht zu bestrafen, wer freiwillig, bevor die falsche oder verfälschte Urkunde, die mit dem nachgemachten oder verfälschten öffentlichen Beglaubigungszeichen versehene oder die einem öffentlichen Beglaubigungszeichen unterschobene oder die nach Anbringung eines solchen Zeichens wesentlich veränderte Sache oder die falschen oder verfälschten Daten im Rechtsverkehr gebraucht worden sind, durch Vernichtung der Urkunde, des Beglaubigungszeichens oder der Daten oder auf andere Art die Gefahr beseitigt, dass die Urkunde, die Sache oder die Daten in der in den §§ 223 bis 225a bezeichneten Weise gebraucht werden.
 (2) Besteht die Gefahr eines solchen Gebrauches nicht oder ist sie ohne Zutun des Täters beseitigt worden, so ist er nicht zu bestrafen, wenn er sich in Unkenntnis dessen freiwillig und ernstlich bemüht, sie zu beseitigen.
 
 ## § 227
@@ -2467,22 +2519,66 @@ Verbrecherisches Komplott
 (2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig durch eine Mitteilung an die Behörde (§ 151 Abs. 3) oder an den Bedrohten oder auf andere Art die beabsichtigte strafbare Handlung verhindert. Unterbleibt die strafbare Handlung ohne Zutun des Täters, so ist er nicht zu bestrafen, wenn er sich in Unkenntnis dessen freiwillig und ernstlich bemüht, die strafbare Handlung zu verhindern.
 
 ## § 278
-<!-- {"label":"§ 278","id":"NOR40008252","since":"2000-07-01","amended_by":"BGBl. I Nr. 34/2000"} -->
+<!-- {"label":"§ 278","id":"NOR40033826","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
-Bandenbildung
-§ 278. (1) Wer sich mit zwei oder mehreren anderen mit dem Vorsatz verbindet, daß von einem oder mehreren Mitgliedern dieser Verbindung fortgesetzt Morde (§ 75) oder andere erhebliche Gewalttaten gegen Leib und Leben, erpresserische Entführungen (§ 102), Überlieferungen an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Raubüberfälle (§ 142), Erpressungen (§ 144), Geldwäscherei (§ 165), gemeingefährliche strafbare Handlungen nach den §§ 169, 171, 173, 176, 177a, 177b, 185 oder 186 oder Menschenhandel (§ 217), strafbare Handlungen gegen die Sicherheit des Verkehrs mit Geld, Wertpapieren und Wertzeichen (§§ 232 bis 239), nicht nur geringfügige Sachbeschädigungen, Diebstähle oder Betrügereien oder nach den §§ 28 Abs. 2 bis 5 oder 31 Abs. 2 des Suchtmittelgesetzes oder nach § 104 Abs. 2 bis 5 des Fremdengesetzes strafbare Handlungen ausgeführt werden, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Hat die Verbindung zu keiner strafbaren Handlung der geplanten Art geführt, so ist kein Mitglied dieser Verbindung zu bestrafen, wenn sich die Verbindung freiwillig auflöst oder sich sonst aus ihrem Verhalten ergibt, daß sie ihr Vorhaben freiwillig aufgegeben hat. Ferner ist wegen Bandenbildung nicht zu bestrafen, wer freiwillig von der Verbindung zurücktritt, bevor eine Tat der geplanten Art ausgeführt oder versucht worden ist; wer an der Verbindung führend teilgenommen hat, jedoch nur dann, wenn er freiwillig durch Mitteilung an die Behörde (§ 151 Abs. 3) oder auf andere Art bewirkt, daß die aus der Verbindung entstandene Gefahr beseitigt wird.
+Kriminelle Vereinigung
+§ 278. (1) Wer eine kriminelle Vereinigung gründet oder sich an einer solchen als Mitglied beteiligt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Eine kriminelle Vereinigung ist ein auf längere Zeit angelegter Zusammenschluss von mehr als zwei Personen, der darauf ausgerichtet ist, dass von einem oder mehreren Mitgliedern der Vereinigung ein oder mehrere Verbrechen, andere erhebliche Gewalttaten gegen Leib und Leben, nicht nur geringfügige Sachbeschädigungen, Diebstähle oder Betrügereien, oder Vergehen nach den §§ 165, 177b, 233 bis 239, 304 oder 307 oder nach den §§ 104 oder 105 des Fremdengesetzes ausgeführt werden.
+(3) Als Mitglied beteiligt sich an einer kriminellen Vereinigung, wer im Rahmen ihrer kriminellen Ausrichtung eine strafbare Handlung begeht oder sich an ihren Aktivitäten durch die Bereitstellung von Informationen oder Vermögenswerten oder auf andere Weise in dem Wissen beteiligt, dass er dadurch die Vereinigung oder deren strafbare Handlungen fördert.
+(4) Hat die Vereinigung zu keiner strafbaren Handlung der geplanten Art geführt, so ist kein Mitglied zu bestrafen, wenn sich die Vereinigung freiwillig auflöst oder sich sonst aus ihrem Verhalten ergibt, dass sie ihr Vorhaben freiwillig aufgegeben hat. Ferner ist wegen krimineller Vereinigung nicht zu bestrafen, wer freiwillig von der Vereinigung zurücktritt, bevor eine Tat der geplanten Art ausgeführt oder versucht worden ist; wer an der Vereinigung führend teilgenommen hat, jedoch nur dann, wenn er freiwillig durch Mitteilung an die Behörde (§ 151 Abs. 3) oder auf andere Art bewirkt, dass die aus der Vereinigung entstandene Gefahr beseitigt wird.
 
 ## § 278a
-<!-- {"label":"§ 278a","id":"NOR40023144","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 278a","id":"NOR40033827","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
-Kriminelle Organisation
-§ 278a. (1) Wer eine auf längere Zeit angelegte unternehmensähnliche Verbindung einer größeren Zahl von Personen gründet oder sich an einer solchen Verbindung als Mitglied beteiligt,
+**Kriminelle Organisation**
+§ 278a. Wer eine auf längere Zeit angelegte unternehmensähnliche Verbindung einer größeren Zahl von Personen gründet oder sich an einer solchen Verbindung als Mitglied beteiligt (§ 278 Abs. 3),
 - 1. die, wenn auch nicht ausschließlich, auf die wiederkehrende und geplante Begehung schwerwiegender strafbarer Handlungen, die das Leben, die körperliche Unversehrtheit, die Freiheit oder das Vermögen bedrohen, oder schwerwiegender strafbarer Handlungen im Bereich der sexuellen Ausbeutung von Menschen, der Schlepperei oder des unerlaubten Verkehrs mit Kampfmitteln, Kernmaterial und radioaktiven Stoffen, gefährlichen Abfällen, Falschgeld oder Suchtmitteln ausgerichtet ist,
 - 2. die dadurch eine Bereicherung in großem Umfang oder erheblichen Einfluß auf Politik oder Wirtschaft anstrebt und
 - 3. die andere zu korrumpieren oder einzuschüchtern oder sich auf besondere Weise gegen Strafverfolgungsmaßnahmen abzuschirmen sucht,
-ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. § 278 Abs. 2 gilt entsprechend.
-(2) Wer wissentlich Bestandteile des Vermögens einer kriminellen Organisation (Abs. 1) in deren Auftrag oder Interesse an sich bringt, verwahrt, anlegt, verwaltet, umwandelt, verwertet oder einem Dritten überträgt, ist mit Freiheitsstrafe bis zu drei Jahren, wer die Tat in bezug auf einen 40 000 Euro übersteigenden Wert begeht, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. § 165a gilt entsprechend.
+ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. § 278 Abs. 4 gilt entsprechend.
+
+## § 278b
+<!-- {"label":"§ 278b","id":"NOR40033828","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+
+**Terroristische Vereinigung**
+§278b. (1) Wer eine terroristische Vereinigung (Abs.3) anführt, ist mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen. Wer eine terroristische Vereinigung anführt, die sich auf die Drohung mit terroristischen Straftaten (§278c Abs.1) beschränkt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(2) Wer sich als Mitglied (§278 Abs.3) an einer terroristischen Vereinigung beteiligt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(3) Eine terroristische Vereinigung ist ein auf längere Zeit angelegter Zusammenschluss von mehr als zwei Personen, der darauf ausgerichtet ist, dass von einem oder mehreren Mitgliedern dieser Vereinigung eine oder mehrere terroristische Straftaten (§278c) ausgeführt werden.
+
+## § 278c
+<!-- {"label":"§ 278c","id":"NOR40033829","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+
+**Terroristische Straftaten**
+§ 278c. (1) Terroristische Straftaten sind
+- 1. Mord (§ 75),
+- 2. Körperverletzungen nach den §§ 84 bis 87,
+- 3. erpresserische Entführung (§ 102),
+- 4. schwere Nötigung (§ 106),
+- 5. gefährliche Drohung nach § 107 Abs. 2,
+- 6. schwere Sachbeschädigung (§ 126) und Datenbeschädigung (§ 126a), wenn dadurch eine Gefahr für das Leben eines anderen oder für fremdes Eigentum in großem Ausmaß entstehen kann,
+- 7. vorsätzliche Gemeingefährdungsdelikte (§§ 169, 171, 173, 175, 176, 177a, 177b, 178) oder vorsätzliche Beeinträchtigung der Umwelt (§ 180),
+- 8. Luftpiraterie (§ 185),
+- 9. vorsätzliche Gefährdung der Sicherheit der Luftfahrt (§ 186) oder
+- 10. eine nach § 50 des Waffengesetzes 1996 oder § 7 des Kriegsmaterialgesetzes strafbare Handlung,
+wenn die Tat geeignet ist, eine schwere oder längere Zeit anhaltende Störung des öffentlichen Lebens oder eine schwere Schädigung des Wirtschaftslebens herbeizuführen, und mit dem Vorsatz begangen wird, die Bevölkerung auf schwerwiegende Weise einzuschüchtern, öffentliche Stellen oder eine internationale Organisation zu einer Handlung, Duldung oder Unterlassung zu nötigen oder die politischen, verfassungsrechtlichen, wirtschaftlichen oder sozialen Grundstrukturen eines Staates oder einer internationalen Organisation ernsthaft zu erschüttern oder zu zerstören.
+(2) Wer eine terroristische Straftat im Sinne des Abs. 1 begeht, ist nach dem auf die dort genannte Tat anwendbaren Gesetz zu bestrafen, wobei das Höchstmaß der jeweils angedrohten Strafe um die Hälfte, höchstens jedoch auf zwanzig Jahre, hinaufgesetzt wird.
+(3) Die Tat gilt nicht als terroristische Straftat, wenn sie auf die Herstellung oder Wiederherstellung demokratischer und rechtsstaatlicher Verhältnisse oder die Ausübung oder Wahrung von Menschenrechten ausgerichtet ist.
+
+## § 278d
+<!-- {"label":"§ 278d","id":"NOR40033830","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+
+**Terrorismusfinanzierung**
+§ 278d. (1) Wer Vermögenswerte mit dem Vorsatz bereitstellt oder sammelt, dass sie, wenn auch nur zum Teil, zur Ausführung
+- 1. einer Luftpiraterie (§ 185) oder einer vorsätzlichen Gefährdung der Sicherheit der Luftfahrt (§ 186),
+- 2. einer erpresserischen Entführung (§ 102) oder einer Drohung damit,
+- 3. eines Angriffs auf Leib, Leben oder Freiheit einer völkerrechtlich geschützten Person oder eines gewaltsamen Angriffs auf eine Wohnung, einen Dienstraum oder ein Beförderungsmittel einer solchen Person, der geeignet ist, Leib, Leben oder Freiheit dieser Person zu gefährden, oder einer Drohung damit,
+- 4. einer vorsätzlichen Gefährdung durch Kernenergie oder ionisierende Strahlen (§ 171), einer Drohung damit, eines unerlaubten Umgangs mit Kernmaterial oder radioaktiven Stoffen (§ 177b), einer sonstigen strafbaren Handlung zur Erlangung von Kernmaterial oder radioaktiven Stoffen oder einer Drohung mit der Begehung eines Diebstahls oder Raubes von Kernmaterial oder radioaktiven Stoffen, um einen anderen zu einer Handlung, Duldung oder Unterlassung zu nötigen,
+- 5. eines erheblichen Angriffs auf Leib oder Leben eines anderen auf einem Flughafen, der der internationalen Zivilluftfahrt dient, einer Zerstörung oder erheblichen Beschädigung eines solchen Flughafens oder eines darauf befindlichen Luftfahrzeugs oder einer Unterbrechung der Dienste des Flughafens, sofern die Tat unter Verwendung einer Waffe oder sonstigen Vorrichtung begangen wird und geeignet ist, die Sicherheit auf dem Flughafen zu gefährden,
+- 6. einer strafbaren Handlung, die auf eine in den §§ 185 oder 186 geschilderte Weise gegen ein Schiff oder eine feste Plattform, gegen eine Person, die sich an Bord eines Schiffes oder auf einer festen Plattform befindet, gegen die Ladung eines Schiffes oder eine Schifffahrtseinrichtung begangen wird,
+- 7. der Beförderung eines Sprengsatzes oder einer anderen tödlichen Vorrichtung an einen öffentlichen Ort, zu einer staatlichen oder öffentlichen Einrichtung, einem öffentlichen Verkehrssystem oder einer Versorgungseinrichtung oder des Einsatzes solcher Mittel mit dem Ziel, den Tod oder eine schwere Körperverletzung eines anderen oder eine weitgehende Zerstörung des Ortes, der Einrichtung oder des Systems zu verursachen, sofern die Zerstörung geeignet ist, einen erheblichen wirtschaftlichen Schaden herbeizuführen,
+- 8. einer strafbaren Handlung, die den Tod oder eine schwere Körperverletzung einer Zivilperson oder einer anderen Person, die in einem bewaffneten Konflikt nicht aktiv an den Feindseligkeiten teilnimmt, herbeiführen soll, wenn diese Handlung auf Grund ihres Wesens oder der Umstände darauf abzielt, eine Bevölkerungsgruppe einzuschüchtern oder eine Regierung oder eine internationale Organisation zu einem Tun oder Unterlassen zu nötigen,
+verwendet werden, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Die Strafe darf jedoch nach Art und Maß nicht strenger sein, als sie das Gesetz für die finanzierte Tat androht.
+(2) Der Täter ist nach Abs. 1 nicht zu bestrafen, wenn die Tat nach einer anderen Bestimmung mit strengerer Strafe bedroht ist.
 
 ## § 279
 <!-- {"label":"§ 279","id":"NOR12029828","since":"1975-01-01"} -->
@@ -2662,12 +2758,12 @@ Begünstigung
 (2) Ein Gefangener, der einen anderen dazu verleitet, ihn zu befreien oder beim Entweichen zu unterstützen, ist nach Abs. 1 nicht zu bestrafen.
 
 ## § 301
-<!-- {"label":"§ 301","id":"NOR12039405","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 301","id":"NOR40033831","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
 Verbotene Veröffentlichung
 § 301. (1) Wer einem gesetzlichen Verbot zuwider eine Mitteilung über den Inhalt einer Verhandlung vor einem Gericht oder einer Verwaltungsbehörde, in der die Öffentlichkeit ausgeschlossen war, in einem Druckwerk, im Rundfunk oder sonst auf eine Weise veröffentlicht, daß die Mitteilung einer breiten Öffentlichkeit zugänglich wird, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer auf eine im Abs. 1 bezeichnete Weise eine Mitteilung über die Beratung in einem Verfahren vor einem Gericht oder einer Verwaltungsbehörde, über eine solche Abstimmung oder deren Ergebnis veröffentlicht und wer die ihm in einem solchen Verfahren auf Grund einer gesetzlichen Bestimmung vom Gericht oder von der Verwaltungsbehörde auferlegte Pflicht zur Geheimhaltung verletzt.
-(3) Wer auf eine im Abs. 1 bezeichnete Weise eine Mitteilung über den Inhalt von Aufnahmen, Bildern oder schriftlichen Aufzeichnungen aus der Überwachung eines Fernmeldeverkehrs oder aus einer optischen oder akustischen Überwachung von Personen unter Verwendung technischer Mittel veröffentlicht, ist, wenn nicht zuvor entsprechende Bilder oder schriftliche Aufzeichnungen zum Akt genommen wurden (§ 149m Abs. 2 StPO), mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(3) Wer auf eine im Abs. 1 bezeichnete Weise eine Mitteilung über den Inhalt von Aufnahmen, Bildern oder schriftlichen Aufzeichnungen aus der Überwachung einer Telekommunikation oder aus einer optischen oder akustischen Überwachung von Personen unter Verwendung technischer Mittel veröffentlicht, ist, wenn nicht zuvor entsprechende Bilder oder schriftliche Aufzeichnungen zum Akt genommen wurden (§ 149m Abs. 2 StPO), mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 302
 <!-- {"label":"§ 302","id":"NOR40023146","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
@@ -2820,20 +2916,21 @@ Voraussetzungen der Bestrafung
 § 319. Wer im Inland für eine fremde Macht oder eine über- oder zwischenstaatliche Einrichtung einen militärischen Nachrichtendienst einrichtet oder betreibt oder einen solchen Nachrichtendienst wie immer unterstützt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 
 ## § 320
-<!-- {"label":"§ 320","id":"NOR12040608","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
+<!-- {"label":"§ 320","id":"NOR40033832","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
 
-Neutralitätsgefährdung
+**Verbotene Unterstützung von Parteien bewaffneter Konflikte**
 § 320. (1) Wer wissentlich im Inland während eines Krieges oder eines bewaffneten Konfliktes, an denen die Republik Österreich nicht beteiligt ist, oder bei unmittelbar drohender Gefahr eines solchen Krieges oder Konfliktes für eine der Parteien
 - 1. eine militärische Formation oder ein Wasser-, ein Land- oder ein Luftfahrzeug einer der Parteien zur Teilnahme an den kriegerischen Unternehmungen ausrüstet oder bewaffnet,
 - 2. ein Freiwilligenkorps bildet oder unterhält oder eine Werbestelle hiefür oder für den Wehrdienst einer der Parteien errichtet oder betreibt,
 - 3. Kampfmittel entgegen den bestehenden Vorschriften aus dem Inland ausführt oder durch das Inland durchführt,
 - 4. für militärische Zwecke einen Finanzkredit gewährt oder eine öffentliche Sammlung veranstaltet oder
-- 5. eine militärische Nachricht übermittelt oder zu diesem Zweck eine Fernmeldeanlage errichtet oder gebraucht,
-ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+- 5. unbefugt eine militärische Nachricht übermittelt oder zu diesem Zweck eine Fernmeldeanlage errichtet oder gebraucht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (2) Abs. 1 ist in den Fällen nicht anzuwenden, in denen
-- 1. der Sicherheitsrat der Vereinten Nationen als Organ der kollektiven Sicherheit das Vorliegen einer Bedrohung des Friedens, eines Friedensbruches oder einer Angriffshandlung feststellt und militärische Maßnahmen nach Kapitel VII der Satzung der Vereinten Nationen zur Aufrechterhaltung oder Wiederherstellung des Weltfriedens und der internationalen Sicherheit beschließt,
-- 2. Maßnahmen der Friedenssicherung einschließlich der Förderung der Demokratie, der Rechtsstaatlichkeit und des Schutzes der Menschenrechte im Rahmen der Organisation für Sicherheit und Zusammenarbeit in Europa (OSZE) getroffen werden oder
-- 3. ein Beschluß des Rates der Europäischen Union, gegen den Österreich nicht gestimmt hat, auf Grund des Titels V des Vertrages über die Europäische Union in der Fassung des Vertrages von Amsterdam nach Maßgabe des Artikels 23f des Bundes-Verfassungsgesetzes in der Fassung von 1929 durchgeführt wird.
+- 1. ein Beschluss des Sicherheitsrates der Vereinten Nationen,
+- 2. ein Beschluss auf Grund des Titels V des Vertrages über die Europäische Union,
+- 3. ein Beschluss im Rahmen der Organisation für Sicherheit und Zusammenarbeit in Europa (OSZE) oder
+- 4. eine sonstige Friedensoperation entsprechend den Grundsätzen der Satzung der Vereinten Nationen, wie etwa Maßnahmen zur Abwendung einer humanitären Katastrophe oder zur Unterbindung schwerer und systematischer Menschenrechtsverletzungen, im Rahmen einer internationalen Organisation
+durchgeführt wird.
 
 ## § 321
 <!-- {"label":"§ 321","id":"NOR12029871","since":"1975-01-01"} -->
