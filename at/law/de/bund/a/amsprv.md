@@ -36,7 +36,7 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
 - 9. Arbeitsmarktservice Wien in Wien für das Bundesland Wien.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40002067","since":"2000-01-15","amended_by":"BGBl. II Nr. 431/1999"} -->
+<!-- {"label":"§ 3","id":"NOR40028040","since":"2002-07-01","amended_by":"BGBl. II Nr. 23/2002"} -->
 
 § 3. Die regionalen Geschäftsstellen (RGS) des Arbeitsmarktservice sind für folgende Bereiche zuständig:
 - 1. im Bereich der LGS Burgenland
@@ -45,7 +45,8 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - c) Arbeitsmarktservice Neusiedl am See in Neusiedl am See für den politischen Bezirk Neusiedl am See mit Ausnahme der Gemeinde Bruckneudorf
   - d) Arbeitsmarktservice Oberpullendorf in Oberpullendorf für den politischen Bezirk Oberpullendorf
   - e) Arbeitsmarktservice Oberwart in Oberwart für den politischen Bezirk Oberwart
-  - f) Arbeitsmarktservice Stegersbach in Stegersbach für die politischen Bezirke Güssing und Jennersdorf
+  - f) Arbeitsmarktservice Stegersbach in Stegersbach für den politischen Bezirk Güssing
+  - g) Arbeitsmarktservice Jennersdorf in Jennersdorf für den politischen Bezirk Jennersdorf
 - 2. im Bereich der LGS Kärnten:
   - a) Arbeitsmarktservice Feldkirchen in Feldkirchen für den politischen Bezirk Feldkirchen
   - b) Arbeitsmarktservice Hermagor in Hermagor für den politischen Bezirk Hermagor
