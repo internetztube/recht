@@ -1126,11 +1126,11 @@ Vermögensverzeichnis und Bilanz.
 (3) Absonderungsgläubiger, die ihre Forderungen auch als Konkursgläubiger geltend machen, haben den Sachverhalt unter genauer Angabe des Gegenstandes der Absonderung darzulegen und anzugeben, bis zu welchem Betrage ihre Forderungen voraussichtlich durch das Absonderungsrecht gedeckt sind.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR12037594","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 104","id":"NOR40019662","since":"2001-08-01","amended_by":"BGBl. I Nr. 88/2001"} -->
 
 Einbringung und Behandlung der Anmeldungen.
 §104.
-(1) Die Forderungen sind beim Konkursgericht schriftlich oder mündlich zu Protokoll anzumelden. Der schriftlichen Anmeldung kann der Antrag auf Insolvenz-Ausfallgeld beigefügt werden. Diesen hat das Gericht ohne weitere Prüfung unverzüglich dem zur Entscheidung zuständigen Bundesamt für Soziales und Behindertenwesen zu übersenden; das zur Vorlage beim Bundesamt für Soziales und Behindertenwesen bestimmte, mit dem gerichtlichen Eingangsvermerk versehene Stück der Forderungsanmeldung ist anzuschließen.
+(1) Die Forderungen sind beim Konkursgericht schriftlich oder mündlich zu Protokoll anzumelden. Der schriftlichen Anmeldung kann der Antrag auf Insolvenz-Ausfallgeld beigelegt werden. Diesen hat das Gericht ohne weitere Prüfung unverzüglich der zur Entscheidung zuständigen Geschäftsstelle der Insolvenz-Ausfallgeld-Fonds-Service GmbH zu übersenden; das zur Vorlage bei der Geschäftsstelle bestimmte, mit dem gerichtlichen Eingangsvermerk versehene Stück der Forderungsanmeldung ist anzuschließen.
 (2) Mit der Anmeldung im Konkurs einer Handelsgesellschaft kann die Anmeldung derselben Forderung im Konkurs der Gesellschafter vereinigt werden.
 (3) Schriftliche Anmeldungen sind in doppelter Ausfertigung zu überreichen. Von den in Urschrift vorgelegten Beilagen ist eine Abschrift anzuschließen. Konkursgläubiger, die im Ausland ihren Wohnsitz oder ihre Niederlassung haben, müssen einen im Inlande wohnenden Zustellungsbevollmächtigten namhaft machen, widrigens ihnen ein solcher auf ihre Gefahr und Kosten vom Konkursgericht zu bestellen ist.
 (4) Die zweite Ausfertigung der schriftlichen Anmeldungen und amtliche Abschriften der zu Protokoll gegebenen Anmeldungen sowie Abschriften der Beilagen sind dem Masseverwalter zuzustellen. Im Anschlußkonkurs hat der Ausgleichsverwalter die früher bezeichneten, ihm vom Ausgleichsgericht zugestellten Schriftstücke dem Masseverwalter zu übergeben.
@@ -2315,11 +2315,12 @@ nicht berührt.
 §218. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 219
-<!-- {"label":"§ 219","id":"NOR12039535","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 219","id":"NOR40019663","since":"2001-08-01","amended_by":"BGBl. I Nr. 88/2001"} -->
 
 **Inkrafttreten**
 §219. (1) Die §§72 Abs.3, 75 Abs.3 Z6 und 7, 76 und 104 Abs.1 in der Fassung des Bundesgesetzes BGBl. Nr.314/1994 treten mit 1.Juli 1994 in Kraft.
 (2) §20 Abs.4 in der Fassung des Bundesgesetzes BGBl. Nr.753/1996 tritt mit 1.Jänner 1997 in Kraft.
+(3) §104 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.88/2001 tritt mit 1.August 2001 in Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160380","since":"1999-05-01"} -->
