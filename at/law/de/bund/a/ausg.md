@@ -263,10 +263,10 @@ Rechtsstellung der Bewerber und Bewerberinnen
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12116658","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
-ABSCHNITT VI
-WEITERBESTELLUNG
-Anwendungsbereich
-§ 16. (1) Ist eine Person nach dem Beamten-Dienstrechtsgesetz 1979 (BDG 1979), BGBl. Nr. 333, oder nach § 9 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, befristet mit einer Funktion betraut worden und beabsichtigt der Leiter der zuständigen Zentralstelle, den Inhaber dieser Funktion nicht neuerlich mit dieser Funktion zu betrauen (weiterzubestellen), so hat er ihm dies spätestens drei Monate vor Ablauf der Bestellungsdauer schriftlich mitzuteilen.
+**ABSCHNITT VI**
+**WEITERBESTELLUNG**
+**Anwendungsbereich**
+§ 16. (1) Ist eine Person nach dem Beamten-Dienstrechtsgesetz 1979 (BDG 1979), BGBl. Nr. 333, nach dem Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, oder nach § 9 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, befristet mit einer Funktion betraut worden und beabsichtigt der Leiter der zuständigen Zentralstelle, den Inhaber dieser Funktion nicht neuerlich mit dieser Funktion zu betrauen (weiterzubestellen), hat er ihm dies spätestens drei Monate vor Ablauf der Bestellungsdauer schriftlich mitzuteilen.
 (2) Abs. 1 und die §§ 17 bis 19 sind auf Funktionen in Dienstbereichen nicht anzuwenden, bei denen es nach der Natur des Dienstes notwendig ist, die Bediensteten nach einiger Zeit zu einer anderen Dienststelle zu versetzen.
 
 ## § 17
@@ -755,11 +755,11 @@ ab dem Tag der Befassung zu übermitteln.
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12116659","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
-Entscheidung über die Verlängerung des Dienstverhältnisses
+**Entscheidung über die Verlängerung des Dienstverhältnisses**
 § 62. (1) Die für die Aufnahme zuständige Dienststelle hat nach Einlangen des Gutachtens der Aufnahmekommission, spätestens aber nach fruchtlosem Ablauf der im § 61 Abs. 4 angeführten Frist, zu entscheiden, ob das Dienstverhältnis
 - 1. befristet oder unbefristet verlängert wird oder
 - 2. nicht verlängert wird.
-(2) Im Fall des Abs. 1 Z 1 gilt eine befristete Fortsetzung des Dienstverhältnisses nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4 des Vertragsbedienstetengesetzes 1948 oder gleichartiger Vorschriften. Für Ansprüche, die sich nach der Dauer des Dienstverhältnisses richten, ist auch der vor dieser befristeten Fortsetzung liegende Zeitraum zu berücksichtigen.
+(2) Im Fall einer befristeten Fortsetzung des Dienstverhältnisses nach Abs. 1 Z 1 ist § 4a Abs. 3 des Vertragsbedienstetengesetzes 1948 anzuwenden.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12105085","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
@@ -833,11 +833,11 @@ Entscheidung über die Verlängerung des Dienstverhältnisses
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12116660","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
-Entscheidung über die Verlängerung des Dienstverhältnisses
+**Entscheidung über die Verlängerung des Dienstverhältnisses**
 § 70. (1) Die für die Aufnahme zuständige Dienststelle hat nach Einlangen des Gutachtens der Aufnahmekommission, spätestens aber nach fruchtlosem Ablauf der im § 69 Abs. 4 angeführten Frist, zu entscheiden, ob das Dienstverhältnis
 - 1. befristet oder unbefristet verlängert wird oder
 - 2. nicht verlängert wird.
-(2) Im Fall des Abs. 1 Z 1 gilt eine befristete Fortsetzung des Dienstverhältnisses nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4 des Vertragsbedienstetengesetzes 1948 oder gleichartiger Vorschriften. Für Ansprüche, die sich nach der Dauer des Dienstverhältnisses richten, ist auch der vor dieser befristeten Fortsetzung liegende Zeitraum zu berücksichtigen.
+(2) Im Fall einer befristeten Fortsetzung des Dienstverhältnisses nach Abs. 1 Z 1 ist § 4a Abs. 3 des Vertragsbedienstetengesetzes 1948 anzuwenden.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12105093","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
@@ -893,7 +893,7 @@ Entscheidung über die Verlängerung des Dienstverhältnisses
 § 76. (1) Die für die Aufnahme zuständige Dienststelle hat nach Einlangen des Gutachtens der Aufnahmekommission, spätestens aber nach fruchtlosem Ablauf der im § 75 Abs. 5 angeführten Frist, zu entscheiden, ob das Dienstverhältnis
 - 1. befristet oder unbefristet verlängert wird oder
 - 2. nicht verlängert wird.
-(2) Im Fall des Abs. 1 Z 1 gilt eine befristete Fortsetzung des Dienstverhältnisses nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4 des Vertragsbedienstetengesetzes 1948 oder gleichartiger Vorschriften. Für Ansprüche, die sich nach der Dauer des Dienstverhältnisses richten, ist auch der vor dieser befristeten Fortsetzung liegende Zeitraum zu berücksichtigen.
+(2) Im Fall einer befristeten Fortsetzung des Dienstverhältnisses nach Abs. 1 Z 1 ist § 4a Abs. 3 des Vertragsbedienstetengesetzes 1948 anzuwenden.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12105099","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
@@ -980,8 +980,8 @@ wenn hiefür eine Person herangezogen wird, auf die die Voraussetzungen des Abs.
 ## § 83a
 <!-- {"label":"§ 83a","id":"NOR12116662","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
-Frühere Funktionsbetrauungen nach dem Bundesministeriengesetz 1986
-§ 83a. Ist ein Beamter gemäß § 9 des Bundesministeriengesetzes 1986 in der bis zum 31. Dezember 1994 geltenden Fassung oder gemäß § 17b Abs. 4 des Bundesministeriengesetzes 1986 befristet mit einer Funktion betraut worden, so gilt er für die Dauer der Betrauung als gemäß § 75 BDG 1979 beurlaubt. Die Zeit der Beurlaubung ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
+**Frühere Funktionsbetrauungen nach dem Bundesministeriengesetz 1986**
+§ 83a. Ist ein Beamter nach § 9 des Bundesministeriengesetzes 1986 in der bis zum 31. Dezember 1994 geltenden Fassung oder nach § 17b Abs. 4 des Bundesministeriengesetzes 1986 in der bis zum 31. Dezember 1997 geltenden Fassung befristet mit einer Funktion betraut worden, gilt er für die Dauer der Betrauung als nach § 75 BDG 1979 beurlaubt. Die Zeit der Beurlaubung ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12105106","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
@@ -1001,9 +1001,8 @@ Frühere Funktionsbetrauungen nach dem Bundesministeriengesetz 1986
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12116663","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
-Planstellenwechsel im befristeten Dienstverhältnis im Wege eines
-Ausschreibungs- und Aufnahmeverfahrens
-§ 86. Wird eine in einem befristeten Bundesdienstverhältnis befindliche Person im Rahmen eines Ausschreibungs- und Aufnahmeverfahrens in eine andere Verwendung im Bundesdienst übernommen, für die ebenfalls eine befristete Besetzung der Planstelle vorgesehen ist, so gilt dies nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4 des Vertragsbedienstetengesetzes 1948 oder gleichartiger Vorschriften. Für Ansprüche, die sich nach der Dauer des Dienstverhältnisses richten, ist auch der vor dieser neuerlich befristeten Dauer liegende Zeitraum zu berücksichtigen.
+**Planstellenwechsel im befristeten Dienstverhältnis im Wege eines Ausschreibungs- und Aufnahmeverfahrens**
+§ 86. Wird eine in einem befristeten Bundesdienstverhältnis befindliche Person im Rahmen eines Ausschreibungs- und Aufnahmeverfahrens in eine andere Verwendung im Bundesdienst übernommen, für die ebenfalls eine befristete Besetzung der Planstelle vorgesehen ist, ist § 4a Abs. 3 des Vertragsbedienstetengesetzes 1948 anzuwenden.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12111927","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
