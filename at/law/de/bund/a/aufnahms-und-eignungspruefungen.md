@@ -12,6 +12,15 @@ language_status: "official"
 
 # Aufnahms- und Eignungsprüfungen
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12119888","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+
+1. ABSCHNITT
+Allgemeine Bestimmungen
+Geltungsbereich
+§ 1. (1) Diese Verordnung gilt - soweit im Abs. 2 nicht anderes bestimmt ist - für die an öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten höheren Anstalten der Lehrerbildung und der Erzieherbildung, berufsbildenden mittleren und höheren Schulen, allgemeinbildenden höheren Schulen sowie die Sonderformen der Hauptschule und der allgemeinbildenden höheren Schulen unter besonderer Berücksichtigung der musischen oder sportlichen Ausbildung durchzuführenden Aufnahms- und Eignungsprüfungen und standardisierten Untersuchungsverfahren.
+(2) Vom Geltungsbereich dieser Verordnung ausgenommen sind Lehrgänge und Kurse nach den §§ 59 Abs. 1, 61 Abs. 1 lit. b und c, 62a und 63a des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, die einjährige Haushaltungsschule, die Fachschulen für Sozialberufe sowie die Kollegs nach den §§ 73 Abs. 1 lit. b, 75 Abs. 1 lit. b und 77 Abs. 1 lit. b des Schulorganisationsgesetzes.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12119889","since":"1978-04-14","amended_by":"BGBl. Nr. 170/1978"} -->
 
@@ -26,6 +35,18 @@ Zweck der Aufnahms- und Eignungsprüfung
 § 3. (1) Zur Feststellung der Eignung des Schülers für die berufsbildenden mittleren Schulen, ausgenommen die Forstfachschule, und die berufsbildenden höheren Schulen sind an diesen Schulen an Stelle der Aufnahmsprüfung nach wissenschaftlichen Grundsätzen erstellte und erprobte, vom Bundesminister für Unterricht und Kunst zur Verfügung gestellte Untersuchungsverfahren (standardisierte Untersuchungsverfahren) durchzuführen.
 (2) An den kunstgewerblichen Fachschulen und an den Höheren Lehranstalten für Reproduktions- und Drucktechnik ist zusätzlich zu den standardisierten Untersuchungsverfahren eine Prüfung durchzuführen. Diese Prüfung dient der Feststellung, ob der Aufnahmsbewerber den Anforderungen der zu vermittelnden Berufsausbildung in künstlerischer Hinsicht entspricht.
 (3) (Anm.: aufgehoben durch BGBl. Nr. 170/1978)
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12119891","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+
+2. ABSCHNITT
+Eignungsprüfung an den Anstalten der Lehrerbildung und der
+Erzieherbildung
+Umfang der Eignungsprüfung
+§ 4. Die Eignungsprüfung an den Bildungsanstalten für Kindergartenpädagogik und an den Bildungsanstalten für Erzieher hat zu umfassen:
+- 1. schriftliche Prüfungen,
+- 2. mündliche Prüfungen,
+- 3. praktische Prüfungen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12119896","since":"1975-06-05"} -->
@@ -136,6 +157,16 @@ Verhinderung und Rücktritt des Prüfungskandidaten
 § 18. (1) Ist ein Prüfungskandidat an der Ablegung des standardisierten Untersuchungsverfahrens verhindert, darf er das Untersuchungsverfahren in dem auf den Wegfall des Verhinderungsgrundes nächstfolgenden Prüfungstermin nachholen.
 (2) Abs. 1 findet sinngemäß auf jene Fälle Anwendung, in denen der Prüfungskandidat vom standardisierten Untersuchungsverfahren zurücktritt. Nach Entgegennahme der Aufgabenstellung ist ein Rücktritt nicht mehr zulässig; die Eignungsuntersuchung ist zu bewerten.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR12119909","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+
+**5. ABSCHNITT**
+**Aufnahmsprüfung in die erste Klasse einer allgemeinbildenden höheren Schule**
+**Umfang der Aufnahmsprüfung**
+§ 21. Die Aufnahmsprüfung gemäß § 40 Abs. 1 des Schulorganisationsgesetzes für die erste Klasse einer allgemeinbildenden höheren Schule hat zu umfassen
+- 1. schriftliche Prüfungen,
+- 2. mündliche Prüfungen.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12119911","since":"1975-06-05"} -->
 
@@ -234,6 +265,149 @@ Beurteilung der Leistungen bei der Aufnahmsprüfung
 **Zeugnis**
 § 39. (1) Kann der Aufnahmsbewerber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm auf sein Verlangen über die Einzelbeurteilungen durch die Prüfer und die Gesamtbeurteilung ein Zeugnis auszustellen.
 (2) Das Zeugnisformular für das Zeugnis über die Aufnahmsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 3 zu gestalten.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12119929","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+
+**7. ABSCHNITT**
+**Eignungsprüfung an allgemeinbildenden höheren Schulen und Hauptschulen unter besonderer Berücksichtigung der musischen Ausbildung**
+**Zweck der Eignungsprüfung**
+§ 41. (1) Die Eignungsprüfung dient der Feststellung, ob der Aufnahmsbewerber die erforderliche Eignung im Hinblick auf die besonderen Aufgaben der Sonderform mit musischer Ausbildung besitzt.
+(2) Die Eignungsprüfung für die Aufnahme in eine Sonderform der allgemeinbildenden höheren Schule für Studierende der Musik wird durch den Nachweis der bestandenen Aufnahmsprüfung an der Hochschule für Musik und darstellende Kunst oder an dem Konservatorium mit Öffentlichkeitsrecht ersetzt, an der/dem der Aufnahmsbewerber einen Vorbereitungs- oder Ausbildungslehrgang besucht.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12119930","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+
+**Umfang der Eignungsprüfung**
+§ 42. (1) Die Eignungsprüfung umfaßt eine praktische Prüfung.
+(2) Die praktische Prüfung für den musikalischen Schwerpunktbereich soll ein Bild von der Fähigkeit des Aufnahmsbewerbers zum Erfassen und Nachvollziehen von Rhythmen, Melodien und einfachen Akkorden ergeben. Vorhandene instrumentale Fertigkeiten des Prüfungskandidaten können dabei mit herangezogen werden.
+(3) Die praktische Prüfung für den bildnerischen Schwerpunktbereich soll ein Bild von den Fähigkeiten des Aufnahmsbewerbers zum Anwenden einfacher graphischer und/oder malerischer Techniken ergeben. Dabei kann die Eignung auch durch das Darstellen einer gezeigten Vorlage aus dem Gedächtnis oder durch Ergänzungsaufgaben mit Strichtests überprüft werden.
+(4) Zusätzlich zur Eignungsprüfung ist auch für die Sonderform an allgemeinbildenden höheren Schulen eine Aufnahmsprüfung nach den Bestimmungen des 5. Abschnittes bzw. des 6. Abschnittes abzulegen, wenn die Voraussetzungen des § 40 des Schulorganisationsgesetzes nicht gegeben sind.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12119931","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+
+**Durchführung der praktischen Eignungsprüfung**
+§ 43. (1) Die praktische Eignungsprüfung ist so zu gestalten, daß sie eine Aussage über die voraussichtliche Eignung des Prüfungskandidaten für die Ausbildung im musikalischen bzw. bildnerischen Schwerpunkt der Sonderform ermöglichen.
+(2) Der Schulleiter hat die für die ordnungsgemäße Durchführung der praktischen Prüfung notwendigen Vorkehrungen unter Einbeziehung des Fachkoordinators zu treffen; dabei ist auf die Anzahl der Prüfungskandidaten Bedacht zu nehmen.
+(3) Über die erbrachten Prüfungsleistungen ist vom Prüfer ein Prüfungsprotokoll zu führen.
+(4) Tritt während der Prüfung ein unvorhergesehenes Ereignis ein, das die körperliche Sicherheit oder die Gesundheit der Prüfungskandidaten gefährdet oder den ordnungsgemäßen Ablauf der Prüfung schwerwiegend beeinträchtigt, so ist die Prüfung unverzüglich abzubrechen. In diesem Falle ist die Prüfung im selben Prüfungstermin mit neuer Aufgabenstellung nochmals durchzuführen.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12119932","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+
+**Beurteilung der Leistungen bei der Eignungsprüfung**
+§ 44. (1) Die Leistungen des Prüfungskandidaten sind vom Prüfer zu beurteilen (Einzelbeurteilung). Grundlage der Beurteilung der Leistungen sind die vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesenen Fähigkeiten im Hinblick auf die Eignung für die besonderen Anforderungen der Schule. Im übrigen finden die Bestimmungen des § 11 Abs. 2, 5 bis 7, des § 12 Abs. 1 Z 2 und 3, des § 13 und des § 14 der Verordnung BGBl. Nr. 371/1974 über die Leistungsbeurteilung in Pflichtschulen sowie mittleren und höheren Schulen sinngemäß Anwendung.
+(2) Auf Grund der Prüfungsergebnisse nach Abs. 1 ist unter Berücksichtigung allfälliger einschlägiger bisheriger Schulleistungen in einer Konferenz der Prüfer unter dem Vorsitz des Schulleiters mit unbedingter Mehrheit der abgegebenen Stimmen festzusetzen, ob der Prüfungskandidat die Eignungsprüfung „bestanden“ oder wegen mangelnder Eignung „nicht bestanden“ hat (Gesamtbeurteilung). Zur Festsetzung der Gesamtbeurteilung sind die vom Prüfungskandidaten erbrachten Leistungen zu Beginn der Konferenz allen Prüfern und dem Vorsitzenden zugänglich zu machen.
+(3) Die von der Konferenz der Prüfer (Abs. 2) festgesetzte Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist diesem bekanntzugeben. Hat der Prüfungskandidat die Prüfung bestanden und wird er in die Schule aufgenommen, ist ihm die Gesamtbeurteilung zugleich mit der Aufnahme in die Schule durch Anschlag an der Amtstafel oder in anderer geeigneter Weise bekanntzugeben. Hat der Prüfungskandidat die Prüfung nicht bestanden oder zwar bestanden, kann aber wegen Platzmangels nicht aufgenommen werden, ist die Gesamtbeurteilung zugleich mit der Ablehnung der Aufnahme dem Aufnahmsbewerber schriftlich bekanntzugeben.
+(4) Die Einzelbeurteilungen (Abs. 1) und die Gesamtbeurteilung (Abs. 2) sowie die erfolgte Aufnahme oder Ablehnung sind in das Prüfungsprotokoll aufzunehmen. Das Prüfungsprotokoll ist vom Vorsitzenden und allen Prüfern zu unterfertigen.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12119933","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+
+**Zeugnis**
+§ 45. (1) Kann ein Aufnahmsbewerber wegen Platzmangels nicht in die Schule aufgenommen werden, so ist ihm auf Verlangen ein Zeugnis über die Einzelbeurteilungen und die Gesamtbeurteilung auszustellen.
+(2) Das Zeugnisformular für das Zeugnis über die Eignungsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 1 zu gestalten.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12119934","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+
+**8. ABSCHNITT**
+**Eignungsprüfung an allgemeinbildenden höheren Schulen und Hauptschulen unter besonderer Berücksichtigung der sportlichen Ausbildung (einschließlich der Schihauptschulen)**
+**Zweck der Eignungsprüfung**
+§ 46. Die Eignungsprüfung dient der Feststellung, ob der Aufnahmsbewerber die erforderliche körperliche Eignung im Hinblick auf die besonderen Aufgaben der Sonderform mit sportlicher Ausbildung besitzt.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12119935","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+
+**Umfang der Eignungsprüfung**
+§ 47. (1) Die Eignungsprüfung umfaßt eine praktische Prüfung. Ferner ist im Rahmen der Eignungsprüfung die körperliche Eignung festzustellen.
+(2) Die praktische Prüfung soll ein Bild von der allgemeinmotorischen Leistungsfähigkeit des Kandidaten geben. Die Prüfungsanforderungen sind dem Prüfungskandidaten spätestens bei der Anmeldung zur Prüfung zur Kenntnis zu bringen. Allenfalls geforderte Mindestleistungen können bei vorübergehender körperlicher Behinderung zum Zeitpunkt der Eignungsprüfung auch anderweitig nachgewiesen werden (zB Ergebnisse früherer Wettkämpfe).
+(3) Zur Feststellung der körperlichen Eignung des Aufnahmsbewerbers ist im Rahmen der Eignungsprüfung vor der praktischen Prüfung eine Untersuchung durch den Schularzt nach sportmedizinischen Kriterien durchzuführen beziehungsweise zu veranlassen.
+(4) Zusätzlich zur Eignungsprüfung ist für die Sonderform an allgemeinbildenden höheren Schulen eine Aufnahmsprüfung nach den Bestimmungen des 5. Abschnittes bzw. des 6. Abschnittes abzulegen, wenn die Voraussetzungen des § 40 des Schulorganisationsgesetzes nicht gegeben sind.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12119936","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+
+**Durchführung der praktischen Eignungsprüfung**
+§ 48. (1) Die gemäß § 7 Abs. 3 des Schulunterrichtsgesetzes zu erfolgenden Aufgabenstellungen bei der praktischen Eignungsprüfung sind so zu gestalten, daß sie eine Aussage über die voraussichtliche Bewältigung der allgemeinen sportlichen Beanspruchung unter Beachtung einer allfälligen Schwerpunktsetzung ermöglichen. Es ist zu berücksichtigen, daß die allgemeine Ausdauer eine wichtige Grundlage für alle Sportarten darstellt. Diese Prüfung hat vor allem eine Schutzfunktion für jene Aufnahmsbewerber zu erfüllen, die nicht die körperlichen Voraussetzungen mitbringen, und die daher in der Sonderform überlastet werden. Eine Auswahl der Übungen ausschließlich nach Kriterien des Spitzensportes ist zu vermeiden. Der Fachkoordinator ist jedenfalls vor der Festlegung der Aufgabenstellungen zu hören.
+(2) Der Schulleiter hat die für die ordnungsgemäße Durchführung der praktischen Prüfung notwendigen Vorkehrungen unter Einbeziehung des Fachkoordinators zu treffen.
+(3) Über die erbrachten Prüfungsleistungen ist vom Prüfer ein Prüfungsprotokoll zu führen.
+(4) Tritt während der Prüfung ein unvorhergesehenes Ereignis ein, das die körperliche Sicherheit oder die Gesundheit der Prüfungskandidaten gefährdet oder den ordnungsgemäßen Ablauf der Prüfung schwerwiegend beeinträchtigt, so ist die Prüfung unverzüglich abzubrechen. In diesem Fall ist die Prüfung nach Möglichkeit im selben Prüfungstermin bei gesicherten Bedingungen fortzusetzen, wobei bereits erbrachte Leistungen ihre Gültigkeit behalten.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR12119937","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+
+**Beurteilung der Leistungen bei der Eignungsprüfung**
+§ 49. (1) Die Leistungen des Prüfungskandidaten sind in jedem Prüfungsgebiet vom Prüfer zu beurteilen (Einzelbeurteilung). Grundlage der Beurteilung sind jeweils die erbrachten Leistungen; sofern Mindestvoraussetzungen festgelegt worden sind, ist von diesen auszugehen. Im übrigen finden die Bestimmungen des § 11 Abs. 2, 4 und 5, des § 13 und des § 14 der Verordnung über die Leistungsbeurteilung in Pflichtschulen sowie mittleren und höheren Schulen sinngemäß Anwendung.
+(2) Auf Grund der Prüfungsergebnisse nach Abs. 1 ist in einer Konferenz der Prüfer gemäß § 8 Abs. 2 des Schulunterrichtsgesetzes festzusetzen, ob der Prüfungskandidat die Prüfung „bestanden“ oder wegen mangelnder Eignung „nicht bestanden“ hat (Gesamtbeurteilung).
+(3) Zur Festsetzung der Gesamtbeurteilung sind die vom Prüfungskandidaten erbrachten Leistungen zu Beginn der gemäß Abs. 2 abzuhaltenden Konferenz allen Prüfern zugänglich zu machen.
+(4) Die von der Konferenz der Prüfer (Abs. 2) festgesetzte Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist diesem bekanntzugeben. Hat der Prüfungskandidat die Prüfung bestanden und wird er nach Feststellung der körperlichen Eignung in die Schule aufgenommen, ist ihm die Gesamtbeurteilung zugleich mit der Aufnahme in die Schule durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekanntzugeben. Hat der Prüfungskandidat die Prüfung zwar bestanden, kann aber wegen mangelnder Feststellung der körperlichen Eignung oder trotz körperlicher Eignung wegen Platzmangels nicht aufgenommen werden, ist die Gesamtbeurteilung zugleich mit der Ablehnung dem Aufnahmsbewerber schriftlich bekanntzugeben.
+(5) Die Einzelbeurteilungen (Abs. 1) und die Gesamtbeurteilung (Abs. 2) sind in das Prüfungsprotokoll aufzunehmen. Das Prüfungsprotokoll ist vom Vorsitzenden und von allen Prüfern zu unterfertigen.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12119938","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+
+**Feststellung der körperlichen Eignung**
+§ 50. (1) Die ärztliche Untersuchung durch den Schularzt im Rahmen der Eignungsprüfung oder das vorgelegte Zeugnis (gemäß § 47 Abs. 3) muß folgendes beinhalten:
+- 1. Ausführliche Anamnese,
+- 2. Klinische Untersuchung (nach Möglichkeit unter Mitwirkung eines Facharztes für Orthopädie)
+  - a) Allgemeinstatus, Größe, Gewicht
+  - b) Kopf
+  - c) Hals
+  - d) Thorax (Cor und Pulmo)
+  - e) Peripherer Kreislauf, RR
+  - f) Abdomen
+  - g) Wirbelsäule und Becken
+  - h) Extremitäten
+  - i) Nervensystem und Sinnesorgane,
+- 3. Hilfsbefunde
+  - a) Labor: Blutbild komplett, Blutsenkung
+Harn komplett
+Ruhe-EKG
+sofern anamnestisch nötig: weitere Hilfsbefunde
+(zB nach Hepatitis)
+  - b) Röntgen: Hals-, Brust- und Lendenwirbelsäule Beckenübersicht
+Hüftgelenke
+Kniegelenke
+Thorax (Cor und Pulmo)
+(2) Die geforderten Hilfsbefunde (Abs. 1 Z 3 lit. a) sind nur von jenen Schülern beizubringen, die tatsächlich in die Schule auf Grund der positiven praktischen Eignungsprüfung aufgenommen werden können. Die Röntgenbefunde (Abs. 1 Z 3 lit. b) sind nur bei Verdacht auf einen krankhaften Zustand nach klinischer Untersuchung beizubringen.
+(3) Sofern die Untersuchung und die Befunde ergeben, daß der Aufnahmsbewerber körperlich nicht geeignet ist, ist ihm dies zugleich mit der Bekanntgabe der Gesamtbeurteilung (§ 49 Abs. 4) schriftlich mitzuteilen.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12119939","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+
+**Zeugnis**
+§ 51. (1) Kann ein Aufnahmsbewerber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm auf sein Verlangen über die Einzelbeurteilungen durch die Prüfer und die Gesamtbeurteilung ein Zeugnis auszustellen.
+(2) Das Zeugnisformular für das Zeugnis über die Eignungsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 1 zu gestalten.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR12119940","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+
+9. ABSCHNITT
+Aufnahmsprüfung in die Forstfachschule
+Umfang der Aufnahmsprüfung
+§ 52. Die Aufnahmsprüfung in die Forstfachschule hat zu umfassen:
+- a) schriftliche Prüfungen,
+- b) mündliche Prüfungen.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12119941","since":"1985-05-24","amended_by":"BGBl. Nr. 199/1985"} -->
+
+Prüfungsgebiete der Aufnahmsprüfung
+§ 53. (1) Im Rahmen der Aufnahmsprüfung in die Forstfachschule ist jeweils eine schriftliche und eine mündliche Prüfung abzulegen:
+- a) in Deutsch,
+- b) in Rechnen.
+(2) Die schriftliche und die mündliche Prüfung in Rechnen und die schriftliche Prüfung in Deutsch ist nicht abzulegen, wenn der Aufnahmsbewerber den Ersten Klassenzug der Hauptschule oder eine allgemeinbildende höhere Schule besucht hat und das Jahreszeugnis der vierten Stufe im Pflichtgegenstand Mathematik bzw. im Pflichtgegenstand Deutsch keine schlechtere Note als „Gut'' enthält.
+(3) Die schriftliche Prüfung in Deutsch besteht aus einem Aufsatz mit berufsbezogener Themenstellung. Sie dient der Feststellung, ob der Aufnahmsbewerber über berufsadäquate Interessen, Einstellungen, Motivationen und Einfallsreichtum verfügt. Die Arbeitszeit hat eine Stunde zu betragen.
+(4) Die schriftliche Prüfung in Rechnen hat zwei bis vier voneinander unabhängige Aufgaben zu umfassen. Sie dient bei jeweils berufsbezogener Aufgabenstellung der Feststellung der Fähigkeit, mathematische Gesetzmäßigkeiten (von Zahlen und Raumgebilden) zu erkennen, und der Feststellung der Sicherheit und Geläufigkeit im Zahlenrechnen. Die Arbeitszeit hat eine Stunde zu betragen.
+(5) Die mündliche Prüfung in Deutsch und die mündliche Prüfung in Rechnen dient der ergänzenden Beurteilung der bei der schriftlichen Prüfung festzustellenden Fähigkeiten.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12119942","since":"1985-05-24"} -->
+
+**Ergänzende Bestimmung**
+§ 54. Auf die Auswahl der Aufgabenstellungen, die Durchführung der schriftlichen und der mündlichen Prüfung, die Beurteilung der Leistungen bei der Aufnahmsprüfung, die Verhinderung und den Rücktritt des Prüfungskandidaten und das Zeugnis finden die §§ 8 bis 14 Anwendung, § 10 jedoch nur insoweit, als er sich auf die mündliche Prüfung bezieht, § 12 Abs. 1 mit der Einschränkung, daß die dort angeführten Bestimmungen des § 12 Abs. 1 Z 4 und des § 13 der Verordnung BGBl. Nr. 371/1974 über die Leistungsbeurteilung in Pflichtschulen sowie mittleren und höheren Schulen nicht anzuwenden sind.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12119944","since":"1975-06-05"} -->
