@@ -4380,12 +4380,18 @@ Beträgt das Gesamtpensionseinkommen mehr als 10 400 S monatlich, so ist es jede
 (4) Bezieht eine Person zwei oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, so ist der Erhöhungsbetrag nach Abs. 2 auf die einzelne Pension im Verhältnis der Pensionen zueinander aufzuteilen.
 
 ## § 274
-<!-- {"label":"§ 274","id":"NOR40015903","since":"2000-07-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 274","id":"NOR40015904","since":"2000-07-08","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Schlussbestimmungen zu Art. 3 des Sozialversicherungs-Änderungsgesetzes 2000, BGBl. I Nr. 43**
 § 274. (Anm.: Abs. 1 bis 5 treten mit 25.8.2000 in Kraft)
 (6) Alle Versicherungsvertreter sind nach § 186 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2000 bis längstens 31. Dezember 2000 neu zu bestellen; mit dem Tag der Neubestellung gilt jedes amtierende Mitglied als seines Amtes enthoben.
 (Anm.: Abs. 7 bis 9 treten mit 25.8.2000 in Kraft)
+
+## § 275
+<!-- {"label":"§ 275","id":"NOR40011627","since":"2000-07-08","amended_by":"BGBl. I Nr. 44/2000"} -->
+
+**Schlussbestimmung zu Art. 14 des Bundesgesetzes BGBl. I Nr. 44/2000**
+§ 275. Die §§ 122 Abs. 1 Z 4 und Abs. 3 sowie 122a Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 treten mit 1. Jänner 2001 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
