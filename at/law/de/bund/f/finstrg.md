@@ -195,11 +195,6 @@ Verjährung der Vollstreckbarkeit.
 (4) Der Vollzug der Freiheitsstrafe unterbricht die Verjährung. Hört die Unterbrechung auf, ohne daß der Bestrafte endgültig entlassen wird, so beginnt die Verjährungsfrist unbeschadet der Bestimmungen des Abs. 3 von neuem zu laufen.
 (5) Die Bestimmungen der Abs. 1 und 3 gelten dem Sinne nach auch für den Haftungsbeteiligten (§ 76 lit. b).
 
-## Art. 1 § 33a
-<!-- {"label":"Art. 1 § 33a","id":"NOR12043308","since":"1976-01-01"} -->
-
-§ 33a. (Anm.: Aufgehoben durch Art. I Z 3 lit. c, BGBl. Nr. 335/1975)
-
 ## Art. 1 § 34
 <!-- {"label":"Art. 1 § 34","id":"NOR12043065","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
 
@@ -1311,11 +1306,6 @@ Zu § 259.
 - d) daß die Strafe, die wegen desselben Finanzvergehens in einem verwaltungsbehördlichen Finanzstrafverfahren verhängt und vollstreckt worden ist, auf die gerichtliche Strafe für die Vergehen angerechnet werde.
 (2) Werden Pfand- oder Zurückbehaltungsrechte Dritter an verfallenen Gegenständen anerkannt, so ist im Urteil auch auszusprechen, daß der festgesetzte Wertersatz (§ 19 Abs. 3) nur mit dem Betrag einzufordern sei, der zur Befriedigung der anerkannten Forderungen aus dem Verwertungserlös aufgewendet wird (§ 229 Abs. 3).
 
-## Art. 1 § 216
-<!-- {"label":"Art. 1 § 216","id":"NOR12043248","since":"1976-01-01"} -->
-
-§ 216. (Anm.: Aufgehoben durch Art. 1 Z 133 BG, BGBl. Nr. 335/1975)
-
 ## Art. 1 § 217
 <!-- {"label":"Art. 1 § 217","id":"NOR12043249","since":"1959-01-01"} -->
 
@@ -1428,11 +1418,6 @@ Zum XXIV. Hauptstück.
 § 233. (1) Besteht hinreichend Verdacht, daß sich ein Flüchtiger eines Finanzvergehens schuldig gemacht habe, so hat die Ratskammer auf Antrag des Staatsanwalts zur Sicherung der Geldstrafe, des Verfalls und des Wertersatzes eine einstweilige Verfügung zu erlassen, wenn zu befürchten ist, daß andernfalls die Einbringung gefährdet oder wesentlich erschwert würde.
 (2) § 207a Abs. 2 bis 9 gilt dem Sinne nach.
 
-## Art. 1 § 234
-<!-- {"label":"Art. 1 § 234","id":"NOR12043267","since":"1976-01-01"} -->
-
-§ 234. (Anm.: Aufgehoben durch Art. I Z 141 BGBl. Nr. 335/1975.)
-
 ## Art. 1 § 235
 <!-- {"label":"Art. 1 § 235","id":"NOR12043268","since":"1959-01-01"} -->
 
@@ -1508,11 +1493,6 @@ Zum XXIV. Hauptstück.
 Zum XXVII. Hauptstück.
 § 246. Die Vorschriften über das Verfahren vor dem Einzelrichter des Gerichtshofes erster Instanz sind auf Finanzvergehen nicht anzuwenden.
 
-## Art. 1 § 247
-<!-- {"label":"Art. 1 § 247","id":"NOR12043280","since":"1976-01-01"} -->
-
-§ 247. (Anm.: Aufgehoben durch Art. I Z 142 BG, BGBl. Nr. 335/1975.)
-
 ## Art. 2 § 248
 <!-- {"label":"Art. 2 § 248","id":"NOR12043281","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
 
@@ -1522,22 +1502,12 @@ Zum XXVII. Hauptstück.
 § 248. (1) Wer einen anderen, der ein Finanzvergehen begangen hat, das von der Finanzstrafbehörde zu ahnden ist, der Verfolgung oder der Vollstreckung der Strafe absichtlich ganz oder zum Teil entzieht, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) § 299 Abs. 2 bis 4 StGB gilt dem Sinne nach.
 
-## Art. 2 § 249
-<!-- {"label":"Art. 2 § 249","id":"NOR12043282","since":"1976-01-01"} -->
-
-§ 249. (Anm.: Aufgehoben durch Art. I Z 144 BG, BGBl. Nr. 335/1975.)
-
 ## Art. 2 § 250
 <!-- {"label":"Art. 2 § 250","id":"NOR12043283","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
 
 **Falsche Verdächtigung.**
 § 250. (1) Wer einen anderen dadurch der Gefahr einer behördlichen Verfolgung aussetzt, daß er ihn eines von der Finanzstrafbehörde zu verfolgenden Finanzvergehens mit Ausnahme der Finanzordnungswidrigkeiten falsch verdächtigt, ist, wenn er weiß (§ 5 Abs. 3 StGB), daß die Verdächtigung falsch ist, vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) § 297 Abs. 2 StGB gilt dem Sinne nach.
-
-## Art. 2 § 253
-<!-- {"label":"Art. 2 § 253","id":"NOR12043286","since":"1976-01-01"} -->
-
-§ 253. (Anm.: Aufgehoben durch Art. I Z 148 BG, BGBl. Nr. 335/1975.)
 
 ## Art. 3 § 254
 <!-- {"label":"Art. 3 § 254","id":"NOR12043287","since":"1959-01-01"} -->
@@ -1553,31 +1523,6 @@ ARTIKEL III.
 Artikel IV.
 Übergangs- und Schlußbestimmungen.
 § 256. (Anm.: Aufgehoben durch Art. I Z 149 BG, BGBl. Nr. 335/1975.)
-
-## Art. 4 § 257
-<!-- {"label":"Art. 4 § 257","id":"NOR12043290","since":"1976-01-01"} -->
-
-§ 257. (Anm.: Aufgehoben durch Art. I Z 149 BG, BGBl. Nr. 335/1975.)
-
-## Art. 4 § 258
-<!-- {"label":"Art. 4 § 258","id":"NOR12043291","since":"1976-01-01"} -->
-
-§ 258. (Anm.: Aufgehoben durch Art. I Z 149 BG, BGBl. Nr. 335/1975.)
-
-## Art. 4 § 259
-<!-- {"label":"Art. 4 § 259","id":"NOR12043292","since":"1976-01-01"} -->
-
-§ 259. (Anm.: Aufgehoben durch Art. I Z 149 BG, BGBl. Nr. 335/1975.)
-
-## Art. 4 § 260
-<!-- {"label":"Art. 4 § 260","id":"NOR12043293","since":"1976-01-01"} -->
-
-§ 260. (Anm.: Aufgehoben durch Art. I Z 149 BG, BGBl. Nr. 335/1975.)
-
-## Art. 4 § 261
-<!-- {"label":"Art. 4 § 261","id":"NOR12043294","since":"1976-01-01"} -->
-
-§ 261. (Anm.: Aufgehoben durch Art. I Z 149 BG, BGBl. Nr. 335/1975.)
 
 ## Art. 4 § 262
 <!-- {"label":"Art. 4 § 262","id":"NOR12043295","since":"1959-01-01"} -->
