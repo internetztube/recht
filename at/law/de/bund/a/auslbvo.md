@@ -24,6 +24,7 @@ language_status: "official"
 - 6. ausländische Studenten oder Absolventen im Rahmen eines auf Gegenseitigkeit beruhenden Austauschprogrammes, sofern der Austausch über Vereine, bei denen entweder eine österreichische Hochschule Mitglied ist oder welche in Zusammenarbeit mit einer österreichischen Hochschule tätig sind, abgewickelt wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12104636","since":"1990-10-01"} -->
+<!-- {"label":"§ 2","id":"NOR12107592","since":"1993-10-23","amended_by":"BGBl. Nr. 729/1993"} -->
 
-§ 2. Diese Verordnung tritt mit 1. Oktober 1990 in Kraft.
+§ 2. (1) Diese Verordnung tritt mit 1. Oktober 1990 in Kraft.
+(2) § 1 Z 4, 7 und 8 in der Fassung der Verordnung BGBl. Nr. 729/1993 treten mit 1. November 1993 in Kraft.
