@@ -66,9 +66,13 @@ im Falle der Ermächtigung zum Bau überdies
 (2) Soweit die Gesellschaft für die ihr nach § 3 übertragene Strecke bzw. übertragenen Streckenteile über die in Abs. 1 genannten hinaus weitere Grundflächen benötigt, hat sie diese in ihrem Namen und auf ihre Kosten zu erwerben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12092056","since":"1999-06-01","amended_by":"BGBl. I Nr. 81/1999"} -->
+<!-- {"label":"§ 7","id":"NOR40047905","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-§ 7. Insoweit eine Mitwirkung der Österreichischen Bundesbahnen an der der Gesellschaft übertragenen Planung und an dem der Gesellschaft übertragenen Bau erforderlich ist, ist diese Mitwirkung in einem Kooperationsvertrag zwischen der Gesellschaft und den Österreichischen Bundesbahnen zu regeln.
+**Übergangsbestimmungen**
+§ 7. (1) Für die Planung und den Bau der Hochleistungsstrecke Staatsgrenze bei Kufstein-Innsbruck-Staatsgrenze am Brenner oder von Teilen derselben, die der Gesellschaft durch Verordnung der Bundesministerin für Verkehr, Innovation und Technologie zur Planung, zur Planung und zum Bau oder zum Bau übertragen worden sind, kann unbeschadet der Aufnahme in den Rahmenplan gemäß § 43 Bundesbahngesetz eine vertragliche Zuschussregelung gemäß § 3 vereinbart werden, wobei § 3 Abs. 2 insoweit nicht anzuwenden ist, als die darin angeführten Unterlagen bereits bei Erlassung der vorangeführten Verordnung als Entscheidungsgrundlage maßgeblich waren.
+(2) Die Gesellschaft ist berechtigt, im Zusammenhang mit durch Verordnung übertragenen Aufgaben ergänzende Projekte und Projektsteile zu planen und zu bauen, sofern hiefür die Kostentragung durch Dritte sichergestellt ist.
+(3) Die Teile der Hochleistungsstrecke Staatsgrenze bei Kufstein-Innsbruck-Staatsgrenze am Brenner, die vor dem 31. Dezember 2004 fertiggestellt sind, mit Verordnung der Bundesministerin für Verkehr, Innovation und Technologie an die Gesellschaft zum Bau übertragen worden sind und die nicht Gegenstand einer vertraglichen Zuschussregelung gemäß § 3 sind, sind von der Gesellschaft den Österreichischen Bundesbahnen, ab deren Umwandlung in eine Aktiengesellschaft der ÖBB-Infrastruktur Bau Aktiengesellschaft zu übergeben.
+(4) Die Schieneninfrastrukturvorhaben im Sinne des § 43 Bundesbahngesetz, die der Brenner Eisenbahn GmbH durch Verordnung der Bundesministerin für Verkehr, Innovation und Technologie zur Planung, zur Planung und zum Bau oder zum Bau übertragen worden sind und diese Planung, Planung und Bau oder Bau nicht bis spätestens 31. Dezember 2004 abgeschlossen sein werden, sind bis spätestens mit Ablauf des 30. Juni 2004 in den die Jahre 2005 bis 2010 umfassenden Rahmenplan (§ 43 Bundesbahngesetz) aufzunehmen. Für deren Aufnahme in den Rahmenplan ist § 43 Abs. 1 vierter Satz Bundesbahngesetz insoweit nicht anzuwenden, als die darin angeführten Unterlagen bereits bei Erlassung der vorangeführten Verordnung als Entscheidungsgrundlage maßgeblich waren.
 
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR12092057","since":"1999-06-01"} -->
@@ -82,7 +86,9 @@ im Falle der Ermächtigung zum Bau überdies
 § 8. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich § 3, § 3a und § 4 der Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, im übrigen der Bundesminister für Wissenschaft und Verkehr betraut.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40026657","since":"2002-01-19","amended_by":"BGBl. I Nr. 32/2002"} -->
+<!-- {"label":"§ 9","id":"NOR40047907","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
 
+**In-Kraft-Treten, Außer-Kraft-Treten**
 § 9. (1) Der Titel, § 1, § 2, § 3, § 3a, § 3b, § 4, § 5 Abs. 2, § 6, § 7, § 7a, § 8 und § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/1999 treten mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 81/1999 folgenden Monatsersten in Kraft.
 (2) § 1 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 tritt mit 1. Jänner 2002 in Kraft.
+(3) § 1 Abs. 1, 3 und 4, § 3, § 3a, § 3b, § 4, § 6 und § 8 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2003 treten mit 1. Jänner 2005 in Kraft. § 2, § 7a und die Verordnungen des Bundesministers für Verkehr, Innovation und Technologie über die Übertragung der umfassenden Planung und des Baues der Hochleistungsstrecke Staatsgrenze bei Kufstein-Innsbruck-Staatsgrenze am Brenner oder von Teilen derselben an die Gesellschaft treten mit Ablauf des 31. Dezember 2004 außer Kraft.
