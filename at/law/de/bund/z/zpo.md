@@ -1761,6 +1761,14 @@ Mündliche Streitverhandlung.
 
 § 258. In der Zeit zwischen der Anberaumung und dem Beginn der Streitverhandlung können einander die Parteien in der Klage oder der Klagebeantwortung noch nicht enthaltene Anträge, Angriffs- und Verteidigungsmittel, Behauptungen und Beweise, welche sie in der Streitverhandlung geltend machen wollen, durch besonderen vorbereitenden Schriftsatz mitteilen. Während dieser Zeit können die Parteien noch Anträge im Sinn des § 229 mittels Schriftsatz oder zu gerichtlichem Protokoll stellen. Der Vorsitzende hat hierüber die ihm nötig scheinenden Anordnungen ohne Aufschub zu erlassen (§ 257).
 
+## § 259
+<!-- {"label":"§ 259","id":"NOR12020394","since":"1993-02-12","amended_by":"BGBl. Nr. 91/1993"} -->
+
+§. 259.
+(1) Die Streitverhandlung erfolgt nach den allgemeinen Vorschriften über die mündliche Verhandlung; sie umfasst auch die Beweisaufnahme und die Erörterung ihrer Ergebnisse.
+(2) Während der mündlichen Streitverhandlung kann der Beklagte, ohne der Zustimmung des Klägers zu bedürfen, einen Antrag auf Feststellung im Sinne des §. 236 stellen.
+(3) In der Verhandlung vor dem Einzelrichter eines Landesgerichtes kann der Antrag gestellt werden, in das Urteil einen Beisatz aufzunehmen, daß es in Ausübung der besonderen Gerichtsbarkeit in Handelsrechtssachen in der Verhandlung vor dem Einzelrichter eines selbständigen Handelsgerichtes, daß es in Ausübung der allgemeinen Gerichtsbarkeit gefällt wird. Der beantragte Beisatz ist in das Urteil aufzunehmen, wenn ihn der Richter für zutreffend erachtet.
+
 ## § 260
 <!-- {"label":"§ 260","id":"NOR12020395","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
