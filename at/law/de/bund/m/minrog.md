@@ -1492,11 +1492,11 @@ betreffen.
 (3) Soweit es sich nicht um die obertägige Gewinnung und Aufbereitung grundeigener mineralischer Rohstoffe handelt, sind die Abs. 1 und 2 von den mit Bergbauangelegenheiten befaßten Organe des Bundesministeriums für wirtschaftliche Angelegenheiten anzuwenden.
 
 ## § 177a
-<!-- {"label":"§ 177a","id":"NOR12092181","since":"1999-08-20","amended_by":"BGBl. I Nr. 184/1999"} -->
+<!-- {"label":"§ 177a","id":"NOR12091307","since":"1999-10-08"} -->
 
 **Bergung von Personen (Tote, Vermißte)**
 § 177a. (1) Nach im § 97 angeführten Unfällen kann auch die Bergung von Personen (Tote, Vermißte) angeordnet werden, soweit dadurch keine Gefährdung des Lebens oder der Gesundheit anderer Personen droht oder drohen kann und die Bergung wirtschaftlich zumutbar ist. § 149 gilt sinngemäß.
-(2) Der Bundesminister für wirtschaftliche Angelegenheiten kann unter Beachtung anerkannter betriebswirtschaftlicher Grundsätze nähere Bestimmungen über die wirtschaftliche Zumutbarkeit, über die Voraussetzungen für einen allfälligen Ersatz der erwachsenen Bergungskosten und über die Beiziehung von Sachverständigen durch Verordnung erlassen.
+(2) Der Bundesminister für wirtschaftliche Angelegenheiten kann unter Beachtung anerkannter betriebswirtschaftlicher Grundsätze nähere Bestimmungen über die wirtschaftliche Zumutbarkeit, über die Voraussetzungen für einen allfälligen Ersatz der erwachsenen Bergungskosten durch den Bund und über die Beiziehung von Sachverständigen durch Verordnung erlassen.
 
 ## § 178
 <!-- {"label":"§ 178","id":"NOR12091492","since":"1999-01-01"} -->
