@@ -37,7 +37,7 @@ language_status: "official"
 § 3. Soweit an einer Schule die erforderlichen schulautonomen Lehrplanbestimmungen nicht getroffen werden, sind diese von der Schulbehörde erster Instanz zu erlassen.
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR40042028","since":"2003-06-14","amended_by":"BGBl. II Nr. 283/2003"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40042041","since":"2003-07-09","amended_by":"BGBl. II Nr. 315/2003"} -->
 
 § 4. (1) Diese Verordnung tritt wie folgt in Kraft:
 - 1. Artikel I § 2 Z 1 sowie die Anlage B 1 treten mit 1. September 1994 in Kraft,
@@ -62,6 +62,7 @@ in Kraft.
 - 1. § 1 und § 2, die Abschnitte I und V der Anlagen A1B, A3, A4, A4B und B2B treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. die Abschnitte I, II und V der Anlagen A1 und B1 sowie die Abschnitte I und V der Anlage A2 treten hinsichtlich des I. und II. Jahrganges bzw. hinsichtlich der 1. und 2. Klasse mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt und hinsichtlich des III. Jahrganges bzw. der 3. Klasse mit 1. September 2001 in Kraft.
 (3) Die Anlagen A1, A1B, A2, A3, A4, A4B, B1 und B2B dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 283/2003 treten mit 1. September 2003 in Kraft.
+(4) Die Anlage B1 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 315/2003 tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht) hinsichtlich der 1. Klasse mit 1. September 2003 und hinsichtlich der weiteren Klassen klassenweise aufsteigend in Kraft.
 
 ## Art. 1 § 5
 <!-- {"label":"Art. 1 § 5","id":"NOR40012100","since":"2000-10-04","amended_by":"BGBl. II Nr. 325/2000"} -->
