@@ -123,6 +123,14 @@ die der besoldungsrechtlichen Stellung entsprechen, die der Beamte im Zeitpunkt 
 (2) Dieser Hundertsatz erhöht sich für das elfte bis vierunddreißigste ruhegenussfähige Dienstjahr um je 1,7 vH und für das fünfunddreißigste ruhegenussfähige Dienstjahr um 2,2 vH des ruhegenussfähigen Monatsbezuges.
 (3) Das Höchstausmaß des Ruhegenusses beträgt 83 vH des ruhegenussfähigen Monatsbezuges.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR40020569","since":"2001-01-01"} -->
+
+**Begünstigungen bei Erwerbsunfähigkeit**
+§ 9. (1) Ist der Beamte ohne sein vorsätzliches Verschulden zu einem zumutbaren Erwerb unfähig geworden, so ist ihm aus Anlass der Versetzung in den Ruhestand zu seiner ruhegenussfähigen Gesamtdienstzeit der Zeitraum, der für die Erlangung des Höchstausmaßes des Ruhegenusses erforderlich ist, höchstens jedoch zehn Jahre, zuzurechnen.
+(2) Ist der Beamte wieder zu einem zumutbaren Erwerb fähig geworden und übt er ihn aus, so ruht auf die Dauer der Erwerbstätigkeit die durch die Maßnahme nach Abs. 1 bewirkte Erhöhung des Ruhegenusses. Das Ruhen endet mit dem Ablauf des Jahres, in dem der Beamte das 65. Lebensjahr vollendet.
+(3) Wird einem Beamten gemäß den Bestimmungen des Abs. 1 ein Zeitraum zugerechnet und erhält er infolge der Schädigung, für die die Zurechnung erfolgte, wiederkehrende Geldleistungen aus der gesetzlichen Unfallversicherung, nach dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, oder nach gleichartigen landesgesetzlichen Vorschriften, so ruht die durch die Maßnahme nach Abs. 1 bewirkte Erhöhung des Ruhegenusses im Ausmaß dieser Geldleistungen.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40031429","since":"2000-10-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
@@ -548,7 +556,7 @@ des Gehaltes und der ruhegenussfähigen Zulagen
 § 37a. Wird Beziehern einer Pension nach dem ASVG ein Wertausgleich nach § 299a ASVG gewährt, so gebührt Beziehern einer wiederkehrenden Leistung nach diesem Bundesgesetz unter denselben Voraussetzungen zu denselben Terminen ein Wertausgleich in derselben Höhe.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40020631","since":"2000-10-01"} -->
+<!-- {"label":"§ 38","id":"NOR40020632","since":"2001-01-01"} -->
 
 **Abschnitt V**
 **Todesfallbeitrag, Bestattungskostenbeitrag, Pflegekostenbeitrag**
@@ -558,18 +566,24 @@ des Gehaltes und der ruhegenussfähigen Zulagen
 (3) Nach einem mehr als drei Jahre abgängigen Beamten besteht unabhängig vom Zeitpunkt des Todes des Beamten kein Anspruch auf Todesfallbeitrag. Es gebührt jedoch statt des Todesfallbeitrages ein Beitrag zur Deckung der Kosten, die durch den Tod des Beamten entstanden sind. Dieser Beitrag darf das Ausmaß des Todesfallbeitrages nicht übersteigen.
 (4) Die Bestimmungen des § 13 Abs. 5 sind sinngemäß anzuwenden.
 
+## § 39
+<!-- {"label":"§ 39","id":"NOR40020633","since":"2001-01-01"} -->
+
+**Ausmaß des Todesfallbeitrages**
+§ 39. Der Todesfallbeitrag beträgt 150% des jeweiligen Gehaltes der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung nach § 118 Abs. 5 des Gehaltsgesetzes 1956, BGBl. Nr. 54.
+
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40020634","since":"2000-10-01"} -->
+<!-- {"label":"§ 40","id":"NOR40020635","since":"2001-01-01"} -->
 
 **Bestattungskostenbeitrag**
-§ 40. (1) (Anm.: tritt mit 1. 1. 2001 in Kraft)
+§ 40. (1) Besteht kein Anspruch auf Todesfallbeitrag, so gebührt der Person, die die Kosten der Bestattung des verstorbenen Beamten des Dienststandes ganz oder teilweise aus eigenen Mitteln getragen hat, auf ihren Antrag ein Ersatz dieser Kosten.
 (2) Der Bestattungskostenbeitrag oder mehrere Bestattungskostenbeiträge zusammen dürfen die Höhe des in Betracht kommenden Todesfallbeitrages nicht übersteigen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40020637","since":"2000-10-01"} -->
+<!-- {"label":"§ 41","id":"NOR40020636","since":"2001-01-01"} -->
 
 **Pflegekostenbeitrag**
-§ 41. (1) (Anm.: tritt mit 1. 1. 2001 in Kraft)
+§ 41. (1) Ist ein Anspruch auf Todesfallbeitrag nicht gegeben und erreicht ein allfällig gebührender Bestattungskostenbeitrag nicht die Höhe des Todesfallbeitrages, so kann aus berücksichtigungswürdigen Gründen der Person, die den verstorbenen Beamten des Dienststandes vor seinem Tod unentgeltlich gepflegt oder die Kosten der Pflege ganz oder teilweise aus eigenen Mitteln getragen hat, auf Antrag ein Pflegekostenbeitrag gewährt werden.
 (2) Die Bestattungskostenbeiträge und die Pflegekostenbeiträge zusammen dürfen die Höhe des in Betracht kommenden Todesfallbeitrages nicht übersteigen.
 
 ## § 42
@@ -708,7 +722,7 @@ angerechnet werden.
 (2) Abweichend von den Bestimmungen des § 50 sind Beamten, die sich im Zeitpunkt des In-Kraft-Tretens der Bundesbahn-Pensionsordnung 1966 im Dienst- oder Ruhestand befunden haben, sowie deren Hinterbliebenen weitere Zeiträume als ruhegenussfähige Zeiten nach Maßgabe der bis zum In-Kraft-Treten der Bundesbahn-Pensionsordnung 1966 in Geltung gestandenen Bestimmungen anzurechnen. Die Bestimmungen des § 53 Abs. 2 werden hiedurch nicht berührt.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40020650","since":"2000-10-01"} -->
+<!-- {"label":"§ 52","id":"NOR40020651","since":"2001-01-01"} -->
 
 Überleitungsbestimmungen für Leistungsempfänger nach den bisherigen
 pensionsrechtlichen Vorschriften
@@ -745,6 +759,82 @@ pensionsrechtlichen Vorschriften
 - 7. vom 1. April 2002 bis zum 30. Juni 2002 ein Zeitraum von 14 Monaten,
 - 8. vom 1. Juli 2002 bis zum 30. September 2002 ein Zeitraum von 16 Monaten.
 
+## § 55
+<!-- {"label":"§ 55","id":"NOR40020657","since":"2001-01-01"} -->
+
+**Abschnitt X**
+**Ruhen monatlich wiederkehrender Geldleistungen**
+§ 55. (1) Bei Zusammentreffen von monatlich wiederkehrenden Geldleistungen, die Beamten nach diesem Bundesgesetz gebühren, mit einem Erwerbseinkommen gelten die Bestimmungen dieses Abschnitts.
+(2) Im Sinne der §§ 56 bis 60 bedeuten die Begriffe
+- 1. Pension: jede wiederkehrende Geldleistung, die Beamten nach diesem Bundesgesetz gebührt;
+- 2. Vollpension: Pension in ungekürzter Höhe vor Anwendung des § 56;
+- 3. Pensionist: Person, die Anspruch auf eine oder mehrere Pensionen hat;
+- 4. Erwerbseinkommen:
+  - a) das Entgelt aus einer unselbständigen Erwerbstätigkeit,
+  - b) das Einkommen aus einer selbständigen Erwerbstätigkeit, ausgenommen Ansprüche aus der Verwertung von Urheberrechten, sowie
+  - c) die Bezüge der
+    - aa) im § 1 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997,
+    - bb) im § 1 Abs. 1 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997,
+    - cc) in auf Grund des § 1 Abs. 2 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre ergehenden landesgesetzlichen Vorschriften oder
+    - dd) in § 10 Abs. 1 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre
+genannten Organe oder Funktionäre,
+wenn das Erwerbseinkommen die jeweils geltende Geringfügigkeitsgrenze gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, übersteigt.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR40020658","since":"2001-01-01"} -->
+
+Teilpension bei Zusammentreffen von Pension und Erwerbseinkommen
+§ 56. (1) Übt ein Pensionist in einem Kalendermonat eine Erwerbstätigkeit aus, aus der ein Erwerbseinkommen bezogen wird, so wandelt sich der Anspruch auf Vollpension für den betreffenden Kalendermonat in einen Anspruch auf Teilpension. Diese Folge tritt auch dann ein, wenn am Fälligkeitstag der einzelnen Pension keine Erwerbstätigkeit ausgeübt wird.
+(2) Die Höhe der Teilpension wird wie folgt ermittelt:
+- 1. Das Erwerbseinkommen ist mit der Vollpension zusammenzurechnen. Die Summe bildet das Gesamteinkommen.
+- 2. Bei Zusammentreffen mehrerer Ansprüche auf Pensionen gilt die Summe dieser Ansprüche als Vollpension; der sich ergebende Ruhensbetrag ist in diesem Fall zunächst von der höchsten, übersteigt jedoch der Ruhensbetrag diese, von der jeweils nächsthöheren Pension in Abzug zu bringen. Nur teilweise zahlbare Pensionen sind dabei nur im tatsächlich gebührenden Ausmaß und nicht zahlbare Pensionen nicht zu berücksichtigen.
+- 3. Vom Gesamteinkommen ruhen, wenn die Versetzung in den Ruhestand vor dem vollendeten 65. Lebensjahr wirksam geworden ist,
+  - a) von den ersten 12 000 S 0%,
+  - b) von den weiteren 6 000 S 30%,
+  - c) von den weiteren 6 000 S 40% und
+  - d) von allen weiteren Beträgen 50%.
+- 4. Der Ruhensbetrag darf
+  - a) weder 50% der Vollpension
+  - b) noch das Erwerbseinkommen
+überschreiten.
+- 5. Die um den Ruhensbetrag gemäß Z 3 und 4 gekürzte Vollpension ergibt die Teilpension.
+(3) Mit Ablauf des Monates, in dem der Pensionist sein
+65. Lebensjahr vollendet, wandelt sich der Anspruch auf Teilpension
+wieder in einen Anspruch auf Vollpension.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR40020659","since":"2001-01-01"} -->
+
+**Berechnung der Pension und des Erwerbseinkommens**
+§ 57. (1) Beträge, die für einen größeren Zeitraum als den Kalendermonat gebühren (zB Sonderzahlungen), zählen nicht zur Vollpension.
+(2) Als Erwerbseinkommen aus selbständiger Erwerbstätigkeit gilt für jeden Kalendermonat ein Zwölftel des im selben Kalenderjahr aus dieser Tätigkeit erzielten Einkommens. Solange das Jahreseinkommen nicht feststeht, ist vorläufig das letzte feststehende Erwerbseinkommen heranzuziehen. Wird eine selbständige Erwerbstätigkeit neu aufgenommen, so ist der Berechnung der Teilpension vorläufig ein monatliches Erwerbseinkommen von 10 000 S zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit ausübt, nicht glaubhaft macht, dass im betreffenden Kalenderjahr voraussichtlich kein Einkommen aus der selbständigen Erwerbstätigkeit erzielt werden wird.
+(3) Als Einkommen aus unselbständiger Erwerbstätigkeit gilt das aus dieser Tätigkeit gebührende Entgelt. Bezüge, die für einen größeren Zeitraum als den Kalendermonat gebühren (zB Weihnachts- und Urlaubsgeld, Sonderzahlungen, Belohnungen), zählen nicht zum Einkommen.
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR40020661","since":"2001-01-01"} -->
+
+**Meldepflicht**
+§ 58. Jede Erwerbstätigkeit ist der pensionsauszahlenden Stelle binnen 14 Tagen nach ihrer Aufnahme zu melden.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR40020662","since":"2001-01-01"} -->
+
+**Anpassung der Betragsgrenzen**
+§ 59. Die im § 56 genannten Beträge sind mit Wirkung vom 1. Jänner eines jeden Jahres mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR40020663","since":"2001-01-01"} -->
+
+**Übergangsbestimmungen**
+§ 60. (1) Die §§ 55 bis 59 und die Abs. 2 und 3 sind nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
+(2) Erwerbseinkommen gemäß § 55 Abs. 2 Z 4 lit. c sind dem Gesamteinkommen nur dann hinzuzurechnen, wenn die jeweilige Funktion, auf Grund der ein Erwerbseinkommen bezogen wird, nach dem 31. Dezember 2000 erstmals oder neuerlich angetreten wird.
+(3) Abweichend von § 56 Abs. 2 Z 4 lit. a darf der Ruhensbetrag
+1. im Jahr 2001 ................. 10%,
+2. im Jahr 2002 ................. 20%,
+3. im Jahr 2003 ................. 30% und
+4. im Jahr 2004 ................. 40%
+der Vollpension nicht überschreiten.
+
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40020664","since":"2000-10-01"} -->
 
@@ -756,7 +846,7 @@ pensionsrechtlichen Vorschriften
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40020665","since":"2000-10-01"} -->
+<!-- {"label":"§ 62","id":"NOR40020667","since":"2001-01-01"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
