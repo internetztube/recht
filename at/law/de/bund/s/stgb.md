@@ -1429,23 +1429,29 @@ Vollstreckungsvereitelung
 § 163. Ebenso ist zu bestrafen, wer ohne Einverständnis mit dem Schuldner einen Bestandteil des Vermögens des Schuldners verheimlicht, beiseite schafft, veräußert oder beschädigt oder ein nicht bestehendes Recht gegen das Vermögen des Schuldners geltend macht und dadurch die Befriedigung eines Gläubigers durch Zwangsvollstreckung oder in einem anhängigen Zwangsvollstreckungsverfahren vereitelt oder schmälert.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR12029710","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 164","id":"NOR12036316","since":"1993-10-01","amended_by":"BGBl. Nr. 527/1993"} -->
 
 Hehlerei
-§ 164. (1) Mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen ist zu bestrafen, wer
-- 1. den Täter eines Verbrechens, eines Vergehens gegen fremdes Vermögen oder eines Vergehens nach den §§ 304 bis 311 nach der Tat dabei unterstützt, eine Sache, die dieser durch sie erlangt oder für ihre Begehung empfangen hat, zu verheimlichen oder zu verhandeln;
-- 2. eine Sache, die ein anderer durch ein Verbrechen, ein Vergehen gegen fremdes Vermögen oder ein Vergehen nach den §§ 304 bis 311 erlangt hat, kauft, zum Pfand nimmt oder sonst an sich bringt, verheimlicht oder verhandelt;
-- 3. mit dem Vorsatz, sich oder einen Dritten unrechtmäßig zu bereichern, wissentlich den Erlös einer Sache, die ein anderer durch ein Verbrechen, ein Vergehen gegen fremdes Vermögen oder ein Vergehen nach den §§ 304 bis 311 erlangt oder für die Begehung einer solchen mit Strafe bedrohten Handlung empfangen hat, oder eine Sache an sich bringt, die aus dem Erlös einer solchen Sache angeschafft oder für eine solche Sache eingetauscht worden ist;
-- 4. die in Z 1 bis 3 genannte Handlung wissentlich in bezug auf einen Bestandteil des Vermögens eines solchen Täters begeht, in welchem Bestandteil sich der Wert eines durch die Begehung der mit Strafe bedrohten Handlungen erlangten oder für ihre Begehung empfangenen Geldbetrages oder einer solchen Geldforderung verkörpert.
-(2) Wer eine Sache, deren Wert 25 000 S übersteigt, einen diesen Betrag übersteigenden Erlös (Abs. 1 Z 3), oder einen Vermögensbestandteil, in dem sich ein diesen Betrag übersteigender Wert verkörpert (Abs. 1 Z 4), verhehlt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(3) Wer eine Sache, deren Wert 500 000 S übersteigt, einen diesen Betrag übersteigenden Erlös (Abs. 1 Z 3), oder einen Vermögensbestandteil, in dem sich ein diesen Betrag übersteigender Wert verkörpert (Abs. 1 Z 4), verhehlt oder wer die Hehlerei gewerbsmäßig betreibt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Ebenso ist der Hehler zu bestrafen, wenn die mit Strafe bedrohte Handlung, durch oder für die die Sache oder der Vermögensbestandteil (Abs. 1 Z 4) erlangt worden ist, aus einem anderen Grund als wegen gewerbsmäßiger Begehung mit einer Freiheitsstrafe bedroht ist, die fünf Jahre erreicht oder übersteigt, und dem Hehler die Umstände bekannt sind, die diese Strafdrohung begründen.
-(4) Die Strafe des Hehlers darf nach Art und Ausmaß nicht strenger sein, als sie das Gesetz für die Tat desjenigen androht, der die Sache oder den Vermögensbestandteil (Abs. 1 Z 4) durch eine mit Strafe bedrohte Handlung oder für eine solche Handlung erlangt hat.
+§ 164. (1) Wer den Täter einer mit Strafe bedrohten Handlung gegen fremdes Vermögen nach der Tat dabei unterstützt, eine Sache, die dieser durch sie erlangt hat, zu verheimlichen oder zu verwerten, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer eine solche Sache kauft, sonst an sich bringt oder einem Dritten verschafft.
+(3) Wer eine Sache im Wert von mehr als 25 000 S verhehlt, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(4) Wer eine Sache im Wert von mehr als 500 000 S verhehlt oder wer die Hehlerei gewerbsmäßig betreibt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Ebenso ist der Hehler zu bestrafen, wenn die mit Strafe bedrohte Handlung, durch die die Sache erlangt worden ist, aus einem anderen Grund als wegen gewerbsmäßiger Begehung mit einer Freiheitsstrafe bedroht ist, die fünf Jahre erreicht oder übersteigt, und der Hehler die Umstände kennt, die diese Strafdrohung begründen.
 
 ## § 165
-<!-- {"label":"§ 165","id":"NOR12029711","since":"1975-01-01"} -->
+<!-- {"label":"§ 165","id":"NOR12036317","since":"1993-10-01","amended_by":"BGBl. Nr. 527/1993"} -->
 
-Fahrlässiges Ansichbringen, Verheimlichen oder Verhandeln von Sachen
-§ 165. Wer eine der im § 164 Abs. 1 Z. 1 und 2 mit Strafe bedrohten Handlungen fahrlässig begeht, ist mit Geldstrafe bis zu 60 Tagessätzen zu bestrafen.
+Geldwäscherei
+§ 165. (1) Wer Vermögensbestandteile im Wert von mehr als 100 000 S, die aus dem Verbrechen eines anderen herrühren, verbirgt oder ihre Herkunft verschleiert, insbesondere indem er im Rechtsverkehr über den Ursprung oder die wahre Beschaffenheit dieser Vermögensbestandteile, das Eigentum oder sonstige Rechte an ihnen, die Verfügungsbefugnis über sie, ihre Übertragung oder darüber, wo sie sich befinden, falsche Angaben macht, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer wissentlich solche Vermögensbestandteile an sich bringt, verwahrt, anlegt, verwaltet, umwandelt, verwertet oder einem Dritten überträgt.
+(3) Wer die Tat in bezug auf einen 500 000 S übersteigenden Wert oder als Mitglied einer Bande begeht, die sich zur fortgesetzten Geldwäscherei verbunden hat, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(4) Ein Vermögensbestandteil rührt aus einem Verbrechen her, wenn ihn der Täter des Verbrechens durch die Tat erlangt oder für ihre Begehung empfangen hat oder wenn sich in ihm der Wert des ursprünglich erlangten oder empfangenen Vermögenswertes verkörpert.
+
+## § 165a
+<!-- {"label":"§ 165a","id":"NOR12036318","since":"1993-10-01","amended_by":"BGBl. Nr. 527/1993"} -->
+
+**Tätige Reue**
+§ 165a. (1) Wegen Geldwäscherei ist nicht zu bestrafen, wer freiwillig und bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, durch Mitteilung an die Behörde oder auf andere Weise die Sicherstellung wesentlicher Vermögensbestandteile, auf die sich die Geldwäscherei bezogen hat, bewirkt.
+(2) Wenn ohne Zutun des Täters wesentliche Vermögensbestandteile, auf die sich die Geldwäscherei bezogen hat, sichergestellt werden, ist der Täter nicht zu bestrafen, wenn er sich in Unkenntnis dessen freiwillig und ernstlich um die Sicherstellung bemüht hat.
 
 ## § 166
 <!-- {"label":"§ 166","id":"NOR12029712","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -1456,10 +1462,10 @@ Begehung im Familienkreis
 (3) Der Täter ist nur auf Verlangen des Verletzten zu verfolgen.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR12029713","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 167","id":"NOR12036319","since":"1993-10-01","amended_by":"BGBl. Nr. 527/1993"} -->
 
 Tätige Reue
-§ 167. (1) Die Strafbarkeit wegen Sachbeschädigung, Datenbeschädigung, Diebstahls, Entziehung von Energie, Veruntreuung, Unterschlagung, dauernder Sachentziehung, Eingriffs in fremdes Jagd- oder Fischereirecht, Entwendung, Betrugs, betrügerischen Datenverarbeitungsmißbrauchs, Erschleichung einer Leistung, Notbetrugs, Untreue, Geschenkannahme durch Machthaber, Wuchers, betrügerischer Krida, Schädigung fremder Gläubiger, Begünstigung eines Gläubigers, fahrlässiger Krida, Vollstreckungsvereitelung, Hehlerei und fahrlässigen Ansichbringens, Verheimlichens oder Verhandelns von Sachen wird durch tätige Reue aufgehoben.
+§ 167. (1) Die Strafbarkeit wegen Sachbeschädigung, Datenbeschädigung, Diebstahls, Entziehung von Energie, Veruntreuung, Unterschlagung, dauernder Sachentziehung, Eingriffs in fremdes Jagd- oder Fischereirecht, Entwendung, Betrugs, betrügerischen Datenverarbeitungsmißbrauchs, Erschleichung einer Leistung, Notbetrugs, Untreue, Geschenkannahme durch Machthaber, Wuchers, betrügerischer Krida, Schädigung fremder Gläubiger, Begünstigung eines Gläubigers, fahrlässiger Krida, Vollstreckungsvereitelung und Hehlerei wird durch tätige Reue aufgehoben.
 (2) Dem Täter kommt tätige Reue zustatten, wenn er, bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, wenngleich auf Andringen des Verletzten, so doch ohne hiezu gezwungen zu sein,
 - 1. den ganzen aus seiner Tat entstandenen Schaden gutmacht oder
 - 2. sich vertraglich verpflichtet, dem Verletzten binnen einer bestimmten Zeit solche Schadensgutmachung zu leisten. In letzterem Fall lebt die Strafbarkeit wieder auf, wenn der Täter seine Verpflichtung nicht einhält.
@@ -2311,11 +2317,19 @@ Verbrecherisches Komplott
 (2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig durch eine Mitteilung an die Behörde (§ 151 Abs. 3) oder an den Bedrohten oder auf andere Art die beabsichtigte strafbare Handlung verhindert. Unterbleibt die strafbare Handlung ohne Zutun des Täters, so ist er nicht zu bestrafen, wenn er sich in Unkenntnis dessen freiwillig und ernstlich bemüht, die strafbare Handlung zu verhindern.
 
 ## § 278
-<!-- {"label":"§ 278","id":"NOR12029827","since":"1975-01-01"} -->
+<!-- {"label":"§ 278","id":"NOR12036320","since":"1993-10-01","amended_by":"BGBl. Nr. 527/1993"} -->
 
 Bandenbildung
-§ 278. (1) Wer sich mit zwei oder mehreren anderen mit dem Vorsatz verbindet, daß von einem oder mehreren Mitgliedern dieser Verbindung fortgesetzt Morde (§ 75) oder andere erhebliche Gewalttaten gegen Leib und Leben, erpresserische Entführungen (§ 102), Überlieferungen an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Raubüberfälle (§ 142), Erpressungen (§ 144), gemeingefährliche strafbare Handlungen nach den §§ 169, 171, 173, 176, 185 oder 186 oder Menschenhandel (§ 217), strafbare Handlungen gegen die Sicherheit des Verkehrs mit Geld, Wertpapieren und Wertzeichen (§§ 232 bis 239) oder nicht nur geringfügige Sachbeschädigungen, Diebstähle oder Betrügereien ausgeführt werden, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+§ 278. (1) Wer sich mit zwei oder mehreren anderen mit dem Vorsatz verbindet, daß von einem oder mehreren Mitgliedern dieser Verbindung fortgesetzt Morde (§ 75) oder andere erhebliche Gewalttaten gegen Leib und Leben, erpresserische Entführungen (§ 102), Überlieferungen an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Raubüberfälle (§ 142), Erpressungen (§ 144), Geldwäscherei (§ 165), gemeingefährliche strafbare Handlungen nach den §§ 169, 171, 173, 176, 185 oder 186 oder Menschenhandel (§ 217), strafbare Handlungen gegen die Sicherheit des Verkehrs mit Geld, Wertpapieren und Wertzeichen (§§ 232 bis 239) oder nicht nur geringfügige Sachbeschädigungen, Diebstähle oder Betrügereien ausgeführt werden, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Hat die Verbindung zu keiner strafbaren Handlung der geplanten Art geführt, so ist kein Mitglied dieser Verbindung zu bestrafen, wenn sich die Verbindung freiwillig auflöst oder sich sonst aus ihrem Verhalten ergibt, daß sie ihr Vorhaben freiwillig aufgegeben hat. Ferner ist wegen Bandenbildung nicht zu bestrafen, wer freiwillig von der Verbindung zurücktritt, bevor eine Tat der geplanten Art ausgeführt oder versucht worden ist; wer an der Verbindung führend teilgenommen hat, jedoch nur dann, wenn er freiwillig durch Mitteilung an die Behörde (§ 151 Abs. 3) oder auf andere Art bewirkt, daß die aus der Verbindung entstandene Gefahr beseitigt wird.
+
+## § 278a
+<!-- {"label":"§ 278a","id":"NOR12036321","since":"1993-10-01","amended_by":"BGBl. Nr. 527/1993"} -->
+
+Kriminelle Organisation
+§ 278a. (1) Wer eine Organisation gründet, deren Zweck oder Tätigkeit, wenn auch nicht ausschließlich, auf die fortgesetzte Begehung im § 278 Abs. 1 genannter oder nach § 12 des Suchtgiftgesetzes 1951 strafbarer Handlungen gerichtet ist, oder sich an einer solchen Organisation als Mitglied beteiligt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+§ 278 Abs. 2 gilt entsprechend.
+(2) Wer wissentlich Bestandteile des Vermögens einer kriminellen Organisation in deren Auftrag oder Interesse an sich bringt, verwahrt, anlegt, verwaltet, umwandelt, verwertet oder einem Dritten überträgt, ist mit Freiheitsstrafe bis zu drei Jahren, wer die Tat in bezug auf einen 500 000 S übersteigenden Wert begeht, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. § 165a gilt entsprechend.
 
 ## § 279
 <!-- {"label":"§ 279","id":"NOR12029828","since":"1975-01-01"} -->
@@ -2695,6 +2709,15 @@ ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 **Vollzugsklausel**
 § 324. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160279","since":"1993-10-01"} -->
+
+**Artikel II**
+**Inkrafttreten und Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 527/1993, zu den §§ 164, 165, 165a, 167, 278 und 278a, BGBl. Nr. 60/1974)**
+(1) Dieses Bundesgesetz tritt mit 1. Oktober 1993 in Kraft.
+(2) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12160230","since":"1989-01-01"} -->
