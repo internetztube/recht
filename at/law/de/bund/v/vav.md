@@ -113,10 +113,10 @@ auf Grundlage einer Lösungsmittelbilanz gemäß Abs. 5 von einem Sachkundigen f
 § 6. Die Abgase von VOC-Anlagen müssen so ins Freie abgeleitet werden, dass ein Abtransport mit der freien Luftströmung nach dem Stand der Technik (zB Anhang A der ÖNORM M 9486 „Emissionsmessungen von flüchtigen organischen Verbindungen, insbesondere von Lösemitteln Allgemeine Anforderungen“, vom 1. August 1998, erhältlich beim Österreichischen Normungsinstitut, Heinestraße 38, Postfach 130, A-1021 Wien) gewährleistet ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40033626","since":"2002-09-01"} -->
+<!-- {"label":"§ 7","id":"NOR40062293","since":"2005-02-19","amended_by":"BGBl. II Nr. 42/2005"} -->
 
 **Berichterstattung an die Europäische Kommission**
-§ 7. (1) Der Inhaber einer Betriebsanlage gemäß § 1 Z 1 hat der Behörde die für die Berichterstattung an die Europäische Kommission benötigten Informationen (Anhang 6 zu dieser Verordnung) erstmals für den Zeitraum 2002 bis 2004 bis spätestens Ende Februar 2005 und sodann alle drei Jahre zu übermitteln.
+§ 7. (1) Der Inhaber einer Betriebsanlage gemäß § 1 Z 1 hat der Behörde die für die Berichterstattung an die Europäische Kommission benötigten Informationen (Anhang 6 zu dieser Verordnung) erstmals für den Zeitraum 2002 bis 2004 bis spätestens Ende Februar 2005 und sodann alle drei Jahre zu übermitteln; dies gilt nicht für VOC-Anlagen, in denen Tätigkeiten gemäß Anhang 1 Z 3 lit. a zu dieser Verordnung durchgeführt werden.
 (2) Die Behörde hat die Meldungen der Betriebsanlageninhaber zu sammeln, auf ihre Vollständigkeit und Plausibilität zu prüfen und spätestens jeweils drei Monate nach Ablauf der im Abs. 1 genannten Frist dem Landeshauptmann gemäß Anhang 7 (Anm.: Anhang nicht darstellbar) zu dieser Verordnung zu übermitteln.
 (3) Der Landeshauptmann hat die Meldungen der Behörde zu sammeln und spätestens jeweils fünf Monate nach Ablauf der im Abs. 1 genannten Frist dem Bundesminister für Wirtschaft und Arbeit gemäß Anhang 8 (Anm.: Anhang nicht darstellbar) zu dieser Verordnung zu übermitteln.
 
@@ -184,10 +184,11 @@ von einem Sachkundigen nachweislich prüfen zu lassen. Bei Betriebsanlagen gemä
 § 14. Die in dieser Verordnung verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40033634","since":"2002-09-01"} -->
+<!-- {"label":"§ 15","id":"NOR40062294","since":"2005-02-19","amended_by":"BGBl. II Nr. 42/2005"} -->
 
 **Umsetzung von Rechtsakten der Europäischen Gemeinschaft**
-§ 15. Durch diese Verordnung wird die Richtlinie 1999/13/EG des Rates vom 11. März 1999 über die Begrenzung von Emissionen flüchtiger organischer Verbindungen, die bei bestimmten Tätigkeiten und in bestimmten Anlagen bei der Verwendung organischer Lösungsmittel entstehen, ABl. Nr. L85 vom 29. 3. 1999, S 1, umgesetzt.
+§ 15. (1) Durch diese Verordnung wird die Richtlinie 1999/13/EG des Rates vom 11. März 1999 über die Begrenzung von Emissionen flüchtiger organischer Verbindungen, die bei bestimmten Tätigkeiten und in bestimmten Anlagen bei der Verwendung organischer Lösungsmittel entstehen, ABl. Nr. L85 vom 29. 3. 1999, S 1, umgesetzt.
+(2) Durch diese Verordnung wird Artikel 13 der Richtlinie 2004/42/EG des Europäischen Parlaments und des Rates vom 21. April 2004 über die Begrenzung der Emissionen flüchtiger organischer Verbindungen aufgrund der Verwendung organischer Lösemittel in bestimmten Farben und Lacken und in Produkten der Fahrzeugreparaturlackierung sowie zur Änderung der Richtlinie 1999/13/EG, ABl. Nr. L 143 vom 30.4.2004 S. 87, umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40033635","since":"2002-09-01"} -->
@@ -268,30 +269,28 @@ Eine Tätigkeit zum Beschichten von Bussen der Klassen M2 und M3 gemäß der Ric
 Jede Tätigkeit zum Beschichten von Schienenfahrzeugen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40033636","since":"2002-09-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40062295","since":"2005-02-19","amended_by":"BGBl. II Nr. 42/2005"} -->
 
 **Anhang 2**
-(§ 1, § 2 Z 5 und 16, § 3 Abs. 1 bis 3, 6 und 7, § 4 Abs. 1, § 5 Abs. 1 und 6, § 9 Abs. 2, § 10 Abs. 5)
+**(§ 1, § 2 Z 5 und 16, § 3 Abs. 1 bis 3, 6 und 7, § 4 Abs. 1, § 5 Abs. 1 und 6, § 9 Abs. 2, § 10 Abs. 5)**
 **I. Emissionsbegrenzung für flüchtige organische Verbindungen**
 A. Schwellenwerte und Emissionsgrenzwerte
-(Anm.: Tabelle (Querformat) nicht darstellbar!)
+(Anm.: Tabelle (Querformat) nicht darstellbar.)
 **B. Serienbeschichtung von Kraftfahrzeugen, Fahrerhäusern,**
 Nutzfahrzeugen, Bussen oder Schienenfahrzeugen
 Die Grenzwerte für Gesamtemissionen sind in Gramm emittierter Lösungsmittel, bezogen auf die Fläche in m2 eines Produkts, und in Kilogramm emittierter Lösungsmittel, bezogen auf die Karosserie, angegeben.
 Sie beziehen sich auf alle Phasen eines Verfahrens, die in derselben VOC-Anlage durchgeführt werden. Dies umfasst die Elektrophorese oder ein anderes Beschichtungsverfahren einschließlich der Transport-, Motorwachs- und Unterbodenkonservierung, die abschließende Wachs und Polierschicht sowie Lösungsmittel für die Reinigung der Geräte, einschließlich Spritzkabinen und sonstige ortsfeste Ausrüstung, sowohl während als auch außerhalb der Fertigungszeiten. Der Grenzwert für Gesamtemissionen ist als Gesamtmasse der organischen Verbindungen je m2 der Gesamtoberfläche des beschichteten Produkts und als Gesamtmasse der organischen Verbindungen je Karosserie angegeben und bezieht sich auf den Jahresdurchschnitt.
-(Anm.: Tabelle (Querformat) nicht darstellbar!)
+(Anm.: Tabelle (Querformat) nicht darstellbar.)
 II. Begrenzung der Emissionen von Staub
 Die Emission von Staub darf bei VOC-Anlagen der Z 3 bis 7 und 18 gemäß Anhang 2 zu dieser Verordnung in Abgasen 3 mg/m3 sowie bei bereits genehmigten Betriebsanlagen (§§ 10 und 11) 5 mg/m3 nicht übersteigen. Die Messwerte sind in Form von Halbstundenmittelwerten auf den jeweils gemessenen O2-Gehalt zu beziehen.
 III. Begrenzung der Emissionen von sonstigen Schadstoffen
-Bei der Verwendung von thermischen Abgasreinigungsanlagen darf im
-gereinigten Abgas die Konzentration von
-1. CO ................................ 100 mg/m3 und
-2. NO tief x (angegeben als N0 tief 2) 100 mg/m3, bei
-stickstoffhältigen
-Lösungsmitteln 150 mg/m3
-nicht übersteigen. Die Messwerte sind in Form von
-Halbstundenmittelwerten auf den jeweils gemessenen O tief 2-Gehalt
-zu beziehen.
+Bei der Verwendung von thermischen Abgasreinigungsanlagen darf im gereinigten Abgas die Konzentration von
+- 1. CO ………………………………. 100 mg/m3 und
+- 2. NOx (angegeben als N02) ...……... 100 mg/m3, bei stickstoffhältigen Lösungsmitteln 150 mg/m3
+nicht übersteigen. Die Messwerte sind in Form von Halbstundenmittelwerten auf den jeweils gemessenen O tief 2-Gehalt zu beziehen.
+Tabelle (Querformat) nicht darstellbar, es wird auf die gedruckte Form des BGBl. bzw. auf das PDF-Format im RIS verwiesen:
+BGBl. II Nr. 301/2002
+BGBl. II Nr. 42/2005
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40033637","since":"2002-09-01"} -->
