@@ -285,10 +285,10 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (2) Beruht die Beschwerde auf einer Rechtsansicht, die der bisherigen Rechtsprechung des Verwaltungsgerichtshofes widerspricht, so kann der Berichter den Beschwerdeführer mit Zustimmung des Vorsitzenden unter Hinweis auf die einschlägigen Erkenntnisse oder Beschlüsse des Verwaltungsgerichtshofes und unter Anberaumung einer angemessenen Frist auffordern, die Beschwerde durch Angabe der Gründe zu ergänzen, aus denen er die der bisherigen Rechtsprechung zugrunde liegende Rechtsansicht für unrichtig hält; die Versäumung dieser Frist gilt als Zurückziehung.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR12013205","since":"1991-01-01","amended_by":"BGBl. Nr. 330/1990"} -->
+<!-- {"label":"§ 33a","id":"NOR12016157","since":"1998-01-01","amended_by":"BGBl. I Nr. 88/1997"} -->
 
 **Ablehnung**
-§ 33a. Der Verwaltungsgerichtshof kann die Behandlung einer Beschwerde gegen einen Bescheid eines unabhängigen Verwaltungssenates in einer Verwaltungsstrafsache durch Beschluß ablehnen, wenn weder eine primäre Freiheitsstrafe noch eine 10 000 S übersteigende Geldstrafe verhängt wurde und die Entscheidung nicht von der Lösung einer Rechtsfrage abhängt, der grundsätzliche Bedeutung zukommt, insbesondere weil der unabhängige Verwaltungssenat von der Rechtsprechung des Verwaltungsgerichtshofes abweicht, eine solche Rechtsprechung fehlt oder die zu lösende Rechtsfrage in der bisherigen Rechtsprechung des Verwaltungsgerichtshofes nicht einheitlich beantwortet wird.
+§ 33a. Der Verwaltungsgerichtshof kann die Behandlung einer Beschwerde gegen einen Bescheid eines unabhängigen Verwaltungssenates durch Beschluß ablehnen, wenn die Entscheidung nicht von der Lösung einer Rechtsfrage abhängt, der grundsätzliche Bedeutung zukommt, insbesondere weil sie von der Rechtsprechung des Verwaltungsgerichtshofes abweicht, eine solche Rechtsprechung fehlt oder die zu lösende Rechtsfrage in der bisherigen Rechtsprechung des Verwaltungsgerichtshofes nicht einheitlich beantwortet wird, in Verwaltungsstrafsachen außerdem nur dann, wenn eine Geldstrafe von höchstens 10 000 S verhängt wurde.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12016158","since":"1997-09-01","amended_by":"BGBl. I Nr. 88/1997"} -->
