@@ -220,6 +220,7 @@ Studienwechsel
 - 3. Studienwechsel, die unmittelbar nach Absolvierung der Reifeprüfung einer höheren Schule erfolgen, wenn für das während des Besuchs der höheren Schule betriebene Studium keine Studienbeihilfe bezogen wurde,
 - 4. die Aufnahme eines Doktoratsstudiums gemäß § 15 Abs. 3.
 (3) Nicht als Studienwechsel im Sinne des § 17 Abs. 1 Z 1 und 2 gilt der Wechsel von der Studienrichtung Medizin zur Studienrichtung Zahnmedizin für Studierende, die die Studienrichtung Medizin vor dem Studienjahr 1998/99 aufgenommen haben und den Studienwechsel spätestens im Sommersemester 2001 vornehmen.
+(4) Ein Studienwechsel im Sinne des Abs. 1 Z 2 ist nicht zu beachten, wenn der Studierende den ersten Studienabschnitt jenes Studiums, das er nach dem Studienwechsel betrieben hat, innerhalb der Anspruchsdauer (§ 18) absolviert hat.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12126646","since":"1997-08-01","amended_by":"BGBl. I Nr. 98/1997"} -->
@@ -980,8 +981,8 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (16) Anstelle der in den §§ 26 bis 28 festgelegten Höchststudienbeihilfen gelten von März 1999 bis einschließlich Dezember 1999 folgende Höchststudienbeihilfen:
 - 1. 5 580 S (jährlich 66 960 S) gemäß § 26 Abs. 1,
 - 2. 8 080 S (jährlich 96 960 S) gemäß § 26 Abs. 2 und 27 Abs. 1.
-(17) (Anm.: tritt mit 1. 9. 1999 in Kraft)
-(18) (Anm.: tritt mit 1. 9. 1999 in Kraft)
+(17) Behinderte Studierende, die im Studienjahr 1998/99 eine Studienbeihilfe gemäß § 29 bezogen, haben für das in diesem Studienjahr betriebene Studium bei Vorliegen der sonstigen Voraussetzungen weiterhin Anspruch auf Erhöhungsbeträge mindestens in der Höhe gemäß § 29 in der bis zum 31. August 1999 geltenden Fassung.
+(18) Im Studienjahr 1999/2000 dürfen Leistungsstipendien auch Studienabsolventen zuerkannt werden, die ihr Studium vom 1. März 1999 bis zum 30. September 1999 abgeschlossen haben.
 (19) Für Studierende, die nach einem Diplomstudium ein Doktoratsstudium spätestens im Sommersemester 1999 aufgenommen haben, ist § 15 Abs. 3 in der bis 28. Februar 1998 geltenden Fassung anzuwenden.
 (20) (Anm.: tritt mit 13. 1. 1999 außer Kraft)
 
@@ -1021,3 +1022,4 @@ Vollziehung
 (13) Der § 30 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/1998 tritt mit 1. Jänner 1999 in Kraft.
 (14) Der § 17 Abs. 3, § 75 Abs. 15 und der § 78 Abs. 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/1999 treten mit 1. Oktober 1998 in Kraft.
 (15) Der § 1 Abs. 1 und 2, der § 3 Abs. 1 Z 1 und 2, Abs. 3 und 4, der § 15 Abs. 3 und 4, der § 20 Abs. 1, der § 21, der § 23 Abs. 6, der § 26 Abs. 1 und 2, der § 27 Abs. 1, der § 28, der § 30 Abs. 2 und 5, der § 31 Abs. 1, der § 32 Abs. 1 Z 4, der § 32 Abs. 4 Z 2, der § 33 Abs. 3, der § 35 Abs. 1 und 2, der § 40 Abs. 1, 5 und 7, der § 43, der § 47 Abs. 1, der § 49 Abs. 1, 3 und 4, der § 52a, der § 52b, der § 54, der § 55 erster Satz, der § 68 Abs. 1, der § 70, der § 75 Abs. 2, 16 und 19 sowie der § 78 Abs. 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/1999 treten mit 1. März 1999 in Kraft.
+(16) Der § 4 Abs. 2, der § 15 Abs. 4 (Anm.: vgl. Abs. 15), der § 17 Abs. 4, der § 19 Abs. 3, 4 und 6 Z 2, der § 29, der § 53, der § 56 Abs. 1, 2 und 4, der § 56a Abs. 1, der § 56b, der § 56c, der § 57, der § 58, der § 59, der § 60, der § 61, der § 62 Abs. 1 und 4, der § 66, der § 75 Abs. 17 und 18 sowie der § 78 Abs. 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/1999 treten mit 1. September 1999 in Kraft.
