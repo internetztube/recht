@@ -187,7 +187,7 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40022378","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 15","id":"NOR40027522","since":"2002-01-19","amended_by":"BGBl. I Nr. 30/2002"} -->
 
 **Inkrafttreten und Vollziehung**
 § 15. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1997 in Kraft.
@@ -195,6 +195,7 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 (2a) §§ 1 Abs. 2 und 3 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/1998 treten mit 1. Jänner 1999 in Kraft.
 (2b) § 1 Abs. 2 Z 1 und 10, § 3 Abs. 3 und § 4 Abs. 4 Z 1 und Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1999 treten mit 1. Jänner 2000 in Kraft.
 (2c) § 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
+(2d) § 1 Abs. 2 Z 9 bis 11 und § 3 Abs. 3 in der Fassung des BGBl. I Nr. 30/2002 treten mit 1. Juli 2002 in Kraft.
 (3) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. für Dienstverhältnisse zum Bund der/die Bundeskanzler/in, in Angelegenheiten, die nur den Wirkungsbereich eines Bundesministers/einer Bundesministerin betreffen, diese/r Bundesminister/in; soweit der Wirkungsbereich der Arbeitsinspektion betroffen ist, jeweils im Einvernehmen mit dem/der Bundesminister/in für Arbeit und Soziales,
 - 2. für andere Dienstverhältnisse der/die Bundesminister/in für Arbeit und Soziales.
