@@ -2905,13 +2905,9 @@ Die Anwendbarkeit von Bestimmungen der Abs. 1a bis 8 schließt eine Anwendung de
 - 4. während einer Teilzeitbeschäftigung nach den §§ 15h und 15i MSchG oder nach den §§ 8 oder 8a VKG
 das Dienstverhältnis kündigt.
 (3a) Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach Abs. 3 Z 2 bis 4 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner oder beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle des Abs. 3 Z 1 der Anspruch des älteren Ehegatten, in den Fällen des Abs. 3 Z 2 bis 4 der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor. Der Anspruch nach Abs. 3 gebührt nicht, wenn im Zeitpunkt des Ausscheidens ein weiteres Dienstverhältnis zu einer inländischen Gebietskörperschaft besteht.
-(3b) Abweichend vom Abs. 2 gebührt eine Abfertigung einem Vertragsbediensteten auch dann, wenn das Dienstverhältnis
-- 1. mindestens zehn Jahre ununterbrochen gedauert hat und
-  - a) bei Männern nach der Vollendung des 65. Lebensjahres, bei Frauen nach der Vollendung des 60. Lebensjahres oder
-  - b) wegen der Inanspruchnahme der vorzeitigen Alterspension bei langer Versicherungsdauer aus einer gesetzlichen Pensionsversicherung oder
-- 2. wegen Inanspruchnahme
-  - a) einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung oder
-  - b) einer vorzeitigen Alterspension wegen geminderter Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung
+(3b) Abweichend von Abs. 2 gebührt eine Abfertigung einem Vertragsbediensteten auch dann, wenn das Dienstverhältnis
+- 1. mindestens zehn Jahre ununterbrochen gedauert hat und bei Männern nach der Vollendung des 65. Lebensjahres, bei Frauen nach der Vollendung des 60. Lebensjahres oder
+- 2. wegen Inanspruchnahme einer Pension aus einer gesetzlichen Pensionsversicherung
 durch den Vertragsbediensteten gekündigt wird.
 (3c) Abweichend vom Abs. 2 gebührt einem Vertragsbediensteten eine Abfertigung auch dann, wenn das Dienstverhältnis mindestens zehn Jahre ununterbrochen gedauert hat und er wegen Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung das Dienstverhältnis
 - 1. kündigt oder
