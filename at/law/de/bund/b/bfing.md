@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen des Kreditwesengesetzes und der Gewerbeordnung sind auf die ÖBFA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12055936","since":"1997-11-01","amended_by":"BGBl. I Nr. 124/1997"} -->
+<!-- {"label":"§ 2","id":"NOR12056118","since":"1998-09-01","amended_by":"BGBl. I Nr. 124/1997"} -->
 
 § 2. (1) (Verfassungsbestimmung) Die ÖBFA hat im Namen und auf Rechnung des Bundes folgende Aufgaben unter Beachtung der in § 2 BHG festgelegten Ziele zu besorgen:
 - 1. Die Aufnahme von Finanzschulden des Bundes,
@@ -31,7 +31,7 @@ language_status: "official"
 - 3. die Neustrukturierung der in Z 1 und 2 genannten Kreditoperationen einschließlich der bei Inkrafttreten dieses Bundesgesetzes bestehenden Finanzschulden, Währungstauschverträge und sonstiger Kreditoperationen, sofern dadurch das Währungsrisiko oder der Zinsaufwand vermindert werden oder die Tilgungsstruktur verbessert wird und
 - 4. die Bedienung der Kreditoperationen nach Z 1 bis 3 einschließlich der bei Inkrafttreten dieses Bundesgesetzes bestehenden Finanzschulden, Währungstauschverträgen und sonstiger Kreditoperationen,
 - 5. die Besorgung der zentralen Kassenverwaltung des Bundes gemäß § 40 Abs. 1 und 3 BHG,
-- 6. die Besorgung der Aufgaben des Nullkuponfonds gemäß dem Nullkuponfondsgesetz,
+(Anm.: Z 6 aufgehoben durch BGBl. I Nr. 124/1997)
 - 7. die Veranlagung der Mittel des Innovations- und Technologiefonds gemäß dem Innovations- und Technologiefondsgesetz, sowie des Katastrophenfonds gemäß dem Katastrophenfondsgesetz,
 - 8. die Veranlassung von wirtschaftlich sinnvollen Umschuldungsmaßnahmen nach Artikel II § 2 Abs. 1 des Bundesgesetzes über die Regelung finanzieller Beziehungen zwischen dem Bund und der Österreichischen Industrieholding Aktiengesellschaft,
 - 9. die Veranlagung der Mittel für die Siedlungswasserwirtschaft gemäß § 7 Abs. 4 FAG 1993,
