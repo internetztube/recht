@@ -760,6 +760,7 @@ Verwendungszulage, Verwendungsabgeltung
 (3) Durch die Verwendungszulage nach Abs. 1 Z 3 gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten.
 (4) Die Verwendungszulage ist neu zu bemessen, wenn der Beamte befördert, überstellt oder auf einen anderen Arbeitsplatz versetzt wird.
 (5) Leistet der Beamte die im Abs. 1 erwähnten Dienste nicht dauernd, aber mindestens während eines Kalendermonates, so gebührt ihm hiefür eine nicht ruhegenußfähige Verwendungsabgeltung, für deren Bemessung die Bestimmungen des Abs. 2 maßgebend sind. Abs. 3 ist sinngemäß anzuwenden.
+(6) Hat ein Beamter in einem Dienstbereich, bei dem es gemäß § 41 BDG 1979 nach der Natur des Dienstes notwendig ist, die Beamten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, während der letzten 15 Jahre vor seinem Übertritt oder seiner Versetzung in den Ruhestand während insgesamt 144 Monaten hindurch Anspruch auf eine Verwendungszulage nach Abs. 1 Z 3 gehabt und ist dieser Anspruch vor seinem Übertritt oder seiner Versetzung in den Ruhestand weggefallen, so ist diese Zulage nach den der letzten Bemessung zugrundeliegenden Kriterien (Anzahl der Vorrückungsbeträge oder Hundertsätze des Gehaltes der Gehaltsstufe 2 der Dienstklasse V) ruhegenußfähig.
 
 ## § 30b
 <!-- {"label":"§ 30b","id":"NOR12108237","since":"1993-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
@@ -2794,7 +2795,7 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 <!-- {"label":"§ 91","id":"NOR12107467","since":"1993-07-01"} -->
 
 § 91. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
-(2) Abs. 1 gilt nicht für die im Abschnitt X enthaltenen Zitierungen, soweit sie nicht im § 85d enthalten sind.
+(2) Abs. 1 gilt nicht für die in den §§ 90, 92 und 93 Abs. 9 Z 5 enthaltenen Zitierungen.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR12107468","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
