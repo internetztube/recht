@@ -750,60 +750,19 @@ language_status: "official"
 **Sonderbestimmungen über die Notarversicherung**
 (Anm.: 1. und 2. Unterabschnitt aufgehoben durch BGBl. Nr. 201/1967)
 
-## § 494
-<!-- {"label":"§ 494","id":"NOR12094090","since":"1967-07-01"} -->
+## § 501
+<!-- {"label":"§ 501","id":"NOR12094099","since":"1972-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
 
-**Verwaltungskörper**
-§ 494. Für die Versicherungsanstalt des österreichischen Notariates gelten hinsichtlich der Verwaltungskörper und deren Aufgaben die einschlägigen Vorschriften des Notarversicherungsgesetzes 1938, BGBl. Nr. 2.
+**Wiederaufleben von Rentenansprüchen.**
+§ 501. (1) Ansprüche aus der österreichischen Unfall- und Rentenversicherung (einschließlich der Altersfürsorge), die auf Grund von Ausbürgerungen nach § 10 Abs. 2 des Bundesgesetzes vom 30. Juli 1925, BGBl. Nr. 285, in der Fassung der Verordnung der Bundesregierung vom 16. August 1933, BGBl. Nr. 369, aberkannt worden sind, leben, wenn die Ausbürgerung gemäß § 4 Abs. 1 Staatsbürgerschafts-Überleitungsgesetz 1949, BGBl. Nr. 276, in der Fassung des Bundesgesetzes BGBl. Nr. 12/1952, widerrufen worden ist, beim Zutreffen der gesetzlichen Voraussetzungen wieder auf. Ebenso leben Ansprüche auf Renten, die nach den jeweils in Geltung gestandenen gesetzlichen Vorschriften aus einem der im § 500 genannten Gründe geruht haben oder aberkannt worden sind, wieder auf.
+(2) Renten und Pensionen, auf die der Anspruch nach Abs. 1 wieder auflebt, sind, soweit sie nicht nach den bezogenen Vorschriften Angehörigen des Berechtigten überwiesen worden sind, ab dem Zeitpunkt, in dem sie aberkannt oder zum Ruhen gebracht worden sind, frühestens jedoch ab dem 4. März 1933, nachzuzahlen. Zu den Rentennachzahlungen für die Zeit vor dem 10. April 1945 kann der Versicherungsträger, wenn der Rentenberechtigte bedürftig ist, aus den Mitteln des Unterstützungsfonds (§ 84) einen Zuschlag bis zu 500 v. H. der nachzuzahlenden Rente gewähren.
 
-## § 495
-<!-- {"label":"§ 495","id":"NOR12094091","since":"1956-01-01"} -->
+## § 503
+<!-- {"label":"§ 503","id":"NOR12094101","since":"1972-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
 
-**Übernahme der Ansprüche und Anwartschaften aus der Ruhestands- und Hinterbliebenenversorgung der Notarkasse in München.**
-§ 495. In der Pensionsversicherung bei der Versicherungsanstalt des österreichischen Notariates übernommene Anwartschaften der Ruhestands- und Hinterbliebenenversorgung der ehemaligen Notarkasse in München werden bei Eintritt des Versicherungsfalles in der Leistung nach den Bestimmungen des Notarversicherungsgesetzes 1938 in der jeweils geltenden Fassung über die Pensionsversicherung berücksichtigt. Hiebei gelten die bei der Notarkasse in der Zeit vom 1. Juli 1939 bis 9. April 1945 erworbenen Dienstzeiten (auch die Zeiten eines Anwärterdienstes) als anrechenbare Beitragszeiten. Soweit für die Bemessung der Leistungen die Monatseinkommen zugrunde zu legen sind, von denen der veränderliche Beitrag gemäß § 36 Abs. 2 des Notarversicherungsgesetzes 1938 zu bemessen gewesen wäre, tritt an deren Stelle der auf den Monat entfallende Teil der Jahreseinkünfte, von denen in dem betreffenden Jahre der veränderliche Teil der Abgabe zur Notarkasse bemessen worden ist.
-
-## § 497
-<!-- {"label":"§ 497","id":"NOR12094093","since":"1967-01-01"} -->
-
-**Pensionsversicherung nach diesem Bundesgesetz und Pensionsversicherung nach dem Notarversicherungsgesetz.**
-§ 497. (1) Bei der Feststellung eines Überweisungsbetrages (§ 308) aus der Pensionsversicherung nach diesem Bundesgesetz sind die in der Pensionsversicherung nach dem Notarversicherungsgesetz 1938 in der jeweils geltenden Fassung erworbenen Beitragsmonate für die Anrechenbarkeit der Versicherungsmonate in gleicher Weise zu berücksichtigen wie Beitragsmonate der Pensionsversicherung nach diesem Bundesgesetz.
-(2) § 12 Abs. 1 und § 24b Abs. 2 des Notarversicherungsgesetzes 1938 in der am 31. Dezember 1955 geltenden Fassung werden aufgehoben. Im § 24 Abs. 1 des gleichen Gesetzes sind die Worte „unbeschadet der Bestimmungen des § 70 des Bundesgesetzes, betreffend die gewerbliche Sozialversicherung“ zu streichen. § 24c Abs. 5 letzter Satz des bezeichneten Gesetzes hat zu lauten: „§ 24b Abs. 1 letzter Satz ist entsprechend anzuwenden.“
-(3) Die Bestimmungen des Abs. 1 gelten für Überweisungsbeträge aus der Pensionsversicherung nach diesem Bundesgesetz, wenn der Stichtag (§ 308 Abs. 4) nach dem Inkrafttreten des vorliegenden Bundesgesetzes liegt.
-
-## § 498
-<!-- {"label":"§ 498","id":"NOR12094094","since":"1967-07-01"} -->
-
-§ 498. Soweit das Notarversicherungsgesetz 1938, BGBl. Nr. 2, auf Bestimmungen des Bundesgesetzes, betreffend die gewerbliche Sozialversicherung, Bezug nimmt, sind die an deren Stelle getretenen Vorschriften des vorliegenden Bundesgesetzes entsprechend anzuwenden.
-
-## § 499
-<!-- {"label":"§ 499","id":"NOR12094095","since":"1956-01-01"} -->
-
-**Ausscheiden aus einem pensionsversicherungsfreien Dienstverhältnis bei nachfolgendem Übertritt in die Pensionsversicherung nach dem Notarversicherungsgesetz.**
-§ 499. (1) Scheidet nach dem 31. Dezember 1955 ein auf Grund eines Dienstverhältnisses der im § 308 Abs. 1 erwähnten Art beschäftigter Dienstnehmer aus diesem Dienstverhältnis aus, ohne daß ihm ein Anspruch auf einen laufenden Ruhe(Versorgungs)genuß erwachsen ist und wird er sodann nach den Bestimmungen des Notarversicherungsgesetzes 1938 in der jeweils geltenden Fassung pensionsversichert, ohne daß er zwischenweilig nach diesem Bundesgesetz pensionsversichert war, so sind die §§ 311 bis 313 dieses Bundesgesetzes mit der Maßgabe anzuwenden, daß der Überweisungsbetrag (§ 312) an die Versicherungsanstalt des österreichischen Notariates zu leisten ist und die in dem Überweisungsbetrag nach § 311 berücksichtigten Dienstzeiten als Beitragszeiten im Sinne des Notarversicherungsgesetzes gelten.
-(2) Ist ein auf Grund eines Dienstverhältnisses der im § 308 Abs. 1 erwähnten Art beschäftigter Dienstnehmer aus diesem Dienstverhältnis vor dem 1. Jänner 1956 ausgeschieden, ohne daß ihm ein Anspruch auf einen laufenden Ruhe(Versorgungs)genuß erwachsen ist und sodann nach den Bestimmungen des Notarversicherungsgesetzes 1938 in der jeweils geltenden Fassung pensionsversichert worden, ohne daß er zwischenweilig nach anderer gesetzlicher Bestimmung renten- oder pensionsversichert war, so ist Abs. 1 entsprechend mit folgender Maßgabe anzuwenden:
-- 1. Ist das Ausscheiden vor dem 1. August 1951 erfolgt, so ist der Berechnung des Überweisungsbetrages das Entgelt zugrunde zu legen, das der Dienstnehmer im letzten Monat vor dem Ausscheiden bezogen hätte, wenn er in der gleichen Dienststellung und mit der gleichen für die Vorrückung in höhere Bezüge anrechenbaren Dienstzeit erst im August 1951 ausgeschieden wäre.
-- 2. Der Überweisungsbetrag ist höchstens von einem Entgelt von 1800 S, wenn aber das Ausscheiden nach dem 31. Juli 1954 erfolgte, höchstens von einem Entgelt von 2400 S zu berechnen.
-
-## § 499a
-<!-- {"label":"§ 499a","id":"NOR12094096","since":"1967-07-01"} -->
-
-**Anwendung von Bestimmungen des Ersten, Siebenten und Achten Teiles**
-§ 499a. Die nachstehend bezeichneten Bestimmungen des Ersten, Siebenten und Achten Teiles dieses Bundesgesetzes gelten bis auf weiteres auch in der Notarversicherung:
-- 1. § 32 über die rechtliche Stellung der Versicherungsträger und des Hauptverbandes;
-- 2. § 81 über die Verwendung der Mittel;
-- 3. § 84 über den Unterstützungsfonds;
-- 4. die §§ 99, 102, 103, 106 und 107 über Leistungsansprüche;
-- 5. die §§ 109 und 110 über die Befreiung von Abgaben;
-- 6. die Bestimmungen des Siebenten Teiles über das Verfahren mit der Maßgabe, daß bei den Schiedsgerichten eine Abteilung für die Angelegenheiten der Notarversicherung zu bilden ist;
-- 7. die §§ 443, 444, 446 und 447 über die Vermögensverwaltung, wobei § 444 Abs. 2 entsprechend für die Unfall- und Pensionsversicherung bei der Versicherungsanstalt des österreichischen Notariates gilt;
-- 8. die §§ 448 bis 452 über die Aufsicht des Bundes;
-- 9. § 460 über Bedienstete, wobei der Abs. 3 des § 460 auch für den leitenden Angestellten und den leitenden Arzt der Versicherungsanstalt des österreichischen Notariates gilt.
-
-## § 499b
-<!-- {"label":"§ 499b","id":"NOR12094097","since":"1967-07-01"} -->
-
-**Satzung**
-§ 499b. Hinsichtlich der Satzung für die Versicherungsanstalt des österreichischen Notariates gelten die einschlägigen Bestimmungen des Notarversicherungsgesetzes 1938, BGBl. Nr. 2, weiter.
+**Auslandsaufenthalt.**
+§ 503. (1) Die jeweils in Geltung gestandenen Bestimmungen über das Ruhen der Leistungsansprüche bei Auslandsaufenthalt sind auf Renten(Pensions)ansprüche mit Ausnahme des Knappschaftssoldes beim Auslandsaufenthalt begünstigter Personen (§ 500) und deren Hinterbliebenen ab 1. Mai 1945 nicht anzuwenden.
+(2) Die nach Abs. 1 zu gewährenden Leistungen können in den Aufenthaltsstaat des Berechtigten nur nach Maßgabe der Vorschriften der österreichischen Devisengesetzgebung überwiesen werden.
 
 ## § 505
 <!-- {"label":"§ 505","id":"NOR12094103","since":"1956-01-01"} -->
@@ -1020,6 +979,14 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 **Behandlung von Versicherungszeiten, die beim ehemaligen Arbeiter-Kranken- und Renteninstitut der Stadtgemeinde Graz erworben wurden.**
 § 529a. Bei Versicherten, die dem ehemaligen Arbeiter-Kranken- und Renteninstitut der Stadtgemeinde Graz beziehungsweise der Arbeiter-Pensionskasse der Stadtgemeinde als Mitglieder angehört haben, gelten Zeiten, die nach den „Überleitungsbestimmungen vom Arbeiter-Kranken- und Renteninstitut der Stadtgemeinde Graz in die Rentenversicherung nach der Reichsversicherungsordnung“ bei der Bemessung der Rentenleistung zu berücksichtigen sind und gemäß Punkt 17 der angeführten Überleitungsbestimmungen von der Landesversicherungsanstalt Graz mittels Bescheides anerkannt wurden, als Versicherungszeiten im Sinne des § 226.
 
+## § 532
+<!-- {"label":"§ 532","id":"NOR12094149","since":"1972-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
+
+**Anrechenbarkeit von Versicherungszeiten in der Pensionsversicherung.**
+§ 532. (1) In der Pensionsversicherung der Arbeiter ist für Männer der Geburtsjahrgänge 1890 und früher und für Frauen der Geburtsjahrgänge 1895 und früher abweichend von den Bestimmungen des § 233 Abs. 1 unter dem Anrechnungszeitraum der längste, unmittelbar vor dem Stichtage (§ 223 Abs. 2), jedoch nach dem 31. Dezember 1938 gelegene Zeitraum zu verstehen, der noch zu einem Drittel durch Versicherungszeiten gedeckt ist.
+(2) In der Pensionsversicherung der Angestellten und der knappschaftlichen Pensionsversicherung sind Versicherungszeiten, auch wenn die Voraussetzungen für deren Anrechenbarkeit nach § 233 nicht gegeben sind, unter der Bedingung anrechenbar, daß am Stichtage der Zeitraum seit dem Beginn des ersten Versicherungsmonates mindestens zu drei Vierteln mit Versicherungszeiten ausgefüllt ist. § 233 Abs. 3 ist entsprechend anzuwenden.
+(3) Waren in der österreichischen Angestellten(Pensions)versicherung am 31. Dezember 1938 mindestens 180 Beitragsmonate erworben, so sind die bis dahin in dieser Versicherung erworbenen Beitragsmonate, auch wenn die Voraussetzungen für deren Anrechenbarkeit weder nach § 233 noch nach Abs. 2 gegeben sind, anrechenbar, sofern diese Zeiten bei Berücksichtigung der vor dem 1. Jänner 1939 gelegenen, nach § 233 Abs. 3 außer Betracht bleibenden Zeiten den Zeitraum zwischen dem Beginn der ersten Versicherungszeit und der Vollendung des 60., bei Frauen des 55. Lebensjahres mindestens zu drei Vierteln ausfüllen.
+
 ## § 533
 <!-- {"label":"§ 533","id":"NOR12094150","since":"1956-01-01"} -->
 
@@ -1072,6 +1039,12 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 § 541. (1) Sind nach § 23 des Verbotsgesetzes 1947, BGBl. Nr. 25, Leistungen aus der Sozialversicherung ganz oder teilweise einzustellen oder der Nachlaß von Verbindlichkeiten aus der Sozialversicherung unwirksam zu erklären, so hat der zuständige Versicherungsträger dies bescheidmäßig festzustellen. Das gleiche gilt, wenn bescheidmäßig festgestellte Anwartschaften im Sinne der angeführten Bestimmung ganz oder teilweise aufzuheben sind. Zu erstattende Beträge sind im Bescheid ziffernmäßig anzuführen.
 (2) Rechtsmittel gegen Bescheide nach Abs. 1 haben keine aufschiebende Wirkung.
 (3) Zur Hereinbringung der nach Abs. 1 zu erstattenden Beträge kann mangels anderweitiger ausreichender Deckung auf rückständige Rentenbeträge und auf solche für die Zeit des vollständigen Unterhalts in einer Anstalt bis zu ihrer vollen Höhe, auf andere Rentenbeträge bis zu ihrer halben Höhe gegriffen werden. Kinderzuschüsse und Waisenrenten dürfen nicht herangezogen werden.
+
+## § 542
+<!-- {"label":"§ 542","id":"NOR12094160","since":"1972-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
+
+**Übergangsbestimmungen für begünstigte Personen**
+§ 542. Weibliche Versicherte, denen in der Renten(Pensions)versicherung aus Anlaß der Eheschließung Beiträge erstattet worden sind und die aus einem der im § 500 angeführten Gründe einen sozialversicherungsrechtlichen Nachteil erlitten haben, können durch zinsenlose Rückzahlung des sechsfachen Erstattungsbetrages die durch die erstatteten Beiträge seinerzeit erworbenen Anwartschaften zurückerwerben. Teilzahlungen sind nach Maßgabe des § 502 Abs. 2 zweiter und dritter Satz zu bewilligen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40218613","since":"1972-01-01","amended_by":"BGBl. Nr. 162/1972"} -->
