@@ -276,7 +276,7 @@ language_status: "official"
 § 35. Gegen Personen, die offenbar mutwillig die Tätigkeit der Behörde in Anspruch nehmen oder in der Absicht einer Verschleppung der Angelegenheit unrichtige Angaben machen, kann die Behörde eine Mutwillensstrafe bis 726 Euro verhängen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40029412","since":"2002-05-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 36","id":"NOR40029413","since":"2002-11-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Widmung und Vollzug der Ordnungs- und Mutwillensstrafen; Rechtsmittel**
 § 36. (1) Die Ordnungs- und Mutwillensstrafen fließen der Gebietskörperschaft zu, die den Aufwand der Behörde zu tragen hat. Die Bestimmungen des Verwaltungsstrafgesetzes über den Strafvollzug sind sinngemäß anzuwenden.
@@ -630,14 +630,14 @@ language_status: "official"
 § 67. Der III. Teil gilt auch für die Bescheide der Berufungsbehörde, doch ist der Spruch auch dann zu begründen, wenn dem Berufungsantrag stattgegeben wird.
 
 ## § 67a
-<!-- {"label":"§ 67a","id":"NOR40029417","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 67a","id":"NOR40034166","since":"2003-01-01","amended_by":"BGBl. I Nr. 117/2002"} -->
 
 **2. Abschnitt: Besondere Bestimmungen für das Verfahren vor den unabhängigen Verwaltungssenaten**
 **Zuständigkeit; Besetzung**
 § 67a. (1) Die unabhängigen Verwaltungssenate in den Ländern entscheiden:
 - 1. über Anträge und Berufungen in Angelegenheiten, die ihnen durch die Verwaltungsvorschriften zugewiesen sind;
 - 2. über Beschwerden von Personen, die behaupten, durch die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt in ihren Rechten verletzt zu sein, ausgenommen in Finanzstrafsachen des Bundes.
-Soweit gesetzlich nicht anderes bestimmt ist, entscheiden die unabhängigen Verwaltungssenate in den Ländern durch Einzelmitglied. In den Angelegenheiten der Z 1 entscheiden sie über Anträge, für deren Erledigung sie als erste Instanz oder gemäß § 73 Abs. 2 zuständig sind, und über Berufungen gegen Bescheide des Landeshauptmannes, der Landesregierung, einer sonstigen Behörde, deren Sprengel das gesamte Landesgebiet, soweit es sich nicht um das Gebiet des Landes Wien handelt, umfasst, oder eines Kollegialorgans durch Kammern, die aus drei Mitgliedern bestehen. Über Berufungen gegen verfahrensrechtliche Bescheide entscheiden sie durch Einzelmitglied.
+Soweit gesetzlich nicht anderes bestimmt ist, entscheiden die unabhängigen Verwaltungssenate in den Ländern durch Einzelmitglied. In den Angelegenheiten der Z 1 entscheiden sie über Anträge, für deren Erledigung sie als erste Instanz oder gemäß § 73 Abs. 2 zuständig sind, und über Berufungen gegen Bescheide des Landeshauptmannes, der Landesregierung, einer sonstigen Behörde, deren Sprengel das gesamte Landesgebiet, soweit es sich nicht um das Gebiet des Landes Wien handelt, umfasst, oder eines Kollegialorgans durch Kammern, die aus drei Mitgliedern bestehen. Über Berufungen gegen verfahrensrechtliche Bescheide entscheiden sie durch Einzelmitglied. In den Angelegenheiten der Nachprüfung einschließlich der Erlassung einstweiliger Verfügungen im Rahmen der Vergabe von Aufträgen im Unterschwellenbereich entscheiden sie durch Einzelmitglied.
 (2) Der unabhängige Bundesasylsenat ist oberste Instanz in Asylsachen. Soweit gesetzlich nicht anderes bestimmt ist, entscheidet er durch Einzelmitglied.
 
 ## § 67b
@@ -817,10 +817,10 @@ und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 (6) § 76 Abs. 4 gilt auch für die Kommissionsgebühren.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40007916","since":"2000-06-01","amended_by":"BGBl. I Nr. 29/2000"} -->
+<!-- {"label":"§ 78","id":"NOR40034167","since":"2003-01-01","amended_by":"BGBl. I Nr. 117/2002"} -->
 
 § 78. (1) Den Parteien können in den Angelegenheiten der Bundesverwaltung (unmittelbare oder mittelbare Bundesverwaltung, übertragener Wirkungsbereich der Gemeinden in Bundesangelegenheiten) für die Verleihung von Berechtigungen oder sonstige wesentlich in ihrem Privatinteresse liegende Amtshandlungen der Behörden Bundesverwaltungsabgaben auferlegt werden, sofern die Freiheit von derlei Abgaben nicht ausdrücklich durch Gesetz festgesetzt ist. Wenn ein im Verwaltungsverfahren als Partei auftretender Rechtsträger zur Vollziehung der Gesetze berufen ist, so unterliegt er insoweit der Verpflichtung zur Entrichtung von Bundesverwaltungsabgaben nicht, als die Amtshandlung eine unmittelbare Voraussetzung der dem Rechtsträger obliegenden Vollziehung der Gesetze bildet. Die Gebietskörperschaften unterliegen ferner der Verpflichtung zur Entrichtung einer Bundesverwaltungsabgabe nicht, wenn diese der als Partei einschreitenden Gebietskörperschaft zufließen würde.
-(2) Für das Ausmaß der Bundesverwaltungsabgaben sind, abgesehen von den durch Gesetz besonders geregelten Fällen, durch Verordnung der Bundesregierung zu erlassende Tarife maßgebend, in denen die Abgaben mit festen Ansätzen, die nach objektiven Merkmalen abgestuft sein können, bis zum Höchstbetrag von 15 000 S im einzelnen Fall festzusetzen sind.
+(2) Für das Ausmaß der Bundesverwaltungsabgaben sind, abgesehen von den durch Gesetz besonders geregelten Fällen, durch Verordnung der Bundesregierung zu erlassende Tarife maßgebend, in denen die Abgaben mit festen Ansätzen, die nach objektiven Merkmalen abgestuft sein können, bis zum Höchstbetrag von 1 090 Euro im einzelnen Fall festzusetzen sind.
 (3) Das Ausmaß der Verwaltungsabgaben in den Angelegenheiten der Landes-, Bezirks- und Gemeindeverwaltung richtet sich nach den auf Grund des Finanz-Verfassungsgesetzes und des Finanzausgleichsgesetzes bestehenden landesgesetzlichen Vorschriften.
 (4) Die Bundesverwaltungsabgaben sind von der in der Sache in erster Instanz zuständigen Behörde einzuheben und fließen der Gebietskörperschaft zu, die den Aufwand dieser Behörde zu tragen hat.
 (5) Die Art der Einhebung ist für die Bundesbehörden durch Verordnung der Bundesregierung, für die Behörden der Länder, Bezirke und Gemeinden durch Verordnung der Landesregierung zu regeln.
