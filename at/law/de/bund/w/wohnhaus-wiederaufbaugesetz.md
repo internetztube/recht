@@ -12,15 +12,6 @@ language_status: "official"
 
 # Wohnhaus-Wiederaufbaugesetz
 
-## § 1
-<!-- {"label":"§ 1","id":"NOR12145118","since":"1954-08-14"} -->
-
-**Erstes Hauptstück.**
-**I. Gegenstand des Gesetzes**
-§ 1. (1) Gegenstand dieses Bundesgesetzes ist die Wiederherstellung der durch Kriegseinwirkung beschädigten oder zerstörten Wohnhäuser und der Ersatz des durch Kriegseinwirkung zerstörten Hausrates.
-(2) Wohnhäuser im Sinne dieses Bundesgesetzes sind Baulichkeiten, die ganz oder überwiegend Wohnzwecken dienen. Das Bundesministerium für Handel und Wiederaufbau bestimmt in Zweifelsfällen, ob diese Voraussetzung vorliegt.
-(3) Eine Baulichkeit dient ganz oder überwiegend Wohnzwecken, wenn die Summe der Bodenflächen der Wohnzwecken dienenden Räume der Baulichkeit größer ist als die Summe der Bodenflächen der anderen Zwecken dienenden Räume, wobei die Bödenfläche der der gemeinsamen Benützung dienenden Gebäudeteile, wie Dachboden, Keller, Stiegenhaus, Gänge u. dgl., sofern diese nicht Betriebs- oder Bürozwecken dienen, außer Betracht bleiben.
-
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12145119","since":"1967-01-01","amended_by":"BGBl. Nr. 26/1951"} -->
 
@@ -43,21 +34,6 @@ language_status: "official"
 § 4. (1) Der Fonds besitzt Rechtspersönlichkeit und hat seinen Sitz in Wien. Er wird vom Bundesministerium für Handel und Wiederaufbau verwaltet.
 (2) Der Fonds wird nach außen durch den Bundesminister für Handel und Wiederaufbau vertreten.
 (3) Für den aus der Besorgung der nicht in den Rahmen der Hoheitsverwaltung fallenden Fondsgeschäfte sich ergebenden Aufwand hat der Fonds aufzukommen.
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR12145122","since":"1954-08-14"} -->
-
-§ 5. (1) Beim Bundesministerium für Handel und Wiederaufbau wird eine Kommission (Kommission für den Wohnhaus-Wiederaufbau) errichtet.
-(2) Die Kommission besteht aus einem Vorsitzenden, seinem Stellvertreter und zehn weiteren Mitgliedern. Der Vorsitzende und sein Stellvertreter werden vom Bundesminister für Handel und Wiederaufbau ernannt; Sechs Mitglieder werden von der Bundesregierung, je ein Mitglied von der Bundeskammer der gewerblichen Wirtschaft, dem Arbeiterkammertag und je ein Vertreter von den Bundesministerien für Finanzen und soziale Verwaltung entsendet. Für jedes Mitglied und für jeden Vertreter der Ministerien wird auf gleiche Weise ein Ersatzmann bestellt.
-(3) Der Kommission obliegt die Begutachtung der Ansuchen um Gewährung von Fondshilfe, des Wirtschaftsplanes für den Fonds, der Richtlinien über die Reihenfolge, in der der Wiederaufbau der durch Kriegseinwirkung beschädigten oder zerstörten Wohnhäuser im allgemeinen und die Wiederherstellung im Einzelfall durchzuführen ist, der Richtlinien für die Gewährung der Hausrathilfe und der anteilsmäßigen Aufteilung der Fondsmittel auf die im § 1 dieses Bundesgesetzes vorgesehenen Zwecke. Im übrigen bestimmt das Bundesministerium für Handel und Wiederaufbau oder der Vorsitzende der Kommission, welche Fragen von grundlegender Bedeutung der Kommission außerdem noch zur Begutachtung vorzulegen sind; das gleiche Recht steht der Kommission auf Grund eines von ihr gefaßten Beschlusses zu.
-(4) Die Mitgliedschaft in der Kommission ist ein unbesoldetes Ehrenamt.
-(5) Die Beschlußfähigkeit ist gegeben, wenn alle Mitglieder ordnungsgemäß eingeladen sind und mindestens zwei Drittel der Mitglieder oder deren Ersatzleute erschienen ist.
-(6) Das Nähere wird in einer Geschäftsordnung geregelt, die von der Kommission beschlossen wird und zu ihrer Gültigkeit der Genehmigung des Bundesministers für Handel und Wiederaufbau bedarf.
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR12145123","since":"1952-07-02"} -->
-
-§ 6. Das Bundesministerium für Handel und Wiederaufbau hat nach Anhörung des Bundesministeriums für Finanzen für den Fonds bis spätestens 1. Dezember jedes Jahres einen Wirtschaftsplan für das folgende Jahr aufzustellen und zum 31. Dezember jedes Jahres einen Rechnungsabschluß nach kaufmännischen Grundsätzen zu erstellen. Erstmalig ist der Wirtschaftsplan spätestens zwei Monate nach Inkrafttreten dieses Bundesgesetzes aufzustellen.
 
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR12145125","since":"1967-01-01","amended_by":"BGBl. Nr. 153/1966"} -->
@@ -184,12 +160,6 @@ grundbücherlich sichergestellt sind, haben als Beitrag 5 v. H. der nach diesem 
 (3) Werden Wiederaufbauvorhaben aus Mitteln des Fonds gefördert, so sind die zur Durchführung eines solchen Vorhabens abgeschlossenen Rechtsgeschäfte von den Stempel- und Rechtsgebühren befreit. Für die grundbücherliche Durchführung solcher Rechtsgeschäfte sind keine Gerichtsgebühren zu erheben.
 (4) Die Begünstigungen nach Abs. (3) finden auch auf Rechtsgeschäfte und grundbücherliche Eintragungen Anwendung, die einem durch andere bundes- oder landesgesetzliche Förderungsmaßnahmen begünstigten Wiederaufbau dienen. Sind solche Rechtsgeschäfte vor dem Inkrafttreten dieses Bundesgesetzes abgeschlossen oder die Eintragungen vor diesem Zeitpunkt vorgenommen worden, tritt diese Befreiung nur in jenen Fällen ein, in denen die Gebühren unter Hinweis auf diesen Verwendungszweck auf Ansuchen gestundet wurden.
 
-## § 23
-<!-- {"label":"§ 23","id":"NOR12145143","since":"1948-08-06"} -->
-
-**VII. Auflösung des Fonds.**
-§ 23. Der Fonds ist vom Bundesministerium für Handel und Wiederaufbau im Einvernehmen mit dem Bundesministerium für Finanzen durch eine mit Zustimmung des Hauptausschusses des Nationalrates zu erfassende Verordnung aufzulösen, wenn nach Durchführung seiner Aufgaben die Abrechnung ergibt, daß alle Verpflichtungen des Fonds berichtigt sind. Ein allfälliger Vermögensrest ist der Wohnungsfürsorge zuzuführen.
-
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12145144","since":"1948-08-06"} -->
 
@@ -206,49 +176,10 @@ grundbücherlich sichergestellt sind, haben als Beitrag 5 v. H. der nach diesem 
 **Drittes Hauptstück.**
 § 29. Der Altmieter, der nach Inkrafttreten dieses Bundesgesetzes ohne Inanspruchnahme öffentlicher Mittel die bis zur Kriegseinwirkung von ihm benützten Räume wiederherstellt, hat Anspruch auf die wiederhergestellten Mieträume. Die Bestimmungen des § 20 sind sinngemäß anzuwenden.
 
-## § 30
-<!-- {"label":"§ 30","id":"NOR12145150","since":"1952-07-02"} -->
-
-**Viertes Hauptstück.**
-§ 30. Auf die Behebung von Kriegsschäden, für die Fondshilfe nach § 17 lit. d nicht gewährt werden darf, an Bestandobjekten, die hinsichtlich der Mietzinsbildung dem Mietengesetz unterliegen, finden die Bestimmungen der §§ 7 und 8 des Mietengesetzes Anwednung.
-
 ## § 31a
 <!-- {"label":"§ 31a","id":"NOR12145152","since":"1967-02-16","amended_by":"BGBl. Nr. 54/1967"} -->
 
 § 31a. Das an einer mit Fondshilfe wiederhergestellten Wohnung (einem Geschäftsraum) begründete Wohnungseigentum darf innerhalb eines Zeitraumes von sechs Jahren, falls das Wohnungseigentum nach dem 31. Jänner 1967 begründet wurde, innerhalb eines Zeitraumes von zehn Jahren nach seiner grundbücherlichen Eintragung nur mit Zustimmung des Fonds weiterveräußert werden; das Veräußerungsverbot ist auf Antrag des Fonds zu seinem Gunsten im Grundbuch einzuverleiben.
-
-## § 32
-<!-- {"label":"§ 32","id":"NOR12145153","since":"1951-01-01"} -->
-
-**Sechstes Hauptstück.**
-**I. Aufhebung deutscher Rechtsvorschriften.**
-§ 32. Die §§ 1, Abs. (3), 2 bis 6, 7, Abs. (1), und 8, der Verordnung über die Einwirkung von Kriegssachschäden an Gebäuden auf Miet- und Pachtverhältnisse vom 28. September 1943, Deutsches R. G. Bl. I S. 546, werden aufgehoben.(
-
-## § 33
-<!-- {"label":"§ 33","id":"NOR12145154","since":"1951-01-01"} -->
-
-§ 33. (1) Die auf dem Gebiete des Kriegssachschadenrechtes bestehenden deutschen Rechtsvorschriften werden mit Wirkung vom 27. April 1945 außer Kraft gesetzt
-(2) Insbesondere treten außer Kraft:
-Die Kriegssachschadenverordnung vom 30. November 1940, Deutsches R. G. Bl. I S. 1547, samt Berichtigung, Deutsches R. G. Bl. 1941, I S. 42;
-die erste Durchführungsverordnung zur Kriegssachschadenverordnung (Kriegsschädenzuständigkeits-Verordnung) vom 2. Dezember 1940, Deutsches R. G. Bl. I S. 1557;
-die Verordnung zur Änderung der ersten Durchführungsverordnung zur Kriegssachschädenverordnung (Kriegsschädenzuständigkeitsverordnung) vom 10. Dezember 1941, Deutsches R. G.Bl. I S. 756;
-die zweite Durchführungsverordnung zur Kriegssachschädenverordnung vom 10. Jänner 1941, Deutsches R. G. Bl. I S. 27;
-die erste Verordnung über die Ausdehnung der Kriegssachschädenverordnung auf außerhalb des Reichsgebietes eingetretene Schäden vom 18. April 1941, Deutsches R. G. Bl. I S. 215;
-die Verordnung über die Einrichtung des Reichskriegsschadenamtes vom 15. April 1941, Deutsches R. G. Bl. I S. 205;
-die dritte Durchführungs- und Ergänzungsverordnung zur Kriegssachschädenverordnung (Behandlung der Kriegsschäden nichtdeutscher Personen) vom 28. Jänner 1942, Deutsches R. G. Bl. I S. 49, samt Berichtigung, Deutsches R. G. Bl. I S. 70;
-die vierte Durchführungsverordnung zur Kriegssachschädenverordnung vom 11. April 1942, Deutsches R. G. Bl. I S. 169;
-die fünfte Durchführungs- und Ergänzungsverordnung zur Kriegssachschädenverordnung (Schäden der Seeschiffahrt) vom 13. November 1942, Deutsches R. G. Bl. I S.645;
-die zweite Verordnung über die Ausdehnung der Kriegssachschädenverordnung auf außerhalb des Reichsgebietes eingetretene Schäden vom 18. Februar 1942, Deutsches R. G. Bl. I S. 84, samt Berichtigung, Deutsches R. G. Bl. I S. 374;
-die dritte Verordnung über die Ausdehnung des Kriegssachschädenrechtes auf außerhalb des Reichsgebietes eingetretene Schäden vom 7. Juli 1942, Deutsches R. G. Bl. I S. 446;
-die vierte Verordnung über die Ausdehnung der Kriegssachschädenverordnung auf außerhalb des Reichsgebietes eingetretene Schäden vom 26. November 1942, Deutsches R. G. Bl. I S. 665;
-die Verordnung über die Vermögensschäden aus dem Volkstumskampf im Westen vom 30. April 1943, Deutsches R. G. Bl. I S. 279;
-die Verordnung über die Anwendung der Kriegssachschädenverordnung und der Volkstumsschädenverordnung auf Schäden, die in den besetzten Ostgebieten eingetreten sind, vom 6. Mai 1943, Deutsches R. G. Bl. I S. 316;
-die sechste Durchführungs- und Ergänzungsverordnung zur Kriegssachschädenverordnung (Vereinfachung des Verfahrens) vom 8. Juli 1943, Deutsches R. G. Bl.I S. 383;
-die Verordnung über die Kriegssach-Volkstumsschaden im Generalgouvernement vom 27. August 1943, Deutsches R. G. Bl. I S. 533;
-die siebente Durchführungs- und Ergänzungsverordnung zur Kriegssachschädenverordnung (Kriegsschäden an Wertpapieren) vom 6. November 1943, Deutsches R. G. Bl. I S. 632;
-die Verordnung über die Gebühren der Rechtsanwälte im Verfahren nach der Kriegssachschädenverordnung vom 15. Jänner 1944, Deutsches R. G. Bl. I S. 37;
-die Verordnung zur Änderung der sechsten Durchführungs- und Ergänzungsverordnung zur Kriegssachschädenverordnung (Vereinfachung des Verfahrens) vom 2. Oktober 1944, Deutsches R. G. Bl. I S. 242;
-die Verordnung über die Vergütung für die Bearbeitung von Kriegssachschäden vom 18. Dezember 1944, Deutsches R. G. Bl.I S. 350.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12145155","since":"1952-07-02","amended_by":"BGBl. Nr. 106/1952"} -->
