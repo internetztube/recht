@@ -683,9 +683,9 @@ nicht übersteigen.
 <!-- {"label":"§ 44","id":"NOR40023502","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
 
 **Sachliche Abgabenfreiheit**
-§ 44. (1) Von der Entrichtung der bundesrechtlich geregelten öffentlichen Abgaben, der Bundesverwaltungsabgaben sowie der Gerichts- und Justizverwaltungsgebühren, mit Ausnahme solcher in zivilgerichtlichen Verfahren und Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes, BGBl. Nr. 501/1984), sind – unbeschadet des § 6 des Umsatzsteuergesetzes 1994 – befreit:
-- 1. Rechtsgeschäfte, Rechtsurkunden, sonstige Schriften sowie die im Verfahren vor den Gerichten und Verwaltungsbehörden durchgeführten Amtshandlungen, wenn sie die Übertragung von Liegenschaften, Räumen, Einrichtungsgegenständen und Gerätschaften betreffen, die zwischen dem Versicherungsträger und anderen Trägern der Sozialversicherung (dem Hauptverband der österreichischen Sozialversicherungsträger) vorgenommen wird, auch wenn diese Gegenstände nicht ganz oder überwiegend der Erfüllung der Aufgaben der Versicherungsträger dienen;
-- 2. Rechtsgeschäfte, Rechtsurkunden, sonstige Schriften und die im Verfahren vor den Gerichten, Verwaltungsbehörden, Einigungskommissionen, nach sozialversicherungsrechtlichen Vorschriften errichteten Kommissionen, Ausschüssen und Schiedsgerichten durchgeführten Amtshandlungen, wenn sie Rechtsverhältnisse betreffen, die begründet oder abgewickelt werden
+§ 44. (1) Von der Entrichtung der bundesrechtlich geregelten öffentlichen Abgaben und der Bundesverwaltungsabgaben sind – unbeschadet des § 6 des Umsatzsteuergesetzes 1994 – befreit:
+- 1. Rechtsgeschäfte, Rechtsurkunden, sonstige Schriften sowie die im Verfahren vor den Gerichtshöfen des öffentlichen Rechts und Verwaltungsbehörden durchgeführten Amtshandlungen, wenn sie die Übertragung von Liegenschaften, Räumen, Einrichtungsgegenständen und Gerätschaften betreffen, die zwischen dem Versicherungsträger und anderen Trägern der Sozialversicherung (dem Hauptverband der österreichischen Sozialversicherungsträger) vorgenommen wird, auch wenn diese Gegenstände nicht ganz oder überwiegend der Erfüllung der Aufgaben der Versicherungsträger dienen;
+- 2. Rechtsgeschäfte, Rechtsurkunden, sonstige Schriften und die im Verfahren vor den Gerichtshöfen des öffentlichen Rechts, Verwaltungsbehörden, Einigungskommissionen, nach sozialversicherungsrechtlichen Vorschriften errichteten Kommissionen, Ausschüssen und Schiedsgerichten durchgeführten Amtshandlungen, wenn sie Rechtsverhältnisse betreffen, die begründet oder abgewickelt werden
   - a) in Durchführung der in diesem Bundesgesetz geregelten Versicherungen zwischen dem Versicherungsträger einerseits und den Versicherten, den Anspruchswerbern und Anspruchsberechtigten auf Leistungen der Versicherung, den Vertragspartnern des Versicherungsträgers sowie den Trägern der Sozialhilfe andererseits,
   - b) vom Versicherungsträger zur Beschaffung, Sicherung, Instandhaltung oder Erneuerung von Liegenschaften, Räumen, Einrichtungsgegenständen und Gerätschaften, die der Erfüllung der Aufgaben der Versicherung dienen, soweit sie nicht ausschließlich oder überwiegend für die Anlage von Vermögensbeständen bestimmt sind;
 - 3. alle Amtshandlungen, Urkunden und sonstigen Schriften, die zur Bildung der Verwaltungskörper des Versicherungsträgers notwendig sind;
@@ -3759,7 +3759,7 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 - a) hinsichtlich der Bestimmung des § 25 Abs. 2 der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Landesverteidigung;
 - b) hinsichtlich der §§ 30, 31, 31a in der Fassung des Bundesgesetzes BGBl. Nr. 678/1991, 147 Abs. 4, 205 Abs. 3 zweiter Satz, 206 Abs. 2, 206a in der Fassung des Bundesgesetzes BGBl. Nr. 678/1991, 207 Abs. 1, 208 Abs. 2 und 3 jeweils letzter Satz, 217 in der Fassung des Bundesgesetzes BGBl. Nr. 678/1991 und 224 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen;
 - c) hinsichtlich der Bestimmung des § 43 sowie hinsichtlich der Bestimmungen des § 209 Abs. 2, 3 und 4, soweit sie sich auf die Wahrung der finanziellen Interessen des Bundes beziehen, der Bundesminister für Finanzen;
-- d) hinsichtlich der Bestimmung des § 44, soweit sie sich auf die Bundesverwaltungsabgaben bezieht, die Bundesregierung, soweit sie sich auf Gerichts- und Justizverwaltungsgebühren bezieht, der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, im übrigen der Bundesminister für Finanzen;
+- d) hinsichtlich der Bestimmung des § 44, soweit sie sich auf die Bundesverwaltungsabgaben bezieht, die Bundesregierung, im übrigen der Bundesminister für Finanzen;
 - e) hinsichtlich der Bestimmungen der §§ 15 Abs. 2, 108, 173 Abs. 4 und 228 der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Justiz;
 - f) hinsichtlich der Bestimmung des § 182, soweit sie sich auf das Leistungsstreitverfahren erster und zweiter Instanz bezieht, der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für soziale Verwaltung;
 - g) hinsichtlich der Bestimmung des § 217a in der Fassung des BGBl Nr. 474/1992 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales;
@@ -4310,7 +4310,7 @@ gebührt zu der für Jänner 1999 auszuzahlenden Pension eine zusätzliche Ausgl
 **Schlußbestimmungen zu Art. XX des Bundesgesetzes BGBl. I Nr. 106/1999**
 § 269. (1) Die §§ 44 Abs. 1 und 67 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 treten mit 1. Oktober 1999 in Kraft.
 (2) § 44 Abs. 2 tritt mit Ablauf des 30. September 1999 außer Kraft.
-(3) § 44 Abs. 1 und 2 in der am 30. September 1999 geltenden Fassung ist dann weiterhin auf zivilgerichtliche Verfahren oder auf Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes) anzuwenden, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift oder der Exekutionsantrag vor dem 1. Oktober 1999 bei Gericht angebracht wurde.
+(3) § 44 Abs. 1 und 2 in der am 30. September 1999 geltenden Fassung ist dann weiterhin auf zivilgerichtliche Verfahren oder auf Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes in der am 31. Dezember 2001 geltenden Fassung) anzuwenden, wenn die Klage, der verfahrenseinleitende Antrag, die Rechtsmittelschrift oder der Exekutionsantrag vor dem 1. Oktober 1999 bei Gericht angebracht wurde.
 
 ## § 270
 <!-- {"label":"§ 270","id":"NOR40027166","since":"2002-01-01","amended_by":"BGBl. I Nr. 3/2002"} -->
@@ -4669,6 +4669,22 @@ Bei Beziehern von Arbeitslosengeld muß der Anfallstag der Leistung vor dem 2. S
 **Übergangsbestimmung zu Art. XI**
 **(Anm.: aus BGBl. Nr. 684/1978, zu BGBl. Nr. 559/1978)**
 Die Bestimmungen des § 119 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. XI Z. 3 sind auf Antrag ab 1. Jänner 1979 auch auf Versicherungsfälle anzuwenden, in denen der Stichtag vor dem 1. Jänner 1979 liegt. Die Leistung gebührt ab 1. Jänner 1979, wenn der Antrag bis 31. Dezember 1979 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
+
+## Art. 13
+<!-- {"label":"Art. 13","id":"NOR40024066","since":"2002-01-01"} -->
+
+**Artikel 13**
+**In-Kraft-Treten, Aufhebungen, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 131/2001, zu § 44, BGBl. Nr. 559/1978)**
+- 1. Dieses Bundesgesetz tritt mit 1. Jänner 2002 in Kraft.
+- 2. (Anm.: betrifft andere Rechtsvorschrift)
+- 3. (Anm.: betrifft andere Rechtsvorschrift)
+- 4. Bis zum Ablauf des 31. Dezember 2001 nicht verwendete Gerichtskostenmarken können bis 30. Juni 2002 an die Rechnungsführer der Gerichte gegen entsprechende Eurobeträge rückverkauft werden.
+- 5. Freistempelmaschinen mit Gebühreneinstellung sind bis spätestens 30. Juni 2002 der zuständigen Verwahrungsabteilung beim Oberlandesgericht zur Vorschussabrechnung vorzuführen;
+Überschussbeträge sind in Eurobeträgen zurückzuzahlen;
+Nachzahlungsbeträge sind in Eurobeträgen vorzuschreiben und einzubringen. Wertkarten sind bis spätestens 30. Juni 2002 der zuständigen Verwahrungsabteilung zur Prüfung zurückzustellen.
+- 6. (Anm.: betrifft andere Rechtsvorschrift)
+- 7. (Anm.: betrifft andere Rechtsvorschrift)
 
 ## Art. 14
 <!-- {"label":"Art. 14","id":"NOR40006391","since":"1978-01-01"} -->
