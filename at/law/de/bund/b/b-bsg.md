@@ -1298,7 +1298,7 @@ Die Verpflichtung zur Einholung einer Stellungnahme des Arbeitsinspektorates ent
 
 **Arbeitsvorgänge und Arbeitsplätze**
 § 101. (1) Auf den Nachweis der erforderlichen Fachkenntnisse gemäß § 62 Abs. 1 Z 2 ist § 113 ASchG anzuwenden.
-(2) § 65 Abs. 2 und 3 tritt erst mit Inkrafttreten einer Verordnung über Ermittlungen und Messungen betreffend Lärm gemäß § 72 Z 3 in Kraft.
+(2) § 65 Abs. 2 und 3 tritt erst mit Inkrafttreten einer Verordnung über Ermittlungen und Messungen betreffend Lärm gemäß § 72 Z 3 in Kraft. Auf Taucherarbeiten ist § 119 ASchG anzuwenden.
 (3) § 65 Abs. 4 tritt erst mit Inkrafttreten einer Verordnung nach diesem Bundesgesetz über die Grenzwerte (Auslöseschwellen) für die Schutzmaßnahmen in Kraft. Bis zu diesem Zeitpunkt gelten § 17 Abs. 1 bis 3 und § 51 Abs. 1 und 3 AAV als Bundesgesetz.
 (4) § 71 Abs. 2 tritt erst mit Inkrafttreten einer Verordnung betreffend die Arbeitskleidung gemäß § 72 Z 6 in Kraft.
 (5) Darüber hinaus gelten die nachstehenden Bestimmungen der AAV als Bundesgesetz:
