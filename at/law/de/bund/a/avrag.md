@@ -26,7 +26,7 @@ language_status: "official"
 (4) Auf Arbeitsverhältnisse, für die das Hausgehilfen- und Hausangestelltengesetz (HGHAG), BGBl. Nr. 235/1962, gilt, finden die §§ 2, 11 bis 15, für Hausgehilfen und Hausangestellte von physischen Personen finden auch die §§ 3 bis 6 keine Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12107360","since":"1994-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40028938","since":"2002-03-30","amended_by":"BGBl. I Nr. 52/2002"} -->
 
 **Schriftliche Aufzeichnung des Inhalts des Arbeitsvertrages**
 § 2. (1) Der Arbeitgeber hat dem Arbeitnehmer unverzüglich nach Beginn des Arbeitsverhältnisses eine schriftliche Aufzeichnung über die wesentlichen Rechte und Pflichten aus dem Arbeitsvertrag (Dienstzettel) auszuhändigen. Solche Aufzeichnungen sind von Stempel- und unmittelbaren Gebühren befreit.
@@ -45,7 +45,7 @@ language_status: "official"
 - 12. Bezeichnung der auf den Arbeitsvertrag allenfalls anzuwendenden Normen der kollektiven Rechtsgestaltung (Kollektivvertrag, Satzung, Mindestlohntarif, festgesetzte Lehrlingsentschädigung, Betriebsvereinbarung) und Hinweis auf den Raum im Betrieb, in dem diese zur Einsichtnahme aufliegen.
 (3) Hat der Arbeitnehmer seine Tätigkeit länger als einen Monat im Ausland zu verrichten, so hat der vor der Aufnahme der Auslandstätigkeit auszuhändigende Dienstzettel oder schriftliche Arbeitsvertrag zusätzlich folgende Angaben zu enthalten:
 - 1. voraussichtliche Dauer der Auslandstätigkeit,
-- 2. Währung, in der das Entgelt auszuzahlen ist, sofern es nicht in österreichischen Schillingen auszuzahlen ist,
+- 2. Währung, in der das Entgelt auszuzahlen ist, sofern es nicht in Euro auszuzahlen ist,
 - 3. allenfalls Bedingungen für die Rückführung nach Österreich und
 - 4. allfällige zusätzliche Vergütung für die Auslandstätigkeit.
 (4) Keine Verpflichtung zur Aushändigung eines Dienstzettels besteht, wenn
@@ -60,6 +60,12 @@ language_status: "official"
 <!-- {"label":"§ 2a","id":"NOR40014851","since":"2001-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 § 2a. Vorteile aus Beteiligungen am Unternehmen des Arbeitgebers oder mit diesem verbundenen Konzernunternehmen und Optionen auf den Erwerb von Arbeitgeberaktien sind nicht in die Bemessungsgrundlagen für Entgeltfortzahlungsansprüche und Beendigungsansprüche einzubeziehen.
+
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR40028939","since":"2002-03-30","amended_by":"BGBl. I Nr. 52/2002"} -->
+
+§ 2b. (1) Arbeitnehmer mit einem auf bestimmte Zeit abgeschlossenen Arbeitsverhältnis dürfen gegenüber Arbeitnehmern mit einem auf unbestimmte Zeit abgeschlossenen Arbeitsverhältnis nicht benachteiligt werden, es sei denn, sachliche Gründe rechtfertigen eine unterschiedliche Behandlung.
+(2) Der Arbeitgeber hat Arbeitnehmer mit einem auf bestimmte Zeit abgeschlossenen Arbeitsverhältnis über im Unternehmen oder Betrieb frei werdende Arbeitsverhältnisse auf unbestimmte Zeit zu informieren. Die Information kann durch allgemeine Bekanntgabe an einer geeigneten, für den Arbeitnehmer leicht zugänglichen Stelle im Unternehmen oder Betrieb erfolgen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12107361","since":"1993-07-01"} -->
@@ -219,7 +225,7 @@ die Herabsetzung der Normalarbeitszeit vereinbart werden. In Betrieben, in denen
 (4) Hat die Herabsetzung der Normalarbeitszeit nach Abs. 2 zum Zeitpunkt der Beendigung des Arbeitsverhältnisses kürzer als zwei Jahre gedauert, so ist bei der Berechnung einer nach dem AngG, dem ArbAbfG oder dem GAngG zustehenden Abfertigung die frühere Arbeitszeit des Arbeitnehmers vor dem Wirksamwerden der Vereinbarung nach Abs. 2 zugrunde zu legen. Hat die Herabsetzung der Normalarbeitszeit nach Abs. 2 zum Zeitpunkt der Beendigung des Arbeitsverhältnisses länger als zwei Jahre gedauert, so ist sofern keine andere Vereinbarung abgeschlossen wird bei der Berechnung einer nach dem AngG, dem ArbAbfG oder dem GAngG zustehenden Abfertigung für die Ermittlung des Monatsentgeltes vom Durchschnitt der während der für die Abfertigung maßgeblichen Dienstjahre geleisteten Arbeitszeit auszugehen. Bei der Berechnung der Abfertigung nach dem BUAG ist bei der Berechnung der Stundenzahl nach § 13d Abs. 3 BUAG vorzugehen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40009767","since":"2000-07-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+<!-- {"label":"§ 15","id":"NOR40028942","since":"2002-03-30","amended_by":"BGBl. I Nr. 52/2002"} -->
 
 **Kündigung**
 § 15. (1) Eine Kündigung, die wegen einer beabsichtigten oder tatsächlich in Anspruch genommenen Maßnahme nach den §§ 11 bis 14 ausgesprochen wird, kann bei Gericht angefochten werden. § 105 Abs. 5 ArbVG gilt sinngemäß.
@@ -230,7 +236,7 @@ die Herabsetzung der Normalarbeitszeit vereinbart werden. In Betrieben, in denen
 begründet ist.
 (4) Bei der Prüfung, ob eine Kündigung sozial ungerechtfertigt ist, sind der Umstand einer vieljährigen ununterbrochenen Beschäftigungszeit im Betrieb oder Unternehmen, dem der Betrieb angehört, sowie die wegen des höheren Lebensalters zu erwartenden Schwierigkeiten bei der Wiedereingliederung in den Arbeitsprozess besonders zu berücksichtigen.
 (5) Gibt das Gericht der Anfechtungsklage statt, so ist die Kündigung rechtsunwirksam.
-(6) In Rechtsstreitigkeiten nach Abs. 1 steht keiner Partei ein Kostenersatzanspruch an die andere Partei zu.
+(6) In Rechtsstreitigkeiten nach Abs. 3 steht keiner Partei ein Kostenersatzanspruch an die andere Partei zu.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12117633","since":"1999-10-01","amended_by":"BGBl. I Nr. 120/1999"} -->
@@ -253,7 +259,7 @@ begründet ist.
 § 18. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40022540","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 19","id":"NOR40028943","since":"2002-03-30","amended_by":"BGBl. I Nr. 52/2002"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
@@ -268,6 +274,8 @@ begründet ist.
 - 9. § 15 Abs. 3 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Juli 2000 in Kraft und gilt für die Kündigung durch den Arbeitgeber, die nach dem 30. Juni 2000 ausgesprochen wird.
 - 10. § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2001 tritt mit 1. Jänner 2001 in Kraft.
 - 11. § 7b Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2001 ereignen.
+- 12. § 3a und § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2002 treten mit 1. Juli 2002 in Kraft und gelten für Betriebsübergänge, die sich nach dem 30. Juni 2002 ereignen.
+§ 6 Abs. 2 erster und zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2002 gilt auch für Betriebsübergänge vor dem 1. Juli 2002 mit der Maßgabe, dass die 5-Jahres-Frist mit 1. Juli 2002 zu laufen beginnt.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz der Bundesminister für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
