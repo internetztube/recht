@@ -128,6 +128,15 @@ zu führen.
 **§ 26. Lehrer.**
 Die Vorschriften der §§ 13 und 20 finden unter Bedachtnahme auf die Organisationsform der Sonderschule sinngemäß Anwendung.
 
+## § 28
+<!-- {"label":"§ 28","id":"NOR12118437","since":"1989-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
+
+**4. Polytechnischer Lehrgang.**
+**a) Unmittelbar anzuwendendes Bundesrecht.**
+**§ 28. Aufgabe des Polytechnischen Lehrganges**
+(1) Der Polytechnische Lehrgang hat die Aufgabe, für Schüler im 9. Jahr der allgemeinen Schulpflicht die allgemeine Grundbildung im Hinblick auf das praktische Leben und die künftige Berufswelt zu festigen, sowie durch eine entsprechende Berufsorientierung auf die Berufsentscheidung vorzubereiten.
+(2) Die Schüler sind in den Pflichtgegenständen Deutsch, Lebende Fremdsprache und Mathematik durch die Einrichtung von Leistungsgruppen sowie durch einen nach Wahl des Schülers erweiterten Unterricht im lebenskundlichen, sozialkundlichen, wirtschaftskundlichen und naturkundlichen Bereich in besonderer Weise zu fördern. In der Regel sind drei, mindestens jedoch zwei Leistungsgruppen zu führen.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12118440","since":"1975-06-13","amended_by":"BGBl. Nr. 323/1975"} -->
 
@@ -141,6 +150,15 @@ Der Polytechnische Lehrgang ist als selbständige Schule zu führen. Ist die Sch
 **Allgemeinbildende höhere Schulen.**
 § 34. Aufgabe der allgemeinbildenden höheren Schulen.
 Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine umfassende und vertiefte Allgemeinbildung zu vermitteln und sie zugleich zur Hochschulreife zu führen.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12118444","since":"1989-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
+
+**§ 35. Aufbau der allgemeinbildenden höheren Schulen**
+(1) Die allgemeinbildenden höheren Schulen mit Unter- und Oberstufe schließen an die 4. Stufe der Volksschule an und umfassen acht Schulstufen (5. bis 12. Schulstufe); die Unterstufe und die Oberstufe umfassen je vier Schulstufen.
+(2) Das Oberstufenrealgymnasium schließt an die 8. Schulstufe an und umfaßt eine vierjährige Oberstufe (9. bis 12. Schulstufe). Eine einjährige Übergangsstufe kann eingerichtet werden.
+(3) Jeder Schulstufe hat eine Klasse zu entsprechen.
+(4) Die Bestimmungen der Abs. 1 und 2 gelten nicht für die im § 37 Abs. 1 Z. 1 und 2 vorgesehenen Sonderformen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12118451","since":"1963-09-01"} -->
