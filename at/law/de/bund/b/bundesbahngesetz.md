@@ -232,7 +232,7 @@ Bildung der ersten Organe
 (4) Anläßlich der Bestellung des ersten Vorstandes legt der Bundesminister für öffentliche Wirtschaft und Verkehr in einer Weisung die wesentlichen Grundsätze für die dem Vorstand obliegenden Verhandlungen über die Neugestaltung der Arbeitsverhältnisse für neu eintretende Bedienstete fest.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40026961","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
+<!-- {"label":"§ 21","id":"NOR40031510","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 2. Abschnitt
 Übernahme der Bediensteten und der Ruhe- und
@@ -287,7 +287,7 @@ zu entrichten, es sei denn, dass er auf die Pensionsversorgung verzichtet hat. F
   - n) die erstmals ab dem 1. Jänner 2016 gebühren, um 0,70 Prozentpunkte,
   - o) die erstmals ab dem 1. Jänner 2017 gebühren, um 0,75 Prozentpunkte.
 Von Versorgungsgenüssen, die erstmals ab dem 1. Jänner 2018 gebühren, ist kein Pensionssicherungsbeitrag zu leisten.
-- 4. Der Pensionssicherungsbeitrag vermindert sich für aktive Bundesbahnbeamte für jedes Beschäftigungsjahr ab dem 19. Monat nach dem Zeitpunkt des Erreichens der Anwartschaft auf Ruhegenuss in der Höhe der vollen Ruhegenussbemessungsgrundlage um 0,2 Prozentpunkte. Für diese Beamten vermindert sich der Pensionssicherungsbeitrag vom Ruhegenuss im selben Ausmaß wie der Pensionssicherungsbeitrag unmittelbar vor Pensionsantritt. An die Stelle des im ersten Satz angeführten 19. Monats tritt für Beamte, die den Anspruch auf vollen Ruhegenuss (§ 8 Abs. 3 BB-PG) im Zeitraum
+- 4. Für Bundesbahnbeamte vermindert sich der Pensionssicherungsbeitrag für jedes angefangene Dienstjahr ab dem 19. Monat nach dem Zeitpunkt des Erreichens der Anwartschaft auf Ruhegenuss in der Höhe der vollen Ruhegenussbemessungsgrundlage um 0,2 Prozentpunkte. Diese Beamten entrichten auch nach der Ruhestandsversetzung einen verminderten Pensionssicherungsbeitrag. Die Verminderung beträgt 0,2 Prozentpunkte für jedes volle Dienstjahr, das der Beamte über das Erreichen des Zeitpunktes gemäß § 2 Abs. 1 Z 3 BB-PG in Verbindung mit § 54a BB-PG hinaus im Aktivstand verbracht hat. An die Stelle des im ersten Satz angeführten 19. Monats tritt für Beamte, die den Anspruch auf vollen Ruhegenuss (§ 8 Abs. 3 BB-PG) im Zeitraum
 vom 1. Oktober 2000 bis zum 31. Dezember 2000 erreichen, der 3. Monat,
 vom 1. Jänner 2001 bis zum 31. März 2001 erreichen, der 5. Monat,
 vom 1. April 2001 bis zum 30. Juni 2001 erreichen, der 7. Monat,
