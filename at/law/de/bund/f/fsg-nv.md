@@ -172,12 +172,12 @@ Die Namen der Psychologen, die eine Aus- und Weiterbildung gemäß Z 2 absolvier
 - 2. die Anzahl der pro Kalenderjahr durchgeführten Nachschulungen bis zum 1. April des folgenden Kalenderjahres. Aus dieser Meldung muss zu entnehmen sein, wie viele Nachschulungen pro Kurstyp abgehalten wurden sowie die Anzahl der pro Kurstyp gehaltenen Einzelkurse.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40051891","since":"2004-10-01","amended_by":"BGBl. II Nr. 196/2004"} -->
+<!-- {"label":"§ 11","id":"NOR40062219","since":"2005-02-09","amended_by":"BGBl. II Nr. 32/2005"} -->
 
 **Kosten der Nachschulungen**
 § 11. Die Gebühr für die Teilnahme an einer Nachschulung beträgt pro Teilnehmer
-(Anm.: Z 1 aufgehoben durch VfGH, BGBl. II Nr. 196/2004)
-- 2. für ein Einzelgespräch pro Kurseinheit ............. 109 Euro. In diesen Preisen sind alle Zuschläge enthalten (“Inklusivpreise”). Im Fall von fremdsprachigen Kursteilnehmern kann ein Dolmetscher beigezogen werden.
+- 1. für eine Gruppensitzung pro Kurseinheit zwischen 33 und 37 Euro
+- 2. für ein Einzelgespräch pro Kurseinheit zwischen 103 und 115 Euro.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40035167","since":"2002-10-01"} -->
