@@ -1109,6 +1109,15 @@ enthaltenen Anordnungen oder Verboten zuwiderhandelt, begeht, sofern die Tat nic
 **Blinde**
 § 82. Blinde, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes eine Berufsberechtigung als „Heilmasseur“ gemäß dem MTF-SHD-G besitzen, sind zur Ausübung des Berufs des medizinischen Masseurs und zur Führung der Berufsbezeichnung „Medizinischer Masseur“/“Medizinische Masseurin“ nach Maßgabe dieses Bundesgesetzes berechtigt.
 
+## § 82a
+<!-- {"label":"§ 82a","id":"NOR40043037","since":"2003-04-01","amended_by":"BGBl. I Nr. 66/2003"} -->
+
+§ 82a. (1) Ausbildungen zum Heilbademeister und Heilmasseur, die
+- 1. auf Grund des § 45 MTF-SHD-G, BGBl. Nr. 102/1961, bewilligt wurden und
+- 2. bei In-Kraft-Treten dieses Bundesgesetzes noch nicht abgeschlossen sind,
+sind nach den Bestimmungen des MTF-SHD-G fortzusetzen und abzuschließen.
+(2) Für Absolventen dieser Ausbildung sind die §§ 80 bis 82 anzuwenden.
+
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40037493","since":"2003-04-01"} -->
 
