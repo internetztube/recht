@@ -44,17 +44,11 @@ language_status: "official"
 (2) Wenn die jährlichen Veranlagungserträge abzüglich der Zinsenerträge gemäß § 48 (Anlage 2 zu § 30, Formblatt B, Pos. A. I. abzüglich der Zinsenerträge gemäß § 48) bezogen auf das für die Berechnung des Mindestertrages maßgebliche Vermögen (Anlage 2 zu § 30, Formblatt A, Summe der Aktivposten I. - X. und XI. Z 2 lit. a abzüglich des Passivposten III. Z 1) einer Veranlagungs- und Risikogemeinschaft im zeit- und volumsgewichteten Durchschnitt der letzten 60 Monate nicht mindestens die Hälfte der durchschnittlichen monatlichen Sekundärmarktrendite der Bundesanleihen oder eines an seine Stelle tretenden Indexes der vorangegangenen 60 Monate abzüglich 0,75 Prozentpunkte erreichen, so ist der Fehlbetrag dem Vermögen dieser Veranlagungs- und Risikogemeinschaft aus den Eigenmitteln der Pensionskasse gutzuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40026599","since":"2001-12-01","amended_by":"BGBl. I Nr. 9/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40028424","since":"2002-01-12"} -->
 
-**Betriebliche Pensionskassen**
-§ 3. (1) Betriebliche Pensionskassen sind berechtigt, Pensionskassengeschäfte für Anwartschafts- und Leistungsberechtigte eines Arbeitgebers durchzuführen.
-(2) Am Grundkapital betrieblicher Pensionskassen dürfen nur der beitragleistende Arbeitgeber und Arbeitnehmer, die bei diesen beschäftigt und Anwartschaftsberechtigte sind, beteiligt sein. Die Satzung der betrieblichen Pensionskasse hat Übertragungsbestimmungen für die Aktien vorzusehen.
-(3) Mehrere Arbeitgeber, die zu einem Konzern nach § 15 Aktiengesetz oder nach § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung gehören, sind einem Arbeitgeber im Sinne des Abs. 1 gleichzuhalten.
-(4) Einem Konzern im Sinne des Abs. 3 sind auch gleichzuhalten:
-- 1. Der Bund samt
-  - a) jenen Gesellschaften, an denen eine nach dem 1. Jänner 1990 begründete unmittelbare oder mittelbare mehrheitliche Kapitalbeteiligung des Bundes besteht; im Falle einer mittelbaren mehrheitlichen Kapitalbeteiligung des Bundes an einer Gesellschaft gilt dies allerdings nur dann, wenn die mittelbare mehrheitliche Beteiligung des Bundes an der betroffenen Gesellschaft 100 vH beträgt; sowie
-  - b) jenen Stiftungen, Anstalten und Fonds, die gemäß Art. 126b Abs. 1 B-VG der Kontrolle des Rechnungshofes unterliegen;
-- 2. die durch ein Bundesgesetz oder auf Grund eines Bundesgesetzes jeweils zur Vertretung der Interessen ihrer Mitglieder errichteten Körperschaften öffentlichen Rechtes.
+**(Anm.: Zu den Anlagen 1 und 2, BGBl. Nr. 281/1990)**
+§ 3. (1) Die geänderten Formblätter sind erstmals auf nach dem 31. Dezember 2001 endende Geschäftsjahre anzuwenden.
+(2) Die Anwendung auf ein früheres Geschäftsjahr ist zulässig.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12076900","since":"1990-07-01"} -->
@@ -892,7 +886,7 @@ Körperschaften öffentlichen Rechts sind berechtigt, Pensionskassen im Sinne de
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12088366","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"Anl. 1","id":"NOR40028425","since":"2002-01-12","amended_by":"BGBl. II Nr. 14/2002"} -->
 
 Anlage 1
 --------------------
@@ -910,13 +904,13 @@ III. Wertpapiere und Anteile
 IV. Kassenbestand, Schecks, Guthaben bei Banken
 C. Rechnungsabgrenzungsposten
 D. Aktiva der Veranlagungs- und Risikogemeinschaften
-I. Bargeld und Guthaben auf Schilling lautend
+I. Bargeld und Guthaben auf Euro lautend
 II. Bargeld und Guthaben auf ausländische Währungen lautend
-III. Darlehen auf Schilling lautend
+III. Darlehen auf Euro lautend
 IV. Darlehen auf ausländische Währungen lautend
-V. Schuldverschreibungen auf Schilling lautend
+V. Schuldverschreibungen auf Euro lautend
 VI. Schuldverschreibungen auf ausländische Währungen lautend
-VII. Sonstige Wertpapiere auf Schilling lautend
+VII. Sonstige Wertpapiere auf Euro lautend
 VIII. Sonstige Wertpapiere auf ausländische Währungen lautend
 IX. Grundstücke und Gebäude im Inland
 X. Grundstücke und Gebäude im Ausland
@@ -1037,20 +1031,20 @@ b) Auflösungen
 *1) Die mit Fußnote „1)” gekennzeichneten, mit Buchstaben oder römischen Zahlen bezeichneten Hauptposten sind in die im HGB mit arabischen Zahlen bezeichneten Einzelposten zu untergliedern.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12088367","since":"1997-01-01","amended_by":"BGBl. Nr. 755/1996"} -->
+<!-- {"label":"Anl. 2","id":"NOR40028426","since":"2002-01-12","amended_by":"BGBl. II Nr. 14/2002"} -->
 
 Anlage 2
 ------------------
 zu Artikel I, § 30
 Formblatt A - Vermögensaufstellung einer Veranlagungs- und Risikogemeinschaft
 AKTIVA
-I. Bargeld und Guthaben auf Schilling lautend
+I. Bargeld und Guthaben auf Euro lautend
 - 1. Bargeld
 - 2. Guthaben bei Kreditinstituten
 II. Bargeld und Guthaben auf ausländische Währungen lautend
 - 1. Bargeld
 - 2. Guthaben bei Kreditinstituten
-III. Ausleihungen auf Schilling lautend
+III. Ausleihungen auf Euro lautend
 - 1. Ausleihungen an den Bund oder an die Länder, Ausleihungen mit Bundes- oder Landeshaftung
 - 2. Ausleihungen mit Haftung eines Kreditinstitutes
 - 3. Hypothekardarlehen
@@ -1060,7 +1054,7 @@ IV. Ausleihungen auf ausländische Währungen lautend
 - 2. Ausleihungen mit Haftung eines Kreditinstitutes
 - 3. Hypothekardarlehen
 - 4. Guthaben beim Arbeitgeber
-V. Schuldverschreibungen auf Schilling lautend
+V. Schuldverschreibungen auf Euro lautend
 - 1. Schuldverschreibungen
 - 2. Pfandbriefe, Kommunalschuldverschreibungen Fundierte Bankschuldverschreibungen, Kassenobligationen
 - 3. Commercial papers
@@ -1070,12 +1064,13 @@ VI. Schuldverschreibungen auf ausländische Währungen lautend
 - 2. Pfandbriefe, Kommunalschuldverschreibungen Fundierte Bankschuldverschreibungen, Kassenobligationen
 - 3. Commercial papers
 - 4. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 1 hinzuzurechnen sind
-VII. Sonstige Wertpapiere auf Schilling lautend
+VII. Sonstige Wertpapiere auf Euro lautend
 - 1. Aktien
 - 2. Partizipationskapital, Ergänzungskapital
 Genußscheine, Genußrechte
 - 3. Wandelschuldverschreibungen
 - 4. Wertpapiere über Optionsrechte
+- 4a. Veranlagungen gemäß § 25 Abs. 2 Z 12 lit. a
 - 5. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 2 hinzuzurechnen sind
 VIII. Sonstige Wertpapiere auf ausländische Währungen lautend
 - 1. Aktien
@@ -1083,23 +1078,24 @@ VIII. Sonstige Wertpapiere auf ausländische Währungen lautend
 Genußscheine, Genußrechte
 - 3. Wandelschuldverschreibungen
 - 4. Wertpapiere über Optionsrechte
+- 4a. Veranlagungen gemäß § 25 Abs. 2 Z 12 lit. a
 - 5. Anteile von Kapitalanlagefonds, die zu § 25 (1) Z 2 hinzuzurechnen sind
 IX. Grundstücke und Gebäude im Inland
-- 1. Grundstücke und Gebäude
-- 2. Veranlagungen gemäß § 25 Abs. 5
+  - 1. Grundstücke und Gebäude
+  - 2. Veranlagungen gemäß § 25 Abs. 5
 X. Grundstücke und Gebäude im Ausland
-- 1. Grundstücke und Gebäude
-- 2. Veranlagungen gemäß § 25 Abs. 5
+  - 1. Grundstücke und Gebäude
+  - 2. Veranlagungen gemäß § 25 Abs. 5
 XI. Forderungen
-- 1. für ausstehende Beiträge
-  - a) laufende Beiträge
-  - b) Beiträge aus einer Übertragung gemäß § 48
-- 2. für Zinsen
-  - a) abgegrenzte Zinsen
-  - b) Zinsforderungen aus einer Übertragung gemäß § 48
-- 3. gegenüber einer anderen Veranlagungs- und Risikogemeinschaft
-- 4. gegenüber der Pensionskasse AG
-- 5. sonstige
+  - 1. für ausstehende Beiträge
+    - a) laufende Beiträge
+    - b) Beiträge aus einer Übertragung gemäß § 48
+  - 2. für Zinsen
+    - a) abgegrenzte Zinsen
+    - b) Zinsforderungen aus einer Übertragung gemäß § 48
+  - 3. gegenüber einer anderen Veranlagungs- und Risikogemeinschaft
+  - 4. gegenüber der Pensionskasse AG
+  - 5. sonstige
 XII. Aktive Rechnungsabgrenzungsposten
 XIII. Sonstige Aktiva
 PASSIVA
