@@ -37,7 +37,7 @@ language_status: "official"
 § 6. Der Bundesminister für Finanzen ist ermächtigt, zu Ende des Jahres 1995 bestehende Rücklagen von Katastrophenfondsmitteln aufzulösen.
 
 ## Art. 66 § 3
-<!-- {"label":"Art. 66 § 3","id":"NOR40019327","since":"2001-01-01","amended_by":"BGBl. I Nr. 71/2001"} -->
+<!-- {"label":"Art. 66 § 3","id":"NOR40026527","since":"2001-12-29","amended_by":"BGBl. I Nr. 160/2001"} -->
 
 **Verwendung der Fondsmittel**
 § 3. Die Mittel des Fonds gemäß § 2 sind wie folgt zu verwenden:
@@ -51,14 +51,16 @@ language_status: "official"
   - b) zur Erhebung der Wassergüte gemäß Hydrographiegesetz, BGBl. Nr. 58/1979;
   - c) zur Finanzierung des Warn- und Alarmsystems in der Höhe von maximal 50 Millionen Schilling jährlich. Voraussetzung hiefür ist das Bestehen einer diesbezüglichen Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern;
   - d) zur Förderung der Frost- und Hagelversicherungsprämien gemäß §§ 1 und 2 des Hagelversicherungs-Förderungsgesetzes, BGBl. Nr. 64/1955.
+  - e) zur Deckung außerordentlicher Erfordernisse, die dem Bund oder einem Land durch finanzielle Hilfe zur Beseitigung außergewöhnlicher, im Jahr 2001 entstandener Dürreschäden an landwirtschaftlichen Kulturen im Vermögen physischer und juristischer Personen mit Ausnahme der Gebietskörperschaften entstanden sind, in der Höhe von maximal 75 Millionen Schilling. Dürreschäden sind nur anzuerkennen, soweit sie Grünland und Feldfutter betreffen. Anträge der Länder auf die Gewährung der Fondsmittel sind beim Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft einzubringen; in den Anträgen ist Art und Höhe der Dürreschäden darzustellen. Beihilfen des Bundes sind unter der Voraussetzung zu gewähren, dass das jeweilige Land für den einzelnen Schadensfall Landesmittel zumindest in Höhe der Bundesmittel bereitstellt; bei Zuschüssen an ein Land dürfen die Fondsmittel im einzelnen Schadensfall 50 vH der Beihilfe des Landes nicht übersteigen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat nach Anhörung des Bundesministers für Finanzen die Abwicklung festzulegen, wobei auch bei der Leistung von Beihilfen des Bundes eine Abwicklung durch die Länder vorzusehen ist.
 
 ## Art. 66 § 5
-<!-- {"label":"Art. 66 § 5","id":"NOR40019329","since":"2001-01-01","amended_by":"BGBl. I Nr. 71/2001"} -->
+<!-- {"label":"Art. 66 § 5","id":"NOR40026528","since":"2001-12-29","amended_by":"BGBl. I Nr. 160/2001"} -->
 
 **Bereitstellung und Verwendung von Reserven des Fonds**
 § 5. (1) Nicht durch Zahlungen in Anspruch genommene Mittel des Katastrophenfonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen. Die Höhe der Rücklage ist mit insgesamt 400 Millionen Schilling begrenzt. Darüber hinaus vorhandene Mittel sind gemäß § 38 Abs. 1 Bundeshaushaltsgesetz, BGBl. Nr. 213/1986, zu verwenden.
-(2) Die Rücklage ist zur Finanzierung der Abgeltung von Schäden auf Grund von Naturkatastrophen gemäß § 3 und zur Förderung der Frost- und Hagelversicherungsprämien zu verwenden. Es sind die hiefür unbedingt notwendigen Reservemittel unter Bedachtnahme auf eingegangene Vorbelastungen bereitzustellen. Im Jahr 2000 ist die Rücklage bis zu einem Betrag von 100 Millionen Schilling für die Finanzierung von Zinsenzuschüssen für Betriebsmittelkredite für nachweislich dürregeschädigte Landwirte unter der Voraussetzung zu verwenden, dass die Länder einen gleich hohen Betrag zur Verfügung stellen.
-(3) Im Jahr 2001 ist die Rücklage weiters für die Finanzierung des Zuschusses auf Grund der BSE-Krise gemäß § 3 Z 3 lit. b zu verwenden.
+(2) Die Rücklage ist zur Finanzierung der Abgeltung von Schäden auf Grund von Naturkatastrophen gemäß § 3 und zur Förderung der Frost- und Hagelversicherungsprämien zu verwenden. Es sind die hiefür unbedingt notwendigen Reservemittel unter Bedachtnahme auf eingegangene Vorbelastungen bereitzustellen.
+(2a) Im Jahr 2001 ist die Rücklage bis zu einem Betrag von maximal 37,5 Millionen Schilling für die teilweise Finanzierung des Zuschusses auf Grund von Dürreschäden gemäß § 3 Z 4 lit. e zu verwenden. Insoweit die in § 3 Z 4 lit. e vorgesehenen 75 Millionen Schilling am Ende des Haushaltsjahres 2001 noch nicht in Anspruch genommen wurden, erhöht sich die in Abs. 1 normierte Obergrenze für die Rücklage und ist im Jahr 2002 die Rücklage für diese Zwecke zu verwenden.
+(3) In den Jahren 2001 und 2002 ist die Rücklage weiters für die Finanzierung des Zuschusses auf Grund der BSE-Krise gemäß § 3 Z 3 lit. b zu verwenden.
 (4) Wenn die Rücklage erschöpft ist, können für die Finanzierung der Leistungen gemäß den Abs. 2 bis 3 die Mittel aus dem Anteil gemäß § 3 Z 4 lit. a und b mit Ausnahme der Mittel zur Beseitigung und zur Vorbeugung von Hochwasser- und Lawinenschäden verwendet werden.
 
 ## Art. 66 § 7
@@ -76,6 +78,6 @@ language_status: "official"
 (5) Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Katastrophenfondsgesetz 1986, BGBl. Nr. 396, mit Ausnahme des § 4 Z 8 außer Kraft.
 
 ## Art. 66 § 8
-<!-- {"label":"Art. 66 § 8","id":"NOR40014566","since":"2000-12-30","amended_by":"BGBl. I Nr. 143/2000"} -->
+<!-- {"label":"Art. 66 § 8","id":"NOR40026129","since":"2001-12-29","amended_by":"BGBl. I Nr. 160/2001"} -->
 
-§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich § 3 Z 3 lit. b letzter Satz der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für soziale Sicherheit und Generationen betraut.
+§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich § 3 Z 3 lit. b letzter Satz der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und der Bundesminister für soziale Sicherheit und Generationen betraut. Mit der Vollziehung des § 3 Z 4 lit. e ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
