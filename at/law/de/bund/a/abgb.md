@@ -3495,6 +3495,11 @@ Gemeinschaftliche Rechte der Theilhaber.
 
 § 864. Ist eine ausdrückliche Erklärung der Annahme nach der Natur des Geschäftes oder der Verkehrssitte nicht zu erwarten, so kommt der Vertrag zustande, wenn dem Antrag innerhalb der hierfür bestimmten oder den Umständen angemessenen Frist tatsächlich entsprochen worden ist.
 
+## § 866
+<!-- {"label":"§ 866","id":"NOR12018589","since":"1973-01-01"} -->
+
+§ 866. Wer nach Vollendung des achtzehnten Lebensjahrs listigerweise vorgibt, daß er Verträge zu schließen fähig sei, und dadurch einen anderen, der darüber nicht leicht Erkundigung einholen konnte, hintergeht, ist zur Genugtuung verpflichtet.
+
 ## § 867
 <!-- {"label":"§ 867","id":"NOR12018590","since":"1812-01-01"} -->
 
