@@ -1270,6 +1270,41 @@ und für Zivilluftfahrzeuge des Bundes, die zur Aufrechterhaltung der öffentlic
 Identifizierungsflüge
 § 145a. Flüge mit Militärluftfahrzeugen zur Identifizierung von Luftfahrzeugen, die im Verdacht stehen, die österreichische Lufthoheit zu verletzen, sind von der Flugsicherung mit Vorrang zu behandeln.
 
+## § 146
+<!-- {"label":"§ 146","id":"NOR12145797","since":"1994-01-01"} -->
+
+X. Teil. Strafbestimmungen und einstweilige
+Zwangs- und Sicherheitsmaßnahmen
+§ 146. Ahndung von Zuwiderhandlungen.
+(1) Wer den Vorschriften dieses Bundesgesetzes, der auf Grund dieses Bundesgesetzes erlassenen Verordnungen oder den Anordnungen der Flugsicherungsorgane zuwiderhandelt oder zuwiderzuhandeln versucht, begeht, wenn nicht ein gerichtlich strafbarer Tatbestand vorliegt, eine Verwaltungsübertretung und ist vom Landeshauptmann mit einer Geldstrafe bis zu 300 000 S zu bestrafen. Liegen erschwerende Umstände vor, so kann neben einer Geldstrafe auch eine Freiheitsstrafe bis zu sechs Wochen verhängt werden. Im Falle der gewerbsmäßigen Beförderung von Personen ohne die nach § 103 oder § 108 erforderlichen Bewilligungen ist eine Geldstrafe von mindestens 50 000 S zu verhängen.
+(2) Auf Zuwiderhandlungen, die von Angehörigen des Bundesheeres in Ausübung des Dienstes begangen werden, findet Abs. 1 keine Anwendung.
+
+## § 146a
+<!-- {"label":"§ 146a","id":"NOR12145798","since":"1994-01-01"} -->
+
+Besondere Sicherungsmaßnahmen
+§ 146a. (1) Bei Gefährdung der Sicherheit der Luftfahrt oder anderer öffentlicher Interessen obliegt es den mit der Überwachung der Einhaltung der in der Luftfahrt geltenden Rechts- und Sicherheitsvorschriften (§ 119 lit. e) betrauten Personen (§ 120), in Ausnahmebereichen (§ 121) den in Betracht kommenden militärischen Dienststellen, die Durchführung von Flügen zu verbieten. Eine Gefährdung der Sicherheit der Luftfahrt oder anderer öffentlicher Interessen ist insbesondere anzunehmen, wenn
+- 1. die für den Flug notwendigen Zivilluftfahrerberechtigungen oder die Voraussetzungen für eine Verwendung des Luftfahrzeuges im Fluge weder nachgewiesen noch glaubhaft gemacht werden können,
+- 2. der verantwortliche Pilot sich offensichtlich in einem durch Alkohol, Drogen oder Suchtgift beeinträchtigten Zustand befindet,
+- 3. versucht wird, Personen oder Sachen mit Zivilluftfahrzeugen ohne die nach den §§ 103 und 108 erforderlichen Bewilligungen zu befördern oder
+- 4. Zivilluftfahrer ohne die nach den §§ 42 und 44 erforderlichen Bewilligungen auszubilden,
+- 5. der Flug gegen im Interesse der Verminderung des Fluglärms erlassene Gesetze, Verordnungen oder Bescheide verstoßen würde,
+- 6. versucht wird, Außenabflüge oder Außenlandungen ohne die nach § 9 erforderlichen Bewilligungen durchzuführen.
+(2) Zur Durchsetzung der Verbote gemäß Abs. 1 sind, falls erforderlich, nach Lage des Falles und Art des Luftfahrzeuges Zwangsmaßnahmen, wie etwa Verweigerung der Start- oder Anflugfreigabe, Abnahme des Zivilluftfahrerscheines bzw. der Borddokumente, Abnahme des Zündschlüssels oder Blockierung des abgestellten Luftfahrzeuges anzuwenden.
+(3) Erweist sich ein Eingriff (Abs. 2) als erforderlich, darf er dennoch nur geschehen, soweit er die Verhältnismäßigkeit zum Anlaß und zum angestrebten Erfolg wahrt. Es ist insbesondere darauf Bedacht zu nehmen, daß
+- 1. auf die Schonung und schutzwürdigen Interessen der Betroffenen Bedacht genommen wird,
+- 2. die Ausübung der Befehls- und Zwangsgewalt beendet wird, sobald der angestrebte Erfolg erreicht wurde.
+Auf Verlangen haben sich die Organe, welche die Zwangsmaßnahmen durchführen, über ihre Befugnisse auszuweisen.
+(4) Die Organe des öffentlichen Sicherheitsdienstes haben den in Abs. 1 genannten Organen auf deren Ansuchen Hilfe beim Vollzug der in Abs. 2 genannten Maßnahmen zu leisten.
+(5) Die den Sicherheitsbehörden nach anderen Rechtsvorschriften zustehenden Befugnisse werden durch die Bestimmungen der Abs. 1 bis 3 nicht berührt.
+
+## § 147
+<!-- {"label":"§ 147","id":"NOR12145799","since":"1994-01-01"} -->
+
+§ 147. Verzeichnis der Bestrafungen.
+§ 147. (1) Die Austro Control GmbH hat ein Verzeichnis aller nach diesem Bundesgesetz rechtskräftig verhängten Strafen zu führen.
+(2) Der Landeshauptmann hat alle nach diesem Bundesgesetz rechtskräftig verhängten Strafen unter Angabe des Bestraften und Strafausmaßes der Austro Control GmbH mitzuteilen.
+
 ## § 148
 <!-- {"label":"§ 148","id":"NOR12145800","since":"1993-12-29"} -->
 
