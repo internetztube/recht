@@ -795,8 +795,8 @@ Ein festes Gehalt gebührt:
 
 Gehalt des Richteramtsanwärters
 § 67. Das Gehalt beträgt
-- 1. für Richteramtsanwärter ohne Prüfung 1 927,0 € und
-- 2. für Richteramtsanwärter mit Prüfung 1 979,5 €. § 66 Abs. 3 erster Satz ist anzuwenden.
+- 1. für Richteramtsanwärter ohne Prüfung 1 971,3 Euro und
+- 2. für Richteramtsanwärter mit Prüfung 2 025,0 Euro. § 66 Abs. 3 erster Satz ist anzuwenden.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40060469","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
@@ -805,22 +805,22 @@ Dienstzulage
 § 68. Eine ruhegenußfähige Dienstzulage gebührt folgenden Richtern im nachgenannten Ausmaß:
 1. Vorsteher eines Bezirksgerichtes, bei dem zumindest
 eine ganze Richterplanstelle und 0,6
-Richterplanstellenanteile systemisiert sind ........ 118,9 €,
+Richterplanstellenanteile systemisiert sind ........ 121,6 Euro,
 2. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-drei ganze Richterplanstellen systemisiert sind .... 174,4 €,
+drei ganze Richterplanstellen systemisiert sind .... 178,4 Euro,
 3. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-zehn ganze Richterplanstellen systemisiert sind .... 269,4 €,
+zehn ganze Richterplanstellen systemisiert sind .... 275,6 Euro,
 4. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-20 ganze Richterplanstellen systemisiert sind ...... 317,1 €,
-5. Vorsteher des Bezirksgerichtes Innere Stadt Wien ... 404,2 €,
-6. Vizepräsident eines Gerichtshofes erster Instanz ... 269,4 €,
+20 ganze Richterplanstellen systemisiert sind ...... 324,4 Euro,
+5. Vorsteher des Bezirksgerichtes Innere Stadt Wien ... 413,5 Euro,
+6. Vizepräsident eines Gerichtshofes erster Instanz ... 275,6 Euro,
 7. Präsident eines Gerichtshofes erster Instanz,
-soweit er nicht unter Z 8 angeführt ist ............ 744,9 €,
+soweit er nicht unter Z 8 angeführt ist ............ 762,0 Euro,
 8. a) Präsident des Landesgerichtes für
 Zivilrechtssachen Wien,
 b) Präsident des Landesgerichtes für Strafsachen
-Wien ............................................ 927,2 €,
-9. Vizepräsident eines Oberlandesgerichtes ............ 681,6 €.
+Wien ............................................ 948,5 Euro,
+9. Vizepräsident eines Oberlandesgerichtes ............ 697,3 Euro.
 
 ## § 68a
 <!-- {"label":"§ 68a","id":"NOR12116596","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -989,7 +989,8 @@ Berücksichtigung des Karenzurlaubes für zeitabhängige Rechte
   - a) zur Ausbildung des Richters für seine dienstliche Verwendung oder
   - b) zur Begründung eines Dienstverhältnisses zu einer Einrichtung der Europäischen Union oder zu einer sonstigen zwischenstaatlichen Einrichtung, der Österreich angehört, oder
   - c) zur Begründung eines Dienstverhältnisses gemäß §§ 3 oder 4 des Entwicklungshelfergesetzes, BGBl. Nr. 574/1983, oder
-  - d) zur Teilnahme an Partnerschaftsprojekten im Rahmen von Außenhilfsprogrammen der Europäischen Union (insbesondere so genannten Twinning-Projekten)
+  - d) zur Teilnahme an Partnerschaftsprojekten im Rahmen von Außenhilfsprogrammen der Europäischen Union (insbesondere so genannten Twinning-Projekten) oder
+  - e) zur Begründung eines Dienstverhältnisses zu einer anderen inländischen Gebietskörperschaft, zu einem inländischen Gemeindeverband oder zu einer vergleichbaren Einrichtung eines Staates, der oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes oder der Europäischen Union ist,
 gewährt worden ist: für alle von Z 2 erfassten Karenzurlaube insgesamt fünf Jahre, davon für allfällige von lit. a erfasste Karenzurlaube insgesamt höchstens drei Jahre.
 (3) In den Fällen des Abs. 2 Z 2 bedarf die Berücksichtigung für zeitabhängige Rechte eines Antrages. Ein solcher Antrag ist bei sonstiger Unwirksamkeit spätestens ein Jahr nach Beendigung des Karenzurlaubes zu stellen.
 (4) Zeiten eines früheren Karenzurlaubes, die für Rechte, die von der Dauer des Dienstverhältnisses abhängen, berücksichtigt worden sind, sind auf die Höchstdauer nach Abs. 2 Z 2 anzurechnen. Dies gilt nicht für berücksichtigte Zeiten eines Karenzurlaubes, der kraft Gesetzes eingetreten ist oder auf dessen Gewährung ein Rechtsanspruch bestanden hat.
@@ -1948,8 +1949,14 @@ Das in der Tabelle angeführte Mindestalter ist das gesetzliche Pensionsalter de
 ## § 166f
 <!-- {"label":"§ 166f","id":"NOR40060473","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Erholungsurlaub
-§ 166f. Ein bis zum 31. Dezember 2003 nicht verbrauchter Erholungsurlaub ist ab 1. Jänner 2005 derart in Stunden umzurechnen, dass jedem Tag des nicht verbrauchten Erholungsurlaubes acht Stunden entsprechen.
+**Erholungsurlaub**
+§ 166f. Ein bis zum 31. Dezember 2004 nicht verbrauchter Erholungsurlaub ist ab 1. Jänner 2005 derart in Stunden umzurechnen, dass jedem Tag des nicht verbrauchten Erholungsurlaubes acht Stunden entsprechen.
+
+## § 166g
+<!-- {"label":"§ 166g","id":"NOR40060474","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+
+**Übergangsbestimmung zur Dienstrechts-Novelle 2004**
+§ 166g. § 75a Abs. 2 Z 2 lit. e gilt nur für am 1. Jänner 2005 noch nicht beendete und nach dem 31. Dezember 2004 neu angetretene Karenzurlaube.
 
 ## § 167
 <!-- {"label":"§ 167","id":"NOR12116621","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -2025,7 +2032,7 @@ __________________________________________________
 
 Begünstigungen für ehemals politisch Verfolgte
 § 168a. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
-(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Richter mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 295,2 €.
+(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Richter mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 302,0 Euro.
 
 ## § 169
 <!-- {"label":"§ 169","id":"NOR40031358","since":"2001-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -2059,7 +2066,7 @@ Begünstigungen für ehemals politisch Verfolgte
 <!-- {"label":"§ 169a","id":"NOR40060477","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Dienstalterszulage der Richter der Gehaltsgruppen I bis III
-§ 169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 324,7 €. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 5 bis 8 sind auf diesen Zeitraum anzuwenden.
+§ 169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 332,2 Euro. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 5 bis 8 sind auf diesen Zeitraum anzuwenden.
 
 ## § 170
 <!-- {"label":"§ 170","id":"NOR40060478","since":"2005-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
@@ -2068,18 +2075,18 @@ Leistungsstrukturzulage für bestimmte Richter der
 Gehaltsgruppen I und II
 § 170. (1) Eine Leistungsstrukturzulage gebührt im nachgenannten Ausmaß:
 1. den Richtern der Gehaltsgruppe I
-in der Gehaltsstufe 10 ............................... 99,0 €,
-in der Gehaltsstufe 11 ............................... 91,2 €,
-in der Gehaltsstufe 12 ............................... 83,2 €,
-in der Gehaltsstufe 13 ............................... 75,4 €,
-in der Gehaltsstufe 14 ............................... 67,4 €,
-in der Gehaltsstufe 15 ............................... 59,5 €,
-in der Gehaltsstufe 16 ............................... 51,4 €,
+in der Gehaltsstufe 10 ........................ 101,3 Euro,
+in der Gehaltsstufe 11 ........................ 93,3 Euro,
+in der Gehaltsstufe 12 ........................ 85,1 Euro,
+in der Gehaltsstufe 13 ........................ 77,1 Euro,
+in der Gehaltsstufe 14 ........................ 69,0 Euro,
+in der Gehaltsstufe 15 ........................ 60,9 Euro,
+in der Gehaltsstufe 16 ........................ 52,6 Euro,
 2. den Richtern der Gehaltsgruppe II
-in der Gehaltsstufe 13 ............................... 71,3 €,
-in der Gehaltsstufe 14 ............................... 63,5 €,
-in der Gehaltsstufe 15 ............................... 55,5 €,
-in der Gehaltsstufe 16 ............................... 47,6 €.
+in der Gehaltsstufe 13 ........................ 72,9 Euro,
+in der Gehaltsstufe 14 ........................ 65,0 Euro,
+in der Gehaltsstufe 15 ........................ 56,8 Euro,
+in der Gehaltsstufe 16 ........................ 48,7 Euro.
 (2) Steht dem Richter die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 170a
