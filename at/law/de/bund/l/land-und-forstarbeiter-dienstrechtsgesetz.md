@@ -241,7 +241,7 @@ von
 § 27. Hat ein Dienstverhältnis, das auf unbestimmte Zeit eingegangen wurde, während der arbeitsschwachen Zeit gedauert, so darf es vom Dienstnehmer außer aus wichtigen Gründen, die seinen vorzeitigen Austritt rechtfertigen (§ 30), erst zum Abschluß der Erntearbeit (im Forstbetrieb: der Schlägerungs- und Bringungsarbeiten) unter Einhaltung der gesetzlichen Kündigungsfrist gekündigt werden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12104249","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
+<!-- {"label":"§ 28","id":"NOR12104538","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 Abfertigung
 § 28. (1) War der Dienstnehmer ununterbrochen durch eine bestimmte Zeitdauer beim Bund oder in demselben Betrieb beschäftigt, so gebührt ihm bei Auflösung des Dienstverhältnisses eine Abfertigung. Das Mindestausmaß der Abfertigung beträgt nach drei vollendeten Dienstjahren 12 vH des Jahresentgeltes und erhöht sich für jedes weitere vollendete Dienstjahr um 4 vH bis zum vollendeten 25. Dienstjahr. Ab dem vollendeten 40. Dienstjahr erhöht sich die Abfertigung für jedes weitere vollendete Dienstjahr um 3 vH.
@@ -249,7 +249,10 @@ Abfertigung
 (3) Der Anspruch auf Abfertigung besteht nicht, wenn der Dienstnehmer ohne wichtigen Grund vorzeitig austritt, wenn ihn ein Verschulden an der vorzeitigen Entlassung trifft oder wenn er selbst kündigt.
 (4) Der Anspruch auf Abfertigung bleibt erhalten, wenn
 - 1. Dienstnehmer bei Erreichen oder nach Überschreiten der für die (vorzeitige) Alterspension erforderlichen Altersgrenze oder
-- 2. Dienstnehmer spätestens drei Monate nach der Geburt eines eigenen Kindes, nach der Annahme eines Kindes, das das erste Lebensjahr noch nicht vollendet hat, an Kindes Statt oder nach der Übernahme eines solche Kindes in unentgeltliche Pflege (§ 15 Abs. 6 Z 2 MSchG oder § 2 Abs. 2 Z 2 des Eltern-Karenzurlaubsgesetzes - EKUG, BGBl. Nr. 651/ 1989), bei Inanspruchnahme eines Karenzurlaubes nach den §§ 15 bis 15b MSchG oder der §§ 2 bis 5 EKUG spätestens sechs Monate nach dessen Beendigung,
+- 2. Dienstnehmer
+  - a) spätestens drei Monate nach der Geburt eines eigenen Kindes, nach der Annahme eines Kindes, das das erste Lebensjahr noch nicht vollendet hat, an Kindes Statt oder nach der Übernahme eines solchen Kindes in unentgeltliche Pflege (§ 15 Abs. 6 Z 2 MSchG oder § 2 Abs. 2 Z 2 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989) oder
+  - b) bei Inanspruchnahme eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder den §§ 2 bis 5 und 9 EKUG spätestens sechs Monate nach dessen Beendigung oder
+  - c) während einer Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG
 das Dienstverhältnis auflösen. Die Abfertigung nach der Z 2 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor.
 (5) Wird das Dienstverhältnis durch den Tod des Dienstnehmers aufgelöst, so gebührt dessen gesetzlichen Erben, zu deren Erhaltung der Dienstnehmer im Zeitpunkt seines Todes gesetzlich verpflichtet war, eine Abfertigung nach Maßgabe der Abs. 1 und 2.
 
@@ -426,14 +429,14 @@ Anrechnungsbestimmungen
 (4) Fallen anrechenbare Zeiten zusammen, so sind sie für die Bemessung der Urlaubsdauer nur einmal zu berücksichtigen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12099463","since":"1980-07-01"} -->
+<!-- {"label":"§ 50","id":"NOR12104539","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 Verbrauch des Urlaubes
 § 50. (1) Der Zeitpunkt des Urlaubsantrittes ist zwischen dem Dienstgeber und dem Dienstnehmer unter Rücksichtnahme auf die Erfordernisse des Betriebes und die Erholungsmöglichkeit des Dienstnehmers zu vereinbaren. Diese Vereinbarung hat so zu erfolgen, daß der Urlaub möglichst bis zum Ende des Urlaubsjahres, in dem der Anspruch entstanden ist, verbraucht werden kann.
 (2) Für Zeiträume, während deren ein Dienstnehmer wegen Krankheit, Unglücksfall, Arbeitsunfall oder Berufskrankheit an der Dienstleistung verhindert ist oder während deren er sonst Anspruch auf Entgeltfortzahlung bei Entfall der Dienstleistung hat, darf der Urlaubsantritt nicht vereinbart werden, wenn diese Umstände bereits bei Abschluß der Vereinbarung bekannt waren. Geschieht dies dennoch, gilt der Zeitraum der Dienstverhinderung nicht als Urlaub.
 (3) Der Urlaub kann in zwei Teilen verbraucht werden, doch muß ein Teil mindestens sechs Werktage betragen.
 (4) Hat der Dienstnehmer in Betrieben, in denen ein für ihn zuständiger Betriebsrat errichtet ist, den von ihm gewünschten Zeitpunkt für den Antritt seines Urlaubes oder eines Urlaubsteiles in der Dauer von mindestens zwölf Werktagen dem Dienstgeber mindestens drei Monate vorher bekanntgegeben und kommt eine Einigung zwischen dem Dienstgeber und dem Dienstnehmer nicht zustande, so sind die Verhandlungen unter Beiziehung des Betriebsrates fortzusetzen. Kommt auch dann keine Einigung zustande, so kann der Dienstnehmer den Urlaub zu dem von ihm vorgeschlagenen Zeitpunkt antreten, es sei denn, der Dienstgeber hat während eines Zeitraumes, der nicht mehr als acht und nicht weniger als sechs Wochen vor dem vom Dienstnehmer vorgeschlagenen Zeitpunkt des Urlaubsantrittes liegen darf, wegen des Zeitpunktes des Urlaubsantrittes die Klage beim zuständigen Arbeitsgericht eingebracht.
-(5) Der Urlaubsanspruch verjährt nach Ablauf von zwei Jahren ab dem Ende des Urlaubsjahres, in dem er entstanden ist.
+(5) Der Urlaubsanspruch verjährt nach Ablauf von zwei Jahren ab dem Ende des Urlaubsjahres, in dem er entstanden ist. Diese Frist verlängert sich bei Inanspruchnahme eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG um jenen Zeitraum, der den Karenzurlaub um zehn Monate übersteigt.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12099464","since":"1980-07-01"} -->
@@ -462,7 +465,7 @@ Urlaubsentgelt
 § 53. Vereinbarungen zwischen Dienstgeber und Dienstnehmer, die für den Nichtverbrauch des Urlaubes Geld oder sonstige vermögenswerte Leistungen des Dienstgebers vorsehen, sind rechtsunwirksam.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12099467","since":"1980-07-01"} -->
+<!-- {"label":"§ 54","id":"NOR12104540","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 Urlaubsentschädigung
 § 54. (1) Dem Dienstnehmer gebührt eine Entschädigung in der Höhe des noch ausstehenden Urlaubsentgeltes, wenn das Dienstverhältnis nach Entstehung des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubes endet durch:
@@ -471,7 +474,13 @@ Urlaubsentschädigung
 - 3. Kündigung seitens des Dienstgebers, wenn die Kündigungsfrist weniger als drei Monate beträgt;
 - 4. Kündigung seitens des Dienstgebers, wenn die Kündigungsfrist mindestens drei Monate beträgt und der Urlaub während der Kündigungsfrist nicht verbraucht werden konnte oder dem Dienstnehmer der Urlaubsverbrauch während der Kündigungsfrist nicht zumutbar war;
 - 5. Zeitablauf, einvernehmliche Lösung oder Kündigung seitens des Dienstnehmers, wenn in diesen Fällen bereits mehr als die Hälfte des Urlaubsjahres verstrichen ist.
-(2) Eine Entschädigung im Sinne des Abs. 1 gebührt den Erben, wenn das Dienstverhältnis nach Entstehung des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubes durch den Tod des Dienstnehmers endet.
+(2) Endet das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubes während einer Teilzeitbeschäftigung gemäß § 15c MSchG oder § 8 EKUG durch
+- 1. Entlassung ohne Verschulden des Dienstnehmers,
+- 2. begründeten vorzeitigen Austritt des Dienstnehmers,
+- 3. Kündigung durch den Dienstgeber oder
+- 4. einvernehmliche Auflösung,
+so ist der Berechnung der Urlaubsentschädigung jene Arbeitszeit zugrunde zu legen, die in dem Urlaubsjahr, in dem der zu entschädigende Urlaubsanspruch entstanden ist, vom Dienstnehmer überwiegend zu leisten war.
+(3) Eine Entschädigung im Sinne des Abs. 1 gebührt den Erben, wenn das Dienstverhältnis nach Entstehung des Urlaubsanspruches, jedoch vor Verbrauch des Urlaubes durch den Tod des Dienstnehmers endet.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12099468","since":"1980-07-01"} -->
@@ -813,3 +822,20 @@ Vollziehung
 **Artikel III**
 **(Anm.: aus BGBl. Nr. 568/1981, zu BGBl. Nr. 280/1980)**
 Kollektivverträge, Arbeits- oder Dienstordnungen, Betriebsvereinbarungen und Einzeldienstverträge bleiben insoweit unberührt, als sie den Anspruch auf Abfertigung günstiger regeln als dieses Bundesgesetz.
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR12161529","since":"1990-07-01"} -->
+
+**Artikel XXIV**
+**Inkrafttreten und Vollziehung**
+**(Anm.: aus BGBl. Nr. 408/1990, zu §§ 28, 50, 54, BGBl. Nr. 280/1980)**
+(Anm.: Abs. 1 Inkrafttretensbestimmung)
+(Anm.: Abs. 2 betrifft das Landarbeitsgesetz 1984, BGBl. Nr. 287/1984)
+(3) Ansprüche nach diesem Bundesgesetz haben nur Eltern, Adoptiv- oder Pflegeeltern, wenn das Kind nach dem 30. Juni 1990 geboren wurde. Die Meldefristen für die Inanspruchnahme von Karenzurlauben oder von zu vereinbarenden Teilzeitbeschäftigungen verlängern sich nach Geburten, die zwischen dem 1. Juli 1990 und der Kundmachung dieses Bundesgesetzes erfolgen, um vier Wochen nach der Kundmachung dieses Bundesgesetzes. Ansprüche von Eltern, Adoptiv- oder Pflegeeltern, deren Kind vor dem 1. Juli 1990 geboren wurde, richten sich nach den gesetzlichen Bestimmungen, die unmittelbar vor ihrer Änderung durch dieses Bundesgesetz gegolten haben.
+(Anm.: Abs. 4 Inkrafttretensbestimmung)
+(Anm.: Abs. 5 betrifft das Gehaltsgesetz 1956 sowie die Bundesforste-Dienstordnung 1986)
+(Anm.: Abs. 6 betrifft das Vertragsbedienstetengesetz 1948, BGBl. Nr. 86/1948, sowie die Bundesforste-Dienstordnung 1986, BGBl. Nr. 298/1986)
+(Anm.: Abs. 7 betrifft das Allgemeine Sozialversicherungsgesetz, BGBl. Nr. 189/1955)
+(Anm.: Abs. 8 betrifft das Betriebshilfegesetz, BGBl. Nr. 359/1982)
+(Anm.: Abs. 9 Inkrafttretensbestimmung)
+(Anm.: Abs. 10 und 11 Vollziehungsklausel)
