@@ -32,9 +32,9 @@ language_status: "official"
 (3) Jeder politische Bezirk, in den Bundesländern Niederösterreich und Vorarlberg jeder Verwaltungsbezirk, und jede Stadt mit eigenem Statut bildet einen Stimmbezirk. In der Stadt Wien ist jeder Gemeindebezirk ein Stimmbezirk. Im Stimmbezirk werden die Wahlergebnisse der örtlichen Wahlen zusammengefaßt. Die Stimmbezirke der Landeswahlkreise werden in einem oder mehreren der gemäß § 3 NRWO eingerichteten Regionalwahlkreise entsprechend der Anlage 1 (Anm.: Anlage nicht darstellbar) der NRWO zusammengefaßt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12007270","since":"1971-02-25"} -->
+<!-- {"label":"§ 4","id":"NOR40045266","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
-§ 4. Wahlberechtigt sind alle Männer und Frauen, die am Stichtage (§ 1 Abs. 1) das Wahlrecht zum Nationalrat besitzen.
+§ 4. Wahlberechtigt sind alle Männer und Frauen, die am Tag der Wahl das Wahlrecht zum Nationalrat besitzen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12017059","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
@@ -58,27 +58,27 @@ language_status: "official"
 (10) Die Zahl der ausgestellten Wahlkarten ist nach Ablauf der im Abs. 4 vorgesehenen Frist im Weg der Bezirkswahlbehörde unverzüglich der Landeswahlbehörde bekanntzugeben (Sofortmeldung). Die Landeswahlbehörde hat die Zahl der in ihrem Bereich ausgestellten Wahlkarten ebenfalls unverzüglich, spätestens jedoch am Tag vor dem Wahltag der Bundeswahlbehörde mitzuteilen. Bei der Bekanntgabe der Zahl der Wahlkarten ist jeweils die Zahl der an im Ausland lebende Wahlberechtigte sowie die Zahl der für den zweiten Wahlgang ausgestellten Wahlkarten getrennt auszuweisen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12007271","since":"1971-02-25"} -->
+<!-- {"label":"§ 6","id":"NOR40045267","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
-§ 6. (1) Zum Bundespräsidenten kann nur gewählt werden, wer das Wahlrecht zum Nationalrat besitzt und vor dem 1. Jänner des Jahres der Wahl das 35. Lebensjahr überschritten hat.
+§ 6. (1) Zum Bundespräsidenten kann nur gewählt werden, wer das Wahlrecht zum Nationalrat besitzt und spätestens mit Ablauf des Tages der Wahl das 35. Lebensjahr vollendet hat.
 (2) Ausgeschlossen von der Wählbarkeit sind Mitglieder regierender Häuser oder solcher Familien, die ehemals regiert haben.
 (3) Eine Wiederwahl für die unmittelbar folgende Funktionsperiode ist nur einmal zulässig.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40021124","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 7","id":"NOR40045268","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
-§ 7. (1) Wahlvorschläge für die Wahl des Bundespräsidenten müssen der Bundeswahlbehörde spätestens am dreißigsten Tag vor dem Wahltag bis 17 Uhr vorgelegt werden; § 42 Abs. 1 NRWO ist sinngemäß anzuwenden. Den Wahlvorschlägen sind insgesamt 6 000 Unterstützungserklärungen nach Muster der Anlage 1 (Anm.: Anlage 1 nicht darstellbar) und Auslands-Unterstützungserklärungen nach Muster der Anlage 7 (Anm.: Anlage 7 nicht darstellbar) anzuschließen.
-(2) Die Unterstützungserklärung hat die Bestätigung der Gemeinde zu enthalten, daß die in der Erklärung genannte Person am Stichtag in der Wählerevidenz als wahlberechtigt eingetragen war. Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Erklärung genannte Person vor der zur Führung der Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zB Personalausweise, Pässe und Führerscheine) nachgewiesen hat, die Unterstützungserklärung die Angaben über Vor- und Familiennamen, Geburtsdatum und Wohnadresse sowie den Namen des zu unterstützenden Wahlwerbers enthält und die eigenhändige Unterschrift der die Unterstützungserklärung abgebenden Person entweder vor der Gemeindebehörde geleistet wurde oder gerichtlich oder notariell beglaubigt ist. Die Gemeinden sind verpflichtet, Unterstützungswilligen Drucksorten nach Muster der Anlage 1 (Anm.: Anlage 1 nicht darstellbar) ohne Einhebung von Verwaltungsabgaben, sonstigen Abgaben und Gebühren zur Verfügung zu stellen; hiebei haben sie ihnen allenfalls zur Verfügung stehende, auf den vom Unterstützungswilligen bezeichneten Wahlwerber lautende Drucksorten zu verwenden. Die Bestätigung auf einer Unterstützungserklärung ist unverzüglich auszufertigen.
-(3) Eine Gemeinde hat einem im Ausland wohnenden Wahlberechtigten auf Anforderung ein Formular einer Auslands-Unterstützungserklärung zu übermitteln; die Gemeinde hat in das Formular den Namen und das Geburtsdatum des Unterstützungswilligen einzutragen und durch Eintragung in die entsprechenden Rubriken zu bestätigen, daß der Unterstützungswillige am Stichtag in der Wählerevidenz als wahlberechtigt eingetragen ist.
-(4) Ein im Ausland lebender Wahlberechtigter kann einen Wahlvorschlag unterstützen, in dem er bei einer österreichischen Vertretungsbehörde persönlich erscheint, seine Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zB Personalausweise, Pässe und Führerscheine) nachweist und eine Auslands-Unterstützungserklärung, die eine Bestätigung gemäß Abs. 3 aufweist, eigenhändig unterschreibt.
+§7. (1) Wahlvorschläge für die Wahl des Bundespräsidenten müssen der Bundeswahlbehörde spätestens am dreißigsten Tag vor dem Wahltag bis 17 Uhr vorgelegt werden; §42 Abs.1 NRWO ist sinngemäß anzuwenden. Den Wahlvorschlägen sind insgesamt 6000 Unterstützungserklärungen nach Muster der Anlage 1 (Anm.: Anlage 1 nicht darstellbar) und Auslands-Unterstützungserklärungen nach Muster der Anlage 7 (Anm.: Anlage 7 nicht darstellbar) anzuschließen.
+(2) Die Unterstützungserklärung hat die Bestätigung der Gemeinde zu enthalten, dass die in der Erklärung genannte Person am Stichtag in der Wählerevidenz eingetragen und wahlberechtigt (§21 Abs.1 NRWO) war. Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Erklärung genannte Person vor der zur Führung der Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zB Personalausweise, Pässe und Führerscheine) nachgewiesen hat, die Unterstützungserklärung die Angaben über Vor- und Familiennamen, Geburtsdatum und Wohnadresse sowie den Namen des zu unterstützenden Wahlwerbers enthält und die eigenhändige Unterschrift der die Unterstützungserklärung abgebenden Person entweder vor der Gemeindebehörde geleistet wurde oder gerichtlich oder notariell beglaubigt ist. Die Gemeinden sind verpflichtet, Unterstützungswilligen Drucksorten nach Muster der Anlage 1 (Anm.: Anlage 1 nicht darstellbar) ohne Einhebung von Verwaltungsabgaben, sonstigen Abgaben und Gebühren zur Verfügung zu stellen; hiebei haben sie ihnen allenfalls zur Verfügung stehende, auf den vom Unterstützungswilligen bezeichneten Wahlwerber lautende Drucksorten zu verwenden. Die Bestätigung auf einer Unterstützungserklärung ist unverzüglich auszufertigen.
+(3) Eine Gemeinde hat einem im Ausland wohnenden Wahlberechtigten auf Anforderung ein Formular einer Auslands-Unterstützungserklärung zu übermitteln; die Gemeinde hat in das Formular den Namen und das Geburtsdatum des Unterstützungswilligen einzutragen und durch Eintragung in die entsprechenden Rubriken zu bestätigen, dass der Unterstützungswillige am Stichtag in der Wählerevidenz eingetragen und wahlberechtigt (§21 Abs.1 NRWO) ist.
+(4) Ein im Ausland lebender Wahlberechtigter kann einen Wahlvorschlag unterstützen, in dem er bei einer österreichischen Vertretungsbehörde persönlich erscheint, seine Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zB Personalausweise, Pässe und Führerscheine) nachweist und eine Auslands-Unterstützungserklärung, die eine Bestätigung gemäß Abs.3 aufweist, eigenhändig unterschreibt.
 (5) Für jede Wahl darf für eine Person nur einmal eine Bestätigung entweder auf einer Unterstützungserklärung oder auf einer Auslands-Unterstützungserklärung ausgestellt werden.
-(6) Eine österreichische Vertretungsbehörde hat auf einer vollständig ausgefüllten und mit der Bestätigung einer Gemeinde nach Abs. 3 versehenen Auslands-Unterstützungserklärung gegebenenfalls zu bestätigen, daß der Unterstützungswillige die Unterstützungserklärung vor der Behörde eigenhändig unterschrieben hat.
+(6) Eine österreichische Vertretungsbehörde hat auf einer vollständig ausgefüllten und mit der Bestätigung einer Gemeinde nach Abs.3 versehenen Auslands-Unterstützungserklärung gegebenenfalls zu bestätigen, daß der Unterstützungswillige die Unterstützungserklärung vor der Behörde eigenhändig unterschrieben hat.
 (7) Der Wahlvorschlag hat zu enthalten:
 - 1. Vor- und Familiennamen, Geburtsdatum, Geburtsort, Beruf und Wohnort des Wahlwerbers;
 - 2. die Erklärung des Wahlwerbers, daß er der Aufnahme in den Wahlvorschlag zustimmt;
 - 3. die Bezeichnung eines zustellungsbevollmächtigten Vertreters, der ermächtigt ist, die Unterzeichner des Wahlvorschlages zu vertreten, sowie seiner Stellvertreter.
-(8) Dem Wahlvorschlag müssen ferner Bestätigungen der Gemeinde beiliegen, daß der zustellungsbevollmächtigte Vertreter und sein Stellvertreter am Stichtag in der Wählerevidenz als wahlberechtigt eingetragen waren. Sind sie Unterstützer des Wahlvorschlages, so entfallen diese Bestätigungen. Abs. 1 vorletzter und letzter Satz gelten sinngemäß.
-(9) Gleichzeitig mit der Überreichung des Wahlvorschlages (Abs. 1) hat der zustellungsbevollmächtigte Vertreter des Wahlvorschlages bei der Bundeswahlbehörde einen Beitrag zu den Kosten des Wahlverfahren in der Höhe von 3 600 Euro bar zu erlegen. Anstelle des Barerlags kann auch die Vorlage eines Zahlungsbelegs treten, aus dem die Einzahlung des Kostenbeitrags auf ein Konto des Bundesministeriums für Inneres hervorgeht. Wird der Kostenbeitrag nicht erlegt, so gilt der Wahlvorschlag als nicht eingebracht.
+(8) Dem Wahlvorschlag müssen ferner Bestätigungen der Gemeinde beiliegen, dass der zustellungsbevollmächtigte Vertreter und sein Stellvertreter am Stichtag in der Wählerevidenz eingetragen und wahlberechtigt (§21 Abs.1 NRWO) waren. Sind sie Unterstützer des Wahlvorschlages, so entfallen diese Bestätigungen. Abs.1 vorletzter und letzter Satz gelten sinngemäß.
+(9) Gleichzeitig mit der Überreichung des Wahlvorschlages (Abs.1) hat der zustellungsbevollmächtigte Vertreter des Wahlvorschlages bei der Bundeswahlbehörde einen Beitrag zu den Kosten des Wahlverfahren in der Höhe von 3 600Euro bar zu erlegen. Anstelle des Barerlags kann auch die Vorlage eines Zahlungsbelegs treten, aus dem die Einzahlung des Kostenbeitrags auf ein Konto des Bundesministeriums für Inneres hervorgeht. Wird der Kostenbeitrag nicht erlegt, so gilt der Wahlvorschlag als nicht eingebracht.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12017062","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
@@ -123,7 +123,7 @@ language_status: "official"
 (6) Die Aushändigung eines weiteren amtlichen Stimmzettels ist in jedem Fall im Abstimmungsverzeichnis festzuhalten.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40021125","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 11","id":"NOR40045269","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
 § 11. (1) Bei der Wahl des Bundespräsidenten werden amtliche Stimmzettel verwendet.
 (2) Der amtliche Stimmzettel hat die Vor- und Familiennamen der Wahlwerber der behördlich veröffentlichten Wahlvorschläge in der nach § 9 Abs. 1 bestimmten Reihenfolge sowie Rubriken mit einem Kreis, im übrigen aber die aus dem Muster der Anlage 2 (Anm.: Anlage nicht darstellbar) ersichtlichen Angaben zu enthalten. Hat die Bundeswahlbehörde die Namen von weiblichen Wahlwerbern veröffentlicht, so ist der amtliche Stimmzettel hinsichtlich der weiblichen Form der Funktionsbezeichnung „Bundespräsident” anzupassen. Der amtliche Stimmzettel darf nur auf Anordnung der Bundeswahlbehörde hergestellt werden.
@@ -132,7 +132,7 @@ language_status: "official"
 (5) Die Größe der amtlichen Stimmzettel hat sich nach der Anzahl der Wahlwerber zu richten und hat zumindest dem Format DIN A5 zu entsprechen. Bei Stimmzetteln nach Abs. 2 ist für alle Wahlwerber die gleiche Größe der Rechtecke und der Druckbuchstaben zu verwenden. Die Farbe aller Druckbuchstaben hat einheitlich schwarz zu sein, und die Trennungslinie der Rechtecke und der Kreise haben in gleicher Stärke ausgeführt zu sein.
 (6) Die Bundeswahlbehörde hat die amtlichen Stimmzettel den Sprengelwahlbehörden in Wien über die Landeswahlbehörde, den Gemeinde- und Sprengelwahlbehörden außerhalb Wiens über die Bezirkshauptmannschaften und Gemeinden, bei Städten mit eigenem Statut über diese, entsprechend der endgültigen Zahl der Wahlberechtigten im Bereich der Wahlbehörde zusätzlich einer Reserve von 15%, bei einem zweiten Wahlgang von 25%, zu übermitteln. Eine weitere Reserve von 5% ist den Bezirksverwaltungsbehörden für einen allfälligen zusätzlichen Bedarf der Wahlbehörden am Wahltag zur Verfügung zu stellen. Die amtlichen Stimmzettel sind jeweils gegen eine Empfangsbestätigung in zweifacher Ausfertigung auszufolgen; hiebei ist eine Ausfertigung für den Übergeber, die zweite Ausfertigung für den Übernehmer bestimmt.
 (7) Wer unbefugt amtliche Stimmzettel oder wer dem amtlichen Stimmzettel gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt, begeht eine Verwaltungsübertretung und ist, wenn darin keine strenger zu bestrafende Handlung gelegen ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen. Hiebei können unbefugt hergestellte amtliche Stimmzettel oder Stimmzettel, die dem amtlichen Stimmzettel gleichen oder ähnlich sind, für verfallen erklärt werden, ohne Rücksicht darauf, wem sie gehören.
-(8) Der Strafe nach Abs. 5 unterliegt auch, wer unbefugt amtliche Stimmzettel, die zur Ausgabe für die Wahl bestimmt sind, auf irgendeine Weise kennzeichnet.
+(8) Der Strafe nach Abs. 7 unterliegt auch, wer unbefugt amtliche Stimmzettel, die zur Ausgabe für die Wahl bestimmt sind, auf irgendeine Weise kennzeichnet.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12017067","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
@@ -269,9 +269,9 @@ fest. Diese Feststellung ist zugleich mit der Kundmachung gemäß § 21 zu verla
 § 26. Mit der Wahl des Bundespräsidenten darf eine andere Wahl oder eine Volksabstimmung nicht verbunden werden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40042615","since":"2003-08-13","amended_by":"BGBl. I Nr. 54/2003"} -->
+<!-- {"label":"§ 27","id":"NOR40045270","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
-§ 27. Mit der Vollziehung dieses Bundesgesetzes ist, soweit dieses Bundesgesetz nicht Anderes bestimmt, der Bundesminister für Inneres, hinsichtlich der §§ 5a, 7 Abs. 6 und 10 Abs. 3 bis 9 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung betraut. Die Vollziehung des § 24 fällt bezüglich der Stempelgebühren in die Zuständigkeit des Bundesministers für Finanzen.
+§ 27. Mit der Vollziehung dieses Bundesgesetzes ist, soweit dieses Bundesgesetz nicht Anderes bestimmt, der Bundesminister für Inneres, hinsichtlich der §§ 5a, 7 Abs. 6 und 10 Abs. 3 bis 9 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung betraut. Die Vollziehung des § 24 fällt in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40045271","since":"2003-10-29","amended_by":"BGBl. I Nr. 90/2003"} -->
@@ -281,9 +281,9 @@ fest. Diese Feststellung ist zugleich mit der Kundmachung gemäß § 21 zu verla
 (3) § 4, § 6 Abs. 1, § 7 Abs. 2 erster Satz, Abs. 3 und Abs. 8, § 11 Abs. 8 und § 27 letzter Satz sowie die Anlagen 1 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2003 treten mit 1. Jänner 2004 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12017078","since":"1999-01-01","amended_by":"BGBl. I Nr. 159/1998"} -->
+<!-- {"label":"Anl. 1","id":"NOR40045272","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
-Anlage 1
+**Anlage 1**
 (Anm.: Anlage (Formular) nicht darstellbar, es wird daher auf die
 gedruckte Form des BGBl. verwiesen.)
 
@@ -340,7 +340,7 @@ eintragen!
 Ob ein zweiter Wahlgang stattfindet und - gegebenenfalls - welche Bewerber in die engere Wahl gekommen sind, erfahren Sie unter der österreichischen Telefonnummer +43XXXXXX, über das Internet (http://XXXXXXX) oder bei Ihrer österreichischen Vertretungsbehörde im Ausland.
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR12017082","since":"1998-10-21","amended_by":"BGBl. I Nr. 159/1998"} -->
+<!-- {"label":"Anl. 7","id":"NOR40045273","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
 Anlage 7
 (Anm.: Anlage (Formular) nicht darstellbar, es wird daher auf die

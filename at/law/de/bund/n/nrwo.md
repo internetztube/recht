@@ -241,13 +241,13 @@ Bundeswahlbehörde
 (5) Der Gebührenaufwand für die Mitglieder der Wahlbehörden ist von der Gebietskörperschaft zu tragen, die für den Aufwand des Amtes aufzukommen hat, dem gemäß § 7 Abs. 2 die Zuweisung der für die Wahlbehörden notwendigen Hilfskräfte und Hilfsmittel obliegt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12013918","since":"1993-05-01"} -->
+<!-- {"label":"§ 21","id":"NOR40045234","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
 II. HAUPTSTÜCK
 Wahlrecht, Erfassung der Wahlberechtigten
 1. Abschnitt
 Wahlrecht
-§ 21. (1) Wahlberechtigt sind alle Männer und Frauen, die die österreichische Staatsbürgerschaft besitzen, vor dem 1. Jänner des Jahres der Wahl das 18. Lebensjahr vollendet haben und vom Wahlrecht nicht ausgeschlossen sind.
+§ 21. (1) Wahlberechtigt sind alle Männer und Frauen, die die österreichische Staatsbürgerschaft besitzen, spätestens mit Ablauf des Tages der Wahl das 18. Lebensjahr vollendet haben und vom Wahlrecht nicht ausgeschlossen sind.
 (2) Ob die Voraussetzungen nach Abs. 1 zutreffen, ist, abgesehen vom Wahlalter, nach dem Stichtag (§ 1 Abs. 2) zu beurteilen.
 
 ## § 22
@@ -260,14 +260,14 @@ Wahlrecht
 (2) Ist nach anderen gesetzlichen Bestimmungen der Eintritt von Rechtsfolgen ausgeschlossen, sind die Rechtsfolgen erloschen oder sind dem Verurteilten alle Rechtsfolgen oder der Ausschluß vom Wahlrecht nachgesehen worden, so ist er auch vom Wahlrecht nicht ausgeschlossen. Der Ausschluß vom Wahlrecht tritt ferner nicht ein, soweit das Gericht die Strafe bedingt nachgesehen hat. Wird die bedingte Nachsicht widerrufen, so tritt mit dem Tag der Rechtskraft dieses Beschlusses der Ausschluß vom Wahlrecht ein.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12013920","since":"1993-05-01"} -->
+<!-- {"label":"§ 23","id":"NOR40045235","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
 **3. Abschnitt**
 **Erfassung der Wahlberechtigten**
 **Wählerverzeichnisse**
-§ 23. (1) Die Wahlberechtigten sind in Wählerverzeichnisse einzutragen. Für die Wählerverzeichnisse ist das Muster in Anlage 2 zu verwenden.
+§ 23. (1) Die Wahlberechtigten (§ 21 Abs. 1) sind in Wählerverzeichnisse einzutragen. Für die Wählerverzeichnisse ist das Muster in Anlage 2 zu verwenden.
 (2) Die Anlegung der Wählerverzeichnisse obliegt den Gemeinden im übertragenen Wirkungsbereich des Bundes.
-(3) Die Wählerverzeichnisse sind von den Gemeinden auf Grund der Wählerevidenz anzulegen.
+(3) Die Wählerverzeichnisse sind von den Gemeinden unter Bedachtnahme auf § 21 Abs. 1 auf Grund der Wählerevidenz anzulegen.
 (4) Die Wählerverzeichnisse sind in Gemeinden, die nicht in Wahlsprengel eingeteilt sind, nach dem Namensalphabet der Wahl- und Stimmberechtigten, wenn aber eine Gemeinde in Wahlsprengel eingeteilt ist, nach Wahlsprengeln und gegebenenfalls nach Ortschaften, Straßen und Hausnummern anzulegen.
 
 ## § 24
@@ -404,23 +404,25 @@ Anspruch auf Ausstellung einer Wahlkarte
 (4) Ob und in welcher Weise für Wahlkartenwähler besondere Wahllokale zu bestimmen sind, ist in den §§ 56, 72 und 73 angeordnet. Über die Ausübung der Wahl durch Wahlkartenwähler enthalten die §§ 60, 68, 70 und 82 die näheren Vorschriften.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12013938","since":"1993-05-01"} -->
+<!-- {"label":"§ 41","id":"NOR40045236","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
 III. HAUPTSTÜCK
 Wählbarkeit, Wahlbewerbung
 1. Abschnitt
 Wählbarkeit
-§ 41. Wählbar sind alle Männer und Frauen, die am Stichtag die österreichische Staatsbürgerschaft besitzen, vor dem 1. Jänner des Jahres der Wahl das 19. Lebensjahr vollendet haben und vom Wahlrecht nicht ausgeschlossen sind.
+§ 41. Wählbar sind alle Männer und Frauen, die am Stichtag die österreichische Staatsbürgerschaft besitzen, spätestens mit Ablauf des Tages der Wahl das 19. Lebensjahr vollendet haben und vom Wahlrecht nicht ausgeschlossen sind.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12017550","since":"1999-06-25","amended_by":"BGBl. I Nr. 90/1999"} -->
+<!-- {"label":"§ 42","id":"NOR40045237","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
 **2. Abschnitt**
 **Wahlbewerbung**
 **Einbringung, erste Überprüfung und Unterstützung der Landeswahlvorschläge**
 § 42. (1) Eine wahlwerbende Partei hat ihren Wahlvorschlag für das erste und zweite Ermittlungsverfahren (Landeswahlvorschlag) spätestens am siebenunddreißigsten Tag vor dem Wahltag bis 17 Uhr der Landeswahlbehörde vorzulegen; § 122 ist nicht anzuwenden. Der Landeswahlleiter hat nach sofortiger Überprüfung des Landeswahlvorschlages auf offensichtliche Mängel auf diesem den Tag und die Uhrzeit seines Einlangens zu vermerken. Fallen dem Landeswahlleiter an einem rechtzeitig vorgelegten Landeswahlvorschlag offensichtliche Mängel auf, so hat der Landeswahlleiter der wahlwerbenden Partei über ihr Verlangen die Möglichkeit zur Verbesserung einzuräumen, wobei die Wiedervorlage des verbesserten Landeswahlvorschlages gleichfalls innerhalb der für die Einbringung von Landeswahlvorschlägen vorgeschriebenen Frist erfolgen muß, und erst danach den Eingangsvermerk anzubringen.
-(2) Der Landeswahlvorschlag muß von wenigstens drei Mitgliedern des Nationalrates unterschrieben oder von Personen, die am Stichtag in einer Gemeinde des Landeswahlkreises als wahlberechtigt in der Wählerevidenz eingetragen waren, unterstützt sein, und zwar in den Landeswahlkreisen Burgenland und Vorarlberg von je 100, in den Landeswahlkreisen Kärnten, Salzburg und Tirol von je 200, in den Landeswahlkreisen Oberösterreich und Steiermark von je 400 und in den Landeswahlkreisen Niederösterreich und Wien von je 500 Personen. Hierbei sind dem Landeswahlvorschlag die nach Muster Anlage 4 ausgefüllten und gemäß Abs. 3 eigenhändig unterfertigten Unterstützungserklärungen anzuschließen.
-(3) Die Unterstützungserklärung hat die Bestätigung der Gemeinde zu enthalten, daß die in der Erklärung genannte Person am Stichtag in der Wählerevidenz als wahlberechtigt eingetragen war. Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Erklärung genannte Person vor der zur Führung der Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zum Beispiel Reisepaß, Personalausweis, Führerschein, Postausweis) nachgewiesen hat, die Unterstützungserklärung die Angaben über Vor- und Familiennamen, Geburtsdatum und Wohnadresse sowie den Namen der zu unterstützenden wahlwerbenden Partei enthält und die eigenhändige Unterschrift der in der Unterstützungserklärung genannten Person entweder vor der Gemeindebehörde geleistet wurde oder gerichtlich oder notariell beglaubigt ist.
+(2) Der Landeswahlvorschlag muss von wenigstens drei Mitgliedern des Nationalrates unterschrieben oder von Personen, die am Stichtag in einer Gemeinde des Landeswahlkreises in der Wählerevidenz eingetragen und wahlberechtigt (§ 21 Abs. 1) waren, unterstützt sein, und zwar in den Landeswahlkreisen Burgenland und Vorarlberg von je 100, in den Landeswahlkreisen Kärnten, Salzburg und Tirol von
+je 200, in den Landeswahlkreisen Oberösterreich und Steiermark von
+je 400 und in den Landeswahlkreisen Niederösterreich und Wien von je 500 Personen. Hierbei sind dem Landeswahlvorschlag die nach Muster Anlage 4 (Anm.: Anlage 4 nicht darstellbar) ausgefüllten und gemäß Abs. 3 eigenhändig unterfertigten Unterstützungserklärungen anzuschließen.
+(3) Die Unterstützungserklärung hat die Bestätigung der Gemeinde zu enthalten, dass die in der Erklärung genannte Person am Stichtag in der Wählerevidenz eingetragen und wahlberechtigt (§ 21 Abs. 1) war. Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Erklärung genannte Person vor der zur Führung der Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zum Beispiel Reisepass, Personalausweis, Führerschein, Postausweis) nachgewiesen hat, die Unterstützungserklärung die Angaben über Vor- und Familiennamen, Geburtsdatum und Wohnadresse sowie den Namen der zu unterstützenden wahlwerbenden Partei enthält und die eigenhändige Unterschrift der in der Unterstützungserklärung genannten Person entweder vor der Gemeindebehörde geleistet wurde oder gerichtlich oder notariell beglaubigt ist.
 (4) Die Gemeinden sind verpflichtet, eine Bestätigung gemäß Abs. 3 unverzüglich und ohne Einhebung von Verwaltungsabgaben, sonstigen Abgaben oder Gebühren auszufertigen. Eine solche Bestätigung darf für eine Person nur einmal ausgestellt werden.
 
 ## § 43
@@ -1288,11 +1290,11 @@ Anlage 3
 gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12014030","since":"1993-05-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR40045239","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
 
 Anlage 4
 --------
-(Anm.: Anlage 4 nicht darstellbar, es wird auf die gedruckte Form des BGBl. verwiesen)
+(Anm.: Anlage 4 (Muster) nicht darstellbar)
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR12014031","since":"1993-05-01"} -->
