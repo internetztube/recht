@@ -21,14 +21,14 @@ language_status: "official"
 § 1. Rechtspfleger sind Gerichtsbeamte, denen als Organen des Bundes auf Grund der Bestimmungen dieses Bundesgesetzes die Besorgung von Geschäften der Gerichtsbarkeit übertragen ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12033895","since":"1986-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12035619","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 **Arbeitsgebiete**
 § 2. Ein Gerichtsbeamter kann für eines oder mehrere der folgenden Arbeitsgebiete zum Rechtspfleger bestellt werden:
 - 1. Zivilprozeß- und Exekutionssachen;
 - 2. Verlassenschafts- und Pflegschaftssachen sowie Angelegenheiten des Gerichtserlages und der Einziehung gerichtlicher Verwahrnisse;
 - 3. Grundbuchs- und Schiffsregistersachen;
-- 4. Sachen des Handels- und des Genossenschaftsregisters.
+- 4. Sachen des Firmenbuchs.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12033896","since":"1986-01-01"} -->
@@ -136,13 +136,15 @@ language_status: "official"
 (2) Der Gerichtsbeamte hat die Urkunde, mit der ihm die Befugnis zur Besorgung von Geschäften der Gerichtsbarkeit übertragen wurde, binnen drei Tagen nach Zustellung des Bescheides im Dienstweg dem Bundesministerium für Justiz zurückzustellen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12033909","since":"1986-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR12035620","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 **II. ABSCHNITT**
 **Wirkungskreis des Rechtspflegers**
 **Gemeinsame Bestimmungen**
 § 16. (1) Jeder Wirkungskreis (§§ 17 bis 22) umfaßt:
-- 1. die Durchführung des Mahnverfahrens, einschließlich der Zurückweisung der Klage, bis die Anordnung einer Tagsatzung erforderlich wird;
+- 1. die Durchführung
+  - a) des Mahnverfahrens, einschließlich der Zurückweisung der Klage, bis die Anordnung einer Tagsatzung erforderlich wird, sowie
+  - b) von Kraftloserklärungsverfahren bis zur Erhebung eines Widerspruchs oder einer vergleichbaren Verfahrenshandlung;
 - 2. die Bestätigung der Rechtskraft und der Vollstreckbarkeit der gerichtlichen Entscheidungen im jeweiligen Wirkungskreis sowie von richterlichen Entscheidungen im jeweiligen Arbeitsgebiet;
 - 3. die Aufhebung einer von einem Rechtspfleger erteilten Bestätigung der Rechtskraft und der Vollstreckbarkeit;
 - 4. die Entscheidung über Anträge auf Bewilligung der Verfahrenshilfe, wenn sie für ein Verfahren vor dem Rechtspfleger begehrt wird;
@@ -229,23 +231,26 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 (2) Der Wirkungskreis in Schiffsregistersachen umfaßt die Geschäfte des Seeschiffahrts-, Binnenschiffahrts- und Schiffbauregisters.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12033915","since":"1986-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR12035621","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
-**Wirkungskreis in Sachen des Handels- und des Genossenschaftsregisters**
-§ 22. (1) Der Wirkungskreis in Sachen des Handels- und des Genossenschaftsregisters umfaßt:
-- 1. alle mit der Führung des Handelsregisters A und B sowie des Genossenschaftsregisters zusammenhängenden Geschäfte;
-- 2. das Einschreiten gemäß den §§ 140 und 141 des Gesetzes über die Angelegenheiten der freiwilligen Gerichtsbarkeit.
+**Wirkungskreis in Sachen des Firmenbuchs**
+§ 22. (1) Der Wirkungskreis in Sachen des Firmenbuchs umfaßt alle mit seiner Führung zusammenhängenden Geschäfte.
 (2) Dem Richter bleiben vorbehalten:
-- 1. der Beschluß auf die erste Eintragung im Handelsregister B und im Genossenschaftsregister, soweit sich diese nicht auf die Zweigniederlassung einer inländischen Gesellschaft oder Genossenschaft bezieht;
+- 1. der Beschluß über die erste Eintragung
+  - a) der im § 2 Z 6, 8, 9 und 11 FBG genannten Rechtsträger, soweit sich die Eintragung nicht auf die Zweigniederlassung des Rechtsträgers bezieht;
+  - b) einer Gesellschaft mit beschränkter Haftung mit einem Stammkapital ab einer Million Schilling;
+  - c) einer Zweigniederlassung einer ausländischen Gesellschaft mit beschränkter Haftung;
 - 2. Beschlüsse über die Eintragungen
-  - a) von Änderungen einer Satzung, eines Gesellschaftsvertrages und eines Genossenschaftsvertrages,
+  - a) von Änderungen einer Satzung, eines Gesellschaftsvertrags und eines Genossenschaftsvertrags,
   - b) der Auflösung von Kapitalgesellschaften, Genossenschaften und Versicherungsvereinen auf Gegenseitigkeit, ausgenommen die Fälle, in denen die Auflösung schon auf Grund gesetzlicher Vorschriften erfolgt ist,
-  - c) der Nichtigkeit von Hauptversammlungs-, Generalversammlungs- und Gesellschafterbeschlüssen sowie von Beschlüssen des obersten Organs eines Versicherungsvereins auf Gegenseitigkeit, sofern diese Eintragung beim Registergericht der Hauptniederlassung (des Sitzes) oder beim Registergericht der Zweigniederlassung einer ausländischen Kapitalgesellschaft vorzunehmen ist;
-- 3. die im Gesellschaftsrecht vorgesehenen Fälle der gerichtlichen Bestellung und Abberufung von gesetzlichen Vertretern, von besonderen Vertretern, von Aufsichtsratsmitgliedern, von Gründungs-, Sonder- und Abschlußprüfern, von Revisoren und von Liquidatoren (Abwicklern);
-- 4. Maßnahmen auf Grund von Anträgen auf Eintragung in das Handels- und Genossenschaftsregister im Zusammenhang mit
-  - a) Verschmelzungen und Vermögensübertragungen nach dem neunten Teil des AktG 1965, nach dem § 96 des Gesetzes über Gesellschaften mit beschränkter Haftung, RGBl. Nr. 58/1906, und nach dem Genossenschaftsverschmelzungsgesetz, BGBl. Nr. 223/1980, §§ 59, 60 VAG, BGBl. Nr. 569/1978,
-  - b) Umwandlungen nach dem elften Teil des AktG 1965 und nach dem Bundesgesetz über die Umwandlung von Handelsgesellschaften, BGBl. Nr. 187/1954, § 61 VAG, BGBl. Nr. 569/1978,
-  - c) Angelegenheiten nach dem Strukturverbesserungsgesetz, BGBl. Nr. 69/1969.
+  - c) der Nichtigkeit von Hauptversammlungs-, Generalversammlungs- und Gesellschafterbeschlüssen sowie von Beschlüssen des obersten Organs eines Versicherungsvereins auf Gegenseitigkeit;
+- 3. die Entscheidung über die gerichtliche Bestellung und Abberufung von
+  - a) gesetzlichen Vertretern, besonderen Vertretern und Aufsichtsratsmitgliedern;
+  - b) Gründungs-, Sonder- oder Abschlußprüfern, Revisoren und Abwicklern (Liquidatoren), wenn die Entscheidung nicht ausschließlich die Auswahl einer bestimmten Person betrifft;
+- 4. Maßnahmen auf Grund von Anmeldungen auf Eintragung in das Firmenbuch im Zusammenhang mit
+  - a) Verschmelzungen und Vermögensübertragungen nach dem neunten und zehnten Teil des AktG, nach § 96 GmbHG, nach dem Genossenschaftsverschmelzungsgesetz und nach den §§ 59, 60 VAG,
+  - b) Umwandlungen nach dem elften Teil des AktG, nach dem Bundesgesetz über die Umwandlung von Handelsgesellschaften und nach § 61 VAG,
+  - c) Angelegenheiten nach dem Strukturverbesserungsgesetz.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12033916","since":"1986-01-01"} -->
@@ -401,10 +406,10 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 § 42. Hat der Rechtspflegeranwärter die Prüfung nicht bestanden, kann er nach neuerlicher Teilnahme am Lehrgang die Prüfung wiederholen; eine zweite Wiederholung ist nicht zulässig.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12033936","since":"1986-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR12035622","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
-**Übertragung der Abhaltung von Arbeitsgebietslehrgängen für Sachen des Handels- und des Genossenschaftsregisters**
-§ 43. (1) Der Bundesminister für Justiz kann den Präsidenten des Oberlandesgerichtes mit der Abhaltung eines Arbeitsgebietslehrganges für Sachen des Handels- und des Genossenschaftsregisters beauftragen, wenn als Teilnehmer des Lehrganges nur Rechtspflegeranwärter des betreffenden Oberlandesgerichtssprengels in Betracht kommen oder wenn andere dienstliche Gründe die Übertragung notwendig machen.
+**Übertragung der Abhaltung von Arbeitsgebietslehrgängen für Sachen des Firmenbuchs**
+§ 43. (1) Der Bundesminister für Justiz kann den Präsidenten des Oberlandesgerichtes mit der Abhaltung eines Arbeitsgebietslehrganges für Sachen des Firmenbuchs beauftragen, wenn als Teilnehmer des Lehrganges nur Rechtspflegeranwärter des betreffenden Oberlandesgerichtssprengels in Betracht kommen oder wenn andere dienstliche Gründe die Übertragung notwendig machen.
 (2) Bei derartigen Lehrgängen hat die ansonst dem Bundesminister für Justiz übertragenen Aufgaben der Präsident des Oberlandesgerichtes wahrzunehmen; dies jedoch vorbehaltlich der Ausstellung des Diploms nach § 41 Abs. 6.
 
 ## § 44
@@ -424,12 +429,12 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 (3) Das Bundesgesetz vom 4. Juli 1962, BGBl. Nr. 180, betreffend die Besorgung gerichtlicher Geschäfte durch Rechtspfleger (Rechtspflegergesetz), zuletzt geändert durch das Bundesgesetz BGBl. Nr. 136/1983, wird aufgehoben.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12033939","since":"1986-01-01"} -->
+<!-- {"label":"§ 46","id":"NOR12035623","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
 **Übergangsvorschriften**
 § 46. (1) Der im § 23 vorgesehenen Gerichtskanzleiprüfung ist die Erste Kanzleiprüfung, der Prüfung für den Fachdienst bei Gericht die Grundbuchsführerprüfung gleichzuhalten.
 (Anm.: Abs. 2 und 3 gegenstandslos)
-(4) Auf Rechtspfleger, die nach den bisherigen Vorschriften für die im § 2 Z 2 bis 4 genannten Arbeitsgebiete bestellt worden sind oder bestellt werden, ist der § 16 Abs. 1 Z 1 nicht anzuwenden; sie können jedoch eine Erweiterung ihres jeweiligen Wirkungskreises auf die Mahnsachen beantragen. Für die Ausbildung in Mahnsachen sind die Bestimmungen des III. Abschnittes mit folgenden Abweichungen anzuwenden:
+(4) Auf Rechtspfleger, die nach den bisherigen Vorschriften für die im § 2 Z 2 bis 4 genannten Arbeitsgebiete bestellt worden sind oder bestellt werden, ist der § 16 Abs. 1 Z 1 lit. a) nicht anzuwenden; sie können jedoch eine Erweiterung ihres jeweiligen Wirkungskreises auf die Mahnsachen beantragen. Für die Ausbildung in Mahnsachen sind die Bestimmungen des III. Abschnittes mit folgenden Abweichungen anzuwenden:
 - 1. Die Teilnahme am Grundlehrgang und die Ablegung der Prüfung über die Stoffgebiete des Grundlehrganges sind nicht erforderlich;
 - 2. die Dauer der Ausbildung beträgt drei Monate;
 - 3. der Prüfungsurlaub beträgt einen Arbeitstag;
