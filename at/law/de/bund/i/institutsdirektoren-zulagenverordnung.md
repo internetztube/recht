@@ -13,7 +13,7 @@ language_status: "official"
 # Institutsdirektoren-Zulagenverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12099346","since":"1978-01-01","amended_by":"BGBl. Nr. 217/1980"} -->
+<!-- {"label":"§ 1","id":"NOR12099524","since":"1983-12-01","amended_by":"BGBl. Nr. 223/1987"} -->
 
 § 1. Es werden zugewiesen:
 - 1. das Institut für Übersetzer- und Dolmetscherausbildung der Universität Wien der Dienstzulagengruppe I,
@@ -25,7 +25,8 @@ language_status: "official"
 - 7. das Universitäts-Sportinstitut der Montanuniversität Leoben der Dienstzulagengruppe III,
 - 8. das Universitäts-Sportinstitut der Universität Salzburg der Dienstzulagengruppe III,
 - 9. das Universitäts-Sportinstitut der Universität Linz der Dienstzulagengruppe IV,
-- 10. das Universitäts-Sportzentrum Schmelz in Wien der Dienstzulagengruppe II.
+- 10. das Universitäts-Sportzentrum Schmelz in Wien der Dienstzulagengruppe II,
+- 11. das Universitäts-Sportinstitut der Universität für Bildungswissenschaften Klagenfurt der Dienstzulagengruppe V.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12096263","since":"1971-12-08"} -->
