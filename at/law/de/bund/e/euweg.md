@@ -132,13 +132,13 @@ Amtswegige Führung der Europa-Wählerevidenz
 (10) Wer den gemäß den Abs. 3 und 5 bis 8 erlassenen Anordnungen zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 3 000 S, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen. Der gleichen Strafe unterliegt, wenn darin keine von den Gerichten zu bestrafende Handlung gelegen ist, wer in einem Europa-Wähleranlageblatt wissentlich unwahre Angaben macht oder wer wissentlich seine Eintragung in die Europa-Wählerevidenzen mehrerer Gemeinden bewirkt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12015771","since":"1996-03-15"} -->
+<!-- {"label":"§ 13","id":"NOR12016976","since":"1998-01-31","amended_by":"BGBl. I Nr. 35/1998"} -->
 
 Zentrale Europa-Wählerevidenz
 § 13. (1) Der Bundesminister für Inneres ist ermächtigt, zum Zweck des Austausches von Informationen mit den nach den nationalen Rechtsordnungen der Mitgliedstaaten der Europäischen Union für den Informationsaustausch jeweils zuständigen Behörden eine zentrale Europa-Wählerevidenz zu führen. Der Informationsaustausch betrifft
 - 1. die Ausübung des Wahlrechts durch Österreicher mit Hauptwohnsitz in anderen Mitgliedstaaten der Europäischen Union,
 - 2. die Ausübung des Wahlrechts durch Unionsbürger mit Hauptwohnsitz in Österreich, die nicht die österreichische Staatsbürgerschaft haben.
-(2) Zu diesem Zweck haben die Gemeinden die Informationen gemäß Abs. 1 einmal jährlich zum Stichtag 31. Dezember, zusätzlich umittelbar nach dem Stichtag einer Wahl zum Europäischen Parlament dem Land zu übermitteln. Sollten sich nach Abschluß der Wählerverzeichnisse (§ 22 der Europawahlordnung - EuWO, BGBl. Nr. 117/1996) Änderungen in der Europa-Wählerevidenz ergeben, sind diese dem Land unverzüglich bekanntzugeben.
+(2) Zu diesem Zweck haben die Gemeinden die Informationen gemäß Abs. 1 einmal jährlich zum Stichtag 31. Dezember, zusätzlich unmittelbar nach dem Stichtag einer Wahl zum Europäischen Parlament dem Land zu übermitteln. Sollten sich nach Abschluß der Wählerverzeichnisse (§ 22 der Europawahlordnung - EuWO, BGBl. Nr. 117/1996) Änderungen in der Europa-Wählerevidenz ergeben, sind diese dem Land unverzüglich bekanntzugeben.
 (3) Gemeinden, die ihre Europa-Wählerevidenz automationsunterstützt führen oder hierfür bei Dienstleistungen im Datenverkehr andere Rechtsträger in Anspruch nehmen, haben diese Daten (Abs. 2) mittels maschinell lesbarer Datenträger oder im Weg der Datenfernverarbeitung zu übermitteln. Hierbei sind Informationen gemäß Abs. 1 als solche zu kennzeichnen.
 (4) Gemeinden, die ihre Europa-Wählerevidenz nicht automationsunterstützt führen und auch bei Dienstleistungen im Datenverkehr hierfür nicht andere Rechtsträger in Anspruch nehmen, haben die Daten der unter Abs. 1 Z 1 und Z 2 angeführten Personengruppen getrennt voneinander zu übermitteln.
 (5) Die Länder haben die Daten der Gemeinden dem Bundesminister für Inneres jeweils zum 15. Jänner, zusätzlich zu den sich aus Abs. 2 ergebenden Zeitpunkten mittels Datenfernverarbeitung zu übermitteln.
@@ -176,14 +176,14 @@ Schriftliche Anbringen
 § 17. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12015776","since":"1996-03-15"} -->
+<!-- {"label":"§ 18","id":"NOR12016977","since":"1998-01-31"} -->
 
 Bestimmungen für die erste Wahl der von Österreich zu entsendenden
 Abgeordneten zum Europäischen Parlament
 § 18. (1) Für die Errichtung der Europa-Wählerevidenz können die Daten der Wählerevidenz benützt werden.
 (2) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in die Wählerevidenz eingetragene Österreicher mit Hauptwohnsitz im Ausland sind ohne Stellung eines Antrags gemäß § 4 Abs. 1 in die Europa-Wählerevidenz zu übernehmen.
 (3) Österreicher mit Hauptwohnsitz im Ausland, die keinen Antrag gemäß § 4 Abs. 1 gestellt haben, sind unverzüglich, nachdem das Ergebnis der ersten Wahl der von Österreich zu entsendenden Abgeordneten zum Europäischen Parlament unanfechtbar feststeht, zu verständigen, daß sie, wenn sie keinen Antrag stellen, drei Monate nach diesem Zeitpunkt aus der Europa-Wählerevidenz gestrichen werden.
-(4) Drei Monate, nachdem das Ergebnis der ersten Wahl der von Österreich zu entsendenden Abgeordenten zum Europäischen Parlament unanfechtbar feststeht, sind Österreicher mit Hauptwohnsitz im Ausland, die bis zu diesem Zeitpunkt nicht einen Antrag gemäß § 4 Abs. 1 gestellt haben, aus der Europa-Wählerevidenz zu streichen.
+(4) Drei Monate, nachdem das Ergebnis der ersten Wahl der von Österreich zu entsendenden Abgeordneten zum Europäischen Parlament unanfechtbar feststeht, sind Österreicher mit Hauptwohnsitz im Ausland, die bis zu diesem Zeitpunkt nicht einen Antrag gemäß § 4 Abs. 1 gestellt haben, aus der Europa-Wählerevidenz zu streichen.
 (5) Österreichern mit Hauptwohnsitz im Ausland, die anläßlich der ersten Wahl der von Österreich zu entsendenden Abgeordneten zum Europäischen Parlament die Ausstellung einer Wahlkarte beantragen, ist neben dem amtlichen Stimmzettel und dem verschließbaren Wahlkuvert ein Formular auszufolgen, mit welchem der Verbleib in der Europa-Wählerevidenz oder die Wiedereintragung in diese ab dem Zeitpunkt, ab dem das Ergebnis der Wahl unanfechtbar feststeht, beantragt werden kann. Bei der Gestaltung des Formulars ist auf § 4 Abs. 5 Bedacht zu nehmen.
 (6) Unionsbürger, die einen Antrag gemäß § 5 Abs. 1 stellen, sind bei der ersten Wahl der von Österreich zu entsendenden Abgeordneten zum Europäischen Parlament nur wahlberechtigt, wenn sie bis zum Stichtag zusätzlich zur Erklärung gemäß § 5 Abs. 1 eine Erklärung abgeben, daß sie bei der Wahl zum Europäischen Parlament im Juni 1994 oder danach nicht gewählt haben. Geben sie die Erklärung nicht ab, so sind sie erst nach dem Stichtag in die Europa-Wählerevidenz aufzunehmen.
 (7) Bei der ersten Wahl der von Österreich zu entsendenden Abgeordneten zum Europäischen Parlament kann sich die Weitergabe von Informationen gemäß § 13 Abs. 2 auf jene Staaten beschränken, die gleichzeitig mit Österreich der Europäischen Union beigetreten sind und die erste Wahl zum Europäischen Parlament gleichzeitig mit Österreich oder nach Österreich durchführen.
