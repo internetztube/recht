@@ -173,12 +173,13 @@ Persönliche Gebührenfreiheit aus anderen Gründen
 § 14. Bemessungsgrundlage ist, soweit nicht im folgenden etwas anderes bestimmt wird, der Wert des Streitgegenstandes nach den Bestimmungen der §§ 54 bis 60 JN.
 
 ## Art. 1 § 15
-<!-- {"label":"Art. 1 § 15","id":"NOR40047073","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
+<!-- {"label":"Art. 1 § 15","id":"NOR40058246","since":"2005-01-02","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 Besondere Bestimmungen
 § 15. (1) Als Wert einer unbeweglichen Sache ist das Dreifache des Einheitswerts anzusehen. Wird vom Zahlungspflichtigen nachgewiesen, dass der Verkehrswert der Sache geringer ist als das Dreifache des Einheitswerts, so ist der Verkehrswert maßgebend; Gleiches gilt, wenn für die Sache kein Einheitswert festgestellt ist.
 (2) Mehrere in einem zivilgerichtlichen Verfahren von einer einzelnen Partei oder von Streitgenossen geltend gemachte Ansprüche sind zusammenzurechnen; die Summe der geltend gemachten Ansprüche bildet, soweit nicht im folgenden etwas anderes bestimmt wird, eine einheitliche Bemessungsgrundlage für das ganze Verfahren.
 (3) Wird nur ein Teil einer Kapitalsforderung begehrt, so ist nur der eingeklagte Teil der Gebührenermittlung zugrunde zu legen.
+(3a) Ist ein Geldbetrag in anderer Weise als in einem Leistungsbegehren, etwa durch ein Feststellungs- oder Unterlassungsbegehren, Gegenstand einer Klage, so bildet - ungeachtet einer Bewertung durch den Kläger nach § 56 Abs. 2 der Jurisdiktionsnorm – dieser Geldbetrag die Bemessungsgrundlage.
 (4) Bei einstweiligen Verfügungen außerhalb eines Zivilprozesses dient der Wert des zu sichernden Anspruchs als Bemessungsgrundlage.
 (5) Für Klagen auf künftige Leistung von Ehegattenunterhalt (einschließlich des nachehelichen Unterhalts) ist das Einfache der Jahresleistung als Bemessungsgrundlage anzunehmen. Wird der Anspruch aber auf eine kürzere Zeit als ein Jahr geltend gemacht, so dient der Gesamtbetrag der beanspruchten Leistungen als Bemessungsgrundlage. Bei gemeinsamer Geltendmachung von künftigem und bereits fällig gewordenem Unterhalt sind der sich nach den vorstehenden Regelungen ergebende Betrag für den künftigen Unterhalt und der für die Vergangenheit geforderte Betrag zusammenzurechnen.
 (6) Bei Streitigkeiten über die Aufhebung eines Schiedsspruches (§§ 595 ff. ZPO, Artikel XXIII und XXV EGZPO) ist, mit der aus § 18 Abs. 2 Z 3 sich ergebenden Einschränkung, der Wert des Gegenstandes des im Schiedsspruch entschiedenen Streites maßgebend.
@@ -376,7 +377,7 @@ E. FEHLBETRÄGE UND HAFTUNG
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 363 360 Euro sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40058774","since":"2005-01-01","amended_by":"BGBl. I Nr. 67/2004"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40058775","since":"2005-01-02","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -1019,14 +1020,11 @@ gesetzes;
 e) Verfahren nach dem 330 Euro
 Privatstiftungsgesetz.
 Anmerkungen
-  - 1. Die Pauschalgebühren nach Tarifpost 12 sind ohne Rücksicht
-darauf zu entrichten, ob der Antrag bewilligt, abgewiesen oder zurückgezogen wird.
-  - 2. Wird eine der in lit. d angeführten Amtshandlungen nicht bis
-zum Ende durchgeführt, so ist im Fall der lit. d Z 1 eine Gebühr von 30 Euro und in den Fällen der lit. d Z 2 bis 4 eine Gebühr von 60 Euro zu entrichten.
-  - 3. In den Fällen einer Vereinbarung nach § 55a Abs. 2 EheG ist
-hiefür neben der Gebühr nach Tarifpost 12 lit. a Z 2 eine weitere Pauschalgebühr von 200 Euro zu entrichten. Ansonsten fallen in allen in der Tarifpost 12 angeführten außerstreitigen Verfahren keine weiteren Gebühren an; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird.
-  - 4. Mit der Pauschalgebühr nach TP 12 lit. e sind
-Eintragungsgebühren nach TP 10 nicht abgegolten.
+  - 1. Die Pauschalgebühren nach Tarifpost 12 sind ohne Rücksicht darauf zu entrichten, ob der Antrag bewilligt, abgewiesen oder zurückgezogen wird. Neben den Pauschalgebühren nach Tarifpost 12 sind – mit Ausnahme der in der Anmerkung 3 erwähnten Gebühr für die Vereinbarung nach § 55a Abs. 2 EheG sowie mit Ausnahme der in der Anmerkung 2a zur Tarifpost 1 vorgesehenen Vergleichsgebühr – keine weiteren Gerichtsgebühren zu entrichten; dies gilt auch dann, wenn ein Rechtsmittel erhoben wird.
+  - 2. Die Pauschalgebühr nach Tarifpost 12 lit. a Z 1 ist für einen Antrag nach § 98 EheG nicht zu entrichten, wenn dieser in einem Verfahren über die Scheidung einer Ehe nach § 55a EheG gestellt wird.
+  - 3. In den Fällen einer Vereinbarung nach § 55a Abs. 2 EheG ist hiefür neben der Gebühr nach Tarifpost 12 lit. a Z 2 eine weitere Pauschalgebühr von 200 Euro zu entrichten.
+  - 4. Wird eine der in Tarifpost 12 lit. d angeführten Amtshandlungen nicht bis zum Ende durchgeführt, so ist im Fall der lit. d Z 1 eine Gebühr von 30 Euro und in den Fällen der lit. d Z 2 bis 4 eine Gebühr von 60 Euro zu entrichten.
+  - 5. Mit der Pauschalgebühr nach Tarifpost 12 lit. e sind Eintragungsgebühren nach Tarifpost 10 nicht abgegolten.
 V. Strafverfahren auf Grund von Privatanklagen
 ---------------------------------------------------------------------
 Tarif-I Gegenstand I Höhe der
