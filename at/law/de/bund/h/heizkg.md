@@ -209,12 +209,12 @@ und
 (3) Ein Wohnungseigentümer, der sein Benützungsrecht am Nutzungsobjekt nicht selbst ausübt, sondern dieses vermietet hat, hat dem Mieter auf dessen Verlangen binnen einem Monat Einsicht in die Information über die Abrechnung (Abs. 1) zu gewähren oder ihm eine Ausfertigung (Abschrift, Ablichtung) der Information zu übermitteln.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12078891","since":"1992-10-01"} -->
+<!-- {"label":"§ 19","id":"NOR12091305","since":"2000-01-01","amended_by":"BGBl. I Nr. 147/1999"} -->
 
 **Einsicht in Abrechnung und Belegsammlung**
-§ 19. (1) Der Wärmeabgeber hat die der Abrechnung zugrunde liegenden Belege in übersichtlicher und nachprüfbarer Weise so zu sammeln, daß sie den Kostengruppen (§ 18 Abs. 1 Z 2) eindeutig zugeordnet werden können.
+§ 19. (1) Der Wärmeabgeber hat die der Abrechnung zugrunde liegenden Belege in übersichtlicher und nachprüfbarer Weise so zu sammeln, daß sie den Kostengruppen (§ 18 Abs. 1 Z 2) eindeutig zugeordnet werden können; im Fall von Belegen auf Datenträgern sind Ausdrucke der Belege anzufertigen.
 (2) Der Belegsammlung ist eine Liste aller Heiz- und Warmwasserkosten sowie eine Darstellung jener Rechenschritte, die zur Ermittlung der im § 18 Abs. 1 Z 8 angeführten betragsmäßigen Anteile vorgenommen worden sind, voranzustellen.
-(3) Die Abrechnung samt der Belegsammlung ist beim Hausbesorger oder an einer sonst geeigneten Stelle zur Einsicht durch die Wärmeabnehmer aufzulegen. Der Zeitraum für die Einsicht muß mindestens vier Wochen betragen. Auf Verlangen eines Wärmeabnehmers sind von den Belegen sowie der Gesamtaufstellung (Abs. 2) auf seine Kosten Abschriften oder Ablichtungen für ihn anzufertigen.
+(3) Die Abrechnung samt der Belegsammlung ist beim Hausbesorger oder an einer sonst geeigneten Stelle zur Einsicht durch die Wärmeabnehmer aufzulegen. Der Zeitraum für die Einsicht muß mindestens vier Wochen betragen. Auf Verlangen eines Wärmeabnehmers sind von den Belegen sowie der Gesamtaufstellung (Abs. 2) auf seine Kosten Abschriften, Ablichtungen oder weitere Ausdrucke für ihn anzufertigen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12078892","since":"1992-10-01"} -->
