@@ -780,18 +780,31 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 **Aufhebung bisheriger Vorschriften**
 § 253. Mit dem Wirksamkeitsbeginn dieses Bundesgesetzes treten, soweit nichts anderes bestimmt wird, alle bis dahin geltenden Bestimmungen über die Gewerbliche Selbständigen-Pensionsversicherung und die Gewerbliche Selbständigen-Krankenversicherung außer Kraft.
 
+## § 255
+<!-- {"label":"§ 255","id":"NOR12098767","since":"1991-12-28","amended_by":"BGBl. Nr. 677/1991"} -->
+
+**Wirksamkeitsbeginn**
+§ 255. (1) Dieses Bundesgesetz tritt am 1. Jänner 1979 in Kraft.
+(2) Zur Vorbereitung der Durchführung können schon vor dem 1. Jänner 1979 von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an Maßnahmen getroffen sowie Verordnungen erlassen werden. Solche Verordnungen treten frühestens mit 1. Jänner 1979 in Kraft.
+
+## § 256
+<!-- {"label":"§ 256","id":"NOR12098768","since":"1991-12-28","amended_by":"BGBl. Nr. 677/1991"} -->
+
+§ 256. (1) Die §§ 3 Abs. 3 Z 1, 12 Abs. 1 lit. b, Abs. 4 und 5, 20 Abs. 1 und 2, 21 Abs. 1, 25 Abs. 2, 7 und 8, 26a Abs. 1, 27 Abs. 1 Z 1, 27a, 27b, 28 Abs. 2, 29 Abs. 3, 30 Abs. 4, 33 Abs. 6, 34a, 40 Abs. 1, 41 Abs. 1, 48 Abs. 2, 49a, 61a Abs. 1, 78 Abs. 1, 2, 3 und 4, 79 Abs. 1 Z 1 und 2, 83 Abs. 9, 86 Abs. 5 lit. a, 90 Abs. 1 lit. b und d, 91 Abs. 1, 93 Abs. 6, 94 Abs. 2, 95 Abs. 1 und 3, 96 Abs. 2, 99, 99a, 99b, 100 Abs. 1 und 2, 101 Abs. 1 Z 4, 115 Abs. 1 Z 3, 116 Abs. 1 Z 3 und Abs. 9, 120 Abs. 1, 2 lit. b und Abs. 6, 122 Abs. 2 und Abs. 4 Z 1, 123 Abs. 2 Z 2, 130 Abs. 6 und 7, 131a Abs. 1 Z 4, 139 Abs. 5, 150 Abs. 1, 160 Abs. 2, 169 Abs. 2 Z 5, 185 Abs. 3, 193, 199, 201, 204 Abs. 5, 205, 218a, 223 Abs. 1, 229a und 253a in der Fassung des Bundesgesetzes BGBl. Nr. 677/1991 treten mit 1. Jänner 1992 in Kraft.
+(2) Personen, die nach den am 31. Dezember 1991 in Geltung gestandenen Vorschriften des § 12 Abs. 1 lit. b zur Weiterversicherung in der Pensionsversicherung nach diesem Bundesgesetz berechtigt waren, es aber nach den Bestimmungen des § 12 Abs. 1 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 677/1991 nicht mehr gewesen wären, können das Recht auf freiwillige Weiterversicherung in der Pensionsversicherung noch bis zum 30. Juni 1992 geltend machen.
+(3) Personen, die gemäß § 115 Abs. 1 Z 3 in der am 31. Dezember 1991 in Geltung gestandenen Fassung Beiträge wirksam entrichten konnten, es aber nach den Bestimmungen des § 115 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 677/1991 nicht mehr können, können diese Beiträge bis 31. Dezember 1992 wirksam entrichten.
+(4) § 122 Abs. 4 Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 677/1991 tritt mit 1. Jänner 1988 in Kraft.
+(5) § 116 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 677/1991 tritt mit 3. September 1990 in Kraft.
+(6) § 116 Abs. 2 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 677/1991 ist auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 2. September 1990 liegt.
+(7) § 131a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. Nr. 677/1991 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1991 liegt.
+
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161306","since":"1990-07-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161314","since":"1991-12-28"} -->
 
 **Artikel II**
-**Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 295/1990, zu BGBl. Nr. 560/1978)**
-(1) Personen, die in der Krankenversicherung gemäß § 4 Abs. 4 des Gewerblichen Sozialversicherungsgesetzes pflichtversichert sind und die am 31. Dezember 1989 die Beiträge zu dieser Krankenversicherung auf Grund einer Beitragsgrundlage gemäß § 25 Abs. 7 oder Abs. 8 des Gewerblichen Sozialversicherungsgesetzes zu entrichten hatten, können bis 31. Dezember 1990 bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft ihren Austritt aus dieser Krankenversicherung erklären. Der Austritt wird mit dem Ende des Kalendermonates wirksam, in dem der Versicherte den Austritt aus dieser Krankenversicherung erklärt hat.
-(2) Der Anspruch auf die Leistungen der Krankenversicherung für Personen, die am 30. Juni 1990 als Angehörige galten, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr als Angehörige gelten, bleibt auch über das Ende der Angehörigeneigenschaft aufrecht, solange die Voraussetzungen für einen am 30. Juni 1990 bestandenen Leistungsanspruch gegeben sind.
-(3) Die Bestimmungen des § 55 Abs. 2 Z 1 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 13 lit. b sind von amtswegen auch auf Fälle anzuwenden, in denen der Versicherungsfall vor dem 1. Juli 1990 eingetreten ist.
-(4) Die Bestimmungen des § 122a des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 26 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. Juni 1990 liegt.
-(5) Sind Beitragsgrundlagen gemäß § 17 Abs. 5 lit. a des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes oder § 25 Abs. 5 Z 1 des Gewerblichen Sozialversicherungsgesetzes in der bis 31. Dezember 1986 in Geltung gestandenen Fassung für die Bemessung der Pension maßgebend, so ist auf Antrag des Versicherten jene Beitragsgrundlage heranzuziehen, die sich aus der Anwendung des § 25a Abs. 3 und 4 des Gewerblichen Sozialversicherungsgesetzes ergeben hätte.
-(6) Abs. 5 ist auf Antrag des Versicherten auch auf bescheidmäßig zuerkannte Leistungsansprüche anzuwenden, die am 30. Juni 1990 bereits bestanden haben. Eine sich daraus ergebende Erhöhung des Leistungsanspruches gebührt ab 1. Juli 1990.
+**Übergangsbestimmung**
+**(Anm.: aus BGBl. Nr. 677/1991, zu BGBl. Nr. 560/1978)**
+Den am 31. Dezember 1991 in der Krankenversicherung nach dem Gewerblichen Sozialversicherungsgesetz versicherten Personen ist für die erstmalige Geltendmachung der Berechtigung gemäß § 25 Abs. 7 und 8 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. I Z 11 und 12 eine angemessene, vier Wochen nicht unterschreitende Frist einzuräumen, die ab Verständigung des (der) Versicherten über die Möglichkeit der Geltendmachung dieser Berechtigung zu laufen beginnt.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161307","since":"1990-07-01","amended_by":"BGBl. Nr. 741/1990"} -->
