@@ -13,7 +13,7 @@ language_status: "official"
 # Vertragsbedienstetengesetz 1948
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12111989","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 1","id":"NOR12111990","since":"1996-08-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 ABSCHNITT I
 Allgemeine Bestimmungen
@@ -142,24 +142,24 @@ Dienstvertrag
 (4) Ein Dienstverhältnis, das auf bestimmte Zeit eingegangen worden ist, kann auf bestimmte Zeit einmal verlängert werden; diese Verlängerung darf drei Monate nicht überschreiten. Wird das Dienstverhältnis darüber hinaus fortgesetzt, so wird es von da ab so angesehen, wie wenn es von Anfang an auf unbestimmte Zeit eingegangen worden wäre.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR12110524","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 4a","id":"NOR12111991","since":"1996-08-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Befristung von Dienstverhältnissen in besonderen Fällen
 § 4a. (1) Im Falle eines befristeten Dienstverhältnisses, das im Zusammenhang mit
-- 1. der Besorgung der Aufgaben der europäischen Integration oder
-- 2. Tätigkeiten im Rahmen des Kabinetts eines Bundesministers oder des Büros eines Staatssekretärs oder eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes, BGBl. Nr. 273/1972, angeführten obersten Organes oder
-- 3. einer Zuweisung gemäß Art. 30 Abs. 5 B-VG nach dem 1. Mai 1995
+- 1. Tätigkeiten im Rahmen des Kabinetts eines Bundesministers oder des Büros eines Staatssekretärs oder eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes, BGBl. Nr. 273/1972, angeführten obersten Organes oder
+- 2. einer Zuweisung gemäß Art. 30 Abs. 5 B-VG nach dem 1. Mai 1995
 eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nicht als eine Verlängerung der Dienstverhältnisse nach § 4 Abs. 4 oder gleichartiger Rechtsvorschriften. Für Ansprüche, die sich nach der Dauer des Dienstverhältnisses richten, sind Zeiten früherer befristeter und allfälliger unbefristeter Dienstverhältnisse zu einer inländischen Gebietskörperschaft sowie einer Eignungsausbildung zu berücksichtigen.
 (2) Abs. 1 gilt auch für vertragliche Dienstverhältnisse zum Bund, auf die die Bestimmungen dieses Bundesgesetzes nicht anzuwenden sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12108363","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 5","id":"NOR12111992","since":"1996-08-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Allgemeine Dienstpflichten und Pflichtenangelobung
 § 5. (1) Der Vertragsbedienstete ist verpflichtet, die ihm übertragenen Arbeiten und Verrichtungen fleißig und gewissenhaft nach bestem Wissen und Können zu vollziehen. Er hat seinen Vorgesetzten und Mitbediensteten mit Achtung zu begegnen, die dienstlichen Anordnungen der Vorgesetzten zu befolgen, sich sowohl im Dienste wie außerhalb des Dienstes seiner Stellung angemessen und ehrenhaft zu betragen. Er hat das Dienstgeheimnis, auch nach Ende des Dienstverhältnisses, treu zu bewahren, die Dienststunden genau einzuhalten, nötigenfalls seine Tätigkeit auch über die Dienststunden auszudehnen und vorübergehend außerhalb des ihm zugewiesenen Pflichtenkreises andere dienstliche Arbeiten auszuführen. § 44 Abs. 3 und § 46 Abs. 1 bis 4 BDG 1979, BGBl. Nr. 333, sind sinngemäß anzuwenden.
 (2) Der Vertragsbedienstete hat dem Dienstgeber den Besitz eines Bescheides nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, und einer Bescheinigung des Pensionsversicherungsträgers über die vorläufige Krankenversicherung nach § 10 Abs. 7 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, zu melden.
-(3) Die für bestimmte Verwaltungszweige erlassenen Sondervorschriften binden auch die dort verwendeten Vertragsbediensteten.
-(4) Der Vertragsbedienstete hat beim Dienstantritt durch Handschlag zu geloben, die Gesetze der Republik Österreich zu befolgen und alle mit seinem Dienst verbundenen Pflichten treu und gewissenhaft zu erfüllen.
+(3) Ist eine Dienstverhinderung des Vertragsbediensteten ganz oder teilweise auf das Einwirken Dritter zurückzuführen, so hat der Vertragsbedienstete dies unverzüglich seiner vorgesetzten Dienststelle zu melden. Auf Verlangen der vorgesetzten Dienststelle hat er sämtliche für die Geltendmachung von Ersatzansprüchen erforderlichen Daten und Beweismittel bekanntzugeben.
+(4) Die für bestimmte Verwaltungszweige erlassenen Sondervorschriften binden auch die dort verwendeten Vertragsbediensteten.
+(5) Der Vertragsbedienstete hat beim Dienstantritt durch Handschlag zu geloben, die Gesetze der Republik Österreich zu befolgen und alle mit seinem Dienst verbundenen Pflichten treu und gewissenhaft zu erfüllen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12092799","since":"1948-07-01"} -->
@@ -423,10 +423,10 @@ a I ab 9 I 2 068
 (4) Für den Anspruch auf Omnibuslenkerzulage, Pflegedienstzulage und Pflegedienst-Chargenzulage gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß mit der Maßgabe, daß Vertragsbediensteten des Krankenpflegefachdienstes und Hebammen bis zur Entlohnungsstufe 10 die niedrigere und ab der Entlohnungsstufe 11 die höhere Pflegedienstzulage gebührt.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR12094512","since":"1961-07-01","amended_by":"BGBl. Nr. 165/1961"} -->
+<!-- {"label":"§ 22a","id":"NOR12111994","since":"1996-08-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Im Ausland verwendete Vertragsbedienstete
-§ 22a. Für die Bezüge und Nebengebühren der im Ausland verwendeten Vertragsbediensteten gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß.
+§ 22a. Für die Bezüge und Nebengebühren der im Ausland verwendeten Vertragsbediensteten gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß. Dabei entspricht dem Anspruch auf Gehalt (§ 21 Abs. 1 letzter Satz des Gehaltsgesetzes 1956) der Anspruch auf Monatsentgelt oder laufende Barleistungen des Sozialversicherungsträgers für die Zeit des Beschäftigungsverbotes nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 des Mutterschutzgesetzes 1979.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12099093","since":"1980-01-01","amended_by":"BGBl. Nr. 562/1979"} -->
@@ -633,7 +633,7 @@ Verhinderung des Urlaubsantrittes
 (2) Konnte ein Vertragsbediensteter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Vertragsbedienstete aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschriften 1955 zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 29d Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Vertragsbediensteten nicht zumutbar ist.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR12110531","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 28a","id":"NOR12111995","since":"1996-08-01","amended_by":"BGBl. Nr. 375/1996"} -->
 
 Entschädigung für den Erholungsurlaub
 § 28a. (1) Der Vertragsbedienstete hat Anspruch auf eine Entschädigung, wenn das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Erholungsurlaubes endet (Urlaubsentschädigung).
@@ -644,12 +644,13 @@ Entschädigung für den Erholungsurlaub
 - 3. Kündigung durch den Dienstgeber oder
 - 4. einvernehmliche Auflösung,
 so ist der Berechnung der Urlaubsentschädigung jenes Beschäftigungsausmaß zugrunde zu legen, das in dem Urlaubsjahr, in dem der zu entschädigende Urlaubsanspruch entstanden ist, für den Vertragsbediensteten überwiegend maßgebend war.
-(4) Ein Anspruch auf Urlaubsentschädigung besteht nicht, wenn der Vertragsbedienstete
-- 1. in ein öffentlich-rechtliches Dienstverhältnis zum Bund übernommen wird,
-- 2. ohne wichtigen Grund vorzeitig austritt,
-- 3. aus seinem Verschulden entlassen wird oder
-- 4. wenn das Dienstverhältnis in den ersten sechs Monaten des Kalenderjahres durch einverständliche Lösung, Zeitablauf oder Kündigung seitens des Vertragsbediensteten endet.
-(5) Ein Anspruch auf Urlaubsentschädigung besteht ferner nicht, wenn das Dienstverhältnis noch nicht ein Jahr gedauert hat und durch Kündigung durch den Vertragsbediensteten endet.
+(4) Ein Anspruch auf Urlaubsentschädigung besteht nicht, wenn
+- 1. der Vertragsbedienstete in ein öffentlich-rechtliches Dienstverhältnis zum Bund übernommen wird,
+- 2. der Vertragsbedienstete ohne wichtigen Grund vorzeitig austritt,
+- 3. der Vertragsbedienstete aus seinem Verschulden entlassen wird,
+- 4. das Dienstverhältnis in den ersten sechs Monaten seiner Dauer durch einverständliche Lösung oder Zeitablauf endet oder
+- 5. das Dienstverhältnis im ersten Jahr seiner Dauer durch Kündigung seitens des Vertragsbediensteten endet.
+(5) Ein Anspruch auf Urlaubsentschädigung aus einem im laufenden Kalenderjahr entstandenen Erholungsurlaub besteht nicht, wenn das Dienstverhältnis in den ersten sechs Monaten des Kalenderjahres durch einverständliche Lösung, Zeitablauf oder Kündigung seitens des Vertragsbediensteten endet.
 
 ## § 28b
 <!-- {"label":"§ 28b","id":"NOR12110532","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -739,7 +740,7 @@ Pflegefreistellung
 (7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit dem Dienstgeber angetreten werden.
 
 ## § 29e
-<!-- {"label":"§ 29e","id":"NOR12110534","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 29e","id":"NOR12112009","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
 Dienstfreistellung für Gemeindemandatare
 § 29e. (1) Dem vollbeschäftigten Vertragsbediensteten, der
@@ -1744,7 +1745,7 @@ Automationsunterstützte Datenverarbeitung
 (3) Die Abs. 1 und 2 sind abweichend von den Bestimmungen des § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12111454","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 76","id":"NOR12112011","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
 
 Inkrafttreten von Änderungen dieses Bundesgesetzes
 § 76. (1) Es treten in Kraft:
