@@ -513,7 +513,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 § 56. (Anm.: Änderung des Allgemeinen Grundbuchsanlegungsgesetzes, BGBl. Nr. 2/1930)
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12147487","since":"1969-01-01"} -->
+<!-- {"label":"§ 57","id":"NOR40023563","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 **ABSCHNITT XIII**
 **Schlußbestimmungen**
@@ -543,6 +543,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 - 21. die Zweiten Durchführungsbestimmungen zur Verordnung über die Veröffentlichung kartographischer Darstellungen vom 19. August 1942, DRGBl. I S. 527;
 - 22. die Verordnung zur Änderung der Verordnung über die Veröffentlichung kartographischer Darstellungen vom 20. Februar 1944, DRGBl. I S. 57;
 - 23. die Dritten Durchführungsbestimmungen zur Verordnung über die Veröffenlichung kartographischer Darstellungen vom 21. Februar 1944, DRGBl. I S. 58.
+(4) § 51 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12147488","since":"1969-01-01"} -->
