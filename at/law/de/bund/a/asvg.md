@@ -1703,7 +1703,7 @@ der Erträge an Versicherungsbeiträgen nicht übersteigen.
 <!-- {"label":"§ 90","id":"NOR40023527","since":"2000-10-01","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **Zusammentreffen eines Pensionsanspruches aus eigener Pensionsversicherung mit einem Anspruch auf Krankengeld**
-§ 90. Trifft ein Pensionsanspruch aus eigener Pensionsversicherung, ausgenommen ein Anspruch auf Teilpension, mit einem Anspruch auf Krankengeld zusammen, so ruht der Pensionsanspruch für die weitere Dauer des Krankengeldanspruches mit dem Betrag des Krankengeldes. Das Ruhen des Pensionsanspruches tritt auch dann ein, wenn während der Dauer der Verwirkung (§ 88 Abs. 1) oder Versagung (§ 142) des Krankengeldanspruches die Pension anfällt oder wieder auflebt.
+§ 90. Trifft ein Pensionsanspruch aus eigener Pensionsversicherung, ausgenommen ein Anspruch auf Teilpension oder auf Alterspension (Knappschaftsalterspension), mit einem Anspruch auf Krankengeld zusammen, so ruht der Pensionsanspruch für die weitere Dauer des Krankengeldanspruches mit dem Betrag des Krankengeldes. Das Ruhen des Pensionsanspruches tritt auch dann ein, wenn während der Dauer der Verwirkung (§ 88 Abs. 1) oder Versagung (§ 142) des Krankengeldanspruches die Pension anfällt oder wieder auflebt.
 
 ## § 90a
 <!-- {"label":"§ 90a","id":"NOR12093553","since":"1969-01-01","amended_by":"BGBl. Nr. 17/1969"} -->
@@ -2430,6 +2430,7 @@ und für deren Angehörige,
 Bei der Erstattung der Kosten der Krankenbehandlung gemäß § 131 Abs. 1 bis 3 hat der Versicherungsträger den Betrag einzubehalten, der bei der Inanspruchnahme eines Vertragsarztes als Krankenscheingebühr zu entrichten gewesen wäre.
 (4) Im Falle der Notwendigkeit der Inanspruchnahme ärztlicher Hilfe kann der Ersatz der Reise(Fahrt)kosten nach Maßgabe der Bestimmungen der Satzung gewährt werden. Bei der Festsetzung des Ausmaßes des Kostenersatzes bzw. eines allfälligen Kostenanteiles des Versicherten ist auf die örtlichen Verhältnisse und auf den dem Versicherten für sich bzw. seinen Angehörigen bei Benützung des billigsten öffentlichen Verkehrsmittels erwachsenden Reisekostenaufwand Bedacht zu nehmen; dies gilt auch bei Benützung eines Privatfahrzeuges. Die Satzung kann überdies bestimmen, daß nach diesen Grundsätzen festgestellte Reise(Fahrt)kosten bei Kindern und gebrechlichen Personen auch für eine Begleitperson gewährt werden. Die tatsächliche Inanspruchnahme der Behandlungsstelle ist in jedem Fall nachzuweisen.
 (5) Die Satzung bestimmt unter Bedachtnahme auf Abs. 4, unter welchen Voraussetzungen für gehunfähig erkrankte Versicherte und Angehörige der Transport mit einem Krankentransportwagen zur Inanspruchnahme ärztlicher Hilfe sowie der Ersatz der Kosten für die Inanspruchnahme eines Lohnfuhrwerkes bzw. privaten Kraftfahrzeuges gewährt werden können. Die medizinische Notwendigkeit eines solchen Transportes muß ärztlich bescheinigt sein.
+(6) In den Fällen der Inanspruchnahme einer Leistung eines Psychotherapeuten (Abs. 1 Z 3) hat der (die) Versicherte an den Vertragspartner für Rechnung des Versicherungsträgers einen Behandlungsbeitrag in der Höhe von 20% des jeweiligen Vertragshonorares zu zahlen, wenn Gesamtverträge nach § 349 Abs. 2 bestehen.
 
 ## § 136
 <!-- {"label":"§ 136","id":"NOR40011886","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
