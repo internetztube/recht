@@ -13,11 +13,11 @@ language_status: "official"
 # Bezirksgerichts-Organisationsgesetz für Wien
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12016064","since":"1997-04-01","amended_by":"BGBl. Nr. 761/1996"} -->
+<!-- {"label":"§ 1","id":"NOR12017500","since":"2001-01-01","amended_by":"BGBl. I Nr. 57/1999"} -->
 
 **I. Abschnitt**
 **Organisation der Bezirksgerichte in Wien**
-§ 1. Unter Bedachtnahme auf die §§ 6, 6a und 6b sind in Wien folgende Bezirksgerichte errichtet:
+§ 1. Unter Bedachtnahme auf die §§ 6, 6a, 6b und 6d sind in Wien folgende Bezirksgerichte errichtet:
 - 1. das Bezirksgericht Innere Stadt Wien;
 - 1a. das Bezirksgericht Josefstadt;
 - 2. das Bezirksgericht Favoriten;
@@ -26,17 +26,18 @@ language_status: "official"
 - 4. das Bezirksgericht Fünfhaus;
 - 5. das Bezirksgericht Hernals;
 - 6. das Bezirksgericht Döbling;
+- 6a. das Bezirksgericht Leopoldstadt;
 - 7. das Bezirksgericht Floridsdorf;
 - 8. das Bezirksgericht Donaustadt;
 - 9. das Bezirksgericht Liesing;
 - 10. das Bezirksgericht für Handelssachen Wien.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12016065","since":"1997-04-01","amended_by":"BGBl. Nr. 761/1996"} -->
+<!-- {"label":"§ 2","id":"NOR12017501","since":"2001-01-01","amended_by":"BGBl. I Nr. 57/1999"} -->
 
 § 2. Soweit im § 3 nichts anderes bestimmt ist, umfaßt der Sprengel
 - 1. des Bezirksgerichtes Innere Stadt Wien die Bezirke I, III bis VI und XI; außerdem
-(Anm.: lit a aufgehoben durch BGBl. Nr. 291/1988)
+(Anm.: lit. a aufgehoben durch BGBl. Nr. 291/1988)
   - b) in allen zivilgerichtlichen Angelegenheiten, die nach einer gesetzlichen Vorschrift dem Bezirksgericht am Sitz eines Gerichtshofes I. Instanz in Wien zugewiesen sind, den Sprengel des betreffenden Gerichtshofes;
   - c) in allen Angelegenheiten der Führung der Landtafel, soweit die unbeweglichen Sachen, die bisher Gegenstand der Landtafel waren, in Wien, Niederösterreich oder dem Burgenland liegen, das Gebiet dieser Bundesländer;
   - d) in allen Angelegenheiten der Führung der Bergbücher, soweit das Bergwerkseigentum ganz oder mit seinen Hauptbestandteilen in Wien, Niederösterreich oder dem Burgenland liegt, das Gebiet dieser Bundesländer;
@@ -48,8 +49,9 @@ language_status: "official"
 - 4. des Bezirksgerichtes Fünfhaus die Bezirke XIV und XV;
 - 5. des Bezirksgerichtes Hernals die Bezirke XVI und XVII;
 - 6. des Bezirksgerichtes Döbling die Bezirke XVIII und XIX;
-- 7. des Bezirksgerichtes Floridsdorf die Bezirke XX und XXI;
-- 8. des Bezirksgerichtes Donaustadt die Bezirke II und XXII;
+- 6a. des Bezirksgerichtes Leopoldstadt die Bezirke II und XX;
+- 7. des Bezirksgerichtes Floridsdorf den Bezirk XXI;
+- 8. des Bezirksgerichtes Donaustadt den Bezirk XXII;
 - 9. des Bezirksgerichtes Liesing den XXIII. Bezirk.
 
 ## § 3
@@ -81,6 +83,12 @@ language_status: "official"
 <!-- {"label":"§ 6c","id":"NOR12016067","since":"1997-04-01","amended_by":"BGBl. Nr. 761/1996"} -->
 
 § 6c. Das Exekutionsgericht Wien und das Strafbezirksgericht Wien werden aufgelassen.
+
+## § 6d
+<!-- {"label":"§ 6d","id":"NOR12017502","since":"2001-01-01","amended_by":"BGBl. I Nr. 57/1999"} -->
+
+§ 6d. (1) In Wien wird das Bezirksgericht Leopoldstadt errichtet.
+(2) Das Bezirksgericht Leopoldstadt ist zur Ausübung der den Bezirksgerichten übertragenen Gerichtsbarkeit in bürgerlichen Rechtssachen, in Strafsachen (§ 9 Abs. 1 StPO) sowie zur Ausübung der den Bezirksgerichten nach § 17 EO übertragenen Gerichtsbarkeit zuständig, soweit hiezu nicht das Bezirksgericht für Handelssachen Wien, das Bezirksgericht Innere Stadt Wien oder der Jugendgerichtshof Wien berufen sind.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12011390","since":"1986-01-01"} -->
@@ -119,16 +127,12 @@ language_status: "official"
 § 12. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR12160058","since":"1991-01-01"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR12160105","since":"2001-01-01"} -->
 
-**Artikel II**
-**Übergangs- und Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 260/1990, zu den §§ 4 und 5, BGBl. Nr. 203/1985)**
-§ 2. (1) Auf Verfahren, die vor dem 1. Jänner 1991 anhängig geworden sind, ist der Art. I auch nach dem 31. Dezember 1990 nicht anzuwenden.
-(2) Auf Exekutionsverfahren ist jedoch der Art. I Z 1 in Verbindung mit dem § 2 Z 6 des Bezirksgerichts-Organisationsgesetzes für Wien auch dann anzuwenden, wenn diese Verfahren mit Ablauf des 31. Dezember 1990 bereits anhängig waren.
-(3) Wird ein vom Strafbezirksgericht Wien rechtskräftig beendetes Strafverfahren nach dem 31. Dezember 1990 erneuert (§§ 292, 359, 477 Abs. 1 StPO), so richtet sich die Zuständigkeit für dieses Verfahren nach dem Art. I Z 2 in Verbindung mit dem § 2 Z 6 des Bezirksgerichts-Organisationsgesetzes für Wien.
-§ 3. Bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an können Durchführungsverordnungen erlassen und organisatorische und personelle Maßnahmen im Zusammenhang mit dem Art. I sowie dem § 2 vorbereitet werden. Solche Verordnungen und Maßnahmen dürfen aber erst mit dem im § 1 genannten Zeitpunkt in Wirksamkeit gesetzt werden.
-§ 4. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+**(Anm.: aus BGBl. I Nr. 57/1999, zu den §§ 1, 2 und 6d, BGBl. Nr. 203/1985)**
+§ 2. (1) Auf Verfahren, die bei den Bezirksgerichten Floridsdorf oder Donaustadt vor dem 1. Jänner 2001 anhängig geworden sind, ist der Art. I auch nach dem 31. Dezember 2000 nicht anzuwenden; dies gilt auch für Verfahrenshandlungen, Entscheidungen oder Verfügungen, die nach der rechtskräftigen Beendigung dieser Verfahren etwa auch infolge einer Nichtigkeits- oder Wiederaufnahmsklage (§§ 529, 530f ZPO) oder einer Wiederaufnahme von Strafverfahren vorzunehmen sind oder vorgenommen werden.
+(2) Auf Exekutionsverfahren ist jedoch der Art. I auch dann anzuwenden, wenn diese Verfahren mit dem Ablauf des 31. Dezember 2000 bereits anhängig waren.
+(3) Weiters ist der Art. I auf Unterbringungs-, Pflegschafts- und Sachwalterschaftsverfahren auch dann anzuwenden, wenn sie bereits vor dem 1. Jänner 2001 anhängig geworden sind. Ist damit eine Änderung der Zuständigkeit verbunden, so bleibt das bisher zuständige Gericht jedoch so lange weiter zuständig, bis alle vor dem 1. Jänner 2001 gestellten Anträge rechtskräftig erledigt worden sind; danach sind diese Verfahren dem nach dem Art. I zuständigen Gericht zu übertragen.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12160041","since":"1989-01-01"} -->
