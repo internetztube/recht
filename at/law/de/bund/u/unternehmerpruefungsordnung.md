@@ -76,7 +76,7 @@ Prüfungsgebühr
 § 7. Wird die Unternehmerprüfung bei Meisterprüfungen oder bei sonstigen Befähigungsprüfungen als Prüfungsteil durchgeführt, so ist auf dessen Durchführung § 3 anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12081240","since":"1993-07-10"} -->
+<!-- {"label":"§ 8","id":"NOR12086929","since":"1995-11-17","amended_by":"BGBl. Nr. 748/1995"} -->
 
 Entfall des Prüfungsteiles Unternehmerprüfung
 § 8. (1) Der Prüfungsteil Unternehmerprüfung entfällt, wenn der Prüfungswerber durch Zeugnisse nachweist, daß er
@@ -87,13 +87,16 @@ Entfall des Prüfungsteiles Unternehmerprüfung
 (2) Weiters entfällt der Prüfungsteil Unternehmerprüfung, wenn der Prüfungswerber durch Zeugnisse den erfolgreichen Abschluß einer der im folgenden genannten Schulen nachweist:
 - 1. Handelsakademie sowie deren Sonderformen gemäß § 75 Abs. 1 lit. a bis c und Abs. 3 des Schulorganisationsgesetzes,
 - 2. Höhere Lehranstalt für wirtschaftliche Berufe und deren Sonderformen gemäß § 77 Abs. 1 lit. a bis c des Schulorganisationsgesetzes,
-- 3. nicht unter Z 1, 2 oder 4 fallende berufsbildende höhere Schulen, deren schwerpunktmäßige Ausbildung im betriebswirtschaftlich-kaufmännischen Bereich liegt,
+- 3. nicht unter eine andere Ziffer dieses Absatzes fallende berufsbildende höhere Schulen, deren schwerpunktmäßige Ausbildung im betriebswirtschaftlich-kaufmännischen Bereich liegt,
 - 4. berufsbildende höhere Schulen, sofern durch das Zeugnis über den erfolgreichen Besuch der betreffenden berufsbildenden höheren Schule und das Zeugnis über eine mindestens dreijährige fachliche Tätigkeit der Befähigungsnachweis für ein Handwerk gemäß § 18 Abs. 1 Z 4 GewO 1973 erbracht wurde,
-- 5. dreijährige Handelsschule,
-- 6. dreijährige Fachschule für wirtschaftliche Berufe,
-- 7. Hotelfachschule, Gastgewerbefachschule und Tourismusfachschule,
-- 8. Werkmeisterschule, sofern Unterricht im Ausmaß von mindestens 160 Unterrichtseinheiten in Deutsch und Schriftverkehr, Kommunikationstechnik, Wirtschaftlicher Bildung und Rechtskunde, Betriebstechnik, Betriebsorganisation, Mitarbeiterausbildung und Führungstechnik erteilt wurde oder ein Zusatzlehrgang im Ausmaß von mindestens 80 Stunden erfolgreich besucht wurde, in dem die zur selbständigen Ausübung eines Gewerbes notwendigen unternehmerischen Kenntnisse vermittelt werden.
-(3) Abs. 2 Z 5 und 6 gilt nicht für Absolventen, die im Schuljahr 1994/95 oder später mit der Schulausbildung begonnen haben, sofern der erfolgreiche Abschluß der Handelsschule oder der dreijährigen Fachschule für wirtschaftliche Berufe nicht durch die erfolgreiche Ablegung einer Abschlußprüfung nachgewiesen wird.
+- 5. Speziallehrgänge, sofern durch Zeugnis nachgewiesen wird, daß Unterricht im Ausmaß von mindestens 160 Unterrichtseinheiten in den Themenbereichen erteilt wurde, die Gegenstand der Unternehmerprüfung sind,
+- 6. dreijährige Handelsschule oder eine mindestens dreijährige Privatschule mit Öffentlichkeitsrecht, in der eine der Handelsschule entsprechende betriebswirtschaftlich-kaufmännische Ausbildung vermittelt wird,
+- 7. dreijährige Fachschule für wirtschaftliche Berufe,
+- 8. Hotelfachschule, Gastgewerbefachschule, Tourismusfachschule und Hotelfachlehrgang für Erwachsene der Salzburger Tourismusschulen Bischofshofen,
+- 9. Werkmeisterschule, sofern durch Zeugnis nachgewiesen wird, daß Unterricht im Ausmaß von mindestens 160 Unterrichtseinheiten in den Themenbereichen erteilt wurde, die Gegenstand der Unternehmerprüfung sind oder ein Zusatzlehrgang im Ausmaß von mindestens 80 Stunden erfolgreich besucht wurde, in dem die zur selbständigen Ausübung eines Gewerbes notwendigen unternehmerischen Kenntnisse vermittelt werden,
+- 10. Fachakademie, sofern durch Zeugnis nachgewiesen wird, daß Unterricht im Ausmaß von mindestens 160 Unterrichtseinheiten in den Themenbereichen erteilt wurde, die Gegenstand der Unternehmerprüfung sind,
+- 11. Meisterschule oder Meisterklasse, sofern durch Zeugnis nachgewiesen wird, daß Unterricht im Ausmaß von mindestens 160 Unterrichtseinheiten in den Themenbereichen erteilt wurde, die Gegenstand der Unternehmerprüfung sind.
+(3) Abs. 2 Z 6 und 7 gilt nicht für Absolventen, die im Schuljahr 1994/95 oder später mit der Schulausbildung begonnen haben, sofern der erfolgreiche Abschluß der betreffenden Schule nicht durch die erfolgreiche Ablegung einer Abschlußprüfung nachgewiesen wird.
 (4) Weiters entfällt der Prüfungsteil Unternehmerprüfung, wenn der Prüfungswerber durch Zeugnisse den erfolgreichen Abschluß der Hochschule für Welthandel in Wien entsprechend der Studien- und Prüfungsordnung BGBl. Nr. 318/1930 oder einer der im folgenden genannten Studienrichtungen (Studienversuche) an einer inländischen Universität nachweist:
 - 1. Studienversuch Angewandte Betriebswirtschaft,
 - 2. Studienrichtung Betriebswirtschaft,
@@ -103,6 +106,7 @@ Entfall des Prüfungsteiles Unternehmerprüfung
 - 6. Studienrichtung Wirtschaftsinformatik,
 - 7. Studienrichtung Wirtschaftspädagogik,
 - 8. Aufbaustudium Betriebs-, Rechts- und Wirtschaftswissenschaften.
+(5) Weiters entfällt der Prüfungsteil Unternehmerprüfung, wenn der Prüfungswerber durch Zeugnisse den erfolgreichen Abschluß eines Studienganges an einer inländischen Fachhochschule nachweist, dessen schwerpunktmäßige Ausbildung im betriebswirtschaftlich-kaufmännischen Bereich liegt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12081241","since":"1993-07-10"} -->
