@@ -1178,13 +1178,6 @@ Monatsentgelt
 § 58. (1) Das Monatsentgelt der Mitarbeiter im Lehrbetrieb ist unter Anwendung des § 21 von dem Betrag zu ermitteln, der bei Vollbeschäftigung 67,69 vH des Gehaltes eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V zuzüglich allfälliger Teuerungszulagen entspricht.
 (2) Bei Anwendung des Abs. 1 sind Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden und Restbeträge von weniger als 50 g zu vernachlässigen.''
 
-## § 58a
-<!-- {"label":"§ 58a","id":"NOR12113271","since":"1997-10-01","amended_by":"BGBl. I Nr. 109/1997"} -->
-
-ABSCHNITT V
-Verschwiegenheitspflicht sonstiger Organe
-§ 58a. Für Organe, die mit Aufgaben der Bundesverwaltung betraut sind und für die keine dienstrechtliche Regelung über die Amtsverschwiegenheit besteht, gilt § 46 Abs. 1 bis 4 BDG 1979.
-
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12105570","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
 
@@ -1285,13 +1278,6 @@ ABSCHNITT VII
 Übergangs- und Schlußbestimmungen
 ---------------------------------
 § 65. Dieses Bundesgesetz tritt einen Monat nach seiner Kundmachung in Kraft. Die auf Grund dieses Bundesgesetzes zu erlassenden Verordnungen können schon von dem auf die Kundmachung dieses Bundesgesetzes folgenden Tage an erlassen werden; sie treten jedoch frühestens gleichzeitig mit dem Inkrafttreten dieses Bundesgesetzes in Kraft.
-
-## § 65a
-<!-- {"label":"§ 65a","id":"NOR12104012","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
-
-Übergangsbestimmung zu § 35
-§ 65a. (1) Hat eine Vertragsbedienstete eine Abfertigung gemäß § 35 Abs. 3 Z 1 in der vor dem 1. Jänner 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 35 Abs. 7 in der bis zum Ablauf des 31. Dezember 1989 geltenden Fassung weiterhin anzuwenden.
-(2) Hat ein Vertragsbediensteter eine Abfertigung gemäß § 35 Abs. 3 Z 1 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 35 Abs. 7 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung weiterhin anzuwenden.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12105577","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
