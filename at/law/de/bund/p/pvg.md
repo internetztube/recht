@@ -563,3 +563,13 @@ Schlußbestimmungen
 (1) (Anm.: Vollziehungsklausel; lautet wie §44 Abs.1 PVG)
 (2) (Anm.: Zu den §§42 und 44 PVG BGBl. Nr.133/1967)
 Mit der Vollziehung des Artikels I Z44 (Anm.: das ist §42 PVG) sind, soweit sie nicht den Ländern obliegt, der Bundesminister für Unterricht und Kunst, sofern aber Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, der Bundesminister für Land- und Forstwirtschaft betraut.
+
+## Art. 13
+<!-- {"label":"Art. 13","id":"NOR12161453","since":"1988-03-19"} -->
+
+**Artikel XIII**
+**(Abs. 2 zu §§ 9, 13 und 27 PVG, BGBl. Nr. 133/1967, Abs. 3 zu Art XI, BGBl. Nr. 148/1988)**
+(Anm: Abs. 1 Inkrafttretensdatum des BG BGBl. Nr. 148/1988)
+(2) Abweichend von Abs. 1 tritt Art. IV mit dem Ablauf der Funktionsperiode der im Jahr 1987 gewählten Organe der Personalvertretung in Kraft. Auf die Vorbereitung der Wahl für die folgende Funktionsperiode ist jedoch diese Bestimmung anzuwenden.
+(3) Die in den Übergangsbestimmungen dieses Bundesgesetzes vorgesehenen Anträge können schon vor dem 1. Oktober 1988, frühestens jedoch ab dem Tage der Verlautbarung dieses Bundesgesetzes im Bundesgesetzblatt gestellt werden.
+(Anm: Abs. 4 Vollziehungsklausel des BG BGBl. Nr. 148/1988)
