@@ -222,7 +222,7 @@ Widerruf und Rückforderung
 (3) Ist jedoch der Anspruch nach Abs. 1 auf den Insolvenz-Ausfallgeld-Fonds übergegangen, so ist ein Zugriff auf künftiges Vermögen, das der Arbeitgeber nach der Aufhebung des Konkurses erworben hat, insoweit ausgeschlossen. Das gleiche gilt sinngemäß in den im § 1 Abs. 1 Z 1 bis 6 angeführten Fällen, jedoch nicht, wenn die nach dem Zwangsausgleich oder Ausgleich dem Insolvenz-Ausfallgeld-Fonds zustehenden Zahlungen einschließlich solcher allenfalls noch aushaftender Masse- bzw. bevorrechteter Forderungen (Geschäftsführungsforderungen) noch nicht erfolgt sind. Wird der Arbeitgeber bzw. dessen Organ im Zusammenhang mit der Insolvenz nach § 1 allerdings wegen schweren Betruges (§ 147 StGB), wegen gewerbsmäßigen Betruges (§ 148 StGB), wegen betrügerischer Krida (§ 156 StGB), wegen Schädigung fremder Gläubiger (§ 157 StGB) oder wegen Begünstigung eines Gläubigers (§ 158 StGB) verurteilt, so ist der Insolvenz-Ausfallgeld-Fonds berechtigt, zur Hereinbringung der auf ihn übergegangenen und nicht hereingebrachten Forderungen auf das Vermögen des Verurteilten zu greifen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12112730","since":"1997-10-01","amended_by":"BGBl. I Nr. 107/1997"} -->
+<!-- {"label":"§ 12","id":"NOR40007776","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 Aufbringung der Mittel und Deckung des Aufwandes
 § 12. (1) Der Leistungsaufwand nach diesem Bundesgesetz und der Verwaltungsaufwand des Insolvenz-Ausfallgeld-Fonds (§ 13) werden bestritten aus:
@@ -236,6 +236,7 @@ Aufbringung der Mittel und Deckung des Aufwandes
 (3) Die Erhöhung des Zuschlages gemäß Abs. 2 Z 1 ist so zu bemessen, daß nach Abdeckung allfälliger Kredite (§ 13 Abs. 3) die voraussichtliche Gebarung des laufenden Jahres und des Folgejahres laut Voranschlag einen Überschuß ergibt, der 10 vH des durchschnittlichen Leistungsaufwandes dieser Jahre nicht übersteigt.
 (4) Für die Einhebung und Abfuhr des Zuschlages gemäß Abs. 1 Z 4 findet § 5 AMPFG Anwendung. Der Zuschlag ist auf ein Konto des Insolvenz-Ausfallgeld-Fonds (§ 13 Abs. 6) abzuführen.
 (5) Die Mittel des Insolvenz-Ausfallgeld-Fonds gemäß Abs. 1 Z 1 bis 4 sind für den Aufwand gemäß § 12 Abs. 1 zweckgebunden.
+(6) Der Insolvenz-Ausfallgeld-Fonds hat im Jahr 2000 2 000 Millionen Schilling in zwei gleichen Teilraten am 1. Juli 2000 und am 1. Dezember 2000 an den beim Hauptverband eingerichteten Ausgleichsfonds der Träger der Pensionsversicherung (§ 447g ASVG) zu überweisen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12112737","since":"1997-09-01","amended_by":"BGBl. I Nr. 107/1997"} -->
