@@ -101,13 +101,6 @@ language_status: "official"
 **Abänderung und Ergänzung des Ersten Verstaatlichungs-Entschädigungsgesetzes.**
 § 11. Angehörige eines Staates, der österreichisches Vermögen konfiskatorischen Maßnahmen unterwirft, können Ansprüche auf Entschädigung auf Grund des Ersten Verstaatlichungs-Entschädigungsgesetzes nur nach Maßgabe der in § 10 vorgesehenen bundesgesetzlichen Regelung geltend machen.
 
-## § 12
-<!-- {"label":"§ 12","id":"NOR12068819","since":"1960-01-03"} -->
-
-FÜNFTER ABSCHNITT.
-Authentische Auslegung.
-§ 12. (Verfassungsbestimmung). § 3 und § 10 Abs. 1 bis 3 des Ersten Verstaatlichungs-Entschädigungsgesetzes, BGBl. Nr. 189/1954, sowie § 2 des vorliegenden Bundesgesetzes entsprechen dem Art. 7 des Bundes-Verfassungsgesetzes in der Fassung 1929 und dem Staatsgrundgesetz vom 21. Dezember 1867, RGBl. Nr. 142.
-
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12068820","since":"1960-01-03"} -->
 
