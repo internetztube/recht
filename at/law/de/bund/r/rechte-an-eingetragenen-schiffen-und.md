@@ -12,6 +12,15 @@ language_status: "official"
 
 # Rechte an eingetragenen Schiffen und Schiffsbauwerken
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12144936","since":"1979-01-01","amended_by":"BGBl. Nr. 304/1978"} -->
+
+**Erster Abschnitt**
+**Allgemeine Vorschriften**
+**§ 1**
+(1) Dieses Gesetz gilt nur für Schiffe, die im Schiffsregister eines deutschen Gerichts eingetragen sind.
+(Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 304/1978)
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12144937","since":"1941-01-01"} -->
 
