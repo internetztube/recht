@@ -1708,6 +1708,18 @@ höchstens die Gehaltsstufe 13. Weiters gebührt abweichend vom Abs. 2 Z 2 dem R
 (7) Im Fall einer allgemeinen Gehaltserhöhung für Bundesbeamte ist der gemäß Abs. 6 zu berücksichtigende Vergleichsbezug für den Monat Juni 1979 mit Wirksamkeit vom Tage dieser allgemeinen Gehaltserhöhung um jenen Hundertsatz zu erhöhen, um den vergleichbare Bezüge auf Grund dieser allgemeinen Gehaltserhöhung angehoben werden. Dabei sind Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden und Restbeträge von weniger als 50 g zu vernachlässigen.
 (8) Die Richter im Evidenzbüro des Obersten Gerichtshofes sind beim Landesgericht für Zivilrechtssachen Wien für die Wahl des Personalsenates wahlberechtigt.
 
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12161490","since":"1988-05-01"} -->
+
+Artikel VI
+(Anm.: zu §§ 2, 9, 9a, 9b, 17, 26 und 66, BGBl. Nr. 305/1961)
+(1) Bei Personen, die vor dem 1. Mai 1988 zum Richter ernannt worden sind, gelten, sofern die Aufnahmeerfordernisse nach § 2 Abs. 1 Z 1 bis 3 des Richterdienstgesetzes weiterhin gegeben sind, die übrigen Ernennungserfordernisse des § 26 des Richterdienstgesetzes als erfüllt.
+(2) Richteramtsanwärter, die am 1. Mai 1988 bereits eine zweijährige Rechtspraxis im Sinn des § 26 Abs. 1 des Richterdienstgesetzes zurückgelegt haben, können auch ohne Ausbildung an den im § 9 Abs. 2 des Richterdienstgesetzes aufgezählten Ausbildungsstationen zur Richteramtsprüfung zugelassen werden.
+(3) Der Ausschuß der Rechtsanwaltskammer und die Notariatskammer haben erstmals innerhalb von zwei Monaten nach Inkrafttreten der §§ 9a und 9b des Richterdienstgesetzes Ausfertigungen der in diesen Bestimmungen vorgesehenen Listen an den Präsidenten des Oberlandesgerichtes zu übermitteln.
+(4) Die Funktionsperiode der auf Grund des § 17 des Richterdienstgesetzes in der Fassung vor diesem Bundesgesetz bestellten Richteramtsprüfungskommissionen endet mit 31. Dezember 1990.
+(5) Für die Vergütungen der Prüfungskommissäre einer Ergänzungsprüfung nach § 4 Z 3 des Berufsprüfungs-Anrechnungsgesetzes, BGBl. Nr. 523/1987, gelten § 28 des Rechtsanwaltsprüfungsgesetzes, BGBl. Nr. 556/1985, und die jeweilige Verordnung zu dieser Bestimmung sinngemäß.
+(6) Die Gehaltsstufe und der Vorrückungstermin von Richtern und Staatsanwälten der Gehaltsgruppe III, die bei der Ernennung auf eine der Gehaltsgruppe III zugeordnete Planstelle auf Grund ihrer gemäß § 66 Abs. 3 des Richterdienstgesetzes bzw. § 42 Abs. 6 des Gehaltsgesetzes 1956 für die Vorrückung ermittelten Dienstzeit noch nicht die Gehaltsstufe 9 erreicht hatten und sich am 1. Mai 1988 noch in der Gehaltsgruppe III im Dienststand befinden, bestimmen sich mit Wirksamkeit vom 1. Mai 1988 so, als hätten § 66 Abs. 12 des Richterdienstgesetzes bzw. § 42 Abs. 3 des Gehaltsgesetzes 1956, jeweils in der Fassung dieses Bundesgesetzes, bereits zum Zeitpunkt der betreffenden Ernennung gegolten.
+
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161491","since":"1988-01-01"} -->
 
