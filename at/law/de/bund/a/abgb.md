@@ -5083,9 +5083,9 @@ Erlöschung des Rechtes der Gewährleistung.
 (3) Den Wirten werden gleichgehalten die Besitzer von Badeanstalten in Rücksicht auf die üblicherweise eingebrachten Sachen der Badegäste.
 
 ## § 970a
-<!-- {"label":"§ 970a","id":"NOR12018697","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 970a","id":"NOR12039752","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
-§ 970a. Ablehnung der Haftung durch Anschlag ist ohne rechtliche Wirkung. Für Kostbarkeiten, Geld oder Wertpapiere haftet der Gastwirt nur bis zum Betrage von 6000 S, es sei denn, daß er diese Sachen in Kenntnis ihrer Beschaffenheit zur Aufbewahrung übernommen hat oder daß der Schaden von ihm selbst oder seinen Leuten verschuldet ist.
+§ 970a. Ablehnung der Haftung durch Anschlag ist ohne rechtliche Wirkung. Für Kostbarkeiten, Geld oder Wertpapiere haftet der Gastwirt nur bis zum Betrage von 7500 S, es sei denn, daß er diese Sachen in Kenntnis ihrer Beschaffenheit zur Aufbewahrung übernommen hat oder daß der Schaden von ihm selbst oder seinen Leuten verschuldet ist.
 
 ## § 970b
 <!-- {"label":"§ 970b","id":"NOR12018698","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->

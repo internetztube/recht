@@ -144,12 +144,12 @@ befinden.
 (2) Der § 5 Abs. 2 und die §§ 6 bis 8, 10 bis 14, 15 Abs. 2 und die §§ 17 bis 20 und 23 Eisenbahn- und Kraftfahrzeughaftpflichtgesetz, BGBl. Nr. 48/1959, gelten sinngemäß.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12070992","since":"1989-09-01","amended_by":"BGBl. Nr. 428/1989"} -->
+<!-- {"label":"§ 11","id":"NOR12089322","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 **Haftungsgrenzen**
 § 11. (1) Die in diesem Bundesgesetz festgesetzte Haftung ist hinsichtlich jedes schädigenden Vorgangs in folgender Weise begrenzt:
-- 1. hinsichtlich der Tötung oder der Verletzung von Menschen mit einem Kapitalsbetrag von S 2 000 000 oder mit einem Rentenbetrag von jährlich S 150 000 für den einzelnen Verletzten; im Falle der Tötung oder Verletzung mehrerer Menschen durch dasselbe Ereignis ist die Haftung mit dem Dreifachen dieser Beträge begrenzt;
-- 2. hinsichtlich der Schäden an Sachen mit einem Betrag von S 90 000 000, auch wenn mehrere Sachen beschädigt worden sind; sind Schäden an Liegenschaften darunter, so erhöht sich dieser Betrag auf S 200 000 000, wobei der Mehrbetrag von S 110 000 000 nur für den Ersatz dieser Schäden verwendet werden darf.
+- 1. hinsichtlich der Tötung oder der Verletzung von Menschen mit einem Kapitalsbetrag von 4 000 000 S oder mit einem Rentenbetrag von jährlich 240 000 S für den einzelnen Verletzten; im Falle der Tötung oder Verletzung mehrerer Menschen durch dasselbe Ereignis ist die Haftung mit dem Dreifachen dieser Beträge begrenzt;
+- 2. hinsichtlich der Schäden an Sachen mit einem Betrag von 120 000 000 S, auch wenn mehrere Sachen beschädigt worden sind; sind Schäden an Liegenschaften darunter, so erhöht sich dieser Betrag auf 250 000 000 S, wobei der Mehrbetrag von 130 000 000 S nur für den Ersatz dieser Schäden verwendet werden darf.
 (2) Sind auf Grund desselben Ereignisses an mehrere Geschädigte Ersätze zu leisten, die insgesamt die im Abs. 1 genannten Höchstbeträge übersteigen, so verringern sich die einzelnen Ersätze in dem Verhältnis, in dem ihr Gesamtbetrag zum Höchstbetrag steht.
 (3) Unberührt bleiben Vorschriften, nach welchen der in § 10 genannte Haftpflichtige für den verursachten Schaden in weiterem Umfang als nach den Bestimmungen dieses Bundesgesetzes haftet oder nach denen ein anderer zum Schadenersatz verpflichtet ist.
 
@@ -163,12 +163,12 @@ befinden.
 - 3. der schädigende Vorgang durch Krieg, ein kriegerisches Unternehmen, Bürgerkrieg, Aufruhr, Aufstand oder Terroranschlag verursacht worden ist.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12070994","since":"1976-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR12089323","since":"1998-07-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 **Haftpflichtversicherung**
 § 13. (1) Die Erteilung einer Betriebsaufnahmebewilligung ist vom Abschluß einer Haftpflichtversicherung abhängig, mit der die im § 10 bestimmte Haftpflicht nach Maßgabe des Betriebsumfanges und der Betriebsgefahr bis zu den im § 11 festgesetzten Haftungshöchstgrenzen voll gedeckt ist. Die Versicherung muß jedoch einen Schaden durch höhere Gewalt (§ 9 EKHG) nicht decken.
-(2) Die Versicherung ist bei einem zum Geschäftsbetrieb in Österreich zugelassenen Versicherungsunternehmen zu den vom Bundesminister für Finanzen genehmigten allgemeinen Versicherungsbedingungen zu schließen.
-(3) Sind die in Österreich zum Geschäftsbetrieb zugelassenen Versicherungsunternehmen zum Abschluß der Versicherung entweder überhaupt nicht oder nur zu unzumutbaren, vom internationalen Prämienniveau erheblich abweichenden Bedingungen bereit, so kann die Versicherung mit einem gleichwertigen Haftungsumfang auch mit einem Versicherungsunternehmen in einem Staat abgeschlossen werden, in dem das Unternehmen zum Geschäftsbetrieb zugelassen ist. Dies jedoch nur, wenn mit diesem Staat im Zeitpunkt des Abschlusses des Versicherungsvertrages Vollstreckungsrechtshilfe vereinbart ist und die Zuständigkeit eines inländischen Gerichtes besteht.
+(2) Die Versicherung ist bei einem zum Betrieb dieses Versicherungszweigs in Österreich berechtigten Versicherer abzuschließen; darauf muß österreichisches Recht anzuwenden sein. Der Versicherer hat die Versicherungsbedingungen der Versicherungsaufsichtsbehörde vor ihrer Verwendung mitzuteilen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 140/1997)
 (4) Das Versicherungsunternehmen hat der Behörde den Abschluß der Versicherung sowie jeden Umstand, der das Nichtbestehen oder die Beendigung der vorgeschriebenen Haftpflichtversicherung zur Folge hat, anzuzeigen.
 (5) Bei Einlangen einer Anzeige über einen Umstand, der das Nichtbestehen oder die Beendigung der vorgeschriebenen Haftpflichtversicherung zur Folge hat, hat die Behörde, sofern der Konzessionsinhaber nicht innerhalb einer von der Behörde festzusetzenden Frist den Bestand einer entsprechenden Haftpflichtversicherung nachweist, den Betrieb einzustellen.
 (6) Im Falle von bewilligungspflichtigen Änderungen und Erweiterungen der Rohrleitungen und Anlagen im Sinne des § 3 Abs. 2 gelten nach Maßgabe der Änderung der Betriebsgefahr die Abs. 1 und 2 sinngemäß.
