@@ -477,11 +477,13 @@ des sich gemäß § 5 Abs. 1 und 2 ergebenden ruhegenussfähigen Monatsbezuges d
 <!-- {"label":"§ 27","id":"NOR40035052","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
 **Vorschuss und Geldaushilfe**
-§ 27. (1) Ist eine Person, die Anspruch auf Ruhe- oder Versorgungsgenuss hat, unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihr auf Antrag ein unverzinslicher Vorschuss bis zur Höhe des dreifachen Ruhe- oder Versorgungsbezuges gewährt werden. Die Gewährung des Vorschusses kann von Sicherstellungen abhängig gemacht werden.
-(2) Der Vorschuss ist durch Abzug von den gebührenden Ruhe- oder Versorgungsbezügen längstens innerhalb von vier Jahren hereinzubringen, bei der Festsetzung der Abzugsraten ist auf die wirtschaftlichen Verhältnisse des Vorschussempfängers billige Rücksicht zu nehmen. Der Vorschuss kann auch vorzeitig zurückgezahlt werden. Erlischt der Anspruch auf Ruhe- oder Versorgungsgenuss, so können zur Deckung eines noch nicht zur Gänze zurückgezahlten Vorschusses die dem Vorschussempfänger selbst zustehenden Geldleistungen herangezogen werden.
-(3) Wenn besonders berücksichtigungswürdige Gründe vorhanden sind, können auch ein höherer Vorschuss und längere Rückzahlungsfristen bewilligt werden.
-(4) Ist eine Person, die Anspruch auf Ruhe- oder Versorgungsgenuss hat, unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihr auch eine Geldaushilfe gewährt werden.
-(5) Zur Gewährung eines Vorschusses, der die Höhe des dreifachen Ruhe- oder Versorgungsbezuges übersteigt oder der innerhalb eines Zeitraumes von mehr als vier Jahren zurückgezahlt werden soll, ist die Zustimmung des Bundesministeriums für Finanzen erforderlich. Das Gleiche gilt für die Gewährung einer Geldaushilfe, die für sich allein oder zusammen mit den im selben Kalenderjahr gewährten Geldaushilfen die für das Bundesministerium für Verkehr, Innovation und Technologie jeweils hiefür festgesetzte finanzielle Zuständigkeit übersteigt.
+§ 27. (1) Einer Person, die Anspruch auf Ruhe- oder Versorgungsgenuss hat, kann auf Antrag ein Vorschuss bis höchstens 7 300 € gewährt werden, wenn sie
+- 1. unverschuldet in Notlage geraten ist oder
+- 2. sonst berücksichtigungswürdige Gründe vorliegen. Die Gewährung eines Vorschusses kann von Sicherstellungen abhängig gemacht werden.
+(2) Der Vorschuss ist durch Abzug von den gebührenden Ruhe- oder Versorgungsbezügen längstens binnen 60 Monaten hereinzubringen. Erlischt der Anspruch auf Ruhe- oder Versorgungsgenuss vor Tilgung des Vorschusses, so sind zur Rückzahlung zunächst die dem Vorschussempfänger selbst zustehenden Geldleistungen heranzuziehen.
+(3) Einer Person, die Anspruch auf Ruhe- oder Versorgungsgenuss hat, kann auch eine Geldaushilfe gewährt werden, wenn sie
+- 1. unverschuldet in Notlage geraten ist oder
+- 2. sonst berücksichtigungswürdige Gründe vorliegen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40020599","since":"2000-10-01"} -->
@@ -511,11 +513,9 @@ des sich gemäß § 5 Abs. 1 und 2 ergebenden ruhegenussfähigen Monatsbezuges d
 § 32. (1) Geldleistungen sind dem Anspruchsberechtigten oder seinem gesetzlichen Vertreter nach den für den Zahlungsverkehr der Österreichischen Bundesbahnen geltenden Vorschriften im Inland zuzustellen. Sie können auf Verlangen des Anspruchsberechtigten oder seines gesetzlichen Vertreters auch auf ein Scheckkonto bei der Österreichischen Postsparkasse oder auf ein Girokonto bei einer anderen inländischen Kreditunternehmung überwiesen werden.
 (2) Die Gebühren für die Zustellung der Geldleistungen im Inland tragen die Österreichischen Bundesbahnen.
 (3) Die Auszahlung wiederkehrender Geldleistungen durch Überweisung ist unter folgenden Voraussetzungen zulässig:
-- a) Über das Konto auf das die Geldleistungen überwiesen werden sollen, muss der Anspruchsberechtigte allein verfügungsberechtigt sein. Außer dem Anspruchsberechtigten kann jedoch seiner Gattin die Verfügungsberechtigung eingeräumt werden, wenn sie sich unwiderruflich verpflichtet, den Österreichischen Bundesbahnen Geldleistungen, die infolge des Todes des Anspruchsberechtigten zu Unrecht auf dessen Konto überwiesen worden sind, bis zur Höhe jenes Betrages zu ersetzen, den sie nach dem Tod des Anspruchsberechtigten von dessen Konto abgehoben hat. Unter den gleichen Voraussetzungen kann die Verfügungsberechtigung auch dem Gatten einer Anspruchsberechtigten eingeräumt werden, sofern er Bundesbahnbeamter ist. Der Ersatz zu Unrecht empfangener Geldleistungen hat nach Maßgabe der Bestimmungen des § 36 Abs. 2 zu erfolgen.
-- b) Außerdem muss sich die Kreditunternehmung verpflichten, die wiederkehrenden Geldleistungen, die infolge des Todes des Anspruchsberechtigten zu Unrecht auf dessen Konto überwiesen worden sind, den Österreichischen Bundesbahnen insoweit zu erstatten, als diese nicht gemäß lit. a vom weiteren Verfügungsberechtigten zu ersetzen sind.
-(4) Der Anspruchsberechtigte hat auf Verlangen innerhalb einer festzusetzenden angemessenen Frist amtliche Lebensbestätigungen beizubringen.
-(5) Der Anspruchsberechtigte, der seinen Wohnsitz oder gewöhnlichen Aufenthalt im Ausland hat, muss alljährlich bis längstens 1. März eine amtliche Lebensbestätigung nach dem Stand vom 1. Jänner desselben Jahres und, wenn er die Kinderzulage bezieht, eine amtliche Bestätigung über seinen Familienstand, der Ruhegenussempfänger auch den Nachweis über den ungeänderten Besitz der österreichischen Staatsbürgerschaft den Österreichischen Bundesbahnen vorlegen. Der überlebende Ehegatte und der frühere Ehegatte, die ihren Wohnsitz oder gewöhnlichen Aufenthalt im Ausland haben, müssen außerdem alljährlich bis zu demselben Zeitpunkt eine amtliche Bestätigung darüber beibringen, dass sie nicht wieder geheiratet haben.
-(6) Wenn die amtlichen Bestätigungen nicht rechtzeitig vorgelegt werden, ist bis zu ihrem Einlangen mit der Zahlung auszusetzen.
+- 1. Über das Konto, auf das die Geldleistungen überwiesen werden sollen, muss der Anspruchsberechtigte allein verfügungsberechtigt sein. Außer dem Anspruchsberechtigten kann jedoch seinem Ehegatten die Verfügungsberechtigung eingeräumt werden, wenn er sich unwiderruflich verpflichtet, den Österreichischen Bundesbahnen Geldleistungen, die infolge des Todes des Anspruchsberechtigten zu Unrecht auf dessen Konto überwiesen worden sind, bis zur Höhe jenes Betrages zu ersetzen, den er nach dem Tod des Anspruchsberechtigten von dessen Konto behoben hat. Der Ersatz zu Unrecht empfangener Geldleistungen hat nach Maßgabe der Bestimmungen des § 36 Abs. 2 zu erfolgen.
+- 2. Außerdem muss sich die Kreditunternehmung verpflichten, die wiederkehrenden Geldleistungen, die infolge des Todes des Anspruchsberechtigten zu Unrecht auf dessen Konto überwiesen worden sind, den Österreichischen Bundesbahnen insoweit zu erstatten, als diese nicht gemäß Z 1 vom weiteren Verfügungsberechtigten zu ersetzen sind.
+(4) Der Anspruchsberechtigte hat auf Verlangen binnen einer angemessenen Frist amtliche Lebensbestätigungen beizubringen. Wenn die amtliche Lebensbestätigung nicht rechtzeitig vorgelegt wird, ist bis zu ihrem Einlangen mit der Zahlung auszusetzen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40020604","since":"2000-10-01"} -->
@@ -891,6 +891,12 @@ abzuziehen und das Resultat durch die Zahl 21 802 zu dividieren.
 - 6. vom 1. Jänner 2002 bis zum 31. März 2002 ein Zeitraum von zwölf Monaten,
 - 7. vom 1. April 2002 bis zum 30. Juni 2002 ein Zeitraum von 14 Monaten,
 - 8. vom 1. Juli 2002 bis zum 30. September 2002 ein Zeitraum von 16 Monaten.
+
+## § 54b
+<!-- {"label":"§ 54b","id":"NOR40035056","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+
+**Vorschuss**
+§ 54b. § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 ist auf Vorschüsse anzuwenden, die ab dem 1. Jänner 2003 beantragt werden. Auf Vorschüsse, die vor diesem Zeitpunkt beantragt wurden, ist § 27 in der bis zum 31. Dezember 2002 geltenden Fassung weiterhin anzuwenden.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40020657","since":"2001-01-01"} -->
