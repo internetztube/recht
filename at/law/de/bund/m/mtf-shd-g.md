@@ -187,7 +187,7 @@ von Blinden: "Heilmasseur" - "Heilmasseurin";
 - k) "Desinfektionsgehilfe" - "Desinfektionsgehilfin" (§ 44 lit. k).
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12130881","since":"1994-01-01","amended_by":"BGBl. Nr. 872/1992"} -->
+<!-- {"label":"§ 52","id":"NOR40027514","since":"2002-01-19","amended_by":"BGBl. I Nr. 30/2002"} -->
 
 **V. Teil.**
 **Gemeinsame Bestimmungen.**
@@ -212,6 +212,7 @@ erfolgen.
 (7) Eine der im § 44 angeführten Tätigkeiten in den Sanitätshilfsdiensten - die in lit. h des § 44 genannten Tätigkeiten ausgenommen - darf berufsmäßig bereits vor Ablegung der in den §§ 45 bis 50 vorgesehenen kursmäßigen Ausbildung ausgeübt werden. Die erfolgreiche Absolvierung dieser Ausbildung ist innerhalb von zwei Jahren ab Berufsantritt nachzuweisen. Kann nach Ablauf der zweijährigen Frist die erfolgreiche Absolvierung der Ausbildung nicht nachgewiesen werden, erlischt die Berechtigung zur weiteren berufsmäßigen Ausübung der Tätigkeit im Sanitätshilfsdienst. Die Unterbrechung einer Tätigkeit in den Sanitätshilfsdiensten infolge Präsenzdienstleistung nach dem Wehrgesetz 1990, BGBl. Nr. 305, in der jeweils geltenden Fassung, infolge Ableistung des Zivildienstes gemäß Zivildienstgesetz 1986, BGBl. Nr. 679, in der jeweils geltenden Fassung, infolge Karenzurlaubes nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221, in der jeweils geltenden Fassung, oder infolge einer länger als drei Monate dauernden Erkrankung hemmt den Lauf der zweijährigen Frist.
 (8) Ein über den erfolgreichen Abschluß des zweiten Ausbildungsjahres in der allgemeinen Krankenpflege oder in der Kinderkranken- und Säuglingspflege oder des ersten Ausbildungsjahres in der psychiatrischen Krankenpflege ausgestelltes Zeugnis berechtigt zur berufsmäßigen Ausübung der im § 44 lit. a, b, f und g genannten Tätigkeiten ohne Ablegung der in den §§ 45 bis 50 vorgesehenen kursmäßigen Ausbildung.
 (9) Personen, die zur freiberuflichen Ausübung gemäß Abs. 4 berechtigt sind, sowie Personen, die im Rahmen von Institutionen, die Hauskrankenpflege anbieten, gemäß Abs. 5 tätig sind, ist auf Antrag von der nach dem Wohnsitz des (der) Antragstellers (Antragstellerin) zuständigen Bezirksverwaltungsbehörde ein mit Lichtbild versehener Berufsausweis, der die betreffende Berufsbezeichnung (§§ 23, 43 i Abs. 2) enthält, auszustellen. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nähere Bestimmungen über Form und Inhalt der Berufsausweise durch Verordnung festzulegen.
+(10) Personen gemäß § 44a Abs. 1 Z 1 bis 3 sind berechtigt, Sauerstoff zu verabreichen, solange ein Arzt nicht zur Verfügung steht.
 
 ## § 52a
 <!-- {"label":"§ 52a","id":"NOR12130882","since":"1994-01-01"} -->
@@ -372,7 +373,7 @@ Zurücknahme der Berufsberechtigung
 (2) Dieses Bundesgesetz tritt am 1. September 1961 in Kraft. Die Durchführungsverordnungen können bereits von dem seiner Kundmachung nachfolgenden Tag an erlassen werden; sie treten frühestens zugleich mit diesem Bundesgesetz in Kraft.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12143089","since":"1999-03-11","amended_by":"BGBl. I Nr. 46/1999"} -->
+<!-- {"label":"§ 68","id":"NOR40027516","since":"2002-01-19","amended_by":"BGBl. I Nr. 30/2002"} -->
 
 § 68. (1) Die Änderung des Titels, § 1, § 3, § 7 Abs. 5 und 6, § 12 Abs. 1, § 12a, § 14 Abs. 2 und 5, § 18 Abs. 3, § 19a, § 21, § 37 Abs. 1, § 41 Abs. 1 lit. h, § 42, § 43, § 43f Abs. 1 und 4, § 43i Abs. 1, § 45 Abs. 5, § 49 Abs. 1, § 51 lit. i, § 52 Abs. 1 Z 1, 2, 3 und 6 samt Überschrift, § 52 Abs. 2 bis 9, § 52a Abs. 1 bis 5 samt Überschrift, § 52b Abs. 1 und 2 samt Überschrift, § 52c samt Überschrift, § 52d samt Überschrift, § 53 Abs. 2, § 54 Abs. 1 und 4 samt Überschrift, § 56 samt Überschrift, die Überschrift des 2. Hauptstückes des V. Teiles, § 57a samt Überschrift, § 57b Abs. 1, 2, 5 und 6 samt Überschrift, § 58, § 60 und § 68 in der Fassung des Bundesgesetzes BGBl. Nr. 872/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) § 7 Abs. 3, § 8 Abs. 1, § 14 Abs. 3, § 39 und § 43e in der Fassung des Bundesgesetzes BGBl. Nr. 872/1992 treten mit 1. September 1993 in Kraft.
@@ -386,6 +387,9 @@ Zurücknahme der Berufsberechtigung
 (9) Der II. Teil, das 1. Hauptstück des IV. Teiles, der I. und V. Teil, soweit sie den Krankenpflegefachdienst und den Pflegehelfer betreffen, sowie die Anlage, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/1997, treten mit Ablauf des 31. August 1997 außer Kraft. Sie sind jedoch insofern weiterhin anzuwenden, als auf sie in den übrigen Bestimmungen dieses Bundesgesetzes verwiesen wird.
 (10) Die Änderung des Titels und § 68 Abs. 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/1997 treten mit 1. September 1997 in Kraft.
 (11) § 44a tritt mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 46/1999 folgenden Tag in Kraft.
+(Anm.: Abs. 12 wurde nicht vergeben)
+(13) § 52 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2002 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 1. Juli 2002 außer Kraft.
+(14) Der Entfall der §§ 44 lit. a, 44a und 51 lit. a sowie § 45 Abs. 2, § 47 Abs. 2, § 49 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2002, treten mit 1. Juli 2002 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161696","since":"1990-07-27"} -->
