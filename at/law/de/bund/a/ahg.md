@@ -62,6 +62,16 @@ II. Abschnitt.
 Verfahren.
 § 8. Der Geschädigte hat zunächst den Rechtsträger, gegen den er den Ersatzanspruch geltend machen will, zur Anerkennung des Ersatzanspruches schriftlich aufzufordern. Kommt dem Geschädigten binnen drei Monaten nach Einlangen dieser Aufforderung beim Rechtsträger eine Erklärung über sein Begehren nicht zu oder wird innerhalb dieser Frist der Ersatz ganz oder zum Teile verweigert, so kann er den Ersatzanspruch durch Klage gegen den Rechtsträger geltend machen.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR12003790","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
+
+§ 9. (1) Zur Entscheidung über die Klage des Geschädigten gegen den Rechtsträger auf Ersatz ist in erster Instanz das mit der Ausübung der Gerichtsbarkeit in bürgerlichen Rechtssachen betraute Landesgericht, in dessen Sprengel die Rechtsverletzung begangen wurde, ausschließlich zuständig.
+(2) Vorbehaltlich des Abs. 4 erstreckt sich für den Anwendungsbereich dieses Bundesgesetzes der Sprengel des Landesgerichts auf das Bundesland, in dem sich das Landesgericht befindet; wenn aber die Rechtsverletzung in Wien oder in Niederösterreich begangen wurde, ist das Landesgericht für Zivilrechtssachen Wien zuständig.
+(3) Die Gerichtsbarkeit wird ohne Rücksicht auf den Wert des Streitgegenstandes durch Senate ausgeübt.
+(4) Vorbehaltlich des Abs. 5 ist auf Klagen des Rechtsträgers gegen das schuldtragende Organ auf Rückersatz das Arbeits- und Sozialgerichtsgesetz anzuwenden.
+(5) Wird der Ersatzanspruch aus einer Verfügung des Präsidenten eines Gerichtshofes erster Instanz oder eines Oberlandesgerichts oder aus einem kollegialen Beschluß eines dieser Gerichtshöfe abgeleitet, die nach den Bestimmungen dieses Bundesgesetzes unmittelbar oder im Instanzenzuge zuständig wären, so ist ein anderes Gericht gleicher Gattung zur Verhandlung und Entscheidung der Rechtssache vom übergeordneten Gericht zu bestimmen.
+(6) Der Geschädigte kann den Ersatz des Schadens, den ihm ein Organ eines im § 1 dieses Bundesgesetzes genannten Rechtsträgers in Vollziehung des Gesetzes, zugefügt hat, gegen das Organ im ordentlichen Rechtsweg nicht geltend machen.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12003791","since":"1949-02-01"} -->
 
