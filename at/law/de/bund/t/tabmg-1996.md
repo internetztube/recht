@@ -506,12 +506,12 @@ des Nettopreises.
 (3) Inhabern von Tabakverkaufsstellen ist jede andere Form der Werbung für Tabakerzeugnisse und für ihr Unternehmen, soweit sie den Verkauf von Tabakerzeugnissen betrifft, untersagt.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12057308","since":"2000-07-01","amended_by":"BGBl. I Nr. 143/1999"} -->
+<!-- {"label":"§ 40","id":"NOR40013811","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Verkauf von Tabakerzeugnissen in Gaststätten**
 § 40. (1) Inhaber einer Gewerbeberechtigung zur Ausübung des Gastgewerbes gemäß § 142 Abs. 1 der Gewerbeordnung 1994 oder zur Ausübung der Tätigkeit gemäß § 143 Z 6, 7 oder 8 der Gewerbeordnung 1994, die keine mit diesen Gewerben in Verbindung stehende Tabaktrafik führen, sind berechtigt, Tabakerzeugnisse, die sie in einer Tabaktrafik zu den Kleinverkaufspreisen eingekauft haben, innerhalb ihrer Betriebsräume, einschließlich der Gastgärten, an ihre Gäste zu verkaufen; für den Verkauf können auch Automaten verwendet werden. Das gleiche gilt für die zur Ausübung des Buschenschankes im Sinne der Begriffsbestimmungen des § 2 Abs. 9 der Gewerbeordnung 1994 Berechtigten für die Dauer des Ausschankes.
 (2) Wird eine der im Abs. 1 angeführten gastgewerblichen Tätigkeiten am selben Standort neben anderen Gewerben ausgeübt, so gilt Abs. 1 nur, wenn die Betriebsräume, in denen die gastgewerblichen Dienstleistungen erbracht werden, den Charakter eines Gastgewerbebetriebes aufweisen.
-(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 143/1999)
+(3) Die im Abs. 1 bezeichneten Personen dürfen die Tabakerzeugnisse nur zu Preisen verkaufen, die um mindestens zehn Prozent über den Kleinverkaufspreisen liegen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12054721","since":"1996-01-01"} -->
