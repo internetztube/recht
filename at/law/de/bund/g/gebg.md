@@ -29,7 +29,7 @@ language_status: "official"
 - 4. die als Gesandte fremder Mächte bestellten Angehörigen auswärtiger Staaten rücksichtlich der von ihnen selbst oder ihren Bevollmächtigten oder Vertretern statt ihrer ausgestellten Schriften, sofern diese sich nicht auf Rechtsgeschäfte über unbewegliche, im Inlande gelegene Sachen oder auf den letzteren haftende Forderungen beziehen. (BGBl. Nr. 116/1957, Z 1 lit. a.)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12042948","since":"1981-02-10","amended_by":"BGBl. Nr. 48/1981"} -->
+<!-- {"label":"§ 3","id":"NOR12057768","since":"1999-07-01","amended_by":"BGBl. I Nr. 92/1999"} -->
 
 § 3. (1) Die Gebühren sind entweder feste Gebühren oder Hundertsatzgebühren.
 (2) Die festen Gebühren sind, sofern in den Tarifbestimmungen nichts anderes verfügt wird, durch Verwendung von Stempelmarken zu entrichten; durch Verordnung oder fallweise Verfügung kann die Entrichtung dieser Gebühren durch amtlichen Aufdruck von Stempelwertzeichen (Stempelaufdruck) auf unbeschriebenes, zur Ausfertigung von Schriften bestimmtes Papier, und zwar auf ganz leeres Papier oder auf unbeschriebene Vordrucke (Blankette), angeordnet oder gestattet werden.
@@ -52,10 +52,10 @@ language_status: "official"
 (3) Die in den Tarifbestimmungen „für jeden Bogen“ festgesetzte Gebühr ist im vollen Betrage zu entrichten, auch wenn zu der bezüglichen Schrift weniger als ein Bogen verwendet wird.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12056110","since":"1997-12-01","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 6","id":"NOR12057350","since":"1999-07-01","amended_by":"BGBl. I Nr. 28/1999"} -->
 
 § 6. (1) Bei den einer festen Gebühr unterliegenden Schriften sind der zweite und jeder weitere Bogen mit dem für den ersten Bogen vorgeschriebenen Stempel zu versehen; beträgt jedoch die feste Gebühr für den ersten Bogen mehr als 180 S, so unterliegt jeder weitere Bogen der festen Gebühr von 180 S.
-(2) Bei Rechtsgeschäften, die einer Hundertsatzgebühr unterliegen, ist für den zweiten und jeden weiteren Bogen der bezüglichen Schrift (Urkunde) eine feste Gebühr von je 180 S in Stempelmarken zu entrichten. Ist diese Urkunde ein Annahmeschreiben, so sind für die Entrichtung der Bogengebühr die Anzahl der Bogen des Annahmeschreibens und eines bezüglichen Anbotschreibens maßgeblich; die Gebühr ist in diesem Falle zur Gänze auf dem ersten Bogen des Annahmeschreibens zu entrichten.
+(2) Bei Rechtsgeschäften, die einer Hundertsatzgebühr unterliegen, ist für den zweiten und jeden weiteren Bogen der bezüglichen Schrift (Urkunde) eine feste Gebühr von je 180 S, sofern in diesem Bundesgesetz nichts anderes bestimmt ist, in Stempelmarken zu entrichten. Ist diese Urkunde ein Annahmeschreiben, so sind für die Entrichtung der Bogengebühr die Anzahl der Bogen des Annahmeschreibens und eines bezüglichen Anbotschreibens maßgeblich; die Gebühr ist in diesem Falle zur Gänze auf dem ersten Bogen des Annahmeschreibens zu entrichten.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12042952","since":"1957-12-20"} -->
@@ -69,7 +69,7 @@ language_status: "official"
 (2) Die Veranlassung einer amtlichen einfachen oder vidimierten Abschrift oder die Vidimierung einer von der Partei selbst verfaßten Abschrift oder die Überreichung einer Schrift zur amtlichen Aufbewahrung ist kein amtlicher Gebrauch im Sinne des Abs. 1.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12048936","since":"1987-03-13","amended_by":"BGBl. Nr. 80/1987"} -->
+<!-- {"label":"§ 9","id":"NOR12057770","since":"1999-07-01","amended_by":"BGBl. I Nr. 92/1999"} -->
 
 § 9. (1) Wird eine Gebühr, die nicht vorschriftsmäßig in Stempelmarken entrichtet wurde, ausgenommen die Gebühr für Wechsel (§ 33 TP 22), mit Bescheid festgesetzt, so ist eine Gebührenerhöhung im Ausmaß von 50 vH der verkürzten Gebühr zu erheben. Diese Gebührenerhöhung ist nicht zu erheben, wenn eine Gebühr im Ausland in Stempelmarken zu entrichten gewesen wäre.
 (2) Das Finanzamt kann zur Sicherung der Einhaltung der Gebührenvorschriften bei nicht ordnungsgemäßer Entrichtung oder nicht ordnungsgemäßer Gebührenanzeige bei den im Abs. 1 genannten Gebühren zusätzlich eine Erhöhung bis zu 50 vH, bei den anderen Gebühren eine Erhöhung bis zum Ausmaß der verkürzten (gesetzmäßigen) Gebühr erheben. Bei Festsetzung dieser Gebührenerhöhung ist insbesondere zu berücksichtigen, inwieweit dem Gebührenschuldner bei Beachtung dieses Bundesgesetzes das Erkennen der Gebührenpflicht einer Schrift oder eines Rechtsgeschäftes zugemutet werden konnte, ob eine Gebührenanzeige geringfügig oder beträchtlich verspätet erstattet wurde sowie, ob eine Verletzung der Gebührenbestimmungen erstmalig oder wiederholt erfolgt ist.
@@ -110,7 +110,7 @@ language_status: "official"
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12057771","since":"1999-06-25","amended_by":"BGBl. I Nr. 92/1999"} -->
+<!-- {"label":"§ 14","id":"NOR12057772","since":"1999-07-01","amended_by":"BGBl. I Nr. 92/1999"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -621,7 +621,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 30. Für die Gebühr haften neben den Gebührenschuldnern die übrigen am Rechtsgeschäft beteiligten Personen sowie bei nicht ordnungsgemäßer Gebührenanzeige oder nicht ordnungsgemäßer Entrichtung der Gebühr in Stempelmarken alle sonst gemäß § 31 Abs. 2 zur Gebührenanzeige verpflichteten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12057355","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 31","id":"NOR12057356","since":"1999-07-01","amended_by":"BGBl. I Nr. 28/1999"} -->
 
 § 31. (1) Rechtsgeschäfte, für die eine Hundertsatzgebühr mit Bescheid festzusetzen ist, sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, innerhalb eines Monats nach dem Entstehen der Gebührenschuld mit einer beglaubigten Abschrift oder mit einer Gleichschrift der die Gebührenpflicht begründenden Urkunde, bei nicht in der Amtssprache abgefaßten Urkunden mit einer beglaubigten Übersetzung, beim Finanzamt anzuzeigen. Ist diese Urkunde ein Annahmeschreiben, so ist ein bezügliches Anbotschreiben anzuschließen. Das Finanzamt, bei dem die Anzeige erstattet wurde, hat auf der die Gebührenpflicht begründenden Urkunde die erfolgte Anzeige zu bestätigen. Gleichschriften, die zur ordnungsgemäßen Gebührenanzeige verwendet werden, sind von den Gebühren befreit.
 (2) Zur Gebührenanzeige sind die am Rechtsgeschäft beteiligten Personen verpflichtet sowie der Urkundenverfasser und jeder, der eine Urkunde als Bevollmächtigter oder ein Gedenkprotokoll als Zeuge unterzeichnet oder eine im Ausland errichtete Urkunde (deren beglaubigte Abschrift) im Zeitpunkt des Entstehens der Gebührenschuld in Händen hat. Sind zur Gebührenanzeige mehrere Personen verpflichtet und hat eine dieser Personen die Bewilligung zur Selbstberechnung (§ 3 Abs. 4), so entfällt für die übrigen die Anzeigepflicht.
@@ -633,7 +633,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12056058","since":"1997-12-01","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 33","id":"NOR12057357","since":"1999-07-01","amended_by":"BGBl. I Nr. 28/1999"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost 1
@@ -668,12 +668,17 @@ gewisse Zeit und gegen einen bestimmten Preis erhält, nach dem Wert
 1. im allgemeinen ..................................... 1 v.H.;
 2. beim Jagdpachtvertrag .............................. 2 v.H.
 (2) Einmalige oder wiederkehrende Leistungen, die für die Überlassung des Gebrauches vereinbart werden, zählen auch dann zum Wert, wenn sie unter vertraglich bestimmten Voraussetzungen auf andere Leistungen angerechnet werden können.
-(3) Bei unbestimmter Vertragsdauer sind die wiederkehrenden Leistungen mit dem Dreifachen des Jahreswertes zu bewerten. Ist die Vertragsdauer bestimmt, aber der Vorbehalt des Rechtes einer früheren Aufkündigung gemacht, so bleibt dieser Vorbehalt für die Gebührenermittlung außer Betracht.
+(3) Bei unbestimmter Vertragsdauer sind die wiederkehrenden Leistungen mit dem Dreifachen des Jahreswertes zu bewerten, bei bestimmter Vertragsdauer mit dem dieser Vertragsdauer entsprechend vervielfachten Jahreswert, höchstens jedoch dem Achtzehnfachen des Jahreswertes. Ist die Vertragsdauer bestimmt, aber der Vorbehalt des Rechtes einer früheren Aufkündigung gemacht, so bleibt dieser Vorbehalt für die Gebührenermittlung außer Betracht. Abweichend vom ersten Satz sind bei Bestandverträgen über Gebäude oder Gebäudeteile, die überwiegend Wohnzwecken dienen, einschließlich sonstiger selbständiger Räume und anderer Teile der Liegenschaft (wie Keller- und Dachbodenräume, Abstellplätze und Hausgärten, die typischerweise Wohnräumen zugeordnet sind) die wiederkehrenden Leistungen höchstens mit dem Dreifachen des Jahreswertes anzusetzen.
 (4) Gebührenfrei sind
 - 1. Verträge über die Miete von Wohnräumen bis zu einer Dauer von drei Monaten. Wird ein Mietverhältnis über diesen Zeitraum hinaus fortgesetzt, so wird der Mietvertrag im Zeitpunkt der Fortsetzung gebührenpflichtig und gilt mangels anderer beurkundeter Parteienvereinbarung vertraglich als auf unbestimmte Zeit verlängert;
 - 2. Werknutzungsverträge sowie Patent-, Marken- und Musterlizenzverträge;
 - 3. Bestandverträge, bei denen der für die Gebührenbemessung maßgebliche Wert 2 000 S nicht übersteigt;
 - 4. Aufforderungsschreiben, mit denen die Entrichtung eines Erhaltungsbeitrages gemäß § 45 MRG begehrt wird.
+(5) 1. Die Hundertsatzgebühr sowie die Gebühr gemäß § 6 Abs. 2 ist vom Bestandgeber, der im Inland einen Wohnsitz, den gewöhnlichen Aufenthalt, seine Geschäftsleitung oder seinen Sitz hat oder eine inländische Betriebsstätte unterhält, selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der Gebührenschuld zweitfolgenden Monats an das für die Erhebung der Gebühren sachlich zuständige Finanzamt zu entrichten, in dessen Amtsbereich der Bestandgeber seinen (Haupt)Wohnsitz, seinen gewöhnlichen Aufenthalt, den Ort der Geschäftsleitung oder seinen Sitz hat oder sich die wirtschaftlich bedeutendste Betriebsstätte befindet. Bis zum Betrag von 5 000 S kann die Hundertsatzgebühr und daneben die Gebühr gemäß § 6 Abs. 2 anstelle der Entrichtung an das Finanzamt durch Verwendung von Stempelmarken entrichtet werden; in diesem Fall ist die über das Rechtsgeschäft ausgefertigte und mit Stempelmarken versehene Urkunde sieben Jahre aufzubewahren.
+- 2. Der Bundesminister für Finanzen kann mit Verordnung Ausnahmen von der Verpflichtung zur Selbstberechnung der Gebühr nach Z 1 für atypische oder gemischte Rechtsgeschäfte, für Rechtsgeschäfte, bei denen Leistungen von einem erst in Zukunft ermittelbaren Betrag abhängen, sowie für Bestandgeber, denen eine persönliche Befreiung von den Gebühren zukommt, bestimmen. Für Fälle, in denen die vom Bestandnehmer zu erbringenden Nebenleistungen in der über das Rechtsgeschäft errichteten Urkunde der Höhe nach nicht festgehalten sind, können weiters mit Verordnung des Bundesministers für Finanzen für Gruppen von Bestandobjekten Durchschnittssätze aufgestellt werden; diese sind auf Grund von Erfahrungen über die Höhe der bei der jeweiligen Gruppe von Bestandobjekten üblicherweise anfallenden Kosten festzusetzen.
+- 3. Bestandgeber, die die Gebühr nicht durch Verwendung von Stempelmarken entrichten, haben dem Finanzamt eine Anmeldung über das Rechtsgeschäft unter Verwendung eines amtlichen Vordruckes bis zum Fälligkeitstag zu übermitteln, welche die für die Gebührenberechnung erforderlichen Angaben zu enthalten hat; dies gilt als Gebührenanzeige gemäß § 31. Auf den Urkunden ist ein Vermerk über die erfolgte Selbstberechnung anzubringen, der den berechneten Gebührenbetrag, das Datum des Tages der Selbstberechnung und die Unterschrift des Bestandgebers enthält.
+- 4. Rechtsanwälte, Notare, Wirtschaftstreuhänder sowie Immobilienmakler und Immobilienverwalter im Sinne der Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194, in der jeweils geltenden Fassung (Parteienvertreter) und gemeinnützige Bauvereinigungen im Sinne der Bestimmungen des Wohnungsgemeinnützigkeitsgesetzes 1979, BGBl. Nr. 139, in der jeweils geltenden Fassung sind befugt, die Gebühr für Rechtsgeschäfte gemäß § 33 Tarifpost 5 und die Gebühr gemäß § 6 Abs. 2 als Bevollmächtigte des Bestandgebers selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der Gebührenschuld zweitfolgenden Monats an das für die Erhebung der Gebühren sachlich zuständige Finanzamt zu entrichten, in dessen Amtsbereich sich die Geschäftsleitung oder der Sitz des Parteienvertreters oder der gemeinnützigen Bauvereinigung befindet. Bis zum Betrag von 5 000 S kann die Hundertsatzgebühr und daneben die Gebühr gemäß § 6 Abs. 2 anstelle der Entrichtung an das Finanzamt durch Verwendung von Stempelmarken entrichtet werden. Im übrigen ist § 3 Abs. 4a, 4b und 4c sinngemäß anzuwenden.
+- 5. Für Bestandgeber, zu deren Geschäftstätigkeit laufend der Abschluß von Rechtsgeschäften im Sinne dieser Tarifpost gehört, sind die Bestimmungen des § 3 Abs. 4a über die Führung von Aufschreibungen und die Entrichtung der Hundertsatzgebühr und der Gebühr gemäß § 6 Abs. 2 sowie die Bestimmungen des Abs. 4b sinngemäß anzuwenden.
 Tarifpost 6
 Bodenzinsverträge
 (Anm.: Aufgehoben durch Art. I Z 22 BG, BGBl. Nr. 48/1981)
@@ -926,11 +931,12 @@ Wechsel
 (3) (Anm.: Aufgehoben durch § 264 Z 6 BG, BGBl. Nr. 129/1958)
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12042980","since":"1982-11-27","amended_by":"BGBl. Nr. 570/1982"} -->
+<!-- {"label":"§ 35","id":"NOR12057358","since":"1999-07-01","amended_by":"BGBl. I Nr. 28/1999"} -->
 
 § 35. (1) Stempel- und Rechtsgebührenbefreiungen, die in österreichischen Gesetzen vorgesehen waren, die vor dem 13. März 1938 erlassen wurden, finden, sofern diese Gesetze in Kraft stehen oder wieder in Kraft gesetzt werden, sinngemäß Anwendung.
 (2) Bis zur Neuregelung der Arbeitsvermittlung sind alle Rechtsgeschäfte, Schriften und Amtshandlungen, die mittelbar oder unmittelbar zur Begründung und Abwicklung der Rechtsverhältnisse zwischen den Behörden der Arbeitsvermittlung einerseits und den Arbeit(Dienst)gebern und Versicherten anderseits erforderlich sind, von den Stempel- und Rechtsgebühren befreit.
 (3) Die in der Nationalrats-Wahlordnung 1971, dem Volksabstimmungsgesetz 1972, dem Volksbegehrengesetz 1973, dem Wählerevidenzgesetz 1973 und dem Volksanwaltschaftsgesetz 1982 enthaltenen Gebührenbefreiungen für Schriften sind auch auf jene Schriften anzuwenden, die nach gleichartigen landesgesetzlichen Vorschriften erforderlich sind.
+(4) Bescheide, mit denen die Bewilligung zur Selbstberechnung der Hundertsatzgebühren gemäß § 3 Abs. 4 erteilt worden sind und die dem § 33 Tarifpost 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/1999 entgegenstehen, verlieren insoweit mit dessen Inkrafttreten ihre Wirkung.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12057774","since":"1999-06-25","amended_by":"BGBl. I Nr. 92/1999"} -->
