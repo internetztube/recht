@@ -1810,7 +1810,7 @@ Fristen.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12110396","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 173","id":"NOR12110640","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt, soweit nicht in den §§ 168 und 169 etwas anderes bestimmt wird, am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -1840,10 +1840,12 @@ Fristen.
 - 1. § 68a Abs. 4 Z 2 lit. a mit 1. Jänner 1994,
 - 2. Art. III Abs. 2, Art. IV und V, § 2 Abs. 1 Z 3, § 26 Abs. 1, § 30 Abs. 3, § 31 Abs. 1, § 32 Abs. 1, 2 und 6, §§ 32a bis 35, § 47, § 48, § 49 Abs. 4 bis 8, § 51, § 55 Abs. 2 bis 4, § 56, § 64b, § 68a Abs. 4 Z 2 lit. b und c, § 69, § 72 Abs. 1 und 4, § 77, § 78, § 82 Abs. 1 Z 2, § 84 Abs. 1, § 92, § 93 Abs. 2, § 121 und § 167 mit 1. Juli 1994;
 - 3. § 7 Abs. 2 Z 3 und 4, § 32 Abs. 3, §§ 36 bis 38, § 39 Abs. 1 und 3, § 40, § 41, § 43, § 44, § 45 Abs. 2, §§ 46 bis 46b, § 52 Abs. 1 Z 2 und § 65 mit 1. Oktober 1995.
-(8) § 65a, § 66 Abs. 2, § 67 Abs. 1, § 68d Abs. 2 und § 83 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 tritt mit 1. Jänner 1995 in Kraft.
 (9) § 52 Abs. 3 und § 79 Abs. 2 treten mit Ablauf des 30. Juni 1994 außer Kraft.
-(Anm.: Abs. 10 wurde nicht vergeben)
+(10) § 65a, § 66 Abs. 2, § 67 Abs. 1, § 68d Abs. 2 und § 83 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 tritt mit 1. Jänner 1995 in Kraft.
 (11) § 106 Abs. 1 und § 150 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. Mai 1995 in Kraft.
+(12) In der Fassung des Bundesgesetzes BGBl. Nr. 522/1995 treten in Kraft:
+- 1. Art. VI mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag,
+- 2. § 76d Abs. 5 mit 1. Jänner 1996.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12094735","since":"1962-05-01"} -->
@@ -1892,16 +1894,14 @@ Gleichbehandlung
 Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161490","since":"1988-05-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12110638","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Artikel VI
-(Anm.: zu §§ 2, 9, 9a, 9b, 17, 26 und 66, BGBl. Nr. 305/1961)
-(1) Bei Personen, die vor dem 1. Mai 1988 zum Richter ernannt worden sind, gelten, sofern die Aufnahmeerfordernisse nach § 2 Abs. 1 Z 1 bis 3 des Richterdienstgesetzes weiterhin gegeben sind, die übrigen Ernennungserfordernisse des § 26 des Richterdienstgesetzes als erfüllt.
-(2) Richteramtsanwärter, die am 1. Mai 1988 bereits eine zweijährige Rechtspraxis im Sinn des § 26 Abs. 1 des Richterdienstgesetzes zurückgelegt haben, können auch ohne Ausbildung an den im § 9 Abs. 2 des Richterdienstgesetzes aufgezählten Ausbildungsstationen zur Richteramtsprüfung zugelassen werden.
-(3) Der Ausschuß der Rechtsanwaltskammer und die Notariatskammer haben erstmals innerhalb von zwei Monaten nach Inkrafttreten der §§ 9a und 9b des Richterdienstgesetzes Ausfertigungen der in diesen Bestimmungen vorgesehenen Listen an den Präsidenten des Oberlandesgerichtes zu übermitteln.
-(4) Die Funktionsperiode der auf Grund des § 17 des Richterdienstgesetzes in der Fassung vor diesem Bundesgesetz bestellten Richteramtsprüfungskommissionen endet mit 31. Dezember 1990.
-(5) Für die Vergütungen der Prüfungskommissäre einer Ergänzungsprüfung nach § 4 Z 3 des Berufsprüfungs-Anrechnungsgesetzes, BGBl. Nr. 523/1987, gelten § 28 des Rechtsanwaltsprüfungsgesetzes, BGBl. Nr. 556/1985, und die jeweilige Verordnung zu dieser Bestimmung sinngemäß.
-(6) Die Gehaltsstufe und der Vorrückungstermin von Richtern und Staatsanwälten der Gehaltsgruppe III, die bei der Ernennung auf eine der Gehaltsgruppe III zugeordnete Planstelle auf Grund ihrer gemäß § 66 Abs. 3 des Richterdienstgesetzes bzw. § 42 Abs. 6 des Gehaltsgesetzes 1956 für die Vorrückung ermittelten Dienstzeit noch nicht die Gehaltsstufe 9 erreicht hatten und sich am 1. Mai 1988 noch in der Gehaltsgruppe III im Dienststand befinden, bestimmen sich mit Wirksamkeit vom 1. Mai 1988 so, als hätten § 66 Abs. 12 des Richterdienstgesetzes bzw. § 42 Abs. 3 des Gehaltsgesetzes 1956, jeweils in der Fassung dieses Bundesgesetzes, bereits zum Zeitpunkt der betreffenden Ernennung gegolten.
+Automationsunterstützte Datenverarbeitung
+(1) Der Bundesminister für Justiz ist ermächtigt, die dienstrechtlichen, besoldungsrechtlichen, ausbildungsbezogenen und sonstigen mit dem Dienstverhältnis in unmittelbarem Zusammenhang stehenden personenbezogenen Daten der Richter und Richteramtsanwärter automationsunterstützt zu verarbeiten.
+Soweit eine derartige Verarbeitung nicht als Standardverarbeitung im Sinne des § 8 Abs. 3 des Datenschutzgesetzes, BGBl. Nr. 565/1978, zu melden ist, darf sie erst nach ihrer Registrierung im Datenverarbeitungsregister aufgenommen werden.
+(2) Der Bundeskanzler und der Bundesminister für Finanzen sind ermächtigt, soweit dies zur Wahrnehmung der ihnen in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von Abs. 1 erfaßten Personaldatensysteme direkt Einsicht zu nehmen.
+(3) Der Bundeskanzler und der Bundesminister für Finanzen sind weiters ermächtigt, Daten aus den von Abs. 1 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161491","since":"1988-01-01"} -->
