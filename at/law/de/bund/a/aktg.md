@@ -454,11 +454,11 @@ Für wiederkehrende Leistungen, zu denen die Aktionäre nach der Satzung neben d
 (4) Die Ansprüche nach diesen Vorschriften verjähren in fünf Jahren seit dem Empfang der Zahlung.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12027303","since":"1966-01-01"} -->
+<!-- {"label":"§ 57","id":"NOR40034185","since":"2002-08-01","amended_by":"BGBl. I Nr. 118/2002"} -->
 
 § 57. Folgen nicht rechtzeitiger Einzahlung
 (1) Wenn die Satzung nichts anderes bestimmt, sind die Aktionäre zur Einzahlung so aufzufordern, wie es die Satzung für Veröffentlichungen der Gesellschaft vorsieht.
-(2) Aktionäre, die den eingeforderten Betrag nicht rechtzeitig einzahlen, haben ihn vom Eintritt der Fälligkeit an mit dem jeweils für beiderseitige Handelsgeschäfte geltenden Zinsfuß zu verzinsen. Weitere Schadenersatzansprüche sind nicht ausgeschlossen.
+(2) Aktionäre, die den eingeforderten Betrag nicht rechtzeitig einzahlen, haben ihn vom Eintritt der Fälligkeit an zu verzinsen. Weitere Schadenersatzansprüche sind nicht ausgeschlossen.
 (3) Für den Fall nicht rechtzeitiger Einzahlung kann die Satzung Vertragsstrafen festsetzen.
 
 ## § 58

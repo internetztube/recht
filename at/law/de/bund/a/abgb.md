@@ -5041,6 +5041,13 @@ Von dem Darleihensvertrage.
 
 §999. Zinsen von Gelddarleihen sind in der nähmlichen Währung (Valuta), wie das Capital selbst, zu entrichten.
 
+## § 1000
+<!-- {"label":"§ 1000","id":"NOR40034176","since":"2002-08-01","amended_by":"BGBl. I Nr. 118/2002"} -->
+
+§1000. (1) An Zinsen, die ohne Bestimmung der Höhe vereinbart worden sind oder aus dem Gesetz gebühren, sind, sofern gesetzlich nicht anderes bestimmt ist, vier vom Hundert auf ein Jahr zu entrichten.
+(2) Der Gläubiger einer Geldforderung kann Zinsen von Zinsen verlangen, wenn die Parteien dies ausdrücklich vereinbart haben. Sonst kann er, sofern fällige Zinsen eingeklagt werden, Zinseszinsen vom Tag der Streitanhängigkeit an fordern. Wurde über die Höhe der Zinseszinsen keine Vereinbarung getroffen, so sind ebenfalls vier vom Hundert auf ein Jahr zu entrichten.
+(3) Haben die Parteien über die Frist zur Zahlung der Zinsen keine Vereinbarung getroffen, so sind diese bei der Zurückzahlung des Kapitals oder, sofern der Vertrag auf mehrere Jahre abgeschlossen worden ist, jährlich zu zahlen.
+
 ## § 1001
 <!-- {"label":"§ 1001","id":"NOR12018730","since":"1812-01-01"} -->
 
@@ -6973,21 +6980,23 @@ Absonderung des Vermögens in dem Falle:
 § 1332a. Wird ein Tier verletzt, so gebühren die tatsächlich aufgewendeten Kosten der Heilung oder der versuchten Heilung auch dann, wenn sie den Wert des Tieres übersteigen, soweit auch ein verständiger Tierhalter in der Lage des Geschädigten diese Kosten aufgewendet hätte.
 
 ## § 1333
-<!-- {"label":"§ 1333","id":"NOR12019078","since":"1812-01-01"} -->
+<!-- {"label":"§ 1333","id":"NOR40034175","since":"2002-08-01","amended_by":"BGBl. I Nr. 118/2002"} -->
 
-Insonderheit durch Verzögerung der Zahlung.
-**Verzögerungszinse.**
-§1333. Der Schade, welchen der Schuldner seinem Gläubiger durch Verzögerung der bedungenen Zahlung des schuldigen Capitals zugefügt hat, wird durch die von dem Gesetze bestimmten Zinsen vergütet (§. 995).
+Besonders durch die Verzögerung der Zahlung.
+**Gesetzliche Zinsen und weitere Schäden**
+§1333. (1) Der Schaden, den der Schuldner seinem Gläubiger durch die Verzögerung der Zahlung einer Geldforderung zugefügt hat, wird durch die gesetzlichen Zinsen (§1000 Abs.1) vergütet.
+(2) Bei der Verzögerung der Zahlung von Geldforderungen zwischen Unternehmern aus unternehmerischen Geschäften beträgt der gesetzliche Zinssatz acht Prozentpunkte über dem Basiszinssatz. Dabei ist der Basiszinssatz, der am letzten Kalendertag eines Halbjahres gilt, für das nächste Halbjahr maßgebend.
+(3) Der Gläubiger kann außer den gesetzlichen Zinsen auch den Ersatz anderer, vom Schuldner verschuldeter und ihm erwachsener Schäden geltend machen, insbesondere die notwendigen Kosten zweckentsprechender außergerichtlicher Betreibungs- oder Einbringungsmaßnahmen, soweit diese in einem angemessenen Verhältnis zur betriebenen Forderung stehen.
 
 ## § 1334
-<!-- {"label":"§ 1334","id":"NOR12019079","since":"1812-01-01"} -->
+<!-- {"label":"§ 1334","id":"NOR40034177","since":"2002-08-01","amended_by":"BGBl. I Nr. 118/2002"} -->
 
-§1334. Eine Verzögerung fällt einem Schuldner überhaupt zur Last, wenn er den durch Gesetz oder Vertrag bestimmten Zahlungstag nicht zuhält; oder wenn er in dem Falle, daß die Zahlungszeit nicht bestimmt ist, nach dem Tage der geschehenen gerichtlichen oder außergerichtlichen Einmahnung sich nicht mit dem Gläubiger abgefunden hat.
+§ 1334. Eine Verzögerung fällt einem Schuldner zur Last, wenn er den durch Gesetz oder Vertrag bestimmten Zahlungstag nicht einhält. Sofern die Parteien nicht anderes vereinbart haben, hat der Schuldner seine Leistung bei vertragsgemäßer Erbringung der Gegenleistung ohne unnötigen Aufschub nach der Erfüllung durch den Gläubiger oder, wenn die Parteien ein solches Verfahren vereinbart haben, nach der Abnahme oder Überprüfung der Leistung des Gläubigers oder, wenn die Forderung der Höhe nach noch nicht feststeht, nach dem Eingang der Rechnung oder einer gleichwertigen Zahlungsaufforderung zu erbringen. Ist die Zahlungszeit sonst nicht bestimmt, so trägt der Schuldner die Folgen der Zahlungsverzögerung, wenn er sich nach dem Tag der gerichtlichen oder außergerichtlichen Einmahnung nicht mit dem Gläubiger abgefunden hat.
 
 ## § 1335
-<!-- {"label":"§ 1335","id":"NOR12019080","since":"1812-01-01"} -->
+<!-- {"label":"§ 1335","id":"NOR40034178","since":"2002-08-01","amended_by":"BGBl. I Nr. 118/2002"} -->
 
-§1335. Hat der Gläubiger ohne gerichtliche Einmahnung die Zinsen bis auf den Betrag der Hauptschuld steigen lassen; so erlischt das Recht, von dem Capitale weitere Zinsen zu fordern. Von dem Tage der erhobenen Klage können jedoch neuerdings Zinsen verlangt werden.
+§1335. Hat der Gläubiger die Zinsen ohne gerichtliche Einmahnung bis auf den Betrag der Hauptschuld steigen lassen, so erlischt das Recht, vom Kapital weitere Zinsen zu fordern, sofern es sich nicht um Geldforderungen gegen einen Unternehmer aus unternehmerischen Geschäften handelt. Vom Tag der Streitanhängigkeit an können jedoch neuerdings Zinsen verlangt werden.
 
 ## § 1336
 <!-- {"label":"§ 1336","id":"NOR12019081","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
@@ -7927,13 +7936,13 @@ Insonderheit durch Verzögerung der Zahlung.
 - 3. Mit der Vollziehung des Art. I ist der Bundesminister für Justiz, mit der Vollziehung des Art. II der Bundesminister für Finanzen betraut.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR40032805","since":"2002-07-17"} -->
+<!-- {"label":"Art. 5","id":"NOR40034179","since":"2002-08-01"} -->
 
 **Artikel V**
-**In-Kraft-Treten**
-**(Anm.: aus BGBl. I Nr. 104/2002, zu den §§ 392 – 397, JGS Nr. 946/1811)**
-(1) Art. IV tritt mit 1. Februar 2003 in Kraft.
-(2) Die §§ 392 bis 397 ABGB in der Fassung dieses Bundesgesetzes gelten nicht, wenn der Finder die verlorene oder vergessene Sache vor dem In-Kraft-Treten dieses Bundesgesetzes entdeckt und an sich genommen hat.
+**Verbandsklage**
+**(Anm.: Zu den §§ 1000, 1333, 1334 und 1335, JGS Nr. 946/1811)**
+- 1. Ein Unternehmer, der im geschäftlichen Verkehr ohne sachliche Rechtfertigung grob nachteilige Zahlungsbedingungen verwendet, indem er einem anderen unangemessen lange Zahlungsfristen oder wesentlich unter den gesetzlichen Zinsen liegende Verzugszinsen aufzwingt, kann von Vereinigungen zur Förderung wirtschaftlicher Interessen von Unternehmern auf Unterlassung geklagt werden, soweit diese Vereinigungen Interessen vertreten, die durch die Handlung berührt werden. Der Unterlassungsanspruch kann auch von der Wirtschaftskammer Österreich und der Präsidentenkonferenz der Landwirtschaftskammern Österreichs geltend gemacht werden. Die §§ 24, 25 Abs. 3 bis 7 und 26 UWG 1984 sind sinngemäß anzuwenden.
+- 2. Die Gefahr einer Verwendung derartiger Zahlungsbedingungen besteht nicht mehr, wenn der Unternehmer nach Abmahnung durch eine nach Z 1 klagebefugte Vereinigung binnen angemessener Frist eine mit angemessener Konventionalstrafe (§ 1336 ABGB) besicherte Unterlassungserklärung abgibt.
 
 ## Art. 6 § 2
 <!-- {"label":"Art. 6 § 2","id":"NOR12160365","since":"1997-04-01"} -->

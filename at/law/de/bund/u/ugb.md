@@ -2065,15 +2065,9 @@ Handelsgeschäfte.
 § 351a. Derjenige, für den der Vertrag ein Handelsgeschäft ist, kann ihn nicht nach § 934 ABGB wegen Verkürzung über die Hälfte anfechten.
 
 ## § 352
-<!-- {"label":"§ 352","id":"NOR12021782","since":"1939-03-01"} -->
+<!-- {"label":"§ 352","id":"NOR40034181","since":"2002-08-01","amended_by":"BGBl. I Nr. 118/2002"} -->
 
-§ 352. (1) Die Höhe der gesetzlichen Zinsen, mit Einschluß der Verzugszinsen, ist bei beiderseitigen Handelsgeschäften fünf vom Hundert für das Jahr. Das Gleiche gilt, wenn für eine Schuld aus einem solchen Handelsgeschäfte Zinsen ohne Bestimmung des Zinsfußes versprochen sind.
-(2) Ist in diesem Gesetzbuche die Verpflichtung zur Zahlung von Zinsen ohne Bestimmung der Höhe ausgesprochen, so sind darunter Zinsen zu fünf vom Hundert für das Jahr zu verstehen.
-
-## § 353
-<!-- {"label":"§ 353","id":"NOR12021783","since":"1939-03-01"} -->
-
-§ 353. Kaufleute unter einander sind berechtigt, für ihre Forderungen aus beiderseitigen Handelsgeschäften vom Tage der Fälligkeit an Zinsen zu fordern. Zinsen von Zinsen können auf Grund dieser Vorschrift nicht gefordert werden.
+§ 352. Ist in diesem Gesetzbuch die Verpflichtung zur Zahlung von Zinsen ausgesprochen, so findet auf ihre Höhe, sofern nicht Besonderes festgesetzt ist, der gesetzliche Zinssatz nach den Bestimmungen des ABGB Anwendung.
 
 ## § 354
 <!-- {"label":"§ 354","id":"NOR12021784","since":"1939-03-01"} -->
