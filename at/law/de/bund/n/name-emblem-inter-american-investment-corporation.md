@@ -1,0 +1,18 @@
+---
+title: "Name, Emblem - Inter-American Investment Corporation"
+short: "Name, Emblem - Inter-American Investment Corporation"
+type: "kundmachungen"
+first_published: "BGBl. II Nr. 155/2001"
+source_id: "20001276"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Name, Emblem - Inter-American Investment Corporation
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR40143076","since":"2001-04-14"} -->
+
+Auf Grund des § 4 Abs. 1 Z 1 lit. c des Markenschutzgesetzes 1970, BGBl. Nr. 260, zuletzt geändert durch die Bundesgesetze BGBl. I Nr. 111/1999 und BGBl. I Nr. 191/1999, wird im Einvernehmen mit der Bundesministerin für auswärtige Angelegenheiten kundgemacht, dass der Name (in Englisch, Französisch, Spanisch und Portugiesisch) und das Emblem der Inter-American Investment Corporation, welche im Markenregister des Österreichischen Patentamtes für jedermann zur Einsicht aufliegen, von der Registrierung nach dem Markenschutzgesetz ausgeschlossen sind.
