@@ -71,18 +71,26 @@ Der Bezug des Landeshauptmannstellvertreters beträgt 180 v.H., der eines Landes
 Für die Ermittlung der Höhe der Sonderzahlung gilt § 3 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54, in der für die landesbeamten jeweils geltenden Fassung sinngemäß.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40012388","since":"1972-07-01"} -->
+<!-- {"label":"§ 9","id":"LBG40012413","since":"1978-01-01","amended_by":"LGBl. Nr. 21/1979"} -->
 
 **§ 9**
-(1) Die Mitglieder der Landesregierung haben einen monatlichen Pensionsbeitrag in der Höhe von 5 v.H., der Landeshauptmannstellvertreter und die Landesräte einen solchen in der Höhe von 7 v.H. des Bezuges und der Sonderzahlungen zu entrichten.
-(2) Werden als Mitglied des Nationalrates oder Bundesrates oder eines anderen Landtages verbrachte Zeiten gemäß § 19 Abs. 2 lit. b eingerechnet, so sind nachträglich 5 v.H. der erhaltenen Entschädigung samt Sonderzahlungen als Beitrag zu leisten.
+(1) Die Mitglieder des Landtages, der Landeshauptmannstellvertreter und die Landesräte haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten.
+(2) Der monatliche Pensionsbeitrag für Mitglieder des Landtages beträgt für die Zeit vom 1. Jänner 1978 bis 31. Dezember 1978 5,5 v.H., für die Zeit vom 1. Jänner 1979 bis 31. Dezember 1979 6 v.H., für die Zeit vom 1. Jänner 1980 bis 31. Dezember 1980 6,5 v.H. und für die Zeit vom 1. Jänner 1981 an 7 v.H. des Bezuges und der Sonderzahlungen.
+(3) Der monatliche Pensionsbeitrag für den Landeshauptmannstellvertreter und die Landesräte beträgt für die Zeit vom 1. Jänner 1978 bis 31. Dezember 1978 7,5 v.H., für die Zeit vom 1. Jänner 1979 bis 31. Dezember 1979 8 v.H., für die Zeit vom 1. Jänner 1980 bis 31. Dezember 1980 8,5 v.H. und für die Zeit vom 1. Jänner 1981 an 9 v.H. des Bezuges und der Sonderzahlungen.
+(4) Werden als Mitglied des Nationalrates oder Bundesrates oder eines anderen Landtages verbrachte Zeiten gemäß § 19 Abs. 2 lit. b eingerechnet, so ist nachträglich ein Beitrag zu leisten. Dieser beträgt
+- a) für Zeiten vom 1. Jänner 1961 bis 31. Dezember 1977 5 v.H.
+- b) für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 5,5 v.H.
+- c) für Zeiten vom 1. Jänner 1979 bis 31. Dezember 1979 6 v.H.
+- d) für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 6,5 v.H.
+- e) für Zeiten vom 1. Jänner 1981 an 7 v.H.
+der während dieser Zeiten als Mitglied des Nationalrates oder Bundesrates oder eines anderen Landtages erhaltenen Entschädigung samt Sonderzahlungen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40012389","since":"1972-07-01"} -->
+<!-- {"label":"§ 10","id":"LBG40012414","since":"1978-01-01","amended_by":"LGBl. Nr. 21/1979"} -->
 
 **§ 10**
 (1) Der Landeshauptmannstellvertreter und die Landesräte erhalten, wenn sie ununterbrochen mindestens sechs Monate im Amt waren, für die Dauer von drei Monaten, wenn sie ununterbrochen mindestens ein Jahr im Amt waren, für die Dauer von sechs Monaten, wenn sie aber ununterbrochen mindestens drei Jahre im Amt waren, für die Dauer eines Jahres nach Beendigung ihrer Amtstätigkeit den ihnen im Monat des Ausscheidens gebührenden Bezug. Sie erhalten diesen Bezug für die Dauer von sechs statt drei Monaten bzw. von einem Jahr statt sechs Monaten, wenn nicht mindestens ein Jahr nach Beendigung ihrer Amtstätigkeit ein Ruhebezug anfällt (§ 32 Abs. 1). Ein Ausscheiden aus dem Amt unter Betrauung mit der Fortführung der Verwaltung (Art. 38 L.-VG., LGBl. Nr. 3/1936,) gilt nicht als Unterbrechung der Amtstätigkeit. § 7 Abs. 1 und 2 findet sinngemäß Anwendung.
-(2) Die Mitglieder des Landtages erhalten nach Beendigung der Funktionsausübung eine einmalige Entschädigung. Diese Entschädigung beträgt, wenn sie während einer Gesetzgebungsperiode die Funktion ausübten, das Dreifache, wenn sie während zweier aufeinanderfolgender Gesetzgebungsperioden die Funktion ausübten, das Sechsfache, wenn sie aber während dreier aufeinanderfolgender Gesetzgebungsperioden die Funktion ausübten, das Zwölffache des Ihnen im Monat des Ausscheidens gebührenden Bezuges. Die Entschädigung beträgt statt des Dreifachen bzw. Sechsfachen das Sechsfache bzw. Zwölffache, wenn das Mitglied ausscheidet, ohne daß mindestens ein Jahr nach dem Ausscheiden ein Ruhebezug anfällt (§ 21 Abs. 1).
+(2) Die Mitglieder des Landtages erhalten nach Beendigung der Funktionsausübung eine einmalige Entschädigung. Diese Entschädigung beträgt, wenn sie während einer Gesetzgebungsperiode die Funktion ausübten, das Dreifache, wenn sie während zweier aufeinanderfolgender Gesetzgebungsperioden die Funktion ausübten, das Sechsfache, wenn sie aber während dreier aufeinanderfolgender Gesetzgebungsperioden die Funktion ausübten, das Zwölffache des Ihnen im Monat des Ausscheidens gebührenden Bezuges. Die Entschädigung beträgt statt des Dreifachen bzw. Sechsfachen das Sechsfache bzw. Zwölffache, wenn das Mitglied ausscheidet, ohne daß mindestens ein Jahr nach dem Ausscheiden ein Ruhebezug anfällt (§ 21 Abs. 1). Die Entschädigungen dürfen bei mehrmaliger Beendigung der Funktionsausübung für das einzelne Mitglied des Landtages insgesamt zwölf Monatsbezüge nicht übersteigen.
 (3) Der Bemessung der Entschädigung nach Abs. 2 ist eine Gesetzgebungsperiode nur dann zugrundezulegen, wenn das Mitglied des Landtages während dieser Gesetzgebungsperiode mindestens sechs Monate dem Landtag angehört hat.
 (4) Scheidet ein Mitglied des Landtages durch Tod aus seiner Funktion aus, so sind die nach Abs. 2 zustehenden Bezüge im Ausmaß von 50 v.H. an die Verlassenschaft anzuweisen.
 
@@ -142,13 +150,13 @@ Die Bezugsberechtigten dürfen auf die ihnen nach Abschnitt I dieses Gesetzes zu
 (2) § 8 des Pensionsgesetzes 1965, BGBl. Nr. 340, in der für die Landesbeamten jeweils geltenden Fassung ist mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der Dienstunfähigkeit die Unfähigkeit zur weiteren Funktionsübung und an die Stelle der ruhegenußfähigen Gesamtdienstzeit die ruhebezugsfähige Gesamtzeit zu treten hat.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40012417","since":"1972-07-01"} -->
+<!-- {"label":"§ 19","id":"LBG40012426","since":"1978-01-01","amended_by":"LGBl. Nr. 21/1979"} -->
 
 **§ 19**
 (1) Der Ruhebezug wird auf der Grundlage des gemäß § 3 festgelegten Bezuges sowie einer allfälligen amtszulage für die vor dem Ausscheiden innegehabte letzte Funktion (§ 5 Abs. 1) und der ruhebezugsfähigen Gesamtzeit ermittelt.
 (2) Die ruhebezugsfähige Gesamtzeit setzt sich zusammen aus
 - a) der Zeit der Funktionsausübung als Mitglied des Landtages,
-- b) der Zeit der Funktionsausübung als Mitglied des Nationalrates, Bundesrates oder eines anderen landtages, wenn für diese Zeit ein Beitrag von 5 v.H. der für diese Zeit erhaltenen Entschädigungen geleistet wird,
+- b) der Zeit der Funktionsausübung als Mitglied des Nationalrates, Bundesrates oder eines anderen Landtages, wenn für diese Zeit ein Beitrag nach § 9 Abs. 4 geleistet wird,
 - c) der nach Abs. 3 angerechneten Zeit,
 - d) den nach Abs. 4 angerechneten Zeiten,
 - e) den nach Abs. 5 zugerechneten Zeiträumen.
@@ -210,10 +218,10 @@ Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 20 Abs. , 2, 5 und 6, 21, 23, 27, 2
 (3) In Fällen, in denen die sonstigen Voraussetzungen des Abs. 1 zutreffen, jedoch die Leistungen des Landes Burgenland und eines anderen Rechtsträgers in gleicher Höhe gebühren, gebühren die nach diesem Artikel in Betracht kommenden Leistungen nur dann, wenn die zuletzt ausgeübte Funktion die eines Mitgliedes des Burgenländischen Landtages war. Ist eine dieser Bestimmung entsprechende Einschränkung in den in Betracht kommenden bundes- oder landesgesetzlichen Vorschriften nicht vorgesehen, so gebühren in solchen Fällen nach diesem Artikel keine Leistungen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40012425","since":"1972-07-01"} -->
+<!-- {"label":"§ 27","id":"LBG40012429","since":"1978-01-01","amended_by":"LGBl. Nr. 21/1979"} -->
 
 **§ 27**
-(1) Wird ein ehemaliges Mitglied des Landtages, das keinen Anspruch auf einen Ruhebezug erlangt hat, in den Nationalrat oder in einen anderen Landtag gewählt oder in den Bundesrat entsendet, so hat das Land Burgenland auf Antrag des Mitgliedes die nach § 9 geleisteten Beiträge dem Bund oder dem anderen Land zu überweisen. Diese Überwiesung hat jedoch nur dann zu erfolgen, wenn auf Grund der in Betracht kommenden bundes- oder landesgesetzlichen Bestimmungen Mitglieder des Nationalrates, des Bundesrates oder des anderen Landtages Beiträge von mindestens 5 v.H. zu leisten haben.
+(1) Wird ein ehemaliges Mitglied des Landtages, das keinen Anspruch auf einen Ruhebezug erlangt hat, in den Nationalrat oder in einen anderen Landtag gewählt oder in den Bundesrat entsendet, so hat das Land Burgenland auf Antrag des Mitgliedes die nach § 9 geleisteten Beiträge dem Bund oder dem anderen Land zu überweisen. Diese Überwiesung hat jedoch nur dann zu erfolgen, wenn auf Grund der in Betracht kommenden bundes- oder landesgesetzlichen Bestimmungen Mitglieder des Nationalrates, des Bundesrates oder des anderen Landtages von ihren Entschädigungen Beiträge mindestens in der im § 9 Abs. 4 vorgesehenen Höhe zu leisten haben.
 (2) Zeiträume der früheren Funktionsausübung als Mitglied des Bgld. Landtages, für die Beiträge dem Bund oder einem anderen Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied es Bgld. Landtages nur dann bei der Ermittlung des Ruhe-(-Versorgungs-)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Land Burgenland vom Bund oder dem anderen Land rückerstattet werden.
 
 ## § 28
@@ -334,3 +342,13 @@ Die Ruhebezüge gebühren auch vor Vollendung des 55. Lebensjahres. Der für die
 
 **§ 42**
 Personen, denen auf Grund dieses Gesetzes keine Ruhe-(Versorgungs-)bezüge gebühren, weil sie einen Anspruch auf Ruhe-(Versorgungs-)bezüge nach dem Bundesgesetz vom 9. Juli 1972, BGBl. Nr. 273, erworben haben, haben die seit 1. Juli 1972 auf Grund des Gesetzes vom 23. Juli 1965, LGBl. Nr. 30, ihnen ausbezahlten Ruhe-(Versorgungs-)bezüge dem Land zurückzuzahlen. Die Zurückzahlungsverpflichtung entfällt, wenn die Person vor dem Zeitpunkt der Beschlußfassung dieses Gesetzes verstorben ist.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"LBG40012530","since":"1978-01-01","amended_by":"LGBl. Nr. 21/1979"} -->
+
+**Artikel II**
+**(laut LGBl. Nr. 21/1979)**
+(1) Die Bezüge, die dem Landeshauptmannstellvertreter und den Landesräten gebühren, sind für die Zeit vom 1. Jänner 1978 bis zum 31. Dezember 1978 folgendermaßen zu berechnen:
+- 1. Soweit diese Bezüge insgesamt den jeweiligen Gehalt eines Landesbeamten des Dienststandes der Dienstklasse IX, Gehaltsstufe 6, nicht übersteigen, sind sie von dem einem solchen Beamten im Jahre 1978 gebührenden Behalt zu ermitteln;
+- 2. soweit diese Bezüge den unter Z 1 genannten Gehalt übersteigen, sind sie von dem einem solchen Beamten im Jahre 1977 gebührenden Gehalt zu ermitteln.
+(2) Abs. 1 ist bei der Ermittlung der Ruhe- und Versorgungsbezüge, die gemäß Abschnitt II und III des Burgenländischen Bezügegesetzes gebühren, sinngemäß anzuwenden.
