@@ -19,7 +19,7 @@ ABSCHNITT I
 Personalvertretung bei den Dienststellen des Bundes.
 Geltungsbereich
 § 1. (1) Dieser Abschnitt gilt, soweit die Abschnitte II, IIa, III und V keine Sonderregelungen enthalten, für alle Dienststellen des Bundes, nicht jedoch für jene Betriebe, auf die der II. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, anzuwenden ist.
-(2) Die Personalvertretung im Bereich der Post- und Telegraphenverwaltung, des Fernmeldezentralbüros, der nachgeordneten Fernmeldebüros und des Frequenz- und Zulassungsbüros wird unter Berücksichtigung der in diesen Bereichen vorliegenden besonderen Verhältnisse durch ein besonderes Bundesgesetz geregelt.
+(2) Die Personalvertretung für die Beamten in der Fernmeldehoheitsverwaltung wird unter Berücksichtigung der in diesen Bereichen vorliegenden besonderen Verhältnisse durch ein besonderes Bundesgesetz geregelt.
 (3) Dieser Abschnitt ist auf die Richter und auf die Richteramtsanwärter nicht anzuwenden.
 (4) Dienststellen im Sinne dieses Bundesgesetzes sind die Behörden, Ämter und anderen Verwaltungsstellen sowie die Anstalten und Betriebe, die nach ihrem organisatorischen Aufbau eine verwaltungs- oder betriebstechnische Einheit darstellen.
 (5) Zentralstellen im Sinne dieses Bundesgesetzes sind das Bundeskanzleramt und die einzelnen Bundesministerien sowie Dienststellen, die keinem Bundesministerium nachgeordnet sind. Ressorts im Sinne dieses Bundesgesetzes sind die Zentralstellen mit den ihnen nachgeordneten Dienststellen.
