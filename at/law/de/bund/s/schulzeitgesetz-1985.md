@@ -37,12 +37,50 @@ Schultag
 (2) Zwischen den einzelnen Unterrichtsstunden sind ausreichende Pausen in der Dauer von mindestens 5 und höchstens 20 Minuten vorzusehen. Wenn es die Art des Unterrichtsgegenstandes oder die Stundenplangestaltung erfordern, können bis zur 8. Schulstufe höchstens zwei, ab der 9. Schulstufe höchstens drei Unterrichtsstunden ohne Pause aneinander anschließen; die Dauer der hierauf folgenden Pause hat mindestens 10 Minuten zu betragen.
 (3) Unterrichtsstunden, in denen die Schüler praktisch tätig sind, können in dem nach der Art des Unterrichtsgegenstandes notwendigen Ausmaß und ohne Verlängerung der darauffolgenden Pause aneinander anschließen; in diesem Falle sind den Schülern jedoch Ruhepausen im Ausmaß der sonst auf die Pausen entfallenden Zeit entsprechend dem Arbeitsablauf einzeln oder in Gruppen zu gewähren.
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12121551","since":"1989-01-01","amended_by":"BGBl. Nr. 144/1988"} -->
+
+**Sonderbestimmungen für einzelne Schularten**
+§ 5. (1) Für Akademien, für die Höheren Internatsschulen, für Schulen, deren Lehrplan Praktika (ausgenommen Ferialpraktika) vorsieht, für die mittleren und höheren Schulen für Berufstätige, für Lehrgänge und Kurse sowie für die Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich sind die den §§ 2 bis 4 entsprechenden Regelungen durch Verordnung des Bundesministers für Unterricht, Kunst und Sport zu treffen, wobei vom Inhalt der genannten Bestimmungen nur insofern abgewichen werden darf, als es im Hinblick auf die besonderen Erfordernisse der betreffenden Schulart zweckmäßig und unter Berücksichtigung des Alters der Schüler vertretbar ist. Für Sonderregelungen betreffend Semesterferien im Sinne des § 2 Abs. 2 Z 1 sind die dort genannten Behörden zuständig.
+(2) Für Schulen, deren Bildungsgang lehrplanmäßig eine Ferialpraxis einschließt und die nicht unter Abs. 1 fallen, ist durch Verordnung des Bundesministers für Unterricht, Kunst und Sport eine vom § 2 abweichende Regelung zu treffen, soweit dies wegen der Dauer der Ferialpraxis erforderlich ist; dabei sind mindestens vier nach Möglichkeit zusammenhängende Wochen der Hauptferien von Ferialpraxis freizuhalten.
+(3) Für Schulen für Fremdenverkehrsberufe ist durch Verordnung des Bundesministers für Unterricht, Kunst und Sport eine vom § 3 Abs. 2 abweichende Regelung insoweit zu treffen, als es den Erfordernissen dieser Schularten entspricht.
+(4) Für Übungsschulen, für das Bundes-Blindenerziehungsinstitut in Wien und das Bundesinstitut für Gehörlosenbildung in Wien gelten über die §§ 2 bis 4 hinaus folgende Bestimmungen: Die Zahl der Unterrichtsstunden an einem Schultag darf einschließlich der Freigegenstände und unverbindlichen Übungen für Schüler der Vorschulstufe sowie der 1. und 2. Schulstufe höchstens fünf, für Schüler der 3. und 4. Schulstufe höchstens sechs betragen; für Schüler von Vorschulgruppen sind auch jene Tage schulfrei im Sinne des § 2 Abs. 4, an denen auf Grund schulorganisationsgesetzlicher Bestimmungen kein Unterricht stattfindet.
+(5) Für die Bundes-Berufsschule für Uhrmacher in Karlstein in Niederösterreich gelten über die §§ 2 bis 4 hinaus folgende Bestimmungen: Die Zahl der Unterrichtsstunden in den Pflichtgegenständen an einem Tag darf neun nicht übersteigen; die Zahl der im Lehrplan vorgesehenen Unterrichtsstunden für eine Schulstufe darf durch schulfreie Tage um nicht mehr als ein Zehntel unterschritten werden.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12121552","since":"1985-02-22"} -->
 
 **Schulversuche**
 § 6. Der Bundesminister für Unterricht, Kunst und Sport oder mit dessen Zustimmung der Landesschulrat (Kollegium) können, wenn dies zur Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen erforderlich ist, an Schulen der im § 1 genannten Arten Schulversuche durchführen, bei denen vom Abschnitt I abgewichen wird. Die Anzahl der Klassen, an denen solche Schulversuche durchgeführt werden, darf 5 vH der Anzahl der Klassen an gleichartigen Schulen im Bundesgebiet nicht übersteigen.
 (BGBl. Nr. 468/1974, Art. I Z 5)
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12121563","since":"1989-01-01","amended_by":"BGBl. Nr. 144/1988"} -->
+
+**Kundmachung von Verordnungen**
+§ 7. Wenn sich Verordnungen nur auf einzelne Schulen beziehen, so sind sie abweichend von den sonst geltenden Bestimmungen über die Kundmachung solcher Verordnungen durch Anschlag in der betreffenden Schule kundzumachen. Sie treten, soweit darin nicht anderes bestimmt ist, mit Ablauf des Tages des Anschlages in der Schule in Kraft. Die Erziehungsberechtigten der Schüler sind in geeigneter Weise auf diese Kundmachung hinzuweisen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12121553","since":"1989-01-01","amended_by":"BGBl. Nr. 144/1988"} -->
+
+ABSCHNITT II
+(Grundsatzbestimmungen)
+Für die Ausführungsgesetzgebung der Länder über die Unterrichtszeit an den öffentlichen Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) gelten folgende Grundsätze:
+Unterabschnitt A
+Grundsätze für Volks-, Haupt-, Sonderschulen und Polytechnische
+Lehrgänge
+§ 8. (1) Das Schuljahr hat zwischen dem 16. August und dem 30. September zu beginnen und bis zum Beginn des nächsten Schuljahres zu dauern. Es besteht aus dem Unterrichtsjahr und den Hauptferien. Das Unterrichtsjahr beginnt mit dem Schuljahr und endet mit dem Beginn der Hauptferien. Es besteht aus zwei Semestern.
+(2) Die Hauptferien dauern mindestens sieben, und, sofern nicht Abs. 6 anzuwenden ist, höchstens neun zusammenhängende Wochen am Ende des Schuljahres. Wird die Dauer der Hauptferien mit weniger als neun Wochen bestimmt, so sind die auf neun Wochen fehlenden Tage in einem anderen Teil des Schuljahres zusammenhängend als schulfreie Zeit vorzusehen (Sonderferien).
+(3) Schulfrei sind außer den Hauptferien die Sonntage und die gesetzlichen Feiertage, der Allerseelentag, der 24. und 31. Dezember, die letzten drei Tage der Karwoche, in jedem Bundesland der Festtag des Landespatrons sowie der Landesfeiertag, wenn ein solcher in dem betreffenden Bundesland arbeitsfrei begangen wird, für Schüler von Vorschulgruppen überdies jene Tage, an denen auf Grund schulorganisationsgesetzlicher Bestimmungen kein Unterricht stattfindet.
+(4) Über die Abs. 2 und 3 hinaus können in der Zeit vom 23. Dezember bis einschließlich 7. Jänner, in der Zeit vom Samstag vor dem Palmsonntag bis einschließlich Dienstag nach Ostern und in der Zeit vom Samstag vor bis einschließlich Dienstag nach Pfingsten alle oder einzelne Tage sowie bis zu einer Woche aus Anlaß des Abschlusses des ersten Semesters schulfrei erklärt werden. Ferner kann der einem gemäß Abs. 3 schulfreien Freitag unmittelbar folgende Samstag schulfrei erklärt werden; dies gilt auch für Samstag, den 8. Jänner, wenn der vorangehende Freitag schulfrei erklärt ist.
+(5) Außerdem können in jedem Unterrichtsjahr ein oder zwei Tage aus Anlässen des schulischen oder sonstigen öffentlichen Lebens, der Semesterferien unmittelbar vorangehende Samstag und in besonderen Fällen bis zu zwei weitere Tage schulfrei erklärt werden.
+(6) Das Ausmaß einer Verringerung der schulfreien Tage unter das sich aus den Abs. 4 und 5 ergebende Höchstausmaß kann der Höchstdauer der Hauptferien oder der Dauer von Sonderferien (Abs. 2) zugeschlagen werden.
+(7) Für die Ausführung der Abs. 1 bis 6 gelten folgende allgemeine Grundsätze:
+- 1. Die Landesgesetzgebung hat, insbesondere hinsichtlich des Beginnes und des Endes der Ferien, die Übereinstimmung mit Abschnitt I anzustreben, soweit zwingende örtliche Notwendigkeiten nicht entgegenstehen.
+- 2. Wenn örtliche Gegebenheiten es zwingend erfordern, kann die Landesgesetzgebung auch für einzelne Teile eines Bundeslandes unterschiedliche Regelungen treffen.
+(8) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann die unumgänglich notwendige Zeit schulfrei erklärt werden. Die Landesgesetzgebung hat vorzusehen, daß in diesen Fällen die Einbringung der hiedurch entfallenen Schultage angeordnet werden kann und ab welchem Ausmaß die Einbringung anzuordnen ist. Die Einbringung kann durch Verringerung der im Sinne der Abs. 2, 4, 5, 9 und 10 schulfrei erklärten Tage geschehen; die Hauptferien dürfen jedoch um nicht mehr als zwei Wochen verkürzt werden.
+(9) Für Volksschulen, Sonderschulen - ausgenommen jene, welche nach dem Lehrplan der Hauptschule geführt werden - und für Polytechnische Lehrgänge kann der Samstag schulfrei erklärt werden. Die Schulfreierklärung kann für den Bereich des Landes, für einzelne Schulen, einzelne Schulstufen oder einzelne Klassen erfolgen. Dabei sind zumindest die Erziehungsberechtigten und Lehrer zu hören.
+(10) Wenn es aus Gründen der Organisation oder der Schülerbeförderung erforderlich ist, kann für allgemeinbildende Pflichtschulen ein Tag je Unterrichtswoche schulfrei erklärt werden, sofern nicht bereits auf Grund des Abs. 9 eine Schulfreierklärung erfolgt ist. Die Schulfreierklärung kann sich auf einzelne Schulen, Schulstufen oder Klassen erstrecken.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12121554","since":"1985-02-22"} -->
