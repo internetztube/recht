@@ -52,17 +52,6 @@ Artikel VII. Der Bundesminister für Justiz wird ermächtigt, durch Verordnung e
 
 Artikel VIII. (Anm.: Änderung des G, RGBl. Nr. 67/1882)
 
-## Art. 9 § 1
-<!-- {"label":"Art. 9 § 1","id":"NOR12002234","since":"1929-07-31"} -->
-
-Artikel IX. Kosten von Amtshandlungen außerhalb des Gerichtes (Reisegebühren, Zehr- und Ganggelder, Zustellgebühren und Einschaltungsgebühren.
-§ 1. In bürgerlichen Rechtssachen sind die Kosten einer Amtshandlung außerhalb des Gerichtes sowie einer Einschaltung in die öffentlichen Blätter von der Partei zu bestreiten, die zur Amtshandlung oder zur Einschaltung Anlaß gegeben hat, unbeschadet ihres Anspruchs auf Rückersatz gegen eine andere Partei. Der von der Partei bestellte Vertreter haftet für Zehr- und Ganggelder sowie Zustellgebühren, für die übrigen hier angeführten Kosten jedoch nur dann, wenn er die Haftung ausdrücklich übernommen hat.
-
-## Art. 9 § 2
-<!-- {"label":"Art. 9 § 2","id":"NOR12002235","since":"1929-07-31"} -->
-
-§ 2. Wenn die zur Berichtigung zunächst verpflichtete Partei das Armenrecht oder die Gebührenvormerkung genießt, sind die im § 1 genannten Kosten womöglich von dem zum Kostenersatz verpflichteten Gegner einzubringen. Gelingt dies nicht oder ist ein kostenersatzpflichtiger Gegner nicht vorhanden, so sind diese Kosten vorschußweise aus den Amtsgeldern zu bestreiten und zwecks späterer Einbringung vorzumerken.
-
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12002237","since":"1929-07-31"} -->
 
