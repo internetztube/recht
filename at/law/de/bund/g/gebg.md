@@ -36,6 +36,17 @@ language_status: "official"
 (4) Einem Gebührenschuldner, der in seinem Betrieb laufend eine Vielzahl gleichartiger Rechtsgeschäfte abschließt und die Gewähr für die ordnungsgemäße Einhaltung der Gebührenvorschriften bietet, hat das Finanzamt, in dessen Amtsbereich sich die Geschäftsleitung des Betriebes des Gebührenschuldners befindet, auf Antrag zu bewilligen, daß er die auf diese Rechtsgeschäfte entfallenden Hundertsatzgebühren an Stelle der sonst in diesem Bundesgesetz angeordneten Entrichtungsformen selbst berechnet und bis zum 10. des dem Entstehen der Gebührenschuld folgenden zweiten Monats an dieses Finanzamt entrichtet. Personen, die auf Grund der erteilten Bewilligung verpflichtet sind, die Hundertsatzgebühren auf diese Art zu entrichten, haben über diese gebührenpflichtigen Rechtsgeschäfte fortlaufende Aufschreibungen zu führen, welche die für die Gebührenbemessung erforderlichen Angaben enthalten. Innerhalb der Zahlungsfrist ist dem Finanzamt für den jeweiligen Berechnungs- und Zahlungszeitraum eine Abschrift dieser Aufschreibungen zu übersenden. Die Übersendung der Abschrift gilt als Gebührenanzeige gemäß § 31. Auf den Urkunden ist ein Vermerk anzubringen, der die Bezeichnung des Bewilligungsbescheides und die fortlaufende Nummer der Aufschreibungen enthält. Mit Erteilung einer Bewilligung, die Gebühren für bestimmte Rechtsgeschäfte selbst zu berechnen, wird das Finanzamt für die Erhebung dieser Gebühren örtlich zuständig. Es hat jeweils für den Zeitraum eines Kalenderhalbjahres die Hundertsatzgebühren für jedes gebührenpflichtige Rechtsgeschäft, das in den Aufschreibungen abgerechnet wurde, mit Bescheid festzusetzen.
 (5) Auf Antrag hat die Finanzlandesdirektion, in deren Amtsbereich der Antragsteller seinen Wohnsitz (Sitz) hat, an Stelle der Gebührenentrichtung in Stempelmarken die Gebührenentrichtung durch Anbringen von Freistempelabdrucken zu bewilligen, wenn der Antragsteller glaubhaft macht, daß für ihn nach Art und Umfang der bei ihm anfallenden gebührenpflichtigen Schriften und Rechtsgeschäfte ein Bedarf gegeben ist und die Gewähr dafür besteht, daß er die für die Verwendung von Freistempelmaschinen festgesetzten Bedingungen einhält. Der Bundesminister für Finanzen ist ermächtigt, die näheren Bestimmungen über die Bewilligung des Betriebes einer Freistempelmaschine, über die Art der Freistempelmaschine, über die Anbringung der Abdrucke und über die Abdrucke selbst sowie über die Verrechnung der Abdrucke durch Verordnung zu treffen. Auf die Freistempelabdrucke sind die Bestimmungen über Stempelmarken sinngemäß anzuwenden.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12042949","since":"1984-12-22","amended_by":"BGBl. Nr. 531/1984"} -->
+
+§ 4. (1) Bei der Verwendung von Stempelmarken hat als Grundsatz zu gelten, daß jede Schrift gleich bei der Ausstellung auf einem mit dem gesetzmäßigen Stempel versehenen Papiere geschrieben werden muß.
+(2) Die Stempelmarke kann auf der schon ausgefertigten Schrift angebracht werden
+- a) bei stempelpflichtigen Eingaben;
+- b) bei Schriften, die an sich nicht gebührenpflichtig sind, wenn von ihnen ein die Gebührenpflicht begründender Gebrauch gemacht wird, zum Beispiel bei ihrer Verwendung als Beilagen;
+- c) bei Urkunden über Rechtsgeschäfte und bei Zeugnissen, die aus dem Ausland ins Inland eingebracht werden;
+- d) bei Protokollen.
+(3) Wird eine Eingabe fernschriftlich oder automationsunterstützt eingebracht, so können die erforderlichen Stempelmarken innerhalb von zwei Wochen auf einem den Gegenstand der Eingabe bezeichnenden Schreiben nachgereicht werden.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12042950","since":"1957-12-20"} -->
 
@@ -227,6 +238,13 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 <!-- {"label":"§ 30","id":"NOR12042975","since":"1977-01-01","amended_by":"BGBl. Nr. 668/1976"} -->
 
 § 30. Für die Gebühr haften neben den Gebührenschuldnern die übrigen am Rechtsgeschäft beteiligten Personen sowie bei nicht ordnungsgemäßer Gebührenanzeige oder nicht ordnungsgemäßer Entrichtung der Gebühr in Stempelmarken alle sonst gemäß § 31 Abs. 2 zur Gebührenanzeige verpflichteten Personen.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12042976","since":"1984-12-22","amended_by":"BGBl. Nr. 531/1984"} -->
+
+§ 31. (1) Rechtsgeschäfte, für die eine Hundertsatzgebühr mit Bescheid festzusetzen ist, sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, innerhalb eines Monats nach dem Entstehen der Gebührenschuld mit einer beglaubigten Abschrift oder mit einer Gleichschrift der die Gebührenpflicht begründenden Urkunde, bei nicht in der Amtssprache abgefaßten Urkunden mit einer beglaubigten Übersetzung, beim Finanzamt anzuzeigen. Ist diese Urkunde ein Annahmeschreiben, so ist ein bezügliches Anbotschreiben anzuschließen. Das Finanzamt, bei dem die Anzeige erstattet wurde, hat auf der die Gebührenpflicht begründenden Urkunde die erfolgte Anzeige zu bestätigen. Gleichschriften, die zur ordnungsgemäßen Gebührenanzeige verwendet werden, sind von den Gebühren befreit.
+(2) Zur Gebührenanzeige sind die am Rechtsgeschäft beteiligten Personen verpflichtet sowie der Urkundenverfasser und jeder, der eine Urkunde als Bevollmächtigter oder ein Gedenkprotokoll als Zeuge unterzeichnet oder eine im Ausland errichtete Urkunde (deren beglaubigte Abschrift) im Zeitpunkt des Entstehens der Gebührenschuld in Händen hat. Sind zur Gebührenanzeige mehrere Personen verpflichtet und hat eine dieser Personen die Bewilligung zur Selbstberechnung (§ 3 Abs. 4), so entfällt für die übrigen die Anzeigepflicht.
+(3) Sind Gebühren ohne amtliche Bemessung unmittelbar zu entrichten, so sind sie binnen zwei Wochen nach der Entstehung der Gebührenschuld einzuzahlen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12042977","since":"1976-12-17","amended_by":"BGBl. Nr. 668/1976"} -->
