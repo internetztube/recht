@@ -148,6 +148,12 @@ Nebenbeschäftigung
 (2) Orts- oder landesübliche Aufmerksamkeiten von geringem Wert gelten nicht als Geschenk im Sinne des Abs. 1.
 (BGBl. Nr. 594/1980, Art. I Z 6)
 
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR12102088","since":"1987-06-20","amended_by":"BGBl. Nr. 238/1987"} -->
+
+Meldepflicht
+§ 18a. Der Bedienstete hat der Generaldirektion den Besitz eines Bescheides nach § 14 Abs. 1 oder 2 des Invalideneinstellungsgesetzes 1969, BGBl. Nr. 22/1970, zu melden.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12102089","since":"1986-06-12"} -->
 
@@ -1210,6 +1216,19 @@ Artikel V
 - 2. die Verwaltungsdienstzulage nach § 22 Abs. 2 des Vertragsbedienstetengesetzes 1948.
 (2) Abs. 1 ist auf teilbeschäftigte Vertragsbedienstete gemeinsam mit § 21 des Vertragsbedienstetengesetzes 1948 sinngemäß anzuwenden.
 (3) Bediensteten der Österreichischen Bundesforste der Verwendungsgruppe D, deren gegenwärtiges Dienstverhältnis vor dem 1. Jänner 1984 begonnen hat und die das 18. Lebensjahr noch nicht vollendet haben, gebührt bis zur Vollendung des 18. Lebensjahres anstelle des im § 21 Abs. 4 der Bundesforste-Dienstordnung 1986 vorgesehenen Gehaltes das Gehalt der Gehaltsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Gehalt der Gehaltsstufen 1 und 2. § 20 Abs. 3 der Bundesforste-Dienstordnung 1986 ist anzuwenden.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR12161437","since":"1987-06-20"} -->
+
+**Artikel VII**
+**(Anm.: zu § 21, BGBl. Nr. 298/1986)**
+(1) (Anm.: Inkrafttretensbestimmungen)
+(2) § 11 Abs. 3 und 4 und § 14 Abs. 3 bis 5 des Vertragsbedienstetengesetzes 1948 und § 21 Abs. 4 und 5 der Bundesforste-Dienstordnung 1986 treten mit Ablauf des 30. Juni 1991 außer Kraft.
+(3) Mit dem Außerkrafttreten der im Abs. 2 angeführten Bestimmungen treten
+- 1. § 11 Abs. 3 und § 14 Abs. 3 und 4 des Vertragsbedienstetengesetzes 1948 in der bis zum 31. Dezember 1983 geltenden Fassung sowie
+- 2. § 17 Abs. 4 der Bundesforste-Dienstordnung, BGBl. Nr. 201/1969, in der bis zum 31. Dezember 1983 geltenden Fassung als § 21 Abs. 4 der Bundesforste-Dienstordnung 1986
+wieder in Kraft.
+(4) (Anm.: Vollziehungsklausel)
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12102167","since":"1986-06-12"} -->
