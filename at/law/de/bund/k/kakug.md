@@ -47,7 +47,7 @@ bestimmt sind.
 (3) Einrichtungen, die eine gleichzeitige Behandlung von mehreren Personen ermöglichen und deren Organisation der einer Anstalt entspricht, sind nicht als Ordinationsstätten von Ärzten oder Zahnärzten anzusehen. Sie unterliegen den Bestimmungen dieses Bundesgesetzes.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40014870","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 2a","id":"NOR40051449","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 § 2a. (1) Allgemeine Krankenanstalten sind einzurichten als
 - a) Standardkrankenanstalten mit bettenführenden Abteilungen zumindest für:
@@ -103,7 +103,7 @@ und den Betrieb von Krankenanstalten.
 (8) Durch die Landesgesetzgebung sind nähere Vorschriften über die Voraussetzungen zur Bewilligung der Errichtung und des Betriebes sowie die Sperre einer Krankenanstalt, die entgegen den Bestimmungen der Abs. 2 bis 4 betrieben wird, zu erlassen.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR12130340","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
+<!-- {"label":"§ 3a","id":"NOR40051450","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 § 3a. Bei der Errichtung und beim Betrieb von Krankenanstalten, die ganz oder teilweise der Forschung und Lehre einer medizinischen Fakultät dienen, sind die Erfordernisse der medizinischen Forschung und Lehre zu berücksichtigen. Das Zusammenwirken beim Betrieb der Krankenanstalt kann in einer Vereinbarung zwischen dem Träger der Krankenanstalt und dem Träger der medizinischen Fakultät näher geregelt werden.
 
@@ -136,7 +136,7 @@ und den Betrieb von Krankenanstalten.
 - 11. bei der stationären Versorgung von Kindern eine möglichst kindergerechte Ausstattung der Krankenräume gegeben ist.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40015027","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 5b","id":"NOR40051452","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 Qualitätssicherung
 § 5b. (1) Die Landesgesetzgebung hat die Träger von Krankenanstalten zu verpflichten, im Rahmen der Organisation Maßnahmen der Qualitätssicherung vorzusehen und dabei auch ausreichend überregionale Belange zu wahren. Die Maßnahmen sind so zu gestalten, daß vergleichende Prüfungen mit anderen Krankenanstalten ermöglicht werden. Bei der Führung von Fachschwerpunkten ist eine bettenführende Abteilung desselben Sonderfaches einer anderen Krankenanstalt in die Maßnahmen der Qualitätssicherung einzubinden.
@@ -146,7 +146,7 @@ Qualitätssicherung
 (5) Aufgabe der Kommission ist es, Qualitätssicherungsmaßnahmen zu initiieren, zu koordinieren, zu unterstützen sowie die Umsetzung der Qualitätssicherung zu fördern und die kollegiale Führung der Krankenanstalt bzw. in Krankenanstalten ohne kollegiale Führung den jeweiligen Verantwortlichen über alle hiefür erforderlichen Maßnahmen zu beraten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40010390","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40051453","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 Anstaltsordnung.
 § 6. (1) Der innere Betrieb der Krankenanstalt wird durch die Anstaltsordnung geregelt. Die Landesgesetzgebung hat nähere Vorschriften über den Inhalt der Anstaltsordnung zu erlassen, die insbesondere zu enthalten hat:
@@ -162,7 +162,7 @@ Anstaltsordnung.
 (6) Die Anstaltsordnung ist an geeigneter, für das Personal leicht zugänglicher Stelle aufzulegen. Überdies sind die Teile der Anstaltsordnung gemäß Abs. 1 lit. a und b sowie d und e den Pfleglingen zugänglich zu machen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR12130346","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
+<!-- {"label":"§ 6a","id":"NOR40051454","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 § 6a. (1) Die Landesgesetzgebung kann Vorschriften über die kollegiale Führung der Krankenanstalten durch den ärztlichen Leiter (§ 7 Abs. 1), den Verwalter (§ 11 Abs. 1) und den Leiter des Pflegedienstes (§ 11 a Abs. 1) erlassen. Die diesen Führungskräften nach den §§ 7 Abs. 1, 11 Abs. 1 und 11 a Abs. 1 jeweils zukommenden Aufgaben dürfen hiedurch nicht beeinträchtigt werden.
 (2) In einer Krankenanstalt, die ganz oder teilweise der Forschung und Lehre einer medizinischen Fakultät dient und in der eine kollegiale Führung eingerichtet ist, ist der Dekan oder ein von der Fakultät vorgeschlagener Universitätsprofessor der medizinischen Fakultät den Sitzungen der kollegialen Führung mit beratender Stimme beizuziehen.
@@ -180,13 +180,13 @@ Anstaltsordnung.
 (7) Die Landesregierung hat eine im Sinne des Abs.5 erteilte Genehmigung zurückzunehmen, wenn die Voraussetzungen hiefür entfallen sind, deren Nichtvorhandensein nachträglich hervorkommt oder die in Betracht kommenden Ärzte sich schwerwiegender oder wiederholter Verstöße gegen ihre Pflichten schuldig gemacht haben.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40015029","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 7a","id":"NOR40051455","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 § 7a. (1) In Abteilungen und sonstigen Organisationseinheiten von Krankenanstalten, die als Universitätskliniken oder als Klinische Institute in Klinische Abteilungen gegliedert sind, kommt die Verantwortung für die zu erfüllenden ärztlichen Aufgaben nicht dem gemäß § 7 Abs. 4 mit der Führung der Abteilung bzw. sonstigen Organisationseinheit betrauten Arzt, sondern dem Leiter der Klinischen Abteilung zu. In Abteilungen von Krankenanstalten, in deren Rahmen Departments gemäß § 3 Abs. 4 geführt werden, kommt die Verantwortung für die zu erfüllenden ärztlichen Aufgaben nicht dem gemäß § 7 Abs. 4 mit der Führung der Abteilung betrauten Arzt, sondern dem Leiter des Departments zu.
 (2) In Gemeinsamen Einrichtungen von Kliniken und Instituten an Medizinischen Fakultäten, zu deren Aufgaben auch die Erbringung ärztlicher Leistungen gehört, kommt die Verantwortung für diese ärztlichen Aufgaben dem Vorstand der Gemeinsamen Einrichtung zu.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40015031","since":"2001-07-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 8","id":"NOR40051456","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 § 8. (1) Der ärztliche Dienst muß so eingerichtet sein, daß
 - 1. ärztliche Hilfe in der Anstalt jederzeit sofort erreichbar ist;
@@ -219,7 +219,7 @@ Anstaltsordnung.
 (4) Der Technische Sicherheitsbeauftragte hat ferner den ärztlichen Leiter und den Verwalter in allen Fragen der Betriebssicherheit und des einwandfreien Funktionierens der medizinisch-technischen Geräte und der technischen Einrichtungen zu beraten. Er ist auch bei allen Planungen für Neu-, Zu- und Umbauten der Krankenanstalt sowie bei der Anschaffung von medizinisch-technischen Geräten und technischen Einrichtungen zuzuziehen.
 
 ## § 8c
-<!-- {"label":"§ 8c","id":"NOR40031575","since":"2002-06-26","amended_by":"BGBl. I Nr. 90/2002"} -->
+<!-- {"label":"§ 8c","id":"NOR40051458","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 § 8c. (1) Die Träger von Krankenanstalten haben zur Beurteilung klinischer Prüfungen von Arzneimitteln und Medizinprodukten sowie der Anwendung neuer medizinischer Methoden in der Krankenanstalt Ethikkommissionen einzurichten. Die Landesgesetzgebung kann vorsehen, daß eine Ethikkommission auch für mehrere Krankenanstalten eingerichtet wird.
 (2) Die Beurteilung hat sich insbesondere zu beziehen auf
@@ -409,7 +409,7 @@ Angliederungsverträge.
 (3) Im Falle eines Angliederungsvertrages gelten die von der Hauptanstalt in der angegliederten Anstalt untergebrachten Pfleglinge als Pfleglinge der Hauptanstalt.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40031576","since":"2002-06-26","amended_by":"BGBl. I Nr. 90/2002"} -->
+<!-- {"label":"§ 19a","id":"NOR40051460","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 Arzneimittelkommission
 § 19a. (1) Die Träger von Krankenanstalten haben hinsichtlich der Auswahl und des Einsatzes von Arzneimitteln Arzneimittelkommissionen einzurichten. Die Landesgesetzgebung kann vorsehen, dass eine Arzneimittelkommission auch für mehrere Krankenanstalten eingerichtet wird.
@@ -465,7 +465,7 @@ Arzneimittelkommission
 (2) Kann ein Säugling nur gemeinsam mit der nicht anstaltsbedürftigen Mutter oder einer anderen Begleitperson oder eine anstaltsbedürftige Mutter nur gemeinsam mit ihrem Säugling aufgenommen werden, so sind Mutter (Begleitperson) und Säugling gemeinsam in Krankenanstaltspflege zu nehmen. Durch die Landesgesetzgebung ist unter Berücksichtigung der in der jeweiligen Krankenanstalt gegebenen räumlichen Verhältnisse die Zulässigkeit der Aufnahme sonstiger nicht anstaltsbedürftiger Begleitpersonen vorzusehen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12130375","since":"1998-07-01","amended_by":"BGBl. I Nr. 95/1998"} -->
+<!-- {"label":"§ 24","id":"NOR40051461","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 Entlassung von Pfleglingen.
 § 24. (1) Pfleglinge, die auf Grund des durch anstaltsärztliche Untersuchung festgestellten Behandlungserfolges der Anstaltspflege nicht mehr bedürfen, sind aus der Anstaltspflege zu entlassen. Anstaltsbedürftige Pfleglinge sind zu entlassen, wenn ihre Überstellung in eine andere Krankenanstalt notwendig wird und sichergestellt ist. Die von der Anstaltsleitung bestimmten Anstaltsärzte haben vor jeder Entlassung durch Untersuchung festzustellen, ob der Pflegling geheilt, gebessert oder ungeheilt entlassen wird.
@@ -679,7 +679,7 @@ in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr v
 (2) Die Rechte und Pflichten, die sich aus der Aufnahme in eine private Krankenanstalt ergeben, sind nach den Bestimmungen des bürgerlichen Rechtes zu beurteilen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40031581","since":"2002-06-26","amended_by":"BGBl. I Nr. 90/2002"} -->
+<!-- {"label":"§ 40","id":"NOR40051462","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 § 40. (1) Für die Errichtung und den Betrieb privater Krankenanstalten gelten die Bestimmungen der Hauptstücke A und B zur Gänze und die des Hauptstückes C wie folgt:
 - a) In Bundesländern, in denen öffentliche Krankenanstalten in einem ihrer Größe und der Zahl der Bevölkerung entsprechenden Ausmaße nicht bestehen, sind die von einer Gebietskörperschaft betriebenen Krankenanstalten zu verpflichten, Personen im Sinne des § 22 Abs. 2, 3 und 4 in Krankenanstaltspflege zu nehmen.
@@ -745,7 +745,7 @@ Gemeinsame Bestimmungen.
 (3) Die Kuranstaltsordnung ist in der Kuranstalt so aufzulegen, dass sie für jedermann zugänglich ist.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12130403","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 43","id":"NOR40051463","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 ZWEITER TEIL.
 Unmittelbar anwendbares Bundesrecht.
@@ -761,7 +761,7 @@ und für Bundes-Hebammenakademien.
 § 44. Personen, die an Universitätskliniken oder an sonstigen Krankenanstalten, in denen klinischer Unterricht erteilt wird, behandelt werden, dürfen für Unterrichtszwecke herangezogen werden, soweit es ihrem Gesundheitszustand nicht abträglich ist und sie der Heranziehung zustimmen. Kommt nach dem Gesundheitszustand des Pfleglings die Einholung der Zustimmung nicht in Betracht, hat die Heranziehung zu Unterrichtszwecken zu unterbleiben, sofern ein diesbezüglicher Widerspruch des Pfleglings vorliegt.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12130406","since":"1993-11-27","amended_by":"BGBl. Nr. 801/1993"} -->
+<!-- {"label":"§ 46","id":"NOR40051464","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 § 46. (1) Den Vorständen von Universitätskliniken und den Leitern von Klinischen Abteilungen (§ 7 a) ist es gestattet, mit Pfleglingen der Sonderklasse und mit Personen, die auf eigene Kosten ambulant behandelt werden, unbeschadet der Verpflichtung dieser Personen zur Entrichtung der Pflege- und Sondergebühren ein besonderes Honorar zu vereinbaren, wenn diese Personen auf ihren Wunsch durch den Klinikvorstand oder Leiter der Klinischen Abteilung persönlich behandelt werden.
 (2) Die mit den Klinikvorständen (Leitern von Klinischen Abteilungen) vereinbarten Honorare unterliegen nicht § 27 Abs. 4 und 5 sowie § 28.
@@ -793,15 +793,15 @@ und für Bundes-Hebammenakademien.
 § 50. Die Strafgerichte sind berechtigt, Personen, die sich in Untersuchungshaft befinden, zum Zwecke der Untersuchung und Beobachtung ihres Geisteszustandes in öffentliche Krankenanstalten für Psychiatrie höchstens für die Dauer der Untersuchungshaft, aber in keinem Falle für mehr als drei Monate einzuweisen. Die Rechtsträger dieser Krankenanstalten sind verpflichtet, die eingewiesenen Personen in die Krankenanstalt aufzunehmen, die erforderlichen Untersuchungen und Beobachtungen durchzuführen und dem Gerichte das Ergebnis unverzüglich zur Kenntnis zu bringen. Die von Strafgerichten eingewiesenen Personen müssen in jedem Falle wieder zum Strafgericht überstellt werden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40015089","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 55","id":"NOR40051465","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2001"} -->
 
 § 55. Der Bund ersetzt:
-- 1. die Mehrkosten, die sich bei der Errichtung, Ausgestaltung und Erweiterung der zugleich dem Unterricht an medizinischen Fakultäten oder an Bundes-Hebammenakademien dienenden öffentlichen Krankenanstalten aus den Bedürfnissen des Unterrichtes ergeben;
+- 1. die Mehrkosten, die sich bei der Errichtung, Ausgestaltung und Erweiterung der zugleich dem Unterricht an Medizinischen Universitäten dienenden öffentlichen Krankenanstalten aus den Bedürfnissen des Unterrichtes ergeben;
 - 2. die Mehrkosten, die sich beim Betriebe der unter Z. 1 genannten Krankenanstalten aus den Bedürfnissen des Unterrichtes ergeben;
 - 3. Pflegebühren der allgemeinen Gebührenklasse oder die auf Grund der Unterbringung tatsächlich entstandenen Kosten für zu Unterrichtszwecken im Sinne des § 43 herangezogene Personen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12130416","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
+<!-- {"label":"§ 56","id":"NOR40051467","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 § 56. Die näheren Vorschriften über die im § 55 vorgesehenen Kostenersätze des Bundes werden bei Universitätskliniken vom Bundesminister für Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister für Finanzen nach Anhörung der in Betracht kommenden Landesregierungen, bei Bundes-Hebammenakademien vom Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen nach Anhörung der in Betracht kommenden Landesregierungen durch Verordnung bestimmt.
 
@@ -970,7 +970,7 @@ Die Strukturkommission kann auf Vorschlag des beim ÖBIG eingerichteten Transpla
 (3) Die finanziellen Leistungen des Strukturfonds an die Landesfonds und die Mittel für Transplantationen unterliegen weder der Umsatzsteuer noch den Steuern vom Einkommen und Vermögen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40029745","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 60","id":"NOR40051468","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 Hauptstück E.
 Sanitäre Aufsicht.
@@ -990,7 +990,7 @@ Sanitäre Aufsicht.
 (2) Der Versuch ist strafbar.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR12130424","since":"1982-06-19","amended_by":"BGBl. Nr. 273/1982"} -->
+<!-- {"label":"§ 62a","id":"NOR40051469","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 Hauptstück F
 Entnahme von Organen oder Organteilen Verstorbener
@@ -1057,7 +1057,7 @@ zum Zwecke der Transplantation
 - 8. Abschnitt C der Ersten Ausführungsanordnung zur XVII. Verordnung zur Einführung steuergesetzlicher Vorschriften in Österreich, RMBliV Nr. 34/1939, S. 1727.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40029749","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
+<!-- {"label":"§ 67","id":"NOR40051471","since":"2004-04-30","amended_by":"BGBl. I Nr. 35/2004"} -->
 
 § 67. (1) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich der im Ersten Teil und im § 63a dieses Bundesgesetzes enthaltenen Angelegenheiten ist der Bundesminister für soziale Sicherheit und Generationen betraut.
 (2) Mit der Vollziehung
@@ -1089,7 +1089,7 @@ betraut.
 (8) Mit der Vollziehung des 2. und 4. Titels ist der Bundesminister für soziale Sicherheit und Generationen betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40031582","since":"2002-06-26"} -->
+<!-- {"label":"Art. 2","id":"NOR40051473","since":"2004-04-30"} -->
 
 **Artikel 2**
 **(Anm.: aus BGBl. I Nr. 90/2002, zu den §§ 8c, 19a, 27a, 29 und 40, BGBl. Nr. 1/1957)**
