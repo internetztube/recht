@@ -22,12 +22,12 @@ language_status: "official"
 (3) Die im Abs. 1 angeführten Personen werden in ihrer Gesamtheit als „Organe” bezeichnet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12016209","since":"1997-08-01"} -->
+<!-- {"label":"§ 2","id":"NOR40024574","since":"2002-01-01","amended_by":"BGBl. I Nr. 119/2001"} -->
 
 **2. Abschnitt**
 **Bezüge und Sonderzahlungen**
 **Ausgangsbetrag**
-§ 2. (1) Der Ausgangsbetrag für die Bezüge der Organe ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt 100 000 S. Einschließlich der Sonderzahlungen entspricht dies einer jährlichen Gesamtsumme von 1,4 Millionen Schilling.
+§ 2. (1) Der Ausgangsbetrag für die Bezüge der Organe ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt 7 418,62 €.
 (2) Die Anpassung des Ausgangsbetrages richtet sich nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997.
 
 ## § 3
@@ -91,12 +91,12 @@ besteht.
 (6) Im übrigen gelten die Bestimmungen dieses Bundesgesetzes über die Bezüge auch für die Bezugsfortzahlung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12016214","since":"1997-08-01"} -->
+<!-- {"label":"§ 7","id":"NOR40024575","since":"2002-01-01","amended_by":"BGBl. I Nr. 119/2001"} -->
 
 **Auszahlung der Bezüge und der Sonderzahlung**
 § 7. (1) Die Bezüge sind im voraus am Anfang eines jeden Monats auszuzahlen. Ist der Auszahlungstag kein Arbeitstag, sind die Bezüge und die Sonderzahlung am vorhergehenden Arbeitstag auszuzahlen.
 (2) Die für das erste Kalendervierteljahr gebührende Sonderzahlung ist am 1. März, die für das zweite Kalendervierteljahr gebührende Sonderzahlung am 1. Juni, die für das dritte Kalendervierteljahr gebührende Sonderzahlung am 1. September und die für das vierte Kalendervierteljahr gebührende Sonderzahlung am 1. Dezember auszuzahlen.
-(3) Das Organ hat dafür zu sorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Ist der auszuzahlende Nettobetrag nicht durch 10 g teilbar, sind Restbeträge bis einschließlich 5 g zu vernachlässigen und Restbeträge von mehr als 5 g als volle 10 g auszuzahlen.
+(3) Das Organ hat dafür zu sorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Ist der auszuzahlende Nettobetrag nicht durch 10 Cent teilbar, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr auf volle 10 Cent aufzurunden („kaufmännische Rundung“).
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12016215","since":"1997-08-01"} -->
