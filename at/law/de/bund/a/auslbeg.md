@@ -565,10 +565,10 @@ mit Geldstrafe bis zu 10 000 S.
 (3) Der Ausländer, dessen Arbeitsverhältnis wegen Wegfalls der Beschäftigungsbewilligung endet, hat Anspruch auf Schadenersatz wie auf Grund eines berechtigten vorzeitigen Austritts, wenn der Wegfall der Beschäftigungsbewilligung auf einem Verschulden des Arbeitgebers beruht. Bei Bemessung des Schadenersatzanspruches ist auf die Bestimmungen des besonderen Kündigungs- und Entlassungsschutzes jedoch nicht Bedacht zu nehmen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12097775","since":"1990-10-01","amended_by":"BGBl. Nr. 450/1990"} -->
+<!-- {"label":"§ 30","id":"NOR12097783","since":"1994-06-01","amended_by":"BGBl. Nr. 709/1993"} -->
 
 Untersagung der Beschäftigung
-§ 30. Die Bezirksverwaltungsbehörde kann dem Arbeitgeber wegen beharrlicher Verstöße gegen die Bestimmungen dieses Bundesgesetzes auf Antrag des nach dem Betriebssitz zuständigen Landesarbeitsamtes, des Arbeitsinspektorates oder der sonst zur Wahrnehmung des Arbeitnehmerschutzes berufenen Behörde die Beschäftigung von Ausländern nach Anhörung der in Betracht kommenden gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer untersagen. In diesem Verfahren hat das Landesarbeitsamt Parteistellung und ist berechtigt, gegen Bescheide, die in letzter Instanz ergangen sind, wegen Rechtswidrigkeit Beschwerde an den Verwaltungsgerichtshof zu erheben.
+§ 30. In diesem Verfahren hat das Landesarbeitsamt Parteistellung und ist berechtigt, gegen Bescheide, die in letzter Instanz ergangen sind, wegen Rechtswidrigkeit Beschwerde an den Verwaltungsgerichtshof zu erheben.
 
 ## § 30a
 <!-- {"label":"§ 30a","id":"NOR12097776","since":"1990-10-01","amended_by":"BGBl. Nr. 450/1990"} -->
