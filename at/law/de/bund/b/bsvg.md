@@ -4055,7 +4055,7 @@ Die Anwartschaft (Pension) darf das im § 185 Abs. 5 und den darauf beruhenden R
 § 254. § 122 Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. Nr. 153/1996 tritt am 1. April 1996 in Kraft.
 
 ## § 255
-<!-- {"label":"§ 255","id":"NOR40006370","since":"2000-01-12","amended_by":"BGBl. I Nr. 2/2000"} -->
+<!-- {"label":"§ 255","id":"NOR40022629","since":"2001-08-08","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **Schlußbestimmungen zu Art. 36 des Strukturanpassungsgesetzes 1996, BGBl. Nr. 201**
 § 255. (1) Es treten in Kraft:
@@ -4123,7 +4123,7 @@ gebührt zu der im Jänner 1997 bzw. Juli 1997 auszuzahlenden Pension eine zusä
 (18) Für Personen, die am 1. September 1996 das 60. Lebensjahr (bei Männern) bzw. das 55. Lebensjahr (bei Frauen) bereits vollendet haben, sind die Bestimmungen über die Pensionsberechnung nach der am 31. August 1996 geltenden Rechtslage weiterhin anzuwenden, sofern dies für den Versicherten (die Versicherte) günstiger ist.
 (19) Bei Versicherungsfällen mit einem Stichtag vom 1. September 1996 bis zum 1. Dezember 1996 ist § 247 Abs. 6 in der Fassung des Bundesgesetzes BGBl. Nr. 337/1993 mit der Maßgabe anzuwenden, daß an die Stelle der für die Bemessung der Pension maßgeblichen Bestimmungen, die ab 1. Juli 1993 gegolten haben, jene Bestimmungen treten, die am 1. September 1996 gemäß dem Bundesgesetz BGBl. Nr. 201/1996 in Kraft treten; § 247 Abs. 7 in der Fassung des Bundesgesetzes BGBl. Nr. 337/1993 ist mit der Maßgabe anzuwenden, daß anstelle der Pension, die auf Grund der ab 1. Juli 1993 geltenden Rechtslage gebühren würde, jene Pension tritt, die ab 1. September 1996 gebühren würde.
 (20) Personen, die sich gemäß § 252 Abs. 2 von der Pflichtversicherung in der Pensionsversicherung hätten befreien lassen können, können einen entsprechenden Antrag bis 31. Dezember 1996, den Postlauf nicht eingerechnet, bei der Sozialversicherungsanstalt der Bauern stellen. Ein solcher Antrag gilt rückwirkend ab 1. April 1995 und kann nicht widerrufen werden. Bereits bezahlte Beiträge sind unaufgewertet zurückzuerstatten. Dies gilt nicht, wenn innerhalb des Zeitraumes, für den Beiträge entrichtet worden sind, eine Leistung erbracht wurde.
-(21) Für weibliche Versicherte, die am 1. September 1996 das 50. Lebensjahr bereits vollendet haben, ist § 122c in Verbindung mit § 111 in der am 31. August 1996 geltenden Fassung weiterhin anzuwenden.
+(Anm.: Abs. 21 aufgehoben durch BGBl. I Nr. 101/2001)
 (22) Für Personen, denen vor dem 1. Jänner 1996 ein Arbeitslosengeld gemäß § 18 Abs. 2 lit. c des Arbeitslosenversicherungsgesetzes 1977 in der am 31. Juli 1993 geltenden Fassung zuerkannt wurde, ist § 122c Abs. 1 in der am 31. August 1996 geltenden Fassung weiterhin anzuwenden.
 
 ## § 256
@@ -4510,6 +4510,13 @@ der Gesamtbemessungsgrundlage begrenzt mit 60% der Gesamtbemessungsgrundlage geb
 - 2. eine Ausgleichszulage nach § 141 Abs. 1 lit. a sublit. bb oder lit. b oder lit. c,
 gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgleichszulage; diese beträgt 500 S für Personen nach Z 1 und 350 S für Personen nach Z 2. Bei der Ermittlung des Nettoeinkommens (§ 140 Abs. 3) haben die genannten Beträge außer Betracht zu bleiben. § 147 ist für die zusätzliche Ausgleichszulage nicht anzuwenden; der Aufwand ist vom Bund zu tragen.
 
+## § 278a
+<!-- {"label":"§ 278a","id":"NOR40022713","since":"2001-08-08","amended_by":"BGBl. I Nr. 101/2001"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 35/2001**
+§ 278a. (1) § 80 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2001 tritt rückwirkend mit 1. März 2001 in Kraft.
+(2) § 85a tritt rückwirkend mit Ablauf des 28. Februar 2001 außer Kraft.
+
 ## § 279
 <!-- {"label":"§ 279","id":"NOR40022100","since":"2001-07-11","amended_by":"BGBl. I Nr. 67/2001"} -->
 
@@ -4523,6 +4530,26 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (7) Die Verordnung des Bundesministers für Arbeit und Soziales über die Durchführung der Sozialversicherung in den Zollausschlussgebieten der Gemeinden Jungholz und Mittelberg, BGBl. Nr. 396/1993, gilt ab 1. Jänner 2002 – mit Ausnahme der §§ 1 bis 3, 4 Abs. 2 und 5 Abs. 1 und 2 sowie des § 6, die mit Ablauf des 31. Dezember 2001 aufgehoben werden – als Bundesgesetz für jene Personen weiter, die vor dem 1. Jänner 2002 auf Grund einer Tätigkeit in den Gemeinden Jungholz und Mittelberg Beitragsmonate erworben haben, die bei der Bemessung der Leistungen aus der gesetzlichen Unfall- oder Pensionsversicherung zu berücksichtigen sind. Dabei tritt
 - 1. an die Stelle der Leistungsfeststellung in Schilling die Leistungsfeststellung in Euro und
 - 2. an die Stelle des am Tag der Antragstellung geltenden Wechselkurses (K) der Wechselkurs von 7,04 S je 1 DM.
+
+## § 280
+<!-- {"label":"§ 280","id":"NOR40022714","since":"2001-08-08","amended_by":"BGBl. I Nr. 101/2001"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 101/2001 (24. Novelle)**
+§ 280. (1) Es treten in Kraft:
+- 1. mit 1. August 2001 die §§ 16 Abs. 2, 20b, 34 Abs. 4, 41, 68 Abs. 7, 74 Abs. 3, 78 Abs. 4 Z 2 und 3 sowie Abs. 8, 80 Abs. 2 in der Fassung der Z 22, 81 Abs. 1, 85 Abs. 1 bis 3, 88 Abs. 3 und 5, 95 Abs. 2, 4 und 5, 142 Abs. 1 und 3, 149l samt Überschrift, 181 Einleitung und Z 1, 198 Abs. 1 Z 7 und 8, 206a, 263 Abs. 1a sowie 270 Abs. 1 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2001;
+- 2. mit 1. Jänner 2002 die §§ 149m Abs. 4, 215 und 215a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2001;
+- 3. rückwirkend mit 1. Juli 2001 die §§ 75 Z 3 und 4, 97 Abs. 8, 99 sowie 99a Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2001;
+- 4. rückwirkend mit 1. Jänner 2001 die §§ 20 Abs. 7, 23 Abs. 4 und 4a, 24 Abs. 2, 24b, 24c samt Überschrift, 31 Abs. 3 Z 2, 33c Abs. 1, 80 Abs. 2 in der Fassung der Z 21, 93 Abs. 3, 217 Abs. 2, 2a und 4, 276 Abs. 2b, 277 Abs. 5 sowie 277a in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2001;
+- 5. rückwirkend mit 1. Oktober 2000 § 57a in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2001;
+- 6. rückwirkend mit 1. Jänner 2000 § 272 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2001;
+- 7. rückwirkend mit 20. August 1999 § 270 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2001;
+- 8. rückwirkend mit 1. Jänner 1999 die §§ 20 Abs. 2 Z 2, 23 Abs. 4b und 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2001.
+(2) Es treten außer Kraft:
+- 1. rückwirkend mit Ablauf des 30. Juni 2000 § 255 Abs. 21;
+- 2. mit Ablauf des 31. Dezember 2000 § 277 Abs. 6.
+(3) Auf Personen, die durch das In-Kraft-Treten des § 2a in der Fassung des Bundesgesetzes BGBl. Nr. 678/1991 der Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz unterliegen, gemäß Art. III Abs. 2 des Bundesgesetzes BGBl. Nr. 678/1991 in der Fassung des Bundesgesetzes BGBl. Nr. 337/1993 berechtigt waren einen Antrag auf Befreiung von der Pflichtversicherung in der Pensionsversicherung zu stellen, einen solchen Antrag jedoch nicht gestellt haben, ist zur Erfüllung der Wartezeit für eine Erwerbsunfähigkeitspension bei Vorliegen von Erwerbsunfähigkeit nach § 124 Abs. 2 die Bestimmung des § 111 Abs. 3 Z 2 lit. b in Verbindung mit Abs. 4 Z 3 in der am 31. August 1996 in Geltung gestandenen Fassung weiterhin anzuwenden.
+(4) Die §§ 97 Abs. 8 und 99 gelten ab 1. Juli 2001 auch für Personen, die auf Grund des § 262 Abs. 3 nach dem 31. Dezember 1998 von der Krankenversicherung ausgenommen bleiben.
+(5) Der Versicherungsträger ist ermächtigt, aus der allgemeinen Rücklage der Unfallversicherung in die allgemeine Rücklage der Krankenversicherung so lange jährlich Mittel zu übertragen, bis die in der Schlussbilanz zum 31. Dezember 2000 in der Krankenversicherung nachgewiesene nicht gedeckte allgemeine Rücklage in Summe abgedeckt ist.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
