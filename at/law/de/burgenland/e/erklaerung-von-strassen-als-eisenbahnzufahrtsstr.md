@@ -13,7 +13,7 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010386","since":"1959-09-22","amended_by":"LGBl. Nr. 15/1959"} -->
+<!-- {"label":"§ 1","id":"LBG40010388","since":"1960-08-12","amended_by":"LGBl. Nr. 12/1960"} -->
 
 A. Im Bezirk Neusiedl am See
 Bahnhöfe
@@ -63,9 +63,8 @@ Donnerskirchen (Bahn-km. 19,462), 70 Meter.
 Von dem zum See führenden Gemeindeweg bei Bahn-km. 23,270 bis zum Magazinsplatz des Bahnhofes Purbach (Bahn-km. 23,055), 226 Meter.
 - 6. Breitenbrunn:
 Von der Eisenstädter Bundesstraße in Breitenbrunn bis zum Magazinsplatz des Bahnhofes Breitenbrunn (Bahn-km. 28,423), 1176 Meter.
-- 7. Oslip: Von der Gemeindestraße Oslip-Oggau in Bahn-km. 3,571 bis zum Magazinplatz des Bahnhofes Oslip (Bahn-km. 3,614), 143 Meter.
-- 8. St. Margarethen-Rust:
-Von der Schützen-Ödenburger Landesstraße bis zum Bahnhofausgang (Bahn-km. 5,480), 360 Meter.
+- 7. (entf. gem. der Verordnung LGBl. Nr. 12/1960)
+- 8. (entf. gem. der Verordnung LGBl. Nr. 12/1960)
 - 9. Neufeld:
 Von der Neufelder Landesstraße bis zum Bahnhof Neufeld, 300 Meter.
 - 10. Müllendorf:
@@ -95,12 +94,10 @@ Oberpullendorf, 200 Meter.
 Von der Steinberg-Mannersdorfer Gemeindestraße bis zum Gütermagazin des Bahnhofes Oberloisdorf, 350 Meter.
 - 9. Rattersdorf-Liebing:
 Von der Tatzmannsdorfer Bundesstraße, Günser Ast, bis zum Güterschuppen des Bahnhofes Rattersdorf-Liebing, 90. Meter.
-- 10. Unterloisdorf:
-Von der Günser Bundesstraße (Bahn-km. 95,517) bis zum Fuße der Güterschuppenrampenauffachrt des Bahnhofes Unterloisdorf (Bahnkm. 95.517), 175 Meter.
-- 11. Kloster-Marienberg:
-Von der Gemeindestraße (Bahn-km. 93,154) bis zum Gütermagazin des Bahnhofes Kloster-Marienberg (Bahn-km. 93,226), 135 Meter.
-- 12. Frankenau: Von der Lutzmannsburger Bezirksstraße (Bahn-km 88.850) bis zum Ende der Magazinsverladerampe des Bahnhofes Frankenau (Bahn-km. 89,033) 160 Meter.
-- 13. Lutzmannsburg: Von der Lutzmannsburger Bezirksstraße bis zum Gütermagazin des Bahnhofes Lutzmannsburg, 160 Meter.
+- 10. (entf. gem. der Verordnung LGBl. Nr. 12/1960)
+- 11. (entf. gem. der Verordnung LGBl. Nr. 12/1960)
+- 12. (entf. gem. der Verordnung LGBl. Nr. 12/1960)
+- 13. (entf. gem. der Verordnung LGBl. Nr. 12/1960)
 E. Im Bezirk Oberwart.
 Bahnhöfe
 - 1. Rechnitz
