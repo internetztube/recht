@@ -348,7 +348,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (4) Auf Privatschulen finden die vorstehenden Absätze mit der Maßgabe Anwendung, daß der Privatschulerhalter darüber hinausgehende Gründe für die Beendigung des Schulbesuches anläßlich der Aufnahme vereinbaren kann, soweit dadurch nicht § 4 Abs. 3 des Schulorganisationsgesetzes berührt wird.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12128698","since":"1999-05-01","amended_by":"BGBl. I Nr. 99/1999"} -->
+<!-- {"label":"§ 33","id":"NOR12128699","since":"2000-04-01","amended_by":"BGBl. I Nr. 99/1999"} -->
 
 **8. ABSCHNITT**
 **Abschließende Prüfungen; Externistenprüfungen**
@@ -365,39 +365,39 @@ Die Klausurprüfung oder einzelne Klausurarbeiten können auch in Form einer vom
 (5) Wurde eine Vorprüfung in Form einer Fachbereichsarbeit mit „Nicht genügend“ beurteilt, ist zur Gewährleistung der Gleichwertigkeit der Prüfungsformen eine entsprechende Änderung der gewählten Prüfungsform vorzusehen; der Prüfungskandidat ist zur Ablegung der gesamten Hauptprüfung zum Haupttermin berechtigt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12126960","since":"1997-03-01"} -->
+<!-- {"label":"§ 34","id":"NOR12128700","since":"2000-04-01","amended_by":"BGBl. I Nr. 99/1999"} -->
 
 **Prüfungskommission**
-§ 34. (1) Vorsitzender der Prüfungskommission der Hauptprüfung der abschließenden Prüfung (einschließlich einer allenfalls vorgezogenen Teilprüfung) sowie der Vorprüfung in Form einer Fachbereichsarbeit ist ein von der Schulbehörde erster Instanz zu bestellender Fachmann der betreffenden Schulart (Schulform, Fachrichtung). Im Falle der Verhinderung des Vorsitzenden erfolgt die Vorsitzführung durch den Schulleiter oder einen von ihm zu bestellenden Vorsitzenden. Vorsitzender der Prüfungskommission der Vorprüfung (ausgenommen die Vorprüfung in Form einer Fachbereichsarbeit) ist der Schulleiter oder ein von ihm zu bestellender Vorsitzender.
-(2) Neben dem Vorsitzenden sind Mitglieder der Prüfungskommission:
-- 1. der Schulleiter oder ein von ihm zu bestimmender Abteilungsvorstand bei der Hauptprüfung (einschließlich einer allenfalls vorgezogenen Teilprüfung) und
-- 2. jene Lehrer, die einen Unterrichtsgegenstand in der betreffenden Klasse unterrichtet haben, der zu einem Prüfungsgebiet der Vorprüfung, der Hauptprüfung bzw. der vorgezogenen Teilprüfung des betreffenden Prüfungskandidaten gehört (Prüfer).
-Setzt sich ein Prüfungsgebiet aus mehreren Unterrichtsgegenständen zusammen oder wurde ein Unterrichtsgegenstand von mehreren Lehrern unterrichtet, so hat der Schulleiter einen, wenn es die fachlichen Anforderungen erfordern jedoch höchstens zwei der unterrichtenden Lehrer als Prüfer zu bestellen; dies gilt nicht für das Prüfungsgebiet „Projekt“ an berufsbildenden höheren Schulen.
+§ 34. (1) Vorsitzender der Prüfungskommission der Hauptprüfung der abschließenden Prüfung (einschließlich einer allenfalls vorgezogenen Teilprüfung) sowie der Vorprüfung in Form einer Fachbereichsarbeit ist der nach der Geschäftsverteilung des Amtes des Landesschulrates zuständige Landesschulinspektor oder ein anderer von der Schulbehörde erster Instanz zu bestellender Experte der betreffenden Schulart (zB Schulleiter, Abteilungsvorstand). Im Falle der Verhinderung des Vorsitzenden erfolgt die Vorsitzführung durch den Schulleiter oder einen von diesem zu bestellenden Vertreter. Vorsitzender der Prüfungskommission der Vorprüfung (ausgenommen die Vorprüfung in Form einer Fachbereichsarbeit) ist der Schulleiter oder ein von ihm zu bestellender Vertreter.
+(2) Neben dem Vorsitzenden sind Mitglieder der jeweiligen Prüfungskommission:
+- 1. der Schulleiter oder der zuständige Abteilungsvorstand, sofern der Schulleiter nicht gemäß Abs. 1 Vorsitzender ist, bei der Hauptprüfung (einschließlich einer allenfalls vorgezogenen Teilprüfung) und
+- 2. jene Lehrer, die einen Unterrichtsgegenstand in der betreffenden Klasse unterrichtet haben, der ein Prüfungsgebiet der Vorprüfung (Mitglieder der Prüfungskommission der Vorprüfung), der vorgezogenen Teilprüfung (Mitglieder der Prüfungskommission der vorgezogenen Teilprüfung) bzw. der Hauptprüfung (Mitglieder der Prüfungskommission der Hauptprüfung) des betreffenden Prüfungskandidaten bildet (Prüfer).
+Setzt sich ein Prüfungsgebiet aus mehreren Unterrichtsgegenständen zusammen oder wurde ein Unterrichtsgegenstand von mehreren Lehrern unterrichtet, so hat der Schulleiter einen, wenn es die fachlichen Anforderungen erfordern, jedoch höchstens zwei der unterrichtenden Lehrer als Prüfer zu bestellen; im Prüfungsgebiet „Projekt“ an berufsbildenden höheren Schulen oder bei der Durchführung der Prüfung in Form einer Diplom- oder Abschlussarbeit können auch mehr als zwei der unterrichtenden Lehrer zu Prüfern bestellt werden.
 (3) Wenn ein Prüfer (Abs. 2) verhindert ist, hat der Schulleiter einen Vertreter zu bestellen.
-(4) Für einen Beschluß der Prüfungskommission ist die Anwesenheit des Vorsitzenden und von mindestens zwei Dritteln der übrigen Mitglieder sowie die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Stimmenthaltungen sind unzulässig. Der Vorsitzende stimmt nicht mit, entscheidet jedoch im Falle der Stimmengleichheit.
+(4) Für einen Beschluss der Prüfungskommission ist - sofern im § 38 nicht anderes angeordnet wird - die Anwesenheit des Vorsitzenden und von zumindest zwei Dritteln der übrigen Mitglieder sowie die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Stimmenthaltungen sind unzulässig. Der Vorsitzende stimmt nicht mit, entscheidet jedoch im Falle der Stimmengleichheit.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12126961","since":"1997-03-01"} -->
+<!-- {"label":"§ 35","id":"NOR12128701","since":"2000-04-01","amended_by":"BGBl. I Nr. 99/1999"} -->
 
 **Prüfungstermine**
-§ 35. (1) Die Haupt- und die Nebentermine der Vorprüfungen sind nach den Aufgaben und dem Lehrplan der betreffenden Schulart (Schulform, Fachrichtung) durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten festzulegen.
+§ 35. (1) Die Prüfungstermine der Vorprüfungen sind nach den Aufgaben und dem Lehrplan der betreffenden Schulart durch Verordnung des zuständigen Bundesministers festzulegen.
 (2) Hauptprüfungen haben stattzufinden:
-- 1. im Haupttermin frühestens acht Wochen vor Abschluß des letzten Semesters,
-- 2. in den Nebenterminen innerhalb der ersten sechs Wochen des Schuljahres und innerhalb der letzten acht Wochen eines Halbjahres.
-Zwischen dem Ende der Klausurprüfung und dem Anfang der mündlichen Prüfung haben mindestens zwei Wochen zu liegen.
+- 1. für das erstmalige Antreten innerhalb der letzten acht Wochen des letzten Semesters (Haupttermin),
+- 2. im Übrigen innerhalb der ersten sechs Wochen des Schuljahres und innerhalb der letzten acht Wochen eines Halbjahres.
+Wenn es aus lehrplanmäßigen Gründen oder wegen der Dauer einer Ferialpraxis erforderlich ist, kann der zuständige Bundesminister durch Verordnung von Z 1 und 2 abweichende Termine für die Hauptprüfung festlegen. Zwischen dem Ende der Klausurprüfung und dem Anfang der mündlichen Prüfung haben mindestens drei Wochen zu liegen.
 (3) Der Schulleiter hat - gegebenenfalls nach Herstellung des Einvernehmens mit dem Vorsitzenden - unter Bedachtnahme auf die lehrplanmäßigen Erfordernisse die konkreten Prüfungstermine für die Vor- und die Hauptprüfung festzulegen.
-(4) In bis zu zwei Prüfungsgebieten können unter Bedachtnahme auf den Lehrplan Teile der Hauptprüfung (Klausurarbeit, mündliche Prüfung) vor dem Hauptprüfungstermin abgelegt werden (vorgezogene Teilprüfungen), wenn die entsprechenden Pflichtgegenstände positiv abgeschlossen wurden. Prüfungstermin ist der Hauptprüfungstermin (Abs. 2) am Ende desjenigen Semesters, in dem der Pflichtgegenstand abgeschlossen wurde. Im Falle einer negativen Beurteilung einer vorgezogenen Teilprüfung ist die Teilprüfung in dem betreffenden Prüfungsgebiet oder in einem anderen Prüfungsgebiet (bei Wahlmöglichkeit) zum Haupttermin abzulegen.
+(4) Unter Bedachtnahme auf den Lehrplan können einzelne Teilprüfungen der Klausurprüfung bzw. der mündlichen Prüfung auf Antrag des Studierenden vor dem Haupttermin (Abs. 2 Z 1) abgelegt werden (vorgezogene Teilprüfungen), wenn die entsprechenden Pflichtgegenstände positiv abgeschlossen wurden. Prüfungstermin ist der Termin gemäß Abs. 2 am Ende desjenigen Semesters, in dem der Pflichtgegenstand abgeschlossen wurde. § 40 findet sinngemäß Anwendung.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12126962","since":"1997-03-01"} -->
+<!-- {"label":"§ 36","id":"NOR12128702","since":"2000-04-01","amended_by":"BGBl. I Nr. 99/1999"} -->
 
 **Zulassung zur Prüfung**
-§ 36. (1) Zur Ablegung der Hauptprüfung sind vorbehaltlich der Bestimmungen des § 35 Abs. 4 alle Prüfungskandidaten berechtigt, die das letzte lehrplanmäßig vorgesehene Semester erfolgreich abgeschlossen haben (§ 27) oder die in diesem Semester in höchstens einem Pflichtgegenstand nicht oder mit „Nicht genügend“ beurteilt worden sind. Diesfalls hat der Prüfungskandidat im Rahmen der abschließenden Prüfung eine Prüfung aus dem betreffenden Pflichtgegenstand abzulegen (Semesterprüfung); die Semesterprüfung gilt als Prüfungsgebiet der abschließenden Prüfung.
-(2) Besteht eine abschließende Prüfung aus einer verpflichtenden Vorprüfung und einer Hauptprüfung, so ist die erfolgreiche Ablegung der Vorprüfung eine zusätzliche Voraussetzung für die Berechtigung zur Ablegung der Hauptprüfung.
-(3) Die Zulassung zum erstmaligen Antritt zur abschließenden Prüfung zum Haupttermin sowie die Zulassung zu einer vorgezogenen Teilprüfung erfolgt auf Antrag des Prüfungskandidaten.
+§ 36. (1) Zur Ablegung der Hauptprüfung sind vorbehaltlich der Bestimmungen des § 35 Abs. 4 alle Prüfungskandidaten berechtigt, die das letzte lehrplanmäßig vorgesehene Semester erfolgreich abgeschlossen haben (§ 27) oder die in diesem Semester in höchstens einem Pflichtgegenstand nicht oder mit „Nicht genügend“ beurteilt worden sind; diesfalls hat der Prüfungskandidat im Rahmen der abschließenden Prüfung eine Prüfung (Semesterprüfung) aus dem betreffenden Pflichtgegenstand abzulegen. Sofern die folgenden Bestimmungen nicht anderes anordnen, finden auf die Durchführung von Semesterprüfungen § 37 Abs. 1, 3 und 7 sowie § 40 sinngemäß Anwendung. Die Semesterprüfung ist insoweit nicht abzulegen, als der betreffende Pflichtgegenstand ein Prüfungsgebiet der Hauptprüfung bildet.
+(2) Besteht eine abschließende Prüfung aus einer verpflichtenden Vorprüfung und einer Hauptprüfung, so ist die erfolgreiche Ablegung der Vorprüfung eine zusätzliche Voraussetzung für die Berechtigung zur Ablegung der Hauptprüfung. Wurde eine nicht verpflichtende Vorprüfung nicht oder mit „Nicht genügend“ beurteilt, ist zur Gewährleistung der Gleichwertigkeit der Prüfungsform (§ 33 Abs. 4) eine entsprechende Änderung der gewählten Prüfungsform vorzusehen. In diesem Fall ist der Prüfungskandidat bei der Hauptprüfung zum Haupttermin zur Ablegung der Klausurprüfung und jener mündlichen Teilprüfungen, die durch die Änderung der Prüfungsform nicht betroffen sind, zuzulassen; zu den Teilprüfungen, die von der Änderung der Prüfungsform betroffen sind, ist der Prüfungskandidat auf seinen Antrag zum Antreten in einem späteren Termin (§ 35 Abs. 2 Z 2) berechtigt.
+(3) Jede Zulassung zum Antreten zur abschließenden Prüfung (einschließlich zur Wiederholung von Teilprüfungen) erfolgt auf Antrag des Prüfungskandidaten, wobei ein nicht gerechtfertigtes Fernbleiben von einer Wiederholung einer Teilprüfung (ohne eine innerhalb der Anmeldefrist zulässige Zurücknahme des Antrages) zu einem Verlust der betreffenden Wiederholungsmöglichkeit (§ 40 Abs. 1) führt.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12128703","since":"1999-05-01","amended_by":"BGBl. I Nr. 99/1999"} -->
+<!-- {"label":"§ 37","id":"NOR12128704","since":"2000-04-01","amended_by":"BGBl. I Nr. 99/1999"} -->
 
 **Prüfungsgebiete, Aufgabenstellungen, Prüfungsvorgang**
 § 37. (1) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat durch Verordnung nach den Aufgaben und dem Lehrplan der betreffenden Schulart (Schulform, Fachrichtung) die Prüfungsgebiete und die Dauer von Klausurarbeiten festzulegen.
@@ -426,35 +426,39 @@ Zwischen dem Ende der Klausurprüfung und dem Anfang der mündlichen Prüfung ha
 (5) Die Beurteilung der Leistungen gemäß Abs. 1 bis 4 erfolgt unter Ausschluss der Öffentlichkeit.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12126965","since":"1997-03-01"} -->
+<!-- {"label":"§ 39","id":"NOR12128706","since":"2000-04-01","amended_by":"BGBl. I Nr. 99/1999"} -->
 
 **Prüfungszeugnisse**
-§ 39. (1) Die Leistungen des Prüfungskandidaten bei der Vorprüfung sind in einem Vorprüfungszeugnis zu beurkunden. Eine Vorprüfung in Form einer Fachbereichsarbeit ist nur dann durch ein Vorprüfungszeugnis zu beurkunden, wenn die Beurteilung auf „Nicht genügend“ lautet. Die Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist in einem Zeugnis über die abschließende Prüfung zu beurkunden.
-(2) Das Zeugnis hat insbesondere zu enthalten:
-- 1. die Bezeichnung der Schule;
+§ 39. (1) Die Leistungen des Prüfungskandidaten bei der Vorprüfung - mit Ausnahme der Vorprüfung in Form einer Fachbereichsarbeit - und auf Antrag des Studierenden auch bei vorgezogenen Teilprüfungen der Hauptprüfung sind in einem Vorprüfungszeugnis bzw. in einem Zeugnis über die vorgezogene Teilprüfung der Hauptprüfung zu beurkunden. Die Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist in einem Zeugnis über die abschließende Prüfung zu beurkunden.
+(2) Das Zeugnis gemäß Abs. 1 hat insbesondere zu enthalten:
+- 1. die Bezeichnung der Schule (Schulart, Schulform, Fachrichtung);
 - 2. die Personalien des Prüfungskandidaten;
 - 3. die Bezeichnung des Lehrplanes, nach dem unterrichtet wurde;
-- 4. die Beurteilung der Leistungen in den einzelnen Prüfungsgebieten, bei der Hauptprüfung auch die Gesamtbeurteilung der Leistungen gemäß § 38;
-- 5. allenfalls die Entscheidung über Zulässigkeit einer Wiederholung der Prüfung (§ 40);
-- 6. allenfalls Vermerke über durch den Schulbesuch erworbene Berechtigungen (auch im Hinblick auf die EU-rechtliche Anerkennung von Diplomen und beruflichen Befähigungsnachweisen);
-- 7. Ort und Datum der Ausstellung, Unterschrift des Vorsitzenden der Prüfungskommission, des Schulleiters (oder des Abteilungsvorstandes) sowie des Schriftführers, Rundsiegel der Schule.
-(3) Für die Zeugnisformulare über abschließende Prüfungen sind die für öffentliche Schulen vorgesehenen Unterdruckpapiere zu verwenden.
+- 4. die Beurteilung der Leistungen in den einzelnen Prüfungsgebieten, bei der Hauptprüfung auch die Gesamtbeurteilung der Leistungen gemäß § 38 Abs. 3;
+- 5. die Beurteilung der Leistungen einer allfälligen Semesterprüfung mit „Nicht genügend“;
+- 6. allenfalls die Entscheidung über die Zulässigkeit einer Wiederholung von Teilprüfungen (§ 40);
+- 7. allenfalls Vermerke über durch den Schulbesuch erworbene Berechtigungen (auch im Hinblick auf die EU-rechtliche Anerkennung von Diplomen und beruflichen Befähigungsnachweisen);
+- 8. Ort und Datum der Ausstellung, Unterschrift des Vorsitzenden der Prüfungskommission sowie des Schulleiters (oder des Abteilungsvorstandes), Rundsiegel der Schule.
+(3) Im Falle der Neufestlegung der Semesterbeurteilung gemäß § 38 Abs. 4 zumindest mit „Genügend“ ist dem Prüfungskandidaten auf sein Verlangen ein neues Semesterzeugnis auszustellen.
+(4) Für die Zeugnisformulare über abschließende Prüfungen sind die für öffentliche Schulen vorgesehenen Unterdruckpapiere zu verwenden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12126966","since":"1997-03-01"} -->
+<!-- {"label":"§ 40","id":"NOR12128707","since":"2000-04-01","amended_by":"BGBl. I Nr. 99/1999"} -->
 
-**Wiederholung der Prüfung**
-§ 40. (1) Bei negativer Gesamtbeurteilung der abschließenden Prüfung ist der Prüfungskandidat zur höchstens dreimaligen Wiederholung der Prüfung aus den negativ beurteilten Prüfungsgebieten zuzulassen.
-(2) Der Schulleiter hat auf Antrag des Prüfungskandidaten diesem einen Termin für die Wiederholung der Prüfung zuzuweisen.
-(3) Die Wiederholung der Prüfung ist in der gleichen Art wie die ursprüngliche Prüfung abzulegen.
+**Wiederholung von Teilprüfungen**
+§ 40. (1) Wurde die Beurteilung der abschließenden Prüfung mit „nicht bestanden“ festgesetzt (§ 38 Abs. 3 Z 4), so ist der Prüfungskandidat höchstens drei Mal zur Wiederholung der negativ beurteilten Teilprüfungen zuzulassen.
+(2) Die Wiederholung ist, sofern im Folgenden nicht anderes bestimmt wird, in der gleichen Art wie die ursprünglich gewählte Prüfung abzulegen. Positiv beurteilte Klausurarbeiten sind nicht zu wiederholen.
+(3) Die Wiederholung von Teilprüfungen der abschließenden Prüfung ist innerhalb von drei Jahren, gerechnet vom Zeitpunkt des erstmaligen Antretens, nach den zu diesem Zeitpunkt geltenden Prüfungsvorschriften durchzuführen. Ab diesem Zeitpunkt ist die abschließende Prüfung nach den jeweils geltenden Prüfungsvorschriften durchzuführen, wobei erfolgreich abgelegte Teilprüfungen vergleichbaren Umfangs und Inhalts nicht zu wiederholen sind.
+(4) Die Wiederholung einer nicht verpflichtend vorgesehenen Vorprüfung ist nicht zulässig. Wurde eine in Form einer Diplom- oder Abschlussarbeit durchgeführte Teilprüfung mit „Nicht genügend“ beurteilt, so ist der Prüfungskandidat berechtigt, das betreffende Prüfungsgebiet statt in Form der Diplom- oder Abschlussarbeit in der ursprünglich vorgesehenen Form zu wiederholen.
+(5) Der Schulleiter hat auf Antrag des Prüfungskandidaten diesem einen konkreten Prüfungstermin zuzuweisen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12126967","since":"1997-03-01"} -->
+<!-- {"label":"§ 41","id":"NOR12128708","since":"2000-04-01","amended_by":"BGBl. I Nr. 99/1999"} -->
 
 **Zusatzprüfungen**
-§ 41. (1) Der Prüfungskandidat kann im Rahmen der Reifeprüfung Zusatzprüfungen zur Reifeprüfung ablegen, wenn solche gesetzlich vorgesehen sind und an der Schule geeignete Prüfer zur Verfügung stehen. Er hat sich hiezu spätestens vier Wochen vor der Klausurprüfung beim Schulleiter anzumelden. Der Prüfungskommission (§ 34) gehört in diesem Fall auch der Prüfer des Prüfungsgebietes der Zusatzprüfung an; er hat jedoch nur hinsichtlich dieses Prüfungsgegebietes Stimmrecht, sofern er nicht ohnehin Mitglied der Prüfungskommission ist. Die Beurteilung der Leistungen des Prüfungskandidaten bei der Zusatzprüfung hat keinen Einfluß auf die Gesamtbeurteilung der Reifeprüfung gemäß § 38 Abs. 3; sie ist jedoch, sofern die Zusatzprüfung bestanden wird, im Prüfungszeugnis (§ 39) zu beurkunden.
-(2) Personen, die die Reifeprüfung einer höheren Schule bereits erfolgreich abgelegt haben, sind auf ihr Ansuchen vom Schulleiter einer in Betracht kommenden höheren Schule zur Ablegung von Zusatzprüfungen zur Reifeprüfung zuzulassen. Eine solche Zusatzprüfung kann auch außerhalb der Termine für die abschließende Prüfung der betreffenden Schule stattfinden.
-(3) Die §§ 34 bis 40 sind auf die Zusatzprüfungen zur Reifeprüfung sinngemäß anzuwenden.
+§ 41. (1) Der Prüfungskandidat ist berechtigt, im Rahmen der abschließenden Prüfung an einer höheren Schule Zusatzprüfungen zur Reifeprüfung abzulegen, wenn solche gesetzlich vorgesehen sind und an der Schule geeignete Prüfer zur Verfügung stehen. Die Zulassung zur Zusatzprüfung erfolgt auf Antrag des Prüfungskandidaten. Der Prüfungskommission (§ 34) gehört in diesem Fall auch der Prüfer des Prüfungsgebietes der Zusatzprüfung an; er hat jedoch nur hinsichtlich dieses Prüfungsgebietes Stimmrecht, sofern er nicht ohnehin Mitglied der Prüfungskommission ist. Die Beurteilung der Leistungen des Prüfungskandidaten bei der Zusatzprüfung hat keinen Einfluss auf die Gesamtbeurteilung der abschließenden Prüfung gemäß § 38 Abs. 3; sie ist jedoch, sofern die Zusatzprüfung bestanden wird, im Prüfungszeugnis (§ 39) zu beurkunden.
+(2) Personen, die eine Reifeprüfung, eine Reife- und Diplomprüfung oder eine Reife- und Befähigungsprüfung einer höheren Schule bereits erfolgreich abgelegt haben, sind auf ihr Ansuchen vom Schulleiter einer in Betracht kommenden höheren Schule zur Ablegung von Zusatzprüfungen zur Reifeprüfung zuzulassen. Eine solche Zusatzprüfung kann auch außerhalb der Termine für die abschließende Prüfung der betreffenden Schule stattfinden.
+(3) Die §§ 34 bis 40 finden auf die Zusatzprüfungen zur Reifeprüfung sinngemäß Anwendung.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12128709","since":"1999-06-26","amended_by":"BGBl. I Nr. 99/1999"} -->
@@ -728,9 +732,10 @@ Die Wiederaufnahme des Studierenden ist nur dann zulässig, wenn die Mitteilung 
 - 3. §§ 33 bis 37 und §§ 39 bis 41 jeweils samt Überschrift, die Überschrift des § 69a sowie § 69a Abs. 1 treten mit 1. April 2000 in Kraft.
 
 ## § 69a
-<!-- {"label":"§ 69a","id":"NOR12128711","since":"1999-05-01","amended_by":"BGBl. I Nr. 99/1999"} -->
+<!-- {"label":"§ 69a","id":"NOR12128712","since":"2000-04-01"} -->
 
-§ 69a. (1) (Anm.: Tritt mit 1. 4. 2000 in Kraft)
+**Übergangsrecht zum 8. Abschnitt**
+§ 69a. (1) Für die Durchführung der abschließenden Prüfung (der Wiederholung der abschließenden Prüfung) sowie von Zusatzprüfungen zur Reifeprüfung finden hinsichtlich jener Studierenden, die im Hauptprüfungstermin des Wintersemesters 1999/2000 zum Antreten zur Prüfung berechtigt waren, die Bestimmungen der §§ 33 bis 41 in der am 1. Mai 1999 geltenden Fassung Anwendung.
 (2) Bis zum Ablauf des 31. März 2000 wird dem § 33 Abs. 3 folgender Satz angefügt:
 „Die Klausurprüfung oder einzelne Klausurarbeiten können auch in Form einer vom Prüfungskandidaten oder von mehreren Prüfungskandidaten gemeinsam als eigenständige Arbeit zu erstellenden Diplom- bzw. Abschlussarbeit durchgeführt werden.“
 (3) Bis zum Ablauf des 31. März 2000 lautet § 37 Abs. 6:
