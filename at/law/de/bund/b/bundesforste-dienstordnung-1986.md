@@ -662,12 +662,17 @@ Urlaubsantrittes
 Entschädigung für den Erholungsurlaub
 § 52. (1) Der Bedienstete hat Anspruch auf eine Entschädigung, wenn das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Erholungsurlaubes endet (Urlaubsentschädigung).
 (2) Die Urlaubsentschädigung gebührt in der Höhe jenes Teiles des Monatsbezuges, der dem Bediensteten während des Erholungsurlaubes zugekommen wäre, wenn er diesen in dem Kalenderjahr verbraucht hätte, in dem der Urlaubsanspruch entstanden ist.
-(3) Ein Anspruch auf Urlaubsentschädigung besteht nicht, wenn der Bedienstete
+(3) Endet das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Erholungsurlaubes während einer Teilzeitbeschäftigung gemäß § 15c MSchG oder § 8 EKUG durch
+- 1. Entlassung ohne Verschulden des Bediensteten,
+- 2. begründeten vorzeitigen Austritt des Bediensteten,
+- 3. Kündigung durch den Dienstgeber oder
+- 4. einvernehmliche Auflösung,
+so ist der Berechnung der Urlaubsentschädigung jenes Beschäftigungsausmaß zugrunde zu legen, das in dem Urlaubsjahr, in dem der zu entschädigende Urlaubsanspruch entstanden ist, für den Bediensteten überwiegend maßgebend war.
+(4) Ein Anspruch auf Urlaubsentschädigung besteht nicht, wenn der Bedienstete
 - 1. in ein öffentlich-rechtliches Dienstverhältnis zum Bund übernommen wird,
 - 2. ohne wichtigen Grund vorzeitig austritt,
 - 3. aus seinem Verschulden entlassen wird oder
 - 4. wenn das Dienstverhältnis in den ersten sechs Monaten des Kalenderjahres durch einverständliche Lösung, Zeitablauf oder Kündigung seitens des Bediensteten endet.
-(BGBl. Nr. 384/1977, Art. I Z 3)
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12102123","since":"1986-06-12"} -->
@@ -840,18 +845,20 @@ Abfertigung
 - 7. wenn das Dienstverhältnis einverständlich aufgelöst wird und keine Vereinbarung über die Abfertigung zustande kommt;
 - 8. wenn das Dienstverhältnis gemäß § 62 Abs. 1 Z 3 oder 4 endet;
 - 9. wenn innerhalb der im § 83 Abs. 3 und 4 festgesetzten Fristen der Anspruch auf Leistungen nach Abschnitt VII geltend gemacht wird.
-(3) Abweichend vom Abs. 2 gebührt eine Abfertigung
-- 1. einem Bediensteten, wenn
-  - a) er verheiratet ist und das Dienstverhältnis innerhalb von sechs Monaten nach seiner Eheschließung kündigt,
-  - b) er innerhalb von sechs Monaten nach der Geburt
-    - aa) eines eigenen Kindes,
-    - bb) eines von ihm allein oder gemeinsam mit seinem Ehegatten an Kindes Statt angenommenen Kindes oder
-    - cc) eines von ihm in unentgeltliche Pflege übernommenen Kindes (§ 15 Abs. 6 Z 2 MSchG oder § 2 Abs. 2 Z 2 EKUG), das im Zeitpunkt des Ausscheidens noch lebt, seinen vorzeitigen Austritt aus dem Dienstverhältnis erklärt,
-- 2. einem Bediensteten, wenn das Dienstverhältnis
-  - a) bei Männern nach Vollendung des 65. Lebensjahres, bei Frauen nach Vollendung des 60. Lebensjahres oder
-  - b) wegen Inanspruchnahme der vorzeitigen Alterspension bei langer Versicherungsdauer aus einer gesetzlichen Pensionsversicherung
-durch den Dienstnehmer gekündigt wird und das Dienstverhältnis mindestens zehn Jahre ununterbrochen gedauert hat.
-Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach der Z 1 lit. b kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner bzw. beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle der Z 1 lit. a der Anspruch des älteren Ehegatten, in den Fällen der Z 1 lit. b der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor.
+(3) Abweichend vom Abs. 2 gebührt eine Abfertigung einem Bediensteten, wenn er
+- 1. verheiratet ist und das Dienstverhältnis innerhalb von sechs Monaten nach seiner Eheschließung kündigt oder
+- 2. innerhalb von sechs Monaten nach der
+  - a) Geburt eines eigenen Kindes oder
+  - b) Annahme eines von ihm allein oder gemeinsam mit seinem Ehegatten an Kindes Statt angenommenen Kindes, das das erste Lebensjahr noch nicht vollendet hat, oder
+  - c) Übernahme eines Kindes in unentgeltliche Pflege (§ 15 Abs. 6 Z 2 MSchG oder § 2 Abs. 2 Z 2 EKUG), das das erste Lebensjahr noch nicht vollendet hat
+und das im Zeitpunkt des Ausscheidens noch lebt, das Dienstverhältnis kündigt oder
+- 3. spätestens drei Monate vor Ablauf eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG seinen vorzeitigen Austritt aus dem Dienstverhältnis erklärt oder
+- 4. während einer Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG das Dienstverhältnis kündigt.
+(3a) Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach Abs. 3 Z 2 bis 4 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner oder beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle des Abs. 3 Z 1 der Anspruch des älteren Ehegatten, in den Fällen des Abs. 3 Z 2 bis 4 der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor. Der Anspruch nach Abs. 3 gebührt nicht, wenn im Zeitpunkt des Ausscheidens ein weiteres Dienstverhältnis zu einer inländischen Gebietskörperschaft besteht.
+(3b) Abweichend vom Abs. 2 gebührt eine Abfertigung einem Bediensteten auch dann, wenn das Dienstverhältnis
+- 1. bei Männern nach der Vollendung des 65. Lebensjahres, bei Frauen nach der Vollendung des 60. Lebensjahres oder
+- 2. wegen der Inanspruchnahme der vorzeitigen Alterspension bei langer Versicherungsdauer aus einer gesetzlichen Pensionsversicherung
+durch den Bediensteten gekündigt wird und das Dienstverhältnis mindestens zehn Jahre ununterbrochen gedauert hat.
 (4) Die Abfertigung beträgt nach einer Dauer des Dienstverhältnisses von
 3 Jahren das Zweifache,
 5 Jahren das Dreifache,
@@ -869,7 +876,10 @@ gebührenden Monatsbezuges.
 - 3. wenn der Bedienstete bei Beendigung des Dienstverhältnisses eine Abfertigung erhalten hat, soweit diese Abfertigung nicht rückerstattet wurde; bei teilweiser Rückerstattung ist die Dienstzeit in einem entsprechenden Teilausmaß zuzurechnen. Eine Rückerstattung gemäß § 27 Abs. 4 des Gehaltsgesetzes 1956 ist einer vollständigen Rückerstattung der Abfertigung gleichzuhalten.
 Die in Z 2 lit. b angeführten Ausschlußgründe liegen nicht vor, wenn das Dienstverhältnis im Einverständnis mit dem Dienstgeber ausschließlich deswegen beendet wurde, um ein Dienstverhältnis zum Bund einzugehen, und dieses Bundesdienstverhältnis an das beendete Dienstverhältnis unmittelbar anschließt.
 (6) Wird das Dienstverhältnis durch den Tod des Bediensteten gelöst, so tritt an die Stelle der Abfertigung ein Sterbekostenbeitrag. Dieser beträgt, wenn das Dienstverhältnis noch nicht drei Jahre gedauert hat, das Einfache des dem Bediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsbezuges, in allen anderen Fällen die Hälfte der Abfertigung. Der Sterbekostenbeitrag gebührt nur den gesetzlichen Erben, zu deren Erhaltung der Erblasser gesetzlich verpflichtet war. Sind solche gesetzliche Erben nicht vorhanden, so kann der Sterbekostenbeitrag ganz oder zum Teil den Personen gewährt werden, die die Begräbniskosten aus eigenen Mitteln bestritten oder den Verstorbenen in seiner letzten Krankheit vor dem Tod gepflegt haben.
-(7) Wird ein Bediensteter, der gemäß Abs. 3 Z 1 lit. a gekündigt oder der gemäß Abs. 3 Z 1 lit. b seinen vorzeitigen Austritt erklärt hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses gemäß Abs. 3 Z 1 lit. a oder b erhaltene Abfertigung zurückzuerstatten.
+(7) Wird ein Bediensteter, der gemäß Abs. 3
+- 1. das Dienstverhältnis gekündigt oder
+- 2. seinen vorzeitigen Austritt aus dem Dienstverhältnis erklärt
+hat, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12102138","since":"1986-06-12"} -->
@@ -1002,8 +1012,9 @@ Beitrag
 (4) Eine Minderung auf Grund des § 40 wirkt sich auf die Höhe der Beitragsleistung nicht aus.
 (5) Die Beiträge sind im Abzugswege einzubehalten. Die Art der Beitragsentrichtung in den Fällen des § 76 Abs. 4 und 6 kann mit den Bediensteten vereinbart werden.
 (6) Für Zeiten, in denen der Bedienstete wegen
-- 1. Karenzurlaubes nach den §§ 15 bis 15b MSchG oder nach den §§ 2 bis 5 EKUG oder
-- 2. Präsenz- oder Zivildienst
+- 1. Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG oder
+- 2. Karenzurlaubes nach § 56a oder
+- 3. Präsenz- oder Zivildienstes
 keinen Anspruch auf Bezüge hat, ist kein Beitrag zu entrichten.
 (7) Rechtmäßig entrichtete Beiträge sind nicht zurückzuzahlen.
 
@@ -1250,7 +1261,8 @@ I Schilling
 <!-- {"label":"§ 95c","id":"NOR12104665","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
 
 Übergangsbestimmung zu § 67
-§ 95c. Hat eine Bedienstete eine Abfertigung gemäß § 67 Abs. 3 Z 1 in der vor dem 1. Jänner 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 67 Abs. 7 in der bis zum Ablauf des 31. Dezember 1989 geltenden Fassung weiterhin anzuwenden.
+§ 95c. (1) Hat eine Bedienstete eine Abfertigung gemäß § 67 Abs. 3 Z 1 in der vor dem 1. Jänner 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 67 Abs. 7 in der bis zum Ablauf des 31. Dezember 1989 geltenden Fassung weiterhin anzuwenden.
+(2) Hat ein Bediensteter eine Abfertigung gemäß § 67 Abs. 3 Z 1 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung in Anspruch genommen, so ist in diesem Fall § 67 Abs. 7 in der vom 1. Jänner 1990 bis zum 30. Juni 1990 geltenden Fassung weiterhin anzuwenden.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12102166","since":"1986-06-12"} -->
@@ -1316,6 +1328,28 @@ wird ab 1. Jänner 1990 um 2,9 vH erhöht.
 - 2. § 17 Abs. 4 der Bundesforste-Dienstordnung, BGBl. Nr. 201/1969, in der bis zum 31. Dezember 1983 geltenden Fassung als § 21 Abs. 4 der Bundesforste-Dienstordnung 1986
 wieder in Kraft.
 (4) (Anm.: Vollziehungsklausel)
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR12161532","since":"1990-07-01"} -->
+
+**Artikel XXIV**
+**Inkrafttreten und Vollziehung**
+(Anm.: zu §§ 50, 52, 56, 67, 76, 81 und 95c, BGBl. Nr. 298/1986)
+(1) (Anm.: Inkrafttretensbestimmung)
+(2) (Anm.: betrifft das Landarbeitsgesetz 1984, BGBl. Nr. 287/1984)
+(3) Ansprüche nach diesem Bundesgesetz haben nur Eltern, Adoptiv- oder Pflegeeltern, wenn das Kind nach dem 30. Juni 1990 geboren wurde. Die Meldefristen für die Inanspruchnahme von Karenzurlauben oder von zu vereinbarenden Teilzeitbeschäftigungen verlängern sich nach Geburten, die zwischen dem 1. Juli 1990 und der Kundmachung dieses Bundesgesetzes erfolgen, um vier Wochen nach der Kundmachung dieses Bundesgesetzes. Ansprüche von Eltern, Adoptiv- oder Pflegeeltern, deren Kind vor dem 1. Juli 1990 geboren wurde, richten sich nach den gesetzlichen Bestimmungen, die unmittelbar vor ihrer Änderung durch dieses Bundesgesetz gegolten haben.
+(4) (Anm.: Inkrafttretensbestimmung)
+(5) Abs. 3 gilt nicht für die Anwendung
+- 1. des § 22 Abs. 4 des Gehaltsgesetzes 1956 auf Karenzurlaube nach § 75a BDG 1979 und
+- 2. der §§ 76 und 81 der Bundesforste-Dienstordnung 1986 auf Karenzurlaube nach § 56a (Anm.: richtig: § 56) der Bundesforste-Dienstordnung 1986.
+(6) Abs. 3 gilt für die Anwendung
+- 1. der §§ 35, 55 und 65a des Vertragsbedienstetengesetzes 1948 nur hinsichtlich der Anspruchsfälle des § 35 Abs. 3 Z 3 und 4 des Vertragsbedienstetengesetzes 1948 und
+- 2. der §§ 67 und 95c der Bundesforste-Dienstordnung 1986 nur hinsichtlich der Anspruchsfälle des § 67 Abs. 3 Z 3 und 4 der Bundesforste-Dienstordnung 1986.
+(7) (Anm.: betrifft das Allgemeine Sozialversicherungsgesetz, BGBl. Nr. 189/1955)
+(8) (Anm.: betrifft das Betriebshilfegesetz, BGBl. Nr. 359/1982)
+(9) (Anm.: Inkrafttretensbestimmung)
+(10) (Anm.: Vollziehungsklausel)
+(11) (Anm.: Vollziehungsklausel)
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12102167","since":"1986-06-12"} -->
