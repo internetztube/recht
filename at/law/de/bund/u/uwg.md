@@ -430,11 +430,13 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (2) Der Erlassung einer Verordnung auf Grund des zweiten Abschnittes dieses Gesetzes hat die Anhörung der Körperschaften voranzugehen, denen gesetzlich die Vertretung der in Betracht kommenden Interessen obliegt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12041224","since":"1999-08-20","amended_by":"BGBl. I Nr. 185/1999"} -->
+<!-- {"label":"§ 44","id":"NOR40009467","since":"2000-07-12","amended_by":"BGBl. I Nr. 55/2000"} -->
 
 **Inkrafttreten**
 § 44. (1) Die §§ 2 Abs. 1 bis 6, 28a, 29 Abs. 2 und 43 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. April 2000 in Kraft.
 (2) § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 tritt mit 1. Jänner 2001 in Kraft.
+(3) § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/1999 tritt rückwirkend mit 1. Jänner 1996 mit der Maßgabe in Kraft, dass diesbezüglich § 4 bis zum Inkrafttreten des Bundesgesetzes BGBl. I Nr. 55/2000 keine Anwendung findet.
+(4) § 32 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2000 tritt mit 1. September 2000 in Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161818","since":"1999-08-20"} -->
