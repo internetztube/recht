@@ -148,12 +148,12 @@ jeden Wechsel zwischen einem österreichischen pensionsversicherungsfreien Diens
 (2) In den Fällen des § 12 Abs. 8 ist der Betrag nach § 12 Abs. 4 binnen sechs Monaten ab dem Tag fällig, an dem der versicherungsmathematische Gegenwert (oder das in Betracht kommende Abgangsgeld) nachweislich von dem Organ der Europäischen Gemeinschaften geleistet worden ist. Der nach § 12 Abs. 4 erforderliche Betrag ist bei Verzug mit einem jährlichen Zinssatz von 3,5% für jeden vollendeten Kalendermonat der Verspätung zu verzinsen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12116537","since":"1999-03-01"} -->
+<!-- {"label":"§ 16","id":"NOR40080217","since":"2003-05-01","amended_by":"BGBl. I Nr. 118/2006"} -->
 
 **Abschnitt 4**
 **Verschiedene Bestimmungen**
 **Durchführungsregelungen**
-§ 16. Der Bundesminister für Arbeit, Gesundheit und Soziales kann mit den in Betracht kommenden Organen der Europäischen Gemeinschaften die zur Durchführung dieses Bundesgesetzes notwendigen Verwaltungsmaßnahmen vereinbaren. Dazu zählen insbesondere die Festlegung von Verbindungsstellen, die Vereinbarung von Formblättern sowie der sonstigen Einzelheiten für den zur Durchführung dieses Bundesgesetzes notwendigen Informationsaustausch.
+§ 16. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz kann mit den in Betracht kommenden Organen der Europäischen Gemeinschaften die zur Durchführung dieses Bundesgesetzes notwendigen Verwaltungsmaßnahmen vereinbaren. Dazu zählen insbesondere die Festlegung von Verbindungsstellen, die Vereinbarung von Formblättern sowie der sonstigen Einzelheiten für den zur Durchführung dieses Bundesgesetzes notwendigen Informationsaustausch.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12116538","since":"1999-03-01"} -->
@@ -178,7 +178,7 @@ jeden Wechsel zwischen einem österreichischen pensionsversicherungsfreien Diens
 (3) § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 tritt mit 1. Juli 2002 in Kraft und ist auch auf alle bis dahin noch nicht überwiesenen Überweisungsbeträge anzuwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12116541","since":"1999-03-01"} -->
+<!-- {"label":"§ 20","id":"NOR40080219","since":"2003-05-01","amended_by":"BGBl. I Nr. 118/2006"} -->
 
 **Vollziehung**
-§ 20. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit, Gesundheit und Soziales betraut.
+§ 20. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz betraut.
