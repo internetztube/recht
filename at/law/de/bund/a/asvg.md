@@ -75,6 +75,15 @@ language_status: "official"
 (2) Das Verfahren zur Erlassung einer Verordnung nach Abs. 1 wird in den Fällen des Abs. 1 Z 1 auf Antrag eines Landes eingeleitet. Die Einbeziehung in die Zusatzversicherung erstreckt sich sodann auf sämtliche Mitglieder der Freiwilligen Feuerwehren (Feuerwehrverbände) des betreffenden Landes; in den Fällen des Abs. 1 Z 2 wird das Verfahren auf Antrag des österreichischen Roten Kreuzes, in den Fällen des Abs. 1 Z 3 auf Antrag der in Betracht kommenden Körperschaft (Vereinigung) eingeleitet.
 (3) Die Zusatzversicherung beginnt mit der Mitgliedschaft zu der jeweils in Betracht kommenden Körperschaft (Vereinigung), frühestens mit dem Wirksamkeitsbeginn der betreffenden Einbeziehungsverordnung. Die Zusatzversicherung endet mit dem Ende der Mitgliedschaft zu der jeweils in Betracht kommenden Körperschaft (Vereinigung).
 
+## § 27
+<!-- {"label":"§ 27","id":"NOR12093467","since":"1990-07-01","amended_by":"BGBl. Nr. 294/1990"} -->
+
+**Land- und forstwirtschaftliche Betriebe.**
+§ 27. (1) Land- und forstwirtschaftliche Betriebe sind Betriebe im Sinne der Bestimmungen des Landarbeitsgesetzes 1984, BGBl. Nr. 287, mit Ausnahme der von land- und forstwirtschaftlichen Erwerbs- und Wirtschaftsgenossenschaften betriebenen Sägen, Harzverarbeitungsstätten, Mühlen und Molkereien, sofern diese dauernd mehr als fünf Dienstnehmer beschäftigen.
+(2) Den land- oder forstwirtschaftlichen Betrieben werden gleichgestellt:
+- 1. die Versuchsbetriebe der land- und forstwirtschaftlichen Schulen;
+- 2. die Umschulungs-, Nachschulungs- und sonstigen beruflichen Ausbildungslehrgänge der Sozialversicherungsträger sowie der Standes- und Interessenvertretungen, alle diese, soweit sie für die Dienstnehmer und Dienstgeber in der Land- und Forstwirtschaft in Betracht kommen.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12093472","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
 
@@ -247,6 +256,14 @@ language_status: "official"
 § 79. (1) Auf die Beiträge zur freiwilligen Versicherung sind die Bestimmungen des § 69 über die Rückforderung von Beiträgen mit der Maßgabe entsprechend anzuwenden, daß die Rückforderung von Beiträgen ungeachtet einer allfälligen Leistungserbringung auch dann möglich ist, wenn eine Bescheinigung für die vorläufige Krankenversicherung gemäß § 10 Abs. 7 für den gleichen Zeitraum ausgestellt worden ist, für den Beiträge zur Selbstversicherung in der Krankenversicherung entrichtet wurden, desgleichen auch im Falle einer rückwirkenden Einbeziehung in die Pflichtversicherung nach diesem oder einem anderen Bundesgesetz. Auf die Beiträge zur Selbstversicherung in der Krankenversicherung sind überdies die Bestimmungen der §§ 59, 62, 64 bis 66 und 68 entsprechend anzuwenden.
 (2) Die Träger der Krankenversicherung haben die bei ihnen von den Selbstversicherten nach § 19a eingezahlten Beiträge zur Pensionsversicherung in entsprechender Anwendung der Bestimmungen des § 63 an den zuständigen Träger der Pensionsversicherung abzuführen.
 
+## § 81
+<!-- {"label":"§ 81","id":"NOR12093542","since":"1990-07-01","amended_by":"BGBl. Nr. 294/1990"} -->
+
+**5. UNTERABSCHNITT.**
+**Gemeinsame Bestimmungen.**
+**Verwendung der Mittel.**
+§ 81. Die Mittel der Sozialversicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit der Versicherungsträger (des Hauptverbandes) auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen.
+
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12093544","since":"1982-01-01","amended_by":"BGBl. Nr. 588/1981"} -->
 
@@ -361,6 +378,14 @@ kann er beim leistungszuständigen Versicherungsträger bis 31. März des folgen
 **Anpassung fester Beträge**
 § 108i. Sind nach den Bestimmungen dieses Bundesgesetzes feste Beträge mit der Aufwertungszahl beziehungsweise mit dem Anpassungsfaktor zu vervielfachen, ist diese Vervielfachung mit Wirksamkeit ab 1. Jänner eines jeden Jahres in der Weise vorzunehmen, daß der Vervielfachung mit der Aufwertungszahl beziehungsweise mit dem Anpassungsfaktor der am 31. Dezember des vorangegangenen Jahres in Geltung gestandene Betrag zugrunde zu legen ist. Die vervielfachten Beträge – ausgenommen der Meßbetrag nach § 108b Abs. 2 – sind auf volle Schillinge zu runden. Die sich hienach ergebenden Beträge sind durch Verordnung des Bundesministers für soziale Verwaltung festzustellen.
 
+## § 109
+<!-- {"label":"§ 109","id":"NOR12093587","since":"1990-07-01","amended_by":"BGBl. Nr. 294/1990"} -->
+
+**ABSCHNITT VII.**
+**Befreiung von Abgaben.**
+**Persönliche Abgabenfreiheit.**
+§ 109. Die Versicherungsträger und der Hauptverband genießen die persönliche Gebührenfreiheit von den Stempel- und Rechtsgebühren. Inwieweit die Versicherungsträger (der Hauptverband) körperschaftsteuerpflichtig sind, wird durch das Körperschaftsteuergesetz 1988, BGBl. Nr. 401, bestimmt.
+
 ## § 110
 <!-- {"label":"§ 110","id":"NOR12093588","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
 
@@ -447,6 +472,17 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 (4) Der Bund ersetzt dem Träger der Krankenversicherung 50 v. H. der tatsächlich entstandenen nachgewiesenen Untersuchungskosten gemäß Abs. 1 sowie 60 v. H. des Aufwandes nach Abs. 3. Wenn dies der Verwaltungsvereinfachung dient, kann der Ersatz des Bundes durch einen Pauschbetrag abgegolten werden, der vom Bundesminister für soziale Verwaltung unter Bedachtnahme auf die Zahl der von den einzelnen Trägern der Krankenversicherung vorzunehmenden Untersuchungen, die durchschnittlichen Kosten der Untersuchungen und die durchschnittliche Höhe der entstehenden Fahrtkosten festzusetzen ist.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 647/1982)
 (6) Der Hauptverband hat die nach seinen Richtlinien (§ 31 Abs. 3 Z. 18) ausgewerteten Ergebnisse der Jugendlichenuntersuchungen unverzüglich nach deren Vorliegen den Bundesministerien für Gesundheit und Umweltschutz, für Handel, Gewerbe und Industrie, für Land- und Forstwirtschaft sowie für soziale Verwaltung bekanntzugeben.
+
+## § 132b
+<!-- {"label":"§ 132b","id":"NOR12093615","since":"1990-07-01","amended_by":"BGBl. Nr. 294/1990"} -->
+
+**Vorsorge(Gesunden)untersuchungen**
+§ 132b. (1) Die Versicherten haben für sich und ihre Angehörigen (§ 123) Anspruch auf jährlich eine Vorsorge(Gesunden)untersuchung.
+(2) Der Hauptverband hat die Durchführung dieser Vorsorge(Gesunden)untersuchungen durch Richtlinien zu regeln; in diesen Richtlinien sind unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie der vom Bundesministerium für Gesundheit und Umweltschutz jeweils als besonders vordringlich erklärten Maßnahmen zur Erhaltung der Volksgesundheit die Untersuchungsziele und der Kreis der für die Untersuchung in Betracht kommenden Personen festzulegen. Bei der Festlegung der Untersuchungsziele ist darauf Bedacht zu nehmen, daß die Vorsorge(Gesunden)untersuchungen insbesondere der Früherkennung von Volkskrankheiten, wie Krebs, Diabetes, Herz- und Kreislaufstörungen, zu dienen haben. Für die Durchführung der Untersuchungen kommen unter Bedachtnahme auf das Untersuchungsziel insbesondere Vertragsärzte, Einrichtungen der Vertragsärzte und sonstiger Vertragspartner sowie eigene Einrichtungen in Betracht. Die Träger der Krankenversicherung können überdies dafür Vorsorge treffen, daß Vorsorge(Gesunden)untersuchungen im Einvernehmen mit dem in Betracht kommenden Dienstgeber (Träger der Ausbildungsstätte) und dem in Betracht kommenden Organ der Betriebsvertretung auch in den Arbeits- oder Ausbildungsstätten der Versicherten durchgeführt werden können.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 647/1982)
+(4) § 132a Abs. 6 gilt mit der Maßgabe, daß die Ergebnisse der Vorsorge(Gesunden)untersuchungen den Bundesministerien für Gesundheit und Umweltschutz sowie für soziale Verwaltung bekanntzugeben sind.
+(5) Die im Zusammenhang mit den Vorsorge(Gesunden)untersuchungen entstehenden Fahrtkosten sind nach Maßgabe der Bestimmungen des § 135 Abs. 4 zu ersetzen.
+(6) Die Träger der Krankenversicherung haben auch für Personen, für die nicht bereits auf Grund einer Pflichtversicherung oder einer freiwilligen Versicherung nach diesem oder einem anderen Bundesgesetz ein Anspruch auf diese Leistung besteht, Vorsorge(Gesunden)untersuchungen vorzunehmen. Der Bund hat den tatsächlich entstandenen nachgewiesenen Aufwand der Träger der Krankenversicherung an derartigen Untersuchungskosten zu ersetzen und dem Hauptverband zu überweisen. Wenn dies der Verwaltungsvereinfachung dient, kann der Ersatz des Bundes durch einen Pauschbetrag abgegolten werden, der vom Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Gesundheit und Umweltschutz unter Bedachtnahme auf die Zahl der von den einzelnen Trägern der Krankenversicherung vorzunehmenden Untersuchungen und die durchschnittlichen Kosten der Untersuchungen festzusetzen ist. Der Hauptverband hat diesen Betrag auf die von dem genannten Personenkreis in Anspruch genommenen Träger der Krankenversicherung im Verhältnis der Inanspruchnahme durch diesen Personenkreis aufzuteilen. Im übrigen sind auf diese Vorsorge(Gesunden)untersuchungen die Bestimmungen der Abs. 2 bis 4 entsprechend mit der Maßgabe anzuwenden, daß die Personen, für die nicht bereits auf Grund einer Pflicht- oder freiwilligen Versicherung ein Anspruch auf diese Leistung besteht, gegenüber den untersuchenden Stellen bei der Durchführung der Vorsorge(Gesunden)untersuchungen den Versicherten bzw. ihren Angehörigen (§ 123) gleichgestellt sind.
 
 ## § 132c
 <!-- {"label":"§ 132c","id":"NOR12093616","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
@@ -980,6 +1016,14 @@ an Ersatzzeit als erworben. Ein Rest von weniger als 12 Kalendermonaten der Aus�
 **Berufliche Maßnahmen**
 § 303. Für die Gewährung der beruflichen Maßnahmen der Rehabilitation gilt § 198 entsprechend mit der Maßgabe, daß Zuschüsse im Sinne des § 198 Abs. 2 Z. 2 nicht gewährt werden.
 
+## § 304
+<!-- {"label":"§ 304","id":"NOR12093829","since":"1990-07-01","amended_by":"BGBl. Nr. 294/1990"} -->
+
+**Soziale Maßnahmen**
+§ 304. (1) Die sozialen Maßnahmen der Rehabilitation umfassen solche Leistungen, die über die medizinischen und beruflichen Maßnahmen der Rehabilitation hinaus geeignet sind, zur Erreichung des im § 300 Abs. 3 angestrebten Zieles beizutragen.
+(2) Für die Gewährung von Maßnahmen des Pensionsversicherungsträgers gemäß Abs. 1 gilt § 201 Abs. 2 bis 4 entsprechend mit der Maßgabe, daß Zuschüsse im Sinne des § 201 Abs. 2 Z. 1 und Z. 2 lit. b nicht gewährt werden.
+(3) Mittel der Pensionsversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die die Förderung der wirtschaftlichen, sozialen und kulturellen Interessen von Sozialversicherten zum Ziele haben, mit der Maßgabe verwendet werden, daß die Träger der Pensionsversicherung für diese Zwecke in jedem Geschäftsjahr bis zu 0,005 vT der Erträge an Versicherungsbeiträgen aufwenden können.
+
 ## § 307
 <!-- {"label":"§ 307","id":"NOR12093832","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
 
@@ -1310,6 +1354,12 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 
 **Entscheidung von Streitigkeiten aus dem Einzel- und Gesamtvertrag.**
 § 351. Die Bestimmungen der §§ 344 bis 348 gelten sinngemäß für das Vertragsverhältnis zwischen den Krankenversicherungsträgern einerseits und den Dentisten, Hebammen und deren gesetzlichen Interessenvertretungen andererseits. Soweit in diesen Bestimmungen den Ärztekammern die Berufung von Beisitzern vorbehalten ist, treten an die Stelle der Ärztekammern die in Betracht kommenden öffentlich-rechtlichen Interessenvertretungen der Vertragspartner.
+
+## § 351a
+<!-- {"label":"§ 351a","id":"NOR12093899","since":"1990-07-01","amended_by":"BGBl. Nr. 294/1990"} -->
+
+**Verträge für die Durchführung der Untersuchungen nach § 132b mit anderen Vertragspartnern**
+§ 351a. Zwischen dem Hauptverband und den in Betracht kommenden Bundesländern und Gemeinden sowie sonstigen Rechtsträgern von Krankenanstalten sind Verträge abzuschließen, die die Durchführung der Untersuchungen nach § 132b in den Vorsorge(Gesunden)-Untersuchungsstellen sowie Spitalsambulanzen und die hiefür zu entrichtenden Vergütungen regeln; diese Verträge bedürfen auch der Zustimmung des beteiligten Trägers der Krankenversicherung.
 
 ## § 353
 <!-- {"label":"§ 353","id":"NOR12093902","since":"1956-01-01"} -->
@@ -2145,27 +2195,24 @@ beträgt.
 „Diese Beträge sind bei der Festsetzung der Aufteilungsschlüssel gemäß § 447g Abs. 8 des Allgemeinen Sozialversicherungsgesetzes für das Geschäftsjahr 1988 bei den Erträgen der Pensionsversicherung außer Betracht zu lassen.“
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161104","since":"1990-01-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161107","since":"1990-07-01"} -->
 
 **Artikel VI**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 642/1989, zu BGBl. Nr. 189/1955)**
-(1) Leistungen, die ihrer Art nach als freiwillige soziale Zuwendungen im Sinne der Richtlinien gemäß § 31 Abs. 3 Z 3 des Allgemeinen Sozialversicherungsgesetzes nach dem Stand vom 31. Dezember 1989 gelten, können auch nach dem 31. Dezember 1989 in dem vor dem 1. Juli 1989 vom zuständigen Verwaltungskörper des Versicherungsträgers beschlossenen Ausmaß, einschließlich des dem Versicherungsträger im Zusammenhang mit der Erbringung dieser Leistungen erwachsenen Sach- und Personalaufwandes, soweit er nicht von den einzelnen Bediensteten getragen wurde, weiter gewährt werden, auch wenn dadurch der Gesamtaufwand für freiwillige soziale Zuwendungen den Hundertsatz von 2,5 der laufenden Bezüge aller Sozialversicherungsbediensteten im abgelaufenen Geschäftsjahr übersteigt. In diesem Fall ist die Einführung neuer und die Erhöhung bisher gewährter freiwilliger sozialer Zuwendungen erst dann zulässig, wenn der Gesamtaufwand für freiwillige soziale Zuwendungen unter diesen Hundertsatz sinkt.
-(2) Die Bestimmungen des § 94 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 7 lit. a sind für Witwen(Witwer)pensionen, die bis 31. Dezember 1989 anfallen, mit der Maßgabe anzuwenden, daß ein Ruhen höchstens mit dem Betrag eintritt, um den das im Monat gebührende Erwerbseinkommen 7 233 S übersteigt.
-(3) Ist ein gemäß § 8 Abs. 1 Z 3 lit. h und i des Allgemeinen Sozialversicherungsgesetzes Versicherter am 1. Jänner 1990 auf Grund der Folgen eines Unfalles, der erst gemäß § 175 Abs. 4 in der Fassung des Art. III Z 1 als Arbeitsunfall anerkannt wird, völlig erwerbsunfähig, so sind ihm (ihr) die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1976 eingetreten ist und der Antrag bis 31. Dezember 1990 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1990 zu gewähren. Wird der Antrag später gestellt, so gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
-(4) Die Bestimmungen des § 227 Abs. 1 Z 4 lit. b des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 1 lit. a sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1989 liegt.
-(5) § 292 Abs. 4, 8 und 10 bis 13 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 3 lit. b und c gilt auch für Versicherungsfälle, in denen der Stichtag der Pension, zu der die Ausgleichszulage gewährt werden soll, vor dem 1. Jänner 1990 liegt.
-(6) § 292 Abs. 9 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 3 lit. c gilt auch für Versicherungsfälle, in denen der Stichtag der Pension, zu der die Ausgleichszulage gewährt werden soll, vor dem 1. Jänner 1990 liegt. Die Ausgleichszulage bzw. der Mehrbetrag an Ausgleichszulage gebührt ab 1. Jänner 1990, wenn der Antrag bis 31. Dezember 1990 beim Versicherungsträger gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
-(7) § 294 Abs. 3 zweiter Satz des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 5 lit. b ist auf Antrag auch auf Leistungsansprüche anzuwenden, die am 31. Dezember 1989 bereits bestehen. Eine sich daraus ergebende Erhöhung der Leistungsansprüche gebührt ab 1. Jänner 1989, wenn der Antrag bis 31. Dezember 1990 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
-(8) Die Bestimmungen des Art. IV Z 10 gelten nur in den Fällen, in denen das Ausscheiden nach § 314 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes nach dem 31. Dezember 1989 erfolgt; erfolgte das Ausscheiden vor dem 1. Jänner 1990, so sind die Bestimmungen des Art. IV Z 10 mit der Maßgabe anzuwenden, daß der der Berechnung des Überweisungsbetrages zugrunde zu legende Betrag mit dem im Zeitpunkt der Leistung des Überweisungsbetrages für das Jahr des Ausscheidens geltenden Aufwertungsfaktor (§ 108c des Allgemeinen Sozialversicherungsgesetzes) aufzuwerten ist.
-(9) Über Anträge auf Zuerkennung einer Leistung, über die vor Kundmachung dieses Bundesgesetzes durch einen Versicherungsträger oder im Leistungsstreitverfahren bereits entschieden worden ist, hat der Versicherungsträger ein neues Feststellungsverfahren durchzuführen, wenn bei Feststellung des Bestandes des Leistungsanspruches auch Zeiten, für die nach § 314 des Allgemeinen Sozialversicherungsgesetzes in der vor dem 1. Jänner 1990 in Geltung gestandenen Fassung ein Überweisungsbetrag geleistet worden ist, zu berücksichtigen sind und vom Anspruchswerber ein diesbezüglicher Antrag gestellt wird. Die Leistung gebührt ab 1. Jänner 1990, wenn der Antrag bis 30. Juni 1991 gestellt wird, sonst mit dem der Antragstellung folgenden Monatsersten.
-(10) Die Bestimmungen des § 213a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. III Z 3 sind auf Antrag auch auf Versicherungsfälle anzuwenden, die vor dem 1. Jänner 1990 eingetreten sind, wenn seit dem Versicherungsfall keine wesentliche Besserung des körperlichen oder geistigen Zustandes des Versicherten erfolgt ist.
-(11) Die Bestimmungen des § 251 Abs. 4 zweiter Satz des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 2a sind auf Antrag auch auf Leistungsansprüche anzuwenden, die am 31. Dezember 1989 bereits bestehen. Eine sich daraus ergebende Erhöhung der Leistungsansprüche gebührt ab 1. Jänner 1990, wenn der Antrag bis 31. Dezember 1990 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
-(12) Personen, die erst auf Grund des § 502 Abs. 6 erster Satz des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. V Z 7a Anspruch auf eine Leistung aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz erhalten, gebührt diese Leistung ab 1. Jänner 1990, wenn der Antrag bis zum 31. Dezember 1990 gestellt wird, sonst ab dem auf die Antragstellung folgenden Monatsersten. Befindet sich der Antragsteller im Zeitpunkt der Antragstellung in Auswirkung einer aus den Gründen des § 500 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes erfolgten Auswanderung noch im Ausland, ist das Zutreffen der Voraussetzungen für den Leistungsanspruch abweichend von § 223 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes zum Zeitpunkt des Eintrittes des Versicherungsfalles zu prüfen.
-(13) § 502 Abs. 6 erster Satz des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. V Z 7a ist auf Antrag auch auf Leistungsansprüche anzuwenden, die am 31. Dezember 1989 bereits bestehen. Eine sich daraus ergebende Erhöhung der Leistungsansprüche gebührt ab 1. Jänner 1990, wenn der Antrag bis 31. Dezember 1990 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
+**(Anm.: aus BGBl. Nr. 294/1990, zu BGBl. Nr. 189/1955)**
+(1) Der Anspruch auf die Leistungen der Krankenversicherung für Personen, die am 30. Juni 1990 als Angehörige galten, nach den Bestimmungen dieses Bundesgesetzes aber nicht mehr als Angehörige gelten, bleibt auch über das Ende der Angehörigeneigenschaft aufrecht, solange die Voraussetzungen für einen am 30. Juni 1990 bestandenen Leistungsanspruch gegeben sind.
+(2) Die Bestimmungen des § 18a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 7 gelten auch für jene Fälle, in denen die Selbstversicherung wegen Vollendung des 27. Lebensjahres des Kindes am 30. Juni 1990 bereits beendet war.
+(3) Die Bestimmungen des § 86 Abs. 3 Z 1 und Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 20 lit. b und c sind von Amts wegen auch auf Fälle anzuwenden, in denen der Versicherungsfall vor dem 1. Juli 1990 eingetreten ist.
+(4) Die Bestimmungen der §§ 108e Abs. 10 und 11 und 108f Abs. 1 bis 3 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z 25 und 26 gelten mit der Maßgabe, daß sie erstmalig für die Festsetzung des Anpassungsfaktors für das Jahr 1991 anzuwenden sind.
+(5) Beiträge zur Weiterversicherung gemäß § 17 des Allgemeinen Sozialversicherungsgesetzes für Personen, die während der Zeit der Weiterversicherung auch die Voraussetzungen gemäß § 227 Abs. 1 Z 5 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 1 lit. b erfüllen, sind für den Zeitraum, in dem diese Voraussetzungen erfüllt sind, unwirksam. Die für diesen Zeitraum entrichteten Beiträge zur Weiterversicherung gelten als zur Ungebühr entrichtet und können vom Versicherten auf Antrag zurückgefordert oder vom zuständigen Pensionsversicherungsträger von Amts wegen rückerstattet werden. Das Recht auf Rückforderung verjährt nach Ablauf von fünf Jahren nach deren Zahlung.
+(6) Die Bestimmungen des § 238a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z 5 sind nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. Juni 1990 liegt.
+(7) Leidet ein Versicherter am 1. Juli 1990 an einer Krankheit, die erst auf Grund des Art. V Z 17 als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 30. Juni 1991 gestellt wird. Die Leistungen sind frühestens ab 1. Juli 1990 zu gewähren. Wird der Antrag später gestellt, so gebühren die Leistungen ab dem Tag der Antragstellung.
+(8) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst auf Grund des Art. V Z 17 als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 30. Juni 1991 gestellt wird. Die Leistungen sind frühestens ab 1. Juli 1990 zu gewähren. Wird der Antrag später gestellt, so gebühren die Leistungen ab dem Tag der Antragstellung.
+(9) Sind Beitragsgrundlagen gemäß § 17 Abs. 5 lit. a des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes oder § 25 Abs. 5 Z 1 des Gewerblichen Sozialversicherungsgesetzes in der bis 31. Dezember 1986 in Geltung gestandenen Fassung für die Bemessung der Pension maßgebend, so ist auf Antrag des Versicherten jene Beitragsgrundlage heranzuziehen, die sich aus der Anwendung des § 25a Abs. 3 und 4 des Gewerblichen Sozialversicherungsgesetzes ergeben hätte.
+(10) Abs. 9 ist auf Antrag des Versicherten auch auf bescheidmäßig zuerkannte Leistungsansprüche anzuwenden, die am 30. Juni 1990 bereits bestanden haben. Eine sich daraus ergebende Erhöhung des Leistungsanspruches gebührt ab 1. Juli 1990.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12161105","since":"1990-01-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12161108","since":"1990-07-01","amended_by":"BGBl. Nr. 741/1990"} -->
 
 **Artikel VII**
 **Schlußbestimmungen**
