@@ -192,43 +192,44 @@ Bei Luftfahrzeugtransporten sind Erkrankungs- und Verendungsfälle bei der näch
 - 2. Um das Herausfallen des Düngers aus den zur Beförderung von Tieren dienenden Eisenbahnwagen und Kraftfahrzeugen (Anhängern) zu vermeiden, sind entlang der Türen und Bordwände Bretterverschläge von mindestens 30 cm Höhe anzubringen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40010368","since":"1972-01-01","amended_by":"LGBl. Nr. 4/1972"} -->
+<!-- {"label":"§ 24","id":"LBG40010369","since":"1976-07-17","amended_by":"LGBl. Nr. 30/1976"} -->
 
 **Gebühren.**
-§ 24. Für die tierärztliche Untersuchung der Tiere haben die Parteien vor der Vornahme der Untersuchung folgende Gebühren zu entrichten:
+**§ 24**
+Für die tierärztliche Untersuchung der Tiere haben die Parteien vor der Vornahme der Untersuchung folgende Gebühren zu entrichten:
 - 1. Stückgebühren:
-  - a) Für jedes Stück Einhufer (Pferd, Maultier, Maulesel und Esel)
-über 6 Wochen und für jedes Stück Rind über 6 Wochen S 10,--
+  - a) für jedes Stück Einhufer (Pferd, Maultier, Maulesel und Esel)
+über 6 Wochen und für jedes Stück Rind über 6 Wochen S 14,--
   - b) für jedes Stück Fohlen und Kalb bis 6 Wochen, für jedes Stück
-Schaf, Ziege, Schwein über 6 Wochen S 4,--
-  - c) für jedes Stück Ferkel, Lamm, Kitz bis 6 Wochen S 2,50
+Schaf, Ziege, Schwein über 6 Wochen S 5,60
+  - c) für jedes Stück Ferkel, Lamm, Kitz bis 6 Wochen S 3,50
   - d) für jedes Stück Geflügel über 3 Wochen
-von 1. - 100. Stück S 0,50
-von 101. - 1000. Stück S 0,10
-ab 1001. Stück S 0,05
+von 1. - 100. Stück S 0,70
+von 101. - 1000. Stück S 0,14
+ab 1001. Stück S 0,07
   - e) für jedes Stück Geflügel bis 3 Wochen
-bis 1000 Stück S 0,10
-ab 1001. Stück S 0,03
+bis 1000 Stück S 0,14
+ab 1001. Stück S 0,04
 - 2. Weggebühren:
-  - a) für jeden einfachen Wegkilometer vom Wohnsitze
-des Tierarztes zur Untersuchungsstelle (Ein- oder Ausladestelle)
-und zurück zum Wohnsitze gebühren je S 2,50
-  - b) bei Bahn- und Autobusfahrten gebühren die Fahrtkosten, bei
-Bahnbenützung die der 2. Wagenklasse.
+  - a) für jeden einfachen Wegkilometer vom Wohnsitze des Tierarztes
+zur Untersuchungsstelle (Ein- oder Ausladestelle) und zurück
+zum Wohnsitze gebühren je S 3,50
+  - b) bei Bahn- und Autobusfahrten gebühren die Fahrtkosten,
+bei Bahnbenützung die der 2. Wagenklasse.
 - 3. Mindest- und Zeitgebühren:
-- a) Die Mindestgebühr für jede Amtshandlung beträgt S 30,--
+  - a) Die Mindestgebühr für jede Amtshandlung beträgt S 42,--
 vorausgesetzt, daß die Summe der Stückgebühren die Höhe
 der einfachen bzw. der doppelten Mindestgebühr nach lit. c)
 nicht erreicht.
-- b) Muß der Untersuchungstierarzt zwecks Vornahme der Untersuchung
-mehr als eine halbe Stunde über die Zeit, für die er berufen wurde,
-warten, ist er berechtigt, für jede angefangene Stunde eine
-Wartegebühr von S 30,--
-zu berechnen.
-- c) Wird über Wunsch der Partei die Untersuchung an Sonn- und
-Feiertagen oder an Wochentagen von 18 Uhr bis 7 Uhr oder
-an Samstagen nach 12 Uhr vorgenommen, gebühren die doppelten
-Stück-, Mindest- oder Wartegebühren.
+  - b) Muß der Untersuchungstierarzt zwecks Vornahme
+der Untersuchung mehr als eine halbe Stunde über die Zeit, für
+die er berufen wurde, warten, ist er berechtigt, für jede angefangene
+Stunde eine Wartegebühr von S 42,--
+Zu berechnen.
+  - c) Wird über Wunsch der Partei die Untersuchung an Sonn-
+und Feiertagen oder an Wochentagen von 18.00 Uhr bis 7.00 Uhr
+oder an Samstagen nach 12.00 Uhr vorgenommen, gebühren die
+doppelten Stück-, Mindest- oder Wartegebühren.
 
 ## § 25
 <!-- {"label":"§ 25","id":"LBG12000467","since":"1959-01-26"} -->
