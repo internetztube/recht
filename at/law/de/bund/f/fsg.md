@@ -148,6 +148,56 @@ Anhänger bis 3 500 kg höchste zulässige Gesamtmasse.
 - 4. die Meldepflichten an die Behörde und
 - 5. die Kosten der Nachschulung.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40033611","since":"2003-01-01","amended_by":"BGBl. I Nr. 129/2002"} -->
+
+**Zweite Ausbildungsphase - Allgemeines**
+§ 4a. (1) Besitzer einer Lenkberechtigung für die Klassen A oder B haben unbeschadet der Bestimmungen des § 4c Abs. 3 anlässlich des erstmaligen Erwerbes jeder dieser Lenkberechtigungsklasse(n) innerhalb des in § 4b Abs. 1 bis 3 vorgesehenen Zeitraumes eine zweite Ausbildungsphase zu durchlaufen. Jene Personen, die gleichzeitig eine Lenkberechtigung für die Klasse A und für die Klasse B erworben haben, haben die zweite Ausbildungsphase für jede dieser Klassen zu durchlaufen.
+(2) Ausgenommen von den Bestimmungen über die zweite Ausbildungsphase sind Besitzer von ausländischen EWR- oder Nicht-EWR-Lenkberechtigungen, die ihren Hauptwohnsitz (§ 5 Abs. 2 dritter Satz) nach dem Erwerb ihrer Lenkberechtigung im Ausland nach Österreich verlegen, selbst wenn eine österreichische Lenkberechtigung gemäß § 23 Abs. 3 erteilt wurde.
+(3) Hat der Besitzer einer österreichischen Lenkberechtigung für die Klasse A oder B seinen Hauptwohnsitz ins Ausland verlegt und ihn anschließend wieder in Österreich begründet, ist der Betreffende zur Absolvierung der zweiten Ausbildungsphase nur dann verpflichtet, wenn zum Zeitpunkt der Wiederbegründung des Hauptwohnsitzes der Erwerb der Lenkberechtigung nicht länger als zwölf Monate zurückliegt.
+(4) Im Rahmen der zweiten Ausbildungsphase sind
+- 1. Perfektionsfahrten auf Straßen mit öffentlichem Verkehr und
+- 2. ein Fahrsicherheitstraining, das
+- 3. ein verkehrspsychologisches Gruppengespräch beinhaltet gemäß den Bestimmungen des § 4b zu absolvieren.
+(5) Perfektionsfahrten sind von Fahrschulen unter Anleitung eines geeigneten Ausbildners abzuhalten. Die Perfektionsfahrt umfasst
+- 1. eine Fahrt im Beisein des Ausbildners und
+- 2. ein Gespräch mit dem Ausbildner.
+Die Perfektionsfahrt gilt als Ausbildungsfahrt. Eine Durchführung der Perfektionsfahrt ist zulässig, auch wenn der Betreffende nicht im Besitz einer gültigen Lenkberechtigung ist.
+(6) Das Fahrsicherheitstraining ist unter der Leitung eines besonders geeigneten Instruktors durchzuführen. Zur Durchführung des Fahrsicherheitstrainings sind befugt:
+- 1. Vereine von Kraftfahrzeugbesitzern sofern sie im Kraftfahrbeirat vertreten sind und
+- 2. Fahrschulen,
+die über die erforderlichen Voraussetzungen verfügen. Das Fahrsicherheitstraining hat auf einem geeigneten Übungsgelände stattzufinden. Die besondere Eignung der durchführenden Stellen sowie der durchführenden Instruktoren wird durch eine Kommission, bestehend aus je einem Vertreter der in Z l und 2 genannten Stellen sowie einem Vertreter einer für Verkehrssicherheitsfragen zuständigen Institution sowie allenfalls zwei vom Bundesministerium für Verkehr, Innovation und Technologie zu entsendenden Vertretern festgestellt. Die Kommission wird vom Bundesminister für Verkehr, Innovation und Technologie für die Dauer von fünf Jahren bestellt. Die Entscheidungen der Kommission sind zu dokumentieren und auf Verlangen der Behörde sind die entsprechenden Unterlagen der Behörde zur Verfügung zu stellen. Entscheidet die Kommission, dass bei einer durchführenden Stelle oder bei einem Instruktor die Voraussetzungen für die Zulassung zur Durchführung von Fahrsicherheitstrainings nicht gegeben sind oder entscheidet die Kommission nicht innerhalb von sechs Monaten nach Einbringen des Ansuchens, so kann der Betreffende von der Behörde eine Entscheidung über sein Ansuchen verlangen. Ergibt die Prüfung durch die Behörde, dass dem Antrag stattzugeben ist, hat die Behörde die Zuständigkeit der Kommission zur Entscheidung festzustellen. Diese hat unverzüglich zu entscheiden. Ergibt die Prüfung der Behörde, dass dem Antrag nicht stattzugeben ist, hat die Behörde über den Antrag mit Bescheid abzusprechen. Für diese Erledigung ist ein Aufwandersatz zu entrichten, der der Gebietskörperschaft gebührt, die den Aufwand für die Behörde zu tragen hat, die das Ansuchen der durchführenden Stelle oder des Instruktors inhaltlich prüft.
+(7) Das verkehrspsychologische Gruppengespräch ist unter der Leitung eines besonders ausgebildeten Psychologen durchzuführen.
+
+## § 4b
+<!-- {"label":"§ 4b","id":"NOR40033612","since":"2003-01-01","amended_by":"BGBl. I Nr. 129/2002"} -->
+
+**Zweite Ausbildungsphase - Konkrete Inhalte**
+§ 4b. (1) Die zweite Ausbildungsphase für einen Besitzer der Lenkberechtigung für die Klasse B hat - unbeschadet des Abs. 2 - folgende Inhalte in der genannten Reihenfolge zu umfassen:
+- 1. eine Perfektionsfahrt im Zeitraum von zwei bis vier Monaten nach dem Erwerb der Lenkberechtigung;
+- 2. ein Fahrsicherheitstraining und ein verkehrspsychologisches Gruppengespräch, das beides an einem Tag abzuhalten ist, im Zeitraum von drei bis neun Monaten nach dem Erwerb der Lenkberechtigung sowie
+- 3. eine weitere Perfektionsfahrt im Zeitraum von sechs bis zwölf Monaten nach dem Erwerb der Lenkberechtigung.
+Diese Bestimmungen gelten auch für den Fall, dass der Betreffende bei Erwerb der Lenkberechtigung für die Klasse B bereits im Besitz der Lenkberechtigung für die Klasse A ist. Zwischen der Perfektionsfahrt gemäß Z 1 und der Perfektionsfahrt gemäß Z 3 hat ein Zeitraum von mindestens drei Monaten zu liegen.
+(2) Die zweite Ausbildungsphase für einen Besitzer einer vorgezogenen Lenkberechtigung für die Klasse B hat folgende Inhalte in der genannten Reihenfolge zu umfassen:
+- 1. ein Fahrsicherheitstraining und ein verkehrspsychologisches Gruppengespräch, das beides an einem Tag abzuhalten ist, im Zeitraum von drei bis neun Monaten nach dem Erwerb der Lenkberechtigung sowie
+- 2. eine Perfektionsfahrt im Zeitraum von sechs bis zwölf Monaten nach dem Erwerb der Lenkberechtigung.
+Diese Bestimmungen gelten auch für den Fall, dass der Betreffende bei Erwerb der Lenkberechtigung für die Klasse B bereits im Besitz der Lenkberechtigung für die Klasse A ist.
+(3) Die zweite Ausbildungsphase für einen Besitzer einer Lenkberechtigung für die Klasse A hat ein Fahrsicherheitstraining und ein verkehrspsychologisches Gruppengespräch, das beides an einem Tag abzuhalten ist, zu umfassen. Diese zweite Ausbildungsphase ist im Zeitraum von drei bis zu neun Monaten nach Erwerb der Lenkberechtigung für die Klasse A zu absolvieren. Diese Bestimmungen gelten auch für den Fall, dass der Betreffende bei Erwerb der Lenkberechtigung für die Klasse A bereits im Besitz der Lenkberechtigung für die Klasse B ist.
+(4) Der Bundesminister für Verkehr, Innovation und Technologie hat durch Verordnung die näheren Bestimmungen festzusetzen über:
+- 1. den Inhalt, den Umfang und den Ablauf der Perfektionsfahrten;
+- 2. den Inhalt, den Umfang und Ablauf des Fahrsicherheitstrainings sowie die sachlichen und persönlichen Voraussetzungen zur Durchführung des Fahrsicherheitstrainings;
+- 3. die Zusammensetzung und die Entscheidungsfindung der in § 4a Abs. 6 genannten Kommission;
+- 4. den Inhalt und den Umfang des verkehrspsychologischen Gruppengesprächs sowie die persönlichen Voraussetzungen zur Durchführung des verkehrspsychologischen Gruppengesprächs und
+- 5. die Höhe des in § 4a Abs. 6 genannten Aufwandersatzes.
+
+## § 4c
+<!-- {"label":"§ 4c","id":"NOR40033613","since":"2003-01-01","amended_by":"BGBl. I Nr. 129/2002"} -->
+
+**Zweite Ausbildungsphase - Verfahren**
+§ 4c. (1) Die jeweils durchführende Stelle hat die Absolvierung der einzelnen in § 4b genannten Stufen der zweiten Ausbildungsphase im Zentralen Führerscheinregister einzutragen und dem Teilnehmer eine Bestätigung über die Absolvierung der jeweiligen Stufe auszustellen, wobei das Fahrsicherheitstraining und das verkehrspsychologische Gruppengespräch als Einheit anzusehen sind und von der das Fahrsicherheitstraining durchführenden Stelle einzutragen und zu bestätigen sind. Zu diesem Zweck ist von der Bundesrechenzentrum GmbH die Anbindung der Fahrschulen und der in § 4a Abs. 6 Z 1 genannten Vereine an das Zentrale Führerscheinregister zu ermöglichen.
+(2) Werden eine oder mehrere der in § 4b genannten Stufen unbeschadet der Bestimmungen des Abs. 3 nicht innerhalb von zwölf Monaten (neun Monaten im Fall der Klasse A) nach Erteilung der Lenkberechtigung absolviert, ist der Führerscheinbesitzer zwölf Monate (neun Monate im Fall der Klasse A) nach Erteilung der Lenkberechtigung darüber zu verständigen. In diesem Schreiben ist auf die Verlängerung der Probezeit hinzuweisen, wenn die Absolvierung der fehlenden Stufe(n) nicht innerhalb von vier Monaten nachgewiesen wird, sowie auf die Entziehung der Lenkberechtigung, wenn die Absolvierung der fehlenden Stufe(n) nicht innerhalb einer weiteren Frist von vier Monaten nachgewiesen wird. Werden die fehlenden Stufe(n) nicht innerhalb von vier Monaten nach Ablauf der im ersten Satz genannten Fristen absolviert, hat die Behörde dem Betreffenden ausschließlich die Absolvierung dieser Stufe(n) anzuordnen. Mit der Anordnung der Absolvierung der fehlenden Stufe(n) verlängert sich die Probezeit unter sinngemäßer Anwendung der Bestimmungen des § 4 Abs. 3 zweiter bis vierter Satz. Kommt der Besitzer der Lenkberechtigung der Anordnung der Absolvierung der fehlenden Stufe(n) nicht innerhalb von weiteren vier Monaten nach, ist gemäß § 24 Abs. 3 sechster Satz vorzugehen. Hat der Betreffende in der Zwischenzeit seinen Hauptwohnsitz verlegt, hat die Behörde gegebenenfalls das Verfahren an die nunmehr zuständige Behörde abzutreten.
+(3) Wurde die Lenkberechtigung auf mehr als 18 Monate entzogen, so ist die zweite Ausbildungsphase nach einer eventuellen Wiedererteilung der Lenkberechtigung zu durchlaufen, sofern sie nicht bereits im Rahmen der Ersterteilung der Lenkberechtigung absolviert wurde.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40030433","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
 
@@ -555,7 +605,7 @@ Verstößt der Bewerber gegen die Bestimmungen des Abs. 6, so ist er nicht vor V
 (4) Die Gültigkeit einer in einem anderen EWR-Staat erteilten Lenkberechtigung für die Klasse D endet im Fall einer Verlegung des Hauptwohnsitzes nach Österreich zu dem im Ausstellungsstaat vorgesehenen Zeitpunkt, spätestens jedoch fünf Jahre nach Verlegung des Hauptwohnsitzes nach Österreich.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40030499","since":"2002-05-25","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 22","id":"NOR40033614","since":"2003-01-01","amended_by":"BGBl. I Nr. 129/2002"} -->
 
 **Heereslenkberechtigung**
 § 22. (1) Der Bundesminister für Landesverteidigung kann die Berechtigung zum Lenken von Heeresfahrzeugen erteilen und hierüber einen Heeresführerschein oder einen Heeresmopedausweis ausstellen, die als solche zu bezeichnen sind. Für die Erlangung eines Heeresführerscheines oder eines Heeresmopedausweises sind keine Stempelgebühren zu entrichten.
@@ -564,7 +614,7 @@ Verstößt der Bewerber gegen die Bestimmungen des Abs. 6, so ist er nicht vor V
 (4) Bestehen beim Bundesminister für Landesverteidigung begründete Bedenken, ob die Voraussetzungen für die Erteilung der Heereslenkberechtigung noch gegeben sind, so hat er unverzüglich unter Anwendung der Bestimmungen der §§ 24 bis 26 und 29 ein Verfahren zur Entziehung der Heereslenkberechtigung einzuleiten und diese gegebenenfalls zu entziehen.
 (5) Die Bestimmungen des § 39 über die vorläufige Abnahme des Führerscheines sowie des § 17 Abs. 2 und 3 über das Zentrale Führerscheinregister gelten auch für Heereslenkberechtigungen.
 (6) Erlangt die Behörde von Umständen Kenntnis, die zu Bedenken im Sinne des Abs. 4 Anlaß geben, so hat sie hievon unverzüglich das Bundesministerium für Landesverteidigung zu verständigen und gemäß § 39 vorläufig abgenommene Heeresführerscheine an dieses weiterzuleiten.
-(7) Der Besitzer einer Heereslenkberechtigung kann bis zum Ablauf eines Jahres nach seinem Ausscheiden aus dem Präsenzstand des Bundesheeres oder aus der Heeresverwaltung beantragen, eine Lenkberechtigung gemäß diesem Bundesgesetz erteilt zu bekommen. Diese Lenkberechtigung gilt als Ersterteilung und unterliegt den Bestimmungen des § 4 über den Probeführerschein.
+(7) Der Besitzer einer Heereslenkberechtigung kann bis zum Ablauf eines Jahres nach seinem Ausscheiden aus dem Präsenzstand des Bundesheeres oder aus der Heeresverwaltung beantragen, eine Lenkberechtigung gemäß diesem Bundesgesetz erteilt zu bekommen. Diese Lenkberechtigung gilt als Ersterteilung und unterliegt den Bestimmungen des § 4 über den Probeführerschein sowie den Bestimmungen der §§ 4a bis 4c über die zweite Ausbildungsphase.
 (8) Der Bundesminister für Landesverteidigung hat im Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie durch Verordnung festzusetzen:
 - 1. die Ausbildungsvorschriften für die Erlangung der Heereslenkberechtigung,
 - 2. die Prüfungsvorschriften für die Fahrprüfung sowie
@@ -587,7 +637,7 @@ Verstößt der Bewerber gegen die Bestimmungen des Abs. 6, so ist er nicht vor V
 (6) Als Nachweis für die Lenkberechtigung muss der entsprechende nationale Führerschein vorliegen. Wenn dieser nicht auch in deutscher Sprache abgefasst ist und auch nicht dem Muster des Anhangs 9 zum Genfer Abkommen oder den Inhalten des Anhangs 1 oder 1a der Richtlinie 91/439/EWG, ABl. Nr. 237 vom 24. August 1991 in der Fassung 97/26/EWG, entspricht und auch nicht die Anforderungen des Anhangs 6 zum Wiener Übereinkommen erfüllt, muss der Führerschein zugleich mit einem internationalen Führerschein nach einer der in Abs. 5 angeführten Vereinbarungen oder mit einer von einem gemäß § 36 Abs. 2 Z 3 ermächtigten Verein oder einer ausländischen Vertretungsbehörde des Ausstellungsstaates verfassten Übersetzung vorgewiesen werden können.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40030473","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 24","id":"NOR40033615","since":"2003-01-01","amended_by":"BGBl. I Nr. 129/2002"} -->
 
 **5. Abschnitt**
 **Entziehung, Einschränkung und Erlöschen der Lenkberechtigung**
@@ -596,7 +646,7 @@ Verstößt der Bewerber gegen die Bestimmungen des Abs. 6, so ist er nicht vor V
 - 1. die Lenkberechtigung zu entziehen oder
 - 2. die Gültigkeit der Lenkberechtigung durch Auflagen, Befristungen oder zeitliche, örtliche oder sachliche Beschränkungen einzuschränken. Diese Einschränkungen sind gemäß § 13 Abs. 2 in den Führerschein einzutragen.
 (2) Die Entziehung oder Einschränkung der Lenkberechtigung kann auch nur hinsichtlich bestimmter Klassen ausgesprochen werden, wenn der Grund für die Entziehung oder Einschränkung nur mit der Eigenart des Lenkens dieser bestimmten Klasse zusammenhängt. Die Entziehung bestimmter Klassen ist, wenn zumindest noch eine weitere Lenkberechtigung aufrecht bleibt, in den Führerschein einzutragen. Eine Entziehung der Lenkberechtigung für die Klasse B zieht jedenfalls eine Entziehung für die Klassen C (C1) und D nach sich, eine Entziehung einer der Klassen C (C1) oder D zieht die Entziehung der jeweils anderen Klasse nach sich.
-(3) Bei der Entziehung oder Einschränkung der Lenkberechtigung kann die Behörde begleitende Maßnahmen (Nachschulung und dgl.) oder die Beibringung eines amtsärztlichen Gutachtens über die gesundheitliche Eignung anordnen. Die Behörde hat unbeschadet der Bestimmungen des Abs. 3a eine Nachschulung anzuordnen, wenn die Entziehung in der Probezeit (§ 4) oder wegen einer Übertretung gemäß § 99 Abs. 1 oder 1a StVO 1960 erfolgt. Im Rahmen des amtsärztlichen Gutachtens kann die Beibringung der erforderlichen fachärztlichen oder einer verkehrspsychologischen Stellungnahme aufgetragen werden. Bei einer Übertretung gemäß § 99 Abs. 1 StVO 1960 ist unbeschadet der Bestimmungen des Abs. 3a zusätzlich die Beibringung eines von einem Amtsarzt erstellten Gutachtens über die gesundheitliche Eignung gemäß § 8 sowie die Beibringung einer verkehrspsychologischen Stellungnahme anzuordnen. Wurde eine dieser Anordnungen innerhalb der festgesetzten Frist nicht befolgt oder wurden die zur Erstellung des ärztlichen Gutachtens erforderlichen Befunde nicht beigebracht oder wurde die Mitarbeit bei Absolvierung der begleitenden Maßnahme unterlassen, so endet die Entziehungsdauer nicht vor Befolgung der Anordnung. Wurde von einem Probeführerscheinbesitzer die Anordnung der Nachschulung nicht befolgt oder die Mitarbeit bei dieser unterlassen, so ist die Lenkberechtigung bis zur Befolgung der Anordnung zu entziehen. Die Anordnung der begleitenden Maßnahme oder des ärztlichen Gutachtens hat entweder im Bescheid, mit dem die Entziehung oder Einschränkung ausgesprochen wird, oder in einem gesonderten Bescheid zugleich mit dem Entziehungsbescheid zu erfolgen.
+(3) Bei der Entziehung oder Einschränkung der Lenkberechtigung kann die Behörde begleitende Maßnahmen (Nachschulung und dgl.) oder die Beibringung eines amtsärztlichen Gutachtens über die gesundheitliche Eignung anordnen. Die Behörde hat unbeschadet der Bestimmungen des Abs. 3a eine Nachschulung anzuordnen, wenn die Entziehung in der Probezeit (§ 4) oder wegen einer Übertretung gemäß § 99 Abs. 1 oder 1a StVO 1960 erfolgt. Im Rahmen des amtsärztlichen Gutachtens kann die Beibringung der erforderlichen fachärztlichen oder einer verkehrspsychologischen Stellungnahme aufgetragen werden. Bei einer Übertretung gemäß § 99 Abs. 1 StVO 1960 ist unbeschadet der Bestimmungen des Abs. 3a zusätzlich die Beibringung eines von einem Amtsarzt erstellten Gutachtens über die gesundheitliche Eignung gemäß § 8 sowie die Beibringung einer verkehrspsychologischen Stellungnahme anzuordnen. Wurde eine dieser Anordnungen innerhalb der festgesetzten Frist nicht befolgt oder wurden die zur Erstellung des ärztlichen Gutachtens erforderlichen Befunde nicht beigebracht oder wurde die Mitarbeit bei Absolvierung der begleitenden Maßnahme unterlassen, so endet die Entziehungsdauer nicht vor Befolgung der Anordnung. Wurde die Anordnung der Absolvierung der fehlenden Stufe(n) gemäß § 4c Abs. 2 nicht befolgt oder wurde von einem Probeführerscheinbesitzer die Anordnung der Nachschulung nicht befolgt oder wurde bei diesen Maßnahmen die Mitarbeit unterlassen, so ist die Lenkberechtigung bis zur Befolgung der Anordnung zu entziehen. Die Anordnung der begleitenden Maßnahme oder des ärztlichen Gutachtens hat entweder im Bescheid, mit dem die Entziehung oder Einschränkung ausgesprochen wird, oder in einem gesonderten Bescheid zugleich mit dem Entziehungsbescheid zu erfolgen.
 (3a) Stellt sich im Laufe des gemäß Abs. 3 zweiter und vierter Satz durchgeführten Entziehungsverfahrens heraus, dass der Betreffende von Alkohol abhängig ist, ist von einer Anordnung oder Absolvierung der noch nicht durchgeführten Untersuchungen oder Maßnahmen abzusehen.
 (4) Bestehen Bedenken, ob die Voraussetzungen der gesundheitlichen Eignung noch gegeben sind, ist ein von einem Amtsarzt erstelltes Gutachten gemäß § 8 einzuholen und gegebenenfalls die Lenkberechtigung einzuschränken oder zu entziehen. Bei Bedenken hinsichtlich der fachlichen Befähigung ist ein Gutachten gemäß § 10 einzuholen und gegebenenfalls die Lenkberechtigung zu entziehen. Leistet der Besitzer der Lenkberechtigung innerhalb der festgesetzten Frist einem rechtskräftigen Bescheid, mit der Aufforderung, sich ärztlich untersuchen zu lassen, die zur Erstattung des ärztlichen Gutachtens erforderlichen Befunde zu erbringen oder die Fahrprüfung neuerlich abzulegen, keine Folge, ist ihm die Lenkberechtigung bis zur Befolgung der Anordnung zu entziehen.
 (5) Die Nachschulungen dürfen nur von gemäß § 36 hiezu ermächtigten Einrichtungen durchgeführt werden. Der Bundesminister für Verkehr, Innovation und Technologie hat, dem Stand der Wissenschaft und Technik entsprechend, durch Verordnung die näheren Bestimmungen festzusetzen über
@@ -851,7 +901,7 @@ Diese ermächtigten Stellen unterliegen hinsichtlich der auf Grund dieser Ermäc
 (5) Das Lenken von Kraftfahrzeugen, für die der Besitz einer Lenkberechtigung vorgeschrieben ist, vor der Wiederausfolgung des vorläufig abgenommenen Führerscheines oder das Lenken von Motorfahrrädern, Invalidenkraftfahrzeugen oder vierrädrigen Leichtkraftfahrzeugen vor der Wiederausfolgung des vorläufig abgenommenen Mopedausweises ist unzulässig.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40031203","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
+<!-- {"label":"§ 40","id":"NOR40033837","since":"2003-01-01","amended_by":"BGBl. I Nr. 129/2002"} -->
 
 **9. Abschnitt**
 **Übergangs- und Schlußbestimmungen**
@@ -868,6 +918,7 @@ A auf Grund einer Lenkberechtigung für die Gruppe AL erteilt wurde, ist auf Ant
 (5a) Personen, die glaubhaft machen, dass sie bereits vor dem Inkrafttreten des Bundesgesetzes (BGBl. I Nr. 25/2001) ein vierrädriges Leichtkraftfahrzeug zulässigerweise gelenkt haben, ist von einer ermächtigten Einrichtung auf Antrag bis zum 1. Juli 2002 ein Mopedausweis mit dem Vermerk “vierrädriges Leichtkraftfahrzeug” auszustellen.
 (6) Wird der Umtausch eines Führerscheines, der auf Grund der Kraftfahrverordnung 1947, BGBl. Nr. 83, ausgestellt wurde, beantragt, so richtet sich der Berechtigungsumfang der zu erteilenden Lenkberechtigung nach den Bestimmungen des § 133 Abs. 2 und 3 KFG 1967 in Verbindung mit Abs. 1 und 2.
 (7) Durch Verordnung kann die für den Umtausch zuständige Behörde in ihrem örtlichen Wirkungsbereich nähere Vorschriften über die Vorgangsweise beim Führerscheinumtausch festsetzen.
+(8) Jene Anträge auf Erteilung einer Lenkberechtigung, die vor dem In-Kraft-Treten der §§ 4a bis 4c in der Fassung BGBl. I Nr. 129/2002 bei der Behörde eingebracht wurden, sind nach der bisherigen Rechtslage zu behandeln.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40030494","since":"2002-10-01","amended_by":"BGBl. I Nr. 81/2002"} -->
