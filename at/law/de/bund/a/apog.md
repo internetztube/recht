@@ -112,14 +112,14 @@ Bei der Erlassung der Arzneitaxe ist auf die Anordnung entsprechender Nachlässe
 § 8a. Innerhalb des in § 10 Abs. 3 und 4 genannten Umkreises dürfen dringend benötigte Arzneimittel an Patienten durch apothekeneigene Zustelleinrichtungen zugestellt werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12128917","since":"1907-01-10"} -->
+<!-- {"label":"§ 9","id":"NOR40029560","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
-Zweiter Titel.
-Konzessionierte Apotheken.
-§ 9.
-Konzession.
+**Zweiter Titel.**
+**Konzessionierte Apotheken.**
+**§ 9.**
+**Konzession.**
 Der Betrieb einer öffentlichen Apotheke, welche nicht auf einem Realrechte beruht (radizierte, verkäufliche Apotheken), ist nur auf Grund einer besonderen behördlichen Bewilligung (Konzession) zulässig.
-In der Konzessionsurkunde ist als Standort der Apotheke eine Gemeinde, eine Ortschaft, ein Stadtbezirk oder ein Teil eines solchen Gebietes zu bestimmen. Bei Apotheken, welche schon früher betrieben worden sind, ist der bisherige Standort aufrecht zu erhalten. Die Konzession hat nur für den Standort Geltung.
+Im Konzessionsbescheid ist als Standort der Apotheke eine Gemeinde, eine Ortschaft, ein Stadtbezirk oder ein Teil eines solchen Gebietes zu bestimmen. Bei Apotheken, welche schon früher betrieben worden sind, ist der bisherige Standort aufrecht zu erhalten. Die Konzession hat nur für den Standort Geltung.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40016919","since":"2001-03-03","amended_by":"BGBl. I Nr. 16/2001"} -->
@@ -150,7 +150,7 @@ der für einen angestellten Apotheker im Volldienst zu entrichtenden Gehaltskass
 (3) Die Pharmazeutische Gehaltskasse für Österreich hat die Taxe ihrer Wohlfahrts- und Unterstützungseinrichtung (§ 35 des Gehaltskassengesetzes 1959) zuzuführen. Sie ist für die Versorgung der pharmazeutischen Fachkräfte und ihrer Hinterbliebenen zu verwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12128920","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 12","id":"NOR40029561","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Konzession und Rechtsform des Betriebes öffentlicher Apotheken**
 § 12. (1) Die Konzession zum Betrieb einer öffentlichen Apotheke ist ein persönliches Betriebsrecht und darf auf andere nicht übertragen werden. Der Apothekenbetrieb hat, soweit im folgenden nichts anderes bestimmt ist, in der Rechtsform eines Einzelunternehmens des Konzessionsinhabers zu erfolgen.
@@ -158,8 +158,8 @@ der für einen angestellten Apotheker im Volldienst zu entrichtenden Gehaltskass
 - 1. Gesellschafter mit ausschließlicher Geschäftsführungs- und Vertretungsbefugnis, insbesondere allein berechtigt ist, sämtliche für die ordnungsgemäße Arzneimittelversorgung der Bevölkerung notwendigen Maßnahmen durchzuführen, und
 - 2. über eine Beteiligung am gesamten Apothekenunternehmen von mehr als der Hälfte verfügt. Dieser Bestimmung wird auch entsprochen, wenn der Konzessionsinhaber über eine wesentliche Beteiligung am gesamten Apothekenunternehmen von mindestens einem Viertel verfügt sowie berechtigt und verpflichtet ist, seine Beteiligung entweder durch Übergang von Todes wegen oder längstens innerhalb von zehn Jahren durch Übergang unter Lebenden auf insgesamt mehr als die Hälfte des gesamten Apothekenunternehmens zu erhöhen. Die Beteiligung am gesamten Apothekenunternehmen ist nach dem Verhältnis der Ansprüche des Konzessionsinhabers im Falle seines Ausscheidens aus der Gesellschaft zu den Ansprüchen der übrigen Gesellschafter im Falle ihres Ausscheidens festzustellen.
 (3) Die Errichtung und der Betrieb einer öffentlichen Apotheke in der Rechtsform einer juristischen Person oder einer Kommanditgesellschaft mit einer juristischen Person als persönlich haftender Gesellschafter sowie die Erteilung einer Prokura sind unzulässig, ebenso die Errichtung und der Betrieb einer öffentlichen Apotheke in der Rechtsform einer stillen Gesellschaft, wenn die im Abs. 2 geforderten Voraussetzungen nicht gegeben sind.
-(4) Vereinbarungen jeder Art über Errichtung und Betrieb einer öffentlichen Apotheke gemäß Abs. 2 sowie Änderungen solcher Vereinbarungen bedürfen der Genehmigung durch den Landeshauptmann. Vor der Entscheidung ist die Österreichische Apothekerkammer zu hören. Entsprechen Vereinbarungen oder Änderungen derselben nicht den in Abs. 2 geforderten Voraussetzungen, so hat der Landeshauptmann die Genehmigung zu versagen. Den Abs. 1 bis 3 widersprechende Erklärungen, Vereinbarungen oder Beschlüsse jeder Art sowie Treuhandverträge sind für die Vertragspartner rechtsunwirksam.
-(5) Bestehende Vereinbarungen gemäß Abs. 4 können vom Landeshauptmann jederzeit von Amts wegen oder auf Antrag der Österreichischen Apothekerkammer oder eines Vertragsteiles nachgeprüft werden. Liegen die Konzessionsvoraussetzungen gemäß Abs. 1 bis 3 nicht mehr vor, hat der Landeshauptmann gemäß § 19 Abs. 2 vorzugehen.
+(4) Vereinbarungen jeder Art über Errichtung und Betrieb einer öffentlichen Apotheke gemäß Abs. 2 sowie Änderungen solcher Vereinbarungen bedürfen der Genehmigung durch die Österreichische Apothekerkammer. Entsprechen Vereinbarungen oder Änderungen derselben nicht den in Abs. 2 geforderten Voraussetzungen, ist die Genehmigung zu versagen. Den Abs. 1 bis 3 widersprechende Erklärungen, Vereinbarungen oder Beschlüsse jeder Art sowie Treuhandverträge sind für die Vertragspartner rechtsunwirksam.
+(5) Bestehende Vereinbarungen gemäß Abs. 4 können von der Österreichischen Apothekerkammer jederzeit nachgeprüft werden. Liegen die Konzessionsvoraussetzungen gemäß Abs. 1 bis 3 nicht mehr vor, so hat die Österreichische Apothekerkammer die Zurücknahme der Konzession durch die Bezirksverwaltungsbehörde zu beantragen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12128921","since":"1907-01-10"} -->
@@ -171,11 +171,11 @@ Beabsichtigt der Inhaber der Apotheke den Betrieb einzustellen, so hat er mindes
 Wird der Betrieb einer öffentlichen konzessionierten Apotheke gegen die vorstehenden Vorschriften unterbrochen oder eingestellt, so kann die Behörde den Betrieb, falls die Aufrechterhaltung desselben durchführbar und mit Rücksicht auf das Bedürfnis der Bevölkerung wünschenswert ist, für Rechnung des Inhabers der Apotheke bis zur Wiederaufnahme durch den Berechtigten oder bis zur vorschriftsmäßigen Anheimsagung der Konzession von Amts wegen einem verantwortlichen Leiter oder Stellvertreter übertragen, dessen Entlohnung von der Behörde nach Anhörung der Standesvertretung festgesetzt wird.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12128922","since":"1990-06-30","amended_by":"BGBl. Nr. 362/1990"} -->
+<!-- {"label":"§ 14","id":"NOR40029562","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Verlegung**
-§ 14. (1) Die Verlegung einer Apotheke innerhalb des festgesetzten Standortes (§ 9 Abs. 2) bedarf der behördlichen Genehmigung.
-(2) Die Verlegung einer öffentlichen Apotheke an einen anderen Standort ist zu bewilligen, wenn die Voraussetzungen des § 10 zutreffen und überdies von dem neuen Standort aus der Bedarf des Gebietes besser befriedigt werden kann.
+§ 14. (1) Die Verlegung einer Apotheke innerhalb des festgesetzten Standortes (§ 9 Abs. 2) bedarf der Genehmigung durch die Österreichische Apothekerkammer.
+(2) Die Verlegung einer öffentlichen Apotheke an einen anderen Standort ist von der Bezirksverwaltungsbehörde zu bewilligen, wenn die Voraussetzungen des § 10 zutreffen und überdies von dem neuen Standort aus der Bedarf des Gebietes besser befriedigt werden kann.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12128923","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
@@ -197,7 +197,7 @@ Eine öffentliche Apotheke, welche noch nicht fünf Jahre besteht, darf durch Re
 Auf öffentliche Apotheken, welche im Sinne der Vorschriften des § 15, zweiter, dritter und fünfter Absatz, nach dem Tode des Konzessionsinhabers fortgeführt werden, findet die Bestimmung dieses Paragraphen keine Anwendung.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12128925","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 17","id":"NOR40029563","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Verpachtung**
 § 17. (1) Öffentliche Apotheken, die gemäß § 15 Abs. 2 und 3 fortbetrieben werden, sind für die Dauer dieses Fortbetriebes an einen leitungsberechtigten Apotheker zu verpachten.
@@ -206,26 +206,26 @@ Auf öffentliche Apotheken, welche im Sinne der Vorschriften des § 15, zweiter,
 - 2. aus gesundheitlichen Gründen voraussichtlich länger als drei Jahre zur Leitung nicht mehr befähigt ist,
 - 3. nach Vollendung des 65. Lebensjahres oder wegen Erreichung der Voraussetzungen für den Bezug einer Alterspension von der Leitung der Apotheke zurücktritt oder
 - 4. aus einem anderen Grund, der von der Behörde als auch im öffentlichen Interesse gelegen angesehen wird, von der Leitung der Apotheke zurücktritt.
-(3) Pachtverträge sowie deren Änderung bedürfen der Genehmigung des Landeshauptmannes. Hiebei ist die Österreichische Apothekerkammer anzuhören. Die Genehmigung ist zu versagen, wenn
+(3) Pachtverträge sowie deren Änderung bedürfen der Genehmigung durch die Österreichische Apothekerkammer. Die Genehmigung ist zu versagen, wenn
 - 1. der Pächter die persönlichen Voraussetzungen nach § 3 nicht erfüllt;
 - 2. der Vertrag Bestimmungen enthält, deren wirtschaftliche Auswirkungen die ordnungsgemäße Arzneimittelversorgung der Bevölkerung gefährden oder
 - 3. der Vertrag die wirtschaftlichen Beziehungen zwischen Verpächter und Pächter nicht vollständig und eindeutig regelt.
-(4) Bestehende Pachtverträge können vom Landeshauptmann jederzeit von Amts wegen oder auf Antrag eines Vertragsteiles nachgeprüft werden. Ergibt die Nachprüfung einen der in Abs. 3 angeführten Versagungsgründe, so hat der Landeshauptmann nach Anhören der Österreichischen Apothekerkammer die Genehmigung des Pachtvertrages zurückzunehmen. Dem Abs. 3 widersprechende Erklärungen, Vereinbarungen oder Beschlüsse jeder Art sowie Treuhandverträge sind für Verpächter und Pächter rechtsunwirksam.
+(4) Bestehende Pachtverträge können von der Österreichischen Apothekerkammer jederzeit von Amts wegen oder auf Antrag eines Vertragsteiles nachgeprüft werden. Ergibt die Nachprüfung einen der in Abs. 3 angeführten Versagungsgründe, so hat die Österreichische Apothekerkammer die Genehmigung des Pachtvertrages zurückzunehmen. Dem Abs. 3 widersprechende Erklärungen, Vereinbarungen oder Beschlüsse jeder Art sowie Treuhandverträge sind für Verpächter und Pächter rechtsunwirksam.
 (5) Apotheken, die dem Verpachtungszwang unterliegen, können während eines Zeitraumes bis zu sechs Monaten, gerechnet ab dem dem Eintritt der Verpachtungsvoraussetzungen folgenden Monatsersten, durch einen verantwortlichen Leiter betrieben werden.
-(6) Ist trotz Vorliegens der Verpflichtung zur Verpachtung die Verpachtung einer öffentlichen Apotheke aus Gründen, die der Inhaber nicht verschuldet hat, nicht möglich, so kann der Landeshauptmann nach Anhören der Österreichischen Apothekerkammer für die Dauer des Vorliegens dieser Gründe von der Verpachtungsverpflichtung absehen und die Führung dieser Apotheke durch einen verantwortlichen Leiter genehmigen.
+(6) Ist trotz Vorliegens der Verpflichtung zur Verpachtung die Verpachtung einer öffentlichen Apotheke aus Gründen, die der Inhaber nicht verschuldet hat, nicht möglich, so kann die Österreichische Apothekerkammer für die Dauer des Vorliegens dieser Gründe von der Verpachtungsverpflichtung absehen und die Führung dieser Apotheke durch einen verantwortlichen Leiter genehmigen.
 (7) Ist eine öffentliche Apotheke zu verpachten, wird jedoch der Abschluß des Pachtvertrages oder dessen Vorlage zur Genehmigung verzögert, so hat der Landeshauptmann die zur Verpachtung erforderlichen Anordnungen zu treffen; er kann auch die Schließung der Apotheke verfügen. Gegen einen solchen Bescheid ist kein ordentliches Rechtsmittel zulässig.
 (8) Die Weiterverpachtung einer Apotheke ist verboten.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR12128926","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 17a","id":"NOR40029564","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Leitung und stellvertretende Leitung**
-§ 17a. Eine öffentliche Apotheke, die nicht vom Konzessionsinhaber oder vom Pächter geleitet wird, ist durch einen verantwortlichen Leiter zu führen. Dieser bedarf der behördlichen Genehmigung. Die Genehmigung darf nur erteilt werden, wenn der Konzessionsinhaber oder der Pächter verhindert ist, die Apotheke selbst zu leiten.
+§ 17a. Eine öffentliche Apotheke, die nicht vom Konzessionsinhaber oder vom Pächter geleitet wird, ist durch einen verantwortlichen Leiter zu führen. Dieser bedarf der Genehmigung durch die Österreichische Apothekerkammer. Die Genehmigung darf nur erteilt werden, wenn der Konzessionsinhaber oder der Pächter verhindert ist, die Apotheke selbst zu leiten.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR12128927","since":"1994-01-01","amended_by":"BGBl. Nr. 96/1993"} -->
+<!-- {"label":"§ 17b","id":"NOR40029565","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
-§ 17b. (1) Ist der Konzessionsinhaber, der Pächter oder der verantwortliche Leiter vorübergehend verhindert, den Betrieb der Apotheke selbst zu führen, so hat er einen geeigneten Stellvertreter zu bestellen und gleichzeitig der Behörde namhaft zu machen. Wenn der Konzessionsinhaber, der Pächter oder der verantwortliche Leiter durch mehr als sechs Wochen ununterbrochen an der Führung des Betriebes der Apotheke verhindert ist, so hat er die behördliche Genehmigung des Stellvertreters zu erwirken. Die Behörde hat die Genehmigung zu erteilen, wenn der Stellvertreter den Erfordernissen des § 3 Abs. 1 entspricht.
+§ 17b. (1) Ist der Konzessionsinhaber, der Pächter oder der verantwortliche Leiter vorübergehend verhindert, den Betrieb der Apotheke selbst zu führen, so hat er einen geeigneten Stellvertreter zu bestellen und gleichzeitig der Österreichischen Apothekerkammer namhaft zu machen. Wenn der Konzessionsinhaber, der Pächter oder der verantwortliche Leiter durch mehr als sechs Wochen ununterbrochen an der Führung des Betriebes der Apotheke verhindert ist, so hat er die Genehmigung des Stellvertreters durch die Österreichische Apothekerkammer zu erwirken. Die Österreichische Apothekerkammer hat die Genehmigung zu erteilen, wenn der Stellvertreter den Erfordernissen des § 3 Abs. 1 entspricht.
 (2) Bei vorübergehender Verhinderung des Konzessionsinhabers, des Pächters oder des verantwortlichen Leiters können auch Personen als Stellvertreter mit der Führung des Betriebes für eine nicht länger als sechs Wochen währende Zeit betraut werden, die den Erfordernissen des § 3 Abs. 1 Z 2 bis 7 entsprechen, deren fachliche Tätigkeit jedoch noch nicht fünf Jahre gedauert hat.
 (3) Wenn eine Bestellung nach Abs. 1 unterblieben ist, so hat die Behörde die Leitung bis zur Behebung des vorbezeichneten Mangels für Rechnung des Inhabers der Apotheke von Amts wegen einem Stellvertreter zu übertragen. Dessen Entlohnung ist von der Behörde nach Anhören der Österreichischen Apothekerkammer festzusetzen. Ist die Bestellung eines Stellvertreters nicht möglich, so hat die Behörde die Schließung der Apotheke bis zur Behebung des Mangels anzuordnen. Gegen einen solchen Bescheid ist kein ordentliches Rechtsmittel zulässig.
 
@@ -440,73 +440,71 @@ Die Bewilligung kann ferner zurückgenommen werden, wenn einer der im § 19, Z 1
 (2) Die Geldstrafen fließen dem Wohlfahrts- und Unterstützungsfonds der Pharmazeutischen Gehaltskasse für Österreich zu.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12128956","since":"1907-01-10"} -->
+<!-- {"label":"§ 44","id":"NOR40029566","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Fünfter Abschnitt.**
-Behörden und Verfahren.
-§ 44.
-Kompetenz der politischen Behörde erster Instanz.
-Die Handhabung der Vorschriften dieses Gesetzes obliegt, insoweit das Gesetz nicht andere Anordnungen enthält oder die Kompetenz der Gerichte eintritt, in erster Instanz den politischen Bezirksbehörden (Bezirkshauptmannschaften, Kommunalämter der mit eigenen Statuten versehenen Gemeinden), in deren Bezirke die Apotheke, die Filiale oder der Notapparat sich befindet oder in Aussicht genommen ist.
-Wo daher im Texte dieses Gesetzes eine Verwaltungsbehörde oder Behörde ohne nähere Bezeichnung erwähnt wird, ist darunter die zuständige politische Behörde erster Instanz zu verstehen.
+**Behörden und Verfahren.**
+**§ 44.**
+**Zuständigkeit der Bezirksverwaltungsbehörde**
+Die Handhabung der Vorschriften dieses Gesetzes obliegt, insoweit das Gesetz nicht andere Anordnungen enthält oder die Kompetenz der Gerichte eintritt, in erster Instanz der Bezirksverwaltungsbehörde, in deren Zuständigkeitsbereich die Apotheke, die Filiale oder der Notapparat sich befindet oder in Aussicht genommen ist.
+Wo daher im Texte dieses Gesetzes eine Verwaltungsbehörde oder Behörde ohne nähere Bezeichnung erwähnt wird, ist darunter die Bezirksverwaltungsbehörde zu verstehen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12128957","since":"1925-09-01","amended_by":"BGBl. Nr. 277/1925"} -->
+<!-- {"label":"§ 45","id":"NOR40029567","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 § 45.
-Rechtszug.
+Berufung
 Auf Berufungen gegen Entscheidungen und Verfügungen der politischen Behörden, welche auf Grund der Vorschriften dieses Gesetzes oder der in Durchführung desselben erlassenen Anordnungen getroffen werden, finden die in dieser Hinsicht im Verfahren vor den politischen Behörden geltenden allgemeinen Vorschriften Anwendung.
-Soweit jedoch nach diesem Gesetz die politischen Bezirksbehörden in erster Instanz zu entscheiden oder zu verfügen haben, endet der Rechtszug beim Landeshauptmann.
+(2) Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden. Gegen Bescheide des Landeshauptmannes und Bescheide der Österreichischen Apothekerkammer kann Berufung an den Bundesminister für soziale Sicherheit und Generationen erhoben werden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12128958","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 46","id":"NOR40029568","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Gesuch um die Konzession zum Betriebe einer öffentlichen Apotheke.**
-§ 46. (1) Ein Antrag auf die Konzession zum Betrieb einer öffentlichen Apotheke ist beim Landeshauptmann, in dessen Verwaltungsgebiet der Standort der Apotheke gelegen oder in Aussicht genommen ist, einzubringen.
+§ 46. (1) Ein Antrag auf Erteilung der Konzession zum Betrieb einer bestehenden Apotheke ist bei der Österreichischen Apothekerkammer einzubringen. Ein Antrag auf Erteilung der Konzession zum Betrieb einer neu zu errichtenden öffentlichen Apotheke ist bei der Bezirksverwaltungsbehörde, in deren Verwaltungsgebiet der Standort der Apotheke in Aussicht genommen ist, einzubringen.
 (2) Einem solchen Antrag sind die Belege über das Vorhandensein der im § 3 Abs. 1 bezeichneten Voraussetzungen für die persönliche Eignung anzuschließen; ferner hat der Bewerber, falls er eine bereits bestehende Apotheke als Einzelunternehmen fortbetreiben will, durch eine notariell oder gerichtlich beglaubigte Urkunde den Übergang des gesamten Apothekenunternehmens an ihn unter der Voraussetzung der Konzessionserteilung nachzuweisen. Falls der Bewerber eine öffentliche Apotheke als Personengesellschaft errichten oder fortbetreiben will, so hat er die rechtliche und wirtschaftliche Verfügungsmacht gemäß § 12 unter der Voraussetzung der Konzessionserteilung durch Vorlage der entsprechenden Vereinbarungen nachzuweisen.
 (3) Gleichzeitig mit der Einbringung des Antrages auf die Bewilligung zum Betrieb einer neu zu errichtenden Apotheke hat der Bewerber auch einen Vorschuß auf die Kosten für die im § 48 Abs. 1 vorgeschriebene Verlautbarung der Bewerbung zu erlegen.
 (4) Ist der Konzessionswerber bereits im Besitz einer Konzession zum Betrieb einer öffentlichen Apotheke, so muß er zugleich diese Konzession bedingungsweise für den Fall der Erlangung einer neuen Konzession zurücklegen. Ebenso hat der Konzessionswerber, welcher eine ihm eigentümliche Realapotheke betreibt, den Nachweis zu erbringen, daß er sich für den Fall der Konzessionserteilung der Realapotheke entäußert hat.
 (5) Über einen Antrag auf Erweiterung des bei Erteilung der Konzession zum Betrieb einer öffentlichen Apotheke gemäß § 9 Abs. 2 festgesetzten Standortes oder um nachträgliche Festsetzung des Standortes, wenn dieser bei Erteilung der Konzession nicht gemäß § 9 Abs. 2 bestimmt wurde, ist das für die Konzessionserteilung vorgesehene Verfahren durchzuführen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12128959","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 47","id":"NOR40029569","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Abweisung ohne weiteres Verfahren.**
-§ 47. (1) Der Landeshauptmann hat den Antrag ohne weiteres Verfahren abzuweisen, wenn aus dem Konzessionsantrag und den angeschlossenen Belegen hervorgeht, daß den im § 46 bezeichneten Erfordernissen nicht entsprochen wurde.
-(2) Ein Konzessionsantrag eines Bewerbers ist vom Landeshauptmann auch dann ohne weiteres Verfahren abzuweisen, wenn ein früherer Antrag eines anderen Bewerbers um die Errichtung einer neuen Apotheke an demselben Standort wegen des Fehlens der im § 10 bezeichneten sachlichen Voraussetzungen abgewiesen worden ist, von dem Datum der Zustellung des letzten in der Angelegenheit ergangenen Bescheides an gerechnet nicht mehr als zwei Jahre vergangen sind und eine wesentliche Veränderung in den für die frühere Entscheidung maßgebenden lokalen Verhältnissen nicht eingetreten ist. Ohne weiteres Verfahren abzuweisen ist ein Antrag für den Standort einer gemäß § 3 Abs. 7 geschlossenen Apotheke vor Ablauf von zwei Jahren nach Zurücklegung der Konzession. Ebenso ist zu verfahren, wenn in der Gemeinde des angesuchten Standortes die Bewilligung zur Errichtung einer Filialapotheke vor weniger als fünf Jahren erteilt wurde.
+§ 47. (1) Die Bezirksverwaltungsbehörde hat den Antrag ohne weiteres Verfahren abzuweisen, wenn aus dem Konzessionsantrag und den angeschlossenen Belegen hervorgeht, daß den im § 46 bezeichneten Erfordernissen nicht entsprochen wurde.
+(2) Ein Konzessionsantrag eines Bewerbers ist von der Bezirksverwaltungsbehörde auch dann ohne weiteres Verfahren abzuweisen, wenn ein früherer Antrag eines anderen Bewerbers um die Errichtung einer neuen Apotheke an demselben Standort wegen des Fehlens der im § 10 bezeichneten sachlichen Voraussetzungen abgewiesen worden ist, von dem Datum der Zustellung des letzten in der Angelegenheit ergangenen Bescheides an gerechnet nicht mehr als zwei Jahre vergangen sind und eine wesentliche Veränderung in den für die frühere Entscheidung maßgebenden lokalen Verhältnissen nicht eingetreten ist. Ohne weiteres Verfahren abzuweisen ist ein Antrag für den Standort einer gemäß § 3 Abs. 7 geschlossenen Apotheke vor Ablauf von zwei Jahren nach Zurücklegung der Konzession. Ebenso ist zu verfahren, wenn in der Gemeinde des angesuchten Standortes die Bewilligung zur Errichtung einer Filialapotheke vor weniger als fünf Jahren erteilt wurde.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12128960","since":"1990-06-30","amended_by":"BGBl. Nr. 362/1990"} -->
+<!-- {"label":"§ 48","id":"NOR40029570","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 § 48.
 Verlautbarung bei Neuerrichtungen.
-Längstens innerhalb 14 Tagen nach Einlangen eines Gesuches um die Bewilligung zum Betriebe einer neu zu errichtenden Apotheke hat die politische Landesbehörde, falls das Gesuch nicht im Sinne der Bestimmungen des vorhergehenden Paragraphen ohne weiteres Verfahren abgewiesen worden ist, die Bewerbung unter Anführung des Namens, der Berufsstellung und des Wohnortes des Gesuchstellers und des für die Apotheke in Aussicht genommenen Standortes auf Kosten des Gesuchstellers in der für amtliche Bekanntmachungen bestimmten Zeitung zu verlautbaren.
+Längstens innerhalb 14 Tagen nach Einlangen eines Gesuches um die Bewilligung zum Betriebe einer neu zu errichtenden Apotheke hat die Bezirksverwaltungsbehörde, falls das Gesuch nicht im Sinne der Bestimmungen des vorhergehenden Paragraphen ohne weiteres Verfahren abgewiesen worden ist, die Bewerbung unter Anführung des Namens, der Berufsstellung und des Wohnortes des Gesuchstellers und des für die Apotheke in Aussicht genommenen Standortes auf Kosten des Gesuchstellers in der für amtliche Bekanntmachungen bestimmten Zeitung zu verlautbaren.
 (2) In diese Verlautbarung ist eine Bestimmung aufzunehmen, daß die Inhaber öffentlicher Apotheken sowie gemäß § 29 Abs. 4 und 5 betroffene Ärzte, welche den Bedarf an der neuen öffentlichen Apotheke als nicht gegeben erachten, etwaige Einsprüche gegen die Neuerrichtung innerhalb längstens sechs Wochen, vom Tage der Verlautbarung an gerechnet, bei der Bezirksverwaltungsbehörde, in deren Bezirk der Standort der neuen öffentlichen Apotheke in Aussicht genommen ist, geltend machen können, daß später einlangende Einsprüche aber nicht in Betracht gezogen werden.
+(3) Gleichzeitig mit der Verlautbarung der Kundmachung in der amtlichen Zeitung hat die Bezirksverwaltungsbehörde eine Ausfertigung der Kundmachung der zuständigen Standesvertretung der Apotheker und der Ärztekammer zu übermitteln.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12128961","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 49","id":"NOR40029571","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
-§ 49.
-Vorverfahren.
-Die politische Landesbehörde hat jedes Gesuch um die Konzession zum Betriebe einer öffentlichen Apotheke, welches nicht im Sinne der Bestimmungen des § 47 ohne weiteres Verfahren zurückgewiesen worden ist, ungesäumt an die politische Behörde erster Instanz, in deren Bezirke der Standort der Apotheke gelegen oder in Aussicht genommen ist, zu leiten. Die letztere Behörde hat sämtliche für die Entscheidung maßgebenden Verhältnisse ohne Verzug von Amts wegen zu erheben.
-(2) Wenn die Errichtung einer neuen öffentlichen Apotheke beabsichtigt ist, so hat die Behörde den Gemeinden des Standortes und der in Betracht kommenden Umgebung unter Festsetzung einer Frist von längstens vier Wochen Gelegenheit zur Äußerung über die Konzessionsbewerbung zu geben.
-Kommen bei der Errichtung der Apotheke mit Rücksicht auf den für dieselbe gewählten Standort auch in anderen politischen Bezirken gelegene Gemeinden in Betracht, so ist die Einvernehmung dieser Gemeinden und eventuell der Bezirksvertretungen in gleicher Weise durch die zuständige politische Behörde erster Instanz zu veranlassen.
-Nach Durchführung der Erhebungen ist das Gesuch unter Anschluß der sämtlichen Verhandlungsakten ungesäumt mit einem Antrage der politischen Landesbehörde wieder vorzulegen.
+**§ 49.**
+**Vorverfahren.**
+(1) Wenn die Errichtung einer neuen öffentlichen Apotheke beabsichtigt ist, so hat die Bezirksverwaltungsbehörde den Gemeinden des Standortes und der in Betracht kommenden Umgebung unter Festsetzung einer Frist von längstens vier Wochen Gelegenheit zur Äußerung über die Konzessionsbewerbung zu geben.
+(2) Kommen bei der Errichtung der Apotheke mit Rücksicht auf den für dieselbe gewählten Standort auch in anderen politischen Bezirken gelegene Gemeinden in Betracht, so ist das Einvernehmen dieser Gemeinden und gegebenenfalls anderer Bezirksverwaltungsbehörden in gleicher Weise durch die zuständige Bezirksverwaltungsbehörde zu erzielen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12128962","since":"1925-09-01","amended_by":"BGBl. Nr. 277/1925"} -->
+<!-- {"label":"§ 50","id":"NOR40029572","since":"2002-08-01"} -->
 
-§ 50.
-Mitwirkung der Standesvertretung
-Nach Wiedereinlangen des Gesuches hat der Landeshauptmann die zuständige Standesvertretung der Apotheker und die Ärztekammer einzuladen, innerhalb vier Wochen beim Amt der Landesregierung Einsicht in das Gesuch und die Gesuchsbeilagen zu nehmen und allenfalls in dieser Frist eine Äußerung abzugeben.
+**Mitwirkung der Standesvertretung**
+§ 50. Nach Durchführung der Erhebungen gemäß § 49 hat die Bezirksverwaltungsbehörde die zuständige Standesvertretung der Apotheker und die Ärztekammer einzuladen, innerhalb von vier Wochen beim Amtssitz der Bezirksverwaltungsbehörde Einsicht in das Gesuch und die Gesuchsbeilagen zu nehmen und allenfalls in dieser Frist eine Äußerung abzugeben.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12128963","since":"1990-06-30","amended_by":"BGBl. Nr. 362/1990"} -->
+<!-- {"label":"§ 51","id":"NOR40029573","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 § 51.
 Entscheidung über das Konzessionsgesuch.
-Über Gesuche um die Erteilung der Konzession zum Betriebe einer öffentlichen Apotheke entscheidet die politische Landesbehörde, in deren Verwaltungsgebiete der Standort der Apotheke gelegen oder in Aussicht genommen ist.
-Kommen in dem im § 49, zweiter Absatz, vorgesehenen Falle mit Rücksicht auf den für die Apotheke gewählten Standort auch Gemeinden des Verwaltungsgebietes anderer politischer Landesbehörden in Betracht, so hat die im ersten Absatze bezeichnete Landesbehörde über die Konzessionserteilung im Einvernehmen mit diesen letzteren Behörden zu entscheiden. Wenn zwischen den Landesbehörden eine Übereinstimmung nicht zu stande kommt, entscheidet das Ministerium des Innern.
-(3) Gegen eine Entscheidung des Landeshauptmannes, mit welcher die Konzession zum selbständigen Betriebe einer öffentlichen Apotheke verweigert wird, steht dem Antragsteller, gegen die Erteilung der Konzession aber denjenigen Inhabern öffentlicher Apotheken und gemäß § 29 Abs. 4 und 5 betroffenen Ärzten, welche gemäß § 48 Abs. 2 rechtzeitig einen Einspruch erhoben haben, die Berufung an das Bundeskanzleramt zu.
+Über Gesuche um die Erteilung der Konzession zum Betriebe einer öffentlichen Apotheke entscheidet die Bezirksverwaltungsbehörde, in deren Verwaltungsgebiete der Standort der Apotheke gelegen oder in Aussicht genommen ist.
+(2) Kommen in dem im § 49 Abs. 1 vorgesehenen Fall mit Rücksicht auf den für die Apotheke gewählten Standort auch Gemeinden des Verwaltungsgebietes anderer Bezirksverwaltungsbehörden in Betracht, so hat die gemäß Abs. 1 zuständige Behörde über die Konzessionserteilung im Einvernehmen mit diesen Bezirksverwaltungsbehörden zu entscheiden. Wenn zwischen den Bezirksverwaltungsbehörden eines Landes eine Übereinstimmung nicht zustande kommt, entscheidet der Landeshauptmann. Wenn zwischen den Bezirksverwaltungsbehörden mehrerer Länder eine Übereinstimmung nicht zustande kommt, entscheidet der Bundesminister für soziale Sicherheit und Generationen.
+(3) Gegen eine Entscheidung der Bezirksverwaltungsbehörde, mit welcher die Konzession zum selbständigen Betriebe einer öffentlichen Apotheke verweigert wird, steht dem Antragsteller, gegen die Erteilung der Konzession aber denjenigen Inhabern öffentlicher Apotheken und gemäß § 29 Abs. 4 und 5 betroffenen Ärzten, welche gemäß § 48 Abs. 2 rechtzeitig einen Einspruch erhoben haben, die Berufung an den unabhängigen Verwaltungssenat des Landes zu.
 (4) Im Bescheid, mit welchem die Konzession zum Betrieb einer öffentlichen Apotheke erteilt wird, ist die Verpflichtung zur Entrichtung der Konzessionstaxe (§ 11) auszusprechen.
 (Anm.: Abs. 5 aufgehoben durch Art. I Z 37, BGBl. Nr. 502/1984.)
 
@@ -523,16 +521,16 @@ Kommen in dem im § 49, zweiter Absatz, vorgesehenen Falle mit Rücksicht auf de
 § 53. Für das Verfahren bei Anträgen auf Bewilligung zum Betrieb einer Filiale einer öffentlichen Apotheke sowie zur Haltung einer ärztlichen Hausapotheke im Sinne des § 29 und zum Betrieb einer Anstaltsapotheke sind die §§ 47 bis 51 sinngemäß anzuwenden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR12128966","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 54","id":"NOR40029575","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Zuständigkeit der Behörden bei Verlegung**
-§ 54. Zuständig für die Genehmigung der Verlegung einer öffentlichen Apotheke, einer Filiale oder einer Anstaltsapotheke ist der Landeshauptmann. Vor der Entscheidung ist die zuständige Standesvertretung der Apotheker und der Ärzte zu hören.
+§ 54. Zuständig für die Genehmigung der Verlegung einer öffentlichen Apotheke gemäß § 14 Abs. 2, einer Filialapotheke oder einer Anstaltsapotheke ist die Bezirksverwaltungsbehörde. Vor der Entscheidung sind die Österreichische Apothekerkammer und die örtlich zuständige Ärztekammer zu hören.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12128967","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
+<!-- {"label":"§ 55","id":"NOR40029576","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Verfahren, betreffend die Bestellung eines verantwortlichen Leiters oder Stellvertreters.**
-§ 55. (1) Der Antrag auf Genehmigung des verantwortlichen Leiters oder Stellvertreters zum Betrieb einer nicht vom Konzessionsinhaber oder Pächter geleiteten öffentlichen Apotheke oder Filialapotheke sowie einer Anstaltsapotheke ist bei der Bezirksverwaltungsbehörde unter Anschluß der Belege über das Vorhandensein der im § 3 Abs. 1 bezeichneten Voraussetzungen für die persönliche Eignung des zu Bestellenden einzubringen.
+§ 55. (1) Der Antrag auf Genehmigung des verantwortlichen Leiters oder Stellvertreters zum Betrieb einer nicht vom Konzessionsinhaber oder Pächter geleiteten öffentlichen Apotheke oder Filialapotheke sowie einer Anstaltsapotheke ist bei der Österreichischen Apothekerkammer unter Anschluß der Belege über das Vorhandensein der im § 3 Abs. 1 bezeichneten Voraussetzungen für die persönliche Eignung des zu Bestellenden einzubringen.
 Die Bestellung eines verantwortlichen Leiters oder Stellvertreters für den Betrieb einer öffentlichen Apotheke auf Grund der gesetzlichen Vorschriften erfolgt durch die Behörde nach Einholung eines Vorschlages der zuständigen Standesvertretung über die zu bestellende Person.
 
 ## § 56
