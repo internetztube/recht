@@ -670,11 +670,11 @@ zu erfolgen hat.
 (2) Die im Laufe des Kalenderjahres fällig gewordenen Betriebskosten und öffentlichen Abgaben sowie Heiz- und Warmwasserkosten sind bis spätestens 30. Juni des folgenden Kalenderjahres abzurechnen. Ergibt sich aus der Abrechnung ein Überschuß zugunsten des Beamten, so ist der Überschußbetrag in dem der Abrechnung folgenden Kalendermonat zu erstatten. Ergibt sich aus der Abrechnung ein Fehlbetrag zu Lasten des Beamten, so hat dieser den Fehlbetrag in dem der Abrechnung folgenden Kalendermonat zu entrichten; aus Billigkeitsgründen kann diese Frist erstreckt werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40010687","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 25","id":"NOR40020241","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Vergütung für Nebentätigkeit
 § 25. (1) Soweit die Nebentätigkeit eines Beamten nicht nach den Bestimmungen eines privatrechtlichen Vertrages zu entlohnen ist, gebührt dem Beamten eine angemessene Nebentätigkeitsvergütung. Ihre Bemessung bedarf der Zustimmung des Bundesministers für öffentliche Leistung und Sport.
-(2) Die Vergütungen, die eine juristische Person des privaten Rechts nach den für sie maßgebenden Bestimmungen einem Beamten für seine Nebentätigkeit in einem ihrer Organe zu leisten hätte, sind - mit Ausnahme der Sitzungsgelder und des Reisekostenersatzes - dem Bund (Bundesministerium für öffentliche Leistung und Sport) abzuführen. Für die Bemessung der Vergütung, die dem Beamten für eine solche Nebentätigkeit aus Bundesmitteln gebührt, gelten die Vorschriften des Abs. 1.
+(2) Die Vergütungen, die eine juristische Person des privaten Rechts nach den für sie maßgebenden Bestimmungen einem Beamten für seine Nebentätigkeit in einem ihrer Organe zu leisten hätte, sind - mit Ausnahme der Sitzungsgelder und des Reisekostenersatzes - dem Bund (Bundesministerium für Finanzen) abzuführen. Die Bemessung der Vergütung, die dem Beamten für eine solche Nebentätigkeit aus Bundesmitteln gebührt, bedarf abweichend vom Abs. 1 der Zustimmung des Bundesministers für Finanzen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40001776","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
@@ -5143,7 +5143,7 @@ Ausgleichstaxe nach dem Behinderteneinstellungsgesetz
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40013971","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 175","id":"NOR40020336","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Inkrafttreten
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5349,10 +5349,10 @@ Mit Ablauf des 31. Juli 1999 tritt § 142 Abs. 2 und 3 in der bis zu diesem Zeit
 - 7. § 12 Abs. 2 Z 4 lit. d und Abs. 3 und 5, § 13a Abs. 5, § 15 Abs. 2, 2a, 3 und 8, § 16a Abs. 3, § 17a Abs. 2, § 17b Abs. 4, § 18 Abs. 2, § 19, § 19a Abs. 2, § 19b Abs. 2, § 20a Abs. 2, § 20d Abs. 2, § 21 Abs. 10 und 12, § 23 Abs. 3, § 24 Abs. 1 und 2, § 24a Abs. 3, § 24b Abs. 7, § 25 Abs. 1 und 2, § 53 Abs. 4, § 53a Abs. 4, § 57 Abs. 1, 6 und 9, § 71a Abs. 1, § 82 Abs. 3, § 112f Abs. 2, § 112h, § 121 Abs. 4, § 167, § 169 Abs. 2, § 171 Abs. 1 und 2 mit 1. April 2000,
 - 8. § 4 Abs. 1, § 12 Abs. 11, § 13 Abs. 4a, § 22 Abs. 13, § 91 Abs. 1, § 95 Abs. 5 und § 113c sowie der Entfall des § 95 Abs. 4 mit 1. September 2000,
 - 9. § 67 Abs. 6 sowie der Entfall des § 39 Abs. 6 und 7, des § 80 Abs. 5 und 6 und des § 97 Abs. 6 und 7 mit 1. Jänner 2001.
-(37) § 13c samt Überschrift, § 20c Abs. 3 und 6, § 22 Abs. 2 und 4 (Anm.: § 22 Abs. 4 von Novelle nicht betroffen) und § 83a in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2000 treten mit 1. Oktober 2000 in Kraft. Dienstverhinderungen, die vor dem 1. Oktober 2000 begonnen haben, sind für die Anwendung des § 13c nur hinsichtlich jener Zeiten zu berücksichtigen, die nach dem 30. September 2000 liegen.
+(37) § 13c samt Überschrift, § 20c Abs. 3 und 6, § 22 Abs. 2 und § 83a in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2001 treten mit 1. Oktober 2000 in Kraft. Dienstverhinderungen, die vor dem 1. Oktober 2000 begonnen haben, sind für die Anwendung des § 13c nur hinsichtlich jener Zeiten zu berücksichtigen, die nach dem 30. September 2000 liegen. § 61b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2001 tritt mit 1. September 2001 in Kraft.
 (38) In der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten in Kraft:
 - 1. § 20c Abs. 3 Z 3 mit 1. Oktober 2000,
-  - 2. a) § 20b Abs. 3, § 94a Abs. 2 Z 1 und § 171a samt Überschrift sowie
+  - 2. a) § 20b Abs. 3 und § 171a samt Überschrift sowie
   - b) § 28 Abs. 1, § 31 Abs. 2, § 42 Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 55 Abs. 1, § 65 Abs. 1, § 72 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 109 Abs. 1, § 114 Abs. 2 Z 1 bis 5, § 117a Abs. 2, § 118 Abs. 3, 4 und 5, § 158 Abs. 2 und § 165 Abs. 1 in der Fassung des Art. 47 Abschnitt 47.1 des in der Einleitung angeführten Bundesgesetzes
 mit 1. Jänner 2001,
 - 3. § 51 Abs. 8 und § 51a Abs. 8 mit Beginn des Sommersemesters 2001,
@@ -5363,6 +5363,24 @@ mit 1. September 2001,
   - b) § 28 Abs. 1, § 31 Abs. 2, § 42 Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 55 Abs. 1, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 65 Abs. 1, § 72 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 109 Abs. 1, § 114 Abs. 2 Z 1 bis 6, § 117a Abs. 2, § 118 Abs. 3, 4 und 5, § 158 Abs. 2 und § 165 Abs. 1 in der Fassung des Art. 47 Abschnitt 47.2 des in der Einleitung angeführten Bundesgesetzes
 mit 1. Jänner 2002,
 - 6. § 22 Abs. 2 mit 1. Jänner 2003.
+(39) In der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 treten in Kraft:
+  - 1. a) § 12 Abs. 2f, § 20c Abs. 2 Z 2 und, soweit die folgenden Bestimmungen nicht Zeiten eines Dienstverhältnisses zu einem inländischen Gemeindeverband oder einer nach § 12 Abs. 2f vergleichbaren Einrichtung betreffen, § 113 Abs. 10 bis 15 sowie
+  - b) § 12 Abs. 4 Z 1 in der Fassung des Art. 2 Z 4 des in der Einleitung angeführten Bundesgesetzes
+mit 1. Jänner 1994,
+- 2. § 20c Abs. 2a mit 1. Juli 1994,
+- 3. § 12 Abs. 2 Z 1 lit. a und, soweit die folgenden Bestimmungen Zeiten eines Dienstverhältnisses zu einem inländischen Gemeindeverband oder einer nach § 12 Abs. 2f vergleichbaren Einrichtung betreffen, die Überschriften zu den §§ 40c, 53b und 133a sowie § 40c Abs. 1, § 49a Abs. 1, § 53b Abs. 1, § 113 Abs. 10 bis 15 und § 133a mit 1. Jänner 1999,
+- 4. § 34 Abs. 7 Z 1 lit. a, § 36b, § 75 Abs. 4 Z 1 lit. a, § 77a, § 92 Abs. 6 Z 1 lit. a und § 94a mit 13. August 2000,
+- 5. § 63b Abs. 1 Z 1 und 2 und Abs. 5 Z 1 und 2, § 67 Abs. 1, § 113e Abs. 1 Z 2 und § 171a mit 1. Jänner 2001,
+  - 6. a) § 22 Abs. 9a, § 61 Abs. 5, 8, 8a, 8b, § 61e Abs. 2 Z 2 und § 112b samt Überschrift,
+  - b) § 61e Abs. 2 Z 1 lit. a und b und Abs. 2 Z 4 in der Fassung des Art. 2 Z 20 und 22 des in der Einleitung angeführten Bundesgesetzes
+mit 1. September 2001,
+  - 7. a) § 12 Abs. 2 Z 4 und Abs. 6 sowie
+  - b) § 12 Abs. 4 Z 1 in der Fassung des Art. 2 Z 5 des in der Einleitung angeführten Bundesgesetzes
+mit 1. Oktober 2001,
+- 8. die Aufhebung des § 21 Abs. 13 mit Ablauf des 31. Dezember 2001,
+  - 9. a) § 45 und
+  - b) § 61e Abs. 2 Z 1 lit. a und b und Abs. 2 Z 4 in der Fassung des Art. 2 Z 23 des in der Einleitung angeführten Bundesgesetzes
+mit 1. Jänner 2002.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
