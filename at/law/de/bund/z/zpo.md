@@ -177,25 +177,25 @@ Wenn das in einem Processe ergehende Urteil kraft der Beschaffenheit des streiti
 (3) Die Streitverkündigung gibt der benachrichtigenden Partei nicht das Recht, die Unterbrechung des anhängigen Rechtsstreites, die Erstreckung von Fristen oder die Verlegung einer zur Verhandlung bestimmten Tagsatzung zu begehren.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12020153","since":"1898-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40030158","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Benennung des Auctors.
-§. 22.
-(1) Wer als Besitzer einer Sache oder eines dinglichen Rechtes geklagt wird, sich aber in den Rechtsstreit nicht einlassen will, weil er im Namen eines Dritten zu besitzen behauptet, hat diesen (Auctor) sogleich nach Zustellung der Klage aufzufordern, sich über sein Verhältnis zum Streitgegenstande oder zu dem in der Klage geltend gemachten Anspruch bei der vor dem Processgerichte anberaumten ersten Tagsatzung zu erklären.
-(2) Die Aufforderung an den Auctor und dessen Ladung erfolgt durch Zustellung eines Schriftsatzes, welcher die zur Begründung dieser Aufforderung erforderliche Mittheilung über den eingeleiteten Rechtsstreit zu enthalten hat. Eine Ausfertigung dieses Schriftsatzes ist dem Kläger noch vor der ersten Tagsatzung mitzutheilen.
+**Benennung des Auctors.**
+**§. 22.**
+(1) Wer als Besitzer einer Sache oder eines dinglichen Rechtes geklagt wird, sich aber in den Rechtsstreit nicht einlassen will, weil er im Namen eines Dritten zu besitzen behauptet, hat diesen (Auctor) sogleich nach Zustellung der Klage aufzufordern, sich über sein Verhältnis zum Streitgegenstande oder zu dem in der Klage geltend gemachten Anspruch binnen vier Wochen mit Schriftsatz zu erklären.
+(2) Die Aufforderung an den Auctor erfolgt durch Zustellung eines Schriftsatzes, welcher die zur Begründung dieser Aufforderung erforderliche Mittheilung über den eingeleiteten Rechtsstreit zu enthalten hat. Eine Ausfertigung dieses Schriftsatzes ist dem Kläger mitzutheilen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12020154","since":"1898-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40030159","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 23.
-(1) Erkennt der Auctor bei der Tagsatzung das vom Beklagten behauptete Verhältnis an, so kann er mit Zustimmung des Beklagten an dessen Stelle als Partei in den Rechtsstreit eintreten. Die Zustimmung des Klägers ist hiezu nur insoweit erforderlich, als derselbe Ansprüche geltend macht, welche durch das zwischen dem Auctor und dem Beklagten bestehende Vertretungsverhältnis nicht berührt werden.
-(2) Infolge der Übernahme des Processes durch den Auctor ist der Beklagte auf seinen Antrag durch Beschluss des Processgerichtes von der Klage zu entbinden (§. 241). Kommt hingegen bei der ersten Tagsatzung ein Einigung wegen der Übernahme des Processes durch den Auctor nicht zustande, so kann der Beklagte die Einlassung in den Rechtsstreit nicht weiter verweigern.
+**§. 23.**
+(1) Erkennt der Auctor das vom Beklagten behauptete Verhältnis an, so kann er mit Zustimmung des Beklagten an dessen Stelle als Partei in den Rechtsstreit eintreten. Die Zustimmung des Klägers ist hiezu nur insoweit erforderlich, als derselbe Ansprüche geltend macht, welche durch das zwischen dem Auctor und dem Beklagten bestehende Vertretungsverhältnis nicht berührt werden.
+(2) Kommt infolge der vom benannten Auktor abgegebenen Erklärung eine Einigung der Beteiligten in Ansehung der Übernahme des Prozesses durch den Auktor zustande, so hat der Vorsitzende auf entsprechenden Antrag den Beklagten noch vor der vorbereitenden Tagsatzung von der Klage zu entbinden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12020155","since":"1898-01-01"} -->
+<!-- {"label":"§ 24","id":"NOR40030160","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 24.
-(1) Erscheint der Auctor trotz gehöriger Ladung bei der anberaumten ersten Tagsatzung nicht, bestreitet er die Behauptung des Beklagten oder erklärt er sich bei der Tagsatzung überhaupt nicht, so ist der Beklagte berechtigt, sich durch Befriedigung des Anspruches des Klägers von der Klage zu befreien.
+**§. 24.**
+(1) Erstattet der Auktor trotz gehöriger Aufforderung keinen Schriftsatz, bestreitet er die Behauptung des Beklagten oder erklärt er sich in seinem Schriftsatz überhaupt nicht, so ist der Beklagte berechtigt, sich durch Befriedigung des Anspruchs des Klägers von der Klage zu befreien.
 (2) Inwiefern dem Auctor hieraus ein Anspruch auf Schadenersatz erwächst, ist nach dem bürgerlichen Rechte zu beurtheilen.
 
 ## § 25
@@ -214,10 +214,10 @@ Die Zustellung der in den §§. 18, 21 und 22 bezeichneten Schriftsätze wird vo
 (2) Die Vertretung durch einen Bevollmächtigten schließt auch in jenen Fällen, in welchen die Vertretung durch Rechtsanwalt geboten ist, nicht aus, dass die Partei in Begleitung ihres Bevollmächtigten vor Gericht erscheint und daselbst neben diesem mündliche Erklärungen abgibt.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40022185","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 27","id":"NOR40030161","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
 § 27. (1) Vor den Bezirksgerichten in Sachen, deren Streitwert an Geld oder Geldeswert 4 000 Euro übersteigt, und vor allen höheren Gerichten müssen sich die Parteien durch Rechtsanwälte vertreten lassen (absolute Anwaltspflicht).
-(2) Der Abs. 1 findet - vorbehaltlich des § 29 Abs. 1 - keine Anwendung auf die Angelegenheiten, die von Gesetzes wegen ohne Rücksicht auf den Wert des Streitgegenstandes vor die Bezirksgerichte gehören, auf die erste Tagsatzung und, soweit dieses Gesetz nicht etwas anderes bestimmt, auch nicht auf diejenigen Prozeßhandlungen, welche vor einem ersuchten oder beauftragten Richter, vor dem Gerichtsvorsteher oder Vorsitzenden eines Senates vorgenommen werden; der Abs. 1 gilt auch nicht für die in der Gerichtskanzlei vorzunehmenden Erklärungen und Handlungen.
+(2) Der Abs. 1 findet - vorbehaltlich des § 29 Abs. 1 - keine Anwendung auf die Angelegenheiten, die von Gesetzes wegen ohne Rücksicht auf den Wert des Streitgegenstandes vor die Bezirksgerichte gehören, und, soweit dieses Gesetz nicht etwas anderes bestimmt, auch nicht auf diejenigen Prozeßhandlungen, welche vor einem ersuchten oder beauftragten Richter, vor dem Gerichtsvorsteher oder Vorsitzenden eines Senates vorgenommen werden; der Abs. 1 gilt auch nicht für die in der Gerichtskanzlei vorzunehmenden Erklärungen und Handlungen.
 (3) Der Abs. 1 findet ferner keine Anwendung auf eine Tagsatzung, in der ein Klagebegehren mit einem Streitwert bis 4 000 Euro auf einen solchen über 4 000 Euro erweitert wird, und schließlich auch nicht auf Vergleiche vor einem Bezirksgericht, selbst wenn deren Betrag oder Geldeswert 4 000 Euro übersteigt.
 (4) Die Vertretungsbefugnis der Finanzprocuratur bleibt auch in den Fällen, in welchen die Vertretung der Parteien durch Rechtsanwalt geboten ist, unberührt.
 
@@ -245,16 +245,16 @@ Die Zustellung der in den §§. 18, 21 und 22 bezeichneten Schriftsätze wird vo
 (3) Die Erklärung über die ertheilte Bevollmächtigung kann vor Bezirksgerichten, wenn die Partei bei einer in der Streitsache anberaumten Tagsatzung mit dem Bevollmächtigten persönlich vor Gericht erscheint, auch zu gerichtlichem Protokoll aufgenommen werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12020162","since":"1991-01-01","amended_by":"BGBl. Nr. 474/1990"} -->
+<!-- {"label":"§ 31","id":"NOR40030162","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 31.
+**§. 31.**
 (1) Die einem Rechtsanwalt ertheilte Vollmacht zur Processführung (Processvollmacht) ermächtigt kraft Gesetzes:
 - 1. zur Anbringung und Empfangnahme der Klage und zu allen den Rechtsstreit betreffenden Processhandlungen, einschließlich derjenigen, welche durch eine Widerklage, durch eine Wiederaufnahme des Verfahrens, durch den Antrag auf einstweilige Verfügungen, oder durch eine im Sinne des §. 16 erfolgende Klageführung veranlasst werden;
 - 2. zum Abschlusse von Vergleichen über den Gegenstand des Rechtsstreites, zu Anerkenntnissen der vom Gegner behaupteten Ansprüche, sowie zu Verzichtleistungen auf die von der bevollmächtigenden Partei geltend gemachten Ansprüche;
 - 3. zur Einleitung der Execution wider den Processgegner, zur Vornahme aller im Executionsverfahren auf Seiten des Executionsführers vorkommenden Handlungen und zur Erwirkung des Sicherungsverfahrens;
 - 4. zur Empfangnahme der von dem Processgegner zu erstattenden Processkosten.
 (2) Der Rechtsanwalt kann die ihm erteilte Prozeßvollmacht für einzelne Akte oder Abschnitte des Verfahrens an einen anderen Rechtsanwalt übertragen. Inwiefern der Rechtsanwalt berechtigt ist, sich durch einen Rechtsanwaltsanwärter vertreten zu lassen, regelt die Rechtsanwaltsordnung.
-(3) Der Rechtsanwalt kann sich ferner bei der ersten Tagsatzung (§ 239) und bei den im Zwangsvollstreckungsverfahren vorkommenden Vollzugshandlungen, Tagsatzungen und Einvernehmungen durch einen bei ihm angestellten vertretungsbefugten Kanzleibeamten vertreten lassen. Wenn sich bei der ersten Tagsatzung die Notwendigkeit einer Erörterung oder Verhandlung gemäß § 239 Absatz 3, ergibt, kann der Richter die Tagsatzung nach seinem Ermessen auf Kosten des durch den Kanzleibeamten vertretenen Rechtsanwalt erstrecken. Die Vertretungsbefugnis wird vom Ausschusse der Rechtsanwaltskammer auf Antrag des Rechtsanwalts durch Ausfertigung einer Beglaubigungsurkunde gewährt. Sie kann vom Ausschusse jederzeit zurückgenommen werden.
+(3) Der Rechtsanwalt kann sich ferner bei den im Zwangsvollstreckungsverfahren vorkommenden Vollzugshandlungen, Tagsatzungen und Einvernehmungen durch einen bei ihm angestellten vertretungsbefugten Kanzleibeamten vertreten lassen. Die Vertretungsbefugnis wird vom Ausschusse der Rechtsanwaltskammer auf Antrag des Rechtsanwalts durch Ausfertigung einer Beglaubigungsurkunde gewährt. Sie kann vom Ausschusse jederzeit zurückgenommen werden.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12020163","since":"1898-01-01"} -->
@@ -349,10 +349,10 @@ Soweit dieses Gesetz nicht unterscheidet, sind dessen Bestimmungen über die Par
 (2) Dies gilt insbesondere auch von Anführungen und Beweisanbietungen, die bereits in einem von der obsiegenden Partei überreichten vorbereitenden Schriftsatze hätten angebracht werden sollen und deren späteres Vorbringen eine Verzögerung der Verhandlung oder der Erledigung des Rechtsstreites bewirkt hat.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12020176","since":"1898-01-01"} -->
+<!-- {"label":"§ 45","id":"NOR40030163","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 45.
-Hat der Beklagte durch sein Verhalten zur Erhebung der Klage nicht Veranlassung gegeben und den in der Klage erhobenen Anspruch sofort bei der ersten Tagsatzung anerkannt, so fallen die Processkosten dem Kläger zur Last. Er hat auch die dem Beklagten durch das eingeleitete gerichtliche Verfahren verursachten Kosten zu ersetzen.
+**§. 45.**
+Hat der Beklagte durch sein Verhalten zur Erhebung der Klage nicht Veranlassung gegeben und den in der Klage erhobenen Anspruch sofort bei erster Gelegenheit anerkannt, so fallen die Processkosten dem Kläger zur Last. Er hat auch die dem Beklagten durch das eingeleitete gerichtliche Verfahren verursachten Kosten zu ersetzen.
 
 ## § 45a
 <!-- {"label":"§ 45a","id":"NOR12020177","since":"1985-01-01","amended_by":"BGBl. Nr. 501/1984"} -->
@@ -462,10 +462,10 @@ Die in einem Urtheile des Processgerichtes erster Instanz oder des Berufungsgeri
 Der Beklagte kann auch dann Sicherheitsleistung verlangen, wenn der Kläger während des Rechtsstreites die Eigenschaft eines Inländers verliert oder die Voraussetzung, unter welcher der Ausländer von der Sicherheitsleistung befreit war, wegfällt und nicht ein zur Deckung ausreichender Theil des erhobenen Anspruches unbestritten ist.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12020192","since":"1898-01-01"} -->
+<!-- {"label":"§ 59","id":"NOR40030164","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 59.
-(1) Außer den beiden Fällen des §. 58 muss der Antrag auf Sicherheitsleistung für Processkosten bei sonstigem Ausschlusse in der ersten Tagsatzung und vor Einlassung in die Hauptsache gestellt werden.
+**§. 59.**
+(1) Außer den beiden Fällen des §. 58 muss der Antrag auf Sicherheitsleistung für Processkosten bei sonstigem Ausschlusse gestellt werden, bevor der Beklagte zur Sache vorbringt (§ 74) oder mündlich verhandelt.
 (2) In dem Antrage ist stets die Höhe der Sicherheitssumme anzugeben. Über den Antrag ist durch Beschluss zu entscheiden.
 
 ## § 60
@@ -520,10 +520,10 @@ geboten ist oder es nach der Lage des Falles erforderlich erscheint, die vorläu
 (3) Soweit die Verfahrenshilfe bewilligt wird, treten die Befreiungen und Rechte nach Abs. 1 mit dem Tag ein, an dem sie beantragt worden sind. Die Befreiungen nach Abs. 1 Z 1 Buchstaben b bis e können wirksam noch bis zur Entrichtung dieser Kosten und Gebühren beantragt werden.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12020198","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 65","id":"NOR40030165","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 65.
-(1) Die Verfahrenshilfe ist beim Prozeßgericht erster Instanz schriftlich oder zu Protokoll zu beantragen. Hat das Prozeßgericht seinen Sitz außerhalb des Bezirksgerichtssprengels, in dem die Partei ihren Aufenthalt hat, so kann sie den Antrag beim Bezirksgericht ihres Aufenthalts zu Protokoll erklären; im Fall des § 64 Abs. 1 Z 4 kann sie gemeinsam mit diesem Antrag die Klage, den Widerspruch gegen ein Versäumungsurteil (§§ 434, 442 a) oder den Einspruch gegen einen Zahlungsbefehl (§ 451) zu Protokoll erklären.
+**§. 65.**
+(1) Die Verfahrenshilfe ist beim Prozeßgericht erster Instanz schriftlich oder zu Protokoll zu beantragen. Hat das Prozessgericht seinen Sitz außerhalb des Bezirksgerichtssprengels, in dem die Partei ihren Aufenthalt hat, so kann sie den Antrag beim Bezirksgericht ihres Aufenthalts zu Protokoll erklären; im Fall des § 64 Abs. 1 Z 4 kann sie gemeinsam mit diesem Antrag die Klage, den Widerspruch gegen ein Versäumungsurteil oder den Einspruch gegen einen Zahlungsbefehl zu Protokoll erklären.
 (2) Über den Antrag auf Bewilligung der Verfahrenshilfe hat stets das Prozeßgericht erster Instanz zu entscheiden, auch wenn sich die Notwendigkeit hierzu erst im Verfahren vor einer höheren Instanz ergibt. Der Beschluß über den Antrag darf dem Gegner frühestens mit der Klage zugestellt werden.
 
 ## § 66
@@ -570,10 +570,10 @@ geboten ist oder es nach der Lage des Falles erforderlich erscheint, die vorläu
 (3) Einer Vertretung durch Rechtsanwälte bedürfen die Parteien bei den nach diesem Titel bei Gericht vorzunehmenden Handlungen auch im Anwaltsprozeß nicht. Rekurse gegen Beschlüsse über die Verfahrenshilfe können auch bei Gerichtshöfen mündlich zu Protokoll erklärt werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12039792","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 73","id":"NOR40030166","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
 § 73. (1) Weder der Antrag auf Bewilligung der Verfahrenshilfe noch ein anderer nach diesem Titel zulässiger Antrag berechtigt die Parteien, die Einlassung in den Rechtsstreit oder die Fortsetzung der Verhandlung zu verweigern oder die Erstreckung von Fristen oder die Verlegung von Tagsatzungen zu begehren.
-(2) Hat die beklagte Partei vor Ablauf der Frist, innerhalb deren sie den Einspruch gegen einen Zahlungsbefehl (§ 451), den Widerspruch gegen ein Versäumungsurteil (§§ 397 a, 398, 442 a) einzubringen oder die Klage zu beantworten hätte, die Bewilligung der Verfahrenshilfe einschließlich der Beigebung eines Rechtsanwalts beantragt, so beginnt die Frist zur Einbringung des Einspruchs gegen einen Zahlungsbefehl, des Widerspruchs gegen ein Versäumungsurteil oder der Klagebeantwortung frühestens mit der Zustellung des Bescheides, mit dem der Rechtsanwalt bestellt wird, beziehungsweise mit dem Eintritt der Rechtskraft des Beschlusses, mit dem die Beigebung eines Rechtsanwalts versagt wird. Der Bescheid über die Bestellung des Rechtsanwalts ist durch das Gericht zuzustellen.
+(2) Hat die beklagte Partei vor Ablauf der Frist, innerhalb deren sie die Klage zu beantworten, den Einspruch gegen einen Zahlungsbefehl, die Einwendungen im Mandatsverfahren und im Bestandverfahren oder den Widerspruch gegen ein Versäumungsurteil einzubringen hätte, die Bewilligung der Verfahrenshilfe einschließlich der Beigebung eines Rechtsanwalts beantragt, so beginnt die Frist zur Einbringung der Klagebeantwortung, des Einspruchs gegen einen Zahlungsbefehl, der Einwendungen im Mandatsverfahren und im Bestandverfahren oder des Widerspruchs gegen ein Versäumungsurteil frühestens mit der Zustellung des Bescheides, mit dem der Rechtsanwalt bestellt wird, beziehungsweise mit dem Eintritt der Rechtskraft des Beschlusses, mit dem die Beigebung eines Rechtsanwalts versagt wird. Der Bescheid über die Bestellung des Rechtsanwalts ist durch das Gericht zuzustellen.
 (3) Wird nach dem Eintritt der Rechtskraft des Beschlusses, mit dem die Beigebung eines Rechtsanwalts versagt wird, von derselben Partei neuerlich ein Antrag gestellt, ihr einen Rechtsanwalt kostenlos beizugeben, so bleibt hievon der weitere Ablauf der schon einmal nach dem Abs. 2 unterbrochenen Frist unberührt.
 
 ## § 74
@@ -1198,34 +1198,32 @@ Vor dem erkennenden Gerichte verhandeln die Parteien über den Rechtsstreit mün
 (2) Schriftstücke, auf welche in den Vorträgen Bezug genommen wird, sind nur insoweit vorzulesen, als diese Schriftstücke dem Gerichte oder dem Gegner noch nicht bekannt sind oder als es auf den wörtlichen Inhalt ankommt.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR12020311","since":"1898-01-01"} -->
+<!-- {"label":"§ 178","id":"NOR40030167","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 178.
-Jede Partei hat in ihren Vorträgen alle im einzelnen Falle zur Begründung ihrer Anträge erforderlichen thatsächlichen Umstände der Wahrheit gemäß vollständig und bestimmt anzugeben, die zur Feststellung ihrer Angaben nöthigen Beweise anzubieten, sich über die von ihrem Gegner vorgebrachten thatsächlichen Angaben und angebotenen Beweise mit Bestimmtheit zu erklären, die Ergebnisse der geführten Beweise darzulegen und sich auch über die bezüglichen Ausführungen ihres Gegners mit Bestimmtheit auszusprechen.
+**§. 178.**
+(1) Jede Partei hat in ihren Vorträgen alle im einzelnen Falle zur Begründung ihrer Anträge erforderlichen thatsächlichen Umstände der Wahrheit gemäß vollständig und bestimmt anzugeben, die zur Feststellung ihrer Angaben nöthigen Beweise anzubieten, sich über die von ihrem Gegner vorgebrachten thatsächlichen Angaben und angebotenen Beweise mit Bestimmtheit zu erklären, die Ergebnisse der geführten Beweise darzulegen und sich auch über die bezüglichen Ausführungen ihres Gegners mit Bestimmtheit auszusprechen.
+(2) Jede Partei hat ihre Vorträge so zeitgerecht und vollständig zu erstatten, dass das Verfahren möglichst rasch durchgeführt werden kann (Prozessförderungspflicht).
 
 ## § 179
-<!-- {"label":"§ 179","id":"NOR12039794","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 179","id":"NOR40030168","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 179.
-(1) Die Parteien können bis zum Schlusse der mündlichen Verhandlung neue auf den Gegenstand dieser Verhandlung bezügliche thatsächliche Behauptungen und Beweismittel vorbringen. Solches Vorbringen kann jedoch vom Gericht auf Antrag oder von Amts wegen als unstatthaft erklärt werden, wenn bei sorgfältiger Berücksichtigung aller Umstände kein vernünftiger Zweifel darüber besteht, daß durch die neuen Angaben und Beweise der Prozeß verschleppt werden soll, und die Zulassung des Vorbringens beziehungsweise der Beweise die Erledigung des Prozesses erheblich verzögern würde.
-(2) Dafern hiebei auch dem nicht berufsmäßigen Parteienvertreter ein grobes Verschulden zur Last fällt, kann außerdem gegen denselben eine Ordnungsstrafe verhängt werden.
+§ 179. Die Parteien können bis zum Schluss der mündlichen Verhandlung neue auf den Gegenstand dieser Verhandlung bezügliche tatsächliche Behauptungen und Beweismittel vorbringen. Solches Vorbringen kann jedoch vom Gericht auf Antrag oder von Amts wegen zurückgewiesen werden, wenn es, insbesondere im Hinblick auf die Erörterung des Sach- und Rechtsvorbringens (§ 182a), grob schuldhaft nicht früher vorgebracht wurde und seine Zulassung die Erledigung des Verfahrens erheblich verzögern würde. Gegen den Beschluss ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 180
-<!-- {"label":"§ 180","id":"NOR12020313","since":"1898-01-01"} -->
+<!-- {"label":"§ 180","id":"NOR40030169","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Processleitung.
-1. Durch den Vorsitzenden.
-§. 180.
-(1) Die mündliche Verhandlung wird bei Gerichtshöfen von dem Vorsitzenden des Senates, dem die Rechtssache zugewiesen ist, geleitet.
-(2) Der Vorsitzende eröffnet, leitet und schließt die Verhandlung, er ertheilt das Wort und kann es demjenigen entziehen, der seinen Anordnungen nicht Folge leistet, er vernimmt die Personen, welche zum Zwecke der Beweisführung auszusagen haben, und verkündet die Entscheidungen des Senates.
+**Processleitung.**
+**1. Durch den Vorsitzenden.**
+**§. 180.**
+(1) Der Vorsitzende eröffnet, leitet und schließt die Verhandlung, er erteilt das Wort und kann es demjenigen entziehen, der seinen Anordnungen nicht Folge leistet, er vernimmt die Personen, die zum Zweck der Beweisführung auszusagen haben, und verkündet die Entscheidung des Senates.
+(2) Der Vorsitzende kann den Parteien auftragen, binnen einer ihnen gleichzeitig zu setzenden Frist Vorbringen zu erstatten, die als Beweismittel zu benützenden Urkunden und Augenscheinsgegenstände bei Gericht zu erlegen und den Vor- und Familiennamen sowie die Anschrift einzuvernehmender Zeugen bekannt zu geben. Kommt die Partei einem solchen Auftrag ohne genügende Entschuldigung nicht fristgerecht nach, so kann dieses Vorbringen auf Antrag oder von Amts wegen zurückgewiesen oder die Unterlassung im Sinne des § 381 gewürdigt werden.
 (3) Der Vorsitzende hat dafür Sorge zu tragen, dass die Sache erschöpfende Erörterung finde, die Verhandlung aber auch nicht durch Weitläufigkeit und unerhebliche Nebenverhandlungen ausgedehnt und, soweit thunlich, ohne Unterbrechung zu Ende geführt werde.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR12020314","since":"1898-01-01"} -->
+<!-- {"label":"§ 181","id":"NOR40030171","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 181.
-(1) Wenn die Fortsetzung einer bereits begonnenen Verhandlung auf eine spätere Tagsatzung verlegt werden muss, hat der Vorsitzende nicht nur, sofern dies möglich ist, die neue Tagsatzung sofort zu bestimmen, sondern zugleich von amtswegen alle Verfügungen zu treffen, welche erforderlich sind, um die Streitsache bei der nächsten Tagsatzung erledigen zu können. Vor Erlassung solcher Verfügungen kann der Vorsitzende, wenn es ihm nöthig scheint, eine Beschlussfassung des Senates einholen.
-(2) Es kann insbesondere den Parteien aufgetragen werden, binnen einer ihnen gleichzeitig zu bestimmenden Frist die als Beweismittel zu benützenden Urkunden zur Einsicht für den Gegner bei Gericht zu erlegen, und Namen und Wohnort einzuvernehmender Zeugen bekanntzugeben. Wenn die Partei einem solchen Auftrage in der Absicht, den Process zu verschleppen, nicht nachkommt und die geforderten Beweismittel erst bei der fortgesetzten mündlichen Verhandlung vorbringt, so kann dieses Vorbringen vom Senate auf Antrag oder von amtswegen als unstatthaft erklärt werden, falls durch dasselbe die Fortführung der Verhandlung verzögert würde.
+**§. 181.**
+Wenn die Fortsetzung einer bereits begonnenen Verhandlung auf eine spätere Tagsatzung verlegt werden muss, hat der Vorsitzende nicht nur, sofern dies möglich ist, die neue Tagsatzung sofort zu bestimmen, sondern zugleich von amtswegen alle Verfügungen zu treffen, welche erforderlich sind, um die Streitsache bei der nächsten Tagsatzung erledigen zu können. Vor Erlassung solcher Verfügungen kann der Vorsitzende, wenn es ihm nöthig scheint, eine Beschlussfassung des Senates einholen.
 
 ## § 182
 <!-- {"label":"§ 182","id":"NOR12039795","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
@@ -1235,17 +1233,22 @@ Processleitung.
 (2) Wenn eine Partei in ihrem Vortrage von dem Inhalte eines von ihr überreichten vorbereitenden Schriftsatze abweicht oder wenn die Vorträge der Parteien mit sonstigen von amtswegen zu berücksichtigenden Processacten nicht im Einklange stehen, hat der Vorsitzende darauf aufmerksam zu machen. Ebenso hat er die Bedenken hervorzuheben, welche in Ansehung der von amtswegen zu berücksichtigenden Punkte obwalten. Bei Bedenken gegen das Vorliegen der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit hat er den Parteien vor einer Entscheidung hierüber die Gelegenheit zu einer Heilung nach § 104 JN beziehungsweise zu einem Antrag auf Überweisung der Rechtssache an das zuständige Gericht (§ 261 Abs. 6) zu geben.
 (3) Außer dem Vorsitzenden können auch die anderen Mitglieder des Senates an die Parteien die zur Ermittlung des Streitverhältnisses und zur Feststellung des Thatbestandes geeigneten Fragen richten.
 
-## § 183
-<!-- {"label":"§ 183","id":"NOR12020316","since":"1922-01-13","amended_by":"BGBl. Nr. 743/1921"} -->
+## § 182a
+<!-- {"label":"§ 182a","id":"NOR40030173","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 183.
+§ 182a. Das Gericht hat das Sach- und Rechtsvorbringen der Parteien mit diesen zu erörtern. Außer in Nebenansprüchen darf das Gericht seine Entscheidung auf rechtliche Gesichtspunkte, die eine Partei erkennbar übersehen oder für unerheblich gehalten hat, nur stützen, wenn es diese mit den Parteien erörtert (§ 182) und ihnen Gelegenheit zur Äußerung gegeben hat.
+
+## § 183
+<!-- {"label":"§ 183","id":"NOR40030175","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+
+**§. 183.**
 (1) Behufs Erfüllung der dem Vorsitzenden nach §. 182 obliegenden Verpflichtungen kann der Vorsitzende insbesondere:
 - 1. die Parteien zum persönlichen Erscheinen bei der mündlichen Verhandlung auffordern;
 - 2. verfügen, dass die Parteien in ihren Händen befindliche Urkunden, auf welche sich die eine oder die andere berufen hat, Acten, Auskunftssachen oder Augenscheinsgegenstände, ferner Stammbäume, Pläne, Risse und sonstige Zeichnungen und Zusammenstellungen vorlegen und eine bestimmte Zeit bei Gericht belassen;
 - 3. die Herbeischaffung der bei einer öffentlichen Behörde oder bei einem Notar verwahrten Urkunden, auf welche sich eine der Parteien bezogen hat, der Auskunftssachen und Augenscheinsgegenstände veranlassen;
 - 4. die Vornahme eines Augenscheines unter Zuziehung der Parteien und die Begutachtung durch Sachverständige anordnen, sowie Personen, von denen nach der Klage oder dem Gange der Verhandlung Aufklärung über erhebliche Tatsachen zu erwarten ist, als Zeugen laden oder, falls bereits eine Tagsatzung zur mündlichen Streitverhandlung abgehalten wurde, durch den ersuchten Richter unter Zuziehung der Parteien vernehmen lassen.
 (2) Diese Verfügungen können jedoch vom Vorsitzenden in Ansehung von Urkunden und Zeugen nicht getroffen werden, wenn sich beide Parteien dagegen erklären.
-(3) Solche Erhebungen können selbst vor Beginn der mündlichen Verhandlung angeordnet werden, wenn zu besorgen ist, dass sich andernfalls für die Entscheidung wichtige Umstände nicht mehr feststellen ließen oder ein Beweismittel später nicht mehr oder doch nur unter erheblich schwereren Bedingungen benützt werden könnte.
+(3) Solche Erhebungen können selbst vor Beginn der mündlichen Verhandlung angeordnet werden.
 
 ## § 184
 <!-- {"label":"§ 184","id":"NOR12020317","since":"1898-01-01"} -->
@@ -1263,11 +1266,11 @@ Processleitung.
 (2) Die vorstehenden Bestimmungen haben auch dann sinngemäße Anwendung zu finden, wenn der Bevollmächtigte einer Partei einer verständlichen Äußerung über den Gegenstand des Rechtsstreites oder der mündlichen Verhandlung unfähig ist und entweder die Partei selbst nicht anwesend ist oder die Verhandlung mit ihr mit Rücksicht auf die Bestimmungen des §. 27, Absatz 1, nicht durchgeführt werden kann.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR12020319","since":"1898-01-01"} -->
+<!-- {"label":"§ 186","id":"NOR40030176","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 186.
+**§. 186.**
 (1) Wird eine auf die Processleitung bezügliche Anordnung des Vorsitzenden oder eine vom Vorsitzenden oder einem Mitgliede des Senates gestellte Frage von einer der an der Verhandlung betheiligten Personen als unzulässig bestritten, so entscheidet über solchen Widerspruch der Senat.
-(2) Gegen die Entscheidung des Senates ist ein abgesondertes Rechtsmittel nicht zulässig. Gleiches gilt von den gemäß §§. 179, Absatz 1, 181, Absatz 2, und 184, Absatz 2, ergehenden Entscheidungen des Senates.
+(2) Gegen die Entscheidung des Senates ist ein abgesondertes Rechtsmittel nicht zulässig. Gleiches gilt von den gemäß §§ 180 Abs. 2 und 184 Abs. 2, ergehenden Entscheidungen des Senates.
 
 ## § 187
 <!-- {"label":"§ 187","id":"NOR12020320","since":"1922-01-13","amended_by":"BGBl. Nr. 743/1921"} -->
@@ -1314,13 +1317,13 @@ Der Senat kann anordnen, dass über mehrere in derselben Klage erhobene Ansprüc
 (2) Die nach §§. 187 bis 191 erlassenen Anordnungen können, soweit sie nicht eine Unterbrechung des Verfahrens verfügen, durch ein Rechtsmittel nicht angefochten werden.
 
 ## § 193
-<!-- {"label":"§ 193","id":"NOR12020326","since":"1898-01-01"} -->
+<!-- {"label":"§ 193","id":"NOR40030178","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Schluss der Verhandlung.
-§. 193.
+**Schluss der Verhandlung.**
+**§. 193.**
 (1) Der Vorsitzende hat die Verhandlung für geschlossen zu erklären, wenn der Senat die Streitsache oder den abgesondert zu erledigenden Antrag, über welchen die Verhandlung stattfindet, als vollständig erörtert und auf Grund der aufgenommenen Beweise zur Entscheidung reif erachtet.
 (2) Die Verhandlung ist bis zur Verkündung ihres Schlusses als ein Ganzes anzusehen.
-(3) Die Verhandlung kann auch vor Aufnahme aller zugelassenen Beweise für geschlossen erklärt werden, wenn nur mehr die durch einen ersuchten Richter zu bewirkende Aufnahme einzelner Beweise aussteht und entweder beide Parteien auf die Verhandlung über das Ergebnis dieser Beweisaufnahme verzichten, oder der Senat eine solche Verhandlung für entbehrlich hält. In diesem Falle ist nach Einlangen der Beweisaufnahme-Acten ohne neuerliche Anordnung einer mündlichen Verhandlung die Entscheidung vom Gerichte zu fällen.
+(3) Die Verhandlung kann auch vor Aufnahme aller zugelassenen Beweise für geschlossen erklärt werden, wenn nur mehr die außerhalb der Verhandlung zu bewirkende Aufnahme einzelner Beweise aussteht und entweder beide Parteien auf die Verhandlung über das Ergebnis dieser Beweisaufnahme verzichten, oder der Senat eine solche Verhandlung für entbehrlich hält. In diesem Falle ist nach Einlangen der Beweisergebnisse oder, wenn die Beweisaufnahme infolge Säumnis der Partei unterblieben ist, ohne neuerliche Anordnung einer mündlichen Verhandlung die Entscheidung vom Gerichte zu fällen.
 
 ## § 194
 <!-- {"label":"§ 194","id":"NOR12020327","since":"1898-01-01"} -->
@@ -1329,10 +1332,10 @@ Schluss der Verhandlung.
 Der Senat kann die Wiedereröffnung einer bereits geschlossenen Verhandlung anordnen, wenn sich zum Zwecke der Entscheidung eine Aufklärung oder Ergänzung des Vorgebrachten oder die Erörterung über den Beweis einer Thatsache als nothwendig zeigt, welche der Senat erst nach Schluss der Verhandlung als beweisbedürftig erkannt hat, ferner wenn der Senat im Falle des §. 193 Absatz 3, nach Einlangen der Beweisaufnahmeacten mit Rücksicht auf die Ergebnisse der Beweisaufnahme oder auf die von den Parteien bei der Beweisaufnahme abgegebenen Erklärungen eine weitere Verhandlung für nothwendig hält.
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR12020328","since":"1898-01-01"} -->
+<!-- {"label":"§ 195","id":"NOR40030180","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 195.
-Die in den §§. 180 bis 194 dem Vorsitzenden des Senates und dem Senate beigelegten Befugnisse kommen im Verfahren vor Bezirksgerichten dem Einzelrichter zu, vor welchem die mündliche Verhandlung stattfindet.
+**§. 195.**
+Die in den §§. 180 bis 194 dem Vorsitzenden des Senates und dem Senate beigelegten Befugnisse kommen im Verfahren vor dem Einzelrichter diesem zu.
 
 ## § 196
 <!-- {"label":"§ 196","id":"NOR12020329","since":"1898-01-01"} -->
@@ -1352,12 +1355,12 @@ Die in den §§. 180 bis 194 dem Vorsitzenden des Senates und dem Senate beigele
 Bei Verhandlungen vor Gerichtshöfen hat der Vorsitzende des Senates für die Aufrechthaltung der Ordnung bei der mündlichen Verhandlung zu sorgen. Er ist berechtigt, Personen, welche durch unangemessenes Betragen die Verhandlung stören, zur Ordnung zu ermahnen und die zur Aufrechthaltung der Ordnung nöthigen Verfügungen zu treffen.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR12020331","since":"1898-01-01"} -->
+<!-- {"label":"§ 198","id":"NOR40030181","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 198.
+**§. 198.**
 (1) Äußerungen des Beifalles und der Missbilligung sind untersagt.
 (2) Wer sich trotz Ermahnung einer Störung der Verhandlung schuldig macht, kann von der Verhandlung entfernt werden. Die Entfernung einer an der Verhandlung betheiligten Person kann erst nach vorausgegangener Androhung und Erinnerung an die Rechtsfolgen einer solchen Maßregel angeordnet werden.
-(3) Die Partei muss insbesondere auf die Möglichkeit aufmerksam gemacht werden, dass infolge ihrer Entfernung gegen sie ein Versäumungsurtheil erlassen oder das Urtheil in Gemäßheit des §. 399 gefällt werden kann.
+(3) Die Partei muss insbesondere auf die Möglichkeit aufmerksam gemacht werden, dass infolge ihrer Entfernung gegen sie ein Versäumungsurtheil erlassen werden kann.
 (4) Wenn eine an der Verhandlung betheiligte Person entfernt wurde, kann auf Antrag gegen sie in gleicher Weise verfahren werden, als wenn sie sich freiwillig entfernt hätte.
 
 ## § 199
@@ -1397,42 +1400,36 @@ Vergleich.
 (1) Das Gericht kann bei der mündlichen Verhandlung in jeder Lage der Sache auf Antrag oder von amtswegen eine gütliche Beilegung des Rechtsstreites oder die Herbeiführung eines Vergleiches über einzelne Streitpunkte versuchen. Kommt ein Vergleich zustande, so ist dessen Inhalt auf Antrag ins Verhandlungsprotokoll einzutragen.
 (2) Zum Zwecke des Vergleichsversuches oder der Aufnahme des Vergleiches können die Parteien, sofern sie zustimmen, vor einen beauftragten oder ersuchten Richter verwiesen werden. Inwiefern wegen Vergleichsvorschlägen oder anhängiger Vergleichsverhandlungen die Aufnahme oder Fortführung der Verhandlung aufgeschoben werden könne, ist nach den Bestimmungen der §§. 128 und 134 zu beurtheilen.
 
-## § 205
-<!-- {"label":"§ 205","id":"NOR12020338","since":"1898-01-01"} -->
-
-§. 205.
-(1) In einem gerichtlichen Vergleiche kann die Anerkennung eines Rechtsverhältnisses oder die Übernahme der Verbindlichkeit zu einer Leistung, Duldung oder Unterlassung von der Ablegung eines vereinbarten Eides abhängig gemacht werden. Der Eid darf nur streitige Thatsachen zum Gegenstande haben.
-(2) Im Vergleiche muss die Tagsatzung, bei welcher der Eid abzulegen ist, oder doch die Frist bestimmt werden, innerhalb welcher die eidespflichtige Partei um Bestimmung dieser Tagsatzung einzuschreiten hat. Die Ablegung des Eides erfolgt vor dem richterlichen Beamten, welcher vom Vorsteher des im Vergleiche genannten Gerichtes mit der Abnahme des Eides beauftragt wird.
-
 ## § 206
-<!-- {"label":"§ 206","id":"NOR12020339","since":"1898-01-01"} -->
+<!-- {"label":"§ 206","id":"NOR40030188","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 206.
-Den Parteien sind auf ihr Verlangen und auf ihre Kosten Ausfertigungen des Vergleichsprotokolles oder des den Vergleich enthaltenden Verhandlungsprotokolles zu ertheilen. Ebenso ist, wenn ein durch Vergleich vereinbarter Eid abgelegt wurde, der darum ansuchenden Partei eine Abschrift des über die Eidesablegung aufgenommenen Protokolles zu ertheilen.
+**§. 206.**
+Den Parteien sind auf ihr Verlangen und auf ihre Kosten Ausfertigungen des Vergleichsprotokolles oder des den Vergleich enthaltenden Verhandlungsprotokolles zu ertheilen.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR12020340","since":"1942-06-01","amended_by":"dRGBl. I S 333/1942"} -->
+<!-- {"label":"§ 207","id":"NOR40030190","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Fünfter Titel.
-Protokolle.
-Verhandlungsprotokolle.
-§. 207.
+**Fünfter Titel.**
+**Protokolle.**
+**Verhandlungsprotokolle.**
+**§. 207.**
 (1) Über jede mündliche Verhandlung vor Gericht ist ein Protokoll (Verhandlungsprotokoll) aufzunehmen. Dasselbe hat außer den durch das Gesetz im einzelnen angeordneten Aufzeichnungen und Angaben zu enthalten:
 - 1. die Benennung des Gerichtes, die Namen der Richter, des Schriftführers, und wenn ein Dolmetsch zugezogen wird, dessen Namen; die Angabe von Zeit und Ort der Verhandlung, und bei einer Verhandlung vor dem erkennenden Gerichte die Angabe, ob die Verhandlung öffentlich gepflogen wurde oder die Öffentlichkeit ausgeschlossen war;
 - 2. die Namen der Parteien und ihrer Vertreter, sowie die kurze Bezeichnung des Streitgegenstandes;
 - 3. die Benennung der Personen, welche als Parteien oder als deren Vertreter oder Bevollmächtigte zur Verhandlung erschienen sind.
-(2) Bei ersten Tagsatzungen oder Streitverhandlungen, bei denen ein durch Urteilsvermerk (§ 418 Absatz 1) beurkundetes Versäumungsurteil gefällt wird, wird das Verhandlungsprotokoll durch den Urteilsvermerk ersetzt. Der Kläger kann gegen die Angaben des Urteilsvermerks Widerspruch im Sinne des § 212 einlegen.
+(2) Bei Streitverhandlungen, bei denen ein durch Urteilsvermerk (§ 418 Absatz 1) beurkundetes Versäumungsurteil gefällt wird, wird das Verhandlungsprotokoll durch den Urteilsvermerk ersetzt. Der Kläger kann gegen die Angaben des Urteilsvermerks Widerspruch im Sinne des § 212 einlegen.
 (3) Der Vorsitzende kann von der Beiziehung eines Schriftführers absehen und die diesem zugewiesenen Aufgaben einem Mitglied des Senats übertragen oder selbst besorgen.
 
 ## § 208
-<!-- {"label":"§ 208","id":"NOR12020341","since":"1898-01-01"} -->
+<!-- {"label":"§ 208","id":"NOR40030193","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 208.
+**§. 208.**
 (1) Durch die Aufnahme in das Verhandlungsprotokoll sind festzustellen:
 - 1. die Parteierklärungen, welche eine Einschränkung oder Abänderung des Klagebegehrens, eine ausdrückliche Anerkennung einer Schuld oder eines Theiles derselben oder Verzichtleistungen auf den geltend gemachten Anspruch oder einen Theil desselben oder auf Rechtsmittel enthalten, sowie Erklärungen über die beantragte eidliche Vernehmung einer Partei;
-- 2. die während der Verhandlung von den Parteien gestellten Anträge, welchen vom Gerichte nicht stattgegeben wurde oder die bis zum Schlusse der Tagsatzung von den Parteien nicht zurückgezogenen (Anm.: Richtig: zurückgezogen) worden sind, insoweit dieselben die Hauptsache betreffen, oder für den Gang oder die Entscheidung des Processes von Erheblichkeit sind;
+- 2. die während der Verhandlung von den Parteien gestellten Anträge, welchen vom Gerichte nicht stattgegeben wurde oder die bis zum Schlusse der Tagsatzung von den Parteien nicht zurückgezogenen (Anm.: richtig: zurückgezogen) worden sind, insoweit dieselben die Hauptsache betreffen, oder für den Gang oder die Entscheidung des Processes von Erheblichkeit sind;
+- 2a. der wesentliche Inhalt der Erörterung des Sach- und Rechtsvorbringens sowie der wesentliche Inhalt des Prozessprogramms;
 - 3. die bei der Verhandlung gefällten und verkündeten gerichtlichen Entscheidungen, sowie jene Anordnungen und Verfügungen des Vorsitzenden, wider welche ein Rechtsmittel zulässig ist.
-(2) Die unter Z. 1 und 2 erwähnten Erklärungen und Anträge können auch in besonderen Schriftstücken dem Protokolle als Anlagen beigefügt werden. In diesem Falle hat deren Feststellung durch das Verhandlungsprotokoll zu unterbleiben.
+(2) Die unter Z 1 und 2 erwähnten Erklärungen und Anträge können auch in besonderen Schriftstücken dem Protokolle als Anlagen beigefügt werden. In diesem Falle hat deren Feststellung durch das Verhandlungsprotokoll zu unterbleiben.
 (3) Gleiches gilt hinsichtlich der verkündeten gerichtlichen Entscheidungen, wenn dieselben gleichzeitig mit der Verkündung in schriftlicher Fassung dem Protokolle beigelegt werden.
 
 ## § 209
@@ -1446,10 +1443,10 @@ Verhandlungsprotokolle.
 (5) Das Gericht kann anordnen, daß das Protokoll oder Teile davon vom Schriftführer nach den Angaben des Vorsitzenden (Diktat) in Kurzschrift aufgenommen werden.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR12020343","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 210","id":"NOR40030194","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 210.
-(1) Bei Angabe des Inhaltes des tatsächlichen Vorbringens und der Beweisanbote ist nach Tunlichkeit auf die vorbereitenden Schriftsätze sowie auf die Darstellung des Sachverhaltes in einer Ausfertigung des Beweisbeschlusses Bezug zu nehmen; soweit vorbereitende Schriftsätze vorliegen, genügt es, wenn alle erheblichen Abweichungen des mündlichen Vorbringens protokolliert werden.
+**§. 210.**
+(1) Bei Angabe des Inhaltes des tatsächlichen Vorbringens und der Beweisanbote ist nach Tunlichkeit auf die vorbereitenden Schriftsätze Bezug zu nehmen; soweit vorbereitende Schriftsätze vorliegen, genügt es, wenn alle erheblichen Abweichungen des mündlichen Vorbringens protokolliert werden.
 (2) Eine Protokollirung der einzelnen Parteivorträge ist unstatthaft. Entwürfe zu Verhandlungsprotokollen dürfen nicht angenommen werden.
 (3) Die Weigerung der Parteien, am Protokollirungsacte theilzunehmen, hindert die Vornahme der Beurkundung nicht.
 
@@ -1534,38 +1531,38 @@ Jede Partei kann zur Begründung ihrer Anträge auch auf die ihr auf Veranlassun
 (3) Die von einer Partei dem Gerichte übergebenen Schriftstücke sind dieser Partei auf ihr Begehren wieder auszufolgen, wenn der Zweck der Aufbewahrung entfallen ist.
 
 ## § 220
-<!-- {"label":"§ 220","id":"NOR40023248","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 220","id":"NOR40030196","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
 Siebenter Titel.
 Strafen.
 §. 220.
 (1) Eine Ordnungsstrafe darf den Betrag von 1 450 Euro, eine Mutwillensstrafe den Betrag von 2 900 Euro nicht übersteigen.
-(2) Die nach den Bestimmungen dieses Gesetzes gegen eine Person verhängten Geldstrafen fließen dem Armenfonde des Ortes zu, in welchem diese Person ihren Wohnsitz hat; wenn aber ein solcher Wohnsitz im Geltungsgebiete dieses Gesetzes nicht begründet oder nicht bekannt ist, dem Armenfonde des Ortes, in welchem das Gericht seinen Sitz hat, das die Strafe verhängt.
+(2) Die nach den Bestimmungen dieses Gesetzes gegen eine Person verhängten Geldstrafen fließen dem Bund zu.
 (3) (Anm.: aufgehoben durch BGBl. I Nr. 98/2001)
 (4) Strafverfügungen sind von amtswegen zu vollziehen.
 
 ## § 221
-<!-- {"label":"§ 221","id":"NOR12020355","since":"1967-07-01","amended_by":"BGBl. Nr. 193/1967"} -->
+<!-- {"label":"§ 221","id":"NOR40030198","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
 Achter Titel.
-Sonntagsruhe und Gerichtsferien.
+Sonntagsruhe und verhandlungsfreie Zeit
 §. 221.
 (1) An Samstagen, Sonntagen und gesetzlichen Feiertagen dürfen Tagsatzungen nicht abgehalten werden.
 (2) Welche Tage im Sinne dieses Gesetzes als Feiertage zu gelten haben, wird durch Verordnung bestimmt.
 
 ## § 222
-<!-- {"label":"§ 222","id":"NOR12020356","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 222","id":"NOR40030200","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§ 222. Die Gerichtsferien dauern vom 15. Juli bis 25. August und vom 24. Dezember bis 6. Jänner.
+§222. Die Zeit vom 15.Juli bis 25.August und vom 24.Dezember bis 6.Jänner ist verhandlungsfrei
 
 ## § 223
-<!-- {"label":"§ 223","id":"NOR12020357","since":"1987-01-01","amended_by":"BGBl. Nr. 104/1985"} -->
+<!-- {"label":"§ 223","id":"NOR40030202","since":"2003-01-01"} -->
 
-§ 223. (1) Während der Gerichtsferien werden nur in Ferialsachen Tagsatzungen abgehalten. In anderen Sachen dürfen nur erste Tagsatzungen abgehalten und die im § 239 bezeichneten Prozeßhandlungen vorgenommen werden; andere Tagsatzungen dürfen in solchen Sachen nur mit Zustimmung beider Parteien abgehalten werden.
-(2) Auf das Wiedereinsetzungsverfahren, das Verfahren zur Sicherung von Beweisen und das Exekutionsverfahren mit Einschluß der Verhandlung über die Meistbotverteilung haben die Gerichtsferien keinen Einfluß.
+§223. (1) Während der verhandlungsfreien Zeit werden nur in Ferialsachen Tagsatzungen abgehalten. In anderen Sachen dürfen Tagsatzungen nur mit Zustimmung beider Parteien abgehalten werden.
+(2) Auf das Wiedereinsetzungsverfahren, das Verfahren zur Sicherung von Beweisen und das Exekutionsverfahren mit Einschluß der Verhandlung über die Meistbotverteilung hat die verhandlungsfreie Zeit keinen Einfluß.
 
 ## § 224
-<!-- {"label":"§ 224","id":"NOR12020358","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 224","id":"NOR40030205","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
 § 224. (1) Ferialsachen sind:
 - 1. Wechselstreitigkeiten;
@@ -1574,14 +1571,13 @@ Sonntagsruhe und Gerichtsferien.
 - 4. Streitigkeiten über die Vaterschaft zu einem unehelichen Kind und über die dessen Vater der Mutter und dem Kind gegenüber gesetzlich obliegenden Pflichten und sonstige Streitigkeiten über den aus dem Gesetz gebührenden Unterhalt;
 - 5. die in den §§ 35 bis 37 EO bezeichneten Streitigkeiten;
 - 6. Anträge auf Bewilligung, Einschränkung oder Aufhebung von einstweiligen Verfügungen.
-(2) Der Vorsitzende des Senates oder der Einzelrichter, dem eine Rechtssache zugewiesen ist, kann andere als die im Abs. 1 genannten Sachen auf Antrag einer Partei zur Ferialsache erklären, wenn es ihre Dringlichkeit erfordert. Der Ausspruch, durch den eine Sache zur Ferialsache erklärt wird, bezieht sich immer nur auf die schon laufenden, wenn er jedoch außerhalb der Gerichtsferien gefaßt wird, auf die nächstfolgenden Gerichtsferien. Der Beschluß, mit dem eine Sache zur Ferialsache erklärt oder mit dem ein darauf hinzielender Antrag abgewiesen wird, kann durch ein Rechtsmittel nicht angefochten werden.
+(2) Der Vorsitzende des Senates oder der Einzelrichter, dem eine Rechtssache zugewiesen ist, kann andere als die im Abs. 1 genannten Sachen auf Antrag einer Partei zur Ferialsache erklären, wenn es ihre Dringlichkeit erfordert. Der Ausspruch, durch den eine Sache zur Ferialsache erklärt wird, bezieht sich immer nur auf die schon laufende, wenn er jedoch außerhalb der verhandlungsfreien Zeit gefasst wird, auf die nächstfolgende verhandlungsfreie Zeit. Der Beschluß, mit dem eine Sache zur Ferialsache erklärt oder mit dem ein darauf hinzielender Antrag abgewiesen wird, kann durch ein Rechtsmittel nicht angefochten werden.
 
 ## § 225
-<!-- {"label":"§ 225","id":"NOR12020359","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 225","id":"NOR40030207","since":"2003-01-01"} -->
 
-§. 225.
-(1) Fällt der Anfang der Gerichtsferien in den Lauf einer Frist oder der Beginn der Frist in die Gerichtsferien, so wird die Frist um die ganze Dauer oder um den bei ihrem Beginn noch übrigen Teil der Gerichtsferien verlängert.
-(2) Auf den Anfang und den Ablauf von Fristen in Ferialsachen, der Notfristen im Rechtsmittelverfahren gegen Versäumungs- und Anerkenntnisurteile, der Frist zur Erhebung des Widerspruchs gegen ein Versäumungsurteil, der Frist zum Einspruch gegen einen bedingten Zahlungsbefehl (§ 451) sowie der Frist zur Erhebung von Einwendungen im Mandatsverfahren (§§ 548 ff.) und im Bestandverfahren (§§ 560 ff.) haben die Gerichtsferien keinen Einfluß.
+§225. (1) Fällt der Anfang der verhandlungsfreien Zeit in den Lauf einer Frist oder der Beginn der Frist in die verhandlungsfreie Zeit, so wird die Frist um die ganze Dauer oder um den bei ihrem Beginn noch übrigen Teil der verhandlungsfreien Zeit verlängert.
+(2) Auf den Anfang und den Ablauf von Fristen in Ferialsachen, der Notfristen im Rechtsmittelverfahren gegen Versäumungs- und Anerkenntnisurteile, der Frist zur Erhebung des Widerspruchs gegen ein Versäumungsurteil, der Frist zum Einspruch gegen einen bedingten Zahlungsbefehl, der Frist zur Klagebeantwortung sowie der Frist zur Erhebung von Einwendungen im Mandatsverfahren und im Bestandverfahren hat die verhandlungsfreie Zeit keinen Einfluss.
 
 ## § 226
 <!-- {"label":"§ 226","id":"NOR12020360","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -1614,34 +1610,28 @@ Sonntagsruhe und Gerichtsferien.
 Es kann auf Feststellung des Bestehens oder Nichtbestehens eines Rechtsverhältnisses oder Rechtes, auf Anerkennung der Echtheit einer Urkunde oder Feststellung der Unechtheit derselben Klage erhoben werden, wenn der Kläger ein rechtliches Interesse daran hat, dass jenes Rechtsverhältnis oder Recht oder die Urkundenechtheit durch eine gerichtliche Entscheidung alsbald festgestellt werde.
 
 ## § 229
-<!-- {"label":"§ 229","id":"NOR12020363","since":"1898-01-01"} -->
+<!-- {"label":"§ 229","id":"NOR40030210","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 229.
+**§. 229.**
 (1) Schon in der Klage kann der Antrag gestellt werden:
-- 1. dass dem Beklagten bei der Ladung zur ersten Tagsatzung oder bei der Ladung zur mündlichen Streitverhandlung aufgetragen werde, gewisse genau zu bezeichnende, dem Kläger zu einer Beweisführung nöthig scheinende und im Besitze des Beklagten befindliche Urkunden, Auskunftssachen oder in Augenschein zu nehmende Gegenstände zur Verhandlung mitzubringen;
-- 2. dass das Erforderliche verfügt werde, damit die für eine Beweisführung voraussichtlich nöthigen, bei einer öffentlichen Behörde oder bei einem Notar verwahrten Urkunden, Auskunftssachen oder Augenscheinsgegenstände, die gleichfalls genau zu bezeichnen sind, zur ersten Tagsatzung oder zur mündlichen Streitverhandlung rechtzeitig herbeigeschafft werden;
-- 3. dass die zur Bewahrheitung thatsächlicher Behauptungen in der Klage namhaft gemachten Zeugen zur ersten Tagsatzung oder zur mündlichen Streitverhandlung geladen werden.
-(2) Dem unter Z. 2 erwähnten Antrage ist nur dann stattzugeben, wenn sich die Partei die betreffenden Urkunden, Auskunftssachen oder Augenscheinsgegenstände nach den bestehenden gesetzlichen Vorschriften ohne Mitwirkung des Gerichtes nicht zu verschaffen vermag, oder wenn ihr deren Ausfolgung von der Behörde oder dem Notar in ungerechtfertigter Weise verweigert wurde.
-(3) In Bezug auf Beweismittel, welche sich auf andere als die der ersten Tagsatzung vorbehaltenen Fragen beziehen, kann bei Anberaumung der ersten Tagsatzung eine Verfügung nicht getroffen werden.
+- 1. dass dem Beklagten mit dem Auftrag zur Beantwortung der Klage oder bei der Ladung zur vorbereitenden Tagsatzung aufgetragen werde, gewisse genau zu bezeichnende, dem Kläger zu einer Beweisführung nöthig scheinende und im Besitze des Beklagten befindliche Urkunden, Auskunftssachen oder in Augenschein zu nehmende Gegenstände dem Gericht rechtzeitig vor der Verhandlung vorzulegen oder zur Verhandlung mitzubringen;
+- 2. dass das Erforderliche verfügt werde, damit die für eine Beweisführung voraussichtlich nöthigen, bei einer öffentlichen Behörde oder bei einem Notar verwahrten Urkunden, Auskunftssachen oder Augenscheinsgegenstände, die gleichfalls genau zu bezeichnen sind, zur mündlichen Streitverhandlung rechtzeitig herbeigeschafft werden;
+- 3. dass die zur Bewahrheitung thatsächlicher Behauptungen in der Klage namhaft gemachten Zeugen zur mündlichen Streitverhandlung geladen werden.
+(2) Dem unter Z 2 erwähnten Antrage ist nur dann stattzugeben, wenn sich die Partei die betreffenden Urkunden, Auskunftssachen oder Augenscheinsgegenstände nach den bestehenden gesetzlichen Vorschriften ohne Mitwirkung des Gerichtes nicht zu verschaffen vermag, oder wenn ihr deren Ausfolgung von der Behörde oder dem Notar in ungerechtfertigter Weise verweigert wurde.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 76/2002)
 
 ## § 230
-<!-- {"label":"§ 230","id":"NOR12039796","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 230","id":"NOR40030213","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 230.
-(1) Auf Grund der Klage hat der Vorsitzende des Senates, welchem die Rechtssache zugewiesen ist, eine Tagsatzung zur mündlichen Verhandlung zu bestimmen.
-(2) Wenn er jedoch der Ansicht ist, daß die Klage wegen Fehlens der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit oder wegen des Mangels der Prozeßfähigkeit oder der erforderlichen gesetzlichen Vertretung auf seiten des Klägers oder Beklagten unzulässig ist, so hat er die Entscheidung des Senates darüber einzuholen, ob die Tagsatzung anzuberaumen oder eine Verfügung im Sinne des § 6 zu erlassen oder die Klage als zur Bestimmung der Tagsatzung ungeeignet zurückzustellen sei.
+**§. 230.**
+(1) Ist kein Zahlungsbefehl zu erlassen, so hat der Vorsitzende des Senates, welchem die Rechtssache zugewiesen ist, dem Beklagten die Beantwortung der Klage mit Beschluss aufzutragen. Die Frist für die Beantwortung der Klage beträgt vier Wochen. Dieser Beschluss kann nicht durch ein Rechtsmittel angefochten werden.
+(2) Wenn er jedoch der Ansicht ist, daß die Klage wegen Fehlens der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit oder wegen des Mangels der Prozeßfähigkeit oder der erforderlichen gesetzlichen Vertretung auf seiten des Klägers oder Beklagten unzulässig ist, so hat er die Entscheidung des Senates darüber einzuholen, ob die Beantwortung der Klage aufzutragen oder eine Verfügung im Sinne des § 6 zu erlassen oder die Klage zur Verbesserung zurückzustellen oder zurückzuweisen ist.
+(3) Das Fehlen der inländischen Gerichtsbarkeit, sofern es nicht geheilt ist (§ 104 JN), die Unzulässigkeit des Rechtswegs, die Streitanhängigkeit, die Rechtskraft eines die Streitsache betreffenden Urteils und die Klagerücknahme unter Anspruchsverzicht sind jederzeit von Amts wegen zu berücksichtigen.
 
 ## § 230a
 <!-- {"label":"§ 230a","id":"NOR12039797","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 § 230a. Wird die sachliche oder örtliche Unzuständigkeit des angerufenen Gerichts ausgesprochen und die Klage zurückgewiesen, ohne daß der Kläger Gelegenheit hatte, einen Überweisungsantrag nach § 261 Abs. 6 zu stellen, und beantragt der Kläger binnen der Notfrist von vierzehn Tagen nach der Zustellung dieses Beschlusses die Überweisung der Klage an ein anderes Gericht, so hat das ursprünglich angerufene Gericht die Zurückweisung aufzuheben und die Klage dem vom Kläger namhaft gemachten Gericht zu überweisen, wenn es das andere Gericht nicht für offenbar unzuständig erachtet. Gegen diesen Beschluß ist, mit Ausnahme der Entscheidung über die Kosten eines allfälligen Zuständigkeitsstreites, ein Rechtsmittel nicht zulässig. Die Gerichtsanhängigkeit wird durch diese Überweisung nicht aufgehoben. Das Gericht, an das die Klage überwiesen worden ist, kann einen Mangel seiner Zuständigkeit nur noch wahrnehmen, wenn der Beklagte rechtzeitig die Einrede der Unzuständigkeit erhebt.
-
-## § 231
-<!-- {"label":"§ 231","id":"NOR12020366","since":"1898-01-01"} -->
-
-§. 231.
-(1) Die erste Tagsatzung ist mit Bedachtnahme auf die für die Zustellung der Klage voraussichtlich erforderliche Zeit so anzuberaumen, dass zwischen der Zustellung und der Tagsatzung ungefähr ein Zeitraum von vierzehn Tagen zu liegen kommt.
-(2) Wenn der Aufenthalt des Beklagten unbekannt ist, kann die erste Tagsatzung nach Maßgabe der Verhältnisse auch auf einen entfernteren Zeitpunkt, in dringenden Fällen hingegen, wenn sich der Beklagte am Gerichtsorte aufhält oder doch diesen Ort leicht in kurzer Zeit erreichen kann, auf Antrag auf einen näher gelegenen Zeitpunkt, und wenn nöthig selbst so bestimmt werden, dass zwischen der Zustellung und der Tagsatzung nur ein Zeitraum von vierundzwanzig Stunden liegt.
 
 ## § 232
 <!-- {"label":"§ 232","id":"NOR12020367","since":"1898-01-01"} -->
@@ -1685,11 +1675,11 @@ Die Veräußerung einer in Streit verfangenen Sache oder Forderung hat auf den P
 (3) Ein neuer Antrag kann auch eine Anerkennung von Akten oder Urkunden, die im Ausland errichtet wurden (§§ 79 bis 86a EO) zum Gegenstand haben; in diesem Fall ist der Abs. 2 nicht anzuwenden.
 
 ## § 237
-<!-- {"label":"§ 237","id":"NOR12020372","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 237","id":"NOR40030216","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Zurücknahme der Klage.
-§. 237.
-(1) Die Klage kann ohne Zustimmung des Beklagten nur bis zum Beginn der ersten Tagsatzung, wenn aber der Beklagte zu dieser nicht erscheint, auch noch in der ersten Tagsatzung und, wenn keine erste Tagsatzung stattfindet (§ 243 Abs. 4), noch bis zum Einlangen der Klagebeantwortung zurückgenommen werden. Wenn gleichzeitig auf den Anspruch verzichtet wird, kann die Klage ohne Zustimmung des Beklagten bis zum Schlusse der mündlichen Streitverhandlung zurückgenommen werden.
+**Zurücknahme der Klage.**
+**§. 237.**
+(1) Die Klage kann ohne Zustimmung des Beklagten nur bis zum Einlangen der Klagebeantwortung oder des Einspruchs gegen den Zahlungsbefehl zurückgenommen werden. Wenn gleichzeitig auf den Anspruch verzichtet wird, kann die Klage ohne Zustimmung des Beklagten bis zum Schlusse der mündlichen Streitverhandlung zurückgenommen werden.
 (2) Die Zurücknahme der Klage geschieht durch einen dem Beklagten zuzustellenden Schriftsatz oder durch eine bei der mündlichen Verhandlung abgegebene Erklärung. Die Zustellung des Schriftsatzes erfolgt auf Grund einer Verfügung des Vorsitzenden ohne vorgängige Beschlussfassung des Senates.
 (3) Die Zurücknahme der Klage hat zur Folge, daß die Klage als nicht angebracht anzusehen ist und, wenn die Parteien nichts anderes vereinbaren, der Kläger dem Beklagten alle diesem nicht bereits rechtskräftig auferlegten Prozeßkosten zu ersetzen hat. Der Antrag auf Kostenersatz ist bei sonstigem Ausschluß, wenn die Klage bei der mündlichen Verhandlung zurückgenommen wird und der Beklagte anwesend ist, in dieser, sonst binnen einer Notfrist von vier Wochen nach der Verständigung des Beklagten von der Zurücknahme der Klage durch das Gericht zu stellen. Über den Antrag auf Zuerkennung des Kostenersatzes entscheidet der Vorsitzende durch Beschluß.
 (4) Die zurückgenommene Klage kann neuerlich angebracht werden, wenn nicht bei deren Zurücknahme auf den geltend gemachten Anspruch verzichtet wurde.
@@ -1701,92 +1691,139 @@ Zurücknahme der Klage.
 Die in §. 237 bezeichneten Rechtsfolgen treten auch dann ein, wenn eine Klage in Gemäßheit der Bestimmungen dieses Gesetzes als zurückgenommen zu gelten hat.
 
 ## § 239
-<!-- {"label":"§ 239","id":"NOR12039798","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 239","id":"NOR40030218","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Erste Tagsatzung.
-§. 239.
-(1) Die erste Tagsatzung findet vor dem Vorsitzenden des Senates oder vor einem von diesem beauftragten Mitglied des Senates statt.
-(2) Die erste Tagsatzung ist zur Vornahme eines Vergleichsversuchs, zur Anmeldung der Einreden des Fehlens der inländischen Gerichtsbarkeit, der Unzulässigkeit des Rechtsweges, des Fehlens der sachlichen oder örtlichen Zuständigkeit, der Streitanhängigkeit und der rechtskräftig entschiedenen Streitsache sowie zur Entgegennahme der Erklärung des benannten Auktors bestimmt. Bei der ersten Tagsatzung ist ferner der Antrag auf Sicherheitsleistung für die Processkosten zu stellen; auch kann bei der ersten Tagsatzung die Streitsache auf Grund eines Anerkenntnisses oder Verzichtes oder infolge Versäumnis durch Urtheil erledigt oder vom Kläger der Antrag auf Bewilligung der Änderung der Klage angebracht werden.
-(3) Über den Antrag auf Sicherheitsleistung für die Processkosten oder auf Gestattung der Klagsänderung, sowie über den bei der ersten Tagsatzung von einer Partei wegen der Processunfähigkeit eines der Streittheile oder wegen mangelnder Berechtigung der als Vertreter einschreitenden Person gestellten Antrag auf Zurückweisung der Klage ist sogleich bei der ersten Tagsatzung zu verhandeln und zu entscheiden. Auch von amtswegen kann eine Erörterung über die letzteren Punkte oder über eine durch ausdrückliche Vereinbarung der Parteien nicht zu beseitigende Unzuständigkeit des Gerichtes bei der ersten Tagsatzung eingeleitet und auf Grund dessen ein Beschluss über die Einstellung des Verfahrens gefasst werden.
-(4) Alles andere Anbringen und jede andere Entscheidung ist, unbeschadet der Bestimmungen des § 261 Absatz 6, von der ersten Tagsatzung ausgeschlossen.
+**Beantwortung der Klage**
+§ 239. (1) Die nach § 230 Abs. 1 aufgetragene Beantwortung der Klage hat mittels vorbereitenden Schriftsatzes zu geschehen. Sie hat ein bestimmtes Begehren zu enthalten und, soweit der Klagsanspruch bestritten wird, Anträge gestellt und Einreden erhoben werden, die Tatsachen und Umstände, auf welche sich die Einwendungen, Anträge und Einreden der beklagten Partei gründen, im Einzelnen kurz und vollständig anzugeben sowie die Beweismittel, deren sich der Beklagte zum Nachweis seiner tatsächlichen Behauptungen bei der Verhandlung zu bedienen beabsichtigt, im Einzelnen genau zu bezeichnen.
+(2) In dem Schriftsatz kann der Beklagte auch einen oder mehrere der im § 229 angeführten Anträge stellen.
+(3) Die Klagebeantwortung dient weiters
+- 1. zur Anmeldung der Einreden des Fehlens der inländischen Gerichtsbarkeit, der Unzulässigkeit des Rechtsweges, des Fehlens der sachlichen oder örtlichen Zuständigkeit, der Streitanhängigkeit, der rechtskräftig entschiedenen Streitsache und des Fehlens sonstiger Prozessvoraussetzungen,
+- 2. zur Benennung des Auktors,
+- 3. zur Stellung des Antrages auf Sicherheitsleistung für Prozesskosten und
+- 4. zur Abgabe eines Anerkenntnisses.
 
 ## § 240
-<!-- {"label":"§ 240","id":"NOR12039799","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 240","id":"NOR40030220","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§ 240. (1) Die Einrede der sachlichen oder örtlichen Unzuständigkeit des Gerichts muß bei der ersten Tagsatzung angemeldet werden.
-(2) Nach Abhaltung der ersten Tagsatzung kann das Fehlen der sachlichen oder örtlichen Zuständigkeit des Gerichts nur noch berücksichtigt werden, wenn das Gericht auch durch ausdrückliche Vereinbarung der Parteien nicht zuständig gemacht werden könnte und die Unzuständigkeit noch nicht geheilt ist (§ 104 JN).
-(3) Das Fehlen der inländischen Gerichtsbarkeit, sofern es nicht geheilt ist (§ 104), die Unzulässigkeit des Rechtsweges, die Streitanhängigkeit und die Rechtskraft eines die Streitsache betreffenden Urteils sind jederzeit von Amts wegen zu berücksichtigen.
-
-## § 241
-<!-- {"label":"§ 241","id":"NOR12020376","since":"1898-01-01"} -->
-
-§. 241.
-Wenn bei der ersten Tagsatzung infolge der vom benannten Auctor abgegebenen Erklärung eine Einigung der Betheiligten in Ansehung der Übernahme des Processes durch den Auctor zustande kommt, so hat der Vorsitzende oder der mit der Abhaltung der ersten Tagsatzung beauftragte Richter auf entsprechenden Antrag gleich bei der Tagsatzung den Beklagten durch Beschluss von der Klage zu entbinden.
-
-## § 242
-<!-- {"label":"§ 242","id":"NOR12020377","since":"1898-01-01"} -->
-
-§. 242.
-(1) Erfolgt die Erstreckung der ersten Tagsatzung wegen eines Umstandes, der sich dem rechtzeitigen Erscheinen des Beklagten entgegenstellt oder diesen daran hindert, bei der Tagsatzung die Einreden anzumelden und die Anträge zu stellen, zu deren Anbringung die erste Tagsatzung bestimmt ist, so finden die Bestimmungen über die erste Tagsatzung auch auf die erstreckte Tagsatzung Anwendung.
-(2) Diese findet gleichfalls vor dem Vorsitzenden des Senates oder vor dem von diesem beauftragten Mitgliede des Senates statt.
-
-## § 243
-<!-- {"label":"§ 243","id":"NOR12039800","since":"1998-01-01"} -->
-
-Beantwortung der Klage.
-§. 243.
-(1) Der mit der Abhaltung der ersten Tagsatzung betraute Richter hat, falls sich nach den Ergebnissen dieser Tagsatzung die Anordnung einer Streitverhandlung als nothwendig darstellt, sogleich bei der Tagsatzung dem Beklagten die Beantwortung der Klagschrift durch Beschluss aufzutragen und für die Beantwortung eine den Umständen des einzelnen Falles angemessene, vier Wochen nicht überschreitende Frist zu bestimmen. Gegen diesen Beschluss ist ein abgesondertes Rechtsmittel nicht zulässig.
-(2) Die Beantwortung hat mittels vorbereitenden Schriftsatzes zu geschehen. Sie hat ein bestimmtes Begehren zu enthalten und, wenn der Klageanspruch bestritten wird, die Tatsachen, auf welche sich die Einwendungen des Beklagten gründen, im einzelnen kurz und vollständig anzugeben und ebenso die Beweismittel im einzelnen genau zu bezeichnen, deren sich der Beklagte zum Nachweise seiner tatsächlichen Behauptungen bei der Verhandlung zu bedienen beabsichtigt. Sofern nicht inzwischen bereits vom Gericht eine abgesonderte Verhandlung über die vom Beklagten vorgebrachten Einreden des Fehlens der inländischen Gerichtsbarkeit, der Unzulässigkeit des Rechtsweges, des Fehlens der sachlichen oder örtlichen Zuständigkeit, der Streitanhängigkeit oder der rechtskräftig entschiedenen Streitsache angeordnet wurde, hat der Beklagte in dem von ihm zu überreichenden Schriftsatz insbesondere auch die zur Begründung dieser Einreden dienenden Umstände anzugeben und die zu deren Bewahrheitung dienenden Beweise zu bezeichnen.
-(3) In dem Schriftsatz kann der Beklagte auch einen oder mehrere der im § 229 angeführten Anträge stellen.
-(4) Ist nach der Klage, besonders nach dem Inhalt ihr beigelegter Urkunden, anzunehmen, daß sich der Beklagte in den Rechtsstreit einlassen wird, so kann der Vorsitzende, ohne eine erste Tagsatzung anzuberaumen, die Beantwortung der Klage mit schriftlichem Beschluß auftragen; dieser Beschluß kann nicht durch ein Rechtsmittel angefochten werden. Die Einreden und Anträge, die bei sonstigem Ausschluß in der ersten Tagsatzung vorzubringen sind, sind in diesem Fall bei sonstigem Ausschluß in der Klagebeantwortung vorzubringen. Im übrigen sind die bei der ersten Tagsatzung vorzunehmenden Prozeßhandlungen am Beginn der ersten zur mündlichen Streitverhandlung bestimmten Tagsatzung vorzunehmen. Wird die Klagebeantwortung nicht rechtzeitig überreicht, so gilt der § 398.
+§ 240. Wird die Einrede der sachlichen oder örtlichen Unzuständigkeit des Gerichtes nicht in der Klagebeantwortung geltend gemacht, so kann deren Fehlen nur noch berücksichtigt werden, wenn das Gericht auch durch ausdrückliche Vereinbarung der Parteien nicht zuständig gemacht werden könnte und die Unzuständigkeit noch nicht geheilt ist (§ 104 JN).
 
 ## § 244
-<!-- {"label":"§ 244","id":"NOR12020379","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 244","id":"NOR40030224","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Einleitung der Streitverhandlung.
-§ 244. Nach rechtzeitig überreichter Klagebeantwortung hat der Vorsitzende des Senates, dem die Rechtssache zugewiesen ist, die Tagsatzung zur mündlichen Streitverhandlung anzuberaumen.
+Mahnverfahren
+§ 244. (1) In Rechtsstreitigkeiten über Klagen, mit denen ausschließlich die Zahlung eines 30 000 Euro nicht übersteigenden Geldbetrags begehrt wird, hat das Gericht ohne vorhergehende mündliche Verhandlung und ohne Vernehmung des Beklagten einen durch die Unterlassung des Einspruchs bedingten Zahlungsbefehl zu erlassen, sofern nicht ein Zahlungsauftrag zu erlassen ist (§§ 548 bis 559).
+(2) Ein Zahlungsbefehl darf nicht erlassen werden, wenn
+- 1. die Klage zurückzuweisen ist;
+- 2. die Forderung nach den Angaben in der Klage oder offenkundig (§ 269) nicht klagbar, noch nicht fällig, von einer Gegenleistung abhängig oder der Beklagte unbekannten Aufenthalts ist;
+- 3. der Beklagte seinen Wohnsitz, gewöhnlichen Aufenthalt oder Sitz im Ausland hat;
+- 4. die Klage unschlüssig ist.
+
+## § 245
+<!-- {"label":"§ 245","id":"NOR40030225","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+
+§ 245. (1) Hat eine Partei durch unrichtige oder unvollständige Angaben in der Klage die Erlassung eines bedingten Zahlungsbefehls über eine oder mehrere Forderungen samt Zinsen oder bestimmter Kosten erschlichen oder zu erschleichen versucht, insbesondere durch die Geltendmachung einer Nebenforderung im Sinne des § 54 Abs. 2 JN als Teil der Hauptforderung, ohne dies gesondert anzuführen, so hat das Gericht über sie eine Mutwillensstrafe von mindestens 70 Euro zu verhängen.
+(2) Vermutet das Gericht insbesondere schon auf Grund der Klagsangaben, dass ein solcher bedingter Zahlungsbefehl erschlichen werden soll, so kann die Klage mit der Anweisung zurückgestellt werden, die gleichzeitig zu bezeichnenden, für die Entkräftung der Vermutung erheblichen tatsächlichen Angaben zu machen.
+(3) Wird der Anweisung trotz vorheriger Bekanntgabe des drohenden Nachteils nicht oder nicht ausreichend entsprochen, so ist die anhängige beziehungsweise wieder eingebrachte Klage zurückzuweisen.
+(4) Gegen die nach Abs. 2 ergangenen Beschlüsse ist ein abgesondertes Rechtsmittel nicht statthaft.
+
+## § 246
+<!-- {"label":"§ 246","id":"NOR40030227","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+
+§ 246. Der Zahlungsbefehl hat neben den für Beschlüsse geforderten Angaben zu enthalten:
+- 1. die Aufschrift „Bedingter Zahlungsbefehl“;
+- 2. den Auftrag an den Beklagten, binnen 14 Tagen nach Zustellung des Zahlungsbefehls bei sonstiger Exekution die Forderung samt Zinsen und die vom Gericht bestimmten Kosten zu zahlen oder, wenn er die geltend gemachten Ansprüche bestreitet, gegen den Zahlungsbefehl binnen vier Wochen Einspruch zu erheben; werden mehrere Forderungen eingeklagt, so sind diese gesondert anzuführen;
+- 3. den Beisatz, dass der Zahlungsbefehl nur durch Erhebung des Einspruchs außer Kraft gesetzt werden kann;
+- 4. die Belehrung, dass der Einspruch den Inhalt der Klagebeantwortung haben muss und die Vertretung durch einen Rechtsanwalt geboten ist;
+- 5. den Hinweis, dass im Fall der Erhebung des Einspruchs das ordentliche Verfahren über die Klage stattfinden wird.
+
+## § 247
+<!-- {"label":"§ 247","id":"NOR40030229","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+
+§ 247. (1) Zahlungsbefehle können in gekürzter Form und mit Benützung einer Ausfertigung der Klage oder einer Rubrik ausgefertigt werden. Für diejenigen Fälle, für die keine Verordnung nach § 250 gilt, ist das Nähere durch Verordnung so zu regeln, dass die leichte und sichere Erfassbarkeit des Inhalts des Zahlungsbefehls für die Parteien gewährleistet ist und überflüssiger Arbeitsaufwand bei der Herstellung der Ausfertigungen vermieden wird.
+(2) Der Zahlungsbefehl ist dem Beklagten mit der Klage zuzustellen.
+(3) Gegen die Erlassung des Zahlungsbefehls ist ein Rechtsmittel nicht zulässig, doch kann die im Zahlungsbefehl enthaltene Kostenentscheidung mit Rekurs angefochten werden.
+
+## § 248
+<!-- {"label":"§ 248","id":"NOR40030230","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+
+§ 248. (1) Gegen den Zahlungsbefehl steht dem Beklagten der Einspruch zu. Dieser hat den Inhalt einer Klagebeantwortung zu haben.
+(2) Die Einspruchsfrist beträgt vier Wochen; sie kann nicht verlängert werden. Sie beginnt mit der Zustellung der schriftlichen Ausfertigung des Zahlungsbefehls an den Beklagten.
+
+## § 249
+<!-- {"label":"§ 249","id":"NOR40030232","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+
+§ 249. (1) Mit der rechtzeitigen Erhebung des Einspruchs tritt der Zahlungsbefehl außer Kraft, soweit sich der Einspruch nicht ausdrücklich nur gegen einen Teil des Klagebegehrens richtet. Verspätet erhobene Einsprüche sind ohne Verhandlung mit Beschluss zurückzuweisen.
+(2) Ist ordnungsgemäß Einspruch erhoben worden, so hat der Vorsitzende nach den §§ 257 ff vorzugehen.
+(3) Auf die Zurücknahme des Einspruchs finden die Vorschriften über die Zurücknahme der Berufung (§ 484) entsprechende Anwendung.
+
+## § 250
+<!-- {"label":"§ 250","id":"NOR40030233","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+
+§ 250. (1) Das Mahnverfahren kann mit Hilfe automationsunterstützter Datenverarbeitung durchgeführt werden.
+(2) Der Bundesminister für Justiz wird ermächtigt, zur Ermöglichung einer zweckmäßigeren Behandlung der Eingaben (§ 74) im Mahnverfahren mit Verordnung Formblätter einzuführen, deren sich der Kläger bei solchen Eingaben zu bedienen hat. Diese Formblätter sind so auszugestalten, dass sie der Kläger auch leicht und sicher verwenden kann.
+
+## § 251
+<!-- {"label":"§ 251","id":"NOR40030235","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+
+§ 251. Für das Mahnverfahren, das mit Hilfe automationsunterstützter Datenverarbeitung durchgeführt wird, gelten folgende Besonderheiten:
+- 1. Klagen und andere Schriftsätze im Mahnverfahren können in einfacher Ausfertigung und ohne Beibringung von Rubriken überreicht werden; § 81 Abs. 1 bleibt unberührt.
+- 2. An die Stelle der Zustellung der Klage tritt die Zustellung des Zahlungsbefehls, wenn dieser den Klagsinhalt vollständig wiedergibt oder ihm eine Abschrift der Klage sowie die vom Kläger vorzulegenden (§ 81 Abs. 1) Abschriften ihrer Beilagen angeschlossen sind; das gilt sinngemäß für andere Anträge im Mahnverfahren und die hierüber ergehenden Beschlüsse.
+- 3. Ergeht ein Auftrag zur Verbesserung einer Eingabe (§ 84), weil sich der Kläger nicht des hiefür eingeführten Formblatts bedient hat, so ist diesem Auftrag das entsprechende Formblatt anzuschließen.
+- 4. Die §§ 26, 27 und 28 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, sind nicht anzuwenden.
+- 5. Der Bund haftet für durch den Einsatz der automationsunterstützten Datenverarbeitung verursachte Schäden aus Fehlern bei der Durchführung des Mahnverfahrens; die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht; im Übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
 
 ## § 257
-<!-- {"label":"§ 257","id":"NOR12020392","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 257","id":"NOR40030237","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Mündliche Streitverhandlung.
-§. 257.
-(1) Die Tagsatzung zur mündlichen Streitverhandlung ist so anzuberaumen, dass den Parteien von Zustellung der Ladung an mindestens eine Frist von acht Tagen zur Vorbereitung für die Streitverhandlung offen bleibt.
-(2) Bei Anberaumung der Tagsatzung hat der Vorsitzende über die gemäß § 229 in einem vorbereitenden Schriftsatz gestellten Anträge, sofern diese nicht etwa bereits bei Anberaumung der ersten Tagsatzung erledigt worden sind, die nötigen Anordnungen zu erlassen. Gegen diese Anordnungen ist ein Rechtsmittel nicht zulässig; es können jedoch die Anträge, welchen vom Vorsitzenden nicht willfahrt wurde, bei der mündlichen Streitverhandlung von der Partei erneuert werden. Desgleichen bleibt es den Parteien unbenommen, ihre etwaigen Einwendungen gegen die vom Vorsitzenden über derlei Anträge erlassenen Anordnungen bei der mündlichen Streitverhandlung vorzubringen.
-(3) Von den Anordnungen und Beschlüssen, welche über die im vorgehenden Absatze bezeichneten Anträge ergehen, ist auch der Gegner der antragstellenden Partei stets ohne Aufschub zu verständigen.
+**Mündliche Streitverhandlung. (Anm. 1)**
+**Einleitung der Streitverhandlung**
+§ 257. (1) Nach rechtzeitiger Überreichung der Klagebeantwortung oder Erhebung des Einspruchs hat der Vorsitzende des Senates, dem die Rechtssache zugewiesen ist, die vorbereitende Tagsatzung zur mündlichen Verhandlung anzuberaumen. Die vorbereitende Tagsatzung zur mündlichen Verhandlung ist so anzuberaumen, dass den Parteien von der Zustellung der Ladung an mindestens eine Frist von drei Wochen zur Vorbereitung für die Streitverhandlung offen bleibt.
+(2) Zur Vorbereitung dieser Verhandlung notwendige Anordnungen sind so früh wie möglich zu treffen. Insbesondere ist soweit erforderlich der Wechsel vorbereitender Schriftsätze aufzutragen und mit Anordnungen nach § 180 Abs. 2 vorzugehen.
+(3) Die Parteien können einander in der Klage oder Klagebeantwortung noch nicht enthaltene Anträge, Angriffs- und Verteidigungsmittel, Behauptungen und Beweise, welche sie geltend machen wollen, durch besonderen, spätestens eine Woche vor der vorbereitenden Tagsatzung bei Gericht und beim Gegner einlangenden, vorbereitenden Schriftsatz mitteilen. Bis zu diesem Zeitpunkt können die Parteien auch Anträge im Sinn des § 229 mittels Schriftsatzes stellen. Der Vorsitzende hat hierüber die ihm nötig scheinenden Anordnungen ohne Aufschub zu erlassen.
+(4) Gegen die in dieser Bestimmung vorgesehenen Anordnungen ist ein Rechtsmittel nicht zulässig.
+(______________
+Anm. 1: Es wird davon ausgegangen, dass diese seit der Stammfassung existierende Zwischenüberschrift nicht durch die Neufassung der §§ 257 und 258 „samt Überschriften“ (Art. II Z 40 der Zivilverfahrens-Novelle 2002, BGBl. I Nr. 76/2002) entfallen ist. Dies ist aber nicht unstrittig.)
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR12020393","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 258","id":"NOR40030238","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§ 258. In der Zeit zwischen der Anberaumung und dem Beginn der Streitverhandlung können einander die Parteien in der Klage oder der Klagebeantwortung noch nicht enthaltene Anträge, Angriffs- und Verteidigungsmittel, Behauptungen und Beweise, welche sie in der Streitverhandlung geltend machen wollen, durch besonderen vorbereitenden Schriftsatz mitteilen. Während dieser Zeit können die Parteien noch Anträge im Sinn des § 229 mittels Schriftsatz oder zu gerichtlichem Protokoll stellen. Der Vorsitzende hat hierüber die ihm nötig scheinenden Anordnungen ohne Aufschub zu erlassen (§ 257).
+**Vorbereitende Tagsatzung**
+§ 258. (1) Die vorbereitende Tagsatzung als Teil der mündlichen Streitverhandlung dient
+- 1. der Entscheidung über die Prozesseinreden, soweit darüber nicht schon nach § 189 Abs. 2 abgesondert verhandelt und entschieden wurde,
+- 2. dem Vortrag der Parteien (§§ 177 bis 179),
+- 3. der Erörterung des Sach- und Rechtsvorbringens auch in rechtlicher Hinsicht,
+- 4. der Vornahme eines Vergleichsversuchs sowie bei dessen Scheitern der Erörterung des weiteren Fortgangs des Prozesses und der Bekanntgabe des Prozessprogramms und
+- 5. soweit zweckmäßig auch der Einvernahme der Parteien und Durchführung des weiteren Beweisverfahrens.
+(2) Die Parteien und ihre Vertreter haben dafür zu sorgen, dass in der vorbereitenden Tagsatzung der Sachverhalt und allfällige Vergleichsmöglichkeiten umfassend erörtert werden können. Zu diesem Zweck ist die Partei oder, soweit diese zur Aufklärung des Sachverhalts nicht beitragen kann, eine informierte Person zur Unterstützung des Vertreters stellig zu machen.
 
 ## § 259
-<!-- {"label":"§ 259","id":"NOR12020394","since":"1993-02-12","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 259","id":"NOR40030239","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 259.
-(1) Die Streitverhandlung erfolgt nach den allgemeinen Vorschriften über die mündliche Verhandlung; sie umfasst auch die Beweisaufnahme und die Erörterung ihrer Ergebnisse.
+**Fortsetzung der Streitverhandlung**
+**§. 259.**
+(1) Die Streitverhandlung erfolgt nach den allgemeinen Vorschriften über die mündliche Verhandlung; sie umfasst auch die Erörterung des Sach- und Rechtsvorbringens, die Beweisaufnahme und die Erörterung ihrer Ergebnisse.
 (2) Während der mündlichen Streitverhandlung kann der Beklagte, ohne der Zustimmung des Klägers zu bedürfen, einen Antrag auf Feststellung im Sinne des §. 236 stellen.
 (3) In der Verhandlung vor dem Einzelrichter eines Landesgerichtes kann der Antrag gestellt werden, in das Urteil einen Beisatz aufzunehmen, daß es in Ausübung der besonderen Gerichtsbarkeit in Handelsrechtssachen in der Verhandlung vor dem Einzelrichter eines selbständigen Handelsgerichtes, daß es in Ausübung der allgemeinen Gerichtsbarkeit gefällt wird. Der beantragte Beisatz ist in das Urteil aufzunehmen, wenn ihn der Richter für zutreffend erachtet.
 
 ## § 260
-<!-- {"label":"§ 260","id":"NOR12039801","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 260","id":"NOR40030240","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 260.
-(1) Die Partei, welche eine der im §. 239 Absatz 2, bezeichneten Einreden erhebt, ist nicht berechtigt, deshalb die Einlassung in die Verhandlung zur Hauptsache zu verweigern. Der Senat kann schon vor Beginn der mündlichen Streitverhandlung die abgesonderte Verhandlung über solche Einreden anordnen; in diesem Falle ist zugleich die Tagsatzung zur Verhandlung über die Einrede von amtswegen anzuberaumen.
+**§. 260.**
+(1) Die Partei, welche eine der im § 239 Abs. 3, bezeichneten Einreden erhebt, ist nicht berechtigt, deshalb die Einlassung in die Verhandlung zur Hauptsache zu verweigern. Der Senat kann schon vor Beginn der mündlichen Streitverhandlung die abgesonderte Verhandlung über solche Einreden anordnen; in diesem Falle ist zugleich die Tagsatzung zur Verhandlung über die Einrede von amtswegen anzuberaumen.
 (2) In Bezug auf diese Anordnungen gelten die Vorschriften des §. 192.
 (3) Die vorstehenden Bestimmungen haben auch Anwendung zu finden, wenn eine Partei erst während der mündlichen Streitverhandlung das Fehlen der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit, die Unzulässigkeit des Rechtsweges, die Streitanhängigkeit oder das Vorhandensein einer rechtskräftigen Entscheidung über den Klagsanspruch geltend macht (§ 240). Die Partei kann deshalb nicht die weitere Teilnahme an der Verhandlung zur Hauptsache verweigern.
 (4) Daß das Gericht nicht den §§ 7 bis 8 JN entsprechend besetzt oder ein nach der Geschäftsverteilung nicht dazu berufener Richter am Verfahren beteiligt ist, kann nicht mehr berücksichtigt werden, wenn sich beide Parteien in die mündliche Streitverhandlung oder in die im Abs. 1 vorgesehene Verhandlung eingelassen haben, ohne diesen Umstand geltend zu machen.
 
 ## § 261
-<!-- {"label":"§ 261","id":"NOR12039802","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 261","id":"NOR40030241","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 261.
+**§. 261.**
 (1) Über die wegen des Fehlens der inländischen Gerichtsbarkeit, wegen der Unzulässigkeit des Rechtsweges, wegen des Fehlens der sachlichen oder örtlichen Zuständigkeit, wegen der Streitanhängigkeit oder der Rechtskraft vorgebrachten Einreden oder Anträge ist nach vorgängiger mündlicher Verhandlung zu entscheiden. Die Entscheidung hat mittels Beschlusses zu erfolgen; wurde jedoch über diese Einreden und Anträge in Verbindung mit der Hauptsache verhandelt, so ist die Entscheidung, womit dieselben abgewiesen werden, nicht besonders auszufertigen, sondern in die über die Hauptsache ergehende Entscheidung aufzunehmen.
 (2) Wenn die Einrede oder der Antrag zwar bei der mündlichen Streitverhandlung, jedoch auf Grund abgesonderter Verhandlung verworfen wird, so kann der Senat nach Verkündung des Beschlusses auf Antrag oder von amtswegen anordnen, dass die Verhandlung zur Hauptsache sogleich aufgenommen werde. In diesem Falle ist die verkündete Entscheidung über die inländische Gerichtsbarkeit, die Zulässigkeit des Rechtsweges, die sachliche oder örtliche Zuständigkeit, die Streitanhängigkeit oder die Rechtskraft nicht besonders auszufertigen, sondern gleichfalls in die Entscheidung aufzunehmen, welche in der Hauptsache gefällt wird. Gegen die wegen Aufnahme der Verhandlung zur Hauptsache ergehende Anordnung ist ein Rechtsmittel nicht zulässig.
 (3) Sofern der Ausspruch über die inländische Gerichtsbarkeit, die Zulässigkeit des Rechtsweges, die sachliche oder örtliche Zuständigkeit, die Streitanhängigkeit oder die Rechtskraft in die über die Hauptsache ergehende Entscheidung aufgenommen wird, kann derselbe nur mittels des gegen die Entscheidung in der Hauptsache offen stehenden Rechtsmittels angefochten werden.
 (4) Wenn eine der obgedachten Einreden oder Anträge durch eine abgesonderte Entscheidung abgewiesen wird, ohne dass sogleich zur Verhandlung der Hauptsache übergegangen würde, kann jede Partei nach Rechtskraft des Beschlusses die Anberaumung einer Tagsatzung zur mündlichen Streitverhandlung in der Hauptsache beantragen.
 (5) Die vorstehenden Bestimmungen haben auch Anwendung zu finden, wenn der Senat die Frage der inländischen Gerichtsbarkeit, der Zulässigkeit des Rechtsweges, der Streitanhängigkeit oder der Rechtskraft einer über den Klagsanspruch ergangenen Entscheidung von Amts wegen aufwirft und zum Gegenstand der mündlichen Verhandlung macht.
-(6) Wenn der Beklagte das Fehlen der sachlichen oder örtlichen Zuständigkeit einwendet oder das Gericht seine Zuständigkeit von Amts wegen prüft, kann der Kläger den Antrag stellen, daß das Gericht für den Fall, daß es seine Unzuständigkeit ausspricht, die Klage an das vom Kläger namhaft gemachte Gericht überweise. Diesem Antrage hat das Gericht stattzugeben, wenn es das andere Gericht nicht für offenbar unzuständig erachtet. Die Überweisung ist mit dem Beschlusse über die Unzuständigkeit zu verbinden. Über den Antrag kann auch bei der ersten Tagsatzung entschieden werden. Gegen diesen Beschluß ist mit Ausnahme der Entscheidung über die Kosten des Zuständigkeitsstreites ein Rechtsmittel nicht zulässig. Die Streitanhängigkeit wird durch diese Überweisung nicht aufgehoben. Eine neuerliche erste Tagsatzung findet nicht statt, die Beantwortung der Klageschrift ist durch schriftlichen Beschluß aufzutragen. Die neue Verhandlung ist mit Benützung des über die erste Verhandlung aufgenommenen Verhandlungsprotokolles und aller sonstigen Prozeßakten durchzuführen und im Sinne des § 138 einzuleiten. Die Einrede des Fehlens der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit kann der Beklagte bei dieser Verhandlung nur erheben, bevor er sich in die Verhandlung über die Hauptsache einläßt (§ 104 JN), und nicht auf Gründe stützen, die mit seinen früheren Behauptungen in Widerspruch stehen.
+(6) Wenn der Beklagte das Fehlen der sachlichen oder örtlichen Zuständigkeit einwendet oder das Gericht seine Zuständigkeit von Amts wegen prüft, kann der Kläger den Antrag stellen, daß das Gericht für den Fall, daß es seine Unzuständigkeit ausspricht, die Klage an das vom Kläger namhaft gemachte Gericht überweise. Diesem Antrage hat das Gericht stattzugeben, wenn es das andere Gericht nicht für offenbar unzuständig erachtet. Die Überweisung ist mit dem Beschlusse über die Unzuständigkeit zu verbinden. Gegen diesen Beschluß ist mit Ausnahme der Entscheidung über die Kosten des Zuständigkeitsstreites ein Rechtsmittel nicht zulässig. Die Streitanhängigkeit wird durch diese Überweisung nicht aufgehoben. Die neue Verhandlung ist mit Benützung des über die erste Verhandlung aufgenommenen Verhandlungsprotokolles und aller sonstigen Prozeßakten durchzuführen und im Sinne des § 138 einzuleiten. Die Einrede des Fehlens der inländischen Gerichtsbarkeit oder der sachlichen oder örtlichen Zuständigkeit kann der Beklagte bei dieser Verhandlung nur erheben, bevor er sich in die Verhandlung über die Hauptsache einläßt (§ 104 JN), und nicht auf Gründe stützen, die mit seinen früheren Behauptungen in Widerspruch stehen.
 
 ## § 265
 <!-- {"label":"§ 265","id":"NOR12020400","since":"1898-01-01"} -->
@@ -1844,11 +1881,11 @@ Thatsachen, für deren Vorhandensein das Gesetz eine Vermuthung aufstellt, bedü
 (3) Die Umstände und Erwägungen, welche für die Überzeugung des Gerichtes maßgebend waren, sind in der Begründung der Entscheidung anzugeben.
 
 ## § 273
-<!-- {"label":"§ 273","id":"NOR12020408","since":"1925-07-03","amended_by":"BGBl. Nr. 183/1925"} -->
+<!-- {"label":"§ 273","id":"NOR40030242","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 273.
+**§. 273.**
 (1) Wenn feststeht, dass einer Partei der Ersatz eines Schadens oder des Interesses gebürt oder dass sie sonst eine Forderung zu stellen hat, der Beweis über den streitigen Betrag des zu ersetzenden Schadens oder Interesses oder der Forderung aber gar nicht oder nur mit unverhältnismäßigen Schwierigkeiten zu erbringen ist, so kann das Gericht auf Antrag oder von amtswegen selbst mit Übergehung eines von der Partei angebotenen Beweises diesen Betrag nach freier Überzeugung festsetzen. Der Festsetzung des Betrages kann auch die eidliche Vernehmung einer der Parteien über die für die Bestimmung des Betrages maßgebenden Umstände vorausgehen.
-(2) Sind von mehreren in derselben Klage geltend gemachten Ansprüchen einzelne, im Verhältnis zum Gesamtbetrag unbedeutende streitig und ist die vollständige Aufklärung aller für sie maßgebenden Umstände mit Schwierigkeiten verbunden, die zur Bedeutung der streitigen Ansprüche in keinem Verhältnisse stehen, so kann das Gericht darüber in der gleichen Weise (Absatz 1) nach freier Überzeugung entscheiden.
+(2) Sind von mehreren in derselben Klage geltend gemachten Ansprüchen einzelne, im Verhältnis zum Gesamtbetrag unbedeutende streitig und ist die vollständige Aufklärung aller für sie maßgebenden Umstände mit Schwierigkeiten verbunden, die zur Bedeutung der streitigen Ansprüche in keinem Verhältnisse stehen, so kann das Gericht darüber in der gleichen Weise (Absatz 1) nach freier Überzeugung entscheiden. Gleiches gilt auch für einzelne Ansprüche, wenn der begehrte Betrag jeweils 1 000 Euro nicht übersteigt.
 
 ## § 274
 <!-- {"label":"§ 274","id":"NOR12020409","since":"1898-01-01"} -->
@@ -1873,27 +1910,18 @@ Thatsachen, für deren Vorhandensein das Gesetz eine Vermuthung aufstellt, bedü
 (1) Die Beweise, die das Gericht für erheblich hält, sind im Lauf der Verhandlung vor dem erkennenden Gericht aufzunehmen, sofern nicht das Gericht gemäß den Bestimmungen dieses Gesetzes eine Beweisaufnahme außerhalb der Verhandlungstagsatzung anordnet.
 (2) Wird die Aufnahme eines Beweises außerhalb der Verhandlungstagsatzung durch einen beauftragten oder ersuchten Richter nothwendig, so ist vom Processgerichte das Erforderliche zu verfügen.
 
-## § 277
-<!-- {"label":"§ 277","id":"NOR12020412","since":"1898-01-01"} -->
-
-§. 277.
-(1) Die Beweisaufnahme wird durch Beschluss angeordnet (Beweisbeschluss). In diesen Beschlüssen sind die streitigen Thatsachen, über welche der Beweis zu erheben ist, und die Beweismittel genau zu bezeichnen.
-(2) An die einem Beweisbeschlusse zugrunde liegende Auffassung ist das Gericht im weiteren Verlaufe des Rechtsstreites nicht gebunden.
-(3) Solche Beschlüsse bedürfen nur dann einer schriftlichen Ausfertigung, wenn die Beweisaufnahme vor einem beauftragten oder ersuchten Richter stattfinden soll. In diesem Falle ist auch der aus der Verhandlung sich ergebende Sachverhalt insoweit in die Ausfertigung aufzunehmen, als die Kenntnis dieses Sachverhaltes dem Richter zur Leitung und vollständigen Durchführung der Beweisaufnahme nothwendig ist.
-(4) Gegen Beweisbeschlüsse ist ein abgesondertes Rechtsmittel nicht zulässig.
-
 ## § 278
-<!-- {"label":"§ 278","id":"NOR12020413","since":"1898-01-01"} -->
+<!-- {"label":"§ 278","id":"NOR40030243","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 278.
-(1) Alle nicht sogleich bei der Verhandlung selbst ausführbaren und insbesondere die außerhalb der Verhandlungstagsatzung durch einen beauftragten oder ersuchten Richter vorzunehmenden Beweisaufnahmen sind, sofern nicht die Umstände einen anderen Vorgang nothwendig machen oder dem Gerichte zweckmäßig erscheinen lassen, erst nach vollständiger Erörterung des Sachverhaltes und mittels eines und desselben Beweisbeschlusses anzuordnen.
-(2) Behufs Erörterung der Ergebnisse solcher Beweisaufnahmen ist nach deren Vollendung, wenn nicht die Voraussetzungen des §. 193 Absatz 3, vorliegen, die Verhandlung vor dem erkennenden Gerichte von amtswegen wieder aufzunehmen. Die bei dieser Verhandlung vorgebrachten neuen thatsächlichen Anführungen und Beweisanbietungen können auf Antrag oder von amtswegen durch Beschluss als unstatthaft erklärt werden, wenn das neue Vorbringen durch die Ergebnisse der inzwischen stattgefundenen Beweisaufnahme nicht veranlasst ist und offenbar in der Absicht, den Process zu verschleppen, nicht früher vorgebracht wurde.
+**§. 278.**
+(1) Alle nicht sogleich bei der Verhandlung selbst ausführbaren und insbesondere die außerhalb der Verhandlungstagsatzung durch einen beauftragten oder ersuchten Richter vorzunehmenden Beweisaufnahmen sind, sofern nicht die Umstände einen anderen Vorgang nothwendig machen oder dem Gerichte zweckmäßig erscheinen lassen, erst nach vollständiger Erörterung des Sachverhaltes anzuordnen.
+(2) Behufs Erörterung der Ergebnisse solcher Beweisaufnahmen ist nach deren Vollendung, wenn nicht die Voraussetzungen des §. 193 Absatz 3, vorliegen, die Verhandlung vor dem erkennenden Gerichte von amtswegen wieder aufzunehmen.
 
 ## § 279
-<!-- {"label":"§ 279","id":"NOR12020414","since":"1898-01-01"} -->
+<!-- {"label":"§ 279","id":"NOR40030245","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 279.
-(1) Steht der Aufnahme des Beweises ein Hindernis von ungewisser Dauer entgegen, ist die Ausführbarkeit einer Beweisaufnahme zweifelhaft, oder soll die Beweisaufnahme außerhalb des Geltungsgebietes dieses Gesetzes erfolgen, so hat das Gericht im Beweisbeschlusse auf Antrag eine Frist zu bestimmen, nach deren fruchtlosem Ablauf die Verhandlung auf Begehren einer der Parteien ohne Rücksicht auf die ausstehende Beweisaufnahme fortgesetzt wird.
+**§. 279.**
+(1) Steht der Aufnahme des Beweises ein Hindernis von ungewisser Dauer entgegen, ist die Ausführbarkeit einer Beweisaufnahme zweifelhaft, oder soll die Beweisaufnahme außerhalb des Geltungsgebietes dieses Gesetzes erfolgen, so hat das Gericht auf Antrag eine Frist zu bestimmen, nach deren fruchtlosem Ablauf die Verhandlung auf Begehren einer der Parteien ohne Rücksicht auf die ausstehende Beweisaufnahme fortgesetzt wird.
 (2) Bei der fortgesetzten mündlichen Verhandlung kann dann dieser Beweis nur benützt werden, wenn dadurch das Verfahren nicht verzögert wird.
 
 ## § 280
@@ -1929,12 +1957,12 @@ Thatsachen, für deren Vorhandensein das Gesetz eine Vermuthung aufstellt, bedü
 Mit Beweisaufnahmen, welche außerhalb der Verhandlungstagsatzung am Orte des Processgerichtes oder in dessen Nähe stattzufinden haben, ist ein Mitglied des Processgerichtes, und zwar in der Regel ein Mitglied des zur Entscheidung der Rechtssache berufenen Senates zu beauftragen.
 
 ## § 283
-<!-- {"label":"§ 283","id":"NOR12020419","since":"1898-01-01"} -->
+<!-- {"label":"§ 283","id":"NOR40030246","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 283.
+**§. 283.**
 (1) Ersuchschreiben, welche wegen einer Beweisaufnahme erlassen werden, die außerhalb des Geltungsgebietes dieses Gesetzes stattfinden soll, können dem Beweisführer auf seinen Antrag behufs Übermittlung an die ersuchte Behörde übergeben werden.
 (2) Auf Antrag des Beweisführers kann ferner das Gericht gestatten, dass von der Erlassung eines Ersuchschreibens abgesehen und der Beweisführer ermächtigt werde, eine den Gesetzen des Staatsgebietes, in welchem die Beweisaufnahme erfolgen soll, entsprechende öffentliche Urkunde über die Beweisaufnahme beizubringen. Der Beweisführer hat den Gegner, wenn möglich, von Ort und Zeit der Beweisaufnahme so zeitig zu benachrichtigen, dass letzter seine Rechte bei der Beweisaufnahme in geeigneter Art wahrzunehmen vermag. Ist die Benachrichtigung unterblieben, so hat das erkennende Gericht nach sorgfältiger Erwägung aller Umstände zu entscheiden, ob und inwieweit der Beweisführer zur Benützung der aufgenommenen Beweise in der mündlichen Verhandlung berechtigt sei.
-(3) Für die Vorlegung der Acten über die Beweisaufnahme ist in beiden Fällen im Beweisbeschlusse eine Frist zu bestimmen, deren fruchtloser Ablauf die im §. 279 bezeichneten Rechtsfolgen nach sich zieht.
+(3) Für die Vorlegung der Acten über die Beweisaufnahme ist in beiden Fällen eine Frist zu bestimmen, deren fruchtloser Ablauf die im §. 279 bezeichneten Rechtsfolgen nach sich zieht.
 
 ## § 284
 <!-- {"label":"§ 284","id":"NOR12020420","since":"1898-01-01"} -->
@@ -1988,10 +2016,10 @@ Mit Beweisaufnahmen, welche außerhalb der Verhandlungstagsatzung am Orte des Pr
 Aus dem Umstande, dass die von einer ausländischen Behörde vorgenommene Beweisaufnahme nach den ausländischen Gesetzen mangelhaft ist, kann gegen dieselbe dann kein Einwand erhoben werden, wenn die Beweisaufnahme den für das Processgericht geltenden Gesetzen entspricht.
 
 ## § 291
-<!-- {"label":"§ 291","id":"NOR12020427","since":"1898-01-01"} -->
+<!-- {"label":"§ 291","id":"NOR40030247","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 291.
-(1) Gegen Beschlüsse, durch welche angebotene Beweise oder gemäß §. 278, Absatz 2, neue thatsächliche Anführungen und Beweisanbietungen zurückgewiesen, Beweisaufnahmen angeordnet oder einem beauftragten Richter übertragen oder zum Zwecke der Beweisaufnahme Ersuchschreiben erlassen werden, ferner gegen Beschlüsse, durch welche Fragen der Parteien bei der Beweisaufnahme zurückgewiesen werden, endlich gegen Beschlüsse, durch welche die Benützung eines Beweises nach §. 279, Absatz 2, bewilligt oder ausgeschlossen oder eine nach §. 286, Absatz 2, in Antrag gebrachte Ergänzung der Beweisaufnahme verweigert wird, ist ein abgesondertes Rechtsmittel nicht zulässig.
+**§. 291.**
+(1) Gegen Beschlüsse, durch welche angebotene Beweise zurückgewiesen, Beweisaufnahmen angeordnet oder einem beauftragten Richter übertragen oder zum Zwecke der Beweisaufnahme Ersuchschreiben erlassen werden, ferner gegen Beschlüsse, durch welche Fragen der Parteien bei der Beweisaufnahme zurückgewiesen werden, endlich gegen Beschlüsse, durch welche die Benützung eines Beweises nach §. 279, Absatz 2, bewilligt oder ausgeschlossen oder eine nach §. 286, Absatz 2, in Antrag gebrachte Ergänzung der Beweisaufnahme verweigert wird, ist ein abgesondertes Rechtsmittel nicht zulässig.
 (2) Beschlüsse, durch welche die stenographische Aufzeichnung einer Beweisaufnahme gestattet, dem Beweisführer die Bestellung eines Ersuchschreibens gemäß §. 283, Absatz 1, übertragen, oder für die Beweisaufnahme oder für die Vorlage der Acten über eine außerhalb des Geltungsgebietes dieses Gesetzes stattfindende Beweisaufnahme eine Frist bestimmt wird, ferner Beschlüsse, durch welche die Ergänzung oder Wiederholung einer Beweisaufnahme angeordnet wird, können durch ein Rechtsmittel überhaupt nicht angefochten werden.
 
 ## § 292
@@ -2024,11 +2052,10 @@ Privaturkunden begründen, sofern sie von den Ausstellern unterschrieben oder mi
 Ob und in melchem Maße Durchstreichungen, Radirungen und andere Auslöschungen, Einschaltungen oder sonstige äußere Mängel einer Urkunde deren Beweiskraft mindern oder dieselbe ganz aufheben, hat das Gericht nach §. 272 zu beurtheilen.
 
 ## § 297
-<!-- {"label":"§ 297","id":"NOR12020433","since":"1898-01-01"} -->
+<!-- {"label":"§ 297","id":"NOR40030248","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Beweisantretung.
-§. 297.
-Urkunden, auf welche sich eine Partei zum Beweise ihrer Angaben beruft, hat sie dem Gerichte vorzulegen, falls nicht nach den Bestimmungen dieses Gesetzes das Gericht selbst die Herbeischaffung und Vorlegung der Urkunden zu veranlassen hat.
+**Beweisantretung.**
+§ 297. Beruft sich eine Partei zum Beweis ihrer Angaben auf Urkunden, so hat sie die maßgeblichen Stellen bestimmt anzugeben oder hervorzuheben. Diese Urkunden sind dem Gericht von der Partei in geordneter und übersichtlicher Form vorzulegen, falls nicht das Gericht selbst die Herbeischaffung und Vorlegung der Urkunden zu veranlassen hat.
 
 ## § 298
 <!-- {"label":"§ 298","id":"NOR12020434","since":"1898-01-01"} -->
@@ -2484,11 +2511,11 @@ Die Vorschriften über den Zeugenbeweis finden auch Anwendung, insoweit zum Bewe
 (2) Die Entscheidung erfolgt, wenn die Ablehnung nicht bei einer Tagsatzung vorgebracht wird, ohne vorhergehende mündliche Verhandlung. Die ablehnende Partei hat die von ihr angegebenen Gründe der Ablehnung auf Verlangen des Gerichtes vor der Entscheidung glaubhaft zu machen. Wird der Ablehnung stattgegeben, so ist ohne Aufschub die Bestellung eines anderen Sachverständigen zu veranlassen.
 
 ## § 357
-<!-- {"label":"§ 357","id":"NOR12020493","since":"1898-01-01"} -->
+<!-- {"label":"§ 357","id":"NOR40030249","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Beweisaufnahme.
-§. 357.
-Das erkennende Gericht oder der mit der Leitung der Beweisaufnahme betraute Richter kann auch die schriftliche Begutachtung anordnen. In diesem Falle sind die Sachverständigen verpflichtet, auf Verlangen über das schriftliche Gutachten mündliche Aufklärungen zu geben oder dasselbe bei der mündlichen Verhandlung zu erläutern.
+**Beweisaufnahme**
+§ 357. (1) Das erkennende Gericht oder der mit der Leitung der Beweisaufnahme betraute Richter kann auch die schriftliche Begutachtung anordnen. Dabei hat das Gericht dem Sachverständigen eine angemessene Frist zu setzen, binnen der er das schriftliche Gutachten zu erstatten hat. Ist die Einhaltung der dem Sachverständigen vom Gericht gesetzten Frist für diesen nicht möglich, so hat er dies dem Gericht binnen 14 Tagen ab Zustellung des Auftrags mitzuteilen und anzugeben, ob überhaupt und innerhalb welcher Frist ihm die Erstattung des Gutachtens möglich ist. Das Gericht kann dem Sachverständigen die Frist verlängern.
+(2) Wird das Gutachten schriftlich erstattet, so sind die Sachverständigen verpflichtet, auf Verlangen über das schriftliche Gutachten mündliche Aufklärungen zu geben oder dieses bei der mündlichen Verhandlung zu erläutern.
 
 ## § 358
 <!-- {"label":"§ 358","id":"NOR12020494","since":"1898-01-01"} -->
@@ -2498,10 +2525,11 @@ Das erkennende Gericht oder der mit der Leitung der Beweisaufnahme betraute Rich
 (2) Ist der Sachverständige für die Erstattung von Gutachten der erforderten Art im allgemeinen beeidet, so genügt die Erinnerung und Berufung auf den geleisteten Eid.
 
 ## § 359
-<!-- {"label":"§ 359","id":"NOR12020495","since":"1898-01-01"} -->
+<!-- {"label":"§ 359","id":"NOR40030250","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 359.
-Den Sachverständigen sind diejenigen bei Gericht befindlichen Gegenstände, Actenstücke und Hilfsmittel mitzutheilen, welche für die Beantwortung der denselben vorgelegten Fragen erforderlich sind.
+**§. 359.**
+(1) Den Sachverständigen sind diejenigen bei Gericht befindlichen Gegenstände, Actenstücke und Hilfsmittel mitzutheilen, welche für die Beantwortung der denselben vorgelegten Fragen erforderlich sind.
+(2) Benötigt der Sachverständige die Mitwirkung der Parteien oder dritter Personen und wird ihm diese auf seine Aufforderung nicht unverzüglich geleistet, so hat der Sachverständige dies dem Gericht unter genauer Auflistung der erforderlichen Mitwirkungshandlungen und der entgegenstehenden Hindernisse mitzuteilen. Das Gericht hat sodann mit abgesondert nicht anfechtbarem Beschluss den Parteien das Erforderliche aufzutragen und ihnen hiefür eine angemessene Frist zu setzen. Dieser Zeitraum ist in die dem Sachverständigen für die Begutachtung gesetzte Frist nicht einzurechnen. Kommen die Parteien der Aufforderung des Gerichts nicht fristgerecht nach, so hat der Sachverständige sein Gutachten ohne Berücksichtigung des Fehlenden zu erstatten. Werden die fehlenden Informationen noch vor Ausarbeitung des Gutachtens nachgebracht, so hat sie der Sachverständige sogleich zu berücksichtigen, ansonsten hat er ein Ergänzungsgutachen zu erstatten. Die Kosten dieses Gutachtens tragen unabhängig vom Verfahrensausgang die säumigen Parteien zur ungeteilten Hand.
 
 ## § 360
 <!-- {"label":"§ 360","id":"NOR12020496","since":"1898-01-01"} -->
@@ -2580,11 +2608,12 @@ Ist eine Sache zu besichtigen, welche sich nach den Angaben des Beweisführers i
 (3) In dem Protokolle ist zu bemerken, ob die Parteien und welche derselben bei Vornahme des Augenscheines anwesend waren, sowie ob und welche Einwendungen von ihnen bei der Vornahme des Augenscheines oder gegen das Protokoll erhoben wurden.
 
 ## § 371
-<!-- {"label":"§ 371","id":"NOR12020507","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 371","id":"NOR40030251","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
 Siebenter Titel.
 Beweis durch Vernehmung der Parteien.
-§ 371. Der Beweis über streitige, für die Entscheidung erhebliche Tatsachen kann auch durch die Vernehmung der Parteien geführt werden; die Anordnung dieser Beweisführung kann auf Antrag oder von Amts wegen erfolgen.
+§ 371. (1) Der Beweis über streitige, für die Entscheidung erhebliche Tatsachen kann auch durch die Vernehmung der Parteien geführt werden; die Anordnung dieser Beweisführung kann auf Antrag oder von Amts wegen erfolgen.
+(2) Kann einer Partei, die durch einen Rechtsanwalt vertreten ist, eine Ladung zu ihrer Einvernahme an der angegebenen Adresse nicht zugestellt werden, so können alle weiteren Ladungen zu Handen des Vertreters erfolgen.
 
 ## § 372
 <!-- {"label":"§ 372","id":"NOR12020508","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -2750,58 +2779,53 @@ Zwischenurtheil.
 (4) In Ansehung der Kosten hat die Vorschrift des §. 52, Absatz 2 sinngemäße Anwendung zu finden.
 
 ## § 394
-<!-- {"label":"§ 394","id":"NOR12020530","since":"1898-01-01"} -->
+<!-- {"label":"§ 394","id":"NOR40030252","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Urtheil auf Grund von Verzicht.
-§. 394.
-(1) Verzichtet der Kläger bei der ersten Tagsatzung oder bei der mündlichen Streitverhandlung auf den geltend gemachten Anspruch, so ist die Klage auf Antrag des Beklagten auf Grund des Verzichtes durch Urtheil abzuweisen.
+**Urtheil auf Grund von Verzicht.**
+**§. 394.**
+(1) Verzichtet der Kläger bei bei der mündlichen Streitverhandlung auf den geltend gemachten Anspruch, so ist die Klage auf Antrag des Beklagten auf Grund des Verzichtes durch Urtheil abzuweisen.
 (2) Bezieht sich der Verzicht nur auf einen von mehreren in der Klage geltend gemachten Ansprüchen oder auf einen Theil eines Anspruches, so kann auf Grund des Verzichtes auf Antrag ein Theilurtheil erlassen werden.
 
 ## § 395
-<!-- {"label":"§ 395","id":"NOR12020531","since":"1898-01-01"} -->
+<!-- {"label":"§ 395","id":"NOR40030253","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Urtheil auf Grund von Anerkenntnis.
-§. 395.
-Wenn der Beklagte den gegen ihn erhobenen Anspruch bei der ersten Tagsatzung oder bei der mündlichen Streitverhandlung ganz oder zum Theile anerkennt, so ist auf Antrag des Klägers dem Anerkenntnis gemäß durch Urtheil zu entscheiden.
+**Urtheil auf Grund von Anerkenntnis.**
+**§. 395.**
+Wenn der Beklagte den gegen ihn erhobenen Anspruch bei der mündlichen Streitverhandlung ganz oder zum Theile anerkennt, so ist auf Antrag des Klägers dem Anerkenntnis gemäß durch Urtheil zu entscheiden.
 
 ## § 396
-<!-- {"label":"§ 396","id":"NOR12020532","since":"1898-01-01"} -->
+<!-- {"label":"§ 396","id":"NOR40030254","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Urtheil in Versäumnisfällen.
-§. 396.
-Wenn die erste Tagsatzung vom Kläger oder vom Beklagten versäumt wird, so ist das auf den Gegenstand des Rechtsstreites bezügliche thatsächliche Vorbringen der erschienenen Partei, soweit dasselbe nicht durch die vorliegenden Beweise widerlegt wird, für wahr zu halten und auf dieser Grundlage auf Antrag der erschienenen Partei über das Klagebegehren durch Versäumungsurtheil zu erkennen.
+**Versäumungsurteil**
+§ 396. (1) Erstattet der Beklagte die Klagebeantwortung nicht rechtzeitig, so ist auf Antrag des Klägers ein Versäumungsurteil zu fällen. Sein auf den Gegenstand des Rechtsstreites bezügliches tatsächliches Vorbringen ist für wahr zu halten, soweit es nicht durch die vorliegenden Beweise widerlegt wird, und auf dieser Grundlage über das Klagebegehren zu erkennen.
+(2) Bleibt eine der Parteien nach rechtzeitig erstatteter Klagebeantwortung oder nach rechtzeitigem Einspruch von einer Tagsatzung aus, bevor sie sich durch mündliches Vorbringen zur Hauptsache in den Streit eingelassen hat, so ist auf Antrag der erschienenen Partei ein Versäumungsurteil nach Abs. 1 zu fällen.
+(3) Hat aber der Beklagte eine noch wahrzunehmende Prozesseinrede erhoben, so kann ein Versäumungsurteil nicht vor ihrer Verwerfung gefällt werden.
+(4) Die Folgen der Versäumung (§ 144) treten von selbst ein. § 145 ist nicht anzuwenden.
 
 ## § 397
-<!-- {"label":"§ 397","id":"NOR12020533","since":"1898-01-01"} -->
+<!-- {"label":"§ 397","id":"NOR40030255","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 397.
-(1) Auf schriftliche Aufsätze, welche die ausgebliebene Partei etwa eingesendet hat, ist kein Bedacht zu nehmen.
-(2) Das Versäumungsurtheil, wie das Urtheil über Verzicht oder Anerkenntnis sind in der ersten Tagsatzung vom Vorsitzenden oder von dem mit der Abhaltung dieser Tagsatzung betrauten Richter zu erlassen.
+§ 397. Über einen Antrag auf Erlassung eines Versäumungs-, Verzichts- oder Anerkenntnisurteils entscheidet der Vorsitzende des Senats. Im Fall des § 396 Abs. 1 ist über den Antrag auf Erlassung eines Versäumungsurteils durch den Vorsitzenden als Einzelrichter binnen acht Tagen ohne Anberaumung einer Verhandlung zu erkennen.
 
 ## § 397a
-<!-- {"label":"§ 397a","id":"NOR12020534","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 397a","id":"NOR40030256","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§ 397a. (1) Gegen ein nach § 396 gefälltes Versäumungsurteil steht dem Ausgebliebenen der mit vorbereitendem Schriftsatz zu erhebende Widerspruch zu; das Recht auf Wiedereinsetzung in den vorigen Stand (§§ 146 ff.) bleibt unberührt. Der vom Beklagten erhobene Widerspruch hat zu enthalten, was nach § 243 Abs. 2 als Inhalt der Klagebeantwortung vorgeschrieben ist; er kann auch weiteres Anbringen enthalten, soweit es nicht bei sonstigem Ausschluß der ersten Tagsatzung (§ 239) vorbehalten ist.
-(2) Die Widerspruchsfrist beträgt vierzehn Tage; sie kann nicht verlängert werden; sie beginnt mit dem Tag nach der Zustellung der schriftlichen Ausfertigung des Versäumungsurteils an den Ausgebliebenen.
-(3) Ist der Widerspruch verspätet eingebracht, so ist er vom Prozeßgericht mit Beschluß zurückzuweisen. Sonst hat das Prozeßgericht ohne Abhaltung einer neuerlichen ersten Tagsatzung nach § 244 vorzugehen; der Widerspruch des Beklagten ist hiebei als rechtzeitig überreichte Klagebeantwortung zu behandeln. Zu Beginn der Streitverhandlung ist das Versäumungsurteil mit Beschluß aufzuheben, auch wenn die dafür anberaumte Tagsatzung nach § 170 nicht durchgeführt wird; der Zustellung einer schriftlichen Ausfertigung dieses Beschlusses bedarf es nicht, ein Rechtsmittel ist gegen ihn nicht zulässig.
+§ 397a. (1) Gegen ein Versäumungsurteil wegen nicht rechtzeitig erstatteter Klagebeantwortung steht dem Säumigen der mit vorbereitendem Schriftsatz zu erhebende Widerspruch zu; das Recht auf Wiedereinsetzung in den vorigen Stand (§§ 146 ff) bleibt unberührt. Der vom Beklagten erhobene Widerspruch hat zu enthalten, was als Inhalt der Klagebeantwortung vorgeschrieben ist; er kann auch weiteres Anbringen enthalten.
+(2) Die Widerspruchsfrist beträgt vierzehn Tage; sie kann nicht verlängert werden; sie beginnt mit dem Tag nach der Zustellung der schriftlichen Ausfertigung des Versäumungsurteils an den Säumigen.
+(3) Ist der Widerspruch verspätet eingebracht, so ist er vom Prozessgericht mit Beschluss zurückzuweisen. Sonst hat das Prozessgericht eine vorbereitende Tagsatzung anzuberaumen; der Widerspruch des Beklagten ist hierbei als rechtzeitig überreichte Klagebeantwortung zu behandeln. Zu Beginn der Streitverhandlung ist das Versäumungsurteil mit Beschluss aufzuheben, auch wenn die dafür anberaumte Tagsatzung nach § 170 nicht durchgeführt wird; der Zustellung einer schriftlichen Ausfertigung dieses Beschlusses bedarf es nicht, ein Rechtsmittel ist gegen ihn nicht zulässig.
 (4) Derjenigen Partei, die den Widerspruch erhoben hat, ist der Ersatz aller Kosten aufzuerlegen, die durch ihre Versäumung und die Verhandlung über den Widerspruch verursacht worden sind.
-(5) Der Widerspruch kann längstens bei zum Ergehen eines der im Abs. 3 genannten Beschlüsse zurückgenommen werden; auf seine Zurücknahme sind die Vorschriften über die Zurücknahme der Klage sinngemäß anzuwenden.
+(5) Der Widerspruch kann längstens bis zum Ergehen eines der im Abs. 3 genannten Beschlüsse zurückgenommen werden; auf seine Zurücknahme sind die Vorschriften über die Zurücknahme der Klage sinngemäß anzuwenden.
 
 ## § 398
-<!-- {"label":"§ 398","id":"NOR12020535","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 398","id":"NOR40030257","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 398.
-(1) Wurde vom Beklagten die Klagebeantwortung nicht rechtzeitig überreicht, so kann der Kläger die Erlassung des Versäumungsurteils in der Hauptsache (§ 396) beantragen. Der Vorsitzende des Senats hat darüber als Einzelrichter binnen acht Tagen ohne Anberaumung einer Verhandlung zu erkennen. Der § 397a ist sinngemäß anzuwenden, wenn der Beklagte bei der ersten Tagsatzung nicht durch einen Rechtsanwalt vertreten war.
-(2) Hat jedoch der Beklagte bei der ersten Tagsatzung die Einrede der Unzulässigkeit des Rechtsweges, der Unzuständigkeit des Gerichtes, der Streitanhängigkeit oder rechtskräftig entschiedenen Streitsache erhoben und wurde eine abgesonderte Verhandlung über diese Einrede angeordnet (§ 260), so kann der Kläger nach Verwerfung der Einreden die Erlassung des Versäumungsurteils in der Hauptsache beantragen. Wurde eine abgesonderte Verhandlung über diese Einreden nicht angeordnet, so kann der Kläger zunächst nur die Anberaumung einer Tagsatzung zur mündlichen Streitverhandlung beantragen. Die Streitverhandlung hat sich in diesem Falle auf die bezeichneten Einreden zu beschränken. Werden sie verworfen, so ist sogleich auf weiteren Antrag des Klägers in der Hauptsache Versäumungsurteil zu erlassen (§ 396).
-(3) Das Erscheinen des Beklagten zur anberaumten Tagsatzung steht der Erlassung des Versäumungsurteils nicht entgegen; auf mündliches Vorbringen des Beklagten, das die Hauptsache betrifft, ist bei der Erlassung des Versäumungsurteils kein Bedacht zu nehmen.
-(4) Das Ausbleiben des Klägers von der auf seinen Antrag anberaumten Tagsatzung hat das Ruhen des Verfahrens zur Folge. Der Beklagte kann weder die Erlassung eines Versäumungsurteils noch die Erstreckung der Tagsatzung zur Aufnahme der Verhandlung in der Hauptsache beantragen.
+§ 398. (1) Solange der Gegner des Säumigen keinen Antrag auf Erlassung eines Versäumungsurteils stellt, sind die Bestimmungen über das Ruhen des Verfahrens (§§ 168 bis 170) sinngemäß anzuwenden.
+(2) Durch einen anderen als den im Abs. 1 genannten Antrag kann das Verfahren erst drei Monate nach Eintritt der Säumnis fortgesetzt werden.
 
 ## § 399
-<!-- {"label":"§ 399","id":"NOR12020536","since":"1898-01-01"} -->
+<!-- {"label":"§ 399","id":"NOR40030258","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 399.
-(1) Wenn nach rechtzeitig überreichter Klagebeantwortung die Tagsatzung zur mündlichen Streitverhandlung anberaumt wurde und eine der Parteien diese oder eine spätere zur mündlichen Streitverhandlung bestimmte Tagsatzung versäumt, so kann die erschienene Partei bei dieser Tagsatzung die Fällung des Urtheiles beantragen. Bei der Urtheilsfällung ist auf neues thatsächliches Vorbringen der erschienenen Partei, das mit dem Inhalte der von ihr überreichten Schriftsätze oder mit ihren früheren Erklärungen und thatsächlichen Angaben in Widerspruch steht, nur insoweit Bedacht zu nehmen, als dasselbe dem Gegner vor der Tagsatzung durch vorbereitenden Schriftsatz mitgetheilt wurde. Dagegen sind bei der Urtheilsfällung nicht bloß die Ergebnisse vorausgegangener Beweisaufnahmen, sondern auch die früheren Erklärungen und thatsächlichen Angaben der nunmehr säumigen Partei zu berücksichtigen, insofern die letzteren in überreichten vorbereitenden Schriftsätzen, im Verhandlungsprotokolle und dessen Anlagen oder im Protokolle beauftragter oder ersuchter Richter beurkundet sind oder den Gegenstand einer vom Gerichte bei einer früheren Tagsatzung verfügten Beweisaufnahme bilden.
-(2) Wird der Antrag, wegen Säumnis einer Partei in der Hauptsache das Urtheil zu fällen, zu einer Zeit gestellt, da über die bei der ersten Tagsatzung angemeldeten Einreden der Unzulässigkeit des Rechtsweges, der Unzuständigkeit des Gerichtes, der Streitanhängigkeit oder Rechtskraft eine abgesonderte Verhandlung anhängig ist, so kann die Urtheilsfällung erst nach Verwerfung dieser Einreden erfolgen.
+§ 399. Das Fernbleiben einer Partei, welche sich bereits durch mündliches Vorbringen zur Hauptsache in den Streit eingelassen hat, von einer Tagsatzung hindert weder den Fortgang des Verfahrens noch berechtigt es die andere Partei dazu, die Fällung eines Versäumungsurteils zu beantragen.
 
 ## § 400
 <!-- {"label":"§ 400","id":"NOR12020537","since":"1898-01-01"} -->
@@ -2817,14 +2841,14 @@ Die Bestimmungen der §§. 396 bis 399 sind auch dann anzuwenden, wenn eine der 
 (2) Desgleichen steht die Säumnis einer Partei der Aufnahme von Beweisen vor dem erkennenden Gerichte, sowie dem Vortrage der Ergebnisse einer nicht vor dem erkennenden Gerichte erfolgten Beweisaufnahme nicht entgegen.
 
 ## § 402
-<!-- {"label":"§ 402","id":"NOR12020539","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 402","id":"NOR40030259","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 402.
-(1) Der Antrag, wegen Säumnis einer Partei das Urtheil zu fällen (§§. 396, 398, 399), ist zurückzuweisen:
+**§. 402.**
+(1) Der Antrag, wegen Säumnis einer Partei das Urtheil zu fällen (§ 396), ist zurückzuweisen:
 - 1. wenn der Nachweis fehlt, daß die nicht erschienene Partei zur Tagsatzung ordnungsmäßig geladen wurde. Der Richter kann sich jedoch auf Antrag der erschienenen Partei die Urteilsfällung bis zu einem von ihm zu bestimmenden Tage vorbehalten und die Verhandlung schließen. Ergibt sich aus dem innerhalb der bestimmten Frist einlangenden Zustellungsscheine oder aus den Erhebungen über die Zustellung, daß die Ladung der säumigen Partei so rechtzeitig zugestellt wurde, daß sie zur Verhandlung erscheinen konnte, so ist binnen acht Tagen nach Einlangen des Zustellungsscheines oder nach Abschluß der Erhebungen über die Zustellung das Versäumungsurteil zu fällen.
 - 2. wenn es bei Gericht offenkundig ist, dass die nicht erschienene Partei durch Naturereignisse oder andere unabwendbare Zufälle am Erscheinen gehindert ist;
 - 3. wenn die erschienene Partei die wegen eines von amtswegen zu berücksichtigenden Umstandes vom Gerichte geforderte Nachweisung bei der Tagsatzung nicht zu beschaffen vermag.
-(2) Der Antrag, gegen Streitgenossen wegen Säumnis das Urtheil zu fällen, ist bei dem Vorhandensein einer nach §. 14 zu beurtheilenden Streitgenossenschaft zurückzuweisen, wenn auch nur betreffs eines der Streitgenossen der Nachweis der Ladung fehlt oder eines der in Z. 2 angeführten Hindernisse obwaltet.
+(2) Der Antrag, gegen Streitgenossen wegen Säumnis das Urtheil zu fällen, ist bei dem Vorhandensein einer nach §. 14 zu beurtheilenden Streitgenossenschaft zurückzuweisen, wenn auch nur betreffs eines der Streitgenossen der Nachweis der Ladung fehlt oder eines der in Z 2 angeführten Hindernisse obwaltet.
 (3) Wenn dem Antrage, wegen Säumnis einer Partei das Urtheil zu fällen, nicht stattgegeben wird, ist die Tagsatzung von amtswegen auf angemessene Zeit zu erstrecken und auch die säumige Partei zur neuen Tagsatzung wieder zu laden.
 
 ## § 403
@@ -2905,10 +2929,10 @@ Wird in einem Urtheile ein Gegenstand zuerkannt, der nicht in einem Geldbetrage 
 Die Berathung und Abstimmung der Richter ist nicht öffentlich. In schwierigeren Fällen kann der Vorsitzende für diese Berathung einen Berichterstatter bestellen.
 
 ## § 414
-<!-- {"label":"§ 414","id":"NOR12020551","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 414","id":"NOR40030260","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 414.
-(1) Das Urtheil ist auf Grund der mündlichen Verhandlung, und zwar wenn möglich, sogleich nach Schluss derselben zu fällen und zu verkünden. Mit dem Urtheile sind die Entscheidungsgründe zu verkünden. Die Verkündung des Urtheiles ist von der Anwesenheit beider Parteien unabhängig. Bei Urteilen in Säumnisfällen kann die Verkündung durch die Bekanntgabe, daß das Urteil nach dem Antrage gefällt wird, ersetzt werden.
+**§. 414.**
+(1) Das Urtheil ist auf Grund der mündlichen Verhandlung, und zwar wenn möglich, sogleich nach Schluss derselben zu fällen und zu verkünden. Mit dem Urtheile sind die Entscheidungsgründe zu verkünden. Die Verkündung des Urtheiles ist von der Anwesenheit beider Parteien unabhängig. Bei Versäumungsurteilen kann die Verkündung durch die Bekanntgabe, daß das Urteil nach dem Antrage gefällt wird, ersetzt werden.
 (2) Der Senat kann sich bei der Verkündung, selbst wenn das Urtheil schon in vollständiger schriftlicher Fassung vorliegt, auf die Bekanntgabe des Wortlautes des Urtheilsspruches und auf die Mittheilung der wesentlichsten Entscheidungsgründe beschränken. Die Festsetzung des Kostenbetrages kann bei der Verkündung des Urtheiles der Ausfertigung desselben vorbehalten bleiben und einem Senatsmitgliede übertragen werden. Noch in der Tagsatzung, in der das Urteil verkündet worden ist, ist den Parteien, welche nicht durch einen Rechtsanwalt vertreten sind, ein Schriftstück auszuhändigen, das den verkündeten Urteilsspruch und eine Belehrung über das Erfordernis der Anmeldung einer beabsichtigten Berufung (§ 461 Abs. 2) enthält.
 (3) Der Vorsitzende hat das Urteil in schriftlicher Abfassung binnen vier Wochen nach der Verkündung zur Ausfertigung abzugeben (§ 416 Abs. 2).
 
@@ -2927,7 +2951,7 @@ Wenn das Urteil nicht sofort nach Schluß der mündlichen Verhandlung gefällt w
 (3) Ein in Anwesenheit beider Parteien verkündetes Urteil auf Grund von Verzicht oder Anerkenntnis wird mit der Verkündung den Parteien gegenüber wirksam und ist in schriftlicher Ausfertigung nur auf Verlangen der Parteien zuzustellen. Das dem Klagebegehren stattgebende Versäumungsurteil wird dem Kläger gegenüber mit der Verkündung (§ 414 Absatz 1) wirksam, eine Ausfertigung dieses Urteils wird dem Kläger nur auf sein Verlangen behändigt.
 
 ## § 417
-<!-- {"label":"§ 417","id":"NOR12020554","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 417","id":"NOR40030261","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
 Schriftliche Ausfertigung.
 §. 417.
@@ -2937,7 +2961,7 @@ Schriftliche Ausfertigung.
 - 3. den Urteilsspruch;
 - 4. die Entscheidungsgründe.
 (2) Der Urteilsspruch und die Entscheidungsgründe sind äußerlich zu sondern. Die Entscheidungsgründe haben in gedrängter Darstellung zu enthalten: das wesentliche Vorbringen und die Anträge der Parteien, die Außerstreitstellungen, die Tatsachenfeststellungen, die Beweiswürdigung und die rechtliche Beurteilung.
-(3) Das auf Grund der §§ 179, 181, Abs. 2, 275, Abs. 2, und 278, Abs. 2, vom Gerichte für unstatthaft erklärte Vorbringen, sowie jene Beweise, deren Benutzung wegen des fruchtlosen Verstreichens einer für die Beweisaufnahme bestimmten Frist nicht gestattet wurde, sind im Urteil anzuführen.
+(3) Das auf Grund der §§ 179, 180 Abs. 2, 275, Abs. 2, und 278, Abs. 2, vom Gerichte für unstatthaft erklärte Vorbringen, sowie jene Beweise, deren Benutzung wegen des fruchtlosen Verstreichens einer für die Beweisaufnahme bestimmten Frist nicht gestattet wurde, sind im Urteil anzuführen.
 (4) Versäumungs-, Verzicht- und Anerkenntnisurteile können in gekürzter Form und mit Benutzung einer Ausfertigung der Klage oder einer Rubrik ausgefertigt werden. Die näheren Vorschriften werden durch Verordnung erlassen.
 
 ## § 417a
@@ -3034,11 +3058,12 @@ In Ansehung der Ertheilung von Ausfertigungen und Auszügen, dann der Berichtigu
 (2) Die durch die Vorschriften des zweiten Theiles für den Senat oder dessen Vorsitzenden begründeten Befugnisse und Obliegenheiten sind im Verfahren vor Bezirksgerichten durch den Einzelrichter auszuüben.
 
 ## § 432
-<!-- {"label":"§ 432","id":"NOR12020570","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+<!-- {"label":"§ 432","id":"NOR40030262","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 432.
+**§. 432.**
 (1) Der Richter hat Parteien, welche rechtsunkundig und nicht durch Rechtsanwälte vertreten sind, erforderlichenfalls die zur Vornahme ihrer Processhandlungen nöthige Anleitung zu geben und dieselben über die mit ihren Handlungen oder Unterlassungen verbundenen Rechtsfolgen zu belehren.
 (2) Insbesondere hat der Richter solche Parteien bei Verkündung seiner Entscheidungen auf die Frist, binnen welcher eine Entscheidung durch ein Rechtsmittel angefochten werden kann, und auf die gesetzlichen Bestimmungen, welche die Bestellung eines Rechtsanwalts als Processbevollmächtigten für die Ergreifung des Rechtsmittels vorschreiben, aufmerksam zu machen.
+(3) Einer Partei, die sich in einem Schriftsatz nicht verständlich auszudrücken vermag, ist unter Setzung einer angemessenen Frist der Auftrag zu erteilen, den Schriftsatz nach Bestellung eines geeigneten Bevollmächtigten, erforderlichenfalls eines Rechtsanwalts, neuerlich einzubringen, andernfalls der Schriftsatz als nicht eingebracht anzusehen ist. § 84 Abs. 3 gilt sinngemäß.
 
 ## § 433
 <!-- {"label":"§ 433","id":"NOR12020571","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
@@ -3048,11 +3073,11 @@ In Ansehung der Ertheilung von Ausfertigungen und Auszügen, dann der Berichtigu
 (2) Gegen die Entscheidung über einen solchen Antrag ist ein Rechtsmittel nicht zulässig.
 
 ## § 434
-<!-- {"label":"§ 434","id":"NOR12020572","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 434","id":"NOR40030263","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 434.
+**§. 434.**
 (1) Die Klage, sowie alle außerhalb der mündlichen Verhandlung vorzubringenden Gesuche, Anträge und Mittheilungen können die Parteien, wenn sie nicht durch Rechtsanwalt vertreten sind, zu Protokoll anbringen.
-(2) Klagen und Widersprüche gegen ein Versäumungsurteil (§§ 397a, 442a) können von einer Partei auch beim Bezirksgericht ihres Aufenthalts mündlich zu Protokoll erklärt werden; dieses Bezirksgericht hat das Protokoll dem Prozeßgericht unverzüglich zu übersenden.
+(2) Klagen und Widersprüche gegen ein Versäumungsurteil können von einer Partei auch beim Bezirksgericht ihres Aufenthalts mündlich zu Protokoll erklärt werden; dieses Bezirksgericht hat das Protokoll dem Prozeßgericht unverzüglich zu übersenden.
 
 ## § 435
 <!-- {"label":"§ 435","id":"NOR12020573","since":"1919-03-01","amended_by":"RGBl. Nr. 95/1919"} -->
@@ -3087,34 +3112,31 @@ Die Ladung des Beklagten geschieht durch Zustellung einer schriftlichen Ausferti
 (2) In diesem Falle ist das Klagebegehren in dem Verhandlungsprotokolle aufzuzeichnen.
 
 ## § 440
-<!-- {"label":"§ 440","id":"NOR40022192","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 440","id":"NOR40030264","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
 §. 440.
-(1) Im bezirksgerichtlichen Verfahren ist in der Regel schon die erste Tagsatzung zur Vornahme der Streitverhandlung zu bestimmen. Es kann jedoch die abgesonderte Abhaltung einer ersten Tagsatzung zur Vornahme der im §. 239 bezeichneten Processhandlungen angeordnet werden. In diesem Falle kann bei der ersten Tagsatzung auch der Sachverhalt soweit erörtert werden, als es nothwendig ist, um die für die Vorbereitung der mündlichen Streitverhandlung erforderlichen prozeßleitenden Verfügungen zu treffen.
+(1) Im bezirksgerichtlichen Verfahren soll tunlichst schon in der vorbereitenden Tagsatzung das Beweisverfahren durchgeführt werden. Ist aber insbesondere nach dem Inhalt der Klage anzunehmen, dass sich der Beklagte nicht in den Streit einlassen werde, so kann die vorbereitende Tagsatzung auf die in § 258 Abs. 1 Z 1 und 2 genannten Punkte beschränkt werden; § 258 Abs. 2 ist in diesem Fall nicht anzuwenden.
 (2) Die im zweiten Teil enthaltenen Vorschriften über die Verpflichtung des Beklagten zur Beantwortung der Klage mittels vorbereitenden Schriftsatzes sind im Verfahren vor Bezirksgerichten nicht anzuwenden.
-(3) In Rechtsstreitigkeiten, welche die Richtigkeit einer Rechnung, eine Vermögensauseinandersetzung oder ähnliche Verhältnisse betreffen, bei denen eine erhebliche Anzahl von streitigen Ansprüchen oder Gegenansprüchen und Erinnerungen zu verhandeln ist, kann jedoch das Gericht den Parteien, wenn sie durch Rechtsanwälte vertreten sind, den Wechsel vorbereitender Schriftsätze auftragen oder zur Vorbereitung der mündlichen Streitverhandlung die Parteien zu gerichtlichem Protokoll einvernehmen.
-(4) Die mündliche Verhandlung ist womöglich bei der ersten über die Klage bestimmten Tagsatzung zu Ende zu führen.
+(3) Sind die Parteien durch Rechtsanwälte vertreten, so kann ihnen der Wechsel vorbereitender Schriftsätze aufgetragen werden.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 76/2002)
 (5) Der Auftrag zur schriftlichen Feststellung von Anträgen und Erklärungen (§. 265) kann vom Richter nur denjenigen Parteien ertheilt werden, welche bei der mündlichen Verhandlung durch Rechtsanwälte vertreten sind.
 (6) Die Höhe eines aufgetragenen Kostenvorschusses kann schon dann angefochten werden (§ 332 Abs. 2), wenn der Gesamtbetrag der einer Partei aufgetragenen Vorschüsse 1 250 Euro übersteigt.
 
 ## § 441
-<!-- {"label":"§ 441","id":"NOR12020579","since":"1898-01-01"} -->
+<!-- {"label":"§ 441","id":"NOR40030265","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 441.
-Die Einrede der Unzuständigkeit des Gerichtes hat der Beklagte auch dann, wenn schon die erste Tagsatzung zur mündlichen Streitverhandlung bestimmt ist, bei derselben vorzubringen, bevor er sich in die Verhandlung über die Hauptsache einlässt. Nach Abhaltung der ersten Tagsatzung oder nach Einlassung des Beklagten zur Hauptsache kann die Unzuständigkeit des Gerichtes nur unter den Voraussetzungen des §. 240 Absatz 2 berücksichtigt werden.
+§ 441. Die Einrede der Unzuständigkeit des Gerichtes hat der Beklagte vorzubringen, bevor er sich in die Verhandlung über die Hauptsache einlässt. Nach Einlassung des Beklagten zur Hauptsache kann die Unzuständigkeit des Gerichtes nur unter den Voraussetzungen des § 240 berücksichtigt werden.
 
 ## § 442
-<!-- {"label":"§ 442","id":"NOR12020580","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+<!-- {"label":"§ 442","id":"NOR40030266","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 442.
-(1) Bleibt eine der Parteien von der ersten, sei es zur Vornahme der im § 239 bezeichneten Prozeßhandlungen, sei es sofort zur Vornahme der mündlichen Streitverhandlung bestimmten Tagsatzung oder bleibt der Beklagte von der ersten zur Vornahme der mündlichen Streitverhandlung bestimmten Tagsatzung nach vorausgegangener ersten Tagsatzung im Sinne des § 239 aus, so ist auf Antrag gegen den Ausgebliebenen gemäß § 396 Versäumungsurteil zu fällen.
-(2) Ein Versäumungsurteil ist jedoch nicht zu fällen, wenn der Beklagte bereits von der ersten Tagsatzung im Sinne des § 239 ausgeblieben war und gegen ein deshalb ergangenes Versäumungsurteil Widerspruch nach § 397a erhoben hat.
-(3) Bleibt der Kläger von der ersten zur Vornahme der mündlichen Streitverhandlung bestimmten Tagsatzung nach vorausgegangener ersten Tagsatzung im Sinne des § 239 aus oder wird eine spätere Tagsatzung von einer der Parteien versäumt und soll in der Urteilsfällung (§ 399) auf neues thatsächliches Vorbringen der erschienenen Partei Bedacht genommen werden, das mit dem Inhalte der von ihr etwa überreichten vorbereitenden Schriftsätze oder mit ihren früheren Erklärungen und thatsächlichen Angaben in Widerspruch steht und dem Gegner auch nicht vor der Tagsatzung durch vorbereitenden Schriftsatz bekanntgegeben wurde, so ist dieses neue Vorbringen auf Antrag der erschienenen Partei zu Protokoll festzustellen und die säumige Partei unter Mittheilung einer Abschrift dieses Protokolles neuerlich zur Streitverhandlung zu laden. Die weitere Säumnis des Gegners steht sodann der Berücksichtigung des zu Protokoll festgestellten Vorbringens bei der Urtheilsfällung nicht mehr entgegen.
+§ 442. (1) Bleibt eine der Parteien von einer Tagsatzung aus, bevor sie sich durch mündliches Vorbringen zur Hauptsache in den Streit eingelassen hat, so ist auf Antrag der erschienenen Partei ein Versäumungsurteil nach § 396 zu fällen.
+(2) Stellt der nicht durch einen Rechtsanwalt vertretene Gegner des Säumigen keinen Antrag auf Erlassung eines Versäumungsurteils, weil trotz Säumnis einer Partei auf neues tatsächliches Vorbringen der erschienenen Partei Bedacht genommen werden soll, das mit dem Inhalt der von ihr etwa überreichten vorbereitenden Schriftsätze oder mit ihren früheren Erklärungen und tatsächlichen Angaben im Widerspruch steht und dem Gegner auch nicht vor der Tagsatzung durch vorbereitenden Schriftsatz bekannt gegeben wurde, so ist dieses neue Vorbringen zu Protokoll zu nehmen und die säumige Partei unter Mitteilung einer Abschrift dieses Protokolles neuerlich zur Streitverhandlung zu laden. Die weitere Säumnis des Gegners steht sodann der Berücksichtigung des zu Protokoll festgestellten Vorbringens bei der Fällung des Versäumungsurteils nicht mehr entgegen.
 
 ## § 442a
-<!-- {"label":"§ 442a","id":"NOR12020581","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+<!-- {"label":"§ 442a","id":"NOR40030267","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§ 442a. (1) Gegen Versäumungsurteile nach § 442 Abs. 1 kann Widerspruch nach § 397a erhoben werden.
+§ 442a. (1) Gegen ein Versäumungsurteil kann Widerspruch nach § 397a erhoben werden, es sei denn, die Partei hat in diesem Verfahren schon einmal Widerspruch gegen ein Versäumungsurteil erhoben. Der Widerspruch ist ausgeschlossen, wenn in dem Verfahren bereits Einspruch gegen einen Zahlungsbefehl oder Einwendungen im Mandatsverfahren oder im Bestandverfahren erhoben wurden.
 (2) Der Beklagte hat Anspruch auf Ersatz der Kosten eines von ihm erhobenen Widerspruchs (§ 397a Abs. 4) nur, wenn ihm das Gericht nach § 440 Abs. 3 aufgetragen hatte, das darin Enthaltene in einem Schriftsatz vorzubringen.
 
 ## § 443
@@ -3122,13 +3144,6 @@ Die Einrede der Unzuständigkeit des Gerichtes hat der Beklagte auch dann, wenn 
 
 **§. 443.**
 Die Protokollirung des thatsächlichen und Beweisvorbringens der Parteien hat, falls nicht vorbereitende Schriftsätze vorliegen (§. 210 Absatz 1), in der Regel auf die in §. 211 bezeichnete Art zu geschehen.
-
-## § 444
-<!-- {"label":"§ 444","id":"NOR12020583","since":"1898-01-01"} -->
-
-§. 444.
-(1) Wenn sich bei einer Tagsatzung die Nothwendigkeit ergibt, einen Beweisbeschluss im Sinne des §. 277, Absatz 3, zu erlassen und die Verhandlung nicht schon bei derselben Tagsatzung für geschlossen erklärt wird, kann von der Protokollirung des auf den Sachverhalt sich beziehenden Parteienvorbringens abgesehen und dessen Darstellung der Ausfertigung des Beweisbeschlusses vorbehalten werden.
-(2) Den Parteien sind Ausfertigungen des Beweisbeschlusses zuzustellen. Gegen etwa darin enthaltene unrichtige Angaben über das thatsächliche und Beweisvorbringen der Parteien kann bei der nächsten mündlichen Streitverhandlung Widerspruch erhoben werden. Der Widerspruch ist im Verhandlungsprotokolle oder mittels kurzer Niederschriften zu beurkunden. (§. 212, Absatz 2 und 3.)
 
 ## § 446
 <!-- {"label":"§ 446","id":"NOR12020585","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -3143,70 +3158,13 @@ Wenn ein nicht ausschließlich zur Ausübung der Gerichtsbarkeit in Handelssache
 In den Ausfertigungen der Urtheile ist insbesondere hervorzuheben, dass für die Ergreifung eines Rechtsmittels gegen das Urtheil, sowie für das Rechtsmittelverfahren überhaupt die Vertretung durch einen Rechtsanwalt erforderlich ist.
 
 ## § 448
-<!-- {"label":"§ 448","id":"NOR40022193","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 448","id":"NOR40030268","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Mahnverfahren
-§ 448. (1) In Rechtsstreitigkeiten über Klagen, mit denen ausschließlich die Zahlung eines 10 000 Euro nicht übersteigenden Geldbetrags begehrt wird, hat das Gericht ohne vorhergehende mündliche Verhandlung und ohne Vernehmung des Beklagten einen durch die Unterlassung des Einspruchs bedingten Zahlungsbefehl zu erlassen, sofern nicht ein Zahlungsauftrag zu erlassen ist (§§ 548 bis 559).
-(2) Ein Zahlungsbefehl darf nicht erlassen werden, wenn
-- 1. die Klage zurückzuweisen ist;
-- 2. nach den Angaben in der Klage oder offenkundig (§ 269) die Forderung nicht klagbar, noch nicht fällig, von einer Gegenleistung abhängig oder der Beklagte unbekannten Aufenthalts ist;
-- 3. der Beklagte seinen Wohnsitz, gewöhnlichen Aufenthalt oder Sitz im Ausland hat.
-
-## § 448a
-<!-- {"label":"§ 448a","id":"NOR40022194","since":"2002-01-01"} -->
-
-§ 448a. (1) Hat eine Partei durch unrichtige oder unvollständige Angaben in der Klage die Erlassung eines bedingten Zahlungsbefehls über eine oder mehrere Forderungen samt Zinsen oder bestimmter Kosten erschlichen oder zu erschleichen versucht, insbesondere durch die Geltendmachung einer Nebenforderung im Sinn des § 54 Abs. 2 JN als Teil der Hauptforderung, ohne dies gesondert anzuführen, so hat das Prozeßgericht über sie eine Mutwillensstrafe von mindestens 70 Euro zu verhängen.
-(2) Vermutet das Gericht insbesondere schon auf Grund der Klagsangaben, daß ein solcher bedingter Zahlungsbefehl erschlichen werden soll, so kann die Partei vorgeladen oder ihr die Klage mit der Anweisung zurückgestellt werden, die gleichzeitig zu bezeichnenden, für die Entkräftung der Vermutung erheblichen tatsächlichen Angaben zu machen.
-(3) Wird der Vorladung oder der Anweisung trotz vorheriger Bekanntgabe des drohenden Nachteils nicht oder nicht ausreichend entsprochen, so ist die anhängige beziehungsweise wieder eingebrachte Klage zurückzuweisen.
-(4) Gegen die nach Abs. 2 ergangenen Beschlüsse ist ein abgesondertes Rechtsmittel nicht statthaft.
-
-## § 449
-<!-- {"label":"§ 449","id":"NOR12020589","since":"1983-05-01"} -->
-
-§ 449. Der Zahlungsbefehl hat neben den für Beschlüsse geforderten Angaben zu enthalten:
-- 1. die Aufschrift Zahlungsbefehl;
-- 2. den Auftrag an den Beklagten, binnen vierzehn Tagen bei sonstiger Exekution die Forderung samt Zinsen und die vom Gericht bestimmten Kosten zu zahlen oder, wenn er die geltend gemachten Ansprüche bestreitet, gegen den Zahlungsbefehl Einspruch zu erheben; werden mehrere Forderungen eingeklagt, so sind diese gesondert anzuführen;
-- 3. den Beisatz, daß der Zahlungsbefehl nur durch Erhebung des Einspruchs außer Kraft gesetzt werden kann;
-- 4. den Hinweis, daß im Fall der Erhebung des Einspruchs das ordentliche Verfahren über die Klage stattfinden wird.
-
-## § 450
-<!-- {"label":"§ 450","id":"NOR12020590","since":"1983-05-01"} -->
-
-§ 450. (1) Zahlungsbefehle können in gekürzter Form und mit Benützung einer Ausfertigung der Klage oder einer Rubrik ausgefertigt werden. Für diejenigen Fälle, für die keine Verordnung nach § 453 gilt, ist das Nähere durch Verordnung so zu regeln, daß die leichte und sichere Erfaßbarkeit des Inhalts der Urkunde für die Parteien gewährleistet ist und überflüssiger Arbeitsaufwand bei der Herstellung der Ausfertigungen vermieden wird.
-(2) Der Zahlungsbefehl ist dem Beklagten mit der Klage zuzustellen.
-(3) Gegen die Erlassung des Zahlungsbefehls ist ein Rechtsmittel nicht zulässig, doch kann die im Zahlungsbefehl enthaltene Kostenentscheidung mit Rekurs angefochten werden.
-
-## § 451
-<!-- {"label":"§ 451","id":"NOR40022195","since":"2002-01-01"} -->
-
-§ 451. (1) Gegen den Zahlungsbefehl steht dem Beklagten der Einspruch zu. Selbst wenn der Streitwert 4 000 Euro übersteigt, bedarf es dabei nicht der Vertretung durch einen Rechtsanwalt; gleiches gilt für die Zurücknahme des Einspruchs. Schriftliche Einsprüche können auch in einfacher Ausfertigung und ohne Beibringung von Rubriken überreicht werden; es genügt, daß aus dem Schriftstück die Absicht, Einspruch zu erheben, deutlich hervorgeht. Der Beklagte, der nicht durch einen Rechtsanwalt vertreten ist, kann Einsprüche und Anträge auf Bewilligung der Wiedereinsetzung in den vorigen Stand auch beim Bezirksgericht seines Aufenthalts mündlich zu Protokoll geben; dieses hat das Protokoll dem Prozeßgericht unverzüglich zu übersenden.
-(2) Die Einspruchsfrist beträgt vierzehn Tage; sie kann nicht verlängert werden. Sie beginnt mit der Zustellung der schriftlichen Ausfertigung des Zahlungsbefehls an den Beklagten.
-
-## § 452
-<!-- {"label":"§ 452","id":"NOR12020592","since":"1989-08-01"} -->
-
-§ 452. (1) Mit der rechtzeitigen Erhebung des Einspruchs tritt der Zahlungsbefehl außer Kraft, soweit sich der Einspruch nicht ausdrücklich nur gegen einen Teil des Klagebegehrens richtet. Verspätet erhobene Einsprüche sind ohne Verhandlung mit Beschluß zurückzuweisen.
-(2) Ist ordnungsgemäß Einspruch erhoben worden, so hat das Gericht nach den §§ 440 ff. vorzugehen. Ist der Einspruch begründet, so ist dem Kläger eine Ausfertigung oder eine Abschrift des Schriftsatzes oder des ihn ersetzenden Protokolls zuzustellen.
-(3) Der § 552 Abs. 4 und 5 ist sinngemäß anzuwenden.
-
-## § 453
-<!-- {"label":"§ 453","id":"NOR12039141","since":"1997-04-01"} -->
-
-§ 453. (1) Das Mahnverfahren kann mit Hilfe automationsunterstützter Datenverarbeitung durchgeführt werden, sobald hiefür die technischen und personellen Voraussetzungen erfüllt sind.
-(2) Der Zeitpunkt, ab dem bei einem Gericht nach der Erfüllung der Voraussetzungen nach dem Abs. 1 das Mahnverfahren automationsunterstützt durchgeführt wird, ist vom Gerichtsvorsteher durch Edikt festzustellen; dieses Edikt ist spätestens 14 Tage vorher im Amtsblatt zur Wiener Zeitung zu verlautbaren und der zuständigen Rechtsanwaltskammer zuzustellen.
-(3) Der Bundesminister für Justiz wird ermächtigt, zur Ermöglichung einer zweckmäßigeren Behandlung der Eingaben (§ 74) im Mahnverfahren mit Verordnung Formblätter einzuführen, deren sich der Kläger bei solchen Eingaben an ein Gericht, das das Mahnverfahren mit Hilfe automationsunterstützter Datenverarbeitung durchführt, zu bedienen hat; diese Formblätter sind so auszugestalten, daß sie der Kläger auch leicht und sicher verwenden kann.
-
-## § 453a
-<!-- {"label":"§ 453a","id":"NOR12020594","since":"1986-03-01"} -->
-
-§ 453a. Für das Mahnverfahren, das mit Hilfe automationsunterstützter Datenverarbeitung durchgeführt wird, gelten folgende Besonderheiten:
-- 1. Klagen und andere Schriftsätze im Mahnverfahren können in einfacher Ausfertigung und ohne Beibringung von Rubriken überreicht werden; § 81 Abs. 1 bleibt unberührt;
-- 2. an die Stelle der Zustellung der Klage tritt die Zustellung des Zahlungsbefehls, wenn dieser den Klagsinhalt vollständig wiedergibt oder ihm eine Abschrift der Klage sowie die vom Kläger vorzulegenden (§ 81 Abs. 1) Abschriften ihrer Beilagen angeschlossen sind; das gilt sinngemäß für andere Anträge im Mahnverfahren und die hierüber ergehenden Beschlüsse;
-- 3. (Anm.: Aufgehoben durch Artikel II Abs. 3 lit. c, BGBl. Nr. 71/1986)
-- 4. ergeht ein Auftrag zur Verbesserung einer Eingabe (§ 84), weil sich der Kläger nicht des hiefür eingeführten Formblatts bedient hat, so ist diesem Auftrag das entsprechende Formblatt anzuschließen;
-- 5. die §§ 11, 12 und 47 Abs. 4 zweiter und dritter Satz des Datenschutzgesetzes, BGBl. Nr. 565/1978, sind nicht anzuwenden;
-die Betriebsordnung gemäß § 10 des Datenschutzgesetzes ist vom Bundesminister für Justiz zu erlassen;
-- 6. der Bund haftet für durch den Einsatz der automationsunterstützten Datenverarbeitung verursachte Schäden aus Fehlern bei der Durchführung des Mahnverfahrens; die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht; im übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
+§ 448. Für das bezirksgerichtliche Mahnverfahren gelten folgende Besonderheiten:
+- 1. Für die Erhebung des Einspruchs bedarf es nicht der Vertretung durch einen Rechtsanwalt; Gleiches gilt für die Zurücknahme des Einspruchs. Schriftliche Einsprüche können auch in einfacher Ausfertigung und ohne Beibringung von Rubriken überreicht werden; es genügt, dass aus dem Schriftstück die Absicht, Einspruch zu erheben, deutlich hervorgeht.
+- 2. Der Beklagte, der nicht durch einen Rechtsanwalt vertreten ist, kann Einsprüche und Anträge auf Bewilligung der Wiedereinsetzung in den vorigen Stand auch beim Bezirksgericht seines Aufenthalts mündlich zu Protokoll geben; dieses hat das Protokoll dem Prozessgericht unverzüglich zu übersenden.
+- 3. Ist der Einspruch begründet, so ist dem Kläger eine Ausfertigung oder eine Abschrift des Schriftsatzes oder des ihn ersetzenden Protokolls zuzustellen.
+- 4. Ist ordnungsgemäß Einspruch erhoben worden, so hat das Gericht nach den §§ 440 ff vorzugehen.
 
 ## § 454
 <!-- {"label":"§ 454","id":"NOR12020595","since":"1898-01-01"} -->
@@ -3248,15 +3206,15 @@ Der Richter kann während der Verhandlung die Anwendung einer oder mehrerer der 
 Die Entscheidung hat sogleich nach geschlossener Verhandlung mittels Beschlusses (Endbeschluss) zu erfolgen und sich darauf zu beschränken, eine einstweilige Norm für den thatsächlichen Besitzstand aufzustellen oder provisorisch nach dem Gesetze (§§. 340 bis 343a. b. G. B.) eine Untersagung oder Sicherstellung auszusprechen. Die spätere gerichtliche Geltendmachung des Rechtes zum Besitze und der davon abhängigen Ansprüche wird dadurch nicht gehindert. In der Begründung des Beschlusses ist auch eine gedrängte Darstellung des Sachverhaltes zu geben. Die Frist zur Erfüllung der dem Verurtheilten auferlegten Verbindlichkeit hat der Richter nach den Umständen des einzelnen Falles zu bestimmen. Der § 417 a gilt sinngemäß.
 
 ## § 460
-<!-- {"label":"§ 460","id":"NOR12041162","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
+<!-- {"label":"§ 460","id":"NOR40030269","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
 Besondere Bestimmungen für das
 Verfahren in Ehesachen
 § 460. In Ehesachen (§ 49 Abs. 2 Z 2b JN) und Verfahren in anderen nicht rein vermögensrechtlichen aus dem gegenseitigen Verhältnis zwischen Ehegatten entspringenden Streitigkeiten (§ 49 Abs. 2 Z 2c JN) gelten folgende besondere Bestimmungen:
 - 1. Das Gericht soll die Parteien zum persönlichen Erscheinen auffordern, wenn nicht wichtige Gründe dagegen sprechen. Das Erscheinen der Parteien ist erforderlichenfalls nach § 87 GOG durchzusetzen.
-- 2. Es findet keine erste Tagsatzung statt.
+- 2. Zur vorbereitenden Tagsatzung ist die Partei, nicht aber eine informierte Person nach § 258 Abs. 2 stellig zu machen.
 - 3. Die Verhandlung ist nicht öffentlich.
-- 4. Im Verfahren über die Nichtigerklärung oder die Feststellung des Bestehens oder Nichtbestehens einer Ehe hat das Gericht von Amts wegen dafür zu sorgen, daß alle für die Entscheidung maßgeblichen tatsächlichen Umstände aufgeklärt werden; der § 183 Abs. 2 gilt nicht.
+- 4. Im Verfahren über die Nichtigerklärung oder die Feststellung des Bestehens oder Nichtbestehens einer Ehe hat das Gericht von Amts wegen dafür zu sorgen, daß alle für die Entscheidung maßgeblichen tatsächlichen Umstände aufgeklärt werden; der § 183 Abs. 2 gilt nicht. Das Gericht kann nicht erwiesene Tatsachenvorbringen unberücksichtigt lassen und von der Aufnahme von Beweisen Abstand nehmen, wenn solche Tatsachen der Beweise von einer Partei verspätet vorgebracht beziehungsweise angeboten werden und bei sorgfältiger Berücksichtigung aller Umstände kein vernünftiger Zweifel besteht, dass damit das Verfahren verschleppt werden soll und die Zulassung des Vorbringens oder der Beweise die Erledigung des Verfahrens erheblich verzögern würde. § 179 gilt nicht.
 - 5. Erscheint der Kläger zur mündlichen Verhandlung nicht, so ist die Klage auf Antrag des Beklagten vom Gericht als ohne Verzicht auf den Anspruch zurückgenommen zu erklären.
 - 6. Im Protokoll sind auch die Geburtsdaten und die Religion der Parteien, Anzahl und Alter ihrer Kinder und der Zeitpunkt des Abschlusses ihrer Ehe festzuhalten sowie, ob Ehepakte errichtet worden sind.
 - 6a. Ist eine Partei nicht durch einen Rechtsanwalt vertreten, so hat sich das Gericht durch Befragung der Partei ein Bild von ihren Kenntnissen der gesamten Scheidungsfolgen einschließlich der sozialversicherungsrechtlichen Folgen zu machen und auf entsprechende Beratungsangebote hinzuweisen. Mangeln der Partei offenbar diese Kenntnisse, so ist auf ihren Antrag die Tagsatzung zu erstrecken, um der Partei Gelegenheit zur Einholung einer Beratung zu geben, es sei denn, daß bei sorgfältiger Berücksichtigung aller Umstände kein vernünftiger Zweifel darüber besteht, daß durch den Antrag auf Erstreckung der Tagsatzung der Prozeß verschleppt werden soll.
@@ -3588,11 +3546,11 @@ Im Fall des Ausbleibens einer Partei ist über die Berufung dennoch zu verhandel
 (3) Das erstrichterliche Urtheil darf nur soweit abgeändert werden, als eine Abänderung beantragt ist.
 
 ## § 498
-<!-- {"label":"§ 498","id":"NOR12020749","since":"1898-01-01"} -->
+<!-- {"label":"§ 498","id":"NOR40030270","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§. 498.
+**§. 498.**
 (1) Das Berufungsgericht hat seiner Entscheidung die in den erstrichterlichen Processacten und im Urtheile der ersten Instanz festgestellten, durch die geltend gemachten Berufungsgründe nicht berührten Ergebnisse der Verhandlung und Beweisführung zugrunde zu legen, soweit dieselben nicht durch die Berufungsverhandlung selbst eine Berichtigung erfahren haben.
-(2) Welche Bedeutung dem Widerspruche beizumessen ist, der gegen einzelne Feststellungen eines Protokolles erster Instanz oder gegen die in der Ausfertigung eines Beweisbeschlusses oder im Urtheilsthatbestande enthaltenen Angaben über thatsächliches und Beweisvorbringen (§§. 444, 445) rechtzeitig erhoben wurde, hat das Berufungsgericht, nöthigenfalls nach mündlicher Verhandlung über die vom Widerspruche betroffenen Feststellungen und Angaben (§. 488), unter sorgfältiger Würdigung der Ergebnisse des Berufungsverfahrens und aller sonstigen Umstände zu beurtheilen.
+(2) Welche Bedeutung dem Widerspruche beizumessen ist, der gegen einzelne Feststellungen eines Protokolles erster Instanz rechtzeitig erhoben wurde, hat das Berufungsgericht, nöthigenfalls nach mündlicher Verhandlung über die vom Widerspruche betroffenen Feststellungen und Angaben (§. 488), unter sorgfältiger Würdigung der Ergebnisse des Berufungsverfahrens und aller sonstigen Umstände zu beurtheilen.
 
 ## § 499
 <!-- {"label":"§ 499","id":"NOR12020641","since":"1898-01-01"} -->
@@ -3629,7 +3587,7 @@ zutrifft;
 (2) Der Abs. 1 gilt nicht für die im § 502 Abs. 4 und 5 bezeichneten Streitigkeiten.
 
 ## § 502
-<!-- {"label":"§ 502","id":"NOR40022198","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 502","id":"NOR40030271","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
 **Zweiter Abschnitt.**
 **Revision.**
@@ -3641,7 +3599,8 @@ zutrifft;
 (5) Die Abs. 2 und 3 gelten nicht
 - 1. für die im § 49 Abs. 2 Z 1, 2a, 2b und 2c JN bezeichneten familienrechtlichen Streitigkeiten;
 - 2. für die unter § 49 Abs. 2 Z 5 JN fallenden Streitigkeiten, wenn dabei über eine Kündigung, über eine Räumung oder über das Bestehen oder Nichtbestehen des Vertrags entschieden wird;
-- 3. für die unter § 55 Abs. 4 JN fallenden Streitigkeiten.
+- 3. für die unter § 55 Abs. 4 JN fallenden Streitigkeiten;
+- 4. für Streitigkeiten in Arbeits- und Sozialrechtssachen.
 
 ## § 503
 <!-- {"label":"§ 503","id":"NOR12020646","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -3841,9 +3800,9 @@ so ist die Rekursschrift oder eine Abschrift des sie ersetzenden Protokolls dem 
 (2) Der Abs. 1 gilt im Fall des Abs. 1 Z 3 auch für Rekurse gegen Entscheidungen des Rekursgerichts, für außerordentliche Revisionsrekurse jedoch mit den Maßgaben, die sich aus der sinngemäßen Anwendung der §§ 507, 507a, 507b und 508a ergeben.
 
 ## § 522
-<!-- {"label":"§ 522","id":"NOR12020667","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 522","id":"NOR40030272","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-§ 522. (1) Richtet sich das Rechtsmittel gegen eine Strafverfügung, gegen einen Beschluß prozeßleitender Natur, gegen die Zurückweisung eines Rechtsmittels, eines Einspruchs gegen einen Zahlungsbefehl (§ 461) oder eines Widerspruchs gegen ein Versäumungsurteil (§§ 397a, 398, 442a) als verspätet oder unzulässig oder gegen einen Beschluß, mit dem ein Antrag ohne Anhörung der Gegenpartei abgewiesen worden ist, so kann das Gericht oder der Richter, dessen Entscheidung oder Verfügung angefochten wird, dem Rekursbegehren selbst stattgeben.
+§ 522. (1) Richtet sich das Rechtsmittel gegen eine Strafverfügung, gegen einen Beschluß prozeßleitender Natur, gegen die Zurückweisung eines Rechtsmittels, eines Einspruchs gegen einen Zahlungsbefehl oder eines Widerspruchs gegen ein Versäumungsurteil als verspätet oder unzulässig oder gegen einen Beschluß, mit dem ein Antrag ohne Anhörung der Gegenpartei abgewiesen worden ist, so kann das Gericht oder der Richter, dessen Entscheidung oder Verfügung angefochten wird, dem Rekursbegehren selbst stattgeben.
 (2) Finden sie sich hiezu nicht bestimmt oder werden andere als die im Abs. 1 bezeichneten Beschlüsse durch Rekurs angefochten, so ist der Rekurs dem Rekursgericht ohne Aufschub, im Fall des § 521a nach rechtzeitigem Einlangen der Rekursbeantwortung oder nach fruchtlosem Ablauf der hiefür offenstehenden Frist, mit allen für die Beurteilung des Rekurses erforderlichen Akten, gegebenenfalls mit einem aufklärenden Bericht, vorzulegen.
 
 ## § 523
@@ -4090,14 +4049,15 @@ Wenn die Klage nicht von derjenigen Person, welche nach den der Klage zugrunde l
 Wird in einer schriftlich angebrachten Klage die Erlassung des Zahlungsauftrages gegen mehrere Beklagte beantragt, so kann diesem Antrage nur in Ansehung derjenigen Beklagten Folge gegeben werden, für welche mit Abschriften aller Beilagen versehene Exemplare der Klageschrift vorgelegt werden. Hiebei ist die Reihenfolge maßgebend, in welcher die Beklagten in der Klage genannt sind.
 
 ## § 552
-<!-- {"label":"§ 552","id":"NOR12020698","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 552","id":"NOR40030273","since":"2003-01-01"} -->
 
 §. 552.
 (1) Gegen die Erlassung des Zahlungsauftrages ist ein Rechtsmittel nicht zulässig, doch kann die im Zahlungsauftrage enthaltene Entscheidung über die Kosten mittels Recurs angefochten werden.
 (2) Die Einwendungen gegen den Zahlungsauftrag sind innerhalb der im Zahlungsauftrage bezeichneten Frist bei dem Gerichte anzubringen, welches den Auftrag erlassen hat. Verspätet angebrachte Einwendungen sind ohne Verhandlung zurückzuweisen.
-(3) Über rechtzeitig überreichte Einwendungen ist ohne neuerlichen Antrag des Klägers auf thunlichst kurze Zeit eine Tagsatzung zur mündlichen Streitverhandlung anzuberaumen.
+(3) Über rechtzeitig erhobene Einwendungen ist ohne neuerlichen Antrag des Klägers auf thunlichst kurze Zeit eine vorbereitende Tagsatzung anzuberaumen.
 (4) Die Klage kann ohne Zustimmung des Beklagten nur bis zur Erhebung der Einwendungen gegen den Zahlungsauftrag, wenn aber der Kläger zugleich auf den Anspruch verzichtet, noch bis zum Schlusse der mündlichen Streitverhandlung zurückgenommen werden (§ 237).
 (5) Auf die Zurücknahme der Einwendungen finden die Vorschriften über die Zurücknahme der Berufung (§ 484) entsprechende Anwendung.
+(6) Bleibt eine der Parteien nach rechtzeitig erhobenen Einwendungen von einer Tagsatzung aus, bevor sie sich durch mündliches Vorbringen zur Hauptsache in den Streit eingelassen hat, so ist auf Antrag der erschienenen Partei ein Versäumungsurteil nach § 396 zu fällen.
 
 ## § 553
 <!-- {"label":"§ 553","id":"NOR12020699","since":"1898-01-01"} -->
@@ -4209,13 +4169,14 @@ Bestandverträge, welche durch den Ablauf der Zeit erlöschen, ohne dass es behu
 Die in den §§. 560 bis 569 festgesetzten Fristen können nicht verlängert werden.
 
 ## § 571
-<!-- {"label":"§ 571","id":"NOR12020717","since":"1940-12-01","amended_by":"dRGBl. I S 1340/1940"} -->
+<!-- {"label":"§ 571","id":"NOR40030274","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
-Verfahren.
-§. 571.
-(1) Über rechtzeitig angebrachte Einwendungen ist eine Tagsatzung zur mündlichen Verhandlung anzuordnen. Bei der Anberaumung der ersten und der etwa folgenden Tagsatzungen, sowie bei der Bestimmung von Fristen ist auf die Dringlichkeit der Bestandsachen besonders Bedacht zu nehmen.
+**Verfahren.**
+**§. 571.**
+(1) Über rechtzeitig erhobene Einwendungen ist eine vorbereitende Tagsatzung anzuberaumen. Bei der Anberaumung der ersten und der etwa folgenden Tagsatzungen, sowie bei der Bestimmung von Fristen ist auf die Dringlichkeit der Bestandsachen besonders Bedacht zu nehmen.
 (2) Die Partei, von welcher die Kündigung oder die Aufforderung zur Zurückstellung oder zur Zurücknahme des Bestandgegenstandes ausging, ist als Kläger anzusehen.
 (3) Verspätet angebrachte Einwendungen wider die Aufkündigung eines Bestandvertrages oder gegen den gerichtlichen Auftrag zur Übergabe oder Übernahme eines Bestandgegenstandes sind von amtswegen ohne Verhandlung zurückzuweisen.
+(4) Bleibt eine der Parteien nach rechtzeitig erhobenen Einwendungen von einer Tagsatzung aus, bevor sie sich durch mündliches Vorbringen zur Hauptsache in den Streit eingelassen hat, so ist auf Antrag der erschienenen Partei ein Versäumungsurteil nach § 396 zu fällen.
 
 ## § 572
 <!-- {"label":"§ 572","id":"NOR12020718","since":"1898-01-01"} -->
@@ -4468,6 +4429,14 @@ Aufhebung des Schiedsspruches
 **(Anm.: aus BGBl. I Nr. 569/1973, zu § 66, RGBl. Nr. 113/1895)**
 § 4. Hat eine Partei vor Inkrafttreten dieses Bundesgesetzes die Bewilligung des Armenrechts beantragt, ist aber in diesem Zeitpunkt darüber noch nicht rechtkräftig entschieden, so ist das von ihr vorgelegte Armenrechtszeugnis als Vermögensbekenntnis nach § 66 ZPO in der Fassung des Art. II dieses Bundesgesetzes anzusehen.
 
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR40030275","since":"2003-01-01"} -->
+
+**Artikel X**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 76/2002, zu den §§ 22, 23, 24, 27, 31, 45, 59, 65, 73, 178, 179, 180, 181, 182a, 183, 186, 193, 195, 198, 205, 206, 207, 208, 210, 220, 221, 222, 223, 224, 225, 229, 230, 231, 237, 239, 240 bis 251, 257 bis 260, 261, 273, 277, 278, 279, 283, 291, 297, 357, 359, 371, 394, 395, 396, 397, 397a, 398, 399, 402, 414, 417, 432, 434, 440, 441, 442, 442a, 444, 448, 448a bis 453a, 460, 498, 502, 522, 552 und 571, RGBl. Nr. 113/1895)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit 1. Jänner 2003 in Wirksamkeit gesetzt werden.
+
 ## Art. 10 § 2
 <!-- {"label":"Art. 10 § 2","id":"NOR12160302","since":"1995-01-01"} -->
 
@@ -4476,6 +4445,20 @@ Aufhebung des Schiedsspruches
 (Anm.: Z 1 bis Z 16 betreffen andere Rechtsvorschriften)
 17. der Art. II (§ 321 ZPO), wenn die Vernehmung nach dem 31. Dezember 1994 stattfindet;
 (Anm.: Z 18 bis Z 21 betreffen andere Rechtsvorschriften)
+
+## Art. 11
+<!-- {"label":"Art. 11","id":"NOR40030276","since":"2003-01-01"} -->
+
+**Artikel XI**
+**In-Kraft-Treten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 76/2002, zu den §§ 22, 23, 24, 27, 31, 45, 59, 65, 73, 179, 182a, 198, 207, 208, 210, 220, 225, 229, 230, 231, 237, 239 bis 251, 257 bis 261, 273, 277, 278, 279, 283, 291, 357, 359, 394 bis 397a, 398, 399, 402, 434, 440, 441, 442, 442a, 444, 448, 448a bis 453a, 460, 498, 502, 522, 552 und 571, RGBl. Nr. 113/1895)**
+(1) Dieses Bundesgesetz tritt, soweit nicht anderes bestimmt ist, mit 1. Jänner 2003 in Kraft.
+(2) Art. I (JN), Art. II Z 1 bis 8 (§§ 22, 23, 24, 27, 31, 45, 59, 65 ZPO), Z 9 (§ 73 ZPO), Z 19 (§ 198 ZPO), Z 22 bis 24 (§§ 207, 208, 210 ZPO), Z 30 bis 46 lit. a (§§ 225 Abs. 2, 229, 230, 231, 237, 239 bis 251, 257 bis 261, 273, 277, 278 Abs. 1 ZPO), Z 47 bis 49 (§§ 279, 283, 291 ZPO), Z 54 bis 61 (§§ 394 bis 397a, 398, 399, 402 ZPO), Z 65 (§ 434 ZPO), Z 66 lit. a und c (§ 440 Abs. 1 und 4 ZPO), Z 67 bis 72 (§§ 441, 442, 442a, 444, 448, 448a bis 453a ZPO), Z 73 lit. a (§ 460 Z 2 ZPO), Z 74 (§ 498 ZPO), Z 76 bis 78 (§ 522, 552, 571 ZPO) und Art. III Z 2 (§ 11a ASGG), Z 8 und 9 (§§ 59, 62 ASGG), Z 11 (§ 85 ASGG) sind auf Verfahren anzuwenden, in denen die Klage oder der verfahrenseinleitende Antrag nach dem 31. Dezember 2002 bei Gericht eingelangt ist.
+(3) Art. II Z 11 (§ 179 ZPO), Z 14 (§ 182a ZPO), Z 46 lit. b (§ 278 Abs. 2 ZPO) und Z 73 lit. b (§ 460 Z 4 ZPO) ist auf Verfahren, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bereits anhängig sind, nur anzuwenden, wenn die mündliche Streitverhandlung erster Instanz nach dem 31. Dezember 2002 geschlossen worden ist.
+(4) Art. II Z 25 (§ 220 Abs. 2 ZPO) ist anzuwenden, wenn die Zahlung nach dem 31. Dezember 2002 eingelangt ist.
+(5) Art. II Z 51 und 52 (§§ 357, 359 ZPO) ist anzuwenden, wenn der Auftrag zur Gutachtenserstattung nach dem 31. Dezember 2002 erteilt worden ist.
+(6) Art. II Z 75 (§ 502 ZPO) und Art. III Z 5 und Z 6 (§§ 44 Abs. 1, 45 bis 47 ASGG) sind anzuwenden, wenn das Datum der Entscheidung zweiter Instanz nach dem 31. Dezember 2002 liegt.
+(Anm.: Abs. 7 bis 10 betreffen andere Rechtsvorschriften)
 
 ## Art. 17 § 2
 <!-- {"label":"Art. 17 § 2","id":"NOR12160147","since":"1983-05-01"} -->
