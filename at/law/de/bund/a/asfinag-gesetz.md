@@ -35,7 +35,7 @@ Schnellstraßen-Finanzierungs-Aktiengesellschaft
 § 1. Der Bund hat eine Gesellschaft mit dem Firmenwortlaut „Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft'' mit dem Sitz in Wien und einem Grundkapital von mindestens 100 Millionen Schilling, deren gesamte Anteile dem Bund vorbehalten bleiben, zu errichten.
 
 ## Art. 2 § 2
-<!-- {"label":"Art. 2 § 2","id":"NOR12157542","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
+<!-- {"label":"Art. 2 § 2","id":"NOR12158032","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
 § 2. (Anm.: Art. II) (1) Als Unternehmensgegenstand der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist insbesondere vorzusehen, die Finanzierung, die Planung, der Bau und die Erhaltung von Bundesstraßen A (Bundesautobahnen), mehrspurigen Bundesstraßen S (Bundesschnellstraßen) und Bundesstraßen B, die ähnliche Merkmale wie Bundesstraßen A aufweisen, sowie von Brücken, Tunnels und Gebirgspässen auf sonstigen Bundesstraßen S und Bundesstraßen B, soweit diese bemautet werden, in Österreich, einschließlich der hiezu notwendigen und zweckdienlichen Infrastruktur, die Einhebung von Mauten und Benützungsgebühren von den Nutzern dieser Straßen sowie die Bedienung der von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft mit Ermächtigung des Bundesministers für Finanzen gemäß Art. II § 5 des ASFINAG-Gesetzes eingegangenen Verbindlichkeiten, soweit sie für Zwecke der Planung, des Baues und der Erhaltung von Bundesstraßen eingegangen wurden. Zur Erfüllung ihrer Aufgaben oder zur Steigerung ihrer Wirtschaftlichkeit kann die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft auch Tochterunternehmen gründen sowie Beteiligungen eingehen.
 (2) Die Autobahnen- und Schnellstraßenfinanzierungs-Aktiengesellschaft hat weiters die Finanzierung jener Baumaßnahmen zu übernehmen, die aus der Erfüllung der zwischen dem Bund, vertreten durch den Bundesminister für Bauten und Technik und den Bundesminister für Finanzen, und einzelnen Bundesländern abgeschlossenen Vereinbarungen über den rascheren Ausbau von Bundesstraßenteilstrecken resultieren.
@@ -47,14 +47,7 @@ Es sind dies die Vereinbarungen mit dem Bundesland
 - e) Tirol, hinsichtlich der Inntal Autobahn A 12,
 - f) Vorarlberg, hinsichtlich des Abschnittes Bregenz der Rheintal Autobahn A 14, hinsichtlich des Abschnittes Walgau der Rheintal Autobahn A 14 und hinsichtlich des Abschnittes Feldkirch der Rheintal Autobahn A 14,
 - g) Wien, hinsichtlich der Wagramer Straße (Reichsbrücke) der Angerner Straße B 8, hinsichtlich der Floridsdorfer Brücke der Floridsdorfer Straße B 226, hinsichtlich der Überführung Prager Straße der Donaukanal Schnellstraße S 2, hinsichtlich des Nordknotens der Donaukanal Schnellstraße S 2/Klosterneuburger Straße B 14 und hinsichtlich der Brigittenauer Brücke der Wiener Gürtel Autobahn A 20.
-(3) Die in Abs. 1 angeführten Gesellschaften sind
-- a) die Brenner Autobahn Aktiengesellschaft (BGBl. Nr. 135/1964 in der Fassung BGBl. Nr. 224/1967, 443/1969, 306/1971 und 638/1975),
-- b) die Tauernautobahn Aktiengesellschaft (BGBl. Nr. 115/1969 in der Fassung BGBl. Nr. 25/1971, 114/1973, 639/1975 und 143/1976),
-- c) die Tauernautobahn Aktiengesellschaft, hinsichtlich der Karawanken Autobahn (BGBl. Nr. 442/1978),
-- d) die Pyhrn Autobahn Aktiengesellschaft (BGBl. Nr. 479/1971 in der Fassung BGBl. Nr. 640/1975 und 335/1978),
-- e) die Arlberg Straßentunnel Aktiengesellschaft (BGBl. Nr. 113/1973 in der Fassung BGBl. Nr. 625/1976 und 316/1979),
-- f) die Autobahnen- und Schnellstraßen-Aktiengesellschaft (BGBl. Nr. 300/1981),
-- g) die Wiener Bundesstraßen Aktiengesellschaft (BGBl. Nr. 372/1985 in der Fassung BGBl. Nr. 464/1985).
+(3) Mit dem Bundesgesetz betreffend Maßnahmen im Bereich der Bundesstraßengesellschaften, BGBl. Nr. 826/1992, wurden die Autobahnen- und Schnellstraßen-Aktiengesellschaft, die Pyhrn Autobahn Aktiengesellschaft, die Tauernautobahn Aktiengesellschaft und die Wiener Bundesstraßen Aktiengesellschaft zur Österreichischen Autobahnen- und Schnellstraßen-Aktiengesellschaft sowie die Arlberg Straßentunnel Aktiengesellschaft und die Brenner Autobahn Aktiengesellschaft zur Alpen Straßen Aktiengesellschaft verschmolzen.
 (4) Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft ist keine Kreditunternehmung im Sinne des Kreditwesengesetzes, BGBl. Nr. 63/1979.
 (5) Die Bestimmungen des Wertpapier-Emissionsgesetzes, BGBl. Nr. 65/1979, werden durch dieses Bundesgesetz nicht berührt.
 
@@ -66,10 +59,9 @@ Es sind dies die Vereinbarungen mit dem Bundesland
 (3) Diese bisher übernommenen Haftungen des Bundes sind mit dem Betrag, mit dem sie zum 31. Dezember 1982 aushaften, auf den in § 6 Abs. 2 lit. a festgesetzten Haftungsrahmen anzurechnen.
 
 ## Art. 2 § 4
-<!-- {"label":"Art. 2 § 4","id":"NOR12149196","since":"1992-10-29","amended_by":"BGBl. Nr. 662/1992"} -->
+<!-- {"label":"Art. 2 § 4","id":"NOR12158033","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-§ 4. (Anm.: Art. II) (1) Den in § 2 Abs. 3 angeführten Gesellschaften werden die Einnahmen aus den von ihnen namens des Bundes eingehobenen Benützungsentgelten insoweit überlassen, als sie damit ihre angemessenen Personal- und Verwaltungskosten, die Kosten der Einhebung der Benützungsentgelte und den Aufwand für die betriebliche und bauliche Erhaltung, nicht aber die Kosten für den Bauaufwand einschließlich allfälliger Erweiterungsmaßnahmen, das Tilgungserfordernis und den Zinsenaufwand aus Kreditoperationen decken können und zur Deckung dieser Ausgaben allfällige Zuschüsse der Bundesländer und sonstige Einnahmen nicht ausreichen. Benützungsentgelte, die nicht zur Deckung dieser Ausgaben dienen, sind an die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft abzuführen. Erweiterungsmaßnahmen können nach der Genehmigung durch den Bundesminister für wirtschaftliche Angelegenheiten bzw. den Bundesminister für Finanzen (§ 8 Abs. 2) durch die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft finanziert werden.
-(2) Ebenso haben die in § 2 Abs. 3 angeführten Gesellschaften jene Gelder, die aus vor dem 1. Jänner 1983 von ihnen durchgeführten Kreditoperationen im In- und Ausland oder aus Überweisungen des Bundes stammen und zu diesem Zeitpunkt noch nicht verbraucht sind, der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft zu überlassen.
+§ 4. (Anm.: Art. II) Den in § 2 Abs. 3 angeführten Gesellschaften werden die Einnahmen aus den von ihnen namens des Bundes eingehobenen Benützungsentgelten insoweit überlassen, als sie damit ihre angemessenen Personal- und Verwaltungskosten, die Kosten der Einhebung der Benützungsentgelte und den Aufwand für die betriebliche und bauliche Erhaltung, nicht aber die Kosten für den Bauaufwand einschließlich allfälliger Erweiterungsmaßnahmen, das Tilgungserfordernis und den Zinsenaufwand aus Kreditoperationen decken können und zur Deckung dieser Ausgaben allfällige Zuschüsse der Bundesländer und sonstige Einnahmen nicht ausreichen. Benützungsentgelte, die nicht zur Deckung dieser Ausgaben dienen, sind an die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft abzuführen. Erweiterungsmaßnahmen können nach der Genehmigung durch den Bundesminister für wirtschaftliche Angelegenheiten bzw. den Bundesminister für Finanzen (§ 8 Abs. 2) durch die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft finanziert werden.
 
 ## Art. 2 § 5
 <!-- {"label":"Art. 2 § 5","id":"NOR12157543","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
@@ -118,9 +110,9 @@ Es sind dies die Vereinbarungen mit dem Bundesland
 § 15. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft sowie die Gesellschaften, an denen die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft beteiligt ist und auf die sie einen bestimmenden Einfluß hat, können sich von der Finanzprokuratur gemäß Prokuraturgesetz, StGBl. Nr. 172/1945, unbeschadet der Rechte und Pflichten der Gesellschaftsorgane, rechtlich beraten und vertreten lassen.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR12157548","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR12158034","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
-§ 16. (Anm.: Art. II) Art. II § 6 Abs. 2 lit. a bis d, Art. III, Art. VI und Art. VII treten mit Kundmachung des Infrastrukturfinanzierungsgesetzes 1997 außer Kraft.
+§ 16. (Anm.: Art. II) Art. II §§ 6, 8 und 11, Art. III, Art. VI und Art. VII treten mit Kundmachung des Infrastrukturfinanzierungsgesetzes außer Kraft.
 
 ## Art. 4 § 1
 <!-- {"label":"Art. 4 § 1","id":"NOR12149209","since":"1991-08-03"} -->
@@ -208,18 +200,6 @@ Nach Fertigstellung von verkehrswirksamen Abschnitten sind diese Strecken dem Bu
 
 § 11. (Anm.: Art. IV) (1) Der Bund hat die Einhebung des Benützungsentgeltes einer oder mehreren der in Artikel II § 2 Abs. 3 genannten Gesellschaften, sofern diese mit der Einhebung von Benützungsentgelten betraut sind, zu übertragen.
 (2) Diese Benützungsentgelte sind der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft abzuführen.
-
-## Art. 5 § 1
-<!-- {"label":"Art. 5 § 1","id":"NOR12149217","since":"1982-11-01"} -->
-
-Artikel V
-Änderung und Neufassung von Rechtsvorschriften
-§ 1. Mit 1. Jänner 1983 werden die Finanzierungsbestimmungen der in Artikel II § 2 Abs. 3 angeführten Bundesgesetze durch die Bestimmungen dieses Bundesgesetzes abgeändert.
-
-## Art. 5 § 2
-<!-- {"label":"Art. 5 § 2","id":"NOR12149218","since":"1982-11-01"} -->
-
-§ 2. (Anm.: Art. V) Die in Artikel II § 2 Abs. 3 angeführten Rechtsvorschriften werden unter Berücksichtigung der Bestimmungen dieses Bundesgesetzes durch ein besonderes Bundesgesetz neu geregelt.
 
 ## Art. 8 § 1
 <!-- {"label":"Art. 8 § 1","id":"NOR12149229","since":"1991-08-03"} -->
