@@ -54,11 +54,11 @@ Anträge auf Gewährung der Fondsmittel sind vom Land beim Bundesministerium fü
   - d) zur Förderung der Frost- und Hagelversicherungsprämien gemäß §§ 1 und 2 des Hagelversicherungs-Förderungsgesetzes, BGBl. Nr. 64/1955.
 
 ## Art. 66 § 5
-<!-- {"label":"Art. 66 § 5","id":"NOR12056098","since":"1998-01-01","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"Art. 66 § 5","id":"NOR40010824","since":"2000-08-09","amended_by":"BGBl. I Nr. 84/2000"} -->
 
 **Bereitstellung und Verwendung von Reserven des Fonds**
 § 5. (1) Nicht durch Zahlungen in Anspruch genommene Mittel des Katastrophenfonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen. Die Höhe der Rücklage ist mit insgesamt 400 Millionen Schilling begrenzt. Darüber hinaus vorhandene Mittel sind gemäß § 38 Abs. 1 Bundeshaushaltsgesetz, BGBl. Nr. 213/1986, zu verwenden.
-(2) Die Rücklage ist zur Finanzierung der Abgeltung von Schäden auf Grund von Naturkatastrophen gemäß § 3 und zur Förderung der Frost- und Hagelversicherungsprämien zu verwenden. Es sind die hiefür unbedingt notwendigen Reservemittel unter Bedachtnahme auf eingegangene Vorbelastungen bereitzustellen.
+(2) Die Rücklage ist zur Finanzierung der Abgeltung von Schäden auf Grund von Naturkatastrophen gemäß § 3 und zur Förderung der Frost- und Hagelversicherungsprämien zu verwenden. Es sind die hiefür unbedingt notwendigen Reservemittel unter Bedachtnahme auf eingegangene Vorbelastungen bereitzustellen. Im Jahr 2000 ist die Rücklage bis zu einem Betrag von 100 Millionen Schilling für die Finanzierung von Zinsenzuschüssen für Betriebsmittelkredite für nachweislich dürregeschädigte Landwirte unter der Voraussetzung zu verwenden, dass die Länder einen gleich hohen Betrag zur Verfügung stellen.
 
 ## Art. 66 § 7
 <!-- {"label":"Art. 66 § 7","id":"NOR12057736","since":"1999-05-21","amended_by":"BGBl. I Nr. 78/1999"} -->
