@@ -629,7 +629,7 @@ Artikel VIb
 - 2. Für die Zeit vom 1. Jänner 1995 bis zum 31. Dezember 1995 erhöht sich der für Ansprüche nach Z 1 zu leistende Pensionssicherungsbeitrag um 5,49% der Bemessungsgrundlage.
 
 ## Art. 7 § 45
-<!-- {"label":"Art. 7 § 45","id":"NOR12015423","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 7 § 45","id":"NOR12015543","since":"1995-12-16","amended_by":"BGBl. Nr. 820/1995"} -->
 
 ABSCHNITT III
 **Artikel VII**
@@ -657,6 +657,9 @@ ABSCHNITT III
 - 2. § 44 Abs. 2 zweiter Satz und
 - 3. § 44j zweiter Satz.
 (9) § 15, § 25 Abs. 6, § 26 Abs. 2, § 37, § 44b Abs. 5 und §§ 44c Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. Mai 1995 in Kraft.
+(10) Es treten in Kraft:
+- 1. § 47b in der Fassung des Bundesgesetzes BGBl. Nr. 820/1995 mit 1. Jänner 1995,
+- 2. § 12 Abs. 4, § 19a, § 23g Abs. 4 und § 44m Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 820/1995 mit 1. Jänner 1996.
 
 ## Art. 7 § 45a
 <!-- {"label":"Art. 7 § 45a","id":"NOR12015427","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
