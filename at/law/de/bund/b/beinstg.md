@@ -249,6 +249,13 @@ sowie der letzte rechtskräftige Bescheid über die Zuerkennung einer Blindenbei
 (6) Ist ein Behinderter, der eine Feststellung nach Abs. 2 oder die Neufestsetzung des Grades der Behinderung wegen Änderung des Leidenszustandes oder die Gewährung von Leistungen aus den Mitteln des Ausgleichstaxfonds beantragt, bei einem Landesinvalidenamt beschäftigt, so ist dieses von der Entscheidung ausgeschlossen. Die Zuständigkeit zur Entscheidung geht in solchen Fällen an das nach den Verkehrsverbindungen nächstgelegene Landesinvalidenamt über. Für den Ersatz der Reisekosten gilt Abs. 7.
 (7) Reisekosten, die einem begünstigten Behinderten (§ 2) oder Antragwerber auf Feststellung (Abs. 2) bzw. auf Gewährung von Leistungen aus dem Ausgleichstaxfonds (§ 10a Abs. 1 bis 3) dadurch erwachsen, daß er einer Ladung des Landesinvalidenamtes oder im Berufungsverfahren einer Ladung des Landeshauptmannes in Durchführung dieses Bundesgesetzes Folge leistet, sind in dem im § 49 des Kriegsopferversorgungsgesetzes 1957 angeführten Umfang aus den Mitteln des Ausgleichstaxfonds zu ersetzen. Die Reisekostenvergütung gebührt in gleicher Höhe auch Zeugen im Verfahren gemäß § 8 Abs. 2, wenn kein gleichartiger Anspruch nach einem anderen Bundesgesetz besteht.
 
+## Art. 2 § 14a
+<!-- {"label":"Art. 2 § 14a","id":"NOR12096113","since":"1989-01-01"} -->
+
+**Ausweise**
+§ 14a. (1) Begünstigten Behinderten ist auf Antrag ein Lichtbildausweis auszustellen, der zumindest Vor- und Zunamen des begünstigten Behinderten, die Versicherungsnummer und den Grad der Behinderung zu enthalten hat. Bei Wegfall der Voraussetzungen ist der Ausweis einzuziehen.
+(2) Der Bundesminister für Arbeit und Soziales ist ermächtigt, mit Verordnung insbesondere die näheren Bestimmungen über Format, Mehrsprachigkeit und allenfalls mit dem Ausweis verbundene Berechtigungen für begünstigte Behinderte hinsichtlich des nach Abs. 1 auszustellenden Ausweises festzusetzen.
+
 ## Art. 2 § 15
 <!-- {"label":"Art. 2 § 15","id":"NOR12096114","since":"1989-01-01","amended_by":"BGBl. Nr. 721/1988"} -->
 
@@ -354,6 +361,12 @@ sowie der letzte rechtskräftige Bescheid über die Zuerkennung einer Blindenbei
 **Gebührenfreiheit**
 § 23. (1) Alle zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben, Vollmachten, Zeugnisse, Urkunden über Rechtsgeschäfte zum Zwecke der Fürsorge oder Förderung gemäß § 10a sowie Vermögensübertragungen sind von bundesgesetzlich geregelten Gebühren, Verkehrsteuern und Verwaltungsabgaben befreit.
 (2) Der Ausgleichstaxfonds ist auch von den Gerichts- und Justizverwaltungsgebühren befreit.
+
+## Art. 2 § 23a
+<!-- {"label":"Art. 2 § 23a","id":"NOR12096126","since":"1989-01-01"} -->
+
+**Auflegen des Gesetzes**
+§ 23a. Jeder Dienstgeber hat einen Abdruck des Behinderteneinstellungsgesetzes – BEinstG an geeigneter, für die Dienstnehmer leicht zugänglicher Stelle aufzulegen.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161216","since":"1989-01-01"} -->
