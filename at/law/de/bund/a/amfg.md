@@ -423,6 +423,24 @@ Beihilfen zum Ausgleich kurzfristiger Beschäftigungsschwankungen
 (3) Für den gleichen Zweck gewährte Beihilfen sind bei Gewährung von Beihilfen nach Abs. 1 zu berücksichtigen.
 (4) Soweit der Berechnung von Beihilfen der tatsächliche Aufwand zugrunde zu legen ist, können vom Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik die Beihilfen für Förderungsfälle, für die sich im Hinblick auf ihre Gleichartigkeit und Häufigkeit Durchschnittssätze ermitteln lassen, in Form von Pauschalbeträgen festgesetzt werden. Der § 29 Abs. 3 zweiter Satz bleibt unberührt.
 
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR12095875","since":"1994-01-01","amended_by":"BGBl. Nr. 18/1993"} -->
+
+**Arbeitsmarktpolitische Maßnahmen für Klein- und Mittelunternehmen**
+§ 27a. (1) Beihilfen gemäß § 27 Abs. 1 lit. a an Unternehmen können ausschließlich an Klein- und Mittelunternehmen gewährt werden, um zusätzliche Arbeitsplätze zu schaffen oder bestehende Arbeitsplätze zu erhalten. § 28 ist auf derartige Beihilfen nicht anzuwenden.
+(2) Voraussetzung für die Gewährung von Beihilfen gemäß Abs. 1 ist, daß positive Auswirkungen der beabsichtigten Investitionen oder sonstigen Maßnahmen in arbeitsmarktpolitischer, volkswirtschaftlicher und betriebswirtschaftlicher Hinsicht zu erwarten sind. Eine angemessene Beteiligung von Gebietskörperschaften oder Finanzierungs-, Kredit- oder Garantieeinrichtungen, die für Zwecke der Verbesserung der Regional- und Wirtschaftsstruktur öffentliche Mittel erhalten, an der Maßnahme ist anzustreben.
+(3) Der Bundesminister für Arbeit und Soziales hat nach Anhörung des Beirates für Arbeitsmarktpolitik Richtlinien für die Vergabe von Beihilfen zur Schaffung oder Erhaltung von Arbeitsplätzen in Klein- und Mittelunternehmen zu erlassen.
+(4) Eine Beihilfe darf nur nach Abschluß eines schriftlichen Förderungsvertrages gewährt werden, der jene Bedingungen und Auflagen enthält, welche die Erreichung des Förderungszweckes gewährleisten sollen.
+(5) Beihilfen können als
+- 1. verzinsliches oder unverzinsliches Darlehen,
+- 2. Zinsenzuschuß,
+- 3. Zuschuß oder
+- 4. Haftungsübernahme
+gewährt werden.
+(6) Die Laufzeit der Darlehen darf längstens 20 Jahre betragen. Ein tilgungsfreier Zeitraum bis zu fünf Jahren ist zulässig. Verzinsliche Darlehen sind mit dem für Kredite des ERP-Fonds ohne Bankspesen jeweils geltenden Satz zu verzinsen.
+(7) Ein Zinsenzuschuß darf erst ab Anfall von Zinsen und nicht länger als fünf Jahre gewährt werden. Bei Vorliegen eines besonderen arbeitsmarktpolitischen Interesses kann dieser Zeitraum auf 20 Jahre verlängert werden.
+(8) Als Haftungsübernahme kann die Beihilfe in Form der Ausfallsbürgschaft oder in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses in Form der Haftung als Bürge und Zahler für Kredite und Darlehen mit einer Laufzeit bis zu 20 Jahren vom Fonds der Arbeitsmarktverwaltung gemäß § 64 des Arbeitslosenversicherungsgesetzes 1977 (AlVG), BGBl. Nr. 609, in der jeweils geltenden Fassung, gewährt werden. Die Summe der Haftungsübernahmen darf die Haftungsrücklage gemäß § 65 AlVG nicht überschreiten.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12095876","since":"1992-01-01"} -->
 
@@ -517,6 +535,14 @@ Die Dienststellen der Arbeitsmarktverwaltung haben die gemäß lit. c in Betrach
 (3) Auf Beihilfen gemäß Abs. 1 besteht kein Rechtsanspruch.
 (4) Für den gleichen Zweck gewährte Beihilfen sind bei Gewährung von Beihilfen gemäß Abs. 1 zu berücksichtigen.
 (5) Soweit der Berechnung von Beihilfen der tatsächliche Aufwand zugrunde zu legen ist, können vom Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik die Beihilfen für Förderungsfälle, für die sich im Hinblick auf ihre Gleichartigkeit und Häufigkeit Durchschnittssätze ermitteln lassen, in Form von Pauschalbeträgen festgesetzt werden.
+
+## § 35a
+<!-- {"label":"§ 35a","id":"NOR12095887","since":"1994-01-01","amended_by":"BGBl. Nr. 18/1993"} -->
+
+**Arbeitsmarktpolitische Maßnahmen für Unternehmen in Problemregionen**
+§ 35a. (1) Beihilfen gemäß § 35 Abs. 1 lit. a an Unternehmen können ausschließlich an Unternehmen in Problemregionen gewährt werden, um zusätzliche Arbeitsplätze zu schaffen oder bestehende Arbeitsplätze zu erhalten. § 36 ist auf derartige Beihilfen nicht anzuwenden.
+(2) Voraussetzung für die Gewährung von Beihilfen gemäß Abs. 1 ist, daß positive Auswirkungen der beabsichtigten Investitionen oder sonstigen Maßnahmen in arbeitsmarktpolitischer, volkswirtschaftlicher und betriebswirtschaftlicher Hinsicht mit besonderer Bedeutung für die jeweilige Region zu erwarten sind. Eine angemessene Beteiligung von Gebietskörperschaften oder Finanzierungs-, Kredit- oder Garantieeinrichtungen, die für Zwecke der Verbesserung der Regional- und Wirtschaftsstruktur öffentliche Mittel erhalten, an der Maßnahme ist anzustreben.
+(3) Der Bundesminister für Arbeit und Soziales hat nach Anhörung des Beirates für Arbeitsmarktpolitik Richtlinien für die Vergabe von Beihilfen zur Schaffung oder Erhaltung von Arbeitsplätzen in Unternehmen in Problemregionen zu erlassen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12095888","since":"1992-01-01"} -->
@@ -746,7 +772,7 @@ Strafbestimmungen
 § 50. Der Anspruch auf Rentenbeihilfen der Personen, denen die Berechtigung zur Ausübung der erwerbsmäßigen Arbeitsvermittlung nach dem 13. März 1938 entzogen wurden, bleibt aufrecht, solange die Voraussetzungen, unter denen die Zuerkennung erfolgte, vorliegen. Auf Antrag kann das Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Finanzen die Rentenbeihilfen erhöhen, insoweit dies unter Bedachtnahme auf die Einkommens- und Vermögensverhältnisse des Rentenbeziehers notwendig erscheint.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12095911","since":"1992-01-01","amended_by":"BGBl. Nr. 681/1991"} -->
+<!-- {"label":"§ 51","id":"NOR12108169","since":"1994-01-01","amended_by":"BGBl. Nr. 25/1994"} -->
 
 **Abschnitt VIII**
 **Finanzielle Bestimmungen**
@@ -758,7 +784,7 @@ Strafbestimmungen
 (6) Der Bundesminister für soziale Verwaltung wird ermächtigt, Mittel des Fonds der Arbeitsmarktverwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik heranzuziehen, wenn er es für die Behebung außergewöhnlicher lokaler oder regionaler Schwierigkeiten auf dem Arbeitsmarkt für erforderlich hält. Im jährlichen Entwurf des Bundesfinanzgesetzes ist eine Ermächtigung des Bundesministers für Finanzen vorzusehen, daß er für diesen Fall die Zustimmung zur Überschreitung der Ausgabenansätze für arbeitsmarktpolitische Maßnahmen nach diesem Bundesgesetz nach Maßgabe der dem Bund vom Fonds der Arbeitsmarktverwaltung überwiesenen Mittel bis 10 vH der im jeweiligen Bundesfinanzgesetz vorgesehenen Ansatzbeträge zu geben hat und darüber hinaus bis weitere 15 vH dieser Ansatzbeträge geben kann.
 
 ## § 51a
-<!-- {"label":"§ 51a","id":"NOR12095912","since":"1993-01-01","amended_by":"BGBl. Nr. 461/1993"} -->
+<!-- {"label":"§ 51a","id":"NOR12108170","since":"1994-01-01","amended_by":"BGBl. Nr. 25/1994"} -->
 
 Sonderbestimmung für das Jahr 1993
 § 51a. (1) Beihilfen nach diesem Bundesgesetz können für das Jahr 1993 auch in Verfolgung übergeordneter beschäftigungspolitischer Ziele gewährt werden. Welche Förderungsinstrumente nach diesem Bundesgesetz diesfalls zum Einsatz kommen, ist in dem in der Anlagen enthaltenen beschäftigungspolitischen Sonderprogramm festgelegt. Die einzelnen Beihilfen sind nach den Bestimmungen dieses Bundesgesetzes abzuwickeln. Beihilfen, die im Rahmen dieses Sonderprogrammes für im Jahre 1993 begonnene Maßnahmen gewährt werden, können noch im Jahre 1994 zur Auszahlung gelangen.
@@ -828,7 +854,7 @@ zu einem späteren Zeitpunkt erfolgen.
 Abweichend von § 51 Abs. 3 des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 685/1991, sind die Verwaltungskosten der Landesarbeitsämter und Arbeitsämter für das Jahr 1993 zur Gänze aus Mitteln der Arbeitslosenversicherung zu bestreiten.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12095915","since":"1993-01-01","amended_by":"BGBl. Nr. 461/1993"} -->
+<!-- {"label":"Anl. 1","id":"NOR12108171","since":"1994-01-01","amended_by":"BGBl. Nr. 25/1994"} -->
 
 Anlage
 -----------------
