@@ -37,12 +37,20 @@ language_status: "official"
 
 § 2. Diese Verordnung tritt mit 15. Oktober 1976 in Kraft.
 
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12161897","since":"1983-01-01"} -->
+
+**Artikel IV**
+**(Anm.: aus BGBl. Nr. 578/1982, zu BGBl. Nr. 533/1976)**
+Die Bestimmungen der Artikel I bis III (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 578/1982 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesen Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer vermittelt werden.
+
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12161887","since":"1981-07-01"} -->
+<!-- {"label":"Art. 5","id":"NOR12161898","since":"1983-01-01"} -->
 
 **Artikel V**
-**(Anm.: aus BGBl. Nr. 305/1981, zu BGBl. Nr. 533/1976)**
-Die Bestimmungen der Artikel I bis IV (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 305/1981 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesen Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer vermittelt werden.
+**(Anm.: aus BGBl. Nr. 578/1982, zu BGBl. Nr. 533/1976)**
+- 1. (Anm.: Inkrafttretensdatum der V BGBl. Nr. 578/1982)
+- 2. Die Bestimmungen der Artikel I bis III (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 578/1982 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf Lehrlinge, deren Ausbildung vor dem 1. Jänner 1982 begonnen hat, nicht anzuwenden; auf diese Lehrlinge finden die am 31. Dezember 1982 geltenden Bestimmungen über Berufsbilder Anwendung.
 
 ## Art. 11
 <!-- {"label":"Art. 11","id":"NOR12161888","since":"1981-02-07"} -->
@@ -195,6 +203,92 @@ Besitzt ein Ausbilder die erforderlichen Fachkenntnisse zur Ausbildung in mehrer
 Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
 Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
 Sofern ein Ausbilder bestellt wurde, der ausschließlich mit Ausbildungsaufgaben betraut ist, auf je 15 Lehrlinge zumindest 1 Ausbilder.
+Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
+Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR12073393","since":"1983-01-01"} -->
+
+Anlage 4
+------------
+Ausbildungsvorschriften
+für den Lehrberuf Glasgraveur
+Berufsbild
+--------------------------------------------------------------------
+1. Lehrjahr ! 2. Lehrjahr ! 3. Lehrjahr
+--------------------------------------------------------------------
+Handhaben und Instandhalten der zu verwendenden Werkzeuge und
+Arbeitsgeräte
+--------------------------------------------------------------------
+Grundkenntnisse der wichtigsten Eigenschaften!Kenntnis der Eigen-
+des zu verwendenden Materials !schaften des zu ver-
+!wendenden Materials
+--------------------------------------------------------------------
+Grundkenntisse über !Kenntnis über die zu verwendenden Schleif-
+die zu verwendenden !und Poliermittel
+Schleif- und Polier- !
+mittel !
+---------------------------------------------!----------------------
+Anzeichnen nach Vorlagen ! -
+---------------------------------------------!----------------------
+- !Zeichnen einfacher !Zeichnen und Entwerfen
+!Muster !eigener Muster
+----------------------!----------------------!----------------------
+Einrichten und Ab- !Einrichten und Ab- ! -
+drehen von Schleif- !drehen von Schleif- !
+und Polierscheiben !und Polierscheiben !
+(Kork-, Filz- und !(Stein-, Blei- und !
+Holzscheiben) !Filzscheiben) !
+----------------------!----------------------!----------------------
+- ! - !Abdrehen von Schleif-
+! !scheiben (Diamant-
+! !scheiben)
+---------------------------------------------!----------------------
+Kupfer- und Steinschnitt in Rutsch- und !Kupfer- und Stein-
+Schneidetechnik !schnitt - Ausschneide-
+!technik im Hoch- und
+!Tiefschnitt
+---------------------------------------------!----------------------
+- ! - !Schneiden und Ritzen
+! !mit Diamantscheibe
+----------------------!----------------------!----------------------
+- ! - !Gravieren von
+! !figuralen und
+! !ornamentalen Mustern
+----------------------!----------------------!----------------------
+- ! - !Grundkenntnisse des
+! !Sandstrahlens
+--------------------------------------------------------------------
+Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
+Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
+--------------------------------------------------------------------
+Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
+sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
+und der Gesundheit
+--------------------------------------------------------------------
+Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
+Vorschriften
+--------------------------------------------------------------------
+Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
+Verhältniszahlen
+Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
+1 fachlich einschlägig ausgebildete Person 2 Lehrlinge
+2 fachlich einschlägig ausgebildete Personen 2 Lehrlinge
+3 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
+4 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
+5- 7 fachlich einschlägig ausgebildete Personen 5 Lehrlinge
+8-10 fachlich einschlägig ausgebildete Personen 6 Lehrlinge
+ab der 11.
+fachlich einschlägig ausgebildeten Person
+auf je weitere 3 fachlich einschlägig
+ausgebildete Personen 1 weiterer Lehrling
+Auf die Höchstzahl sind Lehrlinge in den letzten 4 Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens 2 Lehrjahre ersetzt wurden.
+Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
+Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 2 Lehrlinge ausgebildet werden.
+Besitzt ein Ausbilder, der ausschließlich mit Ausbildungsaufgaben betraut ist, die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
+Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
+Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge zumindest 1 Ausbilder.
+Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
 Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
 Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
 
