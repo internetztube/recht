@@ -27,12 +27,16 @@ language_status: "official"
 des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung nach § 118 Abs. 3 des Gehaltsgesetzes 1956.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12110030","since":"1995-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR12112360","since":"1996-09-01","amended_by":"BGBl. Nr. 739/1996"} -->
 
-§ 3. Die Pauschalvergütung für den verlängerten Dienstplan der Soldaten an der Theresianischen Militärakademie, die
-- 1. am Grundausbildungslehrgang für die Verwendungsgruppe H 2 oder
-- 2. an der Truppenoffiziersausbildung
-teilnehmen, beträgt monatlich 18,55 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung nach § 118 Abs. 3 des Gehaltsgesetzes 1956.
+§ 3. Die Pauschalvergütung für den verlängerten Dienstplan der Soldaten
+- 1. an der Heeresunteroffiziersakademie, die am III. und IV. Abschnitt der Grundausbildung für die Verwendungsgruppe M BUO 2 teilnehmen, beträgt monatlich 16,86 vH,
+- 2. an der Theresianischen Militärakademie, die am Vorbereitungssemester teilnehmen, beträgt monatlich 16,86 vH,
+- 3. an der Theresianischen Militärakademie, die
+  - a) am Grundausbildungslehrgang für die Verwendungsgruppe H2 oder
+- b) an der Truppenoffiziersausbildung teilnehmen, beträgt monatlich 18,55 vH,
+- 4. an der Landesverteidigungsakademie, die am Generalstabskurs teilnehmen, beträgt monatlich 24,92 vH,
+des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung nach § 118 Abs. 5 des Gehaltsgesetzes 1956. Die Pauschalvergütung gemäß § 2 ist einzustellen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12110031","since":"1995-09-15"} -->
