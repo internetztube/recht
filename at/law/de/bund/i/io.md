@@ -639,12 +639,54 @@ Bekanntmachung der Eröffnung des Konkurses.
 - 7. Ort und Zeit der allgemeinen Prüfungstagsatzung.
 (3) Die erste Gläubigerversammlung ist in der Regel nicht über vierzehn Tage, die Anmeldungsfrist in der Regel auf dreißig bis neunzig Tage nach der Konkurseröffnung und die allgemeine Prüfungstagsatzung in der Regel auf vierzehn Tage nach Ablauf der Anmeldungsfrist anzuordnen.
 
+## § 75
+<!-- {"label":"§ 75","id":"NOR12023316","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§75. (1) Das Edikt ist anzuschlagen:
+- 1. am Tag der Konkurseröffnung an der Gerichtstafel des Konkursgerichts; eine Bestätigung über den Vollzug dieser Anordnung ist bei den Akten aufzubewahren;
+- 2. an der Gerichtstafel des Bezirksgerichts
+  - a) des gewöhnlichen Aufenthalts des Gemeinschuldners,
+  - b) des Sitzes des Unternehmens (der Niederlassung), sofern sich diese nicht am Gerichtshofsort befinden;
+- 3. im Börselokal, wenn sich am Ort des Sitzes des Unternehmens (der Niederlassung) eines Gemeinschuldners, dessen Firma im Firmenbuch eingetragen ist, eine Börse befindet, oder wenn der Gemeinschuldner Mitglied oder Besucher einer Börse ist.
+(2) Ein auf die Angaben nach §74 Abs.2 Z1 bis 5 und 7 zu beschränkender Auszug aus dem Edikt ist zu veröffentlichen:
+- 1. im Amtsblatt zur Wiener Zeitung;
+- 2. im Zentralblatt für die Eintragungen in das Firmenbuch in der Republik Österreich.
+(3) Ausfertigungen des Ediktes sind zuzustellen:
+- 1. jedem Konkursgläubiger, dessen Anschrift bekannt ist;
+- 2. jedem im Unternehmen errichteten Organ der Belegschaft;
+- 3. der Finanzprokuratur;
+- 4. jedem bevorrechteten Gläubigerschutzverband;
+- 5. dem nach der Anschrift des Gemeinschuldners und dem Sitz des Unternehmens (der Niederlassung) örtlich zuständigen Finanzamt mit allgemeinem Aufgabenkreis, wenn jedoch der Gemeinschuldner eine juristische Person ist, die ihren Sitz in Wien hat, dem Finanzamt für Körperschaften in Wien;
+- 6. dem nach dem Sitz des Unternehmens (der Niederlassung) örtlich zuständigen Landesarbeitsamt;
+- 7. dem nach §5 Abs.1 Insolvenz-Entgeltsicherungsgesetz zuständigen Arbeitsamt.
+(4) Ausfertigungen des Ediktes sind, wenn der Gemeinschuldner Unternehmer ist, der für ihn und der für seine Arbeitnehmer zuständigen gesetzlichen Interessenvertretung zuzustellen. Hat der Gemeinschuldner das Vermögensverzeichnis und die Bilanz (§100) bereits vorgelegt, so sind sie anzuschließen.
+
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12023317","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
 
 **Anhörung der gesetzlichen Interessenvertretungen**
 **und des Landesarbeitsamts**
 §76. Die gesetzlichen Interessenvertretungen (§75 Abs.4) und das Landesarbeitsamt (§75 Abs.3 Z6) können sich innerhalb dreier Wochen über die im §81 Abs.1 bezeichneten Umstände äußern. Die Äußerungen sind dem Masseverwalter und dem Gläubigerausschuß zur Kenntnis zu bringen. Wenn die hiefür notwendigen Abschriften beigebracht werden, sind die Äußerungen auf Verlangen der Äußerungsberechtigten auch den Gläubigern zuzustellen.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR12023318","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**Anmerkung der Konkurseröffnung.**
+**§77.**
+Das Konkursgericht hat zu veranlassen, daß die Konkurseröffnung im öffentlichen Buche bei den Liegenschaften und Forderungen des Gemeinschuldners und erforderlichenfalls auch in den Schiffs- und Patentregistern sowie in den gegen den Gemeinschuldner aufgenommenen Pfändungsprotokollen unter Ersichtlichmachung des Tages der Konkurseröffnung angemerkt wird.
+
+## § 77a
+<!-- {"label":"§ 77a","id":"NOR12023319","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**Eintragungen und Löschungen im Firmenbuch**
+§77a. (1) Ist die Firma des Gemeinschuldners im Firmenbuch eingetragen, so hat das Konkursgericht folgende Eintragungen im Firmenbuch zu veranlassen:
+- 1. die Konkurseröffnung unter Angabe ihres Tages;
+- 2. die Aufhebung des Konkurses, sofern es sich nicht um den Fall des §79 handelt;
+- 3. die Art der Überwachung der Ausgleichserfüllung;
+- 4. einstweilige Vorkehrungen nach §73;
+- 5. den Namen des Masseverwalters, des besonderen Verwalters nach §86 und des vertretungsbefugten oder ermächtigten Sachwalters nach §157;
+- 6. die Ablehnung der Konkurseröffnung mangels hinreichenden Vermögens.
+(2) Ändern sich die in Abs.1 Z3 bis 5 angeführten Tatsachen oder wird der Konkurs nach §79 aufgehoben, so hat das Konkursgericht die Löschung dieser Eintragungen im Firmenbuch zu veranlassen.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12023320","since":"1987-01-01","amended_by":"BGBl. Nr. 325/1986"} -->
@@ -1363,6 +1405,19 @@ Rechtswirkung des Ausgleiches.
 (2) Der Konkurs ist ferner mit dem Eintritt der Rechtskraft der Ausgleichsbestätigung aufzuheben, wenn sich der Schuldner im Ausgleich bis zu dessen Erfüllung oder bis zum Eintritt einer im Ausgleich festgesetzten Bedingung der Überwachung durch eine im Ausgleich bezeichnete Person als Sachwalter der Gläubiger unterworfen hat. Gleiches gilt, wenn der Schuldner mehrere Personen bezeichnet und angegeben hat, wem von ihnen die Befugnis zur Vertretung gegenüber Dritten und wem von ihnen die Wahrnehmung der Belange der Arbeitnehmer zukommt. Für die Überwachung gelten die §§157a bis 157d und 157g, im Fall der Übergabe von Vermögen an Sachwalter auch die §§157e und 157f. Im Ausgleich kann anderes über die Geschäftsführung der Sachwalter (§157d Abs.1 bis 3) bestimmt werden. Von den Bestimmungen über die Rechnungslegung (§157e Abs.4) kann nicht zum Nachteil des Gemeinschuldners oder der Gläubiger abgewichen werden.
 (3) Soweit der Ausgleich nichts anderes bestimmt, tritt der Gemeinschuldner wieder in das Recht, über sein Vermögen frei zu verfügen.
 (4) Für die Aufhebung des Konkurses gilt im übrigen §79.
+
+## § 157a
+<!-- {"label":"§ 157a","id":"NOR12023402","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+**Überwachung der Ausgleichserfüllung**
+**durch Sachwalter der Gläubiger**
+**Kundmachung, Rechte, Pflichten**
+**und Ansprüche**
+§157a. (1) Auf die Überwachung ist in der Bekanntmachung über die Aufhebung des Konkurses hinzuweisen; wird der Schuldner durch mehrere Sachwalter überwacht, so ist anzugeben, von wem und in welcher Art sie gegenüber Dritten vertreten werden. Ferner ist zu veranlassen, daß die Art der Überwachung in den öffentlichen Büchern und Registern (§77) angemerkt wird.
+(2) Während der Dauer der Überwachung kann das Konkursgericht auf Antrag des Sachwalters Maßnahmen zur Sicherung des Vermögens des Schuldners (§78) erlassen, abändern und aufheben, wenn das zur Sicherung des Vermögens, zur Erfüllung des Ausgleichs oder zur Fortführung des Unternehmens des Schuldners zweckmäßig ist. Insbesondere kann das Gericht dem Schuldner bestimmte Rechtshandlungen während der Dauer des Verfahrens überhaupt oder doch ohne Zustimmung des Sachwalters verbieten.
+(3) Der Schuldner bedarf zum Veräußern oder Belasten von Liegenschaften, zum Bestellen von Absonderungsrechten, zum Eingehen von Bürgschaften, zu unentgeltlichen Verfügungen und zu Rechtshandlungen, die nicht zum gewöhnlichen Unternehmensbetrieb gehören, der Zustimmung des Sachwalters. Der Schuldner muß aber auch eine zum gewöhnlichen Unternehmensbetrieb gehörende sonstige Rechtshandlung unterlassen, wenn der Sachwalter dagegen Einspruch erhebt. Der Sachwalter kann insbesondere verlangen, daß alle einlaufenden Gelder nur von ihm übernommen werden und vorkommende Zahlungen und andere Verpflichtungen nur von ihm zu leisten sind.
+(4) Rechtshandlungen, die der Schuldner entgegen den Abs.2 und 3 ohne Zustimmung oder gegen den Einspruch des Sachwalters vorgenommen hat, sind den Gläubigern gegenüber unwirksam, wenn der Dritte wußte oder wissen mußte, daß sie über den gewöhnlichen Geschäftsbetrieb hinausgehen und daß der Sachwalter seine Zustimmung nicht erteilt oder daß er Einspruch gegen die Vornahme erhoben hat.
+(5) Der Sachwalter darf die Geschäftsräume des Schuldners betreten und dort Nachforschungen anstellen. Der Schuldner hat dem Sachwalter Einsicht in seine Bücher und Schriften zu gestatten; er und seine Bediensteten und Beauftragten haben dem Sachwalter alle erforderlichen Auskünfte zu geben.
 
 ## § 157b
 <!-- {"label":"§ 157b","id":"NOR12023403","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
