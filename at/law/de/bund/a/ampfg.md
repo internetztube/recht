@@ -135,7 +135,7 @@ Sonstige Beiträge und Überweisungen
 <!-- {"label":"§ 7","id":"NOR40053756","since":"2004-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
 
 Vorschußpflichten und Abrechnung
-§ 7. (1) Der Bund bestreitet die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 13 (Anm.: richtig: Z 11), vorschussweise. Dem Bund fließen die Einnahmen gemäß § 1 Abs. 1 ausgenommen Z 9 (Anm.: richtig Z 6), zu.
+§ 7. (1) Der Bund bestreitet die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 11, vorschussweise. Dem Bund fließen die Einnahmen gemäß § 1 Abs. 1 ausgenommen Z 9 (Anm.: richtig Z 6), zu.
 (2) Der Beitrag gemäß § 1 Abs. 1 Z 6 ist wie folgt zu bevorschussen: Auf der Grundlage des Ergebnisses der Gebarung Arbeitsmarktpolitik des 1. bis 3. Quartals ist eine Prognose des Gebarungsergebnisses des Finanzjahres zu erstellen und ist der voraussichtliche Beitrag in der entsprechenden Höhe zu bevorschussen.
 (3) Die Abgeltung der Personal- und Sachausgaben (§ 1 Abs. 2 Z 1) ist dem Arbeitsmarktservice vorschussweise in monatlichen Teilbeträgen jeweils in Höhe eines Zwölftels des entsprechenden bundesfinanzgesetzlichen Ansatzes jeweils bis zum Fünften des Monats zu überweisen. Am Ende eines Kalenderjahres ist vom Arbeitsmarktservice dem Bund unverzüglich eine vorläufige Abrechnung der Personal- und Sachausgaben zu übermitteln, auf deren Grundlage der vorläufige Ausgleich der Verpflichtungen zwischen Bund und Arbeitsmarktservice zu erfolgen hat.
 (4) Die Ersatzleistungen des Bundes an das Arbeitsmarktservice gemäß § 1 Abs. 2 Z 8 sind so rechtzeitig anzuweisen, dass der zwischen dem Arbeitsmarktservice und dem jeweiligen Kreditgeber vereinbarte Tilgungsplan erfüllt werden kann.
