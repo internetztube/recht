@@ -52,20 +52,20 @@ Anerkennung von CEPT-Lizenzen
 § 4. Die Befristung einer Amateurfunkbewilligung, die auf Grund einer im Ausland erteilten Amateurfunkbewilligung erteilt wird, ist unter Bedachtnahme auf den mit der betreffenden ausländischen Verwaltung vereinbarten Zeitraum sowie auf die Angaben im Antrag vorzunehmen, darf jedoch jeweils ein Jahr nicht überschreiten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12159629","since":"1999-04-23"} -->
+<!-- {"label":"§ 5","id":"NOR40045182","since":"2003-10-01","amended_by":"BGBl. II Nr. 455/2003"} -->
 
 Zuteilung von Rufzeichen
-§ 5. (1) Das vom Fernmeldebüro zugeteilte Rufzeichen besteht aus den Buchstaben „OE'', einer Ziffer und einem oder drei weiteren Buchstaben. Durch die Buchstaben „OE'' wird die Amateurfunkstelle als österreichische Funkstelle gekennzeichnet. Die Ziffer gibt jenes Bundesland an, in dem sich der in der Amateurfunkbewilligung genannte feste Standort der Amateurfunkstelle befindet.
+§ 5. (1) Das vom Fernmeldebüro zugeteilte Rufzeichen besteht aus den Buchstaben „OE”, einer Ziffer und einem oder drei weiteren Buchstaben. Durch die Buchstaben „OE” wird die Amateurfunkstelle als österreichische Funkstelle gekennzeichnet. Die Ziffer gibt jenes Bundesland an, in dem sich der in der Amateurfunkbewilligung genannte feste Standort der Amateurfunkstelle befindet.
 (2) Die Ziffern sind den Bundesländern wie folgt zugeordnet:
 1 - Wien 6 - Steiermark
 2 - Salzburg 7 - Tirol
 3 - Niederösterreich 8 - Kärnten
 4 - Burgenland 9 - Vorarlberg
 5 - Oberösterreich
-(3) Österreichischen Amateurfunkstellen, die ausschließlich außerhalb des österreichischen Hoheitsgebietes betrieben werden, ist die Ziffer „0'' zuzuteilen.
-(4) Bei Rufzeichen von Klubfunkstellen ist nach der Ziffer der Buchstabe „X'' einzufügen.
-(5) Bei Rufzeichen von Relaisfunkstellen ist nach der das Bundesland kennzeichnenden Ziffer der Buchstabe „X'' einzufügen. Bei Rufzeichen von Digipeatern in Packet-Radio-Netzen ist nach dem Buchstaben „X'' und dem frei wählbaren Buchstaben der Buchstabe „R'' anzufügen.
-(6) In einer Amateurfunkbewilligung gemäß § 4 Abs. 4 Amateurfunkgesetz ist ein Rufzeichen der Serie OE 1 ZAA - OE 9 ZZZ zuzuteilen, sofern die Befristung den mit der betreffenden ausländischen Verwaltung vereinbarten Zeitraum überschreitet. Anderenfalls ist ein Rufzeichen zuzuteilen, das gebildet wird aus dem in der zugrundeliegenden ausländischen Amateurfunkbewilligung zugeteilten Rufzeichen und dem Suffix „/OE''.
+(3) Österreichischen Amateurfunkstellen, die in Gebieten betrieben werden, die sich nicht im Hoheitsgebiet eines Staates befinden, ist die Ziffer "0" zuzuteilen.
+(4) Bei Rufzeichen von Klubfunkstellen ist nach der Ziffer der Buchstabe „X” einzufügen.
+(5) Bei Rufzeichen von Relaisfunkstellen ist nach der das Bundesland kennzeichnenden Ziffer der Buchstabe „X” einzufügen. Bei Rufzeichen von Digipeatern in Packet-Radio-Netzen ist nach dem Buchstaben „X” und dem frei wählbaren Buchstaben der Buchstabe „R” anzufügen.
+(6) In einer Amateurfunkbewilligung gemäß § 4 Abs. 4 Amateurfunkgesetz ist ein Rufzeichen der Serie OE 1 ZAA - OE 9 ZZZ zuzuteilen, sofern die Befristung den mit der betreffenden ausländischen Verwaltung vereinbarten Zeitraum überschreitet. Anderenfalls ist ein Rufzeichen zuzuteilen, das gebildet wird aus dem in der zugrundeliegenden ausländischen Amateurfunkbewilligung zugeteilten Rufzeichen und dem Suffix „/OE”.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12159630","since":"1999-04-23"} -->
@@ -105,25 +105,38 @@ Bewilligungsklassen
 (4) Eine Amateurfunkbewilligung für die Leistungsstufe D ist auf Antrag nur Amateurfunkvereinen und im öffentlichen Interesse tätigen Organisationen zu erteilen und kann von den Ergebnissen der Durchführung eines Probebetriebes abhängig gemacht werden. In diesem Fall ist eine mit sechs Monaten befristete Bewilligung zur Durchführung des Probebetriebes zu erteilen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40028348","since":"2002-02-13","amended_by":"BGBl. II Nr. 69/2002"} -->
+<!-- {"label":"§ 10","id":"NOR40045183","since":"2003-10-01","amended_by":"BGBl. II Nr. 455/2003"} -->
 
 Belegte Bandbreiten
 § 10. (1) Die belegte Bandbreite ist entsprechend dem Stand der Technik auf das für die verwendete Sendeart notwendige Ausmaß zu beschränken.
 (2) Im Amateurfunkdienst darf die belegte Bandbreite folgende Werte nicht überschreiten:
-bis 1,5 MHz gemäß Abs. 3
-1,5 bis 30 MHz 7 kHz
-30 bis 300 MHz 40 kHz
-300 bis 3 000 MHz 1 000 kHz
-über 3 000 MHz 10 000 kHz
-(3) Die belegte Bandbreite der Aussendung muss innerhalb des für die jeweilige Sendeart zulässigen Frequenzbereiches liegen, wobei auch die Frequenztoleranz des Senders zu berücksichtigen ist.
-(4) Bei amplitudenmodulierten Fernsehaussendungen beträgt die belegte Bandbreite
-- a) auf Frequenzen unter 300 MHz maximal 3 kHz in der Sendeart J3F,
-- b) auf Frequenzen zwischen 300 und 3 000 MHz maximal 9 000 kHz,
-- c) bei Relaisbetrieb im Frequenzbereich 430-439,1 MHz maximal 6 250 kHz.
-(5) Bei frequenzmodulierten Fernsehaussendungen über 440 MHz beträgt die belegte Bandbreite maximal:
-18 MHz bei -40 dBc auf Frequenzen unter 2 GHz
-20 MHz bei -40 dBc auf Frequenzen über 2 GHz
-bezogen auf den unmodulierten Bildträger.
+Belegte
+Frequenzbereich Bandbreite Belegte Bandbreite für
+für alle Fernsehen
+Betriebsarten
+außer
+Fernsehen
+Bis 1,5 MHz Gemäß Absatz 3 Nicht anwendbar (Fernsehen
+nicht zulässig)
+1,5 bis 30 MHz 7 kHz 7 kHz (nur in
+Frequenzbereichen über 2 MHz
+zulässig)
+30 bis 300 MHz 40 kHz 40 kHz
+300 bis 3 000 MHz 1 000 kHz 9 000 kHz für
+amplitudenmodulierte
+Aussendungen;
+20 000 kHz für frequenz- oder
+phasenmodulierte Aussendungen
+(nur in Frequenzbereichen über
+440 MHz zulässig)
+über 3 000 MHz 10 000 kHz 10 000 kHz für
+amplitudenmodulierte
+Aussendungen;
+20 000 kHz für frequenz- oder
+phasenmodulierte Aussendungen
+(3) Die belegte Bandbreite der Aussendung muss innerhalb des für die jeweilige Sendeart zulässigen Frequenzbereiches liegen, wobei auch die Frequenztoleranz des Senders und allfällige sich aus Anlage 2 ergebende Einschränkungen zu berücksichtigen sind.
+(4) (Anm.: aufgehoben durch BGBl. II Nr. 455/2003)
+(5) (Anm.: aufgehoben durch BGBl. II Nr. 455/2003)
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12159635","since":"1999-04-23"} -->
@@ -210,17 +223,17 @@ Es gilt der jeweils weniger strenge Wert.
 - 4. Not- und Katastrophenfunkverkehr.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12159644","since":"1999-04-23"} -->
+<!-- {"label":"§ 20","id":"NOR40045184","since":"2003-10-01","amended_by":"BGBl. II Nr. 455/2003"} -->
 
-Nachrichteninhalt
+**Nachrichteninhalt**
 § 20. (1) Als offene Sprache gelten auch die gebräuchlichen Verkehrsabkürzungen und Zeichen, Esperanto und Latein.
 (2) Nachstehende Übertragungsverfahren gelten als normiert:
 - 1. im Telegraphieverkehr das internationale Morsealphabet;
-- 2. im Fernschreibverkehr das internationale Telegraphiealphabet Nr. 2 (mit den Telegraphiegeschwindigkeiten 45,45/50/75/100 Baud) und das internationale Telegraphiealphabet Nr. 5 (ASCII) mit den Telegraphiegeschwindigkeiten 110/150/300 Baud, das AMTOR- und das PACTOR-System, sinngemäß entsprechend
-ITU-R-Empfehlung M. 476 oder M. 625;
+- 2. im Fernschreibverkehr das internationale Telegraphiealphabet Nr. 2 (mit den Telegraphiegeschwindigkeiten 45,45/50/75/100 Baud) und das internationale Telegraphiealphabet Nr. 5 (ASCII) mit den Telegraphiegeschwindigkeiten 110/150/300 Baud, das AMTOR- und das PACTOR-System, sinngemäß entsprechend ITU-R-Empfehlung M. 476 oder M. 625;
 - 3. das HELL-System;
 - 4. in der Betriebsart Fernsehen (AM) das im ITU-R-Report 624 beschriebene;
-- 5. in der Betriebsart PACKET RADIO das AX-25-Protokoll, wobei alle Übertragungsgeschwindigkeiten gestattet sind, wenn die für das jeweilige Frequenzband festgelegten Werte der belegten Bandbreite gemäß § 10 Abs. 2 eingehalten werden.
+- 5. in der Betriebsart PACKET RADIO das AX-25-Protokoll, wobei alle Übertragungsgeschwindigkeiten gestattet sind, wenn die für das jeweilige Frequenzband festgelegten Werte der belegten Bandbreite gemäß § 10 Abs. 2 eingehalten werden;
+- 6. in der Betriebsart Digitales Fernsehen entsprechend den Normen für DVB-T (EN 300 744) und DVB-S (EN 300 421).
 (3) Werden andere als die in Abs. 2 genannten Verfahren verwendet, ist das Rufzeichen in offener Sprache oder in einem normierten Übertragungsverfahren zu übermitteln und der Nachrichteninhalt über die Zeit von drei Wochen reproduzierbar zu dokumentieren.
 (4) Die Aussendung der Trägerfrequenz ohne Tastung oder Modulation ist nur zu Mess- oder Testzwecken gestattet und auf das unbedingt notwendige Ausmaß zu beschränken.
 (5) Die Verwendung von Einrichtungen, die die Verständlichkeit der Nachricht einschränken, ist nicht gestattet.
@@ -580,7 +593,7 @@ Der Inhaber ist ferner berechtigt, eine Amateurfunkstelle nach den Bestimmungen 
 Cette licence de radioamateur correspond a la Recommandation T/R61-01 de la CEPT.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40028353","since":"2002-02-13","amended_by":"BGBl. II Nr. 69/2002"} -->
+<!-- {"label":"Anl. 2","id":"NOR40045185","since":"2003-10-01","amended_by":"BGBl. II Nr. 455/2003"} -->
 
 Anlage 2
 Dem Amateurfunkdienst gemäß § 11 zugewiesene Frequenzbereiche
@@ -588,7 +601,7 @@ zugelassene
 Bereich Status Bewilligungs- Leistungs- Bemerkungen,
 klasse stufe Einschränkungen
 135,7-137,8 kHz S 1 A nur Sendearten
-A1A, A1B,max.
+A1A, A1B, max.
 ERP 1W
 1 810-1 830 kHz S 1 A nur Sendearten
 A1A, A1B
@@ -598,26 +611,33 @@ A1A, A1B
 A1A, A1B, J3E
 1 850-1 950 kHz S 1 A nur Sendearten
 A1A, A1B, J3E
-3 500-3 800 kHz P 1 A, B, C, D
-7 000-7 100 kHz Pex 1 A, B, C, D SAT
+3 500-3 800 kHz P 1 A, B,
+C, D
+7 000-7 100 kHz Pex 1 A, B,
+C, D SAT
 10 100-10 150 kHz S 1 A, B
-14 000-14 350 kHz Pex 1 A, B, C, D SAT: 14 000-
+14 000-14 350 kHz Pex 1 A, B,
+C, D SAT: 14 000-
 14 250 kHz
-18 068-18 168 kHz Pex 1 A, B, C, D SAT
-21 000-21 450 kHz Pex 1 A, B, C, D SAT
-24 890-24 990 kHz Pex 1 A, B, C, D SAT
-28 000-29 700 kHz Pex 1 A, B, C, D SAT
-50-52 MHz S 1, 2 siehe siehe Fußnote
-Fußnote *1) *1)
-144-146 MHz Pex 1, 2 A, B, C, D SAT
+18 068-18 168 kHz Pex 1 A, B,
+C, D SAT
+21 000-21 450 kHz Pex 1 A, B,
+C, D SAT
+24 890-24 990 kHz Pex 1 A, B,
+C, D SAT
+28 000-29 700 kHz Pex 1 A, B,
+C, D SAT
+50-52 MHz S 1, 2 siehe
+Fußnote 1) siehe Fußnote 1)
+144-146 MHz Pex 1, 2 A, B,
+C, D SAT
 430-439,1 MHz P 1, 2 A, B ISM-Bereich
 433,05-
 434,79 MHz;
 3 A SAT: 435-
 438 MHz;
 Einschränkungen
-siehe
-Fußnote *2)
+siehe Fußnote 2)
 439,1-440 MHz S 1, 2, 3 nur
 Empfangsbetrieb
 1,240-1,300 GHz S 1, 2 A, B SAT: 1,260-
@@ -628,48 +648,53 @@ Empfangsbetrieb
 2,400-2,450 GHz S 1, 2 A ISM-Bereich
 SAT
 5,650-5,850 GHz S 1, 2 A ISM-Bereich
-5,725-
-5,875 GHz;
+5,725-5,875 GHz;
 SAT: 5,650-
 5,670 GHz
 (Erde-Weltraum)
 SAT: 5,830-
 5,850 GHz
 (Weltraum-Erde)
-10,368-10,370 GHz S 1, 2 A max. EIRP
-40 dBW
+10,368-10,370 GHz S 1, 2 A max. EIRP 40 dBW
 10,400-10,500 GHz S 1, 2 A SAT: 10,450-
 10,500 GHz
 24,000-24,050 GHz P 1, 2 A ISM-Bereich
 SAT
 24,050-24,250 GHz S 1, 2 A ISM-Bereich
 47,000-47,200 GHz Pex 1, 2 A SAT
-75,500-76,000 GHz Pex 1, 2 A SAT
-76,000-81,000 GHz S 1, 2 A SAT
-119,980-120,020 GHz S 1, 2 A
-142,000-144,000 GHz Pex 1, 2 A SAT
-144,000-149,000 GHz S 1, 2 A SAT
-241,000-248,000 GHz S 1 ,2 A ISM-Bereich
+76,000-77,500 GHz S 1, 2 A SAT
+77,500-78,000 GHz P 1, 2 A SAT
+78,000-81,000 GHz S 1, 2 A SAT
+122,250-
+123,000 GHz S 1, 2 A
+134,000-
+136,000 GHz P 1, 2 A SAT
+136,000-
+141,000 GHz S 1, 2 A SAT
+241,000-
+248,000 GHz S 1, 2 A ISM-Bereich
 244-246 GHz;
 SAT
-248,000-250,000 GHz Pex 1, 2 A SAT
-Die mit SAT gekennzeichneten Frequenzbereiche sind auch für den
-Amateurfunkdienst über Satelliten zugewiesen. Die allenfalls
-angegebene Senderichtung ist einzuhalten.
----------------------------------------------------------------------
-*1) Im Frequenzbereich 50-52 MHz ist auch sendemäßiger Amateurfunkbetrieb unter den nachfolgenden Bedingungen ohne besondere Eintragung in die Bewilligungsurkunde zulässig:
+248,000-
+250,000 GHz Pex 1, 2 A SAT
+- - Die mit SAT gekennzeichneten Frequenzbereiche sind auch für den Amateurfunkdienst über Satelliten zugewiesen. Die allenfalls angegebene Senderichtung ist einzuhalten.
+- - Fußnote 1) Im Frequenzbereich 50-52 MHz ist auch sendemäßiger Amateurfunkbetrieb unter den nachfolgenden Bedingungen ohne besondere Eintragung in die Bewilligungsurkunde zulässig:
 Einsatzgebiet:
 Ein Sendebetrieb ist nur an festen Standorten in den nachstehenden
 Gebieten zulässig:
 Vorarlberg, Tirol, Kärnten, Salzburg, Steiermark und Burgenland; Wien und Niederösterreich östlich der Verbindungslinie zwischen den Fernsehsender-Standorten Semmering/Sonnwendstein - Anninger (Richtfunkstation) - Wien/Himmelhof - Wien/Neuwaldegg - Wien/Kahlenberg - Bisamberg (Mittelwellen Sender) - Poysdorf/Galgenberg und Verlängerung bis zur Staatsgrenze; Niederösterreich und Oberösterreich westlich der Verbindungslinie zwischen den Fernsehsender-Standorten Freistadt - Erla - Maria Neustift - Altenmarkt/Enns.
 Zulässige technische Merkmale:
-Sendearten: A1A, J2B, J2D, F1B, F1D, F2D und J3E (inklusive Packet Radio)
-Sendeleistung: maximale Sender-Spitzenleistung (PEP) 100 Watt Sendeantenne(n): drehbare Richtantenne(n), horizontal polarisiert; Halbwertsbreite 3 dB, maximal +-50 Grad (Öffnungswinkel)
+Sendearten: A1A, J2B, J2D, F1B, F1D, F2D und J3E (inklusive
+Packet Radio)
+Sendeleistung: maximale Sender-Spitzenleistung (PEP) 100 Watt
+Sendeantenne(n): drehbare Richtantenne(n),
+horizontal polarisiert;
+Halbwertsbreite 3 dB, maximal +-50 Grad (Öffnungswinkel)
 Die erste Inbetriebnahme sowie die dauernde Außerbetriebnahme sind der örtlich zuständigen Funküberwachung anzuzeigen. Der Bewilligungsinhaber/Stationsverantwortliche muss während des Sendebetriebes jederzeit telefonisch erreichbar sein, um im Störungsfall eine sofortige Abschaltung der störenden Amateurfunkstelle veranlassen zu können.
-*2) Fernsehaussendungen in den Sendearten C3F, H3F, J3F, R3F sind nur auf den Frequenzen 433,750 MHz und 434,250 MHz und ohne Tonaussendung zulässig, wobei die Bandgrenze 439,100 MHz nicht überschritten werden darf.
+- - Fußnote 2) Fernsehaussendungen in den Sendearten C3F, H3F, J3F, R3F sind nur auf den Frequenzen 433,750 MHz und 434,250 MHz und ohne Tonaussendung zulässig, wobei die Bandgrenze 439,100 MHz nicht überschritten werden darf.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40028354","since":"2002-02-13","amended_by":"BGBl. II Nr. 69/2002"} -->
+<!-- {"label":"Anl. 3","id":"NOR40045186","since":"2003-10-01","amended_by":"BGBl. II Nr. 455/2003"} -->
 
 Anlage 3
 Für den Amateurfunkdienst gemäß § 7 festgesetzte Sendearten
@@ -745,6 +770,7 @@ Fernsprechen F3E 1, 2, 3
 Fernsehen (Bild) F3F 1, 2
 Fernsehen (Bild in FM mit
 Tonunterträger in FM) F8W 1, 2
+Digitales Fernsehen G7F 1, 2
 PULSMODULIERTE (P) AUSSENDUNGEN
 Pulsmodulation, ein einziger Kanal, der quantisierte oder digitale
 Information enthält, ohne Verwendung eines modulierten
