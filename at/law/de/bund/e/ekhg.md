@@ -77,6 +77,28 @@ language_status: "official"
 § 11. (1) Wurde der Schaden durch mehrere Eisenbahnen oder mehrere Kraftfahrzeuge oder durch eine oder mehrere Eisenbahnen und ein oder mehrere Kraftfahrzeuge verursacht und sind die Beteiligten einem Dritten kraft Gesetzes zum Ersatz des Schadens verpflichtet, so hängen im Verhältnis der Beteiligten zueinander die Verpflichtung zum Ersatz und der Umfang des Ersatzes von den Umständen, insbesondere davon ab, inwieweit der Schaden vorwiegend von dem einen oder anderen Beteiligten verschuldet oder durch außergewöhnliche Betriebsgefahr (§ 9 Abs. 2) oder überwiegende gewöhnliche Betriebsgefahr verursacht wurde. Das gleiche gilt für die gegenseitige Ersatzpflicht der Beteiligten.
 (2) In den Fällen des Abs. 1 haftet keiner der beteiligten Betriebsunternehmer oder Halter, außer bei Verschulden, über die für ihn maßgeblichen Haftungshöchstbeträge hinaus.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR12026263","since":"1968-03-01","amended_by":"BGBl. Nr. 69/1968"} -->
+
+**Gegenstand des Ersatzes.**
+§ 12. (1) Im Falle der Tötung sind zu ersetzen
+- 1. die Kosten der versuchten Heilung des Verletzten,
+- 2. der Vermögensnachteil, den der Verletzte dadurch erlitten hat, daß infolge der Verletzung seine Erwerbsfähigkeit aufgehoben oder gemindert gewesen ist,
+- 3. die Kosten aus einer Vermehrung seiner Bedürfnisse,
+- 4. ein angemessenes Schmerzengeld und
+- 5. die Kosten angemessener Bestattung; Anspruch auf Ersatz der Bestattungskosten hat derjenige, der sie zu tragen verpflichtet ist oder sie tatsächlich getragen hat.
+(2) Stand der Getötete zur Zeit der Verletzung zu einem Dritten in einem Verhältnis, vermöge dessen er diesem kraft Gesetzes unterhaltspflichtig war oder unterhaltspflichtig werden konnte, und ist dem Dritten infolge der Tötung das Recht auf Unterhalt entzogen, so hat der Ersatzpflichtige dem Dritten insoweit Schadenersatz zu leisten, als der Getötete während der mutmaßlichen Dauer seines Lebens zur Gewährung des Unterhalts verpflichtet gewesen wäre. Die Ersatzpflicht tritt auch dann ein, wenn der Dritte zur Zeit der Verletzung gezeugt, aber noch nicht geboren war.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12026264","since":"1968-03-01","amended_by":"BGBl. Nr. 69/1968"} -->
+
+§ 13. Im Falle der Verletzung des Körpers oder der Gesundheit sind zu ersetzen
+- 1. die Kosten der Heilung oder der versuchten Heilung des Verletzten,
+- 2. der Vermögensnachteil, den der Verletzte dadurch erleidet, daß infolge der Verletzung zeitweise oder dauernd seine Erwerbsfähigkeit aufgehoben oder gemindert ist,
+- 3. die Kosten aus einer Vermehrung seiner Bedürfnisse,
+- 4. ein angemessenes Schmerzengeld und
+- 5. im Fall einer Verunstaltung, durch die das bessere Fortkommen des Verletzten verhindert werden kann, eine angemessene Entschädigung.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12026268","since":"1959-06-01"} -->
 
@@ -108,8 +130,45 @@ language_status: "official"
 Inkrafttreten.
 § 21. Dieses Bundesgesetz tritt mit dem ersten Tage des auf die Kundmachung folgenden dritten Monats in Kraft.
 
+## § 22
+<!-- {"label":"§ 22","id":"NOR12026273","since":"1968-03-01","amended_by":"BGBl. Nr. 69/1968"} -->
+
+Aufhebung bisheriger Vorschriften.
+§ 22. (1) Soweit der § 23 nichts anderes bestimmt, werden mit dem Inkrafttreten dieses Bundesgesetzes folgende Vorschriften aufgehoben:
+- 1. Verordnung zur Einführung des Reichshaftpflichtgesetzes in den Reichsgauen der Ostmark und im Reichsgau Sudetenland vom 3. Mai 1940, Deutsches RGBl. I S 713, soweit sie sich auf Eisenbahnen bezieht,
+- 2. Gesetz, betreffend die Verbindlichkeit zum Schadenersatz für die bei dem Betriebe von Eisenbahnen, Bergwerken usw. herbeigeführten Tötungen und Körperverletzungen vom 7. Juni 1871, Deutsches RGBl. S. 207, soweit es sich auf Eisenbahnen bezieht;
+- 3. Verordnung zur Einführung des Gesetzes über die Haftpflicht der Eisenbahnen und Straßenbahnen für Sachschaden in den Reichsgauen der Ostmark und im Reichsgau Sudetenland vom 25. September 1940, Deutsches RGBl. I S. 1279;
+- 4. Gesetz über die Haftpflicht der Eisenbahnen und Straßenbahnen für Sachschaden vom 29. April 1940, Deutsches RGBl. I S. 691;
+- 5. Verordnung zur Ergänzung des Gesetzes über die Haftpflicht der Eisenbahnen und Straßenbahnen für Sachschaden vom 6. Mai 1941, Deutsches RGBl. I S. 252;
+- 6. Verordnung zur Einführung des Gesetzes über den Verkehr mit Kraftfahrzeugen in der Ostmark und im Reichgau Sudetenland vom 23. März 1940, Deutschen RGBl. I S. 537;
+- 7. Gesetz über den Verkehr mit Kraftfahrzeugen vom 3. Mai 1909, Deutsches RGBl. S. 437, soweit es nicht bereits aufgehoben ist;
+- 8. Gesetz über die erweiterte Zulassung von Schadenersatzansprüchen bei Dienst- und Arbeitsunfällen vom 7. Dezember 1943, Deutsches RGBl. I S. 674, soweit es nicht bereits aufgehoben ist.
+(2) Wo in anderen gesetzlichen Vorschriften des geltenden Rechtes auf die im Abs. 1 genannten Vorschriften verwiesen wird, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+(3) Unberührt bleiben:
+- 1. die §§ 1 und 19 Abs. 2 Eisenbahngesetz 1957, BGBl. Nr. 60,
+- 2. der § 1 Abs. 4 Kraftfahrgesetz 1967, BGBl. Nr. 267,
+- 3. das Atomhaftpflichtgesetz, BGBl. Nr. 117/1964,
+- 4. das Allgemeine Sozialversicherungsgesetz, BGBl. Nr. 189/1955,
+- 5. Bestimmungen in Staatsverträgen, soweit sie die Haftung für Schäden aus Unfällen beim Betrieb von Eisenbahnen regeln.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12026274","since":"1959-06-01"} -->
 
 **Überleitung.**
 § 23. Dieses Bundesgesetz ist nur auf Unfälle anzuwenden, die sich nach seinem Inkrafttreten ereignen. Für Unfälle, die sich vorher ereignet haben, gelten die bisherigen Vorschriften.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12026275","since":"1968-03-01","amended_by":"BGBl. Nr. 69/1968"} -->
+
+**Vollziehung.**
+§ 24. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Justiz betraut. Dieses hat das Einvernehmen herzustellen,
+- 1. soweit es sich um Eisenbahnen handelt, mit dem Bundesministerium für Verkehr und verstaatlichte Unternehmungen,
+- 2. soweit es sich um Kraftfahrzeuge handelt, mit dem Bundesministerium für Handel, Gewerbe und Industrie und,
+- 3. soweit es sich um die Bestimmungen über die Haftungshöchstbeträge für Kraftfahrzeuge handelt, außerdem mit dem Bundesministerium für Finanzen.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160202","since":"1968-03-01"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 69/1968, zu den §§ 2, 12, 13, 15, 16, 22 und 24, BGBl. Nr. 48/1959)**
+Dieses Bundesgesetz ist nur auf Unfälle anzuwenden, die sich nach seinem Inkrafttreten ereignen. Für Unfälle, die sich vorher ereignet haben, gelten die bisherigen Vorschriften.
