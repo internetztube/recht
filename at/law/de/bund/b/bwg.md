@@ -1733,9 +1733,9 @@ in das Wertpapier-Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kri
 (3) Kreditinstitute in österreichischen Zollausschlußgebieten haben abweichend von § 193 Abs. 4 HGB den Jahresabschluß in Deutscher Mark oder in Euro zu erstellen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12056768","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 44","id":"NOR12057159","since":"1999-03-27","amended_by":"BGBl. I Nr. 49/1999"} -->
 
-§ 44. (1) Die geprüften Jahresabschlüsse, Lageberichte, Konzernabschlüsse und Konzernlageberichte sowie die Prüfungsberichte über die Jahresabschlüsse, Lageberichte, Konzernabschlüsse und Konzernlageberichte einschließlich der bankaufsichtlichen Prüfungsberichte sind von den Kreditinstituten und den Zweigniederlassungen ausländischer Kreditinstitute längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank vorzulegen. Weiters sind von den Kreditinstituten der Oesterreichischen Nationalbank längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres die Daten der Jahresabschlüsse und Konzernabschlüsse in standardisierter Form auf elektronischen Datenträgern zu übermitteln. Die Angaben nach Teil I Punkt 10 (Wertpapieraufsichtsgesetz) des bankaufsichtlichen Prüfberichts sowie allfällige darauf Bezug nehmende Angaben des Bankprüfers dazu in Teil II sind innerhalb der vorgenannten Frist auch der BWA zu übermitteln.
+§ 44. (1) Die geprüften Jahresabschlüsse, Lageberichte, Konzernabschlüsse und Konzernlageberichte nach § 59 und § 59a Abs. 1 sowie die Prüfungsberichte über die Jahresabschlüsse, Lageberichte, Konzernabschlüsse und Konzernlageberichte nach § 59 und § 59a Abs. 1 sind von den Kreditinstituten und den Zweigniederlassungen ausländischer Kreditinstitute längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank vorzulegen. Weiters haben die Kreditinstitute der Oesterreichischen Nationalbank längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres die Daten der Jahresabschlüsse und der Konzernabschlüsse nach § 59 und § 59a Abs. 1 auf elektronischen Datenträgern in standardisierter Form zu übermitteln. Die Angaben nach Teil I Punkt 10 (Wertpapieraufsichtsgesetz) des bankaufsichtlichen Prüfberichts sowie allfällige darauf Bezug nehmende Angaben des Bankprüfers dazu in Teil II sind innerhalb der vorgenannten Frist auch der BWA zu übermitteln.
 (2) Zweigniederlassungen ausländischer Kreditinstitute haben überdies die Jahresabschlüsse des ausländischen Kreditinstitutes innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank zu übermitteln.
 (3) Zweigstellen von Kreditinstituten gemäß § 9 Abs. 1 und Finanzinstituten gemäß § 11 Abs. 1 und § 13 Abs. 1, die Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 und 15 bis 17 in Österreich erbringen, haben den Jahresabschluß, den Lagebericht, gegebenenfalls den konsolidierten Jahresabschluß und Lagebericht, des Kredit- oder Finanzinstitutes innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank zu übermitteln.
 (4) Zweigstellen von Kreditinstituten gemäß § 9 Abs. 1 und Finanzinstituten gemäß § 11 Abs. 1 und § 13 Abs. 1, die Tätigkeiten nach § 1 Abs. 1 Z 2 bis 8, 11 und 15 bis 17 in Österreich erbringen, haben die folgenden Angaben gemäß Z 1 bis 4 durch Bankprüfer prüfen zu lassen und längstens innerhalb von sechs Monaten nach Abschluß des Geschäftsjahres dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank zu übermitteln:
@@ -1876,7 +1876,7 @@ in das Wertpapier-Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kri
 (3) Die Differenz zwischen dem Buchwert der Vermögenswerte, der Verbindlichkeiten und der Termingeschäfte und dem Betrag, der sich aus der Umrechnung gemäß den Absätzen 1 und 2 ergibt, ist in der Gewinn- und Verlustrechnung zu erfassen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12056770","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 59","id":"NOR12057160","since":"1999-03-27","amended_by":"BGBl. I Nr. 49/1999"} -->
 
 **Konzernabschluß**
 § 59. (1) Das übergeordnete Kreditinstitut hat für die Kreditinstitutsgruppe einen Konzernabschluß und einen Konzernlagebericht zu erstellen. Für den Umfang der Konsolidierung sind § 30 und die Abs. 2 bis 5 maßgeblich.
@@ -1885,12 +1885,19 @@ in das Wertpapier-Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kri
 (4) Eine Beteiligung muß in die Kreditinstitutsgruppe nicht einbezogen werden, wenn sich die Einbeziehung ausschließlich durch Anwendung des § 30 Abs. 1 Z 7 ergeben würde.
 (5) § 30 Abs. 4 ist nicht anzuwenden, wenn das Aufsichtsorgan oder eine Minderheit der Anteilseigner, deren Anteile den zehnten Teil des Grund- oder Stammkapitals oder den Nennbetrag von 20 Millionen Schilling erreichen, anderes verlangt.
 (6) Dem Leasing dienendes Anlagevermögen von Leasingunternehmen ist in der Konzernbilanz den einzelnen Forderungskategorien mit dem Barwert der diskontierten Leasingforderungen zuzuordnen.
+(7) Bei Einbeziehung von auf Kostendeckungsbasis geführten Unternehmen mit bankbezogenen Hilfsdiensten nach § 2 Z 27 in die Konsolidierung dürfen sich daraus ergebende Erträge mit den anteiligen Aufwendungen saldiert werden, wenn die Erträge aus Umsätzen mit Unternehmen, die nicht in die Vollkonsolidierung einzubeziehen sind, stammen und der Ersatz der Aufwendungen durch diese Unternehmen vertraglich festgelegt ist.
+
+## § 59a
+<!-- {"label":"§ 59a","id":"NOR12057161","since":"1999-03-27","amended_by":"BGBl. I Nr. 49/1999"} -->
+
+§ 59a. (1) Ein übergeordnetes Kreditinstitut, das einen Konzernabschluß nach international anerkannten Rechnungslegungsgrundsätzen gemäß § 245a Abs. 1 HGB aufstellt, muß die Anlage zu § 43 sowie die §§ 45 bis 59 und 64 Abs. 4 nicht anwenden, wenn der Konzernabschluß und der Konzernlagebericht im Einklang mit den Bestimmungen der Richtlinie 86/635/EWG über den Jahresabschluß und den konsolidierten Abschluß von Banken und anderen Finanzinstituten, ABl. Nr. L 372 vom 31. Dezember 1986, S 1, stehen und die Voraussetzungen des § 245a Abs. 1 Z 2 bis 5 und Abs. 2 HGB erfüllt sind.
+(2) Der Bundesminister für Finanzen kann durch Verordnung die Gliederung eines Konzernabschlusses nach Abs. 1 festlegen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12052428","since":"1994-01-01"} -->
+<!-- {"label":"§ 60","id":"NOR12057162","since":"1999-03-27","amended_by":"BGBl. I Nr. 49/1999"} -->
 
 **Bankprüfer**
-§ 60. Der Jahres- und Konzernabschluß jedes Kreditinstitutes und jeder Kreditinstitutsgruppe ist unter Einbeziehung der Buchführung, des Anhanges, des Lageberichtes und des Konzernlageberichtes durch Bankprüfer zu prüfen.
+§ 60. Der Jahresabschluß jedes Kreditinstitutes und der Konzernabschluß jeder Kreditinstitutsgruppe nach § 59 Abs. 1 sowie jedes Kreditinstitutskonzerns nach § 59a Abs. 1 sind unter Einbeziehung der Buchführung, des Lageberichtes und des Konzernlageberichtes nach § 59 und § 59a Abs. 1 durch Bankprüfer zu prüfen.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12056899","since":"1998-01-01","amended_by":"BGBl. I Nr. 11/1998"} -->
@@ -1977,15 +1984,15 @@ Ausschließungsgründe liegen insbesondere vor, wenn:
 (5) Die Angabe der Zinsen nach § 266 Z 5 HGB im Konzernanhang kann unterbleiben.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12055472","since":"1996-08-23","amended_by":"BGBl. Nr. 445/1996"} -->
+<!-- {"label":"§ 65","id":"NOR12057163","since":"1999-03-27","amended_by":"BGBl. I Nr. 49/1999"} -->
 
 **Veröffentlichung**
-§ 65. (1) Die Kreditinstitute haben den Jahres- und Konzernabschluß unverzüglich nach der Feststellung im „Amtsblatt zur Wiener Zeitung“ oder in einem allgemein erhältlichen Bekanntmachungsblatt zu veröffentlichen. Der Lagebericht und der Konzernlagebericht sind am Sitz des Kreditinstitutes für jedermann zur Einsichtnahme bereitzuhalten.
+§ 65. (1) Die Kreditinstitute haben den Jahresabschluß und den Konzernabschluß nach § 59 und § 59a Abs. 1 unverzüglich nach der Feststellung im „Amtsblatt zur Wiener Zeitung“ oder in einem allgemein erhältlichen Bekanntmachungsblatt zu veröffentlichen. Der Lagebericht und der Konzernlagebericht nach § 59 und § 59a Abs. 1 sind am Sitz des Kreditinstitutes für jedermann zur Einsichtnahme bereitzuhalten.
 (2) Nachstehende Angaben des Anhanges sind zu veröffentlichen:
 - 1. Die Angaben gemäß den §§ 236 und 239 HGB;
 - 2. die Angaben gemäß § 64 Abs. 1;
 - 3. die Angaben gemäß den §§ 222 Abs. 2, 223 Abs. 1 und 2 sowie 226 Abs. 1 HGB.
-(2a) Nachstehende Angaben des Konzernanhanges (§ 59 Abs. 1) sind zu veröffentlichen:
+(2a) Nachstehende Angaben des Konzernanhanges (§ 59 Abs. 1 und § 59a Abs. 1) sind zu veröffentlichen:
 - 1. Die Angaben gemäß den §§ 265 und 266 HGB;
 - 2. die Angaben gemäß § 64 Abs. 1.
 (3) Zweigniederlassungen ausländischer Kreditinstitute haben überdies den Jahresabschluß und den konsolidierten Abschluß des ausländischen Kreditinstitutes im „Amtsblatt zur Wiener Zeitung“ oder in einem allgemein erhältlichen Bekanntmachungsblatt zu veröffentlichen. Der Lagebericht und der konsolidierte Lagebericht des ausländischen Kreditinstitutes ist am Sitz der Zweigniederlassung für jedermann zur Einsichtnahme bereitzuhalten.
@@ -2814,6 +2821,14 @@ Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Unternehmen, d
 - 4. hinsichtlich des § 2 Z 1 bis 4 sowie Z 11 und 12, § 5 Abs. 2, § 6 Abs. 4 und 5, § 7 Abs. 2, § 20 Abs. 6 Z 3, § 21 Abs. 2 und 3, § 38 Abs. 1 und 2, § 43, § 44 Abs. 1, § 63 Abs. 2 letzter Satz und Abs. 3, § 66 bis § 68, § 92 Abs. 4 und 9, § 94, § 102 sowie § 103 Z 20 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz;
 - 5. hinsichtlich § 1 Abs. 4 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten;
 - 6. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
+
+## Art. 6 § 1
+<!-- {"label":"Art. 6 § 1","id":"NOR12160752","since":"1999-03-27"} -->
+
+**Artikel VI**
+**Übergangsbestimmung und Vollziehungsklausel**
+**(Anm.: aus BGBl. I Nr. 49/1999, zu den §§ 44, 59, 59a, 60 und 65, BGBl. Nr. 532/1993)**
+§ 1. Die Bestimmungen dieses Bundesgesetzes können erstmalig auf Geschäftsjahre angewendet werden, die nach dem 31. Dezember 1997 beginnen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12055654","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
