@@ -164,13 +164,13 @@ ASVG;
 **Beginn des Anspruches**
 § 10. (1) Das Karenzgeld gebührt der Mutter auf vorherigen Antrag
 - 1. ab dem Beginn des Karenzurlaubes;
-- 2. bei Auflösung des Dienst-(Ausbildungs-, Lehr-)verhältnisses ab dem der Auflösung folgenden Tag, frühestens jedoch im unmittelbaren Anschluß an den Wochengeldbezug;
+- 2. bei Auflösung des Dienst-, freien Dienst-, Ausbildungs- oder Lehrverhältnisses ab dem der Auflösung folgenden Tag, frühestens jedoch im unmittelbaren Anschluß an den Bezug von Wochengeld;
 - 3. bei Adoptiv- und Pflegekindern frühestens ab dem Tag, ab dem das Kind in Pflege genommen wird.
-(2) Das Karenzgeld gebührt dem Vater auf vorherigen Antrag ab dem Tag, ab dem die Mutter auf das Karenzgeld verzichtet, frühestens jedoch
-- 1. im unmittelbaren Anschluß an den Wochengeld- oder Betriebshilfebezug der Mutter;
+(2) Das Karenzgeld gebührt dem Vater auf vorherigen Antrag ab dem Tag, ab dem die Mutter auf die vorrangige (alleinige) Inanspruchnahme verzichtet, frühestens jedoch
+- 1. im unmittelbaren Anschluß an den Bezug von Wochengeld oder Betriebshilfe der Mutter;
 - 2. nach Ablauf von acht bzw. bei Früh-, Mehrlings- oder Kaiserschnittgeburten zwölf Wochen nach der Geburt, wenn kein Anspruch auf Wochengeld oder Betriebshilfe besteht;
 - 3. ab dem Tag, ab dem das Adoptiv- oder Pflegekind in Pflege genommen wird.
-(3) Ist ein Elternteil durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert, das Kind zu betreuen, so gebührt dem anderen Elternteil das Karenzgeld ab dem Tag nach dem Eintritt des Ereignisses, jedoch nicht vor dem Ende des Wochengeld- oder Betriebshilfebezuges der Mutter.
+(3) Ist ein Elternteil durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert, das Kind zu betreuen, so gebührt dem anderen Elternteil das Karenzgeld ab dem Tag nach dem Eintritt des Ereignisses, jedoch nicht vor dem Ende des Bezuges von Wochengeld oder Betriebshilfe der Mutter.
 (4) Wird der Antrag erst später gestellt, so gebührt das Karenzgeld rückwirkend bis zum Höchstausmaß von drei Monaten.
 
 ## § 11
@@ -407,7 +407,7 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 **Krankenversicherung**
 **Krankenversicherung der Leistungsbezieher**
 § 43. (1) Die Bezieher von Karenzgeld und Teilzeitbeihilfe nach diesem Bundesgesetz sind in der Krankenversicherung nach dem ASVG teilversichert, wobei die Bestimmungen des ASVG über die Krankenversicherung Pflichtversicherter anzuwenden sind, soweit sich aus den folgenden Bestimmungen nicht anderes ergibt.
-(2) Bezieher, die Karenzgeld oder Teilzeitbeihilfe bis zur Vollendung des 18. Lebensmonates des Kindes bezogen haben, sind darüber hinaus für jene Zeiträume bis zur Vollendung des zweiten Lebensjahres des Kindes, in denen keine Pflichtversicherung in der gesetzlichen Krankenversicherung vorliegt, gemäß Abs. 1 teilversichert, wenn sie dies binnen neun Monaten nach Ende des Bezuges bei der zuständigen Gebietskrankenkasse (§ 34 Abs. 1) beantragen.
+(2) Bezieher, die den Bezug von Karenzgeld oder Teilzeitbeihilfe nach Vollendung des ersten oder während des zweiten Lebensjahres des Kindes beendet (unterbrochen) haben, sind darüber hinaus für insgesamt längstens sechs Monate für jene Zeiträume, in denen keine Pflichtversicherung in der gesetzlichen Krankenversicherung vorliegt, gemäß Abs. 1 teilversichert, wenn sie dies für Zeiträume bis zur Vollendung des zweiten Lebensjahres des Kindes binnen neun Monaten nach Ende des Bezuges und für spätere Zeiträume eines Karenzurlaubes aus Anlaß der Mutter- oder Elternschaft binnen drei Monaten nach Ende des jeweiligen Karenzurlaubes bei der zuständigen Gebietskrankenkasse (§ 34 Abs. 1) beantragen. § 11 Abs. 3 lit. a und § 53 Abs. 3 lit. c ASVG sind in einem solchen Fall nicht anzuwenden. Einer Pflichtversicherung in der gesetzlichen Krankenversicherung steht eine Erwerbstätigkeit im Ausland gleich, die, würde sie im Inland ausgeübt werden, eine Pflichtversicherung in der gesetzlichen Krankenversicherung begründet.
 (3) Für Bedienstete des Bundes gemäß § 1 Abs. 1 Z 17 B-KUVG gilt abweichend von Abs. 1, daß diese in der Krankenversicherung nach dem B-KUVG teilversichert sind; auf diese Teilversicherung sind die Bestimmungen des B-KUVG anzuwenden, soweit sich aus den folgenden Bestimmungen nicht anderes ergibt. Abs. 2 ist für diesen Personenkreis mit der Maßgabe anzuwenden, daß der Antrag bei der Versicherungsanstalt öffentlich Bediensteter zu stellen ist. Die Gebietskrankenkassen haben die für die Teilversicherten nach dem B-KUVG einbehaltenen Krankenversicherungsbeiträge an die Versicherungsanstalt öffentlich Bediensteter abzuführen.
 
 ## § 44
