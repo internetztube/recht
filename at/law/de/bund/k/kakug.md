@@ -192,26 +192,6 @@ in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr v
 **Hauptstück C.**
 (Anm.: § 49 aufgehoben durch BGBl. Nr. 157/1990)
 
-## § 51
-<!-- {"label":"§ 51","id":"NOR12130411","since":"1991-01-01"} -->
-
-§ 51. (Anm.: aufgehoben durch BGBl. Nr. 157/1990)
-
-## § 52
-<!-- {"label":"§ 52","id":"NOR12130412","since":"1991-01-01"} -->
-
-§ 52. (Anm.: aufgehoben durch BGBl. Nr. 157/1990)
-
-## § 53
-<!-- {"label":"§ 53","id":"NOR12130413","since":"1991-01-01"} -->
-
-§ 53. (Anm.: aufgehoben durch BGBl. Nr. 157/1990)
-
-## § 54
-<!-- {"label":"§ 54","id":"NOR12130414","since":"1991-01-01"} -->
-
-§ 54. (Anm.: aufgehoben durch BGBl. Nr. 157/1990)
-
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12130422","since":"1957-01-08"} -->
 
