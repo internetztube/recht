@@ -6984,6 +6984,18 @@ Insonderheit durch Verzögerung der Zahlung.
 
 § 1408. Übernimmt bei Veräußerung einer Liegenschaft der Erwerber ein auf ihr haftendes Pfandrecht, so ist dies im Zweifel als Schuldübernahme zu verstehen. Der Veräußerer kann, nach vollzogener Übertragung des Eigentums, den Gläubiger zur Annahme des neuen Schuldners an seiner Stelle schriftlich mit der Wirkung auffordern, daß die Einwilligung als erteilt gilt, wenn sie nicht binnen sechs Monaten versagt wird. Auf diese Wirkung muß in der Aufforderung ausdrücklich hingewiesen sein.
 
+## § 1409
+<!-- {"label":"§ 1409","id":"NOR12019154","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+
+§1409. (1) Übernimmt jemand ein Vermögen oder ein Unternehmen, so ist er unbeschadet der fortdauernden Haftung des Veräußerers den Gläubigern aus den zum Vermögen oder Unternehmen gehörigen Schulden, die er bei der Übergabe kannte oder kennen mußte, unmittelbar verpflichtet. Er wird aber von der Haftung insoweit frei, als er an solchen Schulden schon so viel berichtigt hat, wie der Wert des übernommenen Vermögens oder Unternehmens beträgt.
+(2) Ist jedoch ein naher Angehöriger des Veräußerers (§32 KO) der Übernehmer, so trifft ihn diese Verpflichtung, soweit er nicht beweist, daß ihm die Schulden bei der Übergabe weder bekannt waren noch bekannt sein mußten.
+(3) Entgegenstehende Vereinbarungen zwischen Veräußerer und Übernehmer zum Nachteile der Gläubiger sind diesen gegenüber unwirksam.
+
+## § 1409a
+<!-- {"label":"§ 1409a","id":"NOR12019155","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
+
+§1409a. Wer ein Vermögen oder ein Unternehmen im Weg der Zwangsvollstreckung, des Konkurses, des Ausgleichsverfahrens (auch des fortgesetzten Verfahrens) oder der Überwachung des Schuldners durch Sachwalter der Gläubiger erwirbt, haftet nicht nach §1409 Abs.1 und 2.
+
 ## § 1410
 <!-- {"label":"§ 1410","id":"NOR12019156","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
 
