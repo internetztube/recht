@@ -44,13 +44,9 @@ language_status: "official"
   - b) Vorsteuerbeträge im Sinne des § 14 Abs. 1 Z 1 lit. c des Umsatzsteuergesetzes 1994, soweit es sich nicht um Vorsteuerbeträge von in der Anlage zum Umsatzsteuergesetz 1994 angeführten Lebensmitteln ausgenommen Getränke handelt.
 (2) Soweit die abziehbare Vorsteuer nach einem Durchschnittssatz berechnet wird, ist der Unternehmer von der Aufzeichnungspflicht gemäß § 18 Abs. 2 Z 5 und 6 des Umsatzsteuergesetzes 1994 befreit.
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR12057205","since":"1999-07-15"} -->
-
-§ 5. Die Anwendung der Pauschalierung ist nur zulässig, wenn aus einer der Abgabenbehörde vorgelegten Beilage hervorgeht, daß der Steuerpflichtige von dieser Pauschalierung Gebrauch macht. Der Steuerpflichtige hat in der Beilage die Berechnungsgrundlagen darzustellen.
-
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40025039","since":"2001-12-01","amended_by":"BGBl. II Nr. 416/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40048988","since":"2003-12-31","amended_by":"BGBl. II Nr. 633/2003"} -->
 
 § 6. (1) Die Verordnung ist erstmals bei der Veranlagung für das Kalenderjahr 2000 anzuwenden.
 (2) § 3 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 416/2001 ist erstmals bei der Veranlagung für das Kalenderjahr 2002 anzuwenden.
+(3) § 5 in der Fassung vor BGBl. II Nr. 633/2003 ist letztmalig bei der Veranlagung für das Kalenderjahr 2002 anzuwenden.
