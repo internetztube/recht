@@ -1266,13 +1266,13 @@ verwendet werden, gebührt keine Erzieherzulage.
 (6) Dem Vertragslehrer des Entlohnungsschemas II L gebühren auch Sonderzahlungen nach §8a Abs.2.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12110792","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 45","id":"NOR12111449","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Vergütung für Mehrdienstleistung
 § 45. (1) Soweit die folgenden Absätze nicht anderes bestimmen, ist
 § 61 des Gehaltsgesetzes 1956 auf Vertragslehrer sinngemäß
 anzuwenden.
-(2) Ein teilbeschäftigter Vertragslehrer des Entlohnungsschemas I L kann, wenn der Unterricht sonst nicht sichergestellt ist, in einem seine vertraglich bestimmte Lehrverpflichtung überschreitenden Ausmaß zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten oder seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden. Soweit dadurch eine volle Lehrverpflichtung nicht überschritten wird, ist auf die Vergütung § 61 Abs. 13 Z 2 des Gehaltsgesetzes 1956 in Verbindung mit § 61 Abs. 13 Z 1 des Gehaltsgesetzes 1956 sinngemäß anzuwenden.
+(2) Ein teilbeschäftigter Vertragslehrer des Entlohnungsschemas I L kann, wenn der Unterricht sonst nicht sichergestellt ist, in einem seine vertraglich bestimmte Lehrverpflichtung überschreitenden Ausmaß zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten oder seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden. Soweit dadurch eine volle Lehrverpflichtung nicht überschritten wird, ist auf die Vergütung § 61 Abs. 13 Z 2 des Gehaltsgesetzes 1956 anzuwenden.
 (3) Ein Vertragslehrer des Entlohnungsschemas II L kann unter den Voraussetzungen des Abs. 2 Satz 1 zur Vertretung herangezogen werden. Für jede gemäß § 61 Abs. 5 oder 6 des Gehaltsgesetzes 1956 zu bezahlende Stunde einer solchen Vertretung gebührt ihm 1,92 vH der für eine entsprechende Jahreswochenstunde gebührenden Jahresentlohnung. Für die Berechnung der Vergütung sind Teuerungszulagen und die Dienstzulagen gemäß § 44a der Jahresentlohnung zuzurechnen.
 
 ## § 46
