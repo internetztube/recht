@@ -12,6 +12,16 @@ language_status: "official"
 
 # Kriegsgefangenenentschädigungsgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40020018","since":"2001-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
+
+**Personenkreis**
+§ 1. Österreichische Staatsbürger, die
+- 1. im Verlauf des Zweiten Weltkrieges in Kriegsgefangenschaft mittelost- oder osteuropäischer Staaten (wie Albaniens, Bulgariens, Polens, der ehemaligen Sowjetunion, Rumäniens, der ehemaligen Tschechoslowakei, des ehemaligen Jugoslawiens) gerieten, oder
+- 2. während der Besetzung Österreichs durch die Alliierten Mächte von einer ausländischen Macht aus politischen oder militärischen Gründen in Österreich festgenommen und durch mittelost- oder osteuropäische Staaten angehalten wurden, oder
+- 3. sich auf Grund politischer Verfolgung oder drohender politischer Verfolgung im Sinne des Opferfürsorgegesetzes, BGBl. Nr. 183/1947, außerhalb des Gebietes der Republik Österreich befanden und aus den in Z 2 angeführten Gründen von einer ausländischen Macht festgenommen und nach Beginn des Zweiten Weltkrieges durch mittelost- oder osteuropäische Staaten angehalten wurden,
+haben Anspruch auf eine Leistung nach Maßgabe der Bestimmungen dieses Bundesgesetzes.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40013643","since":"2001-01-01"} -->
 
@@ -58,12 +68,83 @@ language_status: "official"
 § 9. (1) Die Leistung wird an den Anspruchsberechtigten ausgezahlt. Ist der Anspruchsberechtigte geschäftsunfähig oder beschränkt geschäftsfähig, so ist die Leistung dem gesetzlichen Vertreter auszuzahlen. Ist für einen Anspruchsberechtigten ein Sachwalter bestellt, so ist diesem die Leistung auszuzahlen, wenn die Angelegenheiten, mit deren Besorgung er betraut worden ist, die Empfangnahme dieser Leistung umfassen.
 (2) Die Entscheidungsträger haben die Auszahlung in der Weise zu veranlassen, dass die Leistung von einer allfälligen anderen Geldleistung getrennt ausgewiesen wird.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR40020020","since":"2001-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
+
+**Einkommensteuer- und Gebührenfreiheit**
+§ 10. (1) Die Leistung nach diesem Bundesgesetz unterliegt nicht der Einkommensteuer.
+(2) Die zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben und Vollmachten sind von den Stempelgebühren, Verwaltungsabgaben sowie Gerichts- und Justizverwaltungsgebühren befreit.
+(3) Die Gebühren für die Zustellung der nach diesem Bundesgesetz gewährten Leistung trägt der Bund.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40020021","since":"2001-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
+
+**Entscheidungsträger**
+§ 11. (1) Zur Entscheidung in Angelegenheiten nach diesem Bundesgesetz sind zuständig:
+- 1. für Bezieher einer Pension oder Rente nach dem
+  - a) Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955,
+  - b) Gewerblichen Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978,
+  - c) Freiberuflichen Sozialversicherungsgesetz (FSVG), BGBl. Nr. 624/1978,
+  - d) Bauern-Sozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978,
+  - e) Notarversicherungsgesetz 1972 (NVG 1972), BGBl. Nr. 66,
+der für die Gewährung der Pension oder Rente zuständige Sozialversicherungsträger mit Ausnahme der Allgemeinen Unfallversicherungsanstalt;
+- 2. für Bezieher eines Ruhe- oder Versorgungsgenusses, Übergangsbeitrages, Versorgungsgeldes, Unterhaltsbeitrages oder Emeritierungsbezuges nach
+  - a) dem Pensionsgesetz 1965 (PG 1965), BGBl. Nr. 340,
+  - b) dem Dorotheumsgesetz, BGBl. Nr. 66/1979,
+  - c) dem Bundestheaterpensionsgesetz (BThPG), BGBl. Nr. 159/1958,
+  - d) dem Epidemiegesetz 1950, BGBl. Nr. 186,
+  - e) Artikel V des Bundesgesetzes BGBl. Nr. 148/1988 und nach § 163 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, in der bis 28. Februar 1998 geltenden Fassung,
+  - f) Entschließungen des Bundespräsidenten, mit denen außerordentliche Versorgungsgenüsse gewährt wurden,
+das Bundespensionsamt; für Personen nach lit. a und f im Bereich der Österreichischen Post Aktiengesellschaft und der Telekom Austria Aktiengesellschaft die gemäß § 17 Abs. 3 des Poststrukturgesetzes (PTSG), BGBl. Nr. 201/1996, eingerichteten nachgeordneten Personalämter;
+- 3. für Bezieher eines Ruhe- oder Versorgungsgenusses nach
+  - a) dem Landeslehrer-Dienstrechtsgesetz (LDG 1984), BGBl. Nr. 302,
+  - b) dem Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz (LLDG 1985), BGBl. Nr. 296,
+der Landeshauptmann; im Bereich des Landes Oberösterreich für Personen nach lit. a der Landesschulrat;
+- 4. für Bezieher von Renten, Beihilfen oder Ausgleichen nach dem Opferfürsorgegesetz (OFG), BGBl. Nr. 183/1947, der Landeshauptmann;
+- 5. für Bezieher einer Pension, eines Ruhe- oder Versorgungsgenusses nach der Bundesbahn-Pensionsordnung 1966, BGBl. Nr. 313, oder dem Bundesbahn-Pensionsgesetz, BGBl. I Nr. 95/2000, die Österreichischen Bundesbahnen;
+- 6. für Bezieher eines Ruhe- oder Versorgungsgenusses nach dem Verfassungsgerichtshofgesetz (VerfGG 1953), BGBl. Nr. 85, der Bundeskanzler;
+- 7. für Bezieher von Renten, Beihilfen oder Ausgleichen nach dem Kriegsopferversorgungsgesetz 1957 (KOVG 1957), BGBl. Nr. 152, Heeresversorgungsgesetz (HVG), BGBl. Nr. 27/1964, und für Bezieher einer Hilfeleistung nach dem Verbrechensopfergesetz (VOG), BGBl. Nr. 288/1972,
+das Bundesamt für Soziales und Behindertenwesen;
+- 8. in allen übrigen Fällen das Bundesamt für Soziales und Behindertenwesen.
+(2) Bezüglich der örtlichen Zuständigkeit gelten die beim jeweiligen Entscheidungsträger in Vollziehung der im Abs. 1 genannten Normen anzuwendenden Bestimmungen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40020022","since":"2001-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
+
+**Zusammentreffen gleichartiger Ansprüche**
+§ 12. (1) Bei Zusammentreffen mehrerer Ansprüche auf eine Leistung nach diesem Bundesgesetz wird diese nur einmal geleistet.
+(2) In den Fällen des Abs. 1 ist primär der Träger zuständig, gegenüber dem ein Eigenanspruch besteht, vor dem, gegenüber dem ein Hinterbliebenenanspruch besteht. Subsidiär gilt folgende Rangordnung:
+- 1. Träger der Pensionsversicherung,
+- 2. Bundespensionsamt sowie die Personalämter gemäß § 11 Abs. 1 Z 2,
+- 3. Österreichische Bundesbahnen,
+- 4. Bundesamt für Soziales und Behindertenwesen,
+- 5. Landeshauptmann oder Landesschulrat.
+Bei gleichrangigen Ansprüchen ist der Träger zuständig, gegenüber dem der höchste Leistungsanspruch besteht.
+(3) Eine später erworbene zusätzliche Leistung nach § 11 sowie Änderungen der Rechtslage berühren die Zuständigkeit hinsichtlich rechtskräftig entschiedener Ansprüche nicht.
+(4) Bestehen über die Zuständigkeit Zweifel, bestimmt der Bundesminister für soziale Sicherheit und Generationen, welcher Entscheidungsträger zuständig ist.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40020023","since":"2001-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
+
+**Kostenersatz**
+§ 13. (1) Der Bund hat den Entscheidungsträgern (§ 11) die Aufwendungen nach diesem Bundesgesetz für die Leistungen gemäß § 4, den Trägern der Pensionsversicherung, der Unfallversicherung und den Österreichischen Bundesbahnen weiters die Zustellgebühren (§ 10 Abs. 3), den entsprechenden Anteil an den Verwaltungsaufwendungen und die sonstigen Aufwendungen zu ersetzen. Für die anteiligen Verwaltungsaufwendungen und die sonstigen Aufwendungen werden pauschal 5 vH der Aufwendungen für die Leistungen gemäß § 4 ersetzt.
+(2) Der Bund hat den Entscheidungsträgern (§ 11) den nach Abs. 1 gebührenden Kostenersatz im erforderlichen Ausmaß unter Bedachtnahme auf seine Kassenlage zu bevorschussen.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40013655","since":"2001-01-01"} -->
 
 **Verfahren**
 § 14. (1) Soweit in diesem Bundesgesetz nichts anderes bestimmt wird, finden auf das Verfahren die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 Anwendung.
 (2) Für das Verfahren in Rechtsstreitigkeiten, die Ansprüche nach diesem Bundesgesetz zum Inhalt haben, gelten die auf Pflegegeldleistungen anwendbaren Bestimmungen des Arbeits- und Sozialgerichtsgesetzes (ASGG), BGBl. Nr. 104/1985, in der jeweils geltenden Fassung, sinngemäß. Qualifizierte Personen nach § 40 Abs. 1 ASGG sind in diesen Verfahren auch die Bediensteten der Entscheidungsträger nach § 11 Abs. 1 Z 1 bis 8.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40020024","since":"2001-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
+
+**Antragstellung**
+§ 15. (1) Leistungen nach diesem Bundesgesetz sind durch Antrag geltend zu machen. Wird der Antrag bei einer anderen Behörde, einem anderen Sozialversicherungsträger, einem Gericht oder einem Gemeindeamt eingebracht, so ist der Antrag unverzüglich an den zuständigen Entscheidungsträger weiterzuleiten und gilt als ursprünglich bei diesem eingebracht. Der Antragsteller hat die Voraussetzungen nach § 1 durch Vorlage entsprechender Unterlagen nachzuweisen.
+(2) Antragsberechtigt gemäß Abs. 1 sind der Anspruchswerber selbst, sein gesetzlicher Vertreter oder sein Sachwalter, wenn er mit der Besorgung dieser Angelegenheit betraut worden ist. Überdies kann ein Antrag auf Zuerkennung der Leistung nach diesem Bundesgesetz auch durch Familienmitglieder oder Haushaltsangehörige ohne Nachweis der Bevollmächtigung gestellt werden, wenn kein Zweifel über Bestand und Umfang der Vertretungsbefugnis besteht.
+(3) Die Leistung kann abgelehnt oder entzogen werden, wenn und solange sich der Anspruchsberechtigte oder Anspruchswerber ohne triftigen Grund weigert, die zur Durchführung des Verfahrens unerlässlichen Angaben zu machen.
+(4) Voraussetzung für eine bescheidmäßige Verfügung nach Abs. 3 ist jedoch, dass der Anspruchsberechtigte oder Anspruchswerber auf die Folgen seines Verhaltens nachweislich aufmerksam gemacht worden ist. Eine Nachzahlung für die Zeit der Ablehnung oder Entziehung der Leistung hat zu unterbleiben.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40013657","since":"2001-01-01"} -->
