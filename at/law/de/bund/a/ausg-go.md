@@ -180,12 +180,6 @@ language_status: "official"
 **Schriftverkehr**
 § 20. Nach der Beschlußfassung über die Tagesordnung und bei Folgesitzungen im selben Aufnahme- oder Überprüfungsverfahren nach der Genehmigung der Niederschrift der letzten Sitzung ist der Aufnahmekommission der seit der letzten Sitzung geführte Schriftverkehr zur Kenntnis zu bringen.
 
-## § 21
-<!-- {"label":"§ 21","id":"NOR12105343","since":"1991-09-01"} -->
-
-Bewerbungsgespräche
-§ 21. Die Bewerbungsgespräche sind mit den einzelnen Bewerbern in Abwesenheit der übrigen Bewerber zu führen.
-
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12105344","since":"1991-09-01","amended_by":"BGBl. Nr. 467/1991"} -->
 
@@ -236,6 +230,17 @@ Bewerbungsgespräche
 (3) Die Niederschrift bedarf der Genehmigung durch die Aufnahmekommission und ist von den Mitgliedern zu unterfertigen.
 (4) Die Niederschrift über die Kommissionssitzung, in der über den Inhalt eines Gutachtens nach dem AusG Beschluß gefaßt wird, ist vor dem Ende dieser Sitzung zu unterfertigen.
 (5) Ist dies nicht möglich, so ist eine Ausfertigung dieser Niederschrift den Mitgliedern zuzustellen. Die Niederschrift gilt als genehmigt, wenn nicht binnen zwei Wochen ab Zustellung schriftlich eine Berichtigung oder Ergänzung beantragt wird. Langt bei dem oder der Vorsitzenden ein solcher Antrag innerhalb der erwähnten Frist ein, so ist zu seiner Behandlung eine weitere Sitzung der Aufnahmekommission einzuberufen.
+
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR12106754","since":"1993-09-01","amended_by":"BGBl. Nr. 484/1993"} -->
+
+**Absehen von einer Sitzung**
+§ 26a. (1) Wird gemäß § 48 Abs. 4 oder § 56 Abs. 6 AusG von der Anberaumung einer Sitzung abgesehen, hat der Vorsitzende in einer Niederschrift oder in anderer geeigneter schriftlicher Form festzuhalten:
+- 1. die Namen zuständiger Mitglieder und Ersatzmitglieder,
+- 2. die zur Information der Mitglieder gemachten Mitteilungen,
+- 3. der vorgeschlagene Entwurf des Gutachtens in wörtlicher Fassung,
+- 4. die schriftlichen Stellungnahmen der Mitglieder zum Gutachten.
+(2) Wird von einem Kommissionsmitglied dem vom Vorsitzenden oder von der Vorsitzenden vorgeschlagenen Entwurf des Gutachtens die schriftliche Zustimmung nicht erteilt, ist unverzüglich eine Sitzung anzuberaumen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12105349","since":"1991-09-01","amended_by":"BGBl. Nr. 467/1991"} -->
