@@ -136,7 +136,7 @@ Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Ab
 Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12072448","since":"1979-07-01","amended_by":"BGBl. Nr. 291/1979"} -->
+<!-- {"label":"Anl. 4","id":"NOR40065335","since":"2005-04-01"} -->
 
 Anlage 4
 ------------
@@ -259,122 +259,38 @@ Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
 Vorschriften
 --------------------------------------------------------------------
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
-**Verhältniszahlen**
-Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
-1 fachlich einschlägig ausgebildete Person 2 Lehrlinge
-2 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
-3 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
-4 fachlich einschlägig ausgebildete Personen 5 Lehrlinge
-5 fachlich einschlägig ausgebildete Personen 6 Lehrlinge
-von der 6. bis 50.
-fachlich einschlägig ausgebildeten Person auf jede Person
-1 weiterer Lehrling
-von der 51. bis 102.
-fachlich einschlägig ausgebildeten Person auf je 3 fachlich
-einschlägig ausgebildete Personen 1 weiterer Lehrling
-ab der 103.
-fachlich einschlägig ausgebildeten Person auf je 5 fachlich
-einschlägig ausgebildete Personen 1 weiterer Lehrling
-Auf die Höchstzahl sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens zwei Lehrjahre ersetzt wurden.
-Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
-Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 3 Lehrlinge ausgebildet werden.
-Besitzt ein Ausbilder die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
-Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
-Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge mindestens 1 Ausbilder.
-Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
-Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
-Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+Verhältniszahlen
+(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12072688","since":"1980-07-01","amended_by":"BGBl. Nr. 277/1980"} -->
+<!-- {"label":"Anl. 5","id":"NOR40065336","since":"2005-04-01","amended_by":"BGBl. II Nr. 177/2005"} -->
 
-Anlage 5
-------------
-Ausbildungsvorschriften
-für den Lehrberuf Lebzelter und Wachszieher
-Berufsbild
---------------------------------------------------------------------
-1. Lehrjahr ! 2. Lehrjahr
---------------------------------------------------------------------
-Handhaben und Instandhalten der zu verwendenden Werkzeuge,
-Maschinen, Geräte und Arbeitsbehelfe
---------------------------------------------------------------------
-Grundkenntnisse über die Funktion! -
-der im Betrieb verwendeten !
-Maschinen, Geräte und Werkzeuge !
---------------------------------------------------------------------
-Kenntnis der Roh- und Hilfsstoffe und Halbfabrikate, ihrer Eigen-
-schaften, Lagerung und Verwendungsmöglichkeiten
---------------------------------------------------------------------
-Behandeln und Dosieren der Roh- ! Prüfen, Behandeln und Dosieren
-und Hilfsstoffe und Halbfabrikate! der Roh- und Hilfsstoffe und
-! Halbfabrikate
---------------------------------------------------------------------
-Kochen, Rühren, Schlagen, Aus- ! Tunken, Dressieren, Temperieren,
-rollen, Brechen, Treiben, ! Verzieren, Spritzen, Backen,
-Passieren, Schneiden, Auswiegen, ! Würzen, Streichen, Überziehen,
-Aufschlagen, Abklaren, Sieben, ! Glasieren
-Belegen, Füllen, Ausstechen, !
-Mischen !
---------------------------------------------------------------------
-Herstellen von Grundteigen ! Herstellen von Spezialteigen und
-! Massen
---------------------------------------------------------------------
-Herstellen von Füllungen ! Herstellen von Füllungen,
-! Glasuren
---------------------------------------------------------------------
-Behandeln und Verarbeiten von Honig und Zucker
---------------------------------------------------------------------
-Kenntnis von Grundrezepten ! Kenntnis von Spezialrezepten
---------------------------------------------------------------------
-- ! Kenntnis der Metherstellung
---------------------------------------------------------------------
-Grundkenntnisse über Triebmittel ! Kenntnis über Triebmittel
---------------------------------------------------------------------
-Kenntnis der Herstellungsverfahren zur Erzeugung von Kerzen und
-Wachswaren
---------------------------------------------------------------------
-- ! Formen und Gießen
---------------------------------------------------------------------
-- ! Grundkenntnisse des Lagerns und
-! Verpackens der Fertigwaren
---------------------------------------------------------------------
-Kenntnis der einschlägigen ! -
-Hygienevorschriften !
---------------------------------------------------------------------
-Grundkenntnisse der einschlägigen! Grundkenntnisse des Lebensmittel-
-Berufsvorschriften und des ! gesetzes und des Codex
-Bäckereiarbeitergesetzes ! alimentarius austriacus
---------------------------------------------------------------------
-Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
-sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
-und der Gesundheit
---------------------------------------------------------------------
-Grundkenntnisse der sich aus dem Lehrvertrag ergebenden Ver-
-pflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
---------------------------------------------------------------------
-Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
-Vorschriften
---------------------------------------------------------------------
+**Anlage 5**
+**Ausbildungsvorschriften für den Lehrberuf Lebzelter und Wachszieher**
+**Berufsbild**
+| 1. Lehrjahr | 2. Lehrjahr |
+| Handhaben und Instandhalten der zu verwendenden Werkzeuge, Maschinen, Geräte und Arbeitsbehelfe |
+| Grundkenntnisse über die Funktion der im Betrieb verwendeten Maschinen, Geräte und Werkzeuge | – |
+| Kenntnis der Roh- und Hilfsstoffe und Halbfabrikate, ihrer Eigenschaften, Lagerung und Verwendungsmöglichkeiten |
+| Behandeln und Dosieren der Roh- und Hilfsstoffe und Halbfabrikate | Prüfen, Behandeln und Dosieren der Roh- und Hilfsstoffe und Halbfabrikate |
+| Kochen, Rühren, Schlagen, Ausrollen, Brechen, Treiben, Passieren, Schneiden, Auswiegen, Aufschlagen, Abklaren, Sieben, Belegen, Füllen, Ausstechen, Mischen | Tunken, Dressieren, Temperieren, Verzieren, Spritzen, Backen, Würzen, Streichen, Überziehen, Glasieren |
+| Herstellen von Grundteigen | Herstellen von Spezialteigen und Massen |
+| Herstellen von Füllungen | Herstellen von Füllungen, Glasuren |
+| Behandeln und Verarbeiten von Honig und Zucker |
+| Kenntnis von Grundrezepten | Kenntnis von Spezialrezepten |
+| – | Kenntnis der Metherstellung |
+| Grundkenntnisse über Triebmittel | Kenntnis über Triebmittel |
+| Kenntnis der Herstellungsverfahren zur Erzeugung von Kerzen und Wachswaren |
+| – | Formen und Gießen |
+| – | Grundkenntnisse des Lagerns und Verpackens der Fertigwaren |
+| Kenntnis der einschlägigen Hygienevorschriften | – |
+| Grundkenntnisse der einschlägigen Berufsvorschriften und des Bäckereiarbeitergesetzes | Grundkenntnisse des Lebensmittelgesetzes und des Codex alimentarius austriacus |
+| Kenntnis der einschlägigen Sicherheitsvorschriften sowie der sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens und der Gesundheit |
+| Grundkenntnisse der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz) |
+| Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 **Verhältniszahlen**
-Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
-1 - 2 fachlich einschlägig ausgebildete Personen 2 Lehrlinge
-3 - 7 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
-8 - 13 fachlich einschlägig ausgebildete Personen 5 Lehrlinge
-14 - 15 fachlich einschlägig ausgebildete Personen 6 Lehrlinge
-ab 16
-auf je 5 weitere fachlich einschlägig ausgebildete Personen
-1 weiterer Lehrling
-Auf die Höchstzahl sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit nicht zu zählen.
-Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
-Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 3 Lehrlinge ausgebildet werden.
-Besitzt ein Ausbilder die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
-Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
-Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge mindestens 1 Ausbilder.
-Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
-Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
-Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+**(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
 
 ## Anl. 6
 <!-- {"label":"Anl. 6","id":"NOR12070682","since":"1975-06-30"} -->
@@ -432,92 +348,40 @@ Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Ab
 Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR12073031","since":"1981-07-01","amended_by":"BGBl. Nr. 305/1981"} -->
+<!-- {"label":"Anl. 7","id":"NOR40065337","since":"2005-04-01"} -->
 
-Anlage 7
-------------
-Ausbildungsvorschriften
-für den Lehrberuf Rauhwarenzurichter
-Berufsbild
---------------------------------------------------------------------
-1. Lehrjahr ! 2. Lehrjahr
---------------------------------------------------------------------
-Handhaben und Instandhalten der zu verwendenden Werkzeuge, Maschinen
-und Arbeitsbehelfe
---------------------------------------------------------------------
-Kenntnis der Roh- und Hilfsstoffe, ihrer Eigenschaften,
-Verarbeitungs- und Anwendungsmöglichkeiten
---------------------------------------------------------------------
-Konservieren und Lagern der Roh- ! -
-ware !
---------------------------------------------------------------------
-Weichen ! -
---------------------------------------------------------------------
-Einrichten, Vorrichten ! -
---------------------------------------------------------------------
-Entfleischen mit Hand ! Entfleischen maschinell
---------------------------------------------------------------------
-Ausstoßen mit Hand ! Ausstoßen maschinell
---------------------------------------------------------------------
-Bäkeln mit Hand ! Bäkeln maschinell
---------------------------------------------------------------------
-- ! Beschneiden
---------------------------------------------------------------------
-Fertigmachen mittels Zurichtbank ! -
---------------------------------------------------------------------
-- ! Dünnschneiden mittels Rundmesser
---------------------------------------------------------------------
-Ansetzen der Beize ! Ansetzen der Beize
---------------------------------------------------------------------
-Beizen, Schmieren ! Beizen, Schmieren
---------------------------------------------------------------------
-- ! Falzen mit Rundmesser
---------------------------------------------------------------------
-Witten ! -
---------------------------------------------------------------------
-Wasserziehen an der Bank ! -
---------------------------------------------------------------------
-Putzen, Klopfen, Strecken ! -
---------------------------------------------------------------------
-- ! Entgrannen (Rumpeln)
---------------------------------------------------------------------
-- ! Rauhen und Scheren
---------------------------------------------------------------------
-Grundkenntnisse der sich aus dem Lehrvertrag ergebenden
-Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz)
---------------------------------------------------------------------
-Kenntnis der einschlägigen Sicherheitsvorschriften sowie der
-sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens
-und der Gesundheit
---------------------------------------------------------------------
-Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen
-Vorschriften
---------------------------------------------------------------------
+**Anlage 7**
+**Ausbildungsvorschriften für den Lehrberuf Rauhwarenzurichter**
+**Berufsbild**
+| 1. Lehrjahr | 2. Lehrjahr |
+| Handhaben und Instandhalten der zu verwendenden Werkzeuge, Maschinen und Arbeitsbehelfe |
+| Kenntnis der Roh- und Hilfsstoffe, ihrer Eigenschaften, Verarbeitungs- und Anwendungsmöglichkeiten |
+| Konservieren und Lagern der Rohware | – |
+| Weichen | – |
+| Einrichten, Vorrichten | – |
+| Entfleischen mit Hand | Entfleischen maschinell |
+| Ausstoßen mit Hand | Ausstoßen maschinell |
+| Bäkeln mit Hand | Bäkeln maschinell |
+| – | Beschneiden |
+| Fertigmachen mittels Zurichtbank | – |
+| – | Dünnschneiden mittels Rundmesser |
+| Ansetzen der Beize | Ansetzen der Beize |
+| Beizen, Schmieren | Beizen, Schmieren |
+| – | Falzen mit Rundmesser |
+| Witten | – |
+| Wasserziehen an der Bank | – |
+| Putzen, Klopfen, Strecken | – |
+| – | Entgrannen (Rumpeln) |
+| – | Rauhen und Scheren |
+| Grundkenntnisse der sich aus dem Lehrvertrag ergebenden Verpflichtungen (§§ 9 und 10 Berufsausbildungsgesetz) |
+| Kenntnis der einschlägigen Sicherheitsvorschriften sowie der sonstigen in Betracht kommenden Vorschriften zum Schutze des Lebens und der Gesundheit |
+| Grundkenntnisse der aushangpflichtigen arbeitsrechtlichen Vorschriften |
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 **Verhältniszahlen**
-Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
-1 fachlich einschlägig ausgebildete Person 2 Lehrlinge
-2 - 3 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
-4 - 5 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
-6 - 9 fachlich einschlägig ausgebildete Personen 5 Lehrlinge
-von der 10. bis 59.
-fachlich einschlägig ausgebildeten Person auf je 5 fachlich
-einschlägig ausgebildete Personen 1 weiterer Lehrling
-ab der 60.
-fachlich einschlägig ausgebildeten Person auf je 10 fachlich
-einschlägig ausgebildete Personen 1 weiterer Lehrling
-Auf die Höchstzahl sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens ein Lehrjahr ersetzt wurde.
-Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
-Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 2 Lehrlinge ausgebildet werden.
-Besitzt ein Ausbilder, der ausschließlich mit Ausbildungsaufgaben betraut ist, die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
-Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
-Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 3 Lehrlinge mindestens 1 Ausbilder.
-Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
-Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
-Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+**(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR12073032","since":"1981-07-01","amended_by":"BGBl. Nr. 305/1981"} -->
+<!-- {"label":"Anl. 9","id":"NOR40065338","since":"2005-04-01"} -->
 
 Anlage 9
 ------------
@@ -624,33 +488,10 @@ Vorschriften
 --------------------------------------------------------------------
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 **Verhältniszahlen**
-Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
-1 - 5 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
-6 - 10 fachlich einschlägig ausgebildete Personen 4 - 6 Lehrlinge
-11 - 20 fachlich einschlägig ausgebildete Personen
-auf je 2 weitere fachlich einschlägig ausgebildete Personen
-1 weiterer Lehrling
-21 - 40 fachlich einschlägig ausgebildete Personen
-auf je 3 weitere fachlich einschlägig ausgebildete Personen
-1 weiterer Lehrling
-41 -100 fachlich einschlägig ausgebildete Personen
-auf je 4 weitere fachlich einschlägig ausgebildete Personen
-1 weiterer Lehrling
-über 101 fachlich einschlägig ausgebildete Personen
-auf je 5 weitere fachlich einschlägig ausgebildete Personen
-1 weiterer Lehrling
-Auf die Höchstzahl sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens zwei Lehrjahre ersetzt wurden.
-Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
-Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen.
-Besitzt ein Ausbilder, der ausschließlich mit Ausbildungsaufgaben betraut ist, die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
-Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
-Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge mindestens 1 Ausbilder.
-Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
-Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
-Besitzt ein Ausbilder, die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+**(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
 
 ## Anl. 13
-<!-- {"label":"Anl. 13","id":"NOR12072689","since":"1980-07-01","amended_by":"BGBl. Nr. 277/1980"} -->
+<!-- {"label":"Anl. 13","id":"NOR40065339","since":"2005-04-01"} -->
 
 Anlage 13
 ------------
@@ -762,27 +603,4 @@ Vorschriften
 --------------------------------------------------------------------
 Die angeführten Fertigkeiten und Kenntnisse sind dem Lehrling spätestens in dem jeweils angegebenen Lehrjahr beginnend derart zu vermitteln, daß sie nach einer Einführung erweitert und vertieft und schließlich in der betrieblichen Praxis zur Anwendung gebracht werden.
 **Verhältniszahlen**
-Gemäß § 8 Abs. 3 lit. a Berufsausbildungsgesetz
-1 fachlich einschlägig ausgebildete Person 2 Lehrlinge
-2 fachlich einschlägig ausgebildete Personen 3 Lehrlinge
-3 fachlich einschlägig ausgebildete Personen 4 Lehrlinge
-4 fachlich einschlägig ausgebildete Personen 5 Lehrlinge
-5 fachlich einschlägig ausgebildete Personen 6 Lehrlinge
-von der 6. bis 50.
-fachlich einschlägig ausgebildeten Person auf jede Person
-1 weiterer Lehrling
-von der 51. bis 102.
-fachlich einschlägig ausgebildeten Person auf je 3 fachlich
-einschlägig ausgebildete Personen 1 weiterer Lehrling
-ab der 103.
-fachlich einschlägig ausgebildeten Person auf je 5 fachlich
-einschlägig ausgebildete Personen 1 weiterer Lehrling
-Auf die Höchstzahl sind Lehrlinge in den letzten vier Monaten ihrer Lehrzeit nicht zu zählen; ebenso nicht Lehrlinge, denen unter Anwendung der §§ 28 und 29 Berufsausbildungsgesetz mindestens zwei Lehrjahre ersetzt wurden.
-Auf die Zahl der fachlich einschlägig ausgebildeten Personen sind Personen nicht anzurechnen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind.
-Werden in einem Betrieb in mehreren Lehrberufen Lehrlinge ausgebildet, sind jene Personen, die als fachlich einschlägig ausgebildet für mehr als einen Lehrberuf gelten, nur jeweils bei der Verhältniszahl eines dieser Lehrberufe anzurechnen; wenn jedoch nur eine einzige im Betrieb beschäftigte Person, die die erforderlichen fachlichen Kenntnisse zur Ausbildung für mehrere Lehrberufe besitzt, Lehrlinge in diesen Lehrberufen ausbilden soll, dürfen - unter Bedachtnahme auf die für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt nicht mehr als 3 Lehrlinge ausgebildet werden.
-Besitzt ein Ausbilder die erforderlichen Fachkenntnisse zur Ausbildung in mehreren Lehrberufen, so wird er der Ermittlung der Verhältniszahl jeweils in den Lehrberufen zugrunde gelegt, in denen er Lehrlinge ausbilden soll.
-Gemäß § 8 Abs. 3 lit. b Berufsausbildungsgesetz
-Sofern Ausbilder bestellt wurden, die nicht ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 5 Lehrlinge mindestens 1 Ausbilder.
-Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben betraut sind, auf je 15 Lehrlinge zumindest 1 Ausbilder.
-Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
-Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
+**(Anm.: aufgehoben durch BGBl. II Nr. 177/2005)**
