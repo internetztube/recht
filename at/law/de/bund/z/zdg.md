@@ -13,7 +13,7 @@ language_status: "official"
 # Zivildienstgesetz 1986
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12064597","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
+<!-- {"label":"§ 1","id":"NOR12065300","since":"1995-07-01","amended_by":"BGBl. Nr. 506/1995"} -->
 
 **Abschnitt I**
 **Allgemeine Grundsätze**
@@ -487,16 +487,17 @@ Die Abs. 5 und 6 sind sinngemäß anzuwenden.
 § 33. Die Zivildienstleistenden und ihre Angehörigen sind nach Maßgabe des ASVG kranken- und unfallversichert.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12063582","since":"1992-07-01","amended_by":"BGBl. Nr. 424/1992"} -->
+<!-- {"label":"§ 34","id":"NOR12065301","since":"1995-07-01","amended_by":"BGBl. Nr. 506/1995"} -->
 
 § 34. (1) Der Zivildienstpflichtige, der
 - 1. einen ordentlichen Zivildienst oder
 - 2. einen außerordentlichen Zivildienst gemäß § 8a Abs. 6 im Anschluß an einen in Z 1 genannten Zivildienst
 leistet, hat Anspruch auf Familienunterhalt und Wohnkostenbeihilfe, wie er einem Wehrpflichtigen nach § 26 HGG 1992 zusteht.
-(2) Auf den Familienunterhalt und die Wohnkostenbeihilfe sind die Bestimmungen des V. Hauptstückes des HGG 1992 sowie dessen §§ 48, 49 Abs. 1 bis 3 und § 50 nach Maßgabe des Absatzes 3 sinngemäß anzuwenden. Dabei tritt an die Stelle
-- 1. der militärischen Dienststelle die Einrichtung, die im Zuweisungsbescheid angegeben ist (§ 11 Abs. 1) und
-- 2. des im § 50 Abs. 3 HGG 1992 genannten Bundesministers für Landesverteidigung der Bundesminister für Inneres.
-(3) Der Familienunterhalt und die Wohnkostenbeihilfe sind von jener Bezirksverwaltungsbehörde auszuzahlen, die über den Familienunterhalt und die Wohnkostenbeihilfe zu entscheiden hat (§ 36 Abs. 1 HGG).
+(2) Auf den Familienunterhalt und die Wohnkostenbeihilfe sind die Bestimmungen des V. Hauptstückes des HGG 1992 sowie dessen §§ 48, 49 Abs. 1 bis 3 und § 50 nach Maßgabe des Abs. 3 anzuwenden. Hiebei treten an die Stelle
+- 1. des Heeresgebührenamtes die Bezirksverwaltungsbehörde, in deren Sprengel der Hauptwohnsitz des Zivildienstpflichtigen liegt und
+- 2. der militärischen Dienststelle die Einrichtung, die im Zuweisungsbescheid angegeben ist (§ 11 Abs. 1) und
+- 3. des Bundesministers für Landesverteidigung in § 36 Abs. 3 HGG 1992 der Landeshauptmann, in § 50 Abs. 3 HGG 1992 der Bundesminister für Inneres.
+(3) Der Antrag auf Zuerkennung oder Änderung von Familienunterhalt und Wohnkostenbeihilfe kann auch bei der Gemeinde eingebracht werden, in der der Zivildienstpflichtige seinen Hauptwohnsitz hat. Diese hat den Antrag an die Bezirksverwaltungsbehörde weiterzuleiten. Die Auszahlung des Familienunterhaltes und der Wohnkostenbeihilfe obliegt der Bezirksverwaltungsbehörde.
 
 ## § 34b
 <!-- {"label":"§ 34b","id":"NOR12064623","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
