@@ -632,13 +632,14 @@ Schlußbestimmungen
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, das Bundesministerium für Unterricht, sofern aber Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, das Bundesministerium für Land- und Forstwirtschaft betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12109144","since":"1994-07-16","amended_by":"BGBl. Nr. 523/1994"} -->
+<!-- {"label":"§ 45","id":"NOR12109316","since":"1994-07-20","amended_by":"BGBl. Nr. 550/1994"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
 (2) § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 523/1994 tritt mit 1. Oktober 1994 in Kraft.
 (3) Die §§ 11 Abs. 1 und 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft.
 (4) § 15 Abs. 5 und 5a und § 37 in der Fassung des Bundesgesetzes BGBl. Nr. 389/1994 treten mit 1. Jänner 1994 in Kraft.
+(5) § 11 Abs. 1 Z 4 lit. a, § 13 Abs. 1 Z 2 lit. b, § 14 Abs. 1 lit. g und Abs. 2, § 27 Abs. 2 und § 29 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 treten mit 1. Jänner 1995 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161556","since":"1992-01-01"} -->
