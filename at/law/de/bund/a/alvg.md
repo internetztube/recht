@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitslosenversicherungsgesetz 1977
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12110567","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR12112257","since":"1997-01-01","amended_by":"BGBl. Nr. 600/1996"} -->
 
 **Artikel I**
 **Umfang der Versicherung**
@@ -32,7 +32,8 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 - a) Personen, die die allgemeine Schulpflicht noch nicht beendet haben, sowie Personen, die der allgemeinen Schulpflicht nicht unterliegen oder von ihr befreit sind, bis zum 1. Juli des Kalenderjahres, in dem sie das 15. Lebensjahr vollenden;
 - b) Dienstnehmer, die in einem öffentlich-rechtlichen Dienstverhältnis zum Bund, zu einem Land, einem Gemeindeverband oder einer Gemeinde sowie zu einem von diesen Körperschaften verwalteten Betrieb, einer solchen Unternehmung, Anstalt, Stiftung oder einem solchen Fonds stehen, sofern sie gemäß § 5 Abs. 1 Z 3, 4 und 12 des Allgemeinen Sozialversicherungsgesetzes von der Vollversicherung nach § 4 des Allgemeinen Sozialversicherungsgesetzes ausgenommen sind.
 - c) Personen, die nach § 2 Abs. 1 Z 2 des Bauern-Sozialversicherungsgesetzes, BGBl. Nr. 559/1978, pflichtversichert sind.
-- d) Dienstnehmer, Heimarbeiter und selbständige Pecher, die nach der Höhe des Entgelts geringfügig beschäftigt sind, soweit es sich nicht um Selbstversicherte nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes handelt.
+- d) Dienstnehmer, Heimarbeiter und selbständige Pecher, die nach der Höhe des Entgelts geringfügig beschäftigt sind, soweit es sich nicht um Selbstversicherte nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes handelt,
+- e) Personen, die gemäß § 5 Abs. 2 letzter Satz ASVG in der Fassung des Bundesgesetzes BGBl. Nr. 600/1996 als nicht geringfügig beschäftigt gelten.
 (3) Die Versicherungsfreiheit nach Abs. 2 ist bei Dienstnehmern, die bei demselben Dienstgeber zu versicherungspflichtiger und versicherungsfreier Beschäftigung herangezogen werden, nur dann gegeben, wenn sie überwiegend in versicherungsfreier Beschäftigung tätig sind.
 (4) Bei der Beurteilung der Frage, ob eine Beschäftigung als geringfügig gilt, ist § 5 Abs. 2 ASVG sinngemäß anzuwenden. Eine Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, gilt jedoch dann als geringfügig, wenn das Entgelt die im § 5 Abs. 2 lit. a bis c ASVG angeführten Beträge nicht überschreitet.
 (5) Abs. 4 erster Satz gilt sinngemäß für Heimarbeiter und selbständige Pecher.
@@ -337,7 +338,7 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 (5) Wenn der Ehegatte (Lebensgefährte) als unselbständig Erwerbstätiger ein monatliches Nettoeinkommen von mehr als 14 000 Schilling oder als selbständig Erwerbstätiger ein Einkommen gemäß § 36a von mehr als 168 000 Schilling im Jahr oder, wenn die selbständige Erwerbstätigkeit während des Jahres begonnen hat, von mehr als 14 000 Schilling im Monat erzielt, ist der Teil des Einkommens, der diesen Betrag übersteigt, auf die für Kinder und Enkel, Stiefkinder, Wahl- und Pflegekinder gebührenden Familienzuschläge im Folgemonat anzurechnen. Bei schwankendem Einkommen ist § 6 Abs. 8 der Notstandshilfeverordnung, BGBl. Nr. 352/1973, in der jeweils geltenden Fassung, anzuwenden. Familienzuschläge für Ehegatten (Lebensgefährten) gebühren jedenfalls nur dann, wenn auch Familienzuschläge für minderjährige Kinder, Enkel, Stiefkinder, Wahl- oder Pflegekinder gebühren. Der Familienzuschlag für Ehegatten (Lebensgefährten) gebührt jedoch, wenn für das volljährige Kind, den Enkel, das Stiefkind, Wahl- oder Pflegekind eine Familienbeihilfe wegen Behinderung gebührt.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR12112126","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR12112335","since":"1997-01-01","amended_by":"BGBl. Nr. 677/1996"} -->
 
 § 21. (1) Der Grundbetrag des Arbeitslosengeldes wird nach Lohnklassen bemessen. Für die Festsetzung der Lohnklasse ist bei Geltendmachung bis 30. Juni das Entgelt des vorletzten Kalenderjahres aus den beim Hauptverband der Sozialversicherungsträger gespeicherten Jahresbeitragsgrundlagen heranzuziehen. Bei Geltendmachung nach dem 30. Juni ist das Entgelt des letzten Kalenderjahres heranzuziehen. Liegen keine Jahresbeitragsgrundlagen des letzten bzw. vorletzten Jahres vor, so sind jeweils die Jahresbeitragsgrundlagen des zuletzt vorliegenden Kalenderjahres heranzuziehen. Zeiten, in denen der Arbeitslose infolge Kurzarbeit oder Erkrankung (Schwangerschaft) nicht das volle Entgelt oder wegen Beschäftigungslosigkeit kein Entgelt bezogen hat, sowie Zeiten des Bezuges einer Lehrlingsentschädigung, wenn es für den Arbeitslosen günstiger ist, bleiben bei der Heranziehung der Beitragsgrundlagen außer Betracht. In diesem Fall ist das Entgelt durch die Zahl der Versicherungstage zu teilen und mit 30 zu vervielfachen. Sind die heranzuziehenden Jahresbeitragsgrundlagen zum Zeitpunkt der Geltendmachung des Arbeitslosengeldes älter als ein Jahr, so sind diese mit dem/den Aufwertungsfaktor/en gemäß § 108 Abs. 4 ASVG des betreffenden Jahres/der betreffenden Jahre aufzuwerten.
 (2) Liegen noch keine Jahresbeitragsgrundlagen beim Hauptverband vor, so sind für die Festsetzung der Lohnklasse das Entgelt der letzten sechs Kalendermonate vor der Geltendmachung des Arbeitslosengeldes heranzuziehen. Sonderzahlungen im Sinne der gesetzlichen Sozialversicherung (§ 49 ASVG) sind anteilsmäßig zu berücksichtigen. Abs. 1 fünfter und sechster Satz ist anzuwenden.
@@ -994,7 +995,7 @@ Anzeigen
 (2) Die regionale Geschäftsstelle ist berechtigt, das Vorliegen der Anspruchsvoraussetzungen durch zweckdienliche Erhebungen zu überprüfen.
 
 ## Art. 3 § 51
-<!-- {"label":"Art. 3 § 51","id":"NOR12107783","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"Art. 3 § 51","id":"NOR12111331","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
 
 **Auszahlung der Leistungen**
 § 51. (1) Die Mitwirkung bei der Berechnung und die Zahlbarstellung der Leistungen nach diesem Bundesgesetz (§ 6 Abs. 1) obliegen nach Maßgabe des § 6 des Bundesrechenamtsgesetzes, BGBl. Nr. 123/1978, dem Bundesrechenamt. Generelle Änderungen in der Höhe dieser Leistungen sind auf Mitteilung des Arbeitsmarktservice vom Bundesrechenamt vorzunehmen, sofern sie automationsunterstützt durchführbar sind.
