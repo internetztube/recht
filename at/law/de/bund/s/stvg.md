@@ -140,6 +140,59 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 § 11. (1) Vollzugsbehörde erster Instanz ist der Anstaltsleiter.
 (2) Dem Anstaltsleiter stehen nach Maßgabe der Bestimmungen dieses Bundesgesetzes die Aufsicht über den Strafvollzug in der ihm unterstellten Anstalt sowie die Entscheidung über Beschwerden gegen Strafvollzugsbedienstete oder deren Anordnungen zu.
 
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40014464","since":"2002-01-01"} -->
+
+**Vollzugskammern**
+§ 11a. (1) Die Entscheidung über Beschwerden gegen den Anstaltsleiter oder gegen eine von ihm getroffene Entscheidung oder Anordnung steht der Vollzugskammer beim Oberlandesgericht für die in dessen Sprengel gelegenen Anstalten zum Vollzug von Freiheitsstrafen zu. Beim Oberlandesgericht Wien sind zwei Vollzugskammern einzurichten, eine für die Sprengel des Landesgerichtes für Strafsachen Wien und des Landesgerichtes Korneuburg sowie eine weitere für die Sprengel der Landesgerichte St. Pölten, Krems an der Donau, Wiener Neustadt und Eisenstadt.
+(2) Eine Vollzugskammer besteht aus dem Vorsitzenden und zwei weiteren Mitgliedern. Der Vorsitzende muss Richter des Dienststandes sein. Ein weiteres Mitglied muss Bundesbediensteter des Dienststandes sein und ist aus dem Kreis der Anstaltsleiter, deren Stellvertreter oder sonstiger erfahrener Strafvollzugsbediensteter zu bestellen. Das dritte Mitglied ist wahlweise aus einer der in diesem Absatz genannten Berufsgruppen zu bestellen.
+(3) Für jedes Mitglied sind ein erstes und ein zweites Ersatzmitglied, erforderlichenfalls auch weitere Ersatzmitglieder, zu bestellen. Auf die Ersatzmitglieder sind die Bestimmungen über die Mitglieder sinngemäß anzuwenden.
+(4) Mitglieder der Vollzugskammer sind von der Entscheidung im Beschwerdeverfahren ausgeschlossen, wenn
+- 1. sie an der in Beschwerde gezogenen Entscheidung oder Anordnung mitgewirkt haben;
+- 2. andere Gründe vorliegen, die geeignet sind, ihre volle Unbefangenheit in Zweifel zu setzen.
+
+## § 11b
+<!-- {"label":"§ 11b","id":"NOR40014465","since":"2002-01-01"} -->
+
+§ 11b. (1) Der Vorsitzende und die weiteren Mitglieder der Vollzugskammer sowie die Ersatzmitglieder werden vom Bundesminister für Justiz nach Einholung eines Vorschlages des Präsidenten des Oberlandesgerichtes für eine Funktionsperiode von sechs Jahren bestellt. Die erste Funktionsperiode beginnt mit 1. Jänner 2002. Soweit während einer laufenden Funktionsperiode Bestellungen notwendig werden, sind sie für die restliche Funktionsperiode vorzunehmen. Eine neuerliche Bestellung ist zulässig.
+(2) Jede zu besetzende Stelle ist vom Präsidenten des Oberlandesgerichtes auszuschreiben. Die Ausschreibung ist an der Amtstafel des Oberlandesgerichtes anzuschlagen und auch auf andere geeignete Weise zu verlautbaren.
+(3) § 31 Abs. 1 und § 33 Abs. 1 erster Satz und Abs. 2 des Richterdienstgesetzes sind sinngemäß anzuwenden.
+
+## § 11c
+<!-- {"label":"§ 11c","id":"NOR40014466","since":"2002-01-01"} -->
+
+§ 11c. (1) Die Mitgliedschaft zur Vollzugskammer ruht während der Zeit einer (vorläufigen) Suspendierung, (einstweiligen) Enthebung oder Außerdienststellung sowie während eines Urlaubes von mehr als drei Monaten und der Ableistung eines Wehr-, Ausbildungs- oder Zivildienstes.
+(2) Die Mitgliedschaft zur Vollzugskammer endet mit Ablauf der Funktionsperiode, mit der rechtskräftigen Verhängung einer anderen Disziplinarstrafe als eines Verweises oder mit dem Ausscheiden aus dem Dienststand. Für ein richterliches Mitglied endet die Mitgliedschaft überdies, sobald es nicht mehr auf eine Richterplanstelle ernannt ist.
+(3) Wenn ein Mitglied
+- 1. aus gesundheitlichen Gründen sein Amt nicht mehr ausüben kann,
+- 2. aus anderen wichtigen Gründen an der Ausübung seines Amtes nicht bloß vorübergehend verhindert ist oder
+- 3. die ihm obliegenden Amtspflichten als Mitglied der Vollzugskammer grob verletzt oder vernachlässigt hat,
+hat es der Bundesminister für Justiz nach Anhörung des Präsidenten des Oberlandesgerichtes von seiner Funktion zu entheben.
+
+## § 11d
+<!-- {"label":"§ 11d","id":"NOR40014467","since":"2002-01-01"} -->
+
+§ 11d. (1) Die Vollzugskammer ist beschlussfähig, wenn die drei Mitglieder anwesend sind. Bei Verhinderung eines Mitgliedes tritt das jeweils erste Ersatzmitglied, ist auch dieses verhindert, das nächstberufene Ersatzmitglied, an dessen Stelle. Die Vollzugskammer hat mit Stimmenmehrheit zu entscheiden. Eine Stimmenthaltung ist unzulässig. Der Vorsitzende hat seine Stimme zuletzt abzugeben.
+(2) Der Bundesminister für Justiz hat durch Verordnung für die Vollzugskammern eine Geschäftsordnung zu erlassen, in der vor allem nähere Bestimmungen über die Aufgaben des Vorsitzenden und des Berichterstatters zu treffen sind.
+
+## § 11e
+<!-- {"label":"§ 11e","id":"NOR40014468","since":"2002-01-01"} -->
+
+§ 11e. Für die Sacherfordernisse der Vollzugskammern hat der Präsident des Oberlandesgerichtes aufzukommen. Für die Sitzungen der Vollzugskammern hat er jeweils einen geeigneten Schriftführer beizustellen.
+
+## § 11f
+<!-- {"label":"§ 11f","id":"NOR40014469","since":"2002-01-01"} -->
+
+§ 11f. (1) Die Mitglieder der Vollzugskammern haben Anspruch auf eine Vergütung für Nebentätigkeit gemäß § 25 Abs. 1 des Gehaltsgesetzes 1956.
+(2) Die von den Mitgliedern der Vollzugskammern zur Wahrnehmung ihrer Funktion unternommenen Reisen sind nach Maßgabe der Reisegebührenvorschrift 1955, BGBl. Nr. 133, wie Dienstreisen zu vergüten, wobei als Dienstort der Dienstort der Haupttätigkeit gilt.
+
+## § 11g
+<!-- {"label":"§ 11g","id":"NOR40014470","since":"2002-01-01"} -->
+
+§ 11g. Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, haben die Vollzugskammern die Verwaltungsverfahrensgesetze sinngemäß anzuwenden, und zwar
+- 1. im Beschwerdeverfahren außer dem Fall der Z 2 das AVG mit Ausnahme der §§ 2 bis 4, 12, 38, 40 bis 44g, 51, 55, 57, 63 bis 66 Abs. 1 und Abs. 3, 67a bis 67g, 73 Abs. 2 und 3 und 75 bis 80,
+- 2. im Beschwerdeverfahren wegen eines Ordnungsstraferkenntnisses das AVG in dem in Z 1 genannten Umfang mit Ausnahme des § 11, sowie die §§ 1 bis 8, 19, 19a, 22, 25, 31, 32, 38, 44a Z 1 bis 3 und 5, 51 Abs. 6, 52 und 64 bis 66 VStG.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40014471","since":"2002-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
 
