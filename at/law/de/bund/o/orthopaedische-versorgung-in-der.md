@@ -92,27 +92,26 @@ Warmwasserduschen und/oder Trockner für Toiletten;
 - 9. Hörapparate oder andere Schallverstärker 5 Jahre
 
 ## Art. 1 § 4
-<!-- {"label":"Art. 1 § 4","id":"NOR12106296","since":"1992-03-01"} -->
+<!-- {"label":"Art. 1 § 4","id":"NOR40019937","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
 
-Kostenersatz und Zuschüsse zu Kosten
+**Kostenersatz und Zuschüsse zu Kosten**
 § 4. (1) Die Kosten für Änderungen an Gebrauchsgegenständen sind zu ersetzen, sofern sie in einem angemessenen Verhältnis zum Wert dieser Gegenstände stehen.
 (2) Zur festen Installation der behinderungsgerechten Sanitärausstattung gemäß § 1 Abs. 4 Z 9 sind die notwendigen Kosten zu ersetzen.
 (3) Beschädigten ist
-- 1. für die Ausstattung des eigenen mehrspurigen Kraftfahrzeuges mit einem automatischen Getriebe oder einer ähnlichen Vorrichtung ein Zuschuß zu den Kosten bis zur Höhe von 17 500 S zu gewähren,
+- 1. für die Ausstattung des eigenen mehrspurigen Kraftfahrzeuges mit einem automatischen Getriebe oder einer ähnlichen Vorrichtung ein Zuschuß zu den Kosten bis zur Höhe von 1 431,65 Euro zu gewähren,
 und
-- 2. für andere Sonderausstattungen, die Änderung der Bedienungseinrichtungen, für die Beschaffung und den Einbau von Zusatzgeräten am eigenen mehrspurigen Kraftfahrzeug, ein Zuschuß zu den Kosten bis zur Höhe von 17 500 S zu gewähren.
+- 2. für andere Sonderausstattungen, die Änderung der Bedienungseinrichtungen, für die Beschaffung und den Einbau von Zusatzgeräten am eigenen mehrspurigen Kraftfahrzeug, ein Zuschuß zu den Kosten bis zur Höhe von 1 431,65 Euro zu gewähren.
 (4) Ein Zuschuß zu den Kosten der in Abs. 3 genannten Leistungen setzt voraus, daß diese wegen der Dienstbeschädigungsfolgen erforderlich sind und von der Behörde vorgeschrieben werden.
 (5) Nach Bewilligung eines Zuschusses gemäß Abs. 3 entsteht ein Anspruch auf eine neuerliche Bewilligung frühestens nach Ablauf von fünf Jahren. Voraussetzung hiefür ist die wegen Neubeschaffung eines mehrspurigen Kraftfahrzeuges erforderliche behinderungsgerechte Ausstattung dieses Fahrzeuges.
-(6) Die unter Abs. 3 angeführten Beträge sind mit Wirkung vom 1. Jänner 1993 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres entsprechend der Erhöhung des PKW-Verbraucherpreisindexes (November des Vorjahres), gerundet auf volle 100 S, anzupassen.
+(6) Die unter Abs. 3 angeführten Beträge sind mit Wirkung vom 1. Jänner 2002 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres entsprechend der Erhöhung des PKW-Verbraucherpreisindexes (November des Vorjahres), gerundet auf volle 10 Euro, anzupassen.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR12106297","since":"1992-03-01"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR40019939","since":"2002-01-01","amended_by":"BGBl. I Nr. 70/2001"} -->
 
-Beihilfen zur Anschaffung von mehrspurigen
-Kraftfahrzeugen
-§ 5. (1) An Stelle eines hand- oder elektrisch betriebenen Rollstuhles für den Straßengebrauch ist dem Beschädigten auf Antrag eine Beihilfe zur Beschaffung eines Personenkraftfahrwagens oder Invalidenkraftfahrzeuges zu gewähren, wenn er zur Führung eines solchen berechtigt ist. Die Beihilfe zur Beschaffung eines Personenkraftfahrwagens beträgt 60 200 S, zur Beschaffung eines Invalidenkraftfahrzeuges 90 300 S; die Beihilfe darf den tatsächlichen Betrag der Beschaffungskosten nicht übersteigen. Reparaturen und Betriebskosten für den mittels der Beihilfe beschafften Personenkraftfahrwagen bzw. das Invalidenkraftfahrzeug werden nicht ersetzt.
+**Beihilfen zur Anschaffung von mehrspurigen Kraftfahrzeugen**
+§ 5. (1) An Stelle eines hand- oder elektrisch betriebenen Rollstuhles für den Straßengebrauch ist dem Beschädigten auf Antrag eine Beihilfe zur Beschaffung eines Personenkraftfahrwagens oder Invalidenkraftfahrzeuges zu gewähren, wenn er zur Führung eines solchen berechtigt ist. Die Beihilfe zur Beschaffung eines Personenkraftfahrwagens beträgt 4 905,42 Euro, zur Beschaffung eines Invalidenkraftfahrzeuges 7 361,76 Euro; die Beihilfe darf den tatsächlichen Betrag der Beschaffungskosten nicht übersteigen. Reparaturen und Betriebskosten für den mittels der Beihilfe beschafften Personenkraftfahrwagen bzw. das Invalidenkraftfahrzeug werden nicht ersetzt.
 (2) Nach Bewilligung einer Beihilfe entsteht ein Anspruch auf eine neuerliche Beihilfe frühestens nach Ablauf von fünf Jahren. Voraussetzung hiefür ist die Neubeschaffung eines Personenkraftfahrwagens oder eines Invalidenkraftfahrzeuges und das Weiterbestehen des Anspruches auf einen Rollstuhl für den Straßengebrauch.
-(3) Die unter Abs. 1 angeführten Beträge sind mit Wirkung vom 1. Jänner 1993 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres entsprechend der Erhöhung des PKW-Verbraucherpreisindexes (November des Vorjahres), gerundet auf volle 100 S, anzupassen.
+(3) Die unter Abs. 1 angeführten Beträge sind mit Wirkung vom 1. Jänner 2002 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres entsprechend der Erhöhung des PKW-Verbraucherpreisindexes (November des Vorjahres), gerundet auf volle 10 Euro, anzupassen.
 
 ## Art. 1 § 6
 <!-- {"label":"Art. 1 § 6","id":"NOR12106298","since":"1992-03-01"} -->
