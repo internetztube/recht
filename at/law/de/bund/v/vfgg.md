@@ -15,9 +15,10 @@ language_status: "official"
 ## § 1
 <!-- {"label":"§ 1","id":"NOR40045919","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-**Erster Abschnitt Organisation des Verfassungsgerichtshofes.**
+**1. Teil**
+**Organisation des Verfassungsgerichtshofes**
 § 1. (1) Der Verfassungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten, zwölf weiteren Mitgliedern und sechs Ersatzmitgliedern.
-(2) Die offenen Stellen des Präsidenten, des Vizepräsidenten oder eines der übrigen Mitglieder oder der Ersatzmitglieder des Verfassungsgerichtshofes sind im „Amtsblatt zur Wiener Zeitung“ und in den für amtliche Kundmachungen bestimmten Landeszeitungen zur allgemeinen Bewerbung auszuschreiben. Die Ausschreibung obliegt jeweils dem Vorsitzenden jenes Organes, das gemäß Art. 147 Abs. 2 B-VG den Ernennungsvorschlag zu erstatten hat.
+(2) Die offenen Stellen des Präsidenten, des Vizepräsidenten oder eines der übrigen Mitglieder oder der Ersatzmitglieder des Verfassungsgerichtshofes sind im „Amtsblatt zur Wiener Zeitung” und in den für amtliche Kundmachungen bestimmten Landeszeitungen zur allgemeinen Bewerbung auszuschreiben. Die Ausschreibung obliegt jeweils dem Vorsitzenden jenes Organes, das gemäß Art. 147 Abs. 2 B-VG den Ernennungsvorschlag zu erstatten hat.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12004548","since":"1953-07-05"} -->
@@ -51,22 +52,21 @@ language_status: "official"
 <!-- {"label":"§ 5a","id":"NOR40045920","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 § 5a. (1) Den nicht in Wien wohnenden Mitgliedern und Ersatzmitgliedern wird außer den im § 4 bestimmten Entschädigungen für jede Sitzung eine Vergütung der Reisekosten und überdies eine Vergütung der durch den Aufenthalt in Wien verursachten besonderen Kosten gewährt. Das Ausmaß der Reisekosten und der durch den Aufenthalt in Wien verursachten besonderen Kosten wird von der Bundesregierung besonders geregelt.
-(2) Die Geldentschädigungen gemäß den §§ 4 und 5 und des Abs. 1 des vorliegenden Paragraphen sind exekutionsfrei.
+(2) Die Geldentschädigungen nach § 4 und Abs. 1 sind exekutionsfrei.
 
 ## § 5b
 <!-- {"label":"§ 5b","id":"NOR40045921","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 § 5b. (1) Den Mitgliedern des Verfassungsgerichtshofes ist auf ihren Antrag nach Beendigung ihrer Amtstätigkeit ein monatlicher Ruhebezug zuzuerkennen. Der Ruhebezug gebührt von dem auf den Antrag folgenden Monatsersten an, frühestens jedoch nach Ablauf der Zeit, für die nach § 5 Abs. 1 die Geldentschädigung weiterbezogen wird.
-(2) Für den Ruhebezug gelten die pensionsrechtlichen Bestimmungen für öffentlich-rechtliche Bundesbedienstete mit der Maßgabe sinngemäß, daß kein Anspruch auf Ruhebezug besteht, wenn die Amtstätigkeit infolge eines der im § 10 Abs. 1 lit. b und c genannten Gründe endet, daß die Ruhegenußbemessungsgrundlage 80 v.H. der im § 4 Abs. 1 Z 3 festgesetzten Geldentschädigung beträgt, daß nach Vollendung von acht Jahren der Amtstätigkeit 50 v.H. der Ruhegenußbemessungsgrundlage gebühren und daß sich der Ruhebezug für jedes weitere volle Jahr der Amtstätigkeit um 6 v.H. der Ruhegenußbemessungsgrundlage erhöht. § 4 Abs. 3 bis 5 des Pensionsgesetzes 1965, BGBl. Nr. 340, ist mit den Maßgaben anzuwenden, dass
-- 1. anstelle der Versetzung in den Ruhestand die Amtsenthebung vor dem vollendeten 738. Lebensmonat nach § 10 Abs. 1 lit. a oder d dieses Bundesgesetzes zu treten hat und
-- 2. die Ruhegenussbemessungsgrundlage von 80% für jeden Monat, der zwischen dem Zeitpunkt der Amtsenthebung und dem Ablauf des Monats liegt, in dem das Mitglied seinen 738. Lebensmonat vollendet haben wird, um 0,25 Prozentpunkte zu kürzen ist.
-Der Ruhebezug darf 50% der Ruhegenussbemessungsgrundlage nicht unterschreiten. Auf das nach Z 1 und 2 jeweils in Betracht kommende Lebensmonat ist § 236c Abs. 1 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, und auf das Ausmaß der Kürzung § 62j Abs. 1 des Pensionsgesetzes 1965 anzuwenden.
+(2) Für den Ruhebezug gelten die pensionsrechtlichen Bestimmungen für öffentlich-rechtliche Bundesbedienstete mit den Maßgaben sinngemäß, dass kein Anspruch auf Ruhebezug besteht, wenn die Amtstätigkeit infolge eines der im § 10 Abs. 1 lit. b und c genannten Gründe endet, dass die Ruhegenussbemessungsgrundlage 80 vH der im § 4 Abs. 1 Z 3 festgesetzten Geldentschädigung beträgt, dass nach Vollendung von acht Jahren der Amtstätigkeit 40 vH der Ruhegenussbemessungsgrundlage gebühren und dass sich der Ruhebezug für jedes weitere volle Jahr der Amtstätigkeit um 5 vH und für jeden restlichen vollen Monat der Amtstätigkeit um 0,417 vH der Ruhegenussbemessungsgrundlage erhöht. § 5 Abs. 2 des Pensionsgesetzes 1965, BGBl. Nr. 340, ist mit den Maßgaben anzuwenden, dass
+- 1. anstelle der Versetzung in den Ruhestand die Amtsenthebung vor dem vollendeten 65. Lebensjahr nach § 10 Abs. 1 lit. a oder d dieses Bundesgesetzes zu treten hat und
+- 2. die Ruhegenussbemessungsgrundlage von 80% für jeden Monat, der zwischen dem Zeitpunkt der Amtsenthebung und dem Ablauf des Monats liegt, in dem das Mitglied sein 65. Lebensjahr vollendet haben wird, um 0,28 Prozentpunkte zu kürzen ist.
+Der Ruhebezug darf 40% der Ruhegenussbemessungsgrundlage nicht unterschreiten. Auf das nach Z 1 und 2 jeweils in Betracht kommende Lebensjahr ist § 236c Abs. 1 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, anzuwenden. Die bis 31. Dezember 2003 nach der bis zu diesem Tag geltenden Rechtslage erworbenen Anwartschaften bleiben unberührt.
 
 ## § 5c
 <!-- {"label":"§ 5c","id":"NOR40045922","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-§ 5c. (1) Jenen Mitgliedern, die die Funktion des Präsidenten, des Vizepräsidenten oder eines ständigen Referenten ausgeübt haben, gebühren zu dem Ruhebezug Zulagen. Die Zulage beträgt für jedes volle Jahr, in dem eine dieser Funktionen ausgeübt wurde, 8 v. H. des Differenzbetrages zwischen der Geldentschädigung nach § 4 Abs. 1 Z 1 und 2 und der Geldentschädigung nach § 4 Abs. 1 Z 3, höchstens jedoch 80 v. H. des der höchsten innegehabten Funktion entsprechenden Differenzbetrages. Für die höhere Funktion nicht zur Auswirkung gelangende Zeiten sind dabei der Dauer der nächst niedrigeren innegehabten Funktion zuzurechnen. Im Falle einer Kürzung der Ruhegenußbemessungsgrundlage nach § 5b Abs. 2 letzter Satz ist das im
-2. Satz festgelegte Höchstausmaß der Zulage entsprechend zu kürzen.
+§ 5c. (1) Jenen Mitgliedern, die die Funktion des Präsidenten, des Vizepräsidenten oder eines ständigen Referenten ausgeübt haben, gebühren zu dem Ruhebezug Zulagen. Die Zulage beträgt für jedes volle Jahr, in dem eine dieser Funktionen ausgeübt wurde, 8 v. H. des Differenzbetrages zwischen der Geldentschädigung nach § 4 Abs. 1 Z 1 und 2 und der Geldentschädigung nach § 4 Abs. 1 Z 3, höchstens jedoch 80 v. H. des der höchsten innegehabten Funktion entsprechenden Differenzbetrages. Für die höhere Funktion nicht zur Auswirkung gelangende Zeiten sind dabei der Dauer der nächst niedrigeren innegehabten Funktion zuzurechnen. Im Falle einer Kürzung der Ruhegenußbemessungsgrundlage nach § 5b Abs. 2 letzter Satz ist das im 2. Satz festgelegte Höchstausmaß der Zulage entsprechend zu kürzen.
 (2) Hat das Mitglied noch keinen Anspruch auf Ruhebezug im Sinne des § 5b erworben, jedoch zumindest drei Jahre Funktionen nach Abs. 1 innegehabt, so ist ihm auf Antrag ein monatlicher Ruhebezug in Höhe der Zulage zuzuerkennen.
 
 ## § 5e
@@ -112,7 +112,7 @@ Der Ruhebezug darf 50% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 
 § 7. (1) Der Verfassungsgerichtshof ist beschlußfähig, wenn der Vorsitzende und wenigstens acht Stimmführer anwesend sind.
 (2) Bei der Verhandlung über folgende Angelegenheiten genügt zur Beschlußfähigkeit die Anwesenheit des Vorsitzenden und von vier Stimmführern:
-- a) über vermögensrechtliche Ansprüche an den Bund, an die Länder, die Bezirke, die Gemeinden und Gemeindeverbände, die weder im ordentlichen Rechtsweg auszutragen, noch durch Bescheid einer Verwaltungsbehörde zu erledigen sind (Art. 137 des Bundes-Verfassungsgesetzes);
+- a) über vermögensrechtliche Ansprüche gegen den Bund, die Länder, die Gemeinden und die Gemeindeverbände, die weder im ordentlichen Rechtsweg auszutragen noch durch Bescheid einer Verwaltungsbehörde zu erledigen sind (Art. 137 B-VG);
 - b) über Kompetenzkonflikte zwischen Gerichten und Verwaltungsbehörden (Art. 138 Abs. 1 lit. a des Bundes-Verfassungsgesetzes);
 - c) über alle Fälle, die in nichtöffentlicher Sitzung erledigt werden, mit Ausnahme der Fälle des § 10 Abs. 2 und 4;
 - d) auf Antrag des Referenten mit Zustimmung des Vorsitzenden bei der Behandlung von Beschwerden in Rechtssachen, in denen die Rechtsfrage durch die bisherige Rechtsprechung bereits genügend klargestellt ist.
@@ -149,13 +149,13 @@ Der Ruhebezug darf 50% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40045925","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-§ 12. (1) Die Ablehnung eines Mitgliedes in einer vor dem Verfassungsgerichtshof zur Verhandlung gelangenden Angelegenheit ist nicht zulässig.
-(2) Ein Mitglied des Verfassungsgerichtshofes ist von der Ausübung seines Amtes ausgeschlossen:
+§ 12. (1) Die Ablehnung eines Mitgliedes (Ersatzmitgliedes) in einer vor dem Verfassungsgerichtshof zur Verhandlung gelangenden Angelegenheit ist nicht zulässig.
+(2) Ein Mitglied (Ersatzmitglied) des Verfassungsgerichtshofes ist von der Ausübung seines Amtes ausgeschlossen:
 - a) in den Fällen, in denen ein Richter nach den in diesem Gesetze bezogenen Prozeßgesetzen ausgeschlossen wäre;
 - b) wenn es in der dem Verfassungsgerichtshofe vorliegenden Angelegenheit an der Erlassung eines Bescheides im Verwaltungsverfahren mitgewirkt hat.
-(3) Von der Verhandlung und Entscheidung über eine Wahlanfechtung sind die Mitglieder ausgeschlossen, die in der Sache an der Entscheidung einer Wahlbehörde teilgenommen haben.
-(4) Bei der Prüfung der Gesetzmäßigkeit einer Verordnung sind die Mitglieder ausgeschlossen, die zur Zeit der Erlassung dieser Verordnung der Bundesregierung oder der betreffenden Landesregierung angehört haben. Bei der Prüfung der Verfassungsmäßigkeit von Gesetzen sind die Mitglieder ausgeschlossen, die der gesetzgebenden Körperschaft, die das betreffende Gesetz beschlossen hat, zur Zeit des Gesetzesbeschlusses angehört haben. Ebenso sind bei der Prüfung der Verfassungsmäßigkeit von Gesetzen des Bundes auch die Mitglieder ausgeschlossen, die dem Bundesrat zur Zeit des Gesetzesbeschlusses angehört haben.
-(5) Bei der Prüfung der Gesetzmäßigkeit einer Verordnung oder der Verfassungsmäßigkeit eines Gesetzes sind, wenn die Prüfung auf Antrag eines Gerichtes durchzuführen ist, die Mitglieder ausgeschlossen, die dem antragstellenden Gericht angehören.
+(3) Von der Verhandlung und Entscheidung über eine Wahlanfechtung sind die Mitglieder (Ersatzmitglieder) ausgeschlossen, die in der Sache an der Entscheidung einer Wahlbehörde teilgenommen haben.
+(4) Bei Prüfung der Gesetzmäßigkeit von Verordnungen oder Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages) sind die Mitglieder (Ersatzmitglieder) ausgeschlossen, die im Zeitpunkt der Erlassung der Verordnung oder Kundmachung der Bundesregierung oder der jeweiligen Landesregierung angehört haben. Bei Prüfung der Verfassungsmäßigkeit von Gesetzen sind die Mitglieder (Ersatzmitglieder) ausgeschlossen, die der gesetzgebenden Körperschaft, die das Gesetz beschlossen hat, im Zeitpunkt des Gesetzesbeschlusses angehört haben. Ebenso sind bei Prüfung der Verfassungsmäßigkeit von Bundesgesetzen auch die Mitglieder (Ersatzmitglieder) ausgeschlossen, die dem Bundesrat im Zeitpunkt der Abstimmung über den Gesetzesbeschluss des Nationalrates angehört haben. Bei Prüfung der Rechtmäßigkeit von Staatsverträgen sind die Bestimmungen des ersten Satzes, soweit es sich um gemäß Art. 50 Abs. 1 B-VG genehmigte oder um gesetzändernde oder gesetzesergänzende Staatsverträge gemäß Art. 16 Abs. 1 B-VG handelt, überdies die Bestimmungen des zweiten und dritten Satzes sinngemäß anzuwenden.
+(5) Bei Prüfung der Gesetzmäßigkeit von Verordnungen, der Gesetzmäßigkeit von Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), der Verfassungsmäßigkeit von Gesetzen oder der Rechtmäßigkeit von Staatsverträgen sind, wenn die Prüfung auf Antrag eines Gerichtes (eines unabhängigen Verwaltungssenates, des Bundesvergabeamtes) durchzuführen ist, die Mitglieder (Ersatzmitglieder) ausgeschlossen, die dem antragstellenden Gericht (unabhängigen Verwaltungssenat, Bundesvergabeamt) angehören.
 (6) Ob ein Ausschließungsgrund vorliegt, entscheidet der Verfassungsgerichtshof selbst, und zwar in nichtöffentlicher Sitzung.
 
 ## § 13
@@ -180,8 +180,10 @@ Der Ruhebezug darf 50% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40045927","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
-1. Allgemeine Vorschriften.
+**2. Teil**
+**Verfahren vor dem Verfassungsgerichtshof**
+**1. Hauptstück**
+**Allgemeine Bestimmungen**
 § 15. (1) Die an den Verfassungsgerichtshof gemäß Art. 137 bis 145 des Bundes-Verfassungsgesetzes gerichteten Anträge sind schriftlich zu stellen.
 (2) Der Antrag hat zu enthalten die Bezugnahme auf den Artikel des Bundes-Verfassungsgesetzes, auf Grund dessen der Verfassungsgerichtshof angerufen wird, die Darstellung des Sachverhaltes, aus dem der Antrag hergeleitet wird, und ein bestimmtes Begehren.
 
@@ -194,7 +196,7 @@ Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
 <!-- {"label":"§ 17","id":"NOR40045928","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 § 17. (1) Jeder Eingabe sind so viele Ausfertigungen der Eingabe und jeder Beilage anzuschließen, daß jeder nach dem Gesetze zur Verhandlung zu ladenden Partei (Behörde) ein Exemplar zugestellt werden kann.
-(2) Klagen nach § 37, Anträge nach den §§ 46, 48, 50, 57, 62 und 66 sowie Beschwerden sind, wenn sie nicht unter die Bestimmung des § 24 Abs. 1 fallen, durch einen bevollmächtigten Rechtsanwalt einzubringen.
+(2) Klagen nach § 37, Anträge nach den §§ 46, 48, 50, 57, 62 und 66 sowie Beschwerden sind, wenn sie nicht unter die Bestimmung des § 24 Abs. 2 fallen, durch einen bevollmächtigten Rechtsanwalt einzubringen.
 (3) Anträge eines Drittels der Mitglieder des Nationalrates, des Bundesrates oder eines Landtages gemäß Art. 140 Abs. 1 des Bundes-Verfassungsgesetzes müssen nicht durch einen bevollmächtigten Rechtsanwalt eingebracht werden.
 (4) Die Eingaben können auch Rechtsausführungen enthalten.
 
@@ -212,7 +214,7 @@ Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40045929","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-§ 19. (1) Die Erkenntnisse des Verfassungsgerichtshofes werden mit Ausnahme der Erkenntnisse nach § 10 und § 36c nach einer öffentlichen mündlichen Verhandlung geschöpft, zu der der Antragsteller, die Gegenpartei und die etwa sonst Beteiligten zu laden sind.
+§ 19. (1) Die Erkenntnisse des Verfassungsgerichtshofes werden mit Ausnahme der Erkenntnisse nach § 10, § 36d, § 92 und § 93 in Verbindung mit § 92 nach einer öffentlichen mündlichen Verhandlung geschöpft, zu der der Antragsteller, die Gegenpartei und die etwa sonst Beteiligten zu laden sind.
 (2) Die Erkenntnisse werden im Namen der Republik verkündet und ausgefertigt.
 (3) Ohne weiteres Verfahren und ohne vorangegangene Verhandlung können in nichtöffentlicher Sitzung auf Antrag des Referenten beschlossen werden:
 - 1. Die Ablehnung der Behandlung einer Beschwerde nach Art. 144 Abs. 2 B-VG.
@@ -226,7 +228,7 @@ Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
 (4) Der Verfassungsgerichtshof kann von einer mündlichen Verhandlung absehen, wenn die Schriftsätze der Parteien des verfassungsgerichtlichen Verfahrens und die dem Verfassungsgerichtshof vorgelegten Akten erkennen lassen, daß die mündliche Erörterung eine weitere Klärung der Rechtssache nicht erwarten läßt. Ohne mündliche Verhandlung können ferner in nichtöffentlicher Sitzung auf Antrag des Referenten beschlossen werden:
 - 1. Die Abweisung einer Beschwerde, wenn ein verfassungsgesetzlich gewährleistetes Recht offenkundig nicht verletzt worden ist;
 - 2. die Entscheidung in Rechtssachen, in denen die Rechtsfrage durch die bisherige Rechtsprechung des Verfassungsgerichtshofes bereits genügend klargestellt ist;
-- 3. einer Beschwerde stattzugeben, die zur Aufhebung einer gesetzwidrigen Verordnung, eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages Anlaß gegeben hat.
+- 3. einer Beschwerde stattzugeben, die zur Aufhebung einer gesetzwidrigen Verordnung, einer gesetzwidrigen Kundmachung über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages Anlass gegeben hat.
 (5) Ferner ist durch einen in nichtöffentlicher Sitzung zu fassenden Beschluß - abgesehen von den Fällen, die in diesem Gesetz und in den im § 35 Abs. 1 bezeichneten Gesetzen vorgesehen sind - zu entscheiden, über Anträge auf Vollstreckung der Erkenntnisse des Verfassungsgerichtshofes gemäß Art. 146 Abs. 2 des Bundes-Verfassungsgesetzes und über Anträge auf Kostenbestimmung im Fall einer Einstellung des Verfahrens.
 
 ## § 20
@@ -248,7 +250,7 @@ Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40045930","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-§ 22. Der Präsident ordnet die Verhandlung an. Sie ist durch Anschlag an der Amtstafel und durch die “Wiener Zeitung” vorher kundzumachen.
+§ 22. Der Präsident ordnet die Verhandlung an. Sie ist durch Anschlag an der Amtstafel und im “Amtsblatt zur Wiener Zeitung” vorher kundzumachen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12004577","since":"1953-07-05"} -->
@@ -258,9 +260,9 @@ Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40045931","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-§ 24. (1) Der Bund, die Länder, die Bezirke und die Gemeinden sowie die Behörden dieser Gebietskörperschaften, ebenso auch die von Organen dieser Körperschaften verwalteten Stiftungen, Fonds und Anstalten werden durch bevollmächtigte Organe vertreten.
-(2) Die Parteien können unbeschadet der Bestimmung des § 17 Abs. 2 ihre Sache vor dem Verfassungsgerichtshofe selbst führen oder sich durch einen Rechtsanwalt vertreten lassen.
-(3) Die Finanzprokuratur ist befugt, im Verfahren vor dem Verfassungsgerichtshofe die im § 2 Abs. 1 Z 1 bis 4 und Abs. 2 des Prokuraturgesetzes, StGBl. Nr. 172/1945, genannten Rechtsträger zu vertreten und zum Schutz öffentlicher Interessen gemäß § 1 Abs. 3 des Prokuraturgesetzes einzuschreiten, soweit sie von den zuständigen Verwaltungsorganen oder der zuständigen Aufsichtsbehörde damit betraut ist. Die Betrauung bedarf keines besonderen Nachweises. (StGBl. Nr. 172/1945, § 7 Abs. 1 in der Fassung von BGBl. Nr. 154/1948, Art. I Z 6.)
+§ 24. (1) Die Parteien können unbeschadet des § 17 Abs. 2 ihre Sache vor dem Verfassungsgerichtshof selbst führen oder sich durch einen Rechtsanwalt vertreten lassen.
+(2) Der Bund, die Länder, die Gemeinden und die Gemeindeverbände, die Stiftungen, Fonds und Anstalten, die von Organen dieser Körperschaften oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von diesen Körperschaften bestellt sind, und die sonstigen Selbstverwaltungskörperschaften sowie deren Behörden werden durch ihre vertretungsbefugten oder bevollmächtigten Organe vertreten.
+(3) Mit der Vertretung des Bundes und der Länder, der Stiftungen, Fonds und Anstalten, die von Organen des Bundes oder der Länder oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaften bestellt sind, sowie deren Behörden kann auch die Finanzprokuratur, mit der Vertretung der Länder, der Gemeinden und Gemeindeverbände und der Stiftungen, Fonds und Anstalten, die von Organen dieser Körperschaften oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen dieser Körperschaften bestellt sind, sowie deren Behörden können auch Organe der sachlich in Betracht kommenden Bundesministerien betraut werden. Die Finanzprokuratur und die Organe der Bundesministerien dürfen jedoch die Vertretung eines anderen Rechtsträgers als des Bundes nur übernehmen, wenn weder eine Bundesbehörde noch der Bund selbst am Verfahren beteiligt ist und bei der Vertretung von Behörden der sachlich in Betracht kommende Bundesminister, sonst der Bundesminister für Finanzen zustimmt.
 (4) Die Vertretung durch einen Rechtsanwalt oder durch die Finanzprokuratur schließt nicht aus, daß auch die Parteien selbst erscheinen und im eigenen Namen Erklärungen abgeben.
 (5) Die für die Parteien auftretenden Organe und Vertreter haben ihre Bevollmächtigung nachzuweisen.
 (6) Durch Verordnung der Bundesregierung wird bestimmt, ob und für welche in den Abs. 1 und 3 bezeichneten Vertreter das Tragen von Amtskleidern bei den Verhandlungen des Verfassungsgerichtshofes vorgeschrieben oder für zulässig erklärt wird.
@@ -287,7 +289,7 @@ Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
 § 28. (1) Über Personen, die die Amtshandlung des Verfassungsgerichtshofes stören oder durch ungeziemendes Benehmen den Anstand verletzen, kann der Vorsitzende, wenn Ermahnung erfolglos geblieben ist, eine Ordnungsstrafe bis zur Höhe von 36 Euro und, falls diese uneinbringlich ist, Haft bis zu drei Tagen verhängen. Bei erschwerenden Umständen ist die selbständige oder gleichzeitige Verhängung einer Haftstrafe bis zur angegebenen Dauer zulässig. Die gleichen Ordnungsstrafen kann der Verfassungsgerichtshof über Personen verhängen, die sich in schriftlichen Eingaben einer beleidigenden Schreibweise bedienen. Die Verhängung einer Ordnungsstrafe schließt die strafgerichtliche Verfolgung wegen derselben Handlung nicht aus.
 (2) Gegen Personen, die die Tätigkeit des Verfassungsgerichtshofes offenbar mutwillig in Anspruch nehmen oder in der Absicht einer Verschleppung der Angelegenheit unrichtige Angaben machen, kann der Verfassungsgerichtshof eine Mutwillensstrafe bis 109 Euro und im Falle der Uneinbringlichkeit Haft bis zu neun Tagen verhängen.
 (3) Die Ordnungs- und Mutwillensstrafen fließen dem Bunde zu.
-(4) Die Verfügungen des Präsidenten des Verfassungsgerichtshofes und die Beschlüsse des Verfassungsgerichtshofes, mit denen Ordnungs- oder Mutwillensstrafen verhängt werden, sind Exekutionstitel. Die Exekution wird von den ordentlichen Gerichten bewilligt und durchgeführt.
+(4) Die Exekution der Beschlüsse des Vorsitzenden nach Abs. 1 oder des Verfassungsgerichtshofes nach Abs. 1 oder 2 wird von den ordentlichen Gerichten durchgeführt. Der Beschluss bildet den Exekutionstitel.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12004583","since":"1953-07-05"} -->
@@ -333,13 +335,16 @@ Zweiter Abschnitt Verfahren vor dem Verfassungsgerichtshof.
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40045933","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-§ 36. Für Exekutionen, die auf Grund des Art. 146 Abs. 1 des Bundes-Verfassungsgesetzes durchzuführen sind, bildet das Erkenntnis des Verfassungsgerichtshofes den Exekutionstitel.
+§ 36. Für Exekutionen, die auf Grund des Art. 126a, des Art. 127c oder des Art. 137 B-VG durchzuführen sind, bildet das Erkenntnis des Verfassungsgerichtshofes den Exekutionstitel.
 
 ## § 36a
 <!-- {"label":"§ 36a","id":"NOR40045934","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-2. Besondere Vorschriften
-A. Bei Meinungsverschiedenheiten zwischen dem Rechnungshof und einem Rechtsträger oder der Volksanwaltschaft und der Bundesregierung, einem Bundesminister oder einer Landesregierung (Art. 126a und 148f des Bundes-Verfassungsgesetzes).
+**2. Hauptstück**
+**Besondere Bestimmungen**
+**A. Bei Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Rechnungshofes**
+**oder einer dem Rechnungshof gleichartigen Einrichtung eines Landes**
+**regeln (Art. 126a und Art. 127c des Bundes-Verfassungsgesetzes)**
 § 36a. (1) Bei Meinungsverschiedenheiten zwischen dem Rechnungshof und einem Rechtsträger (Art. 121 Abs. 1 B-VG) über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Rechnungshofes regeln, können der Rechnungshof sowie in Angelegenheiten der Bundesgebarung die Bundesregierung und in Angelegenheiten der Länder-, Gemeindeverbände- und Gemeindegebarung die Landesregierung den Antrag auf Entscheidung durch den Verfassungsgerichtshof stellen. Eine Meinungsverschiedenheit liegt vor, wenn ein Rechtsträger die Zuständigkeit des Rechnungshofes zur Gebarungsüberprüfung ausdrücklich bestreitet oder die Gebarungsüberprüfung tatsächlich nicht zuläßt, oder aber der Rechnungshof sich weigert, besondere Akte der Gebarungsüberprüfung durchzuführen.
 (2) Ein Antrag ist nicht mehr zulässig, wenn seit dem Auftreten der Meinungsverschiedenheit ein Jahr vergangen ist.
 
@@ -352,12 +357,12 @@ A. Bei Meinungsverschiedenheiten zwischen dem Rechnungshof und einem Rechtsträg
 <!-- {"label":"§ 36c","id":"NOR40045936","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
 § 36c. (1) Parteien des Verfahrens sind der Antragsteller und der Rechtsträger, mit dem eine Meinungsverschiedenheit über die Zuständigkeit des Rechnungshofes entstanden ist, im Falle des § 36a Abs. 1 letzter Satz auch der Rechnungshof.
-(2) Hat sich die Meinungsverschiedenheit mit einem Rechtsträger ergeben, der nicht eine Gebietskörperschaft ist, so sind im Falle einer Unternehmung jene Gebietskörperschaften, die an dieser beteiligt sind, wenn es sich jedoch um einen anderen Rechtsträger handelt, jene Gebietskörperschaften, in deren Gebarungsbereich der betreffende Rechtsträger fällt, vom Verfassungsgerichtshof zu einer Stellungnahme aufzufordern und als mitbeteiligte Parteien dem Verfahren beizuziehen.
+(2) Hat sich die Meinungsverschiedenheit mit einem Rechtsträger ergeben, der nicht eine Gebietskörperschaft ist, so sind im Falle einer Unternehmung jene Gebietskörperschaften, die an dieser beteiligt sind, wenn es sich jedoch um einen anderen Rechtsträger handelt, jene Gebietskörperschaften, in deren Gebarungsbereich der betreffende Rechtsträger fällt, vom Verfassungsgerichtshof zu einer Äußerung aufzufordern und als mitbeteiligte Parteien dem Verfahren beizuziehen.
 
 ## § 36d
 <!-- {"label":"§ 36d","id":"NOR40045937","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-§ 36d. In einem Erkenntnis, mit dem festgestellt wird, daß der Rechnungshof zur Überprüfung der Gebarung eines Rechtsträgers zuständig ist, der nicht eine Gebietskörperschaft ist, ist auch auszusprechen, daß der Rechtsträger schuldig ist, die Gebarungsüberprüfung bei sonstiger Exekution zu ermöglichen.
+§ 36d. In einem Erkenntnis, mit dem festgestellt wird, dass der Rechnungshof zur Überprüfung der Gebarung eines Rechtsträgers zuständig ist, ist auch auszusprechen, dass der Rechtsträger schuldig ist, die Gebarungsüberprüfung bei sonstiger Exekution zu ermöglichen.
 
 ## § 36e
 <!-- {"label":"§ 36e","id":"NOR40045938","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
@@ -370,17 +375,11 @@ A. Bei Meinungsverschiedenheiten zwischen dem Rechnungshof und einem Rechtsträg
 § 36f. (1) In Verfahren über eine Meinungsverschiedenheit zwischen einer Gebietskörperschaft und dem Rechnungshof werden Kosten nicht zugesprochen.
 (2) In Verfahren über eine Meinungsverschiedenheit zwischen anderen Rechtsträgern und dem Rechnungshof kann der unterlegenen Partei sowie einer Partei, die ihren Antrag vor der mündlichen Verhandlung zurückgezogen hat, auf Antrag der Ersatz der Prozeßkosten auferlegt werden.
 
-## § 36g
-<!-- {"label":"§ 36g","id":"NOR40245704","since":"2023-01-01","amended_by":"BGBl. I Nr. 125/2022"} -->
-
-§ 36g. Die §§ 36a bis 36e sind auf Verfahren, in denen eine Meinungsverschiedenheit zwischen der Volksanwaltschaft und der Bundesregierung, einem Bundesminister oder einer Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft regeln, durch den Verfassungsgerichtshof zu entscheiden sind, mit der Maßgabe anzuwenden, daß an die Stelle des Rechnungshofes die Volksanwaltschaft und an die Stelle des Gebarungsbereiches der Vollzugsbereich tritt.
-
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40045940","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-B. Bei vermögensrechtlichen Ansprüchen an den Bund, die Länder, die Bezirke, die Gemeinden und Gemeindeverbände, die weder im
-ordentlichen Rechtsweg auszutragen noch durch Bescheid einer Verwaltungsbehörde zu erledigen sind (Art. 137 des Bundes-Verfassungsgesetzes)
-§ 37. Das Begehren ist in einer Klage zu stellen, die gegen den Bund, gegen ein Land, gegen einen Bezirk oder gegen eine Gemeinde als beklagte Partei gerichtet wird.
+**B. Bei vermögensrechtlichen Ansprüchen gegen den Bund, die Länder, die Gemeinden und die Gemeindeverbände, die weder im ordentlichen Rechtsweg auszutragen noch durch Bescheid einer Verwaltungsbehörde zu erledigen sind (Art. 137 des Bundes-Verfassungsgesetzes)**
+§ 37. Das Begehren ist in einer Klage zu stellen, die gegen den Bund, gegen ein Land, gegen eine Gemeinde oder gegen einen Gemeindeverband als beklagte Partei gerichtet wird.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12004592","since":"1953-07-05"} -->
@@ -409,7 +408,7 @@ ordentlichen Rechtsweg auszutragen noch durch Bescheid einer Verwaltungsbehörde
 
 C. Bei Entscheidungen in Kompetenzfragen
 (Art. 138 des Bundes-Verfassungsgesetzes)
-a) In den Fällen des Art. 138 Abs. 1 des Bundes-Verfassungsgesetzes (Kompetenzkonflikte).
+a) In den Fällen des Art. 138 Abs. 1 des Bundes-Verfassungsgesetzes (Kompetenzkonflikte)
 § 42. (1) Der Antrag auf Entscheidung eines Kompetenzkonfliktes, der dadurch entstand, daß ein Gericht und eine Verwaltungsbehörde (Art. 138 Abs. 1 lit. a des Bundes-Verfassungsgesetzes) die Entscheidung derselben Sache in Anspruch genommen oder in der Sache selbst entschieden haben (bejahender Kompetenzkonflikt), kann nur so lange gestellt werden, als nicht in der Hauptsache ein rechtskräftiger Spruch gefällt ist.
 (2) Der Antrag ist von der zuständigen obersten Verwaltungsbehörde des Bundes oder eines Landes binnen der Frist von vier Wochen nach Ablauf des Tages zu stellen, an dem diese Behörde von dem Kompetenzkonflikt amtlich Kenntnis erlangt hat.
 (3) Die Versäumung dieser Frist hat die Zuständigkeit des Gerichtes zur Entscheidung der Rechtssache zur Folge.
@@ -478,7 +477,7 @@ a) In den Fällen des Art. 138 Abs. 1 des Bundes-Verfassungsgesetzes (Kompetenzk
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40045942","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-b) In den Fällen des Art. 138 Abs. 2 des Bundes-Verfassungsgesetzes.
+**b) In den Fällen des Art. 138 Abs. 2 des Bundes-Verfassungsgesetzes**
 § 53. Der Antrag im Sinne des Art. 138 Abs. 2 des Bundes-Verfassungsgesetzes hat die Feststellung zu begehren, ob eine Angelegenheit nach Gesetzgebung oder Vollziehung in die Zuständigkeit des Bundes oder der Länder fällt.
 
 ## § 54
@@ -504,7 +503,7 @@ b) In den Fällen des Art. 138 Abs. 2 des Bundes-Verfassungsgesetzes.
 ## § 56a
 <!-- {"label":"§ 56a","id":"NOR40045943","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-D. Bei einem Antrag auf Feststellung des Vorliegens und der Erfüllung von Vereinbarungen zwischen Bund und Ländern oder der Länder untereinander (Art. 138a des Bundes-Verfassungsgesetzes).
+**D. Bei einem Antrag auf Feststellung des Vorliegens und der Erfüllung von Vereinbarungen zwischen Bund und Ländern oder der Länder untereinander (Art. 138a des Bundes-Verfassungsgesetzes)**
 § 56a. (1) Der Antrag im Sinne des Art. 138a Abs. 1 des Bundes-Verfassungsgesetzes hat die Feststellung zu begehren, daß
 - 1. eine Vereinbarung zwischen dem Bund und einem oder mehreren Ländern vorliegt oder nicht vorliegt oder
 - 2. eine aus einer Vereinbarung zwischen dem Bund und einem oder mehreren Ländern folgende Verpflichtung erfüllt oder nicht erfüllt worden ist.
@@ -520,16 +519,16 @@ D. Bei einem Antrag auf Feststellung des Vorliegens und der Erfüllung von Verei
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40045945","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-E. Bei Anfechtung der Gesetzmäßigkeit von Verordnungen (Art. 139 des Bundes-Verfassungsgesetzes).
+**E. Bei Prüfung der Gesetzmäßigkeit von Verordnungen (Art. 139 des Bundes-Verfassungsgesetzes)**
 § 57. (1) Der Antrag, eine Verordnung als gesetzwidrig aufzuheben, muß begehren, daß entweder die Verordnung ihrem ganzen Inhalte nach oder daß bestimmte Stellen der Verordnung als gesetzwidrig aufgehoben werden. Der Antrag hat die gegen die Gesetzmäßigkeit der Verordnung sprechenden Bedenken im einzelnen darzulegen. Wird ein solcher Antrag von einer Person gestellt, die unmittelbar durch die Gesetzwidrigkeit der Verordnung in ihren Rechten verletzt zu sein behauptet, so ist auch darzutun, inwieweit die Verordnung ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für sie wirksam geworden ist.
-(2) Von einem Gericht (unabhängigen Verwaltungssenat) kann der Antrag auf Aufhebung einer Verordnung oder von bestimmten Stellen einer solchen nur dann gestellt werden, wenn die Verordnung vom Gericht (unabhängigen Verwaltungssenat) in der anhängigen Rechtssache unmittelbar anzuwenden oder wenn die Gesetzmäßigkeit der Verordnung eine Vorfrage für die Entscheidung der bei diesem Gericht (unabhängigen Verwaltungssenat) anhängigen Rechtssache ist.
-(3) Hat ein Gericht (unabhängiger Verwaltungssenat) einen Antrag auf Aufhebung einer Verordnung oder von bestimmten Stellen einer solchen gestellt, so dürfen in dieser Sache bis zur Verkündung bzw. Zustellung des Erkenntnisses des Verfassungsgerichtshofes nur solche Handlungen vorgenommen oder Entscheidungen und Verfügungen getroffen werden, die durch das Erkenntnis des Verfassungsgerichtshofes nicht beeinflußt werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
-(4) Hat das Gericht (der unabhängige Verwaltungssenat) die Verordnung, deren Überprüfung beantragt wurde, nicht mehr anzuwenden, so ist der Antrag unverzüglich zurückzuziehen.
+(2) Von einem Gericht (einem unabhängigen Verwaltungssenat, dem Bundesvergabeamt) kann der Antrag auf Aufhebung einer Verordnung oder von bestimmten Stellen einer solchen nur dann gestellt werden, wenn die Verordnung vom Gericht (unabhängigen Verwaltungssenat, Bundesvergabeamt) in der anhängigen Rechtssache unmittelbar anzuwenden oder wenn die Gesetzmäßigkeit der Verordnung eine Vorfrage für die Entscheidung der beim Gericht (unabhängigen Verwaltungssenat, Bundesvergabeamt) anhängigen Rechtssache ist.
+(3) Hat ein Gericht (ein unabhängiger Verwaltungssenat, das Bundesvergabeamt) einen Antrag auf Aufhebung einer Verordnung oder von bestimmten Stellen einer solchen gestellt, so dürfen in dieser Sache bis zur Verkündung bzw. Zustellung des Erkenntnisses des Verfassungsgerichtshofes nur solche Handlungen vorgenommen oder Entscheidungen und Verfügungen getroffen werden, die durch das Erkenntnis des Verfassungsgerichtshofes nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
+(4) Hat das Gericht (der unabhängige Verwaltungssenat, das Bundesvergabeamt) die Verordnung, deren Prüfung beantragt wurde, nicht mehr anzuwenden, so ist der Antrag unverzüglich zurückzuziehen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40045946","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-§ 58. (1) Der Präsident ordnet ohne Verzug die Verhandlung an. Zu dieser sind der Antragsteller sowie die Verwaltungsbehörde, die die Verordnung erlassen hat, und die zuständige oberste Verwaltungsbehörde des Bundes oder des Landes, die zur Vertretung der angefochtenen Verordnung berufen ist, und - wenn der Antrag von einem Gericht (unabhängigen Verwaltungssenat) gestellt worden ist - auch die an der Sache beteiligten Parteien zu laden.
+§ 58. (1) Der Präsident ordnet ohne Verzug die Verhandlung an. Zu dieser sind der Antragsteller, die Verwaltungsbehörde, die die Verordnung erlassen hat, und die zuständige oberste Verwaltungsbehörde des Bundes oder des Landes, die zur Vertretung der angefochtenen Verordnung berufen ist, zu laden. Ist der Antrag von einem Gericht (einem unabhängigen Verwaltungssenat, dem Bundesvergabeamt) gestellt worden, so sind auch die an der Sache beteiligten Parteien zu laden.
 (2) Die Verwaltungsbehörde, die die Verordnung erlassen hat, und die obersten Verwaltungsbehörden des Bundes oder des Landes, die zur Vertretung der angefochtenen Verordnung berufen sind, haben binnen zwei Wochen nach Empfang der Ladung eine schriftliche Äußerung über den Gegenstand zu erstatten.
 
 ## § 59
@@ -541,7 +540,7 @@ E. Bei Anfechtung der Gesetzmäßigkeit von Verordnungen (Art. 139 des Bundes-Ve
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40045947","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-§ 60. (1) Das Erkenntnis des Verfassungsgerichtshofes ist dem Antragsteller unverzüglich zuzustellen. Wenn den Antrag ein Gericht (unabhängiger Verwaltungssenat) gestellt hatte, so ist das Verfahren von diesem sofort weiterzuführen. Bei der Entscheidung der anhängigen Rechtssache ist das Gericht (der unabhängige Verwaltungssenat) an die Rechtsanschauung gebunden, die der Verfassungsgerichtshof in dem Erkenntnis über die Gesetzmäßigkeit der Verordnung ausgesprochen hat.
+§ 60. (1) Das Erkenntnis des Verfassungsgerichtshofes ist dem Antragsteller unverzüglich zuzustellen. Wenn den Antrag ein Gericht (ein unabhängiger Verwaltungssenat, das Bundesvergabeamt) gestellt hatte, so ist das Verfahren von diesem sofort weiterzuführen. Bei der Entscheidung der anhängigen Rechtssache ist das Gericht (der unabhängige Verwaltungssenat, das Bundesvergabeamt) an die Rechtsanschauung gebunden, die der Verfassungsgerichtshof in dem Erkenntnis über die Gesetzmäßigkeit der Verordnung ausgesprochen hat.
 (2) Das Erkenntnis des Verfassungsgerichtshofes ist auch der Behörde, die die Verordnung erlassen hatte, zuzustellen. Lautet es auf Aufhebung einer Verordnung, so muß in der nach Art. 139 Abs. 5 des Bundes-Verfassungsgesetzes zu erlassenden Kundmachung zum Ausdruck gebracht werden, daß die Verordnung durch das genau zu bezeichnende Erkenntnis des Verfassungsgerichtshofes aufgehoben worden ist.
 
 ## § 61
@@ -554,20 +553,25 @@ E. Bei Anfechtung der Gesetzmäßigkeit von Verordnungen (Art. 139 des Bundes-Ve
 
 § 61a. Wurde das Verordnungsprüfungsverfahren auf Antrag einer Person, die unmittelbar durch die Gesetzwidrigkeit der Verordnung in ihren Rechten verletzt zu sein behauptet, eingeleitet, so sind ihr im Falle des Obsiegens die erwachsenen Prozeßkosten von dem Rechtsträger zu ersetzen, für den die Behörde bei Erlassung der Verordnung gehandelt hat.
 
+## § 61b
+<!-- {"label":"§ 61b","id":"NOR40045949","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+
+**F. Bei Prüfung der Gesetzmäßigkeit von Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages) (Art. 139a des Bundes-Verfassungsgesetzes)**
+§ 61b. Bei Prüfung der Gesetzmäßigkeit von Kundmachungen über die Wiederverlautbarung eines Gesetzes (Staatsvertrages) sind die Bestimmungen des Abschnittes E sinngemäß anzuwenden.
+
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40045950","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-F. Bei Anfechtung der Verfassungsmäßigkeit von
-Gesetzen (Art. 140 des Bundes-Verfassungsgesetzes).
+**G. Bei Prüfung der Verfassungsmäßigkeit von Gesetzen (Art. 140 des Bundes-Verfassungsgesetzes)**
 § 62. (1) Der Antrag, ein Gesetz als verfassungswidrig aufzuheben, muß begehren, daß entweder das Gesetz seinem ganzen Inhalte nach oder daß bestimmte Stellen des Gesetzes als verfassungswidrig aufgehoben werden. Der Antrag hat die gegen die Verfassungsmäßigkeit des Gesetzes sprechenden Bedenken im einzelnen darzulegen. Wird ein solcher Antrag von einer Person gestellt, die unmittelbar durch die Verfassungswidrigkeit des Gesetzes in ihren Rechten verletzt zu sein behauptet, so ist auch darzutun, inwieweit das Gesetz ohne Fällung einer gerichtlichen Entscheidung oder ohne Erlassung eines Bescheides für sie wirksam geworden ist.
 (2) Anträge gemäß Abs. 1, die von einem Drittel der Mitglieder des Nationalrates, des Bundesrates oder eines Landtages eingebracht werden und nicht die Unterschrift eines bevollmächtigten Rechtsanwaltes tragen, sind von allen Antragstellern zu unterfertigen. Die Antragsteller haben einen oder mehrere Bevollmächtigte namhaft zu machen. Wird ein solcher nicht ausdrücklich namhaft gemacht, so gilt der erstunterzeichnete Antragsteller als Bevollmächtigter.
-(3) Hat ein Gericht (unabhängiger Verwaltungssenat) einen Antrag auf Aufhebung eines Gesetzes oder von bestimmten Stellen eines solchen gestellt, so dürfen in dieser Sache bis zur Verkündung bzw. Zustellung des Erkenntnisses des Verfassungsgerichtshofes nur solche Handlungen vorgenommen oder Entscheidungen und Verfügungen getroffen werden, die durch das Erkenntnis des Verfassungsgerichtshofes nicht beeinflußt werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
-(4) Hat das Gericht (der unabhängige Verwaltungssenat) das Gesetz, dessen Überprüfung beantragt wurde, nicht mehr anzuwenden, so ist der Antrag unverzüglich zurückzuziehen.
+(3) Hat ein Gericht (ein unabhängiger Verwaltungssenat, das Bundesvergabeamt) einen Antrag auf Aufhebung eines Gesetzes oder von bestimmten Stellen eines solchen gestellt, so dürfen in dieser Sache bis zur Verkündung bzw. Zustellung des Erkenntnisses des Verfassungsgerichtshofes nur solche Handlungen vorgenommen oder Entscheidungen und Verfügungen getroffen werden, die durch das Erkenntnis des Verfassungsgerichtshofes nicht beeinflusst werden können oder die die Frage nicht abschließend regeln und keinen Aufschub gestatten.
+(4) Hat das Gericht (der unabhängige Verwaltungssenat, das Bundesvergabeamt) das Gesetz, dessen Prüfung beantragt wurde, nicht mehr anzuwenden, so ist der Antrag unverzüglich zurückzuziehen.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40045951","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-§ 63. (1) Der Präsident ordnet ohne Verzug die Verhandlung an. Zu dieser sind der Antragsteller und die zur Vertretung des angefochtenen Gesetzes berufene Regierung zu laden. Zur Vertretung eines angefochtenen Bundesgesetzes ist die Bundesregierung, eines angefochtenen Landesgesetzes die Landesregierung berufen. Ist der Antrag vom Verwaltungsgerichtshof, vom Obersten Gerichtshof, einem zur Entscheidung in zweiter Instanz berufenen Gericht oder einem unabhängigen Verwaltungssenat gestellt worden, so sind auch die an der Sache beteiligten Parteien zu laden.
+§ 63. (1) Der Präsident ordnet ohne Verzug die Verhandlung an. Zu dieser sind der Antragsteller und die zur Vertretung des angefochtenen Gesetzes berufene Regierung zu laden. Zur Vertretung eines angefochtenen Bundesgesetzes ist die Bundesregierung, eines angefochtenen Landesgesetzes die Landesregierung berufen. Ist der Antrag von einem Gericht (einem unabhängigen Verwaltungssenat, dem Bundesvergabeamt) gestellt worden, so sind auch die an der Sache beteiligten Parteien zu laden.
 (2) Zugleich mit der Anberaumung der Verhandlung wird die berufene Regierung aufgefordert, eine schriftliche Äußerung über den Gegenstand dem Verfassungsgerichtshofe so rechtzeitig vorzulegen, daß die Äußerung spätestens eine Woche vor der Verhandlung dem Gerichtshofe vorliegt.
 (3) Das Erkenntnis des Verfassungsgerichtshofes ist tunlichst binnen einem Monate nach Einlangen des Antrages zu fällen.
 
@@ -590,9 +594,9 @@ Gesetzen (Art. 140 des Bundes-Verfassungsgesetzes).
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40045953","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-G. Bei Anfechtung der Rechtmäßigkeit eines Staatsvertrages (Artikel 140a des Bundes-Verfassungsgesetzes).
-§ 66. Auf die Überprüfung der Rechtmäßigkeit von Staatsverträgen nach Art. 140a des Bundes-Verfassungsgesetzes sind, soweit es sich um mit Genehmigung des Nationalrates gemäß Art. 50 des Bundes-Verfassungsgesetzes abgeschlossene Staatsverträge oder um gesetzändernde oder gesetzesergänzende Staatsverträge gemäß Art. 16 Abs. 1 des Bundes-Verfassungsgesetzes handelt, die Bestimmungen des Abschnittes F, hinsichtlich anderer Staatsverträge die Bestimmungen des Abschnittes E dieses Bundesgesetzes sinngemäß mit folgender Maßgabe anzuwenden:
-- 1. Zur Verhandlung sind der Antragsteller und die Verwaltungsbehörde, die den Staatsvertrag abgeschlossen hat, zu laden. Zur Vertretung eines vom Bundespräsidenten abgeschlossenen Staatsvertrages ist die Bundesregierung, handelt es sich jedoch um einen Staatsvertrag gemäß Art. 16 Abs. 1 des Bundes-Verfassungsgesetzes, die Landesregierung berufen. Ist der Antrag von einem Gericht (unabhängigen Verwaltungssenat) gestellt worden, so sind auch die an der Sache beteiligten Parteien zu laden.
+**H. Bei Prüfung der Rechtmäßigkeit von Staatsverträgen (Art. 140a des Bundes-Verfassungsgesetzes)**
+§ 66. Bei Prüfung der Rechtmäßigkeit von Staatsverträgen sind auf die gemäß Art. 50 Abs. 1 B-VG genehmigten und die gesetzändernden oder gesetzesergänzenden Staatsverträge gemäß Art. 16 Abs. 1 B-VG die Bestimmungen des Abschnittes G, auf alle anderen Staatsverträge die Bestimmungen des Abschnittes E sinngemäß mit folgenden Maßgaben anzuwenden:
+- 1. Zur Verhandlung sind der Antragsteller und die Verwaltungsbehörde, die den Staatsvertrag abgeschlossen hat, zu laden. Zur Vertretung eines vom Bundespräsidenten abgeschlossenen Staatsvertrages ist die Bundesregierung, handelt es sich jedoch um einen Staatsvertrag gemäß Art. 16 Abs. 1 B-VG, die Landesregierung berufen. Ist der Antrag von einem Gericht (einem unabhängigen Verwaltungssenat, dem Bundesvergabeamt) gestellt worden, so sind auch die an der Sache beteiligten Parteien zu laden.
 - 2. Das Erkenntnis hat auszusprechen, ob der ganze Inhalt des Staatsvertrages oder bestimmte Stellen wegen Rechtswidrigkeit von den zu seiner Vollziehung berufenen Organen nicht anzuwenden sind.
 - 3. Das Erkenntnis des Verfassungsgerichtshofes ist auch jener Verwaltungsbehörde zuzustellen, die den Staatsvertrag abgeschlossen hat. Hat der Bundespräsident den Staatsvertrag abgeschlossen, so ist das Erkenntnis der Bundesregierung, handelt es sich jedoch um einen Staatsvertrag gemäß Art. 16 Abs. 1 des Bundes-Verfassungsgesetzes, der Landesregierung zuzustellen. Betrifft das Erkenntnis einen Staatsvertrag, der mit Genehmigung des Nationalrates abgeschlossen wurde, so ist es überdies dem Bundeskanzler zuzustellen, betrifft das Erkenntnis einen Staatsvertrag, der mit Genehmigung eines Landtages abgeschlossen wurde, so ist es überdies dem Landeshauptmann zuzustellen.
 - 4. Wird in dem Erkenntnis des Verfassungsgerichtshofes die Rechtswidrigkeit festgestellt, so muß in der nach Art. 140a des Bundes-Verfassungsgesetzes im Zusammenhang mit Art. 139 Abs. 5 oder Art. 140 Abs. 5 des Bundes-Verfassungsgesetzes zu erlassenden Kundmachung zum Ausdruck gebracht werden, daß der Staatsvertrag nach dem genau zu bezeichnenden Erkenntnis des Verfassungsgerichtshofes von den zu seiner Vollziehung berufenen Organen nicht anzuwenden und die Wirksamkeit eines allfälligen, diesen Staatsvertrag betreffenden Genehmigungsbeschlusses oder einer allfälligen Anordnung, den Staatsvertrag durch Verordnung zu erfüllen, erloschen ist.
@@ -600,8 +604,8 @@ G. Bei Anfechtung der Rechtmäßigkeit eines Staatsvertrages (Artikel 140a des B
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40045954","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-H. Bei Anfechtung von Wahlen, Volksbegehren, Volksbefragungen und Volksabstimmungen sowie Erklärung des Mandatsverlustes (Art. 141 des Bundes-Verfassungsgesetzes).
-§ 67. (1) Anfechtungen von Wahlen zu den allgemeinen Vertretungskörpern, zu einer Landesregierung, zu einem mit der Vollziehung betrauten Organ einer Gemeinde (im folgenden Gemeindevorstand genannt) sowie zu einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlich berufenen Vertretung können wegen jeder behaupteten Rechtswidrigkeit des Wahlverfahrens erhoben werden. Die Anfechtung hat den begründeten Antrag auf Nichtigerklärung des Wahlverfahrens oder eines bestimmten Teiles desselben zu enthalten.
+**I. Bei Anfechtung von Wahlen, Volksbegehren, Volksbefragungen und Volksabstimmungen sowie Erklärung des Mandatsverlustes (Art. 141 des Bundes-Verfassungsgesetzes)**
+§ 67. (1) Anfechtungen der Wahl des Bundespräsidenten, von Wahlen zu den allgemeinen Vertretungskörpern, zum Europäischen Parlament, zu einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlichen beruflichen Vertretung oder zu einem mit der Vollziehung betrauten Organ einer Gemeinde (im Folgenden Gemeindevorstand genannt) können wegen jeder behaupteten Rechtswidrigkeit des Wahlverfahrens erhoben werden. Die Anfechtung hat den begründeten Antrag auf Nichtigerklärung des Wahlverfahrens oder eines bestimmten Teiles desselben zu enthalten.
 (2) Die Anfechtung der Wahl zu einer Landesregierung bedarf eines Antrages von einem Zehntel aller Mitglieder des Landtages, mindestens aber von zwei Mitgliedern, die Anfechtung der Wahl zu einem Gemeindevorstand des Antrages von einem Zehntel der Mitglieder der Gemeindevertretung, mindestens aber von zwei Mitgliedern. Zur Anfechtung der übrigen im Abs. 1 genannten Wahlen sind Wählergruppen (Parteien) berechtigt, die bei einer durch die Wahlordnung vorgeschriebenen Wahlbehörde Wahlvorschläge für die angefochtene Wahl rechtzeitig vorgelegt haben, und zwar durch ihren zustellungsbevollmächtigten Vertreter. Sieht die Wahlordnung keine derartige Anmeldung von Wahlvorschlägen vor, so richtet sich die Berechtigung zur Anfechtung von Wahlen vor dem Verfassungsgerichtshof nach den besonderen Bestimmungen solcher Wahlordnungen. Eine Wahlanfechtung kann auch der Wahlwerber einbringen, der behauptet, daß ihm die Wählbarkeit im Wahlverfahren rechtswidrig aberkannt wurde.
 (3) Wird die Wahlanfechtung auf die Rechtswidrigkeit eines Bescheides gegründet und ist von einem Aufschub der Vollstreckung des Bescheides, gegen den die Wahlanfechtung erhoben wurde, kein erheblicher Nachteil zu besorgen, so kann der Verfassungsgerichtshof auf Antrag aussprechen, daß der Anfechtung aufschiebende Wirkung zukommt. Wenn der Verfassungsgerichtshof nicht versammelt ist, so hat der Präsident auf Antrag des Referenten zu entscheiden.
 
@@ -624,7 +628,7 @@ H. Bei Anfechtung von Wahlen, Volksbegehren, Volksbefragungen und Volksabstimmun
 (2) Gibt der Verfassungsgerichtshof einer Wahlanfechtung statt, weil eine nicht wählbare Person für gewählt erklärt worden ist, so hat er die Wahl dieser Person für nichtig zu erklären. In diesem Falle finden die Bestimmungen der betreffenden Wahlordnung Anwendung, die sich auf das Freiwerden eines Mandats beziehen.
 (3) Gibt der Verfassungsgerichtshof einer Wahlanfechtung statt, weil einer wählbaren Person die Wählbarkeit zu Unrecht aberkannt worden ist, so hat das Erkenntnis auszusprechen, ob hiedurch die Wahl anderer Personen nichtig geworden ist, und in diesem Falle die Wahl dieser Personen aufzuheben. Hat die angefochtene Wahl auf Grund von angemeldeten Parteilisten stattgefunden, so hat die zuständige Wahlbehörde ihre Verlautbarung des Wahlergebnisses richtigzustellen.
 (4) Die Wahlbehörden, die nach Stattgebung der Wahlanfechtung in der Sache die weiteren Verfügungen zu treffen haben, sind an die tatsächlichen Feststellungen und an die Rechtsanschauung gebunden, von denen der Verfassungsgerichtshof bei seinem Erkenntnis ausgegangen ist.
-(5) In den Fällen der Abs. 1 bis 3 ist das Erkenntnis des Verfassungsgerichtshofes dem Vorsitzenden des betreffenden Vertretungskörpers (der gesetzlichen beruflichen Vertretung selbst) unverzüglich zuzustellen. Jene Personen, deren Wahl durch das Erkenntnis als aufgehoben oder als nichtig erklärt anzusehen ist, haben von dem dieser Zustellung folgenden Tag an den Beratungen des betreffenden Vertretungskörpers fernzubleiben und sich der Führung der Geschäfte in der Landesregierung (im Gemeindevorstand, in der gesetzlichen beruflichen Vertretung) zu enthalten. Ist jedoch auf Grund des aufhebenden Erkenntnisses des Verfassungsgerichtshofes die teilweise oder gänzliche Wiederholung der Wahl zu einem allgemeinen Vertretungskörper oder zu einem satzungsgebenden Organ der gesetzlichen beruflichen Vertretungen erforderlich, so verlieren die betroffenen Mitglieder dieser Vertretungskörper ihr Mandat erst im Zeitpunkt der Übernahme desselben durch die in der Wiederholungswahl gewählten Mitglieder.
+(5) In den Fällen der Abs. 1 bis 3 ist das Erkenntnis des Verfassungsgerichtshofes dem Vorsitzenden des betreffenden Vertretungskörpers (der gesetzlichen beruflichen Vertretung selbst) unverzüglich zuzustellen. Jene Personen, deren Wahl durch das Erkenntnis als aufgehoben oder als nichtig erklärt anzusehen ist, haben von dem dieser Zustellung folgenden Tag an den Beratungen des betreffenden Vertretungskörpers fernzubleiben und sich der Führung der Geschäfte in der Landesregierung (im Gemeindevorstand, in der gesetzlichen beruflichen Vertretung) zu enthalten. Ist jedoch auf Grund des aufhebenden Erkenntnisses des Verfassungsgerichtshofes die teilweise oder gänzliche Wiederholung der Wahl zu einem allgemeinen Vertretungskörper, zum Europäischen Parlament oder zu einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlichen beruflichen Vertretung erforderlich, so verlieren die betroffenen Mitglieder dieses Vertretungskörpers ihr Mandat erst im Zeitpunkt der Übernahme desselben durch die in der Wiederholungswahl gewählten Mitglieder.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40034302","since":"2002-10-01","amended_by":"BGBl. I Nr. 123/2002"} -->
@@ -637,7 +641,7 @@ H. Bei Anfechtung von Wahlen, Volksbegehren, Volksbefragungen und Volksabstimmun
 ## § 71a
 <!-- {"label":"§ 71a","id":"NOR40045956","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-§ 71a. (1) Die Anfechtung des Bescheides einer Verwaltungsbehörde, mit dem der Verlust des Mandates in einem allgemeinen Vertretungskörper, der Funktion in einem Gemeindevorstand oder in einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlichen beruflichen Vertretung ausgesprochen wird, kann nur nach Erschöpfung des administrativen Instanzenzuges innerhalb einer Frist von sechs Wochen nach Zustellung des in letzter Instanz ergangenen Bescheides erhoben werden.
+§ 71a. (1) Die Anfechtung des Bescheides einer Verwaltungsbehörde, mit dem der Verlust des Mandates in einem allgemeinen Vertretungskörper, der Funktion in einem Gemeindevorstand oder in einem satzungsgebenden Organ (Vertretungskörper) einer gesetzlichen beruflichen Vertretung ausgesprochen wird, kann nur nach Erschöpfung des Instanzenzuges innerhalb einer Frist von sechs Wochen nach Zustellung des in letzter Instanz ergangenen Bescheides erhoben werden.
 (2) In dem Verfahren vor dem Verfassungsgerichtshof hat auch der Vertretungskörper (die gesetzliche berufliche Vertretung) Parteistellung.
 (3) Die Anfechtung hat aufschiebende Wirkung.
 (4) Der Verfassungsgerichtshof hat der Anfechtung stattzugeben und den angefochtenen Bescheid aufzuheben, wenn die behauptete Rechtswidrigkeit stattgefunden hat.
@@ -646,7 +650,7 @@ H. Bei Anfechtung von Wahlen, Volksbegehren, Volksbefragungen und Volksabstimmun
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40045957","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-I. Bei Anklagen, mit denen die verfassungsmäßige Verantwortlichkeit der obersten Bundes- und Landesorgane für die durch ihre Amtstätigkeit erfolgten schuldhaften Rechtsverletzungen geltend gemacht wird (Art. 142 und 143 des Bundes-Verfassungsgesetzes).
+J. Bei Anklagen, mit denen die verfassungsmäßige Verantwortlichkeit der obersten Bundes- und Landesorgane für die durch ihre Amtstätigkeit erfolgten schuldhaften Rechtsverletzungen geltend gemacht wird (Art. 142 und 143 des Bundes-Verfassungsgesetzes)
 § 72. (1) Die von der Bundesversammlung, von dem Nationalrat oder von einem Landtag beschlossenen Anklagen werden beim Verfassungsgerichtshofe durch Übermittlung einer beglaubigten Abschrift des Protokolls über die Sitzung erhoben, in der der Anklagebeschluß gefaßt worden ist.
 (2) Der betreffende Vertretungskörper hat zugleich die Mitglieder zu bezeichnen, die mit der Vertretung der Anklage vor dem Verfassungsgerichtshofe beauftragt sind.
 (3) Bei einer Anklage gemäß Art. 142 Abs. 2 lit. e bis h des Bundes-Verfassungsgesetzes muß der vom Bundeskanzler eingebrachten Anklage die beglaubigte Abschrift der Stellen des Ministerratsprotokolls beigelegt werden, aus denen der Beschluß der Bundesregierung auf Erhebung der Anklage hervorgeht. Das gilt sinngemäß auch für den Fall der nachträglichen Ausdehnung der Anklage auf ein nach Art. 103 Abs. 2 des Bundes-Verfassungsgesetzes mit Angelegenheiten der mittelbaren Bundesverwaltung befaßtes Mitglied der Landesregierung.
@@ -708,9 +712,20 @@ I. Bei Anklagen, mit denen die verfassungsmäßige Verantwortlichkeit der oberst
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40045958","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Rechte oder Rechtsverletzungen wegen Anwendung einer gesetzwidrigen Verordnung, eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages (Art. 144 des Bundes-Verfassungsgesetzes)
-§ 82. (1) Die Beschwerde gemäß Art. 144 Abs. 1 des Bundes-Verfassungsgesetzes gegen einen Bescheid kann nur nach Erschöpfung des administrativen Instanzenzuges innerhalb einer Frist von sechs Wochen nach Zustellung des in letzter Instanz ergangenen Bescheides erhoben werden.
-(2) Die Beschwerde hat den Sachverhalt genau darzulegen und anzugeben, ob sich der Beschwerdeführer in einem verfassungsgesetzlich gewährleisteten Recht oder wegen Anwendung einer gesetzwidrigen Verordnung, eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt erachtet. Die für verfassungs- oder gesetzwidrig erachtete Rechtsvorschrift ist zu bezeichnen.
+K. Bei Beschwerden wegen Verletzung in verfassungsgesetzlich
+gewährleisteten Rechten oder Verletzung in Rechten wegen Anwendung
+einer gesetzwidrigen Verordnung, einer gesetzwidrigen Kundmachung
+über die Wiederverlautbarung eines Gesetzes (Staatsvertrages),
+eines verfassungswidrigen Gesetzes oder eines rechtswidrigen
+Staatsvertrages (Art. 144 des Bundes-Verfassungsgesetzes)
+§ 82. (1) Die Beschwerde gemäß Art. 144 Abs. 1 des Bundes-Verfassungsgesetzes gegen einen Bescheid kann nur nach Erschöpfung des Instanzenzuges innerhalb einer Frist von sechs Wochen nach Zustellung des in letzter Instanz ergangenen Bescheides erhoben werden.
+(2) Die Beschwerde hat zu enthalten:
+- 1. die Bezeichnung des angefochtenen Bescheides;
+- 2. die Bezeichnung der Behörde, die den Bescheid erlassen hat;
+- 3. den Sachverhalt;
+- 4. die Angabe, ob der Beschwerdeführer durch den angefochtenen Bescheid in einem verfassungsgesetzlich gewährleisteten Recht oder wegen Anwendung einer gesetzwidrigen Verordnung, einer gesetzwidrigen Kundmachung über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt zu sein behauptet, im letzteren Fall auch die Bezeichnung der für rechtswidrig erachteten Rechtsvorschrift;
+- 5. das Begehren, den angefochtenen Bescheid aufzuheben;
+- 6. die Angaben, die erforderlich sind, um zu beurteilen, ob die Beschwerde rechtzeitig eingebracht ist.
 (3) Der angefochtene Bescheid ist in Urschrift, Gleichschrift, Abschrift oder Kopie anzuschließen; der Tag seiner Zustellung ist anzugeben.
 
 ## § 83
@@ -731,7 +746,7 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 
 § 85. (1) Die Beschwerde hat keine aufschiebende Wirkung.
 (2) Der Verfassungsgerichtshof hat der Beschwerde auf Antrag des Beschwerdeführers mit Beschluß aufschiebende Wirkung zuzuerkennen, insoweit dem nicht zwingende öffentliche Interessen entgegenstehen und nach Abwägung aller berührten Interessen mit dem Vollzug oder mit der Ausübung der mit Bescheid eingeräumten Berechtigung durch einen Dritten für den Beschwerdeführer ein unverhältnismäßiger Nachteil verbunden wäre. Wenn sich die Voraussetzungen, die für die Entscheidung über die aufschiebende Wirkung der Beschwerde maßgebend waren, wesentlich geändert haben, ist auf Antrag des Beschwerdeführers, der Behörde (§ 83 Abs. 1) oder eines etwa sonst Beteiligten neu zu entscheiden.
-(3) Beschlüsse gemäß Abs. 2 sind dem Beschwerdeführer, der Behörde (§ 83 Abs. 1) und etwa sonst Beteiligten zuzustellen. Im Falle der Zuerkennung der aufschiebenden Wirkung hat die Behörde den Vollzug des angefochtenen Verwaltungsaktes aufzuschieben und die hiezu erforderlichen Vorkehrungen zu treffen; der durch den angefochtenen Bescheid Berechtigte darf die Berechtigung nicht ausüben.
+(3) Beschlüsse gemäß Abs. 2 sind dem Beschwerdeführer, der Behörde (§ 83 Abs. 1) und etwa sonst Beteiligten zuzustellen. Im Falle der Zuerkennung der aufschiebenden Wirkung hat die Behörde den Vollzug des angefochtenen Bescheides aufzuschieben und die hiezu erforderlichen Vorkehrungen zu treffen; der durch den angefochtenen Bescheid Berechtigte darf die Berechtigung nicht ausüben.
 (4) Wenn der Verfassungsgerichtshof nicht versammelt ist, so sind Beschlüsse gemäß Abs. 2 auf Antrag des Referenten vom Präsidenten des Verfassungsgerichtshofes zu fassen.
 
 ## § 86
@@ -742,7 +757,7 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40045960","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-§ 87. (1) Das Erkenntnis hat auszusprechen, ob eine Verletzung verfassungsgesetzlich gewährleisteter Rechte stattgefunden hat oder ob der Beschwerdeführer wegen Anwendung einer gesetzwidrigen Verordnung, eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt worden ist, und hat gegebenenfalls den angefochtenen Verwaltungsakt aufzuheben.
+§ 87. (1) Das Erkenntnis hat auszusprechen, ob der Beschwerdeführer durch den angefochtenen Bescheid in einem verfassungsgesetzlich gewährleisteten Recht oder wegen Anwendung einer gesetzwidrigen Verordnung, einer gesetzwidrigen Kundmachung über die Wiederverlautbarung eines Gesetzes (Staatsvertrages), eines verfassungswidrigen Gesetzes oder eines rechtswidrigen Staatsvertrages in seinen Rechten verletzt worden ist, und bejahendenfalls den angefochtenen Bescheid aufzuheben.
 (2) Wenn der Verfassungsgerichtshof einer Beschwerde stattgegeben hat, sind die Verwaltungsbehörden verpflichtet, in dem betreffenden Fall mit den ihnen zu Gebote stehenden rechtlichen Mitteln unverzüglich den der Rechtsanschauung des Verfassungsgerichtshofes entsprechenden Rechtszustand herzustellen.
 (3) Lehnt der Verfassungsgerichtshof die Behandlung einer Beschwerde ab oder weist er die Beschwerde ab, so hat, wenn bis dahin ein darauf abzielender Antrag des Beschwerdeführers gestellt worden ist, der Verfassungsgerichtshof, wenn dieser Antrag innerhalb von zwei Wochen nach Zustellung der Entscheidung des Verfassungsgerichtshofes gestellt wird, der Referent, auszusprechen, daß die Beschwerde gemäß Art. 144 Abs. 3 B-VG dem Verwaltungsgerichtshof abgetreten wird. Ein solcher Ausspruch hat nicht zu erfolgen, wenn es sich um einen Fall handelt, der nach Art. 133 B-VG von der Zuständigkeit des Verwaltungsgerichtshofes ausgeschlossen ist.
 
@@ -754,9 +769,39 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 ## § 89
 <!-- {"label":"§ 89","id":"NOR40045961","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-**Dritter Abschnitt**
-**Schlußbestimmungen**
-§ 89. (1) § 5h in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 tritt mit 1. Juli 1993 in Kraft.
+**L. Bei Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft oder eines Landesvolksanwalts regeln (Art. 148f und Art. 148i Abs. 2 des Bundes-Verfassungsgesetzes)**
+§ 89. (1) Bei Meinungsverschiedenheiten zwischen der Volksanwaltschaft und der Bundesregierung oder einem Bundesminister über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft regeln, kann die Bundesregierung oder die Volksanwaltschaft den Antrag auf Entscheidung durch den Verfassungsgerichtshof stellen.
+(2) Der Antrag ist binnen der Frist von vier Wochen zu stellen. Diese Frist beginnt für die Bundesregierung mit Ablauf des Tages, an dem sie amtlich Kenntnis davon erhält, dass die Volksanwaltschaft ihre Zuständigkeit zu einer in Angriff genommenen oder von ihr beabsichtigten Amtshandlung entgegen dem Einspruch der Bundesregierung oder des zuständigen Bundesministers für sich in Anspruch nimmt und auf der Fortsetzung der begonnenen oder auf dem Vollzug der beabsichtigten Amtshandlung besteht; für die Volksanwaltschaft beginnt die Frist mit Ablauf des Tages, an dem sie amtlich Kenntnis von der endgültigen ablehnenden Stellungnahme der Bundesregierung erhält oder an dem sie am Vollzug der strittigen Amtshandlung mit Kenntnis der Bundesregierung behindert wird.
+(3) Die antragstellende Bundesregierung hat den Antrag sofort der Volksanwaltschaft mitzuteilen, die antragstellende Volksanwaltschaft der Bundesregierung.
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR40045962","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+
+§ 90. Die Anrufung des Verfassungsgerichtshofes hat den Aufschub oder die Unterbrechung der Amtshandlung der Volksanwaltschaft bis zur Entscheidung durch den Verfassungsgerichtshof zur Folge.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR40045963","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+
+§ 91. Parteien des Verfahrens sind die Bundesregierung und die Volksanwaltschaft.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR40045964","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+
+§ 92. Das Erkenntnis des Verfassungsgerichtshofes ist tunlichst binnen sechs Monaten nach Einlangen des Antrages zu fällen und sowohl der Bundesregierung als auch der Volksanwaltschaft zuzustellen.
+
+## § 93
+<!-- {"label":"§ 93","id":"NOR40045965","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+
+§ 93. Die vorstehenden Bestimmungen sind sinngemäß anzuwenden auf Verfahren bei Meinungsverschiedenheiten
+- 1. zwischen der Volksanwaltschaft und einer Landesregierung oder einem Mitglied der Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit der Volksanwaltschaft regeln (Art. 148f B-VG);
+- 2. zwischen einem Landesvolksanwalt und der Landesregierung oder einem Mitglied der Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Landesvolksanwalts regeln (Art. 148i Abs. 2 B-VG).
+
+## § 94
+<!-- {"label":"§ 94","id":"NOR40045966","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+
+**3. Teil**
+**Schlussbestimmungen**
+§ 94. (1) § 5h in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 tritt mit 1. Juli 1993 in Kraft.
 (2) § 5e und § 5h in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 treten mit 1. Jänner 1995 in Kraft.
 (3) § 5e in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 tritt mit 1. Mai 1995 in Kraft.
 (4) § 5e Abs. 2 und § 5h Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 820/1995 treten mit 1. Jänner 1996 in Kraft.
@@ -776,16 +821,17 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 (14) Der Titel und die §§ 17a, 28 Abs. 1 und 2 und 91 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
 (15) § 7 Abs. 2 lit. a, § 13, die Überschrift zu den §§ 37 bis 41, § 71 Abs. 4, § 71a Abs. 5, § 72 Abs. 3, § 74 Abs. 5, § 80 Abs. 2 und 3, § 82 Abs. 3 und § 90 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2002 treten mit 1. Oktober 2002 in Kraft.
 (16) § 5b Abs. 2 und § 5h Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Jänner 2004 in Kraft.
+(17) Die Überschrift zum 1. Teil (zum bisherigen Ersten Abschnitt), § 5a Abs. 2, § 7 Abs. 2 lit. a, § 12, die Überschriften zum 2. Teil (zum bisherigen Zweiten Abschnitt) und zu dessen 1. Hauptstück (zu den §§ 15 bis 36), § 17 Abs. 2, § 19 Abs. 1 und Abs. 4 Z 3, § 22, § 24 Abs. 1 bis 3, § 28 Abs. 4, § 36, die Überschriften zum 2. Hauptstück (zu den §§ 36a bis 88) und zu dessen Abschnitt A, § 36c Abs. 2, § 36d, die Überschrift zu Abschnitt B, § 37, die Überschrift zu Abschnitt E, § 57 Abs. 2 bis 4, § 58 Abs. 1, § 60 Abs. 1, der neu eingefügte Abschnitt F samt Überschrift, die Überschrift zu Abschnitt G (zum bisherigen Abschnitt F), § 62 Abs. 3 und 4, § 63 Abs. 1, die Überschrift zu Abschnitt H (zum bisherigen Abschnitt G), § 66 Einleitung und Z 1, die Überschriften zu den Abschnitten I und J (zu den bisherigen Abschnitten H und I), § 67 Abs. 1 erster Satz, § 70 Abs. 5 letzter Satz, § 71a Abs. 1, die Überschrift zu Abschnitt K (zum bisherigen Abschnitt J), § 82 Abs. 1 und 2, § 85 Abs. 3, § 87 Abs. 1, der neu eingefügte Abschnitt L samt Überschrift, die Überschrift zum 3. Teil (zum bisherigen Dritten Abschnitt), die Paragraphenbezeichnungen der §§ 94 bis 96 (der bisherigen §§ 89 bis 91) sowie die sonstigen Überschriften und Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2003 treten mit 1. Jänner 2004 in Kraft. Zugleich tritt § 36g außer Kraft.
 
-## § 90
-<!-- {"label":"§ 90","id":"NOR40045962","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+## § 95
+<!-- {"label":"§ 95","id":"NOR40045967","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-§ 90. Soweit in den vorstehenden Bestimmungen nichts anderes vorgesehen ist, ist mit der Vollziehung dieses Bundesgesetzes der Präsident des Verfassungsgerichtshofes betraut.
+§ 95. Soweit in den vorstehenden Bestimmungen nichts anderes vorgesehen ist, ist mit der Vollziehung dieses Bundesgesetzes der Präsident des Verfassungsgerichtshofes betraut.
 
-## § 91
-<!-- {"label":"§ 91","id":"NOR40045963","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+## § 96
+<!-- {"label":"§ 96","id":"NOR40045968","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-§ 91. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+§ 96. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160057","since":"1991-01-01"} -->
