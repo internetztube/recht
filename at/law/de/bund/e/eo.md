@@ -610,6 +610,17 @@ Versteigerung von Liegenschaftsantheilen.
 §. 238.
 Soweit das Gesetz nicht unterscheidet, sind dessen Bestimmungen über die Versteigerung von Liegenschaften auch auf die Versteigerung von einzelnen Liegenschaftsantheilen zu beziehen, auf welche Execution geführt wird.
 
+## § 240
+<!-- {"label":"§ 240","id":"NOR12021163","since":"1975-10-01"} -->
+
+**Vierte Abtheilung.**
+**Besondere Bestimmungen über die Execution auf Gegenstände des Bergwerkseigenthums.**
+**Zwangsverwaltung.**
+**§. 240.**
+(1) Wenn auf den Antheil eines Bergwerkes Execution durch Zwangsverwaltung geführt wird, kann der von den Theilhabern des Bergbaues bestellte gemeinschaftliche Bevollmächtigte (§ 166 Berggesetz 1975) zum Verwalter ernannt werden. Wenn im einzelnen Falle mit Rücksicht auf die Person dieses Bevollmächtigten wichtige Bedenken dagegen bestehen, sind vor Ernennung des Verwalters sämmtliche Theilhaber des Bergbaues einzuvernehmen.
+(2) Der vom Executionsgerichte sodann ernannte Verwalter hat auch für die anderen Theilhaber des Bergbaues und als deren Bevollmächtigter die Verwaltung zu besorgen, und es tritt für die Dauer der Zwangsverwaltung die Vollmacht des von den Theilhabern früher bestellten gemeinschaftlichen Bevollmächtigten außer Wirksamkeit. Ein solcher Verwalter ist kraft seiner Bestellung zu allen Rechtsgeschäften und Rechtshandlungen befugt, zu deren Vornahme der Besitz einer Vollmacht nach § 166 Berggesetz 1975 berechtigt.
+(3) Von der Ernennung des Zwangsverwalters hat das Executionsgericht der zuständigen Berghauptmannschaft von amtswegen Mittheilung zu machen.
+
 ## § 241
 <!-- {"label":"§ 241","id":"NOR12021164","since":"1898-01-01"} -->
 
