@@ -32,8 +32,9 @@ Aufnahmeerfordernisse
 - 1. die österreichische Staatsbürgerschaft;
 - 2. die volle Handlungsfähigkeit;
 - 3. die uneingeschränkte persönliche, geistige und fachliche Eignung sowie die körperliche Eignung für den Richterberuf;
-  - 4. a) die Zurücklegung des rechtswissenschaftlichen Diplomstudiums nach dem Bundesgesetz über die Studien an den Universitäten, BGBl. I Nr. 48/1997, oder nach dem Bundesgesetz über das Studium der Rechtswissenschaften, BGBl. Nr. 140/1978, und der auf Grund dieses Studiums erlangte akademische Grad eines Magisters der Rechtswissenschaften oder
-  - b) die Zurücklegung der rechts- und staatswissenschaftlichen Studien nach der juristischen Studien- und Staatsprüfungsordnung, StGBl. Nr. 164/1945,
+  - 4. a) die Zurücklegung des rechtswissenschaftlichen Magister- oder Diplomstudiums nach dem Universitätsgesetz 2002, BGBl. I Nr. 120/2002, und der auf Grund dieses Studiums erlangte akademische Grad eines Magisters der Rechtswissenschaften oder
+  - b) die Zurücklegung des rechtswissenschaftlichen Diplomstudiums nach dem Bundesgesetz über die Studien an den Universitäten, BGBl. I Nr. 48/1997, oder nach dem Bundesgesetz über das Studium der Rechtswissenschaften, BGBl. Nr. 140/1978, und der auf Grund dieses Studiums erlangte akademische Grad eines Magisters der Rechtswissenschaften oder
+  - c) die Zurücklegung der rechts- und staatswissenschaftlichen Studien nach der juristischen Studien- und Staatsprüfungsordnung, StGBl. Nr. 164/1945,
 und
 - 5. eine Gerichtspraxis als Rechtspraktikant in der Dauer von neun Monaten.
 (2) Vom Erfordernis einer Gerichtspraxis kann bei einem Aufnahmewerber, der als Rechtspfleger tätig war, teilweise abgesehen werden. Das Ausmaß der Nachsicht hat sich nach dem Verwendungserfolg, dem Arbeitsgebiet und der Dauer der bisherigen Rechtspflegertätigkeit zu richten.
@@ -844,15 +845,15 @@ Wien ............................................ 927,2 €,
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40060470","since":"2004-01-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Personalverzeichnis
-§ 69. (1) Für die Richter im Bereich einer Dienstbehörde erster Instanz ist jährlich mit 1. Jänner ein Personalverzeichnis anzulegen.
+**Personalverzeichnis**
+§69. (1) Für die Richter im Bereich einer Dienstbehörde erster Instanz ist jährlich mit 1.Jänner ein Personalverzeichnis anzulegen.
 (2) Die Richter sind nach Planstellen getrennt anzuführen. Folgende Personaldaten sind anzugeben:
 - 1. Name und Geburtsdatum,
 - 2. Vorrückungsstichtag,
 - 3. Gehaltsstufe und Tag der Vorrückung in die nächsthöhere Gehaltsstufe oder der Erlangung der Dienstalterszulage,
 - 4. Dienststelle und Wirksamkeitstermin der Ernennung zu dieser Dienststelle,
 - 5. Wirksamkeitstermin der Ernennung auf die Planstelle,
-- 6. Dauer der Gerichtspraxis und Vordienstzeiten im Bundesdienst, für die ein abgeschlossenes Hochschulstudium Voraussetzung war,
+- 6. Dauer der Gerichtspraxis und Vordienstzeiten im Bundesdienst, für die ein abgeschlossenes Universitätsstudium Voraussetzung war,
 - 7. Ehrenzeichen und Berufstitel, die vom Bundespräsidenten verliehen worden sind.
 (3) Jeder Richter ist berechtigt, das für den Bereich seiner Dienstbehörde angelegte Verzeichnis einzusehen. Auf sein Verlangen ist ihm eine Ausfertigung des Personalverzeichnisses gegen Kostenersatz zu überlassen. Den Mitgliedern der Personalsenate und den ständig mit Personalangelegenheiten der Richter befaßten Bediensteten ist das Personalverzeichnis unentgeltlich beizustellen.
 
