@@ -1422,7 +1422,7 @@ Die Bestätigung ist zu versagen:
 §154.
 Die Bestätigung kann versagt werden:
 - 1. wenn die dem Gemeinschuldner im Ausgleich gewährten Begünstigungen in Widerspruch mit dessen Verhältnissen stehen oder wenn der Ausgleich dem gemeinsamen Interesse der Konkursgläubiger widerspricht;
-- 2. wenn die Konkursgläubiger weniger als 30 vom Hundert ihrer Forderungen erhalten und dieses Ergebnis darauf zurückzuführen ist, daß der Gemeinschuldner seinen Vermögensverfall durch Unredlichkeit, Leichtsinn oder übermäßigen Aufwand für seine Lebenshaltung verursacht oder beschleunigt hat oder daß er die Anmeldung des Konkurses verzögert hat.
+- 2. wenn die Konkursgläubiger weniger als 30% ihrer Forderungen in zwei Jahren oder weniger als 40% ihrer Forderungen in einer längeren Frist erhalten und dieses Ergebnis darauf zurückzuführen ist, daß der Gemeinschuldner seinen Vermögensverfall durch Unredlichkeit, Leichtsinn oder übermäßigen Aufwand für seine Lebenshaltung verursacht oder beschleunigt hat oder daß er die Anmeldung des Konkurses verzögert hat.
 
 ## § 155
 <!-- {"label":"§ 155","id":"NOR12023398","since":"1983-01-01","amended_by":"BGBl. Nr. 370/1982"} -->
