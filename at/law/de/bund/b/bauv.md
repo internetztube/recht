@@ -99,7 +99,7 @@ Eignung der Arbeitnehmer
 (7) Soweit es sich um Bauarbeiten handelt, die der Aufsicht der Verkehrs-Arbeitsinspektion unterliegen, ist die Ermächtigung gemäß Abs. 6 Z 2 vom Bundesminister für öffentliche Wirtschaft und Verkehr zu erteilen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12108436","since":"1995-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40008102","since":"2000-07-01","amended_by":"BGBl. II Nr. 164/2000"} -->
 
 Arbeitsplätze und Verkehrswege
 § 6. (1) Arbeitsplätze und die Zugänge zu diesen sowie sonstige Verkehrswege im Bereich der Baustelle sind ordnungsgemäß anzulegen und in einem solchen Zustand zu erhalten. Arbeitsplätze und Verkehrswege sind von Hindernissen und Abfällen freizuhalten. Sie müssen gegen herabfallende Gegenstände geschützt sein. Lagerungen sind nur soweit zulässig, als dadurch der für die Ausführung der Arbeiten unter Bedachtnahme auf die Grundsätze der Ergonomie erforderliche Raum und die für den Verkehr erforderliche Breite der Verkehrswege nicht beeinträchtigt werden.
@@ -110,7 +110,7 @@ Arbeitsplätze und Verkehrswege
 (6) Es ist dafür zu sorgen, daß alle Arbeitsplätze bei Gefahr schnell und sicher verlassen werden können. Fluchtwege und Ausgänge müssen in ausreichender Anzahl und in geeigneter Anordnung und Größe vorhanden sein. Fluchtwege und Notausgänge sind erforderlichenfalls entsprechend zu kennzeichnen.
 (7) Zum Erreichen von schwer zugänglichen Arbeitsplätzen und zur Durchführung von Arbeiten an diesen Plätzen müssen geeignete Einrichtungen verwendet werden, wie Arbeitskörbe, Hubarbeitsbühnen, mechanische Leitern, fahrbare Arbeitssitze oder Anlegeleitern. Wenn in exponierten Lagen ein Einsatz solcher Einrichtungen nur mit unverhältnismäßig hohem Aufwand möglich wäre, wie bei Felsputzarbeiten, dürfen anstelle dieser Einrichtungen geeignete Sicherheitsgeschirre (§ 30) verwendet werden.
 (8) An Arbeitssitzen müssen Einrichtungen vorhanden sein, die ein Herausfallen des Benützers aus dem Arbeitssitz verhindern. Es müssen Befestigungsvorrichtungen zum Einhängen von Sicherheitsgürteln oder Sicherheitsgeschirren angebracht sein. Arbeitssitze, die dazu bestimmt sind, auch entlang von Wänden bewegt zu werden, müssen so gestaltet sein, daß ein gefahrloses Bewegen möglich ist und Quetschstellen für die Beine vermieden werden.
-(9) Das Befördern von Arbeitnehmern auf Betriebsmitteln, die zum Heben oder Bewegen von Lasten bestimmt sind und die über keine gesicherten Einrichtungen zur Personenbeförderung verfügen, ist nicht zulässig.
+(9) (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12108437","since":"1995-01-01"} -->
@@ -211,19 +211,14 @@ andere Maßnahmen festzulegen, die den Schutz der Arbeitnehmer sicherstellen.
 (6) Schüttgüter dürfen, sofern ein Abrutschen nicht durch andere geeignete Maßnahmen verhindert ist, nur unter Einhaltung des dem Schüttgut entsprechenden Böschungswinkels gelagert werden. Das Abtragen hat unter Einhaltung dieses Böschungswinkels zu erfolgen. Das Unterhöhlen von solchen Lagerungen ist verboten.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12108446","since":"1995-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40008103","since":"2000-07-01","amended_by":"BGBl. II Nr. 164/2000"} -->
 
-Transport-, Be- und Entladen
-§ 16. (1) Materialien und Geräte sind so auf- und abzuladen und zu transportieren, daß durch Herabfallen, Abrutschen, Umfallen oder Wegrollen Arbeitnehmer nicht gefährdet werden.
-(2) Das Ladegut muß auf Fahrzeugen möglichst gleichmäßig verteilt und gegen Verrutschen, Umfallen und Abrollen in geeigneter Weise gesichert sein. Erforderlichenfalls sind zweckentsprechende Unterlagen zu verwenden. Das Ladegut darf auf Fahrzeugen nur so hoch aufgeschichtet werden, daß unter Berücksichtigung von Fahrbahn- oder Geländeverhältnissen die Standsicherheit des Fahrzeuges und des Ladegutes nicht beeinträchtigt wird. Fahrzeuge dürfen nicht über ihre zulässige Tragfähigkeit belastet werden.
+**Transport-, Be- und Entladen**
+§ 16. (Anm.: Abs. 1 und 2 aufgehoben durch BGBl. II Nr. 164/2000)
 (3) Vor dem Transport verpackter Materialien, insbesondere von durch Schrumpffolien oder Bänder zusammengehaltenen, ist der Zustand der Verpackung zu prüfen. Erforderlichenfalls ist durch zusätzliche Maßnahmen eine Gefährdung der Arbeitnehmer beim Transport zu verhindern.
-(4) Werden Fahrzeuge während des Stillstandes be- oder entladen, sind sie gegen Umkippen und Wegrollen zu sichern. Vor dem Ingangsetzen von Fahrzeugen hat sich der Lenker zu vergewissern, daß angelegte Ladevorrichtungen entfernt wurden. Auf ebenen Flächen darf, wenn die Arbeitsvorgänge dies erfordern, eine Be- oder Entladung von Fahrzeugen auch während einer langsamen Bewegung des Fahrzeuges erfolgen, wenn
-- 1. die Fahrgeschwindigkeit der Tätigkeit angepaßt ist,
-- 2. die mit den Ladearbeiten beschäftigten Arbeitnehmer nicht gefährdet werden und
-- 3. der Arbeitsbereich durch den Fahrer oder einen Warnposten ständig überwacht wird.
+(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 164/2000)
 (5) Das Abwerfen von Gegenständen und Materialien ist nur gestattet, wenn der hiedurch gefährdete Bereich durch Warnposten oder sonst in zuverlässiger Weise gesichert ist. Mit dem Abwerfen darf erst begonnen werden, nachdem der Abwerfende sich selbst überzeugt oder der Warnposten durch ein gut wahrnehmbares und vorher vereinbartes Zeichen bekanntgegeben hat, daß der gefährdete Bereich gesichert ist. Warnposten haben sich nur der Sicherung des gefährdeten Bereiches zu widmen, sie dürfen nicht gleichzeitig mit anderen Verrichtungen beschäftigt werden.
-(6) Materialrutschen müssen so eingerichtet sein und benützt werden, daß Arbeitnehmer nicht gefährdet werden können. Materialien dürfen vom Auslauf der Rutschen nur mit geeigneten Werkzeugen entfernt werden. Eine belästigende Staubentwicklung muß durch geeignete Maßnahmen vermieden sein.
-(7) Bei Kranen und Baggern im Hebeeinsatz ist das Hinwegführen der Last über Personen möglichst zu vermeiden. Im übrigen ist der Aufenthalt von Personen in Gefahrenbereichen, wie unter Lasten oder auf hängenden Lasten, unter Ladevorrichtungen sowie zwischen Gleitschienen und Gleitpfosten, verboten.
+(Anm.: Abs. 6 und 7 aufgehoben durch BGBl. II Nr. 164/2000)
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12108447","since":"1995-01-01"} -->
@@ -913,78 +908,8 @@ Konsolgerüste
 §73. (1) Behelfsgerüste sind Gerüste, bei denen als Steher Stehleitern verwendet werden.
 (2) Abweichend von §§57 Abs.2 und 3 und 58 Abs.2 darf als Gerüstbelag nur ein Pfosten verwendet werden, der mindestens 25 cm breit ist. Der Gerüstbelag darf nicht höher als 2,00 m über der Aufstandsfläche und nicht höher als auf der dritten Leitersprosse von oben liegen. Für die als Steher eingesetzten Stehleitern gilt §77 Abs.1.
 
-## § 74
-<!-- {"label":"§ 74","id":"NOR12108504","since":"1995-01-01"} -->
-
-**8. ABSCHNITT**
-**Leitern, Laufbrücken, Lauftreppen**
-**Allgemeine Bestimmungen über Leitern**
-§ 74. (1) Leitern müssen derart beschaffen und aufgestellt sein, daß sie gegen Abgleiten, Verkanten und gegen zu starkes Durchbiegen gesichert sind.
-(2) Sprossen und Stufen von Leitern müssen trittsicher und in die Leiterholme unbeweglich eingefügt sein. Der Abstand der Sprossen oder Stufen voneinander muß gleich groß sein, er darf nicht mehr als 30 cm betragen. Aufgenagelte Stangen, Bretter oder Latten sind als Sprossen und Stufen unzulässig. Leitersprossen dürfen nicht durch Einschieben von Rundeisen ersetzt werden. Der lichte Abstand der Holme muß mindestens 30 cm betragen. Das Verlängern von Leitern durch Annageln von Latten an Holmen, das Ausbessern von Leitern durch Nageln sowie das Zusammensetzen von hiezu nicht bestimmten Teilen zu einer Leiter ist verboten.
-(3) Leitern müssen auf tragfähige Standflächen, erforderlichenfalls auf lastverteilende Unterlagen aufgestellt werden. Bei Leitern, die im Verkehrsbereich von Fahrzeugen oder Hebezeugen sowie im Öffnungsbereich von Fenstern oder Türen aufgestellt sind, müssen Vorkehrungen gegen ein Anstoßen an die Leitern getroffen werden, wie Absperrungen oder Aufstellen von Warnposten. Bei schlechter Sicht oder bei Dunkelheit müssen die Leitern durch eine deutlich sichtbare Warnbeleuchtung gekennzeichnet werden.
-(4) Von Leitern aus dürfen nur Arbeiten durchgeführt werden, bei denen das Mitführen von Werkzeugen und Material nur in geringem Umfang notwendig ist.
-(5) Bei Wind, der die Standsicherheit der Leiter beeinträchtigt oder eine Gefährdung von Arbeitnehmern mit sich bringt, dürfen Leitern nicht benützt werden.
-(6) Leitern sind vor schädigenden Einwirkungen sowie vor Beschädigung geschützt aufzubewahren.
-(7) Leitern dürfen nicht als waagrechte Gerüstträger, als Unterlagen für Gerüstbeläge, als Laufgänge, Lauftreppen und Laufbrücken verwendet werden, soweit sie nicht hiefür gebaut sind.
-(8) Gerüstleitern und Dachleitern dürfen nicht als Aufstiegsleitern benützt werden.
-
-## § 75
-<!-- {"label":"§ 75","id":"NOR12108505","since":"1995-01-01"} -->
-
-Festverlegte Leitern
-§ 75. (1) Festverlegte Leitern müssen um mindestens 1,00 m über die Ein- oder Ausstiegsstelle hinausragen, wenn nicht eine andere Vorrichtung ausreichend Gelegenheit zum Anhalten bietet.
-(2) Festverlegte Leitern von mehr als 5,00 m Länge, deren Lage von der Lotrechten um nicht mehr als 15 Grad abweicht, müssen ab einer Höhe von 3,00 m eine durchlaufende Rückensicherung besitzen (Leiterkorb). Ist infolge der Lage der Leiter ein Absturz über einen Höhenunterschied von mehr als 5,00 m möglich, ist bereits ab 2,00 m Höhe eine Rückensicherung erforderlich. Besteht zwischen Rückensicherung und dem Geländer des Standplatzes die Möglichkeit, beim Sturz von der Leiter mehr als 5,00 m seitlich über das Geländer hinaus abzustürzen, muß eine Sicherung gegen Absturz angebracht sein. Rückensicherungen müssen eine Schlupfweite von 60 cm bis 75 cm haben und zumindest aus einem Querring bei jeder fünften Sprosse und mindestens drei durchgehenden vertikal verlaufenden Stäben bestehen.
-(3) Festverlegte Leitern müssen in Abständen von höchstens 10,00 m durch Plattformen unterteilt sein.
-(4) Anstelle der Rückensicherung nach Abs. 2 kann auch eine andere geeignete Einrichtung als Schutz gegen Absturz, wie ein Steigschutz, verwendet werden.
-
-## § 76
-<!-- {"label":"§ 76","id":"NOR12108506","since":"1995-01-01"} -->
-
-Anlegeleitern
-§ 76. (1) Einteilige Sprossenanlegeleitern mit einer Länge von mehr als 8,00 m und einteilige Stufenanlegeleitern mit einer Länge von mehr als 4,00 m dürfen nicht verwendet werden.
-(2) Die Schrägstellung von Anlegeleitern darf nicht flacher als 3 : 1 und nicht steiler als 4 : 1 sein. Das Anlehnen von Leitern an Stützpunkte, die keine ausreichende Standsicherheit der Leitern gewährleisten, ist unzulässig. Anlegeleitern müssen um mindestens 1,00 m über die Ein- oder Ausstiegsstelle hinausragen, wenn nicht eine andere Vorrichtung ausreichend Gelegenheit zum Anhalten bietet. Anlegeleitern, die bei Gerüsten verwendet werden, müssen an diesen gut befestigt und so aufgestellt sein, daß von der Austrittssprosse ein sicherer Standort leicht erreicht werden kann.
-(3) Leitergänge müssen derart gegeneinander versetzt angebracht sein, daß herabfallende Gegenstände den darunterliegenden Leitergang nicht treffen können. Befindet sich unter Leitergängen ein Durchgang oder eine Arbeitsstelle, muß eine ausreichende Sicherung gegen herabfallende Gegenstände angebracht sein.
-(4) Liegt der Standplatz auf der Anlegeleiter höher als 5,00 m über der Aufstandsfläche, dürfen nur kurzfristige Arbeiten im Greifraum durchgeführt werden, wie das Beheben von Putzschäden, einfache Montage- und Installationsarbeiten oder das Ausbessern von Anstrichen. Diese Arbeiten dürfen nur von unterwiesenen, erfahrenen und körperlich geeigneten Arbeitnehmern und bei günstigen Witterungsverhältnissen durchgeführt werden.
-(5) Werden Anlegeleitern als Verkehrswege benützt und besteht die Gefahr eines Absturzes über mehr als 5,00 m, sind als Sicherungen Seitenwehren, eine Rückensicherung nach § 75 Abs. 2 oder eine andere Einrichtung nach § 75 Abs. 4 anzubringen.
-
-## § 77
-<!-- {"label":"§ 77","id":"NOR12108507","since":"1995-01-01"} -->
-
-Stehleitern
-§ 77. (1) Stehleitern müssen eine geeignete Sicherung gegen Auseinandergleiten der Leiterschenkel haben. Bei Sprossenstehleitern aus Holz muß unter den dritten Sprossen von oben und, sofern solche Leitern zehn oder mehr Sprossen haben, auch unter den zweiten Sprossen von unten je ein sicher befestigter Rundstahl als Holmbindung eingezogen sein. Oberhalb der Gelenke von Stehleitern dürfen sich keine Widerlager bilden können.
-(2) Stehleitern dürfen als Anlegeleitern nur verwendet werden, wenn sie aufgrund konstruktiver Einrichtungen hiefür geeignet sind.
-(3) Ein Übersteigen von Stehleitern auf andere Standplätze oder Einrichtungen ist nicht zulässig, sofern die Leiter nicht gegen Kippen und Wegrutschen gesichert ist. Erfolgt ein Übersteigen zu höher gelegenen Standplätzen, muß eine geeignete höher gelegene Anhaltemöglichkeit vorhanden sein.
-(4) Liegt der Standplatz auf der Stehleiter höher als 3,00 m über der Aufstandsfläche, dürfen nur kurzfristige Arbeiten im Greifraum durchgeführt werden, wie das Beheben von Putzschäden, einfache Montage- und Installationsarbeiten oder das Ausbessern von Anstrichen. Diese Arbeiten dürfen nur von unterwiesenen, erfahrenen und körperlich geeigneten Arbeitnehmern und bei günstigen Witterungsverhältnissen durchgeführt werden.
-
-## § 78
-<!-- {"label":"§ 78","id":"NOR12108508","since":"1995-01-01"} -->
-
-Mehrzweckleitern
-§ 78. Für Mehrzweckleitern gelten die Bestimmungen jener Leiterarten, an deren Stelle sie verwendet werden, sinngemäß.
-
-## § 79
-<!-- {"label":"§ 79","id":"NOR12108509","since":"1995-01-01"} -->
-
-Mechanische Leitern
-§ 79. (1) Mechanische Leitern sind fahrbare freistehend verwendbare Schiebeleitern oder Schiebedrehleitern mit oder ohne Arbeitskorb, die hand- oder kraftbetrieben aufgerichtet, gedreht oder ausgeschoben werden.
-(2) Mechanische Leitern dürfen nur unter Anleitung einer fachkundigen Person auf- und abgebaut sowie benützt werden. Mechanische Leitern dürfen nur von Personen bedient werden, die mit deren Bedienungsweise vertraut sind.
-(3) Mechanische Leitern müssen gegen gefahrbringendes Schwanken gesichert sein. Sie dürfen erst bestiegen werden, wenn sie standsicher aufgestellt und die Feststellvorrichtungen für die aufgerichtete Leiter und die ausgefahrene Leiterteile wirksam sind.
-(4) Mechanische Leitern dürfen nicht verfahren, geschwenkt, aus- oder eingezogen werden, solange sich Arbeitnehmer auf der Leiter befinden. Dies gilt nicht für den Aufenthalt von Personen in Arbeitskörben von mechanischen Leitern, sofern die Leitern nur geschwenkt, ausgeschoben oder eingezogen werden.
-(5) Mechanische Leitern sind vor ihrer erstmaligen Benützung und nach Instandsetzung einer Abnahmeprüfung sowie mindestens einmal jährlich einer wiederkehrenden Prüfung zu unterziehen. Bei kraftbetriebenen mechanischen Leitern und bei mechanischen Leitern mit Arbeitskörben sind Abnahmeprüfungen gemäß § 151 Abs. 3 sowie wiederkehrende Prüfungen gemäß § 151 Abs. 5, bei sonstigen mechanischen Leitern gemäß § 151 Abs. 4 und 6 durchzuführen. Über diese Prüfungen sind Vormerke zu führen.
-(6) Mechanische Leitern müssen die für den sicheren Betrieb erforderlichen Anzeigevorrichtungen, wie Neigungsmesser, und Einrichtungen zur ausreichenden Entlastung der Achsfederung und der Luftbereifung sowie zum Ausgleich von Geländeunebenheiten haben.
-(7) Mechanische Leitern, die nicht mit Arbeitskörben ausgerüstet sind, müssen eine entsprechende Standfläche oder mindestens eine Standstufe und eine Rückensicherung haben.
-
-## § 80
-<!-- {"label":"§ 80","id":"NOR12108510","since":"1995-01-01"} -->
-
-Strickleitern
-§ 80. (1) Strickleitern dürfen nur benutzt werden, wenn andere Steigeinrichtungen nicht verwendet werden können. Sie sind vor jeder Verwendung auf einwandfreien Zustand zu prüfen, wobei insbesondere auf die sichere Befestigung der Leitersprossen zu achten ist. Leitersprossen müssen so befestigt sein, daß ein Herausrutschen der Sprossen aus dem Holm, ein Drehen der Sprossen in den Holmen und ein Verschieben der Sprossen entlang der Holme verhindert ist.
-(2) Strickleitern müssen sicher befestigt sein. Durch geeignete Maßnahmen muß ein gefahrbringendes Verdrehen der Leiter verhindert werden.
-(3) Von Strickleitern aus dürfen nur leichte Arbeiten von kurzer Dauer ausgeführt werden. Von Strickleitern aus darf in Silos oder Bunkern nur gearbeitet werden, wenn diese entleert sind.
-(4) Beim Begehen von Strickleitern sowie beim Arbeiten von Strickleitern aus haben sich die Arbeitnehmer mit einem Sicherheitsgeschirr, wobei das Sicherungsseil nicht an der Strickleiter befestigt sein darf, zu sichern. Auf einer Strickleiter darf sich jeweils nur ein Arbeitnehmer befinden. Der Arbeitnehmer muß in dem Zeitraum, während dem er von der Strickleiter aus arbeitet, von einer zweiten Person überwacht werden.
-
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12108511","since":"1995-01-01"} -->
+<!-- {"label":"§ 81","id":"NOR40193922","since":"2000-07-01"} -->
 
 **Laufbrücken, Lauftreppen**
 § 81. (1) Laufbrücken und Lauftreppen müssen mindestens 80 cm breit, falls sie zum Transport von Material befahren werden sollen, mindestens 1,25 m breit sein. Sie müssen sicher befestigt sein und einen dicht verlegten Belag haben, der zumindest den Anforderungen an Gerüstlagen (§ 57) entspricht.
@@ -1656,71 +1581,8 @@ Prüfung von Flüssiggasanlagen
 § 133. (1) Flüssiggasanlagen sind auf jeder Baustelle vor ihrer ersten Inbetriebnahme von einer fachkundigen Person auf ihren ordnungsgemäßen Zustand, insbesondere auf Dichtheit der Anlage und richtige Wirkungsweise der Sicherheitseinrichtungen zu prüfen. Flüssiggasanlagen sind in den erforderlichen regelmäßigen Zeitabständen, mindestens aber einmal jährlich einer wiederkehrenden Prüfung (§ 151 Abs. 6) zu unterziehen. Über die Prüfungen sind Vormerke zu führen.
 (2) Anlagenteile, die einem Verschleiß oder der Alterung unterliegen, wie Absperreinrichtungen, Druckregler, Leckgas- oder Schlauchbruchsicherungen, sind laufend zu warten und müssen vor einem Wiedereinbau fachgerecht instandgesetzt werden.
 
-## § 134
-<!-- {"label":"§ 134","id":"NOR12108564","since":"1995-01-01"} -->
-
-**20. ABSCHNITT**
-**Arbeiten mit Hebezeugen**
-**Allgemeines**
-§ 134. (1) Alle zum Heben und Senken von Lasten benützten Vorrichtungen und Lastaufnahme- und Anschlagmittel müssen den anerkannten Regeln der Technik entsprechen. Die zulässige Belastung und gegebenenfalls die Bedingungen, unter denen sie gilt, sowie gegebenenfalls die Eigenlast muß deutlich sichtbar auf diesen Vorrichtungen und Mitteln angegeben sein. Diese Vorrichtungen und Mittel dürfen über die zulässige Belastung hinaus nicht belastet werden.
-(2) Fördergefäße müssen mit den zugehörigen Seilen oder Ketten so verbunden sein, daß sie nur unter Anwendung besonderer Hilfsmittel gelöst werden können. Lasthaken müssen entweder als Sicherheitshaken ausgebildet sein oder eine solche Form haben, daß ein unbeabsichtigtes Lösen des Fördergefäßes oder der Last nicht erfolgen kann. Das Anschlagen von Lasten darf nur von nachweislich besonders unterwiesenen Arbeitnehmern vorgenommen werden, die mit diesen Arbeiten vertraut sind.
-(3) Sperrige Gegenstände sind so zu befördern, daß sie an Hindernissen nicht hängen bleiben und ein Herabfallen hintangehalten wird. Auf die Gefahr des Auspendelns oder Kippens der Last ist zu achten. Bei Gefahr durch Anstoßen oder Hängenbleiben sind längere Gegenstände unter Verwendung von Leitseilen zu befördern. Fördergefäße sind so zu beladen, daß das Fördergut nicht herausfallen kann. Durch geeignete Vorkehrungen ist zu verhindern, daß sich das Fördergefäß oder die Last bei der Beförderung verfangen kann.
-(4) Beim Betrieb von Kranen sind die in den anerkannten Regeln der Technik festgehaltenen Zeichen zu benützen. Für die Beförderung von Lasten durch sonstige Hebezeuge sind besondere, einheitliche Signale festzusetzen, die den bei der Beförderung Beschäftigten vertraut sein müssen. Kann vom Bedienungsplatz des Hebezeuges aus die Last nicht in allen Stellungen beobachtet werden, ist für eine geeignete Verständigung der mit der Beförderung Beschäftigten über die auszuführenden Bewegungen zu sorgen. Hiefür ist ein geeigneter und über den Arbeitsablauf besonders unterwiesener Arbeitnehmer als Einweiser einzusetzen.
-(5) Hebezeuge müssen, so lange an ihnen eine Last hängt, unter Aufsicht der Bedienungsperson stehen. Führerstände oder Bedienungsstände dürfen nicht verlassen werden, solange am Hebezeug eine Last hängt.
-(6) Seile aus Baumwolle dürfen als Anschlagmittel nicht verwendet werden. Als Anschlagmittel verwendete Seile, Ketten und Gurte sind in sicherer Weise zu verbinden, sie dürfen nicht geknotet werden. Zur Verbindung von Ketten sind die zugehörigen Verbindungsglieder zu verwenden, die Verbindung von Kettengliedern mittels Schrauben ist unzulässig. Die Verbindung von Drahtseilen muß durch Spleißung oder unter Verwendung von Preßhülsen erfolgen, die Verwendung von Backenzahnklemmen ist nur zur Augenausbildung oder für kurzzeitige Verwendung zulässig. Es dürfen nur Backenzahnklemmen, die nach dem Stand der Technik für besondere Verwendungszwecke vorgesehen sind, verwendet werden.
-(7) Lastaufnahme- und Anschlagmittel sowie sonstige zum Heben, Senken, Tragen oder Anhängen von Lasten verwendeten Mittel sind pfleglich zu behandeln. Sie sind gegen Witterungseinflüsse und Beschädigungen geschützt zu verwahren. Seile, Ketten und Gurte sind gegen Beschädigung an scharfen Kanten zu schützen.
-(8) Alle Lastaufnahme- und Anschlagmittel sind in den erforderlichen regelmäßigen Zeitabständen, mindestens aber einmal jährlich, durch eine fachkundige Person auf ihren betriebssicheren Zustand zu kontrollieren. Über diese Kontrollen sind Vormerke zu führen. Seile, Ketten und Gurte sind darüber hinaus vor der erstmaligen Verwendung einer Sichtkontrolle zu unterziehen.
-(9) Der Auf- und Abbau sowie der Betrieb und die Wartung von Hebezeugen hat nach den anerkannten Regeln der Technik, sowie nach den Betriebs- und Wartungsvorschriften des Herstellers zu erfolgen.
-
-## § 135
-<!-- {"label":"§ 135","id":"NOR12108565","since":"1995-01-01"} -->
-
-Krane, Winden, Hub- und Zuggeräte
-§ 135. (1) Krane, Winden, Hub- und Zuggeräte sind unter Aufsicht einer fachkundigen Person und unter Beachtung der jeweils notwendigen Sicherungsmaßnahmen aufzustellen und abzutragen. Krane und Winden sind auf tragfähigem Unterbau oder Untergrund standsicher aufzustellen und so zu verwenden, daß ihre Standsicherheit gewahrt bleibt.
-(2) Hohe Krane, wie Turmdrehkrane, Kabelkrane und soweit als möglich Autokrane, sind mit einer wirksamen Blitzschutzerdung zu versehen.
-(3) Bei Derrick- und Kabelkranen müssen die Maste gegen Verschieben und Ausheben gesichert sein. Auf eine sichere Abspannung der Standmasten ist besonders zu achten. Die Spannseile müssen in sicherer Weise verankert sein. Die Abspannung ist nach Bedarf, mindestens jedoch einmal wöchentlich, von einer fachkundigen Person zu prüfen.
-(4) Gleisanlagen für Krane müssen so verlegt sein, daß sie die durch den Betrieb auftretenden Beanspruchungen aufnehmen können. Auf einen tragfähigen Unterbau der Gleise, insbesondere in der Nähe von Baugruben, ist besonders zu achten. Zur Begrenzung der Fahrbewegungen müssen Notendschalter, an den Gleisenden überdies ausreichende Gleisendbegrenzungen vorhanden sein. Gleisanlagen sind in betriebssicherem Zustand zu erhalten. Auf ordnungsgemäße Verbindung der Schienen und deren Verbindung mit ihrem Unterbau sowie auf die Betriebssicherheit beeinträchtigende Veränderungen der Spurweite ist besonders zu achten.
-(5) Bei Kabelkranen sind zur Durchführung von Reparaturarbeiten und für die Überwachung geeignete Arbeitskörbe zu verwenden. Arbeitnehmer, die Reparaturarbeiten oder Überwachungen vornehmen, haben sich in diesen Arbeitskörben durch Anseilen gegen Absturz zu sichern.
-(6) Bewegliche Teile der Absturzsicherung an Ladestellen müssen so ausgeführt sein, daß sie ohne Hilfsmittel nicht entfernt werden können. Eine geeignete Anhaltemöglichkeit muß vorhanden sein.
-(7) Schwenkarmhebevorrichtungen, die in Wandöffnungen oder zwischen Decken montiert werden, sind unter Verwendung entsprechender Anschläge oder Befestigungsmittel unverschieblich zu verankern. Hebeböcke mit Elektrozügen sind auf lastverteilende Unterlagen aufzustellen. Durch entsprechende Verankerung oder entsprechende Ballastierung, die gegen unbefugtes Entfernen gesichert sein muß, muß die Standsicherheit der Hebeböcke gegeben sein, wobei der Berechnung der Standsicherheit eine mindestens dreifache Sicherheit, bezogen auf die Nennlast, zugrunde liegen muß.
-
-## § 136
-<!-- {"label":"§ 136","id":"NOR12108025","since":"1995-01-01"} -->
-
-Prüfung von Kranen, Winden, Hub- und Zuggeräten
-§ 136. (1) Krane sind vor ihrer ersten Inbetriebnahme sowie nach größeren Instandsetzungen oder wesentlichen Änderungen einer Abnahmeprüfung (§ 151 Abs. 3) zu unterziehen.
-(2) Krane sind nach jeder Aufstellung auf einer Baustelle einer Abnahmeprüfung, darüber hinaus mindestens einmal jährlich einer wiederkehrenden Prüfung zu unterziehen. Die Abnahmeprüfung nach jeder Aufstellung und die jährlich wiederkehrenden Prüfungen sind von den im § 151 Abs. 5 genannten Personen, von technischen Büros einschlägiger Fachrichtung, oder von sonstigen geeigneten, fachkundigen und hiezu berechtigten Personen durchzuführen, die auch Betriebsangehörige sein können. Krane sind nach jeder Aufstellung auf einer Baustelle durch eine fachkundige Person auf ihre Standsicherheit zu überprüfen.
-(3) Zum Transport von Arbeits- und Rettungskörben vorgesehene Krane, einschließlich der Fahrzeugkrane und hydraulischen Ladekrane, sind mindestens einmal jährlich im Rahmen einer wiederkehrenden Prüfung gemäß § 151 Abs. 5 auch dahingehend zu prüfen, ob sie für den Transport solcher Körbe geeignet sind.
-(4) Winden, Hub- und Zuggeräte sind vor ihrer ersten Inbetriebnahme einer Prüfung (§ 151 Abs. 4) zu unterziehen. Diese Prüfung hat insbesondere den Standsicherheitsnachweis und eine Belastungsprüfung zu umfassen. Diese Hebezeuge sind ferner nach jeder Aufstellung auf einer Baustelle, sowie in regelmäßigen Zeitabständen, mindestens jedoch einmal jährlich einer wiederkehrenden Prüfung (§ 151 Abs. 6) zu unterziehen.
-(5) Über Prüfungen gemäß Abs. 1 bis 4 sind Vormerke zu führen.
-
-## § 137
-<!-- {"label":"§ 137","id":"NOR12108567","since":"1995-01-01"} -->
-
-Arbeits- und Rettungskörbe für Krane
-§ 137. (1) Mit Kranen beförderte Arbeitskörbe dürfen nur zum Erreichen von und zum Arbeiten an schwer zugänglichen Stellen verwendet werden. Die Fläche, auf die der Arbeitskorb abgestellt wird, muß ein gefahrloses Ein- und Aussteigen ermöglichen. In Arbeitskörben darf nur das für die Arbeit notwendige Material und Werkzeug mitgenommen werden. Es ist Vorsorge zu treffen, daß bei Energieausfall eine sichere Bergung der im Arbeitskorb befindlichen Personen erfolgen kann.
-(2) Arbeitskörbe dürfen nur mit Krananlagen verwendet werden, die einen Transport des Korbes mit einer Geschwindigkeit von 0,50 m/s oder weniger ermöglichen. Arbeitskörbe dürfen nur mit nach § 136 Abs. 3 besonders geprüften Kranen verwendet werden. Diese Krane müssen für eine zulässige Tragfähigkeit von mindestens dem 1,5fachen der zulässigen Gesamtlast, bestehend aus der Last des Arbeitskorbes und der Nutzlast, bemessen sein und eine mindestens zweifache Sicherheit gegen Kippen aufweisen.
-(3) Anschlagmittel sind mit den Arbeitskörben derart zu verbinden, daß die Verbindung nur mittels Werkzeug gelöst werden kann. Sie müssen zum Einhängen in den Kranhaken in einem Ring oder in einem gleichwertigen Element zusammengefaßt sein. Der Neigungswinkel der Anschlagmittel gegenüber der Lotrechten darf 45 Grad nicht überschreiten.
-Anschlagmittel für Arbeitskörbe dürfen nicht zum Anschlagen von Lasten verwendet werden.
-(4) Drahtseilverbindungen müssen durch Seilschlösser oder als Seilösen mit eingelegter Kausche hergestellt sein. Für die Herstellung der Ösen müssen der Spleiß oder die Preßhülse verwendet werden. Die Verwendung von Backenzahnklemmen ist verboten. Lasthaken müssen Sicherungen gegen unbeabsichtigtes Aushängen des Arbeitskorbes haben.
-(5) Der Einsatz des Arbeitskorbes darf nur von der Aufsichtsperson angeordnet werden. Der Einsatz darf erst angeordnet werden, wenn die Prüfungen nach § 138 durchgeführt und der ordnungsgemäße Zustand festgestellt wurde.
-(6) Im Arbeitskorb dürfen nur geeignete und entsprechend unterwiesene Personen befördert werden. Sie müssen sich gegen Absturz mit einem Sicherheitsgeschirr sichern, wenn die Gefahr eines unbeabsichtigten Kippens und Herausfallens besteht.
-(7) Als Kranführer dürfen nur Personen eingesetzt werden, die über einen Nachweis der Fachkenntnisse gemäß §§ 3 und 7 der Verordnung über den Nachweis der Fachkenntnisse für bestimmte Arbeiten, BGBl. Nr. 441/1975, verfügen. Der Kranführer hat darauf zu achten, daß die für den Arbeitskorb zulässige Personenzahl und die zulässige Nutzlast nicht überschritten werden. Er darf den Arbeitskorb nur mit einer solchen Geschwindigkeit bewegen, daß Personen nicht gefährdet werden, keinesfalls mit mehr als 0,50 m/s. Kann der Arbeitskorb vom Kranführer nicht bei allen Bewegungen beobachtet werden, müssen zusätzlich unterwiesene Personen zur Einweisung herangezogen werden, die aus einer guten Sichtposition mit Handzeichen nach den Regeln der Technik oder über ein Sprechfunkgerät die entsprechenden Anweisungen geben.
-(8) Arbeitskörbe sind erforderlichenfalls durch Leitseile zu führen. Bei Gewitter und bei Windstärke, durch die ein gefahrbringendes Pendeln des Arbeitskorbes verursacht wird, ist die Verwendung des Arbeitskorbes nicht zulässig.
-(9) Rettungskörbe dürfen im Regelfall nur zum Abtransport von verletzten Personen verwendet werden. Rettungskörbe dürfen in Ausnahmefällen zum Erreichen von und zum Arbeiten an schwer zugänglichen Stellen verwendet werden, in diesem Fall gilt Abs. 1 bis 8. Bei der Verwendung zum Abtransport von Verletzten gilt Abs. 1, 7 und 8.
-
-## § 138
-<!-- {"label":"§ 138","id":"NOR12108568","since":"1995-01-01"} -->
-
-Prüfung von Arbeits- und Rettungskörben
-§ 138. (1) Arbeitskörbe, einschließlich der dazugehörigen Anschlagmittel und Befestigungen, sind vor ihrer Inbetriebnahme sowie nach größeren Instandsetzungen oder wesentlichen Änderungen einer Abnahmeprüfung (§ 151 Abs. 3) zu unterziehen. Überdies sind diese Körbe in regelmäßigen Zeitabständen, mindestens aber einmal jährlich, einer wiederkehrenden Prüfung (§ 151 Abs. 5) zu unterziehen.
-(2) Überdies muß täglich vor jeder Verwendung der Arbeitskorb und seine Aufhängung, insbesondere der ordnungsgemäße Zustand des Korbes, der Anschlagmittel und der Sicherung gegen unbeabsichtigtes Aushängen des Anschlagmittels sowie der einwandfreie Sitz des Anschlagmittels im Lastaufnahmemittel von der Aufsichtsperson oder vom gemäß § 4 Abs. 3 bestellten Arbeitnehmer geprüft werden.
-(3) Weiters müssen täglich vor jeder Verwendung des Arbeitskorbes insbesondere die ordnungsgemäße Funktion der Bremsen, Endschalter und sämtliche Arbeitsbewegungen des Kranes von einer Person, die den Nachweis der Fachkenntnisse für das Führen von Kranen gemäß §§ 3 und 7 Abs. 1 der Verordnung BGBl. Nr. 441/1975, in der jeweils geltenden Fassung, besitzt, geprüft werden.
-(4) Für Rettungskörbe gilt Abs. 1, bei Verwendung als Arbeitskorb (§ 137 Abs. 9) gilt auch Abs. 2 und 3.
-(5) Über Prüfungen gemäß Abs. 1 sind Vormerke zu führen.
-
 ## § 139
-<!-- {"label":"§ 139","id":"NOR12108569","since":"1995-01-01"} -->
+<!-- {"label":"§ 139","id":"NOR40193923","since":"2000-07-01","amended_by":"BGBl. II Nr. 313/2000"} -->
 
 Allgemeine Bestimmungen über Bauaufzüge ohne Personenbeförderung
 § 139. (1) Bauaufzüge ohne Personenbeförderung sind Hebezeuge mit einer Hubhöhe von mehr als 2,00 m, die ausschließlich der Beförderung von Lasten auf Baustellen dienen, nach Beendigung der Bauarbeiten wieder abgebaut werden und bei denen die Lastaufnahmemittel während des Betriebes die Führungskonstruktionen nicht verlassen.
@@ -1766,40 +1628,17 @@ Bauaufzüge mit Personenbeförderung
 (2) § 140 Abs. 2 gilt auch für Bauaufzüge mit Personenbeförderung.
 (3) Bauaufzüge mit Personenbeförderung sind vor ihrer Inbetriebnahme, nach größeren Instandsetzungen, wesentlichen Änderungen sowie nach jeder neuerlichen Aufstellung auf einer Baustelle einer Abnahmeprüfung (§ 151 Abs. 3) zu unterziehen. Sie sind ferner mindestens einmal jährlich einer wiederkehrenden Prüfung (§ 151 Abs. 5) zu unterziehen. Über die Prüfungen sind Vormerke zu führen.
 
-## § 142
-<!-- {"label":"§ 142","id":"NOR12108572","since":"1995-01-01"} -->
+## § 144
+<!-- {"label":"§ 144","id":"NOR40193924","since":"2000-07-01","amended_by":"BGBl. II Nr. 164/2000"} -->
 
 **21. ABSCHNITT**
-**Arbeiten mit Fahrzeugen, Maschinen und Geräten**
-**Allgemeine Bestimmungen über Fahrzeuge**
-§ 142. (1) Als Fahrzeuge im Sinne dieses Abschnittes gelten durch Energieumwandlung angetriebene (motorkraftbetriebene), nicht schienengebundene Landfahrzeuge sowie Anhänger, die nach ihrer Bauart dazu bestimmt sind, von diesen Fahrzeugen gezogen zu werden. Als Fahrzeug gilt auch der fahrzeugtechnische Teil von Maschinen und Geräten, sofern dieser selbstfahrend oder mit Hilfe eines anderen Fahrzeuges verfahrbar ist.
-(2) Sind Fahrzeuge für die Verwendung auf Straßen mit öffentlichem Verkehr nicht geeignet, muß in der Bedienungsanleitung auf diese Verwendungsbeschränkung hingewiesen werden. Sofern zur Verhütung von Unfällen beim Betrieb von Fahrzeugen besondere Regeln zu beachten sind, müssen besondere Betriebsanweisungen aufgestellt werden.
-(3) Fahrzeuge sind, soweit nicht eine Überprüfung oder Begutachtung nach dem Kraftfahrgesetz 1967 (KFG 1967) notwendig ist, mindestens einmal jährlich einer wiederkehrenden Prüfung (§ 151 Abs. 6) zu unterziehen. Über diese Prüfungen sind Vormerke zu führen.
-(4) Die Bauart von Fahrzeugen muß gewährleisten, daß der Lenker von seinem Platz aus alle Verkehrs- und Arbeitsvorgänge, auch neben und hinter dem Fahrzeug, beobachten kann. Erforderlichenfalls sind entsprechend große Spiegel anzubringen.
-(5) Lenkerplätze von Fahrzeugen, die ausschließlich oder vorwiegend für den Einsatz im Freien bestimmt sind, müssen sich, soweit dies aufgrund der Einsatzbedingungen oder der Arbeitsweise erforderlich ist, in einem geschlossenen Lenkerhaus befinden. Das Lenkerhaus muß mit Einrichtungen zum Beheizen und Belüften ausgerüstet sein.
-
-## § 143
-<!-- {"label":"§ 143","id":"NOR12108573","since":"1995-01-01"} -->
-
-Betrieb von Fahrzeugen
-§ 143. (1) Die Betriebsanleitungen des Fahrzeugherstellers müssen den Lenkern der Fahrzeuge und erforderlichenfalls den auf der Baustelle Beschäftigten bekanntgegeben und von diesen befolgt werden.
-(2) Der Lenker des Fahrzeuges hat die Wirksamkeit der Betätigungs-, Warn- und Sicherheitseinrichtungen täglich vor Inbetriebnahme zu prüfen. Ferner hat er den Zustand des Fahrzeuges auf offensichtliche Mängel zu kontrollieren und festgestellte Mängel der Aufsichtsperson, bei Fahrerwechsel auch dem Ablöser, mitzuteilen. Bei Mängeln, die die Betriebssicherheit gefährden, hat der Lenker des Fahrzeuges den Betrieb einzustellen. Bei Fahrzeugen, die mit Sicherheitsgurten ausgestattet sind, müssen der Lenker und der Beifahrer während des Betriebes den Sicherheitsgurt benutzen.
-(3) Vor dem Rückwärtsfahren hat der Fahrer sich zu vergewissern, daß Personen nicht gefährdet werden können. Erforderlichenfalls hat sich der Lenker durch eine geeignete Person einweisen zu lassen. Einweiser dürfen sich nur im Sichtbereich des Fahrers und nicht zwischen dem sich bewegenden Fahrzeug und den in Bewegungsrichtung befindlichen Hindernissen aufhalten. Einweiser dürfen während des Einweisens keine andere Tätigkeit ausführen.
-(4) Der Lenker darf das Fahrzeug erst verlassen, nachdem es gegen unbeabsichtigtes Bewegen und gegen unbefugte Inbetriebnahme gesichert ist.
-(5) Zum Kuppeln von Fahrzeugen sind die dafür vorgesehenen Einrichtungen zu verwenden.
-
-## § 144
-<!-- {"label":"§ 144","id":"NOR12108574","since":"1995-01-01"} -->
-
-Erdbaumaschinen
-§ 144. (1) Der Lenker darf mit der Erdbaumaschine Arbeiten nur ausführen, wenn sich keine Personen im unmittelbaren Gefahrenbereich aufhalten. Er muß bei Gefahr für Arbeitnehmer Warnzeichen geben. Ist die Sicht des Lenkers auf seinen Fahr- und Arbeitsbereich eingeschränkt, muß der Lenker eingewiesen werden oder der Fahr- und Arbeitsbereich durch eine feste Absperrung gesichert sein. Als Einweiser dürfen nur zuverlässige Personen verwendet werden, die vor Beginn ihrer Tätigkeit über ihre Aufgaben besonders unterwiesen wurden. Einweiser müssen gut erkennbar sein, sie haben sich im Blickfeld des Lenkers der Maschine aufzuhalten.
-(2) Lenker von Erdbaumaschinen dürfen Arbeitnehmer nur auf Plätzen mitfahren lassen, die hiefür vorgesehen sind. Erdbaumaschinen dürfen nur mit Zustimmung des Lenkers und erst bei Stillstand der Maschine bestiegen oder verlassen werden. Mit der Arbeitseinrichtung von Erdbaumaschinen dürfen Personen nicht befördert werden. Bei Erdbaumaschinen, die mit Sicherheitsgurten ausgestattet sind, müssen der Lenker und der Beifahrer während des Betriebes den Sicherheitsgurt benützen.
-(3) Lenker von Erdbaumaschinen müssen die Fahrgeschwindigkeit den örtlichen Verhältnissen so anpassen, daß sie die Erdbaumaschine jederzeit anhalten können und ein Umkippen vermieden wird. Beim Verfahren der Erdbaumaschine muß die Arbeitseinrichtung möglichst nahe über den Boden gehalten werden, bei starkem Gefälle und bei Steigungen muß sich die Last möglichst bergseitig befinden.
-(4) Erdbaumaschinen dürfen bergab nicht mit ausgekuppeltem Motor gefahren werden. Bei Erdbaumaschinen ohne lastschaltbares Getriebe ist vor dem Befahren einer Gefällstrecke der dem Gelände entsprechende Gang einzulegen, die Gangschaltung darf während der Fahrt nicht betätigt werden.
+**Arbeiten mit Maschinen**
+**Erdbaumaschinen**
+§ 144. (Anm.: Abs. 1 bis 4 aufgehoben durch BGBl. II Nr. 164/2000)
 (5) Erdbaumaschinen müssen von Baugruben, Schächten, Gräben, Bruch-, Gruben-, Halden- und Böschungsrändern so weit entfernt bleiben, daß keine Absturzgefahr besteht. Die Aufsichtsperson hat entsprechend der Tragfähigkeit des Untergrundes den erforderlichen Abstand von der Absturzkante festzulegen. An ortsfesten Kippstellen dürfen Erdbaumaschinen nur betrieben werden, wenn fest eingebaute Einrichtungen an der Kippstelle das Abrollen oder Abstürzen der Maschine verhindern.
 (6) Im Falle eines Stromübertrittes ist die Erdbaumaschine durch Heben oder Absenken der Arbeitseinrichtung oder durch Herausfahren oder Herausschwenken aus dem Gefahrenbereich zu bringen. Wenn dies nicht möglich ist, darf der Lenker den Lenkerplatz nicht verlassen, er hat Außenstehende vor dem Nähertreten und dem Berühren des Gerätes zu warnen und das Abschalten des Stromes zu veranlassen.
 (7) Arbeitseinrichtungen von Erdbaumaschinen dürfen über besetzte Lenker-, Beifahrer- oder Arbeitsplätze anderer Maschinen und Geräte nur hinweggeschwenkt werden, wenn diese gegen Herabfallen der Arbeitseinrichtung oder von Ladegut durch Schutzaufbauten gemäß den anerkannten Regeln der Technik gesichert sind.
-(8) Bei Gefahr durch herabfallende schwere Gegenstände dürfen nur Erdbaumaschinen verwendet werden, die mit Schutzaufbauten gemäß den anerkannten Regeln der Technik ausgestattet sind. Beim Wegladen von Haufwerk vor Erd- und Felswänden sind Bagger möglichst so aufzustellen und zu betreiben, daß sich der Lenkerplatz und der Aufstieg zu diesem nicht auf der der Wand zugewandten Seite des Baggers befindet.
+(8) Beim Wegladen von Haufwerk vor Erd- und Felswänden sind Bagger möglichst so aufzustellen und zu betreiben, daß sich der Lenkerplatz und der Aufstieg zu diesem nicht auf der der Wand zugewandten Seite des Baggers befindet.
 (9) Vor Verlassen des Lenkerplatzes ist die Arbeitseinrichtung abzusetzen und die Erdbaumaschine gegen unbeabsichtigtes Bewegen mit den dafür vorgesehenen Einrichtungen zu sichern. Bevor sich der Lenker von der Erdbaumaschine entfernt, hat er ferner den Antrieb so zu sichern, daß dieser durch Unbefugte nicht in Gang gesetzt werden kann. Bei Arbeitspausen und bei Arbeitsschluß hat der Lenker die Erdbaumaschine auf tragfähigem, möglichst ebenem Untergrund abzustellen. In geneigtem Gelände ist die Erdbaumaschine zusätzlich gegen Abrollen und Abrutschen zu sichern.
 
 ## § 145
@@ -1869,38 +1708,38 @@ Betonpumpen, Verteilermaste
 § 150. Arbeitsplätze und die Zugänge zu diesen, Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel, Aufenthaltsräume, Unterkünfte, sanitäre Einrichtungen sowie die Schutzausrüstung und sonstige Einrichtungen oder Gegenstände für den Schutz der Arbeitnehmer sind in gutem und sicherem Zustand zu erhalten.
 
 ## § 151
-<!-- {"label":"§ 151","id":"NOR12108026","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+<!-- {"label":"§ 151","id":"NOR40008108","since":"2000-07-01","amended_by":"BGBl. II Nr. 164/2000"} -->
 
 Abnahmeprüfungen und wiederkehrende Prüfungen
 § 151. (1) Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel und Gegenstände der persönlichen Schutzausrüstung sind in den im I. und II. Hauptstück vorgesehenen Fällen durch Abnahmeprüfungen und wiederkehrende Prüfungen auf ihren ordnungsgemäßen Zustand in besonderer Weise zu prüfen.
-(2) Einrichtungen und Betriebsmittel, die zum Personentransport verwendet werden, wie fahrbare Arbeitssitze, Hubarbeitsbühnen und Hubstapler mit Arbeitskorb, sind vor ihrer Inbetriebnahme, nach größeren Instandsetzungen oder wesentlichen Änderungen einer Abnahmeprüfung und in regelmäßigen Abständen, mindestens einmal jährlich, einer wiederkehrenden Prüfung zu unterziehen, auch wenn im I. und II. Hauptstück keine solchen Prüfungen vorgesehen sind. Über diese Prüfungen sind Vormerke zu führen.
-(3) Folgende Abnahmeprüfungen sind durch Ziviltechniker des hiefür in Betracht kommenden Fachgebietes, durch fachkundige Organe des Technischen Überwachungs-Vereines oder durch Amtssachverständige (Anm.: Die Worte „durch Amtssachverständige'' entfallen.) durchzuführen:
-- 1. bei Einrichtungen und Betriebsmitteln gemäß Abs. 2,
+(2) (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
+(3) Folgende Abnahmeprüfungen sind durch Ziviltechniker des hiefür in Betracht kommenden Fachgebietes, durch fachkundige Organe des Technischen Überwachungs-Vereines oder durch Amtssachverständige (Anm.: Die Worte „durch Amtssachverständige” entfallen.) durchzuführen:
+- 1. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000),
 - 2. bei Hängegerüsten (§ 61 Abs. 4),
-- 3. bei kraftbetriebenen mechanischen Leitern und mechanischen Leitern mit Arbeitskörben (§ 79 Abs. 5),
+- 3. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000),
 - 4. bei Dachdeckerfahrstühlen (§ 89 Abs. 4),
 - 5. bei Einrichtungen zum Befördern von Personen beim Schornsteinbau (§ 91 Abs. 7),
 - 6. bei Betriebsmitteln bei Untertagebauarbeiten (§ 98 Abs. 3),
-- 7. bei Kranen (§ 136 Abs. 1),
-- 8. bei Arbeitskörben und Rettungskörben (§ 138 Abs. 1),
-- 9. bei Bauaufzügen (§ 139 Abs. 8 und § 141 Abs. 3),
+- 7. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000),
+- 8. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000),
+- 9. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000),
 - 10. bei Baggern (§ 145 Abs. 8) und
-- 11. bei Verteilermasten (§ 147 Abs. 7).
+- 11. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000).
 (4) Folgende Abnahmeprüfungen sind von den in Abs. 3 genannten Personen oder von sonstigen geeigneten, fachkundigen und hiezu berechtigten Personen durchzuführen, die auch Betriebsangehörige sein können:
 - 1. bei elektrischen Anlagen (§ 13 Abs. 3),
-- 2. bei mechanischen Leitern, die nicht in Abs. 3 angeführt sind (§ 79 Abs. 5), und
-- 3. bei Winden, Hub- und Zuggeräten (§ 136 Abs. 4).
-(5) Folgende wiederkehrende Prüfungen sind von Ziviltechnikern des hiefür in Betracht kommenden Fachgebietes, fachkundigen Organen des Technischen Überwachungs-Vereines oder Amtssachverständigen (Anm.: Die Worte „oder Amtssachverständigen'' entfallen.) durchzuführen:
-- 1. bei Einrichtungen und Betriebsmitteln gemäß Abs. 2,
+- 2. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000), und
+- 3. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000).
+(5) Folgende wiederkehrende Prüfungen sind von Ziviltechnikern des hiefür in Betracht kommenden Fachgebietes, fachkundigen Organen des Technischen Überwachungs-Vereines oder Amtssachverständigen (Anm.: Die Worte „oder Amtssachverständigen” entfallen.) durchzuführen:
+- 1. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000),
 - 2. bei fahrbaren und verfahrbaren Hängegerüsten (§ 61 Abs. 4),
-- 3. bei kraftbetriebenen mechanischen Leitern und mechanischen Leitern mit Arbeitskörben (§ 79 Abs. 5),
+- 3. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000),
 - 4. bei Dachdeckerfahrstühlen (§ 89 Abs. 4),
 - 5. bei Einrichtungen zur Beförderung von Personen im Schornsteinbau (§ 91 Abs. 7),
 - 6. bei Betriebsmitteln bei Untertagebauarbeiten (§ 98 Abs. 3),
-- 7. bei Kranen zur Beförderungen von Arbeits- und Rettungskörben (§ 136 Abs. 3),
-- 8. bei Arbeits- und Rettungskörben (§ 138 Abs. 1) und
+- 7. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000),
+- 8. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000) und
 - 9. bei Bauaufzügen mit Personenbeförderung (§ 141 Abs. 3).
-(6) Alle übrigen im I. und II. Hauptstück vorgesehenen wiederkehrenden Prüfungen sind von den in Abs. genannten Personen oder von sonstigen geeigneten, fachkundigen und hiezu berechtigten Personen durchzuführen, die auch Betriebsangehörige sein können. Bei Kranen (§ 136 Abs. 2), Bauaufzügen ohne Personenbeförderung (§ 139 Abs. 8) und Verteilermasten (§ 147 Abs. 7) sind die wiederkehrenden Prüfungen zumindestens alle drei Jahre von den in Abs. 5 genannten Personen oder von Technischen Büros einschlägiger Fachrichtungen durchzuführen.
+(6) Alle übrigen im I. und II. Hauptstück vorgesehenen wiederkehrenden Prüfungen sind von den in Abs. 5 genannten Personen oder von sonstigen geeigneten, fachkundigen und hierzu berechtigten Personen durchzuführen, die auch Betriebsangehörige sein können. Bei Bauaufzügen ohne Personenbeförderung (§ 139 Abs. 8) und Verteilermasten (§ 147 Abs. 7) sind die wiederkehrenden Prüfungen mindestens alle vier Jahre von den in Abs. 5 genannten Personen durchzuführen.
 (7) Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel und Gegenstände der persönlichen Schutzausrüstung, für die Abnahmeprüfungen oder wiederkehrende Prüfungen vorgeschrieben sind, dürfen erst verwendet werden, wenn diese Prüfungen durchgeführt und die dabei festgestellten Mängel beseitigt wurden.
 
 ## § 152
