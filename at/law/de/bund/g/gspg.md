@@ -303,14 +303,25 @@ diese ist mit mindestens 10vH des Grundkapitals des Konzessionärs festzusetzen;
 § 24a. Die Erweiterung des Geschäftsgegenstandes des Konzessionärs bedarf der Bewilligung des Bundesministers für Finanzen. Die Bewilligung ist zu erteilen, wenn keine Beeinträchtigung des Spielbankenabgabeaufkommens zu erwarten ist.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12052647","since":"1993-11-01","amended_by":"BGBl. Nr. 695/1993"} -->
+<!-- {"label":"§ 25","id":"NOR40041911","since":"2003-06-15","amended_by":"BGBl. I Nr. 35/2003"} -->
 
 Spielbankbesucher
-§ 25. (1) Der Besuch der Spielbank ist nur volljährigen Personen gestattet, die ihre Identität ausreichend nachgewiesen haben. Personen in Uniform haben nur in Ausübung ihres Dienstes oder mit Zustimmung der Spielbankleitung Zutritt.
+§ 25. (1) Der Besuch der Spielbank ist nur volljährigen Personen gestattet, die ihre Identität durch Vorlage eines amtlichen Lichtbildausweises nachgewiesen haben. Als amtlicher Lichtbildausweis in diesem Sinn gelten von einer staatlichen Behörde ausgestellte Dokumente, die mit einem nicht austauschbaren erkennbaren Kopfbild der betreffenden Person versehen sind, und den Namen, das Geburtsdatum und die Unterschrift der Person sowie die ausstellende Behörde enthalten. Der Konzessionär hat die Identität des Besuchers und die Daten des amtlichen Lichtbildausweises, mit dem diese Identität nachgewiesen wurde, festzuhalten und diese Aufzeichnungen mindestens fünf Jahre aufzubewahren. Personen in Uniform haben nur in Ausübung ihres Dienstes oder mit Zustimmung der Spielbankleitung Zutritt.
 (2) Die Spielbankleitung kann Personen ohne Angabe von Gründen vom Besuch der Spielbank ausschließen.
 (3) Ergeben sich begründete Anhaltspunkte dafür, daß einem Inländer seine Vermögens- oder Einkommensverhältnisse die Teilnahme am Spiel nicht oder nur in einem beschränkten Ausmaß gestatten, so hat die Spielbankleitung diesem den Besuch der Spielbank dauernd oder auf eine bestimmte Zeit zu untersagen oder die Anzahl der Besuche einzuschränken.
 (4) Den Spielbankbesuchern ist das Mitführen technischer Hilfsmittel, die geeignet sind, sich oder anderen einen Spielvorteil zu verschaffen, nicht gestattet.
 (5) Ergeben sich begründete Anhaltspunkte dafür, daß eine Person technische Hilfsmittel im Sinne des Abs. 4 mit sich führt, so hat die Spielbankleitung diese vom Besuch der Spielbank auszuschließen.
+(6) Die Spielbanken haben jede Transaktion besonders sorgfältig zu prüfen, deren Art besonders nahe legt, dass sie mit Geldwäsche zusammenhängen könnte. Ergibt sich der begründete Verdacht,
+- 1. dass eine Transaktion des Besuchers in der Spielbank der Geldwäscherei dient, oder
+- 2. dass der Kunde einer terroristischen Vereinigung gemäß § 278b StGB angehört oder dass eine Transaktion des Besuchers in der Spielbank der Terrorismusfinanzierung gemäß § 278d StGB dient,
+so hat der Konzessionär unverzüglich die Behörde (§ 6 SPG) in Kenntnis zu setzen. In diesen Fällen dürfen laufende Transaktionen bis zur Entscheidung der Behörde nicht abgewickelt werden. § 41 Abs. 1 letzter Satz und Abs. 3 bis 4 und 7 Bankwesengesetz - BWG, BGBl. Nr. 532/1993 in der jeweils geltenden Fassung, sind mit der Maßgabe anzuwenden, dass die dort für Kredit- und Finanzinstitute genannten Bestimmungen auf den Konzessionär anzuwenden sind.
+(7) Ergibt sich der begründete Verdacht, dass der Besucher nicht auf eigene Rechnung handelt, so hat der Konzessionär den Besucher aufzufordern, die Identität des Treugebers nachzuweisen. Kommt der Besucher dieser Aufforderung nicht nach, so ist er vom Besuch der Spielbank auszuschließen und die Behörde (§ 6 SPG) in Kenntnis zu setzen.
+(8) Ergibt sich bei einer zur Überwachung oder Beaufsichtigung der Spielbanken zuständigen Behörde der Verdacht, dass eine Transaktion der Geldwäscherei dient, so hat sie die Behörde (§ 6 SPG) hievon unverzüglich in Kenntnis zu setzen.
+
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40041912","since":"2003-06-15","amended_by":"BGBl. I Nr. 35/2003"} -->
+
+§ 25a. Der Konzessionär hat geeignete interne Kontroll- und Mitteilungsverfahren zur Vorbeugung und Verhinderung von Transaktionen, die mit der Geldwäsche zusammenhängen, einzuführen. Weiters hat der Konzessionär für die Schulung seines Personals im Sinne des § 40 Abs. 4 Z 2 BWG Sorge zu tragen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12050489","since":"1990-01-01"} -->
@@ -521,7 +532,7 @@ Behörden und Verfahren
 § 50. Für Strafverfahren nach diesem Bundesgesetz sind in erster Instanz die Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeidirektion diese, und in zweiter Instanz die unabhängigen Verwaltungssenate gemäß § 51 Abs. 1 VStG 1950 zuständig. Diese Behörden können sich dabei der Mitwirkung der Organe des öffentlichen Sicherheitsdienstes bedienen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12050514","since":"1990-01-01"} -->
+<!-- {"label":"§ 51","id":"NOR40041913","since":"2003-06-15","amended_by":"BGBl. I Nr. 35/2003"} -->
 
 Spielgeheimnis
 § 51. (1) Die Veranstalter von dem Glücksspielmonopol unterliegenden Glücksspielen, ihre Organmitglieder, Beschäftigte, Vertragspartner sowie sonst für die Veranstalter tätige Personen, haben über die Spieler und deren Teilnahme am Spiel (Gewinn oder Verlust) Verschwiegenheit zu bewahren (Spielgeheimnis). Werden Organen von Behörden bei ihrer dienstlichen Tätigkeit Tatsachen bekannt, die dem Spielgeheimnis unterliegen, so haben sie das Spielgeheimnis als Amtsgeheimnis zu wahren, von dem sie nur in den Fällen des Abs. 2 entbunden werden dürfen.
@@ -529,10 +540,11 @@ Spielgeheimnis
 - 1. in Verfahren vor Zivil- und Strafgerichten;
 - 2. gegenüber Verlassenschaftsabhandlungs- und Pflegschaftsgerichten;
 - 3. gegenüber Abgaben- und Finanzstrafbehörden für Zwecke von Abgabenverfahren und verwaltungsbehördlichen Finanzstrafverfahren;
-- 4. wenn der Spielteilnehmer der Offenbarung des Geheimnisses ausdrücklich zustimmt.
+- 4. wenn der Spielteilnehmer der Offenbarung des Geheimnisses ausdrücklich zustimmt;
+- 5. in Fällen des § 25 Abs. 6 und 7.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40018948","since":"2002-01-01","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 52","id":"NOR40041914","since":"2003-06-15","amended_by":"BGBl. I Nr. 35/2003"} -->
 
 Straf- und Verfahrensbestimmungen
 § 52. (1) Es begeht eine Verwaltungsübertretung und ist von der Behörde mit Geldstrafe bis zu 22 000 Euro zu bestrafen,
@@ -542,7 +554,8 @@ Straf- und Verfahrensbestimmungen
 - 4. wer ein Glücksspiel trotz Untersagung oder nach Zurücknahme der Spielbewilligung durchführt;
 - 5. wer Glücksspielapparate oder Glücksspielautomaten, die dem Glücksspielmonopol unterliegen, außerhalb einer Spielbank betreibt (Veranstalter) oder zugänglich macht (Inhaber);
 - 6. wer Glücksspiele, die nicht in Form einer Ausspielung durchgeführt werden und die dem Glücksspielmonopol unterliegen, außerhalb einer Spielbank durchführt;
-- 7. wer in einer Spielbank technische Hilfsmittel mit sich führt, die geeignet sind, sich selbst oder anderen einen Spielvorteil zu verschaffen.
+- 7. wer in einer Spielbank technische Hilfsmittel mit sich führt, die geeignet sind, sich selbst oder anderen einen Spielvorteil zu verschaffen;
+- 8. wer als Verantwortlicher einer Spielbank die Pflichten gemäß § 25 Abs. 6 bis 8 verletzt.
 (2) Gegenstände, mit deren Hilfe in das Glücksspielmonopol eingegriffen wurde, unterliegen, sofern sie nicht gemäß § 54 einzuziehen sind, dem Verfall.
 
 ## § 52a
