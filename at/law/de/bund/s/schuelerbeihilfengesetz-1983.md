@@ -26,6 +26,22 @@ Die Erlassung und Aufhebung von Vorschriften, wie sie in diesem Bundesgesetz ent
 **(Anm.: aus BGBl. Nr. 373/1989, zu den §§ 3, 4 und 5, BGBl. Nr. 455/1983)**
 Sonstige Bezüge gemäß § 67 Abs. 1 EStG 1972 in der Höhe bis zu 8 500 S sowie steuerfreie Zulagen und Zuschläge gemäß § 68 EStG 1972 gelten nicht als Einkünfte im Sinne dieses Bundesgesetzes.
 
+## Art. 2 § 1
+<!-- {"label":"Art. 2 § 1","id":"NOR12121083","since":"1989-09-01","amended_by":"BGBl. Nr. 373/1989"} -->
+
+**ARTIKEL II**
+**Anspruchsberechtigte und Arten der Beihilfen**
+§1. (1) Österreichische Staatsbürger, die nach erfolgreichem Abschluß der 8. Schulstufe in der 9. Schulstufe einen Polytechnischen Lehrgang, eine mittlere Schule oder eine höhere Schule als ordentliche Schüler besuchen, haben nach Maßgabe dieses Bundesgesetzes Anspruch auf Heimbeihilfen.
+(2) Österreichische Staatsbürger, die eine mittlere oder höhere Schule ab der 10. Schulstufe oder eine Schule für Berufstätige als ordentliche Schüler oder eine Schule für den medizinisch-technischen Fachdienst oder eine Bundeshebammenlehranstalt besuchen, haben nach Maßgabe dieses Bundesgesetzes Anspruch auf Schulbeihilfen und Heimbeihilfen.
+(3) Die Gewährung von Beihilfen berührt den Anspruch auf Unterhalt weder dem Grunde noch der Höhe nach.
+(4) Als Polytechnische Lehrgänge, mittlere Schulen und höhere Schulen im Sinne dieses Bundesgesetzes gelten die entsprechenden öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen einer im Schulorganisationsgesetz, BGBl. Nr.242/1962, oder im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr.175/1966, geregelten Schulart einschließlich der Sonderformen der höheren Schulen sowie die Forstfachschulen im Sinne des Forstgesetzes1975, BGBl. Nr.440. Ferner gelten als Schulen im Sinne dieses Bundesgesetzes die öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Sonderformen der mittleren Schulen im Sinne des Schulorganisationsgesetzes, die öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten land- und forstwirtschaftlichen Fachschulen im Sinne des Art.14a Abs.2 lit.c des Bundes-Verfassungsgesetzes in der Fassung von 1929 und des Bundesgesetzes betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen, BGBl. Nr.320/1975, die öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen im Sinne des Bundesgesetzes über Schulen zur Ausbildung von Leibeserziehern und Sportlehrern, BGBl. Nr.140/1974, sowie die den mittleren und höheren Schulen vergleichbaren mit dem Öffentlichkeitsrecht ausgestatteten Privatschulen mit Organisationsstatut (§14 Abs.2 des Privatschulgesetzes, BGBl. Nr.224/1962), jeweils unter der Voraussetzung, daß sie entweder in einem Unterrichtsjahr mindestens acht Monate mit mindestens 30 Wochenstunden oder in mehreren Unterrichtsjahren insgesamt mindestens 1 200 Unterrichtsstunden, hievon in jedem vollen Unterrichtsjahr jedoch mindestens 500 Unterrichtsstunden, in den Pflichtgegenständen umfassen. Zu den Schulen im Sinne dieses Bundesgesetzes zählen auch die öffentlichen und die mit dem Öffentlichkeitsrecht ausgestatteten Vorbereitungslehrgänge der Akademie für Sozialarbeit und der Pädagogischen Akademie.
+(5) Wenn für eine Privatschule
+- 1. erstmals um das Öffentlichkeitsrecht angesucht wurde oder
+- 2. im vorangegangenen Schuljahr das Öffentlichkeitsrecht verliehen und nicht gemäß §16 Abs.1 des Privatschulgesetzes entzogen worden ist sowie für das laufende Schuljahr um die Verleihung des Öffentlichkeitsrechtes angesucht wurde,
+ist sie bei der Anwendung dieses Bundesgesetzes so zu behandeln, als ob das Öffentlichkeitsrecht bereits verliehen wäre.
+(6) Schüler, die nur wegen mangelnder Kennntis der Unterrichtssprache (§3 Abs.1 lit.b des Schulunterrichtsgesetzes, BGBl. Nr.472/1986, oder gleichartige Bestimmung) oder wegen Zulassung zur Ablegung einer Einstufungsprüfung (§3 Abs.6 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) oder wegen der Zulassung zur Ablegung einer Aufnahmsprüfung (§29 Abs.5 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) als außerordentliche Schüler aufgenommen wurden, sind ordentlichen Schülern gleichgestellt. Ferner sind jene außerordentlichen Schüler ordentlichen Schülern gleichgestellt, die alle Pflichtgegenstände besuchen, ausgenommen jene, deren Besuch infolge einer Behinderung ausgeschlossen ist, sofern die besuchten Pflichtgegenstände beurteilt werden und das Ausmaß dieser Pflichtgegenstände die in Abs.4 vorletzter Satz angeführte Mindestzahl an Wochen- bzw. Unterrichtsstunden erreicht.
+(7) Personen mit fremder Staatsangehörigkeit oder Staatenlose, deren Eltern in Österreich durch wenigstens fünf Jahre einkommensteuerpflichtig waren und in Österreich den Mittelpunkt ihrer Lebensbeziehungen hatten, werden hinsichtlich der Gewährung von Beihilfen nach diesem Bundesgesetz österreichischen Staatsbürgern gleichgehalten.
+
 ## Art. 2 § 2
 <!-- {"label":"Art. 2 § 2","id":"NOR12121085","since":"1984-09-01","amended_by":"BGBl. Nr. 152/1984"} -->
 
@@ -38,6 +54,15 @@ Sonstige Bezüge gemäß § 67 Abs. 1 EStG 1972 in der Höhe bis zu 8 500 S sowi
 (3) Blinde und gehörlose Schüler und Schüler, die hochgradig seh- bzw. hörbehindert sind, sodaß ihre Behinderung bezüglich der schulischen Leistungsfähigkeit den Auswirkungen der Blindheit bzw. Gehörlosigkeit nahekommt, haben den günstigen Schulerfolg nicht nachzuweisen, sofern sie keine einschlägige Sonderform besuchen.
 (4) Die freiwillige Wiederholung einer Schulstufe (§27 Abs.2 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) und die Wiederholung einer Schulstufe wegen Nichtantritts zu einer vorgesehenen Nachtragsprüfung (§20 Abs.3 des Schulunterrichtsgesetzes oder gleichartige Bestimmung) oder wegen Nichtbestehens einer Nachtragsprüfung steht der Gewährung von Schülerbeihilfen nicht entgegen.
 (5) Der Besuch der 5. Klasse einer allgemeinbildenden höheren Schule oder der 1. Klasse einer mittleren Schule oder des 1. Jahrganges einer berufsbildenden höheren Schule nach erfolgreichem Besuch einer übergangsstufe oder des Polytechnischen Lehrganges gilt nicht als Wiederholung der 9. Schulstufe.
+
+## Art. 2 § 6
+<!-- {"label":"Art. 2 § 6","id":"NOR12121089","since":"1989-09-01","amended_by":"BGBl. Nr. 373/1989"} -->
+
+**Pauschalierungsausgleich**
+§6. Werden Gewinne nicht nach Führung ordnungsmäßiger Bücher oder Aufzeichnungen, sondern nach Durchschnittssätzen (§17 EStG1988) ermittelt, sind diese Einkünfte zu erhöhen. Die Erhöhung beträgt
+- 1. bei Einkünften aus Land- und Forstwirtschaft 10% des Einheitswertes des land- und forstwirtschaftlichen Vermögens,
+- 2. bei Einkünften aus Land- und Forstwirtschaft, für die keine Veranlagung erfolgt, weitere 10% des Einheitswertes des land- und forstwirtschaftlichen Vermögens,
+- 3. bei Einkünften aus Gewerbebetrieb 10% dieser Einkünfte.
 
 ## Art. 2 § 7
 <!-- {"label":"Art. 2 § 7","id":"NOR12121090","since":"1983-09-09"} -->
@@ -174,6 +199,17 @@ welche Prüfungen als Einzelprüfungen zu berücksichtigen sind, ist unter Bedac
 **Strafbestimmungen**
 §23. Wer wissentlich unwahre oder unvollständige Angaben macht und dadurch eine Beihilfe erlangt oder zu erlangen sucht und wer hiebei wissentlich Hilfe leistet, macht sich einer Verwaltungsübertretung schuldig und wird mit einer Geldstrafe bis zu 30000S oder mit Arrest bis zu sechs Wochen bestraft, falls die Tat nicht nach anderen Bestimmungen mit strengeren Strafen bedroht ist.
 (BGBl. Nr.285/1972, Art.I Z10; BGBl. Nr.183/1974, Art.I Z15)
+
+## Art. 2 § 24
+<!-- {"label":"Art. 2 § 24","id":"NOR12121108","since":"1989-09-01","amended_by":"BGBl. Nr. 373/1989"} -->
+
+**Schlußbestimmungen**
+§ 24. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+
+## Art. 2 § 25
+<!-- {"label":"Art. 2 § 25","id":"NOR12121109","since":"1989-09-01","amended_by":"BGBl. Nr. 373/1989"} -->
+
+§25. Mit der Vollziehung des §1 Abs.3, des §20a Abs.2 und des §21 Abs.6 erster Satz ist der Bundesminister für Justiz, des §21 Abs.6 zweiter Satz und des §22 der Bundesminister für Finanzen, im übrigen der Bundesminister für Unterricht, Kunst und Sport und hinsichtlich der Schulen für den medizinisch-technischen Fachdienst und der Bundeshebammenlehranstalten der Bundeskanzler betraut.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161656","since":"1989-01-01"} -->
