@@ -26,11 +26,10 @@ language_status: "official"
 (2) Als Elektro-Fachkraft im Sinne des Abs. 1 gelten Personen, die auf Grund ihrer fachlichen Ausbildung, Kenntnisse und Erfahrungen auf dem Gebiet der Elektrotechnik sowie auf Grund der Kenntnisse der einschlägigen elektrotechnischen Bestimmungen die ihnen übertragenen Arbeiten beurteilen und mögliche Gefahren erkennen können. Als Elektro-Fachkraft gelten auch ein Elektro-Betriebsleiter, ein Elektro-Betriebsleiter-Stellvertreter oder ein Betriebsaufseher für elektrotechnische Angelegenheiten eines Bergbaubetriebes, einer selbständigen Betriebsabteilung oder von Abteilungen im Falle des § 150 Abs. 3 des Berggesetzes 1975.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40028509","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40055028","since":"2004-08-01","amended_by":"BGBl. II Nr. 309/2004"} -->
 
-Wiederkehrende Überprüfung von elektrischen Betriebsmitteln und
-elektrischen Anlagen durch eine Elektro-Fachkraft
-§ 3. (1) Elektrische Betriebsmittel und elektrische Anlagen müssen durch eine Elektro-Fachkraft (§ 2 Abs. 2) regelmäßig auf ihren ordnungsgemäßen Zustand, insbesondere auf Betriebssicherheit, überprüft werden. Die regelmäßige Überprüfung von elektrischen Betriebsmitteln und elektrischen Anlagen über Tag ist mindestens jährlich, wenn sie sich jedoch in explosionsgefährdeten Bereichen in geschlossenen Räumen befinden, mindestens vierteljährlich durchzuführen. Die regelmäßige Überprüfung von elektrischen Betriebsmitteln und elektrischen Anlagen im Untertagbergbau ist mindestens vierteljährlich, wenn sie sich jedoch in explosionsgefährdeten oder in schlagwetter-, kohlenstaub- oder brandgefährdeten Bereichen befinden, mindestens monatlich vorzunehmen.
+**Wiederkehrende Überprüfung von elektrischen Betriebsmitteln und elektrischen Anlagen durch eine Elektro-Fachkraft**
+§ 3. (1) Elektrische Betriebsmittel und elektrische Anlagen müssen durch eine Elektro-Fachkraft (§ 2 Abs. 2) regelmäßig auf ihren ordnungsgemäßen Zustand, insbesondere auf Betriebssicherheit, überprüft werden. Die regelmäßige Überprüfung von elektrischen Betriebsmitteln und elektrischen Anlagen über Tag ist mindestens jährlich, durchzuführen. Die regelmäßige Überprüfung von elektrischen Betriebsmitteln und elektrischen Anlagen im Untertagbergbau ist mindestens vierteljährlich, wenn sie sich jedoch in schlagwetter-, kohlenstaub- oder brandgefährdeten Bereichen befinden, mindestens monatlich vorzunehmen.
 (2) Während vorübergehender Unterbrechungen von Bergbautätigkeiten sind elektrische Betriebsmittel und elektrische Anlagen nur dann regelmäßig zu überprüfen, wenn sie sich in Betrieb befinden. Vor Wiederinbetriebnahme elektrischer Betriebsmittel und elektrischer Anlagen müssen diese durch eine Elektro-Fachkraft (§ 2 Abs. 2) auf ihren ordnungsgemäßen Zustand, insbesondere auf Betriebssicherheit, überprüft werden.
 (3) Festgestellte sicherheitstechnische Mängel sind unverzüglich zu beheben.
 
