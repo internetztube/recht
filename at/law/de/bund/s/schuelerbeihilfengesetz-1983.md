@@ -245,14 +245,14 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 (11) (Anm.: aufgehoben durch BGBl. Nr.640/1994)
 
 ## Art. 2 § 13
-<!-- {"label":"Art. 2 § 13","id":"NOR12127006","since":"1997-03-28","amended_by":"BGBl. I Nr. 34/1997"} -->
+<!-- {"label":"Art. 2 § 13","id":"NOR40019356","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
 
 **Zuständigkeit**
 §13. Zuständig ist in Beihilfenangelegenheiten von Schülern
-- 1. an Zentrallehranstalten (§3 Abs.4 des Bundes-Schulaufsichtsgesetzes, BGBl. Nr.240/1962, an land- und forstwirtschaftlichen Bundesschulen und höheren land- und forstwirtschaftlichen Privatschulen sowie an Forstfachschulen der Bundesminister für Unterricht und kulturelle Angelegenheiten;
-- 2. an den nicht unter Z1 fallenden land- und forstwirtschaftlichen Schulen in erster Instanz der für die Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für Unterricht und kulturelle Angelegenheiten;
-- 3. an den Schulen für den medizinisch-technischen Fachdienst in erster Instanz der für diese Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für Arbeit, Gesundheit und Soziales;
-- 4. an den übrigen Schulen in erster Instanz der für die Schule örtlich zuständige Landesschulrat, in zweiter Instanz der Bundesminister für Unterricht und kulturelle Angelegenheiten.
+- 1. an Zentrallehranstalten (§3 Abs.4 des Bundes-Schulaufsichtsgesetzes, BGBl. Nr.240/1962, an land- und forstwirtschaftlichen Bundesschulen und höheren land- und forstwirtschaftlichen Privatschulen sowie an Forstfachschulen der Bundesminister für Bildung, Wissenschaft und Kultur;
+- 2. an den nicht unter Z1 fallenden land- und forstwirtschaftlichen Schulen in erster Instanz der für die Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für Bildung, Wissenschaft und Kultur;
+- 3. an den Schulen für den medizinisch-technischen Fachdienst in erster Instanz der für diese Schule örtlich zuständige Landeshauptmann, in zweiter Instanz der Bundesminister für soziale Sicherheit und Generationen;
+- 4. an den übrigen Schulen in erster Instanz der für die Schule örtlich zuständige Landesschulrat, in zweiter Instanz der Bundesminister für Bildung, Wissenschaft und Kultur.
 
 ## Art. 2 § 14
 <!-- {"label":"Art. 2 § 14","id":"NOR12128498","since":"1999-04-10","amended_by":"BGBl. I Nr. 54/1999"} -->
@@ -279,12 +279,12 @@ Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen
 Die abgabenrechtliche Geheimhaltungspflicht des §48a der Bundesabgabenordnung gilt für die in §13 angeführten Behörden sinngemäß. Die Auskunftspflicht der Abgabenbehörden erstreckt sich nicht auf solche Daten, die aus vorgelegten Abgabenbescheiden ersichtlich sind.
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR12127009","since":"1997-03-01","amended_by":"BGBl. I Nr. 34/1997"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40019357","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
 
 **Besondere Verfahrensvorschriften**
-§16. (1) Die Beihilfen gemäß §§9 und 11 sind jeweils für ein Schuljahr, an Schulen für Berufstätige für ein Halbjahr, zu gewähren. Bei den Schulen für den medizinisch-technischen Fachdienst gilt ein Jahr der Ausbildung als Schuljahr.
-(2) Die Anwendung des §57 des Allgemeinen Verwaltungsverfahrensgesetzes1991 ist auch ohne Vorliegen der dort angeführten Voraussetzungen auf Verfahren auf Grund dieses Bundesgesetzes zulässig.
-(3) Ausfertigungen, die in Lochkartentechnik oder in einem ähnlichen Verfahren hergestellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung.
+§ 16. (1) Die Beihilfen gemäß §§ 9 und 11 sind jeweils für ein Schuljahr, an Schulen für Berufstätige für ein Halbjahr, zu gewähren. Bei den Schulen für den medizinisch-technischen Fachdienst gilt ein Jahr der Ausbildung als Schuljahr.
+(2) Die Anwendung des § 57 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 ist auch ohne Vorliegen der dort angeführten Voraussetzungen auf Verfahren auf Grund dieses Bundesgesetzes zulässig.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 75/2001)
 (4) Berufungen gegen Bescheide, in denen das Erlöschen und das Sinken des Anspruches auf Beihilfe bei geänderter Bedürftigkeit festgestellt wird, haben keine aufschiebende Wirkung.
 (5) Wird der Bezug einer Beihilfe erschlichen, so ist der Bescheid, mit dem sie zuerkannt wird, nichtig.
 (6) über Anträge in Schülerbeihilfenangelegenheiten ist ohne unnötigen Aufschub, spätestens aber binnen drei Monaten, zu entscheiden.
@@ -362,16 +362,16 @@ Die abgabenrechtliche Geheimhaltungspflicht des §48a der Bundesabgabenordnung g
 § 24. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## Art. 2 § 25
-<!-- {"label":"Art. 2 § 25","id":"NOR12128502","since":"1999-09-01","amended_by":"BGBl. I Nr. 54/1999"} -->
+<!-- {"label":"Art. 2 § 25","id":"NOR40019361","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
 
 §25. Mit der Vollziehung sind betraut:
 - 1. des §1 Abs.2 und des §21 Abs.6 erster Satz der Bundesminister für Justiz,
 - 2. des §15 Abs.5, des §21 Abs.6 zweiter Satz und des §22 der Bundesminister für Finanzen,
-- 3. hinsichtlich der Schulen für den medizinisch-technischen Fachdienst der Bundesminister für Arbeit, Gesundheit und Soziales und
-- 4. im übrigen der Bundesminister für Unterricht und kulturelle Angelegenheiten.
+- 3. hinsichtlich der Schulen für den medizinisch-technischen Fachdienst der Bundesminister für soziale Sicherheit und Generationen und
+- 4. im übrigen der Bundesminister für Bildung, Wissenschaft und Kultur.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR12128503","since":"1999-04-10","amended_by":"BGBl. I Nr. 54/1999"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40019362","since":"2001-07-13","amended_by":"BGBl. I Nr. 75/2001"} -->
 
 §26. (1) §1 Abs.7, §3 Abs.2, §8 Abs.2, §11 Abs.1, §12 Abs.9 und 11, §13, §16 Abs.2, §18 Abs.2 sowie §25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.186/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
 (2) §1 Abs.7, §3, §4 Abs.2, §5 Z2, §6, §9 Abs.1, §10, §11 Abs.2, §12 Abs.2 bis 6 und 8 bis 10, §18 Abs.2 und 3 sowie §24a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr.640/1994 treten mit 1.September 1994 in Kraft.
@@ -384,6 +384,10 @@ Die abgabenrechtliche Geheimhaltungspflicht des §48a der Bundesabgabenordnung g
 - 1. §14 Abs.4 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 2. §1 samt Überschrift, §1a samt Überschrift, §1b samt Überschrift, §2 Abs.1 und 5, §3 Abs.6, §4 Abs.1 und 4, §5 Z1, §8 Abs.1 Z1 und Abs.4 Z2 lit.a, §9 Abs.1, 1a und 3, §10 Abs.1, 1a, 1b, 4 und 5, §11 Abs.1, 2 und 4, §11a Abs.1 und 2, die Überschrift des §12, §12 Abs.2, 3, 4, 5, 6, 8, 9 und 10, §15 Abs.5, §18 Abs.2, §20a samt Überschrift sowie §25 Z1 und 2 treten mit 1.September 1999 in Kraft,
 - 3. §24a und §24b treten mit Ablauf des 31.August 1999 außer Kraft.
+(7) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl.I Nr.75/2001 treten wie folgt in Kraft bzw. außer Kraft:
+- 1. §13 Z1, 2, 3 und 4 sowie §25 Z3 und 4 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
+- 2. §3 Abs.6, §4 Abs.4, §9 Abs.1a und 3, §10 Abs.1a, §11 Abs.2 und 4, §11a Abs.1, §12 Abs.2, 3, 4, 5 Z2 sowie Abs.6, 8, 9 und 10, §20a, §23 sowie §23a treten mit 1.September 2001 in Kraft,
+- 3. §16 Abs.3 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
