@@ -41,25 +41,23 @@ language_status: "official"
 (5) Die in diesem Bundesgesetz enthaltenen Verweise auf andere Bundesgesetze gelten als Verweise auf die jeweils geltende Fassung, sofern in den einzelnen Verweisen nicht auf eine bestimmte Fassung verwiesen wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12159118","since":"1998-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR12159909","since":"1999-07-15","amended_by":"BGBl. I Nr. 108/1999"} -->
 
 **Anzuwendende Vorschriften**
 § 2. Für die Beförderung gefährlicher Güter gemäß § 1 Abs. 1 gelten folgende Vorschriften:
 - 1. für die Beförderung gemäß § 1 Abs. 1 Z 1
-  - a) innerhalb Österreichs sowie mit einem in einem Mitgliedstaat des Europäischen Wirtschaftsraums registrierten oder zum Verkehr zugelassenen Fahrzeug von Österreich in einen Mitgliedstaat des Europäischen Wirtschaftsraums und von einem Mitgliedstaat des Europäischen Wirtschaftsraums nach Österreich:
-die Anhänge A und B der Richtlinie 94/55/EG des Rates vom 21. November 1994 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für den Gefahrguttransport auf der Straße, ABl. Nr. L 319 vom 12. 12. 1994, S 7, in der Fassung der Richtlinie 96/86/EG der Kommission vom 13. Dezember 1996, ABl. Nr. L 335 vom 24. 12. 1996, S 43;
+  - a) innerhalb Österreichs sowie mit einem in einem Mitgliedstaat des Europäischen Wirtschaftsraums registrierten oder zum Verkehr zugelassenen Fahrzeug von Österreich in einen Mitgliedstaat des Europäischen Wirtschaftsraums und von einem Mitgliedstaat des Europäischen Wirtschaftsraums nach Österreich: die Anlagen A und B der Richtlinie 94/55/EG des Rates vom 21. November 1994 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für den Gefahrguttransport auf der Straße, ABl. Nr. L 319 vom 12. Dezember 1994, S 7, in der Fassung der Richtlinie 1999/47/EG der Kommission vom 21. Mai 1999, ABl. Nr. L 169 vom 5. Juli 1999, S 1;
   - b) in allen übrigen Fällen:
-das Europäische Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße (ADR), BGBl. Nr. 522/1973, in der Fassung der Änderung der Anlagen A und B, BGBl. III Nr. 37/1998;
+das Europäische Übereinkommen über die internationale Beförderung gefährlicher Güter auf der Straße (ADR), BGBl. Nr. 522/1973, in der Fassung der Änderung der Anlagen A und B, BGBl. III Nr. 211/1998;
 - 2. für die Beförderung gemäß § 1 Abs. 1 Z 2
-  - a) innerhalb Österreichs sowie von Österreich in einen Mitgliedstaat des Europäischen Wirtschaftsraums und von einem Mitgliedstaat des Europäischen Wirtschaftsraums nach Österreich:
-der Anhang der Richtlinie 96/49/EG des Rates vom 23. Juli 1996 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für die Eisenbahnbeförderung gefährlicher Güter, ABl. Nr. L 235 vom 17. 9. 1996, S 25, in der Fassung der Richtlinie 96/87/EG der Kommission vom 13. Dezember 1996, ABl. Nr. L 335 vom 24. 12. 1996, S 45;
+  - a) innerhalb Österreichs sowie von Österreich in einen Mitgliedstaat des Europäischen Wirtschaftsraums und von einem Mitgliedstaat des Europäischen Wirtschaftsraums nach Österreich: der Anhang der Richtlinie 96/49/EG des Rates vom 23. Juli 1996 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten für die Eisenbahnbeförderung gefährlicher Güter, ABl. Nr. L 235 vom 17. September 1996, S 25, in der Fassung der Richtlinie 1999/48/EG der Kommission vom 21. Mai 1999, ABl. Nr. L 169 vom 5. Juli 1999, S 59;
   - b) in allen übrigen Fällen:
-das Übereinkommen über den internationalen Eisenbahnverkehr (COTIF), Anhang B - Einheitliche Rechtsvorschriften für den Vertrag über die internationale Eisenbahnbeförderung von Gütern (CIM), Anlage I - Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID), BGBl. Nr. 137/1967, in der Fassung der Änderung BGBl. III Nr. 39/1997;
+das Übereinkommen über den internationalen Eisenbahnverkehr (COTIF), Anhang B - Einheitliche Rechtsvorschriften für den Vertrag über die internationale Eisenbahnbeförderung von Gütern (CIM), Anlage I - Ordnung für die internationale Eisenbahnbeförderung gefährlicher Güter (RID), BGBl. Nr. 137/1967, in der Fassung der Änderung BGBl. III Nr. 13/1999;
   - c) Beförderungen von oder nach den Republiken der ehemaligen Sowjetunion, die nicht Vertragsparteien des COTIF sind, mit Eisenbahnwagen, die zum Eisenbahnverkehr in einem Staat zugelassen sind, der nicht Vertragspartei des COTIF ist, dürfen auf österreichischem Gebiet auch auf Grund der Regelungen eines Sondertarifs durchgeführt werden. Eisenbahnunternehmen, die Beförderungen gemäß diesen Regelungen durchzuführen beabsichtigen, haben um Bewilligung durch den Bundesminister für Wissenschaft und Verkehr anzusuchen. Diese ist zu erteilen, wenn durch geeignete Maßnahmen und Auflagen sichergestellt ist, daß ein der Regelung in lit. b gleichwertiger Sicherheitsstandard gewahrt bleibt;
 - 3. für die Beförderung gemäß § 1 Abs. 1 Z 3:
-die §§ 5, 9, 12, 13, 14, 16, 35, 40, 103, 109 und 119 des Schiffahrtsgesetzes, BGBl. I Nr. 62/1997, und die Verordnung des Bundesministers für Wissenschaft und Verkehr über die Beförderung gefährlicher Güter auf Wasserstraßen (ADN-Verordnung), BGBl. II Nr. 295/1997;
+die §§ 5, 9, 12, 13, 14, 16, 35, 40, 103, 109 und 119 des Schiffahrtsgesetzes, BGBl. I Nr. 62/1997, und die Verordnung des Bundesministers für Wissenschaft und Verkehr über die Beförderung gefährlicher Güter auf Wasserstraßen (ADN-Verordnung), BGBl. II Nr. 295/1997 in der jeweils geltenden Fassung;
 - 4. für die Beförderung gemäß § 1 Abs. 1 Z 4:
-Kapitel VII des SOLAS-Übereinkommens gemäß § 2 Abs. 1 SSEG, BGBl. Nr. 387/1996, mit nachstehenden Codes:
+Kapitel VII des SOLAS-Übereinkommens gemäß § 2 Abs. 1 SSEG, BGBl. Nr. 387/1996 mit nachstehenden Codes:
   - a) International Maritime Dangerous Goods Code (IMDG Code),
   - b) International Code for the Construction and Equipment of Ships Carrying Dangerous Chemicals in Bulk (IBC Code),
   - c) Code for the Construction and Equipment of Ships Carrying Dangerous Chemicals in Bulk (BCH Code),
@@ -67,8 +65,8 @@ Kapitel VII des SOLAS-Übereinkommens gemäß § 2 Abs. 1 SSEG, BGBl. Nr. 387/19
   - e) Code for the Construction and Equipment of Ships Carrying Liquified Gases in Bulk (GC Code) und
   - f) Code for Existing Ships Carrying Liquified Gases in Bulk;
 - 5. für die Beförderung gemäß § 1 Abs. 1 Z 5:
-Anhang 18 des Abkommens über die internationale Zivilluftfahrt, BGBl. Nr. 97/1949, mit nachstehenden technischen Anweisungen:
-International Civil Aviation Organization - Technical Instructions for the Safe Transport of Dangerous Goods by Air (ICAO - TI) Edition 1997-1998.
+Anhang 18 des Abkommens über die internationale Zivilluftfahrt, BGBl. Nr. 97/1949 mit nachstehenden technischen Anweisungen:
+International Civil Aviation Organization - Technical Instructions for the Safe Transport of Dangerous Goods by Air (ICAO - TI) Edition 1999-2000.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12159119","since":"1998-09-01"} -->
@@ -102,7 +100,7 @@ die gefährliche Güter befördert, lädt, entlädt oder befördern läßt, sowi
 - 11. Streitkräfte sind das Bundesheer sowie ausländische Streitkräfte, die sich mit Zustimmung der Republik Österreich im Bundesgebiet befinden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12159120","since":"1998-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR12159910","since":"1999-07-15","amended_by":"BGBl. I Nr. 108/1999"} -->
 
 **2. Abschnitt**
 Verpackungen, Container und Tanks - Verwendung;
@@ -111,8 +109,8 @@ Fahrzeuge - Verwendung
 Zulässigkeit der Verwendung von Verpackungen, Containern und Tanks
 § 4. Verpackungen einschließlich Großpackmittel (IBC) dürfen als Versandstücke sowie Container und Tanks dürfen für Beförderungen im Sinne dieses Bundesgesetzes nur verwendet werden, wenn
 - 1. die Beförderung der jeweiligen gefährlichen Güter in der vorgesehenen Verpackung, im vorgesehenen Container oder im vorgesehenen Tank auf Grund der gemäß § 2 in Betracht kommenden Vorschriften zulässig ist,
-- 2. sie, wenn dies in den gemäß § 2 in Betracht kommenden Vorschriften vorgeschrieben ist, diesen Vorschriften entsprechend geprüft, überprüft und genehmigt sind,
-- 3. ihr Bauartmuster, wenn dies in den gemäß § 2 in Betracht kommenden Vorschriften vorgeschrieben ist, diesen Vorschriften entsprechend genehmigt ist und sie diesem entsprechen und
+- 2. sie, wenn dies in den gemäß § 2 in Betracht kommenden Vorschriften vorgeschrieben ist, diesen Vorschriften entsprechend geprüft, überprüft und zugelassen sind,
+- 3. ihr Bauartmuster, wenn dies in den gemäß § 2 in Betracht kommenden Vorschriften vorgeschrieben ist, diesen Vorschriften entsprechend zugelassen ist und sie diesem entsprechen und
 - 4. an ihnen die auf Grund der gemäß § 2 in Betracht kommenden Vorschriften vorgeschriebenen Aufschriften, Gefahrzettel und sonstigen Informationen über die gefährlichen Güter, die Verpackung, den Container oder den Tank diesen Vorschriften entsprechend angebracht sind.
 
 ## § 5
@@ -539,6 +537,14 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 - 1. hinsichtlich § 8 Abs. 5 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr,
 - 2. hinsichtlich der §§ 21 und 22 der Bundesminister für Inneres und
 - 3. in allen übrigen Fällen der Bundesminister für Wissenschaft und Verkehr.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12162015","since":"1999-07-15"} -->
+
+**Artikel II**
+**Notifikationshinweis gemäß Artikel 12 der Richtlinie 98/34/EG**
+**(Anm.: aus BGBl. I Nr. 108/1999, zu den §§ 2 und 4, BGBl. I Nr. 145/1998)**
+Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, welche das Verfahren nach der Richtlinie 83/189/EWG kodifiziert, unter der Notifikationsnummer 99/131/A notifiziert.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12159150","since":"1998-08-21"} -->
