@@ -367,12 +367,14 @@ Außerordentlicher Zivildienst
 (3) Das Verpflegsgeld nach Abs. 1 ist von der Einrichtung ehestens, im Falle der Z 2 jedoch spätestens am zweiten Werktag nach Wiederantritt des Dienstes, auszuzahlen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12062054","since":"1988-12-01","amended_by":"BGBl. Nr. 598/1988"} -->
+<!-- {"label":"§ 26","id":"NOR12062657","since":"1990-07-01","amended_by":"BGBl. Nr. 453/1990"} -->
 
 § 26. (1) Dem Zivildienstleistenden gebührt für jeden Tag des Zivildienstes ein Taggeld.
 (2) Das Taggeld beträgt im Falle
-- 1. eines ordentlichen Zivildienstes gemäß § 8 Abs. 1 45 S,
-- 2. eines ordentlichen Zivildienstes gemäß § 8a Abs. 1 65 S,
+- 1. eines ordentlichen Zivildienstes gemäß § 8 Abs. 1, und zwar bei Leistung
+  - a) eines Grundzivildienstes (§ 7 Abs. 1 und 3) 60 S und
+  - b) von Zivildienstübungen (§ 7 Abs. 2) 45 S,
+- 2. eines ordentlichen Zivildienstes gemäß § 8a Abs. 165 S,
 - 3. eines außerordentlichen Zivildienstes gemäß § 8a Abs. 6 100 S und
 - 4. eines außerordentlichen Zivildienstes gemäß § 21 Abs. 1 65 S.
 
@@ -902,12 +904,12 @@ betraut.
 (2) Mit der Wahrnehmung der dem Bund nach diesem Bundesgesetz als Träger von Privatrechten obliegenden Aufgaben ist der Bundesminister für Inneres betraut.
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12160760","since":"1988-12-01"} -->
+<!-- {"label":"Art. 1","id":"NOR12160771","since":"1990-07-01"} -->
 
 **Artikel I**
 **(Verfassungsbestimmung)**
-**(Anm.: aus BGBl. Nr. 598/1988, zum BGBl. Nr. 679/1986)**
-Die Erlassung und Aufhebung von Vorschriften, wie sie im Art. II des vorliegenden Bundesgesetzes enthalten sind, sowie die Vollziehung dieser Vorschriften sind auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz in der Fassung von 1929 anderes vorsieht.
+**(Anm.: aus BGBl. Nr. 453/1990, zu § 26, BGBl. Nr. 679/1986)**
+Die Erlassung und Aufhebung von Vorschriften, wie sie im Artikel II des vorliegenden Bundesgesetzes enthalten sind, sowie die Vollziehung dieser Vorschriften sind auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz in der Fassung von 1929 anderes vorsieht.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160768","since":"1989-06-01","amended_by":"BGBl. Nr. 251/1989"} -->
