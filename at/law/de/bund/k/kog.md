@@ -112,7 +112,7 @@ language_status: "official"
 (2) Die RTR-GmbH hat dabei die Durchführung wissenschaftlicher Analysen zu Angelegenheiten, die mit den Aufgaben der von ihr unterstützten Regulierungsbehörden in Zusammenhang stehen, insbesondere über Fragen der Frequenzplanung und Frequenzoptimierung, über die Qualität, den Preis, das Kundenservice und den Zugang zu Diensten, über den Einsatz neuer Technologien und Dienste sowie über die Marktverhältnisse, zu veranlassen und durch geeignete Maßnahmen für die Zurverfügungstellung von Informationen für die Öffentlichkeit zu sorgen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40017147","since":"2001-04-01"} -->
+<!-- {"label":"§ 10","id":"NOR40063562","since":"2003-08-20","amended_by":"BGBl. I Nr. 21/2005"} -->
 
 **Finanzierung und Verwaltung der Finanzmittel**
 § 10. (1) Zur Finanzierung des Aufwandes der RTR-GmbH dienen Einnahmen aus Konzessionsgebühren (§ 17 Abs. 1 TKG) und Finanzierungsbeiträge.
@@ -172,10 +172,10 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 (3) Bei Beschwerden an den Bundeskommunikationssenat werden die Tage des Postenlaufs in die Frist nicht eingerechnet.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40017152","since":"2001-04-01"} -->
+<!-- {"label":"§ 15","id":"NOR40042847","since":"2003-08-20","amended_by":"BGBl. I Nr. 70/2003"} -->
 
 **Verwaltungsstrafen**
-§ 15. Wer der Verpflichtung zur Erteilung von Auskünften und zur Gewährung der Einschau in Aufzeichnungen und Bücher nach § 10 Abs. 8 trotz Aufforderung nicht nachkommt, begeht eine Verwaltungsübertretung und ist, so weit es sich bei dem Unternehmen um einen Rundfunkveranstalter handelt, von der KommAustria, so weit es sich bei dem Unternehmen um einen Anbieter von Telekommunikationsdiensten handelt, von der Telekom-Control-Kommission mit Geldstrafe bis zu 58 000 Euro zu bestrafen. Die Strafgelder fließen dem Bund zu.
+§ 15. Wer der Verpflichtung zur Erteilung von Auskünften und zur Gewährung der Einschau in Aufzeichnungen und Bücher nach § 10 Abs. 13 trotz Aufforderung nicht nachkommt, begeht eine Verwaltungsübertretung und ist, so weit es sich bei dem Unternehmen um einen Rundfunkveranstalter handelt, von der KommAustria, so weit es sich bei dem Unternehmen um einen Anbieter von Telekommunikationsdiensten handelt, von der Telekom-Control-Kommission mit Geldstrafe bis zu 58 000 Euro zu bestrafen. Die Strafgelder fließen dem Bund zu.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40017153","since":"2001-04-01"} -->
@@ -184,7 +184,7 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 § 16. Sofern in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird und nicht ausdrücklich auf eine bestimmte Fassung verwiesen wird, sind diese jeweils in ihrer geltenden Fassung anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40017154","since":"2001-04-01"} -->
+<!-- {"label":"§ 17","id":"NOR40042848","since":"2003-08-20","amended_by":"BGBl. I Nr. 70/2003"} -->
 
 **In-Kraft-Treten**
 § 17. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -192,6 +192,7 @@ Der Erstattung eines Besetzungsvorschlages gemäß lit. a hat eine Ausschreibung
 (3) Der Bundeskanzler hat bis zur Bestellung des Leiters der KommAustria einen Bediensteten des Bundeskanzleramtes mit der Funktion des Leiters der Behörde provisorisch zu betrauen.
 (4) Bis zur Bestellung der Geschäftsführer gemäß § 5 Abs. 1 hat der Bundeskanzler einen Geschäftsführer für den Rundfunkbereich und der Bundesminister für Verkehr, Innovation und Technologie einen Geschäftsführer für den Telekommunikationsbereich provisorisch zu bestellen.
 (5) In Angelegenheiten der Telekom-Control-GmbH, die auf Grund der Verschmelzung auf die RTR-GmbH übergegangen sind und die sich auf Sachverhalte vor In-Kraft-Treten dieses Bundesgesetzes beziehen und von der Generalversammlung zu entscheiden sind, nimmt abweichend von § 5 Abs. 1 letzter Satz die Funktion der Generalversammlung der Bundesminister für Verkehr, Innovation und Technologie wahr.
+(6) Personen und Unternehmen, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes eine Konzession nach dem TKG innehaben, haben bis zum mit 31. Dezember 2003 Finanzierungsbeiträge nach § 10 KOG idF BGBl. I Nr. 32/2001 zu leisten.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40017155","since":"2001-04-01"} -->
