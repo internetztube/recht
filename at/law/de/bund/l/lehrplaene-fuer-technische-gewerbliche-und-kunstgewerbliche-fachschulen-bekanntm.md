@@ -109,594 +109,215 @@ Die in den Anlagen wiedergegebenen Lehrpläne für den Religionsunterricht wurde
 ## Anl. 1a
 <!-- {"label":"Anl. 1a","id":"NOR12106788","since":"1993-10-16","amended_by":"BGBl. Nr. 702/1993"} -->
 
-Anlage 1A.6.7
------------------
-LEHRPLAN DER FACHSCHULE FÜR FLUGTECHNIK
+Anlage 1A.6.6
+-------------
+**LEHRPLAN DER FACHSCHULE FÜR REPRODUKTIONS- UND DRUCKTECHNIK**
+**Ausbildungszweig Drucktechnik**
 I. STUNDENTAFEL
 (Gesamtstundenanzahl und Stundenausmaß der einzelnen
 Unterrichtsgegenstände)
----------------------------------------------------------------------
+__________________________________________________________________
 Wochenstunden Lehrver-
-A. Pflichtgegenstände Summe pflich-
-Klasse tungs-
-1. 2. 3. 4. gruppe
----------------------------------------------------------------------
-1. Religion ................... 2 2 2 2 8 (III)
-2. Deutsch .................... 3 2 2 2 9 (I)
-3. Englisch ................... 2 2 2 2 8 (I)
-4. Geschichte ................. 2 - - - 2 (III)
-5. Geographie ................. 2 - - - 2 (III)
-6. Wirtschaftliche Bildung,
-Rechtskunde und Politische
-Bildung .................... - - 2 2 4 III
-7. Luftfahrtenglisch .......... - - - 2 2 (II)
-8. Leibesübungen .............. 2 2 2 2 8 (IVa)
-9. Mathematik und angewandte
-Mathematik ................. 5 2 - - 7 (I)
-10. Physik und angewandte Physik 2 2 - - 4 (II)
-11. Chemie, angewandte Chemie
-und Umwelttechnik .......... 2 1 - - 3 II
-12. Elektronische
-Datenverarbeitung und
-angewandte elektronische
-Datenverarbeitung .......... - 2 - - 2 I
-13. Mechanik ................... 3 2 2 - 7 (I)
-14. Elektrotechnik und
-Elektronik ................. - 3 2 2 7 I
-15. Instrumente und Avionik .... - - 3 2 5 I
-16. Maschinenelemente .......... - 2 2 - 4 I
-17. Triebwerke ................. - - 2 4 6 I
-18. Fertigungstechnik .......... 2 2 2 - 6 I
-19. Luftfahrzeugbau ............ - 2 2 2 6 I
-20. Konstruktionsübungen ....... 3 3 3 3 12 I
-21. Werkstättenlaboratorium .... - - - 3 3 (III)
-22. Werkstätte ................. 9 11 12 12 44 (Va)
----------------------------------------------------------------------
-Gesamtwochenstundenzahl ... 39 40 40 40 159
-23. Pflichtpraktikum ........... mindestens acht Wochen vor Eintritt
-in die 4. Klasse.
----------------------------------------------------------------------
+Pflichtgegenstände Klasse Summe pflich-
+1. 2. 3. 4. tungs-
+gruppe
+__________________________________________________________________
+1 Religion ..................... 2 2 2 2 8 (III)
+2 Deutsch ...................... 3 2 2 2 9 (I)
+3 Lebende Fremdsprache (Englisch)2 2 - - 4 (I)
+4 Geschichte ................... - 2 - - 2 (III)
+5 Geographie und
+Wirtschaftskunde ............. 2 - - - 2 (III)
+6 Wirtschaftliche Bildung,
+Rechtskunde und
+Politische Bildung ........... - - 2 2 4 III
+7 Leibesübungen ................ 2 2 2 2 8 (IVa)
+8 Mathematik und
+angewandte Mathematik ........ 4 2 - - 6 (I)
+9 Physik und angewandte Physik . 2 2 - - 4 (II)
+10 Chemie, angewandte Chemie
+und Umwelttechnik ............ - 2 2 - 4 II
+11 Elektronische Datenverarbeitung
+und angewandte elektronische
+Datenverarbeitung ............ - 2 - - 2 I
+12 Allgemeine
+Betriebswirtschaftslehre *1) . - - 2 2 4 I
+13 Betriebswirtschaftslehre
+der Reproduktions- und
+Drucktechnik *2) ............. - - - 2 2 I
+14 Bedruckstofftechnologie ...... - - 2 - 2 I
+15 Bildtechnologie .............. - - - 2 2 I
+16 Reproduktions und
+Drucktechnologie *3) ......... - - - 8 8 I
+17 Meß- und Prüftechnik *3) ..... - - 2 2 4 I
+18 Betriebstechnik............... - - 4 2 6 I
+19 Fachkunde und Werkstätte .... 21 22 20 14 77 V
+_________________________________________________________________
+Gesamtwochenstundenzahl .. 38 40 40 40 158
+20 Pflichtpraktikum mindestens vier Wochen vor
+Eintritt in die letzte Klasse.
+_________________________________________________________________
 Wochenstunden Lehrver-
-B. Freigegenstände *1) pflich-
-Klasse tungs-
-1. 2. 3. 4. gruppe
----------------------------------------------------------------------
+Freigegenstände *6) Klasse pflich-
+1. 2. 3. 4. tungs-
+gruppe
+__________________________________________________________________
 Stenotypie ..................... 2 2 - - (V)
-Darstellende Geometrie ......... 2 - - - (I)
-Flugfunktelefonie .............. - - 2 2 II
-Flugbetrieb .................... - - - 2 II
-Elektronische Datenverarbeitung - - 2 - I
+Lebende Fremdsprache (Englisch) - - 2 2 (I)
+Grundlagen des Maschinenbaues *4) 2 - - - I
+Rechnerunterstütztes
+betriebliches Rechnungswesen .... - - 2 2 I
+Aktuelle Fachgebiete ............ - - 2 2 I bis VI
+__________________________________________________________________
+Unverbindliche Übungen *6)
+__________________________________________________________________
+Leibesübungen (bis zu) 2 2 2 2 (IVa)
+__________________________________________________________________
+Förderunterricht *6)
+__________________________________________________________________
+Deutsch ........................ *5) (I)
+Lebende Fremdsprache (Englisch) *5) (I)
+Mathematik und
+angewandte Mathematik .......... *5 (I)
 ---------------------------------------------------------------------
-C. Unverbindliche Übungen *1)
----------------------------------------------------------------------
-Leibesübungen .................. 2 2 2 2 (IVa)
----------------------------------------------------------------------
-D. Förderunterricht *1)
----------------------------------------------------------------------
-Deutsch ........................ *2) *2) *2) *2) (I)
-Englisch ....................... *2) *2) *2) *2) (I)
-Mathematik und angewandte
-Mathematik ..................... *2) *2) *2) *2) (I)
-Mechanik ....................... *2) *2) *2) *2) (I)
----------------------------------------------------------------------
-*1) Siehe Anlage 1A, Abschnitt Ia.
-*2) Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Klasse bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
+*1) Einschließlich Rechnungswesen, Schriftverkehr. *2) Einschließlich Kalkulation sowie Verlags- und Zeitungswesen. *3) Mit Übungen.
+*4) Mit Konstruktionsübungen.
+*5) Bei Bedarf in jeder Klasse, in der der entsprechende
+Pflichtgegenstand vorgesehen ist, je 1 oder 2 Kurse zu jeweils höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 3 Unterrichtsstunden pro Woche).
+*6) Siehe Anlage 1A, Abschnitt Ia.
 II. ALLGEMEINES BILDUNGSZIEL
-Siehe Anlage 1A.
+Siehe Anlage 1 A.
 III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 Siehe Anlage 1A.
 IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 Siehe Anlage 1A.
-V. BILDUNGS- UND LEHRAUFGABE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
-GRUNDSÄTZE
+**V. BILDUNGS- UND LEHRAUFGABE DER EINZELNEN**
+**UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE**
+**EINZELNEN SCHULSTUFEN, DIDAKTISCHE GRUNDSÄTZE**
 **A. PFLICHTGEGENSTÄNDE**
 2. DEUTSCH
 Siehe Anlage 1A.
-3. ENGLISCH
-Bildungs- und Lehraufgabe:
-Der Schüler soll einfache englische Texte, insbesondere mit technischem Inhalt, unter Verwendung von zweisprachigen Wörterbüchern lesen und sinngemäß ins Deutsche übertragen können. Er soll einfache Sachverhalte des Alltages und der Berufswelt - erforderlichenfalls unter Verwendung eines zweisprachigen Wörterbuches - in verständlichem Englisch mündlich und schriftlich beschreiben und diskutieren können.
-Lehrstoff:
-- 1. Klasse (2 Wochenstunden):
-Alltag und Aktuelles:
-Routinesituationen, isolierte Sachverhalte.
-Wirtschaft und Arbeitswelt:
-Industriezweige, Berufe.
-Technik und Hilfswissenschaften:
-Werkzeuge, Geräte, Maschinen und Produkte der Technik (Grobaufbau, Verwendungszweck). Grundrechenoperationen; naturwissenschaftliche Methoden, Symbole, Größen; Maße und Gewichte.
-- 2. Klasse (2 Wochenstunden):
-Alltag und Aktuelles:
-Sachverhalte mit einfacher Struktur.
-Wirtschaft und Arbeitswelt:
-Arbeitsplätze.
-Technik und Hilfswissenschaften:
-Werkzeuge, Geräte, Maschinen und Produkte der Technik (Bauarten, Funktion, Bedienung). Naturgesetze; einfache geometrische Darstellungen.
-- 3. Klasse (2 Wochenstunden):
-Alltag und Aktuelles:
-Sachverhalte mit komplexer Struktur.
-Wirtschaft und Arbeitswelt:
-Berufliche Auslandsbeziehungen, einfache Geschäftsfälle.
-Technik und Hilfswissenschaften:
-Bauelemente, Geräte, Maschinen, Anlagen und Produkte der Fachrichtung (Bauarten, Funktion, Bedienung, Schutz, Wartung und Pflege komplexer Objekte; Anwendungen).
-- 4. Klasse (2 Wochenstunden):
-Alltag und Aktuelles:
-Kontroversielle Themen von vorwiegend regionaler oder
-überregionaler Bedeutung.
-Wirtschaft und Arbeitswelt:
-Betriebliche Organisation im Fachgebiet (Strukturen, Probleme).
-Technik:
-Bauelemente, Geräte, Maschinen, Anlagen und Produkte der Fachrichtung (Bauarten, Funktion, Bedienung, Schutz, Wartung und Pflege komplexer Objekte; Anwendungen).
-Didaktische Grundsätze:
+- 3. LEBENDE FREMDSPRACHE
+(Englisch)
 Siehe Anlage 1A.
-4. GESCHICHTE
+4.GESCHICHTE
 Siehe Anlage 1A.
-5. GEOGRAPHIE
-Siehe den Pflichtgegenstand „Geographie und Wirtschaftskunde“ in Anlage 1A.
-- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
-Bildungs- und Lehraufgabe:
+- 5. GEOGRAPHIE UND WIRTSCHAFTSKUNDE
 Siehe Anlage 1A.
-Lehrstoff:
-- 3. Klasse (2 Wochenstunden):
-Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde“ in Anlage 1A.
-- 4. Klasse (2 Wochenstunden):
-Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde“ in Anlage 1A; zusätzlich
-Luftrecht:
-Rechtsnormen über die Prüfung, den Betrieb und die Wartung von Luftfahrzeugen und Luftfahrgerät (Zivil- und Militärluftfahrt). Rechtsnormen über Luftfahrpersonal, Flugplätze, Flugsicherung. Nationale und internationale Luftfahrorganisationen.
-Didaktische Grundsätze:
-Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde“ in Anlage 1A.
-7. LUFTFAHRTENGLISCH
-Bildungs- und Lehraufgabe:
-Der Schüler soll jene grundlegenden Kenntnisse erwerben, die ihm das Verstehen englischer Betriebs- und Wartungsvorschriften ermöglichen. Weiters soll er den Funksprechverkehr zwischen Luftfahrzeugen und einer Bodenfunkstelle verstehen und selbst einfache Meldungen vermitteln können.
-Der Schüler soll in der Lage sein, die Fachausdrücke der nachstehend angeführten Bereiche zu verstehen und selbst im Sprachgebrauch zu verwenden.
-Lehrstoff:
-- 4. Klasse (2 Wochenstunden):
-Flugbetrieb:
-Vorflugkontrolle, Flugplatzanlagen, Phraseologie. Durchführung des Flugfunksprechverkehrs nach Sichtflug-Bedingungen in englischer Sprache.
-Technischer Betrieb:
-Zahlen, Fachrechnen, Flugphysik; Aufbau und Wirkungsweise von Flugzeugen, Hubschraubern, Triebwerken, Instrumenten; Elektrotechnik, Elektronik, Schaltpläne, Konstruktionszeichnungen, Diagramme, Werkzeuge, Maschinenelemente und Werkstoffe.
-Wartung:
-Instandhaltung, Instandsetzung (planmäßige, außerplanmäßige Wartungsereignisse), Fehlersuche.
-Didaktische Grundsätze:
-Der Schüler soll, ausgehend von dem bereits erreichten Beherrschungsgrad der englischen Sprache, in das berufsspezifische Englisch eingeführt werden. Dabei ist besonders auf die praxisbezogene flugtechnische Anwendung der englischen Sprache einzugehen.
-Der Lehrplan stellt einen Rahmen dar. Die ständigen Veränderungen der Flugtechnik erfordern die ununterbrochene Anpassung des Lehrgutes an die Bedürfnisse der Praxis, sodaß dem Lehrer die Verantwortung für die sorgfältige Auswahl des Lehrgutes, innerhalb des durch den Lehrplan gegebenen Rahmens, nicht abgenommen werden kann. Aktuelles ist unbedingt einzubeziehen.
-Trotz der dadurch notwendigen Beschränkung gebührt der Erarbeitung der Grundlagen und der sicheren aktiven Beherrschung des Wesentlichen der Vorzug vor einer oberflächlichen passiven Vielheit.
-Dem Lehrer bleibt es vorbehalten, die Methode seines Unterrichtes so zu wählen, daß der Schüler lernt, das Wesentliche deutlich zu erkennen, Neues mit Interesse aufzunehmen und zu verfolgen sowie Freude an der eigenen Leistung zu empfinden. Die Notwendigkeit und die Möglichkeiten der Weiterbildung sollen dem Schüler bewußt gemacht werden.
-Audiovisuelle Hilfsmittel, Wartungsvorschriften, Bauteile und Geräte sind zur praxisnahen Gestaltung und als wertvolle Ergänzung des Unterrichtes heranzuziehen. Informationen aus Fachzeitschriften und sonstigen einschlägigen Publikationen sollen den Unterricht bereichern und die Fortbildung sichern.
-8. LEIBESÜBUNGEN
+**6. WIRTSCHAFTLICHE BILDUNG,**
+RECHTSKUNDE UND POLITISCHE BILDUNG
+Siehe Anlage 1A.6.5
+7. LEIBESÜBUNGEN
 Siehe Anlage 1A.
-- 9. MATHEMATIK UND ANGEWANDTE MATHEMATIK
+- 8. MATHEMATIK UND ANGEWANDTE MATHEMATIK
+Siehe Anlage 1A.6.5
+- 9. PHYSIK UND ANGEWANDTE PHYSIK
+Siehe Anlage 1A.6.5
+- 10. CHEMIE, ANGEWANDTE CHEMIE UND UMWELTTECHNIK
+Siehe Anlage 1A.6.5
+- 11. ELEKTRONISCHE DATENVERARBEITUNG UND
+ANGEWANDTE ELEKTRONISCHE DATENVERARBEITUNG
+Siehe Anlage 1C.2.5
+- 12. ALLGEMEINE BETRIEBSWIRTSCHAFTSLEHRE
+Siehe Anlage 1A.6.5
+- 13. BETRIEBSWIRTSCHAFTSLEHRE DER
+REPRODUKTIONS- UND DRUCKTECHNIK
+Siehe Anlage 1A.6.5
+- 14. BEDRUCKSTOFFTECHNOLOGIE
+Siehe Anlage 1A.6.5
+15. BILDTECHNOLOGIE
+Siehe Anlage 1A.6.5
+- 16. REPRODUKTIONS- UND DRUCKTECHNOLOGIE
+Siehe Anlage 1A.6.5
+- 17. MESS- UND PRÜFTECHNIK
+Siehe Anlage 1A.6.5
+18. BETRIEBSTECHNIK
+Siehe Anlage 1A.6.5
+- 19. FACHKUNDE UND WERKSTÄTTE
 Bildungs- und Lehraufgabe:
-Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherheit im Rechnen mit Zahlen, Variablen und Funktionen besitzen.
+Der Schüler soll die im Fachgebiet verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe gewandt handhaben und instandhalten können. Er soll facheinschlägige Erzeugnisse des grafischen Bereiches unter Bedachtnahme auf die Eigenschaften der Werk-, Betriebs- und Hilfsstoffe selbständig herstellen können.
+Der Schüler soll die einschlägigen Sicherheitsund Unfallverhütungsvorschriften kennen und beachten.
 Lehrstoff:
-- 1. Klasse (5 Wochenstunden):
-Algebra:
-Zahlenbereiche, Gleichungen (Terme, lineare Gleichungen und Ungleichungen, Formelumwandlungen, rein quadratische Gleichung), lineare Gleichungssysteme mit bis zu 3 Variablen, Funktionen (Darstellung von Funktionen, lineare Funktionen, Geradengleichungen, Kreisfunktionen, Einheitskreis). Addition und Subtraktion von Vektoren, Multiplikation eines Vektors mit einem Skalar.
-Numerik:
-Numerisches Rechnen (Überschlagsrechnungen, Gleitkommazahlen, Zahlen begrenzter Genauigkeit, Gebrauch der in der Praxis üblichen Rechengeräte, Gebrauch von Funktionstafeln).
-Geometrie:
-Planimetrie (Kongruenz, Ähnlichkeit; Dreieck, Viereck, Vieleck, Kreis; pythagoräische Lehrsatzgruppe). Trigonometrie des rechtwinkeligen Dreiecks. Sinus- und Cosinussatz.
-- 2. Klasse (2 Wochenstunden):
-Algebra:
-Potenzen mit reellen Exponenten, Rechenoperationen mit Logarithmen; quadratische Gleichungen, Exponentialgleichungen; Potenz- und Wurzelfunktionen, Kreis- und Arkusfunktionen, Exponentialfunktion und logarithmische Funktionen. Darstellung komplexer Zahlen, algebraische und graphische Operationen.
-Geometrie:
-Summensätze; allgemeine Sinusfunktion; goniometrische Gleichungen.
-Oberflächen- und Volumsberechnungen.
-Didaktische Grundsätze:
-Siehe Anlage 1A.3.1.
-- 10. PHYSIK UND ANGEWANDTE PHYSIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll Vorgänge exakt beobachten und beschreiben können. Er soll die kausalen Zusammenhänge physikalischer Vorgänge beschreiben sowie aus den Beobachtungsergebnissen physikalische Gesetzmäßigkeiten ableiten und erklären können.
-Er soll in den für das Fachgebiet wichtigen Teilbereichen der Physik grundlegende Kenntnisse besitzen.
-Lehrstoff:
-- 1. Klasse (2 Wochenstunden):
-Allgemeine Physik:
-Aufgabe und Arbeitsweise der Physik. Gesetzliche Maßeinheiten. Internationales Einheitensystem (SI). Maßeinheiten in der Luftfahrt. Meßfehler.
-Mechanik deformierbarer Körper:
-Hydro- und Aerostatik (Aggregatzustände, Druck, Schweredruck, die Atmosphäre), Oberflächenspannung und Kapillarität. Strömungen (innere Reibung, laminare und turbulente Strömung, Viskosität).
-Elektrizität und Magnetismus:
-Elektrische Grundgrößen und Einheiten. Der Stromkreis, Leitfähigkeit und Einheitswiderstand, Ohmsches Gesetz, die Kirchhoffschen Gesetze, Serien- und Parallelschaltung, gemischte Schaltungen von Widerständen und Spannungsquellen. Magnetisches Feld, Magnetfelder von Strömen, der magnetische Kreis. Magnetische Eigenschaften von Werkstoffen.
-- 2. Klasse (2 Wochenstunden):
-Mechanik deformierbarer Körper:
-Aerodynamik (Strömungsgesetze, Strömungsformen, Grenzschicht, Unterschallwindkanäle). Kräfte am Tragflügel.
-Hochgeschwindigkeitsaerodynamik, (Schallgeschwindigkeit, Verdichtungsstoß, Machzahl).
-Mechanische Schwingungen und Wellen:
-Charakteristische Eigenschaften. Akustik einschließlich Infraschall
-und Ultraschall.
-Optik:
-Strahlenoptik, Wellenoptik (Beugung, Interferenz, Polarisation).
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Fachrichtung. Im Sinne der Bildungs- und Lehraufgabe bewährt sich das Ausgehen vom experimentellen Nachweis der physikalischen Zusammenhänge, gefolgt von der Erläuterung an Beispielen aus dem Bereich der Elektrotechnik und der Elektronik.
-- 11. CHEMIE, ANGEWANDTE CHEMIE UND UMWELTTECHNIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll die für die Fachrichtung bedeutsamen Begriffe und Gesetze der Chemie beherrschen.
-Der Schüler soll Strukturen im Aufbau der Werk- und Hilfsstoffe der Fachrichtung beschreiben können. Er soll den Aufbau, die Funktion und den Einsatz der im Fachgebiet verwendeten Stoffe sowie deren Auswirkungen auf die Umwelt kennen.
-Lehrstoff:
-- 1. Klasse (2 Wochenstunden):
-Begriffe und Gesetze:
-Atomaufbau und Periodensystem; chemische Bindung; Oxidationszahl; pH-Wert; Redoxreaktionen, Elektrolyse, Energieverhältnisse chemischer Reaktionen. Stöchiometrische Gesetze und einfache Berechnungen, Verbrennung und Luftbedarf.
-Anorganische Werk- und Hilfsstoffe:
-Metalle, Nichtmetalle; Redoxreihe; Galvanostegie.
-- 2. Klasse (1 Wochenstunde):
-Kohlenwasserstoffe:
-Molekularer Aufbau, Nomenklatur, Rohstoffbasis, in organischen Werkstoffen des Fachgebietes enthaltene funktionelle Gruppen. Kunststoffe (molekularer Aufbau, Eigenschaften), Treibstoffe und Betriebsmittel der Luftfahrt.
-Umwelttechnik:
-Luft-, Abwässer- und Bodenverunreinigungen (Entstehung, Vorbeugung, Behebung). Sondermüll. Biologisch gefährliche Stoffe am Arbeitsplatz. Feuerlöschmittel. Sozial- und wirtschaftspolitische Aspekte (Verursacherprinzip; Interessenkonflikte).
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Fachrichtung. Aus methodischen Gründen erweist es sich als zweckmäßig, die erforderlichen Versuche vor allem in der 2. Klasse durch audiovisuelle Hilfsmittel zu unterstützen.
-- 12. ELEKTRONISCHE DATENVERARBEITUNG UND ANGEWANDTE ELEKTRONISCHE
-DATENVERARBEITUNG
-Siehe Anlage 1A.
-13. MECHANIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll mechanisch-technische Berechnungen aus dem Stoffgebiet durchführen können. Er soll die Grundbeziehungen der Mechanik auf Aufgaben der Fachpraxis anwenden können.
-Lehrstoff:
-- 1. Klasse (3 Wochenstunden):
-Statik:
-Kraft, Kraftmoment, starrer Körper, statisches Gleichgewicht, Freimachen von Bauteilen. Ebenes zentrales Kräftesystem, ebenes allgemeines Kräftesystem. Schwerpunkt von Flächen und Körpern. Luftfahrzeugschwerpunkt; Standsicherheit.
-Festigkeit:
-Mechanische Spannungsbegriffe (Normal- und Schubspannung). Beanspruchungsarten des geraden Stabes. Zulässige Spannung. Spannungs-Dehnungs-Diagramm, Hookesches Gesetz für Zug und Schub.
-Reibung:
-Haft- und Gleitreibung, Seilreibung, Rollwiderstand.
-Hydrostatik:
-Druck, Dichte, Kraftwirkungen.
-- 2. Klasse (2 Wochenstunden):
-Dynamik:
-Begriffe und Gesetze für den Massenpunkt für Translation und Rotation (Geschwindigkeit, Beschleunigung, dynamisches Grundgesetz). Arbeit, Leistung, Energie, Energiesatz, Wirkungsgrad.
-Statik:
-Statisch bestimmt gelagerter Träger (Auflagereaktionen, Biegemoment und Querkraft), zusammengesetzte Beanspruchung.
-Festigkeit:
-Biegung, Schub, Torsion.
-Strömung inkompressibler Fluide:
-Durchflußgleichung, Ausflußgleichung.
-- 3. Klasse (2 Wochenstunden):
-Wärme:
-Hauptsätze, Enthalpie, Entropie, ideale Gase, Luft, Wasserdampf, Zustandsänderungen, thermischer Wirkungsgrad, Nutzarbeit, Arten der Wärmeübertragung.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgabenstellungen der Praxis des Fachgebietes.
-Der Unterricht baut auf Vorkenntnissen aus dem Pflichtgegenstand „Physik und angewandte Physik“ auf.
-Die Praxisnähe wird durch Lösung spezifischer Beispiele und durch Einsatz moderner technischer Hilfsmittel einschließlich der elektronischen Datenverarbeitung erhöht.
-- 14. ELEKTROTECHNIK UND ELEKTRONIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll die für die Fachrichtung bedeutsamen Gesetze der Elektrotechnik und der Elektronik und ihre Anwendung im Ausbildungszweig sowie die Bauarten, die Wirkungsweise und das Betriebsverhalten von elektrischen Maschinen kennen. Er soll die einschlägigen Vorschriften, Normen und Sicherheitsmaßnahmen kennen und beachten.
-Lehrstoff:
-- 2. Klasse (3 Wochenstunden):
-Gleichstromtechnik:
-Arbeit, Leistung und Wirkungsgrad im Gleichstromkreis.
-Elektrische Meßgeräte:
-Aufbau, Wirkungsweise, Anwendung, Meßbereichserweiterung. Messung von Strom, Spannung, Widerstand, Leistung. Messung von nichtelektrischen Größen mit elektrischen Meßwerken.
-Elektroinstallation:
-Arten von Leitungen, Installationsmaterial und Schaltgeräte im Luftfahrzeug. Schutzmaßnahmen gegen Berührungsspannung.
-Wechselstromtechnik:
-Sinusförmige Größen, Kennwerte (Spitzenwert, Effektivwert, Mittelwert, Gleichrichtmittelwert). Phasenverschiebung.
-- 3. Klasse (2 Wochenstunden):
-Wechselstromtechnik:
-Wechselstromwiderstände. Wirk-, Blind- und Scheinleistung. Dreiphasen-Wechselstrom (Drei- und Vierleitersysteme).
-Elektromotorische Antriebe:
-Leistungsermittlung, Betriebsverhalten, Auswahlkriterien.
-Elektrische Maschinen im Luftfahrzeug:
-Motoren und Generatoren, statische und dynamische Umformer (Aufbau, Wirkungsweise, Betriebsverhalten).
-Elektrische Anlagen im Luftfahrzeug:
-Gleichstrombordnetz, Spannungsregler, Rückstromrelais, Generator-Parallelbetrieb, Wechselstrombordnetz, Drehstrombordnetz.
-- 4. Klasse (2 Wochenstunden):
-Halbleitertechnik:
-Halbleiter (Aufbau, Eigenschaften), Dioden und Transistoren
-(Aufbau, Kennlinien).
-Analogtechnik:
-Transistorverstärker. Operationsverstärker, opto-elektronische
-Bauteile.
-Digitaltechnik:
-Transistorschalter, logische Grundverknüpfungen, Gatter, Kippschaltungen, Zähler, Addierer, Schieberegister, Multiplexer.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der technischen Praxis des Fachgebietes, weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird.
-Bildtafeln, Skizzenblätter und praxisübliche Unterlagen erhöhen die Anschaulichkeit des Unterrichtes.
-- 15. INSTRUMENTE UND AVIONIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll die gängigen Verfahren der Flugnavigation kennen; er soll Flugnavigationsgeräte warten können.
-Der Schüler soll die in der Flugnavigation gebräuchlichen Fachausdrücke in deutscher und englischer Sprache kennen.
-Lehrstoff:
-- 3. Klasse (3 Wochenstunden):
-Bordinstrumente:
-Einteilung der Instrumente. Anforderungen an Bordinstrumente.
-Dosengeräte:
-Eigenschaften der Luft; Höhenmesser, Variometer, Fahrtmesser.
-Kreiselgeräte:
-Eigenschaften des Kreisels; Wendezeiger, künstlicher Horizont,
-Kurskreisel.
-Goniometer:
-Selsyn, Magnesyn, Autosyn, CTR-Transformer, Resolver.
-Kompaßanlagen:
-Magnetkompaß, Fernkompaß, Slaved Gyro.
-- 4. Klasse (2 Wochenstunden):
-Elektronische Navigation:
-Ausbreitung elektromagnetischer Wellen; elektronische
-Navigationssysteme.
-Kommunikationsgeräte:
-Sprechfunkanlagen, Bordsprechanlagen.
-Navigationsgeräte:
-Radiokompaß, UKW-Funkfeuer (VOR, TACAN), Instrumentenlandesysteme
-(ILS, MLS), integrierte elektrische Systeme, Trägheitsnavigation,
-Satellitennavigation.
-Radargeräte:
-ATC-Transponder, Entfernungsmessung, Anflugradar (ASR, PAR),
-Anflugverfahren (GCA), Bordwetterradar.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis der Luftfahrzeugwartung, weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird. Der Unterricht baut auf „Physik und angewandte Physik“ und „Elektrotechnik und Elektronik“ auf.
-Skizzenblätter, Bilder, Filme und Modelle erhöhen die Anschaulichkeit des Unterrichtes.
-16. MASCHINENELEMENTE
-Bildungs- und Lehraufgabe:
-Der Schüler soll die im allgemeinen Maschinenbau gebräuchlichsten Maschinenteile kennen und skizzieren können.
-Lehrstoff:
-- 2. Klasse (2 Wochenstunden):
-Verbindungselemente:
-Formschlüssige, kraftschlüssige, stoffschlüssige.
-Federelemente:
-Biegefeder, Torsionsfeder, Silentelemente.
-Elemente der Fördertechnik:
-Seile, Ketten. Lastenaufnahmemittel.
-- 3. Klasse (2 Wochenstunden):
-Elemente der drehenden Bewegung:
-Achsen, Wellen, Lager (Gleitlager, Wälzlager). Kupplungen.
-Getriebe:
-Rädergetriebe, Zugmitteltriebe, Kurbeltriebe, hydraulische Getriebe.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Fachrichtung.
-Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten sind Absprachen mit den Lehrern der Pflichtgegenstände „Mechanik“ und „Fertigungstechnik“ erforderlich.
-Anschauliche Beispiele fördern das Verständnis. Die Praxisnähe des Unterrichtes wird durch Verwendung von Modellen und Abbildungen und durch Aufgabenlösung unter Zuhilfenahme der elektronischen Datenverarbeitung erhöht.
-17. TRIEBWERKE
-Bildungs- und Lehraufgabe:
-Der Schüler soll den Aufbau, die Bauarten, die Arbeitsweise und die Maßnahmen der Wartung, Prüfung und Reparatur kennen.
-Lehrstoff:
-- 3. Klasse (2 Wochenstunden):
-Betrieb von Kolbenflugtriebwerken:
-Aufbau, Bauarten, Arbeitsweise, Bauteile, Kenngrößen; Gemischbildung, Zündanlagen, Propelleranlagen; Kennlinien und Diagramme.
-Wartung von Kolbenflugtriebwerken:
-Instandhaltung, Instandsetzung. Wartungskonzepte, Arbeitsverfahren,
-Prüfung, Dokumentation, Publikationen.
-- 4. Klasse (4 Wochenstunden):
-Betrieb von Luftstrahltriebwerken:
-Aufbau, Bauarten (Staustrahl-, Turbinenluftstrahl-, Zweikreisturbinenluftstrahl-, Propellerturbinenluftstrahltriebwerk, Turbomotoren); Arbeitsweise; Kenngrößen, Gasstrom, Wirkungsgrad, offener und geschlossener Gasturbinenprozeß. Lufteinlaß, Verdichter, Brennkammer, Turbine, Abgasgehäuse; Methoden zur Leistungserhöhung.
-Hilfsaggregate:
-Luft-, Schmierstoff-, Kraftstoffsystem, Regelung, Getriebe.
-Wartung von Luftstrahltriebwerken:
-Instandhaltung, Instandsetzung. Wartungskonzepte, Arbeitsverfahren, Prüfung, Dokumentation, Publikationen.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung in der Praxis des Fachgebietes. Zur Praxisnähe gehört auch die Verwendung einschlägiger Vorschriften und Tabellen. Bildliche Darstellungen und Modelle erhöhen die Anschaulichkeit.
-18. FERTIGUNGSTECHNIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll die in der Praxis des Fachgebietes verwendeten Werkstoffe und ihre Eigenschaften sowie die Verfahren der Einzel-, Reihen- und Massenfertigung kennen.
-Lehrstoff:
-- 1. Klasse (2 Wochenstunden):
-Werkstoffe:
-Eisenmetalle, Nichteisenmetalle, Legierungen; Kunststoffe, Keramik, optisches Glas. Materialien für konstruktive Zwecke und für den Oberflächenschutz.
-Meßwerkzeuge:
-Maßschieber, Bügelmeßschraube, Maßuhr, Lehren.
-Spanende Fertigung:
-Handwerkzeug, Drehen, Fräsen, Bohren, Hobeln, Stoßen, Räumen,
-Schleifen.
-- 2. Klasse (2 Wochenstunden):
-Werkzeug und Vorrichtungsbau:
-Schnitt-, Stanz-, Biege- und Spritzgußwerkzeuge.
-Oberflächen:
-Korrosionsschutz, Galvanotechnik, Oberflächenschutz durch
-nichtmetallische Überzüge.
-Spanlose Fertigung:
-Gießen, Schmieden, Walzen, Pressen, Ziehen, Schweißen, Löten,
-Kleben.
-Programmgesteuerte Werkzeugmaschinen:
-Elemente der CNC-Verfahren.
-- 3. Klasse (2 Wochenstunden):
-Programmgesteuerte Werkzeugmaschinen und Montagemaschinen:
-Aufbau, Funktion, Verkettung, Werkzeugspeicher.
-Flexible Fertigung:
-Leitsysteme, Werkstückspeicher; Steuerung.
-Sonderbearbeitungsverfahren:
-Erosion, Ultraschall, Laser, Bearbeitungsverfahren im Luftfahrzeugbau.
-Qualitätssicherung:
-Aufgaben, Maßnahmen; Qualitätsregelkarten, Stichproben- und Auswerteverfahren, Werkstoffprüfung.
-Feinste Metallbearbeitung:
-Mikrogeometrie; Honen, Läppen, Polieren, Superfinish.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben des Fachgebietes. Daher wird zB im Themenbereich „Werkstoffe“ die Gewinnung der Werkstoffe gegenüber den Eigenschaften und Verwendungen zurücktreten.
-Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Physik und angewandte Physik“ und „Chemie, angewandte Chemie und Umwelttechnik“ auf. Um Doppelgleisigkeiten zu vermeiden, sind Absprachen mit Lehrern der Pflichtgegenstände „Mechanik“, „Werkstättenlaboratorium“ und „Werkstätte“ erforderlich.
-19. LUFTFAHRZEUGBAU
-Bildungs- und Lehraufgabe:
-Der Schüler soll den Aufbau und die Bauarten der Baugruppen von Luftfahrzeugen sowie die Verfahren ihrer Wartung, Prüfung und Reparatur kennen.
-Lehrstoff:
-- 2. Klasse (2 Wochenstunden):
-Flugmechanik:
-Polare, Profilformen und Polare, Interferenzen.
-Flugzeuge:
-Aufbau, Baugruppen wie Fahrwerk, Rumpf, Tragwerk, Leitwerk,
-Steuerung.
-Steuerungssysteme:
-Hydraulik, Steuerung von Fahrwerk und Bremsen, elektrische
-Übertragungssysteme.
-- 3. Klasse (2 Wochenstunden):
-Flugmechanik:
-Flugeigenschaften, Flugleistungen.
-Luftfahrzeugmasse:
-Beladung und Schwerpunkt.
-Wartung und Reparatur von Luftfahrzeugen:
-Holzbauweise.
-Drehflügler:
-Aufbau, mechanische Baugruppen, Rumpf, Tragwerk, Leitwerk,
-Steuerung.
-- 4. Klasse (2 Wochenstunden):
-Wartung und Reparatur von Luftfahrzeugen:
-Metall- und Kunststoffbauweise.
-Flugsicherheit:
-Sicherheits- und Rettungsgeräte.
-Vorschriften:
-Österreichische, US-amerikanische und internationale Baurichtlinien
-und gesetzliche Bestimmungen.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung in österreichischen Luftfahrzeugwerkstätten. Bilder, Tabellen und Modelle erhöhen die Anschaulichkeit des Unterrichtes.
-20. KONSTRUKTIONSÜBUNGEN
-Bildungs- und Lehraufgabe:
-Der Schüler soll Skizzen, Werkstattzeichnungen, Schaubilder und Pläne des Fachgebietes lesen sowie sach- und normgerecht anfertigen können.
-Lehrstoff:
-- 1. Klasse (3 Wochenstunden):
-Elemente:
-Zeichengeräte, Zeichentechniken, Ö-Normen, Planerstellung, Bemaßung
-und Beschriftung, Toleranzen und Passungen.
-Fertigkeiten:
-Skizzieren und Darstellen einfacher technischer Körper in drei
-Hauptrissen und in genormter Axonometrie.
-Pläne:
-Werkzeichnungen einfacher Normteile und Bauteile nach Vorlage der Modellaufnahme, Stücklisten.
-- 2. Klasse (3 Wochenstunden):
-Verbindungselemente:
-Formschlüssige, kraftschlüssige, stoffschlüssige.
-Elemente der drehenden Bewegung:
-Achsen, Wellen, Gleitlager.
-- 3. Klasse (3 Wochenstunden):
-Elemente der drehenden Bewegung:
-Wälzlager, Kupplungen. Zahnrad-, Riemen- und Kettengetriebe.
-Fördertechnik:
-Absperrorgane
-- 4. Klasse (3 Wochenstunden):
-Fördertechnik:
-Hebezeuge, Transportsysteme.
-Vorrichtungsbau:
-Stanz- und Biegeeinrichtungen, Schablonen.
-Ölhydraulik und Pneumatik:
-Bauteile, Installations-, Detail- und Schaltpläne.
-Didaktische Grundsätze:
-Hauptkriterien für die Lehrstoffauswahl sind die Häufigkeit der Anwendung in der betrieblichen Praxis und der Beitrag zum konstruktiven Denken in bezug auf funktionstreues, wirtschaftliches, fertigungs-, norm- und designgerechtes Gestalten.
-Zur Praxisnähe gehören auch die Verwendung praxisüblicher Unterlagen und Behelfe, der Einsatz elektronischer Rechen- und Zeichenhilfen und fachspezifischer Programme sowie die systematische Darstellung des Projektes.
-- 21. WERKSTÄTTENLABORATORIUM
-Bildungs- und Lehraufgabe:
-Der Schüler soll die in der Praxis des Fachgebietes anfallenden Meß- und Prüfungsaufgaben sowie Sonderprobleme der Fertigung, die über den Rahmen der Werkstättenausbildung hinausgehen, lösen und dokumentieren können.
-Lehrstoff:
-- 4. Klasse (3 Wochenstunden):
-Stoffgebiet Motorenprüfstand:
-Prüfen von Flugtriebwerken auf Prüfständen.
-Stoffgebiet Werkstoffprüfung:
-Zerstörende und zerstörungsfreie Werkstoffprüfung, Härteprüfung.
-Stoffgebiet Elektrotechnik und Elektronik:
-Messungen an der elektrischen und elektronischen Anlage von Luftfahrzeugen, Messungen an der Bordausrüstung von Luftfahrzeugen, Fehlersuche im elektrischen System, Ausstellen eines Prüfscheines, Flugsteuerung (elektrische Trimmkreise, Autopilot), Flugnavigation.
-Stoffgebiet Steuerungstechnik:
-Bausteine, logische Grundfunktionen, Schaltplanentwurf. Signalaufnahme und Signalverarbeitung, fest verdrahtete und freiprogrammierbare Steuerungen. Erarbeiten von Lösungsmöglichkeiten komplexer industrieller Steuerungsaufgaben.
-Stoffgebiet Fertigungsmeßtechnik und Qualitätssicherung:
-Messen mit mechanischen und elektronischen Längenmeßgeräten, Lehren, Meß- und Profilprojektoren; Oberflächenrauhigkeitsmessungen. Qualitätsdaten, Aufbereitung, Prüfungsablauf, Fehlerverhütung, Fehlerbeseitigung, Qualitätsberichterstattung.
-Stoffgebiet Arbeitsvorbereitung:
-Rechnerunterstützte Arbeitsplanung, Arbeitssteuerung und Arbeitsauftragserstellung, statistische Auswertung. Führung praxisüblicher Dateien, Lagerhaltung.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der technischen Praxis des Fachgebietes, weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird.
-Bildtafeln, Skizzenblätter und praxisübliche Unterlagen erhöhen die Anschaulichkeit des Unterrichtes.
-22. WERKSTÄTTE
-Bildungs- und Lehraufgabe:
-Der Schüler soll die im Fachgebiet verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe sicher handhaben und instandhalten können. Er soll die Eigenschaften sowie die Bearbeitungs- und Verwendungsmöglichkeiten der für das Fachgebiet bedeutsamen Werk- und Hilfsstoffe kennen.
-Der Schüler soll facheinschlägige Erzeugnisse nach normgerechten Zeichnungen und Schaltplänen herstellen sowie facheinschlägige praktische Tätigkeiten ausführen können. Er soll die Arbeitsvorgänge und Arbeitsergebnisse in exakter Fachsprache analysieren können.
-Der Schüler soll die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
-Lehrstoff:
-- 1. Klasse (9 Wochenstunden):
+- 1. Klasse (21 Wochenstunden):
 Grundausbildung:
-Werkstättenbetrieb, Werkstättenordnung, Unfallverhütung. Fertigkeiten (Messen, Anreißen, Körnen, Feilen, Schleifen von Hand, Meißeln, Sägen, Bohren, Senken, Reiben, Gewindeschneiden, Schaben, Stempeln, Passen, Gravieren), Schleifen und Härten von Handwerkzeugen.
-Mechanische Werkstätte:
-Fräsen und Hobeln verschiedener Werkstoffe nach Anriß und nach Maß unter Einhalten vorgegebener Toleranzen. Zentrierbohren, Längs-, Plan-, Kegel- und Innendrehen, Einstechen, Abstechen, Rändeln, maschinelles Gewindeschneiden.
-Blechbearbeitung:
-Schneiden mit der Hand- und Hebelschere, Richten, Biegen, Abkanten,
-Bördeln, Treiben, Schweifen, Nieten, Weichlöten, Oberflächenschutz
-durch Anstrich, Kleben, gebräuchliche Beschläge.
-Kunststoffverarbeitung:
-Fertigkeiten (Zuschneiden, Schleifen, Polieren, Bohren, Verformen, Verbinden; Kleben, Schweißen). Anfertigen einfacher Modelle.
-Holzbearbeitung:
-Fertigkeiten (Messen, Anreißen, Sägen, Hobeln, Bohren, Stemmen, Stechen, Raspeln, Feilen, Schlitzen, Schleifen). Holzverbindungen (Schrauben, Leimen, Fügen, Überplatten, Falzen, Nuten, Zapfen, Zinken, Schäften). Anfertigen einfacher Modelle aus verschiedenen Werkstoffen.
-- 2. Klasse (11 Wochenstunden):
-Mechanische Werkstätte:
-Arbeiten an Bohr- und Fräsmaschinen. Stirn- und Mantelfräsen. Teilkopfarbeiten. Einfache Arbeiten an programmgesteuerten Fräsmaschinen (manuelle Programmierung).
-Dreharbeiten mit der Zug- und Leitspindeldrehmaschine zwischen Spitzen, mit Setzstöcken, Planscheiben und Drehdornen. Herstellen von Innen- und Außengewinden, Federwickeln. Einfache Arbeiten an programmgesteuerten Drehmaschinen. Schärfen von spanabhebenden Werkzeugen, Arbeiten an Rund- und Flächenschleifmaschine.
-Blechbearbeitung:
-Arbeiten an Blechbearbeitungsmaschinen. Arbeiten mit pneumatischen, hydraulischen und elektrischen Arbeitsgeräten. Abkanten, Bördeln, Spannen, Schweifen, Einziehen, Walzen, Sicken, Falzen, Blechabwicklungen; Blechversteifungen, Punktschweißen. Behandeln und Schützen von Oberflächen. Nieten mit besonderer Berücksichtigung der Nietverfahren des Luftfahrzeugbaues. Trennen von lösbaren und nichtlösbaren Verbindungen.
-Kunststoffverarbeitung:
-Be- und Verarbeiten von Kunststoffen, Gießtechnik, Herstellen von Sandwichbauteilen aus faserverstärkten Kunststoffen.
-Schweißen:
-Sicherheitsvorschriften für die Durchführung von Schweißarbeiten. Gasschmelz-, Elektro- und Schutzgasschweißen (Arbeitsweise und Bedienung von Schweißgeräten. Schweißen von Stumpf-, Kehl- und Ecknähten an verschiedenen Werkstücken, Werkstoffen und in verschiedenen Positionen, Blech- und Rohrschweißen); Hartlöten, Brennschneiden.
-Elektrotechnik, Elektronik:
-Handwerkzeuge und Meßgeräte. Einfache Schaltübungen der Elektroinstallation. Aufbau und Messen von einfachen Halbleiterschaltungen. Arbeiten mit Schaltplänen von Luftfahrzeugen. Zurichten von Kabeln, Montage von Kabelschuhen, Steckern und Steckerkontakten.
-Pneumatik, Hydraulik:
-Herstellen und Montieren von Schlauch- und Rohrverbindungen sowie Rohrleitungssystemen. Feststellen und Beheben von Fehlern an Leitungen und Anlagen. Besondere Sicherheitsvorschriften.
-Luftfahrzeugwerkstätte:
-Arbeiten an Luftfahrzeugteilen nach Wartungsanweisungen. Montage und Prüfen von Luftfahrzeugteilen nach englischen Publikationen. Aufbau des Fluggeräts sowie der Steuerungs- und Regelungssysteme, Prüfen, Instandsetzen und Montieren von mechanischen Bauteilen, Anlagen und Aggregaten des Fluggeräts. Herstellen und Sichern von Schrauben-, Bolzen- und Stiftverbindungen. Montieren von Seilen und Schubstangen.
-- 3. Klasse (12 Wochenstunden):
-Mechanische Werkstätte:
-Arbeiten an Fräs- und Drehmaschinen, Teilkopfarbeit, Formdrehen, Außermittedrehen, Kegeldrehen, Schneiden von Trapezgewinden. Arbeiten an numerisch gesteuerten Fräs- und Drehmaschinen (rechnergestützte Programmierung), Kontrolle und Abnahme von Werkstücken und Werkzeugen.
-Kunststoffverarbeitung:
-Instandsetzung und Reparatur von Bauteilen aus Faserkunststoff. Herstellung und Bearbeitung von Bauteilen in Sandwichbauweise.
-Elektrotechnik, Elektronik:
-Behandlung von Akkumulatoren. Schaltungen elektrischer Maschinen, Schaltungen der Halbleitertechnik (Netzteil, Verstärker) und der Digitaltechnik (Herstellen von Grundschaltungen und Inbetriebsetzung elektronischer Systeme sowie gedruckter Schaltungen). Elektrotechnik am Flugtriebwerk und Fluggerät. Installation von Kabelbäumen (Leitungsdimensionierung, Sicherungsdimensionierung).
-Pneumatik, Hydraulik:
-Prüfen, Instandsetzen und Montieren von pneumatischen und hydraulischen Bauteilen, Aggregaten und Anlagen an Fluggeräten.
-Luftfahrzeugwerkstätte:
-Prüfen und Instandsetzen mechanischer Baugruppen, des Rumpfes und des Tragwerks, Wuchten von Rotorblättern. Erhalten der Betriebssicherheit von Fluggeräten sowie von deren Anlagen und Systemen. Durchführung von Wartungen im Luftfahrzeug nach den entsprechenden Publikationen.
-Triebwerkswerkstätte:
-Demontieren und Montieren des Flugtriebwerks, Feststellen des Befundes durch Maß- und Sichtkontrollen. Überholen und Prüfen der Flugtriebwerkelektrik.
-Bordinstrumente:
-Prüfen und einfache Justierungen von Doseninstrumenten, Kreiselinstrumenten, Drehzahl-, Druck-, Temperatur- und Kraftstoffvorratsmeßanlagen sowie von elektrischen Winkelwertübertragungssystemen, Brückenschaltungen. Kompensieren.
-- 4. Klasse (12 Wochenstunden):
-Blechbearbeitung:
-Durchführung von Reparaturen laut Reparaturhandbuch (Verstärkungen, Versteifungen, Einsetzen neuer Teilstücke). Kleben von Metallen. Wärmebehandeln von Stahl- und Leichtmetallegierungen.
-Elektrotechnik, Elektronik:
-Bordstromversorgung; Warnanlagen, Beleuchtung. Sprechfunksystem.
-Impulsgerät. Luftwerterechner. Radar.
-Luftfahrzeugwerkstätte:
-Prüfen und Instandsetzen des Leit- und Steuerwerks sowie des Fahrwerks, der Kraftstoffanlage und des Druck-/Prüfens und Instandsetzens des Leit- und Steuerwerks sowie des Fahrwerks, Klimaanlage, Messen und Einstellen am Fluggerät. Prüfen von Rettungs- und Sicherheitsanlagen. Instandhalten und Instandsetzen von Leichtflugzeugen. Führung der erforderlichen Dokumentation.
-Triebwerkswerkstätte:
-Wartung von Kolbentriebwerken und Luftstrahltriebwerken. Instandsetzung von Flugtriebwerksteilen und Flugtriebwerksbaugruppen. Ab- und Aufrüsten von Flugtriebwerken, Geräten und Anlagen. Erhalten der Betriebssicherheit von Flugtriebwerken sowie von deren Anlagen und Systemen.
-Arbeitsvorbereitung:
-Arbeitsaufträge, Werkstattzeichnungen, Arbeitsplanung. Vor- und Nachkalkulation von Arbeitsaufträgen. Arbeitssteuerung. Bestellwesen. Führung von praxisüblichen Dateien; statistische Auswertung. Lagerhaltung.
+Werkstättenbetrieb, Werkstättenordnung, Unfallverhütung. Reproduktions- und Drucktechnik (Berufsorientierung, Entwicklung, Aufgaben, Druckverfahren).
+Siebdruck - Siebdruckformenherstellung:
+Verfahrensmerkmale. Maschinen, Geräte, Einrichtungen (Bedienung, Wartung). Materialien (Schneide- und Kopiermaterialien, Reinigungsmittel). Siebdruckrahmen (Bespannung, Reinigung). Siebdruckschablonen (Arten, Herstellung). Kopiervorlagen (Arten, Herstellung).
+Siebdruck - Handsiebdruck:
+Maschinen und Geräte (Bedienung, Wartung). Materialien (Bedruckstoff, Druckfarbe). Drucken mit dem Handsiebdrucktisch.
+Druck - Andruck und Kleinoffsetdruck:
+Verfahrensmerkmale, Maschinen, Geräte, Einrichtungen (Bedienung, Wartung). Materialien (Bedruckstoff, Druckfarbe, Reinigungsmittel). Flachdruckformen (Arten, Behandlung). Farbmischübungen. Andrucken mit Flachbett-Andruckpressen. Drucken mit Kleinoffsetdruckmaschinen.
+Druck - Hochdruck:
+Verfahrensmerkmale. Maschinen, Geräte, Einrichtungen (Bedienung, Wartung). Materialien (Bedruckstoff, Druckfarbe, Reinigungsmittel). Hochdruckformen (Arten, Behandlung). Drucken von Merkantildrucksorten mit Tiegeldruckpressen.
+- 2. Klasse (22 Wochenstunden):
+Siebdruck - Siebdruckformenherstellung:
+Fotomechanische Schablonenherstellung (Beschichtung, Kopie, Entwicklung). Herstellen von mehrfarbigen Kopiervorlagen (Kontaktkopie, Montage). Geräte und Maschinen (Bedienung, Wartung).
+Siebdruck - Handsiebdruck:
+Farbmischen. Druck von mehrfarbigen Arbeiten.
+Siebdruck - Maschineller Siebdruck:
+Maschinen und Geräte (Bedienung, Wartung). Drucken von mehrfarbigen
+Arbeiten. Passerarbeiten.
+Druck - Bogenmontage:
+Herstellen von Kopiervorlagen. Seiten- und Bogenmontage (einfarbig, mehrfarbig). Farb- und Anhaltskopie. Montage- und Ausschußschemata
+(Falzarten, Stanzmontagen, Registersysteme).
+Druck - Flachdruckformenherstellung:
+Geräte (Bedienung, Wartung). Materialien (Druckplatten, Verarbeitungschemie). Kopie (Belichtung, Aus- und Einbelichtung, Entwicklung). Meß- und Kontrollelemente. Standardisierung. Qualitätskontrolle, Qualitätssicherung.
+Druck - Hochdruck:
+Drucken mehrfarbiger Arbeiten mit Tiegeldruckpressen.
+Sonderarbeiten mit Tiegeldruckpressen (Stanzen, Rillen, Prägen, Numerieren, Perforieren).
+Druck - Endfertigung:
+Druckweiterverarbeitung (Schneiden, Falzen, Zusammentragen, Binden). Geräte und Maschinen (Bedienung, Wartung).
+- 3. Klasse (20 Wochenstunden):
+Siebdruck - Maschineller Siebdruck:
+Arbeitsvorbereitung. Spezielle Bedruckstoffe (Arten, Eigenschaften, Verwendung, drucktechnische Behandlung). Spezialgebiete (Plakatdruck, Raster- druck, Leiterplattendruck, Abziehbilderdruck, Haftetikettendruck, Stufendruck, Runddruck).
+Druck - Kopiermaschinen:
+Aufgaben, Verfahrensmerkmale. Rechnergesteuerte Kopiermaschinen
+(Aus- und Einbelichtung, Bogeneinteilung, Stanzmontage). Erstellen
+von Kopierprogrammen.
+Druck - Bogenoffsetdruck:
+Aufgaben, Verfahrensmerkmale. Bogenoffsetdruckmaschinen (Einstellung und Bedienung, Wartung, Baugruppen, Zusatzeinrichtungen). Arbeitsvorbereitung. Druck von ein- und mehrfarbigen Andrucken und Auflagen. Standardisierung. Qualitätskontrolle, Qualitätssicherung.
+Druck - Hochdruck:
+Andruck (einfarbig, mehrfarbig), Auflagendruck (einfarbig, mehrfarbig). Flexodruck (Aufgaben, Verfahrensmerkmale); Flexodruckmaschinen (Aufbau, Bedienung, Wartung); Flexodruck-Einpaßgeräte (Aufbau, Bedienung, Wartung).
+Druck - Originaldruckgrafik:
+Aufgaben, Verfahrensmerkmale, Maschinen und Geräte (Bedienung, Wartung). Druckformen (Herstellung, Behandlung). Herstellen von Drucken.
+- 4. Klasse (14 Wochenstunden):
+Siebdruck - Siebdruckformenherstellung:
+Schablonenherstellung, einfarbig, mehrfarbig (Montage, Kopie, Fertigmachen). Standardisierung. Qualitätskontrolle, Qualitätssicherung.
+Siebdruck - Handsiebdruck:
+Druck mit Handsiebdrucktischen (einfarbig, mehrfarbig).
+Qualitätskontrolle, Qualitätssicherung.
+Siebdruck - Maschineller Siebdruck:
+Andruck (einfarbig, mehrfarbig), Auflagendruck (einfarbig, mehrfarbig). Leiterplattendruck.
+Druck - Bogenmontage:
+Technische Arbeitsaufbereitung. Herstellen von
+Seiten- und Bogenmontagen.
+Druck - Flachdruckformenherstellung:
+Herstellen von Offsetdruckplatten. Durchführen
+der Qualitätskontrolle.
+Druck - Kopiermaschinen:
+Erstellen von Kopierprogrammen. Herstellen von Montagen und Offsetdruckplatten.
+Druck - Bogenoffsetdruck:
+Herstellen von Andrucken und Auflagendrucken (ein- und mehrfarbig).
+Druck - Hochdruck:
+Herstellen von Auflagendrucken. Durchführen von Sonderarbeiten (Prägen, Stanzen, Rillen, Perforieren, Numerieren).
 Didaktische Grundsätze:
-Vor dem Beginn der einzelnen praktischen Arbeiten müssen die Schüler mit den Grundzügen des Aufbaues, der Funktion, den Bauarten und der Bedienung der erforderlichen Werkzeuge, Maschinen, Einrichtungen und Arbeitsbehelfe sowie mit einschlägigen Sicherheitsvorschriften vertraut sein. Die in der Allgemeinen Dienstnehmerschutzverordnung und Allgemeinen Maschinen-Schutzvorrichtungsverordnung sowie im Arbeitnehmerschutzgesetz vorgesehenen Maßnahmen zur Verhütung von Arbeitsunfällen und beruflichen Erkrankungen sind den Schülern im Zusammenhang mit den Arbeitsvorgängen eingehend zu erläutern; ihre Beachtung ist den Schülern zur Pflicht zu machen. In diesem Zusammenhang ist die Abstimmung mit den Lehrern der theoretisch-technischen Unterrichtsgegenstände von besonderer Wichtigkeit.
-Die Gewandtheit in den Fertigkeiten wird vor allem durch allmähliche Anhebung des Schwierigkeitsgrades in den einzelnen Bereichen gefördert. In ähnlicher Weise wird die Selbständigkeit der Schüler durch allmähliche Verringerung der Anweisungen für die einzelnen Arbeitsschritte erhöht.
-Damit der Schüler mit der Werkstättenorganisation von Fertigungsbetrieben vertraut wird, erscheint es wichtig, daß die Werkstätte analog organisiert ist und der Schüler auch die organisatorischen Arbeiten vom Fertigungsauftrag bis zur Fertigungskontrolle kennenlernt. Der Praxisbezug wird druch Herstellen und Bearbeiten branchenüblicher Produkte mit Verkaufswert erhöht.
+Hauptkriterien für die Lehrstoffauswahl sind neben der Vielseitigkeit der Fertigungsmethoden ihr Bezug zur Praxis. Dem Stand der Technik angepaßte Lehrinhalte sind daher von größter Wichtigkeit.
+Die Arbeit in der Gruppe, die sorgfältige Behandlung der Geräte, Maschinen und Materialien, die Einhaltung der Sicherheitsvorschriften und das Verständnis für die Belange des Umweltschutzes werden zweckmäßigerweise durch einführende Hinweise und lenkendes Eingreifen gewährleistet.
+Die Fertigungsvorgänge in den einzelnen Fachgebieten sind mit steigendem Schwierigkeitsgrad zu erarbeiten. In die Ausbildung einbezogene produktive Arbeiten fördern das Verständnis für die technische und organisatorische Abwicklung von Druckaufträgen und schaffen die überaus wichtigen Querverbindungen zu den den grafischen Unternehmen vor- und nachgelagerten Fachgebieten und Branchen.
 Der Dokumentation über die durchgeführten Arbeiten dient ein von jedem Schüler geführtes Arbeitsprotokoll.
-23. PFLICHTPRAKTIKUM
+20.PFLICHTPRAKTIKUM
 Siehe Anlage 1A.
 **B. FREIGEGENSTÄNDE**
 STENOTYPIE
 Siehe Anlage 1A.
-DARSTELLENDE GEOMETRIE
+**LEBENDE FREMDSPRACHE**
+(Englisch)
 Siehe Anlage 1A.
-FLUGFUNKTELEFONIE
-Bildungs- und Lehraufgabe:
-Der Schüler soll die Funker-Zeugnisse gemäß § 3 lit.a Z.2 und 3 der Funker-Zeugnisverordnung, BGBl. Nr. 139/1967 in der jeweils geltenden Fassung, und die beschränkte Sprechfunkberechtigung gemäß § 113 der Zivilluftfahrtpersonalverordnung, BGBl. Nr. 219/1958 in der jeweils geltenden Fassung, erwerben können.
-Der Schüler soll die Aufgaben der Flugsicherung kennen und Flugsituationen verstehen.
-Lehrstoff:
-- 3. Klasse (2 Wochenstunden):
-Fertigkeiten:
-Funktelefonische Aufnahme und Abgabe von Texten aus dem Flugverkehrskontrolldienst in deutscher und englischer Sprache. Verwenden des für die internationale Zivilluftfahrt geltenden Buchstabieralphabetes. Übersetzen von englischen Texten in die deutsche Sprache.
-Fernmelderecht:
-Fernmeldegesetz, Verordnung über Privatfernmeldeanlagen,
-Funker-Zeugnisverordnung.
-Sonderbestimmungen für den Flugfunktelefoniedienst:
-Auf den Flugdienst anzuwendende Bestimmungen über den Flugfernmelde- und Flugnavigationsdienst.
-Nachrichtentechnik:
-Im Funktelefoniedienst verwendete Sende- und Empfangsanlagen (Wirkungsweise, Aufbau, Inbetriebnahme, Bedienung). Ausbreitung von elektrischen Schwingungen, Störungsursachen im Funktelefonieverkehr.
-- 4. Klasse (2 Wochenstunden):
-Fertigkeiten:
-Funktelefonieverkehr in englischer und deutscher Sprache unter Annahme von Flügen nach Sicht- und Instrumentenflugregeln und unter Verwendung der dafür festgelegten Redewendungen, Ausdrücke und Abkürzungen.
-Fernmelderecht:
-Internationaler Fernmeldevertrag, Vollzugsordnung für den Funkdienst.
-Sonderbestimmungen für den Flugfernmelde- und Flugnavigationsdienst, Lage der in Österreich errichteten Funkanlagen für Flugfernmeldeverkehr und Navigation. Auf den Flugfunktelefoniedienst anzuwendende Bestimmungen zum Schutz des menschlichen Lebens auf See.
-Nachrichtentechnik:
-Funknavigationsanlagen (Wirkungsweise, Aufbau, Bedienung der Anlage an Bord von Luftfahrzeugen). Den Flugfunktelefoniedienst betreffende Bestimmungen der Vollzugsordnung für den Funkdienst über „technische Merkmale“ und „Bezeichnung der Aussendung“.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zur erfolgreichen Ablegung der in der Bildungs- und Lehraufgabe genannten Prüfungen. Die Bildungs- und Lehraufgabe erfordert die Festigung der erworbenen Kenntnisse und Fertigkeiten durch intensives Üben.
-Die Einbringung von Vorkenntnissen aus den Pflichtgegenständen „Lebende Fremdsprache (Englisch)“, „Elektrotechnik und Elektronik“, „Instrumente und Avionik“, „Luftfahrzeugbau“ und dem Freigegenstand „Flugbetrieb“ weckt das Verständnis für die jeweilige fliegerische Situation und festigt die Kenntnisse in diesen Unterrichtsgegenständen.
-Als Unterrichtsmittel bewähren sich die einschlägigen Bundesgesetzblätter.
-FLUGBETRIEB
-Bildungs- und Lehraufgabe:
-Der Schüler soll die Organisation des Flugbetriebes und die erforderlichen Bodeneinrichtungen kennen.
-Lehrstoff:
-- 4. Klasse (2 Wochenstunden):
-Betrieb am Boden:
-Rangierung von Luftfahrzeugen, Betriebsmittelversorgung, Energieversorgung, Wartung vor und nach dem Flug, Flugsicherung im Flugplatzbereich.
-Betrieb im Flug:
-Durchführung des Flugbetriebes in der Platzrunde, Durchführung von Überlandflügen nach Sichtflugregelungen. Flugnavigation beim Sicht- und Instrumentenflug.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung im österreichischen Flugbetrieb. Skizzenblätter, Bilder, Filme und Modelle erhöhen die Anschaulichkeit. Die Verwendung einschlägiger Vorschriften fördert den Praxisbezug.
-ELEKTRONISCHE DATENVERARBEITUNG
+GRUNDLAGEN DES MASCHINENBAUES
+Siehe Anlage 1A.6.5
+RECHNERUNTERSTÜTZTES BETRIEBLICHES RECHNUNGSWESEN
+Siehe Anlage 1A.6.5
+AKTUELLE FACHGEBIETE
 Siehe Anlage 1A.
 **C. UNVERBINDLICHE ÜBUNGEN**
 LEIBESÜBUNGEN
@@ -844,296 +465,207 @@ Siehe Anlage 1A.
 ## Anl. 1c
 <!-- {"label":"Anl. 1c","id":"NOR12106796","since":"1993-10-16","amended_by":"BGBl. Nr. 702/1993"} -->
 
-Anlage 1C.2.6
------------------
-LEHRPLAN DER FACHSCHULE FÜR BÜCHSENMACHER
-I. STUNDENTAFEL
-(Gesamtstundenanzahl und Stundenausmaß der einzelnen
-Unterrichtsgegenstände)
----------------------------------------------------------------------
-Wochenstunden Lehrver-
-A. Pflichtgegenstände Summe pflich-
-Klasse tungs-
-1. 2. 3. 4. gruppe
----------------------------------------------------------------------
-1. Religion ................... 2 2 2 2 8 (III)
-2. Deutsch .................... 3 2 2 2 9 (I)
-3. Englisch ................... 2 2 - - 4 (I)
-4. Geschichte ................. - 2 - - 2 (III)
-5. Geographie ................. 2 - - - 2 (III)
-6. Wirtschaftliche Bildung,
-Rechtskunde und Politische
-Bildung .................... - - 3 2 5 III
-7. Betriebswirtschaft ......... - - - 2 2 (II)
-8. Leibesübungen .............. 2 2 2 2 8 (IVa)
-9. Mathematik und angewandte
-Mathematik ................. 2 - - - 2 (I)
-10. Chemie, angewandte Chemie
-und Umwelttechnik .......... 2 1 - - 3 II
-11. Mechanik ................... - 2 2 - 4 (I)
-12. Technologie *1) ............ 2 2 2 2 8 I
-13. Waffentechnik *2) .......... 2 3 3 3 11 I
-14. Fachzeichnen und angewandte
-elektronische
-Datenverarbeitung .......... 4 4 3 3 14 II
-15. Werkstättenlaboratorium .... - - 3 4 7 III
-16. Atelier und Werkstätte ..... 16 18 18 18 70 (Va)
----------------------------------------------------------------------
-Gesamtwochenstundenzahl ... 39 40 40 40 159
-17. Pflichtpraktikum ........... mindestens acht Wochen vor Eintritt
-in die letzte Klasse.
----------------------------------------------------------------------
-Wochenstunden Lehrver-
-B. Freigegenstände *1) pflich-
-Klasse tungs-
-1. 2. 3. 4. gruppe
----------------------------------------------------------------------
-Stenotypie ..................... 2 2 - - (V)
-Darstellende Geometrie ......... 3 - - - (I)
-Englisch ....................... - - 2 2 (I)
-Elektronische Datenverarbeitung - 2 - - I
----------------------------------------------------------------------
-C. Unverbindliche Übungen *3)
----------------------------------------------------------------------
-Leibesübungen .................. 2 2 2 2 (IVa)
----------------------------------------------------------------------
-D. Förderunterricht *3)
----------------------------------------------------------------------
-Deutsch ........................ *4) *4) *4) *4) (I)
-Englisch ....................... *4) *4) (I)
-Mathematik und angewandte
-Mathematik ..................... *4) (I)
----------------------------------------------------------------------
-*1) Einschließlich Fertigungstechnik.
-*2) Einschließlich Ballistik und Munitionslehre.
-*3) Siehe Anlage 1A, Abschnitt Ia.
-*4) Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Klasse bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
-II. ALLGEMEINES BILDUNGSZIEL
-Siehe Anlage 1C.
-III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
-Siehe Anlage 1C.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
-Siehe Anlage 1C.
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
+**Anlage 1C**
+---------
+**ALLGEMEINES BILDUNGSZIEL, SCHULAUTONOME LEHRPLANBESTIMMUNGEN,**
+**ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE UND GEMEINSAME**
+**UNTERRICHTSGEGENSTÄNDE DER ALLGEMEINBILDENDEN GEGENSTÄNDE AN DEN**
+**GEWERBLICHEN UND KUNSTGEWERBLICHEN FACHSCHULEN**
+I. ALLGEMEINES BILDUNGSZIEL
+Siehe Anlage 1A.
+Ia. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+Siehe Anlage 1A.
+II. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
+Siehe Anlage 1A.
+**III. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT AN DEN GEWERBLICHEN UND**
+KUNSTGEWERBLICHEN FACHSCHULEN
+Siehe Anlage 1A.
+IV. BILDUNGS- UND LEHRAUFGABEN DER GEMEINSAMEN UNTERRICHTSGEGENSTÄNDE
 AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
 GRUNDSÄTZE
-**A. PFLICHTGEGENSTÄNDE**
-2. DEUTSCH
-Siehe Anlage 1C.
-3. ENGLISCH
-Siehe den Pflichtgegenstand „Lebende Fremdsprache (Englisch)“ in Anlage 1A, jedoch nur 1. und 2. Klasse.
-4. GESCHICHTE
-Siehe Anlage 1C.
-5. GEOGRAPHIE
-Siehe den Pflichtgegenstand „Geographie und Wirtschaftskunde“ in Anlage 1C.
-- 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
-Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde“ in Anlage 1C.
-7. BETRIEBSWIRTSCHAFT
-Siehe Anlage 1A.2.1.
-8. LEIBESÜBUNGEN
-Siehe Anlage 1C.
-- 9. MATHEMATIK UND ANGEWANDTE MATHEMATIK
-Siehe Anlage 1C.
-- 10. CHEMIE, ANGEWANDTE CHEMIE UND UMWELTTECHNIK
-Siehe Anlage 1C.
-11. MECHANIK
+**A. Pflichtgegenstände**
+DEUTSCH
+Siehe Anlage 1A.
+**LEBENDE FREMDSPRACHE**
+(Englisch)
+Siehe Anlage 1A., hinsichtlich des Lehrstoffes jedoch nur 1. und 2. Klasse.
+GESCHICHTE
+Siehe Anlage 1A.
+GEOGRAPHIE UND WIRTSCHAFTSKUNDE
+Siehe Anlage 1A.
+WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 Bildungs- und Lehraufgabe:
-Der Schüler soll die Grundgesetze der Mechanik auf Aufgaben der Fachpraxis anwenden können. Er soll einfache mechanisch-technische Berechnungen durchführen können.
+Der Schüler soll die Bedeutung betriebswirtschaftlicher Überlegungen und volkswirtschaftlicher Zusammenhänge für die Produktion im Fachgebiet kennen. Er soll Geschäftsfälle in doppelter Buchhaltung und in der Kostenrechnung erfassen können. Er soll einfache Formen des branchenüblichen Schriftverkehrs und Zahlungsverkehrs durchführen können.
+Der Schüler soll die für die Berufsausübung im Fachgebiet bedeutsamen Rechtsvorschriften kennen.
+Der Schüler soll die für das Verständnis des politischen und sozialen Lebens und zur Wahrnehmung der staatsbürgerlichen Rechte und Pflichten erforderlichen Kenntnisse besitzen. Er soll die demokratischen Prinzipien bejahen.
 Lehrstoff:
-- 2. Klasse (2 Wochenstunden):
-Statik:
-Kraft, starrer Körper, statisches Gleichgewicht, Freimachen von Bauteilen. Ebenes zentrales Kräftesystem. Schwerpunkt von Linien, Flächen und Körpern; Standsicherheit.
-Festigkeit:
-Mechanische Spannungsbegriffe (Normal- und Schubspannung).
-Beanspruchungsarten des geraden Stabes. Zulässige Spannung.
-Spannungs-Dehnungs-Diagramm, Hookesches Gesetz.
-Reibung:
-Haft- und Gleitreibung, Rollwiderstand, Seilreibung.
-- 3. Klasse (2 Wochenstunden):
-Statik:
-Statisch bestimmt gelagerte Träger (Auflagerreaktionen, Biegemoment und Querkraft), zusammengesetzte Beanspruchung.
-Festigkeit:
-Biegung, Schub, Torsion.
-Kinematik und Dynamik:
-Begriffe und Gesetze für Translation und Rotation des Massenpunktes
-(Geschwindigkeit, Beschleunigung, dynamisches Grundgesetz).
-Hydrostatik:
-Druck, Dichte, Kraftwirkungen.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgabenstellungen der Fachpraxis.
-Die Praxisnähe wird durch Lösung spezifischer Beispiele und durch Einsatz moderner technischer Hilfsmittel erhöht.
-12. TECHNOLOGIE
-Bildungs- und Lehraufgabe:
-Der Schüler soll die in der Praxis des Fachgebietes verwendeten Werkstoffe und ihre Eigenschaften sowie die Verfahren und Maschinen im Ausbildungszweig kennen. Er soll für eine gegebene Aufgabe zweckmäßige Werkstoffe auswählen können.
-Lehrstoff:
-- 1. Klasse (2 Wochenstunden):
-Begriffe:
-Bearbeitungsverfahren, Maschinen und Geräte.
-Werkstoffe:
-Einteilung (Metalle, Eisenwerkstoffe, Nichteisenmetalle und ihre Legierungen, nichtmetallische Werkstoffe). Normgerechte Bezeichnung, Eigenschaften und Verwendung.
-- 2. Klasse (2 Wochenstunden):
-Werkstoffe:
-Wärmebehandlung. Kunststoffe (Eigenschaften, Verarbeitung); Sinterwerkstoffe, Pulvermetallurgie. Zerstörende und zerstörungsfreie Prüfverfahren.
-Korrosionsschutz:
-Arten und Verfahren.
-- 3. Klasse (2 Wochenstunden):
-Spanende Fertigung:
-Drehen, Fräsen, Bohren, Hobeln, Stoßen, Räumen, Schleifen,
-Feinstbearbeitung.
-Spanlose Fertigung:
-Schweißen, Löten, Kleben; Gießen, Schmieden, Walzen, Pressen;
-Schneiden, Stanzen, Biegen, Ziehen.
+- 3. Klasse (3 Wochenstunden):
+Betriebswirtschaft:
+Unternehmens- und Betriebsformen, betriebliche Organisation.
+Rechnungswesen:
+Gesetzliche Grundlagen. Prinzip der doppelten Buchhaltung.
+Kostenrechnung.
+Volkswirtschaft:
+Wirtschaftsordnungen. Volkswirtschaftlicher Kreislauf; Markt; Geld,
+Währung; Konjunktur. Außenhandel.
+Schutz geistigen Eigentums:
+Urheberrecht (Begriffe, Geltungsbereich, Schutzbestimmungen für Medien, Lichtbilder, Werkteile; geistige Interessen; Übertragung der Verwertungsrechte, Werknutzungsbewilligung, Werknutzungsrecht. Persönlichkeitsrechte; wettbewerbsrechtliche Bestimmungen; internationales Urheberrecht). Patentrecht, Musterschutz.
+Medienrecht:
+Begriffe, Geltungsbereich. Schutz der journalistischen Berufsausübung. Persönlichkeitsschutz. Impressum; Offenlegung und Kennzeichnung, Bibliotheksstücke. Straf- und zivilrechtliche Bestimmungen.
 - 4. Klasse (2 Wochenstunden):
-Werkzeugmaschinen:
-Anforderungen, Aufbau, Bauarten, Steuerungen. CNC-Maschinen;
-Sondermaschinen.
-Meßtechnik:
-Mechanische, elektrische, pneumatische und optische Meßgeräte.
+Unternehmerrecht:
+Privatrecht, Handelsrecht (Kaufmann, Handelsregister, Dienstleistungen, Handelsgeschäfte, Handelskauf). Gewerberecht (Antritt und Ausübung eines Gewerbes).
+Arbeitnehmerrecht:
+Arbeitsrecht (Arbeitsvertrag, Rechte und Pflichten der Vertragspartner, Auflösung von Arbeitsverhältnissen; Angestelltengesetz; Arbeiter, Lehrling), Arbeitsschutz (Arbeitszeitschutz, allgemeiner und besonderer technischer Arbeitsschutz, Sozialversicherung).
+Politische Bildung:
+Staatselemente, Aufgaben des Staates; Staats- und Regierungsformen, politische Parteien, Verbände. Österreichisches Verfassungsrecht (demokratisches, republikanisches, bundesstaatliches, rechtsstaatliches Prinzip). Rechte und Pflichten des Staatsbürgers. Internationale Stellung Österreichs, immerwährende Neutralität, umfassende Landesverteidigung. Zwischenstaatliche Organisationen.
 Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben des Fachgebietes. Daher wird zB im Themenbereich „Werkstoffe“ die Gewinnung der Werkstoffe gegenüber deren Eigenschaften und Verwendung zurücktreten.
-Der Unterricht baut auf Vorkenntnisse aus dem Pflichtgegenstand „Chemie, angewandte Chemie und Umwelttechnik“ auf. Der Praxisbezug wird durch Zusammenarbeit mit den Lehrern des Pflichtgegenstandes „Atelier und Werkstätte“ erhöht.
-13. WAFFENTECHNIK
+Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis für Probleme des öffentlichen Lebens und für komplexe Zusammenhänge in Wirtschaft und Recht sowie die Aktualität. Dementsprechend kommt bei Divergenzen zwischen der Theorie und der politischen Wirklichkeit das größere Gewicht der letzteren zu.
+In vielen Teilbereichen wird auf Vorkenntnisse aus dem Pflichtgegenstand „Geschichte und Sozialkunde“ zurückgegriffen werden können.
+Da die im Mittelpunkt der Bildungs- und Lehraufgabe stehende politische Bildung vor allem durch Erleben erworben wird, kommt Diskussionen, Rollenspielen, Besuchen von Institutionen und Vorträgen schulfremder Personen große Bedeutung zu.
+In den wirtschaftlichen und rechtlichen Themenbereichen sind Fallbeispiele besonders nützlich, für die die Arbeit in Gruppen und die Diskussion zweckmäßige Arbeitsformen sind. Die Selbständigkeit der Schüler wird erhöht, wenn der Lehrer in Diskussionen durch Zwischenfragen dafür sorgt, daß kein Standpunkt und kein wesentliches Argument übersehen wird.
+BETRIEBSWIRTSCHAFT
 Bildungs- und Lehraufgabe:
-Der Schüler soll den Aufbau und die Funktion der gebräuchlichsten Jagd- und Sportwaffen sowie deren Munition kennen. Er soll die in diesen Waffensystemen auftretenden Bewegungsabläufe beschreiben können.
+Der Schüler soll die kaufmännischen Aufgaben gewerblicher, kunstgewerblicher und industrieller Mittelbetriebe sowie die hiefür geltenden Rechtsvorschriften und Usancen kennen.
+Er soll häufig auftretende kaufmännische Aufgaben gewerblicher, kunstgewerblicher und industrieller Mittelbetriebe unter Verwendung von Büromaschinen und Organisationsmitteln lösen können.
+- 4. Klasse (2 Wochenstunden):
+Dienstleistungsbereiche:
+Geld- und Kreditwesen, Versicherungswesen, Personen- und Güterbeförderung.
+Zahlungsverkehr:
+Rechtliche Grundlagen; in- und ausländische Zahlungsmittel;
+Zahlungsvermittlung durch die Post und durch Geldinstitute.
+Mahnwesen.
+Steuerrecht:
+Umsatzsteuer; Einkommensteuer, Gewerbesteuer, Körperschaftssteuer;
+Lohnsummensteuer, Grundsteuer.
+Lohn- und Gehaltsverrechnung:
+Rechtliche Grundlagen; Berechnung, Verbuchung. Verkehr mit Behörden
+und Sozialversicherungsträgern.
+Büromaschinen und Organisationsmittel:
+Aufgaben, Arten, Pflege.
+Geschäftsfälle:
+Schriftverkehr (regelmäßige Erfüllung des Kaufvertrages von der Anbahnung bis zur Zahlung; Unregelmäßigkeiten). Werbung. Rechnungswesen unter Berücksichtigung des Steuerrechtes (Buchhaltung, Kostenverrechnung und Kalkulation, Statistik, Planung).
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Betriebspraxis. Dementsprechend wird die Unterrichtsform der Lösung praktischer Aufgaben vorherrschen.
+Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Wirtschaftliche Bildung, Rechtskunde und Politische Bildung“ und „Atelier und Werkstätte“ auf.
+LEIBESÜBUNGEN
+Siehe Anlage 1A.
+MATHEMATIK UND ANGEWANDTE MATHEMATIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll die für die Berufspraxis notwendige Sicherheit im Rechnen mit Zahlen und Variablen besitzen.
 Lehrstoff:
 - 1. Klasse (2 Wochenstunden):
-Waffen:
-Einteilung (Jagd- und Sportwaffen), Sicherheitsbestimmungen;
-Waffengesetz.
-Munition:
-Begriffe; Arten und Komponenten der Munition.
-- 2. Klasse (3 Wochenstunden):
-Maschinenelemente:
-Verbindungselemente (formschlüssige, kraftschlüssige, stoffschlüssige), Federelemente (Biegefeder, Torsionsfeder), Elemente der drehenden Bewegung (Achsen, Wellen; Lager).
-Waffen:
-Geschichtliche Entwicklung. Abzugsvorrichtungen (Druckpunkt-, Flinten-, Ein-, Steecher- und Matchabzug). Laufkombinationen. Qualitätssicherung; Arbeitsvorbereitung.
-- 3. Klasse (3 Wochenstunden):
-Waffen:
-Schloßarten (System Blitz, System Anson und Deeley, Seitenschloß, Hahnschloß). Lauf (Laufkonstruktion, Laufherstellung, Laufverbindung, Laufelemente). Verschluß- und Sicherungssysteme (Kipplaufverschluß, Blockverschluß, Zylinderverschluß).
-Schäfte:
-Arten, Formen, Erzeugung.
-Munition:
-Aufbau und Wirkung von Jagd- und Sportmunition.
-- 4. Klasse (3 Wochenstunden):
-Waffen:
-Auswerfersysteme (Blattfeder-, Schraubenfederejektor).
-Magazinsysteme. Selbstladesysteme.
-Waffenoptik:
-Mechanische und optische Visiereinrichtungen; Jagdoptik.
-Einschießen der Waffe. Störgrößenbehebung bei Waffen. Beschußgesetz.
-Ballistik:
-Innen-, Außen- und Endballistik.
+Reelle Zahlen und deren Teilmengen:
+Brüche; Potenzen und Wurzeln.
+Skalare Variablen und Terme:
+Lineare Gleichungen mit einer Variablen. Verhältnis, Proportion, Prozentrechnung. Koordinatensysteme, Funktionsbegriff.
+Ergänzende Fertigkeiten:
+Gebrauch der in der Praxis üblichen Rechengeräte.
+Elemente der Geometrie:
+Punkt, Strecke, Gerade, Ebene, Fläche, Körper, Winkel.
+Planimetrie:
+Dreieck (pythagoräische Lehrsatzgruppe, Lage- und Maßaufgaben),
+Viereck, Vieleck, Kreis (Lage- und Maßaufgaben).
+Stereometrie:
+Oberfläche und Volumen geometrischer Körper.
+Ergänzende Fertigkeiten:
+Gebrauch der in der Praxis üblichen Rechengeräte, Zahlentafeln und Formelsammlungen.
 Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der betrieblichen Praxis, weshalb besonders auf den Stand der Technik angepaßte Lehrinhalte zu achten sein wird.
-Vorkenntnisse aus den Pflichtgegenständen „Technologie“ und „Mechanik“ werden zur Sicherung des Verständnisses zweckmäßigerweise ständig verwendet und zu den neuen Lehrinhalten in Beziehung gesetzt. Wandtafeln, praxisübliche Unterlagen und Betriebsbesichtigungen erhöhen die Anschaulichkeit und den Praxisbezug des Unterrichtes.
-- 14. FACHZEICHNEN UND ANGEWANDTE ELEKTRONISCHE DATENVERARBEITUNG
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben des Fachgebietes. Dementsprechend werden daher die Rechenbeispiele zu wählen sein.
+3 Schularbeiten sind zulässig.
+CHEMIE, ANGEWANDTE CHEMIE UND UMWELTTECHNIK
 Bildungs- und Lehraufgabe:
-Der Schüler soll unter Anleitung Konstruktionszeichnungen des Fachgebietes sach- und normgerecht anfertigen können.
+Der Schüler soll die für den Ausbildungszweig bedeutsamen Begriffe und Gesetze der Chemie beherrschen.
+Der Schüler soll Strukturen im Aufbau der facheinschlägigen Werk- und Hilfsstoffe beschreiben können. Er soll den Aufbau, die Funktion und den Einsatz der im Fachgebiet verwendeten Stoffe sowie deren Auswirkungen auf die Umwelt kennen.
 Lehrstoff:
-- 1. Klasse (4 Wochenstunden):
-Elemente:
-Zeichengeräte, Zeichentechniken, Ö-Normen, Planerstellung, Bemaßung
-und Beschriftung; Toleranzen und Passungen.
-Fertigkeiten:
-Skizzieren und Darstellen einfacher technischer Körper in den drei
-Hauptrissen und in genormter Axonometrie.
-Werkstattzeichnungen:
-Einfache Normteile und Bauteile nach Vorlage und Modellaufnahme.
-Stücklisten.
-- 2. Klasse (4 Wochenstunden):
-Werkstattzeichnungen:
-Verbindungselemente, Sicherungselemente, Elemente der drehenden
-Bewegung, Waffenelemente.
-Zusammenstellungszeichnungen:
-Einfache Vorrichtungen für die Fertigung von Waffenelementen.
-- 3. Klasse (3 Wochenstunden):
-Zusammenstellungszeichnungen:
-Werkzeichnungen von Waffenbaugruppen (Schlösser, Garnituren, Schneller, Sicherungen, einfache Verschlüsse, Vorderschaftsklappe, Fernrohrmontagen).
-- 4. Klasse (3 Wochenstunden):
-Zusammenstellungszeichnungen:
-Waffensysteme; Schäfte.
+- 1. Klasse (2 Wochenstunden):
+Begriffe und Gesetze:
+Atomaufbau und Periodensystem; chemische Bindung; Oxidationszahl; Protolyse; pH-Wert; Redoxreaktionen, Elektrolyse, Energieverhältnisse chemischer Reaktionen. Stöchiometrische Gesetze und einfache Berechnungen.
+Anorganische Werk- und Hilfsstoffe:
+Metalle, Nichtmetalle; Redoxreihe; Galvanostegie.
+- 2. Klasse (1 Wochenstunde):
+Kohlenwasserstoffe:
+Molekularer Aufbau, Nomenklatur, Rohstoffbasis, in organischen Werkstoffen des Fachgebietes enthaltene funktionelle Gruppen. Kunststoffe (molekularer Aufbau, Eigenschaften).
+Umwelttechnik:
+Luft-, Wasser-, Abwässer- und Bodenverunreinigungen (Entstehung, Vorbeugung, Behebung). Sozial- und wirtschaftspolitische Aspekte (Verursacherprinzip; Interessenkonflikte).
 Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl sind die Häufigkeit der Anwendung in der betrieblichen Praxis, der Beitrag zur systematischen Einführung in die Entwurfsprobleme sowie die Schulung des konstruktiven Denkens in bezug auf funktionstreues, wirtschaftliches, fertigungs-, norm- und designgerechtes Gestalten.
-Zur Praxisnähe gehören auch die Verwendung praxisüblicher Unterlagen und Behelfe, der Einsatz elektronischer Rechenhilfen und fachspezifischer Programme sowie die systematische Darstellung des Projektes.
-- 15. WERKSTÄTTENLABORATORIUM
+Hauptkriterien für die Lehrstoffauswahl ist die Anwendbarkeit im Ausbildungszweig. Die erforderlichen Versuche werden zweckmäßigerweise vor allem in der 2. Klasse durch bildliche Darstellungen unterstützt.
+STILKUNDE
 Bildungs- und Lehraufgabe:
-Der Schüler soll die in der Praxis des Fachgebietes anfallenden Meß-, Prüf- und Steuerungsaufgaben sowie Probleme der Arbeitsvorbereitung lösen und dokumentieren können.
-Er soll das Zusammenwirken von einmaligen schnellen Vorgängen erfassen können.
+Der Schüler soll die Wechselwirkung von sozialer, wirtschaftlicher, politischer und schöpferischer Situation im Verlauf der europäischen Geschichte interpretieren können. Er soll die Wesenszüge der Stilepochen im Kunstgewerbe im Zusammenhang mit der bildenden Kunst, die Entstehung der Produkte und Techniken im Fachgebiet sowie das kunsthistorische Fachvokabular kennen und auf Aufgaben der Praxis anwenden können. Er soll typische Formelemente erfassen und zeichnerisch darstellen können.
 Lehrstoff:
 - 3. Klasse (3 Wochenstunden):
-Stoffgebiet Werkstoffprüfung:
-Zerstörende und zerstörungsfreie Verfahren.
-Stoffgebiet Arbeitsvorbereitung:
-Rechnerunterstützte Arbeitsplanung, Arbeitssteuerung und Arbeitsauftragserstellung, statistische Auswertung. Führung von praxisüblichen Dateien; Lagerhaltung.
-- 4. Klasse (4 Wochenstunden):
-Stoffgebiet programmgesteuerte Werkzeugmaschinen:
-Manuelle und rechnergestützte Programmierung; Einsatz verschiedener Werkzeuge an der Maschine. CNC-Programme.
-Stoffgebiet Fertigungsmeßtechnik und Qualitätssicherung:
-Messen mit mechanischen und elektronischen Längenmeßgeräten, Oberflächenrauhigkeitsmessungen; Qualitätsdaten, Aufbereitung, Prüfungsablauf, Fehlerbeseitigung bzw. -verhütung, Qualitätsberichterstattung.
-Schußkanal:
-Wiederladen von Patronen; innenballistische Messung, außenballistische Messung, Schrotschußauswertung, Auswerten von Trefferbildern, Justieren von Zielgeräten. Funktionsprüfung von Waffen.
+Theorie der Kunst:
+Einteilung, Begriffe. Sonderstellung des Kunstgewerbes.
+Gestaltungsprinzipien, Techniken und Produkte:
+Altertum (Anfänge; Orient, Ägypten, Kreta; Griechenland, Rom);
+Mittelalter (altchristliche, byzantinische und karolingische Kunst;
+Romanik, Gotik); Neuzeit (Renaissance, Barock, Rokoko, Empire, Klassizismus, Romantik, Realismus, Idealismus, Historismus, Impressionismus, Symbolismus, Jugendstil). Wechselbeziehungen zur bildenden Kunst und zur Sozialgeschichte.
+- 4. Klasse (2 Wochenstunden):
+Gestaltungsprinzipien, Techniken und Produkte:
+Neuzeit (Wegbereiter der Moderne; Expressionismus, Kubismus, Surrealismus, Dadaismus; Gegenwartsströmungen). Wechselbeziehungen zur bildenden Kunst und zur Sozialgeschichte.
 Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Häufigkeit der Anwendung der Verfahren in der beruflichen Praxis. Die Messungen, Untersuchungen und Auswertungen bauen auf den in den theoretisch-technischen Unterrichtsgegenständen und im Pflichtgegenstand „Atelier und Werkstätte“ erworbenen Kenntnissen und Fertigkeiten auf. Besondere Bedeutung kommt den Schutzmaßnahmen zu.
-Den Anforderungen der Praxis entsprechend wird von den Schülern die Führung eines Übungsprotokolls und die Ausarbeitung eines Laboratoriumsberichtes verlangt.
-- 16. ATELIER UND WERKSTÄTTE
-Bildungs- und Lehraufgabe:
-Der Schüler soll die im Fachgebiet verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe sicher handhaben und instandhalten können. Er soll die Eigenschaften sowie die Bearbeitungs- und Verwendungsmöglichkeiten der Werk- und Hilfsstoffe kennen.
-Der Schüler soll facheinschlägige Erzeugnisse herstellen sowie facheinschlägige praktische Tätigkeiten ausführen können. Er soll die Arbeitsvorgänge und Arbeitsergebnisse in exakter Fachsprache analysieren können.
-Er soll die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten und mit der Handhabung einer Schußwaffe vertraut sein.
-Lehrstoff:
-- 1. Klasse (16 Wochenstunden):
-Grundausbildung:
-Werkstättenbetrieb, Werkstättenordnung, Unfallverhütung. Fertigkeiten (Messen, Anreißen, Körnen, Feilen, Schleifen von Hand, Meißeln, Sägen, Bohren, Senken, Gewindeschneiden von Hand, Schaben, Stempeln, Scharfschleifen von Hand, Passen, Reiben von Hand).
-Mechanische Werkstätte:
-Fräsen und Hobeln verschiedener Werkstoffe nach Anriß und nach Maß unter Einhaltung vorgegebener Toleranzen. Längs-, Plan- und Innendrehen, Einstechen, Abstechen, Herstellen von Innen- und Außengewinden, Rändeln, Federwickeln. Herstellen einfacher Werkzeuge und Vorrichtungen für den Waffenbau.
-Schmiede:
-Freiformschmieden, Strecken, Breiten, Spitzen, Stauchen, Lochen, Spalten, Absetzen, Richten, Biegen, Kröpfen, Rollen, Verdrehen, Schroten, Gesenkschmieden. Einfache Glüh- und Härtearbeiten.
-- 2. Klasse (18 Wochenstunden):
-Mechanische Werkstätte:
-Fräs- und Bohrarbeiten. Stirn- und Mantelfräsen; einfache Teilkopfarbeiten; manuelle Programmierung programmgesteuerter Maschinen. Dreharbeiten mit der Zug- und Leitspindeldrehmaschine zwischen Spitzen, mit Setzstöcken, Planscheiben und Drehdornen, maschinelles Gewindeschneiden. Einfache Arbeiten an programmgesteuerten Maschinen.
-Waffenbau:
-Herstellen und Montieren von Züngelplatten, Abzugsgarnituren mit
-diversen Stechern; Anfertigung von Schlossen.
-Schäfterei:
-Lagerung von Holz, Messen, Anreißen, Sägen, Hobeln, Bohren, Stemmen, Stechen, Raspeln, Feilen, Schlitzen, Schleifen, Leimen.
-Fügewerkstätte:
-Durchführung von Gasschmelz- und Lötarbeiten. Fügen durch Schweißen, Löten und Kleben.
-- 3. Klasse (18 Wochenstunden):
-Mechanische Werkstätte:
-Bohr-, Dreh-, Fräs- und Schleifarbeiten unter besonderer Berücksichtigung der im Fachgebiet üblichen Toleranzen und Passungen. Manuelle Programmierung numerisch gesteuerter Drehmaschinen.
-Waffenbau:
-Systemarbeiten an Jagd- und Sportwaffen. Baskulieren, Montieren, Garnieren von Läufen. Bearbeitung der Außenform. Instandsetzen, Justieren und Prüfen von Waffen. Anfertigen von Sonderwerkzeugen und Vorrichtungen.
-Härten-Oberflächenbehandlung:
-Härten und Korrosionsschutz durch Oberflächenbeschichtung.
-Schäfterei:
-Bearbeitung von Holz. Fischhaut schneiden und Einpassen von Waffenteilen. Oberflächenbehandlung des Schaftholzes. Herstellung von Schäfterwerkzeugen.
-- 4. Klasse (18 Wochenstunden):
-Mechanische Werkstätte:
-Bohr-, Dreh-, Fräs- und Schleifarbeiten (rechnergestützte Programmierung numerisch gesteuerter Werkzeugmaschinen).
-Waffenbau:
-Vollendungsarbeiten; Regulieren des Systems nach dem Schäften, Funktionsüberprüfung; Zielfernrohrmontage; Einschießen der Waffe; Korrektur der Treffpunktlage bei mehrläufigen Waffen. Anfertigung von kombinierten Waffensystemen. Restaurieren und Pflegen von Waffen. Handhabung der Waffe.
-Schäfterei:
-Schäften von Jagd- und Sportwaffen; Einlegearbeiten; Schaftreparaturen. Montieren und Verschleifen von Gummikappen. Schäften von geteilten Vorderschäften.
-Didaktische Grundsätze:
-Vor dem Beginn der einzelnen praktischen Arbeiten müssen die Schüler mit den Grundzügen des Aufbaues, der Funktion, der Bauarten und der Bedienung der erforderlichen Werkzeuge, Maschinen, Einrichtungen und Arbeitsbehelfe sowie mit den Eigenschaften der verwendeten Werk- und Hilfsstoffe, vor allem aber mit den einschlägigen Sicherheitsvorschriften vertraut gemacht werden. Die in der Allgemeinen Dienstnehmerschutzverordnung und Allgemeinen Maschinen-Schutzvorrichtungsverordnung sowie im Arbeitnehmerschutzgesetz vorgesehenen Maßnahmen zur Verhütung von Arbeitsunfällen und beruflichen Erkrankungen sind den Schülern im Zusammenhang mit den Arbeitsvorgängen eingehend zu erläutern; ihre Beachtung ist den Schülern zur Pflicht zu machen. In diesem Zusammenhang ist die Abstimmung mit den Lehrern der theoretisch-technischen Unterrichtsgegenstände sowie des Werkstättenlaboratoriums von besonderer Wichtigkeit.
-Die Gewandtheit in den Fertigkeiten wird vor allem durch allmähliche Anhebung des Schwierigkeitsgrades in den einzelnen Bereichen gefördert. In ähnlicher Weise wird die Selbständigkeit der Schüler durch allmähliche Verringerung der Anweisungen für die einzelnen Arbeitsschritte erhöht.
-Damit der Schüler mit der Werkstättenorganisation von Fertigungsbetrieben vertraut wird, erscheint es wichtig, daß die Werkstätte analog organisiert ist und der Schüler auch die organisatorischen Arbeiten vom Fertigungsauftrag bis zur Fertigungskontrolle kennenlernt. Der Praxisbezug wird durch Herstellen und Bearbeiten branchenüblicher Produkte mit Verkaufswert gefördert.
-Der Dokumentation über die durchgeführten Arbeiten dient ein von jedem Schüler geführtes Arbeitsprotokoll.
-17. PFLICHTPRAKTIKUM
-Siehe Anlage 1C.
-**B. FREIGEGENSTÄNDE**
+Hauptkriterien für die Lehrstoffauswahl sind der Beitrag zum Verständnis der Entwicklungszusammenhänge sowie die Zusammenhänge zwischen den Kunstformen untereinander und mit den historischen Rahmenbedingungen; ferner die Bedeutung für Kunst und Kunstgewerbe im heutigen Österreich, insbesondere in den Belangen des Ausbildungszweiges.
+Bildliche Darstellungen sowie Modelle sind für die Erfassung des Lehrstoffes unerläßlich. Das Verständnis der handwerklichen und stilistischen Entwicklung wird durch vom Schüler angefertigte Zeichnungen erhöht. Das durch die Bildungs- und Lehraufgabe geforderte Ziel einer Gesamtschau erfordert die intensive Zusammenarbeit mit den Lehrern des Pflichtgegenstandes „Geschichte“ sowie der angewandten künstlerischen Unterrichtsgegenstände.
+Die Bildungs- und Lehraufgabe erfordert die Ausgewogenheit zwischen allgemeinkulturellen Tendenzen und fachspezifischen Ausprägungen.
+PFLICHTPRAKTIKUM
+Siehe Anlage 1A.
+**B. Freigegenstände**
 STENOTYPIE
-Siehe Anlage 1C.
-DARSTELLENDE GEOMETRIE
-Siehe Anlage 1A.4.1.
-ENGLISCH
-Siehe Anlage 1C.
+Siehe Anlage 1A.
 ELEKTRONISCHE DATENVERARBEITUNG
-Siehe Anlage 1C.
-C. UNVERBINDLICHE ÜBUNGEN
-Siehe Anlage 1C.
-D. FÖRDERUNTERRICHT
-Siehe Anlage 1C.
+Bildungs- und Lehraufgabe:
+Der Schüler soll zu einfachen Aufgaben des Fachgebietes Programme in einer mathematisch-technisch orientierten Programmiersprache erstellen, testen und verbessern können. Er soll Programme an einer digitalen Rechenanlage eingeben, ablaufen lassen, auflisten, redigieren, speichern und aufrufen können.
+Der Schüler soll die wirtschafts- und gesellschaftspolitischen Auswirkungen des Einsatzes der Elektronischen Datenverarbeitung beurteilen können. Er soll die moderne Technik in unsere Kultur integrieren können.
+Lehrstoff:
+- 2. Klasse (2 Wochenstunden):
+EDV-Anlagen:
+Aufbau, Funktion, Organisation.
+Algorithmik:
+Systematik der Problemlösung, Strukturelemente, Programmierhilfen.
+Rechnerbedienung:
+Programmeingabe, Programmlauf. Programmauflistung, -korrektur,
+-abspeicherung, -aufruf.
+Programmieren:
+Programme ohne Dateizugriff. Anwendungen (Aufgaben des Fachgebietes).
+Auswirkungen der Elektronischen Datenverarbeitung:
+Betriebswirtschaft (Rationalisierung, zunehmende Bedeutung der Organisation), Volkswirtschaft (Strukturwandel in der Wirtschaft und auf dem Arbeitsmarkt), Sozialpolitik (Beschäftigungspolitik, Arbeitszeit; neue Arbeitsformen und -belastungen), Datenschutz (Persönlichkeitsschutz, Schutz geistigen Eigentums).
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf Aufgaben der Berufspraxis. Daher liegt das Hauptgewicht auf den Themenbereichen „Algorithmik“ und „Programmieren“, bei den Beispielen auf Aufgaben aus den theoretisch-technischen Unterrichtsgegenständen. Als Programmierhilfen bewähren sich insbesondere graphische Darstellungen, wie Programmablaufplan und Struktogramm, allenfalls auch Pseudocode.
+Für umfangreiche Programme bewährt sich Gruppenarbeit.
+**LEBENDE FREMDSPRACHE**
+(Englisch)
+Bildungs- und Lehraufgabe:
+Der Schüler soll branchenübliche englische Texte, insbesondere Bedienungs-, Wartungs- und Reparaturanleitungen, unter Verwendung von zweisprachigen Wörterbüchern lesen und sinngemäß ins Deutsche übertragen können. Er soll komplexere Sachverhalte des Alltags und der Berufswelt, erforderlichenfalls unter Verwendung eines zweisprachigen Wörterbuchs, in verständlichem Englisch mündlich und schriftlich beschreiben und diskutieren können.
+Der Schüler soll zweisprachige allgemeine Wörterbücher, Fachwörterbücher und für die Berufspraxis bedeutsame englische Nachschlagewerke gewandt benützen können.
+Lehrstoff:
+- 3. Klasse (2 Wochenstunden):
+Alltag und Aktuelles:
+Sachverhalte mit komplexer Struktur.
+Wirtschaft und Arbeitswelt:
+Berufliche Auslandsbeziehungen, einfache Geschäftsfälle.
+Technik und Hilfswissenschaften:
+Bauelemente, Geräte, Maschinen, Anlagen und Produkte der Fachrichtung (Bauarten, Funktion, Bedienung, Schutz, Wartung und Pflege einfacher Objekte). Mathematik der technischen Fachliteratur; Datenverarbeitung.
+- 4. Klasse (2 Wochenstunden):
+Alltag und Aktuelles:
+Kontroversielle Themen von vorwiegend lokaler oder regionaler
+Bedeutung.
+Wirtschaft und Arbeitswelt:
+Betriebliche Organisation im Fachgebiet (Strukturen, Probleme).
+Technik:
+Bauelemente, Geräte, Maschinen, Anlagen und Produkte der Fachrichtung (Bauarten, Funktion, Bedienung, Schutz, Wartung und Pflege komplexer Objekte; Anwendungen).
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit im Beruf, insbesondere im Zusammenhang mit modernen Technologien. Themen, die mehrere Lehrstoffgebiete kombinieren, sparen Unterrichtszeit und fördern das fachübergreifende Denken; besonders nützlich sind Themen und Aktivitäten, die zugleich die Fertigkeiten in der Alltagskommunikation festigen und ausbauen und/oder angelsächsische Besonderheiten auf gesellschaftlichem, wirtschaftlichem oder technischem Gebiet behandeln. Die Berücksichtigung der Interessen der Schüler bei der Themenwahl erhöht die Motivation.
+Bei Übungen im schriftlichen Ausdruck ist es zweckmäßig, den Aufgabenstellungen der Praxis durch genaue Angabe der Zielgruppe und des Verwendungszweckes des Textes nahezukommen. Der Bildungs- und Lehraufgabe ist vor allem die Form der Reaktion in deutscher Sprache auf vorgegebene englische Texte angemessen; Reaktionen in englischer Sprache auf bekannte Sachverhalte oder auf vorgegebene deutsche Texte sind zur Vorbereitung mündlicher Aussagen wertvoll.
+In Themenbereichen der alltags- und berufsorientierten Kommunikation fördern Hinweise auf die Lebensart des fremden Sprachraumes die Motivation. Im technischen Bereich erscheint der systematische Aufbau vom Einfachen zum Komplexen (zB Konstruktionselement - Bauteil - Baugruppe - Gerät - System) besonders zielführend. Als Unterrichtsmittel bewähren sich hier neben bildlichen Darstellungen auch Originalobjekte und Modelle.
+In jeder Klasse sind zwei einstündige Schularbeiten zulässig.
+AKTUELLE FACHGEBIETE
+Siehe Anlage 1A.
+**C. Unverbindliche Übungen**
+LEIBESÜBUNGEN
+Siehe Anlage 1A.
+D. Förderunterricht
+Siehe Anlage 1A.
 
 ## Anl. 1d
 <!-- {"label":"Anl. 1d","id":"NOR12106818","since":"1993-09-01","amended_by":"BGBl. Nr. 702/1993"} -->
@@ -2312,57 +1844,167 @@ Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist e
 ## Anl. 3a
 <!-- {"label":"Anl. 3a","id":"NOR12106814","since":"1993-10-16","amended_by":"BGBl. Nr. 702/1993"} -->
 
-Anlage 3A.5.1
------------------
-LEHRPLAN DES VORBEREITUNGSLEHRGANGES
-FÜR BERUFSTÄTIGE - WIRTSCHAFTSINGENIEURWESEN
+Anlage 3A.3.2
+-------------
+LEHRPLAN DES VORBEREITUNGSLEHRGANGES FÜR BERUFSTÄTIGE
+ELEKTRONIK
 I. STUNDENTAFEL
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 Unterrichtsgegenstände)
 ---------------------------------------------------------------------
-Wochenstunden Lehrver-
-A. Pflichtgegenstände Summe pflich-
-Semester tungs-
-1. 2. gruppe
+Wochenstunden
+Pflichtgegenstände Semester Summe Lvpfl.
+1 2 Gruppe
 ---------------------------------------------------------------------
-1. Religion ................... 1 1 2 (III)
-2. Deutsch .................... 3 3 6 (I)
-3. Englisch ................... 2 2 4 (I)
-4. Angewandte Mathematik ...... 4 4 8 I
-5. Angewandte Physik .......... 2 2 4 II
-6. Mechanik ................... 3 3 6 (I)
-7. Fertigungstechnik und
-Maschinenelemente .......... 2 2 4 I
-8. Konstruktionsübungen und
-Darstellende Geometrie ..... 3 3 6 I
-9. Werkstätte ................. 5 5 10 (Va)
+1 Religion ........................... 1 1 2 (III)
+2 Deutsch ............................ 4 2 6 (I)
+3 Lebende Fremdsprache (Englisch) .... - 2 2 (I)
+4 Mathematik und angewandte Mathematik 4 4 8 (I)
+5 Chemie, angewandte Chemie und
+Umwelttechnik ...................... 2 2 4 II
+6 Grundlagen der Elektrotechnik ...... 2 2 4 I
+7 Elektrotechnik ..................... 2 2 4 (I)
+8 Fertigungstechnik und
+Konstruktionslehre *1) ............. 3 3 6 I
 ---------------------------------------------------------------------
-Gesamtwochenstundenzahl ... 25 25 50
+Gesamtstundenzahl ... 18 18 36
+9 Werkstätte *2) ..................... 8 8 16 (Va)
 ---------------------------------------------------------------------
-B. Förderunterricht *1)
+Freigegenstände *4)
 ---------------------------------------------------------------------
-Deutsch ........................ *2) *2) (I)
-Englisch ....................... *2) *2) (I)
-Angewandte Mathematik .......... *2) *2) I
-Fachtheoretische
-Pflichtgegenstände ............. *2) *2) *3)
+Darstellende Geometrie ................. 4 4 (I)
+Elektronische Datenverarbeitung und
+angewandte elektronische
+Datenverarbeitung .................... 2 2 I
 ---------------------------------------------------------------------
-*1) Siehe Anlage 3A, Abschnitt Ia.
-*2) Der Förderunterricht kann bei Bedarf je Semester für höchstens
-8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
-*3) Lehrverpflichtungsgruppe wie der entsprechende
-Pflichtgegenstand.
+Förderunterricht *4)
+---------------------------------------------------------------------
+Deutsch ................................ *3) *3) (I)
+Lebende Fremdsprache (Englisch) ........ - *3) (I)
+Mathematik und angewandte Mathematik ... *3) *3) (I)
+Fachlich-theoretische Pflichtgegenstände *3) *3) I-VI
+--------------------------------------------------------------------
+*1) Mit Konstruktionsübungen.
+*2) Nur für Personen, die keine Lehrabschlußprüfung in einem entsprechenden Lehrberuf mit Erfolg abgelegt haben und denen auch nicht der erfolgreiche Besuch einer Schule gemäß § 28 BAG als der Lehrabschlußprüfung als gleichwertig anzurechnen ist, ist ein zusätzlicher praktischer Unterricht vorzusehen.
+Daher entfällt der Besuch des Pflichtgegenstandes „Werkstätte“ für Schüler, die die erfolgreiche Ausbildung in folgenden Lehrberufen aufweisen:
+Betriebselektriker
+Büromaschinenmechaniker
+Elektroinstallateur
+Elektromechaniker für Schwachstrom
+Elektromechaniker für Starkstrom
+Elektromechaniker und -maschinenbauer
+Feinmechaniker
+Fernmeldebaumonteur
+Meß- und Regelmechaniker
+Nachrichtenelektroniker
+Radio- und Fernsehmechaniker
+Starkstrommonteur.
+*3) Bei Bedarf je 1 Kurs zu höchstens 8 Unterrichtsstunden
+innerhalb möglichst kurzer Zeit (bis zu 2 Unterrichtsstunden pro Woche).
+*4) Siehe Anlage 3A, Abschnitt Ia.
 II. ALLGEMEINES BILDUNGSZIEL
-Der Vorbereitungslehrgang für Berufstätige hat Im Sinne des § 59 Abs. 1 Z 2 lit. a unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes zum Eintritt in den III. Jahrgang einer Höheren technischen und gewerblichen Lehranstalt, das 3. Semester einer Höheren technischen und gewerblichen Lehranstalt für Berufstätige oder einen Aufbaulehrgang der Fachrichtung Wirtschaftsingenieurwesen ohne Aufnahmsprüfung zu dienen.
-Im übrigen siehe Anlage 3A.
+Siehe Anlage 8.
 III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
-Siehe Anlage 3A.
+Siehe Anlage 8.
 IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
-Siehe Anlage 3A.
-V. BILDUNGS- UND LEHRAUFGABE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE
-GRUNDSÄTZE
-Siehe Anlage 2.6.1 zur Verordnung des Bundesministers für Unterricht, Kunst und Sport über die Lehrpläne für Höhere technische und gewerbliche Lehranstalten, BGBl. Nr. 412/1986 in der jeweils geltenden Fassung, unter Beachtung, daß den beiden Semestern des Vorbereitungslehrganges das erste und zweite Semester in Anlage 2.6.1 entsprechen.
+Siehe Anlage 8.
+**V. BILDUNGS- UND LEHRAUFGABE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,**
+**AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER, DIDAKTISCHE**
+**GRUNDSÄTZE**
+**A. Pflichtgegenstände**
+2. DEUTSCH
+Siehe Anlage 8.
+- 3. LEBENDE FREMDSPRACHE (Englisch) Siehe Anlage 8.
+- 4. MATHEMATIK UND ANGEWANDTE MATHEMATIK Siehe Anlage 8.3.1.
+- 5. CHEMIE, ANGEWANDTE CHEMIE UND UMWELTTECHNIK Siehe Anlage 8.3.1.
+- 6. GRUNDLAGEN DER ELEKTROTECHNIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll die Grundgesetze der Gleichstromtechnik beherrschen und selbständig anwenden können. Er soll die elektrotechnischen Vorschriften und Normen kennen.
+Lehrstoff:
+- 1. Semester (2 Wochenstunden):
+Begriffe:
+Größen und Einheiten. Stromarten.
+Stromkreis:
+Stromleitung in Metallen, Halbleitern, Flüssigkeiten und Gasen. Lineare und nichtlineare Widerstände. Ohmsches Gesetz, Kirchhoffsche Gesetze, Schaltungen von Widerständen und Stromquellen, Ersatzschaltungen.
+- 2. Semester (2 Wochenstunden):
+Stromkreis:
+Arbeit, Leistung, Wirkungsgrad, Anpassung.
+Energieumwandlung:
+Elektrowärme (Prinzip, Wärmeübertragung), Thermoelektrizität (Prinzip, Nutzungsarten). Elektrochemische Spannungsquellen (Verhalten von Elektrolyten; Primärelemente, Sammler).
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der technischen Praxis des Fachgebietes.
+Bildtafeln, Skizzenblätter und praxisübliche Unterlagen erhöhen die Anschaulichkeit des Unterrichtes.
+In jedem Semester sind zwei Schularbeiten zulässig.
+7. ELEKTROTECHNIK
+Bildungs- und Lehraufgabe:
+Der Schüler soll die Gesetze des elektrischen und des magnetischen Feldes beherrschen und selbständig anwenden können.
+Lehrstoff:
+- 1. Semester (2 Wochenstunden):
+Elektrisches Feld:
+Größen und Gesetze. Energie und Kraftwirkung.
+- 2. Semester (2 Wochenstunden):
+Magnetisches Feld:
+Größen und Gesetze. Energie und Kraftwirkung; magnetischer Kreis.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der technischen Praxis des Fachgebietes.
+Bildtafeln, Skizzenblätter und praxisübliche Unterlagen erhöhen die Anschaulichkeit des Unterrichtes.
+In jedem Semester sind zwei Schularbeiten zulässig.
+- 8. FERTIGUNGSTECHNIK UND KONSTRUKTIONSLEHRE
+Bildungs- und Lehraufgabe:
+Der Schüler soll Skizzen, Vorlagen, Werkzeichnungen und Pläne des Fachgebietes lesen und sach- und normgerecht anfertigen können.
+Der Schüler soll die Eigenschaften, die Verwendung und die Bearbeitung der in der Elektronik gebräuchlichen Werk- und Hilfsstoffe kennen.
+Lehrstoff:
+- 1. Semester (3 Wochenstunden):
+Technisches Zeichnen:
+Zeichengeräte, Normschrift, normgerechtes Zeichnen, Modellaufnahme
+durch Handskizzen.
+Spanende Formgebung:
+Drehen, Bohren, Fräsen, Schleifen.
+Spanlose Formgebung:
+Blechbearbeitung. Druckguß, Spritzguß, Extrusion, Schweißen, Löten,
+Kleben.
+- 2. Semester (3 Wochenstunden):
+Technisches Zeichnen:
+Werkzeichnung und Zusammenstellungszeichnung; Stücklisten.
+Werkstoffe:
+Eisenmetalle, Nichteisenmetalle, Halbleiter; Keramik, Kunststoffe, Gläser, Isolierstoffe. Werkstoffprüfung. Galvanotechnik.
+Fertigungsverfahren der Elektronik:
+Dickschicht- und Dünnfilmtechnologie.
+Elemente der Feinwerktechnik:
+Gestalten und Dimensionieren von Bauelementen des feinwerktechnischen Apparatebaues; Passungen, Toleranzen.
+Didaktische Grundsätze:
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben der elektrotechnischen Praxis. Zur Praxisnähe gehört auch die Verwendung praxisüblicher Unterlagen.
+Das durchschnittliche Ausmaß der Konstruktionsübungen beträgt in jedem Semester eine Wochenstunde.
+9. WERKSTÄTTE
+Bildungs- und Lehraufgabe:
+Der Schüler soll die im Fachgebiet verwendeten Einrichtungen, Werkzeuge, Maschinen und Arbeitsbehelfe handhaben und instandhalten können. Er soll die Eigenschaften sowie die Bearbeitungs- und Verwendungsmöglichkeiten der Werk- und Hilfsstoffe kennen.
+Der Schüler soll facheinschlägige Erzeugnisse nach normgerechten Zeichnungen und Schaltplänen herstellen sowie facheinschlägige praktische Tätigkeiten ausführen können. Er soll die Arbeitsgänge und Arbeitsergebnisse analysieren können.
+Der Schüler soll die einschlägigen Sicherheits- und Unfallverhütungsvorschriften kennen und beachten.
+Lehrstoff:
+- 1. Semester (8 Wochenstunden):
+Grundausbildung:
+Werkstättenbetrieb, Werkstättenordnung, Unfallverhütung. Messen, Anreißen, Körnen, Feilen, Meißeln, Sägen, Schneiden, Bohren, Senken, Reiben, Passen, Schleifen, Schärfen, Gewindeschneiden von Hand, Stempeln.
+Mechanische Werkstätte:
+Drehen (einschließlich Gewindeschneiden) und Fräsen verschiedener
+Werkstoffe.
+Elektromechanische Werkstätte:
+Blecharbeiten, Stanzen; fachbezogene Arbeiten an Werkzeugmaschinen.
+- 2. Semester (8 Wochenstunden):
+Elektroinstallation:
+Zurichten und Verlegen von blanken und isolierten Leitungen, Herstellen von Verbindungen. Installationsschaltungen. Montage, Inbetriebnahme und Reparatur von Verteil-, Sicherungs- und Schalteinrichtungen unter Beachtung der elektrischen und mechanischen Schutzmaßnahmen.
+Elektronik:
+Aufbau, Inbetriebnahme, Prüfen und Warten elektronischer Geräte und Systeme. Anschluß- und Verbindungstechnik.
+Didaktische Grundsätze:
+Vor dem Beginn der einzelnen praktischen Arbeiten müssen die Schüler mit den Grundzügen des Aufbaues, der Funktion, den Bauarten und der Bedienung der erforderlichen Werkzeuge, Maschinen, Einrichtungen und Arbeitsbehelfe sowie mit den Eigenschaften der verwendeten Werk- und Hilfsstoffe, vor allem aber mit den einschlägigen Sicherheitsvorschriften vertraut sein. Die im Arbeitnehmerschutzgesetz und den dazu ergangenen Verordnungen vorgesehenen Maßnahmen zur Verhütung von Arbeitsunfällen und beruflichen Erkrankungen sind den Schülern im Zusammenhang mit den Arbeitsvorgängen eingehend zu erläutern; ihre Beachtung ist den Schülern zur Pflicht zu machen.
+Der Dokumentation über die durchgeführten Arbeiten dient ein von jedem Schüler geführtes Arbeitsprotokoll.
+**B. Freigegenstände**
+DARSTELLENDE GEOMETRIE
+Siehe Anlage 8.
+**ELEKTRONISCHE DATENVERARBEITUNG UND ANGEWANDTE ELEKTRONISCHE**
+DATENVERARBEITUNG
+Siehe Anlage 8.
+C. Förderunterricht
+Siehe Anlage 8.
 
 ## Anl. 3c
 <!-- {"label":"Anl. 3c","id":"NOR12104927","since":"1990-09-01","amended_by":"BGBl. Nr. 762/1990"} -->
