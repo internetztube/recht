@@ -27,12 +27,6 @@ Wo in Gesetzen und Verordnungen, die durch das Inkrafttreten der Civilprocessord
 1. je nach Verschiedenheit des zuständigen Gerichtes die in der Civilprocessordnung für das Verfahren vor Gerichtshöfen oder die für das bezirksgerichtliche Verfahren aufgestellten Vorschriften zur Anwendung zu kommen haben, und
 (Anm.: Z 2 Gegenstandslos infolge Aufhebung des Bagatellverfahrens durch die ZVN 1983, BGBl. Nr. 135/1983.)
 
-## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12020077","since":"1920-04-03"} -->
-
-**Artikel V.**
-(Anm.: aufgehoben durch Art. I StGBl. Nr. 148/1920)
-
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12020078","since":"1895-09-23"} -->
 
