@@ -18,9 +18,9 @@ language_status: "official"
 § 1. Den Wachebeamten des Gendarmeriedienstes, des Sicherheitswachdienstes, des Wachdienstes in Polizeigefangenenhäusern, des Kriminaldienstes und des Kriminal-Vorbereitungsdienstes sowie den Beamten des rechtskundigen Dienstes bei den Bundespolizeibehörden gebührt für jede dienstliche Tätigkeit während der Nachtstunden (22.00 bis 06.00 Uhr) eine Aufwandsentschädigung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12104242","since":"1989-05-01","amended_by":"BGBl. Nr. 172/1989"} -->
+<!-- {"label":"§ 2","id":"NOR12106209","since":"1991-12-01","amended_by":"BGBl. Nr. 4/1992"} -->
 
-§ 2. Die Aufwandsentschädigung beträgt für jede Stunde der Dienstleistung 15 S. Für Bruchteile einer Stunde gebührt der verhältnismäßige Teil der Aufwandsentschädigung.
+§ 2. Die Aufwandsentschädigung beträgt für jede Stunde der Dienstleistung 17 S. Für Bruchteile einer Stunde gebührt der verhältnismäßige Teil der Aufwandsentschädigung.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12096468","since":"1973-05-01"} -->
