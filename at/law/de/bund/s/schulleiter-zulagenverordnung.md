@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die der Aufsicht des Bundesministers für Unterricht und Kunst unterstehenden Schulen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12103030","since":"1987-07-17","amended_by":"BGBl. Nr. 305/1987"} -->
+<!-- {"label":"§ 2","id":"NOR12104764","since":"1990-09-01","amended_by":"BGBl. Nr. 772/1990"} -->
 
 § 2. (1) Gemäß § 57 Abs. 1 des Gehaltsgesetzes 1956 werden zugewiesen:
 ---------------------------------------------------------------------
@@ -183,9 +183,9 @@ Wien ! I ! I ! - 3) ! I ! - 3)
 - 3) An den betreffenden Instituten werden diese Abteilungen nicht geführt.
 - 4) Der für diese Abteilungen betraute Abteilungsleiter ist auch Leiter des Pädagogischen Institutes.
 (4) Ferner werden gemäß § 57 Abs. 1 des Gehaltsgesetzes 1956 zugewiesen:
-- a) die Bundesanstalt für Leibeserziehung in Wien der Dienstzulagengruppe I,
-- b) die Bundesanstalt für Leibeserziehung in Graz sowie die Bundesanstalt für Leibeserziehung in Innsbruck der Dienstzulagengruppe III,
-- c) die Bundesanstalt für Leibeserziehung in Linz der Dienstzulagengruppe IV.
+- a) die Bundesanstalt für Leibeserziehung in Wien der Dienstzulagengruppe I; diese Dienstzulage wird für den Leiter gemäß § 57 Abs. 6 des Gehaltsgesetzes 1956 um 7,5 vH erhöht,
+- b) die Bundesanstalt für Leibeserziehung in Graz sowie die Bundesanstalt für Leibeserziehung in Innsbruck der Dienstzulagengruppe II,
+- c) die Bundesanstalt für Leibeserziehung in Linz der Dienstzulagengruppe III.
 (5) Die Zentrallehranstalten gemäß § 3 Abs. 4 des Bundes-Schulaufsichtsgesetzes, BGBl. Nr. 240/1962, werden der Dienstzulagengruppe I zugewiesen.
 
 ## § 3
