@@ -735,21 +735,21 @@ wendungs- gruppe
 gruppe ------------------------------------------------
 Schilling
 ---------------------------------------------------------------------
-1 329 1 467 3 071 3 122
-2 548 1 645 4 630 5 558
-A 1 3 849 3 152 7 981 10 772
-4 900 3 577 10 164 17 214
-5 3 985 7 541 15 630 25 155
-6 7 391 10 479 21 944 28 050
+1 400 1 484 3 071 3 300
+2 768 1 650 4 630 5 600
+A 1 3 877 3 200 8 000 12 500
+4 1 206 3 600 10 200 17 214
+5 5 643 8 653 17 870 24 923
+6 7 524 10 628 21 820 27 792
 ---------------------------------------------------------------------
-1 200 420 552 658
-2 250 440 677 720
-3 350 716 1 293 1 638
-A 2 4 450 851 1 638 2 677
-5 600 1 308 3 604 5 820
-6 750 1 719 4 008 6 200
-7 982 2 019 5 633 8 361
-8 1 614 4 785 8 306 12 335
+1 329 548 768 988
+2 548 780 950 1 450
+3 877 1 645 2 300 4 000
+A 2 4 1 206 1 800 2 750 4 500
+5 1 645 2 300 4 200 6 000
+6 2 193 2 741 4 800 7 000
+7 2 741 3 500 5 800 9 000
+8 5 079 6 678 9 875 16 177
 ---------------------------------------------------------------------
 A 3 1 329 439 548 658
 2 548 713 877 1 098
@@ -773,7 +773,7 @@ A 5 1 275 329 384 439
 (3) In den Funktionsgruppen 5 und 6 der Verwendungsgruppe A 1 und in der Funktionsgruppe 8 der Verwendungsgruppe A 2 ist für das Erreichen der Funktionsstufe 4 überdies eine vierjährige Dienstzeit auf einem Arbeitsplatz oder auf Arbeitsplätzen der betreffenden Funktionsgruppe erforderlich. In den vierjährigen Zeitraum sind auch Zeiten einzurechnen, in denen der Beamte
 - 1. einer höheren Funktionsgruppe angehört hat oder
 - 2. außerhalb des Allgemeinen Verwaltungsdienstes bei einer inländischen Gebietskörperschaft eine Funktion ausgeübt hat, die einer der angeführten Funktionsgruppen zugeordnet oder diesen Funktionen gleichwertig ist.
-(4) Durch die für die Funktionsgruppen 5 und 6 der Verwendungsgruppe A 1 und die Funktionsgruppe 8 der Verwendungsgruppe A 2 vorgesehene Funktionszulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 31,52% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
+(4) Durch die für die Funktionsgruppen 5 und 6 der Verwendungsgruppe A 1 und die Funktionsgruppe 8 der Verwendungsgruppe A 2 vorgesehene Funktionszulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (5) Ist ein Beamter einer niedrigeren Verwendungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Verwendungsgruppe betraut, gebührt ihm die für diese Funktion in der höheren Verwendungsgruppe vorgesehene Funktionszulage anstelle der in seiner Verwendungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, so gebührt sie anstelle der in der höheren Verwendungsgruppe vorgesehenen Funktionszulage.
 (6) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Beamten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt bei der Anwendung der Abs. 1 bis 5 an die Stelle der dauernden Betrauung einer Funktion die Übertragung einer Funktion für einen Zeitraum, der nach Bestätigung der Dienstbehörde ein Jahr übersteigen soll.
 
@@ -917,7 +917,7 @@ ruhegenußfähig ist. Zeiten, in denen der Beamte Anspruch auf ein Fixgehalt geh
 (7) Waren durch die bisherige Funktionszulage alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht abgegolten und
 - 1. ist dies bei der neuen Funktionszulage nicht der Fall oder
 - 2. besteht für die neue Verwendung kein Anspruch auf Funktionszulage,
-so sind 68,48% der bisherigen Funktionszulage der Bemessung der Ergänzungszulage nach Abs. 1 zugrunde zu legen.
+so sind 69,11% der bisherigen Funktionszulage der Bemessung der Ergänzungszulage nach Abs. 1 zugrunde zu legen.
 (8) Bestand auf dem bisherigen Arbeitsplatz Anspruch auf ein Fixgehalt und
 - 1. sind durch die neue Funktionszulage die Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht nicht abgegolten oder
 - 2. besteht für die neue Verwendung weder Anspruch auf ein Fixgehalt noch auf Funktionszulage,
@@ -1124,38 +1124,37 @@ Dienstalterszulage
 <!-- {"label":"§ 44","id":"NOR12111542","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Dienstzulage
-§ 44. (1) Den Staatsanwälten gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Staatsanwälten der Gehaltsgruppe I Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. 46,09% der Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
+§ 44. (1) Den Staatsanwälten gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Staatsanwälten der Gehaltsgruppe I Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. 45,36% der Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (2) Die Dienstzulage beträgt in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I:
 Hundertsatz
-1. Staatsanwälte, soweit sie nicht unter Z 2
-bis 6 angeführt sind ................................ 34,52
-2. a) Leiter einer Staatsanwaltschaft, die nicht unter
-Z 3 oder 4 angeführt ist,
+1. Staatsanwälte, soweit sie nicht unter Z 2 bis 6
+angeführt sind ........................................ 34,06
+2. a) Leiter einer Staatsanwaltschaft, die nicht unter Z 3
+oder 4 angeführt ist,
 b) Stellvertreter des Leiters einer
-Oberstaatsanwaltschaft ab der Gehaltsstufe 13 .... 41,20
+Oberstaatsanwaltschaft ab der Gehaltsstufe 13 ...... 40,64
 3. a) Leiter einer Staatsanwaltschaft am Sitz eines
 Oberlandesgerichtes, soweit sie nicht unter Z 4
 angeführt ist,
 b) Leiter der Staatsanwaltschaft Klagenfurt,
 c) Leiter der Staatsanwaltschaft Salzburg,
 d) Erste Stellvertreter des Leiters einer
-Oberstaatsanwaltschaft ........................... 50,65
+Oberstaatsanwaltschaft ............................. 49,97
 4. a) Leiter der Staatsanwaltschaft Wien,
 b) Leiter einer Oberstaatsanwaltschaft,
-c) Stellvertreter des Leiters der Generalprokuratur . 60,19
-5. Erste Stellvertreter des Leiters der
-Generalprokuratur ................................... 69,65
-6. Leiter der Generalprokuratur ........................ 79,19.
-(3) Staatsanwälten der Gehaltsgruppe I, die bei einer Justizbehörde in den Ländern verwendet werden, gebührt - beginnend mit der Gehaltsstufe 13 der Gehaltsgruppe I - ein Zuschlag zu ihrer Dienstzulage im Ausmaß von 8,70% des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I.
-(4) Staatsanwälten der Gehaltsgruppe III und dem Leiter der Generalprokuratur gebührt zu ihrer Dienstzulage gemäß § 44 Abs. 2 Z 4 lit. c oder Z 5 oder Z 6 ein Zuschlag im Ausmaß von 10,20% des Gehaltes eines Staatsanwaltes der Gehaltsstufe 13 der Gehaltsgruppe III.
+c) Stellvertreter des Leiters der Generalprokuratur ... 59,38
+5. Erste Stellvertreter des Leiters der Generalprokuratur 68,71
+6. Leiter der Generalprokuratur .......................... 78,12.
+(3) Staatsanwälten der Gehaltsgruppe I, die bei einer Justizbehörde in den Ländern verwendet werden, gebührt - beginnend mit der Gehaltsstufe 13 der Gehaltsgruppe I - ein Zuschlag zu ihrer Dienstzulage im Ausmaß von 8,58% des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I.
+(4) Staatsanwälten der Gehaltsgruppe III und dem Leiter der Generalprokuratur gebührt zu ihrer Dienstzulage gemäß § 44 Abs. 2 Z 4 lit. c oder Z 5 oder Z 6 ein Zuschlag im Ausmaß von 10,07% des Gehaltes eines Staatsanwaltes der Gehaltsstufe 13 der Gehaltsgruppe III.
 (5) Folgenden Staatsanwälten gebührt ein Zuschlag zur Dienstzulage gemäß Abs. 2 in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I:
 Hundertsatz
 1. a) Erste Stellvertreter des Leiters einer
 Staatsanwaltschaft,
 b) Erste Stellvertreter des Leiters einer
-Oberstaatsanwaltschaft ............................. 11,50
-2. Leiter einer Staatsanwaltschaft ....................... 14,31
-3. Leiter einer Oberstaatsanwaltschaft ................... 28,62.
+Oberstaatsanwaltschaft ............................ 11,35
+2. Leiter einer Staatsanwaltschaft ...................... 14,12
+3. Leiter einer Oberstaatsanwaltschaft .................. 28,24.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12107464","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
@@ -1222,16 +1221,16 @@ Schilling
 <!-- {"label":"§ 49a","id":"NOR12111544","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Dienstzulage (Forschungszulage)
-§ 49a. (1) Dem Hochschullehrer gebührt eine ruhegenußfähige Dienstzulage (Forschungszulage). Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche (tierärztliche) Journaldienste und ärztliche (tierärztliche) Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,95% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
+§ 49a. (1) Dem Hochschullehrer gebührt eine ruhegenußfähige Dienstzulage (Forschungszulage). Durch die Dienstzulage (Forschungszulage) gelten alle zeitlichen und mengenmäßigen Mehrleistungen als abgegolten; ausgenommen hievon sind ärztliche (tierärztliche) Journaldienste und ärztliche (tierärztliche) Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. 71,35% der Dienstzulage (Forschungszulage) gelten als Abgeltung für zeitliche Mehrleistungen.
 (2) Die Ansprüche nach § 48 Abs. 2 werden durch Abs. 1 nicht berührt.
 (3) Die Dienstzulage (Forschungszulage) beträgt in Hundertsätzen
 des Gehaltes der Gehaltsstufe 2 der Dienstklasse V der Beamten der
 Allgemeinen Verwaltung für
 1. Ordentliche Universitäts(Hochschul)professoren sowie
 Außerordentliche Universitätsprofessoren gemäß § 154
-Z 1 lit. a und b und Z 2 lit. a BDG 1979 ........... 17,83%,
+Z 1 lit. a und b und Z 2 lit. a BDG 1979 ........... 17,45%,
 2. Universitäts(Hochschul)assistenten gemäß § 154 Z 1
-lit. c und d und Z 2 lit. b und c BDG 1979 ......... 11,14%.
+lit. c und d und Z 2 lit. b und c BDG 1979 ......... 10,91%.
 
 ## § 49b
 <!-- {"label":"§ 49b","id":"NOR12103565","since":"1988-09-01","amended_by":"BGBl. Nr. 602/1988"} -->
@@ -2124,17 +2123,17 @@ dungs- Funktions- 1 2 3 4
 gruppe gruppe ---------------------------------------------
 Schilling
 ---------------------------------------------------------------------
-1 392 492 877 988
-2 500 600 1 206 1 425
-3 636 845 1 300 2 741
-4 764 1 255 1 400 4 617
-5 1 000 1 991 3 264 5 185
-E 1 6 1 200 2 100 3 702 6 940
-7 1 300 2 200 4 202 10 940
-8 1 993 3 322 8 834 16 327
-9 2 183 3 512 10 068 16 802
-10 2 468 3 797 13 094 17 371
-11 2 848 4 272 16 137 19 934
+1 658 768 877 988
+2 768 988 1 206 1 450
+3 1 098 1 645 2 300 4 000
+4 1 645 2 193 2 741 4 800
+5 2 193 2 741 4 386 6 690
+E 1 6 2 741 3 291 5 484 7 128
+7 3 291 4 386 6 580 10 940
+8 5 079 6 678 9 875 16 177
+9 5 455 7 242 11 286 20 221
+10 6 113 8 465 14 108 25 864
+11 7 524 10 816 16 929 30 096
 ---------------------------------------------------------------------
 E 2a 1 658 768 877 988
 2 768 988 1 206 1 425
@@ -2153,7 +2152,7 @@ E 1 ist für das Erreichen der Funktionsstufe 4 überdies eine vierjährige Dien
 - 1. einer höheren Funktionsgruppe angehört hat oder
 - 2. außerhalb des Exekutivdienstes bei einer inländischen Gebietskörperschaft eine Funktion ausgeübt hat, die einer der angeführten
 Funktionsgruppen zugeordnet oder diesen Funktionen gleichwertig ist.
-(4) Durch die für die Funktionsgruppen 8, 9, 10 und 11 der Verwendungsgruppe E 1 vorgesehene Funktionszulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 31,52% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
+(4) Durch die für die Funktionsgruppen 8, 9, 10 und 11 der Verwendungsgruppe E 1 vorgesehene Funktionszulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (5) Ist ein Beamter des Exekutivdienstes einer niedrigeren Verwendungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Verwendungsgruppe betraut, gebührt ihm die für diese Funktion in der höheren Verwendungsgruppe vorgesehene Funktionszulage anstelle der in seiner Verwendungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, so gebührt sie anstelle der in der höheren Verwendungsgruppe vorgesehenen Funktionszulage.
 
 ## § 75
@@ -2212,7 +2211,7 @@ des Unterschiedsbetrages zwischen seiner jeweiligen neuen Funktionszulage und de
 - 3. wenn sich der ausgeschriebene Arbeitsplatz an einem anderen Dienstort befindet, die Bewerbung dem Beamten unter Berücksichtigung seiner persönlichen, familiären und sozialen Verhältnisse zumutbar ist.
 (4) Waren durch die bisherige Funktionszulage alle Mehrleistungen des Beamten des Exekutivdienstes in zeitlicher und mengenmäßiger Hinsicht abgegolten und
 - 1. ist dies bei der neuen Funktionszulage nicht der Fall oder
-- 2. besteht für die neue Verwendung kein Anspruch auf eine Funktionszulage, so sind 68,48% der bisherigen Funktionszulage der Bemessung der Ergänzungszulage nach Abs. 1 zugrunde zu legen.
+- 2. besteht für die neue Verwendung kein Anspruch auf eine Funktionszulage, so sind 69,11% der bisherigen Funktionszulage der Bemessung der Ergänzungszulage nach Abs. 1 zugrunde zu legen.
 (5) Die Ergänzungszulage nach Abs. 4 ist der Bemessung von Nebengebühren für zeit- oder mengenmäßige Mehrleistungen abweichend von den §§ 15 bis 19 nicht zugrunde zu legen.
 (6) Eine Ergänzungszulage nach den Abs. 1 bis 5 gebührt nicht, wenn
 - 1. der Beamte des Exekutivdienstes in eine andere Besoldungs- oder Verwendungsgruppe überstellt wird oder
@@ -2496,23 +2495,23 @@ wendungs- gruppe
 gruppe ------------------------------------------------
 Schilling
 ---------------------------------------------------------------------
-1 329 1 467 3 071 3 122
-M BO 1 2 548 1 645 4 630 5 558
-und 3 849 3 152 7 981 10 772
-M ZO 1 4 900 3 577 10 164 17 214
-5 3 985 7 541 15 630 25 155
-6 7 391 10 479 21 944 28 050
+1 400 1 484 3 071 3 300
+M BO 1 2 768 1 650 4 630 5 600
+und 3 877 3 200 8 000 12 500
+M ZO 1 4 1 206 3 600 10 200 17 214
+5 5 643 8 653 17 870 24 923
+6 7 524 10 628 21 820 27 792
 ---------------------------------------------------------------------
-1a 200 250 400 500
-1b 220 485 650 877
-2 300 500 700 988
-M BO 2 3 368 520 720 1 200
-und 4 420 1 365 1 705 2 500
-M ZO 2 5 500 1 415 2 879 3 879
-6 550 1 737 4 102 5 500
-7 900 1 800 5 101 6 200
-8 1 709 4 336 9 163 12 720
-9 1 899 5 001 10 869 14 239
+1a 400 548 650 800
+1b 658 768 877 988
+2 768 988 1 206 1 450
+M BO 2 3 877 1 645 2 300 4 000
+und 4 1 206 1 800 2 741 4 800
+M ZO 2 5 1 645 2 300 4 200 6 000
+6 2 193 2 741 4 800 7 000
+7 2 741 3 500 5 800 9 000
+8 5 079 6 678 9 875 16 177
+9 5 455 7 242 11 286 20 221
 ---------------------------------------------------------------------
 1 329 439 548 658
 2 548 713 877 1 098
@@ -2533,7 +2532,7 @@ M ZUO 2
 (3) In den Funktionsgruppen 5 und 6 der Verwendungsgruppe M BO 1 und in den Funktionsgruppen 8 und 9 der Verwendungsgruppe M BO 2 ist für das Erreichen der Funktionsstufe 4 überdies eine vierjährige Dienstzeit auf einem Arbeitsplatz oder auf Arbeitsplätzen der betreffenden Funktionsgruppe erforderlich. In den vierjährigen Zeitraum sind auch Zeiten einzurechnen, in denen die Militärperson
 - 1. einer höheren Funktionsgruppe angehört hat oder
 - 2. außerhalb des Militärischen Dienstes bei einer inländischen Gebietskörperschaft eine Funktion ausgeübt hat, die in einer der angeführten Funktionsgruppen zugeordnet oder diesen Funktionen gleichwertig ist.
-(4) Durch die für die Funktionsgruppen 5 und 6 der Verwendungsgruppen M BO 1 oder M ZO 1 und die Funktionsgruppen 8 und 9 der Verwendungsgruppen M BO 2 oder M ZO 2 vorgesehene Funktionszulage gelten alle Mehrleistungen der Militärperson in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 31,52% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
+(4) Durch die für die Funktionsgruppen 5 und 6 der Verwendungsgruppen M BO 1 oder M ZO 1 und die Funktionsgruppen 8 und 9 der Verwendungsgruppen M BO 2 oder M ZO 2 vorgesehene Funktionszulage gelten alle Mehrleistungen der Militärperson in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (5) Ist eine Militärperson einer niedrigeren Verwendungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Verwendungsgruppe betraut, gebührt ihr die für diese Funktion in der höheren Verwendungsgruppe vorgesehene Funktionszulage anstelle der in ihrer Verwendungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, so gebührt sie anstelle der in der höheren Verwendungsgruppe vorgesehenen Funktionszulage.
 
 ## § 92
@@ -2618,7 +2617,7 @@ ruhegenußfähig ist. Zeiten, in denen die Militärperson Anspruch auf ein Fixge
 (7) Waren durch die bisherige Funktionszulage alle Mehrleistungen der Militärperson in zeitlicher und mengenmäßiger Hinsicht abgegolten und
 - 1. ist dies bei der neuen Funktionszulage nicht der Fall oder
 - 2. besteht für die neue Verwendung kein Anspruch auf Funktionszulage,
-so sind 68,48% der bisherigen Funktionszulage der Bemessung der Ergänzungszulage nach Abs. 1 zugrunde zu legen.
+so sind 69,11% der bisherigen Funktionszulage der Bemessung der Ergänzungszulage nach Abs. 1 zugrunde zu legen.
 (8) Bestand auf dem bisherigen Arbeitsplatz Anspruch auf ein Fixgehalt und
 - 1. sind durch die neue Funktionszulage die Mehrleistungen der Militärperson in zeitlicher und mengenmäßiger Hinsicht nicht abgegolten oder
 - 2. besteht für die neue Verwendung weder Anspruch auf ein Fixgehalt noch auf eine Funktionszulage,
@@ -2876,10 +2875,10 @@ gruppen 1 bis 10 11 bis 14
 -------------------------
 Schilling
 ---------------------------------------------------------------------
-S 12 905 24 640 39 424
-PT 1 1b 8 524 14 207 25 573
-2 8 524 11 366 22 729
-3 7 813 10 655 14 207
+S 12 786 24 413 39 061
+PT 1 1b 8 446 14 076 25 337
+2 8 446 11 262 22 519
+3 7 741 10 557 14 076
 Für die Beamten der Dienstzulagengruppen 1 bis 3b der Verwendungsgruppe PT 2 und der Dienstzulagengruppen 1 und 2 der Verwendungsgruppe PT 3 der Fernmeldehoheitsverwaltung richten sich die Ansprüche auf Dienstzulage nach Abs. 1.
 (2) Den Dienstzulagengruppen werden folgende Richtfunktionen zugewiesen:
 1. in der Verwendungsgruppe PT 1:
@@ -3021,7 +3020,7 @@ Leiter eines Postamtes III. Klasse.
 (3) Durch Verordnung sind den Dienstzulagengruppen weitere Funktionen zuzuordnen, die den im Abs. 2 angeführten Richtfunktionen hinsichtlich ihrer Bedeutung und der mit ihrer Ausübung verbundenen Verantwortung gleichzuhalten sind. Bei der Zuordnung der Funktionen sind insbesondere Art und Schwierigkeit der Tätigkeit, der Umfang des Aufgabenbereiches, die dem Arbeitsplatzinhaber in seinem Aufgabenbereich eingeräumte Selbständigkeit, die Verfügungsberechtigung, die Eigenverantwortlichkeit der Tätigkeit und die organisatorische Stellung des Arbeitsplatzes zu berücksichtigen. Diese Verordnung ist vom Bundesminister für Finanzen zu erlassen.
 (4) Durch die für die Verwendungsgruppe PT 1 und für die Dienstzulagengruppe S der Verwendungsgruppe PT 2 vorgesehene Dienstzulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Es gelten
 - 1. für die Beamten des PTA-Bereiches 35% und
-- 2. für die Beamten der Fernmeldehoheitsverwaltung 31,52% dieser Dienstzulage als Abgeltung für zeitliche Mehrleistungen.
+- 2. für die Beamten der Fernmeldehoheitsverwaltung 30,89% dieser Dienstzulage als Abgeltung für zeitliche Mehrleistungen.
 (5) Dem Beamten des Post- und Fernmeldewesens, der dauernd mit der Ausübung einer der nachstehend angeführten Verwendungen betraut ist, gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt:
 ---------------------------------------------------------------------
 auf Arbeitsplätzen in der der Verwendungs- Dienstzulagen-
@@ -3258,7 +3257,37 @@ b) Sonn- und Feiertagsentschädigung ................. 2,52%
 Sozialarbeiter
 a) Überstundenentschädigung ......................... 20,21%
 b) Sonn- und Feiertagsentschädigung ................. 2,99%.''
-(3) (Anm.: tritt mit 1. 1. 1997 in Kraft)
+(3) § 2 der gemäß Abs. 1 auf Gesetzesstufe gehobenen Verordnung
+lautet für die Zeit ab dem 1. Jänner 1997:
+„§ 2. Die pauschalierten Überstunden- und Sonn- und
+Feiertagsvergütungen werden in Hundertsätzen des Gehaltes
+(einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der
+Dienstklasse V der Beamten der Allgemeinen Verwaltung für die
+nachgenannten Gruppen wie folgt festgesetzt:
+A. für die Verwendungsgruppe B (Entlohnungsgruppe b):
+1. nach Absolvierung der Lehranstalt für gehobene Sozialberufe oder
+mit Dienstprüfung
+a) Überstundenentschädigung ......................... 8,60%
+b) Sonn- und Feiertagsentschädigung ................. 1,53%
+2. nach einer vierjährigen praktischen Tätigkeit als
+Sozialarbeiter
+a) Überstundenentschädigung ......................... 10,57%
+b) Sonn- und Feiertagsentschädigung ................. 1,88%
+3. nach einer achtjährigen praktischen Tätigkeit als
+Sozialarbeiter
+a) Überstundenentschädigung ......................... 12,54%
+b) Sonn- und Feiertagsentschädigung ................. 2,22%
+B. für die Verwendungsgruppe A (Entlohnungsgruppe a):
+1. a) Überstundenentschädigung ......................... 13,41%
+b) Sonn- und Feiertagsentschädigung ................. 1,99%
+2. nach einer vierjährigen praktischen Tätigkeit als
+Sozialarbeiter
+a) Überstundenentschädigung ......................... 16,52%
+b) Sonn- und Feiertagsentschädigung ................. 2,45%
+3. nach einer achtjährigen praktischen Tätigkeit als
+Sozialarbeiter
+a) Überstundenentschädigung ......................... 19,62%
+b) Sonn- und Feiertagsentschädigung ................. 2,91%.
 (4) Verordnungen über Nebengebühren, die auf Grund dieses Bundesgesetzes für Beamte der Allgemeinen Verwaltung, Beamte in handwerklicher Verwendung, Wachebeamte oder Berufsoffiziere erlassen worden sind, gelten bei Erfüllung aller übrigen Voraussetzungen auch für die Beamten jener Besoldungsgruppen, in die die von der jeweiligen Verordnung erfaßten Beamten gemäß den §§ 254, 262 oder 269 BDG 1979 auf Antrag überzuleiten wären. Soweit dabei Ansprüche von der Zugehörigkeit zu bestimmten Verwendungsgruppen abhängen, gebühren sie auch für die gemäß § 139 Abs. 2, § 144 Abs. 1 oder § 149 Abs. 2 BDG 1979 entsprechenden Verwendungsgruppen. Nebengebühren für zeit- oder mengenmäßige Mehrleistungen gebühren jedoch nicht, wenn der Beamte ein Fixgehalt oder eine Zulage bezieht, die den Anspruch auf Abgeltung zeit- und mengenmäßiger Mehrleistungen durch Nebengebühren ausschließt.
 
 ## § 113b
@@ -3554,7 +3583,7 @@ nicht übersteigen. In der Dienstklasse III der Verwendungsgruppe A sind für di
 - 2. die Verwendungszulage nach Abs. 1 Z 3 nach dem Grad der höheren Verantwortung und unter entsprechender Bedachtnahme auf die vom Beamten in zeitlicher oder mengenmäßiger Hinsicht zu erbringenden Mehrleistungen
 zu bemessen. Die Bemessung bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
 (4a) Die Zahl der angeordneten Überstunden und die Menge allfälliger sonstiger Mehrdienstleistungen, die der Bemessung des unter Bedachtnahme auf die vom Beamten in zeitlicher oder mengenmäßiger Hinsicht zu erbringenden Mehrleistungen bemessenen Teiles (Mehrleistungsanteiles) der Verwendungszulage nach Abs. 1 Z 3 zugrunde liegen, sind im Laufe des Dezember 1996 für die Zeit ab 1. Jänner 1997 im Verhältnis 85,5 : 83 zu verringern.
-(4b) Der Mehrleistungsanteil dieser Verwendungszulage ist im Ausmaß ab dem Tag, mit dem die Verringerung nach Abs. 4a wirksam wird, von 85,5% der sich aus den Abs. 2 oder 3 ergebenden Höhe durch Bescheid festzusetzen. Ist die Verwendungszulage in Vorrückungsbeträgen festgesetzt, gelten die der Gehaltsstufe des Beamten näher liegenden Vorrückungsbeträge als Mehrleistungsanteil, die ferner liegenden Vorrückungsbeträge als Funktionsanteil der Verwendungszulage. Ist das Ausmaß des Mehrleistungsanteiles nicht festgesetzt, so ist die gesamte Verwendungszulage nach Abs. 1 Z 3 im Ausmaß von 92,75% durch Bescheid festzusetzen. Wird eine Verwendungszulage nach Abs. 1 Z 3 mit Wirkung vom 1. Juni 1996 oder mit Wirkung von einem späteren Tag
+(4b) Der Mehrleistungsanteil dieser Verwendungszulage ist ab dem Tag, mit dem die Verringerung nach Abs. 4a wirksam wird, im Ausmaß von 83% der sich aus den Abs. 2 oder 3 ergebenden Höhe durch Bescheid festzusetzen. Ist die Verwendungszulage in Vorrückungsbeträgen festgesetzt, gelten die der Gehaltsstufe des Beamten näher liegenden Vorrückungsbeträge als Mehrleistungsanteil, die ferner liegenden Vorrückungsbeträge als Funktionsanteil der Verwendungszulage. Ist das Ausmaß des Mehrleistungsanteiles nicht festgesetzt, so ist die gesamte Verwendungszulage nach Abs. 1 Z 3 im Ausmaß von 91,5% durch Bescheid festzusetzen. Wird eine Verwendungszulage nach Abs. 1 Z 3 mit Wirkung vom 1. Jänner 1997 oder mit Wirkung von einem späteren Tag
 - 1. erstmalig bemessen oder
 - 2. aus einem anderen als dem in Abs. 4a angeführten Grund neu bemessen,
 so sind die Bemessungsvorschriften des ersten und zweiten Satzes ab dem Tag der Wirksamkeit dieser Bemessung oder Neubemessung auf den Mehrleistungsanteil dieser Verwendungszulage anzuwenden; der Mehrleistungsanteil der Verwendungszulage ist jedenfalls gesondert auszuweisen.
