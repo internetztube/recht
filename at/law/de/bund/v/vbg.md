@@ -1076,26 +1076,28 @@ Das Vertragsbedienstetengesetz 1948 ist in der jeweils geltenden Fassung auf Die
 <!-- {"label":"Art. 3","id":"NOR12161403","since":"1985-01-01"} -->
 
 Artikel III
-(Anm.: Zu § 11 Abs. 3 und 4 und zu § 14 Abs. 3 und 4 des
-Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86)
-(1) Den vollbeschäftigten Vertragsbediensteten der Entlohnungsgruppen e, d, p 5 und p 4, die sich am 31. Dezember 1983 in einem Dienstverhältnis befinden, auf das das Vertragsbedienstetengesetz 1948 anzuwenden ist, und die das 18. Lebensjahr noch nicht vollendet haben, gebühren bis zur Vollendung des 18. Lebensjahres an Stelle des im § 11 Abs. 3 beziehungsweise § 14 Abs. 3 des Vertragsbedienstetengesetzes 1948 vorgesehenen Monatsentgeltes
-- 1. ein Monatsentgelt in der Höhe des Monatsentgeltes der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 1 und 2 und
-- 2. die Verwaltungsdienstzulage nach § 22 Abs. 2 des Vertragsbedienstetengesetzes 1948.
-(2) (Anm.: Zu § 11 Abs. 3 und 4 und zu § 14 Abs. 3 und 4 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86) Abs. 1 ist auf teilbeschäftigte Vertragsbedienstete gemeinsam mit § 21 des Vertragsbedienstetengesetzes 1948 sinngemäß anzuwenden.
-(3) (Anm.: Zu § 17 Abs. 4 der Bundesforste-Dienstordnung, BGBl. Nr. 201/1969)
+(Anm.: Zu § 36 des Vertragsbedienstetengesetzes 1948,
+BGBl. Nr. 86)
+(1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage)
+- 1. jener vollbeschäftigten Vertragsbediensteten des Bundes, mit denen vor dem 1. Jänner 1985 gemäß § 36 des Vertragsbedienstetengesetzes 1948 ein Sondervertrag abgeschlossen worden ist, und
+- 2. jener vollbeschäftigten Bediensteten der Österreichischen Bundesforste, mit denen vor dem 1. Jänner 1985 gemäß § 56 der Bundesforste-Dienstordnung ein Sondervertrag abgeschlossen worden ist,
+wird ab 1. Jänner 1985 um 4,7 vH, jedoch mindestens um 550 S erhöht. Liegt das monatliche Sonderentgelt dieser Vertragsbediensteten und dieser Bediensteten der Österreichischen Bundesforste jedoch unter 7 229 S, so erhöht es sich abweichend vom ersten Satz um 7,6 vH.
+(2) Bei
+- 1. teilbeschäftigten Vertragsbediensteten des Bundes, mit denen vor dem 1. Jänner 1985 gemäß § 36 des Vertragsbedienstetengesetzes 1948 ein Sondervertrag abgeschlossen worden ist, und
+- 2. teilbeschäftigten Bediensteten der Österreichischen Bundesforste, mit denen vor dem 1. Jänner 1985 gemäß § 56 der Bundesforste-Dienstordnung ein Sondervertrag abgeschlossen worden ist,
+ist zunächst jenes Sonderentgelt zu ermitteln, das ihnen im Falle der Vollbeschäftigung gebühren würde. Auf dieses Sonderentgelt sind hierauf die im Abs. 1 vorgesehenen Berechnungsvorschriften anzuwenden. Von dem auf diese Weise errechneten Betrag ist schließlich jener Teil zu ermitteln, der sich unter Berücksichtigung des Beschäftigungsausmaßes ergibt. Dieser Teil gilt ab 1. Jänner 1985 als neues Sonderentgelt des teilbeschäftigten Vertragsbediensteten beziehungsweise des teilbeschäftigten Bediensteten der Österreichischen Bundesforste.
+(3) Ergeben sich bei der Anwendung des Abs. 1 oder 2 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch im Endergebnis Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen.
+(4) Eine Erhöhung nach den Abs. 1 bis 3 ist jedoch nur dann vorzunehmen, wenn
+- 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
+- 2. im Sondervertrag die Erhöhung des Sonderentgeltes nicht an andere Anlaßfälle als Bezugserhöhungen oder Teuerungsabgeltungen im öffentlichen Dienst geknüpft ist.
+(5) Die nach den Abs. 1 bis 3 in Verbindung mit Abs. 4 erforderlichen Maßnahmen bedürfen nicht der im § 36 des Vertragsbedienstetengesetzes 1948 beziehungsweise im § 56 der Bundesforste-Dienstordnung vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161418","since":"1985-01-01"} -->
 
 Artikel IV
-(Anm.: Zu § 26 des Vertragsbedienstetengesetzes 1948,
-BGBl. Nr. 86)
-(1) Für Vertragsbedienstete, die sich am 1. Feber 1984 in einem Bundesdienstverhältnis befinden, ist auf deren Antrag der Vorrückungsstichtag gemäß § 26 des Vertragsbedienstetengesetzes 1948 in der Fassung des Art. I und gemäß Art. II der 15. Vertragsbedienstetengesetz-Novelle, BGBl. Nr. 199/1969, neu festzusetzen, wenn dieser Vorrückungsstichtag infolge der Neuregelung des Art. I Z 5 günstiger ist als der auf Grund der bisherigen Bestimmungen für die Entlohnungsgruppe geltende Vorrückungsstichtag, in der der Vertragsbedienstete angestellt wurde.
-(2) Die bezugsrechtliche Stellung der Vertragsbediensteten, deren Vorrückungsstichtag nach Abs. 1 neu festgesetzt wird, ist mit dem Tag des Wirksamwerdens dieser Maßnahme um den Zeitraum zu verbessern, um den der gemäß § 19 Abs. 6 des Vertragsbedienstetengesetzes 1948 auf den nächstliegenden Vorrückungstermin gerundete verbesserte Vorrückungsstichtag vor dem gemäß § 19 Abs. 6 des Vertragsbedienstetengesetzes 1948 gerundeten bisherigen Vorrückungsstichtag liegt.
-(3) Die Verbesserung des Vorrückungsstichtages gemäß Abs. 1 und die Verbesserung der bezugsrechtlichen Stellung gemäß Abs. 2 sind,
-- 1. wenn der Antrag gemäß Abs. 1 bis zum 30. Juni 1984 gestellt wurde, mit Wirksamkeit vom 1. Feber 1984,
-- 2. wenn der Antrag gemäß Abs. 1 nach dem 30. Juni 1984 gestellt wurde, mit Wirksamkeit von dem auf den Tag der Antragstellung folgenden Monatsersten
-durchzuführen.
+(1) (Anm.: Zu § 27a VBG, BGBl. Nr. 86/1948) Abweichend von den Art. I und II beträgt das Urlaubsausmaß von Bediensteten mit einem Dienstalter (einer Dienstzeit) von weniger als 18 Jahren für das Kalenderjahr 1985 anstelle von 30 Werktagen 28 Werktage.
+(2) (Anm.: Zur Bundesforste-Dienstordnung, BGBl. Nr. 201/1969).
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12161372","since":"1983-09-01"} -->
