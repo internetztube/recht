@@ -1871,6 +1871,11 @@ Die Anwartschaft (Pension) darf das im § 197 Abs. 5 und den darauf beruhenden R
 
 § 264. § 263 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 832/1995 tritt am 1. Jänner 1996 in Kraft.
 
+## § 265
+<!-- {"label":"§ 265","id":"NOR12098777","since":"1996-03-30","amended_by":"BGBl. Nr. 153/1996"} -->
+
+§ 265. § 131a Abs. 1 Z 7 in der Fassung des Bundesgesetzes BGBl. Nr. 153/1996 tritt am 1. April 1996 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
