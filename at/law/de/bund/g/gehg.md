@@ -431,7 +431,7 @@ Vergütung nach § 23 des Volksgruppengesetzes
 (5) Die Abs. 1 bis 4 sind auf Beamte, die eine Dienstzulage gemäß § 59a Abs. 2 beziehen, und auf Beamte, die die Sprache einer Volksgruppe im Sinne des Abs. 1 ausschließlich in ihrer Eigenschaft als hiefür bestellter Dolmetscher oder Übersetzer verwenden, nicht anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12095817","since":"1969-09-01","amended_by":"BGBl. Nr. 198/1969"} -->
+<!-- {"label":"§ 21","id":"NOR12104080","since":"1989-07-22","amended_by":"BGBl. Nr. 344/1989"} -->
 
 Besoldung der im Ausland verwendeten Beamten
 § 21. (1) Dem Beamten, der seinen Dienstort in einem Gebiet hat, in dem die österreichische Währung nicht gesetzliches Zahlungsmittel ist, und der dort wohnen muß, gebührt
@@ -442,6 +442,7 @@ Besoldung der im Ausland verwendeten Beamten
 (4) Die Bemessung der Kaufkraft-Ausgleichszulage und der Auslandsverwendungszulage obliegt dem zuständigen Bundesministerium im Einvernehmen mit dem Bundesministerium für Finanzen.
 (5) Die Kaufkraft-Ausgleichszulage und die Auslandsverwendungszulage gelten als Aufwandsentschädigung.
 (6) Wenn es die Verhältnisse erfordern oder wenn es zweckmäßig ist, können die Bezüge, die Kaufkraft-Ausgleichszulage und die Auslandsverwendungszulage mit Zustimmung des Bundesministeriums für Finanzen ganz oder teilweise in einer ausländischen Währung ausgezahlt werden. Aus denselben Gründen können die Bezüge, die Kaufkraft-Ausgleichszulage und die Auslandsverwendungszulage mit Zustimmung des Bundesministeriums für Finanzen bis zu drei Monaten im voraus ausgezahlt werden.
+(7) Die Abs. 1 bis 6 sind auch auf den Beamten anzuwenden, der seinen Dienstort in einem österreichischen Zollausschlußgebiet hat.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12103676","since":"1989-01-01","amended_by":"BGBl. Nr. 737/1988"} -->
@@ -2401,11 +2402,11 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 (2) Abs. 1 gilt nicht für die im Abschnitt X enthaltenen Zitierungen, soweit sie nicht im § 85d enthalten sind.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12094266","since":"1956-02-01"} -->
+<!-- {"label":"§ 92","id":"NOR12104086","since":"1989-07-22","amended_by":"BGBl. Nr. 344/1989"} -->
 
 § 92. (1) Die Bestimmungen der auf Grund des Gehaltsüberleitungsgesetzes erlassenen Verordnungen besoldungsrechtlichen Inhaltes bleiben, soweit sie nicht mit den Bestimmungen dieses Bundesgesetzes im Widerspruch stehen, als Bundesgesetz in Geltung. Sie treten in dem Zeitpunkt außer Kraft, in dem entsprechende, auf Grund dieses Bundesgesetzes im Verordnungsweg erlassene Regelungen Geltung erlangen.
 (2) Soweit dieses Bundesgesetz Begriffe des Gehaltsüberleitungsgesetzes durch neue Begriffe ersetzt, sind bei Anwendung der gemäß Abs. 1 aufrecht bleibenden Bestimmungen die neuen Begriffe zu verwenden.
-(3) Die auf Grund dieses Bundesgesetzes zu erlassenden Verordnungen können mit Wirksamkeit vom Tage des Inkrafttretens dieses Bundesgesetzes erlassen werden.
+(3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12094267","since":"1956-02-01"} -->
