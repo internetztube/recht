@@ -198,7 +198,7 @@ Richten sich die Beförderungskosten nach der Stückzahl, so gelten 30 kg als zw
 (5) Dienstgepäck im Umfang eines Handgepäcks ist kostenlos fortzubringen. Ist die Mitnahme eines Dienstgepäcks größeren Umfanges erforderlich, so werden ohne Rücksicht auf die Dauer der Reise und auf die Entfernung die für seine Fortbringung tatsächlich erwachsenen Auslagen vergütet; werden für Strecken, für die das Kilometergeld gebührt, keine Auslagen verrechnet, so gebührt die Vergütung nach Abs.3. Das Gewicht oder die Stückzahl des Dienstgepäcks ist amtlich zu bestätigen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12103939","since":"1989-05-01","amended_by":"BGBl. Nr. 244/1989"} -->
+<!-- {"label":"§ 13","id":"NOR12107433","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
 **UNTERABSCHNITT B**
 **Reisezulage**
@@ -283,11 +283,11 @@ Dienstverrichtungen im Dienstort
 (4) Beamten, auf die die Bestimmung des Abs.3 Anwendung findet, kann im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen eine besondere Vergütung zuerkannt werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12093286","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
+<!-- {"label":"§ 21","id":"NOR12107156","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
 
 **ABSCHNITT IV**
 **Pauschalierung**
-§21. (1) Für Beamte, die in regelmäßiger Wiederkehr Dienstreisen oder Dienstverrichtungen im Dienstort auszuführen haben, kann das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen an Stelle der zukommenden Gebühren gegen jederzeitigen Widerruf eine Bauschvergütung festsetzen. Diese Bauschvergütung ist für einzelne Gebühren oder für ihre Gesamtheit mit der Maßgabe zu bemessen, daß sie in keinem Fall über das Ausmaß der nach dieser Verordnung zustehenden Gebühren hinausgeht.
+§21. (1) Für Beamte, die in regelmäßiger Wiederkehr Dienstreisen oder Dienstverrichtungen im Dienstort auszuführen haben, kann der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen an Stelle der zukommenden Gebühren gegen jederzeitigen Widerruf eine Bauschvergütung festsetzen. Diese Bauschvergütung ist für einzelne Gebühren oder für ihre Gesamtheit mit der Maßgabe zu bemessen, daß sie in keinem Fall über das Ausmaß der nach dieser Verordnung zustehenden Gebühren hinausgeht.
 (2) Werden Reisegebühren der Höhe oder der Anspruchsberechtigung nach geändert, so ist die Bauschvergütung mit gleicher Wirksamkeit verhältnismäßig abzuändern.
 (3) Neben der Bauschvergütung erhalten die Beamten die nach dieser Verordnung zustehenden Gebühren, wenn sie Dienstreisen oder Dienstverrichtungen im Dienstort ausführen, für die die Bauschvergütung nicht bestimmt ist.
 (4) Wird der Beamte bei Dienstreisen oder bei Dienstverrichtungen im Dienstort, für die er eine Bauschvergütung bezieht, wegen Verhinderung - abgesehen von dem Falle des normalmäßigen Erholungsurlaubes - vertreten, so wird die Bauschvergütung verhältnismäßig gekürzt.
@@ -361,12 +361,12 @@ anzuwenden.
 (3) Muß der Ehegatte eines Beamten aus dienstlichen Gründen an einer Dienstreise nach §25 Abs.1 lit.a oder b teilnehmen, so gebührt dem Beamten die Reisekostenvergütung auch für den mitreisenden Ehegatten.
 
 ## § 25c
-<!-- {"label":"§ 25c","id":"NOR12104833","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
+<!-- {"label":"§ 25c","id":"NOR12107157","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
 
 §25c. (1) Das Ausmaß der Reisezulage (§4 Z2) ist unter Bedachtnahme auf die Gebührenstufe, in die der Beamte nach §3 Abs.1 eingereiht ist, sowie auf die durchschnittlichen Kosten für Verpflegung und Unterkunft im ausländischen Aufenthaltsort durch Verordnung der Bundesregierung festzusetzen.
 (2) Der zuständige Bundesminister hat die Nächtigungsgebühr im Einzelfall abweichend von den nach Abs.1 bestimmten Ansätzen festzusetzen, wenn der Beamte mit Rücksicht auf die Verhältnisse des Landes, in das die Dienstreise führt oder das bei der Dienstreise durchfahren wird, oder wegen der Besonderheit des Dienstauftrages mit der nach Abs.1 festgesetzten Nächtigungsgebühr nicht das Auslangen zu finden vermag.
 (3) Wird dem Beamten volle Verpflegung und Unterkunft unentgeltlich beigestellt, so gebühren die nach Abs.1 festgesetzten Ansätze der Reisezulage nur zu einem Drittel. Wird nicht die volle Verpflegung beigestellt, so gebührt die Tagesgebühr im vollen Ausmaß.
-(4) Ist für ein Land keine Reisezulage festgesetzt, so hat das zuständige Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen die Reisezulage unter Bedachtnahme auf Abs.1 im Einzelfall zu bestimmen.
+(4) Ist für ein Land keine Reisezulage festgesetzt, so hat der zuständige Bundesminister im Einvernehmen mit dem Bundeskanzler die Reisezulage unter Bedachtnahme auf Abs.1 im Einzelfall festzusetzen.
 
 ## § 25d
 <!-- {"label":"§ 25d","id":"NOR12096233","since":"1971-05-01","amended_by":"BGBl. Nr. 192/1971"} -->
