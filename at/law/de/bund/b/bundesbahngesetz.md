@@ -231,12 +231,12 @@ Bildung der ersten Organe
 (4) Anläßlich der Bestellung des ersten Vorstandes legt der Bundesminister für öffentliche Wirtschaft und Verkehr in einer Weisung die wesentlichen Grundsätze für die dem Vorstand obliegenden Verhandlungen über die Neugestaltung der Arbeitsverhältnisse für neu eintretende Bedienstete fest.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12078925","since":"1994-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR12087654","since":"1996-04-01","amended_by":"BGBl. Nr. 182/1996"} -->
 
 2. Abschnitt
 Übernahme der Bediensteten und der Ruhe- und
 Versorgungsgenußempfänger
-§ 21. (1) Das Unternehmen Österreichische Bundesbahnen setzt die Rechte und Pflichten des Bundes gegenüber den aktiven Bediensteten und den Empfängern von Ruhe- und Versorgungsgenüssen fort.
+§ 21. (1) Das Unternehmen Österreichische Bundesbahnen setzt die Rechte und Pflichten des Bundes gegenüber den aktiven Bediensteten und den Empfängern von Ruhe- und Versorgungsgenüssen fort. Der Bund hat wie ein Ausfallsbürge (§ 1356 ABGB) jedem aktiven Bediensteten, der sich zum Stichtag 31. Dezember 1992 in einem Dienstverhältnis zum Bund/Wirtschaftskörper Österreichische Bundesbahnen befunden hat, für die Befriedigung seiner aus dem Dienstverhältnis zum Unternehmen Österreichische Bundesbahnen erwachsenden Forderungen bis zu dem im nachfolgenden Satz festgelegten Betrag zu haften. Die Höhe der Haftung ist mit jenem Betrag begrenzt, der sich zum Stichtag 31. Dezember 1992 aus dem für den aktiven Bediensteten maßgeblich gewesenen Besoldungsverhältnis unter Berücksichtigung seiner Verwendung zu diesem Zeitpunkt zuzüglich der in diesem Besoldungsverhältnis vorgesehenen regelmäßigen Vorrückungen ergibt. Diese Haftung gilt für jene Bediensteten, die in ein Arbeitsverhältnis zu den Österreichischen Bundesbahnen nach den Rechtsgrundlagen für neu eintretende Bedienstete übergetreten sind, nur für die bis zum Zeitpunkt dieses Übertrittes entstandenen Forderungen aus dem Dienstverhältnis zum Unternehmen Österreichische Bundesbahnen.
 (2) Der Bund trägt den Pensionsaufwand für die Ruhe- und Versorgungsgenußempfänger der Österreichischen Bundesbahnen.
 (3) Die Österreichischen Bundesbahnen haben an den Bund monatlich einen Beitrag zur Deckung des Pensionsaufwandes zu leisten. Dieser Beitrag beträgt 26% des Aufwandes an Aktivbezügen für Bundesbahnbeamte. Die von den Bediensteten zu leistenden Pensionsbeiträge verbleiben beim Unternehmen Österreichische Bundesbahnen.
 
@@ -259,13 +259,13 @@ Aufhebung von Verordnungen
 § 23. Die auf Grund des § 2 Abs. 4 des Bundesbahngesetzes, BGBl. Nr. 137/1969, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 151/1984, erlassenen Verordnungen treten mit Ablauf des 31. Dezember 1993 außer Kraft, wobei auch die Regelungen der Tarifverordnung 1992, BGBl. Nr. 671/1991, bis zu diesem Zeitpunkt weitergelten und die voraussichtlichen Einnahmenausfälle im Bundesvoranschlag für das Jahr 1993 enthalten sind.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12078928","since":"1992-12-30"} -->
+<!-- {"label":"§ 24","id":"NOR12087655","since":"1996-04-01","amended_by":"BGBl. Nr. 182/1996"} -->
 
 3. Teil
 Vollziehung
 § 24. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich
 § 1 Abs. 2 Satz 2 und § 19 Abs. 3 und 5 der Bundesminister für
-öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich § 2 Abs. 4 und 6, § 3 Abs. 1 sowie § 17 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 18, § 19 Abs. 1 Z 1 und 3, § 19 Abs. 2 und 4 der Bundesminister für Finanzen, hinsichtlich § 21 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, hinsichtlich der übrigen Bestimmungen der Bundesminister für öffentliche Wirtschaft und Verkehr betraut.
+öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich § 2 Abs. 4 und 6, § 3 Abs. 1 sowie § 17 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 18, § 19 Abs. 1 Z 1 und 3, § 19 Abs. 2 und 4 und § 21 Abs. 1 zweiter bis vierter Satz der Bundesminister für Finanzen, hinsichtlich § 21 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, hinsichtlich der übrigen Bestimmungen der Bundesminister für öffentliche Wirtschaft und Verkehr betraut.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12078929","since":"1992-12-30"} -->
