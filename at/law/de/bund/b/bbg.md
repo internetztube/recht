@@ -18,6 +18,11 @@ language_status: "official"
 **Ziel**
 § 1. Behinderten und von konkreter Behinderung bedrohten Menschen soll durch die in diesem Bundesgesetz vorgesehenen Maßnahmen die bestmögliche Teilnahme am gesellschaftlichen Leben gesichert werden.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40059702","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
+
+§ 1a. Soweit im Folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12104681","since":"1990-07-01"} -->
 
@@ -246,10 +251,10 @@ language_status: "official"
 (2) Bei Vorliegen berücksichtigungswürdiger Umstände, insbesondere im Bereich der Familien-, Einkommens- und Vermögensverhältnisse des Empfängers, kann auf die Rückzahlung verzichtet, die Forderung gestundet oder die Abstattung in Raten bewilligt werden. Alle noch aushaftenden Teilbeträge werden aber sofort fällig, wenn der Ersatzpflichtige mit mindestens zwei Raten im Verzug ist.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40018834","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
+<!-- {"label":"§ 27","id":"NOR40059703","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Zuständigkeit**
-§ 27. Die Ansuchen um Gewährung von Zuwendungen sind unter Anschluss der Nachweise für das Vorliegen der Voraussetzungen beim Bundesministerium für soziale Sicherheit und Generationen oder beim Bundesamt für Soziales und Behindertenwesen, in dessen Sprengel der behinderte Mensch seinen ständigen Aufenthalt hat, einzubringen. Für behinderte Menschen, die ihren ständigen Aufenthalt im Ausland haben, ist das Bundesamt für Soziales und Behindertenwesen Wien Niederösterreich Burgenland zuständig.
+§ 27. Die Ansuchen um Gewährung von Zuwendungen sind unter Anschluss der Nachweise für das Vorliegen der Voraussetzungen beim Bundesministerium für soziale Sicherheit und Generationen oder beim Bundesamt für Soziales und Behindertenwesen einzubringen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12104713","since":"1990-07-01"} -->
@@ -317,37 +322,42 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (2) Der Fonds ist verpflichtet, die Mittel für die Abgeltung der Mehrbelastungen nach diesem Abschnitt von den übrigen Fondsmitteln zu trennen und in einem gesonderten Verrechnungskreis darzustellen. Die Abrechnung hat mit dem Rechnungsabschluss zu erfolgen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40035673","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"§ 36","id":"NOR40059705","since":"2005-01-01"} -->
 
-**ABSCHNITT V**
-**Zuwendungen beim Ankauf von Kraftfahrzeugen**
-§ 36. (1) Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung können außerdem auch bei der Lieferung von Kraftfahrzeugen für behinderte Menschen zur Abgeltung der Belastung gewährt werden, die sich nach dem Normverbrauchsabgabegesetz 1991 ergibt.
-(2) Zuwendungen für die Abgeltung der Belastung können nach Maßgabe der für diesen Zweck im jeweiligen Bundesfinanzgesetz verfügbaren Ausgabenbeträge unter folgenden Voraussetzungen an behinderte Menschen gewährt werden:
+**Abschnitt V**
+**Abgeltung der Normverbrauchsabgabe**
+**Voraussetzungen**
+§ 36. (1) Bei der Lieferung von Kraftfahrzeugen für behinderte Menschen ist die Belastung, die sich aus dem Normverbrauchsabgabegesetz 1991, BGBl. Nr. 695, ergibt, bei Vorliegen folgender Voraussetzungen auf Antrag vom Bundesamt für Soziales und Behindertenwesen aus dem Unterstützungsfonds für Menschen mit Behinderung abzugelten:
 - 1. Zulassung des Kraftfahrzeuges für den behinderten Menschen;
-- 2. eigene Lenkerberechtigung des behinderten Menschen; von einem behinderten Menschen, der keine Lenkerberechtigung erlangen kann, ist glaubhaft zu machen, daß das Kraftfahrzeug überwiegend für seine persönliche Beförderung benützt wird und der Lenker des Kraftfahrzeuges mit ihm im gemeinsamen Haushalt lebt;
-- 3. Nachweis, dass der behinderte Mensch auf die Benützung des Kraftfahrzeuges angewiesen ist, durch
+- 2. eigene Lenkerberechtigung des behinderten Menschen; von einem behinderten Menschen, der keine Lenkerberechtigung erlangen kann, ist glaubhaft zu machen, dass das Kraftfahrzeug überwiegend für seine persönliche Beförderung benützt wird;
+- 3. Nachweis der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung durch
   - - einen Ausweis gemäß § 29b der Straßenverkehrsordnung 1960, BGBl. Nr. 159;
-  - - die Eintragung einer dauernden starken Gehbehinderung, der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung oder Blindheit im Behindertenpaß gemäß §§ 40 ff;
-  - - eine Feststellung der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung auf Grund eines Gutachtens eines Arztes des Bundesamtes für Soziales und Behindertenwesen;
-- 4. Nachweis über den durch den behinderten Menschen erfolgten Erwerb des Kraftfahrzeuges.
-(3) Der Berechnung der Belastung ist der Kaufpreis des Kraftfahrzeuges bis zu einem Betrag von 18 168 Euro zuzüglich der Kosten für die durch die Behinderung notwendige Zusatzausstattung zugrunde zu legen.
-(4) Die Gewährung einer neuerlichen Zuwendung ist, sofern nicht besonders berücksichtigungswürdige Umstände vorliegen, erst nach Ablauf von fünf Jahren zulässig. Für die Berechnung dieser Frist sind die Daten der Zulassung der Kraftfahrzeuge maßgebend.
-(5) Sofern sich aus der Anwendung des Abs. 2 besondere Härten ergeben, kann eine gleichartige Leistung als Ausgleich gewährt werden.
+  - - die Eintragung einer dauernden starken Gehbehinderung oder der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung oder Blindheit im Behindertenpass gemäß §§ 40ff;
+- 4. Nachweis über den durch den behinderten Menschen erfolgten Erwerb des Kraftfahrzeuges; im Falle eingeschränkter Geschäftsfähigkeit des behinderten Menschen ist glaubhaft zu machen, dass das Kraftfahrzeug überwiegend für seine persönliche Beförderung benützt wird.
+(2) Gemeinnützigen Vereinen mit Sitz im Bundesgebiet ist auf Antrag die Belastung, die sich aus dem Normverbrauchsabgabegesetz 1991 ergibt, abzugelten, wenn der Nachweis erbracht wird, dass das Kraftfahrzeug überwiegend zur Beförderung von behinderten Menschen verwendet wird.
+(3) Der Berechnung der Belastung ist der Kaufpreis des Kraftfahrzeuges bis zu einem Betrag von 20 000 Euro zuzüglich der Kosten für die durch die Behinderung notwendige Zusatzausstattung zu Grunde zu legen.
+(4) Ein neuerlicher Antrag auf Abgeltung der Normverbrauchsabgabe ist, sofern nicht besonders berücksichtigungswürdige Umstände vorliegen, erst nach Ablauf von fünf Jahren zulässig. Für die Berechnung dieser Frist sind die Daten der Zulassung der Kraftfahrzeuge maßgebend.
+(5) Sofern sich aus der Anwendung des Abs. 1 besondere Härten ergeben, kann der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz auf Antrag eine gleichartige Leistung als Ausgleich gewähren.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12108183","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
+<!-- {"label":"§ 37","id":"NOR40059706","since":"2005-01-01"} -->
 
-§ 37. Der Aufwand, der dem Fonds für die Abgeltung der Belastung nach § 36 Abs. 1 und 2 erwächst, ist vom Bund zu ersetzen, wobei bedarfsgerechte Vorschüsse zu leisten sind.
+**Aufwandersatz durch den Bund**
+§ 37. Der Aufwand, der dem Fonds für die Abgeltung der Belastung nach § 36 erwächst, ist vom Bund zu ersetzen, wobei bedarfsgerechte Vorschüsse zu leisten sind.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40035674","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"§ 38","id":"NOR40059707","since":"2005-01-01"} -->
 
-§ 38. Ansuchen auf Zuwendungen sind beim Bundesamt für Soziales und Behindertenwesen einzubringen. Die Entscheidung über die Gewährung von Zuwendungen zur Abgeltung der Belastung obliegt dem Bundesamt für Soziales und Behindertenwesen.
+**Anträge, Verfahren**
+§ 38. (1) Anträge auf Abgeltung der sich aus dem Normverbrauchsabgabegesetz 1991 ergebenden Belastung sind unter Anschluss der erforderlichen Nachweise beim Bundesamt für Soziales und Behindertenwesen einzubringen.
+(2) Auf das Verfahren zur Abgeltung der sich aus dem Normverbrauchsabgabegesetz 1991 ergebenden Belastung finden die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, mit der Maßgabe Anwendung, dass die Berufungsfrist sechs Wochen beträgt.
+(3) Über Berufungen gegen Bescheide des Bundesamtes für Soziales und Behindertenwesen gemäß § 36 entscheidet die Bundesberufungskommission nach dem Bundesberufungskommissionsgesetz, BGBl. I Nr. 150/2002.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12108185","since":"1994-01-01","amended_by":"BGBl. Nr. 26/1994"} -->
+<!-- {"label":"§ 39","id":"NOR40059749","since":"2005-01-01"} -->
 
-§ 39. Die § 22 Abs. 2 Z 1, §§ 25, 26 und 30 sind bei Entscheidungen über die Gewährung von Zuwendungen zur Abgeltung der Belastung anzuwenden.
+**Anwendung anderer Bestimmungen**
+§ 39. § 22 Abs. 2 Z 1 und § 30 sind bei Entscheidungen gemäß § 36 anzuwenden. § 41 Abs. 3 und § 45 Abs. 4 gelten sinngemäß.
 
 ## § 39a
 <!-- {"label":"§ 39a","id":"NOR12116489","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
@@ -373,12 +383,14 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (2) Behinderten Menschen, die nicht dem im Abs. 1 angeführten Personenkreis angehören, ist ein Behindertenpaß auszustellen, wenn und insoweit das Bundesamt für Soziales und Behindertenwesen auf Grund von Vereinbarungen des Bundes mit dem jeweiligen Land oder auf Grund anderer Rechtsvorschriften hiezu ermächtigt ist.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40035676","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"§ 41","id":"NOR40059750","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 § 41. (1) Als Nachweis für das Vorliegen der im § 40 genannten Voraussetzungen gilt der letzte rechtskräftige Bescheid eines Rehabilitationsträgers (§ 3) oder ein rechtskräftiges Urteil eines Gerichtes nach dem Arbeits- und Sozialgerichtsgesetz, BGBl. Nr. 104/1985. Das Bundesamt für Soziales und Behindertenwesen hat den Grad der Behinderung nach den Vorschriften der §§ 7 und 9 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, einzuschätzen, wenn
 - 1. nach bundesgesetzlichen Vorschriften Leistungen wegen einer Behinderung erbracht werden und die hiefür maßgebenden Bestimmungen keine Einschätzung vorsehen oder
-- 2. zwei oder mehr Einschätzungen nach bundesgesetzlichen Vorschriften vorliegen und keine Gesamteinschätzung vorgenommen wurde.
+- 2. zwei oder mehr Einschätzungen nach bundesgesetzlichen Vorschriften vorliegen und keine Gesamteinschätzung vorgenommen wurde oder
+- 3. ein Fall des § 40 Abs. 2 vorliegt.
 (2) Anträge auf Ausstellung eines Behindertenpasses oder auf Einschätzung des Grades der Behinderung sind ohne Durchführung eines Ermittlungsverfahrens zurückzuweisen, wenn seit der letzten rechtskräftigen Entscheidung noch kein Jahr vergangen ist. Dies gilt nicht, wenn eine offenkundige Änderung des Leidenszustandes glaubhaft geltend gemacht wird.
+(3) Entspricht ein Behindertenpasswerber oder der Inhaber eines Behindertenpasses ohne triftigen Grund einer schriftlichen Aufforderung zum Erscheinen zu einer zumutbaren ärztlichen Untersuchung nicht, verweigert er eine für die Entscheidungsfindung unerlässliche ärztliche Untersuchung oder weigert er sich, die zur Durchführung des Verfahrens unerlässlichen Angaben zu machen, ist das Verfahren einzustellen. Er ist nachweislich auf die Folgen seines Verhaltens hinzuweisen.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40035677","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
@@ -407,9 +419,9 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (4) Gegen die Entscheidung der Bundesberufungskommission ist eine weitere Berufung unzulässig. Reisekosten, die einem behinderten Menschen dadurch erwachsen, dass er im Zusammenhang mit einem Verfahren auf Ausstellung eines Behindertenpasses einer Ladung des Bundessozialamtes oder der Bundesberufungskommission Folge leistet, sind in dem im § 49 des Kriegsopferversorgungsgesetzes 1957 angeführten Umfang zu ersetzen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12116491","since":"1999-09-01","amended_by":"BGBl. I Nr. 177/1999"} -->
+<!-- {"label":"§ 46","id":"NOR40059751","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 46. Auf das Verfahren zur Ausstellung und Einziehung eines Behindertenpasses finden, soweit dieses Bundesgesetz nichts anderes bestimmt, die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, und des Verwaltungsvollstreckungsgesetzes 1991, BGBl. Nr. 53, Anwendung.
+§ 46. Auf das Verfahren zur Ausstellung und Einziehung eines Behindertenpasses finden, soweit dieses Bundesgesetz nichts anderes bestimmt, die Vorschriften des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51, und des Verwaltungsvollstreckungsgesetzes 1991, BGBl. Nr. 53, mit der Maßgabe Anwendung, dass die Berufungsfrist sechs Wochen beträgt.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12104732","since":"1990-07-01"} -->
@@ -427,11 +439,6 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 - 3. Bezieher von Versehrtenrenten nach einer Minderung der Erwerbsfähigkeit von mindestens 70%;
 - 4. Bezieher wiederkehrender Geldleistungen nach dem Kriegsopferversorgungsgesetz, BGBl. Nr. 152/1957, dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, dem Impfschadengesetz, BGBl. Nr. 371/1973, und dem Verbrechensopfergesetz, BGBl. Nr. 288/1972, sowie Personen, denen solche Geldleistungen umgewandelt wurden, jeweils ab einer Minderung der Erwerbsfähigkeit von 70%;
 - 5. begünstigte Behinderte im Sinne des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, ab einem Grad der Behinderung von 70%.
-
-## § 49
-<!-- {"label":"§ 49","id":"NOR40035679","since":"2003-01-01"} -->
-
-§ 49. Liegt ein Nachweis über die Zugehörigkeit zu dem im § 48 angeführten Personenkreis nicht vor oder bestehen Zweifel über die Zugehörigkeit, so hat das Bundesamt für Soziales und Behindertenwesen auf Ansuchen des behinderten Menschen bei Vorliegen der Voraussetzungen eine Bescheinigung über die Zugehörigkeit zum angeführten Personenkreis auszustellen.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40018842","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
@@ -487,7 +494,7 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 (3) Die Bestimmung des § 45 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2002 ist auf zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes anhängige Berufungsverfahren nicht anzuwenden. Diese Verfahren sind vom zuständigen Landeshauptmann unter Zugrundelegung der bis zum 31. Dezember 2002 geltenden Vorschriften zu Ende zu führen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40035685","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
+<!-- {"label":"§ 56","id":"NOR40059754","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Vollziehung**
 § 56. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
@@ -496,7 +503,7 @@ Bedacht zu nehmen. Die Höhe von teilweisen Abgeltungen nach § 33 Abs. 5 kann a
 - 3. hinsichtlich des § 13a Abs. 3 die Bundesregierung;
 - 4. hinsichtlich der §§ 29 und 51 die Bundesminister für Finanzen und für Justiz;
 - 5. hinsichtlich des § 32, des Abschnittes IVa und der §§ 36 Abs. 1, 37 und 52 Abs. 1 der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Finanzen;
-- 6. hinsichtlich der §§ 48 und 49 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für soziale Sicherheit und Generationen;
+- 6. hinsichtlich § 48 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz;
 - 7. hinsichtlich aller übrigen Bestimmungen der Bundesminister für soziale Sicherheit und Generationen;
 - 7. hinsichtlich des § 45 Abs. 3 (Verfassungsbestimmung) die Bundesregierung.
 
