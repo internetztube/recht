@@ -174,11 +174,11 @@ Gewinn und Verlust
 (2) Ein Verlust ist zunächst aus der Ausgleichsrücklage zu decken. Reicht die Ausgleichsrücklage zur Deckung des Verlustes nicht aus, so ist der verbleibende Verlust auf neue Rechnung vorzutragen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12078919","since":"1994-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR12092175","since":"1999-08-20","amended_by":"BGBl. I Nr. 166/1999"} -->
 
 9. Hauptstück
 Vermögensübertragung, Abgabenbefreiung
-§ 17. (1) Das bisher im Eigentum des Bundes gestandene, dem Wirtschaftskörper „Österreichische Bundesbahnen'' gewidmete Vermögen einschließlich der Forderungen und Verbindlichkeiten geht im Wege der Gesamtrechtsnachfolge mit dem Inkrafttreten dieses Bundesgesetzes in das Eigentum der Gesellschaft „Österreichische Bundesbahnen'' über. Die Wertansätze für dieses Vermögen sind vom Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen festzulegen. Zum Eigentumsübergang auf die Österreichischen Bundesbahnen ist vom Bundesminister für Finanzen eine Amtsbestätigung auszustellen. Eine solche Amtsbestätigung gilt als Urkunde im Sinne des § 33 des Allgemeinen Grundbuchsgesetzes 1955, BGBl. Nr. 39.
+§ 17. (1) Das bisher im Eigentum des Bundes gestandene, dem Wirtschaftskörper „Österreichische Bundesbahnen'' gewidmete Vermögen einschließlich der Forderungen und Verbindlichkeiten geht im Wege der Gesamtrechtsnachfolge mit dem Inkrafttreten dieses Bundesgesetzes in das Eigentum der Gesellschaft „Österreichische Bundesbahnen'' über. Die Wertansätze für dieses Vermögen sind vom Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen festzulegen.
 (2) Der Bund hat für eine ausreichende Kapitalausstattung der Österreichischen Bundesbahnen zu sorgen, die eine Geschäftsführung auf gesunder finanzieller Basis ermöglicht.
 (3) Die Beteiligungen des Bundes an der Österreichischen Verkehrskreditbank Aktiengesellschaft;
 „KÖB'' Kraftwagenbetrieb der Österreichischen Bundesbahnen Gesellschaft mbH.;
@@ -293,7 +293,7 @@ Vollziehung
 öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich § 2 Abs. 2, 4 und 6, § 3 Abs. 1 sowie § 17 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 18, § 19 Abs. 1 Z 1 und 3, § 19 Abs. 2 und 4 und § 21 Abs. 1 zweiter bis vierter Satz der Bundesminister für Finanzen, hinsichtlich § 21 Abs. 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales, hinsichtlich der übrigen Bestimmungen der Bundesminister für öffentliche Wirtschaft und Verkehr betraut.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12090304","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
+<!-- {"label":"§ 25","id":"NOR12092176","since":"1999-08-20","amended_by":"BGBl. I Nr. 166/1999"} -->
 
 4. Teil
 Inkrafttreten
@@ -302,3 +302,4 @@ Inkrafttreten
 (3) § 21 Abs. 1 und § 24 in der Fassung des Bundesgesetzes BGBl. Nr. 182/1996 treten mit 1. April 1996 in Kraft.
 (3) Die §§ 2 Abs. 2 und 4, 15 Abs. 1, 21 Abs. 3 sowie § 24 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Juli 1996 in Kraft.
 (4) § 21 Abs. 2 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/1998 tritt mit 1. Jänner 1998 in Kraft.
+(5) § 2 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 166/1999 tritt mit 1. Jänner 2000 in Kraft; die vom Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen gemäß § 2 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/1998 festgelegten Kriterien sind bis zum Wirksamwerden der Festsetzung der Benützungsentgeltkategorien und Benützungsentgeltsätze nach § 2 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 166/1999 anzuwenden.
