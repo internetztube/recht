@@ -67,13 +67,13 @@ Wochenendruhe
 § 4. Der Arbeitnehmer, der nach der für ihn geltenden Arbeitszeiteinteilung während der Zeit der Wochenendruhe beschäftigt wird, hat in jeder Kalenderwoche an Stelle der Wochenendruhe Anspruch auf eine ununterbrochene Ruhezeit von 36 Stunden (Wochenruhe). Die Wochenruhe hat einen ganzen Wochentag einzuschließen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12099992","since":"1984-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR12113684","since":"1997-04-25","amended_by":"BGBl. I Nr. 46/1997"} -->
 
-**Abweichende Regelung der wöchentlichen Ruhezeit**
+Abweichende Regelung der wöchentlichen Ruhezeit
 § 5. (1) Zur Ermöglichung der Schichtarbeit kann im Schichtplan die wöchentliche Ruhezeit abweichend von den §§ 3 und 4 geregelt werden.
 (2) Das Ausmaß der wöchentlichen Ruhezeit kann in den Fällen des Abs. 1 bis auf 24 Stunden gekürzt werden. In einem Durchrechnungszeitraum von vier Wochen muß dem Arbeitnehmer jedoch eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert sein. Zur Berechnung dürfen nur mindestens 24stündige Ruhezeiten herangezogen werden.
-(3) Der Bundesminister für soziale Verwaltung – für Betriebe, die der bergbehördlichen Aufsicht unterliegen, der Bundesminister für Handel, Gewerbe und Industrie – kann auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer abweichend von Abs. 2 Schichtpläne zulassen. Sie können die wöchentliche Ruhezeit von mindestens 24 Stunden unterschreiten oder den vierwöchigen Durchrechnungszeitraum überschreiten, wenn dies aus wichtigen Gründen erforderlich und mit den Interessen der Arbeitnehmer vereinbar ist. Solche Schichtpläne können befristet werden.
-(4) Der Bundesminister für soziale Verwaltung – für Betriebe, die der bergbehördlichen Aufsicht unterliegen, der Bundesminister für Handel, Gewerbe und Industrie – hat Ausnahmen gemäß Abs. 3 von Amts wegen oder auf Antrag einer der gesetzlichen Interessenvertretungen der Arbeitgeber oder Arbeitnehmer, des Arbeitgebers oder von Organen der Arbeitnehmerschaft des Betriebes abzuändern oder zu widerrufen, wenn die Voraussetzungen des Abs. 3 nicht mehr vorliegen.
+(3) Der Bundesminister für Arbeit, Gesundheit und Soziales - für Betriebe, die der bergbehördlichen Aufsicht unterliegen, der Bundesminister für wirtschaftliche Angelegenheiten - kann auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer abweichend von Abs. 2 Schichtpläne zulassen. Sie können die wöchentliche Ruhezeit von mindestens 24 Stunden unterschreiten oder den vierwöchigen Durchrechnungszeitraum überschreiten, wenn dies aus wichtigen Gründen erforderlich und mit den Interessen der Arbeitnehmer vereinbar ist. Solche Schichtpläne können befristet werden.
+(4) Der Bundesminister für Arbeit, Gesundheit und Soziales - für Betriebe, die der bergbehördlichen Aufsicht unterliegen, der Bundesminister für wirtschaftliche Angelegenheiten - hat Ausnahmen gemäß Abs. 3 von Amts wegen oder auf Antrag einer der gesetzlichen Interessenvertretungen der Arbeitgeber oder Arbeitnehmer, des Arbeitgebers oder von Organen der Arbeitnehmerschaft des Betriebes abzuändern oder zu widerrufen, wenn die Voraussetzungen des Abs. 3 nicht mehr vorliegen.
 (5) Für Arbeitnehmer, die auf im öffentlichen Interesse betriebenen Großbaustellen oder auf Baustellen der Wildbach- und Lawinenverbauung in Gebirgsregionen beschäftigt sind, kann durch Kollektivvertrag die wöchentliche Ruhezeit abweichend von den §§ 3 und 4 geregelt werden. Die wöchentliche Ruhezeit kann für einzelne Wochen gekürzt werden oder zur Gänze entfallen, wenn in einem vierwöchigen Durchrechnungszeitraum eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert ist. Abs. 2 dritter Satz gilt sinngemäß.
 (6) Für Arbeitnehmer, die bei der Herstellung oder beim Vertrieb von Tageszeitungen und Montagfrühblättern beschäftigt sind, kann durch Kollektivvertrag die wöchentliche Ruhezeit abweichend von den §§ 3 und 4 geregelt werden. Die wöchentliche Ruhezeit kann bis auf 24 Stunden gekürzt werden, wenn in einem vierwöchigen Durchrechnungszeitraum eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert ist. Abs. 2 dritter Satz gilt sinngemäß.
 
@@ -161,14 +161,14 @@ Feiertagsruhe
 (3) Werden auf Grund einer Verordnung im Sinne der Abs. 1 und 2 Bauarbeiten im öffentlichen Interesse während der Wochenend- und Feiertagsruhe durchgeführt, so hat das bauausführende Unternehmen diese dem Arbeitsinspektorat unter Bekanntgabe der sachlichen Gründe und der erforderlichen Anzahl der Arbeitnehmer anzuzeigen. Eine Abschrift der Anzeige ist den zuständigen kollektivvertragsfähigen Interessenvertretungen der Arbeitgeber und Arbeitnehmer zu übermitteln. Die Anzeige hat innerhalb von 21 Tagen nach Bekanntwerden der Umstände zu erfolgen, welche die Arbeiten während der Wochenend- oder Feiertagsruhe erfordern.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12100001","since":"1984-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR12113685","since":"1997-04-25","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 Ausnahmen durch Verordnung des Landeshauptmannes
 § 13. (1) Der Landeshauptmann kann neben den gemäß § 12 Abs. 1 und 2 zulässigen Ausnahmen nach Anhörung der zuständigen gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer durch Verordnung weitere Ausnahmen zulassen, wenn
 - 1. nicht bereits eine Ausnahme im Sinne dieses Bundesgesetzes, insbesondere durch den Ausnahmenkatalog gemäß § 12 Abs. 1, für den zu regelnden Bereich besteht und
 - 2. ein außergewöhnlicher regionaler Bedarf für Versorgungsleistungen gegeben ist.
 (2) Verordnungen im Sinne des Abs. 1 haben den örtlichen Geltungsbereich, die Tätigkeiten, die Zeiträume und das maximale Zeitausmaß, während dem die Beschäftigung von Arbeitnehmern zulässig ist, genau zu bezeichnen. Arbeiten, die im unmittelbaren Zusammenhang mit den nach Abs. 1 zulässigen Arbeiten stehen oder ohne die diese nicht durchführbar wären, sind zuzulassen, soweit sie nicht vor oder nach der Wochenend- oder Feiertagsruhe vorgenommen werden können.
-(3) Verordnungen gemäß Abs. 1 sind dem Bundesminister für soziale Verwaltung jeweils zur Kenntnis zu bringen.
+(3) Verordnungen gemäß Abs. 1 sind dem Bundesminister für Arbeit, Gesundheit und Soziales jeweils zur Kenntnis zu bringen.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR12110974","since":"1995-12-01","amended_by":"BGBl. Nr. 804/1995"} -->
@@ -183,11 +183,11 @@ Sonderregelung für den 8. Dezember
 § 14. Durch Verordnung sind Ausnahmen von der Wochenend- oder Feiertagsruhe für die Arbeitnehmer bestimmter Betriebe zuzulassen, wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12100003","since":"1984-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR12113686","since":"1997-04-25","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 **Ausnahmen in Einzelfällen**
-§ 15. (1) Der Bundesminister für soziale Verwaltung hat auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer für bestimmte Arbeitnehmer eines Betriebes eine Ausnahme von der Wochenend- und Feiertagsruhe zuzulassen, wenn dies im Einzelfall infolge der Neuerrichtung oder Änderung einer Betriebsanlage oder der Einführung eines neuen Verfahrens aus den im § 12 Abs. 1 Z 4, 6 und 7 genannten Gründen erforderlich ist.
-(2) Der Bundesminister für Handel, Gewerbe und Industrie hat auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer für bestimmte Arbeitnehmer eines Bergbaubetriebes eine Ausnahme von den Bestimmungen der Wochenend- und Feiertagsruhe zuzulassen, wenn dies
+§15. (1) Der Bundesminister für Arbeit, Gesundheit und Soziales hat auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer für bestimmte Arbeitnehmer eines Betriebes eine Ausnahme von der Wochenend- und Feiertagsruhe zuzulassen, wenn dies im Einzelfall infolge der Neuerrichtung oder Änderung einer Betriebsanlage oder der Einführung eines neuen Verfahrens aus den im §12 Abs.1 Z4, 6 und 7 genannten Gründen erforderlich ist.
+(2) Der Bundesminister für wirtschaftliche Angelegenheiten hat auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer für bestimmte Arbeitnehmer eines Bergbaubetriebes eine Ausnahme von den Bestimmungen der Wochenend- und Feiertagsruhe zuzulassen, wenn dies
 - 1. infolge der Neuerrichtung oder Änderung einer Bergbauanlage oder der Einführung eines neuen Verfahrens aus technologischen Gründen,
 - 2. infolge von Betriebsunterbrechungen durch außergewöhnliche Ereignisse,
 - 3. durch besondere Witterungseinflüsse bis zum Ausgleich entstandener Folgen,
@@ -356,12 +356,12 @@ Aushang der Ruhezeitenregelung
 (2) Der Arbeitgeber hat der Arbeitsinspektion und ihren Organen die erforderlichen Auskünfte zu erteilen und auf Verlangen die gemäß Abs. 1 zu führenden Aufzeichnungen zur Einsicht vorzulegen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12100014","since":"1984-07-01"} -->
+<!-- {"label":"§ 26","id":"NOR12113687","since":"1997-04-25","amended_by":"BGBl. I Nr. 46/1997"} -->
 
-**Behördenzuständigkeit und Verfahrensvorschriften**
+Behördenzuständigkeit und Verfahrensvorschriften
 § 26. (1) Die nach diesem Bundesgesetz den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrung des Arbeitnehmerschutzes sonst berufenen Behörden wahrzunehmen.
-(2) über Berufungen gegen Bescheide der Arbeitsinspektorate entscheidet der Bundesminister für soziale Verwaltung, soweit es sich um Bescheide einer Berghauptmannschaft handelt, der Bundesminister für Handel, Gewerbe und Industrie.
-(3) Die den Arbeitsinspektoraten nach diesem Bundesgesetz zustehenden Aufgaben und Befugnisse, die sich über den Wirkungsbereich eines Arbeitsinspektorates hinaus erstrecken, sind vom Bundesminister für soziale Verwaltung, die sich über den Wirkungsbereich einer Berghauptmannschaft hinaus erstrecken, vom Bundesminister für Handel, Gewerbe und Industrie wahrzunehmen.
+(2) über Berufungen gegen Bescheide der Arbeitsinspektorate entscheidet der Bundesminister für Arbeit, Gesundheit und Soziales, soweit es sich um Bescheide einer Berghauptmannschaft handelt, der Bundesminister für wirtschaftliche Angelegenheiten.
+(3) Die den Arbeitsinspektoraten nach diesem Bundesgesetz zustehenden Aufgaben und Befugnisse, die sich über den Wirkungsbereich eines Arbeitsinspektorates hinaus erstrecken, sind vom Bundesminister für Arbeit, Gesundheit und Soziales, die sich über den Wirkungsbereich einer Berghauptmannschaft hinaus erstrecken, vom Bundesminister für wirtschaftliche Angelegenheiten wahrzunehmen.
 (4) Anzeigen gemäß § 10 Abs. 2, § 11 Abs. 2 und 4 und § 12 Abs. 3 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 27
@@ -439,28 +439,29 @@ Verweisungen
 (2) Soweit in diesem Bundesgesetz auf Rechtsvorschriften der EG verwiesen wird, sind diese in der gemäß Anhang XIII des Abkommens über den Europäischen Wirtschaftsraum nach Maßgabe von Protokoll 1 über horizontale Anpassungen für Österreich jeweils geltenden Fassung anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12112098","since":"1996-08-21","amended_by":"BGBl. Nr. 410/1996"} -->
+<!-- {"label":"§ 33","id":"NOR12113683","since":"1997-04-25","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 Inkrafttreten
 § 33. (1) Dieses Bundesgesetz tritt mit 1. Juli 1984 in Kraft.
 (1a) § 17 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 158/1991 tritt mit 31. März 1991 in Kraft.
 (1b) Abschnitt 5a (§§ 22a bis 22c) sowie die §§ 27 Abs. 1, 1a, 3 und 4 und 32a, in der Fassung des Bundesgesetzes, BGBl. Nr. 446/1994, treten mit 1. Juli 1994 in Kraft.
 (1c) § 13a in der Fassung des Bundesgesetzes BGBl. Nr. 804/1995 tritt mit 1. Dezember 1995 in Kraft. Mit diesem Tag tritt auch § 7a außer Kraft.
-(1c) (Anm.: richtig: (1d)) § 1 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. Nr. 410/1996 tritt mit 1. Juli 1996 in Kraft.
+(1d) § 1 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. Nr. 410/1996 tritt mit 1. Juli 1996 in Kraft.
+(1e) § 3 Abs. 4, § 6a, § 10a, § 12a, § 22a Abs. 1a, § 27 Abs. 1 und § 32a in der Fassung des Bundesgesetzes, BGBl. I Nr. 46/1997, treten mit 1. Mai 1997 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Tag in Kraft gesetzt werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12108830","since":"1994-06-15","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 34","id":"NOR12113688","since":"1997-04-25","amended_by":"BGBl. I Nr. 46/1997"} -->
 
-**Vollziehung**
+Vollziehung
 § 34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. der Bundeskanzler im Einvernehmen mit dem Bundesminister für soziale Verwaltung hinsichtlich der Arbeitnehmer in Betrieben des Bundes; soweit finanzielle Angelegenheiten berührt sind, auch im Einvernehmen mit dem Bundesminister für Finanzen;
-- 2. der Bundesminister für Handel, Gewerbe und Industrie im Einvernehmen mit dem Bundesminister für soziale Verwaltung hinsichtlich der Arbeitnehmer in Betrieben, die der bergbehördlichen Aufsicht unterstehen;
-- 3. der Bundesminister für Verkehr im Einvernehmen mit dem Bundesminister für soziale Verwaltung hinsichtlich der Arbeitnehmer in Betrieben, die dem Verkehrs-Arbeitsinspektorat unterstehen;
+- 1. der Bundeskanzler im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales hinsichtlich der Arbeitnehmer in Betrieben des Bundes; soweit finanzielle Angelegenheiten berührt sind, auch im Einvernehmen mit dem Bundesminister für Finanzen;
+- 2. der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales hinsichtlich der Arbeitnehmer in Betrieben, die der bergbehördlichen Aufsicht unterstehen;
+- 3. der Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Arbeit, Gesundheit und Soziales hinsichtlich der Arbeitnehmer in Betrieben, die dem Verkehrs-Arbeitsinspektorat unterstehen;
 - 4. der Bundesminister für Finanzen hinsichtlich des § 26 Abs. 4;
-- 5. der Bundesminister für Handel, Gewerbe und Industrie für Arbeitnehmer in Betrieben, die der bergbehördlichen Aufsicht unterliegen hinsichtlich der §§ 5 Abs. 3 und 4, 15 Abs. 2, 26 Abs. 2 und 3 und 27;
-- 6. im übrigen der Bundesminister für soziale Verwaltung
+- 5. der Bundesminister für wirtschaftliche Angelegenheiten für Arbeitnehmer in Betrieben, die der bergbehördlichen Aufsicht unterliegen hinsichtlich der §§ 5 Abs. 3 und 4, 15 Abs. 2, 26 Abs. 2 und 3 und 27;
+- 6. im übrigen der Bundesminister für Arbeit, Gesundheit und Soziales
   - a) im Einvernehmen mit dem Bundeskanzler hinsichtlich der Arbeitnehmer in Betrieben der Länder, Gemeinden und Gemeindeverbände, soweit finanzielle Angelegenheiten berührt sind auch im Einvernehmen mit dem Bundesminister für Finanzen;
-  - b) im Einvernehmen mit dem Bundesminister für Handel, Gewerbe und Industrie hinsichtlich der §§ 12, 14 bis 17;
-- 7. der Bundesminister für soziale Verwaltung hinsichtlich aller anderen Arbeitnehmer.
+  - b) im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten hinsichtlich der §§ 12, 14 bis 17;
+- 7. der Bundesminister für Arbeit, Gesundheit und Soziales hinsichtlich aller anderen Arbeitnehmer.
 (2) Die in Abs. 1 Z 1 bis 3 und 7 genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EWG) Nr. 3820/85 und der Verordnung (EWG) Nr. 3821/85 betraut.
