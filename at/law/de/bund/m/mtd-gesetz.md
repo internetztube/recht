@@ -154,7 +154,7 @@ Zurücknahme der Berufsberechtigung
 (3) Die fachspezifische und organisatorische Leitung einschließlich der Dienstaufsicht obliegt einem(einer) hiefür fachlich und pädagogisch geeigneten Direktor(in), der(die) die Berufsberechtigung zur Ausübung des jeweiligen gehobenen medizinisch-technischen Dienstes besitzt und über die notwendige Berufserfahrung verfügt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12135896","since":"1992-09-01"} -->
+<!-- {"label":"§ 15","id":"NOR12136580","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
 
 § 15. (1) Die Errichtung und Führung einer medizinisch-technischen Akademie bedarf der Bewilligung des Landeshauptmannes.
 (2) Die Bewilligung gemäß Abs. 1 darf nur erteilt werden, wenn
@@ -162,6 +162,7 @@ Zurücknahme der Berufsberechtigung
 - 2. nachgewiesen wird, daß die für die theoretische und praktische Ausbildung erforderlichen Lehrkräfte, die hiezu fachlich und pädagogisch geeignet sind und über die nötige Berufserfahrung verfügen, vorhanden sind,
 - 3. das Erfordernis des § 14 Abs. 1 erfüllt ist und gewährleistet ist, daß die Absolvent(inn)en die erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten erlangen können.
 (3) Eine Bewilligung gemäß Abs. 1 ist zurückzunehmen, wenn die Voraussetzungen des Abs. 2 nicht oder nicht mehr gegeben sind.
+(4) Gegen Bescheide des Landeshauptmannes gemäß Abs. 1 und 3 ist eine Berufung nicht zulässig.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12135897","since":"1992-09-01"} -->
@@ -432,25 +433,25 @@ Anrechnungen
 § 29. Nähere Vorschriften über die Durchführung der Prüfungen, die Wertung des Prüfungsergebnisses und über die Voraussetzungen, unter denen eine Prüfung oder ein Ausbildungsjahr wiederholt werden kann, sowie über die Form und den Inhalt der auszustellenden Zeugnisse und Diplome sind vom Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Unterricht und Kunst durch Verordnung zu erlassen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12135911","since":"1992-09-01"} -->
+<!-- {"label":"§ 30","id":"NOR12136581","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
 
-Akademieordnung
+**Akademieordnung**
 § 30. (1) Die Leitung der medizinisch-technischen Akademie hat den im Rahmen der Ausbildung durchzuführenden Dienst und Unterrichtsbetrieb durch eine Akademieordnung festzulegen und für deren Einhaltung zu sorgen.
-(2) Die Akademieordnung ist vor Aufnahme des Akademiebetriebes dem Landeshauptmann zur Genehmigung vorzulegen. Wird die Genehmigung innerhalb eines Zeitraumes von drei Monaten nicht untersagt, gilt sie als erteilt.
+(2) Die Akademieordnung ist vor Aufnahme des Akademiebetriebes dem Landeshauptmann zur Genehmigung vorzulegen. Wird die Genehmigung innerhalb eines Zeitraumes von drei Monaten nicht untersagt, gilt sie als erteilt. Eine Berufung gegen die Entscheidung des Landeshauptmannes ist unzulässig.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12135912","since":"1992-09-01"} -->
+<!-- {"label":"§ 31","id":"NOR12136582","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
 
-3. Abschnitt
-Fort- und Sonderausbildung
-Fortbildungskurse
+**3. Abschnitt**
+**Fort- und Sonderausbildung**
+**Fortbildungskurse**
 § 31. (1) Zur Vertiefung der in der Ausbildung erworbenen Kenntnisse und unter Berücksichtigung des Fortschrittes der Entwicklung können Personen, die gemäß § 3 zur Ausübung eines gehobenen medizinisch-technischen Dienstes berechtigt sind, der Fortbildung dienende Lehrkurse besuchen.
-(2) Lehrkurse gemäß Abs. 1 sind dem Landeshauptmann anzuzeigen. Dieser hat die Abhaltung eines Kurses binnen sechs Wochen nach Anzeige zu untersagen, wenn die organisatorischen und fachlichen Voraussetzungen für die Vermittlung einer den jeweiligen Berufserfordernissen entsprechenden Fortbildung nicht gewährleistet sind.
+(2) Lehrkurse gemäß Abs. 1 sind dem Landeshauptmann anzuzeigen. Dieser hat die Abhaltung eines Kurses binnen sechs Wochen nach Anzeige zu untersagen, wenn die organisatorischen und fachlichen Voraussetzungen für die Vermittlung einer den jeweiligen Berufserfordernissen entsprechenden Fortbildung nicht gewährleistet sind. Eine Berufung gegen die Entscheidung des Landeshauptmannes ist unzulässig.
 (3) Über den regelmäßigen Besuch des Lehrkurses ist eine Bestätigung auszustellen.
 (4) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann durch Verordnung Richtlinien über den Lehrplan und die Abhaltung der Lehrkurse gemäß Abs. 1 unter Bedachtnahme auf die zu vermittelnden Kenntnisse und auf einen geordneten, zweckmäßigen Kursbetrieb erlassen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12135913","since":"1992-09-01"} -->
+<!-- {"label":"§ 32","id":"NOR12136583","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
 
 Sonderausbildung
 § 32. (1) Für Personen, die gemäß § 3 zur Ausübung eines medizinisch-technischen Dienstes berechtigt sind, sind zur Erlangung zusätzlicher erforderlicher Kenntnisse, Fähigkeiten und Fertigkeiten für die Ausübung von
@@ -458,7 +459,7 @@ Sonderausbildung
 - 2. Lehr- und Unterrichtstätigkeit und
 - 3. Führungsaufgaben
 Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitung eines diplomierten Angehörigen der gehobenen medizinischtechnischen Dienste oder eines Arztes (einer Ärztin) zu stehen.
-(2) Die Kurse gemäß Abs. 1 bedürfen der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die Voraussetzungen für die Vermittlung der für die Erfüllung der in Abs. 1 genannten Aufgaben und Tätigkeiten gewährleistet sind.
+(2) Die Kurse gemäß Abs. 1 bedürfen der Bewilligung des Landeshauptmannes. Die Bewilligung ist zu erteilen, wenn die Voraussetzungen für die Vermittlung der für die Erfüllung der in Abs. 1 genannten Aufgaben und Tätigkeiten gewährleistet sind. Eine Berufung gegen die Entscheidung des Landeshauptmannes ist unzulässig.
 (3) Nach Abschluß eines Kurses gemäß Abs. 1 ist von einer durch den Landeshauptmann zu bestellenden Kommission eine Prüfung abzunehmen. Über die erfolgreich abgelegte Prüfung ist ein Zeugnis auszustellen.
 (4) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat durch Verordnung Richtlinien über den Lehrplan und die Abhaltung der Kurse unter Bedachtnahme auf einen geordneten und zweckmäßigen Kursbetrieb sowie über die Durchführung der Prüfung, die Wertung des Prüfungsergebnisses und über die Voraussetzungen, unter denen eine Prüfung wiederholt werden kann sowie über die Form und den Inhalt der auszustellenden Prüfungszeugnisse zu erlassen.
 
@@ -487,6 +488,7 @@ Strafbestimmungen
 § 35. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Gesundheit, Sport und Konsumentenschutz, hinsichtlich der §§ 6, 25 und 29 im Einvernehmen mit dem Bundesminister für Unterricht und Kunst, betraut.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12135917","since":"1992-09-01"} -->
+<!-- {"label":"§ 36","id":"NOR12136584","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
 
-§ 36. Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
+§ 36. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
+(2) § 15 Abs. 4, § 30 Abs. 2, § 31 Abs. 2, § 32 Abs. 2 und die Bezeichnung des bisherigen Textes des § 36 als Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
