@@ -529,7 +529,7 @@ Vergütung für Nebentätigkeit
 (2) Die Vergütungen, die eine juristische Person des privaten Rechts nach den für sie maßgebenden Bestimmungen einem Beamten für seine Nebentätigkeit in einem ihrer Organe zu leisten hätte, sind - mit Ausnahme der Sitzungsgelder und des Reisekostenersatzes - dem Bund (Bundesministerium für Finanzen) abzuführen. Für die Bemessung der Vergütung, die dem Beamten für eine solche Nebentätigkeit aus Bundesmitteln gebührt, gelten die Vorschriften des Abs. 1.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12100122","since":"1984-01-01","amended_by":"BGBl. Nr. 656/1983"} -->
+<!-- {"label":"§ 26","id":"NOR12103478","since":"1988-06-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
 Abfertigung
 § 26. (1) Dem Beamten der ohne Anspruch auf einen laufenden Ruhegenuß aus dem Dienststand ausscheidet, gebührt eine Abfertigung.
@@ -539,13 +539,16 @@ Abfertigung
 - c) wenn der Beamte durch ein Disziplinarerkenntnis entlassen wird;
 - d) wenn der Beamte kraft Gesetzes oder durch Tod aus dem Dienstverhältnis ausscheidet.
 (3) Eine Abfertigung gebührt außerdem
-- 1. einer verheirateten Beamtin, wenn sie innerhalb von zwei Jahren nach ihrer Eheschließung,
-- 2. einer Beamtin, wenn sie innerhalb von 18 Jahren nach der Geburt eines eigenen Kindes, das im Zeitpunkt des Ausscheidens noch lebt,
-- 3. einer Beamtin, wenn sie innerhalb von sechs Monaten nach der Annahme eines Kindes, das das erste Lebensjahr noch nicht vollendet hat und das im Zeitpunkt des Ausscheidens noch lebt, an Kindes Statt (§ 15 Abs. 5 Z 1 des Mutterschutzgesetzes 1979) oder innerhalb von sechs Monaten nach der Übernahme eines solchen Kindes in unentgeltliche Pflege (§ 15 Abs. 5 Z 2 des Mutterschutzgesetzes 1979),
-freiwillig aus dem Dienstverhältnis austritt.
+- 1. einem verheirateten Beamten, wenn er innerhalb von zwei Jahren nach seiner Eheschließung,
+- 2. einem Beamten, wenn er innerhalb von sechs Jahren nach der Geburt
+  - a) eines eigenen Kindes,
+  - b) eines von ihm allein oder gemeinsam mit seinem Ehegatten an Kindes Statt angenommenen Kindes oder
+  - c) eines von ihm in unentgeltliche Pflege übernommenen Kindes (§ 15 Abs. 5 Z 2 des Mutterschutzgesetzes 1979),
+das im Zeitpunkt des Ausscheidens noch lebt,
+freiwillig aus dem Dienstverhältnis austritt. Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten - und auch das nur einmal - die Abfertigung in Anspruch nehmen. Die Abfertigung nach der Z 2 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner bzw. beide Elternteile (Adoptivelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle der Z 1 der Anspruch des älteren Beamten, in den Fällen der Z 2 der Anspruch der Mutter (Adoptivmutter) vor.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12100123","since":"1984-01-01","amended_by":"BGBl. Nr. 656/1983"} -->
+<!-- {"label":"§ 27","id":"NOR12103479","since":"1988-06-01","amended_by":"BGBl. Nr. 288/1988"} -->
 
 § 27. (1) Die Abfertigung beträgt, abgesehen von den Fällen des § 26 Abs. 3,
 - 1. im Falle des Ausscheidens eines provisorischen Beamten nach Ablauf der Probezeit
@@ -554,21 +557,17 @@ freiwillig aus dem Dienstverhältnis austritt.
 - 2. im Falle des Ausscheidens eines definitiven Beamten
   - a) bei einer für die Bemessung des Ruhegenusses anrechenbaren Dienstzeit bis zu fünf Jahren das Neunfache des Monatsbezuges,
   - b) bei einer für die Bemessung des Ruhegenusses anrechenbaren Dienstzeit von mehr als fünf Jahren das Achtzehnfache des Monatsbezuges.
-(2) Die Abfertigung beträgt in den Fällen des § 26 Abs. 3 für jedes für die Bemessung des Ruhegenusses anrechenbare Dienstjahr das Einfache des Monatsbezuges. Dazu tritt
-- a) nach einer Dauer der für die Bemessung des Ruhegenusses anrechenbaren Dienstzeit von
-1 Jahr das Einfache,
+(2) Die Abfertigung beträgt in den Fällen des § 26 Abs. 3 nach einer Dauer der ruhegenußfähigen Gesamtdienstzeit von
 3 Jahren das Zweifache,
 5 Jahren das Dreifache,
 10 Jahren das Vierfache,
 15 Jahren das Sechsfache,
 20 Jahren das Neunfache,
 25 Jahren das Zwölffache
-des Monatsbezuges;
-- b) der Teil des Überweisungsbetrages, der dem Bund für bedingt angerechnete Ruhegenußvordienstzeiten gemäß § 308 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, geleistet wurde;
-- c) der Teil des besonderen Pensionsbeitrages, der vom Beamten für bedingt angerechnete Ruhegenußvordienstzeiten entrichtet wurde.
-Ist die so errechnete Abfertigung nicht um 20 vH höher als der sonst vom Dienstgeber nach § 311 des Allgemeinen Sozialversicherungsgesetzes zu leistende Überweisungsbetrag, so ist sie auf diesen Betrag zu erhöhen.
+des Monatsbezuges.
 (3) Tritt ein Beamter, der sich im Ruhestand befunden hat, nach Wiederaufnahme in den Dienststand gemäß § 26 Abs. 3 aus dem Dienstverhältnis aus, so ist die Summe der während der Dauer des Ruhestandes empfangenen Ruhegenüsse und der auf die Zeit des Ruhestandes entfallenden Sonderzahlungen in die Abfertigung gemäß Abs. 2 einzurechnen.
-(4) Wird eine Beamtin, die gemäß § 26 Abs. 3 aus dem Dienstverhältnis ausgetreten ist, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat sie dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses gemäß § 26 Abs. 3 erhaltene Abfertigung insoweit zurückzuerstatten, als diese den im Abs. 2 letzter Satz angeführten Überweisungsbetrag übersteigt.
+(4) Wird ein Beamter, der gemäß § 26 Abs. 3 aus dem Dienstverhältnis ausgetreten ist, innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses gemäß § 26 Abs. 3 erhaltene Abfertigung zurückzuerstatten.
+(5) Die gemäß Abs. 4 zurückzuerstattende Abfertigung ist von jener Dienstbehörde mit Bescheid festzustellen, die im Zeitpunkt des Ausscheidens des Beamten aus dem Dienstverhältnis zuständig gewesen ist. Der Anspruch auf Rückerstattung der Abfertigung verjährt nach drei Jahren ab der Aufnahme in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft. Die §§ 13a Abs. 2 und 13b Abs. 4 sind sinngemäß anzuwenden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12102966","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
@@ -2531,23 +2530,11 @@ durchzuführen.
 (5) Bei Beamten, auf die Abs. 1 angewendet worden ist und die innerhalb eines Jahres ab dem Wirksamwerden dieser Maßnahme in die nächsthöhere Dienstklasse befördert wurden oder werden, kann aus Anlaß dieser Beförderung mit ihrer Wirksamkeit die besoldungsrechtliche Stellung im Einvernehmen mit dem Bundeskanzler unter Bedachtnahme auf Abs. 2 günstiger festgesetzt werden, als sich aus § 33 des Gehaltsgesetzes 1956 ergibt.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"NOR12161446","since":"1987-07-01"} -->
+<!-- {"label":"Art. 9","id":"NOR12161473","since":"1988-06-01"} -->
 
-Artikel IX
-(Anm.: Zu den §§ 24a und 24b des Gehaltsgesetzes BGBl. Nr. 54/1956)
-(1) Für eine im Ausland gelegene Dienstwohnung oder sonstige Räumlichkeit, die einem bei einer österreichischen Dienststelle im Ausland verwendeten Beamten überlassen oder zugewiesen worden ist, sind die Grundvergütung, die Anteile an den Betriebskosten und an den öffentlichen Abgaben sowie an den Nebenkosten nach Maßgabe der folgenden Absätze festzusetzen.
-(2) Die Bemessungsgrundlage für die Grundvergütung ist abweichend vom § 24a Abs. 2 und 4 erster Satz des Gehaltsgesetzes 1956 jener Betrag, der sich aus
-- 1. dem Wert, den der Bund jeweils bei Neuvermietung einer Wohnung erster Qualität mit einer bestimmten Wohnnutzfläche im Inland üblicherweise erhalten würde, und
-- 2. nach einer Bemessung dieses Wertes unter sinngemäßer Anwendung des § 21 Abs. 2 des Gehaltsgesetzes 1956
-ergibt.
-(3) Die Wohnnutzfläche gemäß Abs. 2 wird für
-- 1. Leiter einer Dienststelle mit 120 m2,
-- 2. zugeteiltes diplomatisches und konsularisches Personal mit 90 m2,
-- 3. technisches und administratives Personal mit 60 m2 und
-- 4. Hilfspersonal mit 40 m2
-bestimmt.
-(4) Die auf die Wohnung oder die sonstige Räumlichkeit entfallenden Anteile an den Betriebskosten, den öffentlichen Abgaben sowie an den Nebenkosten sind gemäß § 24b Abs. 5 des Gehaltsgesetzes 1956 und nach einer Bemessung nach Abs. 2 Z 2 in monatlichen Pauschalbeträgen festzusetzen.
-(5) Das Benützungsentgelt gemäß § 24 a Abs. 5 des Gehaltsgesetzes 1956 ist ebenfalls erst nach einer Bemessung nach Abs. 2 Z 2 vorzuschreiben.
+**Artikel IX**
+**(Anm.: aus BGBl. Nr. 288/1988, zu § 26 Abs. 3 und § 27 Abs. 4, BGBl. Nr. 54/1956)**
+Hat ein Beamter eine Abfertigung gemäß § 26 Abs. 3 des Gehaltsgesetzes 1956 in der vor dem 1. Juni 1988 geltenden Fassung in Anspruch genommen, so ist § 27 Abs. 4 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß der Beamte die Abfertigung insoweit zurückzuerstatten hat, als diese den Überweisungsbetrag übersteigt.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12161439","since":"1987-07-01"} -->
