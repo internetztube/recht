@@ -154,9 +154,10 @@ die Teilnehmer eines Systems sind und für die Erfüllung der finanziellen Verpf
 § 22. Jeder, der ein rechtliches Interesse daran hat, kann von einem Institut Auskunft über die Systeme verlangen, an denen es beteiligt ist, sowie über die wesentlichen Regeln für das Funktionieren dieser Systeme.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12057967","since":"1999-12-10"} -->
+<!-- {"label":"§ 23","id":"NOR40021102","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-§ 23. Dieses Bundesgesetz tritt am 10. Dezember 1999 in Kraft.
+§ 23. (1) Dieses Bundesgesetz tritt am 10. Dezember 1999 in Kraft.
+(2) § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12057968","since":"1999-12-10"} -->
