@@ -64,7 +64,7 @@ language_status: "official"
 § 3a. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12093438","since":"1997-01-01","amended_by":"BGBl. Nr. 600/1996"} -->
+<!-- {"label":"§ 4","id":"NOR12113207","since":"1997-04-23","amended_by":"BGBl. I Nr. 39/1997"} -->
 
 **ABSCHNITT II.**
 **Umfang der Versicherung.**
@@ -103,17 +103,12 @@ language_status: "official"
 - 1. einen Auftraggeber (Dienstgeber) im Rahmen seines Geschäftsbetriebes, seiner Gewerbeberechtigung, seiner berufsrechtlichen Befugnis (Unternehmen, Betrieb usw.) oder seines statutenmäßigen Wirkungsbereiches (Vereinsziel usw.), mit Ausnahme der bäuerlichen Nachbarschaftshilfe,
 - 2. eine Gebietskörperschaft oder eine sonstige juristische Person des öffentlichen Rechts bzw. die von ihnen verwalteten Betriebe, Anstalten, Stiftungen oder Fonds (im Rahmen einer Teilrechtsfähigkeit)
 verpflichten, ohne Dienstnehmer im Sinne des Abs. 2 zu sein, und aus dieser Tätigkeit ein Entgelt beziehen, sofern sie nicht bereits auf Grund dieser Tätigkeit der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz unterliegen bzw. unterliegen könnten (§ 2 Abs. 1 FSVG).
-(5) In der Kranken-, Unfall- und Pensionsversicherung sind auf Grund dieses Bundesgesetzes nach Maßgabe des § 5a auch Personen versichert, die infolge einer oder mehrerer vertraglichen Vereinbarungen dienstnehmerähnlich für einen Auftraggeber (Gebietskörperschaft) im Sinne des Abs. 4 Z 1 oder 2 gegen Entgelt beschäftigt sind, sofern sie nicht bereits auf Grund dieser Tätigkeit der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz unterliegen bzw. unterliegen könnten (§ 2 Abs. 1 FSVG). Die zur Beurteilung der Dienstnehmerähnlichkeit insbesondere zu prüfende Regelmäßigkeit der Beschäftigung ist jedenfalls dann anzunehmen, wenn
-- 1. mit diesem Auftraggeber (Gebietskörperschaft) innerhalb der letzten sechs vor dem Abschluß der Vereinbarung liegenden aufeinanderfolgenden Kalendermonate, wobei der Kalendermonat der Vereinbarung mitzuzählen ist, mehr als drei Vereinbarungen abgeschlossen wurden oder
-- 2. die mit dem Auftraggeber (Gebietskörperschaft) vereinbarte Tätigkeit sich über mehr als zwei Kalendermonate erstreckt.
-(6) Eine Pflichtversicherung gemäß Abs. 1 schließt für dieselbe Tätigkeit (Leistung) eine Pflichtversicherung gemäß Abs. 4 und 5, eine Pflichtversicherung gemäß Abs. 4 schließt für dieselbe Tätigkeit (Leistung) eine Pflichtversicherung gemäß Abs. 5 aus.
-(7) Ist ein Dienstnehmer (Auftragnehmer) im Sinne des Abs. 2, 4 oder 5 für mehrere rechtlich selbständige Dienstgeber (Auftraggeber) tätig
-- 1. die im Sinne des § 228 Abs. 3 des Handelsgesetzbuches verbunden oder diesen vergleichbar zu wirtschaftlichen Zwecken zusammengefaßt sind oder
-- 2. die Absprachen über die jeweilige Inanspruchnahme des Dienstnehmers (Auftragnehmers) zu einem gemeinsamen Zweck getroffen haben,
-so gelten diese für die Feststellung der Pflichtversicherung gemäß § 4 Abs. 4, 5 und § 5 Abs. 2 letzter Satz als ein einziger Dienstgeber (Auftraggeber).
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 39/1997)
+(6) Eine Pflichtversicherung gemäß Abs. 1 schließt für dieselbe Tätigkeit (Leistung) eine Pflichtversicherung gemäß Abs. 4 aus.
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12093439","since":"1997-01-01","amended_by":"BGBl. Nr. 600/1996"} -->
+<!-- {"label":"§ 5","id":"NOR12113208","since":"1997-04-23","amended_by":"BGBl. I Nr. 39/1997"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
@@ -141,14 +136,14 @@ so gelten diese für die Feststellung der Pflichtversicherung gemäß § 4 Abs. 
 - a) wenn sie für eine kürzere Zeit als für eine Woche vereinbart ist und dem Dienstnehmer für einen Arbeitstag im Durchschnitt ein Entgelt von höchstens 173 S (Anm. 1) gebührt,
 - b) wenn sie für mindestens eine Woche oder auf unbestimmte Zeit vereinbart ist und dem Dienstnehmer ohne Rücksicht auf die Zahl der Arbeitstage als wöchentliches Entgelt höchstens 520 S (Anm. 2) oder als monatliches Entgelt höchstens 2 261 S (Anm. 3) gebührt,
 - c) wenn das Entgelt nicht nach zeitlichen Abschnitten, sondern nach einem anderen Maßstab (Akkordlohn, Stücklohn, Leistungen Dritter) vereinbart ist und dem Dienstnehmer in einem Kalendermonat ein Entgelt von höchstens 2 261 S (Anm. 3) gebührt.
-Eine Beschäftigung, die in den in Betracht kommenden Zeitabschnitten ein die obigen Ansätze nicht übersteigendes Entgelt ergibt, weil infolge Arbeitsmangels im Betrieb die sonst übliche Zahl von Arbeitsstunden nicht erreicht wird (Kurzarbeit), gilt nicht als geringfügig; ferner gilt eine Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, nicht als geringfügig, außer für die Dauer der Beschäftigungsverbote gemäß den §§ 3 und 5 des Mutterschutzgesetzes, BGBl. Nr. 221/1979, und eines Karenzurlaubes gemäß den §§ 15, 15a, 15b und 15d des Mutterschutzgesetzes und den §§ 2, 5 und 9 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989, bei Anspruch auf Wochengeld bzw. auf Karenzurlaubsgeld gemäß den §§ 26 und 26a des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609. Als geringfügig gilt ferner nicht eine auf unbestimmte Zeit vereinbarte Beschäftigung, wenn das daraus gebührende Entgelt nur deshalb nicht mehr als 2 261 S (Anm. 3) in einem Monat oder 520 S (Anm. 2) in einer Woche beträgt, weil die Beschäftigung im Laufe des betreffenden Monats oder der betreffenden Woche begonnen hat, geendet hat oder unterbrochen wurde. An die Stelle dieser Beträge treten ab Beginn eines jeden Beitragsjahres (§ 242 Abs. 6) die unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge. Weiters gelten Beschäftigungen nicht als geringfügig, wenn in einem Kalendermonat die Summe der Entgelte aus einem Dienstverhältnis gemäß § 4 Abs. 2 und Vereinbarungen gemäß § 4 Abs. 4 und 5 zu ein und demselben Auftraggeber (Dienstgeber) den Betrag gemäß § 5 Abs. 2 lit. c übersteigt.
+Eine Beschäftigung, die in den in Betracht kommenden Zeitabschnitten ein die obigen Ansätze nicht übersteigendes Entgelt ergibt, weil infolge Arbeitsmangels im Betrieb die sonst übliche Zahl von Arbeitsstunden nicht erreicht wird (Kurzarbeit), gilt nicht als geringfügig; ferner gilt eine Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, nicht als geringfügig, außer für die Dauer der Beschäftigungsverbote gemäß den §§ 3 und 5 des Mutterschutzgesetzes, BGBl. Nr. 221/1979, und eines Karenzurlaubes gemäß den §§ 15, 15a, 15b und 15d des Mutterschutzgesetzes und den §§ 2, 5 und 9 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989, bei Anspruch auf Wochengeld bzw. auf Karenzurlaubsgeld gemäß den §§ 26 und 26a des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609. Als geringfügig gilt ferner nicht eine auf unbestimmte Zeit vereinbarte Beschäftigung, wenn das daraus gebührende Entgelt nur deshalb nicht mehr als 2 261 S (Anm. 3) in einem Monat oder 520 S (Anm. 2) in einer Woche beträgt, weil die Beschäftigung im Laufe des betreffenden Monats oder der betreffenden Woche begonnen hat, geendet hat oder unterbrochen wurde. An die Stelle dieser Beträge treten ab Beginn eines jeden Beitragsjahres (§ 242 Abs. 6) die unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
 (_______________
 Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 287 S
 Anm. 2: für 1997: 859 S
 Anm. 3: für 1997: 3 740 S)
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR12093440","since":"1997-01-01","amended_by":"BGBl. Nr. 600/1996"} -->
+<!-- {"label":"§ 5a","id":"NOR12113209","since":"1997-04-23"} -->
 
 **Versicherungsgrenze für die gemäß § 4 Abs. 4 und 5 Versicherten**
 § 5a. (1) Eine Versicherung gemäß § 4 Abs. 4 oder 5 tritt nur dann ein, wenn der Teil des auf einen Kalendermonat entfallenden vereinbarten Entgeltes, der sich aus der Teilung des gesamten vereinbarten Entgeltes durch die Anzahl der für die Tätigkeit (Erbringung der Leistung) vereinbarten Kalendermonate ergibt (monatliches Entgelt), den Betrag von 7 000 S übersteigt. Dabei sind auch Kalendermonate, die nur zum Teil von der vereinbarten Tätigkeit (Leistung) ausgefüllt werden, als volle Kalendermonate zu zählen.
@@ -237,7 +232,7 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 § 9. Das Bundesministerium für soziale Verwaltung kann nach Anhörung der in Betracht kommenden Interessenvertretungen und des Hauptverbandes (§ 31) Gruppen von Personen, die keinem Erwerbe nachgehen oder als Grenzgänger in einem benachbarten Staat unselbständig erwerbstätig sind und einer gesetzlichen Pflichtversicherung für den Fall der Krankheit nicht unterliegen, aber eines Versicherungsschutzes bedürfen, durch Verordnung in die Krankenversicherung nach diesem Bundesgesetz einbeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12093445","since":"1996-08-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 10","id":"NOR12113531","since":"1997-04-23","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Beginn der Pflichtversicherung.**
 § 10. (1) Die Pflichtversicherung der Dienstnehmer, ferner der gemäß § 4 Abs. 1 Z 9, 10, 11 und 13 Pflichtversicherten, der gemäß § 4 Abs. 1 Z. 3 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen, der in einem Lehr- oder Ausbildungsverhältnis stehenden Personen, der Personen, denen eine Leistung der beruflichen Ausbildung gewährt wird, sowie der Heimarbeiter und der diesen gleichgestellten Personen beginnt unabhängig von der Erstattung einer Anmeldung mit dem Tag des Beginnes der Beschäftigung bzw. des Lehr- oder Ausbildungsverhältnisses. Für das Ausscheiden aus einem öffentlich-rechtlichen Dienstverhältnis, ohne daß dem Ausgeschiedenen ein Ruhegenuß und seinen Hinterbliebenen ein Versorgungsgenuß aus dem Dienstverhältnis zusteht, gilt hinsichtlich des Beginnes der Pflichtversicherung nach diesem Bundesgesetz die Bestimmung des § 11 Abs. 5 entsprechend.
@@ -249,7 +244,7 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 (7) Wurde ein Antrag auf Zuerkennung einer Pension gestellt, deren Bezug die Krankenversicherung nach § 8 Abs. 1 Z. 1 lit. a, b oder d begründet, so hat der in Betracht kommende Pensionsversicherungsträger bzw. Träger der zusätzlichen Pensionsversicherung zu prüfen, ob die Zuerkennung der Pension wahrscheinlich ist. Trifft dies zu, so hat er eine Bescheinigung darüber auszustellen, daß die Krankenversicherung vorläufig mit dem Tage des voraussichtlichen Pensionsanfalles beginnt. Eine solche Bescheinigung ist mit der gleichen Rechtswirkung und unter der gleichen Voraussetzung auch auszustellen, wenn der Pensionswerber ein Verfahren in Sozialrechtssachen anhängig gemacht hat. Die Bescheinigung ist sowohl dem Antragsteller als auch dem zuständigen Träger der Krankenversicherung zuzustellen. Die Ausstellung oder die Ablehnung der Bescheinigung kann durch ein Rechtsmittel nicht angefochten werden.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR12093446","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 10a","id":"NOR12113211","since":"1997-04-23"} -->
 
 § 10a. Die im § 4 Abs. 4 und 5 genannten Personen gelten von der Aufnahme der versicherungspflichtigen Tätigkeit (§ 10 Abs. 2) an bis zum Ende der Pflichtversicherung (§ 12 Abs. 1) – unabhängig von der Verteilung der Arbeitsleistung – als durchgehend versichert.
 
@@ -862,7 +857,7 @@ längstens binnen 14 Tagen wahrheitsgemäß Auskunft über alle für das Versich
 Die §§ 111 bis 113 sind anzuwenden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12093491","since":"1996-11-01","amended_by":"BGBl. Nr. 764/1996"} -->
+<!-- {"label":"§ 44","id":"NOR40261758","since":"1997-04-23","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **ABSCHNITT V.**
 **Mittel der Sozialversicherung.**
@@ -896,7 +891,7 @@ Anm. 2: für 1996: 226 S
 für 1997: 235 S)
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR12093492","since":"1996-07-01","amended_by":"BGBl. Nr. 600/1996"} -->
+<!-- {"label":"§ 44a","id":"NOR12113530","since":"1997-04-23","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Vorläufige und endgültige allgemeine Beitragsgrundlage für die nach § 4 Abs. 4 und 5 Versicherten**
 § 44a. (1) Für die nach § 4 Abs. 4 oder 5 versicherten Personen ist dann, wenn zum Zeitpunkt des Vertragsabschlusses
@@ -907,7 +902,7 @@ noch nicht feststeht, als vorläufige allgemeine Beitragsgrundlage der Betrag ge
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. Nr. 600/1996)
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12093493","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 45","id":"NOR12113450","since":"1997-04-23","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Höchstbeitragsgrundlage**
 § 45. (1) Die allgemeine Beitragsgrundlage, die im Durchschnitt des Beitragszeitraumes oder des Teiles des Beitragszeitraumes, in dem Beitragspflicht bestanden hat, auf den Kalendertag entfällt, darf die Höchstbeitragsgrundlage nicht überschreiten. Als Höchstbeitragsgrundlage gilt der gemäß § 108 Abs. 1 und 3 festgestellte Betrag. Umfaßt der Beitragszeitraum einen Kalendermonat und hat für den ganzen Kalendermonat Beitragspflicht bestanden, so ist bei der Anwendung der Höchstbeitragsgrundlage der Beitragszeitraum jedenfalls mit 30 Tagen anzusetzen.
@@ -982,7 +977,7 @@ der Höchstbeitragsgrundlage nach Abs. 1.
 § 50. Für die Bewertung der Sachbezüge gilt die Bewertung für Zwecke der Lohnsteuer.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12093499","since":"1997-01-01","amended_by":"BGBl. Nr. 600/1996"} -->
+<!-- {"label":"§ 51","id":"NOR12113532","since":"1997-04-23","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Allgemeine Beiträge für Vollversicherte.**
 § 51. (1) Für vollversicherte Dienstnehmer (Lehrlinge) sowie für die gemäß § 4 Abs. 1 Z 3, 8 und 10 und Abs. 4 und 5 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen ist, sofern im folgenden nichts anderes bestimmt wird, als allgemeiner Beitrag zu leisten:
@@ -1064,11 +1059,11 @@ der allgemeinen Beitragsgrundlage.
 (5) Der Zusatzbeitrag nach § 51a und § 51b ist unter Bedachtnahme auf Abs. 1, 2 und 4 auch von den Sonderzahlungen zu leisten.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12093505","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 55","id":"NOR12113214","since":"1997-04-23","amended_by":"BGBl. I Nr. 39/1997"} -->
 
 **Dauer der Beitragspflicht.**
 § 55. (1) Die allgemeinen Beiträge sind, sofern im folgenden nichts anderes bestimmt wird, für die Dauer der Versicherung zu entrichten.
-(2) Für Pflichtversicherte gemäß § 4 Abs. 4 und 5 sind die allgemeinen Beiträge jedenfalls für Kalendermonate, in denen eine versicherungspflichtige Tätigkeit ausgeübt wurde, zu entrichten.
+(2) Für Pflichtversicherte gemäß § 4 Abs. 4 sind die allgemeinen Beiträge jedenfalls für Kalendermonate, in denen eine versicherungspflichtige Tätigkeit ausgeübt wurde, zu entrichten.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12093506","since":"1968-01-01"} -->
@@ -1767,7 +1762,7 @@ Als Erwerbseinkommen auf Grund einer Erwerbstätigkeit gelten auch die im § 23 
 (9) Anpassung fester Beträge: Sind nach den Bestimmungen dieses Bundesgesetzes feste Beträge mit der Aufwertungszahl beziehungsweise mit dem Anpassungsfaktor zu vervielfachen, ist diese Vervielfachung mit Wirksamkeit ab 1. Jänner eines jeden Jahres in der Weise vorzunehmen, daß der Vervielfachung mit der Aufwertungszahl beziehungsweise mit dem Anpassungsfaktor der am 31. Dezember des vorangegangenen Jahres in Geltung gestandene Betrag zugrunde zu legen ist. Die vervielfachten Beträge sind auf volle Schilling zu runden.
 
 ## § 108a
-<!-- {"label":"§ 108a","id":"NOR12093575","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 108a","id":"NOR12113472","since":"1997-04-23","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **2. Unterabschnitt: Durchführung**
 **Aufwertungszahl**
@@ -2339,7 +2334,7 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 45 S)
 (9) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Heilbehelfen erwachsen, gilt § 135 Abs. 4 und 5 entsprechend.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR12093622","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 138","id":"NOR40262247","since":"1997-04-23","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **3. UNTERABSCHNITT.**
 **Krankengeld.**
@@ -6439,7 +6434,7 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 § 459c. Die zur Durchführung der im § 264 Abs. 5 genannten Rechtsvorschriften zuständigen Stellen gelten für Zwecke der Ermittlung der Höhe der Witwen(Witwer)pension als Versicherungsträger im Sinne des § 321.
 
 ## § 459d
-<!-- {"label":"§ 459d","id":"NOR12094034","since":"1997-01-01"} -->
+<!-- {"label":"§ 459d","id":"NOR40071040","since":"2006-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
 
 **Mitwirkung der Abgabenbehörden des Bundes für Zwecke der Feststellung der Pflichtversicherung**
 § 459d. (1) Die Abgabenbehörden des Bundes haben den Trägern der Sozialversicherung den Inhalt der Mitteilungen gemäß § 109a Abs. 5 des Einkommensteuergesetzes 1988 nach Maßgabe des Abs. 3 zu übermitteln.
