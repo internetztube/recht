@@ -389,6 +389,18 @@ Voraussetzung für die Durchführung der mündlichen Verhandlung
 und der Hauptverhandlung.
 § 55. Im Strafverfahren wegen Hinterziehung oder wegen fahrlässiger Verkürzung von veranlagten Abgaben vom Einkommen oder vom Vermögen, von Gewerbesteuer (mit Ausnahme der Lohnsummensteuer), von Umsatzsteuer oder von Abgabe von alkoholischen Getränken darf, soweit es sich um ein verwaltungsbehördliches Finanzstrafverfahren handelt, die mündliche Verhandlung, soweit es sich um ein gerichtliches Finanzstrafverfahren handelt, die Hauptverhandlung erst durchgeführt werden, wenn das Ergebnis der rechtskräftigen endgültigen Abgabenfestsetzung für den Zeitraum vorliegt, den die strafbare Tat betrifft.
 
+## Art. 1 § 56
+<!-- {"label":"Art. 1 § 56","id":"NOR12043087","since":"1983-03-01","amended_by":"BGBl. Nr. 201/1982"} -->
+
+ZWEITER UNTERABSCHNITT.
+Verwaltungsbehördliches Finanzstrafverfahren.
+I. Hauptstück.
+Allgemeine Bestimmungen.
+§ 56. (1) Eine Bestrafung wegen eines Finanzvergehens, ein Verfall im selbständigen Verfahren (§ 18) und eine Inanspruchnahme aus der Haftung gemäß § 28 dürfen nur auf Grund eines nach den folgenden Vorschriften durchgeführten Verfahrens erfolgen.
+(2) Für Anbringen, Niederschriften, Aktenvermerke, Vorladungen, Erledigungen, Fristen sowie Zwangs- und Ordnungsstrafen gelten, soweit dieses Bundesgesetz nicht anderes bestimmt, die Bestimmungen des 3. Abschnittes der Bundesabgabenordnung sinngemäß.
+(3) Für Zustellungen gelten das Zustellgesetz, BGBl. Nr. 200/1982, und sinngemäß die Bestimmungen des 3. Abschnittes der Bundesabgabenordnung. Zustellungen in Verfahren nach den §§ 147 und 148 können auch durch öffentliche Bekanntmachung nach § 25 des Zustellgesetzes erfolgen.
+(4) Zwangs- und Ordnungsstrafen fließen dem Bund zu.
+
 ## Art. 1 § 60
 <!-- {"label":"Art. 1 § 60","id":"NOR12043091","since":"1976-01-01","amended_by":"BGBl. Nr. 335/1975"} -->
 
