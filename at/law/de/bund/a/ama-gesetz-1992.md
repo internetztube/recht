@@ -12,6 +12,11 @@ language_status: "official"
 
 # AMA-Gesetz 1992
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12078574","since":"1993-01-01"} -->
+
+§ 1. (Verfassungsbestimmung) Die Erlassung und Aufhebung von Vorschriften, wie sie im vorliegenden Bundesgesetz enthalten sind, sowie deren Vollziehung sind auch in den Belangen Bundessache, hinsichtlich derer das B-VG etwas anderes vorsieht. Soweit durch Bundesgesetz oder durch Verordnungen, die auf Grund von Bundesgesetzen erlassen werden, Aufgaben an die Agrarmarkt Austria (AMA) übertragen werden, können diese Angelegenheiten von der AMA unmittelbar als Bundesbehörde versehen werden.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12078578","since":"1992-07-01"} -->
 
