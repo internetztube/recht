@@ -26,6 +26,32 @@ language_status: "official"
 **Zweck der Einstufungsprüfung**
 § 2. Die Einstufungsprüfung dient der Feststellung, ob die Vorbildung des Aufnahmsbewerbers für die angestrebte Schulstufe ausreicht.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12120232","since":"1992-09-01","amended_by":"BGBl. Nr. 502/1992"} -->
+
+**Zeitpunkt der Einstufungsprüfung**
+§ 3. Der Prüfungstermin oder die Termine der einzelnen Teilprüfungen über Prüfungsgebiete sind vom Schulleiter unter Bedachtnahme auf die einem Aufnahmsbewerber hinsichtlich der angestrebten Schulstufe zumutbare Leistungsfähigkeit sowie unter Bedachtnahme auf eine allenfalls gemäß § 4 Abs. 6 vom unterrichtenden Lehrer zu treffende Feststellung festzusetzen. Bis zur erfolgreichen Ablegung der Einstufungsprüfung oder deren Entfall auf Grund von Feststellungen gemäß § 4 Abs. 6 ist eine Aufnahme nur als außerordentlicher Schüler zulässig.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12120233","since":"1992-09-01","amended_by":"BGBl. Nr. 502/1992"} -->
+
+**Umfang der Einstufungsprüfung**
+§ 4. (1) Die Einstufungsprüfung ist in folgenden Prüfungsgebieten abzulegen:
+- a) in Politischer Bildung,
+- b) im Betriebswirtschaftlichen Unterricht,
+- c) im Fachunterricht, ausgenommen die praktischen Unterrichtsgegenstände.
+Die Prüfung ist in jedem der angeführten Prüfungsgebiete mündlich abzulegen, wobei die Einbeziehung kurzer schriftlicher und (oder) graphischer Aufgaben zulässig ist.
+(2) Die Einstufungsprüfung hat in den einzelnen Prüfungsgebieten Aufgaben zu umfassen, die der Feststellung dienen, ob der Aufnahmsbewerber über die zur erfolgreichen Teilnahme am Unterricht der angestrebten Schulstufe erforderlichen Kenntnisse im Hinblick auf die Aufgabe der Berufsschule sowie die im Lehrplan für den betreffenden Lehrberuf festgelegten Bildungs- und Lehraufgaben, Lehrstoffe und Stundenausmaße der einzelnen Pflichtgegenstände verfügt.
+(3) Von der Überprüfung im Rahmen der Einstufungsprüfung ausgenommen sind
+- a) Kenntnisse, die sich der Aufnahmsbewerber durch einen mit Erfolg besuchten Unterricht erworben hat, der gemäß der Verordnung BGBl. Nr. 477/1976 über die Gleichwertigkeit eines Unterrichtes mit dem Berufsschulunterricht dem Berufsschulunterricht in den im Abs. 1 angeführten Prüfungsgebieten gleichwertig ist und
+- b) durch Zeugnisse von öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen nachgewiesene Kenntnisse und Fertigkeiten, die zumindest annähernd jenen entsprechen, die in den der angestrebten Schulstufe vorangegangenen Stufen vermittelt wurden.
+(4) Die Feststellung, ob der Aufnahmsbewerber über Kenntnisse und Fertigkeiten im Sinne des Abs. 3 lit. b verfügt, sind die Aufgabe der Berufsschule sowie die im Lehrplan für den betreffenden Lehrberuf festgelegten Bildungs- und Lehraufgaben, Lehrstoffe und Stundenausmaße der einzelnen durch die im Abs. 1 angeführten Prüfungsgebiete jeweils erfaßten Pflichtgegenstände zugrundezulegen, jeweils unter Vergleich mit der Aufgabe der bisher besuchten Schulart sowie der vorgenannten, im Lehrplan der bisher besuchten Schulart oder Form oder Fachrichtung festgelegten Gesichtspunkte. Diese Feststellung obliegt dem Schulleiter.
+(5) Bei kürzerer Dauer des Lehrverhältnisses gemäß § 13 Abs. 2 des Berufsausbildungsgesetzes ist eine Einstufungsprüfung nur abzulegen
+- a) in den Fällen der Anrechnung einer in demselben Lehrberuf zurückgelegten Lehrzeit (§ 13 Abs. 2 lit. a), wenn der Aufnahmsbewerber die Berufsschule oder eine einschlägige Fachschule nicht oder nicht in ausreichendem Ausmaß besucht hat;
+- b) in den Fällen der Anrechnung einer in einem verwandten Lehrberuf zurückgelegten Lehrzeit (§ 13 Abs. 2 lit. b und c), wenn der Aufnahmsbewerber die Berufsschule oder eine einschlägige Fachschule nicht oder nicht in ausreichendem Ausmaß besucht hat und unter der Voraussetzung, daß die betreffenden verwandten Lehrberufe in eigenen Fachklassen geführt werden;
+- c) in den Fällen der Anrechnung einer in der Land- und Forstwirtschaft zurückgelegten Lehrzeit (§ 13 Abs. 2 lit. d), wenn der Aufnahmsbewerber die land- und forstwirtschaftliche Berufsschule oder eine einschlägige land- und forstwirtschaftliche Fachschule nicht oder nicht in ausreichendem Ausmaß besucht hat.
+(6) Die Einstufungsprüfung kann insoweit entfallen, als der Schüler durch die Mitarbeit im Unterricht sowie durch in die Unterrichtsarbeit sonst eingeordnete Leistungsfeststellungen gemäß § 18 Abs. 1 des Schulunterrichtsgesetzes zu erkennen gibt, daß er das Bildungsziel des betreffenden Pflichtgegenstandes in den vorangegangenen Schulstufen in den wesentlichen Bereichen überwiegend erfüllt. Die diesbezügliche Feststellung trifft der den jeweiligen Pflichtgegenstand unterrichtende Lehrer; sie ist dem Schüler unverzüglich bekanntzugeben.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12120234","since":"1976-09-08"} -->
 
@@ -62,6 +88,15 @@ language_status: "official"
 § 9. (1) Die Leistungen des Prüfungskandidaten bei der Einstufungsprüfung sind in jedem Prüfungsgebiet vom Prüfer zu beurteilen (Einzelbeurteilungen). Grundlage der Beurteilungen der Leistungen ist die vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesene Kenntnis des Prüfungsgebietes. Im übrigen finden die Bestimmungen des § 11 Abs. 2, 6 und 7, des § 12 Abs. 1 Z 4 und des § 14 der Verordnung, BGBl. Nr. 371/1974, über die Leistungsbeurteilung in Pflichtschulen sowie mittleren und höheren Schulen Anwendung.
 (2) Die Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist mit „bestanden“ oder „nicht bestanden“ festzusetzen. Die Einstufungsprüfung ist „bestanden“, wenn keine der Einzelbeurteilungen (Abs. 1) mit „Nicht genügend“ festgesetzt wird. Die Einstufungsprüfung ist „nicht bestanden“, wenn auch nur eine Einzelbeurteilung mit „Nicht genügend“ festgesetzt wird.
 (3) Die Einzelbeurteilungen (Abs. 1) und die Gesamtbeurteilung (Abs. 2) sind in das Prüfungsprotokoll aufzunehmen. Das Prüfungsprotokoll ist vom Schulleiter und von den Prüfern zu unterfertigen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12120239","since":"1992-09-01","amended_by":"BGBl. Nr. 502/1992"} -->
+
+**Wiederholung der Einstufungsprüfung**
+§ 10. (1) Eine einmalige Wiederholung der Einstufungsprüfung oder von Teilprüfungen über Prüfungsgebiete ist zulässig.
+(2) Der Wiederholungsprüfungstermin oder der Termin der Wiederholung von einzelnen Teilprüfungen über ein Prüfungsgebiet ist vom Schulleiter unter Bedachtnahme auf die zumutbare Leistungsfähigkeit des Aufnahmsbewerbers innerhalb einer Frist von zwei Monaten (an lehrgangsmäßigen und saisonmäßigen Berufsschulen zwei Wochen), gerechnet vom Zeitpunkt der nicht bestandenen Prüfung oder Teilprüfung über ein Prüfungsgebiet, festzusetzen.
+(3) Die Wiederholung der Einstufungsprüfung ist im gleichen Umfang wie die ursprüngliche Prüfung durchzuführen. § 4 Abs. 1 bis 5 und die §§ 5 bis 9 sind anzuwenden. Positiv beurteilte Teilprüfungen über Prüfungsgebiete sind nicht zu wiederholen. Bei der Beurteilung der Wiederholung der Einstufungsprüfung oder einer Teilprüfung über ein Prüfungsgebiet sind vorangegangene Teilbeurteilungen mit „Nicht genügend“ nicht zu berücksichtigen.
+(4) Hat der Prüfungskandidat die Einstufungsprüfung oder die Wiederholung der Einstufungsprüfung für die angestrebte Schulstufe nicht bestanden, so ist er berechtigt, die Prüfung für eine niedrigere Stufe abzulegen. Hiebei sind dem Prüfungskandidaten im Rahmen der ersten Einstufungsprüfung oder im Rahmen der Wiederholung der Einstufungsprüfung nicht mit „Nicht genügend“ festgesetzte Einzelbeurteilungen anzurechnen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12120240","since":"1976-09-08"} -->
