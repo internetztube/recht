@@ -42,9 +42,16 @@ language_status: "official"
   - 14. a) die Arbeiter des Bundes, die der Österreichischen Salinen Aktiengesellschaft zur Dienstleistung zugewiesen sind und
   - b) Personen, die Anspruch auf eine Pensionsleistung nach der Salinenarbeiter-Pensionsordnung 1967, BGBl. Nr. 5/1968, haben;
 - 15. Mitglieder der Vollzugskommissionen nach § 18 des Strafvollzugsgesetzes, BGBl. Nr. 144/1969;
-- 16. der Amtsführende Präsident eines Landesschulrates oder des Stadtschulrates für Wien.
-(2) Die Unfallversicherung erstreckt sich bei den in Abs. 1 Z. 1 bis 5 genannten Personen auf ihr Dienstverhältnis zu den dort bezeichneten Dienstgebern, bei den in Abs. 1 Z. 6, 8 bis 11, 13 und 15 bezeichneten Personen auf die Tätigkeiten, die sie auf Grund der dort bezeichneten Funktionen ausüben und bei den in Abs. 1 Z. 14 lit. a genannten Personen auf ihre Dienstleistung bei dem dort bezeichneten Betrieb.
-(3) Durch das Ruhen der in Abs. 1 Z. 7 und 14 lit. b angeführten Pensionsleistungen wird die Versicherung in der Krankenversicherung nicht berührt.
+- 16. der Amtsführende Präsident eines Landesschulrates oder des Stadtschulrates für Wien;
+- 17. Bedienstete des Bundes,
+  - a) deren Dienstverhältnis gemäß dem Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, nach Ablauf des 31. Dezember 1998 begründet wird, oder
+  - b) auf deren öffentlich-rechtliches Dienstverhältnis gemäß § 136b Abs. 4 BDG 1979 die für Vertragsbedienstete des Bundes geltenden besoldungs- und sozialversicherungsrechtlichen Vorschriften anzuwenden sind;
+- 18. Personen, die auf Grund eines Dienstverhältnisses gemäß Z 17
+  - a) eine Pension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, beziehen oder
+  - b) Übergangsgeld gemäß § 306 ASVG beziehen, wenn die Pension gemäß § 86 Abs. 3 Z 2 letzter Satz ASVG nicht angefallen ist und sie nicht gemäß § 4 Abs. 1 Z 8 ASVG versichert sind,
+solange sie ihren Wohnsitz im Inland haben.
+(2) Die Unfallversicherung erstreckt sich bei den in Abs. 1 Z 1 bis 5 und 17 genannten Personen auf ihr Dienstverhältnis zu den dort bezeichneten Dienstgebern, bei den in Abs. 1 Z. 6, 8 bis 11, 13 und 15 bezeichneten Personen auf die Tätigkeiten, die sie auf Grund der dort bezeichneten Funktionen ausüben und bei den in Abs. 1 Z. 14 lit. a genannten Personen auf ihre Dienstleistung bei dem dort bezeichneten Betrieb.
+(3) Durch das Ruhen der in Abs. 1 Z 7, 14 lit. b und 18 angeführten Pensionsleistungen bzw. durch das Ruhen des Übergangsgeldes gemäß Abs. 1 Z 18 lit. b wird die Versicherung in der Krankenversicherung nicht berührt.
 (4) Der Wohnsitz in Grenzorten der benachbarten Staaten ist dem Wohnsitz im Inland gleichzuhalten. Als Grenzort gilt ein im Ausland gelegener Ort, wenn die Ortsgrenze von der österreichischen Staatsgrenze nicht mehr als zehn Kilometer in der Luftlinie entfernt ist.
 
 ## § 2
@@ -88,7 +95,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 § 3. Von der Unfallversicherung sind ausgenommen:
 - 1. Dienstnehmer, die auf Grund der die Unfallversicherung nach diesem Bundesgesetz begründenden Beschäftigung der Pflichtversicherung in der Unfallversicherung nach dem Allgemeinen Sozialversicherungsgesetz unterliegen, für die Dauer dieser Versicherung;
 - 2. Personen, denen bei einem Dienstunfall oder einer Berufskrankheit Anspruch auf Leistungen zusteht, die den Leistungen der Unfallversicherung nach diesem Bundesgesetz mindestens gleichwertig sind, sofern dieser Anspruch auf einem der in § 1 bezeichneten Dienstverhältnisse oder auf einer der dort bezeichneten Funktionen beruht. Die Gleichwertigkeit ist als gegeben anzunehmen, wenn die Leistungsansprüche auf einer landesgesetzlichen Regelung über Unfallfürsorge beruhen. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind.
-- 3. Personen, die Anspruch auf eine Pensionsleistung der in § 1 Abs. 1 Z. 7, 12 oder 14 lit. b bezeichneten Art haben, es sei denn, daß sie gleichzeitig eine der in § 1 Abs. 1 Z. 8 bis 11 angeführten Funktionen ausüben; sowie die im § 2 Abs. 1 Z 8 bezeichneten Personen.
+- 3. Personen, die Anspruch auf eine Pensionsleistung bzw. auf Übergangsgeld der in § 1 Abs. 1 Z. 7, 12, 14 lit. b oder 18 bezeichneten Art haben, es sei denn, daß sie gleichzeitig eine der in § 1 Abs. 1 Z. 8 bis 11 angeführten Funktionen ausüben; sowie die im § 2 Abs. 1 Z 8 bezeichneten Personen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12095344","since":"1996-08-01","amended_by":"BGBl. Nr. 414/1996"} -->
@@ -101,9 +108,9 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 
 **Beginn der Versicherung**
 § 5. (1) Die Versicherung beginnt, unabhängig von der Erstattung der Anmeldung,
-- 1. bei den in § 1 Abs. 1 Z. 1 bis 4 genannten Versicherten, sofern sich nach Abs. 2 nichts anderes ergibt, mit dem Tag der Aufnahme in das Dienstverhältnis, bei den in § 1 Abs. 1 Z. 14 lit. a genannten Versicherten mit dem Tag der Zuweisung zur Dienstleistung bei dem dort bezeichneten Betrieb;
+- 1. bei den in § 1 Abs. 1 Z 1 bis 4 und 17 genannten Versicherten, sofern sich nach Abs. 2 nichts anderes ergibt, mit dem Tag der Aufnahme in das Dienstverhältnis, bei den in § 1 Abs. 1 Z. 14 lit. a genannten Versicherten mit dem Tag der Zuweisung zur Dienstleistung bei dem dort bezeichneten Betrieb;
 - 2. bei den in § 1 Abs. 1 Z. 5 genannten Versicherten mit dem Tage des Eintrittes der Unkündbarkeit;
-- 3. bei den in § 1 Abs. 1 Z. 7, 12 und 14 lit. b genannten Versicherten mit dem Tag des Entstehens des Anspruches auf die dort bezeichneten Pensionsleistungen;
+- 3. bei den in § 1 Abs. 1 Z. 7, 12, 14 lit. b und 18 genannten Versicherten mit dem Tag des Entstehens des Anspruches auf die dort bezeichneten Pensionsleistungen bzw. auf Übergangsgeld;
 - 4. bei den in § 1 Abs. 1 Z 6, 8 bis 11, 13, 15 und 16 genannten Versicherten mit dem Tag der Wirksamkeit der Bestellung;
 - 5. bei den nach § 4 durch Verordnung einbezogenen Versicherten mit dem Tag der Aufnahme in das Dienstverhältnis beziehungsweise mit dem Tag des Entstehens des Anspruches auf Ruhe(Versorgungs)bezug, frühestens mit dem Tag des Wirksamkeitsbeginnes der Verordnung.
 (2) Die Aufnahme in ein öffentlich-rechtliches Dienstverhältnis im Anschluß an eine Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz wird hinsichtlich der Kranken- und Unfallversicherung mit dem Tag des Dienstantrittes wirksam.
@@ -128,7 +135,10 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 § 7. (1) Die Versicherung wird für die Zeit eines Urlaubes gegen Einstellung der Bezüge (Karenzurlaub) unterbrochen.
 (2) Die Unterbrechung der Krankenversicherung tritt nicht ein,
 - 1. sofern der Urlaub die Dauer eines Monates nicht überschreitet;
-- 2. während der Dauer des Bezuges von Karenzurlaubsgeld nach den Bestimmungen des Bundesgesetzes BGBl. Nr. 395/1974 oder gleichartigen Bestimmungen und eines anschließenden Karenzurlaubes bis zur Vollendung des zweiten Lebensjahres des Kindes;
+- 2. während der Dauer des Bezuges
+  - a) von Karenzurlaubsgeld nach den Bestimmungen des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, oder einer gleichartigen landesgesetzlichen Regelung oder
+  - b) von Karenzgeld nach dem Karenzgeldgesetz, BGBl. I Nr. 47/1997,
+und eines anschließenden Karenzurlaubes bis zur Vollendung des zweiten Lebensjahres des Kindes;
 - 3. wenn der Versicherte die Aufrechterhaltung der Krankenversicherung innerhalb von sechs Wochen ab dem Zeitpunkt beantragt, ab dem sonst die Unterbrechung eintreten würde.
 
 ## § 8
@@ -185,18 +195,19 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 
 **Dienstgeber**
 § 13. (1) Als Dienstgeber im Sinne dieses Bundesgesetzes gilt
-- 1. bei den in § 1 Abs. 1 Z. 1 genannten Versicherten die Körperschaft, die den Bediensteten angestellt hat;
+- 1. bei den in § 1 Abs. 1 Z 1 und 17 genannten Versicherten die Körperschaft, die den Bediensteten angestellt hat;
 - 2. bei den in § 1 Abs. 1 Z. 2, 4 und 5 genannten Versicherten die Einrichtung, die mit dem Versicherten den Dienstvertrag abgeschlossen hat, bei den in § 1 Abs. 1 Z. 14 lit. a genannten Versicherten die Österreichische Salinen Aktiengesellschaft;
 - 3. bei den in § 1 Abs. 1 Z. 3 genannten Versicherten der Bund;
 - 4. bei den in § 1 Abs. 1 Z. 7, 12 und 14 lit. b genannten Versicherten die Körperschaft beziehungsweise die Einrichtung, die die dort bezeichneten Pensionsleistungen gewährt;
-- 5. bei den nach § 4 durch Verordnung einbezogenen Versicherten die Einrichtung, die mit dem Versicherten den Dienstvertrag abgeschlossen hat, beziehungsweise die Einrichtung, die den Ruhe(Versorgungs)bezug gewährt.
+- 5. bei den nach § 4 durch Verordnung einbezogenen Versicherten die Einrichtung, die mit dem Versicherten den Dienstvertrag abgeschlossen hat, beziehungsweise die Einrichtung, die den Ruhe(Versorgungs)bezug gewährt;
+- 6. bei den im § 1 Abs. 1 Z 18 genannten Versicherten der die jeweilige Pension auszahlende Versicherungsträger.
 (2) Die dem Dienstgeber obliegenden Pflichten hat bezüglich der in § 1 Abs. 1 Z 8, 9, 10 lit. a, 11, 15 und 16 genannten Versicherten der Bund bzw. das Land, dessen Landtag, Landesregierung oder Landes(Stadt)schulrat der Versicherte angehört, bezüglich der in § 1 Abs. 1 Z. 10 lit. b genannten Versicherten die Gemeinde, deren Gemeindevertretung der Versicherte angehört bzw. in der er als Ortsvorsteher (Ortsvertreter) tätig ist, und bezüglich der in § 1 Abs. 1 Z. 13 genannten Versicherten die in Betracht kommende Dienststelle für Bewährungshilfe bzw. die in Betracht kommende private Vereinigung, der die Führung der Bewährungshilfe übertragen ist, zu erfüllen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12116999","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
 **Meldung über die Bezieher von Pensionsleistungen**
-§ 14. Die Dienstgeber (§ 13) haben die für den Beginn und das Ende der Krankenversicherung gemäß § 1 Abs. 1 Z. 7, 12 und 14 lit. b maßgebenden Umstände sowie jede für diese Versicherung bedeutsame Änderung unverzüglich der Versicherungsanstalt bekanntzugeben.
+§ 14. Die Dienstgeber (§ 13) haben die für den Beginn und das Ende der Krankenversicherung gemäß § 1 Abs. 1 Z. 7, 12, 14 lit. b und 18 maßgebenden Umstände sowie jede für diese Versicherung bedeutsame Änderung unverzüglich der Versicherungsanstalt bekanntzugeben.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12095477","since":"1967-07-01"} -->
@@ -240,23 +251,24 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
   - f) Vergütungen auf Grund einer Nebentätigkeit nach § 25 des Gehaltsgesetzes 1956 oder einer vergleichbaren landesgesetzlichen Regelung und Vergütungen für andere Tätigkeiten, zu denen der Versicherte durch den Dienstgeber oder dessen Beauftragten herangezogen wurde;
 - 2. für die in § 1 Abs. 1 Z 7 und 14 lit. b genannten Versicherten die dort bezeichneten Pensionsleistungen, ausgenommen die Nebengebührenzulage im Sinne des Nebengebührenzulagengesetzes;
 - 3. für die in § 1 Abs. 1 Z 8 bis 11 und 16 genannten Versicherten der auf den Kalendermonat entfallende Teil der Entschädigung, die auf Grund der in Betracht kommenden gesetzlichen Vorschrift gebührt;
-- 4. für die in § 1 Abs. 1 Z. 12 genannten Versicherten die dort bezeichneten Leistungen.
+- 4. für die in § 1 Abs. 1 Z. 12 genannten Versicherten die dort bezeichneten Leistungen;
+- 5. für die im § 1 Abs. 1 Z 17 genannten Versicherten das Entgelt im Sinne des § 49 ASVG.
 (2) Für die nach § 4 durch Verordnung einbezogenen Versicherten gelten, soweit es sich um Dienstnehmer handelt, die Bestimmungen des Abs. 1 Z. 1, soweit es sich um Empfänger von Pensionsleistungen handelt, die Bestimmungen des Abs. 1 Z. 2 entsprechend.
 (3) Für Versicherte, deren Gehalt nicht in Monatsbeträgen festgesetzt ist, gilt als Beitragsgrundlage ein Zwölftel des Jahresbezuges.
 (4) Grundlage für die Bemessung der Beiträge bildet in den Fällen des § 7 Abs. 2 Z 1 und 3 die letzte unmittelbar vor der Beurlaubung bestandene Beitragsgrundlage, wobei sich diese jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz erhöht, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert. In Fällen des § 7 Abs. 2 Z 2 bildet der doppelte Betrag des monatlichen Karenzurlaubsgeldes die Grundlage für die Bemessung der Beiträge.
 (5) Grundlage für die Bemessung der Beiträge bei Kürzung, teilweisem oder gänzlichem Entfall der Bezüge sowie teilweisem oder gänzlichem Verzicht auf die Bezüge bildet die letzte vor der Herabsetzung der Bezüge bestandene Beitragsgrundlage im Sinne des Abs. 1.
-(6) Die Beitragsgrundlage darf die Höchstbeitragsgrundlage nicht überschreiten. Als monatliche Höchstbeitragsgrundlage gilt das 30fache des nach § 108 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes festgesetzten Betrages. Der sich hienach ergebende Betrag ist durch Verordnung des Bundesministers für Arbeit und Soziales festzustellen. (Anm. 1)
+(6) Die Beitragsgrundlage darf die Mindestbeitragsgrundlage nicht unter- und die Höchstbeitragsgrundlage nicht überschreiten. Als monatliche Höchstbeitragsgrundlage gilt das 30fache des nach § 108 Abs. 3 ASVG festgesetzten Betrages. Als monatliche Mindestbeitragsgrundlage gelten 15% der Höchstbeitragsgrundlage. Die sich hienach ergebenden Beträge sind durch Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales festzustellen. (Anm. 1)
 (7) Ist ein Versicherter in der Krankenversicherung nach diesem Bundesgesetz mehrfach versichert, so ist für die Bemessung der allgemeinen Beiträge jede der jeweils nach den Abs. 1 bis 5 in Frage kommenden Beitragsgrundlagen gesondert und bis zur Höchstbeitragsgrundlage zu berücksichtigen.
 (________________________
 Anm. 1: Ab 1.1.1969 beträgt die monatliche Höchstbeitragsgrundlage 4800 S und die monatliche Mindestbeitragsgrundlage 1000 S (B-KUVG vom 31.5.1967, BGBl. Nr. 200/1967).
-Ab 1. März 1969 beträgt die monatliche Höchstbeitragsgrundlage 5600 S und die monatliche Mindestbeitragsgrundlage 1200 S (2. Novelle zum B-KUVG vom 11.12.1968, BGBl. Nr. 24/1969).
+Ab 1.3.1969 beträgt die monatliche Höchstbeitragsgrundlage 5600 S und die monatliche Mindestbeitragsgrundlage 1200 S (2. Novelle zum B-KUVG vom 11.12.1968, BGBl. Nr. 24/1969).
 Ab 1.1.1970 beträgt die monatliche Höchstbeitragsgrundlage 6200 S und die monatliche Mindestbeitragsgrundlage 1300 S (2. Novelle zum B-KUVG vom 11.12.1968, BGBl. Nr. 24/1969).
-Ab 1.7.1973 beträgt die monatliche Höchstbeitragsgrundlage 7400 S und die monatliche Mindestbeitragsgrundlage 1480 S (Verordnung des Bundesministers für soziale Verwaltung vom 25.1.1973, BGBl. Nr. 72/1973).
+Ab 1.7.1973 beträgt die monatliche Höchstbeitragsgrundlage 7400 S und die monatliche Mindestbeitragsgrundlage 1480 S (Verordnung des Bundesministers für soziale Verwaltung vom 25. Jänner 1973, BGBl. Nr. 72/1973).
 Ab 1.1.1974 beträgt die monatliche Höchstbeitragsgrundlage 7400 S und die monatliche Mindestbeitragsgrundlage 1480 S (Verordnung des Bundesministers für soziale Verwaltung vom 5.7.1973, BGBl. Nr. 349/1973).
 Ab 1.7.1974 beträgt die monatliche Höchstbeitragsgrundlage 8600 S und die monatliche Mindestbeitragsgrundlage 1720 S (Verordnung des Bundesministers für soziale Verwaltung vom 29.4.1974, BGBl. Nr. 259/1974).
-Ab 1.7.1975 beträgt die monatliche Höchstbeitragsgrundlage 9800 S und die monatliche Mindestbeitragsgrundlage 1960 S (Verordnung des Bundesministers für soziale Verwaltung vom 27.6.1975, BGBl. Nr. 379/1975).
-Ab 1.7.1976 beträgt die monatliche Höchstbeitragsgrundlage 10700 S und die monatliche Mindestbeitragsgrundlage 2140 S (Verordnung des Bundesministers für soziale Verwaltung vom 25.6.1976, BGBl. Nr. 321/1976).
-Ab 1.1.1977 beträgt die monatliche Höchstbeitragsgrundlage 10800 S und die monatliche Mindestbeitragsgrundlage 2160 S (in der Fassung der Verordnung vom 23. November 1976, BGBl. Nr. 658/1976).
+Ab 1.7.1975 beträgt die monatliche Höchstbeitragsgrundlage 9800 S und die monatliche Mindestbeitragsgrundlage 1 960 S (Verordnung des Bundesministers für soziale Verwaltung vom 27.6.1975, BGBl. Nr. 379/1975).
+Ab 1.6.1976 beträgt die monatliche Höchstbeitragsgrundlage 10700 S und die monatliche Mindestbeitragsgrundlage 2140 S (Verordnung des Bundesministers für soziale Verwaltung vom 25.6.1976, BGBl. Nr. 321/1976).
+Ab 1.1.1977 beträgt die monatliche Höchstbeitragsgrundlage 10800 S und die monatliche Mindestbeitragsgrundlage 2160 S (in der Fassung der Verordnung vom 23.11.1976, BGBl. Nr. 658/1976).
 Ab 1.3.1977 beträgt die monatliche Höchstbeitragsgrundlage 12600 S und die monatliche Mindestbeitragsgrundlage 2520 S (in der Fassung der Verordnung vom 8.2.1977, BGBl. Nr. 94/1977).
 Ab 1.1.1978 beträgt die monatliche Höchstbeitragsgrundlage 13600 S und die monatliche Mindestbeitragsgrundlage 2720 S (Verordnung des Bundesministers für soziale Verwaltung vom 16.12.1977, BGBl. Nr. 8/1978).
 Ab 1.7.1979 beträgt die monatliche Höchstbeitragsgrundlage 14200 S und die monatliche Mindestbeitragsgrundlage 2840 S (Verordnung des Bundesministers für soziale Verwaltung vom 27.12.1978, BGBl. Nr. 12/1979).
@@ -266,18 +278,20 @@ Ab 1.1.1982 beträgt die monatliche Höchstbeitragsgrundlage 16600 S und die mon
 Ab 1.1.1983 beträgt die monatliche Höchstbeitragsgrundlage 17300 S und die monatliche Mindestbeitragsgrundlage 3460 S (Verordnung des Bundesministers für soziale Verwaltung vom 30.12.1982, BGBl. Nr. 19/1983).
 Ab 1.1.1984 beträgt die monatliche Höchstbeitragsgrundlage 18000 S und die monatliche Mindestbeitragsgrundlage 3600 S (Verordnung des Bundesministers für soziale Verwaltung vom 14.12.1983, BGBl. Nr. 638/1983).
 Ab 1.1.1985 beträgt die monatliche Höchstbeitragsgrundlage 18900 S und die monatliche Mindestbeitragsgrundlage 3780 S (Verordnung des Bundesministers für soziale Verwaltung vom 17.12.1984, BGBl. Nr. 9/1985).
-Ab 1.1.1986 beträgt die monatliche Höchstbeitragsgrundlage 19600 S und die monatliche Mindestbeitragsgrundlage 3920 S (Verordnung des Bundesministers für soziale Verwaltung vom 18. Dezember 1985, BGBl. Nr. 5/1986).
+Ab 1.1.1986 beträgt die monatliche Höchstbeitragsgrundlage 19600 S und die monatliche Mindestbeitragsgrundlage 3920 S (Verordnung des Bundesministers für soziale Verwaltung vom 18.12.1985, BGBl. Nr. 5/1986).
 Ab 1.1.1987 beträgt die monatliche Höchstbeitragsgrundlage 20200 S und die monatliche Mindestbeitragsgrundlage 4040 S (Verordnung des Bundesministers für soziale Verwaltung vom 5.1.1987, BGBl. Nr. 22/1987).
-Für das zweite Halbjahr 1988 beträgt die monatliche Höchstbeitragsgrundlage 27600 S und die monatliche Mindestbeitragsgrundlage 4140 S (Verordnung des Bundesministers für Arbeit und Soziales vom 19. Juli 1988, BGBl. Nr. 432).
+Für das zweite Halbjahr 1988 beträgt die monatliche Höchstbeitragsgrundlage 27600 S und die monatliche Mindestbeitragsgrundlage 4140 S (Verordnung des Bundesministers für Arbeit und Soziales vom 19.7.1988, BGBl. Nr. 432).
 Ab 1.1.1989 beträgt die monatliche Höchstbeitragsgrundlage 28200 S und die monatliche Mindestbeitragsgrundlage 4230 S (Verordnung des Bundesministers für Arbeit und Soziales vom 20. Dezember 1988, BGBl. Nr. 729).
-Ab 1.1.1990 beträgt die monatliche Höchstbeitragsgrundlage 28800 S und die monatliche Mindestbeitragsgrundlage 4320 S (Verordnung des Bundesministers für Arbeit und Soziales vom 19. Dezember 1989, BGBl. Nr. 653).
+Ab 1.1.1990 beträgt die monatliche Höchstbeitragsgrundlage 28800 S und die monatliche Mindestbeitragsgrundlage 4320 S (Verordnung des Bundesministers für Arbeit und Soziales vom 19.12.1989, BGBl. Nr. 653).
 Ab 1.1.1991 beträgt die monatliche Höchstbeitragsgrundlage 30000 S und die monatliche Mindestbeitragsgrundlage 4500 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 792/1990).
 Ab 1.1.1992 beträgt die monatliche Höchstbeitragsgrundlage 31800 S und die monatliche Mindestbeitragsgrundlage 4770 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 716/1991).
 Ab 1.1.1993 beträgt die monatliche Höchstbeitragsgrundlage 33600 S und die monatliche Mindestbeitragsgrundlage 5040 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 854/1992).
 Ab 1.1.1994 beträgt die monatliche Höchstbeitragsgrundlage 36000 S und die monatliche Mindestbeitragsgrundlage 5400 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 887/1993).
 Ab 1.1.1995 beträgt die monatliche Höchstbeitragsgrundlage 37800 S und die monatliche Mindestbeitragsgrundlage 5670 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 1025/1994).
 Ab 1.1.1996 beträgt die monatliche Höchstbeitragsgrundlage 39000 S und die monatliche Mindestbeitragsgrundlage 5850 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 807/1995).
-Ab 1.1.1997 beträgt die monatliche Höchstbeitragsgrundlage 40800 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 731/1996).)
+Ab 1.1.1997 beträgt die monatliche Höchstbeitragsgrundlage 40800 S (Verordnung des Bundesministers für Arbeit und Soziales, BGBl. Nr. 731/1996).
+Ab 1.1.1998 beträgt die monatliche Höchstbeitragsgrundlage 42000 S (Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, BGBl. II Nr. 432/1997).
+Ab 1.1.1999 beträgt die monatliche Höchstbeitragsgrundlage 42600 S und die monatliche Mindestbeitragsgrundlage 6390 S (Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, BGBl. II Nr. 454/1998).)
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12095482","since":"1994-11-26","amended_by":"BGBl. Nr. 923/1994"} -->
@@ -366,7 +380,8 @@ der Beitragsgrundlage.
   - c) die Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Nebengebührenzulagengesetzes,
   - d) allfällige Teuerungszulagen;
 - 2. für die in § 1 Abs. 1 Z. 3 genannten Versicherten die Dienstbezüge, soweit diese nach den Bestimmungen des Bundestheaterpensionsgesetzes als Ruhegenußermittlungsgrundlage gelten;
-- 3. für die in § 1 Abs. 1 Z 8 bis 10 lit. a, 11 und 16 genannten Versicherten der auf den Kalendermonat entfallende Teil der Entschädigung, die auf Grund der in Betracht kommenden gesetzlichen Vorschrift gebührt.
+- 3. für die in § 1 Abs. 1 Z 8 bis 10 lit. a, 11 und 16 genannten Versicherten der auf den Kalendermonat entfallende Teil der Entschädigung, die auf Grund der in Betracht kommenden gesetzlichen Vorschrift gebührt;
+- 4. für die im § 1 Abs. 1 Z 17 genannten Versicherten das Entgelt im Sinne des § 49 ASVG.
 (2) Sonderzahlungen sind bei der Bemessung der Beiträge außer Betracht zu lassen.
 (3) Für die nach § 4 durch Verordnung einbezogenen Versicherten gelten die Bestimmungen des Abs. 1 Z. 1 und des Abs. 2 entsprechend.
 
@@ -437,6 +452,12 @@ gemäß BGBl. II Nr. 408/2000 für 2001: 217 S)
 **ABSCHNITT V**
 **Befreiung von Abgaben**
 § 30. Für die Befreiung von Abgaben gelten die Bestimmungen der §§ 109 und 110 des Allgemeinen Sozialversicherungsgesetzes entsprechend.
+
+## § 30b
+<!-- {"label":"§ 30b","id":"NOR12117003","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+
+**Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
+§ 30b. Abweichend von den Bestimmungen des 1. Unterabschnittes des Abschnittes IV des Ersten Teiles ist für die Beiträge in der Krankenversicherung für die im § 1 Abs. 1 Z 18 genannten Pensionisten (Übergangsgeldbezieher) § 73 ASVG anzuwenden.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12095501","since":"1967-07-01"} -->
@@ -637,7 +658,7 @@ gewährt werden.
   - a) ärztlicher Beistand, Hebammenbeistand sowie Beistand durch diplomierte Kinderkranken- und Säuglingsschwestern (§ 76);
   - b) Heilmittel und Heilbehelfe (§ 77);
   - c) Pflege in einer Krankenanstalt (§ 78);
-  - d) Wochengeld (§ 79).
+  - d) Sonderwochengeld (§ 79).
 (Anm.: lit. e aufgehoben durch BGBl. Nr. 592/1981)
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 612/1987)
 Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit und der Mutterschaft werden auch die notwendigen Reise(Fahrt)- und Transportkosten (§§ 82 und 83) gewährt.
@@ -1009,9 +1030,9 @@ für 2001: 203 S)
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12117016","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
-**Wochengeld**
-§ 79. (1) Das Wochengeld beträgt 70 v. H. der Bemessungsgrundlage nach Abs. 3.
-(2) Im Falle einer Totgeburt gebührt das Wochengeld im Ausmaß von 45 v. H. der Bemessungsgrundlage nach Abs. 3.
+**Sonderwochengeld**
+§ 79. (1) Das Sonderwochengeld beträgt 70 v. H. der Bemessungsgrundlage nach Abs. 3.
+(2) Im Falle einer Totgeburt gebührt das Sonderwochengeld im Ausmaß von 45 v. H. der Bemessungsgrundlage nach Abs. 3.
 (3) Als Bemessungsgrundlage gilt die Beitragsgrundlage (§ 19) im Monat des Eintrittes des Versicherungsfalles zuzüglich eines Sechstels dieser Beitragsgrundlage, höchstens jedoch eines Sechstels der Höchstbeitragsgrundlage.
 
 ## § 81
@@ -2186,6 +2207,19 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 
 **Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 142/1998 (26. Novelle)**
 § 189. (1) Es treten in Kraft:
+- 1. mit 1. August 1998 die §§ 1 Abs. 1 Z 1, 3 und 10 lit. a, 26a Abs. 2 Z 1, 71 Abs. 2 und 3, 91 Abs. 2, 92 Abs. 1, 153 samt Überschrift und 186 sowie die Überschriften zu den §§ 173 bis 188 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/1998;
+- 2. mit 1. Jänner 1999 die §§ 19 Abs. 6, 69 Abs. 3 und 108 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/1998;
+- 3. rückwirkend mit 1. Jänner 1998 die §§ 24b Abs. 3, 56 Abs. 9 lit. a bis e und 135 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/1998;
+- 4. rückwirkend mit 21. August 1996 § 182 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/1998.
+(2) § 24b Abs. 1 in der bis zum Ablauf des 31. Dezember 1999 geltenden Fassung ist in den Kalenderjahren 1997, 1998 und 1999 mit der Maßgabe anzuwenden, daß eine Pflichtversicherung gemäß § 1 Abs. 1 Z 7, 12 oder 14 lit. b einer Krankenversicherung auf Grund einer Erwerbstätigkeit gleichzuhalten ist.
+(3) § 24b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/1998 ist erstmals für das Beitragsjahr 1998 anzuwenden.
+(4) Leidet der (die) Versicherte am 1. August 1998 an einer Krankheit, die erst auf Grund der Anlage 1 zum ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1998 als Berufskrankheit gilt, oder ist er (sie) vor dem 1. August 1998 an einer solchen Krankheit gestorben, so sind an ihn (sie) oder an seine (ihre) Hinterbliebenen die Leistungen der Unfallversicherung zu erbringen, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist; die Leistungen sind frühestens ab 1. August 1998 zu erbringen, wenn der Antrag bis zum Ablauf des 31. Juli 1999 gestellt wird; wird der Antrag nach dem 31. Juli 1999 gestellt, so gebühren die Leistungen frühestens ab dem Tag der Antragstellung.
+
+## § 190
+<!-- {"label":"§ 190","id":"NOR12117017","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+
+**Schlußbestimmungen zum Bundesgesetz BGBl. I Nr. 142/1998 (26. Novelle)**
+§ 190. (1) Es treten in Kraft:
 - 1. mit 1. August 1998 die §§ 1 Abs. 1 Z 1, 3 und 10 lit. a, 26a Abs. 2 Z 1, 71 Abs. 2 und 3, 91 Abs. 2, 92 Abs. 1, 153 samt Überschrift und 186 sowie die Überschriften zu den §§ 173 bis 188 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/1998;
 - 2. mit 1. Jänner 1999 die §§ 19 Abs. 6, 69 Abs. 3 und 108 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/1998;
 - 3. rückwirkend mit 1. Jänner 1998 die §§ 24b Abs. 3, 56 Abs. 9 lit. a bis e und 135 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/1998;
