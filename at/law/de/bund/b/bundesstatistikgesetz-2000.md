@@ -384,7 +384,7 @@ Zuordnung und Verwendung von Klassifizierungen
 (3) Die Verwendung von personenbezogenen Statistikdaten ist auch für wissenschaftliche Zwecke unzulässig.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12067264","since":"2000-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR40023947","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 Entgeltlichkeit der Leistungen
 § 32. (1) Die Bundesanstalt erbringt ihre Leistungen gegen Entgelt oder Kostenersatz, sofern in diesem Gesetz nichts anderes bestimmt ist.
@@ -394,11 +394,11 @@ Entgeltlichkeit der Leistungen
 - 1. bei Statistiken und statistischen Erhebungen, deren Durchführung durch Verordnung ohne Einvernehmen mit dem Bundeskanzler gemäß § 8 Abs. 2 angeordnet wurde, die anordnenden Bundesminister;
 - 2. bei Wahrnehmung der Aufgaben gemäß § 23 Abs. 1 Z 9 der für diese Aufgaben zuständige Bundesminister;
 - 3. für die übrigen Aufgaben gemäß § 23 Abs. 1 der Bundeskanzler.
-(5) Der Bund leistet den Kostenersatz gemäß Abs. 4 Z 3 in Form eines Jahrespauschalbetrages. Der Pauschalbetrag beträgt ab dem 1. Jänner 2000 jährlich 693,4 Millionen Schilling. Solange Abs. 8 nicht zur Anwendung gelangt, sind in diesem Jahrespauschalbetrag auch die Kostenersätze gemäß Abs. 4 Z 1 und 2 abgegolten.
+(5) Der Bund leistet den Kostenersatz gemäß Abs. 4 Z 3 in Form eines Jahrespauschalbetrages. Der Pauschalbetrag beträgt ab dem 1. Jänner 2000 jährlich 50,391 Millionen Euro. Solange Abs. 8 nicht zur Anwendung gelangt, sind in diesem Jahrespauschalbetrag auch die Kostenersätze gemäß Abs. 4 Z 1 und 2 abgegolten.
 (6) Zusätzlich zum jeweiligen Jahrespauschalbetrag gemäß Abs. 5 leistet der Bund der Bundesanstalt zur Abdeckung der Aufwendungen in der Startphase für EDV-Investitionen, für die Einrichtung von Datenbanken, für Zusatzaufwendungen, die durch die neue Rechtsform und Anfangsinvestitionen, die durch zusätzliche Aufgaben bedingt sind, folgende Beträge:
 - 1. im Jahr 2000: 42,4 Millionen Schilling;
 - 2. im Jahr 2001: 35 Millionen Schilling;
-- 3. im Jahr 2002: 20 Millionen Schilling.
+- 3. im Jahr 2002: 1,453 Millionen Euro.
 (7) Zusätzlich zu den Beträgen gemäß Abs. 5 und 6 kann der Bund nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel erhöhte Aufwendungen unter der Voraussetzung vergüten, daß dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung der Bundesanstalt und unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
 (8) Der Jahrespauschalbetrag gemäß Abs. 5 verringert sich
 - 1. in jenem Ausmaß, in dem die zuständigen Bundesminister einen Kostenersatz gemäß Abs. 4 Z 1 oder 2 für Aufgaben leisten, deren Kosten bei der Berechnung des Pauschalbetrages bereits berücksichtigt wurden, oder
@@ -789,13 +789,13 @@ Errichtung
 (2) Die näheren Bestimmungen über die Zusammensetzung der Fachbeiräte sowie über den Wirkungsbereich und die Geschäftsordnung der Fachbeiräte und der Statistischen Zentralkommission hat der Bundeskanzler durch Verordnung zu erlassen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12067298","since":"2000-01-01"} -->
+<!-- {"label":"§ 66","id":"NOR40023948","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
-4. Hauptstück
-Strafbestimmungen
-Verwaltungsübertretung
-§ 66. (1) Wer den Mitwirkungspflichten gemäß §§ 9 und 10 sowie § 25 Abs. 4 nicht nachkommt oder im Rahmen einer Befragung gemäß § 9 oder § 25 Abs. 4 wissentlich unvollständige oder nicht dem besten Wissen entsprechende Angaben macht, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 30 000 Schilling zu bestrafen.
-(2) Abs. 1 ist nicht anzuwenden, wenn die Zuwiderhandlung vom Organ einer Gebietskörperschaft begangen worden ist. Besteht der Verdacht einer Zuwiderhandlung durch ein solches Organ, so ist, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht (Art. 20 erster Satz B-VG) zu erstatten, in allen anderen Fällen an die Aufsichtsbehörde.
+**4. Hauptstück**
+**Strafbestimmungen**
+**Verwaltungsübertretung**
+§66. (1) Wer den Mitwirkungspflichten gemäß §§9 und 10 sowie §25 Abs.4 nicht nachkommt oder im Rahmen einer Befragung gemäß §9 oder §25 Abs.4 wissentlich unvollständige oder nicht dem besten Wissen entsprechende Angaben macht, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 2 180Euro zu bestrafen.
+(2) Abs.1 ist nicht anzuwenden, wenn die Zuwiderhandlung vom Organ einer Gebietskörperschaft begangen worden ist. Besteht der Verdacht einer Zuwiderhandlung durch ein solches Organ, so ist, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht (Art.20 erster Satz B-VG) zu erstatten, in allen anderen Fällen an die Aufsichtsbehörde.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12067299","since":"2000-01-01"} -->
