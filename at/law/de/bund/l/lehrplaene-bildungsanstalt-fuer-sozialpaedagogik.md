@@ -2392,12 +2392,13 @@ Bildungs- und Lehraufgabe, Lehrstoff, Didaktische Grundsätze:
 Ziel des Förderunterrichtes ist die Wiederholung und Einübung des vorauszusetzenden oder des im Unterricht des betreffenden Pflichtgegenstandes in der jeweiligen Klassen durchgenommenen Lehrstoffs für die Schüler, die vorübergehend von einem Leistungsabfall betroffen oder bedroht sind, wobei von der Voraussetzung auszugehen ist, daß es sich um geeignete und leistungswillige Schüler handelt. Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichts in dem betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 2/01
-<!-- {"label":"Anl. 2/01","id":"NOR12107624","since":"1993-09-01","amended_by":"BGBl. Nr. 701/1993"} -->
+<!-- {"label":"Anl. 2/01","id":"NOR12108847","since":"1994-09-01","amended_by":"BGBl. Nr. 352/1994"} -->
 
 Anlage II
 ---------
 LEHRPLAN DER BILDUNGSANSTALT FÜR SOZIALPÄDAGOGIK
 KOLLEG FÜR SOZIALPÄDAGOGIK
+(EINSCHLIESSLICH KOLLEGS FÜR BERUFSTÄTIGE)
 I. STUNDENTAFEL
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 Unterrichtsgegenstände)
@@ -2473,7 +2474,7 @@ Lehrplan verteilt, dazu drei Wochen Ferialpraxis.
 *4) Kann auch als Mehrklassenkurs geführt werden. *5) Zur Erlassung schulautonomer Lehrpläne siehe Abschnitt IIa.
 
 ## Anl. 2/02
-<!-- {"label":"Anl. 2/02","id":"NOR12107625","since":"1993-09-01","amended_by":"BGBl. Nr. 701/1993"} -->
+<!-- {"label":"Anl. 2/02","id":"NOR12108848","since":"1994-09-01","amended_by":"BGBl. Nr. 352/1994"} -->
 
 II. ALLGEMEINES BILDUNGSZIEL UND ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 Das Kolleg für Sozialpädagogik an Bildungsanstalten für Sozialpädagogik hat im Sinne der §§ 102 und 103 Abs. 3 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes die Aufgabe, in einem viersemestrigen Bildungsgang Absolventen von höheren Schulen zu Erziehern auszubilden, die nach Berufsgesinnung, Berufswissen und Berufskönnen geeignet sind, die Erziehungsaufgaben in Horten, Heimen und Tagesheimstätten für Kinder und Jugendliche sowie in der außerschulischen Jugendarbeit zu erfüllen.
@@ -2488,7 +2489,8 @@ Abweichungen von der Stundentafel können durch schulautonome Lehrplanbestimmung
 - 3. die Summe der Wochenstundenzahlen des Pflichtgegenstandes Hort- und Heimpraxis darf nicht unterschritten werden,
 - 4. die in der Stundentafel vorgesehene Gesamtwochenstundenzahl aller Pflichtgegenstände und verbindlichen Übungen der viersemestrigen Kollegausbildung darf nicht überschritten werden,
 - 5. die Gesamtwochenstundenzahl der einzelnen Pflichtgegenstände und verbindlichen Übungen darf sechs Wochenstunden nicht unterschreiten und
-- 6. die Summe der Wochenstunden der Pflichtgegenstände und verbindlichen Übungen pro Semester darf 40 Wochenstunden nicht überschreiten.
+- 6. Die Summe der Wochenstunden der Pflichtgegenstände und verbindlichen Übungen pro Semester darf die im Abschnitt I (Stundentafel) ausgewiesenen Wochenstunden nicht überschreiten.
+Darüber hinaus kann die Ausbildungsdauer von Kollegs für Berufstätige um bis zu zwei Semester verlängert werden; diesfalls sind vorbehaltlich der sonstigen Möglichkeiten der schulautonomen Gestaltung des Lehrplanes jedenfalls die Wochenstunden und die Lehrstoffe auf die einzelnen Semester aufzuteilen. An den Kollegs für Berufstätige kann der Unterricht in geblockter Form angeboten werden.
 Im Rahmen der obgenannten Freiräume können durch schulautonome Lehrplanbestimmungen auch zusätzliche Pflichtgegenstände und verbindliche Übungen im Ausmaß von bis zu einer Wochenstunde pro Semester vorgesehen werden. Weiters können im Rahmen der lehrplanmäßig festgelegten Lehrstoffe Schwerpunkte sowie seminaristische Unterrichtsformen und Blockungen vorgesehen werden.
 Ferner können durch schulautonome Lehrplanbestimmungen zusätzliche Freigegenstände und unverbindliche Übungen sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen und unverbindlichen Übungen festgelegt werden, wobei das Bildungsziel des Kollegs für Sozialpädagogik, besondere einschlägige Interessen der Schüler sowie Bereiche des späteren Berufsfeldes zu beachten sind.
 Soweit im Rahmen schulautonomer Lehrplanbestimmungen lehrstoffmäßige Schwerpunktsetzungen im Bereich der Pflichtgegenstände und verbindlichen Übungen vorgenommen werden oder in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden, haben die schulautonomen Lehrplanbestimmungen auch die Bildungs- und Lehraufgabe, die Lehrstoffumschreibung und die didaktischen Grundsätze zu enthalten. Sofern durch die schulautonomen Lehrplanbestimmungen ein höheres Stundenausmaß vorgesehen wird, als für den Fall des Nichtbestehens schulautonomer Lehrplanbestimmungen in diesem Lehrplan vorgeschrieben wird, können durch die zusätzlichen Lehrplanbestimmungen zusätzliche Bildungs- und Lehraufgaben, didaktische Grundsätze und Lehrstoffumschreibungen vorgenommen werden. In diesem Zusammenhang sind folgende Gesichtspunkte von grundsätzlicher Bedeutung:
@@ -3497,12 +3499,13 @@ Sprache und Zuhören,
 Dimensionen der Kooperation.
 
 ## Anl. 3/1
-<!-- {"label":"Anl. 3/1","id":"NOR12107628","since":"1993-09-01","amended_by":"BGBl. Nr. 701/1993"} -->
+<!-- {"label":"Anl. 3/1","id":"NOR12108849","since":"1994-09-01","amended_by":"BGBl. Nr. 352/1994"} -->
 
 Anlage III
 ----------
 LEHRPLAN DES LEHRGANGES ZUR AUSBILDUNG VON ERZIEHERN ZU
 SONDERERZIEHERN
+(EINSCHLIESSLICH LEHRGÄNGE FÜR BERUFSTÄTIGE)
 I. STUNDENTAFEL
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 Unterrichtsgegenstände)
@@ -3575,7 +3578,7 @@ Unterrichtsveranstaltungen, insbesondere jene, die nur mit einer Wochenstunde au
 *2) Zur Erlassung schulautonomer Lehrpläne siehe Abschnitt IIa.
 
 ## Anl. 3/2
-<!-- {"label":"Anl. 3/2","id":"NOR12107629","since":"1993-09-01","amended_by":"BGBl. Nr. 701/1993"} -->
+<!-- {"label":"Anl. 3/2","id":"NOR12108850","since":"1994-09-01","amended_by":"BGBl. Nr. 352/1994"} -->
 
 II. ALLGEMEINES BILDUNGSZIEL
 Der Lehrgang zur Ausbildung von Erziehern zu Sondererziehern gemäß § 103 Abs. 3 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, hat die Aufgabe, Sondererzieher heranzubilden, die nach Berufsgesinnung, Berufswissen und Berufskönnen geeignet sind, die Erziehungsaufgaben in Horten und Heimen für auffällige, gestörte und behinderte Kinder und Jugendliche zu erfüllen.
@@ -3583,6 +3586,7 @@ IIa. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
 Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichtes (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lehr- und Arbeitsformen sowie der Lernorganisation.
 Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einem bestimmten Schulstandort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schüler, der Schulpartner insgesamt sowie des schulischen Umfeldes orientierten Konzeptes.
 In diesem Sinne können - ausgenommen im Pflichtgegenstand „Religion“ - durch schulautonome Lehrplanbestimmungen abweichend von der Stundentafel und von der Lehrstoffumschreibung in den einzelnen Pflichtgegenständen Verschiebungen der Anzahl der Semesterwochenstunden und Lehrinhalte allenfalls mit lehrstoffmäßigen Schwerpunktsetzungen sowie seminaristische Unterrichtsformen vorgesehen werden, wobei die Summe der Wochenstunden in den einzelnen Pflichtgegenständen einzuhalten ist; die Summe der Wochenstunden in den einzelnen Semestern darf hiebei um höchstens zwei Wochenstunden gegenüber der in der Stundentafel vorgesehenen Summe der Wochenstunden pro Semester abweichen.
+Darüber hinaus kann die Ausbildungsdauer von Lehrgängen für Berufstätige um bis zu zwei Semester verlängert werden; diesfalls sind vorbehaltlich der sonstigen Möglichkeiten der schulautonomen Gestaltung des Lehrplanes jedenfalls die Wochenstunden und die Lehrstoffe auf die einzelnen Semester aufzuteilen. An den Lehrgängen für Berufstätige kann der Unterricht in geblockter Form angeboten werden.
 Ferner können durch schulautonome Lehrplanbestimmungen zusätzliche Freigegenstände und unverbindliche Übungen sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen und unverbindlichen Übungen festgelegt werden, wobei das Bildungsziel des Lehrganges zur Ausbildung von Erziehern zu Sondererziehern besondere einschlägige Interessen der Schüler sowie Bereiche des späteren Berufsfeldes zu beachten sind.
 Soweit im Rahmen schulautonomer Lehrplanbestimmungen lehrstoffmäßige Schwerpunktsetzungen im Bereich der Pflichtgegenstände vorgenommen werden oder in diesem Lehrplan nicht enthaltene Freigegenstände oder unverbindliche Übungen geschaffen werden, haben die schulautonomen Lehrplanbestimmungen auch die Bildungs- und Lehraufgabe, die Lehrstoffumschreibung und die didaktischen Grundsätze zu enthalten. Sofern durch die schulautonomen Lehrplanbestimmungen in Freigegenständen und unverbindlichen Übungen ein höheres Stundenausmaß vorgesehen wird, als für den Fall des Nichtbestehens schulautonomer Lehrplanbestimmungen in diesem Lehrplan vorgeschrieben wird, können durch die zusätzlichen Lehrplanbestimmungen zusätzliche Bildungs- und Lehraufgaben, didaktische Grundsätze und Lehrstoffumschreibungen vorgenommen werden. In diesem Zusammenhang sind folgende Gesichtspunkte von grundsätzlicher Bedeutung:
 - 1. Auf die Bildungsaufgabe des Lehrganges zur Ausbildung von Erziehern zu Sondererziehern ist Bedacht zu nehmen.
