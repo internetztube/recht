@@ -20,12 +20,12 @@ language_status: "official"
 (2) Durch die Verordnung werden auf Grund besonderer Vorschriften in das Zeugnis aufzunehmende Vermerke (zB Überbeglaubigungen) nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12127146","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
+<!-- {"label":"§ 2","id":"NOR12126909","since":"1997-12-19","amended_by":"BGBl. II Nr. 401/1997"} -->
 
 § 2. (1) Die Zeugnisformulare für Jahreszeugnisse, Lehrgangszeugnisse und Kurszeugnisse, Abschlußzeugnisse, Reifeprüfungszeugnisse, Diplomprüfungszeugnisse, Reife- und Diplomprüfungszeugnisse (einschließlich der Zeugnisse für Vorprüfungen und Zusatzprüfungen zur Reifeprüfung) und Abschlußprüfungszeugnisse sowie für Schulbesuchsbestätigungen sind entsprechend den folgenden Bestimmungen und den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 14 zu gestalten; Anlage 5 findet auf Diplomprüfungszeugnisse mit der Maßgabe Anwendung, daß an die Stelle der Worte „Reife- und Diplomprüfungszeugnis/Reifeprüfungszeugnis'' und „Reife- und Diplomprüfung/Reifeprüfung'' die Worte „Diplomprüfungszeugnis'' und „Diplomprüfung'' treten.
 (2) Insoweit Zeugnisse für bestimmte Schularten, Schulformen oder Fachrichtungen hergestellt werden, können jene Textstellen der Anlagen 2 bis 14 (Anm.: Anlagen nicht darstellbar) entfallen, die für die betreffende Schulart, Schulform bzw. Fachrichtung nicht in Betracht kommen.
 (3) In dem für die Bezeichnung der Schule und des Standortes vorgesehenen Raum ist bei Privatschulen mit Öffentlichkeitsrecht ein Hinweis auf die Verleihung dieses Rechtes aufzunehmen.
-(4) In dem für die Bezeichnung der Pflichtgegenstände, der Freigegenstände, der verbindlichen Übungen und der unverbindlichen Übungen vorgesehenen Raum sind die betreffenden Unterrichtsgegenstände bzw. Übungen in der Reihenfolge ihrer Nennung in dem in Betracht kommenden Lehrplan anzuführen. Ferner ist in diesem Zusammenhang die Teilnahme an etwaigen lehrplanmäßig vorgesehenen therapeutischen und funktionellen Übungen sowie an Pflicht- und Wahlseminaren zu vermerken.
+(4) In dem für die Bezeichnung der Pflichtgegenstände, der Freigegenstände, der verbindlichen Übungen und der unverbindlichen Übungen vorgesehenen Raum sind die betreffenden Unterrichtsgegenstände bzw. Übungen in der Reihenfolge ihrer Nennung in dem in Betracht kommenden Lehrplan anzuführen. Ferner ist in diesem Zusammenhang die Teilnahme an etwaigen lehrplanmäßig vorgesehenen therapeutischen und funktionellen Übungen zu vermerken.
 (5) Bei den lebenden Fremdsprachen ist die Bezeichnung der Fremdsprache sowie erforderlichenfalls der Vermerk „(Erste lebende Fremdsprache)'', „(Zweite lebende Fremdsprache)'' bzw. „(Dritte lebende Fremdsprache)'' anzuführen.
 (6) Die Beurteilung der Leistungen ist in Abschlußzeugnissen, Reifeprüfungszeugnissen, Diplomprüfungszeugnissen, Reife- und Diplomprüfungszeugnissen und Abschlußprüfungszeugnissen in Worten, in den übrigen Fällen in Ziffern zu schreiben. Wenn der Unterricht in Leistungsgruppen erfolgt, ist bei der Beurteilung die vom Schüler besuchte Leistungsgruppe anzugeben; an Berufsschulen ist ein diesbezüglicher Vermerk nur beim Besuch von Pflichtgegenständen mit erweitertem oder vertieftem Bildungsangebot aufzunehmen, sofern dieser Vermerk nicht wegen der besonderen Bezeichnung dieser Pflichtgegenstände entbehrlich ist. Die Beurteilung des Verhaltens in der Schule ist jedenfalls in Worten zu schreiben.
 (7) Sofern ein Pflichtgegenstand oder ein Freigegenstand besucht wurde, jedoch nicht beurteilt werden konnte, ist statt der Beurteilung der Vermerk „nicht beurteilt'' aufzunehmen; trifft die Voraussetzung bei mehreren im Zeugnisformular nacheinander stehenden Pflichtgegenständen oder Freigegenständen zu, kann ein Vermerk für diese gemeinsam gesetzt werden.
@@ -35,7 +35,7 @@ language_status: "official"
 (11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, (Anm.: Anlage nicht darstellbar) hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12127148","since":"1997-09-01","amended_by":"BGBl. II Nr. 130/1997"} -->
+<!-- {"label":"§ 3","id":"NOR12126910","since":"1997-12-19","amended_by":"BGBl. II Nr. 401/1997"} -->
 
 **Jahres- und Semesterzeugnis**
 § 3. (1) In das Jahreszeugnis (Anlage 2) (Anm.: Anlage nicht darstellbar) sind folgende Vermerke mit der erforderlichen Ergänzung aufzunehmen:
@@ -43,15 +43,13 @@ language_status: "official"
 „Er/Sie hat gemäß § 22 Abs. 2 lit. g des
 Schulunterrichtsgesetzes die/den . . . Klasse/Jahrgang
 (. . . Schulstufe) mit ausgezeichnetem Erfolg abgeschlossen.“ ;
-1a. wenn der Schüler die betreffende Schulstufe gemäß § 22
-Abs. 2 lit. h des Schulunterrichtsgesetzes mit gutem Erfolg
-abgeschlossen hat:
-„Er/Sie hat gemäß § 22 Abs. 2 lit. h des
-Schulunterrichtsgesetzes die/den ... Klasse/Jahrgang
-(...Schulstufe) mit gutem Erfolg abgeschlossen.“ ;
-2. wenn der Schüler gemäß § 25 des Schulunterrichtsgesetzes zum
-Aufsteigen in die nächsthöhere Schulstufe
-a) berechtig ist:
+- 1a. wenn der Schüler die betreffende Schulstufe gemäß § 22 Abs. 2 lit. h des Schulunterrichtsgesetzes mit gutem Erfolg abgeschlossen hat:
+„Er/Sie hat gemäß § 22 Abs. 2 lit. h des Schulunterrichtsgesetzes die/den ... Klasse/Jahrgang (...Schulstufe) mit gutem Erfolg abgeschlossen.“;
+- 1b. wenn der Schüler nach erfolgreichem Abschluß der
+- 7. Schulstufe der Volksschule oder der 3. Klasse der Hauptschule oder der 3. Klasse der allgemeinbildenden höheren Schule die Polytechnische Schule erfolgreich abgeschlossen hat:
+„Er/Sie hat die 8. Schulstufe gemäß § 28 Abs. 3 des Schulunterrichtsgesetzes erfolgreich abgeschlossen.“;
+  - 2. wenn der Schüler gemäß § 25 des Schulunterrichtsgesetzes zum Aufsteigen in die nächsthöhere Schulstufe
+    - a) berechtig ist:
 „Er/Sie ist gemäß § 25 des Schulunterrichtsgesetzes zum
 Aufsteigen in die/den . . . Klasse/Jahrgang
 (. . . Schulstufe) berechtigt.“ ;
@@ -90,7 +88,7 @@ Schulstufe zu wiederholen:
 „Er/Sie ist gemäß § 27 Abs. 2 des Schulunterrichtsgesetzes
 berechtigt, die/den ... Klasse/Jahrgang (... Schulstufe) zu
 wiederholen. Eine nochmalige freiwillige Wiederholung ist nicht zulässig.“;
-- 5. wenn der Schüler gemäß § 23 Abs. 1 des Schulunterrichtsgesetzes zur Ablegung einer Wiederholungsprüfung aus einem oder zwei Pflichtgegenständen berechtigt ist:
+  - 5. wenn der Schüler gemäß § 23 Abs. 1 des Schulunterrichtsgesetzes zur Ablegung einer Wiederholungsprüfung aus einem oder zwei Pflichtgegenständen berechtigt ist:
 „Er/Sie ist gemäß § 23 Abs. 1 des Schulunterrichtsgesetzes zur
 Ablegung einer Wiederholungsprüfung aus dem/den
 Pflichtgegenstand/Pflichtgegenständen
@@ -102,12 +100,12 @@ Freigegenständen abzulegen:
 Ablegung einer Wiederholungsprüfung aus dem/den
 Freigegenstand/Freigegenständen
 . . . . . . . . . . . . . . . . . berechtigt.“ ;
-- 7. wenn der Schüler die gemäß § 32 des Schulunterrichtsgesetzes zulässige Höchstdauer des Schulbesuches überschreitet (§ 33 Abs. 2 lit. d des Schulunterrichtsgesetzes):
+  - 7. wenn der Schüler die gemäß § 32 des Schulunterrichtsgesetzes zulässige Höchstdauer des Schulbesuches überschreitet (§ 33 Abs. 2 lit. d des Schulunterrichtsgesetzes):
 „Er/Sie hat mit Ende dieses Schuljahres infolge Überschreitens der gemäß § 32 des Schulunterrichtsgesetzes zulässigen Höchstdauer gemäß § 33 Abs. 2 lit. d des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin dieser Schule zu sein.“;
-- 8. wenn die Schulkonferenz der Volksschule gemäß § 40 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der jeweils geltenden Fassung, feststellt, daß der Schüler trotz einer Beurteilung in Deutsch, Lesen und (oder) Mathematik mit Befriedigend den Anforderungen der allgemeinbildenden höheren Schulen genügen wird:
+  - 8. wenn die Schulkonferenz der Volksschule gemäß § 40 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der jeweils geltenden Fassung, feststellt, daß der Schüler trotz einer Beurteilung in Deutsch, Lesen und (oder) Mathematik mit Befriedigend den Anforderungen der allgemeinbildenden höheren Schulen genügen wird:
 „Er/Sie erfüllt die Voraussetzung für die Aufnahme in die
-  - 1. Klasse der allgemeinbildenden höheren Schule.“;
-- 9. bei Beendigung der allgemeinen Schulpflicht gemäß § 3 des Schulpflichtgesetzes 1985, BGBl. Nr. 76, in der jeweils geltenden Fassung:
+    - 1. Klasse der allgemeinbildenden höheren Schule.“;
+  - 9. bei Beendigung der allgemeinen Schulpflicht gemäß § 3 des Schulpflichtgesetzes 1985, BGBl. Nr. 76, in der jeweils geltenden Fassung:
 „Er/Sie hat die allgemeine Schulpflicht gemäß § 3 des
 Schulpflichtgesetzes 1985 mit Ende des Schuljahres . . . . / . .
 beendet.“ ;
@@ -241,6 +239,7 @@ Pflichtgegenständen . . . . . . . . . . . . . . . . . . gemäß
 . . . . . . . . . abgelegt.“ .
 (5) In das Jahreszeugnis der Vorschulstufe (Anlage 3) (Anm.: Anlage nicht darstellbar) ist bei Vorliegen der in Abs. 1 Z 16 genannten Voraussetzungen der dort angeführte Vermerk mit der erforderlichen Ergänzung aufzunehmen.
 (6) In das Jahreszeugnis der Sonderschule für mehrfach behinderte Kinder und der Sonderschule für schwerstbehinderte Kinder (Anlage 4) (Anm.: Anlage nicht darstellbar) sind bei Vorliegen der in Abs. 1 Z 7, 9, 10, 12 oder 16 genannten Voraussetzungen die entsprechenden dort angeführten Vermerke mit der erforderlichen Ergänzung aufzunehmen.
+(6a) In das Jahreszeugnis der Polytechnischen Schule oder in einem Anhang zu diesem ist zu vermerken, ob und in welchem Ausmaß der Schüler in den Fachbereichen nach dem Lehrplan des Erweiterungsbereichs unterrichtet wurde.
 (7) Bei Gliederung einer Schule in Semesterstufen statt Jahresstufen tritt an die Stelle des Jahreszeugnisses ein Semesterzeugnis, auf das die Abs. 1 bis 4 anzuwenden sind.
 (8) Im Falle schulautonomer Lehrplanbestimmungen sowie an Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung kann im Zeugnisformular oder im Anhang zu diesem die jeweilige Stundentafel oder in anderer geeigneter Weise ein Hinweis auf die schulautonome Lehrplanbestimmung vermerkt werden.
 
@@ -268,7 +267,7 @@ Lehrgangs- und Kurszeugnisse
 „Er/Sie hat das Bildungsziel der Berufsschule für die Lehrberufe …………………..…. erreicht und damit die Berufsschulpflicht in diesen Lehrberufen erfüllt.“ .
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12127150","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
+<!-- {"label":"§ 6","id":"NOR12126911","since":"1997-12-19","amended_by":"BGBl. II Nr. 401/1997"} -->
 
 Reifeprüfungszeugnis, Reife- und Diplomprüfungszeugnis,
 Diplomprüfungszeugnis, Abschlußprüfungszeugnis
@@ -288,7 +287,8 @@ besucht.'';
 Schulunterrichtsgesetzes berechtigt, zum ... Termin ... zur
 Wiederholung der Reifeprüfung/Diplomprüfung/Reife- und
 Diplomprüfung/Abschlußprüfung aus dem/den
-Prüfungsgebiet(en) ... anzutreten.''.
+Prüfungsgebiet(en) ... anzutreten.'';
+- 7. ein Vermerk über die allfällige Ablegung von mündlichen Teilprüfungen in einer lebenden Fremdsprache.
 (4) Bei erfolgreicher Ablegung der Reifeprüfung in den allgemeinbildenden höheren Schulen oder der Reife- und Diplomprüfung bzw. der Diplomprüfung an den Bildungsanstalten für Kindergartenpädagogik und an den Bildungsanstalten für Sozialpädagogik ist das Reifeprüfungszeugnis oder das Reife- und Diplomprüfungszeugnis bzw. das Diplomprüfungszeugnis mit dem Jahreszeugnis (Semesterzeugnis) über die letzte Schulstufe (bzw. das letzte Semester) zu verbinden.
 (5) An den berufsbildenden mittleren und höheren Schulen, den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Sozialpädagogik sowie an den Werkschulheimen und am Realgymnasium mit zusätzlicher Ausbildung in Metallurgie am Bundesrealgymnasium in Reutte ist in die Zeugnisse (Abs. 1 bis 4) die Angabe des Regellehrplanes aufzunehmen, nach dem unterrichtet worden ist. Hiebei ist die diesbezügliche Nummer des Bundesgesetzblattes zu zitieren, die Stundentafel wiederzugeben und sind allenfalls Hinweise auf Änderungen durch schulautonome Lehrplanbestimmungen aufzunehmen.
 
@@ -322,7 +322,7 @@ Sonderbestimmungen
 (2) Bei Schulversuchen gemäß § 131a des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der Fassung der Bundesgesetze BGBl. Nr. 327/1988 und BGBl. Nr. 408/1991 ist anstelle des Vermerkes gemäß Abs. 1 im Jahreszeugnis, Abschlußzeugnis sowie in der Schulbesuchsbestätigung jener Schulart, an der der Schulversuch geführt wird, bei den Unterrichtsgegenständen und Unterrichtsveranstaltungen der für das behinderte Kind gewählte Lehrplan (einschließlich der Schulstufe) insoweit zu vermerken, als er vom Lehrplan der Versuchsschule und der Schulstufe der Versuchsklasse abweicht.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12127151","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
+<!-- {"label":"§ 12","id":"NOR12126912","since":"1997-12-19","amended_by":"BGBl. II Nr. 401/1997"} -->
 
 Inkrafttreten
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -332,6 +332,7 @@ Inkrafttreten
 (5) Die nachstehend genannten Bestimmungen dieser Verordnung sowie die Anlagen 2, 5, 6, 7, 8, 10 und 11 zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 130/1997 treten wie folgt in Kraft:
 - 1. § 2 Abs. 1 und 6, § 3 Abs. 1 Z 11a und Z 15a, § 5 Abs. 3 Z 2 und Z 3, die Überschrift des § 6, § 6 Abs. 1, 3 und 4, die Anlagen 5, 6, 7, 8, 10 und 11 sowie der Entfall des § 11 samt Überschrift und der Anlage 9 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt und
 - 2. die Anlage 2 sowie der Entfall des § 3 Abs. 1 Z 18 mit 1. September 1997.
+(6) § 2 Abs. 4, § 3 Abs. 1 Z 1b, § 3 Abs. 6a und § 6 Abs. 3 Z 7 dieser Verordnung sowie die Anlagen 6 und 7 zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 401/1997 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
@@ -386,7 +387,7 @@ Es wird auf die gedruckte Form des BGBl. verwiesen.
 ---------------------------------------------------------------------
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR12127154","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
+<!-- {"label":"Anl. 6","id":"NOR12126913","since":"1997-12-19","amended_by":"BGBl. II Nr. 401/1997"} -->
 
 Anlage 6
 ------------
@@ -396,7 +397,7 @@ Es wird auf die gedruckte Form des BGBl. verwiesen.
 ---------------------------------------------------------------------
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR12127155","since":"1997-05-22","amended_by":"BGBl. II Nr. 130/1997"} -->
+<!-- {"label":"Anl. 7","id":"NOR12126914","since":"1997-12-19","amended_by":"BGBl. II Nr. 401/1997"} -->
 
 Anlage 7
 ------------
