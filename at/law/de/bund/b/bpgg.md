@@ -28,7 +28,7 @@ language_status: "official"
 § 2. Soweit im folgenden personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12114973","since":"1999-01-01","amended_by":"BGBl. I Nr. 111/1998"} -->
+<!-- {"label":"§ 3","id":"NOR40019283","since":"2001-07-01","amended_by":"BGBl. I Nr. 69/2001"} -->
 
 **2. ABSCHNITT**
 **Anspruchsberechtigte Personen**
@@ -56,6 +56,7 @@ language_status: "official"
   - i) Entschließungen des Bundespräsidenten, mit denen außerordentliche Versorgungsgenüsse gewährt wurden;
   - j) der Bundesbahn-Pensionsordnung 1966, BGBl. Nr. 313;
   - k) Artikel V des Bundesgesetzes BGBl. Nr. 148/1988 und nach § 163 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, in der bis 28. Februar 1998 geltenden Fassung;
+  - l) dem Bundesbahn-Pensionsgesetz (BB-PG), BGBl. I Nr. 95/2000;
 - 5. Bezieher von Renten, Beihilfen oder Ausgleichen nach dem
   - a) Kriegsopferversorgungsgesetz 1957 (KOVG 1957), BGBl. Nr. 152;
   - b) Heeresversorgungsgesetz (HVG), BGBl. Nr. 27/1964;
@@ -77,10 +78,10 @@ language_status: "official"
 (6) In der gemäß Abs. 3 oder 4 erlassenen Verordnung ist der Entscheidungsträger (§ 22) zu bezeichnen, dem die Durchführung des Bundespflegegeldgesetzes hinsichtlich der einbezogenen Personengruppen obliegt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12114974","since":"1999-01-01","amended_by":"BGBl. I Nr. 111/1998"} -->
+<!-- {"label":"§ 4","id":"NOR40019284","since":"2001-07-01","amended_by":"BGBl. I Nr. 69/2001"} -->
 
 **Anspruchsvoraussetzungen**
-§ 4. (1) Das Pflegegeld gebührt bei Zutreffen der Anspruchsvoraussetzungen ab Vollendung des dritten Lebensjahres, wenn auf Grund einer körperlichen, geistigen oder psychischen Behinderung oder einer Sinnesbehinderung der ständige Betreuungs- und Hilfsbedarf (Pflegebedarf) voraussichtlich mindestens sechs Monate andauern wird oder würde. Anspruch auf Pflegegeld vor Vollendung des dritten Lebensjahres besteht jedoch dann, wenn damit für den Pflegebedürftigen eine besondere Härte vermieden wird; insbesondere sind hiebei die persönlichen, wirtschaftlichen und familiären Umstände zu berücksichtigen.
+§ 4. (1) Das Pflegegeld gebührt bei Zutreffen der übrigen Anspruchsvoraussetzungen, wenn auf Grund einer körperlichen, geistigen oder psychischen Behinderung oder einer Sinnesbehinderung der ständige Betreuungs- und Hilfsbedarf (Pflegebedarf) voraussichtlich mindestens sechs Monate andauern wird oder würde.
 (2) Anspruch auf Pflegegeld besteht in Höhe der
 Stufe 1:
 für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 50 Stunden monatlich beträgt;
@@ -91,7 +92,8 @@ für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 120 Stun
 Stufe 4:
 für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 160 Stunden monatlich beträgt;
 Stufe 5:
-für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stunden monatlich beträgt, wenn ein außergewöhnlicher Pflegeaufwand erforderlich ist;
+für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stunden monatlich beträgt, wenn ein außergewöhnlicher
+Pflegeaufwand erforderlich ist;
 Stufe 6:
 für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stunden monatlich beträgt, wenn
 - 1. zeitlich unkoordinierbare Betreuungsmaßnahmen erforderlich sind und diese regelmäßig während des Tages und der Nacht zu erbringen sind oder
@@ -102,15 +104,15 @@ für Personen, deren Pflegebedarf nach Abs. 1 durchschnittlich mehr als 180 Stun
 - 2. ein gleichzuachtender Zustand vorliegt.
 (3) Bei der Beurteilung des Pflegebedarfes von Kindern und Jugendlichen ist nur jenes Ausmaß an Pflege zu berücksichtigen, das über das erforderliche Ausmaß von gleichaltrigen nicht behinderten Kindern und Jugendlichen hinausgeht.
 (4) Der Bundesminister für Arbeit, Gesundheit und Soziales ist ermächtigt, nach Anhörung des Bundesbehindertenbeirates (§ 8 des Bundesbehindertengesetzes, BGBl. Nr. 283/1990) nähere Bestimmungen für die Beurteilung des Pflegebedarfes durch Verordnung festzulegen. Die Verordnung kann insbesondere festlegen:
-- 1. eine Definition der Begriffe „Betreuung“ und „Hilfe“,
+- 1. eine Definition der Begriffe „Betreuung” und „Hilfe”,
 - 2. Richtwerte für den zeitlichen Betreuungsaufwand, wobei verbindliche Mindestwerte zumindest für die tägliche Körperpflege, die Zubereitung und das Einnehmen von Mahlzeiten sowie für die Verrichtung der Notdurft festzulegen sind und
 - 3. verbindliche Pauschalwerte für den Zeitaufwand der Hilfsverrichtungen, wobei der gesamte Zeitaufwand für alle Hilfsverrichtungen mit höchstens 50 Stunden pro Monat festgelegt werden darf.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR12114975","since":"1999-01-01","amended_by":"BGBl. I Nr. 111/1998"} -->
+<!-- {"label":"§ 4a","id":"NOR40019285","since":"2001-07-01","amended_by":"BGBl. I Nr. 69/2001"} -->
 
 **Mindesteinstufungen**
-§ 4a. (1) Bei Personen, die das 14. Lebensjahr vollendet haben und auf Grund einer Querschnittlähmung, einer beidseitigen Beinamputation, einer Muskeldystrophie, einer Encephalitis disseminata oder einer Cerebralparese zur eigenständigen Lebensführung überwiegend auf den selbständigen Gebrauch eines Rollstuhles oder eines technisch adaptierten Rollstuhles angewiesen sind, ist mindestens ein Pflegebedarf entsprechend der Stufe 3 anzunehmen.
+§ 4a. (1) Bei Personen, die das 14. Lebensjahr vollendet haben und auf Grund einer Querschnittlähmung, einer beidseitigen Beinamputation, einer genetischen Muskeldystrophie, einer Encephalitis disseminata oder einer infantilen Cerebralparese zur eigenständigen Lebensführung überwiegend auf den selbständigen Gebrauch eines Rollstuhles oder eines technisch adaptierten Rollstuhles angewiesen sind, ist mindestens ein Pflegebedarf entsprechend der Stufe 3 anzunehmen.
 (2) Liegt bei Personen gemäß Abs. 1 eine Stuhl- oder Harninkontinenz bzw. eine Blasen- oder Mastdarmlähmung vor, ist mindestens ein Pflegebedarf entsprechend der Stufe 4 anzunehmen.
 (3) Liegt bei Personen gemäß Abs. 1 ein deutlicher Ausfall von Funktionen der oberen Extremitäten vor, ist mindestens ein Pflegebedarf entsprechend der Stufe 5 anzunehmen.
 (4) Bei hochgradig sehbehinderten Personen ist mindestens ein Pflegebedarf entsprechend der Stufe 3 anzunehmen. Als hochgradig sehbehindert gilt, wer am besseren Auge mit optimaler Korrektur eine Sehleistung mit
@@ -193,7 +195,7 @@ Stufe 7 ....................................... 21 074 S.
 § 10. Anspruchsberechtigte, Anspruchswerber, gesetzliche Vertreter und Sachwalter, zu deren Wirkungsbereich die Antragstellung auf Gewährung oder die Empfangnahme von Pflegegeld gehört, sind verpflichtet, jede ihnen bekannte Veränderung in den Voraussetzungen für den Pflegegeldbezug, die den Verlust, eine Minderung, das Ruhen des Anspruches oder eine Anrechnung auf das Pflegegeld begründet, binnen vier Wochen dem zuständigen Entscheidungsträger anzuzeigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12114979","since":"1999-01-01","amended_by":"BGBl. I Nr. 111/1998"} -->
+<!-- {"label":"§ 11","id":"NOR40019288","since":"2001-07-01","amended_by":"BGBl. I Nr. 69/2001"} -->
 
 **Ersatz zu Unrecht empfangener Pflegegelder**
 § 11. (1) Wurden Pflegegelder zu Unrecht empfangen, so sind sie dem Entscheidungsträger zu ersetzen, wenn der Zahlungsempfänger den Bezug durch bewußt unwahre Angaben, bewußte Verschweigung wesentlicher Tatsachen oder Verletzung der Anzeigepflicht (§ 10) herbeigeführt hat oder wenn der Zahlungsempfänger erkennen mußte, daß das Pflegegeld nicht oder nicht in dieser Höhe gebührte.
@@ -202,10 +204,10 @@ Stufe 7 ....................................... 21 074 S.
 (4) Kann keine Aufrechnung stattfinden, so sind zu Unrecht empfangene Pflegegelder zurückzufordern.
 (5) Ist die sofortige Hereinbringung durch Aufrechnung oder Rückzahlung auf Grund der wirtschaftlichen Verhältnisse des Ersatzpflichtigen oder nach der Lage des Falles nicht möglich oder unbillig, ist die Abstattung in Raten zu bewilligen oder kann die Forderung vom Entscheidungsträger gestundet werden. Stundungszinsen sind nicht vorzuschreiben.
 (6) Wenn die Verpflichtung zum Ersatz zu Unrecht empfangener Pflegegelder eine besondere Härte bedeuten würde oder wenn das Verfahren mit Kosten oder Weiterungen verbunden wäre, die in keinem Verhältnis zum zu Unrecht empfangenen Betrag stehen würden, kann der Entscheidungsträger von der Hereinbringung absehen.
-(7) (Anm.: aufgehoben durch BGBl. Nr. 131/1995)
+(7) Pflegegelder, die für einen nach dem Zeitpunkt des Todes liegenden Zeitraum ausgezahlt wurden, sind zu ersetzen. Empfang in gutem Glauben kann nicht eingewendet werden. Abs. 5 und 6 gelten sinngemäß.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12114980","since":"1999-01-01","amended_by":"BGBl. I Nr. 111/1998"} -->
+<!-- {"label":"§ 12","id":"NOR40019289","since":"2001-07-01","amended_by":"BGBl. I Nr. 69/2001"} -->
 
 **Ruhen des Anspruches**
 § 12. (1) Der Anspruch auf Pflegegeld ruht
@@ -216,10 +218,11 @@ Stufe 7 ....................................... 21 074 S.
 (2) Die Träger der Kranken- und Unfallversicherung sowie die Krankenfürsorgeanstalten sind verpflichtet, dem zuständigen Entscheidungsträger einen stationären Aufenthalt gemäß Abs. 1 Z 1 eines Pflegegeldbeziehers umgehend zu melden.
 (3) Das Pflegegeld ist auf Antrag weiter zu leisten
 - 1. für die Dauer von höchstens drei Monaten des stationären Aufenthaltes gemäß Abs. 1 Z 1 in dem Umfang, in dem pflegebedingte Aufwendungen nachgewiesen werden, die sich aus einem der Pflichtversicherung nach dem ASVG unterliegenden Dienstverhältnis (Vollversicherung oder Teilversicherung in der Unfallversicherung) eines Pflegegeldbeziehers mit einer Pflegeperson oder der Erfüllung des Tatbestandes gemäß § 2 Abs. 1 Z 4 GSVG ergeben. Das Pflegegeld ist jedoch über diesen Zeitraum hinaus weiter zu leisten, wenn damit für den Pflegebedürftigen eine besondere Härte vermieden wird;
-- 2. für die Dauer des stationären Aufenthaltes gemäß Abs. 1 Z 1 in dem Umfang der Beitragshöhe für die Weiterversicherung einer Pflegeperson gemäß § 77 Abs. 6 ASVG, § 33 Abs. 9 GSVG, § 8 FSVG oder § 28 Abs. 6 BSVG;
+- 2. für die Dauer des stationären Aufenthaltes gemäß Abs. 1 Z 1 in dem Umfang der Beitragshöhe für die Weiterversicherung einer Pflegeperson gemäß § 77 Abs. 6 ASVG, § 33 Abs. 9 GSVG, § 8 FSVG oder § 28 Abs. 6 BSVG oder der Beitragshöhe für die Selbstversicherung einer Pflegeperson gemäß § 589 Abs. 5
+ASVG;
 - 3. während des stationären Aufenthaltes gemäß Abs. 1 Z 1, wenn und solange auch die Pflegeperson als Begleitperson stationär aufgenommen wurde, weil der Aufenthalt ohne diese nicht möglich wäre oder bei Kindern, unmündigen Minderjährigen oder geistig Behinderten in deren Interesse erforderlich ist.
 (4) Wird das Pflegegeld aliquotiert, so ist der Kalendermonat einheitlich mit 30 Tagen anzunehmen. Für die Zeit des Ruhens des Anspruches auf Pflegegeld gemäß Abs. 1 Z 2 gebührt ein Taschengeld in Höhe von 10 vH des Pflegegeldes der Stufe 3.
-(5) Bescheide über das Ruhen des Pflegegeldes gemäß Abs. 1 Z 1 sind nur dann zu erlassen, wenn dies der Pflegegeldbezieher innerhalb einer Frist von einem Monat nach dem Wegfall des Ruhensgrundes beantragt.
+(5) Bescheide über das Ruhen des Pflegegeldes gemäß Abs. 1 Z 1 sind nur dann zu erlassen, wenn dies der Pflegegeldbezieher innerhalb einer Frist von drei Monaten nach dem Wegfall des Ruhensgrundes beantragt.
 (6) Hat der Entscheidungsträger Pflegegelder angewiesen, die gemäß Abs. 1 nicht mehr auszuzahlen waren, so sind diese Pflegegelder auf das Taschengeld oder künftig auszuzahlendes Pflegegeld anzurechnen.
 
 ## § 13
@@ -257,13 +260,14 @@ stationär gepflegt, so geht für die Zeit dieser Pflege der Anspruch auf Pflege
 § 15. Die Exekutionsordnung, RGBl. Nr. 79/1896, regelt, inwieweit Pflegegelder nach diesem Bundesgesetz verpfändet und gepfändet werden können.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12107011","since":"1993-07-01"} -->
+<!-- {"label":"§ 16","id":"NOR40019290","since":"2001-07-01","amended_by":"BGBl. I Nr. 69/2001"} -->
 
 **Übergang von Schadenersatzansprüchen**
 § 16. (1) Kann ein Bezieher von Pflegegeld den Ersatz des Schadens, der ihm durch einen Unfall oder ein sonstiges Ereignis entstanden ist, auf Grund anderer Rechtsvorschriften beanspruchen, so geht dieser Anspruch insoweit auf den Bund oder den Träger der Sozialversicherung über, als dieser aus diesem Anlaß Pflegegeld zu leisten hat. Dies gilt nicht für den Anspruch auf Schmerzengeld.
 (2) Der Entscheidungsträger hat Ersatzbeträge, die der Ersatzpflichtige dem Bezieher von Pflegegeld in Unkenntnis des Anspruchsüberganges gemäß Abs. 1 geleistet hat, auf das Pflegegeld anzurechnen. Im Ausmaß der Anrechnung erlischt der auf den Bund oder Träger der Sozialversicherung übergegangene Ersatzanspruch gegen den Ersatzpflichtigen.
 (3) § 332 Abs. 3, 5 und 6, §§ 333 bis 335 ASVG, § 190 Abs. 3 GSVG, § 3 FSVG, § 178 Abs. 3 BSVG, § 125 Abs. 3 und 4 B-KUVG sowie § 94 Abs. 3 und 4 HVG sind anzuwenden.
-(4) Zur Entscheidung von Streitigkeiten betreffend Schadenersatz sind die ordentlichen Gerichte berufen.
+(4) Der Bezieher von Pflegegeld, sein gesetzlicher Vertreter oder Sachwalter, zu dessen Wirkungsbereich die Empfangnahme von Pflegegeld gehört, ist verpflichtet, dem Entscheidungsträger über alle für die Prüfung bzw. Durchsetzung von Ansprüchen nach den Abs. 1 bis 3 maßgebenden Umstände binnen vier Wochen wahrheitsgemäß Auskunft zu erteilen.
+(5) Zur Entscheidung von Streitigkeiten betreffend Schadenersatz sind die ordentlichen Gerichte berufen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12111485","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -309,7 +313,7 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (3) Die Gebühren für die Zustellung der nach diesem Bundesgesetz gewährten Pflegegelder im Inland trägt der Bund bzw. der zuständige Unfallversicherungsträger.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12114985","since":"1999-01-01","amended_by":"BGBl. I Nr. 111/1998"} -->
+<!-- {"label":"§ 22","id":"NOR40019292","since":"2001-07-01","amended_by":"BGBl. I Nr. 69/2001"} -->
 
 **4. ABSCHNITT**
 **Entscheidungsträger**
@@ -317,16 +321,16 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 Für Personen nach
 - 1. § 3 Abs. 1 Z 1 lit. a bis f und Z 7 der für die Gewährung der Vollrente, Pension oder des Sonderruhegeldes zuständige Sozialversicherungsträger;
 - 2. § 3 Abs. 1 Z 2 und 3 der zuständige Unfallversicherungsträger;
-- 3. § 3 Abs. 1 Z 4 lit. a und i, ausgenommen im Bereich der Post und Telekom Austria Aktiengesellschaft, sowie lit. f, g, h und k das Bundespensionsamt;
+- 3. § 3 Abs. 1 Z 4 lit. a und i, ausgenommen im Bereich der Österreichischen Post Aktiengesellschaft, der Telekom Austria Aktiengesellschaft und der Österreichischen Postbus Aktiengesellschaft, sowie lit. f, g, h und k das Bundespensionsamt;
 - 4. § 3 Abs. 1 Z 4 lit. d gemäß
   - a) (Verfassungsbestimmung) Art. IV des Bezügegesetzes der Präsident des Nationalrates,
   - b) Art. V des Bezügegesetzes die Bundesregierung,
   - c) (Verfassungsbestimmung) Art. VI des Bezügegesetzes der Präsident des Nationalrates, sofern die Ansprüche auf ein Mitglied der Volksanwaltschaft, den Präsidenten oder Vizepräsidenten des Rechnungshofes zurückgehen,
   - d) Art. VI des Bezügegesetzes die Bundesregierung, sofern die Ansprüche auf ein Mitglied der Bundesregierung, einen Staatssekretär oder einen Landeshauptmann zurückgehen;
-- 5. § 3 Abs. 1 Z 4 lit. a und i - im Bereich der Post und Telekom Austria Aktiengesellschaft die gemäß § 17 Abs. 3 des Poststrukturgesetzes (PTSG), BGBl. Nr. 201/1996, eingerichteten nachgeordneten Personalämter;
+- 5. § 3 Abs. 1 Z 4 lit. a und i im Bereich der Österreichischen Post Aktiengesellschaft und der Telekom Austria Aktiengesellschaft die gemäß § 17 Abs. 3 des Poststrukturgesetzes (PTSG), BGBl. Nr. 201/1996, eingerichteten nachgeordneten Personalämter, sowie im Bereich der Österreichischen Postbus Aktiengesellschaft das gemäß § 17 Abs. 2 PTSG eingerichtete Personalamt;
 - 6. § 3 Abs. 1 Z 4 lit. e der Bundeskanzler;
 - 7. § 3 Abs. 1 Z 1 lit. g, Z 5 lit. a, b und d, Z 6 lit. a und b sowie Z 8 das Bundesamt für Soziales und Behindertenwesen;
-- 7a. § 3 Abs. 1 Z 4 lit. j die Österreichischen Bundesbahnen;
+- 7a. § 3 Abs. 1 Z 4 lit. j und l die Österreichischen Bundesbahnen;
 - 8. § 3 Abs. 1 Z 5 lit. c sowie Z 6 lit. c der Landeshauptmann;
 - 9. § 3 Abs. 1 Z 4 lit. b und c der Landeshauptmann; im Bereich des Landes Oberösterreich für Personen nach § 3 Abs. 1 Z 4 lit. b der Landesschulrat.
 (2) Bezüglich der örtlichen Zuständigkeit gelten die beim jeweiligen Entscheidungsträger in Vollziehung der im § 3 genannten Normen anzuwendenden Bestimmungen.
@@ -393,14 +397,6 @@ Für Personen nach
 § 28. (1) Bescheide über Anträge auf Zuerkennung des Pflegegeldes sind binnen sechs Monaten nach dem Einlangen des Antrages zu erlassen. Zeiten, während derer das Verfahren gemäß § 38 zweiter Satz AVG ausgesetzt ist, sind in diese Frist nicht einzurechnen.
 (2) Hat der Entscheidungsträger einen Bescheid zu erlassen, kann er dies aber innerhalb der Frist nach Abs. 1 nicht, weil der Sachverhalt noch nicht genügend geklärt ist, so hat er, wenn seine Leistungspflicht dem Grunde nach feststeht, die Leistung zu bevorschussen; § 8 Abs. 2 und 3 sind anzuwenden.
 
-## § 29
-<!-- {"label":"§ 29","id":"NOR12107024","since":"1993-07-01"} -->
-
-**Information und Kontrolle**
-§ 29. (1) Die Entscheidungsträger haben den Anspruchsberechtigten, seinen gesetzlichen oder bevollmächtigten Vertreter bzw. den Sachwalter über den Zweck des Pflegegeldes (§ 1) zu informieren.
-(2) Die Entscheidungsträger sind berechtigt, die zweckgemäße Verwendung des Pflegegeldes zu kontrollieren; die im Abs. 1 genannten Personen haben die dazu erforderlichen Auskünfte zu erteilen. Wenn Hinweise auf eine drohende Unterversorgung vorliegen, ist auch der Zutritt zu den Wohnräumen des Pflegebedürftigen zu gewähren.
-(3) Wenn die im Abs. 1 genannten Personen ihren Verpflichtungen gemäß Abs. 2 nicht oder nicht ausreichend nachkommen, kann das Pflegegeld für die Dauer der Weigerung gemindert, entzogen oder durch Sachleistungen ersetzt werden (§ 20).
-
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12107025","since":"1993-07-01"} -->
 
@@ -420,7 +416,7 @@ Für Personen nach
 § 32. Die Entscheidungsträger und Gerichte sind ermächtigt, die auf Grund der im § 3 genannten Normen verarbeiteten Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Generalien, Versicherungsnummer, Art und Einschätzung der Gesundheitsschädigung, das sind Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes zu ermitteln und zu verarbeiten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12114991","since":"1999-01-01","amended_by":"BGBl. I Nr. 111/1998"} -->
+<!-- {"label":"§ 33","id":"NOR40019293","since":"2001-07-01","amended_by":"BGBl. I Nr. 69/2001"} -->
 
 **Mitwirkung**
 § 33. (1) Die Entscheidungsträger und die übrigen Träger der Sozialversicherung, die Bezirksverwaltungsbehörden und Ämter der Landesregierungen sind verpflichtet, auf Verlangen einander sowie den Gerichten die zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes erforderlichen Daten im Sinne des Datenschutzgesetzes betreffend Generalien der Anspruchsberechtigten oder Anspruchswerber, Versicherungsnummer, Zugehörigkeit zum anspruchsberechtigten Personenkreis (§ 3), Art und Einschätzung der Gesundheitsschädigung, das sind Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zu übermitteln.
@@ -440,8 +436,36 @@ Für Personen nach
 - 13. Auszahlungsbetrag der Pflegegelder
 - 14. Datum und Art der Anträge
 - 15. Datum und Art der Erledigungen.
-(3) Die Gemeinden, die Abgabenbehörden des Bundes, die öffentlichen und privaten Krankenanstalten sowie die Krankenfürsorgeanstalten sind verpflichtet, auf begründetes Ersuchen der Entscheidungsträger oder der Gerichte im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken, wenn dies im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist. Die Mitwirkungspflicht umfaßt auch die Übermittlung von Daten im Sinne des Abs. 1.
+(3) Die Gemeinden, die Abgabenbehörden des Bundes, die öffentlichen und privaten Krankenanstalten, die Krankenfürsorgeanstalten und die gesetzlichen beruflichen Vertretungen der Rechtsanwälte sind verpflichtet, auf begründetes Ersuchen der Entscheidungsträger oder der Gerichte im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken, wenn dies im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist. Die Mitwirkungspflicht umfasst auch die Übermittlung von Daten im Sinne des Abs. 1.
 (4) Sind in Angelegenheiten nach diesem Bundesgesetz die im § 22 Abs. 1 Z 3, 4, 6, 7 und 8 genannten Entscheidungsträger zuständig, so obliegen die Mitwirkung an der Berechnung und Zahlbarstellung des Pflegegeldes sowie die Mitwirkung an der Durchführung von Verfahren nach diesem Bundesgesetz der Bundesrechenzentrum GmbH.
+
+## § 33a
+<!-- {"label":"§ 33a","id":"NOR40019294","since":"2001-07-01","amended_by":"BGBl. I Nr. 69/2001"} -->
+
+**6a. Abschnitt**
+**Qualitätssicherung**
+**Qualitätssicherung**
+§ 33a. Die Entscheidungsträger (§ 22) können Maßnahmen zur Qualitätssicherung durchführen. Insbesondere können sie in Form von Hausbesuchen überprüfen, ob eine den Bedürfnissen der pflegebedürftigen Person entsprechende Pflege gegeben ist, und erforderlichenfalls durch Information und Beratung zu deren Verbesserung beitragen. Dabei sollen nach Möglichkeit auch die an der konkreten Pflegesituation beteiligten Personen einbezogen werden.
+
+## § 33b
+<!-- {"label":"§ 33b","id":"NOR40019295","since":"2001-07-01","amended_by":"BGBl. I Nr. 69/2001"} -->
+
+**Information und Kontrolle**
+§ 33b. (1) Die Entscheidungsträger haben den Anspruchsberechtigten, seinen gesetzlichen oder bevollmächtigten Vertreter bzw. den Sachwalter über den Zweck des Pflegegeldes (§ 1) zu informieren.
+(2) Die Entscheidungsträger sind berechtigt, die zweckgemäße Verwendung des Pflegegeldes zu kontrollieren; die im Abs. 1 genannten Personen haben die dazu erforderlichen Auskünfte zu erteilen. Wenn Hinweise auf eine drohende Unterversorgung vorliegen, ist auch der Zutritt zu den Wohnräumen des Pflegebedürftigen zu gewähren.
+(3) Wenn die im Abs. 1 genannten Personen ihren Verpflichtungen gemäß Abs. 2 nicht oder nicht ausreichend nachkommen, kann das Pflegegeld für die Dauer der Weigerung gemindert, entzogen oder durch Sachleistungen ersetzt werden (§ 20).
+
+## § 33c
+<!-- {"label":"§ 33c","id":"NOR40019296","since":"2001-07-01","amended_by":"BGBl. I Nr. 69/2001"} -->
+
+**Förderung von Projekten der Pflegevorsorge**
+§ 33c. (1) Der Bundesminister für soziale Sicherheit und Generationen kann Projekte gemeinnütziger Organisationen der freien Wohlfahrtspflege auf Ansuchen fördern, wenn diese Belange der Pflegevorsorge beinhalten und von überregionaler Bedeutung sind.
+Solche Projekte sind insbesondere:
+- 1. Maßnahmen zur Qualitätssicherung;
+- 2. Öffentlichkeitsarbeit zur Bewusstseinsbildung für Probleme pflegebedürftiger Menschen;
+- 3. Herausgabe fachspezifischer Informationen.
+(2) Auf die Gewährung von Förderungen gemäß Abs. 1 besteht kein Rechtsanspruch. Sie erfolgen in Form von Zuschüssen im Rahmen der jeweils im Bundesfinanzgesetz für diesen Zweck verfügbaren Mittel.
+(3) Vor der Gewährung eines Zuschusses hat sich der Förderungswerber dem Bund gegenüber zu verpflichten, über die widmungsgemäße Verwendung Bericht zu erstatten, Rechnung zu legen und zum Zweck der Überprüfung der widmungsgemäßen Verwendung des Zuschusses Organen des Bundes die erforderlichen Auskünfte zu erteilen sowie Einsicht in die Bücher und Belege und Besichtigungen an Ort und Stelle zu gestatten. Ferner hat sich der Förderungswerber zu verpflichten, bei widmungswidriger Verwendung von Zuschüssen oder Nichteinhaltung der erwähnten Verpflichtungen die Zuschüsse an den Bund zurückzuzahlen, wobei der zurückzuzahlende Betrag für die Zeit von der Auszahlung bis zur Rückzahlung mit einem Zinsfuß zu verzinsen ist, der 3 vH über dem Basiszinssatz (Art. I § 1 des 1. Euro-Justiz-Begleitgesetzes, BGBl. I Nr. 125/1998) liegt.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12107355","since":"1993-07-01","amended_by":"BGBl. Nr. 457/1993"} -->
