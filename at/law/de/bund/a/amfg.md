@@ -172,10 +172,59 @@ Vor der Entscheidung über den Antrag ist der Beirat für Arbeitsmarktpolitik an
 (7) Die Bewilligung kann vom Bundesminister für soziale Verwaltung widerrufen werden, wenn von der erteilten Befugnis während eines Zeitraumes von mindestens zwölf aufeinanderfolgenden Monaten kein Gebrauch gemacht wurde oder während eines solchen Zeitraumes Vermittlungen in so geringem Umfang vorgenommen wurden, daß dies einer Nichtausübung der Vermittlungstätigkeit gleichkommt.
 (8) Abweichend von der Vorschrift des Abs. 2 lit. a ist Ausländern gegen Nachweisung der materiellen Gegenseitigkeit durch den Staat, dem sie angehören, die Durchführung der entgeltlichen Arbeitsvermittlung zu bewilligen.
 
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR12095858","since":"1983-02-10","amended_by":"BGBl. Nr. 61/1983"} -->
+
+Abschnitt IV
+Arbeitsmarktpolitische Förderungsmaßnahmen
+Beihilfen zur Förderung von arbeitsmarktpolitischen
+Betreuungseinrichtungen
+§ 18a. (1) Zur Erreichung des Vollbeschäftigungszieles im Sinne des § 1 Abs. 1 können nach Abschluß einer entsprechenden Vereinbarung mit dem durch den Bundesminister für soziale Verwaltung vertretenen Bund gemeinnützigen Einrichtungen, die Aufgaben mit dem Ziele der Erlangung und Aufrechterhaltung einer Beschäftigung wahrnehmen und welche die gesetzlichen Voraussetzungen für die Durchführung dieser Aufgaben erfüllen, Beihilfen gewährt werden.
+(2) Beihilfen können auch öffentlich-rechtlichen Körperschaften (mit Ausnahme der Gebietskörperschaften) und gemeinnützigen Einrichtungen zur Erfüllung von Aufgaben, die den im Abs. 1 umschriebenen Zielen dienen und an denen ein besonderes arbeitsmarktpolitisches Interesse besteht, gewährt werden.
+
+## § 18b
+<!-- {"label":"§ 18b","id":"NOR12095859","since":"1983-02-10"} -->
+
+§ 18b. (1) Beihilfen gemäß § 18a können den Beihilfenwerbern als Zuschüsse bis zur Höhe des ihnen entstehenden Personal- und Sachaufwandes gewährt werden.
+(2) Innerhalb der sich aus Abs. 1 ergebenden Begrenzung ist die Gewährung der Beihilfe zur Durchführung von Aufgaben nach § 18a an folgende weitere Voraussetzungen gebunden:
+- 1. Die Beihilfe ist unter Berücksichtigung der arbeitsmarktpolitischen Bedeutung der Aufgaben nur so hoch festzusetzen, daß der angestrebte Erfolg erreicht wird.
+- 2. Die Durchführung der Aufgaben wäre ohne Förderung nicht oder nicht in dem notwendigen Umfang möglich.
+- 3. Die Durchführung der Aufgaben muß nach Berücksichtigung der Beihilfe auch finanziell gesichert sein.
+- 4. Die Einrichtung hat nach Maßgabe ihrer wirtschaftlichen Leistungsfähigkeit finanziell beizutragen.
+(3) Ist eine Eigenleistung der Einrichtung im Zeitpunkt der Gewährung der Förderung wirtschaftlich nicht zumutbar und liegt ein besonderes arbeitsmarktpolitisches Interesse vor, so kann von der Eigenleistung im Sinne des Abs. 2 Z 4 ausnahmsweise abgesehen werden.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12095861","since":"1983-02-10"} -->
+
+§ 20. (1) Beihilfen gemäß § 19 Abs. 1 lit. a können den Beihilfenwerbern als Zuschüsse zu den Kosten der Berufsausbildung in einem Lehrberuf je nach der Lage des Falles in Form von laufenden Beihilfen, als einmalige Beihilfe oder in beiden Formen gewährt werden, wenn ohne Gewährung einer Beihilfe die Möglichkeit der Ausbildung in Frage gestellt wäre. Ob die Gewährung einer laufenden oder einer einmaligen Beihilfe oder ob die Gewährung der Beihilfen beider Formen in Betracht kommt und die Höhe derselben richtet sich nach den persönlichen Verhältnissen des Beihilfenwerbers. Als laufende Beihilfe kann ein Zuschuß bis zu 500 S monatlich, als einmalige Beihilfe kann entweder einmal für die gesamte Dauer der Lehrzeit oder einmal je Lehrjahr ein Zuschuß bis zu 1000 S gewährt werden. Sollte auf Grund geänderter wirtschaftlicher Verhältnisse mit den festgesetzten Höchstsätzen das Auslangen nicht mehr gefunden werden, so hat das Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Finanzen unter Bedachtnahme darauf entsprechende neue Höchstgrenzen festzusetzen.
+(2) Beihilfen gemäß § 19 Abs. 1 lit. b können den Beihilfenwerbern gewährt werden als Zuschüsse
+- a) zu den Teilnahme- und Beitragskosten,
+- b) zu den Reise-, Unterkunfts- und Verpflegungskosten,
+- c) zur Deckung des Lebensunterhaltes,
+- d) zur Deckung der erhöhten Kosten des Lebensunterhaltes bei einer allenfalls erforderlichen getrennten Haushaltsführung bis zur Dauer eines Jahres,
+und zwar im Falle der lit. c in der Höhe von höchstens 80 vH des letzten Bruttoarbeitsentgeltes, mindestens jedoch in der Höhe des sich im Falle der Arbeitslosigkeit in diesem Zeitpunkt nach dem Arbeitslosenversicherungsgesetz 1958 ergebenden Arbeitslosengeldes. Für den Fall, daß ein Bruttoarbeitsentgelt nicht gegeben ist, gilt als Bruttoarbeitsentgelt das niedrigste kollektivvertragliche Bruttoarbeitsentgelt eines über 18 Jahre alten mit leichten Tätigkeiten beschäftigten Metallhilfsarbeiters gemäß dem lohnrechtlichen Teil zum Kollektivvertrag für eisen- und metallerzeugende und -verarbeitende Industrie und Gewerbe Österreichs. Innerhalb der in den vorangehenden Sätzen bezeichneten Grenzen ist der Zuschuß unter Berücksichtigung der persönlichen Verhältnisse des Teilnehmers und des Bedarfes der Wirtschaft an Arbeitskräften mit den durch die beabsichtigte Schulung erreichbaren Qualifikationen jeweils so festzusetzen, daß die im § 19 Abs. 1 lit. b genannten Ziele erreicht werden können. In den Fällen der lit. a, b und d können Zuschüsse unter Bedachtnahme auf die persönlichen Verhältnisse des Teilnehmers bis zur Höhe der tatsächlich entstehenden Kosten gewährt werden.
+(3) Beihilfen gemäß § 19 Abs. 1 lit. c können den Beihilfenwerbern als Zuschüsse zu den notwendigen Vorstellungs- und Bewerbungskosten bis zur tatsächlich entstehenden Höhe gewährt werden, wenn ohne eine solche Beihilfe eine Vorstellung oder Bewerbung im Hinblick auf die persönlichen Verhältnisse des Beihilfenwerbers nicht möglich wäre.
+(4) Beihilfen gemäß § 19 Abs. 1 lit. d können den Beihilfenwerbern als Zuschüsse zu den Kosten der Reise und der Übersiedlung nach dem neuen Aufenthaltsort bis zur tatsächlich entstehenden Höhe gewährt werden, wenn zur Erlangung eines Arbeits- oder eines Ausbildungsplatzes ein Wechsel des Aufenthaltsortes notwendig ist, die voraussichtliche Dauer der Beschäftigung und die persönlichen Verhältnisse des Beihilfenwerbers dies rechtfertigen. Solche Beihilfen können auch als Zuschüsse zu den Reise- und Übersiedlungskosten der Familienangehörigen, die zur Fortsetzung oder Aufnahme der Hausgemeinschaft an den neuen Aufenthaltsort mitreisen oder nachfolgen, gewährt werden, wenn die für die Beihilfengewährung an den Arbeitnehmer erforderlichen Voraussetzungen sinngemäß gegeben sind und ihre Unterkunft gesichert ist.
+(5) Beihilfen gemäß § 19 Abs. 1 lit. e können den Beihilfenwerbern als Zuschüsse zur Deckung der erhöhten Kosten des Lebensunterhaltes, die durch die Notwendigkeit, einen getrennten Haushalt zu führen, verursacht sind, bis zu einem Jahr nach Aufnahme der Beschäftigung gewährt werden, wenn die persönlichen Verhältnisse des Beihilfenwerbers dies erfordern und wenn anzunehmen ist, daß das Dienstverhältnis voraussichtlich längere Zeit dauern wird und nicht durch eine vertragliche Regelung eine Entschädigung für eine getrennte Haushaltsführung vorgesehen ist. Die Beihilfe kann unter den vorerwähnten Voraussetzungen bis zu einem weiteren Jahr gewährt werden, wenn die Trennung durch lokale oder regionale Besonderheiten des Angebotes oder Bedarfes an Arbeitskräften oder durch besondere Schwierigkeiten bei der Beschaffung einer geeigneten Wohnung am Arbeitsort bedingt ist und der arbeitsmarktpolitische Erfolg nur durch Weitergewährung der Beihilfe erreicht werden kann; sie kann auch über diesen Zeitraum hinaus gewährt werden, wenn der Beihilfenwerber eine Person im Sinne des § 16 ist.
+(6) Beihilfen gemäß § 19 Abs. 1 lit. f können den Beihilfenwerbern als Zuschüsse zu den Fahrtkosten zwischen Wohnsitz bzw. Aufenthalt und Arbeitsort bis zur tatsächlich entstehenden Höhe und bis zu einem Jahr nach Aufnahme der Beschäftigung gewährt werden, wenn infolge lokaler oder regionaler Besonderheiten des Angebotes oder Bedarfes an Arbeitskräften oder infolge Schwierigkeiten bei der Beschaffung einer geeigneten Wohnung am Arbeitsort in regelmäßigen Abständen, mindestens einmal monatlich, Fahrten zwischen Wohnsitz bzw. Aufenthalt und Arbeitsort notwendig sind, die voraussichtliche Dauer der Beschäftigung und die persönlichen Verhältnisse des Beihilfenwerbers dies rechtfertigen und nicht durch eine vertragliche Regelung eine Entschädigung für die Fahrtkosten vorgesehen ist. Die Beihilfe kann unter den vorerwähnten Voraussetzungen bis zu einem weiteren Jahr gewährt werden, wenn der Niederlassung am Arbeitsort besondere Schwierigkeiten entgegenstehen und der arbeitsmarktpolitische Erfolg nur durch Weitergewährung der Beihilfe erreicht werden kann.
+(7) Beihilfen gemäß § 19 Abs. 1 lit. g können den Beihilfenwerbern zur Beschaffung der notwendigen Arbeitskleidung, Arbeitsausrüstung und Arbeitsplatzausrüstung entweder als unverzinsliches Darlehen oder als Zuschuß gewährt werden, wenn der Beihilfenwerber nicht über die zur Beschaffung erforderlichen Mittel verfügt und dadurch die Arbeitsaufnahme in Frage gestellt wäre. Als Darlehen kann ein Betrag bis zur Höhe der Anschaffungskosten, rückzahlbar in gleichen Monatsraten, längstens innerhalb von zwei Jahren, gerechnet ab dem Tag der ersten Lohnzahlung, gewährt werden. Als Zuschuß kann die Beihilfe für Behinderte bis zur Höhe der Anschaffungskosten gewährt werden. Das gleiche gilt, wenn die Rückzahlung eines Darlehens von vornherein oder bei einem bereits gewährten Darlehen nachträglich im Hinblick auf die persönlichen Verhältnisse eine besondere Härte darstellen würde.
+(8) Beihilfen gemäß § 19 Abs. 1 lit. h können den Beihilfenwerbern zur Überbrückung des Zeitraumes, der zwischen dem Antritt einer neuen Beschäftigung und der ersten Lohnauszahlung liegt, entweder als unverzinsliches Darlehen oder als Zuschuß gewährt werden, wenn sie nicht über die zur Bestreitung des Lebensunterhaltes erforderlichen Mittel in diesem Zeitraum verfügen. Als Darlehen kann ein Betrag bis zur Höhe des für diesen Zeitraum gebührenden Entgeltes, rückzahlbar längstens innerhalb von zwei Jahren, gerechnet ab dem Tag der ersten Lohnauszahlung, gewährt werden. Als Zuschuß kann die Beihilfe bis zur selben Höhe dann gewährt werden, wenn die Rückzahlung eines Darlehens von vornherein oder bei einem bereits gewährten Darlehen nachträglich im Hinblick auf die persönlichen Verhältnisse eine besondere Härte darstellen würde.
+(9) Beihilfen gemäß § 19 Abs. 1 lit. i können den Beihilfenwerbern als Zuschuß gewährt werden, wenn im Zusammenhang mit der Arbeitsaufnahme wegen der Entfernung des Arbeitsortes vom bisherigen Wohnort eine Übersiedlung notwendig ist, die voraussichtliche Dauer der Beschäftigung und die persönlichen Verhältnisse des Beihilfenwerbers dies rechtfertigen. Die Beihilfe kann einmalig bis zu einer Höhe von 5 000 S, in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses, wenn der arbeitsmarktpolitische Erfolg anders nicht erreichbar wäre, bis zu einer Höhe von 10 000 S gewährt werden.
+(10) Beihilfen gemäß § 19 Abs. 1 lit. j können den Beihilfenwerbern als Zuschüsse für die ortsüblichen Kosten von festen oder beweglichen Unterkünften im Ausbildungs- oder Arbeitsort gewährt werden, wenn infolge lokaler oder regionaler Besonderheiten des Angebotes oder Bedarfs an Arbeitskräften die Aufnahme einer Ausbildung in einem Lehrberuf oder einer Beschäftigung außerhalb des Wohnortes notwendig ist und nicht durch eine vertragliche Regelung eine Entschädigung für die ortsüblichen Kosten vorgesehen ist. Der Zuschuß kann bis zur halben Höhe der ortsüblichen Kosten bis zum Abschluß der Lehrausbildung bzw. bis zu einem Jahr nach Aufnahme der Beschäftigung gewährt werden. Wenn der arbeitsmarktpolitische Erfolg anders nicht erreichbar wäre, kann in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses die Beihilfe bis zu einem weiteren Jahr gewährt werden.
+(11) Beihilfen gemäß § 19 Abs. 1 lit. k können den Beihilfenwerbern als Zuschuß gewährt werden, wenn hinsichtlich des Wirtschaftszweiges, zu dem der Betrieb gehört, der Bundesminister für soziale Verwaltung einer Feststellung im Sinne des § 1 Abs. 3 des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973, getroffen hat, der Zusammenhang zwischen der Betriebseinschränkung oder -stillegung und den wirtschaftlichen Schwierigkeiten im Sinne des § 19 Abs. 1 lit. k gegeben ist, der Beihilfenwerber in dem betreffenden Wirtschaftszweig in der Regel mindestens drei Jahre beschäftigt war, mit der Lösung des Beschäftigungsproblems für den Beihilfenwerber eine außergewöhnliche örtliche oder eine mit einer längeren Arbeitsmarktausbildung verbundene berufliche Umstellung verbunden ist und ohne die Gewährung des Zuschusses eine arbeitsmarktpolitisch wünschenswerte Lösung des Beschäftigungsproblems des Beihilfenwerbers nicht möglich wäre. Der Zuschuß kann einmalig bis zu einer Höhe von 20 000 S gewährt werden.
+(12) Beihilfen gemäß § 19 Abs. 1 lit. l können den Beihilfenwerbern als Zuschüsse zu den Kosten der Betreuung gewährt werden, wenn ihnen wegen ihrer Betreuungspflichten für Kinder ohne anderweitige Vorsorge für die Erfüllung dieser Betreuungspflichten die Aufnahme oder Beibehaltung einer Beschäftigung erschwert wäre. Der Zuschuß kann unter Bedachtnahme auf die persönlichen Verhältnisses des Beihilfenwerbers bis zur halben Höhe der tatsächlich entstehenden Kosten, in Fällen eines außergewöhnlich dringenden arbeitsmarktpolitischen Erfordernisses bis zur vollen Höhe dieser Kosten gewährt werden.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12095863","since":"1973-05-01"} -->
 
 § 22. Der Bundesminister für soziale Verwaltung hat nach Anhörung des Beirates für Arbeitsmarktpolitik im Einvernehmen mit dem Bundesminister für Finanzen Richtlinien darüber zu erlassen, in welcher Weise die persönlichen Verhältnisses des Beihilfenwerbers bei Gewährung einer der im § 19 Abs. 1 und § 27 Abs. 1 lit. c genannten Beihilfen zu berücksichtigen sind und inwieweit diese Verhältnisse für die Bemessung der Dauer und Höhe ausschlaggebend sind. Insoweit diese Richtlinien Beihilfen gemäß § 19 Abs. 1 lit. a betreffen, ist auch das Einvernehmen mit dem Bundesminister für Handel, Gewerbe und Industrie herzustellen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12095864","since":"1983-02-10"} -->
+
+§ 23. (1) Auf Beihilfen gemäß §§ 18a, 18b, 19, 20, 21 und 26 Abs. 2 bis 4 und Abs. 7 besteht kein Rechtsanspruch.
+(2) Für den gleichen Zweck gewährte Beihilfen sind bei Gewährung von Beihilfen nach den Vorschriften dieses Abschnittes zu berücksichtigen.
+(3) Soweit der Berechnung von Beihilfen der tatsächliche Aufwand zugrunde zu legen ist, können vom Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik die Beihilfen für Förderungsfälle, für die sich im Hinblick auf ihre Gleichartigkeit und Häufigkeit Durchschnittssätze ermitteln lassen, in Form von Pauschalbeträgen festgesetzt werden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12095871","since":"1976-07-01"} -->
@@ -223,6 +272,16 @@ Beihilfen zum Ausgleich kurzfristiger Beschäftigungsschwankungen
 <!-- {"label":"§ 28b","id":"NOR12095878","since":"1973-05-01"} -->
 
 § 28b. Beihilfen gemäß § 27 Abs. 1 lit. c können als Zuschuß zu den Kosten für die Winterarbeitskleidung, zu Fahrtkosten für Heimfahrten zum Wohnsitz sowie zur Deckung der erhöhten Kosten des Lebensunterhaltes, wenn die Arbeit während der Wintermonate eine getrennte Haushaltsführung bedingt, gewährt werden. Hat der Dienstnehmer auf Grund gesetzlicher oder vertraglicher Verpflichtungen einen Anspruch auf solche Leistungen, so sind diese unter sinngemäßer Anwendungen des § 27 Abs. 3 dabei zu berücksichtigen. Die Höhe des Zuschusses ist unter Bedachtnahme auf die persönlichen Verhältnisse des Beihilfenwerbers festzulegen.
+
+## § 28c
+<!-- {"label":"§ 28c","id":"NOR12095879","since":"1983-02-10"} -->
+
+§ 28c. (1) Gemeinnützigen Einrichtungen, die in Verfolgung der Ziele gemäß § 27 Abs. 1 lit. a
+- 1. zum Zwecke der gebietsbezogenen sozialen und arbeitsmarktfördernden Entwicklungsarbeit vor allem im Hinblick auf die Eingliederung von arbeitsmarktmäßig besonders benachteiligten Personengruppen (§ 16) in den Arbeitsprozeß oder
+- 2. zur Herstellung von Voraussetzungen für die Errichtung von im § 28 Abs. 4 lit. c genannten Betrieben oder auf Gemeinnützigkeit gerichteten Einrichtungen und deren Beratung
+tätig werden, kann eine Beihilfe gewährt werden.
+(2) Die Beihilfe gemäß Abs. 1 kann als Zuschuß bis zur Höhe des entstehenden laufenden finanziellen Aufwandes, ausgenommen der Kosten für Investitionen, bis zu einem halben Jahr, in Fällen eines besonderen arbeitsmarktpolitischen Interesses bis zu einem Jahr gewährt werden. Sie kann bis zu einem weiteren Jahr verlängert werden, wenn der Verwirklichung des Aufgabenzieles besondere Schwierigkeiten entgegenstehen und der angestrebte arbeitsmarktpolitische Erfolg nur durch Weitergewährung erreicht werden kann.
+(3) Mit Aufgaben im Sinne des Abs. 1 können auch geeignete Fachleute für die im Abs. 2 genannten Zeiträume gegen Vergütung betraut werden. Durch diese Tätigkeit wird kein Dienstverhältnis zum Bund begründet.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12095881","since":"1976-07-01","amended_by":"BGBl. Nr. 388/1976"} -->
@@ -283,6 +342,16 @@ Beihilfen zum Ausgleich kurzfristiger Beschäftigungsschwankungen
 (3) Beihilfen gemäß Abs. 1 können für Niederlassungen als Darlehen und ausnahmsweise als Zinsenzuschuß oder Zuschuß gewährt werden. Die Höhe des Darlehens muß zu dem angestrebten arbeitsmarktpolitischen Zweck in einem angemessenen Verhältnis stehen. Das Darlehen ist mit dem für Kredite des ERP-Fonds ohne Bankspesen jeweils geltenden Satz zu verzinsen und, falls nicht ein kürzerer Zeitraum vereinbart wurde, längstens innerhalb von fünf Jahren ab dem Tage der Überweisung in gleichen Monatsraten abzustatten. Ein Zinsenzuschuß wird dann gewährt werden können, wenn die für die Durchführung der Maßnahmen erforderlichen Mittel so hoch sind, daß die Zinsenbelastung für ein hiefür aufgenommenes Darlehen über die finanzielle Leistungsfähigkeit des Betriebes hinausgeht und ohne Gewährung eines Zinsenzuschusses die Durchführung der Maßnahmen unterbleiben würde. Der Zinsenzuschuß richtet sich nach der finanziellen Leistungsfähigkeit des Betriebes und ist höchstens so zu bemessen, daß die dem Kreditnehmer verbleibende Zinsenbelastung nicht unter den üblichen Zinssatz für Kredite aus Counterpartmitteln für ähnliche Maßnahmen (BGBl. Nr. 207/1962 in der jeweiligen Fassung) sinkt. Als Zuschuß kann die Beihilfe bis zu höchstens 15 vH der tatsächlich entstandenen Kosten dann gewährt werden, wenn dadurch dem Beihilfenwerber die Niederlassung ermöglicht wird.
 (4) Beihilfen gemäß Abs. 1 können als Zuschuß zur Deckung der erhöhten Kosten des Lebensunterhaltes, die durch die Notwendigkeit, einen getrennten Haushalt zu führen, verursacht sind, längstens für die Dauer eines Jahres nach Aufnahme der getrennten Haushaltsführung gewährt werden, wenn ohne Gewährung einer Beihilfe die gemäß § 35 Abs. 1 lit. a und b angestrebten Ziele nicht erreicht würden.
 
+## § 38a
+<!-- {"label":"§ 38a","id":"NOR12095891","since":"1983-02-10"} -->
+
+§ 38a. (1) Gemeinnützigen Einrichtungen, die in Verfolgung der Ziele gemäß § 35 Abs. 1 lit. a
+- 1. zum Zwecke der gebietsbezogenen sozialen und arbeitsmarktfördernden Entwicklungsarbeit vor allem im Hinblick auf die Eingliederung von arbeitsmarktmäßig besonders benachteiligten Personengruppen (§ 16) in den Arbeitsprozeß oder
+- 2. zur Herstellung von Voraussetzungen für die Errichtung von im § 36 Abs. 4 lit. c genannten Betrieben oder auf Gemeinnützigkeit gerichteten Einrichtungen und deren Beratung
+tätig werden, kann eine Beihilfe gewährt werden.
+(2) Die Beihilfe gemäß Abs. 1 kann als Zuschuß bis zur Höhe des entstehenden laufenden finanziellen Aufwandes, ausgenommen der Kosten für Investitionen, bis zu einem halben Jahr, in Fällen eines besonderen arbeitsmarktpolitischen Interesses bis zu einem Jahr gewährt werden. Sie kann bis zu einem weiteren Jahr verlängert werden, wenn der Verwirklichung des Aufgabenzieles besondere Schwierigkeiten entgegenstehen und der angestrebte arbeitsmarktpolitische Erfolg nur durch Weitergewährung erreicht werden kann.
+(3) Mit Aufgaben im Sinne des Abs. 1 können auch geeignete Fachleute für die im Abs. 2 genannten Zeiträume gegen Vergütung betraut werden. Durch diese Tätigkeit wird kein Dienstverhältnis zum Bund begründet.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12095895","since":"1973-05-01"} -->
 
@@ -290,6 +359,89 @@ Beihilfen zum Ausgleich kurzfristiger Beschäftigungsschwankungen
 **Dienststellen der Arbeitsmarktverwaltung und Beirat für Arbeitsmarktpolitik**
 § 40. (1) Dienststellen der Arbeitsmarktverwaltung im Sinne dieses Bundesgesetzes sind das Bundesministerium für soziale Verwaltung und die diesem unterstehenden Landesarbeitsämter und Arbeitsämter.
 (2) Die Errichtung oder Auflassung von Landesarbeitsämtern und Arbeitsämtern sowie die Festsetzung ihrer Sprengel wird, soweit die Erfüllung der den Dienststellen der Arbeitsmarktverwaltung übertragenen Aufgaben solche Maßnahmen erfordert, durch Verordnung des Bundesministers für soziale Verwaltung getroffen. Sitz und Bereich sind so festzulegen, daß unter Berücksichtigung der Verkehrsbedingungen, des Zeitaufwandes, der für die Inanspruchnahme der Dienststellen notwendig ist, sowie der Güte der zu bietenden Dienstleistungen eine zeitgemäße Betreuung der Bevölkerung bestmöglich gesichert erscheint.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12095896","since":"1983-02-10"} -->
+
+**Beirat für Arbeitsmarktpolitik**
+§ 41. (1) Beim Bundesministerium für soziale Verwaltung wird ein Beirat für Arbeitsmarktpolitik errichtet.
+(2) Dem Beirat für Arbeitsmarktpolitik obliegt die Beratung des Bundesministers für soziale Verwaltung bei der Festlegung der zu verfolgenden Arbeitsmarktpolitik. Er ist weiters in allen arbeitsmarktpolitischen Angelegenheiten von grundsätzlicher Bedeutung und in Fällen, wo dies gesetzliche Vorschriften vorsehen, anzuhören.
+(3) Beiratsmitglieder sind
+- 1. zwei Vertreter der Bundeskammer der gewerblichen Wirtschaft,
+- 2. zwei Vertreter der Vereinigung Österreichischer Industrieller,
+- 3. zwei Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs,
+- 4. drei Vertreter des Österreichischen Arbeiterkammertages,
+- 5. zwei Vertreter des Österreichischen Gewerkschaftsbundes,
+- 6. ein Vertreter des Österreichischen Landarbeiterkammertages,
+- 7. je ein Vertreter des Bundeskanzleramtes, der Bundesministerien für Finanzen, für Handel, Gewerbe und Industrie, für Land- und Forstwirtschaft, für Bauten und Technik, für Inneres, für Unterricht und Kunst sowie für Verkehr und
+- 8. zwei Fachleute aus dem Kreis der Sozial- und Wirtschaftswissenschaften.
+(4) Den Vorsitz im Beirat hat der Bundesminister für soziale Verwaltung oder ein von ihm damit betrauter Beamter des Bundesministeriums für soziale Verwaltung zu führen.
+(5) Der Beirat ist beschlußfähig, wenn wenigstens die Hälfte seiner Mitglieder anwesend ist. Der Beirat faßt seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen.
+(6) Zur näheren Regelung seiner Tätigkeit gibt sich der Beirat eine Geschäftsordnung, die nach Genehmigung durch den Bundesminister für soziale Verwaltung in kraft tritt.
+(7) Die Geschäfte des Beirates führt das Bundesministerium für soziale Verwaltung.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12095897","since":"1983-02-10"} -->
+
+§ 42. (1) Von den Beiratsmitgliedern werden die
+- 1. im § 41 Abs. 3 Z 1 bis 6 genannten auf Vorschlag der jeweiligen Interessenvertretung der Arbeitgeber und der Arbeitnehmer,
+- 2. im § 41 Abs. 3 Z 7 genannten auf Vorschlag des Bundeskanzlers bzw. des zuständigen Bundesministers,
+- 3. im § 41 Abs. 3 Z 8 genannten nach Anhörung der im § 41 Abs. 3 Z 1 bis 6 angeführten Interessenvertretungen der Arbeitgeber und der Arbeitnehmer
+vom Bundesminister für soziale Verwaltung bestellt.
+(2) für jedes Beiratsmitglied können Ersatzmitglieder in der erforderlichen Anzahl bestellt werden, auf welche die Vorschriften über die Beiratsmitglieder sinngemäß anzuwenden sind.
+(3) Der Bundesminister für soziale Verwaltung hat ein Beiratsmitglied seines Amtes zu entheben, wenn
+- 1. es sich einer groben Verletzung oder dauernden Vernachlässigung seiner Pflichten schuldig gemacht hat,
+- 2. eine Interessenvertretung oder der Bundeskanzler bzw. ein Bundesminister, auf deren bzw. auf dessen Vorschlag das Beiratsmitglied bestellt wurde, die Enthebung beantragt, oder
+- 3. das Beiratsmitglied selbst seine Enthebung beantragt.
+
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR12095898","since":"1983-02-10"} -->
+
+§ 42a. (1) Der Beirat kann zur Behandlung bestimmter Aufgaben Ausschüsse einsetzen. Er kann diesen die Erledigung bestimmter, dem Beirat für Arbeitsmarktpolitik auf Grund dieses Bundesgesetzes oder anderer gesetzlicher Vorschriften obliegender Aufgaben übertragen.
+(2) Der Beirat kann anläßlich der Einsetzung bestimmen, daß den Ausschüssen neben Beiratsmitgliedern auch andere Personen angehören. Für die Ausschußtätigkeit dieser Personen gelten die Vorschriften für Beiratsmitglieder sinngemäß.
+(3) Der Beirat hat jedenfalls einen ständigen Ausschuß zur Behandlung von Beihilfenbegehren gemäß Abschnitt IV dieses Bundesgesetzes und von Angelegenheiten nach anderen gesetzlichen Vorschriften (Abs. 1) in dringlichen Fällen einzusetzen. Als Mitglieder dieses Ausschusses sind
+- 1. zwei Vertreter der Bundeskammer der gewerblichen Wirtschaft,
+- 2. ein Vertreter der Vereinigung Österreichischer Industrieller,
+- 3. ein Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs,
+- 4. zwei Vertreter des Österreichischen Arbeiterkammertages,
+- 5. zwei Vertreter des Österreichischen Gewerkschaftsbundes und
+- 6. je ein Vertreter des Bundeskanzleramtes und des Bundesministeriums für Finanzen
+zu bestimmen.
+(4) Bei Behandlung von Beihilfenangelegenheiten in den Fällen des § 39 Abs. 2 ist dem ständigen Ausschuß auch ein Vertreter des Bundesministeriums für Handel, Gewerbe und Industrie als Mitglied beizuziehen.
+(5) Bei Behandlung von Beihilfenangelegenheiten ist auch ein Vertreter des Österreichischen Landarbeiterkammertages mit beratender Stimme beizuziehen, sofern Interessen der den Landarbeiterkammern zugehörigen Arbeitnehmern behandelt werden.
+(6) Anläßlich der Einsetzung eines Ausschusses hat der Beirat Bestimmungen über dessen Vorsitz und Beschlußerfordernisse festzulegen.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12095899","since":"1983-02-10"} -->
+
+§ 43. (1) Die Beiratsmitglieder haben, sofern auf Grund sonstiger gesetzlicher oder vertraglicher Regelungen dafür nicht anderes bestimmt ist, für die Teilnahme an den Sitzungen des Beirates und seiner Ausschüsse Anspruch auf Ersatz der Reise- und Aufenthaltskosten sowie auf Entschädigung für Zeitversäumnis entsprechend den für Schöffen geltenden Bestimmungen (Gebührenanspruchsgesetz 1975, BGBl. Nr. 136).
+(2) Den Beiratsmitgliedern gebührt ferner nach Maßgabe ihrer Inanspruchnahme ein Sitzungsgeld, dessen Höhe vom Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzusetzen ist.
+(3) Alle Personen, die an den Sitzungen des Beirates und seiner Ausschüsse teilnehmen, sind verpflichtet, über alle ihnen bei der Ausübung ihrer Tätigkeit bekanntgewordenen Amts-, Geschäfts- und Betriebsgeheimnisse strengste Verschwiegenheit zu bewahren.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12095900","since":"1983-02-10"} -->
+
+**Verwaltungsausschüsse**
+§ 44. (1) Bei jedem Landesarbeitsamt wird ein Verwaltungsausschuß errichtet.
+(2) Der Verwaltungsausschuß ist in allen arbeitsmarktpolitischen Angelegenheiten von grundsätzlicher Bedeutung im Wirkungsbereich des Landesarbeitsamtes und in Fällen, wo dies gesetzliche Vorschriften vorsehen, anzuhören.
+(3) Mitglieder eines Verwaltungsausschusses sind höchstens je sechs Arbeitgeber- und Arbeitnehmervertreter. Die Zahl der Mitglieder bestimmt der Bundesminister für soziale Verwaltung für jedes Landesarbeitsamt nach der Größe und den besonderen Erfordernissen des Amtsbereiches nach Anhörung des Beirates für Arbeitsmarktpolitik. Die Vorschläge für die Bestellung der Arbeitgebervertreter erstattet die zuständige Kammer der gewerblichen Wirtschaft und für die Bestellung der Arbeitnehmervertreter die zuständige Kammer für Arbeiter und Angestellte. Die vorgeschlagenen Vertreter werden vom Bundesminister für soziale Verwaltung bestellt.
+(4) Bei Behandlung von Angelegenheiten, die die Land- und Forstwirtschaft betreffen, ist je ein Vertreter der gesetzlichen Interessenvertretung der Dienstnehmer und der Dienstgeber in der Land- und Forstwirtschaft mit beratender Stimme beizuziehen.
+(5) Den Vorsitz des Verwaltungsausschusses hat der Leiter des Landesarbeitsamtes oder ein von ihm damit betrauter Beamter des Landesarbeitsamtes zu führen.
+(6) Die Geschäfte des Verwaltungsausschusses führt das Landesarbeitsamt.
+(7) Die §§ 41 Abs. 5, 42 Abs. 2 und 3, 42a Abs. 1, 2 und 6 und § 43 sind sinngemäß anzuwenden.
+(8) Zur näheren Regelung der Tätigkeit der Verwaltungsausschüsse erläßt der Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik eine Geschäftsordnung.
+
+## § 44a
+<!-- {"label":"§ 44a","id":"NOR12095901","since":"1983-02-10"} -->
+
+**Vermittlungsausschüsse**
+§ 44a. (1) Bei jedem Arbeitsamt wird ein Vermittlungsausschuß errichtet.
+(2) Der Vermittlungsausschuß ist in allen Angelegenheiten von grundsätzlicher Bedeutung im Wirkungsbereich des Arbeitsamtes und in Fällen, wo dies gesetzliche Vorschriften vorsehen, anzuhören.
+(3) Mitglieder eines Vermittlungsausschusses sind höchstens je vier Arbeitgeber- und Arbeitnehmervertreter. § 44 Abs. 3 zweiter Satz gilt sinngemäß; § 44 Abs. 3 dritter Satz und § 44 Abs. 4 sind anzuwenden. Die vorgeschlagenen Vertreter werden vom Leiter des zuständigen Landesarbeitsamtes bestellt.
+(4) Den Vorsitz im Vermittlungsausschuß hat der Leiter des Arbeitsamtes oder ein von ihm betrauter Beamter des Arbeitsamtes zu führen.
+(5) Die Geschäfte des Vermittlungsausschusses führt das Arbeitsamt.
+(6) Die §§ 41 Abs. 5, 42 Abs. 2 und 3, 42a Abs. 1, 2 und 6 und § 43 sind sinngemäß anzuwenden.
+(7) Zur näheren Regelung der Tätigkeit der Vermittlungsausschüsse erläßt der Bundesminister für soziale Verwaltung nach Anhörung des Beirates für Arbeitsmarktpolitik eine Geschäftsordnung.
 
 ## § 45b
 <!-- {"label":"§ 45b","id":"NOR12095904","since":"1976-07-01","amended_by":"BGBl. Nr. 388/1976"} -->
@@ -349,3 +501,14 @@ S. 786, sowie alle auf Grund dieser Bestimmungen ergangenen Verordnungen und Ano
 - 6. die Verordnung über die Vermittlung, Anwerbung und Verpflichtung von Arbeitnehmern nach dem Ausland vom 28. Juni 1935, DRGBl. I
 S. 903.
 (2) Die Vorschriften der §§ 198 bis 201 und 300a des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, des § 98a des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes, BGBl. Nr. 292/1957, und des § 96 des Bauern-Pensionsversicherungsgesetzes, BGBl. Nr. 28/1970, bleiben unberührt.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12161205","since":"1983-02-10"} -->
+
+**Artikel III**
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 61/1983, zu BGBl. Nr. 31/1969)**
+(1) Der im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes auf Grund der bisher geltenden Bestimmungen bestehende Beirat für Arbeitsmarktpolitik einschließlich seiner Ausschüsse und die auf Grund des Arbeitsmarktförderungsgesetzes und anderer Bundesgesetze bestehenden Verwaltungsausschüsse bei den Landesarbeitsämtern und Vermittlungsausschüsse bei den Arbeitsämtern gelten vorläufig als Beirat für Arbeitsmarktpolitik einschließlich seiner Ausschüsse und als Verwaltungsausschüsse bei den Landesarbeitsämtern und Vermittlungsausschüsse bei den Arbeitsämtern im Sinne dieses Bundesgesetzes unbeschadet abweichender bundesgesetzlicher Regelung.
+(2) Der Beirat für Arbeitsmarktpolitik einschließlich seiner Ausschüsse, die Verwaltungs- und Vermittlungsausschüsse im Sinne dieses Bundesgesetzes sind spätestens mit Ablauf der nach den im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes geltenden Bestimmungen bestehenden Funktionsdauer der Mitglieder des Beirates für Arbeitsmarktpolitik einschließlich seiner Ausschüsse sowie der Verwaltungs- und Vermittlungsausschüsse, sofern eine Funktionsdauer nicht festgesetzt ist, bis spätestens zwölf Monate nach Inkrafttreten dieses Bundesgesetzes zu errichten.
+(3) Auf die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestellten Mitglieder des Beirates für Arbeitsmarktpolitik einschließlich seiner Ausschüsse, der Verwaltungs- und Vermittlungsauschüsse bei den Landesarbeitsämtern und Arbeitsämtern sind, sofern bundesgesetzlich nicht anders geregelt, die Bestimmungen dieses Bundesgesetzes anzuwenden.
+(4) Mit der Errichtung des Beirates für Arbeitsmarktpolitik einschließlich seiner Ausschüsse, der Verwaltungsausschüsse bei den Landesarbeitsämtern und der Vermittlungsausschüsse bei den Arbeitsämtern nach diesem oder einem anderen Bundesgesetz erlischt die Funktion des beim Bundesministerium für soziale Verwaltung bisher errichteten Beirates für Arbeitsmarktpolitik einschließlich seiner Ausschüsse sowie des bei einem Landesarbeitsamt bzw. Arbeitsamt bisher bestehenden Verwaltungsausschusses bzw. Vermittlungsausschusses und gleichzeitig damit auch die Tätigkeit der hiefür bestellten Mitglieder (Ersatzmitglieder).
