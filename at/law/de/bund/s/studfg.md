@@ -943,7 +943,7 @@ Strafbestimmungen
 
 Übergangsbestimmungen
 § 75. (1) Für die Beurteilung der sozialen Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1994 gelten die §§ 9, 10 und 11 Abs. 1 in der bis zum 31. August 1994 geltenden Fassung weiterhin.
-(2) An Studienbeihilfenbezieher, die am 1. Mai 1995 auf Grund eines rechtskräftigen Bescheides Anspruch auf Studienbeihilfe haben, ist die Studienbeihilfe ab diesem Zeitpunkt unter Berücksichtigung der geänderten Höhe der Familienbeihilfe auszubezahlen, ohne daß es hiezu eines Erhöhungsantrages bedarf.
+(2) An Studienbeihilfenbezieher, die am 1. März 1999 auf Grund eines rechtskräftigen Bescheides Anspruch auf Studienbeihilfe haben, ist die Studienbeihilfe ab diesem Zeitpunkt unter Berücksichtigung der geänderten Höchststudienbeihilfenbeträge (§§ 26 bis 28), der geänderten Absetzbeträge (§ 32 Abs. 1 Z 4) und Freibeträge (§ 32 Abs. 4 Z 2) neu zu berechnen und unter Berücksichtigung der zwölfmonatigen Auszahlung auszubezahlen, ohne dass es hiezu eines Erhöhungsantrages bedarf. Dies gilt auch für Studienbeihilfenbezieher, die am 1. Jänner 2000 auf Grund eines rechtskräftigen Bescheides Anspruch auf Studienbeihilfe haben.
 (3) Auf Studierende, die vor Inkrafttreten dieses Bundesgesetzes ihr Studium nach Ablegung der ersten Diplomprüfung gewechselt haben, ist anstelle des § 17 dieses Bundesgesetzes der § 2 Abs. 3 lit. a des Studienförderungsgesetzes 1983 in der bis zum Inkrafttreten dieses Bundesgesetzes geltenden Fassung anzuwenden.
 (4) Studierende, die nach den Vorschriften des Studienförderungsgesetzes 1983 die erforderlichen Zeiten des Selbsterhaltes bereits nachgewiesen haben, sind als Selbsterhalter im Sinne dieses Bundesgesetzes anzusehen.
 (5) Ansprüche auf Studienförderungsmaßnahmen, die vor Inkrafttreten dieses Bundesgesetzes geltend gemacht wurden, sind nach den Bestimmungen des Studienförderungsgesetzes 1983 zu beurteilen.
@@ -958,10 +958,12 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (13) Für bis Ende September 1997 durchgeführte Ferialtätigkeiten ist § 8 Abs. 4 Z 4 in der bisher geltenden Fassung anzuwenden.
 (14) § 49 Abs. 4 ist auf Berufstätigkeiten anzuwenden, die ab dem 1. Oktober 1997 erfolgen.
 (15) Die gesamte Anspruchsdauer gemäß § 18 Abs. 1 verlängert sich durch den Übertritt auf neue Studienpläne gemäß § 80 Abs. 3 UniStG nur insoweit, als sich dies aus der längeren Studiendauer oder der höheren Zahl von Studienabschnitten ergibt.
-(16) (Anm.: tritt mit 1. 3. 1999 in Kraft)
+(16) Anstelle der in den §§ 26 bis 28 festgelegten Höchststudienbeihilfen gelten von März 1999 bis einschließlich Dezember 1999 folgende Höchststudienbeihilfen:
+- 1. 5 580 S (jährlich 66 960 S) gemäß § 26 Abs. 1,
+- 2. 8 080 S (jährlich 96 960 S) gemäß § 26 Abs. 2 und 27 Abs. 1.
 (17) (Anm.: tritt mit 1. 9. 1999 in Kraft)
 (18) (Anm.: tritt mit 1. 9. 1999 in Kraft)
-(19) (Anm.: tritt mit 1. 3. 1999 in Kraft)
+(19) Für Studierende, die nach einem Diplomstudium ein Doktoratsstudium spätestens im Sommersemester 1999 aufgenommen haben, ist § 15 Abs. 3 in der bis 28. Februar 1998 geltenden Fassung anzuwenden.
 (20) (Anm.: tritt mit 13. 1. 1999 außer Kraft)
 
 ## § 76
@@ -999,3 +1001,4 @@ Vollziehung
 (12) Der § 6 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/1998 tritt mit 1. September 1998 in Kraft.
 (13) Der § 30 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/1998 tritt mit 1. Jänner 1999 in Kraft.
 (14) Der § 17 Abs. 3, § 75 Abs. 15 und der § 78 Abs. 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/1999 treten mit 1. Oktober 1998 in Kraft.
+(15) Der § 1 Abs. 1 und 2, der § 3 Abs. 1 Z 1 und 2, Abs. 3 und 4, der § 15 Abs. 3 und 4, der § 20 Abs. 1, der § 21, der § 23 Abs. 6, der § 26 Abs. 1 und 2, der § 27 Abs. 1, der § 28, der § 30 Abs. 2 und 5, der § 31 Abs. 1, der § 32 Abs. 1 Z 4, der § 32 Abs. 4 Z 2, der § 33 Abs. 3, der § 35 Abs. 1 und 2, der § 40 Abs. 1, 5 und 7, der § 43, der § 47 Abs. 1, der § 49 Abs. 1, 3 und 4, der § 52a, der § 52b, der § 54, der § 55 erster Satz, der § 68 Abs. 1, der § 70, der § 75 Abs. 2, 16 und 19 sowie der § 78 Abs. 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/1999 treten mit 1. März 1999 in Kraft.
