@@ -92,6 +92,22 @@ zu führen.
 (2) Ferner sind an den Volksschulen nach Möglichkeit Vorschulklassen (Vorschulgruppen) einzurichten. Vorschulklassen sind an allen Schultagen, Vorschulgruppen an zwei oder drei Schultagen einer Woche zu führen.
 (3) Über die Organisationsform gemäß Abs. 1 entscheidet nach den örtlichen Erfordernissen die nach dem Ausführungsgesetz zuständige Behörde nach Anhörung des Schulerhalters, des Bezirksschulrates (Kollegium) und des Landesschulrates (Kollegium).
 
+## § 15
+<!-- {"label":"§ 15","id":"NOR12118423","since":"1988-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
+
+**2. Hauptschulen.**
+**a) Unmittelbar anzuwendendes Bundesrecht.**
+**Aufgabe der Hauptschule**
+§ 15. (1) Die Hauptschule schließt an die 4. Stufe der Volksschule an und hat die Aufgabe, in einem vierjährigen Bildungsgang eine grundlegende Allgemeinbildung zu vermitteln sowie den Schüler je nach Interesse, Neigung, Begabung und Fähigkeit für das Berufsleben und zum Übertritt in mittlere Schulen oder in höhere Schulen zu befähigen.
+(2) Die Schüler sind in den Pflichtgegenständen Deutsch, Lebende Fremdsprache und Mathematik durch die Einrichtung von Leistungsgruppen zu fördern. In der Regel sind drei, mindestens jedoch zwei Leistungsgruppen zu führen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12118425","since":"1988-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
+
+**Aufnahmsvoraussetzungen**
+§ 17. (1) Die Aufnahme in die Hauptschule setzt den erfolgreichen Abschluß der 4. Stufe der Volksschule voraus.
+(2) Die Aufnahme in eine Hauptschule unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung setzt die im Hinblick auf die besondere Aufgabe der Sonderform erforderliche Eignung voraus, die durch eine Eignungsprüfung festzustellen ist.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12118427","since":"1982-07-23","amended_by":"BGBl. Nr. 365/1982"} -->
 
