@@ -960,6 +960,20 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (5) Die nach § 1 der Zweiten Verordnung über Leistungsverbesserungen in der Rentenversicherung vom 12. Oktober 1943, Deutsches RGBl. I S. 565, und nach dem Bundesgesetz über die Gewährung von Zusatzrenten zu Renten aus der Angestelltenversicherung (Zusatzrentengesetz) vom 19. Mai 1949, BGBl. Nr. 115, gewährten Rententeile dürfen durch die Umrechnung nach Abs. 1 und 2 nicht geändert werden.
 (6) Die Umrechnung ist von Amts wegen vorzunehmen. Über die Umrechnung ist ein schriftlicher Bescheid nur zu erteilen, wenn der Berechtigte dies bis 31. Dezember 1961 beantragt.
 
+## § 522g
+<!-- {"label":"§ 522g","id":"NOR12094132","since":"1966-01-01","amended_by":"BGBl. Nr. 96/1965"} -->
+
+**Neuberechnung von Renten aus der Pensionsversicherung, die nach den vor dem 1. Jänner 1956 in Geltung gestandenen Vorschriften bemessen worden sind und die nicht schon nach den Vorschriften des § 522f neu zu bemessen sind.**
+§ 522g. (1) Die Renten aus der Pensionsversicherung der Angestellten, für die bisher die Bestimmungen des Vierten Teiles dieses Bundesgesetzes über die Leistungen der Pensionsversicherung gemäß § 522 Abs. 1 und 2 nicht gegolten haben, sowie derartige Renten aus der Pensionsversicherung der Arbeiter und der knappschaftlichen Pensionsversicherung, soweit sie nicht nach § 522f neu zu bemessen sind, sind auf Grund der Bestimmungen des Vierten Teiles dieses Bundesgesetzes über die Leistungen der Pensionsversicherung nach Maßgabe der folgenden Bestimmungen neu zu berechnen:
+- a) Als Bemessungszeitpunkt im Sinne des § 238 Abs. 2 gilt der Anfall der Rente (der Teilleistung in Fällen der Wanderversicherung nach den bis 31. Dezember 1955 in Geltung gestandenen Vorschriften), sofern sie aber nicht an einem Monatsersten angefallen ist, der dem Anfall folgende Monatserste; bei Hinterbliebenenrenten gilt als Bemessungszeitpunkt der Eintritt des Versicherungsfalles, wenn er auf einen Monatsersten fällt, sonst der dem Eintritt des Versicherungsfalles folgende Monatserste;
+- b) als für die Leistungsbemessung anrechenbare Versicherungsmonate (§ 261 Abs. 3) gelten, unbeschadet der Ersatzzeitenanrechnung nach § 229, die bei der Rentenfeststellung berücksichtigten Versicherungszeiten zuzüglich einer Pauschalabgeltung für sonstige Ersatzzeiten im Ausmaß von zwölf Monaten;
+- c) der für die Anrechnung von Ersatzzeiten nach § 229 in Betracht kommende Zeitraum endet mit dem Bemessungszeitpunkt (lit. a), wenn dieser vor dem 1. Jänner 1939 liegt;
+- d) für die Bemessung des besonderen Steigerungsbetrages (§ 261 Abs. 1) ist § 248 Abs. 3 anzuwenden;
+- e) die gemäß § 230 Gewerbliches Sozialversicherungsgesetz 1938, BGBl. Nr. 1, festgestellte Bemessungsgrundlage gilt als Bemessungsgrundlage im Sinne des § 238, wenn bei der Feststellung der neu zu berechnenden Rente nur Beitragszeiten zu berücksichtigen sind, die vor dem 1. Jänner 1939 liegen; unbeschadet der Bestimmungen des § 243 Abs. 1 Z. 2 lit. c ist für Beitragszeiten vor dem 1. Jänner 1939 der Betrag der Bemessungsgrundlage, die bei Ermittlung der neu zu berechnenden Rente herangezogen wurde, als Beitragsgrundlage anzusetzen;
+- f) eine gemäß § 254 Abs. 2 Gewerbliches Sozialversicherungsgesetz 1938, BGBl. Nr. 1, festgestellte Bemessungsgrundlage gilt als Bemessungsgrundlage im Sinne des § 239.
+(2) Die nach den Vorschriften des Gewerblichen Sozialversicherungsgesetzes 1938, BGBl. Nr. 1, festgestellte Bemessungsgrundlage ist mit dem für die Zeit vor 1939 geltenden Aufwertungsfaktor (§ 108c) aufzuwerten.
+(3) Auf die nach den Bestimmungen der Abs. 1 und 2 neu berechneten Renten findet § 522 Abs. 2 keine Anwendung.
+
 ## § 522h
 <!-- {"label":"§ 522h","id":"NOR12094133","since":"1961-01-01","amended_by":"BGBl. Nr. 294/1960"} -->
 
@@ -1104,18 +1118,18 @@ und zwar so lange, als die nach § 108c des Allgemeinen Sozialversicherungsgeset
 (11) Die mit Inkrafttreten der Bestimmungen des Art. I Z. 35 und Art. II Z. 14 auf Grund dieser Bestimmungen gebührende Ausgleichszulage ist von Amts wegen festzustellen.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12160993","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
+<!-- {"label":"Art. 5","id":"NOR12161012","since":"1966-01-01"} -->
 
-**Artikel V.**
-**Wirksamkeitsbeginn.**
-**(Anm.: aus BGBl. Nr. 294/1960, zu BGBl. Nr. 189/1955)**
-(1) Dieses Bundesgesetz tritt, soweit nichts anderes bestimmt wird, am 1. Jänner 1961 in Kraft.
-(2) Es treten in Kraft
-- a) mit Beginn der Beitragsperiode Jänner 1961 die Bestimmungen des Art. I Z. 1 bis 3, 7, 9 und 10 lit. a;
-- b) rückwirkend mit 1. Dezember 1960 die Bestimmungen des Art. I Z. 50.
-(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 13/1962)
-(4) Die Bestimmungen des Art. I Z. 16 treten mit der Maßgabe in Kraft, daß im Monat Mai 1961 eine Rentensonderzahlung aus der Pensionsversicherung nur in der Höhe des Betrages der halben für den Monat April 1961 ausgezahlten Rente einschließlich der Zuschüsse und der Ausgleichszulage, jedoch ohne die Wohnungsbeihilfe gebührt.
-(5) Die Bestimmungen des Art. I Z. 33, 34, 41, 42 und 44 gelten nur für Leistungen, wenn der Stichtag (§ 223 Abs. 2 Allgemeines Sozialversicherungsgesetz) nach dem 31. Dezember 1960 liegt.
+**Artikel V**
+**Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 96/1965, zu BGBl. Nr. 189/1955)**
+(1) Die Allgemeine Unfallversicherungsanstalt hat am 15. April 1966 der Pensionsversicherungsanstalt der Arbeiter einen Betrag von 194,5 Millionen Schilling und der Versicherungsanstalt des österreichischen Bergbaues einen Betrag von 5,5 Millionen Schilling zu überweisen.
+(2) Die am 31. Dezember 1955 in Geltung gestandenen Vorschriften über den finanziellen Ausgleich zwischen den Versicherungsträgern in Wanderversicherungsfällen werden aufgehoben.
+(3) Bei der Anwendung der Bestimmungen des § 251a des Allgemeinen Sozialversicherungsgesetzes beziehungsweise der entsprechenden Bestimmungen des § 71 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes, des § 65 des Landwirtschaftlichen Zuschußrentenversicherungsgesetzes und des § 20b des Notarversicherungsgesetzes 1938 sind, wenn auch Versicherungszeiten der nach dem Notarversicherungsgesetz 1938 geregelten Pensionsversicherung zu berücksichtigen sind, dem nach den bezogenen Bestimmungen zur Feststellung und Flüssigmachung der Gesamtleistung berufenen Versicherungsträger von den anderen beteiligten Versicherungsträgern die auf diese entfallenden Teilleistungen zu erstatten. Handelt es sich bei dem zur Feststellung und Flüssigmachung der Gesamtleistung berufenen Versicherungsträger um einen Träger der nach dem Allgemeinen Sozialversicherungsgesetz oder nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz geregelten Pensionsversicherung oder um die Landwirtschaftliche Zuschußrentenversicherungsanstalt, so hat eine Erstattung der auf diese Pensions(Renten)versicherungen entfallenden Teilleistungen zu unterbleiben.
+(4) Für die Erfüllung der Anspruchsvoraussetzung nach den §§ 253b Abs. 1 lit. b beziehungsweise 276b Abs. 1 lit. b des Allgemeinen Sozialversicherungsgesetzes sind, sofern der Stichtag nach dem 31. Mai 1965 liegt, bei weiblichen Versicherten der Geburtsjahrgänge 1906 bis 1916 hinsichtlich der vor dem 1. Jänner 1939 zurückgelegten Beschäftigungszeiten die Bestimmungen des § 229 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß für jedes darnach in Betracht kommende volle Kalenderjahr acht Monate an Ersatzzeit als erworben gelten und daß die sich hienach vor dem 1. Jänner 1939 ergebende Versicherungszeit um acht Zwölftel der Dauer anderer Versicherungszeiten und von Zeiten selbständiger Erwerbstätigkeit aus dem Zeitraum vor dem 1. Jänner 1939 vermindert wird.
+(5) Die bis 31. Dezember 1960 aus Mitteln des Bundes der Pensionsversicherungsanstalt der Arbeiter (der Allgemeinen Invalidenversicherungsanstalt) zur Erfüllung ihrer Aufgaben eingeräumten Kredite zur Deckung des durch die Einnahmen einschließlich der Beiträge des Bundes nicht gedeckten Teiles der Ausgaben dieses Versicherungsträgers gelten mit 31. Dezember 1965 als getilgt.
+(6) Das vom Bund der Land- und Forstwirtschaftlichen Sozialversicherungsanstalt im Zuge der Durchführung der Bestimmung des § 85 Abs. 4 des Sozialversicherungs-Überleitungsgesetzes 1953 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1954 gewährte Darlehen samt den seit Darlehensgewährung aufgelaufenen Zinsen ist mit den Forderungen dieses Versicherungsträgers aus dem Anspruch auf Bundesbeitrag aus der Zeit vor dem 1. Jänner 1961 aufzurechnen; der verbleibende Rest des Darlehens samt Zinsen gilt mit 31. Dezember 1965 als getilgt.
+(7) Die am 31. Dezember 1965 bestandenen Forderungen und Verbindlichkeiten zwischen den Versicherungsträgern auf Grund der Bestimmungen der §§ 73, 247 und 309 des Allgemeinen Sozialversicherungsgesetzes, soweit sie aus der Zeit vor dem 1. Jänner 1960 stammen und noch nicht beglichen sind, gelten mit 31. Dezember 1965 als getilgt.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12161013","since":"1965-05-01"} -->
@@ -1208,34 +1222,6 @@ und zwar so lange, als die nach § 108c des Allgemeinen Sozialversicherungsgeset
 | ab Jänner 1947 | 60 S, |
 | wenn in den Unterlagen die Beitragsklasse K vorgemerkt ist, für die Zeit bis Dezember 1946 | 150 S, |
 | ab Jänner 1947 | 100 S. |
-
-## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12094191","since":"1965-01-01"} -->
-
-**Anlage 5**
-**Aufwertungsfaktoren.**
-Die Aufwertung ist vorzunehmen
-| für die Jahre | mit dem Faktor |
-| 1938 und früher | 13,500 |
-| 1939 bis 1946 | 12,000 |
-| 1947 | 6,750 |
-| 1948 | 4,050 |
-| 1949 | 3,400 |
-| 1950 | 2,700 |
-| 1951 | 2,000 |
-| 1952 | 1,800 |
-| 1953 | 1,700 |
-| 1954 | 1,600 |
-| 1955 | 1,550 |
-| 1956 | 1,480 |
-| 1957 | 1,420 |
-| 1958 | 1,380 |
-| 1959 | 1,350 |
-| 1960 | 1,310 |
-| 1961 | 1,240 |
-| 1962 | 1,170 |
-| 1963 | 1,110 |
-| 1964 | 1,050 |
 
 ## Anl. 6
 <!-- {"label":"Anl. 6","id":"NOR12094192","since":"1961-01-01","amended_by":"BGBl. Nr. 294/1960"} -->
