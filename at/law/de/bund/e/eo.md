@@ -691,14 +691,14 @@ Bekanntmachung durch Edict.
 Die Parteien und alle sonstigen Betheiligten können Einsicht in die das Executionsverfahren betreffenden Acten begehren und auf ihre Kosten von einzelnen Actenstücken Abschriften verlangen. Solche Einsicht- und Abschriftnahme kann auch dritten Personen, insoweit sie ein rechtliches Interesse glaubhaft machen, gestattet werden. Durch die Abschriftnahme dürfen jedoch die gerade dringend benöthigten Actenstücke dem Vollstreckungsorgane nicht entzogen werden.
 
 ## § 73a
-<!-- {"label":"§ 73a","id":"NOR12021358","since":"1993-01-01","amended_by":"BGBl. Nr. 756/1992"} -->
+<!-- {"label":"§ 73a","id":"NOR12038463","since":"1996-05-01"} -->
 
 Elektronische Einsicht in Geschäftsbehelfe des
 Exekutionsverfahrens
-§ 73a. (1) Der Bundesminister für Justiz hat nach Maßgabe der technischen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine Sicherung vor Mißbrauch die Geschäftsbehelfe des Exekutionsverfahrens, insbesondere die Namensverzeichnisse, die Register über Pfändungen und die Listen der Vermögensverzeichnisse, zu bestimmen, in die Rechtsanwälte, Notare und Körperschaften des öffentlichen Rechts mittels automationsunterstützter Datenübermittlung Einsicht nehmen dürfen.
+§ 73a. (1) Der Bundesminister für Justiz hat nach Maßgabe der technischen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine Sicherung vor Mißbrauch die Geschäftsbehelfe des Exekutionsverfahrens, insbesondere die Namensverzeichnisse, die Register über Pfändungen und die Listen der Vermögensverzeichnisse, zu bestimmen, in die Rechtsanwälte, Notare und Körperschaften des öffentlichen Rechts mittels automationsunterstützter Datenübermittlung Einsicht nehmen dürfen, wenn sie die auf diese Weise erlangten Daten zur Einleitung eines Rechtsstreites oder einer Exekution, zur Geltendmachung von Einwendungen gegen eine bereits eingeleitete Exekution oder sonst zur Führung eines gerichtlichen Verfahrens benötigen.
 (2) Die Einsicht ist nach Maßgabe der technischen Möglichkeiten für den Sprengel eines Bezirksgerichts oder eines Landesgerichts oder bundesweit zu ermöglichen.
 (3) Die nähere Vorgangsweise bei dieser elektronischen Einsicht ist durch Verordnung des Bundesministers für Justiz zu regeln.
-(4) Die Gebühren für Abfragen nach Abs. 1 bestimmt der Bundesminister für Justiz unter Bedachtnahme auf den entstehenden Sach- und Personalaufwand durch Verordnung.
+(4) (Anm.: aufgehoben durch BGBl. Nr. 201/1996)
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12038098","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
