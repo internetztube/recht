@@ -41,8 +41,8 @@ language_status: "official"
 
 **II. Gebührenrechtliche Bestimmungen**
 **§ 3**
-(1) Die Vorschriften des § 7, Absatz 1, des Gesetzes vom 31. März 1890, RGBl. Nr. 53, über die vom Totalisateur zu entrichtende Gebühr vom Gesamtbetrage der Wetteinsätze bleiben mit der Änderung aufrecht, dass das Ausmaß der Gebühr von 5 auf 8 Prozent erhöht wird.
-(2) Die aus Anlass einer sportlichen Veranstaltung vom Buchmacher abgeschlossenen Wetten unterliegen einer Gebühr (Einsatzgebühr), welche in jedem Einzelfalle 10 Prozent des Wetteinsatzes, mindestens aber 10 h beträgt.
+(1) Die Vorschriften des § 7, Absatz 1, des Gesetzes vom 31. März 1890, RGBl. Nr. 53, über die vom Totalisateur zu entrichtende Gebühr vom Gesamtbetrage der Wetteinsätze bleiben mit der Änderung aufrecht, dass das Ausmaß der Gebühr von 5 auf 6 Prozent erhöht wird.
+(2) Die aus Anlass einer sportlichen Veranstaltung vom Buchmacher abgeschlossenen Wetten unterliegen einer Gebühr (Einsatzgebühr), welche in jedem Einzelfalle 5 Prozent des Wetteinsatzes, mindestens aber 10 h beträgt.
 (3) Durch diese Bestimmung werden die Vorschriften des § 6 des Gesetzes vom 31. März 1890, RGBl. Nr. 53; hinsichtlich der Buchmacherwetten außer Kraft gesetzt.
 
 ## § 4
@@ -55,7 +55,7 @@ Der Gewinst, der bei einer Wette erzielt wird, welche aus Anlass einer sportlich
 <!-- {"label":"§ 5","id":"LBG40010420","since":"1920-05-04","amended_by":"RGBl.Nr. 193/1920"} -->
 
 **§ 5**
-(1) Der Buchmacher hat an Stelle der Gebühren von den ihm aus den einzelnen Wetten zufließenden Gewinnen eine jährliche Pauschalgebühr von 25 Prozent des sich für ihn in dem betreffenden Kalenderjahre ergebenden Gesamtgewinnes zu entrichten.
+(1) Der Buchmacher hat an Stelle der Gebühren von den ihm aus den einzelnen Wetten zufließenden Gewinnen eine jährliche Pauschalgebühr von 20 Prozent des sich für ihn in dem betreffenden Kalenderjahre ergebenden Gesamtgewinnes zu entrichten.
 (2) Der Gesamtgewinn, von dem die Pauschalgebühr zu entrichten ist, ist unter Anwendung des § 7 des Gesetzes vom 13. Dezember 1862, RGBl. Nr. 89, in nachstehender Weise zu berechnen:
 Zunächst ist die Gesamtsumme der in dem betreffenden Kalenderjahre auf Grund von Wetten der im § 3, Absatz 2 bezeichneten Art tatsächlich geleisteten oder dem Buchmacher durch Gutschrift zugeflossenen Wetteinsätze festzustellen; von dieser Gesamtsumme sind sodann die in demselben Kalenderjahre vom Buchmacher den anderen Wettkontrahenten tatsächlich ausbezahlten oder gutgeschreibenen Wettgewinste, ferner die vom Buchmacher dem Unternehmer der sportlichen Veranstaltung für die Gestattung des Wettbetriebes im Sportraum vertragsmäßig geleistete, auf das betreffende Kalenderjahr entfallende Vergütung (Standgeld) in Anzug zu bringen. Die Wetteinsätze und Wettgewinste sind jeweils in die Berechnung der Pauschalgebühr für dasjenige Kalenderjahr einzubeziehen, in dem sie bezahlt oder gutgeschrieben wurden, ohne Rücksicht darauf, in welchem Kalenderjahr die Wette, auf der diese Einsätze und Gewinste beruhen, abgeschlossen wurde.
 (3) Wird eine Wette vor Abhaltung der sportlichen Veranstaltung rückgängig gemacht, so ist der diese Wette betreffende Wetteinsatz aus der Berechnungsgrundlage der Pauschalgebühr auszuscheiden.
@@ -163,14 +163,15 @@ Mit dem Vollzuge dieses Gesetzes, welches am zehnten Tage nach seiner Kundmachun
 
 **Tarif der Gewinstgebühr**
 **(§ 4 des Gesetzes)**
-| Post-nummer | Verhältnis der ermittelten Quote (Gewinst zuzüglich des Wetteinsatzes) zum Wetteinsatze | Ausmaß der Gewinst-gebühr (in Prozenten des Gewinstes) |
-| 1 | bis zum 3fachen | 10 |
-| 2 | mehr als das 3fache „ „ 11 „ | 15 |
-| 3 | „ „ „ 11 „ „ „ 21 „ | 20 |
-| 4 | „ „ „ 21 „ „ „ 101 „ | 25 |
-| 5 | „ „ „ 101 „ | 30 |
-Anmerkungen
-1. Von Gewinsten bis zum Betrage von 20 h ist keine Gewinstgebühr zu entrichten.
-2. Übersteigt der Gewinst den Betrag von 4000 K, so beträgt die Gewinstgebühr ohne Rücksicht auf das verhältnis der Quote zum Einsatze 30 Prozent des Gewinstes.
-3. Ist der tarifmäßige Betrag der vom Totalisateur oder Buchmacher für eine Wette abzuführenden Gewinstgebühr, in Hellern ausgedrückt, durch 10 nicht ohne Rest teilbar, so ist er auf den nächsthöheren, durch 10 ohne Rest teilbaren Hellerbetrag aufzurunden.
-4. Die Gewinstgebühr ist in der Weise zu berechnen, dass von der unter eine höhere Tarifstufe fallenden Quote nach Abzug der Gewinstgebühr niemals weniger erübrigen darf, als von der höchsten unter die nächstniedrigere Tarifstufe fallenden Quote nach Abzug der der letzteren entsprechenden Gewinstgebühr. Durch Vollzugsanweisung kann angeordnet werden, daß und in welcher Weise diese Bestimmung auch bei Anwendung der Vorschrift der Anmerkung 2 sinngemäß zu beobachten ist.
+**(in der Fassung des Art. 2 des Gesetzes STGBl. Nr. 193/1920)**
+| Postnummer | Verhältnis der ermittelten Quote(Gewinst zuzüglich des Wettein- satzes)zum Wetteinsatze | Ausmaß der Gewinstgebühr (in Prozenten des Gewinstes |
+| 1 | bis zum 2fachen | 5 |
+| 2 | mehr als das 2fache bis zum 3fachen | 10 |
+| 3 | mehr als das 3fache bis zum 6fachen | 15 |
+| 4 | mehr als das 6fache bis zum 11fachen | 20 |
+| 5 | mehr als das 11fache bis zum 21fachen | 30 |
+| 6 | mehr als das 21fache | 40 |
+**Anmerkung**
+1. Von Gewinsten bis zum Betrag von 20 h ist keine Gewinstgebühr zu entrichten.
+2. Ist der tarifmäßige Betrag, der vom Totalisateur oder Buchmacher für eine Wette abzuführenden Gewinstgebühr, in Hellern ausgedrückt, durch 10 nicht ohne Rest teilbar, so ist er auf den nächsthöheren, durch 10 ohne Rest teilbaren Hellerbetrag aufzurunden.
+3. Die Gewinstgebühr ist in der Weise zu berechnen, dass von der unter eine höhere Tarifstufe fallenden Quote nach Abzug der Gewinstgebühr niemals weniger erübrigen darf, als von der höchsten unter die nächstniedrigere Tarifstufe fallenden Quote nach Abzug der der letzteren entsprechenden Gewinstgebühr.
