@@ -236,11 +236,12 @@ Das Bundesministerium für Handel und Wiederaufbau hinsichtlich der §§ 1 bis 6
 (2) Mit der Wahrnehmung der dem Bunde gemäß Art. 15 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist hinsichtlich des § 21 das Bundesministerium für Finanzen betraut.
 
 ## § 34a
-<!-- {"label":"§ 34a","id":"NOR12145156","since":"1993-01-01","amended_by":"BGBl. Nr. 830/1992"} -->
+<!-- {"label":"§ 34a","id":"NOR40023072","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
 
-§ 34a. § 31 Abs. 1, 2 und 4 tritt mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *) außer Kraft.
+§ 34a. (1) § 31 Abs. 1, 2 und 4 tritt mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *) außer Kraft.
+(2) § 24 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
 _______________________
-*) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+*1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR12161727","since":"1973-01-01"} -->
