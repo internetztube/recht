@@ -12,11 +12,6 @@ language_status: "official"
 
 # Lehrpläne für Minderheiten-Volksschulen und für den Unterricht in Minderheitensprachen in Volksschulen in den Bundesländern Burgenland und Kärnten
 
-## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40027545","since":"1995-09-01"} -->
-
-§ 2. (Anm.: aufgehoben durch BGBl. Nr. 451/1995)
-
 ## Art. 1 § 3
 <!-- {"label":"Art. 1 § 3","id":"NOR40027546","since":"1995-09-01","amended_by":"BGBl. Nr. 451/1995"} -->
 
