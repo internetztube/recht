@@ -1,0 +1,546 @@
+---
+title: "Kommunikations-Erhebungs-Verordnung"
+short: "KEV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 365/2004"
+source_id: "20003582"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Kommunikations-Erhebungs-Verordnung
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40055802","since":"2004-10-01"} -->
+
+**Gegenstand der Kommunikationsstatistik**
+§ 1. (1) Im Bereich der Kommunikation sind statistische Erhebungen durchzuführen, Statistiken zu erstellen sowie gemäß § 7 Abs. 2 Publikationen zu veröffentlichen. Aus der Veröffentlichung dürfen sich keine Rückschlüsse auf Daten einzelner Unternehmen ableiten lassen. Dies gilt nicht, wenn der Betreiber ausdrücklich zustimmt.
+(2) Folgende Statistiken sind zu erstellen:
+- 1. Quartalsstatistiken über Umsätze, Infrastruktur, Verkehrswerte, Anzahl der genutzten Rufnummern und Anzahl der Kunden bzw. Anschlüsse mit Betreiberauswahl oder Betreibervorauswahl der öffentlichen Sprachtelefonie an festen Standorten
+- 2. Quartalsstatistiken über Umsätze, Verkehrswerte und Anzahl der genutzten Rufnummern von öffentlichen Mobilfunkdiensten
+- 3. Quartalsstatistiken über Umsätze und Kapazitäten von Mietleitungen
+- 4. Quartalsstatistiken über Umsätze und Anzahl von Breitbandzugängen
+- 5. Quartalsstatistiken über Umsätze und Anzahl von entbündelten Leitungen und die Anzahl von Hauptverteilern mit Kollokation
+- 6. Quartalsstatistiken über die Anzahl von portierten Rufnummern
+- 7. Quartalsstatistiken über betriebswirtschaftliche Kennzahlen zu Mitarbeitern und Investitionen im Telekommunikationssektor
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40055803","since":"2004-10-01"} -->
+
+**Statistische Einheiten**
+§ 2. (1) Statistische Einheiten im Sinn dieser Verordnung sind Betreiber von Telekommunikationsnetzen sowie Betreiber von Telekommunikationsdiensten, die
+- 1. im Geschäftsfeld öffentliche Sprachtelefonie an festen Standorten tätig sind, hinsichtlich der Anlagen 1 und 6,
+- 2. im Geschäftsfeld öffentliche Mobilfunkdienste tätig sind, hinsichtlich der Anlagen 2 und 6,
+- 3. im Geschäftsfeld öffentliches Anbieten von Mietleitungen tätig sind, hinsichtlich der Anlage 3,
+- 4. im Geschäftsfeld öffentliches Anbieten von Breitbandzugängen tätig sind, hinsichtlich der Anlage 4,
+- 5. entbündelte Teilnehmeranschlussleitungen an Dritte anbieten, hinsichtlich der Anlage 5.
+(2) Statistische Einheiten im Sinn dieser Verordnung sind hinsichtlich der Anlage 7 sämtliche Betreiber von öffentlichen Telekommunikationsnetzen sowie Betreiber von öffentlichen Telekommunikationsdiensten.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40055804","since":"2004-10-01"} -->
+
+**Erhebungsmerkmale**
+§ 3. Zu erheben sind die in den Anlagen angegebenen Erhebungsmerkmale in dem dort angegebenen Betrachtungszeitraum und unter Berücksichtigung der dort angeführten Anmerkungen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40055805","since":"2004-10-01"} -->
+
+**Durchführung der Erhebungen**
+§ 4. (1) Erhebungen im Rahmen der Kommunikationsstatistik erfolgen durch vierteljährliche Befragung der Einheiten gemäß § 2. Grundsätzlich ist eine Vollerhebung vorzunehmen. Soweit es möglich ist, die Daten einer Stichprobenerhebung durch Heranziehung der von der Regulierungsbehörde in der letzten Marktanalyse (§ 37 TKG 2003) erhobenen Daten auf die Gesamtheit hochzurechnen, kann die Regulierungsbehörde von einer Vollerhebung absehen und eine Stichprobenerhebung durch Befragung der im Hinblick auf die jeweils erhobenen statistischen Merkmale größten Unternehmen vornehmen.
+(2) Die Erstellung der Statistiken und die sonstigen statistischen Arbeiten erfolgen durch die Rundfunk und Telekom Regulierungs-GmbH.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40055806","since":"2004-10-01"} -->
+
+**Auskunftspflicht**
+§ 5. (1) Auskunftspflichtig ist der Inhaber oder verantwortliche Leiter einer Einheit gemäß § 2.
+(2) Die Angaben nach § 3 sind von den Auskunftspflichtigen in von der Rundfunk und Telekom Regulierungs-GmbH vorgegebener, strukturierter, elektronischer Form (E-Mail oder Datenträger) der Rundfunk und Telekom Regulierungs-GmbH zu übermitteln.
+(3) Die Angaben nach § 3 sind jeweils spätestens zwölf Wochen nach Ende eines Kalendervierteljahrs für das vergangene Kalendervierteljahr zu übermitteln.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40055807","since":"2004-10-01"} -->
+
+**Erhebungsunterlagen**
+§ 6. Die Rundfunk und Telekom Regulierungs-GmbH hat die Erhebungsunterlagen in elektronischer Form bereit zu stellen und für die Möglichkeit der kostenlosen Abrufbarkeit für die Auskunftspflichtigen zu sorgen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40055808","since":"2004-10-01"} -->
+
+**Auswertung und Publikationen**
+§ 7. (1) Die im Rahmen der Kommunikationsstatistik erstellten Statistiken dürfen unbeschadet gesetzlicher Verpflichtungen nur für folgende Aufgabenbereiche Verwendung finden:
+- 1. Laufendes regulatorisches Monitoring
+- 2. Zur Erfüllung nationaler und internationaler Berichts- und Auskunftspflichten
+(2) Folgende Publikationen sind von der Rundfunk und Telekom Regulierungs-GmbH quartalsweise zu erstellen und nach Maßgabe von § 1 Abs. 1 Satz 2 und 3 im Internet spätestens ein Quartal nach
+Abschluss der Erhebung zu veröffentlichen:
+- 1. Statistiken über öffentliche Sprachtelefonie an festen
+Standorten, diese haben zu umfassen:
+  - a) Quartalswerte über die Umsätze aus Zugangsleistungen für öffentliche Sprachtelefonie an festen Standorten unterschieden nach Kundengruppe (Privatkunden/Nicht-Privatkunden)
+  - b) Quartalswerte über Umsätze aus Verbindungsentgelten für Gespräche über das öffentliche Telefonnetz an festen Standorten unterschieden nach Kundengruppe (Privatkunden/Nicht-Privatkunden)
+  - c) Quartalswerte über die Anzahl der Anschlüsse
+  - d) Quartalswerte über die Entwicklung der Umsätze aus lokaler bzw. ungebündelter Terminierung und dem Bündelprodukt Terminierung (inklusive Transit)
+  - e) Quartalswerte über die Anzahl genutzter geografischer Rufnummern
+- 2. Statistiken über öffentliche Mobilfunkdienste, diese haben zu umfassen:
+  - a) Quartalswerte über den Gesamtumsatz aus Mobilfunk
+  - b) Quartalswerte über die Gesprächsminuten Mobilfunk des Endkundenmarktes
+  - c) Quartalswerte über die Anzahl der SMS des Endkundenmarktes
+  - d) Quartalswerte über die Anzahl aller genutzten Teilnehmernummern
+  - e) Quartalswerte über die Anzahl der genutzten SIM-Karten (2G/3G)
+- 3. Statistiken über Mietleitungen, diese haben zu umfassen:
+  - a) Quartalswerte über die Umsätze aus nationalen Endkunden-Mietleitungen unterschieden nach Datenrate (≤ 2 Mbit/s und 2 Mbit/s)
+  - b) Quartalswerte über die Anzahl an nationalen Endkunden-Mietleitungen unterschieden nach Datenrate (≤ 2 Mbit/s und 2 Mbit/s)
+  - c) Quartalswerte über die Umsätze aus nationalen Mietleitungen auf Vorleistungsebene unterschieden nach Datenrate (≤ 2 Mbit/s und 2 Mbit/s)
+- 4. Statistiken über Breitbandzugänge, diese haben zu umfassen:
+  - a) Quartalswerte über die Anzahl an Endkundenbreitbandanschlüssen unterschieden nach Infrastruktur
+  - b) Quartalswerte über die Umsätze aus Endkundenbreitbandanschlüssen
+  - c) Quartalswerte über Anzahl der am Vorleistungsmarkt angebotenen Breitbandanschlüsse, unterschieden nach Infrastruktur
+  - d) Quartalswerte über die Umsätze aus am Vorleistungsmarkt angebotenen Breitbandanschlüssen
+- 5. Statistiken über entbündelte Leitungen, diese haben zu umfassen:
+  - a) Quartalswerte über die Anzahl der entbündelten Leitungen unterschieden nach Anschlussart
+  - b) Quartalswerte über die Anzahl der Hauptverteiler mit Kollokation
+- 6. Statistiken über die Anzahl von portierten Rufnummern, diese haben zu umfassen:
+  - a) Quartalswerte über die Anzahl zum Kommunikationsdienstebetreiber portierter Teilnehmer Mobil
+  - b) Quartalswerte über die Anzahl zum Kommunikationsdienstebetreiber portierter Teilnehmer Fest (geographische Nummern)
+  - c) Quartalswerte über die Anzahl zum Kommunikationsdienstebetreiber portierter Dienstenummern
+- 7. Statistiken über betriebswirtschaftliche Kennzahlen zu Mitarbeitern und Investitionen im Telekommunikationssektor, diese haben zu umfassen:
+  - a) Quartalswerte über die Anzahl eigener Mitarbeiter und die Anzahl von Leasingpersonal und freien Mitarbeitern
+  - b) Quartalswerte über die Höhe der Investitionen in technische Infrastruktur, in Frequenzen sowie in Vertrieb und Kundenservice (Call Center, Shops) im Telekommunikationssektor
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40055809","since":"2004-10-01"} -->
+
+**In-Kraft-Treten**
+§ 8. Diese Verordnung tritt mit 1. Oktober 2004 in Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40055810","since":"2004-10-01"} -->
+
+Anlage 1
+Erhebungsbereich: öffentliche Sprachtelefonie an festen Standorten
+____________________________________________________________________
+Erhebungsmerkmal Anzugebende Betrachtungs- Anmerkungen/
+Einheit zeitraum Detaillierungen
+____________________________________________________________________
+Umsätze aus Euro Vierteljährlich Unterschieden
+Grundentgelten für nach Kundengruppe
+öffentliche (Privatkunden/
+Sprachtelefonie an Nicht-
+festen Standorten Privatkunden)
+____________________________________________________________________
+Umsätze aus Euro Vierteljährlich Unterschieden
+Entgelten für die nach Kundengruppe
+Errichtung von (Privatkunden/
+Teilnehmeran- Nicht-
+schlüssen zum Privatkunden)
+öffentlichen
+Telefonnetz an
+festen Standorten
+____________________________________________________________________
+Anzahl der Anzahl Vierteljährlich Unterschieden
+Anschlüsse für den nach Kundengruppe
+Zugang zum (Privatkunden/
+öffentlichen Nicht-
+Telefonnetz an Privatkunden) und
+festen Standorten nach Teilnehmer-
+anschlussart
+(POTS, ISDN,
+Multi-ISDN)
+____________________________________________________________________
+Anzahl genutzter Anzahl Vierteljährlich
+geografischer
+Rufnummern
+____________________________________________________________________
+Umsätze aus Euro Vierteljährlich Unterschieden
+Verbindungs- nach Kundengruppe
+entgelten für (Privatkunden/
+Gespräche über Nicht-
+das öffentliche Privatkunden) und
+Telefonnetz an nach
+festen Standorten Gesprächsdistanz
+(Lokal, Inland,
+(Österreich),
+Mobil, Ausland,
+Diensterufnummern
+und
+Auskunftsdienste,
+Dial-up)
+____________________________________________________________________
+Gesprächsdauer Minuten Vierteljährlich Unterschieden
+(technische nach Kundengruppe
+Minuten) von (Privatkunden/
+Gesprächen über Nicht-
+das öffentliche Privatkunden) und
+Telefonnetz an nach
+festen Standorten Gesprächsdistanz
+(Lokal, Inland,
+(Österreich),
+Mobil, Ausland,
+Diensterufnummern
+und
+Auskunftsdienste,
+Dial-up)
+____________________________________________________________________
+Anzahl der Anzahl Vierteljährlich
+Preselected
+Anschlüsse
+____________________________________________________________________
+Anzahl der Call Anzahl Vierteljährlich
+by Call Kunden
+____________________________________________________________________
+Anzahl Anzahl Vierteljährlich Unterschieden
+öffentlicher nach Münze und
+Sprechstellen Karte
+____________________________________________________________________
+Umsätze aus Euro Vierteljährlich Unterschieden in
+Originierung lokale bzw.
+ungebündelte
+Originierung und
+Bündelprodukt
+Originierung
+(inklusive
+Transit)
+____________________________________________________________________
+Gesprächsdauer Minuten Vierteljährlich Unterschieden in
+(Verkehrswerte) lokale bzw.
+aus Originierung ungebündelte
+Originierung und
+Bündelprodukt
+Originierung
+(inklusive
+Transit)
+____________________________________________________________________
+Umsätze aus Euro Vierteljährlich Unterschieden in
+Terminierung lokale bzw.
+ungebündelte
+Terminierung und
+Bündelprodukt
+Terminierung
+(inklusive
+Transit)
+____________________________________________________________________
+Gesprächsdauer Minuten Vierteljährlich Unterschieden in
+(Verkehrswerte) lokale bzw.
+aus Terminierung ungebündelte
+Terminierung und
+Bündelprodukt
+Terminierung
+(inklusive
+Transit)
+____________________________________________________________________
+Umsätze aus Euro Vierteljährlich
+(ungebündelten)
+Transitdiensten im
+festen
+öffentlichen
+Telefonnetz
+____________________________________________________________________
+Gesprächsdauer Minuten Vierteljährlich
+(Verkehrswerte)
+aus
+(ungebündelten)
+Transitdiensten
+im festen
+öffentlichen
+Telefonnetz
+____________________________________________________________________
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40055811","since":"2004-10-01"} -->
+
+Anlage 2
+Erhebungsbereich: öffentlicher Mobilfunk
+____________________________________________________________________
+Erhebungsmerkmal Anzugebende Betrachtungs- Anmerkungen/
+Einheit zeitraum Detaillierungen
+____________________________________________________________________
+Gesamtumsätze Euro Vierteljährlich
+Endkundenmarkt
+____________________________________________________________________
+Davon Umsätze Euro Vierteljährlich
+Daten und Daten-
+mehrwertdienste
+(inkl. SMS und
+MMS)
+____________________________________________________________________
+Gesprächsdauer Minuten Vierteljährlich
+(technische
+Minuten)
+Endkundenmarkt
+____________________________________________________________________
+Anzahl an SMS Anzahl Vierteljährlich vom Endkunden
+gesendet gesendet
+(technisch)
+Endkundenmarkt
+____________________________________________________________________
+Anzahl an MMS Anzahl Vierteljährlich vom Endkunden
+gesendet gesendet
+(technisch)
+Endkundenmarkt
+____________________________________________________________________
+Datenvolumen up- Mbyte Vierteljährlich
+und download
+(ohne SMS und
+MMS)
+Endkundenmarkt
+____________________________________________________________________
+Anzahl aller Anzahl Vierteljährlich Unterschieden
+genutzten nach Vertrags-
+Teilnehmernummern und Pre-paid
+Kunden
+____________________________________________________________________
+Anzahl der Anzahl Vierteljährlich Unterschieden
+genutzten nach 3G und 2G
+SIM-Karten
+____________________________________________________________________
+Umsätze aus Euro Vierteljährlich
+Terminierung für
+Sprache –
+verkehrsabhängiges
+Entgelt
+____________________________________________________________________
+Umsätze aus Euro Vierteljährlich
+Terminierung für
+SMS – verkehrs-
+abhängiges Entgelt
+____________________________________________________________________
+Verkehrswerte Minuten Vierteljährlich
+Terminierung für
+Sprache –
+Gesprächsdauer
+____________________________________________________________________
+Verkehrswerte Anzahl Vierteljährlich
+Terminierung für
+SMS – Anzahl SMS
+____________________________________________________________________
+Umsätze Euro Vierteljährlich
+Originierung zu
+Diensterufnummern
+(Vorleistung) für
+Sprache und SMS–
+verkehrsabhängiges
+Entgelt
+____________________________________________________________________
+Verkehrswerte Minuten Vierteljährlich
+Originierung zu
+Diensterufnummern
+(Vorleistung) für
+Sprache –
+Gesprächsdauer
+____________________________________________________________________
+Verkehrswerte Anzahl Vierteljährlich
+Originierung zu
+Diensterufnummern
+(Vorleistung) für
+SMS – Anzahl SMS
+____________________________________________________________________
+Umsätze aus Euro Vierteljährlich
+International
+Roaming (Visitor
+roaming)
+____________________________________________________________________
+Umsätze aus dem Euro Vierteljährlich
+Verkauf von
+Airtime an
+Wiederverkäufer
+____________________________________________________________________
+Umsätze aus dem Euro Vierteljährlich
+Verkauf von
+National Roaming
+(inkl. MVNO
+Zugang)
+____________________________________________________________________
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40055812","since":"2004-10-01"} -->
+
+Anlage 3
+Erhebungsbereich: öffentliches Anbieten von Mietleitungen
+____________________________________________________________________
+Erhebungsmerkmal Anzugebende Betrachtungs- Anmerkungen/
+Einheit zeitraum Detaillierungen
+____________________________________________________________________
+Umsätze nationale Euro Vierteljährlich Unterschieden
+Endkunden- nach Datenrate
+Mietleitungen (≤ 2 Mbit/s und
+2 Mbit/s)
+____________________________________________________________________
+Anzahl der Anzahl Vierteljährlich Unterschieden
+64 kbit/s- nach Datenrate
+Äquivalente (≤ 2 Mbit/s und
+(Kapazitäten) 2 Mbit/s)
+nationale Endkun-
+denmietleitungen
+____________________________________________________________________
+Anzahl nationale Anzahl Vierteljährlich Unterschieden
+Endkunden- nach Datenrate
+Mietleitungen (≤ 2 Mbit/s und
+2 Mbit/s)
+____________________________________________________________________
+Umsätze nationale Euro Vierteljährlich Unterschieden
+Trunk-Segmente nach Datenrate
+(≤ 2 Mbit/s und
+2 Mbit/s)
+____________________________________________________________________
+Umsätze nationale Euro Vierteljährlich Unterschieden
+terminierende nach Datenrate
+Segmente (≤ 2 Mbit/s und
+2 Mbit/s)
+____________________________________________________________________
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40055813","since":"2004-10-01"} -->
+
+Anlage 4
+Erhebungsbereich: öffentliches Anbieten von Breitbandanschlüssen
+____________________________________________________________________
+Erhebungsmerkmal Anzugebende Betrachtungs- Anmerkungen/
+Einheit zeitraum Detaillierungen
+____________________________________________________________________
+Anzahl Anzahl Vierteljährlich Unterschieden
+Endkundenbreit- nach
+bandanschlüsse Infrastruktur
+(DSL über eigene
+Leitung, DSL über
+entbündelte
+Leitung,
+Bitstream,
+Resale,
+Kabelmodem, FWA
+(fixed wireless
+access),
+Mietleitungen,
+FTTH, SAT und
+andere)
+____________________________________________________________________
+Umsätze Euro Vierteljährlich
+Endkundenbreit-
+bandanschlüsse
+____________________________________________________________________
+Anzahl der am Anzahl Vierteljährlich Unterschieden
+Vorleistungsmarkt nach
+angebotenen Breit- Infrastruktur
+bandanschlüsse (DSL über eigene
+Leitung, DSL über
+entbündelte
+Leitung,
+Kabelmodem, FWA
+(fixed wireless
+access),
+Mietleitungen,
+FTTH, SAT und
+andere)
+____________________________________________________________________
+Umsätze aus am Euro Vierteljährlich
+Vorleistungsmarkt
+angebotenen
+Breitband-
+anschlüssen
+____________________________________________________________________
+
+## Anl. 5
+<!-- {"label":"Anl. 5","id":"NOR40055814","since":"2004-10-01"} -->
+
+Anlage 5
+Erhebungsbereich: Entbündelung
+____________________________________________________________________
+Erhebungsmerkmal Anzugebende Betrachtungs- Anmerkungen/
+Einheit zeitraum Detaillierungen
+____________________________________________________________________
+Umsätze Euro Vierteljährlich
+entbündelte
+Leitungen
+____________________________________________________________________
+Anzahl der Anzahl Vierteljährlich Unterschieden
+entbündelten nach Entbünde-
+Leitungen lungsvariante
+(vollständig
+entbündelte
+Leitungen, shared
+use sowie
+Teilentbündelung)
+____________________________________________________________________
+Anzahl der Anzahl Vierteljährlich Unterschieden
+entbündelten nach Art (POTS,
+Leitungen ISDN, ADSL, SDSL,
+HDSL) und je Ent-
+bündelungspartner
+____________________________________________________________________
+Angabe der Namentliche Vierteljährlich Unterschieden
+Hauptverteiler mit Aufzählung nach Entbünde-
+Kollokation lungsvariante
+(vollständig
+entbündelte
+Leitungen, shared
+use sowie
+Teilentbündelung)
+und je Entbünde-
+lungspartner
+____________________________________________________________________
+
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"NOR40055815","since":"2004-10-01"} -->
+
+Anlage 6
+Erhebungsbereich: Portierung
+____________________________________________________________________
+Erhebungsmerkmal Anzugebende Betrachtungs- Anmerkungen/
+Einheit zeitraum Detaillierungen
+____________________________________________________________________
+Anzahl zum Anzahl Vierteljährlich
+Kommunikations-
+dienstebetreiber
+portierter
+Teilnehmer Mobil
+nach Herkunfts-
+netzbetreiber
+____________________________________________________________________
+Anzahl zum Anzahl Vierteljährlich
+Kommunikations-
+dienstebetreiber
+portierter
+Teilnehmer Fest
+(geografische
+Nummern)– nach
+Herkunftsnetz-
+betreiber
+____________________________________________________________________
+Anzahl zum Anzahl Vierteljährlich
+Kommunikations-
+dienstebetreiber
+portierter
+Dienstenummern
+Herkunftsnetz-
+betreiber
+____________________________________________________________________
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"NOR40055816","since":"2004-10-01"} -->
+
+Anlage 7
+Erhebungsbereich: Kennzahlen zu Mitarbeitern und Investitionen im
+Telekommunikationssektor
+____________________________________________________________________
+Erhebungsmerkmal Anzugebende Betrachtungs- Anmerkungen/
+Einheit zeitraum Detaillierungen
+____________________________________________________________________
+Mitarbeiter (in Anzahl Vierteljährlich Unterschieden in
+Ganztagskräften) eigene
+Mitarbeiter sowie
+Leasingpersonal
+und freie
+Mitarbeiter
+____________________________________________________________________
+Investitionen in Euro Jährlich
+technische
+Infrastruktur
+____________________________________________________________________
+Investitionen in Euro Jährlich
+Frequenzen
+____________________________________________________________________
+Investitionen in Euro Jährlich
+Vertrieb und
+Kundenservice
+(Call Center,
+Shops)
+____________________________________________________________________
