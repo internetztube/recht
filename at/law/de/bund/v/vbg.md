@@ -138,8 +138,11 @@ der in diesem Absatz angeführten Entlohnungsgruppen überstellt oder übergelei
 <!-- {"label":"§ 3b","id":"NOR12117463","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Übernahme durch ein anderes Ressort
-§ 3b. (1) Strebt ein Vertragsbediensteter seine Übernahme durch ein anderes Ressort an und fordert ihn dieses an, ist das anfordernde Ressort nach Ablauf von fünf Monaten nach dem Einlangen der Anforderung berechtigt, mit Wirksamkeit ab dem nächstfolgenden Monatsersten in das zu diesem Zeitpunkt aufrechte Dienstverhältnis mit dem Vertragsbediensteten anstelle des abgebenden Ressorts einzutreten.
-(2) Abs. 1 ist abweichend vom § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
+§ 3b. (1) Strebt ein Vertragsbediensteter seine Übernahme durch ein anderes Ressort an und fordert ihn dieses an, hat das Ressort, dem der Vertragsbedienstete angehört, eine Dienstzuteilung spätestens mit Wirkung von dem Monat zu verfügen, der auf den Ablauf von sechs Monaten nach Einlangen der Aufforderung folgt. Der vom anfordernden Ressort verlangten Dienstzuteilung ist bis zu einer Dauer von drei Monaten zu entsprechen. Eine länger dauernde Dienstzuteilung bedarf der Zustimmung des abgebenden Ressorts.
+(2) Strebt ein Vertragsbediensteter seine Übernahme durch ein anderes Ressort an und fordert ihn dieses an, ist das anfordernde Ressort nach Ablauf von fünf Monaten nach dem Einlangen der Anforderung berechtigt, mit Wirksamkeit ab dem nächstfolgenden Monatsersten in das zu diesem Zeitpunkt aufrechte Dienstverhältnis mit dem Vertragsbediensteten anstelle des abgebenden Ressorts einzutreten.
+(3) Strebt ein Vertragsbediensteter seine Übernahme durch den Rechnungshof an und fordert ihn dieser an, hat das Ressort, dem der Vertragsbedienstete angehört, eine Dienstzuteilung spätestens mit Wirksamkeit von dem Monat zu verfügen, der auf den Ablauf von drei Monaten nach Einlangen der Anforderung folgt. Der vom Rechnungshof verlangten Dienstzuteilung ist bis zu einer Dauer von einem Jahr zu entsprechen. Eine länger dauernde Dienstzuteilung bedarf der Zustimmung des abgebenden Ressorts.
+(4) Verlangt der Rechnungshof mit Zustimmung des Vertragsbediensteten seine Übernahme zum Rechnungshof, ist der Rechnungshof zu dem auf den Ablauf der Dienstzuteilung folgenden Monatsersten berechtigt, in das zu diesem Zeitpunkt aufrechte Dienstverhältnis mit dem Vertragsbediensteten anstelle des abgebenden Ressorts einzutreten.
+(5) Abs. 1 bis 4 sind abweichend vom § 1 auf alle Bundesbediensteten anzuwenden, die nicht Beamte sind.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12116802","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
@@ -1928,24 +1931,102 @@ Vergütung für Vertragsbedienstete des Krankenpflegedienstes
 ## § 65
 <!-- {"label":"§ 65","id":"NOR12117495","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-ABSCHNITT VII
-Übergangs- und Schlußbestimmungen
----------------------------------
-§ 65. Dieses Bundesgesetz tritt einen Monat nach seiner Kundmachung in Kraft. Die auf Grund dieses Bundesgesetzes zu erlassenden Verordnungen können schon von dem auf die Kundmachung dieses Bundesgesetzes folgenden Tage an erlassen werden; sie treten jedoch frühestens gleichzeitig mit dem Inkrafttreten dieses Bundesgesetzes in Kraft.
+Einteilung
+§ 65. (1) Das Entlohnungsschema v umfaßt die Entlohnungsgruppen v1 bis v5, das Entlohnungsschema h umfaßt die Entlohnungsgruppen h1 bis h5.
+(2) Die Entlohnungsgruppen v1 bis v4, h1 und h2 werden in folgende Bewertungsgruppen unterteilt:
+- 1. die Entlohnungsgruppe v1 in die Bewertungsgruppen v1/1 bis v1/7,
+- 2. die Entlohnungsgruppe v2 in die Bewertungsgruppen v2/1 bis v2/6,
+- 3. die Entlohnungsgruppe v3 in die Bewertungsgruppen v3/1 bis v3/5,
+- 4. die Entlohnungsgruppe v4 in die Bewertungsgruppen v4/1 bis v4/3,
+- 5. die Entlohnungsgruppe h1 in die Bewertungsgruppen h1/1 bis h1/4,
+- 6. die Entlohnungsgruppe h2 in die Bewertungsgruppen h2/1 bis h2/3.
+(3) Die Einreihung in die Entlohnungsschemata v oder h setzt eine Verwendung auf einem nach § 137 BDG 1979 bewerteten und entsprechend den Richtverwendungen der Anlage 1 Z 1 bis 7 BDG 1979 einer Verwendungs- bzw. Funktionsgruppe zugeordneten Arbeitsplatz des Allgemeinen Verwaltungsdienstes voraus.
+(4) Die Zuordnungen nach dem BDG 1979 gelten für die
+Vertragsbediensteten der Entlohnungsschemata v und h mit der
+Maßgabe, daß
+--------------------------------------------------------------------
+den Verwendungs- und folgende Entlohnungs- und
+Funktionsgruppen des BDG 1979 Bewertungsgruppen entsprechen:
+--------------------------------------------------------------------
+Verwendungsgruppe A 1 Entlohnungsgruppe v1
+Grundlaufbahn und
+Funktionsgruppe 1 Bewertungsgruppe v1/1
+Funktionsgruppe 2 Bewertungsgruppe v1/2
+Funktionsgruppen 3 und 4 Bewertungsgruppe v1/3
+Funktionsgruppen 5 und 6 Bewertungsgruppe v1/4
+Funktionsgruppe 7 Bewertungsgruppe v1/5
+Funktionsgruppe 8 Bewertungsgruppe v1/6
+Funktionsgruppe 9 Bewertungsgruppe v1/7
+--------------------------------------------------------------------
+Verwendungsgruppe A 2 Entlohnungsgruppe v2
+Grundlaufbahn und
+Funktionsgruppe 1 Bewertungsgruppe v2/1
+Funktionsgruppe 2 Bewertungsgruppe v2/2
+Funktionsgruppen 3 und 4 Bewertungsgruppe v2/3
+Funktionsgruppen 5 und 6 Bewertungsgruppe v2/4
+Funktionsgruppe 7 Bewertungsgruppe v2/5
+Funktionsgruppe 8 Bewertungsgruppe v2/6
+--------------------------------------------------------------------
+Verwendungsgruppe A 3 Entlohnungsgruppen v3 und h1
+Grundlaufbahn und
+Funktionsgruppe 1 Bewertungsgruppen v3/1 und h1/1
+Funktionsgruppe 2 Bewertungsgruppen v3/2 und h1/2
+Funktionsgruppen 3 und 4 Bewertungsgruppen v3/3 und h1/3
+Funktionsgruppen 5 und 6 Bewertungsgruppen v3/4 und h1/4
+Funktionsgruppen 7 und 8 Bewertungsgruppe v3/5
+--------------------------------------------------------------------
+Verwendungsgruppe A 4 Entlohnungsgruppen v4 und h2
+Grundlaufbahn Bewertungsgruppen v4/2 und h2/1
+Funktionsgruppe 1 Bewertungsgruppen v4/2 und h2/2
+Funktionsgruppe 2 Bewertungsgruppen v4/3 und h2/3
+--------------------------------------------------------------------
+Verwendungsgruppe A 5 Entlohnungsgruppe v4
+Bewertungsgruppe v4/1 und
+Entlohnungsgruppe h3
+--------------------------------------------------------------------
+Verwendungsgruppe A 6 Entlohnungsgruppe h4
+--------------------------------------------------------------------
+Verwendungsgruppe A 7 Entlohnungsgruppen v5 und h5
+--------------------------------------------------------------------
+(5) Die für die Beamten des Allgemeinen Verwaltungsdienstes geltenden Bewertungs- und Zuordnungsbestimmungen des BDG 1979 sind auch auf die Arbeitsplätze in der Post- und Fernmeldehoheitsverwaltung anzuwenden.
+(6) Die in der Anlage 1 zum BDG 1979 geregelten Ernennungserfordernisse für die in handwerklicher Verwendung befindlichen Beamten des Allgemeinen Verwaltungsdienstes gelten als Bestimmungen über die Voraussetzungen für die Einreihung in die Entlohnungsgruppen des Entlohnungsschemas h. Es entsprechen
+der Verwendungsgruppe A 3 die Entlohnungsgruppe h1,
+der Verwendungsgruppe A 4 die Entlohnungsgruppe h2,
+der Verwendungsgruppe A 5 die Entlohnungsgruppe h3,
+der Verwendungsgruppe A 6 die Entlohnungsgruppe h4,
+der Verwendungsgruppe A 7 die Entlohnungsgruppe h5.
+(7) Die Nichterfüllung eines im Abs. 6 umschriebenen Ernennungserfordernisses oder eines Teiles desselben kann im Einvernehmen mit dem Bundesminister für Finanzen aus dienstlichen Gründen nachgesehen werden, wenn ein gleichgeeigneter Bewerber, der allen Erfordernissen entspricht, nicht vorhanden und nicht in besonderen Vorschriften oder in der Anlage 1 zum BDG 1979 die Nachsicht ausgeschlossen ist.
+(8) Ein Vertragsbediensteter des Verwaltungsdienstes, der mit einer Leitungsfunktion gemäß § 9 des Bundesministeriengesetzes betraut wird, hat in der Regel die für die Ernennung von Beamten auf die betreffende Planstelle im Zusammenhang mit der Vor- und Ausbildung vorgeschriebenen gesetzlichen Ernennungserfordernisse zu erfüllen.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12117497","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-§ 66. Vom Zeitpunkt des Inkrafttretens dieses Bundesgesetzes an dürfen in seinem Anwendungsbereich (§ 1) Dienstverträge nach anderen Bestimmungen nicht mehr abgeschlossen werden.
+Ausbildungsphase
+§ 66. (1) Unabhängig von der Zuordnung des Arbeitsplatzes zu einer Bewertungsgruppe sind die Vertragsbediensteten der Entlohnungsgruppen v1 bis v4, h1 und h2 am Beginn des Dienstverhältnisses bis zum Abschluß der Ausbildungsphase in die niedrigste Bewertungsgruppe ihrer Entlohnungsgruppe einzustufen.
+(2) Als Ausbildungsphase gelten
+- 1. in den Entlohnungsgruppen v1 und v2 die ersten vier Jahre,
+- 2. in den Entlohnungsgruppen v3 und h1 die ersten beiden Jahre und
+- 3. in den Entlohnungsgruppen v4, h2 und h3 das erste Jahr des Dienstverhältnisses.
+(3) Mit Zustimmung des Bundesministers für Finanzen können
+- 1. Zeiten, die der Vertragsbedienstete vor Beginn des Dienstverhältnisses in einem anderen Dienstverhältnis zu einer inländischen Gebietskörperschaft zurückgelegt hat,
+- 2. Zeiten in einem Ausbildungsverhältnis nach § 26 Abs. 2 Z 4 lit. b, c oder d oder in einem Dienstverhältnis nach § 26 Abs. 2 Z 4 lit. f,
+- 3. Zeiten einer Tätigkeit oder eines Studiums, die nach § 26 Abs. 3 zur Gänze für die Festsetzung des Vorrückungsstichtages berücksichtigt worden sind, und
+- 4. Zeiten eines Wehrdienstes als Zeitsoldat
+auf die Zeit der Ausbildungsphase angerechnet werden, soweit sie für die Verwendung des Vertragsbediensteten von besonderer Bedeutung und dazu geeignet sind, die erforderliche Ausbildungszeit ganz oder teilweise zu ersetzen.
+(4) In der Ausbildungsphase sind Vertragsbedienstete - ausgenommen Ersatzkräfte - nicht zu Vertretungstätigkeiten heranzuziehen, solange nicht zwingende Gründe eine Ausnahme erfordern. Probeweise Verwendungen auf wechselnden Arbeitsplätzen gelten nicht als eine Vertretungstätigkeit.
+(5) Der Ablauf der Ausbildungsphase wird gehemmt, solange der Vertragsbedienstete eine für seine gegenwärtige Verwendung vorgeschriebene Grundausbildung noch nicht erfolgreich absolviert hat. Dies gilt nicht hinsichtlich der im § 21 der Verordnung über die Grundausbildung für die Verwendungsgruppe A, BGBl. Nr. 468/1980, für die Verwendung im Rechnungshof vorgesehenen zusätzlichen Ausbildung.
+(6) Die Abs. 1 bis 5 sind auf Vertragsbedienstete, die im Wege eines Ausschreibungsverfahrens mit einer Leitungsfunktion betraut sind, nicht anzuwenden.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12117498","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-§ 67. (1) Im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Dienstverhältnisse, die in den Anwendungsbereich des Bundesgesetzes fallen (§ 1), können bis zu einem durch Verordnung der Bundesregierung festzusetzenden Zeitpunkt nach den Bestimmungen dieses Bundesgesetzes erneuert werden. Die Erneuerung erfolgt durch den Abschluß eines schriftlich auszufertigenden Vertrages (§ 4). Gleichzeitig mit dem Abschluß des neuen Vertrages ist die Übernahme auf einen Dienstposten der neugebildeten Personalstände nach den Vorschriften des Beamten-Überleitungsgesetzes, StGBl. Nr. 134/1945 (§ 7 im Zusammenhalt mit § 12), vorzunehmen. Bis dahin sind auf das Dienstverhältnis die für dasselbe bisher geltenden Bestimmungen weiter anzuwenden.
-(2) Bei der Erneuerung des Vertrages sind, sofern es sich nicht um eine der im § 13 Abs. 1, bezeichneten Beschäftigungsarten handelt, die Entlohnungsgruppen 1, 2 und 3 des Bundesgesetzes vom 26. Oktober 1934, BGBl. II Nr. 312, den Entlohnungsgruppen e, d und b dieses Bundesgesetzes gleichzuhalten. Bei der Erneuerung von Sonderverträgen können deren Bestimmungen als Sondervertrag im Sinne des § 36 dieses Bundesgesetzes übernommen werden; doch sind hiebei Bedienstete mit voller Hochschulbildung und einer dieser Bildung entsprechenden Verwendung auf ihr Verlangen unter Wegfall der Sonderbestimmungen in das allgemeine Vertragsverhältnis mit Einreihung in die Entlohnungsgruppe a zu übernehmen.
-(3) Ist das Dienstverhältnis nach Maßgabe des ersten Absatzes erneuert worden, so gilt es als Fortsetzung des unmittelbar vorangehenden Dienstverhältnisses, soweit dieses in die Zeit nach dem 26. April 1945 fällt. Vordienstzeiten werden nach Maßgabe der hiefür geltenden Vorschriften angerechnet.
-(4) Bediensteten, die in einem nicht öffentlich-rechtlichen Dienstverhältnis zum Bund einen Anspruch auf einen Ruhe- oder Versorgungsgenuß erworben haben, bleibt dieser Anspruch gewahrt. Das Ausmaß des beim Ausscheiden aus dem Dienst gebührenden Ruhe- oder Versorgungsgenusses richtet sich nach den für das Dienstverhältnis jeweils geltenden Vorschriften über die Bemessung des Ruhe- oder Versorgungsgenusses.
-(5) und (6) (Anm.: Gegenstandslos)
+Dienstliche Ausbildung
+§ 67. (1) Der Dienstgeber hat dafür zu sorgen, daß dem Vertragsbediensteten der Entlohnungsschemata v oder h die für die Erfüllung seiner dienstlichen Aufgaben erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten so rechtzeitig vermittelt werden, daß er die dienstliche Ausbildung innerhalb der nach § 66 Abs. 2 für seine Entlohnungsgruppe vorgesehenen Frist erfolgreich absolvieren kann.
+(2) Die Vertragsbediensteten der Entlohnungsschemata v und h sind verpflichtet, innerhalb der für ihre Entlohnungsgruppe vorgesehenen Ausbildungsphase jene Grundausbildung erfolgreich zu absolvieren, die nach dem BDG 1979 und den auf Grund des BDG 1979 erlassenen Grundausbildungsverordnungen als Ernennungs- oder Definitivstellungserfordernis für einen Beamten vorgesehen ist, der auf dem betreffenden Arbeitsplatz verwendet wird oder verwendet werden soll. Aus berücksichtigungswürdigen Gründen kann diese Frist im Dienstvertrag erstreckt werden.
+(3) Der Dienstgeber hat den Vertragsbediensteten der nach Abs. 2 in Betracht kommenden Grundausbildung und Dienstprüfung zuzuweisen. In der Grundausbildungsverordnung kann die Zuständigkeit zur Zuweisung zur Dienstprüfung der mit der Durchführung des vorangehenden Lehrganges beauftragten Stelle übertragen werden. Erfolgt die Zuweisung nicht so rechtzeitig, daß der Vertragsbedienstete sie innerhalb der nach § 66 Abs. 2 für seine Entlohnungsgruppe vorgesehenen Frist abschließen kann, gilt die Ausbildungsphase abweichend vom § 66 Abs. 5 als mit dem Tag vollendet, der sich aus § 66 Abs. 2 ergibt.
+(3a) Würde die Ausbildungsphase wegen Anrechnung von Zeiten nach § 66 Abs. 3 vor dem Tag enden, an dem die einjährige Dauer des gegenwärtigen Dienstverhältnisses vollendet wird, hat die Zuweisung abweichend vom Abs. 3 dritter Satz so rechtzeitig zu erfolgen, daß sie der Vertragsbedienstete spätestens nach einjähriger Dauer des Dienstverhältnisses abschließen kann. Wird in diesem Fall die Dienstprüfung innerhalb dieses Jahres erfolgreich abgelegt oder ist die Zuweisung so spät erfolgt, daß der Vertragsbedienstete die Dienstprüfung nicht innerhalb dieses Jahres erfolgreich ablegen kann, gilt die Ausbildungsphase abweichend vom § 66 Abs. 5 als mit dem Tag vollendet, der sich aus § 66 Abs. 2 ergibt.
+(4) Der Dienstgeber kann anderweitige erfolgreiche Ausbildungen und Prüfungen des Vertragsbediensteten auf die Grundausbildung insoweit anrechnen, als dies mit Rücksicht auf die Aufgabenstellung des Arbeitsplatzes zweckmäßig erscheint.
+(5) Soweit die Abs. 1 bis 4 nicht anderes anordnen, sind die für die Beamten geltenden Bestimmungen über die Grundausbildung unabhängig davon, ob der Vertragsbedienstete die Planstelle eines Bundesbeamten anstrebt, anzuwenden. Nicht anzuwenden sind jedoch die Bestimmungen, die für die Zulassung (Zuweisung) zur Grundausbildung oder zur Dienstprüfung die Absolvierung ausbildungsbezogener Ernennungserfordernisse (zB Abschluß eines Hochschulstudiums, Ablegung der Reifeprüfung) oder die Zurücklegung von Zeiten im Dienstverhältnis oder in einer bestimmten Verwendung erfordern.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12116833","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
@@ -1989,13 +2070,137 @@ Einstufungsänderung als Folge einer Verwendungsänderung
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12117499","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-Verweisungen auf andere Bundesgesetze
-§ 71. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese - sofern nicht ausdrücklich anderes angeordnet wird - in der jeweils geltenden Fassung anzuwenden.
+Monatsentgelt der Entlohnungsschemata v und h
+§ 71. (1) Das Monatsentgelt des vollbeschäftigten
+Vertragsbediensteten des Entlohnungsschemas v wird durch die
+Entlohnungsgruppe und in ihr durch die Entlohnungsstufe bestimmt und
+beträgt
+--------------------------------------------------------------------
+in der Entlohnungsgruppe
+in der -------------------------------------------------------
+Entlohnungs- v1 v2 v3 v4 v5
+stufe -------------------------------------------------------
+Schilling
+--------------------------------------------------------------------
+1 24 815 19 034 16 913 15 631 14 814
+2 24 815 19 485 17 118 15 929 14 997
+3 24 815 19 988 17 630 16 220 15 179
+4 26 217 21 013 17 989 16 512 15 362
+5 27 675 22 038 18 348 16 803 15 544
+6 29 623 23 063 18 706 17 095 15 727
+7 31 160 24 067 19 065 17 386 15 909
+8 32 800 25 142 19 424 17 678 16 091
+9 34 510 25 693 19 783 17 969 16 240
+10 35 568 26 243 20 141 18 261 16 389
+11 36 541 26 794 20 500 18 553 16 537
+12 37 095 27 344 20 859 18 844 16 686
+13 37 648 27 894 21 218 19 136 16 835
+14 38 202 28 446 21 576 19 427 16 983
+15 38 755 28 996 21 935 19 719 17 132
+16 39 309 29 547 22 294 20 010 17 280
+17 39 862 30 097 22 653 20 302 17 429
+18 40 416 30 648 23 011 20 593 17 578
+19 40 969 31 198 23 370 20 910 17 726
+20 41 523 31 749 23 729 21 218 17 875
+21 42 076 31 775 24 088 21 833 18 024
+(2) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten
+des Entlohnungsschemas h wird durch die Entlohnungsgruppe und in ihr
+durch die Entlohnungsstufe bestimmt und beträgt
+--------------------------------------------------------------------
+in der Entlohnungsgruppe
+in der -------------------------------------------------------
+Entlohnungs- h1 h2 h3 h4 h5
+stufe -------------------------------------------------------
+Schilling
+--------------------------------------------------------------------
+1 17 031 16 154 15 741 15 329 14 918
+2 17 237 16 453 16 040 15 571 15 101
+3 17 753 16 746 16 333 15 810 15 286
+4 18 115 17 040 16 628 16 048 15 469
+5 18 476 17 334 16 921 16 287 15 653
+6 18 837 17 627 17 215 16 525 15 836
+7 19 198 17 921 17 508 16 764 16 021
+8 19 560 18 214 17 801 17 003 16 204
+9 19 921 18 508 18 095 17 224 16 354
+10 20 283 18 802 18 389 17 447 16 504
+11 20 644 19 096 18 683 17 668 16 653
+12 21 004 19 389 18 976 17 889 16 803
+13 21 366 19 682 19 270 18 111 16 952
+14 21 727 20 022 19 563 18 332 17 102
+15 22 089 20 367 19 856 18 555 17 252
+16 22 450 20 730 20 150 18 776 17 401
+17 22 811 21 096 20 444 18 997 17 551
+18 23 172 21 456 20 738 19 219 17 701
+19 23 534 21 821 21 057 19 453 17 850
+20 23 895 22 183 21 366 19 683 18 000
+21 24 257 22 548 21 985 20 067 18 150
+(3) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
+(4) Abweichend von den Abs. 1 bis 3 ist das Monatsentgelt des vollbeschäftigten Vertragsbediensteten der Entlohnungsschemata v und h bis zur Vollendung des 18. Lebensjahres nach dem Monatsentgelt der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 2 und 1 zu bemessen.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12117500","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-§ 72. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
+Höhe des Monatsentgelts während der Ausbildungsphase
+§ 72. (1) Während der Ausbildungsphase gebührt das Monatsentgelt des vollbeschäftigten Vertragsbediensteten der Entlohnungsgruppen v1, v2, v3 und v4 abweichend vom § 71 Abs. 1 in folgender Höhe:
+--------------------------------------------------------------------
+in der Entlohnungsgruppe
+in der -------------------------------------------------------
+Entlohnungs- v1 v2 v3 v4
+stufe -------------------------------------------------------
+Schilling
+--------------------------------------------------------------------
+1 23 575 18 083 16 067 14 850
+2 23 575 18 512 16 262 15 132
+3 23 575 18 988 16 749 15 409
+4 24 906 19 962 17 090 15 686
+5 26 291 20 936 17 430 15 963
+6 28 141 21 909 17 771 16 240
+7 29 602 22 864 18 112 16 517
+8 31 160 23 886 18 453 16 794
+9 32 785 24 408 18 793 17 071
+10 33 789 24 931 19 135 17 348
+11 34 715 25 454 19 475 17 625
+12 35 241 25 977 19 816 17 902
+13 35 766 26 500 20 157 18 178
+14 36 292 27 023 20 498 18 456
+15 36 818 27 546 20 838 18 733
+16 37 344 28 069 21 180 19 010
+17 37 870 28 592 21 520 19 286
+18 38 395 29 115 21 861 19 564
+19 38 921 29 638 22 202 19 865
+20 39 447 30 161 22 543 20 157
+21 39 973 30 186 22 883 20 741
+(2) Während der Ausbildungsphase gebührt das Monatsentgelt des
+vollbeschäftigten Vertragsbediensteten der Entlohnungsgruppen h1, h2
+und h3 abweichend vom § 71 Abs. 2 in folgender Höhe:
+--------------------------------------------------------------------
+in der Entlohnungsgruppe
+in der -------------------------------------------------------
+Entlohnungs- h1 h2 h3
+stufe -------------------------------------------------------
+Schilling
+--------------------------------------------------------------------
+1 16 180 15 346 14 954
+2 16 375 15 630 15 238
+3 16 865 15 909 15 516
+4 17 209 16 188 15 796
+5 17 552 16 467 16 075
+6 17 895 16 745 16 354
+7 18 239 17 025 16 633
+8 18 582 17 304 16 911
+9 18 925 17 583 17 190
+10 19 268 17 862 17 469
+11 19 611 18 140 17 748
+12 19 955 18 419 18 027
+13 20 298 18 698 18 307
+14 20 640 19 021 18 585
+15 20 984 19 348 18 864
+16 21 327 19 693 19 143
+17 21 671 20 041 19 422
+18 22 014 20 383 19 701
+19 22 357 20 730 20 004
+20 22 700 21 074 20 298
+21 23 043 21 421 20 886
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12116838","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
@@ -2031,21 +2236,59 @@ v4/3, h2/3 974
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12117501","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-Übergangsbestimmungen für die Vertragsbediensteten des
-Entlohnungsschemas K
-Überleitung
-§ 74. Ein Vertragsbediensteter, der die Erfordernisse des § 59 - allenfalls in Verbindung mit § 231b BDG 1979 - erfüllt, kann durch schriftliche Erklärung seine Überleitung in das Entlohnungsschema K bewirken. Er ist dabei in jene Entlohnungsgruppe einzureihen, für die er die Einreihungserfordernisse nach § 60 erfüllt. Die Überleitung wird mit dem auf die Abgabe der Erklärung folgenden Monatsersten wirksam.
+Fixes Monatsentgelt
+§ 74. (1) Dem Vertragsbediensteten der Bewertungsgruppen v1/5, v1/6 und v1/7 gebührt anstelle des Monatsentgelts nach den §§ 71 oder 72 und einer Funktionszulage ein fixes Monatsentgelt nach Abs. 2.
+(2) Das fixe Monatsentgelt beträgt für Vertragsbedienstete
+1. in der Bewertungsgruppe v1/5
+a) für die ersten fünf Jahre .................... 82 287 S,
+b) ab dem sechsten Jahr .......................... 86 928 S,
+2. in der Bewertungsgruppe v1/6
+a) für die ersten fünf Jahre ..................... 87 790 S,
+b) ab dem sechsten Jahr .......................... 92 431 S,
+3. in der Bewertungsgruppe v1/7
+a) für die ersten fünf Jahre ..................... 92 431 S,
+b) ab dem sechsten Jahr .......................... 98 881 S.
+(3) Auf die Vorrückung in das höhere Fixgehalt der betreffenden Bewertungsgruppe sind
+- 1. § 29c, § 29e Abs. 5 und § 29h Abs. 2 anzuwenden und
+- 2. Zeiten einzurechnen, die
+  - a) in einer Verwendung derselben oder einer höheren Bewertungsgruppe zurückgelegt worden sind oder,
+  - b) im Bundesdienst außerhalb dieses Entlohnungsschemas in einer Verwendung zurückgelegt worden sind, die der Bewertungsgruppe des Vertragsbediensteten oder höheren Bewertungsgruppe zuzuordnen wäre.
+(4) Durch das fixe Monatsentgelt gelten alle zeitlichen und mengenmäßigen Mehrleistungen des Vertragsbediensteten als abgegolten. 13,65% des fixen Monatsentgelts gelten als Abgeltung für zeitliche Mehrleistungen.
+(5) Wird ein Vertragsbediensteter der Bewertungsgruppe v1/5, v1/6 oder v1/7 in eine andere Entlohnungsgruppe eingestuft, kommt für ihn eine allfällige Ergänzungszulage nach § 15a nicht in Betracht.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12117502","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-Sonderausbildung
-§ 75. (1) Ein Vertragsbediensteter, der mit Wirksamkeit vom 1. Jänner 1991 in das Entlohnungsschema K eingereiht wird, ist bei Erfüllung aller sonstigen Einreihungserfordernisse auch dann in die Entlohnungsgruppe k 1 oder k 3 einzureihen, wenn er für die betreffende Verwendung das Erfordernis einer Sonderausbildung nach § 57b des Krankenpflegegesetzes in der bis zur Novelle BGBl. I Nr. 108/1997 geltenden Fassung nicht erfüllt. Der Vertragsbedienstete ist danach so zu behandeln, als ob er diese Sonderausbildung absolviert hätte.
-(2) Vom Erfordernis einer Sonderausbildung nach § 57b des Krankenpflegegesetzes in der bis zur Novelle BGBl. I Nr. 108/1997 geltenden Fassung ist abzusehen, wenn
-- 1. ein Vertragsbediensteter bis 31. Dezember 1995 auf Dauer mit einer der folgenden Verwendungen betraut wird: Medizinischtechnische Oberassistentin (medizinisch-technischer Oberassistent), Oberin (Pflegevorsteher), Oberschwester (Oberpfleger), Medizinisch-technische Stationsassistentin (Medizinisch-technischer Stationsassistent) oder Stationsschwester (Stationspfleger) und
-- 2. berücksichtigungswürdige Gründe vorliegen (insbesondere langjährige Erfahrung im Krankenpflegefachdienst oder im gehobenen medizinisch-technischen Dienst, hohes Dienstalter).
-(3) Wird in diesem Fall das Erfordernis des Abs. 2 Z 2 nicht erfüllt, sind eine Betrauung mit der betreffenden Verwendung und eine Überstellung in die entsprechende Entlohnungsgruppe unter der Auflage möglich, daß der Vertragsbedienstete diese Sonderausbildung innerhalb von drei Jahren nach erfolgter Betrauung (Überstellung) erfolgreich beendet.
-(4) Bei erfolglosem Ablauf dieser Frist ist der Vertragsbedienstete wieder jener Verwendung zuzuweisen, die er vor der Betrauung innehatte. Ist er im Zusammenhang mit der Betrauung in eine höhere Entlohnungsgruppe überstellt worden, so ist er bei erfolglosem Ablauf der Frist in jene Entlohnungsgruppe zu überstellen, der er vor der seinerzeitigen Überstellung angehört hat. Die angeführten Maßnahmen bedürfen nicht der Zustimmung des Vertragsbediensteten. Der Vertragsbedienstete ist danach so zu behandeln, als wäre die seinerzeitige Betrauung (Überstellung) unterblieben.
+Ergänzungszulage aus Anlaß einer Einstufungsänderung
+§ 75. (1) Wird ein Vertragsbediensteter in eine niedrigere Bewertungsgruppe seiner Entlohnungsgruppe eingestuft, gebührt ihm eine Ergänzungszulage, wenn das jeweilige Monatsentgelt in der neuen Verwendung niedriger ist als das Monatsentgelt, auf das der Vertragsbedienstete bisher Anspruch gehabt hat.
+(2) Die Höhe der Ergänzungszulage ergibt sich aus der Differenz zwischen
+- 1. dem jeweiligen Monatsentgelt, auf das der Vertragsbedienstete nach seiner Abberufung Anspruch hat, und
+- 2. dem Monatsentgelt, das dem Vertragsbediensteten auf seinem bisherigen Arbeitsplatz zukommen würde.
+Spätere Vorrückungen sind nur bei dem in Z 1 angeführten Monatsentgelt zu berücksichtigen.
+(3) Der Anspruch auf Ergänzungszulage nach Abs. 1 erlischt, wenn
+- 1. die Höhe des jeweiligen Monatsentgeltes, das dem Vertragsbediensteten in der neuen Verwendung gebührt, die Höhe des Betrages erreicht, der dem Monatsentgelt, auf das der Vertragsbedienstete unmittelbar vor der Abberufung Anspruch gehabt hat, entspricht, oder
+- 2. der Vertragsbedienstete neuerlich in dieselbe oder in eine höhere Bewertungsgruppe eingestuft wird als jene, der er vor der Abberufung, die den Anspruch auf Ergänzungszulage begründete, angehörte, oder
+- 3. der Vertragsbedienstete der Aufforderung des Dienstgebers, sich um eine bestimmte ausgeschriebene Funktion zu bewerben, nicht nachkommt.
+(4) Voraussetzung für das Erlöschen nach Abs. 3 Z 3 ist, daß
+- 1. die ausgeschriebene Funktion derselben Bewertungsgruppe zugeordnet ist wie die Funktion, von der der Vertragsbedienstete abberufen worden ist,
+- 2. der Vertragsbedienstete die Ernennungserfordernisse und sonstigen ausbildungsbezogenen Ausschreibungsbedingungen für den ausgeschriebenen Arbeitsplatz erfüllt, und
+- 3. wenn sich der ausgeschriebene Arbeitsplatz an einem anderen Dienstort befindet, die Bewerbung dem Vertragsbediensteten unter Berücksichtigung seiner persönlichen, familiären und sozialen Verhältnisse zumutbar ist.
+Z 3 ist auf Dienstbereiche nicht anzuwenden, in denen es nach der Natur des Dienstes notwendig ist, die Vertragsbediensteten nach einiger Zeit zu einer anderen Dienststelle zu versetzen.
+(5) Waren durch die bisherige Funktionszulage alle Mehrleistungen des Vertragsbediensteten in zeitlicher und mengenmäßiger Hinsicht abgegolten und
+- 1. ist dies bei der neuen Funktionszulage nicht der Fall oder
+- 2. besteht für die neue Verwendung kein Anspruch auf Funktionszulage,
+sind 69,11% der bisherigen Funktionszulage der Bemessung der Ergänzungszulage nach Abs. 1 zugrunde zu legen.
+(6) Bestand auf dem bisherigen Arbeitsplatz Anspruch auf ein fixes Monatsentgelt und
+- 1. sind durch die neue Funktionszulage die Mehrleistungen des Vertragsbediensteten in zeitlicher und mengenmäßiger Hinsicht nicht abgegolten oder
+- 2. besteht für die neue Verwendung weder Anspruch auf ein fixes Monatsentgelt noch auf Funktionszulage,
+sind 86,35% des bisherigen fixen Monatsentgelts der Bemessung der Ergänzungszulage nach Abs. 2 zugrunde zu legen.
+(7) Die Ergänzungszulagen nach den Abs. 5 und 6 sind der Bemessung von Nebengebühren für zeit- oder mengenmäßige Mehrleistungen abweichend von den nach § 22 anwendbaren §§ 15 bis 17b des Gehaltsgesetzes 1956 nicht zugrunde zu legen.
+(8) Eine Ergänzungszulage nach den Abs. 1 bis 7 gebührt nicht, wenn
+- 1. der Vertragsbedienstete in ein anderes Entlohnungsschema oder in eine andere Entlohnungsgruppe überstellt wird oder
+- 2. der neue Arbeitsplatz einer höheren Entlohnungsgruppe zugeordnet ist als die bisherige Funktion oder
+- 3. die nach § 68 Abs. 1 oder 4 vorgesehene Dauer einer zeitlich begrenzten Funktion ohne Weiterbestellung endet oder im Falle einer vorzeitigen Abberufung aus einer zeitlich begrenzten Funktion die nach § 68 Abs. 1 oder 4 ursprünglich vorgesehene Funktionsdauer abläuft.
+(9) Ist ein Anspruch auf Ergänzungszulage nach den Abs. 1 bis 7 in einem befristeten Dienstverhältnis entstanden, endet dieser Anspruch spätestens mit der Umwandlung dieses Dienstverhältnisses in ein unbefristetes.
+(10) Ist ein Vertragsbediensteter des Entlohnungsschemas v dauernd mit einem im § 254 Abs. 16 BDG 1979 angeführten Arbeitsplatz betraut, gebührt ihm eine Ergänzungszulage. Diese Ergänzungszulage ist unter Berücksichtigung der ausgeübten Funktion und des Unterschiedes der hiefür gemäß § 36a des Gehaltsgesetzes 1956 gebührenden Vergleichsbezüge zu bemessen. Sie darf die durchschnittliche Höhe nicht übersteigen, in der sie einem Beamten einer der Entlohnungsgruppe des Vertragsbediensteten gleichwertigen Verwendungsgruppe in der betreffenden Verwendung für die Dauer des Zeitraumes gebühren würde, in dem der Bezug dieses Beamten gemäß § 36a des Gehaltsgesetzes 1956 mit dem alten Bezug im Laufbahndurchschnitt zu vergleichen ist.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12114679","since":"1998-08-15","amended_by":"BGBl. I Nr. 123/1998"} -->
@@ -2240,6 +2483,38 @@ Kinderheilkunde, Gynäkologie und Geburtshilfe, Geriatrische Pflege, Haut- und G
 
 **Einstufung in die Entlohnungsschemata I und II**
 § 88. Einstufungen auf Planstellen der Entlohnungsschemata I und II sind nach Ablauf des 31. Dezember 1998 nur mehr für Vertragsbedienstete zulässig, die einem dieser beiden Schemata bereits angehören.
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR12117505","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+Überleitung
+§ 89. (1) Ein Vertragsbediensteter, der einer der Entlohnungsgruppen a bis e oder p 1 bis p 5 angehört, kann durch schriftliche Erklärung seine Überleitung in die Entlohnungsschemata v oder h bewirken. Eine solche schriftliche Erklärung kann rechtswirksam frühestens am 1. Jänner 1999 und spätestens am 31. Dezember 1999 abgegeben werden. Sie ist rechtsunwirksam, wenn sie nach dem 31. Dezember 1999 abgegeben wird oder ihr der Vertragsbedienstete eine Bedingung beigefügt hat.
+(2) Weist der Vertragsbedienstete mit Ablauf des 31. Dezember 1998 eine Gesamtdienstzeit auf, die der Länge der Ausbildungsphase für seine Entlohnungsgruppe entspricht, ist er hinsichtlich der Einstufung und Besoldung im neuen Schema so zu behandeln, als hätte er die nach § 67 für seine Verwendung in Betracht kommende Ausbildung erfolgreich abgelegt. Eine allenfalls dienstvertraglich eingegangene Verpflichtung zur Ablegung einer Dienstprüfung wird dadurch nicht berührt.
+(3) Der Dienstgeber hat den von Abs. 2 nicht erfaßten Vertragsbediensteten, deren laufendes Dienstverhältnis schon am 31. Dezember 1998 bestanden hat und die noch keine nach § 67 in Betracht kommende Ausbildung aufweisen, diese Ausbildung so rechtzeitig anzubieten, daß sie diese bis zum Ablauf des Jahres 2001 abschließen können. Wird die Ausbildung innerhalb dieses Zeitraumes abgeschlossen oder bietet der Dienstgeber die Ausbildung dem Vertragsbediensteten nicht so rechtzeitig an, daß er sie innerhalb dieses Zeitraumes abschließen kann, gilt die Ausbildungsphase abweichend vom § 66 Abs. 5 als mit dem Tag vollendet, der sich aus § 66 Abs. 2 ergibt. § 4 Abs. 2 Z 7 ist auf die im ersten Satz angeführten Vertragsbediensteten nicht anzuwenden.
+(4) Die Überleitung in die Entlohnungsschemata v und h wird mit 1. Jänner 1999 wirksam.
+(5) Der Vertragsbedienstete wird in jene Entlohnungsgruppe der Entlohnungsschemata v oder h übergeleitet, die seiner Verwendung entspricht. Für die Überleitung ist jene Verwendung maßgebend, mit der der Vertragsbedienstete am Tag der Wirksamkeit dieser Überleitung dauernd betraut ist. Die Entlohnungsstufe und der nächste Vorrückungstermin im neuen Schema sind unter Anwendung des § 77 Abs. 2 und 3 zu ermitteln. Werden für den Übergeleiteten die Bestimmungen über die Ausbildungsphase wirksam, gebührt ihm, wenn es für ihn günstiger ist, das für die Ausbildungsphase vorgesehene Monatsentgelt in der Höhe der Summe des Monatsentgeltes und der Verwaltungsdienstzulage, die ihm bei Verbleib in der bisherigen Entlohnungsgruppe des Entlohnungsschemas I oder II gebühren würden.
+(6) Bewirkt die Überleitung eine Einstufung in das Entlohnungsschema h, gilt Abs. 5 erster Satz nur, wenn der Vertragsbedienstete auch die nach § 65 Abs. 7 für die betreffende Entlohnungsgruppe maßgebenden Einstufungserfordernisse erfüllt. Erfüllt ein solcher Vertragsbediensteter diese Erfordernisse nur für eine niedrigere Entlohnungsgruppe des neuen Entlohnungsschemas, wird er nach den für ihn geltenden Bestimmungen der Abs. 1 bis 5 in diese Entlohnungsgruppe übergeleitet. Kommt hiefür mehr als eine Entlohnungsgruppe in Betracht, erfolgt die Überleitung in die höchste dieser Entlohnungsgruppen. Ist ein Vertragsbediensteter am Tag der Wirksamkeit der Überleitung dauernd mit einem der Entlohnungsgruppe h1 zugeordneten Arbeitsplatz betraut und erfüllt er lediglich die Ernennungserfordernisse für die Entlohnungsgruppe h2, ist er in die Bewertungsgruppe 3 der Entlohnungsgruppe h2 überzuleiten.
+(7) Für die rückwirkende Überleitung gelten außerdem folgende Bestimmungen:
+- 1. Hat sich die Verwendung des Vertragsbediensteten seit dem Tag der Wirksamkeit der Überleitung derart geändert, daß er in eine andere Entlohnungsgruppe einzustufen wäre, ist in der Überleitung auszusprechen, welche geänderte Einstufung für den Vertragsbediensteten ab dem Tag der betreffenden Verwendungsänderung maßgebend ist.
+- 2. Erfüllt der Vertragsbedienstete die Voraussetzungen für eine Überleitung in die betreffende Entlohnungsgruppe erst seit einem späteren Tag als dem, der sich aus Abs. 1 ergibt, wird die Überleitung abweichend vom Abs. 4 mit diesem späteren Tag wirksam. Ist dieser Tag kein Monatserster, wird die Überleitung mit dem darauffolgenden Monatsersten wirksam.
+(8) Die schriftliche Erklärung nach Abs. 1 tritt rückwirkend außer Kraft, wenn
+  - 1. a) der Dienstgeber den Vertragsbediensteten bei gleichgebliebenem Arbeitsplatz in eine andere Entlohnungsgruppe der neuen Schemata überleitet oder dem Vertragsbediensteten auf dem gleichgebliebenen Arbeitsplatz in der betreffenden Entlohnungsgruppe eine geringere Funktionszulage gebührt, als ihm vor Abgabe der schriftlichen Erklärung vom Dienstgeber mitgeteilt worden ist, oder
+  - b) dem Vertragsbediensteten bei gleichgebliebenem Arbeitsplatz entgegen einer solchen Mitteilung des Dienstgebers innerhalb der betreffenden Entlohnungsgruppe keine Funktionszulage gebührt und
+- 2. der Vertragsbedienstete innerhalb dreier Monate ab der Bekanntgabe der für ihn nach Z 1 im neuen Schema tatsächlich maßgebenden Umstände die schriftliche Erklärung widerruft.
+(9) Übergenüsse, die ausschließlich auf Grund der Rückwirkung
+- 1. einer schriftlichen Erklärung des Vertragsbediensteten nach Abs. 1 oder
+- 2. des Widerrufs einer schriftlichen Erklärung des Vertragsbediensteten nach Abs. 8
+entstanden sind, sind dem Bund in jedem Fall zu ersetzen. Gegen eine solche Bundesforderung kann guter Glaube nicht eingewendet werden.
+(10) Die Abs. 1 bis 9 gelten für Vertragsbedienstete in einem sondervertraglichen Dienstverhältnis mit der Maßgabe, daß mit der Wirksamkeit der Überleitung jedenfalls sämtliche Bestimmungen des Dienstvertrages außer Kraft treten, die von diesem Bundesgesetz abweichen, und daß damit das Dienstverhältnis kein sondervertragliches mehr ist. Eine allfällige dienstvertragliche Befristung der Verwendung oder des gesamten Dienstverhältnisses wird jedoch durch die Überleitung nicht berührt. Ist jedoch mit einem Vertragsbediensteten im Rahmen eines unbefristeten Dienstverhältnisses ein befristeter Sondervertrag geschlossen worden, wird der Inhalt dieses Sondervertrages durch eine Option nicht berührt.
+(11) Endet die Wirksamkeit eines im Abs. 10 angeführten Sondervertrages nach Ablauf des Jahres 1998 und dauert das Dienstverhältnis weiterhin an, kann der Vertragsbedienstete durch schriftliche Erklärung seine Überleitung in die Entlohnungsschemata v oder h abweichend von den Abs. 1 und 4 mit der Wirksamkeit von dem Tag bewirken, der dem Enden der Wirksamkeit des Sondervertrages folgt. Der Wunsch nach diesem abweichenden Wirksamkeitstermin der Überleitung ist in der schriftlichen Erklärung ausdrücklich anzuführen. Eine solche schriftliche Erklärung kann abweichend vom Abs. 1 binnen sechs Monaten ab dem Enden der Wirksamkeit des Sondervertrages abgegeben werden.
+(12) Vertragsbedienstete mit Sondervertrag, deren laufendes Dienstverhältnis vor dem 1. Jänner 1999 begonnen hat, gelten
+- 1. bis zum Tag der Wirksamkeit einer allfälligen Überleitung je nach Verwendung als Vertragsbedienstete des Entlohnungsschemas I oder II.
+- 2. ab dem Tag der Wirksamkeit einer allfälligen Überleitung je nach Verwendung als Vertragsbedienstete des Entlohnungsschemas v oder h.
+(13) Die Abs. 1 bis 12 sind nicht anzuwenden auf:
+- 1. Vertragsbedienstete, die sich in einer Verwendung befinden, die dem Entlohnungsschema K zuzuordnen ist,
+- 2. Vertragsbedienstete, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen sind, wenn ihre Tätigkeit einem militärischen Arbeitsplatz zuzuordnen ist,
+- 3. Vertragsbedienstete, die sich in einer Verwendung befinden, die bei Beamten dem E-Schema zuzuordnen ist,
+- 4. Bundesbeamte, mit denen ein sondervertragliches Dienstverhältnis besteht und die deshalb im Beamtendienstverhältnis karenziert worden sind.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12116856","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
