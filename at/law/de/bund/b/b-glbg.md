@@ -13,7 +13,7 @@ language_status: "official"
 # Bundes-Gleichbehandlungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12106929","since":"1993-02-13"} -->
+<!-- {"label":"§ 1","id":"NOR12115427","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 1. TEIL
 ALLGEMEINE BESTIMMUNGEN
@@ -21,13 +21,14 @@ Anwendungsbereich
 § 1. (1) Dieses Bundesgesetz gilt, soweit im folgenden nicht anderes bestimmt wird, für
 - 1. Bedienstete, die in einem öffentlich-rechtlichen oder privatrechtlichen Dienstverhältnis zum Bund stehen,
 - 2. Lehrlinge des Bundes,
-- 3. Teilnehmerinnen und Teilnehmer an der Eignungsausbildung des Bundes und
+- 3. Teilnehmerinnen und Teilnehmer an der Eignungsausbildung des Bundes,
+- 3a. Frauen im Ausbildungsdienst und
 - 4. Personen, die sich um Aufnahme in ein solches Dienst- oder Ausbildungsverhältnis zum Bund bewerben.
 (2) Der 2. und 4. Teil dieses Bundesgesetzes sind auf die Besetzung von Planstellen für Verwendungen nicht anzuwenden, für die ein bestimmtes Geschlecht unverzichtbare Voraussetzung für die Ausübung der vorgesehenen Tätigkeit darstellt.
 (3) Der 3. Teil dieses Bundesgesetzes gilt nur für die Dienststellen des Bundes, der 6. Abschnitt des 3. Teiles nur für die im Inland gelegenen Dienststellen des Bundes.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12111944","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 2","id":"NOR12115428","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
 
 Begriffsbestimmungen
 § 2. (1) Dienststellen im Sinne dieses Bundesgesetzes sind die Behörden, Ämter und anderen Verwaltungsstellen sowie die Anstalten und Betriebe des Bundes, die nach ihrem organisatorischen Aufbau eine verwaltungs- oder betriebstechnische Einheit darstellen.
@@ -35,7 +36,7 @@ Begriffsbestimmungen
 (3) Ressorts im Sinne dieses Bundesgesetzes sind die Zentralstellen mit den ihnen nachgeordneten Dienststellen und die Dienststellen, die keinem Bundesministerium nachgeordnet sind.
 (3a) Die Generaldirektion der Österreichischen Bundesforste gilt als Zentralstelle. Sie gilt mit den ihr nachgeordneten Dienststellen als Ressort.
 (4) Vertreterin oder Vertreter des Dienstgebers im Sinne dieses Bundesgesetzes ist jede Bundesministerin, jeder Bundesminister, jede Dienststellenleiterin, jeder Dienststellenleiter, jede und jeder Vorgesetzte sowie jede und jeder Bedienstete, soweit die betreffende Person auf seiten des Dienstgebers maßgebenden Einfluß auf Personalangelegenheiten oder Regelungen gegenüber den Bediensteten hat.
-(5) Dienstnehmerin oder Dienstnehmer im Sinne dieses Bundesgesetzes sind Bedienstete, Lehrlinge des Bundes sowie Teilnehmerinnen und Teilnehmer an der Eignungsausbildung des Bundes.
+(5) Dienstnehmerin oder Dienstnehmer im Sinne dieses Bundesgesetzes sind Bedienstete, Lehrlinge des Bundes, Teilnehmerinnen und Teilnehmer an der Eignungsausbildung des Bundes sowie Frauen im Ausbildungsdienst.
 (6) Diskriminierung ist jede benachteiligende Differenzierung, die ohne sachliche Rechtfertigung vorgenommen wird.
 
 ## § 3
@@ -428,7 +429,7 @@ Verschwiegenheitspflicht
 (3) Die Verpflichtung zur Verschwiegenheit nach den Abs. 1 und 2 besteht auch nach der Beendigung der Tätigkeit als Gleichbehandlungsbeauftragte, Gleichbehandlungsbeauftragter oder Kontaktfrau fort.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40159875","since":"1993-02-13","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 39","id":"NOR40159874","since":"1998-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
 
 **Ruhen und Enden der Mitgliedschaft und von Funktionen**
 § 39. (1) Die Mitgliedschaft zur Kommission, zu den Arbeitsgruppen und zur Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen sowie die Funktionen als Gleichbehandlungsbeauftragte, Gleichbehandlungsbeauftragter und Kontaktfrau ruhen
