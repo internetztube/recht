@@ -45,13 +45,14 @@ language_status: "official"
 - e) innerbetriebliche Berufsaus- und -fortbildung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40253585","since":"1973-04-14"} -->
+<!-- {"label":"§ 3","id":"NOR12119338","since":"1990-06-13","amended_by":"BGBl. Nr. 286/1990"} -->
 
 **Arten der Förderung**
-§ 3. Förderungen im Sinne dieses Bundesgesetzes sind
+§ 3. (1) Förderungen im Sinne dieses Bundesgesetzes sind
 - a) Zuwendungen privatrechtlicher Art, soweit sie nicht unter lit. b und lit. c fallen,
 - b) Annuitäten-, Zinsen- oder Kreditkostenzuschüsse sowie
 - c) Gelddarlehen.
+(2) Sofern Einrichtungen der Bundesschulen gegen jederzeitigen Widerruf für Zwecke der Erwachsenenbildung überlassen werden, darf diese Überlassung unentgeltlich erfolgen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12119339","since":"1973-04-14"} -->
