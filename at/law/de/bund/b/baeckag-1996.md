@@ -217,8 +217,9 @@ nicht überschreiten.
 § 22. Für die Arbeitnehmer/innen gegenüber den Bestimmungen dieses Bundesgesetzes günstigere Regelungen in Kollektivverträgen oder Betriebsvereinbarungen werden durch dieses Bundesgesetz nicht berührt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12112091","since":"1996-07-01"} -->
+<!-- {"label":"§ 23","id":"NOR40022380","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Vollziehung und Inkrafttreten**
 § 23. (1) Mit der Vollziehung dieses Bundesgesetzes ist der/die Bundesminister/in für Arbeit und Soziales betraut.
 (2) Dieses Bundesgesetz tritt mit 1. Juli 1996 in Kraft. Mit diesem Zeitpunkt tritt das Bundesgesetz vom 31. März 1955, BGBl. Nr. 69/1955, in der Fassung der Bundesgesetze BGBl. Nr. 116/1960, 348/1975 und 232/1978, über die Regelung der Arbeit in Betrieben, in denen Backwaren erzeugt werden, außer Kraft.
+(3) § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
