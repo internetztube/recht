@@ -227,6 +227,18 @@ Das Vermögen des Fonds ist getrennt vom sonstigen Vermögen zu verwalten. Der M
 § 19. (1) Leistet ein Arbeitgeber einem in der gesetzlichen Krankenversicherung versicherten Arbeitnehmer Entgeltfortzahlung auf Grund des § 16 Abs. 2 des Urlaubsgesetzes, BGBl. Nr. 390/1976, in der jeweils geltenden Fassung, so hat ihm auf Antrag der für den Arbeitnehmer jeweils zuständige Krankenversicherungsträger das dafür aufgewendete Bruttoentgelt binnen drei Monaten aus den allgemeinen Mitteln der Krankenversicherung zu erstatten.
 (2) Die Erstattungsregelung gilt für Arbeitnehmer, auf die Abschnitt 2 des Urlaubsgesetzes anzuwenden ist.
 
+## Art. 1 § 19a
+<!-- {"label":"Art. 1 § 19a","id":"NOR40009475","since":"2000-07-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+
+**Übergangsbestimmungen**
+§ 19a. (1) Für Dienstverhinderungen, die nach Ablauf des 30. September 2000 eingetreten sind, besteht kein Anspruch auf Erstattung gemäß §§ 8 und 19.
+(2) Für Dienstverhinderungen, die vor Ablauf des 30. September 2000 eingetreten sind, jedoch über diesen Zeitpunkt hinaus andauern, besteht ein Anspruch auf Erstattung gemäß §§ 8 und 19 nur bis zum Ablauf dieses Tages.
+(3) Abweichend von § 11 sind sämtliche Ansprüche auf Erstattungsbeiträge gemäß §§ 8 und 19 bei sonstigem Verlust bis zum Ablauf des 31. Dezember 2000 geltend zu machen.
+(4) Mit Ablauf des 30. September 2000 erlischt
+- 1. die Beitragspflicht der Arbeitgeber gemäß § 13 Abs. 2 bis 4,
+- 2. die Beitragspflicht der Allgemeinen Unfallversicherungsanstalt nach § 13 Abs. 5.
+(5) Die Fonds gemäß §§ 14 und 15 sind aufzulösen. Der Bundesminister für Wirtschaft und Arbeit hat im Einvernehmen mit der Bundesministerin für soziale Sicherheit und Generationen durch Verordnung nähere Bestimmungen über die Auflösung der Fonds zu treffen.
+
 ## Art. 1 § 20
 <!-- {"label":"Art. 1 § 20","id":"NOR12114945","since":"1998-08-15","amended_by":"BGBl. I Nr. 112/1998"} -->
 
