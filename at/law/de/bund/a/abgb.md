@@ -4033,10 +4033,11 @@ Wann die Erbschaft einzuantworten.
 § 827. Wer einen Antheil an einer gemeinschaftlichen Sache anspricht, der muß sein Recht, wenn es von den übrigen Theilnehmern widersprochen wird, beweisen.
 
 ## § 828
-<!-- {"label":"§ 828","id":"NOR12019263","since":"1812-01-01"} -->
+<!-- {"label":"§ 828","id":"NOR40030007","since":"2002-07-01","amended_by":"BGBl. I Nr. 71/2002"} -->
 
-Gemeinschaftliche Rechte der Theilhaber.
-§ 828. So lange alle Theilhaber einverstanden sind, stellen sie nur Eine Person vor, und haben das Recht, mit der gemeinschaftlichen Sache nach Belieben zu schalten. So bald sie uneinig sind, kann kein Theilhaber in der gemeinschaftlichen Sache eine Veränderung vernehmen, wodurch über den Antheil des Andern verfügt würde.
+**Gemeinschaftliche Rechte der Theilhaber.**
+§ 828. (1) So lange alle Theilhaber einverstanden sind, stellen sie nur Eine Person vor, und haben das Recht, mit der gemeinschaftlichen Sache nach Belieben zu schalten. Sobald sie uneinig sind, kann kein Theilhaber in der gemeinschaftlichen Sache eine Veränderung vernehmen, wodurch über den Antheil des Andern verfügt würde.
+(2) Eine gerichtliche oder vertraglich vereinbarte Benützungsregelung zwischen den Teilhabern einer unbeweglichen Sache wirkt auch für deren Rechtsnachfolger, wenn sie im Grundbuch angemerkt ist.
 
 ## § 829
 <!-- {"label":"§ 829","id":"NOR12018552","since":"1812-01-01"} -->
