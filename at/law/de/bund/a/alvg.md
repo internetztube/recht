@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitslosenversicherungsgesetz 1977
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40163659","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40163660","since":"2004-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
 
 **Artikel I**
 **Umfang der Versicherung**
@@ -86,7 +86,7 @@ soweit sie in der Krankenversicherung auf Grund gesetzlicher Vorschriften pflich
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Arbeit und Soziales betraut.
 
 ## Art. 2 § 6
-<!-- {"label":"Art. 2 § 6","id":"NOR40022435","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"Art. 2 § 6","id":"NOR40044048","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 ARTIKEL II
 Leistungen
@@ -95,8 +95,10 @@ Leistungen
 - 2. Notstandshilfe;
 - 3. Bevorschussung von Leistungen aus der Pensionsversicherung;
 - 4. Weiterbildungsgeld;
-- 5. Altersteilzeitgeld.
-(2) Die Bezieher der Leistungen nach Abs. 1 Z 1 bis 4 sind krankenversichert.
+- 5. Altersteilzeitgeld;
+- 6. Übergangsgeld nach Altersteilzeit;
+- 7. Übergangsgeld.
+(2) Die Bezieher der Leistungen nach Abs. 1 Z 1 bis 4 sowie 6 und 7 sind krankenversichert.
 
 ## Art. 2 § 7
 <!-- {"label":"Art. 2 § 7","id":"NOR40044049","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -159,7 +161,7 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 § 11. Arbeitslose, deren Dienstverhältnis infolge eigenen Verschuldens beendet worden ist oder die ihr Dienstverhältnis freiwillig gelöst haben, erhalten für die Dauer von vier Wochen, gerechnet vom Tage der Beendigung des Dienstverhältnisses an, kein Arbeitslosengeld. § 10 Abs. 2 gilt sinngemäß.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40044050","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40047342","since":"2004-01-01","amended_by":"BGBl. I Nr. 128/2003"} -->
 
 **Arbeitslosigkeit**
 § 12. (1) Arbeitslos ist, wer nach Beendigung seines Beschäftigungsverhältnisses keine neue Beschäftigung gefunden hat.
@@ -247,7 +249,7 @@ Anwartschaft
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## Art. 2 § 16
-<!-- {"label":"Art. 2 § 16","id":"NOR40044054","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 2 § 16","id":"NOR40047343","since":"2004-01-01","amended_by":"BGBl. I Nr. 128/2003"} -->
 
 **Ruhen des Arbeitslosengeldes**
 § 16. (1) Der Anspruch auf Arbeitslosengeld ruht während
@@ -279,7 +281,7 @@ Beginn des Bezuges
 (2) Waren jedoch die Voraussetzungen für den Anspruch auf Arbeitslosengeld bereits ab einem Samstag, Sonntag oder gesetzlichen Feiertag erfüllt und hat der Anspruch während dieses Samstages, Sonntages oder gesetzlichen Feiertages gemäß § 16 nicht geruht, so gebührt das Arbeitslosengeld rückwirkend ab dem betreffenden Samstag, Sonntag bzw. gesetzlichen Feiertag, sofern der Arbeitslose seinen Anspruch am darauffolgenden Werktag geltend gemacht hat.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR40044056","since":"2003-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR40044057","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Dauer des Bezuges**
 § 18. (1) Das Arbeitslosengeld wird für 20 Wochen gewährt. Es wird für 30 Wochen gewährt, wenn in den letzten fünf Jahren vor Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen in der Dauer von 156 Wochen nachgewiesen werden.
@@ -382,11 +384,11 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (7) Wird eine Pension gemäß Abs. 1 nicht zuerkannt, so gilt der Vorschuß in der geleisteten Dauer und Höhe als Arbeitslosengeld bzw. Notstandshilfe, dh. daß insbesondere keine allfällige Differenznachzahlung erfolgt und die Bezugsdauer gemäß § 18 verkürzt wird.
 
 ## Art. 2 § 24
-<!-- {"label":"Art. 2 § 24","id":"NOR12098186","since":"1977-12-22"} -->
+<!-- {"label":"Art. 2 § 24","id":"NOR40044059","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-**Einstellung und Berichtigung des Arbeitslosengeldes**
-§ 24. (1) Wenn eine der Voraussetzungen für den Anspruch auf Arbeitslosengeld wegfällt, ist es einzustellen; wenn sich eine für das Ausmaß des Arbeitslosengeldes maßgebende Voraussetzung ändert, ist es neu zu bemessen.
-(2) Wenn sich die Zuerkennung oder die Bemessung des Arbeitslosengeldes nachträglich als gesetzlich nicht begründet herausstellt, ist die Zuerkennung zu widerrufen oder die Bemessung rückwirkend zu berichtigen.
+Einstellung und Berichtigung des Arbeitslosengeldes
+§ 24. (1) Wenn eine der Voraussetzungen für den Anspruch auf Arbeitslosengeld wegfällt, ist es einzustellen; wenn sich eine für das Ausmaß des Arbeitslosengeldes maßgebende Voraussetzung ändert, ist es neu zu bemessen. Die bezugsberechtigte Person ist von der amtswegigen Einstellung oder Neubemessung unverzüglich durch Mitteilung an die zuletzt bekannt gegebene Zustelladresse in Kenntnis zu setzen. Die bezugsberechtigte Person hat das Recht, binnen vier Wochen nach Zustellung der Mitteilung einen Bescheid über die Einstellung oder Neubemessung zu begehren. Wird in diesem Fall nicht binnen vier Wochen nach Einlangen des Begehrens ein Bescheid erlassen, so tritt die Einstellung oder Neubemessung rückwirkend außer Kraft und die vorenthaltene Leistung ist nachzuzahlen. Ein späterer Widerruf gemäß Abs. 2 und eine spätere Rückforderung gemäß § 25 werden dadurch nicht ausgeschlossen.
+(2) Wenn sich die Zuerkennung oder die Bemessung des Arbeitslosengeldes als gesetzlich nicht begründet herausstellt, ist die Zuerkennung zu widerrufen oder die Bemessung rückwirkend zu berichtigen.
 
 ## Art. 2 § 25
 <!-- {"label":"Art. 2 § 25","id":"NOR40011826","since":"2001-01-01","amended_by":"BGBl. I Nr. 103/2000"} -->
@@ -423,7 +425,7 @@ Weiterbildungsgeld
 § 26a. Personen, die das 45. Lebensjahr vollendet haben, gebührt ein Weiterbildungsgeld gemäß § 26 in der Höhe des Arbeitslosengeldes, mindestens jedoch in der gemäß § 26 Abs. 1 gebührenden Höhe.
 
 ## Art. 2 § 27
-<!-- {"label":"Art. 2 § 27","id":"NOR40017947","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"Art. 2 § 27","id":"NOR40047344","since":"2004-01-01","amended_by":"BGBl. I Nr. 128/2003"} -->
 
 **Altersteilzeitgeld**
 § 27. (1) Ein Arbeitgeber, der ältere ArbeitnehmerInnen beschäftigt, die ihre Arbeitszeit verringern, und diesen einen Lohnausgleich gewährt, hat Anspruch auf Altersteilzeitgeld.
@@ -533,7 +535,7 @@ Wenn die Notstandshilfe an einen Bezug des Arbeitslosengeldes in der Dauer von 2
 (8) Bei Arbeitslosen, die eine Leistung aus einem der Versicherungsfälle des Alters aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz oder dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, ein Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz, oder einen Ruhegenuss aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen oder die Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters erfüllen, liegt keine Notlage vor. Dies gilt auch für den Bezug einer entsprechenden ausländischen Alterspension, Altersrente oder einer anderen gleichartigen Leistung.
 
 ## Art. 2 § 36a
-<!-- {"label":"Art. 2 § 36a","id":"NOR40018154","since":"2001-01-01","amended_by":"BGBl. I Nr. 47/2001"} -->
+<!-- {"label":"Art. 2 § 36a","id":"NOR40047345","since":"2004-01-01","amended_by":"BGBl. I Nr. 128/2003"} -->
 
 **Einkommen**
 § 36a. (1) Bei der Feststellung des Einkommens für die Beurteilung des Vorliegens von Arbeitslosigkeit (§ 12 Abs. 6 lit. a bis e), des Anspruchs auf Familienzuschlag (§ 20 Abs. 2 und 5), und für die Anrechnung auf die Notstandshilfe ist nach den folgenden Absätzen vorzugehen.
@@ -581,12 +583,24 @@ Fortbezug der Notstandshilfe
 **Allgemeine Bestimmungen**
 § 38. Soweit in diesem Abschnitt nichts anderes bestimmt ist, sind auf die Notstandshilfe die Bestimmungen des Abschnittes 1 sinngemäß anzuwenden.
 
+## Art. 2 § 39
+<!-- {"label":"Art. 2 § 39","id":"NOR40044062","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**Abschnitt 3a**
+**Besondere Leistungen für ältere Personen**
+**Übergangsgeld nach Altersteilzeit**
+§ 39. (1) Personen, die eine Altersteilzeitvereinbarung im Sinne des § 27 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 abgeschlossen haben, die nach dem 31. März 2003 und vor dem 1. Jänner 2004 wirksam geworden ist, haben bis zur Erfüllung der Voraussetzungen für eine Alterspension Anspruch auf ein Übergangsgeld, wenn sie nach Ende des Dienstverhältnisses arbeitslos im Sinne des § 12 (allenfalls mit Ausnahme des Abs. 3 lit. f) sind und wegen Anhebung des Antrittsalters für die vorzeitige Alterspension noch nicht die Anspruchsvoraussetzungen für eine Leistung aus der gesetzlichen Pensionsversicherung erfüllen. Dies gilt auch dann, wenn der Arbeitgeber nur deshalb kein Altersteilzeitgeld gemäß § 27 AlVG erhalten hat, weil das der verringerten Arbeitszeit entsprechende Entgelt die Höchstbeitragsgrundlage überschritten hat. Wenn keine Aussicht auf eine Wiedereingliederung in den Arbeitsmarkt in absehbarer Zeit besteht, kann die regionale Geschäftsstelle im Rahmen der Richtlinie des Arbeitsmarktservice (§ 38b AMSG) nach Anhörung des Regionalbeirates festlegen, dass solche Personen sich für eine bestimmte Zeit nicht ständig zur Aufnahme und Ausübung einer Beschäftigung bereithalten (§ 7 Abs. 3 Z 1) müssen. Während dieser Zeit sind § 49 (Kontrollmeldungen) und § 16 Abs. 1 lit. g (Ruhen bei Auslandsaufenthalt) nicht anzuwenden. Die regionale Geschäftsstelle hat für diese Personen nach Anhörung des Regionalbeirates festzulegen, dass sie der Arbeitsvermittlung wieder ständig zur Verfügung stehen müssen, wenn begründete Aussicht auf eine Wiedereingliederung in den Arbeitsmarkt besteht.
+(2) Das Übergangsgeld nach Altersteilzeit gebührt in der Höhe des um 25 vH erhöhten Grundbetrages des Arbeitslosengeldes zuzüglich allfälliger Familienzuschläge, mindestens jedoch in der Höhe des Arbeitslosengeldes, wenn dieses auf Grund eines Ergänzungsbetrages höher ist.
+(3) § 23 (Bevorschussung von Leistungen aus der Pensionsversicherung) ist mit Ausnahme des Abs. 7 mit der Maßgabe anzuwenden, dass das Übergangsgeld nach Altersteilzeit an die Stelle des Arbeitslosengeldes tritt.
+(4) Für den Fortbezug von Übergangsgeld nach Altersteilzeit gilt § 19 Abs. 1 mit der Maßgabe, dass an die Stelle des Arbeitslosengeldes das Übergangsgeld nach Altersteilzeit tritt. Im Übrigen gelten für das Übergangsgeld nach Altersteilzeit die für das Arbeitslosengeld festgelegten Bestimmungen.
+(5) Soweit in anderen Rechtsvorschriften keine gesonderten Regelungen für das Übergangsgeld nach Altersteilzeit getroffen wurden, sind die für das Arbeitslosengeld getroffenen Regelungen oder auf das Arbeitslosengeld bezogenen Regelungen auch auf das Übergangsgeld nach Altersteilzeit anzuwenden.
+
 ## Art. 2 § 40
-<!-- {"label":"Art. 2 § 40","id":"NOR40022455","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"Art. 2 § 40","id":"NOR40044064","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Abschnitt 4
 Krankenversicherung der Leistungsbezieher
-§ 40. (1) Die Bezieher von Leistungen nach § 6 Z 1 bis 5 sind während des Leistungsbezuges bei der Gebietskrankenkasse ihres Wohnortes krankenversichert. Für diese Versicherung gelten die Vorschriften des Allgemeinen Sozialversicherungsgesetzes über die gesetzliche Krankenversicherung für Pflichtversicherte, soweit sich nicht aus den folgenden Bestimmungen Abweichendes ergibt.
+§ 40. (1) Die Bezieher von Leistungen nach § 6 Z 1 bis 4 sowie 6 und 7 sind während des Leistungsbezuges bei der Gebietskrankenkasse ihres Wohnortes krankenversichert. Für diese Versicherung gelten die Vorschriften des Allgemeinen Sozialversicherungsgesetzes über die gesetzliche Krankenversicherung für Pflichtversicherte, soweit sich nicht aus den folgenden Bestimmungen Abweichendes ergibt.
 (2) Abweichend von Abs. 1 sind während der Bezugsdauer von Arbeitslosengeld gemäß § 18 Abs. 2 lit. b oder c und eines auf diesem Arbeitslosengeldbezug beruhenden Notstandshilfebezuges sowie während der Bezugsdauer von Arbeitslosengeld gemäß § 18 Abs. 5 Bezieher, die während ihres letzten anspruchsbegründenden Dienstverhältnisses bei der Versicherungsanstalt des österreichischen Bergbaues krankenversichert waren, bei dieser Versicherungsanstalt, Bezieher, die während des letzten anspruchsbegründenden Dienstverhältnisses bei einer Betriebskrankenkasse krankenversichert waren, bei dieser Betriebskrankenkasse krankenversichert.
 
 ## Art. 2 § 40a
