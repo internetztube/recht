@@ -1657,26 +1657,6 @@ Sodann hat der Gerichtsvorsteher, falls er nicht eine Stellvertretung anzuordnen
 (5) Richtet sich die Ablehnung gegen einen Schriftführer oder eine andere bei Gericht oder in der Geschäftsstelle verwendete Person, so entscheidet über die Ablehnung der Gerichtsvorsteher. Über die Ablehnung eines Geschwornen oder Schöffen entscheidet vor der Hauptverhandlung die Ratskammer, während der Hauptverhandlung der Vorsitzende (§ 74a StPO.). Im übrigen sind die Bestimmungen der Abs. 1 bis 3 entsprechend anzuwenden (§§ 26, 27 JN., § 45 GOG., §§ 74, 74a StPO.).
 (6) Versuchen, durch Mißbrauch des Ablehnungsrechtes eine Verzögerung des Verfahrens herbeizuführen, ist entgegenzutreten. In bürgerlichen Rechtsachen hat der Richter trotz der Ablehnung alle Handlungen vorzunehmen, die keinen Aufschub gestatten; er hat ferner, wenn die Ablehnung offenbar unbegründet ist und die Absicht vermuten läßt, den Prozeß zu verschleppen, auch eine begonnene Verhandlung fortzusetzen, darf jedoch die Endentscheidung vor rechtskräftiger Zurückweisung der Ablehnung nicht fällen (§ 25 JN.). Wird in einem solchen Falle die Verhandlung bis zum Schlusse durchgeführt, so ist das Urteil binnen acht Tagen nach der rechtskräftigen Zurückweisung der Ablehnung zu fällen (§ 415 ZPO.).
 
-## § 184
-<!-- {"label":"§ 184","id":"NOR12004029","since":"1961-01-01"} -->
-
-§ 184. (Anm.: Aufgehoben durch Z 1, BGBl. Nr. 251/1960)
-
-## § 185
-<!-- {"label":"§ 185","id":"NOR12004030","since":"1961-01-01"} -->
-
-§ 185. (Anm.: Aufgehoben durch Z 1, BGBl. Nr. 251/1960)
-
-## § 186
-<!-- {"label":"§ 186","id":"NOR12004031","since":"1961-01-01"} -->
-
-§ 186. (Anm.: Aufgehoben durch Z 1, BGBl. Nr. 251/1960)
-
-## § 187
-<!-- {"label":"§ 187","id":"NOR12004032","since":"1961-01-01"} -->
-
-§ 187. (Anm.: Aufgehoben durch Z 1, BGBl. Nr. 251/1960)
-
 ## § 196
 <!-- {"label":"§ 196","id":"NOR12004041","since":"1953-01-01"} -->
 
