@@ -78,6 +78,17 @@ language_status: "official"
 (5) Werden durch den nach Betriebsübergang anzuwendenden Kollektivvertrag oder die nach Betriebsübergang anzuwendenden Betriebsvereinbarungen Arbeitsbedingungen wesentlich verschlechtert, so kann der Arbeitnehmer innerhalb eines Monats ab dem Zeitpunkt, ab dem er die Verschlechterung erkannte oder erkennen mußte, das Arbeitsverhältnis unter Einhaltung der gesetzlichen oder der kollektivvertraglichen Kündigungsfristen und -termine lösen. Dem Arbeitnehmer stehen die zum Zeitpunkt einer solchen Beendigung des Arbeitsverhältnisses gebührenden Ansprüche wie bei einer Arbeitgeberkündigung zu.
 (6) Der Arbeitnehmer kann innerhalb eines Monats ab Kenntnis der Änderungen seiner Arbeitsbedingungen im Sinne des Abs. 5 auf Feststellung der wesentlichen Verschlechterung der Arbeitsbedingungen klagen. Ebenso kann ein Feststellungsverfahren nach § 54 des Arbeits- und Sozialgerichtsgesetzes, BGBl. Nr. 104/1985, innerhalb eines Monats ab Kenntnis der Änderungen der Arbeitsbedingungen eingeleitet werden. Hat das Gericht eine wesentliche Verschlechterung der Arbeitsbedingungen festgestellt, kann der Arbeitnehmer innerhalb eines Monats ab Rechtskraft des Urteils das Arbeitsverhältnis nach Abs. 5 auflösen.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40028940","since":"2002-07-01","amended_by":"BGBl. I Nr. 52/2002"} -->
+
+**Informationspflicht**
+§ 3a. Besteht in einem Unternehmen oder Betrieb keine Arbeitnehmervertretung, so hat der Veräußerer oder der Erwerber die vom Betriebsübergang betroffenen Arbeitnehmer im Vorhinein über
+- 1. den Zeitpunkt bzw. den geplanten Zeitpunkt des Übergangs,
+- 2. den Grund des Übergangs,
+- 3. die rechtlichen, wirtschaftlichen und sozialen Folgen des Übergangs für die Arbeitnehmer sowie
+- 4. die hinsichtlich der Arbeitnehmer in Aussicht genommenen Maßnahmen
+schriftlich zu informieren. Diese Information kann auch durch Aushang an einer geeigneten, für den Arbeitnehmer leicht zugänglichen Stelle im Unternehmen oder Betrieb erfolgen.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12107362","since":"1993-07-01"} -->
 
@@ -95,11 +106,11 @@ language_status: "official"
 (4) Im übrigen gelten hinsichtlich der erworbenen Anwartschaften die Vorschriften des BPG mit der Maßgabe, daß an die Stelle der Beendigung des Arbeitsverhältnisses der Betriebsübergang tritt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12107364","since":"1993-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40028941","since":"2002-07-01","amended_by":"BGBl. I Nr. 52/2002"} -->
 
 **Haftung bei Betriebsübergang**
 § 6. (1) Sofern andere gesetzliche Regelungen oder Gläubigerschutzbestimmungen für den Arbeitnehmer nicht günstigeres bestimmen, haften für Verpflichtungen aus einem Arbeitsverhältnis zum Veräußerer, die vor dem Zeitpunkt des Übergangs begründet wurden, der Veräußerer und der Erwerber zur ungeteilten Hand, wobei hinsichtlich der Haftung des Erwerbers § 1409 ABGB anzuwenden ist. Dies gilt insbesondere für Leistungen aus betrieblichen Pensionszusagen des Veräußerers, die im Zeitpunkt des Betriebsüberganges bereits erbracht werden.
-(2) Für Abfertigungsansprüche, die nach dem Betriebsübergang entstehen, haftet der Veräußerer nur mit jenem Betrag, der dem fiktiven Abfertigungsanspruch im Zeitpunkt des Betriebsüberganges entspricht. Für Ansprüche auf eine Betriebspension aus einem Leistungsfall nach dem Betriebsübergang haftet der Veräußerer nur mit jenem Betrag, der den im Zeitpunkt des Betriebsüberganges bestehenden Pensionsanwartschaften entspricht.
+(2) Für Abfertigungsansprüche, die nach dem Betriebsübergang entstehen, haftet der Veräußerer fünf Jahre nach dem Betriebsübergang und nur mit jenem Betrag, der dem fiktiven Abfertigungsanspruch im Zeitpunkt des Betriebsübergangs entspricht. Für Ansprüche auf eine Betriebspension aus einem Leistungsfall nach dem Betriebsübergang haftet der Veräußerer fünf Jahre nach dem Betriebsübergang und nur mit jenem Betrag, der den im Zeitpunkt des Betriebsübergangs bestehenden Pensionsanwartschaften entspricht. Sofern zum Zeitpunkt des Betriebsübergangs Rückstellungen gemäß § 211 Abs. 2 des Handelsgesetzbuches für Abfertigungs- oder Pensionsanwartschaften mit der dafür nach § 14 Abs. 5 EStG oder § 11 BPG im gesetzlichen Ausmaß zu bildenden Wertpapierdeckung oder gleichwertige Sicherungsmittel auf den Erwerber übertragen werden, haftet der Veräußerer für die im ersten oder zweiten Satz genannten Beträge nur für eine allfällige Differenz zwischen dem Wert der übertragenen Sicherungsmittel und dem Wert der fiktiven Ansprüche jeweils zum Zeitpunkt des Betriebsübergangs; diese Haftung endet ein Jahr nach dem Betriebsübergang. Der Veräußerer hat die betroffenen Arbeitnehmer von der Übertragung der Sicherungsmittel zu informieren. Der Erwerber hat die vom Veräußerer übertragene Wertpapierdeckung oder die Sicherungsmittel zumindest in dem in den beiden ersten Sätzen genannten Zeitraum in seinem Vermögen zu halten. Die Wertpapierdeckung oder die Sicherungsmittel dürfen während dieses Zeitraums nur zur Befriedigung von Abfertigungs- oder Betriebspensionsansprüchen der Arbeitnehmer vermindert werden. Die übertragene Wertpapierdeckung darf während dieses Zeitraums auf die Verpflichtung des Erwerbers nach § 14 Abs. 5 oder 7 EStG nicht angerechnet werden.
 (3) Bei Spaltungen im Sinne des Spaltungsgesetzes, Art. I des Gesellschaftsrechtsänderungsgesetzes 1993, BGBl. Nr. 458/1993, gilt als Veräußerer jene Gesellschaft, der die Verbindlichkeiten nach dem Spaltungsplan zuzuordnen sind.
 
 ## § 7
@@ -121,7 +132,7 @@ language_status: "official"
 Für Arbeitnehmer, die mit Bauarbeiten, die der Errichtung, der Instandsetzung, der Instandhaltung, dem Umbau oder dem Abriß von Bauwerken dienen, insbesondere mit Aushub, Erdarbeiten, Bauarbeiten im engeren Sinne, Errichtung und Abbau von Fertigbauelementen, Einrichtung oder Ausstattung, Umbau, Renovierung, Reparatur, Abbauarbeiten, Abbrucharbeiten, Wartung, Instandhaltung (Maler- und Reinigungsarbeiten), Sanierung, Reparaturen und Installationen an Anlagen in Kraftwerken beschäftigt sind, gelten die Abs. 1 und 3 jedenfalls ab dem ersten Tag der Beschäftigung in Österreich.
 
 ## § 7b
-<!-- {"label":"§ 7b","id":"NOR40022539","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 7b","id":"NOR40029969","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
 
 **Ansprüche gegen ausländische Arbeitgeber mit Sitz in einem**
 **EWR-Mitgliedstaat**
@@ -190,7 +201,7 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde m
 (2) Die Zustimmung des Arbeitnehmers kann, sofern keine schriftliche Vereinbarung mit dem Arbeitgeber über deren Dauer vorliegt, jederzeit ohne Einhaltung einer Frist schriftlich gekündigt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40009766","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
+<!-- {"label":"§ 11","id":"NOR40031560","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
 
 **Bildungskarenz**
 § 11. (1) Sofern das Arbeitsverhältnis ununterbrochen drei Jahre gedauert hat, kann zwischen Arbeitnehmer und Arbeitgeber eine Bildungskarenz gegen Entfall des Arbeitsentgeltes unter Rücksichtnahme auf die Interessen des Arbeitnehmers und auf die Erfordernisse des Betriebes für die Dauer von mindestens drei Monaten bis zu einem Jahr vereinbart werden. In Betrieben, in denen ein für den Arbeitnehmer zuständiger Betriebsrat errichtet ist, ist dieser auf Verlangen des Arbeitnehmers den Verhandlungen beizuziehen. Eine neuerliche Bildungskarenz kann erst drei Jahre nach Rückkehr aus einer Bildungskarenz vereinbart werden.
@@ -239,7 +250,7 @@ begründet ist.
 (6) In Rechtsstreitigkeiten nach Abs. 3 steht keiner Partei ein Kostenersatzanspruch an die andere Partei zu.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12117633","since":"1999-10-01","amended_by":"BGBl. I Nr. 120/1999"} -->
+<!-- {"label":"§ 16","id":"NOR40031564","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
 
 **Unabdingbarkeit**
 § 16. Die Rechte, die dem Arbeitnehmer auf Grund der §§ 2 bis 15 zustehen, können durch Arbeitsvertrag oder Normen der kollektiven Rechtsgestaltung weder aufgehoben noch beschränkt werden.
@@ -253,13 +264,13 @@ begründet ist.
 - 2. Das Schauspielergesetz, BGBl. Nr. 441/1922, sofern es für Bühnenmitglieder günstiger ist als dieses Bundesgesetz.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12112680","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 18","id":"NOR40029970","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
 
 **Schlußbestimmungen**
 § 18. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40031573","since":"2002-06-26","amended_by":"BGBl. I Nr. 89/2002"} -->
+<!-- {"label":"§ 19","id":"NOR40031574","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
