@@ -13,7 +13,7 @@ language_status: "official"
 # Gerichtliches Einbringungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40023293","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40058251","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 1. Das Gericht hat nachstehende Beträge von Amts wegen einzubringen:
 - 1. Gerichts- und Justizverwaltungsgebühren;
@@ -25,7 +25,8 @@ language_status: "official"
   - b) die Vollzugs- und Wegegebühren der Gerichtsvollzieher und der gerichtlichen Zusteller,
   - c) die Gebühren der Zeugen, Sachverständigen, Dolmetsche und Beisitzer,
   - d) die Einschaltungskosten,
-  - e) die anläßlich einer Beförderung oder Verwahrung von Personen oder Sachen entstandenen Kosten, mit Ausnahme der Belohnung des Verwahrers;
+  - e) die anläßlich einer Beförderung oder Verwahrung von Personen oder Sachen entstandenen Kosten, mit Ausnahme der Belohnung des Verwahrers,
+  - f) die einer Partei auf Grund der ihr bewilligten Verfahrenshilfe ersetzten Reisekosten;
 - 6. die auf Grund besonderer Vorschriften aus Anlaß eines
 gerichtlichen Verfahrens für dritte Personen oder Stellen einzubringenden Beträge, insbesondere
   - a) die Belohnung des gerichtlichen Zwangsverwalters und die ihm rechtskräftig auferlegten Ersätze sowie die Belohnung des gerichtlich bestellten Verwahrers,
@@ -166,13 +167,9 @@ ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechts
 2. die in Ausführung dieses Bundesgesetzes getroffenen Bestimmungen in die Geschäftsordnung der Gerichte aufzunehmen, darin noch nähere Bestimmungen zu treffen und die Geschäftsordnung neu zu erlassen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40023304","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
+<!-- {"label":"§ 18","id":"NOR40058252","since":"2004-12-01"} -->
 
-§ 18. (1) Das Verfahren zur Vorschreibung und Einbringung der im § 1 angeführten Beträge sowie der Einhebungsgebühren kann mit Hilfe automationsunterstützter Datenverarbeitung durchgeführt werden.
-(2) Für diese Verfahren, die mit Hilfe automationsunterstützter Datenverarbeitung durchgeführt werden, gelten folgende Besonderheiten:
-- 1. § 25 Abs. 2 zweiter Satz, §§ 26 und 27 des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, sind nicht anzuwenden;
-- 2. Ausfertigungen bedürfen weder einer Unterschrift noch einer Beglaubigung;
-- 3. der Bund haftet für durch den Einsatz der automationsunterstützten Datenverarbeitung verursachte Schäden aus Fehlern bei der Durchführung dieser Verfahren; die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht; im übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
+§ 18. Das Verfahren zur Vorschreibung und Einhebung der in § 1 angeführten Beträge sowie der Einhebungsgebühren kann mit Hilfe automationsunterstützter Datenverarbeitung durchgeführt werden. Auf diese Weise erstellte Ausfertigungen bedürfen weder einer Unterschrift noch einer Beglaubigung.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12027000","since":"1962-11-01"} -->
