@@ -1,0 +1,35 @@
+---
+title: "Errichtung von örtlichen Tourismusverbänden"
+short: "ERRICHTUNG-VON-OERTLICHEN-TOURISMUSVERBAENDEN-0355"
+type: "landesrecht"
+first_published: "LGBl. Nr. 68/1993"
+source_id: "10000355"
+country: "at"
+level: "burgenland"
+language: "de"
+language_status: "official"
+---
+
+# Errichtung von örtlichen Tourismusverbänden
+
+## § 1
+<!-- {"label":"§ 1","id":"LBG12004876","since":"1993-07-23"} -->
+
+Gemeinde Ortsklasse
+Badersdorf II
+Rauchwart II
+Andau IV
+Bocksdorf IV
+Burgauberg-Neudauberg IV
+Eberau IV
+Gerersdorf-Sulz IV
+Güttenbach IV
+Kittsee IV
+Markt Allhau IV
+Olbendorf IV
+Ollersdorf IV
+Pöttsching IV
+Rohr im Burgenland IV
+Rudersdorf IV
+Unterkohlstätten IV
+Winden am See IV
