@@ -113,7 +113,7 @@ language_status: "official"
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12054400","since":"1995-03-10","amended_by":"BGBl. Nr. 172/1995"} -->
+<!-- {"label":"§ 14","id":"NOR12055697","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -269,7 +269,7 @@ Eingaben, die auf die Berichtigung einer unrichtigen Verrechnungsweisung für se
 - 8. Eingaben nach den landesgesetzlichen Vorschriften über den Grundverkehr, ausgenommen Anträge an die Grundverkehrskommission (Grundverkehrsbehörde, Grundverkehrs-Ortskommission,
 Grundverkehrs-Landeskommission), die Übertragung des Eigentums, die Einräumung des Fruchtgenußrechtes oder die Verpachtung zuzulassen;
 - 9. Eingaben um Befreiung von der Rundfunk-,
-Fernsehrundfunk- und Fernsprechgebühr;
+Fernsehrundfunk- und Fernsprechgebühr sowie Eingaben, mit denen die Übertragung der Rundfunk- oder Fernsehrundfunkbewilligung auf eine andere Person am angegebenen Standort beantragt wird, die Übernahme der Bewilligung nach dem Tod des Bewilligungsinhabers oder die Verlegung des Standortes durch den Bewilligungsinhaber angezeigt oder der Verzicht auf die Bewilligung erklärt wird;
 - 10. Ansuchen um Aufnahme in das öffentlich-rechtliche Dienstverhältnis und Eingaben öffentlich-rechtlich
 Bediensteter und ihrer Hinterbliebenen in Dienstrechtsangelegenheiten;
 - 11. Eingaben im Studien- und Prüfungswesen der Universitäten, Kunsthochschulen, der Akademie der
@@ -464,7 +464,7 @@ Tarifpost
 (3) Rechtsgeschäfte, die unter das Erbschafts- und Schenkungssteuergesetz, Grunderwerbsteuergesetz, Kapitalverkehrsteuergesetz (I. Teil Gesellschaftsteuer und II. Teil Wertpapiersteuer), Versicherungssteuergesetz oder Beförderungssteuergesetz fallen, sind von der Gebührenpflicht ausgenommen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12052967","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 16","id":"NOR12055698","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
 § 16. (1) Die Gebührenschuld entsteht, wenn die Urkunde über das Rechtsgeschäft im Inland errichtet wird,
 - 1. bei zweiseitig verbindlichen Rechtsgeschäften,
@@ -485,7 +485,7 @@ in dem für im Inland errichtete Urkunden maßgeblichen Zeitpunkt; wenn jedoch d
 (4) Gilt ein Annahmeschreiben oder ein Anbotschreiben als Urkunde über den Vertrag, so entsteht die Gebührenschuld mit dem Zustandekommen des Vertrages, im Falle des § 15 Abs. 2 letzter Satz mit Errichtung der Schrift. Befindet sich die Urkunde zu diesem Zeitpunkt im Ausland, so ist Abs. 2 sinngemäß anzuwenden.
 (5) Die Gebührenschuld entsteht
 - a) bei Wetteinsätzen anläßlich sportlicher Veranstaltungen mit der Bezahlung des Einsatzes;
-- b) bei Ausspielungen und ihnen gleichgehaltenen Veranstaltungen mit der Vornahme der Handlung, die den gebührenpflichtigen Tatbestand verwirklicht;
+- b) bei Ausspielungen und ihnen gleichgehaltenen Veranstaltungen mit der Vornahme der Handlung, die den gebührenpflichtigen Tatbestand verwirklicht; bei Sofortlotterien in dem Zeitpunkt, in dem im Verhältnis zwischen Konzessionär und Vertriebsstelle die Abrechenbarkeit der geleisteten Wetteinsätze oder Spieleinsätze eingetreten ist;
 - c) bei Gewinsten mit der Fälligkeit.
 (6) Gelten die im Inland zu führenden Bücher und Aufzeichnungen als Urkunde über den Darlehens- oder Kreditvertrag, so entsteht die Gebührenschuld mit der Aufnahme in diese.
 (7) Bedarf ein Rechtsgeschäft der Genehmigung oder Bestätigung einer Behörde oder eines Dritten, so entsteht die Gebührenschuld für das beurkundete Rechtsgeschäft erst im Zeitpunkte der Genehmigung oder Bestätigung.
@@ -599,11 +599,11 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 30. Für die Gebühr haften neben den Gebührenschuldnern die übrigen am Rechtsgeschäft beteiligten Personen sowie bei nicht ordnungsgemäßer Gebührenanzeige oder nicht ordnungsgemäßer Entrichtung der Gebühr in Stempelmarken alle sonst gemäß § 31 Abs. 2 zur Gebührenanzeige verpflichteten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12042976","since":"1984-12-22","amended_by":"BGBl. Nr. 531/1984"} -->
+<!-- {"label":"§ 31","id":"NOR12055699","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
 § 31. (1) Rechtsgeschäfte, für die eine Hundertsatzgebühr mit Bescheid festzusetzen ist, sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, innerhalb eines Monats nach dem Entstehen der Gebührenschuld mit einer beglaubigten Abschrift oder mit einer Gleichschrift der die Gebührenpflicht begründenden Urkunde, bei nicht in der Amtssprache abgefaßten Urkunden mit einer beglaubigten Übersetzung, beim Finanzamt anzuzeigen. Ist diese Urkunde ein Annahmeschreiben, so ist ein bezügliches Anbotschreiben anzuschließen. Das Finanzamt, bei dem die Anzeige erstattet wurde, hat auf der die Gebührenpflicht begründenden Urkunde die erfolgte Anzeige zu bestätigen. Gleichschriften, die zur ordnungsgemäßen Gebührenanzeige verwendet werden, sind von den Gebühren befreit.
 (2) Zur Gebührenanzeige sind die am Rechtsgeschäft beteiligten Personen verpflichtet sowie der Urkundenverfasser und jeder, der eine Urkunde als Bevollmächtigter oder ein Gedenkprotokoll als Zeuge unterzeichnet oder eine im Ausland errichtete Urkunde (deren beglaubigte Abschrift) im Zeitpunkt des Entstehens der Gebührenschuld in Händen hat. Sind zur Gebührenanzeige mehrere Personen verpflichtet und hat eine dieser Personen die Bewilligung zur Selbstberechnung (§ 3 Abs. 4), so entfällt für die übrigen die Anzeigepflicht.
-(3) Sind Gebühren ohne amtliche Bemessung unmittelbar zu entrichten, so sind sie binnen zwei Wochen nach der Entstehung der Gebührenschuld einzuzahlen.
+(3) Sind Gebühren ohne amtliche Bemessung unmittelbar zu entrichten, so sind diese am 20. des dem Entstehen der Gebührenschuld folgenden Kalendermonats fällig. Bis zu diesem Zeitpunkt hat der gemäß § 28 Abs. 3 zur unmittelbaren Gebührenentrichtung Verpflichtete über die abzuführenden Beträge an das Finanzamt für Gebühren und Verkehrsteuern eine Abrechnung vorzulegen. Dieser Abrechnung sind Unterlagen anzuschließen, die eine Überprüfung der Wetteinsätze, Spieleinsätze oder Gewinste der Glücksspiele während des Abrechnungszeitraumes gewährleisten. Die Abrechnung gilt als Abgabenerklärung.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12042977","since":"1976-12-17","amended_by":"BGBl. Nr. 668/1976"} -->
@@ -611,7 +611,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12053763","since":"1994-08-20","amended_by":"BGBl. Nr. 629/1994"} -->
+<!-- {"label":"§ 33","id":"NOR12055700","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost 1
@@ -797,7 +797,7 @@ Von der Gebührenpflicht nach Z 7 sind ausgenommen:
 - Ausspielungen gemäß Z 8,
 - Glücksspiele, für die Abgaben gemäß § 28 GSpG zu entrichten sind,
 - Ausspielungen mittels Glücksspielautomaten,
-- Ausspielungen die gemäß § 4 Abs. 3 GSpG nicht dem
+- Ausspielungen, die gemäß § 4 Abs. 3 und Abs. 5 GSpG nicht dem
 Glücksspielmonopol des Bundes unterliegen.
 8. Ausspielungen, deren Durchführung nach den
 Bestimmungen des § 14 GSpG durch Erteilung
@@ -806,7 +806,7 @@ Einsatz ...................................... 16 vH.
 (2) Die Gebühren nach Abs. 1 Z 6 bis 8 sind, auch wenn eine Urkunde nicht errichtet wird, ohne amtliche Bemessung unmittelbar zu entrichten.
 (3) Die Gewinstgebühren nach Abs. 1 Z 6 II lit. b sind in der Weise zu berechnen, daß von der unter eine höhere Tarifstufe fallenden Quote nach Abzug der Gebühr nicht weniger erübrigt wird als von der höchsten unter die nächstniedrigere Tarifstufe fallenden Quote nach Abzug der dieser Quote entsprechenden Gebühr.
 (4) Werden die in Waren oder in geldwerten Leistungen bestehenden Gewinste in Geld abgelöst, so ist unbeschadet der Gebühr von 12 v.H. nach Abs. 1 Z 7 lit. a oder der Gebühr von 12 v.H. nach Abs. 1 Z 7 lit. c vom Ablösebetrag eine Gebühr von 25 v.H. zu entrichten.
-(5) Die Gebühr nach Abs. 1 Z 7 lit. a und die Gebühr von 12 v.H. nach Abs. I Z 7 lit. c kann auf Antrag bis auf 5 v.H. ermäßigt werden, wenn das gesamte Reinerträgnis der Veranstaltung ausschließlich für gemeinnützige, mildtätige oder kirchliche Zwecke verwendet wird.
+(5) Die Gebühr nach Abs. 1 Z 7 lit. a und die Gebühr von 12 vH nach Abs. 1 Z 7 lit. c ermäßigen sich auf 5 vH, wenn das gesamte Reinerträgnis der Veranstaltung ausschließlich für gemeinnützige, mildtätige oder kirchliche Zwecke verwendet wird. Die widmungsgemäße Verwendung des Reinerträgnisses ist dem nach dem Veranstaltungsort für die Erhebung der Gebühren zuständigen Finanzamt über dessen Aufforderung nachzuweisen.
 (6) Gebührenfrei sind
 - 1. Treffer der von inländischen Gebietskörperschaften begebenen Anleihen, die mit einer Verlosung verbunden sind,
 - 2. Differenzgeschäfte.
@@ -882,8 +882,8 @@ Forderungen zur Erfüllung eines Factoringvertrages, in dem eine gemäß § 33 T
 soweit dafür der Bundesminister für Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat;
 - 5. Zessionen von Forderungen, für die der Bundesminister für
 Finanzen namens des Bundes eine Haftung nach dem Ausfuhrförderungsgesetz 1981 übernommen hat, an den Bund nach Eintritt eines Haftungsfalles;
-- 6. Abtretungen von Anteilen an einer Gesellschaft mit beschränkter
-Haftung und Übertragungen der mit der Stellung eines Gesellschafters einer Personengesellschaft verbundenen Rechte und Pflichten.
+- 6. Abtretungen von Anteilen an einer Gesellschaft mit
+beschränkter Haftung, Übertragungen von Geschäftsanteilen an einer Erwerbs- und Wirtschaftsgenossenschaft und Übertragungen der mit der Stellung eines Gesellschafters einer Personengesellschaft verbundenen Rechte und Pflichten.
 Tarifpost 22
 Wechsel
 (1) Im Inland oder Ausland ausgestellte, gezogene und eigene Wechsel, sowohl mit bestimmter Zahlungsfrist als auch auf Sicht oder auf eine bestimmte Zeit nach Sicht unterliegen der Gebühr von 1/8 v. H. der Wechselsumme.
@@ -937,14 +937,14 @@ A. Der Erwerb der Staatsbürgerschaft durch Erklärung nach Artikel II ist von d
 (Anm.: B. Änderung des Gebührengesetzes, BGBl. Nr. 267/1957.)
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12160699","since":"1994-08-20"} -->
+<!-- {"label":"Art. 4","id":"NOR12160718","since":"1996-12-31"} -->
 
 **Artikel IV**
 **Gebührengesetz 1957**
-**(Anm.: aus BGBl. Nr. 629/1994, zu den §§ 14 und 33, BGBl. Nr. 267/1957)**
-Das Gebührengesetz 1957, BGBl. Nr. 267/1957, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 212/1994, wird wie folgt geändert:
-(Anm.: Z 1 bis 4 betreffen die Änderungen des Gebührengesetzes)
-- 5. Die Z 1 bis 4 sind auf alle Tatbestände anzuwenden, die nach dem 31. Dezember 1994 verwirklicht werden.
+**(Anm.: aus BGBl. Nr. 797/1996, zu den §§ 31 und 33, BGBl. Nr. 267/1957)**
+Das Gebührengesetz 1957, BGBl. Nr. 267, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 172/1995, wird wie folgt geändert:
+(Anm.: Z 1 bis 6 es folgen die Änderungen)
+- 7. Die Z 3 bis Z 5 sind auf alle Sachverhalte anzuwenden, für die die Gebührenschuld nach dem 31. Dezember 1996 entsteht; die Z 6 ist auf alle Sachverhalte anzuwenden, für die die Gebührenschuld nach dem 31. Dezember 1994 entsteht.
 
 ## Art. 6 § 1
 <!-- {"label":"Art. 6 § 1","id":"NOR12160464","since":"1986-06-07"} -->
