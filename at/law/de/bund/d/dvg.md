@@ -22,7 +22,7 @@ language_status: "official"
 (4) Das Recht des Vorgesetzten, dienstliche Anweisungen (Dienstaufträge) zu erteilen, wird durch dieses Bundesgesetz nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12109535","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 2","id":"NOR12114000","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 **Zu den §§ 2 bis 6 AVG**
 § 2. (1) Die Zuständigkeit in Dienstrechtsangelegenheiten richtet sich nach den einschlägigen Gesetzen und Verordnungen. Soweit in diesen Rechtsvorschriften keine Bestimmungen über die Zuständigkeit enthalten sind, gelten die folgenden Absätze.
@@ -34,7 +34,7 @@ language_status: "official"
 (6a) Für Bundesbedienstete, für deren Pensionsaufwand ein Land aufzukommen hat, ist in allen Dienstrechtsangelegenheiten die Dienstbehörde im Sinne des Abs. 6 erster Satz zuständig.
 (7) Wird ein Bediensteter während eines laufenden Dienstrechtsverfahrens in den Personalstand eines anderen Ressorts übernommen, so hat die oberste Dienstbehörde jenes Ressorts das Verfahren fortzuführen, in deren Personalstand der Bedienstete übernommen wird.
 (8) Die Abs. 2 und 3 sind auch in den Fällen der Abs. 6 und 7 anwendbar.
-(9) Läßt sich nach den Vorschriften der Abs. 1 bis 7 eine zuständige Dienstbehörde nicht ermitteln, so ist in Dienstrechtsangelegenheiten des Bundes der Bundeskanzler in erster und letzter Instanz zuständig.
+(9) Läßt sich nach den Vorschriften der Abs. 1 bis 7 eine zuständige Dienstbehörde nicht ermitteln, so ist in Dienstrechtsangelegenheiten des Bundes der Bundesminister für Finanzen in erster und letzter Instanz zuständig.
 (BGBl Nr. 116/1978, Art. I Z 2)
 
 ## § 3
