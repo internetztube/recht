@@ -453,6 +453,19 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 **Vollziehung**
 § 48. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 44 Z 2 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich aller übrigen Bestimmungen der Bundesminister für Justiz betraut.
 
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12160293","since":"1993-12-31"} -->
+
+**Artikel IV**
+**Inkrafttreten Schluß- und Übergangsbestimmungen**
+(Anm.: aus BGBl. Nr. 974/1993, zu den §§ 2, 17a, 18, 28 und 46, BGBl. Nr. 560/1985)
+(1) Art. I und III dieses Bundesgesetzes treten mit 1. Jänner 1995, Art. II tritt mit 1. Jänner 1994 in Kraft.
+(2) Art. I und III sind auf Verfahren anzuwenden, die nach dem 31. Dezember 1994 eingeleitet werden.
+(3) Ist am 1. Jänner 1995 ein Konkursverfahren bereits anhängig, so gilt folgendes:
+- 1. Ab diesem Zeitpunkt können Anträge auf Annahme eines Zahlungsplans und auf Einleitung eines Abschöpfungsverfahrens gestellt werden. §§ 199 bis 216 KO sind anzuwenden.
+- 2. Stellt der Gemeinschuldner ab 1. Jänner 1995 den Antrag auf Abschließung eines Zwangsausgleichs, so sind §§ 141, 154 und 156 KO in der Fassung des Art. I anzuwenden.
+(4) Ein Konkursantrag einer natürlichen Person ist nicht deshalb unzulässig, weil vor dem Inkrafttreten dieses Bundesgesetzes ein Konkurs aufgehoben oder ein Konkursantrag mangels eines zur Deckung der Kosten des Konkursverfahrens hinreichenden Vermögens abgewiesen wurde. § 142 Z 1 KO ist nicht anzuwenden.
+
 ## Art. 34
 <!-- {"label":"Art. 34","id":"NOR12160266","since":"1992-03-01"} -->
 
