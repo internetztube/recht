@@ -52,10 +52,10 @@ Artikel 6. (1) Für jedes Land besteht eine Landesbürgerschaft. Voraussetzung d
 (4) Ein Ausländer erwirbt durch Antritt eines öffentlichen Lehramtes an einer inländischen Hochschule die Landesbürgerschaft jenes Landes, in welchem die Lehranstalt gelegen ist, und gleichzeitig das Heimatrecht an seinem Amtsorte.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12002681","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 7","id":"NOR12007933","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
 Artikel 7. (1) Alle Bundesbürger sind vor dem Gesetz gleich. Vorrechte der Geburt, des Geschlechtes, des Standes, der Klasse und des Bekenntnisses sind ausgeschlossen.
-(2) Den öffentlichen Angestellten, einschließlich der Angehörigen des Bundesheeres, ist die ungeschmälerte Ausübung ihrer politischen Rechte gewährleistet.
+(2) Den öffentlichen Bediensteten, einschließlich der Angehörigen des Bundesheeres, ist die ungeschmälerte Ausübung ihrer politischen Rechte gewährleistet.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12002682","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -68,7 +68,7 @@ Artikel 8. Die deutsche Sprache ist, unbeschadet der den sprachlichen Minderheit
 Artikel 9. Die allgemein anerkannten Regeln des Völkerrechtes gelten als Bestandteile des Bundesrechtes.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12007814","since":"1974-05-29","amended_by":"BGBl. Nr. 287/1974"} -->
+<!-- {"label":"Art. 10","id":"NOR12007815","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
 Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
 - 1. Bundesverfassung, insbesondere Wahlen zum Nationalrat, Volksabstimmungen auf Grund der Bundesverfassung;
@@ -82,49 +82,54 @@ Monopolwesen;
 - 6. Zivilrechtswesen einschließlich des wirtschaftlichen Assoziationswesens, jedoch mit Ausschluß von Regelungen, die den Grundstücksverkehr für Ausländer verwaltungsbehördlichen Beschränkungen unterwerfen; Strafrechtswesen mit Ausschluß des Verwaltungsstrafrechtes und Verwaltungsstrafverfahrens in Angelegenheiten, die in den selbständigen Wirkungsbereich der Länder fallen; Justizpflege; Einrichtungen zum Schutz der Gesellschaft gegen verbrecherische, verwahrloste oder sonst gefährliche Personen, wie Zwangsarbeits- und ähnliche Anstalten; Verwaltungsgerichtsbarkeit; Urheberrecht; Pressewesen; Enteignung, soweit sie nicht Angelegenheiten betrifft, die in den selbständigen Wirkungsbereich der Länder fallen; Angelegenheiten der Notare, der Rechtsanwälte und verwandter Berufe;
 - 7. Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, ausgenommen die örtliche Sicherheitspolizei; Vereins- und Versammlungsrecht; Personenstandsangelegenheiten einschließlich des Matrikenwesens und der Namensänderung; Fremdenpolizei und Meldewesen; Waffen-, Munitions- und Sprengmittelwesen, Schießwesen;
 - 8. Angelegenheiten des Gewerbes und der Industrie; öffentliche Agentien und Privatgeschäftsvermittlungen; Bekämpfung des unlauteren Wettbewerbes; Patentwesen sowie Schutz von Mustern, Marken und anderen Warenbezeichnungen; Angelegenheiten der Patentanwälte; Ingenieur- und Ziviltechnikerwesen; Kammern für Handel, Gewerbe und Industrie; Einrichtung beruflicher Vertretungen, soweit sie sich auf das ganze Bundesgebiet erstrecken, mit Ausnahme solcher auf land- und forstwirtschaftlichem Gebiet;
-- 9. Verkehrswesen bezüglich der Eisenbahnen, der Schiffahrt und der Luftfahrt; Kraftfahrwesen; Angelegenheiten der wegen ihrer Bedeutung für den Durchzugsverkehr durch Bundesgesetz als Bundesstraßen erklärten Straßenzüge außer der Straßenpolizei; Strom- und Schiffahrtspolizei; Post-, Telegraphen- und Fernsprechwesen;
+- 9. Verkehrswesen bezüglich der Eisenbahnen und der Luftfahrt sowie der Schiffahrt, soweit diese nicht unter Artikel 11 fällt;
+Kraftfahrwesen; Angelegenheiten der wegen ihrer Bedeutung für den Durchzugsverkehr durch Bundesgesetz als Bundesstraßen erklärten Straßenzüge außer der Straßenpolizei; Strom- und Schiffahrtspolizei, soweit sie nicht unter Artikel 11 fällt; Post- und Fernmeldewesen;
 - 10. Bergwesen; Forstwesen einschließlich des Triftwesens;
 Wasserrecht; Regulierung und Instandhaltung der Gewässer zum Zwecke der unschädlichen Ableitung der Hochfluten oder zum Zwecke der Schiffahrt und Flößerei; Wildbachverbauung; Bau und Instandhaltung von Wasserstraßen; Normalisierung und Typisierung elektrischer Anlagen und Einrichtungen, Sicherheitsmaßnahmen auf diesem Gebiete;
 Starkstromwegerecht, soweit sich die Leitungsanlage auf zwei oder mehrere Länder erstreckt; Dampfkessel- und Kraftmaschinenwesen;
 Vermessungswesen;
-- 11. Arbeiterrecht sowie Arbeiter- und Angestelltenschutz, soweit es sich nicht um land- und forstwirtschaftliche Arbeiter und Angestellte handelt; Sozial- und Vertragsversicherungswesen; Kammern für Arbeiter und Angestellte;
+- 11. Arbeitsrecht, soweit es nicht unter Artikel 12 fällt; Sozial- und Vertragsversicherungswesen; Kammern für Arbeiter und Angestellte, mit Ausnahme solcher auf land- und forstwirtschaftlichem Gebiet;
 - 12. Gesundheitswesen mit Ausnahme des Leichen- und Bestattungswesens sowie des Gemeindesanitätsdienstes und Rettungswesens, hinsichtlich der Heil- und Pflegeanstalten, des Kurortewesens und der natürlichen Heilvorkommen jedoch nur die sanitäre Aufsicht; Veterinärwesen;
 Ernährungswesen einschließlich der Nahrungsmittelkontrolle;
-- 13. wissenschaftlicher und fachtechnischer Archiv- und Bibliotheksdienst; Angelegenheiten der künstlerischen und wissenschaftlichen Sammlungen und Einrichtungen; alle Angelegenheiten der Bundestheater, worin jedoch die Bestimmung der Baulinie und des Niveaus sowie die baubehördliche Behandlung von Herstellungen, die das äußere Ansehen der Theatergebäude betreffen, nicht inbegriffen sind; Denkmalschutz; Angelegenheiten des Kultus; Volkszählungswesen sowie sonstige Statistik, soweit sie nicht nur den Interessen eines einzelnen Landes dient; Stiftungs- und Fondswesen, soweit es sich um Stiftungen und Fonds handelt, die nach ihren Zwecken über den Interessenbereich eines Landes hinausgehen und nicht schon bisher von den Ländern autonom verwaltet wurden;
+- 13. wissenschaftlicher und fachtechnischer Archiv- und Bibliotheksdienst; Angelegenheiten der künstlerischen und wissenschaftlichen Sammlungen und Einrichtungen des Bundes; alle Angelegenheiten der Bundestheater, worin jedoch die Bestimmung der Baulinie und des Niveaus sowie die baubehördliche Behandlung von Herstellungen, die das äußere Ansehen der Theatergebäude betreffen, nicht inbegriffen sind; Denkmalschutz; Angelegenheiten des Kultus;
+Volkszählungswesen sowie - unter Wahrung des Rechtes der Länder, im eigenen Land jegliche Statistik zu betreiben - sonstige Statistik, soweit sie nicht nur den Interessen eines einzelnen Landes dient;
+Stiftungs- und Fondswesen, soweit es sich um Stiftungen und Fonds handelt, die nach ihren Zwecken über den Interessenbereich eines Landes hinausgehen und nicht schon bisher von den Ländern autonom verwaltet wurden;
 - 14. Organisation und Führung der Bundespolizei und der Bundesgendarmerie; Regelung der Errichtung und der Organisierung sonstiger Wachkörper, einschließlich ihrer Bewaffnung und des Rechtes zum Waffengebrauch;
 - 15. militärische Angelegenheiten; Kriegsschadenangelegenheiten und Fürsorge für Kriegsteilnehmer und deren Hinterbliebene; Fürsorge für Kriegsgräber; aus Anlaß eines Krieges oder im Gefolge eines solchen zur Sicherung der einheitlichen Führung der Wirtschaft notwendig erscheinende Maßnahmen, insbesondere auch hinsichtlich der Versorgung der Bevölkerung mit Bedarfsgegenständen;
 - 16. Einrichtung der Bundesbehörden und sonstigen Bundesämter;
-Dienstrecht der Bundesangestellten;
+Dienstrecht und Personalvertretungsrecht der Bundesbediensteten;
 - 17. Bevölkerungspolitik, soweit sie die Gewährung von Kinderbeihilfen und die Schaffung eines Lastenausgleiches im Interesse der Familie zum Gegenstand hat.
-(2) In den nach Absatz 1, Z. 10, ergehenden Bundesgesetzen kann die Landesgesetzgebung ermächtigt werden, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen. Für diese Landesgesetze sind die Bestimmungen des Artikels 15, Absatz 6, sinngemäß anzuwenden. Die Vollziehung der in solchen Fällen ergehenden Ausführungsgesetze steht dem Bund zu, doch bedürfen die Durchführungsverordnungen, soweit sie sich auf die Ausführungsbestimmungen des Landesgesetzes beziehen, des vorherigen Einvernehmens mit der betreffenden Landesregierung.
+(2) In Bundesgesetzen über das bäuerliche Anerbenrecht sowie in den nach Absatz 1 Z. 10 ergehenden Bundesgesetzen kann die Landesgesetzgebung ermächtigt werden, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen. Für diese Landesgesetze sind die Bestimmungen des Artikels 15, Absatz 6, sinngemäß anzuwenden. Die Vollziehung der in solchen Fällen ergehenden Ausführungsgesetze steht dem Bund zu, doch bedürfen die Durchführungsverordnungen, soweit sie sich auf die Ausführungsbestimmungen des Landesgesetzes beziehen, des vorherigen Einvernehmens mit der betreffenden Landesregierung.
+(3) Bevor der Bund Staatsverträge, die Durchführungsmaßnahmen im Sinne des Artikels 16 erforderlich machen oder die den selbständigen Wirkungsbereich der Länder in anderer Weise berühren, abschließt, hat er den Ländern Gelegenheit zur Stellungnahme zu geben.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR12007816","since":"1974-05-29","amended_by":"BGBl. Nr. 287/1974"} -->
+<!-- {"label":"Art. 11","id":"NOR12007817","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
 Artikel 11. (1) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in folgenden Angelegenheiten:
 - 1. Staatsbürgerschaft und Heimatrecht;
 - 2. berufliche Vertretungen, soweit sie nicht unter Artikel 10 fallen, jedoch mit Ausnahme jener auf land- und forstwirtschaftlichem Gebiet;
 - 3. Volkswohnungswesen;
 - 4. Straßenpolizei;
-- 5. Assanierung.
-(2) Das Verwaltungsverfahren, die allgemeinen Bestimmungen des Verwaltungsstrafrechtes, das Verwaltungsstrafverfahren und die Verwaltungsvollstreckung werden durch Bundesgesetz geregelt, und zwar, soweit ein Bedürfnis nach Erlassung einheitlicher Vorschriften als vorhanden erachtet wird, auch in den Angelegenheiten, in denen die Gesetzgebung den Ländern zusteht, insbesondere auch in den Angelegenheiten des Abgabenwesens.
-(3) Die Durchführungsverordnungen zu den nach den Absätzen 1 und 2 ergehenden Bundesgesetzen sind, soweit in diesen Gesetzen nicht anderes bestimmt ist, vom Bund zu erlassen. Die Art der Kundmachung von Durchführungsverordnungen, zu deren Erlassung die Länder in den Angelegenheiten des Abs. 1 Z. 4 (Straßenpolizei) bundesgesetzlich ermächtigt werden, kann bundesgesetzlich geregelt werden.
+- 5. Assanierung;
+- 6. Binnenschiffahrt hinsichtlich der Schiffahrtskonzessionen,
+Schiffahrtsanlagen und Zwangsrechte an solchen Anlagen, soweit sie sich nicht auf die Donau, den Bodensee, den Neusiedlersee und auf Grenzstrecken sonstiger Grenzgewässer bezieht; Strom- und Schiffahrtspolizei auf Binnengewässern mit Ausnahme der Donau, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer.
+(2) Soweit ein Bedürfnis nach Erlassung einheitlicher Vorschriften als vorhanden erachtet wird, werden das Verwaltungsverfahren, die allgemeinen Bestimmungen des Verwaltungsstrafrechtes, das Verwaltungsstrafverfahren und die Verwaltungsvollstreckung auch in den Angelegenheiten, in denen die Gesetzgebung den Ländern zusteht, insbesondere auch in den Angelegenheiten des Abgabenwesens, durch Bundesgesetz geregelt; abweichende Regelungen können in den die einzelnen Gebiete der Verwaltung regelnden Bundes- oder Landesgesetzen nur dann getroffen werden, wenn sie zur Regelung des Gegenstandes erforderlich sind.
+(3) Die Durchführungsverordnungen zu den nach den Absätzen 1 und 2 ergehenden Bundesgesetzen sind, soweit in diesen Gesetzen nicht anderes bestimmt ist, vom Bund zu erlassen. Die Art der Kundmachung von Durchführungsverordnungen, zu deren Erlassung die Länder in den Angelegenheiten des Absatzes 1 Z. 4 und 6 bundesgesetzlich ermächtigt werden, kann durch Bundesgesetz geregelt werden.
 (4) Die Handhabung der gemäß Absatz 2 ergehenden Gesetze und der hiezu erlassenen Durchführungsverordnungen steht dem Bund oder den Ländern zu, je nachdem, ob die den Gegenstand des Verfahrens bildende Angelegenheit der Vollziehung nach Bundes- oder Landessache ist.
 (5) Die Rechtsprechung oberster Instanz im Verfahren vor den Verwaltungsbehörden wegen Verwaltungsübertretungen steht Verwaltungsstrafsenaten zu, die bei den zuständigen Behörden zu bilden sind. Die Mitglieder der Senate sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden. Den Vorsitz führt der Vorstand der Behörde oder ein von ihm entsendeter Vertreter, der rechtskundig sein muß. Der Bund bestellt zwei Mitglieder auch in den Fällen, in denen die Senate nicht bei Bundesbehörden gebildet werden. Zur Handhabung des gesetzlich vorgesehenen Gnadenrechtes sind auf Grund der Anträge der Verwaltungsstrafsenate in den Verwaltungsstrafsachen der mittelbaren Bundesverwaltung die Landeshauptmänner, in den Angelegenheiten des selbständigen Wirkungsbereiches der Länder die Landesregierungen berufen. Das Nähere über die Einrichtung der Verwaltungsstrafsenate und ihre Tätigkeit wird durch Bundesgesetz geregelt.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR12005931","since":"1961-01-01","amended_by":"BGBl. Nr. 148/1960"} -->
+<!-- {"label":"Art. 12","id":"NOR12007818","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
 Artikel 12. (1) Bundessache ist die Gesetzgebung über die Grundsätze, Landessache die Erlassung von Ausführungsgesetzen und die Vollziehung in folgenden Angelegenheiten:
-- 1. Organisation der Verwaltung in den Ländern;
-- 2. Armenwesen; Bevölkerungspolitik, soweit sie nicht unter Art. 10 fällt; Volkspflegestätten; Mutterschafts-, Säuglings- und Jugendfürsorge; Heil- und Pflegeanstalten, Kurortewesen und natürliche Heilvorkommen.
-- 3. öffentliche Einrichtungen zur außergerichtlichen Vermittlung von Streitigkeiten;
-- 4. Arbeiterrecht sowie Arbeiter- und Angestelltenschutz, soweit es sich um land- und forstwirtschaftliche Arbeiter und Angestellte handelt;
-- 5. Bodenreform, insbesondere agrarische Operationen und Wiederbesiedelung;
-- 6. Schutz der Pflanzen gegen Krankheiten und Schädlinge;
-- 7. Elektrizitätswesen, soweit es nicht unter Artikel 10 fällt;
-- 8. Dienstrecht der Angestellten der Länder, die behördliche Aufgaben zu besorgen haben.
-(2) In den Angelegenheiten der Bodenreform (Absatz 1, Z. 5) steht die Entscheidung in oberster Instanz und in der Landesinstanz Senaten zu, die aus dem Vorsitzenden und aus Richtern, Verwaltungsbeamten und Sachverständigen als Mitgliedern bestehen; der in oberster Instanz zur Entscheidung berufene Senat wird beim zuständigen Bundesministerium eingesetzt. Die Einrichtung, die Aufgaben und das Verfahren der Senate sowie die Grundsätze für die Einrichtung der mit den Angelegenheiten der Bodenreform sonst noch befaßten Behörden werden durch Bundesgesetz geregelt.
+- 1. Armenwesen; Bevölkerungspolitik, soweit sie nicht unter
+Artikel 10 fällt; Volkspflegestätten; Mutterschafts-, Säuglings- und Jugendfürsorge; Heil- und Pflegeanstalten, Kurortewesen und natürliche Heilvorkommen;
+- 2. öffentliche Einrichtungen zur außergerichtlichen Vermittlung von Streitigkeiten;
+- 3. Bodenreform, insbesondere agrarische Operationen und Wiederbesiedelung;
+- 4. Schutz der Pflanzen gegen Krankheiten und Schädlinge;
+- 5. Elektrizitätswesen, soweit es nicht unter Artikel 10 fällt;
+- 6. Arbeiterrecht sowie Arbeiter- und Angestelltenschutz, soweit es sich um land- und forstwirtschaftliche Arbeiter und Angestellte handelt.
+(2) In den Angelegenheiten der Bodenreform steht die Entscheidung in oberster Instanz und in der Landesinstanz Senaten zu, die aus dem Vorsitzenden und aus Richtern, Verwaltungsbeamten und Sachverständigen als Mitgliedern bestehen; der in oberster Instanz zur Entscheidung berufene Senat wird beim zuständigen Bundesministerium eingesetzt. Die Einrichtung, die Aufgaben und das Verfahren der Senate sowie die Grundsätze für die Einrichtung der mit den Angelegenheiten der Bodenreform sonst noch befaßten Behörden werden durch Bundesgesetz geregelt.
 (3) Wenn und insoweit in den Angelegenheiten des Elektrizitätswesens die Bescheide der Landesinstanzen voneinander abweichen oder die Landesregierung als einzige Landesinstanz zuständig war, geht die Zuständigkeit in einer solchen Angelegenheit, wenn es eine Partei innerhalb der bundesgesetzlich festzusetzenden Frist verlangt, an das sachlich zuständige Bundesministerium über. Sobald dieses entschieden hat, treten die bisher gefällten Bescheide der Landesbehörden außer Kraft.
 
 ## Art. 13
@@ -133,11 +138,10 @@ Artikel 12. (1) Bundessache ist die Gesetzgebung über die Grundsätze, Landessa
 Artikel 13. Die Zuständigkeiten des Bundes und der Länder auf dem Gebiete des Abgabenwesens werden durch ein eigenes Bundesverfassungsgesetz (“Finanz-Verfassungsgesetz”) geregelt.
 
 ## Art. 14
-<!-- {"label":"Art. 14","id":"NOR12006147","since":"1962-07-18","amended_by":"BGBl. Nr. 215/1962"} -->
+<!-- {"label":"Art. 14","id":"NOR12007819","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
 Artikel14. (1) Bundessache ist die Gesetzgebung und die Vollziehung auf dem Gebiete des Schulwesens sowie auf dem Gebiete des Erziehungswesens in den Angelegenheiten der Schüler- und Studentenheime, soweit in den folgenden Absätzen nicht anderes bestimmt ist.
-(2) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in den Angelegenheiten des Dienstrechtes der Lehrer für öffentliche Pflichtschulen, soweit im Abs.4 lit.a nicht anderes bestimmt ist. In diesen Bundesgesetzen kann die Landesgesetzgebung ermächtigt werden, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen; hiebei finden die Bestimmungen des Artikels 15 Abs.6 sinngemäß Anwendung.
-Durchführungsverordnungen zu diesen Bundesgesetzen sind, soweit darin nicht anderes bestimmt ist, vom Bund zu erlassen.
+(2) Bundessache ist die Gesetzgebung, Landessache die Vollziehung in den Angelegenheiten des Dienstrechtes und des Personalvertretungsrechtes der Lehrer für öffentliche Pflichtschulen, soweit im Absatz 4 lit.a nicht anderes bestimmt ist. In diesen Bundesgesetzen kann die Landesgesetzgebung ermächtigt werden, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen; hiebei finden die Bestimmungen des Artikels 15 Abs.6 sinngemäß Anwendung. Durchführungsverordnungen zu diesen Bundesgesetzen sind, soweit darin nicht anderes bestimmt ist, vom Bund zu erlassen.
 (3) Bundessache ist die Gesetzgebung über die Grundsätze, Landessache die Erlassung von Ausführungsgesetzen und die Vollziehung in folgenden Angelegenheiten:
 - a) Zusammensetzung und Gliederung der Kollegien, die im Rahmen der Schulbehörden des Bundes in den Ländern und politischen Bezirken zu bilden sind, einschließlich der Bestellung der Mitglieder dieser Kollegien und ihrer Entschädigung;
 - b) äußere Organisation (Aufbau, Organisationsformen, Errichtung, Erhaltung, Auflassung, Sprengel, Klassenschülerzahlen und Unterrichtszeit) der öffentlichen Pflichtschulen;
@@ -149,38 +153,45 @@ Durchführungsverordnungen zu diesen Bundesgesetzen sind, soweit darin nicht and
 (5) Abweichend von den Bestimmungen der Abs.2 bis 4 ist Bundessache die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
 - a) Öffentliche Übungsschulen, Übungskindergärten, Übungshorte und Übungsschülerheime, die einer öffentlichen Schule zum Zwecke lehrplanmäßig vorgesehener Übungen eingegliedert sind;
 - b) öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler der in lit.a genannten Übungsschulen bestimmt sind;
-- c) Dienstrecht der Lehrer, Erzieher und Kindergärtnerinnen für die in lit.a und b genannten öffentlichen Einrichtungen.
+- c) Dienstrecht und Personalvertretungsrecht der Lehrer, Erzieher und Kindergärtnerinnen für die in lit.a und b genannten öffentlichen Einrichtungen.
 (6) Öffentliche Schulen sind jene Schulen, die vom gesetzlichen Schulerhalter errichtet und erhalten werden. Gesetzlicher Schulerhalter ist der Bund, soweit die Gesetzgebung und Vollziehung in den Angelegenheiten der Errichtung, Erhaltung und Auflassung von öffentlichen Schulen Bundessache ist. Gesetzlicher Schulerhalter ist das Land oder nach Maßgabe der landesgesetzlichen Vorschriften die Gemeinde oder ein Gemeindeverband, soweit die Gesetzgebung oder Ausführungsgesetzgebung und die Vollziehung in den Angelegenheiten der Errichtung, Erhaltung und Auflassung von öffentlichen Schulen Landessache ist. Öffentliche Schulen sind allgemein ohne Unterschied der Geburt, des Geschlechtes, der Rasse, des Standes, der Klasse, der Sprache und des Bekenntnisses, im übrigen im Rahmen der gesetzlichen Voraussetzungen zugänglich. Das gleiche gilt sinngemäß für Kindergärten, Horte und Schülerheime.
 (7) Schulen, die nicht öffentlich sind, sind Privatschulen; diesen ist nach Maßgabe der gesetzlichen Bestimmungen das Öffentlichkeitsrecht zu verleihen.
 (8) Dem Bund steht die Befugnis zu, sich in den Angelegenheiten, die nach Abs.2 und 3 in die Vollziehung der Länder fallen, von der Einhaltung der auf Grund dieser Absätze erlassenen Gesetze und Verordnungen Kenntnis zu verschaffen, zu welchem Zwecke er auch Organe in die Schulen und Schülerheime entsenden kann. Werden Mängel wahrgenommen, so kann dem Landeshauptmann durch Weisung (Artikel20 Abs.1) die Abstellung der Mängel innerhalb einer angemessenen Frist aufgetragen werden. Der Landeshauptmann hat für die Abstellung der Mängel nach Maßgabe der gesetzlichen Vorschriften Sorge zu tragen und ist verpflichtet, um die Durchführung solcher Weisungen zu bewirken, auch die ihm in seiner Eigenschaft als Organ des selbständigen Wirkungsbereiches des Landes zu Gebote stehenden Mittel anzuwenden.
-(9) Auf dem Gebiete des Dienstrechtes der Lehrer, Erzieher und Kindergärtnerinnen gelten für die Verteilung der Zuständigkeiten zur Gesetzgebung und Vollziehung hinsichtlich der Dienstverhältnisse zum Bund, zu den Ländern, zu den Gemeinden und zu Gemeindeverbänden die diesbezüglichen allgemeinen Regelungen der Artikel10, 12 und 15, soweit in den vorhergehenden Absätzen nicht anderes bestimmt ist.
+(9) Auf dem Gebiet des Dienstrechtes der Lehrer, Erzieher und Kindergärtnerinnen gelten für die Verteilung der Zuständigkeiten zur Gesetzgebung und Vollziehung hinsichtlich der Dienstverhältnisse zum Bund, zu den Ländern, zu den Gemeinden und zu den Gemeindeverbänden, soweit in den vorhergehenden Absätzen nicht anderes bestimmt ist, die diesbezüglichen allgemeinen Regelungen der Artikel10 und 21. Gleiches gilt für das Personalvertretungsrecht der Lehrer, Erzieher und Kindergärtnerinnen.
 (10) In den Angelegenheiten der Schulbehörden des Bundes in den Ländern und politischen Bezirken, der Schulpflicht, der Schulorganisation, der Privatschulen und des Verhältnisses von Schule und Kirchen (Religionsgesellschaften) einschließlich des Religionsunterrichtes in der Schule, soweit es sich nicht um Angelegenheiten der Hochschulen und Kunstakademien handelt, können Bundesgesetze vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden. Das gleiche gilt für die Genehmigung der in diesen Angelegenheiten abgeschlossenen Staatsverträge der im Artikel50 bezeichneten Art.
 (11) Auf dem Gebiete des land- und forstwirtschaftlichen Schulwesens sowie auf dem Gebiete des land- und forstwirtschaftlichen Erziehungswesens in den Angelegenheiten der Schülerheime, ferner in den Angelegenheiten des Dienstrechtes der Lehrer und Erzieher an solchen Schulen und Schülerheimen wird der Wirkungsbereich des Bundes und der Länder durch ein gesondertes Bundesverfassungsgesetz geregelt.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR12006148","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
+<!-- {"label":"Art. 15","id":"NOR12007820","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
 Artikel 15. (1) Soweit eine Angelegenheit nicht ausdrücklich durch die Bundesverfassung der Gesetzgebung oder auch der Vollziehung des Bundes übertragen ist, verbleibt sie im selbständigen Wirkungsbereich der Länder.
-(2) In den Angelegenheiten der örtlichen Sicherheitspolizei, das ist des Teiles der Sicherheitspolizei, der im ausschließlichen oder überwiegenden Interesse der in der Gemeinde verkörperten örtlichen Gemeinschaft gelegen und geeignet ist, durch die Gemeinschaft innerhalb ihrer örtlichen Grenzen besorgt zu werden, steht dem Bund die Befugnis zu, die Führung dieser Angelegenheiten durch die Gemeinde zu beaufsichtigen und wahrgenommene Mängel durch Weisungen an den Landeshauptmann (Artikel 103) abzustellen. Zu diesem Zweck können auch Inspektionsorgane des Bundes in die Gemeinden entsendet werden; hievon ist in jedem einzelnen Fall der Landeshauptmann zu verständigen.
+(2) In den Angelegenheiten der örtlichen Sicherheitspolizei, das ist des Teiles der Sicherheitspolizei, der im ausschließlichen oder überwiegenden Interesse der in der Gemeinde verkörperten örtlichen Gemeinschaft gelegen und geeignet ist, durch die Gemeinschaft innerhalb ihrer örtlichen Grenzen besorgt zu werden, wie die Wahrung des öffentlichen Anstandes und die Abwehr ungebührlicherweise hervorgerufenen störenden Lärmes, steht dem Bund die Befugnis zu, die Führung dieser Angelegenheiten durch die Gemeinde zu beaufsichtigen und wahrgenommene Mängel durch Weisungen an den Landeshauptmann (Artikel 103) abzustellen. Zu diesem Zweck können auch Inspektionsorgane des Bundes in die Gemeinde entsendet werden; hievon ist in jedem einzelnen Fall der Landeshauptmann zu verständigen.
 (3) Die landesgesetzlichen Bestimmungen in den Angelegenheiten des Theater- und Kinowesens sowie der öffentlichen Schaustellungen, Darbietungen und Belustigungen haben für den örtlichen Wirkungsbereich von Bundespolizeibehörden diesen Behörden wenigstens die Überwachung der Veranstaltungen, soweit sie sich nicht auf betriebstechnische, bau- und feuerpolizeiliche Rücksichten erstreckt, und die Mitwirkung in erster Instanz bei Verleihung von Berechtigungen, die in solchen Gesetzen vorgesehen werden, zu übertragen.
-(4) Inwieweit im örtlichen Wirkungsbereich von Bundespolizeibehörden diesen Behörden auf dem Gebiet der Straßenpolizei die Vollziehung übertragen wird, wird durch übereinstimmende Gesetze des Bundes und des betreffenden Landes geregelt.
-(5) Soweit Akte der Vollziehung in Bausachen bundeseigene Gebäude betreffen, die öffentlichen Zwecken, wie der Unterbringung von Behörden und Ämtern des Bundes oder von öffentlichen Anstalten - darunter auch Schulen und Spitälern - oder der kasernmäßigen Unterbringung von Heeresangehörigen oder sonstigen Bundesangestellten dienen, fallen diese Akte der Vollziehung in die mittelbare Bundesverwaltung; der Instanzenzug geht bis zum zuständigen Bundesminister. Die Bestimmung der Baulinie und des Niveaus fällt jedoch auch in diesen Fällen in die Vollziehung des Landes.
-(6) Soweit dem Bund bloß die Gesetzgebung über die Grundsätze vorbehalten ist, liegt innerhalb des bundesgesetzlich festgelegten Rahmens die nähere Ausführung der Landesgesetzgebung ob. Das Bundesgesetz kann für die Erlassung der Ausführungsgesetze eine Frist bestimmen, die ohne Zustimmung des Bundesrates nicht kürzer als sechs Monate und nicht länger als ein Jahr sein darf. Wird diese Frist von einem Land nicht eingehalten, so geht die Zuständigkeit zur Erlassung des Ausführungsgesetzes für dieses Land auf den Bund über. Sobald das Land das Ausführungsgesetz erlassen hat, tritt das Ausführungsgesetz des Bundes außer Kraft.
-(7) Wenn ein Akt der Vollziehung eines Landes in den Angelegenheiten der Artikel 11, 12 und 14 Abs. 2 und 3 für mehrere Länder wirksam werden soll, so haben die beteiligten Länder zunächst einvernehmlich vorzugehen. Wird ein einvernehmlicher Bescheid nicht innerhalb von sechs Monaten seit dem Anfall der Rechtssache getroffen, geht die Zuständigkeit zu einem solchen Akt auf Antrag eines Landes oder einer an der Sache beteiligten Partei an das zuständige Bundesministerium über. Das Nähere können die nach den Artikel 11, 12 und 14 Abs. 2 und 3 ergehenden Bundesgesetze regeln.
-(8) In Angelegenheiten, die nach Artikel 11 und 12 der Bundesgesetzgebung vorbehalten sind, steht dem Bund das Recht zu, die Einhaltung der von ihm erlassenen Vorschriften wahrzunehmen.
+(4) Inwieweit Bundespolizeibehörden in ihrem örtlichen Wirkungsbereich auf dem Gebiete der Straßenpolizei mit Ausnahme der örtlichen Straßenpolizei (Artikel 118 Absatz 3 Z. 4) und auf dem Gebiete der Strom- und Schiffahrtspolizei auf Binnengewässern mit Ausnahme der Donau, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer die Vollziehung übertragen wird, wird durch übereinstimmende Gesetze des Bundes und des betreffenden Landes geregelt.
+(5) Soweit Akte der Vollziehung in Bausachen bundeseigene Gebäude betreffen, die öffentlichen Zwecken, wie der Unterbringung von Behörden und Ämtern des Bundes oder von öffentlichen Anstalten - darunter auch Schulen und Spitälern - oder der kasernenmäßigen Unterbringung von Heeresangehörigen oder sonstigen Bundesbediensteten dienen, fallen diese Akte der Vollziehung in die mittelbare Bundesverwaltung; der Instanzenzug geht bis zum zuständigen Bundesminister. Die Bestimmung der Baulinie und des Niveaus fällt jedoch auch in diesen Fällen in die Vollziehung des Landes.
+(6) Soweit dem Bund bloß die Gesetzgebung über die Grundsätze vorbehalten ist, obliegt innerhalb des bundesgesetzlich festgelegten Rahmens die nähere Ausführung der Landesgesetzgebung. Das Bundesgesetz kann für die Erlassung der Ausführungsgesetze eine Frist bestimmen, die ohne Zustimmung des Bundesrates nicht kürzer als sechs Monate und nicht länger als ein Jahr sein darf. Wird diese Frist von einem Land nicht eingehalten, so geht die Zuständigkeit zur Erlassung des Ausführungsgesetzes für dieses Land auf den Bund über. Sobald das Land das Ausführungsgesetz erlassen hat, tritt das Ausführungsgesetz des Bundes außer Kraft. Sind vom Bundesgesetzgeber keine Grundsätze aufgestellt, so kann die Landesgesetzgebung solche Angelegenheiten frei regeln. Sobald der Bund Grundsätze aufgestellt hat, sind die landesgesetzlichen Bestimmungen binnen der bundesgesetzlich zu bestimmenden Frist dem Grundsatzgesetz anzupassen.
+(7) Wenn ein Akt der Vollziehung eines Landes in den Angelegenheiten der Artikel 11, 12 und 14 Absätze 2 und 3 für mehrere Länder wirksam werden soll, so haben die beteiligten Länder zunächst einvernehmlich vorzugehen. Wird ein einvernehmlicher Bescheid nicht innerhalb von sechs Monaten seit dem Anfall der Rechtssache erlassen, geht die Zuständigkeit zu einem solchen Akt auf Antrag eines Landes oder einer an der Sache beteiligten Partei an den zuständigen Bundesminister über. Das Nähere können die nach den Artikeln 11, 12 und 14 Absätze 2 und 3 ergehenden Bundesgesetze regeln.
+(8) In den Angelegenheiten, die nach Artikel 11 und 12 der Bundesgesetzgebung vorbehalten sind, steht dem Bund das Recht zu, die Einhaltung der von ihm erlassenen Vorschriften wahrzunehmen.
 (9) Die Länder sind im Bereich ihrer Gesetzgebung befugt, die zur Regelung des Gegenstandes erforderlichen Bestimmungen auch auf dem Gebiet des Straf- und Zivilrechtes zu treffen.
+(10) Landesgesetze, durch die die bestehende Organisation der Behörden der allgemeinen staatlichen Verwaltung in den Ländern geändert oder neu geregelt wird, dürfen nur mit Zustimmung der Bundesregierung kundgemacht werden.
+
+## Art. 15a
+<!-- {"label":"Art. 15a","id":"NOR12007821","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
+
+Artikel 15a. (1) Bund und Länder können untereinander Vereinbarungen über Angelegenheiten ihres jeweiligen Wirkungsbereiches schließen. Der Abschluß solcher Vereinbarungen namens des Bundes obliegt je nach dem Gegenstand der Bundesregierung oder den Bundesministern. Vereinbarungen, die auch die Organe der Bundesgesetzgebung binden sollen, dürfen nur von der Bundesregierung mit Genehmigung des Nationalrates abgeschlossen werden, wobei Artikel 50 Absatz 3 auf solche Beschlüsse des Nationalrates sinngemäß anzuwenden ist; sie sind im Bundesgesetzblatt kundzumachen.
+(2) Vereinbarungen der Länder untereinander können nur über Angelegenheiten ihres selbständigen Wirkungsbereiches getroffen werden und sind der Bundesregierung unverzüglich zur Kenntnis zu bringen.
+(3) Die Grundsätze des völkerrechtlichen Vertragsrechtes sind auf Vereinbarungen im Sinne des Absatzes 1 anzuwenden. Das gleiche gilt auch für Vereinbarungen im Sinne des Absatzes 2, soweit nicht durch übereinstimmende Verfassungsgesetze der betreffenden Länder anderes bestimmt ist.
 
 ## Art. 16
-<!-- {"label":"Art. 16","id":"NOR12002690","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 16","id":"NOR12007822","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
-Artikel 16. (1) Die Länder sind verpflichtet, Maßnahmen zu treffen, die in ihrem selbständigen Wirkungsbereich zur Durchführung von Staatsverträgen erforderlich werden; kommt ein Land dieser Verpflichtung nicht rechtzeitig nach, so geht die Zuständigkeit zu solchen Maßnahmen, insbesondere auch zur Erlassung der notwendigen Gesetze, auf den Bund über.
+Artikel 16. (1) Die Länder sind verpflichtet, Maßnahmen zu treffen, die in ihrem selbständigen Wirkungsbereich zur Durchführung von Staatsverträgen erforderlich werden; kommt ein Land dieser Verpflichtung nicht rechtzeitig nach, so geht die Zuständigkeit zu solchen Maßnahmen, insbesondere auch zur Erlassung der notwendigen Gesetze, auf den Bund über. Eine gemäß dieser Bestimmung vom Bund getroffene Maßnahme, insbesondere ein solcherart erlassenes Gesetz oder eine solcherart erlassene Verordnung, tritt außer Kraft, sobald das Land die erforderliche Maßnahme getroffen hat.
 (2) Ebenso hat der Bund bei Durchführung von Verträgen mit fremden Staaten das Überwachungsrecht auch in solchen Angelegenheiten, die zum selbständigen Wirkungsbereich der Länder gehören. Hiebei stehen dem Bund die gleichen Rechte gegenüber den Ländern zu wie bei den Angelegenheiten der mittelbaren Bundesverwaltung (Artikel 102).
 
 ## Art. 17
-<!-- {"label":"Art. 17","id":"NOR12002691","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 17","id":"NOR12007823","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
-Artikel 17. (1) Durch die Bestimmungen der Artikel 10 bis 15 über die Zuständigkeit in Gesetzgebung und Vollziehung wird die Stellung des Bundes als Träger von Privatrechten in keiner Weise berührt.
-(2) Der Bund kann in allen diesen Rechtsbeziehungen durch die Landesgesetzgebung niemals ungünstiger gestellt werden als das betreffende Land selbst.
+Artikel 17. Durch die Bestimmungen der Artikel 10 bis 15 über die Zuständigkeit in Gesetzgebung und Vollziehung wird die Stellung des Bundes und der Länder als Träger von Privatrechten in keiner Weise berührt.
 
 ## Art. 18
 <!-- {"label":"Art. 18","id":"NOR12002692","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -204,13 +215,13 @@ Artikel 20. (1) Unter der Leitung der obersten Organe des Bundes und der Länder
 (2) Alle mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betrauten Organe sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse einer Gebietskörperschaft oder der Parteien geboten ist (Amtsverschwiegenheit). Die Amtsverschwiegenheit besteht für die von einem allgemeinen Vertretungskörper bestellten Funktionäre nicht gegenüber diesem Vertretungskörper, wenn er derartige Auskünfte ausdrücklich verlangt.
 
 ## Art. 21
-<!-- {"label":"Art. 21","id":"NOR12006150","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
+<!-- {"label":"Art. 21","id":"NOR12007824","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
-Artikel 21. (1) Das Dienstrecht einschließlich des Besoldungssystems und des Disziplinarrechtes wird für jene Angestellten des Bundes und der Länder, die behördliche Aufgaben zu besorgen haben, nach einheitlichen Grundsätzen durch Bundesgesetz geregelt (Artikel 10 Absatz 1 Ziffer 16 und Artikel 12 Absatz 1 Ziffer 8).
-(2) Die Diensthoheit gegenüber den Angestellten des Bundes wird von den obersten Organen des Bundes, die Diensthoheit gegenüber den Angestellten der Länder von den obersten Organen der Länder ausgeübt. Gegenüber den beim Rechnungshof Angestellten wird die Diensthoheit des Bundes vom Präsidenten des Rechnungshofes ausgeübt.
-(3) Die Bestellung und das Dienstrecht jener Angestellten der Gebietsgemeinden, die behördliche Aufgaben zu vollziehen haben, werden in Zusammenhang mit der Organisation der Verwaltung (Artikel 120) geregelt.
-(4) Die Möglichkeit des Wechsels zwischen dem Dienst beim Bund, den Ländern und den Gemeinden bleibt den öffentlichen Angestellten jederzeit gewahrt. Der Dienstwechsel wird im Einvernehmen der zur Ausübung der Diensthoheit berufenen Stellen vollzogen. Durch Bundesgesetz können besondere Einrichtungen zur Erleichterung des Dienstwechsels geschaffen werden.
-(5) Amtstitel für die Organe des Bundes, der Länder und der Gemeinden können durch Bundesgesetz einheitlich festgesetzt werden. Sie sind gesetzlich geschützt.
+Artikel 21. (1) Den Ländern obliegt die Gesetzgebung und Vollziehung in den Angelegenheiten des Dienstrechtes und des Personalvertretungsrechtes der Bediensteten der Länder, der Gemeinden und der Gemeindeverbände, soweit für alle diese Angelegenheiten im Absatz 2 und Artikel 14 Absatz 2 und Absatz 3 lit. d nicht anderes bestimmt ist. Die in den Angelegenheiten des Dienstrechtes erlassenen Gesetze und Verordnungen der Länder dürfen von den das Dienstrecht regelnden Gesetzen und Verordnungen des Bundes nicht in einem Ausmaß abweichen, daß der gemäß Absatz 4 vorgesehene Wechsel des Dienstes wesentlich behindert wird.
+(2) In den nach Absatz 1 auf dem Gebiete des Dienstvertragsrechtes ergehenden Landesgesetzen dürfen nur Regelungen über die Begründung und Auflösung des Dienstverhältnisses sowie über die sich aus diesem ergebenden Rechte und Pflichten getroffen werden. Den Ländern obliegt die Gesetzgebung und Vollziehung in den Angelegenheiten des Arbeitnehmerschutzes und der Personalvertretung, soweit die Bediensteten (Absatz 1) nicht in Betrieben tätig sind. Soweit nach diesem Absatz nicht die Zuständigkeit der Länder gegeben ist, fallen die genannten Angelegenheiten in die Zuständigkeit des Bundes.
+(3) Die Diensthoheit gegenüber den Bediensteten des Bundes wird von den obersten Organen des Bundes, die Diensthoheit gegenüber den Bediensteten der Länder von den obersten Organen der Länder ausgeübt. Gegenüber den beim Rechnungshof Bediensteten wird die Diensthoheit des Bundes vom Präsidenten des Rechnungshofes ausgeübt.
+(4) Die Möglichkeit des Wechsels zwischen dem Dienst beim Bund, den Ländern, den Gemeinden und Gemeindeverbänden bleibt den öffentlichen Bediensteten jederzeit gewahrt. Der Dienstwechsel wird im Einvernehmen der zur Ausübung der Diensthoheit berufenen Stellen vollzogen. Durch Bundesgesetz können besondere Einrichtungen zur Erleichterung des Dienstwechsels geschaffen werden.
+(5) Amtstitel für die Organe des Bundes, der Länder, der Gemeinden und Gemeindeverbände können durch Bundesgesetz einheitlich festgesetzt werden. Sie sind gesetzlich geschützt.
 
 ## Art. 22
 <!-- {"label":"Art. 22","id":"NOR12002696","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -218,13 +229,13 @@ Artikel 21. (1) Das Dienstrecht einschließlich des Besoldungssystems und des Di
 Artikel 22. Alle Organe des Bundes, der Länder und der Gemeinden sind im Rahmen ihres gesetzmäßigen Wirkungsbereiches zur wechselseitigen Hilfeleistung verpflichtet.
 
 ## Art. 23
-<!-- {"label":"Art. 23","id":"NOR12003775","since":"1949-01-01","amended_by":"BGBl. Nr. 19/1949"} -->
+<!-- {"label":"Art. 23","id":"NOR12007825","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
 Artikel 23. (1) Der Bund, die Länder, die Bezirke, die Gemeinden und die sonstigen Körperschaften und Anstalten des öffentlichen Rechts haften für den Schaden, den die als ihre Organe handelnden Personen in Vollziehung der Gesetze durch ein rechtswidriges Verhalten wem immer schuldhaft zugefügt haben.
 (2) Personen, die als Organe eines im Absatz 1 bezeichneten Rechtsträgers handeln, sind ihm, soweit ihnen Vorsatz oder grobe Fahrlässigkeit zur Last fällt, für den Schaden haftbar, für den der Rechtsträger dem Geschädigten Ersatz geleistet hat.
 (3) Personen, die als Organe eines im Absatz 1 bezeichneten Rechtsträgers handeln, haften für den Schaden, den sie in Vollziehung der Gesetze dem Rechtsträger durch ein rechtswidriges Verhalten unmittelbar zugefügt haben.
 (4) Die näheren Bestimmungen zu den Absätzen 1 bis 3 werden durch Bundesgesetz getroffen.
-(5) Ein Bundesgesetz kann auch bestimmen, inwieweit auf dem Gebiete des Post-, Telegraphen- und Fernsprechwesens von den in den Absätzen 1 bis 3 festgelegten Grundsätzen abweichende Sonderbestimmungen gelten.
+(5) Ein Bundesgesetz kann auch bestimmen, inwieweit auf dem Gebiete des Post- und Fernmeldewesens von den in den Absätzen 1 bis 3 festgelegten Grundsätzen abweichende Sonderbestimmungen gelten.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12002698","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
@@ -274,13 +285,13 @@ Artikel 29. (1) Der Bundespräsident kann den Nationalrat auflösen, er darf die
 (3) Nach einer gemäß Absatz 2 erfolgten Auflösung sowie nach Ablauf der Zeit, für die der Nationalrat gewählt ist, dauert die Gesetzgebungsperiode bis zum Tag, an dem der neugewählte Nationalrat zusammentritt.
 
 ## Art. 30
-<!-- {"label":"Art. 30","id":"NOR12007697","since":"1973-08-10","amended_by":"BGBl. Nr. 391/1973"} -->
+<!-- {"label":"Art. 30","id":"NOR12007826","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
 Artikel 30. (1) Der Nationalrat wählt aus seiner Mitte den Präsidenten, den zweiten und dritten Präsidenten.
 (2) Die Geschäfte des Nationalrates werden auf Grund eines besonderen Bundesgesetzes geführt. Das Bundesgesetz, betreffend die Geschäftsordnung des Nationalrates, kann nur bei Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
 (3) Zur Besorgung der parlamentarischen Hilfsdienste und der Verwaltungsangelegenheiten im Bereich der Organe der Gesetzgebung des Bundes ist die Parlamentsdirektion berufen, die dem Präsidenten des Nationalrates untersteht. Für den Bereich des Bundesrates ist die innere Organisation der Parlamentsdirektion im Einvernehmen mit dem Vorsitzenden des Bundesrates zu regeln, dem bei Besorgung der auf Grund dieses Gesetzes dem Bundesrat übertragenen Aufgaben auch das Weisungsrecht zukommmt.
-(4) Die Ernennung der Angestellten der Parlamentsdirektion steht dem Präsidenten des Nationalrates zu. Ihm kommen auch alle übrigen Befugnisse in Personalangelegenheiten dieser Angestellten zu; er ist insoweit oberstes Verwaltungsorgan und übt diese Befugnisse allein aus.
-(5) Der Präsident des Nationalrates kann den parlamentarischen Klubs zur Erfüllung parlamentarischer Aufgaben Angestellte der Parlamentsdirektion zur Dienstleistung zuweisen.
+(4) Die Ernennung der Bediensteten der Parlamentsdirektion steht dem Präsidenten des Nationalrates zu. Ihm kommen auch alle übrigen Befugnisse in Personalangelegenheiten dieser Bediensteten zu; er ist insoweit oberstes Verwaltungsorgan und übt diese Befugnisse allein aus.
+(5) Der Präsident des Nationalrates kann den parlamentarischen Klubs zur Erfüllung parlamentarischer Aufgaben Bedienstete der Parlamentsdirektion zur Dienstleistung zuweisen.
 
 ## Art. 31
 <!-- {"label":"Art. 31","id":"NOR12002705","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -436,9 +447,9 @@ Artikel 53. (1) Der Nationalrat kann durch Beschluß Untersuchungsausschüsse ei
 (3) Das Verfahren der Untersuchungsausschüsse wird durch das Gesetz über die Geschäftsordnung des Nationalrates geregelt.
 
 ## Art. 54
-<!-- {"label":"Art. 54","id":"NOR12002728","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 54","id":"NOR12007827","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
-Artikel 54. Der Nationalrat wirkt an der Festsetzung von Eisenbahntarifen, Post-, Telegraphen- und Fernsprechgebühren und Preisen der Monopolgegenstände sowie von Bezügen der in Betrieben des Bundes ständig beschäftigten Personen mit. Diese Mitwirkung wird durch Bundesverfassungsgesetz geregelt.
+Artikel 54. Der Nationalrat wirkt an der Festsetzung von Eisenbahntarifen, Post- und Fernmeldegebühren und Preisen der Monopolgegenstände sowie von Bezügen der in Betrieben des Bundes ständig beschäftigten Personen mit. Diese Mitwirkung wird durch Bundesverfassungsgesetz geregelt.
 
 ## Art. 55
 <!-- {"label":"Art. 55","id":"NOR12002729","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -467,10 +478,10 @@ Artikel 57. (1) Die Mitglieder des Nationalrates können wegen der in Ausübung 
 Artikel 58. Die Mitglieder des Bundesrates genießen während der ganzen Dauer ihrer Funktion die Immunität von Mitgliedern des Landtages, der sie entsendet hat.
 
 ## Art. 59
-<!-- {"label":"Art. 59","id":"NOR12002733","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+<!-- {"label":"Art. 59","id":"NOR12007828","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
 Artikel 59. (1) Niemand kann gleichzeitig dem Nationalrat und dem Bundesrat angehören.
-(2) Öffentliche Angestellte, einschließlich der Angehörigen des Bundesheeres, bedürfen zur Ausübung eines Mandates im Nationalrat oder im Bundesrat keines Urlaubes. Bewerben sie sich um Mandate im Nationalrat, ist ihnen die dazu erforderliche freie Zeit zu gewähren. Das Nähere bestimmen die Dienstesvorschriften.
+(2) Öffentliche Bedienstete, einschließlich der Angehörigen des Bundesheeres, bedürfen zur Ausübung eines Mandates im Nationalrat oder im Bundesrat keines Urlaubes. Bewerben sie sich um Mandate im Nationalrat, ist ihnen die dazu erforderliche freie Zeit zu gewähren. Das Nähere bestimmen die Dienstesvorschriften.
 
 ## Art. 60
 <!-- {"label":"Art. 60","id":"NOR12002734","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -512,20 +523,20 @@ Artikel 64. (1) Wenn der Bundespräsident verhindert oder wenn seine Stelle daue
 (2) Im Fall der dauernden Erledigung der Stelle des Bundespräsidenten hat die Bundesregierung sofort die Wahl des neuen Bundespräsidenten anzuordnen und der Bundeskanzler nach erfolgter Wahl die Bundesversammlung unverzüglich zur Angelobung des Bundespräsidenten einzuberufen.
 
 ## Art. 65
-<!-- {"label":"Art. 65","id":"NOR12006364","since":"1964-04-07","amended_by":"BGBl. Nr. 59/1964"} -->
+<!-- {"label":"Art. 65","id":"NOR12007829","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
 Artikel 65. (1) Der Bundespräsident vertritt die Republik nach außen, empfängt und beglaubigt die Gesandten, genehmigt die Bestellung der fremden Konsuln, bestellt die konsularischen Vertreter der Republik im Ausland und schließt die Staatsverträge ab. Er kann anläßlich des Abschlusses eines nicht unter Artikel 50 fallenden Staatsvertrages anordnen, daß dieser Staatsvertrag durch Erlassung von Verordnungen zu erfüllen ist.
 (2) Weiter stehen ihm - außer den ihm nach anderen Bestimmungen dieser Verfassung übertragenen Befugnissen - zu:
-- a) die Ernennung der Bundesangestellten, einschließlich der Offiziere, und der sonstigen Bundesfunktionäre, die Verleihung von Amtstiteln an solche;
+- a) die Ernennung der Bundesbeamten, einschließlich der Offiziere, und der sonstigen Bundesfunktionäre, die Verleihung von Amtstiteln an solche;
 - b) die Schaffung und Verleihung von Berufstiteln;
 - c) für Einzelfälle: die Begnadigung der von den Gerichten rechtskräftig Verurteilten, die Milderung und Umwandlung der von den Gerichten ausgesprochenen Strafen, die Nachsicht von Rechtsfolgen und die Tilgung von Verurteilungen im Gnadenweg, ferner die Niederschlagung des strafgerichtlichen Verfahrens bei den von Amts wegen zu verfolgenden strafbaren Handlungen;
 - d) die Erklärung unehelicher Kinder zu ehelichen auf Ansuchen der Eltern.
 (3) Inwieweit dem Bundespräsidenten außerdem noch Befugnisse hinsichtlich Gewährung von Ehrenrechten, außerordentlichen Zuwendungen, Zulagen und Versorgungsgenüssen, Ernennungs- oder Bestätigungsrechten und sonstigen Befugnissen in Personalangelegenheiten zustehen, bestimmen besondere Gesetze.
 
 ## Art. 66
-<!-- {"label":"Art. 66","id":"NOR12006365","since":"1964-04-07","amended_by":"BGBl. Nr. 59/1964"} -->
+<!-- {"label":"Art. 66","id":"NOR12007830","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
-Artikel 66. (1) Der Bundespräsident kann das ihm zustehende Recht der Ernennung von Bundesangestellten bestimmter Kategorien den zuständigen Mitgliedern der Bundesregierung übertragen.
+Artikel 66. (1) Der Bundespräsident kann das ihm zustehende Recht der Ernennung von Bundesbeamten bestimmter Kategorien den zuständigen Mitgliedern der Bundesregierung übertragen.
 (2) Der Bundespräsident kann zum Abschluß bestimmter Kategorien von Staatsverträgen, die nicht unter die Bestimmung des Artikels 50 fallen, die Bundesregierung oder die zuständigen Mitglieder der Bundesregierung ermächtigen; eine solche Ermächtigung erstreckt sich auch auf die Befugnis zu Anordnungen nach Artikel 65 Absatz 1 zweiter Satz.
 
 ## Art. 67
@@ -742,7 +753,7 @@ Artikel 93. Amnestien wegen gerichtlich strafbarer Handlungen werden durch Bunde
 Artikel 94. Die Justiz ist von der Verwaltung in allen Instanzen getrennt.
 
 ## Art. 95
-<!-- {"label":"Art. 95","id":"NOR12005889","since":"1959-02-21","amended_by":"BGBl. Nr. 37/1959"} -->
+<!-- {"label":"Art. 95","id":"NOR12007831","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
 Viertes Hauptstück.
 Gesetzgebung und Vollziehung der Länder.
@@ -755,7 +766,7 @@ bei Ländern mit einer Bürgerzahl bis zu 500.000: sechsunddreißig,
 bei Ländern mit einer Bürgerzahl bis zu 1,000.000:
 achtundvierzig und
 bei Ländern mit einer Bürgerzahl bis zu 1,500.000: sechsundfünfzig.
-(5) Öffentlichen Angestellten, einschließlich der Angehörigen des Bundesheeres, ist, im Falle sie sich um ein Mandat in einem Landtage bewerben oder zu Abgeordneten eines Landtages gewählt werden, die für die Bewerbung um ein Landtagsmandat oder die Ausübung eines solchen erforderliche freie Zeit zu gewähren. Das Nähere bestimmen die Dienstesvorschriften.
+(5) Öffentlichen Bediensteten, einschließlich der Angehörigen des Bundesheeres, ist, im Falle sie sich um ein Mandat in einem Landtage bewerben oder zu Abgeordneten eines Landtages gewählt werden, die für die Bewerbung um ein Landtagsmandat oder die Ausübung eines solchen erforderliche freie Zeit zu gewähren. Das Nähere bestimmen die Dienstvorschriften.
 
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR12002770","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -764,16 +775,16 @@ Artikel 96. (1) Die Mitglieder des Landtages genießen die gleiche Immunität wi
 (2) Die Bestimmungen der Artikel 32 und 33 gelten auch für die Sitzungen der Landtage und ihrer Ausschüsse.
 
 ## Art. 97
-<!-- {"label":"Art. 97","id":"NOR12002771","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 97","id":"NOR12007832","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
 Artikel 97. (1) Zu einem Landesgesetz ist der Beschluß des Landtages, die Beurkundung und Gegenzeichnung nach den Bestimmungen der Landesverfassung und die Kundmachung durch den Landeshauptmann im Landesgesetzblatt erforderlich.
-(2) Insoweit ein Landesgesetz bei der Vollziehung die Mitwirkung von Bundesorganen vorsieht, muß zu dieser Mitwirkung die Zustimmung der Bundesregierung eingeholt werden. Die Zustimmung gilt als gegeben, wenn die Bundesregierung nicht binnen acht Wochen von dem Tage, an dem der Gesetzesbeschluß beim zuständigen Bundesministerium eingelangt ist, dem Landeshauptmann mitgeteilt hat, daß die Mitwirkung der Bundesorgane verweigert wird. Vor Ablauf dieser Frist darf die Kundmachung des Gesetzesbeschlusses nur erfolgen, wenn die Bundesregierung ausdrücklich zugestimmt hat.
+(2) Insoweit ein Landesgesetz bei der Vollziehung die Mitwirkung von Bundesorganen vorsieht, muß hiezu die Zustimmung der Bundesregierung eingeholt werden. Die Zustimmung gilt als gegeben, wenn die Bundesregierung nicht binnen acht Wochen von dem Tage, an dem der Gesetzesbeschluß beim Bundeskanzleramt eingelangt ist, dem Landeshauptmann mitgeteilt hat, daß die Mitwirkung der Bundesorgane verweigert wird. Vor Ablauf dieser Frist darf die Kundmachung des Gesetzesbeschlusses nur erfolgen, wenn die Bundesregierung ausdrücklich zugestimmt hat.
 
 ## Art. 98
-<!-- {"label":"Art. 98","id":"NOR12002772","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 98","id":"NOR12007833","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
-Artikel 98. (1) Alle Gesetzesbeschlüsse der Landtage sind unmittelbar nach der Beschlußfassung des Landtages vor ihrer Kundmachung vom Landeshauptmann dem zuständigen Bundesministerium bekanntzugeben.
-(2) Wegen Gefährdung von Bundesinteressen kann die Bundesregierung gegen den Gesetzesbeschluß eines Landtages binnen acht Wochen von dem Tag, an dem der Gesetzesbeschluß beim zuständigen Bundesministerium eingelangt ist, einen mit Gründen versehenen Einspruch erheben. In diesem Fall darf der Gesetzesbeschluß nur kundgemacht werden, wenn ihn der Landtag bei Anwesenheit von mindestens der Hälfte der Mitglieder wiederholt.
+Artikel 98. (1) Alle Gesetzesbeschlüsse der Landtage sind unmittelbar nach der Beschlußfassung des Landtages vor ihrer Kundmachung vom Landeshauptmann dem Bundeskanzleramt bekanntzugeben.
+(2) Wegen Gefährdung von Bundesinteressen kann die Bundesregierung gegen den Gesetzesbeschluß eines Landtages binnen acht Wochen von dem Tag, an dem der Gesetzesbeschluß beim Bundeskanzleramt eingelangt ist, einen mit Gründen versehenen Einspruch erheben. In diesem Fall darf der Gesetzesbeschluß nur kundgemacht werden, wenn ihn der Landtag bei Anwesenheit von mindestens der Hälfte der Mitglieder wiederholt.
 (3) Vor Ablauf der Einspruchsfrist ist die Kundmachung nur zulässig, wenn die Bundesregierung ausdrücklich zustimmt.
 (4) Für Gesetzesbeschlüsse der Landtage, die Abgaben zum Gegenstand haben, gelten die Bestimmungen des Finanz-Verfassungsgesetzes.
 
@@ -798,11 +809,11 @@ Artikel 101. (1) Die Vollziehung jedes Landes übt eine vom Landtag zu wählende
 (4) Der Landeshauptmann wird vom Bundespräsidenten, die anderen Mitglieder der Landesregierung werden vom Landeshauptmann vor Antritt des Amtes auf die Bundesverfassung angelobt. Die Beifügung einer religiösen Beteuerung ist zulässig.
 
 ## Art. 102
-<!-- {"label":"Art. 102","id":"NOR12006154","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
+<!-- {"label":"Art. 102","id":"NOR12007834","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
-Artikel 102. (1) Im Bereich der Länder üben die Vollziehung des Bundes, soweit nicht eigene Bundesbehörden bestehen (unmittelbare Bundesverwaltung), der Landeshauptmann und die ihm unterstellten Landesbehörden aus (mittelbare Bundesverwaltung). Soweit in Angelegenheiten, die in mittelbarer Bundesverwaltung besorgt werden, Bundesbehörden, insbesondere Bundespolizeibehörden, mit der Vollziehung betraut sind, unterstehen diese Bundesbehörden in den betreffenden Angelegenheiten dem Landeshauptmann und sind an dessen Weisungen (Artikel 20, Absatz 1) gebunden; ob und inwieweit solche Bundesbehörden mit Akten der Vollziehung betraut werden, bestimmen die nach Artikel 10 ergehenden Bundesgesetze. In den Fällen, in denen die Bundespolizeibehörden in Angelegenheiten des selbständigen Wirkungsbereiches der Länder Vollziehungsakte zu besorgen haben, steht die Befugnis zu Weisungen dem Landeshauptmann zu.
+Artikel 102. (1) Im Bereich der Länder üben die Vollziehung des Bundes, soweit nicht eigene Bundesbehörden bestehen (unmittelbare Bundesverwaltung), der Landeshauptmann und die ihm unterstellten Landesbehörden aus (mittelbare Bundesverwaltung). Soweit in Angelegenheiten, die in mittelbarer Bundesverwaltung besorgt werden, Bundesbehörden, insbesondere Bundespolizeibehörden, mit der Vollziehung betraut sind, unterstehen diese Bundesbehörden in den betreffenden Angelegenheiten dem Landeshauptmann und sind an dessen Weisungen (Artikel 20 Absatz 1) gebunden; ob und inwieweit solche Bundesbehörden mit Akten der Vollziehung betraut werden, bestimmen die Bundesgesetze; sie dürfen, soweit es sich nicht um die Betrauung mit der Vollziehung von im Absatz 2 angeführten Angelegenheiten handelt, nur mit Zustimmung der beteiligten Länder kundgemacht werden.
 (2) Folgende Angelegenheiten können im Rahmen des verfassungsmäßig festgestellten Wirkungsbereiches unmittelbar von Bundesbehörden versehen werden:
-Grenzvermarkung, Waren- und Viehverkehr mit dem Ausland, Zollwesen, Regelung und Überwachung des Eintrittes in das Bundesgebiet und des Austrittes aus ihm, Bundesfinanzen, Monopolwesen, Maß-, Gewichts-, Normen- und Punzierungswesen, technisches Versuchswesen, Justizwesen, Paßwesen, Meldewesen, Waffen-, Munitions- und Sprengmittelwesen sowie Schießwesen, Patentwesen, Schutz von Mustern, Marken und anderen Warenbezeichnungen, Ingenieur- und Ziviltechnikerwesen, Verkehrswesen, Bundesstraßen, Strom- und Schiffahrtspolizei, Post-, Telegraphen- und Fernsprechwesen, Bergwesen, Regulierung und Instandhaltung der Donau, Wildbachverbauung, Bau und Instandhaltung von Wasserstraßen, Vermessungswesen, Arbeiterrecht, Arbeiter- und Angestelltenschutz, Sozialversicherungswesen, Denkmalschutz, Organisation und Führung der Bundespolizei und der Bundesgendarmerie, endlich unter außerordentlichen Verhältnissen dort, wo sich am Tag des Inkrafttretens dieses Bundesverfassungsgesetzes der örtliche Wirkungskreis einer Bundespolizeibehörde nicht mit dem Gebiet eines Bundeslandes deckt: Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, ausgenommen die örtliche Sicherheitspolizei, Pressewesen, Vereins- und Versammlungsangelegenheiten und Fremdenpolizei; militärische Angelegenheiten, Fürsorge für Kriegsteilnehmer und deren Hinterbliebene, Bevölkerungspolitik, soweit sie die Gewährung von Kinderbeihilfen und die Schaffung eines Lastenausgleiches im Interesse der Familie zum Gegenstand hat; Schulwesen sowie Erziehungswesen in den Angelegenheiten der Schüler- und Studentenheime, ausgenommen das land- und forstwirtschaftliche Schulwesen und das land- und forstwirtschaftliche Erziehungswesen in den Angelegenheiten der Schülerheime.
+Grenzvermarkung, Waren- und Viehverkehr mit dem Ausland, Zollwesen, Regelung und Überwachung des Eintrittes in das Bundesgebiet und des Austrittes aus ihm, Bundesfinanzen, Monopolwesen, Maß-, Gewichts-, Normen- und Punzierungswesen, technisches Versuchswesen, Justizwesen, Paßwesen, Meldewesen, Waffen-, Munitions- und Sprengmittelwesen sowie Schießwesen, Patentwesen, Schutz von Mustern, Marken und anderen Warenbezeichnungen, Verkehrswesen, Strom- und Schiffahrtspolizei, Post- und Fernmeldewesen, Bergwesen, Regulierung und Instandhaltung der Donau, Wildbachverbauung, Bau und Instandhaltung von Wasserstraßen, Vermessungswesen, Arbeitsrecht, Sozialversicherungswesen, Denkmalschutz, Organisation und Führung der Bundespolizei und der Bundesgendarmerie, endlich unter außerordentlichen Verhältnissen dort, wo sich am Tag des Inkrafttretens dieses Bundesverfassungsgesetzes der örtliche Wirkungskreis einer Bundespolizeibehörde nicht mit dem Gebiet eines Bundeslandes deckt: Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, ausgenommen die örtliche Sicherheitspolizei, Pressewesen, Vereins- und Versammlungsangelegenheiten und Fremdenpolizei; militärische Angelegenheiten, Fürsorge für Kriegsteilnehmer und deren Hinterbliebene, Bevölkerungspolitik, soweit sie die Gewährung von Kinderbeihilfen und die Schaffung eines Lastenausgleiches im Interesse der Familie zum Gegenstand hat; Schulwesen sowie Erziehungswesen in den Angelegenheiten der Schüler- und Studentenheime, ausgenommen das land- und forstwirtschaftliche Schulwesen und das land- und forstwirtschaftliche Erziehungswesen in den Angelegenheiten der Schülerheime.
 (3) Dem Bund bleibt es vorbehalten, auch in den im Absatz 2 aufgezählten Angelegenheiten den Landeshauptmann mit der Vollziehung des Bundes zu beauftragen.
 (4) Die Errichtung von eigenen Bundesbehörden für andere als die im Absatz 2 bezeichneten Angelegenheiten kann nur mit Zustimmung der beteiligten Länder erfolgen.
 (5) Im örtlichen Wirkungsbereich einer Bundespolizeibehörde, der eine Bundessicherheitswache beigegeben ist, darf von einer anderen Gebietskörperschaft ein Wachkörper nicht aufgestellt und unterhalten werden. Die Auflösung von Wachkörpern, deren Errichtung oder Beibehaltung im Widerspruch mit dieser Bestimmung steht, fällt in die Vollziehung des Bundes.
@@ -810,12 +821,12 @@ Grenzvermarkung, Waren- und Viehverkehr mit dem Ausland, Zollwesen, Regelung und
 (7) Ergibt sich in einzelnen Gemeinden die Notwendigkeit, wegen Gefährdung der öffentlichen Ruhe und Ordnung besondere Maßnahmen zu treffen, so kann der zuständige Bundesminister mit diesen Maßnahmen für die Dauer der Gefährdung eigene Bundesorgane betrauen.
 
 ## Art. 103
-<!-- {"label":"Art. 103","id":"NOR12002778","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 103","id":"NOR12007835","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
 Artikel 103. (1) In den Angelegenheiten der mittelbaren Bundesverwaltung ist der Landeshauptmann an die Weisungen der Bundesregierung sowie der einzelnen Bundesminister gebunden (Artikel 20) und verpflichtet, um die Durchführung solcher Weisungen zu bewirken, auch die ihm in seiner Eigenschaft als Organ des selbständigen Wirkungsbereiches des Landes zu Gebote stehenden Mittel anzuwenden.
 (2) Die Landesregierung kann bei Aufstellung ihrer Geschäftsordnung beschließen, daß einzelne Gruppen von Angelegenheiten der mittelbaren Bundesverwaltung wegen ihres sachlichen Zusammenhanges mit Angelegenheiten des selbständigen Wirkungsbereiches des Landes im Namen des Landeshauptmannes von Mitgliedern der Landesregierung zu führen sind. In diesen Angelegenheiten sind die betreffenden Mitglieder der Landesregierung an die Weisungen des Landeshauptmannes ebenso gebunden (Artikel 20) wie dieser an die Weisungen der Bundesregierung oder der einzelnen Bundesminister.
 (3) Nach Absatz 1 ergehende Weisungen der Bundesregierung oder der einzelnen Bundesminister sind auch in Fällen des Absatzes 2 an den Landeshauptmann zu richten. Dieser ist, wenn er die bezügliche Angelegenheit der mittelbaren Bundesverwaltung nicht selbst führt, unter seiner Verantwortlichkeit (Artikel 142, Absatz 2, lit. d) verpflichtet, die Weisung an das in Betracht kommende Mitglied der Landesregierung unverzüglich und unverändert auf schriftlichem Wege weiterzugeben und ihre Durchführung zu überwachen. Wird die Weisung nicht befolgt, trotzdem der Landeshauptmann die erforderlichen Vorkehrungen getroffen hat, so ist auch das betreffende Mitglied ver (Anm.: richtig: der) Landesregierung gemäß Artikel 142 der Bundesregierung verantwortlich.
-(4) Der administrative Instanzenzug in den Angelegenheiten der mittelbaren Bundesverwaltung geht, wenn nicht durch Bundesgesetz ausdrücklich anderes bestimmt ist, bis zu den zuständigen Bundesministern.
+(4) In den Angelegenheiten der mittelbaren Bundesverwaltung endet der administrative Instanzenzug, sofern der Landeshauptmann als Rechtsmittelbehörde zu entscheiden hat und nicht durch Bundesgesetz ausnahmsweise auf Grund der Bedeutung der Angelegenheit ausdrücklich anderes bestimmt ist, beim Landeshauptmann; steht die Entscheidung in erster Instanz dem Landeshauptmann zu, so geht der Instanzenzug in den Angelegenheiten der mittelbaren Bundesverwaltung, wenn nicht bundesgesetzlich anderes bestimmt ist, bis zum zuständigen Bundesminister.
 
 ## Art. 104
 <!-- {"label":"Art. 104","id":"NOR12002779","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -836,9 +847,9 @@ Artikel 105. (1) Der Landeshauptmann vertritt das Land. Er trägt in den Angeleg
 Artikel 106. Zur Leitung des inneren Dienstes des Amtes der Landesregierung wird ein rechtskundiger Verwaltungsbeamter als Landesamtsdirektor bestellt. Er ist auch in den Angelegenheiten der mittelbaren Bundesverwaltung das Hilfsorgan des Landeshauptmannes.
 
 ## Art. 107
-<!-- {"label":"Art. 107","id":"NOR12002782","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 107","id":"NOR12007836","since":"1975-01-01"} -->
 
-Artikel 107. Vereinbarungen der Länder untereinander können nur über Angelegenheiten ihres selbständigen Wirkungsbereiches getroffen werden und sind der Bundesregierung unverzüglich zur Kenntnis zu bringen.
+Artikel 107. (Anm.: Aufgehoben durch Art. I Z 33 BVG, BGBl. Nr. 444/1974)
 
 ## Art. 108
 <!-- {"label":"Art. 108","id":"NOR12002783","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -848,9 +859,9 @@ Artikel 108. (1) Für die Bundeshauptstadt Wien als Land hat der Gemeinderat auc
 (2) Die Zahl der Mitglieder des Gemeinderates darf einhundert nicht übersteigen.
 
 ## Art. 109
-<!-- {"label":"Art. 109","id":"NOR12002784","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 109","id":"NOR12007837","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
-Artikel 109. Für den Bereich der mittelbaren Bundesverwaltung im Land Wien werden die Geschäfte der Bezirks- und der Landesinstanz vom Bürgermeister als Landeshauptmann und dem ihm unterstellten Magistrat in einer Instanz geführt. Der Instanzenzug geht in allen Fällen, in denen nicht ein Rechtsmittel gegen den Bescheid der Bezirksinstanz ausgeschlossen ist, vom Bürgermeister als Landeshauptmann an den zuständigen Bundesminister; bundesgesetzlich sonst allgemein vorgesehene Abkürzungen des Instanzenzuges (Artikel 103, Absatz 4) finden keine Anwendung. Diese Bestimmungen gelten nicht, soweit Bundesbehörden in Angelegenheiten der mittelbaren Bundesverwaltung mit der Vollziehung betraut sind (Artikel 102, Absatz 1, zweiter und dritter Satz).
+Artikel 109. In den Angelegenheiten der mittelbaren Bundesverwaltung geht der Instanzenzug, soweit ein solcher nicht durch Bundesgesetz ausgeschlossen ist, im Lande Wien vom Magistrat als Bezirksverwaltungsbehörde oder, soweit in erster Instanz Bundesbehörden mit der Vollziehung betraut sind (Artikel 102 Absatz 1 zweiter Satz), von diesen an den Bürgermeister als Landeshauptmann; im übrigen gilt Artikel 103 Absatz 4.
 
 ## Art. 110
 <!-- {"label":"Art. 110","id":"NOR12002785","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -948,10 +959,9 @@ Artikel 119a.
 (10) Die Bestimmungen dieses Artikels sind auf die Aufsicht über Gemeindeverbände, soweit diese Angelegenheiten des eigenen Wirkungsbereiches der Gemeinde besorgen (Artikel 116 Absatz 4), entsprechend anzuwenden.
 
 ## Art. 120
-<!-- {"label":"Art. 120","id":"NOR12006165","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
+<!-- {"label":"Art. 120","id":"NOR12007838","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
-Artikel 120.
-Die Zusammenfassung von Ortsgemeinden zu Gebietsgemeinden, deren Einrichtung nach dem Muster der Selbstverwaltung und die Festsetzung der weiteren Grundsätze für die Organisation der allgemeinen staatlichen Verwaltung in den Ländern ist Sache der Bundesverfassungsgesetzgebung; die Ausführung obliegt den Landesgesetzgebungen.
+Artikel 120. Die Zusammenfassung von Ortsgemeinden zu Gebietsgemeinden, deren Einrichtung nach dem Muster der Selbstverwaltung sowie die Festsetzung weiterer Grundsätze für die Organisation der allgemeinen staatlichen Verwaltung in den Ländern ist Sache der Bundesverfassungsgesetzgebung; die Ausführung obliegt der Landesgesetzgebung. Die Regelung der Zuständigkeit in Angelegenheiten des Dienstrechtes und des Personalvertretungsrechtes der Bediensteten der Gebietsgemeinden ist Sache der Bundesverfassungsgesetzgebung.
 
 ## Art. 121
 <!-- {"label":"Art. 121","id":"NOR12006075","since":"1961-07-01","amended_by":"BGBl. Nr. 155/1961"} -->
@@ -1063,11 +1073,12 @@ Artikel 130. (1) Der Verwaltungsgerichtshof erkennt über Beschwerden, womit Rec
 (2) Rechtswidrigkeit liegt nicht vor, soweit die Gesetzgebung von einer bindenden Regelung des Verhaltens der Verwaltungsbehörde absieht und die Bestimmung dieses Verhaltens der Behörde selbst überläßt, die Behörde aber von diesem freien Ermessen im Sinne des Gesetzes Gebrauch gemacht hat.
 
 ## Art. 131
-<!-- {"label":"Art. 131","id":"NOR12006235","since":"1962-07-18","amended_by":"BGBl. Nr. 215/1962"} -->
+<!-- {"label":"Art. 131","id":"NOR12007994","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
 Artikel 131. (1) Gegen den Bescheid einer Verwaltungsbehörde kann wegen Rechtswidrigkeit Beschwerde erheben:
 - 1. wer durch den Bescheid in seinen Rechten verletzt zu sein behauptet, nach Erschöpfung des Instanzenzuges;
-- 2. in den Angelegenheiten der Artikel 11 und 12 und 14 Abs. 2 und 3 sowie in jenen Angelegenheiten, in denen dem Bescheid eines Landes- oder Bezirksschulrates ein kollegialer Beschluß zugrunde liegt, der zuständige Bundesminister, soweit die Parteien den Bescheid im Instanzenzug nicht mehr anfechten können.
+- 2. in den Angelegenheiten der Artikel 11 und 12 und 14 Abs. 2 und 3 sowie in jenen Angelegenheiten, in denen dem Bescheid eines Landes- oder Bezirksschulrates ein kollegialer Beschluß zugrunde liegt, der zuständige Bundesminister, soweit die Parteien den Bescheid im Instanzenzug nicht mehr anfechten können;
+- 3. in den Angelegenheiten des Artikels 15 Absatz 5 erster Satz die zuständige Landesregierung gegen Bescheide des zuständigen Bundesministers.
 (2) Unter welchen Voraussetzungen auch in anderen als den in Abs. (1) angeführten Fällen Beschwerden gegen Bescheide von Verwaltungsbehörden wegen Rechtswidrigkeit zulässig sind, wird in den die einzelnen Gebiete der Verwaltung regelnden Bundes- oder Landesgesetzen bestimmt.
 
 ## Art. 132
@@ -1076,11 +1087,11 @@ Artikel 131. (1) Gegen den Bescheid einer Verwaltungsbehörde kann wegen Rechtsw
 Artikel 132. Beschwerde wegen Verletzung der Entscheidungspflicht kann erheben, wer im Verwaltungsverfahren als Partei zur Geltendmachung der Entscheidungspflicht berechtigt war.
 
 ## Art. 133
-<!-- {"label":"Art. 133","id":"NOR12003568","since":"1946-12-25","amended_by":"BGBl. Nr. 211/1946"} -->
+<!-- {"label":"Art. 133","id":"NOR12007995","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
 Artikel 133. Ausgeschlossen von der Zuständigkeit des Verwaltungsgerichtshofes sind:
 - 1. die Angelegenheiten, die zur Zuständigkeit des Verfassungsgerichtshofes gehören;
-- 2. die Disziplinarangelegenheiten der Angestellten des Bundes, der Länder, der Bezirke und der Gemeinden;
+- 2. (Anm.: Aufgehoben durch Art. I Z 37 BVG, BGBl. Nr. 444/1974.)
 - 3. die Angelegenheiten des Patentwesens;
 - 4. die Angelegenheiten, über die in oberster Instanz die Entscheidung einer Kollegialbehörde zusteht, wenn nach dem die Einrichtung dieser Behörde regelnden Bundes- oder Landesgesetz unter den Mitgliedern sich wenigstens ein Richter befindet, auch die übrigen Mitglieder in Ausübung dieses Amtes an keine Weisungen gebunden sind, die Bescheide der Behörde nicht der Aufhebung oder Abänderung im Verwaltungsweg unterliegen und nicht, ungeachtet des Zutreffens dieser Bedingungen, die Anrufung des Verwaltungsgerichtshofes ausdrücklich für zulässig erklärt ist.
 
@@ -1113,13 +1124,19 @@ B. Verfassungsgerichtshof
 Artikel 137. Der Verfassungsgerichtshof erkennt über vermögensrechtliche Ansprüche an den Bund, die Länder, die Bezirke, die Gemeinden und Gemeindeverbände, die weder im ordentlichen Rechtsweg auszutragen, noch durch Bescheid einer Verwaltungsbehörde zu erledigen sind.
 
 ## Art. 138
-<!-- {"label":"Art. 138","id":"NOR12002817","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 138","id":"NOR12007983","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
 
 Artikel 138. (1) Der Verfassungsgerichtshof erkennt ferner über Kompetenzkonflikte
 - a) zwischen Gerichten und Verwaltungsbehörden;
 - b) zwischen dem Verwaltungsgerichtshof und allen anderen Gerichten, insbesondere auch zwischen dem Verwaltungsgerichtshof und dem Verfassungsgerichtshof selbst, sowie zwischen den ordentlichen Gerichten und anderen Gerichten;
 - c) zwischen den Ländern untereinander sowie zwischen einem Land und dem Bund.
-(2) Der Verfassungsgerichtshof stellt weiters auf Antrag der Bundesregierung oder einer Landesregierung fest, ob ein Akt der Gesetzgebung oder Vollziehung gemäß Artikel 10 bis 15 in die Zuständigkeit des Bundes oder der Länder fällt.
+(2) Der Verfassungsgerichtshof stellt weiters auf Antrag der Bundesregierung oder einer Landesregierung fest, ob ein Akt der Gesetzgebung oder Vollziehung in die Zuständigkeit des Bundes oder der Länder fällt.
+
+## Art. 138a
+<!-- {"label":"Art. 138a","id":"NOR12007984","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
+
+Artikel 138a. (1) Auf Antrag der Bundesregierung oder einer beteiligten Landesregierung stellt der Verfassungsgerichtshof fest, ob eine Vereinbarung im Sinne des Artikels 15a Absatz 1 vorliegt und ob von einem Land oder dem Bund die aus einer solchen Vereinbarung folgenden Verpflichtungen, soweit es sich nicht um vermögensrechtliche Ansprüche handelt, erfüllt worden sind.
+(2) Wenn es in einer Vereinbarung im Sinne des Artikels 15a Absatz 2 vorgesehen ist, stellt der Verfassungsgerichtshof ferner auf Antrag einer beteiligten Landesregierung fest, ob eine solche Vereinbarung vorliegt und ob die aus einer solchen Vereinbarung folgenden Verpflichtungen, soweit es sich nicht um vermögensrechtliche Ansprüche handelt, erfüllt worden sind.
 
 ## Art. 139
 <!-- {"label":"Art. 139","id":"NOR12006233","since":"1962-07-21","amended_by":"BGBl. Nr. 205/1962"} -->
