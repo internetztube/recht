@@ -362,15 +362,15 @@ Rückgriff mangels Annahme und mangels Zahlung.
 - 3. wenn über das Vermögen des Ausstellers eines Wechsels, dessen Vorlegung zur Annahme untersagt ist, der Konkurs oder das Ausgleichsverfahren eröffnet oder über dessen Geschäftsführung die Aufsicht angeordnet worden ist.
 
 ## Art. 44
-<!-- {"label":"Art. 44","id":"NOR12025856","since":"1955-05-01"} -->
+<!-- {"label":"Art. 44","id":"NOR12035604","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
 
-Artikel 44.
+**Artikel44.**
 (1) Die Verweigerung der Annahme oder der Zahlung muß durch eine öffentliche Urkunde (Protest mangels Annahme oder mangels Zahlung) festgestellt werden.
-(2) Der Protest mangels Annahme muß innerhalb der Frist erhoben werden, die für die Vorlegung zur Annahme gilt. Ist im Fall des Art. 24 Abs. 1 der Wechsel am letzten Tag der Frist zum ersten Mal vorgelegt worden, so kann der Protest noch am folgenden Tag erhoben werden.
+(2) Der Protest mangels Annahme muß innerhalb der Frist erhoben werden, die für die Vorlegung zur Annahme gilt. Ist im Fall des Art.24 Abs.1 der Wechsel am letzten Tag der Frist zum ersten Mal vorgelegt worden, so kann der Protest noch am folgenden Tag erhoben werden.
 (3) Der Protest mangels Zahlung muß bei einem Wechsel, der an einem bestimmten Tag oder bestimmte Zeit nach der Ausstellung oder nach Sicht zahlbar ist, an einem der beiden auf den Zahlungstag folgenden Werktage erhoben werden. Bei einem Sichtwechsel muß der Protest mangels Zahlung in den gleichen Fristen erhoben werden, wie sie im vorhergehenden Absatz für den Protest mangels Annahme vorgesehen sind.
 (4) Ist Protest mangels Annahme erhoben worden, so bedarf es weder der Vorlegung zur Zahlung noch des Protestes mangels Zahlung.
 (5) Hat der Bezogene, gleichviel ob er den Wechsel angenommen hat oder nicht, seine Zahlungen eingestellt oder ist eine Zwangsvollstreckung in sein Vermögen fruchtlos verlaufen, so kann der Inhaber nur Rückgriff nehmen, nachdem der Wechsel dem Bezogenen zur Zahlung vorgelegt und Protest erhoben worden ist.
-(6) Ist über das Vermögen des Bezogenen, gleichviel ob er den Wechsel angenommen hat oder nicht, oder über das Vermögen des Ausstellers eines Wechsels, dessen Vorlegung zur Annahme untersagt ist, der Konkurs oder das Ausgleichsverfahren eröffnet oder die Geschäftsaufsicht angeordnet worden, so genügt es zur Ausübung des Rückgriffsrechts, daß der gerichtliche Beschluß über die Eröffnung des Konkurses oder des Ausgleichsverfahrens oder über die Anordnung der Geschäftsaufsicht vorgelegt wird. Die Vorlegung der Bekanntmachung des gerichtlichen Beschlusses im Zentralblatt für die Eintragungen in das Handelsregister der Republik Österreich oder in der zu amtlichen Kundmachungen bestimmten Zeitung ist der Vorlegung des gerichtlichen Beschlusses gleichzuhalten.
+(6) Ist über das Vermögen des Bezogenen, gleichviel ob er den Wechsel angenommen hat oder nicht, oder über das Vermögen des Ausstellers eines Wechsels, dessen Vorlegung zur Annahme untersagt ist, der Konkurs oder das Ausgleichsverfahren eröffnet oder die Geschäftsaufsicht angeordnet worden, so genügt es zur Ausübung des Rückgriffsrechts, daß der gerichtliche Beschluß über die Eröffnung des Konkurses oder des Ausgleichsverfahrens oder über die Anordnung der Geschäftsaufsicht vorgelegt wird. Die Vorlegung der Bekanntmachung des gerichtlichen Beschlusses im Zentralblatt für die Eintragungen in das Firmenbuch der Republik Österreich oder in der zu amtlichen Kundmachungen bestimmten Zeitung ist der Vorlegung des gerichtlichen Beschlusses gleichzuhalten.
 
 ## Art. 45
 <!-- {"label":"Art. 45","id":"NOR12025857","since":"1955-05-01"} -->
