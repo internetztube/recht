@@ -282,9 +282,9 @@ language_status: "official"
 (2) Die Bestimmungen des § 40 sind sinngemäß anzuwenden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40220806","since":"1947-04-19"} -->
+<!-- {"label":"§ 44","id":"NOR12003621","since":"1948-09-07","amended_by":"BGBl. Nr. 182/1948"} -->
 
-§ 44. (1) Die Mitglieder der Einspruchskommissionen und der Beschwerdekommission beim Bundesministerium für Inneres sind in Ausübung ihres Amtes selbständig und unabhängig.
+§ 44. (Anm.: Abs. 1 aufgehoben durch VfGH BGBl. Nr. 182/1948)
 (2) Ihre Tätigkeit ist ehrenamtlich.
 
 ## § 45
