@@ -13,7 +13,7 @@ language_status: "official"
 # Bundesministeriengesetz 1986
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12011927","since":"1987-04-01","amended_by":"BGBl. Nr. 78/1987"} -->
+<!-- {"label":"§ 1","id":"NOR12013425","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
 
 Abschnitt I
 Zahl der Bundesministerien
@@ -23,14 +23,15 @@ Zahl der Bundesministerien
 - 3. das Bundesministerium für wirtschaftliche Angelegenheiten,
 - 4. das Bundesministerium für Arbeit und Soziales,
 - 5. das Bundesministerium für Finanzen,
-- 6. das Bundesministerium für Inneres,
-- 7. das Bundesministerium für Justiz,
-- 8. das Bundesministerium für Landesverteidigung,
-- 9. das Bundesministerium für Land- und Forstwirtschaft,
-- 10. das Bundesministerium für Umwelt, Jugend und Familie,
-- 11. das Bundesministerium für Unterricht, Kunst und Sport,
-- 12. das Bundesministerium für öffentliche Wirtschaft und Verkehr,
-- 13. das Bundesministerium für Wissenschaft und Forschung.
+- 6. das Bundesministerium für Gesundheit, Sport und Konsumentenschutz,
+- 7. das Bundesministerium für Inneres,
+- 8. das Bundesministerium für Justiz,
+- 9. das Bundesministerium für Landesverteidigung,
+- 10. das Bundesministerium für Land- und Forstwirtschaft,
+- 11. das Bundesministerium für Umwelt, Jugend und Familie,
+- 12. das Bundesministerium für Unterricht und Kunst,
+- 13. das Bundesministerium für öffentliche Wirtschaft und Verkehr,
+- 14. das Bundesministerium für Wissenschaft und Forschung.
 (2) Soweit der Bundespräsident mit Entschließung gemäß Art. 77 Abs. 3 B-VG die sachliche Leitung bestimmter, zum Wirkungsbereich des Bundeskanzleramtes gehörender Angelegenheiten einem eigenen Bundesminister überträgt, führt dieser einen auf die ihm übertragenen Angelegenheiten hinweisenden Titel.
 
 ## § 2
@@ -246,60 +247,78 @@ Schlußbestimmungen
 § 18. Mit der Vollziehung dieses Bundesgesetzes ist, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, die Bundesregierung betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160029","since":"1987-04-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12160060","since":"1991-02-01"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 78/1987, zu Teil 2 lit. A und J der Anlage, BGBl. Nr. 76/1986)**
-(1) Die bisher dem Planstellenbereich des Bundesministeriums für Gesundheit und Umweltschutz angehörenden Bediensteten werden im Verhältnis 8 : 1 in die Planstellenbereiche des Bundeskanzleramtes und des Bundesministeriums für Umwelt, Jugend und Familie übernommen.
-(2) Der Bundeskanzler hat im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie nach Anhörung der Zentralausschüsse im Bundeskanzleramt und im Bundesministerium für Umwelt, Jugend und Familie mit Bescheid festzustellen, welche der davon betroffenen Beamten in den Planstellenbereich des Bundeskanzleramtes übernommen werden. Dabei sind zunächst jene Beamten zu übernehmen, die ausschließlich oder überwiegend mit Angelegenheiten befaßt waren, die nunmehr in den Wirkungsbereich des Bundeskanzleramtes fallen. Im übrigen sind Beamte zu übernehmen, die in erheblichem Maße mit solchen Angelegenheiten befaßt waren.
-(3) Abs. 2 gilt für Vertragsbedienstete mit der Maßgabe, daß an die Stelle des Bescheides eine Dienstgebererklärung tritt.
-(4) Alle übrigen Bediensteten werden durch Bescheid oder Dienstgebererklärung des Bundeskanzlers im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie dem Planstellenbereich des Bundesministeriums für Umwelt, Jugend und Familie zugewiesen.
-(5) Für die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits im Ruhestand befindlichen ehemaligen Angehörigen des Bundesministeriums für Gesundheit und Umweltschutz sind die der Dienstbehörde zukommenden Obliegenheiten weiterhin vom Bundesminister für soziale Verwaltung zu besorgen.
+**(Anm.: aus BGBl. Nr. 45/1991, zu den Abschnitten A und F der Anlage zu § 2, BGBl. Nr. 76/1986)**
+Die bisher dem Planstellenbereich Bundeskanzleramt Gesundheitswesen angehörenden Bediensteten gelten als in den Planstellenbereich des Bundesministeriums für Gesundheit, Sport und Konsumentenschutz übernommen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12160030","since":"1987-04-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12160061","since":"1991-02-01"} -->
 
 **Artikel III**
-**(Anm.: aus BGBl. Nr. 78/1987, zu Teil 2 lit. A und D der Anlage, BGBl. Nr. 76/1986)**
-(1) Die bisher dem Planstellenbereich des Bundesministeriums für soziale Verwaltung angehörenden Bediensteten sind dem Bundesministerium für Arbeit und Soziales und dem Bundeskanzleramt im Verhältnis 20 : 1 zuzuweisen.
-(2) Hiezu hat der Bundesminister für Arbeit und Soziales nach Anhörung des Zentralausschusses im Bundesministerium für Arbeit und Soziales mit Bescheid festzustellen, welche der in Organisationseinheiten, die sowohl für das Bundesministerium für soziale Verwaltung als auch für das Bundesministerium für Gesundheit und Umweltschutz zuständig waren, tätigen Beamten dem Planstellenbereich des Bundeskanzleramtes zuzuweisen sind. Dabei sind zunächst dem Bundeskanzleramt jene Beamten zuzuweisen, die ausschließlich oder überwiegend mit Angelegenheiten befaßt waren, die nunmehr in den Wirkungsbereich des Bundeskanzleramtes fallen; im übrigen jene Beamte, die in erheblichem Maße mit solchen Angelegenheiten befaßt waren. Die übrigen Beamten verbleiben im Planstellenbereich des Bundesministeriums für Arbeit und Soziales.
+**(Anm.: aus BGBl. Nr. 45/1991, zu den Abschnitten A und F der Anlage zu § 2, BGBl. Nr. 76/1986)**
+(1) Die bisher dem Planstellenbereich Bundeskanzleramt Zentralleitung angehörenden Bediensteten, die ausschließlich oder überwiegend mit Aufgaben betraut waren, die nunmehr in den Wirkungsbereich des Bundesministeriums für Gesundheit, Sport und Konsumentenschutz fallen, werden in den Planstellenbereich des Bundesministeriums für Gesundheit, Sport und Konsumentenschutz übernommen. Die für die Besorgung dieser Aufgaben bisher vorgesehenen Planstellen gehen in den Planstellenbereich des Bundesministeriums für Gesundheit, Sport und Konsumentenschutz über.
+(2) Hiezu hat der Bundeskanzler nach Anhörung des Zentralausschusses für die sonstigen Bediensteten des Ressorts mit Bescheid festzustellen, welche Beamten diesem Planstellenbereich zuzuweisen sind. Dabei sind dem Bundesministerium für Gesundheit, Sport und Konsumentenschutz zunächst jene Beamten zuzuweisen, die ausschließlich oder überwiegend mit Angelegenheiten befaßt waren, die nunmehr in den Wirkungsbereich des Bundesministeriums für Gesundheit, Sport und Konsumentenschutz fallen.
 (3) Abs. 2 gilt für Vertragsbedienstete mit der Maßgabe, daß an die Stelle des Bescheides eine Dienstgebererklärung tritt.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12160031","since":"1987-04-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12160062","since":"1991-02-01"} -->
 
 **Artikel IV**
-**(Anm.: aus BGBl. Nr. 78/1987, zu Teil 2 lit. C und M der Anlage, BGBl. Nr. 76/1986)**
-(1) Die bisher dem Planstellenbereich des Bundesministeriums für Bauten und Technik angehörenden Bediensteten gelten grundsätzlich als in den Planstellenbereich des Bundesministeriums für wirtschaftliche Angelegenheiten übernommen.
-(2) Soweit aber auf Grund dieses Bundesgesetzes vom bisherigen Bundesministerium für Bauten und Technik zu besorgende Angelegenheiten auf das Bundesministerium für Wissenschaft und Forschung übergehen, werden die bisher dem Planstellenbereich des Bundesministeriums für Bauten und Technik angehörenden Bediensteten, die ausschließlich oder überwiegend mit diesen Angelegenheiten betraut sind, in den Planstellenbereich des Bundesministeriums für Wissenschaft und Forschung übernommen.
-(3) Der Bundesminister für wirtschaftliche Angelegenheiten hat nach Anhörung des in diesem Bundesministerium eingerichteten Zentralausschusses mit Bescheid festzustellen, welche Beamten ausschließlich oder überwiegend mit diesen Angelegenheiten betraut sind.
-(4) Abs. 3 gilt für Vertragsbedienstete mit der Maßgabe, daß an die Stelle des Bescheides eine Dienstgebererklärung tritt.
+**(Anm.: aus BGBl. Nr. 45/1991, zu den Abschnitten A,B und D der Anlage zu § 2, BGBl. Nr. 76/1986)**
+(1) Die bisher dem Planstellenbereich Äußeres Zentralleitung oder dem Planstellenbereich Arbeit und Soziales Zentralleitung angehörenden Bediensteten, die mit der Besorgung der in Art. 1 Z 4 genannten Aufgaben ausschließlich oder überwiegend betraut waren, werden in den Planstellenbereich des Bundeskanzleramtes übernommen. Die für die Besorgung dieser Aufgaben bisher vorgesehenen Planstellen und allenfalls beim Planstellenbereich Landesarbeitsämter gebundenen Planstellen gehen in den Planstellenbereich des Bundeskanzleramtes über.
+(2) Hiezu hat der Bundesminister für auswärtige Angelegenheiten und der Bundesminister für Arbeit und Soziales nach Anhörung des Zentralausschusses des Ressorts mit Bescheid festzustellen, welche Beamten dem Planstellenbereich Bundeskanzleramt Zentralleitung zuzuweisen sind. Dabei sind zunächst dem Bundeskanzleramt jene Beamten zuzuweisen, die ausschließlich oder überwiegend mit Angelegenheiten befaßt waren, die nunmehr in den Wirkungsbereich des Bundeskanzleramtes fallen.
+(3) Abs. 2 gilt für Vertragsbedienstete mit der Maßgabe, daß an die Stelle des Bescheides eine Dienstgebererklärung tritt.
+(4) Den Bediensteten im Sinne des Abs. 1 ist, sofern sie die besonderen Anstellungserfordernisse für die Verwendung im auswärtigen Dienst erfüllen, der neuerliche Wechsel in den Planstellenbereich des Bundesministeriums für auswärtige Angelegenheiten gewährleistet.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12160032","since":"1987-04-01"} -->
+<!-- {"label":"Art. 5","id":"NOR12160063","since":"1991-02-01"} -->
 
 **Artikel V**
-**(Anm.: aus BGBl. Nr. 78/1987, zu Teil 2 lit. A der Anlage, BGBl. Nr. 76/1986)**
-(1) Soweit auf Grund dieses Bundesgesetzes vom Bundesministerium für Finanzen oder vom Bundesministerium für öffentliche Wirtschaft und Verkehr zu besorgende Angelegenheiten auf das Bundeskanzleramt übergehen, werden die bisher dem Planstellenbereich des Bundesministeriums für Finanzen oder des Bundesministeriums für öffentliche Wirtschaft und Verkehr angehörenden Bediensteten, die ausschließlich oder überwiegend mit diesen Angelegenheiten betraut sind, in den Planstellenbereich des Bundeskanzleramtes übernommen.
-(2) Der Bundesminister für Finanzen und der Bundesminister für öffentliche Wirtschaft und Verkehr haben nach Anhörung des in diesen Bundesministerien eingerichteten Zentralausschusses mit Bescheid festzustellen, welche Beamten ausschließlich oder überwiegend mit diesen Angelegenheiten betraut sind.
+**(Anm.: aus BGBl. Nr. 45/1991, zum Abschnitt F der Anlage zu § 2, BGBl. Nr. 76/1986)**
+(1) Soweit auf Grund dieses Bundesgesetzes von einzelnen Bundesministerien zu besorgende Angelegenheiten auf das Bundesministerium für Gesundheit, Sport und Konsumentenschutz übergehen, werden die bisher den Planstellenbereichen jener Bundesministerien angehörenden Bediensteten, die ausschließlich oder überwiegend mit diesen Angelegenheiten betraut waren, in den Planstellenbereich des Bundesministeriums für Gesundheit, Sport und Konsumentenschutz übernommen. Die für die Besorgung dieser Aufgaben bisher vorgesehenen Planstellen gehen in den Planstellenbereich des Bundesministeriums für Gesundheit, Sport und Konsumentenschutz über.
+(2) Hiezu hat der jeweilige Bundesminister nach Anhörung des in diesem Bundesministerium eingerichteten Zentralausschusses mit Bescheid festzustellen, welche Beamten ausschließlich oder überwiegend mit diesen Angelegenheiten betraut waren.
 (3) Abs. 2 gilt für Vertragsbedienstete mit der Maßgabe, daß an die Stelle des Bescheides eine Dienstgebererklärung tritt.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12160033","since":"1987-04-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12160064","since":"1991-02-01"} -->
 
 **Artikel VI**
-**(Anm.: aus BGBl. Nr. 78/1987, zu Teil 2 lit. A, C, D, J und M der Anlage, BGBl. Nr. 76/1986)**
-(1) Den gemäß Art. II bis V in den Planstellenbereich eines anderen Bundesministeriums übernommen Bediensteten ist, sofern nicht wichtige dienstliche Interessen entgegenstehen, eine Verwendung zuzuweisen, die ihrer bisherigen zumindest gleichwertig ist.
-(2) Die im bisherigen Bundesministerium für Bauten und Technik und im bisherigen Bundesministerium für Gesundheit und Umweltschutz eingerichteten Personalvertretungsorgane bestehen bis zum Ablauf ihrer Funktionsdauer im Bundesministerium für wirtschaftliche Angelegenheiten für die aus dem Bundesministerium für Bauten und Technik übernommenen Bediensteten und im Bundeskanzleramt bzw. im Bundesministerium für Umwelt, Jugend und Familie für die aus dem Bundesministerium für Gesundheit und Umweltschutz übernommenen Bediensteten weiter. Sie haben ihren Sitz beim Bundesministerium für wirtschaftliche Angelegenheiten bzw. beim Bundeskanzleramt. § 23 Abs. 2 lit. c des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, gilt nicht. Für Bedienstete nachgeordneter Dienststellen gilt hinsichtlich der Zentralausschüsse das gleiche.
-(3) Die übrigen Bediensteten im Sinne des Abs. 1 werden von jenen Personalvertretungsorganen vertreten, die in den übernehmenden Bundesministerien eingerichtet sind. Für Bedienstete nachgeordneter Dienststellen gilt hinsichtlich der Zentralausschüsse das gleiche.
+**(Anm.: aus BGBl. Nr. 45/1991, zu den Abschnitten A,B,D und F der Anlage zu § 2, BGBl. Nr. 76/1986)**
+(1) Den gemäß Art. II bis V in den Planstellenbereich eines anderen Bundesministeriums übernommenen Bediensteten ist, sofern nicht wichtige dienstliche Interessen entgegenstehen, eine Verwendung zuzuweisen, die ihrer bisherigen zumindest gleichwertig ist.
+(2) Die beim Bundeskanzleramt für die Bediensteten der Gesundheitsverwaltung eingerichteten Personalvertretungsorgane gelten bis zum Ablauf ihrer Funktionsdauer als Personalvertretungsorgane beim Bundesministerium für Gesundheit, Sport und Konsumentenschutz. Sie haben ihren Sitz beim Bundesministerium für Gesundheit, Sport und Konsumentenschutz.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12160034","since":"1987-04-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12160065","since":"1991-02-01"} -->
 
 **Artikel VII**
-**(Anm.: aus BGBl. Nr. 78/1987, zu BGBl. Nr. 76/1986)**
+**(Anm.: aus BGBl. Nr. 45/1991, zu § 1 und den Abschnitten A, B, D, F, G, K, L und M der Anlage zu § 2, BGBl. Nr. 76/1986)**
 (1) Soweit auf Grund dieses Bundesgesetzes Änderungen im Wirkungsbereich der Bundesministerien vorgesehen sind, gelten Zuständigkeitsvorschriften in besonderen Bundesgesetzen als sinngemäß geändert.
-(2) § 2 Abs. 6 des Dienstrechtsverfahrensgesetzes 1984 und § 59 Abs. 1 Z 4 des Bundeshaushaltsgesetzes 1985, BGBl. Nr. 213/1985, bleiben unberührt.
+(2) § 23 Abs. 2 lit. c des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, in der Fassung des Bundesgesetzes BGBl. Nr. 244/1989 ist auf Änderungen der Zahl der wahlberechtigten Bediensteten, die auf Grund der Art. II bis VI eintreten, nicht anzuwenden.
+
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR12160068","since":"1991-02-01"} -->
+
+**Artikel VIII**
+**(Anm.: aus BGBl. Nr. 45/1991, zu den Abschnitten A, B, D, F, G, K, L und M der Anlage zu § 2, BGBl. Nr. 76/1986)**
+Auf Grund der nach diesem Bundesgesetz eintretenden Änderungen im Wirkungsbereich einzelner haushaltsleitender Organe ist das Bundesfinanzgesetz 1990, BGBl. Nr. 1, in der Fassung der Bundesgesetze BGBl. Nr. 278/1990,418/1990 und des Art. 1 des Budgetänderungsgesetzes 1990, BGBl. Nr. 783/1990, für die Dauer seiner Geltung gemäß Art. 51 Abs. 5 Z 2 B-VG wie folgt zu vollziehen:
+- 1. Kapitel 12 „Unterricht und Sport“ erhält die Kapitelbezeichnung „Unterricht“; die Verrechnung der Ausgaben und Einnahmen des Titels 120 hat unter der Bezeichnung „Bundesministerium für Unterricht und Kunst“, die des Paragraphen 1222 unter dem Paragraphen 1725 und die des Paragraphen 1240 unter dem Paragraphen 1797 zu erfolgen.
+- 2. Die Verrechnung der Ausgaben und Einnahmen des Titels 205 „Entwicklungshilfe“ hat unter dem Titel 106 „Entwicklungshilfe“ zu erfolgen.
+- 3. Kapitel 17 „Bundeskanzleramt Gesundheit“ erhält die Kapitelbezeichnung „Gesundheit, Sport und Konsumentenschutz“; die Verrechnung der Ausgaben und Einnahmen des Titels 170 hat unter der Bezeichnung „Bundesministerium für Gesundheit, Sport- und Konsumentenschutz“ zu erfolgen. In den Titeln 172 bis 174 ist das Wort „Bundeskanzleramt“ durch „Bundesministerium“ zu ersetzen. In der Bezeichnung des Titels 179 entfällt der Klammerausdruck „(Gesundheit)“.
+- 4. Die Verrechnung der Ausgaben und Einnahmen für den Mutter-Kind-Paß hat unter dem Paragraphen 1724 „Mutter-Kind-Paß (zweckgeb. Gebarung)“ bei den Voranschlagsansätzen 1/17247/22 „Aufwendungen (Gesetzl. Verpflichtungen)“ und 2/17240/22 „Zweckgebundene erfolgswirksame Einnahmen“ zu erfolgen.
+- 5. Die Verrechnung der Ausgaben und Einnahmen des Titels 185 „Konsumentenschutz“ hat unter dem Titel 171 „Konsumentenschutz“ zu erfolgen.
+- 6. Personal- und Sachausgaben sowie Einnahmen auf Grund von Maßnahmen gemäß Art. V dieses Bundesgesetzes sind sachgerecht beim Titel 170 zu verrechnen.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR12160066","since":"1991-02-01"} -->
+
+**Artikel IX**
+**(Anm.: aus BGBl. Nr. 45/1991, zu den Abschnitten A, B, D, F, G, K, L und M der Anlage zu § 2, BGBl. Nr. 76/1986)**
+(Anm.: Abs. 1 Inkrafttretensbestimmungen)
+(2) Art. VIII gilt nur für die Dauer des Budgetprovisoriums 1991 gemäß Art. 51 Abs. 5 Z 2 B-VG.
+(3) Bescheide und Dienstgebererklärungen auf Grund dieses Bundesgesetzes können ab seiner Kundmachung erlassen oder abgegeben werden, sie sind frühestens mit 1. Februar 1991 in Kraft zu setzen.
+(Anm.: Abs. 4 Vollziehungsklausel)
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12160035","since":"1987-04-01"} -->
@@ -334,7 +353,7 @@ TEIL 1
 - 17. Legalisierung (Überbeglaubigung) von Urkunden, deren Ausstellung in den Ressortbereich fällt.
 
 ## Anl. 2a
-<!-- {"label":"Anl. 2a","id":"NOR12011930","since":"1987-04-01","amended_by":"BGBl. Nr. 78/1987"} -->
+<!-- {"label":"Anl. 2a","id":"NOR12013426","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
 
 Anlage zu § 2
 -------------
@@ -348,7 +367,7 @@ Informationsübermittlung.
 Wirtschaftliche Koordination.
 Zusammenfassende Behandlung der Angelegenheiten der Strukturpolitik.
 Koordination in Angelegenheiten der Raumforschung, Raumordnung und Raumplanung.
-Koordination in Angelegenheiten der umfassenden Landesverteidigung.
+Koordination in Angelegenheiten der umfassenden Landesverteidigung und des staatlichen Krisenmanagements. Koordination der grundlegenden Verhandlungspositionen der Bundesregierung gegenüber den Europäischen Gemeinschaften.
 - 2. Informationstätigkeit der Regierung.
 Dazu gehören insbesondere auch:
 Angelegenheiten der Information der Regierung; Information der Öffentlichkeit über die Arbeit der Regierung. Pressedienst mit Ausnahme der Angelegenheiten der Presseattachés; Verbindungsdienst zu den allgemeinen Informationsmitteln Presse, Hörfunk und Fernsehen. Angelegenheiten der Österreichischen Staatsdruckerei - ,Wiener Zeitung`.
@@ -382,38 +401,11 @@ Dazu gehören insbesondere auch die Angelegenheiten der österreichischen Delega
 - 10. Angelegenheiten des Hörfunks und des Fernsehens, soweit sie nicht in die Zuständigkeit des Bundesministeriums für öffentliche Wirtschaft und Verkehr fallen; sonstige Medienangelegenheiten mit Ausnahme des gerichtlichen Medienrechts.
 - 11. Allgemeine Angelegenheiten der Information und Dokumentation sowie des Datenschutzes.
 - 12. Angelegenheiten der Archive.
-- 13. Angelegenheiten des Gesundheitswesens.
-Dazu gehören insbesondere auch:
-Allgemeine Gesundheitspolitik.
-Schutz vor Gefahren für den allgemeinen Gesundheitszustand der Bevölkerung.
-Angelegenheiten der Gesundheitspflege, Gesundheitserziehung und Gesundheitsberatung.
-Angelegenheiten der Gesundheitsvorsorge, soweit es sich nicht um Angelegenheiten der Sozialversicherung handelt. Angelegenheiten der Arbeitsmedizin, soweit es sich nicht um Angelegenheiten der Sozialversicherung oder des Arbeitnehmerschutzes handelt.
-Angelegenheiten der Sportmedizin.
-Hygienewesen und Impfwesen.
-Überwachung und Bekämpfung übertragbarer Krankheiten. Allgemeine Angelegenheiten des Schutzes vor ionisierenden Strahlen.
-Angelegenheiten der Kurorte und der natürlichen Heilvorkommen, der Heil- und Pflegeanstalten und der Volkspflegestätten. Medizinische Angelegenheiten des Behindertenwesens, soweit es sich nicht um Angelegenheiten der Sozialversicherung handelt. Überwachung und Bekämpfung des Mißbrauches von Alkohol und Suchtgiften.
-Apotheken- und Arzneimittelwesen, Angelegenheiten des Verkehrs mit tierärztlichen Mitteln und Desinfektionsmitteln; Preisregelung auf diesem Gebiet.
-Angelegenheiten der Bundesapotheken.
-Angelegenheiten des Gesundheitsschutzes in bezug auf
-Heilbehelfe und Gebrauchsgegenstände.
-Angelegenheiten des Suchtgift- und des Giftverkehrs. Angelegenheiten des Leichen- und Bestattungswesens. Aus-, Fort- und Weiterbildung des Personals der öffentlichen Gesundheitsverwaltung.
-- 14. Angelegenheiten des Veterinärwesens mit Ausnahme der Angelegenheiten, die von der Bundesanstalt für Fortpflanzung und Besamung von Haustieren zu besorgen sind.
-Dazu gehören insbesondere auch:
-Angelegenheiten der Schlachttier- und Fleischuntersuchung. Angelegenheiten der Futtermittelhygiene und -kontrolle. Angelegenheiten der Tierkörperbeseitigung.
-Aus-, Fort- und Weiterbildung des Personals der öffentlichen Veterinärverwaltung.
-- 15. Angelegenheiten der Nahrungsmittelkontrolle.
-Dazu gehören insbesondere auch:
-Angelegenheiten des Verkehrs mit Lebensmitteln, Verzehrprodukten, Zusatzstoffen, kosmetischen Mitteln und Gebrauchsgegenständen.
-Nahrungsmittelhygiene.
-Aus-, Fort- und Weiterbildung des Personals der öffentlichen
-Nahrungsmittelkontrolle.
-- 16. Angelegenheiten des Sanitäts- und Veterinärpersonals.
-Dazu gehören insbesondere auch:
-Angelegenheiten der Ärzte, Tierärzte, Apotheker, Dentisten, Hebammen und sonstiger Sanitäts- und Veterinärpersonen einschließlich der Angelegenheiten ihrer beruflichen Vertretung.
-Aus-, Fort- und Weiterbildung der Ärzte, Tierärzte und Pharmazeuten nach ihrer Graduierung sowie der sonstigen Sanitätspersonen.
+- 13. Angelegenheiten der Entwicklungshilfe sowie Koordination der internationalen Entwicklungspolitik, soweit sie nicht in die Zuständigkeit des Bundesministeriums für auswärtige Angelegenheiten fallen.
+- 14. Angelegenheiten der Gleichbehandlungskommission.
 
 ## Anl. 2b
-<!-- {"label":"Anl. 2b","id":"NOR12011931","since":"1987-04-01","amended_by":"BGBl. Nr. 78/1987"} -->
+<!-- {"label":"Anl. 2b","id":"NOR12013427","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
 
 Anlage zu § 2
 -------------
@@ -433,7 +425,7 @@ Angelegenheiten der wirtschaftlichen Integration.
 Angelegenheiten der kulturellen Auslandsbeziehungen.
 Angelegenheiten der Diplomatischen Akademie.
 Angelegenheiten der Konsulargebühren.
-Verwaltung aller Bauten und Liegenschaften der dem Bundesministerium für auswärtige Angelegenheiten unterstehenden österreichischen Vertretungsbehörden im Ausland. Angelegenheiten der Entwicklungshilfe einschließlich der Angelegenheiten der OECD in diesem Bereich sowie Koordination der internationalen Entwicklungspolitik.
+Verwaltung aller Bauten und Liegenschaften der dem Bundesministerium für auswärtige Angelegenheiten unterstehenden österreichischen Vertretungsbehörden im Ausland.
 
 ## Anl. 2c
 <!-- {"label":"Anl. 2c","id":"NOR12011932","since":"1987-04-01","amended_by":"BGBl. Nr. 78/1987"} -->
@@ -499,7 +491,7 @@ Dazu gehören insbesondere auch:
 Die Verwaltung der Anteilsrechte des Bundes an der Brenner Autobahn AG, der Tauernautobahn AG, der Pyhrn Autobahn AG, der Arlberg Straßentunnel AG und der Autobahnen- und Schnellstraßen AG.
 
 ## Anl. 2d
-<!-- {"label":"Anl. 2d","id":"NOR12011933","since":"1987-04-01","amended_by":"BGBl. Nr. 78/1987"} -->
+<!-- {"label":"Anl. 2d","id":"NOR12013428","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
 
 Anlage zu § 2
 -------------
@@ -515,7 +507,7 @@ Angelegenheiten der Heimarbeit und der Rechtsverhältnisse arbeitnehmerähnliche
 hingegen nicht arbeitsvertragsrechtliche Regelungen, bei denen andere Gegenstände des bürgerlichen Rechts im Vordergrund stehen.
   - b) Arbeitnehmerschutzrecht.
 Dazu gehören insbesondere auch:
-Arbeitsmedizinische Angelegenheiten;
+Arbeitsmedizinische Angelegenheiten des Arbeitnehmerschutzes;
 Angelegenheiten des Lehrlingsschutzes und des Heimarbeitsschutzes;
 Arbeitsinspektorate mit Ausnahme der Verkehrs-Arbeitsinspektorate.
   - c) Arbeits- und Betriebsverfassungsrecht.
@@ -567,11 +559,50 @@ Angelegenheiten der finanziellen Durchführung des Staatsvertrages vom 15. Mai 1
 - 11. Verhandlungen über die Aufnahme von Anleihen bei der Internationalen Bank für Wiederaufbau und Entwicklung oder bei sonstigen Völkerrechtssubjekten. Verhandlungen über die Gewährung von Staatskrediten. Angelegenheiten internationaler Finanzinstitutionen und des Rates für die Zusammenarbeit auf dem Gebiet des Zollwesens sowie des Verkehrs mit diesen.
 
 ## Anl. 2f
-<!-- {"label":"Anl. 2f","id":"NOR12011935","since":"1987-04-01","amended_by":"BGBl. Nr. 78/1987"} -->
+<!-- {"label":"Anl. 2f","id":"NOR12013429","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
 
 Anlage zu § 2
 -------------
-F. BUNDESMINISTERIUM FÜR INNERES
+F. BUNDESMINISTERIUM FÜR GESUNDHEIT, SPORT UND KONSUMENTENSCHUTZ
+- 1. Angelegenheiten des Gesundheitswesens.
+Dazu gehören insbesondere auch:
+Allgemeine Gesundheitspolitik.
+Schutz vor Gefahren für den allgemeinen Gesundheitszustand der Bevölkerung.
+Angelegenheiten der Gesundheitspflege, Gesundheitserziehung und Gesundheitsberatung.
+Angelegenheiten des Mutter-Kind-Passes.
+Angelegenheiten der Gesundheitsvorsorge einschließlich der Gesundheitsvorsorge für die schulbesuchende Jugend, soweit es sich nicht um Angelegenheiten der Sozialversicherung handelt. Angelegenheiten der Arbeitsmedizin, soweit es sich nicht um Angelegenheiten der Sozialversicherung oder des Arbeitnehmerschutzes handelt.
+Angelegenheiten der Sportmedizin.
+Hygienewesen und Impfwesen.
+Überwachung und Bekämpfung übertragbarer Krankheiten. Allgemeine Angelegenheiten des Schutzes vor ionisierenden Strahlen.
+Angelegenheiten der Kurorte und der natürlichen Heilvorkommen, der Heil- und Pflegeanstalten und der Volkspflegestätten. Medizinische Angelegenheiten des Behindertenwesens, soweit es sich nicht um Angelegenheiten der Sozialversicherung handelt. Überwachung und Bekämpfung des Mißbrauches von Alkohol und Suchtgiften. Apotheken- und Arzneimittelwesen, Angelegenheiten des Verkehrs mit tierärztlichen Mitteln und Desinfektionsmitteln; Preisregelung auf diesem Gebiet. Angelegenheiten der Bundesapotheken.
+Angelegenheiten des Gesundheitsschutzes in bezug auf Heilbehelfe und Gebrauchsgegenstände.
+Angelegenheiten des Suchtgift- und des Giftverkehrs. Angelegenheiten des Leichen- und Bestattungswesens. Aus-, Fort- und Weiterbildung des Personals der öffentlichen Gesundheitsverwaltung.
+- 2. Angelegenheiten des Veterinärwesens mit Ausnahme der Angelegenheiten, die von der Bundesanstalt für Fortpflanzung und Besamung von Haustieren zu besorgen sind.
+Dazu gehören insbesondere auch:
+Angelegenheiten der Schlachttier- und Fleischuntersuchung. Angelegenheiten der Futtermittelhygiene und -kontrolle. Angelegenheiten der Tierkörperbeseitigung.
+Aus-, Fort- und Weiterbildung des Personals der öffentlichen Veterinärverwaltung.
+- 3. Angelegenheiten der Nahrungsmittelkontrolle.
+Dazu gehören insbesondere auch:
+Angelegenheiten des Verkehrs mit Lebensmitteln, Verzehrprodukten, Zusatzstoffen, kosmetischen Mitteln und Gebrauchsgegenständen.
+Nahrungsmittelhygiene.
+Aus-, Fort- und Weiterbildung des Personals der öffentlichen
+Nahrungsmittelkontrolle.
+- 4. Angelegenheiten des Sanitäts- und Veterinärpersonals.
+Dazu gehören insbesondere auch:
+Angelegenheiten der Ärzte, Tierärzte, Apotheker, Dentisten, Hebammen und sonstiger Sanitäts- und Veterinärpersonen einschließlich der Angelegenheiten ihrer beruflichen Vertretung. Aus-, Fort- und Weiterbildung der Ärzte, Tierärzte und Pharmazeuten nach ihrer Graduierung sowie der sonstigen Sanitätspersonen.
+- 5. Allgemeine Angelegenheiten der Gentechnologie.
+- 6. Angelegenheiten des Sports.
+- 7. Angelegenheiten der Konsumentenpolitik einschließlich des Konsumentenschutzes, soweit dieser nicht in den Wirkungsbereich des Bundesministeriums für Justiz fällt; Koordination der Konsumentenpolitik.
+Dazu gehören insbesondere auch:
+Beschwerden in Konsumentenangelegenheiten.
+Angelegenheiten des Konsumentenpolitischen Beirates. Angelegenheiten des Schutzes vor gefährlichen Produkten, soweit es sich nicht um gewerbe- oder wettbewerbsrechtliche Angelegenheiten handelt.
+
+## Anl. 2g
+<!-- {"label":"Anl. 2g","id":"NOR12013430","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
+
+Anlage zu § 2
+-------------
+G. BUNDESMINISTERIUM FÜR INNERES
 - 1. Angelegenheiten des Sicherheitswesens, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 Dazu gehören insbesondere auch:
 Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit.
@@ -586,7 +617,7 @@ Veranstaltungswesen.
 Paßangelegenheiten mit Ausnahme der Angelegenheiten der Diplomatenpässe.
 Hilfeleistung bei Elementarereignissen und Unglücksfällen einschließlich der Angelegenheiten des Rettungswesens und der Feuerwehr.
 Angelegenheiten des Zivilschutzes, soweit sie nicht in die Zuständigkeit des Bundesministeriums für wirtschaftliche Angelegenheiten fallen.
-Unfallforschung, Verkehrserziehung und Verkehrsstatistik sowie Beschaffung und Erhaltung von Einrichtungen zur Überwachung des Straßenverkehrs im Rahmen der Mitwirkung der Organe der Bundespolizei und der Bundesgendarmerie in Angelegenheiten der Straßenpolizei.
+Verkehrserziehung und Verkehrsstatistik sowie Beschaffung und Erhaltung von Einrichtungen zur Überwachung des Straßenverkehrs im Rahmen der Mitwirkung der Organe der Bundespolizei und der Bundesgendarmerie in Angelegenheiten der Straßenpolizei.
 - 2. Angelegenheiten der Staatsgrenzen mit Ausnahme ihrer Vermessung und Vermarkung.
 - 3. Angelegenheiten des Dienstbetriebes der Bundespolizei und der Bundesgendarmerie und sonstiger Wachkörper, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 - 4. Angelegenheiten der Staatsbürgerschaft und des Heimatrechts.
@@ -601,12 +632,12 @@ Angelegenheiten des Namensrechts, Führung der Personenstandsverzeichnisse und a
 - 11. Angelegenheiten des Zivildienstes.
 - 12. Angelegenheiten der staatlichen Verwaltung, die nicht ausdrücklich einem anderen Bundesministerium zugewiesen sind.
 
-## Anl. 2g
-<!-- {"label":"Anl. 2g","id":"NOR12011936","since":"1987-04-01","amended_by":"BGBl. Nr. 78/1987"} -->
+## Anl. 2h
+<!-- {"label":"Anl. 2h","id":"NOR12013431","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
 
 Anlage zu § 2
 -------------
-G. BUNDESMINISTERIUM FÜR JUSTIZ
+H. BUNDESMINISTERIUM FÜR JUSTIZ
 - 1. Angelegenheiten des Zivilrechts, soweit sie nicht in den Wirkungsbereich eines anderen Bundesministeriums fallen.
 Dazu gehören insbesondere auch:
 Angelegenheiten des bürgerlichen Rechts mit Ausnahme des Arbeitsvertragsrechts, jedoch einschließlich arbeitsvertragsrechtlicher Regelungen, bei denen andere Gegenstände des bürgerlichen Rechts im Vordergrund stehen. Angelegenheiten des Handelsrechts einschließlich des Gesellschafts- und des Genossenschaftsrechts sowie des Wechsel- und Scheckrechts.
@@ -633,12 +664,12 @@ Angelegenheiten des Dienstbetriebes der Justizwache. Angelegenheiten der Auslief
 - 10. Angelegenheiten der Rechtsanwälte und Notare einschließlich ihrer beruflichen Vertretung sowie der Verteidiger in Strafsachen.
 - 11. Angelegenheiten der Gerichts- und Justizverwaltungsgebühren.
 
-## Anl. 2h
-<!-- {"label":"Anl. 2h","id":"NOR12011937","since":"1987-04-01","amended_by":"BGBl. Nr. 78/1987"} -->
+## Anl. 2i
+<!-- {"label":"Anl. 2i","id":"NOR12013432","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
 
 Anlage zu § 2
 -------------
-H. BUNDESMINISTERIUM FÜR LANDESVERTEIDIGUNG
+I. BUNDESMINISTERIUM FÜR LANDESVERTEIDIGUNG
 Militärische Angelegenheiten.
 Dazu gehören insbesondere auch:
 Angelegenheiten der Besorgung der verfassungsgesetzlich
@@ -653,12 +684,12 @@ Angelegenheiten des Schutzes der Gesundheit der Angehörigen des Bundesheeres ei
 Angelegenheiten der Schiffahrt, des Kraftfahrwesens, des Fernmelde- und des Vermessungswesens im militärischen Bereich. Führung des Heeresgeschichtlichen Museums (Militärwissenschaftliches Institut).
 Angelegenheiten der militärischen Stiftungen und Fonds. Verwaltung der Heeres-Land- und Forstwirtschaft Allentsteig.
 
-## Anl. 2i
-<!-- {"label":"Anl. 2i","id":"NOR12012329","since":"1988-03-04","amended_by":"BGBl. Nr. 125/1988"} -->
+## Anl. 2j
+<!-- {"label":"Anl. 2j","id":"NOR12013433","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
 
 Anlage zu § 2
 -------------
-I. BUNDESMINISTERIUM FÜR LAND- UND FORSTWIRTSCHAFT
+J. BUNDESMINISTERIUM FÜR LAND- UND FORSTWIRTSCHAFT
 - 1. Angelegenheiten der Agrarpolitik und des Landwirtschaftsrechts, Ernährungswesen.
 Dazu gehören insbesondere auch:
 Landwirtschaftliches Forschungs-, Versuchs-, Prüfungs- und Kontrollwesen.
@@ -689,12 +720,12 @@ Verwaltung des öffentlichen Wassergutes, soweit diese nicht in die Zuständigke
 - 14. Angelegenheiten der Jagd und der Fischerei.
 - 15. Wahrung der wasserrechtlichen und wasserwirtschaftlichen Belange bezüglich aller Grenzgewässer und der wasserbautechnischen Belange bezüglich der Grenzgewässer gegenüber dem Ausland, soweit es sich dabei nicht um die schiffbaren Flüsse Donau und March und die Thaya von der Staatsgrenze bei Bernhardsthal bis zur Mündung in die March handelt.
 
-## Anl. 2j
-<!-- {"label":"Anl. 2j","id":"NOR12011939","since":"1987-04-01","amended_by":"BGBl. Nr. 78/1987"} -->
+## Anl. 2k
+<!-- {"label":"Anl. 2k","id":"NOR12013434","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
 
 Anlage zu § 2
 -------------
-J. BUNDESMINISTERIUM FÜR UMWELT, JUGEND UND FAMILIE
+K. BUNDESMINISTERIUM FÜR UMWELT, JUGEND UND FAMILIE
 - 1. Allgemeine Angelegenheiten des Umweltschutzes.
 Dazu gehören insbesondere auch:
 Allgemeine Umweltschutzpolitik.
@@ -715,10 +746,7 @@ Aus-, Fort- und Weiterbildung des Personals der öffentlichen Umweltschutzverwal
   - d) Ehe- und Kindschaftsrecht, Vormundschafts-, Pflegschafts- und Sachwalterrecht, Unterhaltsvorschußrecht und Resozialisierung einschließlich des Rechts der Bewährungshilfe;
   - e) Sozialversicherung einschließlich der Arbeitslosenversicherung, Mutterschutz, allgemeine und besondere Fürsorge sowie Behindertenhilfe;
   - f) Volksbildung.
-- 8. Angelegenheiten der Konsumentenpolitik einschließlich des Konsumentenschutzes, soweit dieser nicht in den Wirkungsbereich des Bundesministeriums für Justiz fällt; Koordination der Konsumentenpolitik.
-Dazu gehören insbesondere auch:
-Beschwerden in Konsumentenangelegenheiten.
-Angelegenheiten des Konsumentenpolitischen Beirates. Angelegenheiten des Schutzes vor gefährlichen Produkten, soweit es sich nicht um gewerbe- oder wettbewerbsrechtliche Angelegenheiten handelt.
+- 8. (Anm.: aufgehoben durch BGBl. Nr. 45/1991)
 - 9. Angelegenheiten der Mutterschafts- und der Säuglingsfürsorge.
 - 10. Allgemeine Bevölkerungspolitik.
 - 11. Angelegenheiten der Jugendwohlfahrt, soweit es sich nicht um zivilrechtliche Angelegenheiten handelt.
@@ -726,31 +754,31 @@ Angelegenheiten des Konsumentenpolitischen Beirates. Angelegenheiten des Schutze
 Dazu gehören insbesondere auch:
 Allgemeine Angelegenheiten und Koordination der Jugendpolitik. Ideelle und finanzielle Förderung von Einrichtungen und Veranstaltungen der außerschulischen Jugenderziehung. Ausbildung und Fortbildung von Mitarbeitern der außerschulischen Jugenderziehung, soweit sie nicht in Schulen erfolgt.
 
-## Anl. 2k
-<!-- {"label":"Anl. 2k","id":"NOR12011940","since":"1987-04-01","amended_by":"BGBl. Nr. 78/1987"} -->
+## Anl. 2l
+<!-- {"label":"Anl. 2l","id":"NOR12013435","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
 
 Anlage zu § 2
 -------------
-K. BUNDESMINISTERIUM FÜR UNTERRICHT, KUNST UND SPORT
+L. BUNDESMINISTERIUM FÜR UNTERRICHT UND KUNST
 - 1. Schulwesen einschließlich Schulerhaltung, Schulerrichtung und Schulauflassung mit Ausnahme der Schulerhaltung, Schulerrichtung und Schulauflassung der land- und forstwirtschaftlichen Bundesschulen, Erziehungswesen in den Angelegenheiten der Schülerheime; Aus- und Weiterbildung sowie Dienstprüfung der Lehrer, soweit diese nicht schon durch Z 3 des Teiles 1 erfaßt ist; Mitwirkung des Bundes in Angelegenheiten des Dienstrechts und der Erstellung der Stellenpläne für Landeslehrer, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Land- und Forstwirtschaft fällt; Kindergarten- und Hortwesen.
 - 2. Angelegenheiten der Kunst, soweit sie nicht in die Zuständigkeit des Bundesministeriums für Wissenschaft und Forschung fallen; Bundestheater.
 - 3. Angelegenheiten des Kultus.
-- 4. Angelegenheiten der Volksbildung und des Sports.
+- 4. Angelegenheiten der Volksbildung.
 - 5. Angelegenheiten der schulischen, kulturellen und kirchlichen Stiftungen und Fonds.
 - 6. Angelegenheiten der Förderung der Schul- und Kulturfilme.
 
-## Anl. 2l
-<!-- {"label":"Anl. 2l","id":"NOR12011941","since":"1987-04-01","amended_by":"BGBl. Nr. 78/1987"} -->
+## Anl. 2m
+<!-- {"label":"Anl. 2m","id":"NOR12013436","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
 
 Anlage zu § 2
 -------------
-L. BUNDESMINISTERIUM FÜR ÖFFENTLICHE WIRTSCHAFT UND VERKEHR
+M. BUNDESMINISTERIUM FÜR ÖFFENTLICHE WIRTSCHAFT UND VERKEHR
 - 1. Verkehrspolitik.
 - 2. Angelegenheiten des Verkehrswesens bezüglich der Eisenbahnen, der Schiffahrt und der Luftfahrt.
 Dazu gehören insbesondere auch:
 Strom- und Schiffahrtspolizei einschließlich Errichtung und Verwaltung der Dienstobjekte der Schiffahrtspolizei, Schiffseichung und Beurkundung ihres Ergebnisses. Flugsicherung einschließlich der Errichtung und Verwaltung von Flugsicherungsanlagen, Flugwetterdienst.
 Angelegenheiten der Werbung für den Personen- und Güterverkehr.
-- 3. Kraftfahrwesen und Angelegenheiten der Straßenpolizei.
+- 3. Kraftfahrwesen und Angelegenheiten der Straßenpolizei; Unfallforschung.
 - 4. Angelegenheiten des gewerblichen Personen- und Güterverkehrs einschließlich der gewerblichen Beförderung von Gütern in Rohrleitungen mit Ausnahme der Wasserleitungsangelegenheiten.
 - 5. Angelegenheiten der Beförderung von Personen und Gütern im Werksverkehr.
 - 6. Post- und Fernmeldewesen einschließlich der Errichtung und Verwaltung von Bauten und Liegenschaften des Bundes, die für Zwecke des Post- und Fernmeldewesens gewidmet sind.
@@ -772,12 +800,12 @@ der Gemeinnützigen Wohnungsgesellschaft m.b.H. ,Salzachkohle' sowie die Angeleg
   - d) Angelegenheiten des Maschinenwesens einschließlich des Dampfkesselwesens.
   - e) Angelegenheiten des Wasserbaues hinsichtlich der schiffbaren Flüsse Donau und March und der Thaya von der Staatsgrenze in Bernhardsthal bis zur Mündung in die March und sonstiger Wasserstraßen.
 
-## Anl. 2m
-<!-- {"label":"Anl. 2m","id":"NOR12011942","since":"1987-04-01","amended_by":"BGBl. Nr. 78/1987"} -->
+## Anl. 2n
+<!-- {"label":"Anl. 2n","id":"NOR12013437","since":"1991-02-01","amended_by":"BGBl. Nr. 45/1991"} -->
 
 Anlage zu § 2
 -------------
-M. BUNDESMINISTERIUM FÜR WISSENSCHAFT UND FORSCHUNG
+N. BUNDESMINISTERIUM FÜR WISSENSCHAFT UND FORSCHUNG
 - 1. Koordination der Forschungsvorhaben des Bundes zur Wahrung der allen Verwaltungszweigen gemeinsamen Interessen auf diesem Gebiet sowie die Koordination der Planung des Einsatzes von Bundesmitteln zum Zweck der Forschung.
 - 2. Angelegenheiten der Wissenschaften, insbesondere der wissenschaftlichen Forschung und Lehre.
 Dazu gehören insbesondere auch:
