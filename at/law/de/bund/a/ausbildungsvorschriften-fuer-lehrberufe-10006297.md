@@ -41,20 +41,6 @@ Artikel XV
 (Anm.: Zur V über Ausbildungsvorschriften BGBl. Nr. 75/1972)
 Die Bestimmungen der Artikel I bis XIV I (Anm.: jeder Artikel der Sammelnovelle BGBl. Nr. 15/1980 ändert die Ausbildungsvorschriften bzw. das Lehrberufsbild eines oder mehrerer Lehrberufe) sind auf die Fälle der gleichzeitigen Ausbildung eines Lehrlings in zwei Lehrberufen sinngemäß mit der Maßgabe anzuwenden, daß dem Lehrling die Inhalte der jeweils in Betracht kommenden beiden Berufsbilder in der in diesen Berufsbildern festgelegten zeitlichen Reihenfolge und unter Bedachtnahme auf die sich in solchen Fällen gemäß § 6 Abs. 2 des Berufsausbildungsgesetzes ergebende Lehrzeitdauer vermittelt werden.
 
-## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12072670","since":"1980-01-01"} -->
-
-**Anlage 4**
-**Ausbildungsvorschriften für den Lehrberuf Fahrradmechaniker**
-(Anm.: aufgehoben durch V BGBl. Nr. 15/1980)
-
-## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR12072671","since":"1980-01-01"} -->
-
-**Anlage 6**
-**Ausbildungsvorschriften für den Lehrberuf Formenbauer für Kunststoff- und Kautschukverarbeitung**
-(Anm.: aufgehoben durch V BGBl. Nr. 15/1980)
-
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR12069484","since":"1972-03-15"} -->
 
