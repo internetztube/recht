@@ -59,3 +59,8 @@ Ziviltechnikergesetz, Ziviltechnikerkammergesetz, Standesregeln, Honorarleitlini
 <!-- {"label":"§ 8","id":"NOR12155491","since":"1994-09-15"} -->
 
 § 8. Die Prüfung ist mündlich und in deutscher Sprache durchzuführen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40025247","since":"2001-12-29","amended_by":"BGBl. II Nr. 490/2001"} -->
+
+§ 9. § 6 in der Fassung der Verordnung BGBl. II Nr. 490/2001 tritt mit 1. Jänner 2002 in Kraft.
