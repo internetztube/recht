@@ -13,16 +13,13 @@ language_status: "official"
 # Versorgungssicherungsgesetz
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12087005","since":"1996-01-01","amended_by":"BGBl. Nr. 836/1995"} -->
+<!-- {"label":"Art. 1","id":"NOR12087395","since":"1997-01-01","amended_by":"BGBl. Nr. 790/1996"} -->
 
 **Artikel I**
 **(Verfassungsbestimmung)**
-(1) Die Erlassung und Aufhebung von Vorschriften, wie sie im Art. II des Versorgungssicherungsgesetzes – VerssG 1992, BGBl. Nr. 380/1992, und in den Z 2 bis 8 des Bundesgesetzes, mit dem das VerssG 1992 geändert wird, BGBl. Nr. 836/1995, enthalten sind, sowie die Vollziehung dieser Vorschriften sind bis zum Ablauf des 31. Dezember 1996 auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz etwas anderes vorsieht. Die in diesen Vorschriften geregelten Angelegenheiten können – unbeschadet der Stellung des Landeshauptmannes gemäß Art. 102 Abs. 1 B-VG – nach Maßgabe des § 4 Abs. 3 von Einrichtungen der gesetzlichen Interessenvertretungen und nach Maßgabe des § 5 Abs. 1 von juristischen Personen im übertragenen Wirkungsbereich als Bundesbehörden umittelbar (Anm.: richtig: unmittelbar) versehen werden.
-(2) Die Erlassung von Verordnungen des Bundesministers für wirtschaftliche Angelegenheiten auf Grund des Art. II bedarf, soweit derartige Verordnungen nicht ausschließlich die gänzliche oder teilweise Aufhebung in Geltung stehender Verordnungen zum Gegenstand haben, der Zustimmung des Hauptausschusses des Nationalrates.
-(3) Bei Gefahr im Verzug sind Verordnungen des Bundesministers für wirtschaftliche Angelegenheiten auf Grund des Art. II gleichzeitig mit dem Antrag auf Erteilung der Zustimmung des Hauptausschusses des Nationalrates zu erlassen. Verordnungen, deren Erlassung die Zustimmung des Hauptausschusses des Nationalrates nicht vorangegangen ist, sind unverzüglich aufzuheben, wenn der Hauptausschuß des Nationalrates ihrer Erlassung nicht oder nicht innerhalb der dem Einlangen des Antrages folgenden Woche zustimmt.
-(4) Beschlüsse des Hauptausschusses des Nationalrates, mit denen die in Abs. 2 und 3 erwähnte Zustimmung erteilt wird, können nur in Anwesenheit von mindestens der Hälfte seiner Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen gefaßt werden.
-(5) Dieser Artikel tritt mit 1. Jänner 1996 in Kraft.
-(6) Mit der Vollziehung dieses Artikels ist die Bundesregierung betraut.
+(1) Die Erlassung und Aufhebung von Vorschriften, wie sie im Art. II des Versorgungssicherungsgesetzes – VerssG 1992, BGBl. Nr. 380/1992, und in den Z 2 bis 8 des Bundesgesetzes, mit dem das VerssG 1992 geändert wird, BGBl. Nr. 836/1995, enthalten sind, sowie die Vollziehung dieser Vorschriften sind bis zum Ablauf des 31. Dezember 1998 auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz etwas anderes vorsieht. Die in diesen Vorschriften geregelten Angelegenheiten können – unbeschadet der Stellung des Landeshauptmannes gemäß Art. 102 Abs. 1 B-VG – nach Maßgabe des § 4 Abs. 3 von Einrichtungen der gesetzlichen Interessenvertretungen und nach Maßgabe des § 5 Abs. 1 von juristischen Personen im übertragenen Wirkungsbereich als Bundesbehörden unmittelbar versehen werden.
+(2) Dieser Artikel tritt mit 1. Jänner 1997 in Kraft.
+(3) Mit der Vollziehung dieses Artikels ist die Bundesregierung betraut.
 
 ## Art. 2 § 1
 <!-- {"label":"Art. 2 § 1","id":"NOR12087396","since":"1996-12-31","amended_by":"BGBl. Nr. 790/1996"} -->
@@ -135,7 +132,7 @@ Begleitende Bestimmungen
 § 13. Die Gemeinden sind ermächtigt, zum Zwecke der Versorgungssicherung Meldedaten zu benützen.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR12087007","since":"1996-01-01","amended_by":"BGBl. Nr. 836/1995"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR12087397","since":"1997-01-01","amended_by":"BGBl. Nr. 790/1996"} -->
 
 Errichtung und Aufgaben der
 Versorgungssicherungsausschüsse
@@ -143,7 +140,7 @@ Versorgungssicherungsausschüsse
 - 1. der Bundesminister für wirtschaftliche Angelegenheiten eines Bundes-Versorgungssicherungsausschusses und
 - 2. der jeweilige Landeshauptmann eines Landes-Versorgungssicherungsausschusses zu bedienen.
 (2) Dem Bundes-Versorgungssicherungsausschuß haben als Mitglieder anzugehören:
-- 1. ein Vertreter des Bundeskanzlers, je zwei Vertreter des Bundesministers für wirtschaftliche Angelegenheiten und des Bundesministers für Gesundheit und Konsumentenschutz sowie je ein Vertreter der Bundesminister für auswärtige Angelegenheiten, für Arbeit und Soziales, für Finanzen, für Inneres, für Landesverteidigung, für Land- und Forstwirtschaft und für öffentliche Wirtschaft und Verkehr,
+- 1. ein Vertreter des Bundeskanzlers, je zwei Vertreter des Bundesministers für wirtschaftliche Angelegenheiten und des Bundesministers für Gesundheit und Konsumentenschutz sowie je ein Vertreter der Bundesminister für auswärtige Angelegenheiten, für Arbeit und Soziales, für Finanzen, für Inneres, für Landesverteidigung, für Land- und Forstwirtschaft und für Wissenschaft, Verkehr und Kunst,
 - 2. je vier Vertreter der Wirtschaftskammer Österreich und der Bundesarbeitskammer,
 - 3. je zwei Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und des Österreichischen Gewerkschaftsbundes,
 - 4. je ein Vertreter jedes Bundeslandes.
@@ -208,10 +205,10 @@ Geltungsdauer und Vollziehung
 (4) Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 1998 außer Kraft.
 
 ## Art. 2 § 22
-<!-- {"label":"Art. 2 § 22","id":"NOR12087010","since":"1996-01-01","amended_by":"BGBl. Nr. 836/1995"} -->
+<!-- {"label":"Art. 2 § 22","id":"NOR12087399","since":"1997-01-01","amended_by":"BGBl. Nr. 790/1996"} -->
 
 § 22. Mit der Vollziehung des Art. II dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich des § 14 Abs. 2 Z 1 der Bundeskanzler beziehungsweise nach Maßgabe ihrer Zuständigkeit der Bundesminister für auswärtige Angelegenheiten, der Bundesminister für Arbeit und Soziales, der Bundesminister für Finanzen, der Bundesminister für Inneres, der Bundesminister für Landesverteidigung, der Bundesminister für Land- und Forstwirtschaft, der Bundesminister für Gesundheit und Konsumentenschutz und der Bundesminister für öffentliche Wirtschaft und Verkehr;
+- 1. hinsichtlich des § 14 Abs. 2 Z 1 der Bundeskanzler beziehungsweise nach Maßgabe ihrer Zuständigkeit der Bundesminister für auswärtige Angelegenheiten, der Bundesminister für Arbeit und Soziales, der Bundesminister für Finanzen, der Bundesminister für Inneres, der Bundesminister für Landesverteidigung, der Bundesminister für Land- und Forstwirtschaft, der Bundesminister für Gesundheit und Konsumentenschutz und der Bundesminister für Wissenschaft, Verkehr und Kunst;
 - 2. hinsichtlich des § 16 Abs. 1 Z 1 nach Maßgabe ihrer Zuständigkeit der Bundesminister für Landesverteidigung und der Bundesminister für Inneres;
 - 3. hinsichtlich der §§ 13 zweiter Satz und 19 der Bundesminister für Inneres;
 - 4. hinsichtlich des § 7 Abs. 4 vierter bis siebenter Satz und des § 11 der Bundesminister für Justiz;
