@@ -1180,10 +1180,10 @@ im Sinne des § 2 Abs. 1 Satz 1 BLVG an Dienstleistung entfallen.
 - 6. § 29d Abs. 6 Satz 2 und Abs. 7 sind nicht anzuwenden.
 
 ## § 47a
-<!-- {"label":"§ 47a","id":"NOR12106642","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 47a","id":"NOR12107112","since":"1993-03-06","amended_by":"BGBl. Nr. 163/1993"} -->
 
 Dienstfreistellung für Gemeindemandatare
-§ 47a. § 29e Abs. 1 bis 4 ist auf Vertragslehrer mit folgenden Abweichungen anzuwenden:
+§ 47a. (1) § 29e Abs. 1 bis 4 ist auf Vertragslehrer mit folgenden Abweichungen anzuwenden:
 - 1. Durch die Gewährung der erforderlichen freien Zeit gemäß § 29e Abs. 2 Z 2 dürfen nicht mehr als vier Unterrichtsstunden je Kalendermonat und bei Bürgermeistern nicht mehr als acht Unterrichtsstunden je Kalendermonat entfallen.
 - 2. Die Dienstfreistellung darf das Ausmaß von fünf Unterrichtsstunden je Woche nicht übersteigen und ist in vollen Unterrichtsstunden zu gewähren.
 - 3. Für die Tätigkeit als Gemeindemandatar darf eine über die Maßnahmen nach Z 1 und 2 hinausgehende Lehrpflichtermäßigung nicht gewährt werden.
