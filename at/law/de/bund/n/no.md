@@ -77,6 +77,40 @@ language_status: "official"
 
 §. 94. Ueber die Zustimmung der Betheiligten zur Hinausgabe einer wiederholten Ausfertigung ist ein Notariatsact aufzunehmen. In diesem, sowie in den anderen Fällen des zweiten Absatzes des §. 93, muß in der Beglaubigungsclausel der Grund, aus welchem eine wiederholte Ausfertigung ertheilt wird, ausdrücklich angeführt und zugleich angemerkt werden, ob dieselbe ein Duplicat, ein Triplicat oder eine weitere wiederholte Ausfertigung sei.
 
+## § 132
+<!-- {"label":"§ 132","id":"NOR40015792","since":"1921-07-17","amended_by":"BGBl. Nr. 375/1921"} -->
+
+**§ 132.**
+(1) Der Gewählte darf die Wahl ohne wichtigen Grund nicht ablehnen, doch kann ein Notar die Wahl ablehnen, wenn er schon ein Amt in der betreffenden Kammer versehen hat und seit seinem Austritt aus der Kammer noch nicht drei Jahre verstrichen sind.
+(2) Die Bestimmung des Absatzes 1 gilt sinngemäß für die Niederlegung des übernommenen Amtes.
+(3) Über die Wichtigkeit der geltend gemachten Gründe entscheidet in beiden Fällen die Notariatskammer. Gegen die Entscheidung ist ein Rechtsmittel nicht zulässig.
+
+## § 133
+<!-- {"label":"§ 133","id":"NOR40015793","since":"1921-07-17","amended_by":"BGBl. Nr. 375/1921"} -->
+
+§ 133.
+(1) Der Präsident wird im Falle der Verhinderung durch einen von der Kammer aus den dem Notarenstand angehörigen Kammermitgliedern gewählten Stellvertreter und, wenn ein solcher nicht gewählt ist, durch jenes dem Notarenstand angehörige Mitglied der Kammer vertreten, das am längsten das Amt eines Notars versieht.
+(2) Wenn der Präsident ausscheidet, hat das Notariatskollegium einen anderen Präsidenten zu wählen.
+(3) Wenn ein Kammermitglied ausscheidet, kann die Kammer eine Ergänzungswahl für den Rest der Amtsdauer anordnen. Eine solche Ergänzungswahl muß vorgenommen werden, wenn die Mitgliederzahl auf die zur Beschlußfähigkeit der Kammer erforderliche Zahl oder die Zahl der Mitglieder aus dem Kandidatenstande unter die Hälfte sinkt.
+(4) Für ein Mitglied aus dem Kandidatenstande, das durch Unterbrechung der Praxis ausscheidet, ist eine Ergänzungswahl vorzunehmen. Vor Ablauf der im § 130, Absatz 3, genannten Frist kann eine Ergänzungswahl nur vorgenommen werden, wenn dieses Mitglied sich einem anderen Berufe zuwendet.
+
+## § 135
+<!-- {"label":"§ 135","id":"NOR40015795","since":"1921-07-17","amended_by":"BGBl. Nr. 375/1921"} -->
+
+§ 135.
+(1) Die Kammer versammelt sich auf Einladung des Präsidenten in der Regel einmal im Monate, sonst nach Bedarf. Den Vorsitz führt der Präsident.
+(2) Zu Beschlüssen über Anträge und Gutachten in Angelegenheiten der Gesetzgebung und der Organisation (§ 134, Absatz 2, Z 7) sowie zur Wahl der Notarenrichter (§ 134, Absatz 2, Z 11) ist die Anwesenheit von zwei Dritteln, zu anderen Beschlüssen die Anwesenheit der Hälfte sämtlicher Kammermitglieder nebst dem Vorsitzenden erforderlich. Ist die Mitgliederzahl durch zwei oder drei nicht teilbar, so gilt die nächst höhere Zahl.
+(3) Die Kammer faßt ihre Beschlüsse mit der Mehrheit der Stimmen. Der Vorsitzende ist stimmberechtigt; bei Stimmengleichheit gibt seine Stimme den Ausschlag.
+(4) Die Vorschriften des § 127, Absatz 3 und 4, finden Anwendung.
+
+## § 137
+<!-- {"label":"§ 137","id":"NOR40015797","since":"1921-07-17","amended_by":"BGBl. Nr. 375/1921"} -->
+
+§ 137.
+(1) Der Präsident führt die Geschäfte mit Hilfe der Kammermitglieder. Er ist befugt, in dringenden und minder wichtigen laufenden Angelegenheiten die Geschäfte der Notariatskammer in deren Vertretung zu erledigen. Er hat aber nachträglich der Kammer zu berichten.
+(2) Der Beschlußfassung der Kammer vorbehalten sind jedoch in allen Fällen die Entscheidungen in Disziplinarsachen, die in § 134, Absatz 2, Z 7, 11 und 12, angeführten Angelegenheiten, die Vorschläge zur Besetzung von Notarstellen und die Abgabe von Gutachten über Fähigkeit und Verwendung von Notaren und Notariatskandidaten.
+(3) der Präsident hat für die Vorbereitung der Beschlußfassung der Kammer zu sorgen.
+
 ## § 152
 <!-- {"label":"§ 152","id":"NOR40015830","since":"1871-09-14"} -->
 
