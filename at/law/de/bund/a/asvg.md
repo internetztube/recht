@@ -43,6 +43,20 @@ language_status: "official"
 (Anm.: Z 13 und 14 aufgehoben durch BGBl. Nr. 684/1978)
 - 15. Pensionsversicherung für das Notariat.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12093436","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Beschäftigung im Inland.**
+§ 3. (1) Als im Inland beschäftigt gelten unselbständig Erwerbstätige, deren Beschäftigungsort (§ 30 Abs. 2) im Inland gelegen ist, selbständig Erwerbstätige, wenn der Sitz ihres Betriebes im Inland gelegen ist.
+(2) Als im Inland beschäftigt gelten auch
+- a) Dienstnehmer, die dem fahrenden Personal einer dem internationalen Verkehr auf Flüssen oder Seen dienenden Schiffahrtsunternehmung angehören, wenn sie ihren Wohnsitz im Inland haben oder – ohne im Ausland einen Wohnsitz zu haben – auf dem Schiffe, auf dem sie beschäftigt sind, wohnen und die Schiffahrtsunternehmung im Inland ihren Sitz oder eine Zweigniederlassung hat, ferner Dienstnehmer österreichischer Staatsangehörigkeit, die der Besatzung eines die österreichische Flagge führenden Seeschiffes angehören;
+- b) Dienstnehmer einer dem öffentlichen Verkehr dienenden Eisenbahn, ihrer Eigenbetriebe und ihrer Hilfsanstalten, die auf im Ausland liegenden Anschlußstrecken oder Grenzbahnhöfen tätig sind;
+- c) Dienstnehmer, die dem fliegenden Personal einer dem internationalen Verkehr dienenden Luftschiffahrtsunternehmung angehören, wenn sie ihren Wohnsitz im Inland haben und die Luftschiffahrtsunternehmung im Inland ihren Sitz hat;
+- d) Dienstnehmer, deren Dienstgeber den Sitz in Österreich haben und die ins Ausland entsendet werden, sofern ihre Beschäftigung im Ausland die Dauer von fünf Jahren nicht übersteigt; das Bundesministerium für soziale Verwaltung kann, wenn die Art der Beschäftigung es begründet, diese Frist entsprechend verlängern;
+- e) die gemäß § 4 Abs. 1 Z 9 und § 8 Abs. 1 Z 4 lit. d Versicherten für die Dauer ihrer Beschäftigung im Ausland;
+- f) Dienstnehmer österreichischer Staatsangehörigkeit, die bei einer amtlichen Vertretung der Republik Österreich im Ausland oder bei Mitgliedern einer solchen Vertretung im Ausland beschäftigt sind.
+(3) Als im Inland beschäftigt gelten unbeschadet und unvorgreiflich einer anderen zwischenstaatlichen Regelung insbesondere nicht die Dienstnehmer inländischer Betriebe für die Zeit ihrer dauernden Beschäftigung im Ausland, die ausschließlich für den Dienst im Ausland bestellten Reisenden, die ihren Wohnsitz im Ausland haben, und Dienstnehmer, die sich in Begleitung eines Dienstgebers, der im Inland keinen Wohnsitz hat, nur vorübergehend im Inland aufhalten. Die Dienstnehmer eines ausländischen Betriebes, der im Inland keine Betriebsstätte (Niederlassung, Geschäftsstelle, Niederlage) unterhält, gelten nur dann als im Inland beschäftigt, wenn sie ihre Beschäftigung (Tätigkeit) von einem im Inland gelegenen Wohnsitz aus ausüben und sie nicht auf Grund dieser Beschäftigung einem System der sozialen Sicherheit im Ausland unterliegen. Als im Inland beschäftigt gelten auch Personen, die gemäß § 16 des Arbeitskräfteüberlassungsgesetzes, BGBl. Nr. 196/1988, bei einem inländischen Betrieb beschäftigt werden. Die Personen (§ 4 Abs. 4 und 5), die für einen ausländischen Betrieb, der im Inland keine Betriebsstätte (Niederlassung, Geschäftsstelle, Niederlage) unterhält, tätig sind, gelten nur dann als im Inland beschäftigt, wenn sie ihre Beschäftigung (Tätigkeit) von einem im Inland gelegenen Wohnsitz oder einer im Inland gelegenen Arbeitsstätte (Kanzlei, Büro) aus ausüben.
+
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR12093437","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
 
@@ -53,6 +67,30 @@ language_status: "official"
 <!-- {"label":"§ 6","id":"NOR12093441","since":"1956-01-01"} -->
 
 § 6. Die Gleichwertigkeit der Anwartschaft auf Ruhe- und Versorgungsgenüsse mit den Leistungen der Pensions- oder Unfallversicherung im Sinne des § 5 Abs. 1 Z. 3 ist als gegeben anzunehmen, wenn die Anwartschaft auf bundesgesetzlicher oder einer der bundesgesetzlichen Regelung gleichartigen landesgesetzlichen Regelung beruht. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind. Die Gleichwertigkeit ist jedenfalls nicht gegeben, wenn auf die vom Dienstgeber zugesicherten Ruhe- und Versorgungsgenüsse nach den hiefür maßgebenden dienstrechtlichen Bestimmungen Leistungen aus der Pensions- beziehungsweise Unfallversicherung anzurechnen sind.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12093442","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Teilversicherung von im § 4 genannten Personen.**
+§ 7. Nur in den nachstehend angeführten Versicherungen sind von den im § 4 genannten Personen auf Grund dieses Bundesgesetzes versichert (teilversichert):
+- 1. in der Kranken- und Unfallversicherung hinsichtlich der nachstehend bezeichneten Beschäftigungsverhältnisse:
+  - a) die ständigen Arbeiter der „Austria Tabakwerke A. G.“, die dem für diese Arbeiter geltenden Provisionsstatut unterstellt sind;
+  - b) die angelobten Arbeiter der „Österreichischen Staatsdruckerei“, die der für diese Arbeiter geltenden Vorschrift über die Ruhe- und Versorgungsgenüsse in der jeweils geltenden Fassung unterstellt sind;
+  - c) Personen, die bei der Post- und Telegraphenverwaltung in einem vertraglichen Dienstverhältnis stehen und Teilnehmer am ehemaligen Provisionsfonds für Postboten und ihre Hinterbliebenen, BGBl. Nr. 375/1926, waren, sofern sie in die Provisionsanwartschaft des Bundes rückübernommen wurden;
+  - d) die provisionsberechtigten ständigen Forstarbeiter der Österreichischen Bundesforste;
+  - e) die Rechtsanwaltsanwärter;
+(Anm.: lit. f aufgehoben durch BGBl. Nr. 411/1996)
+- 2. in der Unfall- und Pensionsversicherung
+  - a) Dienstnehmer hinsichtlich einer Beschäftigung in einem Dienstverhältnis zu einer der im § 5 Abs. 1 Z. 3 lit. a bezeichneten Gebietskörperschaften sowie von solchen Körperschaften verwalteten Betrieben, Anstalten, Stiftungen und Fonds oder zu einem anderen Dienstgeber – ausgenommen die unkündbaren Bediensteten der Versicherungsanstalt öffentlich Bediensteter sowie die Mitglieder von unabhängigen Verwaltungssenaten gemäß § 5 Abs. 1 Z 12 –, wenn
+    - aa) sie in dieser Beschäftigung nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter versichert sind oder wenn ihnen durch eine eigene Krankenfürsorgeeinrichtung des Dienstgebers mindestens die Leistungen der Krankenversicherung öffentlich Bediensteter gesichert sind und
+    - bb) ihnen aus ihrem Dienstverhältnis keine Anwartschaft auf Ruhe- und Versorgungsgenüsse im Sinne des § 5 Abs. 1 Z. 3 lit. b und des § 6 zusteht;
+  - b) die gemäß § 5 Abs. 1 Z. 10 von der Vollversicherung ausgenommenen Zwischenmeister (Stückmeister);
+- 3. in der Unfallversicherung hinsichtlich der nachstehend bezeichneten Tätigkeiten (Beschäftigungsverhältnisse):
+  - a) die im § 5 Abs. 1 Z. 2 von der Vollversicherung ausgenommenen Beschäftigten;
+  - b) die Bundesbahnbeamten, auf die die Bundesbahnbesoldungsordnung 1963, BGBl. Nr. 170, Anwendung findet, und die Sondervertragsangestellten der Österreichischen Bundesbahnen, die auf Grund dieses Bundesgesetzes nach den gesetzlichen Vorschriften über die Krankenversicherung öffentlich Bediensteter versichert sind;
+  - c) die öffentlichen Verwalter, soweit sie unmittelbar vor ihrer Bestellung zu öffentlichen Verwaltern ausschließlich selbständig erwerbstätig gewesen sind;
+  - d) die im § 5 Abs. 1 Z 5 von der Vollversicherung ausgenommenen Personen;
+- 4. in der Pensionsversicherung die unkündbaren Bediensteten der Versicherungsanstalt öffentlich Bediensteter.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12093444","since":"1956-01-01"} -->
@@ -88,6 +126,25 @@ language_status: "official"
 **Versicherungszugehörigkeit der Pflichtversicherten zu den einzelnen Arten der Pensionsversicherung.**
 **a) Pensionsversicherung der Arbeiter.**
 § 13. Zur Pensionsversicherung der Arbeiter gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur Pensionsversicherung der Angestellten nach § 14 oder zur knappschaftlichen Pensionsversicherung nach § 15 begründen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12093450","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**b) Pensionsversicherung der Angestellten.**
+§ 14. (1) Zur Pensionsversicherung der Angestellten gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur knappschaftlichen Pensionsversicherung nach § 15 begründen,
+- 1. wenn ihr Beschäftigungsverhältnis durch das Angestelltengesetz, BGBl. Nr. 292/1921, Gutsangestelltengesetz, BGBl. Nr. 538/1923, oder Schauspielergesetz, BGBl. Nr. 441/1922, geregelt ist oder überwiegend Dienstleistungen umfaßt, die den Dienstleistungen in den nach diesen Gesetzen geregelten Beschäftigungsverhältnissen gleichzuhalten sind;
+- 2. wenn ihr Beschäftigungsverhältnis durch das Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, geregelt ist und sie nach dem Entlohnungsschema I, K, I L, II L bzw. nach dem III. oder IV. Abschnitt des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, entlohnt werden oder zu entlohnen wären, wenn ihre Entlohnung nicht in einem Sondervertrag gemäß § 36 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, geregelt wäre;
+- 3. wenn sie in einem Lehr- oder Ausbildungsverhältnis stehen, das auf ein Beschäftigungsverhältnis nach Z. 1 oder Abs. 3 vorbereitet;
+- 4. wenn sie gemäß § 4 Abs. 1 Z. 9 als Entwicklungshelfer oder Experten versichert sind;
+- 5. wenn sie gemäß § 4 Abs. 3 Z 1, 2, 3, 8, 10 und 11 den Dienstnehmern gleichgestellt sind;
+- 6. wenn die gemäß § 4 Abs. 1 Z. 8 pflichtversicherten Personen vor der im Rahmen beruflicher Maßnahmen der Rehabilitation nach den §§ 198 oder 303 gewährten beruflichen Ausbildung auf Grund eines Beschäftigungsverhältnisses gemäß Z. 1 bis 4 der Pensionsversicherung der Angestellten zugehört haben;
+- 7. wenn sie gemäß § 4 Abs. 1 Z 12 als geistliche Amtsträger, Lehrvikare, Pfarramtskandidaten, Diakonissen oder Mitglieder der evangelischen Kirchenleitung versichert sind;
+- 8. wenn sie gemäß § 8 Abs. 1 Z 5 als Zeitsoldaten versichert sind;
+- 9. wenn sie gemäß § 4 Abs. 1 Z 10 versichert sind;
+- 10. wenn sie gemäß § 4 Abs. 1 Z 12 als ehemalige Militärpersonen auf Zeit versichert sind.
+(2) Das Bundesministerium für soziale Verwaltung kann nach Anhörung der in Betracht kommenden gesetzlichen Interessenvertretungen und des Hauptverbandes (§ 31) durch Verordnung die Berufsgruppen bezeichnen, welche nach Abs. 1 zur Pensionsversicherung der Angestellten zugehörig sind. Diese Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
+(3) Über den im Abs. 1 bezeichneten Personenkreis hinaus gehören auch Arbeiter, die eine besondere Fachausbildung aufweisen und entsprechend dieser Ausbildung in gehobener Verwendung stehen, zur Pensionsversicherung der Angestellten. Das Bundesministerium für soziale Verwaltung stellt durch Verordnung, die der Zustimmung des Hauptausschusses des Nationalrates bedarf, die Personengruppen fest, bei denen diese Voraussetzungen zutreffen.
+(4) Zur Pensionsversicherung der Angestellten gehören ferner die Vertragsbediensteten öffentlich-rechtlicher Körperschaften, die nach den für sie geltenden Entlohnungsvorschriften in ein Entlohnungsschema eingereiht sind, das einen gleichartigen Kreis von Bediensteten wie ein im Abs. 1 Z. 2 bezeichnetes Entlohnungsschema erfaßt.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12093451","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
@@ -140,6 +197,34 @@ In den Fällen der Z. 1 und 2 endet die Selbstversicherung frühestens mit dem A
 (4) Der Träger der Pensionsversicherung, bei dem nach Abs. 3 der Antrag auf Selbstversicherung in der Pensionsversicherung einzubringen ist, ist zur Durchführung dieser Versicherung zuständig.
 (5) Die Selbstversicherung endet, außer mit dem Wegfall der Voraussetzungen, mit dem Ende des Kalendermonates, in dem der (die) Versicherte seinen (ihren) Austritt erklärt hat.
 
+## § 17
+<!-- {"label":"§ 17","id":"NOR12093454","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Weiterversicherung in der Pensionsversicherung.**
+§ 17. (1) Personen, die
+  - 1. a) aus der Pflichtversicherung oder der Selbstversicherung gemäß § 16a nach diesem Bundesgesetz oder aus einer nach früherer gesetzlicher Regelung ihr entsprechenden Pensions(Renten)versicherung oder aus der Pensionsversicherung für das Notariat ausgeschieden sind oder ausscheiden und die
+  - b) in den letzten 24 Monaten vor dem Ausscheiden mindestens zwölf oder in den letzten fünf Jahren vor dem Ausscheiden jährlich mindestens drei Versicherungsmonate in einer oder mehreren gesetzlichen Pensionsversicherungen erworben haben,
+- 2. aus einer Versicherung nach Z 1 lit. a einen bescheidmäßig zuerkannten Anspruch auf eine laufende Leistung, ausgenommen auf eine Hinterbliebenenpension, hatten,
+können sich in der Pensionsversicherung weiterversichern, solange sie nicht in einer gesetzlichen Pensionsversicherung pflichtversichert sind oder einen bescheidmäßig zuerkannten Anspruch auf eine laufende Leistung aus einer eigenen gesetzlichen Pensionsversicherung haben.
+(2) Die Weiterversicherung nach diesem Bundesgesetz ist nur für Personen zulässig, die zuletzt in der Pensionsversicherung nach diesem Bundesgesetz oder nach dem Notarversicherungsgesetz 1972 versichert waren.
+(3) Die Weiterversicherung ist in dem Zweig der Pensionsversicherung nach diesem Bundesgesetz zulässig, dem der Versicherte zuletzt zugehört hat. Hat der Versicherte in den letzten 60 Monaten vor dem Ausscheiden aus der Pflichtversicherung Versicherungszeiten in mehreren Pensionsversicherungen nach diesem Bundesgesetz erworben, so steht ihm die Wahl frei, welche dieser Pensionsversicherungen er fortsetzt. Kommt hienach die Weiterversicherung in der Pensionsversicherung der Arbeiter in Betracht, so ist der letzte Träger der Pflichtversicherung in der Pensionsversicherung der Arbeiter für die Weiterversicherung zuständig. Werden die Voraussetzungen für die Weiterversicherung in mehreren Pensionsversicherungen nach diesem oder einem anderen Bundesgesetz erfüllt, ist die Weiterversicherung nur in einer Pensionsversicherung zulässig, wobei es dem Versicherten freisteht, für welche der in Betracht kommenden Pensionsversicherungen er sich entscheidet.
+(4) Das Recht auf Weiterversicherung ist geltend zu machen:
+- 1. in den Fällen des Abs. 1 Z 1 bis zum Ende des sechsten auf das Ausscheiden aus der Pflichtversicherung oder der Selbstversicherung gemäß § 16a folgenden Monates,
+- 2. in den Fällen des Abs. 1 Z 2 bis zum Ende des sechsten auf das Ende des Anspruches auf die laufende Leistung folgenden Monates.
+In den Fällen, in denen gemäß § 410 Abs. 1 Z 1 oder 2 ein Bescheid zu erlassen ist, beginnt diese Frist mit dem rechtskräftigen Abschluß des Verfahrens.
+(5) Der im Abs. 1 genannte Zeitraum, in dem mindestens zwölf Versicherungsmonate erworben sein müssen, der im Abs. 3 genannte Zeitraum von 60 Monaten und die im Abs. 4 genannte Frist von sechs Monaten verlängern sich
+- a) um neutrale Zeiten im Sinne des § 234,
+- b) um Zeiten gemäß § 227 Abs. 1 Z 3 bis 6 und § 227a,
+- c) um die Dauer eines Pensionsfeststellungsverfahrens bis zur Zustellung des Feststellungsbescheides bzw. bis zur rechtskräftigen Entscheidung im Leistungsstreitverfahren,
+- d) um Zeiten des ordentlichen oder außerordentlichen Präsenzdienstes – ausgenommen Zeiten einer Pflichtversicherung gemäß § 8 Abs. 1 Z 5 – aufgrund der Bestimmungen des Wehrgesetzes 1990,
+- e) um Zeiten des ordentlichen oder außerordentlichen Zivildienstes auf Grund der Bestimmungen des Zivildienstgesetzes, BGBl. Nr. 187/1974, sowie um Zeiten eines Auslandsdienstes gemäß § 12b des Zivildienstgesetzes.
+(6) Personen, die in einer oder mehreren der im Abs. 1 lit. a genannten Pensions(Renten)versicherungen, in der Pensionsversicherung nach dem Gewerblichen Sozialversicherungsgesetz oder in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz 60 Versicherungsmonate – ausgenommen Zeiten der Selbstversicherung gemäß § 16a – erworben haben, können das Recht auf Weiterversicherung jederzeit geltend machen oder eine beendete Weiterversicherung erneuern. Abs. 3 ist mit der Maßgabe anzuwenden, daß die letzten 60 Monate vor dem Ende des zuletzt erworbenen Versicherungsmonates zu berücksichtigen sind.
+(7) Die Weiterversicherung beginnt, unbeschadet der Bestimmungen des § 225 Abs. 1 Z. 3 mit dem Zeitpunkt, den der Versicherte wählt, spätestens jedoch mit dem Monatsersten, der auf die Antragstellung folgt. Dem Versicherten steht es frei, in der Folge die Monate zu bestimmen, die er durch Beitragsentrichtung als Monate der Weiterversicherung erwerben will.
+(8) Die Weiterversicherung endet, außer mit dem Wegfall der Voraussetzungen,
+- 1. mit dem Ende des Kalendermonates, in dem der Versicherte seinen Austritt erklärt hat;
+- 2. wenn Beiträge für mehr als sechs aufeinanderfolgende Monate nicht entrichtet sind, mit dem Ende des letzten durch Beitragsentrichtung erworbenen Versicherungsmonates.
+(9) Bei der Ermittlung der Versicherungsmonate nach Abs. 1 und 6 ist § 231 entsprechend anzuwenden. Soweit dabei Versicherungszeiten in der Gewerblichen Selbständigen-Pensionsversicherung zu berücksichtigen sind, gilt § 119 Gewerbliches Sozialversicherungsgesetz, soweit dabei Versicherungszeiten in der Pensionsversicherung der Bauern zu berücksichtigen sind, gilt § 105 Bauern-Sozialversicherungsgesetz.
+
 ## § 18a
 <!-- {"label":"§ 18a","id":"NOR12093456","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1994"} -->
 
@@ -161,6 +246,22 @@ In den Fällen der Z. 1 und 2 endet die Selbstversicherung frühestens mit dem A
 Ab dem erstmaligen Beginn der Selbstversicherung (Abs. 5) gelten die Voraussetzungen bis zum Ablauf des nächstfolgenden Kalenderjahres als erfüllt; in weiterer Folge hat der Versicherungsträger jeweils jährlich einmal festzustellen, ob die Voraussetzungen für die Selbstversicherung nach Abs. 1 gegeben sind. Der Versicherte ist verpflichtet, den Wegfall der erhöhten Familienbeihilfe dem Träger der Pensionsversicherung binnen zwei Wochen anzuzeigen.
 (7) Das Ende der Selbstversicherung steht hinsichtlich der Berechtigung zur Weiterversicherung in der Pensionsversicherung dem Ausscheiden aus der Pflichtversicherung im Sinne des § 17 Abs. 1 Z 1 lit. a gleich.
 
+## § 19
+<!-- {"label":"§ 19","id":"NOR12093457","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Selbstversicherung in der Unfallversicherung.**
+§ 19. (1) In der Unfallversicherung können der Selbstversicherung hinsichtlich der nachstehend angeführten Tätigkeiten beitreten, soweit es sich nicht um im § 11 des Bauern-Sozialversicherungsgesetzes genannte Personen handelt:
+- 1. selbständig Erwerbstätige, wenn der Sitz ihres Betriebes im Inland ist,
+- 2. mit Zustimmung des selbständig Erwerbstätigen dessen Ehegatte, Kinder, Enkel, Wahl- und Stiefkinder, sowie die Eltern, Großeltern, Wahl- und Stiefeltern, wenn diese in seinem Betrieb tätig sind,
+- 3. Lehrkräfte in Betriebsstätten, Lehrwerkstätten, Fachschulen, Berufsschulen, Schulungskursen und ähnlichen Einrichtungen,
+alle diese Personen jedoch nur, wenn sie ihren Wohnsitz im Inland haben und nicht schon in dieser Tätigkeit in der Unfallversicherung pflichtversichert sind,
+- 4. Personen, die auf Grund ihrer Tätigkeit im Rahmen organisierter Rettungsdienste, deren Zweckwidmung auf Einsätze zur Leistung erster ärztlicher Hilfe in Notfällen im Inland ausgerichtet ist, Bezüge erhalten; alle diese Personen jedoch nur, wenn sie ihren Wohnsitz im Inland haben und nicht schon in dieser Tätigkeit in der Unfallversicherung pflichtversichert sind.
+(2) Die Selbstversicherung nach Abs. 1 beginnt mit dem auf den Beitritt folgenden Tag.
+(3) Die Selbstversicherung endet
+- 1. mit dem Wegfall ihrer Voraussetzungen;
+- 2. mit dem Tage des Austrittes;
+- 3. wenn der fällige Beitrag nicht binnen einem Monat nach schriftlicher Mahnung gezahlt worden ist, mit dem Ende des Monates, für den zuletzt ein Beitrag entrichtet worden ist.
+
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR12093458","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
 
@@ -174,6 +275,14 @@ Ab dem erstmaligen Beginn der Selbstversicherung (Abs. 5) gelten die Voraussetzu
 (4) Der Antrag auf Selbstversicherung ist unter Bedachtnahme auf § 26 bei jenem Krankenversicherungsträger zu stellen, der nach dem Wohnsitz des Antragstellers für die Pflichtversicherung zuständig wäre. Dieser Versicherungsträger ist auch zur Durchführung der Krankenversicherung zuständig. Ist der Antragsteller bereits bei einem anderen Krankenversicherungsträger pflichtversichert, so ist dieser Versicherungsträger zur Entgegennahme des Antrages und zur Durchführung der Versicherung zuständig.
 (5) Die nach Abs. 1 Selbstversicherten sind der Pensionsversicherung der Arbeiter zugehörig, es sei denn, daß sie bereits in der Pensionsversicherung der Angestellten oder in der knappschaftlichen Pensionsversicherung pflichtversichert sind. In diesem Falle sind sie auch in Ansehung der Selbstversicherung dem Versicherungszweig zugehörig, in dem die Pflichtversicherung besteht.
 (6) Bezüglich der Gewährung von Leistungen sowohl nach diesem Bundesgesetz als auch nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221 hat die Selbstversicherung nach Abs. 1 die gleichen Rechtswirkungen wie eine Pflichtversicherung in der Kranken- und in der Pensionsversicherung. Dies gilt auch in Ansehung der Berechtigung zur Weiterversicherung in der Pensionsversicherung.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12093459","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Höherversicherung in der Unfallversicherung und in der Pensionsversicherung.**
+§ 20. (1) Selbständig Erwerbstätige, die in der Unfallversicherung gemäß § 8 Abs. 1 Z 3 lit. a und b teilversichert sind, können sich beim zuständigen Versicherungsträger über die nach § 181 in Betracht kommende Bemessungsgrundlage hinaus gemäß § 77 Abs. 4 höherversichern. Beginn und Ende in der Höherversicherung regelt die Satzung.
+(Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 530/1979)
+(3) Personen, die in einer Pensionsversicherung pflicht-, weiter- oder selbstversichert sind, können sich beim zuständigen Versicherungsträger über die für sie in der Pflichtversicherung in Betracht kommende Beitragsgrundlage hinaus höherversichern. Werden die Voraussetzungen für die Höherversicherung in mehreren Pensionsversicherungen nach diesem oder einem anderen Bundesgesetz erfüllt, ist die Höherversicherung während eines Kalenderjahres nur in einer Pensionsversicherung zulässig, wobei es dem Versicherten freisteht, für welche der in Betracht kommenden Pensionsversicherungen er sich entscheidet.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12093460","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
@@ -312,6 +421,88 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (4) Für die nach § 8 Abs. 1 Z. 1 lit. c Pflichtversicherten richtet sich die örtliche Zuständigkeit der Gebietskrankenkasse nach dem Wohnsitz des Wehrpflichtigen; ist ein solcher nicht gegeben, ist die Wiener Gebietskrankenkasse örtlich zuständig.
 (5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
 
+## § 31
+<!-- {"label":"§ 31","id":"NOR12093471","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**3. UNTERABSCHNITT.**
+**Hauptverband der österreichischen Sozialversicherungsträger**
+§ 31. (1) Die in den §§ 23 bis 25 bezeichneten Versicherungsträger und die Träger der im § 2 Abs. 2 bezeichneten Sonderversicherungen werden zum Hauptverband der österreichischen Sozialversicherungsträger (im folgenden kurz Hauptverband genannt) zusammengefaßt.
+(2) Dem Hauptverband obliegt
+- 1. die Wahrnehmung der allgemeinen und gesamtwirtschaftlichen Interessen im Vollzugsbereich der Sozialversicherung,
+- 2. die zentrale Erbringung von Dienstleistungen für die Sozialversicherungsträger,
+- 3. die Erstellung von Richtlinien zur Förderung oder Sicherstellung der gesamtwirtschaftlichen Tragfähigkeit, der Zweckmäßigkeit und der Einheitlichkeit der Vollzugspraxis der Sozialversicherungsträger.
+(3) Zu den Aufgaben im Sinne des Abs. 2 Z 1 gehören:
+- 1. die Erstellung eines Leitbildes für die Sozialversicherung unter Bedachtnahme auf die Eigenwirtschaftlichkeit der einzelnen Versicherungsträger und die Gesamtwirtschaftlichkeit bei der Erfüllung der Aufgaben im Rahmen der Sozialen Sicherheit;
+- 2. die ständige Beobachtung der Entwicklung der Sozialversicherung in ihren Beziehungen zur Volkswirtschaft und die Ausarbeitung konkreter Vorschläge bzw. die Durchführung von Maßnahmen zur Erhaltung der dauernden Leistungsfähigkeit der Sozialversicherung ohne Überlastung der Volkswirtschaft; der Hauptverband hat hiezu ein versicherungsträgerübergreifendes Controlling unter vorausschauender und laufender Berücksichtigung der Einnahmen- und Ausgabenentwicklung einzurichten;
+- 3. die Erstattung von Gutachten und die Abgabe von Stellungnahmen in wichtigen und grundsätzlichen Fragen der Sozialversicherung;
+- 4. die Forschung auf dem Gebiet der Sozialen Sicherheit;
+- 5. die Vertretung der Sozialversicherungsträger in gemeinsamen Angelegenheiten;
+- 6. die Durchführung von Erhebungen, Umfragen, Enqueten und dergleichen in Angelegenheiten der Sozialversicherung, ferner die Veranstaltung von Tagungen (Kongressen) und Fachausstellungen und die Vertretung der Sozialversicherung gegenüber ausländischen Einrichtungen;
+- 7. die Herausgabe der Fachzeitschrift „Soziale Sicherheit“ und weitere Initiativen auf dem Gebiet der Öffentlichkeitsarbeit unter Bedachtnahme auf die Richtlinien nach Abs. 5 Z 5;
+- 8. die Gewährung von Rechtsschutz durch dazu befugte Personen in Streitfällen, die für die Sozialversicherung von grundsätzlichem Interesse sind;
+- 9. die Erstellung von Richtlinien zur Regelung der dienst-, besoldungs- und pensionsrechtlichen Verhältnisse der Bediensteten der Versicherungsträger und des Hauptverbandes und der Abschluß der Kollektivverträge für die Versicherungsträger. Die Richtlinien dürfen den öffentlichen Interessen vom Gesichtspunkt des Sozialversicherungsrechtes nicht entgegenstehen und die wirtschaftliche Leistungsfähigkeit der Versicherungsträger nicht gefährden;
+- 10. die Aufstellung von Vorschriften für die Fachprüfungen der Sozialversicherungsbediensteten;
+- 11. der Abschluß von Gesamtverträgen mit den öffentlich-rechtlichen Interessenvertretungen der Ärzte (Zahnärzte), Dentisten, Hebammen und anderer Vertragspartner der Sozialversicherung nach Maßgabe der Bestimmungen des Sechsten Teiles;
+- 12. die Herausgabe eines Heilmittelverzeichnisses unter Bedachtnahme auf § 133 Abs. 2. In diesem Verzeichnis sind jene Arzneispezialitäten anzuführen, die entweder allgemein oder unter bestimmten Voraussetzungen (zB für gewisse Krankheitsgruppen oder Altersstufen von Patienten, in bestimmter Menge oder Darreichungsform) ohne die sonst notwendige chef- oder kontrollärztliche Bewilligung für Rechnung der Sozialversicherungsträger abgegeben werden können. In diesem Verzeichnis sind ferner jene Stoffe für magistrale Zubereitungen anzuführen, die entweder allgemein oder unter bestimmten Voraussetzungen nur mit vorheriger chef- oder kontrollärztlicher Bewilligung für Rechnung der Sozialversicherungsträger abgegeben werden können;
+- 13. die Definition von Kennzahlen betreffend die Kosten der Verwaltung und der eigenen Einrichtungen der Versicherungsträger sowie die jährliche Durchführung und Auswertung von Vergleichen zwischen diesen Kennzahlen auf der Grundlage der Ergebnisse der Kostenrechnung der einzelnen Versicherungsträger; die Ergebnisse dieser Vergleiche sind der Verbandskonferenz vorzulegen und zusammen mit deren Beschluß den Versicherungsträgern und dem Bundesminister für Arbeit und Soziales zur Kenntnis zu bringen;
+- 14. die Definition von Kennzahlen betreffend die einzelnen Leistungspositionen der Krankenversicherung sowie die jährliche Durchführung und Auswertung von Vergleichen zwischen diesen Kennzahlen auf der Grundlage der Ergebnisse der Erfolgsrechnung der einzelnen Krankenversicherungsträger; Z 13 zweiter Halbsatz ist anzuwenden.
+(4) Zu den zentralen Dienstleistungen im Sinne des Abs. 2 Z 2 gehören:
+- 1. die Vergabe von einheitlichen Versicherungsnummern zur Verwaltung personenbezogener Daten im Rahmen der der Sozialversicherung gesetzlich übertragenen Aufgaben;
+- 2. die Besorgung der Statistik der Sozialversicherung sowie der Statistik der Pflegevorsorge sowohl nach den Weisungen des Bundesministers für Arbeit und Soziales als auch insoweit, als dies zur Erfüllung der gesetzlichen Aufgaben des Hauptverbandes notwendig ist; in diesem Zusammenhang Aufbau und Führung einer Statistikdatenbank mit Hilfe der elektronischen Datenverarbeitung;
+  - 3. a) die Errichtung und Führung einer zentralen Anlage zur Aufbewahrung und Verarbeitung der für die Versicherung bzw. den Leistungsbezug und das Pflegegeld bedeutsamen Daten aller nach den Vorschriften dieses oder eines anderen Bundesgesetzes versicherten Personen sowie Leistungsbezieher einschließlich der Leistungsbezieher nach den Landespflegegeldgesetzen;
+  - b) auf Grund der in dieser Anlage enthaltenen Daten nach Maßgabe der technischen Möglichkeiten auf automationsunterstütztem Weg die Erfüllung der ausdrücklich gesetzlich geregelten Pflichten der Versicherungsträger zur Auskunftserteilung;
+- 4. der Aufbau und die Führung einer Dokumentation des österreichischen Sozialversicherungsrechtes unter Bedachtnahme auf Weisungen des Bundesministers für Arbeit und Soziales mit Hilfe der elektronischen Datenverarbeitung nach Maßgabe des Abs. 10;
+  - 5. a) die Errichtung und der Betrieb eines zentralen Schulungszentrums für die fachliche Aus- und Weiterbildung der Sozialversicherungsbediensteten;
+  - b) die Vorsorge für die fachliche Information der Versicherungsvertreter;
+- 6. die Festlegung (Form und Inhalt) einheitlicher Formulare, Datensatzaufbaue und maschinell lesbarer Datenträger (Magnetbänder, Disketten, Chipkarten usw.) für den gesamten Vollzugsbereich der Sozialversicherung mit Ausnahme der in Abs. 5 Z 12 genannten Formulare;
+- 7. die Erfüllung von Aufgaben nach Maßgabe von Richtlinien gemäß Abs. 5 Z 4, 14 und 21.
+(5) Richtlinien im Sinne des Abs. 2 Z 3 sind aufzustellen:
+- 1. zur Erstellung von Dienstpostenplänen der Sozialversicherungsträger unter Berücksichtigung der Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit sowie unter Bedachtnahme auf sich durch den Einsatz der elektronischen Datenverarbeitung ergebende Rationalisierungspotentiale;
+- 2. über die Gewährung von freiwilligen sozialen Zuwendungen an die Bediensteten der Sozialversicherungsträger (des Hauptverbandes), soweit es sich nicht um Zuwendungen für die im § 49 Abs. 3 Z 17 genannten Zwecke handelt, mit der Maßgabe, daß hiefür beim jeweiligen Versicherungsträger (beim Hauptverband) ein Betrag im Ausmaß eines vom Hauptverband festzusetzenden Hundertsatzes der laufenden Bezüge aller Sozialversicherungsbediensteten im abgelaufenen Geschäftsjahr, höchstens jedoch 2,5 vH dieser laufenden Bezüge, verwendet werden kann;
+- 3. für die fachliche Aus- und Weiterbildung der Sozialversicherungsbediensteten;
+- 4. für die Zusammenarbeit der Versicherungsträger untereinander und mit dem Hauptverband auf dem Gebiet der automationsunterstützten Datenverarbeitung mit dem Ziel der Herstellung kompatibler EDV-Strukturen und der gemeinsamen Entwicklung, Beschaffung und Anwendung der Software unter Beachtung der Grundsätze der Gesamtwirtschaftlichkeit und der Zweckmäßigkeit;
+- 5. für die Koordinierung der Öffentlichkeitsarbeit der Sozialversicherungsträger und des Hauptverbandes;
+- 6. über die Vergabe von Leistungen durch die Sozialversicherungsträger und den Hauptverband;
+- 7. zur Erhebung und Verarbeitung der für die Versicherung bzw. den Leistungsbezug und das Pflegegeld bedeutsamen Daten aller nach den Vorschriften dieses oder eines anderen Bundesgesetzes versicherten Personen und Leistungsbezieher;
+- 8. über die einheitliche Verwendung der Beitragsgruppen, der Symbole und die den einzelnen Beitragsgruppen zugehörigen Versichertenkategorien;
+- 9. über die Beurteilung der Voraussetzungen für eine Herabsetzung der Beitragsgrundlage für Selbstversicherte in der Krankenversicherung (§ 76 Abs. 2 und 3) und über Form und Inhalt diesbezüglicher Anträge;
+- 10. über die Berücksichtigung ökonomischer Grundsätze bei der Krankenbehandlung unter Bedachtnahme auf § 133 Abs. 2. In diesen Richtlinien, die für die Vertragspartner (§§ 338 ff) verbindlich sind, sind jene Behandlungsmethoden anzuführen, die entweder allgemein oder unter bestimmten Voraussetzungen (zB für gewisse Krankheitsgruppen) erst nach einer chef- oder kontrollärztlichen Bewilligung des Versicherungsträgers anzuwenden sind. Durch diese Richtlinien darf der Zweck der Krankenbehandlung nicht gefährdet werden;
+- 11. über die Form der Inanspruchnahme sowie die Festsetzung und die Verrechnung des Kostenersatzes im Falle von Leistungen der Krankenversicherung an Personen mit dem Wohnsitz außerhalb des Sprengels des zuständigen Versicherungsträgers im Sinne des § 129 Abs. 5;
+- 12. über Form und Inhalt sowie die Ausstellung der Krankenscheine (Zahnbehandlungsscheine) und die Dauer ihrer Gültigkeit;
+- 13. über die ökonomische Verschreibweise von Heilmitteln und Heilbehelfen; in diesen Richtlinien soll insbesondere auch unter Bedachtnahme auf die Art und Dauer der Erkrankung bestimmt werden, inwieweit Arzneispezialitäten für Rechnung der Sozialversicherungsträger abgegeben werden können; durch die Richtlinien darf der Heilzweck nicht gefährdet werden;
+- 14. für das Zusammenwirken der Versicherungsträger untereinander und mit dem Hauptverband auf dem Gebiet der maschinellen (automationsunterstützten) Heilmittelabrechnung einschließlich Retaxierung und bei der Auswertung der Ergebnisse dieser Abrechnung mit dem Ziel der Vereinfachung des Abrechnungsvorganges und der Verbesserung der Überprüfungsmöglichkeiten;
+- 15. für das Zusammenwirken der Versicherungsträger untereinander und mit dem Hauptverband im Bereich des Vertragspartnerrechtes, der Leistungserbringung und Leistungsverrechnung;
+- 16. für die Befreiung von der Rezeptgebühr sowie für die Befreiung von der Krankenscheingebühr bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten; in diesen Richtlinien ist der für die Befreiung in Betracht kommende Personenkreis nach allgemeinen Gruppenmerkmalen zu umschreiben; darüber hinaus ist eine Befreiungsmöglichkeit im Einzelfall in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Versicherten sowie der Art und Dauer der Erkrankung vorzusehen;
+- 17. für die Durchführung und Auswertung der Ergebnisse der Jugendlichenuntersuchungen (§ 132a);
+- 18. für die Durchführung und Auswertung der Ergebnisse der Vorsorge(Gesunden)untersuchungen (§ 132b);
+- 19. für die Koordinierung der Aufgaben der Kranken-, Unfall- und Pensionsversicherungsträger bei der Gewährung freiwilliger Leistungen, insbesondere für das koordinierte Zusammenwirken bei der Behandlung von Anträgen;
+- 20. für die Vorgangsweise, insbesondere das koordinierte Zusammenwirken, der Träger der Kranken-, Unfall- und Pensionsversicherung bei der Behandlung und Beurteilung von Leistungsansprüchen und der Erbringung von Leistungen im Rahmen der Rehabilitation; bei der Aufstellung dieser Richtlinien ist insbesondere auf den § 307c Bedacht zu nehmen;
+- 21. für das Zusammenwirken des Hauptverbandes und der Versicherungsträger zur Erreichung einer optimalen Auslastung der Sonderkrankenanstalten (Rehabilitationszentren), Kur-, Genesungs- und Erholungsheime und ähnlichen Einrichtungen im Bereich der Kranken-, Unfall- und Pensionsversicherung;
+- 22. über die Zusammenarbeit der Träger der Kranken- und Unfallversicherung bei der Durchführung der Unfallheilbehandlung im Sinne des § 194;
+- 23. für die einheitliche Anwendung des Bundespflegegeldgesetzes;
+- 24. für die Beurteilung von Vermögensanlagen im Sinne des § 446 Abs. 1 und 2;
+- 25. für die einheitliche Anwendung der Verordnungen der EG und der zwischenstaatlichen Abkommen im Bereich der Sozialen Sicherheit;
+- 26. für die Zusammenarbeit der Versicherungsträger auf Landesebene, soweit davon nicht ein Regelungsbereich betroffen wird, der Gegenstand einer anderen Richtlinie ist oder zu sein hätte;
+- 27. für die Festsetzung von Zuzahlungen gemäß den §§ 155 Abs. 3 und 307d Abs. 6 sowie für die Befreiung von Zuzahlungen bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit gemäß den §§ 154a Abs. 7, 155 Abs. 3, 302 Abs. 4 und 307d Abs. 6; hiebei ist der in Betracht kommende Personenkreis nach allgemeinen Gruppenmerkmalen unter Bedachtnahme auf die wirtschaftlichen und sozialen Verhältnisse zu umschreiben;
+- 28. für die Festsetzung von Obergrenzen von Zuschüssen gemäß den §§ 155 Abs. 4 und 307d Abs. 2 Z 3 unter Bedachtnahme auf die wirtschaftlichen und sozialen Verhältnisse des (der) Versicherten;
+- 29. über Ausnahmen von der Meldungserstattung mittels Datenfernübertragung (§ 41);
+- 30. für das Zusammenwirken der Versicherungsträger untereinander und mit dem Hauptverband auf dem Gebiet eines automationsunterstützten Cash Managements mit dem Ziel der bestmöglichen Veranlagung der finanziellen Mittel und der größtmöglichen Verringerung der Geldverkehrskosten;
+- 31. für den Ersatz der Reise- und Aufenthaltskosten für die Mitglieder der Verwaltungskörper unter Bedachtnahme auf § 3 Abs. 1 Z 3 der Reisegebührenvorschrift 1955, BGBl. Nr. 133.
+(6) Die vom Hauptverband aufgestellten Richtlinien und im Rahmen seines gesetzlichen Wirkungskreises gefaßten Beschlüsse sind für die im Hauptverband zusammengefaßten Versicherungsträger verbindlich; jedoch gelten die gemäß Abs. 5 Z 12 aufgestellten Richtlinien nicht für die Träger der nach den Vorschriften über die Bauernkrankenversicherung, über die Gewerbliche Selbständigenkrankenversicherung und über die Krankenversicherung öffentlich Bediensteter geregelten Krankenversicherung.
+(7) Der Zustimmung des Hauptverbandes bedürfen Beschlüsse der Verwaltungskörper der Versicherungsträger
+- 1. über die Erwerbung, Errichtung oder Erweiterung von Gebäuden, die Zwecken der Verwaltung, der Krankenbehandlung, der Anstaltspflege, der Jugendlichen- und Vorsorge(Gesunden)untersuchungen, der Erbringung von Zahnbehandlung oder Zahnersatz, der Unfallheilbehandlung, der Rehabilitation, der Maßnahmen zur Festigung der Gesundheit, der Krankheitsverhütung oder der Gesundheitsvorsorge dienen sollen, und über die Erwerbung, Errichtung oder Erweiterung von derartigen Zwecken dienenden Einrichtungen in fremden Gebäuden; das gleiche gilt für Umbauten von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist; nach Abschluß des Bauvorhabens ist dem Hauptverband eine von den zuständigen Verwaltungskörpern des Versicherungsträgers gebilligte Schlußabrechnung vorzulegen;
+- 2. über die Erstellung von Dienstpostenplänen (§ 460 Abs. 1), soweit sich diese auf folgende Gehaltsgruppen der Dienstordnung A für die Angestellten bei den Sozialversicherungsträgern Österreichs (DO. A) erstrecken:
+Gehaltsgruppe F – Höherer Dienst,
+Gehaltsgruppe G – Leitender Dienst.
+In den Fällen der Z 1 hat der Hauptverband vor Erteilung der Zustimmung eine Bedarfsprüfung, die sich auf den Bereich der gesamten Sozialversicherung zu erstrecken hat, vorzunehmen; die Zustimmung ist nur dann zu erteilen, wenn ein Bedarf gegeben ist.
+(8) Die Erstellung von Richtlinien gemäß Abs. 3 Z 9, die Aufstellung von Vorschriften gemäß Abs. 3 Z 10 und die Herausgabe eines Heilmittelverzeichnisses gemäß Abs. 3 Z 12 sowie die im Abs. 5 bezeichneten Richtlinien bedürfen der Beurkundung des gesetzmäßigen Zustandekommens durch den Bundesminister für Arbeit und Soziales und sind sodann in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren. Die Richtlinien gemäß § 31 Abs. 3 Z 9 können entsprechend den Abschlüssen der Kollektivverträge für die Versicherungsträger auch rückwirkend geändert werden.
+(9) Soweit den Verlautbarungen in der Fachzeitschrift „Soziale Sicherheit“ ihrem Inhalt nach rechtsverbindliche Kraft zukommt, beginnt diese, wenn in ihnen oder gesetzlich nichts anderes bestimmt ist, nach Ablauf des Tages der Kundmachung; als solcher gilt der Tag, an dem das Heft der Zeitschrift, das die Verlautbarung enthält, herausgegeben und versendet wird. Der Tag der Herausgabe, an dem zugleich die Versendung zu erfolgen hat, ist auf jedem Heft der Zeitschrift anzugeben. Der Bezug der Zeitschrift ist nach Möglichkeit zu erleichtern, der Preis nach Maßgabe der Gestehungskosten festzusetzen. Die Zeitschrift hat bei allen Sozialversicherungsträgern (beim Hauptverband) während der Dienststunden zur unentgeltlichen öffentlichen Einsicht aufzuliegen.
+(10) Die in Abs. 4 Z 4 bezeichnete Dokumentation ist unter besonderer Berücksichtigung der einschlägigen Rechtsvorschriften (Gesetze, Satzungen, Krankenordnungen, Geschäftsordnungen, Richtlinien und dergleichen) und ihrer Änderungen, der hiezu ergangenen Rechtsprechung und wissenschaftlichen Bearbeitung sowie von Angelegenheiten grundsätzlicher Bedeutung aus dem administrativen Bereich in einer Weise aufzubauen und zu führen, daß sie im Rahmen der gesetzlichen Aufgaben des Bundesministeriums für Arbeit und Soziales, der Sozialversicherungsträger, des Hauptverbandes sowie für Zwecke der gesetzgebenden Körperschaften des Bundes verwendbar ist. Der Zugriff zur Dokumentation ist auch den Gerichten, Universitäten und Stellen der Gebietskörperschaften, sofern die von letzteren betriebenen Rechtsdokumentationen auch der Sozialversicherung kostenlos zugänglich gemacht werden, zu ermöglichen. Die Dokumentation ist nach Maßgabe der technischen und organisatorischen Möglichkeiten gegen Ersatz der dadurch zusätzlich entstehenden Kosten den gesetzlichen beruflichen Vertretungen und anderen Stellen und Personen zugänglich zu machen; dieser Kostenersatz kann, wenn dies der Verwaltungsvereinfachung dient, in einer nach dem durchschnittlichen Ausmaß der Inanspruchnahme bemessenen Pauschalabgeltung festgesetzt werden. Der durch den Aufbau und den Betrieb der Dokumentation entstehende Aufwand ist, soweit er nicht durch die Kostenersätze der abfragenden Stellen gedeckt wird und soweit er nicht ausschließlich Interessen des Bundesministeriums für Arbeit und Soziales dient und daher von diesem im Rahmen der Kostenersätze zu ersetzen ist, vom Hauptverband und vom Bundesministerium für Arbeit und Soziales je zur Hälfte zu tragen. Über den Aufbau und die Führung der Dokumentation (oder eines ihrer Teile) können mit Zustimmung des Bundesministers für Arbeit und Soziales auch Vereinbarungen mit anderen Personen abgeschlossen werden, soweit dadurch Kosten eingespart werden können. In solchen Vereinbarungen ist vorzusehen, daß
+- 1. die für die Dokumentation gespeicherten Daten nach Auflösung der Vereinbarung für die Dokumentation erhalten bleiben und
+- 2. die Entscheidungsbefugnis über den Inhalt der Dokumentation und dessen Speicherungsorganisation durch sie nicht verändert wird.
+(11) Die Versicherungsträger dürfen bei ihren Datenverarbeitungen andere Versicherungsträger oder den Hauptverband als Dienstleister im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in Anspruch nehmen, wenn dies aus Gründen der Zweckmäßigkeit und Wirtschaftlichkeit der Verwaltung geboten ist und schutzwürdige Interessen Betroffener oder öffentliche Interessen nicht entgegenstehen. Unter den gleichen Voraussetzungen darf auch der Hauptverband Versicherungsträger als Dienstleister in Anspruch nehmen. Der Hauptverband ist in jenen Fällen, in denen er auf Grund gesetzlicher Bestimmungen für die Versicherungsträger tätig wird, jedenfalls Dienstleister nach § 3 Z 4 und § 13 des Datenschutzgesetzes. Der Hauptverband und die Versicherungsträger haften nicht für Nachteile, die bei der Erfüllung ihrer Auskunftspflichten im Sinne des Abs. 4 Z 3 lit. b auf Grund von Unvollständigkeiten oder Unrichtigkeiten der in ihren Anlagen enthaltenen Daten entstehen.
+(12) Der Hauptverband ist verpflichtet, eine Datenschutzverordnung gemäß § 9 Abs. 2 des Datenschutzgesetzes für alle Sozialversicherungsträger zu erlassen und in der Fachzeitschrift „Soziale Sicherheit“ zu veröffentlichen.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12093472","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
 
@@ -343,6 +534,29 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - a) wenn der Dienstgeber die Vorrechte der Exterritorialität genießt oder wenn dem Dienstgeber im Zusammenhang mit einem zwischenstaatlichen Vertrag oder der Mitgliedschaft Österreichs bei einer internationalen Organisation besondere Privilegien oder Immunitäten eingeräumt sind, oder
 - b) wenn der Dienstgeber (Auftraggeber) im Inland keine Betriebsstätte (Niederlassung, Geschäftsstelle, Niederlage) hat.
 
+## § 36
+<!-- {"label":"§ 36","id":"NOR12093478","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Sonstige meldepflichtige Personen (Stellen).**
+§ 36. (1) Die in den §§ 33 und 34 bezeichneten Pflichten obliegen:
+- 1. für die in einem Ausbildungsverhältnis stehenden Pflichtversicherten (§ 4 Abs. 1 Z. 4 und 5) dem Träger der Einrichtung, in der die Ausbildung erfolgt;
+- 2. für die pflichtversicherten Markthelfer (§ 4 Abs. 3 Z. 5) dem geschäftsführenden Partieführer;
+- 3. für die pflichtversicherten Gepäckträger, die einer Gepäckträgergemeinschaft der Österreichischen Bundesbahnen angehören, dem geschäftsführenden Obmann dieser Gemeinschaft;
+- 4. für die gemäß § 9 durch Verordnung in die Krankenversicherung einbezogenen Personen dem in der Verordnung bestimmten Meldepflichtigen;
+- 5. für die pflichtversicherten Zivildienstleistenden (§ 8 Abs. 1 Z. 4 lit. d) dem Bundesministerium für Inneres;
+- 6. für die pflichtversicherten Zeitsoldaten (§ 8 Abs. 1 Z 1 lit. e und Z 5) dem Bundesminister für Landesverteidigung;
+- 7. für die gemäß § 4 Abs. 1 Z 10 pflichtversicherten Personen dem Bund;
+- 8. für die gemäß § 4 Abs. 1 Z 12 pflichtversicherten ehemaligen Militärpersonen auf Zeit dem Bundesministerium für Landesverteidigung;
+- 9. für die pflichtversicherten Auslandsdienstleistenden (§ 8 Abs. 1 Z 4 lit. d) dem jeweiligen Rechtsträger gemäß § 12b Abs. 3 des Zivildienstgesetzes.
+(2) § 35 Abs. 3 gilt entsprechend.
+(3) Die den Heimarbeitern nach den jeweiligen gesetzlichen Vorschriften über die Heimarbeit arbeitsrechtlich gleichgestellten Personen (§ 4 Abs. 1 Z. 7), ferner die nach § 4 Abs. 3 den Dienstnehmern gleichgestellten vollversicherten selbständig Erwerbstätigen, mit Ausnahme der Markthelfer und der im Abs. 1 Z. 3 bezeichneten Gepäckträger, haben die in den §§ 33 und 34 vorgeschriebenen Meldungen selbst zu erstatten. Das Gleiche gilt für die nach § 8 Abs. 1 Z. 4 lit. a bis c in der Kranken- und Unfallversicherung teilversicherten Personen. Die Bestimmungen der §§ 33 Abs. 1 und 34 Abs. 1 sind hiebei entsprechend anzuwenden.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12093479","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Meldung nur unfallversicherter Personen**
+§ 37. Für die Meldungen der nur in der Unfallversicherung pflichtversicherten mit Ausnahme der im § 7 Z 3 lit. a und b und der im § 8 Abs. 1 Z 3 lit. a, b, h und i genannten Personen sind die Grundsätze der §§ 33 bis 35 und 36 Abs. 3 mit der Maßgabe entsprechend anzuwenden, daß die Meldungen beim zuständigen Träger der Unfallversicherung zu erstatten sind. Für die nach § 8 Abs. 1 Z 3 lit. a und b in der Unfallversicherung Pflichtversicherten sind die Meldungen beim Träger der Pensionsversicherung der in der gewerblichen Wirtschaft selbständig Erwerbstätigen zu erstatten, wobei die Bestimmungen der §§ 18 und 21 des Gewerblichen Sozialversicherungsgesetzes entsprechend anzuwenden sind. Das Nähere wird in der Satzung des Trägers der Unfallversicherung bestimmt.
+
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR12093480","since":"1967-07-01","amended_by":"BGBl. Nr. 201/1967"} -->
 
@@ -360,6 +574,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 
 **Meldung über die Dauer des Präsenzdienstes**
 § 37c. Das Bundesministerium für Landesverteidigung hat für die im § 8 Abs. 1 Z 1 lit. c genannten Personen den Beginn, das Ende und die Art des Präsenzdienstes sowie den Evidenzbereich dem Hauptverband auf automationsunterstütztem Wege mitzuteilen. Das Nähere über die Art, den Umfang und den Zeitpunkt der Mitteilung hat der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Landesverteidigung durch Verordnung festzusetzen.
+
+## § 37d
+<!-- {"label":"§ 37d","id":"NOR12093483","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Meldung über die Dauer des ordentlichen Zivildienstes**
+§ 37d. Das Bundesministerium für Inneres hat für die pflichtversicherten Zivildienstleistenden den Beginn, das Ende und die Art des ordentlichen Zivildienstes dem Hauptverband auf automationsunterstütztem Wege mitzuteilen. Das Nähere über die Art, den Umfang und den Zeitpunkt der Mitteilung hat der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Inneres durch Verordnung festzusetzen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12093484","since":"1956-01-01"} -->
@@ -385,11 +605,38 @@ haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie 
 - 1. die eine Leistung aus einem Versicherungsfall des Alters, der geminderten Arbeitsfähigkeit oder des Todes beantragt haben, wenn sie vom Versicherungsträger nachweislich über den Umfang ihrer Meldeverpflichtung belehrt wurden;
 - 2. die eine Gleitpension (§ 253c) beziehen, mit der Maßgabe, daß auch das jeweilige Ausmaß der wöchentlichen Arbeitszeit zu melden ist.
 
+## § 42
+<!-- {"label":"§ 42","id":"NOR12093488","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Auskünfte zwischen Versicherungsträgern und Dienstgebern**
+§ 42. (1) Auf Anfrage des Versicherungsträgers haben
+- 1. die Dienstgeber,
+- 2. Personen, die Geld- bzw. Sachbezüge gemäß § 49 Abs. 1 und 2 leisten oder geleistet haben, unabhängig davon, ob der Empfänger als Dienstnehmer tätig war oder nicht,
+- 3. sonstige meldepflichtige Personen und Stellen (§ 36),
+- 4. im Fall einer Bevollmächtigung nach § 35 Abs. 3 oder § 36 Abs. 2 auch die Bevollmächtigten,
+längstens binnen 14 Tagen wahrheitsgemäß Auskunft über alle für das Versicherungsverhältnis maßgebenden Umstände zu erteilen. Weiters haben sie den gehörig ausgewiesenen Bediensteten der Versicherungsträger während der Betriebszeit Einsicht in alle Geschäftsbücher und Belege sowie sonstigen Aufzeichnungen zu gewähren, die für das Versicherungsverhältnis von Bedeutung sind. Die Versicherungsträger sind überdies ermächtigt, den Dienstgebern alle Informationen über die bei ihnen beschäftigten oder beschäftigt gewesenen Dienstnehmer zu erteilen, soweit die Dienstgeber diese Informationen für die Erfüllung der Verpflichtungen benötigen, die ihnen in sozialversicherungs- und arbeitsrechtlicher Hinsicht aus dem Beschäftigungsverhältnis der bei ihnen beschäftigten oder beschäftigt gewesenen Dienstnehmer erwachsen.
+(2) Die Bezirksverwaltungsbehörde kann auf Antrag des Versicherungsträgers die nach Abs. 1 auskunftspflichtigen Personen (Stellen) zur Erfüllung der dort angeführten Pflichten verhalten. Entstehen durch diese Maßnahmen der Bezirksverwaltungsbehörde dem Versicherungsträger besondere Auslagen (Kosten von Sachverständigen, Buchprüfern, Reiseauslagen u. dgl.), so kann die Bezirksverwaltungsbehörde diese Auslagen auf Antrag des Versicherungsträgers der auskunftspflichtigen Person (Stelle) auferlegen, wenn sie durch Vernachlässigung der ihr auferlegten Pflichten entstanden sind. Diese Auslagen sind wie Beiträge einzutreiben.
+(3) Reichen die zur Verfügung stehenden Unterlagen für die Beurteilung der für das Versicherungsverhältnis maßgebenden Umstände nicht aus, so ist der Versicherungsträger berechtigt, diese Umstände aufgrund anderer Ermittlungen oder unter Heranziehung von Daten anderer Versicherungsverhältnisse bei demselben Dienstgeber sowie von Daten gleichartiger oder ähnlicher Betriebe festzustellen. Der Versicherungsträger kann insbesondere die Höhe von Trinkgeldern, wenn solche in gleichartigen oder ähnlichen Betrieben üblich sind, anhand von Schätzwerten ermitteln.
+(4) Die Versicherungsträger sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu dem begründeten Verdacht gelangen, daß eine Übertretung arbeitsrechtlicher, gewerberechtlicher oder steuerrechtlicher Vorschriften vorliegt.
+
 ## § 42a
 <!-- {"label":"§ 42a","id":"NOR12093489","since":"1969-01-01","amended_by":"BGBl. Nr. 17/1969"} -->
 
 **Besondere Auskunftspflicht der Inhaber (Bevollmächtigten) von knappschaftlichen und diesen gleichgestellten Betrieben**
 § 42a. Die Inhaber (Bevollmächtigten) von knappschaftlichen und diesen gleichgestellten Betrieben sind verpflichtet, der Versicherungsanstalt des österreichischen Bergbaues jene nichtknappschaftlichen Betriebe bekanntzugeben, die mit Arbeiten im Bereich des knappschaftlichen oder gleichgestellten Betriebes befaßt sind; sie sind ferner verpflichtet, der Versicherungsanstalt des österreichischen Bergbaues alle für die Feststellung der Versicherungszugehörigkeit nach § 15 Abs. 4 erforderlichen Auskünfte über die Art der im Bereich des knappschaftlichen oder gleichgestellten Betriebes vergebenen Arbeiten zu erteilen. § 42 gilt entsprechend.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12093490","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Auskunftspflicht der Versicherten und der Zahlungs(Leistungs)empfänger**
+§ 43. (1) Die Versicherten sowie die Zahlungs(Leistungs)empfänger sind verpflichtet, den Versicherungsträgern über alle für das Versicherungsverhältnis und für die Prüfung bzw. Durchsetzung von Ansprüchen nach den §§ 332 ff. maßgebenden Umstände längstens binnen 14 Tagen wahrheitsgemäß Auskunft zu erteilen.
+(2) Die gemäß § 4 Abs. 4 oder 5 versicherten Personen sind verpflichtet, dem Auftraggeber (Dienstgeber, Gebietskörperschaft) im Sinne des § 4 Abs. 4 Z 1 und 2 alle Auskünfte zu erteilen und alle Änderungen zu melden, die für das Versicherungsverhältnis von Bedeutung sind. Dazu zählen insbesondere Auskünfte über
+- 1. den Vor- und Familiennamen, die Versicherungsnummer (bei Nichtvorhandensein jedenfalls das Geburtsdatum) und die Wohnanschrift,
+- 2. den Zeitpunkt der tatsächlichen Aufnahme und Beendigung der Tätigkeit,
+- 3. das Bestehen einer die Pflichtversicherung ausschließenden anderen Pflichtversicherung auf Grund dieser Tätigkeit,
+- 4. das Bestehen sonstiger Pflichtversicherungen,
+- 5. die Anzahl allfälliger weiterer Auftraggeber (Dienstgeber) innerhalb der letzten sechs Kalendermonate.
+Die §§ 111 bis 113 sind anzuwenden.
 
 ## § 44a
 <!-- {"label":"§ 44a","id":"NOR12093492","since":"1996-07-01","amended_by":"BGBl. Nr. 600/1996"} -->
@@ -434,6 +681,43 @@ der Höchstbeitragsgrundlage nach Abs. 1.
 - b) einer Arbeitsunterbrechung im Sinne des § 11 Abs. 3 lit. c die nach den dort genannten Vorschriften gebührende Vergütung für den Verdienstentgang, mindestens jedoch die Beitragsgrundlage des letzten Beitragszeitraumes vor der Arbeitsunterbrechung;
 - c) einer Minderung der Beitragsgrundlage infolge Ausübung eines öffentlichen Mandates der Betrag, der auf den letzten Beitragszeitraum unmittelbar vor der Minderung der Beitragsgrundlage entfiel.
 
+## § 49
+<!-- {"label":"§ 49","id":"NOR12093497","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Entgelt.**
+§ 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling, Auftragnehmer) aus dem Dienst(Lehr)verhältnis (Auftragsverhältnis) Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses (Auftragsverhältnisses) vom Dienstgeber (Auftraggeber) oder von einem Dritten erhält.
+(2) Sonderzahlungen, das sind Bezüge im Sinne des Abs. 1, die in größeren Zeiträumen als den Beitragszeiträumen gewährt werden, wie zum Beispiel ein 13. oder 14. Monatsbezug, Weihnachts- oder Urlaubsgeld, Gewinnanteile oder Bilanzgeld, sind als Entgelt nur nach Maßgabe der Bestimmungen des § 54 und der sonstigen Bestimmungen dieses Bundesgesetzes, in denen die Sonderzahlungen ausdrücklich erfaßt werden, zu berücksichtigen.
+(3) Als Entgelt im Sinne der Abs. 1 und 2 gelten nicht:
+- 1. Vergütungen des Dienstgebers an den Dienstnehmer (Lehrling), durch welche die durch dienstliche Verrichtungen für den Dienstgeber veranlaßten Aufwendungen des Dienstnehmers abgegolten werden (Auslagenersatz); hiezu gehören insbesondere Beträge, die den Dienstnehmern (Lehrlingen) als Fahrtkostenvergütungen einschließlich der Vergütungen für Wochenend(Familien)heimfahrten, Tages- und Nächtigungsgelder gezahlt werden, soweit sie nach § 26 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, nicht der Einkommensteuer(Lohnsteuer)pflicht unterliegen. Unter Tages- und Nächtigungsgelder fallen auch Vergütungen für den bei Arbeiten außerhalb des Betriebes oder mangels zumutbarer täglicher Rückkehrmöglichkeit an den ständigen Wohnort (Familienwohnsitz) verbundenen Mehraufwand, wie Bauzulagen, Trennungsgelder, Übernachtungsgelder, Zehrgelder, Entfernungszulagen, Aufwandsentschädigungen, Stör- und Außerhauszulagen uä.;
+- 2. Schmutzzulagen, soweit sie nach § 68 Abs. 1, 5 und 7 des Einkommensteuergesetzes 1988 nicht der Einkommensteuer(Lohnsteuer)pflicht unterliegen;
+- 3. Fehlgeldentschädigungen (Zählgelder, Mankogelder) der Dienstnehmer, die im Kassen- oder Zähldienst beschäftigt sind, soweit sie 200 S im Kalendermonat nicht übersteigen;
+- 4. Umzugskostenvergütungen, soweit sie nach § 26 des Einkommensteuergesetzes 1988 nicht der Einkommensteuer(Lohnsteuer)pflicht unterliegen;
+- 5. der Wert der Reinigung der Arbeitskleidung sowie der Wert der unentgeltlich überlassenen Arbeitskleidung, wenn es sich um typische Berufskleidung handelt;
+- 6. Werkzeuggelder, wenn sie auf Grund einer lohngestaltenden Regelung im Sinne des § 68 Abs. 5 Z 1 bis 7 des Einkommensteuergesetzes 1988 gezahlt werden;
+- 7. Vergütungen, die aus Anlaß der Beendigung des Dienst(Lehr)verhältnisses gewährt werden, wie zum Beispiel Abfertigungen, Abgangsentschädigungen, Übergangsgelder;
+- 8. die Beihilfen auf Grund der besonderen gesetzlichen Vorschriften über den Familienlastenausgleich;
+- 9. Zuschüsse des Dienstgebers, die für die Zeit des Anspruches auf laufende Geldleistungen aus der Krankenversicherung gewährt werden, sofern diese Zuschüsse weniger als 50 v. H. der vollen Geld- und Sachbezüge vor dem Eintritt des Versicherungsfalles, wenn aber die Bezüge auf Grund gesetzlicher oder kollektivvertraglicher Regelungen nach dem Eintritt des Versicherungsfalles erhöht werden, weniger als 50 v. H. der erhöhten Bezüge betragen;
+- 10. Jubiläumsgeschenke des Dienstgebers, welche aus Anlaß eines Dienstnehmerjubiläums oder eines Firmenjubiläums gewährt werden, sowie Prämien für Diensterfindungen;
+- 11. freiwillige soziale Zuwendungen des Dienstgebers an alle Dienstnehmer oder bestimmte Gruppen seiner Dienstnehmer oder an den Betriebsratsfonds sowie einmalige soziale Zuwendungen des Dienstgebers, die individuell bezeichneten Dienstnehmern aus einem besonderen Anlaß gewährt werden, wie zum Beispiel Geburtsbeihilfen, Heiratsbeihilfen, Ausbildungs- und Studienbeihilfen, Krankenstandsaushilfen;
+- 12. freie oder verbilligte Mahlzeiten, die der Dienstgeber an nicht in seinen Haushalt aufgenommene Dienstnehmer zur Verköstigung am Arbeitsplatz freiwillig gewährt;
+- 13. Getränke, die der Dienstgeber zum Verbrauch im Betrieb unentgeltlich oder verbilligt abgibt;
+- 14. der Haustrunk im Brauereigewerbe. Darunter ist jenes Bier zu verstehen, das zum Genuß außerhalb des Betriebes unentgeltlich verabreicht wird. Voraussetzung ist, daß der Haustrunk vom Dienstnehmer nicht verkauft werden darf und daß er nur in einer solchen Menge gewährt wird, die einen Verkauf tatsächlich ausschließt;
+- 15. Freitabak, Freizigaretten und Freizigarren an Dienstnehmer in tabakverarbeitenden Betrieben und Freimilch an Dienstnehmer in milchverarbeitenden Betrieben, wenn die gewährten Erzeugnisse nicht verkauft werden dürfen;
+- 16. die Benützung von Einrichtungen und Anlagen, die der Dienstgeber allen Dienstnehmern oder bestimmten Gruppen seiner Dienstnehmer zur Verfügung stellt (zum Beispiel von Erholungs- und Kurheimen, Kindergärten, Betriebsbibliotheken, Sportanlagen);
+- 17. die Teilnahme an Betriebsveranstaltungen und die hiebei empfangenen üblichen Sachzuwendungen, soweit deren Kosten das herkömmliche Ausmaß nicht übersteigen (zum Beispiel Betriebsausflüge, kulturelle Veranstaltungen, Betriebsfeiern);
+  - 18. a) Aufwendungen des Dienstgebers für die Zukunftsicherung seiner Dienstnehmer, soweit diese Aufwendungen für alle Dienstnehmer oder bestimmte Gruppen seiner Dienstnehmer getätigt werden oder dem Betriebsratsfonds zufließen und für den einzelnen Dienstnehmer 4000 S jährlich nicht übersteigen;
+  - b) Beiträge, die der Dienstgeber für seine Dienstnehmer im Sinne des § 2 Z 1 des Betriebspensionsgesetzes leistet, soweit sie nach § 4 Abs. 4 Z 2 lit. a bzw. § 26 Z 7 des Einkommensteuergesetzes 1988 nicht der Einkommen(Lohn)steuerpflicht unterliegen;
+- 19. Zinsenersparnisse bei zinsverbilligten oder unverzinslichen Dienstgeberdarlehen, soweit das Darlehen 100.000 S nicht übersteigt;
+- 20. die unentgeltliche oder verbilligte Beförderung der eigenen Dienstnehmer und deren Angehörigen bei Beförderungsunternehmen, die Beförderung der Dienstnehmer zwischen Wohnung und Arbeitsstätte auf Kosten des Dienstgebers sowie der Ersatz der tatsächlichen Kosten für Fahrten des Dienstnehmers zwischen Wohnung und Arbeitsstätte mit Massenbeförderungsmitteln;
+- 21. in dem an freigestellte Mitglieder des Betriebsrates sowie an Dienstnehmer im Krankheitsfalle fortgezahlten Entgelt enthaltene Zulagen, Zuschläge und Entschädigungen, die nach den Z. 1 bis 20 nicht als Entgelt gelten;
+- 22. das Teilentgelt, das Lehrlingen vom Lehrberechtigten nach § 17a des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, in der Fassung des Art. IV Z. 2 des Entgeltfortzahlungsgesetzes, BGBl. Nr. 399/1974, zu leisten ist;
+- 23. Beträge, die vom Dienstgeber im betrieblichen Interesse für die Ausbildung oder Fortbildung des Dienstnehmers aufgewendet werden; unter den Begriff Ausbildungskosten fallen nicht Vergütungen für die Lehr- und Anlernausbildung;
+- 24. Prämien für Verbesserungsvorschläge im Betrieb, wenn sie auf Grund einer lohngestaltenden Regelung im Sinne des § 68 Abs. 5 Z 1 bis 7 des Einkommensteuergesetzes 1988 gezahlt werden;
+- 25. Nachlässe des Dienstgebers bei Versicherungsprämien seiner Dienstnehmer, soweit diese Nachlässe für alle Dienstnehmer oder bestimmte Gruppen seiner Dienstnehmer gewährt werden und der Preisvorteil für den einzelnen Dienstnehmer nicht über jenen Vorteil hinausgeht, den der Dienstgeber üblicherweise auch anderen Personen, insbesondere anderen Versicherungsnehmern (Groß- und Dauerkunden) gewährt, wenn sie auf Grund einer lohngestaltenden Regelung im Sinne des § 68 Abs. 5 Z 1 bis 7 des Einkommensteuergesetzes 1988 gezahlt werden.
+(4) Der Hauptverband kann, wenn dies zur Wahrung einer einheitlichen Beurteilung der Beitragspflicht bzw. Beitragsfreiheit von Bezügen dient, nach Anhörung der Interessenvertretungen der Dienstnehmer und Dienstgeber feststellen, ob und inwieweit Bezüge im Sinne des Abs. 3 Z 1, 2, 6 oder 11 nicht als Entgelt im Sinne des Abs. 1 gelten. Die Feststellung hat auch das Ausmaß (Höchstausmaß) der Bezüge bzw. Bezugsteile zu enthalten, das nicht als Entgelt im Sinne des Abs. 1 gilt. Derartige Feststellungen sind in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren und für alle Sozialversicherungsträger und Behörden verbindlich. Die Feststellungen sind rückwirkend ab dem Wirksamkeitsbeginn der zugrundeliegenden Regelungen im Sinne des Abs. 3 vorzunehmen.
+(5) Die Bestimmungen der Abs. 1 bis 4 sind auf den Arbeitsverdienst der im § 44 Abs. 1 Z. 4 bezeichneten Personen sinngemäß anzuwenden. Die besonderen Lohnzuschläge (Unkostenzuschläge) gelten jedoch bei den Heimarbeitern, soweit sie 10 v. H. des Entgelts nicht übersteigen, bei den den Heimarbeitern arbeitsrechtlich gleichgestellten Personen (Zwischenmeister, Stückmeister), soweit sie 25 v. H. des Entgelts nicht übersteigen, nicht als Entgelt im Sinne der Abs. 1 und 2. Bei den Zwischenmeistern (Stückmeistern) gelten ferner die Beträge, die von diesen Personen an die in ihrem Betrieb beschäftigten Dienstnehmer und Heimarbeiter als Arbeitslohn gezahlt werden, ferner die Dienstgeberanteile am Sozialversicherungsbeitrag (Arbeitslosenversicherungsbeitrag), der Dienstgeberanteil am Wohnbauförderungsbeitrag, der Dienstgeberbeitrag nach den besonderen Vorschriften über den Familienlastenausgleich und der Entgeltfortzahlungsbeitrag nach dem Entgeltfortzahlungsgesetz nicht als Entgelt im Sinne der Abs. 1 und 2. Über das im zweiten Satz bestimmte Ausmaß hinaus werden besondere Lohnzuschläge (Unkostenzuschläge) nur dann als nicht zum Entgelt gehörend anerkannt, wenn und insoweit sich dies auf Grund von Nachweisungen im Einzelfall bei sinngemäßer Anwendung des Abs. 3 als gerechtfertigt erweist.
+(6) Die Versicherungsträger und die Verwaltungsbehörden sind an rechtskräftige Entscheidungen der Gerichte, in denen Entgeltansprüche des Dienstnehmers (Lehrlings) festgestellt werden, gebunden. Dieser Bindung steht die Rechtskraft der Beitragsvorschreibung nicht entgegen. Diese Bindung tritt nicht ein, wenn der gerichtlichen Entscheidung kein streitiges Verfahren vorangegangen ist oder ein Anerkenntnisurteil gefällt wurde. Die Gerichte erster Instanz haben je eine Ausfertigung der rechtskräftigen Entscheidungen über Entgeltansprüche von Dienstnehmern (Lehrlingen) binnen vier Wochen ab Rechtskraft an die Gebietskrankenkasse jenes Landes zu übersenden, in dem der Sitz des Gerichtes liegt; gleiches gilt für gerichtliche Vergleiche über die genannten Ansprüche.
+
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12093498","since":"1956-01-01"} -->
 
@@ -461,6 +745,14 @@ der allgemeinen Beitragsgrundlage.
 der allgemeinen Beitragsgrundlage.
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind, soweit nichts anderes bestimmt wird, auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 411/1996)
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR12093502","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Allgemeine Beiträge für Teilversicherte.**
+§ 52. (1) Für Teilversicherte nach § 7 ist in den Versicherungen, in die sie einbezogen sind, unbeschadet der Sondervorschriften des § 71, als allgemeiner Beitrag der nach § 51 Abs. 1 in Betracht kommende Hundertsatz von deren allgemeiner Beitragsgrundlage zu entrichten. In der Unfallversicherung der öffentlichen Verwalter (§ 7 Z. 3 lit. c) ist der Beitrag zur Gänze vom Versicherten zu tragen. In der Kranken- und Unfallversicherung der im § 8 Abs. 1 Z. 4 lit. a bis c genannten Personen sind die Beiträge mit dem im § 51 Abs. 1 Z. 1 lit. a für die Krankenversicherung und im § 51 Abs. 1 Z. 2 für die Unfallversicherung genannten Hundertsatz der für sie in Betracht kommenden Beitragsgrundlage zu bemessen; diese Beiträge sind zur Gänze vom Versicherten zu tragen. Im übrigen gilt für die Aufteilung der Beiträge zwischen Versicherten und Dienstgebern § 51 Abs. 3 unbeschadet der Sondervorschriften des § 53.
+(2) Für Teilversicherte nach § 8 Abs. 1 Z. 4 lit. d sind die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 6 lit. a) zu bemessen, wie er im § 51 Abs. 1 Z 1 lit. e bzw. Z. 2 festgesetzt ist; diese Beiträge sind zur Gänze vom Bund bzw. vom jeweiligen Rechtsträger gemäß § 12b Abs. 3 des Zivildienstgesetzes zu tragen.
+(3) Für Teilversicherte nach § 8 Abs. 1 Z 1 lit. e und Z 5 sind die Beiträge mit dem gleichen Hundertsatz der Beitragsgrundlage (§ 44 Abs. 1 Z 7) zu bemessen, wie er in § 51 Abs. 1 Z 1 lit. a bzw. Z 3 lit. a festgesetzt ist; diese Beiträge sind zur Gänze vom Bund zu tragen.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12093503","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -499,6 +791,22 @@ der allgemeinen Beitragsgrundlage.
 (2) Wird die Herabsetzung des Entgeltes vom Dienstgeber nicht oder nicht rechtzeitig gemeldet, so sind die allgemeinen Beiträge bis zum Zeitpunkt der Meldung oder der sonstigen Feststellung auf Grund der bisherigen Beitragsgrundlage zu entrichten.
 (3) Der Versicherungsträger, bei dem die Beiträge einzuzahlen sind, kann auf die Weiterentrichtung der Beiträge über das Ende der Versicherung hinaus (Abs. 1) oder auf die Entrichtung der bisherigen Beiträge (Abs. 2) zur Gänze oder zum Teil verzichten und bereits entrichtete Beiträge dieser Art zurückerstatten.
 (4) Die Verlängerung der Beitragspflicht bewirkt keine Formalversicherung (§ 21).
+
+## § 56a
+<!-- {"label":"§ 56a","id":"NOR12093507","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Beiträge während der Leistung des Präsenzdienstes**
+§ 56a. (1) Für die Dauer des auf Grund der Bestimmungen des Wehrgesetzes 1990 zu leistenden ordentlichen oder außerordentlichen Präsenzdienstes ruht die Beitragspflicht des wehrpflichtigen Versicherten und seines Dienstgebers in der Krankenversicherung.
+(2) Der Bund hat an den Versicherungsträger
+- 1. einen Pauschalbetrag in der Höhe von 449 S (Anm. 1) sowie
+- 2. einen Zusatzbeitrag in der Höhe von 37 S (Anm. 2)
+monatlich für jeden Familienangehörigen gemäß § 123 des im ordentlichen oder außerordentlichen Präsenzdienst stehenden Versicherten (§ 8 Abs. 1 Z 1 lit. c) zu leisten. An die Stelle dieser Beträge treten ab Beginn eines jeden Beitragsjahres (§ 242 Abs. 6) die unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge. Der dreißigste Teil des monatlichen Pauschalbetrages (Zusatzbeitrages) gilt als auf den Tag entfallender Pauschalbetrag (Zusatzbeitrag), der siebenfache Tagespauschalbetrag (Zusatzbeitrag) gilt als auf die Woche entfallender Pauschalbetrag (Zusatzbeitrag).
+(3) Abs. 1 und 2 gelten nicht für Personen, die gemäß § 8 Abs. 1 Z 1 lit. e in der Kranken- bzw. gemäß § 8 Abs. 1 Z 5 in der Kranken- und in der Pensionsversicherung teilversichert sind. Für diese Personen gilt § 52 Abs. 3.
+(_________________
+Anm. 1: gemäß BGBl. Nr. 808/1995 für 1996: 584 S
+gemäß BGBl. Nr. 732/1996 für 1997: 607 S
+Anm. 2: für 1996: 47 S
+für 1997: 49 S)
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12093508","since":"1956-01-01"} -->
@@ -583,6 +891,30 @@ der allgemeinen Beitragsgrundlage.
 **Sicherung der Beiträge.**
 § 66. Die Bestimmungen der §§ 232 und 233 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind auf Beitragsforderungen nach diesem Bundesgesetz mit der Maßgabe entsprechend anzuwenden, daß an Stelle der Abgabenbehörde der Versicherungsträger tritt, der nach § 58 Abs. 6 berufen ist, die Beitragsforderung rechtlich geltend zu machen. Gegen den Sicherstellungsauftrag ist das Rechtsmittel des Einspruches (§ 412) gegeben.
 
+## § 67
+<!-- {"label":"§ 67","id":"NOR12093521","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Haftung für Beitragsschuldigkeiten.**
+§ 67. (1) Wenn mehrere Dienstgeber im Einvernehmen dieselbe Person, wenn auch gegen gesondertes Entgelt, in einer die Pflichtversicherung begründenden Weise beschäftigen, haften sie zur ungeteilten Hand für die Beiträge, denen das Gesamtentgelt zugrunde zu legen ist.
+(2) Dienstgeber, die auf gemeinsame Rechnung einen Betrieb führen, haften zur ungeteilten Hand für die anläßlich dieser Betriebsführung auflaufenden Beiträge, gleichviel, ob sie die Arbeiten nach einem einheitlichen Plan gemeinsam durchführen (Mitunternehmer) oder ob jeder von ihnen einen bestimmten Teil der gesamten Arbeiten selbständig durchführt (Teilunternehmer).
+(3) Fällt einem anderen als dem Dienstgeber die wirtschaftliche Gefahr des Betriebes (der Verwaltung, des Haushaltes, der Tätigkeit) oder der erzielte Gewinn vorwiegend zu, so haften beide zur ungeteilten Hand für die fällig gewordenen Beiträge.
+(4) Wird ein Betrieb übereignet, so haftet der Erwerber für Beiträge, die sein Vorgänger zu zahlen gehabt hätte, unbeschadet der fortdauernden Haftung des Vorgängers sowie der Haftung des Betriebsnachfolgers nach § 1409 ABGB unter Bedachtnahme auf § 1409a ABGB und der Haftung des Erwerbers nach § 25 des Handelsgesetzbuches für die Zeit von höchstens zwölf Monaten vom Tag des Erwerbes zurückgerechnet. Im Fall einer Anfrage beim Versicherungsträger haftet er jedoch nur mit dem Betrag, der ihm als Rückstand ausgewiesen worden ist.
+(5) Abs. 4 gilt nicht bei einem Erwerb im Zuge eines Vollstreckungsverfahrens, bei einem Erwerb aus einer Konkursmasse, im Wege des Ausgleichsverfahrens (auch des fortgesetzten Verfahrens) oder der Überwachung des Schuldners durch Sachwalter der Gläubiger.
+(6) Geht der Betrieb auf
+- 1. einen Angehörigen des Betriebsvorgängers gemäß Abs. 7,
+- 2. eine am Betrieb des Vorgängers wesentlich beteiligte Person gemäß Abs. 8 oder
+- 3. eine Person mit wesentlichem Einfluß auf die Geschäftsführung des Betriebsvorgängers (zB Geschäftsführer, leitender Angestellter, Prokurist) über, so haftet dieser Betriebsnachfolger ohne Rücksicht auf das dem Betriebsübergang zugrunde liegende Rechtsgeschäft wie ein Erwerber gemäß Abs. 4, solange er nicht nachweist, daß er die Beitragsschulden nicht kannte bzw. trotz seiner Stellung im Betrieb des Vorgängers nicht kennen konnte.
+(7) Angehörige gemäß Abs. 6 Z 1 sind:
+- 1. der Ehegatte;
+- 2. die Verwandten in gerader Linie und die Verwandten zweiten und dritten Grades in der Seitenlinie, und zwar auch dann, wenn die Verwandtschaft auf einer unehelichen Geburt beruht;
+- 3. die Verschwägerten in gerader Linie und die Verschwägerten zweiten Grades in der Seitenlinie, und zwar auch dann, wenn die Schwägerschaft auf einer unehelichen Geburt beruht;
+- 4. die Wahl(Pflege)eltern und die Wahl(Pflege)kinder;
+- 5. der Lebensgefährte;
+- 6. unbeschadet der Z 2 die im § 32 Abs. 2 der Konkursordnung genannten Personen.
+(8) Eine Person ist an einem Betrieb wesentlich beteiligt, wenn sie zu mehr als einem Viertel Anteil am Betriebskapital hat. Bei der Beurteilung des Anteiles am Betriebskapital ist der wahre wirtschaftliche Gehalt und nicht die äußere Erscheinungsform des Sachverhaltes maßgebend. Die §§ 22 bis 24 der Bundesabgabenordnung sind sinngemäß anzuwenden.
+(9) Stehen Wirtschaftsgüter, die einem Betrieb dienen, nicht im Eigentum des Betriebsinhabers, sondern im Eigentum einer der im Abs. 6 Z 2 bzw. 3 genannten Personen, so haftet der Eigentümer der Wirtschaftsgüter mit diesen Gütern für die Beiträge, solange er nicht nachweist, daß er die Beitragsschulden nicht kannte bzw. trotz seiner Stellung im Betrieb nicht kennen konnte.
+(10) Die zur Vertretung juristischer Personen oder Personenhandelsgesellschaften (offene Handelsgesellschaft, offene Erwerbsgesellschaft, Kommanditgesellschaft, Kommandit-Erwerbsgesellschaft) berufenen Personen und die gesetzlichen Vertreter natürlicher Personen haften im Rahmen ihrer Vertretungsmacht neben den durch sie vertretenen Beitragsschuldnern für die von diesen zu entrichtenden Beiträge insoweit, als die Beiträge infolge schuldhafter Verletzung der den Vertretern auferlegten Pflichten nicht eingebracht werden können. Vermögensverwalter haften, soweit ihre Verwaltung reicht, entsprechend.
+
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12093522","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
 
@@ -635,6 +967,42 @@ der allgemeinen Beitragsgrundlage.
 - 3. Die Summe des nach Z 2 ermittelten Beitragsaufkommens für alle Gebiets- und Betriebskrankenkassen (ausgenommen die Betriebskrankenkasse der Wiener Verkehrsbetriebe) ist im gleichen Verhältnis wie die Beiträge gemäß Z 1 aufzuteilen.
 - 4. Die Summe der Beträge gemäß Z 1 und 3 abzüglich der Beträge gemäß Z 2 für jede einzelne Gebiets- und Betriebskrankenkasse bildet die Grundlage für den Aufteilungsschlüssel.
 Der Hauptverband hat die vorschußweise einlangenden Beiträge nach dem 20. eines jeden Kalendermonates vorläufig nach einem Schlüssel aufzuteilen und an die zuständigen Träger der Krankenversicherung zu überweisen, der jährlich bis zum 30. November für das Folgejahr nach den gleichen Grundsätzen wie der endgültige Schlüssel nach den jeweils aktuellsten Daten festzusetzen ist. Der Ausgleich ist innerhalb von zwei Monaten nach dem Inkrafttreten der jeweiligen Verordnung vorzunehmen. Hinsichtlich der Bevorschussung der Beiträge gemäß Abs. 2 zweiter und dritter Satz und des Ausgleiches für ein Kalenderjahr ist entsprechend vorzugehen.
+
+## § 74
+<!-- {"label":"§ 74","id":"NOR12093529","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Beiträge für Teilversicherte in der Unfallversicherung.**
+§ 74. (1) Der Beitrag der gemäß § 8 Abs. 1 Z 3 lit. a und b in der Unfallversicherung teilversicherten selbständig Erwerbstätigen wird für das Kalenderjahr mit 595 S (Anm. 1) festgesetzt. An die Stelle des Betrages von 595 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Der Beitrag für die Teilversicherten in der Unfallversicherung nach § 8 Abs. 1 Z 3 lit. e, g und j wird mit 151 S (Anm. 2) für das Kalenderjahr festgesetzt. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
+(2) Die Beiträge der Teilversicherten in der Unfallversicherung nach § 8 Abs. 1 Z. 3 lit. c und f sind von einer kalendertäglichen Beitragsgrundlage zu bemessen, deren Höhe durch die Satzung des Trägers der Unfallversicherung einheitlich für alle in Betracht kommenden Versicherten mit einem festen Betrag, mindestens mit 30 S, höchstens mit dem Betrag der Höchstbeitragsgrundlage in der Unfallversicherung (§ 45 Abs. 1) festzusetzen ist. Der Beitragssatz wird gleichfalls durch die Satzung des Trägers der Unfallversicherung im Rahmen des Erforderlichen einheitlich festgesetzt.
+(3) Die Beiträge sind zur Gänze zu tragen:
+- 1. für die nach § 8 Abs. 1 Z 3 lit. a, b und f in der Unfallversicherung teilversicherten selbständig Erwerbstätigen vom Versicherten;
+- 2. für die nach § 8 Abs. 1 Z. 3 lit. c teilversicherten Teilnehmer an Umschulungs-, Nachschulungs- und sonstigen beruflichen Ausbildungslehrgängen sowie für Lehrende bei solchen Lehrgängen von der den Lehrgang veranstaltenden Körperschaft, für die nach § 8 Abs. 1 Z. 3 lit. c teilversicherten Volontäre vom Inhaber des Betriebes, in dem die Tätigkeit ausgeübt wird, für die nach § 8 Abs. 1 Z. 3 lit. c teilversicherten Personen, die in einer Einrichtung untergebracht sind, die der medizinischen Rehabilitation oder Gesundheitsvorsorge dient, vom Träger der Einrichtung, in der die Unterbringung erfolgt;
+- 3. für die nach § 8 Abs. 1 Z. 3 lit. e teilversicherten Versicherungsvertreter und Beiratsmitglieder von dem in Betracht kommenden Versicherungsträger bzw. vom Hauptverband;
+- 4. für die nach § 8 Abs. 1 Z. 3 lit. g teilversicherten Mitglieder der Organe der gesetzlichen beruflichen Vertretungen (kollektivvertragsfähigen Berufsvereinigungen) von der in Betracht kommenden gesetzlichen beruflichen Vertretung (kollektivvertragsfähigen Berufsvereinigung);
+- 5. für die nach § 8 Abs. 1 Z 3 lit. j teilversicherten Personen vom Bund.
+(4) Auf die Beiträge nach Abs. 1 und 2 sind die Bestimmungen des § 55 über die Dauer der Beitragspflicht, des § 59 über die Verzugszinsen, des § 62 über die Mitteilung von Beitragsrückständen und Beitragsabrechnung, der §§ 64 bis 67 über die Eintreibung und Sicherung der Beiträge sowie die sonstigen Bestimmungen über Beiträge der §§ 68 und 69 entsprechend anzuwenden.
+(5) Als Beitrag für die gemäß § 8 Abs. 1 Z 3 lit. h und i teilversicherten Personen hat die Allgemeine Unfallversicherungsanstalt zuzüglich zu dem aus Mitteln des Familienlastenausgleichsfonds zu leistenden Beitrag jährlich den Betrag bereitzustellen, der zur Deckung des Aufwandes der Unfallversicherung für diese Personen notwendig ist.
+(6) Als Beitrag für die gemäß § 8 Abs. 1 Z 3 lit. k teilversicherten Personen hat der Bund jährlich einen Pauschbetrag in der Höhe von 200 000 S (Anm. 3) zu entrichten. Der Pauschbetrag ist jährlich im vorhinein an die Allgemeine Unfallversicherungsanstalt zu überweisen. An die Stelle des Betrages von 200 000 S (Anm. 3) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
+(___________________
+Anm. 1: gemäß BGBl. Nr. 808/1995 für 1996: 946 S
+gemäß BGBl. Nr. 732/1996 für 1997: 983 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 1 007 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 1 025 S
+Anm. 2: für 1996: 239 S
+für 1997: 248 S
+für 1998: 254 S
+für 1999: 259 S
+Anm. 3: für 1997: 207 800 S
+für 1998: 212 787 S
+für 1999: 216 617 S)
+
+## § 74a
+<!-- {"label":"§ 74a","id":"NOR12093530","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Beiträge für Zusatzversicherte**
+§ 74a. (1) Der Beitrag für die Zusatzversicherung in der Unfallversicherung gemäß § 22a beträgt für jeden Versicherten 16 S, im Falle einer Versicherung nach § 176 Abs. 1 Z 7 lit. b 24 S im Kalenderjahr. Er ist zur Gänze von jenem Rechtsträger, der die Einbeziehung in die Zusatzversicherung beantragt hat, an die Allgemeine Unfallversicherungsanstalt zu entrichten. Reicht dieser Beitrag nicht aus, um den Gesamtaufwand für die Durchführung dieser Zusatzversicherung zu decken, so ist er durch Verordnung des Bundesministers für soziale Verwaltung im erforderlichen Ausmaß festzusetzen.
+(2) Der Bund leistet für jeden in der Zusatzversicherung Versicherten, für den in einem Kalenderjahr ein Beitrag nach Abs. 1 entrichtet wurde, einen Beitrag im selben Ausmaß. Dieser Beitrag ist nach Ablauf des betreffenden Kalenderjahres der Allgemeinen Unfallversicherungsanstalt zu überweisen.
+(3) Die Fälligkeit des Beitrages nach Abs. 1 ist unter Bedachtnahme auf die besonderen Verhältnisse der in Betracht kommenden Versichertengruppen in der Satzung der Allgemeinen Unfallversicherungsanstalt zu regeln.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12093531","since":"1956-01-01"} -->
@@ -800,6 +1168,15 @@ zu überweisen.
 **Verwendung der Mittel.**
 § 81. Die Mittel der Sozialversicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit der Versicherungsträger (des Hauptverbandes) auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen.
 
+## § 82
+<!-- {"label":"§ 82","id":"NOR12093543","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Vergütung für die Mitwirkung an fremden Aufgaben.**
+§ 82. (1) Soweit die Versicherungsträger, ausgenommen die Betriebskrankenkassen, an der Durchführung der Unfall- und Pensionsversicherung bei einem anderen Versicherungsträger nach diesem oder einem anderen Bundesgesetz mitwirken, erhalten sie zur Abgeltung der ihnen daraus erwachsenden Kosten eine Vergütung aus den Beiträgen zu diesen Versicherungen in der Höhe eines Hundertsatzes der abgeführten Beiträge. Das Nähere wird durch Verordnung des Bundesministers für Arbeit und Soziales geregelt, dabei ist die Höhe des Hundertsatzes unter Bedachtnahme auf die Ergebnisse der Kostenrechnung festzusetzen. Für die Einhebung der Zusatzbeiträge fällt keine Vergütung an.
+(2) Soweit die Versicherungsträger auf Grund anderer gesetzlicher Vorschriften oder auf Grund von Vereinbarungen zur Einhebung von Beiträgen, Umlagen u. dgl. für öffentlich-rechtliche Körperschaften oder Einrichtungen verpflichtet sind und in diesen Vorschriften oder Vereinbarungen nicht schon eine Entschädigung festgesetzt ist, gebührt ihnen zur Abgeltung der Kosten eine Vergütung, deren Höhe das Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Finanzen nach Anhörung der beteiligten Stellen festsetzt.
+(3) Soweit der Hauptverband an der Durchführung der dem Arbeitsmarktservice bzw. der Arbeitslosenversicherung gesetzlich übertragenen Aufgaben durch Erhebung, Speicherung und Weitergabe von Daten auf automationsunterstütztem Weg mitwirkt, erhält er zur Abgeltung der ihm daraus erwachsenden Kosten eine Vergütung aus Mitteln der Arbeitslosenversicherung bzw. des Arbeitsmarktservice. Diese ist durch Verordnung des Bundesministers für Arbeit und Soziales unter Zugrundelegung der Ergebnisse der Kostenrechnung festzulegen.
+(4) Soweit die Versicherungsträger zur Mitwirkung an der Durchführung der den Arbeiterkammern und der Bundesarbeitskammer übertragenen Aufgaben durch Erhebung, Speicherung und Weitergabe von Daten gemäß § 45a des Arbeiterkammergesetzes 1992 verpflichtet sind, gebührt ihnen zur Abgeltung der Kosten eine Vergütung, deren Höhe der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen nach Anhörung der beteiligten Stellen festsetzt.
+
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12093544","since":"1982-01-01","amended_by":"BGBl. Nr. 588/1981"} -->
 
@@ -889,12 +1266,34 @@ der Erträge an Versicherungsbeiträgen nicht übersteigen.
 (5) Hat ein Versicherter, dessen Leistungsanspruch in der Unfallversicherung und in der Pensionsversicherung ruht, im Inland Angehörige, so gebührt diesen im Inland sich aufhaltenden Angehörigen, die im Falle des Todes des Versicherten – in der Unfallversicherung im Falle des Todes infolge des Arbeitsunfalles (der Berufskrankheit) – Anspruch auf Hinterbliebenenrente (Pension) haben, eine Rente (Pension) in der Höhe der halben ruhenden Rente (Pension) mit Ausnahme allfälliger Kinderzuschüsse. Zu dieser Rente (Pension) gebühren allfällige Kinderzuschüsse in der Höhe, wie sie zu der ruhenden Rente (Pension) gebühren. Der Anspruch steht in folgender Reihenfolge zu: Ehegatte, Kinder, Eltern, Geschwister.
 (6) Leistungen nach Abs. 4 und 5 gebühren Angehörigen nicht, deren Beteiligung an der strafbaren Handlung, die die Freiheitsstrafe oder die Anhaltung (Abs. 1 Z. 1) verursacht hat, durch rechtskräftiges Erkenntnis des Strafgerichtes oder durch rechtskräftigen Bescheid einer Verwaltungsbehörde festgestellt ist. § 88 Abs. 3 gilt entsprechend.
 
+## § 89a
+<!-- {"label":"§ 89a","id":"NOR12093551","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Ruhen der Leistungsansprüche bei Ableistung des Präsenzdienstes**
+§ 89a. Für die Dauer des aufgrund der Bestimmungen des Wehrgesetzes 1990 zu leistenden ordentlichen oder außerordentlichen Präsenzdienstes – ausgenommen bei den in § 8 Abs. 1 Z 1 lit. e und Z 5 genannten Personen – ruht der Anspruch des Wehrpflichtigen auf Leistungen der gesetzlichen Krankenversicherung für seine Person.
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR12093552","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Zusammentreffen eines Pensionsanspruches aus eigener Pensionsversicherung mit einem Anspruch auf Krankengeld**
+§ 90. Trifft ein Pensionsanspruch aus eigener Pensionsversicherung, ausgenommen ein Anspruch auf Alterspension (Teilpension) gemäß den §§ 253 Abs. 2 und 276 Abs. 2, mit einem Anspruch auf Krankengeld zusammen, so ruht der Pensionsanspruch für die weitere Dauer des Krankengeldanspruches mit dem Betrag des Krankengeldes. Das Ruhen des Pensionsanspruches tritt auch dann ein, wenn während der Dauer der Verwirkung (§ 88 Abs. 1) oder Versagung (§ 142) des Krankengeldanspruches die Pension anfällt oder wieder auflebt.
+
 ## § 90a
 <!-- {"label":"§ 90a","id":"NOR12093553","since":"1969-01-01","amended_by":"BGBl. Nr. 17/1969"} -->
 
 **Zusammentreffen eines Anspruches auf Versehrtenrente mit einem Anspruch auf Krankengeld.**
 § 90a. (1) Trifft der Bezug von Krankengeld mit einem Anspruch auf Versehrtenrente aus der Unfallversicherung zusammen, so ruht, wenn die Arbeitsunfähigkeit Folge des Arbeitsunfalles oder der Berufskrankheit ist, die Versehrtenrente für die weitere Dauer des Krankengeldbezuges mit dem Betrag des Krankengeldes; hiebei sind der Bezug von Versehrtengeld dem Anspruch auf Versehrtenrente und die Zeit, für die gemäß § 138 Abs. 1 Anspruch auf Krankengeld nicht besteht, sowie ein ruhender Anspruch auf Krankengeld dem Bezug des Krankengeldes gleichzuhalten.
 (2) Das Ruhen gemäß Abs. 1 tritt jedoch in dem Ausmaß nicht ein, in dem die Rente unmittelbar vor der Arbeitsunfähigkeit gebührte.
+
+## § 91
+<!-- {"label":"§ 91","id":"NOR12093554","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Berücksichtigung von Erwerbseinkommen bei Leistungen**
+§ 91. (1) Als Erwerbseinkommen gilt, sofern in diesem Bundesgesetz nicht anderes bestimmt wird, bei einer
+- 1. unselbständigen Erwerbstätigkeit das aus dieser Tätigkeit gebührende Entgelt;
+- 2. selbständigen Erwerbstätigkeit der auf den Kalendermonat entfallende Teil der nachgewiesenen Einkünfte aus dieser Tätigkeit. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 292 Abs. 5 und 7 entsprechend anzuwenden.
+Als Erwerbseinkommen auf Grund einer Erwerbstätigkeit gelten auch die im § 23 Abs. 2 des Bezügegesetzes bezeichneten Bezüge.
+(2) Bei der Anwendung der §§ 253 Abs. 2 und 261a Abs. 3 ist ein im Anschluß an einen Entgeltbezug bestehender Anspruch auf Krankengeld dem Erwerbseinkommen im Ausmaß des vorher bezogenen Entgeltes gleichgestellt.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12093559","since":"1984-01-01","amended_by":"BGBl. Nr. 590/1983"} -->
@@ -942,6 +1341,14 @@ der Erträge an Versicherungsbeiträgen nicht übersteigen.
 
 **Rückwirkende Herstellung des gesetzlichen Zustandes bei Geldleistungen.**
 § 101. Ergibt sich nachträglich, daß eine Geldleistung bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zu Unrecht abgelehnt, entzogen, eingestellt, zu niedrig bemessen oder zum Ruhen gebracht wurde, so ist mit Wirkung vom Tage der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
+
+## § 102
+<!-- {"label":"§ 102","id":"NOR12093566","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Verfall von Leistungsansprüchen infolge Zeitablaufes**
+§ 102. (1) Der Anspruch auf Leistungen aus der Krankenversicherung, mit Ausnahme eines Anspruches auf Kostenerstattung (Kostenersatz) oder auf einen Kostenzuschuß, ist vom Anspruchsberechtigten bei sonstigem Verlust binnen zwei Jahren nach seinem Entstehen, bei nachträglicher Feststellung der Versicherungspflicht oder Versicherungsberechtigung binnen zwei Jahren nach Rechtskraft dieser Feststellung geltend zu machen.
+(2) Der Anspruch auf Kostenerstattung (Kostenersatz) oder auf einen Kostenzuschuß ist vom Anspruchsberechtigten bei sonstigem Verlust binnen 42 Monaten nach Inanspruchnahme der Leistung geltend zu machen. Bei nachträglicher Feststellung der Versicherungspflicht oder Versicherungsberechtigung verfällt der Anspruch frühestens nach Ablauf von zwei Jahren nach Rechtskraft dieser Feststellung.
+(3) Der Anspruch auf bereits fällig gewordene Raten zuerkannter Renten (Pensionen) aus der Unfall- und Pensionsversicherung verfällt nach Ablauf eines Jahres seit der Fälligkeit. Diese Frist wird gehemmt, solange dem Anspruchsberechtigten die Inanspruchnahme der Leistungen durch ein unabwendbares Hindernis nicht möglich ist.
 
 ## § 103
 <!-- {"label":"§ 103","id":"NOR12093567","since":"1986-01-01","amended_by":"BGBl. Nr. 111/1986"} -->
@@ -1070,6 +1477,30 @@ sind aus den durchschnittlichen Beitragsgrundlagen für Arbeiter bzw. für Anges
 (9) Zur Feststellung der durchschnittlichen Pensionsleistung ist die Zahl der in jede Monatsbetragsstufe eingereihten Pensionen mit dem Mittelwert dieser Monatsbetragsstufe zu vervielfachen. Dabei ist als unterste Monatsbetragsstufe jene anzunehmen, in die der Grenzbetrag gemäß Abs. 11 fällt. Berücksichtigt wird für die unterste Monatsbetragsstufe der Bereich zwischen dem Grenzwert und der nächsthöheren Monatsbetragsstufengrenze. Die Zahl der in die unterste Monatsbetragsstufe eingereihten Pensionen ist entsprechend der Verkürzung des Monatsbetragsstufenbereiches zu vermindern und die so verminderte Zahl mit dem Mittelwert aus dem Grenzbetrag und der nächsthöheren Monatsbetragsstufengrenze, gerundet auf volle Schilling, zu vervielfachen.
 (10) Die durchschnittliche Pensionsleistung ist der Betrag, der sich aus der Summe der nach Abs. 9 errechneten Beträge für alle Monatsbetragsstufen, geteilt durch die Summe der in diese Monatsbetragsstufen eingereihten Pensionen ergibt. Die durchschnittliche Pensionsleistung ist auf Schilling zu runden.
 (11) Der Grenzbetrag beträgt 4 245 S für das Kalenderjahr 1991. Für jedes weitere Kalenderjahr ist der Grenzbetrag mit dem Produkt der Bruttosteigerungsfaktoren der durchschnittlichen Beitragsgrundlage (Abs. 3) für das Kalenderjahr 1992 bis zum Kalenderjahr, für das der Grenzbetrag gilt, zu vervielfachen und auf volle Schilling zu runden.
+
+## § 108e
+<!-- {"label":"§ 108e","id":"NOR12093579","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Beirat für die Renten- und Pensionsanpassung**
+§ 108e. (1) Beim Bundesministerium für Arbeit und Soziales ist ein Beirat für die Renten- und Pensionsanpassung zu errichten.
+(2) Dem Beirat gehören als stimmberechtigte Mitglieder an:
+je ein Vertreter des Bundeskanzleramtes, des Bundesministeriums für Finanzen und des Bundesministeriums für Arbeit und Soziales;
+je zwei Vertreter der Bundesarbeitskammer und der Wirtschaftskammer Österreich;
+ein Vertreter des Hauptverbandes;
+vier Vertreter des Österreichischen Gewerkschaftsbundes, davon ein Vertreter aus einer der Gewerkschaften des öffentlichen Dienstes;
+je ein Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs und des Landarbeiterkammertages;
+je zwei vom Bundesministerium für Finanzen und vom Bundesministerium für Arbeit und Soziales zu entsendende Fachleute aus dem Bereich der Wirtschafts- oder Sozialwissenschaften, die nach Tunlichkeit die akademische Lehrbefugnis besitzen sollen;
+zwei von der Bundesregierung zu entsendende Bezieher einer Pension nach diesem Bundesgesetz oder nach dem Gewerblichen Sozialversicherungsgesetz oder nach dem Bauern-Sozialversicherungsgesetz.
+Für jedes Mitglied ist gleichzeitig ein Stellvertreter zu entsenden.
+(3) Den Vorsitz im Beirat führt der Bundesminister für Arbeit und Soziales oder ein von ihm bestellter Vertreter. Er hat die Mitglieder des Beirates bei Antritt ihres Amtes zur Amtsverschwiegenheit sowie zur gewissenhaften und unparteiischen Ausübung ihres Amtes zu verpflichten.
+(4) Die Amtsdauer des Beirates beträgt jeweils fünf Jahre. Nach Ablauf der Amtsdauer hat der alte Beirat die Geschäfte so lange weiterzuführen, bis der neue Beirat zusammentritt. Die Zeit der Weiterführung der Geschäfte durch den alten Beirat zählt auf die fünfjährige Amtsdauer des neuen Beirates.
+(5) Der Beirat ist bei Anwesenheit von mindestens zwölf Mitgliedern (Stellvertretern) beschlußfähig. Ein Gutachten des Beirates im Sinne des Abs. 10 kommt nur dann zustande, wenn es der Meinung von mehr als der Hälfte der anwesenden Mitglieder entspricht. Haben mindestens drei Mitglieder eine gemeinsame, von der einfachen Mehrheit des Beirates abweichende Meinung vertreten, ist bei der Erstellung des Gutachtens auch diese Meinung zum Ausdruck zu bringen.
+(6) Die näheren Bestimmungen über die Geschäftsordnung des Beirates erläßt der Bundesminister für Arbeit und Soziales durch Verordnung.
+(7) Die Mitglieder des Beirates versehen ihr Amt auf Grund einer öffentlichen Verpflichtung als Ehrenamt.
+(8) Die Bürogeschäfte des Beirates sind vom Bundesministerium für Arbeit und Soziales zu führen.
+(9) Den Mitgliedern des Beirates und den mit der Führung der Bürogeschäfte beauftragten Bediensteten können Entschädigungen gewährt werden, deren Höhe der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen hat. Die Kosten des Beirates trägt der Bund.
+(10) Der Beirat kann bis zum 15. Juli eines jeden Jahres dem Bundesminister für Arbeit und Soziales eine vorläufige Empfehlung darüber vorlegen, in welcher Höhe der Anpassungsfaktor festgesetzt werden soll. Bis zum 31. Oktober eines jeden Jahres hat der Beirat dem Bundesminister für Arbeit und Soziales in einem Gutachten den Anpassungsfaktor unter Bedachtnahme auf die Grundsätze des § 108f Abs. 3, 4 und 5 vorzuschlagen. Das Gutachten ist unverzüglich in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren.
+(11) Die Behörden des Bundes, die gesetzlichen beruflichen Vertretungen der Versicherten und der Dienstgeber, die Träger der Unfall- und der Pensionsversicherung und der Hauptverband sind verpflichtet, dem Beirat auf Verlangen alle ihnen zur Verfügung stehenden Unterlagen vorzulegen, die zur Erfüllung seiner Aufgaben erforderlich sind. Das Bundesministerium für Arbeit und Soziales hat darüber hinaus von sich aus dem Beirat alljährlich eine Berechnung über die voraussichtliche Gebarung der Träger der Pensionsversicherung nach diesem Bundesgesetz für die folgenden fünf Jahre so rechtzeitig vorzulegen, daß sie dem Beirat bei Erstellung seines Gutachtens zur Verfügung steht.
 
 ## § 108f
 <!-- {"label":"§ 108f","id":"NOR12093580","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
@@ -1235,6 +1666,45 @@ gewährt werden.
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 609/1987)
 (2) Einer Krankheit im Sinne des Abs. 1 Z. 1 ist gleichzuhalten, wenn ein Versicherter (Angehöriger) in nicht auf Gewinn gerichteter Absicht einen Teil seines Körpers zur Übertragung in den Körper eines anderen Menschen spendet. Der Versicherungsfall der Krankheit gilt mit dem Zeitpunkt als eingetreten, in dem die erste ärztliche Maßnahme gesetzt wird, die der späteren Entnahme des Körperteiles voranzugehen hat.
 
+## § 123
+<!-- {"label":"§ 123","id":"NOR12093602","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Anspruchsberechtigung für Angehörige.**
+§ 123. (1) Anspruch auf die Leistungen der Krankenversicherung besteht für Angehörige,
+- 1. wenn sie ihren gewöhnlichen Aufenthalt im Inland haben und
+- 2. wenn sie weder nach der Vorschrift dieses Bundesgesetzes noch nach anderer gesetzlicher Vorschrift krankenversichert sind und auch für sie seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers Krankenfürsorge nicht vorgesehen ist.
+(Anm.: Z 3 aufgehoben durch BGBl. Nr. 13/1962)
+(2) Als Angehörige gelten:
+- 1. der Ehegatte;
+- 2. die ehelichen Kinder, die legitimierten Kinder und Wahlkinder;
+- 3. die unehelichen Kinder einer weiblichen Versicherten;
+- 4. die unehelichen Kinder eines männlichen Versicherten, wenn seine Vaterschaft durch Urteil oder durch Anerkenntnis festgestellt ist (§ 163b ABGB);
+- 5. die Stiefkinder und Enkel, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben;
+- 6. die Pflegekinder, wenn sie vom Versicherten unentgeltlich verpflegt werden oder das Pflegeverhältnis auf einer behördlichen Bewilligung beruht.
+Die ständige Hausgemeinschaft im Sinne der Z. 5 besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält; das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Vormundschafts(Pflegschafts)gerichtes in Pflege eines Dritten befindet.
+(3) Stiefkinder einer Person sind die nicht von ihr abstammenden leiblichen Kinder ihres Ehegatten, und zwar auch dann, wenn der andere leibliche Elternteil des Kindes noch lebt. Die Stiefkindschaft besteht nach Auflösung oder Nichtigerklärung der sie begründenden Ehe weiter.
+(4) Kinder und Enkel (Abs. 2 Z. 2 bis 6) gelten als Angehörige bis zur Vollendung des 18. Lebensjahres. Nach diesem Zeitpunkt gelten sie als Angehörige, wenn und solange sie
+- 1. sich in einer Schul- oder Berufsausbildung befinden, die ihre Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Angehörigeneigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, verlängert sich nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, in der Fassung des Bundesgesetzes BGBl. Nr. 311/1992, betreiben;
+- 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes
+  - a) infolge Krankheit oder Gebrechen erwerbsunfähig sind oder
+  - b) erwerbslos sind.
+Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für die Dauer von 24 Monaten ab den in Z 2 genannten Zeitpunkten gewahrt.
+(5) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten im Rahmen der Altersgrenzen des Abs. 4 Z 1 auch dann als Angehörige, wenn sie sich im Ausland in einer Schul- oder Berufsausbildung befinden; dies gilt auch bei nur vorübergehendem Aufenthalt im Inland.
+(6) Kommt eine mehrfache Angehörigeneigenschaft in Betracht, so wird die Leistung nur einmal gewährt. Leistungspflichtig ist der Versicherungsträger, bei dem die Leistung zuerst in Anspruch genommen wird.
+(7) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
+(8) Durch die Satzung kann nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers bestimmt werden, daß
+- a) auch andere als die in den Abs. 2 und 4 bis 7 bezeichneten Verwandten und die Wahl- und Stiefeltern des (der) Versicherten als Angehörige gelten, wenn sie mit dem (der) Versicherten in Hausgemeinschaft leben und von ihm (ihr) ganz oder überwiegend erhalten werden;
+- b) mit dem (der) Versicherten nicht verwandte andersgeschlechtliche Personen den im Abs. 7 genannten Angehörigen unter den dort bezeichneten Voraussetzungen gleichgestellt sind.
+(9) Eine im Abs. 2 Z 1 sowie Abs. 7 und 8 genannte Person gilt nur als Angehöriger, soweit es sich nicht um eine Person handelt, die
+- a) im § 2 Abs. 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, angeführt ist, oder
+- b) eine Pension nach dem in lit. a genannten Bundesgesetz bezieht, oder
+- c) zu den in § 4 Abs. 2 Z 6 des Gewerblichen Sozialversicherungsgesetzes genannten Personen gehört, oder
+- d) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht.
+(10) Eine im Abs. 2 Z 1 sowie Abs. 7 und 8 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet.
+(11) Als Pflegekinder gemäß Abs. 2 Z 6 gelten auch Kinder, die von einem (einer) Versicherten gepflegt und erzogen werden, wenn sie mit dem (der) Versicherten
+- 1. bis zum dritten Grad verwandt oder verschwägert sind und
+- 2. ständig in Hausgemeinschaft leben.
+
 ## § 125
 <!-- {"label":"§ 125","id":"NOR12093604","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
 
@@ -1263,6 +1733,16 @@ gewährt werden.
 
 **Leistungen bei mehrfacher Versicherung.**
 § 128. Bei mehrfacher Krankenversicherung nach den Bestimmungen dieses oder eines anderen Bundesgesetzes sind die Sachleistungen (die Erstattung von Kosten anstelle von Sachleistungen) für ein und denselben Versicherungsfall nur einmal zu gewähren, und zwar von dem Versicherungsträger, den der Versicherte zuerst in Anspruch nimmt. Die Barleistungen gebühren aus jeder der in Betracht kommenden Versicherungen.
+
+## § 129
+<!-- {"label":"§ 129","id":"NOR12093608","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Leistungen an Personen mit dem Wohnsitz außerhalb des Sprengels des zuständigen Versicherungsträgers.**
+§ 129. (1) Haben Versicherte oder deren Angehörige ihren Wohnsitz außerhalb des Sprengels des für sie zuständigen Versicherungsträgers, so ist auf dessen Ersuchen der für den Wohnsitz zuständige Versicherungsträger verpflichtet, die Leistungen gegen Kostenersatz zu gewähren. In dem Ersuchen sind Art und Ausmaß der zu gewährenden Leistungen zu bezeichnen. Bei der Ermittlung des Kostenersatzes ist die Verrechnung von Kosten für Verwaltungsauslagen ausgeschlossen. Die mit dem Versicherungsträger des Wohnsitzes in vertraglichen Beziehungen stehenden Personen und Einrichtungen (Ärzte, Apotheker, Krankenanstalten usw.) sind zur Leistung nach den für sie geltenden Verträgen auch in diesen Fällen verpflichtet.
+(2) Die im Abs. 1 vorgesehene Regelung gilt entsprechend für den Versicherten und seine Angehörigen, wenn sie während eines vorübergehenden Aufenthaltes außerhalb des Sprengels ihres zuständigen Versicherungsträgers erkranken.
+(3) Erstreckt sich der örtliche Wirkungsbereich eines Versicherungsträgers über das Gebiet eines Landes hinaus, so kann dieser Versicherungsträger, sofern es zur besseren Betreuung der Versicherten und ihrer Angehörigen angebracht ist, einen anderen nach dem Wohnsitz oder gewöhnlichen Aufenthalt des Versicherten (der Angehörigen) zuständigen Versicherungsträger gegen Kostenersatz mit der Erbringung der Leistungen betrauen. Abs. 1 vorletzter und letzter Satz sind entsprechend anzuwenden.
+(4) Das Ersuchen um Betreuung von Versicherten (Angehörigen) ist an die Gebietskrankenkasse zu richten, in deren Sprengel der Wohnsitz oder gewöhnliche Aufenthalt des Versicherten (seiner Angehörigen) liegt.
+(5) Der Hauptverband kann mit Zustimmung des Bundesministers für soziale Verwaltung bindende Richtlinien über die Form der Inanspruchnahme sowie die Festsetzung und die Verrechnung des Kostenersatzes aufstellen. Diese Richtlinien sind in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren.
 
 ## § 131a
 <!-- {"label":"§ 131a","id":"NOR12093611","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
@@ -1379,6 +1859,22 @@ gewährt werden.
 - f) die gemäß § 4 Abs. 4 und 5 pflichtversicherten Personen.
 (3) Nach Abs. 1 Anspruchsberechtigte, die Pflichtmitglieder der Tierärztekammern und die Mitglieder der Österreichischen Dentistenkammer haben den Beginn der Arbeitsunfähigkeit infolge Krankheit dem Versicherungsträger innerhalb einer Woche zu melden. Die Meldung der Arbeitsunfähigkeit durch den behandelnden Arzt oder durch eine Krankenanstalt ist der Meldung durch den Anspruchsberechtigten gleichzuhalten.
 
+## § 139
+<!-- {"label":"§ 139","id":"NOR12093623","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Dauer des Krankengeldanspruches.**
+§ 139. (1) Krankengeldanspruch besteht für ein und denselben Versicherungsfall bis zur Dauer von 26 Wochen, auch wenn während dieser Zeit zu der Krankheit, die die Arbeitsunfähigkeit zuerst verursachte, eine neue Krankheit hinzugetreten ist. Wenn der (die) Anspruchsberechtigte innerhalb der letzten zwölf Monate vor dem Eintritt des Versicherungsfalles mindestens sechs Monate in der Krankenversicherung versichert war, verlängert sich für diese Personen, ausgenommen für die nach § 122 Abs. 2 Z 2 bis 4 Anspruchsberechtigten, die Dauer auf bis zu 52 Wochen.
+(2) Durch die Satzung kann die Höchstdauer des Krankengeldanspruches bis auf 78 Wochen erhöht werden.
+(3) Entsteht nach Wegfall des Krankengeldanspruches vor Ablauf der Höchstdauer neuerlich, und zwar innerhalb von 13 Wochen, infolge der Krankheit, für die der weggefallene Krankengeldanspruch bestanden hat, ein Anspruch auf Krankengeld, so werden die Anspruchszeiten für diese Krankheitsfälle zur Feststellung der Höchstdauer zusammengerechnet; die neuerliche mit Arbeitsunfähigkeit verbundene Erkrankung gilt als Fortsetzung der vorausgegangenen Erkrankung.
+(4) Ist mit dem Wegfall des Krankengeldanspruches die Höchstdauer abgelaufen, so kann ein neuer Anspruch auf Krankengeld infolge der Krankheit, für die der weggefallene Krankengeldanspruch bestanden hat, erst wieder entstehen, wenn der Erkrankte in der Zwischenzeit durch mindestens 13 Wochen in einer den Anspruch auf Krankengeld eröffnenden gesetzlichen Krankenversicherung oder durch mindestens 52 Wochen in einer sonstigen gesetzlichen Krankenversicherung versichert war. Liegen Zeiten einer den Anspruch auf Krankengeld eröffnenden gesetzlichen Krankenversicherung und einer sonstigen gesetzlichen Krankenversicherung vor, so entsteht ein neuer Anspruch, wenn die Zusammenrechnung dieser Zeiten 13 Wochen ergibt, wobei Zeiten einer sonstigen gesetzlichen Krankenversicherung mit einem Viertel der tatsächlich zurückgelegten Dauer zu berücksichtigen sind.
+(5) Die Dauer des Anspruches auf Krankengeld gemäß Abs. 1 erster Satz wird durch das Entstehen eines Anspruches auf Rente aus dem Versicherungsfall des Alters oder aus einem Versicherungsfall der geminderten Arbeitsfähigkeit oder eine Versehrtenrente aus der Unfallversicherung nicht berührt.
+
+## § 140
+<!-- {"label":"§ 140","id":"NOR12093624","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Anrechnung von Zeiten auf die Höchstdauer des Krankengeldanspruches**
+§ 140. Zeiten, für die der Anspruch auf Krankengeld gemäß § 89 oder gemäß § 143 Abs. 1 Z 1, Z 3 zweiter Halbsatz und Z 4 sowie Abs. 6 ruht, sind auf die Höchstdauer gemäß § 139 anzurechnen.
+
 ## § 141
 <!-- {"label":"§ 141","id":"NOR12093625","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
@@ -1401,6 +1897,30 @@ gemäß BGBl. Nr. 732/1996 für 1997: 4 482 S)
 § 142. (1) Das Krankengeld gebührt nicht für die Dauer der Arbeitsunfähigkeit infolge einer Krankheit, die sich der Versicherte durch schuldhafte Beteiligung an einem Raufhandel zugezogen hat oder die sich als unmittelbare Folge der Trunkenheit oder des Mißbrauches von Suchtgiften erweist.
 (2) In den Fällen des Abs. 1 gebührt den im Inland wohnenden bedürftigen Angehörigen in der im § 123 aufgezählten Reihenfolge, wenn ihr Unterhalt mangels anderweitiger Versorgung vorwiegend vom Versicherten bestritten wurde und sie an der Ursache der Versagung nicht schuldhaft beteiligt waren, die Hälfte des Krankengeldes, das dem Versicherten gebührt hätte.
 
+## § 143
+<!-- {"label":"§ 143","id":"NOR12093627","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Ruhen des Krankengeldanspruches.**
+§ 143. (1) Der Anspruch auf Krankengeld ruht:
+- 1. solange die Arbeitsunfähigkeit dem Versicherungsträger nicht gemeldet ist;
+(Anm.: Z 2 aufgehoben durch BGBl. Nr. 676/1991)
+- 3. solange der Versicherte auf Grund gesetzlicher oder vertraglicher Bestimmungen Anspruch auf Weiterleistung von mehr als 50 v. H. der vollen Geld- und Sachbezüge (§ 49 Abs. 1) vor dem Eintritt der Arbeitsunfähigkeit hat; besteht ein Anspruch auf Weiterleistung von 50 v. H. dieser Bezüge, so ruht das Krankengeld zur Hälfte; Folgeprovisionen gelten nicht als weitergeleistete Bezüge;
+- 4. solange dem Versicherten ein Übergangsgeld (§§ 199 oder 306) gewährt wird;
+- 5. solange der Versicherte Zivildienst im Sinne des Zivildienstgesetzes oder einen Auslandsdienst gemäß § 12b des Zivildienstgesetzes leistet;
+- 6. solange der Versicherte Präsenzdienst im Sinne des Wehrgesetzes 1990 leistet und als Zeitsoldat gemäß § 8 Abs. 1 Z 1 lit. e in der Kranken- bzw. gemäß § 8 Abs. 1 Z 5 in der Kranken- und in der Pensionsversicherung teilversichert ist.
+(2) Das Ruhen nach Abs. 1 Z. 1 tritt nicht ein, wenn die Arbeitsunfähigkeit innerhalb einer Woche nach Beginn gemeldet wird. In Fällen, in denen die persönlichen Verhältnisse des Anspruchsberechtigten oder das Vorliegen besonderer Gründe für die nicht rechtzeitige Meldung der Arbeitsunfähigkeit es gerechtfertigt erscheinen lassen, ist das Krankengeld auch für die zurückliegende Zeit zu gewähren.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 676/1991)
+(4) Besteht ein mehrfacher Anspruch auf Krankengeld, so ist Abs. 1 Z. 3 nur auf die Versicherung anzuwenden, die auf einem Beschäftigungsverhältnis beruht, aus dem der Versicherte Anspruch auf Fortbezug von mindestens 50 v. H. der vollen Geld- und Sachbezüge (§ 49 Abs. 1) hat.
+(5) Das Ruhen nach Abs. 1 Z. 3 tritt nicht ein
+- a) während des Bezuges des Teilentgeltes, das Lehrlingen vom Lehrberechtigten nach § 17a des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, in der Fassung des Art. IV Z. 2 des Entgeltfortzahlungsgesetzes, BGBl. Nr. 399/1974, zu leisten ist,
+- b) während des Bezuges des bei Dienstverhinderung gebührenden Entgeltes aus dem Dienstverhältnis eines Hausbesorgers im Sinne des § 14 Abs. 3 des Hausbesorgergesetzes.
+In den Fällen des Abs. 1 Z. 3 hat eine Erhöhung der Geld- und Sachbezüge, die nach dem Beginn der Arbeitsunfähigkeit auf Grund gesetzlicher oder kollektivvertraglicher Regelungen eintritt, außer Betracht zu bleiben.
+(6) Der Versicherungsträger kann verfügen, daß das Krankengeld auf Dauer oder für eine bestimmte Zeit zur Gänze oder teilweise ruht, wenn der Versicherte
+- 1. einer Ladung zum Kontrollarzt ohne wichtigen Grund nicht Folge leistet oder
+- 2. trotz Vorliegens der Voraussetzungen des § 144 Abs. 2 die Anstaltspflege ablehnt oder
+- 3. wiederholt Bestimmungen der Krankenordnung oder Anordnungen des behandelnden Arztes verletzt hat,
+in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verhaltens schriftlich hingewiesen worden ist.
+
 ## § 150a
 <!-- {"label":"§ 150a","id":"NOR12093635","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
 
@@ -1418,6 +1938,18 @@ gemäß BGBl. Nr. 732/1996 für 1997: 4 482 S)
 (5) Die medizinische Hauskrankenpflege wird für ein und denselben Versicherungsfall für die Dauer von längstens vier Wochen gewährt. Darüber hinaus wird sie nach Vorliegen einer chef- oder kontrollärztlichen Bewilligung weitergewährt.
 (6) Medizinische Hauskrankenpflege wird nicht gewährt, wenn der (die) Anspruchsberechtigte in einer der im § 144 Abs. 4 bezeichneten Einrichtungen untergebracht ist.
 
+## § 153
+<!-- {"label":"§ 153","id":"NOR12093638","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**5. UNTERABSCHNITT.**
+**Zahnbehandlung und Zahnersatz; Hilfe bei körperlichen Gebrechen.**
+**Zahnbehandlung und Zahnersatz.**
+§ 153. (1) Zahnbehandlung ist nach Maßgabe der Bestimmungen der Satzung zu gewähren. Als Leistungen der Zahnbehandlung kommen chirurgische Zahnbehandlung, konservierende Zahnbehandlung und Kieferregulierungen, letztere, soweit sie zur Verhütung von schweren Gesundheitsschädigungen oder zur Beseitigung von berufsstörenden Verunstaltungen notwendig sind, in Betracht. Diese Leistungen der Zahnbehandlung können in der Satzung des Versicherungsträgers von der Erfüllung einer Wartezeit abhängig gemacht werden. § 121 Abs. 3 gilt entsprechend.
+(2) Der unentbehrliche Zahnersatz kann unter Kostenbeteiligung des Versicherten gewährt werden. An Stelle der Sachleistung können auch Zuschüsse zu den Kosten eines Zahnersatzes geleistet werden. Das Nähere wird durch die Satzung des Versicherungsträgers bestimmt.
+(3) Zahnbehandlung und Zahnersatz werden als Sachleistungen durch Vertragsärzte, Wahlärzte (§ 131 Abs. 1), nach den Bestimmungen des Dentistengesetzes, BGBl. Nr. 90/1949, auch durch Vertragsdentisten, Wahldentisten (§ 131 Abs. 1), in eigens hiefür ausgestatteten Einrichtungen (Ambulatorien) der Versicherungsträger (des Hauptverbandes) oder in Vertragseinrichtungen gewährt. Für die Zahnbehandlung gilt hiebei § 135 Abs. 2 entsprechend. Insoweit Zuzahlungen zu den Leistungen der Zahnbehandlung und des Zahnersatzes vorgesehen sind, müssen diese in den Zahnambulatorien und bei den freiberuflich tätigen Vertragsfachärzten und Vertragsdentisten gleich hoch sein. In den Satzungen und im Vertrag nicht vorgesehene Leistungen dürfen in den Zahnambulatorien nicht erbracht werden; in den Zahnambulatorien dürfen aber jedenfalls jene Leistungen erbracht werden, die am 31. Dezember 1972 Gegenstand eines Vertrages waren.
+(4) Bei der Inanspruchnahme der chirurgischen oder konservierenden Zahnbehandlung durch einen Vertragszahnarzt oder Vertragsdentisten oder in einer eigenen Einrichtung (Vertragseinrichtung) des Versicherungsträgers ist ein Zahnbehandlungsschein vorzulegen. Der Hauptverband hat hiefür einen einheitlichen, für alle Versicherungsträger gültigen Vordruck aufzulegen. Für jeden Zahnbehandlungsschein (ausgenommen Überweisungsscheine, Zuweisungsscheine) ist vom Anspruchsberechtigten eine Gebühr von 50 S an den Dienstgeber (§ 361 Abs. 3) bzw. an die sonst zur Ausstellung des Zahnbehandlungsscheines verpflichtete Stelle für Rechnung des Versicherungsträgers zu zahlen. § 135 Abs. 3 vierter und fünfter Satz ist anzuwenden.
+(5) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten gilt § 135 Abs. 4 und 5 entsprechend.
+
 ## § 154
 <!-- {"label":"§ 154","id":"NOR12093639","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
@@ -1429,6 +1961,29 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (2) Bei der Festsetzung der Höhe der Zuschüsse nach Abs. 1 für ständig benötigte Hilfsmittel, die nur einmal oder nur kurzfristig verwendet werden können und daher in der Regel mindestens einmal im Monat erneuert werden müssen, ist auf § 137 Abs. 3 entsprechend Bedacht zu nehmen.
 (3) § 137 Abs. 8 gilt entsprechend.
 (4) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Hilfsmitteln erwachsen, gilt § 135 Abs. 4 und 5 entsprechend.
+
+## § 154a
+<!-- {"label":"§ 154a","id":"NOR12093640","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Medizinische Maßnahmen der Rehabilitation in der Krankenversicherung**
+§ 154a. (1) Die Krankenversicherungsträger gewähren, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des § 133 Abs. 2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
+(2) Die Maßnahmen gemäß Abs. 1 umfassen:
+- 1. die Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen;
+- 2. die Gewährung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln einschließlich der notwendigen Änderung, Instandsetzung und Ersatzbeschaffung sowie der Ausbildung im Gebrauch der Hilfsmittel;
+- 3. die Gewährung ärztlicher Hilfe sowie die Versorgung mit Heilmitteln und Heilbehelfen, wenn diese Leistungen unmittelbar im Anschluß an eine oder im Zusammenhang mit einer der in Z 1 und 2 genannten Maßnahmen erforderlich sind.
+(Anm.: Z 4 aufgehoben durch BGBl. Nr. 411/1996)
+In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpassung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln können Reise- und Transportkosten nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen übernommen werden.
+(3) Die in Abs. 2 angeführten Maßnahmen sind bei einem Pensionsversicherungsträger oder einem Unfallversicherungsträger zu beantragen, die den Antrag unverzüglich an den zuständigen Krankenversicherungsträger weiterzuleiten haben, soweit sie diese Maßnahmen nicht selbst gemäß den §§ 302 Abs. 2, 307d Abs. 2 Z 4 oder gemäß § 189 Abs. 2 gewähren bzw. zu gewähren haben oder ihre Gewährung gemäß § 302 Abs. 2 oder gemäß § 191 Abs. 2 an sich ziehen.
+(4) Der Krankenversicherungsträger kann die Durchführung von medizinischen Maßnahmen der Rehabilitation einem Pensionsversicherungsträger mit dessen Zustimmung übertragen. Er hat dem Pensionsversicherungsträger in einem solchen Fall die Kosten zu ersetzen. Die beteiligten Versicherungsträger können jedoch zur Abgeltung der Ersatzansprüche unter Bedachtnahme auf die Anzahl der in Betracht kommenden Fälle und die Höhe der durchschnittlichen Kosten der in diesen Fällen gewährten medizinischen Maßnahmen der Rehabilitation die Zahlung jährlicher Pauschalbeträge vereinbaren.
+(5) Die Krankenversicherungsträger haben die von ihnen jeweils zu treffenden medizinischen Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern, Dienststellen und Einrichtungen im Sinne des § 307c zu koordinieren und aufeinander abzustimmen.
+(6) Die Gewährung von Maßnahmen zur Festigung der Gesundheit bzw. von Maßnahmen der Gesundheitsvorsorge (§§ 155 und 307d) zählt nicht zu den Aufgaben der medizinischen Maßnahmen der Rehabilitation.
+(7) Werden Versicherte (Pensionisten, Angehörige) für Rechnung des Krankenversicherungsträgers in einer der in Abs. 2 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 70 S (Anm. 1) pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1997, der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Der Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Krankenversicherungsträger zu entrichten und darf für jeden Versicherten (Angehörigen) für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
+(_________________
+Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 73 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 75 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 76 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 78 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 
 ## § 154b
 <!-- {"label":"§ 154b","id":"NOR12093641","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
@@ -1655,6 +2210,36 @@ so bleiben diese Zeiten bei der Ermittlung des durchschnittlichen Arbeitsverdien
 **Besondere Bemessungsgrundlage für Personen unter 30 Jahren.**
 § 180. (1) Befand sich der Versicherte zur Zeit des Eintrittes des Versicherungsfalles noch in einer Berufs- oder Schulausbildung, so wird von dem Zeitpunkt ab, in dem die begonnene Ausbildung voraussichtlich abgeschlossen gewesen wäre, die Bemessungsgrundlage jeweils nach der Beitragsgrundlage errechnet, die für Personen gleicher Ausbildung durch Kollektivvertrag festgesetzt ist oder sonst von ihnen in der Regel erreicht wird; hiebei sind solche Erhöhungen der Beitragsgrundlage nicht zu berücksichtigen, die der Versicherte erst nach Vollendung seines 30. Lebensjahres erreicht hätte.
 (2) Die Bestimmung des Abs. 1 ist entsprechend für Versicherte anzuwenden, die zur Zeit des Eintrittes des Versicherungsfalles noch nicht 30 Jahre alt waren, sofern die Errechnung der Bemessungsgrundlage auf diese Art für den Versicherten günstiger ist.
+
+## § 181
+<!-- {"label":"§ 181","id":"NOR12093668","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Bemessungsgrundlage nach festen Beträgen.**
+§ 181. (1) Für die gemäß § 8 Abs. 1 Z 3 lit. a und b Teilversicherten, die selbständig erwerbstätig sind, gilt als Bemessungsgrundlage ein Betrag von 85 360 S (Anm. 1) im Kalenderjahr. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag. Hat ein gemäß § 8 Abs. 1 Z 3 lit. a und b Teilversicherter die Höherversicherung gemäß § 20 Abs. 1 in Anspruch genommen, so erhöht sich die Bemessungsgrundlage um die der Beitragszahlung gemäß § 77 Abs. 4 zugrunde gelegten Beträge.
+(2) Für die gemäß § 3 des Bauern-Sozialversicherungsgesetzes und § 8 Abs. 1 Z 3 lit. d Teilversicherten gilt als Bemessungsgrundlage
+- 1. zur Bemessung der Versehrtenrenten an Schwerversehrte (§ 205 Abs. 4) und der Witwen(Witwer)renten ein Betrag von 85 360 S (Anm. 1) im Kalenderjahr,
+- 2. in allen übrigen Fällen ein Betrag von 42 678 S (Anm. 2) im Kalenderjahr.
+An die Stelle der Beträge von 85 360 S (Anm. 1) und 42 678 S (Anm. 2) treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 9 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachten Beträge.
+(3) Für die gemäß § 11 des Bauern-Sozialversicherungsgesetzes und die gemäß § 19 in der Unfallversicherung Selbstversicherten gilt als Bemessungsgrundlage das 360fache der Beitragsgrundlage gemäß § 76b Abs. 1.
+(4) Für die gemäß § 8 Abs. 1 Z 3 lit. c und f in der Unfallversicherung Teilversicherten gilt als Bemessungsgrundlage das 360fache der Beitragsgrundlage gemäß § 74 Abs. 2.
+(5) Kommen für Versicherte mehrere der in Abs. 1 bis 4 genannten Bemessungsgrundlagen in Betracht, so sind sie unbeschadet der Bestimmungen des § 178 zusammenzurechnen.
+(6) Für die gemäß § 8 Abs. 1 Z 3 lit. k in der Unfallversicherung Teilversicherten, für die aus anderen Dienstverhältnissen, Erwerbstätigkeiten und sonstigen Tätigkeiten keine Bemessungsgrundlage ermittelt werden kann, gilt als Bemessungsgrundlage ein Betrag von 62 999 S (Anm. 3) im Kalenderjahr. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
+(________________
+Anm. 1: gemäß BGBl. Nr. 808/1995 für 1996: 126 008 S
+gemäß BGBl. Nr. 732/1996 für 1997: 126 008 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 127 684 S
+Anm. 2: für 1996: 62 999 S
+für 1997: 62 999 S
+für 1998: 63 837 S
+Anm. 3: für 1997: 62 999 S
+für 1998: 63 837 S)
+
+## § 181a
+<!-- {"label":"§ 181a","id":"NOR12093669","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Bemessungsgrundlage in sonstigen Fällen.**
+§ 181a. (1) Für die gemäß § 8 Abs. 1 Z 3 lit. e, g und k in der Unfallversicherung Teilversicherten ist die Bemessungsgrundlage unter Bedachtnahme auf § 178 nach den §§ 179 bis 181 zu ermitteln.
+(2) Abs. 1 gilt entsprechend für die Ermittlung der Bemessungsgrundlage in den Fällen des § 176, wenn der Verletzte oder Getötete zur Zeit des Eintrittes des Versicherungsfalles in der Unfallversicherung versichert war. Wenn der Versicherungsfall in Ausübung der den Mitgliedern der im § 176 Abs. 1 Z. 7 genannten Körperschaften (Vereinigungen) obliegenden Pflichten eingetreten ist, gilt im Falle einer zu diesem Zeitpunkt bestehenden Zusatzversicherung gemäß § 22a als Bemessungsgrundlage das 1½-fache des sich nach § 181 Abs. 1 jeweils ergebenden Betrages, sofern sich nicht aus der Anwendung der §§ 178 bis 181 eine höhere Bemessungsgrundlage ergibt.
 
 ## § 181b
 <!-- {"label":"§ 181b","id":"NOR12093670","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
@@ -1923,6 +2508,13 @@ für 2001: 131 420 S)
 § 205a. (1) Schwerversehrten (§ 205 Abs. 4) gebührt eine Zusatzrente in der Höhe von 20 v. H. ihrer Versehrtenrente beziehungsweise der Summe ihrer Versehrtenrenten.
 (2) Auf die Zusatzrente sind die Bestimmungen über die Versehrtenrenten entsprechend anzuwenden.
 
+## § 207
+<!-- {"label":"§ 207","id":"NOR12093701","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Kinderzuschuß**
+§ 207. (1) Schwerversehrten wird für jedes Kind (§ 252) ein Kinderzuschuß im Ausmaß von 10 v. H. der Versehrtenrente gewährt. Der sich aus der Summe von Versehrtenrente und Zusatzrente (§ 205a) ergebende Betrag des Kinderzuschusses darf den Betrag von 1 050 S nicht übersteigen. Die Rente und die Kinderzuschüsse dürfen zusammen die Bemessungsgrundlage nicht übersteigen.
+(2) Nach Vollendung des 18. Lebensjahres wird der Kinderzuschuß nur auf besonderen Antrag gewährt.
+
 ## § 208
 <!-- {"label":"§ 208","id":"NOR12093702","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
 
@@ -1935,6 +2527,21 @@ für 2001: 131 420 S)
 **Vorläufige Versehrtenrente, Gesamtvergütung.**
 § 209. (1) Kann die Versehrtenrente während der ersten zwei Jahre nach dem Eintritt des Versicherungsfalles wegen der noch nicht absehbaren Entwicklung der Folgen des Arbeitsunfalles oder der Berufskrankheit ihrer Höhe nach noch nicht als Dauerrente festgestellt werden, so hat der Träger der Unfallversicherung die Versehrtenrente als vorläufige Rente zu gewähren. Spätestens mit Ablauf des zweijährigen Zeitraumes ist die Versehrtenrente als Dauerrente festzustellen; diese Feststellung setzt eine Änderung der Verhältnisse (§ 183 Abs. 1) nicht voraus und ist an die Grundlagen für die Berechnung der vorläufigen Rente nicht gebunden.
 (2) Ist zu erwarten, daß nur eine vorläufige Versehrtenrente zu gewähren ist, so kann der Träger der Unfallversicherung den Versehrten durch eine Gesamtvergütung in der Höhe des voraussichtlichen Rentenaufwandes abfinden. Nach Ablauf des dieser Vergütung zugrunde gelegten Zeitraumes ist auf Antrag unter den Voraussetzungen des § 203 die entsprechende Versehrtenrente zu gewähren, und zwar ab dem auf den Ablauf dieses Zeitraumes folgenden Tag, wenn der Antrag innerhalb von zwei Jahren gestellt wird, ansonsten ab dem Tag der Antragstellung.
+
+## § 210
+<!-- {"label":"§ 210","id":"NOR12093704","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Entschädigung aus mehreren Versicherungsfällen.**
+§ 210. (1) Wird ein Versehrter neuerlich durch einen Arbeitsunfall oder eine Berufskrankheit geschädigt und beträgt die durch diese neuerliche Schädigung allein verursachte Minderung der Erwerbsfähigkeit mindestens 10 vH, so ist die Entschädigung aus diesen mehreren Versicherungsfällen nach Maßgabe der Abs. 2 bis 4 festzustellen, sofern die Gesamtminderung der Erwerbsfähigkeit 20 vH (bei den nach § 8 Abs. 1 Z 3 lit. h und i teilversicherten Schülern und Studenten, ferner bei Mitberücksichtigung einer Berufskrankheit im Sinne des § 177 Abs. 2 50 vH) erreicht. Bei der Feststellung der Gesamtminderung der Erwerbsfähigkeit sind auch zu berücksichtigen:
+- a) ein Dienstunfall oder eine Berufskrankheit nach den §§ 90 bis 92 des Beamten-Kranken- und Unfallversicherungsgesetzes, BGBl. Nr. 200/1967,
+- b) eine anerkannte Schädigung nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964 bzw. dem Opferfürsorgegesetz, BGBl. Nr. 183/1947,
+- c) eine anerkannte Schädigung nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972,
+- d) ein Unfall bzw. eine Krankheit nach § 76 Abs. 2 bis 4 des Strafvollzugsgesetzes, BGBl. Nr. 144/1969,
+- e) Schäden, für die nach Maßgabe des Impfschadengesetzes, BGBl. Nr. 371/1973, Entschädigung zu leisten ist,
+- f) Schädigungen, die von einer auf landesgesetzlichen Vorschriften beruhenden Unfallfürsorgeeinrichtung anerkannt sind.
+(2) Spätestens vom Beginn des dritten Jahres nach dem Eintritt des neuerlichen Versicherungsfalles an ist die Rente nach dem Grad der durch alle Versicherungsfälle verursachten Minderung der Erwerbsfähigkeit festzustellen. Eine abgefundene Versehrtenrente ist bei Bildung der Gesamtrente so zu berücksichtigen, daß die Gesamtrente um den Betrag gekürzt wird, der dem Grad der der abgefundenen Rente zugrundegelegten Minderung der Erwerbsfähigkeit entspricht.
+(3) Die Gesamtrente ist nach der höchsten für die einzelnen Versicherungsfälle in Betracht kommenden Bemessungsgrundlage zu bestimmen. Sie ist, wenn zur Entschädigung der einzelnen Versicherungsfälle verschiedene Träger der Unfallversicherung zuständig sind, von dem für den letzten Versicherungsfall zuständigen Versicherungsträger ohne Anspruch auf Ersatz gegen die anderen Versicherungsträger zu erbringen. Der für die Leistung der Gesamtrente zuständige Versicherungsträger hat auch alle anderen in Betracht kommenden Leistungen aus der Unfallversicherung ohne Anspruch auf Ersatz gegenüber anderen Trägern der Unfallversicherung zu gewähren. Ist die Gesamtrente durch einen Träger der Unfallversicherung nach dem Beamten-Kranken- und Unfallversicherungsgesetz zu bilden, so gilt § 108 Abs. 4 des Beamten-Kranken- und Unfallversicherungsgesetzes.
+(4) Solange die Gesamtrente nach Abs. 2 nicht festgestellt ist, gebührt dem Versehrten unter den Voraussetzungen des Abs. 1 eine Rente entsprechend dem Grade der durch die neuerliche Schädigung allein verursachten Minderung der Erwerbsfähigkeit; dies gilt auch, wenn nur ein Versicherungsfall (Arbeitsunfall oder Berufskrankheit) vorliegt und diesem eine anerkannte Schädigung nach einer der in Abs. 1 angeführten gesetzlichen Vorschriften vorangegangen ist.
 
 ## § 211
 <!-- {"label":"§ 211","id":"NOR12093705","since":"1986-01-01","amended_by":"BGBl. Nr. 111/1986"} -->
@@ -2047,6 +2654,18 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
   - aa) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
   - bb) nach dem Tod des Mannes (der Frau) eine Waisenrente für ein Kind im Sinne des § 252 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 252 Abs. 1 letzter Satz) mit dem anderen Elternteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
 
+## § 215a
+<!-- {"label":"§ 215a","id":"NOR12093711","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Abfertigung und Wiederaufleben der Witwen(Witwer)rente**
+§ 215a. (1) Der Bezieherin (Dem Bezieher) einer Witwen(Witwer)rente (§ 215), die (der) sich wiederverehelicht hat, gebührt eine Abfertigung in der Höhe des 35-fachen Monatsbetrages einer nach § 215 Abs. 1 zu bemessenden Witwen(Witwer)rente, in den Fällen des § 215 Abs. 3 in der Höhe des 35-fachen Monatsbetrages der nach § 215 Abs. 3 gebührenden Witwen(Witwer)rente.
+(2) Wird die neue Ehe durch den Tod des Ehegatten, durch Scheidung oder durch Aufhebung aufgelöst oder wird die neue Ehe für nichtig erklärt, so lebt der Anspruch auf die Witwen(Witwer)rente (Abs. 1) auf Antrag wieder auf, wenn
+- a) die Ehe nicht aus dem alleinigen oder überwiegenden Verschulden der im Abs. 1 bezeichneten Person aufgelöst worden ist oder
+- b) bei Nichtigerklärung der Ehe diese Person als schuldlos anzusehen ist.
+(3) Der Anspruch lebt in der unter Bedachtnahme auf § 108g sich ergebenden Höhe mit dem der Antragstellung folgenden Monatsersten, frühestens jedoch mit dem Monatsersten wieder auf, der dem Ablauf von zweieinhalb Jahren nach dem seinerzeitigen Erlöschen des Anspruches folgt.
+(4) Auf die wiederaufgelebte Witwen(Witwer)rente sind laufende Unterhaltsleistungen und die im § 2 des Einkommensteuergesetzes 1988 angeführten Einkünfte anzurechnen, die der Witwe (dem Witwer) auf Grund aufgelöster oder für nichtig erklärter, vor dem Wiederaufleben der Witwen(Witwer)rente geschlossener Ehen gebühren oder darüber hinaus zufließen, soweit sie eine wiederaufgelebte Witwen(Witwer)pension aus der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz übersteigen. Eine Anrechnung laufender Unterhaltsleistungen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 292 Abs. 5 und 7 entsprechend anzuwenden. Erhält die Witwe (der Witwer) statt laufender Unterhaltsleistungen eine Kapitalabfindung, so ist auf die Rente ein Vierzehntel des Betrages anzurechnen, der sich bei der Annahme eines jährlichen Ertrages von 4 vH des Abfindungskapitals ergeben würde. Geht das Abfindungskapital ohne vorsätzliches Verschulden der Witwe (des Witwers) unter, so entfällt die Anrechnung.
+(5) Werden laufende Unterhaltsleistungen bzw. Einkünfte im Sinne des Abs. 4 bereits im Zeitpunkt des Wiederauflebens der Witwen(Witwer)rente bezogen, wird die Anrechnung ab diesem Zeitpunkt wirksam; in allen anderen Fällen mit dem Beginn des Kalendermonates, der auf den Eintritt des Anrechnungsgrundes folgt.
+
 ## § 217
 <!-- {"label":"§ 217","id":"NOR12093713","since":"1956-01-01"} -->
 
@@ -2158,6 +2777,28 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (3) In Fällen besonderer Härte kann das Bundesministerium für Arbeit und Soziales auch Beiträge als wirksam entrichtet anerkennen, die für Zeiten nach Abs. 1 Z 1 oder 2 nach Ablauf von fünf Jahren seit ihrer Fälligkeit entrichtet werden. Ein Fall besonderer Härte ist insbesondere dann anzunehmen, wenn dem Versicherten ansonst ein Nachteil in seinen versicherungsrechtlichen Verhältnissen erwächst, der unter Berücksichtigung seiner Familien- und Einkommensverhältnisse von wesentlicher Bedeutung ist, und der Versicherte die Unterlassung der Anmeldung zur Versicherung nicht vorsätzlich herbeigeführt hat.
 (4) Die Beitragszeiten werden in dem Zweig der Pensionsversicherung erworben, in dem die Pflichtversicherung begründet wurde (Abs. 1 Z. 1, 2 und 5) oder zu dem die Beiträge zur freiwilligen Versicherung (Abs. 1 Z. 3 und 5) entrichtet worden sind oder der Überweisungsbetrag (Abs. 1 Z. 4 und 6) geleistet worden ist.
 (5) Abweichend von Abs. 1 Z 1 lit. a sind in den Fällen der Pflichtversicherung gemäß § 4 Abs. 4, wenn Beiträge für volle Kalendermonate gezahlt wurden, und in den Fällen der Pflichtversicherung jener Personen, die gemäß § 5 Abs. 1 Z 2 nicht von der Vollversicherung ausgenommen und auf die die Sonderbestimmungen über die Pflichtversicherung bei doppelter oder mehrfacher geringfügiger Beschäftigung anzuwenden sind, Zeiten der Pflichtversicherung in einem Kalendermonat als Beitragszeiten vom Beginn bis zum Ende dieses Kalendermonates im Ausmaß von 30 Tagen anzusehen.
+
+## § 226
+<!-- {"label":"§ 226","id":"NOR12093723","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Beitragszeiten vor dem 1. Jänner 1956.**
+§ 226. (1) Beitragszeiten aus der Zeit vor dem 1. Jänner 1956 sind die Zeiten, die als Beitragszeiten nach den am 31. Dezember 1955 in Geltung gestandenen Vorschriften anerkannt waren; hiezu gehören auch die vor dem 1. Jänner 1919 in der ehemaligen österreichischen Angestellten(Pensions)versicherung erworbenen durch zwischenstaatliche Übereinkommen dem Versicherungsträger eines anderen Staates zugewiesenen Beitragszeiten unter den Voraussetzungen des § 127 Abs. 2 des Angestelltenversicherungsgesetzes 1928, BGBl. Nr. 232/1928, und des § 346 Abs. 1 Z. 2 lit. d des Gewerblichen Sozialversicherungsgesetzes 1938, BGBl. Nr. 1/1938, dagegen nicht die in § 228 Abs. 1 Z. 2 bezeichneten Zeiten; Bestimmungen in den am 31. Dezember 1955 in Geltung gestandenen Vorschriften, nach denen Beitragszeiten nicht im vollen tatsächlichen Ausmaß auf die Wartezeit oder für die Bemessung der Leistungen anzurechnen sind, bleiben außer Betracht. Beitragszeiten vor dem 10. April 1945 werden hiebei – unbeschadet anderer zwischenstaatlicher Regelung – als Beitragszeiten nur anerkannt, wenn sie erworben worden sind:
+- 1. in der österreichischen Sozialversicherung für einen Zeitraum vor Einführung der reichsrechtlichen Sozialversicherung in Österreich oder
+- 2. in der reichsrechtlichen Sozialversicherung für einen Zeitraum nach deren Einführung in Österreich, sofern bei Pflichtversicherung der Beschäftigungsort, bei freiwilliger Versicherung der Wohnort im Gebiete der Republik Österreich lag oder
+- 3. in der reichsrechtlichen Sozialversicherung nach dem 12. März 1938 außerhalb des Gebietes der Republik Österreich, sofern der Versicherte unmittelbar vor dem 13. März 1938 seinen Wohnsitz im Gebiete der Republik Österreich gehabt hat und zu den Personen gehört, die gemäß § 1, § 2 oder § 2a des Staatsbürgerschafts-Überleitungsgesetzes 1949, BGBl. Nr. 276, die österreichische Staatsbürgerschaft besitzen.
+(2) Als Beitragszeiten aus der Zeit vor dem 1. Jänner 1956 gelten auch
+- a) Zeiten eines pensions(renten)versicherungsfreien Dienstverhältnisses, für die eine Nachversicherung durchgeführt oder ein Überweisungsbetrag an einen Versicherungsträger geleistet worden ist,
+- b) Zeiten, für die erstattete Beiträge nach § 311 dieses Bundesgesetzes, nach § 175 des Gewerblichen Sozialversicherungsgesetzes, bzw. nach § 167 des Bauern-Sozialversicherungsgesetzes zurückgezahlt worden sind, sofern diese Zeiten bei der Erstattung der Beiträge als Beitragszeiten im Sinne dieses Bundesgesetzes berücksichtigt worden waren,
+- c) Zeiten, für die ein Überweisungsbetrag zurückgezahlt worden ist oder als zurückgezahlt gilt, sofern diese Zeiten in dem Überweisungsbetrag als Beitragszeiten im Sinne dieses Bundesgesetzes berücksichtigt worden waren, sowie Zeiten, für die aus Anlaß der Aufnahme in das pensionsversicherungsfreie Dienstverhältnis vom Dienstnehmer an den Dienstgeber ein besonderer Pensionsbeitrag geleistet worden ist, sofern für diese Zeiten ein Überweisungsbetrag nach § 311 geleistet worden ist,
+- d) Zeiten, für die ein Überweisungsbetrag nach § 314 bzw. nach § 314a in der vor dem 1. August 1996 geltenden Fassung geleistet worden ist,
+- e) Zeiten eines pensions(renten)versicherungsfreien Dienstverhältnisses, für die nach § 531 eine Nachversicherung als durchgeführt oder ein Überweisungsbetrag als geleistet gilt.
+§ 225 Abs. 4 gilt entsprechend.
+(3) In Fällen besonderer Härte kann das Bundesministerium für soziale Verwaltung die Erwerbung von Beitragszeiten durch Nachentrichtung von Beiträgen für eine vor dem 1. Jänner 1956 gelegene Zeit insoweit als wirksam anerkennen, als für diese Zeit nach den für sie in Geltung gestandenen oder nachträglich für sie getroffenen Bestimmungen Beiträge zu entrichten gewesen wären oder hätten entrichtet werden können. Ein Fall besonderer Härte ist insbesondere dann anzunehmen, wenn dem Versicherten ansonst ein Nachteil in seinen versicherungsrechtlichen Verhältnissen erwächst, der unter Berücksichtigung seiner Familien- und Einkommensverhältnisse von wesentlicher Bedeutung ist, und der Versicherte die Unterlassung der Anmeldung zur Versicherung nicht vorsätzlich herbeigeführt hat.
+(4) Bei Anwendung der Abs. 1 und 3 gelten Beitragszeiten
+- 1. der Invalidenversicherung nach der Reichsversicherungsordnung als Beitragszeiten der Pensionsversicherung der Arbeiter,
+- 2. der ehemaligen österreichischen Angestellten(Pensions)versicherung und der Angestelltenversicherung nach dem Reichsangestelltenversicherungsgesetz als Beitragszeiten der Pensionsversicherung der Angestellten,
+- 3. der ehemaligen österreichischen Provisionsversicherung der Bergarbeiter und Zeiten vollberechtigter Mitgliedschaft bei einer Bruderlade, ferner die Beitragszeiten der knappschaftlichen Pensionsversicherung nach dem Reichsknappschaftsgesetz und der knappschaftlichen Rentenversicherung nach der Verordnung über die Neuregelung der Rentenversicherung im Bergbau vom 4. Oktober 1942, DRGBl. I S. 509, als Beitragszeiten der knappschaftlichen Pensionsversicherung;
+- 4. der Invalidenversicherung nach der Reichsversicherungsordnung auf Grund einer Beschäftigung als Arbeiter, die in einem im Gebiet der Republik Österreich gelegenen Betrieb seit dem 1. Jänner 1939 bis zu der spätestens am 31. Dezember 1955 erfolgten Einbeziehung der Dienstnehmer dieses Betriebes in die knappschaftliche Rentenversicherung zurückgelegt worden sind, als Beitragszeiten der knappschaftlichen Pensionsversicherung.
 
 ## § 227a
 <!-- {"label":"§ 227a","id":"NOR12093725","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1994"} -->
@@ -2675,6 +3316,18 @@ der Alterspension gemäß § 253, die nach den am Stichtag der erhöhten Altersp
 § 262. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und zur Invaliditätspension gebührt für jedes Kind (§ 252) ein Kinderzuschuß. Für die Dauer des Anspruches auf Kinderzuschuß gebührt für ein und dasselbe Kind kein weiterer Kinderzuschuß. Über das vollendete 18. Lebensjahr wird der Kinderzuschuß nur auf besonderen Antrag gewährt.
 (2) Der Kinderzuschuß beträgt 300 S monatlich.
 
+## § 265
+<!-- {"label":"§ 265","id":"NOR12093782","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Abfertigung und Wiederaufleben der Witwen(Witwer)pension**
+§ 265. (1) Der Bezieherin (Dem Bezieher) einer Witwen(Witwer-)pension (§ 258), ausgenommen die Bezieherin (der Bezieher) einer Witwen(Witwer-)pension nach § 258 Abs. 2, die (der) sich wiederverehelicht hat, gebührt eine Abfertigung in der Höhe des 35fachen der Witwen(Witwer-)pension, auf die sie (er) im Zeitpunkt der Schließung der neuen Ehe Anspruch gehabt hat, ausschließlich einer Ausgleichszulage, die in diesem Zeitpunkt gebührt haben.
+(2) Wird die neue Ehe durch den Tod des Ehegatten, durch Scheidung oder durch Aufhebung aufgelöst oder wird die neue Ehe für nichtig erklärt, so lebt der Anspruch auf die Witwen(Witwer)pension (Abs. 1) auf Antrag wieder auf, wenn
+- a) die Ehe nicht aus dem alleinigen oder überwiegenden Verschulden der in Abs. 1 bezeichneten Person aufgelöst worden ist oder
+- b) bei Nichtigerklärung der Ehe diese Person als schuldlos anzusehen ist.
+(3) Der Anspruch lebt in der unter Bedachtnahme auf § 108h sich ergebenden Höhe mit dem der Antragstellung folgenden Monatsersten, frühestens jedoch mit dem Monatsersten wieder auf, der dem Ablauf von zweieinhalb Jahren nach dem seinerzeitigen Erlöschen des Anspruches folgt.
+(4) Auf die wiederaufgelebte Witwen(Witwer)pension sind laufende Unterhaltsleistungen und die im § 2 des Einkommensteuergesetzes 1988 angeführten Einkünfte anzurechnen, die der Witwe (dem Witwer) aufgrund aufgelöster oder für nichtig erklärter, vor dem Wiederaufleben der Witwen(Witwer)pension geschlossener Ehen gebühren oder darüber hinaus zufließen. Eine Anrechnung laufender Unterhaltsleistungen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 292 Abs. 5 und 7 entsprechend anzuwenden. Erhält die Witwe (der Witwer) statt laufender Unterhaltsleistungen eine Kapitalabfindung, so ist auf die Pension ein Vierzehntel des Betrages anzurechnen, der sich bei der Annahme eines jährlichen Ertrages von 4 vH des Abfindungskapitals ergeben würde. Geht das Abfindungskapital ohne vorsätzliches Verschulden der Witwe (des Witwers) unter, so entfällt die Anrechnung.
+(5) Werden laufende Unterhaltsleistungen bzw. Einkünfte im Sinne des Abs. 4 bereits im Zeitpunkt des Wiederauflebens der Witwen(Witwer)pension bezogen, wird die Anrechnung ab diesem Zeitpunkt wirksam, in allen anderen Fällen mit dem Beginn des Kalendermonates, der auf den Eintritt des Anrechnungsgrundes folgt.
+
 ## § 266
 <!-- {"label":"§ 266","id":"NOR12093783","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
@@ -2899,6 +3552,91 @@ für 2001: 165 781 S)
 **Abfindung.**
 § 291. § 269 ist entsprechend anzuwenden.
 
+## § 292
+<!-- {"label":"§ 292","id":"NOR12093817","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**ABSCHNITT V**
+**Ausgleichszulage zu Pensionen aus der Pensionsversicherung**
+**Voraussetzungen für den Anspruch auf Ausgleichszulage**
+§ 292. (1) Erreicht die Pension zuzüglich eines aus übrigen Einkünften des Pensionsberechtigten erwachsenden Nettoeinkommens und der gemäß § 294 zu berücksichtigenden Beträge nicht die Höhe des für ihn geltenden Richtsatzes (§ 293), so hat der Pensionsberechtigte, solange er seinen gewöhnlichen Aufenthalt im Inland hat, nach Maßgabe der Bestimmungen dieses Abschnittes Anspruch auf eine Ausgleichszulage zur Pension.
+(2) Bei Feststellung des Anspruches nach Abs. 1 ist auch das gesamte Nettoeinkommen des (der) im gemeinsamen Haushalt lebenden Ehegatten (Ehegattin) unter Bedachtnahme auf § 294 Abs. 4 zu berücksichtigen.
+(3) Nettoeinkommen im Sinne der Abs. 1 und 2 ist, soweit im folgenden nichts anderes bestimmt wird, die Summe sämtlicher Einkünfte in Geld oder Geldeswert nach Ausgleich mit Verlusten und vermindert um die gesetzlich geregelten Abzüge. Für die Bewertung der Sachbezüge gilt, soweit nicht Abs. 8 anzuwenden ist, die Bewertung für Zwecke der Lohnsteuer mit der Maßgabe, daß als Wert der vollen freien Station der Betrag von 2 654 S (Anm. 1) heranzuziehen ist; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1994, der unter Bedachtnahme auf § 108 Abs. 9 mit dem Anpassungsfaktor (§ 108f) vervielfachte Betrag. Im Falle des Bezuges einer Hinterbliebenenpension (§ 257) vermindert sich dieser Betrag, wenn für die Ermittlung der Ausgleichszulage zur Pension des verstorbenen Ehegatten (Elternteiles) Abs. 8 anzuwenden war oder anzuwenden gewesen wäre und der (die) Hinterbliebene nicht Eigentümer (Miteigentümer) des land(forst)wirtschaftlichen Betriebes war, für Einheitswerte unter 60 000 S im Verhältnis des maßgeblichen Einheitswertes zu dem genannten Einheitswert, gerundet auf volle Schilling; Entsprechendes gilt auch bei der Bewertung von sonstigen Sachbezügen.
+(4) Bei Anwendung der Abs. 1 bis 3 haben außer Betracht zu bleiben:
+- a) die Wohnbeihilfen nach dem Wohnbauförderungsgesetz 1968, BGBl. Nr. 280/1967, bzw. nach dem Wohnungsverbesserungsgesetz, BGBl. Nr. 426/1969, und vom Bund, den Ländern oder Gemeinden zur Erleichterung der Tragung des Mietzinsaufwandes (der Mietzinsmehrbelastung) gewährte Beihilfen (Abgeltungsbeträge);
+- b) die Beihilfen nach den besonderen Vorschriften über den Familienlastenausgleich sowie die Beihilfen nach dem Studienförderungsgesetz 1992 und dem Schülerbeihilfengesetz;
+- c) die Kinderzuschüsse sowie die Renten(Pensions)sonderzahlungen aus der Sozialversicherung;
+- d) Einkünfte, die wegen des besonderen körperlichen Zustandes gewährt werden (Pflegegeld, Blindenzulagen, Schwerstbeschädigtenzulagen, Zuschüsse zu den Kosten für Diätverpflegung und dergleichen);
+- e) Bezüge aus Unterhaltsansprüchen privater Art, die nach § 294 berücksichtigt werden;
+- f) Bezüge aus Leistungen der Sozialhilfe und der freien Wohlfahrtspflege;
+- g) einmalige Unterstützungen der gesetzlichen beruflichen Vertretungen, Gewerkschafts- und Betriebsratsunterstützungen und Gnadenpensionen;
+- h) von Lehrlingsentschädigungen ein Betrag von 1 140 S (Anm. 2) monatlich; an die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag;
+- i) nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, und dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, gewährte Grund- und Elternrenten, ein Drittel der nach dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, gewährten Beschädigten- und Witwenrenten sowie die Elternrenten einschließlich einer allfälligen Zusatzrente (§§ 23 Abs. 3, 33 Abs. 1 bzw. 44 Abs. 1 und 45 Heeresversorgungsgesetz), ferner eine nach ausländischen Rechtsvorschriften gewährte Rentenleistung, die aus dem Anlaß des Kampfes oder des Einsatzes gegen den Nationalsozialismus gebührt;
+- k) Leistungen auf Grund der Bestimmungen des Teiles I des österreichisch-deutschen Finanz- und Ausgleichsvertrages, BGBl. Nr. 283/1962;
+- l) Leistungen auf Grund der Aufgabe, Übergabe, Verpachtung oder anderweitigen Überlassung eines land(forst)wirtschaftlichen Betriebes, wenn Abs. 8 bzw. Abs. 9 zur Anwendung gelangt;
+- m) nach dem Bundesgesetz über die Gewährung von Hilfeleistungen an Opfer von Verbrechen, BGBl. Nr. 288/1972, gewährte Geldleistungen.
+(5) Der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb sind 70 vH des Versicherungswertes (§ 23 des Bauern-Sozialversicherungsgesetzes) dieses Betriebes zugrunde zu legen. § 23 Abs. 10 des Bauern-Sozialversicherungsgesetzes ist hiebei nicht anzuwenden. Dieser Betrag, gerundet auf volle Schilling, gilt als monatliches Nettoeinkommen aus einem land(forst)wirtschaftlichen Betrieb.
+(Anm.: Abs. 6 aufgehoben durch Art. IV Z 28 lit. d, BGBl. Nr. 704/1976)
+(7) Steht das Recht zur Bewirtschaftung des land(forst)wirtschaftlichen Betriebes auf eigene Rechnung und Gefahr nicht einer einzigen Person zu, so gilt das gemäß Abs. 5 ermittelte Nettoeinkommen nur im Verhältnis der Anteile am land(forst)wirtschaftlichen Betrieb als Nettoeinkommen.
+(8) Wurde die Bewirtschaftung eines land(forst)wirtschaftlichen Betriebes aufgegeben, der Betrieb übergeben, verpachtet oder auf andere Weise jemandem zur Bewirtschaftung überlassen, so ist bei Ermittlung des Einkommens des bisherigen Eigentümers (des Verpächters) ohne Rücksicht auf Art und Ausmaß der ausbedungenen Leistungen vom Einheitswert der übergebenen, verpachteten oder zur Bewirtschaftung überlassenen land(forst)wirtschaftlichen Flächen auszugehen, sofern die Übergabe (Verpachtung, Überlassung) nicht mehr als zehn Jahre, gerechnet vom Stichtag, zurückliegt. Bei einer Übergabe (Verpachtung, Überlassung) vor dem Stichtag ist vom durchschnittlichen Einheitswert (Abs. 10), in allen übrigen Fällen von dem auf die übergebenen Flächen entfallenden Einheitswert im Zeitpunkt der Übergabe (Verpachtung, Überlassung) auszugehen. Als monatliches Einkommen gilt für Personen, die mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben, bei einem Einheitswert von 77 000 S und darüber sowie bei alleinstehenden Personen bei einem Einheitswert von 54 000 S und darüber ein Betrag von 35 vH des Richtsatzes, und zwar
+- 1. für alleinstehende Personen und für Pensionsberechtigte auf Witwen(Witwer)pension bzw. auf Waisenpension des Richtsatzes nach § 293 Abs. 1 lit. a bb,
+- 2. für alle übrigen Personen des Richtsatzes nach § 293 Abs. 1 lit. a aa,
+gerundet auf volle Schilling. Diese Beträge vermindern sich für Einheitswerte unter 77 000 S und 54 000 S im Verhältnis des maßgeblichen Einheitswertes zu den genannten Einheitswerten, gerundet auf volle Schilling. Abs. 7 ist entsprechend anzuwenden.“
+(9) Ist die Gewährung von Gegenleistungen (Ausgedingsleistungen) aus einem übergebenen (aufgegebenen) land(forst)wirtschaftlichen Betrieb in Geld oder Güterform (landwirtschaftliche Produkte, unentgeltlich beigestellte Unterkunft) aus Gründen, die der Einflußnahme des Ausgleichszulagenwerbers entzogen sind, am Stichtag zur Gänze ausgeschlossen oder später unmöglich geworden, so hat eine Ermittlung des Einkommens des bisherigen Eigentümers (Verpächters) zu unterbleiben, und zwar so lange, wie diese Voraussetzungen zutreffen und die Unterlassung der Erbringung von Ausgedingsleistungen dem Ausgleichszulagenwerber nicht zugerechnet werden kann.
+(10) Soweit ein durchschnittlicher Einheitswert gemäß Abs. 8 heranzuziehen ist, ist er durch eine Teilung der Summe der Einheitswerte, die für den land(forst)wirtschaftlichen Betrieb in den einzelnen der letzten 120 Kalendermonate vor dem Stichtag im Sinne des Abs. 11 in Betracht kommen, durch die Anzahl der Monate während dieses Zeitraumes, in denen der land(forst)wirtschaftliche Betrieb (ein Teil dieses Betriebes) noch nicht übergeben (verpachtet, überlassen) war, zu ermitteln.
+(11) Bei der Berücksichtigung der Einheitswerte für jeden nach Abs. 10 in Betracht kommenden Monat ist von dem jeweils für den land(forst)wirtschaftlichen Betrieb bzw. die land(forst)wirtschaftliche Fläche festgestellten Einheitswert unter Hinzurechnung der Einheitswerte der verpachteten, aber ohne die zugepachteten Flächen auszugehen.
+(12) Als Einheitswert im Sinne der Abs. 8, 10 und 11 gilt der für Zwecke der Sozialversicherung maßgebliche Einheitswert. Einheitswerte aus der Zeit vor dem 1. Jänner 1983 sind mit dem Faktor 1,1575 zu vervielfachen.
+(13) In den Fällen des § 100 Abs. 2 erster Satz bleibt für die Anwendung der Abs. 8, 10 und 11 der Stichtag der erloschenen Pension weiterhin maßgebend. Das gleiche gilt für den Anfall einer Hinterbliebenenpension nach einem Pensionsempfänger, sofern der Anspruchsberechtigte auf Hinterbliebenenpension Eigentümer bzw. Miteigentümer des übergebenen (verpachteten, überlassenen) Betriebes bzw. der Fläche gewesen ist.
+(_________________
+Anm. 1: gemäß BGBl. Nr. 808/1995 für 1996: 2 860 S
+gemäß BGBl. Nr. 732/1996 für 1997: 2 860 S
+Anm. 2: für 1996: 1 817 S
+für 1997: 1 888 S)
+
+## § 293
+<!-- {"label":"§ 293","id":"NOR12093818","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Richtsätze**
+§ 293. (1) Der Richtsatz beträgt unbeschadet der Bestimmungen des Abs. 2
+- a) für Pensionsberechtigte aus eigener Pensionsversicherung,
+  - aa) wenn sie mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben 10 700 S (Anm. 1),
+  - bb) wenn die Voraussetzungen nach aa) nicht zutreffen 7 500 S (Anm. 2),
+- b) für Pensionsberechtigte auf Witwen(Witwer)pension 7 500 S (Anm. 2),
+- c) für Pensionsberechtigte auf Waisenpension:
+  - aa) bis zur Vollendung des 24. Lebensjahres 2 801 S (Anm. 3),
+falls beide Elternteile verstorben sind 4 206 S (Anm. 4),
+  - bb) nach Vollendung des 24. Lebensjahres 4 976 S (Anm. 5),
+falls beide Elternteile verstorben sind 7 500 S (Anm. 2).
+Der Richtsatz gemäß lit. a erhöht sich um 799 S (Anm. 6) für jedes Kind (§ 252), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
+(2) An die Stelle der Richtsätze und der Richtsatzerhöhung gemäß Abs. 1 treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1995, die unter Bedachtnahme auf § 108 Abs. 9 mit dem Anpassungsfaktor (§ 108f) vervielfachten Beträge.
+(3) Hat eine Person Anspruch auf mehrere Pensionen aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz, so ist der höchste der in Betracht kommenden Richtsätze anzuwenden. In diesem Fall gebührt die Ausgleichszulage zu der Pension, zu der vor Anfall der weiteren Pension Anspruch auf Ausgleichszulage bestanden hat, sonst zur höheren Pension.
+(4) Haben beide Ehegatten Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
+(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 411/1996)
+(_________________
+Anm. 1: gemäß BGBl. Nr. 808/1995 für 1996: 11 253 S
+gemäß BGBl. Nr. 732/1996 für 1997: 11 253 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 11 403 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 11 574 S
+Anm. 2: für 1996: 7 887 S
+für 1997: 7 887 S
+für 1998: 7 992 S
+für 1999: 8 112 S
+Anm. 3: für 1996: 2 945 S
+für 1997: 2 945 S
+für 1998: 2 984 S
+für 1999: 3 029 S
+Anm. 4: für 1996: 4 423 S
+für 1997: 4 423 S
+für 1998: 4 482 S
+für 1999: 4 549 S
+Anm. 5: für 1996: 5 233 S
+für 1997: 5 233 S
+für 1998: 5 303 S
+für 1999: 5 383 S
+Anm. 6: für 1996: 840 S
+für 1997: 840 S
+für 1998: 851 S
+für 1999: 864 S)
+
 ## § 294
 <!-- {"label":"§ 294","id":"NOR12093819","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
@@ -3041,6 +3779,34 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 - 7. Grundsätze für die Bemessung des Beitrages zu den Kosten des Unterhaltes (§§ 199 und 306);
 - 8. Grundsätze für die Gewährung von Maßnahmen der Rehabilitation für die im § 300 Abs. 1 bezeichneten Pensionsbezieher.
 
+## § 307d
+<!-- {"label":"§ 307d","id":"NOR12093836","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Gesundheitsvorsorge der Pensionsversicherungsträger**
+§ 307d. (1) Die Pensionsversicherungsträger können unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft, unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit und auf die Auslastung der zur Verfügung stehenden Einrichtungen Versicherten und Pensionisten geeignete Maßnahmen der Gesundheitsvorsorge gewähren.
+(2) Als Maßnahmen im Sinne des Abs. 1 kommen insbesondere in Frage:
+- 1. Fürsorge für Genesende (z. B. durch Unterbringung in einem Genesungsheim);
+- 2. Unterbringung in einem Erholungsheim;
+- 3. Aufenthalt in Kurorten bzw. Kuranstalten oder Zuschüsse zu einem solchen nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 28);
+- 4. Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen;
+- 5. die Übernahme der Reise- und Transportkosten in den Fällen der Z 1 bis 4 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen.
+§ 155 Abs. 3 gilt entsprechend.
+(3) Die Pensionsversicherungsträger können Krankenanstalten, die vorwiegend der Rehabilitation dienen, für diagnostische Zwecke zugänglich machen.
+(4) Die Pensionsversicherungsträger können Maßnahmen der Gesundheitsvorsorge auch Angehörigen (§ 123) eines Versicherten gewähren, sofern die Gefahr einer tuberkulösen Erkrankung besteht.
+(5) Der Pensionsversicherungsträger kann die Durchführung von Maßnahmen der Gesundheitsvorsorge einem Krankenversicherungsträger übertragen. Er hat dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten zu ersetzen.
+(6) Werden Versicherte (Pensionisten) für Rechnung des Pensionsversicherungsträgers in einer der in Abs. 2 Z 1 bis 4 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch den Pensionsversicherungsträger) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 70 S (Anm. 1) und höchstens 180 S (Anm. 2) pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1997, die unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge. Der Pensionsversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Pensionsversicherungsträger zu entrichten.
+(_________________
+Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 73 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 75 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 76 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 78 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 80 S
+Anm. 2: für 1997: 187 S
+für 1998: 191 S
+für 1999: 194 S
+für 2000: 198 S
+für 2001: 203 S)
+
 ## § 307e
 <!-- {"label":"§ 307e","id":"NOR12093837","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
@@ -3134,6 +3900,13 @@ In den Fällen der lit. b und c kann der Dienstnehmer oder sein anspruchsberecht
 (4) Der Überweisungsbetrag beträgt für jeden Monat, der im Geistlichen Stand bzw. als Angehöriger eines Ordens oder einer Kongregation verbracht wurde, 7 vH der für Arbeiter in Betracht kommenden Berechnungsgrundlage nach § 308 Abs. 6. Soweit während einer Zeit, die der Berechnung des Überweisungsbetrages zugrunde gelegt wird, Beiträge zur Pensionsversicherung entrichtet wurden, sind diese auf den Überweisungsbetrag anzurechnen.
 (5) Der Überweisungsbetrag ist binnen 18 Monaten nach dem Ausscheiden nach Abs. 1 zu leisten; er ist bei verspäteter Flüssigmachung mit dem für das Jahr des Ausscheidens geltenden Aufwertungsfaktor nach § 108c aufzuwerten.
 (6) Die in dem nach Abs. 1 geleisteten Überweisungsbetrag berücksichtigten vollen Monate gelten als Beitragsmonate im Sinne dieses Bundesgesetzes.
+
+## § 314a
+<!-- {"label":"§ 314a","id":"NOR12093846","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**ABSCHNITT IX**
+**Überweisungsbeträge für geistliche Amtsträger der Evangelischen Kirche A.B. und Angehörige von Diakonissenanstalten**
+(Anm.: § 314a aufgehoben durch BGBl. Nr. 411/1996)
 
 ## § 315
 <!-- {"label":"§ 315","id":"NOR12093847","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
@@ -3374,6 +4147,23 @@ In den Fällen der lit. b und c kann der Dienstnehmer oder sein anspruchsberecht
 - 8. die Verlautbarung des Gesamtvertrages und seiner Abänderungen.
 (2) Die Vergütung der vertragsärztlichen Tätigkeit ist grundsätzlich nach Einzelleistungen zu vereinbaren. Die Vereinbarungen über die Vergütung der ärztlichen Leistungen sind in Honorarordnungen zusammenzufassen; diese bilden einen Bestandteil der Gesamtverträge. Die Gesamtverträge sollen eine Begrenzung der Ausgaben der Träger der Krankenversicherung für die vertragsärztliche Tätigkeit (einschließlich der Rückvergütungen bei Inanspruchnahme der wahlärztlichen Hilfe [§ 131]) enthalten.
 
+## § 343
+<!-- {"label":"§ 343","id":"NOR12093881","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Aufnahme der Ärzte in den Vertrag und Auflösung des Vertragsverhältnisses.**
+§ 343. (1) Die Auswahl der Vertragsärzte und der Abschluß der Einzelverträge zwischen dem zuständigen Träger der Krankenversicherung und dem Arzt erfolgt nach den Bestimmungen des Gesamtvertrages und im Einvernehmen mit der zuständigen Ärztekammer. Diese Einzelverträge sind sodann für alle Gebiets- und Betriebskrankenkassen sowie für die Versicherungsanstalt des österreichischen Bergbaues wirksam. Einzelverträge, die nicht im Rahmen der jeweils nach § 342 Abs. 1 Z. 1 vereinbarten Zahl und örtlichen Verteilung abgeschlossen werden, bedürfen zu ihrer Wirksamkeit der Zustimmung des Hauptverbandes und der zuständigen Ärztekammer, bei Nichteinigung der Zustimmung des Hauptverbandes und der Österreichischen Ärztekammer. Mit approbierten Ärzten (§ 3c des Ärztegesetzes 1984) kann kein Einzelvertrag abgeschlossen werden, es sei denn, der Arzt hat gemäß Artikel 36 Abs. 2 der Richtlinie 93/16/EWG das Recht erworben, den ärztlichen Beruf als praktischer Arzt im Rahmen eines Sozialversicherungssystems auszuüben.
+(2) Das Vertragsverhältnis zwischen dem Vertragsarzt und dem Träger der Krankenversicherung erlischt ohne Kündigung im Falle:
+- 1. der Auflösung des Trägers der Krankenversicherung;
+- 2. des Wirksamwerdens gesetzlicher Vorschriften, durch die die Tätigkeit des Trägers der Krankenversicherung entweder eine örtliche oder eine sachliche Einschränkung erfährt, in deren Folge die Tätigkeit als Vertragsarzt nicht mehr in Frage kommt;
+- 3. des Todes des Vertragsarztes, wobei die bis zu diesem Zeitpunkt erworbenen Honoraransprüche des Arztes auf die Erben übergehen;
+- 4. der rechtskräftigen Verurteilung des Vertragsarztes
+  - a) wegen einer oder mehrerer mit Vorsatz begangener gerichtlich strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe oder
+  - b) wegen einer mit Bereicherungsvorsatz begangenen gerichtlich strafbaren Handlung.
+- 5. einer im Zusammenhang mit der Ausübung des ärztlichen Berufes wegen groben Verschuldens strafgerichtlichen rechtskräftigen Verurteilung;
+- 6. eines wiederholten rechtskräftigen zivilgerichtlichen Urteils, in welchem ein Verschulden des Vertragsarztes im Zusammenhang mit der Ausübung seiner vertragsärztlichen Tätigkeit festgestellt wird.
+(3) Der Träger der Krankenversicherung ist zur Auflösung des Vertragsverhältnisses mit einem Vertragsarzt verpflichtet, wenn der Arzt die Staatsbürgerschaft eines Mitgliedstaates des Europäischen Wirtschaftsraumes oder die Berechtigung zur Ausübung des ärztlichen Berufes verliert oder wenn ihm diese Berechtigung von Anfang an fehlte oder wenn einvernehmlich mit der zuständigen Ärztekammer festgestellt wird, daß die Voraussetzungen, die zur Bestellung des Vertragsarztes erforderlich sind, von Anfang an nicht gegeben waren.
+(4) Das Vertragsverhältnis kann unbeschadet der Bestimmungen der Abs. 2 und 3 von beiden Teilen unter Einhaltung einer einmonatigen Kündigungsfrist zum Ende eines Kalendervierteljahres gekündigt werden. Kündigt der Träger der Krankenversicherung, so hat er dies schriftlich zu begründen. Der gekündigte Arzt kann innerhalb von zwei Wochen die Kündigung bei der Landesschiedskommission mit Einspruch anfechten. Die Landesschiedskommission hat innerhalb von sechs Monaten nach Einlangen des Einspruches über diesen zu entscheiden. Der Einspruch hat bis zum Tag der Entscheidung der Landesschiedskommission aufschiebende Wirkung. Die Landesschiedskommission kann die Kündigung für unwirksam erklären, wenn sie für den Arzt eine soziale Härte bedeutet und nicht eine so beharrliche oder eine so schwerwiegende Verletzung des Vertrages oder der ärztlichen Berufspflichten im Zusammenhang mit dem Vertrag vorliegt, daß die Aufrechterhaltung des Vertragsverhältnisses für den Träger der Krankenversicherung nicht zumutbar ist. Eine vom gekündigten Arzt eingebrachte Berufung an die Bundesschiedskommission hat ohne Zustimmung des Krankenversicherungsträgers keine aufschiebende Wirkung.
+
 ## § 343a
 <!-- {"label":"§ 343a","id":"NOR12093882","since":"1984-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
 
@@ -3435,6 +4225,17 @@ Wird ein Mitglied enthoben, ist sein Stellvertreter für die Dauer eines laufend
 (5) Wird ein Mitglied (Stellvertreter) seines Amtes enthoben, so hat die hiezu befugte Stelle innerhalb von drei Monaten ein neues Mitglied (Stellvertreter) zu bestellen (entsenden). Die Amtsdauer solcher Mitglieder (Stellvertreter) endet mit dem Ablauf der jeweils laufenden fünfjährigen Amtsdauer. Für die weitere Ausübung des Amtes durch solche Mitglieder (Stellvertreter) oder ihre Wiederbestellung gilt Abs. 3 sinngemäß. Verabsäumt es die Österreichische Ärztekammer binnen drei Monaten ein neues Mitglied (Stellvertreter) zu entsenden, so hat über Antrag des Hauptverbandes der Bundesminister für Justiz einen Richter (Abs. 2) als Ersatz für das seines Amtes enthobene Mitglied zu bestellen. Verabsäumt es der Hauptverband binnen drei Monaten ein neues Mitglied (Stellvertreter) zu entsenden, so ist die Österreichische Ärztekammer berechtigt, einen derartigen Antrag zu stellen. Die Amtsdauer eines solcherart bestellten Mitgliedes (Stellvertreters) endet, sobald die hiezu befugte Stelle die Entsendung nachholt.
 (6) Die Mitglieder der Bundesschiedskommission sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden.
 (7) Entscheidungen der Bundesschiedskommission unterliegen weder der Aufhebung noch der Abänderung im Verwaltungswege.
+
+## § 347
+<!-- {"label":"§ 347","id":"NOR12093888","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Allgemeine Bestimmungen über die Kommissionen.**
+§ 347. (1) Für die Vorsitzenden der in den §§ 345, 345a und 346 genannten Kommissionen ist je ein Stellvertreter, für die Mitglieder dieser Kommissionen sind je zwei Stellvertreter von den gleichen Organen und auf die gleiche Weise zu bestellen wie jene. Als Mitglieder der Kommissionen können auch Funktionäre und Arbeitnehmer der jeweiligen gesetzlichen Interessenvertretungen bestellt (entsendet) werden.
+(2) Die in den Kommissionen nach den §§ 345, 345a und 346 tätigen Richter des Dienststandes und des Ruhestandes erhalten eine Entschädigung, deren Höhe vom Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Arbeit und Soziales nach Anhörung der Österreichischen Ärztekammer und des Hauptverbandes festgesetzt wird. Die übrigen Mitglieder dieser Kommissionen und die Mitglieder der Kommissionen nach § 344 üben ihre Tätigkeit ehrenamtlich aus. Diese Regelung gilt sinngemäß auch für die Stellvertreter der Mitglieder der Kommissionen nach den §§ 345, 345a und 346, falls sie in dieser Funktion tätig werden.
+(3) Die Gerichte, Verwaltungsbehörden, Versicherungsträger (der Hauptverband), wie auch die Österreichische Ärztekammer und die Ärztekammern in den Bundesländern sind an die innerhalb der Grenzen der Zuständigkeit gefällten Entscheidungen und Beschlüsse der in den §§ 344, 345, 345a und 346 vorgesehenen Kommissionen gebunden.
+(4) Die in den §§ 344, 345, 345a und 346 vorgesehenen Kommissionen haben auf das Verfahren das Allgemeine Verwaltungsverfahrensgesetz 1950 anzuwenden, sofern dieses Bundesgesetz nichts anderes anordnet. Sie fassen ihre Beschlüsse mit Stimmenmehrheit; eine Stimmenthaltung ist nicht zulässig. Im übrigen sind die Geschäftsordnungen dieser Kommissionen vom Bundesministerium für soziale Verwaltung nach Anhörung der Österreichischen Ärztekammer und des Hauptverbandes durch Verordnung zu regeln.
+(5) Die Parteien haben das Recht, neben ihren Vertretern auch jeweils drei Vertrauenspersonen an der Verhandlung teilnehmen zu lassen.
+(6) Die Verhandlungen der Landesberufungskommission (§ 345) und der Landesschiedskommission (§ 345a) sind am Sitz des Landesgerichtes der jeweiligen Landeshauptstadt, im Land Vorarlberg am Sitz des Landesgerichtes Feldkirch, und die Verhandlungen der Bundesschiedskommission (§ 346) am Sitz des Obersten Gerichtshofes durchzuführen. Im übrigen bleibt § 40 Abs. 1 AVG 1950 unberührt. Die Kanzleigeschäfte der in den §§ 344, 345 und 345a vorgesehenen Kommissionen sind kalenderjährlich abwechselnd von den Ärztekammern und den Gebietskrankenkassen jener Länder zu führen, in denen die betreffende Kommission eingerichtet oder im Einzelfall einzurichten ist. Die Kanzleigeschäfte der Bundesschiedskommission (§ 346) sind kalenderjährlich abwechselnd von der Österreichischen Ärztekammer und vom Hauptverband zu führen.
 
 ## § 348
 <!-- {"label":"§ 348","id":"NOR12093889","since":"1956-01-01"} -->
@@ -3634,6 +4435,13 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (4) Die Gerichte erster Instanz haben mit dem Abschluß der Eintragung des Namens, des Geburtsdatums, des Sterbedatums und einer allfälligen Adresse des Verstorbenen in das gerichtliche Abhandlungsregister diese Daten unverzüglich an den Hauptverband automationsunterstützt zu übermitteln.
 (5) Die Personenstandsbehörde, die das Sterbebuch führt, hat jeden Todesfall der Gebietskrankenkasse ihres Zuständigkeitsbereiches mitzuteilen.
 
+## § 362
+<!-- {"label":"§ 362","id":"NOR12093911","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Zurückweisung von Leistungsanträgen in der Unfall- und Pensionsversicherung.**
+§ 362. (1) Ist die Zuerkennung des Anspruches auf eine Versehrtenrente oder der Antrag auf eine Erhöhung der Versehrtenrente mangels einer entsprechenden Einbuße an Erwerbsfähigkeit abgewiesen oder eine solche Rente aus dem gleichen Grunde entzogen worden und wird vor Ablauf eines Jahres nach Rechtskraft der Entscheidung der Antrag auf Zuerkennung (Erhöhung) der Versehrtenrente neuerlich eingebracht, ohne daß eine wesentliche Änderung (§ 183 Abs. 1 zweiter Satz) der zuletzt festgestellten Unfallsfolgen glaubhaft bescheinigt ist oder innerhalb einer vom Versicherungsträger gesetzten angemessenen Frist bescheinigt wird, so ist der Antrag zurückzuweisen.
+(2) Abs. 1 ist entsprechend anzuwenden, wenn mangels entsprechender Minderung der Arbeitsfähigkeit ein Antrag auf Zuerkennung einer Invaliditäts-, Berufsunfähigkeits-, Knappschafts-, Knappschaftsvollpension oder vorzeitigen Alters- oder Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit abgelehnt oder eine solche Pension entzogen worden ist.
+
 ## § 363
 <!-- {"label":"§ 363","id":"NOR12093912","since":"1994-09-01","amended_by":"BGBl. I Nr. 131/2006"} -->
 
@@ -3697,6 +4505,13 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 **2. UNTERABSCHNITT.**
 **Verfahren über Ersatzansprüche der Träger der Sozialhilfe gemäß Abschnitt II des Fünften Teiles**
 § 369. Im Verfahren über Ersatzansprüche der Träger der Sozialhilfe gemäß Abschnitt II des Fünften Teiles steht den Versicherungsträgern ein Bescheidrecht nicht zu.
+
+## § 408
+<!-- {"label":"§ 408","id":"NOR12093958","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**3. UNTERABSCHNITT**
+**Fortsetzung des Verfahrens durch die Angehörigen.**
+§ 408. Ist beim Tode des Anspruchswerbers oder Anspruchsberechtigten das Verfahren zur Feststellung eines Leistungsanspruches durch den Versicherungsträger noch nicht abgeschlossen, so sind zur Fortsetzung des Verfahrens nacheinander der Ehegatte, die leiblichen Kinder, die Wahlkinder, die Stiefkinder, die Eltern, die Geschwister berechtigt, alle diese Personen jedoch nur, wenn sie mit dem Anspruchsberechtigten zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben. Steht die Berechtigung mehreren Kindern, den Eltern oder mehreren Geschwistern des Anspruchsberechtigten zu, so sind sie nur bezüglich ihres Teiles zur Fortsetzung des Verfahrens berechtigt. Letztlich sind hiezu die Verlassenschaft nach dem Versicherten bzw. dessen Erben berechtigt.
 
 ## § 409
 <!-- {"label":"§ 409","id":"NOR12093959","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
@@ -3813,12 +4628,74 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 - 3. die Kontrollversammlung.
 (2) Überdies sind Verwaltungskörper bei der Allgemeinen Unfallversicherungsanstalt und der Pensionsversicherungsanstalt der Arbeiter am Sitz der Landesstellen die Landesstellenausschüsse.
 
+## § 420
+<!-- {"label":"§ 420","id":"NOR12093970","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Versicherungsvertreter**
+§ 420. (1) Die Verwaltungskörper bestehen aus Vertretern der Dienstnehmer und Vertretern der Dienstgeber (Versicherungsvertreter). Bei der Allgemeinen Unfallversicherungsanstalt sind die gemäß § 8 Abs. 1 Z 3 lit. a pflichtversicherten selbständig Erwerbstätigen, auch wenn sie pflichtversicherte Dienstnehmer nicht beschäftigen, bei der Entsendung der Versicherungsvertreter den Dienstgebern gleichgestellt.
+(2) Versicherungsvertreter können nur österreichische Staatsbürger sein, die nicht vom Wahlrecht in die gesetzgebenden Organe ausgeschlossen sind, am Tage der Berufung das 19. Lebensjahr vollendet und ihren Wohnort, Beschäftigungsort oder Betriebssitz im Sprengel des Versicherungsträgers haben. Sie müssen entweder seit mindestens sechs Monaten in Österreich als Dienstnehmer oder Unternehmer tätig sein oder
+- 1. Bevollmächtigte von Dienstgebern oder
+- 2. Vorstandsmitglieder oder Bedienstete öffentlich-rechtlicher Interessenvertretungen oder von Organisationen der Dienstnehmer bzw. Dienstgeber oder
+- 3. Bedienstete von Gebietskörperschaften
+sein.
+(3) Die Versicherungsvertreter müssen, soweit es sich nicht um Angehörige des im Abs. 2 Z 2 und 3 umschriebenen Personenkreises handelt, im Zeitpunkt ihrer Entsendung dem betreffenden Versicherungsträger beziehungsweise der betreffenden Landesstelle als pflichtversicherter Dienstnehmer oder Dienstgeber von solchen oder als freiwillig Versicherter angehören.
+(4) Kein Mitglied eines Verwaltungskörpers darf in diesem mehr als eine Stimme führen.
+(5) Die Tätigkeit als Mitglied eines Verwaltungskörpers erfolgt auf Grund einer öffentlichen Verpflichtung und begründet kein Dienstverhältnis zum Versicherungsträger. Hiefür gebühren Entschädigungen nach folgenden Grundsätzen:
+- 1. Die Mitglieder der Verwaltungskörper haben Anspruch auf Ersatz der Reise- und Aufenthaltskosten nach Maßgabe von Richtlinien gemäß § 31 Abs. 5 Z 31.
+- 2. Der Präsident und die Vizepräsidenten des Hauptverbandes, die Obmänner und Obmann-Stellvertreter, die Vorsitzenden und die Vorsitzenden-Stellvertreter der Kontrollversammlungen und der Landesstellenausschüsse haben Anspruch auf Funktionsgebühren. Das Nähere hat der Bundesminister für Arbeit und Soziales nach Anhörung des Hauptverbandes durch Verordnung unter Bedachtnahme auf den örtlichen Wirkungsbereich, die Zahl der Versicherten des jeweiligen Versicherungsträgers und eine Mindestdauer der Funktion zu bestimmen; dabei darf die für einen Monat zustehende Funktionsgebühr 90 vH des Betrages nicht übersteigen, der dem Anfangsbezug eines Mitgliedes des Nationalrates entspricht.
+- 3. Die Mitglieder der Verwaltungskörper, soweit sie nicht unter Z 2 fallen, haben Anspruch auf Sitzungsgeld, dessen Höhe durch Verordnung des Bundesministers für Arbeit und Soziales nach Anhörung des Hauptverbandes festzusetzen ist.
+§ 107 Abs. 4 ist anzuwenden.
+(6) Bedienstete eines Versicherungsträgers und des Hauptverbandes sowie Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit diesen Stellen in regelmäßigen geschäftlichen Beziehungen stehen, ferner Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist, sind von der Entsendung in das Amt eines Versicherungsvertreters ausgeschlossen.
+
+## § 421
+<!-- {"label":"§ 421","id":"NOR12093971","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Bestellung der Versicherungsvertreter**
+§ 421. (1) Die Versicherungsvertreter sind unbeschadet des Abs. 6 und des § 427 Abs. 2 von den örtlich und sachlich zuständigen öffentlich-rechtlichen Interessenvertretungen der Dienstnehmer und der Dienstgeber nach ihrer fachlichen Eignung unter Bedachtnahme auf die einzelnen, von den entsendeberechtigten Stellen jeweils zu vertretenden Berufsgruppen in die Verwaltungskörper der Versicherungsträger zu entsenden. Bestehen solche Interessenvertretungen nicht, so sind die Versicherungsvertreter der Dienstnehmergruppe vom Österreichischen Gewerkschaftsbund, und zwar von der in Betracht kommenden Gewerkschaft, und die Versicherungsvertreter der Dienstgebergruppe vom Landeshauptmann, wenn sich aber der Sprengel des Versicherungsträgers auf mehr als ein Land erstreckt, vom Bundesminister für Arbeit und Soziales, bei der Allgemeinen Unfallversicherungsanstalt vom gleichen Bundesminister auf Vorschlag der Wirtschaftskammer Österreich, zu entsenden. Die gleichzeitige Entsendung ein und derselben Person als Versicherungsvertreter sowohl in die Kontrollversammlung als auch in die Generalversammlung desselben Versicherungsträgers ist unzulässig.
+(2) Bei Versicherungsträgern, deren Sprengel sich nicht über mehr als ein Land erstreckt, hat, wenn mehrere entsendeberechtigte Stellen in der Gruppe der Dienstgeber oder der Dienstnehmer in Betracht kommen, der zuständige Landeshauptmann die auf die einzelnen Stellen entfallende Zahl von Versicherungsvertretern unter Bedachtnahme auf die Zahl der pflichtversicherten Dienstnehmer in den den einzelnen Stellen zugehörigen Gruppen von Dienstnehmern oder Dienstgebern festzusetzen. Die Zahl der pflichtversicherten Dienstnehmer ist auf Grund einer im Monat Juli des der Neubestellung der Verwaltungskörper zweitvorangegangenen Kalenderjahres durchzuführenden Stichtagserhebung zu ermitteln. Hiebei ist bei Versicherungsträgern, in deren Vollzugszuständigkeit mehrere Versicherungszweige fallen, von jenem Versicherungszweig auszugehen, der die größte Anzahl von pflichtversicherten Dienstnehmern aufweist. Die Berechnung der auf die einzelnen Stellen entfallenden Zahl von Versicherungsvertretern hat unter Berücksichtigung des § 427 Abs. 2 nach dem System d’Hondt zu erfolgen. Die Wahlzahl ist ungerundet zu errechnen. Haben nach dieser Berechnung mehrere Stellen den gleichen Anspruch auf einen Versicherungsvertreter, so entscheidet das Los. Die Aufteilung gilt jeweils für die betreffende Amtsdauer.
+(3) Der Landeshauptmann hat die in Betracht kommenden öffentlich-rechtlichen Interessenvertretungen und Gewerkschaften aufzufordern, die Vertreter innerhalb einer angemessenen Frist, die mindestens einen Monat zu betragen hat, zu entsenden. Werden die Vertreter innerhalb dieser Frist nicht entsendet, so hat sie der Landeshauptmann zu bestellen, ohne an einen Vorschlag gebunden zu sein.
+(4) Bei Versicherungsträgern, deren Sprengel sich über mehr als ein Land erstreckt, gelten die Bestimmungen der Abs. 2 und 3 mit der Maßgabe, daß
+- 1. in Fällen, in denen der Wirkungsbereich der örtlich und sachlich zuständigen öffentlich-rechtlichen Interessenvertretung der Dienstnehmer sich nicht über mehr als ein Land erstreckt und eine für das gesamte Bundesgebiet zuständige öffentlich-rechtliche Interessenvertretung nicht besteht, der Berechnung der auf diese Gruppe von Dienstnehmern entfallenden Zahl von Versicherungsvertretern die Gesamtzahl der im Bundesgebiet in Betracht kommenden Dienstnehmer zugrunde zu legen ist und
+- 2. die Befugnisse des Landeshauptmannes dem Bundesminister für Arbeit und Soziales zustehen.
+In den Fällen der Z 1 sind die Versicherungsvertreter von jener Interessenvertretung zu entsenden, die für sich allein die größte Zahl von Dienstnehmern vertritt. Diese hat hiebei das Einvernehmen mit den übrigen für diese Gruppe von Dienstnehmern in Betracht kommenden Interessenvertretungen herzustellen.
+(5) Vor Aufteilung der Zahl der Versicherungsvertreter im Sinne des Abs. 2 ist den in Betracht kommenden öffentlich-rechtlichen Interessenvertretungen und Gewerkschaften, vor Verfügungen im Sinne des Abs. 4 auch den beteiligten Landeshauptmännern Gelegenheit zur Stellungnahme zu geben.
+(6) Bei den Betriebskrankenkassen sind die Versicherungsvertreter aus der Gruppe der Dienstgeber vom Betriebsunternehmer (Dienstgeber) zu ernennen.
+(7) Für jeden Versicherungsvertreter ist gleichzeitig mit dessen Bestellung und auf dieselbe Art ein Stellvertreter zu bestellen. Der bestellte Stellvertreter hat das Mitglied zu vertreten, wenn es an der Ausübung seiner Funktion in Verwaltungskörpern oder Ausschüssen verhindert ist. Mitglieder von Verwaltungskörpern oder Ausschüssen können ihre Stellvertretung im Einzelfall auch einem Mitglied der Generalversammlung (Verbandskonferenz) übertragen.
+(8) Scheidet ein Mitglied oder ein Stellvertreter dauernd aus, so hat die Stelle, die den Ausgeschiedenen bestellt hat, für den Rest der Amtsdauer ein neues Mitglied (einen neuen Stellvertreter) zu bestellen. Bis zur Bestellung des neuen Mitgliedes gilt Abs. 7 zweiter Satz. Ist die Bestellung des neuen Mitgliedes (Stellvertreters) durch eine Enthebung des ausgeschiedenen Mitgliedes (Stellvertreters) von seinem Amt (§ 423) erforderlich geworden und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen der Bestellung des neuen Mitgliedes (Stellvertreters).
+
 ## § 422
 <!-- {"label":"§ 422","id":"NOR12093972","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
 
 **Ablehnung des Amtes und Recht zur Amtsausübung**
 § 422. (1) Das Amt eines Versicherungsvertreters (Stellvertreters) darf nur aus wichtigen Gründen abgelehnt werden. Nach mindestens zweijähriger Amtsführung kann eine Wiederbestellung für die nächste Amtsdauer abgelehnt werden.
 (2) Der Versicherungsvertreter (Stellvertreter) hat von der Annahme seiner Bestellung (§ 421) den Versicherungsträger nachweislich in Kenntnis zu setzen und ist unbeschadet des § 425 zweiter Satz ab dem Zeitpunkt des Einlangens dieser Mitteilung beim Versicherungsträger zur Ausübung seines Amtes ab dem Zeitpunkt, ab dem er bestellt ist, berechtigt.
+
+## § 423
+<!-- {"label":"§ 423","id":"NOR12093973","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Enthebung von Versicherungsvertretern (Stellvertretern)**
+§ 423. (1) Ein Versicherungsvertreter (Stellvertreter) ist seines Amtes zu entheben:
+- 1. wenn Tatsachen bekannt werden, die seine Bestellung ausschließen würden;
+- 2. wenn der Versicherungsvertreter (Stellvertreter) seine Pflichten verletzt;
+  - 3. a) wenn er als Vertreter der Dienstnehmer entsendet worden ist, aber seit mehr als drei Monaten dem betreffenden Versicherungsträger nicht mehr als pflichtversicherter Dienstnehmer angehört, oder
+  - b) wenn er als Vertreter der Dienstgeber entsendet worden ist, aber seit mehr als drei Monaten nicht mehr Dienstgeber eines bei dem betreffenden Versicherungsträger pflichtversicherten Dienstnehmers ist,
+in beiden Fällen jedoch nur, wenn er nicht zu jenen Personen zählt, die im § 420 Abs. 2 Z 1 bis 3 angeführt sind;
+- 4. wenn ein wichtiger persönlicher Grund zur Enthebung vorliegt und der Versicherungsvertreter (Stellvertreter) seine Enthebung unter Berufung darauf beantragt;
+- 5. wenn einer der im § 420 Abs. 6 genannten Ausschließungsgründe nach der Entsendung eingetreten ist.
+Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder 5 ist die zur Entsendung berufene Stelle anzuhören.
+(2) Die Enthebung der Obmänner, der Vorsitzenden der Kontrollversammlungen und der Landesstellenausschüsse sowie deren Stellvertreter steht der Aufsichtsbehörde, die der sonstigen Mitglieder (Stellvertreter) der Kontrollversammlungen dem Vorsitzenden dieser Versammlung, die der sonstigen Versicherungsvertreter (Stellvertreter) dem Obmann zu.
+(3) Die Aufsichtsbehörde kann Versicherungsvertreter (Stellvertreter) auf begründeten Antrag der zur Entsendung berufenen Stelle ihres Amtes entheben.
+(4) Vor der Enthebung eines Versicherungsvertreters (Stellvertreters) nach Abs. 1 Z 1 bis 3, Abs. 2 und 3 ist diesem Gelegenheit zur Äußerung zu geben und gleichzeitig die entsendeberechtigte Stelle (§ 421) zu verständigen. Dem vom Obmann oder vom Vorsitzenden der Kontrollversammlung Enthobenen steht das Recht der Beschwerde zu. Sie ist binnen zwei Wochen nach Zustellung des Beschlusses über die Enthebung bei der Aufsichtsbehörde einzubringen. Diese entscheidet endgültig.
+(5) Die Aufsichtsbehörde hat dem Antrag einer entsendeberechtigten Stelle (§ 421) auf Enthebung der von dieser entsendeten Versicherungsvertreter (Stellvertreter) zu entsprechen, wenn der Antrag aus dem Grunde der Neuwahl in die betreffende Interessenvertretung innerhalb von sechs Monaten nach der Neuwahl gestellt wird. In diesem Fall entfällt die Anhörung der zu enthebenden Versicherungsvertreter (Stellvertreter). Die Bestimmungen des ersten und zweiten Satzes gelten in gleicher Weise für den Antrag der Wirtschaftskammer Österreich auf Enthebung der auf ihren Vorschlag vom Bundesministerium für Arbeit und Soziales entsendeten Versicherungsvertreter (Stellvertreter) bei der Allgemeinen Unfallversicherungsanstalt.
+(6) Ist das Mitglied eines Verwaltungskörpers gleichzeitig auch Mitglied eines anderen Verwaltungskörpers bei ein und demselben Versicherungsträger (§ 427 Abs. 2), so erstreckt sich die Enthebung auch auf das Amt in anderen Verwaltungskörpern.
+(7) Von einer Enthebung ist die Aufsichtsbehörde in Kenntnis zu setzen, die die entsendeberechtigte Stelle zur Entsendung eines neuen Versicherungsvertreters (Stellvertreters) aufzufordern hat.
+(8) Der Beschwerde gegen die Enthebung eines Versicherungsvertreters (Stellvertreters) von seinem Amt kommt keine aufschiebende Wirkung zu. Eine Aufhebung der Entscheidung über die Enthebung eines Versicherungsvertreters (Stellvertreters) wirkt nicht zurück.
+
+## § 424
+<!-- {"label":"§ 424","id":"NOR12093974","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Pflichten und Haftung der Versicherungsvertreter**
+§ 424. Die Mitglieder der Verwaltungskörper der Versicherungsträger und des Hauptverbandes haben bei der Ausübung ihres Amtes die Rechtsvorschriften zu beachten. Sie sind zur Amtsverschwiegenheit sowie zur gewissenhaften und unparteiischen Ausübung ihres Amtes verpflichtet. Sie haften unbeschadet der Bestimmungen des Amtshaftungs- und des Organhaftpflichtgesetzes für jeden Schaden, der dem Versicherungsträger (dem Hauptverband) aus der Vernachlässigung ihrer Pflichten erwächst. Die Versicherungsträger (der Hauptverband) können auf Ansprüche aus der Haftung nur mit Genehmigung der Aufsichtsbehörde verzichten. Macht ein Versicherungsträger (der Hauptverband) trotz mangelnder Genehmigung der Aufsichtsbehörde die Haftung nicht geltend, so kann diese die Haftung an Stelle und auf Kosten des Versicherungsträgers (des Hauptverbandes) geltend machen.
 
 ## § 425
 <!-- {"label":"§ 425","id":"NOR12093975","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
@@ -4073,6 +4950,30 @@ gebühren.
 anzugehören haben.
 (7) Die Versicherungsvertreter in der Kontrollversammlung sind von den Kontrollversammlungen der nach Abs. 6 in Betracht kommenden Versicherungsträger aus ihrer Mitte zu wählen. Für jeden Versicherungsvertreter in der Kontrollversammlung ist gleichzeitig mit dessen Wahl und auf dieselbe Art ein Stellvertreter zu wählen.
 
+## § 442
+<!-- {"label":"§ 442","id":"NOR12093998","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Vorsitz im Hauptverband; Angelobung**
+§ 442. (1) Den Vorsitz in der Verbandskonferenz, im Verbandsvorstand und im Verbandspräsidium hat der Präsident zu führen. Der Präsident und seine Stellvertreter (Vizepräsidenten) sind vom Bundesminister für Arbeit und Soziales für die Amtsdauer der genannten Verwaltungskörper nach Anhörung der Bundesarbeitskammer, der Wirtschaftskammer Österreich und der Präsidentenkonferenz der Landwirtschaftskammern Österreichs zu ernennen. Sie sind zur Ausübung ihrer Funktionen berechtigt, sobald sie die Annahme ihrer Ernennung gegenüber dem Bundesminister für Arbeit und Soziales ausdrücklich erklärt haben. Der Präsident und sein erster Stellvertreter sind der Gruppe der Dienstnehmer, sein zweiter Stellvertreter der Gruppe der Dienstgeber zu entnehmen. Sie haben als Versicherungsvertreter einem der dem Hauptverband angeschlossenen Versicherungsträger anzugehören. Soweit sich aus diesem Bundesgesetz nichts anderes ergibt, gelten die für die Obmänner vorgesehenen Bestimmungen auch für den Präsidenten und die Vizepräsidenten des Hauptverbandes.
+(2) Den Vorsitzenden der Kontrollversammlung hat dieser Verwaltungskörper aus seiner Mitte zu wählen. Gleichzeitig ist ein Stellvertreter des Vorsitzenden zu wählen. § 431 Abs. 3 letzter Satz, Abs. 5 und Abs. 6 sind anzuwenden.
+(3) Der Präsident und die Vizepräsidenten, ferner der Vorsitzende der Kontrollversammlung und dessen Stellvertreter sind vom Bundesminister für Arbeit und Soziales, die übrigen Versicherungsvertreter in den Verwaltungskörpern vom Präsidenten anzugeloben und dabei nachweislich auf ihre Pflichten gemäß § 424 hinzuweisen.
+
+## § 442a
+<!-- {"label":"§ 442a","id":"NOR12093999","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Aufgaben der Verbandskonferenz**
+§ 442a. (1) Die Verbandskonferenz hat mindestens einmal im Vierteljahr beim Hauptverband oder bei einem gemäß § 441 Abs. 2 in Betracht kommenden Versicherungsträger zusammenzutreten.
+(2) Ihr obliegt die Beschlußfassung über
+- 1. die Erstellung von Richtlinien gemäß § 31 Abs. 3 Z 9 und den Abschluß von Gesamtverträgen gemäß § 31 Abs. 3 Z 11;
+- 2. die im § 31 Abs. 5 bezeichneten Angelegenheiten;
+- 3. die Erfüllung der in § 433 Abs. 1 Z 1 und 5 angeführten Aufgaben für den Bereich des Hauptverbandes;
+- 4. den aus dem Rechnungsabschluß und den statistischen Nachweisungen bestehenden Jahresbericht des Hauptverbandes und der bei ihm errichteten Fonds, sowie über die Entlastung des Verbandsvorstandes;
+- 5. die Satzung, die Mustersatzung gemäß § 455 Abs. 2, die Musterkrankenordnung gemäß § 456, die Mustergeschäftsordnung gemäß § 456a und deren Änderungen.
+(3) Die Verbandskonferenz kann ferner beschließen, daß und inwieweit in den in Abs. 2 Z 1 und 2 angeführten Angelegenheiten abweichend von § 442b und c die Geschäftsführung und die Vertretung des Hauptverbandes ihr selbst obliegt.
+(4) Ein gültiger Beschluß über die in Abs. 2 Z 1 und 2 angeführten Gegenstände bedarf der Zustimmung von mindestens 19 Mitgliedern der Verbandskonferenz.
+(5) Die Verbandskonferenz ist zu den in Abs. 2 Z 2 angeführten Gegenständen vom Verbandspräsidium, sonst vom Verbandsvorstand einzuberufen.
+(6) Zur administrativen Unterstützung der Verbandskonferenz ist eine Konferenz der leitenden Angestellten einzurichten. Sie besteht aus den leitenden Angestellten der in der Verbandskonferenz vertretenen Versicherungsträger und des Hauptverbandes sowie der Versicherungsanstalt des österreichischen Notariates. Ihr obliegt die Mitwirkung an der Vorbereitung des Inhalts der Antragstellung gemäß § 442b und die Koordination der Mitwirkung der einzelnen Versicherungsträger und des Hauptverbandes.
+
 ## § 442b
 <!-- {"label":"§ 442b","id":"NOR12094000","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
 
@@ -4283,6 +5184,21 @@ anzugehören haben.
 **Kosten der Aufsicht**
 § 452. Die Kosten der von der Aufsichtsbehörde angeordneten Maßnahmen belasten den Versicherungsträger (Hauptverband). Zur Deckung der durch die Aufsicht erwachsenden sonstigen Kosten haben die Versicherungsträger (der Hauptverband) durch Entrichtung einer Aufsichtsgebühr beizutragen. Deren Höhe hat der Bundesminister für Arbeit und Soziales nach Anhörung des betreffenden Versicherungsträgers (des Hauptverbandes) zu bestimmen.
 
+## § 453
+<!-- {"label":"§ 453","id":"NOR12094023","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**ABSCHNITT VII**
+**Satzung, Krankenordnung und Geschäftsordnungen**
+**Satzung der Versicherungsträger (des Hauptverbandes)**
+§ 453. (1) Die Satzung hat, soweit dies gesetzlich vorgesehen und nicht der Regelung durch die Krankenordnung überlassen ist, die Tätigkeit der Versicherungsträger zu regeln und insbesondere Bestimmungen zu enthalten:
+- 1. über Rechte und Pflichten der Versicherten (Anspruchsberechtigten) sowie der Beitragsschuldner;
+- 2. über die Form der Kundmachungen und rechtsverbindlichen Akte;
+- 3. über die in regelmäßigen Abständen abzuhaltenden Informationsveranstaltungen, zu der Versicherte und Dienstgeber einzuladen sind;
+- 4. über die Zahl der Mitglieder der Beiräte und deren Bestellung;
+- 5. über die Teilnahme der Vorsitzenden und der Vorsitzenden-Stellvertreter der Beiräte an den Sitzungen der Generalversammlung (Verbandskonferenz) und des Vorstandes (Verbandsvorstandes) mit beratender Stimme.
+(2) Durch die Satzung des Versicherungsträgers (des Hauptverbandes) kann vorgesehen werden, daß Angelegenheiten, die in den Wirkungsbereich der Generalversammlung (Verbandskonferenz) oder des Vorstandes (Verbandsvorstandes) fallen, bei Gefahr im Verzug zur Abwendung eines dem Versicherungsträger (dem Hauptverband) drohenden Schadens bzw. zur Sicherung eines dem Versicherungsträger (dem Hauptverband) entgehenden Vorteiles vorläufig durch Verfügung des Obmannes (Präsidenten) des Versicherungsträgers (des Hauptverbandes) zu regeln sind, wenn der in Betracht kommende Verwaltungskörper nicht rechtzeitig zusammentreten kann. Die Verfügungen sind im Einvernehmen mit den Stellvertretern des Obmannes (Präsidenten) zu treffen, bei ihrer Abwesenheit oder ihrer Verhinderung auch ohne deren Mitwirkung. Der Obmann (Präsident) hat in derartigen Fällen vom zuständigen Verwaltungskörper die nachträgliche Genehmigung einzuholen.
+(3) Änderungen der Mustersatzung (§ 455 Abs. 2 und 3), der Satzung des Hauptverbandes (§ 454) oder der Satzungen der Versicherungsträger, die durch Änderungen der Gesetzeslage oder der Vertragslage (§ 338 Abs. 1) erforderlich oder zulässig geworden sind, können rückwirkend mit jenem Zeitpunkt vorgenommen werden, mit dem sich die damit zusammenhängende Gesetzeslage oder Vertragslage (§ 338 Abs. 1) geändert hat.
+
 ## § 454
 <!-- {"label":"§ 454","id":"NOR12094024","since":"1994-01-01","amended_by":"BGBl. Nr. 20/1994"} -->
 
@@ -4296,6 +5212,23 @@ anzugehören haben.
 § 455. (1) Die Satzung und jede ihrer Änderungen bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales und sind binnen vier Monaten nach der Genehmigung in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren. Nach jeder fünften Änderung der Satzung, frühestens am Beginn der Amtsdauer (§ 425), ist diese unverzüglich neu zu beschließen.
 (2) Der Hauptverband hat für den Bereich der Krankenversicherung eine Mustersatzung aufzustellen und Bestimmungen dieser Mustersatzung für alle Versicherungsträger oder bestimmte Gruppen von Versicherungsträgern für verbindlich zu erklären, insoweit dies zur Wahrung der Einheitlichkeit der Durchführung sozialversicherungsrechtlicher Bestimmungen notwendig erscheint. Er hat dabei auch auf das Interesse der Versicherten und der Dienstgeber an einer bundeseinheitlichen Vorgangsweise der Versicherungsträger Bedacht zu nehmen. Die Erklärung der Verbindlichkeit von Bestimmungen der Mustersatzung und die Mustersatzung selbst bedürfen zu ihrer Wirksamkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales. Abs. 1 ist anzuwenden.
 (3) Wird eine verbindliche Bestimmung der Mustersatzung nicht durch eine ihr entsprechende Änderung der Satzung eines Krankenversicherungsträgers in der der Verlautbarung dieser verbindlichen Bestimmung nächstfolgenden Generalversammlung dieses Krankenversicherungsträgers übernommen, so geht die Zuständigkeit zur Änderung der Satzung, die die Übernahme der verbindlichen Bestimmung der Mustersatzung zum Gegenstand hat, auf den Verbandsvorstand über. Sobald die Generalversammlung des Krankenversicherungsträgers die Übernahme der verbindlichen Bestimmung der Mustersatzung durch eine ihr entsprechende Satzungsänderung beschlossen hat, tritt der Beschluß des Verbandsvorstandes mit Wirksamkeitsbeginn der Satzungsänderung außer Kraft.
+
+## § 456
+<!-- {"label":"§ 456","id":"NOR12094026","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Krankenordnung der Träger der Krankenversicherung**
+§ 456. (1) Die Träger der Krankenversicherung haben eine Krankenordnung aufzustellen, die insbesondere die Pflichten der Versicherten und der Leistungsempfänger im Leistungsfalle, das Verfahren bei Inanspruchnahme von Leistungen der Krankenversicherung und die Kontrolle der Kranken zu regeln hat. § 455 Abs. 1 ist anzuwenden.
+(2) Der Hauptverband hat eine Musterkrankenordnung aufzustellen. § 455 Abs. 2 und 3 ist anzuwenden.
+(3) Änderungen der Musterkrankenordnung oder der Krankenordnungen, die durch Änderungen der Gesetzeslage oder der Vertragslage (§ 338 Abs. 1) erforderlich oder zulässig geworden sind, können rückwirkend mit jenem Zeitpunkt vorgenommen werden, mit dem sich die damit zusammenhängende Gesetzeslage oder Vertragslage (§ 338 Abs. 1) geändert hat.
+
+## § 456a
+<!-- {"label":"§ 456a","id":"NOR12094027","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Geschäftsordnungen der Verwaltungskörper**
+§ 456a. (1) Die einzelnen Verwaltungskörper der Versicherungsträger und des Hauptverbandes haben zur Regelung der Vorgangsweise bei der Wahrnehmung der ihnen obliegenden Geschäfte für ihre jeweiligen Zuständigkeitsbereiche Geschäftsordnungen zu beschließen, die insbesondere nähere Bestimmungen über die ordnungsgemäße Einberufung und Abwicklung der Sitzungen (Verhandlungsleitung, Berichterstattung, Antragsrechte, Protokollführung usw.) zu enthalten haben.
+(2) Die Geschäftsordnungen der Verwaltungskörper und jede ihrer Änderungen sind innerhalb von vier Wochen nach der Beschlußfassung der Aufsichtsbehörde gesondert zur Kenntnis zu bringen.
+(3) Die Geschäftsordnungen der Vorstände sowie des Verbandsvorstandes haben Anhänge zu enthalten, in denen Zeitpunkt und Wortlaut der Beschlüsse dieser Verwaltungskörper anzuführen sind, mit denen diese einzelne ihrer Obliegenheiten Ausschüssen oder dem Obmann (Präsidenten) oder die Besorgung bestimmter laufender Angelegenheiten dem Büro des Versicherungsträgers (Hauptverbandes) übertragen haben. Diese Anhänge sind in ihrer jeweils gültigen Form unverzüglich allen Versicherungsvertretern und dem Vorsitzenden des Beirates des Versicherungsträgers sowie der Aufsichtsbehörde zur Kenntnis zu bringen und außerdem in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren.
+(4) Der Hauptverband hat für die Generalversammlung, den Vorstand und die Kontrollversammlung gesonderte Mustergeschäftsordnungen aufzustellen, die der Genehmigung durch den Bundesminister für Arbeit und Soziales bedürfen. § 455 Abs. 2 und 3 ist mit der Maßgabe anzuwenden, daß die Mustergeschäftsordnungen auch für die Träger der Unfallversicherung und die Träger der Pensionsversicherung gelten.
 
 ## § 457
 <!-- {"label":"§ 457","id":"NOR12094028","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
@@ -4574,6 +5507,20 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 **Erhöhung der Renten bei Entfall des Schadenersatzanspruches gegen das Eisenbahnunternehmen.**
 § 477. Die Satzung der Versicherungsanstalt der österreichischen Eisenbahnen kann die dem Verletzten gebührende Versehrtenrente um die Hälfte, die Hinterbliebenenrenten um zwei Drittel erhöhen, wenn dem Anspruchsberechtigten neben der Rente aus der Unfallversicherung ein gesetzlich begründeter Schadenersatzanspruch nach den gesetzlichen Bestimmungen über die erhöhte Haftpflicht der Eisenbahnen bei Dienst- und Arbeitsunfällen gegen ein dem öffentlichen Verkehr dienendes Eisenbahnunternehmen zustünde; im Falle einer solchen Erhöhung entfällt der Schadenersatzanspruch gegen das Unternehmen.
 
+## § 479
+<!-- {"label":"§ 479","id":"NOR12094067","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**3. UNTERABSCHNITT.**
+**Pensionsversicherung.**
+**Zusätzliche Pensionsversicherung**
+§ 479. (1) Das Pensionsinstitut für Verkehr und öffentliche Einrichtungen und das Pensionsinstitut der Linzer Elektrizitäts-, Fernwärme- und Verkehrsbetriebe-Aktiengesellschaft bleiben als Träger der zusätzlichen Pensionsversicherung von in der Pensionsversicherung pflichtversicherten Bediensteten der diesen Instituten angeschlossenen Betriebe weiter bestehen. Die genannten Pensionsinstitute sind Zuschußkassen des öffentlichen Rechtes und unterstehen der Aufsicht des Bundesministeriums für soziale Verwaltung.
+(2) Bis zum Inkrafttreten einer besonderen bundesgesetzlichen Regelung ist die zusätzliche Pensionsversicherung unter Bedachtnahme auf die finanzielle Leistungsfähigkeit der Versicherungsträger und auf die wirtschaftlichen Bedürfnisse der Versicherten durch die Satzung der Versicherungsträger zu regeln; nachstehende Bestimmungen sind entsprechend anzuwenden:
+- 1. von den Bestimmungen des Ersten Teiles die §§ 8 Abs. 1 Z. 1 lit. b, 10 Abs. 7, 21, 22, 32, 38, 40, 42, 43, 60 Abs. 1 und 3, 61, 62, 64 mit der Maßgabe, daß im Abs. 2 an Stelle des nach § 58 Abs. 6 berufenen Versicherungsträgers der Träger der zusätzlichen Pensionsversicherung tritt, 65 bis 69, 73 Abs. 3 und 4, 79 Abs. 1, 81, 84 Abs. 1, Abs. 3 Z 2 lit. a, Abs. 5 Z 2 lit. a und Abs. 6, 86, 87, 96, 97, 98, 98a, 101, 102 Abs. 3, 103, 104 Abs. 2, 3 und 5, 107, 107a, 109 bis 114;
+- 2. von den Bestimmungen des Fünften Teiles die §§ 321 und 332 bis 337;
+- 3. die Bestimmungen des Siebenten Teiles;
+- 4. von den Bestimmungen des Achten Teiles die §§ 421 bis 425, 426 Abs. 1 Z 2 und Abs. 2, 431 bis 434 mit der Maßgabe, daß eine gültige Beschlußfassung über die Satzung und deren Änderung, soweit es sich um Beiträge und Leistungen handelt, oder über die Auflösung eines Trägers der zusätzlichen Pensionsversicherung nur mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen in jeder der beiden Gruppen erfolgen kann, 436 bis 438, 443, 444, 446, 447, 448 bis 453, 455 Abs. 1, 460, 460a und 460c; § 421 für den Bereich des Pensionsinstitutes der Linzer Elektrizitäts-, Fernwärme- und Verkehrsbetriebe Aktiengesellschaft mit der weiteren Maßgabe, daß die Versicherungsvertreter aus der Gruppe der Dienstgeber vom Betriebsunternehmer Linzer Elektrizitäts-, Fernwärme- und Verkehrsbetriebe Aktiengesellschaft zu entsenden sind.
+(3) Die in die Verwaltungskörper der in Abs. 1 bezeichneten Pensionsinstitute berufenen Versicherungsvertreter und die Mitglieder der bei diesen eingerichteten Beiräte unterliegen der Unfallversicherung im Sinne des § 8 Abs. 1 Z. 3 lit. e.
+
 ## § 479a
 <!-- {"label":"§ 479a","id":"NOR12094068","since":"1967-01-01","amended_by":"BGBl. Nr. 67/1967"} -->
 
@@ -4597,6 +5544,17 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 
 **Meldungen und Auskunftspflicht**
 § 479c. Die Bestimmungen im Ersten Teil dieses Bundesgesetzes über Meldungen und Auskunftspflicht gelten mit der Maßgabe, daß die Wiener Stadtwerke – Verkehrsbetriebe auch hinsichtlich der im § 479a Abs. 1 Z. 2 angeführten Versicherten die Verpflichtungen eines Dienstgebers zu erfüllen haben.
+
+## § 479d
+<!-- {"label":"§ 479d","id":"NOR12094071","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Beiträge**
+§ 479d. (1) Die allgemeine Beitragsgrundlage und die Grundlage zur Berechnung der Sonderbeiträge richten sich nach den Bestimmungen des Ersten Teiles dieses Bundesgesetzes; diese Bestimmungen sind auf die im § 479a Abs. 1 Z. 2 angeführten Versicherten mit der Maßgabe anzuwenden, daß der in einem Kalendermonat gebührende Ruhe(Versorgungs)genuß beziehungsweise die außerordentliche, nicht auf einem Rechtsanspruch beruhende Zuwendung als allgemeine Beitragsgrundlage beziehungsweise als Grundlage für die Berechnung der Sonderbeiträge gilt.
+(2) Für die Berechnung der allgemeinen Beiträge und der Sonderbeiträge ist heranzuziehen
+- 1. für die im § 479a Abs. 1 Z 1 angeführten Versicherten ein Beitragssatz von 5,5 vH, wovon 3,15 vH auf die Versicherten und 2,35 vH auf die Wiener Stadtwerke–Verkehrsbetriebe entfallen,
+- 2. für die im § 479a Abs. 1 Z 2 angeführten Versicherten ein Beitragssatz von 5,75 vH, wovon 3,4 vH auf die Versicherten und 2,35 vH auf die Wiener Stadtwerke–Verkehrsbetriebe entfallen.
+Für die Berechnung der Zusatzbeiträge in der Krankenversicherung gilt der in § 51 Abs. 1 festgesetzte Hundertsatz. Zur Bestreitung der Ausgaben für Maßnahmen zur Festigung der Gesundheit kann die Betriebskrankenkasse der Wiener Verkehrsbetriebe in ihrer Satzung einen Zuschlag zu den Beiträgen im Ausmaß von höchstens 0,45 v. H. der Beitragsgrundlage festsetzen; dieser Zuschlag ist je zur Hälfte vom Versicherten und von den Wiener Stadtwerken – Verkehrsbetriebe zu tragen.
+(3) Durch Verordnung des Bundesministeriums für soziale Verwaltung kann der Beitragssatz für die im § 479a Abs. 1 Z. 2 angeführten Versicherten bis auf 7,6 vH erhöht werden, wenn nachgewiesen wird, daß die Summe der Aufwendungen in der Krankenversicherung für diesen Personenkreis bei Anwendung des Beitragssatzes nach Abs. 2 nicht gedeckt erscheint und die allgemeine finanzielle Lage der Betriebskrankenkasse der Wiener Verkehrsbetriebe dies erfordert. Eine solche Erhöhung ist ausschließlich von den Wiener Stadtwerken – Verkehrsbetriebe zu tragen.
 
 ## § 479e
 <!-- {"label":"§ 479e","id":"NOR12094072","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
@@ -5179,6 +6137,17 @@ nach den §§ 21 bis 24 der Bundesabgabenordnung für Abgaben zu beurteilen sind
 
 § 544. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, wenn nicht ausdrücklich anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
+## § 545
+<!-- {"label":"§ 545","id":"NOR12094163","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Vollzug des Bundesgesetzes.**
+§ 545. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nichts anderes angeordnet ist, hinsichtlich der Bestimmungen der §§ 370 bis 407 das Bundesministerium für Justiz im Einvernehmen mit dem Bundesministerium für soziale Verwaltung, hinsichtlich der Bestimmungen des § 110, soweit sie eine Befreiung von den Gerichts- und Justizverwaltungsgebühren vorsehen, das Bundesministerium für Justiz im Einvernehmen mit den Bundesministerien für soziale Verwaltung und für Finanzen, hinsichtlich aller übrigen Bestimmungen das Bundesministerium für soziale Verwaltung im Einvernehmen mit den beteiligten Bundesministerien betraut.
+(2) Mit der Vollziehung der §§ 148, 149 Abs. 2, 189 Abs. 4 und 301 Abs. 4, die gemäß Art. 12 Abs. 1 Z. 2 des Bundes-Verfassungsgesetzes in die Kompetenz der Länder fallen, ist die zuständige Landesregierung, mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 des Bundes-Verfassungsgesetzes das Bundesministerium für soziale Verwaltung betraut.
+(3) Mit der Vollziehung des § 446a in der Fassung des Bundesgesetzes BGBl. Nr. 676/1991 ist der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+(4) Mit der Vollziehung des § 349 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 676/1991 ist, soweit es sich um die Feststellung der Leistungsfähigkeit bezüglich der psychosozialen Versorgung handelt, der Bundesminister für Gesundheit, Sport und Konsumentenschutz betraut.
+(5) Mit der Vollziehung des § 459b in der Fassung des Bundesgesetzes BGBl. Nr. 474/1992 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales betraut.
+(6) Mit der Vollziehung des § 37d in der Fassung des Bundesgesetzes BGBl. Nr. 411/1996 ist der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Inneres betraut.
+
 ## § 546
 <!-- {"label":"§ 546","id":"NOR12094164","since":"1991-12-28","amended_by":"BGBl. Nr. 676/1991"} -->
 
@@ -5342,6 +6311,11 @@ Die Anwartschaft (Pension) darf das im § 420 Abs. 5 und den darauf beruhenden R
 <!-- {"label":"§ 560","id":"NOR12094178","since":"1995-12-22","amended_by":"BGBl. Nr. 832/1995"} -->
 
 § 560. Die §§ 34b, 82 Abs. 4, 460c und 559 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 832/1995 treten mit 1. Jänner 1996 in Kraft.
+
+## § 560a
+<!-- {"label":"§ 560a","id":"NOR12094179","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+§ 560a. § 111 in der Fassung des Bundesgesetzes BGBl. Nr. 895/1995 tritt mit 1. Jänner 1996 in Kraft.
 
 ## § 561
 <!-- {"label":"§ 561","id":"NOR12094180","since":"1996-01-01","amended_by":"BGBl. Nr. 853/1995"} -->
@@ -5595,6 +6569,60 @@ Für die Überweisung nach lit. a ist § 63a des Allgemeinen Sozialversicherungs
 (13) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen wird, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
 (14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (Anm.: Abs. 15 und 16 betreffen andere Rechtsvorschriften)
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12094187","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Anlage 1**
+**Liste der Berufskrankheiten (§ 177)**
+| Lfd. Nr. | Berufskrankheit | Unternehmen |
+| 1 | Erkrankungen durch Blei, seine Legierungen oder Verbindungen. | Alle Unternehmen |
+| 2 | Erkrankungen durch Phosphor oder seine Verbindungen. Mit Ausnahme von Hauterkrankungen. Diese gelten als Berufskrankheiten nur insoweit, als sie Erscheinungen einer durch Aufnahme der schädigenden Stoffe in den Körper bedingten Allgemeinerkrankung sind oder gemäß Nr. 19 entschädigt werden müssen. | Alle Unternehmen |
+| 3 | Erkrankungen durch Quecksilber, seine Legierungen oder Verbindungen | Alle Unternehmen |
+| 4 | Erkrankungen durch Arsen oder seine Verbindungen. Mit Ausnahme von Hauterkrankungen. Diese gelten als Berufskrankheiten nur insoweit, als sie Erscheinungen einer durch Aufnahme der schädigenden Stoffe in den Körper bedingten Allgemeinerkrankung sind oder gemäß Nr. 19 entschädigt werden müssen. | Alle Unternehmen |
+| 5 | Erkrankungen durch Mangan oder seine Verbindungen. Mit Ausnahme von Hauterkrankungen. Diese gelten als Berufskrankheiten nur insoweit, als sie Erscheinungen einer durch Aufnahme der schädigenden Stoffe in den Körper bedingten Allgemeinerkrankung sind oder gemäß Nr. 19 entschädigt werden müssen. | Alle Unternehmen |
+| 6 | Erkrankungen durch Cadmium oder seine Verbindungen. Mit Ausnahme von Hauterkrankungen. Diese gelten als Berufskrankheiten nur insoweit, als sie Erscheinungen einer durch Aufnahme der schädigenden Stoffe in den Körper bedingten Allgemeinerkrankung sind oder gemäß Nr. 19 entschädigt werden müssen. | Alle Unternehmen |
+| 7 | Erkrankungen durch Beryllium oder seine Verbindungen. Mit Ausnahme von Hauterkrankungen. Diese gelten als Berufskrankheiten nur insoweit, als sie Erscheinungen einer durch Aufnahme der schädigenden Stoffe in den Körper bedingten Allgemeinerkrankung sind oder gemäß Nr. 19 entschädigt werden müssen. | Alle Unternehmen |
+| 8 | Erkrankungen durch Chrom oder seine Verbindungen. Mit Ausnahme von Hauterkrankungen. Diese gelten als Berufskrankheiten nur insoweit, als sie Erscheinungen einer durch Aufnahme der schädigenden Stoffe in den Körper bedingten Allgemeinerkrankung sind oder gemäß Nr. 19 entschädigt werden müssen. | Alle Unternehmen |
+| 9 | Erkrankungen durch Benzol oder seine Homologen. Mit Ausnahme von Hauterkrankungen. Diese gelten als Berufskrankheiten nur insoweit, als sie Erscheinungen einer durch Aufnahme der schädigenden Stoffe in den Körper bedingten Allgemeinerkrankung sind oder gemäß Nr. 19 entschädigt werden müssen. | Alle Unternehmen |
+| 10 | Erkrankungen durch Nitro- und Aminoverbindungen des Benzols oder seiner Homologen und deren Abkömmlinge. Mit Ausnahme von Hauterkrankungen. Diese gelten als Berufskrankheiten nur insoweit, als sie Erscheinungen einer durch Aufnahme der schädigenden Stoffe in den Körper bedingten Allgemeinerkrankung sind oder gemäß Nr. 19 entschädigt werden müssen. | Alle Unternehmen |
+| 11 | Erkrankungen durch Halogen-Kohlenwasserstoffe. Mit Ausnahme von Hauterkrankungen. Diese gelten als Berufskrankheiten nur insoweit, als sie Erscheinungen einer durch Aufnahme der schädigenden Stoffe in den Körper bedingten Allgemeinerkrankung sind oder gemäß Nr. 19 entschädigt werden müssen. | Alle Unternehmen |
+| 12 | Erkrankungen durch Salpetersäureester. Mit Ausnahme von Hauterkrankungen. Diese gelten als Berufskrankheiten nur insoweit, als sie Erscheinungen einer durch Aufnahme der schädigenden Stoffe in den Körper bedingten Allgemeinerkrankung sind oder gemäß Nr. 19 entschädigt werden müssen. | Alle Unternehmen |
+| 13 | Erkrankungen durch Schwefelkohlenstoff. Mit Ausnahme von Hauterkrankungen. Diese gelten als Berufskrankheiten nur insoweit, als sie Erscheinungen einer durch Aufnahme der schädigenden Stoffe in den Körper bedingten Allgemeinerkrankung sind oder gemäß Nr. 19 entschädigt werden müssen. | Alle Unternehmen |
+| 14 | Erkrankungen durch Schwefelwasserstoff. Mit Ausnahme von Hauterkrankungen. Diese gelten als Berufskrankheiten nur insoweit, als sie Erscheinungen einer durch Aufnahme der schädigenden Stoffe in den Körper bedingten Allgemeinerkrankung sind oder gemäß Nr. 19 entschädigt werden müssen. | Alle Unternehmen |
+| 15 | Erkrankungen durch Kohlenmonoxid | Alle Unternehmen |
+| 16 | Erkrankungen durch ionisierende Strahlen | Alle Unternehmen |
+| 17 | Hautkrebs oder zur Krebsbildung neigende Hautveränderungen durch Ruß, Rohparaffin, Dunkelöle, Teer, Anthrazen, Pech, Mineralöle, Erdpech und ähnliche Stoffe | Alle Unternehmen |
+| 18 | Krebs oder andere Neubildungen sowie Schleimhautveränderungen der Harnwege durch aromatische Amine | Alle Unternehmen |
+| 19 | Hauterkrankungen, wenn und solange sie zur Aufgabe schädigender Tätigkeiten zwingen | Alle Unternehmen |
+| 20 | Erkrankungen durch Erschütterung bei der Arbeit mit Preßluftwerkzeugen und gleichartig wirkenden Werkzeugen und Maschinen (wie z. B. Motorsägen) sowie durch Arbeit an Anklopfmaschinen | Alle Unternehmen |
+| 21 | Erkrankungen durch Arbeit in Druckluft | Alle Unternehmen |
+| 22 | Drucklähmungen der Nerven | Alle Unternehmen |
+| 23 | Chronische Erkrankungen der Schleimbeutel der Knie- oder Ellbogengelenke durch ständigen Druck oder ständige Erschütterung | Alle Unternehmen |
+| 24 | Abrißbrüche der Wirbeldornfortsätze | Alle Unternehmen |
+| 25 | Meniskusschäden bei Bergleuten nach mindestens dreijähriger regelmäßiger Tätigkeit unter Tag und bei anderen Personen nach mindestens dreijähriger regelmäßiger Tätigkeit in kniender oder hockender Stellung | Alle Unternehmen |
+| 26 | a) Staublungenerkrankungen (Silikose oder Silikatose) mit objektiv feststellbarer Leistungsminderung von Atmung oder Kreislauf b) Staublungenerkrankung in Verbindung mit aktiv-fortschreitender Lungentuberkulose (Siliko-Tuberkulose) | Alle Unternehmen |
+| 27 | a) Asbeststaublungenerkrankung (Asbestose) mit objektiv feststellbarer Leistungsminderung von Atmung oder Kreislauf b) Bösartige Neubildungen der Lunge, des Bauchfelles und des Rippenfelles durch Asbest | Alle Unternehmen |
+| 28 | Erkrankungen der tieferen Luftwege und der Lunge durch Aluminium oder seine Verbindungen | Alle Unternehmen |
+| 29 | Erkrankungen der tieferen Luftwege und der Lunge durch Thomasschlackenmehl | Thomasschlackenmühlen, Düngemittelmischereien und Betriebe, die Thomasschlackenmehl lagern, befördern oder verwenden |
+| 30 | Durch allergisierende Stoffe verursachte Erkrankungen an Asthma bronchiale, wenn und solange sie zur Aufgabe schädigender Tätigkeiten zwingen | Alle Unternehmen |
+| 31 | Erkrankungen der Knochen, Gelenke und Bänder durch Fluorverbindungen (Fluorose) | Alle Unternehmen |
+| 32 | Erkrankungen der Zähne durch Mineralsäuren | Alle Unternehmen |
+| 33 | Durch Lärm verursachte Schwerhörigkeit | Alle Unternehmen |
+| 34 | Hornhautschädigungen des Auges durch Benzochinon | Chemische Industrie |
+| 35 | Grauer Star | Herstellung, Bearbeitung und Verarbeitung von Glas, Eisenhütten, Metallschmelzereien |
+| 36 | Wurmkrankheit der Bergleute, verursacht durch Ankylostoma duodenale oder Strongyloides stercoralis | Unternehmen des Bergbaues, Stollen- oder Tunnelbau |
+| 37 | Tropenkrankheiten, Fleckfieber | Alle Unternehmen |
+| 38 | Infektionskrankheiten | Krankenhäuser, Heil- und Pflegeanstalten, Entbindungsheime und sonstige Anstalten, die Personen zur Kur und Pflege aufnehmen, öffentliche Apotheken, ferner Einrichtungen und Beschäftigungen in der öffentlichen und privaten Fürsorge, in Schulen, Kindergärten und Säuglingskrippen und im Gesundheitsdienst sowie in Laboratorien für wissenschaftliche und medizinische Untersuchungen und Versuche sowie in Justizanstalten und Hafträumen der Verwaltungsbehörden |
+| 39 | Von Tieren auf Menschen übertragene Krankheiten | Tätigkeiten, die durch Umgang oder Berührung mit Tieren, tierischen Teilen, Erzeugnissen, Abgängen und mit kontaminiertem Material zur Erkrankung Anlaß geben |
+| 40 | Erkrankungen an Lungenfibrose durch Hartmetallstaub | Herstellung und Bearbeitung von Hartmetallen |
+| 41 | Durch chemisch-irritativ oder toxisch wirkende Stoffe verursachte Erkrankungen der tieferen Atemwege und der Lunge mit objektivem Nachweis einer Leistungsminderung von Atmung und Kreislauf | Alle Unternehmen |
+| 42 | Erkrankungen durch Dimethylformamid | Alle Unternehmen |
+| 43 | Exogen-allergische Alveolitis mit objektiv nachweisbarem Funktionsverlust der Lunge, sofern das als ursächlich festgestellte Antigen tierischer oder pflanzlicher Abkunft bei der Erwerbsarbeit von einem objektiv feststellbar bestimmenden Einfluß gewesen ist | Alle Unternehmen |
+| 44 | Erkrankungen der tieferen Atemwege und der Lungen durch Rohbaumwoll- oder Flachsstaub | Alle Unternehmen |
+| 45 | Adenokarzinome der Nasenhaupt- und Nasennebenhöhlen durch Staub von Buchen- oder Eichenholz | Holzbearbeitende und holzverarbeitende Betriebe |
+| 46 | Durch Zeckenbiß übertragene Krankheiten (zB Frühsommermeningoencephalitis oder Borreliose) | Unternehmen der Land- und Forstwirtschaft sowie auf Tätigkeiten in Unternehmen, bei denen eine ähnliche Gefährdung besteht |
+| 47 | Erkrankungen durch Butyl-, Methyl- und Isopropylalkohol | Alle Unternehmen |
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12094188","since":"1972-01-01","amended_by":"BGBl. Nr. 162/1972"} -->
