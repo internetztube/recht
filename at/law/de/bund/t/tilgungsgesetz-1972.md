@@ -31,6 +31,23 @@ language_status: "official"
 (2) Ist keine Freiheits- oder Geldstrafe verhängt worden oder sind die verhängten Freiheits- oder Geldstrafen durch Anrechnung einer Vorhaft zur Gänze verbüßt und ist auch keine mit Freiheitsentziehung verbundene vorbeugende Maßnahme angeordnet worden, so beginnt die Frist mit Rechtskraft der Verurteilung.
 (3) Unter Geldstrafen sind in diesem Bundesgesetz jeweils auch Verfallsersatz- und Wertersatzstrafen zu verstehen.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12034504","since":"1990-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+
+**Tilgungsfrist bei einer einzigen Verurteilung**
+§ 3. (1) Ist jemand nur einmal verurteilt worden, so beträgt die Tilgungsfrist
+- 1. drei Jahre,
+wenn er wegen Jugendstraftaten nach den §§ 12 oder 13 des Jugendgerichtsgesetzes 1988 verurteilt worden ist, endet im Fall des § 13 jedoch nicht, bevor das Gericht ausgesprochen hat, daß von der Verhängung einer Strafe endgültig abgesehen wird;
+- 2. fünf Jahre,
+wenn er zu einer höchstens einjährigen Freiheitsstrafe oder nur zu einer Geldstrafe oder weder zu einer Freiheitsstrafe noch zu einer Geldstrafe verurteilt worden ist oder wenn er außer im Falle der Z 1 nur wegen Jugendstraftaten verurteilt worden ist;
+- 3. zehn Jahre,
+wenn er zu einer Freiheitsstrafe von mehr als einem Jahr und höchstens drei Jahren verurteilt worden ist;
+- 4. fünfzehn Jahre,
+wenn er zu einer mehr als dreijährigen Freiheitsstrafe verurteilt oder seine Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches angeordnet worden ist.
+(2) Sind eine Freiheitsstrafe und eine Geldstrafe nebeneinander verhängt worden, so ist zur Berechnung der Tilgungsfrist die Ersatzfreiheitsstrafe zur Freiheitsstrafe hinzuzurechnen.
+(3) Bei Strafen die nicht auf ganze Monate lauten, ist der Monat mit dreißig Tagen zu berechnen.
+(4) Andere Strafen als Freiheits- oder Geldstrafen und vorbeugende Maßnahmen haben unbeschadet der Z 3 des Abs. 1 auf das Ausmaß der Tilgungsfristen keinen Einfluß.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12029051","since":"1990-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
 
@@ -92,3 +109,18 @@ Inkrafttreten und Aufhebung von Rechtsvorschriften
 
 **Vollziehungsklausel**
 § 10. Mit der Vollziehung des § 1 Abs. 5 des § 6 Abs. 1, 2, 3, 4 und 6 ist der Bundesminister für Inneres betraut. Mit der Vollziehung aller anderen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR12160250","since":"1990-01-01"} -->
+
+**Artikel IX**
+**Übergangs- und Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 599/1988, zu § 3, BGBl. Nr. 68/1972)**
+(1) Der dritte und vierte Abschnitt dieses Bundesgesetzes, die durch den Art. II geänderten Bestimmungen des Strafgesetzbuches und die durch Art. V Z 1 bis 4 geänderten Bestimmungen des Finanzstrafgesetzes sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil oder Erkenntnis in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils oder Erkenntnisses infolge Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+(2) Die nachträgliche Straffestsetzung zu einer bedingten Verurteilung richtet sich nach den §§ 15 und 16 dieses Bundesgesetzes.
+(3) Soweit in einem Strafverfahren vor Inkrafttreten dieses Bundesgesetzes vormundschafts- oder pflegschaftsbehördliche oder jugendwohlfahrtsrechtliche Verfügungen getroffen werden, gelten für die Erhebung eines Rechtsmittels und das Verfahren hierüber die bisherigen Bestimmungen.
+(4) Änderungen der sachlichen Zuständigkeit und der Zusammensetzung der Gerichte durch dieses Bundesgesetz haben auf anhängige Strafverfahren keinen Einfluß. Ist jedoch im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eine Anklageschrift oder ein Strafantrag noch nicht eingebracht worden, so sind diese beim nunmehr zuständigen Gericht einzubringen. Dieses Gericht ist auch zuständig, wenn nach Inkrafttreten dieses Bundesgesetzes ein Urteil infolge einer Nichtigkeitsbeschwerde, Berufung oder Wiederaufnahme des Strafverfahrens aufgehoben wird.
+(5) Die durch Art. III geänderten Bestimmungen des Tilgungsgesetzes 1972 sind auf Verurteilungen nicht anzuwenden, die vor dem 1. Jänner 1990 rechtskräftig werden.
+(6) Im Strafregister sind Verurteilungen nach den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen bis zum 31. Dezember 1989 unter den Bezeichnungen der §§ 12 und 13 des Jugendgerichtsgesetzes 1961 ersichtlich zu machen. Mit 1. Jänner 1990 sind alle Verurteilungen nach den §§ 12 und 13 des Jugendgerichtsgesetzes 1961 und den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen unter den neuen Bezeichnungen der §§ 12 und 13 dieses Bundesgesetzes ersichtlich zu machen.
+(7) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens gleichzeitig mit denjenigen Bestimmungen dieses Bundesgesetzes in Kraft treten, auf die sie sich gründen.
+(8) Verweisungen in diesem Bundesgesetz auf andere Rechtsvorschriften des Bundes sind als Verweisungen auf die jeweils geltende Fassung zu verstehen. Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
