@@ -516,6 +516,11 @@ _______________________________________
 
 § 46b. § 3 Abs. 1 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2000 ist auf Bier anzuwenden, für welches die Steuerschuld nach dem 31. Dezember 2001 entsteht. § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 427/1996 ist weiterhin auf Bier anzuwenden, für welches die Steuerschuld vor dem 1. Juni 2000 entsteht.
 
+## § 46c
+<!-- {"label":"§ 46c","id":"NOR40014087","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+§ 46c. § 6 Abs. 4 letzter Satz, § 9 Abs. 1 Z 1, § 10 Abs. 2 vorletzter und letzter Satz, § 12 Abs. 4 letzter Satz, § 14 Abs. 2 letzter Satz und Abs. 4, § 16 Abs. 3 letzter Satz, § 19 Abs. 5 und 6, § 20 Abs. 3, § 23 Abs. 1 erster Satz, Abs. 5 letzter Satz und Abs. 6 erster Satz, § 26 Abs. 5 letzter Satz, § 31 Abs. 2, § 32 Abs. 2, § 33 Abs. 1 Z 7 und 8 sowie Abs. 3, § 35 Abs. 4, § 36 vorletzter und letzter Satz, und § 38 Abs. 3 Z 4 lit. c und § 44 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten am 1. Jänner 2001 in Kraft. § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt am 1. Jänner 2002 in Kraft.
+
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12053279","since":"1995-01-01"} -->
 
