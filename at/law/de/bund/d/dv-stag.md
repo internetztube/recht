@@ -167,6 +167,73 @@ Mitwirkung in bürgerlichen Rechtssachen
 § 17. (1) Bei der Mitwirkung der staatsanwaltschaftlichen Behörden in bürgerlichen Rechtssachen sind alle dieselbe Sache betreffenden Geschäftsstücke zu einem Akt zu vereinigen.
 (2) Kann der Staatsanwalt, bevor er eine bürgerliche Rechtssache anhängig macht, die notwendigen Erkundigungen wegen der räumlichen Entfernung oder aus anderen Gründen nicht selbst durchführen, so kann er darum den Vorsteher des örtlich zuständigen Gerichtes ersuchen.
 
+## Art. 1 § 18
+<!-- {"label":"Art. 1 § 18","id":"NOR12011602","since":"1987-01-01"} -->
+
+Register
+§ 18. (1) Bei den Staatsanwaltschaften sind folgende Register zu führen:
+- 1. „Jv'' für Justizverwaltungsangelegenheiten (GeoForm. Nr. 109),
+- 2. „St'' (Hauptregister der Staatsanwaltschaft) für die Anzeigen gegen bestimmte Personen wegen strafbarer Handlungen, die in die Zuständigkeit des Gerichtshofes fallen und nicht bloß auf Verlangen des Verletzten zu verfolgen sind (einschließlich der Anzeigen der Bezirksgerichte über die von ihnen nach § 89 StPO eingeleiteten Vorerhebungen), und die Auslieferungssachen (GeoForm. Nr. 116a),
+- 3. „UT'' für alle Anzeigen gegen unbekannte Täter wegen strafbarer Handlungen, die in die Zuständigkeit des Gerichtshofes fallen und nicht bloß auf Verlangen des Verletzten zu verfolgen sind (GeoForm. Nr. 116b),
+- 4. „Pers'' für Personalangelegenheiten (GeoForm. Nr. 123) und
+- 5. „Nst'' (Allgemeines Register) für alle nicht in ein anderes Register verwiesenen Geschäfte (GeoForm. Nr. 109).
+(2) Bei den Oberstaatsanwaltschaften sind folgende Register zu führen:
+- 1. „Jv'' für Justizverwaltungsangelegenheiten (GeoForm. Nr. 109),
+- 2. „Pers'' für Personalangelegenheiten (GeoForm. Nr. 123) und
+- 3. „OStA'' für alle übrigen Angelegenheiten (GeoForm. Nr. 109).
+
+## Art. 1 § 19
+<!-- {"label":"Art. 1 § 19","id":"NOR12011603","since":"1987-01-01"} -->
+
+Besondere Bestimmungen für das Hauptregister der Staatsanwaltschaft
+(„St'')
+§ 19. Für das Register St gelten folgende Bestimmungen:
+- 1. Das Register ist nach Straffällen zu führen; auch wenn an einer strafbaren Handlung mehrere Personen beteiligt sind oder einem Beschuldigten mehrere strafbare Handlungen zur Last gelegt werden, ist der Fall unter einer Registerzahl einzutragen; unter dieser Zahl sind die Beschuldigten unter fortlaufenden Buchstaben und sämtliche strafbaren Handlungen jedes einzelnen Beschuldigten durch Anführung der Gesetzesstellen in der üblichen Abkürzung anzugeben.
+- 2. Nachtragsanzeigen sind bis zur gerichtlichen Erledigung des Straffalles in erster Instanz stets durch Ergänzung der bisherigen Eintragung zu verzeichnen. Nach Anklageerhebung hat der Staatsanwalt jedoch die gesonderte Eintragung der Nachtragsanzeige zu verfügen, wenn eine Ausdehnung der Anklage nicht in Betracht kommt.
+- 3. In Strafsachen, auf die zumindest teilweise das Jugendgerichtsgesetz anzuwenden ist, ist in die Bemerkungsspalte der Buchstabe „J'' deutlich erkennbar einzutragen. Von der Anwendung dieser Bestimmung kann bei der Staatsanwaltschaft beim Jugendgerichtshof Wien Abstand genommen werden.
+- 4. In Mediensachen ist in der Spalte 5 neben den sonst vorgeschriebenen Eintragungen das Medienwerk, bei Zeitungen auch die Nummer anzugeben. In die Spalte 7 sind die Buchstaben „Med'' deutlich erkennbar einzutragen. Die gerichtliche Beschlagnahme ist in der Bemerkungsspalte durch das Wort „Beschlagnahme'' ersichtlich zu machen. Die Entscheidung über den Antrag auf Einziehung eines Medienwerkes nach § 33 Mediengesetz ist in der Spalte 16 neben den sonst vorgeschriebenen Eintragungen ersichtlich zu machen.
+- 5. Auslieferungssachen sind in der Spalte 7 durch den Buchstaben „A'' deutlich erkennbar hervorzuheben. Ihre Erledigung ist in der Spalte 16 ersichtlich zu machen (zB „A. bewilligt'').
+- 6. Wird ein Strafverfahren zugleich gegen bekannte und unbekannte Täter geführt, so sind für den unbekannten Täter in der Spalte 5 die Buchstaben „UT'' einzutragen.
+- 7. In der Spalte 6 ist als Beginn der Haft der Tag anzuführen, an dem der Beschuldigte vom Gericht in Verwahrungs- oder Untersuchungshaft genommen worden ist, wenn aber der gerichtlichen Haft eine vorläufige Verwahrung durch die Sicherheitsbehörde vorangegangen ist, der Tag, an dem der Beschuldigte in vorläufige Verwahrung genommen worden ist. Wird der Beschuldigte enthaftet, so ist die Eintragung durchzustreichen.
+- 8. Haben Vorerhebungen oder eine Voruntersuchung stattgefunden, so ist das in der jeweils dafür bestimmten Spalte durch einen senkrechten Strich ersichtlich zu machen.
+- 9. Wird das Verfahren eingestellt, weil der Anklage wegen eines Einspruches keine Folge gegeben wurde (§ 213 StPO) oder weil nach Ansicht der Ratskammer einer der im § 485 Abs. 1 Z 4 bis 7 StPO genannten Gründe vorliegt (§ 486 Abs. 3 StPO), so ist in der Spalte 16 die angewendete gesetzliche Bestimmung anzuführen und der Straffall mit Blaustift abzustreichen.
+- 10. Bei vorläufiger Zurückweisung der Anklage (§ 211 StPO) oder des Strafantrages (§ 486 Abs. 2 StPO) ist in der Spalte 13 oder 14 der Tag der Anklageerhebung durchzustreichen. Erfolgt in diesen Fällen eine neuerliche Anklageerhebung, so ist in der Spalte 13 oder 14 der Tag der neuerlichen Einbringung anzuführen.
+- 11. Wird ein Straffall gegen alle Beschuldigten endgültig erledigt, ohne daß auch nur gegen einen von ihnen eine Anklageschrift oder ein Strafantrag eingebracht wird, oder wird nach § 412 StPO vorgegangen, so ist er mit Blaustift abzustreichen. Wenn dagegen ein Straffall durch Einbringung der Anklageschrift oder des Strafantrages oder zum Teil auf diese, zum Teil auf andere Art erledigt wird, ist er mit Rotstift abzustreichen. Wird die Anklage oder der Strafantrag vom Gericht bei allen Beschuldigten mit Urteil erledigt, so ist die fortlaufende Zahl, unter der der Straffall im Register eingetragen ist, mit Rotstift schräg durchzustreichen.
+- 12. Ist das Verfahren gegen einen Beschuldigten infolge Ablebens zu beenden, so ist dies in der Bemerkungsspalte unter Eintragung des Datums des Ablebens ersichtlich zu machen.
+- 13. Wird ein Straffall, der wegen Abbrechung nach § 412 StPO im Register abgestrichen worden ist, noch im Lauf des Anfallsjahres fortgesetzt, so sind der Abstrich und die Eintragung der Abbrechung zu tilgen (§ 367 Abs. 5 Geo.). Wird eine solche Sache in einem späteren Jahr fortgesetzt, so ist sie neu einzutragen. Die Bestimmungen über die Fortsetzung oder Neueintragung sind sinngemäß anzuwenden, wenn ein Straffall, dessen Zahl in Spalte 1 (wegen Abbrechung nach § 422 StPO) schräg durchgestrichen ist, im Anfallsjahr oder in einem späteren Jahr fortgesetzt wird.
+- 14. Die Anmeldung und Ausführung von Rechtsmitteln gegen das Urteil ist durch Angabe des Tages der Anmeldung oder Ausführung, die Entscheidung zweiter Instanz durch Angabe des Tages und der Geschäftszahl in der Bemerkungsspalte ersichtlich zu machen.
+
+## Art. 1 § 20
+<!-- {"label":"Art. 1 § 20","id":"NOR12011604","since":"1987-01-01"} -->
+
+Besondere Bestimmungen für das Register „UT''
+§ 20. Für das Register UT gelten folgende Bestimmungen:
+- 1. Das Register dient zur Verzeichnung von Straffällen, bei deren Anfall der Täter unbekannt ist. Stellt sich in einem Verfahren gegen einen bekannten Täter nachträglich heraus, daß dieser als Täter nicht in Betracht kommt und die Tat von einem unbekannten Täter begangen worden ist, so ist eine Neueintragung in das Register vorzunehmen.
+- 2. Ist der Name des Verletzten bekannt, so ist er im Register festzuhalten; bei unbekannten Verletzten ist die Tat schlagwortartig zu bezeichnen, zB „Männliche Kindesleiche''.
+- 3. Bei Einstellung des Verfahrens nach § 90 StPO, Abbrechung nach § 412 StPO oder Erledigung auf andere Weise, zB durch Abtretung an die zuständige Staatsanwaltschaft, ist der Straffall mit Blaustift abzustreichen.
+- 4. Wird der Täter später bekannt, so ist der Straffall im Register St neu einzutragen und die St-Zahl in der Bemerkungsspalte anzuführen.
+
+## Art. 1 § 21
+<!-- {"label":"Art. 1 § 21","id":"NOR12011605","since":"1987-01-01"} -->
+
+Besondere Bestimmungen für das allgemeine
+Register „Nst''
+§ 21. (1) In das Register Nst sind insbesondere einzutragen:
+- 1. Anzeigen wegen der den Bezirksgerichten zur Aburteilung zugewiesenen, von Amts wegen zu verfolgenden Vergehen, die an die Staatsanwaltschaft erstattet werden,
+- 2. Berichte der Bezirksanwälte,
+- 3. Strafvollzugssachen,
+- 4. Gnadengesuche um Tilgung mehrerer Verurteilungen und
+- 5. Geschäftsfälle in bürgerlichen Rechtssachen.
+(2) Andere als die im Abs. 1 Z 4 erwähnten Gnadengesuche und Gesuche um Wiederaufnahme oder nachträgliche Strafmilderung sind in das Register nicht einzutragen, sondern zu dem erledigten Straffall zu nehmen.
+
+## Art. 1 § 22
+<!-- {"label":"Art. 1 § 22","id":"NOR12011606","since":"1987-01-01"} -->
+
+Namensverzeichnisse zu den Registern
+§ 22. (1) In jeder Geschäftsabteilung ist ein Namensverzeichnis zum Register St und, soweit Verletzte namentlich bekannt sind, ein solches für das Register UT zu führen. Das Namensverzeichnis zum Register St hat mindestens den Vor- und Familiennamen des Beschuldigten, dessen Geburtsdatum und die St-Zahl, das Namensverzeichnis zum Register UT, den Vor- und Familiennamen des Verletzten und die UT-Zahl zu enthalten.
+(2) Diese Namensverzeichnisse können fortlaufend oder in Karteiform geführt werden und auch weitere Daten enthalten.
+(3) Weitere Hilfseinrichtungen zu den Registern sind nach den besonderen Erfordernissen der einzelnen staatsanwaltschaftlichen Behörden zulässig.
+
 ## Art. 1 § 23
 <!-- {"label":"Art. 1 § 23","id":"NOR12011607","since":"1986-07-01"} -->
 
@@ -414,6 +481,25 @@ Geschäftsstelle
 § 49. (1) Die Geschäftsstelle der Generalprokuratur ist mit den hiefür erforderlichen Beamten und Vertragsbediensteten aus dem Personalstand des Obersten Gerichtshofes auszustatten; sie wird von einem Vorsteher geleitet. Die Zuweisung der Beamten und Vertragsbediensteten erfolgt durch den Präsidenten des Obersten Gerichtshofes im Einvernehmen mit dem Leiter der Generalprokuratur, der für die Dauer der Zuweisung die Dienst- und Fachaufsicht ausübt.
 (2) In der Geschäftsstelle darf den Parteien nur über Einlangen und Aktenzeichen eines Geschäftsstückes Auskunft erteilt werden.
 (3) Der Geschäftsstelle obliegt auch die Betreuung der Bibliothek der Generalprokuratur.
+
+## Art. 1 § 50
+<!-- {"label":"Art. 1 § 50","id":"NOR12011634","since":"1987-01-01"} -->
+
+Register
+§ 50. Bei der Generalprokuratur werden folgende Register geführt:
+- 1. „Jv'' für Justizverwaltungsangelegenheiten,
+- 2. „Gs'' für Stellungnahmen im strafgerichtlichen Rechtsmittelverfahren vor dem Obersten Gerichtshof,
+- 3. „Gw'' für Angelegenheiten der §§ 33 Abs. 2 und 362 Abs. 1 Z 2 StPO,
+- 4. „Gd'' für Disziplinarsachen der Richter, Rechtsanwälte und Notare,
+- 5. „Pers'' für Personalangelegenheiten und
+- 6. „Gn'' für alle übrigen Angelegenheiten.
+
+## Art. 1 § 51
+<!-- {"label":"Art. 1 § 51","id":"NOR12011635","since":"1987-01-01"} -->
+
+**Ausscheidung von Behelfen und Unterlagen**
+§ 51. (1) Die Personalakten der Generalprokuratur sind nach 50 Jahren, alle sonstigen Behelfe und Unterlagen nach 30 Jahren auszuscheiden. Die Aufbewahrungsfristen beginnen für Personalakten mit dem Tag des Ausscheidens des Bediensteten aus dem Dienst, für alle Behelfe und Unterlagen mit dem 1. Jänner des auf die Erledigung folgenden Jahres.
+(2) § 28 gilt mit der Maßgabe sinngemäß, daß die in § 50 Z 1 bis 3 und 5 angeführten Register dauernd aufzubewahren sind.
 
 ## Art. 1 § 52
 <!-- {"label":"Art. 1 § 52","id":"NOR12011636","since":"1986-07-01"} -->
