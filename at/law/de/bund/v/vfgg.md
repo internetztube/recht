@@ -88,7 +88,8 @@ Der Ruhebezug darf 50% der Ruhegenußbemessungsgrundlage nicht unterschreiten.
 <!-- {"label":"§ 5h","id":"NOR40014187","since":"2000-10-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 5h. Die Bestimmungen über den Beitrag gemäß § 13a des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind mit folgenden Maßgaben anzuwenden:
-An die Stelle des Ausdrucks „monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz“ tritt der Ausdruck „Ruhe(Versorgungs)bezüge nach den §§ 5b bis 5g dieses Bundesgesetzes“.
+- 1. An die Stelle des Ausdrucks „monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz” tritt der Ausdruck „Ruhe(Versorgungs)bezüge nach den §§ 5b bis 5g dieses Bundesgesetzes”.
+- 2. Der für Ansprüche nach Z 1 zu leistende Beitrag erhöht sich um jeweils 1,2 Prozentpunkte.
 
 ## § 5i
 <!-- {"label":"§ 5i","id":"NOR12016256","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
