@@ -72,7 +72,7 @@ Geltungsbereich
 (2) Gastgewerbetreibende haben bei den für die Gäste bestimmten Sprechstellen den je Gebühreneinheit geforderten Preis auszuzeichnen. Der Bundesminister für wirtschaftliche Angelegenheiten hat durch Verordnung zu bestimmen, daß zusätzlich der geforderte Preis für eine Zeiteinheit bestimmter Ferngespräche (Gesprächsverbindungen) auszuzeichnen ist, wenn dies zur ausreichenden Information der Verbraucher erforderlich ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12090632","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 9","id":"NOR12090633","since":"2002-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 Inhalt der Auszeichnung
 § 9. (1) Die Preise sind einschließlich der Umsatzsteuer sowie aller sonstigen Abgaben und Zuschläge auszuzeichnen (Bruttopreise).
@@ -156,10 +156,10 @@ zu bezeichnen, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, w
 - 2. die in den §§ 4 und 6 bis 12 vorgesehene Preisauszeichnung für die Unternehmer eine übermäßige Erschwerung wäre und ein leichter und sicherer Preisvergleich nicht nennenswert beeinträchtigt wird.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12078401","since":"1992-06-01"} -->
+<!-- {"label":"§ 15","id":"NOR40009462","since":"2002-01-01","amended_by":"BGBl. I Nr. 55/2000"} -->
 
-Strafbestimmungen
-§ 15. (1) Wer seine Pflicht zur Preisauszeichnung gemäß den §§ 1, 2, 4 und 6 bis 13 oder den auf Grund dieses Bundesgesetzes erlassenen Verordnungen nicht erfüllt oder einen höheren als den ausgezeichneten Preis verlangt, annimmt oder sich versprechen läßt, begeht eine Verwaltungsübertretung und ist hiefür mit Geldstrafe bis 20 000 S zu bestrafen. Ebenso begeht eine Verwaltungsübertretung und ist zu bestrafen, wer bei Selbstbedienung im Falle einer Preisänderung bei einem Sachgut nach dessen Entnahme durch den Kunden einen höheren als den im Zeitpunkt der Entnahme ausgezeichneten Preis verlangt, annimmt oder sich versprechen läßt.
+**Strafbestimmungen**
+§ 15. (1) Wer seine Pflicht zur Preisauszeichnung gemäß den §§ 1, 2, 4 und 6 bis 13 oder den auf Grund dieses Bundesgesetzes erlassenen Verordnungen nicht erfüllt oder einen höheren als den ausgezeichneten Preis verlangt, annimmt oder sich versprechen läßt, begeht eine Verwaltungsübertretung und ist hiefür mit Geldstrafe bis 1 450 Euro zu bestrafen. Ebenso begeht eine Verwaltungsübertretung und ist zu bestrafen, wer bei Selbstbedienung im Falle einer Preisänderung bei einem Sachgut nach dessen Entnahme durch den Kunden einen höheren als den im Zeitpunkt der Entnahme ausgezeichneten Preis verlangt, annimmt oder sich versprechen läßt.
 (2) Wurde die Bestellung eines Geschäftsführers gemäß § 39 der Gewerbeordnung 1973 oder nach anderen Verwaltungsvorschriften angezeigt oder genehmigt, so ist der Geschäftsführer strafrechtlich verantwortlich und sind Geld- und Ersatzfreiheitsstrafen gegen ihn zu verhängen.
 (3) Der Unternehmer ist neben dem Geschäftsführer strafbar, wenn er die Verwaltungsübertretung wissentlich duldet oder wenn er bei der Auswahl des Geschäftsführers es an der erforderlichen Sorgfalt hat fehlen lassen.
 (4) Die Abs. 2 und 3 gelten sinngemäß für den Fall der Anzeige oder Genehmigung der Bestellung eines Filialgeschäftsführers hinsichtlich der Betriebsstätte, für die er verantwortlich ist.
