@@ -31,6 +31,13 @@ Der Genossenschaftsvertrag muß enthalten:
 - 12. Die Angabe, ob die Haftung der Genossenschafter für die Verbindlichkeiten der Genossenschaft unbeschränkt, beschränkt oder auf den Geschäftsanteil eingeschränkt (§ 2, Absatz 3) ist, und im Falle der beschränkten Haftung, wenn die Haftung über das im § 76 bestimmte Maß ausgedehnt wird, die Angabe des Umfangs dieser Haftung.
 - 13. die Benennung der Mitglieder des ersten Vorstandes oder derjenigen Personen, welche die Registrirung der Genossenschaft zu erwirken haben.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR12019865","since":"1974-07-01","amended_by":"BGBl. Nr. 81/1974"} -->
+
+§ 5a. Der Aufnahme in den Genossenschaftsvertrag bedarf es, wenn die Genossenschaft zulassen will
+- 1. die Ausdehnung des Zweckgeschäfts auf Nichtmitglieder, wobei die sich aus dem § 1 Abs. 1 ergebende Beschränkung ausdrücklich aufzunehmen ist, oder
+- 2. die Beteiligung an juristischen Personen des Handels-, des Genossenschafts- oder des Vereinsrechts oder an Personengesellschaften des Handelsrechts.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12019871","since":"1873-07-01"} -->
 
@@ -84,6 +91,11 @@ Die Generalversammlung der Genossenschafter wird durch den Vorstand berufen, sow
 
 **§. 31.**
 Zur Beschlußfähigkeit der Generalversammlung ist, insoferne der Genossenschaftsvertrag nichts Anderes bestimmt, erforderlich, daß in derselben wenigstens der zehnte Theil der Mitglieder anwesend oder vertreten ist.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12019893","since":"1974-07-01","amended_by":"BGBl. Nr. 81/1974"} -->
+
+§ 32. Im Falle der Beschlußunfähigkeit der Generalversammlung kann, wenn der Genossenschaftsvertrag dies nicht ausschließt, über die in der Tagesordnung angekündigten Gegenstände nach Abwarten einer Stunde ohne Rücksicht auf die Anzahl der anwesenden oder vertretenen Mitglieder (§§ 31, 33 Abs. 3 zweiter Halbsatz) beschlossen werden, Hierauf muß in der Einladung hingewiesen worden sein. Die zur Beurteilung der Beschlußfähigkeit erforderlichen Tatsachen sind im Protokollbuch (§ 34 Abs. 2) festzuhalten.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12019898","since":"1873-07-01"} -->
@@ -191,8 +203,21 @@ Wenn eine Genossenschaft Unternehmungen betreiben will, zu welchen eine staatlic
 Früher errichtete Vereine, welche eine Concession zu den im §. 93 bezeichneten Geschäften besitzen, haben im Falle der Aenderung ihrer gegenwärtigen Statuten (§. 91, Absatz 2) die Ausstellung einer abgesonderten Urkunde über die Bedingungen für den Betrieb der concessionirten Unternehmung (Concessionsurkunde) bei sonstigem Erlöschen der Concession zu erwirken.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160136","since":"1920-07-15"} -->
+<!-- {"label":"Art. 2","id":"NOR12160137","since":"1974-07-01"} -->
 
-**ArtikelII.**
-**(Anm.: Zu GenG. RGBl. Nr.70/1873)**
-Übertragungen von Liegenschaften eines Konsumvereines an einen anderen Konsumverein zum Zwecke der Vereinigung mehrerer Konsumvereine zu einem solchen Vereine sind von der Vermögensübertragungsgebühr befreit, wenn der Geschäftsbetrieb des übernehmenden Konsumvereines statutenmäßig auf seine Mitglieder beschränkt ist.
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 81/1974, zu RGBl. Nr. 70/1873)**
+Durch dieses Bundesgesetz werden für Genossenschaften geltende Bestimmungen in anderen Rechtsvorschriften nicht berührt.
+
+## Art. 3 § 2
+<!-- {"label":"Art. 3 § 2","id":"NOR12160138","since":"1974-07-01"} -->
+
+**(Anm.: aus BGBl. Nr. 81/1974, zu RGBl. Nr. 70/1873)**
+§ 2. (1) Soweit der Genossenschaftsvertrag einer am 1. Juli 1974 bestehenden Genossenschaft diesem Bundesgesetz nicht entspricht, ist die Anpassung des Genossenschaftsvertrags zu beschließen und spätestens am 30. Juni 1975 dem Handelsgericht anzumelden (§ 9 des Gesetzes über Erwerbs- und Wirtschaftsgenossenschaften). Für den Beschluß genügt die einfache Mehrheit. Innerhalb derselben Frist haben die Genossenschaften den Aufsichtsrat im Sinn dieses Bundesgesetz zu bestellen.
+(2) Melden solche Genossenschaften (Abs. 1) einen diesem Bundesgesetz entsprechenden Genossenschaftsvertrag nicht rechtzeitig an, so ist ihnen eine Nachfrist von sechs Monaten zu setzen. In dem diesbezüglichen Beschluß ist für den Fall des fruchtlosen Verstreichens der Nachfrist die Auflösung der Genossenschaft anzudrohen. Die Auflösung ist vom Handelsgericht von Amts wegen auszusprechen. Sie darf nur wegen solcher Mängel ausgesprochen werden, die in dem Beschluß, mit dem die Nachfrist gesetzt wurde, bezeichnet worden sind. Sie tritt mit dem Tag ihrer Eintragung in das Firmenbuch in Wirksamkeit.
+
+## Art. 3 § 3
+<!-- {"label":"Art. 3 § 3","id":"NOR12160139","since":"1974-07-01"} -->
+
+**(Anm.: aus BGBl. Nr. 81/1974, zu den §§ 55, 78 und 79, RGBl. Nr. 70/1873)**
+§ 3. Der Art. I Z 9 bis 11 gilt nicht für Genossenschaften, die vor dem Inkrafttreten dieses Bundesgesetzes aufgelöst worden, und für Genossenschafter, die vor diesem Zeitpunkt ausgeschieden sind. Auf sie sind die diesbezüglichen bisherigen Bestimmungen anzuwenden.
