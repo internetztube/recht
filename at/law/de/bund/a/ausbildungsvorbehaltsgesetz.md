@@ -31,6 +31,11 @@ jeweils in der geltenden Fassung, geregelt sind, obliegt ausschließlich den nac
 
 § 2. Wer durch Handlungen oder Unterlassungen gegen § 1 Abs. 1 verstößt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist hiefür mit Geldstrafe bis zu 500 000 S zu bestrafen.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR12140568","since":"1997-08-20","amended_by":"BGBl. I Nr. 108/1997"} -->
+
+§ 2a. § 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/1997 tritt mit 1. September 1997 in Kraft.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12139626","since":"1996-08-01"} -->
 
