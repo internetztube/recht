@@ -117,79 +117,98 @@ VII den Amtstitel “Gemeindeoberamtsrat”.
 (2) Gemeindebeamte, die zum Leiter eines Gemeindeamtes (Amtes eines Gemeindeverbandes) bestellt sind, führen die Funktionsbezeichnung “Leiter des Gemeindeamtes”.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12001641","since":"1972-01-01"} -->
+<!-- {"label":"§ 11","id":"LBG40010130","since":"1991-01-01","amended_by":"LGBl. Nr. 51/1991"} -->
 
 **3. Abschnitt**
 **Gemeindeverwaltungsdienstprüfung**
 **§ 11**
 **Prüfungskommission**
 Die Prüfungskommission für die Gemeindeverwaltungsdienstprüfung wird beim Amt der Landesregierung errichtet. Sie besteht aus einem rechtskundigen Vorsitzenden oder dessen rechtskundigen Stellvertreter und vier weiteren Mitgliedern (Ersatzmitgliedern), die von der Landesregierung auf die Dauer von fünf Jahren bestellt werden. Der Vorsitzende, dessen Stellvertreter und zwei Mitglieder (Ersatzmitglieder) sind dem Stand der Landesbeamten, die anderen zwei Mitglieder (Ersatzmitglieder) dem Stand der Gemeindebeamten zu entnehmen.
+Ein Mitglied muß mindestens vier Jahre als Standesbeamter in einer Gemeinde des Burgenlandes tätig gewesen sein.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG12001642","since":"1972-01-01"} -->
+<!-- {"label":"§ 12","id":"LBG40010133","since":"1991-01-01","amended_by":"LGBl. Nr. 51/1991"} -->
 
 **§ 12**
 **Zulassung zur Gemeindeverwaltungsdienstprüfung**
-(1) Gemeindebeamte sind zur Ablegung der Gemeindeverwaltungsdienstprüfung zuzulassen, wenn sie eine wenigstens zweijährige zufriedenstellende Verwendung als provisorische Gemeindebeamts zurückgelegt haben.
-(2) Die Zulassung zur Prüfung ist im Dienstwege bei der Prüfungskommission spätestens sechs Wochen vor dem Prüfungstag schriftlich zu beantragen. Der Bürgermeister
-(Obmann des Gemeindeverbandsausschusses) hat den Antrag auf Zulassung zur Prüfung unter Anschluß eines Berichtes über den Prüfungswerber unverzüglich an die Prüfungskommission weiterzuleiten. Der Bericht hat die die Person und die dienstrechtliche Stellung des Prüfungswerbers betreffenden Angaben, seine Vorbildung und die Art, die Dauer und den Erfolg seiner bisherigen Verwendung zu enthalten.
-(3) Über die Zulassung zur Prüfung hat der Vorsitzende der Prüfungskommission schriftlich zu entscheiden. Gegen diese Entscheidung kann der Prüfungswerber binnen zwei Wochen schriftlich Beschwerde erheben, über die die Prüfungskommission endgültig entscheidet.
+(1) Gemeindebeamte sind zur Ablegung der Gemeindeverwaltungsdienstprüfung zuzulassen, wenn sie den Besuch eines geeigneten Prüfungsvorbereitungskurses nachweisen. Als geeignet gilt ein Kurs, wenn er die Vermittlung von Kenntnissen und Fähigkeiten im Sinne des § 13 zum Ziel hat.
+(2) Die Zulassung zur Prüfung ist im Dienstwege bei der Prüfungskommission schriftlich zu beantragen. Der Bürgermeister (Obmann des Gemeindeverbandsausschusses) hat den Antrag auf Zulassung zur Prüfung unverzüglich an die Prüfungskommission weiterzuleiten.
+(3) Über die Zulassung zur Prüfung hat der Vorsitzende der Prüfungskommission mit Bescheid zu entscheiden. Gegen diesen Bescheid ist kein ordentliches Rechtsmittel zulässig.
+
+## § 12a
+<!-- {"label":"§ 12a","id":"LBG12007374","since":"1991-01-01","amended_by":"LGBl. Nr. 51/1991"} -->
+
+**§ 12a**
+**Prüfungsverfahren**
+(1) Die Gemeindeverwaltungsdienstprüfung ist schriftlich und mündlich abzulegen und gliedert sich in drei Abschnitte. Der erste Abschnitt der Prüfung ist vor dem zweiten Abschnitt abzulegen.
+(2) Im übrigen ist § 33 Abs. 1 bis 3 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, in der für die Landesbeamten jeweils geltenden Fassung sinngemäß anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG12001643","since":"1972-01-01"} -->
+<!-- {"label":"§ 13","id":"LBG40010134","since":"1991-01-01","amended_by":"LGBl. Nr. 51/1991"} -->
 
 **§ 13**
 **Prüfungsgegenstände**
-(1) Die Gemeindeverwaltungsdienstprüfung ist schriftlich und mündlich abzulegen.
-(2) In der schriftlichen Prüfung hat der Kandidat nachzuweisen, daß er in der Lage ist
-- a) auf Grund eines zur Verfügung gestellten Verwaltungsaktes einen einfachen Behördenbescheid zu entwerden,
-- b) auf Grund beigestellter Unterlagen die im Rahmen der Haushaltsführung der Gemeinde anfallenden Aufgaben zu erfüllen und einen Rechnungsabschluß zu erstellen,
-- c) an Hand entsprechender Unterlagen alle Personenstandsfälle in die entsprechenden Bücher (Familien-, Geburten-, Sterbebücher) einzutragen und die erforderlichen Personenstandsurkunden auszustellen.
-(3) Der mündliche Prüfung umfaßt folgende Gegenstände:
-- 1. Bundes- und Landesverfassungsrecht,
-- 2. Aufbau und Organisation der österreichischen Behörden
+(1) Im ersten Abschnitt der schriftlichen Prüfung hat der Beamte nachzuweisen, daß er in der Lage ist, auf Grund von zur Verfügung gestellten Unterlagen Erledigungen sowohl im behördlichen Bereich als auch im Bereich der Privatwirtschaftsverwaltung der Gemeinde zu entwerfen.
+(2) Der erste Abschnitt der mündlichen Prüfung umfaßt folgende Gegenstände:
+- 1. Bundes- und Landesverfassung,
+- 2. Behördenorganisation,
 - 3. Verwaltungsverfahrensrecht,
 - 4. Dienstrecht der Gemeindebediensteten,
-- 5. Gemeinderecht des Burgenlandes
-- 6. Baurecht des Burgenlandes,
-- 7. Wahlrecht (Bundespräsidentenwahlgesetz, Nationalrats-, Landtags- und Gemeindewahlordnung, Volksabstimmungsgesetz 1962, Volksbegehrengesetz, Wählerevidenzgesetz)
-- 8. Personenstandsrecht, Staatsbürgerschaftsrecht und Volkszählungswesen
-- 9. Haushalts-, Kassen- und Rechtnungswesen der Gemeinde
-- 10. Kenntnis der grundlegenden Bestimmungn in folgenden Rechtsgebieten:
-  - a) Abgabewesen (Bestimmungen über die Vorschreibung und Einhebung der Grundsteuer, Gewerbesteuer, Lohnsummensteuer, Getränkeabgabe, Hundeabgabe, Lustbarkeitsabgabe etc.),
-  - b) Feuerwehrwesen,
-  - c) Fürsorgewesen,
-  - d) Jagd- und Fischereiwesen,
-  - e) Landeskulturwesen,
-  - f) Polizeiwesen (Meldewesen, Vereins- und Versammlungswesen),
-  - g) Veterinärwesen (Vieh- und Fleischbeschau, Ausstellung von Tierpässen, Abwehr und Tilgung ansteckender Tierseuchen, Beseitigung von Tierkadavern).
+- 5. Gemeinderecht,
+- 6. Wahl- und Bürgerrechte,
+- 7. Raumordnungs- und Baurecht,
+- 8. Polizei- und Feuerwehrrecht,
+- 9. Grundzüge des Umweltrechtes, insbesondere Gewerberecht, Wasser- und Entsorgungsrecht, Naturschutzrecht,
+- 10. Grundzüge des Agrarrechtes, insbesondere Jagd- und Fischereirecht, Wein- und Weinbaurecht, Forstrecht, Grundverkehrsrecht und Bodenreform, Feldschutzrecht, Veterinärrecht,
+- 11. Grundzüge des Gesundheits- und Sozialrechtes, insbesondere Krankenanstaltenrecht, Leichen- und Bestattungswesen, Sozial- und Behindertenhilfe.
+(3) Im zweiten Abschnitt der schriftlichen Prüfung hat der Beamte nachzuweisen, daß er in der Lage ist, auf Grund beigestellter Unterlagen die im Rahmen der Haushaltsführung der Gemeinde anfallenden Aufgaben zu erfüllen.
+(4) Der zweite Abschnitt der mündlichen Prüfung umfaßt folgende Gegenstände:
+- 1. Finanzverfassung und Finanzausgleich,
+- 2. Materielles Abgabenrecht und Abgabeverfahren,
+- 3. Haushaltsrecht, insbesonders Voranschlag und Rechnungsabschluß, Gebarungskontrollen und Vergaberichtlinien,
+- 4. Kassen- und Rechnungswesen.
+(5) Im dritten Abschnitt der schriftlichen Prüfung hat der Beamte nachzuweisen, daß er in der Lage ist, die Aufgaben der Personenstandsbehörde und der Staatsbürgerschaftsevidenz zu besorgen.
+(6) Der dritte Abschnitt der mündlichen Prüfung umfaßt folgende Gegenstände:
+- 1. Personenstandsrecht, insbesondere Führung der Personenstandsbücher, Ausstellung von Urkunden aus den Personenstandsbüchern, Altmatrikenvorschriften und Verfahrensrecht,
+- 2. Personenrecht, Familienrecht (Ehe- und Kindschaftsrecht), Vormundschafts- und Pflegeschaftsrecht sowie die Bestimmungen über die Sachwalterschaft,
+- 3. Namensrecht,
+- 4. Einschlägige Bestimmungen des internationalen Privatrechtes einschließlich der Behandlung ausländischer Entscheidungen in Eheangelegenheiten,
+- 5. Staatsbürgerschaftsrecht und Führung der Staatsbürgerschaftsevidenz,
+- 6. Gebühren- und Abgabenrecht auf dem Gebiet des Personenstands- und Staatsbürgerschaftsrechts.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40010135","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
+<!-- {"label":"§ 14","id":"LBG40010136","since":"1991-01-01","amended_by":"LGBl. Nr. 51/1991"} -->
 
 **§ 14**
 **Schriftliche Prüfung**
-(1) Die Themen der schriftlichen Prüfung sind von dem Mitglied der Prüfungskommission, das für die Prüfung des betreffenden Gegenstandes bestimmt ist, im Einvernehmen mit dem Vorsitzenden der Prüfungskommission oder dessen Stellvertreter zu bestimmen, wobei gleichzeitig die für die Behandlung der Themen notwendigen Behelfe festzulegen sind. Die Benützung anderer Behelfe als Gesetzestexte ist unzulässig. Für die Bearbeitung der Themen muß dem Kandidaten ein Zeitraum von mindestens sechs Stunden zur Verfügung stehen.
+(1) Die Themen der schriftlichen Prüfung sind von dem Mitglied der Prüfungskommission, das für die Prüfung des betreffenden Gegenstandes bestimmt ist, im Einvernehmen mit dem Vorsitzenden der Prüfungskommission oder dessen Stellvertreter zu bestimmen, wobei gleichzeitig die für die Behandlung der Themen notwendigen Behelfe festzulegen sind. Die Benützung anderer Behelfe als Gesetzestexte ist unzulässig. Für die Bearbeitung der Themen muß dem Beamten ein Zeitraum von mindestens sechs Stunden zur Verfügung stehen.
 (2) Die schriftliche Prüfung ist unter Aufsicht abzuhalten. Der aufsichtsführende Beamte ist vom Vorsitzenden der Prüfungskommission zu bestimmen. Der Zeitpunkt der Übernahme der Prüfungsaufgabe und der Abgabe der Prüfungsarbeit ist in dem Prüfungsakt zu vermerken.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG12001645","since":"1972-01-01"} -->
+<!-- {"label":"§ 15","id":"LBG40010137","since":"1991-01-01","amended_by":"LGBl. Nr. 51/1991"} -->
 
 **§ 15**
 **Mündliche Prüfung**
-Bei der mündlichen Prüfung ist der Kandidat aus den einzelnen Gegenständen von den vom Vorsitzenden der Prüfungskommission hiefür bestimmten Prüfungskommissären zu prüfen. Der Vorsitzende der Prüfungskommission ist berechtigt, Fragen aus allen Prüfungsgegenständen zu stellen.
+Bei der mündlichen Prüfung ist der Beamte aus den einzelnen Gegenständen von den vom Vorsitzenden der Prüfungskommission hiefür bestimmten Prüfungskommissären zu prüfen. Der Vorsitzende der Prüfungskommission ist berechtigt, Fragen aus allen Prüfungsgegenständen zu stellen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40010138","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
+<!-- {"label":"§ 16","id":"LBG40010139","since":"1991-01-01","amended_by":"LGBl. Nr. 51/1991"} -->
 
 **§ 16**
 **Ergebnis der Gemeindeverwaltungsdienstprüfung**
-(1) Über das Ergebnis der Gemeindeverwaltungsdienstprüfung hat die Prüfungskommission in geheimer Beratung mit Stimmenmehrheit zu beschließen. Der Vorsitzende der Prüfungskommission hat seine Stimme zuletzt abzugeben.
-(2) Hat die Mehrheit der Mitglieder der Prüfungskommission die Überzeugung gewonnen, daß der Kandidat über die erforderlichen Kenntnisse und Fähigkeiten verfügt, so ist die Prüfung bestanden. Haben alle Mitglieder der Prüfungskommission die Überzeugung gewonnen, daß der Kandidat die erforderlichen Kenntnisse und Fähigkeiten aufweist und ist die Mehrheit der Mitglieder der Prüfungskommission der Auffassung, daß der Prüfungserfolg in einzelnen Gegenständen als ausgezeichnet zu bewerten ist, so sind der Angabe des Prüfungserfolges die Worte “mit Auszeichnung
-aus ....... “ beizufügen.
-(3) Hat nicht die Mehrheit der Mitglieder der Prüfungskommission ausreichende Beherrschung des Prüfungsstoffes durch den Kandidaten festgestellt, so hat dieser die Prüfung nicht bestanden. In diesem Falle kann die Prüfung frühestens nach sechs Monaten wiederholt werden. Eine mehr als zweimalige Wiederholung der Prüfung ist unzulässig.
-(4) Über die bestandene Prüfung ist dem Kandidaten ein Zeugnis auszustellen, in dem der Prüfungstag und der Prüfungserfolg anzuführen und das von allen Mitgliedern der Prüfungskommission zu unterfertigen ist.
-(5) Hat ein Kandidat die Prüfung nicht bestanden, so ist er von dem Beschluß der Prüfungskommission in Kenntnis zu setzen.
+(1) Über das Ergebnis eines jeden Abschnittes der Gemeindeverwaltungsdienstprüfung hat die Prüfungskommission in geheimer Beratung mit Stimmenmehrheit zu beschließen. Der Vorsitzende der Prüfungskommission hat seine Stimme zuletzt abzugeben.
+(2) Hat die Mehrheit der Mitglieder der Prüfungskommission die Überzeugung gewonnen, daß der Beamte über die erforderlichen Kenntnisse und Fähigkeiten im jeweiligen Prüfungsabschnitt verfügt, so ist die Prüfung über diesen Prüfungsabschnitt bestanden.
+(3) Hat nicht die Mehrheit der Mitglieder der Prüfungskommission ausreichende Beherrschung des Prüfungsstoffes im jeweiligen Prüfungsabschnitt durch den Beamten festgestellt, so hat dieser die Prüfung nicht bestanden. In diesem Falle kann die Prüfung über diesen Prüfungsabschnitt frühestens nach drei Monaten wiederholt werden. Eine mehr als zweimalige Wiederholung jedes Prüfungsabschnittes ist unzulässig.
+(4) Über die bestandene Gesamtprüfung ist dem Beamten ein Zeugnis auszustellen, in dem der Prüfungserfolg anzuführen und das von allen Mitgliedern der Prüfungskommission zu unterfertigen ist. Haben alle Mitglieder der Prüfungskommission die Überzeugung gewonnen, daß der Beamte die erforderlichen Kenntnisse und Fähigkeiten in dem Prüfungsabschnitt aufweist und ist die Mehrheit der Mitglieder der Prüfungskommission der Auffassung, daß der Prüfungserfolg in einzelnen Gegenständen als ausgezeichnet zu bewerten ist, so sind der Angabe des Prüfungserfolges die Worte “mit Auszeichnung aus ...”
+beizufügen.
+(5) Hat ein Beamter die Prüfung nicht bestanden, so ist er von dem Beschluß der Prüfungskommission in Kenntnis zu setzen. Diese Mitteilung ist kein Bescheid.
+
+## § 16a
+<!-- {"label":"§ 16a","id":"LBG12001647","since":"1991-01-01","amended_by":"LGBl. Nr. 51/1991"} -->
+
+**§ 16a**
+**Anrechnung auf die Gemeindeverwaltungsdienstprüfung**
+Hat der Beamte bereits eine andere Dienstprüfung erfolgreich abgelegt, kann der Vorsitzende der Prüfungskommission auf Antrag des Beamten mit Bescheid bestimmen, daß sich die Prüfung nicht auf jene Gegenstände zu erstrecken hat, die für die bereits abgelegte Prüfung zumindest im gleichen Umfang vorgesehen sind wie in der nunmehrigen Prüfung. Gegen diesen Bescheid ist kein ordentliches Rechtsmittel zulässig.
 
 ## § 17
 <!-- {"label":"§ 17","id":"LBG40010141","since":"1989-09-01","amended_by":"LGBl. Nr. 43/1989"} -->
@@ -412,13 +431,14 @@ zu betragen.
 (2) In seiner ersten Sitzung hat der Gemeindeverbandsausschuß aus seiner Mitte den Obmann und den Obmannstellvertreter zu wählen. Bis zur Wahl des Obmannes führt der Bürgermeister der Sitzgemeinde den Vorsitz.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40010182","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
+<!-- {"label":"§ 37","id":"LBG40010183","since":"1991-01-01","amended_by":"LGBl. Nr. 51/1991"} -->
 
 **§ 37**
 **Aufbringung der Mittel**
 (1) Von dem von den Gemeindeverbänden nach Maßgabe des I. und II. Teiles dieses Gesetzes zu tragenden Aufwand einschließlich des Beitrages zum Pensionsaufwand für Gemeindebeamte (§ 22 Abs. 4) haben ein Viertel vorweg die Gemeinden zu tragen, in welchen sich der Sitz des Gemeindeverbandes befindet. Die anderen drei Viertel tragen alle Gemeinden des Gemeindeverbandes einschließlich der Sitzgemeinde nach Maßgabe ihrer Einwohnerzahl. Die Einwohnerzahl bestimmt sich nach dem vom Österreichischen Statistischen Zentralamt auf Grund der letzten Volkszählung festgestellten Ergebnis.
-(2) Die Obmänner der Gemeindeverbandsausschüsse haben den von den Gemeindeverbänden voraussichtlich zu tragenden Aufwand den verbandsangehörigen Gemeinden halbjährlich zur Zahlung innerhalb eines Monates vorzuschreiben. Rückstände können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG 1950).
-(3) Für die Haushaltsführung der Gemeindeverbände gelten sinngemäß die Bestimmungen des IV. Hauptstückes der Bgld. Gemeindeordnung; hiebei tritt an die Stelle des Gemeinderates der Gemeindeverbandsausschuß und an die Stelle des Bürgermeisters der Obmann des Gemeindeverbandsausschusses.
+(2) Abweichungen von dem im Absatz 1 festgelegten Kostenteilungsschlüssel können durch übereinstimmende Gemeinderatsbeschlüsse der verbandsangehörigen Gemeinden verfügt werden.
+(3) Die Obmänner der Gemeindeverbandsausschüsse haben den von den Gemeindeverbänden voraussichtlich zu tragenden Aufwand den verbandsangehörigen Gemeinden halbjährlich zur Zahlung innerhalb eines Monates vorzuschreiben. Rückstände können im Verwaltungswege eingebracht werden (§ 1 Abs. 1 Z 3 VVG 1950).
+(4) Für die Haushaltsführung der Gemeindeverbände gelten sinngemäß die Bestimmungen des IV. Hauptstückes der Bgld. Gemeindeordnung; hiebei tritt an die Stelle des Gemeinderates der Gemeindeverbandsausschuß und an die Stelle des Bürgermeisters der Obmann des Gemeindeverbandsausschusses.
 
 ## § 38
 <!-- {"label":"§ 38","id":"LBG40010185","since":"1980-07-01","amended_by":"LGBl. Nr. 25/1980"} -->
