@@ -243,9 +243,9 @@ Schlußbestimmungen
 (4) § 52 Abs. 2 des Behörden-Überleitungsgesetzes, StGBl. Nr. 94/1945, gilt mit der Maßgabe, daß auf dem Gebiet des Fernmeldewesens die Erteilung der Betriebsgenehmigungen, die Überwachung der Zulassungen und der verbindlichen Spezifikationen, die Zuteilung der Frequenzen und die Überwachung der Nutzungsbedingungen von einer von der Generaldirektion für die Post- und Telegraphenverwaltung unabhängigen Sektion des Bundesministeriums für öffentliche Wirtschaft und Verkehr wahrgenommen wird.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR12014336","since":"1993-01-15","amended_by":"BGBl. Nr. 25/1993"} -->
+<!-- {"label":"§ 17a","id":"NOR12014762","since":"1993-04-21","amended_by":"BGBl. Nr. 25/1993"} -->
 
-§ 17a. (1) (Anm.: Tritt zu einem späteren Zeitpunkt in Kraft)
+§ 17a. (1) Abschnitt H Z 1 und Abschnitt M Z 13 des Teiles 2 der Anlage zu § 2 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 tritt mit 1. Juli 1993 in Kraft.
 (2) § 17 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. Nr. 25/1993 treten mit 1. Jänner 1993 in Kraft.
 
 ## § 18
