@@ -391,6 +391,19 @@ Aufgaben der Verwaltungsorgane
 § 20. (1) Ergibt sich in einem Geschäftsjahr für den Sachbereich der Urlaubsregelung ein Gebarungsüberschuß, so kann der Ausschuß beschließen, aus diesem Überschuß Maßnahmen zur Verbesserung der Arbeitssicherheit und des Gesundheitsschutzes der Arbeitnehmer oder soziale Einrichtungen oder Einrichtungen, die der Aus- und Weiterbildung der diesem Bundesgesetz unterliegenden Personen dienen, zu fördern.
 (2) Der Beschluß nach Abs. 1 hat auf Grund von Vorschlägen der Gruppen der Arbeitnehmer und Arbeitgeber im Ausschuß zu erfolgen, wobei das Vorschlagsrecht jeder Gruppe für die Hälfte des Gebarungsüberschusses zusteht. Die Gruppen können die Verwendungsmöglichkeiten des Abs. 1 im Rahmen des ihnen zustehenden Anteiles am Gebarungsüberschuß auch wahlweise oder gemeinsam in Anspruch nehmen. Über die Vorschläge der Gruppen ist ein gemeinsamer Beschluß zu fassen.
 
+## § 21a
+<!-- {"label":"§ 21a","id":"NOR40040288","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+
+Zuschlagsentrichtung
+§ 21a. (1) Der Arbeitgeber hat für jeden Arbeitnehmer die gemäß § 21 festgesetzten Zuschläge nach Maßgabe der Abs. 2 bis 8 zu entrichten.
+(2) Für den Sachbereich der Urlaubsregelung sind die Zuschläge für jede Anwartschaftswoche, ausgenommen für Zeiten des Urlaubes (§ 4) und der Truppenübungen (§ 5 lit. h), für den Sachbereich der Abfertigungsregelung die Zuschläge für jede Kalenderwoche (Beschäftigungswoche), ausgenommen für Zeiten des Grundwehr- oder Ausbildungs- oder ordentlichen Zivildienstes (§ 4 Abs. 3 lit. b) und der Truppenübungen (§ 5 lit. h), zu entrichten. Die vom Arbeitgeber nicht zu leistenden Zuschläge sind von der Urlaubs- und Abfertigungskasse selbst zu leisten.
+(3) Der Berechnung der für den einzelnen Arbeitnehmer zu leistenden Zuschläge ist, soweit es den Zuschlag für den Sachbereich der Urlaubsregelung betrifft, der um 25 vH, soweit es den Zuschlag für den Sachbereich der Abfertigungsregelung betrifft, der um 20 vH erhöhte kollektivvertragliche Stundenlohn zugrunde zu legen, der sich für den einzelnen Arbeitnehmer auf Grund der gesetzlichen oder vertraglich vereinbarten wöchentlichen Arbeitszeit für die Arbeitsstunde ergibt. Besteht keine kollektivvertragliche Regelung des Stundenlohnes, gilt der vereinbarte Stundenlohn als Berechnungsbasis.
+(4) Ist vertraglich eine kürzere wöchentliche Arbeitszeit als 30 Stunden vereinbart, so ist der gemäß Abs. 3 erhöhte kollektivvertragliche Stundenlohn mit der Anzahl der für den Arbeitnehmer auf Grund der Vereinbarung geltenden wöchentlichen Arbeitsstunden zu multiplizieren und das Produkt durch die Anzahl der für die übrigen Arbeitnehmer des Betriebes geltenden regelmäßigen wöchentlichen Arbeitsstunden zu dividieren.
+(5) War der Arbeitnehmer in einer Anwartschaftswoche mehr als die Hälfte der gesetzlichen oder vertraglich vereinbarten Arbeitszeit im Akkord oder Leistungslohn (§ 96 Abs. 1 Z 4 des Arbeitsverfassungsgesetzes) beschäftigt, so ist der Berechnung des Zuschlages für den Sachbereich der Urlaubsregelung, sofern durch Kollektivvertrag nicht anderes bestimmt wird, die Bestimmung des Abs. 3 zugrunde zu legen.
+(6) Der Zuschlag nach Abs. 5 ist auch für die Dauer des Krankenstandes eines Arbeitnehmers zu entrichten (§ 5 lit. c), sofern der Arbeitnehmer in der dem Krankenstand vorausgehenden Anwartschaftswoche mehr als die Hälfte der gesetzlichen oder vertraglich vereinbarten Arbeitszeit im Akkord beschäftigt war.
+(7) Die Berechnung der Zuschläge für Zeiten, die die Urlaubs- und Abfertigungskasse gemäß Abs. 2 selbst zu leisten hat, richtet sich nach den Zuschlägen, die zuletzt vom Arbeitgeber zu entrichten waren.
+(8) Die für den einzelnen Arbeitnehmer pro Anwartschaftswoche bzw. Kalenderwoche (Beschäftigungswoche) zu berechnenden Zuschlagsleistungen sind in Euro, gerundet auf zwei Dezimalstellen, zu berechnen.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40040289","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
 
@@ -417,6 +430,19 @@ Meldepflicht; Vorschreibung der Zuschlagsleistungen
 Urlaubs- und Abfertigungskarte
 § 24. (1) Die Urlaubs- und Abfertigungskasse hat für jeden Arbeitnehmer eine Urlaubs- und Abfertigungskarte auszustellen. Diese hat außer dem Namen und Geburtsdatum insbesondere das für jeden Arbeitnehmer vorbehaltende Kennzeichnen und das Ausstellungsdatum zu enthalten. Der Arbeitgeber ist verpflichtet, bei der Erstattung der Meldung gemäß § 22 Abs. 2 sich dieser Angaben zu bedienen.
 (2) Die Urlaubs- und Abfertigungskarte ist für die Dauer des Arbeitsverhältnisses vom Arbeitgeber zu verwahren. Bei Beendigung des Arbeitsverhältnisses ist die Urlaubs- und Abfertigungskarte nach Eintragung der Dauer des Arbeitsverhältnisses dem Arbeitnehmer gegen Bestätigung mit den Arbeitspapieren auszufolgen. Der Arbeitnehmer hat die Urlaubs- und Abfertigungskarte dem neuen Arbeitgeber zu übergeben.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40040292","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+
+**Entrichtung der Zuschlagsleistung**
+§ 25. (1) Die Urlaubs- und Abfertigungskasse schreibt dem Arbeitgeber auf Grund seiner Meldung oder auf Grund der Errechnung nach § 22 Abs. 5 den Betrag vor, der als Summe der Zuschläge für die in einem Zuschlagszeitraum beschäftigten Arbeitnehmer zu leisten ist. Dieser Betrag ist acht Wochen nach Ende dieses Zuschlagszeitraumes fällig. Erfolgt die Vorschreibung aus Gründen, die nicht beim Arbeitgeber liegen, später als sechs Wochen nach Ende des Zuschlagszeitraumes, so wird der auf diesen Zeitraum entfallende Betrag der Zuschläge erst vier Wochen nach dieser Vorschreibung fällig.
+(2) Kommt der Arbeitgeber der Verpflichtung zur Zahlung des Betrages gemäß Abs. 1 nicht fristgerecht oder nicht in der vorgeschriebenen Höhe nach, so hat die Urlaubs- und Abfertigungskasse den Arbeitgeber aufzufordern, den Rückstand binnen zwei Wochen zu bezahlen. Ab dem Zeitpunkt der Fälligkeit sind Verzugszinsen in Höhe von 7% p. a. vorzuschreiben. Die Urlaubs- und Abfertigungskasse kann aus rücksichtswürdigen Gründen die Verzugszinsen herabsetzen oder erlassen.
+(3) Leistet der Arbeitgeber dieser Aufforderung nicht oder nur teilweise Folge, so hat die Urlaubs- und Abfertigungskasse zur Eintreibung nicht rechtzeitig entrichteter Beträge einen Rückstandsausweis auszufertigen. Dieser Ausweis hat den Namen und die Anschrift des Schuldners, den rückständigen Betrag, die Art des Rückstandes samt Nebengebühren, den Zuschlagszeitraum, auf den die rückständigen Zuschläge entfallen, und allenfalls vorgeschriebene Verzugszinsen zu enthalten. Die Urlaubs- und Abfertigungskasse hat auf dem Ausweis zu vermerken, daß der Rückstandsausweis einem die Vollstreckbarkeit hemmenden Rechtszug nicht unterliegt. Der Rückstandsausweis ist Exekutionstitel im Sinne des § 1 der Exekutionsordnung.
+(4) Als Nebengebühr kann die Urlaubs- und Abfertigungskasse in den Rückstandsausweis einen pauschalierten Kostenersatz für die durch die Einleitung und Durchführung der zwangsweisen Eintreibung bedingten Verwaltungsauslagen mit Ausnahme der im Verwaltungsweg oder im gerichtlichen Weg zuzusprechenden Kosten aufnehmen. Der Anspruch auf die im Verwaltungsweg oder im gerichtlichen Weg zuzusprechenden Kosten wird hiedurch nicht berührt. Der pauschalierte Kostenersatz beträgt 0,5 vH des einzutreibenden Betrages, mindestens jedoch 1,50 Euro. Der Ersatz kann für dieselbe Schuldigkeit nur einmal vorgeschrieben werden. Allfällige Anwaltskosten des Verfahrens zur Eintreibung der Zuschläge dürfen nur insoweit beansprucht werden, als sie im Verfahren über Rechtsmittel auflaufen.
+(5) Ein Einspruch gegen den Rückstandsausweis gemäß Abs. 3 ist vom Arbeitgeber bei der Bezirksverwaltungsbehörde einzubringen. Diese hat mit Bescheid über die Richtigkeit der Vorschreibung zu entscheiden.
+(6) Bestreitet der Arbeitgeber die Vorschreibung gemäß Abs. 1 mit der Begründung, nicht in den Geltungsbereich dieses Bundesgesetzes zu fallen, so hat die Bezirksverwaltungsbehörde auf Antrag der Urlaubs- und Abfertigungskasse ehestens, spätestens aber einen Monat nach Einlangen des Antrages mit Bescheid festzustellen, ob der Arbeitgeber den Vorschriften dieses Bundesgesetzes unterliegt.
+(7) Über Berufungen gegen einen Bescheid nach Abs. 5 oder 6 entscheidet der Landeshauptmann. Gegen die Entscheidung des Landeshauptmannes ist eine weitere Berufung unzulässig. Bildet Gegenstand des Verfahrens die Frage, ob für das in Betracht kommende Arbeitsverhältnis dieses Bundesgesetz Anwendung findet, so endet der Rechtsmittelzug beim Bundesminister für Arbeit und Soziales; dieser hat, wenn gleichzeitig die Höhe des Rückstandes bestritten wird, auch darüber zu entscheiden.
+(8) Der Urlaubs- und Abfertigungskasse ist zur Eintreibung nicht rechtzeitig entrichteter Zuschläge die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 Verwaltungsvollstreckungsgesetz 1950).
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR40040293","since":"1997-01-01","amended_by":"BGBl. Nr. 754/1996"} -->
@@ -487,6 +513,13 @@ Zusammenarbeit
 (2) Die Bauarbeiter-Urlaubs- und Abfertigungskasse ist berechtigt, auf automationsunterstütztem Weg Einsicht in das
 automationsunterstützt geführte Firmenbuch, in das
 automationsunterstützt geführte Grundbuch und in das zentrale Gewerberegister zu nehmen, soweit dies zur Erfüllung der ihr übertragenen Aufgaben, insbesondere zur Erbringung von Leistungen, der Feststellung der Zuschlagspflicht und zur Einbringung von Zuschlägen, erforderlich ist. Die Berechtigung zur Einsichtnahme in das Grundbuch umfasst auch die Einsichtnahme in das Personenverzeichnis. Die Berechtigung zur Einsichtnahme in das Firmenbuch umfasst auch die bundesweite Suche nach in Zusammenhang mit den Rechtsträgern gespeicherten Personen.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40040300","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+
+**Strafbestimmungen**
+§ 32. (1) Übertretungen der Vorschriften dieses Bundesgesetzes werden, wenn die Handlung nicht nach anderer Bestimmung einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 218 Euro bestraft.
+(2) Die Urlaubs- und Abfertigungskasse nimmt im Verwaltungsstrafverfahren Parteistellung ein.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40040301","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
