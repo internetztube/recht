@@ -97,6 +97,14 @@ Bundesstraßen B; Anlagen'' mit 165 300 000 Schilling, 1/64313 „Bundesstraßen
 Anlagen'' mit 329 300 000 Schilling und 1/64333 Bundesstraßenverwaltung (sonstige Gebarung); Bundesstraßen A;
 Anlagen'' mit 1 005 400 000 Schilling genehmigten Überschreitungen heranzuziehen. Demgemäß vermindert sich die im § 2 lit. b des Bundesgesetzes BGBl. Nr. 167/1982 angeführte Bedeckung um den Betrag von 1 500 000 000 Schilling.
 
+## Art. 4 § 2
+<!-- {"label":"Art. 4 § 2","id":"NOR12149210","since":"1987-07-25"} -->
+
+§ 2. (Anm.: Art. IV) Im Falle der Übertragung nach § 1 ist der Brenner Autobahn Aktiengesellschaft zur Planung und Errichtung zu übertragen:
+- a) die Teilstrecke der A 12 Inntal Autobahn von Telfs bis Imst.
+- b) (Anm.: aufgehoben durch Art. I Z 1, BGBl. Nr. 339/1987)
+Nach Fertigstellung von verkehrswirksamen Abschnitten sind diese Strecken dem Bund (Bundesstraßenverwaltung) zur Erhaltung zu übergeben.
+
 ## Art. 5 § 1
 <!-- {"label":"Art. 5 § 1","id":"NOR12149217","since":"1982-11-01"} -->
 
