@@ -32,6 +32,12 @@ In beiden Fällen ist dem Betheiligten auf sein Verlangen sogleich oder doch bin
 **§. 3.**
 Zum Behufe der polizeilichen und finanziellen Aufsicht dürfen von den Organen derselben Hausdurchsuchungen nur in den durch das Gesetz bestimmten Fällen vorgenommen werden. Jedoch gelten auch hier die Vorschriften des vorhergehenden Paragraphes bezüglich der Ermächtigung zur Hausdurchsuchung und der Bescheinigung über deren Vornahme.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12007813","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+**§. 4.**
+Jede in Ausübung des Amtes oder Dienstes gegen die vorstehenden Bestimmungen vorgenommene Hausdurchsuchung ist im Falle des bösen Vorsatzes als das Verbrechen des Mißbrauches der Amtsgewalt (§. 101 des Strafgesetzes), außer diesem Falle aber als Uebertretung gegen die Pflichten eines öffentlichen Amtes nach Vorschrift der §§. 331 und 332 des Strafgesetzes zu bestrafen.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12000049","since":"1863-01-18"} -->
 
