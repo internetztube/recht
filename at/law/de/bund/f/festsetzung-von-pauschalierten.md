@@ -18,17 +18,12 @@ language_status: "official"
 § 1. Den Beamten der Justizwache sowie den Beamten des Dienstzweiges „Höherer Dienst an Justizanstalten“, soweit sie im Vollzugsdienst stehen, gebührt eine pauschalierte monatliche Aufwandsentschädigung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12096477","since":"1973-05-01"} -->
+<!-- {"label":"§ 2","id":"NOR40021695","since":"2002-01-01","amended_by":"BGBl. II Nr. 312/2001"} -->
 
 § 2. (1) Die monatliche Aufwandsentschädigung beträgt
-1. für Beamte des Dienstzweiges “Höherer Dienst
-in Justizanstalten” und für Beamte der Ver-
-wendungsgruppe W 1 ................................. 260 S
-2. für Beamte der Verwendungsgruppe W 2 und
-W 3, soweit sie nicht unter Z 3 fallen, ............ 290 S
-3. für in theoretischer Ausbildung stehende
-provisorische Beamte der Verwendungs-
-gruppe W 3 ......................................... 120 S
+- 1. für Beamte des Dienstzweiges „Höherer Dienst in Justizanstalten“ und für Beamte der Verwendungsgruppe W 1 18,9 Euro
+- 2. für Beamte der Verwendungsgruppe W 2 und W 3, soweit sie nicht unter Z 3 fallen, 21,1 Euro
+- 3. für in theoretischer Ausbildung stehende provisorische Beamte der Verwendungsgruppe W 3 8,8 Euro
 (2) In theoretischer Ausbildung stehen
 - 1. Beamte, die den Einführungslehrgang an der Justizwachschule besuchen oder die unmittelbar zur Dienstleistung in einer Vollzugsanstalt einberufen werden, bis zum Zeitpunkt, zu dem sie voll in den Dienstbetrieb eingegliedert sind und Nachtdienst verrichten können, mindestens aber bis drei Monate nach Dienstantritt;
 - 2. Beamte, die den Lehrgang zur Vorbereitung auf die Dienstprüfung an der Justizwachschule besuchen.
