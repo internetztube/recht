@@ -8332,6 +8332,15 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (7) Für die Sitzungen des Überleitungsausschusses und der Verwaltungskörper der Pensionsversicherungsanstalt bis 31. Dezember 2005 gilt § 439 mit der Maßgabe, dass die nach dem Arbeitsverfassungsgesetz in Betracht kommende Betriebsvertretung der Pensionsversicherungsanstalt der Arbeiter und der Pensionsversicherungsanstalt der Angestellten je zwei teilnahmeberechtigte Vertreter mit beratender Stimme namhaft zu machen hat.
 (8) Für die Sitzungen des Überleitungsausschusses und der Verwaltungskörper der Pensionsversicherungsanstalt gilt § 440 Abs. 5 Z 1 bis zur Konstituierung des Beirates der Pensionsversicherungsanstalt mit der Maßgabe, dass die Vorsitzenden und je ein Stellvertreter des bei der Pensionsversicherungsanstalt der Arbeiter und des bei der Pensionsversicherungsanstalt der Angestellten errichteten Beirates berechtigt sind, teilzunehmen.
 
+## § 598
+<!-- {"label":"§ 598","id":"NOR40030424","since":"2002-05-25","amended_by":"BGBl. I Nr. 82/2002"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 82/2002**
+§ 598. Es treten in Kraft:
+- 1. mit 1. Mai 2002 die §§ 538d Abs. 4 und 5 sowie 538e samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2002;
+- 2. mit 1. Juli 2002 die §§ 538b Abs. 1 und 2, 538c Abs. 1 dritter und letzter Satz sowie Abs. 4 und 6 letzter Satz, 538d Abs. 2, 3, 6 und 7, 538f samt Überschrift und 538g samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2002;
+- 3. rückwirkend mit 1. Jänner 2002 § 538c Abs. 6 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2002.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
