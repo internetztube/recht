@@ -495,14 +495,6 @@ Zur Hinterbliebenenrente wird über Antrag Unterhaltsrente nach Maßgabe der Bes
 (1) Angelegenheiten der Fürsorge für die Opfer des Kampfes für ein freies, demokratisches Österreich und die Opfer der politischen Verfolgung sind in Gesetzgebung und Vollziehung auch in den Belangen Bundessache, in denen nicht schon auf Grund bestehender bundesverfassungsgesetzlicher Vorschriften die Zuständigkeit des Bundes zur Gesetzgebung und Vollziehung gegeben ist.
 (2) Die Bestimmungen des Abs. 1 treten rückwirkend mit dem 2. September 1947 in Kraft.
 
-## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160964","since":"1982-01-01"} -->
-
-**Abschnitt V**
-**Artikel II**
-**(Anm.: zu § 4 Abs. 6, BGBl. Nr. 183/1947)**
-Werden Anträge auf Anerkennung als Opfer der politischen Verfolgung und Ausstellung einer Amtsbescheinigung auf Grund des Artikels I bis 31. Dezember 1988 eingebracht, so ist von Amts wegen auch über den Anspruch auf Unterhaltsrente abzusprechen. Eine gebührende Unterhaltsrente ist sodann vom Zeitpunkt des Zutreffens der Voraussetzungen, frühestens jedoch vom 1. Mai 1988 an zuzuerkennen.
-
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160965","since":"1984-06-01"} -->
 
