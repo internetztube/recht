@@ -2097,6 +2097,39 @@ Die Berathung und Abstimmung der Richter ist nicht öffentlich. In schwierigeren
 (2) Der Auszug eines Urtheiles muss nebst dem Urtheilsspruche auch die in §. 417, Z 1 und 2 bezeichneten Angaben enthalten.
 (3) Vor Zustellung der schriftlichen Urtheilsausfertigungen an die Parteien können Auszüge und Abschriften des Urtheiles nicht ertheilt werden.
 
+## § 419
+<!-- {"label":"§ 419","id":"NOR12020557","since":"1922-08-16","amended_by":"BGBl. Nr. 532/1922"} -->
+
+**Berichtigung des Urtheiles.**
+**§. 419.**
+(1) Das Gericht, das das Urteil gefällt hat, kann jederzeit Schreib- und Rechnungsfehler oder andere offenbare Unrichtigkeiten in dem Urteil oder in dessen Ausfertigungen oder Abweichungen der Ausfertigung von der gefällten Entscheidung berichtigen und die Angaben, die entgegen der Vorschrift des § 417 Abs. 3, übergangen wurden, einfügen.
+(2) Das Gericht kann über die Berichtigung ohne vorhergehende mündliche Verhandlung entscheiden. Gegen den Beschluß, womit der Antrag auf Berichtigung zurückgewiesen wird, findet ein abgesondertes Rechtsmittel nicht statt. Eine Berichtigung ist der Urschrift des Urteiles beizusetzen und nach Tunlichkeit in den dazu abgeforderten Ausfertigungen ersichtlich zu machen.
+(3) Die Vornahme einer Berichtigung kann auch in höherer Instanz angeordnet werden.
+
+## § 420
+<!-- {"label":"§ 420","id":"NOR12020558","since":"1922-08-16"} -->
+
+§. 420.
+(Anm.: Aufgehoben durch Art. IV Z 7, BGBl. Nr. 532/1922)
+
+## § 421
+<!-- {"label":"§ 421","id":"NOR12020559","since":"1922-08-16"} -->
+
+§. 421.
+(Anm.: Aufgehoben durch Art. IV Z 7, BGBl. Nr. 532/1922)
+
+## § 422
+<!-- {"label":"§ 422","id":"NOR12020560","since":"1922-08-16"} -->
+
+§. 422.
+(Anm.: Aufgehoben durch Art. IV Z 7, BGBl. Nr. 532/1922)
+
+## § 424
+<!-- {"label":"§ 424","id":"NOR12020562","since":"1922-08-16","amended_by":"BGBl. Nr. 532/1922"} -->
+
+**§. 424.**
+Die Verhandlung über die Ergänzung des Urteiles hat auf den Lauf der Rechtsmittelfristen keinen Einfluß.
+
 ## § 425
 <!-- {"label":"§ 425","id":"NOR12020563","since":"1898-01-01"} -->
 
@@ -2215,6 +2248,12 @@ Die Protokollirung des thatsächlichen und Beweisvorbringens der Parteien hat, f
 §. 444.
 (1) Wenn sich bei einer Tagsatzung die Nothwendigkeit ergibt, einen Beweisbeschluss im Sinne des §. 277, Absatz 3, zu erlassen und die Verhandlung nicht schon bei derselben Tagsatzung für geschlossen erklärt wird, kann von der Protokollirung des auf den Sachverhalt sich beziehenden Parteienvorbringens abgesehen und dessen Darstellung der Ausfertigung des Beweisbeschlusses vorbehalten werden.
 (2) Den Parteien sind Ausfertigungen des Beweisbeschlusses zuzustellen. Gegen etwa darin enthaltene unrichtige Angaben über das thatsächliche und Beweisvorbringen der Parteien kann bei der nächsten mündlichen Streitverhandlung Widerspruch erhoben werden. Der Widerspruch ist im Verhandlungsprotokolle oder mittels kurzer Niederschriften zu beurkunden. (§. 212, Absatz 2 und 3.)
+
+## § 447
+<!-- {"label":"§ 447","id":"NOR12020586","since":"1922-08-16","amended_by":"BGBl. Nr. 532/1922"} -->
+
+**§. 447.**
+In den Ausfertigungen der Urtheile ist insbesondere hervorzuheben, dass für die Ergreifung eines Rechtsmittels gegen das Urtheil, sowie für das Rechtsmittelverfahren überhaupt die Vertretung durch einen Rechtsanwalt erforderlich ist.
 
 ## § 454
 <!-- {"label":"§ 454","id":"NOR12020595","since":"1898-01-01"} -->
@@ -2337,6 +2376,12 @@ Anberaumung der Berufungsverhandlung.
 
 **§. 481.**
 Zeigt sich schon bei Anberaumung der Tagsatzung die Nothwendigkeit, in der Berufungsverhandlung die Wahrheit einzelner in der Berufungsschrift oder in einem vorbereitenden Schriftsatze angeführter Thatsachen, auf welche die Berufung gegründet wird, festzustellen, schon in erster Instanz vorgebrachte Beweise zu wiederholen, zu ergänzen oder bisher bloß angebotene Beweise aufzunehmen, so hat der Vorsitzende des Berufungssenates die namhaft gemachten Zeugen oder die in erster Instanz einvernommenen Sachverständigen zur Berufungsverhandlung vorzuladen, die Parteien behufs ihrer eidlichen Vernehmung zum Erscheinen aufzufordern und die Herbeischaffung aller sonstigen Beweismittel zu veranlassen.
+
+## § 485
+<!-- {"label":"§ 485","id":"NOR12020628","since":"1922-08-16","amended_by":"BGBl. Nr. 532/1922"} -->
+
+**§. 485.**
+Die Verhandlung über die Berufung gegen ein Urtheil, dessen Ergänzung gemäß §. 423 beantragt wurde, kann auf Antrag ausgesetzt werden, bis entweder das Ergänzungsurtheil ohne Berufung in Rechtskraft erwachsen oder auch die Berufung gegen das Ergänzungsurtheil an das Berufungsgericht gelangt ist. Im letzteren Falle ist die Verhandlung über beide Berufungen zu verbinden.
 
 ## § 486
 <!-- {"label":"§ 486","id":"NOR12020629","since":"1898-01-01"} -->
