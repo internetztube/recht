@@ -105,9 +105,9 @@ Dokumentation
 (6) Die Vormerkungen, die auch automationsunterstützt geführt werden können, sind samt Belegen nach Zeitabschnitten geordnet drei Jahre lang aufzubewahren. Den mit der Überwachung betrauten Amtsorganen ist der Zugang zu den Betriebsstätten und Lagerstätten zu ermöglichen. Auf Verlangen sind den Amtsorganen die Vormerkungen vorzuweisen oder der Behörde zu übersenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12141425","since":"1998-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40050857","since":"2004-03-27","amended_by":"BGBl. II Nr. 136/2004"} -->
 
-§ 9. (1) Die öffentlichen Apotheken, Anstaltsapotheken sowie die ärztlichen und tierärztlichen Hausapotheken haben ein mit fortlaufenden Seitenzahlen versehenes Vormerkbuch zu führen, in dem der Lagerbestand zum 1. Jänner eines jeden Jahres, der Bezug, die Bezugsquelle und die Abgabe von Suchtgiften, mit Ausnahme der im Anhang III genannten pharmazeutischen Zubereitungen, einzutragen sind. Der Bezug ist mit den Lieferscheinen, die Abgabe mit den ärztlichen Verschreibungen oder sonstigen Belegen auszuweisen. Als Beleg für die Abgabe von Suchtgift an Hausapotheken der Ärzte und Tierärzte dient jeder schriftliche Nachweis über die erfolgte Lieferung. Suchtgifteingänge sind sofort, Suchtgiftausgänge spätestens am Monatsende - bei Suchtgift-Dauerverschreibungen spätestens am Monatsende nach der letzten Abgabe - zusammengefaßt in das Vormerkbuch einzutragen. Der Gesamtausgang von Suchtgiften des Anhanges II dieser Verordnung ist spätestens am Jahresende einzutragen. Am 31. Dezember eines jeden Jahres ist eine Bestandsaufnahme der tatsächlich vorhandenen Suchtgifte vorzunehmen; etwaige Differenzen sind im Vormerkbuch auszuweisen.
+§ 9. (1) Die öffentlichen Apotheken, Anstaltsapotheken sowie die ärztlichen und tierärztlichen Hausapotheken haben ein mit fortlaufenden Seitenzahlen versehenes Vormerkbuch zu führen, in dem der Lagerbestand zum 1. Jänner eines jeden Jahres, der Bezug, die Bezugsquelle und die Abgabe von Suchtgiften, mit Ausnahme der im Anhang III genannten pharmazeutischen Zubereitungen, einzutragen sind. Der Suchtgiftbezug ist von den öffentlichen Apotheken, Anstaltsapotheken, ärztlichen und tierärztlichen Hausapotheken mit den Lieferscheinen, von den Ärzten und Tierärzten für deren Berufsbedarf mit den Suchtgiftrezepten auszuweisen. Als Beleg für die Abgabe von Suchtgift dienen die ärztlichen oder tierärztlichen Verschreibungen (Suchtgiftrezepte). Soweit Suchtgift an eine andere Apotheke oder ärztliche oder tierärztliche Hausapotheke abgegeben wird, ist dies mit Lieferscheinen oder sonstigen Belegen auszuweisen. Suchtgifteingänge sind sofort, Suchtgiftausgänge spätestens am Monatsende - bei Suchtgift-Dauerverschreibungen spätestens am Monatsende nach der letzten Abgabe - zusammengefasst in das Vormerkbuch einzutragen. Der Gesamtausgang von Suchtgiften des Anhanges II dieser Verordnung ist spätestens am Jahresende einzutragen. Am 31. Dezember eines jeden Jahres ist eine Bestandsaufnahme der tatsächlich vorhandenen Suchtgifte vorzunehmen; etwaige Differenzen sind im Vormerkbuch auszuweisen.
 (2) Das Vormerkbuch, welches auch automationsunterstützt geführt werden kann, ist drei Jahre, gerechnet von der letzten Eintragung, aufzubewahren. Belege hiezu sind drei Jahre ab deren Eintragung aufzubewahren. § 8 Abs. 6 zweiter und dritter Satz ist sinngemäß anzuwenden.
 
 ## § 10
@@ -258,9 +258,9 @@ so darf der Apotheker nach eingeholter Weisung des Arztes diese nachtragen. Glei
 (4) Einzelverschreibungen dürfen im Rahmen von Substitutionsbehandlungen (Abs. 2) nur in begründeten Ausnahmefällen ausgestellt werden. Sie haben eine die Ausstellung der Einzelverschreibung im betreffenden Einzelfall rechtfertigende Begründung zu enthalten. Der Arzt darf pro Einzelverschreibung höchstens den Bedarf für drei Tage, den der Suchtkranke hinsichtlich des Substitutionsmittels hat, verordnen. Eine Ablichtung der Einzelverschreibung ist von der Apotheke nach Abgabe des Substitutionsmittels, spätestens am Ende des Folgemonats, dem Bundesministerium für Arbeit, Gesundheit und Soziales zu übersenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40017674","since":"2001-04-07","amended_by":"BGBl. II Nr. 144/2001"} -->
+<!-- {"label":"§ 22","id":"NOR40050858","since":"2004-03-27","amended_by":"BGBl. II Nr. 136/2004"} -->
 
-§ 22. (1) Die vom Bundesminister für Arbeit, Gesundheit und Soziales in fortlaufender Numerierung in der Österreichischen Staatsdruckerei aufzulegenden Formblätter für die Suchtgift-Dauerverschreibung sind, außer in Fällen begründeten Verdachtes des Suchtgiftmißbrauchs, durch die Bezirksverwaltungsbehörde an zur selbständigen Berufsausübung berechtigte Ärzte und Tierärzte, die diese bei ihrer Berufsausübung benötigen, oder an von diesen ermächtigte Personen sowie an Krankenanstalten gegen Empfangsbestätigung unentgeltlich auszufolgen oder über Anforderung zuzusenden. § 18 Abs. 3 zweiter Satz ist anzuwenden.
+§ 22. (1) Die von der Bundesministerin für Gesundheit und Frauen in fortlaufender Nummerierung in der Österreichischen Staatsdruckerei aufzulegenden Formblätter für die Suchtgift-Dauerverschreibung sind, außer in Fällen begründeten Verdachts des Suchtgiftmissbrauchs, durch die Bezirksverwaltungsbehörde an zur selbständigen Berufsausübung berechtigte Ärzte, die diese bei ihrer Berufsausübung benötigen, oder an von diesen ermächtigte Personen sowie an Krankenanstalten gegen Empfangsbestätigung unentgeltlich auszufolgen oder über Anforderung zuzusenden. § 18 Abs. 3 zweiter Satz ist anzuwenden.
 (2) Die Teile I und II des Formblattes sind zur Vorlage in der Apotheke bestimmt. Sie sind bei der ersten Abgabe in der Apotheke zurückzubehalten und mit dem Stempel der Apotheke sowie einem Vermerk über die erfolgte Abgabe zu versehen. Jede weitere Abgabe ist mit dem Tag der Abgabe und dem Kennzeichen des Expedierenden zu versehen. Die Teile I und II verbleiben in der Apotheke, wobei Teil I zu Verrechnungszwecken verwendet werden kann. Teil III verbleibt beim vidierenden Amtsarzt. Teil IV verbleibt beim Verschreibenden, der diese Durchschriften drei Jahre, nach dem Ausstellungsdatum geordnet, aufzubewahren und auf Verlangen den Behörden zu übersenden oder vorzulegen hat.
 (3) § 18 Abs. 4 sowie die Verschreibungsvorschriften des § 19 gelten auch für die Suchtgift-Dauerverschreibung. Vor Übergabe an die Apotheke ist die Dauerverschreibung dem zuständigen Amtsarzt zur Überprüfung und Fertigung vorzulegen. Innerhalb der Geltungsdauer der Dauerverschreibung darf die Abgabe des verschriebenen Suchtgiftes entsprechend der ärztlichen Anordnung wiederholt werden.
 
@@ -563,11 +563,12 @@ Zubereitungen von Dextropropoxyphen für orale Anwendung ohne einen weiteren den
 **III.2. Zubereitungen von Tramadol**
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12141455","since":"1998-01-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR40050859","since":"2004-03-27","amended_by":"BGBl. II Nr. 136/2004"} -->
 
 Anhang IV
 IV.1. Stoffe und Zubereitungen des Anhangs II des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):
 Amphetamin
+2C-B
 Dexamphetamin
 Delta-9-Tetrahydrocannabinol und dessen stereochemischen Varianten
 Fenetyllin
@@ -594,7 +595,7 @@ Tramadol
 abgesehen von den in Anhang III bezeichneten Zubereitungen
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40017675","since":"2001-04-07","amended_by":"BGBl. II Nr. 144/2001"} -->
+<!-- {"label":"Anl. 5","id":"NOR40050860","since":"2004-03-27","amended_by":"BGBl. II Nr. 136/2004"} -->
 
 Anhang V
 V.1. Stoffe und Zubereitungen des Anhangs I des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):
@@ -635,6 +636,7 @@ V.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein d
 MBDB
 MDE
 4-MTA
+PMMA
 THCA
 die Isomere der unter V.2. angeführten Suchtgifte
 die Ester, Äther und Molekülverbindungen der unter V.2. angeführten
