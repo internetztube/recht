@@ -390,6 +390,35 @@ Dienstalterszulage
 Dienstzulagen
 § 67. Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2, die mit der Schulaufsicht für ein ganzes Bundesland betraut sind, ohne einem Landesschulinspektor unterstellt zu sein, gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage, deren Höhe vom Bundesministerium für Unterricht im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen nach Maßgabe ihres Aufgabenkreises festgesetzt wird. Diese Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Beamten und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), der dem Beamten gebühren würde, wenn er zum Beamten der Verwendungsgruppe S 1 ernannt worden wäre, nicht übersteigen.
 
+## § 68
+<!-- {"label":"§ 68","id":"NOR12099091","since":"1979-07-01","amended_by":"BGBl. Nr. 561/1979"} -->
+
+Überstellung
+§ 68. (1) Wird ein Beamter aus der Verwendungsgruppe S 2 in die Verwendungsgruppe S 1 überstellt, so gebühren ihm die Gehaltsstufe und allfällige Dienstalterszulage, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner Gehaltsstufe als Beamter der bisherigen Verwendungsgruppe notwendig ist, in dem fünf Jahre übersteigenden Ausmaß als Beamter der Verwendungsgruppe S 1 zurückgelegt hätte. An die Stelle des Zeitraumes von fünf Jahren tritt ein solcher von sieben Jahren, wenn der Beamte keine abgeschlossene Hochschulbildung im Sinne der Ernennungserfordernisse für die Verwendungsgruppe L 1 aufweist.
+(2) Wird ein Beamter einer anderen Besoldungsgruppe zum Beamten des Schulaufsichtsdienstes ernannt, so gebührt ihm die besoldungsrechtliche Stellung, die sich ergeben würde, wenn er die in der bisherigen Besoldungs- oder Verwendungsgruppe maßgebende Gesamtdienstzeit in dem Ausmaß in der neuen Verwendungsgruppe zurückgelegt hätte, um das diese Zeit die in der folgenden Tabelle angeführten Zeiträume übersteigt:
+------------------------+-----------------------------+-----------
+Überstellung I I
+--------------+---------I I Zeitraum
+von der Besol-I I Ausbildung im Sinne der I
+dungs- oder I in die- I Ernennungserfordernisse +----------
+Verwendungs- I Verwen- I der Anlage 1 zum Beamten- I
+gruppe gemäß I dungs- I Dienstrechtsgesetz 1979 I Jahre
+§ 12a Abs.2 Z I gruppe I I
+--------------+---------+-----------------------------+----------
+1 I I I 15
+2 I S 2 I I 13
+3 I I I 11
+--------------+---------+-----------------------------+----------
+1 I I I 20
+2 I S 1 I mit abgeschlossenem I 18
+3 I I Hochschulstudium I 16
+--------------+---------+-----------------------------+----------
+1 I I I 22
+2 I S 1 I in den übrigen Fällen I 20
+3 I I I 18
+(3) Erreicht bei einer Überstellung gemäß Abs. 2 die Zeit, die für die Vorrückung oder Zeitvorrückung notwendig ist, den in der Tabelle im Abs. 2 für den betreffenden Überstellungsfall vorgesehenen Zeitraum nicht, so verlängert sich der Zeitraum für die Vorrückung in die Gehaltsstufe 2 um das Ausmaß des fehlenden Zeitraumes.
+(4) § 12a Abs. 5 bis 9 ist sinngemäß anzuwenden.
+
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12096054","since":"1970-09-01","amended_by":"BGBl. Nr. 245/1970"} -->
 
@@ -591,6 +620,14 @@ Artikel VII
 (1) (Anm.: Inkrafttreten)
 (2) (Anm.: Zu den §§ 15 bis 20a des Gehaltsgesetzes 1956, BGBl. Nr. 54) Verordnungen auf Grund dieses Bundesgesetzes können rückwirkend mit dem Tag in Kraft treten, mit dem die gesetzlichen Bestimmungen, auf Grund derer sie erlassen wurden, in Kraft treten. Abänderungen solcher Verordnungen können mit Rückwirkung um höchstens drei Monate vor ihrer Kundmachung erlassen werden.
 (3) (Anm.: Vollziehungsklausel)
+
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR12161322","since":"1979-07-01"} -->
+
+**Artikel VIII**
+**(Anm.: aus BGBl. Nr. 561/1979, zu § 12a Abs. 9, BGBl. Nr. 54/1956)**
+(1) Auf Beamte, die vor dem 1. Juli 1979 aus der Besoldungsgruppe der Richteramtsanwärter, Richter und Staatsanwälte in eine andere Besoldungsgruppe überstellt worden sind und die im Juni 1979 auf Grund dieser Überstellung Anspruch auf eine Ergänzungszulage gemäß § 12a Abs. 9 zweiter Satz des Gehaltsgesetzes 1956 gehabt haben, ist ab 1. Juli 1979 bei der Anwendung des § 12a Abs. 9 zweiter und dritter Satz des Gehaltsgesetzes 1956 weiterhin von den im Juni 1979 zugrunde gelegten bisherigen Gehalt (zuzüglich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen ausgenommen die Verwendungszulage) auszugehen.
+(2) Der bisherige Gehalt und die gemäß Abs. 1 zu berücksichtigenden Zulagen sind um jenen Hundertsatz zu erhöhen, um den sich der ab 1. Jänner 1979 geltende Gehalt der Gehaltsstufe 2 der Dienstklasse V erhöht. Ist die sich auf diese Weise ergebende Summe von Gehalt und Zulagen nicht durch volle Schillingbeträge teilbar, so sind Restbeträge von weniger als 50 g zu vernachlässigen und Restbeträge von 50 g und mehr auf den vollen Schillingbetrag aufzurunden.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12161220","since":"1970-08-08"} -->
