@@ -119,7 +119,7 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können im jeweiligen V
 - 2. die Übermittlung der aufbereiteten Förderungsansuchen an die entsprechende Kommission zur Beratung des Bundesministers für Umwelt, Jugend und Familie hinsichtlich der Förderungsentscheidung;
 - 3. den Abschluß der Verträge im Namen und auf Rechnung des Bundesministers für Umwelt, Jugend und Familie mit den Förderungswerbern, die Abrechnung und die Auszahlung der Förderungsmittel sowie die Kontrolle der Einhaltung der Förderungsbedingungen;
 - 4. die Rückforderung von gewährten Förderungsmitteln und den Kostenersatz bei den in § 33 angeführten Fällen;
-- 5. die Aufbereitung und die Erstellung von Unterlagen für die entsprechende Kommission und die Durchführung der Entscheidung des Bundesministers für Umwelt, Jugend und Familie hinsichtlich Maßnahmen nach § 17 Abs. 1 Z 6, § 21, § 24 Z 5 und 6 sowie § 30 Z 3 und 4;
+- 5. die Aufbereitung und die Erstellung von Unterlagen für die entsprechende Kommission und die Durchführung der Entscheidung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hinsichtlich der Maßnahmen nach § 12 Abs. 8;
 - 6. die jährliche Vorlage eines geprüften Rechnungsabschlusses bis spätestens 1. Mai des Folgejahres an den Bundesminister für Umwelt, Jugend und Familie;
 - 7. die Vorlage eines Wirtschaftsplanes für das Folgejahr bis Ende des Geschäftsjahres an den Bundesminister für Umwelt, Jugend und Familie;
 - 8. die Vorlage von Tätigkeitsberichten an den Bundesminister für Umwelt, Jugend und Familie;
