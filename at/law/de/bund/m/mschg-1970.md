@@ -120,7 +120,7 @@ Allgemeine Bestimmungen
 (4) Bei den vom Präsidenten des Patentamtes zu erlassenden Verordnungen nach den Abs. 2 und 3 ist auf die Erfordernisse des Registrierungsverfahrens sowie der Registrierung, der Drucklegung und der Veröffentlichung der Marke Bedacht zu nehmen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12041065","since":"1996-01-01","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 17","id":"NOR12041066","since":"1999-04-13","amended_by":"BGBl. I Nr. 111/1999"} -->
 
 § 17. (1) In das Markenregister sind bei der Registrierung einzutragen:
 - 1. die Marke,
@@ -139,12 +139,12 @@ Allgemeine Bestimmungen
 (6) Das Markenregister und die über seinen Inhalt anzulegenden Kataloge stehen jedermann zur Einsicht offen. Von den Eintragungen ist auf Verlangen eine beglaubigte Abschrift auszustellen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12036271","since":"1994-01-01","amended_by":"BGBl. Nr. 773/1992"} -->
+<!-- {"label":"§ 18","id":"NOR12041067","since":"1999-04-13","amended_by":"BGBl. I Nr. 111/1999"} -->
 
 § 18. (1) Für die Anmeldung einer Marke sind eine Anmeldegebühr von 950 S, darin enthalten eine Recherchengebühr (§ 21) in Höhe von 400 S und eine Klassengebühr zu zahlen. Die Klassengebühr beträgt 220 S, sofern das Verzeichnis der Waren und Dienstleistungen nicht mehr als drei Klassen umfaßt; für jede weitere Klasse erhöht sie sich um je 290 S.
 (2) Vor der Registrierung einer Marke sind nach Aufforderung eine Schutzdauergebühr von 2 000 S und ein Druckkostenbeitrag für die Veröffentlichung (§ 17 Abs. 4) zu zahlen. Die Höhe des Druckkostenbeitrages hat sich nach dem Umfang der Veröffentlichung zu richten und ist durch Verordnung festzusetzen (§ 70 Abs. 1).
 (3) Bereits gezahlte Gebühren gemäß Abs. 2 sind zurückzuerstatten, wenn die Anmeldung nicht zur Registrierung führt. Das gleiche gilt für den Druckkostenbeitrag (Abs. 2).
-(4) Für den Antrag auf internationale Registrierung einer Marke nach dem Madrider Abkommen über die internationale Registrierung von Marken, BGBl. Nr. 400/1973, in der jeweils geltenden Fassung ist neben der an das Internationale Büro zu zahlenden Gebühr eine Inlandsgebühr von 1 200 S zu zahlen.
+(4) Für den Antrag auf internationale Registrierung einer Marke nach dem Madrider Abkommen über die internationale Registrierung von Marken, BGBl. Nr. 400/1973, und dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken, BGBl. III Nr. 32/1999, beide in der jeweils geltenden Fassung, ist neben der an das Internationale Büro zu zahlenden Gebühr eine Inlandsgebühr von 1 200 S zu zahlen. Wird die internationale Registrierung sowohl nach dem Madrider Abkommen über die internationale Registrierung von Marken als auch nach dem Protokoll zum Madrider Abkommen über die internationale Registrierung von Marken beantragt, so ist jedenfalls nur eine Inlandsgebühr zu zahlen.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12028539","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
@@ -504,12 +504,16 @@ Vertreter
 (2) Betrifft der Umwandlungsantrag eine Marke, die bereits als Gemeinschaftsmarke eingetragen war, so ist die Marke nicht auf Gesetzmäßigkeit (§ 20) zu prüfen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12036287","since":"1994-01-01","amended_by":"BGBl. Nr. 773/1992"} -->
+<!-- {"label":"§ 70","id":"NOR12041122","since":"1999-04-13","amended_by":"BGBl. I Nr. 111/1999"} -->
 
-**VIII. ABSCHNITT**
-**Besondere Gebühren**
-§ 70. (1) Durch Verordnung können Druckkostenbeiträge sowie besondere Gebühren für amtliche Ausfertigungen, Veröffentlichungen, Bestätigungen und Beglaubigungen sowie für Registerauszüge festgesetzt werden. Bei der Festsetzung des einzelnen Gebührensatzes, der 1 200 S nicht übersteigen darf, ist der für die amtliche Tätigkeit erforderliche Arbeits- und Sachaufwand zu berücksichtigen. Soweit die Höhe der Gebühren von der Zahl der Seiten oder Blätter abhängt, ist § 166 Abs. 10 des Patentgesetzes 1970, BGBl. Nr. 259, in der jeweils geltenden Fassung sinngemäß anzuwenden.
-(2) Anträge auf amtliche Veröffentlichungen und Anträge, deren Bewilligung eine amtliche Veröffentlichung auf Grund einer das Markenrecht regelnden Vorschrift zur Folge hat, sind zurückzuweisen, wenn die hierauf entfallenden Gebühren oder Druckkostenbeiträge nicht gezahlt werden.
+**IX. Abschnitt**
+**Marken nach dem Protokoll zum Madrider Markenabkommen**
+§ 70. (1) Ein Antrag auf Umwandlung einer internationalen Registrierung ist als solcher zu bezeichnen und hat die Nummer der internationalen Registrierung zu enthalten. Darüber hinaus sind innerhalb einer über Antrag verlängerbaren Frist von zwei Monaten
+- 1. eine Bescheinigung des Internationalen Büros der Weltorganisation für geistiges Eigentum im Original oder in beglaubigter Kopie, aus der sich die Marke und die Waren oder Dienstleistungen ergeben, auf die sich der Schutz der internationalen Registrierung bis zum Zeitpunkt der Löschung im internationalen Register auf das Gebiet der Republik Österreich erstreckt hatte, und
+- 2. eine deutschsprachige Übersetzung aller Unterlagen, sofern sie nicht in deutscher Sprache abgefaßt sind,
+vorzulegen. Entspricht der Antrag nicht den genannten Voraussetzungen, ist er mit Beschluß zurückzuweisen.
+(2) Der Antrag ist wie eine nationale Markenanmeldung zu behandeln und mit Ausnahme des im Abs. 3 geregelten Falles auf Gesetzmäßigkeit (§ 20) zu prüfen.
+(3) Betrifft der Antrag eine internationale Registrierung, bei der zum Zeitpunkt der Löschung die Frist zur Schutzverweigerung gemäß Art. 5 Abs. 2 des Protokolls bereits ungenützt verstrichen ist, so ist die Marke nicht auf Gesetzmäßigkeit (§ 20) zu prüfen.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12036288","since":"1994-01-01","amended_by":"BGBl. Nr. 773/1992"} -->
