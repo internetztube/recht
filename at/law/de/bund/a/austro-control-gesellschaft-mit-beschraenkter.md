@@ -162,11 +162,12 @@ ein Entgelt zu leisten, dem das Kostendeckungsprinzip zugrunde zu legen ist. Die
 § 16. Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes beim Bundesamt für Zivilluftfahrt anhängige Verfahren nach § 146 Luftfahrtgesetz sind von der Austro Control GmbH fortzuführen.
 
 ## Art. 1 § 17
-<!-- {"label":"Art. 1 § 17","id":"NOR12083527","since":"1994-08-24","amended_by":"BGBl. Nr. 656/1994"} -->
+<!-- {"label":"Art. 1 § 17","id":"NOR12089453","since":"1997-04-25","amended_by":"BGBl. I Nr. 45/1997"} -->
 
 **Inkrafttreten**
 § 17. (1) Dieses Bundesgesetz tritt mit Ausnahme seiner §§ 1, 4, 12 und 16 am 1. Jänner 1994 in Kraft.
 (2) Die §§ 2 Abs. 1, 4 Abs. 1 und 3 und 5 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 656/1994 treten am 1. Jänner 1994 in Kraft.
+(3) § 4 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 45/1997 tritt mit 1. Jänner 1996 in Kraft.
 
 ## Art. 1 § 18
 <!-- {"label":"Art. 1 § 18","id":"NOR12081721","since":"1994-01-01"} -->
