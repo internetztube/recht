@@ -13,7 +13,7 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010405","since":"2002-12-05","amended_by":"LGBl. Nr. 106/2002"} -->
+<!-- {"label":"§ 1","id":"LBG40010406","since":"2003-05-13","amended_by":"LGBl. Nr. 23/2003"} -->
 
 A. Im Bezirk Neusiedl am See
 Bahnhöfe
@@ -35,8 +35,7 @@ Von der Neusiedler Landesstraße km. 36,727 bis zum Aufnahmsgebäude des Bahnhof
 - 12. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
 - 13. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
 - 14. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 88/1991)
-- 15. Wallern:
-Von der Frauenkirchner Landesstraße bei km. 17,768 bis zum Aufnahmsgebäude des Bahnhofes Wallern, 56 Meter.
+- 15. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 23/2003)
 - 16. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 88/1991)
 B. Im Bezirk Eisenstadt
 Bahnhöfe
