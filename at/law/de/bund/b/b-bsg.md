@@ -329,14 +329,14 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (3) Verkehrswege und sonstige Stellen oder Einrichtungen im Freien, die von den Bediensteten im Rahmen ihrer Tätigkeit benutzt oder betreten werden müssen, sind so zu gestalten und zu erhalten, daß sie je nach ihrem Bestimmungszweck sicher begangen oder befahren werden können und daß in der Nähe beschäftigte Bedienstete nicht gefährdet werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40035405","since":"1999-06-01"} -->
+<!-- {"label":"§ 25","id":"NOR12117059","since":"2002-10-01"} -->
 
 **Brandschutz und Explosionsschutz**
 § 25. (1) Der Dienstgeber hat geeignete Vorkehrungen zu treffen, um das Entstehen eines Brandes und im Falle eines Brandes eine Gefährdung des Lebens und der Gesundheit der Bediensteten zu vermeiden.
 (2) Der Dienstgeber hat geeignete Maßnahmen zu treffen, die zur Brandbekämpfung und Evakuierung der Bediensteten erforderlich sind.
 (3) Es müssen ausreichende und geeignete Feuerlöscheinrichtungen und erforderlichenfalls Brandmelder und Alarmanlagen vorhanden sein. Die Feuerlöscheinrichtungen müssen gut sichtbar und dauerhaft gekennzeichnet sein.
-(4) Eine ausreichende Anzahl von Bediensteten muß mit der Handhabung der Feuerlöscheinrichtungen vertraut sein.
-(5) (Anm.: tritt mit Inkrafttreten einer Verordnung, die die Bestellung von Personen für die Brandbekämpfung und Evakuierung und die Brandschutzgruppe regelt, in Kraft)
+(4) Der Dienstgeber hat erforderlichenfalls Personen zu bestellen, die für die Brandbekämpfung und Evakuierung der Bediensteten zuständig sind. Eine ausreichende Anzahl von Bediensteten muß mit der Handhabung der Feuerlöscheinrichtungen vertraut sein.
+(5) Wenn es wegen der besonderen Verhältnisse für einen wirksamen Schutz der Bediensteten erforderlich ist, hat der Leiter der Zentralstelle die Aufstellung einer besonders ausgebildeten und entsprechend ausgerüsteten Brandschutzgruppe vorzuschreiben.
 (6) Der Dienstgeber hat geeignete Vorkehrungen zu treffen, um Explosionen zu verhindern und die Folgen einer Explosion zu begrenzen.
 (7) Arbeitsstätten müssen erforderlichenfalls mit Blitzschutzanlagen versehen sein.
 (8) Bei Vorkehrungen und Maßnahmen gemäß den Abs. 1 bis 7 sind die Art der Arbeitsvorgänge und Arbeitsverfahren, die Art und Menge der vorhandenen Arbeitsstoffe, die vorhandenen Einrichtungen und Arbeitsmittel, die Lage, Abmessungen und Nutzung der Arbeitsstätte sowie die höchstmögliche Anzahl der anwesenden Personen zu berücksichtigen.
@@ -369,14 +369,16 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 (9) Den Bediensteten ist Trinkwasser oder ein anderes gesundheitlich einwandfreies, alkoholfreies Getränk zur Verfügung zu stellen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40035406","since":"1999-06-01"} -->
+<!-- {"label":"§ 28","id":"NOR12117062","since":"2002-10-01"} -->
 
 **Sozialeinrichtungen in Arbeitsstätten**
 § 28. (1) Den Bediensteten sind für den Aufenthalt während der Arbeitspausen geeignete Aufenthaltsräume zur Verfügung zu stellen, wenn
 - 1. Sicherheits- oder Gesundheitsgründe dies erfordern, insbesondere wegen der Art der ausgeübten Tätigkeit, der Verwendung gefährlicher Arbeitsstoffe, der Lärmeinwirkung, Erschütterungen oder sonstigen gesundheitsgefährdenden Einwirkungen sowie bei längerdauernden Arbeiten im Freien, oder
 - 2. in einer Arbeitsstätte regelmäßig gleichzeitig mehr als zwölf Bedienstete anwesend sind.
 (2) Den Bediensteten sind in den Aufenthaltsräumen, wenn solche nicht bestehen, an sonstigen geeigneten Plätzen, Sitzgelegenheiten mit Rückenlehne und Tische in ausreichender Anzahl zur Einnahme der Mahlzeiten sowie Einrichtungen zum Wärmen und zum Kühlen von mitgebrachten Speisen und Getränken zur Verfügung zu stellen.
-(3) (Anm.: tritt mit Inkrafttreten einer Verordnung nach diesem BG, die die Bereitschaft regelt, in Kraft)
+(3) Für jene Bediensteten, in deren Dienstzeit regelmäßig und in erheblichem Umfang Zeiten der Bereitschaft fallen, sind geeignete Bereitschaftsräume zur Verfügung zu stellen, wenn
+- 1. sie sich während der Zeiten der Bereitschaft nicht in Aufenthaltsräumen oder anderen geeigneten Räumen aufhalten dürfen und
+- 2. Gesundheits- oder Sicherheitsgründe die Einrichtung von Bereitschaftsräumen erfordern.
 (4) Aufenthaltsräume und Bereitschaftsräume müssen leicht erreichbar sein.
 (5) Aufenthaltsräume und Bereitschaftsräume müssen entsprechend ihrer Zweckbestimmung und der Anzahl der Bediensteten bemessen und ausgestattet sein, den hygienischen Anforderungen entsprechen, angemessene raumklimatische Verhältnisse aufweisen, ausreichend be- und entlüftet, belichtet oder beleuchtet und gegen Lärm, Erschütterungen und sonstige gesundheitsgefährdende Einwirkungen geschützt sein.
 (6) Der Verpflichtung, Aufenthaltsräume zur Verfügung zu stellen, kann auch in der Weise entsprochen werden, daß mehrere Dienststellen gemeinsam oder der Bund zusammen mit anderen Arbeitgebern für ihre Bediensteten (Arbeitnehmer) Aufenthaltsräume zur Verfügung stellen. In diesem Fall müssen die Aufenthaltsräume hinsichtlich ihrer Lage, ihrer Anzahl, ihrer Bemessung und ihrer Ausstattung den Anforderungen nach den Abs. 1, 2, 4 und 5 unter Zugrundelegung der Gesamtzahl aller Bediensteten (Arbeitnehmer) entsprechen.
