@@ -1485,9 +1485,21 @@ Sonderausbildung
 (4) Bei erfolglosem Ablauf dieser Frist ist der Vertragsbedienstete wieder jener Verwendung zuzuweisen, die er vor der Betrauung innehatte. Ist er im Zusammenhang mit der Betrauung in eine höhere Entlohnungsgruppe überstellt worden, so ist er bei erfolglosem Ablauf der Frist in jene Entlohnungsgruppe zu überstellen, der er vor der seinerzeitigen Überstellung angehört hat. Die angeführten Maßnahmen bedürfen nicht der Zustimmung des Vertragsbediensteten. Der Vertragsbedienstete ist danach so zu behandeln, als wäre die seinerzeitige Betrauung (Überstellung) unterblieben.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12105587","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+<!-- {"label":"§ 76","id":"NOR12106651","since":"1992-12-31","amended_by":"BGBl. Nr. 873/1992"} -->
 
-§ 76. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur ein Bundesministerium betreffen, dieses Bundesministerium betraut.
+Inkrafttreten von Änderungen dieses Bundesgesetzes
+§ 76. Es treten in Kraft:
+- 1. § 41 Abs. 5 bis 12, § 44a Abs. 1 und § 73c in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. September 1992,
+- 2. § 44a Abs. 5 in der Fassung des Art. III Z 19 des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. September 1992,
+- 3. § 1 Abs. 3 lit. k und l, § 2c Abs. 2, § 6a Abs. 1, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 28 Abs. 2, die §§ 29d und 29e samt Überschriften, § 41 Abs. 1, § 44, § 44a Abs. 2, 3, 4, 6, 7, 8 und 9, § 44b, § 44c Abs. 1, § 47 Abs. 2, § 47a, § 54 Abs. 1, § 61 Abs. 1, § 68a samt Überschrift, § 70 Abs. 1 bis 3 und § 73b Abs. 1, 5 und 6 in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. Jänner 1993,
+- 4. § 44a Abs. 5 in der Fassung des Art. III Z 20 des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. Jänner 1993,
+- 5. § 40 Abs. 3 bis 5, § 43 Abs. 2, § 50 Abs. 2 und § 71 samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. Februar 1993.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR12106652","since":"1992-12-31","amended_by":"BGBl. Nr. 873/1992"} -->
+
+Vollziehung
+§ 77. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
