@@ -2918,6 +2918,12 @@ Kinderheilkunde, Gynäkologie und Geburtshilfe, Geriatrische Pflege, Haut- und G
 (6) Dem im Abs. 1 angeführten Vertragsbediensteten gebührt ferner die Vergütung nach § 63.
 (7) Ist das jeweilige Monatsentgelt (einschließlich der im Abs. 5 Z 1 angeführten Zulagen) des im Abs. 1 angeführten Vertragsbediensteten höher als das Monatsentgelt (einschließlich der im Abs. 5 Z 2 angeführten Zulagen), das einem Vertragsbediensteten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der vergleichbaren Entlohnungsgruppe des Entlohnungsschemas K zukommen würde, so vermindert sich die im Abs. 6 angeführte Vergütung um 116,7% des übersteigenden Betrages.
 
+## § 87a
+<!-- {"label":"§ 87a","id":"NOR40047771","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+
+**Vergütung für Kräfte für internationale Operationen**
+§ 87a. § 101a GehG ist auf Vertragsbedienstete, die gemäß § 61 Abs. 15 WG 2001 zu einer Unteroffiziersfunktion herangezogen werden, mit der Maßgabe anzuwenden, dass für die Vergütung § 101a Abs. 5 Z 1 zur Anwendung kommt.
+
 ## § 88
 <!-- {"label":"§ 88","id":"NOR12116864","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
 
