@@ -13,11 +13,11 @@ language_status: "official"
 # Reichshaftpflichtgesetz
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR12019844","since":"1943-09-01","amended_by":"dRGBl. I S 489/1943"} -->
+<!-- {"label":"§ 1a","id":"NOR40013092","since":"2000-12-02","amended_by":"BGBl. I Nr. 121/2000"} -->
 
-§. 1a
+**§. 1a**
 (1) Ist ein Unfall, der den Tod oder die Gesundheitsschädigung eines Menschen oder eine Sachbeschädigung zur Folge hat, auf die Wirkungen der Elektrizität oder des Gases zurückzuführen, die von einer Anlage zur Fortleitung oder Abgabe von Elektrizität oder Gas ausgehen, so ist der Inhaber der Anlage verpflichtet, den Schaden zu ersetzen. Das gleiche gilt, wenn der Schaden, ohne auf den Wirkungen der Elektrizität oder des Gases zu beruhen, auf das Vorhandensein einer solchen Anlage zurückzuführen ist, es sei denn, daß sich diese zur Zeit des Unfalls in ordnungsmäßigem Zustand befand. Ordnungsmäßig ist eine Anlage, solange sie den anerkannten Regeln der Technik entspricht und unversehrt ist.
-(2) Abs. 1 gilt nicht für Anlagen, die lediglich der Übertragung von Zeichen oder Lauten dienen.
+(2) Abs. 1 gilt nicht für Anlagen, die lediglich der Übertragung von Zeichen oder Lauten dienen, sowie für Anlagen, für die nach den Bestimmungen des Gaswirtschaftsgesetzes, BGBl. I Nr. 121/2000, eine Haftung des Inhabers bestimmt ist.
 (3) Die Ersatzpflicht nach Abs. 1 ist ausgeschlossen,
 - 1. wenn der Schaden innerhalb eines Gebäudes entstanden und auf eine darin befindliche Anlage (Abs. 1) zurückzuführen oder wenn er innerhalb eines im Besitz des Inhabers der Anlage stehenden befriedeten Grundstücks entstanden ist;
 - 2. wenn ein Energieverbrauchsgerät beschädigt oder durch ein solches Gerät ein Schaden verursacht worden ist;
