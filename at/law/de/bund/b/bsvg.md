@@ -4648,6 +4648,12 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 § 292. (1) Hat der Versicherungsträger von der Ermächtigung nach § 291 Gebrauch gemacht, so hat er der Dienststelle eines Landes, die eine der Einmalzahlung vergleichbare Leistung erbracht hat, die erbrachte Leistung bis zur Höhe des nach § 291 Abs. 1 vorgesehenen Betrages zu ersetzen, wenn dies die Dienststelle eines Landes beim Versicherungsträger unter Angabe der Höhe der erbrachten Leistung samt Namen und Versicherungsnummer des Leistungsbeziehers (der Leistungsbezieherin) bis längstens 1. April 2004 geltend macht.
 (2) Der Versicherungsträger hat die Beträge, die er zur Befriedigung des Ersatzanspruches nach Abs. 1 aufgewendet hat, von der Einmalzahlung nach § 291 abzuziehen. Die Zustimmung des Leistungsbeziehers (der Leistungsbezieherin) ist hiefür nicht erforderlich.
 
+## § 293
+<!-- {"label":"§ 293","id":"NOR40053820","since":"2004-07-15","amended_by":"BGBl. I Nr. 78/2004"} -->
+
+**Schlussbestimmung zu Art. 3 des 2. Sozialversicherungs-Änderungsgesetzes 2004, BGBl. I Nr. 78**
+§ 293. § 136 Abs. 2 bis 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2004 tritt mit 1. Juli 2004 in Kraft und ist auf Versicherungsfälle des Todes anzuwenden, die nach dem 1. Juni 2004 eingetreten sind.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
