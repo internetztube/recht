@@ -261,17 +261,16 @@ Schilling
 § 22. Für die Vorrückung und für den Vorrückungsstichtag sind, soweit in diesem Bundesgesetz nicht anders bestimmt ist, die für die Vertragsbediensteten des Bundes geltenden gesetzlichen Bestimmungen anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12102093","since":"1986-06-12"} -->
+<!-- {"label":"§ 23","id":"NOR12109543","since":"1994-07-01"} -->
 
-Überstellung
+**Überstellung**
 § 23. (1) Überstellung ist die Einreihung eines Bediensteten in eine andere Verwendungsgruppe.
 (2) Wird ein Bediensteter aus der Verwendungsgruppe D in die Verwendungsgruppe C oder B oder aus der Verwendungsgruppe C in die Verwendungsgruppe B überstellt, so ändern sich seine Gehaltsstufe und sein Vorrückungstermin nicht.
-(3) Wird ein Bediensteter aus der Verwendungsgruppe D, C oder B in die Verwendungsgruppe A überstellt, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in seiner bisherigen Verwendungsgruppe maßgebend war, in dem vier Jahre übersteigenden Ausmaß als Bediensteter der bisherigen Verwendungsgruppe zurückgelegt hätte. An die Stelle des Zeitraumes von vier Jahren tritt ein solcher von sechs Jahren, wenn der Bedienstete nicht die Vollendung einer Hochschulbildung im Sinne der Ernennungserfordernisse für Bundesbeamte der Verwendungsgruppe A aufweist.
+(3) Wird ein Bediensteter aus der Verwendungsgruppe D, C oder B in die Verwendungsgruppe A überstellt, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in seiner bisherigen Verwendungsgruppe maßgebend war, in dem vier Jahre übersteigenden Ausmaß als Bediensteter der neuen Verwendungsgruppe zurückgelegt hätte. An die Stelle des Zeitraumes von vier Jahren tritt ein solcher von sechs Jahren, wenn der Bedienstete nicht die Vollendung einer Hochschulbildung im Sinne der Ernennungserfordernisse für Bundesbeamte der Verwendungsgruppe A aufweist.
 (4) Erfüllt ein Bediensteter das im Abs. 3 angeführte Erfordernis des abgeschlossenen Hochschulstudiums erst nach der Überstellung in die Verwendungsgruppe A, so sind seine Gehaltsstufe und sein Vorrückungstermin mit Wirkung vom Tag der Erfüllung dieses Erfordernisses entsprechend dem Abs. 3 neu festzusetzen.
 (5) Wird ein Bediensteter in eine niedrigere Verwendungsgruppe überstellt, so gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für die Vorrückung in der bisherigen Verwendungsgruppe maßgebend war, als Bediensteter der neuen Verwendungsgruppe zurückgelegt hätte.
 (6) Ist ein Bediensteter in eine höhere Verwendungsgruppe überstellt worden und wird er nachher in eine niedrigere Verwendungsgruppe überstellt, so ist er so zu behandeln, als ob er bis zur Überstellung in die niedrigere Verwendungsgruppe in der Verwendungsgruppe geblieben wäre, aus der er in die höhere Verwendungsgruppe überstellt worden ist.
 (7) Ist das jeweilige Gehalt in der neuen Verwendungsgruppe niedriger als das Gehalt, das dem Bediensteten jeweils in seiner bisherigen Verwendungsgruppe zukommen würde, so gebührt dem Bediensteten eine Ergänzungszulage auf dieses Gehalt. Ist jedoch das Gehalt, das der Bedienstete bei einer Überstellung in eine niedrigere Verwendungsgruppe erhält, niedriger als das bisherige Gehalt, so gebührt dem Bediensteten abweichend vom ersten Satz eine nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende Ergänzungszulage auf das bisherige Gehalt.
-(BGBl. Nr. 384/1977, Art. I Z 2)
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12108348","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
@@ -553,13 +552,13 @@ Ansprüche bei Dienstverhinderung
 (11) Dienstzeiten in Dienstverhältnissen zu einer Gebietskörperschaft sind, wenn zwischen der Beendigung eines solchen Dienstverhältnisses und der Aufnahme jeweils nicht mehr als sechs Wochen verstrichen sind und das jeweilige Dienstverhältnis durch Kündigung seitens des Dienstgebers oder durch Zeitablauf aufgelöst wurde, der Dauer des Dienstverhältnisses im Sinne der Abs. 1 und 7 zuzurechnen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12102111","since":"1986-06-12"} -->
+<!-- {"label":"§ 41","id":"NOR12109798","since":"1994-07-01"} -->
 
-Dienstbefreiung aus Anlaß eines Kurgebrauches
+**Dienstbefreiung aus Anlaß eines Kurgebrauches**
 § 41. (1) Dem Bediensteten ist, sofern nicht zwingende dienstliche Gründe entgegenstehen, auf Antrag für die Dauer eines Kuraufenthaltes Dienstbefreiung zu gewähren, wenn
-- 1. ein Sozialversicherungsträger oder ein Landesinvalidenamt die Kosten der Kur trägt oder einen Kurkostenbeitrag leistet und
-- 2. die Kur in der Benützung einer Mineralquelle oder eines Moorbades oder im Aufenthalt in einem vorgeschriebenen Klima oder in der therapeutischen Anwendung von kaltem Wasser (sogenannte „Kneipp-Kur'') besteht und ärztlich überwacht wird.
-(2) Dem Bediensteten ist, sofern nicht zwingende dienstliche Gründe entgegenstehen, auf Antrag auch für die Dauer der Unterbringung in einem Genesungsheim Dienstbefreiung zu gewähren, wenn der Bedienstete zur völligen Herstellung der Gesundheit von einem Sozialversicherungsträger oder einem Landesinvalidenamt nach einem chirurgischen Eingriff oder nach einer schweren Erkrankung in ein Genesungsheim eingewiesen wird und die Kosten des Aufenthaltes im Genesungsheim vom Landesinvalidenamt oder vom Sozialversicherungsträger satzungsgemäß getragen werden.
+- 1. ein Sozialversicherungsträger oder ein Bundesamt für Soziales und Behindertenwesen die Kosten der Kur trägt oder einen Kurkostenbeitrag leistet und
+- 2. die Kur in der Benützung einer Mineralquelle oder eines Moorbades oder im Aufenthalt in einem vorgeschriebenen Klima oder in der therapeutischen Anwendung von kaltem Wasser (sogenannte „Kneipp-Kur“) besteht und ärztlich überwacht wird.
+(2) Dem Bediensteten ist, sofern nicht zwingende dienstliche Gründe entgegenstehen, auf Antrag auch für die Dauer der Unterbringung in einem Genesungsheim Dienstbefreiung zu gewähren, wenn der Bedienstete zur völligen Herstellung der Gesundheit von einem Sozialversicherungsträger oder einem Bundesamt für Soziales und Behindertenwesen nach einem chirurgischen Eingriff oder nach einer schweren Erkrankung in ein Genesungsheim eingewiesen wird und die Kosten des Aufenthaltes im Genesungsheim vom Bundesamt für Soziales und Behindertenwesen oder vom Sozialversicherungsträger satzungsgemäß getragen werden.
 (3) Eine Dienstbefreiung nach Abs. 1 und 2 gilt als eine durch Krankheit verursachte Abwesenheit vom Dienst.
 
 ## § 42
@@ -1043,7 +1042,7 @@ Ausmaß der Zuschüsse
 (4) Pensionsleistungen aus der gesetzlichen Pensionsversicherung auf Grund einer freiwilligen Höherversicherung bleiben bei der Berechnung der Zuschüsse nach Abs. 1 bis 3 außer Betracht.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12110704","since":"1993-07-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 76","id":"NOR12110705","since":"1994-07-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Vergleichsruhe(Versorgungs)genuß
 § 76. (1) Der Vergleichsruhegenuß (Vergleichsversorgungsgenuß) ist nach Maßgabe der Abs. 2 bis 6 nach den für die Bundesbeamten jeweils geltenden gesetzlichen Bestimmungen zu ermitteln. Für die Ermittlung der Haushaltszulage, der Zulage für die Waise und der Teuerungszulage gelten gleichfalls die für die Bundesbeamten des Ruhestandes und ihre Hinterbliebenen jeweils geltenden gesetzlichen Bestimmungen.
