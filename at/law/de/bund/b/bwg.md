@@ -540,7 +540,7 @@ Bei Zinssatzverträgen kann entweder die Ursprungs- oder die Restlaufzeit gewäh
 - 5. die Liste, die Klassifizierung und die Bewertung der außerbilanzmäßigen Geschäfte (Anlage 1) sowie der besonderen außerbilanzmäßigen Finanzgeschäfte (Anlage 2); der Bundesminister für Finanzen wird die Europäische Kommission unterrichten, wenn in Anlage 1 ein neues außerbilanzmäßiges Geschäft aufgenommen wird.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12052391","since":"1994-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR12055182","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **Eigenmittel**
 § 23. (1) Folgende Bestandteile sind den Eigenmitteln zuzurechnen:
@@ -613,7 +613,7 @@ Neubewertungsreserven können nur berücksichtigt werden, wenn in die Berechnung
 - 6. der Haftsummenzuschlag ist bis zu 25 vH des Kernkapitals anrechenbar;
 - 7. die Summe der Beträge gemäß Abs. 13 Z 3 und 4 wird von der Summe der Eigenmittel abgezogen.
 (15) Aktien, Stammanteile, Partizipations- und Ergänzungskapital sowie nachrangiges Kapital aus eigener Emission sind im Anhang gesondert auszuweisen; dies gilt auch für Anteile und sonstige Eigenmittel, die von einer herrschenden Gesellschaft begeben wurden.
-(16) Eigenes Partizipationskapital, Partizipationskapital in einem abhängigen Unternehmen und solches einer herrschenden Gesellschaft darf 10 vH des ausgegebenen Partizipationskapitals nicht übersteigen. Die in §§ 65 und 66 AktG für den Erwerb eigener Aktien und von Aktien einer herrschenden Gesellschaft geltenden Regelungen sind anzuwenden. Ergänzungskapital und nachrangiges Kapital aus eigener Emission zuzüglich Ergänzungskapital und nachrangiges Kapital einer herrschenden Gesellschaft darf jeweils 10 vH des vom Kreditinstitut begebenen Ergänzungskapitals und nachrangigen Kapitals nicht überschreiten.
+(16) Eigenes Partizipationskapital, Partizipationskapital in einem abhängigen Unternehmen und solches einer herrschenden Gesellschaft darf 10 vH des ausgegebenen Partizipationskapitals nicht übersteigen. Die §§ 65 bis 66a AktG über den Erwerb, die Veräußerung, die Einziehung, die Inpfandnahme eigener Aktien, den Erwerb eigener Aktien durch Dritte und die Finanzierung des Erwerbs von Aktien der Gesellschaft sind anzuwenden. Ergänzungskapital und nachrangiges Kapital aus eigener Emission zuzüglich Ergänzungskapital und nachrangiges Kapital einer herrschenden Gesellschaft darf jeweils 10 vH des vom Kreditinstitut begebenen Ergänzungskapitals und nachrangigen Kapitals nicht überschreiten.
 (17) Ergänzungskapital und nachrangiges Kapital dürfen nicht als sicherungspflichtige Einlagen gemäß § 93 entgegengenommen werden.
 
 ## § 24
@@ -1026,11 +1026,11 @@ so haben die Kredit- und Finanzinstitute die Behörde (§ 6 SPG) hievon unverzü
 (7) Bei Kreditinstitutsgruppen hat die interne Revision des übergeordneten Kreditinstitutes die Aufgaben der internen Konzernrevision wahrzunehmen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12052411","since":"1994-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR12055183","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **XII. Rechnungslegung**
 **Allgemeine Bestimmungen**
-§ 43. (1) Die Geschäftsleiter haben für die Gesetzmäßigkeit der Jahresabschlüsse und Konzernabschlüsse sowie der Lageberichte und Konzernlageberichte der Kreditinstitute zu sorgen. Auf die Jahresabschlüsse, die Konzernabschlüsse, die Lageberichte und die Konzernlageberichte sowie deren Prüfung und Offenlegung sind die Bestimmungen des dritten Buches des HGB mit Ausnahme der §§ 204 Abs. 3 letzter Satz, 207 Abs. 2 letzter Satz, 223 Abs. 6, 224, 226 Abs. 5, 227, 231, 232 Abs. 5, 237 Z 1, 3, 4 und 9, 242, 246, 248, 249 Abs. 1, 266 Z 1 und 3, 271, 277 Abs. 1 vierter Satz, 278 und 279 zweiter Halbsatz anzuwenden.
+§ 43. (1) Die Geschäftsleiter haben für die Gesetzmäßigkeit der Jahresabschlüsse und Konzernabschlüsse sowie der Lageberichte und Konzernlageberichte der Kreditinstitute zu sorgen. Auf die Jahresabschlüsse, die Konzernabschlüsse, die Lageberichte und die Konzernlageberichte sowie deren Prüfung und Offenlegung sind die Bestimmungen des dritten Buches des HGB mit Ausnahme der §§ 207 Abs. 2 letzter Satz, 223 Abs. 6, 224, 226 Abs. 5, 227, 231, 232 Abs. 5, 237 Z 1, 3, 4 und 9, 242, 246, 248, 249 Abs. 1, 266 Z 1 und 3, 271, 278, 279 und 280a anzuwenden.
 (2) Die Bilanzen sowie die Gewinn- und Verlustrechnungen aller Kreditinstitute mit Ausnahme der Bausparkassen sind entsprechend der Gliederung der in der Anlage enthaltenen Formblätter aufzustellen. Der Konzernabschluß ist gleichfalls entsprechend der Gliederung dieser Formblätter zu erstellen. Die Jahres- und Konzernabschlüsse sind so rechtzeitig aufzustellen, daß die Vorlagefrist des § 44 Abs. 1 eingehalten wird. Eine weitergehende Gliederung der Formblätter ist nur dort zulässig, wo es zur Vermeidung von Unklarheiten erforderlich ist oder wo andere Rechtsvorschriften dies vorsehen. Der Bundesminister für Finanzen kann durch Verordnung die Formblätter ändern, sofern geänderte Rechnungslegungsvorschriften dies erfordern.
 (3) Kreditinstitute in österreichischen Zollausschlußgebieten haben abweichend von § 193 Abs. 4 HGB den Jahresabschluß in Deutscher Mark zu erstellen.
 
@@ -1193,20 +1193,20 @@ so haben die Kredit- und Finanzinstitute die Behörde (§ 6 SPG) hievon unverzü
 § 61. Bankprüfer sind die zum Abschlußprüfer bestellten beeideten Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften und die Prüfungsorgane (Revisoren, Prüfungsstelle des Sparkassen-Prüfungsverbandes) gesetzlich zuständiger Prüfungseinrichtungen. Die genossenschaftlichen Prüfungsverbände und die Prüfungsstelle des Sparkassen-Prüfungsverbandes haben darüber hinaus in Verbindung mit der Einlagensicherungseinrichtung gemäß § 93 Aufgaben im Rahmen eines Früherkennungssystems bei den ihnen angeschlossenen Kreditinstituten wahrzunehmen. Zu Bankprüfern dürfen Personen, bei denen Ausschließungsgründe vorliegen, nicht bestellt werden.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12052430","since":"1994-01-01"} -->
+<!-- {"label":"§ 62","id":"NOR12055184","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 § 62. Als Ausschließungsgründe sind Umstände anzusehen, die die ordnungsgemäße Prüfung nicht wahrscheinlich erscheinen lassen.
 Ausschließungsgründe liegen insbesondere vor, wenn:
 - 1. Dem Bankprüfer die erforderliche Sachkenntnis und Erfahrung im Bankwesen fehlt;
 - 2. die Haftung für die Revisoren einer genossenschaftlichen Prüfungseinrichtung oder für beeidete Wirtschaftsprüfer oder Wirtschaftsprüfungsgesellschaften nicht durch Beiträge der Mitglieder oder durch Versicherungen angemessen abgedeckt ist;
 - 3. der Bankprüfer Anteile an dem zu prüfenden Kreditinstitut besitzt, die den zwanzigsten Teil des Nennkapitals oder den Nennbetrag von einer Million erreichen;
-- 4. der Bankprüfer in den letzten fünf Jahren jeweils mindestens 30 vH der Gesamteinnahmen aus seiner beruflichen Tätigkeit aus der Prüfung und Beratung des zu prüfenden Kreditinstitutes und von Unternehmen, an denen das zu prüfende Kreditinstitut mindestens 25 vH der Anteile besitzt, bezogen hat und dies auch im laufenden Geschäftsjahr zu erwarten ist;
+- 4. der Bankprüfer in den letzten fünf Jahren jeweils mindestens 30 vH der Gesamteinnahmen aus seiner beruflichen Tätigkeit aus der Prüfung und Beratung des zu prüfenden Kreditinstitutes und von Unternehmen, an denen das zu prüfende Kreditinstitut mindestens 20 vH der Anteile besitzt, bezogen hat und dies auch im laufenden Geschäftsjahr zu erwarten ist;
 - 5. seine wirtschaftliche Unabhängigkeit von dem zu prüfenden Kreditinstitut insbesondere deshalb nicht gewährleistet ist, weil dieses zu seiner Finanzierung durch Kapitalbeteiligung oder Kreditgewährung wesentlich beiträgt;
 - 6. die personelle Unabhängigkeit des Bankprüfers von dem zu prüfenden Kreditinstitut insbesondere deshalb nicht gewährleistet ist, weil er eine andere Tätigkeit als die Beratung für das prüfende Kreditinstitut ausübt oder bei der Erfassung von Geschäftsfällen im Rechnungswesen oder bei der Erstellung von Abschlüssen in Belangen mitwirkt, die er selbst prüfen soll;
 - 7. der genossenschaftliche Prüfungsverband, der die Bankprüfer bestellt, selbst Bankgeschäfte betreibt (gemischter Verband), es sei denn, daß die Prüfungsorgane (Revisoren) und die Prüfungseinrichtungen unabhängig und weisungsfrei von der Geschäftsleitung des Kreditinstitutes sind;
 - 8. der Bankprüfer gesetzlicher Vertreter oder Mitglied des Aufsichtsrates oder Arbeitnehmer des zu prüfenden Kreditinstitutes ist oder in den letzten drei Jahren vor seiner Bestellung war;
-- 9. der Bankprüfer gesetzlicher Vertreter oder Mitglied des Aufsichtsrates einer juristischen Person, Gesellschafter einer Personengesellschaft oder Inhaber eines Unternehmens ist, sofern die juristische Person, die Personengesellschaft oder das Einzelunternehmen mit dem zu prüfenden Kreditinstitut verbunden ist oder von diesem mindestens 25 vH der Anteile besitzt;
-- 10. der Bankprüfer Arbeitnehmer eines Unternehmens ist, das mit dem zu prüfenden Kreditinstitut verbunden ist oder an diesem mindestens 25 vH der Anteile besitzt, oder Arbeitnehmer einer natürlichen Person ist, die am zu prüfenden Kreditinstitut mindestens 25 vH der Anteile besitzt;
+- 9. der Bankprüfer gesetzlicher Vertreter oder Mitglied des Aufsichtsrates einer juristischen Person, Gesellschafter einer Personengesellschaft oder Inhaber eines Unternehmens ist, sofern die juristische Person, die Personengesellschaft oder das Einzelunternehmen mit dem zu prüfenden Kreditinstitut verbunden ist und mit diesen mindestens 20 vH der Anteile besitzt;
+- 10. der Bankprüfer Arbeitnehmer eines Unternehmens ist, das mit dem zu prüfenden Kreditinstitut verbunden ist oder an diesem mindestens 20 vH der Anteile besitzt oder Arbeitnehmer einer natürlichen Person ist, die am zu prüfenden Kreditinstitut mindestens 20 vH der Anteile besitzt;
 - 11. der Bankprüfer gesetzlicher Vertreter, Mitglied des Aufsichtsrates oder Gesellschafter einer juristischen oder natürlichen Person oder einer Personengesellschaft, Inhaber oder Arbeitnehmer eines Unternehmens ist, sofern die juristische oder natürliche Person, die Personengesellschaft oder einer ihrer Gesellschafter oder das Einzelunternehmen gemäß Z 6 nicht Bankprüfer des zu prüfenden Kreditinstitutes sein darf;
 - 12. der Bankprüfer bei der Prüfung eine Person beschäftigt, die gemäß Z 3 bis 6 und 8 bis 11 nicht Bankprüfer sein darf;
 - 13. der Bankprüfer seinen Beruf zusammen mit einer nach den Z 2 bis 12 ausgeschlossenen Person ausübt oder mit dieser gemeinsam die Voraussetzungen der Z 3 oder Z 4 erfüllt.
@@ -1544,7 +1544,7 @@ Für Fälle, bei denen diese Voraussetzungen zwischen dem Kreditinstitut und dem
 § 91. Auf öffentliche Bekanntmachungen sind die Vorschriften des § 117 Abs. 2 ZPO entsprechend anzuwenden.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12052461","since":"1994-01-01"} -->
+<!-- {"label":"§ 92","id":"NOR12055185","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
 
 **XVIII. Strukturbestimmungen**
 **Einbringung in Aktiengesellschaften**
@@ -1554,7 +1554,7 @@ Für Fälle, bei denen diese Voraussetzungen zwischen dem Kreditinstitut und dem
 - 1. in eine zu errichtende Aktiengesellschaft als deren alleiniger Aktionär;
 - 2. in eine Aktiengesellschaft, die Bankgeschäfte betreibt und dem selben Fachverband wie das einbringende Kreditinstitut angehört;
 - 3. in eine zu errichtende Aktiengesellschaft, in die mehrere Kreditinstitute, die demselben Fachverband angehören, gleichzeitig ihr Unternehmen oder den bankgeschäftlichen Teilbetrieb einbringen.
-(4) Die Einbringung bewirkt den Rechtsübergang im Wege der Gesamtrechtsnachfolge. Diese erfaßt die eingebrachten Betriebsteile und tritt mit der Eintragung der Aktiengesellschaft oder der Kapitalerhöhung in das Firmenbuch ein; die Gesamtrechtsnachfolge ist im Firmenbuch einzutragen. Weiters gilt für den Gläubigerschutz § 227 AktG.
+(4) Die Einbringung bewirkt den Rechtsübergang im Wege der Gesamtrechtsnachfolge. Diese erfaßt die eingebrachten Betriebsteile und tritt mit der Eintragung der Aktiengesellschaft oder der Kapitalerhöhung in das Firmenbuch ein; die Gesamtrechtsnachfolge ist im Firmenbuch einzutragen. Weiters gilt für den Gläubigerschutz § 226 AktG.
 (5) Der Beschluß über die Einbringung ist
 - 1. vom Vorstand und Sparkassenrat der einbringenden Sparkassen;
 - 2. vom Vorstand und Aufsichtsrat der Landes-Hypothekenbanken;
