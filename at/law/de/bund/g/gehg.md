@@ -2797,6 +2797,12 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 - 4. § 60 Abs. 3 in der Fassung des Art. 1 Z 36 des Bundesgesetzes BGBl. Nr. 873/1992 mit 1. Jänner 1993.
 (3) § 4 Abs. 9, § 12 Abs. 3, § 15 Abs. 2 und 2a, § 19, § 19a Abs. 2, § 19b Abs. 2, § 20a Abs. 2, § 20d Abs. 2, § 24 Abs. 2, § 55 Abs. 2, § 65 Abs. 2, § 71 Abs. 2, § 71a Abs. 1 und § 73b Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
 (4) § 22 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 tritt mit 1. Jänner 1994 in Kraft.
+(5) Es treten in Kraft:
+- 1. § 42 Abs. 1 in der Fassung des Art. II Z 7 des Bundesgesetzes BGBl. Nr. 518/1993, § 44 Abs. 2 Z 2 in der Fassung des Art. II Z 9 des Bundesgesetzes BGBl. Nr. 518/1993, § 44 Abs. 5 in der Fassung des Art. II Z 12 des Bundesgesetzes BGBl. Nr. 518/1993 mit 1. Jänner 1993,
+- 2. § 12 Abs. 2 und 6, § 13 Abs. 10, § 30a Abs. 6, § 44 Abs. 3 und § 45 samt Überschrift, § 82c Abs. 1, 2, 4 und 10, § 91 Abs. 2 und § 92 samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 518/1993 mit 1. Juli 1993,
+- 3. § 42 Abs. 1 in der Fassung des Art. II Z 8 des Bundesgesetzes BGBl. Nr. 518/1993, § 44 Abs. 2 in der Fassung des Art. II Z 10 des Bundesgesetzes BGBl. Nr. 518/1993 und § 44 Abs. 5 in der Fassung des Art. II Z 13 des Bundesgesetzes BGBl. Nr. 518/1993 mit 1. Juli 1993.
+(6) Die Aufhebung der §§ 85, 85a und 87, der Überschrift vor § 92a und des § 94a durch das Bundesgesetz BGBl. Nr. 518/1993 wird mit Ablauf des 30. Juni 1993 wirksam.
+(7) § 59a Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 519/1993 tritt mit 1. September 1993 in Kraft. § 93 tritt (mit Ausnahme der verbleibenden Überschrift) mit Ablauf des 31. August 1993 außer Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12107467","since":"1993-07-01"} -->
@@ -2886,95 +2892,9 @@ Die besoldungsrechtliche Stellung des Beamten, der sowohl am 31. März als auch 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161573","since":"1993-07-31"} -->
 
-Artikel III
-(Anm.: Zu den §§ 48, 55 und 56 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
-(1) Die Lehrer des Dienststandes der Verwendungsgruppe L 1 und die Universitäts(Hochschul)assistenten des Dienststandes werden mit Wirkung vom 1. Jänner 1984 wie folgt eingestuft:
-!-------------------------------------------------------------------!
-! besoldungsrechtliche Stellung, die !
-!-------------------------------------------------------------------!
-!bei Weitergelten der bisherigen ! auf Grund des geänderten § 55!
-!Regelung des § 55 Abs. 1 des Ge- ! Abs. 1 des Gehaltsgesetzes !
-!haltsgesetzes 1956 gebührt hätte ! 1956 gebührt !
-!-------------------------------------------------------------------!
-! Gehaltsstufe !
-!-------------------------------------------------------------------!
-! 1 ! 2 !
-! 2 ! 3 !
-! 3 ! 4 !
-! 4 ! 5 !
-! 5 ! 6 !
-! 6 ! 7 !
-! 7 ! 8 !
-! 8 ! 9 !
-! 9 ! 10 !
-! 10 ! 11 !
-!-------------------------------------------------------------------!
-!-------------------------------------------------------------------!
-! besoldungsrechtliche Stellung, die !
-!-------------------------------------------------------------------!
-!bei Weitergelten der bisherigen ! auf Grund des geänderten § 55!
-!Regelung des § 55 Abs. 1 des Ge- ! Abs. 1 des Gehaltsgesetzes !
-!haltsgesetzes 1956 gebührt hätte ! 1956 gebührt !
-!-------------------------------------------------------------------!
-! Gehaltsstufe !
-!-------------------------------------------------------------------!
-! 11 ! 12 !
-! 12 ! 13 !
-! 13 ! 14 !
-! 14 ! 15 !
-! 15 ! 16 !
-! 16 ! 17 !
-! 17 ! 18 1. und 2. Jahr !
-! 18 1. und 2. Jahr ! 18 3. und 4. Jahr !
-! 18 3. und 4. Jahr ! 18 mit Dienstalterszulage!
-! 18 mit Dienstalterszulage ! 18 mit Dienstalterszulage!
-!__________________________________!________________________________!
-(2) In den neuen Gehaltsstufen 2 bis 17 tritt durch die Maßnahme nach Abs. 1 keine Änderung des Vorrückungstermines in die nächsthöhere Gehaltsstufe ein. In der Gehaltsstufe 18 fällt die Dienstalterszulage um zwei Jahre vor dem Zeitpunkt an, zu dem sie nach der bisher geltenden Regelung - bezogen auf die für die Vorrückung in höhere Bezüge maßgebende Gesamtdienstzeit - angefallen wäre.
-(3) In der Zeit vom 1. Jänner bis zum 31. Dezember 1985
-gebührt Lehrern der Verwendungsgruppe L 1 und
-Universitäts(Hochschul)assistenten anstelle des im § 55 Abs. 1 des
-Gehaltsgesetzes 1956 vorgesehenen Gehaltes ein Gehalt in nachstehend
-angeführter Höhe:
----------------------------------------------------------------------
-in der
-Gehalts- Schilling
-stufe
----------------------------------------------------------------------
-2 14 820
-3 15 388
-4 15 956
-5 16 673
-6 17 744
-7 19 091
-8 20 440
-9 21 785
-10 23 135
-11 24 481
-12 25 828
-13 27 176
-14 28 523
-15 29 871
----------------------------------------------------------------------
-in der
-Gehalts- Schilling
-stufe
----------------------------------------------------------------------
-16 31 218
-17 32 817
-18 1. und 2. Jahr 34 733
-18 3. Jahr und später 35 500
-(4) In der Zeit vom 1. Jänner 1984 bis zum 31. Dezember 1985
-beträgt die Dienstalterszulage für Lehrer der Verwendungsgruppe L 1
-und für Universitäts(Hochschul)assistenten abweichend vom § 56
-Abs. 1 des Gehaltsgesetzes 1956
----------------------------------------------------------------------
-in der
-Gehalts- Schilling
-stufe
----------------------------------------------------------------------
-18 5. und 6. Jahr 1 725
-18 7. Jahr und später 2 875,5
-(5) In der Zeit vom 1. Jänner 1984 bis zum 31. Dezember 1985 ist der Bemessung der Dienstzulage nach § 48 Abs. 2 des Gehaltsgesetzes 1956 anstelle des Vorrückungsbetrages von der Gehaltsstufe 17 auf die Gehaltsstufe 18, der sich aus Abs. 3 ergibt, der Vorrückungsbetrag von der Gehaltsstufe 17 auf die Gehaltsstufe 18 zugrundezulegen, der sich gemäß § 55 Abs. 1 des Gehaltsgesetzes 1956 für die Lehrer der Verwendungsgruppe L 1 ergibt.
+**Artikel III**
+**(Anm.: zu Art. III, BGBl. Nr. 396/1975)**
+Artikel III der 28. Gehaltsgesetz-Novelle, BGBl. Nr. 396/1975, wird bezüglich des Art. II der 4. Schulorganisationsgesetz-Novelle mit 31. August 1993, bezüglich der Schulversuche „Ganztagsschule“ und „Tagesheimschule“ hinsichtlich der Vorschulstufe, der 1., 5. und 9. Schulstufe mit Ablauf des 31. August 1994, hinsichtlich der 2., 6. und 10. Schulstufe mit Ablauf des 31. August 1995, hinsichtlich der 3., 7. und 11. Schulstufe mit Ablauf des 31. August 1996 und hinsichtlich der 4., 8. und 12. Schulstufe mit Ablauf des 31. August 1997 aufgehoben.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161560","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
