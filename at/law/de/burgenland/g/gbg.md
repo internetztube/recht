@@ -269,6 +269,13 @@ Der Bürgermeister kann sich durch Erklärung zur Leistung eines Beitrages in ei
 **Verfahren**
 Über strittige Bezüge, Sitzungsgelder und Reisekosten hat der Gemeinderat mit Bescheid zu entscheiden.
 
+## § 30a
+<!-- {"label":"§ 30a","id":"LBG40003648","since":"2003-07-01","amended_by":"LGBl. Nr. 28/2003"} -->
+
+**§ 30a**
+**Verzicht auf Geldleistungen**
+Ein Verzicht auf Bezüge und Sitzungsgelder ist zulässig.
+
 ## § 31
 <!-- {"label":"§ 31","id":"LBG12007008","since":"1998-07-01"} -->
 
