@@ -901,7 +901,7 @@ l 2b 1 I 7 092
 l 3 I 6 756
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR12103574","since":"1989-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 44a","id":"NOR12104073","since":"1989-09-01","amended_by":"BGBl. Nr. 345/1989"} -->
 
 **Dienstzulagen und Erzieherzulage der Vertragslehrer des Entlohnungsschemas II L**
 §44a. (1) Den nachstehend angeführten Gruppen von Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L gebührt für jede Jahreswochenstunde eine Dienstzulage:
@@ -923,6 +923,12 @@ In der Entlohnungsgruppe l 3 erhöht sich diese Dienstzulage bei den in Abs.1 Z1
 (5) Vertragslehrern (Kindergärtnerinnen) der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die, ohne die im Abs.1 Z3, 4 oder 5 angeführten Befähigungen aufzuweisen, in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden, sowie Religionslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die an Hauptschulen, Sonderschulen oder Polytechnischen Lehrgängen verwendet werden, gebührt für jede Jahreswochenstunde eine Dienstzulage von 220,60S jährlich; sie erhöht sich bei den an Polytechnischen Lehrgängen verwendeten Vertragslehrern um 182,80S. Der erste Satz ist auf Vertragslehrer der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die die gemäß §43 Abs.2 auf Vertragslehrer der Entlohnungsgruppe l 2b 1 anzuwendenden Erfordernisse der Anlage 1 zum BDG1979 ausschließlich nach Z26.2 lit.b oder Z26.8 dieser Anlage erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 66,30S und die für die Verwendung an Polytechnischen Lehrgängen vorgesehene Erhöhung der Dienstzulage 54,80S beträgt; Abs.4 ist auf diese Lehrer nicht anzuwenden.
 (6) Vertragslehrern des Entlohnungsschemas II L an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt, wenn sie den Unterricht tatsächlich in beiden Sprachen zu erteilen haben, für die Dauer dieser Verwendung für jede Jahreswochenstunde eine Dienstzulage von 375,10S jährlich.
 (7) Vertragslehrern des Entlohnungsschemas II L im Sinne des §16a Z3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr.101/1959, mit Zusatzausbildung in Slowenisch gebührt, wenn Abs.6 auf sie nicht anzuwenden ist, für jede Jahreswochenstunde eine Dienstzulage von 79,90S jährlich.
+(8) Vertragslehrern des Entlohnungsschemas II L gebührt für die Dauer einer Verwendung als Klassenlehrer an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen eine Dienstzulage. Die Dienstzulage beträgt für jede Jahreswochenstunde der Verwendung als Klassenlehrer
+- 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z2 anzuwenden ist, 365,90S,
+- 2. an ungeteilten einklassigen Volksschulen (Sonderschulen) und an geteilten Klassen zweiklassiger Volksschulen (Sonderschulen) 555,30S,
+- 3. an geteilten einklassigen Volksschulen (Sonderschulen) 761,80 S
+jährlich.
+(9) Vertragslehrern des Entlohnungsschemas II L an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung für jede Jahreswochenstunde eine Dienstzulage von 643,80S jährlich.
 
 ## § 44b
 <!-- {"label":"§ 44b","id":"NOR12103575","since":"1989-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
@@ -968,12 +974,14 @@ Auszahlung der Jahresentlohnung und der Dienstzulagen
 (2) Abs. 1 gilt bei der Anwendung des § 8a Abs. 1 zweiter Satz für die Berechnung des monatlichen Teilbetrages der Dienstzulagen sinngemäß.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12103470","since":"1988-09-01","amended_by":"BGBl. Nr. 289/1988"} -->
+<!-- {"label":"§ 45","id":"NOR12104075","since":"1989-09-01","amended_by":"BGBl. Nr. 345/1989"} -->
 
-Vergütung für Mehrdienstleistung der Vertragslehrer des
-Entlohnungsschemas I L
-§ 45. (1) Soweit Abs. 2 nicht anderes bestimmt, ist § 61 des Gehaltsgesetzes 1956 auf Vertragslehrer des Entlohnungsschemas I L sinngemäß anzuwenden.
-(2) Ein teilbeschäftigter Vertragslehrer des Entlohnungsschemas I L kann, wenn der Unterricht sonst nicht sichergestellt ist, in einem seine vertraglich bestimmte Lehrverpflichtung überschreitenden Ausmaß zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten oder seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden. Soweit dadurch eine volle Lehrverpflichtung nicht überschritten wird, ist auf die Vergütung § 61 Abs. 9 Z 2 des Gehaltsgesetzes 1956 sinngemäß anzuwenden.
+Vergütung für Mehrdienstleistung
+§ 45. (1) Soweit die folgenden Absätze nicht anderes bestimmen, ist
+§ 61 des Gehaltsgesetzes 1956 auf Vertragslehrer sinngemäß
+anzuwenden.
+(2) Ein teilbeschäftigter Vertragslehrer des Entlohnungsschemas I L kann, wenn der Unterricht sonst nicht sichergestellt ist, in einem seine vertraglich bestimmte Lehrverpflichtung überschreitenden Ausmaß zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten oder seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden. Soweit dadurch eine volle Lehrverpflichtung nicht überschritten wird, ist auf die Vergütung § 61 Abs. 9 Z 2 des Gehaltsgesetzes 1956 in Verbindung mit § 61 Abs. 9 Z 1 des Gehaltsgesetzes 1956 sinngemäß anzuwenden.
+(3) Ein Vertragslehrer des Entlohnungsschemas II L kann unter den Voraussetzungen des Abs. 2 erster Satz zur Vertretung herangezogen werden. Für jede Stunde einer solchen Vertretung gebührt ihm 1,92 vH der für eine entsprechende Jahreswochenstunde gebührenden Jahresentlohnung. Für die Berechnung dieser Vergütung sind Teuerungszulagen und die Dienstzulagen gemäß § 44a der Jahresentlohnung zuzurechnen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12101047","since":"1985-01-01","amended_by":"BGBl. Nr. 549/1984"} -->
