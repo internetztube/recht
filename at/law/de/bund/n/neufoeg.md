@@ -61,11 +61,24 @@ language_status: "official"
 **Meldeverpflichtung**
 § 5. Wird der neugegründete Betrieb im Sinne des § 2 Z 5 erweitert, so entfällt nachträglich (rückwirkend) der Eintritt der Wirkungen des § 1. Der Betriebsinhaber ist verpflichtet, diesen Umstand allen vom Wegfall der Wirkungen betroffenen Behörden unverzüglich mitzuteilen.
 
-## § 6
-<!-- {"label":"§ 6","id":"NOR12057931","since":"1999-07-15"} -->
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40029950","since":"2002-04-27","amended_by":"BGBl. I Nr. 68/2002"} -->
 
-**Zeitlicher Anwendungsbereich**
-§ 6. Dieses Bundesgesetz ist auf Neugründungen von Betrieben anzuwenden, die nach dem 1. Mai 1999 und vor dem 1. Jänner 2003 erfolgen.
+**Betriebsübertragung**
+§ 5a. (1) Eine Betriebsübertragung liegt vor, wenn
+- 1. bloß ein Wechsel in der Person des die Betriebsführung beherrschenden Betriebsinhabers in Bezug auf einen bereits vorhandenen Betrieb (Teilbetrieb) durch eine entgeltliche oder unentgeltliche Übertragung des Betriebes (Teilbetrieb) erfolgt (§ 2 Z 4) und
+- 2. die nach der Übertragung die Betriebsführung beherrschende Person (Betriebsinhaber) sich bisher nicht in vergleichbarer Art beherrschend betrieblich betätigt hat.
+(2) Für Betriebsübertragungen gilt Folgendes:
+- 1. Die Bestimmungen des § 1 Z 1 und Z 3 bis 5 sowie der §§ 3, 4, 5 und 7 sind sinngemäß anzuwenden.
+- 2. Die Grunderwerbsteuer von steuerbaren Vorgängen, die mit einer Betriebsübertragung im Sinne der Z 1 und 2 in unmittelbarem Zusammenhang stehen, wird nicht erhoben, soweit der für die Berechnung der Steuer maßgebende Wert 75 000 Euro nicht übersteigt.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40029951","since":"2002-04-27","amended_by":"BGBl. I Nr. 68/2002"} -->
+
+Zeitlicher Anwendungsbereich
+§ 6. Dieses Bundesgesetz ist anzuwenden auf
+- 1. Neugründungen, die nach dem 1. Mai 1999 erfolgen;
+- 2. Betriebsübertragungen, die nach dem 31. Dezember 2001 erfolgen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12057932","since":"1999-07-15"} -->
