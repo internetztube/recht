@@ -281,11 +281,13 @@ Dienstverhinderung
 (3) Dienstwohnungen in Gebäuden, für die die Baubewilligung nach dem Inkrafttreten des Bundesgesetzes vom 23. Jänner 1957, BGBl. Nr. 27, das ist der 1. April 1957, erteilt wurden, oder Dienstwohnungen in Gebäuden, in denen nach diesem Zeitpunkt ein Hausbesorgerposten neu geschaffen wurde, haben aus mindestens einem Wohn- und einem Kochraum zu bestehen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40008282","since":"2000-07-01","amended_by":"BGBl. I Nr. 36/2000"} -->
+<!-- {"label":"§ 31","id":"NOR40009484","since":"2000-07-08","amended_by":"BGBl. I Nr. 44/2000"} -->
 
-Schlußbestimmungen
+**Schlußbestimmungen**
 § 31. (1) Dieses Bundesgesetz tritt am 1. Juli 1970 in Kraft.
 (1a) Die §§ 14b Abs. 1 und 17 Abs. 3, in der Fassung des BGBl. Nr. 833/1992, treten mit 1. Jänner 1993 in Kraft.
+(1b) § 14a in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Juli 2000 in Kraft.
+(1c) § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Jänner 2001 in Kraft und ist auf Arbeitsverhinderungen anzuwenden, die in nach dem 31. Dezember 2000 begonnenen Arbeitsjahren eingetreten sind.
 (2) Verordnungen zu diesem Bundesgesetz können vor dem im Abs. 1 bezeichneten Zeitpunkt erlassen werden; sie treten frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
 (3) Mit Inkrafttreten dieses Bundesgesetzes verlieren insbesondere ihre Wirksamkeit:
 - a) die Hausbesorgerordnung 1957, BGBl. Nr. 154,
