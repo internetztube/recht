@@ -140,10 +140,19 @@ sofern es sich um vollorganisierte mittlere Schulen handelt, auch bei einer Sch�
 - 3. 40 vH für die Einrichtung und Ausstattung der Übungsstätten, sofern diese eine auf eine Übungskindergartengruppe oder Übungshortgruppe bezogene räumliche und ausstattungsmäßige Einheit bilden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40021788","since":"2001-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40039058","since":"2003-02-01","amended_by":"BGBl. II Nr. 24/2003"} -->
 
 § 5. Für die nachstehenden Nebenleistungen an Pädagogischen Akademien, Berufspädagogischen Akademien und Pädagogischen Instituten gebührt eine monatliche Vergütung gemäß § 1 Abs. 1 erster Satz im nachstehenden Ausmaß:
-- 1. 100 vH je Studiengang für die Studienberatung.
+1. Für die Tätigkeit als Studienberater an Pädagogischen
+Akademien und Berufspädagogischen Akademien
+a) bei einer Studierendenzahl von 50 bis
+einschließlich 400 ............................. 150 vH,
+b) bei einer Studierendenzahl von 401 bis
+einschließlich 750 ............................. 300 vH,
+c) bei einer Studierendenzahl von 751 bis
+einschließlich 1 100 ........................... 400 vH,
+d) bei einer Studierendenzahl von mehr als 1 100 .. 500 vH,
+wobei ausschließlich Studierende der Erstausbildungen und der Aufbaustudien zu zählen sind.
 - 2. 100 vH je Akademie für die Verwaltung der Lehrmittelsammlung für
   - a) Sachunterricht,
   - b) Biologie,
