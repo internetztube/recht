@@ -43,6 +43,11 @@ Haftpflicht.
 § 6. (1) Ersatzansprüche nach § 1 verjähren in drei Jahren nach Ablauf des Tages, an dem der Schaden dem Geschädigten bekanntgeworden ist, keinesfalls aber vor einem Jahr nach Rechtskraft einer rechtsverletzenden Entscheidung oder Verfügung. Ist dem Geschädigten der Schaden nicht bekanntgeworden oder ist der Schaden aus einem Verbrechen entstanden, so verjährt der Ersatzanspruch erst nach zehn Jahren nach der Entstehung des Schadens. Die Verjährung wird durch die Aufforderung gemäß § 8 für die dort bestimmte Frist oder, wenn die Aufforderung innerhalb dieser Frist beantwortet wird, bis zur Zustellung dieser Antwort an den Geschädigten gehemmt.
 (2) Rückersatzansprüche nach § 3 verjähren in sechs Monaten nach Ablauf des Tages, an dem der Rechtsträger den Ersatzanspruch dem Geschädigten gegenüber anerkannt hat oder rechtskräftig zu Ersatz verurteilt worden ist.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR12003788","since":"1982-07-01","amended_by":"BGBl. Nr. 204/1982"} -->
+
+§ 7. Wenn österreichische Staatsangehörige in einem fremden Staat Ersatzansprüche im Sinne dieses Bundesgesetzes überhaupt nicht oder nicht unter den gleichen Bedingungen geltend machen können wie Angehörige des betreffenden Staates, und wenn ihren Interessen auch nicht in anderer Weise durch den betreffenden Staat Rechnung getragen wird, kann die Bundesregierung durch Verordnung festlegen, daß den Angehörigen des betreffenden Staates Ansprüche auf Grund dieses Bundesgesetzes nicht zustehen.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12003789","since":"1949-02-01"} -->
 
@@ -106,3 +111,10 @@ die Verordnung des Justizministers und des Finanzministers vom 6. Juni 1918, R. 
 <!-- {"label":"§ 17","id":"NOR12003798","since":"1949-02-01"} -->
 
 § 17. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12159997","since":"1982-07-01"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 204/1982, zu § 7, BGBl. Nr. 20/1949)**
+§ 7. des Amtshaftungsgesetzes in der Fassung dieses Bundesgesetzes findet auf Schäden, die vor dessen Inkrafttreten entstanden sind, keine Anwendung.
