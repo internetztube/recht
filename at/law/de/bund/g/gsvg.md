@@ -4422,6 +4422,15 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (2) Die §§ 14f Abs. 1 Z 1 bis 3, 27 Abs. 1 Z 1, 29 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 156/2004 treten mit 1. Jänner 2005 in Kraft und mit Ablauf des 31. Dezember 2008 außer Kraft. Mit Ablauf des 31. Dezember 2008 treten die genannten Bestimmungen in der am 31. Dezember 2004 in Geltung gestandenen Fassung wieder in Kraft.
 (3) § 92 Abs. 3 vierter und fünfter Satz treten mit Ablauf des 31. Dezember 2004 außer Kraft.
 
+## § 309
+<!-- {"label":"§ 309","id":"NOR40061384","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 179/2004**
+§ 309. (1) Die §§ 86 Abs. 1, 91 Abs. 2, 97 samt Überschrift, 160 Abs. 3, 182a und 190 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2004 treten mit 1. Jänner 2005 in Kraft.
+(2) § 288 Abs. 3 tritt mit Ablauf des 31. Dezember 2004 außer Kraft.
+(3) Mit Ablauf des 31. Dezember 2008 treten § 182a und die in § 269 Abs. 2 genannten Bestimmungen in der am 31. Dezember 2008 geltenden Fassung außer Kraft und in der am 31. Dezember 1996 in Geltung gestandenen Fassung – mit Ausnahme des § 182a – wieder in Kraft.
+(4) Die landesgesetzlichen Ausführungsbestimmungen zu den §§ 97 und 160 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 179/2004 sind innerhalb von sechs Monaten zu erlassen und rückwirkend mit 1. Jänner 2005 in Kraft zu setzen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
