@@ -20,14 +20,18 @@ language_status: "official"
 **§ 1**
 **Zielsetzung**
 (1) Aus der Verantwortung der Gesellschaft für die Familie fördert und schützt das Land Burgenland die Familie als Ausdruck und wesentliche Grundlage menschlicher Gemeinschaft.
-(2) Die Verantwortung von Familie und Gesellschaft füreinander soll gestärkt werden. Jene Bevölkerungsgruppen im Burgenland, die Sorgepflichten für unversorgte Kinder zu tragen haben, sollen bei der Pflege und Erziehung ihrer Kinder unterstützt und gefördert werden.
+(2) Die Verantwortung von Familie und Gesellschaft füreinander soll gestärkt werden. Jene Bevölkerungsgruppen im Burgenland, die Sorgepflichten für unversorgte Kinder zu tragen haben, sollen bei der Betreuung und Erziehung ihrer Kinder unterstützt und gefördert werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40002750","since":"2002-06-18","amended_by":"LGBl. Nr. 62/2002"} -->
 
 **§ 2**
 **Gegenstand**
-(1) Im Rahmen dieses Gesetzes werden vom Land nach Maßgabe der im jeweiligen Landeshaushalt zur Verfügung stehenden Mittel die Familien durch Gewährung eines Familienzuschusses gefördert.
+(1) Im Rahmen dieses Gesetzes werden vom Land nach Maßgabe der jeweiligen im Landeshaushalt zur Verfügung stehenden Mittel die Familien durch Gewährung eines/einer
+- 1. Familienbonus,
+- 2. Schulstarthilfe,
+- 3. Familienförderung bei Mehrlingsgeburten
+gefördert.
 (2) Auf die Gewährung von Förderungsmitteln im Sinne des Abs. 1 besteht kein Rechtsanspruch.
 
 ## § 3
@@ -57,7 +61,7 @@ Alle Amtshandlungen und schriftlichen Ausfertigungen in Angelegenheiten dieses G
 **§ 5**
 **Förderungsgrundsätze**
 (1) Förderungen sind nur auf Ansuchen zu gewähren. Sie sind in Form von schriftlichen Förderungszusagen zu erteilen.
-(2) Förderungen sind nur insoweit zu gewähren, als nicht von einer anderen Gebietskörperschaft, von einem Sozialversicherungsträger oder von einer sonstigen Körperschaft öffentlichen Rechts Leistungen für gleichartige Zwecke erbracht werden.
+(2) Förderungen sind nur insoweit zu gewähren, als nicht von einer anderen Gebietskörperschaft, von einem Sozialversicherungsträger, einer sonstigen Körperschaft öffentlichen Rechts oder einem Dienstleistungsunternehmen des öffentlichen Rechts Leistungen für gleichartige Zwecke erbracht werden.
 (3) Über die Förderung nach diesem Gesetz kann weder durch Abtretung, Anweisung oder Verpfändung, noch auf irgendeine andere Weise unter Lebenden verfügt werden. Die Förderung darf von Dritten nicht gepfändet und nicht in das pfändbare Einkommen eingerechnet werden.
 
 ## § 6
@@ -68,7 +72,7 @@ Alle Amtshandlungen und schriftlichen Ausfertigungen in Angelegenheiten dieses G
 Förderungen nach diesem Gesetz können gewährt werden:
 - 1. Personen, die in einer Ehe oder in einer Lebensgemeinschaft zusammenleben und mindestens ein unversorgtes Kind im gemeinsamen Haushalt versorgen, oder
 - 2. Personen, die als Alleinerzieher mindestens ein im gemeinsamen Haushalt lebendes unversorgtes Kind versorgen,
-sofern sie für das Kind Anspruch auf Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, zuletzt geändert durch das Gesetz, BGBl. Nr. 367/1991, haben.
+sofern sie für das Kind Anspruch auf Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, zuletzt geändert durch das Gesetz, BGBl. I Nr. 103/2001, haben.
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG40002753","since":"2002-06-18","amended_by":"LGBl. Nr. 62/2002"} -->
@@ -77,37 +81,58 @@ sofern sie für das Kind Anspruch auf Familienbeihilfe nach dem Familienlastenau
 **Besondere Bestimmungen über die Förderung**
 **§ 7**
 **Förderungsvoraussetzungen**
-(1) Ein Familienzuschuß darf nur gewährt werden, wenn
-- 1. das im gemeinsamen Haushalt lebende Kind die österreichische Staatsbürgerschaft besitzt und das dritte Lebensjahr noch nicht vollendet hat;
-- 2. die Förderungswerber und das im gemeinsamen Haushalt lebende Kind ihren ordentlichen Wohnsitz im Burgenland haben;
-- 3. die Förderungswerber den Zuschuß mit dem amtlichen Formblatt beantragen und die erforderlichen Unterlagen anschließen;
-- 4. das gewichtete Pro-Kopf-Einkommen die Einkommensgrenzen der Anlage nicht übersteigt;
-- 5. sich die Förderungswerber verpflichten den Familienzuschuß rückzuerstatten, wenn die Förderung durch unrichtige oder unvollständige Angaben oder Nachweise erwirkt worden ist.
+(1) Eine Förderung gemäß § 2 Abs. 1 Z 1 bis 3 darf nur gewährt werden, wenn
+- 1. das im gemeinsamen Haushalt lebende Kind die österreichische Staatsbürgerschaft besitzt;
+- 2. der/die Förderungswerber und das im gemeinsamen Haushalt lebende Kind ihren Hauptwohnsitz im Burgenland haben;
+- 3. bei einer Förderung gemäß § 2 Abs. 1 Z 1 das gewichtete Pro-Kopf-Einkommen die Einkommensgrenze der Anlage und bei einer Förderung gemäß § 2 Abs. 1 Z 2 das Familieneinkommen die im § 9 Abs. 5 bezifferten Einkommensobergrenzen nicht übersteigt;
+- 4. der/die Förderungswerber sich zur Rückerstattung der Förderung verpflichten, wenn diese durch unrichtige oder unvollständige Angaben oder Nachweise zu Unrecht erwirkt worden ist.
 (2) Angehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind österreichischen Staatsbürgern gleichgestellt.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40002755","since":"2002-06-18","amended_by":"LGBl. Nr. 62/2002"} -->
 
 **§ 8**
-**Familienzuschuß**
-(1) Der Familienzuschuß wird ab Antragstellung längstens auf die Dauer von zwölf aufeinanderfolgenden Monaten und bis zur Vollendung des 3. Lebensjahres gewährt. Er kann ab Antragstellung auch rückwirkend für drei Lebensmonate des Kindes gewährt werden, sofern die Förderungsvoraussetzungen für den gesamten Förderungszeitraum vorliegen.
-(2) Grundsätzlich wird der Familienzuschuß, der aus einer monatlichen finanziellen Zuwendung besteht, für jedes Kind im 3. Lebensjahr gewährt.
-(3) In jenen Fällen, in denen kein Anspruch auf Karenzurlaubsgeld besteht, kann der Familienzuschuß auch im 1. oder 2. Lebensjahr des Kindes beantragt werden.
-(4) Die Höhe des Familienzuschusses richtet sich nach dem gewichteten Pro-Kopf-Einkommen der Familie und wird nur gewährt, wenn dieses den Betrag von 600 Euro nicht übersteigt. Die Landesregierung wird ermächtigt, durch Verordnung eine Anpassung dieses Betrages vorzunehmen, der sich nach dem in der jeweils geltenden Fassung der aufgrund der §§ 292 g und 292 f Exekutionsordnung, RGBl. Nr. 79/1896, in der Fassung des Gesetzes BGBl. I Nr. 30/1998, erlassenen Verordnung enthaltenen niedrigsten monatlichen Nettolohn zu orientieren hat.
-(5) Der Familienzuschuß beträgt mindestens 57,50 Euro und höchstens 192 Euro. Die Höhe ist aus der Anlage zu diesem Gesetz zu entnehmen.
-Die Landesregierung hat diese Beträge im Falle einer Anpassung des Betrages nach Abs. 4 im Verordnungswege möglichst verhältnismäßig anzugleichen.
-(6) Das gewichtete Pro-Kopf-Einkommen der Familie ergibt sich aus dem anrechenbaren Familieneinkommen, geteilt durch den Gewichtungsfaktor.
-(7) Die Landesregierung wird ermächtigt, im Verordnungswege eine Anpassung der Beträge nach Abs. 4 und Abs. 5 im Hinblick auf die wirtschaftliche Entwicklung und die zur Verfügung stehenden Mittel vorzunehmen.
+**Familienbonus**
+(1) Der Familienbonus besteht in einer monatlichen finanziellen Zuwendung und wird ab Antragstellung für Kinder vom vollendeten zweiten bis zum vollendeten siebenten Lebensjahr, längstens bis zur Vollendung der ersten Schulstufe, auf die Dauer von höchstens zwölf aufeinanderfolgenden Monaten gewährt. Er kann ab Antragstellung auch rückwirkend für drei Lebensmonate des Kindes gewährt werden, sofern die Förderungsvoraussetzungen für den gesamten Förderungszeitraum vorliegen.
+(2) Die Höhe des Familienbonus richtet sich nach dem gewichteten Pro-Kopf-Einkommen der Familie und wird nur gewährt, wenn dieses den Betrag von 625 Euro nicht übersteigt. Die Landesregierung wird ermächtigt, durch Verordnung eine Anpassung dieses Betrages vorzunehmen, der sich nach dem in der jeweils geltenden Fassung der auf Grund der §§ 292g und 292f Exekutionsordnung, RGBl. Nr. 79/1896, in der Fassung des Gesetzes BGBl. I Nr. 30/1998, erlassenen Verordnung enthaltenen niedrigsten monatlichen Nettolohn zu orientieren hat.
+(3) Der Familienbonus beträgt mindestens 62 Euro und höchstens 206 Euro. Die Höhe ist aus der Anlage zu diesem Gesetz zu entnehmen. Die Landesregierung hat diese Beträge im Falle einer Anpassung des Betrages nach Abs. 2 im Verordnungswege möglichst verhältnismäßig anzugleichen.
+(4) Das gewichtete Pro-Kopf-Einkommen der Familie ergibt sich aus dem anrechenbaren Familieneinkommen, geteilt durch den Gewichtungsfaktor.
+(5) Die Landesregierung wird ermächtigt im Verordnungswege eine Anpassung der Beträge nach Abs. 2 und 3 im Hinblick auf die wirtschaftliche Entwicklung und die zur Verfügung stehenden Mittel vorzunehmen.
+
+## § 8a
+<!-- {"label":"§ 8a","id":"LBG40002754","since":"2002-06-18","amended_by":"LGBl. Nr. 62/2002"} -->
+
+**§ 8a**
+**Schulstarthilfe**
+(1) Jedem schulpflichtigen Kind der ersten Schulstufe wird nach Maßgabe des § 9 Abs. 5 als Beitrag zu dem damit verbundenen Aufwand ein einmaliger Förderungsbetrag in der Höhe von 100 Euro gewährt.
+(2) Die Auszahlung erfolgt einmalig über Antrag, wobei die Antragstellung bis spätestens 30. Juni des laufenden Schuljahres zu erfolgen hat.
+
+## § 8b
+<!-- {"label":"§ 8b","id":"LBG40002756","since":"2002-06-18","amended_by":"LGBl. Nr. 62/2002"} -->
+
+**§ 8b**
+**Familienförderung bei Mehrlingsgeburten**
+(1) Als Beitrag zu dem mit Mehrlingsgeburten verbundenen Mehraufwand wird ein einmaliger Förderungsbetrag gewährt. Dieser beträgt bei einer
+| Zwillingsgeburt | 700 Euro |
+| Drillingsgeburt | 1.000 Euro |
+| und erhöht sich für jedes weitere Mehrlingskind um | 300 Euro. |
+(2) Die Auszahlung erfolgt einmalig über Antrag und nachgewiesene Geburtsurkunden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG40002757","since":"2002-06-18","amended_by":"LGBl. Nr. 62/2002"} -->
 
 **§ 9**
 **Anrechenbares Familieneinkommen**
-(1) Als Einkommen unselbständig Erwerbstätiger und Pensions-, Renten-, Versorgungs- und Ruhegenußbezieher gilt das Einkommen gemäß § 2 Abs. 3 Z 4 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, zuletzt geändert durch das Gesetz, BGBl. Nr. 412/1991, abzüglich der Sozialversicherungsbeiträge und der Lohnsteuer. Dem Einkommen sind die Familienbeihilfen und die für besondere Verwendungszwecke bestimmten Zuwendungen und Beihilfen, die entweder zur Abdeckung des Mehraufwandes wegen körperlicher und geistiger Behinderung oder wegen Vorliegens von Hilflosigkeit und Pflegebedürftigkeit gewährt werden, nicht anzurechnen.
-(2) Als Einkommen gilt bei den Beziehern sonstiger Einkommen das gemäß § 2 Abs. 4 EStG 1988 zu ermittelnde Einkommen laut Einkommensteuerbescheid - abzüglich der ausgewiesenen Einkommensteuer - des der Antragstellung vorangegangenen Kalenderjahres.
+(1) Als Einkommen unselbständig Erwerbstätiger und Pensions-, Renten-, Versorgungs- und Ruhegenußbezieher gilt das Einkommen gemäß § 2 Abs. 3 Z 4 des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400, zuletzt geändert durch das Gesetz, BGBl. I Nr. 103/2001, abzüglich der Sozialversicherungsbeiträge und der Lohnsteuer. Dem Einkommen sind die Familienbeihilfen und die für besondere Verwendungszwecke bestimmten Zuwendungen und Beihilfen, die entweder zur Abdeckung des Mehraufwandes wegen körperlicher und geistiger Behinderung oder wegen Vorliegens von Hilflosigkeit und Pflegebedürftigkeit gewährt werden, nicht anzurechnen.
+(2) Als Einkommen gilt bei den Beziehern sonstiger Einkommen das gemäß § 2 Abs. 4 EStG 1988 zu ermittelnde Einkommen laut Einkommensteuerbescheid - abzüglich der ausgewiesenen Einkommensteuer
+- des der Antragstellung vorangegangenen Kalenderjahres.
 (3) Als Einkommen sind bei nicht buchführungspflichtigen Land- und Forstwirten 4,16 % des Einheitswertes monatlich, zuzüglich des Monatsanteils von außerlandwirtschaftlichen Einkommen, anzunehmen.
-(4) Bei der Ermittlung des Einkommens gemäß Abs. 1 bis 3 sind das Arbeitslosengeld, die Notstandshilfe, das Karenz- und Teilkarenzurlaubsgeld, Teilzeitbeihilfen, Unterhaltszahlungen, Zuschlag zur Geburtenbeihilfe gemäß §§ 35a bis 35f Familienlastenausgleichsgesetz 1967 sowie Pflegegeld für Pflegekinder einzubeziehen. Bei inzwischen eingetretener Einkommensverminderung ist unbeschadet des Abs. 2 das tatsächliche Einkommen zum Zeitpunkt der Antragstellung heranzuziehen.
+(4) Bei der Ermittlung des Einkommens gemäß Abs. 1 bis 3 sind das Arbeitslosengeld, die Notstandshilfe, das Kinderbetreuungsgeld, das Karenz- und Teilkarenz(urlaubs)geld, Teilzeitbeihilfen sowie das Pflegegeld für Pflegekinder einzubeziehen. Bei inzwischen eingetretener Einkommensminderung ist unbeschadet des Abs. 2 das tatsächliche Einkommen zum Zeitpunkt der Antragstellung heranzuziehen.
+(5) Für eine Förderung gemäß § 8a werden als Einkommensobergrenzen nachstehende Monatsnettoeinkommen festgelegt:
+für Förderungswerber gemäß § 6 Z 1 1.526 Euro
+für Förderungswerber gemäß § 6 Z 2 800 Euro.
+Ab dem zweiten Kind erhöhen sich die Einkommensobergrenzen je Kind um 200 Euro.
+(6) Die Landesregierung wird ermächtigt, im Verordnungswege unter Bedachtnahme auf die wirtschaftliche Entwicklung und die zur Verfügung stehenden Mittel eine Anpassung der Förderungsbeträge gemäß den §§ 8a und 8b sowie der zulässigen Einkommensobergrenzen gemäß § 9 Abs. 5 vorzunehmen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG12007306","since":"1999-06-29","amended_by":"LGBl. Nr. 36/1999"} -->
@@ -125,9 +150,9 @@ Der Gewichtungsfaktor wird durch das Zusammenzählen der Gewichtungseinheiten de
 
 **§ 11**
 **Anträge**
-(1) Der Antrag auf Gewährung eines Familienzuschusses ist unter Verwendung des dafür bestimmten Formblattes beim Amt der Bgld. Landesregierung einzubringen, wobei alle notwendigen Daten vollständig einzutragen bzw. die erforderlichen Unterlagen anzuschließen sind.
+(1) Anträge auf Gewährung von Förderungen gemäß § 2 Abs. 1 Z 1 bis 3 sind schriftlich unter Verwendung der dafür bestimmten Formblätter beim Amt der Landesregierung einzubringen, wobei die erforderlichen Daten vollständig einzutragen und die notwendigen Unterlagen anzuschließen sind. § 13 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 gilt sinngemäß.
 (2) Sind zur Beurteilung des Antrages weitere Angaben oder Nachweise erforderlich, so sind auch diese beizubringen.
-(3) Der Antragsteller ist schriftlich zu informieren, ob ihm ein Familienzuschuß gewährt wird oder nicht.
+(3) Die Ablehnung von Anträgen hat schriftlich und unter Bekanntgabe des Grundes zu erfolgen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG12004225","since":"1992-01-01"} -->
@@ -213,16 +238,11 @@ Die näheren Bestimmungen über die Geschäftsordnung des Familienbeirates, insb
 <!-- {"label":"Anl. 1","id":"LBG40002759","since":"2002-06-18","amended_by":"LGBl. Nr. 62/2002"} -->
 
 **Anlage zu § 8**
-**Familienzuschuss nach gewichtetem Pro-Kopf-Einkommen**
-| monatlicher Zuschuß | gewichtetes Pro-Kopf-Einkommen |
-| 196,60 Euro | 525,40 Euro |
-| 182,80 Euro | 537 Euro |
-| 169 Euro | 543,50 Euro |
-| 155,20 Euro | 549,40 Euro |
-| 141,40 Euro | 561,70 Euro |
-| 127,60 Euro | 567,50 Euro |
-| 113,80 Euro | 574,10 Euro |
-| 100 Euro | 586,40 Euro |
-| 86,50 Euro | 592,20 Euro |
-| 72,70 Euro | 598,10 Euro |
-| 58,90 Euro | 610,40 Euro |
+**Familienbonus nach gewichtetem Pro-Kopf-Einkommen in Euro**
+| monatlicher Bonus | gewichtetes Pro-Kopf-Einkommen |
+| 206 | 538 |
+| 177 | 556 |
+| 148 | 573 |
+| 119 | 591 |
+| 91 | 608 |
+| 62 | 625. |
