@@ -1012,7 +1012,8 @@ Schulgemeinschaftsausschuß
   - j) die Erlassung schulautonomer Lehrplanbestimmungen (§ 6 Abs. 1 und 3 lit. b des Schulorganisationsgesetzes und § 5 Abs. 1 und 3 Z 1 des Land- und forstwirtschaftlichen Bundesschulgesetzes),
   - k) die schulautonome Festlegung von Eröffnungs- und Teilungszahlen (§ 8a Abs. 2 des Schulorganisationsgesetzes und § 8a Abs. 2 des Land- und forstwirtschaftlichen Bundesschulgesetzes),
   - l) schulautonome Schulzeitregelungen (§ 2 Abs. 5 und 8 sowie § 3 Abs. 2 des Schulzeitgesetzes 1985),
-  - m) die schulautonome Festlegung von Reihungskriterien (§ 5 Abs. 4);
+  - m) die schulautonome Festlegung von Reihungskriterien (§ 5 Abs. 4),
+  - n) die Erstellung von Richtlinien über die Wiederverwendung von Schulbüchern (§ 14 Abs. 7);
 - 2. die Beratung insbesondere über
   - a) wichtige Fragen des Unterrichtes,
   - b) wichtige Fragen der Erziehung,
@@ -1024,7 +1025,7 @@ Schulgemeinschaftsausschuß
 (4) Die Vertreter der Lehrer sind von der Schulkonferenz aus dem Kreis der an der betreffenden Schule tätigen Lehrer innerhalb der ersten drei Monate eines jeden Schuljahres für die Zeit bis zur nächsten Wahl zu wählen. An lehrgangsmäßigen Berufsschulen sind die Lehrervertreter im September jedes Jahres zu wählen. Die Schulkonferenz kann beschließen, daß die Wahl der Vertreter der Lehrer für die Dauer von zwei Jahren erfolgt. Bei weniger als vier Lehrern (wobei der Schulleiter nicht mitzuzählen ist) an einer Schule ist keine Wahl durchzuführen; in diesem Fall gehören alle Lehrer dem Schulgemeinschaftsausschuß an. Gleichzeitig mit der Wahl der Vertreter der Lehrer sind drei Stellvertreter zu wählen. Die Wahl der Vertreter der Lehrer ist unter der Leitung des Schulleiters durchzuführen.
 (5) Die Vertreter der Schüler im Schulgemeinschaftsausschuß sind der Schulsprecher und seine zwei Stellvertreter (§ 59 Abs. 2 und 3). Die drei Stellvertreter werden gemäß § 59a Abs. 4 gewählt. Zu Stellvertretern sind jene Kandidaten gewählt, die die dritt- bis fünfthöchste Zahl an Wahlpunkten (unter Außerachtlassung der Zahl der Wahlpunkte des Schulsprechers) erhalten haben.
 (6) Die Vertreter der Erziehungsberechtigten sind von den Erziehungsberechtigten der Schüler der betreffenden Schule aus deren Kreis innerhalb der ersten drei Monate, an lehrgangsmäßigen Berufsschulen innerhalb der ersten drei Wochen eines jeden Lehrganges, eines jeden Schuljahres für die Zeit bis zur nächsten Wahl zu wählen. Gleichzeitig mit der Wahl der Vertreter der Erziehungsberechtigten sind drei Stellvertreter zu wählen. Besteht für die Schule ein Elternverein im Sinne des § 63, so sind die Vertreter der Erziehungsberechtigten jedoch von diesem zu entsenden; hiebei dürfen nur Erziehungsberechtigte von Kindern, die die betreffende Schule besuchen, entsendet werden.
-(7) Die Wahl der Vertreter der Lehrer, der Schüler (mit Ausnahme des Schulsprechers und des Vertreters der Klassensprecher) und der Erziehungsberechtigten ist nach den Grundsätzen der Verhältniswahl durchzuführen. Die Wahl ist geheim. Gewählt ist, wer die höchste Zahl an Wahlpunkten auf sich vereinigt. Bei gleicher Punktezahl entscheidet das Los. Ist die Wahl ungültig oder wurde nicht die erforderliche Zahl an Vertretern und Stellvertretern gewählt, obwohl Wählbare in genügender Zahl vorhanden sind, ist die Wahl unverzüglich zu wiederholen.
+(7) Die Wahl der Vertreter der Lehrer, der Schüler (mit Ausnahme des Schulsprechers und des Vertreters der Klassensprecher) und der Erziehungsberechtigten ist nach den Grundsätzen der Verhältniswahl durchzuführen. Die Wahl ist geheim. Gewählt ist, wer die höchste Zahl an Wahlpunkten auf sich vereinigt. Bei gleicher Punktezahl entscheidet das Los. Bei Ungültigkeit der Wahl ist diese unverzüglich zu wiederholen.
 (8) Der Schulleiter hat den Schulgemeinschaftsausschuß einzuberufen, wenn dies ein Drittel der Mitglieder des Schulgemeinschaftsausschusses unter gleichzeitiger Einbringung eines Antrages auf Behandlung einer der im Abs. 2 genannten Angelegenheiten verlangt; die Frist für die Einberufung beträgt eine Woche, gerechnet von dem Zeitpunkt, zu dem das Verlangen gestellt wurde. Der Schulleiter hat auch ohne Verlangen auf Einberufung den Schulgemeinschaftsausschuß einzuberufen, sofern eine Entscheidung gemäß Abs. 2 Z 1 erforderlich ist oder eine Beratung gemäß Abs. 2 Z 2 zweckmäßig erscheint. Mit jeder Einberufung ist die Tagesordnung zu übermitteln. Die Einberufung hat spätestens zwei Wochen vor der Sitzung zu erfolgen, sofern nicht sämtliche Mitglieder einem früheren Termin zustimmen. Jedes Schuljahr haben mindestens zwei Sitzungen, davon die erste innerhalb von zwei Wochen nach der Bestellung der Lehrer-, Schüler- und Elternvertreter für dieses Schuljahr, stattzufinden; an Berufsschulen hat mindestens eine Sitzung im Schuljahr stattzufinden.
 (9) Den Vorsitz im Schulgemeinschaftsausschuß führt der Schulleiter.
 (10) Jedem Mitglied der im Schulgemeinschaftsausschuß vertretenen Gruppen (Lehrer, Schüler, Erziehungsberechtigte) kommt eine beschließende Stimme zu. Stimmenthaltung ist unzulässig. Eine Übertragung der Stimme auf eine andere Person ist unzulässig und unwirksam. Der Schulleiter hat keine beschließende Stimme.
@@ -1078,7 +1079,7 @@ Handlungsfähigkeit des nichteigenberechtigten Schülers
 - e) Antrag, Anmeldung und Abmeldung betreffend Teilnahme an Freigegenständen, unverbindlichen Übungen sowie am Förderunterricht (§ 12 Abs. 1, 3, 4 und 6 bis 8),
 - f) Anmeldung zu schulbezogenen Veranstaltungen (§ 13a),
 - g) Antrag betreffend Beurteilung fremdsprachiger Schüler (§ 18 Abs. 12),
-- h) Ansuchen um Stundung der Feststellungsprüfung (§ 20 Abs. 3),
+- h) Ansuchen um Stundung der Feststellungsprüfung sowie Antrag auf Zulassung zu einer Wiederholung der Nachtragsprüfung (§ 20 Abs. 3),
 - i) Ansuchen um Durchführung einer Prüfung über Kenntnisse und Fertigkeiten des praktischen Unterrichtes (§ 20 Abs. 4),
 - j) Verlangen auf Ausstellung eines vorläufigen Jahreszeugnisses (§ 22 Abs. 5),
 - k) Verlangen auf Ausstellung einer Schulbesuchsbestätigung (§§ 22 Abs. 10 und 24 Abs. 1),
@@ -1087,9 +1088,7 @@ Handlungsfähigkeit des nichteigenberechtigten Schülers
 - n) Ansuchen um Bewilligung zur Wiederholung einer Schulstufe (§ 27 Abs. 2),
 - o) Ansuchen um Aufschub der Aufnahmsprüfung anläßlich des Übertrittes in eine andere Schulart oder eine andere Form oder Fachrichtung einer Schulart (§ 29 Abs. 5, auch im Zusammenhalt mit § 30),
 - p) Ansuchen um Verlängerung der Höchstdauer für den Abschluß einer höheren Schule (§ 32 Abs. 8),
-- q) Ansuchen um Bewilligung zur Ablegung der Reifeprüfung, der Reife- und Diplomprüfung, der Diplomprüfung
-oder der Abschlußprüfung im ersten
-Nebentermin (§ 36 Abs. 7),
+- q) Ansuchen um Bewilligung zur Ablegung der Reifeprüfung, der Reife- und Diplomprüfung, der Diplomprüfung oder der Abschlußprüfung im ersten Nebentermin (§ 36 Abs. 7),
 - r) Ansuchen um Zulassung zur Wiederholung der Reifeprüfung, der Reife- und Diplomprüfung, der Diplomprüfung oder der Abschlußprüfung oder eines Teiles der genannten Prüfungen (§ 40),
 - s) Anmeldung zur Ablegung von Zusatzprüfungen zur Reifeprüfung oder zur Reife- und Diplomprüfung (§ 41 Abs. 1) und Ansuchen gemäß § 41 Abs. 2,
 - t) Ansuchen um Zulassung zur Ablegung einer Externistenprüfung (§ 42 Abs. 5), Ansuchen um Zulassung zur Wiederholung der im § 42 Abs. 12 genannten Prüfungen,
