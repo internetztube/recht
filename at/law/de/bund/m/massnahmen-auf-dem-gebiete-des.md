@@ -26,6 +26,13 @@ language_status: "official"
   - d) vom 28. Februar 1944, Deutsche Justiz S. 121, über Aussonderung und Vernichtung der Hinterlegungsakten;
   - e) vom 22. September 1944, Deutsche Justiz S. 250, über Verwaltung hinterlegter Wertpapiere.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12025081","since":"1962-04-27","amended_by":"BGBl. Nr. 117/1962"} -->
+
+§ 2. Das Bundesministerium für Justiz wird ermächtigt:
+- 1. Durch Verordnung Bestimmungen über das gerichtliche Erlagswesen im Sinne der Gerichtserlagsverordnung, B. G. Bl. Nr. 391/1935, unter Anpassung an die geltenden Gesetze zu erlassen, und zwar, soweit hiebei der Wirkungskreis anderer Dienststellen berührt wird, im Einvernehmen mit den beteiligten Bundesministerien;
+- 2. die in Ausführung dieses Bundesgesetzes getroffenen Bestimmungen in die Geschäftsordnung der Gerichte aufzunehmen und darin noch nähere Bestimmungen zu treffen.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12025082","since":"1948-06-29"} -->
 
