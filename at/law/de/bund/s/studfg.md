@@ -51,12 +51,14 @@ zuerkannt werden.
 - 5. ordentliche Studierende an Privatschulen, wenn diese mit dem Öffentlichkeitsrecht ausgestattet sind, ein eigenes Organisationsstatut haben und ihre Vergleichbarkeit mit den Pädagogischen Akademien oder Berufspädagogischen Akademien oder Akademien für Sozialarbeit auf Grund gleicher Bildungshöhe und gleichen Bildungsumfanges durch Verordnung des Bundesministers für Unterricht und Kunst festgestellt ist,
 - 6. ordentliche Studierende an öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Land- und forstwirtschaftlichen berufspädagogischen Akademien,
 - 7. ordentliche Studierende an mit dem Öffentlichkeitsrecht ausgestatteten Konservatorien, wenn sie die durch Verordnung des Bundesministers für Unterricht und Kunst bezeichneten Hauptstudiengänge besuchen (§ 5 Abs. 2),
-- 8. Schüler an medizinisch-technischen Schulen in einer Ausbildung für den gehobenen medizinisch-technischen Dienst.
+- 8. Studierende an medizinisch-technischen Akademien,
+- 9. Studierende von Fachhochschul-Studiengängen.
 (2) Den im Abs. 1 genannten, mit Öffentlichkeitsrecht ausgestatteten Schulen sind Privatschulen gleichgestellt,
 - 1. die erstmals um das Öffentlichkeitsrecht angesucht haben oder
 - 2. denen im vorangegangenen Schuljahr das Öffentlichkeitsrecht verliehen (und nicht entzogen) worden ist, wenn sie für das laufende Schuljahr um die neuerliche Verleihung angesucht haben.
 (3) Unter Kunsthochschulen im Sinne dieses Bundesgesetzes ist auch die Akademie der bildenden Künste in Wien zu verstehen.
 (4) Unter Akademien werden im folgenden die im Abs. 1 Z 4, 5 und 6 genannten Einrichtungen verstanden.
+(5) Voraussetzung für den Anspruch auf Studienbeihilfe für die in Abs. 1 genannten Studierenden ist die Inskription, soweit eine solche in den Studien- und Ausbildungsvorschriften vorgesehen ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12123965","since":"1992-09-01"} -->
@@ -471,10 +473,11 @@ Senate der Studienbeihilfenbehörde
 - 3. für Studierende in Tirol und Vorarlberg der Senat der Studienbeihilfenbehörde für Studierende an der Universität Innsbruck,
 - 4. für Studierende in Oberösterreich der Senat der Studienbeihilfenbehörde für Studierende an der Universität Linz,
 - 5. für Studierende in Salzburg der Senat der Studienbeihilfenbehörde für Studierende an der Universität Salzburg.
-(3) Der Bundesminister für Unterricht und Kunst hat im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung festzulegen, welche Senate der Studienbeihilfenbehörde für die Studierenden an Konservatorien zuständig sind.
-(4) Der zuständige Bundesminister kann nach Anhörung der obersten akademischen Behörde (Direktion, Schulleitung) und des zuständigen Organs der Hochschülerschaft an der Hochschule (Vertretung der Studierenden an den Akademien und medizinisch-technischen Schulen) durch Verordnung die Aufgaben des jeweiligen Senates einem anderen Senat der Studienbeihilfenbehörde zuweisen, wenn dies die Wirtschaftlichkeit und die Zweckmäßigkeit des Verfahrens erfordert.
-(5) Die Senate haben eine Funktionsperiode von zwei Jahren.
-(6) Die Senate entscheiden über Vorstellungen und erstellen Gutachten über die Verlängerung und Überschreitung der Anspruchsdauer (§ 19 Abs. 6).
+(3) Bei jeder Stipendienstelle ist ein Senat für Studierende der im örtlichen Zuständigkeitsbereich der Stipendienstelle anerkannten Fachhochschul-Studiengänge und ein Senat für Studierende der im örtlichen Zuständigkeitsbereich der Stipendienstelle bestehenden medizinisch-technischen Akademien einzurichten.
+(4) Der Bundesminister für Unterricht und Kunst hat im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung festzulegen, welche Senate der Studienbeihilfenbehörde für die Studierenden an Konservatorien zuständig sind.
+(5) Der zuständige Bundesminister kann nach Anhörung der obersten akademischen Behörde (Direktion, Schulleitung) und des zuständigen Organs der Hochschülerschaft an der Hochschule (Vertretung der Studierenden an den Akademien) durch Verordnung die Aufgaben des jeweiligen Senates einem anderen Senat der Studienbeihilfenbehörde zuweisen, wenn dies die Wirtschaftlichkeit und die Zweckmäßigkeit des Verfahrens erfordert.
+(6) Die Senate haben eine Funktionsperiode von zwei Jahren.
+(7) Die Senate entscheiden über Vorstellungen und erstellen Gutachten über die Verlängerung und Überschreitung der Anspruchsdauer (§ 19 Abs. 6).
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12125331","since":"1993-10-01","amended_by":"BGBl. Nr. 29/1994"} -->
@@ -484,14 +487,15 @@ Zusammensetzung der Senate
 - 1. einem rechtskundigen Hochschullehrer gemäß § 48 des Gehaltsgesetzes 1956, BGBl. Nr. 54, oder einem rechtskundigen Lehrer,
 - 2. zwei Studierenden der betreffenden Einrichtungen und
 - 3. einem Bediensteten der Studienbeihilfenbehörde.
-(2) Vorsitzender des Senates ist das rechtskundige Mitglied.
-(3) Wenn an einer Universität oder Kunsthochschule kein rechtskundiger Hochschullehrer zur Verfügung steht, ist ein rechtskundiger Bediensteter der Universitätsdirektion (Akademiedirektion, Rektorat) als Mitglied zu bestellen. Wenn an Akademien oder medizinisch-technischen Schulen kein rechtskundiger Lehrer zur Verfügung steht, ist ein mit Studienförderungsangelegenheiten befaßter rechtskundiger Beamter als Senatsmitglied zu bestellen.
-(4) Sind Studienförderungsangelegenheiten gemäß § 37 Abs. 4 einem anderen Senat zugewiesen worden, so muß je ein Ersatzmitglied aus dem Kreis des Lehrkörpers und der Studierenden der betreffenden Einrichtung in diesem Senat vertreten sein.
-(5) Die Mitglieder und Ersatzmitglieder der Senate für Studierende an Universitäten und Kunsthochschulen sind vom Bundesminister für Wissenschaft und Forschung zu ernennen, und zwar
+(2) Die Senate der Studienbeihilfenbehörde für Studierende von Fachhochschul-Studiengängen und von medizinisch-technischen Akademien bestehen jeweils aus einem rechtskundigen Bediensteten, zwei Studierenden und einem Bediensteten der Studienbeihilfenbehörde. Die Mitglieder und Ersatzmitglieder sind vom jeweils zuständigen Bundesminister zu ernennen, und zwar die Studierenden von Fachhochschul-Studiengängen auf Vorschlag der Österreichischen Hochschülerschaft, die Studierenden an medizinisch-technischen Akademien nach Anhörung der Direktion und der Bediensteten der Studienbeihilfenbehörde nach Anhörung des Leiters der Studienbeihilfenbehörde.
+(3) Vorsitzender des Senates ist das rechtskundige Mitglied.
+(4) Wenn an einer Universität oder Kunsthochschule kein rechtskundiger Hochschullehrer zur Verfügung steht, ist ein rechtskundiger Bediensteter der Universitätsdirektion (Akademiedirektion, Rektorat) als Mitglied zu bestellen. Wenn an Akademien kein rechtskundiger Lehrer zur Verfügung steht, ist ein mit Studienförderungsangelegenheiten befaßter rechtskundiger Beamter als Senatsmitglied zu bestellen.
+(5) Sind Studienförderungsangelegenheiten einem anderen Senat zugewiesen worden, so muß je ein Ersatzmitglied aus dem Kreis des Lehrkörpers und der Studierenden der betreffenden Einrichtung in diesem Senat vertreten sein.
+(6) Die Mitglieder und Ersatzmitglieder der Senate für Studierende an Universitäten und Kunsthochschulen sind vom Bundesminister für Wissenschaft und Forschung zu ernennen, und zwar
 - 1. der rechtskundige Hochschullehrer nach Anhörung der obersten akademischen Behörde dieser Einrichtungen,
 - 2. die Studierenden der betreffenden Einrichtung auf Vorschlag des Hauptausschusses der jeweiligen Hochschülerschaft und
 - 3. der Bedienstete der Studienbeihilfenbehörde nach Anhörung des Leiters der Studienbeihilfenbehörde.
-(6) Die Mitglieder und Ersatzmitglieder der Senate für Studierende an Akademien und medizinisch-technischen Schulen sind vom jeweils zuständigen Bundesminister zu ernennen, und zwar
+(7) Die Mitglieder und Ersatzmitglieder der Senate für Studierende an Akademien sind vom jeweils zuständigen Bundesminister zu ernennen, und zwar
 - 1. der rechtskundige Lehrer nach Anhörung des Lehrkörpers (der Schulleitung) der jeweiligen Einrichtung,
 - 2. die Studierenden der betreffenden Einrichtung auf Vorschlag der Vertretung der Studierenden dieser Einrichtung und
 - 3. der Bedienstete der Studienbeihilfenbehörde nach Anhörung des Leiters der Studienbeihilfenbehörde.
@@ -503,8 +507,8 @@ Zusammensetzung der Senate
 Verfahren
 Anträge
 § 39. (1) Studienbeihilfen werden auf Antrag zuerkannt.
-(2) Anträge sind im Wintersemester in der Zeit vom 15. September bis 21. Dezember und im Sommersemester in der Zeit vom 15. Februar bis 31. Mai zu stellen. Bei medizinisch-technischen Schulen, deren Ausbildungsjahr in der zweiten Jahreshälfte beginnt, sind Anträge in der Zeit vom 15. September bis 21. Dezember, ansonsten in den ersten fünfzehn Wochen des Ausbildungsjahres zu stellen, wobei die Schulleitung den Beginn festzulegen und den Schülern in geeigneter Weise bekanntzugeben hat. Verspätete Anträge sind zurückzuweisen.
-(3) Die Anträge sind bei der zuständigen Stipendienstelle einzubringen. Studierende an Akademien können Anträge auch bei der Direktion der besuchten Lehranstalt einbringen.
+(2) Anträge sind im Wintersemester in der Zeit vom 15. September bis 21. Dezember und im Sommersemester in der Zeit vom 15. Februar bis 31. Mai zu stellen. Für Fachhochschul-Studiengänge sind Anträge auf Studienbeihilfe in der Zeit vom 15. September bis 21. Dezember zu stellen. Bei medizinisch-technischen Akademien, deren Ausbildungsjahr bis spätestens 30. April beginnt, sind Anträge in der Zeit vom 15. Februar bis 31. Mai, ansonsten in der Zeit vom 15. September bis 21. Dezember zu stellen.
+(3) Die Anträge sind bei der zuständigen Stipendienstelle einzubringen. Studierende an Akademien und medizinisch-technischen Akademien können Anträge auch bei der Direktion der besuchten Lehranstalt einbringen.
 (4) Für die Anträge sind Formblätter zu verwenden, die der Bundesminister für Wissenschaft und Forschung im Einvernehmen mit dem Bundesminister für Unterricht und Kunst und dem Bundesminister für Gesundheit, Sport und Konsumentenschutz durch Verordnung festzulegen hat.
 (5) Angaben über die Familien-, Vermögens- und Einkommensverhältnisse sind vom Studierenden, von seinen Eltern (einem Elternteil) und seinem Ehegatten zu unterfertigen.
 (6) Die für die Beurteilung des Anspruches erforderlichen Nachweise sind anzuschließen. Wenn dafür Formblätter bestehen, sind diese zu verwenden.
@@ -561,10 +565,10 @@ Vorentscheidung über die Vorstellung
 
 Berufung gegen die Senatsentscheidung
 § 46. (1) Für Berufungen gegen Bescheide des Senates der Studienbeihilfenbehörde sind zuständig:
-- 1. der Bundesminister für Wissenschaft und Forschung für Studierende an Universitäten, Kunsthochschulen und Theologischen Lehranstalten und für die in § 5 Abs. 1 genannten Studierenden;
+- 1. der Bundesminister für Wissenschaft und Forschung für Studierende an Universitäten, Kunsthochschulen, Theologischen Lehranstalten, von Fachhochschul-Studiengängen und für die in § 5 Abs. 1 und 2 genannten Studierenden;
 - 2. der Bundesminister für Unterricht und Kunst für Studierende an Pädagogischen Akademien und Berufspädagogischen Akademien sowie an diesen vergleichbaren Privatschulen mit eigenem Organisationsstatut, ferner an öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Land- und forstwirtschaftlichen berufspädagogischen Akademien;
 - 3. der Landesschulrat für Studierende an Akademien für Sozialarbeit, an diesen vergleichbaren Privatschulen mit eigenem Organisationsstatut und an Konservatorien;
-- 4. der Landeshauptmann für Schüler an medizinisch-technischen Schulen.
+- 4. der Landeshauptmann für Studierende an medizinisch-technischen Akademien.
 (2) Der § 64a AVG (Berufungsvorentscheidung) ist nicht anzuwenden.
 (3) Gegen Berufungsbescheide ist kein weiteres ordentliches Rechtsmittel zulässig.
 
@@ -577,7 +581,8 @@ Auszahlungstermine
 § 47. (1) Die Studienbeihilfe ist monatlich jeweils durch zehn Monate auszuzahlen, und zwar
 - 1. Studierenden an Universitäten, Kunsthochschulen und Theologischen Lehranstalten im Wintersemester von Oktober bis Februar und im Sommersemester von März bis Juli,
 - 2. Studierenden an Akademien und Konservatorien im Wintersemester von September bis Jänner und im Sommersemester von Februar bis Juni,
-- 3. Schülern an medizinisch-technischen Schulen ab dem Monat, in dem das Ausbildungsjahr beginnt,
+- 3. Studierenden an medizinisch-technischen Akademien ab dem Monat, in dem das Ausbildungsjahr beginnt,
+- 4. Studierenden von Fachhochschul-Studiengängen von Oktober bis Juli,
 wenn der Anspruch nicht vorher erloschen ist oder ruht.
 (2) Auch wenn Studierende die im Abs. 1 genannten Einrichtungen wechseln, gebührt ihnen je Monat nur ein Studienbeihilfenbetrag.
 (3) Die Anweisung von Studienbeihilfen hat im bargeldlosen Zahlungsverkehr zu erfolgen.
@@ -586,7 +591,7 @@ wenn der Anspruch nicht vorher erloschen ist oder ruht.
 <!-- {"label":"§ 48","id":"NOR12125335","since":"1993-10-01","amended_by":"BGBl. Nr. 29/1994"} -->
 
 Nachweise
-§ 48. (1) Studierende, die in den ersten beiden Semestern ihres Studiums Studienbeihilfe bezogen haben, sind verpflichtet, spätestens in der Antragsfrist für das ab Studienbeginn dritte Semester (zweites Ausbildungsjahr) Nachweise über ihren Studienerfolg vorzulegen. Diese Nachweise müssen zum Ausschluß der Rückzahlungsverpflichtung wenigstens das halbe Stundenausmaß jener Nachweise umfassen, die für den weiteren Bezug der Studienbeihilfe gefordert werden. Schüler an medizinisch-technischen Schulen haben stattdessen eine Bestätigung der Schulleitung über die erfolgreiche Ablegung wenigstens der Hälfte der vorgeschriebenen Einzelprüfungen vorzulegen.
+§ 48. (1) Studierende, die in den ersten beiden Semestern ihres Studiums Studienbeihilfe bezogen haben, sind verpflichtet, spätestens in der Antragsfrist für das ab Studienbeginn dritte Semester (zweites Ausbildungsjahr) Nachweise über ihren Studienerfolg vorzulegen. Diese Nachweise müssen zum Ausschluß der Rückzahlungsverpflichtung wenigstens das halbe Stundenausmaß jener Nachweise umfassen, die für den weiteren Bezug der Studienbeihilfe gefordert werden. Studierende an medizinisch-technischen Akademien haben stattdessen eine Bestätigung der Direktion über die erfolgreiche Ablegung wenigstens der Hälfte der vorgeschriebenen Einzelprüfungen vorzulegen.
 (2) Bezieher von Studienbeihilfe haben der Studienbeihilfenbehörde binnen zwei Wochen nach Kenntnisnahme jeden Sachverhalt zu melden, der ein Ruhen, eine Verminderung oder ein Erlöschen ihres Anspruches auf Studienbeihilfe oder eine Rückzahlungsverpflichtung zur Folge haben.
 
 ## § 49
@@ -607,11 +612,11 @@ Erlöschen des Anspruches
 - 2. die österreichische Staatsbürgerschaft verloren hat oder
 - 3. das Studium abbricht oder
 - 4. die letzte in den Studienvorschriften vorgesehene Prüfung seines Studiums, für das er Studienbeihilfe bezieht, abgelegt hat.
-(2) Der Anspruch auf Studienbeihilfe erlischt mit dem Ende des letzten Monats jenes Semesters,
+(2) Der Anspruch auf Studienbeihilfe erlischt mit dem Ende des letzten Monats jenes Semesters (halben Ausbildungsjahres),
 - 1. mit dem die Anspruchsdauer des Studierenden endet oder
 - 2. für das der Studierende keinen Studiennachweis gemäß § 21 Abs. 1 Z 2 oder § 24 Z 2 vorgelegt hat.
-(3) Für Studierende an Universitäten, Kunsthochschulen und Theologischen Lehranstalten gelten als letzter Monat des Wintersemesters der Februar und als letzter Monat des Sommersemesters der Juli. Für Studierende an Akademien und Konservatorien gelten als letzter Monat des Wintersemesters der Jänner und als letzter Monat des Sommersemesters der Juni.
-(4) Bei Schülern an medizinisch-technischen Schulen erlischt der Anspruch auf Studienbeihilfe mit Ende des Monats, in dem der Schüler aus dem im § 25 Abs. 2 genannten Grund vom weiteren Besuch der Schule ausgeschlossen wurde.
+(3) Für Studierende an Universitäten, Kunsthochschulen und Theologischen Lehranstalten gelten als letzter Monat des Wintersemesters der Februar und als letzter Monat des Sommersemesters der Juli. Als letzter Monat eines halben Ausbildungsjahres eines Fachhochschul-Studienganges gilt der Februar. Für Studierende an Akademien und Konservatorien gelten als letzter Monat des Wintersemesters der Jänner und als letzter Monat des Sommersemesters der Juni.
+(4) Bei Studierenden an medizinisch-technischen Akademien erlischt der Anspruch auf Studienbeihilfe mit Ende des Monats, in dem der Studierende gemäß § 17 Abs. 3 MTD-Gesetz vom weiteren Besuch der medizinisch-technischen Akademie ausgeschlossen wurde.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12124012","since":"1992-09-01"} -->
@@ -865,9 +870,9 @@ Strafbestimmungen
 
 Vollziehung
 § 76. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich der Universitäten, der Akademie der bildenden Künste, der Kunsthochschulen und der Theologischen Lehranstalten der Bundesminister für Wissenschaft und Forschung,
+- 1. hinsichtlich der Universitäten, der Akademie der bildenden Künste, der Theologischen Lehranstalten und der Fachhochschul-Studiengänge der Bundesminister für Wissenschaft und Forschung,
 - 2. hinsichtlich der Pädagogischen Akademien, Berufspädagogischen Akademien, Akademien für Sozialarbeit sowie der diesen vergleichbaren Privatschulen mit eigenem Organisationsstatut, Konservatorien und Land- und forstwirtschaftlichen berufspädagogischen Akademien der Bundesminister für Unterricht und Kunst und
-- 3. hinsichtlich der medizinisch-technischen Schulen der Bundesminister für Gesundheit, Sport und Konsumentenschutz.
+- 3. hinsichtlich der medizinisch-technischen Akademien der Bundesminister für Gesundheit, Sport und Konsumentenschutz.
 (2) Bei der Erlassung von Verordnungen ist mit Ausnahme der §§ 20 und 21 im Einvernehmen mit dem Bundesminister für Finanzen vorzugehen.
 
 ## § 77
