@@ -47,7 +47,7 @@ wenn das Erwerbseinkommen die jeweils geltende Geringfügigkeitsgrenze gemäß �
 (3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung der in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen nach Maßgabe der technisch-organisatorischen Möglichkeiten mit Verordnung zu bestimmen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40048639","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 2","id":"NOR40060217","since":"2005-01-01"} -->
 
 **2. Abschnitt**
 **Zusammentreffen von Pension und Erwerbseinkommen**
@@ -65,9 +65,11 @@ von den ersten 886,1 € ..................... 0%,
 von den weiteren 443 € ..................... 30%,
 von den weiteren 443 € ..................... 40%,
 von allen weiteren Beträgen ................ 50%;
-b) wenn die Versetzung in den Ruhestand gemäß § 15 oder § 15a
-BDG 1979 oder entsprechenden bundesgesetzlichen
-Bestimmungen erfolgt ist,
+b) wenn die Versetzung in den Ruhestand gemäß
+§ 15 (in Verbindung mit § 236b oder § 236c),
+§ 15a, § 15b oder § 15c BDG 1979 oder
+entsprechenden bundesgesetzlichen Bestimmungen
+erfolgt ist,
 von den ersten 1 329,1 € ................... 0%,
 von den weiteren 443 € ..................... 30%,
 von den weiteren 443 € ..................... 40%,
