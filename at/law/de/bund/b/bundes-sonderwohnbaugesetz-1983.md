@@ -61,6 +61,14 @@ language_status: "official"
 (4) Die Auszahlung von Zuschüssen ist im Falle einer Kündigung des Hypothekardarlehens einzustellen. Das gleiche gilt, wenn der Förderungswerber die Liegenschaft ohne Zustimmung des Landes durch ein Rechtsgeschäft unter Lebenden ins Eigentum einer anderen Person überträgt, welche die Voraussetzungen gemäß § 3 Abs. 1 Z 3 nicht erfüllt; in diesem Fall oder wenn das Hypothekardarlehen widmungswidrig verwendet wird, hat das Land die vom Zeitpunkt der Übertragung oder der widmungswidrigen Verwendung an geleisteten Zuschüsse zurückzufordern.
 (5) Wurde die Gewährung von Zuschüssen für die Errichtung von Eigentumswohnungen zugesichert, so ist auf dem jeweiligen Liegenschaftsanteil auf die Dauer der Förderung ein Veräußerungsverbot zugunsten des Landes einzuverleiben. Dieses wirkt gegen Dritte und bindet auch die Rechtsnachfolger. § 22 Abs. 2 und 3 Wohnbauförderungsgesetz 1968 ist sinngemäß anzuwenden.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR12154556","since":"1993-06-01","amended_by":"BGBl. Nr. 800/1993"} -->
+
+§ 5a. Von einer Einstellung der Zuschußauszahlung und einer Rückforderung geleisteter Zuschüsse im Fall einer Überschreitung der angemessenen Gesamtbaukosten (§ 2 Abs. 1 Z 1)
+- 1. ist abzusehen, wenn der gesamte überschreitende Baukostenanteil durch eine zusätzliche Förderung des Landes,
+- 2. kann abgesehen werden, wenn der gesamte überschreitende Baukostenanteil aus Eigenmitteln des Förderungsnehmers
+finanziert wird und sichergestellt ist, daß der Förderungszweck trotzdem erreicht wird.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12149391","since":"1983-12-31"} -->
 
