@@ -1220,6 +1220,13 @@ Versetzung in den dauernden Ruhestand von Amts wegen.
 - 1. mit ihm ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird und
 - 2. er weder aus eigenem seine Versetzung in den Ruhestand beantragt noch der Aufforderung nach § 91 Abs. 2 nachkommt.
 
+## § 89a
+<!-- {"label":"§ 89a","id":"NOR12111459","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+Wirksamkeit der Versetzung in den zeitlichen oder in den
+dauernden Ruhestand
+§ 89a. Die Versetzung in den zeitlichen oder in den dauernden Ruhestand wird mit Ablauf des Monates, in dem der Bescheid oder das Erkenntnis rechtskräftig wird, oder mit Ablauf des darin festgesetzten späteren Monatsletzten wirksam.
+
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12105238","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
@@ -1850,7 +1857,7 @@ Fristen.
 § 172. Soweit in anderen gesetzlichen Vorschriften auf Vorschriften des Gesetzes vom 21. Mai 1868, RGBl. Nr. 46, verwiesen wird, treten an deren Stelle die entsprechenden Vorschriften dieses Bundesgesetzes.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12110640","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 173","id":"NOR12111460","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 173. (1) Dieses Bundesgesetz tritt, soweit nicht in den §§ 168 und 169 etwas anderes bestimmt wird, am 1. Mai 1962 in Kraft.
 (2) Mit dem Inkrafttreten dieses Bundesgesetzes werden alle älteren gesetzlichen Vorschriften über Gegenstände, die in diesem Bundesgesetz geregelt sind, aufgehoben. Insbesondere werden aufgehoben:
@@ -1886,6 +1893,14 @@ Fristen.
 (12) In der Fassung des Bundesgesetzes BGBl. Nr. 522/1995 treten in Kraft:
 - 1. Art. VI mit dem auf die Kundmachung des Bundesgesetzes BGBl. Nr. 522/1995 folgenden Tag,
 - 2. § 76d Abs. 5 mit 1. Jänner 1996.
+(13) Es treten in Kraft:
+- 1. § 89a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Mai 1996,
+  - 2. a) § 68 letzter Satz in der Fassung des Art. 7 Z 1,
+  - b) § 68a in der Fassung des Art. 7 Z 3
+des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Juni 1996,
+  - 3. a) § 68 letzter Satz in der Fassung des Art. 7 Z 2,
+  - b) § 68a in der Fassung des Art. 7 Z 4
+des Bundesgesetzes BGBl. Nr. 201/1996 mit 1. Jänner 1997.
 
 ## § 174
 <!-- {"label":"§ 174","id":"NOR12094735","since":"1962-05-01"} -->
