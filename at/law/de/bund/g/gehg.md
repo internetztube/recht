@@ -114,7 +114,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
   - d) § 65c des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40031029","since":"2001-10-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 12","id":"NOR40031030","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
@@ -242,50 +242,77 @@ Ergänzungszulage aus Anlaß einer Überstellung
 - 4. die Dienstzulagen nach den §§ 68 und 169 des Richterdienstgesetzes.
 (4) Ist jedoch in der neuen Verwendungsgruppe die Summe aus Gehalt und ruhegenußfähigen Zulagen unter Einschluß der Ergänzungszulage nach Abs. 3 und der im Abs. 3 Z 1 bis 4 genannten Zulagen höher als der sich aus den Abs. 1 und 2 ergebende Vergleichsbezug unter Einschluß allfälliger im Abs. 3 Z 1 bis 4 genannten Zulagen, so vermindert sich die Ergänzungszulage um den Differenzbetrag zwischen diesen beiden Vergleichsbezügen.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR40010653","since":"2000-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+## § 12c
+<!-- {"label":"§ 12c","id":"NOR40031031","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Kürzung und Entfall der Bezüge
-§ 13. (1) Ist der Beamte suspendiert und sein Monatsbezug aus diesem Anlaß gekürzt worden, so wird die Kürzung endgültig, wenn
-- 1. der Beamte strafgerichtlich verurteilt wird,
-- 2. über ihn im Disziplinarverfahren eine Geldstrafe oder die Entlassung verhängt wird oder
-- 3. er während des strafgerichtlichen oder des Disziplinarverfahrens aus dem Dienstverhältnis austritt.
-Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbehaltenen Beträge dem Beamten nachzuzahlen.
-(2) Eine dem Beamten auf Ansuchen unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung gemäß § 78a Abs. 1 BDG 1979 bewirkt eine Kürzung der Dienstbezüge, die dem Ausmaß der Dienststunden entspricht, die durch die Dienstfreistellung entfallen, ausgenommen die Ansprüche nach der Reisegebührenvorschrift 1955, BGBl. Nr. 133. Wird das Ausmaß der Dienstfreistellung nicht einheitlich für alle Wochen eines Kalendervierteljahres festgelegt, ist für das Ausmaß der Kürzung der Monatsdurchschnitt des jeweiligen Kalendervierteljahres heranzuziehen. Abweichend vom § 6 wird diese Kürzung für den Zeitraum wirksam, für den dem Beamten die Dienstfreistellung gewährt wurde.
-(2a) Dienstbezüge im Sinne des Abs. 2 sind alle auf Grund des Dienstverhältnisses nach dienst- und besoldungsrechtlichen Vorschriften gebührenden Geldleistungen.
-(3) Die Bezüge entfallen
-- 1. für die Dauer eines Karenzurlaubes;
+Entfall der Bezüge
+§ 12c. (1) Die Bezüge entfallen
+- 1. für die Dauer eines Karenzurlaubes oder einer Karenz;
 - 2. wenn der Beamte eigenmächtig länger als drei Tage dem Dienst fernbleibt, ohne einen ausreichenden Entschuldigungsgrund nachzuweisen, für die Gesamtdauer der ungerechtfertigten Abwesenheit vom Dienst.
-(4) In den Fällen des Abs. 3 ist für jeden Kalendertag vom ersten Tag der ungerechtfertigten Abwesenheit bzw. des Karenzurlaubes bis zum Tag des Wiederantrittes des Dienstes ein Dreißigstel des Monatsbezuges abzuziehen. Umfaßt ein solcher Fall einen ganzen Kalendermonat, entfällt für den betreffenden Monat der Anspruch auf Monatsbezug. Bereits ausbezahlte, nicht gebührende Bezüge sind hereinzubringen.
-(4a) Ist jedoch im Fall des Abs. 3 Z 1 der Beamte nach Beendigung des Karenzurlaubs am Dienstantritt wegen Krankheit, Unfall oder anderer wichtiger seine Person betreffende Gründe, an denen ihn kein Verschulden trifft, verhindert, tritt an die Stelle des Tages des Wiederantritts des Dienstes der auf das Ende des Karenzurlaubs folgende Arbeitstag.
-(5) Eine dem Beamten unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung gemäß § 17 Abs. 1 BDG 1979 bewirkt eine Kürzung der Dienstbezüge, die dem prozentuellen Ausmaß der Dienststunden entspricht, die im betreffenden Kalenderjahr durch die Dienstfreistellung entfallen sollen, mindestens jedoch im Ausmaß von 25% dieser Dienstbezüge. Ausgenommen sind die Ansprüche nach der Reisegebührenvorschrift 1955, BGBl. Nr. 133. Abweichend vom § 6 wird diese Kürzung für den Zeitraum wirksam, für den dem Beamten die Dienstfreistellung gewährt wurde. Die Dienstbezüge eines Beamten, der Mitglied des Nationalrates, des Bundesrates oder eines Landtages ist und der weder dienstfrei noch außer Dienst gestellt ist, sind um 25% zu kürzen.
-(6) Überschreitet der Beamte im Durchrechnungszeitraum das festgelegte prozentuelle Ausmaß der Dienstfreistellung nach Abs. 5, erhöht sich das Ausmaß der Bezugskürzung für den Durchrechnungszeitraum entsprechend. Der Beamte hat die dadurch entstandenen Übergenüsse abweichend vom § 13a Abs. 1 in jedem Fall dem Bund zu ersetzen.
-(7) Unterschreitet der Beamte im Durchrechnungszeitraum das festgelegte prozentuelle Ausmaß der Dienstfreistellung nach Abs. 5, vermindert sich das Ausmaß der Bezugskürzung für den Durchrechnungszeitraum entsprechend, darf aber 25% der Dienstbezüge nicht unterschreiten. Die Differenz ist dem Beamten nachzuzahlen.
-(8) Dienstbezüge im Sinne des Abs. 5 sind alle auf Grund des Dienstverhältnisses nach dienst- und besoldungsrechtlichen Vorschriften gebührenden Geldleistungen mit Ausnahme jener Geldleistungen, mit denen zeit- oder mengenmäßige Mehrleistungen abgegolten werden. Geldleistungen für zeit- oder mengenmäßige Mehrleistungen gebühren im Durchrechnungszeitraum nur, wenn der Beamte die volle Wochendienstleistung oder im Fall des Abs. 9 die durchschnittliche Auslastung durch die hauptberufliche Funktion überschreitet.
-(9) Bei der Bemessung der Bezüge gemäß Abs. 5 erster Satz ist für jene Beamte, für die gesetzlich keine Wochenarbeitszeit festgelegt ist, von der Erfüllung der Dienstpflichten im Ausmaß der durchschnittlichen Auslastung durch die hauptberufliche Funktion auszugehen. Ist durch die Ausübung des Mandates die vollständige Erfüllung der Dienstpflichten nicht möglich, so verringern sich die Bezüge im selben Ausmaß, um das die durchschnittliche Auslastung unterschritten wird.
-(9a) Die Dienstbezüge eines Beamten, der gemäß § 17 Abs. 3 oder 4 letzter Satz, § 19 oder § 78b BDG 1979 außer Dienst gestellt wurde, entfallen für die Dauer der Außerdienststellung. Abs. 4 ist mit der Maßgabe anzuwenden, daß an die Stelle des Karenzurlaubes die Außerdienststellung und an die Stelle des Monatsbezuges die Dienstbezüge im Sinne des Abs. 8 (einschließlich der Geldleistungen für zeit- oder mengenmäßige Mehrleistungen) treten.
-(9b) Unbeschadet des Abs. 9a kann ein Universitätsprofessor oder ein Universitätsdozent, der Mitglied des Europäischen Parlaments oder der Kommission der Europäischen Gemeinschaften ist, für eine Tätigkeit in Forschung und Lehre und die Prüfungstätigkeit Ansprüche auf Dienstbezüge erwerben. Die Dienstbezüge für diese Tätigkeit gebühren entsprechend den tatsächlich erbrachten Leistungen, höchstens jedoch im Ausmaß von 25% jener Dienstbezüge, auf die der Beamte Anspruch hätte, wenn er nicht außer Dienst gestellt wäre.
-(10) Bei einem Beamten,
+(2) In den Fällen des Abs. 1 ist für jeden Kalendertag vom ersten Tag der ungerechtfertigten Abwesenheit bzw. des Karenzurlaubes bis zum Tag des Wiederantrittes des Dienstes ein Dreißigstel des Monatsbezuges abzuziehen. Umfaßt ein solcher Fall einen ganzen Kalendermonat, entfällt für den betreffenden Monat der Anspruch auf Monatsbezug. Bereits ausbezahlte, nicht gebührende Bezüge sind hereinzubringen.
+(3) Ist jedoch im Fall des Abs. 1 Z 1 der Beamte nach Beendigung des Karenzurlaubs am Dienstantritt wegen Krankheit, Unfall oder anderer wichtiger seine Person betreffende Gründe, an denen ihn kein Verschulden trifft, verhindert, tritt an die Stelle des Tages des Wiederantritts des Dienstes der auf das Ende des Karenzurlaubs folgende Arbeitstag.
+(4) Die Dienstbezüge eines Beamten, der gemäß § 17 Abs. 3 oder 4 letzter Satz, § 19 oder § 78b BDG 1979 außer Dienst gestellt wurde, entfallen für die Dauer der Außerdienststellung. Abs. 2 ist mit der Maßgabe anzuwenden, daß an die Stelle des Karenzurlaubes die Außerdienststellung und an die Stelle des Monatsbezuges die Dienstbezüge im Sinne des § 12d Abs. 4 (einschließlich der Geldleistungen für zeit- oder mengenmäßige Mehrleistungen) treten.
+(5) Unbeschadet des Abs. 4 kann ein Universitätsprofessor oder ein Universitätsdozent, der Mitglied des Europäischen Parlaments oder der Kommission der Europäischen Gemeinschaften ist, für eine Tätigkeit in Forschung und Lehre und die Prüfungstätigkeit Ansprüche auf Dienstbezüge erwerben. Die Dienstbezüge für diese Tätigkeit gebühren entsprechend den tatsächlich erbrachten Leistungen, höchstens jedoch im Ausmaß von 25% jener Dienstbezüge, auf die der Beamte Anspruch hätte, wenn er nicht außer Dienst gestellt wäre.
+
+## § 12d
+<!-- {"label":"§ 12d","id":"NOR40031034","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+**Bezüge bei Dienstfreistellung nach § 17 Abs. 1 BDG 1979**
+§ 12d. (1) Eine dem Beamten unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung gemäß § 17 Abs. 1 BDG 1979 bewirkt eine Kürzung der Dienstbezüge, die dem prozentuellen Ausmaß der Dienststunden entspricht, die im betreffenden Kalenderjahr durch die Dienstfreistellung entfallen sollen, mindestens jedoch im Ausmaß von 25% dieser Dienstbezüge. Ausgenommen sind die Ansprüche nach der Reisegebührenvorschrift 1955, BGBl. Nr. 133. Abweichend vom § 6 wird diese Kürzung für den Zeitraum wirksam, für den dem Beamten die Dienstfreistellung gewährt wurde. Die Dienstbezüge eines Beamten, der Mitglied des Nationalrates, des Bundesrates oder eines Landtages ist und der weder dienstfrei noch außer Dienst gestellt ist, sind um 25% zu kürzen.
+(2) Überschreitet der Beamte im Durchrechnungszeitraum das festgelegte prozentuelle Ausmaß der Dienstfreistellung nach Abs. 1, erhöht sich das Ausmaß der Bezugskürzung für den Durchrechnungszeitraum entsprechend. Der Beamte hat die dadurch entstandenen Übergenüsse abweichend vom § 13a Abs. 1 in jedem Fall dem Bund zu ersetzen.
+(3) Unterschreitet der Beamte im Durchrechnungszeitraum das festgelegte prozentuelle Ausmaß der Dienstfreistellung nach Abs. 1, vermindert sich das Ausmaß der Bezugskürzung für den Durchrechnungszeitraum entsprechend, darf aber 25% der Dienstbezüge nicht unterschreiten. Die Differenz ist dem Beamten nachzuzahlen.
+(4) Dienstbezüge im Sinne des Abs. 1 sind alle auf Grund des Dienstverhältnisses nach dienst- und besoldungsrechtlichen Vorschriften gebührenden Geldleistungen mit Ausnahme jener Geldleistungen, mit denen zeit- oder mengenmäßige Mehrleistungen abgegolten werden. Geldleistungen für zeit- oder mengenmäßige Mehrleistungen gebühren im Durchrechnungszeitraum nur, wenn der Beamte die volle Wochendienstleistung oder im Fall des Abs. 5 die durchschnittliche Auslastung durch die hauptberufliche Funktion überschreitet.
+(5) Bei der Bemessung der Bezüge gemäß Abs. 1 erster Satz ist für jene Beamte, für die gesetzlich keine Wochenarbeitszeit festgelegt ist, von der Erfüllung der Dienstpflichten im Ausmaß der durchschnittlichen Auslastung durch die hauptberufliche Funktion auszugehen. Ist durch die Ausübung des Mandates die vollständige Erfüllung der Dienstpflichten nicht möglich, so verringern sich die Bezüge im selben Ausmaß, um das die durchschnittliche Auslastung unterschritten wird.
+
+## § 12e
+<!-- {"label":"§ 12e","id":"NOR40031036","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+Bezüge bei Dienstfreistellung nach § 78a Abs. 1 BDG 1979
+§ 12e. (1) Eine dem Beamten auf Ansuchen unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung gemäß § 78a Abs. 1 BDG 1979 bewirkt eine Kürzung der Dienstbezüge, die dem Ausmaß der Dienststunden entspricht, die durch die Dienstfreistellung entfallen, ausgenommen die Ansprüche nach der Reisegebührenvorschrift 1955, BGBl. Nr. 133. Wird das Ausmaß der Dienstfreistellung nicht einheitlich für alle Wochen eines Kalendervierteljahres festgelegt, ist für das Ausmaß der Kürzung der Monatsdurchschnitt des jeweiligen Kalendervierteljahres heranzuziehen. Abweichend vom § 6 wird diese Kürzung für den Zeitraum wirksam, für den dem Beamten die Dienstfreistellung gewährt wurde.
+(2) Dienstbezüge im Sinne des Abs. 1 sind alle auf Grund des Dienstverhältnisses nach dienst- und besoldungsrechtlichen Vorschriften gebührenden Geldleistungen.
+
+## § 12f
+<!-- {"label":"§ 12f","id":"NOR40031039","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+Bezüge bei Herabsetzung der regelmäßigen Wochendienstzeit
+oder der Lehrverpflichtung und bei Teilzeitbeschäftigung
+§ 12f. (1) Bei einem Beamten,
 - 1. dessen regelmäßige Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 herabgesetzt worden ist oder
-- 2. der eine Teilzeitbeschäftigung nach den §§ 15g oder 15h MSchG oder nach den §§ 8 oder 8a EKUG in Anspruch nimmt,
-entfällt jener Teil des Monatsbezuges, mit dem zeit- und mengenmäßige Mehrleistungen abgegolten werden. Dieser Entfall tritt nicht ein, wenn der Beamte in einem Ausmaß zu zeitlichen Mehrleistungen herangezogen wird, daß er mit seiner gesamten Dienstleistung die im betreffenden Kalendermonat für Vollbeschäftigung vorgesehene Dienstzeit überschreitet. Der übrige Teil des Monatsbezuges gebührt in dem Ausmaß, das dem Anteil der herabgesetzten Wochendienstzeit an der für eine Vollbeschäftigung vorgesehenen Dienstzeit entspricht. Der Entfall und die Verminderung werden abweichend vom § 6 für den Zeitraum wirksam, für den die Maßnahme nach den Z 1 und 2 gilt. In den Fällen der Z 2 ruht der Anspruch auf Kinderzulage, soweit diese gemäß § 3 Abs. 2 des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, eine Erhöhung des Karenzurlaubsgeldes bewirkt.
-(10a) Der Monatsbezug eines Lehrers, dessen Lehrverpflichtung nach
+- 2. der eine Teilzeitbeschäftigung nach den §§ 15h und 15i MSchG oder nach den §§ 8 oder 8a VKG in Anspruch nimmt,
+entfällt jener Teil des Monatsbezuges, mit dem zeit- und mengenmäßige Mehrleistungen abgegolten werden. Dieser Entfall tritt nicht ein, wenn der Beamte in einem Ausmaß zu zeitlichen Mehrleistungen herangezogen wird, daß er mit seiner gesamten Dienstleistung die im betreffenden Kalendermonat für Vollbeschäftigung vorgesehene Dienstzeit überschreitet.
+(2) Der übrige Teil des Monatsbezuges gebührt in dem Ausmaß, das dem Anteil der herabgesetzten Wochendienstzeit an der für eine Vollbeschäftigung vorgesehenen Dienstzeit entspricht. Der Entfall und die Verminderung werden abweichend vom § 6 für den Zeitraum wirksam, für den die Maßnahme nach Abs. 1 Z 1 und 2 gilt. In den Fällen des Abs. 1 Z 2 ruht der Anspruch auf Kinderzulage, soweit diese gemäß § 3 Abs. 2 des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, eine Erhöhung des Karenzurlaubsgeldes bewirkt.
+(3) Der Monatsbezug eines Lehrers, dessen Lehrverpflichtung nach
 - 1. § 8 Abs. 2 Z 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr. 244/1965, oder
 - 2. § 44 Abs. 1 Z 1 des Landeslehrer-Dienstrechtsgesetzes 1984, BGBl. Nr. 302, oder
 - 3. § 44 Abs. 1 Z 1 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296,
 aus gesundheitlichen Gründen, die in der Person des Lehrers liegen, herabgesetzt ist, gebührt im Ausmaß von 75%. Ist die Lehrverpflichtung auf ein Ausmaß von mehr als 75% herabgesetzt, gebührt jedoch der Monatsbezug in dem Ausmaß, das dem Anteil der herabgesetzten Lehrverpflichtung an der vollen Lehrverpflichtung entspricht. Die Verminderung wird abweichend vom § 6 für den Zeitraum wirksam, für den die Maßnahme nach den Z 1 bis 3 gilt.
-(11) Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 anzuwenden sind, und die Erzieherzulage sowie - bei Erfüllung der dort genannten Anspruchsvoraussetzungen - auch die Dienstzulage (Lehrzulage) gemäß § 52 Abs. 1 bleiben von den Abs. 2, 10 und 10a unberührt.
-(12) Für die Dauer der Dienstleistungszeit nach § 213a Abs. 2 oder § 213b Abs. 2 BDG 1979 gebührt dem Lehrer der Monatsbezug in dem Ausmaß, das
+(4) Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 anzuwenden sind, und die Erzieherzulage sowie - bei Erfüllung der dort genannten Anspruchsvoraussetzungen - auch die Dienstzulage (Lehrzulage) gemäß § 52 Abs. 1 bleiben von den Abs. 1 bis 3 und von § 12e unberührt.
+
+## § 12g
+<!-- {"label":"§ 12g","id":"NOR40031041","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+Bezüge bei Herabsetzung der Lehrverpflichtung mit
+geblockter Dienstleistung
+§ 12g. (1) Für die Dauer der Dienstleistungszeit nach § 213a Abs. 2 oder § 213b Abs. 2 BDG 1979 gebührt dem Lehrer der Monatsbezug in dem Ausmaß, das
 - 1. seiner besoldungsrechtlichen Stellung und
 - 2. dem Ausmaß seiner Lehrverpflichtung im jeweiligen Schuljahr und
-- 3. dem Anteil der Dienstleistungszeit an der gesamten Rahmenzeit
-entspricht. Auf die nach Abschnitt V dieses Bundesgesetzes gebührenden Dienstzulagen und Ergänzungszulagen und auf die Erzieherzulage ist die Aliquotierungsbestimmung des ersten Satzes nicht anzuwenden. Allfällige Nebengebühren gebühren während der Dienstleistungszeit in demjenigen Ausmaß, in dem sie gebühren würden, wenn keine Freistellung gewährt worden wäre.
-(13) Für die Dauer der Freistellung nach § 213a oder § 213b BDG 1979 gebührt dem Lehrer der Monatsbezug, der
+- 3. dem Anteil der Dienstleistungszeit an der gesamten Rahmenzeit entspricht. Auf die nach Abschnitt V dieses Bundesgesetzes gebührenden Dienstzulagen und Ergänzungszulagen und auf die Erzieherzulage ist die Aliquotierungsbestimmung des ersten Satzes nicht anzuwenden. Allfällige Nebengebühren gebühren während der Dienstleistungszeit in demjenigen Ausmaß, in dem sie gebühren würden, wenn keine Freistellung gewährt worden wäre.
+(2) Für die Dauer der Freistellung nach § 213a oder § 213b BDG 1979 gebührt dem Lehrer der Monatsbezug, der
 - 1. seiner besoldungsrechtlichen Stellung und
 - 2. dem durchschnittlichen Ausmaß seiner Lehrverpflichtung während der Rahmenzeit
-entspricht. Während der Freistellung gebühren keine der im Abs. 12 zweiter Satz angeführten Zulagen und - abgesehen von einer allfälligen Jubiläumszuwendung - keine Nebengebühren.
-(14) Ändert sich das Ausmaß der Lehrverpflichtung während der Dienstleistungszeit oder wird die Freistellung vorzeitig beendet, so sind die für die Dauer der Rahmenzeit gebührenden Bezüge, soweit erforderlich, neu zu berechnen. Gegen eine sich daraus ergebende Bundesforderung kann Empfang in gutem Glauben nicht eingewendet werden.
-(15) Scheidet der Lehrer vor Ablauf der Rahmenzeit aus dem Dienststand oder aus der Besoldungsgruppe der Lehrer aus, so sind die während des abgelaufenen Teiles der Rahmenzeit gebührenden Bezüge unter Berücksichtigung der bis zum Ausscheiden tatsächlich erbrachten Dienstleistung neu zu berechnen. Eine sich daraus allenfalls ergebende Bundesforderung ist zunächst unter Anwendung des § 39 des Pensionsgesetzes 1965 durch Abzug von den Ruhebezügen des Lehrers hereinzubringen. Gegen eine solche Bundesforderung kann Empfang in gutem Glauben nicht eingewendet werden. Ist eine Hereinbringung durch Abzug von den Ruhebezügen nicht möglich, so ist die Ersatzpflicht durch Bescheid festzusetzen. Solche Bescheide sind nach dem VVG, BGBl. Nr. 53/1991, zu vollstrecken.
+entspricht. Während der Freistellung gebühren keine der im Abs. 1 zweiter Satz angeführten Zulagen und - abgesehen von einer allfälligen Jubiläumszuwendung - keine Nebengebühren.
+(3) Ändert sich das Ausmaß der Lehrverpflichtung während der Dienstleistungszeit oder wird die Freistellung vorzeitig beendet, so sind die für die Dauer der Rahmenzeit gebührenden Bezüge, soweit erforderlich, neu zu berechnen. Gegen eine sich daraus ergebende Bundesforderung kann Empfang in gutem Glauben nicht eingewendet werden.
+(4) Scheidet der Lehrer vor Ablauf der Rahmenzeit aus dem Dienststand oder aus der Besoldungsgruppe der Lehrer aus, so sind die während des abgelaufenen Teiles der Rahmenzeit gebührenden Bezüge unter Berücksichtigung der bis zum Ausscheiden tatsächlich erbrachten Dienstleistung neu zu berechnen. Eine sich daraus allenfalls ergebende Bundesforderung ist zunächst unter Anwendung des § 39 des Pensionsgesetzes 1965 durch Abzug von den Ruhebezügen des Lehrers hereinzubringen. Gegen eine solche Bundesforderung kann Empfang in gutem Glauben nicht eingewendet werden. Ist eine Hereinbringung durch Abzug von den Ruhebezügen nicht möglich, so ist die Ersatzpflicht durch Bescheid festzusetzen. Solche Bescheide sind nach dem VVG, BGBl. Nr. 53/1991, zu vollstrecken.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40031042","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+**Bezüge bei Suspendierung**
+§ 13. Ist der Beamte suspendiert und sein Monatsbezug aus diesem Anlaß gekürzt worden, so wird die Kürzung endgültig, wenn
+- 1. der Beamte strafgerichtlich verurteilt wird,
+- 2. über ihn im Disziplinarverfahren eine Geldstrafe oder die Entlassung verhängt wird oder
+- 3. er während des strafgerichtlichen oder des Disziplinarverfahrens aus dem Dienstverhältnis austritt.
+Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbehaltenen Beträge dem Beamten nachzuzahlen.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR40010656","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -502,22 +529,22 @@ monatlich, jedenfalls aber die Kosten eines vom Beamten zu benützenden innerst�
 (9) Der Fahrtkostenzuschuß gilt als Aufwandsentschädigung.
 
 ## § 20c
-<!-- {"label":"§ 20c","id":"NOR40020207","since":"2000-10-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 20c","id":"NOR40031115","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Jubiläumszuwendung
 § 20c. (1) Dem Beamten kann aus Anlaß der Vollendung einer Dienstzeit von 25 und 40 Jahren für treue Dienste eine Jubiläumszuwendung gewährt werden. Die Jubiläumszuwendung beträgt bei einer Dienstzeit von 25 Jahren 200 vH und bei einer Dienstzeit von 40 Jahren 400 vH des Monatsbezuges, der der besoldungsrechtlichen Stellung des Beamten in dem Monat entspricht, in den das Dienstjubiläum fällt.
 (2) Zur Dienstzeit im Sinne des Abs. 1 zählen:
 - 1. die im bestehenden Dienstverhältnis zurückgelegte Zeit, soweit sie für die Vorrückung wirksam ist, einschließlich der als Richteramtsanwärter zurückgelegten Zeit,
 - 2. die im § 12 Abs. 2 und 2f angeführten Zeiten, soweit sie für die Ermittlung des Vorrückungsstichtages berücksichtigt wurden,
-- 3. die in Teilbeschäftigung in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft zurückgelegten Zeiten, soweit sie für die Vorrückung wirksam sind,
-- 4. die im Ausbildungs- oder Dienstverhältnis zu einer inländischen Gebietskörperschaft zurückgelegten Zeiten, die für die Vorrückung bloß deshalb nicht wirksam sind, weil sie vor der Vollendung des 18. Lebensjahres liegen oder durch die Anwendung der Überstellungsbestimmungen für die Vorrückung unwirksam geworden sind,
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 87/2002)
+- 4. die im Ausbildungs- oder Dienstverhältnis zu einer inländischen Gebietskörperschaft, einem inländischen Gemeindeverband oder einer gemäß § 12 Abs. 2f diesen Einrichtungen gleichzuhaltenden Einrichtung zurückgelegten Zeiten, die für die Vorrückung bloß deshalb nicht wirksam sind, weil sie vor der Vollendung des 18. Lebensjahres liegen oder durch die Anwendung der Überstellungsbestimmungen für die Vorrückung unwirksam geworden sind,
 - 5. Dienstzeiten als Universitäts(Hochschul)assistent, die gemäß § 49 in der bis zum Ablauf des 30. September 1988 geltenden Fassung für die Vorrückung nicht wirksam sind,
 - 6. die in einem Unternehmen zurückgelegte Zeit, wenn das Unternehmen vom Bund übernommen worden und der Bund gegenüber den Dienstnehmern in die Rechte des Dienstgebers eingetreten ist.
 (2a) Die in einem Dienstverhältnis zu einer anderen inländischen Gebietskörperschaft als dem Bund oder bei einer den angeführten Einrichtungen vergleichbaren Einrichtung nach § 12 Abs. 2f zurückgelegten Zeiten zählen jedoch nicht zur Dienstzeit im Sinne des Abs. 1, wenn sie bei dieser Gebietskörperschaft oder dieser vergleichbaren Einrichtung einen Anspruch auf eine vergleichbare Jubiläumszuwendung bewirkt haben oder für einen künftigen derartigen Anspruch zählen.
 (3) Die Jubiläumszuwendung im Ausmaß von 400 vH des Monatsbezuges kann auch gewährt werden, wenn der Beamte nach einer Dienstzeit von mindestens 35 Jahren
 - 1. durch Tod aus dem Dienststand ausscheidet oder
 - 2. aus einem anderen Grund aus dem Dienststand ausscheidet und spätestens am Tag des Ausscheidens seinen 738. Lebensmonat vollendet oder
-- 3. gemäß § 15 oder § 15a, jeweils in Verbindung mit § 236b oder § 236c Abs. 1 oder 4 BDG 1979, oder gemäß § 87 Abs. 1 in Verbindung mit § 166c oder § 166d des Richterdienstgesetzes, BGBl. Nr. 305/1961, in den Ruhestand versetzt wird.
+- 3. gemäß § 15 oder § 15a, jeweils in Verbindung mit § 236b oder § 236c Abs. 1 oder 4 BDG 1979, oder gemäß § 87 Abs. 1 in Verbindung mit § 166d oder § 166e des Richterdienstgesetzes, BGBl. Nr. 305/1961, in den Ruhestand versetzt wird.
 In diesen Fällen ist der Jubiläumszuwendung der Monatsbezug im Zeitpunkt des Ausscheidens aus dem Dienststand zugrunde zu legen.
 (4) Hat der Beamte die Voraussetzung für die Gewährung einer Jubiläumszuwendung erfüllt und ist er gestorben, ehe die Jubiläumszuwendung ausgezahlt worden ist, so kann die Jubiläumszuwendung seinen versorgungsberechtigten Hinterbliebenen zur ungeteilten Hand ausgezahlt werden.
 (5) Die Jubiläumszuwendung ist gemeinsam mit dem Monatsbezug oder Ruhebezug für den Monat Jänner oder Juli auszuzahlen, der dem Monat
@@ -580,7 +607,7 @@ entstanden sind, deren Ursache zwingend in der früheren Auslandsverwendung lieg
 (13) (Anm.: aufgehoben durch BGBl. I Nr. 87/2001)
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40031116","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 22","id":"NOR40031117","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Pensionsbeitrag
 § 22. (1) Der Beamte hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenußfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
@@ -777,7 +804,7 @@ ______________________________________________________________
 (3) Die §§ 8 und 10 sind auf die Zeiträume von vier und zwei Jahren anzuwenden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40013842","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 30","id":"NOR40031123","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Funktionszulage
 § 30. (1) Dem Beamten des Allgemeinen Verwaltungsdienstes gebührt
@@ -833,7 +860,7 @@ A 5 1 20,9 25,1 29,3 33,5
 (3a) Erfüllt ein Beamter mit Anspruch auf eine Funktionszulage der Funktionsstufe 3 der Funktionsgruppe 6 der Verwendungsgruppe A 1 außerdem alle zeitlichen Voraussetzungen für den Anfall der Funktionszulage der Funktionsstufe 4 der Funktionsgruppe 5 der Verwendungsgruppe A 1, so gebührt ihm anstelle seiner Funktionszulage die betraglich höhere Funktionszulage der Funktionsstufe 4 der Funktionsgruppe 5.
 (4) Durch die für die Funktionsgruppen 5 und 6 der Verwendungsgruppe A 1 und die Funktionsgruppe 8 der Verwendungsgruppe A 2 vorgesehene Funktionszulage gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Funktionszulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (5) Ist ein Beamter einer niedrigeren Verwendungsgruppe dauernd mit der Ausübung einer Funktion einer höheren Verwendungsgruppe betraut, gebührt ihm die für diese Funktion in der höheren Verwendungsgruppe vorgesehene Funktionszulage anstelle der in seiner Verwendungsgruppe vorgesehenen Funktionszulage. Ist jedoch letztere höher, so gebührt sie anstelle der in der höheren Verwendungsgruppe vorgesehenen Funktionszulage.
-(6) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Beamten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt bei der Anwendung der Abs. 1 bis 5 an die Stelle der dauernden Betrauung einer Funktion die Übertragung einer Funktion für einen Zeitraum, der nach Bestätigung der Dienstbehörde ein Jahr übersteigen soll.
+(6) In Dienstbereichen, bei denen es nach der Natur des Dienstes notwendig ist, die Beamten nach einiger Zeit zu einer anderen Dienststelle zu versetzen, tritt bei der Anwendung der Abs. 1 bis 5 an die Stelle der dauernden Betrauung mit einer Funktion die Übertragung einer Funktion für einen Zeitraum, der nach Bestätigung der Dienstbehörde ein Jahr übersteigen soll.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40013844","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -921,10 +948,10 @@ besonderen Fällen
 - 2. diese Verwendung einer höheren Verwendungsgruppe zugeordnet ist als jener, der der Beamte angehört.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40010689","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 35","id":"NOR40031124","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Verwendungsänderung und Versetzung
-§ 35. (1) Wird ein Beamter durch Verwendungsänderung oder durch Versetzung von seinem bisherigen Arbeitsplatz abberufen oder ändert sich die Verwendung des Beamten durch Änderung der Bewertung des Arbeitsplatzes gemäß § 3 Abs. 3 BDG 1979 und ist in diesen Fällen für die neue Verwendung
+**Verwendungsänderung und Versetzung**
+§ 35. (1) Wird ein Beamter durch Verwendungsänderung oder durch Versetzung von seinem bisherigen Arbeitsplatz abberufen oder ändert sich die Verwendung des Beamten durch Änderung der Bewertung des Arbeitsplatzes gemäß § 2 Abs. 3 BDG 1979 und ist in diesen Fällen für die neue Verwendung
 - 1. eine niedrigere Funktionszulage vorgesehen, so gebührt ihm für die Zeit nach dem Ablauf des Monats, in dem die Zuweisung erfolgt ist, anstelle der bisherigen Funktionszulage die für die neue Funktion vorgesehene Funktionszulage,
 - 2. keine Funktionszulage vorgesehen, so entfällt für die Zeit nach dem Ablauf des Monats, in dem die Zuweisung erfolgt ist, die bisherige Funktionszulage ersatzlos.
 (2) Wird der Beamte von einem Arbeitsplatz aus Gründen abberufen, die vom Beamten nicht zu vertreten sind, und war in diesen Fällen der bisherige Arbeitsplatz des Beamten
@@ -941,7 +968,7 @@ angehört hat,
 (5) Gründe, die vom Beamten nicht zu vertreten sind, sind insbesondere
 - 1. Organisationsänderungen und
 - 2. Krankheit oder Gebrechen, wenn sie der Beamte nicht vorsätzlich herbeigeführt hat.
-(6) Endet der Zeitraum einer befristeten Ernennung oder einer befristeten Betrauung nach § 141 Abs. 2 Z 2 BDG 1979 ohne Weiterbestellung oder wird der Beamte von einem Arbeitsplatz der Funktionsgruppen 7, 8 oder 9 der Verwendungsgruppe A 1 oder von einem Arbeitsplatz, mit dem er gemäß § 141a Abs. 9 und 10 BDG 1979 - nicht dauernd - betraut worden ist, abberufen, gebührt ihm ab dem nächstfolgenden Monatsersten das für die neue Einstufung vorgesehene Fixgehalt oder das für die neue Einstufung vorgesehene Gehalt einschließlich einer allfälligen Funktionszulage. Die Abs. 2 und 3 sind in diesen Fällen nicht anzuwenden.
+(6) Endet der Zeitraum einer befristeten Ernennung oder einer befristeten Betrauung nach § 141 Abs. 2 Z 2 BDG 1979 ohne Weiterbestellung oder wird der Beamte von einem Arbeitsplatz der Funktionsgruppen 7, 8 oder 9 der Verwendungsgruppe A 1 oder von einem Arbeitsplatz, mit dem er gemäß § 141a Abs. 9 und 10 BDG 1979 nicht dauernd betraut worden ist, abberufen, gebührt ihm ab dem nächstfolgenden Monatsersten das für die neue Einstufung vorgesehene Fixgehalt oder das für die neue Einstufung vorgesehene Gehalt einschließlich einer allfälligen Funktionszulage. Die Abs. 2 und 3 sind in diesen Fällen nicht anzuwenden.
 (6a) Solange der Beamte der betreffenden Verwendungsgruppe angehört und er nicht schriftlich einer niedrigeren Einstufung zustimmt, bleibt eine auf Grund der Wahrungsbestimmungen der Abs. 2 oder 3 Z 1 oder auf Grund des Abs. 6 für die Bemessung der Funktionszulage heranzuziehende Funktionsgruppe auch bei neuerlichen Verwendungsänderungen oder Versetzungen gewahrt, wenn diese aus Gründen erfolgen, die vom Beamten nicht zu vertreten sind.
 (7) Erfolgt die Verwendungsänderung oder die Versetzung mit einem Monatsersten, so werden die besoldungsrechtlichen Folgen abweichend von den Abs. 1 und 6 mit dem betreffenden Monatsersten wirksam.
 (8) Wird der Bescheid, mit dem die Versetzung oder Verwendungsänderung nach Abs. 1 oder 6 verfügt worden ist, im Zuge des betreffenden Verfahrens aufgehoben, so gebührt dem Beamten für die Zeit, in der er wegen dieser Versetzung oder Verwendungsänderung wegen Anwendung der Abs. 1 bis 7 einen geringeren Monatsbezug erhalten hat, anstelle dieses Monatsbezuges jener Monatsbezug, der ihm gebührt hätte, wenn er auf dem bisherigen Arbeitsplatz verblieben wäre.
@@ -1126,7 +1153,7 @@ des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 
 (5) Auf die Vergütung nach den Abs. 3 und 4 sind die für Wachebeamte geltenden Bestimmungen des § 82 Abs. 2 und 4 bis 8 mit der Maßgabe anzuwenden, daß für die im Abs. 3 Z 3 und 4 angeführten Beamten die Bestimmungen für die Wachebeamten des Sicherheitswachdienstes gelten.
 
 ## § 40b
-<!-- {"label":"§ 40b","id":"NOR40031139","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 40b","id":"NOR40031141","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Vergütung im militärluftfahrttechnischen Dienst
 § 40b. (1) Den Beamten des Allgemeinen Verwaltungsdienstes gebührt eine monatliche Vergütung, wenn sie
@@ -1150,7 +1177,7 @@ Vergütung im militärluftfahrttechnischen Dienst
 in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs. 4a für den Zeitraum wirksam, für den die Maßnahme nach Z 1 oder 2 gilt.
 
 ## § 40c
-<!-- {"label":"§ 40c","id":"NOR40031143","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 40c","id":"NOR40031145","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Vergütung für die Erfüllung von ärztlichen oder zahnärztlichen
 Aufgaben im Rahmen einer öffentlichen Krankenanstalt
@@ -1473,7 +1500,7 @@ Abgeltung der Lehrtätigkeit der Universitätsassistenten
 (6) Während des Ruhens der Amtszulage gemäß Abs. 5 gebührt dem Stellvertreter die Amtszulage in dem Ausmaß, auf das der Vertretene Anspruch gehabt hätte.
 
 ## § 53b
-<!-- {"label":"§ 53b","id":"NOR40031147","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 53b","id":"NOR40031148","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Vergütung für die Erfüllung von ärztlichen oder zahnärztlichen
 Aufgaben im Rahmen einer öffentlichen Krankenanstalt
@@ -2318,16 +2345,16 @@ _____________________________________________________________
 (6) Durch das Fixgehalt und die nach § 66 gebührende Vergütung sind alle Mehrleistungen des Schul- oder Fachinspektors in zeitlicher und mengenmäßiger Hinsicht abgegolten. 13,65% des Fixgehaltes gelten als Abgeltung für zeitliche Mehrleistungen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12117412","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 66","id":"NOR40031162","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Vergütung für die Schul- und Fachinspektion
-§ 66. (1) Dem Beamten der Besoldungsgruppe „Schul- und Fachinspektoren'' gebührt eine nicht ruhegenußfähige monatliche Vergütung in der Höhe von 3,5% seines Gehaltes.
+§ 66. (1) Dem Beamten der Besoldungsgruppe „Schul- und Fachinspektoren” gebührt eine nicht ruhegenußfähige monatliche Vergütung in der Höhe von 3,5% seines Gehaltes.
 (2) Auf die nach Abs. 1 gebührende Vergütung sind anzuwenden:
 - 1. § 15 Abs. 1 letzter Satz,
 - 2. § 15 Abs. 4 und 5,
 - 3. § 15a Abs. 2 und
 - 4. die für die nebengebührenzulagenrechtliche Behandlung von Überstunden maßgebenden Bestimmungen des Nebengebührenzulagengesetzes.
-(3) Anfall, Änderung und Einstellung dieser Vergütung werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall, die Änderung oder die Einstellung bewirkt. Die Bestimmungen des § 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
+(3) Anfall, Änderung und Einstellung dieser Vergütung werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall, die Änderung oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40031165","since":"2001-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -2475,10 +2502,10 @@ der betreffenden Verwendungsgruppe ergibt.
 - 2. diese Verwendung einer höheren Verwendungsgruppe zugeordnet ist als jener, der der Beamte angehört.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40010720","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 76","id":"NOR40031167","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Verwendungsänderung und Versetzung
-§ 76. (1) Wird ein Beamter des Exekutivdienstes durch Verwendungsänderung oder durch Versetzung von seinem bisherigen Arbeitsplatz abberufen oder ändert sich die Verwendung des Beamten durch Änderung der Bewertung des Arbeitsplatzes gemäß § 3 Abs. 3 BDG 1979 und ist in diesen Fällen für die neue Verwendung
+§ 76. (1) Wird ein Beamter des Exekutivdienstes durch Verwendungsänderung oder durch Versetzung von seinem bisherigen Arbeitsplatz abberufen oder ändert sich die Verwendung des Beamten durch Änderung der Bewertung des Arbeitsplatzes gemäß § 2 Abs. 3 BDG 1979 und ist in diesen Fällen für die neue Verwendung
 - 1. eine niedrigere Funktionszulage vorgesehen, so gebührt ihm für die Zeit nach dem Ablauf des Monats, in dem die Zuweisung erfolgt ist, anstelle der bisherigen Funktionszulage die für die neue Funktion vorgesehene Funktionszulage,
 - 2. keine Funktionszulage vorgesehen, so entfällt für die Zeit nach dem Ablauf des Monats, in dem die Zuweisung erfolgt ist, die bisherige Funktionszulage ersatzlos.
 (2) Erfolgt die Verwendungsänderung oder die Versetzung mit einem Monatsersten, so werden die besoldungsrechtlichen Folgen mit dem betreffenden Monatsersten wirksam.
@@ -2622,7 +2649,7 @@ E 1 79,5
 (4) Von der Wachdienstzulage und dem der Wachdienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40010727","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 82","id":"NOR40031169","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Vergütung für besondere Gefährdung
 § 82. (1) Dem exekutivdienstfähigen Beamten des Exekutivdienstes gebührt für die mit seiner dienstplanmäßigen Tätigkeit verbundene besondere Gefährdung an Stelle der im § 19b vorgesehenen Nebengebühr eine monatliche Vergütung von 7,30% des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V, soweit nicht für seine Verwendung gemäß Abs. 3 ein höheres Ausmaß festgesetzt ist.
@@ -2638,7 +2665,7 @@ Die Verordnung bedarf der Zustimmung des Bundesministers für öffentliche Leist
 - 2. § 15 Abs. 4 und 5,
 - 3. § 15a Abs. 2 und
 - 4. die für die nebengebührenzulagenrechtliche Behandlung der Gefahrenzulage maßgebenden Bestimmungen des Nebengebührenzulagengesetzes.
-(6a) Anfall, Änderung und Einstellung dieser Vergütung werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall, die Änderung oder die Einstellung bewirkt. Die Bestimmungen des § 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
+(6a) Anfall, Änderung und Einstellung dieser Vergütung werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall, die Änderung oder die Einstellung bewirkt. Die Bestimmungen der §§ 12c bis 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
 (7) Die für die nebengebührenzulagenrechtliche Behandlung der Gefahrenzulage maßgebenden Bestimmungen des Nebengebührenzulagengesetzes sind auch auf den Erhöhungsbetrag nach den Abs. 2 und 4 anzuwenden.
 (8) Die Abs. 1 bis 7 sind auf die Teilnehmer an der kursmäßigen Grundausbildung an der Justizwachschule nicht anzuwenden.
 
@@ -2729,7 +2756,7 @@ Ausgleichsmaßnahme für entgangenes Schmerzensgeld
 (2) Wird ein Beamter einer anderen Besoldungsgruppe in die Besoldungsgruppe des Exekutivdienstes überstellt, so richtet sich seine besoldungsrechtliche Stellung nach seinem geltenden Vorrückungsstichtag. Soweit jedoch Zeiten bei der Ermittlung des Vorrückungsstichtages gemäß § 12 Abs. 6 oder 7 gekürzt worden sind, ist die besoldungsrechtliche Stellung von dem um diese bisher weggefallenen Zeiträume verbesserten Vorrückungsstichtag herzuleiten. Die §§ 8 und 10 sind in allen Fällen anzuwenden.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40013909","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 85","id":"NOR40031176","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 ABSCHNITT VIII
 MILITÄRISCHER DIENST
@@ -2766,7 +2793,7 @@ _____________________________________________________________
 18 3 657,9 2 608,3 1 975,5 1 705,2
 19 3 858,9 2 790,6 2 037,0 1 727,3
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
-(3) § 13 Abs. 1 ist auf Berufsmilitärpersonen mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 80 bis 84 des Heeresdisziplinargesetzes 1994, BGBl. Nr. 522, an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
+(3) § 13 ist auf Berufsmilitärpersonen mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 80 bis 84 des Heeresdisziplinargesetzes 1994, BGBl. Nr. 522, an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12109252","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -2821,7 +2848,7 @@ des Unterschiedsbetrages zwischen dem ruhegenußfähigen Monatsbezug für die Vo
 In diesem Fall ist das Fixgehalt jener Funktionsgruppe der Pensionsbemessung zugrunde zu legen, in der die Berufsmilitärperson zuletzt ein Fixgehalt bezogen hat.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40013913","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 89","id":"NOR40031177","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 UNTERABSCHNITT B
 Militärpersonen auf Zeit
@@ -2849,7 +2876,7 @@ _____________________________________________________________
 11 2 643,4 2 074,1 1 601,6 1 429,5 1 247,4
 12 2 788,3 2 129,6 1 641,8 1 451,8 1 260,7
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
-(3) § 13 Abs. 1 ist auf Militärpersonen auf Zeit mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 80 bis 84 des Heeresdisziplinargesetzes 1994 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
+(3) § 13 ist auf Militärpersonen auf Zeit mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 80 bis 84 des Heeresdisziplinargesetzes 1994 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12109256","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -2948,10 +2975,10 @@ der betreffenden Verwendungsgruppe ergibt.
 - 2. diese Verwendung einer höheren Verwendungsgruppe zugeordnet ist als jener, der die Militärperson angehört.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40010730","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 93","id":"NOR40031178","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Verwendungsänderung und Versetzung
-§ 93. (1) Wird eine Militärperson durch Verwendungsänderung oder durch Versetzung von ihrem bisherigen Arbeitsplatz abberufen oder ändert sich die Verwendung der Militärperson durch Änderung der Bewertung des Arbeitsplatzes gemäß § 3 Abs. 3 BDG 1979 und ist in diesen Fällen für die neue Verwendung
+**Verwendungsänderung und Versetzung**
+§ 93. (1) Wird eine Militärperson durch Verwendungsänderung oder durch Versetzung von ihrem bisherigen Arbeitsplatz abberufen oder ändert sich die Verwendung der Militärperson durch Änderung der Bewertung des Arbeitsplatzes gemäß § 2 Abs. 3 BDG 1979 und ist in diesen Fällen für die neue Verwendung
 - 1. eine niedrigere Funktionszulage vorgesehen, so gebührt der Militärperson für die Zeit nach dem Ablauf des Monats, in dem die Zuweisung erfolgt ist, anstelle der bisherigen Funktionszulage die für die neue Funktion vorgesehene Funktionszulage,
 - 2. keine Funktionszulage vorgesehen, so entfällt für die Zeit nach dem Ablauf des Monats, in dem die Zuweisung erfolgt ist, die bisherige Funktionszulage ersatzlos.
 (2) Wird die Militärperson von einem Arbeitsplatz aus Gründen abberufen, die von ihr nicht zu vertreten sind, und war in diesen Fällen der bisherige Arbeitsplatz der Militärperson
@@ -2967,7 +2994,7 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 (5) Gründe, die von der Militärperson nicht zu vertreten sind, sind insbesondere
 - 1. Organisationsänderungen und
 - 2. Krankheit oder Gebrechen, wenn sie der Beamte nicht vorsätzlich herbeigeführt hat.
-(6) Endet der Zeitraum einer befristeten Ernennung oder einer befristeten Betrauung nach § 152b Abs. 2 Z 2 BDG 1979 ohne Weiterbestellung oder wird die Militärperson von einem Arbeitsplatz der Funktionsgruppen 7, 8 oder 9 der Verwendungsgruppe M BO 1 oder von einem Arbeitsplatz, mit dem sie gemäß § 152c Abs. 11 und 12 BDG 1979 - nicht dauernd - betraut worden ist, abberufen, gebührt ihr ab dem nächstfolgenden Monatsersten das für die neue Einstufung vorgesehene Fixgehalt oder das für die neue Einstufung vorgesehene Gehalt einschließlich einer allfälligen Funktionszulage. Die Abs. 2 und 3 sind in diesen Fällen nicht anzuwenden.
+(6) Endet der Zeitraum einer befristeten Ernennung oder einer befristeten Betrauung nach § 152b Abs. 2 Z 2 BDG 1979 ohne Weiterbestellung oder wird die Militärperson von einem Arbeitsplatz der Funktionsgruppen 7, 8 oder 9 der Verwendungsgruppe M BO 1 oder von einem Arbeitsplatz, mit dem sie gemäß § 152c Abs. 11 und 12 BDG 1979 nicht dauernd betraut worden ist, abberufen, gebührt ihr ab dem nächstfolgenden Monatsersten das für die neue Einstufung vorgesehene Fixgehalt oder das für die neue Einstufung vorgesehene Gehalt einschließlich einer allfälligen Funktionszulage. Die Abs. 2 und 3 sind in diesen Fällen nicht anzuwenden.
 (6a) Solange die Militärperson der betreffenden Verwendungsgruppe angehört und sie nicht schriftlich einer niedrigeren Einstufung zustimmt, bleibt eine auf Grund der Wahrungsbestimmungen der Abs. 2 oder 3 Z 1 oder auf Grund des Abs. 6 für die Bemessung der Funktionszulage heranzuziehende Funktionsgruppe auch bei neuerlichen Verwendungsänderungen oder Versetzungen gewahrt, wenn diese aus Gründen erfolgen, die von der Militärperson nicht zu vertreten sind.
 (7) Erfolgt die Verwendungsänderung oder die Versetzung mit einem Monatsersten, so werden die besoldungsrechtlichen Folgen abweichend von den Abs. 1 und 6 mit dem betreffenden Monatsersten wirksam.
 (8) Wird der Bescheid, mit dem die Versetzung oder Verwendungsänderung nach Abs. 1 oder 6 verfügt worden ist, im Zuge des betreffenden Verfahrens aufgehoben, so gebührt der Militärperson für die Zeit, in der sie wegen dieser Versetzung oder Verwendungsänderung wegen der Anwendung der Abs. 1 bis 7 einen geringeren Monatsbezug erhalten hat, anstelle dieses Monatsbezuges jener Monatsbezug, der ihr gebührt hätte, wenn sie auf dem bisherigen Arbeitsplatz verblieben wäre.
@@ -3111,7 +3138,7 @@ die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betragli
 (Anm.: Abs. 6 und 7 aufgehoben durch BGBl. I Nr. 94/2000)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40013917","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 98","id":"NOR40031179","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Truppendienstzulage
 § 98. (1) Militärpersonen gebührt,
@@ -3122,7 +3149,7 @@ Truppendienstzulage
 M ZO 2,
 - 2. 40,2 Euro in den Verwendungsgruppen M BUO 1, M BUO 2,
 M ZUO 1, M ZUO 2 und MZCh.
-(3) Für die Militärpersonen, die auf Grund ihrer Ausbildung zur Verwendung als Militärpilot für einen Einsatz des Bundesheeres gemäß § 2 Abs. 1 lit. a des Wehrgesetzes 1990 befähigt sind und als Militärpilot verwendet werden, erhöht sich die Truppendienstzulage um das Fünffache des im Abs. 2 Z 1 genannten Betrages.
+(3) Für die Militärpersonen, die auf Grund ihrer Ausbildung zur Verwendung als Militärpilot für einen Einsatz des Bundesheeres gemäß § 2 Abs. 1 lit. a WG 2001 befähigt sind und als Militärpilot verwendet werden, erhöht sich die Truppendienstzulage um das Fünffache des im Abs. 2 Z 1 genannten Betrages.
 (4) Von der Truppendienstzulage und dem der Truppendienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 99
@@ -3372,7 +3399,7 @@ Oberassistentinnen (Leitende
 medizinisch-technische Oberassistenten) .......... 263,1 Euro.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40031181","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 112","id":"NOR40031182","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Vergütung für Beamte des Krankenpflegedienstes
 § 112. (1) Den Beamten des Krankenpflegedienstes gebührt für die mit ihrer Dienstleistung verbundenen besonderen Belastungen eine monatliche Vergütung. Diese Vergütung beträgt
@@ -3458,7 +3485,7 @@ vorgesehene Wertsicherung.
 die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, mit folgender Abweichung anzuwenden: Übersteigt die Grundvergütung für eine Naturalwohnung, deren tatsächliche Benützung nach § 80 Abs. 9 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen Beamten des Ruhestandes oder Hinterbliebenen des Beamten, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, ab dem 1. Juli 1998, aber noch vor dem 1. April 2005, gestattet worden ist, 25 vH des Haushaltseinkommens des Naturalwohnungsbenützers und der mit ihm im gemeinsamen Haushalt lebenden Personen, kann mit Zustimmung des Bundesministers für öffentliche Leistung und Sport die Grundvergütung bis längstens 31. März 2005 mit einem niedrigeren Hundertsatz bemessen werden.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40031187","since":"1998-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 113","id":"NOR40031188","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Vorrückungsstichtag
 § 113. (1) Ist ein früheres Bundesdienstverhältnis des Beamten beendet worden, weil die Einrichtung, in der er tätig war, aus dem Bund ausgegliedert worden ist, und hat der Beamte im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages bis zum Höchstausmaß von drei Jahren wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
@@ -4098,13 +4125,13 @@ Omnibuslenkerzulage
 eine Omnibuslenkerzulage von 59,2 Euro.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40013944","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 131","id":"NOR40031191","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Beamte in Unteroffiziersfunktion
-§ 131. (1) Beamten, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine für die Bemessung des Ruhegenusses anrechenbare Heeresdienstzulage in der Höhe von 179,6 Euro.
+§ 131. (1) Beamten, die nach § 61 Abs. 15 WG 2001 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine für die Bemessung des Ruhegenusses anrechenbare Heeresdienstzulage in der Höhe von 179,6 Euro.
 (2) § 98 ist auf die im Abs. 1 angeführten Beamten mit der Maßgabe anzuwenden, daß
 - 1. die Höhe der Truppendienstzulage 40,2 Euro beträgt und
-- 2. sich die Truppendienstzulage für Beamte, die auf Grund ihrer Ausbildung zur Verwendung als Militärpilot für einen Einsatz des Bundesheeres gemäß § 2 Abs. 1 lit. a des Wehrgesetzes 1990 befähigt sind und als Militärpilot verwendet werden, um das Fünffache des im § 98 Abs. 2 Z 1 genannten Betrages erhöht.
+- 2. sich die Truppendienstzulage für Beamte, die auf Grund ihrer Ausbildung zur Verwendung als Militärpilot für einen Einsatz des Bundesheeres gemäß § 2 Abs. 1 lit. a WG 2001 befähigt sind und als Militärpilot verwendet werden, um das Fünffache des im § 98 Abs. 2 Z 1 genannten Betrages erhöht.
 (3) Die §§ 123 und 124 sind auf die im Abs. 1 angeführten Beamten mit der Maßgabe anzuwenden, daß
 - 1. Sanitätsunteroffiziere mit
   - a) einer Berufsberechtigung zur Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege nach dem GuKG oder
@@ -4113,7 +4140,7 @@ Beamte in Unteroffiziersfunktion
   - a) einer im MTF-SHD-G vorgesehenen Berufsberechtigung zur Ausübung des betreffenden Sanitätshilfsdienstes gemäß dem MTF-SHD-G oder
   - b) der erfolgreich abgeschlossenen Sanitätsgrundausbildung oder einer weiteren erfolgreich abgeschlossenen Sanitätsausbildung im Bundesheer
 und einschlägiger Verwendung Beamten des Sanitätshilfsdienstes entsprechen.
-(4) § 13 Abs. 1 ist auf die im Abs. 1 angeführten Beamten mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 80 bis 84 des Heeresdisziplinargesetzes 1994 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
+(4) § 13 ist auf die im Abs. 1 angeführten Beamten mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 80 bis 84 des Heeresdisziplinargesetzes 1994 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
 ## § 132
 <!-- {"label":"§ 132","id":"NOR12109284","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -4784,7 +4811,7 @@ angehört, so ist auf sie § 146 (allenfalls in Verbindung mit § 147) auch dann
 (2) § 137 Abs. 3 und 4 ist anzuwenden.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR40031197","since":"1999-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 149","id":"NOR40031198","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 UNTERABSCHNITT G
 Berufsoffiziere
@@ -4839,14 +4866,14 @@ Dienstklasse IV ..................................... 72,1 Euro,
 (2) Für die Anwendung des § 127 Abs. 3 gilt die Heeresdienstzulage als Gehaltsbestandteil.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40013961","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 152","id":"NOR40031199","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Truppendienstzulage
 § 152. (1) Dem Berufsoffizier gebührt,
 - 1. solange er im Truppendienst verwendet wird,
 - 2. wenn er infolge eines im Truppendienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann,
 eine Truppendienstzulage von 79,5 Euro.
-(2) Für den Berufsoffizier, der auf Grund seiner Ausbildung zur Verwendung als Militärpilot für einen Einsatz des Bundesheeres gemäß § 2 Abs. 1 lit. a des Wehrgesetzes 1990 befähigt ist und als Militärpilot verwendet wird, erhöht sich die Truppendienstzulage um das Fünffache des im Abs. 1 genannten Betrages.
+(2) Für den Berufsoffizier, der auf Grund seiner Ausbildung zur Verwendung als Militärpilot für einen Einsatz des Bundesheeres gemäß § 2 Abs. 1 lit. a WG 2001 befähigt ist und als Militärpilot verwendet wird, erhöht sich die Truppendienstzulage um das Fünffache des im Abs. 1 genannten Betrages.
 (3) Von der Truppendienstzulage und dem der Truppendienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 153
@@ -5287,7 +5314,7 @@ Ausgleichstaxe nach dem Behinderteneinstellungsgesetz
 § 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40024715","since":"2001-12-29","amended_by":"BGBl. I Nr. 155/2001"} -->
+<!-- {"label":"§ 175","id":"NOR40031202","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Inkrafttreten
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -5441,7 +5468,6 @@ des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Jänner 1997,
 - 2. § 28 Abs. 1, § 31 Abs. 2, § 42 Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 55 Abs. 1, § 65 Abs. 1, § 72 Abs. 1, § 83a samt Überschrift, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 103 Abs. 2 und 5, § 109 Abs. 1, § 114 Abs. 2, § 118 Abs. 3 bis 5, § 138 Abs. 1 und § 145a samt Überschrift mit 1. Jänner 1998,
 - 3. § 13 Abs. 12 bis 15, § 22 Abs. 12 und die §§ 61 und 63a samt Überschriften mit 1. September 1998,
 - 4. § 22 Abs. 2 bis 5, § 40a Abs. 1, § 57 Abs. 7, 9 und 11, die §§ 59c bis 59e, § 60a Abs. 1, § 81 Abs. 1, § 98 Abs. 1, § 113c samt Überschrift, § 113d, § 130, § 143 Abs. 1 und § 152 Abs. 1 sowie die Aufhebung der §§ 32 und 33 samt Überschriften, des § 36 Abs. 3 und 4, der bisherigen Abs. 7 und 11 des § 57, des § 58 Abs. 9, des § 59 Abs. 13, des § 59a Abs. 6, des § 88 samt Überschrift, des § 94 Abs. 3 und 4 und des § 142 Abs. 4 mit 1. Jänner 2003.
-§ 13 Abs. 12 bis 15 und § 22 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 treten mit Ablauf des 31. August 2013 außer Kraft.
 (29) In der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 treten in Kraft:
 - 1. § 93 Abs. 9 und 10 mit 1. Jänner 1995,
 - 2. § 67 und § 128 Abs. 3 mit 15. Februar 1997,
@@ -5526,6 +5552,17 @@ mit 1. Oktober 2001,
   - b) § 61e Abs. 2 Z 1 lit. a und b und Abs. 2 Z 4 in der Fassung des Art. 2 Z 23 des in der Einleitung angeführten Bundesgesetzes
 mit 1. Jänner 2002.
 (40) § 26 Abs. 3 und § 113f samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 155/2001 treten mit 1. Jänner 2002 in Kraft.
+(41) In der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 treten in Kraft:
+- 1. § 113 Abs. 9, 9a, 11 und 13 bis 15 mit 1. Jänner 1994,
+- 2. § 83a Abs. 3 mit 1. Jänner 1998,
+- 3. § 67 Abs. 4a, § 138 und § 149 Abs. 1 mit 1. September 1999,
+- 4. § 12 Abs. 7 und § 160 Abs. 1 letzter Satz mit 1. Juli 2001,
+- 5. § 10 Abs. 1 Z 3, § 15 Abs. 7, § 15a Abs. 1 Z 2, § 16 Abs. 8, § 22 Abs. 3 Z 2 und Abs. 10 Z 1, § 26 Abs. 3 Z 2 lit. c, § 40b Abs. 5 Z 2, § 40c Abs. 4 Z 2 und 3, § 53b Abs. 4 Z 2 und 3, § 55 Abs. 1, § 59b Abs. 2 Z 4, § 60 Abs. 3, § 61 Abs. 12, § 83 Abs. 2 Z 2, § 112 Abs. 4 Z 2 und 3, § 121 Abs. 8 und § 143 Abs. 1 mit 1. Jänner 2002,
+- 6. § 23 Abs. 5 und die §§ 83b und 83c jeweils samt Überschrift mit 1. Mai 2002,
+- 7. § 40c Abs. 1 und § 53b Abs. 1 mit 1. Juli 2002,
+- 8. § 12c Abs. 4 und § 12e Abs. 1 in der Fassung des Art. 2 Z 8a und 8b des eingangs genannten Bundesgesetzes und § 22 Abs. 3a und 10 mit 1. September 2002.
+Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 12g und § 22 Abs. 12 treten mit Ablauf des 31. August 2013 außer Kraft.
+§ 121 Abs. 8 tritt mit Ablauf des 31. März 2005 außer Kraft. Auf die Fortgebühr der Verwendungszulage ist § 121 Abs. 8 auch über den Ablauf des 31. März 2005 hinaus anzuwenden, wenn ihr eine Organisationsänderung im Sinne des § 113e Abs. 1 zugrunde liegt, die vor dem Ablauf des 31. März 2005 erfolgt ist. § 83a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 ist auf ab dem 1. Juli 2002 neu anfallende Ruhegenüsse von Amts wegen, auf ab dem 1. Jänner 1998 angefallene Ruhegenüsse dagegen nur auf Antrag anzuwenden. § 23 Abs. 5 ist auf Anzeigen, die ab dem 1. Mai 2002 beim Staatsanwalt oder Gericht einlangen, anzuwenden. § 83c ist auf Dienst- und Arbeitsunfälle, die sich ab dem 1. September 2001 ereignet haben, anzuwenden.
 
 ## § 176
 <!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
