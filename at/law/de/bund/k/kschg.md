@@ -515,7 +515,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR12039289","since":"1997-01-11","amended_by":"BGBl. I Nr. 6/1997"} -->
+<!-- {"label":"§ 41a","id":"NOR12040150","since":"1998-08-15","amended_by":"BGBl. I Nr. 119/1998"} -->
 
 § 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
 (2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
@@ -524,6 +524,7 @@ diese Voraussetzung ist auch erfüllt, wenn einzelne Leistungen, die im Rahmen d
 - 1. § 28 auf Empfehlungen, die vor dem 1. Jänner 1997 abgegeben worden sind.
 - 2. § 3 Abs. 3, § 3a, § 4 Abs. 1, § 6 Abs. 1 Z 9, 14 und 15, Abs. 2 Z 6 sowie Abs. 3, § 7, § 16 Abs. 1 Z 1 und Abs. 3, § 19 Z 2, § 20 Abs. 1, § 24 Abs. 1, §§ 25a bis 25d, § 26c Abs. 2, § 26d, § 27a, § 31 Abs. 2, § 31a, § 31f Abs. 1 und 2 sowie § 32 Abs. 1 auf Verträge, die vor dem 1. Jänner 1997 geschlossen worden sind, sowie
 - 3. § 6 Abs. 1 Z 5 und 13 auf Verträge, die vor dem 1. März 1997 geschlossen worden sind.
+(5) § 13a tritt mit dem Tag in Kraft, an dem das Übereinkommen vom 19. Juni 1980 über das auf vertragliche Schuldverhältnisse anzuwendende Recht für die Republik Österreich in Kraft tritt; er ist auf Verträge anzuwenden, die nach diesem Zeitpunkt geschlossen worden sind.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12039297","since":"1997-01-01","amended_by":"BGBl. I Nr. 6/1997"} -->
