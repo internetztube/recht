@@ -13,13 +13,13 @@ language_status: "official"
 # Land- und forstwirtschaftliches Landesvertragslehrpersonengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40033201","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40061830","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 §1. (1) Auf die Landesvertragslehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen finden folgende Vorschriften Anwendung:
 - a) das Vertragsbedienstetengesetz1948 (VBG), BGBl. Nr.86,
 - b) die Reisegebührenvorschrift 1955, BGBl. Nr.133.
 (2) Die im Sinne des Abs.1 anzuwendenden gesetzlichen Vorschriften finden in ihrer jeweils geltenden Fassung (einschließlich der in den Novellen zu diesen Vorschriften sonst enthaltenen Bestimmungen), soweit sie für Bundesvertragslehrer gelten, mit der Maßgabe Anwendung, daß
-- a) an die Stelle des Dienstverhältnisses zum Bund das Dienstverhältnis zu dem betreffenden Bundesland tritt; bei der Anwendung des §42e Abs.1 VBG sind die bei mehreren Bundesländern zurückgelegten Zeiten zusammenzuzählen;
+- a) an die Stelle des Dienstverhältnisses zum Bund das Dienstverhältnis zu dem betreffenden Bundesland tritt; bei der Anwendung des §42e Abs.1 VBG sind die bei mehreren Bundesländern oder beim Bund zurückgelegten Zeiten zusammenzuzählen;
 - b) sofern in diesen Vorschriften auf ein früheres oder gleichzeitiges Dienstverhältnis zu einem Bundesland Bezug genommen wird, an dessen Stelle ein früheres oder gleichzeitiges Dienstverhältnis zu einem anderen Bundesland oder zum Bund zu verstehen ist,
 - c) bezüglich der Erlassung von Verordnungen (§1 Abs.3 des Lehrerdienstrechts-Kompetenzgesetzes, BGBl. Nr.88/1948) sich die Zuständigkeit nach §6 Abs.2 richtet,
 - d) sich die Zuständigkeiten als Dienstgeber nach §2 richten und
