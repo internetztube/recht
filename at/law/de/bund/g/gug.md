@@ -234,9 +234,9 @@ language_status: "official"
 (2) Vor dem 1. Jänner 1981 datierte Urkunden, auf Grund deren eine bücherliche Eintragung geschehen soll, müssen bloß den zum Zeitpunkt des Inkrafttretens dieses Gesetzes geltenden gesetzlichen Bestimmungen entsprechen. Wenn aus diesen Urkunden das Geburtsdatum natürlicher Personen, die als Berechtigte in das Grundbuch eingetragen werden sollen, nicht hervorgeht, so ist es im Grundbuchsantrag anzugeben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12032156","since":"1981-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR12038920","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
 
 **Vollziehung**
 § 31. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
 - 1. mit der in der Z 2 bestimmten Ausnahme der Bundesminister für Justiz, und zwar im Einvernehmen mit dem Bundesminister für Bauten und Technik, soweit die Führung der Grundstücksdatenbank berührt wird, und überdies im Einvernehmen mit dem Bundesminister für Finanzen bezüglich des § 29 Abs. 1 und 2.
-- 2. nach Maßgabe des § 2 Abs. 3 Bundesrechenamtsgesetz, BGBl. Nr. 123/1978, der Bundesminister für Bauten und Technik im Einvernehmen mit dem Bundesminister für Justiz hinsichtlich der Einrichtung und Betreibung der für die Grundstücksdatenbank erforderlichen Mittel der automationsunterstützten Datenverarbeitung mit Ausnahme der Datenendstationen im Wirkungsbereich des Bundesministers für Justiz und überdies im Einvernehmen mit dem Bundesminister für Finanzen bezüglich des § 29 Abs. 3.
+- 2. nach Maßgabe des § 2 Abs. 1 bis 4 des Bundesgesetzes über die Bundesrechenzentrum GmbH, BGBl. Nr. 757/1996, der Bundesminister für Bauten und Technik im Einvernehmen mit dem Bundesminister für Justiz hinsichtlich der Einrichtung und Betreibung der für die Grundstücksdatenbank erforderlichen Mittel der automationsunterstützten Datenverarbeitung mit Ausnahme der Datenendstationen im Wirkungsbereich des Bundesministers für Justiz und überdies im Einvernehmen mit dem Bundesminister für Finanzen bezüglich des § 29 Abs. 3.
