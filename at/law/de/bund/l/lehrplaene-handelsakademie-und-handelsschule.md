@@ -79,7 +79,7 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 Die in den Anlagen wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, in seiner jeweils geltenden Fassung, bekanntgemacht.
 
 ## Anl. 1/01
-<!-- {"label":"Anl. 1/01","id":"NOR40012144","since":"2000-10-04","amended_by":"BGBl. II Nr. 325/2000"} -->
+<!-- {"label":"Anl. 1/01","id":"NOR40042031","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 Anlage A1B
 --------------
@@ -96,43 +96,43 @@ Semester gruppe
 ---------------------------------------------------------------------
 Kernbereich
 1. Religion ............ 1 1 1 1 1 1 1 1 8 (III)
-2. Deutsch ............. 3 3 2 2 2 2 2 2 18 (I)
+2. Deutsch ............. 3 3 2 2 2 2 2 2 (I)
 3. Englisch
 einschließlich
-Wirtschaftssprache .. 3 3 2 2 3 3 3 3 22 I
+Wirtschaftssprache .. 3 3 2 2 3 3 3 3 I
 4. Zweite lebende
 Fremdsprache
 einschließlich
-Wirtschaftssprache *2) 4 4 3 3 4 4 22 I
+Wirtschaftssprache *2) 4 4 3 3 4 4 I
 5. Geschichte
 (Wirtschafts- und
-Sozialgeschichte) ... 2 2 1 1 6 III
+Sozialgeschichte) ... 2 2 1 1 III
 6. Geographie
 (Wirtschafts-
-geographie) ......... 3 3 6 III
+geographie) ......... 3 3 III
 7. Biologie, Ökologie
-und Warenlehre ...... 2 2 2 2 8 III
-8. Chemie .............. 3 3 III
-9. Physik .............. 3 3 III
+und Warenlehre ...... 2 2 2 2 III
+8. Chemie .............. 3 III
+9. Physik .............. 3 III
 10. Mathematik und
-angewandte Mathematik 3 3 3 3 2 2 16 I
-11. Betriebswirtschaft .. 3 3 2 2 2 2 3 3 20 I
+angewandte Mathematik 3 3 3 3 2 2 I
+11. Betriebswirtschaft .. 3 3 2 2 2 2 3 3 I
 12. Betriebswirtschaft-
 liche Übungen und
-Projektmanagement *3) 2 2 1 1 2 2 10 I
+Projektmanagement *3) 2 2 1 1 2 2 I
 13. Wirtschaftliches
-Rechnen ............. 1 1 2 II
-14. Rechnungswesen *3) .. 3 3 3 3 3 3 2 2 22 I
-15. Wirtschaftsinformatik 2 2 2 6 I
+Rechnen ............. 1 1 II
+14. Rechnungswesen *3) .. 3 3 3 3 3 3 2 2 I
+15. Wirtschaftsinformatik 2 2 2 I
 16. Textverarbeitung,
 Office-Management und
-Publishing .......... 4 4 2 2 12 III
+Publishing .......... 4 4 2 2 III
 17. Politische Bildung
-und Recht ........... 2 2 4 III
-18. Volkswirtschaft ..... 2 2 4 III
+und Recht ........... 2 2 III
+18. Volkswirtschaft ..... 2 2 III
 Erweiterungsbereich
 19. Ausbildungs-
-schwerpunkte *4) .... 2 3 3 8 I
+schwerpunkte *4) .... 2 3 3 I
 19.1 Marketing und
 internationale
 Geschäftstätigkeit
@@ -143,9 +143,10 @@ Jahresabschluß oder
 informatik und
 betriebliche
 Organisation
----------------------------------------------------------------------
-Gesamtwochenstundenzahl .25 25 25 25 25 25 25 25 200
----------------------------------------------------------------------
+--------------------------------------------------------------------
+Gesamtwochenstundenzahl 18- 18- 18- 18- 18- 18- 18- 18- 192 *1)
+25 25 25 25 25 25 25 25
+--------------------------------------------------------------------
 Lehrver-
 Wochenstunden pflich-
 B. Freigegenstände *1) Summe tungs-
@@ -208,6 +209,16 @@ Mathematik .......... 2 2 2 2 I
 8. Textverarbeitung,
 Office-Management und
 Publishing .......... 2 2 2 2 III
+_____________________________________________________________________
+*1) Festlegung auf Grund schulautonomer Lehrplanbestimmungen (siehe Abschnitt III).
+*2) Alternativer Pflichtgegenstand; in Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
+*3) Mit Computerunterstützung.
+*4) Festlegung anderer Ausbildungsschwerpunkte siehe Abschnitt III; Festlegung als alternative Pflichtgegenstände möglich.
+*5) Entweder in 8 Semestern mit je 3 Wochenstunden oder in 6 Semestern mit je 4 Wochenstunden.
+*6) Im 3. bis 6. Semester oder im 5. bis 8. Semester jeweils 2 Wochenstunden.
+*7) Im Rahmen des Freigegenstandes können alternativ angeboten werden: Banken und Versicherungen oder Industrie oder internationale Geschäftstätigkeit oder Transportwirtschaft oder Tourismus oder Öffentliche Verwaltung.
+*8) Als Kurs für einen oder mehrere Jahrgänge (Semester) jedoch nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr höchstens insgesamt zweimal für eine Kursdauer von jeweils höchstens 16 Unterrichtsstunden eingerichtet werden. Ein Schüler kann je Unterrichtsjahr in Kurse für höchstens zwei Unterrichtsgegenstände aufgenommen werden.
+_____________________________________________________________________
 II. ALLGEMEINES BILDUNGSZIEL UND DIDAKTISCHE GRUNDSÄTZE
 - 1. Allgemeines Bildungsziel
 Die Handelsakademie für Berufstätige vermittelt Personen, die eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, in integrierter Form umfassende Allgemeinbildung und höhere kaufmännische Bildung, die sowohl zur Ausübung von gehobenen Berufen in allen Zweigen der Wirtschaft und Verwaltung als auch zum Studium an Akademien, Fachhochschulen und Universitäten befähigen. Die Handelsakademie für Berufstätige schließt mit einer Reifeprüfung ab.
@@ -235,19 +246,26 @@ Der Absolvent soll weiters
 - - die Notwendigkeit der eigenen Weiterbildung und der Vertiefung der Kenntnisse erkennen, um den Anforderungen einer sich ständig ändernden Berufs- und Arbeitswelt entsprechen zu können.
 2. Didaktische Grundsätze
 Sinngemäß wie die didaktischen Grundsätze der Handelsakademie (siehe Anlage A1).
-III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
+III. Schulautonome Lehrplanbestimmungen
 - 1. Allgemeine Bestimmungen
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichts (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Lernorganisation. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfssituation in der Schule oder in einem Semester an einem bestimmten Schulort sowie den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung von schulautonomen Freiräumen soll sich in diesem Sinne nicht in isolierten Einzelmaßnahmen erschöpfen, sondern sie soll sich an einem an den Bedürfnissen der Schüler, der anderen Schulpartner sowie des schulischen Umfeldes abgestimmten Konzept für den gesamten Ausbildungszeitraum orientieren.
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichts (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Lernorganisation. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfssituation in der Schule oder in einem Semester an einem bestimmten Schulstandort sowie den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung von schulautonomen Freiräumen soll sich in diesem Sinne nicht in isolierten Einzelmaßnahmen erschöpfen, sondern sie soll sich an einem an den Bedürfnissen der Studierenden, der anderen Schulpartner sowie des schulischen Umfeldes abgestimmten Konzept für den gesamten Ausbildungszeitraum orientieren.
+Die schulautonomen Freiräume bieten für die Schule die Möglichkeit, dem Bildungsangebot für die Schule insgesamt oder für einzelne Semester unter Beibehaltung des Bildungszieles der Handelsakademie für Berufstätige ein spezifisches Profil zu geben. Ein derartiges Profil kann seine Begründung in der Interessens- und Begabungslage der Studierenden, in den besonderen räumlichen, ausstattungsmäßigen und personellen Möglichkeiten am Schulstandort, in bestimmten Gegebenheiten im wirtschaftlichen, sozialen und kulturellen Umfeld usw. finden. Seine spezielle Ausprägung erfährt das Profil durch entsprechende inhaltliche Erweiterungen und Ergänzungen auf der Grundlage von disponiblen Unterrichtsstunden.
+Auf das Bildungsziel der Handelsakademie für Berufstätige, auf deren ausgewogenes Bildungsangebot sowie auf die Erhaltung der Übertrittsmöglichkeiten ist Bedacht zu nehmen.
+Bei der Erweiterung bzw. Ergänzung des Lernangebotes von im Lehrplan enthaltenen Pflichtgegenständen hat es sich um eine vertiefende, besondere Interessen und Begabungen der Studierenden oder um eine regionale Gegebenheiten berücksichtigende Erweiterung bzw. Ergänzung zu handeln.
 Die Ausbildungsschwerpunkte sind Bereiche, die zu einer betriebswirtschaftlichen berufsbezogenen Differenzierung führen. Bei der Schaffung von im Lehrplan nicht enthaltenen Ausbildungsschwerpunkten kommt der Einordnung unter das Bildungsziel der Handelsakademie für Berufstätige besondere Bedeutung zu. Sie können schulautonom festgelegt werden. Bestehen an einer Schule parallel geführte Semester, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden. Sofern kein Ausbildungsschwerpunkt im Rahmen der Schule autonom festgelegt wird, hat die Festlegung durch die Schulbehörde erster Instanz zu erfolgen. Mehrere Ausbildungsschwerpunkte können auch als alternative Pflichtgegenstände festgelegt werden.
-Ferner können durch schulautonome Lehrplanbestimmungen weitere Freigegenstände und unverbindliche Übungen, ein zusätzlicher Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden.
-Durch schulautonome Lehrplanbestimmungen kann im Bereich der Pflichtgegenstände festgelegt werden, daß die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes erfolgt. In diesem Fall ist das Ausmaß des Fernunterrichtes entsprechend den regionalen Gegebenheiten und fachlichen Erfordernissen festzulegen; dabei soll die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertreffen.
-Die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes ist in einer Sozial- und in einer Individualphase so durchzuführen, daß die für den Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können. Die Individualphase hat grundsätzlich der selbständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der während der Sozialphase vorgestellten Materialien und Unterlagen in Form des Selbststudiums zu dienen, wobei die Schüler fachlich und andragogisch zu betreuen sind. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
+Im Rahmen der zulässigen Kürzung von in der Stundentafel vorgesehenen Pflichtgegenständen können im Lehrplan nicht enthaltene Pflichtgegenstände (Seminare) mit eigenständigem Charakter geschaffen werden, wobei der Einordnung der inhaltlichen Angebote unter das Bildungsziel der Handelsakademie für Berufstätige besondere Bedeutung zukommt. Bei der Einführung von Unterrichtsgegenständen mit fächerübergreifendem Charakter ist das Lehrstoffangebot bereits bestehender Unterrichtsgegenstände zu berücksichtigen.
+Durch schulautonome Lehrplanbestimmungen kann im Bereich der Pflichtgegenstände festgelegt werden, dass die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes erfolgt. In diesem Fall ist das Ausmaß des Fernunterrichtes entsprechend den regionalen Gegebenheiten und fachlichen Erfordernissen so festzulegen, dass die für den Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können; dabei soll die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertreffen. Die Individualphase hat grundsätzlich der selbständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der während der Sozialphase vorgestellten Materialien und Unterlagen in Form des Selbststudiums zu dienen, wobei die Studierenden fachlich und andragogisch zu betreuen sind. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
+Bei der Erlassung schulautonomer Lehrplanbestimmungen sind das zur Verfügung stehende Kontingent an Lehrerwochenstunden sowie die Möglichkeiten der personellen, räumlichen und ausstattungsmäßigen Gegebenheiten an der Schule zu beachten.
 - 2. Besondere Bestimmungen
 Bei schulautonomer Festlegung von Lehrplanbestimmungen ist zu beachten:
-- a) Durch schulautonome Lehrplanbestimmungen können abweichend von der Stundentafel und von der Lehrstoffumschreibung (ausgenommen im Pflichtgegenstand Religion) in den einzelnen Pflichtgegenständen Verschiebungen in der Anzahl der Semesterwochenstunden und Lehrinhalte allenfalls mit lehrstoffmäßigen Schwerpunktsetzungen vorgesehen werden, wobei die Summe der festgelegten Wochenstunden in den einzelnen Pflichtgegenständen sowie die Summe der festgelegten Wochenstunden aller Pflichtgegenstände in den einzelnen Semestern einzuhalten sind.
-- b) Soweit im Rahmen schulautonomer Lehrplanbestimmungen im Lehrplan nicht enthaltene Freigegenstände und unverbindliche Übungen geschaffen werden, sind dafür zusätzliche Lehrplanbestimmungen (Bildungs- und Lehraufgabe, Lehrstoff und didaktische Grundsätze) zu erlassen. Solche Freigegenstände oder unverbindliche Übungen sind entsprechend ihrem Lehrstoffinhalt einem in der Stundentafel genannten Unterrichtsgegenstand zuzuordnen, wobei der Gegenstandsbezeichnung ein den konkreten Lehrinhalt bezeichnender Zusatz angefügt werden kann.
-- c) Sofern durch schulautonome Lehrplanbestimmungen in einzelnen Freigegenständen und unverbindlichen Übungen ein höheres Stundenausmaß vorgesehen wird als für den Fall des Nichtbestehens schulautonomer Lehrplanbestimmungen in diesem Lehrplan vorgeschrieben wird, können durch die zusätzlichen Lehrplanbestimmungen ergänzende Bildungs- und Lehraufgaben, Lehrstoffumschreibungen und didaktische Grundsätze erlassen werden.
-- d) Bei der Erlassung schulautonomer Lehrplanbestimmungen sind das zur Verfügung stehende Kontingent an Lehrerwochenstunden sowie die Möglichkeiten der personellen, räumlichen und ausstattungsmäßigen Gegebenheiten an der Schule zu beachten.
+- a) In der Stundentafel ist für die einzelnen Semester im Bereich
+der Pflichtgegenstände die Gesamtwochenstundenzahl in einem Rahmen vorgegeben. Durch schulautonome Lehrplanbestimmungen sind die Wochenstunden der einzelnen Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand „Religion”) in den einzelnen Semestern innerhalb des in der Stundentafel vorgesehenen Rahmens so festzulegen, dass die Gesamtwochenstundenzahl der Ausbildung erreicht wird. Dabei ist auf Basis eines pädagogischen Konzepts sowie unter Abstimmung auf die schulautonomen Schwerpunktsetzungen vorzugehen. Die schulautonomen Lehrplanbestimmungen haben bei der Neufestsetzung der Wochenstundenaufteilung das allgemeine Bildungsziel des Lehrplanes zu beachten.
+- b) Die im Lehrplan enthaltenen Pflichtgegenstände des Kernbereiches können erhöht bzw. reduziert werden und zwar bei Pflichtgegenständen mit drei bis acht Gesamtwochenstunden um höchstens zwei Wochenstunden, bei Pflichtgegenständen mit neun bis 20 Gesamtwochenstunden um höchstens vier Wochenstunden und bei Pflichtgegenständen mit mehr als 20 Gesamtwochenstunden um höchstens sechs Wochenstunden. Wird das Wochenstundenausmaß von Pflichtgegenständen verändert, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu adaptieren. Eine Verschiebung von Pflichtgegenständen des Kernbereiches in Semester, in denen sie im Lehrplan nicht vorgesehen sind, ist zulässig.
+- c) Im Rahmen der durch Reduktionen im Kernbereich frei werdenden
+Wochenstunden können auch im Lehrplan nicht enthaltene Pflichtgegenstände (Seminare) bzw. Ausbildungsschwerpunkte geschaffen werden; für diese sind zusätzliche Lehrplanbestimmungen (Bildungs- und Lehraufgabe, Lehrstoff und didaktische Grundsätze) zu erlassen.
+- d) Bei der Festlegung der Ausbildungsschwerpunkte kann auch eine Stundenverteilung auf das 4. bis 8. Semester vorgesehen werden, wobei eine Gesamtstundenzahl von bis zu 16 Wochenstunden über die vier Semester festgelegt werden kann.
+- e) Ferner können durch schulautonome Lehrplanbestimmungen weitere
+Freigegenstände und unverbindliche Übungen, ein zusätzlicher Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden; für im Lehrplan nicht vorgesehene Freigegenstände und unverbindliche Übungen sind zusätzliche Lehrplanbestimmungen (Bildungs- und Lehraufgabe, Lehrstoff und didaktische Grundsätze) zu erlassen.
 IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 Wie im Lehrplan der Handelsakademie (A1).
@@ -1864,18 +1882,9 @@ D. FÖRDERUNTERRICHT
 Bildungs- und Lehraufgabe, Lehrstoff:
 Ziel des Förderunterrichts ist die Wiederholung und Einübung des vorauszusetzenden oder des im Unterricht des betreffenden Pflichtgegenstandes im jeweiligen Semester durchgenommenen Lehrstoffes für Schüler, die vorübergehend von einem Leistungsabfall betroffen oder bedroht sind, wobei von der Voraussetzung auszugehen ist, daß es sich um geeignete und leistungswillige Schüler handelt. Einem derartigen Leistungsabfall ist die mangelnde Beherrschung der Unterrichtssprache bei Schülern mit nichtdeutscher Muttersprache gleichzusetzen.
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Lehrstoffes in dem betreffenden Pflichtgegenstand verwendet werden.
----------------------------------------------------------------------
-*1) Festlegung auf Grund schulautonomer Lehrplanbestimmungen (siehe Abschnitt III).
-*2) Alternativer Pflichtgegenstand; in Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
-*3) Mit Computerunterstützung.
-*4) Festlegung anderer Ausbildungsschwerpunkte siehe Abschnitt III; Festlegung als alternative Pflichtgegenstände möglich.
-*5) Entweder in 8 Semestern mit je 3 Wochenstunden oder in 6 Semestern mit je 4 Wochenstunden.
-*6) Im 3. bis 6. Semester oder im 5. bis 8. Semester jeweils 2 Wochenstunden.
-*7) Im Rahmen des Freigegenstandes können alternativ angeboten werden: Banken und Versicherungen oder Industrie oder internationale Geschäftstätigkeit oder Transportwirtschaft oder Tourismus oder Öffentliche Verwaltung.
-*8) Als Kurs für einen oder mehrere Jahrgänge (Semester) jedoch nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr höchstens insgesamt zweimal für eine Kursdauer von jeweils höchstens 16 Unterrichtsstunden eingerichtet werden. Ein Schüler kann je Unterrichtsjahr in Kurse für höchstens zwei Unterrichtsgegenstände aufgenommen werden.
 
 ## Anl. 1/02
-<!-- {"label":"Anl. 1/02","id":"NOR40012145","since":"2000-10-04","amended_by":"BGBl. II Nr. 325/2000"} -->
+<!-- {"label":"Anl. 1/02","id":"NOR40042032","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 Anlage A2
 -------------
@@ -1883,114 +1892,50 @@ LEHRPLAN DER ZWEISPRACHIGEN HANDELSAKADEMIE
 I. STUNDENTAFEL
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 Unterrichtsgegenstände)
-1. Ermächtigung für schulautonome Lehrplanbestimmungen: *1)
 ---------------------------------------------------------------------
 Lehrver-
-Wochenstunden pflich-
+Wochenstunden *1) pflich-
 A. Pflichtgegenstände Summe tungs-
 Jahrgang gruppe
 I. II. III. IV. V.
 ---------------------------------------------------------------------
 Kernbereich
 1. Religion ................ 2 2 2 2 2 10 (III)
-2. a) Deutsch .............. 14-19 (I)
-b) Slowenisch ........... 14-19 I
+2. a) Deutsch .............. 3 3 3 2 3 (I)
+b) Slowenisch ........... 3 3 3 2 3 I
 3. Englisch einschließlich
-Wirtschaftssprache ...... 14-19 I
+Wirtschaftssprache ...... 3 3 3 3 3 I
 4. Zweite lebende
 Fremdsprache
 einschließlich
-Wirtschaftssprache *2) .. 14-19 I
+Wirtschaftssprache *2) .. 3 3 3 3 3 I
 5. Geschichte (Wirtschafts-
-und Sozialgeschichte) ... - - 5- 8 III
+und Sozialgeschichte) ... - - 2 2 2 III
 6. Geographie
-(Wirtschaftsgeographie) . - - 5- 8 III
+(Wirtschaftsgeographie) . 2 2 2 - - III
 7. Biologie, Ökologie und
-Warenlehre .............. - - 6- 9 III
-8. Chemie .................. - - - 3- 5 III
-9. Physik .................. - - - 3- 5 III
+Warenlehre .............. 2 - - 3 2 III
+8. Chemie .................. - 3 - - - III
+9. Physik .................. - - 2 2 - III
 10. Mathematik und angewandte
-Mathematik .............. - 10-13 I
-11. Betriebswirtschaft ...... 13-18 I
+Mathematik .............. - 3 3 2 2 I
+11. Betriebswirtschaft ...... 3 3 3 2 3 I
 12. Betriebswirtschaftliche
 Übungen und
-Projektmanagement *3) ... - 9-13 I
-13. Wirtschaftliches Rechnen - - - - 2- 3 II
-14. Rechnungswesen *3) ...... 14-19 I
-15. Wirtschaftsinformatik ... - - 5- 8 I
+Projektmanagement *3) ... 2 2 2 3 - I
+13. Wirtschaftliches Rechnen 2 - - - - II
+14. Rechnungswesen *3) ...... 3 3 3 3 3 I
+15. Wirtschaftsinformatik ... 1 2 2 - - I
 16. Textverarbeitung,
 Office-Management und
-Publishing .............. - - 8-11 III
+Publishing .............. 4 3 2 - - III
 17. Politische Bildung und
-Recht ................... - - - 4- 6 III
-18. Volkswirtschaft ......... - - - 3- 4 III
-19. Leibesübungen ........... 9-14 (IVa)
+Recht ................... - - - 2 2 III
+18. Volkswirtschaft ......... - - - - 3 III
+19. Leibesübungen ........... 2 2 2 2 2 (IVa)
 Erweiterungsbereich
 20. Ausbildungsschwerpunkte
-*4) ..................... - - 6- 9 I
-20.1 Marketing und
-internationale
-Geschäftstätigkeit oder
-20.2 Controlling und
-Jahresabschluß oder
-20.3 Wirtschaftsinformatik
-und betriebliche
-Organisation
-21. Seminare ................ 0-10
-Fremdsprachenseminar .... I-II
-Allgemeinbildendes
-Seminar ................. III
-Betriebswirtschaftliches
-Seminar ................. I
-Praxisseminar ........... IV
----------------------------------------------------------------------
-Gesamtwochenstundenzahl ...34-36 36-38 36-38 35-37 36-38 182
-B. Freigegenstände, unverbindliche Übungen und Förderunterricht *5)
-- 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
----------------------------------------------------------------------
-Lehrver-
-Wochenstunden pflich-
-A. Pflichtgegenstände Summe tungs-
-Jahrgang gruppe
-I. II. III. IV. V.
----------------------------------------------------------------------
-Kernbereich
-1. Religion ................ 2 2 2 2 2 10 (III)
-2. a) Deutsch .............. 3 3 3 2 3 14 (I)
-b) Slowenisch ........... 3 3 3 2 3 14 I
-3. Englisch einschließlich
-Wirtschaftssprache ...... 3 3 3 3 3 15 I
-4. Zweite lebende
-Fremdsprache
-einschließlich
-Wirtschaftssprache *2) .. 3 3 3 3 3 15 I
-5. Geschichte (Wirtschafts-
-und Sozialgeschichte) ... - - 2 2 2 6 III
-6. Geographie
-(Wirtschaftsgeographie) . 2 2 2 - - 6 III
-7. Biologie, Ökologie und
-Warenlehre .............. 2 - - 3 2 7 III
-8. Chemie .................. - 3 - - - 3 III
-9. Physik .................. - - 2 2 - 4 III
-10. Mathematik und angewandte
-Mathematik .............. - 3 3 2 2 10 I
-11. Betriebswirtschaft ...... 3 3 3 2 3 14 I
-12. Betriebswirtschaftliche
-Übungen und
-Projektmanagement *3) ... 2 2 2 3 - 9 I
-13. Wirtschaftliches Rechnen 2 - - - - 2 II
-14. Rechnungswesen *3) ...... 3 3 3 3 3 15 I
-15. Wirtschaftsinformatik ... 1 2 2 - - 5 I
-16. Textverarbeitung,
-Office-Management und
-Publishing .............. 4 3 2 - - 9 III
-17. Politische Bildung und
-Recht ................... - - - 2 2 4 III
-18. Volkswirtschaft ......... - - - - 3 3 III
-19. Leibesübungen ........... 2 2 2 2 2 10 (IVa)
-Erweiterungsbereich
-20. Ausbildungsschwerpunkte
-*6) ..................... - - - 3 4 7 I
+*6) ..................... - - - 3 4 I
 20.1 Marketing und
 internationale
 Geschäftstätigkeit oder
@@ -2000,7 +1945,8 @@ Jahresabschluß oder
 und betriebliche
 Organisation
 ---------------------------------------------------------------------
-Gesamtwochenstundenzahl ... 35 37 37 36 37 182
+Gesamtwochenstundenzahl .. 30- 32- 32- 32- 32- 172 *1)
+37 39 39 39 39
 ---------------------------------------------------------------------
 Lehrver-
 Wochenstunden pflich-
@@ -2069,6 +2015,18 @@ Mathematik .............. - 2 2 2 - I
 9. Textverarbeitung,
 Office-Management und
 Publishing .............. 2 2 2 - - III
+_____________________________________________________________________
+*1) Festlegung auf Grund schulautonomer Lehrplanbestimmungen (siehe Abschnitt III).
+*2) Alternativer Pflichtgegenstand; in Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
+*3) Mit Computerunterstützung.
+*4) (Anm.: aufgehoben durch BGBl. II Nr. 283/2003) *5) Wie Z 2 der Stundentafel; Festlegung auf Grund schulautonomer
+Lehrplanbestimmungen (siehe Abschnitt III).
+*6) Festlegung anderer Ausbildungsschwerpunkte (auch als alternative Pflichtgegenstände) siehe Abschnitt III.
+*7) Entweder in vier Jahrgängen mit je 3 Wochenstunden oder in drei Jahrgängen mit je 4 Wochenstunden.
+*8) Im III. und IV. oder im IV. und V. Jahrgang jeweils zwei Wochenstunden.
+*9) Im Rahmen des Freigegenstandes können alternativ angeboten werden: Banken und Versicherungen oder Industrie oder internationale Geschäftstätigkeit oder Verkehrswirtschaft oder Tourismus oder Öffentliche Verwaltung.
+*10) Als Kurs für einen oder mehrere Jahrgänge - jedoch nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang höchstens insgesamt zweimal für eine Kursdauer von jeweils höchstens 16 Unterrichtsstunden eingerichtet werden. Ein Schüler kann je Unterrichtsjahr in Kurse für höchstens zwei Unterrichtsgegenstände aufgenommen werden.
+_____________________________________________________________________
 II. ALLGEMEINES BILDUNGSZIEL UND DIDAKTISCHE GRUNDSÄTZE
 - 1. Allgemeines Bildungsziel
 Sinngemäß wie im Lehrplan der Handelsakademie (siehe Anlage A1).
@@ -2090,8 +2048,8 @@ Die kulturgeschichtliche Orientierung soll Wechselbeziehungen der Literatur zum 
 Das selbständige Beschaffen, Auswählen und Strukturieren von Informationsmaterial soll durch die Arbeit in Bibliotheken und Infotheken sowie durch den Besuch von Betrieben und Institutionen gefördert werden.
 Der Teilbereich „Gestalten von und mit Medien” soll Selbständigkeit, Teamgeist, Kreativität und kritischen Umgang mit Medien fördern.
 Der Gebrauch von Wörterbüchern ist auch bei Schularbeiten zu gestatten.
-III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
-Wie im Lehrplan der Handelsakademie (A1).
+III. Schulautonome Lehrplanbestimmungen
+Wie im Lehrplan der Handelsakademie, siehe Anlage A1.
 IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 Wie im Lehrplan der Handelsakademie (A1).
@@ -2319,20 +2277,9 @@ D. FREIWILLIGES BETRIEBSPRAKTIKUM
 Wie im Lehrplan der Handelsakademie (A1).
 E. FÖRDERUNTERRICHT
 Wie im Lehrplan der Handelsakademie (A1).
----------------------------------------------------------------------
-*1) Festlegung auf Grund schulautonomer Lehrplanbestimmungen (siehe Abschnitt III).
-*2) Alternativer Pflichtgegenstand; in Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
-*3) Mit Computerunterstützung.
-*4) Festlegung anderer Ausbildungsschwerpunkte siehe Abschnitt III; Festlegung als alternative Pflichtgegenstände möglich.
-*5) Wie Z 2 der Stundentafel; Festlegung auf Grund schulautonomer Lehrplanbestimmungen (siehe Abschnitt III).
-*6) Festlegung durch die Schulbehörde I. Instanz (siehe Abschnitt III).
-*7) Entweder in vier Jahrgängen mit je 3 Wochenstunden oder in drei Jahrgängen mit je 4 Wochenstunden.
-*8) Im III. und IV. oder im IV. und V. Jahrgang jeweils zwei Wochenstunden.
-*9) Im Rahmen des Freigegenstandes können alternativ angeboten werden: Banken und Versicherungen oder Industrie oder internationale Geschäftstätigkeit oder Verkehrswirtschaft oder Tourismus oder Öffentliche Verwaltung.
-*10) Als Kurs für einen oder mehrere Jahrgänge - jedoch nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang höchstens insgesamt zweimal für eine Kursdauer von jeweils höchstens 16 Unterrichtsstunden eingerichtet werden. Ein Schüler kann je Unterrichtsjahr in Kurse für höchstens zwei Unterrichtsgegenstände aufgenommen werden.
 
 ## Anl. 1/03
-<!-- {"label":"Anl. 1/03","id":"NOR40012146","since":"2000-10-04","amended_by":"BGBl. II Nr. 325/2000"} -->
+<!-- {"label":"Anl. 1/03","id":"NOR40042033","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 Anlage A3
 -------------
@@ -2340,98 +2287,42 @@ LEHRPLAN DES AUFBAULEHRGANGES AN HANDELSAKADEMIEN
 I. STUNDENTAFEL
 (Gesamtstundenzahl und Stundenausmaß der einzelnen
 Unterrichtsgegenstände)
-1. Ermächtigung für schulautonome Lehrplanbestimmungen: *1)
 ---------------------------------------------------------------------
 Lehrver-
-Wochenstunden pflich-
+Wochenstunden *1) pflich-
 A. Pflichtgegenstände Summe tungs-
 Jahrgang gruppe
 I. II. III.
 ---------------------------------------------------------------------
 Kernbereich
 1. Religion ................ 1 1 1 3 (III)
-2. Deutsch ................. 7-10 (I)
+2. Deutsch ................. 3 2 2 (I)
 3. Englisch einschließlich
-Wirtschaftssprache ...... 6-10 I
+Wirtschaftssprache ...... 2 2 3 I
 4. Zweite lebende
 Fremdsprache
 einschließlich
-Wirtschaftssprache *2) .. 14-18 I
+Wirtschaftssprache *2) .. 5 5 5 I
 5. Geschichte (Wirtschafts-
-und Sozialgeschichte) ... - 4- 7 III
-6. Ökologie und Warenlehre . - - 2- 3 III
-7. Chemie .................. - 3- 5 III
-8. Physik .................. - 3- 5 III
+und Sozialgeschichte) ... - 3 2 III
+6. Ökologie und Warenlehre . - - 2 III
+7. Chemie .................. 3 - - III
+8. Physik .................. 2 2 - III
 9. Mathematik und angewandte
-Mathematik .............. 10-13 I
-10. Betriebswirtschaft ...... 6-10 I
-11. Projektmanagement *3) ... - 1- 2 I
-12. Rechnungswesen *3) ...... 7-11 I
-13. Wirtschaftsinformatik ... - - 2- 3 I
+Mathematik .............. 4 4 2 I
+10. Betriebswirtschaft ...... 3 2 2 I
+11. Projektmanagement *3) ... - 1 - I
+12. Rechnungswesen *3) ...... 3 3 2 I
+13. Wirtschaftsinformatik ... 2 - - I
 14. Textverarbeitung,
 Office-Management und
-Publishing .............. - - 1- 2 III
+Publishing .............. 1 - - III
 15. Politische Bildung und
-Recht ................... - - 2- 3 III
-16. Volkswirtschaft ......... - - 2- 3 III
+Recht ................... - - 2 III
+16. Volkswirtschaft ......... - - 2 III
 Erweiterungsbereich
 17. Ausbildungsschwerpunkte
-*4) ..................... - 6- 9 I
-17.1 Marketing und
-internationale
-Geschäftstätigkeit oder
-17.2 Controlling und
-Jahresabschluß oder
-17.3 Wirtschaftsinformatik
-und betriebliche
-Organisation
-18. Seminare ................ 0- 6
-Fremdsprachenseminar .... I-II
-Allgemeinbildendes
-Seminar ................. III
-Betriebswirtschaftliches
-Seminar ................. I
-Praxisseminar ........... IV
----------------------------------------------------------------------
-Gesamtwochenstundenzahl ... 28-30 27-29 28-30 86
-B. Freigegenstände, unverbindliche Übungen und Förderunterricht *5)
-- 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
----------------------------------------------------------------------
-Lehrver-
-Wochenstunden pflich-
-A. Pflichtgegenstände Summe tungs-
-Jahrgang gruppe
-I. II. III.
----------------------------------------------------------------------
-Kernbereich
-1. Religion ................ 1 1 1 3 (III)
-2. Deutsch ................. 3 2 2 7 (I)
-3. Englisch einschließlich
-Wirtschaftssprache ...... 2 2 3 7 I
-4. Zweite lebende
-Fremdsprache
-einschließlich
-Wirtschaftssprache *2) .. 5 5 5 15 I
-5. Geschichte (Wirtschafts-
-und Sozialgeschichte) ... - 3 2 5 III
-6. Ökologie und Warenlehre . - - 2 2 III
-7. Chemie .................. 3 - - 3 III
-8. Physik .................. 2 2 - 4 III
-9. Mathematik und angewandte
-Mathematik .............. 4 4 2 10 I
-10. Betriebswirtschaft ...... 3 2 2 7 I
-11. Projektmanagement *3) ... - 1 - 1 I
-12. Rechnungswesen *3) ...... 3 3 2 8 I
-13. Wirtschaftsinformatik ... 2 - - 2 I
-14. Textverarbeitung,
-Office-Management und
-Publishing .............. 1 - - 1 III
-15. Politische Bildung und
-Recht ................... - - 2 2 III
-16. Volkswirtschaft ......... - - 2 2 III
-Erweiterungsbereich
-17. Ausbildungsschwerpunkte
-6) ...................... - 3 4 7 I
+6) ...................... - 3 4 I
 17.1 Marketing und
 internationale
 Geschäftstätigkeit oder
@@ -2441,7 +2332,7 @@ Jahresabschluß oder
 und betriebliche
 Organisation
 ---------------------------------------------------------------------
-Gesamtwochenstundenzahl ... 29 28 29 86
+Gesamtwochenstundenzahl ... 24-31 23-30 24-31 83 *1)
 ---------------------------------------------------------------------
 Lehrver-
 Wochenstunden pflich-
@@ -2509,15 +2400,23 @@ Mathematik .............. 2 2 - I
 8. Textverarbeitung,
 Office-Management und
 Publishing .............. 2 - - III
+_____________________________________________________________________
+*1) Festlegung auf Grund schulautonomer Lehrplanbestimmungen (siehe Abschnitt III).
+*2) Alternativer Pflichtgegenstand; in Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
+*3) Mit Computerunterstützung.
+*4) (Anm.: aufgehoben durch BGBl. II Nr. 283/2003) *5) Wie Z 2 der Stundentafel; Festlegung auf Grund schulautonomer
+Lehrplanbestimmungen (siehe Abschnitt III).
+*6) Festlegung anderer Ausbildungsschwerpunkte (auch als alternative Pflichtgegenstände) siehe Abschnitt III.
+*7) Im Rahmen des Freigegenstandes können alternativ angeboten werden: Banken und Versicherungen oder Industrie oder internationale Geschäftstätigkeit oder Transportwirtschaft oder Tourismus oder Öffentliche Verwaltung.
+*8) Als Kurs für einen oder mehrere Jahrgänge - jedoch nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang höchstens insgesamt zweimal für eine Kursdauer von jeweils höchstens 16 Unterrichtsstunden eingerichtet werden. Ein Schüler kann je Unterrichtsjahr in Kurse für höchstens zwei Unterrichtsgegenstände aufgenommen werden.
+_____________________________________________________________________
 II. ALLGEMEINES BILDUNGSZIEL UND DIDAKTISCHE GRUNDSÄTZE
 - 1. Allgemeines Bildungsziel
 Der Aufbaulehrgang an Handelsakademien hat die Aufgabe, Personen, die eine Handelsschule oder einen Vorbereitungslehrgang kaufmännischer Richtung erfolgreich abgeschlossen haben, zum Bildungsziel der Handelsakademie zu führen.
 - 2. Didaktische Grundsätze
 Es gelten die didaktischen Grundsätze der Handelsakademie unter Berücksichtigung der Eingangsvoraussetzungen der Schüler und der Gegebenheiten des Aufbaulehrganges (siehe Anlage A1).
-III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
-Wie im Lehrplan der Handelsakademie unter Berücksichtigung der Gegebenheiten des Aufbaulehrganges (siehe Anlage A1).
-Abweichend von Punkt 2 lit. c wird verordnet:
-Werden die Wochenstunden des Pflichtgegenstandes Chemie erhöht, so sind diese Wochenstunden auf den I. und II. Jahrgang zu verteilen.
+III. Schulautonome Lehrplanbestimmungen
+Wie im Lehrplan der Handelsakademie unter Berücksichtigung der Gegebenheiten des Aufbaulehrganges, siehe Anlage A1.
 IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 Wie im Lehrplan der Handelsakademie (A1).
@@ -3223,18 +3122,9 @@ E. FÖRDERUNTERRICHT
 Bildungs- und Lehraufgabe, Lehrstoff:
 Ziel des Förderunterrichts ist die Wiederholung und Einübung des vorauszusetzenden oder des im Unterricht des betreffenden Pflichtgegenstandes im jeweiligen Jahrgang durchgenommenen Lehrstoffes für Schüler, die vorübergehend von einem Leistungsabfall betroffen oder bedroht sind, wobei von der Voraussetzung auszugehen ist, daß es sich um geeignete und leistungswillige Schüler handelt. Einem derartigen Leistungsabfall ist die mangelnde Beherrschung der Unterrichtssprache bei Schülern mit nichtdeutscher Muttersprache gleichzusetzen.
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Lehrstoffes in dem betreffenden Pflichtgegenstand verwendet werden.
----------------------------------------------------------------------
-*1) Festlegung auf Grund schulautonomer Lehrplanbestimmungen (siehe Abschnitt III).
-*2) Alternativer Pflichtgegenstand; in Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
-*3) Mit Computerunterstützung.
-*4) Festlegung anderer Ausbildungsschwerpunkte siehe Abschnitt III; Festlegung als alternative Pflichtgegenstände möglich.
-*5) Wie Z 2 der Stundentafel; Festlegung auf Grund schulautonomer Lehrplanbestimmungen (siehe Abschnitt III).
-*6) Festlegung durch die Schulbehörde I. Instanz (siehe Abschnitt III).
-*7) Im Rahmen des Freigegenstandes können alternativ angeboten werden: Banken und Versicherungen oder Industrie oder internationale Geschäftstätigkeit oder Transportwirtschaft oder Tourismus oder Öffentliche Verwaltung.
-*8) Als Kurs für einen oder mehrere Jahrgänge - jedoch nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Jahrgang höchstens insgesamt zweimal für eine Kursdauer von jeweils höchstens 16 Unterrichtsstunden eingerichtet werden. Ein Schüler kann je Unterrichtsjahr in Kurse für höchstens zwei Unterrichtsgegenstände aufgenommen werden.
 
 ## Anl. 1/04
-<!-- {"label":"Anl. 1/04","id":"NOR40012148","since":"2000-10-04","amended_by":"BGBl. II Nr. 325/2000"} -->
+<!-- {"label":"Anl. 1/04","id":"NOR40042036","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 **Anlage A4B**
 --------------
@@ -3253,29 +3143,29 @@ Kernbereich
 1. Religion ................ 1 1 1 1 4 (III)
 2. Englisch einschließlich
 2. Englisch einschließlich
-Wirtschaftssprache ...... 2 2 2 2 8 I
+Wirtschaftssprache ...... 2 2 2 2 I
 3. Zweite lebende
 Fremdsprache
 einschließlich
-Wirtschaftssprache *2) .. 4 4 4 4 16 I
-4. Ökologie und Warenlehre . 1 1 2 III
+Wirtschaftssprache *2) .. 4 4 4 4 I
+4. Ökologie und Warenlehre . 1 1 III
 5. Mathematik und angewandte
-Mathematik .............. 1 1 1 1 4 I
-6. Betriebswirtschaft ...... 4 4 4 4 16 I
+Mathematik .............. 1 1 1 1 I
+6. Betriebswirtschaft ...... 4 4 4 4 I
 7. Betriebswirtschaftliche
 Übungen und
-Projektmanagement *3) ... 2 2 4 I
-8. Rechnungswesen *3) ...... 5 5 5 5 20 I
-9. Wirtschaftsinformatik ... 2 2 4 I
+Projektmanagement *3) ... 2 2 I
+8. Rechnungswesen *3) ...... 5 5 5 5 I
+9. Wirtschaftsinformatik ... 2 2 I
 10. Textverarbeitung,
 Office-Management und
-Publishing .............. 3 3 6 III
+Publishing .............. 3 3 III
 11. Politische Bildung und
-Recht ................... 2 2 4 III
-12. Volkswirtschaft ......... 2 2 4 III
+Recht ................... 2 2 III
+12. Volkswirtschaft ......... 2 2 III
 Erweiterungsbereich
 13. Ausbildungsschwerpunkte
-*4) ..................... 4 4 8 I
+*4) ..................... 4 4 I
 13.1 Marketing und
 internationale
 Geschäftstätigkeit oder
@@ -3285,7 +3175,7 @@ Jahresabschluß oder
 und betriebliche
 Organisation
 ---------------------------------------------------------------------
-Gesamtwochenstundenzahl ... 25 25 25 25 100
+Gesamtwochenstundenzahl 20-26 20-26 20-26 20-26 96 *1)
 ---------------------------------------------------------------------
 Lehrver-
 Wochenstunden pflich-
@@ -3335,13 +3225,21 @@ Mathematik .............. 2 2 2 - I
 7. Textverarbeitung,
 Office-Management und
 Publishing .............. 2 2 III
+_____________________________________________________________________
+*1) Festlegung auf Grund schulautonomer Lehrplanbestimmungen (siehe Abschnitt III).
+*2) Alternativer Pflichtgegenstand; in Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
+*3) Mit Computerunterstützung.
+*4) Festlegung anderer Ausbildungsschwerpunkte siehe Abschnitt III; Festlegung als alternative Pflichtgegenstände möglich.
+*5) Im Rahmen des Freigegenstandes können alternativ angeboten werden: Banken und Versicherungen oder Industrie oder internationale Geschäftstätigkeit oder Transportwirtschaft oder Tourismus oder Öffentliche Verwaltung.
+*6) Als Kurs für einen oder mehrere Jahrgänge (Semester) - jedoch nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr höchstens insgesamt zweimal für eine Kursdauer von jeweils höchstens 16 Unterrichtsstunden eingerichtet werden. Ein Schüler kann je Unterrichtsjahr in Kurse für höchstens zwei Unterrichtsgegenstände aufgenommen werden.
+_____________________________________________________________________
 II. ALLGEMEINES BILDUNGSZIEL UND DIDAKTISCHE GRUNDSÄTZE
 - 1. Allgemeines Bildungsziel
 Das Kolleg für Berufstätige an Handelsakademien hat die Aufgabe, Absolventen von höheren Schulen anderer Art, die eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, das berufsspezifische Bildungsgut der Handelsakademie ergänzend zu vermitteln.
 - 2. Didaktische Grundsätze
 Es gelten die didaktischen Grundsätze der Handelsakademie für Berufstätige unter Berücksichtigung der Eingangsvoraussetzungen der Schüler und der Gegebenheiten des Kollegs für Berufstätige (siehe Anlage A1B).
-III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
-Wie im Lehrplan der Handelsakademie für Berufstätige (A1B).
+III. Schulautonome Lehrplanbestimmungen
+Sinngemäß wie im Lehrplan der Handelsakademie für Berufstätige, siehe Anlage A1B.
 IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
 (Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
 Wie im Lehrplan der Handelsakademie (A1).
@@ -3432,16 +3330,9 @@ Wie im Lehrplan des Kollegs an Handelsakademien (A4).
 Wie im Lehrplan des Kollegs an Handelsakademien (A4).
 D. FÖRDERUNTERRICHT
 Wie im Lehrplan des Kollegs an Handelsakademien (A4).
----------------------------------------------------------------------
-*1) Festlegung auf Grund schulautonomer Lehrplanbestimmungen (siehe Abschnitt III).
-*2) Alternativer Pflichtgegenstand; in Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
-*3) Mit Computerunterstützung.
-*4) Festlegung anderer Ausbildungsschwerpunkte siehe Abschnitt III; Festlegung als alternative Pflichtgegenstände möglich.
-*5) Im Rahmen des Freigegenstandes können alternativ angeboten werden: Banken und Versicherungen oder Industrie oder internationale Geschäftstätigkeit oder Transportwirtschaft oder Tourismus oder Öffentliche Verwaltung.
-*6) Als Kurs für einen oder mehrere Jahrgänge (Semester) - jedoch nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr höchstens insgesamt zweimal für eine Kursdauer von jeweils höchstens 16 Unterrichtsstunden eingerichtet werden. Ein Schüler kann je Unterrichtsjahr in Kurse für höchstens zwei Unterrichtsgegenstände aufgenommen werden.
 
 ## Anl. 2/01
-<!-- {"label":"Anl. 2/01","id":"NOR40012149","since":"2000-10-04","amended_by":"BGBl. II Nr. 325/2000"} -->
+<!-- {"label":"Anl. 2/01","id":"NOR40042042","since":"2003-09-01","amended_by":"BGBl. II Nr. 315/2003"} -->
 
 Anlage B1
 -------------
@@ -4722,101 +4613,77 @@ Lehrplanbestimmungen (siehe Abschnitt III).
 *6) Als Kurs für eine oder mehrere Klassen - jedoch nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr höchstens insgesamt zweimal für eine Kursdauer von jeweils höchstens 16 Unterrichtsstunden eingerichtet werden. Ein Schüler kann je Unterrichtsjahr in Kurse für höchstens zwei Unterrichtsgegenstände aufgenommen werden.
 
 ## Anl. 2/02
-<!-- {"label":"Anl. 2/02","id":"NOR40012150","since":"2000-10-04","amended_by":"BGBl. II Nr. 325/2000"} -->
+<!-- {"label":"Anl. 2/02","id":"NOR40042040","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 **Anlage B2B**
---------------
-LEHRPLAN DES ZWEISEMESTRIGEN VORBEREITUNGSLEHRGANGES FÜR BERUFSTÄTIGE
-FÜR DEN EINTRITT IN DEN III. JAHRGANG DER HANDELSAKADEMIE FÜR
-BERUFSTÄTIGE
-I. STUNDENTAFEL
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
-Unterrichtsgegenstände)
----------------------------------------------------------------------
-Lehrver-
-A. Pflichtgegenstände *1) Wochenstunden pflich-
-Summe tungs-
-Semester gruppe
-1. 2.
----------------------------------------------------------------------
-1. Religion ........................ 1 1 2 (III)
-2. Deutsch ......................... 3 3 6 (I)
-3. Englisch einschließlich
-Wirtschaftssprache .............. 3 3 6 I
-4. Zweite lebende Fremdsprache
-einschließlich
-Wirtschaftssprache *2) .......... 4 4 8 I
-5. Geographie
-(Wirtschaftsgeographie) ......... 1 1 2 III
-6. Chemie und Physik ............... 2 1 3 III
-7. Mathematik und angewandte
-Mathematik ...................... 3 3 6 I
-8. Betriebswirtschaft .............. 2 2 4 I
-9. Rechnungswesen .................. 2 2 4 I
-10. Wirtschaftsinformatik ........... 1 2 3 I
-11. Textverarbeitung,
-Office-Management und
-Publishing ...................... 2 2 4 III
-12. Politische Bildung und Recht .... 1 1 2 III
----------------------------------------------------------------------
-Gesamtwochenstundenzahl ... 25 25 50
----------------------------------------------------------------------
-Lehrver-
-B. Förderunterricht *1) *4) Wochenstunden pflich-
-tungs-
-Semester gruppe
-1. 2.
----------------------------------------------------------------------
-1. Deutsch ......................... 2 2 (I)
-2. Englisch einschließlich
-Wirtschaftssprache .............. 2 2 I
-3. Zweite lebende Fremdsprache
-einschließlich
-Wirtschaftssprache *2) .......... 2 2 I
-4. Mathematik und angewandte
-Mathematik ...................... 2 2 I
-5. Betriebswirtschaft .............. 2 2 I
-6. Rechnungswesen .................. 2 2 I
-7. Wirtschaftsinformatik ........... 2 2 I
-8. Textverarbeitung,
-Office-Management und
-Publishing ...................... 2 2 III
-II. ALLGEMEINES BILDUNGSZIEL UND DIDAKTISCHE GRUNDSÄTZE
-- 1. Allgemeines Bildungsziel
+**LEHRPLAN DES ZWEISEMESTRIGEN VORBEREITUNGSLEHRGANGES FÜR BERUFSTÄTIGE FÜR DEN EINTRITT IN DEN III. JAHRGANG DER HANDELSAKADEMIE FÜR BERUFSTÄTIGE**
+**I. STUNDENTAFEL**
+**(Gesamtstundenzahl und Stundenausmaß der einzelnen Unterrichtsgegenstände)**
+| A. Pflichtgegenstände 1) | Wochenstunden | Summe | Lehrverpflichtungsgruppe |
+| Semester |
+| 1. | 2. |
+| 1. | Religion | 1 | 1 | 2 | (III) |
+| 2. | Deutsch | 3 | 3 | 6 | (I) |
+| 3. | Englisch einschließlich Wirtschaftssprache | 3 | 3 | 6 | I |
+| 4. | Zweite lebende Fremdsprach einschließlich Wirtschaftssprache 2) | 4 | 4 | 8 | I |
+| 5. | Geographie (Wirtschaftsgeographie) | 1 | 1 | 2 | III |
+| 6. | Chemie und Physik | 2 | 1 | 3 | III |
+| 7. | Mathematik und angewandte Mathematik | 3 | 3 | 6 | I |
+| 8. | Betriebswirtschaft | 2 | 2 | 4 | I |
+| 9. | Rechnungswesen | 2 | 2 | 4 | I |
+| 10. | Wirtschaftsinformatik | 1 | 2 | 3 | I |
+| 11. | Textverarbeitung, Office-Management und Publishing | 2 | 2 | 4 | III |
+| 12. | Politische Bildung und Recht | 1 | 1 | 2 | III |
+| Gesamtwochenstundenzahl | 22-26 | 22-26 | 48 1) |
+| B. Förderunterricht 1) 4) | Wochenstunden | Lehrverpflichtungsgruppe |
+| Semester |
+| 1. | 2. |
+| 1. | Deutsch | 2 | 2 | (I) |
+| 2. | Englisch einschließlich Wirtschaftssprache | 2 | 2 | I |
+| 3. | Zweite lebende Fremdsprach einschließlich Wirtschaftssprache 2) | 2 | 2 | I |
+| 4. | Mathematik und angewandte Mathematik | 2 | 2 | I |
+| 5. | Betriebswirtschaft | 2 | 2 | I |
+| 6, | Rechnungswesen | 2 | 2 | I |
+| 7. | Wirtschaftsinformatik | 2 | 2 | I |
+| 8. | Textverarbeitung, Office-Management und Publishing | 2 | 2 | I |
+_________________________
+1) Festlegung auf Grund schulautonomer Lehrplanbestimmungen (siehe Abschnitt III).
+2) Alternativer Pflichtgegenstand; in Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
+3) Mit Computerunterstützung. (Anm.: gegenstandslos)
+4) Als Kurs für eine Klasse – jedoch nur für dieselbe Schulstufe – gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr höchstens insgesamt zweimal für eine Kursdauer von jeweils höchstens 16 Unterrichtsstunden eingerichtet werden. Ein Schüler kann je Unterrichtsjahr in Kurse für höchstens zwei Unterrichtsgegenstände aufgenommen werden.
+**II. ALLGEMEINES BILDUNGSZIEL UND DIDAKTISCHE GRUNDSÄTZE**
+**1. Allgemeines Bildungsziel**
 Der zweisemestrige Vorbereitungslehrgang für Berufstätige hat die Aufgabe, Personen, die die achte Schulstufe erfolgreich abgeschlossen und die Lehrabschlußprüfung in einem Lehrberuf kaufmännischer Richtung erfolgreich abgelegt haben, zum Eintritt in das 5. Semester einer Handelsakademie für Berufstätige zu befähigen.
 In diesem Sinne sind die für die einzelnen Unterrichtsgegenstände angegebenen Bildungs- und Lehraufgaben nicht allein für den Vorbereitungslehrgang, sondern stets im Zusammenhang mit dem angestrebten Gesamtabschluß zu sehen.
-2. Didaktische Grundsätze
+**2. Didaktische Grundsätze**
 Es gelten die didaktischen Grundsätze der Handelsakademie für Berufstätige unter Berücksichtigung der Eingangsvoraussetzungen der Schüler und der Gegebenheiten des Vorbereitungslehrganges.
-**III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN**
-1. Allgemeine Bestimmungen
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichts (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Lernorganisation. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfssituation in der Schule oder in einem Semester an einem bestimmten Schulort sowie den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung von schulautonomen Freiräumen soll sich in diesem Sinne nicht in isolierten Einzelmaßnahmen erschöpfen, sondern sie soll sich an einem an den Bedürfnissen der Schüler, der anderen Schulpartner sowie des schulischen Umfeldes abgestimmten Konzept für den gesamten Ausbildungszeitraum orientieren.
-Ferner kann durch schulautonome Lehrplanbestimmungen ein zusätzlicher Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Förderunterrichtsbereichen festgelegt werden.
-Durch schulautonome Lehrplanbestimmungen kann im Bereich der Pflichtgegenstände festgelegt werden, daß die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes erfolgt. In diesem Fall ist das Ausmaß des Fernunterrichtes entsprechend den regionalen Gegebenheiten und fachlichen Erfordernissen festzulegen; dabei soll die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertreffen.
-Die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes ist in einer Sozial- und in einer Individualphase so durchzuführen, daß die für den Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können. Die Individualphase hat grundsätzlich der selbständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der während der Sozialphase vorgestellten Materialien und Unterlagen in Form des Selbststudiums zu dienen, wobei die Schüler fachlich und andragogisch zu betreuen sind. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
-2. Besondere Bestimmungen
+**III. Schulautonome Lehrplanbestimmungen**
+**1. Allgemeine Bestimmungen**
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichts (Lehrpläne der einzelnen Unterrichtsgegenstände), der Lern- und Arbeitsformen sowie der Lernorganisation. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfssituation in der Schule oder in einer Klasse an einem bestimmten Schulstandort sowie den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung von schulautonomen Freiräumen soll sich in diesem Sinne nicht in isolierten Einzelmaßnahmen erschöpfen, sondern sie soll sich an einem an den Bedürfnissen der Studierenden, der anderen Schulpartner sowie des schulischen Umfeldes abgestimmten Konzept für den gesamten Ausbildungszeitraum orientieren.
+Durch schulautonome Lehrplanbestimmungen kann im Bereich der Pflichtgegenstände festgelegt werden, daß die Ausbildung unter Einbeziehung von Formen des Fernunterrichtes erfolgt. In diesem Fall ist das Ausmaß des Fernunterrichtes entsprechend den regionalen Gegebenheiten und fachlichen Erfordernissen so festzulegen, dass die für den Bildungsgang erforderlichen Kenntnisse und Fertigkeiten erworben werden können; dabei soll die Anzahl der Unterrichtseinheiten der Individualphase jene der Sozialphase nicht übertreffen. Die Individualphase hat grundsätzlich der selbständigen Erarbeitung und Vertiefung des Lehrstoffes anhand der während der Sozialphase vorgestellten Materialien und Unterlagen in Form des Selbststudiums zu dienen, wobei die Studierenden fachlich und andragogisch zu betreuen sind. In hiefür geeigneten Fällen kann die Individualphase auch zur Vorbereitung der Sozialphase dienen.
+Bei der Erlassung schulautonomer Lehrplanbestimmungen sind das zur Verfügung stehende Kontingent an Lehrerwochenstunden sowie die Möglichkeiten der personellen, räumlichen und ausstattungsmäßigen Gegebenheiten an der Schule zu beachten.
+**2. Besondere Bestimmungen**
 Bei schulautonomer Festlegung von Lehrplanbestimmungen ist zu beachten:
-- a) Durch schulautonome Lehrplanbestimmungen können abweichend von der Stundentafel und von der Lehrstoffumschreibung (ausgenommen im Pflichtgegenstand Religion) in den einzelnen Pflichtgegenständen Verschiebungen der Semesterwochenstunden und Lehrinhalte allenfalls mit lehrstoffmäßigen Schwerpunktsetzungen vorgesehen werden, wobei die Summe der festgelegten Wochenstunden in den einzelnen Pflichtgegenständen sowie die Summe der festgelegten Wochenstunden aller Pflichtgegenstände in den einzelnen Semestern einzuhalten sind.
-- b) Bei der Erlassung schulautonomer Lehrplanbestimmungen sind das zur Verfügung stehende Kontingent an Lehrerwochenstunden sowie die Möglichkeiten der personellen, räumlichen und ausstattungsmäßigen Gegebenheiten an der Schule zu beachten.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
-(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)
+a) In der Stundentafel ist für die einzelnen Semester im Bereich der Pflichtgegenstände die Gesamtwochenstundenzahl in einem Rahmen vorgegeben. Durch schulautonome Lehrplanbestimmungen sind die Wochenstunden der einzelnen Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand „Religion”) in den einzelnen Semestern innerhalb des in der Stundentafel vorgesehenen Rahmens so festzulegen, dass die Gesamtwochenstundenzahl der Ausbildung erreicht wird. Dabei ist auf Basis eines pädagogischen Konzepts sowie unter Abstimmung auf die schulautonomen Schwerpunktsetzungen vorzugehen. Die schulautonomen Lehrplanbestimmungen haben bei der Neufestsetzung der Wochenstundenaufteilung das allgemeine Bildungsziel des Lehrplanes zu beachten.
+b) Die im Lehrplan enthaltenen Pflichtgegenstände können erhöht bzw. reduziert werden und zwar bei Pflichtgegenständen mit zwei bis vier Gesamtwochenstunden um höchstens eine Wochenstunde und bei Pflichtgegenständen mit mehr als vier Gesamtwochenstunden um höchstens zwei Wochenstunden. Wird das Wochenstundenausmaß von Pflichtgegenständen verändert, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu adaptieren. Eine Verschiebung von Pflichtgegenständen des Kernbereiches in Semester, in denen sie im Lehrplan nicht vorgesehen sind, ist zulässig.
+c) Ferner können durch schulautonome Lehrplanbestimmungen weitere Freigegenstände und unverbindliche Übungen, ein zusätzlicher Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden; für im Lehrplan nicht vorgesehene Freigegenstände und unverbindliche Übungen sind zusätzliche Lehrplanbestimmungen (Bildungs- und Lehraufgabe, Lehrstoff und didaktische Grundsätze) zu erlassen.
+**IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
+**(Bekanntmachung gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes)**
 Wie im Lehrplan der Handelsschule (B1).
-V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,
-AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER
+**V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SEMESTER**
 **A. PFLICHTGEGENSTÄNDE**
-2. DEUTSCH
-Bildungs- und Lehraufgabe:
+**2. DEUTSCH**
+**Bildungs- und Lehraufgabe:**
 Wie im Lehrplan der Handelsakademie für Berufstätige (A1B).
-Lehrstoff:
-- 1. Semester:
+**Lehrstoff:**
+1. Semester:
 Mündliche Kommunikation:
 Abbau und Überwindung von Kommunikationsbarrieren (rollen- und situationsgemäßes Verhalten).
 Sprechen in der Standardsprache.
 Dialogische Gesprächsformen.
 Normative Sprachrichtigkeit:
-Sicherung des situations-, intentions-, kontext- und
-adressatenbezogenen Ausdrucks.
-Sicherung und Anwendung der Kenntnisse in Grammatik,
-Rechtschreibung und Zeichensetzung.
+Sicherung des situations-, intentions-, kontext- und adressatenbezogenen Ausdrucks.
+Sicherung und Anwendung der Kenntnisse in Grammatik, Rechtschreibung und Zeichensetzung.
 Schriftliche Kommunikation:
 Praxisnahe Textformen (Exzerpt und Zusammenfassung, journalistische Textsorten), Analysieren und Dokumentieren (informationsverarbeitende Textformen), freies Gestalten, kreatives Schreiben.
 Sprachbetrachtung und Textverstehen:
@@ -4827,13 +4694,12 @@ Medien:
 Massenmedien (Eigenheiten, Gemeinsamkeiten, Unterschiede, Stellenwert in der Gesellschaft).
 Gestalten von und mit Medien.
 Eine Schularbeit.
-- 2. Semester:
+2. Semester:
 Mündliche Kommunikation:
 Kommunikationsmittel und -modelle.
 Präsentation.
 Normative Sprachrichtigkeit:
-Sicherung der Sprach- und Schreibrichtigkeit nach individuellen
-Erfordernissen.
+Sicherung der Sprach- und Schreibrichtigkeit nach individuellen Erfordernissen.
 Schreibung und Erklärung von Fremdwörtern.
 Schriftliche Kommunikation:
 Analysieren, Kommentieren, Argumentieren, Appellieren.
@@ -4842,88 +4708,82 @@ Sprachbetrachtung und Textverstehen:
 Analysieren.
 Sprachformen, Sprachschichten, Sprachmuster, Sprachklischees.
 Literatur, Kunst und Gesellschaft:
-Gesellschaftsrelevante Themen im Spiegel von Literatur und Kunst
-(literarische Gattungen, formale Aspekte).
+Gesellschaftsrelevante Themen im Spiegel von Literatur und Kunst (literarische Gattungen, formale Aspekte).
 Medien:
 Printmedien (Arten, Funktionen, Gestaltungskriterien).
 Gestalten von und mit Medien.
 Eine Schularbeit.
-- 3. ENGLISCH EINSCHLIESSLICH WIRTSCHAFTSSPRACHE
-Bildungs- und Lehraufgabe:
+**3. ENGLISCH EINSCHLIESSLICH WIRTSCHAFTSSPRACHE**
+**Bildungs- und Lehraufgabe:**
 Wie im Lehrplan der Handelsakademie für Berufstätige (A1B).
-Lehrstoff:
-- 1. Semester:
+**Lehrstoff:**
+1. Semester:
 Kommunikationsthemen:
-Situationen aus dem Alltag unter Berücksichtigung der Altersstufe
-der Schüler.
+Situationen aus dem Alltag unter Berücksichtigung der Altersstufe der Schüler.
 Kommunikationsformen:
 Die sich aus den Kommunikationsthemen ergebenden Kommunikationsformen (zB Frage und Antwort, Gespräch, Telefonat, Rollenspiel, Zusammenfassung kürzerer erzählender Texte sowie schriftliche und mündliche Darstellung einfacher Sachverhalte).
 Sprachstrukturen:
 Erarbeitung und Vertiefung der für die kommunikative Kompetenz notwendigen Strukturen (zB Wortarten, Frage und Verneinung, Wortstellung, Haupt- und Gliedsatz).
 Eine Schularbeit.
-- 2. Semester:
+2. Semester:
 Kommunikationsthemen:
 Sachverhalte aus dem Leben in der Gemeinschaft sowie aus dem sozialen Umfeld von Schülern und deren Entsprechung in den englischsprachigen Ländern.
 Aktuelle Themen.
 Kommunikationsformen:
-Die sich aus den Kommunikationsthemen dieses Semesters ergebenden
-Kommunikationsformen.
+Die sich aus den Kommunikationsthemen dieses Semesters ergebenden Kommunikationsformen.
 Sprachstrukturen:
 Die für die Kommunikationsthemen erforderlichen komplexeren Strukturen, soweit sie im 1. Semester nicht behandelt wurden.
 Eine Schularbeit.
-- 4. ZWEITE LEBENDE FREMDSPRACHE EINSCHLIESSLICH WIRTSCHAFTSSPRACHE
-Bildungs- und Lehraufgabe:
+**4. ZWEITE LEBENDE FREMDSPRACHE EINSCHLIESSLICH WIRTSCHAFTSSPRACHE**
+**Bildungs- und Lehraufgabe:**
 Wie im Lehrplan der Handelsakademie für Berufstätige (A1B).
-Lehrstoff:
-- 1. Semester:
+**Lehrstoff:**
+1. Semester:
 Wie im 3. Semester des Lehrplanes der Handelsakademie für Berufstätige (A1B).
-- 2. Semester:
+2. Semester:
 Wie im 4. Semester des Lehrplanes der Handelsakademie für Berufstätige (A1B).
-- 5. GEOGRAPHIE (WIRTSCHAFTSGEOGRAPHIE)
-Bildungs- und Lehraufgabe:
+**5. GEOGRAPHIE (WIRTSCHAFTSGEOGRAPHIE)**
+**Bildungs- und Lehraufgabe:**
 Wie im Lehrplan der Handelsakademie für Berufstätige (A1B).
-Lehrstoff:
-- 1. Semester:
+**Lehrstoff:**
+1. Semester:
 Wie im 1. Semester des Lehrplanes der Handelsakademie für Berufstätige (A1B).
-- 2. Semester:
+2. Semester:
 Wie im 2. Semester des Lehrplanes der Handelsakademie für Berufstätige (A1B).
-6. CHEMIE UND PHYSIK
-Bildungs- und Lehraufgabe:
+**6. CHEMIE UND PHYSIK**
+**Bildungs- und Lehraufgabe:**
 Wie im Lehrplan der Handelsakademie für Berufstätige für die Pflichtgegenstände Chemie und Physik (A1B).
-Lehrstoff:
-- 1. Semester:
+**Lehrstoff:**
+1. Semester:
 Ausgewählte Kapitel aus dem Lehrplan der Handelsakademie für Berufstätige des Pflichtgegenstandes Chemie (A1B).
-- 2. Semester:
+2. Semester:
 Ausgewählte Kapitel aus dem Lehrplan der Handelsakademie für Berufstätige des Pflichtgegenstandes Physik (A1B).
-- 7. MATHEMATIK UND ANGEWANDTE MATHEMATIK
-Bildungs- und Lehraufgabe:
+**7. MATHEMATIK UND ANGEWANDTE MATHEMATIK**
+**Bildungs- und Lehraufgabe:**
 Wie im Lehrplan der Handelsakademie für Berufstätige (A1B).
-Lehrstoff:
-- 1. Semester:
+**Lehrstoff:**
+1. Semester:
 Wie im 3. Semester des Lehrplanes der Handelsakademie für Berufstätige (A1B).
-- 2. Semester:
+2. Semester:
 Wie im 4. Semester des Lehrplanes der Handelsakademie für Berufstätige (A1B).
-- 8. BETRIEBSWIRTSCHAFT
-Bildungs- und Lehraufgabe:
+**8. BETRIEBSWIRTSCHAFT**
+**Bildungs- und Lehraufgabe:**
 Wie im Lehrplan der Handelsakademie für Berufstätige (A1B).
-Lehrstoff:
-- 1. Semester:
+**Lehrstoff:**
+1. Semester:
 Leistungsbereiche (einschließlich Organisation und Planung) im Überblick.
 Material- und Warenwirtschaft:
-Aufgaben; Beschaffungsmarketing; Organisation und Planung
-(Bedarfsplanung, Bestellmenge, Beschaffungslogistik, Lagerarten, Vorratssicherung); Kosten und Risiken; Kennzahlen.
+Aufgaben; Beschaffungsmarketing; Organisation und Planung (Bedarfsplanung, Bestellmenge, Beschaffungslogistik, Lagerarten, Vorratssicherung); Kosten und Risiken; Kennzahlen.
 Leistungserstellung:
-Aufgaben; Leistungsfaktoren (Betriebsmittel, Werkstoffe, Umweltressourcen, menschliche Arbeitsleistung);
-Entwicklungstendenzen; Kosten und Risiken; Kennzahlen.
+Aufgaben; Leistungsfaktoren (Betriebsmittel, Werkstoffe, Umweltressourcen, menschliche Arbeitsleistung); Entwicklungstendenzen; Kosten und Risiken; Kennzahlen.
 Marketing:
 Aufgaben; betriebliche Bedeutung der Marktorientierung; Beschaffung von Marktinformationen; Marketinginstrumente (Produkt- und Sortiments-, Kontrahierungs-, Distributions- und Kommunikationspolitik).
 Konsument und Marketing; Konsumentenschutz; ethische und soziale Probleme des Marketings; Kosten und Risiken; Kennzahlen.
 Einzel- und Großhandel:
-Funktionen, wirtschaftliche Bedeutung, Betriebsformen; ökologische
-Aspekte.
+Funktionen, wirtschaftliche Bedeutung, Betriebsformen; ökologische Aspekte.
 Handelsvermittler.
 Eine Schularbeit.
-- 2. Semester:
+2. Semester:
 Investition und Finanzierung:
 Investition (Arten).
 Finanzierung (Arten, Kennzahlen).
@@ -4939,11 +4799,11 @@ Funktionen und wirtschaftliche Bedeutung.
 Transportbetriebe und Transportvermittler.
 Ökologische Aspekte.
 Eine Schularbeit.
-9. RECHNUNGSWESEN
-Bildungs- und Lehraufgabe:
+**9. RECHNUNGSWESEN**
+**Bildungs- und Lehraufgabe:**
 Wie im Lehrplan der Handelsakademie für Berufstätige (A1B).
-Lehrstoff:
-- 1. Semester:
+**Lehrstoff:**
+1. Semester:
 Vertiefende Wiederholung und Aktualisierung:
 System der doppelten Buchführung, Verbuchung laufender Geschäftsfälle, Waren- und Materialbewertung, Anlagenbewertung.
 Sonderfälle der Anlagenbewertung, zB Erhaltungs- und Herstellungsaufwand, Ausscheiden von Anlagen.
@@ -4956,82 +4816,70 @@ Abrechnung und Verbuchung von einfachen Wechselgeschäften.
 Waren- und Zahlungsverkehr mit dem Ausland:
 Abrechnung von Valuten und Devisen; Verbuchung von Import- und Exportgeschäften, Bewertung.
 Eine Schularbeit.
-- 2. Semester:
+2. Semester:
 Kostenrechnung:
 Grundbegriffe; Kostenrechnungssysteme im Überblick; Aufgaben und Stellung im Rechnungswesen.
 Kostenerfassung (Kostenartenrechnung):
-Erfassung der Kosten unter Berücksichtigung der Bezugskalkulation
-(einschließlich Eingangsabgaben); Berechnung der kalkulatorischen
-Kosten.
+Erfassung der Kosten unter Berücksichtigung der Bezugskalkulation (einschließlich Eingangsabgaben); Berechnung der kalkulatorischen Kosten.
 Kostenverteilung (Kostenstellenrechnung):
-Kostenverteilungsschlüssel, innerbetriebliche Leistungsverrechnung
-(einfache Form), Bezugsgrößenwahl für die Berechnung der Gemeinkostensätze.
+Kostenverteilungsschlüssel, innerbetriebliche Leistungsverrechnung (einfache Form), Bezugsgrößenwahl für die Berechnung der Gemeinkostensätze.
 Kostenträgerrechnung:
 Divisionskalkulation, Zuschlagskalkulation.
 Absatzkalkulation.
 Kostenträgererfolgsrechnung.
-Ermittlung des Betriebsergebnisses, Gegenüberstellung
-Betriebsergebnis und Unternehmensergebnis.
+Ermittlung des Betriebsergebnisses, Gegenüberstellung Betriebsergebnis und Unternehmensergebnis.
 Kostenrechnungssysteme:
 Istkostenrechnung zu Voll- und Teilkosten.
-Kostenrechnung in Industrie, Handwerk, Handel und sonstigen
-Dienstleistungsbetrieben.
+Kostenrechnung in Industrie, Handwerk, Handel und sonstigen Dienstleistungsbetrieben.
 Halb- und Fertigerzeugnisse:
 Gesetzliche Bestimmungen, Berechnung der Wertansätze.
 Vertiefende Wiederholung:
 Buchungsübungen (laufende Geschäftsfälle, Vorabschlußbuchungen, Kontierung von Belegen).
 Eine Schularbeit.
-- 10. WIRTSCHAFTSINFORMATIK
-Bildungs- und Lehraufgabe:
+**10. WIRTSCHAFTSINFORMATIK**
+**Bildungs- und Lehraufgabe:**
 Wie im Lehrplan der Handelsakademie für Berufstätige (A1B).
-Lehrstoff:
-- 1. Semester:
+**Lehrstoff:**
+1. Semester:
 Grundlagen:
 Daten; Hardware; Software.
 Systemintegration:
 Aufbau von Informationsverarbeitungssystemen; Zusammenwirken der Systemelemente.
 Gerätebedienung:
 Basiseinheit; Peripherie.
-Betriebssystem und Benutzeroberfläche; Arten und Verwaltung von
-Dateien.
+Betriebssystem und Benutzeroberfläche; Arten und Verwaltung von Dateien.
 Installation von Software.
 Datenverarbeitungssysteme:
 Computersysteme; Nutzungsformen; Betriebsarten.
 Eine Schularbeit.
-- 2. Semester:
+2. Semester:
 Tabellenkalkulation und Grafik:
 Funktion, Arbeitsweise, Handhabung.
 Datenbank:
 Hierarchie der Daten; Grundlagen der Datenmodellierung.
 Funktion, Arbeitsweise, Handhabung.
 Kaufmännische Anwendungen:
-Einsatz von Standardsoftware zur Lösung kaufmännischer Probleme.
-Datentransfer.
+Einsatz von Standardsoftware zur Lösung kaufmännischer Probleme. Datentransfer.
 Telekommunikation.
 Nutzung von öffentlichen Datenbanken.
 Datenverarbeitung und Recht:
 Datenschutz; Schutz geistigen Eigentums.
 Datensicherheit.
 Eine Schularbeit, bei Bedarf zweistündig.
-- 11. TEXTVERARBEITUNG, OFFICE-MANAGEMENT UND PUBLISHING
-Bildungs- und Lehraufgabe:
+**11. TEXTVERARBEITUNG, OFFICE-MANAGEMENT UND PUBLISHING**
+**Bildungs- und Lehraufgabe:**
 Wie im Lehrplan der Handelsakademie für Berufstätige (A1B).
-Lehrstoff:
+**Lehrstoff:**
 Ausgewählte Kapitel aus dem Lehrplan der Handelsakademie für Berufstätige (A1B).
-- 12. POLITISCHE BILDUNG UND RECHT
-Bildungs- und Lehraufgabe:
+**12. POLITISCHE BILDUNG UND RECHT**
+**Bildungs- und Lehraufgabe:**
 Wie im Lehrplan der Handelsakademie für Berufstätige (A1B).
-Lehrstoff:
-- 1. Semester:
+**Lehrstoff:**
+1. Semester:
 Wie im 1. Semester des Lehrplanes der Handelsakademie für Berufstätige (A1B).
-- 2. Semester:
+2. Semester:
 Wie im 2. Semester des Lehrplanes der Handelsakademie für Berufstätige (A1B).
-B. FÖRDERUNTERRICHT
-Bildungs- und Lehraufgabe, Lehrstoff:
+**B. FÖRDERUNTERRICHT**
+**Bildungs- und Lehraufgabe, Lehrstoff:**
 Ziel des Förderunterrichts ist die Wiederholung und Einübung des vorauszusetzenden oder des im Unterricht des betreffenden Pflichtgegenstandes im jeweiligen Semester durchgenommenen Lehrstoffes für Schüler, die vorübergehend von einem Leistungsabfall betroffen oder bedroht sind, wobei von der Voraussetzung auszugehen ist, daß es sich um geeignete und leistungswillige Schüler handelt. Einem derartigen Leistungsabfall ist die mangelnde Beherrschung der Unterrichtssprache bei Schülern mit nichtdeutscher Muttersprache gleichzusetzen.
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Lehrstoffes in dem betreffenden Pflichtgegenstand verwendet werden.
----------------------------------------------------------------------
-*1) Festlegung auf Grund schulautonomer Lehrplanbestimmungen (siehe Abschnitt III).
-*2) Alternativer Pflichtgegenstand; in Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
-*3) (Anm.: gegenstandslos)
-*4) Als Kurs für eine Klasse - jedoch nur für dieselbe Schulstufe - gemeinsam durch einen Teil des Unterrichtsjahres. Der Förderunterricht kann bei Bedarf je Unterrichtsjahr höchstens insgesamt zweimal für eine Kursdauer von jeweils höchstens 16 Unterrichtsstunden eingerichtet werden. Ein Schüler kann je Unterrichtsjahr in Kurse für höchstens zwei Unterrichtsgegenstände aufgenommen werden.

@@ -13,7 +13,7 @@ language_status: "official"
 # Lehrpläne für technische, gewerbliche und kunstgewerbliche Fachschulen; Bekanntmachung der Lehrpläne für den Religionsunterricht
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40002025","since":"1999-09-01","amended_by":"BGBl. II Nr. 374/1999"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40041940","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 § 1. Für die nachstehend genannten technischen, gewerblichen und kunstgewerblichen Fachschulen werden die in der jeweils angeführten Anlage enthaltenen Lehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen:
 - 1. Fachschule für Bautechnik - Ausbildungszweig: Maurer und Zimmerer (Anlagen 1A und 1A.1.1)
@@ -22,7 +22,7 @@ language_status: "official"
 - 4. Fachschule für Holzwirtschaft und Sägetechnik (Anlagen 1A und 1A.1.4)
 - 5. Fachschule für Chemie - Ausbildungszweig: Technische Chemie (Anlagen 1A und 1A.2.1)
 - 6. Fachschule für Chemie - Ausbildungszweig: Biochemie und Biotechnologie (Anlagen 1A und 1A.2.2)
-- 7. Fachschule für Chemie - Ausbildungszweig: Leder- und Naturstofftechnologie (Anlagen 1A und 1A.2.3)
+- 7. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
 - 8. Fachschule für Elektrotechnik (Anlagen 1A und 1A.3.1)
 - 9. Fachschule für Elektronik (Anlagen 1A und 1A.3.2)
 - 10. Fachschule für Maschinenbau - Ausbildungszweig: Allgemeiner Maschinenbau (Anlagen 1A und 1A.4.1)
@@ -32,15 +32,15 @@ Kraftfahrzeugbau (Anlagen 1A und 1A.4.2)
 Fertigungstechnik (Anlagen 1A und 1A.4.3)
 - 13. Fachschule für Feinwerktechnik (Anlagen 1A und 1A.6.1)
 - 14. Fachschule für Uhrmacher (Anlagen 1A und 1A.6.2)
-- 15. Fachschule für Mikromechanik (Anlagen 1A und 1A.6.3)
+- 15. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
 - 16. Fachschule für Mikroelektronik (Anlagen 1A und 1A.6.4)
 - 17. Fachschule für Reproduktions- und Drucktechnik -
 Ausbildungszweig: Druckformentechnik (Anlagen 1A und 1A.6.5)
 - 18. Fachschule für Reproduktions- und Drucktechnik -
 Ausbildungszweig: Drucktechnik (Anlagen 1A und 1A.6.6)
 - 19. Fachschule für Flugtechnik (Anlage 1A und 1A.6.7)
-- 20. Fachschule für chemische Betriebstechnik (Anlagen 1B und 1B.2.1)
-- 21. Fachschule für Textiltechnik - Ausbildungszweig: Weberei und Spinnerei (Anlagen 1B und 1B.5.1)
+- 20. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
+- 21. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
 - 22. Fachschule für Textiltechnik - Ausbildungszweig: Wirkerei und Strickerei (Anlagen 1B und 1B.5.2)
 - 23. Fachschule für Textiltechnik - Ausbildungszweig:
 Bekleidungstechnik (Anlagen 1B und 1B.5.3)
@@ -56,28 +56,28 @@ Maschinstickerei (Anlagen 1B und 1B.5.4)
 - 32. Fachschule für Kunsthandwerk - Ausbildungszweig: Graveure, Gürtler, Stahlschneider und Modeschmuckerzeuger (Anlagen 1C und 1C.1.5)
 - 33. Fachschule für Kunsthandwerk - Ausbildungszweig:
 Musikinstrumentenbau (Anlagen 1C und 1C.1.6)
-- 34. Fachschule für Kunsthandwerk - Ausbildungszweig: Textil-Design (Anlagen 1C und 1C.1.7)
+- 34. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
 - 35. Fachschule für Kunsthandwerk - Ausbildungszweig: Kunstschmiede und Metallplastiker (Anlagen 1C und 1C.1.8)
 - 36. Fachschule für Kunsthandwerk - Ausbildungszweig: Vergolder und Schilderhersteller (Anlagen 1C und 1C.1.9)
-- 37. Fachschule für Grafik-Design (Anlagen 1C und 1C.2.1)
+- 37. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
 - 38. Fachschule für Keramik und Ofenbau (Anlagen 1C und 1C.2.2)
 - 39. Fachschule für Glastechnik - Ausbildungszweig: Hohlglas, Ausbildungszweig: Flachglas, Ausbildungszweig: Technisches Glas (Anlagen 1C und 1C.2.3)
 - 40. Fachschule für Steinmetzerei (Anlagen 1C und 1C.2.4)
-- 41. Fachschule für Fotografie (Anlagen 1C und 1C.2.5)
+- 41. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
 - 42. Fachschule für Büchsenmacher (Anlagen 1C und 1C.2.6)
-- 43. Vorbereitungslehrgang für Kunsthandwerk (Anlage 2C.1.1)
+- 43. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
 - 44. Hotelfachschule (Anlage 1D)
 - 45. Tourismusfachschule (Anlage 1E)
-- 46. Vorbereitungslehrgang für Tourismus (Anlage 2E)
-- 47. Vorbereitungslehrgang für Berufstätige - Chemie (Anlagen 3A und 3A.2.1)
-- 48. Vorbereitungslehrgang für Berufstätige - Elektrotechnik (Anlagen 3A und 3A.3.1)
-- 49. Vorbereitungslehrgang für Berufstätige - Elektronik (Anlagen 3A und 3A.3.2)
-- 50. Vorbereitungslehrgang für Berufstätige - Elektrotechnik (Anlagen 3A und 3A.3.3)
-- 51. Vorbereitungslehrgang für Berufstätige - Elektronische Datenverarbeitung und Organisation (Anlagen 3A und 3A.3.5)
-- 52. Vorbereitungslehrgang für Berufstätige - Maschinenbau (Anlagen 3A und 3A.4.1)
-- 53. Vorbereitungslehrgang für Berufstätige - Maschinenbau (Anlagen 3A und 3A.4.2)
-- 54. Vorbereitungslehrgang für Berufstätige - Wirtschaftsingenieurwesen (Anlagen 3A und 3A.5.1)
-- 55. Vorbereitungslehrgang für Berufstätige - Kunsthandwerk (Anlagen 3A und 3C.1.1)
+- 46. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
+- 47. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
+- 48. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
+- 49. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
+- 50. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
+- 51. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
+- 52. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
+- 53. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
+- 54. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
+- 55. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
 - 56. bis 62. (Anm.: aufgehoben durch BGBl. II Nr. 374/1999)
 
 ## Art. 1 § 2
@@ -145,7 +145,7 @@ Metallbearbeitung und Werkzeugbau, Motoren- und Kraftfahrzeugbau, Motoren und La
 Die in den Anlagen wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekanntgemacht.
 
 ## Anl. 1a
-<!-- {"label":"Anl. 1a","id":"NOR12111880","since":"1996-09-01","amended_by":"BGBl. Nr. 281/1996"} -->
+<!-- {"label":"Anl. 1a","id":"NOR40041680","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 Anlage 1A.6.7
 -----------------
@@ -154,47 +154,49 @@ I. STUNDENTAFEL
 (Gesamtstundenanzahl und Stundenausmaß der einzelnen
 Unterrichtsgegenstände)
 ---------------------------------------------------------------------
-Wochenstunden *3) Lehrver-
+Wochenstunden Lehrver-
 A. Pflichtgegenstände *1) Summe pflich-
 Klasse tungs-
 1. 2. 3. 4. gruppe
 ---------------------------------------------------------------------
 1. Religion ................... 2 2 2 2 8 (III)
-2. Deutsch .................... 3 2 2 2 9 (I)
-3. Englisch ................... 2 2 2 2 8 (I)
-4. Geschichte ................. 2 - - - 2 (III)
-5. Geographie ................. 2 - - - 2 (III)
+2. Deutsch .................... 2 2 2 2 (I)
+3. Englisch ................... 2 2 2 2 (I)
+4. Geschichte ................. 2 - - - (III)
+5. Geographie ................. 2 - - - (III)
 6. Wirtschaftliche Bildung,
 Rechtskunde und Politische
-Bildung .................... - - 2 2 4 III
-7. Luftfahrtenglisch .......... - - - 2 2 (II)
-8. Leibesübungen .............. 2 2 2 2 8 (IVa)
+Bildung .................... - - 2 2 III
+7. Luftfahrtenglisch .......... - - - 2 (II)
+8. Leibesübungen .............. 2 2 2 2 (IVa)
 9. Mathematik und angewandte
-Mathematik ................. 5 2 - - 7 (I)
-10. Physik und angewandte Physik 2 2 - - 4 (II)
+Mathematik ................. 5 2 - - (I)
+10. Physik und angewandte
+Physik ..................... 2 1 - - (II)
 11. Chemie, angewandte Chemie
-und Umwelttechnik .......... 2 1 - - 3 II
+und Umwelttechnik .......... 2 1 - - II
 12. Elektronische
 Datenverarbeitung und
 angewandte elektronische
-Datenverarbeitung .......... - 2 - - 2 I
-13. Mechanik ................... 3 2 2 - 7 (I)
+Datenverarbeitung .......... - 2 - - I
+13. Mechanik ................... 3 2 2 - (I)
 14. Elektrotechnik und
-Elektronik ................. - 3 2 2 7 I
-15. Instrumente und Avionik .... - - 3 2 5 I
-16. Maschinenelemente .......... - 2 2 - 4 I
-17. Triebwerke ................. - - 2 4 6 I
-18. Fertigungstechnik .......... 2 2 2 - 6 I
-19. Luftfahrzeugbau ............ - 2 2 2 6 I
-20. Konstruktionsübungen ....... 3 3 3 3 12 I
-21. Werkstättenlaboratorium .... - - - 3 3 (III)
-22. Werkstätte ................. 9 11 12 12 44 (Va)
+Elektronik ................. - 3 2 2 I
+15. Instrumente und Avionik .... - - 3 2 I
+16. Maschinenelemente .......... - 2 2 - I
+17. Triebwerke ................. - - 3 3 I
+18. Fertigungstechnik .......... 2 2 1 - I
+19. Luftfahrzeugbau ............ - 2 2 2 I
+20. Konstruktionsübungen ....... 3 3 3 3 I
+21. Werkstättenlaboratorium .... - - - 3 (III)
+22. Werkstätte ................. 10 11 11 12 (Va)
 ---------------------------------------------------------------------
-Gesamtwochenstundenzahl ... 39 40 40 40 159
+Gesamtwochenstundenzahl 36- 36- 36- 36- 148 *1)
+39 39 39 39
 23. Pflichtpraktikum ........... mindestens acht Wochen vor Eintritt
 in die 4. Klasse.
 ---------------------------------------------------------------------
-Wochenstunden *3) Lehrver-
+Wochenstunden Lehrver-
 B. Freigegenstände *1) pflich-
 Klasse tungs-
 1. 2. 3. 4. gruppe
@@ -217,9 +219,8 @@ Mathematik und angewandte
 Mathematik ..................... *2) *2) *2) *2) (I)
 Mechanik ....................... *2) *2) *2) *2) (I)
 ---------------------------------------------------------------------
-*1) Siehe Anlage 1A, Abschnitt Ia.
+*1) Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel abgewichen werden und sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Wochenstundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Anlage 1A Abschnitt Ia.
 *2) Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Klasse bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
-*3) Durch schulautonome Lehrplanbestimmungen bzw. durch zusätzliche Lehrplanbestimmungen der Schulbehörde erster Instanz sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Stundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Art. I § 2 Abs. 2 der Lehrplanverordnung sowie Anlage 1A, Abschnitt I, Unterabschnitt Ia.
 II. ALLGEMEINES BILDUNGSZIEL
 Siehe Anlage 1A.
 III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
@@ -270,19 +271,19 @@ Siehe Anlage 1A.
 4. GESCHICHTE
 Siehe Anlage 1A.
 5. GEOGRAPHIE
-Siehe den Pflichtgegenstand „Geographie und Wirtschaftskunde“ in Anlage 1A.
+Siehe den Pflichtgegenstand „Geographie und Wirtschaftskunde” in Anlage 1A.
 - 6. WIRTSCHAFTLICHE BILDUNG, RECHTSKUNDE UND POLITISCHE BILDUNG
 Bildungs- und Lehraufgabe:
 Siehe Anlage 1A.
 Lehrstoff:
 - 3. Klasse (2 Wochenstunden):
-Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde“ in Anlage 1A.
+Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde” in Anlage 1A.
 - 4. Klasse (2 Wochenstunden):
-Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde“ in Anlage 1A; zusätzlich
+Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde” in Anlage 1A; zusätzlich
 Luftrecht:
 Rechtsnormen über die Prüfung, den Betrieb und die Wartung von Luftfahrzeugen und Luftfahrgerät (Zivil- und Militärluftfahrt). Rechtsnormen über Luftfahrpersonal, Flugplätze, Flugsicherung. Nationale und internationale Luftfahrorganisationen.
 Didaktische Grundsätze:
-Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde“ in Anlage 1A.
+Siehe den Pflichtgegenstand „Wirtschaftliche Bildung, Rechtskunde und Staatsbürgerkunde” in Anlage 1A.
 7. LUFTFAHRTENGLISCH
 Bildungs- und Lehraufgabe:
 Der Schüler soll jene grundlegenden Kenntnisse erwerben, die ihm das Verstehen englischer Betriebs- und Wartungsvorschriften ermöglichen. Weiters soll er den Funksprechverkehr zwischen Luftfahrzeugen und einer Bodenfunkstelle verstehen und selbst einfache Meldungen vermitteln können.
@@ -392,7 +393,7 @@ Wärme:
 Hauptsätze, Enthalpie, Entropie, ideale Gase, Luft, Wasserdampf, Zustandsänderungen, thermischer Wirkungsgrad, Nutzarbeit, Arten der Wärmeübertragung.
 Didaktische Grundsätze:
 Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgabenstellungen der Praxis des Fachgebietes.
-Der Unterricht baut auf Vorkenntnissen aus dem Pflichtgegenstand „Physik und angewandte Physik“ auf.
+Der Unterricht baut auf Vorkenntnissen aus dem Pflichtgegenstand „Physik und angewandte Physik” auf.
 Die Praxisnähe wird durch Lösung spezifischer Beispiele und durch Einsatz moderner technischer Hilfsmittel einschließlich der elektronischen Datenverarbeitung erhöht.
 - 14. ELEKTROTECHNIK UND ELEKTRONIK
 Bildungs- und Lehraufgabe:
@@ -459,7 +460,7 @@ Radargeräte:
 ATC-Transponder, Entfernungsmessung, Anflugradar (ASR, PAR),
 Anflugverfahren (GCA), Bordwetterradar.
 Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis der Luftfahrzeugwartung, weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird. Der Unterricht baut auf „Physik und angewandte Physik“ und „Elektrotechnik und Elektronik“ auf.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Praxis der Luftfahrzeugwartung, weshalb besonders auf dem Stand der Technik angepaßte Lehrinhalte zu achten sein wird. Der Unterricht baut auf „Physik und angewandte Physik” und „Elektrotechnik und Elektronik” auf.
 Skizzenblätter, Bilder, Filme und Modelle erhöhen die Anschaulichkeit des Unterrichtes.
 16. MASCHINENELEMENTE
 Bildungs- und Lehraufgabe:
@@ -479,7 +480,7 @@ Getriebe:
 Rädergetriebe, Zugmitteltriebe, Kurbeltriebe, hydraulische Getriebe.
 Didaktische Grundsätze:
 Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Fachrichtung.
-Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten sind Absprachen mit den Lehrern der Pflichtgegenstände „Mechanik“ und „Fertigungstechnik“ erforderlich.
+Zur rechtzeitigen Bereitstellung von Vorkenntnissen und zur Vermeidung von Doppelgleisigkeiten sind Absprachen mit den Lehrern der Pflichtgegenstände „Mechanik” und „Fertigungstechnik” erforderlich.
 Anschauliche Beispiele fördern das Verständnis. Die Praxisnähe des Unterrichtes wird durch Verwendung von Modellen und Abbildungen und durch Aufgabenlösung unter Zuhilfenahme der elektronischen Datenverarbeitung erhöht.
 17. TRIEBWERKE
 Bildungs- und Lehraufgabe:
@@ -535,8 +536,8 @@ Aufgaben, Maßnahmen; Qualitätsregelkarten, Stichproben- und Auswerteverfahren,
 Feinste Metallbearbeitung:
 Mikrogeometrie; Honen, Läppen, Polieren, Superfinish.
 Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben des Fachgebietes. Daher wird zB im Themenbereich „Werkstoffe“ die Gewinnung der Werkstoffe gegenüber den Eigenschaften und Verwendungen zurücktreten.
-Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Physik und angewandte Physik“ und „Chemie, angewandte Chemie und Umwelttechnik“ auf. Um Doppelgleisigkeiten zu vermeiden, sind Absprachen mit Lehrern der Pflichtgegenstände „Mechanik“, „Werkstättenlaboratorium“ und „Werkstätte“ erforderlich.
+Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit auf häufige Aufgaben des Fachgebietes. Daher wird zB im Themenbereich „Werkstoffe” die Gewinnung der Werkstoffe gegenüber den Eigenschaften und Verwendungen zurücktreten.
+Der Unterricht baut auf Vorkenntnissen aus den Pflichtgegenständen „Physik und angewandte Physik” und „Chemie, angewandte Chemie und Umwelttechnik” auf. Um Doppelgleisigkeiten zu vermeiden, sind Absprachen mit Lehrern der Pflichtgegenstände „Mechanik”, „Werkstättenlaboratorium” und „Werkstätte” erforderlich.
 19. LUFTFAHRZEUGBAU
 Bildungs- und Lehraufgabe:
 Der Schüler soll den Aufbau und die Bauarten der Baugruppen von Luftfahrzeugen sowie die Verfahren ihrer Wartung, Prüfung und Reparatur kennen.
@@ -719,10 +720,10 @@ Fernmelderecht:
 Internationaler Fernmeldevertrag, Vollzugsordnung für den Funkdienst.
 Sonderbestimmungen für den Flugfernmelde- und Flugnavigationsdienst, Lage der in Österreich errichteten Funkanlagen für Flugfernmeldeverkehr und Navigation. Auf den Flugfunktelefoniedienst anzuwendende Bestimmungen zum Schutz des menschlichen Lebens auf See.
 Nachrichtentechnik:
-Funknavigationsanlagen (Wirkungsweise, Aufbau, Bedienung der Anlage an Bord von Luftfahrzeugen). Den Flugfunktelefoniedienst betreffende Bestimmungen der Vollzugsordnung für den Funkdienst über „technische Merkmale“ und „Bezeichnung der Aussendung“.
+Funknavigationsanlagen (Wirkungsweise, Aufbau, Bedienung der Anlage an Bord von Luftfahrzeugen). Den Flugfunktelefoniedienst betreffende Bestimmungen der Vollzugsordnung für den Funkdienst über „technische Merkmale” und „Bezeichnung der Aussendung”.
 Didaktische Grundsätze:
 Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zur erfolgreichen Ablegung der in der Bildungs- und Lehraufgabe genannten Prüfungen. Die Bildungs- und Lehraufgabe erfordert die Festigung der erworbenen Kenntnisse und Fertigkeiten durch intensives Üben.
-Die Einbringung von Vorkenntnissen aus den Pflichtgegenständen „Lebende Fremdsprache (Englisch)“, „Elektrotechnik und Elektronik“, „Instrumente und Avionik“, „Luftfahrzeugbau“ und dem Freigegenstand „Flugbetrieb“ weckt das Verständnis für die jeweilige fliegerische Situation und festigt die Kenntnisse in diesen Unterrichtsgegenständen.
+Die Einbringung von Vorkenntnissen aus den Pflichtgegenständen „Lebende Fremdsprache (Englisch)”, „Elektrotechnik und Elektronik”, „Instrumente und Avionik”, „Luftfahrzeugbau” und dem Freigegenstand „Flugbetrieb” weckt das Verständnis für die jeweilige fliegerische Situation und festigt die Kenntnisse in diesen Unterrichtsgegenständen.
 Als Unterrichtsmittel bewähren sich die einschlägigen Bundesgesetzblätter.
 FLUGBETRIEB
 Bildungs- und Lehraufgabe:
@@ -744,7 +745,7 @@ D. FÖRDERUNTERRICHT
 Siehe Anlage 1A.
 
 ## Anl. 1b
-<!-- {"label":"Anl. 1b","id":"NOR40002033","since":"1999-09-01","amended_by":"BGBl. II Nr. 374/1999"} -->
+<!-- {"label":"Anl. 1b","id":"NOR40041987","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 Anlage 1B.5.7
 -----------------
@@ -760,42 +761,41 @@ Klasse tungs-
 ---------------------------------------------------------------------
 KERNBEREICH
 1. Religion ........................ 2 2 2 6 (III)
-2. Deutsch ......................... 2 2 2 6 (I)
-3. Sprach- und Sprecherziehung ..... 2 2 2 6 III
-4. Geschichte und Kultur ........... - 2 - 2 III
-5. Wirtschaftsgeographie ........... 2 - - 2 III
-6. Biologie und Ökologie ........... 2 - - 2 III
-7. Politische Bildung und Recht .... - - 2 2 III
-8. Betriebswirtschaft .............. - 2 2 4 II
-9. Rechnungswesen *1) .............. 2 2 2 6 I
-10. Wirtschaftsinformatik ........... 1 - - 1 I
-11. Textverarbeitung *1) ............ 1 - - 1 III
-12. Leibesübungen ................... 2 2 2 6 (IVa)
+2. Deutsch ......................... 2 2 2 (I)
+3. Sprach- und Sprecherziehung ..... 2 2 2 III
+4. Geschichte und Kultur ........... - 2 - III
+5. Wirtschaftsgeographie ........... 2 - - III
+6. Biologie und Ökologie ........... 2 - - III
+7. Politische Bildung und Recht .... - - 2 III
+8. Betriebswirtschaft .............. - 2 2 II
+9. Rechnungswesen *1) .............. 2 2 2 I
+10. Wirtschaftsinformatik ........... 1 - - I
+11. Textverarbeitung *1) ............ 1 - - III
+12. Leibesübungen ................... 2 2 2 (IVa)
 13. Fertigungsplanung und
-Arbeitsorganisation *1) ....... - 2 2 4 II
-14. Textiltechnologie ............... 1 2 2 5 III
-15. Entwurf- und Modezeichnen ....... 2 1 2 5 (IVa)
+Arbeitsorganisation *1) ....... - 2 2 II
+14. Textiltechnologie ............... 1 2 2 III
+15. Entwurf- und Modezeichnen ....... 2 1 2 (IVa)
 16. Schnittkonstruktion, Gradieren
-und Modellgestaltung mit CAD .... 2 2 2 6 II
+und Modellgestaltung mit CAD .... 2 2 2 II
 17. Technologie der
-Bekleidungsmaschinen ............ 1 1 - 2 II
+Bekleidungsmaschinen ............ 1 1 - II
 18. Werkstätte und
-Fertigungstechnik ............... 15 11 *2) 26 V
+Fertigungstechnik ............... 15 11 *2) V
 ---------------------------------------------------------------------
-37 33 22 92
 ERWEITERUNGSBEREICH
 a) Ausbildungsschwerpunkte *2)
 Bekleidungstechnik
-Projektmanagement .............. - 4 4 8 II
-Projektwerkstätte .............. - - 11 11 V
+Projektmanagement .............. - 4 4 II
+Projektwerkstätte .............. - - 11 V
 Modeatelier
-Projektmanagement .............. - 4 4 8 II
-Projektwerkstätte .............. - - 11 11 V
+Projektmanagement .............. - 4 4 II
+Projektwerkstätte .............. - - 11 V
 Modedesign
-Projektmanagement ............... - 4 4 8 II
-Projektwerkstätte ............... - - 11 11 V
+Projektmanagement ............... - 4 4 II
+Projektwerkstätte ............... - - 11 V
 b) Schulautonome
-Pflichtgegenstände *2) ......... 2 2 2 6
+Pflichtgegenstände *2) ......... 2 2 2
 Pflichtgegenstände mit erhöhtem
 Stundenausmaß *3)
 Seminare:
@@ -805,7 +805,7 @@ Allgemeinbildendes Seminar III
 Fachtheoretisches Seminar III
 Praxisseminar IV
 ---------------------------------------------------------------------
-Pflichtgegenstände gesamt 39 39 39 117
+Gesamtwochenstundenzahl 33-39 33-39 33-39 111 *5)
 ---------------------------------------------------------------------
 Wochenstunden Lehrver-
 pflich-
@@ -827,8 +827,9 @@ Schnittkonstruktion, Gradieren
 und Modellgestaltung mit CAD ..... (2) (2) (-) (4) II
 ---------------------------------------------------------------------
 *1) Mit Computerunterstützung.
-*2) Festlegung durch schulautonome Lehrplanbestimmungen. *3) Wie im gleichnamigen Pflichtgegenstand.
+*2) Festlegung durch schulautonome Lehrplanbestimmungen. *3) Wie der jeweilige Pflichtgegenstand.
 *4) In Amtsschriften ist in Klammer die Bezeichnung der Fremdsprache anzuführen.
+*5) Durch schulautonome Lehrplanbestimmungen sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Wochenstundenaufteilung in den einzelnen Pflichtgegenständen festzulegen, siehe im Übrigen Abschnitt III.
 II. ALLGEMEINES BILDUNGSZIEL
 Die Fachschule für Mode und Bekleidungstechnik für Hörbehinderte hat im Sinne der §§ 52 und 58 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes die Aufgabe, den Schülern jene Kenntnisse und Fertigkeiten zu vermitteln, die unmittelbar zur Ausübung der Berufe in der Bekleidungswirtschaft befähigen.
 Der Lehrplan umfaßt die Ausbildung in allgemeinbildenden, kaufmännischen, fachtheoretischen und fachpraktischen Unterrichtsgegenständen sowie ein Pflichtpraktikum als Vorbereitung für den Eintritt in das Berufsleben.
@@ -934,7 +935,7 @@ D. Förderunterricht
 siehe Anlage 1B.5.6
 
 ## Anl. 1c
-<!-- {"label":"Anl. 1c","id":"NOR12111900","since":"1996-09-01","amended_by":"BGBl. Nr. 281/1996"} -->
+<!-- {"label":"Anl. 1c","id":"NOR40041698","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 Anlage 1C.2.6
 -----------------
@@ -943,39 +944,42 @@ I. STUNDENTAFEL
 (Gesamtstundenanzahl und Stundenausmaß der einzelnen
 Unterrichtsgegenstände)
 ---------------------------------------------------------------------
-Wochenstunden *5) Lehrver-
+Wochenstunden Lehrver-
 A. Pflichtgegenstände *3) Summe pflich-
 Klasse tungs-
 1. 2. 3. 4. gruppe
 ---------------------------------------------------------------------
 1. Religion ................... 2 2 2 2 8 (III)
-2. Deutsch .................... 3 2 2 2 9 (I)
-3. Englisch ................... 2 2 - - 4 (I)
-4. Geschichte ................. - 2 - - 2 (III)
-5. Geographie ................. 2 - - - 2 (III)
-6. Wirtschaftliche Bildung,
-Rechtskunde und Politische
-Bildung .................... - - 3 2 5 III
-7. Betriebswirtschaft ......... - - - 2 2 (II)
-8. Leibesübungen .............. 2 2 2 2 8 (IVa)
+2. Deutsch .................... 3 2 2 2 (I)
+3. Englisch ................... 2 2 - - (I)
+4. Geschichte ................. - 2 - - (III)
+5. Geographie ................. 2 - - - (III)
+6. Wirtschaftliche
+Bildung, Rechtskunde
+und Politische
+Bildung .................... - - 2 2 III
+7. Betriebswirtschaft ......... - - - 2 (II)
+8. Leibesübungen .............. 2 2 2 1 (IVa)
 9. Mathematik und angewandte
-Mathematik ................. 2 - - - 2 (I)
+Mathematik ................. 2 - - - (I)
 10. Chemie, angewandte Chemie
-und Umwelttechnik .......... 2 1 - - 3 II
-11. Mechanik ................... - 2 2 - 4 (I)
-12. Technologie *1) ............ 2 2 2 2 8 I
-13. Waffentechnik *2) .......... 2 3 3 3 11 I
-14. Fachzeichnen und angewandte
+und Umwelttechnik .......... 2 1 - - II
+11. Mechanik ................... - 2 2 - (I)
+12. Technologie *1) ............ 2 2 2 2 I
+13. Waffentechnik *2) .......... 2 3 3 3 I
+14. Fachzeichnen und
+angewandte
 elektronische
-Datenverarbeitung .......... 4 4 3 3 14 II
-15. Werkstättenlaboratorium .... - - 3 4 7 III
-16. Atelier und Werkstätte ..... 16 18 18 18 70 (Va)
+Datenverarbeitung .......... 4 3 3 3 II
+15. Werkstättenlaboratorium .... - - 3 4 III
+16. Atelier und Werkstätte ..... 16 18 18 18 (Va)
 ---------------------------------------------------------------------
-Gesamtwochenstundenzahl ... 39 40 40 40 159
+Gesamtwochenstundenzahl 36- 36- 36- 36- 148 *3)
+39 39 39 39
 17. Pflichtpraktikum ........... mindestens acht Wochen vor Eintritt
 in die letzte Klasse.
 ---------------------------------------------------------------------
-Wochenstunden *5) Lehrver-
+Wochenstunden Lehrver-
 B. Freigegenstände *3) pflich-
 Klasse tungs-
 1. 2. 3. 4. gruppe
@@ -998,9 +1002,8 @@ Mathematik ..................... *4) (I)
 ---------------------------------------------------------------------
 *1) Einschließlich Fertigungstechnik.
 *2) Einschließlich Ballistik und Munitionslehre.
-*3) Siehe Anlage 1A, Abschnitt Ia.
+*3) Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel abgewichen werden und sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Wochenstundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Anlage 1C Abschnitt Ia.
 *4) Der Förderunterricht kann bei Bedarf je Unterrichtsjahr und Klasse bis zu zweimal für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
-*5) Durch schulautonome Lehrplanbestimmungen bzw. durch zusätzliche Lehrplanbestimmungen der Schulbehörde erster Instanz sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Stundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Art. I § 2 Abs. 2 der Lehrplanverordnung sowie Anlage 1A, Abschnitt I, Unterabschnitt Ia.
 II. ALLGEMEINES BILDUNGSZIEL
 Siehe Anlage 1C.
 III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
@@ -1229,7 +1232,7 @@ D. FÖRDERUNTERRICHT
 Siehe Anlage 1C.
 
 ## Anl. 1d
-<!-- {"label":"Anl. 1d","id":"NOR40002042","since":"1999-09-01","amended_by":"BGBl. II Nr. 374/1999"} -->
+<!-- {"label":"Anl. 1d","id":"NOR40041988","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 Anlage 1D
 -------------
@@ -1245,39 +1248,37 @@ Klasse tungs-
 ---------------------------------------------------------------------
 KERNBEREICH
 1. Religion ................... 2 2 2 6 (III)
-2. Deutsch .................... 3 3 2 8 (I)
-3. Englisch ................... 3 3 3 9 (I)
-4. Geschichte und Kultur ...... - 3 - 3 III
-5. Biologie und Ökologie ...... - - 2 2 III
-6. Tourismusgeographie ........ - - 3 3 III
-7. Tourismus und Marketing .... - 2 2 4 II
+2. Deutsch .................... 3 3 2 (I)
+3. Englisch ................... 3 3 3 (I)
+4. Geschichte und Kultur ...... - 3 - III
+5. Biologie und Ökologie ...... - - 2 III
+6. Tourismusgeographie ........ - - 3 III
+7. Tourismus und Marketing .... - 2 2 II
 8. Betriebswirtschaft,
 Volkswirtschaft und
 gastgewerbliche
-Betriebslehre .............. 2 2 2 6 II
-9. Rechnungswesen *1) ......... 3 3 3 9 I
-10. Wirtschaftsinformatik ...... 1 - - 1 I
+Betriebslehre .............. 2 2 2 II
+9. Rechnungswesen *1) ......... 3 3 3 I
+10. Wirtschaftsinformatik ...... 1 - - I
 11. Textverarbeitung und
-Publishing *1) ............. 3 2 2 7 III
-12. Politische Bildung und Recht - - 3 3 III
-13. Ernährung .................. 2 - - 2 III
+Publishing *1) ............. 3 2 2 III
+12. Politische Bildung und Recht - - 3 III
+13. Ernährung .................. 2 - - III
 14. Küchenführung und
--organisation *1) .......... 4 3 3 10 IV
-15. Getränke ................... 1 1 - 2 III
-16. Restaurant *1) ............. 3 3 2 8 IV
-17. Betriebspraktikum .......... 3 3 2 8 (Va)
+-organisation *1) .......... 4 3 3 IV
+15. Getränke ................... 1 1 - III
+16. Restaurant *1) ............. 3 3 2 IV
+17. Betriebspraktikum .......... 3 3 2 (Va)
 18. Leibesübungen und sportliche
-Animation .................. 2 2 2 6 IVa
----------------------------------------------------------------------
-32 32 33 97
+Animation .................. 2 2 2 IVa
 ---------------------------------------------------------------------
 ERWEITERUNGSBEREICH
 a) Ausbildungsschwerpunkte *2)
-Zweite lebende Fremdsprache *3) 3 3 2 8 (I)
-Gastronomie .................... 3 3 2 8 IV
-Sport .......................... 3 3 2 8 IVa
+Zweite lebende Fremdsprache *3) 3 3 2 (I)
+Gastronomie .................... 3 3 2 IV
+Sport .......................... 3 3 2 IVa
 b) Schulautonome
-Pflichtgegenstände *2) ......... 2 2 2 6
+Pflichtgegenstände *2) ......... 2 2 2
 Pflichtgegenstände mit erhöhtem
 Stundenausmaß .................. I-Va *4)
 Seminare:
@@ -1288,7 +1289,7 @@ Allgemeinbildendes Seminar ..... III
 Fachtheoretisches Seminar ...... III
 Praxisseminar .................. IV
 ---------------------------------------------------------------------
-Pflichtgegenstände gesamt ...... 37 37 37 111
+Gesamtwochenstundenzahl 33-38 33-38 33-38 105 *5)
 ---------------------------------------------------------------------
 B. Pflichtpraktika
 24 Wochenstunden vor Eintritt in die 3. Klasse.
@@ -1311,6 +1312,8 @@ Textverarbeitung *1) ........... (2) (2) (2) (6) III
 *2) Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
 *3) In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
 *4) Wie der jeweilige Pflichtgegenstand.
+*5) Durch schulautonome Lehrplanbestimmungen sind die im Hinblick
+auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Wochenstundenaufteilung in den einzelnen Pflichtgegenständen festzulegen, siehe im Übrigen Abschnitt III.
 II. ALLGEMEINES BILDUNGSZIEL
 Die Hotelfachschule hat im Sinne der §§ 52 und 58 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes die Aufgabe, den Schülern jene Kenntnisse und Fertigkeiten zu vermitteln, die unmittelbar zur Ausübung der Berufe in der Tourismuswirtschaft, insbesondere im Beherbergungs-, Gast- und Schankgewerbe befähigen.
 Der Lehrplan umfaßt die Ausbildung in allgemeinbildenden, fachpraktischen, tourismuswirtschaftlichen und kaufmännischen Unterrichtsgegenständen sowie Pflichtpraktika als Vorbereitung für den Eintritt in das Berufsleben.
@@ -1319,20 +1322,26 @@ Einen weiteren Schwerpunkt bildet die Schulung der Fähigkeit, betriebliche Orga
 Der Schüler soll befähigt werden, verantwortungsbewußt und ganzheitlich zu denken und zu handeln. Ausgestattet mit theoretischem Wissen und praktischem Können, soll er zu einer verantwortungsvollen Haltung im Umgang mit Menschen herangeführt werden.
 Der Schüler soll zu kreativem, selbsttätigem Handeln und Arbeiten im Team befähigt sein und die Notwendigkeit der ständigen Weiterbildung erkennen.
 Das Kennenlernen anderer Kulturen soll zu Weltoffenheit und Toleranz führen. Auf diese Weise sollen die jungen Menschen auf ein demokratisches Denken und ein Leben in multikulturellen Gesellschaften vorbereitet werden.
-III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Erweiterungsbereich Freiräume durch die Bestimmung der Ausbildungsschwerpunkte, der schulautonomen Pflichtgegenstände, der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichts. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einem bestimmten Schulort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen des Schülers, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
-Die Ausbildungsschwerpunkte sind Bereiche, die zu einer berufsbezogenen Spezialisierung führen. Für jede Schule ist der an ihr zu führende Ausbildungsschwerpunkt im Rahmen der schulautonomen Lehrplanbestimmungen festzulegen. Bestehen an einer Schule parallel geführte Klassen, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden. Sofern der Schulgemeinschaftsausschuß den Ausbildungsschwerpunkt nicht festlegt, hat die Festlegung durch die Schulbehörde erster Instanz zu erfolgen.
-Im Bereich der schulautonomen Pflichtgegenstände können Pflichtgegenstände vertieft und erweitert und/oder Seminare geführt werden. Folgende Varianten können vorgesehen werden:
-- 1. die Erhöhung des Stundenausmaßes eines oder zweier Pflichtgegenstände um insgesamt zwei Wochenstunden je Klasse oder
-- 2. ein oder zwei Seminare mit insgesamt zwei Wochenstunden je Klasse oder
-- 3. ein Seminar mit einer Wochenstunde und die Erhöhung des Stundenausmaßes eines Pflichtgegenstandes um eine Wochenstunde je Klasse.
-Pflichtgegenstände mit erhöhtem Stundenausmaß können in folgenden Formen geführt werden:
-- 1. durch Erhöhung der Wochenstundenanzahl in jenen Klassen, in denen der Pflichtgegenstand in der Stundentafel enthalten ist und/oder
-- 2. durch Fortführung des Pflichtgegenstandes in einer oder mehreren Klassen, in denen der Pflichtgegenstand in der Stundentafel nicht mehr aufscheint.
-Für Pflichtgegenstände mit erhöhtem Stundenausmaß können zusätzliche Bildungs- und Lehraufgaben, Lehrstoffumschreibungen und didaktische Grundsätze festgelegt werden. Bei Erhöhung des Stundenausmaßes laut Z 2 sind solche zusätzlichen Angaben in jedem Fall erforderlich.
-Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot In anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Klassen) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen. Im Bedarfsfall kann eine Blockung erfolgen.
-Soweit der Schulgemeinschaftsausschuß keine Lehrplanbestimmungen für den Bereich der schulautonomen Pflichtgegenstände erläßt, hat die Festlegung dieses Bereichs durch die Schulbehörde erster Instanz zu erfolgen.
-Allfällige Freigegenstände und unverbindliche Übungen sowie der Förderunterricht sind, hinsichtlich ihrer Bezeichnung, ihres Inhaltes und des Stundenausmaßes durch schulautonome Lehrplanbestimmungen festzulegen, wobei die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß anzuwenden sind.
+**III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN**
+IIIa. Allgemeine Bestimmungen
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Kern- und Erweiterungsbereich Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand “Religion”), der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichts. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einem bestimmten Schulort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
+Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die Möglichkeiten der räumlichen und der ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
+Schulautonome Lehrplanbestimmungen haben auf das in Abschnitt II umschriebene allgemeine Bildungsziel des Lehrplanes und insbesondere auf die Durchlässigkeit des österreichischen Schulsystems (§ 3 des Schulorganisationsgesetzes) Bedacht zu nehmen.
+IIIb. Schulautonome Abweichungen von der Stundentafel
+In der Stundentafel ist für die einzelnen Klassen im Bereich der Pflichtgegenstände die Gesamtwochenstundenzahl in einem Rahmen vorgegeben. Durch schulautonome Lehrplanbestimmungen sind die Wochenstunden der einzelnen Pflichtgegenstände in den einzelnen Klassen innerhalb des in der Stundentafel vorgesehenen Rahmens so festzulegen, dass die Gesamtwochenstundenzahl der Ausbildung erreicht wird. Dabei ist auf Basis eines pädagogischen Konzeptes sowie unter Abstimmung auf die schulautonomen Schwerpunktsetzungen vorzugehen. Die schulautonomen Lehrplanbestimmungen haben bei der Neufestsetzung der Wochenstundenverteilung das allgemeine Bildungsziel des Lehrplanes und die Erhaltung der Übertrittsmöglichkeiten zu beachten.
+Die in der Stundentafel enthaltene Aufteilung der Wochenstunden der Pflichtgegenstände (Kern- und Erweiterungsbereich) kann nach Maßgabe folgender Bestimmungen schulautonom abgeändert werden:
+- 1. Ein Pflichtgegenstand des Kernbereiches mit bis zu vier Gesamtwochenstunden darf um höchstens eine Wochenstunde, ein Pflichtgegenstand des Kernbereiches mit mehr als vier Gesamtwochenstunden um höchstens zwei Wochenstunden vermindert werden, wobei kein Pflichtgegenstand zur Gänze entfallen darf. Pflichtgegenstände, die nicht über die gesamte Ausbildungsdauer angeboten werden, sind in aufeinander folgenden Klassen zu führen.
+- 2. Im Verlauf der gesamten Ausbildung können im Ausmaß von maximal sechs Wochenstunden im Bereich der schulautonomen Pflichtgegenstände Pflichtgegenstände vertieft und erweitert werden und/oder Seminare geführt werden.
+- 3. Der schulautonom gewählte Ausbildungsschwerpunkt darf im Verlauf der gesamten Ausbildung nicht weniger als sechs Wochenstunden betragen.
+Wird das Wochenstundenausmaß von Pflichtgegenständen verändert, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu adaptieren.
+Die schulautonome Stundentafel ist für einen gesamten Ausbildungsgang (1. bis 3. Klasse) zu erstellen und über den gesamten Ausbildungsgang beizubehalten.
+IIIc. Schulautonomer Erweiterungsbereich
+Ausbildungsschwerpunkte sind Pflichtgegenstände, die zu einer berufsbezogenen Spezialisierung führen. Für jede Schule ist der an ihr zu führende Ausbildungsschwerpunkt im Rahmen der schulautonomen Lehrplanbestimmungen festzulegen. Bestehen an einer Schule parallel geführte Klassen, so können jeweils gesonderte Ausbildungsschwerpunkte festgelegt werden.
+Die Seminare (eines oder mehrere) dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen.
+Werden an der Schule (den einzelnen Klassen) ein oder mehrere Seminare geführt, so hat deren Auswahl sowie die Festlegung ihrer Zusatzbezeichnung, der Bildungs- und Lehraufgabe, des Lehrstoffes und ihres Stundenausmaßes schulautonom zu erfolgen.
+Die schulautonome Blockung von Wochenstunden im Bereich der Seminare ist zulässig.
+IIId. Freigegenstände, unverbindliche Übungen und Förderunterricht
+Ferner können durch schulautonome Lehrplanbestimmungen Freigegenstände und unverbindliche Übungen, ein Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden. Soweit im Rahmen der schulautonomen Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Freigegenstände, unverbindliche Übungen sowie ein Förderunterricht geschaffen werden, haben die schulautonomen Lehrplanbestimmungen die Bildungs- und Lehraufgabe, den Lehrstoff und die didaktischen Grundsätze zu enthalten. Sofern durch schulautonome Lehrplanbestimmungen eine geändertes Stundenausmaß vorgesehen wird, können die Bildungs- und Lehraufgabe, der Lehrstoff und die didaktischen Grundsätze schulautonom entsprechend geändert werden.
 IV. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 Der Unterricht ist fächerübergreifend auszurichten und hat auf regionale Besonderheiten und aktuelle Begebenheiten einzugehen. Die Bereitschaft zur ständigen Weiterbildung soll gefördert werden.
 Dem Unterricht soll eine ständige Absprache zwischen Lehrern verwandter Unterrichtsgegenstände vorausgehen, damit das fächerübergreifende Denken und Verstehen gewährleistet wird.
@@ -2223,7 +2232,7 @@ Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist e
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
 
 ## Anl. 1e
-<!-- {"label":"Anl. 1e","id":"NOR40002044","since":"1999-09-01","amended_by":"BGBl. II Nr. 374/1999"} -->
+<!-- {"label":"Anl. 1e","id":"NOR40041991","since":"2003-09-01","amended_by":"BGBl. II Nr. 283/2003"} -->
 
 Anlage 1E
 --------------
@@ -2239,32 +2248,31 @@ Klasse tungs-
 ---------------------------------------------------------------------
 KERNBEREICH
 1. Religion ........................ 2 2 2 6 (III)
-2. Deutsch ......................... 3 3 3 9 (I)
-3. Englisch ........................ 3 3 3 9 (I)
-4. Zweite lebende Fremdsprache *3) . 3 3 3 9 (I)
-5. Geschichte und Kultur ........... 2 2 - 4 III
-6. Tourismusgeographie ............. 2 2 2 6 III
-7. Tourismus und Marketing ......... - 2 3 5 II
-8. Betriebs- und Volkswirtschaft ... 3 3 3 9 II
-9. Verkehr und Reisebüro ........... - 2 2 4 III
-10. Rechnungswesen *1) .............. 3 3 3 9 I
-11. Wirtschaftsinformatik ........... 1 - - 1 I
+2. Deutsch ......................... 3 3 3 (I)
+3. Englisch ........................ 3 3 3 (I)
+4. Zweite lebende Fremdsprache *3) . 3 3 3 (I)
+5. Geschichte und Kultur ........... 2 2 - III
+6. Tourismusgeographie ............. 2 2 2 III
+7. Tourismus und Marketing ......... - 2 3 II
+8. Betriebs- und Volkswirtschaft ... 3 3 3 II
+9. Verkehr und Reisebüro ........... - 2 2 III
+10. Rechnungswesen *1) .............. 3 3 3 I
+11. Wirtschaftsinformatik ........... 1 - - I
 12. Textverarbeitung
-und Publishing *1) .............. 3 2 2 7 III
-13. Politische Bildung und Recht .... - 2 2 4 III
+und Publishing *1) .............. 3 2 2 III
+13. Politische Bildung und Recht .... - 2 2 III
 14. Küchenführung und
--organisation *1) ............... 4 - - 4 IV
-15. Restaurant *1) .................. 3 - - 3 IV
+-organisation *1) ............... 4 - - IV
+15. Restaurant *1) .................. 3 - - IV
 16. Betriebswirtschaftliche
 Übungen und touristisches
-Projektmanagement *1) ........... - 2 2 4 I
+Projektmanagement *1) ........... - 2 2 I
 17. Leibesübungen und
-sportliche Animation ............ 2 2 2 6 IVa
+sportliche Animation ............ 2 2 2 IVa
 ---------------------------------------------------------------------
-34 33 32 99
 ERWEITERUNGSBEREICH
 Schulautonome
-Pflichtgegenstände *2) 4 4 4 12
+Pflichtgegenstände *2) 4 4 4
 Pflichtgegenstände mit erhöhtem
 Stundenausmaß *4)
 Seminare:
@@ -2274,7 +2282,7 @@ Allgemeinbildendes Seminar .......... III
 Fachtheoretisches Seminar ........... III
 Praxisseminar ....................... IV
 ---------------------------------------------------------------------
-Pflichtgegenstände gesamt ... 38 37 36 111
+Gesamtwochenstundenzahl 32-38 32-38 32-38 105 *5)
 ---------------------------------------------------------------------
 B. Pflichtpraktika
 16 Wochen vor Eintritt in die dritte Klasse.
@@ -2299,6 +2307,7 @@ Textverarbeitung *1) ................ (2) (2) (2) (6) III
 *2) Festlegung durch schulautonome Lehrplanbestimmungen (siehe Abschnitt III).
 *3) In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
 *4) Wie der jeweilige Pflichtgegenstand
+*5) Durch schulautonome Lehrplanbestimmungen sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Wochenstundenaufteilung in den einzelnen Pflichtgegenständen festzulegen, siehe im Übrigen Abschnitt III.
 II. ALLGEMEINES BILDUNGSZIEL
 Die Tourismusfachschule hat im Sinne der §§ 52 und 58 unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes die Aufgabe, den Schülern jene Kenntnisse und Fertigkeiten zu vermitteln, die unmittelbar zur Ausübung der Berufe in der Tourismus- und Freizeitwirtschaft, insbesondere in Reisebüros und touristischen Organisationen, sowie auch in anderen Dienstleitungsbereichen befähigen.
 Der Lehrplan umfaßt die Ausbildung in allgemeinbildenden, kaufmännischen und tourismuswirtschaftlichen Unterrichtsgegenständen sowie Pflichtpraktika als Vorbereitung für den Eintritt in das Berufsleben.
@@ -2307,16 +2316,24 @@ Einen weiteren Schwerpunkt bildet die Schulung der Fähigkeit, betriebliche Prob
 Der Schüler soll befähigt werden, verantwortungsbewußt und ganzheitlich zu denken und zu handeln. Ausgestattet mit theoretischem Wissen und praktischem Können, soll er zu einer verantwortungsvollen Haltung im Umgang mit Menschen und der Umwelt herangeführt werden.
 Der Schüler soll zu kreativem und selbständigem Handeln befähigt sein und die Notwendigkeit einer ständigen Weiterbildung erkennen.
 Das Kennenlernen anderer Kulturen soll zu Weltoffenheit und Toleranz führen. Auf diese Weise sollen die jungen Menschen auf ein demokratisches Denken und ein Leben in mulitkulturellen Gesellschaften vorbereitet werden.
-III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Erweiterungsbereich Freiräume durch die Bestimmungen der schulautonomen Pflichtgegenstände, der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichts. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einem bestimmten Schulort sowie aus den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen des Schülers, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
-Im Bereich der schulautonomen Pflichtgegenstände können Pflichtgegenstände vertieft und erweitert und/oder Seminare geführt werden.
-Pflichtgegenstände mit erhöhtem Stundenausmaß können in folgenden Formen geführt werden:
-- 1. durch Erhöhung der Wochenstundenanzahl in jenen Klassen, in denen der Pflichtgegenstand in der Stundentafel enthalten ist und/oder
-- 2. durch Fortführung des Pflichtgegenstandes in einer oder mehreren Klassen, in denen der Pflichtgegenstand in der Stundentafel nicht mehr aufscheint.
-Für Pflichtgegenstände mit erhöhtem Stundenausmaß können zusätzliche Bildungs- und Lehraufgaben und Lehrstoffumschreibungen festgelegt werden. Bei Erhöhung des Stundenausmaßes laut Z 2 sind solche zusätzlichen Angaben in jedem Fall erforderlich.
-Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Klassen) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen. Im Bedarfsfall kann eine Blockung erfolgen.
-Soweit der Schulgemeinschaftsausschuß keine Lehrplanbestimmungen für den Bereich der schulautonomen Pflichtgegenstände erläßt, hat die Festlegung dieses Bereichs durch die Schulbehörde zu erfolgen.
-Allfällige Freigegenstände und unverbindliche Übungen sowie der Förderunterricht sind hinsichtlich ihrer Bezeichnung, ihres Inhaltes und des Stundenausmaßes durch schulautonome Lehrplanbestimmungen festzulegen, wobei die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß anzuwenden sind.
+**III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN**
+IIIa. Allgemeine Bestimmungen
+Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Kern- und Erweiterungsbereich Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand “Religion”), der Freigegenstände und unverbindlichen Übungen sowie des Förderunterrichts. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder in der Klasse an einem bestimmten Schulort sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
+Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die Möglichkeiten der räumlichen und der ausstattungsmäßigen Gegebenheiten der Schule zu beachten.
+Schulautonome Lehrplanbestimmungen haben auf das in Abschnitt II umschriebene allgemeine Bildungsziel des Lehrplanes und insbesondere auf die Durchlässigkeit des österreichischen Schulsystems (§ 3 des Schulorganisationsgesetzes) Bedacht zu nehmen.
+IIIb. Schulautonome Abweichungen von der Stundentafel
+In der Stundentafel ist für die einzelnen Klassen im Bereich der Pflichtgegenstände die Gesamtwochenstundenzahl in einem Rahmen vorgegeben. Durch schulautonome Lehrplanbestimmungen sind die Wochenstunden der einzelnen Pflichtgegenstände in den einzelnen Klassen innerhalb des in der Stundentafel vorgesehenen Rahmens so festzulegen, dass die Gesamtwochenstundenzahl der Ausbildung erreicht wird. Dabei ist auf Basis eines pädagogischen Konzeptes sowie unter Abstimmung auf die schulautonomen Schwerpunktsetzungen vorzugehen. Die schulautonomen Lehrplanbestimmungen haben bei der Neufestsetzung der Wochenstundenverteilung das allgemeine Bildungsziel des Lehrplanes und die Erhaltung der Übertrittsmöglichkeiten zu beachten.
+Die in der Stundentafel enthaltene Aufteilung der Wochenstunden der Pflichtgegenstände (Kern- und Erweiterungsbereich) kann nach Maßgabe folgender Bestimmungen schulautonom abgeändert werden:
+- 1. Ein Pflichtgegenstand des Kernbereiches mit bis zu vier Gesamtwochenstunden darf um höchstens eine Wochenstunde, ein Pflichtgegenstand des Kernbereiches mit mehr als vier Gesamtwochenstunden um höchstens zwei Wochenstunden vermindert werden, wobei kein Pflichtgegenstand zur Gänze entfallen darf. Pflichtgegenstände, die nicht über die gesamte Ausbildungsdauer angeboten werden, sind in aufeinander folgenden Klassen zu führen.
+- 2. Im Verlauf der gesamten Ausbildung können im Ausmaß von maximal zwölf Wochenstunden im Bereich der schulautonomen Pflichtgegenstände Pflichtgegenstände vertieft und erweitert werden und/oder Seminare geführt werden.
+Wird das Wochenstundenausmaß von Pflichtgegenständen verändert, so sind schulautonom jedenfalls die Bildungs- und Lehraufgabe und der Lehrstoff entsprechend zu adaptieren.
+Die schulautonome Stundentafel ist für einen gesamten Ausbildungsgang (1. bis 3. Klasse) zu erstellen und über den gesamten Ausbildungsgang beizubehalten.
+IIIc. Schulautonomer Erweiterungsbereich
+Die Seminare (eines oder mehrere) dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen.
+Werden an der Schule (den einzelnen Klassen) ein oder mehrere Seminare geführt, so hat deren Auswahl sowie die Festlegung ihrer Zusatzbezeichnung, der Bildungs- und Lehraufgabe, des Lehrstoffes und ihres Stundenausmaßes schulautonom zu erfolgen.
+Die schulautonome Blockung von Wochenstunden im Bereich der Seminare ist zulässig.
+IIId. Freigegenstände, unverbindliche Übungen und Förderunterricht
+Ferner können durch schulautonome Lehrplanbestimmungen Freigegenstände und unverbindliche Übungen, ein Förderunterricht sowie ein geändertes Stundenausmaß in den im Lehrplan vorgesehenen Freigegenständen, unverbindlichen Übungen und Förderunterrichtsbereichen festgelegt werden. Soweit im Rahmen der schulautonomen Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Freigegenstände, unverbindliche Übungen sowie ein Förderunterricht geschaffen werden, haben die schulautonomen Lehrplanbestimmungen die Bildungs- und Lehraufgabe, den Lehrstoff und die didaktischen Grundsätze zu enthalten. Sofern durch schulautonome Lehrplanbestimmungen ein geändertes Stundenausmaß vorgesehen wird, können die Bildungs- und Lehraufgabe, der Lehrstoff und die didaktischen Grundsätze schulautonom entsprechend geändert werden.
 IV. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
 Der Unterricht ist fächerübergreifend auszurichten und hat auf regionale Besonderheiten und aktuelle Begebenheiten einzugehen. Die Bereitschaft zur ständigen Weiterbildung soll gefördert werden.
 Dem Unterricht soll eine ständige Absprache zwischen Lehrern verwandter Unterrichtsgegenstände vorausgehen, damit das fächerübergreifende Denken und Verstehen gewährleistet wird.
@@ -3015,974 +3032,3 @@ Didaktische Grundsätze:
 Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung des Lehrstoffes des betreffenden Pflichtgegenstandes. Da die Schwächen der Schüler im allgemeinen in verschiedenen Bereichen liegen, kommt der Gruppenarbeit besondere Bedeutung zu.
 Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
 Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
-
-## Anl. 2c
-<!-- {"label":"Anl. 2c","id":"NOR12111901","since":"1996-09-01"} -->
-
-Anlage 2C.1.1
--------------
-**LEHRPLAN DES VORBEREITUNGSLEHRGANGES FÜR KUNSTHANDWERK**
-I. STUNDENTAFEL
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
-Unterrichtsgegenstände)
-__________________________________________________________________
-Wochenstunden *3) Lehrver-
-Pflichtgegenstände *2) Semester Summe pflich-
-1. tungs-
-gruppe
-__________________________________________________________________
-1 Religion ........................... 2 (III)
-2 Deutsch ............................ 6 (I)
-3 Lebende Fremdsprache (Englisch) .... 2 (I)
-4 Mathematik und angewandte Mathematik 4 (I)
-5 Chemie, angewandte Chemie
-und Umwelttechnik .................. 4 II
-6 Stilkunde .......................... 4 III
-7 Technologie ........................ 3 I
-8 Technisches Zeichnen und
-Darstellende Geometrie ............. 4 II
-9 Design ............................. 6 III
-10 Entwurf ............................ 5 II
-_________________________________________________________________
-Gesamtwochenstundenzahl ..... 40
-_________________________________________________________________
-Förderunterricht *2)
-_________________________________________________________________
-Deutsch ................................ *1) I
-Lebende Fremdsprache (Englisch) ........ *1) I
-Mathematik und angewandte Mathematik ... *1) I
-Fachlich-theoretische Pflichtgegenstände *1) (wie der
-entsprechende
-Pflichtgegen-
-stand)
----------------------------------------------------------------------
-*1) Bei Bedarf in jeder Klasse ein oder zwei Kurse zu jeweils
-höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 3 Unterrichtsstunden pro Woche).
-*2) Siehe Anlage 1C, Abschnitt Ia.
-*3) Durch schulautonome Lehrplanbestimmungen bzw. durch zusätzliche Lehrplanbestimmungen der Schulbehörde erster Instanz sind die im Hinblick auf die Gesamtwochenstundenzahlen erforderlichen Abweichungen von der Stundenaufteilung in den einzelnen Pflichtgegenständen festzulegen; siehe Art. I § 2 Abs. 2 der Lehrplanverordnung sowie Anlage 1A, Abschnitt I, Unterabschnitt Ia.
-II. ALLGEMEINES BILDUNGSZIEL
-Der Vorbereitungslehrgang hat im Sinne des § 59 Abs. 1 Z 2 lit. a und b unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes in einem ein Semester umfassenden Bildungsgang der Vorbereitung zum Eintritt ohne Aufnahmsprüfung in berufsbildende höhere Schulen entsprechender Fachrichtung zu dienen.
-Die Absolventen des Vorbereitungslehrganges sollen daher befähigt sein, unter Bedachtnahme auf die allenfalls erforderlichen Voraussetzungen die Ausbildung in einem Aufbaulehrgang entsprechender Fachrichtung fortzusetzen.
-III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
-Zur Erreichung des allgemeinen Bildungszieles ist es erforderlich, von der Vorbildung der Schüler auszugehen und den Lehrstoff nach den Kriterien und den Anforderungen der Praxis und des für den Fachbereich Typischen auszuwählen. Der gründlichen Arbeit in der notwendigen Beschränkung gebührt der Vorzug vor einer oberflächlichen Vielheit.
-Damit die Motivation der Schüler, Problemlösungen anzustreben, erhöht wird, ist es zweckmäßig, daß der Schüler zu Beginn eines Unterrichtsabschnittes ein gestelltes Problem als lösenswert erkennt und es am Ende des Unterrichtsabschnittes lösen kann.
-Damit der Schüler seine Kenntnisse in verschiedenen Zusammenhängen anwenden kann, ist eine problemorientierte, Zusammenhänge (auch mit anderen Unterrichtsgegenständen) ausleuchtende Aufbereitung des Lehrstoffes erforderlich, die sich geeigneter, erforderlichenfalls vom Lehrer selbst angefertigter Unterrichtsmittel und Verständnishilfen bedient. Dem praxisbezogenen Bildungsziel entsprechend, kommt der Verwendung praxisüblicher Hilfsmittel größte Bedeutung zu.
-Die vom allgemeinen Bildungsziel der berufsbildenden höheren Schulen geforderte Einarbeitung und Umsetzung des technischen und wissenschaftlichen Fortschritts erfordert, daß der Lehrer die Entwicklungen, die sein Fachgebiet und dessen Umfeld einschließlich ökologischer Aspekte betreffen, ständig beobachtet und aufnimmt und den Lehrstoff und die Unterrichtsmethoden dem zeitgemäßen Stand anpaßt. Dem Lehrplanabschnitt „Lehrstoff” kann daher nur die Bedeutung eines richtungsweisenden Rahmens zukommen.
-Das Erreichen des Bildungszieles verlangt die Absprache aller Lehrer verwandter Unterrichtsgegenstände und die Erstellung von Stoffverteilungsplänen zwecks rechtzeitiger Vorbereitung der Schüler auf den erforderlichen Wissensstand sowie zur Vermeidung von Doppelgleisigkeiten. Hiebei ist zu beachten, daß bedingt durch den bisherigen Bildungsweg nicht alle Schüler das gesamte Angebot an Pflichtgegenständen besuchen müssen.
-Die Abfolge des Lehrstoffes in den einzelnen Schulstufen wird von dieser Abstimmung der Unterrichtsgegenstände, von der Berücksichtigung aktueller Ereignisse und von didaktischen Erwägungen des Lehrers abhängen.
-Die Bearbeitung von Projekten in Gruppenarbeit erweist sich als besonders nützliche Vorbereitung auf die berufliche Situation, zu der auch die Kommunikationsfähigkeit gehört. Die Kritik der Mitschüler bei der Problemlösung und die Selbstdiagnose sind für den Lernfortschritt wichtig.
-Verschiedene Themenbereiche eines Unterrichtsgegenstandes können durch mehrere Lehrer entsprechend ihrer Vorbildung und ihres Fachwissens unterrichtet werden.
-Aus pädagogischen und 0rganisatorischen Gründen können zur Konzentration des Unterrichtes einzelne einander ergänzende Pflichtgegenstände in Form eines zusammenfassenden Unterrichtes dargeboten werden.
-Ebenso kann das in der Stundentafel vorgesehene Stundenausmaß ganz oder teilweise in Form eines Blockunterrichtes erfüllt werden, wobei eine Wochenstunde etwa zwanzig Unterrichtsstunden pro Semester entspricht.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
-Siehe Anlage 1A.
-**V. BILDUNGS- UND LEHRAUFGABE DER EINZELNEN**
-**UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE**
-**EINZELNEN SCHULSTUFEN, DIDAKTISCHE GRUNDSÄTZE**
-**A. PFLICHTGEGENSTÄNDE**
-2. DEUTSCH
-Bildungs- und Lehraufgabe:
-Der Schüler soll die Verkehrssprache für Alltagsanlässe mündlich und schriftlich beherrschen. Er soll um die Bedeutung des Zusammenhanges von Kommunikationszweck und Darstellungsform wissen.
-Der Schüler soll die für schriftliche Darstellungen erforderlichen Arbeitstechniken beherrschen.
-Lehrstoff (6 Wochenstunden):
-Sprachnormen:
-Aussprache. Rechtschreibung, Wortlehre (wiederholender Überblick und Behebung von Unzulänglichkeiten beim Sprechen und Schreiben). Satzlehre (wiederholender Überblick und Behebung von Unzulänglichkeiten beim Sprechen und Schreiben). Zeichensetzung (wiederholender Überblick und Behebung von Unzulänglichkeiten).
-Sprachgestaltung:
-Wiedergabe gelesener und gehörter einfacher Sachverhalte und Abläufe in freier Rede (vorbereitet und unvorbereitet) und in schriftlichen Formen. Sachliche und emotionale Darstellungsform. Strukturierung einfacher Sachverhalte (Ober- und Unterbegriffe, Definition).
-Arbeitstechniken:
-Benützung von Nachschlagwerken. Stoffsammlung und Exzerpieren des Wesentlichen in bezug auf ein vorgegebenes Kriterium. Lerntechnik.
-Auseinandersetzung mit Texten:
-Sach- und Gebrauchstexte. Vergleich desselben Sachverhaltes in verschiedenen Darstellungsformen.
-Didaktische Grundsätze:
-Die Bereitschaft zur Vervollkommnung in der Verkehrssprache wird durch die Erkenntnis erhöht, daß Umgangssprache, Mundart und Jargon in bestimmten Sprechsituationen durchaus ihren Platz haben, darüber hinaus jedoch für die Bewältigung beruflicher Aufgaben zusätzlich die Beherrschung der Verkehrssprache notwendig ist.
-Um die Beherrschung der Verkehrssprache zu erreichen, bedarf es
-- - ständiger Verwendung der Verkehrssprache im Deutschunterricht (ausgenommen bei der Behandlung anderer Sprachebenen);
-- - Übungen zu Schwachstellen (zB deutliches Sprechen, Aussprache bestimmter Laute);
-- - „Übersetzungsübungen” aus anderen Sprachebenen in die Verkehrssprache.
-Die Bereitschaft zum Verständnis der Hochsprache wird durch die Erkenntnis erhöht, daß komplexe Denk- und Gefühlsmitteilungen eine differenzierte Sprachleistung erfordern und umgekehrt Denkleistungen in einem direkten Zusammenhang mit der sprachlichen Kompetenz stehen.
-Grammatik, Rechtschreibung, Zeichensetzung und Stilistik sind im Sinne der Bildungs- und Lehraufgabe nur Mittel zur Erreichung der Sprachkompetenz, die durch das Setzen handlungs- und berufsbezogener Schwerpunkte sowie durch die Einbindung in einen kommunikativen Zusammenhang unterstützt werden. Dementsprechend kann auf die Behandlung von Erscheinungen, die weder für den Alltag noch für die berufliche Kommunikation von Bedeutung sind, verzichtet werden.
-Kriterien für die Auswahl nichtliterarischer Texte für Sprachübungen ergeben sich aus der angestrebten Sprachkompetenz (inhaltliche Verständlichkeit, Schülerinteresse, Aktualität, Anwendbarkeit im Alltag oder im Beruf).
-Die von der Bildungs- und Lehraufgabe geforderten Fertigkeiten können nur durch Üben erreicht werden; daher benötigt der Schüler zahlreiche Sprech- und Schreibanlässe im Unterricht. Kriterien für die Auswahl sind die Vielseitigkeit in Form und Inhalt und der Beitrag zur sozialen Handlungskompetenz auf allen Gebieten der Lebenswirklichkeit, insbesondere im Beruf.
-Zwei Schularbeiten.
-- 3. LEBENDE FREMDSPRACHE
-(ENGLISCH)
-Bildungs- und Lehraufgabe:
-Der Schüler soll sich in der Fremdsprache mündlich und schriftlich über einfache Sachverhalte verständigen können.
-Lehrstoff (2 Wochenstunden):
-Alltag:
-Routinesituationen. Isolierte Sachverhalte.
-Wirtschafts- und Arbeitswelt:
-Industriezweige, Berufe.
-Technik und Hilfswissenschaften:
-Werkzeuge, Geräte und Maschinen (Grobaufbau, Verwendungszweck).
-Symbole, Größen; Maße und Gewichte.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit im Alltag.
-Zur Verbesserung der Chancen von Schülern, die keine Vorbildung in der Fremdsprache besitzen, tritt anfangs bei der Vermittlung des Lehrstoffes die Leistungsbeurteilung in den Hintergrund. Das Schwergewicht des Unterrichtes für diese Schüler liegt auf der Vermittlung der sprachlichen Grundfertigkeiten. Je nach den Vorkenntnissen der Schüler kann auch die Vermittlung von Strukturregeln anläßlich festgestellter Lücken für die kommunikativen Fertigkeiten von Nutzen sein.
-Im Englischunterricht wird zweckmäßigerweise entweder das britische oder das amerikanische Englisch gepflegt, - was auch den Hinweis auf Unterschiede erfordert. Gute Vorkenntnisse eines Schülers in einer dieser Sprachformen bedingen seine Förderung in dieser Form.
-Eine Schularbeit.
-- 4. MATHEMATIK UND ANGEWANDTE MATHEMATIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherheit im Rechnen mit Zahlen, Variablen und Funktionen besitzen.
-Lehrstoff (4 Wochenstunden):
-Algebra:
-Potenzen mit reellen Exponenten, quadratische Gleichungen, lineare Gleichungssysteme bis zu 2 Variablen, Potenz- und Wurzelfunktionen, Kreisfunktionen, graphische Darstellung von Funktionen.
-Geometrie:
-Trigonometrie des rechtwinkeligen Dreiecks.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zur Rechensicherheit bei der Anwendung auf Aufgaben des Fachgebietes. Dementsprechend werden daher die Rechenbeispiele zu wählen sein. Die Absprache mit den Lehrern der fachtheoretischen Pflichtgegenstände ist erforderlich, um die rechtzeitige Bereitstellung mathematischer Kenntnisse zu sichern.
-Zwei Schularbeiten.
-- 5. CHEMIE, ANGEWANDTE CHEMIE UND UMWELTTECHNIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll für den Ausbildungszweig bedeutsame Begriffe und Gesetze der Chemie beherrschen.
-Der Schüler soll Strukturen im Aufbau der anorganischen Werk- und Hilfsstoffe beschreiben können sowie deren Auswirkung auf die Umwelt kennen.
-Lehrstoff (4 Wochenstunden):
-Chemische Grundgesetze:
-Element, Reinstoff, Trennverfahren; Elementverteilung; Symbolik der Elemente, der Verbindungen und einer Reaktionsgleichung; Atomaufbau und Periodensystem; chemische Bindung; Oxidationszahl; pH-Wert; Redoxreaktionen, Säuren, Basen und Salze.
-Anorganische Werk- und Hilfsstoffe:
-Metalle, Nichtmetalle.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit im Ausbildungszweig. Dies bedingt auch Hinweise auf Umweltschädigungen.
-6. STILKUNDE
-Bildungs- und Lehraufgabe:
-Der Schüler soll die Wechselwirkung von sozialer, wirtschaftlicher, politischer und schöpferischer Situation im Verlauf der europäischen Geschichte interpretieren können. Er soll die Wesenszüge der Stilepochen im Kunstgewerbe im Zusammenhang mit der bildenden Kunst, die Entstehung der Produkte und Techniken im Fachgebiet sowie das kunsthistorische Fachvokabular kennen und auf Aufgaben der Praxis anwenden können. Er soll typische Formelemente erfassen und zeichnerisch darstellen können.
-Lehrstoff (4 Wochenstunden):
-Theorie der Kunst:
-Einteilung, Begriffe. Sonderstellung des Kunstgewerbes.
-Gestaltungsprinzipien, Techniken und Produkte:
-Altertum, Mittelalter, Neuzeit. Wechselbeziehung zur bildenden Kunst und zur Sozialgeschichte.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl sind der Beitrag zum Verständnis der Entwicklungszusammenhänge sowie die Zusammenhänge zwischen den Kunstformen untereinander und mit den historischen Rahmenbedingungen; ferner die Bedeutung für Kunst und Kunstgewerbe im heutigen Österreich, insbesondere in den Belangen des Ausbildungszweiges.
-Bildliche Darstellungen sowie Modelle sind für die Erfassung des Lehrstoffes unerläßlich. Das Verständnis der handwerklichen und stilistischen Entwicklung wird durch vom Schüler angefertigte Zeichnungen erhöht. Das durch die Bildungs- und Lehraufgabe geforderte Ziel einer Gesamtschau erfordert die intensive Zusammenarbeit mit den Lehrern des Pflichtgegenstandes „Geschichte” sowie der angewandten künstlerischen Unterrichtsgegenstände.
-Die Bildungs- und Lehraufgabe erfordert die Ausgewogenheit zwischen allgemein-kulturellen Tendenzen und fachspezifischen Ausprägungen.
-7. TECHNOLOGIE
-Bildungs- und Lehraufgabe:
-Der Schüler soll die im Ausbildungszweig gebräuchlichsten Werk- und Hilfsstoffe, Anstrichträger und Verfahren sowie die einschlägigen Normen gründlich kennen.
-Lehrstoff (3 Wochenstunden):
-Glasschmelze:
-Physikalische und chemische Vorgänge. Temperatur; Temperaturmessung, Ausdehnung. Wärme. Wärmemessung, theoretischer und praktischer Wärmebedarf. Brennstoff (Gas, Öl, Strom). Regenerativ- und Rekuperativfeuerung. Gemengeherstellung und Einbringung.
-Mechanik:
-Statik und Dynamik des festen Körpers.
-Optik:
-Interferenz, Beugung, Reflexion, Brechung, Polarisation,
-Geometrische Optik.
-Gläser für den technischen Bedarf:
-Gläser für den technischen Glasapparate- und -anlagenbau. Einschmelzgläser, Glas-Metall-Einschmelzungen; Gläser für Elektronik und Elektrotechnik; Lötgläser, Sintergläser, optische Gläser, Glasfaser, Glaskeramik.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Bedeutung für die Bearbeitungsverfahren im Fachgebiet. Wirtschaftlichkeitsvergleiche sind für Auswahlverfahren von besonderer Bedeutung. Hinweise auf die Schädlichkeit der Rohstoffe, auf Gefahren bei der Verarbeitung und auf einschlägige Sicherheitsvorschriften werden zweckmäßigerweise in alle Themenbereiche eingebracht.
-Für den Technologieunterricht sind Rückgriffe auf Vorkenntnisse aus dem Pflichtgegenstand „Chemie, angewandte Chemie und Umwelttechnik” sowie auf gewonnene praktische Erfahrungen erforderlich. Die Abstimmung zwischen den Lehrern des genannten Pflichtgegenstandes ist daher von größter Bedeutung.
-- 8. TECHNISCHES ZEICHNEN UND DARSTELLENDE GEOMETRIE
-Bildungs- und Lehraufgabe:
-Der Schüler soll räumliche Zusammenhänge klar erfassen. Er soll einfache Körper und ihre räumlichen Zusammenhänge und Schatten genau, sauber und übersichtlich in Parallelrissen darstellen und Aufgaben über räumliche Beziehungen in der Projektion lösen können.
-Der Schüler soll Skizzen, Werkzeichnungen, Schaubilder und Pläne der gebräuchlichsten Objekte der Fachrichtung lesen und sach- und normgerecht anfertigen können.
-Lehrstoff (4 Wochenstunden):
-Elemente des technischen Zeichnens:
-Handhabung der Zeichengeräte, Normschrift, Zeichnen mit Bleistift und Tusche, Zeichnungsnormen, Maßeintragung, Stückliste. Passungen und Toleranzen.
-Parallelrisse:
-Räumliches Achsenkreuz, Koordinatensystem. Grund-, Auf- und Seitenriß, Strecken, Gerade, ebene Figuren und Ebenen in projizierenden Lagen und in Hauptlagen. Wahre Gestalt ebener Figuren, wahre Länge von Strecken. Einfache geometrische und technische Körper (anschauliche Darstellung, Durchdringungen, Schatten).
-Drehflächen:
-Ebene Schnitte, Durchdringungen, Abwicklungen, Schatten.
-Schraubfläche. Technische Anwendungen.
-Perspektive:
-Durchschnittsverfahren, Aufbauverfahren, axonometrische
-Zentralprojektion.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zum konstruktiven Denken bei der Lösung von Aufgaben des Fachgebietes unter Berücksichtigung von Funktion, Wirtschaftlichkeit, Fertigungstechnik und Normen. Dieser Beitrag erscheint umso stärker gewährleistet, je enger die Zusammenarbeit mit dem Pflichtgegenstand „Design” ist und je mehr die Theorie mit Anwendungsbeispielen aus dem Fachgebiet erläutert wird.
-Die in der Bildungs- und Lehraufgabe geforderten Zeichenfertigkeiten erfordern zur Einübung auch häusliche Arbeit. Zur Absicherung einwandfreier Lösungen erscheint es besonders wichtig, die Schüler mit geeigneten Methoden der Selbstkontrolle vertraut zu machen.
-Normblätter sind wichtige Unterrichtsmittel. Im Themenbereich „Technische Anwendungen” kommen dazu Modelle, Bildtafeln, Skizzenblätter und Handbücher.
-9. DESIGN
-Bildungs- und Lehraufgabe:
-Der Schüler soll bei der Gestaltung von Produkten technische, funktionale und künstlerische Aspekte integrieren können.
-Lehrstoff (6 Wochenstunden):
-Formelemente:
-Geometrische Flächen und Körper. Relationen und Proportionen.
-Analyse und Synthese:
-Naturform und Kunstform. Farbe; Stil.
-Werkstoffbedingte Designprinzipien:
-Holz, Metall, Keramik, Kunststoff, Glas und Verbindungsstoffe.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zum schöpferisch-integrativen Denken unter Berücksichtigung wirtschaftlicher und soziologischer Faktoren. Besonders wertvoll sind Aufgabenstellungen, die den Lehrstoff mehrerer Themenbereiche oder Unterrichtsgegenstände anwenden.
-10. ENTWURF
-Bildungs- und Lehraufgabe:
-Der Schüler soll die für ausführungsreife Entwürfe notwendigen zeichnerischen Grundlagen und Techniken beherrschen.
-Lehrstoff (5 Wochenstunden):
-Techniken:
-Bleistift-, Feder-, Pinseltechnik (Tusche, Pinseldruck, Lasuren); Kohle-, Kreide-, Pastelltechnik. Aquarell, Gouache, Öltechnik, Mischtechnik. Fotografische Gestaltungsverfahren, Reproduktionstechnik, Videotechnik.
-Gestaltung:
-Raum und Form (Proportion, Perspektive, Entfernung). Licht und Schatten (Schraffur). Farbe (Wiedergabe).
-Objekte:
-Geometrische Körper. Architektur. Pflanzen, Tiere, menschliche
-Figur.
-Didaktische Grundsätze:
-Hauptkriterien für die Lehrstoffauswahl sind die Anwendbarkeit auf praktische Aufgaben des Fachgebietes sowie die Vielfalt der dargestellten Objekte und der verwendeten Techniken. Entsprechend den Erfordernissen der Praxis kommt der Präzision und Sauberkeit der Ausführung unter Berücksichtigung der technischen und wirtschaftlichen Notwendigkeiten besonderes Gewicht zu.
-Für das Entwickeln und Ausformen von Schriften ist die Erziehung zum rhythmischen Gefühl besonders wichtig; sie wird durch Schreibübungen, die von Schriftelementen ausgehen, begünstigt.
-Zur Unterstützung der zeichnerischen Übungen, die auch im Freien stattfinden können, dienen Anschauungsmaterial sowie der Besuch von Ausstellungen. 1m Themenbereich „Raum und Form” stellt die Rechnerunterstützung eine wichtige praxisnahe Arbeitsform dar.
-FÖRDERUNTERRICHT
-Bildungs- und Lehraufgabe:
-Der vorübergehend von einem Leistungsabfall betroffene, grundsätzlich geeignete und leistungswillige Schüler soll jene Kenntnisse und Fertigkeiten aufweisen, die ihm die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Pflichtgegenstandes ermöglichen.
-Lehrstoff:
-Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
-Der Förderunterricht darf nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
-Didaktische Grundsätze:
-Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung des Lehrstoffes des betreffenden Pflichtgegenstandes ohne jede Ausweitung in der Breite oder Tiefe. Da die Schwächen der Schüler im allgemeinen in verschiedenen Bereichen liegen, kommt der Gruppenarbeit besondere Bedeutung zu.
-Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
-
-## Anl. 2e
-<!-- {"label":"Anl. 2e","id":"NOR12110907","since":"1995-09-01"} -->
-
-Anlage 2E
--------------
-VORBEREITUNGSLEHRGANG FÜR TOURISMUS
-I. STUNDENTAFEL
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
-Unterrichtsgegenstände)
----------------------------------------------------------------------
-A. Pflichtgegenstände Wochenstunden Lehrver-
-pflichtungs-
-gruppe
----------------------------------------------------------------------
-KERNBEREICH
-1. Religion ........................... 1 (III)
-2. Deutsch ............................ 3 (I)
-3. Englisch ........................... 5 (I)
-4. Zweite lebende Fremdsprache *1) .... 4 (I)
-5. Geschichte und Kultur .............. 2 III
-6. Geographie ......................... 2 III
-7. Betriebswirtschaft und
-gastgewerbliche Betriebslehre ...... 2 II
-8. Rechnungswesen ..................... 6 I
-9. Wirtschaftsinformatik .............. 1 I
-10. Textverarbeitung *2) ............... 6 III
----------------------------------------------------------------------
-32
-ERWEITERUNGSBEREICH
-Schulautonome Pflichtgegenstände *3) ... 2
-Pflichtgegenstände
-mit erhöhtem Stundenausmaß ............. *4)
-Seminare:
-Fremdsprachenseminar *1) ............. I
-Allgemeinbildendes Seminar ........... III
-Fachtheoretisches Seminar ............ III
-Praxisseminar ........................ IV
----------------------------------------------------------------------
-Pflichtgegenstände gesamt ... 34
----------------------------------------------------------------------
-B. Förderunterricht *3)
-Soweit dafür keine schulautonomen
-Lehrplanbestimmungen bestehen:
-Deutsch ................................ (2) (I)
-Englisch ............................... (2) (I)
-Zweite lebende Fremdsprache ............ (2) (I)
-Rechnungswesen ......................... (2) I
-Textverarbeitung *2) ................... (2) III
----------------------------------------------------------------------
-*1) In Amtsschriften ist in Klammern die Bezeichnung der Fremdsprache anzuführen.
-*2) Mit Computerunterstützung.
-*3) Festlegung der schulautonomen Lehrplanbestimmungen (siehe Abschnitt III).
-*4) Wie der jeweilige Pflichtgegenstand.
-II. ALLGEMEINES BILDUNGSZIEL
-Der Vorbereitungslehrgang für Tourismus hat im Sinne der §§ 65 und 59 (1) unter Bedachtnahme auf die §§ 2 und 72 des Schulorganisationsgesetzes die Aufgabe, in einem einsemestrigen Bildungsgang Personen, die einen Lehrberuf als Koch, Kellner, Hotel- und Gastgewerbeassistent, Konditor oder eine kaufmännische Lehre erfolgreich abgeschlossen haben und eine Lehrabschlußprüfung in einem dieser Lehrberufe erfolgreich abgelegt haben, zum Eintritt in den Aufbaulehrgang für Tourismus vorzubereiten.
-III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN
-Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 des Schulorganisationsgesetzes) eröffnen im Erweiterungsbereich Freiräume durch die Bestimmung der schulautonomen Pflichtgegenstände sowie des Förderunterrichts. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder im Lehrgang an einem bestimmten Schulort sowie aus den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen des Schülers, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
-Im Bereich der schulautonomen Pflichtgegenstände können Pflichtgegenstände vertieft und erweitert und/oder Seminare geführt werden.
-Folgende Varianten können vorgesehen werden:
-- 1. die Erhöhung des Stundenausmaßes eines oder zweier Pflichtgegenstände um insgesamt zwei Wochenstunden je Klasse oder
-- 2. ein oder zwei Seminare mit insgesamt zwei Wochenstunden je Klasse oder
-- 3. ein Seminar mit einer Wochenstunde und die Erhöhung des Stundenausmaßes eines Pflichtgegenstandes um eine Wochenstunde je Klasse.
-Pflichtgegenstände mit erhöhtem Stundenausmaß können in folgenden Formen geführt werden:
-- 1. durch Erhöhung der Wochenstundenanzahl in jenen Klassen, in denen der Pflichtgegenstand in der Stundentafel enthalten ist und/oder
-- 2. durch Fortführung des Pflichtgegenstandes in einer oder mehreren Klassen, in denen der Pflichtgegenstand in der Stundentafel nicht mehr aufscheint.
-Für Pflichtgegenstände mit erhöhtem Stundenausmaß können zusätzliche Bildungs- und Lehraufgaben, Lehrstoffumschreibungen und didaktische Grundsätze festgelegt werden. Bei Erhöhung des Stundenausmaßes laut Z 2 sind solche zusätzlichen Angaben in jedem Fall erforderlich.
-Die Seminare dienen dazu, innerhalb der Lehrplanbestimmungen im Rahmen der Pflichtgegenstände ein zusätzliches Bildungsangebot in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten vorzusehen. Die Auswahl der an der Schule (den einzelnen Klassen) zu führenden Seminare sowie die Festlegung ihrer Zusatzbezeichnung, ihres Inhaltes und ihres Stundenausmaßes hat durch schulautonome Lehrplanbestimmungen zu erfolgen.
-Soweit der Schulgemeinschaftsausschuß keine Lehrplanbestimmungen für den Bereich der schulautonomen Pflichtgegenstände erläßt, hat die Festlegung dieses Bereichs durch die Schulbehörde erster Instanz zu erfolgen.
-Der Förderunterricht ist hinsichtlich seiner Bezeichnung, seines Inhaltes und des Stundenausmaßes durch schulautonome Lehrplanbestimmungen festzulegen, wobei die Bestimmungen über die schulautonomen Pflichtgegenstände sinngemäß anzuwenden sind.
-IV. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
-Der Unterricht ist fächerübergreifend auszurichten und hat auf regionale Besonderheiten und aktuelle Begebenheiten einzugehen. Die Bereitschaft zur ständigen Weiterbildung soll gefördert werden.
-Dem Unterricht soll eine ständige Absprache zwischen Lehrern verwandter Unterrichtsgegenstände vorausgehen, damit das fächerübergreifende Denken und Verstehen gewährleistet wird.
-Pädagogische Beratungen, schriftliche Lehrstoffverteilungspläne und sonstige geeignete Maßnahmen haben die Ausnützung aller sich bietenden Querverbindungen zwischen den Unterrichtsgegenständen sicherzustellen.
-Der Lehrplan ist als Rahmen zu verstehen, der es ermöglicht, Veränderungen und Neuerungen in Gesellschaft, Wirtschaft und Kultur zu berücksichtigen.
-Auf den korrekten Gebrauch der deutschen Hochsprache ist in allen Unterrichtsgegenständen zu achten. Der Schüler ist auf Fehler der Aussprache, Schreibung, Grammatik und Wortwahl aufmerksam zu machen. Die sprachliche Komponente ist ein von der fachlichen Leistung untrennbarer Teil.
-Besondere Bedeutung haben in allen hiezu geeigneten Unterrichtsgegenständen die politische Bildung, die Gesundheitserziehung, die Medienerziehung und die Erziehung zu Umweltbewußtsein.
-Der gründlichen Erarbeitung in der notwendigen Beschränkung ist der Vorzug gegenüber einer oberflächlichen Vielfalt zu geben. Aus dieser Grundhaltung heraus ist das exemplarische Lehren und Lernen besonders zu pflegen.
-Der Lehrer soll daher die Methode seines Unterrichts so wählen, daß der Schüler Neues mit Interesse aufnimmt und lernt, das Wesentliche zu erkennen.
-V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
-- a) Katholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 157/1987.
-- b) Evangelischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 515/1991.
-- c) Altkatholischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 279/1965.
-- d) Islamischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 421/1983.
-- e) Israelitischer Religionsunterricht
-Die Bekanntmachung BGBl. Nr. 88/1985 in der jeweils geltenden Fassung ist sinngemäß anzuwenden.
-- f) Neuapostolischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 269/1986.
-- g) Religionsunterricht der Kirche Jesu Christi der Heiligen der
-letzten Tage
-Siehe die Bekanntmachung BGBl. Nr. 239/1988.
-- h) Syrisch-orthodoxer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 467/1988.
-- i) Griechisch-orientalischer (orthodoxer) Religionsunterricht Siehe die Bekanntmachung BGBl. Nr. 441/1991.
-- j) Buddhistischer Religionsunterricht
-Siehe die Bekanntmachung BGBl. Nr. 255/1992.
-VI. BILDUNGS- UND LEHRAUFGABEN
-**DER EINZELNEN UNTERRICHTSGEGENSTÄNDE,**
-**AUFTEILUNG DES LEHRSTOFFES AUF DIE EINZELNEN SCHULSTUFEN,**
-DIDAKTISCHE GRUNDSÄTZE
-A. Pflichtgegenstände
-**KERNBEREICH**
-2. DEUTSCH
-Bildungs- und Lehraufgabe:
-Der Schüler soll
-- - am kulturellen und öffentlichen Leben teilhaben und es mitgestalten können;
-- - die ästhetischen Qualitäten eines literarischen Werkes und dessen Zusammenhang mit soziokulturellen Rahmenbedingungen erfassen können und zu dessen Bewertung fähig sein;
-- - mündliche und schriftliche Kommunikationssituationen im persönlichen und beruflichen Bereich bewältigen können;
-- - sich insbesondere unmittelbar, klar und unmißverständlich artikulieren und schriftliche Äußerungen erfassen, verarbeiten und folgerichtig wiedergeben können;
-- - zu sprachlicher Kreativität unter Berücksichtigung der Sprech- und Schreibrichtigkeit gelangen;
-- - Hilfsmittel für die Aussprache, die Rechtschreibung, die Grammatik und den Ausdruck im Deutschen handhaben können;
-- - Informationen aus allgemeinen, kulturellen und fachspezifischen Nachschlagwerken erschließen können;
-- - Medien als Institution und als Wirtschaftsfaktor sowie die Bildungs-, Unterhaltungs- und Informationsmöglichkeiten der Medien verstehen und in seinem Lebensbereich zu aktivem, bewußtem und kritischem Umgang mit Medien fähig sein.
-Lehrstoff:
-Normative Sprachrichtigkeit:
-Anwendung der Rechtschreib- und Zeichensetzungsregeln.
-Schreibung und Bedeutung häufiger Fremdwörter und fachsprachlicher Ausdrücke.
-Grammatische Grundstrukturen (Wörter, Satzglieder, Sätze).
-Mündliche Kommunikation:
-Darstellung von Sachverhalten (Erlebtem, Gehörtem, Gesehenem, Gelesenem) in Standardsprache.
-Telefonat.
-Lesen und Vortragen von Texten.
-Schriftliche Kommunikation:
-Formen des Erzählens; praxisnahe Textformen (Bericht,
-Inhaltsangabe, Kurzfassung, Protokoll, Exzerpt, Lebenslauf,
-Charakteristik, Beschreibung).
-Kreatives Schreiben.
-Literarische Texte und kulturelle Bezüge:
-Behandlung von Themenkreisen aus dem Erlebnisbereich des Schülers
-(Motive, Themen, formale Aspekte von Texten).
-Literarische Gattungen anhand ausgewählter Beispiele der Gegenwartsliteratur.
-Medien:
-Massenmedien (Arten und Funktionen der Printmedien).
-Werbung und Konsumverhalten.
-Gestalten von und mit Medien.
-Schularbeit: eine einstündige Schularbeit.
-3. ENGLISCH
-Bildungs- und Lehraufgabe:
-Der Schüler soll
-- - die Fertigkeiten des Hörverstehens, des Sprechens, des Lesens und des Schreibens im Kommunikationsprozeß in englischer Sprache situationsgerecht einsetzen können;
-- - dabei auch technische Kommunikationsmittel sowie in anderen Unterrichtsgegenständen erworbene Kenntnisse einsetzen können:
-- - einfache Geschäftsfälle unter Berücksichtigung der in der Berufspraxis üblichen Kommunikationsformen mündlich und schriftlich abwickeln können;
-- - von englischsprechenden Gesprächspartnern häufig gestellte Fragen über österreichische Verhältnisse in englischer Sprache beantworten können;
-- - zur Selbsttätigkeit und Eigeninitiative im Erwerb von sprachlichen Fertigkeiten und Sachkompetenz fähig sein;
-- - zu internationaler Verständigung und Zusammenarbeit bereit sein.
-Lehrstoff:
-Integration der Vorkenntnisse in den Bereichen Alltag und persönliches Umfeld.
-Elementare Sachverhalte in den verschiedenen Betriebsformen und Bereichen der Hotellerie und Gastronomie.
-Themen mit vorwiegendem Bezug auf Österreich als
-Fremdenverkehrsland.
-Sprachstrukturen:
-Die für die kommunikative Kompetenz erforderlichen Strukturen.
-Schularbeit: eine zweistündige Schularbeit.
-- 4. ZWEITE LEBENDE FREMDSPRACHE
-Bildungs- und Lehraufgabe:
-Der Schüler soll
-- - einfache gehörte und gelesene Informationen aus dem privaten und beruflichen Bereich in der Zielsprache verstehen können;
-- - die Zielsprache in Alltags- und Berufssituationen aktiv in Wort und Schrift - auch unter Verwendung von Kenntnissen, die in anderen Pflichtgegenständen erworben wurden - situationsgemäß anwenden können;
-- - politische, wirtschaftliche, ökologische, soziale und kulturelle Gegebenheiten jener Länder kennen, in denen die Zielsprache gesprochen wird, soweit sie für die Kommunikation im Alltags- und Berufsleben relevant sind;
-- - gängige Fragen über österreichische Verhältnisse in der Zielsprache beantworten und Vergleiche mit dem Kulturkreis der Zielsprache anstellen können;
-- - Hilfsmittel für die Sprachübertragung handhaben können.
-Lehrstoff:
-Mündliche Kommunikation:
-Einfache Situationen aus dem Alltag und aus dem Beruf.
-Sachverhalte aus dem Leben in der Gemeinschaft sowie aus dem beruflichen Umfeld.
-Aktuelle Themen.
-Tourismus einschließlich Abwicklung von Geschäftsfällen.
-Österreichspezifische politische, wirtschaftliche, ökologische,
-soziale und kulturelle Themen. Arbeitswelt.
-Sprachstrukturen:
-Die für die kommunikative Kompetenz erforderlichen Strukturen.
-Fachsprache (Wort- und Phrasenschatz).
-Schularbeit: eine zweistündige Schularbeit.
-- 5. GESCHICHTE UND KULTUR
-Bildungs- und Lehraufgabe:
-Der Schüler soll
-- - über im Alltag und im Beruf benötigtes historisches Wissen unter besonderer Berücksichtigung der österreichischen Geschichte sicher verfügen und dieses für politisches und soziales Handeln nutzen können;
-- - Informationen, die für das Verständnis der gegenwärtigen Weltlage und der Wechselbeziehungen zwischen Politik, Wirtschaft und Kultur erforderlich sind, beschaffen und auswerten können;
-- - aktuelle politische, soziale, wirtschaftliche und kulturelle Situationen und Vorgänge unter Heranziehung historischer Modelle analysieren und kritisch beurteilen können;
-- - die Bewahrung des kulturellen Erbes bejahen;
-- - zur aktiven Teilnahme am öffentlichen und kulturellen Leben und zur Übernahme von politischer und sozialer Verantwortung bereit sein;
-- - die demokratischen Prinzipien bejahen, zur interkulturellen Begegnung und zur friedlichen Konfliktbewältigung bereit sein.
-Lehrstoff:
-Stellenwert der Geschichte (Aufgaben, Themen, Methoden).
-Bedeutende soziale, kulturelle, politische und ökonomische Faktoren für die Entwicklung der modernen Gesellschaft von den Anfängen bis zum Beginn des 20. Jahrhunderts.
-Ausgewählte Themen des 20. Jahrhunderts und aktuelle zeitgeschichtliche Themen.
-6. GEOGRAPHIE
-Bildungs- und Lehraufgabe:
-Der Schüler soll
-- - über topographische Kenntnisse und regionale und globale Raumvorstellungen für Beruf und Alltag sicher verfügen;
-- - die zur Untersuchung und Beurteilung von Tourismusgebieten notwendigen Informationen beschaffen, auswerten und darstellen können;
-- - die Bedeutung der Natur- und Kulturlandschaft für den Tourismus verstehen;
-- - über wirtschaftsgeographische Kenntnisse sicher verfügen;
-- - die sozialen, wirtschaftlichen und ökologischen Wechselwirkungen zwischen touristischer Nachfrage und touristischem Angebot in typischen Touristenregionen erläutern können;
-- - über die Begrenztheit landschaftlicher und sozialer Ressourcen in touristischen Gebieten Bescheid wissen und Konflikte um ihre Nutzung und Verteilung analysieren können;
-- - die Bedeutung der Raumordnung zur Sicherung der Lebensqualität in Tourismusgebieten erläutern können;
-- - umfassende Informationen zur Reiseplanung und Reisedurchführung für die wichtigen Tourismusgebiete Österreichs, Europas und der übrigen Welt geben können;
-- - bereit sein, an der Gestaltung und Erhaltung des Lebensraumes verantwortungsbewußt mitzuwirken.
-Lehrstoff:
-Orientierung auf der Erde.
-Geofaktoren:
-Landschaftsgürtel der Erde, Wechselwirkungen zwischen Ökosystemen
-und dem wirtschaftenden Menschen.
-Österreich:
-Natur- und kulturgeographische Gliederung.
-Stellung Österreichs im europäischen Tourismus; Einfluß des Tourismus auf die österreichische Volks- und Regionalwirtschaft.
-Tourismusgebiete (natürliche und kulturelle Attraktivitätsfaktoren, Verkehrswege, Strukturveränderungen, touristische Grunddaten).
-- 7. BETRIEBSWIRTSCHAFT UND GASTGEWERBLICHE BETRIEBSLEHRE
-Bildungs- und Lehraufgabe:
-Der Schüler soll
-- - grundsätzliche wirtschaftliche Zusammenhänge verstehen und deren Auswirkungen auf die Gesellschaft beurteilen können;
-- - die Rechtsformen von Unternehmungen, den Aufbau, die Leistungsfaktoren und die Leistungsbereiche von Betrieben, das Betriebsgeschehen einschließlich der Beziehungen des Betriebes nach außen kennen;
-- - die Arten und Aufgaben, den personellen Aufbau und die Betriebsabläufe gastgewerblicher Betriebe kennen;
-- - die unternehmerischen Funktionen, insbesondere im Hinblick auf Investitions- und Finanzierungsentscheidungen, die für die Betriebsführung bedeutsamen Rechtsvorschriften sowie die Grundsätze der Unternehmens- und Mitarbeiterführung kennen;
-- - betriebswirtschaftliche Probleme kritisch betrachten und Lösungsvorschläge selbständig erarbeiten können;
-- - die im Wirtschaftsleben üblichen Schriftstücke formulieren können;
-- - sich des Wertes der Berufsarbeit und der Verantwortung des wirtschaftlich Tätigen bewußt sein.
-Lehrstoff:
-Gastgewerbliche Betriebe:
-Einteilung nach betrieblicher Leistung, Standort, Offenhaltezeit, Rechtsbeziehungen; Hilfsbetriebe. Personeller Aufbau; Entlohnung.
-Räumliche Gliederung; Ausstattung der einzelnen Abteilungen (Klassifizierung; Mindestausstattung).
-Personalbereich:
-Rechte und Pflichten des Mitarbeiters; Schriftverkehr (Bewerbung, Lebenslauf, Arbeitsvertrag, Kündigung; Arbeitszeugnis).
-Außenbeziehungen des gastgewerblichen Betriebes:
-Leistungen der Zulieferbetriebe, der Geldinstitute und Versicherungen, der Kammern und Behörden.
-Beherbergungsabteilung:
-Arbeitsaufgaben und -abläufe. Österreichische Hotelvertragsbedingungen; Gästebuchführung; Meldegesetz und Fremdenverkehrsstatistikverordnung. Brandschutz; Versicherungsschutz.
-Verpflegungsabteilung:
-Arbeitsaufgaben und -abläufe; Kontroll- und Abrechnungssysteme.
-Küchenorganisation. Lagerorganisation und Lagerbuchführung; Verwahrungsvertrag.
-8. RECHNUNGSWESEN
-Bildungs- und Lehraufgabe:
-Der Schüler soll
-- - die Aufgaben des betrieblichen Rechnungswesens kennen;
-- - vor allem für Tourismusbetriebe praxisgerechte Aufzeichnungen anhand von Belegen nach dem System der doppelten Buchführung führen und unter Berücksichtigung der Umsatzsteuer verbuchen können;
-- - über grundsätzliche Probleme bei der Erstellung von Jahresabschlüssen Bescheid wissen;
-- - die wirtschaftlichen Rechenverfahren einschließlich der gastgewerblichen Kalkulation unter Berücksichtigung der einschlägigen Steuern und Abgaben durchführen können;
-Lehrstoff:
-Wirtschaftliches Rechnen:
-Prozentrechnung; Währungen und Kurse; gastgewerbliche Kalkulation;
-Zinsenrechnung.
-Grundlagen des Rechnungswesens:
-Begriff, Aufgaben und rechtliche Grundlagen; Buchführungssysteme
-(Überblick).
-System der doppelten Buchführung:
-Begriff und Merkmale; Konto; Konteneröffnung, Verbuchung von
-Geschäftsfällen, Kontenabschluß; Kontenarten, Kontenrahmen und Kontenplan; Bilanz und Erfolgsrechnung.
-Umsatzsteuer:
-System und gesetzliche Bestimmungen; Erfassung von Umsatzsteuer und Vorsteuer.
-Beleg und Belegwesen.
-Verbuchung von Geschäftsfällen:
-Kontierung und Verbuchung einfacher laufender Geschäftsfälle;
-Summen- und Saldenbilanz; Kontierung von Belegen.
-Organisation:
-Buchführungsvorschriften; Bücher der doppelten Buchführung
-(Journal, Hauptbuch, Hilfs- und Nebenbücher).
-Verbuchung von Geschäftsfällen:
-Waren- und Leistungsverrechnung und Zahlungsverkehr in Hotel- und Gastgewerbebetrieben sowie in Reisebüros mit besonderer Berücksichtigung der Grundaufzeichnungen (Kassa- und Wareneingangsbuch).
-Einnahmenverbuchung im Gastgewerbe:
-Einnahmenarten; Einnahmenerfassung; Verbuchung von Zahlungen,
-Schecks, Hotelgutscheinen, Kreditkarten und Ausgangsrechnungen;
-Verbuchung von Fremdwährungseinnahmen.
-Steuern, Abgaben und Beiträge im Gastgewerbe.
-Erlösverbuchung im Gastgewerbe:
-Erlösarten; Erlöserfassung und Erlösverbuchung;
-Personalverpflegung; Eigenverbrauch.
-Schularbeit: eine zweistündige Schularbeit.
-- 9. WIRTSCHAFTSINFORMATIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll
-- - den Aufbau, die Funktionsweise und die Einsatzmöglichkeiten elektronischer Informationsverarbeitungsanlagen kennen;
-- - diese Geräte bedienen können;
-- - Standardsoftware zur Lösung von Aufgaben der Berufspraxis auswählen und einsetzen können;
-- - auf elektronischem Weg Informationen beschaffen und weitergeben können;
-- - die Auswirkungen des Einsatzes der elektronischen Informationsverarbeitung auf Mitarbeiter, Betrieb, Kultur und Gesellschaft kennen und dazu fundiert Stellung nehmen können.
-Lehrstoff:
-Informationsverarbeitungssysteme:
-Aufbau, Funktion, Zusammenwirken der Komponenten. Betriebssysteme.
-Bedienung.
-Standardsoftware:
-Tabellenkalkulation, Grafik, Datenbanken.
-Auswirkungen der Informationsverarbeitung:
-Individuum, Gesellschaft.
-Datensicherheit, Datenschutz, Schutz geistigen Eigentums.
-Schularbeit: eine einstündige Schularbeit.
-- 10. TEXTVERARBEITUNG
-Bildungs- und Lehraufgabe:
-Der Schüler soll
-- - unter Einsatz von Textverarbeitungsprogrammen sowie unter Einbeziehung der Steno- und Phonotypie und mit Hilfe aktueller bürotechnischer Arbeitsmittel (zB Computer und dazugehörige Peripherie, Diktiergeräte, Schreibmaschinen) Schriftstücke aus den verschiedenen berufsbezogenen Bereichen und aus dem persönlichen Bereich formal und sprachlich richtig selbständig gestalten und praxisgemäß anfertigen können;
-- - die Kurzschrift zum Notieren und Konzipieren verwenden können;
-- - exemplarisch das für die Berufspraxis nötige Organisationswissen über aktuelle Bürotechnologie und -kommunikation erwerben und einschlägige Aufgaben lösen können.
-Insbesondere soll er
-- - das Zehnfinger-Tastschreiben mit einer Geschwindigkeit von etwa 180 Bruttoanschlägen in der Minute sowie mit etwa 50 Silben in der Minute nach Diktat beherrschen;
-- - Gewandtheit im sicheren Erstellen und Gestalten von Schriftstücken nach Vorlagen jeder Art sowie nach Tonträgern unter Beachtung der entsprechenden ÖNORMEN erreichen;
-- - fachspezifische Standardsoftware unter Zuhilfenahme einer Bedienungsanleitung nach kurzer Einarbeitungszeit anwenden können;
-- - Grundkenntnisse der Typographie für die Erstellung druckreifer Vorlagen erwerben;
-- - Texte mit etwa 90 Silben pro Minute auf der Grundlage der Deutschen Einheitskurzschrift (Wiener Urkunde) aufnehmen und wiedergeben können.
-Lehrstoff:
-Zehnfinger-Tastschreiben aller Zeichen der Schreibmaschinen- und Computertastatur.
-Textgestaltung, einfache genormte und ungenormte Schriftstücke aus dem Bereich der beruflichen Praxis und aus dem persönlichen Bereich.
-Grund- und Erweiterungsfunktionen mindestens eines Textverarbeitungsprogrammes.
-Rationelles Gestalten und Bearbeiten von Schriftstücken mit Hilfe eines Textverarbeitungsprogrammes: Schriftverkehr im Zusammenhang mit dem Kaufvertrag; Schriftverkehr mit Behörden; innerbetrieblicher Schriftverkehr.
-Schwierige Schriftstücke und Fallbeispiele aus der beruflichen Praxis unter Einsatz der bisher erlernten Arbeitstechniken
-Facheinschlägige Werbetexte (Direct Mailing).
-Serienbrieffunktion mit Selektionen.
-Grundbegriffe der Typographie und des Layouts anhand entsprechender
-Software (Desktop Publishing).
-Verknüpfung von Textverarbeitungsprogrammen mit anderer Software (Verwendung von Datenbanken, Einbindung von Grafiken, Bildern, Tabellenkalkulationen, uä.).
-Erstellung druckreifer Vorlagen unter Einbeziehung aller aktuellen technischen Möglichkeiten.
-Grundlagen der Verkehrsschrift unter Einbeziehung der wichtigsten praxisgemäßen Kürzel und Kürzungen der Eilschrift.
-Einsatz der Kurzschrift für die Erstellung praxisgemäßer
-Schriftstücke.
-Büroorganisation:
-Ablage, Kopieren, Postbearbeitung.
-Grundlagen und Einrichtungen der Telekommunikation.
-Entwicklungstendenzen im Bereich der Büroorganisation und
--kommunikation.
-Arbeiten mit dem Diktiergerät.
-Schreibfertigkeit von etwa 180 Bruttoanschlägen in der Minute.
-Schularbeit: eine einstündige Schularbeit.
-**ERWEITERUNGSBEREICH**
-**Schulautonome Pflichtgegenstände**
-PFLICHTGEGENSTÄNDE MIT ERHÖHTEM STUNDENAUSMASS
-Bildungs- und Lehraufgabe:
-Der Schüler soll im jeweiligen Pflichtgegenstand vertiefte und/oder erweiterte Kenntnisse und Fertigkeiten erwerben.
-Didaktische Grundsätze:
-Pflichtgegenstände mit erhöhtem Stundenausmaß können in folgenden
-Formen geführt werden:
-- 1. Erhöhung der Wochenstundenanzahl in jenen Klassen, in denen der Pflichtgegenstand in der Stundentafel enthalten ist und/oder
-- 2. durch Fortführung des Pflichtgegenstandes in einem oder mehreren Klassen, in denen der Pflichtgegenstand in der Stundentafel nicht mehr aufscheint.
-Für Pflichtgegenstände mit erhöhtem Stundenausmaß können zusätzliche Bildungs- und Lehraufgaben, Lehrstoffumschreibungen und didaktische Grundsätze festgelegt werden. Bei Erhöhung des Stundenausmaßes laut Z 2 sind solche zusätzlichen Angaben in jedem Fall erforderlich.
-Soferne in der Bildungs- und Lehraufgabe; im Lehrstoff oder in den didaktischen Grundsätzen Zusätze festgelegt werden, sind diese mit den entsprechenden Bestimmungen des jeweiligen Pflichtgegenstandes sorgfältig abzustimmen. Es ist darauf zu achten, daß im Lehrstoff der einzelnen Klassen auch im Hinblick auf die übrigen Pflichtgegenstände keine Überschneidungen auftreten.
-Ein Pflichtgegenstand mit erhöhtem Stundenausmaß ist als Einheit auch im Sinne der Leistungsfeststellung und -beurteilung anzusehen.
-SEMINARE
-Bildungs- und Lehraufgabe:
-Der Schüler soll sich zusätzlich zu den im Kernbereich erworbenen Haltungen, Kenntnissen und Fertigkeiten in anderen, mit dem allgemeinen Bildungsziel in Einklang stehenden Fachgebieten durch Entwicklung seines kreativen und kommunikativen Potentials kulturelle, ökologische, wirtschaftliche und soziale Kompetenzen und Einstellungen erschließen, vor allem solche, die nach Abschluß der Schule in seinem Berufs- und Lebenskreis voraussichtlich von besonderer Bedeutung sind und unmittelbar verwertet werden können.
-Lehrstoff:
-Inhalte, die nicht durch eine Ergänzung oder Vertiefung bereits im Lehrplan enthaltener Pflichtgegenstände vermittelt werden können.
-Fremdsprachenseminar:
-Eine weitere lebende Fremdsprache. Lehrstoffverteilung sinngemäß
-wie im Fremdsprachenunterricht des Kernbereichs.
-Allgemeinbildendes Seminar:
-Inhalte; die die Allgemeinbildung erweitern, wobei nach Möglichkeit
-berufsrelevante Aspekte einzubeziehen sind.
-Fachtheoretisches Seminar:
-Inhalte, die die berufsbezogene Bildung im Theoriebereich
-erweitern; auf die Anwendungsorientiertheit ist besonders Bedacht zu
-nehmen.
-Praxisseminar:
-Fachpraktische Inhalte in Verbindung mit fachtheoretischen Grundlagen, die in einem deutlich erkennbaren Ausmaß integriert zu vermitteln sind.
-Didaktische Grundsätze:
-Der durch die Stundentafel vorgegebene Rahmen soll von der Schule in ihrer pädagogischen Verantwortung und nach Maßgabe ihrer personellen, sachlichen und finanziellen Ressourcen im Sinne einer bestmöglichen Förderung der Schüler mit Inhalten erfüllt werden, die in den Pflichtgegenständen nicht erfaßte Fachgebiete vermitteln können: Im Sinne der Bildungs- und Lehraufgabe soll darauf geachtet werden, daß diese Inhalte über den ausschließlich kognitiven Aspekt deutlich hinausgehen.
-Das gewählte Seminar ist in der Bildungs- und Lehraufgabe, im Lehrstoff und in den didaktischen Grundsätzen im Rahmen der pädagogischen Autonomie zu präzisieren, wobei in formaler Hinsicht die Struktur der Pflichtgegenstandsumschreibung zugrundezulegen ist. Um das Unterrichtsprogramm auch für Schüler und Eltern deutlich erkennbar zu machen, ist eine Zusatzbezeichnung zu wählen, die den konkreten Lehrinhalt angibt.
-Die Festlegung der Seminare im Rahmen der schulautonomen Pflichtgegenstände ist variabel; ein Seminar kann sich auf ein Jahr oder auf mehrere erstrecken; der Wechsel zwischen verschiedenen Seminaren für aufeinanderfolgende Schülerjahrgänge kann rasch erfolgen, ein Seminar kann aber auch über mehrere Klassen beibehalten werden.
-Besonders in den Seminaren sollen die Schüler durch Ausnützung aller pädagogischen Möglichkeiten, insbesondere auch der Teamarbeit, in die Lage versetzt werden, die Stoffbereiche in der Kooperation mit Mitschülern und Lehrern weitestgehend selbst zu erarbeiten. Wo es das Sachgebiet zuläßt, ist auch hier Projektunterricht zu empfehlen.
-In Fremdsprachenseminaren sind zwei einstündige Schularbeiten pro Lernjahr vorzusehen.
-B. Förderunterricht
-Bildungs- und Lehraufgabe:
-Der vorübergehend von einem Leistungsabfall betroffene, grundsätzlich geeignete und leistungswillige Schüler soll jene Kenntnisse und Fertigkeiten aufweisen, die ihm die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Pflichtgegenstandes ermöglichen.
-Lehrstoff:
-Wie im entsprechenden Pflichtgegenstand unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
-Didaktische Grundsätze:
-Die Bildungs- und Lehraufgabe erfordert Wiederholung und verstärkte Einübung des Lehrstoffes des betreffenden Pflichtgegenstandes. Da die Schwächen der Schüler im allgemeinen in verschiedenen Bereichen liegen, kommt der Gruppenarbeit besondere Bedeutung zu.
-Ständige Kontaktnahme mit dem Lehrer des betreffenden Pflichtgegenstandes ist eine wesentliche Voraussetzung für den Erfolg des Förderunterrichtes.
-Der Förderunterricht darf grundsätzlich nicht zur Ausweitung, Ergänzung oder Vertiefung des Unterrichtes in dem betreffenden Pflichtgegenstand verwendet werden.
-
-## Anl. 3a
-<!-- {"label":"Anl. 3a","id":"NOR12110909","since":"1995-09-01"} -->
-
-Anlage 3A.3.5
------------------
-**LEHRPLAN DES VORBEREITUNGSLEHRGANGES FÜR BERUFSTÄTIGE -**
-**ELEKTRONISCHE DATENVERARBEITUNG UND ORGANISATION**
-I. STUNDENTAFEL
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
-Unterrichtsgegenstände)
----------------------------------------------------------------------
-Wochenstunden Lehrver-
-A. Pflichtgegenstände *1) pflich-
-Semester Summe tungs-
-1. 2. gruppe
----------------------------------------------------------------------
-1. Religion .......................... 1 1 2 (III)
-2. Deutsch ........................... 3 3 6 (I)
-3. Englisch .......................... 3 3 6 (I)
-4. Geschichte und politische Bildung . 2 2 4 III
-5. Angewandte Mathematik ............. 6 6 12 I
-6. Angewandte Physik ................. 2 2 4 II
-7. Angewandte Chemie und
-Umwelttechnik ................... 2 - 2 II
-8. Grundlagen der Datenverarbeitung .. 2 2 4 I
-9. Programmieren *2) ................. 2 2 4 I
-10. Rechnungswesen .................... - 2 2 (I)
----------------------------------------------------------------------
-Gesamtwochenstundenzahl ... 23 23 46
----------------------------------------------------------------------
-Wochenstunden Lehrver-
-B. Förderunterricht *1) pflich-
-Semester Summe tungs-
-1. 2. gruppe
----------------------------------------------------------------------
-Deutsch ............................... *3) *3) (I)
-Englisch ........................... *3) *3) (I)
-Angewandte Mathematik .............. *3) *3) I
----------------------------------------------------------------------
-*1) Siehe Anlage 3A, Abschnitt Ia.
-*2) Mit Übungen im Ausmaß von durchschnittlich 1 Wochenstunde im
-- 1. Semester und 2 Wochenstunden im 2. Semester.
-*3) Der Förderunterricht kann bei Bedarf je Semester für höchstens 8 Unterrichtseinheiten eingerichtet werden, wobei aus pädagogischen Gründen eine Blockung anzustreben ist.
-II. ALLGEMEINES BILDUNGSZIEL
-Siehe Anlage 3A.
-III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
-Siehe Anlage 3A.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
-Siehe Anlage 3A.
-V. BILDUNGS- UND LEHRAUFGABE DER EINZELNEN
-**UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF**
-DIE EINZELNEN SCHULSTUFEN, DIDAKTISCHE GRUNDSÄTZE
-A. PFLICHTGEGENSTÄNDE
-2. DEUTSCH
-Siehe Anlage 3A.2.1.
-3. ENGLISCH
-Bildungs- und Lehraufgabe:
-Siehe den Pflichtgegenstand „Lebende Fremdsprache (Englisch)” in Anlage 2, BGBl. Nr. 412/1986 i.d.g.F.
-Lehrstoff:
-- 1. Semester:
-- 2. Semester:
-Siehe den Pflichtgegenstand „Lebende Fremdsprache (Englisch)” in Anlage 2, BGBl. Nr. 412/1986 i.d.g.F., 1. bzw. 2. Semester des I. Jahrganges.
-Didaktische Grundsätze:
-Siehe den Pflichtgegenstand „Lebende Fremdsprache (Englisch)” in Anlage 2, BGBl. Nr. 412/1986 i.d.g.F.
-- 4. GESCHICHTE UND POLITISCHE BILDUNG
-Bildungs- und Lehraufgabe:
-Der Schüler soll die für die Entscheidungsfindung notwendigen historischen Fakten aufsuchen und verwerten können. Er soll das politische und gesellschaftliche Geschehen Österreichs aus der historischen Situation kritisch beurteilen können.
-Der Schüler soll Zusammenhänge zwischen der Entwicklung der Technik und allgemeinen Produktions- und Sozialstrukturen verstehen.
-Der Schüler soll die für das Verständnis des politischen Lebens und zur Wahrnehmung der staatsbürgerlichen Rechte und Pflichten erforderlichen Kenntnisse besitzen.
-Lehrstoff:
-- 1. Semester:
-Europa 1900 bis 1914:
-Politische Interessen der Großmächte, Bündnissysteme. Wirtschafts- und Sozialstruktur. Kulturelle Strömungen, wissenschaftlich-technisches Weltbild.
-Der Erste Weltkrieg:
-Ursachen, politische und militärische Entwicklung, Friedensverträge, neue Staatsgebiete und Staatsformen (Nachfolgestaaten Österreich-Ungarns, Sowjetunion).
-Europa zwischen den Weltkriegen:
-Politische Interessen der Großmächte, Wirtschafts- und Sozialentwicklung (Inflation, Expansion und Zusammenbruch der Wirtschaft; Massenarbeitslosigkeit). Entwicklung der Technik. Kulturelle Strömungen. Totalitäre Ideologien, innerstaatliche Konfrontationen, Bündnissysteme.
-Der Zweite Weltkrieg:
-Ursachen, politische und militärische Entwicklung. Das nationalsozialistische Deutschland (Außen- und Wirtschaftspolitik; Verfolgung und Widerstand) und seine Gegner. Neue Grenzen und besetzte Gebiete. Die Vereinten Nationen.
-Staatsbürgerkunde:
-Staatselemente, Aufgaben des Staates; Staats- und Regierungsformen,
-politische Parteien, Verbände.
-- 2. Semester:
-Die Welt seit 1945:
-Wiederaufbau, Friedensverträge, Bündnissysteme und wirtschaftliche Zusammenschlüsse. Ost-West-Konflikt. Internationale Organisationen. Bewegung der Blockfreien. Entwicklung der Weltwirtschaft; Probleme der Entwicklungsländer; Nord-Süd-Beziehungen; multinationale Konzerne. Technische Entwicklung. Kulturelle Strömungen.
-Österreich von 1945 bis 1955:
-Zweite Republik, Besatzung, Wiederaufbau. Industriebeschlagnahmen, Verstaatlichung. Innenpolitische Krise 1950. Sozialpartnerschaft. Staatsvertrag, immerwährende Neutralität.
-Österreich seit 1955:
-Innen-, Außen- und Sozialpolitik. Entwicklung der Sozial- und Wirtschaftsstruktur. Umfassende Landesverteidigung. Kulturelle Strömungen, wissenschaftlich-technische Leistungen. Aktuelle politische Probleme.
-Staatsbürgerkunde:
-Verfassungsrecht, Verwaltungsrecht.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Auswirkung der geschichtlichen Entwicklung auf die Gegenwart. Diskussionen über Probleme, zu denen die Schüler selbständig Informationen sammeln können, fördern die Selbständigkeit der Schüler, insbesondere dadurch, daß der Lehrer bei umstrittenen Themen nicht selbst Stellung bezieht, aber dafür sorgt, daß kein Standpunkt und kein wesentliches Argument übersehen wird.
-- 5. ANGEWANDTE MATHEMATIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll die für die Aufnahme in den Aufbaulehrgang notwendige Sicherheit im Rechnen mit Zahlen, Variablen und Funktionen besitzen und die Grundbegriffe der Differential- und Integralrechnung kennen.
-Lehrstoff:
-- 1. Semester:
-Algebra:
-Zahlensysteme; Gleichungen (Terme, lineare Gleichungen und Ungleichungen, Formelumwandlungen). Funktionen (Grundlagen, graphische Darstellung; lineare und quadratische Funktionen; Potenz- und Wurzelfunktionen; Kreis- und Arcusfunktionen; Exponential- und Logarithmusfunktionen; Winkelfunktionen).
-Geometrie:
-Planimetrie, Stereometrie (Oberfläche und Volumen einfacher Körper); Trigonometrie (Längen- und Flächenberechnungen).
-- 2. Semester:
-Algebra:
-Einfache Gleichungssysteme.
-Analysis:
-Zahlenfolgen und Reihen, Grenzwerte; Grenzwerte von Funktionen, Stetigkeit; Differentialrechnung (Kurvendiskussionen, Extremwertaufgaben, stetig differenzierbare Fortsetzung; unbestimmtes und bestimmtes Integral, Flächenberechnung).
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Bereitstellung der Kenntnisse und Fertigkeiten für die weiter aufzubauenden Stoffteile.
-Insbesondere werden die in der Physik zur Behandlung von Schwingungen benötigten Winkelfunktionen rechtzeitig durchgenommen und stehen für Berechnungen in der Planimetrie und Stereometrie bereits zur Verfügung.
-In jedem Semester eine Schularbeit.
-6. ANGEWANDTE PHYSIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll die für die Fachrichtung bedeutsamen Begriffe und Gesetze der Physik beherrschen.
-Er soll grundlegende Kenntnisse in den für die elektronische Datenverarbeitung wichtigen Teilgebieten der Physik, insbesondere der Halbleiterphysik und der Informationsphysik aufweisen. Er soll die in der Physik verwendete Symbolik kennen und die geltenden Normen anwenden können.
-Lehrstoff:
-- 1. Semester:
-Klassische Mechanik:
-Weg, Zeit, Geschwindigkeit, Beschleunigung, Kraft, Masse (Newtonsche Axiome); Arbeit, Energie, Leistung, Impuls (Erhaltungssätze); Schwingungen und Wellen.
-Atomare Struktur der Materie:
-Aggregatzustände.
-Wärmelehre:
-Thermische Bewegung; Temperatur (Hauptsätze der Wärmelehre);
-thermische Ausdehnung, Druck.
-- 2. Semester:
-Elektromagnetismus:
-Grundlagen (Ladung, Strom, Spannung, Ohmsches Gesetz); elektrische und magnetische Felder; Coulomb-Gesetz und Lorentzkraft; Induktion; elektromagnetische Schwingungen und Wellen; Informationsübertragung durch elektromagnetische Wellen (Modulation, Bandbreite); Halbleiter (Diode, Transistor und grundlegende Schaltungen damit).
-Grundlagen der Quantentheorie:
-Unschärferelation, Atom- und Kernstruktur; Elementarteilchen; Entwicklung des Universums.
-Didaktische Grundsätze:
-Die einzelnen Kapitel sollen möglichst abgeschlossen in Unterrichtseinheiten gebracht werden.
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Fachrichtung; besonders ist das physikalische Verständnis der EDV-Hardware zu unterstützen.
-- 7. ANGEWANDTE CHEMIE UND UMWELTTECHNIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll die für die Fachrichtung bedeutsamen Begriffe und Gesetze der Chemie beherrschen.
-Er soll den Aufbau, die Funktion und den Einsatz der im Fachgebiet verwendeten Stoffe sowie deren Auswirkungen auf die Umwelt kennen.
-Lehrstoff:
-- 1. Semester:
-Begriffe und Gesetze:
-Atomaufbau, Element, Ion, Verbindung; Anwendung des Periodensystems; Oxidationszahl; Säuren, Basen, Salze, pH-Wert; Redoxreaktionen, Elektrolyse.
-Anorganische Werk- und Hilfsstoffe:
-Metalle, Halbmetalle, Nichtmetalle; Isolierstoffe; Halbleiter.
-Korrosion und Korrosionsschutz.
-Umwelttechnik:
-Luft-, Wasser-, Abwässer- und Bodenverunreinigungen. Sozial- und
-wirtschaftspolitische Aspekte (Verursacherprinzip;
-Interessenkonflikte).
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der Fachrichtung. Aus methodischen Gründen erweist es sich als zweckmäßig, Experimente durch audiovisuelle Hilfsmittel zu unterstützen.
-- 8. GRUNDLAGEN DER DATENVERARBEITUNG
-Bildungs- und Lehraufgabe:
-Der Schüler soll den prinzipiellen Aufbau und die Wirkungsweise einer elektronischen Datenverarbeitungsanlage verstehen lernen und nachvollziehen können.
-Der Schüler soll die Unschärfe der natürlichen Sprachen erkennen. Er soll Umformungen aus verbaler in symbolische Darstellungsweise und umgekehrt vornehmen können. Er soll Widersprüche und Mehrdeutigkeiten im Ausgangsmaterial identifizieren und beheben können.
-Der Schüler soll zur Weiterbildung auf dem Gebiet der automatischen Datenverarbeitung bereit sein. Er soll auf Grund der Kenntnis einschlägiger Einrichtungen und Schriftwerke seine Weiterbildung sowie die Weiterbildung von Mitarbeitern planen können.
-Lehrstoff:
-- 1. Semester:
-EDV-System:
-Einführung in die Elemente der Hard- und Software. Funktion und Aufbau der Bestandteile.
-Aussagenlogik:
-Wahrheitstabellen; aussagenlogische Operatoren; einfache
-aussagenlogische Ausdrücke; Zusammenhang mit umgangssprachlichen
-Formulierungen.
-Programmiersprachen:
-Übersicht, Merkmale, Anwendungsbereiche.
-- 2. Semester:
-Mathematische Grundlagen:
-Zahlensysteme; Darstellung und Verknüpfungen von Zahlen in beliebigen Zahlensystemen, rechnerinterne Zahlendarstellung und Zahlenverarbeitung.
-Daten und Darstellung:
-Datenhierarchie; Kodierung.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit in der beruflichen Praxis nach dem neuesten Stand.
-9. PROGRAMMIEREN
-Bildungs- und Lehraufgabe:
-Der Schüler soll in einer problemorientierten Programmiersprache für einfache Aufgaben selbständig Programme entwerfen, kodieren, testen, von Fehlern befreien und dokumentieren können. Er soll die Anwendbarkeit von Programmstrukturen und deren Notation auf ein gegebenes Problem beurteilen können.
-Der Schüler soll die Arbeit an einer Programmieraufgabe ökonomisch einteilen und unter Beachtung einschlägiger Normen symbolische und graphische Darstellungen sowie Hilfsmittel zweckmäßig verwenden. Bei der Problemlösung in Gruppenarbeit soll er das Gruppenziel unterstützen sowie die für ihn geeignetste Rolle erkennen und ausfüllen.
-Lehrstoff:
-- 1. Semester:
-Algorithmik:
-Logischer Ablauf von Programmen. Strukturblöcke, Verzweigungen, Schleifen, Unterprogramme. Einfache Datentypen. Struktogramme zum Analysieren von Alltagsproblemen und einfachen mathematischen Aufgabenstellungen.
-Programmiersprache:
-Semantik und Syntax. Entwerfen, Kodieren, Testen von Programmen,
-Fehlersuche, Programmdurchführung.
-- 2. Semester:
-Algorithmik:
-oblemanalysen; spezielle Algorithmen (Mischen, Sortieren, ...). Zusammengesetzte Datentypen; Struktogramme zu komplexeren Aufgabenstellungen.
-Programmiersprache:
-Semantik und Syntax ohne Organisation größerer Datenmengen. Entwerfen, Kodieren, Testen von Programmen, Fehlersuche, Programmdurchführung und Programmdokumentation.
-Didaktische Grundsätze:
-Wichtigstes Kriterium für die Auswahl der Programmiersprache und des Betriebssystems ist der zur Verfügung stehende Maschinenpark; weiteres Kriterium für die Auswahl der problemorientierten Programmiersprache ist deren leichte Erlernbarkeit.
-Bei der Auswahl der Übungen sollen jene Tätigkeiten bevorzugt werden, die in anderen Gegenständen lehrstoffmäßig beschrieben werden. Dabei kann die Auswahl der in Einzel- und Gruppenarbeit zu lösenden Probleme den Interessen der Schüler angepaßt werden. Modulares Programmieren mit praxisüblichen Programmentwurfsmethoden wird dabei möglichst früh eingeführt.
-Es soll bei der Dokumentation Bedacht darauf genommen werden, daß das Wissen um das eigene Programm verständlich an Nachfolger bzw. Benutzer weitergegeben werden muß.
-- 10. RECHNUNGSWESEN
-Bildungs- und Lehraufgabe:
-Der Schüler soll in das Rechnungswesen eines Betriebes (Kontierung laufender Geschäftsfälle) eingeführt werden. Insbesondere soll er die einschlägigen Rechtsvorschriften und die Folgen von Verstößen kennen.
-Der Schüler soll die Notwendigkeit eines problemgerecht strukturierten Rechnungswesens als Grundlage für unternehmerische Entscheidungen einsehen.
-Der Schüler soll zur Weiterbildung auf dem Gebiet des Rechnungswesens bereit sein; er soll seine Weiterbildung und die Weiterbildung von Mitarbeitern organisieren können.
-Lehrstoff:
-- 2. Semester:
-Funktion des Rechnungswesens:
-Begriffsabgrenzung, Aufgaben, rechtliche Grundlagen unter besonderer Berücksichtigung der EDV-Buchhaltung; Belegwesen; Buchhaltungssysteme.
-System der doppelten Buchhaltung:
-Begriffsabgrenzung; Bilanz als Ausgangspunkt der doppelten Buchhaltung; Systematik der Verbuchung im Hauptbuch einschließlich Eröffnung und Abschluß. Einheitskontenrahmen und Kontenplan.
-Bücher der doppelten Buchhaltung:
-Arten; Verknüpfung (Buchführungsverfahren); Hilfs- und Nebenbücher.
-Didaktische Grundsätze:
-Wichtigste Kriterien für die Lehrstoffauswahl sind die Häufigkeit der automationsunterstützten Anwendung sowie der Beitrag zur Lösung von Aufgaben der Unternehmensführung. Zur Einführung sind T-Konten zu verwenden; die Verwendung moderner Organisationsmittel liegt im Sinn der Bildungs- und Lehraufgabe.
-B. Förderunterricht
-Siehe Anlage 3A.
-
-## Anl. 3c
-<!-- {"label":"Anl. 3c","id":"NOR12110901","since":"1995-09-01"} -->
-
-Anlage 3C.1.1
--------------
-LEHRPLAN DES VORBEREITUNGSLEHRGANGES FÜR BERUFSTÄTIGE,
-KUNSTHANDWERK
-I. STUNDENTAFEL
-(Gesamtstundenzahl und Stundenausmaß der einzelnen
-Unterrichtsgegenstände)
-__________________________________________________________________
-Wochenstunden Lehrver-
-Pflichtgegenstände *2) Semester Summe pflich-
-1. 2. tungs-
-gruppe
-__________________________________________________________________
-1 Religion ........................ 1 1 2 (III)
-2 Deutsch ......................... 4 2 6 (I)
-3 Lebende Fremdsprache (Englisch) . - 2 2 (I)
-4 Mathematik und
-angewandte Mathematik ........... - 4 4 (I)
-5 Chemie, angewandte Chemie
-und Umwelttechnik ............... 3 - 3 II
-6 Stilkunde ....................... 2 2 4 III
-7 Technologie ..................... - 3 3 I
-8 Technisches Zeichnen und
-Darstellende Geometrie .......... 4 - 4 II
-9 Design .......................... 3 3 6 III
-10 Entwurf ........................ 3 3 6 II
-_________________________________________________________________
-Gesamtwochenstundenzahl 20 20 40
-_________________________________________________________________
-Förderunterricht *2)
-_________________________________________________________________
-Deutsch *1) *1) (I)
-Lebende Fremdsprache (Englisch) *1) *1) (I)
-Mathematik und angewandte
-Mathematik *1) *1) (I)
-Fachlich-theoretische
-Pflichtgegenstände *1) *1) (wie der
-entsprechende
-Pflichtgegen-
-stand)
----------------------------------------------------------------------
-*1) Bei Bedarf in jeder Klasse ein oder zwei Kurse zu jeweils
-höchstens 8 Unterrichtsstunden innerhalb möglichst kurzer Zeit (bis zu 3 Unterrichtsstunden pro Woche).
-*2) Siehe Anlage 3A, Abschnitt Ia.
-II. ALLGEMEINES BILDUNGSZIEL
-Siehe Anlage 3A.
-III. ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE
-Siehe Anlage 3A.
-IV. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT
-Siehe Anlage 1A.
-**V. BILDUNGS- UND LEHRAUFGABEN DER EINZELNEN**
-**UNTERRICHTSGEGENSTÄNDE, AUFTEILUNG DES LEHRSTOFFES AUF DIE**
-**EINZELNEN SCHULSTUFEN, DIDAKTISCHE GRUNDSÄTZE**
-**A. PFLICHTGEGENSTÄNDE**
-2. DEUTSCH
-Siehe Anlage 3A.
-- 3. LEBENDE FREMDSPRACHE
-(Englisch)
-Siehe Anlage 3A.
-- 4. MATHEMATIK UND ANGEWANDTE MATHEMATIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll die für die Berufspraxis des Fachgebietes notwendige Sicherheit im Rechnen mit Zahlen, Variablen und Funktionen besitzen.
-Lehrstoff:
-- 2. Semester (4 Wochenstunden):
-Algebra:
-Potenzen mit reellen Exponenten, quadratische Gleichungen, lineare Gleichungssysteme bis zu 2 Variablen, Potenz- und Wurzelfunktionen, Kreisfunktionen, graphische Darstellung von Funktionen.
-Geometrie:
-Trigonometrie des rechtwinkeligen Dreiecks.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zur Rechensicherheit bei der Anwendung auf Aufgaben des Fachgebietes. Dementsprechend werden daher die Rechenbeispiele zu wählen sein. Die Absprache mit den Lehrern der fachtheoretischen Pflichtgegenstände ist erforderlich, um die rechtzeitige Bereitstellung mathematischer Kenntnisse zu sichern.
-Zwei Schularbeiten.
-- 5. CHEMIE, ANGEWANDTE CHEMIE UND UMWELTTECHNIK
-Bildungs- und Lehraufgabe:
-Der Schüler soll für den Ausbildungszweig bedeutsame Begriffe und Gesetze der Chemie beherrschen.
-Der Schüler soll Strukturen im Aufbau der anorganischen Werk- und Hilfsstoffe beschreiben können sowie deren Auswirkung auf die Umwelt kennen.
-Lehrstoff:
-- 1. Semester (3 Wochenstunden):
-Chemische Grundgesetze:
-Element, Reinstoff, Trennverfahren; Elementverteilung; Symbolik der Elemente, der Verbindungen und einer Reaktionsgleichung; Atomaufbau und Periodensystem; chemische Bindung; Oxidationszahl; pH-Wert; Redoxreaktionen, Säuren, Basen und Salze.
-Anorganische Werk- und Hilfsstoffe:
-Metalle, Nichtmetalle.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Anwendbarkeit im Ausbildungszweig. Dies bedingt auch Hinweise auf Umweltschädigungen.
-6. STILKUNDE
-Bildungs- und Lehraufgabe:
-Der Schüler soll die Wechselwirkung von sozialer, wirtschaftlicher, politischer und schöpferischer Situation im Verlauf der europäischen Geschichte interpretieren können. Er soll die Wesenszüge der Stilepochen im Kunstgewerbe im Zusammenhang mit der bildenden Kunst, die Entstehung der Produkte und Techniken im Fachgebiet sowie das kunsthistorische Fachvokabular kennen und auf Aufgaben der Praxis anwenden können. Er soll typische Formelemente erfassen und zeichnerisch darstellen können.
-Lehrstoff:
-- 1. Semester (2 Wochenstunden):
-Theorie der Kunst:
-Einteilung, Begriffe. Sonderstellung des Kunstgewerbes.
-Gestaltungsprinzipien, Techniken und Produkte:
-Altertum. Wechselbeziehung zur bildenden
-Kunst und zur Sozialgeschichte.
-- 2. Semester (2 Wochenstunden):
-Gestaltungsprinzipien, Techniken und Produkte:
-Mittelalter, Neuzeit. Wechselbeziehung zur bildenden Kunst und zur Sozialgeschichte.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl sind der Beitrag zum Verständnis der Entwicklungszusammenhänge sowie die Zusammenhänge zwischen den Kunstformen untereinander und mit den historischen Rahmenbedingungen; ferner die Bedeutung für Kunst und Kunstgewerbe im heutigen Österreich, insbesondere in den Belangen des Ausbildungszweiges.
-Bildliche Darstellungen sowie Modelle sind für die Erfassung des Lehrstoffes unerläßlich. Das Verständnis der handwerklichen und stilistischen Entwicklung wird durch vom Schüler angefertigte Zeichnungen erhöht. Das durch die Bildungs- und Lehraufgabe geforderte Ziel einer Gesamtschau erfordert die intensive Zusammenarbeit mit den Lehrern des Pflichtgegenstandes „Geschichte” sowie der angewandten künstlerischen Unterrichtsgegenstände.
-Die Bildungs- und Lehraufgabe erfordert die Ausgewogenheit zwischen allgemein-kulturellen Tendenzen und fachspezifischen Ausprägungen.
-7. TECHNOLOGIE
-Bildungs- und Lehraufgabe:
-Der Schüler soll die im Ausbildungszweig gebräuchlichsten Werk- und Hilfsstoffe, Anstrichträger und Verfahren sowie die einschlägigen Normen gründlich kennen.
-Lehrstoff:
-- 2. Semester (3 Wochenstunden):
-Werkstoffe:
-Physikalischer und chemischer Aufbau, Eigenschaften, Verarbeitung, Prüfung. Oberflächen, Unterlagen. Wechselbeziehung zur Umwelt.
-Mechanik:
-Statik und Dynamik des festen Körpers.
-Optik:
-Interferenz, Beugung, Reflexion, Brechung, Polarisation,
-Geometrische Optik.
-Maschinen und Geräte:
-Einsatz, Wartung.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist die Bedeutung für die Bearbeitungsverfahren im Fachgebiet. Wirtschaftlichkeitsvergleiche sind für Auswahlverfahren von besonderer Bedeutung. Hinweise auf die Schädlichkeit der Rohstoffe, auf Gefahren bei der Verarbeitung und auf einschlägige Sicherheitsvorschriften werden zweckmäßigerweise in alle Themenbereiche eingebracht.
-Für den Technologieunterricht sind Rückgriffe auf Vorkenntnisse aus dem Pflichtgegenstand „Chemie, angewandte Chemie und Umwelttechnik” sowie auf gewonnene praktische Erfahrungen erforderlich. Die Abstimmung zwischen den Lehrern des genannten Pflichtgegenstandes ist daher von größter Bedeutung.
-- 8. TECHNISCHES ZEICHNEN UND DARSTELLENDE GEOMETRIE
-Bildungs- und Lehraufgabe:
-Der Schüler soll räumliche Zusammenhänge klar erfassen. Er soll einfache Körper und ihre räumlichen Zusammenhänge und Schatten genau, sauber und übersichtlich in Parallelrissen darstellen und Aufgaben über räumliche Beziehungen in der Projektion lösen können.
-Der Schüler soll Skizzen, Werkzeichnungen, Schaubilder und Pläne der gebräuchlichsten Objekte der Fachrichtung lesen und sach- und normgerecht anfertigen können.
-Lehrstoff:
-- 1. Semester (4 Wochenstunden):
-Elemente des technischen Zeichnens:
-Handhabung der Zeichengeräte, Normschrift, Zeichnen mit Bleistift und Tusche, Zeichnungsnormen, Maßeintragung, Stückliste. Passungen und Toleranzen.
-Parallelrisse:
-Räumliches Achsenkreuz, Koordinatensysteme. Grund-, Auf- und Seitenriß, Strecken, Gerade, ebene Figuren und Ebenen in projizierenden Lagen und in Hauptlagen. Wahre Gestalt ebener Figuren, wahre Länge von Strecken. Einfache geometrische und technische Körper (anschauliche Darstellung, Durchdringungen, Schatten).
-Drehflächen:
-Ebene Schnitte, Durchdringungen, Abwicklungen, Schatten.
-Schraubflächen. Technische Anwendungen.
-Perspektive:
-Durchschnittsverfahren, Aufbauverfahren, axonometrische
-Zentralprojektion.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zum konstruktiven Denken bei der Lösung von Aufgaben des Fachgebietes unter Berücksichtigung von Funktion, Wirtschaftlichkeit, Fertigungstechnik und Normen. Dieser Beitrag erscheint umso stärker gewährleistet, je enger die Zusammenarbeit mit dem Pflichtgegenstand „Design” ist und je mehr die Theorie mit Anwendungsbeispielen aus dem Fachgebiet erläutert wird.
-Die in der Bildungs- und Lehraufgabe geforderten Zeichenfertigkeiten erfordern zur Einübung auch häusliche Arbeit. Zur Absicherung einwandfreier Lösungen erscheint es besonders wichtig, die Schüler mit geeigneten Methoden der Selbstkontrolle vertraut zu machen.
-Normenblätter sind wichtige Unterrichtsmittel. Im Themenbereich „Technische Anwendungen” kommen dazu Modelle, Bildtafeln, Skizzenblätter und Handbücher.
-9. DESIGN
-Bildungs- und Lehraufgabe:
-Der Schüler soll bei der Gestaltung von Produkten technische, funktionale und künstlerische Aspekte integrieren können.
-Lehrstoff:
-- 1. Semester (3 Wochenstunden):
-Formelemente:
-Geometrische Flächen und Körper. Relationen und Proportionen.
-Analyse und Synthese:
-Naturform und Kunstform.
-- 2. Semester (3 Wochenstunden):
-Analyse und Synthese:
-Farbe; Stil.
-Werkstoffbedingte Designprinzipien:
-Holz, Metall, Keramik, Kunststoff, Glas und Verbindungsstoffe.
-Didaktische Grundsätze:
-Hauptkriterium für die Lehrstoffauswahl ist der Beitrag zum schöpferisch-integrativen Denken unter Berücksichtigung wirtschaftlicher und soziologischer Faktoren. Besonders wertvoll sind Aufgabenstellungen, die den Lehrstoff mehrere Themenbereiche oder Unterrichtsgegenstände anwenden.
-10. ENTWURF
-Bildungs- und Lehraufgabe:
-Der Schüler soll die für ausführungsreife Entwürfe notwendigen zeichnerischen Grundlagen und Techniken beherrschen.
-Lehrstoff:
-- 1. Semester (2 Wochenstunden):
-Techniken:
-Bleistift-, Feder-, Pinseltechnik (Tusche, Pinseldruck, Lasuren);
-Kohle-, Kreide-, Pastelltechnik.
-Gestaltung:
-Raum und Form (Proportion, Perspektive, Entfernung).
-Objekte:
-Geometrische Körper. Architektur.
-- 2. Semester (3 Wochenstunden):
-Techniken:
-Aquarelle, Gouache, Öltechnik, Mischtechnik. Fotografische Gestaltungsverfahren, Reproduktionstechnik, Videotechnik.
-Gestaltung:
-Licht und Schatten (Schraffur). Farbe (Wiedergabe).
-Objekte:
-Pflanzen, Tiere, menschliche Figur.
-Didaktische Grundsätze:
-Hauptkriterien für die Lehrstoffauswahl sind die Anwendbarkeit auf praktische Aufgaben des Fachgebietes sowie die Vielfalt der dargestellten Objekte und der verwendeten Techniken. Entsprechend den Erfordernissen der Praxis kommt der Präzision und Sauberkeit der Ausführung unter Berücksichtigung der technischen und wirtschaftlichen Notwendigkeiten besonderes Gewicht zu.
-Für das Entwickeln und Ausformen von Schriften ist die Erziehung zum rhythmischen Gefühl besonders wichtig; sie wird durch Schreibübungen, die von Schriftelementen ausgehen, begünstigt.
-Zur Unterstützung der zeichnerischen Übungen, die auch im Freien stattfinden können, dienen Anschauungsmaterial sowie der Besuch von Ausstellungen. Im Themenbereich „Raum und Form” stellt die Rechnerunterstützung eine wichtige praxisnahe Arbeitsform dar.
-B. FÖRDERUNTERRICHT
-Siehe Anlage 3A.
