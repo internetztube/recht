@@ -147,19 +147,6 @@ language_status: "official"
 **Zuständigkeit und Geschäftsverteilung**
 (Anm.: § 23 aufgehoben durch BGBl. I Nr. 30/2003)
 
-## § 24
-<!-- {"label":"§ 24","id":"NOR12034449","since":"1989-01-01"} -->
-
-**Jugendgerichtsbarkeit in Graz und Linz**
-§ 24. (1) Für den Sprengel des Bezirksgerichtes für Zivilrechtssachen Graz besteht ein selbständiges Jugendgericht.
-Dieses Gericht ist berufen:
-- 1. zur Ausübung der Vormundschafts- und Pflegschaftsgerichtsbarkeit über Minderjährige, bei denen aus einem bestimmten Anlaß eine Gefährdung der persönlichen Entwicklung zu besorgen ist;
-- 2. zur Ausübung der den Bezirksgerichten zustehenden Gerichtsbarkeit in Jugendstrafsachen.
-(2) Das Jugendgericht Graz ist dem Landesgericht für Zivilrechtssachen Graz unterstellt. Zur Ausübung der Gerichtsbarkeit zweiter Instanz in den ihm übertragenen Strafsachen ist aber das Landesgericht für Strafsachen Graz berufen.
-(3) Für die Sprengel der Bezirksgerichte Linz, Linz-Land und Urfahr-Umgebung ist das Bezirksgericht Linz-Land berufen:
-- 1. zur Ausübung der Vormundschafts- und Pflegschaftsgerichtsbarkeit über Minderjährige, bei denen aus einem bestimmten Anlaß eine Gefährdung der persönlichen Entwicklung zu besorgen ist;
-- 2. zur Ausübung der den Bezirksgerichten zustehenden Gerichtsbarkeit in Jugendstrafsachen.
-
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12034450","since":"1989-01-01"} -->
 
