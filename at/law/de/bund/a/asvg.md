@@ -8554,6 +8554,12 @@ Das Darlehen ist von den in den Z 1 bis 6 genannten Trägern längstens bis 1. O
 § 601. (1) Die §§ 31 Abs. 5 Z 15 und Abs. 11, 34 Abs. 2, 41a samt Überschrift, 43a samt Überschrift, 321 Abs. 1, 360 Abs. 7 und 545 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2002 treten mit 1. Jänner 2003 in Kraft.
 (2) § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2002 ist für Beitragszeiträume anzuwenden, die nach Ablauf des 31. Dezember 2002 enden; § 41a in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2002 ist auf Prüfungen anzuwenden, die nach Ablauf des 31. Dezember 2002 beginnen.
 
+## § 602
+<!-- {"label":"§ 602","id":"NOR40037410","since":"2002-12-24","amended_by":"BGBl. I Nr. 169/2002"} -->
+
+**Schlussbestimmung zu Art. VII des Bundesgesetzes BGBl. I Nr. 169/2002**
+§ 602. Die §§ 135 Abs. 1 und 338 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2002 treten mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung des Bundesgesetzes BGBl. I Nr. 169/2002 folgenden Monatsersten, in Kraft.
+
 ## § 603
 <!-- {"label":"§ 603","id":"NOR40036082","since":"2002-10-05","amended_by":"BGBl. I Nr. 155/2002"} -->
 
