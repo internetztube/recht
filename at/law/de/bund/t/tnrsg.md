@@ -149,14 +149,14 @@ d)„Rauchen gefährdet die Gesundheit Ihrer Mitmenschen“.
 (3) Abs. 1 und 2 gelten nicht für ausschließlich privaten Zwecken dienende Räume.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12138754","since":"1995-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR12138755","since":"1995-09-01"} -->
 
 § 13. (1) Unbeschadet arbeitsrechtlicher Bestimmungen und der Regelung des § 12 gilt Rauchverbot in allgemein zugänglichen Räumen folgender Einrichtungen:
 - 1. Amtsgebäuden,
 - 2. schulischen oder anderen Einrichtungen, in denen Kinder und Jugendliche beaufsichtigt, aufgenommen oder beherbergt werden,
 - 3. Hochschulen oder Einrichtungen der beruflichen Bildung,
 - 4. der Darbietung von Vorführungen oder Ausstellungen dienenden Einrichtungen.
-(2) Als Ausnahme vom Verbot des Abs. 1 können in jenen von Abs. 1 umfaßten Einrichtungen, die über eine ausreichende Anzahl von Räumlichkeiten verfügen, Räume bezeichnet werden, in denen das Rauchen gestattet ist, wenn gewährleistet ist, daß der Tabakrauch nicht in den mit Rauchverbot belegten Bereich dringt und das Rauchverbot dadurch nicht umgangen wird.
+(2) Als Ausnahme vom Verbot des Abs. 1 können in jenen von Abs. 1 umfaßten Einrichtungen, die über eine ausreichende Anzahl von Räumlichkeiten verfügen, Räume bezeichnet werden, in denen das Rauchen gestattet ist, wenn gewährleistet ist, daß der Tabakrauch nicht in den mit Rauchverbot belegten Bereich dringt und das Rauchverbot dadurch nicht umgangen wird. Diese Ausnahme gilt nicht für Einrichtungen im Sinne des Abs. 1 Z 2.
 (3) In ortsfesten Einrichtungen des öffentlichen und privaten Bus-, Schienen-, Flug- und Schiffverkehrs sind in ausreichendem Maße Nichtraucherzonen einzurichten.
 
 ## § 14
