@@ -54,7 +54,7 @@ language_status: "official"
 (2) Die Geldentschädigungen gemäß den §§ 4 und 5 und des Abs. 1 des vorliegenden Paragraphen sind exekutionsfrei.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR12016251","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 5b","id":"NOR40020550","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
 
 § 5b. (1) Den Mitgliedern des Verfassungsgerichtshofes ist auf ihren Antrag nach Beendigung ihrer Amtstätigkeit ein monatlicher Ruhebezug zuzuerkennen. Der Ruhebezug gebührt von dem auf den Antrag folgenden Monatsersten an, frühestens jedoch nach Ablauf der Zeit, für die nach § 5 Abs. 1 die Geldentschädigung weiterbezogen wird.
 (2) Für den Ruhebezug gelten die pensionsrechtlichen Bestimmungen für öffentlich-rechtliche Bundesbedienstete mit der Maßgabe sinngemäß, daß kein Anspruch auf Ruhebezug besteht, wenn die Amtstätigkeit infolge eines der im § 10 Abs. 1 lit. b und c genannten Gründe endet, daß die Ruhegenußbemessungsgrundlage 80 v.H. der im § 4 Abs. 1 Z 3 festgesetzten Geldentschädigung beträgt, daß nach Vollendung von acht Jahren der Amtstätigkeit 50 v.H. der Ruhegenußbemessungsgrundlage gebühren und daß sich der Ruhebezug für jedes weitere volle Jahr der Amtstätigkeit um 6 v.H. der Ruhegenußbemessungsgrundlage erhöht. § 4 Abs. 3 bis 5 des Pensionsgesetzes 1965 ist mit den Maßgaben anzuwenden, daß
@@ -69,18 +69,13 @@ Der Ruhebezug darf 50% der Ruhegenußbemessungsgrundlage nicht unterschreiten.
 2. Satz festgelegte Höchstausmaß der Zulage entsprechend zu kürzen.
 (2) Hat das Mitglied noch keinen Anspruch auf Ruhebezug im Sinne des § 5b erworben, jedoch zumindest drei Jahre Funktionen nach Abs. 1 innegehabt, so ist ihm auf Antrag ein monatlicher Ruhebezug in Höhe der Zulage zuzuerkennen.
 
-## § 5d
-<!-- {"label":"§ 5d","id":"NOR12016253","since":"1997-08-01"} -->
-
-§ 5d. Besitzt ein ehemaliger Präsident, Vizepräsident oder ständiger Referent neben einem Anspruch auf Ruhebezug (Zulage) nach §§ 5b und 5c einen Anspruch auf Dienstbezüge oder Ruhegenüsse aus einem Dienstverhältnis gegenüber dem Bund, einem Bundesland, einem Gemeindeverband, einer Gemeinde, einer sonstigen Körperschaft des öffentlichen Rechts, einem Fonds, einer Stiftung oder Anstalt, die von Organen dieser Rechtsträger verwaltet werden, oder Unternehmungen, die solche Rechtsträger allein betreiben, oder an denen solche Rechtsträger beteiligt sind, so ist die Zulage nur in dem Maße flüssigzumachen, als die Summe der Dienstbezüge und Ruhegenüsse einschließlich des Ruhebezuges nach § 5b und der Zulage nach § 5c beim Präsidenten 150 vH, beim Vizepräsidenten und den Referenten 165 vH der Geldentschädigung nach § 4 Abs. 1 Z 1 und 2 nicht übersteigt.
-
 ## § 5e
-<!-- {"label":"§ 5e","id":"NOR12016254","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 5e","id":"NOR40010854","since":"2000-10-01","amended_by":"BGBl. I Nr. 95/2000"} -->
 
-§ 5e. Das Mitglied kann auf die Anwartschaft auf Ruhebezug (Zulage) nach den §§ 5b und 5c oder auf einen von beiden verzichten. Soweit ein solcher Verzicht nicht ausgesprochen wurde, hat das Mitglied 18,49% der jeweils gebührenden Geldentschädigung oder im Falle des Teilverzichtes von dem entsprechenden Teil der Geldentschädigung sowie von den Sonderzahlungen im Abzugswege zu entrichten. Ein Widerruf des Verzichts ist unzulässig.
+§ 5e. Das Mitglied kann auf die Anwartschaft auf Ruhebezug (Zulage) nach den §§ 5b und 5c oder auf einen von beiden verzichten. Soweit ein solcher Verzicht nicht ausgesprochen wurde, hat das Mitglied 19,29% der jeweils gebührenden Geldentschädigung oder im Falle des Teilverzichtes von dem entsprechenden Teil der Geldentschädigung sowie von den Sonderzahlungen im Abzugswege zu entrichten. Ein Widerruf des Verzichts ist unzulässig.
 
 ## § 5f
-<!-- {"label":"§ 5f","id":"NOR12004557","since":"1965-01-01","amended_by":"BGBl. Nr. 297/1964"} -->
+<!-- {"label":"§ 5f","id":"NOR40020551","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
 
 § 5f. Stirbt ein Mitglied des Verfassungsgerichtshofes während der Amtstätigkeit oder stirbt der Empfänger eines Ruhebezuges gemäß § 5b, so erhalten seine Hinterbliebenen einen Todfallsbeitrag sowie eine Versorgung. Auf den Todfallsbeitrag finden die für öffentlich-rechtliche Bundesbedienstete geltenden gleichartigen Bestimmungen und auf die Versorgung die Bestimmungen der §§ 5b bis 5d sinngemäß mit der Maßgabe Anwendung, daß bei der Begrenzung des Versorungsbezuges im Sinne von § 5d der Witwe nach dem Präsidenten 75 vH und der Witwe nach dem Vizepräsidenten oder ständigen Referenten 82,5 vH der Geldentschädigung zugrundezulegen ist.
 
@@ -90,7 +85,7 @@ Der Ruhebezug darf 50% der Ruhegenußbemessungsgrundlage nicht unterschreiten.
 § 5g. Die Bestimmungen der §§ 5b bis 5f finden auch auf ehemalige Mitglieder des Verfassungsgerichtshofes und auf deren Hinterbliebene Anwendung.
 
 ## § 5h
-<!-- {"label":"§ 5h","id":"NOR12016255","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 5h","id":"NOR40014187","since":"2000-10-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 5h. Die Bestimmungen über den Beitrag gemäß § 13a des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind mit folgenden Maßgaben anzuwenden:
 An die Stelle des Ausdrucks „monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz“ tritt der Ausdruck „Ruhe(Versorgungs)bezüge nach den §§ 5b bis 5g dieses Bundesgesetzes“.
