@@ -59,8 +59,9 @@ Der jeweilige Grenzbetrag ist um die, vom Arbeitgeber bzw. der Masse auf den Ein
 (6) Keinen Anspruch auf Insolvenz-Ausfallgeld haben:
 - 1. Arbeitnehmer, die in einem Dienstverhältnis zum Bund, zu einem Bundesland, zu einer Gemeinde, zu einem Gemeindeverband oder zu einem Arbeitgeber stehen, der entweder nach den allgemein anerkannten Regeln des Völkerrechtes oder gemäß völkerrechtlichen Verträgen oder auf Grund des Bundesgesetzes über die Einräumung von Privilegien und Immunitäten an internationale Organisationen, BGBl. Nr. 677/1977, Immunität genießt, aus diesem Dienstverhältnis;
 - 2. die Mitglieder des Organes einer juristischen Person, das zur gesetzlichen Vertretung der juristischen Person berufen ist;
-- 3. Gesellschafter, denen ein beherrschender Einfluß auf die Gesellschaft zusteht, auch wenn dieser Einfluß ausschließlich oder teilweise auf der treuhändigen Verfügung von Gesellschaftsanteilen Dritter beruht oder durch treuhändige Weitergabe von Gesellschaftsanteilen ausgeübt wird;
-- 4. Personen, die nach § 66a des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609, in der jeweils geltenden Fassung der Arbeitslosenversicherungspflicht unterliegen.
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 102/2005)
+- 4. Gesellschafter, denen ein beherrschender Einfluß auf die Gesellschaft zusteht, auch wenn dieser Einfluß ausschließlich oder teilweise auf der treuhändigen Verfügung von Gesellschaftsanteilen Dritter beruht oder durch treuhändige Weitergabe von Gesellschaftsanteilen ausgeübt wird;
+- 5. Personen, die nach § 66a des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609, in der jeweils geltenden Fassung der Arbeitslosenversicherungspflicht unterliegen.
 
 ## § 1a
 <!-- {"label":"§ 1a","id":"NOR12098251","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
