@@ -846,11 +846,6 @@ Artikel 105. (1) Der Landeshauptmann vertritt das Land. Er trägt in den Angeleg
 
 Artikel 106. Zur Leitung des inneren Dienstes des Amtes der Landesregierung wird ein rechtskundiger Verwaltungsbeamter als Landesamtsdirektor bestellt. Er ist auch in den Angelegenheiten der mittelbaren Bundesverwaltung das Hilfsorgan des Landeshauptmannes.
 
-## Art. 107
-<!-- {"label":"Art. 107","id":"NOR12007836","since":"1975-01-01"} -->
-
-Artikel 107. (Anm.: Aufgehoben durch Art. I Z 33 BVG, BGBl. Nr. 444/1974)
-
 ## Art. 108
 <!-- {"label":"Art. 108","id":"NOR12002783","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
 
