@@ -902,7 +902,7 @@ Strafbestimmungen
 (7) Für Schüler, die Ausbildungen in den gehobenen medizinisch-technischen Diensten nach dem Krankenpflegegesetz, BGBl. Nr. 102/1961, absolvieren, gelten hinsichtlich der Zuerkennung von Studienförderungsmaßnahmen die Bestimmungen für Studierende an medizinisch-technischen Akademien.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12126665","since":"1997-08-01","amended_by":"BGBl. I Nr. 98/1997"} -->
+<!-- {"label":"§ 75","id":"NOR12126663","since":"1997-08-15","amended_by":"BGBl. I Nr. 98/1997"} -->
 
 Übergangsbestimmungen
 § 75. (1) Für die Beurteilung der sozialen Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1994 gelten die §§ 9, 10 und 11 Abs. 1 in der bis zum 31. August 1994 geltenden Fassung weiterhin.
@@ -919,6 +919,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (11) Studierende an Fachhochschul-Studiengängen können im Studienjahr 1996/97 den Studienerfolg auch nach den Bestimmungen des § 22a in der bis zum 31. August 1996 geltenden Fassung nachweisen.
 (12) Für Studierende, die ein Doktoratsstudium spätestens im Wintersemester 1997/98 aufgenommen haben, ist § 15 Abs. 2 in der vor dem 1. August 1997 geltenden Fassung anzuwenden.
 (13) Für bis Ende September 1997 durchgeführte Ferialtätigkeiten ist § 8 Abs. 4 Z 4 in der bisher geltenden Fassung anzuwenden.
+(14) § 49 Abs. 4 ist auf Berufstätigkeiten anzuwenden, die ab dem 1. Oktober 1997 erfolgen.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12125541","since":"1994-09-01","amended_by":"BGBl. Nr. 619/1994"} -->
