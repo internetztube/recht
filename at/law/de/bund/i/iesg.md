@@ -13,7 +13,7 @@ language_status: "official"
 # Insolvenz-Entgeltsicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40069328","since":"1997-10-01","amended_by":"BGBl. I Nr. 102/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40067794","since":"2005-01-01","amended_by":"BGBl. I Nr. 102/2005"} -->
 
 **Voraussetzungen des Anspruches**
 § 1. (1) Anspruch auf Insolvenz-Ausfallgeld haben Arbeitnehmer, Heimarbeiter und ihre Hinterbliebenen sowie ihre Rechtsnachfolger von Todes wegen (Anspruchsberechtigte) für die nach Abs. 2 gesicherten Ansprüche, wenn über das Vermögen des Arbeitgebers (Auftraggebers) im Inland der Konkurs eröffnet wird, auch wenn das Arbeitsverhältnis (Auftragsverhältnis) beendet ist. Der Konkurseröffnung stehen gleich:
@@ -270,7 +270,7 @@ Insolvenz-Ausfallgeld-Fonds
 - 5. vor Erlassung von Richtlinien des Insolvenz-Ausfallgeld-Fonds über die Verrechnung von Stundungszinsen für auf diesen nach § 11 übergegangene Forderungen.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR12112732","since":"1997-10-01","amended_by":"BGBl. I Nr. 107/1997"} -->
+<!-- {"label":"§ 13a","id":"NOR40053766","since":"2005-01-01","amended_by":"BGBl. I Nr. 77/2004"} -->
 
 Dienstnehmer-Beitragsanteile zur gesetzlichen Sozialversicherung
 § 13a. (1) Der Anspruch des Arbeitnehmers auf Insolvenz-Ausfallgeld umfaßt auch die auf den Dienstnehmer entfallenden Beitragsanteile zur gesetzlichen Sozialversicherung.
@@ -282,7 +282,7 @@ Dienstnehmer-Beitragsanteile zur gesetzlichen Sozialversicherung
 - 4. die Abweisung eines Antrages auf Eröffnung eines Konkurses mangels hinreichenden Vermögens;
 - 5. die Ablehnung der Eröffnung des Konkurses gemäß § 68 KO;
 - 6. die Einstellung des Ausgleichsverfahrens gemäß § 69 Abs. 1 AO;
-- 7. der Beschluß gemäß § 72 Abs. 1 bzw. § 73 Abs. 1 AußStrG.
+- 7. der Beschluss gemäß § 153 Abs. 1 oder § 154 Abs. 1 AußStrG.
 (4) Wird ein Zwangsausgleich oder Ausgleich nicht erfüllt und werden von den Sozialversicherungsträgern noch aushaftende Dienstnehmerbeitragsanteile in einem nachfolgenden Konkursverfahren geltend gemacht, so hat die Verrechnung nach den Abs. 2 und 3 erst mit der Beendigung des Konkursverfahrens nach Abs. 3 Z 1 und bei der Abweisung des Antrages auf Eröffnung des Konkurses mangels hinreichenden Vermögens nach Abs. 3 Z 4 zu erfolgen. Erlischt die Geschäftsaufsicht durch Eröffnung des Ausgleichs- oder Konkursverfahrens, so hat die Verrechnung erst mit der Beendigung des Konkursverfahrens nach Abs. 3 Z 1 bzw. mit der Erfüllung des Ausgleiches gemäß Abs. 3 Z 2 zu erfolgen; der erste Satz ist sinngemäß anzuwenden.
 (5) Auf die Jahresabrechnung nach Abs. 3 hat der Fonds dem Sozialversicherungsträger monatlich Abschlagszahlungen im Ausmaß von je einem Zwölftel der Summe der Vorjahresabrechnungen zu gewähren.
 
