@@ -37,7 +37,7 @@ language_status: "official"
 § 6. Der Bundesminister für Finanzen ist ermächtigt, zu Ende des Jahres 1995 bestehende Rücklagen von Katastrophenfondsmitteln aufzulösen.
 
 ## Art. 66 § 3
-<!-- {"label":"Art. 66 § 3","id":"NOR12055014","since":"1996-01-01"} -->
+<!-- {"label":"Art. 66 § 3","id":"NOR12055558","since":"1996-12-31","amended_by":"BGBl. Nr. 746/1996"} -->
 
 **Verwendung der Fondsmittel**
 § 3. Die Mittel des Fonds gemäß § 2 sind wie folgt zu verwenden:
@@ -52,6 +52,7 @@ Anträge auf Gewährung der Fondsmittel sind vom Land beim Bundesministerium fü
   - b) zur Erhebung der Wassergüte gemäß Hydrographiegesetz, BGBl. Nr. 58/1979;
   - c) zur Finanzierung des Warn- und Alarmsystems in der Höhe von maximal 50 Millionen Schilling jährlich. Voraussetzung hiefür ist das Bestehen einer diesbezüglichen Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern;
   - d) zur Förderung der Hagelversicherungsprämien gemäß §§ 1 und 2 Hagelversicherungs-Förderungsgesetz, BGBl. Nr. 64/1955.
+  - e) im Jahr 1996 zur Finanzierung von Entschädigungen im Sinne der Bestimmungen des § 38a des Strahlenschutzgesetzes, BGBl. Nr. 227/1969.
 
 ## Art. 66 § 5
 <!-- {"label":"Art. 66 § 5","id":"NOR12055016","since":"1996-01-01"} -->
