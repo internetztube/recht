@@ -13,7 +13,7 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010396","since":"1988-12-22","amended_by":"LGBl. Nr. 67/1988"} -->
+<!-- {"label":"§ 1","id":"LBG40010397","since":"1991-10-11","amended_by":"LGBl. Nr. 88/1991"} -->
 
 A. Im Bezirk Neusiedl am See
 Bahnhöfe
@@ -37,11 +37,10 @@ Von der Neusiedler Landesstraße km. 36,727 bis zum Aufnahmsgebäude des Bahnhof
 - 11. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
 - 12. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
 - 13. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
-- 14. St. Andrä:
-Von der bei km. 11,925 der Frauenkirchner Landesstraße beginnenden Ortsstraße bis zum Bahnhofvorplatz, 120 Meter.
+- 14. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 88/1991)
 - 15. Wallern:
 Von der Frauenkirchner Landesstraße bei km. 17,768 bis zum Aufnahmsgebäude des Bahnhofes Wallern, 56 Meter.
-- 16. Pamhagen: Vom Glockenturm in der Gemeinde Pamhagen bis zum Magazinplatz des Bahnhofes Pamhagen, 905 Meter.
+- 16. (aufgelassen und außer Kraft gem. der Verordnung LGBl. Nr. 88/1991)
 B. Im Bezirk Eisenstadt
 Bahnhöfe
 - 1. (aufgelassen gem. der Verordnung LGBl. Nr. 32/1981 und außer Kraft mit 53/1982)
