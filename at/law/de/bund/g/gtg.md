@@ -453,18 +453,16 @@ vor Beginn der Arbeiten bei der Behörde unter Anschluss der in der Anlage 1 hie
 
 **Genehmigungsantrag**
 § 37. (1) Jede Freisetzung bedarf der Genehmigung durch die Behörde.
-(2) Der Betreiber hat die Genehmigung der Freisetzung unter Anschluß
-- 1. der zur Beurteilung der Sofort- und Spätfolgen des GVO oder der Kombination von GVO und deren Auswirkungen auf die Sicherheit (§ 1 Z 1) erforderlichen Informationen und
-- 2. einer Darstellung der bei der in Aussicht genommenen Anwendung des GVO oder der Kombination von GVO zu erwartenden Auswirkungen auf die Sicherheit (§ 1 Z 1) zu beantragen. Diese Informationen haben einschließlich einer Beschreibung der Methoden und bibliographischer Hinweise auf diese insbesondere folgendes zu enthalten:
-  - a) allgemeine Informationen über das Personal und dessen Ausbildung;
-  - b) Informationen über den GVO, insbesondere Bezeichnung und Eigenschaften der Spender- und Empfängerorganismen, des Vektors, des eingefügten oder veränderten NS-Abschnittes, Informationen über die Art und Methode der genetischen Modifikation des GVO sowie über Methoden zur Auffindung und Identifizierung des GVO;
-  - c) Informationen über die Bedingungen der Freisetzung und die für die Freisetzung maßgeblichen Eigenschaften der Umwelt, in die der GVO freigesetzt wird, insbesondere Beschreibung der Zielsetzung(en) und der geplanten Produkte, Zeitplan für die Freisetzung; Art, Beschaffenheit und Größe des Versuchsbereiches; Behandlung des Versuchsbereiches vor, während und nach der Freisetzung; Beschreibung der Ziel- und Nichtziel-Ökosysteme, die wahrscheinlich von der Freisetzung betroffen werden, Vergleich zwischen dem natürlichen Lebensraum des Empfängerorganismus und dem für die Freisetzung vorgesehenen Gebiet;
-  - d) Informationen über humanpathogene Merkmale des GVO;
-  - e) Informationen über die Wechselwirkungen zwischen dem GVO und der Umwelt, insbesondere von Eigenschaften, die das Überleben und die Vermehrung beeinflussen; Wechselwirkungen mit der Umwelt und Auswirkungen auf die Umwelt, Fähigkeiten zum Gentransfer;
-  - f) Informationen über Überwachung, Kontrollmaßnahmen, Notfallplan, Methoden der Versuchsbeendigung, Überwachungsverfahren, Dauer und Häufigkeit der Überwachung;
-Methoden und Verfahren zur Vermeidung oder Minimierung der Vermehrung des GVO außerhalb des vorgesehenen Versuchsbereiches und zur Abschirmung des durch die Ausbreitung betroffenen Gebietes; Beschreibung der geplanten Entsorgungsverfahren; Verfahren der allenfalls erforderlichen Dekontaminierung des betroffenen Versuchsbereiches;
-  - g) Zeitrahmen der Überwachung nach Versuchsende;
-  - h) Ort(e) der Freisetzung.
+(2) Der Betreiber hat die Genehmigung der Freisetzung zu beantragen und dem Antrag folgende Angaben anzuschließen:
+- 1. die zur Beurteilung der Sofort- und Spätfolgen des GVO oder der Kombination von GVO und deren Auswirkungen auf die Sicherheit (§ 1 Z 1) erforderlichen Informationen, soweit sie für die beantragte Freisetzung zutreffen. In jenen Fällen, in denen eine Angabe technisch nicht möglich oder nicht erforderlich erscheint, ist dies anzugeben und zu begründen. Diese Informationen haben einschließlich einer Beschreibung der Methoden und bibliographischer Hinweise auf diese insbesondere zu enthalten:
+  - a) Bezeichnung des Vorhabens sowie allgemeine Informationen über den Betreiber, das befasste Personal und dessen Ausbildung;
+  - b) Informationen über den oder die GVO und die gentechnischen Veränderungen;
+  - c) Informationen über die Bedingungen der Freisetzung und die für die Freisetzung maßgeblichen Eigenschaften der Umwelt, in die der GVO freigesetzt wird;
+  - d) Informationen über die Wechselwirkungen zwischen dem oder den GVO und der Umwelt, insbesondere über Umstände, die das Überleben und die Vermehrung beeinflussen; Auswirkungen auf die Umwelt,
+  - e) einen Überwachungsplan, Informationen über Kontrollmaßnahmen, Notfallplan und Beschreibung der geplanten Entsorgungsverfahren;
+  - f) Ort(e) der Freisetzung;
+  - g) eine Zusammenfassung dieser Informationen;
+- 2. die Sicherheitsbewertung, d.h. eine Darstellung und Bewertung der bei der vorgesehenen Freisetzung des oder der GVO oder der Kombination von GVO zu erwartenden Auswirkungen auf die Sicherheit (§ 1 Z 1). Bei der Sicherheitsbewertung sind Markergene in GVO, die Resistenzen gegen human- oder veterinärmedizinisch verwendete Antibiotika vermitteln und die schädliche Auswirkungen auf die Sicherheit (§ 1 Z 1) haben können, besonders zu berücksichtigen.
 (3) Im Antrag sind auch Daten oder Ergebnisse aus der Freisetzung der gleichen GVO oder GVO-Kombination mitzuteilen, die der Antragsteller früher innerhalb oder außerhalb Österreichs beantragt oder vorgenommen hat bzw. gegenwärtig beantragt oder vornimmt. Im Antrag sind auch die Fundstellen der literaturbekannten Ergebnisse von Freisetzungen diesbezüglich relevanter GVO anzuführen.
 (4) Der Antragsteller kann auch auf Daten oder Ergebnisse früherer Anträge durch andere Antragsteller Bezug nehmen, sofern diese hiezu ihre schriftliche Zustimmung erteilt haben.
 (5) Wird die Freisetzung in einer Weise geändert, die die Risken für die Sicherheit (§ 1 Z 1) erheblich verändern kann, oder werden dem Betreiber entweder während der Prüfung des Antrags durch die Behörde oder nach deren Genehmigung neue Informationen über solche Risken verfügbar, so ist der Antragsteller verpflichtet, unverzüglich
@@ -477,16 +475,19 @@ Methoden und Verfahren zur Vermeidung oder Minimierung der Vermehrung des GVO au
 <!-- {"label":"§ 38","id":"NOR40057797","since":"2004-12-01","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Verordnungsermächtigung**
-§ 38. Der Bundesminister Bundesminister für Gesundheit und Frauen hat, soweit dies unter Bedachtnahme auf die Zweckmäßigkeit, Raschheit und Einfachheit eines Verfahrens zur Prüfung eines Antrages gemäß § 37 Abs. 2 bis 4 und zur Beurteilung der Voraussetzungen gemäß § 40 Abs. 1 erforderlich ist, unter Bedachtnahme auf die Sicherheit (§ 1 Z 1) und auf den Stand von Wissenschaft und Technik und nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft (Anm.: richtig: Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft), dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur durch Verordnung nähere Bestimmungen über Inhalt, Umfang und Form des Antrages gemäß § 37 Abs. 2 bis 4 und der diesem anzuschließenden Unterlagen festzulegen. In der Verordnung kann auch angeordnet werden, daß diese Unterlagen unter Verwendung der von der Behörde zur Verfügung gestellten Programme auf elektronischen Datenträgern vorzulegen sind.
+§ 38. (1) Der Bundesminister für Gesundheit und Frauen hat, soweit dies unter Bedachtnahme auf die Zweckmäßigkeit, Raschheit und Einfachheit eines Verfahrens zur Prüfung eines Antrages gemäß § 37 Abs. 2 bis 4, auf die Erfordernisse des Informationstausches mit der Europäischen Kommission und zur Beurteilung der Voraussetzungen gemäß § 40 Abs. 1 erforderlich ist, unter Bedachtnahme auf die Sicherheit (§ 1 Z 1), auf den Stand von Wissenschaft und Technik und auf GVO Bezug nehmende Rechtsvorschriften der Gemeinschaft, insbesondere auf die Anhänge II und III der Richtlinie 2001/18/EG nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur durch Verordnung nähere Bestimmungen über
+- 1. Inhalt, Umfang und Form des Antrages gemäß § 37 Abs. 2 bis 4 und der diesem anzuschließenden Unterlagen und
+- 2. die bei der Erstellung dieser Antragsunterlagen anzuwendenden Grundsätze und Methoden
+festzulegen. In der Verordnung kann auch angeordnet werden, dass diese Unterlagen unter Verwendung der von der Behörde zur Verfügung gestellten Programme auf elektronischen Datenträgern vorzulegen sind.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40057799","since":"2004-12-01","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Behördliches Verfahren**
 § 39. (1) Die Behörde hat dem Antragsteller den Eingang und das Eingangsdatum des Antrages sowie der beigefügten Unterlagen unverzüglich durch Eingangsstempel oder sonst schriftlich zu bestätigen.
-(2) Die Behörde hat, soweit dies zur Beurteilung der Voraussetzungen gemäß § 40 Abs. 1 erforderlich ist, dem Antragsteller aufzuerlegen, weitere Informationen zur Verbesserung des Antrages zur Verfügung zu stellen.
+(2) Die Behörde hat, soweit dies zur Beurteilung der Voraussetzungen gemäß § 40 Abs. 1 erforderlich ist, dem Antragsteller unter Angabe einer Begründung aufzuerlegen, weitere Informationen zur Verbesserung des Antrages zur Verfügung zu stellen.
 (3) Die Behörde hat vor der Entscheidung über die Genehmigung einer Freisetzung, außer im Fall eines vereinfachten behördlichen Verfahrens gemäß § 42, ein Anhörungsverfahren gemäß § 43 durchzuführen und ein Gutachten des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission einzuholen.
-(4) Die Behörde hat der EFTA-Überwachungsbehörde und dem Ständigen Ausschuß der EFTA-Staaten eine Zusammenfassung des Antrages gemäß § 37 Abs. 2 binnen 30 Tagen nach seinem Eingang zu übermitteln.
+(4) Die Behörde hat der Europäischen Kommission eine Zusammenfassung des Antrages gemäß § 37 Abs. 2 lit. g binnen 30 Tagen nach dessen Eingang zu übermitteln.
 (5) Die Behörde hat
 - a) dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft den Eingang des Antrages (Abs. 1), den Inhalt einer Aufforderung gemäß Abs. 2 und der auf Grund dieser Aufforderung einlangenden weiteren Informationen unverzüglich mitzuteilen,
 - b) das Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zum Anhörungsverfahren (§ 43) zu laden und
@@ -529,7 +530,8 @@ Methoden und Verfahren zur Vermeidung oder Minimierung der Vermehrung des GVO au
 <!-- {"label":"§ 42","id":"NOR40057803","since":"2004-12-01","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Vereinfachtes behördliches Verfahren**
-§ 42. Der Bundesminister für Gesundheit und Frauen hat, wenn mit der Freisetzung bestimmter GVO genügend Erfahrungen gesammelt worden sind, unter Bedachtnahme auf Art. 6 Abs. 5 der im Anhang XX zum Abkommen über den Europäischen Wirtschaftsraum enthaltenen Richtlinie 90/220/EWG und nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft (Anm.: richtig: Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft), dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur die näheren Bestimmungen für die Durchführung vereinfachter behördlicher Verfahren für die Freisetzung von solchen GVO festzulegen, die im Hinblick auf ihre Sicherheit vergleichbar sind.
+§ 42. (1) Der Bundesminister für Gesundheit und Frauen wird ermächtigt, wenn mit der Freisetzung bestimmter GVO in bestimmten Ökosystemen genügend Erfahrungen gesammelt worden sind, unter Bedachtnahme auf den Stand von Wissenschaft und Technik und auf die Sicherheit (§ 1 Z 1) nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission einen Antrag gemäß Art. 7 der Richtlinie 2001/18/EG zu stellen und zur Umsetzung eines Beschlusses gemäß Art. 7 der Richtlinie 2001/18/EG durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur nähere Bestimmungen über die Durchführung vereinfachter behördlicher Verfahren für die Freisetzung von solchen GVO festzulegen, die im Hinblick auf ihre Sicherheit vergleichbar sind.
+(2) Der Bundesminister für Gesundheit und Frauen hat eine Verordnung gemäß Abs. 1 oder die Entscheidung, einen Beschluss gemäß Art. 7 der Richtlinie 2001/18/EG nicht anzuwenden, der Europäischen Kommission mitzuteilen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12142357","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
@@ -673,12 +675,11 @@ In diesen Fällen sind die §§ 55 bis 63 dieses Bundesgesetzes, ausgenommen § 
 <!-- {"label":"§ 56","id":"NOR40057814","since":"2004-12-01","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Verordnungsermächtigung**
-§ 56. Der Bundesminister für Gesundheit und Frauen kann nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur unter Bedachtnahme auf die Zweckmäßigkeit, Raschheit und Einfachheit des Antragsverfahrens durch Verordnung nähere Bestimmungen über Inhalt, Umfang und Form der Unterlagen gemäß § 55 Abs. 2 erlassen. Hiebei sind die nach dem Stand von Wissenschaft und Technik zu stellenden Anforderungen und Methoden
-- 1. für die Erfassung von Reinheit, Stabilität oder möglicher Toxizität des Erzeugnisses,
-- 2. zum Nachweis, zur Identifikation und Charakterisierung von GVO im Erzeugnis,
-- 3. für die Erfassung der Überlebensdauer und Überlebensbedingungen des im Erzeugnis enthaltenen GVO und
-- 4. für die Erfassung des Transfers oder des Austausches von genetischem Material
-festzulegen. In der Verordnung kann auch angeordnet werden, daß diese Unterlagen unter Verwendung der von der Behörde zur Verfügung gestellten Programme auf elektronischen Datenträgern vorzulegen sind.
+§ 56. (1) Der Bundesminister für Gesundheit und Frauen hat, soweit dies im Hinblick auf die Zweckmäßigkeit, Raschheit und Einfachheit des Antragsverfahrens und zur Beurteilung der Sicherheit (§ 1 Z 1) erforderlich ist, nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission und im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur unter Bedachtnahme auf den Stand von Wissenschaft und Technik und auf GVO Bezug nehmende Rechtsvorschriften der Gemeinschaft, insbesondere der Anhänge II, III und IV zur Richtlinie 2001/18/EG, durch Verordnung nähere Bestimmungen über
+- 1. Inhalt, Umfang und Form der Unterlagen gemäß § 55 Abs. 2 und
+- 2. die bei der Erstellung dieser Unterlagen anzuwendenden Grundsätze und Methoden
+festzulegen. In der Verordnung kann auch angeordnet werden, dass diese Unterlagen unter Verwendung der von der Behörde zur Verfügung gestellten Programme auf elektronischen Datenträgern vorzulegen sind.“
+(2) Durch Verordnung gemäß Abs. 1 erster Halbsatz können unter Bedachtnahme auf einen Beschluss gemäß Art. 16 der Richtlinie 2001/18/EG, für bestimmte Arten von Erzeugnissen in Abweichung der Anforderungen gemäß § 55 Abs. 2 nähere Bestimmungen über die Kriterien und die Antragsunterlagen für das In-Verkehr-Bringen dieser Erzeugnisse festgelegt werden, wenn mit der Freisetzung und dem In-Verkehr-Bringen vergleichbarer GVO genügend Erfahrungen vorliegen und dadurch nachteilige Auswirkungen auf die Sicherheit (§ 1 Z 1) nicht zu erwarten sind. Bei Vorliegen dieser Voraussetzungen ist der Bundesminister für Gesundheit und Frauen auch ermächtigt, einen entsprechenden Antrag gemäß Art. 16 der Richtlinie 2001/18/EG zu stellen.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12137700","since":"1995-01-01"} -->
@@ -787,16 +788,13 @@ festzulegen. In der Verordnung kann auch angeordnet werden, daß diese Unterlage
 <!-- {"label":"§ 62","id":"NOR40057825","since":"2004-12-01","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Verpackung und Kennzeichnung**
-§ 62. (1) Erzeugnisse gemäß § 54 Abs. 1 dürfen nur in den Verkehr gebracht werden, wenn ihre Verpackung und Kennzeichnung der im Antrag (§ 55 Abs. 2) vorgesehenen Verpackung und Kennzeichnung unter Berücksichtigung allfälliger behördlicher Anordnungen gemäß § 58 Abs. 5 und 6 entsprechen.
-(2) Erzeugnisse gemäß § 54 Abs. 1 dürfen nur in Verkehr gebracht werden, wenn die dafür vorzusehende Kennzeichnung
-- 1. die Bezeichnung des Erzeugnisses und der darin enthaltenen GVO
-- 2. den Namen und die Anschrift des Herstellers des Erzeugnisses oder des Importeurs, sofern das Erzeugnis aus einem Staat eingeführt wird, der nicht Mitglied des EWR ist,
-- 3. Angaben über die durch die gentechnische Veränderung erwirkten besonderen Eigenschaften des Erzeugnisses,
-- 4. genaue Einsatzbedingungen, gegebenenfalls einschließlich der Umweltgegebenheiten oder des geographischen Bereichs der EWR-Staaten, für den sich das Erzeugnis eignet,
-- 5. Angaben über die im Falle einer unbeabsichtigten Verbreitung oder eines Mißbrauchs zu ergreifenden Maßnahmen und
-- 6. spezifische Anleitungen oder Empfehlungen betreffend Lagerung und Handhabung enthält.
-(3) Wenn auf Grund anderer Rechtsvorschriften für bestimmte Arten von Erzeugnissen gemäß § 54 Abs. 1 vergleichbare Kennzeichnungsvorschriften bestehen, hat der Bundesminister für Gesundheit und Frauen im Einvernehmen mit dem zur Vollziehung des diese andere Kennzeichnungsvorschrift enthaltenden Bundesgesetzes berufenen Bundesminister durch Verordnung zu bestimmen, daß auf diese Arten von Erzeugnissen die Kennzeichnungsvorschriften der Abs. 1 und 2 keine Anwendung finden.
-(4) Der Bundesminister für Gesundheit und Frauen hat - soweit dies im Interesse der Sicherheit (§ 1 Z 1) oder zur Information der Anwender oder Verwender erforderlich ist - unter Bedachtnahme auf einschlägige Richtlinien der EG oder sonstiger internationaler Richtlinien im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Wirtschaft und Arbeit durch Verordnung zu bestimmen, daß Sachen, die aus Teilen von GVO bestehen oder solche enthalten, ausgenommen solche, die aus GVO oder deren Teilen oder deren Kulturüberständen isoliert wurden, gewerbsmäßig an Dritte nur mit einem oder mehreren in der Verordnung anzuführenden Kennzeichnungselementen gemäß Abs. 2 abgegeben werden dürfen.
+§ 62. (1) Erzeugnisse gemäß § 54 dürfen nur in Verkehr gebracht werden, wenn ihre Kennzeichnung und Verpackung den in der Genehmigung hiefür festgesetzten Auflagen entspricht. Die Kennzeichnung hat jedenfalls zu enthalten:
+- 1. die Handelsbezeichnung des Erzeugnisses,
+- 2. den ausdrücklichen Hinweis, dass das Erzeugnis gentechnisch veränderte Organismen enthält (§ 58a Abs. 1 Z 6),
+- 3. die genaue Bezeichnung des oder der GVO einschließlich des oder der für den betreffenden GVO vorgesehenen Identifizierungscodes,
+- 4. Namen und Anschrift der für das In-Verkehr-Bringen in der Gemeinschaft verantwortlichen Person (Hersteller, Importeur oder Vertreiber) und
+- 5. den Hinweis auf die Eintragung des Erzeugnisses bzw. des oder der darin enthaltenen GVO im dafür vorgesehenen Register der Europäischen Kommission gemäß Art. 31 Abs. 2 der Richtlinie 2001/18/EG samt einer Information über die Möglichkeit des Zuganges zu diesem Register.
+(2) Der Bundesminister für Gesundheit und Frauen hat, soweit dies im Hinblick auf die sichere Verwendung von Erzeugnissen gemäß § 54 Abs. 1 oder daraus hergestellten Erzeugnissen oder zur Vermeidung der Irreführung von Verwendern und Konsumenten erforderlich ist, unter Bedachtnahme auf Anhang IV der Richtlinie 2001/18/EG oder sonstige auf GVO Bezug nehmende Kennzeichnungsvorschriften der Gemeinschaft durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Wirtschaft und Arbeit nähere Kennzeichnungsvorschriften für Erzeugnisse gemäß § 54 oder daraus hergestellte Erzeugnisse festzulegen.
 
 ## § 62a
 <!-- {"label":"§ 62a","id":"NOR40057826","since":"2004-12-01","amended_by":"BGBl. I Nr. 126/2004"} -->
@@ -1088,13 +1086,12 @@ verursacht worden ist.
 
 Zusammensetzung der Gentechnikkommission
 § 81. (1) Der Kommission haben anzugehören:
-  - 1. a) Zwei Vertreter des Bundeskanzleramtes, davon eine Expertin für Frauenangelegenheiten,
-  - b) ein Vertreter des Bundesministeriums für Arbeit, Gesundheit und Soziales,
-  - c) ein Vertreter des Bundesministeriums für Land- und Forstwirtschaft,
-  - d) ein Vertreter des Bundesministeriums für Umwelt, Jugend und Familie,
-  - e) ein Vertreter des Bundesministeriums für wirtschaftliche Angelegenheiten,
-  - f) ein Vertreter des Bundesministeriums für Wissenschaft und Verkehr,
-das Vorschlagsrecht haben die entsendenden Bundesminister;
+- 1. Der Kommission haben anzugehören:
+  - a) zwei Vertreter des Bundesministeriums für Gesundheit und Frauen, davon eine Expertin für Frauenangelegenheiten,
+  - b) zwei Vertreter des Bundesministeriums für Wirtschaft und Arbeit, davon ein Experte für den Bereich Arbeitnehmerschutz,
+  - c) zwei Vertreter des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, davon je einer aus den Bereichen Landwirtschaft und Umwelt,
+  - d) ein Vertreter des Bundesministeriums für Bildung, Wissenschaft und Kultur -
+das Vorschlagsrecht haben die entsendenden Bundesminister.
   - 2. a) ein Vertreter der Bundesarbeitskammer,
   - b) ein Vertreter des Österreichischen Gewerkschaftsbundes,
   - c) ein Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs,
@@ -1368,8 +1365,8 @@ Nachschau zu halten und dabei zum Zweck der Überprüfung der Einhaltung der Bes
 
 **Gentechnikregister**
 § 101c. (1) Erzeugnisse gemäß § 54 Abs. 1 sind unverzüglich nach der Genehmigung ihres Inverkehrbringens unter einer fortlaufenden Nummer (Gentechnikregister-Nummer) in das beim Bundesminister für Gesundheit und Frauen geführte Register (Gentechnikregister) einzutragen.
-(2) In das Gentechnikregister sind der Zeitpunkt der Genehmigung des Inverkehrbringens und Angaben gemäß § 62 Abs. 2 einzutragen.
-(3) Jedermann kann in das Gentechnikregister während der Amtsstunden Einsicht nehmen, an Ort und Stelle Abschriften selbst anfertigen oder nach Maßgabe der vorhandenen technischen Möglichkeiten auf seine Kosten Kopien anfertigen lassen.
+(2) In das Gentechnikregister sind das Datum und der Umfang der Genehmigung des In-Verkehr-Bringens, die Angaben gemäß § 62 Abs. 1 und nach Maßgabe einer Verordnung gemäß § 101e Abs. 3 die Orte von genehmigten Freisetzungen sowie Daten über die Orte des Anbaus von in Verkehr gebrachten und zugelassenen gentechnisch veränderten Kulturpflanzen einzutragen.
+(3) Jedermann kann in das Gentechnikregister während der Amtsstunden Einsicht nehmen, an Ort und Stelle Abschriften selbst anfertigen oder nach Maßgabe der vorhandenen technischen Möglichkeiten auf seine Kosten Kopien anfertigen lassen. Das Gentechnikregister ist der Öffentlichkeit im Wege des Internets zugänglich zu machen.
 (4) Die Ermittlung und Verarbeitung von Daten zum Zweck der automationsunterstützten Führung des Gentechnikregisters ist zulässig.
 
 ## § 101d
