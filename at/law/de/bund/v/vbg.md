@@ -199,11 +199,11 @@ Nebenbeschäftigung
 § 8. Der Vertragsbedienstete hat jede erwerbsmäßige Nebenbeschäftigung, die voraussichtlich die Dauer von vier Wochen überschreitet, seiner vorgesetzten Dienststelle zu melden.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR12098320","since":"1978-07-29","amended_by":"BGBl. Nr. 346/1978"} -->
+<!-- {"label":"§ 8a","id":"NOR12110525","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Bezüge
-§ 8a. (1) Dem Vertragsbediensteten gebühren das Monatsentgelt und allfällige Zulagen (Dienstzulagen, Verwaltungsdienstzulage, Erzieherzulage, Ergänzungszulagen, Omnibuslenkerzulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Heeresdienstzulage, Haushaltszulage, Teuerungszulagen). Soweit in diesem Bundesgesetz Ansprüche nach dem Monatsentgelt zu bemessen sind, sind Dienstzulagen, die Verwaltungsdienstzulage, die Erzieherzulage, die Omnibuslenkerzulage, die Pflegedienstzulage, die Pflegedienst-Chargenzulage, die Heeresdienstzulage und Ergänzungszulagen dem Monatsentgelt zuzuzählen.
-(2) Außer dem Monatsentgelt gebührt dem Vertragsbediensteten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsentgeltes und der Haushaltszulage, die ihm für den Monat der Auszahlung zustehen. Steht ein Vertragsbediensteter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsentgeltes und der vollen Haushaltszulage, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt beim Ausscheiden aus dem Dienstverhältnis jedenfalls der Monat des Ausscheidens.
+§ 8a. (1) Dem Vertragsbediensteten gebühren das Monatsentgelt und allfällige Zulagen (Dienstzulagen, Verwaltungsdienstzulage, Erzieherzulage, Ergänzungszulagen, Omnibuslenkerzulage, Pflegedienstzulage, Pflegedienst-Chargenzulage, Heeresdienstzulage, Kinderzulage, Teuerungszulagen). Soweit in diesem Bundesgesetz Ansprüche nach dem Monatsentgelt zu bemessen sind, sind Dienstzulagen, die Verwaltungsdienstzulage, die Erzieherzulage, die Omnibuslenkerzulage, die Pflegedienstzulage, die Pflegedienst-Chargenzulage, die Heeresdienstzulage und Ergänzungszulagen dem Monatsentgelt zuzuzählen.
+(2) Außer dem Monatsentgelt gebührt dem Vertragsbediensteten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsentgeltes und der Kinderzulage, die ihm für den Monat der Auszahlung zustehen. Steht ein Vertragsbediensteter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsentgeltes und der vollen Kinderzulage, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt beim Ausscheiden aus dem Dienstverhältnis jedenfalls der Monat des Ausscheidens.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12096522","since":"1973-07-07"} -->
@@ -353,29 +353,29 @@ Hochschulstudium
 (8) Ist das jeweilige Monatsentgelt in der neuen Entlohnungsgruppe niedriger als das Monatsentgelt, das dem Vertragsbediensteten jeweils in seiner bisherigen Entlohnungsgruppe zukommen würde, so gebührt dem Vertragsbediensteten eine Ergänzungszulage auf dieses Monatsentgelt. Ist jedoch das Monatsentgelt, das der Vertragsbedienstete bei einer Überstellung in ein anderes Entlohnungsschema oder in eine niedrigere Entlohnungsgruppe erhält, niedriger als das bisherige Monatsentgelt, so gebührt dem Vertragsbediensteten abweichend vom ersten Satz eine nach Maßgabe des Erreichens eines höheren Monatsentgeltes einzuziehende Ergänzungszulage auf das bisherige Monatsentgelt. Dienstzulagen sind, soweit sie nur für die Dauer einer bestimmten Verwendung gebühren, bei der Ermittlung der Ergänzungszulage dem jeweiligen Monatsentgelt nicht zuzurechnen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12092802","since":"1948-07-01"} -->
+<!-- {"label":"§ 16","id":"NOR12110539","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
-Haushaltszulage
-§ 16. Die Vertragsbediensteten beziehen Haushaltszulagen, soweit ihnen nicht auf Grund eines öffentlich-rechtlichen Dienstverhältnisses gleichartige Zulagen gebühren. Der Anspruch auf die Zulagen sowie Ausmaß, Anfall und Einstellung der Zulagen richten sich, sofern sich aus § 17 nicht etwas anderes ergibt, nach den für die Bundesbeamten geltenden Vorschriften.
+**Kinderzulage**
+§ 16. Die Vertragsbediensteten beziehen Kinderzulagen, soweit ihnen nicht auf Grund eines öffentlich-rechtlichen Dienstverhältnisses gleichartige Zulagen gebühren. Der Anspruch auf die Zulagen sowie Ausmaß, Anfall und Einstellung der Zulagen richten sich, sofern sich aus § 17 nicht etwas anderes ergibt, nach den für die Bundesbeamten geltenden Vorschriften.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12095092","since":"1965-06-01","amended_by":"BGBl. Nr. 126/1965"} -->
+<!-- {"label":"§ 17","id":"NOR12110526","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Anfall und Einstellung des Entgeltes
 § 17. (1) Der Anspruch auf das Monatsentgelt beginnt mit dem Tag des Dienstantrittes.
 (2) Bei Änderungen des Monatsentgeltes ist, wenn nicht etwas anderes festgelegt wird oder sich aus den Bestimmungen dieses Bundesgesetzes ergibt, der Tag des Wirksamwerdens der bezüglichen Maßnahme bestimmend.
 (3) Der Anspruch auf das Monatsentgelt endet mit der Beendigung des Dienstverhältnisses. Wenn jedoch den Dienstgeber ein Verschulden an dem vorzeitigen Austritt des Vertragsbediensteten trifft, so behält dieser seine vertragsmäßigen Ansprüche auf das Monatsentgelt für den Zeitraum, der bis zur Beendigung des Dienstverhältnisses durch Ablauf der bestimmten Vertragszeit oder durch ordnungsmäßige Kündigung durch den Dienstgeber hätte verstreichen müssen, unter Einrechnung dessen, was er infolge Unterbleibens der Dienstleistung erspart oder durch anderweitige Verwendung erworben oder zu erwerben absichtlich versäumt hat. Für die ersten drei Monate dieses Zeitraumes hat die Einrechnung zu unterbleiben.
 (4) Gebührt das Monatsentgelt nur für einen Teil des Monates oder ändert sich im Laufe des Monates die Höhe des Monatsentgeltes, so entfällt auf jeden Kalendertag ein Dreißigstel des entsprechenden Monatsentgeltes.
-(5) Die Bestimmungen der Abs. 1 bis 4 sind auf die Haushaltszulage sinngemäß anzuwenden.
+(5) Die Bestimmungen der Abs. 1 bis 4 sind auf die Kinderzulage sinngemäß anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12097670","since":"1976-01-01","amended_by":"BGBl. Nr. 397/1975"} -->
+<!-- {"label":"§ 18","id":"NOR12110527","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Auszahlung
-§ 18. (1) Das Monatsentgelt und die Haushaltszulage sind für den Kalendermonat zu berechnen und am 15. jedes Monates oder, wenn dieser Tag kein Arbeitstag ist, am vorhergehenden Arbeitstag für den laufenden Kalendermonat, spätestens aber am Ende des Dienstverhältnisses auszuzahlen; eine vorzeitige Auszahlung ist zulässig, wenn sie aus organisatorischen Gründen, die mit der Durchführung der Auszahlung im Zusammenhang stehen, notwendig ist und überdies das Bundesministerium für Finanzen zugestimmt hat.
+§ 18. (1) Das Monatsentgelt und die Kinderzulage sind für den Kalendermonat zu berechnen und am 15. jedes Monates oder, wenn dieser Tag kein Arbeitstag ist, am vorhergehenden Arbeitstag für den laufenden Kalendermonat, spätestens aber am Ende des Dienstverhältnisses auszuzahlen; eine vorzeitige Auszahlung ist zulässig, wenn sie aus organisatorischen Gründen, die mit der Durchführung der Auszahlung im Zusammenhang stehen, notwendig ist und überdies das Bundesministerium für Finanzen zugestimmt hat.
 (2) Die für das erste Kalendervierteljahr gebührende Sonderzahlung ist am 15. März, die für das zweite Kalendervierteljahr gebührende Sonderzahlung am 15. Juni, die für das dritte Kalendervierteljahr gebührende Sonderzahlung am 15. September und die für das vierte Kalendervierteljahr gebührende Sonderzahlung am 15. November auszuzahlen. Sind diese Tage keine Arbeitstage, so ist die Sonderzahlung am vorhergehenden Arbeitstag auszuzahlen. Scheidet ein Vertragsbediensteter vor Ablauf eines Kalendervierteljahres aus dem Dienstverhältnis aus, so ist die Sonderzahlung binnen einem Monat nach Beendigung des Dienstverhältnisses auszuzahlen.
 (3) Ist der sich nach Durchführung der der auszahlenden Stelle obliegenden Abzüge ergebende Betrag nicht durch 10 Groschen teilbar, so sind Restbeträge bis einschließlich fünf Groschen zu vernachlässigen und Restbeträge von mehr als fünf Groschen als volle 10 Groschen auszuzahlen.
-(4) Der Vertragsbedienstete ist verpflichtet, für die Möglichkeit vorzusorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Die Überweisung hat so zu erfolgen, daß das Monatsentgelt, die Haushaltszulage und die Sonderzahlung spätestens an den in den Abs. 1 und 2 angeführten Auszahlungstagen zur Verfügung stehen. Die im ersten Satz angeführte Verpflichtung gilt nicht für Vertragsbedienstete, die für den vorübergehenden Bedarf aufgenommen werden.
+(4) Der Vertragsbedienstete ist verpflichtet, für die Möglichkeit vorzusorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Die Überweisung hat so zu erfolgen, daß das Monatsentgelt, die Kinderzulage und die Sonderzahlung spätestens an den in den Abs. 1 und 2 angeführten Auszahlungstagen zur Verfügung stehen. Die im ersten Satz angeführte Verpflichtung gilt nicht für Vertragsbedienstete, die für den vorübergehenden Bedarf aufgenommen werden.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12096242","since":"1969-03-01","amended_by":"BGBl. Nr. 281/1971"} -->
@@ -395,16 +395,16 @@ Dienstzeit
 § 20. Für die Dienstzeit des Vertragsbediensteten gelten die §§ 48 bis 50 des Beamten-Dienstrechtsgesetzes 1979 sinngemäß.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12095093","since":"1965-06-01","amended_by":"BGBl. Nr. 126/1965"} -->
+<!-- {"label":"§ 21","id":"NOR12110528","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Entlohnung der nicht vollbeschäftigten Vertragsbediensteten
-§ 21. Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil des Monatsentgeltes und der Haushaltszulage.
+§ 21. Nicht vollbeschäftigte Vertragsbedienstete erhalten den ihrer Arbeitszeit entsprechenden Teil des Monatsentgeltes und der Kinderzulage.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12110104","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 22","id":"NOR12110529","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Nebengebühren und Zulagen
-§ 22. (1) Für die Nebengebühren gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes (und der Haushaltszulage) zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht.
+§ 22. (1) Für die Nebengebühren gelten die einschlägigen Bestimmungen für die Bundesbeamten sinngemäß. Die Jubiläumszuwendung für den teilbeschäftigten Vertragsbediensteten ist jedoch nach jenem Teil des seiner Einstufung entsprechenden Monatsentgeltes (und der Kinderzulage) zu bemessen, der seinem durchschnittlichen Beschäftigungsausmaß in seinem bisherigen Dienstverhältnis entspricht.
 (2) Den Vertragsbediensteten des Entlohnungsschemas I und des
 Entlohnungsschemas II gebührt eine Verwaltungsdienstzulage. Sie
 beträgt
@@ -432,16 +432,16 @@ Sachleistungen
 § 23. Für die Gewährung von Sachleistungen gelten die einschlägigen gesetzlichen Bestimmungen für die Bundesbeamten sinngemäß.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12100165","since":"1984-01-01","amended_by":"BGBl. Nr. 657/1983"} -->
+<!-- {"label":"§ 24","id":"NOR12110530","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Ansprüche bei Dienstverhinderung
-§ 24. (1) Ist der Vertragsbedienstete nach Antritt des Dienstes durch Unfall oder frühestens 14 Tage nach Dienstantritt durch Krankheit an der Dienstleistung verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er den Anspruch auf das Monatsentgelt und die Haushaltszulage bis zur Dauer von 42 Kalendertagen, wenn aber das Dienstverhältnis fünf Jahre gedauert hat, bis zur Dauer von 91 Kalendertagen, und wenn es 10 Jahre gedauert hat, bis zur Dauer von 182 Kalendertagen.
-(2) Wenn die Dienstverhinderung die Folge einer Gesundheitsschädigung ist, für die der Vertragsbedienstete eine Rente nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, oder dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, bezieht, verlängern sich die Zeiträume, während derer der Anspruch auf das Monatsentgelt und die Haushaltszulage fortbesteht, wenn die Minderung der Erwerbsfähigkeit mindestens 50 vH beträgt, derart, daß das Ausmaß der auf solche Schädigungen zurückzuführenden Dienstverhinderungen nur zu zwei Dritteln auf die im Abs. 1 angeführten Zeiträume angerechnet wird, wenn jedoch die Minderung der Erwerbsfähigkeit mindestens 70 vH beträgt, derart, daß das Ausmaß der auf solche Schädigungen zurückzuführenden Dienstverhinderungen nur zur Hälfte auf die im Abs. 1 angeführten Zeiträume angerechnet wird.
-(3) Dauert die Dienstverhinderung über die in den Abs. 1 und 2 bestimmten Zeiträume hinaus an, so gebührt den Vertragsbediensteten für die gleichen Zeiträume die Hälfte des Monatsentgeltes und der Haushaltszulage.
+§ 24. (1) Ist der Vertragsbedienstete nach Antritt des Dienstes durch Unfall oder frühestens 14 Tage nach Dienstantritt durch Krankheit an der Dienstleistung verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er den Anspruch auf das Monatsentgelt und die Kinderzulage bis zur Dauer von 42 Kalendertagen, wenn aber das Dienstverhältnis fünf Jahre gedauert hat, bis zur Dauer von 91 Kalendertagen, und wenn es 10 Jahre gedauert hat, bis zur Dauer von 182 Kalendertagen.
+(2) Wenn die Dienstverhinderung die Folge einer Gesundheitsschädigung ist, für die der Vertragsbedienstete eine Rente nach dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152, oder dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, bezieht, verlängern sich die Zeiträume, während derer der Anspruch auf das Monatsentgelt und die Kinderzulage fortbesteht, wenn die Minderung der Erwerbsfähigkeit mindestens 50 vH beträgt, derart, daß das Ausmaß der auf solche Schädigungen zurückzuführenden Dienstverhinderungen nur zu zwei Dritteln auf die im Abs. 1 angeführten Zeiträume angerechnet wird, wenn jedoch die Minderung der Erwerbsfähigkeit mindestens 70 vH beträgt, derart, daß das Ausmaß der auf solche Schädigungen zurückzuführenden Dienstverhinderungen nur zur Hälfte auf die im Abs. 1 angeführten Zeiträume angerechnet wird.
+(3) Dauert die Dienstverhinderung über die in den Abs. 1 und 2 bestimmten Zeiträume hinaus an, so gebührt den Vertragsbediensteten für die gleichen Zeiträume die Hälfte des Monatsentgeltes und der Kinderzulage.
 (4) Die in den Abs. 1 bis 3 vorgesehenen Ansprüche enden, wenn nicht nach Abs. 6 etwas anderes bestimmt wird, jedenfalls mit dem Ende des Dienstverhältnisses.
 (5) Tritt innerhalb von sechs Monaten nach Wiederantritt des Dienstes abermals eine Dienstverhinderung durch Krankheit oder infolge desselben Unfalles ein, so gilt sie als Fortsetzung der früheren Dienstverhinderung.
 (6) Bei einer Dienstverhinderung infolge eines Unfalles im Dienst, die der Vertragsbedienstete nicht selbst vorsätzlich oder grob fahrlässig herbeigeführt hat, können die Leistungen des Dienstgebers gemäß Abs. 1 und 3 über die in den Abs. 1 bis 3 angegebenen Zeiträume, selbst über das Ende des Dienstverhältnisses hinaus, ganz oder zum Teil gewährt werden.
-(7) Wird der Vertragsbedienstete nach wenigstens einmonatiger Dienstleistung durch andere wichtige, seine Person betreffende Gründe ohne sein Verschulden an der Dienstleistung verhindert, so gebühren ihm das Monatsentgelt und die Haushaltszulage für die ersten 15 Kalendertage in voller Höhe, für weitere 15 Kalendertage in halber Höhe.
+(7) Wird der Vertragsbedienstete nach wenigstens einmonatiger Dienstleistung durch andere wichtige, seine Person betreffende Gründe ohne sein Verschulden an der Dienstleistung verhindert, so gebühren ihm das Monatsentgelt und die Kinderzulage für die ersten 15 Kalendertage in voller Höhe, für weitere 15 Kalendertage in halber Höhe.
 (8) Weiblichen Vertragsbediensteten gebühren für die Zeit, während der sie nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, nicht beschäftigt werden dürfen, keine Bezüge, wenn die laufenden Barleistungen des Sozialversicherungsträgers für diese Zeit die Höhe der vollen Bezüge erreichen; ist dies nicht der Fall, so gebührt ihnen eine Ergänzung auf die vollen Bezüge. Die Zeit, für die nach den angeführten Bestimmungen ein Beschäftigungsverbot besteht, gilt nicht als Dienstverhinderung im Sinne des Abs. 1.
 (9) Haben Dienstverhinderungen wegen Unfall oder Krankheit oder aus den Gründen des Abs. 7 ein Jahr gedauert, so endet das Dienstverhältnis mit Ablauf dieser Frist, es sei denn, daß vorher seine Fortsetzung vereinbart wurde. Bei der Berechnung der einjährigen Frist gilt eine Dienstverhinderung, die innerhalb von sechs Monaten nach Wiederantritt des Dienstes eintritt, als Fortsetzung der früheren Dienstverhinderung.
 (10) Dienstzeiten in Dienstverhältnissen zu einer Gebietskörperschaft sind, wenn zwischen Beendigung eines solchen Dienstverhältnisses und der Aufnahme jeweils nicht mehr als sechs Wochen verstrichen sind und das jeweilige Dienstverhältnis durch Kündigung seitens des Dienstgebers oder durch Zeitablauf aufgelöst wurde, der Dauer des Dienstverhältnisses im Sinne der Abs. 1 und 7 zuzurechnen.
@@ -467,7 +467,7 @@ Vorschuß und Geldaushilfe
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40019814","since":"1995-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40019815","since":"1995-05-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 § 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 und 8 - dem Tag der Anstellung vorangesetzt werden:
 - a) die im Abs. 2 angeführten Zeiten zur Gänze;
@@ -627,11 +627,11 @@ Verhinderung des Urlaubsantrittes
 (2) Konnte ein Vertragsbediensteter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Vertragsbedienstete aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschriften 1955 zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 29d Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Vertragsbediensteten nicht zumutbar ist.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR12108371","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 28a","id":"NOR12110531","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Entschädigung für den Erholungsurlaub
 § 28a. (1) Der Vertragsbedienstete hat Anspruch auf eine Entschädigung, wenn das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Erholungsurlaubes endet (Urlaubsentschädigung).
-(2) Die Urlaubsentschädigung gebührt in der Höhe jenes Teiles des Monatsentgeltes und der Haushaltszulage, der dem Vertragsbediensteten während des Erholungsurlaubes zugekommen wäre, wenn er diesen in dem Kalenderjahr verbraucht hätte, in dem der Urlaubsanspruch entstanden ist.
+(2) Die Urlaubsentschädigung gebührt in der Höhe jenes Teiles des Monatsentgeltes und der Kinderzulage, der dem Vertragsbediensteten während des Erholungsurlaubes zugekommen wäre, wenn er diesen in dem Kalenderjahr verbraucht hätte, in dem der Urlaubsanspruch entstanden ist.
 (3) Endet das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Erholungsurlaubes während einer Teilzeitbeschäftigung gemäß § 15c MSchG oder § 8 EKUG durch
 - 1. Entlassung ohne Verschulden des Vertragsbediensteten,
 - 2. begründeten vorzeitigen Austritt des Vertragsbediensteten,
@@ -646,11 +646,11 @@ so ist der Berechnung der Urlaubsentschädigung jenes Beschäftigungsausmaß zug
 (5) Ein Anspruch auf Urlaubsentschädigung besteht ferner nicht, wenn das Dienstverhältnis noch nicht ein Jahr gedauert hat und durch Kündigung durch den Vertragsbediensteten endet.
 
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR12098094","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
+<!-- {"label":"§ 28b","id":"NOR12110532","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Abfindung für den Erholungsurlaub
 § 28b. (1) Der Vertragsbedienstete hat Anspruch auf eine Abfindung, wenn das Dienstverhältnis vor Verbrauch des Erholungsurlaubes endet und kein Anspruch auf Urlaubsentschädigung besteht (Urlaubsabfindung).
-(2) Die Urlaubsabfindung beträgt für jede Woche des Dienstverhältnisses seit Beginn des Kalenderjahres, in dem ein Erholungsurlaub nicht verbraucht wurde, ein Zweiundfünfzigstel des Teiles des Monatsentgeltes und der Haushaltszulage, der dem Vertragsbediensteten während des Erholungsurlaubes zugekommen wäre.
+(2) Die Urlaubsabfindung beträgt für jede Woche des Dienstverhältnisses seit Beginn des Kalenderjahres, in dem ein Erholungsurlaub nicht verbraucht wurde, ein Zweiundfünfzigstel des Teiles des Monatsentgeltes und der Kinderzulage, der dem Vertragsbediensteten während des Erholungsurlaubes zugekommen wäre.
 (3) Wird der Vertragsbedienstete in ein öffentlich-rechtliches Dienstverhältnis zum Bund übernommen, so besteht kein Anspruch auf Urlaubsabfindung.
 
 ## § 28c
@@ -661,13 +661,13 @@ und auf Urlaubsabfindung
 § 28c. Der Vertragsbedienstete verliert den Anspruch auf Erholungsurlaub und auf Urlaubsabfindung, wenn er ohne wichtigen Grund vorzeitig austritt. Er verliert den Anspruch auf Erholungsurlaub, wenn er aus seinem Verschulden entlassen wird; der Anspruch auf Urlaubsabfindung bleibt ihm in diesem Fall gewahrt.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12098134","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
+<!-- {"label":"§ 29","id":"NOR12110533","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Heimaturlaub
 § 29. (1) Der Vertragsbedienstete, der bei einer Dienststelle des Bundes außerhalb Europas verwendet wird oder als Vertreter (Beobachter) Österreichs bei einer zwischenstaatlichen Organisation außerhalb Europas tätig ist, hat in angemessenen Zeitabständen Anspruch auf Heimaturlaub.
 (2) Das Ausmaß des Heimaturlaubes und die Festsetzung der Zeitabstände zwischen den Heimaturlauben hat so zu erfolgen, daß durch diesen Urlaub die Verbindung mit der Heimat aufrechterhalten werden kann und, soweit am Dienstort ungünstige klimatische Verhältnisse herrschen, für diese Verhältnisse ein Ausgleich geschaffen wird.
 (3) In jenem Kalenderjahr, in dem der Heimaturlaub gebührt, entfällt der Anspruch auf Erholungsurlaub.
-(4) Das Nähere ist durch Verordnung der Bundesregierung zu regeln, insbesondere inwieweit dem Vertragsbediensteten anläßlich des Heimaturlaubes für ihn, für seinen Ehegatten und für die bei der Bemessung der Haushaltszulage berücksichtigten Kinder die Kosten der Reise vom Dienstort nach Österreich und zurück zu ersetzen sind.
+(4) Das Nähere ist durch Verordnung der Bundesregierung zu regeln, insbesondere inwieweit dem Vertragsbediensteten anläßlich des Heimaturlaubes für ihn, für seinen Ehegatten und für die bei der Bemessung der Kinderzulage berücksichtigten Kinder die Kosten der Reise vom Dienstort nach Österreich und zurück zu ersetzen sind.
 
 ## § 29a
 <!-- {"label":"§ 29a","id":"NOR12098096","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
@@ -679,7 +679,7 @@ Sonderurlaub
 (4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
 
 ## § 29b
-<!-- {"label":"§ 29b","id":"NOR12105412","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
+<!-- {"label":"§ 29b","id":"NOR12110541","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Karenzurlaub
 § 29b. (1) Dem Vertragsbediensteten kann auf sein Ansuchen ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
@@ -694,7 +694,7 @@ Karenzurlaub
 - 2. eines Wahl- oder Pflegekindes oder
 - 3. eines sonstigen Kindes, das dem Haushalt des Vertragsbediensteten angehört und für dessen Unterhalt überwiegend er und (oder) dessen Ehegatte aufkommt,
 bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt werden soll.
-(6) Die Zeit des Karenzurlaubes wird, soweit nicht gemäß Abs. 3 Günstigeres verfügt wurde, mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
+(6) Die Zeit des Karenzurlaubes nach Abs. 5 wird mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
 (7) Soweit dieses Bundesgesetz nicht anderes bestimmt, bleibt die Zeit eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG für Rechte, die sich nach der Dauer der Dienstzeit richten, wirksam.
 (8) Ein Vertragsbediensteter, mit dem ein befristetes Dienstverhältnis zu einem Land (zur Gemeinde Wien) als Mitglied eines unabhängigen Verwaltungssenates begründet wird, ist für die Dauer der Mitgliedschaft zum unabhängigen Verwaltungssenat gegen Entfall der Bezüge beurlaubt (Karenzurlaub). Die Zeit dieses Karenzurlaubes ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 (9) Abs. 8 und § 30 Abs. 1 Z 7 sind auf alle Bundesbediensteten anzuwenden, nicht jedoch auf Beamte und auf Bedienstete, für die die Bundesforste-Dienstordnung 1986, BGBl. Nr. 298, gilt.
@@ -733,7 +733,7 @@ Pflegefreistellung
 (7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit dem Dienstgeber angetreten werden.
 
 ## § 29e
-<!-- {"label":"§ 29e","id":"NOR12109553","since":"1994-10-01","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 29e","id":"NOR12110534","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Dienstfreistellung für Gemeindemandatare
 § 29e. (1) Dem vollbeschäftigten Vertragsbediensteten, der
@@ -753,7 +753,7 @@ nicht das Auslangen gefunden werden kann. Eine Maßnahme nach Z 2 ist nur zuläs
 (6) Der Ersatz für die Dienstfreistellung hat zu umfassen:
 - 1. den der Zeit der Dienstfreistellung entsprechenden Aktivitätsaufwand für den Vertragsbediensteten und
 - 2. einen Zuschlag im Ausmaß von 50% der der Zeit der Dienstfreistellung entsprechenden
-  - a) Bezüge nach § 8a (mit Ausnahme der Haushaltszulage) und
+  - a) Bezüge nach § 8a (mit Ausnahme der Kinderzulage) und
   - b) sonstigen Entlohnungsbestandteile, die bei einem Beamten nach dem Nebengebührenzulagengesetz, BGBl. Nr. 485/1971, beitragspflichtig wären.
 (7) Auf die dem Vertragsbediensteten auf Ansuchen unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung ist § 13 Abs. 2, 7 und 11 des Gehaltsgesetzes 1956, BGBl. Nr. 54, anzuwenden.
 (8) Die Abs. 1 bis 7 sind abweichend vom § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden, nicht jedoch auf Bedienstete, für die die Bundesforste-Dienstordnung 1986 gilt.
@@ -853,7 +853,7 @@ Vorzeitige Auflösung des Dienstverhältnisses
 (5) Ein wichtiger Grund, der den Dienstnehmer zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Vertragsbedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12107428","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"§ 35","id":"NOR12110535","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Abfertigung
 § 35. (1) Dem Vertragsbediensteten gebührt beim Enden des Dienstverhältnisses nach Maßgabe der folgenden Bestimmungen eine Abfertigung.
@@ -890,8 +890,8 @@ durch den Vertragsbediensteten gekündigt wird.
 Der Anspruch auf Abfertigung gemäß Z 2 entsteht mit dem Zeitpunkt der Herabsetzung der Arbeitszeit.
 (3d) Hat der Vertragsbedienstete eine Abfertigung gemäß Abs. 3c erhalten, sind die bis zum Zeitpunkt des Wirksamwerdens der Gleitpension zurückgelegten Dienstzeiten für einen weiteren Abfertigungsanspruch nicht zu berücksichtigen.
 (3e) Hat eine Abfertigung gemäß Abs. 3c das nach Abs. 4 mögliche Höchstausmaß erreicht, so entsteht ab dem Zeitpunkt des Wirksamwerdens der Gleitpension kein weiterer Abfertigungsanspruch. In allen übrigen Fällen entsteht ein weiterer Abfertigungsanspruch nur insoweit, als
-- 1. die Anzahl der der Abfertigung zugrundegelegten Monatsentgelte (samt allfälligen Haushaltszulagen) anläßlich der Inanspruchnahme der Gleitpension und
-- 2. die Anzahl der der Abfertigung zugrundegelegten Monatsentgelte (samt allfälligen Haushaltszulagen) anläßlich der Beendigung der Inanspruchnahme der Gleitpension
+- 1. die Anzahl der der Abfertigung zugrundegelegten Monatsentgelte (samt allfälligen Kinderzulagen) anläßlich der Inanspruchnahme der Gleitpension und
+- 2. die Anzahl der der Abfertigung zugrundegelegten Monatsentgelte (samt allfälligen Kinderzulagen) anläßlich der Beendigung der Inanspruchnahme der Gleitpension
 zusammen das nach Abs. 4 mögliche Höchstausmaß nicht übersteigen.
 (4) Die Abfertigung beträgt nach einer Dauer des Dienstverhältnisses von
 3 Jahren das Zweifache,
@@ -900,7 +900,7 @@ zusammen das nach Abs. 4 mögliche Höchstausmaß nicht übersteigen.
 15 Jahren das Sechsfache,
 20 Jahren das Neunfache,
 25 Jahren das Zwölffache
-des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Haushaltszulage.
+des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage.
 (4a) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG infolge Kündigung durch den Dienstgeber, unverschuldete Entlassung, begründeten Austritt oder einvernehmlich beendet, so ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts das vorangegangene Beschäftigungsausmaß des Vertragsbediensteten zugrunde zu legen.
 (4b) In den Fällen des Abs. 3 Z 4 ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Monatsentgelts vom Durchschnitt der in den letzten fünf Jahren geleisteten Arbeitszeit unter Außerachtlassung der Zeiten eines Karenzurlaubes gemäß MSchG oder EKUG auszugehen.
 (5) Dienstzeiten in Dienstverhältnissen zu einer inländischen Gebietskörperschaft sind der Dauer des Dienstverhältnisses nach Abs. 4 zuzurechnen. Die Zurechnung ist ausgeschlossen,
@@ -910,7 +910,7 @@ des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses geb
   - b) in einer Weise beendet wurde, durch die ein Abfertigungsanspruch erlosch oder, falls Abs. 2 auf das Dienstverhältnis anzuwenden gewesen wäre, erloschen wäre;
 - 3. wenn der Vertragsbedienstete bei Beendigung des Dienstverhältnisses eine Abfertigung erhalten hat, soweit diese Abfertigung nicht rückerstattet wurde; bei teilweiser Rückerstattung ist die Dienstzeit in einem entsprechenden Teilausmaß zuzurechnen. Eine Rückerstattung gemäß § 27 Abs. 4 des Gehaltsgesetzes 1956 ist einer vollständigen Rückerstattung der Abfertigung gleichzuhalten.
 Die in Z 2 lit. b angeführten Ausschlußgründe liegen nicht vor, wenn das Dienstverhältnis im Einverständnis mit dem Dienstgeber ausschließlich deswegen beendet wurde, um ein Dienstverhältnis zum Bund einzugehen, und dieses Bundesdienstverhältnis an das beendete Dienstverhältnis unmittelbar anschließt.
-(6) Wird das Dienstverhältnis durch den Tod des Vertragsbediensteten gelöst, so tritt an die Stelle der Abfertigung ein Sterbekostenbeitrag. Dieser beträgt die Hälfte der Abfertigung. Hat das Dienstverhältnis noch nicht drei Jahre gedauert, so beträgt der Sterbekostenbeitrag das Einfache des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Haushaltszulage. Der Sterbekostenbeitrag gebührt nur den gesetzlichen Erben, zu deren Erhaltung der Erblasser gesetzlich verpflichtet war. Sind solche gesetzliche Erben nicht vorhanden, so kann der Sterbekostenbeitrag ganz oder zum Teil den Personen gewährt werden, die erwiesenermaßen die Begräbniskosten aus eigenen Mitteln bestritten oder den Verstorbenen in seiner letzten Krankheit vor dem Tod gepflegt haben.
+(6) Wird das Dienstverhältnis durch den Tod des Vertragsbediensteten gelöst, so tritt an die Stelle der Abfertigung ein Sterbekostenbeitrag. Dieser beträgt die Hälfte der Abfertigung. Hat das Dienstverhältnis noch nicht drei Jahre gedauert, so beträgt der Sterbekostenbeitrag das Einfache des dem Vertragsbediensteten für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage. Der Sterbekostenbeitrag gebührt nur den gesetzlichen Erben, zu deren Erhaltung der Erblasser gesetzlich verpflichtet war. Sind solche gesetzliche Erben nicht vorhanden, so kann der Sterbekostenbeitrag ganz oder zum Teil den Personen gewährt werden, die erwiesenermaßen die Begräbniskosten aus eigenen Mitteln bestritten oder den Verstorbenen in seiner letzten Krankheit vor dem Tod gepflegt haben.
 (7) Wird ein Vertragsbediensteter, der gemäß Abs. 3
 - 1. das Dienstverhältnis gekündigt oder
 - 2. seinen vorzeitigen Austritt aus dem Dienstverhältnis erklärt
@@ -981,7 +981,7 @@ aufweisen.
 (5) Die Bestimmungen des § 4 Abs. 4 und 5 des BDG 1979 über die Nachsicht von Trennungserfordernissen sind auf Vertragslehrer des Entlohnungsschemas I L anzuwenden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12110108","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 41","id":"NOR12110536","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
 Schul- und Unterrichtspraktika im Entlohnungsschema I L
@@ -1014,7 +1014,7 @@ Schilling
 19 62490 52986 46268 40077 37908 37237 34338 27594
 (2) Den Vertragslehrern des Entlohnungsschemas I L gebühren Dienstzulagen und die Erzieherzulage im Ausmaß der um 5 vH erhöhten Dienstzulagen bzw. Erzieherzulage, auf die die vergleichbaren Lehrer, die im öffentlich-rechtlichen Dienstverhältnis stehen, nach den §§ 57 bis 60a des Gehaltsgesetzes 1956, BGBl. Nr. 54, Anspruch haben. Hiebei ist § 60a Abs. 1 Z 2 und Abs. 5 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß die dort angeführte Erziehertätigkeit nicht neben einer unterrichtlichen Verwendung ausgeübt werden muß.
 § 17 bleibt unberührt. Die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 des Gehaltsgesetzes 1956 anzuwenden sind, und die Erzieherzulage bleiben vom § 21 unberührt.
-(3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem tatsächlichen Beschäftigungsausmaß. In den Monaten Juli und August gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte und der Haushaltszulage.
+(3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem tatsächlichen Beschäftigungsausmaß. In den Monaten Juli und August gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte und der Kinderzulage.
 (4) Die Vergütungen für Schul- und Unterrichtspraktika gebühren nach den §§ 62 bis 63 des Gehaltsgesetzes 1956.
 (5) Kindergärtnerinnen und Horterzieherinnen der Entlohnungsgruppe l 2b 1 sowie Erzieher der Entlohnungsgruppe l 2b 1, die
   - 1. a) eine Befähigungsprüfung für Kindergärtnerinnen (und Horterzieherinnen) oder eine Befähigungsprüfung für Erzieher oder
@@ -1191,17 +1191,17 @@ anzuwenden.
 (3) Ein Vertragslehrer des Entlohnungsschemas II L kann unter den Voraussetzungen des Abs. 2 erster Satz zur Vertretung herangezogen werden. Für jede Stunde einer solchen Vertretung gebührt ihm 1,92 vH der für eine entsprechende Jahreswochenstunde gebührenden Jahresentlohnung. Für die Berechnung dieser Vergütung sind Teuerungszulagen und die Dienstzulagen gemäß § 44a der Jahresentlohnung zuzurechnen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR12101047","since":"1985-01-01","amended_by":"BGBl. Nr. 549/1984"} -->
+<!-- {"label":"§ 46","id":"NOR12110537","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
-Ansprüche bei Dienstverhinderung
-§ 46. (1) Für die Vertragslehrer des Entlohnungsschemas II L treten folgende Bestimmungen an die Stelle des § 24.
-(2) Ist der Vertragslehrer nach Antritt des Dienstes durch Unfall oder 14 Tage nach Dienstantritt durch Krankheit an der Dienstleistung verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er den Anspruch auf das Monatsentgelt und die Haushaltszulage bis zur Dauer von 42 Kalendertagen. In besonderen Ausnahmefällen kann dem Vertragslehrer über den angegebenen Zeitraum hinaus bis zur Dauer von weiteren 42 Kalendertagen das Monatsentgelt und die Haushaltszulage in voller Höhe zuerkannt werden, wenn seine weitere Verwendung infolge seiner besonderen Eignung für die ihm übertragenen Pflichten oder mangels eines anderen Bewerbers unbedingt nötig ist.
-(3) Dauert die Dienstverhinderung über den im Abs. 2 bestimmten Zeitraum hinaus an, so gebührt dem Vertragslehrer für den gleichen Zeitraum 50 vH des Monatsentgeltes und der Haushaltszulage. Der zweite Satz des Abs. 2 findet mit der Abweichung Anwendung, daß an Stelle des vollen Monatsentgeltes und der vollen Haushaltszulage 50 vH des Monatsentgeltes und der Haushaltszulage gewährt werden können.
-(4) Die Leistungen des Dienstgebers nach den Abs. 2 und 3 sind in jedem Falle mit dem Ende des Dienstverhältnisses einzustellen.
+**Ansprüche bei Dienstverhinderung**
+§46. (1) Für die Vertragslehrer des Entlohnungsschemas II L treten folgende Bestimmungen an die Stelle des §24.
+(2) Ist der Vertragslehrer nach Antritt des Dienstes durch Unfall oder 14 Tage nach Dienstantritt durch Krankheit an der Dienstleistung verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er den Anspruch auf das Monatsentgelt und die Kinderzulage bis zur Dauer von 42 Kalendertagen. In besonderen Ausnahmefällen kann dem Vertragslehrer über den angegebenen Zeitraum hinaus bis zur Dauer von weiteren 42 Kalendertagen das Monatsentgelt und die Kinderzulage in voller Höhe zuerkannt werden, wenn seine weitere Verwendung infolge seiner besonderen Eignung für die ihm übertragenen Pflichten oder mangels eines anderen Bewerbers unbedingt nötig ist.
+(3) Dauert die Dienstverhinderung über den im Abs.2 bestimmten Zeitraum hinaus an, so gebührt dem Vertragslehrer für den gleichen Zeitraum 50vH des Monatsentgeltes und der Kinderzulage. Der zweite Satz des Abs.2 findet mit der Abweichung Anwendung, daß an Stelle des vollen Monatsentgeltes und der vollen Kinderzulage 50vH des Monatsentgeltes und der Kinderzulage gewährt werden können.
+(4) Die Leistungen des Dienstgebers nach den Abs.2 und 3 sind in jedem Falle mit dem Ende des Dienstverhältnisses einzustellen.
 (5) Tritt innerhalb von sechs Monaten nach Wiederantritt des Dienstes abermals eine Dienstverhinderung durch Krankheit oder infolge desselben Unfalles ein, so gilt sie als Fortsetzung der früheren Dienstverhinderung.
-(6) Das Dienstverhältnis endet mit dem Ablauf des Zeitraumes, für welchen der Vertragslehrer auf Grund der Bestimmungen der Abs. 2 und 3 entlohnt wird, es sei denn, daß vorher seine Fortsetzung vereinbart wurde.
-(7) Den weiblichen Vertragslehrern gebühren für die Zeit, während der sie nach § 3 Abs. 1 bis 3 und § 5 Abs. 1 des Mutterschutzgesetzes 1979 nicht beschäftigt werden dürfen, keine Bezüge, wenn die laufenden Barleistungen des Sozialversicherungsträgers für diese Zeit die Höhe der vollen Bezüge erreichen; ist dies nicht der Fall, so gebührt ihnen eine Ergänzung auf die vollen Bezüge. Die Zeit, für die nach den angeführten Bestimmungen ein Beschäftigungsverbot besteht, gilt nicht als Dienstverhinderung im Sinne des Abs. 2.
-(8) Die Bestimmungen des § 24a sind mit der Abweichung anzuwenden, daß die Dienstbefreiung als Dienstverhinderung im Sinne des § 46 Abs. 2 bis 6 gilt.
+(6) Das Dienstverhältnis endet mit dem Ablauf des Zeitraumes, für welchen der Vertragslehrer auf Grund der Bestimmungen der Abs.2 und 3 entlohnt wird, es sei denn, daß vorher seine Fortsetzung vereinbart wurde.
+(7) Den weiblichen Vertragslehrern gebühren für die Zeit, während der sie nach §3 Abs.1 bis 3 und §5 Abs.1 des Mutterschutzgesetzes1979 nicht beschäftigt werden dürfen, keine Bezüge, wenn die laufenden Barleistungen des Sozialversicherungsträgers für diese Zeit die Höhe der vollen Bezüge erreichen; ist dies nicht der Fall, so gebührt ihnen eine Ergänzung auf die vollen Bezüge. Die Zeit, für die nach den angeführten Bestimmungen ein Beschäftigungsverbot besteht, gilt nicht als Dienstverhinderung im Sinne des Abs.2.
+(8) Die Bestimmungen des §24a sind mit der Abweichung anzuwenden, daß die Dienstbefreiung als Dienstverhinderung im Sinne des §46 Abs.2 bis 6 gilt.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12106641","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
@@ -1239,12 +1239,12 @@ Kündigung der Vertragslehrer des Entlohnungsschemas II L
 (2) Die Kündigungsfrist beträgt für beide Teile einen Monat und hat mit dem Ablauf eines Kalendermonates zu enden. § 33a ist auf die Vertragslehrer des Entlohnungsschemas II L nicht anzuwenden.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12100169","since":"1984-01-01","amended_by":"BGBl. Nr. 657/1983"} -->
+<!-- {"label":"§ 49","id":"NOR12110538","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Abfertigung der Vertragslehrer
 § 49. (1) § 35 Abs. 2 Z 1 ist nicht anzuwenden, wenn das Dienstverhältnis auf die Dauer von Unterrichtsperioden (§ 38 Abs. 2) eingegangen und ohne Unterbrechung erneuert oder verlängert wurde. Schulferien gelten dabei nicht als Unterbrechung im Sinne dieser Bestimmung.
 (2) Für die Bemessung der Abfertigung sind diese Dienstzeiten wie Zeiten eines einzigen durchgehenden Dienstverhältnisses zu behandeln; eine Abfertigung gebührt daher nach Abs. 1 in Verbindung mit § 35 lediglich am Ende dieser gesamten Periode.
-(3) Bei Vertragslehrern sind der Bemessung der Abfertigung an Stelle des für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Haushaltszulage das Monatsentgelt und die Haushaltszulage zu Grunde zu legen, die sich - bei Anwendung der für den letzten Monat des Dienstverhältnisses maßgebenden Entgeltansätze - aus dem Durchschnitt der Wochenstundenzahl der letzten 24 Kalendermonate ergeben.
+(3) Bei Vertragslehrern sind der Bemessung der Abfertigung an Stelle des für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage das Monatsentgelt und die Kinderzulage zu Grunde zu legen, die sich - bei Anwendung der für den letzten Monat des Dienstverhältnisses maßgebenden Entgeltansätze - aus dem Durchschnitt der Wochenstundenzahl der letzten 24 Kalendermonate ergeben.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12106643","since":"1993-02-01","amended_by":"BGBl. Nr. 873/1992"} -->
@@ -1334,7 +1334,7 @@ Abfertigung des Vertragsassistenten
 § 55. § 35 Abs. 2 Z 1 ist nicht anzuwenden, wenn die tatsächliche Verwendung als Vertragsassistent ununterbrochen wenigstens vier Jahre gedauert hat. Wurde die tatsächliche Verwendung als Vertragsassistent jedoch deshalb unterbrochen, weil eine dieser Verwendung entsprechende Planstelle vorübergehend nicht zur Verfügung stand, und betragen solche Unterbrechungen nicht mehr als insgesamt drei Monate, so gilt dies nicht als Unterbrechung im Sinne des ersten Satzes. Die Unterbrechungszeiträume sind jedoch in die für den Abfertigungsanspruch und für die Höhe der Abfertigung maßgebende Dauer des Dienstverhältnisses nicht einzurechnen. Bei einer einverständlichen Auflösung des Dienstverhältnisses ist eine Vereinbarung über die Abfertigung nur dann zulässig, wenn das Dienstverhältnis unter den im § 35 Abs. 3 angeführten Voraussetzungen einverständlich aufgelöst wurde und das Dienstverhältnis wenigstens vier Jahre gedauert hat.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12104078","since":"1989-07-22","amended_by":"BGBl. Nr. 345/1989"} -->
+<!-- {"label":"§ 56","id":"NOR12110543","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Abschnitt IV
 Sonderbestimmungen für Mitarbeiter im Lehrbetrieb an Universitäten
@@ -1342,14 +1342,14 @@ Sonderbestimmungen für Mitarbeiter im Lehrbetrieb an Universitäten
 § 56. (1) Mitarbeiter im Lehrbetrieb sind:
 - 1. Studienassistenten (wissenschaftliche oder künstlerische Hilfskräfte) und
 - 2. Demonstratoren.
-(2) Als Mitarbeiter im Lehrbetrieb können Studierende aufgenommen werden, die die für die Verwendung in Betracht kommenden Prüfungen oder wesentliche Teile derselben schon abgelegt haben.
-(3) Auf Mitarbeiter im Lehrbetrieb ist der Abschnitt I mit Ausnahme des § 4 Abs. 4, des § 26, des § 30 Abs. 5 und 6 und des § 35 insoweit sinngemäß anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt. Die Verwendung der Mitarbeiter im Lehrbetrieb bestimmt sich nach den Organisationsvorschriften.
+(2) Als Mitarbeiter im Lehrbetrieb dürfen nur Studierende verwendet werden, die die für die Verwendung in Betracht kommenden Prüfungen oder wesentliche Teile derselben schon abgelegt haben. Ab 1. Mai 1995 sind Neuaufnahmen und Verlängerungen der bestehenden Dienstverhältnisse nicht mehr zulässig.
+(3) Auf Mitarbeiter im Lehrbetrieb gemäß Abs. 1, die vor dem 1. Mai 1995 bestellt worden sind, ist der Abschnitt I mit Ausnahme des § 4 Abs. 4, des § 26, des § 30 Abs. 5 und 6 und des § 35 insoweit sinngemäß anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt. Die Verwendung der Mitarbeiter im Lehrbetrieb bestimmt sich nach den Organisationsvorschriften.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12106075","since":"1992-06-27","amended_by":"BGBl. Nr. 314/1992"} -->
+<!-- {"label":"§ 57","id":"NOR12110544","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Verwendungsdauer und Beschäftigungsausmaß
-§ 57. (1) Das Dienstverhältnis der Mitarbeiter im Lehrbetrieb ist jeweils mit einem Jahr zu befristen; eine kürzere Dauer des Dienstverhältnisses kann vereinbart werden. Das Dienstverhältnis darf insgesamt höchstens bis zu einer Gesamtverwendungsdauer von vier Jahren verlängert werden.
+§ 57. (1) Das Dienstverhältnis der Mitarbeiter im Lehrbetrieb ist jeweils mit einem Jahr zu befristen; eine kürzere Dauer des Dienstverhältnisses kann vereinbart werden. Das Dienstverhältnis darf insgesamt höchstens bis zu einer Gesamtverwendungsdauer von vier Jahren verlängert werden. Das Dienstverhältnis endet aber jedenfalls mit Ablauf der Befristung.
 (2) In die Gesamtverwendungsdauer nach Abs. 1 zweiter Satz sind bis zu einem Höchstausmaß von zwei Jahren Zeiten
 - 1. eines Beschäftigungsverbotes nach den §§ 3 und 5 Abs. 1 MSchG sowie eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG und
 - 2. der Ableistung des ordentlichen Präsenz- und Zivildienstes
@@ -1551,16 +1551,13 @@ Verweisungen auf andere Bundesgesetze
 § 72. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 72a
-<!-- {"label":"§ 72a","id":"NOR12107429","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"§ 72a","id":"NOR12110546","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
-Übergangsbestimmungen zu § 26
-§ 72a. (1) Für Vertragslehrer, die sich am 1. September 1992 in einem Bundesdienstverhältnis befinden, ist auf deren Antrag der Vorrückungsstichtag gemäß § 26 neu festzusetzen, wenn dieser Vorrückungsstichtag unter Anwendung der Anlage 1 Z 23.1 Abs. 2 BDG 1979 in der ab 1. September 1992 geltenden Fassung in Verbindung mit § 40 Abs. 2 günstiger ist als der auf Grund der bisherigen Bestimmungen geltende Vorrückungsstichtag.
-(2) Diese Maßnahme wird wirksam:
-- 1. mit 1. September 1992, wenn der Antrag vor Ablauf des Jahres 1992 gestellt wird,
-- 2. mit dem auf die Antragstellung folgenden Monatsersten, wenn der Antrag später gestellt wird.
+Berücksichtigung von Karenzurlauben für die Vorrückung
+§ 72a. Auf Karenzurlaube, die vor dem 1. Mai 1995 angetreten worden sind, ist § 29b Abs. 6 in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden.
 
 ## § 72b
-<!-- {"label":"§ 72b","id":"NOR12107430","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
+<!-- {"label":"§ 72b","id":"NOR12110799","since":"1995-05-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
 § 72b. (1) Wurde ein früheres Bundesdienstverhältnis des Vertragsbediensteten wegen Ausgliederung der Einrichtung, an der er tätig war, aus dem Bund beendet und hat der Vertragsbedienstete im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
 (2) Eine Berücksichtigung nach Abs. 1 ist ausgeschlossen, wenn
