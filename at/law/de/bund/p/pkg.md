@@ -464,7 +464,7 @@ eine zusätzliche Zuweisung zur Schwankungsrückstellung zu beschließen.
 Abweichend von Z 1 kann bei unbeschränkter Nachschusspflicht des Arbeitgebers und globaler Führung der Schwankungsrückstellung für alle Anwartschafts- und Leistungsberechtigten dieses Arbeitgebers auch für Anwartschaftsberechtigte Z 2 angewendet werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40043826","since":"2003-09-01","amended_by":"BGBl. I Nr. 80/2003"} -->
+<!-- {"label":"§ 25","id":"NOR40048235","since":"2004-02-13","amended_by":"BGBl. I Nr. 135/2003"} -->
 
 **Veranlagungsvorschriften**
 § 25. (1) Die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens darf nur in folgenden Vermögensgegenständen erfolgen:
@@ -522,10 +522,10 @@ wenn deren Wert jederzeit oder zumindest in den in § 7 Abs. 3 InvFG 1993 vorges
 (5) Kapitalanlagefonds dürfen abweichend von
 - 1. Abs. 3 Z 1
   - a) derivative Produkte gemäß § 21 InvFG 1993, die nicht zur Absicherung von Kursrisiken erworben wurden, bis zu 10 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens enthalten und
-  - b) Anteile an anderen Kapitalanlagefonds oder Investmentgesellschaften des offenen Typs entsprechend den Bestimmungen des § 20 Abs. 3 Z 9 InvFG 1993 bis zu 5 vH des Fondsvermögens enthalten;
+  - b) Anteile an anderen Kapitalanlagefonds oder Investmentgesellschaften des offenen Typs entsprechend den Bestimmungen des § 20 Abs. 3 Z 8b und 8c InvFG 1993 enthalten; die Anwendung der Vereinfachungen des Abs. 4 ist bei anteilig erworbenen Kapitalanlagefonds ausgeschlossen;
 - 2. Abs. 2 Z 1 lit. a Wertpapiere, die an einem in Abs. 2 Z 1 lit. a angeführten Markt außerhalb der OECD-Mitgliedstaaten zum Handel zugelassen sind oder gehandelt werden, enthalten;
 der Gesamtwert solcher Wertpapiere darf durchgerechnet jedoch nur bis zu 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens betragen und zusammen mit Veranlagungen gemäß Abs. 2 Z 12 die dort genannte Grenze nicht übersteigen.
-(5a) Veranlagungen in Anteilscheinen von Dachfonds im Sinne des § 20a InvFG 1993 sind abweichend von Abs. 3 Z 1 und Abs. 5 Z 1 lit. b insoweit zulässig, als deren Subfonds der Richtlinie 85/611/EWG unterliegen oder es sich um Anteile an Immobilienfonds gemäß § 1 Abs. 1 ImmoInvFG oder um Anteile an Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, handelt. Die Vereinfachungen des Abs. 4 können entweder für den gesamten Dachfonds oder für dessen Subfonds, die der Richtlinie 85/611/EWG unterliegen, angewendet werden; eine Anwendung auf den Dachfonds und dessen Subfonds ist jedenfalls ausgeschlossen.
+(5a) Veranlagungen in Anteilscheinen von anderen Sondervermögen im Sinne des § 20a InvFG 1993 sind abweichend von Abs. 3 Z 1 und Abs. 5 Z 1 lit. b insoweit zulässig, als Veranlagungen gemäß § 20a Abs. 1 Z 3 InvFG 1993 innerhalb der Grenze des Abs. 5 Z 1 lit. a mit höchstens 5 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens begrenzt sind und Anteile an Organismen für gemeinsame Anlagen (OGA) gemäß § 20 Abs. 3 Z 8c InvFG 1993 insgesamt nur bis zu 30 vH des Fondsvermögens erworben werden dürfen. Die Anwendung der Vereinfachungen des Abs. 4 ist bei anderen Sondervermögen ausgeschlossen. Veranlagungsgegenstände des anderen Sondervermögens, die in Abs. 1 nicht angeführt sind, sind den Veranlagungen gemäß Abs. 1 Z 2 zuzuordnen.
 (6) Veranlagungen in
 - 1. Aktien oder Geschäftsanteilen (§§ 75ff des Gesetzes über Gesellschaften mit beschränkter Haftung) von Kapitalgesellschaften, die in einem OECD-Mitgliedstaat ihren Sitz haben und deren ausschließlicher Unternehmenszweck in dem Erwerb und der Verwaltung von ertragbringenden Grundstücken und Gebäuden liegt und
 - 2. Immobilienfonds gemäß § 1 Abs. 1 und Immobilienspezialfonds gemäß § 1 Abs. 3 ImmoInvFG sowie Immobilienfonds, die von einer Kapitalanlagegesellschaft mit Sitz im EWR verwaltet werden, sofern die Fondsbestimmungen des Fonds ausschließlich die Veranlagung des Fondsvermögens in in einem OECD-Mitgliedstaat gelegene ertragbringende Grundstücke und Gebäude vorsehen,
