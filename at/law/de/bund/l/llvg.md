@@ -13,7 +13,7 @@ language_status: "official"
 # Land- und forstwirtschaftliches Landesvertragslehrpersonengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12095830","since":"1969-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR12114010","since":"1997-09-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 §1. (1) Auf die Landesvertragslehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen finden folgende Vorschriften Anwendung:
 - a) das Vertragsbedienstetengesetz1948, BGBl. Nr.86,
@@ -23,7 +23,8 @@ language_status: "official"
 - b) sofern in diesen Vorschriften auf ein früheres oder gleichzeitiges Dienstverhältnis zu einem Bundesland Bezug genommen wird, an dessen Stelle ein früheres oder gleichzeitiges Dienstverhältnis zu einem anderen Bundesland oder zum Bund zu verstehen ist,
 - c) bezüglich der Erlassung von Verordnungen (§1 Abs.3 des Lehrerdienstrechts-Kompetenzgesetzes, BGBl. Nr.88/1948) sich die Zuständigkeit nach §6 Abs.2 richtet,
 - d) sich die Zuständigkeiten als Dienstgeber nach §2 richten und
-- e) abweichend von den Bestimmungen des §47 Abs.1 des Vertragsbedienstetengesetzes1948 sich der Erholungsurlaub der Landesvertragslehrer nach den Urlaubsvorschriften für die unter die Bestimmungen des land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsüberleitungsgesetzes, BGBl. Nr.176/1966, fallenden land- und forstwirtschaftlichen Landeslehrer bestimmt.
+- e) abweichend von den Bestimmungen des §47 Abs.1 des Vertragsbedienstetengesetzes1948 sich der Erholungsurlaub der Landesvertragslehrer nach den Urlaubsvorschriften für die unter die Bestimmungen des land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsüberleitungsgesetzes, BGBl. Nr.176/1966, fallenden land- und forstwirtschaftlichen Landeslehrer bestimmt,
+- f) abweichend von §37a des Vertragsbedienstetengesetzes1948 sich die Aufnahme von Landesvertragslehrern für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen nach den für die Bewerbung und Auswahl im Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz1985, BGBl. Nr.296, vorgesehenen Regelungen bestimmt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12095831","since":"1969-09-01"} -->
