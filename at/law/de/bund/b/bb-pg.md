@@ -300,7 +300,7 @@ des überlebenden Ehegatten das 60fache der jeweiligen Höchstbeitragsgrundlage 
 (3) Wird ein Kind nachgeboren, so ist der Übergangsbeitrag auf den gebührenden Witwenversorgungsbezug, ansonsten auf die gebührende Abfertigung anzurechnen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40031432","since":"2001-04-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 16","id":"NOR40031433","since":"2001-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Anspruch auf Waisenversorgungsgenuss**
 § 16. (1) Dem Kind eines verstorbenen Beamten, das das 18. Lebensjahr noch nicht vollendet hat, gebührt ein monatlicher Waisenversorgungsgenuss, wenn der Beamte am Sterbetag Anspruch auf Ruhegenuss gehabt hat oder im Fall der mit Ablauf dieses Tages erfolgten Versetzung in den Ruhestand gehabt hätte. Ein Stiefkind hat nur dann Anspruch auf Waisenversorgungsgenuss, wenn es am Sterbetag des Beamten bei der Bemessung der Haushaltszulage zu berücksichtigen gewesen ist.
@@ -330,7 +330,7 @@ des angemessenen Lebensunterhaltes ausreichen.
 (11) Einkünfte im Sinne dieses Bundesgesetzes sind die im § 2 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, angeführten Einkünfte, soweit sie nicht steuerfrei sind. Als Einkünfte aus nichtselbstständiger Arbeit gelten jedoch auch
 - a) wiederkehrende Geldleistungen aus der gesetzlichen Unfall- und Krankenversicherung, nach dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, dem Kriegsopferversorgungsgesetz 1957, BGBl. Nr. 152/1957, dem Heeresversorgungsgesetz, BGBl. Nr. 27/1964, dem Arbeitslosenversicherungsgesetz 1977, BGBl. Nr. 609, dem Karenzurlaubsgeldgesetz, BGBl. Nr. 395/1974, dem Bundesgesetz über die Gewährung von Überbrückungshilfen an ehemalige Bundesbedienstete, BGBl. Nr. 174/1963, und gleichartigen landesgesetzlichen Vorschriften,
 - b) die Geldleistungen (abzüglich der Fahrtkostenvergütung) nach dem 2. Hauptstück sowie nach den §§ 45 Abs. 1 bis 4, 46 und 47 des Heeresgebührengesetzes 2001, BGBl. I Nr. 31, die Verpflegung, die Abfindung für die Verpflegung, der Familienunterhalt, die Wohnkostenbeihilfe und die Entschädigung bei Übungen nach dem Heeresgebührengesetz 2001,
-- c) die Geldleistungen nach § 3 des Bundesgesetzes über die Entsendung von Angehörigen des Bundesheeres zur Hilfeleistung in das Ausland, BGBl. Nr. 233/1965,
+- c) die Geldleistungen nach § 4 des Bundesgesetzes über die Entsendung von Soldaten zur Hilfeleistung in das Ausland, BGBl. I Nr. 55/2001,
 - d) die Beihilfen nach dem Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, und
 - e) die Barbezüge (abzüglich des Quartiergeldes, des Kleidergeldes, des Ersatzes der Kosten für Wasch- und Putzzeug sowie der Reisekostenvergütung), die Verpflegung, der Familienunterhalt und die Wohnkostenbeihilfe nach dem Zivildienstgesetz 1986, BGBl. Nr. 679.
 Bei der Ermittlung der Einkünfte bleiben Bezüge außer Betracht, die ein Kind, das sich in Schulausbildung befindet, auf Grund einer ausschließlich während der Schul(Hochschul)ferien ausgeübten Beschäftigung bezieht.
