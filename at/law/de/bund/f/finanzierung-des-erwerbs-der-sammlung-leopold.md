@@ -36,3 +36,8 @@ dies alles unter der Voraussetzung, daß sichergestellt wird, daß
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich
 - 1. § 1 der Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundesminister für Finanzen
 - 2. § 2 der Bundesminister für Finanzen betraut.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40027272","since":"2002-01-09","amended_by":"BGBl. I Nr. 14/2002"} -->
+
+§ 4. § 1, § 2 und § 3 in der Fassung BGBl. I Nr. 14/2002 treten mit 1. Jänner 2002 in Kraft.
