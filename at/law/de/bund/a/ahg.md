@@ -91,10 +91,10 @@ für haftbar erachtet, den Streit zu verkünden (§ 21 ZPO). Diese können dem R
 (3) Die im Artikel 89 Abs. 2 bis 4 des Bundes-Verfassungsgesetzes festgelegten Verpflichtungen der Gerichte bleiben unberührt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12003793","since":"1949-02-01"} -->
+<!-- {"label":"§ 12","id":"NOR40000006","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
 
 § 12. (1) Wenn das Ergebnis eines eingeleiteten Disziplinarverfahrens für die Entscheidung des Rechtsstreites voraussichtlich von Einfluß ist, kann das Gericht selbst vor der für die mündliche Verhandlung bestimmten Tagsatzung auf Antrag oder von Amts wegen das Verfahren über die Klage bis zur Beendigung des Disziplinarverfahrens unterbrechen.
-(2) Wenn die Klage auf Ersatz des Schadens gegen den Bund oder ein Land wegen einer Rechtsverletzung erhoben wird, die bereits Gegenstand einer Anklage gemäß Artikel 142 und 143 des Bundes-Verfassungsgesetzes in der Fassung von 1929 vor dem Verfassungsgerichtshof ist, kann das Gericht sein Verfahren über die Schadenersatzklage bis zur Fällung des Erkenntnisses des Verfassungsgerichthofes (Anm.: richtig: Verfassungsgerichtshofes) unterbrechen. Das Gericht ist an das Erkenntnis des Verfassungsgerichtshofes ebenso wie an ein sonstiges rechtskräftiges gerichtliches Straferkenntnis über das Verschulden eines Organes gebunden.
+(2) Wenn die Klage auf Ersatz des Schadens gegen den Bund oder ein Land wegen einer Rechtsverletzung erhoben wird, die bereits Gegenstand einer Anklage gemäß Artikel 142 und 143 des Bundes-Verfassungsgesetzes in der Fassung von 1929 vor dem Verfassungsgerichtshof ist, kann das Gericht sein Verfahren über die Schadenersatzklage bis zur Fällung des Erkenntnisses des Verfassungsgerichtshofes unterbrechen. Das Gericht ist an das Erkenntnis des Verfassungsgerichtshofes ebenso wie an ein sonstiges rechtskräftiges gerichtliches Straferkenntnis über das Verschulden eines Organes gebunden.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12003794","since":"1949-02-01"} -->
@@ -109,17 +109,18 @@ für haftbar erachtet, den Streit zu verkünden (§ 21 ZPO). Diese können dem R
 § 14. Die Bestimmungen dieses Abschnittes finden auch Anwendung, wenn der Rückersatzanspruch des Rechtsträgers gegen den Nachlaß oder die Erben eines Organes geltend gemacht wird.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12003796","since":"1949-02-01"} -->
+<!-- {"label":"§ 15","id":"NOR40000007","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
 
-III. Abschnitt.
-Schluß- und Übergangsbestimmungen.
+**III. Abschnitt.**
+| Schluß- und Übergangsbestimmungen. |
 § 15. Mit dem Inkrafttreten dieses Bundesgesetzes verlieren die folgenden Vorschriften, soweit sie noch in Geltung stehen, ihre Wirksamkeit:
 das Hofdekret vom 14. März 1806, JGS. 758,
 das Gesetz vom 12. Juli 1872, R. G. Bl. Nr. 112, womit zur Durchführung des Artikels 9 StGG. vom 21. Dezember 1867, R. G. Bl. Nr. 144, über die richterliche Gewalt das Klagerecht der Parteien wegen der von richterlichen Beamten in Ausübung ihrer amtlichen Wirksamkeit zugefügten Rechtsverletzungen geregelt wird, in der geltenden Fassung,
-Artikel VI, Z. 4, und Artikel XII, Abs. (1), des Gesetzes vom 1. August 1895, R. G. Bl. Nr. 110, betreffend die Einführung des Gesetzes über die Ausübung der Gerichtsbarkeit und die Zuständigkeit der ordentlichen Gerichte in bürgerlichen Rechtssachen (Jurisdiktionsnorm), § 80 des Gesetzes vom 1. August 1895, R. G. Bl. Nr. 111, über die Ausübung der Gerichtsbarkeit und die Zuständigkeit der ordentlichen Gerichte in bürgerlichen Rechtssachen (Jurisdiktionsnorm),
-Artikel XI, Z. 5, des Gesetzes vom 1. August 1895, R. G. Bl. Nr. 112, betreffend die Einführung des Gesetzes über das gerichtliche Verfahren in bürgerlichen Rechtsstreitigkeiten (Zivilprozeßordnung),
+Artikel VI, Z 4, und Artikel XII, Abs. (1), des Gesetzes vom 1. August 1895, R. G. Bl. Nr. 110, betreffend die Einführung des Gesetzes über die Ausübung der Gerichtsbarkeit und die Zuständigkeit der ordentlichen Gerichte in bürgerlichen Rechtssachen (Jurisdiktionsnorm),
+§ 80 des Gesetzes vom 1. August 1895, R. G. Bl. Nr. 111, über die Ausübung der Gerichtsbarkeit und die Zuständigkeit der ordentlichen Gerichte in bürgerlichen Rechtssachen (Jurisdiktionsnorm),
+Artikel XI, Z 5, des Gesetzes vom 1. August 1895, R. G. Bl. Nr. 112, betreffend die Einführung des Gesetzes über das gerichtliche Verfahren in bürgerlichen Rechtsstreitigkeiten (Zivilprozeßordnung),
 die §§ 600, 601 und 602 des Gesetzes vom 1. August 1895, R. G. Bl. Nr. 113, über das gerichtliche Verfahren in bürgerlichen Rechtsstreitigkeiten (Zivilprozeßordnung),
-die Verordnung des Justizministers und des Finanzministers vom 6. Juni 1918, R. G. Bl. Nr. 206, über die administrative Behandlung von Syndikatsansprüchen gegen den Staat, in der geltenden Fassung, § 2, Z. 5, des Gesetzes vom 12. September 1945, St. G. Bl. Nr. 172, über die Finanzprokuratur in Wien (Prokuratursgesetz).
+die Verordnung des Justizministers und des Finanzministers vom 6. Juni 1918, R. G. Bl. Nr. 206, über die administrative Behandlung von Syndikatsansprüchen gegen den Staat, in der geltenden Fassung, § 2, Z 5, des Gesetzes vom 12. September 1945, St. G. Bl. Nr. 172, über die Finanzprokuratur in Wien (Prokuraturgesetz).
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12003797","since":"1949-02-01"} -->

@@ -22,7 +22,7 @@ language_status: "official"
 (BGBl. Nr. 545/1980, Art. I Z 2)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12016232","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 2","id":"NOR40000016","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
 
 § 2. (Verfassungsbestimmung) (1) Die Mitglieder der Bundesregierung, die Staatssekretäre, die Mitglieder der Landesregierungen (in Wien der Bürgermeister und die amtsführenden Stadträte), der Präsident des Nationalrates, die Obmänner der Klubs im Nationalrat (im Falle der Bestellung eines geschäftsführenden Obmannes dieser), der Präsident des Rechnungshofes, die Mitglieder der Volksanwaltschaft und die amtsführenden Präsidenten des Landesschulrates (Stadtschulrates für Wien) dürfen während ihrer Amtstätigkeit keinen Beruf mit Erwerbsabsicht ausüben.
 (2) Unverzüglich nach Amtsantritt haben die Mitglieder der Bundesregierung und die Staatssekretäre dem Unvereinbarkeitsausschuß des Nationalrates (§ 6), die Mitglieder der Landesregierungen dem nach der Landesgesetzgebung zuständigen Ausschuß des Landtages die Ausübung eines Berufes (Abs. 1) anzuzeigen. Genehmigt der Ausschuß die Ausübung des Berufes unter Bedachtnahme auf die Gewährleistung einer objektiven und unbeeinflußten Amtsführung nicht, so ist die Ausübung des Berufes spätestens drei Monate nach einem solchen Beschluß des Ausschusses einzustellen.
@@ -43,7 +43,7 @@ erteilt werden.
 (BGBl. Nr. 545/1980, Art. I Z 3)
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR12010553","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+<!-- {"label":"§ 3a","id":"NOR40000017","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
 
 § 3a. (Verfassungsbestimmung) (1) Die Mitglieder der Bundesregierung, die Staatssekretäre, die Mitglieder der Landesregierungen und in Wien der Bürgermeister sowie die weiteren Mitglieder des Stadtsenates sind verpflichtet, jedes zweite Jahr sowie innerhalb von drei Monaten nach Amtsantritt und nach Ausscheiden aus ihrem Amt dem Präsidenten des Rechnungshofes ihre Vermögensverhältnisse offenzulegen.
 (2) Offenzulegen sind:
@@ -51,7 +51,7 @@ erteilt werden.
 - 2. das Kapitalvermögen im Sinne des § 69 Abs. 1 Z 1 des Bewertungsgesetzes 1955 in einer Summe;
 - 3. Unternehmen und Anteilsrechte an Unternehmen unter Bezeichnung der Firma;
 - 4. die Verbindlichkeiten in einer Summe.
-(3) Der Präsident des Rechnungshofes hat im Fall außergewöhnlicher Vermögenszuwächse dem Präsidenten des Nationalrates beziehungsweise dem Präsidenten des Landtages zu berichten; diese können auch vom Präsidenten des Rechnungshofes jederzeit eine Berichterstattung verlangen. Zum Zweck der Berichterstattung kann der Präsident des Rechnungshofes die Vorlage des Vermögenssteuerbescheides einer der im Abs. 1 genannten Personen verlangen.
+(3) Der Präsident des Rechnungshofes hat im Fall außergewöhnlicher Vermögenszuwächse dem Präsidenten des Nationalrates beziehungsweise dem Präsidenten des Landtages zu berichten; diese können auch vom Präsidenten des Rechnungshofes jederzeit eine Berichterstattung verlangen. Zum Zweck der Berichterstattung kann der Präsident des Rechnungshofes die Vorlage des Vermögensteuerbescheides einer der im Abs. 1 genannten Personen verlangen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12010554","since":"1983-06-24"} -->
@@ -68,12 +68,12 @@ erteilt werden.
 (2) Jede Betätigung gemäß Abs. 1 bedarf überdies für die Bundesminister und Staatssekretäre der nachträglichen Genehmigung des Nationalrates und für die Mitglieder der Landesregierungen der nachträglichen Genehmigung des Landtages, von dem sie gewählt wurden. Eine solche Betätigung von Bundesministern, Staatssekretären, Mitgliedern der Landesregierungen erfolgt ehrenamtlich.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12012236","since":"1988-10-01","amended_by":"BGBl. Nr. 263/1988"} -->
+<!-- {"label":"§ 6","id":"NOR40000018","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
 
 § 6. (1) Der Nationalrat und der Bundesrat wählen aus ihrer Mitte nach dem Grundsatze der Verhältniswahl je einen eigenen Ausschuß (Unvereinbarkeitsausschuß), der über die Zulässigkeit der Beteiligung der Mitglieder des Nationalrates und des Bundesrates an den im § 4 aufgezählten Unternehmen zu entscheiden hat.
 (2) Die Mitglieder des Nationalrates oder Bundesrates, die eine der im § 4 bezeichneten Stellen bekleiden, haben innerhalb eines Monats nach erfolgtem Eintritt in diesen Vertretungskörper, und wenn die Bestellung zu einer solchen Stelle erst nach erfolgter Wahl geschah, innerhalb eines Monats nach der Bestellung dem Präsidenten oder Vorsitzenden des Vertretungskörpers hievon die Anzeige unter Angabe der Bezüge zu erstatten.
 (3) Über die Zulässigkeit der Beteiligung entscheidet der Unvereinbarkeitsausschuß mit einfacher Stimmenmehrheit; bei Stimmengleichheit, oder wenn sich die Vertreter der Partei, der das betreffende Mitglied des Nationalrates oder Bundesrates angehört, in ihrer Mehrheit gegen die Zulässigkeit der Beteiligung aussprechen, ist die Beteiligung unzulässig.
-(4) Mitglieder des Nationalrates oder Bundesrates üben die Funktion eines Mitgliedes des Aufsichtsrates in einer im § 4 aufgezählten Unternehmung, die gemäß Art. 126b Abs. 2 B-VG der Kontrolle des Rechnungshofes unterliegen, ehrenamtlich aus.
+(4) Mitglieder des Nationalrates oder Bundesrates üben die Funktion eines Mitgliedes des Aufsichtsrates in einer im § 4 aufgezählten Unternehmung, die gemäß Art. 126b Abs. 2 B-VG der Kontrolle des Rechnungshofes unterliegt, ehrenamtlich aus.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR12016233","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
@@ -118,8 +118,8 @@ erteilt werden.
 § 12. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12016234","since":"1997-07-04","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 13","id":"NOR40000019","since":"1999-09-04","amended_by":"BGBl. I Nr. 194/1999"} -->
 
-§ 13. (Verfassungsbestimmung) (1) § 2 (ausgenommen hinsichtlich der Amtsführenden Präsidenten des Landschulrates oder des Stadtschulrates für Wien) und § 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 treten mit 1. August 1997 in Kraft. Hinsichtlich der Amtsführenden Präsidenten des Landesschulrates (des Stadtschulrates für Wien) tritt § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 mit dem Zeitpunkt in Kraft, in dem für das betreffende Land des Amtsführenden Präsidenten eines Landesschulrates (des Stadtschulrates für Wien) § 32 des Übergangsgesetzes vom 1. Oktober 1920, in der Fassung BGBl. Nr. 368/1925, außer Kraft tritt.
+§ 13. (Verfassungsbestimmung) (1) § 2 (ausgenommen hinsichtlich der Amtsführenden Präsidenten des Landesschulrates oder des Stadtschulrates für Wien) und § 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 treten mit 1. August 1997 in Kraft. Hinsichtlich der Amtsführenden Präsidenten des Landesschulrates (des Stadtschulrates für Wien) tritt § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 mit dem Zeitpunkt in Kraft, in dem für das betreffende Land des Amtsführenden Präsidenten eines Landesschulrates (des Stadtschulrates für Wien) § 32 des Übergangsgesetzes vom 1. Oktober 1920, in der Fassung BGBl. Nr. 368/1925, außer Kraft tritt.
 (2) § 6a gilt für jene Mitglieder eines allgemeinen Vertretungskörpers, die nach dem 1. August 1997 als solche angelobt werden.
 (3) § 11 ist nicht anzuwenden, soweit ein Anrechnungsbetrag nach § 13 des Bundesbezügegesetzes, BGBl. I Nr. 64/1997, oder ein Überweisungsbetrag gemäß § 49h Abs. 3 des Bezügegesetzes, BGBl. Nr. 273/1972, oder entsprechender landesgesetzlicher Regelungen zu leisten ist.
