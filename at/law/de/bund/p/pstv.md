@@ -83,17 +83,18 @@ Zu § 10 Abs. 2
 (3) Die Anordnung der Bezirksverwaltungsbehörde nach § 15 Abs. 5 oder 6 des Gesetzes hat den Wortlaut der Berichtigung zu enthalten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12060812","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"§ 9","id":"NOR12065198","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
-Zu §§ 18 bis 21
-§ 9. (1) Für die Anzeige der Geburt ist der Vordruck nach Anlage 1 und 1a dieser Verordnung (Anm.: Die Anlagen sind nicht darstellbar.) zu verwenden.
+**Zu §§18 bis 21**
+§9. (1) Für die Anzeige der Geburt ist der Vordruck nach Anlage 1 und 1a dieser Verordnung (Anm.: Die Anlagen sind nicht darstellbar.) zu verwenden.
 (2) Bei der Anzeige der Geburt hat der Anzeigepflichtige, wenn er dazu in der Lage ist, vorzulegen:
 - 1. die Heiratsurkunde der Eltern des ehelichen oder die Geburtsurkunde (gegebenenfalls auch die Heiratsurkunde) der Mutter des unehelichen Kindes; gegebenenfalls den Nachweis der Auflösung oder Nichtigerklärung der Ehe;
 - 2. den Nachweis der Staatsangehörigkeit der Eltern (der Mutter);
-- 3. den Nachweis des ordentlichen Wohnsitzes der Eltern (der Mutter);
+- 3. den Nachweis des Hauptwohnsitzes der Eltern (der Mutter);
 - 4. die Erklärung über die Vornamensgebung;
-- 5. die Geburtsbestätigung, wenn die Geburt nicht vom Leiter einer Krankenanstalt angezeigt worden ist.
-(3) Der Standesbeamte hat weitere Urkunden zu verlangen, wenn die im Abs. 2 angeführten Urkunden zur ordnungsgemäßen Beurkundung der Geburt nicht ausreichen.
+- 5. den Nachweis über eine Bestimmung des Familiennamens der aus der Ehe stammenden Kinder;
+- 6. die Geburtsbestätigung, wenn die Geburt nicht vom Leiter einer Krankenanstalt angezeigt worden ist.
+(3) Der Standesbeamte hat weitere Urkunden zu verlangen, wenn die im Abs.2 angeführten Urkunden zur ordnungsgemäßen Beurkundung der Geburt nicht ausreichen.
 (4) Werden fehlende Urkunden nicht innerhalb angemessener Frist nachgereicht, so hat die Personenstandsbehörde die Eltern oder andere in Betracht kommende Personen zur Vorlage der Urkunden aufzufordern.
 (5) Können die erforderlichen Urkunden weder vom Anzeigepflichtigen noch von den Eltern beigebracht werden, so hat die Personenstandsbehörde die Urkunden, soweit ihr dies möglich ist, selbst zu beschaffen.
 
@@ -103,21 +104,21 @@ Zu §§ 18 bis 21
 § 10. Das Geschlecht des Kindes ist auf Grund der Anzeige der Krankenanstalt oder der Geburtsbestätigung (§ 9 Abs. 4 des Gesetzes) einzutragen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12060814","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"§ 11","id":"NOR12065200","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
-Zu §§ 27 und 28
-§ 11. (1) Für die Anzeige des Todes ist der Vordruck nach Anlage 9 und 9a dieser Verordnung, für die Anzeige der Geburt eines totgeborenen Kindes der Vordruck nach Anlage 2 und 2a dieser Verordnung (Anm.: Die Anlagen sind nicht darstellbar.) zu verwenden.
+**Zu §§27 und 28**
+§11. (1) Für die Anzeige des Todes ist der Vordruck nach Anlage 9 und 9a dieser Verordnung, für die Anzeige der Geburt eines totgeborenen Kindes der Vordruck nach Anlage 2 und 2a dieser Verordnung (Anm.: Die Anlagen sind nicht darstellbar.) zu verwenden.
 (2) Bei der Anzeige des Todes hat der Anzeigepflichtige, wenn er dazu in der Lage ist, vorzulegen:
 - 1. die Geburtsurkunde;
 - 2. die Heiratsurkunde über die letzte Eheschließung; gegebenenfalls den Nachweis der Auflösung der Ehe;
 - 3. den Nachweis der Staatsangehörigkeit;
-- 4. den Nachweis des letzten ordentlichen Wohnsitzes;
+- 4. den Nachweis des letzten Hauptwohnsitzes;
 - 5. die Todesbestätigung, wenn der Tod nicht vom Leiter einer Krankenanstalt angezeigt worden ist.
 (3) Bei der Anzeige einer Totgeburt hat der Anzeigepflichtige, wenn er dazu in der Lage ist, vorzulegen:
-- 1. die Heiratsurkunde der Eltern des ehelichen oder die Geburtsurkunde der Mutter des unehelichen Kindes;
-- 2. den Nachweis des ordentlichen Wohnsitzes der Eltern (der Mutter);
+- 1. die Heiratsurkunde der Eltern des ehelichen oder die Geburtsurkunde, allenfalls auch die Heiratsurkunde der Mutter des unehelichen Kindes; gegebenenfalls den Nachweis der Auflösung oder Nichtigerklärung der Ehe;
+- 2. den Nachweis des Hauptwohnsitzes der Eltern (der Mutter);
 - 3. die Geburtsbestätigung und die Todesbestätigung, wenn die Totgeburt nicht vom Leiter einer Krankenanstalt angezeigt worden ist.
-(4) Für den Fall, daß die nach Abs. 2, gegebenenfalls Abs. 3 verlangten Urkunden zur ordnungsgemäßen Beurkundung des Todes nicht ausreichen, gilt § 9 Abs. 4 und 5 dieser Verordnung sinngemäß für die nächsten Angehörigen des Verstorbenen anstelle der Eltern des Kindes.
+(4) Für den Fall, daß die nach Abs.2, gegebenenfalls Abs.3 verlangten Urkunden zur ordnungsgemäßen Beurkundung des Todes nicht ausreichen, gilt §9 Abs.4 und 5 dieser Verordnung sinngemäß für die nächsten Angehörigen des Verstorbenen anstelle der Eltern des Kindes.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12060815","since":"1984-01-01"} -->
@@ -182,7 +183,7 @@ Zu § 38
 (4) Totgeburten sind von der in Abs. 3 genannten Personenstandsbehörde dem Österreichischen Statistischen Zentralamt mitzuteilen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12062494","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
+<!-- {"label":"§ 18","id":"NOR12065201","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
 § 18. (1) Die Personenstandsbehörde, die das Geburtenbuch führt, hat mitzuteilen
 - 1. die Anerkennung der Vaterschaft zu einem minderjährigen unehelichen Kind dem Jugendwohlfahrtsträger;
@@ -197,34 +198,32 @@ Zu § 38
   - b) der Personenstandsbehörde, die das Geburtenbuch eines Kindes des Legitimierten führt, sofern sich die namensrechtliche Wirkung auf das Kind erstreckt;
   - c) der Staatsbürgerschaftsevidenzstelle des Kindes, wenn der Vater oder die Mutter österreichischer Staatsbürger ist;
   - d) dem Jugendwohlfahrtsträger, wenn der Legitimierte minderjährig ist;
-- 5. die Namensgebung durch den Ehemann der Mutter oder durch den Vater
-  - a) der Staatsbürgerschaftsevidenzstelle des Kindes, wenn es österreichischer Staatsbürger ist;
-  - b) dem Jugendwohlfahrtsträger;
-- 6. die Feststellung der Unehelichkeit eines Kindes, das als ehelich beurkundet war
+- 5. die Feststellung der Unehelichkeit eines Kindes, das als ehelich beurkundet war
   - a) der Personenstandsbehörde, die das Ehebuch des Kindes führt;
   - b) der Personenstandsbehörde, die das Geburtenbuch eines unmittelbaren Nachkommen des Kindes führt, wenn sich die namensrechtliche Wirkung auf diesen erstreckt;
   - c) der Staatsbürgerschaftsevidenzstelle des Kindes, wenn die zunächst als Vater vermutete Person oder die Mutter österreichischer Staatsbürger ist;
   - d) dem Jugendwohlfahrtsträger, wenn das Kind minderjährig ist;
-- 7. die Annahme an Kindesstatt
+- 6. die Annahme an Kindesstatt
   - a) der Personenstandsbehörde, die das Ehebuch des Wahlkindes führt;
   - b) der Personenstandsbehörde, die das Geburtenbuch eines Kindes des Wahlkindes führt, sofern sich die namensrechtliche Wirkung auf das Kind erstreckt;
   - c) der Staatsbürgerschaftsevidenzstelle, wenn sich der Familienname des Wahlkindes, das österreichischer Staatsbürger ist, geändert hat;
-- 8. die Änderung des Familiennamens einer Person als Wirkung eines Vorgangs nach Z 3 bis 7
+- 7. die Änderung des Familiennamens einer Person als Wirkung eines Vorgangs nach Z 3 bis 7
   - a) der Bundespolizeidirektion Wien, wenn die Person das 14. Lebensjahr vollendet hat;
   - b) der Wählerevidenz, wenn die Person österreichischer Staatsbürger ist und das 18. Lebensjahr vollendet hat;
   - c) der Staatsbürgerschaftsevidenzstelle, wenn die Person österreichischer Staatsbürger ist und die Änderung des Familiennamens nicht bereits bei Mitteilung der Legitimation (Z 3 lit. c) oder der Ehelicherklärung (Z 4 lit. c) bekanntgegeben wurde;
   - d) dem Militärkommando, wenn der Mann österreichischer Staatsbürger ist, das 17. Lebensjahr vollendet hat und das Jahr, in dem er das 65. Lebensjahr vollendet, noch nicht abgelaufen ist;
+- 8. (Anm.: Z 9 erhielt irrtümlich nicht die Bezeichnung Z 8)
 - 9. die Änderung der Staatsangehörigkeit des Kindes der Personenstandsbehörde, die das Ehebuch des Kindes führt.
 (2) Die Personenstandsbehörde, die das Ehebuch führt, hat mitzuteilen:
 - 1. die Nichtigerklärung der Ehe und die Feststellung des Nichtbestehens der Ehe
   - a) der Staatsbürgerschaftsevidenzstelle, wenn sich der Familienname des früheren Ehegatten, der österreichischer Staatsbürger ist, geändert hat;
   - b) der Bundespolizeidirektion Wien, wenn sich der Familienname des früheren Ehegatten geändert hat;
   - c) der Wählerevidenz, wenn sich der Familienname des früheren Ehegatten, der österreichischer Staatsbürger ist, geändert hat;
-- 2. Die Wiederannahme des früheren Familiennamens und die Untersagung der Namensführung
-  - a) der Staatsbürgerschaftsevidenzstelle, wenn der frühere Ehegatte österreichischer Staatsbürger ist;
+- 2. Die Wiederannahme eines (des) früheren Familiennamens und die Voran- oder Nachstellung des früheren Familiennamens
+  - a) der Staatsbürgerschaftsevidenzstelle, wenn die Person, deren Familienname sich geändert hat, österreichischer Staatsbürger ist;
   - b) der Bundespolizeidirektion Wien;
-  - c) der Wählerevidenz, wenn der frühere Ehegatte österreichischer Staatsbürger ist;
-  - d) dem Militärkommando, wenn der Mann österreichischer Staatsbürger ist, das 17. Lebensjahr vollendet hat und das Jahr, in dem er das 65. Lebensjahr vollendet, noch nicht abgelaufen ist.
+  - c) der Wählerevidenz, wenn die Person, deren Familienname sich geändert hat, österreichischer Staatsbürger ist und das 18. Lebensjahr vollendet hat;
+  - d) dem Militärkommando, wenn die Person, deren Familienname sich geändert hat, männlichen Geschlechts und österreichischer Staatsbürger ist, das 17. Lebensjahr vollendet hat und das Jahr, in dem sie das 65. Lebensjahr vollendet, noch nicht abgelaufen ist.
 (3) Die Personenstandsbehörde, die eine Eintragung nach § 11 Abs. 3 oder 4 des Gesetzes vorgenommen hat, hat dies mitzuteilen
 - 1. den für die Eintragung eines Vermerks in Betracht kommenden Personenstandsbehörden;
 - 2. der Staatsbürgerschaftsevidenzstelle des Antragstellers, des Ehegatten und der minderjährigen Kinder;
@@ -239,11 +238,11 @@ Zu § 38
 § 18a. Die Gemeinde Wien hat die Anerkennung der Vaterschaft zu einem minderjährigen unehelichen Kind, dessen Geburt nicht in einem inländischen Geburtenbuch eingetragen ist, dem Jugendwohlfahrtsträger mitzuteilen, sofern das Kind seinen gewöhnlichen Aufenthalt, mangels eines solchen seinen Aufenthalt im Inland hat.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12060822","since":"1984-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR12065202","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
 § 19. (1) Mitteilungen an die Personenstandsbehörden haben zu enthalten:
 - 1. die Bezeichnung der Eintragung, auf die sich die Mitteilung bezieht;
-- 2. Familiennamen, Vornamen sowie Tag, Ort und Eintragung der Geburt, auf die sich die Mitteilung bezieht;
+- 2. Familiennamen, gemeinsame Familiennamen, Vornamen sowie Tag, Ort und Eintragung der Geburt, auf die sich die Mitteilung bezieht;
 - 3. die Bezeichnung des Vorgangs, der Anlaß der Mitteilung ist, gegebenenfalls den Tag des Eintritts der Rechtskraft oder der Wirkung.
 (2) Mitteilungen an andere Behörden, das Österreichische Statistische Zentralamt ausgenommen, haben die Angaben nach Abs. 1 Z 2 und 3 sowie die Wohnanschrift der in der Mitteilung angeführten Personen zu enthalten.
 (3) Für die Mitteilung der Geburt an das Österreichische Statistische Zentralamt ist der Vordruck nach Anlage 1a (Lebendgeburt) bzw. 2a (Totgeburt) dieser Verordnung, für die Mitteilung des Todes der Vordruck nach Anlage 9a dieser Verordnung (Anm.: Die Anlagen sind nicht darstellbar.), für die Mitteilung der Eheschließung ein besonderer für diesen Zweck bestimmter Vordruck zu verwenden.
@@ -275,14 +274,14 @@ Zu § 38
 - 3. die Bezeichnung des Vorgangs, der Anlaß der Mitteilung ist, gegebenenfalls den Tag des Eintritts der Rechtskraft oder der Wirkung.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12060824","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"§ 21","id":"NOR12065199","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
 Zu §§ 42 bis 44
 § 21. (1) Verlobte, deren Personalstatut das österreichische Recht ist, haben zur Beurteilung ihrer Ehefähigkeit vorzulegen:
 - 1. wenn sie ledig und voll geschäftsfähig sind,
   - a) eine Abschrift aus dem Geburtenbuch, deren Ausstellung nicht länger als sechs Monate zurückliegt, oder eine einer solchen entsprechende Urkunde;
   - b) den Staatsbürgerschaftsnachweis;
-  - c) den Nachweis des ordentlichen Wohnsitzes, gegebenenfalls auch des Aufenthaltes;
+  - c) den Nachweis des Hauptwohnsitzes, gegebenenfalls auch des Aufenthaltes;
   - d) gegebenenfalls den Gerichtsbeschluß über die Volljährigerklärung;
 - 2. wenn sie beschränkt geschäftsfähig oder nicht ehemündig sind, außer den in Z 1 angeführten Urkunden:
   - a) männliche Verlobte zwischen 18 und 19 Jahren und weibliche Verlobte zwischen 15 und 16 Jahren den Gerichtsbeschluß über die Ehemündigerklärung;
@@ -297,10 +296,10 @@ Zu §§ 42 bis 44
 (4) Kann ein Verlobter eine Bestätigung der Ehefähigkeit (Abs. 2 Z 1) nicht beibringen, obwohl er sie erlangen könnte, so ist eine Rechtsauskunft des Landeshauptmannes (§ 50 des Gesetzes) einzuholen. Das gleiche gilt, wenn der Standesbeamte trotz der vorgelegten Urkunden rechtliche Zweifel an der Ehefähigkeit hat.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12060825","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"§ 22","id":"NOR12065203","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
-§ 22. (1) Die Verlobten sind auf die Rechtsvorschriften über ihre Namensführung hinzuweisen, vor allem auf Erklärungen, die nur vor oder bei der Eheschließung abgegeben werden können.
-(2) Die Verlobten sind nach gemeinsamen vorehelichen Kindern und weiteren Personen zu befragen, die für eine Erstreckung der namensrechtlichen Wirkungen einer Legitimation in Betracht kommen und von den Voraussetzungen und Wirkungen der Legitimation in Kenntnis zu setzen. Die Verlobten haben die für die Verständigung nach § 54 Abs. 4 des Gesetzes erforderlichen Auskünfte zu geben und die erforderlichen Urkunden vorzulegen; zur Beschaffung von Urkunden nur zu diesem Zweck sind sie jedoch nicht verpflichtet.
+§22. (1) Die Verlobten sind auf die Rechtsvorschriften über ihre Namensführung und die Namensführung der aus der Ehe stammenden Kinder hinzuweisen, vor allem auf Erklärungen, die nur vor oder bei der Eheschließung abgegeben werden können.
+(2) Die Verlobten sind nach gemeinsamen vorehelichen Kindern und weiteren Personen zu befragen, die für eine Erstreckung der namensrechtlichen Wirkungen einer Legitimation in Betracht kommen und von den Voraussetzungen und Wirkungen der Legitimation in Kenntnis zu setzen. Die Verlobten haben die für die Verständigung nach §54 Abs.4 des Gesetzes erforderlichen Auskünfte zu geben und die erforderlichen Urkunden vorzulegen; zur Beschaffung von Urkunden nur zu diesem Zweck sind sie jedoch nicht verpflichtet.
 (3) Für den Eintritt der namensrechtlichen Wirkungen der Legitimation erforderliche Erklärungen sind, wenn dies ohne größeren Verwaltungsaufwand möglich ist, zu beurkunden oder zu beglaubigen und unverzüglich der Personenstandsbehörde, die das Geburtenbuch des Kindes führt, zu übermitteln.
 
 ## § 23
@@ -315,10 +314,10 @@ Zu §§ 42 bis 44
 (2) Legen Verlobte Erklärungen und Nachweise schriftlich vor, so haben sie gleichfalls den Vordruck nach Anlage 6 zu verwenden. Die Personenstandsbehörde kann, wenn die Ehefähigkeit auf Grund dieser Unterlagen nicht ermittelt werden kann, die Verlobten zur Vorlage ergänzender Erklärungen und Nachweise auffordern.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12060828","since":"1984-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR12065204","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
-Zu § 45
-§ 25. Wird die Ausstellung eines Ehefähigkeitszeugnisses beantragt, so hat der Antragsteller für sich und den anderen Verlobten die in § 21 angeführten Urkunden vorzulegen.
+**Zu §45**
+§25. Wird die Ausstellung eines Ehefähigkeitszeugnisses beantragt, so hat der Antragsteller für sich und den anderen Verlobten die in §21 angeführten Unterlagen vorzulegen; er ist auf die Rechtsvorschriften über die Namensführung nach der Eheschließung und über die Namensführung der aus der Ehe stammenden Kinder hinzuweisen, vor allem auf Erklärungen, die nur vor oder bei der Eheschließung abgegeben werden können.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12060829","since":"1984-01-01"} -->
@@ -340,12 +339,12 @@ Zu § 47
 (2) Die Zeugen müssen mindestens 18 Jahre alt sein, die Sprache, in der die Trauung stattfindet, verstehen und dürfen nicht nach ihrer Körper- oder Geistesbeschaffenheit unvermögend sein, ein Zeugnis abzulegen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12060832","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"§ 29","id":"NOR12065205","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
 Zu § 49
-§ 29. (1) In der Geburtsanzeige und im Geburtenbuch sind der Geschlechtsname und der frühere Ehename des Vaters und der Mutter des Kindes anzuführen, wenn sie für die Namensführung des Kindes von Bedeutung sind.
-(2) In der Niederschrift (den Erklärungen) zur Ermittlung der Ehefähigkeit und im Ehebuch ist der Geschlechtsname der Verlobten anzuführen; weiter der frühere Ehename der Verlobten, wenn er für die Namensführung der Ehegatten von Bedeutung ist.
-(3) In der Todesanzeige und im Sterbebuch sowie im Buch für Todeserklärungen ist der Geschlechtsname des Verstorbenen anzuführen.
+§ 29. (1) In der Geburtsanzeige und im Geburtenbuch ist jeweils zusätzlich zum Familiennamen des Vaters/der Mutter des Kindes der gemeinsame Familienname anzuführen.
+(2) In der Niederschrift (den Erklärungen) zur Ermittlung der Ehefähigkeit und im Ehebuch ist jeweils zusätzlich zum Familiennamen jedes Verlobten der gemeinsame Familienname anzuführen.
+(3) Gemeinsamer Familienname einer Person ist der Familienname oder der Teil eines Familiennamens, der anläßlich der Eheschließung zum gemeinsamen Familiennamen wurde oder bestimmt wurde.
 (4) Geschlechtsname ist der Familienname, den eine Person zu führen hat, wenn von den namensrechtlichen Wirkungen einer Ehe abgesehen wird.
 
 ## § 30
@@ -362,18 +361,18 @@ Zu § 53
 (2) Der Standesbeamte hat für die Beurkundung und Beglaubigung von Erklärungen nach der in Abs. 1 angeführten Bestimmung Vordrucke nach den Anlagen 13 bis 18 dieser Verordnung zu verwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12060835","since":"1984-01-01"} -->
+<!-- {"label":"§ 32","id":"NOR12065206","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
 Zu § 54
 § 32. (1) Wird die Erklärung dem Standesbeamten übermittelt, so ist auf der Erklärung der Tag des Einlangens festzuhalten.
-(2) Ist die Geburt oder die Ehe nicht in einem inländischen Geburtenbuch oder Ehebuch eingetragen, so hat der Standesbeamte die Entgegennahme der Erklärung gemäß § 54 Abs. 2 zweiter Satz des Gesetzes zu bestätigen.
+(2) Ist die Geburt oder die Ehe nicht in einem inländischen Geburtenbuch oder Ehebuch eingetragen, so hat der Standesbeamte die Entgegennahme der Erklärung gemäß § 54 Abs. 2 Z 6 des Gesetzes zu bestätigen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12060836","since":"1984-01-01"} -->
+<!-- {"label":"§ 33","id":"NOR12065207","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
 Zu § 55
 § 33. (1) Die Personenstandsbehörde hat auf Antrag Bestätigungen auszustellen über
-- 1. die Geburt und die Eheschließung einer Person zur Vorlage bei Finanzbehörden,
+- 1. die Geburt einer Person zur Vorlage bei Finanzbehörden.
 - 2. die Geburt und den Tod einer Person zur Vorlage bei Trägern der Sozialversicherung.
 (2) Die Bestätigung hat alle für ihren bestimmungsgemäßen Gebrauch notwendigen Angaben, soweit sie sich aus den der Personenstandsbehörde zur Verfügung stehenden Unterlagen ergeben, zu enthalten; weiter einen Hinweis auf den ausschließlichen Verwendungszweck der Bestätigung und über deren allfällige Befreiung von Verwaltungsabgaben und Gebühren.
 
@@ -384,18 +383,32 @@ Zu § 55
 §34. Diese Verordnung tritt mit 1.Jänner 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12062498","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
+<!-- {"label":"Anl. 1","id":"NOR12065208","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
 Anlage 1
---------
-(Anm.: Die Anlage ist nicht darstellbar.)
+-------------
+Vorderseite
+(Anm.: Anlage 1 (Vorderseite) nicht darstellbar, es wird daher auf
+die gedruckte Form des BGBl. verwiesen.)
+Anlage 1
+-------------
+Rückseite
+(Anm.: Anlage 1 (Rückseite) nicht darstellbar, es wird daher auf
+die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 1a
-<!-- {"label":"Anl. 1a","id":"NOR12064969","since":"1995-01-01","amended_by":"BGBl. Nr. 1071/1994"} -->
+<!-- {"label":"Anl. 1a","id":"NOR12065209","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
 Anlage 1a
----------
-(Anm.: Anlage nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
+-------------
+Vorderseite
+(Anm.: Anlage 1a (Vorderseite) nicht darstellbar, es wird daher auf
+die gedruckte Form des BGBl. verwiesen.)
+Anlage 1a
+-------------
+Rückseite
+(Anm.: Anlage 1a (Rückseite) nicht darstellbar, es wird daher auf
+die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12060840","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
@@ -412,11 +425,11 @@ Anlage 2a
 (Anm.: Anlage nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12060842","since":"1984-01-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR12065210","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
-Anlage 3
---------
-(Anm.: Die Anlage ist nicht darstellbar.)
+**Anlage 3**
+----------
+(Anm.: Anlage 3 nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR12060843","since":"1984-01-01"} -->
@@ -440,53 +453,86 @@ Anlage 5
 (Anm.: Die Anlage ist nicht darstellbar.)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR12060846","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"Anl. 6","id":"NOR12065211","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
 Anlage 6
---------
-(Anm.: Die Anlage ist nicht darstellbar.)
+---------------------
+1. Blatt Vorderseite
+(Anm.: Anlage 6 (1. Blatt Vorderseite) nicht darstellbar, es wird
+daher auf die gedruckte Form des BGBl. verwiesen.)
+Anlage 6
+---------------------
+1. Blatt Rückseite
+(Anm.: Anlage 6 (1. Blatt Rückseite) nicht darstellbar, es wird
+daher auf die gedruckte Form des BGBl. verwiesen.)
+Anlage 6
+---------------------
+2. Blatt Vorderseite
+(Anm.: Anlage 6 (2. Blatt Vorderseite) nicht darstellbar, es wird
+daher auf die gedruckte Form des BGBl. verwiesen.)
+Anlage 6
+---------------------
+2. Blatt Rückseite
+(Anm.: Anlage 6 (2. Blatt Rückseite) nicht darstellbar, es wird
+daher auf die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR12060847","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"Anl. 7","id":"NOR12065212","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
 Anlage 7
---------
-(Anm.: Die Anlage ist nicht darstellbar.)
+-----------
+Rückseite
+(Anm.: Anlage 7 (Rückseite) nicht darstellbar, es wird daher auf die
+gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR12060848","since":"1984-01-01"} -->
+<!-- {"label":"Anl. 8","id":"NOR12065213","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
 Anlage 8
---------
-(Anm.: Die Anlage ist nicht darstellbar.)
+----------
+(Anm.: Anlage 8 nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 8a
-<!-- {"label":"Anl. 8a","id":"NOR12060849","since":"1984-01-01"} -->
+<!-- {"label":"Anl. 8a","id":"NOR12065214","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
 Anlage 8a
----------
-(Anm.: Die Anlage ist nicht darstellbar.)
+-----------
+(Anm.: Anlage 8a nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR12062499","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
+<!-- {"label":"Anl. 9","id":"NOR12065215","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
 Anlage 9
---------
-(Anm.: Die Anlage ist nicht darstellbar.)
+-------------
+Vorderseite
+(Anm.: Anlage 9 (Vorderseite) nicht darstellbar, es wird daher auf
+die gedruckte Form des BGBl. verwiesen.)
+Anlage 9
+-------------
+Rückseite
+(Anm.: Anlage 9 (Rückseite) nicht darstellbar, es wird daher auf
+die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 9a
-<!-- {"label":"Anl. 9a","id":"NOR12060851","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"Anl. 9a","id":"NOR12065216","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
 Anlage 9a
----------
-(Anm.: Die Anlage ist nicht darstellbar.)
+-------------
+Vorderseite
+(Anm.: Anlage 9a (Vorderseite) nicht darstellbar, es wird daher auf
+die gedruckte Form des BGBl. verwiesen.)
+Anlage 9a
+-------------
+Rückseite
+(Anm.: Anlage 9a (Rückseite) nicht darstellbar, es wird daher auf
+die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR12060852","since":"1984-01-01"} -->
+<!-- {"label":"Anl. 10","id":"NOR12065217","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
-Anlage 10
----------
-(Anm.: Die Anlage ist nicht darstellbar.)
+**Anlage 10**
+-------------
+(Anm.: Anlage 10 nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 10a
 <!-- {"label":"Anl. 10a","id":"NOR12062504","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
@@ -510,11 +556,11 @@ Anlage 11a
 (Anm.: Die Anlage ist nicht darstellbar.)
 
 ## Anl. 12
-<!-- {"label":"Anl. 12","id":"NOR12060855","since":"1984-01-01"} -->
+<!-- {"label":"Anl. 12","id":"NOR12065218","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
-Anlage 12
----------
-(Anm.: Die Anlage ist nicht darstellbar.)
+**Anlage 12**
+-------------
+(Anm.: Anlage 12 nicht darstellbar, es wird daher auf die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 13
 <!-- {"label":"Anl. 13","id":"NOR12062500","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
@@ -530,25 +576,55 @@ Anlage 14
 (Anm.: Die Anlage ist nicht darstellbar.)
 
 ## Anl. 15
-<!-- {"label":"Anl. 15","id":"NOR12060858","since":"1986-04-12","amended_by":"BGBl. Nr. 193/1986"} -->
+<!-- {"label":"Anl. 15","id":"NOR12065219","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
 Anlage 15
----------
-(Anm.: Die Anlage ist nicht darstellbar.)
+-------------
+Vorderseite
+(Anm.: Anlage 15 (Vorderseite) nicht darstellbar, es wird daher auf
+die gedruckte Form des BGBl. verwiesen.)
+Anlage 15
+-------------
+Rückseite
+(Anm.: Anlage 15 (Rückseite) nicht darstellbar, es wird daher auf
+die gedruckte Form des BGBl. verwiesen.)
+
+## Anl. 15a
+<!-- {"label":"Anl. 15a","id":"NOR12065220","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
+
+Anlage 15a
+-------------
+Vorderseite
+(Anm.: Anlage 15a (Vorderseite) nicht darstellbar, es wird daher auf
+die gedruckte Form des BGBl. verwiesen.)
+Anlage 15a
+-------------
+Rückseite
+(Anm.: Anlage 15a (Rückseite) nicht darstellbar, es wird daher auf
+die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 16
-<!-- {"label":"Anl. 16","id":"NOR12062501","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
+<!-- {"label":"Anl. 16","id":"NOR12065221","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
 Anlage 16
----------
-(Anm.: Die Anlage ist nicht darstellbar.)
+-------------
+Vorderseite
+(Anm.: Anlage 16 (Vorderseite) nicht darstellbar, es wird daher auf
+die gedruckte Form des BGBl. verwiesen.)
+Anlage 16
+-------------
+Rückseite
+(Anm.: Anlage 16 (Rückseite) nicht darstellbar, es wird daher auf
+die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 17
-<!-- {"label":"Anl. 17","id":"NOR12062502","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
+<!-- {"label":"Anl. 17","id":"NOR12065222","since":"1995-05-18","amended_by":"BGBl. Nr. 336/1995"} -->
 
 Anlage 17
----------
-(Anm.: Die Anlage ist nicht darstellbar.)
+-------------
+Vorderseite
+(Anm.: Anlage 17 (Vorderseite) nicht darstellbar, es wird daher auf
+die gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 18
 <!-- {"label":"Anl. 18","id":"NOR12062503","since":"1989-07-01","amended_by":"BGBl. Nr. 305/1989"} -->
