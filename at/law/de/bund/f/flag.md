@@ -654,6 +654,14 @@ Diese Forderungen sind ausschließlich zur Aufrechnung gegen Abgänge des Ausgle
 (9) Die flüssigen Mittel des Reservefonds für Familienbeihilfen sind von der Österreichischen Bundesfinanzierungsagentur nach dem Bundesgesetz vom 4. Dezember 1992, BGBl. Nr. 763/1992, auf ein Sonderkonto des Bundes unter der Bezeichnung „Reservefonds für Familienbeihilfen“ im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie bestmöglich so anzulegen, dass darüber bei Bedarf verfügt werden kann.
 (10) Der Reservefonds für Familienbeihilfen ist von allen Abgaben befreit.
 
+## § 40a
+<!-- {"label":"§ 40a","id":"NOR40007774","since":"2000-06-01"} -->
+
+§ 40a. Abweichend von § 40 werden
+- 1. die flüssigen Mittel des Reservefonds für Familienbeihilfen aus dem Jahre 1999 in Höhe von 3 848 Millionen Schilling und
+- 2. 4 352 Millionen Schilling zu Lasten der Gebarung des Ausgleichsfonds für Familienbeihilfen des Jahres 2000
+dem beim Hauptverband eingerichteten Ausgleichsfonds der Träger der Pensionsversicherung als Beitrag zur Finanzierung der Ersatzzeiten der Kindererziehung (§ 447g Abs. 3 Z 1 lit. b des Allgemeinen Sozialversicherungsgesetzes) bis 31. Oktober 2000 zugeführt.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12095440","since":"1994-01-01","amended_by":"BGBl. Nr. 818/1993"} -->
 
