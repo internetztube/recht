@@ -536,11 +536,6 @@ leistet, hat für die Dauer eines solchen Zivildienstes Anspruch auf Entschädig
 - 1. die Pauschalentschädigung gemäß § 36 Abs. 1 HGG vom Bundesminister für Inneres bei der Entlassung aus diesem Zivildienst und
 - 2. die Entschädigungsbeträge, die über die Pauschalentschädigung hinausgehen, von der Bezirksverwaltungsbehörde unverzüglich nach Zustellung des Bescheides über die Zuerkennung der Entschädigung gemäß § 36 Abs. 2 HGG.
 
-## § 35
-<!-- {"label":"§ 35","id":"NOR12061658","since":"1986-12-24"} -->
-
-§ 35. Die Bestimmungen des Arbeitsplatz-Sicherungsgesetzes, BGBl. Nr. 154/1956, mit Ausnahme des § 5 sind auf Zivildienstleistende sinngemäß anzuwenden.
-
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12061659","since":"1986-12-24"} -->
 
