@@ -759,29 +759,29 @@ Sprengelrichter
 (2) Für die Sprengelrichter dürfen keine eigenen Gerichtsabteilungen eröffnet werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40002029","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 66","id":"NOR40014190","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Gehalt des Richters
 § 66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 ____________________________________________________________________
 in der Gehaltsgruppe
-in der ____________________________________________________
+in der _____________________________________________
 Gehalts- R 1a R 1b R 2 R 3
-stufe ____________________________________________________
+stufe _____________________________________________
 Schilling
 ____________________________________________________________________
-1 37 974 37 974 - -
-2 43 696 43 696 - -
-3 48 898 48 898 - -
-4 54 100 54 100 60 342 -
-5 59 301 60 862 66 584 81 149
-6 63 984 65 544 72 826 88 432
-7 67 624 69 185 79 069 95 715
-8 70 746 72 307 84 791 107 439
+1 38 474 38 474 - -
+2 44 196 44 196 - -
+3 49 398 49 398 - -
+4 54 600 54 600 60 842 -
+5 59 801 61 362 67 084 81 649
+6 64 484 66 044 73 326 88 932
+7 68 124 69 685 79 569 96 215
+8 71 246 72 807 85 291 107 939
 Ein festes Gehalt gebührt:
-- 1. dem Präsidenten des Oberlandesgerichtes im Ausmaß von 118 826 S,
-- 2. dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 118 397 S,
-- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 130 752 S.
+- 1. dem Präsidenten des Oberlandesgerichtes im Ausmaß von 119 326 S,
+- 2. dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 118 897 S,
+- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 131 252 S.
 (2) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit. Die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 gerundeten Dienstzeit von acht Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (3) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft.
 (4) Der Richter der Gehaltsgruppe R 1a oder R 1b erreicht die Gehaltsstufe 4 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
@@ -804,12 +804,12 @@ Ein festes Gehalt gebührt:
 (12) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt bis einschließlich der Gehaltsstufe 7 eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 7 der Gehaltsgruppe R 2 und in der Gehaltsstufe 8 auf das Gehalt der Gehaltsstufe 8 der Gehaltsgruppe R 2.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40002031","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 67","id":"NOR40014191","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Gehalt des Richteramtsanwärters
 § 67. Das Gehalt beträgt
-- 1. für Richteramtsanwärter ohne Prüfung 24 547 S und
-- 2. für Richteramtsanwärter mit Prüfung 25 232 S.
+- 1. für Richteramtsanwärter ohne Prüfung 25 047 S und
+- 2. für Richteramtsanwärter mit Prüfung 25 732 S.
 § 66 Abs. 3 erster Satz ist anzuwenden.
 
 ## § 68
@@ -1832,7 +1832,7 @@ Karenzurlaub
 § 166b. Auf Karenzurlaube, die gemäß § 75 in der bis zum Ablauf des 30. Juni 1997 geltenden Fassung gewährt worden sind, ist § 75 in dieser Fassung weiterhin anzuwenden.
 
 ## § 166c
-<!-- {"label":"§ 166c","id":"NOR40020400","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+<!-- {"label":"§ 166c","id":"NOR40020415","since":"2001-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001
 Versetzung in den Ruhestand
@@ -1878,7 +1878,7 @@ bis einschließlich 1. Oktober 1940 ............... 720.
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40002037","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 168","id":"NOR40014195","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Planstellen und ihre Zuordnung zu den Gehaltsgruppen I bis III
 § 168. (1) Für die in den Gehaltsgruppen I bis III ernannten Richter sind folgende Planstellen vorgesehen:
@@ -1909,27 +1909,27 @@ Senatspräsident des Obersten Gerichtshofes
 (2) Das Gehalt der Richter der Gehaltsgruppen I bis III wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 ____________________________________________________________________
 in der Gehaltsgruppe
-in der ____________________________________________________
+in der ___________________________________________
 Gehaltsstufe I II III
-_______________________________________________________
+___________________________________________
 Schilling
 ____________________________________________________________________
-1 25 868 - -
-2 28 658 - -
-3 31 451 - -
-4 34 244 - -
-5 37 036 - -
-6 39 829 - -
-7 42 625 - -
-8 44 456 46 798 -
-9 47 110 49 589 50 243
-10 49 766 52 383 53 035
-11 52 425 55 177 58 623
-12 55 079 57 970 67 002
-13 57 732 60 759 69 794
-14 60 526 66 344 72 588
-15 63 318 71 929 75 378
-16 66 113 74 724 78 172
+1 26 368 - -
+2 29 158 - -
+3 31 951 - -
+4 34 744 - -
+5 37 536 - -
+6 40 329 - -
+7 43 125 - -
+8 44 956 47 298 -
+9 47 610 50 089 50 743
+10 50 266 52 883 53 535
+11 52 925 55 677 59 123
+12 55 579 58 470 67 502
+13 58 232 61 259 70 294
+14 61 026 66 844 73 088
+15 63 818 72 429 75 878
+16 66 613 75 224 78 672
 (3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 gerundeten Dienstzeit von sechs Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 anzuwenden.
 (4) Der Richter der Gehaltsgruppe I erreicht die Gehaltsstufe 8 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
 (5) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
