@@ -3709,6 +3709,14 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 (3) Einem Staatsanwalt, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Staatsanwalt mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 283,8 Euro.
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 5/1999)
 
+## § 114a
+<!-- {"label":"§ 114a","id":"NOR40034649","since":"2002-09-01"} -->
+
+UNTERABSCHNITT B
+Lehrer
+Dienstzulage gemäß § 58 Abs. 1
+§ 114a. Auf Lehrer, die mit Wirksamkeit vor dem 1. September 2002 zu Abteilungsvorständen (Abteilungsleitern) an Pädagogischen Akademien und Religionspädagogischen Akademien für Übungsschulen, die Pädagogischen Akademien eingegliedert sind, ernannt oder betraut worden sind, ist § 58 Abs. 2 in der bis zum 31. August 2002 geltenden Fassung weiter anzuwenden, wenn es für sie günstiger ist.
+
 ## § 115
 <!-- {"label":"§ 115","id":"NOR40035133","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
 
