@@ -599,6 +599,11 @@ umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 bis 3 angeführten Geldleistun
 (8) Der Beamte, dessen Bezüge nach § 13 Abs. 5 letzter Satz gekürzt sind, hat Pensionsbeiträge auch von den durch die Kürzung entfallenden Bezügen zu leisten.
 (8a) Der Beamte, dessen Bezüge nach Art. I § 4 Abs. 1 des Bezügebegrenzungsgesetzes, BGBl. I Nr. 64/1997, stillgelegt worden sind, hat Pensionsbeiträge auch von den stillgelegten Bezügen zu entrichten.
 (9) Der Pensionsbeitrag ist von den Bezügen des Beamten einzubehalten. Soweit gesetzlich nicht anderes bestimmt ist, hat der Beamte für die Monate der ruhegenußfähigen Bundesdienstzeit, in denen ihm keine Bezüge gebühren, die Pensionsbeiträge einzuzahlen. In diesem Fall kann der zuständige Bundesminister aus besonders berücksichtigungswürdigen Gründen Zahlungserleichterungen (Stundung, Ratenzahlung) gewähren. Bescheide, mit denen Pensionsbeiträge vorgeschrieben werden, sind nach dem VVG zu vollstrecken.
+(9a) Für die Dauer eines für zeitabhängige Rechte anrechenbaren Karenzurlaubes ist der zu leistende Pensionsbeitrag wie folgt zu bemessen:
+- 1. Ist der Karenzurlaub von Gesetzes wegen eingetreten oder übersteigt er die Dauer von sechs Monaten nicht, so ist der Pensionsbeitrag von demjenigen Monatsbezug zu leisten, der dem Beamten gebühren würde, wenn er nicht karenziert worden wäre.
+- 2. Wurde der Karenzurlaub auf Antrag gewährt, so bildet
+  - a) für Beamte der Besoldungsgruppen des Allgemeinen Verwaltungsdienstes, des Exekutivdienstes und des Militärischen Dienstes derjenige Monatsbezug die Bemessungsgrundlage für den Pensionsbeitrag, der dem Beamten im Fall der von ihm selbst zu vertretenden Abberufung von seinem Arbeitsplatz gebühren würde,
+  - b) für die übrigen Beamten derjenige Monatsbezug die Bemessungsgrundlage für den Pensionsbeitrag, der dem Beamten gebühren würde, wenn er ohne Zuweisung einer neuen Verwendung von seinem bisherigen Arbeitsplatz abberufen worden wäre.
 (10) Für jene Kalendermonate der ruhegenußfähigen Bundesdienstzeit, in denen der Beamte wegen
 - 1. Karenzurlaubes nach den §§ 15 bis 15d und 15i MSchG oder nach den §§ 2 bis 6 und 9 EKUG oder nach § 75c BDG 1979 oder
 - 2. Präsenz- oder Ausbildungsdienstes nach dem Wehrgesetz 1990 oder Zivildienstes nach dem Zivildienstgesetz 1986
@@ -2033,30 +2038,53 @@ L 3 3 082 3 232 3 523 3 841 4 162
 
 Vergütung für Mehrdienstleistung
 § 61. (1) Überschreitet der Lehrer durch
-- 1. Unterrichtserteilung,
+- 1. dauernde Unterrichtserteilung,
 - 2. Einrechnung von Nebenleistungen nach § 9 BLVG,
 - 3. Einrechnung von Erziehertätigkeiten und Aufsichtsführung nach § 10 BLVG und
 - 4. Einrechnung von Tätigkeiten in ganztägigen Schulformen nach § 12 BLVG
-tatsächlich das Ausmaß der wöchentlichen Lehrverpflichtung, so gebührt ihm hiefür an Stelle der in den §§ 16 bis 18 angeführten Nebengebühren eine besondere Vergütung.
-(2) Die Vergütung beträgt für jede Unterrichtsstunde einer zwanzigstündigen Lehrverpflichtung, mit der das Ausmaß der wöchentlichen Lehrverpflichtung in der betreffenden Kalenderwoche (Montag bis Sonntag) tatsächlich überschritten wird, 1,73% des Gehaltes des Lehrers. Für die Berechnung dieser Vergütung sind die Ergänzungszulagen, Teuerungszulagen, Dienstalterszulagen und die Dienstzulagen nach § 58 Abs. 4 bis 8, § 59 Abs. 3 bis 12, § 59a Abs. 1 bis 5a, § 60 und § 115 dem Gehalt zuzurechnen. Fällt die betreffende Kalenderwoche in zwei Kalendermonate und stehen für diese Monate das Gehalt oder gemäß Satz 2 zuzurechnende Zulagen in unterschiedlicher Höhe zu, sind die unterschiedlichen Bemessungsgrundlagen in dem Ausmaß anteilig heranzuziehen, der den Anteilen der auf die beiden Monate entfallenden Teile der Kalenderwoche entspricht.
-(3) Bei Lehrern, für die weder das BLVG noch § 194 des BDG 1979 gilt, ist jede nach Abs. 2 abzugeltende Unterrichtsstunde mit jener Zahl von Unterrichtsstunden einer zwanzigstündigen Lehrverpflichtung anzusetzen, die sich aus der Teilung der Zahl 21 durch die um eins erhöhte Wochenstundenzahl des Höchstausmaßes der betreffenden Lehrverpflichtung ergibt.
-(4) Bei der Anwendung der Abs. 1 bis 3 sind Unterrichtsstunden, die vom Lehrer auf Grund der bestehenden Lehrfächerverteilung zu halten gewesen wären, wie tatsächlich gehaltene Unterrichtsstunden zu behandeln,
-- 1. wenn sie auf einen Feiertag im Sinne des Feiertagsruhegesetzes, BGBl. Nr. 153/1957, oder auf den Allerseelentag oder auf den Festtag des Landespatrons fallen oder
-- 2. wenn sie wegen der Teilnahme des Lehrers an
-  - a) einer eintägigen Schulveranstaltung oder an einer eintägigen schulbezogenen Veranstaltung oder
-  - b) an einer Dienststellenversammlung im Sinne des § 5 des Bundes-Personalvertretungsgesetzes (PVG), BGBl. Nr. 133/1967, entfallen oder
-- 3. wenn sie wegen eines Dienstauftrages entfallen, dessen Erfüllung
-  - a) weder zu den lehramtlichen Pflichten zählt noch der Fort- oder Weiterbildung oder einer sonstigen Ausbildung dient, und
-  - b) nicht zu einem anderen Zeitpunkt möglich ist oder
-- 4. wenn sie wegen einer von der Dienstbehörde genehmigten Teilnahme des Lehrers an
-  - a) Schulungsveranstaltungen für Personalvertreter oder
-  - b) gewerkschaftlichen Schulungsveranstaltungen
-mit den im § 25 Abs. 6 des Bundes-Personalvertretungsgesetzes (PVG), BGBl. Nr. 133/1967, angeführten Inhalten entfallen.
-(5) Bei der Anwendung der Abs. 1 bis 3 sind ferner Zeiten der Aufsichtsführung während der Klausurprüfung im Rahmen einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung und Abschlußprüfung insgesamt bis zum Ausmaß der vor der Klausurprüfung stundenplanmäßig vorgesehenen einschlägigen Unterrichtsstunden wie tatsächlich gehaltene Unterrichtsstunden zu behandeln.
-(6) Eine vom Lehrer auf Grund der Anordnung einer Supplierung tatsächlich erbrachte Unterrichtserteilung, die über das Ausmaß der gemäß der bestehenden Lehrfächerverteilung zu haltenden Unterrichtsstunden hinausgeht, ist auch dann gemäß Abs. 2 zu berücksichtigen, wenn in der betreffenden Woche die wöchentliche Lehrverpflichtung infolge Erkrankung oder Pflegefreistellung nicht erfüllt wird und soweit dadurch die wöchentliche Lehrverpflichtung im Falle der Abhaltung der wegen der Erkrankung oder Pflegefreistellung entfallenen Unterrichtsstunden überschritten worden wäre.
-(7) Auf einen Lehrer, dessen Lehrverpflichtung nach den §§ 50a oder 50b BDG 1979 oder nach § 8 BLVG herabgesetzt worden ist oder der eine Teilzeitbeschäftigung nach den §§ 15g oder 15h MSchG oder nach den §§ 8 oder 8a EKUG in Anspruch nimmt, sind die Abs. 1 bis 6 mit folgenden Abweichungen anzuwenden:
+das Ausmaß der wöchentlichen Lehrverpflichtung, so gebührt ihm hiefür an Stelle der in den §§ 16 bis 18 angeführten Nebengebühren eine besondere Vergütung. Im Vertretungsfall ist die Lehrfächerverteilung entsprechend abzuändern, sobald feststeht, dass die Vertretungsdauer zwei Wochen übersteigen wird.
+(2) Die Vergütung beträgt für jede Unterrichtsstunde einer zwanzigstündigen Lehrverpflichtung, mit der das Ausmaß der wöchentlichen Lehrverpflichtung in der betreffenden Kalenderwoche (Montag bis Sonntag) überschritten wird, 1,432% des Gehaltes des Lehrers.
+(3) Für die Berechnung dieser Vergütung sind die Ergänzungszulagen, Teuerungszulagen, Dienstalterszulagen und die Dienstzulagen nach § 58 Abs. 4 bis 8, § 59 Abs. 3 bis 12, § 59a Abs. 1 bis 5a, § 60 und § 115 dem Gehalt zuzurechnen. Fällt die betreffende Kalenderwoche in zwei Kalendermonate und stehen für diese Monate das Gehalt oder gemäß dem ersten Satz zuzurechnende Zulagen in unterschiedlicher Höhe zu, sind die unterschiedlichen Bemessungsgrundlagen in dem Ausmaß anteilig heranzuziehen, der den Anteilen der auf die beiden Monate entfallenden Teile der Kalenderwoche entspricht.
+(4) Bei Lehrern, für die weder das BLVG noch § 194 des BDG 1979 gilt, ist jede nach Abs. 1 und 2 abzugeltende Unterrichtsstunde mit jener Zahl von Unterrichtsstunden einer zwanzigstündigen Lehrverpflichtung anzusetzen, die sich aus der Teilung der Zahl 21 durch die um eins erhöhte Wochenstundenzahl des Höchstausmaßes der betreffenden Lehrverpflichtung ergibt.
+(5) Die Vergütung für dauernde Mehrdienstleistungen nach Abs. 1 und 2 ist für die Tage einzustellen, an denen die Unterrichtserteilung oder die Tätigkeit gemäß Abs. 1 Z 3 oder 4 an anderen Tagen als
+- 1. den im § 2 Abs. 4 des Schulzeitgesetzes 1985, BGBl. Nr. 77, als schulfrei genannten Tagen oder
+- 2. den zur Verwirklichung der Fünftagewoche schulfrei erklärten Samstagen oder
+- 3. an einem einzelnen aus Anlässen des schulischen oder sonstigen öffentlichen Lebens schulfrei erklärten Tag gemäß § 2 Abs. 5 des Schulzeitgesetzes oder
+- 4. an einem nach der Diensteinteilung für den Lehrer regelmäßig unterrichtsfreien Wochentag oder
+- 5. an Tagen, an denen der Lehrer an einer eintägigen Schulveranstaltung oder an einer eintägigen schulbezogenen Veranstaltung teilnimmt oder
+- 6. an bis zu fünf Tagen in jedem Schuljahr, an denen der Lehrer Veranstaltungen der institutionellen Fort- oder Weiterbildung besucht oder
+- 7. an Tagen, an denen der Lehrer wegen eines Dienstauftrages zur Erfüllung einer Tätigkeit, die
+  - a) im gesamtschulischen Interesse liegt,
+  - b) weder zu den lehramtlichen Pflichten zählt noch der einer fünf Tage pro Schuljahr überschreitenden Fort- oder Weiterbildung oder einer sonstigen Ausbildung dient und
+  - c) nicht zu einem anderen Zeitpunkt möglich ist,
+abwesend ist,
+zur Gänze unterbleibt.
+(6) Die Vergütung für dauernde Mehrdienstleistungen nach Abs. 1 und 2 ist abweichend von Abs. 5 Z 1 am Dienstag nach Pfingsten sowie in Ferialzeiten einzustellen, die mindestens eine Woche dauern.
+(7) In Fällen der Abs. 5 und 6 sind einzustellen pro Tag
+- 1. bei einem Lehrer, der auf Grund der Diensteinteilung an bis zu fünf Tagen der Woche Unterricht zu erteilen hat, ein Fünftel,
+- 2. bei einem Lehrer, der auf Grund der Diensteinteilung an sechs Tagen der Woche Unterricht zu erteilen hat, ein Sechstel
+der Vergütung gemäß Abs. 1 und 2. Unterbleibt der Unterricht während einer gesamten Woche, ist die Vergütung gemäß Abs. 1 und 2 (mit Ausnahme des Abs. 5 Z 6) zur Gänze einzustellen.
+(8) Einem Lehrer, der außerhalb seiner laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten gehinderten Lehrers herangezogen wird, gebührt für jede Vertretungsstunde, die in der jeweiligen Woche über eine Vertretungsstunde hinausgeht, eine Vergütung. Diese Vergütung beträgt
+- 1. 365 S für Lehrer der Verwendungsgruppen L 1 und L PA,
+- 2. 315 S für Lehrer anderer Verwendungsgruppen.
+Für die Lehrer, auf die Abs. 4 anzuwenden ist, beträgt diese Vergütung für die Verwendungsgruppe L 1 320 S, für andere Verwendungsgruppen 276 S.
+(8a) Für die Vertretung eines Lehrers, der an der Erfüllung seiner Erziehertätigkeit oder Aufsichtsführung gemäß den §§ 10 und 12 Abs. 3 BLVG gehindert ist, gebühren die in Abs. 8 Z 1 und 2 genannten Beträge im Ausmaß von
+- 1. 50% für eine Beschäftigungsstunde an Werktagen,
+- 2. 25% für eine Nachtdienststunde an Werktagen oder je Stunde einer Tätigkeit nach § 10 Abs. 6 BLVG,
+- 3. 75% für eine Beschäftigungsstunde an Sonn- und Feiertagen,
+- 4. 37,5% für eine Nachtdienststunde an Sonn- und Feiertagen.
+Wird die Nachtdienststunde an einer im § 10 Abs. 5 BLVG angeführten Lehranstalt geleistet, erhöht sich der gemäß Z 2 oder 4 vorgesehene Prozentsatz auf das 1,5fache Ausmaß.
+(8b) Abweichend von Abs. 8 gebührt in Fällen, in denen pro Tag mehr als drei Vertretungsstunden in Form eines Blockunterrichts (einschließlich der dafür notwendigen Vor- und Nachbereitung) durch einen für den betreffenden Unterrichtsgegenstand unterrichtsberechtigten Lehrer gehalten werden, nicht die Vergütung gemäß Abs. 8, sondern die Vergütung gemäß Abs. 1 bis 4.
+(9) Ist der Lehrer nach den dienstrechtlichen Bestimmungen zu nicht gesondert zu vergütenden Supplierungen verpflichtet (Supplierverpflichtung, insbesondere auch eine solche nach § 4 Abs. 2 BLVG), sind die in einer Woche geleisteten Vertretungsstunden der Reihe nach wie folgt zu berücksichtigen:
+- 1. Zunächst ist die gemäß Abs. 8 von einer Vergütung ausgenommene Vertretungsstunde der betreffenden Kalenderwoche zu erfüllen.
+- 2. Darüber hinaus geleistete Vertretungsstunden zählen auf die sich aus Leitungsfunktionen ergebende Supplierverpflichtung so lange, bis diese hinsichtlich der betreffenden Woche erfüllt ist.
+- 3. Darüber hinaus geleistete Vertretungsstunden zählen so lange auf die Supplierverpflichtung nach § 4 Abs. 2 BLVG, bis diese hinsichtlich des betreffenden Schuljahres erfüllt ist.
+- 4. Darüber hinaus geleistete Vertretungsstunden sind nach Abs. 8 zu vergüten.
+(10) Vertretungsstunden gemäß Abs. 9 Z 3 sind auf die Supplierverpflichtung als Stunden einer zwanzigstündigen Lehrverpflichtung anzurechnen. Die Supplierverpflichtung gilt hinsichtlich des betreffenden Schuljahres als erfüllt, sobald sie weniger als eine Stunde einer zwanzigstündigen Lehrverpflichtung beträgt.
+(11) Stunden einer Aufsichtsführung während der Klausurprüfung im Rahmen einer Reifeprüfung, einer Reife- und Diplomprüfung, einer Diplomprüfung gemäß dem Schulorganisationsgesetz, BGBl. Nr. 242/1962, und einer Abschlussprüfung gelten unter den Voraussetzungen des Abs. 8 erster Satz als Vertretungsstunden im Sinne der Abs. 8 bis 10.
+(12) Auf einen Lehrer, dessen Lehrverpflichtung nach den §§ 50a oder 50b BDG 1979 oder nach § 8 BLVG herabgesetzt worden ist oder der eine Teilzeitbeschäftigung nach den §§ 15g oder 15h MSchG oder nach den §§ 8 oder 8a EKUG in Anspruch nimmt, sind die Abs. 1 bis 11 mit folgenden Abweichungen anzuwenden:
 1. Die herabgesetzte Lehrverpflichtung des Lehrers gilt als wöchentliche Lehrverpflichtung im Sinne des Abs. 1. 2. Für Zeiten, mit denen der Lehrer lediglich das Ausmaß der
-herabgesetzten - und nicht einer vollen - Lehrverpflichtung überschreitet, tritt an die Stelle der im Abs. 2 angeführten Vergütung von 1,73% eine Vergütung von 1,15%.
+herabgesetzten - und nicht einer vollen - Lehrverpflichtung überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,15% des Gehaltes des Lehrers.
 
 ## § 61a
 <!-- {"label":"§ 61a","id":"NOR40013886","since":"2001-09-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -2136,6 +2164,50 @@ Landeslehrern
 (3) Wird während eines Monats ein anderer Lehrer mit Tätigkeiten im Sinne des Abs. 1 betraut, ist die Vergütung für diesen Monat unter den betreffenden Lehrern entsprechend der Dauer der Betrauung aufzuteilen. Für Kalendermonate, in denen diese Tätigkeit nicht ausgeübt wird, entfällt die Vergütung zur Gänze.
 (4) Das landesgesetzlich zuständige Organ kann unter Berücksichtigung der unterschiedlichen Belastung der Lehrer durch die Nebenleistungen eine von Z 1 bis 6 in Verbindung mit Z 7 der Anlage 5 abweichende Verteilung der für die betreffende Schule vorgesehenen Tätigkeiten vornehmen. In diesem Fall ändert sich die Höhe der Vergütung entsprechend.
 (5) Bei Schulen mit einem gemäß Schulzeitgesetz abweichenden Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
+
+## § 61e
+<!-- {"label":"§ 61e","id":"NOR40020296","since":"2001-09-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+
+Vergütungen für die Führung der Klassenvorstandsgeschäfte,
+Kustodiate und Nebenleistungen an land- und forstwirtschaftlichen
+Berufs- und Fachschulen
+§ 61e. (1) Für folgende von einem Lehrer an einer land- und forstwirtschaftlichen Berufsschule auftragsgemäß erbrachte Nebenleistungen gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
+- 1. für die Führung der Klassenvorstandsgeschäfte an land- und forstwirtschaftlichen Berufsschulen in der Höhe von 1 500 S, bei Führung der Klassenvorstandsgeschäfte für mehr als drei Klassen in der doppelten Höhe,
+- 2. für die Verwaltung
+  - a) der Schüler- und Lehrerbüchereien,
+  - b) der audiovisuellen Unterrichtsbehelfe (Bild- und Tonträger),
+  - c) der Schreib- und Büromaschinen,
+  - d) der Laboratoriumseinrichtungen,
+  - e) der Einrichtungen für Leibesübungen einschließlich der Sportgeräte,
+  - f) der Lehrmittelsammlung für den allgemeinbildenden Unterricht,
+  - g) der Lehrmittelsammlung fur den fachtheoretischen Unterricht,
+sofern diese Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden, im Ausmaß einer halben Wochenstunde der Lehrverpflichtungsgruppe 5 in der Höhe von 550 S,
+- 3. für die Verwaltung einer organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrwerkstätte im Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe 5 in der Höhe von 1 100 S.
+(2) Für folgende von einem Lehrer an einer land- und forstwirtschaftlichen Fachschule auftragsgemäß erbrachte Nebenleistungen gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
+- 1. für die Führung der Klassenvorstandsgeschäfte an land- und forstwirtschaftlichen Fachschulen
+  - a) für Lehrer der Verwendungsgruppe L 1 in der Höhe von 1 900 S,
+  - b) für Lehrer der übrigen Verwendungsgruppen in der Höhe von 1 700 S,
+- 2. für die Verwaltung
+  - a) der Schüler- und Lehrerbüchereien,
+  - b) der Schülerbücherei und
+  - c) der Lehrerbücherei, soweit sie von der Schülerbücherei getrennt verwaltet wird und mindestens 1 000 Bände umfasst,
+  - d) der audiovisuellen Unterrichtsbehelfe (Bild- und Tonträger),
+  - e) der Laboratoriumseinrichtungen,
+  - f) der Lehrmittelsammlung für den fachtheoretischen Unterricht,
+sofern die Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden, im Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe 2 für Lehrer der Verwendungsgruppe L 1 in der Höhe von 1 500 S,
+für Lehrer der übrigen Verwendungsgruppen in der Höhe von 1 300 S,
+- 3. für die Verwaltung
+  - a) der Einrichtungen für Leibesübungen einschließlich der Sportgeräte,
+  - b) der Schreib- und Büromaschinen,
+  - c) der Lehrmittelsammlung für den allgemeinbildenden Unterricht,
+sofern die Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden, im Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe 5 für Lehrer der Verwendungsgruppe L 1 in der Höhe von 1 250 S, für Lehrer der übrigen Verwendungsgruppen in der Höhe von 1 100 S,
+- 4. für die Verwaltung einer organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrwerkstätte im Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe 5 in der Höhe von 1 250 S für Lehrer der Verwendungsgruppe L 1 und in der Höhe von 1 100 S für Lehrer einer der Verwendungsgruppen L 2 oder
+L 3.
+(3) Auf die Vergütungen nach den Abs. 1 und 2 sind die für die nebengebührenzulagenrechtliche Behandlung maßgebenden Bestimmungen des Nebengebührenzulagengesetzes anzuwenden.
+(4) Wird während eines Monats ein anderer Lehrer mit Tätigkeiten im Sinne des Abs. 1 betraut, ist die Vergütung für diesen Monat unter den betreffenden Lehrern entsprechend der Dauer der Betrauung aufzuteilen. Für Kalendermonate, in denen diese Tätigkeit nicht ausgeübt wird, entfällt die Vergütung zur Gänze.
+(5) Auf Lehrer, die aus Gründen der Schulorganisation die in den Abs. 1 Z 1 und Abs. 2 Z 1 umschriebenen Tätigkeiten während des Unterrichtsjahres in unterschiedlichem Ausmaß zu erbringen haben, sind die Abs. 1, 2 und 4 mit der Maßgabe anzuwenden, dass die Gesamthöhe der Vergütung in einem Schuljahr jener eines Lehrers entspricht, der diese Tätigkeiten gleichmäßig während des gesamten Unterrichtsjahres zu erbringen hat.
+(6) Das landesgesetzlich zuständige Organ kann einen Lehrer unter Berücksichtigung der unterschiedlichen Belastung mit der Verwaltung von maximal drei der im Abs. 1 Z 1 bis 3 sowie der im Abs. 2 Z 1 bis 4 genannten Sammlungen (Kustodiate) betrauen.
+(7) Bei Schulen mit einem gemäß Schulzeitgesetz abweichenden Ablauf des Unterrichtsjahres gebühren die Vergütungen nach Abs. 1 und 2 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12101773","since":"1985-02-01","amended_by":"BGBl. Nr. 268/1985"} -->
@@ -3369,8 +3441,9 @@ in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütun
 ## § 112b
 <!-- {"label":"§ 112b","id":"NOR40020332","since":"2001-09-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
-Berücksichtigung von Karenzurlauben für die Vorrückung
-§ 112b. Auf Karenzurlaube, die vor dem 1. Mai 1995 angetreten worden sind, ist § 10 in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden.
+**Besoldungsrechtliche Auswirkungen von Karenzurlauben**
+§ 112b. (1) Auf Karenzurlaube, die vor dem 1. Mai 1995 angetreten worden sind, ist § 10 in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden.
+(2) § 22 Abs. 9a ist auf alle am 1. September 2001 nicht rechtskräftig erledigten Verfahren betreffend Bemessung des während der Zeit eines für zeitabhängige Rechte anrechenbaren Karenzurlaubes zu leistenden Pensionsbeitrages anzuwenden.
 
 ## § 112c
 <!-- {"label":"§ 112c","id":"NOR12117422","since":"1998-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
