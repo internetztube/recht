@@ -116,7 +116,7 @@ language_status: "official"
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12057830","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 14","id":"NOR40007924","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -395,7 +395,8 @@ Visakategorie
 geltenden
 Gebühr.
 5. Aufenthaltsvisum (Visum D) ...................... 600 S.
-(2) 1. Die Erteilung von Einreisetiteln gemäß Abs. 1 sowie die Ausstellung von Diplomatenvisa und Dienstvisa, sofern Gegenseitigkeit besteht, sind von den Verwaltungsabgaben des Bundes befreit;
+(2) 1. Die Erteilung von Einreisetiteln gemäß Abs. 1 sowie die Ausstellung von Diplomatenvisa und Dienstvisa, sind von den Verwaltungsabgaben
+des Bundes befreit;
 2. Einreisetitel gemäß Abs. 1, wenn diese der Wahrung kultureller, außenpolitischer, entwicklungspolitischer, humanitärer oder sonstiger erheblicher öffentlicher Interessen dienen oder dafür eine völkerrechtliche Verpflichtung besteht, sowie Diplomatenvisa und Dienstvisa, sofern Gegenseitigkeit besteht, sind von den Gebühren befreit.
 (3) Die Gebührenschuld für die Erteilung von Einreisetiteln gemäß Abs. 1 entsteht mit der Hinausgabe (Aushändigung) durch die Behörde. Gebührenschuldner ist derjenige, für den oder in dessen Interesse der Einreisetitel ausgestellt wird. Die Behörde darf den Einreisetitel nur nach erfolgter Entrichtung der Gebühr aushändigen.
 (4) Erfolgt die Ausstellung des Einreisetitels gemäß Abs. 1 durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft je erteiltem Einreisetitel ein Pauschalbetrag von 30 S zu.
@@ -754,7 +755,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12057833","since":"2000-01-01","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 33","id":"NOR40007759","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost 1
@@ -829,7 +830,7 @@ dargeliehenen Sache .................................... 0,8 v.H.
 - 2. Darlehensverträge gegen Faustpfand mit Pfandleihanstalten;
 - 3. Darlehensverträge, die den Voraussetzungen für die Gebührenfreiheit von Kreditverträgen gemäß § 33 Tarifpost 19 Abs. 4 sinngemäß entsprechen.
 (3) Erklärt der Darlehensschuldner in der Darlehensurkunde, die dargeliehenen Sachen erhalten zu haben, so wird bei Erhebung der Gebühr vermutet, daß der Darlehensvertrag gültig zustande gekommen ist; diese Vermutung kann durch die Einrede der nicht erfolgten Zuzählung der Darlehensvaluta nicht widerlegt werden.
-(4) Wurde über das Darlehen eines Gesellschafters an seine Gesellschaft oder über das Darlehen eines Darlehensgebers, der im Inland weder einen Wohnsitz oder den gewöhnlichen Aufenthalt noch seine Geschäftsleitung oder seinen Sitz hat, keine Urkunde in einer für das Entstehen der Gebührenpflicht maßgeblichen Weise errichtet, so gelten die nach den abgabenrechtlichen Vorschriften im Inland zu führenden Bücher und Aufzeichnungen des Darlehensschuldners, in die das Darlehen aufgenommen wurde, als Urkunde. Der Darlehensschuldner hat die Gebühr selbst zu berechnen und innerhalb von drei Monaten nach dem Entstehen der Gebührenschuld bei dem Finanzamt, in dessen Amtsbereich sich die Geschäftsleitung des Darlehensschuldners befindet, zu entrichten. Ein Auszug aus den Büchern oder Aufzeichnungen ist innerhalb derselben Frist an dieses Finanzamt zu übersenden. Die Übersendung gilt als Gebührenanzeige gemäß § 31.
+(4) Wurde über das Darlehen eines Gesellschafters an seine Gesellschaft keine Urkunde in einer für das Entstehen der Gebührenpflicht maßgeblichen Weise errichtet, so gelten die nach den abgabenrechtlichen Vorschriften im Inland zu führenden Bücher und Aufzeichnungen des Darlehensschuldners, in die das Darlehen aufgenommen wurde, als Urkunde. Der Darlehensschuldner hat die Gebühr selbst zu berechnen und innerhalb von drei Monaten nach dem Entstehen der Gebührenschuld bei dem Finanzamt, in dessen Amtsbereich sich die Geschäftsleitung des Darlehensschuldners befindet, zu entrichten. Ein Auszug aus den Büchern oder Aufzeichnungen ist innerhalb derselben Frist an dieses Finanzamt zu übersenden. Die Übersendung gilt als Gebührenanzeige gemäß § 31.
 (5) Bei Umschuldungen von Darlehensverträgen ist § 33 Tarifpost 19 Abs. 5 sinngemäß anzuwenden.
 Tarifpost 9
 Dienstbarkeiten
@@ -1060,13 +1061,14 @@ Wechsel
 (4) Bescheide, mit denen die Bewilligung zur Selbstberechnung der Hundertsatzgebühren gemäß § 3 Abs. 4 erteilt worden sind und die dem § 33 Tarifpost 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/1999 entgegenstehen, verlieren insoweit mit dessen Inkrafttreten ihre Wirkung.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12057834","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 37","id":"NOR40007760","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
 (3) Die §§ 3 Abs. 3, 4, 4a, 4b und 4c; 6 Abs. 2; 25 Abs. 2, 3 und 6; 31 Abs. 1 und 2; 33 Tarifpost 5 Abs. 3 und 5; 35 Abs. 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 28/1999, treten mit 1. Juli 1999 in Kraft und sind auf alle Sachverhalte anzuwenden, für welche die Gebührenschuld nach dem 30. Juni 1999 entsteht. § 14 Tarifpost 6 Abs. 3 und Abs. 5 Z 8, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 28/1999, sind letztmalig auf Sachverhalte anzuwenden, für welche die Gebührenschuld vor dem 1. Jänner 1999 entsteht.
 (4) §§ 3 Abs. 2 Z 1, 3 und 4; 9 Abs. 1; 14 Tarifpost 6 Abs. 5 Z 24, Tarifpost 8, 9 und 16, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 92/1999, treten mit 1. Juli 1999 in Kraft und sind auf alle Sachverhalte anzuwenden, bei denen die Eingabe um Ausstellung der betreffenden Schrift oder um Vornahme der betreffenden Amtshandlung nach dem 30. Juni 1999 eingebracht wird. § 3 Abs. 2 Z 2 tritt mit 1. Jänner 2000 in Kraft. § 14 Tarifpost 9 Abs. 2 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 92/1999 ist auf alle Sachverhalte anzuwenden, bei denen die Eingabe um Ausstellung der betreffenden Schrift oder um Vornahme der betreffenden Amtshandlung vor dem 1. Juli 1999 eingebracht wird.
 (5) § 16 Abs. 2 Z 1 sowie § 33 Tarifpost 21 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/1999 treten mit 1. Jänner 2000 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 31. Dezember 1999 verwirklicht werden.
+(6) § 14 Tarifpost 9 Abs. 1, 2 und 5 sowie Tarifpost 16 Abs. 1 bis 3 und 5, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000, treten mit 1. Juni 2000 in Kraft und sind auf alle Sachverhalte anzuwenden, bei denen die Eingabe um Ausstellung der betreffenden Schrift oder um Vornahme der betreffenden Amtshandlung nach dem 31. Mai 2000 eingebracht wird. § 14 Tarifpost 9 Abs. 1, 2 und 5 sowie Tarifpost 16 Abs. 1 bis 3 und 5, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 26/2000, sind letztmalig auf Sachverhalte anzuwenden, bei denen die Eingabe um Ausstellung der betreffenden Schrift oder um Vornahme der betreffenden Amtshandlung vor dem 1. Juni 2000 eingebracht wird.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
