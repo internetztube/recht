@@ -41,40 +41,35 @@ beinhalten.
 (3) Abweichend von Abs. 1 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12113958","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 3","id":"NOR40031489","since":"2000-04-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Leitung von nachgeordneten Dienststellen
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
-- 1. im Bereich des Bundeskanzleramtes:
-  - a) Österreichisches Staatsarchiv,
-  - b) Österreichisches Statistisches Zentralamt,
-  - c) Generalsekretariat des Österreichischen Bundestheaterverbandes,
-  - d) Bundesanstalten für Lebensmitteluntersuchung,
-- 2. im Bereich des Bundesministeriums für auswärtige
-Angelegenheiten: Kulturinstitute,
-- 3. im Bereich des Bundesministeriums für wirtschaftliche
-Angelegenheiten:
+- 1. im Bereich des Bundeskanzleramtes: Österreichisches Staatsarchiv,
+- 2. im Bereich des Bundesministeriums für auswärtige Angelegenheiten: Kulturinstitute,
+- 3. im Bereich des Bundesministeriums für Wirtschaft und Arbeit:
   - a) Bundesbaudirektion Wien für Wien, Niederösterreich und Burgenland,
-  - b) Wasserstraßendirektion,
-  - c) Bundesamt für Eich- und Vermessungswesen,
-  - d) Österreichisches Patentamt,
-  - e) Bundesgebäudeverwaltungen II,
-  - f) Burghauptmannschaft in Wien,
-- 4. im Bereich des Bundesministeriums für Arbeit, Gesundheit und Soziales:
-  - a) Arbeitsinspektorate,
-  - b) Bundesämter für Soziales und Behindertenwesen,
+  - b) Bundesamt für Eich- und Vermessungswesen,
+  - c) Bundesgebäudeverwaltungen II,
+  - d) Burghauptmannschaft,
+  - e) Arbeitsinspektorate,
+- 4. im Bereich des Bundesministeriums für soziale Sicherheit und Generationen:
+  - a) Bundesämter für Soziales und Behindertenwesen,
+  - b) Bundesanstalten für Lebensmitteluntersuchungen,
 - 5. im Bereich des Bundesministeriums für Finanzen:
   - a) Bundespensionsamt,
   - b) Finanzlandesdirektionen,
   - c) Finanzprokuratur,
-  - d) Hauptpunzierungs- und Probieramt,
+  - d) (Anm.: aufgehoben durch BGBl. I Nr. 87/2002)
 - 6. im Bereich des Bundesministeriums für Inneres:
   - a) Sicherheitsdirektionen,
   - b) Bundespolizeidirektionen,
   - c) Landesgendarmeriekommanden,
+  - d) die Gendarmeriezentralschule Mödling,
+  - e) das Bundesasylamt,
 - 7. im Bereich des Bundesministeriums für Justiz:
   - a) Justizanstalten,
-  - b) Dienststellen für Bewährungshilfe;
+  - b) Bundespersonalstelle für Bewährungshilfe,
 - 8. im Bereich des Bundesministeriums für Landesverteidigung:
   - a) Korpskommanden,
   - b) Landesverteidigungsakademie,
@@ -83,21 +78,18 @@ Angelegenheiten:
   - e) Militärkommanden,
   - f) Kommando der Fliegerdivision,
   - g) Heeres-Materialamt,
-- 9. im Bereich des Bundesministeriums für Land- und Forstwirtschaft: alle dem Bundesministerium für Land- und Forstwirtschaft unmittelbar unterstellten Dienststellen,
-- 10. im Bereich des Bundesministeriums für Umwelt, Jugend und Familie: Umweltbundesamt,
-- 11. im Bereich des Bundesministeriums für Unterricht und kulturelle Angelegenheiten:
-  - a) Österreichische Nationalbibliothek,
-  - b) Bundesdenkmalamt,
-  - c) Staatliche Sammlungen,
-  - d) Museen,
-- 12. im Bereich des Bundesministeriums für Wissenschaft und Verkehr:
-  - a) Zentralanstalt für Meteorologie und Geodynamik,
-  - b) Institut für österreichische Geschichtsforschung,
+  - h) Heeresbauverwaltungen,
+- 9. im Bereich des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft: alle dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unmittelbar unterstellten Dienststellen,
+- 10. im Bereich des Bundesministeriums für Bildung, Wissenschaft und Kultur:
+  - a) Bundesdenkmalamt,
+  - b) Zentralanstalt für Meteorologie und Geodynamik,
+  - c) Geologische Bundesanstalt,
+- 11. im Bereich des Bundesministeriums für Verkehr, Innovation und Technologie:
+  - a) Wasserstraßendirektion,
+  - b) Österreichisches Patentamt,
   - c) Bundesprüfanstalt für Kraftfahrzeuge,
-  - d) Geologische Bundesanstalt,
-  - e) Österreichisches Archäologisches Institut,
-- 13. im Bereich sämtlicher Ressorts:
-Leitung einer in den Z 1 bis 12 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
+- 12. im Bereich sämtlicher Ressorts:
+Leitung einer in den Z 1 bis 11 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12113959","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -296,14 +288,14 @@ Rechtsstellung der Bewerber und Bewerberinnen
 (2) Macht der Inhaber der Funktion im Fall des § 17 Abs. 1 von seinem Antragsrecht innerhalb der Frist von zwei Wochen keinen Gebrauch, lehnt er eine neuerliche Betrauung mit der Funktion schriftlich ab oder entscheidet der Leiter der zuständigen Zentralstelle nach Abgabe des Gutachtens der Weiterbestellungskommission neuerdings auf Nichtweiterbestellung, so ist ein Ausschreibungsverfahren nach Abschnitt III durchzuführen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12113974","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 20","id":"NOR40031492","since":"2000-04-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Abschnitt VII
 Aufnahme in den Bundesdienst
 Unterabschnitt A
 Allgemeine Bestimmungen
 Bekanntmachung und Ausschreibungspflicht
-§ 20. (1) Vor der Besetzung einer freigewordenen oder neu geschaffenen Planstelle hat die für die Aufnahme zuständige Dienststelle festzustellen, ob die Planstelle mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann. Zu diesem Zweck ist die zur Besetzung gelangende Planstelle ressortintern in geeigneter Weise und durch Mitteilung an das Bundesministerium für Finanzen bekanntzugeben.
+§ 20. (1) Vor der Besetzung einer freigewordenen oder neu geschaffenen Planstelle hat die für die Aufnahme zuständige Dienststelle festzustellen, ob die Planstelle mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann. Zu diesem Zweck ist die zur Besetzung gelangende Planstelle ressortintern in geeigneter Weise und durch Mitteilung an das Bundesministerium für öffentliche Leistung und Sport bekanntzugeben.
 (2) Gelangt die für die Aufnahme zuständige Dienststelle nach Durchführung ihrer Feststellungen nach Abs. 1 zur Auffassung, daß die Planstelle nicht mit einem oder einer geeigneten Bundesbediensteten besetzt werden kann, ist eine öffentliche Ausschreibung durchzuführen.
 
 ## § 21
@@ -333,12 +325,12 @@ Bekanntmachung und Ausschreibungspflicht
 (6) Betrifft die Ausschreibung einen Arbeitsplatz einer in Funktionsgruppen gegliederten Verwendungsgruppe des Allgemeinen Verwaltungsdienstes, des Exekutivdienstes oder des Militärischen Dienstes und soll dieser Arbeitsplatz von Beginn an im Rahmen eines öffentlich-rechtlichen Dienstverhältnisses besetzt werden, so ist in der Ausschreibung auch bekanntzugeben, welcher Funktionsgruppe der Arbeitsplatz zugeordnet ist oder ob es sich um einen der Grundlaufbahn zugeordneten Arbeitsplatz handelt. Ebenso ist in der Ausschreibung auf Art und Dauer der abweichenden Einstufung des Beamten in der Ausbildungsphase hinzuweisen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12113975","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 23","id":"NOR40031493","since":"2000-04-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Verlautbarung
 § 23. (1) Die Ausschreibung ist an der Amtstafel der das Aufnahmeverfahren durchführenden Dienststelle anzuschlagen.
 (2) Die Ausschreibung kann daneben auch auf andere geeignete Weise verlautbart werden.
-(3) Jede Ausschreibung ist gleichzeitig der zuständigen Landesgeschäftsstelle des Arbeitsmarktservice und dem Bundesministerium für Finanzen mitzuteilen. Nach Möglichkeit ist sicherzustellen, daß den Arbeitsuchenden der gesamte Ausschreibungstext bekanntgegeben werden kann.
+(3) Jede Ausschreibung ist gleichzeitig der zuständigen Landesgeschäftsstelle des Arbeitsmarktservice und dem Bundesministerium für öffentliche Leistung und Sport mitzuteilen. Nach Möglichkeit ist sicherzustellen, daß den Arbeitsuchenden der gesamte Ausschreibungstext bekanntgegeben werden kann.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12106608","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
@@ -533,10 +525,10 @@ Eignungsprüfung
 (3) Die Bewerber und Bewerberinnen haben für die Teilnahme an der Eignungsprüfung keinen Kostenersatz zu leisten.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12113976","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 41","id":"NOR40031494","since":"2000-04-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Erstellung der Tests
-§ 41. (1) Die Tests sind vom Bundesministerium für Finanzen auszuarbeiten. Das Bundesministerium für Finanzen hat die speziellen Anforderungen für einzelne Verwendungen im Einvernehmen mit den zuständigen Zentralstellen festzulegen.
+§ 41. (1) Die Tests sind vom Bundesministerium für öffentliche Leistung und Sport auszuarbeiten. Das Bundesministerium für öffentliche Leistung und Sport hat die speziellen Anforderungen für einzelne Verwendungen im Einvernehmen mit den zuständigen Zentralstellen festzulegen.
 (2) Die Anforderungen sind so zu gestalten, daß sie
 - 1. auf die Vorbildung Bedacht nehmen, die für die betreffende Besoldungs-, Verwendungs- oder Entlohnungsgruppe oder sonstige vergleichbare Einstufungskategorie erforderlich ist, und
 - 2. durch spezielle Fragenprogramme für einzelne Verwendungen ergänzt werden können.
@@ -544,12 +536,12 @@ Erstellung der Tests
 (4) Die für die Durchführung der Tests und für die wissenschaftliche Neu- und Weiterentwicklung von Testverfahren erforderlichen Daten dürfen automationsunterstützt verarbeitet werden. Diese Daten dürfen nur von den mit diesen Aufgaben betrauten Bediensteten und nur für die angeführten Zwecke verwendet werden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12113977","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 42","id":"NOR40031495","since":"2000-04-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Auswertung der Tests
 § 42. (1) Soweit dies möglich ist, sind die Tests für die Auswertung zu anonymisieren.
-(2) Das Bundesministerium für Finanzen hat für die Auswertung der Tests ein Punktesystem auszuarbeiten und die Punktewerte nach den spezifischen Anforderungen der angestrebten Verwendung zu gewichten.
-(3) Die für die Durchführung und Auswertung der Tests erforderliche Schulung ist vom Bundesministerium für Finanzen anzubieten.
+(2) Das Bundesministerium für öffentliche Leistung und Sport hat für die Auswertung der Tests ein Punktesystem auszuarbeiten und die Punktewerte nach den spezifischen Anforderungen der angestrebten Verwendung zu gewichten.
+(3) Die für die Durchführung und Auswertung der Tests erforderliche Schulung ist vom Bundesministerium für öffentliche Leistung und Sport anzubieten.
 (4) Den zuständigen Organen der Personalvertretung ist Gelegenheit zu geben, eines ihrer Mitglieder zur Beobachtung der Auswertung jener Tests zu entsenden, die eine in ihren Vertretungsbereich fallende Verwendung betreffen.
 
 ## § 43
@@ -559,10 +551,10 @@ Auswertung der Tests
 § 43. Die näheren Bestimmungen über die Durchführung der Eignungsprüfung und die Erstellung und Auswertung der Tests sind durch Verordnung der Bundesregierung festzusetzen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12113978","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 44","id":"NOR40031496","since":"2000-04-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Ergebnis der Eignungsprüfung
-§ 44. (1) Vor dem Test ist vom Bundesministerium für Finanzen eine Mindestpunktezahl festzusetzen. Bewerber und Bewerberinnen, die diese Mindestpunktezahl nicht erreichen, scheiden aus dem weiteren Aufnahmeverfahren aus.
+§ 44. (1) Vor dem Test ist vom Bundesministerium für öffentliche Leistung und Sport eine Mindestpunktezahl festzusetzen. Bewerber und Bewerberinnen, die diese Mindestpunktezahl nicht erreichen, scheiden aus dem weiteren Aufnahmeverfahren aus.
 (2) Jedem Bewerber und jeder Bewerberin sind nach der Eignungsprüfung umgehend mitzuteilen:
 - 1. die von ihm oder ihr tatsächlich erreichte Punktezahl,
 - 2. die bei dieser Eignungsprüfung erreichbare Höchstpunktezahl und
@@ -617,7 +609,7 @@ Ergebnis der Eignungsprüfung
 - 2. alle Kommissionsmitglieder dem vom Vorsitzenden oder von der Vorsitzenden vorgeschlagenen Entwurf des Gutachtens ihre schriftliche Zustimmung erteilen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12113979","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 49","id":"NOR40031497","since":"2000-04-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Aufnahmegespräch
 § 49. (1) Im Falle des § 48 Abs. 2 Z 1 sind
@@ -632,7 +624,7 @@ zu einer Sitzung der Aufnahmekommission einzuladen.
 - 2. von der das Aufnahmeverfahren durchführenden Dienststelle statt dessen im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis dazu bestimmt wird.
 Diese Person ist von der Aufnahmekommission vor Ausarbeitung ihres Gutachtens anzuhören.
 (4) Der Inhalt und die Auswertung der Aufnahmegespräche sind vertraulich zu behandeln. Über sie ist gegen alle Personen Stillschweigen zu bewahren, denen gegenüber keine Verpflichtung zu einer amtlichen Mitteilung besteht.
-(5) Die für die Führung von Aufnahmegesprächen erforderliche Schulung ist vom Bundesministerium für Finanzen anzubieten. Bei der Bestellung zum Mitglied einer Aufnahmekommission ist darauf zu achten, daß nach Möglichkeit nur Personen herangezogen werden, die für die Führung von Aufnahmegesprächen geschult sind.
+(5) Die für die Führung von Aufnahmegesprächen erforderliche Schulung ist vom Bundesministerium für öffentliche Leistung und Sport anzubieten. Bei der Bestellung zum Mitglied einer Aufnahmekommission ist darauf zu achten, daß nach Möglichkeit nur Personen herangezogen werden, die für die Führung von Aufnahmegesprächen geschult sind.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12109181","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
