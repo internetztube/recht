@@ -1516,8 +1516,8 @@ verlangen.
 <!-- {"label":"§ 72","id":"NOR12055688","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
 
 § 72. (1) Alle Behörden haben sowohl dem Bundesminister für Finanzen als auch der Oesterreichischen Nationalbank bei der Erfüllung ihrer gesetzlichen Obliegenheiten nach diesem Bundesgesetz Hilfe zu leisten.
-(2) Das Bundesrechenamt hat bei der Besorgung der Geschäfte, die dem Bundesministerium für Finanzen nach diesem Bundesgesetz obliegen, mitzuwirken, soweit eine solche Mitwirkung im Interesse der Einfachheit, Zweckmäßigkeit oder Kostenersparnis gelegen ist.
-(3) Der Bundesminister für Finanzen hat im Falle der Mitwirkung des Bundesrechenamtes gemäß Abs. 2 durch Verordnung festzustellen, welche Bereiche davon erfaßt werden.
+(2) Die Bundesrechenzentrum GmbH hat bei der Besorgung der Geschäfte, die dem Bundesministerium für Finanzen nach diesem Bundesgesetz obliegen, mitzuwirken, soweit eine solche Mitwirkung im Interesse der Einfachheit, Zweckmäßigkeit oder Kostenersparnis gelegen ist.
+(3) Der Bundesminister für Finanzen hat im Falle der Mitwirkung der Bundesrechenzentrum GmbH gemäß Abs. 2 durch Verordnung festzustellen, welche Bereiche davon erfaßt werden.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12055476","since":"1997-01-01","amended_by":"BGBl. Nr. 445/1996"} -->
