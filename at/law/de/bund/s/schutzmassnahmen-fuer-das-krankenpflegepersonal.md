@@ -87,9 +87,10 @@ Der Verbrauch dieses Zeitguthabens ist anläßlich der nächsten Dienstzeiteinte
 (2) Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein Organ einer Gebietskörperschaft, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht, in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 
 ## Art. 5 § 5
-<!-- {"label":"Art. 5 § 5","id":"NOR12106332","since":"1993-01-01"} -->
+<!-- {"label":"Art. 5 § 5","id":"NOR40022533","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 § 5. (1) Art. V tritt mit 1. Jänner 1993 in Kraft.
+(1a) § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (2) Mit der Vollziehung dieses Artikels sind betraut:
 - 1. hinsichtlich des § 2 Abs. 3 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Gesundheit, Sport und Konsumentenschutz,
 - 2. hinsichtlich des § 2 Abs. 4 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundeskanzler,
