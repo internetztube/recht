@@ -120,7 +120,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12114288","since":"1999-01-01","amended_by":"BGBl. I Nr. 79/1998"} -->
+<!-- {"label":"§ 8","id":"NOR12114289","since":"2000-01-01","amended_by":"BGBl. I Nr. 79/1998"} -->
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
 (2) Ab 1. Jänner 1999 beträgt die Familienbeihilfe für jedes Kind 1 425 S. Die Familienbeihilfe erhöht sich für jedes Kind ab Beginn des Kalendermonats, in dem das Kind das 10. Lebensjahr vollendet, um monatlich 250 S; sie erhöht sich weiters ab Beginn des Kalendermonats, in dem das Kind das 19. Lebensjahr vollendet, um monatlich 300 S. Diese Beträge gelten für eine Vollwaise (§ 6) entsprechend.
@@ -132,7 +132,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (Anm.: Abs. 8 aufgehoben durch BGBl. Nr. 201/1996)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12114290","since":"1999-01-01","amended_by":"BGBl. I Nr. 79/1998"} -->
+<!-- {"label":"§ 9","id":"NOR12114291","since":"2000-01-01","amended_by":"BGBl. I Nr. 79/1998"} -->
 
 § 9. Zusätzlich zur Familienbeihilfe haben Personen unter folgenden Voraussetzungen (§§ 9a bis 9d) Anspruch auf einen Mehrkindzuschlag. Der Mehrkindzuschlag steht für jedes ständig im Bundesgebiet lebende dritte und weitere Kind zu, für das Familienbeihilfe gewährt wird. Ab 1. Jänner 1999 beträgt der Mehrkindzuschlag monatlich 200 S für das dritte und jedes weitere Kind.
 
@@ -597,6 +597,18 @@ Die österreichische Staatsbürgerschaft des Kindes wird durch die österreichis
 
 § 39b. Der Aufwand für die Förderung der Familienberatungsstellen nach dem Familienberatungsförderungsgesetz, BGBl. Nr. 80/1974, ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
+## § 39c
+<!-- {"label":"§ 39c","id":"NOR12117659","since":"2000-01-01","amended_by":"BGBl. I Nr. 136/1999"} -->
+
+§ 39c. (1) Der Bundesminister für Umwelt, Jugend und Familie kann gemeinnützige Einrichtungen, die das Angebot
+- 1. qualitativer Elternbildung,
+- 2. von Mediation oder Eltern- und Kinderbegleitung in Scheidungs- und Trennungssituationen
+gewährleisten, auf Ansuchen fördern.
+(2) Elternbildung, Mediation sowie Eltern- und Kinderbegleitung in Scheidungs- und Trennungssituationen sind unter Beachtung allgemein anerkannter wissenschaftlicher Erkenntnisse durch geeignetes Fachpersonal durchzuführen. Erforderlichenfalls kann der Bund zur entsprechenden Aus- und Weiterbildung des Fachpersonals beitragen. Zur Sicherung der kontinuierlichen Inanspruchnahme von Elternbildungsangeboten kann der Bund notwendige Maßnahmen zur Bewusstseinsbildung durchführen.
+(3) Bei allen Projekten zur Förderung der Elternbildung sowie der Kinderbegleitung ist eine Mitfinanzierung durch die Länder anzustreben.
+(4) Auf die Gewährung von Förderungen besteht kein Rechtsanspruch. Förderungen und Aufwendungen nach Abs. 1 bis Abs. 3 sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
+(5) Der Bundesminister für Umwelt, Jugend und Familie hat Richtlinien zur Förderung der Elternbildung, von Meditation sowie der Eltern- und Kinderbegleitung in Scheidungs- und Trennungssituationen zu erlassen, in denen das Nähere bestimmt wird. Die Richtlinien sind im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
+
 ## § 39e
 <!-- {"label":"§ 39e","id":"NOR12115383","since":"1998-01-01","amended_by":"BGBl. I Nr. 8/1998"} -->
 
@@ -621,7 +633,7 @@ Die österreichische Staatsbürgerschaft des Kindes wird durch die österreichis
 (2) Der Bundesminister für Umwelt, Jugend und Familie ist ermächtigt, im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst zur Durchführung von Schülerfreifahrten und Lehrlingsfreifahrten in Verkehrsverbünden oder Tarifverbünden Grund- und Finanzierungsverträge zu schließen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12095439","since":"1985-11-27","amended_by":"BGBl. Nr. 479/1985"} -->
+<!-- {"label":"§ 40","id":"NOR12117660","since":"2000-01-01","amended_by":"BGBl. I Nr. 136/1999"} -->
 
 § 40. (1) Überschüsse aus der gesamten Gebarung des Ausgleichsfonds für Familienbeihilfen sind dem Reservefonds für Familienbeihilfen zuzuführen, der vom Bundesministerium für Familie, Jugend und Konsumentenschutz verwaltet wird. Dieser Fonds besitzt Rechtspersönlichkeit und hat seinen Sitz in Wien; er wird nach außen vom Bundesminister für Familie, Jugend und Konsumentenschutz vertreten.
 (2) Die Mittel des Reservefonds für Familienbeihilfen sind zur Deckung allfälliger Abgänge aus der Gebarung des Ausgleichsfonds für Familienbeihilfen bestimmt. Die Mittel des Reservefonds sollen betragsmäßig einem Drittel des Gesamtaufwandes des Ausgleichsfonds für Familienbeihilfen im letztabgelaufenen Jahr entsprechen.
@@ -634,7 +646,7 @@ Diese Forderungen sind ausschließlich zur Aufrechnung gegen Abgänge des Ausgle
 (6) Sind die flüssigen Mittel des Reservefonds für Familienbeihilfen erschöpft, hat der Bund einen Abgang aus der Gebarung des Ausgleichsfonds für Familienbeihilfen in Anrechnung auf seine Verbindlichkeiten gegenüber dem Reservefonds für Familienbeihilfen zu tragen.
 (7) Sind alle Mittel des Reservefonds erschöpft, hat der Bund die Abgänge aus der Gebarung des Ausgleichsfonds für Familienbeihilfen vorläufig aus allgemeinen Bundesmitteln zu decken; die von ihm getragenen Abgänge des Ausgleichsfonds für Familienbeihilfen hat der Bund mit den Überschüssen des Ausgleichsfonds für Familienbeihilfen in den nachfolgenden Jahren aufzurechnen.
 (8) Die Gebarung des Reservefonds für Familienbeihilfen ist alljährlich abzuschließen. Der Gebarungsüberschuß ist auf neue Rechnung vorzutragen. Die Forderungen an den Bund gemäß Abs. 3 sind getrennt von den angesammelten Überschüssen nach Abs. 4 auszuweisen.
-(9) Die flüssigen Mittel des Reservefonds für Familienbeihilfen sind auf Konten bei der Österreichischen Postsparkasse zu halten.
+(9) Die flüssigen Mittel des Reservefonds für Familienbeihilfen sind von der Österreichischen Bundesfinanzierungsagentur nach dem Bundesgesetz vom 4. Dezember 1992, BGBl. Nr. 763/1992, auf ein Sonderkonto des Bundes unter der Bezeichnung „Reservefonds für Familienbeihilfen“ im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie bestmöglich so anzulegen, dass darüber bei Bedarf verfügt werden kann.
 (10) Der Reservefonds für Familienbeihilfen ist von allen Abgaben befreit.
 
 ## § 41
