@@ -82,6 +82,27 @@ Leichenöffnung (Obduktion).
 
 § 62. Wer Amtshandlungen im Sinne des § 60 Abs. 2 zu verhindern oder zu beeinträchtigen sucht, begeht, sofern die Tat nicht nach einer anderen Vorschrift mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung, die mit einer Geldstrafe bis zu 3000 S oder mit Arrest bis zu einem Monat zu ahnden ist. Liegen schwerwiegende Umstände vor, so kann sowohl eine Geldstrafe als auch eine Arreststrafe verhängt werden.
 
+## § 62a
+<!-- {"label":"§ 62a","id":"NOR12130424","since":"1982-06-19","amended_by":"BGBl. Nr. 273/1982"} -->
+
+Hauptstück F
+Entnahme von Organen oder Organteilen Verstorbener
+zum Zwecke der Transplantation
+§ 62a. (1) Es ist zulässig, Verstorbenen einzelne Organe oder Organteile zu entnehmen, um durch deren Transplantation das Leben eines anderen Menschen zu retten oder dessen Gesundheit wiederherzustellen. Die Entnahme ist unzulässig, wenn den Ärzten eine Erklärung vorliegt, mit der der Verstorbene oder, vor dessen Tod, sein gesetzlicher Vertreter eine Organspende ausdrücklich abgelehnt hat. Die Entnahme darf nicht zu einer die Pietät verletzenden Verunstaltung der Leiche führen.
+(2) Die Entnahme darf erst durchgeführt werden, wenn ein zur selbständigen Berufsausübung berechtigter Arzt den eingetretenen Tod festgestellt hat. Dieser Arzt darf weder die Entnahme noch die Transplantation durchführen. Er darf an diesen Eingriffen auch sonst nicht beteiligt oder durch sie betroffen sein.
+(3) Die Entnahme darf nur in Krankenanstalten vorgenommen werden, die die Voraussetzungen des § 16 Abs. 1 lit. a und c bis g erfüllen.
+(4) Organe oder Organteile Verstorbener dürfen nicht Gegenstand von Rechtsgeschäften sein, die auf Gewinn gerichtet sind.
+
+## § 62b
+<!-- {"label":"§ 62b","id":"NOR12130425","since":"1982-06-19","amended_by":"BGBl. Nr. 273/1982"} -->
+
+§ 62b. Angaben über die Person von Spender bzw. Empfänger sind vom Auskunftsrecht gemäß § 11 Datenschutzgesetz, BGBl. Nr. 565/1978, ausgenommen.
+
+## § 62c
+<!-- {"label":"§ 62c","id":"NOR12130426","since":"1982-06-19","amended_by":"BGBl. Nr. 273/1982"} -->
+
+§ 62c. Wer dem § 62 a zuwiderhandelt, begeht, sofern nicht eine gerichtlich strafbare Tat vorliegt, eine Verwaltungsübertretung und ist mit Geldstrafe bis 30 000 S zu bestrafen.
+
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12130430","since":"1957-01-08"} -->
 
