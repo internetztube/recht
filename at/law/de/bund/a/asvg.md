@@ -146,11 +146,11 @@ Anm. 3: für 1997: 3 740 S)
 <!-- {"label":"§ 5a","id":"NOR12113209","since":"1997-04-23"} -->
 
 **Versicherungsgrenze für die gemäß § 4 Abs. 4 und 5 Versicherten**
-§ 5a. (1) Eine Versicherung gemäß § 4 Abs. 4 oder 5 tritt nur dann ein, wenn der Teil des auf einen Kalendermonat entfallenden vereinbarten Entgeltes, der sich aus der Teilung des gesamten vereinbarten Entgeltes durch die Anzahl der für die Tätigkeit (Erbringung der Leistung) vereinbarten Kalendermonate ergibt (monatliches Entgelt), den Betrag von 7 000 S übersteigt. Dabei sind auch Kalendermonate, die nur zum Teil von der vereinbarten Tätigkeit (Leistung) ausgefüllt werden, als volle Kalendermonate zu zählen.
+§ 5a. (1) Eine Versicherung gemäß § 4 Abs. 4 tritt nur dann ein, wenn der Teil des auf einen Kalendermonat entfallenden vereinbarten Entgeltes, der sich aus der Teilung des gesamten vereinbarten Entgeltes durch die Anzahl der für die Tätigkeit (Erbringung der Leistung) vereinbarten Kalendermonate ergibt (monatliches Entgelt), den Betrag von 7 000 S übersteigt. Dabei sind auch Kalendermonate, die nur zum Teil von der vereinbarten Tätigkeit (Leistung) ausgefüllt werden, als volle Kalendermonate zu zählen.
 (2) Abweichend von Abs. 1 sind Personen gemäß § 4 Abs. 4 oder 5 auch dann versichert, wenn
 - 1. in einem Kalendermonat die Summe der monatlichen Entgelte (Abs. 1) aus mehreren Vereinbarungen gemäß § 4 Abs. 4 und 5, die mit ein und demselben Auftraggeber (Dienstgeber) abgeschlossen wurden, den Betrag gemäß Abs. 1 übersteigt oder
 - 2. die Höhe des vereinbarten Entgeltes und/oder die Dauer der vereinbarten Tätigkeit (Leistungserbringung) zum Zeitpunkt des Beginnes der Pflichtversicherung nicht feststeht oder
-- 3. in einem Kalendermonat die Summe der Entgelte aus einem oder mehreren Dienstverhältnissen gemäß § 4 Abs. 2 und Vereinbarungen gemäß § 4 Abs. 4 und 5 zu ein und demselben Auftraggeber (Dienstgeber) den Betrag gemäß § 5 Abs. 2 lit. c übersteigt;
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12093441","since":"1956-01-01"} -->
@@ -246,7 +246,7 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 ## § 10a
 <!-- {"label":"§ 10a","id":"NOR12113211","since":"1997-04-23"} -->
 
-§ 10a. Die im § 4 Abs. 4 und 5 genannten Personen gelten von der Aufnahme der versicherungspflichtigen Tätigkeit (§ 10 Abs. 2) an bis zum Ende der Pflichtversicherung (§ 12 Abs. 1) – unabhängig von der Verteilung der Arbeitsleistung – als durchgehend versichert.
+§ 10a. Die im § 4 Abs. 4 genannten Personen gelten von der Aufnahme der versicherungspflichtigen Tätigkeit (§ 10 Abs. 2) an bis zum Ende der Pflichtversicherung (§ 12 Abs. 1) – unabhängig von der Verteilung der Arbeitsleistung – als durchgehend versichert.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12093447","since":"1996-07-01","amended_by":"BGBl. Nr. 417/1996"} -->
