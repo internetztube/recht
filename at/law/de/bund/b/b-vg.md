@@ -1505,12 +1505,13 @@ Abschnitt V des III. Teiles des Staatsvertrages von Saint-Germain vom 10. Septem
 Artikel 150. Der Übergang zu der durch dieses Gesetz eingeführten bundesstaatlichen Verfassung wird durch ein eigenes, zugleich mit diesem Gesetz in Kraft tretendes Verfassungsgesetz geregelt.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR12014046","since":"1992-08-05","amended_by":"BGBl. Nr. 470/1992"} -->
+<!-- {"label":"Art. 151","id":"NOR12014146","since":"1992-12-31","amended_by":"BGBl. Nr. 868/1992"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
 (3) Art.102 Abs.5 zweiter Satz sowie die Abs.6 und 7 treten mit Ablauf des 30.April 1993 außer Kraft.
 (4) Die Art.26, Art.41 Abs.2, Art.49b Abs.3, Art.56 Abs.2 bis 4, Art.95 Abs.1 bis 3, Art.96 Abs.3, ferner die Neubezeichnung des Abs.1 im Art.56 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.470/1992 treten mit 1.Mai 1993 in Kraft.
+(5) Art.54 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.868/1992 tritt mit 1.Jänner 1993 in Kraft.
 
 ## Art. 152
 <!-- {"label":"Art. 152","id":"NOR12013625","since":"1991-11-01","amended_by":"BGBl. Nr. 565/1991"} -->
