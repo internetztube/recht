@@ -2393,6 +2393,12 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 - 1. mit 1. September 2002 die §§ 7 Abs. 3, 20b Abs. 2, 26 Abs. 4, 56 Abs. 3 Z 1, 93 Abs. 3c und Abs. 4, 132 Abs. 2, 133 Abs. 4, 152 Abs. 1 und 2 sowie 200 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2002;
 - 2. mit 1. Jänner 2004 die §§ 1 Abs. 1 Z 18 und 21 sowie Abs. 2, 5 Abs. 1 Z 1, 6 Abs. 1 Z 1, 13 Abs. 1 Z 7, 19 Abs. 1 Z 7, 26 Abs. 1 Z 4, Überschrift zu Abschnitt VI im Ersten Teil, 30a Einleitung, Überschrift zum 3. Unterabschnitt im Abschnitt II des Zweiten Teils, 84, 93 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 144/2002.
 
+## § 206
+<!-- {"label":"§ 206","id":"NOR40037338","since":"2002-12-24","amended_by":"BGBl. I Nr. 169/2002"} -->
+
+**Schlussbestimmung zu Art. X des Bundesgesetzes BGBl. I Nr. 169/2002**
+§ 206. Die §§ 63 Abs. 1 und 128 in der Fassung des Bundesgesetzes BGBl. I Nr. 169/2002 treten mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung des Bundesgesetzes BGBl. I Nr. 169/2002 folgenden Monatsersten, in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
