@@ -216,28 +216,38 @@ Die Bezugsberechtigten dürfen auf die ihnen nach Abschnitt I dieses Gesetzes zu
 (Anm.: entfallen mit LGBL. Nr. 93/1992)
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG12006561","since":"1998-07-01","amended_by":"LGBl. Nr. 13/1998"} -->
+<!-- {"label":"§ 28","id":"LBG40003979","since":"2004-07-01","amended_by":"LGBl. Nr. 15/2004"} -->
 
 **Artikel V**
-§ 28. (1) Den Mitgliedern der Landesregierung - mit Ausnahme des Landeshauptmannes - gebühren nach Maßgabe der folgenden Bestimmungen auf Antrag monatliche Ruhebezüge, wenn ihre Funktionsdauer in einer oder in mehreren Funktionen unter Berücksichtigung des Abs. 3 zusammen wenigstens sieben Jahre betragen hat.
-(2) Der Ruhebezug wird auf der Grundlage des gemäß § 4 festgelegten Bezuges und der Funktionsdauer unter Berücksichtigung der Absätze 3 bis 5 und des § 29 ermittelt. Der Ruhebezug wird auf der Grundlage des gemäß § 4 festgelegten Bezuges und der Funktionsdauer unter Berücksichtigung der Absätze 3 bis 6 und des § 29 ermittelt. Hat das Mitglied der Landesregierung mehrere Funktionen ausgeübt, so ist die mit dem höchsten Bezuge verbundene Funktion maßgebend.
+**§ 28**
+(1) Den Mitgliedern der Landesregierung - mit Ausnahme des Landeshauptmannes - gebühren nach Maßgabe der folgenden Bestimmungen auf Antrag monatliche Ruhebezüge, wenn ihre Funktionsdauer in einer oder in mehreren Funktionen unter Berücksichtigung des Abs. 3 zusammen wenigstens sieben Jahre betragen hat.
+(2) Der Ruhebezug wird auf der Grundlage des gemäß § 4 festgelegten Bezuges und der Funktionsdauer unter Berücksichtigung der Absätze 3 bis 5 und des § 29 ermittelt. Der Ruhebezug wird auf der Grundlage des gemäß § 4 festgelegten Bezuges und der Funktionsdauer unter Berücksichtigung der Absätze 3 bis 6 und des § 29 ermittelt.
 (3) Zeiten, die ein Mitglied der Landesregierung als Mitglied des Bgld. Landtages zurückgelegt hat, sind sowohl für die Begründung des Anspruches auf Ruhebezug als auch für die Bemessung des Ruhebezuges den Zeiten der Funktionsausübung als Mitglied der Landesregierung im Sinne des Abs. 1 zuzurechnen; hiebei ist jedes Jahr der Funktionsausübung als einer der Präsidenten des Landtages sechs Monaten und jedes Jahr der Funktionsausübung als sonstiges Mitglied des Landtages vier Monaten der Ausübung der im Abs. 1 genannten Funktionen gleichzuhalten. Für die Begründung des Anspruches auf Ruhebezug sind solche Zeiten nur bis zu einem Ausmaß von zwei Jahren anrechenbar.
-(4) Eine Zurechnung nach Abs. 3 hat nur zu erfolgen, soweit sie zur Erreichung des vollen Ruhebezuges erforderlich ist und soweit ein Pensionsbeitrag in jener Höhe geleistet wurde oder nachträglich geleistet wird, die sich aus § 9 in der bis zum Inkrafttreten dieses Gesetzes geltenden Fassung ergibt.
+(4) Eine Zurechnung nach Abs. 3 hat nur zu erfolgen, soweit sie zur Erreichung des vollen Ruhebezuges erforderlich ist und soweit ein Pensionsbeitrag in jener Höhe geleistet wurde oder nachträglich geleistet wird, die sich aus § 9 in der bis zum Inkrafttreten dieses Gesetzes geltenden Fassung ergibt. Eine Zurechnung nach Abs. 3 für die Bemessung des Ruhebezuges hat überdies nur auf Antrag und nur so weit zu erfolgen, als diese Zeiten nicht für die Ermittlung der ruhebezugsfähigen Gesamtzeit nach § 19 Abs. 2 lit. a (Art. 2 des Gesetzes LGBl. Nr. 93/1992 in der jeweils geltenden Fassung) berücksichtigt werden oder vor Ablauf des 30. Juni 2004 bereits berücksichtigt wurden.
 (5) Eine mehrfache Berücksichtigung ein und desselben Zeitraumes ist unzulässig.
 (6) Die ruhebezugsfähige Funktionsdauer nach Abs. 2 ist in vollen Jahren und Monaten auszudrücken; Bruchteile eines Monates zählen als voller Monat.
+(7) Ist der Empfänger eines Ruhebezuges nach Artikel V Mitglied des Landtages, so kann er nach dem Ausscheiden aus dieser Funktion die Neubemessung des Ruhebezuges gemäß § 34 Abs. 3 schriftlich beantragen, sowie dass Zeiten oder Teile von Zeiten, die diesem Ruhebezug nach § 28 Abs. 3 in der bis zum Ablauf des 30. Juni 2004 geltenden Fassung zugerechnet wurden, nicht zu berücksichtigen sind. Dieser Antrag kann nur bis zur Zuerkennung eines Ruhebezuges nach den §§ 18 ff (Art. 2 des Gesetzes LGBl. Nr. 93/1992) gestellt werden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG12005165","since":"1994-04-21","amended_by":"LGBl. Nr. 22/1994"} -->
+<!-- {"label":"§ 29","id":"LBG40003980","since":"2004-07-01","amended_by":"LGBl. Nr. 15/2004"} -->
 
-§ 29. (1) Wird ein Mitglied der Landesregierung (§ 28 Abs. 1) während der Ausübung seiner Funktion durch Krankheit oder Unfall zur weiteren Funktionsausübung unfähig und beträgt die Funktionsdauer unter Berücksichtigung der Bestimmungen des § 28 Abs. 3 bis 5 noch nicht sieben Jahre, dann ist es so zu behandeln, als ob es eine Funktionsdauer von sieben Jahren aufzuweisen hätte.
-(2) Die Bestimmungen des § 9 Abs. 1, 3, 4 und 5 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der ruhegenußfähigen Landesdienstzeit die Zeiten der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
+**§ 29**
+(1) Wird ein Mitglied der Landesregierung (§ 28 Abs. 1) während der Ausübung seiner Funktion durch Krankheit oder Unfall zur weiteren Funktionsausübung unfähig und beträgt die Funktionsdauer unter Berücksichtigung der Bestimmungen des § 28 Abs. 3 bis 5 noch nicht sieben Jahre, dann ist es so zu behandeln, als ob es eine Funktionsdauer von sieben Jahren aufzuweisen hätte.
+(2) § 12 LBPG 2002 in der jeweils geltenden Fassung sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der ruhegenußfähigen Landesdienstzeit die Zeiten der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG12006590","since":"1998-07-01","amended_by":"LGBl. Nr. 13/1998"} -->
+<!-- {"label":"§ 30","id":"LBG40003981","since":"2004-07-01","amended_by":"LGBl. Nr. 15/2004"} -->
 
-§ 30. Der Ruhebezug beträgt nach Vollendung des siebenten Jahres der Funktionsdauer 50 % des Bezuges nach § 28 Abs. 2 und erhöht sich
+**§ 30**
+(1) Der Ruhebezug beträgt nach Vollendung des siebenten Jahres der Funktionsdauer 50 % des Bezuges nach § 28 Abs. 2 und erhöht sich
 - 1. für jedes weitere Jahr der Funktionsdauer um 5 % und
-- 2. für jedes restliche Monat der Funktionsdauer um 0,417 % dieses Bezuges. Das sich daraus ergebende Prozentausmaß ist auf zwei Kommastellen zu runden. Der Ruhebezug darf 80 % des Bezuges nach § 28 Abs. 2 nicht übersteigen.
+- 2. für jedes restliche Monat der Funktionsdauer um 0,417 % dieses Bezuges. Das sich daraus ergebende Prozentausmaß ist auf zwei Kommastellen zu runden.
+(2) § 8 Abs. 2 und 4 bis 7 LBPG 2001 in der jeweils geltenden Fassung ist mit den Maßgaben anzuwenden, dass
+- 1. an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion wegen Unfähigkeit zur weiteren Funktionsausübung zu treten hat und
+- 2. die Bemessungsgrundlage des Ruhebezuges (Bezug nach § 28 Abs. 2) für jeden Monat, der zwischen dem Zeitpunkt des Ausscheidens aus der Funktion und dem Zeitpunkt liegt, ab dem frühestens ein Ruhebezug gebühren würde, wenn das Mitglied der Landesregierung nicht zur weiteren Funktionsausübung unfähig geworden wäre, um 0,35 % zu kürzen ist.
+(3) Der Ruhebezug darf
+- 1. 80 % des Bezuges nach § 28 Abs. 2 nicht übersteigen und
+- 2. 48 % dieses Bezuges nicht unterschreiten.
 
 ## § 31
 <!-- {"label":"§ 31","id":"LBG12005166","since":"1994-04-21","amended_by":"LGBl. Nr. 22/1994"} -->
@@ -257,9 +267,10 @@ Besteht neben dem Anspruch auf Ruhebezug nach § 28 ein Anspruch auf
 so ist der Ruhegenuß nur in dem Ausmaß auszuzahlen, um das die Summe der in lit. a bis j genannten Beträge hinter dem Bezug zurückbleibt, der der Bemessung des Ruhebezuges zugrunde gelegt wurde. Für die erforderliche Vergleichsberechnung sind die Bruttobeträge heranzuziehen. Werden die in lit. a bis j genannten Beträge für einen längeren Zeitraum bezogen als für einen Monat, so sind sie verhältnismäßig umzurechnen. Hiebei gelten Einkünfte, die für einen nicht feststellbaren Zeitraum zufließen, als jährliche Einkünfte des betreffenden Kalenderjahres.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG12001747","since":"1990-02-28"} -->
+<!-- {"label":"§ 32","id":"LBG40003982","since":"2004-07-01","amended_by":"LGBl. Nr. 15/2004"} -->
 
-§ 32. (1) Der Ruhebezug gebührt dem Mitglied der Landesregierung von dem dem Ausscheiden aus der Funktion, frühestens jedoch von dem der Vollendung des 55. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
+**§ 32**
+(1) Der Ruhebezug gebührt dem Mitglied der Landesregierung von dem dem Ausscheiden aus der Funktion, frühestens jedoch von dem der Vollendung des 65. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
 (2) Wird der Antrag später als drei Monate nach dem sich aus Abs. 1 ergebenden Anfallstag gestellt, so gebührt der Ruhebezug von dem der Einbringung des Antrages folgenden Monatsersten an.
 (3) Der Ruhebezug wird für die Zeit, während der das ehemalige Mitglied der Landesregierung Bundespräsident, Mitglied der Bundesregierung, Staatssekretär, Mitglied der Volksanwaltschaft, Landeshauptmann, Präsident oder Vizepräsident des Rechnungshofes oder Mitglied einer anderen Landesregierung ist, stillgelegt.
 
@@ -270,17 +281,19 @@ so ist der Ruhegenuß nur in dem Ausmaß auszuzahlen, um das die Summe der in li
 Zeiten, während welcher eine im Artikel 58 L-VG genannte Person mit der Fortführung der Verwaltung betraut war, sind wie Zeiten der Ausübung der entsprechenden Funktion zu behandeln.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG12001749","since":"1990-02-28"} -->
+<!-- {"label":"§ 34","id":"LBG40003983","since":"2004-07-01","amended_by":"LGBl. Nr. 15/2004"} -->
 
-§ 34. (1) Wird der Empfänger eines Ruhebezuges neuerlich zum Mitglied der Landesregierung gewählt, so erlischt der Ruhebezug mit Ablauf des Monates, der dem Beginn des Anspruches auf den Bezug vorangeht.
+**§ 34**
+(1) Wird der Empfänger eines Ruhebezuges neuerlich zum Mitglied der Landesregierung gewählt, so erlischt der Ruhebezug mit Ablauf des Monates, der dem Beginn des Anspruches auf den Bezug vorangeht.
 (2) Scheidet ein Mitglied der Landesregierung aus seiner Funktion aus, so ist der Ruhebezug im Sinne des § 30 neu zu bemessen.
-(3) Wird der Empfänger eines Ruhebezuges zu einem der Präsidenten des Landtages gewählt oder ist er Mitglied des Landtages, so ist der Ruhebezug nach dem Ausscheiden aus der Funktion unter Berücksichtigung der Funktionsdauer im Sinne des § 28 Abs. 3 und 4 neu zu bemessen.
+(3) Wird der Empfänger eines Ruhebezuges zu einem der Präsidenten des Landtages gewählt oder ist er Mitglied des Landtages, so ist auf Antrag der Ruhebezug nach dem Ausscheiden aus der Funktion unter Berücksichtigung der Funktionsdauer im Sinne des § 28 Abs. 3 und 4 neu zu bemessen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG12004509","since":"1993-01-01","amended_by":"LGBl. Nr. 93/1992"} -->
+<!-- {"label":"§ 35","id":"LBG40003984","since":"2004-07-01","amended_by":"LGBl. Nr. 15/2004"} -->
 
-§ 35. (1) Den Hinterbliebenen eines Mitgliedes der Landesregierung (§ 28 Abs. 1) gebühren auf Antrag monatliche Versorgungsbezüge, wenn das Mitglied der Landesregierung am Sterbetag Anspruch auf Ruhebezug gehabt hat oder im Falle der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
-(2) Für die Beurteilung des Anspruches der Hinterbliebenen auf Versorgungsbezüge gelten im übrigen die Bestimmungen der §§ 14 Abs. 2 bis 4, 17 Abs. 1 bis 7, 18 Abs. 2 bis 4 und 19 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sinngemäß.
+**§ 35**
+(1) Den Hinterbliebenen eines Mitgliedes der Landesregierung (§ 28 Abs. 1) gebühren auf Antrag monatliche Versorgungsbezüge, wenn das Mitglied der Landesregierung am Sterbetag Anspruch auf Ruhebezug gehabt hat oder im Falle der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
+(2) Für die Beurteilung des Anspruches der Hinterbliebenen auf Versorgungsbezüge gelten im übrigen § 16 Abs. 2 bis 4, § 24, § 25 Abs. 2 bis 4 und § 26 LBPG 2002 in der jeweils geltenden Fassung sinngemäß.
 (3) Der Versorgungsbezug eines Hinterbliebenen gebührt von dem dem Ableben des Mitgliedes der Landesregierung folgenden Monatsersten an. Wird der Antrag nicht binnen drei Monaten nach diesem Tag gestellt, gebührt der Versorgungsbezug von dem der Einbringung des Antrages folgenden Monatsersten an.
 
 ## § 36
@@ -460,11 +473,10 @@ Für Personen, die die Funktion des Landeshauptmannes am 1. Juli 1998 ausüben o
 - 3. die Verweisungen auf Bestimmungen des Bundesbezügegesetzes durch Verweisungen auf vergleichbare Bestimmungen des Burgenländischen Landesbezügegesetzes ersetzt werden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"LBG12006570","since":"1998-07-01","amended_by":"LGBl. Nr. 13/1998"} -->
+<!-- {"label":"§ 51","id":"LBG40003986","since":"2004-07-01","amended_by":"LGBl. Nr. 15/2004"} -->
 
 **§ 51**
-**Amtsführender Präsident und Vizepräsident des Landesschulrates für Burgenland**
-Auf den Amtsführenden Präsidenten und den Vizepräsidenten des Landesschulrates für Burgenland sind die §§ 45 bis 49 mit der Maßgabe anzuwenden, daß die Verweisungen auf Bestimmungen dieses Gesetzes oder der Gesetze LGBl. Nr. 93/1992 oder LGBl. Nr. 22/1994 durch Verweisungen auf vergleichbare Bestimmungen des § 11 des Burgenländischen Schulaufsichtsgesetzes, LGBl. Nr. 5/1964, in der Fassung LGBl. Nr. 55/1994, ersetzt werden.
+(Anm.: entfallen mit LGBl. Nr. 15/2004)
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40012137","since":"2003-01-01","amended_by":"LGBl. Nr. 47/2005"} -->
