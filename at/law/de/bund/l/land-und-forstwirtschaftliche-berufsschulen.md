@@ -27,6 +27,14 @@ Für die Gesetzgebung der Länder in bestimmten Angelegenheiten der land- und fo
 - b) die Schüler zu demokratischen, heimat- und berufsverbundenen sittlich und religiös gefestigten und sozial denkenden Staatsbürgern heranzubilden,
 - c) die Allgemeinbildung der Schüler entsprechend ihrer künftigen Berufstätigkeit zu erweitern und zu vertiefen sowie insbesondere auch die Grundlage für die spätere fachliche Weiterbildung des Schülers zu schaffen.
 
+## Art. 1 § 2
+<!-- {"label":"Art. 1 § 2","id":"NOR12119958","since":"1994-08-20","amended_by":"BGBl. Nr. 648/1994"} -->
+
+Schulpflicht
+§ 2. (1) Land- und forstwirtschaftliche Lehrlinge haben die land- und forstwirtschaftliche Berufsschule während des Lehrverhältnisses zu besuchen.
+(2) Die Ausführungsgesetze der Länder können bestimmen, unter welchen Voraussetzungen die Möglichkeit zum freiwilligen Berufsschulbesuch besteht.
+(3) Die gesamte Unterrichtszeit hat mindestens 600 Stunden zu umfassen. Die Einrichtung vollschulartiger Lehrgänge ist zulässig.
+
 ## Art. 1 § 3
 <!-- {"label":"Art. 1 § 3","id":"NOR12119959","since":"1975-06-13"} -->
 
@@ -55,6 +63,12 @@ Pflichtgegenstände
 - b) an der Privatschule können die für die betreffende Schulart vorgesehenen Prüfungen abgehalten werden;
 - c) der Privatschule können Lehramtsanwärter, die sich damit einverstanden erklären, zur Einführung in die Praxis des Lehramtes mit Zustimmung des Schulerhalters zugewiesen werden;
 - d) auf die Privatschule finden die für die entsprechenden öffentlichen Schulen geltenden schulrechtlichen Vorschriften Anwendung, soweit gesetzlich nichts anderes bestimmt ist und soweit sie nicht die Errichtung, Erhaltung und Auflassung, die Sprengel und das Schulgeld betreffen.
+
+## Art. 1 § 7
+<!-- {"label":"Art. 1 § 7","id":"NOR12119963","since":"1994-08-20","amended_by":"BGBl. Nr. 648/1994"} -->
+
+Frist für die Erlassung der Ausführungsgesetze
+§ 7. Die Ausführungsgesetze zu § 2 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 648/1994 sind innerhalb eines Jahres nach dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag zu erlassen.
 
 ## Art. 1 § 8
 <!-- {"label":"Art. 1 § 8","id":"NOR12119964","since":"1975-06-13"} -->
