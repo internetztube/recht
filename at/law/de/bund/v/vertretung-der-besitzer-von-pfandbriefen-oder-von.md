@@ -116,14 +116,14 @@ Der gemeinsame Curator hat bei allen wichtigen Geschäften die Ansicht der Vertr
 Die über ein solches Einschreiten erfolgte Entscheidung des Curatelgerichtes ist auch den Vertrauensmännern zuzustellen, welche dieselbe durch die gesetzlich zulässigen Rechtsmittel anfechten können.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40219776","since":"1915-01-01","amended_by":"RGBl. Nr. 337/1914"} -->
+<!-- {"label":"§ 14","id":"NOR40001264","since":"1922-07-30","amended_by":"BGBl. Nr. 222/1929"} -->
 
 **§. 14.**
 Die den Vertrauensmännern eingeräumten Befugnisse und Pflichten sind im Falle einer unter ihnen bestehenden Meinungsverschiedenheit von jedem derselben selbständig auszuüben.
 Die Functionsdauer der Vertrauensmänner und der Ersatzmänner erlischt mit der Beendigung der Curatel.
 Beim Wegfall oder bei der Verhinderung eines Vertrauensmannes tritt an dessen Stelle für die Dauer des Bedarfes derjenige Ersatzmann, welcher in der nach §. 11 bestimmten Reihenfolge der nächste ist. Den Grund des Eintrittes von Ersatzmännern hat der gemeinsame Curator dem Gerichte von Fall zu Fall anzuzeigen.
-Wird vom Curator dargethan, daß es unmöglich geworden sei, die erforderliche Anzahl von Vertrauensmännern, beziehungsweise Ersatzmännern zuzuziehen, so kann das Curatelgericht über das Ansuchen um Ertheilung der Genehmigung einer Rechtshandlung entscheiden, wenn wenigstens zwei und wenn nach § 10, Absatz 5, vier Vertrauensmänner bestellt sind, wenigstens drei Vertrauensmänner, beziehungsweise Ersatzmänner bei dem Einschreiten des Curators mitgewirkt haben.
-Die durch die Wahl und Thätigkeit der Vertrauensmänner und der Ersatzmänner verursachten nothwendigen Kosten sind als Curatelkosten anzusehen.
+Wird vom Curator dargethan, daß es unmöglich geworden sei, die erforderliche Anzahl von Vertrauensmännern, beziehungsweise Ersatzmännern zuzuziehen, so kann das Curatelgericht über das Ansuchen um Ertheilung der Genehmigung einer Rechtshandlung entscheiden, wenn wenigstens zwei Vertrauensmänner, beziehungsweise Ersatzmänner bei dem Einschreiten des Curators mitgewirkt haben.
+Die Vertrauensmänner und Ersatzmänner haben nur Anspruch auf Ersatz der notwendigen Barauslagen. Diese Kosten sind als Kuratelskosten anzusehen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40001265","since":"1878-02-04"} -->
