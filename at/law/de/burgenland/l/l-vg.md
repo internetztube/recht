@@ -45,7 +45,7 @@ Die Existenz und Vielfalt politischer Parteien sind wesentliche Bestandteile der
 (2) Gebietsänderungen bedürfen übereinstimmender Verfassungsgesetze des Landes und des Bundes.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"LBG40010613","since":"1982-10-04"} -->
+<!-- {"label":"Art. 5","id":"LBG12005898","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
 Artikel 5
 Landesbürger
@@ -87,7 +87,7 @@ Landeshauptstadt und Sitz der obersten Organe
 Der Landtag übt die Gesetzgebung des Landes aus.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"LBG40010614","since":"1982-10-04"} -->
+<!-- {"label":"Art. 10","id":"LBG12005899","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
 Artikel 10
 Zusammensetzung und Wahl des Landtages
@@ -99,7 +99,7 @@ Zusammensetzung und Wahl des Landtages
 (6) Der Wahltag muß ein Sonntag oder ein anderer öffentlicher Ruhetag sein.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"LBG40010618","since":"1982-10-04"} -->
+<!-- {"label":"Art. 11","id":"LBG12005900","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
 **Artikel 11**
 **Wahlkreiseeinteilung**
@@ -131,7 +131,7 @@ Gesetzgebungsperiode
 Mitglieder des Landtages derselben wahlwerbenden Partei haben das Recht, sich in einem Klub zusammenzuschließen. Die Konstituierung eines Klubs ist dem Präsidenten des Landtages schriftlich mitzuteilen.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"LBG40010619","since":"1982-10-04"} -->
+<!-- {"label":"Art. 15","id":"LBG12005901","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
 **Artikel 15**
 **Wahl der Präsidenten des Landtages**
@@ -145,7 +145,7 @@ der mandatsstärksten Partei mit mindestens der Hälfte der abgegebenen Stimmen 
 (7) Der Dritte Präsident wird in sinngemäßer Anwendung des Artikels 53 Absatz 7 und 8 gewählt.
 
 ## Art. 16
-<!-- {"label":"Art. 16","id":"LBG40010620","since":"1982-10-04"} -->
+<!-- {"label":"Art. 16","id":"LBG12005902","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
 **Artikel 16**
 **Abberufung der Präsidenten des Landtages**
@@ -175,7 +175,7 @@ Vertretung der Präsidenten des Landtages
 (5) Die so gewählten Vorsitzenden bleiben im Amt, bis mindestens einer der an der Ausübung ihrer Funktionen verhinderten Präsidenten sein Amt wieder ausüben kann.
 
 ## Art. 19
-<!-- {"label":"Art. 19","id":"LBG40010621","since":"1982-10-04"} -->
+<!-- {"label":"Art. 19","id":"LBG12005903","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
 Artikel 19
 Landtagsdirektion
@@ -201,7 +201,7 @@ Artikel 20
 (2) In der Geschäftsordnung ist auch zu bestimmen, daß der Landtag zur Vorberatung seiner Verhandlungsgegenstände Ausschüsse zu bilden hat. Die Zusammensetzung der Ausschüsse hat den Grundsätzen der Verhältniswahl (d`Hondtsches Verfahren) zu entsprechen.
 
 ## Art. 22
-<!-- {"label":"Art. 22","id":"LBG40010622","since":"1982-10-04"} -->
+<!-- {"label":"Art. 22","id":"LBG12005904","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
 B. STELLUNG DER MITGLIEDER DES LANDTAGES
 Artikel 22
@@ -229,7 +229,7 @@ Persönliche Immunität
 (6) Die Immunität der Mitglieder des Landtages endet mit dem Tag des Zusammentrittes des neuen Landtages, bei Organen des Landtages, deren Funktion über diesen Zeitpunkt hinausgeht, mit dem Erlöschen dieser Funktion.
 
 ## Art. 25
-<!-- {"label":"Art. 25","id":"LBG40010623","since":"1982-10-04"} -->
+<!-- {"label":"Art. 25","id":"LBG12005905","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
 Artikel 25
 Unvereinbarkeiten
@@ -268,7 +268,7 @@ Mandatsverlust
 (2) Über den Eintritt des Mandatsverlustes erkennt der Verfassungsgerichtshof (Artikel 141 B-VG).
 
 ## Art. 29
-<!-- {"label":"Art. 29","id":"LBG40010624","since":"1982-10-04"} -->
+<!-- {"label":"Art. 29","id":"LBG12005906","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
 C. WEG DER LANDESGESETZGEBUNG
 Artikel 29
@@ -403,7 +403,7 @@ Landesausschüsse
 (6) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
 ## Art. 42a
-<!-- {"label":"Art. 42a","id":"LBG40010634","since":"1990-06-09","amended_by":"LGBl. Nr. 36/1990"} -->
+<!-- {"label":"Art. 42a","id":"LBG12005907","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
 **Artikel 42a**
 **Hauptausschuß**
@@ -411,6 +411,16 @@ Landesausschüsse
 (2) Der Hauptausschuß besteht aus dem Obmann, dem Obmann-Stellvertreter und der vom Landtag zu bestimmenden Zahl von weiteren Mitgliedern, die jedoch sieben nicht übersteigen darf. Alle Mitglieder des Hauptausschusses werden vom Landtag aus seiner Mitte nach dem Grundsatz der Verhältniswahl gewählt, wobei jedoch unter Bedachtnahme auf diesen Grundsatz dem Hauptausschuß mindestens ein Mitglied jeder im Landtag vertretenen Partei angehören muß.
 (3) Für den Obmann, den Obmann-Stellvertreter sowie jedes weitere Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen. Der Hauptausschuß wählt aus seiner Mitte einen Ersten und Zweiten Schriftführer.
 (4) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen. Darin ist insbesondere vorzusorgen, daß der Hauptausschuß jederzeit einberufen werden und zusammentreten kann.
+
+## Art. 42b
+<!-- {"label":"Art. 42b","id":"LBG12005908","since":"1996-01-26"} -->
+
+Artikel 42b
+Ausschuß für europäische Integration und grenzüberschreitende Zusammenarbeit
+(1) Dem Ausschuß für europäische Integration und grenzüberschreitende Zusammenarbeit obliegt insbesondere die Besorgung von Aufgaben, die der Landtag gemäß Artikel 84a in Angelegenheiten der europäischen Integration wahrzunehmen hat.
+(2) Der Ausschuß für europäische Integration und grenzüberschreitende Zusammenarbeit besteht aus dem Obmann, dem Obmann-Stellvertreter und der vom Landtag zu bestimmenden Zahl von weiteren Mitgliedern. Alle Mitglieder des Ausschusses werden vom Landtag aus seiner Mitte nach dem Grundsatz der Verhältniswahl gewählt, wobei jedoch unter Bedachtnahme auf diesen Grundsatz dem Ausschuß mindestens ein Mitglied jeder im Landtag vertretenen Partei angehören muß. Sollte eine Partei einen ihr zustehenden Wahlvorschlag nicht erstatten, hindert dies nicht die Aufnahme der Tätigkeit des Ausschusses, sofern mindestens zwei Drittel der Ausschußmitglieder gewählt worden sind.
+(3) Für den Obmann, den Obmann-Stellvertreter sowie jedes weitere Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen. Der Ausschuß wählt aus seiner Mitte einen Ersten und Zweiten Schriftführer.
+(4) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
 ## Art. 43
 <!-- {"label":"Art. 43","id":"LBG12002749","since":"1983-03-16","amended_by":"LGBl. Nr. 6/1983"} -->
@@ -500,7 +510,7 @@ Der Landtag hat auf Beschluß oder auf Verlangen von mindestens einem Drittel se
 (2) Die Mitglieder der Landesregierung müssen zum Landtag wählbar sein.
 
 ## Art. 52
-<!-- {"label":"Art. 52","id":"LBG40010625","since":"1982-10-04"} -->
+<!-- {"label":"Art. 52","id":"LBG12005909","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
 Artikel 52
 Unvereinbarkeiten
@@ -509,7 +519,7 @@ Unvereinbarkeiten
 (3) Für die Mitglieder der Landesregierung gelten weiters die in bundesgesetzlichen Vorschriften geregelten Unvereinbarkeiten.
 
 ## Art. 53
-<!-- {"label":"Art. 53","id":"LBG40010626","since":"1982-10-04"} -->
+<!-- {"label":"Art. 53","id":"LBG12005910","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
 Artikel 53
 Wahl der Mitglieder der Landesregierung
@@ -529,7 +539,7 @@ einen ungültigen Wahlvorschlag, dann werden die betreffenden Mitglieder der Lan
 (9) Die Wahlvorschläge für die Mitglieder der Landesregierung sind gültig, wenn sie von mehr als der Hälfte der Landtagsabgeordneten jener Parteien unterfertigt sind, die die Wahlvorschläge eingebracht haben.
 
 ## Art. 54
-<!-- {"label":"Art. 54","id":"LBG40010627","since":"1982-10-04"} -->
+<!-- {"label":"Art. 54","id":"LBG12005911","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
 Artikel 54
 Angelobung
@@ -548,7 +558,7 @@ Angelobung
 (4) Sind der Landeshauptmann und der Landeshauptmann-Stellvertreter gleichzeitig verhindert und dauert deren Verhinderung voraussichtlich länger als drei Monate, so hat der Präsident des Landtages ein Mitglied der Landesregierung mit der Vertretung zu betrauen. Die Vertretung endet mit dem Wegfall der Verhinderung.
 
 ## Art. 56
-<!-- {"label":"Art. 56","id":"LBG40010628","since":"1982-10-04"} -->
+<!-- {"label":"Art. 56","id":"LBG12005912","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
 Artikel 56
 Politische Verantwortlichkeit der Landesregierung gegenüber dem Landtag; Amtsverzicht
@@ -560,7 +570,7 @@ Politische Verantwortlichkeit der Landesregierung gegenüber dem Landtag; Amtsve
 (6) Ein Mitglied der Landesregierung kann sein Amt vorzeitig zurücklegen. Die Erklärung über die Zurücklegung ist schriftlich abzugeben. Sie wird mit der Übergabe an den Landeshauptmann wirksam. Die Erklärung des Landeshauptmannes über die Zurücklegung seines Amtes wird mit der Übergabe an den Präsidenten des Landtages wirksam.
 
 ## Art. 57
-<!-- {"label":"Art. 57","id":"LBG40010629","since":"1982-10-04"} -->
+<!-- {"label":"Art. 57","id":"LBG12005913","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
 Artikel 57
 Rechtliche Verantwortlichkeit der Mitglieder der Landesregierung
@@ -658,7 +668,7 @@ Der Landeshauptmann wird durch den Landeshauptmann-Stellvertreter vertreten.
 (3) Die näheren Bestimmungen sind durch Landesgesetz zu treffen.
 
 ## Art. 68
-<!-- {"label":"Art. 68","id":"LBG40010630","since":"1982-10-04"} -->
+<!-- {"label":"Art. 68","id":"LBG12005914","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
 **Artikel 68**
 **Bürgerinitiative und Bürgerbegutachtung**
@@ -720,7 +730,7 @@ Die Zuständigkeit der bundesgesetzlich eingerichteten Volksanwaltschaft erstrec
 (2) Die Finanzkontrolle hat sich nicht nur auf den Rechnungsabschluß und dessen ziffernmäßige Richtigkeit und darauf zu beschränken, ob die Gebarung und die Rechnungsergebnisse in Übereinstimmung mit den bestehenden Vorschriften stehen, sondern hat auch die Zweckmäßigkeit, Sparsamkeit und Wirtschaftlichkeit der gesamten Gebarung zu überprüfen.
 
 ## Art. 75
-<!-- {"label":"Art. 75","id":"LBG40010637","since":"1992-03-03","amended_by":"LGBl. Nr. 19/1992"} -->
+<!-- {"label":"Art. 75","id":"LBG12005915","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
 Artikel 75
 Landeskontrollausschuß
@@ -733,7 +743,7 @@ Landeskontrollausschuß
 (4) Die Mitglieder des Kontrollausschusses behalten ihre Funktion, bis ein neugewählter Landtag den Kontrollausschuß gewählt hat. Der Kontrollausschuß ist in der ersten Sitzung des Landtages zu wählen.
 
 ## Art. 76
-<!-- {"label":"Art. 76","id":"LBG40010635","since":"1992-03-03","amended_by":"LGBl. Nr. 19/1992"} -->
+<!-- {"label":"Art. 76","id":"LBG40010636","since":"1996-01-26","amended_by":"LGBl. Nr. 3/1996"} -->
 
 Artikel 76
 Landeskontrollamt
