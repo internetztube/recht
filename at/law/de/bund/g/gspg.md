@@ -599,7 +599,7 @@ Teilnahme an ausländischen Glücksspielen
 (2) Die bisher von der Österreichischen Glücksspielmonopolverwaltung wahrgenommenen sonstigen administrativen Agenden sind mit Wirksamkeit vom 1.April 1991 vom Bundesministerium für Finanzen zu übernehmen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12055890","since":"1997-07-12","amended_by":"BGBl. I Nr. 69/1997"} -->
+<!-- {"label":"§ 59","id":"NOR12056086","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
 
 § 59. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1990 in Kraft.
 (2) Die §§ 16, 17, 19, 22, 29, 31, 36, 38, 40, 42, 44, 46, 48 bis 50, 52, 57 und 58 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 344/1991 sowie der Entfall des § 5 treten mit 1. April 1991 in Kraft.
@@ -611,6 +611,7 @@ Teilnahme an ausländischen Glücksspielen
 (8) § 56a in der Fassung des Bundesgesetzes BGBl. Nr. 747/1996 tritt mit 1. Jänner 1999 in Kraft.
 (9) § 17 Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 747/1996 ist auf alle nach dem 31. Dezember 1996 geleisteten oder im Falle von Sofortlotterien abrechenbare Wetteinsätze anzuwenden.
 (10) Die §§ 2 Abs. 2, 12a, 12b, 14 Abs. 1, 14 Abs. 2 Z 3, 16 Abs. 7 und 8, 17 Abs. 3, 19 Abs. 1, 21 Abs. 2 Z 3, 29 Abs. 3, 31 Abs. 1 und 46 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/1997 treten mit 1. Oktober 1997 in Kraft.
+(11) § 20 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997 tritt mit 1. Jänner 1998 in Kraft.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12051274","since":"1991-06-29","amended_by":"BGBl. Nr. 344/1991"} -->
