@@ -160,13 +160,14 @@ Arbeitszeit
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12105497","since":"1991-07-01"} -->
 
-Nebenbeschäftigung
+**Nebenbeschäftigung**
 § 17. (1) Der Bedienstete darf keine Nebenbeschäftigung ausüben, die ihn an der Erfüllung seiner dienstlichen Aufgaben behindert, die Vermutung einer Befangenheit hervorruft oder sonstige wesentliche dienstliche Interessen gefährdet.
 (2) Jede mit nennenswerten Einkünften verbundene Nebenbeschäftigung hat der Bedienstete unverzüglich der Generaldirektion zu melden.
 (BGBl. Nr. 594/1980, Art. I Z 6)
-(3) Der Bedienstete, der sich in einem Karenzurlaub zur Pflege eines behinderten Kindes gemäß § 56a befindet, darf eine erwerbsmäßige Nebenbeschäftigung nur ausüben, wenn und insoweit die Generaldirektion dies genehmigt. Die Genehmigung ist zu versagen
-- 1. in den Fällen des Abs. 1 oder
-- 2. wenn die Ausübung dieser Nebenbeschäftigung dem Grund der Pflege des behinderten Kindes widerstreitet.
+(3) Der Bedienstete,
+- 1. der eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt oder
+- 2. der sich in einem Karenzurlaub zur Pflege eines behinderten Kindes nach § 56a befindet,
+darf eine erwerbsmäßige Nebenbeschäftigung nur ausüben, wenn und insoweit die Generaldirektion dies genehmigt. Die Genehmigung ist in den Fällen des Abs. 1 sowie dann zu versagen, wenn die Ausübung dieser Nebenbeschäftigung dem Grund der nach den Z 1 und 2 getroffenen Maßnahme widerstreitet.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12102087","since":"1986-06-12"} -->
