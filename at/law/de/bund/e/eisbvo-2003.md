@@ -175,6 +175,13 @@ zu überwachen, und
 (3) Die beauftragten Betriebsbediensteten haben den verantwortlichen Betriebsleiter bei der Wahrnehmung seiner Aufgaben zu unterstützen. Die Rechte und Pflichten des verantwortlichen Betriebsleiters gelten für die beauftragten Betriebsbediensteten im Rahmen des Auftrags sinngemäß. Umstände, durch die die Tätigkeit eines beauftragten Betriebsbediensteten beeinträchtigt wird, hat dieser umgehend dem verantwortlichen Betriebsleiter zu melden.
 (4) Werden fachlich zuständige Betriebsleiter bestellt, so ist deren Zuständigkeitsbereich eindeutig abzugrenzen.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR40040549","since":"2004-07-01"} -->
+
+**Tätigkeitsbericht des verantwortlichen Betriebsleiters**
+§ 11. (1) Der verantwortliche Betriebsleiter hat für jedes Kalenderjahr einen Tätigkeitsbericht zu erstellen, der in übersichtlicher Form die wesentlichen Angaben zur Sicherheit und Ordnung des Eisenbahnbetriebes und Eisenbahnverkehrs für den Berichtszeitraum festhält.
+(2) Der Tätigkeitsbericht ist bis spätestens 1. März des dem Berichtszeitraum folgenden Jahres nachweislich an alle zur Vertretung des Eisenbahnunternehmens nach außen Berufenen zu übermitteln.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40040550","since":"2003-03-15"} -->
 
@@ -187,7 +194,7 @@ zu überwachen, und
 - 5. Kenntnis der Besonderheiten des Eisenbahnunternehmens.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40040551","since":"2003-03-15"} -->
+<!-- {"label":"§ 13","id":"NOR40040565","since":"2004-07-01"} -->
 
 **4. Abschnitt**
 **Genehmigung der Bestellung des verantwortlichen Betriebsleiters**
