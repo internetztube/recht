@@ -187,7 +187,7 @@ Entlohnungsgruppe d = mittlerer Dienst,
 Entlohnungsgruppe e = Hilfsdienst.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12105402","since":"1991-01-01","amended_by":"BGBl. Nr. 23/1991"} -->
+<!-- {"label":"§ 11","id":"NOR12103019","since":"1991-07-01","amended_by":"BGBl. Nr. 238/1987"} -->
 
 Monatsentgelt des Entlohnungsschemas I
 § 11. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I beträgt:
@@ -220,18 +220,7 @@ Schilling
 20 31 867 25 251 18 249 16 099 13 343
 21 - - 18 607 16 380 13 486
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
-(3) Dem vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I gebührt bis zur Vollendung des 18. Lebensjahres an Stelle des Monatsentgeltes nach den Abs. 1 und 2 und der Verwaltungsdienstzulage nach § 22 Abs. 2 ein Monatsentgelt in nachstehender Höhe:
---------------------------------------------------------------------
-vom bis zum in der Entlohnungsgruppe
---------------------------------------------------------------------
-d e
-vollendeten Lebensjahr -----------------------------------------
-Schilling
---------------------------------------------------------------------
--- 16 5 702 5 438
-16 17 8 061 7 667
-17 18 10 406 9 892
-(4) Abweichend von den Abs. 1 bis 3 ist das Monatsentgelt der sonstigen vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I bis zur Vollendung des 18. Lebensjahres nach dem Monatsentgelt der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 2 und 1 zu bemessen.
+(3) Abweichend von den Bestimmungen des Abs. 1 und 2 ist das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I bis zur Vollendung des 18. Lebensjahres nach dem Monatsentgelt der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 2 und 1 zu bemessen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12104871","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
@@ -252,7 +241,7 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 § 4 Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 gilt sinngemäß.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12105403","since":"1991-01-01","amended_by":"BGBl. Nr. 23/1991"} -->
+<!-- {"label":"§ 14","id":"NOR12103021","since":"1991-07-01","amended_by":"BGBl. Nr. 238/1987"} -->
 
 Monatsentgelt des Entlohnungsschemas II
 § 14. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II beträgt:
@@ -285,19 +274,8 @@ Schilling
 20 18 385 17 092 16 201 14 774 13 432
 21 18 746 17 404 16 481 14 980 13 580
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
-(3) Dem vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II gebührt bis zur Vollendung des 18. Lebensjahres anstelle des Monatsentgeltes nach den Abs. 1 und 2 und der Verwaltungsdienstzulage nach § 22 Abs. 2 ein Monatsentgelt in nachstehender Höhe:
---------------------------------------------------------------------
-vom bis zum in der Entlohnungsgruppe
---------------------------------------------------------------------
-p 4 p 5
-vollendeten Lebensjahr -----------------------------------------
-Schilling
---------------------------------------------------------------------
--- 16 5 598 5 468
-16 17 7 908 7 708
-17 18 10 216 9 952
-(4) Abweichend von den Abs. 1 bis 3 ist das Monatsentgelt der sonstigen vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II bis zur Vollendung des 18. Lebensjahres nach dem Monatsentgelt der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 2 und 1 zu bemessen.
-(5) Ergibt sich die Notwendigkeit, einen Vertragsbediensteten des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Vertragsbediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihm für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das er in der höheren Entlohnungsgruppe Anspruch hätte, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
+(3) Abweichend von den Bestimmungen der Abs. 1 und 2 ist das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II bis zur Vollendung des 18. Lebensjahres nach dem Monatsentgelt der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 2 und 1 zu bemessen.
+(4) Ergibt sich die Notwendigkeit, einen Vertragsbediensteten des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Vertragsbediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihm für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das er in der höheren Entlohnungsgruppe Anspruch hätte, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12105566","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
@@ -680,7 +658,7 @@ Pflegeurlaub
 - 3. keine wichtigen dienstlichen Interessen entgegenstehen.
 
 ## § 29d
-<!-- {"label":"§ 29d","id":"NOR12104876","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
+<!-- {"label":"§ 29d","id":"NOR12105367","since":"1991-07-01","amended_by":"BGBl. Nr. 364/1991"} -->
 
 Pflegeurlaub
 § 29d. (1) Der Vertragsbedienstete, der wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen nachweislich an der Dienstleistung verhindert ist, hat, unbeschadet der Bestimmungen des § 29a, Anspruch auf Pflegeurlaub. Dieser Pflegeurlaub darf im Kalenderjahr sechs Werktage nicht übersteigen.
@@ -770,7 +748,7 @@ Vorzeitige Auflösung des Dienstverhältnisses
 (5) Ein wichtiger Grund, der den Dienstnehmer zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Vertragsbedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12105414","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
+<!-- {"label":"§ 35","id":"NOR12105368","since":"1991-07-01","amended_by":"BGBl. Nr. 364/1991"} -->
 
 Abfertigung
 § 35. (1) Dem Vertragsbediensteten gebührt beim Enden des Dienstverhältnisses nach Maßgabe der folgenden Bestimmungen eine Abfertigung.
@@ -1041,7 +1019,7 @@ Ansprüche bei Dienstverhinderung
 (8) Die Bestimmungen des § 24a sind mit der Abweichung anzuwenden, daß die Dienstbefreiung als Dienstverhinderung im Sinne des § 46 Abs. 2 bis 6 gilt.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12103199","since":"1988-10-01","amended_by":"BGBl. Nr. 148/1988"} -->
+<!-- {"label":"§ 47","id":"NOR12105369","since":"1991-07-01","amended_by":"BGBl. Nr. 364/1991"} -->
 
 Ferien und Urlaub
 § 47. Auf Ferien und Urlaub der Vertragslehrer sind an Stelle der §§ 27 bis 28c die Bestimmungen des § 219 BDG 1979 sinngemäß anzuwenden.
