@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40051326","since":"2004-04-22","amended_by":"BGBl. II Nr. 175/2004"} -->
+<!-- {"label":"Anl. 1","id":"NOR40054469","since":"2004-07-24","amended_by":"BGBl. II Nr. 307/2004"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -651,8 +651,7 @@ Alle Tätigkeiten, die zur Vorbereitung und Durchführung dieser Veranstaltungen
 - 9. Öffentliche Schaustellungen, Belustigungen, Darbietungen, sportliche Veranstaltungen, Vergnügungsunternehmungen pratermäßiger Art Alle Tätigkeiten, die zur Vorbereitung und Durchführung dieser Veranstaltungen und zur Betreuung der Gäste unbedingt erforderlich sind.
 - 10. Spielbanken, Buchmacher
 Alle Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Kunden oder Gäste unbedingt erforderlich sind.
-- 11. Lotto, Toto
-Unbedingt erforderliche Tätigkeiten zur Erfassung der Wettscheine, zur Einsatzermittlung und Datensicherung sowie zur Überwachung der elektronischen Gewinnsortierung und die notwendigen Journaldienste.
+- 11. Ausspielungen nach dem Glücksspielgesetz - GSpG Alle Tätigkeiten, die zur Durchführung und zum Betrieb der dem Konzessionär übertragenen Ausspielungen nach den §§ 6 bis 12b GSpG, BGBl. Nr. 620/1989, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 125/2003, (Lotto, Toto Zusatzspiel, Sofortlotterien, Klassenlotterie, Zahlenlotto, Nummernlotterien, elektronische Lotterien, Bingo und Keno) sowie zur Betreuung der Gäste durch diesen oder dessen Beteiligungsunternehmen unbedingt erforderlich sind.
 - 12. Kongresse, kongreßähnliche Veranstaltungen, Konferenzen, Seminare und Tagungen
 Alle Tätigkeiten, die zur Vorbereitung und Durchführung dieser Veranstaltungen und zur Betreuung der Teilnehmer unbedingt erforderlich sind.
 XIV. Kunst, Kultur, Wissenschaft, Bildung
@@ -782,6 +781,8 @@ Folgende Tätigkeiten, soweit sie nicht an Werktagen vorgenommen werden können,
 Geschäftsvermittlung in Form der Vermittlung von Internet- und Telekommunikationsdienstleistungen mit zugehöriger Beratung und Betreuung zwischen befugten Betreibern und Kunden.
 - 26. Fußpfleger, Kosmetiker und Masseure
 Alle Tätigkeiten, die zur Betreuung der Gäste oder Kunden erforderlich sind, in Hotels sowie in Wellnessbetrieben, soweit sie nicht bereits durch Abschnitt XIII Z 6 erfasst werden (Fitnessstudios, Solarien, Sonnenbäder und vergleichbare Freizeit- und Fremdenverkehrseinrichtungen).
+- 27. Betrieb eines Wetterdienstes
+Die zur Aufrechterhaltung des Betriebes unbedingt erforderlichen Tätigkeiten zur Beschaffung (Aufbringung), Verarbeitung, Analyse und Freigabe von Wetter- und Umweltdaten.
 XVII. Handel
 - 1. (Anm.: aufgehoben durch BGBl. I Nr. 5/1997)
 - 1a. Inventurarbeiten an Samstagen
