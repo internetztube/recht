@@ -353,10 +353,13 @@ Die gerichtliche Beglaubigung ämtlicher Unterschriften zum Zwecke der Legalisir
 § 42. Der Präsident leitet das Oberlandesgericht, übt die Dienstaufsicht über das gesamte Personal des Oberlandesgerichtes sowie der unterstellten Gerichte aus und führt die anderen Justizverwaltungsgeschäfte für den Gerichtshof, soweit diese nicht auf Grund des Gesetzes durch Senate zu erledigen sind. Insbesondere nimmt er auch die ihm übertragenen dienstbehördlichen Aufgaben wahr. Die Dienstaufsicht des Präsidenten erstreckt sich unbeschadet der §§ 25 Abs. 1 und 31 Abs. 1 auch auf die unterstellten Gerichtshöfe erster Instanz und Bezirksgerichte.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12014791","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 43","id":"NOR40020401","since":"2001-09-01","amended_by":"BGBl. I Nr. 95/2001"} -->
 
-§ 43. (1) Der Präsident wird bei seinen Aufgaben nach Maßgabe der von ihm zu erlassenden Geschäftseinteilung für Justizverwaltungssachen durch den Vizepräsidenten sowie auch durch Senatspräsidenten und/oder andere Richter unterstützt und vertreten. Für die Mitarbeit von Senatspräsidenten und Richtern des Oberlandesgerichtes sind Planstellen des Oberlandesgerichtes im Ausmaß von 0,7 vH der dem Oberlandesgerichtssprengel zugewiesenen Richterplanstellen (ohne Planstellen mit besonderer gesetzlicher Zweckwidmung) gebunden.
+§ 43. (1) Der Präsident wird bei seinen Aufgaben nach Maßgabe der von ihm zu erlassenden Geschäftseinteilung für Justizverwaltungssachen durch den Vizepräsidenten sowie auch durch Senatspräsidenten und/oder andere Richter unterstützt und vertreten. Für die Mitarbeit von Senatspräsidenten und Richtern des Oberlandesgerichtes sind Planstellen des Oberlandesgerichtes im Ausmaß von 0,85 vH der dem Oberlandesgerichtssprengel zugewiesenen Richterplanstellen (ohne Planstellen mit besonderer gesetzlicher Zweckwidmung) gebunden.
 (2) Die Einbeziehung der Senatspräsidenten und der Richter des Oberlandesgerichtes in die Geschäftseinteilung für Justizverwaltungssachen bedarf der Zustimmung dieser Richter. Soweit nicht genügend Zustimmungserklärungen vorliegen, hat der Personalsenat beim Oberlandesgericht ernannte Richter in einem solchen Ausmaß für die Mitarbeit in Justizverwaltungssachen zu bestimmen, daß die im Abs. 1 vorgesehene Arbeitskapazität erreicht wird.
+(3) Von den nach Abs. 1 für die Justizverwaltung gebundenen Planstellen sind der inneren Revision bei jedem Oberlandesgericht vorbehalten:
+- 1. 0,4 Planstellen und
+- 2. weitere Planstellen im Ausmaß von 0,2 vH der dem Oberlandesgerichtssprengel zugewiesenen Richterplanstellen (ohne Planstellen mit besonderer gesetzlicher Zweckwidmung).
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12014792","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -389,14 +392,15 @@ Die gerichtliche Beglaubigung ämtlicher Unterschriften zum Zwecke der Legalisir
 Soweit im gegenwärtigen Gesetze oder in der Jurisdictionsnorm, der Civilprocessordnung, der Executionsordnung und in den dazu erlassenen Einführungsgesetzen nicht etwas anderen angeordnet ist, bleiben die Vorschriften der mit Ministerialverordnung vom 19. Jänner 1853, R. G. Bl. Nr. 10, kundgemachten Allerhöchsten Entschließung vom 14. September 1852, über die Einrichtung der Gerichtsbehörden, die Vorschriften des Gesetzes vom 26. April 1873, R. G. Bl. Nr. 62, betreffend den Vorgang bei Änderungen in den Sprengeln der Gerichtshöfe erster Instanz, und die Bestimmungen des §. 2 des Gesetzes vom 11. Juni 1868, R. G. Bl. Nr. 59, betreffend die Organisirung der Bezirksgerichte, in Wirksamkeit.
 
 ## § 48a
-<!-- {"label":"§ 48a","id":"NOR12013422","since":"1991-01-01","amended_by":"BGBl. Nr. 20/1991"} -->
+<!-- {"label":"§ 48a","id":"NOR40020402","since":"2001-09-01","amended_by":"BGBl. I Nr. 95/2001"} -->
 
-§ 48a. Nach Maßgabe der personellen und technischen Voraussetzungen sind die Bestimmungen des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968, über die allgemeine Zugänglichkeit von Entscheidungen auch bei den Gerichten zweiter Instanz sinngemäß anzuwenden.
+§ 48a. (1) Nach Maßgabe der personellen und technischen Voraussetzungen sind die Bestimmungen des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968, über die Entscheidungsdokumentation Justiz und die allgemeine Zugänglichkeit von Entscheidungen auch auf rechtskräftige Entscheidungen der Gerichte erster und zweiter Instanz, soweit sie von allgemeinem, über den Einzelfall hinausgehenden Interesse sind, sinngemäß anzuwenden.
+(2) Nach Maßgabe der personellen und technischen Voraussetzungen ist von den Bezirksgerichten hinsichtlich bestimmt bezeichneter Entscheidungen durch Erteilung anonymisierter Ausdrucke (§ 15 Abs. 3 des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968) gegen Kostenersatz Einsicht in die Entscheidungsdokumentation Justiz zu gewähren.
 
 ## § 48b
-<!-- {"label":"§ 48b","id":"NOR12013423","since":"1991-01-01","amended_by":"BGBl. Nr. 20/1991"} -->
+<!-- {"label":"§ 48b","id":"NOR40020405","since":"2001-09-01","amended_by":"BGBl. I Nr. 95/2001"} -->
 
-§ 48b. Der Bundesminister für Justiz wird ermächtigt, nach Maßgabe der technischen Ausstattungen und Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit die Speicherung des Wortlauts rechtskräftiger gerichtlicher Entscheidungen und ihrer Aufbereitung im Sinne des § 14 Abs. 2 des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968, mittels automationsunterstützter Datenverarbeitung anzuordnen und den Zugang zu diesen Daten zu regeln.
+§ 48b. Der Bundesminister für Justiz wird ermächtigt, nach Maßgabe der technischen Ausstattungen und Möglichkeiten sowie unter Bedachtnahme auf die wirtschaftliche Vertretbarkeit die Speicherung des Wortlauts rechtskräftiger gerichtlicher Entscheidungen und ihrer Aufbereitung im Sinne des § 14 Abs. 2 des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968, mittels automationsunterstützter Datenverarbeitung im Rahmen der Entscheidungsdokumentation Justiz - JUDOK (§ 15 des Bundesgesetzes über den Obersten Gerichtshof, BGBl. Nr. 328/1968) anzuordnen.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12012988","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -583,11 +587,13 @@ angebracht werden. Alle nicht offenbar ungegründeten Beschwerden sind dem betre
 (3) Bei der Erstattung von Empfehlungen und Vorschlägen ist darauf zu achten, daß auch nicht der Anschein einer Einflußnahme auf den Bereich entsteht, der in Gerichtsverfahren der Rechtsprechung vorbehalten ist.
 
 ## § 78b
-<!-- {"label":"§ 78b","id":"NOR12014801","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 78b","id":"NOR40020406","since":"2001-09-01","amended_by":"BGBl. I Nr. 95/2001"} -->
 
-§ 78b. (1) Die Aufgaben der inneren Revision bei den Gerichtshöfen erster Instanz und bei den Bezirksgerichten sind einer besonderen Präsidialabteilung des Oberlandesgerichts zu übertragen. Leiter dieser Abteilung ist der hiemit beauftragte Richter des Oberlandesgerichts (Leitender Visitator). Weiters gehören der Abteilung die sonst vom Präsidenten des Oberlandesgerichts mit Aufgaben der inneren Revision betrauten Richter des Oberlandesgerichtes an. Zur Unterstützung des Leitenden Visitators kann der Präsident des Oberlandesgerichts bei jedem Landesgericht einen Richter, tunlichst den oder einen der Vizepräsidenten, mit Aufgaben der inneren Revision betrauen (Visitator). Die Visitatoren unterstehen insofern der Aufsicht des Leitenden Visitators.
-(2) Der Visitator eines Landesgerichtes kann erforderlichenfalls im gesamten Sprengel des Oberlandesgerichtes eingesetzt werden. Ein Visitator darf keine innere Revision bei dem Gericht durchführen, bei dem er ernannt ist.
-(3) Innere Revisionen bei einem Oberlandesgericht sind durch einen oder mehrere im Einzelfall vom Bundesminister für Justiz beauftragte Visitatoren anderer Oberlandesgerichte durchzuführen.
+§ 78b. (1) Die Aufgaben der inneren Revision bei den Gerichtshöfen erster Instanz und bei den Bezirksgerichten sind einer besonderen Präsidialabteilung des Oberlandesgerichts zu übertragen. Leiter dieser Abteilung ist der hiemit beauftragte Richter des Oberlandesgerichts (Leitender Visitator). Weiters gehören der Abteilung die sonst vom Präsidenten des Oberlandesgerichts mit Aufgaben der inneren Revision betrauten Richter des Oberlandesgerichtes an.
+(2) Der Leitende Visitator wird überdies durch die Visitatoren der Landesgerichte unterstützt. Visitator des Landesgerichtes ist der Vizepräsident, bei mehreren Vizepräsidenten der damit vom Präsidenten des Oberlandesgerichtes betraute Vizepräsident. Zur Unterstützung des Visitators kann der Präsident des Oberlandesgerichtes im Rahmen der für die Justizverwaltung gebundenen Arbeitskapazitäten auch andere Richter des Landesgerichtes mit deren Zustimmung mit Aufgaben der inneren Revision betrauen.
+(3) Die Visitatoren unterstehen in dieser Funktion der Aufsicht des Leitenden Visitators.
+(4) Der Visitator des Landesgerichtes kann im gesamten Sprengel des Oberlandesgerichtes eingesetzt werden. Bei dem Gericht, bei dem er ernannt ist, darf er in dieser Funktion nicht eingesetzt werden.
+(5) Die innere Revision bei einem Oberlandesgericht ist durch einen oder mehrere vom Bundesminister für Justiz beauftragte Leitende Visitatoren anderer Oberlandesgerichte durchzuführen.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12013007","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
