@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen des Kreditwesengesetzes und der Gewerbeordnung sind auf die ÖBFA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12052277","since":"1993-01-01","amended_by":"BGBl. Nr. 185/1993"} -->
+<!-- {"label":"§ 2","id":"NOR12054937","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 2. (1) (Verfassungsbestimmung) Die ÖBFA hat im Namen und auf Rechnung des Bundes folgende Aufgaben unter Beachtung der in § 2 BHG festgelegten Ziele zu besorgen:
 - 1. Die Aufnahme von Finanzschulden des Bundes,
@@ -34,8 +34,10 @@ language_status: "official"
 - 6. die Besorgung der Aufgaben des Nullkuponfonds gemäß dem Nullkuponfondsgesetz,
 - 7. die Veranlagung der Mittel des Innovations- und Technologiefonds gemäß dem Innovations- und Technologiefondsgesetz, sowie des Katastrophenfonds gemäß dem Katastrophenfondsgesetz,
 - 8. die Veranlassung von wirtschaftlich sinnvollen Umschuldungsmaßnahmen nach Artikel II § 2 Abs. 1 des Bundesgesetzes über die Regelung finanzieller Beziehungen zwischen dem Bund und der Österreichischen Industrieholding Aktiengesellschaft,
-- 9. die Veranlagung der Mittel für die Siedlungswasserwirtschaft gemäß § 7 Abs. 4 FAG 1993.
+- 9. die Veranlagung der Mittel für die Siedlungswasserwirtschaft gemäß § 7 Abs. 4 FAG 1993,
+- 10. (Verfassungsbestimmung) die Aufnahme von Schulden, den Abschluß von Währungstauschverträgen und die Durchführung von Veranlagungen mit Auswirkungen auf den Bundeshaushalt auch für sonstige Rechtsträger und Sonderkonten des Bundes, nach Aufforderung des Bundesministers für Finanzen.
 (2) Die ÖBFA hat sich nach Aufforderung des Bundesministers für Finanzen gutachtlich zu sonstigen Finanzierungsvorhaben mit Auswirkungen auf den Bundeshaushalt zu äußern.
+(3) Die ÖBFA hat die Durchführung von Kreditoperationen gemäß § 5 Abs. 1 des Bundesgesetzes über die Strukturbereinigung in der Binnenschiffahrt, BGBl. Nr. 201/1996, zu besorgen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12051470","since":"1992-12-05"} -->
