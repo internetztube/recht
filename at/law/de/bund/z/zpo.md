@@ -2106,24 +2106,6 @@ Die Berathung und Abstimmung der Richter ist nicht öffentlich. In schwierigeren
 (2) Das Gericht kann über die Berichtigung ohne vorhergehende mündliche Verhandlung entscheiden. Gegen den Beschluß, womit der Antrag auf Berichtigung zurückgewiesen wird, findet ein abgesondertes Rechtsmittel nicht statt. Eine Berichtigung ist der Urschrift des Urteiles beizusetzen und nach Tunlichkeit in den dazu abgeforderten Ausfertigungen ersichtlich zu machen.
 (3) Die Vornahme einer Berichtigung kann auch in höherer Instanz angeordnet werden.
 
-## § 420
-<!-- {"label":"§ 420","id":"NOR12020558","since":"1922-08-16"} -->
-
-§. 420.
-(Anm.: Aufgehoben durch Art. IV Z 7, BGBl. Nr. 532/1922)
-
-## § 421
-<!-- {"label":"§ 421","id":"NOR12020559","since":"1922-08-16"} -->
-
-§. 421.
-(Anm.: Aufgehoben durch Art. IV Z 7, BGBl. Nr. 532/1922)
-
-## § 422
-<!-- {"label":"§ 422","id":"NOR12020560","since":"1922-08-16"} -->
-
-§. 422.
-(Anm.: Aufgehoben durch Art. IV Z 7, BGBl. Nr. 532/1922)
-
 ## § 424
 <!-- {"label":"§ 424","id":"NOR12020562","since":"1922-08-16","amended_by":"BGBl. Nr. 532/1922"} -->
 
