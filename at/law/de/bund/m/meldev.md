@@ -13,13 +13,13 @@ language_status: "official"
 # Meldegesetz-Durchführungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40028320","since":"2002-03-01"} -->
+<!-- {"label":"§ 1","id":"NOR40053360","since":"2004-07-01","amended_by":"BGBl. II Nr. 247/2004"} -->
 
-Begriffsbestimmungen
+**Begriffsbestimmungen**
 § 1. Im Sinne dieser Verordnung sind:
 - 1. Betreiber: der Bundesminister für Inneres;
 - 2. Abfrageberechtigte: unter Z 3 und 4 Genannte, denen gemäß § 16a Abs. 4 oder Abs. 5 MeldeG eine Abfrageberechtigung im Zentralen Melderegister (ZMR) eingeräumt wurde;
-- 3. abfrageberechtigte Stellen: Organe von Gebietskörperschaften, Gemeindeverbände und Sozialversicherungsträger, denen gemäß § 16a Abs. 4 MeldeG eine Abfrageberechtigung im Zentralen Melderegister im Datenfernverkehr eingeräumt wurde;
+- 3. abfrageberechtigte Stellen: Organe von Gebietskörperschaften, Gemeindeverbände, Gerichtskommissäre im Sinne des Gerichtskommissärsgesetzes, BGBl. Nr. 343/1970, und Sozialversicherungsträger, denen gemäß § 16a Abs. 4 MeldeG eine Abfrageberechtigung im Zentralen Melderegister im Datenfernverkehr eingeräumt wurde;
 - 4. sonstige Abfrageberechtigte: andere als unter Z 3 genannte Körperschaften des öffentlichen Rechts sowie andere Personen, denen gemäß § 16a Abs. 5 MeldeG eine Abfrageberechtigung im Zentralen Melderegister im Datenfernverkehr eingeräumt wurde;
 - 5. Zugriffsberechtigte: Menschen, denen der physische Zugriff auf die im ZMR verarbeiteten Daten eingeräumt wurde.
 
@@ -58,6 +58,12 @@ Begriffsbestimmungen
 § 6. (1) Ein Antrag gemäß § 16a Abs. 5 MeldeG ist im Wege des Verantwortlichen an den Betreiber zu richten.
 (2) Ein Antrag gemäß Abs. 1 hat überdies den Hinweis zu enthalten, dass die beantragende Stelle die notwendigen technischen und organisatorischen Vorgaben des Betreibers für die Einräumung einer Abfrageberechtigung zustimmend zur Kenntnis genommen hat, die dieser allgemein zugänglich zur Verfügung stellt.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40053361","since":"2004-07-01","amended_by":"BGBl. II Nr. 247/2004"} -->
+
+**Abfrage durch sonstige Abfrageberechtigte**
+§ 6a. Bei einer Abfrage durch sonstige Abfrageberechtigte (§ 1 Z 4) haben diese zumindest einen Vornamen, den Familiennamen sowie mindestens ein weiteres Merkmal, wie etwa das wirtschaftsbereichsspezifische Personenkennzeichen (§ 14 E-GovG), Geburtsdatum, Geburtsort oder einen bisherigen Wohnsitz einzugeben. Eine Auskunft darf nur erteilt werden, wenn der gesuchte Mensch durch die eingegebenen Merkmale im Hinblick auf alle im ZMR gespeicherten Gesamtdatensätze eindeutig bestimmt werden kann.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40028326","since":"2002-03-01"} -->
 
@@ -69,14 +75,14 @@ Begriffsbestimmungen
 (3) Der Entzug der Abfrageberechtigung richtet sich nach § 16a Abs. 7 MeldeG.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40028327","since":"2002-03-01"} -->
+<!-- {"label":"§ 8","id":"NOR40053362","since":"2004-07-01","amended_by":"BGBl. II Nr. 247/2004"} -->
 
-Zutritt zu Räumen
+**Zutritt zu Räumen**
 § 8. (1) Meldebehörden und Abfrageberechtigte haben durch organisatorische und technische Vorkehrungen sicherzustellen, dass der Zutritt zu Räumen, in denen sich eine Zugriffsmöglichkeit auf das ZMR befindet, grundsätzlich nur von in ihrem Auftrag Tätigen möglich ist.
 (2) Ist es erforderlich, dass in Räumen mit einer Zugriffsmöglichkeit auf das ZMR Parteienverkehr stattfindet, ist jedenfalls sicherzustellen, dass eine Einsichtnahme in die Daten des ZMR durch Außenstehende nicht möglich ist.
 (3) Mitgliedern der Datenschutzkommission, des Datenschutzrates sowie dem Betreiber ist nach erfolgter Ausweisleistung der Zutritt zu gewähren, sofern sie im dienstlichen Auftrag tätig werden. Auf Verlangen sind die für deren Aufgabenerfüllung erforderlichen Auskünfte zu erteilen.
-(4) Nähere Bestimmungen über den Zutritt, insbesondere auch Regelungen über den Zutritt anderer als der in Abs. 1 bis 3 genannten Personen und dessen Dokumentation sind in einer Datensicherheitsvorschrift (§ 4) zu treffen.
-(5) Die Abs. 3 und 4 finden - unbeschadet anderer bundesgesetzlicher Regelungen - auf sonstige Abfrageberechtigte keine Anwendung. Für abfrageberechtigte Stellen gilt Abs. 3 nur, wenn ein von ihnen benannter Verantwortlicher zur Erteilung von Zugriffsberechtigungen ermächtigt wurde.
+(4) Nähere Bestimmungen über den Zutritt, insbesondere auch Regelungen über den Zutritt anderer als der in Abs. 1 bis 3 genannten Personen und dessen Dokumentation sind in einer Datensicherheitsvorschrift (§ 5) zu treffen.
+(5) Die Abs. 3 und 4 finden – unbeschadet anderer bundesgesetzlicher Regelungen – auf sonstige Abfrageberechtigte keine Anwendung. Für abfrageberechtigte Stellen gilt Abs. 3 nur, wenn ein von ihnen benannter Verantwortlicher zur Erteilung von Zugriffsberechtigungen ermächtigt wurde.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40028328","since":"2002-03-01"} -->
@@ -115,22 +121,23 @@ Zutritt zu Räumen
 § 13. Soweit sich aus der Datenverarbeitung selbst oder einen allenfalls beim Datenverkehr mit dem ZMR bekannt zu gebenden Bezug nicht die Nachvollziehbarkeit der Verwendungsvorgänge ergibt, sind Aufzeichnungen zu führen, die die Zulässigkeit der tatsächlich im Bereich des ZMR durchgeführten Verwendungsvorgänge im notwendigen Ausmaß überprüfbar machen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40028333","since":"2002-03-01"} -->
+<!-- {"label":"§ 14","id":"NOR40053363","since":"2004-07-01","amended_by":"BGBl. II Nr. 247/2004"} -->
 
-Kosten der Abfrageberechtigung
+**Kosten der Abfrageberechtigung**
 § 14. (1) Sonstige Abfrageberechtigte haben dem Betreiber für die Eröffnung der Abfrageberechtigung jährlich einen pauschalen Kostenersatz in der Höhe von 1 000 € zu leisten.
-(2) Der Kostenersatz gemäß Abs. 1 beträgt im Falle der Inanspruchnahme eines Dienstleisters (§ 3 Abs. 2) 250 €, wenn dieser in der Lage ist, diese Dienstleistung für mindestens 100 Auftraggeber gleichzeitig zu erbringen; dieser Kostenersatz ist im Wege des Dienstleisters zu entrichten.
-(3) Der Kostenersatz gemäß Abs. 1 oder 2 ist innerhalb der ersten drei Monate eines jeden Verrechnungsjahres zu entrichten; das erste Verrechnungsjahr beginnt mit Eröffnung der Abfrageberechtigung.
+(2) Der Kostenersatz gemäß Abs. 1 entfällt im Falle der Inanspruchnahme eines Dienstleisters (§ 3 Abs. 2), wenn dieser in der Lage ist, diese Dienstleistung für mindestens 100 Auftraggeber gleichzeitig zu erbringen.
+(3) Der Kostenersatz gemäß Abs. 1 ist innerhalb der ersten drei Monate eines jeden Verrechnungsjahres zu entrichten; das erste Verrechnungsjahr beginnt mit Eröffnung der Abfrageberechtigung.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40028334","since":"2002-03-01"} -->
+<!-- {"label":"§ 15","id":"NOR40053364","since":"2004-07-01","amended_by":"BGBl. II Nr. 247/2004"} -->
 
 Verwaltungsabgaben
 § 15. (1) Für die Erteilung einer Auskunft aus dem ZMR im Wege des Datenfernverkehrs haben abfrageberechtigte Stellen - soweit es sich nicht um die Erfüllung der sich aus § 16a Abs. 9 MeldeG ergebenden Verpflichtungen handelt - eine Verwaltungsabgabe in der Höhe von 1 €
 an den Betreiber zu entrichten.
-(2) Für die Erteilung einer Auskunft aus dem ZMR im Wege des Datenfernverkehrs haben sonstige Abfrageberechtigte eine Verwaltungsabgabe in der Höhe von 3 € zu entrichten.
-(3) Für Meldeauskünfte gemäß § 18 Abs. 1 MeldeG und für Meldebestätigungen gemäß § 19 Abs. 2 MeldeG, die unter Inanspruchnahme des ZMR erteilt werden, sind Verwaltungsabgaben in der Höhe von 3 € zu entrichten.
+(2) Für die Erteilung einer Auskunft aus dem ZMR im Wege des Datenfernverkehrs haben sonstige Abfrageberechtigte eine Verwaltungsabgabe in der Höhe von 3 € zu entrichten. Sonstigen Abfrageberechtigten, die auch zur Vollziehung von Gesetzen berufen sind (Beliehene), kann über Antrag an Stelle der Vorschreibung der Verwaltungsabgabe in jedem Einzelfall eine Gesamtsumme für alle Abfragen innerhalb eines Quartals vorgeschrieben werden, wobei pro Abfrage ein Rechenwert von 1 € zu veranschlagen ist.
+(3) Für Meldeauskünfte gemäß § 18 Abs. 1 MeldeG und für Meldebestätigungen gemäß § 19 Abs. 2 MeldeG, die unter Inanspruchnahme des ZMR erteilt werden, sind Verwaltungsabgaben in der Höhe von 3 € zu entrichten. Für eine Meldeauskunft gemäß § 18 Abs. 1a MeldeG ist eine Verwaltungsabgabe in der Höhe von 3 € an den Betreiber zu entrichten.
 (4) Die in § 16a Abs. 8 MeldeG vorgesehene Befreiung von der Entrichtung der Verwaltungsabgabe gemäß Abs. 1 für Organe der Sicherheitsbehörden und Gemeinden bleibt unberührt.
+(5) Handelt es sich bei abfrageberechtigten Stellen um Organe der Länder fällt die Verwaltungsabgabe gemäß Abs. 1 nicht an, wenn das jeweilige Land an den Betreiber einen Pauschalbetrag entrichtet. Der Betrag beträgt jährlich 0,02 € pro Einwohner des Landes. Die Einwohnerzahl bestimmt sich nach dem Ergebnis der letzten Volkszählung. Der Betrag ist jeweils im ersten Quartal für das laufende Kalenderjahr zu entrichten.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40028335","since":"2002-03-01"} -->
