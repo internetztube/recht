@@ -67,6 +67,17 @@ language_status: "official"
 **Gebarungsaufzeichnungen**
 § 15. Unbeschadet der Bestimmungen des § 216 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes hat die Sozialversicherungsanstalt der gewerblichen Wirtschaft getrennte Aufzeichnungen über die Gebarung der in der Krankenversicherung und Pensionsversicherung nach diesem Bundesgesetz pflichtversicherten Personen für jede der im § 2 Abs. 1 Z. 1 bis 6 bezeichneten Gruppen zu führen.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR12098452","since":"1986-01-01"} -->
+
+**Abschnitt III**
+**ÜBERGANGSBESTIMMUNGEN**
+**Befreiung von der Pflichtversicherung in der Pensionsversicherung**
+§ 16. Personen, die im Zeitpunkt des Inkrafttretens einer Verordnung nach § 2 Abs. 2 die Voraussetzungen für die Pflichtversicherung in der Pensionsversicherung erfüllen und die in diesem Zeitpunkt
+1. das 50. Lebensjahr vollendet haben oder
+2. nach dem Allgemeinen Sozialversicherungsgesetz in der Pensionsversicherung weiterversichert sind bzw. als weiterversichert gelten,
+sind von der Pflichtversicherung in der Pensionsversicherung nach § 2 auf Antrag zu befreien, in den Fällen der Z. 2 für die Dauer der bestehenden Weiterversicherung, wenn dieser Antrag innerhalb eines Jahres nach dem Zeitpunkt der Einbeziehung bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft gestellt wird. Die Befreiung gilt rückwirkend ab dem Zeitpunkt der Einbeziehung. Die Entscheidung über den Befreiungsantrag obliegt der Sozialversicherungsanstalt der gewerblichen Wirtschaft.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40259172","since":"1979-01-01"} -->
 
