@@ -64,7 +64,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt.
 (5) Bei der Entscheidung von Rechtsstreitigkeiten aus Bankgeschäften ist der Einwand, daß dem Anspruch ein als Spiel oder Wette zu beurteilendes Differenzgeschäft zugrunde liegt, unzulässig, sofern zumindest eine Vertragspartei zur gewerblichen Durchführung solcher Bankgeschäfte berechtigt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12056754","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 2","id":"NOR40008215","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind:
@@ -113,7 +113,7 @@ eine Zweigstelle betreiben oder Dienstleistungen erbringen;
   - c) alle Unternehmen, deren Tätigkeit darin besteht, Einlagen oder andere rückzahlbare Gelder des Publikums entgegenzunehmen und Kredite für eigene Rechnung zu gewähren und die in anderen Staaten der Zone A zugelassen sind, einschließlich ihrer Zweigstellen;
 - 21. Kreditinstitute der Zone B: alle Unternehmen, deren Tätigkeit darin besteht, Einlagen oder andere rückzahlbare Gelder des Publikums entgegenzunehmen und Kredite für eigene Rechnung zu gewähren, die in der Zone B zugelassen sind, einschließlich ihrer Zweigstellen in den Mitgliedstaaten;
 - 22. Nichtbank: jeder, der weder Kreditinstitut gemäß Z 20 noch gemäß Z 21 ist;
-- 23. abweichend von § 1 Abs. 1 umfaßt der Begriff „Kreditinstitut“ in den folgenden Bestimmungen alle Kreditinstitute gemäß Z 20 und 21:
+- 23. abweichend von § 1 Abs. 1 umfaßt der Begriff „Kreditinstitut” in den folgenden Bestimmungen alle Kreditinstitute gemäß Z 20 und 21:
   - a) in Z 9, 16, 17, 25 und 26,
   - b) in § 21 Abs. 1 Z 1, sofern zumindest eines der beteiligten Kreditinstitute ein Kreditinstitut im Sinne des § 1 Abs. 1 ist,
   - c) in § 21 Abs. 1 Z 2, sofern das Kreditinstitut, das die Stimmrechte oder das Kapital hält oder erwirbt, ein Kreditinstitut im Sinne des § 1 Abs. 1 ist,
@@ -127,7 +127,7 @@ eine Zweigstelle betreiben oder Dienstleistungen erbringen;
   - k) in § 77a Abs. 2 Z 2 und 3,
   - l) in § 93 Abs. 5 und
   - m) in den Anlagen 1 und 2 zu § 43;
-- 24. abweichend von § 1 Abs. 2 umfaßt der Begriff „Finanzinstitut“ in den folgenden Bestimmungen zusätzlich alle Finanzinstitute im Sinne von Art. 1 Z 6 der Richtlinie 89/646/EWG, die ihren Sitz außerhalb Österreichs haben:
+- 24. abweichend von § 1 Abs. 2 umfaßt der Begriff „Finanzinstitut” in den folgenden Bestimmungen zusätzlich alle Finanzinstitute im Sinne von Art. 1 Z 6 der Richtlinie 89/646/EWG, die ihren Sitz außerhalb Österreichs haben:
   - a) in Z 25,
   - b) in § 23 Abs. 13 für diejenigen Finanzinstitute, an denen eine Beteiligung gehalten wird,
   - c) in § 24 Abs. 1, Abs. 3 Z 2 und 3 sowie Abs. 4 und
@@ -139,7 +139,7 @@ eine Zweigstelle betreiben oder Dienstleistungen erbringen;
   - b) deren bzw. dessen Haupttätigkeit darin besteht, Beteiligungen zu erwerben oder zu halten oder eines oder mehrere der Geschäfte zu betreiben, die in den Ziffern 2 bis 12 der Liste im Anhang der Richtlinie 89/646/EWG angeführt sind,
   - c) deren bzw. dessen nachgeordnete Institute (§ 30) ausschließlich oder überwiegend Kreditinstitute, Wertpapierfirmen oder Finanzinstitute sind, wobei nicht auf die Anzahl der nachgeordneten Institute, sondern auf wirtschaftliche Kriterien, insbesondere Bilanzsumme, Höhe des Eigenkapitals, Buchwert der Beteiligung, abzustellen ist, und
   - d) von deren bzw. dessen nachgeordneten Instituten mindestens eines ein Kreditinstitut oder eine Wertpapierfirma ist;
-- 26. gemischtes Unternehmen: ein Mutterunternehmen, das weder ein Kreditinstitut, eine Wertpapierfirma noch eine Finanz-Holdinggesellschaft ist, und zu dessen Tochterunternehmen mindestens ein Kreditinstitut oder eine Wertpapierfirma gehört;
+- 26. gemischtes Unternehmen: eine juristische Person oder ein Unternehmen (worunter jede juristische Person zu verstehen ist), das weder ein Kreditinstitut, eine Wertpapierfirma noch eine Finanz-Holdinggesellschaft ist, und zu dessen Tochterunternehmen mindestens ein Kreditinstitut oder eine Wertpapierfirma gehört;
 - 27. Unternehmen mit bankbezogenen Hilfsdiensten: ein Unternehmen,
   - a) dessen Tätigkeit in direkter Verlängerung zur Banktätigkeit steht oder
   - b) dessen Haupttätigkeit die Immobilienverwaltung, die Verwaltung oder den Betrieb von Rechenzentren oder ähnliche Tätigkeiten umfaßt und die den Charakter einer Hilfstätigkeit im Verhältnis zur Haupttätigkeit eines oder mehrerer Kreditinstitute hat;
@@ -166,22 +166,22 @@ ein Unternehmen, das ausschließlich Aufträge von Anlegern entgegennimmt und we
   - c) Geschäfte in Finanzdienstleistungen abwickelt und in diese Geschäfte selbst als Vertragspartner eintritt und die
   - d) von ihren Abwicklungspartnern angemessene Einschüsse zur Risikoabdeckung verlangt;
 - 34. Finanzinstrumente:
-  - a) Geldmarktinstrumente; diesen können auch standardisierte Instrumente des Interbankgeschäftes zugerechnet werden, falls stetig so verfahren wird;
-  - b) besondere außerbilanzmäßige Finanzgeschäfte gemäß Z 1 bis 4 der Anlage 2 zu § 22;
-  - c) geschriebene Optionen auf Schuldtitel, Substanzwerte und die in Z 1 bis 4 der Anlage 2 zu § 22 genannten Finanzgeschäfte;
+  - a) Geldmarktinstrumente;
+  - b) besondere außerbilanzmäßige Finanzgeschäfte gemäß Z 1 bis 4 der Anlage 2 zu § 22, wobei auch alle verkauften Optionen zu berücksichtigen sind;
+  - c) (Anm.: aufgehoben durch BGBl. I Nr. 33/2000);
   - d) Wertpapiere;
   - e) ausländische Kapitalanlagefondsanteile gemäß § 24 Abs. 1 InvFG 1993, soweit diese keine Wertpapiere verkörpern;
 - 35. Wertpapier-Handelsbuch:
-  - a) Positionen eines Kreditinstitutes aus dem Eigenhandel mit Finanzinstrumenten, die es zum Zweck des Wiederverkaufs hält oder die es übernommen hat, um bestehende oder erwartete Unterschiede zwischen den Kauf- und Verkaufspreisen oder um Preis- und Zinsschwankungen kurzfristig zu nutzen,
-  - b) Positionen in Finanzinstrumenten, die im eigenen Namen für Rechnung Dritter zur Zusammenführung sich deckender Kauf- und Verkaufsaufträge gehalten werden („matched principal broking“),
+  - a) Positionen eines Kreditinstitutes aus dem Eigenhandel mit Finanzinstrumenten, Waren und warenunterlegten Derivaten, die es zum Zweck des Wiederverkaufs hält oder die es übernommen hat, um bestehende oder erwartete Unterschiede zwischen den Kauf- und Verkaufspreisen oder um Preis- und Zinsschwankungen kurzfristig zu nutzen,
+  - b) Positionen in Finanzinstrumenten, Waren und warenunterlegten Derivaten, die im eigenen Namen für Rechnung Dritter zur Zusammenführung sich deckender Kauf- und Verkaufsaufträge gehalten werden (“matched principal broking”),
   - c) Übernahmegarantien für Wertpapiere (§ 22k),
   - d) Forderungen aus noch nicht abgewickelten Geschäften (§ 22l) und aus Vorleistungen (§ 22m) im Zusammenhang mit Geschäften des Wertpapier-Handelsbuches,
-  - e) Pensionsgeschäfte, umgekehrte Pensionsgeschäfte, Wertpapierleih- und Wertpapierverleihgeschäfte des Wertpapier-Handelsbuches,
+  - e) Pensionsgeschäfte, umgekehrte Pensionsgeschäfte, Wertpapier- und Warenleihgeschäfte und Wertpapier- und Warenverleihgeschäfte des Wertpapier-Handelsbuches,
   - f) sonstige Positionen, die in Verbindung mit dem Handel in Finanzinstrumenten stehen, wie insbesondere Forderungen in Form von Gebühren, Provisionen, Zinsen, Dividenden und Einschüssen auf börsengängige Termin- oder Optionskontrakte, und
   - g) Bestände und Geschäfte zur Absicherung oder Refinanzierung von Positionen im Wertpapier-Handelsbuch;
 die Einbeziehung von Positionen in das Wertpapier-Handelsbuch hat nach institutsintern festgelegten Kriterien zu erfolgen;
 Wertpapiere im Handelsbestand sind jedenfalls dem Wertpapier-Handelsbuch zuzurechnen; die Umbuchung von Positionen in das oder aus dem Wertpapier-Handelsbuch ist in den Unterlagen des Kreditinstitutes für sachverständige Dritte nachvollziehbar zu dokumentieren und zu begründen;
-- 36. außerbörsliche derivative Instrumente („over the counter-Instrumente“, „OTC-Instrumente“): besondere außerbilanzmäßige Finanzgeschäfte gemäß Z 1 bis 4 der Anlage 2 zu § 22 und geschriebene Optionen auf die in Z 1 bis 4 dieser Anlage genannten Finanzgeschäfte, die nicht an einer anerkannten Börse mit täglicher Anpassung der Einschußsätze gehandelt oder über eine anerkannte Clearingstelle abgewickelt werden;
+- 36. außerbörsliche derivative Instrumente („over the counter-Instrumente”, „OTC-Instrumente”): besondere außerbilanzmäßige Finanzgeschäfte gemäß Z 1 bis 4 der Anlage 2 zu § 22 und geschriebene Optionen auf die in Z 1 bis 4 dieser Anlage genannten Finanzgeschäfte, die nicht an einer anerkannten Börse mit täglicher Anpassung der Einschußsätze gehandelt oder über eine anerkannte Clearingstelle abgewickelt werden;
 - 37. geregelter Markt: ein Markt für Finanzinstrumente, der in das Verzeichnis der geregelten Märkte gemäß Art. 16 der Richtlinie 93/22/EWG eingetragen ist;
 - 38. qualifizierte Aktiva:
   - a) Kauf- oder Verkaufspositionen in den in § 22 Abs. 3 Z 2 genannten, nicht nachrangigen Aktivposten; bei abgeleiteten Finanzinstrumenten ist auf das jeweilige Basisinstrument abzustellen;
@@ -194,17 +194,18 @@ nicht als qualifizierte Aktiva gelten Kauf- und Verkaufspositionen in Aktivposte
 - 39. Emissionen von Zentralstaaten: Kauf- und Verkaufspositionen in Schuldtiteln, sofern diese gemäß § 22 Abs. 3 Z 1 mit einem Gewicht von Null versehen werden können;
 - 40. Schuldtitel: Wertpapiere, die Forderungsrechte verbriefen, und hiervon abgeleitete Finanzinstrumente;
 - 41. Substanzwerte: Aktien, Partizipationsscheine und sonstige Wertpapiere mit Substanzbeteiligung sowie hiervon abgeleitete Finanzinstrumente; Aktienindices sind solche, die aus Substanzwerten gebildet werden;
-- 42. Optionsschein: ein Instrument, das dem Inhaber das Recht verleiht, eine bestimmte Zahl Schuldtitel oder Substanzwerte bis zum Ablauf der Optionsfrist zu einem festen Preis zu erwerben oder zu verkaufen, wobei es unerheblich ist, ob die Transaktion durch die Lieferung des Optionsgegenstandes oder durch Wertabgeltung abgewickelt wird;
-- 43. Fremdoptionsschein: ein von einem anderen Unternehmen als dem Emittenten des zugrundeliegenden Finanzinstruments begebener Optionsschein; Optionsscheine auf Indices, denen Finanzinstrumente zugrunde liegen, gelten als Fremdoptionsscheine;
-- 44. Pensionsgeschäft des Wertpapier-Handelsbuches: ein Geschäft im Sinne des § 50 Abs. 1 mit Wertpapieren, die dem Wertpapier-Handelsbuch zuzurechnen sind, und bei dem es vertraglich ausgeschlossen ist, ein bestimmtes Wertpapier mehr als einer Gegenpartei auf einmal zu übertragen oder zu versprechen; für das Vorliegen eines Pensionsgeschäftes des Wertpapier-Handelsbuches ist es unerheblich, ob die Rücknahmeverpflichtung zu einem festen Preis oder zu einem noch später festzusetzenden Preis erfolgt; als Pensionsgeschäft des Wertpapier-Handelsbuches gilt auch eine Vereinbarung, durch die ein Kreditinstitut einen garantierten Rechtsanspruch auf Wertpapiere überträgt, wenn diese Garantie von einer anerkannten Börse, die die Rechte auf die Wertpapiere innehat, gegeben wird;
-- 45. Wertpapierverleihgeschäft des Wertpapier-Handelsbuches: ein Geschäft mit Wertpapieren, die dem Wertpapier-Handelsbuch zuzurechnen sind, bei dem das Kreditinstitut Wertpapiere einem Dritten mit der Verpflichtung überträgt, daß der Entleiher zu einem späteren Zeitpunkt oder auf Ersuchen des Verleihers gleichwertige Wertpapiere zurückgibt;
-- 46. umgekehrtes Pensionsgeschäft des Wertpapier-Handelsbuches: ein Pensionsgeschäft des Wertpapier-Handelsbuches aus Sicht des die Wertpapiere oder die Ansprüche erwerbenden Unternehmens, wobei von den nachstehend aufgeführten Bedingungen entweder die Bedingungen der lit. a, b, c und e oder der lit. d und e erfüllt werden müssen:
+- 42. Optionsschein: ein Wertpapier, das dem Inhaber das Recht verleiht, eine bestimmte Zahl Schuldtitel oder Substanzwerte bis zum Ablauf der Optionsfrist zu einem festen Preis zu erwerben oder zu verkaufen, wobei es unerheblich ist, ob die Transaktion durch die Lieferung des Optionsgegenstandes oder durch Wertabgeltung abgewickelt wird;
+- 43. Bestandsfinanzierung: Positionen, bei denen Warenbestände auf Termin verkauft und die Finanzierungskosten bis zum Zeitpunkt des Terminverkaufs festgeschrieben wurden;
+- 44. Pensionsgeschäft des Wertpapier-Handelsbuches: ein Geschäft im Sinne des § 50 Abs. 1 mit Wertpapieren oder Waren, die dem Wertpapier-Handelsbuch zuzurechnen sind, und bei dem es vertraglich ausgeschlossen ist, ein bestimmtes Wertpapier oder eine bestimmte Ware mehr als einer Gegenpartei auf einmal zu übertragen oder zu versprechen; für das Vorliegen eines Pensionsgeschäftes des Wertpapier-Handelsbuches ist es unerheblich, ob die Rücknahmeverpflichtung zu einem festen Preis oder zu einem noch später festzusetzenden Preis erfolgt; als Pensionsgeschäft des Wertpapier-Handelsbuches gilt auch eine Vereinbarung, durch die ein Kreditinstitut einen garantierten Rechtsanspruch auf Wertpapiere oder Waren überträgt, wenn diese Garantie von einer anerkannten Börse, die die Rechte auf die Wertpapiere oder Waren innehat, gegeben wird;
+- 45. Wertpapier- oder Warenverleihgeschäft des Wertpapier-Handelsbuches: ein Geschäft mit Wertpapieren oder Waren, die dem Wertpapier-Handelsbuch zuzurechnen sind, bei dem das Kreditinstitut Wertpapiere oder Waren einem Dritten mit der Verpflichtung überträgt, dass der Entleiher zu einem späteren Zeitpunkt oder auf Ersuchen des Verleihers gleichwertige Wertpapiere oder Waren zurückgibt;
+- 46. umgekehrtes Pensionsgeschäft des Wertpapier-Handelsbuches:
+ein Pensionsgeschäft des Wertpapier-Handelsbuches aus Sicht des die Wertpapiere, Waren oder die Ansprüche erwerbenden Unternehmens, wobei von den nachstehend angeführten Bedingungen entweder die Bedingungen der lit. a, b, c und e oder der lit. d und e erfüllt werden müssen:
   - a) die Risikopositionen werden täglich nach den Bestimmungen des § 22n Abs. 1 zum Marktpreis berechnet;
-  - b) die Sicherheitsleistung wird angepaßt, um wesentliche Wertänderungen bei den Wertpapieren, die Gegenstand des Pensionsgeschäftes sind, zu berücksichtigen;
+  - b) die Sicherheitsleistung wird angepasst, um wesentliche Wertänderungen bei den Wertpapieren oder Waren, die Gegenstand des Pensionsgeschäftes sind, zu berücksichtigen;
   - c) bei dem Geschäft oder der Vereinbarung ist vorgesehen, daß die Forderungen des Kreditinstitutes automatisch und unmittelbar gegen die Forderungen der anderen Partei aufgerechnet werden, falls diese ihren Verpflichtungen nicht nachkommt;
   - d) das betreffende Geschäft oder die betreffende Vereinbarung wurde zwischen Institutionen des Finanzsektors geschlossen;
   - e) diese Geschäfte oder Vereinbarungen werden im Rahmen anerkannter und sachgerechter Verfahren abgeschlossen;
-- 47. Wertpapierleihgeschäft des Wertpapier-Handelsbuches: ein Wertpapierverleihgeschäft aus Sicht des die Wertpapiere oder die Ansprüche erwerbenden Unternehmens, wobei entweder die Bedingungen der Z 46 lit. a, b, c und e oder der Z 46 lit. d und e erfüllt werden müssen;
+- 47. Wertpapierleihgeschäft des Wertpapier-Handelsbuches: ein Wertpapierverleihgeschäft aus Sicht des die Wertpapiere, Waren oder die Ansprüche erwerbenden Unternehmens, wobei entweder die Bedingungen der Z 46 lit. a, b, c und e oder der Z 46 lit. d und e erfüllt werden müssen;
 - 48. Clearing-Teilnehmer: ein Mitglied einer anerkannten Börse oder einer anerkannten Clearingstelle, das in einer direkten vertraglichen Beziehung zur zentralen Gegenpartei (Träger der Einrichtung) steht, wobei Nichtmitglieder der Börse oder der Clearingstelle verpflichtet sind, ihre Geschäfte über einen Clearing-Teilnehmer abzuwickeln;
 - 49. Delta-Faktor: jener Faktor, der die voraussichtliche Änderung des Optionspreises im Verhältnis zu einer geringen Preisschwankung des zugrundeliegenden Instruments, jeweils bezogen auf Geldeinheiten, angibt;
 - 50. Kaufposition in Schuldtiteln: eine Position, für die das Kreditinstitut einen Zinssatz festgesetzt hat, den es zu einem bestimmten Zeitpunkt in der Zukunft erhalten wird;
@@ -214,7 +215,11 @@ nicht als qualifizierte Aktiva gelten Kauf- und Verkaufspositionen in Aktivposte
   - b) Kreditinstitute der Zone A;
   - c) anerkannte Wertpapierfirmen;
   - d) anerkannte Clearingstellen;
-  - e) anerkannte Börsen.
+  - e) anerkannte Börsen;
+- 53. zinsbezogene Finanzinstrumente: Finanzinstrumente, deren Marktwert oder Gegenwartswert (Barwert) von Marktzinssätzen abhängt;
+- 54. Gamma-Risiko: die Sensitivität des Deltafaktors gegenüber Preisänderungen des Basisinstruments;
+- 55. Vega-Risiko: die Sensitivität des Optionspreises gegenüber Schwankungen der Volatilität des Basisinstruments;
+- 56. Szenario-Matrix-Methode: die Ermittlung der Optionsrisiken mit Hilfe einer Neubewertung von Optionsrisiken anhand unterschiedlicher Szenarien.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12057969","since":"1999-07-01","amended_by":"BGBl. I Nr. 123/1999"} -->
@@ -281,7 +286,7 @@ gilt nicht als Kreditinstitut gemäß § 1 Abs. 1 und unterliegt nicht den Besti
 (6) Vor Erteilung der Konzession an ein Kreditinstitut hat der Bundesminister für Finanzen die Oesterreichische Nationalbank anzuhören. Umfaßt der Konzessionsantrag die Berechtigung zur Entgegennahme sicherungspflichtiger Einlagen (§ 93 Abs. 2) oder zur Durchführung sicherungspflichtiger Wertpapierdienstleistungen (§ 93 Abs. 2a), so ist auch die betroffene Sicherungseinrichtung anzuhören.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12056757","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 5","id":"NOR40008216","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
 § 5. (1) Die Konzession ist zu erteilen, wenn:
 - 1. Das Unternehmen als Kreditinstitut in der Rechtsform einer Kapitalgesellschaft, einer Genossenschaft oder einer Sparkasse geführt werden soll;
@@ -291,7 +296,7 @@ gilt nicht als Kreditinstitut gemäß § 1 Abs. 1 und unterliegt nicht den Besti
 - 4a. Rechts- und Verwaltungsvorschriften eines Drittlandes, denen eine mit dem Kreditinstitut in enger Verbindung stehende natürliche oder juristische Person unterliegt, oder Schwierigkeiten bei der Anwendung dieser Vorschriften den Bundesminister für Finanzen nicht an der ordnungsgemäßen Erfüllung seiner Überwachungspflicht hindern;
 - 5. das Anfangskapital oder die Anfangsdotation mindestens 5 Millionen Euro beträgt und den Geschäftsleitern unbeschränkt und ohne Belastung im Inland zur freien Verfügung steht;
 - 6. bei keinem der Geschäftsleiter ein Ausschließungsgrund im Sinne des § 13 Abs. 1 bis 6 GewO 1973 vorliegt;
-- 7. gegen keinen Geschäftsleiter eine gerichtliche Voruntersuchung wegen einer vorsätzlichen, mit mehr als einjähriger Freiheitsstrafe bedrohten Handlung eingeleitet worden ist, bis zu der Rechtskraft der Entscheidung, die das Strafverfahren beendet;
+- 7. gegen keinen Geschäftsleiter wegen einer vorsätzlich begangenen, mit mehr als einjähriger Freiheitsstrafe bedrohten Handlung Anklage erhoben ist, ab Rechtskraft der Anklage oder Einbringung des Strafantrags bis zur Rechtskraft der Entscheidung, die das Strafverfahren beendet;
 - 8. die Geschäftsleiter auf Grund ihrer Vorbildung fachlich geeignet sind und die für den Betrieb des Kreditinstitutes erforderlichen Eigenschaften und Erfahrungen haben. Die fachliche Eignung eines Geschäftsleiters setzt voraus, daß dieser in ausreichendem Maße theoretische und praktische Kenntnisse in den beantragten Geschäften gemäß § 1 Abs. 1 sowie Leitungserfahrung hat; die fachliche Eignung für die Leitung eines Kreditinstitutes ist anzunehmen, wenn eine zumindest dreijährige leitende Tätigkeit bei einem Unternehmen vergleichbarer Größe und Geschäftsart nachgewiesen wird;
 - 9. gegen einen Geschäftsleiter, der nicht österreichischer Staatsbürger ist, in dem Staat, dessen Staatsbürgerschaft er hat, keine Ausschließungsgründe als Geschäftsleiter eines Kreditinstitutes im Sinne der Z 6, 7, 8 oder 13 vorliegen; dies ist durch die Bankenaufsicht des Heimatlandes zu bestätigen; kann jedoch eine solche Bestätigung nicht erlangt werden, so hat der betreffende Geschäftsleiter dies glaubhaft zu machen, das Fehlen der genannten Ausschließungsgründe zu bescheinigen und eine Erklärung abzugeben, ob die genannten Ausschließungsgründe vorliegen;
 - 10. mindestens ein Geschäftsleiter den Mittelpunkt seiner Lebensinteressen in Österreich hat;
@@ -534,13 +539,13 @@ ausgenommen sind Beteiligungen von Kreditinstituten an ihrem Zentralinstitut;
 (3) Bewilligungen gemäß Abs. 1 Z 1 dürfen nur dann in das Firmenbuch eingetragen werden, wenn die entsprechenden rechtskräftigen Bescheide in Urschrift oder beglaubigter Abschrift (Kopie) vorliegen. Das zuständige Gericht hat Verfügungen und Beschlüsse über solche Firmenbucheintragungen auch dem Bundesministerium für Finanzen und der Oesterreichischen Nationalbank zuzustellen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12056760","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 22","id":"NOR40008218","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
 **V. Ordnungsnormen**
 **Solvabilität**
 § 22. (1) Kreditinstitute und Kreditinstitutsgruppen haben jederzeit über anrechenbare Eigenmittel in Höhe der Summe der Beträge gemäß den Z 1 bis 4 zu verfügen:
 - 1. 8 vH der Bemessungsgrundlage gemäß Abs. 2; der Bundesminister für Finanzen kann diesen Satz durch Verordnung auf 8,5 vH erhöhen, wenn dies im volkswirtschaftlichen Interesse an einem funktionsfähigen Bankwesen gelegen ist,
-- 2. das Eigenmittelerfordernis für offene Devisenpositionen gemäß § 26 Abs. 1,
+- 2. das Eigenmittelerfordernis gemäß § 26 Abs. 1 oder 2,
 - 3. das Eigenmittelerfordernis gemäß § 22b Abs. 1 und
 - 4. das Eigenmittelerfordernis gemäß § 29 Abs. 4.
 Ungeachtet des Eigenmittelerfordernisses gemäß Z 1 bis 4 haben Kreditinstitute das bei Konzessionserteilung geforderte Anfangskapital oder die geforderte Anfangsdotation als Mindestkapital zu halten.
@@ -734,36 +739,37 @@ NGR Netto-Brutto-Quotient gemäß Definition des Abs. 6f.
 - 5. die Liste, die Klassifizierung und die Bewertung der außerbilanzmäßigen Geschäfte (Anlage 1) sowie der besonderen außerbilanzmäßigen Finanzgeschäfte (Anlage 2); der Bundesminister für Finanzen wird die Europäische Kommission unterrichten, wenn in Anlage 1 ein neues außerbilanzmäßiges Geschäft aufgenommen wird.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR12055608","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 22a","id":"NOR40008219","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
 **Bewertung der Positionen des Wertpapier-Handelsbuches**
-§ 22a. (1) Kreditinstitute, die § 22b Abs. 2 nicht anwenden, haben die Positionen des Wertpapier-Handelsbuches für Meldezwecke und zur Berechnung des Eigenmittelerfordernisses täglich zu Marktpreisen zu bewerten. Als Marktpreise gelten:
-- 1. Bei Wertpapieren deren Börsekurse;
-- 2. bei abgeleiteten Instrumenten die Börsekurse der ihnen zugrundeliegenden Wertpapiere.
-(2) Sind Börsekurse nicht vorhanden oder existiert kein liquider Markt, so kann als Marktpreis jener rechnerische Wert herangezogen werden, der sich aus der Zugrundelegung von aktuellen Marktbedingungen ergibt.
+§ 22a. Kreditinstitute, die § 22b Abs. 2 nicht anwenden, haben die Positionen des Wertpapier-Handelsbuches für Meldezwecke und zur Berechnung des Eigenmittelerfordernisses täglich zu Geschäftsschluss mit aktuellen Marktpreisen zu bewerten. Als Marktpreise gelten:
+- 1. aktuelle Börsekurse oder
+- 2. rechnerische Werte (Barwerte), die sich aus der Zugrundelegung aktueller Marktbedingungen ergeben.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR12055609","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 22b","id":"NOR40008220","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
 **Eigenmittelerfordernis für das Wertpapier-Handelsbuch**
 § 22b. (1) Das Eigenmittelerfordernis für das Wertpapier-Handelsbuch hat täglich ermittelbar zu sein und beträgt jederzeit die Summe der erforderlichen Eigenmittel für
-- 1. die alternative Berechnung der Positionsrisiken gemäß § 22e Abs. 5,
-- 2. das spezifische Positionsrisiko in Schuldtiteln gemäß § 22g,
-- 3. das allgemeine Positionsrisiko in Schuldtiteln gemäß § 22h Abs. 2 Z 9 oder § 22h Abs. 3 Z 6,
-- 4. das spezifische Positionsrisiko in Substanzwerten gemäß § 22i Abs. 2 in Verbindung mit § 22j Abs. 3,
-- 5. das allgemeine Positionsrisiko in Substanzwerten gemäß § 22i Abs. 3 in Verbindung mit § 22j Abs. 3,
-- 6. das Risiko aus Aktienindex-Terminkontrakten gemäß § 22j Abs. 2,
-- 7. Abwicklungsrisiken gemäß § 22l,
-- 8. Vorleistungen gemäß § 22m Abs. 2,
-- 9. Pensionsgeschäfte, umgekehrte Pensionsgeschäfte, Wertpapierleih- und Wertpapierverleihgeschäfte des Wertpapier-Handelsbuches gemäß § 22n Abs. 1,
-- 10. das Ausfallsrisiko gemäß § 22o und
-- 11. Risikopositionen gemäß § 26b Abs. 2.
-(2) Kreditinstitute können das Eigenmittelerfordernis für das Wertpapier-Handelsbuch gemäß § 22 Abs. 1 Z 1 berechnen, sofern
+- 1. das spezifische Positionsrisiko in Schuldtiteln und am Geldmarkt gegebenen Geldern gemäß § 22g,
+- 2. das allgemeine Positionsrisiko in zinsbezogenen Instrumenten gemäß § 22h Abs. 3 Z 9 oder § 22h Abs. 4 Z 6,
+- 3. das spezifische Positionsrisiko in Substanzwerten gemäß § 22i Abs. 2 in Verbindung mit § 22j Abs. 3,
+- 4. das allgemeine Positionsrisiko in Substanzwerten gemäß § 22i Abs. 3 in Verbindung mit § 22j Abs. 3,
+- 5. das Risiko aus Aktienindex-Terminkontrakten gemäß § 22j Abs. 2,
+- 6. die sonstigen mit Optionen verbundenen Risiken gemäß § 22e Abs. 4,
+- 7. die nach der Szenario-Matrix-Methode behandelten Optionen gemäß § 22e Abs. 3,
+- 8. Abwicklungsrisiken gemäß § 22l,
+- 9. Vorleistungen gemäß § 22m Abs. 2,
+- 10. Pensionsgeschäfte, umgekehrte Pensionsgeschäfte, Wertpapier- oder Warenleihgeschäfte und Wertpapier- oder Warenverleihgeschäfte des Wertpapier-Handelsbuches gemäß § 22n Abs. 1,
+- 11. das Ausfallsrisiko gemäß § 22o,
+- 12. das Warenpositionsrisiko gemäß § 22p und
+- 13. Risikopositionen gemäß § 26b Abs. 2.
+(2) Kreditinstitute können abweichend von Abs. 1 das Eigenmittelerfordernis für das Wertpapier-Handelsbuch gemäß § 22 Abs. 1 Z 1 berechnen, sofern
 - 1. der Anteil des Wertpapier-Handelsbuches in der Regel 5 vH des gesamten Geschäftsvolumens nicht überschreitet,
-- 2. die Summe der Positionen des Wertpapier-Handelsbuches in der Regel 200 Millionen Schilling nicht übersteigt,
+- 2. die Summe der Positionen des Wertpapier-Handelsbuches in der Regel 15 Millionen Euro nicht übersteigt,
 - 3. der Anteil des Wertpapier-Handelsbuches zu keiner Zeit 6 vH des gesamten Geschäftsvolumens überschreitet und
-- 4. die Summe der Positionen des Wertpapier-Handelsbuches zu keiner Zeit 260 Millionen Schilling übersteigt.
-(3) Als gesamtes Geschäftsvolumen im Sinne des Abs. 2 gelten alle Aktivposten, die außerbilanzmäßigen Geschäfte, die besonderen außerbilanzmäßigen Finanzgeschäfte gemäß Anlage 2 zu § 22, geschriebene Optionen auf die in dieser Anlage genannten Finanzgeschäfte und die Positionen des Wertpapier-Handelsbuches. Für die Berechnung der Positionen des Wertpapier-Handelsbuches und des gesamten Geschäftsvolumens sind Schuldtitel mit ihrem Marktpreis oder Nennwert und Substanzwerte mit dem Marktpreis anzusetzen. Die außerbilanzmäßigen Geschäfte sind mit dem Nennwert, die besonderen außerbilanzmäßigen Finanzgeschäfte mit den maßgeblichen Werten der ihnen zugrundeliegenden Schuldtitel oder Substanzwerte zu berücksichtigen. Kauf- und Verkaufspositionen sind ungeachtet ihres Vorzeichens zu addieren. § 22a Abs. 2 ist anzuwenden.
+- 4. die Summe der Positionen des Wertpapier-Handelsbuches zu keiner Zeit 20 Millionen Euro übersteigt.
+(3) Als gesamtes Geschäftsvolumen im Sinne des Abs. 2 gelten alle Aktivposten, die außerbilanzmäßigen Finanzgeschäfte und die besonderen außerbilanzmäßigen Geschäfte gemäß Anlage 2 zu § 22, wobei auch alle verkauften Optionen zu berücksichtigen sind. Für die Berechnung der Positionen des Wertpapier-Handelsbuches und des gesamten Geschäftsvolumens sind Schuldtitel mit ihrem Marktpreis oder Nennwert und Substanzwerte mit dem Marktpreis anzusetzen. Die außerbilanzmäßigen Geschäfte sind mit dem Nennwert, die besonderen außerbilanzmäßigen Geschäfte mit den Nennwerten oder Marktpreisen der ihnen zugrunde liegenden Instrumente zu berücksichtigen. Kauf- und Verkaufspositionen sind ungeachtet ihres Vorzeichens zu addieren.
 (4) Überschreitet ein Kreditinstitut
 - 1. an zwölf aufeinanderfolgenden Meldestichtagen für den Monatsausweis eine der in Abs. 2 Z 1 oder 2 oder
 - 2. einmalig eine der in Abs. 2 Z 3 oder 4
@@ -784,69 +790,58 @@ Das übergeordnete Kreditinstitut hat den Nachweis über die Erfüllung der Bedi
 (5) Das übergeordnete Kreditinstitut hat innerhalb der Kreditinstitutsgruppe Systeme zur Überwachung und Kontrolle der Marktrisiken einzurichten, in die auch jene Institute einzubeziehen sind, deren Marktrisiken nicht konsolidiert werden.
 
 ## § 22d
-<!-- {"label":"§ 22d","id":"NOR12056761","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 22d","id":"NOR40008221","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
 **Aufrechnung von Positionsrisiken und Währungsumrechnung**
-§ 22d. (1) Der Überschuß der Kaufpositionen des Kreditinstitutes über seine Verkaufspositionen sowie der Verkaufspositionen über die Kaufpositionen in den gleichen Substanzwerten, Schuldtiteln, Wandelschuldverschreibungen (§ 174 Abs. 1 Aktiengesetz 1965 - AktG, BGBl. Nr. 98/1965), Finanzterminkontrakten, Optionen, Optionsscheinen und Fremdoptionsscheinen ist seine Nettoposition in jedem dieser Instrumente. Bei der Berechnung der Nettoposition sind die Positionen in abgeleiteten Instrumenten nach den Verfahren des § 22e Abs. 1 bis 4 als Positionen der zugrundeliegenden oder der fiktiven Wertpapiere zu behandeln.
+§ 22d. (1) Der Überschuss der Kaufpositionen des Kreditinstitutes über seine Verkaufspositionen sowie der Verkaufspositionen über die Kaufpositionen in den gleichen Substanzwerten, Schuldtiteln, Wandelschuldverschreibungen (§ 174 Abs. 1 Aktiengesetz 1965 - AktG, BGBl. Nr. 98/1965), Finanzterminkontrakten, Optionen und Optionsscheinen ist seine Nettoposition in jedem dieser Instrumente. Bei der Berechnung der Nettoposition sind die Positionen in abgeleiteten Instrumenten nach den Verfahren des § 22e Abs. 1 bis 4 als Positionen der zugrundeliegenden oder der fiktiven Wertpapiere zu behandeln.
 (2) Wandelschuldverschreibungen (§ 174 Abs. 1 AktG) sind als Substanzwertpositionen zu erfassen und können gegen Aktien, in die das Wandlungsrecht besteht, aufgerechnet werden, wenn
 - 1. die Frist bis zu jenem Tag, an dem erstmals in Aktien gewandelt werden kann, geringer als drei Monate ist, oder, wenn bereits eine Wandlung möglich war, die Frist bis zur nächstmöglichen Wandlung geringer als ein Jahr ist, und
 - 2. die Wandelschuldverschreibung mit einer Prämie unter 10 vH gehandelt wird; die Prämie errechnet sich aus dem Marktpreis der Wandelschuldverschreibung abzüglich des Marktpreises der Aktie, in die gewandelt werden kann, ausgedrückt in einem Prozentsatz des Marktpreises der Aktie.
-(3) Das Kreditinstitut hat seine Nettopositionen in Originalwährung zu ermitteln. Sodann sind die Nettopositionen, für jede Währung getrennt, zum jeweiligen Devisenkassakurs in Euro umzurechnen.
-
-## § 22e
-<!-- {"label":"§ 22e","id":"NOR12055612","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
-
-**Finanzinstrumente bei Ermittlung des Positionsrisikos**
-§ 22e. (1) Für die Ermittlung des Positionsrisikos sind Zinsterminkontrakte, Zinstermingeschäfte (Forward Rate Agreements) sowie Terminpositionen bezüglich des Kaufs oder Verkaufs von Schuldtiteln als Kombination von Kauf- und Verkaufspositionen zu behandeln. Insbesondere ist gemäß den nachfolgenden Bestimmungen vorzugehen:
-- 1. Eine Kaufposition in einem Zinsterminkontrakt ist als Kombination einer Kreditaufnahme, die zum Liefertag des Terminkontrakts fällig wird, und dem Halten eines Vermögenswertes mit einem Fälligkeitstermin entsprechend dem des Basisinstruments oder der zugrundeliegenden fiktiven Position zu behandeln; bezüglich des spezifischen Positionsrisikos sind die Aufnahme von Fremdmitteln und der Besitz von Aktivposten in die Zentralstaat-Spalte der Tabelle in § 22g einzuordnen;
-- 2. ein verkauftes Zinstermingeschäft ist als eine Kaufposition mit einem Fälligkeitstermin zu behandeln, der dem Abwicklungstermin zuzüglich des Vertragszeitraumes entspricht, und als eine Verkaufsposition mit einem Fälligkeitstermin, der dem Abwicklungstermin entspricht; bezüglich des spezifischen Positionsrisikos sind die Aufnahme von Fremdmitteln und der Besitz von Aktivposten in die Zentralstaat-Spalte der Tabelle in § 22g einzuordnen;
-- 3. eine Terminposition für den Kauf eines Schuldtitels ist als Kombination einer Kreditaufnahme, die zum Liefertag fällig wird, und einer (Kassa)Kaufposition in dem Schuldtitel selbst zu behandeln; bezüglich des spezifischen Positionsrisikos ist die Kreditaufnahme in die Zentralstaat-Spalte der Tabelle in § 22g und der Schuldtitel in die jeweilige Spalte derselben Tabelle einzustellen.
-(2) Zinsoptionen sowie Optionen auf Schuldtitel, Substanzwerte, Aktienindices, Finanzterminkontrakte und auf Swaps sind wie Positionen zu behandeln, deren Wert dem Wert des zugrundeliegenden Instruments entspricht, nachdem dieser für die Berechnung des Positionsrisikos mit dessen Delta-Faktor multipliziert wurde. Dies gilt auch für Optionsscheine und Fremdoptionsscheine. Die errechneten Positionen können gegen jede entgegengesetzte Position in dem gleichen zugrundeliegenden Wertpapier oder abgeleiteten Instrument aufgerechnet werden. Dabei ist der Delta-Faktor der betreffenden Börse zugrunde zu legen; falls ein solcher nicht vorhanden ist - und bei außerbörslichen Optionen - ist der vom Kreditinstitut selbst berechnete Delta-Faktor anzuwenden.
-(3) Kreditinstitute haben zur Absicherung der sonstigen mit Optionen verbundenen Risiken („Gamma-Risiko”: die Sensitivität des Delta-Faktors gegenüber Preisänderungen des Basisinstruments; „Vega-Risiko”: die Sensitivität des Optionspreises gegenüber Schwankungen der Volatilität des Basisinstruments; sonstige Risikofaktoren) anerkannte Verfahren anzuwenden und diese in der Berechnung des allgemeinen und spezifischen Positionsrisikos zu berücksichtigen. Der Bundesminister für Finanzen kann durch Verordnung vereinfachende Verfahren zur Erfassung dieser Risiken festlegen.
-(4) Zins- und Devisenswaps sind hinsichtlich des Zinsrisikos so wie bilanzwirksame Instrumente zu behandeln. Ein Zinsswap, bei dem ein Kreditinstitut variable Zinsen erhält und feste Zinsen zahlt, ist daher in eine Kaufposition in einem zinsvariablen Instrument mit der gleichen Laufzeit wie die Frist bis zur nächsten Zinsfestsetzung und eine Verkaufsposition in einem zinsfixen Instrument mit der gleichen Laufzeit wie der Swap selbst zu zerlegen.
-(5) Das Eigenmittelerfordernis für Positionen des Wertpapier-Handelsbuches kann auch nach den Bestimmungen der Z 1 bis 4 ermittelt werden. Diese Positionen bleiben dann bei Berechnung des allgemeinen und spezifischen Positionsrisikos sowie des Eigenmittelerfordernisses für sonstige Positionen, die in Verbindung mit dem Handel in Finanzinstrumenten stehen, außer Ansatz.
-- 1. Für Terminkontrakte und geschriebene Optionen, die an einer anerkannten Börse gehandelt oder über eine anerkannte Clearingstelle abgewickelt werden, beträgt das Eigenmittelerfordernis die Höhe des Einschusses, der von der Börse oder der Clearingstelle gefordert wird, sofern das Kreditinstitut über ein Gutachten eines unabhängigen Sachverständigen verfügt, daß
-  - a) der Einschuß ein richtiges Maß für das Risiko aus dem Terminkontrakt oder aus der Option ist und
-  - b) die Methode zur Berechnung des Einschusses jener für die Ermittlung des Eigenmittelerfordernisses für das Wertpapier-Handelsbuch gleichwertig ist;
-der Bankprüfer hat das Vorhandensein des Gutachtens im bankaufsichtlichen Prüfungsbericht zu bestätigen;
-- 2. für eine geschriebene außerbörsliche Option entspricht das Eigenmittelerfordernis jenem für das zugrundeliegende Instrument;
-- 3. für eine an einer anerkannten Börse gehandelte oder über eine anerkannte Clearingstelle abgewickelte erworbene Option und eine erworbene außerbörsliche Option beträgt das Eigenmittelerfordernis den geringeren Wert gemäß lit. a bis c:
-  - a) Eigenmittelerfordernis für das zugrundeliegende Instrument,
-  - b) Marktwert der Option,
-  - c) Buchwert der Option;
-- 4. bei Ermittlung des Eigenmittelerfordernisses für das zugrundeliegende Instrument (Z 2 und 3) ist von der Annahme auszugehen, daß dieses jeweils der einzige Bestandteil des Wertpapier-Handelsbuches ist; für Schuldtitel sind hierbei die Verfahren gemäß § 22g und § 22h Abs. 2 sowie für Substanzwerte die Verfahren gemäß § 22i Abs. 2 und 3 anzuwenden.
-(6) Kreditinstitute, die das Zinsrisiko der in Abs. 1 bis 4 angeführten Finanzinstrumente nach einer Diskontierungsmethode steuern, können zur Berechnung des allgemeinen Positionsrisikos in diesen Instrumenten auch einen Sensitivitätsansatz wählen. Diesem Ansatz haben synthetische Null-Kupon-Anleihen, endfällige Schuldverschreibungen oder Schuldverschreibungen, die über die Restlaufzeit getilgt werden, zugrunde zu liegen.
-(7) Der Sensitivitätsansatz gemäß Abs. 6 hat zu Positionen zu führen, die auf Zinsänderungen mit derselben Sensitivität wie die zugrundeliegenden Geldströme reagieren. Bei der Bewertung dieser Sensitivität ist die unabhängige Entwicklung ausgewählter Zinssätze entlang der Zinsertragskurve zugrunde zu legen, wobei in jedes der Laufzeitbänder der Tabelle in § 22h Abs. 2 Z 4 zumindest ein Sensitivitätspunkt fallen muß. Die Positionen sind bei der Berechnung des Eigenmittelerfordernisses im Einklang mit § 22h zu berücksichtigen. Das Kreditinstitut hat über ein Gutachten eines unabhängigen Sachverständigen zu verfügen, das über die Erfüllung der Anforderungen an den Sensitivitätsansatz befindet. Die Anwendung des Sensitivitätsansatzes bedarf der Bewilligung des Bundesministers für Finanzen. Der Bundesminister für Finanzen hat im Verfahren eine gutachtliche Äußerung der Oesterreichischen Nationalbank einzuholen. Der Wegfall oder die Änderung der dem bewilligten Sensitivitätsansatz zugrundeliegenden Annahmen ist dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank unverzüglich anzuzeigen.
-(8) Zur Berechnung des allgemeinen Positionsrisikos können Kreditinstitute, die einen Sensitivitätsansatz (Abs. 6 und 7) nicht anwenden, gleichartige Kauf- und Verkaufspositionen in den in Abs. 1 und 4 angeführten Finanzinstrumenten aufrechnen, wenn sie die folgenden Bedingungen erfüllen („Matched-Pairs-Ansatz”):
+(3) Zur Berechnung des allgemeinen Positionsrisikos können Kreditinstitute gleichartige Kauf- und Verkaufspositionen in von zinsabhängigen Basisinstrumenten abgeleiteten Instrumenten (derivative Zinspositionen) aufrechnen, wenn sie folgende Bedingungen erfüllen (“Matched-Pairs-Ansatz”):
 - 1. Die Positionen lauten auf dieselbe Währung;
 - 2. die Referenzzinssätze bei Positionen in zinsvariablen Instrumenten oder die Nominalzinssätze bei Positionen in zinsfixen Instrumenten decken sich; die Deckungsgleichheit ist gegeben, wenn die Referenzzinssätze bei zinsvariablen Instrumenten oder die Nominalzinssätze bei zinsfixen Instrumenten um höchstens 15 Basispunkte voneinander abweichen;
 - 3. die nächsten Zinsfestsetzungstermine bei zinsvariablen Instrumenten oder die Restlaufzeiten bei zinsfixen Instrumenten entsprechen einander innerhalb folgender Grenzen:
   - a) bei Fristen von unter einem Monat: gleicher Tag;
   - b) bei Fristen von einem Monat bis zu einem Jahr: sieben Tage;
   - c) bei Fristen von mehr als einem Jahr: 30 Tage.
-Ausgenommen von der Aufrechnung bleiben Positionen, deren Eigenmittelerfordernis gemäß Abs. 5 berechnet wird.
-(9) Anteilscheine an Kapitalanlagefonds gemäß § 5 Abs. 1 InvFG 1993 und ausländische Kapitalanlagefondsanteile gemäß § 24 Abs. 1 InvFG 1993 sind bei Ermittlung des allgemeinen und spezifischen Positionsrisikos nicht zu erfassen; für sie gilt § 22o.
-(10) Bei Pensionsgeschäften und Wertpapierverleihgeschäften des Wertpapier-Handelsbuches sind die gegenständlichen Wertpapiere und Rechtsansprüche auf Wertpapiere in die Berechnung des allgemeinen und spezifischen Positionsrisikos einzubeziehen; dies gilt auch, wenn die Bilanzierung der Wertpapiere beim Vertragspartner erfolgt.
-(11) Für die Ermittlung des spezifischen Positionsrisikos bleiben außer Ansatz:
-- 1. Kauf- und Verkaufspositionen in eigenen Emissionen;
-- 2. am Geldmarkt genommene Einlagen;
-- 3. die Refinanzierung von Positionen des Wertpapier-Handelsbuches.
+(4) Das Kreditinstitut hat seine Nettopositionen in Originalwährung zu ermitteln. Danach sind die Nettopositionen zum jeweiligen Devisenkassakurs in Euro umzurechnen.
+
+## § 22e
+<!-- {"label":"§ 22e","id":"NOR40008222","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
+
+**Behandlung von zusammengesetzten Instrumenten und Optionen**
+§ 22e. (1) Für die Ermittlung des Positionsrisikos sind Zinsterminkontrakte, Zinstermingeschäfte (Forward Rate Agreements) sowie Terminpositionen bezüglich des Kaufs oder Verkaufs von Schuldtiteln als Kombination von Kauf- und Verkaufspositionen zu behandeln. Hierbei ist insbesondere gemäß den folgenden Z 1 bis 3 vorzugehen:
+- 1. Eine Kaufposition in einem Zinsterminkontrakt ist als Kombination einer Kreditaufnahme, die zum Liefertag des Terminkontrakts fällig wird, und dem Halten eines Vermögenswertes mit einem Fälligkeitstermin entsprechend dem des Basisinstruments oder der zugrunde liegenden fiktiven Position zu behandeln;
+- 2. ein verkauftes Zinstermingeschäft ist als eine Kaufposition mit einem Fälligkeitstermin zu behandeln, der dem Abwicklungstermin zuzüglich des Vertragszeitraumes entspricht, und als eine Verkaufsposition mit einem Fälligkeitstermin zu behandeln, der dem Abwicklungstermin entspricht;
+- 3. eine Terminposition für den Kauf eines Schuldtitels ist als Kombination einer Kreditaufnahme, die zum Liefertag fällig wird, und einer (Kassa) Kaufposition in dem Schuldtitel selbst zu behandeln.
+(2) Swaps sind wie fiktive bilanzwirksame Instrumente zu behandeln.
+(3) Optionen, sofern sie nicht im Rahmen der Szenario-Matrix-Methode behandelt werden, sind wie Positionen zu behandeln, deren Wert dem Wert des zugrunde liegenden Instruments entspricht, nachdem dieser für die Berechnung des Positionsrisikos mit dessen Deltafaktor multipliziert wurde. Dies gilt auch für Optionsscheine. Die errechneten Positionen können gegen jede entgegengesetzte Position in dem gleichen zugrunde liegenden Wertpapier oder abgeleiteten Instrument aufgerechnet werden. Der Bundesminister für Finanzen kann durch Verordnung ein genaues Verfahren über die Behandlung von Optionen im Rahmen der Szenario-Matrix-Methode festlegen.
+(4) Kreditinstitute haben zur Absicherung der sonstigen mit Optionen verbundenen Risiken (Gamma- und Vega-Risiko) anerkannte Verfahren anzuwenden und diese der Berechnung des Eigenmittelerfordernisses zugrunde zu legen. Der Bundesminister für Finanzen kann durch Verordnung vereinfachende Verfahren zur Erfassung dieser Risiken festlegen.
+(5) Bei der Ermittlung der Sensitivitäten (Delta-, Gamma- und Vegafaktor) gemäß Abs. 3 und 4 sind von den Kreditinstituten für gleichartige Optionsgeschäfte einheitlich unter Beachtung der Marktusancen nach empirisch-mathematischen Verfahren geeignete EDVgestützte Optionsbewertungsmodelle zu verwenden. Diese Modelle sind dem Bundesminister für Finanzen gemäß § 73 Abs. 4 und der Oesterreichischen Nationalbank gemäß § 79 Abs. 2 mit einer ausführlichen und umfassenden Beschreibung unverzüglich anzuzeigen.
 
 ## § 22f
-<!-- {"label":"§ 22f","id":"NOR12055613","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 22f","id":"NOR40008223","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
 **Spezifisches und allgemeines Positionsrisiko**
-§ 22f. Das Positionsrisiko in Schuldtiteln und Substanzwerten umfaßt das spezifische und das allgemeine Positionsrisiko.
-- 1. Das spezifische Positionsrisiko ist das Risiko einer Preisänderung eines Wertpapiers auf Grund von Faktoren, die auf den Emittenten oder - im Fall eines abgeleiteten Instruments - auf den Emittenten des zugrundeliegenden Instruments zurückzuführen sind;
-- 2. das allgemeine Positionsrisiko ist das Risiko einer Preisänderung eines Wertpapiers, die bei
-  - a) Schuldtiteln auf eine Änderung des Zinsniveaus und bei
-  - b) Substanzwerten auf eine allgemeine Bewegung am Aktienmarkt zurückzuführen ist und diese Faktoren in keinem Zusammenhang mit den spezifischen Merkmalen einzelner Wertpapiere stehen.
+§ 22f. (1) Das Positionsrisiko in zinsbezogenen Instrumenten und Substanzwerten umfasst das spezifische und das allgemeine Positionsrisiko.
+- 1. Das spezifische Positionsrisiko ist das Risiko einer Preisänderung eines Wertpapiers auf Grund von Faktoren, die auf den Emittenten oder - im Fall eines abgeleiteten Instruments - auf den Emittenten des zugrunde liegenden Instruments zurückzuführen ist.
+- 2. Das allgemeine Positionsrisiko ist das Risiko einer Preisänderung einer Position, die bei
+  - a) zinsbezogenen Instrumenten auf eine Änderung des Zinsniveaus und bei
+  - b) Substanzwerten auf eine allgemeine Bewegung am Aktienmarkt
+zurückzuführen ist und diese Faktoren in keinem Zusammenhang mit den spezifischen Merkmalen einzelner Wertpapiere stehen.
+(2) Anteilscheine an Kapitalanlagefonds gemäß § 5 Abs. 1 InvFG 1993 und ausländische Kapitalanlagefondsanteile gemäß § 24 Abs. 1 InvFG 1993 sind bei Ermittlung des allgemeinen und spezifischen Positionsrisikos nicht zu erfassen; für sie gilt § 22o.
+(3) Für die Ermittlung des spezifischen Positionsrisikos bleiben außer Ansatz:
+- 1. Kauf- und Verkaufspositionen in eigenen Emissionen;
+- 2. am Geldmarkt genommene Einlagen;
+- 3. die Refinanzierung von Positionen des Wertpapier-Handelsbuches;
+- 4. Derivate auf Basisinstrumente ohne Emittenten.
 
 ## § 22g
-<!-- {"label":"§ 22g","id":"NOR12055614","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 22g","id":"NOR40008224","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
-**Spezifisches Positionsrisiko in Schuldtiteln**
-§ 22g. Das Kreditinstitut hat seine gemäß § 22d berechneten Nettopositionen in die jeweilige Kategorie der nachfolgenden Tabelle entsprechend den Restlaufzeiten einzuordnen und anschließend mit den angegebenen Gewichten zu multiplizieren. Das Eigenmittelerfordernis für das spezifische Positionsrisiko besteht in Höhe der Summe der vorzeichenneutral addierten gewichteten Kauf- und Verkaufspositionen.
+**Spezifisches Positionsrisiko in Schuldtiteln und am Geldmarkt**
+**gegebenen Geldern**
+§ 22g. Das Kreditinstitut hat seine gemäß § 22d berechneten Nettopositionen und am Geldmarkt gegebenen Gelder in die jeweilige Kategorie der nachfolgenden Tabelle entsprechend den Restlaufzeiten einzuordnen und anschließend mit den angegebenen Gewichten zu multiplizieren. Das Eigenmittelerfordernis für das spezifische Positionsrisiko besteht in Höhe der Summe der vorzeichenneutral addierten gewichteten Kauf- und Verkaufspositionen.
 ---------------------------------------------------------------------
 Emissionen von Qualifizierte Aktiva Sonstige Positionen
 Zentralstaaten
@@ -858,12 +853,13 @@ Zentralstaaten
 ---------------------------------------------------------------------
 
 ## § 22h
-<!-- {"label":"§ 22h","id":"NOR12055615","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 22h","id":"NOR40008225","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
-**Allgemeines Positionsrisiko in Schuldtiteln**
-§ 22h. (1) Kreditinstitute können das allgemeine Positionsrisiko in Schuldtiteln laufzeitbezogen gemäß Abs. 2 oder anhand der modifizierten Duration gemäß Abs. 3 berechnen.
-(2) Wird das allgemeine Positionsrisiko laufzeitbezogen ermittelt, umfaßt das Verfahren drei Grundschritte. Zuerst sind alle Positionen entsprechend ihrer Laufzeit gemäß Z 1 zu gewichten; im zweiten Schritt sind die Positionen auszugleichen, wenn sich innerhalb des gleichen Laufzeitbandes gewichtete Positionen mit entgegengesetzten Vorzeichen gegenüberstehen. Danach findet ein Positionsausgleich in den Zonen statt, wenn die gewichteten Positionen mit entgegengesetzten Vorzeichen in unterschiedliche Laufzeitbänder fallen, wobei der Umfang des Ausgleiches davon abhängt, ob die beiden Positionen in die gleiche Zone (Zone: Gruppe von Laufzeitbändern) oder in verschiedene Zonen fallen. Im einzelnen ist wie folgt vorzugehen:
-- 1. Das Kreditinstitut hat seine Nettopositionen in die entsprechenden Laufzeitbänder der Tabelle in Z 4 einzuordnen; dabei ist bei zinsfixen Schuldtiteln die Restlaufzeit und bei zinsvariablen Schuldtiteln der Zeitraum bis zur nächsten Zinsfestsetzung zugrunde zu legen; das Kreditinstitut hat weiters zwischen Schuldtiteln mit einem Nominalzinssatz von 3 vH oder mehr und solchen mit einem Nominalzinssatz unter 3 vH zu unterscheiden und diese entsprechend in die zweite oder dritte Spalte der Tabelle in Z 4 einzuordnen; dann multipliziert es jeden Schuldtitel mit dem in der vierten Spalte der Tabelle in Z 4 für das betreffende Laufzeitband angegebenen Gewicht;
+**Allgemeines Positionsrisiko in zinsbezogenen Instrumenten**
+§ 22h. (1) Kreditinstitute können das allgemeine Positionsrisiko in zinsbezogenen Instrumenten laufzeitbezogen gemäß Abs. 3 oder anhand der modifizierten Duration gemäß Abs. 4 berechnen.
+(2) Das Eigenmittelerfordernis ist für jede Währung getrennt zu berechnen.
+(3) Wird das allgemeine Positionsrisiko laufzeitbezogen ermittelt, umfasst das Verfahren drei Grundschritte. Zuerst sind alle Positionen entsprechend ihrer Laufzeit gemäß Z 1 zu gewichten; im zweiten Schritt sind die Positionen auszugleichen, wenn sich innerhalb des gleichen Laufzeitbandes gewichtete Positionen mit entgegengesetzten Vorzeichen gegenüberstehen. Danach findet ein Positionsausgleich in den Zonen statt, wenn die gewichteten Positionen mit entgegengesetzten Vorzeichen in unterschiedliche Laufzeitbänder fallen, wobei der Umfang des Ausgleiches davon abhängt, ob die beiden Positionen in die gleiche Zone (Zone: Gruppe von Laufzeitbändern) oder in verschiedene Zonen fallen. Im Einzelnen ist wie folgt vorzugehen:
+- 1. Das Kreditinstitut hat seine Nettopositionen in die entsprechenden Laufzeitbänder der Tabelle in Z 4 einzuordnen; dabei ist bei zinsfixen zinsbezogenen Instrumenten die Restlaufzeit und bei zinsvariablen zinsbezogenen Instrumenten der Zeitraum bis zur nächsten Zinsfestsetzung zugrunde zu legen; das Kreditinstitut hat weiters zwischen zinsbezogenen Instrumenten mit einem Nominalzinssatz von 3 vH oder mehr und solchen mit einem Nominalzinssatz unter 3 vH zu unterscheiden und diese entsprechend in die zweite oder dritte Spalte der Tabelle in Z 4 einzuordnen; dann multipliziert es jedes zinsbezogene Instrument mit dem in der vierten Spalte der Tabelle in Z 4 für das betreffende Laufzeitband angegebenen Gewicht;
 - 2. anschließend ermittelt das Kreditinstitut für jedes Laufzeitband die Summe der gewichteten Kaufpositionen sowie die Summe der gewichteten Verkaufspositionen; die gewichtete Kaufposition, die innerhalb eines gegebenen Laufzeitbandes durch die gewichtete Verkaufsposition ausgeglichen wird, ist in jenem Band die ausgeglichene gewichtete Position, während die verbleibende Kauf- oder Verkaufsposition die nicht ausgeglichene gewichtete Position für das gleiche Laufzeitband darstellt; anschließend wird die Gesamtsumme der ausgeglichenen gewichteten Positionen sämtlicher Laufzeitbänder errechnet;
 - 3. Berechnung der Positionen in den jeweiligen Zonen:
   - a) das Kreditinstitut errechnet die Gesamtbeträge der nicht ausgeglichenen gewichteten Kaufpositionen für jedes Laufzeitband in jeder der Zonen der Tabelle in Z 4, um die nicht ausgeglichene gewichtete Kaufposition für jede Zone zu erhalten;
@@ -871,43 +867,38 @@ Zentralstaaten
   - c) jener Teil der nicht ausgeglichenen gewichteten Kaufpositionen einer Zone, der durch die nicht ausgeglichene gewichtete Verkaufsposition für dieselbe Zone ausgeglichen wird, ist die ausgeglichene gewichtete Position dieser Zone;
   - d) jener Teil der nicht ausgeglichenen gewichteten Kaufposition oder der nicht ausgeglichenen gewichteten Verkaufsposition einer Zone, der nicht nach lit. c ausgeglichen werden kann, ist die nicht ausgeglichene gewichtete Position dieser Zone;
 - 4. folgende Zonen und Laufzeitbänder sind vorzusehen:
----------------------------------------------------------------------
-Zonen Laufzeitbänder Gewicht Ange-
-(in vH) nommene
-Zins-
-satz-
-ände-
-rung
+____________________________________________________________________
+Ange-
+nommene
+Zonen Laufzeitbänder Gewicht Zinssatz-
+(in vH) änderung
 (in vH)
----------------------------------------------------------------------
+____________________________________________________________________
 Nominalzinssatz Nominalzinssatz
-von 3 vH oder geringer als
-mehr 3 vH
----------------------------------------------------------------------
+von 3 vH oder mehr geringer als 3 vH
+____________________________________________________________________
 Spalte Spalte Spalte Spalte Spalte
 (1) (2) (3) (4) (5)
----------------------------------------------------------------------
+____________________________________________________________________
 bis 1 Monat bis 1 Monat 0,00 -
 Zone über 1 bis 3 Monate über 1 bis 3 Monate 0,20 1,00
 Eins über 3 bis 6 Monate über 3 bis 6 Monate 0,40 1,00
-über 6 bis 12 über 6 bis 12 Monate 0,70 1,00
----------------------------------------------------------------------
+über 6 bis 12 Monate über 6 bis 12 Monate 0,70 1,00
+____________________________________________________________________
 über 1 bis 2 Jahre über 1,0 bis 1,9 Jahre 1,25 0,90
 Zone über 2 bis 3 Jahre über 1,9 bis 2,8 Jahre 1,75 0,80
 Zwei über 3 bis 4 Jahre über 2,8 bis 3,6 Jahre 2,25 0,75
----------------------------------------------------------------------
+____________________________________________________________________
 über 4 bis 5 Jahre über 3,6 bis 4,3 Jahre 2,75 0,75
-Zone über 5 bis 7 Jahre über 4,3 bis 5,7 Jahre 3,25 0,70
-Drei über 7 bis 10 Jahre über 5,7 bis 7,3 Jahre 3,75 0,65
-über 10 bis 15 Jahre über 7,3 bis 9,3 Jahre 4,50 0,60
-über 15 15 bis 20 Jahre über 9,3 bis 10,6 Jahre 5,25 0,60
+über 5 bis 7 Jahre über 4,3 bis 5,7 Jahre 3,25 0,70
+über 7 bis 10 Jahre über 5,7 bis 7,3 Jahre 3,75 0,65
+Zone über 10 bis 15 Jahre über 7,3 bis 9,3 Jahre 4,50 0,60
+Drei über 15 bis 20 Jahre über 9,3 bis 10,6 Jahre 5,25 0,60
 über 20 Jahre über 10,6 bis 12,0 Jahre 6,00 0,60
 über 12,0 bis 20,0 Jahre 8,00 0,60
 über 20,0 Jahre 12,50 0,60
----------------------------------------------------------------------
-- 5. anschließend wird der Betrag der nicht ausgeglichenen gewichteten Kauf-(Verkaufs)Position in Zone Eins, der durch die nicht ausgeglichene gewichtete Verkaufs-(Kauf)Position in Zone Zwei ausgeglichen wird, errechnet; dieser wird unter Z 9 als die ausgeglichene gewichtete Position zwischen den Zonen Eins und Zwei bezeichnet; dann wird die gleiche Rechenoperation für jenen Teil der nicht ausgeglichenen gewichteten Position in Zone Zwei,
-der übriggeblieben ist, und die nicht ausgeglichene gewichtete
-Position in Zone Drei durchgeführt, um die ausgeglichene gewichtete Position zwischen den Zonen Zwei und Drei zu erhalten;
+____________________________________________________________________
+- 5. anschließend wird der Betrag der nicht ausgeglichenen gewichteten Kauf-(Verkaufs-)position in Zone Eins, der durch die nicht ausgeglichene gewichtete Verkaufs-(Kauf-)position in Zone Zwei ausgeglichen wird, errechnet; dieser wird unter Z 9 als die ausgeglichene gewichtete Position zwischen den Zonen Eins und Zwei bezeichnet; dann wird die gleiche Rechenoperation für jenen Teil der nicht ausgeglichenen gewichteten Position in Zone Zwei, der übrig geblieben ist, und die nicht ausgeglichene gewichtete Position in Zone Drei durchgeführt, um die ausgeglichene gewichtete Position zwischen den Zonen Zwei und Drei zu erhalten;
 - 6. das Kreditinstitut kann die in Z 5 genannte Reihenfolge umkehren und zunächst die ausgeglichene gewichtete Position zwischen Zone Zwei und Drei berechnen, bevor es die entsprechende Position für die Zonen Eins und Zwei berechnet;
 - 7. der Restbetrag der nicht ausgeglichenen gewichteten Position in Zone Eins wird dann mit dem Restbetrag für Zone Drei ausgeglichen, nachdem letztere Zone mit Zone Zwei ausgeglichen wurde, um die ausgeglichene gewichtete Position zwischen den Zonen Eins und Drei zu ermitteln;
 - 8. die Restpositionen aus den drei gesonderten Ausgleichsrechnungen unter den Z 5 bis 7 werden addiert;
@@ -919,53 +910,55 @@ Position in Zone Drei durchgeführt, um die ausgeglichene gewichtete Position zw
   - e) 40 vH der ausgeglichenen gewichteten Positionen zwischen den Zonen Eins und Zwei und zwischen den Zonen Zwei und Drei (gemäß Z 5),
   - f) 150 vH der ausgeglichenen gewichteten Position zwischen den Zonen Eins und Drei und
   - g) 100 vH des Restbetrages der nicht ausgeglichenen gewichteten Positionen.
-(3) Wird das allgemeine Positionsrisiko in Schuldtiteln nach einem auf der Duration aufbauenden System ermittelt, ist einheitlich wie folgt vorzugehen:
-- 1. Das Kreditinstitut berechnet unter Zugrundelegung des Marktpreises der einzelnen Schuldtitel mit fixer Verzinsung deren Endfälligkeitsrendite, die zugleich dem internen Zinsfluß des Schuldtitels entspricht; bei Schuldtiteln mit variabler Verzinsung ist unter Zugrundelegung des Marktpreises jedes Schuldtitels dessen Rendite unter der Annahme zu berechnen, daß das Kapital fällig wird, sobald der Zinssatz für den darauffolgenden Zeitraum geändert werden darf;
-- 2. anschließend berechnet das Kreditinstitut für jeden Schuldtitel die modifizierte Duration nach folgender Formel:
+(4) Wird das allgemeine Positionsrisiko in zinsbezogenen Instrumenten nach einem auf der Duration aufbauenden System ermittelt, ist einheitlich wie folgt vorzugehen:
+- 1. Das Kreditinstitut berechnet unter Zugrundelegung des Marktpreises der einzelnen Instrumente mit fixer Verzinsung deren Endfälligkeitsrendite, die zugleich dem internen Zinsfuß des Instruments entspricht; bei Instrumenten mit variabler Verzinsung ist unter Zugrundelegung des Marktpreises jedes Instruments dessen Rendite unter der Annahme zu berechnen, dass das Kapital fällig wird, sobald der Zinssatz für den darauf folgenden Zeitraum geändert werden darf;
+- 2. anschließend berechnet das Kreditinstitut für jedes Instrument die modifizierte Duration nach folgender Formel:
 Duration (D):
 m
 t C tief t
-Summe--------------
-(1+r) tief t
-t = 1
-D = --------------------
+Summe --------------
+t = l (l + r) hoch t
+D = ---------------------
 m
 C tief t
-Summe--------------
-(1+r) hoch t
-t = 1
+Summe --------------
+t = l (l + r) hoch t
+Duration (D)
+modifizierte Duration = ------------
+(l + r)
 r = Endfälligkeitsrendite (gemäß Z 1)
 C tief t = Barzahlungen im Zeitraum tief t
 m = gesamte Restlaufzeit (gemäß Z 1);
-- 3. danach ordnet das Kreditinstitut diese Schuldtitel jeweils der entsprechenden Zone der nachfolgenden Tabelle zu; dabei legt es die modifizierte Duration der Schuldtitel zugrunde:
----------------------------------------------------------------------
-Zone Modifizierte Duration Angenommene Zinssatzänderung (in vH)
----------------------------------------------------------------------
-1 0 - 1,0 1,0
-2 über 1,0 - 3,6 0,85
-3 über 3,6 0,4
----------------------------------------------------------------------
-- 4. anschließend ermittelt das Kreditinstitut die durationsgewichtete Position jedes Schuldtitels durch Multiplikation seines Marktpreises mit der modifizierten Duration sowie mit der für die jeweilige Zone angenommenen Zinssatzänderung;
-- 5. das Kreditinstitut ermittelt seine durationsgewichteten Kaufpositionen und seine durationsgewichteten Verkaufspositionen innerhalb jeder Zone; der Betrag der durationsgewichteten Kaufpositionen, der gegen den Betrag der durationsgewichteten Verkaufspositionen innerhalb jeder Zone aufzurechnen ist, ist die ausgeglichene durationsgewichtete Position für diese Zone; sodann ist die nicht ausgeglichene durationsgewichtete Position für jede Zone zu berechnen; anschließend wird das Verfahren für nicht ausgeglichene gewichtete Positionen gemäß Abs. 2 Z 5 bis 8 angewandt;
-- 6. das Eigenmittelerfordernis beträgt die Summe folgender Elemente:
+- 3. danach ordnet das Kreditinstitut diese Instrumente jeweils der entsprechenden Zone der nachfolgenden Tabelle zu; dabei legt es die modifizierte Duration der Instrumente zugrunde:
+____________________________________________________________________
+Zone Modifizierte Duration Angenommene Zinssatzänderung
+(in vH)
+____________________________________________________________________
+1 0-1,0 1,0
+____________________________________________________________________
+2 über 1,0-3,6 0,85
+____________________________________________________________________
+3 über 3,6 0,7
+____________________________________________________________________
+- 4. anschließend ermittelt das Kreditinstitut die durationsgewichtete Position jedes Instruments durch Multiplikation seines Marktpreises mit der modifizierten Duration sowie mit der für die jeweilige Zone angenommenen Zinssatzänderung;
+- 5. das Kreditinstitut ermittelt seine durationsgewichteten Kaufpositionen und seine durationsgewichteten Verkaufspositionen innerhalb jeder Zone; der Betrag der durationsgewichteten Kaufpositionen, der gegen den Betrag der durationsgewichteten Verkaufspositionen innerhalb jeder Zone aufzurechnen ist, ist die ausgeglichene durationsgewichtete Position für diese Zone; sodann ist die nicht ausgeglichene durationsgewichtete Position für jede Zone zu berechnen;
+anschließend wird das Verfahren für nicht ausgeglichene gewichtete Positionen gemäß Abs. 3 Z 5 bis 8 angewandt;
+- 6. das Eigenmittelerfordernis errechnet sich als die Summe folgender Elemente:
   - a) 2 vH der ausgeglichenen durationsgewichteten Position für jede Zone,
   - b) 40 vH der ausgeglichenen durationsgewichteten Positionen zwischen Zone Eins und Zone Zwei sowie zwischen Zone Zwei und Zone Drei,
   - c) 150 vH der ausgeglichenen durationsgewichteten Position zwischen Zone Eins und Zone Drei und
   - d) 100 vH des Restbetrages der nicht ausgeglichenen durationsgewichteten Positionen.
 
 ## § 22i
-<!-- {"label":"§ 22i","id":"NOR12055616","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 22i","id":"NOR40008226","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
 **Spezifisches und allgemeines Positionsrisiko in Substanzwerten**
-§ 22i. (1) Das Kreditinstitut hat alle seine gemäß § 22d ermittelten Nettokauf- und Nettoverkaufspositionen in Substanzwerten getrennt zur Ermittlung der Bruttogesamtposition zu addieren. Die Nettogesamtposition ist die vorzeichenneutrale Differenz zwischen Nettokauf- und Nettoverkaufspositionen in Substanzwerten auf sämtlichen Märkten eines jeden Staates.
+§ 22i. (1) Das Kreditinstitut hat alle seine gemäß § 22d ermittelten Nettokauf- und Nettoverkaufspositionen in Substanzwerten getrennt zur Ermittlung der Bruttogesamtposition zu addieren. Die Nettogesamtposition ist, getrennt für jeden nationalen Aktienmarkt, die vorzeichenneutrale Differenz zwischen Nettokauf- und Nettoverkaufsposition in Substanzwerten.
 (2) Das Eigenmittelerfordernis für das spezifische Positionsrisiko in Substanzwerten beträgt 4 vH der Bruttogesamtposition. Dieser Hundertsatz verringert sich auf 2 vH für jene Substanzwerte, die alle nachstehenden Voraussetzungen erfüllen:
-- 1. Die Substanzwerte stammen von einem Unternehmen, das börsegehandelte Schuldtitel emittiert hat,
-- 2. Schuldtitel gemäß Z 1 sind, sofern sie unbesichert und nicht nachrangig sind, im spezifischen Positionsrisiko geringer als 8 vH zu gewichten,
-- 3. die Substanzwerte müssen hochliquide sein; als hochliquide gelten Substanzwerte, die
-  - a) im Fließhandelsindex ATX (Austrian Traded Index) der Wiener Börse oder
-  - b) in einem sonstigen von einer anerkannten Börse veröffentlichten Index der meistgehandelten Titel enthalten sind,
-- 4. die Substanzwerte dürfen kein besonderes Risiko auf Grund mangelnder Bonität des Emittenten aufweisen und
-- 5. keine Einzelposition darf 5 vH des Gesamtwertes des Portefeuilles in Substanzwerten des Kreditinstitutes überschreiten; dieser Hundertsatz erhöht sich auf 10 vH für Substanzwerte, die im Fließhandelsindex ATX (Austrian Traded Index) der Wiener Börse enthalten sind, sofern der Gesamtwert dieser Positionen 50 vH des gesamten Portefeuilles in Substanzwerten nicht überschreitet.
+- 1. Die Substanzwerte stammen von einem Unternehmen, das börsegehandelte Schuldtitel emittiert hat, die im spezifischen Positionsrisiko geringer als 8 vH zu gewichten sind,
+- 2. die Substanzwerte müssen hochliquide sein; als hochliquide gelten Substanzwerte, die in einem von einer anerkannten Börse veröffentlichten Index der meistgehandelten Titel enthalten sind,
+- 3. die Substanzwerte dürfen kein besonderes Risiko auf Grund mangelnder Bonität des Emittenten aufweisen und
+- 4. keine Einzelposition darf 5 vH des Gesamtwertes des Portefeuilles in Substanzwerten des Kreditinstitutes überschreiten; dieser Hundertsatz erhöht sich für Einzelpositionen auf 10 vH, sofern der Gesamtwert dieser Positionen 50 vH des gesamten Portefeuilles in Substanzwerten nicht übersteigt.
 (3) Das Eigenmittelerfordernis für das allgemeine Positionsrisiko in Substanzwerten beträgt 8 vH der gemäß Abs. 1 ermittelten Nettogesamtpositionen.
 
 ## § 22j
@@ -993,11 +986,11 @@ Zone Modifizierte Duration Angenommene Zinssatzänderung (in vH)
 (2) Der erste Arbeitstag gemäß Abs. 1 Z 2 ist jener Arbeitstag, an dem das Kreditinstitut die uneingeschränkte Verpflichtung eingegangen ist, eine bestimmte Menge von Wertpapieren zu einem vereinbarten Preis zu übernehmen.
 
 ## § 22l
-<!-- {"label":"§ 22l","id":"NOR12056895","since":"1998-01-01","amended_by":"BGBl. I Nr. 11/1998"} -->
+<!-- {"label":"§ 22l","id":"NOR40008227","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
 **Abwicklungsrisiko**
-§ 22l. (1) Bei Geschäften in Schuldtiteln und Substanzwerten, die nach dem festgesetzten Liefertag noch nicht abgewickelt wurden, hat das Kreditinstitut das Eigenmittelerfordernis gemäß Z 1 oder Z 2 zu berechnen. Die gewählte Methode ist im Monatsausweis anzumerken. Ein Methodenwechsel ist nur von Z 2 zu Z 1 zulässig.
-- 1. Das Kreditinstitut hat die Differenz zwischen dem vereinbarten Abrechnungspreis und dem aktuellen Marktpreis der Wertpapiere zu berechnen; das Eigenmittelerfordernis beträgt die Summe der zu Lasten des Kreditinstitutes bestehenden Differenzbeträge, gewichtet mit den jeweiligen Faktoren der nachfolgenden Tabelle; eine Saldierung mit Differenzbeträgen zu Gunsten des Kreditinstitutes ist nicht zulässig.
+§ 22l. (1) Bei Geschäften in Schuldtiteln, Substanzwerten und Waren, die nach dem festgesetzten Liefertag noch nicht abgewickelt wurden, hat das Kreditinstitut das Eigenmittelerfordernis gemäß Z 1 oder Z 2 zu berechnen. Die gewählte Methode ist im Monatsausweis anzumerken. Ein Methodenwechsel ist nur von Z 2 zu Z 1 zulässig.
+- 1. Das Kreditinstitut hat die Differenz zwischen dem vereinbarten Abrechnungspreis und dem aktuellen Marktpreis der Wertpapiere oder Waren zu berechnen; das Eigenmittelerfordernis beträgt die Summe der zu Lasten des Kreditinstitutes bestehenden Differenzbeträge, gewichtet mit den jeweiligen Faktoren der nachfolgenden Tabelle; eine Saldierung mit Differenzbeträgen zu Gunsten des Kreditinstitutes ist nicht zulässig.
 ---------------------------------------------------------------------
 Anzahl der Arbeitstage nach dem Gewichtungsfaktor
 festgesetzten Abrechnungstermin (in vH)
@@ -1022,26 +1015,27 @@ festgesetzten Abrechnungstermin (in vH)
 (2) Abs. 1 gilt nicht für Geschäfte gemäß § 22n.
 
 ## § 22m
-<!-- {"label":"§ 22m","id":"NOR12055620","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 22m","id":"NOR40008228","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
 **Vorleistungen**
-§ 22m. (1) Vorleistungen wurden erbracht, wenn das Kreditinstitut Wertpapiere
+§ 22m. (1) Vorleistungen wurden erbracht, wenn das Kreditinstitut Wertpapiere oder Waren
 - 1. vor deren Eingang bezahlt oder
 - 2. vor Eingang der Bezahlung geliefert hat
 und zumindest ein Tag seit der Zahlung oder Lieferung vergangen ist. In Z 1 ist der frühere der beiden Tage, Valutatag oder Kalendertag, an dem die Beträge tatsächlich gezahlt wurden, maßgeblich, in Z 2 der Valutatag.
 (2) Das Eigenmittelerfordernis beträgt 8 vH der gewichteten Vorleistung. Diese errechnet sich aus Vorauszahlung (Abs. 1 Z 1) sowie in Fällen des Abs. 1 Z 2 aus dem dem Kreditinstitut geschuldeten Geldbetrag, multipliziert mit dem Risikogewicht für die Gegenpartei gemäß § 22.
 
 ## § 22n
-<!-- {"label":"§ 22n","id":"NOR12055621","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 22n","id":"NOR40008229","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
-**Pensionsgeschäfte und Wertpapierleihe**
-§ 22n. (1) Das Eigenmittelerfordernis für das Risiko des Ausfalls der Gegenpartei bei Pensionsgeschäften, Wertpapierverleihgeschäften, umgekehrten Pensionsgeschäften sowie bei Wertpapierleihgeschäften des Wertpapier-Handelsbuches beträgt 8 vH der Summe der positiven Überschußbeträge, multipliziert mit dem Risikogewicht der jeweiligen Gegenpartei gemäß § 22. Nicht zu berücksichtigen sind positive Überschußbeträge, deren Rückgabe von einer Zentralregierung oder Zentralbank der Zone A, einer anerkannten Börse oder einer anerkannten Clearingstelle garantiert ist. Der positive Überschußbetrag errechnet sich bei
-- 1. Pensionsgeschäften des Wertpapier-Handelsbuches aus dem Marktpreis der hingegebenen Wertpapiere abzüglich des aufgenommenen Betrages,
-- 2. Wertpapierverleihgeschäften des Wertpapier-Handelsbuches aus dem Marktpreis der hingegebenen Wertpapiere abzüglich des Marktpreises der hereingenommenen Sicherheiten,
-- 3. umgekehrten Pensionsgeschäften des Wertpapier-Handelsbuches aus dem verliehenen Betrag abzüglich des Marktpreises der erhaltenen Wertpapiere und bei
-- 4. Wertpapierleihgeschäften des Wertpapier-Handelsbuches aus dem Marktpreis der geleisteten Sicherheit abzüglich des Marktpreises der erhaltenen Wertpapiere.
-Die aufgelaufenen Zinsen sind dem Marktpreis der verliehenen oder der aufgenommenen Beträge sowie der Sicherheiten hinzuzurechnen. Die Saldierung eines positiven Überschußbetrages mit negativen Werten hat nicht zu erfolgen.
-(2) Kreditinstitute haben bei Wertpapierverleihgeschäften des Wertpapier-Handelsbuches unter Berücksichtigung des Risikos des Geschäfts darauf zu achten, daß der positive Überschußbetrag der Sicherheit hinreichend hoch ist.
+**Pensionsgeschäfte, Wertpapier- und Warenleihe**
+§ 22n. (1) Das Eigenmittelerfordernis für das Risiko des Ausfalls der Gegenpartei bei Pensionsgeschäften mit Wertpapieren oder Waren, Wertpapier- oder Warenverleihgeschäften, umgekehrten Pensionsgeschäften sowie bei Wertpapier- oder Warenleihgeschäften des Wertpapier-Handelsbuches beträgt 8 vH der Summe der positiven Überschussbeträge, multipliziert mit dem Risikogewicht der jeweiligen Gegenpartei gemäß § 22. Nicht zu berücksichtigen sind positive Überschussbeträge, deren Rückgabe von einer Zentralregierung oder Zentralbank der Zone A, einer anerkannten Börse oder einer anerkannten Clearingstelle garantiert ist. Der positive Überschussbetrag errechnet sich bei
+- 1. Pensionsgeschäften des Wertpapier-Handelsbuches aus dem Marktpreis der hingegebenen Wertpapiere oder Waren abzüglich des aufgenommenen Betrages,
+- 2. Wertpapier- oder Warenverleihgeschäften des Wertpapier-Handelsbuches aus dem Marktpreis der hingegebenen Wertpapiere oder Waren abzüglich des Marktpreises der hereingenommenen Sicherheiten,
+- 3. umgekehrten Pensionsgeschäften des Wertpapier-Handelsbuches aus dem verliehenen Betrag abzüglich des Marktpreises der erhaltenen Wertpapiere oder Waren und bei
+- 4. Wertpapier- oder Warenleihgeschäften des Wertpapier-Handelsbuches aus dem Marktpreis der geleisteten Sicherheit abzüglich des Marktpreises der erhaltenen Wertpapiere oder Waren.
+Die aufgelaufenen Zinsen sind dem Marktpreis der verliehenen oder der aufgenommenen Beträge sowie der Sicherheiten hinzuzurechnen. Die Saldierung eines positiven Überschussbetrages mit negativen Werten hat nicht zu erfolgen.
+(2) Kreditinstitute haben bei Wertpapier- oder Warenverleihgeschäften des Wertpapier-Handelsbuches unter Berücksichtigung des Risikos des Geschäfts darauf zu achten, dass der Marktpreis (Barwert) der Sicherheit den Marktpreis der hingegebenen Wertpapiere übersteigt.
+(3) Bei Pensionsgeschäften und Wertpapierverleihgeschäften des Wertpapier-Handelsbuches sind die gegenständlichen Wertpapiere und Rechtsansprüche auf Wertpapiere in die Berechnung des allgemeinen und spezifischen Positionsrisikos einzubeziehen; dies gilt ebenso, wenn die Bilanzierung der Wertpapiere auch beim Vertragspartner erfolgt. In diesem Fall ist das Geschäft zu teilen, wobei jeder Vertragspartner nur die halbe Eigenmittelunterlegung vorzusehen hat.
 
 ## § 22o
 <!-- {"label":"§ 22o","id":"NOR12055622","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
@@ -1054,8 +1048,57 @@ Die aufgelaufenen Zinsen sind dem Marktpreis der verliehenen oder der aufgenomme
 - 4. derivativen außerbörslichen Instrumenten
 ist nach den Bestimmungen des § 22 zu ermitteln.
 
+## § 22p
+<!-- {"label":"§ 22p","id":"NOR40008230","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
+
+**Warenpositionsrisiko**
+§ 22p. (1) Für die Ermittlung des Warenpositionsrisikos ist gemäß den folgenden Z 1 bis 7 vorzugehen:
+- 1. Jede Position in Waren oder warenunterlegten Derivaten ist in Standardmaßeinheiten auszudrücken. Der Kassakurs der einzelnen Waren ist in Euro anzugeben.
+- 2. Positionen in Gold oder goldunterlegten Derivaten gelten als dem Fremdwährungsrisiko unterliegend und werden im Hinblick auf die Berechnung des Marktrisikos gemäß § 26 oder § 26b behandelt.
+- 3. Positionen, die lediglich der Bestandsfinanzierung dienen, sind von der Berechnung des Warenpositionsrisikos auszuschließen.
+- 4. Die Zins- und Fremdwährungsrisiken, die nicht von Vorschriften dieser Bestimmung abgedeckt werden, werden bei der Berechnung des allgemeinen Positionsrisikos in Schuldtiteln (§ 22h) und bei der Berechnung des Fremdwährungsrisikos (§ 26) berücksichtigt.
+- 5. Wird die Verkaufsposition früher fällig als die Kaufposition, so hat das Kreditinstitut auch Vorkehrungen gegen das Risiko eines Lieferengpasses zu treffen, das auf einigen Märkten bestehen kann.
+- 6. Der Überschuss der Kauf(Verkaufs-)positionen eines Kreditinstituts über seine Verkaufs-(Kauf-)positionen in derselben Ware und in identischen Warenterminkontrakten, Optionen und Optionsscheinen ist seine Nettoposition im Sinne von Abs. 15 in Bezug auf diese Ware. Positionen in abgeleiteten Instrumenten gemäß Abs. 2 bis 4 gelten als Positionen in der zugrunde liegenden Ware.
+- 7. Nachstehende Positionen gelten als Positionen in derselben Ware:
+  - a) Positionen in verschiedenen Unterkategorien derselben Ware, wenn diese Unterkategorien bei der Lieferung untereinander austauschbar sind und
+  - b) Positionen in ähnlichen Waren, wenn sie nahe Substitute sind und ihre Preisentwicklung für einen Zeitraum von mindestens einem Jahr eine eindeutige Mindestkorrelation von 0,9 aufweist.
+(2) Warenterminkontrakte und Terminpositionen bezüglich des Kaufs oder Verkaufs bestimmter Waren sind als fiktive, in einer Standardmaßeinheit ausgedrückte Beträge in das Risikomesssystem aufzunehmen und gemäß ihrem Fälligkeitstermin in das entsprechende Laufzeitband einzustellen.
+(3) Warenswaps, bei denen eine Seite der Transaktion ein fester Preis und die andere der jeweilige Marktpreis ist, sind beim Laufzeitband-Verfahren als eine Reihe von dem Nominalwert des Geschäfts entsprechenden Positionen zu behandeln, wobei eine Position jeweils einer Zahlung aus dem Swap entspricht und in das entsprechende Laufzeitband der Tabelle in Abs. 8 eingestellt wird. Dabei handelt es sich um Kaufpositionen, wenn das Institut einen festen Preis zahlt und einen variablen Preis erhält, und um Verkaufspositionen, wenn das Institut einen festen Preis erhält und einen variablen Preis zahlt. Warenswaps, bei denen die beiden Seiten der Transaktion verschiedene Waren betreffen, sind für beide Waren getrennt in den jeweiligen Laufzeitbandfächer einzustellen.
+(4) Optionen auf Waren oder auf warenunterlegte Derivate sind wie Positionen zu behandeln, deren Wert dem mit dem Delta-Faktor multiplizierten Basiswert entspricht. Die letztgenannten Positionen können gegen entgegengesetzte Positionen in identischen zugrunde liegenden Waren oder warenunterlegten Derivaten aufgerechnet werden.
+(5) Die Kreditinstitute haben zur Absicherung der sonstigen mit Warenoptionen verbundenen Risiken (Gamma- und Vegarisiko) anerkannte Verfahren anzuwenden und diese der Berechnung des Eigenmittelerfordernisses zugrunde zu legen. Der Bundesminister für Finanzen kann durch Verordnung vereinfachende Verfahren zur Erfassung dieser Risiken festlegen.
+(6) Für die Ermittlung der Sensitivitäten (Delta-, Gamma- und Vegafaktor) gemäß Abs. 4 und 5 gilt § 22e Abs. 4 und 5.
+(7) Optionsscheine auf Waren sind wie Warenoptionen zu behandeln.
+(8) Das Kreditinstitut hat für jede Ware einen gesonderten Laufzeitbandfächer entsprechend der nachstehenden Tabelle zugrunde zu legen. Alle Positionen in der betreffenden Ware sowie alle Positionen, die gemäß Abs. 1 Z 7 als Positionen in derselben Ware angesehen werden, werden in die entsprechenden Laufzeitbänder eingestellt. Warenbestände sind in das erste Laufzeitband einzuordnen.
+____________________________________________________________________
+Laufzeitband Spread-Satz
+(in %)
+(1) (2)
+____________________________________________________________________
+bis 1 Monat 1,50
+über 1 bis 3 Monate 1,50
+über 3 bis 6 Monate 1,50
+über 6 bis 12 Monate 1,50
+über 1 bis 2 Jahre 1,50
+über 2 bis 3 Jahre 1,50
+über 3 Jahre 1,50
+____________________________________________________________________
+(9) Positionen in derselben Ware oder Positionen, die gemäß Abs. 1 Z 7 als Positionen in derselben Ware angesehen werden, können gegeneinander aufgerechnet und als Nettoposition in das entsprechende Laufzeitband eingestellt werden, wenn
+- 1. die entsprechenden Geschäfte denselben Fälligkeitstermin haben oder
+- 2. die entsprechenden Geschäfte innerhalb desselben Zehntageszeitraums fällig werden und auf Märkten mit täglichen Lieferterminen gehandelt werden.
+(10) Das Kreditinstitut ermittelt für jedes Laufzeitband die Summe der Kaufpositionen sowie die Summe der Verkaufspositionen. Die Summe der Kaufpositionen, die innerhalb eines gegebenen Laufzeitbands durch die Summe der Verkaufspositionen ausgeglichen wird, ist im jeweiligen Band die ausgeglichene Position, während die verbleibende Kauf- oder Verkaufsposition die nicht ausgeglichene Position für dasselbe Laufzeitband darstellt.
+(11) Der Teil der nicht ausgeglichenen Kauf- oder Verkaufsposition für ein gegebenes Laufzeitband, der durch die nicht ausgeglichene Kauf- oder Verkaufsposition für ein Laufzeitband mit längerer Fristigkeit ausgeglichen wird, stellt die ausgeglichene Position zwischen zwei Laufzeitbändern dar. Der Teil der nicht ausgeglichenen Kaufposition oder der nicht ausgeglichenen Verkaufsposition, der nicht auf diese Weise ausgeglichen werden kann, stellt die nicht ausgeglichene Position dar.
+(12) Das Eigenmittelerfordernis eines Kreditinstituts für jede Ware errechnet sich auf der Grundlage des entsprechenden Laufzeitbandfächers als die Summe aus
+- 1. der Summe der ausgeglichenen Kauf- und Verkaufspositionen, die mit dem Spread-Satz für jedes Laufzeitband gemäß Spalte 2 der Tabelle in Abs. 8 und dem Kassakurs der Ware multipliziert wird, und
+- 2. der ausgeglichenen Position zwischen zwei Laufzeitbändern für jedes Laufzeitband, in das eine nicht ausgeglichene Position vorgetragen wird, multipliziert mit einem Carry-Satz (§ 103 Z 11d) von 0,6 vH und mit dem Kassakurs der Ware, und
+- 3. den restlichen, nicht ausgeglichenen Positionen, multipliziert mit einem Outright-Satz (§ 103 Z 11d) von 15 vH und mit dem Kassakurs der Ware.
+(13) Das gesamte Eigenmittelerfordernis eines Kreditinstitutes zur Unterlegung des Warenpositionsrisikos errechnet sich als die Summe des gemäß Abs. 12 errechneten Eigenmittelerfordernisses für jede Ware.
+(14) Das Eigenmittelerfordernis für Waren und warenunterlegte Derivate kann auch nach den Bestimmungen der Z 1 und 2 ermittelt werden. Das Eigenmittelerfordernis eines Kreditinstituts beträgt die Summe folgender Elemente:
+- 1. 15 vH der Nettoposition, unabhängig davon, ob es sich um eine Kauf- oder Verkaufsposition handelt, multipliziert mit dem Kassakurs der Ware;
+- 2. 3 vH der Bruttoposition (Kaufposition plus Verkaufsposition), multipliziert mit dem Kassakurs der Ware.
+(15) Das Eigenmittelerfordernis eines Kreditinstitutes zur Unterlegung des Warenpositionsrisikos errechnet sich als die Summe der gemäß Abs. 14 errechneten Eigenmittelanforderungen für jede Ware.
+
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40007601","since":"2000-05-17","amended_by":"BGBl. I Nr. 25/2000"} -->
+<!-- {"label":"§ 23","id":"NOR40008231","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
 **Eigenmittel**
 § 23. (1) Folgende Bestandteile sind den Eigenmitteln zuzurechnen:
@@ -1089,7 +1132,7 @@ der Zwischengewinn im laufenden Geschäftsjahr ist nur dann den offenen Rücklag
 - 5. das mit dem Recht auf Beteiligung am Liquidationserlös verbunden ist und erst nach Befriedigung oder Sicherstellung aller anderen Gläubiger zurückgezahlt werden darf.
 - 6. (Anm.: aufgehoben durch BGBl. Nr. 445/1996)
 (5) Wird durch eine Maßnahme das bestehende Verhältnis zwischen den Vermögensrechten der Berechtigten aus Partizipationskapital und den mit den Eigenmitteln gemäß Abs. 1 verbundenen Vermögensrechten geändert, so ist dies angemessen auszugleichen. Dies gilt auch bei Ausgabe von Aktien und von in § 174 AktG genannten Schuldverschreibungen und Genußrechten. Zu diesem Zweck kann das Bezugsrecht der Aktionäre gemäß § 174 Abs. 4 AktG ausgeschlossen werden. Berechtigte aus Partizipationskapital können an der Hauptversammlung (Generalversammlung) teilnehmen und Auskünfte im Sinne des § 112 AktG begehren. Auch bei Sparkassen, Landes-Hypothekenbanken, der Pfandbriefstelle der österreichischen Landes-Hypothekenbanken, Kreditinstituten in der Rechtsform von Personengesellschaften des Handelsrechts und der Österreichischen Postsparkasse ist den Berechtigten aus Partizipationskapital einmal jährlich Gelegenheit zu geben, von den Geschäftsleitern des Kreditinstitutes in einer Versammlung, in der über den Jahresabschluß zu berichten ist, Auskunft zu begehren. Für die Einberufung einer solchen Versammlung sind die Bestimmungen des Aktiengesetzes über die Einberufung der Hauptversammlung anzuwenden.
-(6) Die Kreditinstitute haben eine Haftrücklage zu bilden. Diese beträgt 2,5 vH der Bemessungsgrundlage gemäß § 22 Abs. 2; Kreditinstitute, die § 22b Abs. 2 nicht anwenden, haben der Bemessungsgrundlage die Posten des Wertpapier-Handelsbuches, gewichtet nach den Bestimmungen des § 22, hinzuzurechnen. Eine Auflösung der Haftrücklage kann nur insoweit erfolgen, als dies zur Erfüllung von Verpflichtungen gemäß § 93 oder zur Deckung sonst im Jahresabschluß auszuweisender Verluste erforderlich ist. Die Haftrücklage ist im Ausmaß des aufgelösten Betrages längstens innerhalb der folgenden fünf Geschäftsjahre wieder aufzufüllen. Die Zuweisung und Auflösung der Haftrücklage ist in der Gewinn- und Verlustrechnung gesondert auszuweisen.
+(6) Die Kreditinstitute haben eine Haftrücklage zu bilden. Diese beträgt 1 vH der Bemessungsgrundlage gemäß § 22 Abs. 2; Kreditinstitute, die § 22b Abs. 2 nicht anwenden, haben der Bemessungsgrundlage die Posten des Wertpapier-Handelsbuches, gewichtet nach den Bestimmungen des § 22, hinzuzurechnen. Eine Auflösung der Haftrücklage kann nur insoweit erfolgen, als dies zur Erfüllung von Verpflichtungen gemäß § 93 oder zur Deckung sonst im Jahresabschluß auszuweisender Verluste erforderlich ist. Die Haftrücklage ist im Ausmaß des aufgelösten Betrages längstens innerhalb der folgenden fünf Geschäftsjahre wieder aufzufüllen. Die Zuweisung und Auflösung der Haftrücklage ist in der Gewinn- und Verlustrechnung gesondert auszuweisen.
 (7) Ergänzungskapital sind jene eingezahlten Eigenmittel,
 - 1. die vereinbarungsgemäß dem Kreditinstitut auf mindestens acht Jahre zur Verfügung gestellt werden und die seitens des Gläubigers nicht vor Ablauf dieser Frist gekündigt werden können; seitens des Kreditinstitutes ist eine vorzeitige Kündigung nur nach Maßgabe der Z 5 zulässig;
 - 2. für die Zinsen ausbezahlt werden dürfen, soweit sie im Jahresüberschuß (vor Rücklagenbewegung) gedeckt sind,
@@ -1142,10 +1185,10 @@ Kreditinstitute, die § 22b Abs. 2 nicht anwenden, haben der Bemessungsgrundlage
 (17) (Anm.: aufgehoben durch BGBl. Nr. 445/1996)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12056763","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 24","id":"NOR40008232","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
 **Konsolidierte Eigenmittel**
-§ 24. (1) Das übergeordnete Kreditinstitut hat die Bemessungsgrundlage gemäß § 22 Abs. 2, die Positionen des Wertpapier-Handelsbuches nach den Regeln des § 22c, die offenen Devisenpositionen gemäß § 26 und die Eigenmittel (§ 23) der Kreditinstitutsgruppe nach dem Verfahren der Vollkonsolidierung zu konsolidieren. Abweichend ist für nachgeordnete Institute gemäß § 30 Abs. 1 Z 7 das Verfahren der anteilmäßigen Konsolidierung anzuwenden. Eigenmittel des übergeordneten Institutes, die einem gruppenangehörigen nachgeordneten Institut gehören, gelten als eigene Anteile gemäß § 23 Abs. 2.
+§ 24. (1) Das übergeordnete Kreditinstitut hat die Bemessungsgrundlage gemäß § 22 Abs. 2, die Positionen des Wertpapier-Handelsbuches nach den Regeln des § 22c, offene Fremdwährungspositionen und Gold gemäß § 26 und die Eigenmittel (§ 23) der Kreditinstitutsgruppe nach dem Verfahren der Vollkonsolidierung zu konsolidieren. Abweichend ist für nachgeordnete Institute gemäß § 30 Abs. 1 Z 7 das Verfahren der anteilmäßigen Konsolidierung anzuwenden.Eigenmittel des bergeordneten Institutes, die einem gruppenangehörigen nachgeordneten Institut gehören, gelten als eigene Anteile gemäß § 23 Abs. 2.
 (2) Folgende Posten sind als Passivposten den konsolidierten offenen Rücklagen hinzuzurechnen und verringern diese, sofern sie Aktivposten sind:
 - 1. Anteile anderer Gesellschafter gemäß § 259 Abs. 1 HGB;
 - 2. ein aus der Zusammenfassung von Eigenkapital und Beteiligungen im Sinne des § 254 Abs. 3 HGB entstehender Unterschiedsbetrag (Kapitalkonsolidierung);
@@ -1241,34 +1284,33 @@ Geschäftstages zu halten. Der Bundesminister für Finanzen kann diesen Hunderts
 (14) Der Bundesminister für Finanzen kann die in den Abs. 6 und 10 genannten flüssigen Mittel ersten und zweiten Grades im Wege einer Verordnung durch andere Werte gleicher Flüssigkeit ergänzen. Dabei ist auf das volkswirtschaftliche Interesse an einem funktionsfähigen Bankwesen Bedacht zu nehmen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12056765","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 26","id":"NOR40008233","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
-**Offene Devisenpositionen**
-§ 26. (1) Das Eigenmittelerfordernis eines Kreditinstitutes und einer Kreditinstitutsgruppe für offene Devisenpositionen ist entweder nach Z 1 und Z 2 oder nach Z 3 zu berechnen und beträgt:
-- 1. 8 vH des Nettogesamtbetrages der Devisenpositionen nach Abzug der ausgeglichenen Positionen in eng verbundenen Währungen, soweit Z 2 angewendet wird;
-- 2. 4 vH der ausgeglichenen Position in eng verbundenen Währungen;
-zwei Währungen sind eng verbunden, wenn bei Zugrundelegung der täglichen Wechselkurse für die letzten drei Jahre eine Wahrscheinlichkeit von zumindest 99 vH - oder für die letzten fünf Jahre eine solche von 95 vH - besteht, daß aus gleich hohen und entgegengesetzten Positionen in diesen Währungen über die nächsten zehn Arbeitstage höchstens ein Verlust entsteht, der 4 vH des Wertes der betreffenden ausgeglichenen Position - ausgedrückt in Euro - beträgt;
-- 3. 8 vH des Nettogesamtbetrages der Devisenpositionen, soweit hinsichtlich der eng verbundenen Währungen Z 2 nicht angewendet wird.
-Von der Bemessungsgrundlage gemäß Z 1 und Z 3 ist ein Freibetrag in Höhe von 2 vH der anrechenbaren Eigenmittel des Kreditinstitutes (der Kreditinstitutsgruppe) abzuziehen.
-(2) Der Nettobetrag der offenen Devisenpositionen in jeder einzelnen Währung (einschließlich des Euro) ist durch vorzeichenabhängige Summierung der Positionen gemäß Z 1 bis 6 zu berechnen:
-- 1. Netto-Kassaposition, das sind alle Aktiva abzüglich aller Passiva einschließlich der aufgelaufenen und noch nicht fälligen Zinsen in der betreffenden Währung; hierbei können Aktivposten, die gemäß § 23 Abs. 13 Z 3 und 4 von den eigenen Eigenmitteln abgezogen wurden, sowie Beteiligungen und Anteile an verbundenen Unternehmen in fremder Währung, diese bewertet wie Anlagevermögen und bis zu 2 vH der anrechenbaren Eigenmittel des Kreditinstitutes (der Kreditinstitutsgruppe), außer Ansatz bleiben; die Überschreitung der Grenze von 2 vH kann vom Bundesminister für Finanzen bewilligt werden, soweit dies aus Gründen der Begrenzung des Währungsrisikos vertretbar ist;
-- 2. Netto-Terminposition, das sind alle ausstehenden Beträge abzüglich aller zu zahlenden Beträge im Rahmen von Devisentermingeschäften einschließlich der Devisen Terminkontrakte und des Kapitalbetrages der Währungs-Swaps, die nicht in der Kassaposition enthalten sind;
-- 3. Garantien, unwiderrufliche Zusagen und vergleichbare Instrumente, die mit hoher Wahrscheinlichkeit in Anspruch genommen werden; die Regreßforderung an den Erstschuldner kann, sofern sie währungsgleich ist, mit ihrem tatsächlichen Wert als Gegenposition angesetzt werden;
+**Offene Fremdwährungspositionen und Gold**
+§ 26. (1) Übersteigt die gemäß den Abs. 3 und 4 berechnete Währungsgesamtposition (Summe des Nettogesamtbetrags der Fremdwährungspositionen und der Nettogoldposition) eines Kreditinstitutes oder einer Kreditinstitutsgruppe 2 vH der anrechenbaren Eigenmittel (Bagatellschwelle), so beträgt das Eigenmittelerfordernis für das Fremdwährungsrisiko 8 vH der Währungsgesamtposition (Standardverfahren).
+(2) Kreditinstitute und Kreditinstitutsgruppen können bei der Ermittlung des Eigenmittelerfordernisses abweichend von Abs. 1 auch nach folgendem alternativen Verfahren vorgehen, sofern dies einheitlich und nachhaltig erfolgt:
+- 1. Das Eigenmittelerfordernis für die Währungsgesamtposition nach Abzug von ausgeglichenen Positionen in nachweislich eng verbundenen Währungen beträgt 8 vH;
+- 2. das Eigenmittelerfordernis für die ausgeglichene Position in eng verbundenen Währungen beträgt 4 vH.
+Zwei Währungen gelten als nachweislich eng verbunden, wenn bei Zugrundelegung der täglichen Wechselkurse für die letzten drei Jahre eine Wahrscheinlichkeit von zumindest 99 vH besteht, dass aus gleich hohen und entgegengesetzten Positionen in diesen Währungen über die nächsten zehn Arbeitstage höchstens ein Verlust entsteht, der 4 vH des Wertes der betreffenden ausgeglichenen Position beträgt. Die Bagatellschwelle von 2 vH der anrechenbaren Eigenmittel gemäß Abs. 1 und der Freibetrag gemäß § 103 Z 18a finden beim alternativen Verfahren keine Anwendung.
+(3) Der Nettobetrag der offenen Fremdwährungspositionen in jeder einzelnen Währung und in Gold ist durch vorzeichenabhängige Summierung der Positionen gemäß Z 1 bis 6 zu berechnen:
+- 1. Nettokassaposition, das sind alle Aktiva abzüglich aller Passiva einschließlich der aufgelaufenen und noch nicht fälligen Zinsen in der betreffenden Währung sowie die Nettokassaposition in Gold; hierbei können Aktivposten, die gemäß § 23 Abs. 13 Z 3 und 4 von den eigenen Eigenmitteln abgezogen wurden, sowie Beteiligungen und Anteile an verbundenen Unternehmen in fremder Währung, diese bewertet wie Anlagevermögen und bis zu 2 vH der anrechenbaren Eigenmittel des Kreditinstitutes (der Kreditinstitutsgruppe), außer Ansatz bleiben; die Überschreitung der Grenze von 2 vH kann vom Bundesminister für Finanzen bewilligt werden, soweit dies trotz des Währungsrisikos vertretbar ist;
+- 2. Netto-Terminposition, das sind alle ausstehenden Beträge abzüglich aller zu zahlenden Beträge im Rahmen von Devisen- und Goldtermingeschäften einschließlich der Devisen- und Gold-Terminkontrakte und des Kapitalbetrages der Währungs-Swaps, die nicht in der Kassaposition enthalten sind;
+- 3. Garantien, unwiderrufliche Zusagen und vergleichbare Instrumente, die mit hoher Wahrscheinlichkeit in Anspruch genommen werden und aller Voraussicht nach uneinbringlich sind;
+die Regressforderung an den Erstschuldner kann, sofern sie währungsgleich ist, mit ihrem tatsächlichen Wert als Gegenposition angesetzt werden;
 - 4. im Ermessen des Kreditinstitutes der Nettobetrag der noch nicht realisierten, aber durch Devisentermingeschäfte oder ähnliche Geschäfte bereits voll abgesicherten Einnahmen und Ausgaben;
 wird von diesem Ermessen Gebrauch gemacht, ist stetig und je Währung einheitlich so zu verfahren;
-- 5. der mit Hilfe des Delta-Faktors ermittelte Netto-Gegenwert des gesamten Bestandes an Devisenoptionen; Wertanpassungen auf Grund von Verfahren zur Erfassung sonstiger mit Optionen verbundener Risiken gemäß § 22e Abs. 3 können berücksichtigt werden;
-- 6. der Marktwert der nicht unter Z 5 fallenden Optionen;
-- 7. nicht in die Berechnungen gemäß Z 1 bis 6 sind jene Devisenpositionen einzubeziehen, für die der Bestand eines bestimmten Austauschverhältnisses zwischen Euro und einer anderen Währung (Kursrisiko) durch den Bund garantiert ist.
-Bei Berechnung der offenen Nettopositionen in den einzelnen Währungen kann auch der jeweilige Nettomarktwert herangezogen werden.
-(3) Die Nettobeträge in den einzelnen Währungen, dargestellt in Kauf- und Verkaufspositionen, sind zum Kassa-Mittelkurs in Euro umzurechnen. Danach werden die Kauf- und Verkaufspositionen mit Ausnahme der Position im Euro getrennt summiert, um den Nettogesamtbetrag der Kaufpositionen und den Nettogesamtbetrag der Verkaufspositionen zu ermitteln. Der höhere dieser beiden Gesamtbeträge ist der Nettogesamtbetrag der Devisenpositionen des Kreditinstitutes. Vereinfachend kann die offene Position im Euro als Differenz aus den Nettogesamtbeträgen der Kauf- und Verkaufspositionen angegeben werden.
-(4) Die Konsolidierung der offenen Devisenpositionen ist wie folgt vorzunehmen:
-- 1. In den Konsolidierungskreis sind jene Institute der Kreditinstitutsgruppe einzubeziehen, für die nach Abzug des Freibetrages gemäß Abs. 1, berechnet auf individueller Basis, ein Nettogesamtbetrag der Devisenpositionen verbleibt; bei gruppenangehörigen Instituten mit Sitz im Ausland gilt dies unter sinngemäßer Anwendung der Bestimmungen dieses Bundesgesetzes;
-- 2. nicht über Z 1 erfaßte gruppenangehörige Institute können in die Konsolidierung einbezogen werden, wenn stetig so verfahren wird;
-- 3. die Devisenpositionen gruppenangehöriger Institute mit Sitz in einem Mitgliedstaat können je Währung vorzeichenabhängig zusammengerechnet werden;
-- 4. unter den Voraussetzungen des § 22c Abs. 4 können auch Devisenpositionen gruppenangehöriger Institute mit Sitz in einem Drittland vorzeichenabhängig zusammengerechnet werden;
-- 5. der Freibetrag gemäß Abs. 1 ist nur bei der konsolidierten Bemessungsgrundlage zu berücksichtigen;
-- 6. das übergeordnete Kreditinstitut hat innerhalb der Kreditinstitutsgruppe Systeme zur Überwachung und Kontrolle der Devisenpositionen einzurichten, in die auch jene Institute einzubeziehen sind, deren Devisenpositionen nicht konsolidiert werden.
-(5) Der Nettobetrag der offenen Devisenpositionen des Kreditinstitutes in jeder einzelnen fremden Währung darf - nach Umrechnung in Euro gemäß Abs. 3 - täglich bei Geschäftsschluß 30 vH der anrechenbaren Eigenmittel nicht übersteigen. Die Gesamtheit aller offenen Devisenpositionen darf täglich bei Geschäftsschluß insgesamt 50 vH der anrechenbaren Eigenmittel nicht übersteigen. Aktivposten, die gemäß § 23 Abs. 13 Z 3 und 4 von den eigenen Eigenmitteln abgezogen wurden, Beteiligungen und Anteile an verbundenen Unternehmen nach Maßgabe der Bestimmungen des Abs. 2 Z 1 und Positionen, die wirtschaftlich aus der Schließung einer offenen Devisenposition entstehen, werden auf diese Grenze nicht angerechnet. Macht ein Kreditinstitut hiervon Gebrauch, so hat aus seinen Büchern hervorzugehen, auf welche Positionen sich die Schließung bezieht. Der Bundesminister für Finanzen kann durch Verordnung diesen Hundertsatz um höchstens zehn Prozentpunkte herabsetzen, wenn durch die Entwicklung der Devisenmärkte Risiken entstehen, die in diesen Bestimmungen noch nicht berücksichtigt sind.
+- 5. der mit Hilfe des Delta-Faktors ermittelte Netto-Gegenwert des gesamten Bestandes an Fremdwährungs- und Goldoptionen;
+Kreditinstitute können zur Absicherung der sonstigen mit Optionen verbundenen Risiken (Gamma- und Vegarisiko) anerkannte Verfahren anwenden und diese in der Berechnung des Fremdwährungsrisikos berücksichtigen. Die verwendeten Optionsbewertungsmodelle sind dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank mit einer ausführlichen und umfassenden Beschreibung anzuzeigen; der Bundesminister für Finanzen kann durch Verordnung vereinfachende Verfahren zur Erfassung dieser Risiken festlegen;
+- 6. der Marktwert der nicht unter Z 5 fallenden Optionen.
+Nicht in die Berechnungen gemäß Z 1 bis 6 sind jene Devisenpositionen einzubeziehen, für die der Bestand eines bestimmten Austauschverhältnisses zwischen Euro und einer anderen Währung (Kursrisiko) durch den Bund garantiert ist. Bei Berechnung der offenen Nettopositionen in den einzelnen Währungen und in Gold kann auch der jeweilige Nettomarktwert herangezogen werden.
+(4) Die Nettobeträge in den einzelnen Währungen und in Gold, dargestellt in Kauf- und Verkaufspositionen, sind zum Kassa-Mittelkurs in Euro umzurechnen. Danach werden die Kauf- und Verkaufspositionen mit Ausnahme der Position im Euro getrennt summiert, um den Nettogesamtbetrag der Kaufpositionen und den Nettogesamtbetrag der Verkaufspositionen zu ermitteln. Der höhere dieser beiden Gesamtbeträge ist der Nettogesamtbetrag der Fremdwährungs- und Goldpositionen des Kreditinstitutes.
+(5) Die Konsolidierung der offenen Devisen- und Goldpositionen ist wie folgt vorzunehmen:
+- 1. In den Konsolidierungskreis sind jene Institute der Kreditinstitutsgruppe einzubeziehen, deren Währungsgesamtposition die Bagatellschwelle gemäß Abs. 1, berechnet auf individueller Basis, übersteigt; bei gruppenangehörigen Instituten mit Sitz im Ausland gilt dies unter sinngemäßer Anwendung der Bestimmungen dieses Bundesgesetzes;
+- 2. nicht über Z 1 erfasste gruppenangehörige Institute können in die Konsolidierung einbezogen werden, wenn stetig so verfahren wird;
+- 3. die Devisen- und Goldpositionen gruppenangehöriger Institute mit Sitz in einem Mitgliedstaat können je Währung vorzeichenabhängig zusammengerechnet werden;
+- 4. unter den Voraussetzungen des § 22c Abs. 4 können auch Devisen- und Goldpositionen gruppenangehöriger Institute mit Sitz in einem Drittland vorzeichenabhängig zusammengerechnet werden;
+- 5. die Bagatellschwelle gemäß Abs. 1 und der Freibetrag gemäß § 103 Z 18a sind nur bei der konsolidierten Bemessungsgrundlage zu berücksichtigen;
+- 6. das übergeordnete Kreditinstitut hat innerhalb der Kreditinstitutsgruppe Systeme zur Überwachung und Kontrolle der Devisen- und Goldpositionen einzurichten, in die auch jene Institute einzubeziehen sind, deren Devisen- und Goldpositionen nicht konsolidiert werden.
 
 ## § 26a
 <!-- {"label":"§ 26a","id":"NOR12055627","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
@@ -1287,45 +1329,47 @@ Bei Berechnung der offenen Nettopositionen in den einzelnen Währungen kann auch
 (6) Die Abs. 2 bis 5 gelten nicht für Zweigniederlassungen österreichischer Kreditinstitute im Ausland, soweit es sich um Währungen handelt, die an deren Sitz gesetzliches Zahlungsmittel sind. Diese Bestimmung ist jedoch nur anwendbar, wenn der Bundesminister für Finanzen auf Antrag des Kreditinstitutes festgestellt hat, daß die Zweigniederlassung einer den Bestimmungen dieses Bundesgesetzes vergleichbaren Aufsicht unterliegt.
 
 ## § 26b
-<!-- {"label":"§ 26b","id":"NOR12055628","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 26b","id":"NOR40008234","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
 **Interne Modelle der Marktrisikobegrenzung**
 § 26b. (1) Kreditinstitute, die § 22b Abs. 2 nicht anwenden, können das Eigenmittelerfordernis für
-- 1. das allgemeine und das spezifische Positionsrisiko in Schuldtiteln (§ 22g, § 22h Abs. 2 Z 9, § 22h Abs. 3 Z 6),
-- 2. das allgemeine und spezifische Positionsrisiko in Substanzwerten (§ 22i Abs. 3, § 22j Abs. 2),
-- 3. Rohstoffpositionen und
-- 4. Devisenpositionen (§ 26 Abs. 1)
-auch nach einem vom Kreditinstitut gewählten Modell, das Risikopositionen („value at risk”) ermittelt, berechnen, sofern stetig so verfahren wird und die Berechnung täglich erfolgt.
-(2) Das Eigenmittelerfordernis gemäß Modell entspricht dem höheren Wert gemäß Z 1 und 2:
-- 1. Risikoposition des Vortages,
-- 2. arithmetisches Mittel der täglichen Risikopositionen der letzten 60 Geschäftstage, multipliziert mit einem Faktor, der vom Bundesminister für Finanzen für jedes Kreditinstitut im Intervall von drei bis vier festzulegen ist; hierbei hat der Bundesminister für Finanzen die Ergebnisse der Rückvergleiche des vom Kreditinstitut gewählten Modells zu berücksichtigen.
-Wird eine Kombination von Modellen und den Standardverfahren angewendet, so sind die jeweils errechneten erforderlichen Eigenmittel zu summieren.
-(3) Die Berechnung des Eigenmittelerfordernisses nach einem vom Kreditinstitut gewählten Modell bedarf der besonderen Bewilligung des Bundesministers für Finanzen. Beabsichtigt ein Kreditinstitut ein solches Modell einzusetzen, so hat es über ein Gutachten eines unabhängigen Sachverständigen zu verfügen, das über die Marktanforderungen, deren Abbildung in der Modellstruktur und die Anforderungen gemäß Abs. 5 Z 2 und 3 befindet. Der Bundesminister für Finanzen hat im Verfahren eine gutachtliche Äußerung der Oesterreichischen Nationalbank einzuholen, die über das Vorliegen der Voraussetzungen gemäß Z 1 bis 4 befindet und über die Höhe des Faktors gemäß Abs. 2 Z 2 abspricht. Die Bewilligung ist zu erteilen, wenn
+- 1. das spezifische und allgemeine Positionsrisiko in zinsbezogenen Instrumenten (§§ 22g und 22h),
+- 2. das spezifische und das allgemeine Positionsrisiko in Substanzwerten (§§ 22i und 22j),
+- 3. das Warenpositionsrisiko (§ 22p) und
+- 4. das Risiko aus Fremdwährungs- und Goldpositionen (§ 26)
+auch nach einem vom Kreditinstitut gewählten Modell, das potenzielle Risikobeträge (“values at risk”) ermittelt, berechnen, sofern stetig so verfahren wird und die Berechnung täglich erfolgt.
+(2) Das Eigenmittelerfordernis gemäß Modell entspricht dem höheren Wert gemäß Z 1 und 2 erhöht um einen Zuschlag für das spezifische Positionsrisiko:
+- 1. potenzieller Risikobetrag des Vortages;
+- 2. arithmetisches Mittel der täglichen potenziellen Risikobeträge der letzten 60 Geschäftstage, multipliziert mit einem Faktor, der den Wert 5 nicht überschreiten kann und vom Bundesminister für Finanzen für jedes Kreditinstitut mit mindestens drei festzulegen ist; bei der Festlegung des Faktors hat der Bundesminister für Finanzen die Ergebnisse der Rückvergleiche des vom Kreditinstitut gewählten Modells sowie den Grad der Erfüllung der Voraussetzungen gemäß Abs. 3 Z 1 bis 4 zu berücksichtigen.
+Wird eine Kombination von Modellen und den Standardverfahren angewendet, so sind die jeweils errechneten Eigenmittel zu summieren.
+(3) Die Berechnung des Eigenmittelerfordernisses nach einem vom Kreditinstitut gewählten Modell bedarf der besonderen Bewilligung des Bundesministers für Finanzen. Beabsichtigt ein Kreditinstitut ein solches Modell einzusetzen, so hat es über ein Gutachten eines unabhängigen Sachverständigen zu verfügen, das über die Marktanforderungen, deren Abbildung in der Modellstruktur und die Anforderungen gemäß Abs. 5 Z 2 und 3 befindet. Der Bundesminister für Finanzen hat im Verfahren eine gutachtliche Äußerung der Oesterreichischen Nationalbank über das Vorliegen der Voraussetzungen gemäß Z 1 bis 4, über die Unabhängigkeit des vom Kreditinstitut bestellten Sachverständigen und über die Höhe des Faktors gemäß Abs. 2 Z 2 einzuholen. Die Bewilligung ist zu erteilen, wenn
 - 1. das Modell ordnungsgemäß in das Risikoerfassungssystem des Kreditinstitutes eingebunden ist,
 - 2. die Anforderungen des Abs. 5 Z 1 bis 3 erfüllt sind,
 - 3. das Kreditinstitut über Personen verfügt, die in den Organisationsbereichen Handel, Risikokontrolle, interne Revision und Back Office ausreichende Kenntnisse über das Modell und dessen Anwendung besitzen, und
-- 4. das Modell sich nachweislich durch Risikomessungen in Form von Rückvergleichen bewährt hat.
-(4) Ist das Kreditinstitut oder das übergeordnete Kreditinstitut in mehreren Staaten über Zweigstellen oder über gruppenangehörige Institute in maßgeblichem Umfang tätig, so hat der Bundesminister für Finanzen die zuständigen Behörden über die beabsichtigte Anwendung des vom Kreditinstitut gewählten Modells zu unterrichten und bei Bedarf mit diesen Behörden zusammenzuarbeiten. Verwenden Institute der Kreditinstitutsgruppe in Konsolidierung der Positionen des Abs. 1 Modelle, die von einer zuständigen Behörde oder einer Behörde eines Drittlandes, das im Basler Ausschuß für Bankenaufsicht vertreten ist, bewilligt wurden, so kann der Bundesminister für Finanzen die Prüfung dieser Modelle auf die Einbindung in die Kreditinstitutsgruppe beschränken. Er hat hierzu ein Gutachten der Oesterreichische Nationalbank einzuholen. Bestehen Zweifel an der ordnungsgemäßen Erfassung der Risikopositionen, kommt das Verfahren gemäß Abs. 3 zur Anwendung.
-(5) Der Bundesminister für Finanzen hat durch Verordnung diejenigen Kriterien gemäß Z 1 bis 6 festzulegen, die eine ordnungsgemäße Risikoerfassung durch ein vom Kreditinstitut gewähltes Modell gewährleisten. Die ordnungsgemäße Risikoerfassung ist jedenfalls als gewährleistet anzusehen, wenn diese Kriterien den Verpflichtungen der Republik Österreich aus dem Beitritt zur Europäischen Union entsprechen, und diese Verpflichtungen ausreichend bestimmt sind. Sind diese Verpflichtungen nicht ausreichend bestimmt, so gilt die ordnungsgemäße Risikoerfassung dann als gewährleistet, wenn die Kriterien dem Stand der internationalen Rechtsentwicklung hinsichtlich der Erfassung von Bankgeschäftsrisiken entsprechen. Die Kriterien haben zu umfassen:
+- 4. sich die Prognosegüte des Modells nachweislich durch Rückvergleiche bestätigt hat.
+(4) Ist das Kreditinstitut oder das übergeordnete Kreditinstitut in mehreren Staaten über Zweigstellen oder über gruppenangehörige Institute in maßgeblichem Umfang tätig, so hat der Bundesminister für Finanzen die zuständigen Behörden über die beabsichtigte Anwendung des vom Kreditinstitut gewählten Modells zu unterrichten und bei Bedarf mit diesen Behörden zusammenzuarbeiten. Verwenden Institute der Kreditinstitutsgruppe in Konsolidierung der Positionen des Abs. 1 Modelle, die von einer zuständigen Behörde oder einer Behörde eines Drittlandes, das im Basler Ausschuß für Bankenaufsicht vertreten ist, bewilligt wurden, so kann der Bundesminister für Finanzen die Prüfung dieser Modelle auf die Einbindung in die Kreditinstitutsgruppe beschränken. Er hat hierzu ein Gutachten der Oesterreichische Nationalbank einzuholen. Bestehen Zweifel an der ordnungsgemäßen Risikoerfassung, kommt das Verfahren gemäß Abs. 3 zur Anwendung.
+(5) Der Bundesminister für Finanzen hat durch Verordnung diejenigen Kriterien gemäß Z 1 bis 8 festzulegen, die eine ordnungsgemäße Risikoerfassung durch ein vom Kreditinstitut gewähltes Modell gewährleisten. Die ordnungsgemäße Risikoerfassung ist jedenfalls als gewährleistet anzusehen, wenn diese Kriterien den Verpflichtungen der Republik Österreich aus dem Beitritt zur Europäischen Union entsprechen, und diese Verpflichtungen ausreichend bestimmt sind. Sind diese Verpflichtungen nicht ausreichend bestimmt, so gilt die ordnungsgemäße Risikoerfassung dann als gewährleistet, wenn die Kriterien dem Stand der internationalen Rechtsentwicklung hinsichtlich der Erfassung von Bankgeschäftsrisiken entsprechen. Die Kriterien haben zu umfassen:
 - 1. Qualitative Standards, wie insbesondere
   - a) die Organisation und die Festlegung der Aufgabenbereiche einer vom Handel unabhängigen Risikokontrolle,
   - b) die Durchführung von Krisentests und von Rückvergleichen und die Meldung von deren Ergebnissen an den Bundesminister für Finanzen und an die Oesterreichische Nationalbank,
   - c) die Einbindung der Geschäftsleitung in die Risikokontrolle,
   - d) die Abstimmung der Limits für die im Handel tätigen Personen und Organisationseinheiten,
-  - e) die Einbindung des Modells in die Ermittlung der Gesamtrisikoposition des Kreditinstitutes,
+  - e) die Einbindung des Modells in die Risikosteuerung des Kreditinstitutes,
   - f) die Dokumentation des Modells,
   - g) die Revision des Modells;
 - 2. die spezifischen Marktrisikofaktoren für die durch die Modelle abgedeckten Positionen (Abs. 1);
 - 3. quantitative Standards, wie insbesondere
-  - a) das statistische Konfidenzniveau,
+  - a) das statistische Wahrscheinlichkeitsniveau,
   - b) die berücksichtigte Haltedauer der einzelnen Instrumente bei Preisänderungen,
-  - c) den historischen Beobachtungszeitraum bei der Berechnung des Risikopotentials,
+  - c) den historischen Beobachtungszeitraum der Datenreihen,
   - d) die Aktualisierung der Datenreihen,
-  - e) die Korrelationen in den einzelnen Positionen des Abs. 1 sowie zwischen diesen,
-  - f) die Erfassung typischer Risiken bei Optionen;
+  - e) die Korrelationen innerhalb der Risikokategorien des Abs. 1 sowie zwischen diesen,
+  - f) die Erfassung der Risiken von Optionen und optionsähnlichen Positionen;
 - 4. die Methoden zur Festlegung des Multiplikators gemäß Abs. 2;
 - 5. die Methoden der Durchführung von Krisentests und von Rückvergleichen;
 - 6. die Methoden der Kombination von Modellen und den Standardverfahren, sofern das Modell nicht alle Positionen des Abs. 1 abdeckt.
+- 7. die Kriterien zur Zulassung des Modells zur Berechnung des Eigenmittelerfordernisses für das spezifische Positionsrisiko;
+- 8. die Methode zur Festlegung des Zuschlags für das spezifische Positionsrisiko gemäß Abs. 2.
 (6) Kreditinstitute haben dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank
 - 1. Änderungen im Modell, in den Modellannahmen und in den Geschäften, die in das Modell einbezogen werden, unverzüglich anzuzeigen und anzugeben, ob die Änderungen wesentlich sind;
 - 2. den Wegfall der Kriterien gemäß Abs. 5 Z 1 bis 3 unverzüglich anzuzeigen;
@@ -1334,7 +1378,7 @@ Wird eine Kombination von Modellen und den Standardverfahren angewendet, so sind
 - 1. die Ergebnisse der vom Kreditinstitut durchgeführten Krisentests und Rückvergleiche trotz Festlegung des Multiplikators,
 - 2. eigene Überprüfungen oder
 - 3. Überprüfungen der Oesterreichischen Nationalbank
-eine ordnungsgemäße Erfassung der Risikopositionen nicht mehr gewährleistet erscheinen lassen. Wird gemäß Abs. 6 Z 1 eine wesentliche Änderung angezeigt, ist das Verfahren gemäß Abs. 3 anzuwenden. Unter der Voraussetzung der ordnungsgemäßen Erfassung der Risikopositionen kann bis zur Verfahrensentscheidung das vom Kreditinstitut gewählte Modell weiter angewendet werden. Im Falle der Anzeige gemäß Abs. 6 Z 2 kann der Bundesminister für Finanzen eine angemessene Frist zur Erfüllung der qualitativen Kriterien setzen.
+eine ordnungsgemäße Erfassung der Risikopositionen nicht mehr gewährleistet erscheinen lassen. Wird gemäß Abs. 6 Z 1 eine wesentliche Änderung angezeigt, ist das Verfahren gemäß Abs. 3 anzuwenden. Unter der Voraussetzung der ordnungsgemäßen Risikoerfassung kann bis zur Verfahrensentscheidung das vom Kreditinstitut gewählte Modell weiter angewendet werden. Im Falle der Anzeige gemäß Abs. 6 Z 2 kann der Bundesminister für Finanzen eine angemessene Frist zur Erfüllung der qualitativen Kriterien setzen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12056766","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
@@ -1690,7 +1734,7 @@ so haben die Kredit- und Finanzinstitute die Behörde (§ 6 SPG) hievon unverzü
 - 4. Fehlverhalten der Stelle und ihrer Mitarbeiter bei Wahrnehmung ihrer Beratungstätigkeit gegenüber Kredit- und Finanzinstituten führt nur bei grobem Verschulden zu Schadenersatzleistung.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12055635","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"§ 42","id":"NOR40008243","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
 **XI. Interne Revision**
 § 42. (1) Kreditinstitute haben eine interne Revision einzurichten, die unmittelbar den Geschäftsleitern untersteht und ausschließlich der laufenden und umfassenden Prüfung der Gesetzmäßigkeit, Ordnungsmäßigkeit und Zweckmäßigkeit des gesamten Unternehmens dient. Die interne Revision muß unter Bedachtnahme auf den Geschäftsumfang so ausgestattet sein, daß sie ihre Aufgaben zweckentsprechend erfüllen kann. Mit Aufgaben der internen Revision dürfen Personen, bei denen Ausschließungsgründe vorliegen, nicht betraut werden.
@@ -1705,9 +1749,9 @@ in das Wertpapier-Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kri
 - 3. die Einhaltung des § 40 Abs. 4 Z 1;
 - 4. bei Kreditinstituten, die § 22b Abs. 2 nicht anwenden,
   - a) die Kriterien für die Festlegung der qualifizierten Aktiva;
-  - b) die Verfahren zur Ermittlung des Marktpreises gemäß § 22a Abs. 2;
-  - c) das Modell der Bewertung von Optionen, insbesondere die Festlegung der Volatilitäten und der sonstigen Parameter für die Ermittlung des Delta-Faktors gemäß § 22e Abs. 2;
-  - d) die Ermittlung der sonstigen, mit Optionen verbundenen Risiken gemäß § 22e Abs. 3.
+  - b) die Verfahren zur Ermittlung des Marktpreises gemäß § 22a Z 2;
+  - c) das Modell der Bewertung von Optionen, insbesondere die Festlegung der Volatilitäten und der sonstigen Parameter für die Ermittlung des Delta-Faktors gemäß § 22e Abs. 3;
+  - d) die Ermittlung der sonstigen mit Optionen verbundenen Risiken gemäß § 22e Abs. 4.
 (5) Die interne Revision hat einen jährlichen Revisionsplan aufzustellen und die Prüfungen danach durchzuführen. Sie hat weiters anlaßbezogen ungeplante Prüfungen vorzunehmen.
 (6) Bei Kreditinstituten, deren Bilanzsumme 1,5 Milliarden Schilling und deren Mitarbeiterstand im Jahresdurchschnitt 30 vollbeschäftigte Mitarbeiter übersteigt, ist eine eigene Organisationseinrichtung mit den Aufgaben der internen Revision zu betrauen.
 (7) Bei Kreditinstitutsgruppen hat die interne Revision des übergeordneten Kreditinstitutes die Aufgaben der internen Konzernrevision wahrzunehmen.
@@ -1883,10 +1927,11 @@ in das Wertpapier-Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kri
 (2) Der Bundesminister für Finanzen kann durch Verordnung die Gliederung eines Konzernabschlusses nach Abs. 1 festlegen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12057162","since":"1999-03-27","amended_by":"BGBl. I Nr. 49/1999"} -->
+<!-- {"label":"§ 60","id":"NOR40008244","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
 **Bankprüfer**
-§ 60. Der Jahresabschluß jedes Kreditinstitutes und der Konzernabschluß jeder Kreditinstitutsgruppe nach § 59 Abs. 1 sowie jedes Kreditinstitutskonzerns nach § 59a Abs. 1 sind unter Einbeziehung der Buchführung, des Lageberichtes und des Konzernlageberichtes nach § 59 und § 59a Abs. 1 durch Bankprüfer zu prüfen.
+§ 60. (1) Der Jahresabschluß jedes Kreditinstitutes und der Konzernabschluß jeder Kreditinstitutsgruppe nach § 59 Abs. 1 sowie jedes Kreditinstitutskonzerns nach § 59a Abs. 1 sind unter Einbeziehung der Buchführung, des Lageberichtes und des Konzernlageberichtes nach § 59 und § 59a Abs. 1 durch Bankprüfer zu prüfen.
+(2) Bei einem Kreditinstitut in der Rechtsform einer Genossenschaft hat das nach den genossenschaftsrechtlichen Regeln bestellte Prüfungsorgan (Revisor) seiner gesetzlichen Prüfungseinrichtung die Aufgaben des Bankprüfers nach § 60 wahrzunehmen. Dies gilt auch für Aktiengesellschaften, in die der Bankbetrieb oder der bankgeschäftliche Teilbetrieb einer Genossenschaft gemäß § 92 Abs. 7 eingebracht wurde.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12057712","since":"1999-05-01","amended_by":"BGBl. I Nr. 63/1999"} -->
@@ -1916,7 +1961,7 @@ Ausschließungsgründe liegen insbesondere vor, wenn:
 - 15. der Bankprüfer seine Tätigkeit nicht mit der erforderlichen beruflichen Sorgfalt ausübt.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40008245","since":"2000-04-21","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"§ 63","id":"NOR40008246","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
 § 63. (1) Die Bestellung von Bankprüfern mit Ausnahme von solchen, die Prüfungsorgane gesetzlich zuständiger Prüfungseinrichtungen sind, hat vor Beginn des zu prüfenden Geschäftsjahres zu erfolgen und ist dem Bundesminister für Finanzen unverzüglich schriftlich anzuzeigen. Dieser kann gegen die Bestellung eines Bankprüfers Widerspruch im Sinne des § 270 Abs. 3 HGB erheben; soweit diese anzeigepflichtig war, hat der Widerspruch innerhalb eines Monats zu erfolgen. Über den Widerspruch hat das Gericht unter Berücksichtigung der Ausschließungsgründe zu entscheiden.
 (2) Die Bestimmungen der §§ 268 bis 270 HGB über die Prüfung des Jahresabschlusses (Konzernabschluß) sind für Kreditinstitute mit der Maßgabe anzuwenden, daß an die Stelle des Abschlußprüfers der Bankprüfer tritt. An den Beratungen der nach Gesetz und Satzung bestehenden Aufsichtsorgane über den Jahresabschluß haben die Bankprüfer als sachverständige Auskunftspersonen teilzunehmen.
@@ -2090,7 +2135,7 @@ verlangen.
 (3) Der Bundesminister für Finanzen hat im Falle der Mitwirkung der Bundesrechenzentrum GmbH gemäß Abs. 2 durch Verordnung festzustellen, welche Bereiche davon erfaßt werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12057715","since":"1999-05-01","amended_by":"BGBl. I Nr. 63/1999"} -->
+<!-- {"label":"§ 73","id":"NOR40008249","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
 **Anzeigen**
 § 73. (1) Die Kreditinstitute haben dem Bundesminister für Finanzen unverzüglich schriftlich anzuzeigen:
@@ -2119,8 +2164,8 @@ verlangen.
 - 2. bei Kreditinstituten, die § 22b Abs. 2 nicht anwenden,
   - a) die Kriterien für die Festlegung der qualifizierten Aktiva;
 der Bundesminister für Finanzen hat den Rat und die Europäische Kommission regelmäßig über die Methoden zur Bewertung der qualifizierten Aktiva, insbesondere über die Methoden der Bewertung der Liquidität der Emission und der Bonität des Emittenten, zu unterrichten;
-  - b) die Verfahren zur Ermittlung des Marktpreises gemäß § 22a Abs. 2;
-  - c) das Modell der Bewertung von Optionen, insbesondere die Ermittlung des Delta-Faktors gemäß § 22e Abs. 2 und der sonstigen, mit Optionen verbundenen Risiken gemäß § 22e Abs. 3.
+  - b) die Verfahren zur Ermittlung des Marktpreises gemäß § 22a Z 2;
+  - c) das Modell der Bewertung von Optionen, insbesondere die Festlegung der Volatilitäten, der sonstigen Parameter für die Ermittlung des Delta-Faktors gemäß § 22e Abs. 3 und der sonstigen mit Optionen verbundenen Risiken gemäß § 22e Abs. 4.
 (5) Die Kreditinstitute haben dem Bundesminister für Finanzen und der BWA unverzüglich schriftlich jeden Fall, in dem eine Gegenpartei bei Pensionsgeschäften, umgekehrten Pensionsgeschäften, Wertpapierverleih- oder Wertpapierleihgeschäften des Wertpapier-Handelsbuches ihren Verpflichtungen nicht nachgekommen ist, anzuzeigen; die BWA hat diese Anzeigen automationsunterstützt zu verarbeiten, wobei zumindest die Merkmale meldendes Kreditinstitut, Art des Geschäfts, Gegenpartei, Meldedatum und Meldegrund zu erfassen sind; die BWA kann auf Anfrage der Europäischen Kommission in anonymisierter Form hierüber Bericht erstatten.
 
 ## § 74
@@ -2442,9 +2487,9 @@ die Einlagen bis zu einem Höchstbetrag von 20 000 Euro oder Gegenwert in fremde
 (11) Die Werbung mit der Zugehörigkeit zu einem Einlagensicherungs- oder Anlegerentschädigungssystem ist nur insoweit zulässig, als sich diese auf die Nennung des Sicherungssystems beschränkt, dem das betreffende Kreditinstitut oder die Wertpapierfirma als Mitglied angehört.
 
 ## § 93a
-<!-- {"label":"§ 93a","id":"NOR12057720","since":"1999-05-01","amended_by":"BGBl. I Nr. 63/1999"} -->
+<!-- {"label":"§ 93a","id":"NOR40008265","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
-§ 93a. (1) Die Sicherungseinrichtungen haben ihre Mitgliedsinstitute zu verpflichten, für den Fall einer Auszahlung gesicherter Einlagen oder von Entschädigungen für gesicherte Wertpapierdienstleistungen unverzüglich anteilsmäßige Beiträge zu leisten. Die Sicherungseinrichtungen haben jene organisatorischen Vorkehrungen zu treffen, die die unverzügliche Bemessung und Auszahlung der gesicherten Forderungen ermöglichen. Sofern nicht Abs. 4 anzuwenden ist, gilt die Beitragspflicht zunächst, unbeschadet des Abs. 2, nur für die Mitgliedsinstitute der Sicherungseinrichtung des betroffenen Fachverbandes. Die Beiträge der Mitgliedsinstitute sind im Fall einer Auszahlung gesicherter Einlagen nach dem Anteil der gesicherten Einlagen (§ 93 Abs. 2 bis 5) an der Summe der gesamten gesicherten Einlagen (nach Maßgabe der entsprechenden Bestimmungen gemäß § 93 Abs. 2 bis 5) zum vorhergehenden Bilanzstichtag zu bemessen. Im Fall einer Auszahlung einer Entschädigung für gesicherte Wertpapierdienstleistungen erfolgt die Bemessung nach § 93 b. Die Mitgliedsinstitute sind jedoch im Geschäftsjahr insgesamt höchstens zu Beitragsleistungen im Ausmaß eines Drittels der Haftrücklage zum letzten Bilanzstichtag verpflichtet; dies gilt sinngemäß für freiwillig ergänzend angeschlossene Kreditinstitute und Wertpapierfirmen gemäß § 93 Abs. 7 und 7a. Im selben Ausmaß haften die Mitgliedsinstitute auch für gegen die Sicherungseinrichtung gerichtlich festgestellte Schadenersatzansprüche; dies gilt sinngemäß für freiwillig ergänzend angeschlossene Kreditinstitute und Wertpapierfirmen gemäß § 93 Abs. 7 und 7a.
+§ 93a. (1) Die Sicherungseinrichtungen haben ihre Mitgliedsinstitute zu verpflichten, für den Fall einer Auszahlung gesicherter Einlagen oder von Entschädigungen für gesicherte Wertpapierdienstleistungen unverzüglich anteilsmäßige Beiträge zu leisten. Die Sicherungseinrichtungen haben jene organisatorischen Vorkehrungen zu treffen, die die unverzügliche Bemessung und Auszahlung der gesicherten Forderungen ermöglichen. Sofern nicht Abs. 4 anzuwenden ist, gilt die Beitragspflicht zunächst, unbeschadet des Abs. 2, nur für die Mitgliedsinstitute der Sicherungseinrichtung des betroffenen Fachverbandes. Die Beiträge der Mitgliedsinstitute sind im Fall einer Auszahlung gesicherter Einlagen nach dem Anteil der gesicherten Einlagen (§ 93 Abs. 2 bis 5) an der Summe der gesamten gesicherten Einlagen (nach Maßgabe der entsprechenden Bestimmungen gemäß § 93 Abs. 2 bis 5) zum vorhergehenden Bilanzstichtag zu bemessen. Im Fall einer Auszahlung einer Entschädigung für gesicherte Wertpapierdienstleistungen erfolgt die Bemessung nach § 93 b. Die Mitgliedsinstitute sind jedoch im Geschäftsjahr insgesamt höchstens zu Beitragsleistungen im Ausmaß von 0,83 vH der Bemessungsgrundlage gemäß § 22 Abs. 2, gegebenenfalls zuzüglich der nach § 22 gewichteten Posten des Wertpapier-Handelsbuchs, zum letzten Bilanzstichtag verpflichtet, wobei sich bei mehrfacher Inanspruchnahme innerhalb eines Zeitraumes von fünf Geschäftsjahren die Bemessungsgrundlage gemäß § 22 Abs. 2 um die bereits in Anspruch genommenen Beträge multipliziert mit dem Faktor 40 reduziert; dies gilt sinngemäß für freiwillig ergänzend angeschlossene Kreditinstitute und Wertpapierfirmen gemäß § 93 Abs. 7 und 7a. Im selben Ausmaß haften die Mitgliedsinstitute auch für gegen die Sicherungseinrichtung gerichtlich festgestellte Schadenersatzansprüche; dies gilt sinngemäß für freiwillig ergänzend angeschlossene Kreditinstitute und Wertpapierfirmen gemäß § 93 Abs. 7 und 7a.
 (2) Kann die betroffene Sicherungseinrichtung die Auszahlung gesicherter Einlagen oder Forderungen nicht voll leisten, so sind die Sicherungseinrichtungen der übrigen Fachverbände verpflichtet, zur Deckung des Fehlbetrages unverzüglich anteilsmäßige Beiträge zu leisten. Bei der Bemessung der Anteile sind Abs. 1 und § 93b sinngemäß anzuwenden. Diesen Sicherungseinrichtungen stehen Rückgriffsansprüche in der Höhe der geleisteten Beiträge und der nachgewiesenen Kosten gegen die betroffene Sicherungseinrichtung zu.
 (3) Können die Sicherungseinrichtungen insgesamt die Auszahlung gesicherter Einlagen (Forderungen) nicht voll leisten, so hat die erstbetroffene Sicherungseinrichtung zur Erfüllung der restlichen Auszahlungsverpflichtungen Schuldverschreibungen auszugeben, für die der Bundesminister für Finanzen nach Maßgabe besonderer gesetzlicher Ermächtigung die Bundeshaftung übernehmen kann.
 (4) Im Fall der Auszahlung gesicherter Einlagen oder Forderungen
@@ -2504,13 +2549,13 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 § 96. Für die Vollstreckung eines Bescheides nach diesem Bundesgesetz tritt an die Stelle des im § 5 Abs. 3 VVG vorgesehenen Betrages von 10 000 S der Betrag von 300 000 S. Die Vollstreckung solcher Bescheide durch Geldstrafen als Zwangsstrafe ist auch gegen Körperschaften des öffentlichen Rechts zulässig.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12056901","since":"1998-01-01","amended_by":"BGBl. I Nr. 11/1998"} -->
+<!-- {"label":"§ 97","id":"NOR40008266","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
 § 97. (1) Der Bundesminister für Finanzen hat den Kreditinstituten für folgende Beträge Zinsen vorzuschreiben:
 - 1. 2 vH der Unterschreitung der erforderlichen Eigenmittel gemäß § 22 Abs. 1 in Verbindung mit § 103, gerechnet pro Jahr für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes;
 - 2. 5 vH über der jeweiligen Bankrate der Unterschreitung der flüssigen Mittel ersten Grades gemäß § 25 Abs. 7, gerechnet pro Jahr, für 30 Tage; von dem Fehlbetrag auf das erforderliche Ausmaß an flüssigen Mitteln ersten Grades sind die Beträge, mit denen das Kreditinstitut sein Mindestreserve-Soll (§ 43 Abs. 7 des Nationalbankgesetzes) unterschreitet, abzusetzen;
 - 3. 2 vH der Unterschreitung der flüssigen Mittel zweiten Grades gemäß § 25 Abs. 12, gerechnet pro Jahr, für 30 Tage;
-- 4. 1 vH der Überschreitung der offenen Devisenpositionen gemäß § 26 Abs. 5, gerechnet pro Jahr, für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes;
+- 4. (Anm.: aufgehoben durch BGBl. I Nr. 33/2000);
 - 5. 0,5 vH der Überschreitung der offenen Fristigkeitspositionen gemäß § 26a Abs. 2 und 3, gerechnet pro Jahr, für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes;
 - 6. 2 vH der Überschreitung der Großveranlagungsgrenzen gemäß § 27 Abs. 7 in Verbindung mit § 103, gerechnet pro Jahr, für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes.
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
@@ -2626,7 +2671,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (8) Der Bankprüfer hat die ordnungsmäßige Abwicklung der Einziehung, insbesondere die korrekte Ermittlung der Zuzahlung gemäß Abs. 3 und des Abfindungsbetrages gemäß Abs. 4 sowie die Erfüllung des Abs. 7 zu bestätigen.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR12057725","since":"1999-05-01","amended_by":"BGBl. I Nr. 63/1999"} -->
+<!-- {"label":"§ 103","id":"NOR40008268","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
 **XXIV. Übergangs- und Schlußbestimmungen**
 **Übergangsbestimmungen**
@@ -2675,21 +2720,22 @@ In den Fällen der sublit. aa und bb gilt als Marktwert der Preis, zu dem die Im
 Bei Solidarbürgschaften für Emissionen von Kreditinstituten, die vor dem 1. Jänner 1993 begeben worden sind, gilt der institutsinterne Anteil als außerbilanzmäßiges Geschäft mit hohem Kreditrisiko, darüber hinausgehende Solidarbürgschaften sind ein niedriges Kreditrisiko.
 - 11a. (zu § 22b Abs. 4)
 Kreditinstitute, die am 31. Dezember 1997 eine der Grenzen gemäß § 22b Abs. 2 Z 3 oder 4 überschreiten, haben ab dem 1. Jänner 1998 das Eigenmittelerfordernis für das Wertpapier-Handelsbuch gemäß § 22b Abs. 1 zu berechnen und diesen Umstand unverzüglich dem Bundesminister für Finanzen und der Oesterreichischen Nationalbank anzuzeigen.
-- 11b. (zu § 22e Abs. 7)
-Kreditinstitute, die vor dem 1. Jänner 1998 die Bewilligung des Bundesministers für Finanzen gemäß § 22e Abs. 7 zur Anwendung des Sensitivitätsansatzes beantragen, können mit Zustimmung des Bundesministers für Finanzen diesen auch ohne Vorliegen der Bewilligung bis längstens 31. Dezember 1999 anwenden; die Zustimmung ist zu erteilen, wenn alle folgenden Voraussetzungen erfüllt sind:
-  - a) Der Sensitivitätsansatz gelangt im Kreditinstitut zum Zeitpunkt der Antragstellung zum Einsatz;
-  - b) das Kreditinstitut bescheinigt, daß der Sensitivitätsansatz im Sinne der Anforderungen des § 22e Abs. 6 und 7 erstellt wurde;
-  - c) das Kreditinstitut verfügt über ein Gutachten eines unabhängigen Sachverständigen, das über die Erfüllung der Anforderungen gemäß § 22e Abs. 6 und 7 befindet;
-  - d) ein positives Kurzgutachten der Oesterreichischen Nationalbank liegt vor; diese hat stichprobenweise die in § 22e Abs. 6 und 7 genannten Anforderungen zu prüfen und auf Grund der Prüfungsergebnisse eine Aussage über die Wahrscheinlichkeit der Tauglichkeit des Sensitivitätsansatzes abzugeben; die Oesterreichische Nationalbank hat auch zu prüfen, ob Zweifel an der Unabhängigkeit des vom Kreditinstitut bestellten Sachverständigen bestehen.
-Die Zustimmung des Bundesministers für Finanzen erlischt, wenn über den Antrag auf Erteilung der Bewilligung gemäß § 22e Abs. 7 mit rechtskräftigem Bescheid abgesprochen wurde.
+(Anm.: Z 11b aufgehoben durch BGBl. I Nr. 33/2000)
 - 11c. (zu § 22g)
 Für vor dem 1. Jänner 1998 begebene Pfandbriefe, Kommunalschuldverschreibungen und fundierte Bankschuldverschreibungen, die nach den Bestimmungen des Pfandbriefgesetzes 1927, dRGBl. I S 492, des Hypothekenbankgesetzes in der Fassung dRGBl. I S 1574/1938 sowie des Gesetzes vom 27. Dezember 1905 betreffend fundierte Bankschuldverschreibungen, RGBl. Nr. 213, emittiert wurden, gelten für das spezifische Positionsrisiko laufzeitabhängig folgende Sätze:
 | 0 bis 6 Monate | über 6 bis 24 Monate | über 24 Monate |
 | 0,125 vH | 0,5 vH | 0,8 vH |
+- 11d. (zu § 22p Abs. 8 und 12)
+Die Kreditinstitute können bis zum 31. Dezember 2006 anstelle der in § 22p Abs. 8 und 12 genannten Sätze die Mindestsätze für den “spread”-Satz, den “carry”-Satz und den “outright”-Satz der nachstehenden Tabelle verwenden, sofern sie
+  - a) Warentermingeschäfte in erheblichem Umfang tätigen,
+  - b) ein diversifiziertes Portfolio von Warenpositionen halten und
+  - c) noch nicht in der Lage sind, interne Modelle für die Berechnung der Eigenkapitalunterlegung des Warenpositionsrisikos gemäß § 26b einzusetzen.
+| Edelmetalle (ausgenommen Gold) | Andere Metalle | Agrarerzeugnisse (Weichwaren) | Sonstige Erzeugnisse, einschließlich Energieprodukte |
+| Spread-Satz (in %) | 1,0 | 1,2 | 1,5 | 1,5 |
+| Carry-Satz (in %) | 0,3 | 0,5 | 0,6 | 0,6 |
+| Outright-Satz (in %) | 8 | 10 | 12 | 15 |
 - 12. (zu § 23 Abs. 6)
-  - a) Sammelwertberichtigungen im Sinne des § 10 Abs. 2 Rekonstruktionsgesetz 1955, BGBl. Nr. 183, in der Fassung BGBl. Nr. 325/1986 sind auf die Haftrücklage zu übertragen.
-  - b) Erreicht die Haftrücklage oder eine gemäß § 10 Abs. 2 Rekonstruktionsgesetz bestehende Sammelwertberichtigung zum letzten Bilanzstichtag vor dem 1. Jänner 1994 die gemäß § 23 Abs. 6 erforderliche Höhe nicht, so ist sie ausgehend vom Hundertsatz zu diesem Stichtag in drei gleichen prozentuellen Jahresschritten, beginnend mit dem ersten Bilanzstichtag nach dem 1. Jänner 1994, an das Erfordernis gemäß § 23 Abs. 6 anzupassen. Für Bausparkassen gilt der erste Satz mit der Maßgabe, daß die Anpassung in fünf gleichen prozentuellen Jahresschritten bis zum 1. Jänner 1999 zu erfolgen hat.
-  - c) Die Rücklagen gemäß § 7 Hypothekenbankgesetz und § 13 Rekonstruktionsgesetz, eine zum letzten Bilanzstichtag vor dem 1. Jänner 1994 das Erfordernis gemäß § 23 Abs. 6 übersteigende Haftrücklage sowie die Sonderhaftrücklage gemäß Artikel III Abs. 2 Z 2 des Bundesgesetzes BGBl. Nr. 325/1986 sind auf eine gebundene Rücklage im Sinne des § 130 AktG zu übertragen. Der Teil der gebundenen Rücklage, der einer übertragenen Sonderhaftrücklage entspricht, ist für steuerliche Zwecke als Sonderhaftrücklage weiterzuführen. Abschnitt V Art. II Z 2 des Bundesgesetzes BGBl. Nr. 325/1986 ist darauf weiter anzuwenden.
+Die in Jahresabschlüssen bis zum 31. Dezember 2000 gebildete Haftrücklage gemäß § 23 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/1999 ist in den Büchern als solche fortzuführen, wobei die Regelungen über die bestimmungsgemäße Verwendung gemäß § 23 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/1999 weiter anzuwenden sind. Der in § 23 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2000 genannte Hundertsatz ist auf den seit dem 1. Jänner 2001 entstandenen Zuwachs der Bemessungsgrundlage anzuwenden.
 - 13. (zu § 23 Abs. 8 Z 4)
 § 23 Abs. 8 Z 4 ist für nachrangiges Kapital anzuwenden, das nach dem 31. Dezember 1993 begeben wird.
 - 14. (zu § 23 Abs. 13 Z 1)
@@ -2708,6 +2754,8 @@ Der aktivseitige Unterschiedsbetrag aus der Zusammenfassung von Eigenkapital und
 Bis zum 31. Dezember 1996 sind Ursprungslaufzeiten maßgeblich.
 - 18. (zu § 26 Abs. 1)
 Bei der Zugrundelegung der Wechselkurse gemäß § 26 Abs. 1 Z 2 ist ab dem Zeitpunkt, in dem der Schilling durch den Euro ersetzt wird, für den Zeitraum von drei bzw. fünf Jahren auf die Schwankungen gegenüber der jeweiligen österreichischen Währung abzustellen. Dabei gilt für die Umrechnung von Schilling auf Euro der vom Rat gemäß Art. 109l Absatz 4 Satz 1 des EG-Vertrages unwiderruflich festgelegte Umrechnungskurs.
+- 18a. (zu § 26 Abs. 1)
+Bis zum 31. Dezember 2004 können Kreditinstitute (Kreditinstitutsgruppen) ihr Eigenmittelerfordernis berechnen, indem sie den Betrag, um den die Währungsgesamtposition 2 vH ihrer anrechenbaren Eigenmittel übersteigt, mit 8 vH multiplizieren (Freibetrag).
 - 19. (zu § 26 Abs. 5 und § 26a)
 Für Kreditinstitute gemäß Z 21 lit. a erhöht sich die Bemessungsgrundlage bis zum 31. Dezember 1998 um die Dotationseinlagen, soweit diese nach Z 21 lit. a anrechenbar sind.
 - 20. (zu § 26a Abs. 6)
@@ -2784,7 +2832,7 @@ Kreditinstitute aus Mitgliedstaaten (§ 9 Abs. 1), die in Österreich sicherungs
 - 32a. (zu § 93 Abs. 8 und 8a)
 Bei zum Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 63/1999 bereits bestehenden Geschäftsverbindungen ist den Einlegern und Anlegern im Rahmen der dem Inkrafttreten nächstfolgenden Kontomitteilung über den Jahresabschluß ein Hinweis auf die Möglichkeit der Übermittlung oder Aushändigung von Informationen über das Sicherungssystem zu übermitteln. Erfolgt die Kommunikation mit dem Einleger oder Anleger nur durch eigenständiges Abfragen der Kontodaten, so ist nach Maßgabe der technischen Möglichkeiten auf die Möglichkeit der Übermittlung oder Aushändigung von Informationen über das Sicherungssystem hinzuweisen.
 - 33. (zu § 94 Abs. 3)
-Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Unternehmen, die in ihrer Firma die Bezeichnung „Finanz-Holding“ oder eine Bezeichnung, in der dieses Wort enthalten ist, verwenden, haben ihre Firma bis zum 1. Jänner 1998 zu ändern.
+Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Unternehmen, die in ihrer Firma die Bezeichnung „Finanz-Holding” oder eine Bezeichnung, in der dieses Wort enthalten ist, verwenden, haben ihre Firma bis zum 1. Jänner 1998 zu ändern.
 
 ## § 103a
 <!-- {"label":"§ 103a","id":"NOR12057726","since":"1999-01-01","amended_by":"BGBl. I Nr. 63/1999"} -->
@@ -2919,7 +2967,7 @@ KLASSIFIZIERUNG DER AUSSERBILANZMÄSSIGEN GESCHÄFTE
   - c) alle sonstigen, nicht angeführten Geschäfte.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12055655","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
+<!-- {"label":"Anl. 2","id":"NOR40008271","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
 
 Anlage 2
 ---------------
@@ -2927,13 +2975,13 @@ zu Art. I, § 22
 BESONDERE AUSSERBILANZMÄSSIGE FINANZGESCHÄFTE
 - 1. Zinssatzverträge
   - a) Zinsswaps (mit einer einzigen Währung);
-  - b) Floating/floating Zinsswaps („Basis Swaps'');
+  - b) Floating/floating Zinsswaps („Basis Swaps”);
   - c) Zinstermingeschäfte (forward rate agreements), einschließlich Käufe von Termineinlagen auf Termin;
   - d) Zinsterminkontrakte und zinsbezogene Index-Kontrakte;
-  - e) gekaufte Zinssatzoptionen;
+  - e) gekaufte Optionen auf zinsbezogene Instrumente;
   - f) andere vergleichbare Verträge.
 - 2. Wechselkurs- und Goldverträge
-  - a) Währungs- und Zinsswaps mit mehreren Währungen („Cross Currency Zinsswaps'');
+  - a) Währungs- und Zinsswaps mit mehreren Währungen („Cross Currency Zinsswaps”);
   - b) Devisentermingeschäfte;
   - c) Währungsterminkontrakte und währungsbezogene Index-Kontrakte;
   - d) gekaufte Währungsoptionen;
