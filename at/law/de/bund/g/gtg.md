@@ -58,7 +58,7 @@ die Umwelt (insbesondere die Ökosysteme) vor schädlichen Auswirkungen durch ge
 - 5. Bei Genanalysen und Gentherapien am Menschen ist auf die Wahrung der Menschenwürde Bedacht zu nehmen; der Verantwortung des Menschen für Tier, Pflanze und Ökosystem ist Rechnung zu tragen (ethisches Prinzip).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12137647","since":"1995-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR12142352","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
 
 **Begriffsbestimmungen**
 § 4. Im Sinne dieses Bundesgesetzes bedeuten:
@@ -103,7 +103,8 @@ und Arbeiten mit gentechnisch veränderten Pflanzen und Tieren;
   - c) nicht für wissenschaftliche Zwecke einschließlich klinischer Prüfungen bestimmt sind;
 - 22. Keimbahn: die Gesamtheit der Zellenfolge, aus der Keimzellen hervorgehen, und die Keimzellen selbst;
 - 23. Genanalyse: die molekulargenetische Untersuchung an Chromosomen, Genen und DNS-Abschnitten eines Menschen zur Feststellung von Mutationen;
-- 24. Somatische Gentherapie am Menschen: Anwendung des somatischen Gentransfers, dh. der Übertragung isolierter Gene oder Genabschnitte auf somatische Zellen im Menschen. Ein mit einer somatischen Gentherapie behandelter Mensch gilt nicht als GVO.
+- 24. Somatische Gentherapie am Menschen: Anwendung des somatischen Gentransfers dh., der gezielten Einbringung isolierter exprimierbarer Nukleinsäuren in somatische Zellen im Menschen, oder die Anwendung derart außerhalb des menschlichen Organismus veränderter Zellen am Menschen. Ein mit einer somatischen Gentherapie behandelter Mensch gilt nicht als GVO.
+Bei allen personenbezogenen Formulierungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12137648","since":"1995-01-01"} -->
@@ -477,6 +478,19 @@ Methoden und Verfahren zur Vermeidung oder Minimierung der Vermehrung des GVO au
 - b) das Bundesministerium für Umwelt, Jugend und Familie zum Anhörungsverfahren (§ 43) zu laden und
 - c) dem Bundesministerium für Umwelt, Jugend und Familie ihre Entscheidungen (§§ 40 und 48) und die Meldungen und Mitteilungen des Betreibers (§§ 45 Abs. 3, 46, 47 und 49 Abs. 2) unverzüglich zur Kenntnis zu bringen.
 
+## § 39a
+<!-- {"label":"§ 39a","id":"NOR12142354","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+
+**Parteistellung**
+§ 39a. (1) Parteistellung im behördlichen Verfahren zur Genehmigung einer Freisetzung, ausgenommen bei Freisetzung von Tieren sowie von Mikroorganismen in Zusammenhang mit medizinischen Anwendungen, haben
+- 1. der Antragsteller,
+- 2. die Gemeinde, in deren örtlichem Zuständigkeitsbereich die Freisetzung erfolgen soll, wenn sie gemäß § 43 Abs. 1 und 2 begründete Einwendungen im Sinne des nachfolgenden Abs. 2 schriftlich der Behörde übermittelt und bei der Anhörung näher erläutert hat,
+- 3. sofern das Grundstück, auf dem die Freisetzung erfolgen soll, an einer Gemeindegrenze liegt, die an dieses Grundstück angrenzenden Gemeinden, wenn sie gemäß § 43 Abs. 1 und 2 begründete Einwendungen im Sinn des nachfolgenden Abs. 2 schriftlich der Behörde übermittelt und bei der Anhörung näher erläutert haben,
+- 4. der Eigentümer des Grundstücks, auf dem die Freisetzung erfolgen soll, wenn er gemäß § 43 Abs. 1 und 2 begründete Einwendungen schriftlich der Behörde übermittelt und bei der Anhörung näher erläutert und zugleich mit seinen schriftlichen Einwendungen das Vorliegen der Voraussetzungen für seine Parteistellung nachgewiesen hat,
+- 5. die Nachbarn, wenn sie gemäß § 43 Abs. 1 und 2 begründete Einwendungen im Sinne des nachfolgenden Abs. 2 schriftlich der Behörde übermittelt und bei der Anhörung näher erläutert und zugleich mit ihren schriftlichen Einwendungen das Vorliegen der Voraussetzungen für ihre Parteistellung nachgewiesen haben. Nachbarn sind die Eigentümer der Grundstücke, die mit dem Grundstück, auf dem die Freisetzung erfolgen soll, eine gemeinsame Grenze haben, sowie Personen, die zum Zeitpunkt der Antragstellung und während des Verfahrens diese Grundstücke gepachtet haben, und Personen, die sich zum Zeitpunkt der Antragstellung und während des Verfahrens rechtmäßig und nicht nur vorübergehend auf einem dieser Grundstücke aufhalten, sowie
+- 6. das Bundesland, in dessen Zuständigkeitsbereich die Freisetzung erfolgen soll, wenn es gemäß § 43 Abs. 1 und 2 begründete Einwendungen im Sinne des nachfolgenden Abs. 2 schriftlich der Behörde übermittelt und bei der Anhörung näher erläutert hat.
+(2) Die Gemeinden gemäß Abs. 1 Z 2 und 3 sind auf Grund der ihnen zukommenden Parteistellung, jede von diesen im Rahmen der jeweils von ihr gemäß § 43 Abs. 1 und 2 erhobenen Einwendungen, berechtigt, die Einhaltung von Rechtsvorschriften, die der Sicherheit (§ 1 Z 1) innerhalb ihres jeweiligen örtlichen Zuständigkeitsbereichs dienen, im behördlichen Verfahren zur Genehmigung der Freisetzung geltend zu machen. Das Bundesland gemäß Abs. 1 Z 6 ist auf Grund der ihm zukommenden Parteistellung im Rahmen der von ihm gemäß § 43 Abs. 1 und 2 erhobenen Einwendungen berechtigt, die Einhaltung von Rechtsvorschriften, die der Sicherheit (§ 1 Z 1) innerhalb seines jeweiligen Zuständigkeitsbereichs dienen, im behördlichen Verfahren zur Genehmigung der Freisetzung geltend zu machen. Der Eigentümer des Grundstückes gemäß Abs. 1 Z 4 und dessen Nachbarn gemäß Abs. 1 Z 5, jeder von ihnen im Rahmen der jeweils von ihm gemäß § 43 Abs. 1 und 2 erhobenen Einwendungen, sind berechtigt, die Einhaltung der Rechtsvorschriften, die der Sicherheit seiner eigenen Gesundheit und der seiner Nachkommenschaft dienen, als subjektives öffentliches Recht im behördlichen Verfahren geltend zu machen, Rechtsmittel zu ergreifen und beim Verwaltungsgerichtshof sowie beim Verfassungsgerichtshof Beschwerde einzubringen.
+
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12137683","since":"1995-01-01"} -->
 
@@ -487,10 +501,11 @@ Methoden und Verfahren zur Vermeidung oder Minimierung der Vermehrung des GVO au
 (2) Die Behörde hat, soweit dies im Interesse der Sicherheit (§ 1 Z 1) erforderlich ist, den Zeitraum, innerhalb dessen eine Freisetzung durchgeführt werden darf, zu befristen oder für die Durchführung und erforderlichenfalls auch für die Überwachung nach der Durchführung bestimmte geeignete Bedingungen und Auflagen vorzuschreiben.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12137684","since":"1995-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR12142356","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
 
 **Hemmung des Fristenlaufes**
-§ 41. Die Mitteilung des Ergebnisses des Ermittlungsverfahrens an den Antragsteller und der Auftrag zur Verbesserung des Antrages oder der dazugehörigen Unterlagen hemmen die Frist gemäß § 40 Abs. 1 bis zum Einlangen einer Stellungnahme des Antragstellers oder der Verbesserung.
+§ 41. (1) Die Mitteilung des Ergebnisses des Ermittlungsverfahrens an den Antragsteller und der Auftrag zur Verbesserung des Antrages oder der dazugehörigen Unterlagen hemmen die Frist gemäß § 40 Abs. 1 bis zum Einlangen einer Stellungnahme des Antragstellers oder der Verbesserung.
+(2) Die Mitteilung des Ergebnisses des Ermittlungsverfahrens an eine Partei gemäß § 39a Abs. 1 Z 2 bis 6 hemmt die Frist gemäß § 40 Abs. 1 nicht.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12137685","since":"1995-01-01"} -->
@@ -499,11 +514,17 @@ Methoden und Verfahren zur Vermeidung oder Minimierung der Vermehrung des GVO au
 § 42. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat, wenn mit der Freisetzung bestimmter GVO genügend Erfahrungen gesammelt worden sind, unter Bedachtnahme auf Art. 6 Abs. 5 der im Anhang XX zum Abkommen über den Europäischen Wirtschaftsraum enthaltenen Richtlinie 90/220/EWG und nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, dem Bundesminister für Umwelt, Jugend und Familie, dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Wissenschaft und Forschung die näheren Bestimmungen für die Durchführung vereinfachter behördlicher Verfahren für die Freisetzung von solchen GVO festzulegen, die im Hinblick auf ihre Sicherheit vergleichbar sind.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12137686","since":"1995-01-01"} -->
+<!-- {"label":"§ 43","id":"NOR12142357","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
 
 **Anhörung**
-§ 43. (1) Die Behörde hat im Amtsblatt zur Wiener Zeitung und in zwei örtlichen Tageszeitungen auf Kosten des Betreibers kundzumachen, daß ein Antrag auf Freisetzung eines GVO gestellt wurde, diesbezügliche Unterlagen bei der Behörde während eines Zeitraumes von drei Wochen zur öffentlichen Einsichtnahme aufliegen und daß es jedermann freisteht, der Behörde innerhalb der Auflegungsfrist begründete Einwendungen schriftlich zu übermitteln.
-(2) Die Behörde hat im Rahmen des Ermittlungsverfahrens eine Anhörung anzuberaumen; diese Anhörung hat innerhalb von drei Wochen ab Ende der Auflegungsfrist stattzufinden. Die Behörde hat dazu jeden, der fristgerecht begründete Einwendungen schriftlich übermittelt hat, sowie die Mitglieder des zuständigen wissenschaftlichen Ausschusses und den Betreiber zu laden. Die Anhörung dient der Erörterung der fristgerecht übermittelten Einwendungen; den Einwendern ist Gelegenheit zur näheren Erläuterung ihrer Einwendungen zu geben.
+§ 43. (1) Die Behörde hat im Amtsblatt zur Wiener Zeitung, in zwei örtlichen Tageszeitungen und an den Anschlagstafeln der Gemeinden gemäß § 39a Abs. 1 Z 2 und 3 auf Kosten des Betreibers kundzumachen, daß ein Antrag auf Freisetzung eines GVO gestellt wurde, diesbezügliche Unterlagen bei der Behörde (§ 100), allen Ämtern der Landesregierungen und den Gemeinden, in deren örtlichen Zuständigkeitsbereich eine Freisetzung von GVO erfolgen soll, während eines Zeitraumes von drei Wochen zur öffentlichen Einsichtnahme aufliegen und daß es jedermann freisteht, der Behörde innerhalb der Auflegungsfrist begründete Einwendungen schriftlich zu übermitteln. In der Kundmachung sind Personen, die gemäß § 39a Abs. 1 Z 4 und 5 Parteistellung im weiteren behördlichen Verfahren zur Genehmigung der Freisetzung erlangen können, darauf hinzuweisen, daß sie die Parteistellung durch die Erhebung begründeter schriftlicher Einwendungen unter gleichzeitigem Nachweis der Voraussetzungen für ihre Parteistellung und nachfolgender Erläuterung ihrer Einwendungen bei der Anhörung erlangen können.
+(2) Die Behörde hat im Rahmen des Ermittlungsverfahrens eine Anhörung anzuberaumen; diese Anhörung hat innerhalb von drei Wochen ab Ende der Auflegungsfrist stattzufinden. Die Anhörung dient der Erörterung der fristgerecht übermittelten Einwendungen; den Einwendern ist Gelegenheit zur näheren Erläuterung ihrer Einwendungen zu geben. Die Behörde hat zu dieser Anhörung jeden, der fristgerecht begründete Einwendungen schriftlich übermittelt hat, zu laden. Diese Ladung kann in der Kundmachung gemäß Abs. 1 vorgenommen werden. Die Behörde hat überdies gesondert zu laden:
+- a) den Antragsteller gemäß § 39a Abs. 1 Z 1,
+- b) die Gemeinden gemäß § 39a Abs. 1 Z 2 und 3, wenn sie Einwendungen gemäß Abs. 1 erhoben haben,
+- c) den Eigentümer des Grundstücks gemäß § 39a Abs. 1 Z 4,
+- d) die Nachbarn gemäß § 39a Abs. 1 Z 5, wenn sie Einwendungen gemäß Abs. 1 erhoben und das Vorliegen der Voraussetzungen für ihre Parteistellung nachgewiesen haben,
+- e) das Bundesland gemäß § 39a Abs. 1 Z 6, wenn es Einwendungen gemäß Abs. 1 erhoben hat, und
+- f) die Mitglieder des zuständigen wissenschaftlichen Ausschusses.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12137687","since":"1995-01-01"} -->
@@ -646,20 +667,20 @@ festzulegen. In der Verordnung kann auch angeordnet werden, daß diese Unterlage
 - 3. die aus Gründen der Sicherheit (§ 1 Z 1) erforderlichen Maßnahmen zu ergreifen, insbesondere die betroffenen Verkehrskreise in geeigneter Weise zu informieren und erforderlichenfalls die rasche und sachgemäße Rücknahme der Erzeugnisse anzubieten.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12137701","since":"1995-01-01"} -->
+<!-- {"label":"§ 58","id":"NOR12142358","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
 
 **Behördliches Verfahren und behördliche Entscheidung**
 § 58. (1) Die Behörde hat dem Antragsteller den Eingang und das Eingangsdatum des Antrages sowie der beigefügten Unterlagen unverzüglich durch Eingangsstempel oder sonst schriftlich zu bestätigen.
 (2) Die Behörde hat vor der Entscheidung über die Genehmigung des Inverkehrbringens ein Gutachten des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission einzuholen.
 (3) Die Behörde hat, soweit dies zur Beurteilung der Genehmigungsvoraussetzungen gemäß Abs. 4 erforderlich ist, dem Antragsteller aufzuerlegen, weitere Informationen zur Verbesserung des Antrages zur Verfügung zu stellen.
-(4) Die Behörde hat ohne unnötigen Aufschub, längstens jedoch innerhalb von 90 Tagen nach Eingang des Antrages eine Kurzfassung des Antrages sowie der Beschreibung der Bedingungen, unter denen die Genehmigung des Inverkehrbringens des Erzeugnisses vorgeschlagen wird, mit einer befürwortenden Stellungnahme an die EFTA-Überwachungsbehörde und den Ständigen Ausschuß der EFTA-Staaten weiterzuleiten, wenn
+(4) Die Behörde hat ohne unnötigen Aufschub, längstens jedoch innerhalb von 90 Tagen nach Eingang des Antrages eine Kurzfassung des Antrages sowie der Beschreibung der Bedingungen, unter denen die Genehmigung des Inverkehrbringens des Erzeugnisses vorgeschlagen wird, mit einer befürwortenden Stellungnahme an die Europäische Kommission weiterzuleiten, wenn
 - 1. der Antrag vollständig ist und
   - 2. a) eine im Sinne dieses Bundesgesetzes genehmigte Freisetzung des im Erzeugnis befindlichen GVO in Österreich durch geführt wurde oder
   - b) eine der Richtlinie 90/220/EWG entsprechende Freisetzung des im Erzeugnis befindlichen GVO in einem anderen EWR-Staat durchgeführt wurde oder
   - c) der Antragsteller nachweist, daß die Voraussetzungen einer Genehmigung der Freisetzung (§ 40) des im Erzeugnis befindlichen GVO gegeben sind, und
 - 3. nach dem Stand von Wissenschaft und Technik durch das Inverkehrbringen des Erzeugnisses keine nachteiligen Folgen für die Sicherheit (§ 1 Z 1) zu erwarten sind.
 Liegt eine der in den Z 1 bis 3 genannten Voraussetzungen nicht vor, hat die Behörde das Inverkehrbringen des Erzeugnisses zu untersagen.
-(5) Die Genehmigung ist zu erteilen, wenn Innerhalb von 60 Tagen nach dem Zeitpunkt der Verteilung der in Abs. 4 genannten Kurzfassung des Antrages durch die EFTA-Überwachungsbehörde und den Ständigen Ausschuß der EFTA-Staaten kein EWR-Staat einen Einwand gemäß Art. 13 Abs. 2 der Richtlinie 90/220/EWG erhebt. Dabei sind unter Bedachtnahme auf Art. 12 Abs. 3 der Richtlinie 90/220/EWG erforderlichenfalls jene Auflagen und Bedingungen für Art und Umfang des Inverkehrbringens und für die Verwendung des Erzeugnisses vorzuschreiben, die nach dem Stand von Wissenschaft und Technik geboten sind, um nachteilige Folgen für die Sicherheit (§ 1 Z 1) auszuschließen.
+(5) Die Genehmigung ist zu erteilen, wenn Innerhalb von 60 Tagen nach dem Zeitpunkt der Verteilung der in Abs. 4 genannten Kurzfassung des Antrages durch die Europäische Kommission kein EU-Mitgliedstaat einen Einwand gemäß Art. 13 Abs. 2 der Richtlinie 90/220/EWG erhebt. Dabei sind unter Bedachtnahme auf Art. 12 Abs. 3 der Richtlinie 90/220/EWG erforderlichenfalls jene Auflagen und Bedingungen für Art und Umfang des Inverkehrbringens und für die Verwendung des Erzeugnisses vorzuschreiben, die nach dem Stand von Wissenschaft und Technik geboten sind, um nachteilige Folgen für die Sicherheit (§ 1 Z 1) auszuschließen.
 (6) Erhebt ein EWR-Staat einen Einwand gemäß Art. 13 Abs. 3 der Richtlinie 90/220/EWG, so hat die Behörde gemäß dem Ergebnis des Verfahrens gemäß Art. 21 dieser Richtlinie die Genehmigung zu erteilen, und zwar erforderlichenfalls unter Vorschreibung jener Auflagen und Bedingungen für Art und Umfang des Inverkehrbringens und für die Verwendung des Erzeugnisses, die nach dem Stand von Wissenschaft und Technik geboten sind, um nachteilige Folgen für die Sicherheit (§ 1 Z 1) auszuschließen, oder das Inverkehrbringen des Erzeugnisses zu untersagen.
 (7) Die Mitteilung des Ergebnisses des Ermittlungsverfahrens an den Antragsteller und der Auftrag zur Verbesserung des Antrages oder der Antragsunterlagen hemmen die Frist gemäß Abs. 4 bis zum Einlangen der Stellungnahme des Antragstellers oder der Verbesserung.
 (8) Die Genehmigung zum Inverkehrbringen von Pflanzenschutzmitteln (§ 2 Pflanzenschutzmittelgesetz, BGBl. Nr. 476/1990), die GVO enthalten oder aus solchen bestehen, ist bei der zur Vollziehung des Pflanzenschutzmittelgesetzes zuständigen Behörde zu beantragen; diese hat im Rahmen des Verfahrens gemäß Pflanzenschutzmittelgesetz über den Antrag in Anwendung der Abs. 1 bis 7 zu entscheiden und die §§ 60 und 61 anzuwenden. Die Zulassung gemäß § 8 Pflanzenschutzmittelgesetz ersetzt im Rahmen ihres Geltungsumfanges die nach diesem Bundesgesetz erforderliche Genehmigung des Inverkehrbringens.
@@ -671,10 +692,10 @@ Liegt eine der in den Z 1 bis 3 genannten Voraussetzungen nicht vor, hat die Beh
 § 59. Die Abgabe und die Verwendung von Erzeugnissen (§ 54 Abs. 1), deren Inverkehrbringen gemäß diesem Bundesgesetz genehmigt ist, bedarf keiner weiteren Genehmigung nach diesem Bundesgesetz.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12137703","since":"1995-01-01"} -->
+<!-- {"label":"§ 60","id":"NOR12142359","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
 
 **Widerruf**
-§ 60. (1) Hat die Behörde berechtigten Grund zur Annahme, daß ein Erzeugnis (§ 54 Abs. 1) ein Risiko für die Sicherheit (§ 1 Z 1) darstellt, so kann die Behörde das Inverkehrbringen dieses Erzeugnisses in Österreich vorübergehend einschränken oder verbieten. Die Behörde unterrichtet hievon unter Angabe von Gründen unverzüglich die EFTA-Überwachungsbehörde und den Ständigen Ausschuß der EFTA-Staaten.
+§ 60. (1) Hat die Behörde berechtigten Grund zur Annahme, daß ein Erzeugnis (§ 54 Abs. 1) ein Risiko für die Sicherheit (§ 1 Z 1) darstellt, so kann die Behörde das Inverkehrbringen dieses Erzeugnisses in Österreich vorübergehend einschränken oder verbieten. Die Behörde unterrichtet hievon unter Angabe von Gründen unverzüglich die Europäische Kommission und die anderen EU-Mitgliedstaaten.
 (2) Entsprechend der im Verfahren gemäß Art. 16 und 21 der Richtlinie 90/220/EWG ergehenden Entscheidungen der EFTA-Überwachungsbehörde und der EG-Kommission (erforderlichenfalls des Gemeinsamen EWR-Ausschusses) hat die Behörde das Inverkehrbringen von Erzeugnissen einzuschränken, zu verbieten oder wieder zuzulassen.
 
 ## § 61
@@ -855,17 +876,17 @@ Gentechnikkommission und Gentechnikbuch Einrichtung einer Gentechnikkommission
 § 80. Zur Beratung über alle sich aus der Vollziehung dieses Gesetzes ergebenden Fragen und zur Erstellung des Gentechnikbuches werden beim Bundesministerium für Gesundheit, Sport und Konsumentenschutz die Gentechnikkommission (Kommission) und ihre wissenschaftlichen Ausschüsse eingerichtet.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12137724","since":"1994-07-13"} -->
+<!-- {"label":"§ 81","id":"NOR12142370","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
 
 Zusammensetzung der Gentechnikkommission
 § 81. (1) Der Kommission haben anzugehören:
-  - 1. a) ein Vertreter des Bundeskanzleramtes - Bundesministerin für Frauenangelegenheiten,
-  - b) ein Vertreter des Bundesministeriums für Arbeit und Soziales,
-  - c) ein Vertreter des Bundesministeriums für Gesundheit, Sport und Konsumentenschutz,
-  - d) ein Vertreter des Bundesministeriums für Land- und Forstwirtschaft,
-  - e) ein Vertreter des Bundesministeriums für Umwelt, Jugend und Familie,
-  - f) ein Vertreter des Bundesministeriums für wirtschaftliche Angelegenheiten,
-  - g) ein Vertreter des Bundesministeriums für Wissenschaft und Forschung - das Vorschlagsrecht haben die entsendenden Bundesminister;
+  - 1. a) Zwei Vertreter des Bundeskanzleramtes, davon eine Expertin für Frauenangelegenheiten,
+  - b) ein Vertreter des Bundesministeriums für Arbeit, Gesundheit und Soziales,
+  - c) ein Vertreter des Bundesministeriums für Land- und Forstwirtschaft,
+  - d) ein Vertreter des Bundesministeriums für Umwelt, Jugend und Familie,
+  - e) ein Vertreter des Bundesministeriums für wirtschaftliche Angelegenheiten,
+  - f) ein Vertreter des Bundesministeriums für Wissenschaft und Verkehr,
+das Vorschlagsrecht haben die entsendenden Bundesminister;
   - 2. a) ein Vertreter der Bundesarbeitskammer,
   - b) ein Vertreter des Österreichischen Gewerkschaftsbundes,
   - c) ein Vertreter der Präsidentenkonferenz der Landwirtschaftskammern Österreichs,
@@ -903,14 +924,14 @@ Zusammensetzung der Gentechnikkommission
 - 3. die Erstellung des Berichts über die Anwendung der Gentechnik (§ 99 Abs. 5).
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12137728","since":"1994-07-13"} -->
+<!-- {"label":"§ 85","id":"NOR12142371","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
 
 **Ständige wissenschaftliche Ausschüsse**
 § 85. (1) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat als wissenschaftliche Ausschüsse der Kommission
 - 1. einen wissenschaftlichen Ausschuß für Arbeiten mit GVO im geschlossenen System,
 - 2. einen wissenschaftlichen Ausschuß für Freisetzungen und Inverkehrbringen und
 - 3. einen wissenschaftlichen Ausschuß für Genanalyse und Gentherapie am Menschen einzurichten.
-(2) Die Mitglieder der wissenschaftlichen Ausschüsse sind vom Bundesminister für Gesundheit, Sport und Konsumentenschutz auf Grund der Vorschläge gemäß §§ 86 bis 89 für die Dauer von fünf Jahren zu bestellen.
+(2) Die Mitglieder der wissenschaftlichen Ausschüsse sind vom Bundeskanzler auf Grund der Vorschläge gemäß §§ 86 bis 89 für die Dauer von fünf Jahren zu bestellen. Für jedes Mitglied ist - ebenfalls auf fünf Jahre - ein Ersatzmitglied zu bestellen; das Nominierungsrecht hiezu besteht in gleicher Weise wie für die zu vertretenden Mitglieder.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12137729","since":"1994-07-13"} -->
@@ -933,23 +954,24 @@ Zusammensetzung der Gentechnikkommission
   - e) mit Tieren: ein Experte für Zoologie zuzuziehen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR12137730","since":"1994-07-13"} -->
+<!-- {"label":"§ 87","id":"NOR12142372","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
 
-**Aufgaben und Zusammensetzung des wissenschaftlichen Ausschusses für Freisetzungen und Inverkehrbringen**
+Aufgaben und Zusammensetzung des wissenschaftlichen Ausschusses für
+Freisetzungen und Inverkehrbringen
 § 87. (1) Dem wissenschaftlichen Ausschuß für Freisetzungen und Inverkehrbringen obliegt die Begutachtung von Anträgen für Freisetzungen von GVO in die Umwelt und von Anträgen für das Inverkehrbringen von Erzeugnissen gemäß dem III. Abschnitt sowie die Vorbereitung von Abschnitten des Gentechnikbuches und die Abgabe von Stellungnahmen zu Verordnungsentwürfen gemäß diesem Bundesgesetz betreffend den III. Abschnitt.
 (2) Diesem wissenschaftlichen Ausschuß haben anzugehören:
 - 1. je ein Experte aus den Bereichen
-  - a) Molekularbiologie,
-  - b) Ökologie (nominiert vom Bundesminister für Umwelt, Jugend und Familie);
-- 2. zusätzlich zu den unter Abs. 2 Z 1 genannten Experten sind bei der Begutachtung von Anträgen betreffend Freisetzungen von
+  - a) Molekularbiologie (nominiert vom Bundeskanzler),
+  - b) Ökologie (nominiert vom Bundesminister für Umwelt, Jugend und Familie) und
+das unter § 81 Abs. 1 Z 6 lit. d genannte Mitglied der Gentechnikkommission;
+- 2. zusätzlich zu den unter Abs. 2 Z 1 genannten Experten sind bei der Begutachtung betreffend Freisetzung von
   - a) Mikroorganismen:
-ein Experte für molekulare Mikrobiologie, ein Experte für mikrobielle Ökologie, ein Experte für Pflanzen- oder Tierpathologie, ein Experte für Umwelthygiene (nominiert vom Bundesminister für Gesundheit, Sport und Konsumentenschutz),
+ein Experte für molekulare Mikrobiologie (nominiert vom Bundesminister für wirtschaftliche Angelegenheiten), ein Experte für mikrobielle Ökologie (nominiert vom Bundesminister für Umwelt, Jugend und Familie), ein Experte für Pflanzen- oder Tierpathologie (nominiert vom Bundeskanzler), ein Experte für Umwelthygiene (nominiert vom Bundesminister für Arbeit, Gesundheit und Soziales);
   - b) Pflanzen:
-ein Experte für Pflanzengenetik, ein Experte für Pflanzenzucht (nominiert vom Bundesminister für Land- und Forstwirtschaft), ein Experte für Vegetationskunde, ein Experte für Pflanzenphysiologie,
+ein Experte für Pflanzengenetik (nominiert vom Bundesminister für Wissenschaft und Verkehr), ein Experte für Pflanzenzucht (nominiert vom Bundesminister für Land- und Forstwirtschaft), ein Experte für Vegetationskunde (nominiert vom Bundesminister für Umwelt, Jugend und Familie), ein Experte für Pflanzenphysiologie (nominiert vom Bundesminister für Land- und Forstwirtschaft), ein Experte für Bodenkunde (nominiert vom Bundesminister für Land- und Forstwirtschaft), ein Experte für Pflanzenpathologie (nominiert vom Bundeskanzler), ein Experte für Insektenkunde (nominiert vom Bundesminister für Umwelt, Jugend und Familie), ein Experte für Mykologie (nominiert vom Bundesminister für Umwelt, Jugend und Familie), ein Experte für Populationsbiologie (nominiert vom Bundesminister für Umwelt, Jugend und Familie);
   - c) Tieren:
-ein Experte für Tiergenetik, ein Experte für Tierzucht (nominiert vom Bundesminister für Land- und Forstwirtschaft), ein Experte für Zoologie;
-- 3. zusätzlich zu den unter Abs. 2 Z 1 und 2 genannten Experten sind bei der Begutachtung von Anträgen betreffend das Inverkehrbringen von Erzeugnissen gemäß § 54 Abs. 1, ein Experte für Toxikologie (nominiert vom Bundesminister für Gesundheit, Sport und Konsumentenschutz), ein Experte für Qualitätssicherung und Kennzeichnung (nominiert vom Bundesminister für wirtschaftliche Angelegenheiten)
-zuzuziehen.
+ein Experte für Tiergenetik (nominiert vom Bundeskanzler),
+ein Experte für Tierzucht (nominiert vom Bundesminister für Land- und Forstwirtschaft), ein Experte für Zoologie (nominiert vom Bundesminister für Umwelt, Jugend und Familie).
 (3) Bei der Begutachtung von Anträgen betreffend Freisetzungen und bei der Vorbereitung von Abschnitten des Gentechnikbuches und der Abgabe von Stellungnahmen zu Verordnungsentwürfen gemäß dem III. Abschnitt Teil A dieses Bundesgesetzes ist ein Vertreter des Bundesministeriums für Umwelt, Jugend und Familie mit beratender Stimme beizuziehen; diesem ist Gelegenheit zu geben, die Stellungnahme des Bundesministeriums für Umwelt, Jugend und Familie (§ 37 Abs. 6) zu erläutern.
 
 ## § 88
@@ -978,11 +1000,14 @@ Genanalyse und Gentherapie am Menschen
 zuzuziehen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12137732","since":"1994-07-13"} -->
+<!-- {"label":"§ 89","id":"NOR12142373","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
 
 Nominierungsrecht für Experten der wissenschaftlichen Ausschüsse
-§ 89. (1) Das Nominierungsrecht für die Experten hat, sofern in den §§ 86 bis 88 nicht anderes bestimmt wird, die Österreichische Akademie der Wissenschaften.
-(2) Die Bundesminister üben ihre Nominierungsrechte auf Grund von Dreiervorschlägen aus, die von der Österreichischen Akademie der Wissenschaften im Einvernehmen mit dem Fonds zur Förderung der wissenschaftlichen Forschung und dem Forschungsförderungsfonds der gewerblichen Wirtschaft im Sinne der Vielfalt wissenschaftlicher Lehrmeinungen zu erstatten sind.
+§ 89. (1) Das Nominierungsrecht für die Experten hat, sofern in den §§ 86 bis 88 nicht anderes bestimmt wird, die Österreichische Akademie der Wissenschaften (ÖAW). Die Nominierung erfolgt durch die Gesamtsitzung der ÖAW auf Grund einer öffentlichen Ausschreibung.
+(2) Der Bundeskanzler und die Bundesminister üben ihre Nominierungsrechte auf Grund von Dreiervorschlägen aus. Die Erstellung dieser Dreiervorschläge erfolgt durch die Gesamtsitzung der ÖAW auf Grund einer öffentlichen Ausschreibung im Sinne der Vielfalt wissenschaftlicher Lehrmeinungen im Einvernehmen mit dem Fonds zur Förderung der wissenschaftlichen Forschung und dem Forschungsförderungsfonds der gewerblichen Wirtschaft.
+(3) Der Präsident der ÖAW hat die in den wissenschaftlichen Ausschüssen gemäß Abs. 1 und 2 zu besetzenden Positionen im „Amtsblatt zur Wiener Zeitung“ öffentlich auszuschreiben. Zusätzlich kann der Präsident der ÖAW diese Positionen nach Maßgabe der finanziellen Bedeckung der Kosten auch in anderer geeigneter Weise ausschreiben. Die Bewerbungs- und Vorschlagsfrist hat mindestens drei Wochen zu betragen.
+(4) Gleichzeitig mit der Übermittlung der Nominierungen gemäß Abs. 1 und der Dreiervorschläge gemäß Abs. 2 ist dem Bundeskanzler eine Liste aller auf Grund der öffentlichen Ausschreibung gemäß Abs. 3 eingelangten Bewerbungen und Dreiervorschläge sowie eine Begründung für deren Erstellung zu übermitteln.
+(5) Diese Liste aller auf Grund der öffentlichen Ausschreibung gemäß Abs. 3 eingelangten Bewerbungen, die Nominierungen und Dreiervorschläge der ÖAW sowie die Begründung für deren Erstellung sind im Anhang des nächstfolgenden Berichts über die Anwendung der Gentechnik gemäß § 99 Abs. 5 zu veröffentlichen.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12137733","since":"1994-07-13"} -->
@@ -1100,6 +1125,42 @@ Nachschau zu halten und dabei zum Zweck der Überprüfung der Einhaltung der Bes
 (3) Der Betreiber sowie jedermann, der GVO in Verkehr bringt, hat die Kontrollen und Probenziehungen zu dulden, die erforderliche Unterstützung zu leisten, alle zur Kontrolle und Probenziehung erforderlichen Auskünfte zu erteilen und alle für die Untersuchungs- und Überwachungsmaßnahmen notwendigen Hilfsmittel und Informationen, wie insbesondere Sonden - soweit vorhanden -, Sequenzangaben und dergleichen zur Verfügung zu stellen.
 (4) Im Falle einer Probenziehung ist nach Möglichkeit eine Gegenprobe auszufolgen. Für die entnommene Probe ist auf Verlangen eine von der Behörde zu bestimmende Entschädigung in der Höhe des Materialwertes vom Bund zu leisten. Die Entschädigung entfällt, wenn auf Grund dieser Probe eine bestimmte Person bestraft worden ist oder wenn die Behörde durch Bescheid feststellt, daß - ohne daß eine bestimmte Person bestraft worden ist - der objektive Tatbestand einer Übertretung dieses Bundesgesetzes verwirklicht worden ist und die Entnahme der Probe zur Erhebung dieses Sachverhaltes beigetragen hat.
 
+## § 101b
+<!-- {"label":"§ 101b","id":"NOR12142376","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+
+**Maßnahmen bei einer Freisetzung ohne Genehmigung**
+§ 101b. (1) Wurde eine Freisetzung entgegen der Bestimmung des § 37 Abs. 1 ohne vorherige Genehmigung durchgeführt, so hat die Behörde demjenigen, der diese Freisetzung durchgeführt hat, die Entfernung der freigesetzten GVO sowie alle sonstigen Maßnahmen aufzutragen, die nach dem Stand von Wissenschaft und Technik zur Gewährleistung der Sicherheit (§ 1 Z 1), zur Hintanhaltung der Verbreitung dieser GVO einschließlich ihres Erbmaterials und zur Sicherstellung der freigesetzten GVO zweckmäßig und erforderlich sind.
+(2) Die Behörde hat ohne vorherige Genehmigung freigesetzte GVO durch Bescheid zu beschlagnahmen; § 109 Abs. 4 zweiter und dritter Satz sind auf solche GVO anzuwenden.
+
+## § 101c
+<!-- {"label":"§ 101c","id":"NOR12142377","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+
+**Gentechnikregister**
+§ 101c. (1) Erzeugnisse gemäß § 54 Abs. 1 sind unverzüglich nach der Genehmigung ihres Inverkehrbringens unter einer fortlaufenden Nummer (Gentechnikregister-Nummer) in das beim Bundeskanzler geführte Register (Gentechnikregister) einzutragen.
+(2) In das Gentechnikregister sind der Zeitpunkt der Genehmigung des Inverkehrbringens und Angaben gemäß § 62 Abs. 2 einzutragen.
+(3) Jedermann kann in das Gentechnikregister während der Amtsstunden Einsicht nehmen, an Ort und Stelle Abschriften selbst anfertigen oder nach Maßgabe der vorhandenen technischen Möglichkeiten auf seine Kosten Kopien anfertigen lassen.
+(4) Die Ermittlung und Verarbeitung von Daten zum Zweck der automationsunterstützten Führung des Gentechnikregisters ist zulässig.
+
+## § 101d
+<!-- {"label":"§ 101d","id":"NOR12142378","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+
+**Sicherheitsdokumentation**
+§ 101d. (1) Für die Kontrolle der Sicherheit (§ 1 Z 1) von in Verkehr gebrachten Erzeugnissen gemäß § 54 Abs. 1 ist beim Bundeskanzleramt eine Dokumentationsstelle über sicherheitsrelevante Eigenschaften und für die Identifikation der in diesen Erzeugnissen enthaltenen GVO notwendige Informationen einzurichten.
+(2) Die dafür erforderlichen Angaben und Informationen werden der Dokumentationsstelle mit dem Antrag auf Genehmigung des Inverkehrbringens von Erzeugnissen (§ 54 Abs. 1) übermittelt. Diese Angaben haben jedenfalls zu enthalten:
+- 1. Bezeichnung des Erzeugnisses und der darin enthaltenen GVO,
+- 2. Name und Anschrift des Genehmigungsinhabers,
+- 3. eine dem Stand von Wissenschaft und Technik entsprechende Beschreibung des Erzeugnisses im Hinblick auf die durch die gentechnische Veränderung bewirkten besonderen Eigenschaften,
+- 4. Beschreibung der zu erwartenden Verwendungsarten und der geplanten räumlichen Verbreitung in Österreich,
+- 5. vorgesehene Kennzeichnung,
+- 6. Anleitungen und Empfehlungen für die Lagerung und Handhabung und eine Beschreibung der entstehenden Reststoffe und deren Behandlung sowie der Notfallpläne und adäquate Informationen zur Identifikation des GVO (insbesondere eingebrachte Nukleotidsequenzen).
+
+## § 101e
+<!-- {"label":"§ 101e","id":"NOR12142379","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+
+**Verordnungsermächtigung**
+§ 101e. (1) Soweit dies zur Gewährleistung der Kontrolle der Sicherheit (§ 1 Z 1) von Erzeugnissen gemäß § 54 Abs. 1 erforderlich ist, hat der Bundeskanzler nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie, dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Wissenschaft und Verkehr unter Bedachtnahme auf Zweckmäßigkeit, Raschheit und Vollständigkeit sicherheitsrelevanter Angaben durch Verordnung nähere Bestimmungen über Inhalt, Umfang und Form der gemäß § 57 Z 2 vorzunehmenden Unterrichtung der Behörde zu erlassen.
+(2) Zusätzlich sind in die Sicherheitsdokumentation Informationen aufzunehmen, die die Behörde gemäß § 57 Z 2 erhält.
+
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12137745","since":"1995-01-01"} -->
 
@@ -1124,7 +1185,7 @@ Nachschau zu halten und dabei zum Zweck der Überprüfung der Einhaltung der Bes
 (2) Die Behörde kann auf Antrag die Frist gemäß Abs. 1 aus wichtigem Grund um insgesamt höchstens ein Jahr verlängern, wenn die Sicherheit (§ 1 Z 1) nach dem Stand von Wissenschaft und Technik weiterhin gewährleistet ist.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12137748","since":"1995-01-01"} -->
+<!-- {"label":"§ 105","id":"NOR12142380","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
 
 **X. ABSCHNITT**
 **Vertraulichkeit von Daten und Datenverkehr**
@@ -1138,6 +1199,7 @@ Nachschau zu halten und dabei zum Zweck der Überprüfung der Einhaltung der Bes
   - b) Zweck der Freisetzung und Ort der Freisetzung;
 - 4. Methoden und Pläne zur Überwachung des GVO und für Notfallmaßnahmen;
 - 5. Beurteilung der vorhersehbaren Wirkungen, insbesondere der für die Sicherheit (§ 1 Z 1) nachteiligen Wirkungen.
+(4) Die Vorschriften gemäß Abs. 1 bis 3 über die Vertraulichkeit von Daten im Auflegungsverfahren gelten auch im Verhältnis zu den anderen am behördlichen Verfahren zur Genehmigung einer Freisetzung beteiligten Personen.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR12137749","since":"1995-01-01"} -->
@@ -1149,17 +1211,17 @@ Nachschau zu halten und dabei zum Zweck der Überprüfung der Einhaltung der Bes
 - 3. die zuständigen Behörden ausländischer Staaten, sofern dies zur Abwehr einer konkreten Gefährdung des Lebens oder der Gesundheit von Menschen oder der Umwelt erforderlich ist, oder sofern dies zwischenstaatliche Vereinbarungen vorsehen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12137750","since":"1995-01-01"} -->
+<!-- {"label":"§ 107","id":"NOR12142381","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
 
 **XI. ABSCHNITT**
 **Internationaler Informationsaustausch**
-§ 107. (1) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat der EFTA-Überwachungsbehörde und dem Ständigen Ausschuß der EFTA-Staaten unter Berücksichtigung der Bestimmungen über die Vertraulichkeit gemäß § 105 und den Datenverkehr gemäß § 106
+§ 107. (1) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat der Europäischen Kommission unter Berücksichtigung der Bestimmungen über die Vertraulichkeit gemäß § 105 und den Datenverkehr gemäß § 106
 - 1. so rasch wie möglich alle Unfälle bei Arbeiten mit GVO im geschlossenen System mitzuteilen und dabei Einzelheiten über die Umstände des Unfalls, die Identität und Mengen der freigesetzten GVO, die angewandten Notfallmaßnahmen und ihre Wirksamkeit sowie eine Analyse des Unfalls einschließlich Empfehlungen zur Begrenzung seiner Auswirkungen und Vermeidung ähnlicher Unfälle in der Zukunft anzugeben,
 - 2. zum Ende eines jeden Jahres einen zusammenfassenden Bericht über gemeldete und zur Genehmigung beantragte Arbeiten in den Sicherheitsstufen 2, 3 und 4 im großen Maßstab in geschlossenen Systemen, in dem auch die Beschreibung und die Risken der GVO anzugeben sind, zu übermitteln und alle drei Jahre und zum ersten Mal am 1. September 1997 einen zusammenfassenden Bericht über seine Erfahrungen mit der Anwendung der EG-Richtlinie 90/219/EG, zu übermitteln,
 - 3. die behördlichen Entscheidungen gemäß § 40 mitzuteilen,
 - 4. nach Ablauf eines jeden Jahres einen kurzen Bericht über die Kontrolle der Verwendung aller gemäß § 58 Abs. 5 genehmigten und in Verkehr gebrachten Erzeugnisse (§ 54 Abs. 1) zu übermitteln und
 - 5. alle drei Jahre und zum ersten Mal am 1. September 1997 einen Bericht über die Maßnahmen zur Durchführung der Richtlinie 90/220/EWG zu übermitteln.
-(2) Die Kontakte gemäß Abs. 1 mit der EFTA-Überwachungsbehörde und dem Ständigen Ausschuß der EFTA-Staaten haben im Wege des Bundesministeriums für wirtschaftliche Angelegenheiten zu erfolgen.
+(2) Die Kontakte gemäß Abs. 1 mit der Europäischen Kommission haben im Wege des Bundesministeriums für wirtschaftliche Angelegenheiten zu erfolgen.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12137751","since":"1995-01-01"} -->
@@ -1176,14 +1238,18 @@ Nachschau zu halten und dabei zum Zweck der Überprüfung der Einhaltung der Bes
 (7) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes (Art. III Abs. 1) bereits begonnene klinische Prüfungen zum Zweck der somatischen Gentherapie sind weiterhin bis zu ihrer Beendigung zulässig. Wer solche klinische Prüfungen durchführt, hat diesen Umstand binnen zwölf Monaten ab Inkrafttreten dieses Bundesgesetzes der Behörde schriftlich zu melden.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR12137752","since":"1995-01-01"} -->
+<!-- {"label":"§ 109","id":"NOR12142382","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
 
 **Strafbestimmungen, Beschlagnahme, Verfall**
 § 109. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 500 000 Schilling zu bestrafen, wer
 - 1. entgegen dem Verbot des § 67 von Arbeitnehmern oder von Arbeitssuchenden Ergebnisse von Genanalysen erhebt, verlangt, annimmt oder sonst verwertet,
 - 2. entgegen dem Verbot des § 67 von Versicherungsnehmern oder von Versicherungswerbern Ergebnisse von Genanalysen erhebt, verlangt, annimmt oder sonst verwertet.
 Der Versuch ist strafbar.
-(2) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 Schilling zu bestrafen, wer
+(2) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 300 000 Schilling zu bestrafen, wer
+- 1. entgegen der Bestimmung des § 37 Abs. 1 eine Freisetzung ohne vorherige Genehmigung durchführt,
+- 2. entgegen den Bestimmungen des § 54 Erzeugnisse in den Verkehr bringt,
+- 3. (Anm.: tritt mit 1. 10. 1998 in Kraft)
+(3) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 100 000 Schilling zu bestrafen, wer
 - 1. entgegen den Bestimmungen des § 6 es unterläßt, eine Sicherheitseinstufung vorzunehmen, diese schriftlich festzuhalten oder zu begründen,
 - 2. Vorschriften des § 11 Abs. 1 betreffend den Notfallplan oder den Bereitschaftsdienst zuwiderhandelt,
 - 3. Vorschriften des § 11 Abs. 2, 3 oder 5 betreffend Verhalten bei Unfällen zuwiderhandelt oder als Betreiber entgegen den Bestimmungen des § 11 Abs. 4 es unterläßt, eine Kontrolle durchzuführen,
@@ -1193,45 +1259,46 @@ Der Versuch ist strafbar.
 - 7. entgegen den Bestimmungen des § 15 Abs. 1, 3 oder 4 es unterläßt, einen Projektleiter zu bestellen oder diesen bekanntzugeben,
 - 8. entgegen den Bestimmungen des § 16 Abs. 1, 5, 6 oder 7 es unterläßt, das Komitee für biologische Sicherheit oder Mitglieder dieses Komitees zu bestellen oder bekanntzugeben,
 - 9. entgegen den Bestimmungen des § 19 Arbeiten mit GVO durchführt, ohne sie bei der Behörde angemeldet zu haben,
-- 10. Arbeiten mit GVO durchführt, die ihm gemäß § 23 Abs. 2 untersagt worden sind,
+- 10. entgegen den Bestimmungen des § 20 oder des § 23 Abs. 2 Arbeiten mit GVO ohne behördliche Genehmigung durchführt,
 - 11. einer gemäß § 23 Abs. 3 erteilten Bedingung oder Auflage zuwiderhandelt,
-- 12. mit Arbeiten mit GVM oder transgenen Tieren oder Pflanzen früher als gemäß § 24 zulässig beginnt,
+- 12. mit Arbeiten mit GVM oder transgenen Tieren oder Pflanzen früher als gemäß § 24 zulässig, beginnt,
 - 13. es unterläßt, sich gemäß § 30 Abs. 2 über Umstände, die die Sicherheit (§ 1 Z 1) gefährden können, zu informieren, oder solche Umstände gemäß § 30 Abs. 3 der Behörde zu melden,
 - 14. entgegen den Bestimmungen des § 31 es unterläßt, Änderungen der Sicherheitsausstattung der Behörde anzuzeigen,
 - 15. als Rechtsnachfolger es entgegen den Bestimmungen des § 32 oder des § 47 unterläßt, der Behörde den Wechsel in der Person des Betreibers bekanntzugeben,
 - 16. den gemäß § 33 erlassenen Auflagen, Anordnungen, Beschränkungen oder Verboten zuwiderhandelt,
 - 17. die Aufzeichnungspflichten gemäß §§ 34 oder 35 nicht erfüllt,
-- 18. entgegen der Bestimmungen des § 37 Abs. 1 eine Freisetzung ohne vorherige Genehmigung durchführt,
-- 19. entgegen den Bestimmungen des § 37 Abs. 5 es unterläßt, der Behörde neue Informationen zu melden oder die hier vorgeschriebenen Maßnahmen durchzuführen,
-- 20. den gemäß § 40 Abs. 2 vorgeschriebenen Bedingungen oder Auflagen zuwiderhandelt,
-- 21. entgegen den Bestimmungen des § 45 Abs. 1 es unterläßt, die erforderlichen Sicherheitsmaßnahmen zu treffen oder für deren Einhaltung zu sorgen,
-- 22. es unterläßt, sich über Umstände gemäß § 45 Abs. 2 zu informieren oder diese Umstände gemäß § 45 Abs. 3 der Behörde zu melden,
-- 23. entgegen den Bestimmungen des § 46 nicht die Ergebnisse der Freisetzung oder die Daten über Langzeitfolgen mitteilt,
-- 24. den gemäß § 48 erlassenen Auflagen, Anordnungen, Beschränkungen oder Verboten zuwiderhandelt,
-- 25. den Vorschriften des § 49 Abs. 1 oder des § 50 betreffend Maßnahmen zur Verhinderung von Unfällen zuwiderhandelt,
-- 26. den Vorschriften des § 49 Abs. 2, 3 oder 4 oder des § 50 betreffend Verhalten bei bzw. nach Unfällen zuwiderhandelt,
-- 27. die Aufzeichnungspflichten gemäß § 52 nicht erfüllt,
-- 28. entgegen den Bestimmungen des § 54 Abs. 1 oder 2 Erzeugnisse in den Verkehr bringt,
-- 29. entgegen der Bestimmung des § 57 es unterläßt, bei Vorliegen neuer Informationen die von ihm der Behörde vorgelegten Angaben und Unterlagen zu prüfen oder die Behörde davon zu unterrichten oder die aus Gründen der Sicherheit (§ 1 Z 1) erforderlichen Maßnahmen zu ergreifen,
-- 30. die gemäß § 58 Abs. 5 erlassenen Auflagen nicht einhält,
-- 31. den gemäß § 60 Abs. 1 oder 2 erlassenen Einschränkungen, Beschränkungen oder Verboten zuwiderhandelt,
-- 32. den durch Bescheid gemäß § 61 erlassenen Anordnungen zuwiderhandelt,
-- 33. den Vorschriften des § 62 über die Verpackung und Kennzeichnung von Erzeugnissen zuwiderhandelt,
-- 34. einer gemäß § 63 Abs. 2 erlassenen Verordnung zuwiderhandelt,
-- 35. Genanalysen am Menschen zu medizinischen Zwecken entgegen den Vorschriften des § 65 oder entgegen den Vorschriften des § 68 an hiefür nicht zugelassenen Einrichtungen durchführt,
-- 36. Genanalysen am Menschen für wissenschaftliche Zwecke oder zur Ausbildung entgegen den Vorschriften des § 66 Abs. 1 durchführt oder deren Ergebnisse entgegen den Vorschriften des § 66 Abs. 2 veröffentlicht oder vernetzt,
-- 37. entgegen einer gemäß § 68 Abs. 4 erlassenen Anordnung vor Erfüllung der Auflagen Genanalysen am Menschen durchführt,
-- 38. Genanalysen im Sinne des § 69 Abs. 1 veranlaßt, ohne die dort vorgesehene Beratung sicherzustellen,
-- 39. den Bestimmungen des § 71 Abs. 1 über Datenschutz zuwiderhandelt,
-- 40. den gemäß § 72 erlassenen Vorschriften über die Ausstattung von Einrichtungen, die Veranlassung von Genanalysen oder über den Datenschutz zuwiderhandelt,
-- 41. entgegen den Vorschriften des § 74 eine somatische Gentherapie am Menschen durchführt oder Zellen zur Herstellung von Embryonen verwendet, eine somatische Gentherapie entgegen der Vorschrift des § 75 Abs. 1 nicht an einer hierfür zugelassenen Krankenanstalt durchführt oder dabei die gemäß § 75 Abs. 4 erlassenen Verbote oder Auflagen nicht beachtet,
-- 42. entgegen der Vorschrift des § 76 eine klinische Prüfung zum Zwecke der somatischen Gentherapie ohne Genehmigung durchführt,
-- 43. der Verschwiegenheitspflicht gemäß § 96 zuwiderhandelt,
-- 44. entgegen den Vorschriften des § 101 Abs. 3 Kontrollen oder Probenziehungen nicht duldet, die erforderlichen Auskünfte nicht erteilt oder die für die Untersuchungs- und Überwachungsmaßnahmen notwendigen Hilfsmittel oder Informationen nicht zur Verfügung stellt,
-- 45. die gemäß § 103 Abs. 1 angeordneten vorläufigen Zwangsmaßnahmen nicht befolgt oder sich diesen widersetzt,
-- 46. entgegen den Vorschriften des § 108 Abs. 7 die Durchführung einer klinischen Prüfung zum Zweck der somatischen Gentherapie nicht meldet.
-(3) Erzeugnisse im Sinne des § 54 Abs. 1, die entgegen den Bestimmungen dieses Bundesgesetzes in Verkehr gebracht werden, sind von der Behörde zu beschlagnahmen; über die erfolgte Beschlagnahme ist binnen drei Tagen ein Bescheid zu erlassen. Im Verwaltungsstrafverfahren ist der Verfall solcher Erzeugnisse auszusprechen; liegt der objektive Tatbestand im Sinne des ersten Satzes vor, so ist der Verfall auch dann auszusprechen, wenn keine bestimmte Person wegen dieser Verwaltungsübertretung verfolgt oder bestraft werden kann. Die Beschlagnahme und der Verfall haben zu erfolgen ohne Rücksicht darauf, wem diese Erzeugnisse gehören.
-(4) Die Beschlagnahme und der Verfall im Sinne des Abs. 3 haben zu unterbleiben, wenn der Tatbestand des Abs. 2 Z 28 nicht verwirklicht ist und nach dem Stand von Wissenschaft und Technik eine Gefährdung der Sicherheit (§ 1 Z 1) nicht gegeben ist.
+- 18. entgegen den Bestimmungen des § 37 Abs. 5 es unterläßt, der Behörde neue Informationen zu melden oder die hier vorgeschriebenen Maßnahmen durchzuführen,
+- 19. den gemäß § 40 Abs. 2 vorgeschriebenen Bedingungen oder Auflagen zuwiderhandelt,
+- 20. entgegen den Bestimmungen des § 45 Abs. 1 es unterläßt, die erforderlichen Sicherheitsmaßnahmen zu treffen oder für deren Einhaltung zu sorgen,
+- 21. es unterläßt, sich über Umstände gemäß § 45 Abs. 2 zu informieren oder diese Umstände gemäß § 45 Abs. 3 der Behörde zu melden,
+- 22. entgegen den Bestimmungen des § 46 nicht die Ergebnisse der Freisetzung oder die Daten über Langzeitfolgen mitteilt,
+- 23. den gemäß § 48 erlassenen Auflagen, Anordnungen, Beschränkungen oder Verboten zuwiderhandelt,
+- 24. den Vorschriften des § 49 Abs. 1 oder des § 50 betreffend Maßnahmen zur Verhinderung von Unfällen zuwiderhandelt,
+- 25. den Vorschriften des § 49 Abs. 2, 3 oder 4 oder des § 50 betreffend Verhalten bei bzw. nach Unfällen zuwiderhandelt,
+- 26. die Aufzeichnungspflichten gemäß § 52 nicht erfüllt,
+- 27. entgegen der Bestimmung des § 57 es unterläßt, bei Vorliegen neuer Informationen die von ihm der Behörde vorgelegten Angaben und Unterlagen zu prüfen oder die Behörde davon zu unterrichten oder die aus Gründen der Sicherheit (§ 1 Z 1) erforderlichen Maßnahmen zu ergreifen,
+- 28. die gemäß § 58 Abs. 5 erlassenen Auflagen nicht einhält,
+- 29. den gemäß § 60 Abs. 1 oder 2 erlassenen Einschränkungen, Beschränkungen oder Verboten zuwiderhandelt,
+- 30. den durch Bescheid gemäß § 61 erlassenen Anordnungen zuwiderhandelt,
+- 31. den Vorschriften des § 62 über die Verpackung und Kennzeichnung von Erzeugnissen zuwiderhandelt,
+- 32. einer gemäß § 63 Abs. 2 erlassenen Verordnung zuwiderhandelt,
+- 33. Genanalysen am Menschen zu medizinischen Zwecken entgegen den Vorschriften des § 65 oder entgegen den Vorschriften des § 68 an hiefür nicht zugelassenen Einrichtungen durchführt,
+- 34. Genanalysen am Menschen für wissenschaftliche Zwecke oder zur Ausbildung entgegen den Vorschriften des § 66 Abs. 1 durchführt oder deren Ergebnisse entgegen den Vorschriften des § 66 Abs. 2 veröffentlicht oder vernetzt,
+- 35. entgegen einer gemäß § 68 Abs. 4 erlassenen Anordnung vor Erfüllung der Auflagen Genanalysen am Menschen durchführt,
+- 36. Genanalysen im Sinne des § 69 Abs. 1 veranlaßt, ohne die dort vorgesehene Beratung sicherzustellen,
+- 37. den Bestimmungen des § 71 Abs. 1 über Datenschutz zuwiderhandelt,
+- 38. den gemäß § 72 erlassenen Vorschriften über die Ausstattung von Einrichtungen, die Veranlassung von Genanalysen oder über den Datenschutz zuwiderhandelt,
+- 39. entgegen den Vorschriften des § 74 eine somatische Gentherapie am Menschen durchführt oder Zellen zur Herstellung von Embryonen verwendet, eine somatische Gentherapie entgegen der Vorschrift des § 75 Abs. 1 nicht an einer hierfür zugelassenen Krankenanstalt durchführt oder dabei die gemäß § 75 Abs. 4 erlassenen Verbote oder Auflagen nicht beachtet,
+- 40. entgegen der Vorschrift des § 76 eine klinische Prüfung zum Zwecke der somatischen Gentherapie ohne Genehmigung durchführt,
+- 41. wer entgegen der Bestimmung des § 79g eine Auskunft zu anderen Zwecken als zur Durchsetzung von Ansprüchen nach dem IVa. Abschnitt verwendet,
+- 42. der Verschwiegenheitspflicht gemäß § 96 zuwiderhandelt,
+- 43. entgegen den Vorschriften des § 101 Abs. 3 Kontrollen oder Probenziehungen nicht duldet, die erforderlichen Auskünfte nicht erteilt oder die für die Untersuchungs- und Überwachungsmaßnahmen notwendigen Hilfsmittel oder Informationen nicht zur Verfügung stellt,
+- 44. die gemäß § 103 Abs. 1 angeordneten vorläufigen Zwangsmaßnahmen nicht befolgt oder sich diesen widersetzt,
+- 45. entgegen den Vorschriften des § 108 Abs. 7 die Durchführung einer klinischen Prüfung zum Zweck der somatischen Gentherapie nicht meldet.
+(4) Erzeugnisse im Sinne des § 54 Abs. 1, die entgegen den Bestimmungen dieses Bundesgesetzes in Verkehr gebracht werden, sind von der Behörde zu beschlagnahmen; über die erfolgte Beschlagnahme ist binnen drei Tagen ein Bescheid zu erlassen. Im Verwaltungsstrafverfahren ist der Verfall solcher Erzeugnisse auszusprechen; liegt der objektive Tatbestand im Sinne des ersten Satzes vor, so ist der Verfall auch dann auszusprechen, wenn keine bestimmte Person wegen dieser Verwaltungsübertretung verfolgt oder bestraft werden kann. Die Beschlagnahme und der Verfall haben zu erfolgen ohne Rücksicht darauf, wem diese Erzeugnisse gehören.
+(5) Die Beschlagnahme und der Verfall im Sinne des Abs. 4 haben zu unterbleiben, wenn der Tatbestand des Abs. 2 Z 2 nicht verwirklicht ist und nach dem Stand von Wissenschaft und Technik eine Gefährdung der Sicherheit (§ 1 Z 1) nicht gegeben ist.
+(6) Im Falle des Abs. 2 Z 1 kann die Verwaltungsstrafbehörde in dem den Verfall aussprechenden Bescheid verfügen, daß die verfallenen GVO von dem über diese GVO zum Zeitpunkt der rechtswidrigen Freisetzung Verfügungsberechtigten schadlos zu beseitigen sind oder dieser die Kosten der schadlosen Beseitigung zu tragen hat.
+(7) Die Verwaltungsstrafbehörde kann die Beschlagnahme über Antrag aufheben und vom Verfall absehen, wenn der über diese GVO zum Zeitpunkt der rechtswidrigen Freisetzung Verfügungsberechtigte deren schadlose Beseitigung oder deren anderweitige rechtmäßige Verwendung sicherstellt, sofern keine Gefährdung der Sicherheit (§ 1 Z 1) zu besorgen ist.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR12137753","since":"1995-01-01"} -->
@@ -1241,7 +1308,7 @@ Der Versuch ist strafbar.
 (2) Durch dieses Bundesgesetz werden andere bundesgesetzliche Vorschriften in ihrer Geltung nicht berührt.
 
 ## § 111
-<!-- {"label":"§ 111","id":"NOR12137754","since":"1995-01-01"} -->
+<!-- {"label":"§ 111","id":"NOR12142384","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
 
 **Vollziehung**
 § 111. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
@@ -1268,7 +1335,7 @@ Der Versuch ist strafbar.
 - 16. hinsichtlich der Vorlage des Berichtes über die Anwendungen der Gentechnik gemäß § 99 Abs. 5 der Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung,
 - 17. hinsichtlich der Aufgaben als Behörde gemäß § 100 Z 1 und hinsichtlich des § 102 in Verbindung mit § 101 Z 1 der Bundesminister für Wissenschaft und Forschung,
 - 18. hinsichtlich des § 107 Abs. 2 der Bundesminister für wirtschaftliche Angelegenheiten,
-- 19. im übrigen der Bundesminister für Gesundheit, Sport und Konsumentenschutz.
+- 19. im übrigen der Bundeskanzler.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161724","since":"1998-05-23"} -->
