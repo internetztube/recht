@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12113612","since":"1997-01-11","amended_by":"BGBl. I Nr. 5/1997"} -->
+<!-- {"label":"Anl. 1","id":"NOR12113656","since":"1997-01-17","amended_by":"BGBl. II Nr. 14/1997"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -214,6 +214,9 @@ Die im vollkontinuierlichen Produktionsprozeß erfolgende Verarbeitung von Chemi
 Einziehen und Anknüpfen, Bedienen der genannten Maschinen;
   - b) Strumpferzeugnissen unter Verwendung von elastischen Garnen:
 Einlegen der Kette und/oder Mustertrommel, Einziehen und Anknüpfen an den Strickmaschinen, Bedienen der genannten Maschinen sowie der Relaxier-Anlagen.
+  - c) Stoffen für Autoinnenausstattungen auf Henkelplüschstrickmaschinen sowie die unmittelbar damit im Zusammenhang stehende Ausrüstung und Veredelung der Stoffe, insbesondere Scheren, Waschen, Fixieren und Beschichten;
+  - d) gewirkten Einlagestoffen auf Wirk- und Raschelmaschinen;
+  - e) durchwirkten Vliesen auf Vliesraschelmaschinen.
 - 6. Textilveredlung
   - a) Unbedingt notwendige Arbeiten an jenen Feiertagen, die auf einen Dienstag, Mittwoch oder Donnerstag fallen;
   - b) unbedingt notwendige Arbeiten an zwölf Wochenenden im Kalenderjahr, wenn die Fortführung der am Freitag eingeleiteten Chargenprozesse einen ununterbrochenen Fortgang erfordern.
@@ -351,8 +354,7 @@ Einstoßen der Essigmaische in die Essigbildner, Überwachung des Gärprozesses 
   - c) Überwachung des Gärprozesses.
 - 26. Gewinnung von Quellwässern
 Transport der Flaschen zur Quelle (Brunnen), Füllen und Verschließen, Transport zum Lager. 15. Mai bis 31. August.
-- 27. Konditoren (Zuckerbäcker) im Sinne des § 94 Z 39 GewO 1973 und Speiseeiserzeuger
-Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Gäste und Kunden (Endverbraucher) unbedingt erforderlich sind.
+- 27. Konditoren (Zuckerbäcker) im Sinne des § 94 Z 60 GewO 1994 und Speiseeiserzeuger Tätigkeiten einschließlich der Erzeugung, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Gäste und Kunden (Endverbraucher) erforderlich sind.
 - 28. Bandtabak
 Bedienung der Stoffaufbereitungsanlagen, der Bandtabakformer und der Trocknungs- und Zerkleinerungsanlagen, soweit alle diese Tätigkeiten im kontinuierlichen Stofffluß erforderlich sind.
 - 29. Industrielle Gewinnung von Pflanzenrohölen.
@@ -636,9 +638,8 @@ XIV. Kunst, Kultur, Wissenschaft, Bildung
   - c) Museen und Ausstellungen
 Alle Tätigkeiten, die zur Aufrechterhaltung der Funktion des Betriebes und zur Betreuung der Besucher unbedingt erforderlich sind
   - d) Theaterkartenbüro:
-an Samstagen bis 18 Uhr,
-an Sonn- und Feiertagen von 10 bis 18 Uhr
-Alle Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Kunden unbedingt erforderlich sind.
+an Samstagen bis 19.00 Uhr,
+an Sonn- und Feiertagen von 10.00 Uhr bis 19.00 Uhr Alle Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Kunden unbedingt erforderlich sind.
 - 2. Film
   - a) Filmproduktionsunternehmung und Filmaufnahmeateliervermietung
 Der Auf- und Abbau der Szenenbilder; die Bild- und Tonaufnahme; die Filmentwicklung und -zusammenstellung; die Filmvorführung und die Arbeit des administrativen Aufsichtspersonals mit Beschränkung auf die hiebei unumgänglich notwendigen Personen; dies gilt auch für die Magnetbandtechnik.
