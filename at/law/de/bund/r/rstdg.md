@@ -352,8 +352,8 @@ Besetzungsvorschläge.
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12117531","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-Hindernis des Angehörigenverhältnisses
-§ 34. (1) Bei demselben Bezirksgericht dürfen Richter, zwischen denen Verwandtschaft in auf- und absteigender Linie, Seitenverwandtschaft oder Schwägerschaft bis zum dritten Grad, ein Ehe- oder Wahlkindschaftsverhältnis oder ein anderes im § 75b Abs. 2 aufgezähltes Angehörigenverhältnis besteht, nicht ernannt oder verwendet werden.
+**Hindernis des Angehörigenverhältnisses**
+§ 34. (1) Bei demselben Bezirksgericht dürfen Richter, zwischen denen Verwandtschaft in auf- und absteigender Linie, Seitenverwandtschaft oder Schwägerschaft bis zum dritten Grad, ein Ehe- oder Wahlkindschaftsverhältnis oder ein anderes im § 75c Abs. 2 aufgezähltes Angehörigenverhältnis besteht, nicht ernannt oder verwendet werden.
 (2) Bei den Gerichtshöfen dürfen Richter, zwischen denen ein Angehörigenverhältnis nach Abs. 1 besteht, nicht im selben Senat verwendet werden.
 
 ## § 35
@@ -862,12 +862,12 @@ beträgt für
 
 Personalverzeichnis
 § 69. (1) Für die Richter im Bereich einer Dienstbehörde erster Instanz ist jährlich mit 1. Jänner ein Personalverzeichnis anzulegen.
-(2) Die Richter sind nach Planstellen (§ 65 Abs. 1) getrennt anzuführen. Folgende Personaldaten sind anzugeben:
+(2) Die Richter sind nach Planstellen getrennt anzuführen. Folgende Personaldaten sind anzugeben:
 - 1. Name und Geburtsdatum,
 - 2. Vorrückungsstichtag,
 - 3. Gehaltsstufe und Tag der Vorrückung in die nächsthöhere Gehaltsstufe oder der Erlangung der Dienstalterszulage,
 - 4. Dienststelle und Wirksamkeitstermin der Ernennung zu dieser Dienststelle,
-- 5. Wirksamkeitstermin der Ernennung auf die Planstelle (§ 65 Abs. 1),
+- 5. Wirksamkeitstermin der Ernennung auf die Planstelle,
 - 6. Dauer der Gerichtspraxis und Vordienstzeiten im Bundesdienst, für die ein abgeschlossenes Hochschulstudium Voraussetzung war,
 - 7. Ehrenzeichen und Berufstitel, die vom Bundespräsidenten verliehen worden sind.
 (3) Jeder Richter ist berechtigt, das für den Bereich seiner Dienstbehörde angelegte Verzeichnis einzusehen. Auf sein Verlangen ist ihm eine Ausfertigung des Personalverzeichnisses gegen Kostenersatz zu überlassen. Den Mitgliedern der Personalsenate und den ständig mit Personalangelegenheiten der Richter befaßten Bediensteten ist das Personalverzeichnis unentgeltlich beizustellen.
@@ -880,7 +880,7 @@ Amtskleid.
 (2) Wenn durch die Ernennung des Richters auf eine andere Planstelle eine Änderung des Amtskleides erforderlich wird, ist diese von Amts wegen durchzuführen.
 (3) Nach Ablauf der Tragdauer geht das Amtskleid in das Eigentum des Richters über; auf sein Verlangen ist ihm nach Ablauf der Tragdauer ein neues Amtskleid aus Bundesmitteln beizustellen.
 (4) Das Amtskleid besteht aus einem Talar und einem Barett. Es ist in sechs verschiedenen Ausstattungen vorzusehen, und zwar je eine für:
-- 1. den Richter der Gehaltsgruppe I soweit er nicht unter Z. 2 angeführt ist und den Richter des Oberlandesgerichtes;
+- 1. den Richter, soweit er nicht unter Z 2 bis 6 angeführt ist;
 - 2. den Präsidenten des Gerichtshofes erster Instanz, den Senatspräsidenten des Oberlandesgerichtes und den Vizepräsidenten des Oberlandesgerichtes;
 - 3. den Präsidenten des Oberlandesgerichtes;
 - 4. den Hofrat des Obersten Gerichtshofes;
@@ -921,7 +921,7 @@ Urlaubsausmaß.
 - 1. 30 Werktage bei Richteramtsanwärtern,
 - 2. 30 Werktage bei einer Dienstzeit von weniger als 14 Jahren,
 - 3. 32 Werktage bei einer Dienstzeit von 14 oder mehr Jahren und
-- 4. 36 Werktage bei einer Dienstzeit von 21 oder mehr Jahren und für die Richter der Gehaltsgruppe III sowie für die Richter mit festem Gehalt.
+- 4. 36 Werktage bei einer Dienstzeit von 21 oder mehr Jahren und für die Richter der Gehaltsgruppen R 3 und III sowie für die Richter mit festem Gehalt.
 (2) Für die Berechnung des Urlaubsausmaßes ist die vom Vorrückungsstichtag errechnete Gesamtdienstzeit maßgebend. Stichtag für die Ermittlung des Urlaubsausmaßes ist jeweils der 1. Juli.
 (3) Die für das höhere Urlaubsausmaß maßgebende Dienstzeit gilt auch dann als am 1. Juli erreicht, wenn sie vor Ablauf des dem 1. Juli folgenden 30. September vollendet wird.
 (4) In dem Kalenderjahr, in dem das öffentlich-rechtliche Dienstverhältnis begründet wurde, beträgt das Urlaubsausmaß für jeden begonnenen Monat des Dienstverhältnisses ein Zwölftel des jährlichen Ausmaßes. Hat das Dienstverhältnis in diesem Kalenderjahr ununterbrochen sechs Monate gedauert, so gebührt der volle Urlaub. In den ersten sechs Monaten des Dienstverhältnisses darf nur der der Dauer des Dienstverhältnisses entsprechende anteilige Erholungsurlaub verbraucht werden.
@@ -1062,10 +1062,9 @@ auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 <!-- {"label":"§ 76b","id":"NOR12117535","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 § 76b. (1) Der regelmäßige Dienst des Richters kann auf seinen Antrag auf die Hälfte ermäßigt werden (Herabsetzung der Auslastung), wenn
-- 1. dies zur Pflege oder Betreuung naher Angehöriger oder zur Betreuung eines schulpflichtigen Kindes (§ 76a Abs. 1) notwendig ist,
-- 2. der Zeitraum der Herabsetzung der Auslastung nicht nach dem 55. Lebensjahr des Richters endet und
-- 3. wichtige dienstliche Interessen nicht entgegenstehen.
-(2) Nahe Angehörige im Sinne des Abs. 1 sind die im § 75d Abs. 2 genannten Personen und die Schwiegereltern.
+- 1. dies zur Pflege oder Betreuung naher Angehöriger oder zur Betreuung eines schulpflichtigen Kindes (§ 76a Abs. 1) notwendig ist und
+- 2. wichtige dienstliche Interessen nicht entgegenstehen.
+(2) Nahe Angehörige im Sinne des Abs. 1 sind die im § 75c Abs. 2 genannten Personen und die Schwiegereltern.
 (3) Die Auslastung darf nach Abs. 1 nur - ausgenommen im Falle des § 76c Abs. 5 - für mindestens ein Jahr herabgesetzt werden. Für einen Richter dürfen die Zeiträume dieser Herabsetzung insgesamt zehn Jahre nicht überschreiten.
 (4) § 76a Abs. 4 ist anzuwenden.
 
@@ -1099,16 +1098,17 @@ VIII. ABSCHNITT.
 Änderung der Verwendung, des Dienstverhältnisses und Auflösung des
 Dienstverhältnisses.
 Änderung der Verwendung
-§ 77. (1) Der Richter kann nur bei einem Gericht, für das er ernannt ist, verwendet werden, soweit in den Abs. 2 bis 6 sowie in § 65 Abs. 2 und § 78 nichts anderes bestimmt ist. Die Tätigkeit als Mitglied eines Personalsenates bei einem übergeordneten Gerichtshof bleibt hievon unberührt.
+§ 77. (1) Der Richter kann nur bei einem Gericht, für das er ernannt ist, verwendet werden, soweit in den Abs. 2 bis 6 und 8 sowie in den §§ 65a und 78 nichts anderes bestimmt ist. Die Tätigkeit als Mitglied eines Personalsenates bei einem übergeordneten Gerichtshof bleibt hievon unberührt.
 (2) Für die Bezirksgerichte, bei denen nicht mehr als zwei volle Planstellen systemisiert sind, hat der Personalsenat des Gerichtshofes erster Instanz Richter benachbarter Bezirksgerichte mit der Vertretung zu betrauen. Zur Vertretung bei benachbarten Bezirksgerichten darf ein Richter ohne seine Zustimmung nicht mehr als 44 Arbeitstage je Kalenderjahr eingesetzt werden.
 (3) Für jene Fälle, in denen
 - 1. bei einem Bezirksgericht der Leiter einer Gerichtsabteilung aus anderen Gründen als wegen Erholungsurlaubes voraussichtlich oder tatsächlich länger als 44 Arbeitstage ohne Unterbrechung vom Dienst abwesend ist und die anderen Richter dieses Bezirksgerichtes durch die Vertretung erheblich stärker ausgelastet wären als es die Richter des übergeordneten Gerichtshofes sind und
 - 2. weder eine richterliche Ersatzplanstelle nach dem Allgemeinen Teil des jährlichen Stellenplans besetzt noch ein Sprengelrichter zugeteilt werden kann,
-hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter auszuweisen und festzulegen, für welche Bezirksgerichte die einzelnen Vertretungsrichter in welcher Reihenfolge vorgesehen sind. Vertretungsrichter sind die zuletzt beim Gerichtshof ernannten Richter (mit Ausnahme des Präsidenten und des/der Vizepräsidenten). Die Zahl dieser Richter hat 10 vH der bei den unterstellten Bezirksgerichten systemisierten Richterplanstellen, mindestens jedoch vier zu betragen; die Zahl und die Mindestzahl erhöhen sich um die Zahl der beim Gerichtshof besetzten richterlichen Ersatzplanstellen. Für die Dauer der Verwendung bei einem Bezirksgericht ist der Vertretungsrichter von dem (Anm.: richtig: den) ihm beim Gerichtshof obliegenden Geschäften so zu entlasten, daß insgesamt eine möglichst gleichmäßige Auslastung der Richter des Gerichtshofes erreicht wird (§ 32 Abs. 1 des Gerichtsorganisationsgesetzes).
+hat die Geschäftsverteilung des Gerichtshofes erster Instanz Vertretungsrichter auszuweisen und festzulegen, für welche Bezirksgerichte die einzelnen Vertretungsrichter in welcher Reihenfolge vorgesehen sind. Vertretungsrichter sind die zuletzt beim Gerichtshof ernannten Richter (mit Ausnahme des Präsidenten und des/der Vizepräsidenten). Die Zahl dieser Richter hat 10 vH der bei den unterstellten Bezirksgerichten systemisierten Richterplanstellen, mindestens jedoch vier zu betragen; die Zahl und die Mindestzahl erhöhen sich um die Zahl der beim Gerichtshof besetzten richterlichen Ersatzplanstellen. Für die Dauer der Verwendung bei einem Bezirksgericht ist der Vertretungsrichter von den ihm beim Gerichtshof obliegenden Geschäften so zu entlasten, daß insgesamt eine möglichst gleichmäßige Auslastung der Richter des Gerichtshofes erreicht wird (§ 32 Abs. 1 des Gerichtsorganisationsgesetzes).
 (4) Soweit die nach Abs. 3 umschriebenen Vertretungsfälle Gerichtsabteilungen bei einem der den Landesgerichten für Zivilrechtssachen Wien und Graz unterstellten Bezirksgerichte betreffen, in denen ausschließlich oder weit überwiegend Strafsachen zu bearbeiten sind, hat die Geschäftsverteilung des jeweiligen Landesgerichtes für Strafsachen die im Abs. 3 angeordneten Festlegungen zu treffen.
-(5) Falls wegen eines Ersatzfalles bei einem Bezirksgericht eine richterliche Ersatzplanstelle nach dem Allgemeinen Teil des jährlichen Stellenplans beim übergeordneten Gerichtshof erster Instanz besetzt wird, ist der auf diese Planstelle ernannte Richter tunlichst so lange bei dem betreffenden Bezirksgericht zu verwenden, wie der Ersatzfall andauert, es sei denn, der betreffende Richter scheidet aus dem Kreis der Vertretungsrichter nach Abs. 3 aus. Falls mehrere Richter wegen desselben Ernennungstages für das Ausscheiden in Betracht kommen, entscheidet die längere für die Vorrückung in höhere Bezüge maßgebende Dienstzeit.
+(5) Ein Vertretungsrichter ist tunlichst so lange bei dem betreffenden Bezirksgericht zu verwenden, wie der Ersatzfall andauert, es sei denn, der betreffende Richter scheidet aus dem Kreis der Vertretungsrichter aus. Falls mehrere Richter wegen desselben Ernennungstages für das Ausscheiden in Betracht kommen, entscheidet die längere für die Vorrückung in höhere Bezüge maßgebende Dienstzeit.
 (6) Soweit bei einem Gerichtshof erster Instanz auf Grund des Allgemeinen Teils des jährlichen Stellenplans mehr Richter ernannt sind als Richterplanstellen (ohne die Planstellen mit besonderer gesetzlicher Zweckwidmung) systemisiert sind, ist (sind) der (die) jeweils zuletzt so ernannte(n) Richter (mit Ausnahme des Präsidenten und des/der Vizepräsidenten) Inhaber der auf Grund des Allgemeinen Teils des jährlichen Stellenplans zur Verfügung stehenden richterlichen Ersatzplanstelle(n). Inhaber derartiger Planstellen können für die Dauer des Zeitraums, währenddessen - nach Auslaufen eines Ersatzfalles nach dem Allgemeinen Teil des jährlichen Stellenplans - bei diesem Gerichtshof mehr Richter tätig sind (oder wären) als Richterplanstellen (ohne die Planstellen mit besonderer gesetzlicher Zweckwidmung) systemisiert sind, für einen anderen Ersatzfall nach dem Allgemeinen Teil des Stellenplans auch außerhalb des Sprengels des Gerichtshofes erster Instanz verwendet werden. Die Inhaber der richterlichen Ersatzplanstellen sind in der Geschäftsverteilung auszuweisen.
 (7) Sobald eine Richterin die beabsichtigte Inanspruchnahme eines Karenzurlaubes nach dem Mutterschutzgesetz 1979 meldet, kann die Ausschreibung (§ 30) der nach dem Allgemeinen Teil des jährlichen Stellenplans hiefür vorgesehenen Ersatzplanstellen erfolgen. Die Planstelle kann frühestens mit dem Beginn der mutterschutzbedingten Abwesenheit der Richterin besetzt werden.
+(8) Soweit im Abs. 6 sowie im Allgemeinen Teil des jährlichen Stellenplans auf Gerichtshöfe erster Instanz abgestellt wird, sind darunter sinngemäß auch Bezirksgerichte mit zumindest zehn (ganzen) systemisierten Richterplanstellen zu verstehen.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107827","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -1489,7 +1489,7 @@ Rechtsmittel gegen die Ablehnung der Disziplinaruntersuchung.
 
 Untersuchungskommissär.
 § 125. (1) Ist die Einleitung der Disziplinaruntersuchung beschlossen worden, so hat der Vorsitzende des Disziplinarsenates die Akten dem Untersuchungskommissär zuzuleiten.
-(2) Der Untersuchungskommissär hat den Beschuldigten und erforderlichenfalls Zeugen und Sachverständige zu vernehmen und alle zur vollständigen Aufklärung des Sachverhaltes erforderlichen Umstände vom Amts wegen zu erforschen. Die Weigerung des Beschuldigten, einer Ladung Folge zu leisten oder sich zu den Beschuldigungspunkten zu äußern, hat auf das Verfahren keinen Einfluß.
+(2) Der Untersuchungskommissär hat den Beschuldigten und erforderlichenfalls Zeugen und Sachverständige zu vernehmen und alle zur vollständigen Aufklärung des Sachverhaltes erforderlichen Umstände von Amts wegen zu erforschen. Die Weigerung des Beschuldigten, einer Ladung Folge zu leisten oder sich zu den Beschuldigungspunkten zu äußern, hat auf das Verfahren keinen Einfluß.
 (3) Auf die Vernehmung von Zeugen und Sachverständigen sind die Vorschriften der Strafprozeßordnung anzuwenden.
 
 ## § 126
@@ -1886,7 +1886,44 @@ Begünstigungen für ehemals politisch Verfolgte
 ## § 169
 <!-- {"label":"§ 169","id":"NOR12117539","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-§ 169. Personelle Maßnahmen, die im Hinblick auf dieses Bundesgesetz erforderlich sind, können sogleich nach seiner Kundmachung getroffen werden. Sie werden frühestens zugleich mit diesem Bundesgesetz wirksam.
+Dienstzulage der Richter der Gehaltsgruppen I bis III
+§ 169. (1) Den Richtern der Gehaltsgruppen I bis III gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. 45,36% dieser Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
+(2) Die Dienstzulage beträgt in Hundertsätzen des Gehaltes eines Richters der Gehaltsstufe 1 der Gehaltsgruppe I:
+Hundert-
+satz
+1. Richter, soweit sie nicht unter Z 2 bis 4 angeführt
+sind ................................................... 26,53
+2. a) Vorsteher des Bezirksgerichtes Innere Stadt Wien,
+b) Richter der Gehaltsgruppe II ab Gehaltsstufe 13 ..... 40,64
+3. a) Präsidenten eines Gerichtshofes erster Instanz,
+soweit sie nicht unter Z 4 angeführt sind,
+b) Vizepräsidenten eines Oberlandesgerichtes,
+c) Richter der Gehaltsgruppe III bis einschließlich der
+Gehaltsstufe 12 ..................................... 49,97
+4. a) Präsident des Landesgerichtes für Zivilrechtssachen
+Wien,
+b) Präsident des Landesgerichtes für Strafsachen Wien,
+c) Richter der Gehaltsgruppe III ab der
+Gehaltsstufe 13 ..................................... 59,38.
+(3) Den Richtern der Gehaltsgruppe III gebührt zur Dienstzulage gemäß Abs. 2 ein Zuschlag von 10,07 vH des Gehaltes eines Richters der Gehaltsstufe 13 der Gehaltsgruppe III.
+(4) Richtern, die auf eine Planstelle eines Gerichtshofes erster Instanz ernannt sind und dort verwendet werden oder zur Dienstleistung zu einer anderen Justizbehörde in den Ländern zugeteilt sind, gebührt - beginnend mit der Gehaltsstufe 13 der Gehaltsgruppe I - ein Zuschlag zur ihrer Dienstzulage im Ausmaß von 8,58 vH des Gehaltes eines Richters der Gehaltsstufe 1 der Gehaltsgruppe I.
+(5) Folgenden Richtern gebührt ein Zuschlag zur Dienstzulage gemäß Abs. 2 in Hundertsätzen des Gehaltes eines Richters der Gehaltsstufe 1 der Gehaltsgruppe I:
+Hundert-
+satz
+1. Vorsteher eines Bezirksgerichtes, bei dem zumindest
+eine ganze Richterplanstelle und 0,6
+Richterplanstellenanteile systemisiert sind ............. 6,00
+2. Vorsteher eines Bezirksgerichtes, bei dem zumindest
+drei ganze Richterplanstellen systemisiert sind ......... 8,70
+3. a) Vorsteher eines Bezirksgerichtes, bei dem zumindest
+10 ganze Richterplanstellen systemisiert sind,
+b) Vizepräsidenten eines Gerichtshofes erster Instanz,
+c) Vizepräsidenten eines Oberlandesgerichtes ........... 11,35
+4. a) Vorsteher eines Bezirksgerichtes, bei dem zumindest
+20 ganze Richterplanstellen systemisiert sind,
+ausgenommen der Vorsteher des Bezirksgerichtes
+Innere Stadt Wien,
+b) Präsidenten eines Gerichtshofes erster Instanz ...... 14,12.
 
 ## § 169a
 <!-- {"label":"§ 169a","id":"NOR12116670","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
