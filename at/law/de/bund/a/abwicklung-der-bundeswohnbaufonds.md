@@ -30,19 +30,19 @@ erforderlich ist.
 (7) Die Auflösung der Fonds bleibt einer besonderen bundesgesetzlichen Regelung vorbehalten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12151566","since":"1989-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR12152928","since":"1992-01-11","amended_by":"BGBl. Nr. 14/1992"} -->
 
-Rechnungslegung
+**Rechnungslegung**
 § 2. (1) Die Fonds haben einen gemeinsamen Jahresabschluß (Bilanz und Gewinn- und Verlustrechnung) zu erstellen.
 (2) Der Jahresabschluß hat den Grundsätzen ordnungsgemäßer Buchführung zu entsprechen.
-(3) Der Jahresabschluß ist unter Einbeziehung der Buchführung durch einen oder mehrere sachverständige Prüfer (Abschlußprüfer) zu prüfen. Die Abschlußprüfer werden durch die Fonds gemeinsam bestellt. Als Abschlußprüfer dürfen nur beeidete Wirtschaftsprüfer und Steuerberater oder Wirtschaftsprüfungs- und Steuerberatungsgesellschaften bestellt werden. Die Abschlußprüfer haben unter sinngemäßer Anwendung des § 139 des Aktiengesetzes 1965, BGBl. Nr. 98, über das Ergebnis der Prüfung schriftlich zu berichten. Sind nach dem abschließenden Ergebnis der Prüfung keine Einwendungen zu erheben, so haben die Abschlußprüfer dies durch einen Vermerk zu bestätigen, der zu datieren ist. Sind Einwendungen zu erheben, so haben die Abschlußprüfer die Bestätigung zu versagen oder einzuschränken. Die Verantwortlichkeit der Abschlußprüfer richtet sich sinngemäß nach § 141 des Aktiengesetzes 1965.
+(3) Der Jahresabschluß ist unter Einbeziehung der Buchführung durch einen oder mehrere sachverständige Prüfer (Abschlußprüfer) zu prüfen. Die Abschlußprüfer werden durch die Fonds gemeinsam bestellt. Als Abschlußprüfer dürfen nur beeidete Wirtschaftsprüfer und Steuerberater oder Wirtschaftsprüfungs- und Steuerberatungsgesellschaften bestellt werden. Die Abschlußprüfer haben unter sinngemäßer Anwendung des § 273 des Handelsgesetzbuches in der jeweils geltenden Fassung, über das Ergebnis der Prüfung schriftlich zu berichten. Sind nach dem abschließenden Ergebnis der Prüfung keine Einwendungen zu erheben, so haben die Abschlußprüfer dies durch einen Vermerk zu bestätigen, der zu datieren ist. Sind Einwendungen zu erheben, so haben die Abschlußprüfer die Bestätigung zu versagen oder einzuschränken. Die Verantwortlichkeit der Abschlußprüfer richtet sich sinngemäß nach § 275 des Handelsgesetzbuches in der jeweils geltenden Fassung.
 (4) Der geprüfte und mit einem Bestätigungsvermerk versehene Jahresabschluß sowie der Prüfungsbericht sind bis zum 30. Juni des Folgejahres dem Bundesminister für Finanzen und den Ländern zur Kenntnis zu bringen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12151567","since":"1990-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR12152929","since":"1992-01-11","amended_by":"BGBl. Nr. 14/1992"} -->
 
 Verfügung über Jahresüberschüsse
-§ 3. Ein sich aus dem jeweiligen Jahresabschluß gemäß § 2 ergebender Jahresüberschuß ist nach Ausgleich mit einem allfälligen Verlustvortrag bis längstens 31. Juli eines jeden Jahres zu einem Drittel an den Bund und zu zwei Dritteln an die Länder zu überweisen. Der auf die Länder entfallende Betrag ist nach dem im Jahr der Überweisung geltenden Schlüssel gemäß § 2 Abs. 2 des Wohnbauförderungs-Zweckzuschußgesetzes 1989, BGBl. Nr. 691/1988, auf die Länder aufzuteilen.
+§ 3. Ein sich aus dem jeweiligen Jahresabschluß gemäß § 2 ergebender Jahresüberschuß ist nach Ausgleich mit einem allfälligen Verlustvortrag bis längstens 31. Juli eines jeden Jahres zu einem Drittel an den Bund und zu zwei Dritteln an die Länder zu überweisen. Der auf die Länder entfallende Betrag ist nach dem im Jahr der Überweisung geltenden Schlüssel gemäß § 2 Abs. 2 des Wohnbauförderungs-Zweckzuschußgesetzes 1989, BGBl. Nr. 691/1988, auf die Länder aufzuteilen. Ab dem Geschäftsjahr 1992 gebühren die Jahresüberschüsse zur Gänze den Ländern.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12151568","since":"1989-01-01"} -->
@@ -90,13 +90,14 @@ Verfügung über Jahresüberschüsse
 § 10. (Anm.: Änderung des Bundesgesetzes, mit dem Bestimmungen über den Bundes-Wohn- und Siedlungsfonds und den Wohnhaus-Wiederaufbau- und Stadterneuerungsfonds getroffen sowie das Wohnbauförderungsgesetz 1984 und das Bundesfinanzgesetz 1988 geändert werden, BGBl. Nr. 373/1988)
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12151575","since":"1989-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR12152930","since":"1992-01-11","amended_by":"BGBl. Nr. 14/1992"} -->
 
 **VI. ABSCHNITT**
 **Schlußbestimmungen**
 § 11. (1) Dieses Bundesgesetz tritt, soweit Abs. 2 und 3 nicht anderes bestimmen, mit 1. Jänner 1989 in Kraft.
-(2) § 3 tritt mit 1. Jänner 1990 in Kraft.
+(2) § 3 tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1990 in Kraft.
 (3) (Verfassungsbestimmung) § 6 tritt mit 1. Jänner 1989 in Kraft.
+(4) § 2 Abs. 3 und § 3 letzter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 14/1992 treten mit dem Ablauf des Tages in Kraft an dem das zuletzt genannte Bundesgesetz kundgemacht worden ist.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12151576","since":"1989-01-01"} -->
