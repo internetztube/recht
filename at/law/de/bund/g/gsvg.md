@@ -1058,6 +1058,11 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 (3) § 128 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 474/1992 ist in allen Fällen anzuwenden, in denen das Kind das 18. Lebensjahr nach dem 31. Dezember 1987 vollendet.
 (4) § 128 Abs. 2 Z 1 erster Halbsatz in der vor dem 1. September 1992 geltenden Fassung, ist in allen Fällen weiter anzuwenden, in denen das Kind das 18. Lebensjahr vor dem 1. September 1992 vollendet hat und eine im § 1 des Studienförderungsgesetzes 1983, BGBl. Nr. 436, genannte Einrichtung besucht hat.
 
+## § 258
+<!-- {"label":"§ 258","id":"NOR12098770","since":"1993-01-13","amended_by":"BGBl. Nr. 17/1993"} -->
+
+§ 258. Die Abs. 1 und 2 des § 150 in der Fassung des Bundesgesetzes BGBl. Nr. 17/1993 treten mit 1. Jänner 1993 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161314","since":"1991-12-28"} -->
 
