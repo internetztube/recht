@@ -64,11 +64,11 @@ Eingaben
 (2) Die technischen Voraussetzungen für die Veranlassung der Abbuchung und Einziehung von Gerichtsgebühren liegen ab dem Zeitpunkt vor, ab dem zumindest ein Datensichtgerät und ein Drucker verfügbar sind, von denen aus ein Zugriff auf einen der im Netzwerk Justiz eingerichteten Zwischenrechner möglich ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12034867","since":"1989-12-16"} -->
+<!-- {"label":"§ 10","id":"NOR12035379","since":"1990-09-01"} -->
 
 § 10. (1) Bezirksgerichte, bei denen die technischen Voraussetzungen (§ 9 Abs. 2) nicht gegeben sind, haben sich zur Veranlassung der Abbuchung und Einziehung der Gerichtsgebühren an das Bezirksgericht am Sitz des übergeordneten Landes- oder Kreisgerichts zu wenden.
 (2) Gerichtshöfe, bei denen die technischen Voraussetzungen (§ 9 Abs. 2) nicht gegeben sind, haben sich zur Veranlassung der Abbuchung und Einziehung der Gerichtsgebühren an das Bezirksgericht an ihrem Sitz zu wenden; das Handelsgericht Wien hat sich an das Bezirksgericht für Handelssachen Wien, das Landesgericht für Strafsachen Wien und der Jugendgerichtshof Wien an das Bezirksgericht Innere Stadt Wien, das Landesgericht für Strafsachen Graz und das Jugendgericht Graz an das Bezirksgericht für Zivilrechtssachen Graz zu wenden.
-(3) § 2 Abs. 2 und Abs. 3 der Drittschuldneranfrage-Verordnung, BGBl. Nr. 452/1986, ist sinngemäß anzuwenden.
+(3) § 3 Abs. 2 und Abs. 3 der Drittschuldneranfrage-Verordnung, BGBl. Nr. 452/1986, ist sinngemäß anzuwenden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12034868","since":"1989-12-16"} -->
