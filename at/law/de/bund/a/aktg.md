@@ -521,30 +521,30 @@ Die Aktionäre und ihre Vormänner können von ihren Leistungspflichten nach den
 Ist die Ausübung von Rechten aus der Aktie davon abhängig, daß der Aktionär während eines bestimmten Zeitraums Inhaber der Aktie gewesen ist, so steht dem Eigentum ein Anspruch auf Übereignung gegen ein Kreditinstitut gleich. Die Eigentumszeit eines Rechtsvorgängers wird dem Aktionär zugerechnet, wenn er die Aktie unentgeltlich von seinem Treuhänder, als Gesamtrechtsnachfolger, bei Auseinandersetzung einer Gemeinschaft oder im Zug einer durch die Versicherungsaufsichtsbehörde genehmigten Vermögensübertragung erworben hat.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12040780","since":"1999-08-20","amended_by":"BGBl. I Nr. 187/1999"} -->
+<!-- {"label":"§ 65","id":"NOR40017662","since":"2001-05-01","amended_by":"BGBl. I Nr. 42/2001"} -->
 
 **Erwerb eigener Aktien**
 § 65. (1) Die Gesellschaft darf eigene Aktien nur erwerben,
 - 1. wenn es zur Abwendung eines schweren, unmittelbar bevorstehenden Schadens notwendig ist;
 - 2. wenn der Erwerb unentgeltlich oder in Ausführung einer Einkaufskommission durch ein Kreditinstitut erfolgt;
 - 3. durch Gesamtrechtsnachfolge;
-- 4. wenn die Aktien Arbeitnehmern der Gesellschaft oder eines mit ihr verbundenen Unternehmens, die nicht leitende Angestellte, Mitglieder des Vorstands oder des Aufsichtsrats sind, zum Erwerb angeboten und die Aktien innerhalb eines Jahres nach ihrem Erwerb ausgegeben werden sollen;
-- 5. auf Grund einer Genehmigung der Hauptversammlung, wenn die Aktien Arbeitnehmern der Gesellschaft oder eines mit ihr verbundenen Unternehmens mit einer längeren als der in Z 4 vorgesehenen Ausgabefrist oder wenn sie leitenden Angestellten, Mitgliedern des Vorstands oder des Aufsichtsrats der Gesellschaft oder eines mit ihr verbundenen Unternehmens zum Erwerb angeboten werden sollen; der Beschluß über die Genehmigung hat die Höchstzahl der zu erwerbenden Aktien, die Geltungsdauer der Genehmigung, die 18 Monate nicht überschreiten darf, den niedrigsten und den höchsten Gegenwert und den Plan für die Ausgabe der Aktien einschließlich der Zeit, innerhalb der sie auszugeben sind, festzulegen; bei Ausgabe von Aktien an Arbeitnehmer mit einer längeren als der in Z 4 vorgesehenen Ausgabefrist bedarf der Beschluß des vorangehenden Abschlusses einer Vereinbarung mit den Arbeitnehmern oder dem Betriebsrat;
-- 6. zur Entschädigung von Minderheitsaktionären, soweit dies gesetzlich vorgesehen ist;
-- 7. auf Grund eines Beschlusses der Hauptversammlung zur Einziehung nach den Vorschriften über die Herabsetzung des Grundkapitals;
-- 8. wenn sie ein Kreditinstitut ist, auf Grund einer Genehmigung der Hauptversammlung zum Zweck des Wertpapierhandels; der Beschluß über die Genehmigung muß bestimmen, daß der Handelsbestand der zu diesem Zweck zu erwerbenden Aktien fünf von Hundert des Grundkapitals am Ende jeden Tages nicht übersteigen darf und muß den niedrigsten und den höchsten Gegenwert festlegen; die Ermächtigung darf höchstens 18 Monate gelten;
-- 9. auf Grund einer höchstens 18 Monate geltenden Ermächtigung der Hauptversammlung, wenn die Aktien der Gesellschaft an einer Wertpapierbörse im Inland, in einem Vertragsstaat oder sonstigen Vollmitgliedstaat der OECD amtlich notieren oder an einem anderen anerkannten, geregelten, für das Publikum offenen und ordnungsgemäß funktionierenden Wertpapiermarkt in einem dieser Staaten gehandelt werden.
-(1a) Der zu veröffentlichende Beschluß der Hauptversammlung nach Abs. 1 Z 9 hat den Anteil der zu erwerbenden Aktien am Grundkapital, der zehn vom Hundert nicht übersteigen darf, die Geltungsdauer der Ermächtigung sowie den niedrigsten und den höchsten Gegenwert festzulegen, weiters die Pflicht zur Veröffentlichung des jeweiligen Rückkaufprogramms und insbesondere dessen Dauer. Auf Erwerb und Veräußerung ist § 47a anzuwenden, wobei Erwerb und Veräußerung über die Börse oder durch ein öffentliches Angebot diesem Erfordernis genügen. Die Hauptversammlung kann eine andere Art der Veräußerung beschließen; § 153 Abs. 3 und 4 ist in diesem Fall sinngemäß anzuwenden. Die Hauptversammlung kann den Vorstand auch ermächtigen, die eigenen Aktien ohne weiteren Hauptversammlungsbeschluß einzuziehen. Der Handel in eigenen Aktien ist als Zweck des Erwerbs eigener Aktien ausgeschlossen.
-(2) Der mit den von der Gesellschaft gemäß Abs. 1 Z 1, 4, 5, 8 und 9 erworbenen Aktien verbundene Anteil am Grundkapital darf zusammen mit den anderen eigenen Aktien, welche die Gesellschaft bereits erworben hat und noch besitzt, zehn von Hundert des Grundkapitals nicht übersteigen. In den Fällen des Abs. 1 Z 1, 4, 5, 6, 8 und 9 ist der Erwerb ferner nur zulässig, wenn die Gesellschaft die gemäß § 225 Abs. 5 HGB vorgeschriebene Rücklage für eigene Anteile bilden kann, ohne daß das Nettoaktivvermögen das Grundkapital und eine nach Gesetz oder Satzung gebundene Rücklage unterschreitet. In den Fällen des Abs. 1 Z 1, 2, 4, 5, 6, 8 und 9 ist der Erwerb überdies nur zulässig, wenn auf die Aktien der Ausgabebetrag voll geleistet ist.
-(3) Im Fall des Abs. 1 Z 1 und 9 hat der Vorstand die nächste Hauptversammlung über die Gründe und den Zweck des Erwerbs, über die Zahl der erworbenen Aktien, bei Nennbetragsaktien über deren Nennbetrag, bei Stückaktien über deren anteiligen Betrag des Grundkapitals sowie jeweils über den auf die Aktien entfallenden Anteil am Grundkapital und über den Gegenwert der Aktien zu unterrichten.
-(4) Die Wirksamkeit des Erwerbs eigener Aktien wird durch einen Verstoß gegen Abs. 1, 1a oder 2 nicht berührt. Ein schuldrechtliches Geschäft über den Erwerb eigener Aktien ist rechtsunwirksam, soweit der Erwerb gegen Abs. 1, 1a oder 2 verstößt.
+- 4. auf Grund einer höchstens 18 Monate geltenden Ermächtigung der Hauptversammlung, wenn die Aktien Arbeitnehmern, leitenden Angestellten und Mitgliedern des Vorstands oder Aufsichtsrats der Gesellschaft oder eines mit ihr verbundenen Unternehmens zum Erwerb angeboten werden sollen;
+- 5. zur Entschädigung von Minderheitsaktionären, soweit dies gesetzlich vorgesehen ist;
+- 6. auf Grund eines Beschlusses der Hauptversammlung zur Einziehung nach den Vorschriften über die Herabsetzung des Grundkapitals;
+- 7. wenn sie ein Kreditinstitut ist, auf Grund einer Genehmigung der Hauptversammlung zum Zweck des Wertpapierhandels; der Beschluß über die Genehmigung muß bestimmen, daß der Handelsbestand der zu diesem Zweck zu erwerbenden Aktien fünf von Hundert des Grundkapitals am Ende jeden Tages nicht übersteigen darf und muß den niedrigsten und den höchsten Gegenwert festlegen; die Ermächtigung darf höchstens 18 Monate gelten;
+- 8. auf Grund einer höchstens 18 Monate geltenden Ermächtigung der Hauptversammlung, wenn die Aktien der Gesellschaft an einem geregelten Markt im Sinne des § 2 Z 37 BWG oder an einem anerkannten, für das Publikum offenen, ordnungsgemäß funktionierenden Wertpapiermarkt in einem Vollmitgliedstaat der OECD zugelassen sind. Der Handel in eigenen Aktien ist als Zweck des Erwerbs ausgeschlossen. Die Hauptversammlung kann den Vorstand auch ermächtigen, die eigenen Aktien ohne weiteren Hauptversammlungsbeschluss einzuziehen.
+(1a) Der Beschluss der Hauptversammlung nach Abs. 1 Z 4 und Z 8 hat den Anteil der zu erwerbenden Aktien am Grundkapital, die Geltungsdauer der Ermächtigung sowie den niedrigsten und den höchsten Gegenwert festzulegen. Börsenotierte Gesellschaften im Sinne von Abs. 1 Z 8 haben einen Beschluss gemäß Abs. 1 Z 4, 6 und 8 sowie unmittelbar vor der Durchführung das darauf beruhende Rückkaufprogramm, insbesondere dessen Dauer, zu veröffentlichen; dasselbe gilt sinngemäß für die Veräußerung eigener Aktien mit Ausnahme von Veräußerungen nach Abs. 1 Z 7.
+(1b) Auf Erwerb und Veräußerung eigener Aktien ist § 47a anzuwenden; Erwerb und Veräußerung über die Börse oder durch ein öffentliches Angebot genügen diesem Erfordernis. Die Hauptversammlung kann eine andere Art der Veräußerung beschließen; § 153 Abs. 3 und 4 ist in diesem Fall sinngemäß anzuwenden. Die Hauptversammlung kann den Vorstand zu einer anderen Art der Veräußerung auch ermächtigen; diesfalls sind die §§ 169 bis 171 sinngemäß anzuwenden. Keiner Beschlussfassung der Hauptversammlung bedarf die Veräußerung eigener Aktien zur Bedienung von Aktienoptionen des in Abs. 1 Z 4 genannten Personenkreises.
+(2) Der mit den von der Gesellschaft gemäß Abs. 1 Z 1, 4, 7 und 8 erworbenen Aktien verbundene Anteil am Grundkapital darf zusammen mit den anderen eigenen Aktien, welche die Gesellschaft bereits erworben hat und noch besitzt, zehn von Hundert des Grundkapitals nicht übersteigen. In den Fällen des Abs. 1 Z 1, 4, 5, 7 und 8 ist der Erwerb ferner nur zulässig, wenn die Gesellschaft die gemäß § 225 Abs. 5 HGB vorgeschriebene Rücklage für eigene Anteile bilden kann, ohne daß das Nettoaktivvermögen das Grundkapital und eine nach Gesetz oder Satzung gebundene Rücklage unterschreitet. In den Fällen des Abs. 1 Z 1, 2, 4, 5, 7 und 8 ist der Erwerb überdies nur zulässig, wenn auf die Aktien der Ausgabebetrag voll geleistet ist.
+(3) Der Vorstand hat die Hauptversammlung über den Bestand an eigenen Aktien, über die Gründe, den Zweck und die Art des Erwerbs und der Veräußerung eigener Aktien, über deren Zahl, bei Nennbetragsaktien über deren Nennbetrag, bei Stückaktien über deren anteiligen Betrag des Grundkapitals sowie jeweils über den auf die Aktien entfallenden Anteil am Grundkapital und über den Gegenwert der Aktien oder des Veräußerungspreises sowie über die Verwendung des Erlöses zu unterrichten.
+(4) Die Wirksamkeit des Erwerbs eigener Aktien wird durch einen Verstoß gegen Abs. 1, 1a, 1b oder 2 nicht berührt. Ein schuldrechtliches Geschäft über den Erwerb eigener Aktien ist rechtsunwirksam, soweit der Erwerb gegen Abs. 1, 1a, 1b oder 2 verstößt.
 (5) Aus eigenen Aktien stehen der Gesellschaft keine Rechte zu. Ein Tochterunternehmen (§ 228 Abs. 3 HGB) oder ein anderer, dem Aktien für Rechnung der Gesellschaft oder eines Tochterunternehmens (§ 228 Abs. 3 HGB) gehören, kann aus diesen Aktien das Stimmrecht und das Bezugsrecht nicht ausüben.
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR12040781","since":"1999-08-20","amended_by":"BGBl. I Nr. 187/1999"} -->
+<!-- {"label":"§ 65a","id":"NOR40017663","since":"2001-05-01","amended_by":"BGBl. I Nr. 42/2001"} -->
 
 **Veräußerung und Einziehung eigener Aktien**
-§ 65a. (1) Hat die Gesellschaft eigene Aktien entgegen § 65 Abs. 1, 1a oder 2 erworben, so müssen sie innerhalb eines Jahres nach ihrem Erwerb veräußert werden. Aktien, die die Gesellschaft nach § 65 Abs. 1 Z 4 erworben und nicht binnen eines Jahres an die Arbeitnehmer ausgegeben hat, müssen innerhalb eines weiteren Jahres veräußert werden.
+§ 65a. (1) Hat die Gesellschaft eigene Aktien entgegen § 65 Abs. 1, 1a, 1b oder 2 erworben, so müssen sie innerhalb eines Jahres nach ihrem Erwerb veräußert werden.
 (2) Entfallen auf die zulässigerweise erworbenen Aktien mehr als zehn von Hundert des Grundkapitals, so ist der übersteigende Anteil innerhalb von drei Jahren nach dem Erwerb zu veräußern.
 (3) Sind eigene Aktien innerhalb der in Abs. 1 und 2 vorgesehenen Fristen nicht veräußert worden, so sind sie gemäß § 192 einzuziehen.
 
@@ -556,11 +556,11 @@ Ist die Ausübung von Rechten aus der Aktie davon abhängig, daß der Aktionär 
 (2) Ein Verstoß gegen Abs. 1 macht die Verpfändung eigener Aktien nicht rechtsunwirksam. Das schuldrechtliche Geschäft über die Verpfändung ist rechtsunwirksam, soweit die Verpfändung gegen Abs. 1 verstößt.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12040782","since":"1999-08-20","amended_by":"BGBl. I Nr. 187/1999"} -->
+<!-- {"label":"§ 66","id":"NOR40017664","since":"2001-05-01","amended_by":"BGBl. I Nr. 42/2001"} -->
 
 **Erwerb eigener Aktien durch Dritte**
 § 66. (1) Ein Tochterunternehmen (§ 228 Abs. 3 HGB) darf an Aktien der Gesellschaft nur nach den vorstehenden Vorschriften Eigentum oder Pfandrecht erwerben. Gleiches gilt für den Erwerb und die Inpfandnahme durch einen anderen, der im eigenen Namen, jedoch für Rechnung der Gesellschaft oder eines Tochterunternehmens handelt. Bei der Berechnung des Anteils am Grundkapital gemäß § 65 Abs. 2 erster Satz und § 65a Abs. 2 gelten diese Aktien als Aktien der Gesellschaft. Im übrigen gelten § 65 Abs. 3 und 4 sowie §§ 65a, 65b und 66a sinngemäß.
-(2) Ein Rechtsgeschäft zwischen der Gesellschaft oder einem Tochterunternehmen (§ 228 Abs. 3 HGB) und einem anderen, das auf den Erwerb eigener Aktien auf Rechnung der Gesellschaft oder des Tochterunternehmens (§ 228 Abs. 3 HGB) gerichtet ist, ist rechtsunwirksam, soweit dadurch gegen Abs. 1 sowie § 65 Abs. 1, 1a oder 2 verstoßen wird. Dies gilt auch für Rechtsgeschäfte mit einem Dritten, die auf Rechnung der Gesellschaft oder des Tochterunternehmens gehen und durch Inpfandnahme eigener Aktien besichert werden sollen. § 65b gilt sinngemäß.
+(2) Ein Rechtsgeschäft zwischen der Gesellschaft oder einem Tochterunternehmen (§ 228 Abs. 3 HGB) und einem anderen, das auf den Erwerb eigener Aktien auf Rechnung der Gesellschaft oder des Tochterunternehmens (§ 228 Abs. 3 HGB) gerichtet ist, ist rechtsunwirksam, soweit dadurch gegen Abs. 1 sowie § 65 Abs. 1, 1a, 1b oder 2 verstoßen wird. Dies gilt auch für Rechtsgeschäfte mit einem Dritten, die auf Rechnung der Gesellschaft oder des Tochterunternehmens gehen und durch Inpfandnahme eigener Aktien besichert werden sollen. § 65b gilt sinngemäß.
 
 ## § 66a
 <!-- {"label":"§ 66a","id":"NOR12038693","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -776,14 +776,14 @@ von mehr als .... 3 500 000 Euro ... zwanzig.
 § 91. Der Vorstand hat jeden Wechsel der Aufsichtsratsmitglieder unverzüglich zur Eintragung in das Firmenbuch anzumelden.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12039578","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 92","id":"NOR40017665","since":"2001-05-01","amended_by":"BGBl. I Nr. 42/2001"} -->
 
 § 92. Innere Ordnung des Aufsichtsrats
 (1) Der Aufsichtsrat hat nach näherer Bestimmung der Satzung aus seiner Mitte einen Vorsitzenden und mindestens einen Stellvertreter zu wählen. Der Vorstand hat zum Firmenbuch anzumelden, wer gewählt ist.
 (2) Über die Verhandlungen und Beschlüsse des Aufsichtsrats ist eine Niederschrift anzufertigen, die der Vorsitzende oder sein Stellvertreter zu unterzeichnen hat.
 (3) Beschlußfassungen durch schriftliche Stimmabgabe sind nur zulässig, wenn kein Mitglied diesem Verfahren widerspricht.
-(4) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen. Besteht der Aufsichtsrat aus mehr als fünf Mitgliedern, so ist zur Prüfung und Vorbereitung der Feststellung des Jahresabschlusses jedenfalls ein Ausschuß zu bestellen. Die gemäß § 110 ArbVG, BGBl. Nr. 22/1974, in der jeweils geltenden Fassung, in den Aufsichtsrat entsandten Mitglieder des Betriebsrats haben Anspruch darauf, daß in jedem Ausschuß des Aufsichtsrats mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen der Gesellschaft und Mitgliedern des Vorstands betreffen, ausgenommen Beschlüsse auf Bestellung oder Widerruf der Bestellung eines Vorstandsmitglieds.
-(5) Der Aufsichtsrat oder sein Ausschuß ist nur dann beschlußfähig, wenn an der Sitzung mindestens drei Mitglieder teilnehmen (§ 95 Abs. 6 Satz 2 zweiter Halbsatz). Die Satzung kann eine höhere Zahl festsetzen. Die Beschlußfähigkeit eines Ausschusses, dem weniger als drei Aufsichtsratsmitglieder angehören, ist bei Anwesenheit seiner sämtlichen Mitglieder gegeben.
+(4) Der Aufsichtsrat kann aus seiner Mitte einen oder mehrere Ausschüsse bestellen, namentlich zu dem Zweck, seine Verhandlungen und Beschlüsse vorzubereiten oder die Ausführung seiner Beschlüsse zu überwachen. Besteht der Aufsichtsrat aus mehr als fünf Mitgliedern, so ist zur Prüfung und Vorbereitung der Feststellung des Jahresabschlusses jedenfalls ein Ausschuß zu bestellen. Die gemäß § 110 ArbVG, BGBl. Nr. 22/1974, in der jeweils geltenden Fassung, in den Aufsichtsrat entsandten Mitglieder des Betriebsrats haben Anspruch darauf, daß in jedem Ausschuß des Aufsichtsrats mindestens ein von ihnen namhaft gemachtes Mitglied Sitz und Stimme hat; dies gilt nicht für Sitzungen und Abstimmungen, die die Beziehungen zwischen der Gesellschaft und Mitgliedern des Vorstands betreffen, ausgenommen Beschlüsse auf Bestellung oder Widerruf der Bestellung eines Vorstandsmitglieds sowie auf Einräumung von Optionen auf Aktien der Gesellschaft.
+(5) Der Aufsichtsrat oder sein Ausschuß ist nur dann beschlußfähig, wenn an der Sitzung mindestens drei Mitglieder teilnehmen (§ 95 Abs. 7 Satz 2 zweiter Halbsatz). Die Satzung kann eine höhere Zahl festsetzen. Die Beschlußfähigkeit eines Ausschusses, dem weniger als drei Aufsichtsratsmitglieder angehören, ist bei Anwesenheit seiner sämtlichen Mitglieder gegeben.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12039579","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
@@ -804,7 +804,7 @@ Ausschüsse
 (3) Der Aufsichtsrat muß mindestens viermal im Geschäftsjahr eine Sitzung abhalten. Die Sitzungen haben vierteljährlich stattzufinden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR12039581","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 95","id":"NOR40017666","since":"2001-05-01","amended_by":"BGBl. I Nr. 42/2001"} -->
 
 § 95. Aufgaben und Rechte des Aufsichtsrats
 (1) Der Aufsichtsrat hat die Geschäftsführung zu überwachen.
@@ -821,9 +821,11 @@ Ausschüsse
 - 7. die Aufnahme und Aufgabe von Geschäftszweigen und Produktionsarten;
 - 8. die Festlegung allgemeiner Grundsätze der Geschäftspolitik;
 - 9. die Festlegung von Grundsätzen über die Gewährung von Gewinn- oder Umsatzbeteiligungen und Pensionszusagen an leitende Angestellte im Sinne des § 80 Abs. 1;
-- 10. die Erteilung der Prokura.
+- 10. die Einräumung von Optionen auf Aktien der Gesellschaft an Arbeitnehmer und leitende Angestellte der Gesellschaft oder eines mit ihr verbundenen Unternehmens sowie an Mitglieder des Vorstands und des Aufsichtsrats von verbundenen Unternehmen;
+- 11. die Erteilung der Prokura.
 Zu den in den Z 1 und 2 genannten Geschäften kann die Satzung oder der Aufsichtsrat Betragsgrenzen festsetzen, zu den in den Z 4, 5 und 6 genannten Geschäften haben die Satzung oder der Aufsichtsrat eine Betragsgrenze festzusetzen. Die Satzung oder der Aufsichtsrat kann auch anordnen, daß bestimmte Arten von Geschäften nur mit Zustimmung des Aufsichtsrats vorgenommen werden sollen.
-(6) Die Aufsichtsratsmitglieder können ihre Obliegenheiten nicht durch andere ausüben lassen. Die Satzung kann aber zulassen, daß ein Aufsichtsratsmitglied ein anderes schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betraut; ein so vertretenes Mitglied ist bei der Feststellung der Beschlußfähigkeit einer Sitzung (§ 92 Abs. 5) nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
+(6) Sollen Optionen, die mit eigenen Aktien oder mit Aktien von dritten nicht unter § 66 fallenden Personen bedient werden, Arbeitnehmern oder leitenden Angestellten der Gesellschaft oder eines mit ihr verbundenen Unternehmens eingeräumt werden, so hat der Vorstand, sollen sie Vorstandsmitgliedern der Gesellschaft oder eines verbundenen Unternehmens eingeräumt werden, so hat der Aufsichtsrat spätestens zwei Wochen vor Zustandekommen des Aufsichtsratsbeschlusses einen Bericht gemäß § 159 Abs. 2 Z 3 zu veröffentlichen.
+(7) Die Aufsichtsratsmitglieder können ihre Obliegenheiten nicht durch andere ausüben lassen. Die Satzung kann aber zulassen, daß ein Aufsichtsratsmitglied ein anderes schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betraut; ein so vertretenes Mitglied ist bei der Feststellung der Beschlußfähigkeit einer Sitzung (§ 92 Abs. 5) nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12038694","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
@@ -840,12 +842,12 @@ Zu den in den Z 1 und 2 genannten Geschäften kann die Satzung oder der Aufsicht
 (2) Der Aufsichtsrat kann, wenn die Verantwortlichkeit eines seiner Mitglieder in Frage kommt, ohne und selbst gegen den Beschluß der Hauptversammlung gegen die Vorstandsmitglieder klagen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12027343","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 98","id":"NOR40017667","since":"2001-05-01","amended_by":"BGBl. I Nr. 42/2001"} -->
 
 § 98. Vergütung der Aufsichtsratsmitglieder
 (1) Den Aufsichtsratsmitgliedern kann für ihre Tätigkeit eine mit ihren Aufgaben und mit der Lage der Gesellschaft in Einklang stehende Vergütung gewährt werden. Ist die Vergütung in der Satzung festgesetzt, so kann eine Satzungsänderung, durch die die Vergütung herabgesetzt wird, von der Hauptversammlung mit einfacher Stimmenmehrheit beschlossen werden.
 (2) Den Mitgliedern des ersten Aufsichtsrats kann nur die Hauptversammlung eine Vergütung für ihre Tätigkeit bewilligen. Der Beschluß kann erst in der Hauptversammlung gefaßt werden, die über die Entlastung des ersten Aufsichtsrats beschließt.
-(3) (Anm.: Aufgehoben durch Art. II Z 7 BGBl. Nr. 475/1990)
+(3) Sollen mit eigenen Aktien oder mit Aktien von dritten nicht unter § 66 fallenden Personen zu bedienende Optionen Aufsichtsratsmitgliedern der Gesellschaft oder eines verbundenen Unternehmens eingeräumt werden, so hat der Vorstand der Hauptversammlung einen Bericht gemäß § 159 Abs. 2 Z 3 zu erstatten und offenzulegen.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12027344","since":"1966-01-01"} -->
@@ -1190,14 +1192,14 @@ Der Zeichnungsschein ist doppelt auszustellen; er hat zu enthalten:
 (4) Jede nicht im Zeichnungsschein enthaltene Beschränkung ist der Gesellschaft gegenüber unwirksam.
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR12038703","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 153","id":"NOR40017668","since":"2001-05-01","amended_by":"BGBl. I Nr. 42/2001"} -->
 
 § 153. Bezugsrecht
 (1) Jedem Aktionär muß auf sein Verlangen ein seinem Anteil an dem bisherigen Grundkapital entsprechender Teil der neuen Aktien zugeteilt werden. Für die Ausübung des Bezugsrechts ist eine Frist von mindestens zwei Wochen zu bestimmen.
 (2) Der Vorstand hat den Ausgabebetrag und zugleich eine nach Abs. 1 bestimmte Frist in den Bekanntmachungsblättern zu veröffentlichen.
 (3) Das Bezugsrecht kann ganz oder teilweise nur im Beschluß über die Erhöhung des Grundkapitals ausgeschlosssen werden. In diesem Fall bedarf der Beschluß neben den in Gesetz oder Satzung für die Kapitalerhöhung aufgestellten Erfordernissen einer Mehrheit, die mindestens drei Viertel des bei der Beschlußfassung vertretenen Grundkapitals umfaßt. Die Satzung kann diese Mehrheit durch eine größere Kapitalmehrheit ersetzen und noch andere Erfordernisse aufstellen.
-(4) Ein Beschluß, durch den das Bezugsrecht ganz oder teilweise ausgeschlossen wird, kann nur gefaßt werden, wenn diese Ausschließung ausdrücklich und fristgemäß (§ 108 Abs. 2) angekündigt worden ist. Der Vorstand hat der Hauptversammlung einen schriftlichen Bericht über den Grund für den teilweisen oder vollständigen Ausschluß des Bezugsrechts vorzulegen; in dem Bericht ist der vorgeschlagene Ausgabebetrag zu begründen.
-(5) Die vorrangige Ausgabe von Aktien an Arbeitnehmer der Gesellschaft oder eines mit ihr verbundenen Unternehmens (§ 228 Abs. 3 HGB) stellt einen ausreichenden Grund für den Ausschluß des Bezugsrechts dar.
+(4) Ein Beschluß, durch den das Bezugsrecht ganz oder teilweise ausgeschlossen wird, kann nur gefaßt werden, wenn diese Ausschließung ausdrücklich und fristgemäß (§ 108 Abs. 2) angekündigt worden ist. Der Vorstand hat der Hauptversammlung einen schriftlichen Bericht über den Grund für den teilweisen oder vollständigen Ausschluß des Bezugsrechts vorzulegen; in dem Bericht ist der vorgeschlagene Ausgabebetrag zu begründen. Sollen die neuen Aktien zur Bedienung von Aktienoptionen an Arbeitnehmer, leitende Angestellte und Mitglieder des Vorstands oder des Aufsichtsrats der Gesellschaft oder eines mit ihr verbundenen Unternehmens verwendet werden, so hat der Bericht § 159 Abs. 2 Z 3 zu entsprechen.
+(5) Die vorrangige Ausgabe von Aktien an Arbeitnehmer, leitende Angestellte und Mitglieder des Vorstands oder des Aufsichtsrats der Gesellschaft oder eines mit ihr verbundenen Unternehmens stellt einen ausreichenden Grund für den Ausschluss des Bezugsrechts dar.
 (6) Als Ausschluß des Bezugsrechts ist es nicht anzusehen, wenn nach dem Beschluß über die Kapitalerhöhung die neuen Aktien von einem Kreditinstitut mit der Verpflichtung übernommen werden sollen, sie den Aktionären zum Bezug anzubieten. Der Vorstand hat das mittelbare Bezugsangebot unter Angabe des für die Aktien zu leistenden Entgelts und einer für die Annahme gesetzten Frist in den Bekanntmachungsblättern bekanntzumachen.
 
 ## § 154
@@ -1240,16 +1242,21 @@ Mit der Eintragung der Durchführung der Erhöhung des Grundkapitals ist das Gru
 Die neuen Anteilscheine können vor Eintragung der Durchführung der Erhöhung des Grundkapitals nicht übertragen, neue Aktien und Zwischenscheine können vorher nicht ausgegeben werden. Die vorher ausgegebenen neuen Aktien und Zwischenscheine sind nichtig; für den Schaden aus der Ausgabe sind die Ausgeber den Besitzern als Gesamtschuldner verantwortlich.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR12040532","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
+<!-- {"label":"§ 159","id":"NOR40017669","since":"2001-05-01","amended_by":"BGBl. I Nr. 42/2001"} -->
 
 Zweiter Unterabschnitt
 **Bedingte Kapitalerhöhung**
 § 159. Voraussetzungen
 (1) Die Hauptversammlung kann eine Erhöhung des Grundkapitals beschließen, die nur so weit durchgeführt werden soll, als von einem unentziehbaren Umtausch- oder Bezugsrecht Gebrauch gemacht wird, das die Gesellschaft auf die neuen Aktien (Bezugsaktien) einräumt (bedingte Kapitalerhöhung).
-(2) Die bedingte Kapitalerhöhung darf nur zum Zweck der Gewährung von Umtausch- oder Bezugsrechten an Gläubiger von Wandelschuldverschreibungen oder zur Vorbereitung des Zusammenschlusses mehrerer Unternehmungen beschlossen werden.
-(3) Der Nennbetrag des bedingten Kapitals darf nicht höher sein als die Hälfte des zur Zeit des Beschlusses über die bedingte Kapitalerhöhung vorhandenen Grundkapitals. Bei Gesellschaften mit Stückaktien muß sich die Gesamtzahl der Aktien im Verhältnis des Erhöhungsbetrags zum bisherigen Grundkapital vergrößern.
-(4) Ein dem Beschluß über die bedingte Kapitalerhöhung entgegenstehender Beschluß der Hauptversammlung ist nichtig.
-(5) Die folgenden Vorschriften über das Bezugsrecht gelten sinngemäß für das Umtauschrecht.
+(2) Die bedingte Kapitalerhöhung darf nur zu folgenden Zwecken beschlossen werden:
+- 1. zur Gewährung von Umtausch- oder Bezugsrechten an Gläubiger von Wandelschuldverschreibungen;
+- 2. zur Vorbereitung des Zusammenschlusses mehrerer Unternehmungen;
+- 3. zur Einräumung von Aktienoptionen an Arbeitnehmer, leitende Angestellte und Mitglieder des Vorstands und Aufsichtsrats der Gesellschaft oder eines mit ihr verbundenen Unternehmens. Der Vorstand hat der Hauptversammlung einen schriftlichen Bericht zu erstatten, der zumindest folgende Punkte enthalten muss: die der Gestaltung der Aktienoptionen zugrunde liegenden Grundsätze und Leistungsanreize; Anzahl und Aufteilung der einzuräumenden und bereits eingeräumten Optionen auf Arbeitnehmer, leitende Angestellte und auf die einzelnen Organmitglieder unter Angabe der jeweils beziehbaren Anzahl an Aktien; die wesentlichen Bedingungen der Aktienoptionsverträge, insbesondere Ausübungspreis oder die Grundlagen oder die Formel seiner Berechnung; Laufzeit sowie zeitliche Ausübungsfenster, Übertragbarkeit der Optionen und allfällige Behaltefrist für bezogene Aktien. Im Fall der Gewährung von Aktienoptionen an Vorstandsmitglieder erstattet der Aufsichtsrat den Bericht. Der Bericht ist mindestens während der letzten vierzehn Tage vor dem Tag der Hauptversammlung zur Einsicht der Aktionäre im Geschäftsraum der Gesellschaft aufzulegen; auf Verlangen ist jedem Aktionär unverzüglich und kostenlos eine Abschrift des Berichts zu erteilen; in der Veröffentlichung der Tagesordnung sind die Aktionäre auf diese Rechte oder auf eine allfällige Veröffentlichung des Berichtes gemäß § 82 Abs. 9 BörseG hinzuweisen.
+(3) Zu einer bedingten Kapitalerhöhung für die Einräumung von Aktienoptionen an Arbeitnehmer, leitende Angestellte und Mitglieder des Vorstands kann die Hauptversammlung den Vorstand bis zu einem bestimmten Nennbetrag auch ermächtigen; die Entscheidung des Vorstands bedarf der Zustimmung des Aufsichtsrats. Der Vorstand hat einen Bericht gemäß Abs. 2 Z 3 spätestens zwei Wochen vor Zustandekommen des Aufsichtratsbeschlusses zu veröffentlichen. Die Ermächtigung kann höchstens für fünf Jahre erteilt werden.
+(4) Der Nennbetrag des bedingten Kapitals darf insgesamt die Hälfte, der Nennbetrag eines nach Abs. 2 Z 3 beschlossenen Kapitals dabei den zehnten Teil des zur Zeit des Beschlusses über die bedingte Kapitalerhöhung vorhandenen Grundkapitals nicht übersteigen. Bei Gesellschaften mit Stückaktien muss sich die Gesamtzahl der Aktien im Verhältnis des Erhöhungsbetrages zum bisherigen Grundkapital vergrößern.
+(5) Das Gesamtausmaß der auf Grund von Optionen der Arbeitnehmer, der leitenden Angestellten und der Vorstands- und Aufsichtsratsmitglieder der Gesellschaft oder eines verbundenen Unternehmens beziehbaren Aktien der Gesellschaft darf den fünften Teil des vorhandenen Grundkapitals nicht übersteigen.
+(6) Ein dem Beschluß über die bedingte Kapitalerhöhung entgegenstehender Beschluß der Hauptversammlung ist nichtig.
+(7) Die folgenden Vorschriften über das Bezugsrecht gelten sinngemäß für das Umtauschrecht.
 
 ## § 160
 <!-- {"label":"§ 160","id":"NOR12027405","since":"1966-01-01"} -->
@@ -1343,10 +1350,10 @@ Mit der Ausgabe der Bezugsaktien ist das Grundkapital erhöht.
 (3) Die neuen Aktien dürfen nicht ausgegeben werden, solange noch ausstehende Einlagen auf das bisherige Grundkapital geleistet werden können. Für Versicherungsgesellschaften kann die Satzung etwas anderes bestimmen. Stehen Einlagen in verhältnismäßig unerheblichem Umfang aus, so hindert dies die Ausgabe der neuen Aktien nicht. In der ersten Anmeldung der Durchführung der Erhöhung des Grundkapitals ist anzugeben, welche Einlagen auf das bisherige Grundkapital rückständig sind und warum sie nicht geleistet werden können.
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR12038711","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 171","id":"NOR40017670","since":"2001-05-01","amended_by":"BGBl. I Nr. 42/2001"} -->
 
 § 171. Bedingungen der Aktienausgabe
-(1) Über den Inhalt der Aktienrechte und die Bedingungen der Aktienausgabe entscheidet der Vorstand, soweit die Ermächtigung keine Bestimmungen enthält. Der Vorstand darf die Entscheidung nur mit Zustimmung des Aufsichtsrats treffen; gleiches gilt für die Entscheidung des Vorstands gemäß § 170 Abs. 2 über den Ausschluß des Bezugsrechts; der Vorstand hat hierüber in sinngemäßer Anwendung von § 153 Abs. 4 zweiter Satz einen Bericht spätestens eine Woche nach Beginn der Zeichnungsfrist zu veröffentlichen.
+(1) Über den Inhalt der Aktienrechte und die Bedingungen der Aktienausgabe entscheidet der Vorstand, soweit die Ermächtigung keine Bestimmungen enthält. Der Vorstand darf die Entscheidung nur mit Zustimmung des Aufsichtsrats treffen; gleiches gilt für die Entscheidung des Vorstands gemäß § 170 Abs. 2 über den Ausschluß des Bezugsrechts; der Vorstand hat hierüber in sinngemäßer Anwendung von § 153 Abs. 4 zweiter Satz spätestens zwei Wochen vor Zustandekommen des Aufsichtratsbeschlusses einen Bericht zu veröffentlichen; wird das genehmigte Kapital zur Bedienung von Aktienoptionen verwendet, so hat der Bericht auch die Angaben gemäß § 159 Abs. 2 Z 3 zu enthalten.
 (2) Sind Vorzugsaktien ohne Stimmrecht vorhanden, so können Aktien mit vorhergehenden oder gleichstehenden Rechten nur ausgegeben werden, wenn die Ermächtigung dies vorsieht.
 
 ## § 172
@@ -1570,12 +1577,12 @@ Mit der Eintragung des Beschlusses oder, wenn die Einziehung nachfolgt, mit der 
 (2) Für einen Schaden aus unbegründeter Anfechtung sind der Gesellschaft die Kläger, denen Vorsatz oder grobe Fahrlässigkeit zur Last fällt, als Gesamtschuldner verantwortlich.
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR12027444","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 199","id":"NOR40017671","since":"2001-05-01","amended_by":"BGBl. I Nr. 42/2001"} -->
 
 **ZWEITER ABSCHNITT**
 **Nichtigkeit**
 § 199. Nichtigkeitsgründe
-(1) Ein Beschluß der Hauptversammlung ist außer in den Fällen des § 159 Abs. 4, § 181 Abs. 2, § 188 Abs. 3 und § 189 Abs. 2 dieses Bundesgesetzes sowie des § 268 Abs. 1 HGB nur dann nichtig, wenn
+(1) Ein Beschluß der Hauptversammlung ist außer in den Fällen des § 159 Abs. 6, § 181 Abs. 2, § 188 Abs. 3 und § 189 Abs. 2 dieses Bundesgesetzes sowie des § 268 Abs. 1 HGB nur dann nichtig, wenn
 - 1. die Hauptversammlung nicht nach § 105 Abs. 1 und 2 einberufen ist, es sei denn, daß alle Aktionäre erschienen oder vertreten sind,
 - 2. er nicht nach § 111 Abs. 1, 2 und 4 beurkundet ist,
 - 3. er mit dem Wesen der Aktiengesellschaft unvereinbar ist oder durch seinen Inhalt Vorschriften verletzt, die ausschließlich oder überwiegend zum Schutz der Gläubiger der Gesellschaft oder sonst im öffentlichen Interesse gegeben sind,
