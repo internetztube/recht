@@ -789,9 +789,9 @@ Pflegedienstzulage
 Pflegedienst-Chargenzulage
 § 30c. (1) Beamten des Krankenpflegefachdienstes, die zur Ausübung von Tätigkeiten im Sinne des Krankenpflegegesetzes in der jeweils geltenden Fassung berechtigt sind, gebührt für die Dauer der Ausübung einer der im Abs. 2 angeführten Funktionen zusätzlich zur Pflegedienstzulage eine ruhegenußfähige Pflegedienst-Chargenzulage.
 (2) Die Pflegedienst-Chargenzulage beträgt monatlich
-- 1. für Stationspfleger und Stationsschwestern 2 082 S,
-- 2. für Oberpfleger und Oberschwestern 2 679 S,
-- 3. für Pflegevorsteher und Oberinnen 3 274 S.
+- 1. für Stationspfleger und Stationsschwestern 2 135 S,
+- 2. für Oberpfleger und Oberschwestern 2 747 S,
+- 3. für Pflegevorsteher und Oberinnen 3 357 S.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12098077","since":"1977-06-01","amended_by":"BGBl. Nr. 318/1977"} -->
@@ -863,7 +863,7 @@ Omnibuslenkerzulage
 § 38a. (1) Dem Beamten des Mittleren Post- und Fernmeldedienstes gebührt,
 - 1. solange er ständig als Omnibuslenker verwendet wird,
 - 2. wenn er infolge eines im Omnibuslenkerdienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann,
-eine Omnibuslenkerzulage von 737 S.
+eine Omnibuslenkerzulage von 756 S.
 (2) Von der Omnibuslenkerzulage und dem der Omnibuslenkerzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 39
@@ -1982,13 +1982,13 @@ zurückgelegte Zeit bis zum Höchstausmaß von vier Jahren für die Vorrückung 
 <!-- {"label":"§ 73a","id":"NOR12108260","since":"1994-01-01"} -->
 
 Besondere Dienstzulage
-§ 73a. Den Wachebeamten gebührt eine ruhegenußfähige besondere Dienstzulage. Sie beträgt in der Verwendungsgruppe W 3 1 004 S, in der Verwendungsgruppe W 2 1 059 S und in der Verwendungsgruppe W 1 1 257 S.
+§ 73a. Den Wachebeamten gebührt eine ruhegenußfähige besondere Dienstzulage. Sie beträgt in der Verwendungsgruppe W 3 1 030 S, in der Verwendungsgruppe W 2 1 086 S und in der Verwendungsgruppe W 1 1 289 S.
 
 ## § 73b
 <!-- {"label":"§ 73b","id":"NOR12108261","since":"1994-01-01"} -->
 
 Dienstzulage
-§ 73b. (1) Dem exekutivdiensttauglichen Wachebeamten der Verwendungsgruppe W 2, der eine in der Anlage 1 Z 12.3 zum BDG 1979 angeführte Grundausbildung erfolgreich absolviert hat und ständig mit der Wahrnehmung der Aufgaben einer im Abs. 2 angeführten Richtverwendung oder einer gemäß Abs. 3 gleichzuhaltenden Verwendung betraut ist, ist für die Dauer der Betrauung mit dieser Verwendung eine ruhegenußfähige Dienstzulage von 595 S zuzuerkennen. Diese Dienstzulage ist auch dem exekutivdiensttauglichen Wachebeamten der Verwendungsgruppe W 1 zuzuerkennen. Die Zuerkennung bedarf der Zustimmung des Bundeskanzlers.
+§ 73b. (1) Dem exekutivdiensttauglichen Wachebeamten der Verwendungsgruppe W 2, der eine in der Anlage 1 Z 12.3 zum BDG 1979 angeführte Grundausbildung erfolgreich absolviert hat und ständig mit der Wahrnehmung der Aufgaben einer im Abs. 2 angeführten Richtverwendung oder einer gemäß Abs. 3 gleichzuhaltenden Verwendung betraut ist, ist für die Dauer der Betrauung mit dieser Verwendung eine ruhegenußfähige Dienstzulage von 610 S zuzuerkennen. Diese Dienstzulage ist auch dem exekutivdiensttauglichen Wachebeamten der Verwendungsgruppe W 1 zuzuerkennen. Die Zuerkennung bedarf der Zustimmung des Bundeskanzlers.
 (2) Richtverwendungen im Sinne des Abs. 1 sind:
 - 1. im Gendarmeriedienst
 Kommandant eines Gendarmeriepostens,
@@ -2041,7 +2041,7 @@ W 1 1 014
 <!-- {"label":"§ 74a","id":"NOR12108263","since":"1994-01-01"} -->
 
 Vergütung für besondere Gefährdung
-§ 74a. (1) Dem exekutivdienstfähigen Wachebeamten gebührt für die mit seiner dienstplanmäßigen Tätigkeit verbundene besondere Gefährdung an Stelle der im § 19b vorgesehenen Nebengebühr eine monatliche Vergütung von 6,35% des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V, soweit nicht für seine Verwendung gemäß Abs. 3 ein höheres Ausmaß festgesetzt ist.
+§ 74a. (1) Dem exekutivdienstfähigen Wachebeamten gebührt für die mit seiner dienstplanmäßigen Tätigkeit verbundene besondere Gefährdung an Stelle der im § 19b vorgesehenen Nebengebühr eine monatliche Vergütung von 7,30% des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V, soweit nicht für seine Verwendung gemäß Abs. 3 ein höheres Ausmaß festgesetzt ist.
 (2) Die Vergütung nach Abs. 1 erhöht sich für jede der Bemessung zugrundezulegende Stunde einer außerhalb des Dienstplanes erbrachten Dienstleistung um 0,1%, des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V.
 (3) Der zuständige Bundesminister hat durch Verordnung
 - 1. jene Verwendungen zu bestimmen, mit deren Ausübung ein höherer Grad an Gefährdung verbunden ist, und hiefür unter Berücksichtigung des zeitlichen Ausmaßes dieser Gefährdung an Stelle des in Abs. 1 genannten Betrages einen entsprechend höheren Vergütungsbetrag festzusetzen und
@@ -2061,7 +2061,7 @@ Die Verordnung bedarf der Zustimmung des Bundeskanzlers.
 <!-- {"label":"§ 74b","id":"NOR12108264","since":"1994-01-01"} -->
 
 Vergütung für Wachebeamte
-§ 74b. (1) Dem Wachebeamten gebührt für wachespezifische Belastungen eine monatliche Vergütung von 832 S.
+§ 74b. (1) Dem Wachebeamten gebührt für wachespezifische Belastungen eine monatliche Vergütung von 1 058 S.
 (2) Die Vergütung nach Abs. 1 gebührt dem Wachebeamten im halben Ausmaß, wenn
 - 1. seine Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 auf die Hälfte herabgesetzt worden ist oder
 - 2. er eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt.
@@ -2120,11 +2120,11 @@ des Ruhegenusses anrechenbare Heeresdienstzulage. Die
 Heeresdienstzulage richtet sich nach der besoldungsrechtlichen
 Stellung und beträgt
 in den Gehaltsstufen 1 bis 4 der Dienstklasse III der
-Verwendungsgruppe H 2 .............................. 1.191 S,
+Verwendungsgruppe H 2 .............................. 1 221 S,
 in den Gehaltsstufen 5 bis 7 der Dienstklasse III der
 Verwendungsgruppe H 2, in der Dienstklasse III der
-Verwendungsgruppe H 1 und in der Dienstklasse IV ... 896 S,
-in der Dienstklasse V ................................. 596 S.
+Verwendungsgruppe H 1 und in der Dienstklasse IV ... 919 S,
+in der Dienstklasse V ................................. 611 S.
 (2) Für die Anwendung des § 33 Abs. 3 gilt die Heeresdienstzulage als Gehaltsbestandteil.
 
 ## § 77
@@ -2187,7 +2187,7 @@ entsprechen. § 30b Abs. 2 Z 3 lit. b ist nicht anzuwenden.
 <!-- {"label":"§ 79a","id":"NOR12108269","since":"1994-01-01"} -->
 
 Heeresdienstzulage
-§ 79a. Dem zeitverpflichteten Soldaten gebührt eine Heeresdienstzulage in der Höhe von 2 532 S.
+§ 79a. Dem zeitverpflichteten Soldaten gebührt eine Heeresdienstzulage in der Höhe von 2 597 S.
 
 ## § 79b
 <!-- {"label":"§ 79b","id":"NOR12108270","since":"1994-01-01"} -->
@@ -2202,8 +2202,8 @@ Verwendung im Probedienst in einem Wachekörper erlittenen
 Dienstunfalles nicht mehr in diesen Diensten verwendet werden
 kann,
 eine Truppenverwendungszulage. Sie beträgt
-in der Verwendungsgruppe H 4 ..................... 485 S,
-in der Verwendungsgruppe H 3 ..................... 583 S.
+in der Verwendungsgruppe H 4 ..................... 497 S,
+in der Verwendungsgruppe H 3 ..................... 598 S.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR12094259","since":"1956-02-01"} -->
@@ -2648,37 +2648,44 @@ Verwendung Unteroffiziers-
 funktion
 herangezogen
 werden
-----------------------------------------
+--------------------------------------------
 Schilling
 ---------------------------------------------------------------------
-1. im luftfahrttechnischen
-Assistenzdienst ----------------------------------------
+1. im luftfahrt-
+technischen
+Assistenzdienst --------------------------------------------
 a) ohne einschlägige
-Berufsausbildung 100 100
+Berufsausbildung 103 103
 b) mit einschlägiger
-Berufsausbildung in
-praktischer und
-theoretischer
-Ausbildung zum Wart 200 200
+Berufsausbildung
+in praktischer
+und theoretischer
+Ausbildung zum
+Wart 205 205
 ---------------------------------------------------------------------
 2. als Wart mit
-Grundbefähigung 700 1 700
+Grundbefähigung 718 1 743
 ---------------------------------------------------------------------
-3. als Wart I. Klasse mit
-Grundbefähigung 1 900 2 900
+3. als Wart I. Klasse
+mit Grundbefähigung 1 948 2 974
 ---------------------------------------------------------------------
-4. als Prüf- und Werkmeister
-mit Grundbefähigung 3 000 4 000
+4. als Prüf- und
+Werkmeister mit
+Grundbefähigung 3 077 4 102
 ---------------------------------------------------------------------
-5. im leitenden militärluft-
-fahrttechnischen Dienst
-der Verwendungsgruppen
-H 2 und B 2 300 3 750
+5. im leitenden
+militärluftfahrt-
+technischen Dienst
+der
+Verwendungsgruppen
+H 2 und B 2 359 3 846
 ---------------------------------------------------------------------
-6. im leitenden militärluft-
-fahrttechnischen Dienst
-der Verwendungsgruppen
-H 1 und A 1 700 3 150
+6. im leitenden
+militärluftfahrt-
+technischen Dienst
+der
+Verwendungsgruppen
+H 1 und A 1 743 3 230
 (3) Auf die Vergütung sind die für die nebengebührenzulagenrechtliche Behandlung der Erschwerniszulagen maßgebenden Bestimmungen des Nebengebührenzulagengesetzes anzuwenden.
 (4) Der Anspruch auf die Vergütung nach Abs. 1 wird durch einen Urlaub, während dessen der Beamte den Anspruch auf Monatsbezüge behält, oder eine Dienstverhinderung auf Grund eines Dienstunfalles nicht berührt. Ist der Beamte aus einem anderen Grund länger als einen Monat vom Dienst abwesend, so ruht die Vergütung von dem auf den Ablauf dieser Frist folgenden Monatsersten bis zum Letzten des Monates, in dem der Beamte den Dienst wieder antritt. Anspruch auf die Vergütung kann jedoch immer nur für Zeiträume bestehen, für die auch ein Anspruch auf Gehalt besteht.
 (5) Die Vergütung gebührt dem Beamten
