@@ -507,8 +507,8 @@ des Lebensunterhaltes
 Zweck und Leistungsumfang
 § 35. (1) Ist Zweck der Beihilfe die Sicherung des Lebensunterhaltes während einer beruflichen Aus- oder Weiterbildung oder der Vorbereitung auf eine Arbeitsaufnahme (§ 34 Abs. 2 Z 2), kann eine Beihilfe in Form wiederkehrender Zahlungen zuerkannt werden (Beihilfe zur Deckung des Lebensunterhaltes).
 (2) Die Höhe der Beihilfe zur Deckung des Lebensunterhaltes vermindert sich um Leistungen aus der Arbeitslosenversicherung, die für den gleichen Zeitraum zustehen.
-(3) Für die Kranken- und Unfallversicherung der Bezieher einer Beihilfe zur Deckung des Lebensunterhaltes gelten die §§ 40 bis 43 AlVG mit der Maßgabe, dass an die Stelle der Bezieher von Leistungen nach dem AlVG die Bezieher der Beihilfe zur Deckung des Lebensunterhaltes und an die Stelle der bezogenen Leistung die bezogene Beihilfe treten und die Aufwendungen der Träger der Krankenversicherung im Jahr 2004 durch einen Krankenversicherungsbeitrag in der Höhe von 18,2 vH der bezogenen Leistung abzugelten sind.
-(4) In der Pensionsversicherung gelten Zeiten des Bezuges einer Beihilfe zur Deckung des Lebensunterhaltes als Ersatzzeiten im Sinne des § 227 Abs. 1 Z 5 ASVG.
+(3) Für die Kranken- und Unfallversicherung der Bezieher einer Beihilfe zur Deckung des Lebensunterhaltes gelten die §§ 40 bis 43 AlVG mit der Maßgabe, dass an die Stelle der Bezieher von Leistungen nach dem AlVG die Bezieher von Beihilfen zur Deckung des Lebensunterhaltes und an die Stelle der bezogenen Leistungen die bezogenen Beihilfen treten.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 136/2004)
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12108635","since":"1994-07-01"} -->
@@ -654,22 +654,19 @@ zu enthalten.
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40059436","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-Kreditaufnahmen
-§ 48. (1) Das Arbeitsmarktservice darf über Beschluß des Verwaltungsrates mit Zustimmung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen Kredite aufnehmen, wenn
-- 1. in einem Kalenderjahr voraussichtlich ein Beitrag an die Gebarung Arbeitsmarktpolitik gemäß § 1 Abs. 1 Z 9 in Verbindung mit § 6 Abs. 4 des Arbeitsmarktpolitikfinanzierungsgesetzes fällig wird, der durch verfügbare Mittel der Arbeitsmarktrücklage (§ 50) nicht gedeckt ist, oder
-- 2. die Sicherung der Aufwendungen gemäß § 41 Abs. 1 kurzfristig und vorübergehend die Zuführung zusätzlicher Mittel erfordert.
-(2) Der Gesamtrahmen jeweils aushaftender Kredite gemäß Abs. 1 Z 1 darf 20 vH der voraussichtlichen Einnahmen des Bundes aus Arbeitslosenversicherungsbeiträgen (§ 1 Abs. 1 Z 1 des Arbeitsmarktpolitikfinanzierungsgesetzes) des jeweiligen Budgetjahres nicht übersteigen.
-(3) Kredite gemäß Abs. 1 Z 2 sind jährlich spätestens anläßlich der vorläufigen Abrechnung gemäß § 7 Abs. 3 des Arbeitsmarktpolitikfinanzierungsgesetzes zu tilgen.
-(4) Das Arbeitsmarktservice hat sich bei Kreditaufnahmen gemäß Abs. 1 der Bundesfinanzierungsagentur zu bedienen.
-(5) Der Bundesminister für Finanzen ist ermächtigt, Haftungen des Bundes für gemäß Abs. 1 aufgenommene Kredite nach Maßgabe des jeweils geltenden Bundesfinanzgesetzes zu übernehmen.
-(6) Die durch Kreditaufnahme entstehenden Kosten, wie Zinsen, Kreditvertrags- und Kontoführungsgebühren und sonstige Spesen sowie die Tilgung sind dem Arbeitsmarktservice vom Bund zu Lasten der Gebarung Arbeitsmarktpolitik (§ 1 Abs. 2 Z 8 des Arbeitsmarktpolitikfinanzierungsgesetzes) zu ersetzen.
+**Kreditaufnahmen**
+§ 48. (1) Das Arbeitsmarktservice darf über Beschluss des Verwaltungsrates mit Zustimmung des Bundesministers für Wirtschaft und Arbeit im Einvernehmen mit dem Bundesminister für Finanzen Kredite aufnehmen, wenn die Sicherung der Aufwendungen gemäß § 41 Abs. 1 kurzfristig und vorübergehend die Zuführung zusätzlicher Mittel erfordert.
+(2) Kredite gemäß Abs. 1 sind jährlich spätestens anlässlich der vorläufigen Abrechnung gemäß § 7 Abs. 2 des Arbeitsmarktpolitikfinanzierungsgesetzes zu tilgen.
+(3) Das Arbeitsmarktservice hat sich bei Kreditaufnahmen gemäß Abs. 1 der Bundesfinanzierungsagentur zu bedienen.
+(4) Der Bundesminister für Finanzen ist ermächtigt, Haftungen des Bundes für gemäß Abs. 1 aufgenommene Kredite nach Maßgabe des jeweils geltenden Bundesfinanzgesetzes zu übernehmen.
+(5) Die durch Kreditaufnahme entstehenden Kosten, wie Zinsen, Kreditvertrags- und Kontoführungsgebühren und sonstige Spesen sowie die Tilgung sind dem Arbeitsmarktservice vom Bund zu Lasten der Gebarung Arbeitsmarktpolitik (§ 1 Abs. 2 Z 8 des Arbeitsmarktpolitikfinanzierungsgesetzes) zu ersetzen.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40059438","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-Sonderbewertungsrechte
+**Sonderbewertungsrechte**
 § 49. (1) Soweit nach den Bestimmungen des § 47 Abs. 1 für künftige Verpflichtungen Rücklagen und Rückstellungen zu bilden sind, erhält das Arbeitsmarktservice die unbaren Aufwendungen für die Dotierung der Rücklagen und Rückstellungen vom Bund nicht in bar ersetzt. Der Bund ist jedoch verpflichtet, dem Arbeitsmarktservice die entsprechenden Ausgaben in jenem Finanzjahr zu ersetzen, in dem und soweit jene Verpflichtung fällig wird, für die die Rücklage bzw. Rückstellung gebildet wurde. Das Arbeitsmarktservice kann mit der Bildung der Rücklage bzw. Rückstellung eine entsprechende Forderung an den Bund aktivieren.
-(2) Ebenso ist das Arbeitsmarktservice berechtigt, im Falle von Kreditaufnahmen gemäß § 48 Abs. 1 Z 1 den Ersatzanspruch gegen den Bund gemäß § 48 Abs. 6 in voller Höhe der aushaftenden Kreditschuld zu aktivieren.
+(2) Ebenso ist das Arbeitsmarktservice berechtigt, im Falle von Kreditaufnahmen gemäß § 48 Abs. 1 den Ersatzanspruch gegen den Bund gemäß § 48 Abs. 5 in voller Höhe der aushaftenden Kreditschuld zu aktivieren.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40047274","since":"2003-01-01","amended_by":"BGBl. I Nr. 128/2003"} -->
