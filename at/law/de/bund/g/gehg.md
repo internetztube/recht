@@ -4615,8 +4615,8 @@ Teuerungszulagen
 <!-- {"label":"§ 157a","id":"NOR12113919","since":"1997-02-15"} -->
 
 Automationsunterstützte Datenverarbeitung
-§ 157a. (1) Im Sinne des § 274a BDG 1979 sind der Bundeskanzler und der Bundesminister für Finanzen ermächtigt, soweit dies zur Wahrnehmung der ihnen in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von § 274a Abs. 1 BDG 1979 erfaßten Personaldatensysteme direkt Einsicht zu nehmen. Die Einsichtnahme ist nur in jenen Bereichen zulässig, in denen dem Bundeskanzler oder dem Bundesminister für Finanzen ein Mitwirkungsrecht zukommt.
-(2) Der Bundeskanzler und der Bundesminister für Finanzen sind weiters ermächtigt, Daten aus den von § 274a Abs. 1 BDG 1979 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
+§ 157a. (1) Im Sinne des § 274a BDG 1979 ist der Bundesminister für Finanzen ermächtigt, soweit dies zur Wahrnehmung der ihm in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von § 274a Abs. 1 BDG 1979 erfaßten Personaldatensysteme direkt Einsicht zu nehmen. Die Einsichtnahme ist nur in jenen Bereichen zulässig, in denen dem Bundesminister für Finanzen ein Mitwirkungsrecht zukommt.
+(2) Der Bundesminister für Finanzen ist weiters ermächtigt, Daten aus den von § 274a Abs. 1 BDG 1979 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
 
 ## § 158
 <!-- {"label":"§ 158","id":"NOR12109244","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
