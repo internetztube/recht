@@ -134,7 +134,7 @@ ist auf Antrag von dem nach dem Hauptwohnsitz des Antragstellers zuständigen La
 (3) Die in Abs. 2 angeführten Tätigkeiten beinhalten auch die Mitarbeit bei diagnostischen und therapeutischen Verrichtungen auf ärztliche Anordnung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12140583","since":"1997-09-01"} -->
+<!-- {"label":"§ 12","id":"NOR40066074","since":"2002-06-01","amended_by":"BGBl. I Nr. 69/2005"} -->
 
 **Berufsbezeichnungen**
 § 12. (1) Personen, die
@@ -437,12 +437,15 @@ zu knüpfen, wenn sich die absolvierte Ausbildung wesentlich von der entsprechen
 (8) Nähere Vorschriften über die Zulassung, die Durchführung und Bewertung der Eignungsprüfung und des Anpassungslehrganges hat der Bundesminister für Arbeit, Gesundheit und Soziales durch Verordnung festzulegen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12140602","since":"1997-09-01"} -->
+<!-- {"label":"§ 31","id":"NOR40049962","since":"2002-06-01","amended_by":"BGBl. I Nr. 6/2004"} -->
 
 **Qualifikationsnachweis - außerhalb des EWR**
-§ 31. Eine von einem EWR-Staatsangehörigen außerhalb des EWR oder von einer Person, die nicht EWR-Staatsangehörige ist, erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in der Krankenpflege, gilt als Qualifikationsnachweis, wenn
+§ 31. (1) Eine von einem EWR-Staatsangehörigen außerhalb des EWR oder von einer Person, die nicht EWR-Staatsangehörige ist, erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in der Krankenpflege, gilt als Qualifikationsnachweis, wenn
 - 1. die Gleichwertigkeit der Urkunde mit einem österreichischen Diplom gemäß § 32 (Nostrifikation) festgestellt oder die Urkunde nach dem Krankenpflegegesetz als gleichwertig anerkannt wurde und
 - 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
+(2) Abweichend von Abs. 1 gelten die §§ 29 und 30 für
+- 1. Staatsangehörige der Schweizerischen Eidgenossenschaft, denen von der Schweizerischen Eidgenossenschaft oder einem EWR-Vertragsstaat ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis über eine Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege ausgestellt wurde, und
+- 2. EWR-Staatsangehörige, denen von der Schweizerischen Eidgenossenschaft ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis über eine Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege ausgestellt wurde.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12140603","since":"1997-09-01"} -->
@@ -546,19 +549,18 @@ vorzulegen, die bei Vorlage nicht älter als drei Monate sein dürfen.
 § 38. Im Zusammenhang mit der freiberuflichen Berufsausübung und der Berufsausübung gemäß § 35 Abs. 1 Z 6 ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende oder unsachliche Anpreisung oder Werbung verboten.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12140610","since":"1997-09-01"} -->
+<!-- {"label":"§ 39","id":"NOR40049967","since":"2002-06-01","amended_by":"BGBl. I Nr. 6/2004"} -->
 
-Vorübergehende freiberufliche Ausübung der allgemeinen Gesundheits- und Krankenpflege - EWR
-§ 39. (1) EWR-Staatsangehörige, die im Herkunftsstaat zur freiberuflichen Ausübung des Berufs des Krankenpflegers, der für die allgemeine Pflege verantwortlich ist, berechtigt sind, können ihren Beruf in Österreich vorübergehend ausüben, wenn
+Vorübergehende freiberufliche Ausübung der allgemeinen Gesundheits- und Krankenpflege - EWR und Schweizerische Eidgenossenschaft
+§ 39. (1) EWR-Staatsangehörige und Staatsangehörige der Schweizerischen Eidgenossenschaft, die im Herkunftsstaat zur freiberuflichen Ausübung des Berufs des Krankenpflegers, der für die allgemeine Pflege verantwortlich ist, berechtigt sind, können ihren Beruf in Österreich vorübergehend ausüben, wenn
 - 1. sie dies dem Landeshauptmann des Bundeslandes, in dem der Beruf ausgeübt werden soll, vorher anzeigen, wobei in dringenden Fällen die Anzeige unverzüglich nach Erbringung der Dienstleistung erfolgen kann,
 - 2. eine Bescheinigung des Heimat- oder Herkunftsstaates darüber vorgelegt wird, daß der Betreffende die Tätigkeit als Krankenpfleger, der für die allgemeine Pflege verantwortlich ist, im Mitgliedstaat seiner Niederlassung rechtmäßig ausübt, und
 - 3. eine Bescheinigung des Heimat- oder Herkunftsstaates darüber vorgelegt wird, daß der Betreffende im Besitz eines Diploms, Prüfungszeugnisses oder eines sonstigen Befähigungsnachweises gemäß § 29 ist.
 (2) Die Bescheinigungen gemäß Abs. 1 Z 2 und 3 dürfen bei ihrer Vorlage nicht älter als zwölf Monate sein.
 (3) Die in Abs. 1 genannten Personen haben bei Erbringung der Dienstleistungen die gleichen Rechte und Pflichten wie österreichische Staatsbürger. Jede Behörde, der ein Verstoß gegen diese Pflichten durch eine Person gemäß Abs. 1 bekannt wird, hat unverzüglich die zuständige Behörde des Vertragsstaates der Niederlassung davon zu unterrichten.
-(4) Der Bundesminister für Arbeit, Gesundheit und Soziales hat
-- 1. österreichischen diplomierten Gesundheits- und Krankenpflegern sowie
-- 2. EWR-Staatsangehörigen, die die allgemeine Gesundheits- und Krankenpflege in Österreich rechtmäßig ausüben,
-auf Antrag zum Zwecke der Dienstleistungserbringung in einem anderen EWR-Vertragsstaat eine Bescheinigung darüber auszustellen, daß der Betreffende die allgemeine Gesundheits- und Krankenpflege in Österreich rechtmäßig ausübt und über den erforderlichen Qualifikationsnachweis verfügt.
+(4) Der Bundesminister für Gesundheit und Frauen hat österreichischen Staatsangehörigen sowie Staatsangehörigen eines anderen EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft, die die allgemeine Gesundheits- und Krankenpflege in Österreich rechtmäßig ausüben, zum Zweck der Dienstleistungserbringung in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft auf Antrag eine Bescheinigung auszustellen, aus der hervorgeht, dass der Betreffende
+- 1. die allgemeine Gesundheits- und Krankenpflege in Österreich rechtmäßig ausübt und
+- 2. über den erforderlichen Qualifikationsnachweis verfügt.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12140611","since":"1997-09-01"} -->
@@ -662,7 +664,7 @@ sind berechtigt, eine verkürzte Ausbildung in der allgemeinen Gesundheits- und 
 (3) Die Ausbildung beinhaltet die für die Ausübung der allgemeinen Gesundheits- und Krankenpflege erforderlichen Sachgebiete unter Berücksichtigung der in der absolvierten Ausbildung erworbenen theoretischen und praktischen Kenntnisse.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12140618","since":"1997-09-01"} -->
+<!-- {"label":"§ 47","id":"NOR40049970","since":"2002-06-01"} -->
 
 **Verkürzte Ausbildung für Hebammen**
 § 47. (1) Personen, die eine Ausbildung zur Hebamme
@@ -673,7 +675,7 @@ haben, sind berechtigt, eine verkürzte Ausbildung in der allgemeinen Gesundheit
 (3) Die Ausbildung beinhaltet insbesondere die im § 42 angeführten Sachgebiete unter Berücksichtigung der absolvierten Hebammenausbildung.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12140619","since":"1997-09-01"} -->
+<!-- {"label":"§ 48","id":"NOR40049971","since":"2002-06-01"} -->
 
 **Verkürzte Ausbildung für Mediziner**
 § 48. (1) Personen, die ein Studium der Medizin
@@ -1130,7 +1132,7 @@ festzulegen.
 § 82. Die Pflegehilfe umfaßt die Betreuung pflegebedürftiger Menschen zur Unterstützung von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege sowie von Ärzten.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12140654","since":"1997-09-01"} -->
+<!-- {"label":"§ 83","id":"NOR40066086","since":"2002-06-01","amended_by":"BGBl. I Nr. 69/2005"} -->
 
 **Berufsbezeichnung**
 § 83. (1) Personen, die
@@ -1213,12 +1215,15 @@ entspricht.
 (8) Nähere Vorschriften über die Zulassung, die Durchführung und Bewertung der Eignungsprüfung und des Anpassungslehrganges hat der Bundesminister für Arbeit, Gesundheit und Soziales durch Verordnung festzulegen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR12140659","since":"1997-09-01"} -->
+<!-- {"label":"§ 88","id":"NOR40049983","since":"2002-06-01","amended_by":"BGBl. I Nr. 6/2004"} -->
 
 **Qualifikationsnachweis - außerhalb des EWR**
-§ 88. Eine von einem EWR-Staatsangehörigen außerhalb des EWR oder von einer Person, die nicht EWR-Staatsangehörige ist, erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in der Pflegehilfe gilt als Qualifikationsnachweis, wenn
+§ 88. (1) Eine von einem EWR-Staatsangehörigen außerhalb des EWR oder von einer Person, die nicht EWR-Staatsangehörige ist, erworbene Urkunde über eine erfolgreich absolvierte Ausbildung in der Pflegehilfe gilt als Qualifikationsnachweis, wenn
 - 1. die Gleichwertigkeit der Urkunde mit einem österreichischen Zeugnis gemäß § 89 (Nostrifikation) festgestellt oder die Urkunde nach dem Krankenpflegegesetz als gleichwertig anerkannt wurde und
 - 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
+(2) Abweichend von Abs. 1 gilt § 87 für
+- 1. Staatsangehörige der Schweizerischen Eidgenossenschaft, denen von der Schweizerischen Eidgenossenschaft oder einem EWR-Vertragsstaat ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis über eine Ausbildung in der Pflegehilfe ausgestellt wurde, und
+- 2. EWR-Staatsangehörige, denen von der Schweizerischen Eidgenossenschaft ein Diplom, Prüfungszeugnis oder sonstiger Befähigungsnachweis über eine Ausbildung in der Pflegehilfe ausgestellt wurde.
 
 ## § 89
 <!-- {"label":"§ 89","id":"NOR12140660","since":"1997-09-01"} -->
