@@ -24,7 +24,7 @@ language_status: "official"
 - 4. die Wiedereinstellungsbeihilfe.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12115471","since":"1998-01-01","amended_by":"BGBl. I Nr. 6/1998"} -->
+<!-- {"label":"§ 2","id":"NOR12115814","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 **Abschnitt 2**
 **Karenzgeld**
@@ -40,7 +40,7 @@ language_status: "official"
 (2) Vom Anspruch auf Karenzgeld ausgeschlossen ist, wer
 - 1. in einem oder mehreren Dienstverhältnissen steht und hieraus ein Entgelt erzielt, das die Geringfügigkeitsgrenzen gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, übersteigt, wobei bei einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes, BGBl. Nr. 16/1970, der Entgeltwert für die Dienstwohnung und der pauschalierte Ersatz für Materialkosten unberücksichtigt bleiben;
 - 2. selbständig erwerbstätig ist bzw. selbständig arbeitet, wenn
-  - a) der Einheitswert ihres land(forst)wirtschaftlichen Betriebes 54 000 S übersteigt oder
+  - a) der Einheitswert des auf eigene Rechnung und Gefahr geführten land(forst)wirtschaftlichen Betriebes 60 000 S übersteigt oder
   - b) das Einkommen gemäß § 40 zuzüglich Sozialversicherungsbeiträgen, die als Werbungskosten geltend gemacht wurden, die Geringfügigkeitsgrenzen übersteigt oder
   - c) 11,1 vH des im Zeitraum der selbständigen Erwerbstätigkeit (Arbeit) erzielten Umsatzes gemäß § 41 die Geringfügigkeitsgrenzen übersteigt;
 - 3. Anspruch auf Geldleistungen an öffentlich Bedienstete während des Karenzurlaubes aus Anlaß der Mutterschaft nach dem Karenzurlaubsgeldgesetz (KUG), BGBl. Nr. 395/1974, oder auf gleichartige Leistungen auf Grund landesgesetzlicher Vorschriften hat;
@@ -72,7 +72,7 @@ language_status: "official"
 (7) Die in den Abs. 4 bis 6 genannten Zeiten dürfen jeweils nur einmal auf die Anwartschaft angerechnet werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12115537","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 4","id":"NOR12115817","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 **Verlängerung der Rahmenfrist**
 § 4. (1) Die Rahmenfrist (§ 3 Abs. 1 bis 3) verlängert sich um höchstens drei Jahre um Zeiträume, in denen die Antragstellerin (der Antragsteller) im Inland
@@ -94,8 +94,9 @@ language_status: "official"
 - 2. wegen Invalidität, Berufsunfähigkeit oder Minderung der Erwerbsfähigkeit, die nach ihrem Ausmaß der Arbeitsunfähigkeit gemäß § 8 AlVG gleichkommt, eine Pension aus der gesetzlichen Pensionsversicherung bezogen hat;
 - 3. einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld in Höhe der Stufe 5, 6 oder 7 gemäß § 5 des Bundespflegegeldgesetzes (BPGG), BGBl. Nr. 110/1993, oder nach den Bestimmungen der Landespflegegeldgesetze in häuslicher Umgebung gepflegt hat und gemäß § 77 Abs. 6 ASVG oder § 28 Abs. 6 BSVG oder § 33 Abs. 9 GSVG in der Pensionsversicherung weiterversichert war.
 (4) Die Rahmenfrist verlängert sich weiters um Zeiträume, in denen die Antragstellerin (der Antragsteller) im Ausland eine der in Abs. 3 angeführten vergleichbaren Leistungen wegen Invalidität, Berufsunfähigkeit, Minderung der Erwerbsfähigkeit oder Krankheit bezogen hat, soweit dies in zwischenstaatlichen Abkommen oder in internationalen Verträgen festgelegt ist.
-(5) Der Bundesminister für Arbeit, Gesundheit und Soziales kann, wenn sich die Notwendigkeit hiezu herausstellt, durch Verordnung bestimmen, daß auch andere Tatbestände eine Verlängerung der Rahmenfrist bewirken.
-(6) Zeiten, die gemäß § 3 anwartschaftsbegründend wirken, können zur Rahmenfristerstreckung nicht mehr herangezogen werden.
+(5) Die Rahmenfrist verlängert sich weiters um Zeiträume, für die die Antragstellerin (der Antragsteller) einen Sicherungsbeitrag gemäß § 5d AMPFG entrichtet hat.
+(6) Der Bundesminister für Arbeit, Gesundheit und Soziales kann, wenn sich die Notwendigkeit hiezu herausstellt, durch Verordnung bestimmen, daß auch andere Tatbestände eine Verlängerung der Rahmenfrist bewirken.
+(7) Zeiten, die gemäß § 3 anwartschaftsbegründend wirken, können zur Rahmenfristerstreckung nicht mehr herangezogen werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12112655","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -277,10 +278,11 @@ ASVG;
 § 24. Im Falle des Antrags auf Gewährung eines Zuschusses gemäß den §§ 17 und 18 haben beide Elternteile eine Erklärung zu unterfertigen, mit der sie sich zur Leistung der Abgabe gemäß § 27 verpflichten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12113748","since":"1997-07-01"} -->
+<!-- {"label":"§ 25","id":"NOR12115818","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 **Anpassung**
-§ 25. Die Beträge gemäß den §§ 17, 20, 22 und 23 sind mit Wirkung ab 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor des jeweiligen Kalenderjahres (§ 108f ASVG) zu vervielfachen. Die vervielfachten Beträge sind auf volle zehn Groschen zu runden, wobei Beträge unter fünf Groschen zu vernachlässigen sind.
+§ 25. (1) Die Beträge gemäß den §§ 17, 20, 22 und 23 sind mit Wirkung ab 1. Jänner eines jeden Jahres mit dem Anpassungsfaktor des jeweiligen Kalenderjahres (§ 108f ASVG) zu vervielfachen. Die vervielfachten Beträge sind auf volle zehn Groschen zu runden, wobei Beträge unter fünf Groschen zu vernachlässigen sind.
+(2) Der im § 2 Abs. 2 Z 2 lit. a genannte Betrag ist mit Wirkung ab 1. Jänner eines jeden Jahres mit der Aufwertungszahl (§ 108a ASVG) des jeweiligen Kalenderjahres zu vervielfachen. Der vervielfachte Betrag ist auf volle zehn Schilling zu runden, wobei Beträge unter fünf Schilling zu vernachlässigen sind.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12115819","since":"1998-01-01","amended_by":"BGBl. I Nr. 148/1998"} -->
@@ -345,11 +347,11 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 (2) Wenn sich die Zuerkennung oder die Bemessung einer Leistung nach diesem Bundesgesetz nachträglich als gesetzlich nicht begründet herausstellt, ist mit Bescheid die Zuerkennung zu widerrufen oder die Bemessung rückwirkend zu berichtigen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12113762","since":"1997-07-01"} -->
+<!-- {"label":"§ 39","id":"NOR12115820","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 **Rückforderung**
 § 39. (1) Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Leistungsbezieher zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn er den Bezug durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt hat oder wenn er erkennen mußte, daß die Leistung nicht oder nicht in dieser Höhe gebührte.
-(2) Die Verpflichtung zum Ersatz der empfangenen Leistung besteht auch dann, wenn rückwirkend eine Tatsache festgestellt wurde, bei deren Vorliegen gemäß § 2 Abs. 2 kein Anspruch besteht. Der Leistungsbezieher ist auch dann zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn einer Einkommensfeststellung eine Erklärung nach §§ 40 Abs. 6 bzw. 41 Abs. 2 zugrunde gelegt wurde und sich auf Grund eines nachträglich vorgelegten Einkommen- oder Umsatzsteuerbescheides ergibt, daß die Leistung nicht oder nicht in dieser Höhe gebührte.
+(2) Die Verpflichtung zum Ersatz der empfangenen Leistung besteht auch dann, wenn rückwirkend eine Tatsache festgestellt wurde, bei deren Vorliegen gemäß § 2 Abs. 2 kein Anspruch besteht. Der Empfänger einer Leistung nach diesem Bundesgesetz ist auch dann zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn sich ohne dessen Verschulden auf Grund eines nachträglich vorgelegten Einkommensteuer- oder Umsatzsteuerbescheides ergibt, daß die Leistung nicht oder nicht in diesem Umfang gebührte; in diesem Fall darf jedoch der Rückforderungsbetrag das erzielte Einkommen nicht übersteigen.
 (3) Wenn eine dritte Person eine ihr obliegende Anzeige vorsätzlich oder grob fahrlässig unterlassen oder falsche Angaben gemacht und hiedurch einen unberechtigten Bezug verursacht hat, kann sie zum Ersatz verpflichtet werden.
 (4) Rückforderungen, die gemäß den Abs. 1 bis 3 vorgeschrieben wurden, können auf die zu erbringenden Leistungen bis zur Hälfte derselben aufgerechnet werden; sie vermindern den Leistungsanspruch entsprechend.
 (5) Der Krankenversicherungsträger kann bei Vorliegen berücksichtigungswürdiger Umstände, insbesondere in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Empfängers,
@@ -361,7 +363,7 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 (8) Eine Verpflichtung zum Ersatz des unberechtigt Empfangenen einschließlich der Aberkennung des Anspruches auf Karenzgeld oder Teilzeitbeihilfe oder eine Verfügung zur Nachzahlung ist für Zeiträume unzulässig, die länger als fünf Jahre, gerechnet ab der Kenntnis des maßgeblichen Sachverhaltes durch den Krankenversicherungsträger, zurückliegen. Ebenso tritt ein Bescheid über eine Rückforderung von Karenzgeld oder Teilzeitbeihilfe nach Ablauf von fünf Jahren ab dem Eintritt der Rechtskraft außer Kraft, wenn er bis zu diesem Zeitpunkt nicht vollzogen wurde.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12115475","since":"1998-01-01","amended_by":"BGBl. I Nr. 6/1998"} -->
+<!-- {"label":"§ 40","id":"NOR12115821","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 **Einkommen**
 § 40. (1) Bei der Feststellung des Einkommens nach diesem Bundesgesetz ist nach den folgenden Absätzen vorzugehen.
@@ -370,23 +372,21 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 - 1. steuerfreie Bezüge gemäß § 3 Abs. 1 Z 3 lit. b bis e, Z 4 lit. a, lit. c zur Hälfte und lit. e, Z 5 lit. a, c und d, Z 8 bis 12, Z 15 lit. a, Z 15 lit. b, Z 22 bis 24 und § 112 Z 1 EStG 1988;
 - 2. die Beträge gemäß den §§ 10, 10a, 12, 18 Abs. 1 Z 4 sowie Abs. 6 und 7, 24 Abs. 4, 27 Abs. 3, 31 Abs. 3, 36, 41 Abs. 3 sowie 112 Z 5, Z 7 und Z 8 EStG 1988, soweit sie bei der Ermittlung des Einkommens abgezogen wurden;
 - 3. Sonderunterstützungen nach dem SUG und die besondere Schulbeihilfe nach dem Schülerbeihilfengesetz 1983, BGBl. Nr. 455.
-(4) Werden Gewinne nicht nach Führung ordnungsgemäßer Bücher oder Aufzeichnungen, sondern nach Durchschnittssätzen (§ 17 EStG 1988) ermittelt, so sind diese Einkünfte zu erhöhen. Die Erhöhung beträgt
-- 1. bei Einkünften aus Land- und Forstwirtschaft 40 vH des Einheitswertes des land- und forstwirtschaftlichen Vermögens,
-- 2. bei Einkünften aus Gewerbebetrieben 10 vH dieser Einkünfte.
+(4) Bei der Ermittlung des Einkommens aus einem land(forst)wirtschaftlichen Betrieb gelten 4 vH des Einheitswertes als monatliches Einkommen. Werden bei Einkünften aus einer anderen selbständigen Erwerbstätigkeit Gewinne nicht nach Führung ordnungsgemäßer Bücher oder Aufzeichnungen, sondern nach Durchschnittssätzen (§ 17 EStG 1988) ermittelt, sind diese Einkünfte um 10 vH zu erhöhen.
 (5) Das Einkommen ist wie folgt nachzuweisen:
-- 1. bei Personen, die zur Einkommensteuer veranlagt werden, durch die Vorlage des Einkommensteuerbescheides über das zuletzt veranlagte Kalenderjahr; liegt noch kein rechtskräftiger Einkommensteuerbescheid vor, so ist das Einkommen auf Grund einer Erklärung des selbständig Erwerbstätigen und geeigneter Nachweise festzustellen;
+- 1. bei Personen, die zur Einkommensteuer veranlagt werden, durch die Vorlage des Einkommensteuerbescheides für das Kalenderjahr, in dem die Leistung nach diesem Bundesgesetz bezogen wird, und bis zum Vorliegen dieses Bescheides auf Grund einer jeweils monatlich im nachhinein abzugebenden Erklärung des selbständig Erwerbstätigen und geeigneter Nachweise;
 - 2. bei Einkünften aus nicht selbständiger Arbeit durch die Vorlage einer aktuellen Lohnbestätigung;
-- 3. bei Einkünften aus Land- und Forstwirtschaft, die nach Durchschnittssätzen (§ 17 EStG 1988) ermittelt werden, durch Vorlage des zuletzt ergangenen Einheitswertbescheides;
+- 3. bei Einkünften aus Land- und Forstwirtschaft durch Vorlage des zuletzt ergangenen Einheitswertbescheides;
 - 4. bei steuerfreien Bezügen durch eine Bestätigung der bezugsliquidierenden Stelle.
 (6) Über Sonderausgaben, allfällige steuerfreie Bezüge und Beträge gemäß Abs. 3 Z 2 ist eine Erklärung abzugeben.
-(7) Bei der Berechnung des Einkommens für den Anspruch auf Zuschuß zur Teilzeitbeihilfe gemäß BHG ist bei der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb § 140 Abs. 5 und 6 des Bauern-Sozialversicherungsgesetzes, BGBl. Nr. 559/1978, entsprechend anzuwenden.
+(7) Als monatliches Einkommen gilt bei durchgehender selbständiger Erwerbstätigkeit ein Zwölftel des sich ergebenden Jahreseinkommens, bei nur vorübergehender selbständiger Erwerbstätigkeit das anteilsmäßige Einkommen in den Monaten, in denen selbständige Erwerbstätigkeit vorlag. Bis zum Vorliegen des Einkommensteuerbescheides für das betreffende Kalenderjahr ist das Einkommen in einem bestimmten Kalendermonat jeweils durch Zusammenrechnung des für diesen Kalendermonat nachgewiesenen Einkommens mit den für frühere Kalendermonate desselben Kalenderjahres nachgewiesenen Einkommen geteilt durch die Anzahl der Monate im Kalenderjahr, für die eine Einkommenserklärung vorliegt, zu ermitteln.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12113764","since":"1997-07-01"} -->
+<!-- {"label":"§ 41","id":"NOR12115822","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 **Umsatz**
-§ 41. (1) Der Umsatz im Sinne dieses Bundesgesetzes wird auf Grund des Umsatzsteuerbescheides für das Kalenderjahr vor dem Jahr, in dem eine Leistung nach diesem Bundesgesetz beantragt wird, festgestellt. Ist für das letzte Kalenderjahr noch kein Bescheid ergangen, so ist der zuletzt ergangene Bescheid heranzuziehen. Als monatlicher Umsatz gilt bei durchgehender selbständiger Erwerbstätigkeit ein Zwölftel des sich ergebenden Jahresumsatzes, bei nur vorübergehender selbständiger Erwerbstätigkeit der anteilsmäßige Umsatz in den Monaten, in denen selbständige Erwerbstätigkeit vorlag.
-(2) Liegt kein rechtskräftiger Umsatzsteuerbescheid vor, weil der selbständig Erwerbstätige keine zu besteuernden Umsätze aufweist oder die Tätigkeit erst in dem Jahr, in dem eine Leistung nach diesem Bundesgesetz beantragt wird oder im Jahr davor begonnen wurde, so ist der Umsatz der jeweils letzten drei Monate auf Grund einer Erklärung des selbständig Erwerbstätigen und geeigneter Nachweise festzustellen.
+§ 41. (1) Der Umsatz wird auf Grund des Umsatzsteuerbescheides für das Kalenderjahr, in dem die Leistung nach diesem Bundesgesetz bezogen wird, festgestellt. Bis zum Vorliegen dieses Bescheides ist der Umsatz auf Grund einer jeweils monatlich im nachhinein abzugebenden Erklärung des selbständig Erwerbstätigen und geeigneter Nachweise festzustellen.
+(2) Als monatlicher Umsatz gilt bei durchgehender selbständiger Erwerbstätigkeit ein Zwölftel des sich ergebenden Jahresumsatzes, bei nur vorübergehender selbständiger Erwerbstätigkeit der anteilsmäßige Umsatz in den Monaten, in denen selbständige Erwerbstätigkeit vorlag. Bis zum Vorliegen des Umsatzsteuerbescheides für das betreffende Kalenderjahr ist der Umsatz in einem bestimmten Kalendermonat jeweils durch Zusammenrechnung des für diesen Kalendermonat nachgewiesenen Umsatzes mit den für frühere Kalendermonate desselben Kalenderjahres nachgewiesenen Umsätzen geteilt durch die Anzahl der Monate im Kalenderjahr, für die eine Umsatzerklärung vorliegt, zu ermitteln.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12113765","since":"1997-07-01"} -->
