@@ -12,6 +12,14 @@ language_status: "official"
 
 # Staatsanwaltschaftsgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12014808","since":"1994-07-09","amended_by":"BGBl. Nr. 507/1994"} -->
+
+Abschnitt I
+STAATSANWALTSCHAFTLICHE BEHÖRDEN
+Aufgaben der staatsanwaltschaftlichen Behörden
+§ 1. Die staatsanwaltschaftlichen Behörden sind in Erfüllung ihrer gesetzlichen Aufgaben zur Wahrung der Interessen des Staates in der Rechtspflege, vor allem in der Strafrechtspflege, berufen. Sie sind bei der Erfüllung ihrer Aufgaben von den Gerichten unabhängig.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12011458","since":"1986-07-01"} -->
 
@@ -200,6 +208,17 @@ Personalkommissionen
 § 24. (1) Für jedes vom Bundesminister für Justiz, von der Gewerkschaft öffentlicher Dienst und von der gesetzlichen Personalvertretung der Staatsanwälte in die Personalkommission entsendete Mitglied ist je ein Stellvertreter zu entsenden, der im Falle des Ruhens der Mitgliedschaft oder der sonstigen Verhinderung des Mitgliedes in die Kommission einzutreten hat. Die Vorschriften über die Entsendung der Mitglieder und deren Stellung gelten für die Stellvertreter sinngemäß.
 (2) Im Bedarfsfall ist die Personalkommission durch Neuentsendung von Mitgliedern zu ergänzen.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR12014812","since":"1994-07-09"} -->
+
+§ 25. (1) Auf das Verfahren der Personalkommission sind die Bestimmungen der §§ 6 Abs. 1, 7, 13 bis 16 sowie 18 bis 33 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden.
+(2) Die Sitzungen der Personalkommission sind von deren Vorsitzendem einzuberufen und vorzubereiten.
+(3) Zur Beschlußfähigkeit der Personalkommission ist die Anwesenheit sämtlicher vier Mitglieder erforderlich.
+(4) Die Personalkommission hat ihre Beschlüsse mit Stimmenmehrheit zu fassen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
+(5) Bei der Abstimmung haben als erstes das von der gesetzlichen Personalvertretung der Staatsanwälte entsendete Mitglied, sodann das von der Gewerkschaft entsendete Mitglied, zuletzt der Vorsitzende seine Stimme abzugeben.
+(6) Die Personalkommission hat ihren Vorschlag innerhalb eines Monats nach Ablauf der Bewerbungsfrist dem Bundesminister für Justiz zu erstatten. Jedes Kommissionsmitglied, das bei der Abstimmung in der Minderheit geblieben ist, kann verlangen, daß auch seine Meinung samt Begründung im Vorschlag festgehalten werde.
+(7) Steht der Bewerber in einem Dienstverhältnis zum Bund, so hat die Personalkommission das Recht, in seinen Standesausweis (Personalakt) sowie in die ihn betreffenden Leistungsfeststellungen und Dienstbeschreibungen Einsicht zu nehmen.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12011482","since":"1986-07-01"} -->
 
@@ -312,14 +331,22 @@ Behörden
 **Verweisungen auf andere Bundesgesetze**
 § 41. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
-## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12011457","since":"1986-07-01"} -->
+## § 42
+<!-- {"label":"§ 42","id":"NOR12014816","since":"1994-07-09","amended_by":"BGBl. Nr. 507/1994"} -->
 
-ARTIKEL I
-Abschnitt I
-STAATSANWALTSCHAFTLICHE BEHÖRDEN
-Aufgaben der staatsanwaltschaftlichen Behörden
-§ 1. Die staatsanwaltschaftlichen Behörden sind in Erfüllung ihrer gesetzlichen Aufgaben zur Wahrung der Interessen des Staates in der Rechtspflege, vor allem in der Strafrechtspflege, berufen. Sie sind bei der Erfüllung ihrer Aufgaben von den Gerichten unabhängig.
+Inkrafttreten
+§ 42. (1) Dieses Bundesgesetz tritt mit 1. Juli 1986 in Kraft.
+(2) Es treten, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 507/1994, in Kraft:
+- 1. Die §§ 6a, 40 und 41 mit 1. Juli 1994,
+- 2. die §§ 13 und 21 Abs. 4 mit 1. Jänner 1995 und
+- 3. § 39 mit 1. Jänner 1996.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12014817","since":"1994-07-09","amended_by":"BGBl. Nr. 507/1994"} -->
+
+**Vollziehung**
+§ 43. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+(2) Der Bundesminister für Justiz hat die zur Vollziehung dieses Bundesgesetzes erforderlichen Vorschriften, insbesondere über die innere Einrichtung und die Geschäftsführung der staatsanwaltschaftlichen Behörden, über die Geschäftsführung der Personalkommissionen sowie über die Beschaffenheit, das Tragen und die Tragdauer des Amtskleides der Staatsanwälte, durch Verordnung zu erlassen.
 
 ## Art. 1 § 13
 <!-- {"label":"Art. 1 § 13","id":"NOR12011469","since":"1986-07-01"} -->
@@ -365,64 +392,9 @@ Leiter der Generalprokuratur Generalprokurator
 - 2. von dem bei der Generalprokuratur errichteten Organ der gesetzlichen Personalvertretung der Staatsanwälte in die Personalkommission bei der Generalprokuratur und
 - 3. von dem bei der Oberstaatsanwaltschaft errichteten Organ der gesetzlichen Personalvertretung der Staatsanwälte in die Personalkommission bei der Oberstaatsanwaltschaft.
 
-## Art. 1 § 25
-<!-- {"label":"Art. 1 § 25","id":"NOR12011481","since":"1986-07-01"} -->
-
-§ 25. (1) Auf das Verfahren der Personalkommission sind die Bestimmungen der §§ 6 Abs. 1, 7, 13 bis 16 sowie 18 bis 33 des Allgemeinen Verwaltungsverfahrensgesetzes 1950 sinngemäß anzuwenden.
-(2) Die Sitzungen der Personalkommission sind von deren Vorsitzendem einzuberufen und vorzubereiten.
-(3) Zur Beschlußfähigkeit der Personalkommission ist die Anwesenheit sämtlicher vier Mitglieder erforderlich.
-(4) Die Personalkommission hat ihre Beschlüsse mit Stimmenmehrheit zu fassen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
-(5) Bei der Abstimmung haben als erstes das von der gesetzlichen Personalvertretung der Staatsanwälte entsendete Mitglied, sodann das von der Gewerkschaft entsendete Mitglied, zuletzt der Vorsitzende seine Stimme abzugeben.
-(6) Die Personalkommission hat ihren Vorschlag innerhalb eines Monats nach Ablauf der Bewerbungsfrist dem Bundesminister für Justiz zu erstatten. Jedes Kommissionsmitglied, das bei der Abstimmung in der Minderheit geblieben ist, kann verlangen, daß auch seine Meinung samt Begründung im Vorschlag festgehalten werde.
-(7) Steht der Bewerber in einem Dienstverhältnis zum Bund, so hat die Personalkommission das Recht, in seinen Standesausweis (Personalakt) sowie in die ihn betreffenden Leistungsfeststellungen und Dienstbeschreibungen Einsicht zu nehmen.
-
 ## Art. 1 § 39
 <!-- {"label":"Art. 1 § 39","id":"NOR12011495","since":"1986-07-01"} -->
 
 **Abschnitt IX**
 **Staatsanwälte im Bundesministerium für Justiz**
 § 39. Für die auf Planstellen im Bundesministerium für Justiz ernannten Staatsanwälte gilt von den vorstehenden Bestimmungen nur § 12. Diese Staatsanwälte führen den Amtstitel Staatsanwalt, in der Gehaltsgruppe III den Amtstitel Generalanwalt.
-
-## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12011496","since":"1986-07-01"} -->
-
-ARTIKEL II
-Änderungen der Strafprozeßordnung
-(Anm.: Änderung der Strafprozeßordnung 1975, BGBl. Nr. 631/1975)
-
-## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12011497","since":"1986-07-01"} -->
-
-ARTIKEL III
-Änderungen des Beamten-Dienstrechtsgesetzes 1979
-(Anm.: Änderung des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333/1979)
-
-## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12011498","since":"1986-07-01"} -->
-
-ARTIKEL IV
-Änderungen des Gehaltsgesetzes 1956
-(Anm.: Änderung des Gehaltsgesetzes 1956, BGBl. Nr. 54/1956)
-
-## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12011499","since":"1986-07-01"} -->
-
-ARTIKEL V
-Änderungen des Gerichtsorganisationsgesetzes
-(Anm.: Änderung des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896)
-
-## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12011500","since":"1986-07-01"} -->
-
-ARTIKEL VI
-Änderung des Ausschreibungsgesetzes
-(Anm.: Änderung des Ausschreibungsgesetzes, BGBl. Nr. 700/1974)
-
-## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12011501","since":"1986-07-01"} -->
-
-ARTIKEL VII
-Inkrafttreten und Vollziehung
-(1) Dieses Bundesgesetz tritt mit 1. Juli 1986 in Kraft. Organisatorische und personelle Maßnahmen zur Vollziehung dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an getroffen werden; Verordnungen dürfen jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft gesetzt werden.
-(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
-(3) Der Bundesminister für Justiz hat die zur Vollziehung dieses Bundesgesetzes erforderlichen Vorschriften, insbesondere über die innere Einrichtung und die Geschäftsführung der staatsanwaltschaftlichen Behörden, über die Geschäftsführung der Personalkommissionen sowie über die Beschaffenheit, das Tragen und die Tragdauer des Amtskleides der Staatsanwälte, durch Verordnung zu erlassen.
