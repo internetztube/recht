@@ -3300,6 +3300,12 @@ Gemeinschaftliche Rechte der Theilhaber.
 **Erneuerung und Berichtigung der Grenzen**
 § 850. Wenn die Grenzzeichen zwischen zwei Grundstücken durch was immer für Umstände so verletzt worden sind, daß sie ganz unkenntlich werden könnten, oder wenn die Grenzen wirklich unkennbar oder streitig sind, so hat jeder der Nachbarn das Recht, die gerichtliche Erneuerung oder Berichtigung der Grenze zu verlangen. Zu diesem Behufe sind die Nachbarn zu einer Verhandlung im Verfahren außer Streitsachen mit dem Bedeuten zu laden, daß trotz Ausbleibens des Geladenen die Grenze festgesetzt und vermarkt werden wird.
 
+## § 851
+<!-- {"label":"§ 851","id":"NOR12018575","since":"1959-02-01","amended_by":"BGBl. Nr. 268/1958"} -->
+
+§ 851. (1) Sind die Grenzen wirklich unkennbar geworden oder streitig, so werden sie nach dem letzten ruhigen Besitzstande festgesetzt. Läßt sich dieser nicht feststellen, so hat das Gericht die streitige Fläche nach billigem Ermessen zu verteilen.
+(2) Jeder Partei bleibt es vorbehalten, ihr besseres Recht im Prozeßweg geltend zu machen.
+
 ## § 852
 <!-- {"label":"§ 852","id":"NOR12018576","since":"1812-08-01"} -->
 
