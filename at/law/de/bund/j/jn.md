@@ -286,6 +286,14 @@ Wird die Gewährung der Rechtshilfe von dem ersuchten Gerichte verweigert, oder 
 (2) Dieser Ausspruch erfolgt mittels Beschluss.
 (3) Wenn über die Streitsache der Einzelrichter eines Gerichtshofes zu entscheiden hat (§ 7a), kann die Einrede der Unzuständigkeit nicht darauf gestützt werden, daß für die Streitsache ein anderer Gerichtshof sachlich zuständig ist. Ebenso kann in Streitsachen, die vor ein Bezirksgericht gehören, die Einrede der Unzuständigkeit nicht darauf gestützt werden, daß für die Streitsache ein anderes Bezirksgericht sachlich zuständig ist.
 
+## § 44
+<!-- {"label":"§ 44","id":"NOR12020822","since":"1985-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+§. 44.
+(1) Ist für eine zur nichtstreitigen Gerichtsbarkeit gehörige Rechtssache, ferner im Executionsverfahren, im Verfahren bei Erlassung einstweiliger Verfügungen, sowie im Concursverfahren ein anderes als das angerufene Gericht zuständig, so hat letzteres seine Unzuständigkeit in jeder Lage des Verfahrens von amtswegen oder auf Antrag durch Beschluß auszusprechen und, sofern ihm die Bestimmung des zuständigen Gerichtes nach den Verhältnissen des einzelnen Falles möglich ist, die Rechtssache an das zuständige Gericht zu überweisen.
+(2) Von diesem ohne vorhergehende mündliche Verhandlung zu fassenden Überweisungsbeschluß sind die Parteien durch das Gericht zu verständigen, an das die Sache überwiesen worden ist.
+(3) Das Gericht, welches seine Unzuständigkeit ausgesprochen hat, ohne einen Überweisungsbeschluß zu fassen, kann bis zum Eintritt der Rechtskraft jenes Ausspruches alle zur Wahrung öffentlicher Interessen oder zur Sicherung der Parteien oder des Zweckes des Verfahrens nöthigen Verfügungen treffen.
+
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12020823","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
 
