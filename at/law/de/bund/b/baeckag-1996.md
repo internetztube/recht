@@ -256,10 +256,11 @@ während der Nacht mindestens drei Stunden arbeiten.
 § 22a. Die Normen der kollektiven Rechtsgestaltung im Sinne des § 8a Abs. 4 sind längstens bis zum Ablauf des 31. Dezember 2002 zu erlassen oder anzupassen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40034256","since":"2002-08-10","amended_by":"BGBl. I Nr. 122/2002"} -->
+<!-- {"label":"§ 23","id":"NOR40044459","since":"2003-08-27","amended_by":"BGBl. I Nr. 76/2003"} -->
 
 **Vollziehung und Inkrafttreten**
 § 23. (1) Mit der Vollziehung dieses Bundesgesetzes ist der/die Bundesminister/in für Arbeit und Soziales betraut.
 (2) Dieses Bundesgesetz tritt mit 1. Juli 1996 in Kraft. Mit diesem Zeitpunkt tritt das Bundesgesetz vom 31. März 1955, BGBl. Nr. 69/1955, in der Fassung der Bundesgesetze BGBl. Nr. 116/1960, 348/1975 und 232/1978, über die Regelung der Arbeit in Betrieben, in denen Backwaren erzeugt werden, außer Kraft.
 (3) § 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (4) Die §§ 8a, 8b, 8c, 8d, 18, 20 und 22a in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2002 treten mit 1. August 2002 in Kraft.
+(5) § 1 Abs. 2 und 3 sowie die §§ 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 79/2003 treten mit 1. Juli 2003 in Kraft.
