@@ -1069,23 +1069,13 @@ Verwendungsabgeltung
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40010705","since":"2001-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
-Gemeinsame Bestimmungen für Funktionszulage, Funktionsabgeltung,
-Verwendungszulage und Verwendungsabgeltung
+**Gemeinsame Bestimmungen für Funktionszulage, Funktionsabgeltung, Verwendungszulage und Verwendungsabgeltung**
 § 39. (1) Wird ein Beamter des Allgemeinen Verwaltungsdienstes vorübergehend auf einem höherwertigen Arbeitsplatz des Exekutivdienstes oder des Militärischen Dienstes verwendet, sind eine allfällige Funktionsabgeltung und eine allfällige Verwendungsabgeltung in einer den Bemessungskriterien der §§ 37 und 38 entsprechenden Höhe zu ermitteln.
 (2) In der Ausbildungsphase kann nur dann eine Funktionszulage oder eine Funktionsabgeltung oder eine Verwendungszulage nach § 34 oder eine Verwendungsabgeltung nach § 38 oder eine Ergänzungszulage nach § 36b gebühren, wenn auf den Beamten die Ausnahmebestimmungen des § 138 Abs. 5 Z 1 oder 2 BDG 1979 zutreffen.
 (3) Für denselben Zeitraum kann dem Beamten nur eine einzige nach den §§ 37 und 38 anspruchsbegründende Verwendung nach diesen Bestimmungen abgegolten werden. Übt er zur selben Zeit mehrere solche Verwendungen aus, ist jene abzugelten, für die diese Bestimmungen den insgesamt höchsten Abgeltungsanspruch vorsehen.
 (4) Für eine Verwendung auf einem bestimmten Arbeitsplatz kann für denselben Zeitraum nicht mehr als einem Beamten eine Funktionszulage oder eine Verwendungszulage nach § 34 oder eine Ergänzungszulage nach § 36b oder eine Funktionsabgeltung oder Verwendungsabgeltung gebühren. Wird eine Vertretung gleichzeitig von mehreren Bediensteten wahrgenommen, gebührt die Verwendungszulage nach § 34 Abs. 7 oder die Ergänzungszulage nach § 36b oder die Funktionsabgeltung oder die Verwendungsabgeltung ausschließlich dem Beamten, der diese Vertretung nach Art und Umfang der Tätigkeit überwiegend wahrnimmt.
 (5) Maßgebend für den Anspruch auf Funktionsabgeltung und auf Verwendungsabgeltung ist, daß der betreffende Arbeitsplatz dem Allgemeinen Verwaltungsdienst zugeordnet ist. Der Anspruch besteht unabhängig davon, ob auch der Vertretene dem Allgemeinen Verwaltungsdienst angehört.
-(6) Werden Beamte des Allgemeinen Verwaltungsdienstes in der Zeit
-- 1. vom 1. Jänner 1995 bis zum 31. Dezember 1995 auf einem Arbeitsplatz der Verwendungsgruppen A 1, A 2, E 1, M BO 1,
-M ZO 1, M BO 2 oder M ZO 2 oder
-- 2. vom 1. Jänner 1996 bis zum 31. Dezember 1997 auf einem Arbeitsplatz der Funktionsgruppen 7 bis 9 der Verwendungsgruppe A 1, M BO 1 oder M ZO 1
-verwendet, so sind auf die Abgeltung des höherwertigen Arbeitsplatzes statt der Bestimmungen über die Funktionszulage, die Funktionsabgeltung, die Verwendungszulage nach § 34 und die Verwendungsabgeltung nach § 38 die Bestimmungen über die Verwendungszulage nach § 121 und über die Verwendungsabgeltung nach § 122 anzuwenden.
-(7) Bei der Anwendung des Abs. 6 ist der Bemessung der Verwendungszulage nach § 121 und der Verwendungsabgeltung nach § 122 jene besoldungsrechtliche Stellung zugrunde zu legen, die dem Beamten gebührte, wenn er der Besoldungsgruppe der Beamten der Allgemeinen Verwaltung und der Beamten in handwerklicher Verwendung angehörte. Dabei entsprechen
-- 1. der Verwendungsgruppe A 1 die Verwendungsgruppe A,
-- 2. der Verwendungsgruppe A 2 die Verwendungsgruppe B,
-- 3. der Verwendungsgruppe A 3 die Verwendungsgruppe C,
-- 4. den Verwendungsgruppen A 4 und A 5 die Verwendungsgruppe D.
+(Anm.: Abs. 6 und 7 aufgehoben durch BGBl. I Nr. 94/2000)
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12109216","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -2215,15 +2205,16 @@ Vergütung für die Schul- und Fachinspektion
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40031165","since":"2001-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
-Überstellung
-§ 67. (1) Wird ein Beamter einer anderen Besoldungsgruppe zum Schul- oder Fachinspektor ernannt, gebührt ihm das Fixgehalt der Gehaltsstufe 1 mit nächster Vorrückung in fünf Jahren.
-(2) Für Überstellungen innerhalb der Besoldungsgruppe „Schul- und Fachinspektoren” werden die Verwendungsgruppen wie folgt zusammengefaßt:
+**Überstellung**
+§ 67. (1) Wird ein Beamter einer anderen Besoldungsgruppe zum Schul- oder Fachinspektor ernannt, gebührt ihm das Fixgehalt der Gehaltsstufe 1 mit nächster Vorrückung in fünf Jahren. § 65 Abs. 4 ist dabei anzuwenden.
+(2) Für Überstellungen innerhalb der Besoldungsgruppe „Schul- und Fachinspektoren“ werden die Verwendungsgruppen wie folgt zusammengefaßt:
 - 1. Verwendungsgruppen SI 1 und FI 1,
 - 2. Verwendungsgruppen SI 2 und FI 2.
 (3) Bei einer Überstellung in eine Verwendungsgruppe derselben Ziffer des Abs. 2 ändern sich die Fixgehaltsstufe und der nächste Vorrückungstermin nicht.
 (4) Bei einer Überstellung aus einer in Abs. 2 Z 2 angeführten Verwendungsgruppe in eine in Abs. 2 Z 1 angeführte Verwendungsgruppe gebührt dem Schul- oder Fachinspektor das Fixgehalt, das sich ergeben würde, wenn er die Zeit die für die Vorrückung in das höhere Fixgehalt der bisherigen Verwendungsgruppe notwendig ist, in dem fünf Jahre übersteigenden Ausmaß als Schul- oder Fachinspektor der höheren Verwendungsgruppe zurückgelegt hätte.
 (4a) Bei der Anwendung des Abs. 4 sind den für die Vorrückung in das höhere Fixgehalt der bisherigen Verwendungsgruppe maßgebenden Zeiten auch jene Zeiten im Höchstausmaß von fünf Jahren zuzurechnen, die gemäß § 65 Abs. 4 in der bisherigen Verwendungsgruppe anzurechnen waren.
-(5) Bei einer Überstellung aus einer in Abs. 2 Z 1 angeführten Verwendungsgruppe in eine in Abs. 2 Z 2 angeführte Verwendungsgruppe gebührt dem Schul- oder Fachinspektor jene besoldungsrechtliche Stellung, die sich ergeben würde, wenn er die gesamte in der Besoldungsgruppe „Schul- und Fachinspektoren” und allenfalls auch in der Besoldungsgruppe „Beamte des Schulaufsichtsdienstes” zurückgelegte Dienstzeit in einer in Abs. 2 Z 2 angeführten Verwendungsgruppe zurückgelegt hätte.
+(5) Bei einer Überstellung aus einer in Abs. 2 Z 1 angeführten Verwendungsgruppe in eine in Abs. 2 Z 2 angeführte Verwendungsgruppe gebührt dem Schul- oder Fachinspektor jene besoldungsrechtliche Stellung, die sich ergeben würde, wenn er die gesamte in der Besoldungsgruppe „Schul- und Fachinspektoren“ und allenfalls auch in der Besoldungsgruppe „Beamte des Schulaufsichtsdienstes“ zurückgelegte Dienstzeit in einer in Abs. 2 Z 2 angeführten Verwendungsgruppe zurückgelegt hätte.
+(6) Bei der Ernennung oder Überstellung aus einer der Verwendungsgruppen L 2 in die Verwendungsgruppe SI 1 oder FI 1 gebührt dem Schul- oder Fachinspektor das Fixgehalt, das sich ergeben hätte, wenn er zum Beamten der Verwendungsgruppe SI 2 oder FI 2 ernannt und zum Beamten der Verwendungsgruppe SI 1 oder FI 1 überstellt (Abs. 4) worden wäre.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR40010715","since":"1999-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -2477,18 +2468,12 @@ Verwendungsabgeltung
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40010726","since":"2001-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
-Gemeinsame Bestimmungen für Funktionszulage, Funktionsabgeltung,
-Verwendungszulage und Verwendungsabgeltung
+**Gemeinsame Bestimmungen für Funktionszulage, Funktionsabgeltung, Verwendungszulage und Verwendungsabgeltung**
 § 80. (1) Wird ein Beamter des Exekutivdienstes vorübergehend auf einem höherwertigen Arbeitsplatz des Allgemeinen Verwaltungsdienstes oder des Militärischen Dienstes verwendet, sind eine allfällige Funktionsabgeltung und eine allfällige Verwendungsabgeltung in einer den Bemessungskriterien der §§ 78 und 79 entsprechenden Höhe zu ermitteln.
 (2) Für denselben Zeitraum kann dem Beamten des Exekutivdienstes nur eine einzige nach den §§ 78 und 79 anspruchbegründende Verwendung nach diesen Bestimmungen abgegolten werden. Übt er zur selben Zeit mehrere solche Verwendungen aus, ist jene abzugelten, für die diese Bestimmungen den insgesamt höchsten Abgeltungsanspruch vorsehen.
 (3) Für eine Verwendung auf einem bestimmten Arbeitsplatz kann für denselben Zeitraum nicht mehr als einem Beamten eine Funktionszulage oder eine Verwendungszulage nach § 75 oder eine Ergänzungszulage nach § 77a oder eine Funktionsabgeltung oder Verwendungsabgeltung gebühren. Wird eine Vertretung gleichzeitig von mehreren Bediensteten wahrgenommen, gebührt die Verwendungszulage nach § 75 Abs. 4 oder die Ergänzungszulage nach § 77a oder die Funktionsabgeltung oder die Verwendungsabgeltung ausschließlich dem Beamten, der diese Vertretung nach Art und Umfang der Tätigkeit überwiegend wahrnimmt.
 (4) Maßgebend für den Anspruch auf die Funktionsabgeltung und auf die Verwendungsabgeltung ist, daß der betreffende Arbeitsplatz dem Exekutivdienst zugeordnet ist. Der Anspruch besteht unabhängig davon, ob auch der Vertretene dem Exekutivdienst angehört.
-(5) Werden Beamte des Exekutivdienstes in der Zeit
-- 1. vom 1. Jänner 1995 bis zum 31. Dezember 1995 auf einem Arbeitsplatz der Verwendungsgruppen E 1, A 1, A 2, M BO 1,
-M ZO 1, M BO 2 oder M ZO 2 oder
-- 2. vom 1. Jänner 1996 bis zum 31. Dezember 1997 auf einem Arbeitsplatz der Funktionsgruppen 7 bis 9 der Verwendungsgruppe A 1, M BO 1 oder M ZO 1
-verwendet, so sind auf die Abgeltung des höherwertigen Arbeitsplatzes statt der Bestimmungen über die Funktionszulage, die Funktionsabgeltung, die Verwendungszulage nach § 72 und die Verwendungsabgeltung nach § 79 die Bestimmungen über die Verwendungszulage nach § 121 und über die Verwendungsabgeltung nach § 122 anzuwenden.
-(6) Bei der Anwendung des Abs. 5 ist der Bemessung der Verwendungszulage nach § 121 und der Verwendungsabgeltung nach § 122 jene besoldungsrechtliche Stellung zugrunde zu legen, die dem Beamten gebührte, wenn er der Besoldungsgruppe der Wachebeamten angehörte.
+(Anm.: Abs. 5 und 6 aufgehoben durch BGBl. I Nr. 94/2000)
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40001926","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
@@ -2978,23 +2963,13 @@ die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betragli
 ## § 97
 <!-- {"label":"§ 97","id":"NOR40010738","since":"2001-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
-Gemeinsame Bestimmungen für Funktionszulage, Funktionsabgeltung,
-Verwendungszulage und Verwendungsabgeltung
+**Gemeinsame Bestimmungen für Funktionszulage, Funktionsabgeltung, Verwendungszulage und Verwendungsabgeltung**
 § 97. (1) Wird eine Militärperson vorübergehend auf einem höherwertigen Arbeitsplatz des Allgemeinen Verwaltungsdienstes oder des Exekutivdienstes verwendet, sind eine allfällige Funktionsabgeltung und eine allfällige Verwendungsabgeltung in einer den Bemessungskriterien der §§ 95 und 96 entsprechenden Höhe zu ermitteln.
 (2) In der Ausbildungsphase kann nur dann eine Funktionszulage oder eine Funktionsabgeltung oder eine Verwendungszulage nach § 92 oder eine Verwendungsabgeltung nach § 96 oder eine Ergänzungszulage nach § 94a gebühren, wenn auf die Militärperson die Ausnahmebestimmungen des § 148 Abs. 6 Z 1 oder 2 BDG 1979 zutreffen.
 (3) Für denselben Zeitraum kann der Militärperson nur eine einzige nach den §§ 95 und 96 anspruchsbegründende Verwendung nach diesen Bestimmungen abgegolten werden. Übt sie zur selben Zeit mehrere solche Verwendungen aus, ist jene abzugelten, für die diese Bestimmungen den insgesamt höchsten Abgeltungsanspruch vorsehen.
 (4) Für eine Verwendung auf einem bestimmten Arbeitsplatz kann für denselben Zeitraum nicht mehr als einer Militärperson eine Funktionszulage oder eine Verwendungszulage nach § 92 oder eine Ergänzungszulage nach § 94a oder eine Funktionsabgeltung oder eine Verwendungsabgeltung gebühren. Wird die Vertretung gleichzeitig von mehreren Bediensteten wahrgenommen, gebührt eine Verwendungszulage nach § 92 oder eine Ergänzungszulage nach § 94a oder die Funktionsabgeltung oder die Verwendungsabgeltung ausschließlich der Militärperson, die diese Vertretung nach Art und Umfang der Tätigkeit überwiegend wahrnimmt.
 (5) Maßgebend für den Anspruch auf Funktionsabgeltung und auf Verwendungsabgeltung ist, daß der betreffende Arbeitsplatz dem Militärischen Dienst zugeordnet ist. Der Anspruch besteht unabhängig davon, ob auch der Vertretene dem Militärischen Dienst angehört.
-(6) Werden Militärpersonen in der Zeit
-- 1. vom 1. Jänner 1995 bis zum 31. Dezember 1995 auf einem Arbeitsplatz der Verwendungsgruppen M BO 1, M ZO 1, M BO 2,
-M ZO 2, A 1, A 2 oder E 1 oder
-- 2. vom 1. Jänner 1996 bis zum 31. Dezember 1997 auf einem Arbeitsplatz der Funktionsgruppen 7 bis 9 der Verwendungsgruppe M BO 1, M ZO 1 oder A 1
-verwendet, so sind auf die Abgeltung des höherwertigen Arbeitsplatzes statt der Bestimmungen über die Funktionszulage, die Funktionsabgeltung, die Verwendungszulage nach § 92 und die Verwendungsabgeltung nach § 96 die Bestimmungen über die Verwendungszulage nach § 121 und über die Verwendungsabgeltung nach § 122 anzuwenden.
-(7) Bei der Anwendung des Abs. 6 ist der Bemessung der Verwendungszulage nach § 121 und der Verwendungsabgeltung nach § 122 jene besoldungsrechtliche Stellung zugrunde zu legen, die der Militärperson gebührte, wenn sie als Berufsoffizier der Besoldungsgruppe der Berufsoffiziere oder als Beamter in Unteroffiziersfunktion der Besoldungsgruppe der Beamten der Allgemeinen Verwaltung und der Beamten in handwerklicher Verwendung angehörte. Dabei entsprechen
-- 1. den Verwendungsgruppen M BO 1 und M ZO 1 die Verwendungsgruppe H 1,
-- 2. den Verwendungsgruppen M BO 2 und M ZO 2 die Verwendungsgruppe H 2,
-- 3. den Verwendungsgruppen M BUO 1 und M ZUO 1 die Verwendungsgruppe C,
-- 4. den Verwendungsgruppen M BUO 2, M ZUO 2 und M ZCh die Verwendungsgruppe D.
+(Anm.: Abs. 6 und 7 aufgehoben durch BGBl. I Nr. 94/2000)
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR40001933","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
