@@ -64,13 +64,14 @@ Untilgbare Verurteilungen
 § 5. Verurteilungen zu lebenslanger Freiheitsstrafe werden nicht getilgt und schließen auch die Tilgung aller anderen Verurteilungen aus.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12029053","since":"1990-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 6","id":"NOR12036526","since":"1993-07-01","amended_by":"BGBl. Nr. 29/1993"} -->
 
 Beschränkung der Auskunft
 § 6. (1) Schon vor der Tilgung darf über Verurteilungen aus dem Strafregister bei Vorliegen der in den Abs. 2 und 3 genannten Voraussetzungen lediglich Auskunft erteilt werden
 - 1. den Gerichten, Staatsanwaltschaften, Sicherheitsbehörden und Sicherheitsdienststellen zum Zwecke eines gerichtlichen Straf- oder Unterbringungsverfahrens gegen den Verurteilten oder gegen jemand, der verdächtig ist, an derselben strafbaren Handlung beteiligt zu sein,
-- 2. in einem Gnadenverfahren des Verurteilten, das ein gerichtliches Strafverfahren oder eine Verurteilung durch die Strafgerichte betrifft, den damit befaßten Behörden und
-- 3. den Behörden nach § 28a Abs. 5 des Waffengesetzes 1986 zum Zwecke der Vollziehung dieser Bestimmung sowie den Sicherheitsbehörden zum Zwecke der Überprüfung der in den waffenrechtlichen und sprengmittelrechtlichen Vorschriften geforderten Verläßlichkeit sowie zum Zwecke der Mitwirkung an der Vollziehung der gewerberechtlichen Bestimmungen über Waffengewerbe.
+- 2. in einem Gnadenverfahren des Verurteilten, das ein gerichtliches Strafverfahren oder eine Verurteilung durch die Strafgerichte betrifft, den damit befaßten Behörden,
+- 3. den Behörden nach § 28a Abs. 5 des Waffengesetzes 1986 zum Zwecke der Vollziehung dieser Bestimmung sowie den Sicherheitsbehörden zum Zwecke der Überprüfung der in den waffenrechtlichen und sprengmittelrechtlichen Vorschriften geforderten Verläßlichkeit und
+- 4. den Sicherheitsbehörden zum Zwecke der Mitwirkung an der Vollziehung der gewerberechtlichen Bestimmungen über Waffengewerbe, Erzeugung von pyrotechnischen Artikeln sowie von Zündmitteln und sonstigen Sprengmitteln, die nicht dem Schieß- und Sprengmittelgesetz unterliegen, und Handel mit diesen Erzeugnissen, Sprengungsunternehmen, Herstellung von Arzneimitteln und Großhandel mit Arzneimitteln, Pfandleiher, Berufsdetektive, Bewachungsgewerbe und Errichtung von Alarmanlagen.
 (2) Die Beschränkung nach Abs. 1 tritt sofort mit Rechtskraft des Urteils ein, wenn
 - 1. keine strengere Strafe als eine höchstens dreimonatige Freiheitsstrafe verhängt worden ist,
 - 2. die Verurteilung nur wegen Jugendstraftaten erfolgt ist und keine strengere Strafe als eine höchstens sechsmonatige Freiheitsstrafe verhängt worden ist, oder
