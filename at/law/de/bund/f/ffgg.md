@@ -1,0 +1,183 @@
+---
+title: "Forschungsförderungsgesellschaftsgesetz"
+short: "FFGG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 73/2004"
+source_id: "20003449"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Forschungsförderungsgesellschaftsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40053624","since":"2004-09-01"} -->
+
+**Errichtung der Österreichischen Forschungsförderungsgesellschaft mbH**
+§ 1. (1) Zur Durchführung von Maßnahmen, die der Forschung, Technologieentwicklung und Innovation in Österreich dienen, wird die Österreichische Forschungsförderungsgesellschaft mbH (in weiterer Folge “Gesellschaft”) errichtet. Die Gesellschaft entsteht mit In-Kraft-Treten dieses Bundesgesetzes. § 2 Abs. 1 des Gesetzes über Gesellschaften mit beschränkter Haftung (GmbH-Gesetz - GmbHG), RGBl. Nr. 58/1906, ist nicht anzuwenden. Sämtliche Geschäftsanteile der Gesellschaft stehen im Eigentum des Bundes.
+(2) Die Gesellschafterrechte sind vom Bundesminister für Verkehr, Innovation und Technologie und vom Bundesminister für Wirtschaft und Arbeit gemeinsam auszuüben. In Angelegenheiten, die die europäischen Rahmenprogramme für Forschung und Entwicklung sowie deren Begleitprogramme behandeln, ist das Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur herzustellen.
+(3) Das Stammkapital der Gesellschaft beträgt 35 000,-- Euro und ist vor Anmeldung der Gesellschaft je zur Hälfte vom Bundesminister für Verkehr, Innovation und Technologie und vom Bundesminister für Wirtschaft und Arbeit einzuzahlen. Das Stammkapital wird mit Eintragung der Übertragungen des Vermögens gemäß § 2 Abs. 1 bis 4 in das Firmenbuch der Gesellschaft von 35 000,-- Euro um 14 535 000,-- Euro auf 14 570 000,-- Euro erhöht. Die durch die Erhöhung des Stammkapitals neu geschaffene Stammeinlage im Nennbetrag von 14 535 000,-- Euro ist durch die Übertragung des Vermögens gemäß § 2 Abs. 1 bis 4 zur Gänze aufgebracht.
+(4) Der Sitz der Gesellschaft ist Wien. Das Geschäftsjahr ist das Kalenderjahr. Die Gesellschaft ist berechtigt, ihrer Firma oder der Abkürzung ihrer Firma (einschließlich Logo) das Bundeswappen beizusetzen.
+(5) Die Gesellschaft ist unter Beifügung der Errichtungserklärung und der gemäß GmbH-Gesetz - GmbHG geforderten Angaben beim Handelsgericht Wien rückwirkend zum Stichtag ihres Entstehens zum Firmenbuch anzumelden.
+(6) Soweit dieses Gesetz keine oder keine abweichenden Bestimmungen enthält, ist auf die Gesellschaft das GmbH-Gesetz - GmbHG anzuwenden.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40053625","since":"2004-09-01"} -->
+
+**Vermögensübertragung**
+§ 2. (1) Das Vermögen des mit dem Bundesgesetz zur Förderung der Forschung und Technologieentwicklung (Forschungs- und Technologieförderungsgesetz – FTFG), BGBl. Nr. 434/1982 (WV) idF BGBl. I Nr. 71/2003 eingerichteten Forschungsförderungsfonds für die gewerbliche Wirtschaft (FFF) wird unter Zugrundelegung der Bilanz zum 31. Dezember 2003, welche gleichzeitig die Schlussbilanz ist, mit Ablauf des 31. Dezember 2003 mit allen Rechten und Pflichten, insbesondere der offenen Förderungszusagen und Ansprüchen aus den gewährten Darlehen, im Wege der Gesamtrechtsnachfolge auf die Gesellschaft übertragen. Mit der Errichtung der Gesellschaft ist der Fonds aufgelöst. Mit Vermögensübernahme gehen die gemäß §§ 11a, 11b und 11c FTFG idF BGBl. I Nr. 71/2003 begründeten Haftungen über.
+(2) Die Technologieimpulse Gesellschaft zur Planung und Entwicklung von Technologiezentren GesmbH (TIG) eingetragen zur Firmenbuchnummer FN 165953 z im Firmenbuch des Handelsgerichtes Wien wird auf Basis der Bilanz zum 31. Dezember 2003, welche gleichzeitig die Schlussbilanz ist, mit Ablauf des 31. Dezember 2003 unter Ausschluss der Abwicklung durch Übertragung des Vermögens als Ganzes mit allen Rechten und Pflichten im Wege der Gesamtrechtsnachfolge auf die Gesellschaft verschmolzen.
+(3) Der Bundesminister für Finanzen wird ermächtigt, die Geschäftsanteile des Bundes an der Österreichischen Gesellschaft für Weltraumfragen GmbH (ASA) in die Gesellschaft als Sacheinlage einzubringen.
+(4) Das Vermögen des BIT Büro für internationale Forschungs- und Technologiekooperation (BIT) ist auf Basis des Abschlusses zum 31. Dezember 2003 mit Ablauf des 31. Dezember 2003 auf die Gesellschaft zu übertragen, wobei alle Rechte und Pflichten im Wege der Gesamtrechtsnachfolge unentgeltlich übertragen werden.
+(5) Auf diese Vermögensübertragungen gemäß Abs. 1 bis 4 finden insbesondere die Bestimmungen der §§ 220, 220a, 220b, 220c, 221, 221a, 222, 223, 225 Abs. 2, 225a Abs. 2 des Bundesgesetzes über Aktiengesellschaften (Aktiengesetz 1965), BGBl. Nr. 98/1965, in Verbindung mit § 96 Abs. 2 GmbH-Gesetz – GmbHG und die Bestimmungen der §§ 97 bis 100 GmbH-Gesetz – GmbHG keine Anwendung. Auf die Erhöhung des Stammkapitals der Gesellschaft gemäß § 1 Abs. 3 finden § 6a GmbH-Gesetz – GmbHG und §§ 52 und 53 GmbH-Gesetz – GmbHG mit der Ausnahme keine Anwendung, dass die Geschäftsführer der Gesellschaft verpflichtet sind, diese Erhöhung des Stammkapitals zur Eintragung in das Firmenbuch anzumelden, ohne dass es einer Erklärung gemäß § 52 Abs. 6 GmbH-Gesetz – GmbHG in Verbindung mit § 10 Abs. 3 GmbH-Gesetz – GmbHG bedarf. Die Verschmelzung gemäß § 2 Abs. 2 ist in das Firmenbuch der übertragenden Gesellschaft und der übernehmenden Gesellschaft, die Vermögensübertragungen gemäß § 2 Abs. 1, 3 und 4 sind in das Firmenbuch der Gesellschaft analog § 3 Z 15 Firmenbuchgesetz (FBG), BGBl. Nr. 10/1991, einzutragen. Beschlüsse der Organe des FFF und des BIT zur Übertragung des Vermögens auf die Gesellschaft sind nicht erforderlich.
+(6) Sämtliche besonderen Berechtigungen, Bewilligungen und allfällige Konzessionen der in Abs. 1, 2 und 4 genannten Rechtsträger gehen auf die Gesellschaft über. Wird in Gesetzen, Verordnungen oder Richtlinien des Bundes, auf die in diesem Paragraphen genannten Rechtsträger Bezug genommen, so tritt an ihre Stelle jeweils die Gesellschaft. Alle Rechte und Pflichten dieser Rechtsträger aus internationalen Abkommen und Staatsverträgen werden von der Gesellschaft im Innenverhältnis dem Bund gegenüber übernommen, im Außenverhältnis verbleiben derartige Rechte und Pflichten beim Bund.
+(7) Für Zwecke der Eintragung der Kapitalerhöhung in das Firmenbuch sind die nach handelsrechtlichen Grundsätzen aufgestellten und geprüften Jahresabschlüsse der TIG, des FFF und des BIT vorzulegen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40053626","since":"2004-09-01"} -->
+
+**Aufgaben der Gesellschaft**
+§ 3. (1) Aufgabe der Gesellschaft ist die Förderung von Forschung, Technologie, Entwicklung und Innovation (FTE) zum Nutzen Österreichs.
+(2) Die Gesellschaft ist zur Durchführung und Abwicklung von jeglichen Maßnahmen und Tätigkeiten, die der FTE-Förderung dienen, berechtigt. Dazu zählen insbesondere:
+- 1. Förderung von Forschungs- und Entwicklungsvorhaben natürlicher und juristischer Personen;
+- 2. Durchführung strategischer Fördermaßnahmen und -programme für FTE;
+- 3. Förderung der Kooperation von Wissenschaft und Wirtschaft;
+- 4. Unterstützung der österreichischen Wirtschaft und Wissenschaft in allen Belangen der Teilnahme an europäischen und internationalen Forschungs- und Technologiekooperationen;
+- 5. Vertretung der österreichischen Interessen gegenüber den relevanten europäischen und internationalen Institutionen im Auftrag des Bundes;
+- 6. Unterstützung des Bundes bei der Konzeption und Weiterentwicklung von FTE-Förderungsmaßnahmen und -programmen;
+- 7. Sensibilisierung der Öffentlichkeit für die Bedeutung von FTE.
+(3) Die Gesellschaft hat bei Erfüllung ihrer Aufgaben die Grundsätze der Wirtschaftlichkeit, Sparsamkeit und Zweckmäßigkeit zu beachten.
+(4) Bei der Bestellung der Organe und Beiräte ist der Frage eines ausgewogenen Geschlechterverhältnisses besondere Beachtung zu schenken.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40053627","since":"2004-09-01"} -->
+
+§ 4. (1) Die Förderungen werden nach den Grundsätzen der Transparenz, Unabhängigkeit und Fairness vergeben.
+(2) Für die Durchführung und Abwicklung von Förderungsmaßnahmen sind von den zuständigen Bundesministern für ihren Wirkungsbereich im Einvernehmen mit dem Bundesminister für Finanzen Richtlinien zu erlassen, die auf die spezifischen Anforderungen von FTE-Vorhaben Bedacht nehmen. Die Förderungsrichtlinien haben jedenfalls Bestimmungen zu enthalten über den Gegenstand der Förderung, die förderbaren Kosten, persönliche und sachliche Voraussetzungen für das Erlangen der Förderung, Art und Ausmaß der Förderung, die Höhe eines allfälligen Entgeltes (insbesondere Haftungs- oder Bearbeitungsentgelt), das Verfahren sowie den Gerichtsstand. Dabei sind die wettbewerbsrechtlichen Regeln der Europäischen Union zu beachten. Die Richtlinien sind in geeigneter Form, jedenfalls aber im Amtsblatt zur Wiener Zeitung kundzumachen. Aus besonderen, in der Eigenart der betreffenden Förderung gelegenen Gründen, insbesondere wegen des Umfangs solcher Richtlinien, kann die Kundmachung auf den Hinweis beschränkt werden, dass Richtlinien erlassen wurden und wo in diese Einsicht genommen werden kann oder wo solche erhältlich sind.
+(3) Die Gesellschaft übernimmt im Zuge der Gesamtrechtsnachfolge auch die zum Zeitpunkt der Vermögensübertragung (§ 2) bestehenden Richtlinien der übertragenden Einrichtungen. Die auf Grund bestehender Richtlinien der übertragenden Einrichtungen durchgeführten Maßnahmen sind zu übernehmen und fortzuführen.
+(4) Die Gesellschaft, deren Errichtungserklärung die Gewährung langfristiger Investitionskredite für Forschungszwecke an die gewerbliche Wirtschaft in Österreich als einen Hauptzweck der Gesellschaft vorzusehen hat, ist berechtigt, Darlehen gemäß § 5 Abs. 2 Z 2 des Bundesgesetzes über die Verwaltung der ERP-Counterpart-Mittel (ERP-Fonds-Gesetz), BGBl. Nr. 207/1962, zuletzt geändert durch BGBl. I Nr. 133/2003, zu erhalten.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40053628","since":"2004-09-01"} -->
+
+**Finanzierung**
+§ 5. Die Finanzierung der Gesellschaft erfolgt aus:
+- 1. Zuwendungen, die ihr der Bund zur Durchführung von operationellen Maßnahmen zur Erfüllung des Arbeitsprogramms nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel leistet;
+- 2. Zuwendungen, die ihr der Bund zur Deckung der administrativen Aufwendungen, die ihr in Erfüllung ihres Arbeitsprogramms entstehen, nach Maßgabe der im jeweiligen Bundesfinanzgesetz bereitgestellten Mittel leistet;
+- 3. Entgelten für die Erbringung von Leistungen an Dritte;
+- 4. Einnahmen aus Beauftragungsverträgen;
+- 5. sonstigen öffentlichen oder privaten Zuwendungen;
+- 6. sonstigen Einnahmen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40053629","since":"2004-09-01"} -->
+
+**Aufsichtsrat**
+§ 6. (1) Die Gesellschaft hat einen Aufsichtsrat. Der Aufsichtsrat besteht aus zehn Mitgliedern. Bei Stimmengleichheit gibt, außer im Falle von einstimmig oder mit qualifizierter Mehrheit zu fassenden Beschlüssen, die Stimme des Aufsichtsratsvorsitzenden den Ausschlag.
+(2) Der Bundesminister für Verkehr, Innovation und Technologie bestellt den Vorsitzenden und ein weiteres Mitglied, der Bundesminister für Bildung, Wissenschaft und Kultur bestellt den Stellvertreter des Vorsitzenden des Aufsichtsrates. Je ein Aufsichtsratsmitglied wird vom Bundesminister für Wirtschaft und Arbeit, vom Bundesminister für Finanzen, von der Wirtschaftskammer Österreich, von der Vereinigung der Österreichischen Industrie sowie von der Bundesarbeitskammer entsandt. Zwei weitere Mitglieder mit unternehmerischer Erfahrung werden vom Bundesminister für Verkehr, Innovation und Technologie und vom Bundesminister für Wirtschaft und Arbeit einvernehmlich bestellt.
+(3) Der Vorsitzende des Aufsichtsrates hat über unternehmerische Erfahrung zu verfügen.
+(4) Der Vorsitzende und der Stellvertreter des Vorsitzenden des Rates für Forschung und Technologieentwicklung sowie der Vorsitzende des Aufsichtsrates des Fonds zur Förderung der wissenschaftlichen Forschung (Wissenschaftsfonds) sind den Sitzungen des Aufsichtsrates zur Beratung beizuziehen.
+(5) Auf die Entsendung der Mitglieder der betrieblichen Arbeitnehmervertretung sind die einschlägigen Bestimmungen des Bundesgesetzes betreffend die Arbeitsverfassung (Arbeitsverfassungsgesetz - ArbVG), BGBl. Nr. 22/1974, anzuwenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40053630","since":"2004-09-01"} -->
+
+**Geschäftsführung**
+§ 7. (1) Die Gesellschaft hat zwei Geschäftsführer. Die Errichtungserklärung hat dem Bundesminister für Verkehr, Innovation und Technologie und dem Bundesminister für Wirtschaft und Arbeit das Recht vorzubehalten, je ein Mitglied der Geschäftsführung zu bestellen. Die Bestellung und die Abberufung bedarf der Zustimmung des Aufsichtsrates. § 30g Abs. 4 letzter Halbsatz GmbHG ist sinngemäß anzuwenden. Bei Vorliegen besonderer Dringlichkeit können die Geschäftsführer auch ohne die Zustimmung des Aufsichtsrats abberufen werden.
+(2) Auf die Bestellung der Geschäftsführer findet das Bundesgesetz über Transparenz bei der Stellenbesetzung im staatsnahen Unternehmensbereich (Stellenbesetzungsgesetz), BGBl. I Nr. 26/1998, Anwendung.
+(3) Der Bundesminister für Verkehr, Innovation und Technologie und der Bundesminister für Wirtschaft und Arbeit haben gemeinsam ehestmöglich die für die Bestellung der ersten Geschäftsführung der Gesellschaft erforderlichen Veranlassungen zu treffen, insbesondere die Stellenausschreibung gemeinsam vorzunehmen und die Bestellungs- und Entsendungsakte zu setzen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40053631","since":"2004-09-01"} -->
+
+**Programme und Unternehmenskonzept**
+§ 8. (1) Die Gesellschaft hat unter Bedachtnahme auf die Ziele und Prinzipien der gesamtösterreichischen Forschungs- und Technologiepolitik, insbesondere der Forschungsstrategien des Bundes, Mehrjahresprogramme für die Umsetzung der in § 3 genannten Aufgaben zu erstellen.
+(2) Die Mehrjahresprogramme sind durch jährliche Arbeitsprogramme zu operationalisieren. Die Gesellschaft hat bis 30. September eines jeden Jahres ein Arbeitsprogramm samt Jahresbudget für das Folgejahr und Vorschaurechnungen vorzulegen. Für 2005 ist ein interimistisches Arbeitsprogramm bis spätestens 31. Oktober 2004 zur Genehmigung vorzulegen.
+(3) Die Programme werden von den Geschäftsführern erarbeitet, vom Aufsichtsrat beschlossen und sind dem Bundesminister für Verkehr, Innovation und Technologie sowie dem Bundesminister für Wirtschaft und Arbeit zur Genehmigung vorzulegen. Diese Bundesminister haben hinsichtlich der europäischen Rahmenprogramme für Forschung und Entwicklung das Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur herzustellen. Das Mehrjahresprogramm ist der Öffentlichkeit zugänglich zu machen und dem Präsidenten des Nationalrates zur Information der Abgeordneten zu übermitteln.
+(4) Das erste Mehrjahresprogramm ist bis spätestens 12 Monate nach In-Kraft-Treten dieses Gesetzes vorzulegen. Gleichzeitig mit dem ersten Mehrjahresprogramm hat die Gesellschaft ein vom Aufsichtsrat beschlossenes Unternehmenskonzept zur angestrebten Weiterentwicklung der Gesellschaft und ihrer Geschäftsbereiche dem Bundesminister für Verkehr, Innovation und Technologie sowie dem Bundesminister für Wirtschaft und Arbeit zur Genehmigung vorzulegen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40053632","since":"2004-09-01"} -->
+
+**Planungs- und Berichterstattungssystem und Datenschutz**
+§ 9. (1) Die Geschäftsführung hat für die Einrichtung eines Planungs- und Berichterstattungssystems zu sorgen, das die Erfüllung der Berichterstattungspflichten nach den gesetzlichen Vorschriften und den Richtlinien gemäß § 15b Abs. 2 des Bundesgesetzes über die Führung des Bundeshaushaltes (Bundeshaushaltsgesetz – BHG), BGBl. Nr. 213/1986, sichert und eine Bewertung der Zielsetzungen, Maßnahmen und ihrer Zielerreichung ermöglicht.
+(2) Den jeweils zuständigen Bundesministern sind die notwendigen Daten für die Erfüllung ihrer Planungs-, Strategie- und Controllingaufgaben zur Verfügung zu stellen. Die Gesellschaft hat auf Ersuchen der zuständigen Bundesminister Berichte und Vorschläge zu erstatten.
+(3) Die Gesellschaft hat durch geeignete Maßnahmen sicherzustellen, dass der Austausch der für eine Zusammenarbeit und Abstimmung mit dem Fonds zur Förderung der wissenschaftlichen Forschung und anderen vom Bund getragenen Fördereinrichtungen notwendigen Informationen gewährleistet ist.
+(4) Die Mitarbeiter der Gesellschaft, die Mitglieder der Organe und Beiräte sowie die Sachverständigen sind über Tatsachen, die ihnen in Wahrnehmung ihrer Tätigkeit für die Gesellschaft zur Kenntnis gelangen und deren Geheimhaltung im berechtigten Interesse der Gesellschaft oder eines Förderwerbers gelegen ist, zu Verschwiegenheit verpflichtet. Daten dürfen an Dritte nur übermittelt werden, wenn bundesgesetzliche Vorschriften dies vorsehen oder der Betroffene ausdrücklich und unmissverständlich der Übermittlung zugestimmt hat.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40053633","since":"2004-09-01"} -->
+
+**Geschäftsbereiche**
+§ 10. (1) Der Geschäftsführung obliegt es, im Einvernehmen mit dem Aufsichtsrat Geschäftsbereiche (Bereiche) und Beiräte einzurichten. Die Erlassung der Geschäftsordnung bedarf der Zustimmung des Bundesministers für Verkehr, Innovation und Technologie und des Bundesministers für Wirtschaft und Arbeit.
+(2) Je Bereich ist für die operativen Mittel ein eigener Rechnungskreis einzurichten. Im Berichtswesen der Gesellschaft sind je Geschäftsbereich die Leistungen für den Bund und andere Auftraggeber in jeweils getrennten Rechnungskreisen darzustellen.
+(3) Die Beiräte dienen der Beratung der Gesellschaft und der Geschäftsordnung folgend der fachlichen Entscheidung von Einzelprojekten (insbesondere gemäß § 3 Abs. 2 Z 1). Die Ausgestaltung der Beiräte wird durch interne Organisationsrichtlinien festgelegt.
+(4) Sämtliche Arbeitsstätten der Gesellschaft bilden einen einheitlichen Betrieb im Sinne des § 34 Arbeitsverfassungsgesetz – ArbVG.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40053634","since":"2004-09-01"} -->
+
+**Haftungsbestimmungen**
+§ 11. (1) Der Bundesminister für Finanzen ist ermächtigt, den Bund vertraglich zu verpflichten, die Gesellschaft schadlos zu halten, wenn diese aus der Erfüllung ihrer Verbindlichkeiten im Zusammenhang mit der Förderung von Forschungsprojekten durch die Übernahme von Haftungen Zahlungen zu leisten hat, die nicht aus Mitteln der Haftungsrücklagen gemäß Abs. 4 gedeckt werden können. Dieser Vertrag hat die Voraussetzungen zur Übernahme der Schadloshaltung des Bundes unter Bedachtnahme auf die Abs. 2 bis 5 und auf § 12 sowie den Aufbau und die Verwendung der Haftungsrücklagen gemäß Abs. 4 zu regeln. Der Abschluss dieses Vertrages bedarf der Zustimmung des Bundesministers für Verkehr, Innovation und Technologie und des Bundesministers für Wirtschaft und Arbeit.
+(2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem aushaftenden Gesamtobligo in Höhe von 145 345 668,-- Euro an Kapital zuzüglich Zinsen und Kosten übernehmen. Im Einzelfall darf der Bundesminister für Finanzen eine Verpflichtung nur bis zu 3 633 641,-- Euro an Kapital zuzüglich Zinsen und Kosten und für eine Laufzeit von maximal zehn Jahren übernehmen. Weiters darf der Bundesminister für Finanzen Verpflichtungen im Einzelfall nur dann begründen, wenn das gesamte vom Fonds besicherte Obligo des geförderten Unternehmens einen Betrag von 7 267 283,-- Euro an Kapital zuzüglich Zinsen und Kosten nicht übersteigt.
+(3) Die Gesellschaft kann ohne Schadloshaltung des Bundes gemäß Abs. 1 über das Gesamtobligo gemäß Abs. 2 hinaus Haftungen eingehen. Das Gesamtobligo dieser Haftungen darf 109 009 251,-- Euro an Kapital zuzüglich Zinsen und Kosten nicht übersteigen.
+(4) Die Gesellschaft hat für Haftungen gemäß Abs. 1 und 3 Konten für Haftungsrücklagen einzurichten und mit mindestens vier Prozent des jeweiligen Haftungsobligos zu dotieren.
+(5) Der Bund kann von der Gesellschaft aus seinen Verpflichtungen gemäß Abs. 1 nur insoweit in Anspruch genommen werden, als die Summe der Belastungen auf dem diesbezüglichen Konto gemäß Abs. 4 die Summe der Gutschriften übersteigt.
+(6) Der vom Bund gem. § 11a Abs. 1 FTFG mit dem FFF abgeschlossene Vertrag geht im Rahmen der mit § 2 normierten Gesamtrechtsnachfolge auf die Gesellschaft über. Sollte dieser Vertrag modifiziert oder neu abgeschlossen werden, bedarf dies der Zustimmung des Bundesministers für Verkehr, Innovation und Technologie und des Bundesministers für Wirtschaft und Arbeit.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40053635","since":"2004-09-01"} -->
+
+§ 12. (1) Der Bundesminister für Finanzen hat zur Wahrung der Rechte und Interessen des Bundes in Angelegenheiten der Haftungsübernahme einen Beauftragten und einen Stellvertreter des Beauftragten zu bestellen. § 76 Abs. 9 Bankwesengesetz – BWG in der jeweils geltenden Fassung ist auf den Beauftragten (Stellvertreter) sinngemäß anzuwenden.
+(2) Voraussetzung für die Übernahme der Verpflichtung des Bundes gemäß § 11 ist die Zustimmung des Beauftragten (Stellvertreters).
+(3) Die Gesellschaft hat die Zustimmung des Beauftragten (Stellvertreters) zu beantragen und anzugeben, ob die gesetzlichen, satzungsmäßigen und sonstigen Voraussetzungen für die Übernahme der Verpflichtung des Bundes vorliegen. Der Beauftragte (Stellvertreter) hat die Angaben der Gesellschaft auf Plausibilität zu prüfen und kann sich hiebei, sofern dies auf Grund der Vielzahl oder des Umfanges der Fälle erforderlich ist, auf die Vornahme von Stichproben beschränken. Er hat binnen 14 Tagen eine Stellungnahme abzugeben. Verweigert der Beauftragte (Stellvertreter) die Zustimmung, so kann die Gesellschaft binnen acht Tagen, gerechnet vom Zeitpunkt der Verweigerung der Zustimmung an, beim Bundesminister für Finanzen die Erteilung der Zustimmung beantragen. Wird ein solcher Antrag nicht fristgerecht gestellt oder bestätigt der Bundesminister für Finanzen die Verweigerung der Zustimmung, so darf die Gesellschaft die Haftung nicht übernehmen. Die Zustimmung gilt als erteilt, wenn der Bundesminister für Finanzen nicht binnen zwei Wochen nach Einlangen des Antrages der Gesellschaft eine Entscheidung trifft.
+(4) Dem Beauftragten und seinem Stellvertreter steht das Recht zu, in die Schriftstücke und Datenträger der Gesellschaft Einsicht zu nehmen, soweit es für die Erfüllung ihrer Aufgaben gemäß Abs. 2 und 3 erforderlich ist.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40053636","since":"2004-09-01"} -->
+
+§ 13. Auf Verpflichtungen zur Schadloshaltung, die der Bundesminister für Finanzen gemäß diesem Bundesgesetz übernimmt, ist § 66 Abs. 2 Bundeshaushaltsgesetz – BHG nicht anzuwenden.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40053637","since":"2004-09-01"} -->
+
+**Abgaben und Gebührenbefreiung**
+§ 14. (1) Die Verwendung des Vermögens der in § 2 Abs. 2 bis 4 genannten Körperschaften gilt als Verwendung für gemeinnützige Zwecke im Sinne des § 39 Z 5 des Bundesgesetzes betreffend allgemeine Bestimmungen und das Verfahren für die von den Abgabenbehörden des Bundes verwalteten Abgaben (Bundesabgabenordnung - BAO), BGBl. Nr. 194/1961.
+(2) Die zur Durchführung der Aufgaben gem. §§ 3 und 4 erforderlichen Rechtsgeschäfte sind von den Rechtsgebühren mit Ausnahme der Gerichts- und Justizverwaltungsgebühren befreit.
+(3) Unentgeltliche Zuwendungen an die Gesellschaft sind von der Erbschafts- und Schenkungssteuer befreit. Die Übertragung des Vermögens gemäß § 2 und Leistungen des Bundes zur Durchführung der in § 3 genannten Aufgaben der Gesellschaft sind von der Gesellschaftssteuer befreit.
+(4) Zuführungen zu den gemäß § 11 Abs. 4 gebildeten Rücklagen sind steuerlich abzugsfähig. Die Auflösung der Rücklagen ist insoweit aliquot steuerwirksam, als die Zuführung abzugsfähig gewesen ist.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40053638","since":"2004-09-01"} -->
+
+**Vertretung durch die Finanzprokuratur**
+§ 15. Die Gesellschaft ist berechtigt, gegen Entgelt die Beratung und Vertretung der Finanzprokuratur in Anspruch zu nehmen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40053639","since":"2004-09-01"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 16. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf beide Geschlechter in gleicher Weise.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40053640","since":"2004-09-01"} -->
+
+**In-Kraft-Treten und Vollziehung**
+§ 17. Dieses Bundesgesetz tritt mit 1. September 2004 in Kraft.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40053641","since":"2004-09-01"} -->
+
+§ 18. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. hinsichtlich des § 2 Abs. 3 sowie der §§ 11 bis 15 der Bundesminister für Finanzen,
+- 2. hinsichtlich des § 4 Abs. 1 der jeweils zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen,
+- 3. hinsichtlich des § 6 Abs. 2 der Bundesminister für Verkehr, Innovation und Technologie oder der Bundesminister für Wirtschaft und Arbeit oder der Bundesminister für Bildung, Wissenschaft und Kultur oder der Bundesminister für Finanzen,
+- 4. hinsichtlich des § 14 Abs. 2 der Bundesminister für Justiz,
+- 5. hinsichtlich der übrigen Bestimmungen der Bundesminister für Verkehr, Innovation und Technologie und der Bundesminister für Wirtschaft und Arbeit gemeinsam, hinsichtlich des § 1 Abs. 2 2. Satz sowie des § 8 Abs. 3 2. Satz im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40053642","since":"2004-09-01"} -->
+
+§ 19. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird und nicht etwas anderes bestimmt ist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
