@@ -34,7 +34,7 @@ einer Aktiengesellschaft zu übertragen.
 <!-- {"label":"§ 3","id":"NOR40255306","since":"1976-11-24","amended_by":"RGBl. Nr. 625/1976"} -->
 
 § 3. (1) Der Bund hat die Einhebung des Benützungsentgeltes gemäß § 2 Abs. 1 der Aktiengesellschaft zu übertragen.
-(2) Der Bund hat die Entgelte nach § 2 Abs. 1 sowie die aus Nebenbetrieben nach § 1 Abs. 4 gezogenen Entgelte der Aktiengesellschaft so weit zu überlassen, als dies zur Abgeltung der Kosten für die Grundeinlösungen, den Bau, den Betrieb, die Erhaltung und die Finanzierung der Arlberg Schnellstraße Tunnelstrecke, der Kosten der Einhebung des Benützungsentgeltes sowie der angemessenen Verwaltungskosten der Aktiengesellschaft notwendig ist.
+(2) Der Bund hat die Entgelte nach § 2 Abs. 1 sowie die aus Nebenbetrieben nach § 1 Abs. 4 gezogenen Entgelte der Aktiengesellschaft so weit zu überlassen, als dies nach Maßgabe des § 1 Abs. 1 zur Abgeltung der Kosten für die Grundeinlösungen, Herstellung, Erhaltung und Finanzierung der dort genannten Teilstrecken, der Kosten der Einhebung des Benützungsentgeltes sowie der angemessenen Verwaltungskosten der Aktiengesellschaft notwendig ist.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40255309","since":"1976-11-24","amended_by":"BGBl. Nr. 625/1976"} -->
