@@ -167,3 +167,9 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
 <!-- {"label":"§ 7","id":"NOR40002068","since":"1999-11-19","amended_by":"BGBl. II Nr. 431/1999"} -->
 
 § 7. § 3 in der Fassung der Verordnung BGBl. II Nr. 431/1999 tritt mit 15. Jänner 2000 in Kraft.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40028042","since":"2002-01-19","amended_by":"BGBl. II Nr. 23/2002"} -->
+
+§ 8. (1) § 4 in der Fassung der Verordnung BGBl. II Nr. 23/2002 tritt mit 1. Februar 2002 in Kraft.
+(2) § 3 in der Fassung der Verordnung BGBl. II Nr. 23/2002 tritt mit 1. Juli 2002 in Kraft.
