@@ -140,6 +140,8 @@ Stiegen, Gänge
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40193210","since":"2002-11-01"} -->
 
+**III. ABSCHNITT**
+**Betriebseinrichtungen, sonstige mechanische Einrichtungen, Betriebsmittel**
 **Schutzmaßnahmen an Maschinen und Geräten**
 § 37. (1) Maschinen und Geräte müssen mit den in der Allgemeinen Maschinen- und Geräte-Sicherheitsverordnung, BGBl. Nr. 219/1983, angeführten allgemeinen Schutzvorrichtungen und Schutzmaßnahmen anderer Art verwendet werden, soweit sich nicht bereits aus der Allgemeinen Arbeitnehmerschutzverordnung eine Verpflichtung hiezu ergibt.
 (2) Abs. 1 gilt auch für Maschinen und Geräte, die der Arbeitgeber zur Herstellung eigener Erzeugnisse oder zur Durchführung von Arbeiten selbst anfertigt.
