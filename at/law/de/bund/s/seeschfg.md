@@ -1,0 +1,304 @@
+---
+title: "Seeschifffahrtsgesetz"
+short: "SeeSchFG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 174/1981"
+source_id: "10011537"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Seeschifffahrtsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12148831","since":"1981-04-15"} -->
+
+**I. ABSCHNITT**
+**Allgemeine Bestimmungen**
+**Geltungsbereich**
+§ 1. Die Bestimmungen dieses Bundesgesetzes finden auf österreichische Seeschiffe Anwendung.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12148836","since":"1981-04-15"} -->
+
+**Gerichtliche Zuständigkeit**
+§ 6. (1) Ist für den Eigentümer oder für den Kapitän eines österreichischen Seeschiffes ein allgemeiner Gerichtsstand (§§ 66 ff. Jurisdiktionsnorm) in Österreich nicht begründet, so bestimmt sich die gerichtliche Zuständigkeit für Verfahren, die mit dem Erwerb und dem Betrieb dieses Seeschiffes zusammenhängen, nach dem Sitz des für die Führung des Seeschiffsregisters zuständigen Gerichtes.
+(2) Soweit Rechtsvorschriften darauf abstellen, daß sich an einem Ort innerhalb des Bundesgebietes eine Sache befindet oder ein Ereignis abspielt, gilt das österreichische Seeschiff als an dem Ort gelegen, an dem sich das für die Führung des Seeschiffsregisters zuständige Gericht befindet.
+(3) Ist eine strafbare Handlung auf einem österreichischen Seeschiff oder mit Bezug auf ein österreichisches Seeschiff begangen worden und ist nicht bereits die Zuständigkeit eines anderen inländischen Gerichtes begründet, so steht das Strafverfahren dem Gericht zu, an dessen Sitz das Seeschiffsregister geführt wird.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12148846","since":"1981-04-15"} -->
+
+**IV. ABSCHNITT**
+**Betrieb österreichischer Seeschiffe**
+**Der Reeder**
+§ 16. Der Reeder eines österreichischen Seeschiffes hat für dessen Ausrüstung, Bemannung und Verproviantierung zu sorgen. Er bestellt und enthebt den Kapitän. Unter Vorbehalt seiner gesetzlichen Befugnisse und Pflichten werden die Aufgaben des Kapitäns vom Reeder im Rahmen des Arbeitsvertrages bestimmt.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12148848","since":"1981-04-15"} -->
+
+**Versicherung**
+§ 18. Der Reeder eines österreichischen Seeschiffes hat eine ausreichende Haftpflichtversicherung für das Seeschiff abzuschließen und deren Aufrechterhaltung nachzuweisen.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12148849","since":"1981-04-15"} -->
+
+**Überlassung**
+§ 19. Die Überlassung eines österreichischen Seeschiffes an einen Ausländer ist nur in bemanntem und ausgerüstetem Zustand zulässig.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12148850","since":"1981-04-15"} -->
+
+**V. ABSCHNITT**
+**Führung Österreichischer Seeschiffe**
+**Der Kapitän**
+§ 20. (1) Der vom Reeder für ein österreichisches Seeschiff bestellte Kapitän (§ 511 HGB) ist zur Ausübung der Befehlsgewalt an Bord berechtigt und verpflichtet.
+(2) Der Kapitän eines österreichischen Seeschiffes muß sich während der ganzen Dauer der Reise an Bord befinden und die Befehlsgewalt selbst ausüben, es sei denn, daß er in einem Hafen notwendiger- oder üblicherweise an Land geht.
+(3) Ist der Kapitän nicht an Bord oder ist er an der Ausübung seiner Tätigkeit verhindert, so nimmt das im Range nächste Mitglied der Decksbesatzung die Pflichten und Befugnisse des Kapitäns wahr.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12148851","since":"1981-04-15"} -->
+
+**Sorge für sichere Fahrt**
+§ 21. (1) Der Kapitän eines österreichischen Seeschiffes ist dem Reeder dafür verantwortlich, daß es sich in einem seetüchtigen Zustand befindet und für die ganze Dauer der Reise ausgerüstet, bemannt und verproviantiert ist. Soweit der Reeder die vorgenannten Verpflichtungen erfüllt, ist der Kapitän davon entbunden.
+(2) Droht Menschen, die sich auf einem österreichischen Seeschiff oder zur See in unmittelbarer Nähe eines österreichischen Seeschiffes befinden, oder einem österreichischen Seeschiff oder seiner Ladung eine unmittelbare Gefahr, so kann der Kapitän die zu deren Abwendung erforderlichen Anordnungen notfalls mit angemessenen und unerläßlichen Zwangsmitteln durchsetzen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12148852","since":"1981-04-15"} -->
+
+**Ordnung an Bord**
+§ 22. Der Kapitän ist für die Ordnung an Bord verantwortlich. Alle an Bord befindlichen Personen haben die Anweisungen des Kapitäns zu befolgen, die er zur Aufrechterhaltung der Ordnung an Bord sowie zur Vermeidung einer Gefahr für die körperliche Sicherheit der Menschen oder der Beschädigung von Sachen erteilt.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12148853","since":"1981-04-15"} -->
+
+**Anhaltung von Personen**
+§ 23. (1) Ist die Abwehr einer durch das Verhalten oder den Zustand eines Menschen drohenden ernstlichen Gefahr für das Leben, die Gesundheit oder die körperliche Sicherheit der an Bord befindlichen Menschen oder für fremdes Eigentum nicht auf andere Weise möglich, so ist auch die auf angemessene Weise vorgenommene Anhaltung einer Person zulässig.
+(2) Der Kapitän hat dafür zu sorgen, daß eine Anhaltung nach Abs. 1 unverzüglich beendet wird, wenn die Voraussetzungen dafür nicht mehr vorliegen. Die Anhaltung ist spätestens im nächsten angelaufenen Hafen zu beenden.
+(3) Ist der Angehaltene verdächtig, eine nach österreichischem Recht gerichtlich strafbare Handlung begangen zu haben, so hat der Kapitän die zur Feststellung des Sachverhaltes dienlichen Erhebungen zu pflegen, insbesondere den Angehaltenen zu hören und hierüber ein Protokoll aufzunehmen. Er hat dieses Protokoll und sonstige Beweisgegenstände zur Verfügung der zuständigen Behörde zu halten. In schwerwiegenden Fällen hat er den nächsten österreichischen Konsul zu verständigen.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12148854","since":"1981-04-15"} -->
+
+**Hilfeleistung in Seenot**
+§ 24. Der Kapitän eines österreichischen Seeschiffes hat bei dessen Führung die Bestimmmungen der in Österreich rechtswirksamen internationalen Übereinkommen betreffend in Gefahr oder Seenot befindlichen Seeschiffen oder Personen sowie die diese Übereinkommen erfüllenden Gesetze zu befolgen.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12148856","since":"1981-04-15"} -->
+
+**Geburten und Sterbefälle**
+§ 26. (1) Der Kapitän eines österreichischen Seeschiffes hat Geburten und Sterbefälle, die sich an Bord ereignen, in das Schiffstagebuch einzutragen.
+(2) Stirbt jemand an Bord eines österreichischen Seeschiffes, so sind die von dem Verstorbenen mitgeführten Gegenstände vom Kapitän in einem Inventar zu verzeichnen und über etwa vom Verstorbenen mitgeführte letztwillige Verfügungen eine Niederschrift zu verfassen, in der Angaben über die äußere Form, gegebenenfalls auch über die Seitenanzahl und den Zeitpunkt der Errichtung der letztwilligen Verfügungen enthalten sein müssen. Das Inventar und die Niederschrift sind auch von einem weiteren Mitglied der Schiffsbesatzung zu unterschreiben. Soweit letztwillige Verfügungen verschlossen sind, dürfen sie nicht geöffnet werden. Vorhandene Gegenstände und letztwillige Verfügungen des Verstorbenen, das Inventar und die Niederschrift sind zu verwahren und ehestens dem nächsten österreichischen Konsul zu übergeben.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12148864","since":"1981-04-15"} -->
+
+**Krankenfürsorge an Bord**
+§ 34. Um den an Bord von österreichischen Seeschiffen befindlichen Personen im Krankheitsfalle zu helfen, sind durch Verordnung Vorschriften über
+- 1. Ausrüstung der Seeschiffe und ihrer Rettungsboote mit Arznei- und anderen Hilfsmitteln der Krankenfürsorge;
+- 2. Überprüfung und Aufbewahrung der Ausrüstung sowie Verwahrung und Bezeichnung der Arznei- und anderen Hilfsmittel;
+- 3. Form, Inhalt und Führung von Kranken-, Suchtgiftvormerk- und Gesundheitstagebüchern;
+- 4. Bau, Ausrüstung und Einrichtung der Krankenräume und zugehörigen Nebenräume;
+- 5. Vorschreibung eines Schiffsarztes und sonstiger Sanitätspersonen
+zu erlassen.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12148865","since":"1981-04-15"} -->
+
+**Verproviantierung und Verköstigung der an Bord befindlichen Personen**
+§ 35. Zur Gewährleistung einer angemessenen Verproviantierung und Verköstigung der an Bord von österreichischen Seeschiffen befindlichen Personen sind durch Verordnung Vorschriften über
+- 1. Anordnung, Größe, Bau, Ausstattung, Einrichtung und Instandhaltung der Küchen und sonstigen Wirtschaftsräume;
+- 2. Nahrungsmittel- und Wasservorräte und Verköstigung;
+- 3. die Überprüfung der Nahrungsmittel- und Wasservorräte sowie der Küchen und sonstigen Wirtschaftsräume
+zu erlassen.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12148868","since":"1981-04-15"} -->
+
+**VII. ABSCHNITT**
+**Förderungsmaßnahmen**
+**Zweck der Förderung**
+§ 38. Der Bund kann, soweit es für die wirtschaftliche Landesverteidigung erforderlich ist,
+- 1. die Anschaffung oder die Herstellung von geeigneten Seeschiffen;
+- 2. die Fortführung des Betriebes eines österreichischen Seeschiffes;
+- 3. die Ausbildung österreichischer Staatsbürger zu seemännischen Berufen
+fördern.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12148869","since":"1981-04-15"} -->
+
+**Anspruch**
+§ 39. Ein Rechtsanspruch auf Gewährung von Förderungen nach diesem Bundesgesetz besteht nicht.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12148870","since":"1981-04-15"} -->
+
+**Arten der Förderung**
+§ 40. Die Förderung kann gewährt werden durch
+- 1. Annuitäten-, Zinsen- und Kreditkostenzuschüsse (§ 38 Z 1 und 2);
+- 2. zins- oder amortisationsbegünstigte Gelddarlehen (§ 38 Z 1 und 2);
+- 3. Beitragsleistungen zu den Ausbildungskosten, die österreichischen Staatsbürgern aus dem Besuch einer Seefahrtschule erwachsen (§ 38 Z 3).
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12148874","since":"1981-04-15"} -->
+
+**Rückzahlung von Geldzuwendungen**
+§ 44. Bei Gewährung von Förderungen ist vorbehaltlich sonstiger bürgerlich-rechtlicher Ansprüche des Bundes die Rückzahlung einer Geldzuwendung zuzüglich einer Verzinsung in der Höhe von drei vH über den jeweils geltenden Zinsfuß für Eskontierungen der Oesterreichischen Nationalbank (Anm.: Basiszinssatz) pro Jahr für den Fall vorzusehen, daß
+- 1. das die Förderung gewährende Organ des Bundes über wesentliche Umstände getäuscht oder unvollständig unterrichtet worden ist oder
+- 2. der Empfänger der Förderung gegen die Auflagen oder Bedingungen, unter denen die Förderung gewährt wurde, verstößt.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12148875","since":"1981-04-15"} -->
+
+**VIII. ABSCHNITT**
+**Gerichtliche Strafen**
+**Seeraub**
+§ 45. (1) Wer gegen eine Person Gewalt anwendet oder sie gefährlich bedroht (§ 74 Z 5 StGB), um sich eines Seeschiffes, seiner Ladung oder einer auf dem Schiff befindlichen Person zu bemächtigen, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(2) Hat die Tat den Tod eines Menschen oder schwere Körperverletzungen (§ 84 Abs. 1 StGB) einer größeren Zahl von Menschen zur Folge, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat sie aber den Tod einer größeren Zahl von Menschen nach sich gezogen, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe zu bestrafen.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12148876","since":"1981-04-15"} -->
+
+**Seeräubertum**
+§ 46. Wer ein Seeschiff ausrüstet oder führt oder auf einem Seeschiff Dienst leistet, das zum Seeraub bestimmt ist, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12148877","since":"1981-04-15"} -->
+
+**Nötigung eines Vorgesetzten**
+§ 47. (1) Ein Besatzungsmitglied, das den Kapitän oder einen anderen Vorgesetzten mit Gewalt oder durch gefährliche Drohung an einer Dienstverrichtung hindert oder zu einer Dienstverrichtung nötigt, ist mit Freiheitsstrafe bis zu zwei Jahren, im Falle einer schweren Nötigung (§ 106 StGB) jedoch mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(2) Der Täter ist nicht zu bestrafen, wenn der Kapitän oder der andere Vorgesetzte zu der Dienstverrichtung, an der er gehindert wird, ihrer Art nach nicht berechtigt ist oder die Dienstverrichtung, an der er gehindert wird, gegen strafgesetzliche Vorschriften verstößt.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12148878","since":"1981-04-15"} -->
+
+**Mißhandlung eines Vorgesetzten**
+§ 48. (1) Ein Besatzungsmitglied, das den Kapitän oder einen anderen Vorgesetzten an Bord oder im Dienst am Körper verletzt oder an der Gesundheit schädigt, tätlich mißhandelt oder mit einer Mißhandlung bedroht, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+(2) Wer bei der Tat eine Waffe oder ein anderes Mittel bei sich führt, um den Widerstand einer Person zu überwinden oder zu verhindern, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR12148879","since":"1981-04-15"} -->
+
+**Meuterei im Schiffsdienst**
+§ 49. (1) Wer eine der in den §§ 47 und 48 mit Strafe bedrohten Handlungen gemeinsam mit anderen begeht, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu drei Jahren, im Falle einer schweren Nötigung (§ 106 StGB) jedoch mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(2) Der Anführer ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren, im Falle einer schweren Nötigung (§ 106 StGB) mit Freiheitsstrafe von fünf bis zu zehn Jahren zu bestrafen.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12148880","since":"1981-04-15"} -->
+
+**Verweigerung des Gehorsams**
+§ 50. (1) Ein Besatzungsmitglied, das gemeinsam mit anderen gegenüber dem Kapitän oder einem anderen Vorgesetzten trotz Abmahnung im Ungehorsam verharrt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Wer an der Tat als Anführer teilnimmt oder wer bei der Tat eine Waffe oder ein anderes Mittel bei sich führt, um den Widerstand einer Person zu überwinden oder zu verhindern, oder wer den Vorgesetzten tätlich mißhandelt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12148881","since":"1981-04-15"} -->
+
+**Mißbrauch der Gewalt durch den Vorgesetzten**
+§ 51. Ein Vorgesetzter, der im Dienst auf einem Seeschiff, mit dem Vorsatz, dadurch eine an Bord befindliche Person zu schädigen, die ihm zustehende Gewalt mißbraucht, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+
+## § 52
+<!-- {"label":"§ 52","id":"NOR12148882","since":"1981-04-15"} -->
+
+**Pflichtverletzung in Beziehung auf Schiffsurkunden**
+§ 52. (1) Wer als Kapitän oder Besatzungsmitglied in Ausübung seines Dienstes in einer vorgeschriebenen Schiffsurkunde ein Recht, ein Rechtsverhältnis oder eine Tatsache fälschlich beurkundet oder unter Ausnützung der ihm durch seinen Dienst gebotenen Gelegenheit eine falsche Urkunde dieser Art herstellt oder eine echte verfälscht, ist, wenn er mit dem Vorsatz handelt, daß die Urkunde im Rechtsverkehr zum Beweis des Rechtes, des Rechtsverhältnisses oder der Tatsache gebraucht werde, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer eine vorgeschriebene Schiffsurkunde, die ihm vermöge seines Dienstes anvertraut oder zugänglich ist, vernichtet, beschädigt oder unterdrückt, wenn er mit dem Vorsatz handelt, zu verhindern, daß sie im Rechtsverkehr zum Beweis eines Rechtes, eines Rechtsverhältnisses oder einer Tatsache gebraucht werde.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12148883","since":"1981-04-15"} -->
+
+**Mißachtung behördlicher Anordnungen**
+§ 53. Wer, wenn auch nur fahrlässig, ein Seeschiff einer von der zuständigen österreichischen Behörde verfügten Beschlagnahme, Versteigerung oder Enteignung entzieht oder die Verwendung eines Seeschiffes für die Versorgung des Landes in Krisenzeiten vereitelt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12148886","since":"1981-04-15"} -->
+
+**X. ABSCHNITT**
+**Übergangsbestimmungen**
+§ 56. (1) Die nach den bisherigen Rechtsvorschriften erteilten Bewilligungen zur Führung der Seeflagge ersetzen die Zulassung zur Seeschiffahrt nach diesem Bundesgesetz.
+(2) Den Eigentümern österreichischer Seeschiffe gemäß Abs. 1 ist von Amts wegen ein Seebrief auszustellen.
+
+## § 57
+<!-- {"label":"§ 57","id":"NOR12148887","since":"1981-04-15"} -->
+
+**XI. ABSCHNITT**
+**Änderung bestehender Rechtsvorschriften**
+§ 57. (Anm.: Änderung bestehender Rechtsvorschriften)
+
+## § 58
+<!-- {"label":"§ 58","id":"NOR12148888","since":"1981-04-15"} -->
+
+**XII. ABSCHNITT**
+**Außerkrafttreten bestehender Rechtsvorschriften**
+§ 58. Mit dem Inkrafttreten dieses Bundesgesetzes verlieren alle Rechtsvorschriften, die Gegenstände betreffen, die in diesem Bundesgesetz geregelt sind, ihre Wirksamkeit. Es sind dies nachstehende Rechtsvorschriften, soweit sie bis zum Inkrafttreten dieses Bundesgesetzes noch in Geltung standen:
+- 1. das Politische Navigationsedikt vom 25. April 1774 samt den dazugehörenden Kundmachungen und Zirkularen;
+- 2. das Kaiserliche Patent vom 16. April 1850, RGBl. Nr. 249, wodurch für die österreichische Handelsmarine eine eigene Ehrenflagge zur Belohnung ausgezeichneter seemännischer Leistungen errichtet wird;
+- 3. die Verordnung der Ministerien des Innern, der Finanzen und des Cultus, dann des Marine-Ober-Commandos vom 25. August 1860, RGBl. Nr. 210, betreffend die Registrirung der auf österreichischen Handels- und k. k. österreichischen Kriegsschiffen vorkommenden Geburts- und Todfälle von Civilpersonen;
+- 4. die Verordnung des Marineministeriums vom 19. October 1863, RGBl. Nr. 88, betreffend die Einführung eines neuen Formulares für Musterrollen zum Gebrauche der österreichischen Kauffahrteischiffe langer Fahrt und der Küstenfahrt;
+- 5. die Verordnung der Ministerien der auswärtigen Angelegenheiten, der Justiz, des Handels, des Krieges und der Marine vom 3. März 1864, RGBl. Nr. 23, betreffend die Aufbringung feindlicher und verdächtiger Schiffe durch österreichische Kriegsschiffe, aus Anlaß der von der königlich-dänischen Regierung gegen die österreichischen und preußischen Handelsschiffe, sowie gegen die Handelsschiffe der übrigen deutschen Bundesstaaten angeordneten Feindseligkeiten;
+- 6. die Verordnung des Marineministeriums vom 3. Mai 1864, RGBl. Nr. 42, betreffend die Einführung von Dienstbüchern für die auf österreichischen Kauffahrteischiffen dienende Schiffsmannschaft;
+- 7. die Kaiserlicher Verordnung vom 9. Juli 1866, RGBl. Nr. 90, betreffend die Anhaltung, Aufbringung und prisenrechtliche Behandlung von feindlichen und verdächtigen Schiffen nach Ausbruch des Krieges zur See;
+- 8. das Gesetz vom 15. Mai 1871, RGBl. Nr. 43, betreffend die Aichung der Seehandelsschiffe;
+- 9. das Gesetz vom 30. März 1873, RGBl. Nr. 51, betreffend die zollfreie Einfuhr der zum Baue und zur Ausrüstung von Schiffen erforderlichen Gegenstände;
+- 10. die Verordnung des Handelsministeriums vom 15. Mai 1875, RGBl. Nr.77, betreffend die Einführung und den Gebrauch der englischen Noth und Lootsensignale in der österreichischen Handelsmarine;
+- 11. die Verordnung des Handelsministeriums vom 15. December 1875, RGBl. Nr. 152, betreffend die am Bord der Seehandelsschiffe zu führenden Arzneikasten;
+- 12. das Gesetz vom 7. Mai 1879, RGBl. Nr. 65, über die Registrirung der Seehandelsschiffe;
+- 13. die Verordnung des Handelsministeriums vom 1. October 1879, RGBl. Nr. 122, betreffend die Durchführung des Gesetzes vom 7. Mai 1879 (R. G. Bl. Nr. 65) über die Registrirung der Seehandelsschiffe;
+- 14. die Verordnung des Handelsministeriums vom 1. Juni 1880, RGBl. Nr. 63, betreffend die Einführung von Lohnabrechnungs- und Zahlungsbüchern für die Seehandelsschiffe der weiten Fahrt und der großen Küstenfahrt in der österreichischen Handelsmarine;
+- 15. die Verordnung des Handelsministeriums vom 1. December 1880, RGBl. Nr. 141, betreffend die Pflicht der Schiffer zur Hilfeleistung in Seenoth;
+- 16. die Verordnung des Handelsministeriums vom 1. September 1883, RGBl. Nr. 143, womit Sicherheitsvorschriften für Seeschiffe, welche Reisende befördern, erlassen werden;
+- 17. die Verordnung des Handelsministeriums vom 25. October 1884, RGBl. Nr. 169, betreffend die Registrirung der Yachten;
+- 18. die Verordnung der Ministerien des Handels und des Ackerbaues im Einvernehmen mit dem Ministerium des Innern vom 5. December 1884, RGBl. Nr. 188, betreffend die Seefischerei;
+- 19. die Verordnung des Handelsministeriums vom 15. September 1885, RGBl. Nr. 133, betreffend die Behandlung der Fährboote in Bezug auf die Beförderung von Reisenden zur See;
+- 20. die Verordnung des Handelsministeriums vom 25. September 1885, RGBl. Nr. 140, über die Führung des Schiffstagebuches am Bord der österreichischen Seehandelsschiffe der weiten Fahrt und der großen Küstenfahrt;
+- 21. die Verordnung der Ministerien der Finanzen und des Handels vom 1. Mai 1888, RGBl. Nr. 58, betreffend die Durchführung des Gesetzes vom 30. März 1873 (R. G. Bl. Nr. 51), wegen zollfreier Behandlung der zum Bau und zur Ausrüstung von Schiffen erforderlichen Gegenstände;
+- 22. die Verordnung des Handelsministeriums vom 10. Mai 1891, RGBl. Nr. 59, womit neue Vorschriften über die Vollziehung des Gesetzes vom 15. Mai 1871 (R. G. Bl. Nr. 43), betreffend die Aichung der Seehandelsschiffe, erlassen werden;
+- 23. das Gesetz vom 27. December 1893, RGBl. Nr. 189, betreffend die Unterstützung der Handelsmarine;
+- 24. die Verordnung des Handelsministeriums und des Finanzministeriums vom 27. December 1893, RGBl. Nr. 190, zur Durchführung des Gesetzes vom 27. December 1893 (R. G. Bl. Nr. 189), betreffend die Unterstützung der Handelsmarine;
+- 25. die Verordnung des Handelsministeriums vom 10. October 1894, RGBl. Nr. 195, mit welcher die Verordnung vom 15. December 1875 (R. G. Bl. Nr. 152), betreffend die an Bord der Seehandelsschiffe zu führenden Arzneikästen, theilweise abgeändert und die den gleichen Gegenstand betreffende Verordnung vom 15. April 1887 (R. G. Bl. Nr. 35), betreffend die theilweise Abänderung der Verordnung vom 15. December 1875 (R. G. Bl. Nr. 152) außer Kraft gesetzt wird;
+- 26. die Verordnung des Handelsministeriums vom 25. Mai 1895, RGBl. Nr.75, womit der Artikel 10 der Verordnung vom 1. September 1883 (R. G. Bl. Nr. 143), betreffend Sicherheitsvorschriften für Seeschiffe, welche Reisende befördern, abgeändert und die Verordnung vom 2. August 1890 (R. G. Bl. Nr.159), betreffend eine Abänderung dieses Artikels, aufgehoben wird;
+- 27. die Verordnung des Handelsministeriums vom 5. November 1895, RGBl. Nr. 168, womit der Artikel 10 der Verordnung vom 1. September 1883 (R. G. Bl. Nr. 143), betreffend Sicherheitsvorschriften für Seeschiffe, welche Reisende befördern, abgeändert und die Verordnung vom 25. Mai 1895 (R. G. Bl. Nr. 75), betreffend eine Abänderung dieses Artikels, ergänzt wird;
+- 28. die Verordnung des Handelsministeriums vom 28. December 1899, RGBl. Nr. 254 betreffend die gleichförmige Einrichtung, Überwachung und Untersuchung der Lichter und Signalmittel auf Grund der Vorschriften zur Verhütung von Zusammenstößen auf See (Verordnung des k. k. Handelsministeriums vom 17. April 1897 R. G. Bl. Nr. 95);
+- 29. die Verordnung der Ministerien des Handels und des Ackerbaues im Einvernehmen mit dem Ministerium für Inneres vom 19. Jänner 1900, RGBl. Nr. 12, womit der erste Absatz des § 11 der Verordnung vom 5. December 1884, R. G. Bl. Nr. 188 betreffend die Seefischerei abgeändert wird;
+- 30. die Verordnung des Handelsministeriums vom 1. März 1901, RGBl. Nr. 18, betreffend das Verhalten der Seehandelsschiffe und Yachten gegenüber Kriegsschiffen und Befestigungswerken;
+- 31. die Verordnung des Handelsministeriums vom 17. Februar 1902, RGBl. Nr. 38, womit der 1. Nachtrag zur Verordnung vom
+  - 28. December 1899, R. G. Bl. Nr. 254 betreffend die
+gleichförmige Einrichtung, Überwachung und Untersuchung der Lichter und Signalmittel, auf Grund der Vorschriften zur Verhütung von Zusammenstößen auf See, erlassen und der § 40 derselben ergänzt wird;
+- 32. die Verordnung des Handelsministeriums vom 1. März 1902, RGBl. Nr. 45, betreffend den Nachweis der Befähigung zur Erlangung der seemännischen Rangseigenschaften in der Handelsmarine;
+- 33. die Verordnung des Handelsministeriums vom 28. Mai 1902, RGBl. Nr. 176, womit eine neue Vorschrift über die Uniformirung der k. k. Hafen- und Seesanitäts-Beamten, dann der Bootsmänner, Hafenwächter und Hafenlootsen der k. k. Seeverwaltung erlassen wird;
+- 34. die Kaiserliche Verordnung vom 26. Dezember 1903, RGBl. Nr. 267, betreffend die Erstreckung der Geltungsdauer des Gesetzes vom 27. Dezember 1893, R. G. Bl. Nr. 189, über die Unterstützung der Handelsmarine, und der kaiserlichen Verordnung vom 27. Dezember 1900, R. G. Bl. Nr. 229, über die Steuerbefreiung der Seehandelsschiffe;
+- 35. die Kaiserliche Verordnung vom 21. Dezember 1904, RGBl. Nr. 162, betreffend die Erstreckung der Geltungsdauer des Gesetzes vom 27. Dezember 1893, R. G. Bl. Nr. 189, über die Unterstützung der Handelsmarine, und der kaiserlichen Verordnung vom 27. Dezember 1900, R. G. Bl. Nr. 229, über die Steuerbefreiung der Seehandelsschiffe;
+- 36. das Gesetz vom 21. Dezember 1905, RGBl. Nr. 201, betreffend die Erstreckung der Geltungsdauer des Gesetzes vom 27. Dezember 1893, R. G. Bl. Nr. 189, über die Unterstützung der Handelsmarine;
+- 37. das Gesetz vom 28. Dezember 1906, RGBl. Nr. 258, betreffend die Erstreckung der Geltungsdauer des Gesetzes vom 27. Dezember 1893, R. G. Bl. Nr. 189, über die Unterstützung der Handelsmarine;
+- 38. das Gesetz vom 23. Februar 1907, RGBl. Nr. 44, betreffend die Unterstützung der Handelsmarine und die Förderung des Schiffbaues;
+- 39. die Verordnung des Handelsministeriums und des Finanzministeriums vom 3. Juli 1907, RGBl. Nr. 157, zur Durchführung des Gesetzes vom 23. Februar 1907, RGBl. Nr. 44, betreffend die Unterstützung der Handelsmarine und die Förderung des Schiffbaues;
+- 40. die Verordnung des Handelsministeriums vom 19. August 1910, RGBl. Nr. 152, womit § 2 der Verordnung vom 1. März 1901, RGBl. Nr. 18, betreffend das Verhalten der Seehandelsschiffe und Yachten gegenüber Kriegsschiffen und Befestigungswerken abgeändert wird;
+- 41. die Verordnung des Handelsministeriums vom 19. August 1912, RGBl. Nr. 170, womit Bestimmungen über die Zulassung der Seehandelsschiffe zum Betrieb, über Sicherheitsvorkehrungen und den Dienst an Bord getroffen werden;
+- 42. die Verordnung der Minister des Handels und der Finanzen vom 27. März 1915, RGBl. Nr. 87, betreffend den Betriebszuschuß für abgerüstete oder handelsuntätige Seehandelsschiffe;
+- 43. die Verordnung des Handelsministers vom 27. August 1915, RGBl. Nr. 255, betreffend die Veräußerung österreichischer Seehandelsschiffe an das Ausland;
+- 44. die Verordnung des Handelsministers vom 5. August 1916, RGBl. Nr. 246, betreffend die Beförderung von Waren zwischen ausländischen Häfen sowie die Überlassung von Schiffsraum an das Ausland;
+- 45. die Verordnung des Handelsministers vom 7. Juni 1918, RGBl. Nr. 204, womit der Mindestbruttoraumgehalt der Schiffe festgesetzt wird, mit denen die im § 1 der Verordnung vom 30. Jänner 1918, R. G. Bl. Nr. 28, bezeichneten Seeschiffahrtsunternehmungen an den Wirtschaftsverbänden der Seeschiffahrt teilnehmen;
+- 46. das Bundesgesetz vom 16. Februar 1932, BGBl. Nr. 69, betreffend Seeschiffahrtsvorschriften, ferner Steuer- und Gebührenbefreiungen für österreichische Seeschiffahrtsunternehmungen (Seeschiffahrtsgesetz);
+- 47. die Verordnung des Bundesministers für Handel und Verkehr im Einvernehmen mit dem Bundeskanzler vom 16. April 1932, BGBl. Nr. 113, betreffend Vorschriften zur Verhütung von Zusammenstößen auf See;
+- 48. die Verordnung des Bundesministers für Handel und Verkehr im Einvernehmen mit dem Bundeskanzler vom 14. Mai 1932, BGBl. Nr. 133, betreffend Bestimmungen über Seedienstbücher;
+- 49. die Verordnung über die Einführung einer Disziplinargerichtsbarkeit für Kapitäne und Offiziere der Handelsmarine vom 10. Januar 1941, dRGBl. I S 38;
+- 50. die Verordnung zur Änderung und Ergänzung der Seemannsordnung vom 23. August 1941, dRGBl. I S 532;
+- 51. die Verordnung zur Ergänzung der Verordnung über die Einführung einer Disziplinargerichtsbarkeit für Kapitäne und Offiziere der Handelsmarine vom 12. März 1943, dRGBl. I S 143;
+- 52. der Erlaß des Führers über die Ausübung des Gnadenrechts in der Disziplinargerichtsbarkeit für Kapitäne und Offiziere der Handelsmarine vom 5. Juli 1943, dRGBl. I S 391;
+- 53. das Bundesgesetz vom 17. Juli 1957, BGBl. Nr. 187, über das Recht zur Führung der Flagge der Republik Österreich zur See (Seeflaggengesetz), in der Fassung der Bundesgesetze BGBl. Nr. 133/1960 und BGBl. Nr. 266/1972;
+- 54. das Bundesgesetz vom 16. April 1958, BGBl. Nr. 92, betreffend Abgabenbefreiung für Seeschiffahrtsunternehmungen (Seeschiffahrtsbegünstigungsgesetz);
+- 55. die Verordnung des Bundesministers für Verkehr vom 5. November 1973, BGBl. Nr. 625, betreffend die Seeschiffahrt (Seeschiffahrts-Verordnung), in der Fassung der Verordnungen BGBl. Nr. 446/1976 und BGBl. Nr. 159/1978.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12148889","since":"1981-04-15"} -->
+
+**XIII. ABSCHNITT**
+**Inkrafttreten**
+§ 59. (1) Dieses Bundesgesetz tritt mit 15. April 1981 in Kraft.
+(2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden. Diese Verordnungen dürfen frühestens mit dem im Abs. 1 bezeichneten Zeitpunkt in Kraft gesetzt werden.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12148891","since":"1981-04-15"} -->
+
+(Anm.: Anlage wird nicht dargestellt, es wird auf das BGBl. Nr. 174/1981 verwiesen.)
