@@ -373,12 +373,12 @@ Eine Abänderung, Verlängerung oder Wiederinkraftsetzung derartiger Verträge d
 (4) Einem fristgerechten Antrag des in der Anmeldung gemäß § 45 Abs. 2 oder 3 als ehemaliger Eigentümer Bezeichneten hat das Gericht nur stattzugeben, wenn hiefür die Voraussetzungen gemäß den Bestimmungen des Wertpapierbereinigungsgesetzes gegeben sind und der Antragsteller einen Tatbestand gemäß § 13 Abs. 3 oder § 16 nachweist; einem fristgerechten Antrag der Finanzprokuratur hat das Gericht stattzugeben, wenn ein solcher Tatbestand nicht erwiesen ist. Die Bestimmungen des § 20 Abs. 1 und 2 Buchstabe a und c bis h des Wertpapierbereinigungsgesetzes sind sinngemäß anzuwenden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12005544","since":"1956-07-31"} -->
+<!-- {"label":"§ 47","id":"NOR12016338","since":"1997-10-29","amended_by":"BGBl. I Nr. 119/1997"} -->
 
 **V. Schlußbestimmungen.**
 **Verwertung.**
 § 47. (1) Der Bundesminister für Finanzen kann Vermögenschaften, Rechte und Interessen, die auf Grund des Staatsvertrages, BGBl. Nr. 152/1955, in das Eigentum der Republik Österreich übergegangen sind, veräußern.
-(2) Die Veräußerung bedarf, wenn der Preis im Einzelfall zwei Millionen Schilling übersteigt, der vorausgehenden Zustimmung des Hauptausschusses des Nationalrates; über die anderen durchgeführten Veräußerungen hat der Bundesminister für Finanzen vierteljährlich dem Hauptausschuß des Nationalrates zu berichten.
+(2) Die Veräußerung bedarf, wenn der Preis im Einzelfall zehn Millionen Schilling übersteigt, der vorausgehenden Zustimmung des Hauptausschusses des Nationalrates; über die anderen durchgeführten Veräußerungen hat der Bundesminister für Finanzen vierteljährlich dem Hauptausschuß des Nationalrates zu berichten.
 (3) Eine Veräußerung gemäß Abs. 1 darf nur vorgenommen werden, wenn eine Aufforderung zur Anbotstellung wenigstens sechs Wochen vorher öffentlich bekannt gemacht wurde.
 (4) Die Abs. 1 bis 3 gelten sinngemäß für die Veräußerung eines Unternehmens, eines Betriebes und einer Betriebsstätte, wenn das Unternehmen oder der Betrieb unter öffentlicher Verwaltung steht und die Veräußerung durch den öffentlichen Verwalter erfolgt. Die Abs. 1 bis 3 gelten ferner, wenn sonstige unter öffentlicher Verwaltung stehende Vermögenswerte, die nicht zu einem Unternehmen oder Betrieb gehören, durch den öffentlichen Verwalter veräußert werden.
 (5) Die Bestimmungen der Abs. 1 bis 3 beziehen sich nicht auf Vermögenswerte, die unter die Bestimmungen des Verstaatlichungsgesetzes vom 26. Juli 1946, BGBl. Nr. 168 und des 2. Verstaatlichungsgesetzes vom 26. März 1947, BGBl. Nr. 81/1947 fallen.
