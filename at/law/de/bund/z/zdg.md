@@ -61,7 +61,7 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 (7) Das Verzeichnis gemäß Abs. 6 hat der Bundesminister für Inneres vor Veröffentlichung dem Hauptausschuß des Nationalrates zur Kenntnis zu bringen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12065683","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
+<!-- {"label":"§ 5","id":"NOR12067039","since":"1998-01-01","amended_by":"BGBl. I Nr. 29/1998"} -->
 
 **Abschnitt II**
 **Befreiung von der Wehrpflicht und Widerruf der Befreiung**
@@ -69,7 +69,7 @@ Dienst in Krankenanstalten, im Rettungswesen, in der Sozial- und Behindertenhilf
 (2) Die Zivildiensterklärung ist in unmittelbarem Anschluß an das Stellungsverfahren bei der Stellungskommission, sonst bei dem nach dem Hauptwohnsitz des Wehrpflichtigen zuständigen Militärkommando schriftlich einzubringen oder mündlich zu Protokoll zu geben. Wird eine Zivildiensterklärung innerhalb der Frist des § 2 Abs. 2 beim Bundesminister für Inneres eingebracht, so gilt dies als rechtzeitige Einbringung. Mit dem Eintritt der Zivildienstpflicht wird eine bestehende Einberufung unwirksam.
 (3) Die Einbringungsbehörde hat die Zivildiensterklärung unverzüglich an den Bundesminister für Inneres weiterzuleiten und mitzuteilen, ob der Wehrpflichtige einberufen ist. In den Fällen, in denen die Zivildiensterklärung erst nach Ablauf eines Jahres wirksam wird, darf ein Wehrpflichtiger, der eine mängelfreie Zivildiensterklärung abgegeben hat, nur zu Einsatzpräsenzdienst oder zu außerordentlichen Übungen einberufen werden. Die Einbringungsbehörde hat solche Zivildiensterklärungen erst mit Eintritt der Wirksamkeit an den Bundesminister für Inneres weiterzuleiten. In beiden Fällen hat die Einbringungsbehörde den Stammdatensatz (§ 57a Abs. 2) des Zivildienstwerbers sowie sein Religionsbekenntnis, die Vornamen seiner Eltern, seine Schulbildung, seinen Beruf sowie seine besonderen Kenntnisse, das Ergebnis des Stellungsverfahrens und die in diesem Verfahren festgestellten Untersuchungsergebnisse (§ 23 Abs. 2 WG) zu übermitteln. In diesen Fällen ist § 23 Abs. 7 Z 1 und 2 WG über die Weitergabe und Verwendung der dort angeführten Unterlagen auch auf Zivildienstpflichtige anzuwenden.
 (4) Der Bundesminister für Inneres hat ohne unnötigen Aufschub mit Bescheid festzustellen, ob Zivildienstpflicht eingetreten ist. Für Formgebrechen der Erklärung oder fehlende Angaben zum Lebenslauf gilt § 13 Abs. 3 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51. Der Feststellungsbescheid ist innerhalb von zwei Wochen nach Erlassung unter Angabe des Rechtskraftdatums dem Militärkommando (Abs. 2) zur Kenntnis zu bringen.
-(5) (Verfassungsbestimmung) In dem Bescheid gemäß Abs. 4 hat der Bundesminister für Inneres jedem Zivildienstpflichtigen den Erwerb und den Besitz von Faustfeuerwaffen sowie das Führen von Schußwaffen für die Dauer der Zivildienstpflicht, höchstens jedoch für 15 Jahre, zu untersagen.
+(5) (Verfassungsbestimmung) In dem Bescheid gemäß Abs. 4 hat der Bundesminister für Inneres jedem Zivildienstpflichtigen den Erwerb und den Besitz von genehmigungspflichtige Waffen sowie das Führen von Schußwaffen für die Dauer der Zivildienstpflicht, höchstens jedoch für 15 Jahre, zu untersagen.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR12065684","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
@@ -191,21 +191,16 @@ zu leisten.
 (2) Zivildienstpflichtige, die neben der österreichischen Staatsbürgerschaft auch die Staatsangehörigkeit eines anderen Staates besitzen und in dem anderen Staat ihren Wehr- oder Zivildienst (Wehrersatzdienst) abgeleistet haben, sind – unbeschadet bestehender zwischenstaatlicher Vereinbarungen – zur Leistung des ordentlichen Zivildienstes in der in § 7 Abs. 2 festgelegten Dauer nicht mehr heranzuziehen.
 
 ## § 12b
-<!-- {"label":"§ 12b","id":"NOR12065689","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
+<!-- {"label":"§ 12b","id":"NOR12067041","since":"1998-01-01","amended_by":"BGBl. I Nr. 29/1998"} -->
 
-§ 12b. (Verfassungsbestimmung) (1) Zivildienstpflichtige werden nicht zum ordentlichen Zivildienst herangezogen, wenn
-- 1. sie sich gegenüber einem nach Abs. 3 anerkannten Träger zur Leistung eines vor Vollendung des achtundzwanzigsten Lebensjahres anzutretenden, durchgehend mindestens 14 Monate dauernden Dienstes im Ausland vertraglich verpflichtet haben,
-- 2. sie diesen Dienst unentgeltlich leisten und
-- 3. der Dienst die Mitwirkung an der Lösung internationaler Probleme sozialer oder humanitärer Art zum Ziele hat.
-Die Träger sind verpflichtet, dem Bundesministerium für Inneres das Vorliegen sowie den Wegfall der Voraussetzungen für die Nichtheranziehung von Zivildienstpflichtigen zum ordentlichen Zivildienst anzuzeigen.
-(2) Weisen Zivildienstpflichtige bis zur Vollendung des dreißigsten Lebensjahres nach, daß sie Dienst von der in Abs. 1 genannten Art und Mindestdauer geleistet haben, so erlischt ihre Pflicht, den ordentlichen Zivildienst zu leisten. Wird der Dienst aus Gründen, die der Zivildienstpflichtige nicht zu vertreten hat, vorzeitig beendet, so ist die im Dienst zurückgelegte Zeit, soweit sie zwei Monate übersteigt, auf den ordentlichen Zivildienst anzurechnen.
-(3) Als Träger eines Dienstes nach Abs. 1 können juristische Personen anerkannt werden, die
-- 1. nicht auf Gewinn berechnet sind,
-- 2. Gewähr dafür bieten, daß ihre Vorhaben den Interessen der Republik Österreich dienen und
-- 3. ihren Sitz im Inland haben.
-Über die Anerkennung eines Trägers entscheidet auf dessen Antrag der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten. Er kann die Anerkennung auf bestimmte Vorhaben des Trägers beschränken.
-(4) Die Anerkennung wird für bestimmte Dienstplätze ausgesprochen. Sie kann mit Auflagen verbunden werden. Die Anerkennung ist zurückzunehmen oder zu widerrufen, wenn eine der in Abs. 1 Z 3 oder Abs. 3 genannten Voraussetzungen nicht vorgelegen hat oder nicht mehr vorliegt. Sie kann auch aus anderen wichtigen Gründen widerrufen werden, insbesondere wenn eine Auflage nicht oder nicht innerhalb einer gesetzten Frist erfüllt worden ist.
-(5) Der Bundesminister für Inneres ist ermächtigt, Trägern gemäß Abs. 3 jene Kosten, die ihnen durch den von Zivildienstpflichtigen gemäß Abs. 4 geleisteten Dienst erwachsen sind, bis zu dem Betrag zu ersetzen, der vom Bund im letzten Jahr in Vollziehung dieses Bundesgesetzes durchschnittlich für einen Zivildienstleistenden aufgewendet wurde. Die Höhe dieses Betrages ist vom Bundesminister für Inneres mit Verordnung festzustellen. Voraussetzung für einen Kostenersatz ist, daß der Träger darlegt, in welcher Weise der Zivildienstpflichtige einer dem Wesen dieses Dienstes (Abs. 1 Z 3) entsprechenden Auslastung unterliegt und der Bundesminister für auswärtige Angelegenheiten eine solche Auslastung bestätigt.
+§ 12b. (1) (Verfassungsbestimmung) Zivildienstpflichtige, die sich vor Zuweisung zum ordentlichen Zivildienst einem anerkannten Träger (Abs. 4) vertraglich zur unentgeltlichen Leistung eines durchgehend mindestens 14 Monate dauernden Dienstes im Ausland verpflichtet haben, werden bis zur Vollendung ihres 28. Lebensjahres nicht zum Antritt des ordentlichen Zivildienstes herangezogen.
+(2) Die Träger sind verpflichtet, dem Bundesminister für Inneres den Abschluß eines Vertrages gemäß Abs. 1 mit einem Zivildienstpflichtigen sowie die Auflösung eines solchen Vertrages anzuzeigen.
+(3) (Verfassungsbestimmung) Zivildienstpflichtige, die bis zur Vollendung des 30. Lebensjahres nachweisen, daß sie Dienst von der in Abs. 1 genannten Art und Mindestdauer an einem anerkannten Dienstplatz geleistet haben, sind zur Leistung des ordentlichen Zivildienstes in der in § 7 Abs. 2 festgelegten Dauer nicht mehr heranzuziehen. Wird der Dienst aus Gründen, die der Zivildienstpflichtige nicht zu vertreten hat, vorzeitig beendet, so ist die im Dienst zurückgelegte Zeit, soweit sie zwei Monate übersteigt, auf den ordentlichen Zivildienst anzurechnen.
+(4) Als Träger eines Dienstes können auf deren Antrag juristische Personen mit Sitz im Inland anerkannt werden, die nicht auf Gewinn berechnet sind, soweit sie Gewähr dafür bieten, daß der Einsatz Zivildienstpflichtiger den Interessen der Republik Österreich dient. Der Dienst kann nur in Einrichtungen zum Gedenken der Opfer des Nationalsozialismus (Gedenkdienst) oder im Rahmen von Vorhaben geleistet werden, die der Erreichung oder Sicherung des Friedens im Zusammenhang mit bewaffneten Konflikten (Friedensdienst) oder der wirtschaftlichen und sozialen Entwicklung eines Landes (Sozialdienst) dienen. Die Anerkennung wird für bestimmte Dienstplätze ausgesprochen, wenn erwartet werden kann, daß Zivildienstpflichtige dort einer dem Wesen eines solchen Dienstes entsprechenden Auslastung unterliegen. Sie ist für Vorhaben im Friedens- und Sozialdienst mit deren voraussichtlichen Dauer zu befristen.
+(5) Über die Anerkennung eines Trägers entscheidet der Bundesminister für Inneres, der hinsichtlich der Dienstplätze das Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten herzustellen hat; dieser hat hiebei darauf Bedacht zu nehmen, daß das Vorhaben im außenpolitischen Interesse der Republik Österreich liegt.
+(6) Die Anerkennung kann auch mit Auflagen verbunden werden. Für Einrichtungen des Gedenkdienstes ist die Anerkennung mit der Auflage der Einhaltung eines vom Träger mit dem Antrag vorzulegenden „Dienstplanes für Gedenkdiener“ zu verbinden, der insbesondere die gebotene zeitliche Inanspruchnahme der Gedenkdiener sowie deren Verpflichtung zur schriftlichen Berichterstattung an den Bundesminister für Inneres im Wege der zuständigen österreichischen Vertretungsbehörde regelt.
+(7) Die Anerkennung ist zu widerrufen, wenn eine der in Abs. 4 genannten Voraussetzungen nicht vorgelegen hat oder nicht mehr vorliegt. Sie kann auch aus anderen wichtigen Gründen widerrufen werden, insbesondere wenn eine Auflage nicht oder nicht innerhalb einer gesetzten Frist erfüllt worden ist.
+(8) Der Bundesminister für Inneres ist ermächtigt, anerkannten Trägern jene Kosten, die ihnen durch den von Zivildienstpflichtigen gemäß Abs. 5 und 6 geleisteten Dienst erwachsen sind, bis zu dem Betrag zu ersetzen, der vom Bund im letzten Jahr in Vollziehung dieses Bundesgesetzes durchschnittlich für einen Zivildienstleistenden aufgewendet wurde. Die Höhe dieses Betrages ist vom Bundesminister für Inneres mit Verordnung festzustellen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12065690","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
@@ -627,13 +622,13 @@ Beziehungen zum Bund sowie Pflichten des Vorgesetzten
 § 40. Der Rechtsträger der Einrichtung hat den Organen der zuständigen Überwachungsbehörden (§ 55) Einblick in die Durchführung des Zivildienstes zu gewähren und ihnen alle erforderlichen Auskünfte kostenlos zu erteilen, die es der Behörde ermöglichen, die Einhaltung der dem Zivildienstleistenden und dem Rechtsträger der Einrichtung obliegenden Pflichten (§§ 22, 23, 23a, 23b, 38 und 39) zu überwachen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12064625","since":"1994-06-01","amended_by":"BGBl. Nr. 187/1994"} -->
+<!-- {"label":"§ 41","id":"NOR12067042","since":"1998-01-01","amended_by":"BGBl. I Nr. 29/1998"} -->
 
 § 41. (1) Der Rechtsträger der Einrichtung hat dem Bund eine angemessene Vergütung zu leisten. Hiebei ist insbesondere der Wert zu berücksichtigen, den die Dienstleistung für den Rechtsträger hat.
 (2) Der Bund hat folgenden Rechtsträgern die Kosten zu ersetzen, die diesen durch nachstehend angeführte Leistungen erwachsen:
 - 1. Den Rechtsträgern nach § 4 Abs. 1 für Leistungen nach § 27 Abs. 1, § 28 Abs. 2 und 3, § 29 Abs. 1, § 30, § 37c Abs. 3 lit. d und § 38 Abs. 1 Z 1 und 2 sowie
 - 2. den Rechtsträgern nach § 18a Abs. 2 für Leistungen nach § 18a Abs. 3 und § 28 Abs. 2 und 4.
-(3) Der Bund hat mit den anderen Rechtsträgern über die sich aus den Abs. 1 und 2 ergebenden gegenseitigen finanziellen Beziehungen Verträge nach bürgerlichem Recht abzuschließen. Die Vereinbarung von Pauschalbeträgen ist zulässig.
+(3) Der Bund hat mit den anderen Rechtsträgern über die sich aus den Abs. 1 und 2 ergebenden gegenseitigen finanziellen Beziehungen Verträge nach bürgerlichem Recht abzuschließen. Die Vereinbarung von Pauschalbeträgen ist zulässig. Für Leistungen nach § 38 Abs. 1 Z 1 und 2 ist ein Pauschalbetrag von 300 S je Zivildienstleistendem vorzusehen.
 (4) Die Höhe der Vergütung nach Abs. 1 ist auf jeden Fall vor der Zuweisung des Zivildienstpflichtigen zu vereinbaren.
 (5) Der Bundesminister für Inneres kann durch Verordnung Grundsätze festlegen, nach denen bei der Bestimmung der Höhe der Vergütungen nach den Abs. 1 und 2 sowie bei der Pauschalierung nach Abs. 3 vorzugehen ist. Diese Verordnung hat insbesondere zu enthalten:
 - 1. Die Kriterien, die für die Bestimmung des Wertes nach Abs. 1 zweiter Satz maßgeblich sind,
@@ -922,10 +917,12 @@ Nichtbefolgen einer Weisung
 (2) Die in Abs. 1 genannten Wehrpflichtigen sind vom Bundesminister für Landesverteidigung über die neuerliche Möglichkeit der Abgabe einer Zivildiensterklärung rechtzeitig in Kenntnis zu setzen.
 
 ## § 76b
-<!-- {"label":"§ 76b","id":"NOR12065709","since":"1997-01-01","amended_by":"BGBl. Nr. 788/1996"} -->
+<!-- {"label":"§ 76b","id":"NOR12067044","since":"1998-01-01","amended_by":"BGBl. I Nr. 29/1998"} -->
 
 § 76b. (1) Für Zivildienstleistende, die ihren Zivildienst vor dem 1. März 1997 antreten, dauert der ordentliche Zivildienst elf Monate. § 23a gilt in diesen Fällen mit der Maßgabe, daß das Ausmaß der Dienstfreistellung eine Woche beträgt.
 (2) (Verfassungsbestimmung) § 2 Abs. 2 und 4 zweiter Satz sowie § 76a sind auch auf vor dem 1. Jänner 1997 eingebrachte Zivildiensterklärungen anzuwenden.
+(3) Die Anerkennung von Trägern gemäß § 12b Abs. 3 in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 29/1998, verliert mit Ablauf des 31. Dezember 1997 ihre Gültigkeit. Zivildienstpflichtige, die ihren Dienst vor diesem Zeitpunkt begonnen haben, können ihn nach den bisher geltenden Bedingungen mit der Wirkung des § 12b Abs. 3 beenden; ein Kostenersatz nach § 12b Abs. 5 in der Fassung vor Inkrafttreten des Bundesgesetzes, BGBl. I Nr. 29/1998, kann für die gesamte Dauer der Dienstleistung gewährt werden.
+(4) Die mit Rechtsträgern von Einrichtungen abgeschlossenen Verträge verlieren mit Ablauf des 31. Dezember 1998 insoweit ihre Gültigkeit, als sie den Erfordernissen des § 41 Abs. 1 und 3 nicht entsprechen. Neu abzuschließende Verträge haben diesen Erfordernissen bereits ab 1. Jänner 1998 zu entsprechen.
 
 ## § 76c
 <!-- {"label":"§ 76c","id":"NOR12065710","since":"1996-12-31","amended_by":"BGBl. Nr. 788/1996"} -->
