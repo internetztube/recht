@@ -32,21 +32,11 @@ language_status: "official"
 **Unabdingbarkeit**
 § 13. Die dem Arbeitnehmer durch dieses Bundesgesetz zustehenden Ansprüche können durch Arbeitsvertrag, Arbeits(Dienst)ordnung, Betriebsvereinbarung und - soweit dieses Bundesgesetz nichts anderes bestimmt - durch Kollektivvertrag weder aufgehoben noch beschränkt werden.
 
-## § 35
-<!-- {"label":"§ 35","id":"NOR40040306","since":"1973-01-01"} -->
-
-§ 35. (Anm.: überholt)
-
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40040307","since":"1973-01-01"} -->
 
 **Weitergeltung von Vereinbarungen**
 § 36. Den Bestimmungen dieses Bundesgesetzes unterliegen auch Arbeitnehmer in Betrieben (Unternehmungen), auf die vor dem Inkrafttreten dieses Bundesgesetzes das Bauarbeiter-Urlaubsgesetz 1957 auf Grund von Vereinbarungen angewendet wurde, obwohl der Betrieb (Unternehmung) der Art nach nicht unter den Geltungsbereich dieses Bundesgesetzes fällt.
-
-## § 37
-<!-- {"label":"§ 37","id":"NOR40040308","since":"1973-01-01"} -->
-
-§ 37. (Anm.: überholt)
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40040310","since":"1973-01-01"} -->
