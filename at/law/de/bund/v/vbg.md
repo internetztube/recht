@@ -192,6 +192,23 @@ Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie
 Sonderverträge
 § 36. In Ausnahmefällen können im Dienstvertrag Regelungen getroffen werden, die von den Bestimmungen dieses Bundesgesetzes abweichen. Solche Dienstverträge sind als Sonderverträge zu bezeichnen und bedürfen der Genehmigung des Bundeskanzleramtes und des Bundesministeriums für Finanzen.
 
+## § 37
+<!-- {"label":"§ 37","id":"NOR12096523","since":"1973-07-07","amended_by":"BGBl. Nr. 319/1973"} -->
+
+ABSCHNITT II
+Sonderbestimmungen für Vertragsbedienstete im Lehramt
+-----------------------------------------------------
+Anwendungsbereich
+§ 37. (1) Die Bestimmungen dieses Abschnittes gelten für Vertragslehrer des Bundes. Vertragslehrer im Sinne dieses Abschnittes sind Vertragsbedienstete, die im Lehramt oder an Bundeserziehungsanstalten, Bundeskonvikten, Blindeninstituten, Taubstummeninstituten oder an gleichartigen Anstalten als Erzieher verwendet werden.
+(2) Auf Vertragslehrer finden, soweit in diesem Abschnitt nicht anderes bestimmt ist, die Bestimmungen des Abschnittes I - ausgenommen § 1 Abs. 3 lit. e - Anwendung.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12096524","since":"1973-07-07","amended_by":"BGBl. Nr. 319/1973"} -->
+
+Einreihung in Entlohnungsschemas
+§ 39. (1) Die Vertragslehrer sind, sofern im Abs. 2 nicht anderes bestimmt ist, in das Entlohnungsschema I L einzureihen.
+(2) Vertragslehrer, die nur zur Vertretung oder sonst für eine vorübergehende Verwendung aufgenommen werden (§ 38 Abs. 3), sind in das Entlohnungsschema II L einzureihen. Ebenso sind Vertragslehrer an Volks-, Haupt- und Sonderschulen, an Polytechnischen Lehrgängen, an Berufsschulen und an der Höheren technischen Bundeslehranstalt und Bundes-Handelsschule Wien V, die nicht für eine dauernde Beschäftigung mit mehr als zehn Wochenstunden aufgenommen werden, in das Entlohnungsschema II L einzureihen.
+
 ## § 42a
 <!-- {"label":"§ 42a","id":"NOR12098124","since":"1961-07-01","amended_by":"BGBl. Nr. 663/1977"} -->
 
@@ -272,13 +289,11 @@ ABSCHNITT III
 § 57. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur ein Bundesministerium betreffen, dieses Bundesministerium betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161204","since":"1970-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161242","since":"1973-07-07"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 464/1969, zu § 35, BGBl. Nr. 86/1948)**
-(1) Hat ein Vertragsbediensteter aus dem Anlaß der Anrechnung von Vordienstzeiten für die Vorrückung dem Bund eine Abfertigung erstattet, die er seinerzeit aus öffentlichen Mitteln erhalten hat, so ist ihm der Erstattungsbetrag auf Antrag zurückzugeben.
-(2) In den Fällen, in denen Zeiträume, die der seinerzeitigen Abfertigung zugrunde gelegt wurden, nach dem 27. April 1945 zur Berechnung einer nicht erstatteten Abfertigung herangezogen wurden, ist nur der Unterschiedsbetrag zwischen dem Betrag zurückzugeben, den der Vertragsbedienstete auf Grund der Auflösung des seinerzeitigen Dienstverhältnisses als Abfertigung erhalten hat, und dem Betrag, den der Vertragsbedienstete aus Anlaß der Anrechnung von Vordienstzeiten dem Bunde tatsächlich erstattet hat.
-(3) Dem Vertragsbediensteten sind ferner auf Antrag jene Abfertigungsbeträge auszuzahlen, auf die er nach dem 27. April 1945 anläßlich der Beendigung eines Bundesdienstverhältnisses verzichtet hat, wenn er binnen drei Monaten nach Beendigung dieses Dienstverhältnisses ein anderes Bundesdienstverhältnis eingegangen ist und die erstgenannte Bundesdienstzeit nicht der Bemessung einer später ausgezahlten Abfertigung zugrundegelegt wurde.
+**(Anm.: aus BGBl. Nr. 319/1973, zu § 1, BGBl. Nr. 86/1948)**
+Das Vertragsbedienstetengesetz 1948 ist in der jeweils geltenden Fassung auf Dienstverträge, die nach diesem Gesetz vor dem Inkrafttreten des Art. I Z 1 mit den im § 1 Abs. 3 lit. l des Vertragsbedienstetengesetzes 1948 in der Fassung des Art. I angeführten Personen abgeschlossen wurden, so lange weiteranzuwenden, als keine Unterstellung unter eine andere Rechtsvorschrift vereinbart wird.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161230","since":"1969-03-01"} -->
