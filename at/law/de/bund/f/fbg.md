@@ -49,6 +49,7 @@ language_status: "official"
 - 2. die Firma;
 - 3. die Rechtsform;
 - 4. der Sitz und die für Zustellungen maßgebliche Geschäftsanschrift; falls die Bezeichnung des Sitzes nicht mit dem Namen der politischen Gemeinde übereinstimmt, ist außerdem die politische Gemeinde, in der der Sitz liegt, anzugeben;
+- 4a. der Umstand, dass eine für Zustellungen maßgebliche Geschäftsanschrift unbekannt ist;
 - 5. eine kurze Bezeichnung des Geschäftszweigs nach eigener Angabe;
 - 6. Zweigniederlassungen mit ihrem Ort, der für Zustellungen maßgeblichen Geschäftsanschrift und ihrer Firma, wenn sie von der Firma der Hauptniederlassung abweicht;
 - 7. der Tag der Feststellung der Satzung bzw. des Abschlusses des Gesellschaftsvertrags;
@@ -59,6 +60,7 @@ language_status: "official"
 - 12. bei Abwicklung (Liquidation) Name und Geburtsdatum der Abwickler (Liquidatoren) sowie der Beginn und die Art ihrer Vertretungsbefugnis;
 - 13. die im Exekutions- und Insolvenzrecht zur Eintragung in das Firmenbuch vorgesehenen Verfügungsbeschränkungen, deren Aufhebung und die Namen der gesetzlichen Vertreter;
 - 14. die Abweisung eines Antrags auf Eröffnung des Konkurses mangels hinreichenden Vermögens;
+- 14a. die Zurückweisung des Antrags auf Eröffnung des Konkurses gemäß § 63 KO;
 - 15. Vorgänge, durch die ein Betrieb oder Teilbetrieb übertragen wird sowie deren Rechtsgrund; die Eintragungen sind sowohl beim Erwerber als auch beim Veräußerer vorzunehmen;
 - 16. sonstige Eintragungen, die gesetzlich vorgesehen sind.
 
@@ -134,6 +136,7 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 § 10. (1) Änderungen eingetragener Tatsachen sind, unbeschadet sonstiger gesetzlicher Vorschriften, beim Gericht unverzüglich anzumelden; das Gericht hat die Eintragungen entsprechend zu ändern, im Fall ihrer Unzulässigkeit zu löschen.
 (2) Ist oder wird eine Eintragung in das Firmenbuch wegen Mangels einer wesentlichen Voraussetzung unzulässig, so kann sie das Gericht von Amts wegen löschen.
 (3) Liegen bei einer Aktiengesellschaft die Voraussetzungen des § 216 Abs. 1 AktG vor, so hat das Gericht die Nichtigkeit der Gesellschaft einzutragen. Dies gilt sinngemäß auch für Gesellschaften mit beschränkter Haftung.
+(4) Das Gericht hat die Eintragung nach § 3 Z 14a auf Antrag oder von Amts wegen zu löschen, wenn glaubhaft gemacht wird, dass die Voraussetzungen für die Zurückweisung nach § 63 KO nicht gegeben waren oder nicht mehr gegeben sind.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12035637","since":"1991-01-01"} -->
@@ -175,7 +178,7 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 <!-- {"label":"§ 16","id":"NOR40061651","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **Eintragungsbegehren**
-§ 16. (1) Die Anmeldung hat die begehrte Eintragung bestimmt zu bezeichnen.
+§ 16. (1) Die Anmeldung hat die begehrte Eintragung bestimmt zu bezeichnen. Eine Anmeldung zum Firmenbuch ist in der Regel schriftlich einzubringen; nur unter berücksichtigungswürdigen Umständen kann eine Anmeldung zu Protokoll erklärt werden.
 (2) Wurde bereits eine Gewerbeberechtigung erteilt, so ist bei der ersten Anmeldung zum Firmenbuch auch das Ordnungsmerkmal der erteilten Gewerbeberechtigung anzuführen.
 
 ## § 17
@@ -189,7 +192,7 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 <!-- {"label":"§ 18","id":"NOR40061652","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **Verständigung**
-§ 18. Soll durch eine Verfügung des Gerichts in Rechte eines in das Firmenbuch Eingetragenen eingegriffen werden, so ist dieser hievon zu verständigen; das Gericht hat ihn hiebei unter Setzung einer angemessenen, mindestens vierzehntägigen Frist zur Äußerung aufzufordern und kann im Falle der Nichtäußerung annehmen, daß er der beabsichtigten Verfügung keine Einwendungen entgegensetzt; die Aufforderung hat den Hinweis auf diese Rechtsfolge zu enthalten. Dies gilt jedoch nicht in den Fällen des § 24.
+§ 18. Soll durch eine Verfügung des Gerichts in Rechte eines in das Firmenbuch Eingetragenen eingegriffen werden, so ist dieser hievon zu verständigen; das Gericht hat ihn hiebei unter Setzung einer angemessenen, mindestens vierzehntägigen Frist zur Äußerung aufzufordern und kann im Falle der Nichtäußerung annehmen, daß er der beabsichtigten Verfügung keine Einwendungen entgegensetzt; die Aufforderung hat den Hinweis auf diese Rechtsfolge zu enthalten. Dies gilt jedoch nicht in den Fällen des § 24. Die §§ 8 Abs. 2 und 15 des Außerstreitgesetzes sind nicht anzuwenden.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12035645","since":"1991-01-01"} -->
@@ -203,7 +206,7 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 <!-- {"label":"§ 20","id":"NOR40061653","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
 **Entscheidung des Gerichts**
-§ 20. (1) Der Beschluß des Gerichts über die Eintragung hat deren Wortlaut zu enthalten.
+§ 20. (1) Der Beschluss des Gerichts über die Eintragung hat auch deren Wortlaut zu enthalten. Eine Begründung kann auch dann unterbleiben, wenn keine der nach § 18 zu verständigenden Personen der Eintragung Einwendungen entgegengesetzt hat. Der Beschluss ist sofort zu vollziehen, außer es wird im Beschluss der Vollzug erst nach Rechtskraft ausdrücklich angeordnet.
 (2) Der Beschluß des Rechtsmittelgerichts, mit dem eine Eintragung rechtskräftig geändert oder aufgehoben wird, ist vom Gericht erster Instanz zu vollziehen.
 
 ## § 21
@@ -211,8 +214,10 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 
 **Zustellungen**
 § 21. (1) Der Beschluß über die Eintragung ist dem Antragsteller, der zuständigen gesetzlichen Interessenvertretung, bei Eintragungen von Erwerbs- und Wirtschaftsgenossenschaften dem zuständigen gesetzlichen Revisionsverband und dem Betroffenen zuzustellen.
-(2) Sonstige gesetzliche Zustellungsanordnungen
-bleiben unberührt.
+(2) Für Parteien, denen der Beschluss über die Eintragung nicht nach Abs. 1 zuzustellen ist, treten die Folgen der Zustellung mit der öffentlichen Bekanntmachung ein.
+(3) Misslingt eine Zustellung an der für Zustellungen maßgeblichen Geschäftsanschrift (§ 3 Z 4), weil dort keine Abgabestelle besteht und eine andere nicht festgestellt werden kann, so ist zunächst die Zustellung an den dem Gericht bekannten Privatanschriften des Kaufmanns bzw. der Mitglieder des vertretungsbefugten Organs der sonstigen Rechtsträger und eines Prokuristen zu versuchen. Bleibt dies gleichfalls erfolglos, so kann diese Zustellung wie alle weiteren Zustellungen durch Aufnahme in die Ediktsdatei (im Sinn des § 25 Zustellgesetz) erfolgen; hierauf ist in der öffentlichen Bekanntmachung hinzuweisen. Die Zustellung gilt als bewirkt, wenn zwei Wochen seit Aufnahme in die Ediktsdatei verstrichen sind. Das Gericht hat den Umstand, dass eine für Zustellungen maßgebliche Geschäftsanschrift unbekannt ist, von Amts wegen in das Firmenbuch einzutragen (§ 3 Z 4a).
+(4) Bekanntmachungen nach Abs. 3 sind ein Jahr lang abfragbar zu halten.
+(5) Sonstige gesetzliche Zustellungsanordnungen bleiben unberührt.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40053035","since":"2004-10-08","amended_by":"BGBl. I Nr. 67/2004"} -->
@@ -350,9 +355,8 @@ bleiben unberührt.
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40061655","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
 
-**Verfahren und Zustellungen**
-§ 41. (1) Auf das einzuhaltende Verfahren ist der zweite Abschnitt mit folgender Maßgabe anzuwenden: Mißlingt eine Zustellung an der für Zustellungen maßgeblichen Geschäftsanschrift (§ 3 Z 4), so ist zunächst die Zustellung an den dem Gericht bekannten Privatanschriften der Mitglieder des vertretungsbefugten Organs der Gesellschaft zu versuchen. Bleibt dies gleichfalls erfolglos, so erfolgt die öffentliche Bekanntmachung durch Aufnahme in die Ediktsdatei. Die Zustellung gilt als bewirkt, wenn zwei Wochen nach der Aufnahme in die Ediktsdatei verstrichen sind.
-(2) Hat eine Gesellschaft mit beschränkter Haftung keine gesetzlichen Vertreter, so kann die Aufforderung gemäß § 40 Abs. 1 an die Gesellschafter durch einmonatige Aufnahme in die Ediktsdatei zugestellt werden. Diese Aufforderung ist durch die Hinweise zu ergänzen, dass bei Nichtvorlage der fehlenden Jahresabschlüsse innerhalb von vier Monaten nach dem ersten Tag der öffentlichen Bekanntmachung die Vermögenslosigkeit der Gesellschaft vermutet wird und dass alle weiteren Zustellungen im Löschungsverfahren an die zuletzt dem Gericht bekannte Anschrift der Gesellschafter erfolgen werden. Das Gericht hat die Gesellschafter an dieser Anschrift über Form und Inhalt dieser öffentlichen Bekanntmachung zu benachrichtigen. Ein Zustellanstand hinsichtlich dieser Benachrichtigung hindert das weitere Verfahren nicht. Der Löschungsbeschluss ist den Gesellschaftern an dieser Anschrift zuzustellen. Unabhängig von dieser Zustellung an die Gesellschafter gilt die Zustellung des Löschungsbeschlusses an die Gesellschaft und an die Gesellschafter vier Wochen nach Aufnahme in die Ediktsdatei (§ 10 Abs. 1 HGB) als bewirkt.
+**Zustellungen an Gesellschaften ohne gesetzlichen Vertreter**
+§ 41. Hat eine Gesellschaft mit beschränkter Haftung keine gesetzlichen Vertreter, so kann die Aufforderung gemäß § 40 Abs. 1 an die Gesellschafter durch einmonatige Aufnahme in die Ediktsdatei (im Sinn des § 25 Zustellgesetz) zugestellt werden. Diese Aufforderung ist durch die Hinweise zu ergänzen, dass bei Nichtvorlage der fehlenden Jahresabschlüsse innerhalb von vier Monaten nach dem ersten Tag der öffentlichen Bekanntmachung die Vermögenslosigkeit der Gesellschaft vermutet wird und dass alle weiteren Zustellungen im Löschungsverfahren an die zuletzt dem Gericht bekannte Anschrift der Gesellschafter erfolgen werden. Das Gericht hat die Gesellschafter an dieser Anschrift über Form und Inhalt dieser öffentlichen Bekanntmachung zu benachrichtigen. Ein Zustellanstand hinsichtlich dieser Benachrichtigung hindert das weitere Verfahren nicht. Der Löschungsbeschluss ist den Gesellschaftern an dieser Anschrift zuzustellen. Unabhängig von dieser Zustellung an die Gesellschafter gilt die Zustellung des Löschungsbeschlusses an die Gesellschaft und an die Gesellschafter vier Wochen nach Aufnahme in die Ediktsdatei (§ 10 Abs. 1 HGB) als bewirkt.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12040979","since":"1999-07-01","amended_by":"BGBl. I Nr. 74/1999"} -->
