@@ -37,28 +37,25 @@ language_status: "official"
 § 6. Der Bundesminister für Finanzen ist ermächtigt, zu Ende des Jahres 1995 bestehende Rücklagen von Katastrophenfondsmitteln aufzulösen.
 
 ## Art. 66 § 3
-<!-- {"label":"Art. 66 § 3","id":"NOR12055558","since":"1996-12-31","amended_by":"BGBl. Nr. 746/1996"} -->
+<!-- {"label":"Art. 66 § 3","id":"NOR12056097","since":"1998-01-01","amended_by":"BGBl. I Nr. 130/1997"} -->
 
 **Verwendung der Fondsmittel**
 § 3. Die Mittel des Fonds gemäß § 2 sind wie folgt zu verwenden:
-- 1. 6,25 vH für den Bund, 2,79 vH für die Länder und 7,67 vH für die Gemeinden für die zusätzliche Finanzierung von Maßnahmen zur Beseitigung von außergewöhnlichen Schäden, die durch Hochwasser, Erdrutsch, Vermurung, Lawinen und Erdbeben im Vermögen dieser Gebietskörperschaften eingetreten sind.
+- 1. 6,25 vH für den Bund, 2,79 vH für die Länder und 7,67 vH für die Gemeinden für die zusätzliche Finanzierung von Maßnahmen zur Beseitigung von außergewöhnlichen Schäden, die durch Hochwasser, Erdrutsch, Vermurung, Lawinen, Erdbeben, Schneedruck, Orkan, Bergsturz und Hagel im Vermögen dieser Gebietskörperschaften eingetreten sind.
 - 2. 7,16 vH zur Beschaffung von Einsatzgeräten der Feuerwehren durch die Länder. Die Einsatzgeräte müssen Ausstattungen aufweisen, die entweder zur Beseitigung der in Z 1 genannten Schäden dienen oder zur Beseitigung von Katastrophenschäden im weiteren Sinne geeignet sind. Die Mittel sind den einzelnen Ländern nach der Volkszahl zur Verfügung zu stellen. Die Volkszahl bestimmt sich nach dem vom Österreichischen Statistischen Zentralamt auf Grund der letzten Volkszählung festgestellten Ergebnis. Dieses Ergebnis wirkt mit dem Beginn des dem Stichtag der Volkszählung nächstfolgenden Kalenderjahres.
-- 3. 3,55 vH zur Deckung außerordentlicher Erfordernisse, die einem Land durch finanzielle Hilfe zur Beseitigung folgender außergewöhnlicher Schäden im Vermögen physischer und juristischer Personen mit Ausnahme der Gebietskörperschaften entstehen:
-  - a) Schäden gemäß Z 1 sowie
-  - b) Schäden durch Schneedruck, Orkan, Bergsturz und Hagel. Hagelschäden an landwirtschaftlichen Kulturen sind nicht anzuerkennen, soweit sie versicherungsfähig gewesen sind.
-Anträge auf Gewährung der Fondsmittel sind vom Land beim Bundesministerium für Finanzen innerhalb eines Zeitraumes von drei Jahren, gerechnet vom Tag, an dem der einzelne Schadenfall eingetreten ist, einzubringen. Das Land hat auch zur Frage der Versicherungsfähigkeit bei Hagelschäden Stellung zu nehmen. Die Fondsmittel dürfen im einzelnen Schadenfall 60 vH der Beihilfe des Landes nicht übersteigen.
+- 3. 3,55 vH zur Deckung außerordentlicher Erfordernisse, die einem Land durch finanzielle Hilfe zur Beseitigung außergewöhnlicher Schäden gemäß Z 1 im Vermögen physischer und juristischer Personen mit Ausnahme der Gebietskörperschaften entstehen. Hagelschäden an landwirtschaftlichen Kulturen sind nicht anzuerkennen, soweit sie versicherungsfähig gewesen sind. Anträge auf Gewährung der Fondsmittel sind vom Land beim Bundesministerium für Finanzen innerhalb eines Zeitraumes von drei Jahren, gerechnet vom Tag, an dem der einzelne Schadenfall eingetreten ist, einzubringen. Das Land hat auch zur Frage der Versicherungsfähigkeit bei Hagelschäden Stellung zu nehmen. Die Fondsmittel dürfen im einzelnen Schadenfall 60 vH der Beihilfe des Landes nicht übersteigen.
 - 4. 72,58 vH
-  - a) zur Beseitigung eingetretener Hochwasser- und Lawinenschäden und zur Vorbeugung gegen künftige Hochwasser- und Lawinenschäden, zur Finanzierung von passiven Hochwasserschutzmaßnahmen im Sinne des Wasserbautenförderungsgesetzes 1985, BGBl. Nr. 148;
+  - a) zur Beseitigung und zur Vorbeugung von Hochwasser- und Lawinenschäden, zur Finanzierung von passiven Hochwasserschutzmaßnahmen im Sinne des Wasserbautenförderungsgesetzes 1985, BGBl. Nr. 148/1985;
   - b) zur Erhebung der Wassergüte gemäß Hydrographiegesetz, BGBl. Nr. 58/1979;
   - c) zur Finanzierung des Warn- und Alarmsystems in der Höhe von maximal 50 Millionen Schilling jährlich. Voraussetzung hiefür ist das Bestehen einer diesbezüglichen Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern;
-  - d) zur Förderung der Hagelversicherungsprämien gemäß §§ 1 und 2 Hagelversicherungs-Förderungsgesetz, BGBl. Nr. 64/1955.
-  - e) im Jahr 1996 zur Finanzierung von Entschädigungen im Sinne der Bestimmungen des § 38a des Strahlenschutzgesetzes, BGBl. Nr. 227/1969.
+  - d) zur Förderung der Frost- und Hagelversicherungsprämien gemäß §§ 1 und 2 des Hagelversicherungs-Förderungsgesetzes, BGBl. Nr. 64/1955.
 
 ## Art. 66 § 5
-<!-- {"label":"Art. 66 § 5","id":"NOR12055016","since":"1996-01-01"} -->
+<!-- {"label":"Art. 66 § 5","id":"NOR12056098","since":"1998-01-01","amended_by":"BGBl. I Nr. 130/1997"} -->
 
 **Bereitstellung und Verwendung von Reserven des Fonds**
-§ 5. Die am 31. Dezember eines jeden Jahres gemäß § 2 veranlagten Mittel des Katastrophenfonds sowie die sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen sind zur Finanzierung der Abgeltung von Schäden auf Grund von Naturkatastrophen gemäß § 3 zu verwenden. Es sind die hiefür unbedingt notwendigen Reservemittel unter Bedachtnahme auf eingegangene Vorbelastungen bereitzustellen.
+§ 5. (1) Nicht durch Zahlungen in Anspruch genommene Mittel des Katastrophenfonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen. Die Höhe der Rücklage ist mit insgesamt 400 Millionen Schilling begrenzt. Darüber hinaus vorhandene Mittel sind gemäß § 38 Abs. 1 Bundeshaushaltsgesetz, BGBl. Nr. 213/1986, zu verwenden.
+(2) Die Rücklage ist zur Finanzierung der Abgeltung von Schäden auf Grund von Naturkatastrophen gemäß § 3 und zur Förderung der Frost- und Hagelversicherungsprämien zu verwenden. Es sind die hiefür unbedingt notwendigen Reservemittel unter Bedachtnahme auf eingegangene Vorbelastungen bereitzustellen.
 
 ## Art. 66 § 7
 <!-- {"label":"Art. 66 § 7","id":"NOR12056099","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
