@@ -709,9 +709,9 @@ b) durch die nachfolgene Ehe
 ## § 180a
 <!-- {"label":"§ 180a","id":"NOR40052769","since":"2004-07-01","amended_by":"BGBl. I Nr. 58/2004"} -->
 
-Bewilligung.
-§ 180a. (1) Die Annahme ist zu bewilligen, wenn eine dem Verhältnis zwischen leiblichen Eltern und Kindern entsprechende Beziehung besteht oder hergestellt werden soll. Sie muß dem Wohle des nicht eigenberechtigten Wahlkindes dienen. Ist das Wahlkind eigenberechtigt, so muß ein gerechtfertigtes Anliegen des Annehmenden oder des Wahlkindes vorliegen.
-(2) Die Bewilligung ist, außer bei Fehlen der Vorraussetzungen des Abs. 1, zu versagen, wenn ein überwiegendes Anliegen eines leiblichen Kindes des Annehmenden entgegensteht, insbesondere dessen Unterhalt oder Erziehung gefährdet wäre; im übrigen sind wirtschaftliche Belange nicht zu beachten, außer der Annehmende handelt in der ausschließlichen oder überwiegenden Absicht, ein leibliches Kind zu schädigen.
+**Bewilligung.**
+§ 180a. (1) Die Annahme eines nicht eigenberechtigten Kindes ist zu bewilligen, wenn sie dessen Wohl dient und eine dem Verhältnis zwischen leiblichen Eltern und Kindern entsprechende Beziehung besteht oder hergestellt werden soll. Ist das Wahlkind eigenberechtigt, so ist die Annahme nur zu bewilligen, wenn die Antragsteller nachweisen, dass bereits ein enges, der Beziehung zwischen leiblichen Eltern und Kindern entsprechendes Verhältnis vorliegt, insbesondere wenn Wahlkind und Annehmender während fünf Jahren entweder in häuslicher Gemeinschaft gelebt oder einander in einer vergleichbar engen Gemeinschaft Beistand geleistet haben.
+(2) Die Bewilligung ist, außer bei Fehlen der Voraussetzungen des Abs. 1, zu versagen, wenn ein überwiegendes Anliegen eines leiblichen Kindes des Annehmenden entgegensteht, insbesondere dessen Unterhalt oder Erziehung gefährdet wäre; im übrigen sind wirtschaftliche Belange nicht zu beachten, außer der Annehmende handelt in der ausschließlichen oder überwiegenden Absicht, ein leibliches Kind zu schädigen.
 
 ## § 181
 <!-- {"label":"§ 181","id":"NOR12017899","since":"1989-07-01","amended_by":"BGBl. Nr. 162/1989"} -->
