@@ -1,0 +1,163 @@
+---
+title: "Rechnungshofgesetz 1948"
+short: "RHG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 144/1948"
+source_id: "10000217"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Rechnungshofgesetz 1948
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12003691","since":"1948-08-14"} -->
+
+| I. Abschnitt. |
+**Die Aufgaben des Rechnungshofes hinsichtlich der Gebarung des Bundes.**
+**A. Hoheitsverwaltung, Monopole und Bundesbetriebe.**
+| 1. Rechnungs- und Gebarungskontrolle. |
+§ 1. (1) Der Rechnungshof hat die Gebarung der gesamten Staatswirtschaft zu überprüfen. Dieser Überprüfung unterliegen:
+1. Die gesamte Ausgaben- und Einnahmengebarung des Bundes;
+2. die gesamte Schuldengebarung des Bundes;
+3. die Gebarung mit dem beweglichen und unbeweglichen Bundesvermögen.
+(2) Ausgaben, die vom Bundesvoranschlag (Bundesvoranschlagsentwurf) hinsichtlich ihrer Höhe oder ihrer Natur abweichen, hat der Rechnungshof zu überwachen. Derartige Gebarungsfälle sind daher, soweit sie nicht bereits durch Sondergesetze bewilligt sind, dem Rechnungshof – wenn nicht Gefahr im Verzuge ist, vor ihrem Vollzuge – zur Kenntnis zu bringen; hierunter fallen auch jene Gebarungsfälle, in denen es sich um die Überschreitung eines einer anweisenden Stelle laut der Teilhefte zum Bundesvoranschlag zugewiesenen Teilkredites handelt.
+(3) Dem Rechnungshof obliegt außerdem die Überprüfung der Gebarung jener Fonds, Stiftungen und Anstalten, die von Bundesorganen oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind.
+(4) Der Rechnungshof hat auf Beschluß des Nationalrates sowie auf begründetes Ersuchen der Bundesregierung oder eines Bundesministers in seinen Wirkungsbereich fallende besondere Akte der Gebarungsüberprüfung durchzuführen und das Ergebnis dem Nationalrat zu berichten, beziehungsweise der ersuchenden Stelle mitzuteilen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12003692","since":"1948-08-14"} -->
+
+§ 2. (1) Bei Ausübung seiner Kontrolle gemäß § 1 hat der Rechnungshof festzustellen, ob die Gebarung den bestehenden Gesetzen und den auf Grund dieser Gesetze ergangenen Verordnungen und sonstigen Vorschriften entspricht, ferner ob sie sparsam, wirtschaftlich und zweckmäßig ist. Keinesfalls darf er sich auf die bloß ziffernmäßige Nachprüfung beschränken.
+(2) Der Rechnungshof ist verpflichtet, bei Ausübung dieser Kontrolle sowohl die Möglichkeit der Herabminderung oder Vermeidung von Ausgaben, als auch der Erhöhung oder Schaffung von Einnahmen wahrzunehmen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12003693","since":"1948-08-14"} -->
+
+§3. (1) In Ausübung und zum Zwecke der ihm obliegenden Kontrolle verkehrt der Rechnungshof mit allen seiner Überprüfung unterliegenden Stellen unmittelbar.
+(2) Er ist befugt:
+- 1. von diesen Stellen jederzeit schriftlich oder im kurzen Wege alle ihm erforderlich erscheinenden Auskünfte zu verlangen;
+- 2. die Einsendung von Rechnungsbüchern, -belegen und sonstigen Behelfen (wie Geschäftsstücke, Korrespondenzen, Verträge) zu verlangen;
+- 3. durch seine Organe an Ort und Stelle in die mit der Gebarung im Zusammenhang stehenden Bücher, Rechnungsbelege und sonstigen Behelfe Einschau zu nehmen und
+- 4. die Vornahme von Lokalerhebungen (wie Kassenprüfungen) bei einer Dienststelle durch die vorgesetzte Verwaltungsbehörde zu veranlassen und an diesen Amtshandlungen durch seine Organe teilzunehmen sowie auch die Prüfung von Verlagskassen unter Beiziehung eines leitenden Beamten der betreffenden Dienststelle vorzunehmen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12003694","since":"1948-08-14"} -->
+
+§ 4. (1) Die im § 3, Abs. (1), genannten Stellen haben die Anfragen des Rechnungshofes ohne Verzug vollinhaltlich und unmittelbar zu beantworten, alle abverlangten Auskünfte zu erteilen und jedem Verlangen zu entsprechen, das der Rechnungshof zum Zwecke der Durchführung der Kontrolle im einzelnen Falle stellt.
+(2) Die Bundesministerien sowie die diesen unmittelbar nachgeordneten Dienststellen, Monopole und Bundesbetriebe haben alle Vorschriften und allgemeinen Anordnungen, die die Einnahmen und Ausgaben des Bundes zum Gegenstand haben oder die sich überhaupt auf die Finanzen des Bundes auswirken, gleichzeitig auch dem Rechnungshof mitzuteilen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12003695","since":"1948-08-14"} -->
+
+§ 5. Das Ergebnis seiner Überprüfung sowie allfällige aus diesem Anlasse sich ergebende Anträge hat der Rechnungshof den überprüften Stellen entweder unmittelbar oder im Wege der sachlich in Betracht kommenden Oberbehörden bekanntzugeben. Die erwähnten Stellen haben zu den mitgeteilten Beanstandungen und Anträgen des Rechnungshofes längstens innerhalb dreier Monate unter Bekanntgabe der allenfalls getroffenen Maßnahmen Stellung zu nehmen. Das Ergebnis seiner Überprüfung hat der Rechnungshof auch den in Betracht kommenden Bundesministerien mitzuteilen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12003696","since":"1948-08-14"} -->
+
+| 2. Ordnung des Rechnungswesens. |
+§ 6. (1) Der Rechnungshof sorgt gemeinsam mit dem Bundesministerium für Finanzen für ein zweckmäßiges und möglichst einfaches Verrechnungsverfahren; insoweit hiebei die innere Einrichtung einer Dienststelle berührt werden könnte, ist auch das Einvernehmen mit dem zuständigen Bundesministerium herzustellen.
+(2) Die Bundesministerien dürfen grundsätzliche Vorschriften und Anordnungen im Rechnungs- und Kassenwesen nur im Einvernehmen mit dem Rechnungshof und dem Bundesministerium für Finanzen treffen. Das mit diesen Stellen gepflogene Einvernehmen ist in der betreffenden Verfügung stets zu berufen.
+(3) Sonstige Vorschriften und Anordnungen allgemeiner Natur im Rechnungs- und Kassenwesen sind vor ihrer Herausgabe dem Rechnungshof und dem Bundesministerium für Finanzen mitzuteilen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12003697","since":"1948-08-14"} -->
+
+§ 7. Im Falle von Meinungsverschiedenheiten grundsätzlicher Bedeutung über die Anwendung oder Auslegung von Verrechnungsvorschriften und über die Verrechnung einzelner Gebarungsfälle (Kreditbelastung) hat das Bundesministerium für Finanzen vor der Entscheidung das Einvernehmen mit dem Rechnungshof zu pflegen. Wenn ein Einvernehmen nicht erzielt wird, sind die Bestimmungen des § 9, Abs. (1), sinngemäß anzuwenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12003698","since":"1948-08-14"} -->
+
+§ 8. Der Rechnungshof hat Wahrnehmungen hinsichtlich der Organisation und der Ausübung des Rechnungsdienstes sowie hinsichtlich der Art der Leitung der den Rechnungsdienst versehenden Dienststellen dem zuständigen Bundesministerium und dem Bundesministerium für Finanzen mitzuteilen und entsprechende Anregungen zu geben.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12003699","since":"1948-08-14"} -->
+
+**3. Erstellung des Bundesrechnungsabschlusses, Nachweisung der Bundesschulden, Berichterstattung.**
+§9. (1) Der Rechnungshof bestimmt im Einvernehmen mit dem Bundesministerium für Finanzen den Zeitpunkt und die Form der jährlichen Rechnungsablage. Er hat die ihm unmittelbar vorzulegenden Jahresrechnungen zu prüfen, vorgefundene Mängel im unmittelbaren Verkehr mit den rechnungslegenden Stellen zu beheben und den Bundesrechnungsabschluß zu verfassen. Dieser ist vor der Vorlage an den Nationalrat dem Bundesminister für Finanzen zur Stellungnahme zu übermitteln. Der Bundesminister für Finanzen kann sodann innerhalb dreier Wochen Äußerungen zum Bundesrechnungsabschluß erstatten, die der Rechnungshof zu berücksichtigen oder mit allfälligen Gegenbemerkungen zugleich mit dem Bundesrechnungsabschluß dem Nationalrat vorzulegen hat. Der Rechnungshof hat den Bundesrechnungsabschluß dem Nationalrat zur verfassungsmäßigen Behandlung jedenfalls spätestens acht Wochen vor Ablauf des nächstfolgenden Finanzjahres vorzulegen.
+(2) Zugleich mit dem Bundesrechnungsabschluß hat der Rechnungshof dem Nationalrat jährlich einen Nachweis über den Stand der Bundesschulden vorzulegen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12003700","since":"1948-08-14"} -->
+
+| 4. Gegenzeichnung der Schuldurkunden des Bundes. |
+§ 10. (1) Alle Urkunden über Finanzschulden des Bundes sind, soweit sich daraus eine Verpflichtung des Bundes ergibt, vom Präsidenten des Rechnungshofes, in dessen Verhinderung von seinem Stellvertreter, gegenzuzeichnen. Die Gegenzeichnung gewährleistet lediglich die Gesetzmäßigkeit der Schuldaufnahme und die ordnungsmäßige Eintragung in das Hauptbuch der Staatsschuld.
+(2) Wenn bei Aufnahme von Finanzschulden keine Urkunden ausgestellt werden, hat der Rechnungshof die Eintragung dieser Schulden in die dafür vorgesehenen Bücher ständig zu überwachen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12003701","since":"1948-08-14"} -->
+
+**B. Wirtschaftliche Unternehmungen.**
+§11. (1) Bei wirtschaftlichen Unternehmungen mit eigener Rechtspersönlichkeit, die durch ein besonderes Gesetz geschaffen werden und die Bundesvermögen als Treuhänder zu verwalten haben oder für die der Bund eine Ausfallshaftung trägt (Wirtschaftskörpern), hat der Rechnungshof die Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung im ganzen oder hinsichtlich gewisser Teilgebiete, die Einhaltung der bestehenden Vorschriften und die Richtigkeit der Jahresrechnung durch Einsichtnahme in die Rechnungsbücher, -belege und sonstigen Behelfe (wie Geschäftsstücke, Verträge, Korrespondenzen) sowie durch Einholung von Aufklärungen zu prüfen.
+(2) Die Unternehmungen haben alljährlich die Wirtschaftspläne und Jahresrechnungen samt Geschäftsberichten dem Rechnungshof zu übermitteln. Die Überprüfung der Jahresrechnung ist vor Erteilung der vorschriftsmäßigen Entlastung vorzunehmen. Der Rechnungshof hat das Ergebnis der Überprüfung der Jahresrechnung sowie seiner sonstigen Prüfungen dem Aufsichtsorgan der Unternehmung sowie dem zuständigen Bundesministerium mitzuteilen.
+(3) Unbeschadet der ihm gemäß den Abs. (1) und (2) obliegenden Überprüfung hat der Rechnungshof auf Ersuchen der Bundesregierung oder des zuständigen Bundesministers auch besondere Akte der Überprüfung durchzuführen und das Ergebnis der ersuchenden Stelle mitzuteilen.
+(4) Der Präsident des Rechnungshofes kann zu den Verhandlungen des Aufsichtsorganes fallweise oder ständig Vertreter mit beratender Stimme entsenden. Diese Vertreter haben das Recht, die Behandlung bestimmter Gegenstände zu begehren. Sie können vom Aufsichtsorgan und vom Vorstand jederzeit Auskünfte verlangen.
+(5) Unternehmungen, an denen eine der im Abs. (1) erwähnten Unternehmungen finanziell beteiligt ist oder bei denen ein gemäß §12, Abs. (1), dieses Bundesgesetzes einer finanziellen Beteiligung gleichzuhaltender Fall vorliegt, kann der Rechnungshof unter sinngemäßer Anwendung der Bestimmungen des §12 überprüfen. Das Ergebnis der Prüfung hat der Rechnungshof in diesen Fällen den Aufsichtsorganen der im Abs. (1) genannten Unternehmungen und den zuständigen Bundesministerien, wenn es sich aber um ein Ersuchen gemäß Abs. (3) handelt, den ersuchenden Stellen mitzuteilen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12003703","since":"1948-08-14"} -->
+
+**C. Öffentlich-rechtliche Körperschaften und sonstige Rechtsträger.**
+§ 13. (1) Die Gebarung öffentlich-rechtlicher Körperschaften mit Mitteln des Bundes und mit den ihnen aus öffentlichen Mitteln zur Förderung der Zwecke der Hoheitsverwaltung des Bundes zur Verfügung gestellten Geldbeträgen unterliegt der Überprüfung durch den Rechnungshof. Hiebei prüft der Rechnungshof in sinngemäßer Anwendung der §§ 3 und 4, Abs. (1), die ziffernmäßige Richtigkeit, die auftrags- und widmungsmäßige Verwendung sowie die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung.
+(2) Das Ergebnis seiner Überprüfung hat der Rechnungshof den zuständigen Bundesministerien mitzuteilen.
+(3) Werden sonst Bundesmittel einem außerhalb der Bundesverwaltung stehenden Rechtsträger zur Erfüllung bestimmter Zwecke zur Verfügung gestellt, so kann der Rechnungshof die Verwendung dieser Mittel prüfen. Hiebei finden die Bestimmungen der Abs. (1) und (2) sinngemäß Anwendung.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12003704","since":"1948-08-14"} -->
+
+§ 14. (1) Der Rechnungshof ist befugt, seinen Kontrollmaßnahmen, insbesondere in den Fällen der §§ 11 und 12, Sachverständige zuzuziehen. Die Auswahl dieser Sachverständigen hat nach Anhören des beteiligten Bundesministeriums zu erfolgen. Die Sachverständigen sind für diese Tätigkeit vor Gericht zu beeiden.
+(2) Die Sachverständigen sind zur Wahrung von Geschäfts- und Betriebsgeheimnissen verpflichtet, die ihnen vermöge dieser Tätigkeit zugänglich werden; auf den Mißbrauch solcher Geheimnisse finden die für die Verletzung von Geschäfts- und Betriebsgeheimnissen durch Bedienstete eines Unternehmens geltenden Strafbestimmungen (unlauterer Wettbewerb) sinngemäß Anwendung.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12003706","since":"1948-08-14"} -->
+
+§ 16. Die Bestimmungen des § 15 gelten auch für die Überprüfung der Gebarung der Stadt Wien, wobei an die Stelle des Landtages der Gemeinderat und an Stelle der Landesregierung der Stadtsenat tritt.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12003707","since":"1948-08-14"} -->
+
+**2. Gemeindeverbände.**
+§17. Für die Überprüfung der Gebarung der Gemeindeverbände gelten die Bestimmungen des §18 sinngemäß.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12003710","since":"1948-08-14"} -->
+
+**III. Abschnitt.**
+**Die Aufgaben des Rechnungshofes hinsichtlich der Gebarung der Träger der Sozialversicherung.**
+§20. (1) Der Rechnungshof ist befugt, unbeschadet der in den Sozialversicherungsvorschriften festgesetzten Aufsicht der Bundesregierung die Gebarung der Träger der Sozialversicherung im ganzen oder hinsichtlich gewisser Teilgebiete unter sinngemäßer Anwendung der Bestimmungen des §2, Abs. (1), zu überprüfen. Zum Zwecke dieser Prüfung kann der Rechnungshof die Einsendung der Jahresvoranschläge, der Jahresrechnungen samt Geschäftsberichten sowie die Erteilung aller ihm erforderlich erscheinenden Aufklärungen und Auskünfte verlangen und erforderlichenfalls an Ort und Stelle in die Rechnungsbücher, -belege und die sonstigen Behelfe (wie Geschäftsstücke, Verträge, Korrespondenzen) Einsicht nehmen.
+(2) Bei dieser Überprüfung kann der Rechnungshof Sachverständige zuziehen, bei deren Auswahl das zur Führung der obersten Aufsicht über den betreffenden Versicherungsträger berufene Bundesministerium zu hören ist. Die Sachverständigen sind für diese Tätigkeit vor Gericht zu beeiden; für sie gelten die Bestimmungen des §14, Abs. (2).
+(3) Das Ergebnis der Überprüfung ist dem zur Führung der obersten Aufsicht über den betreffenden Versicherungsträger berufenen Bundesministerium mitzuteilen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12003712","since":"1948-08-14"} -->
+
+§ 22. (1) Alle Personalangelegenheiten der Bediensteten des Rechnungshofes werden, vorbehaltlich der dem Bundespräsidenten zustehenden Befugnisse, vom Präsidenten des Rechnungshofes im Rahmen der für die Bediensteten des Bundes im allgemeinen geltenden Vorschriften selbständig geführt.
+(2) Die zufolge eines Gesetzes oder einer Verordnung der Bundesregierung oder einem Bundesminister gegenüber einem Bediensteten des Bundes im Einzelfalle zustehenden Befugnisse stehen hinsichtlich der Bediensteten beim Rechnungshof dem Präsidenten des Rechnungshofes zu.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12003713","since":"1948-08-14"} -->
+
+§ 23. (1) Der Präsident des Rechnungshofes verkehrt mit dem Nationalrat und dessen Ausschüssen unmittelbar, und zwar persönlich oder durch die von ihm entsandten Vertreter.
+(2) Er ist verpflichtet, über Gegenstände seines Wirkungskreises dem Nationalrat und dessen Ausschüssen jederzeit Auskunft zu erteilen.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12003714","since":"1948-08-14"} -->
+
+§ 24. Der Präsident des Rechnungshofes oder sein Stellvertreter ist den Beratungen der Bundesregierung mit beratender Stimme zuzuziehen:
+1. wenn Gegenstände erörtert werden, die die Sicherstellung, Ausübung und die Ergebnisse der Gebarungskontrolle, grundsätzliche Fragen der Verrechnung und der Rechnungslegung oder die Mitwirkung des Rechnungshofes beim staatlichen Schuldendienst betreffen oder auf Anregung des Rechnungshofes zur Verhandlung gelangen;
+2. wenn Personalangelegenheiten der Bediensteten des Rechnungshofes zur Verhandlung gelangen.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12003715","since":"1948-08-14"} -->
+
+V. Abschnitt.
+Schlußbestimmungen.
+§ 25. Das Gesetz vom 12. Oktober 1945, St. G. Bl. Nr. 210, über den Staatsrechnungshof, tritt außer Kraft.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12003716","since":"1948-08-14"} -->
+
+§ 26. (1) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut, die hiebei das Einvernehmen mit dem Präsidenten des Rechnungshofes zu pflegen hat.
+(2) Soweit es sich um die Organisation des Rechnungshofes handelt, ist dieses Bundesgesetz durch den Präsidenten des Rechnungshofes zu vollziehen.
