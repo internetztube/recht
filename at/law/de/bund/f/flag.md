@@ -685,6 +685,21 @@ Diese Forderungen sind ausschließlich zur Aufrechnung gegen Abgänge des Ausgle
 (9) Die flüssigen Mittel des Reservefonds für Familienbeihilfen sind auf Konten bei der Österreichischen Postsparkasse zu halten.
 (10) Der Reservefonds für Familienbeihilfen ist von allen Abgaben befreit.
 
+## § 41
+<!-- {"label":"§ 41","id":"NOR12095440","since":"1994-01-01","amended_by":"BGBl. Nr. 818/1993"} -->
+
+§ 41. (1) Den Dienstgeberbeitrag haben alle Dienstgeber zu leisten, die im Bundesgebiet Dienstnehmer beschäftigen; als im Bundesgebiet beschäftigt gilt ein Dienstnehmer auch dann, wenn er zur Dienstleistung ins Ausland entsendet ist.
+(2) Dienstnehmer sind Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
+(3) Der Beitrag des Dienstgebers ist von der Summe der Arbeitslöhne zu berechnen, die jeweils in einem Kalendermonat an die im Abs. 1 genannten Dienstnehmer gewährt worden sind, gleichgültig, ob die Arbeitslöhne beim Empfänger der Einkommensteuer unterliegen oder nicht (Beitragsgrundlage). Arbeitslöhne sind Bezüge gemäß § 25 Abs. 1 Z 1 lit. a und b des Einkommensteuergesetzes 1988 sowie Gehälter und sonstige Vergütungen jeder Art im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
+(4) Zur Beitragsgrundlage gehören nicht:
+- a) Ruhe- und Versorgungsbezüge,
+- b) die im § 67 Abs. 3 und 6 des Einkommensteuergesetzes 1988 genannten Bezüge,
+- c) die im § 3 Abs. 1 Z 10, 11 und 13 bis 21 des Einkommensteuergesetzes 1988 genannten Bezüge,
+- d) Gehälter und sonstige Vergütungen jeder Art, die für eine ehemalige Tätigkeit im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988 gewährt werden.
+- e) Arbeitslöhne, die an Dienstnehmer gewährt werden, die als begünstigte Personen gemäß den Vorschriften des Behinderteneinstellungsgesetzes beschäftigt werden.
+Übersteigt die Beitragsgrundlage in einem Kalendermonat nicht den Betrag von 20 000 S, so verringert sie sich um 15 000 S.
+(5) Der Beitrag beträgt 4,5 vH der Beitragsgrundlage.
+
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12095441","since":"1978-01-01"} -->
 
@@ -697,6 +712,12 @@ Diese Forderungen sind ausschließlich zur Aufrechnung gegen Abgänge des Ausgle
 <!-- {"label":"§ 42a","id":"NOR12095442","since":"1984-01-01","amended_by":"BGBl. Nr. 617/1983"} -->
 
 § 42a. Das Bundesministerium für Familie, Jugend und Konsumentenschutz kann die Arbeitslöhne bestimmter Dienstnehmer von der Beitragsgrundlage für den Dienstgeberbeitrag zum Ausgleichsfonds für Familienbeihilfen ausnehmen, wenn die Dienstnehmer von einem Dienstgeber im Ausland zur Dienstleistung in das Inland entsendet wurden oder die Dienstnehmer von einem Dienstgeber im Inland zur Dienstleistung in das Ausland entsendet wurden und die Dienstnehmer vom Anspruch auf die Familienbeihilfe gemäß § 4 ausgeschlossen sind.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12095443","since":"1994-01-01","amended_by":"BGBl. Nr. 818/1993"} -->
+
+§ 43. (1) Der Dienstgeberbeitrag ist für jeden Monat bis spätestens zum 15. Tag des nachfolgenden Monats an das Finanzamt zu entrichten. Die sachliche Zuständigkeit richtet sich nach den für die Abfuhr der Lohnsteuer maßgebenden Vorschriften. Für die örtliche Zuständigkeit gilt § 57 Abs. 2 der Bundesabgabenordnung, wobei der Dienstgeberbeitrag in den Fällen, in denen der Dienstgeber im Bundesgebiet keine Betriebsstätte (§ 81 des Einkommensteuergesetzes 1988) hat, an das Finanzamt zu leisten ist, in dessen Bereich der Dienstnehmer überwiegend beschäftigt ist.
+(2) Die Bestimmungen über den Steuerabzug vom Arbeitslohn (Lohnsteuer) finden sinngemäß Anwendung.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12095444","since":"1968-01-01"} -->
