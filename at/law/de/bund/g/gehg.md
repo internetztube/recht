@@ -49,7 +49,7 @@ Bezüge
 (3) Außer den Monatsbezügen gebührt dem Beamten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Beamter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienststand jedenfalls der Monat des Ausscheidens aus dem Dienststand.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40010613","since":"1998-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 4","id":"NOR40010615","since":"1999-08-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Kinderzulage
 § 4. (1) Eine Kinderzulage von 200 S monatlich gebührt - soweit in den Abs. 4 und 5 nicht anderes bestimmt ist - für jedes der folgenden Kinder, für das Familienbeihilfe nach dem Familienlastenausgleichsgesetz, BGBl. Nr. 376/1967, bezogen wird:
@@ -68,20 +68,20 @@ Kinderzulage
 (7) Der Beamte ist verpflichtet, alle Tatsachen, die für den Anfall, die Änderung oder die Einstellung der Kinderzulage von Bedeutung sind, binnen einem Monat nach dem Eintritt der Tatsache, wenn er aber nachweist, daß er von dieser Tatsache erst später Kenntnis erlangt hat, binnen einem Monat nach Kenntnis, seiner Dienstbehörde zu melden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12111208","since":"1996-09-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 6","id":"NOR12117378","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Anfall und Einstellung des Monatsbezuges
 § 6. (1) Der Anspruch auf den Monatsbezug beginnt mit dem auf den Tag des Dienstantrittes nächstfolgenden Monatsersten oder, wenn der Dienst an einem Monatsersten angetreten wird, mit diesem Tage. Der Anspruch auf Monatsbezug beginnt auch dann mit einem Monatsersten, wenn der Dienst zwar nicht am Ersten des Monats, wohl aber am ersten Arbeitstag des betreffenden Monats angetreten wird.
 (2) Der Anspruch auf den Monatsbezug endet mit Ablauf des Monates, in dem der Beamte aus dem Dienststand ausscheidet.
 (3) Änderungen des Monatsbezuges werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Maßgebend ist, unbeschadet der Bestimmungen der Abs. 4 und 5, wenn die Änderungen keiner bescheidmäßigen Verfügung bedürfen, der Tag des die Änderung bewirkenden Ereignisses, wenn sie durch Bescheid verfügt werden, der im Bescheid festgesetzte Tag oder, wenn ein solcher nicht festgesetzt ist, der Tag des Eintrittes der Rechtskraft des Bescheides.
-(4) Hat der Beamte die Meldung nach § 4 Abs. 7 rechtzeitig erstattet, so gebührt die Kinderzulage schon ab dem Monat, in dem die Voraussetzungen für den Anspruch eintreten.
-(5) Hat der Beamte die Meldung nach § 4 Abs. 7 nicht rechtzeitig erstattet, so gebührt die Kinderzulage erst von dem der Meldung nächstfolgenden Monatsersten oder, wenn die Meldung an einem Monatsersten erstattet wurde, von diesem Tag an.
+(4) Hat der Beamte die Meldung nach § 4 Abs. 5 rechtzeitig erstattet, so gebührt die Kinderzulage schon ab dem Monat, in dem die Voraussetzungen für den Anspruch eintreten.
+(5) Hat der Beamte die Meldung nach § 4 Abs. 5 nicht rechtzeitig erstattet, so gebührt die Kinderzulage erst von dem der Meldung nächstfolgenden Monatsersten oder, wenn die Meldung an einem Monatsersten erstattet wurde, von diesem Tag an.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12097668","since":"1976-01-01","amended_by":"BGBl. Nr. 396/1975"} -->
+<!-- {"label":"§ 7","id":"NOR12117379","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Auszahlung
-§ 7. (1) Der Monatsbezug ist am Ersten jedes Monates oder, wenn der Monatserste kein Arbeitstag ist, am vorhergehenden Arbeitstag im vorhinein auszuzahlen; eine vorzeitige Auszahlung ist zulässig, wenn sie aus organisatorischen Gründen, die mit der Durchführung der Auszahlung im Zusammenhang stehen, notwendig ist und überdies das Bundesministerium für Finanzen zugestimmt hat.
+§ 7. (1) Der Monatsbezug ist am Ersten jedes Monats oder, wenn der Monatserste kein Arbeitstag ist, am vorhergehenden Arbeitstag im vorhinein auszuzahlen.
 (2) Die für das erste Kalendervierteljahr gebührende Sonderzahlung ist am 1. März, die für das zweite Kalendervierteljahr gebührende Sonderzahlung am 1. Juni, die für das dritte Kalendervierteljahr gebührende Sonderzahlung am 1. September und die für das vierte Kalendervierteljahr gebührende Sonderzahlung am 1. Dezember auszuzahlen. Sind diese Tage keine Arbeitstage, so ist die Sonderzahlung am vorhergehenden Arbeitstag auszuzahlen. Scheidet ein Beamter vor Ablauf eines Kalendervierteljahres aus dem Dienstverhältnis aus, so ist die Sonderzahlung binnen einem Monat nach Beendigung des Dienstverhältnisses auszuzahlen. Wird ein Beamter in den Ruhestand versetzt, so ist eine ihm allenfalls für die Zeit des Dienststandes noch gebührende Sonderzahlung (§ 3 Abs. 3 zweiter Satz) zusammen mit der nächsten ihm als Beamten des Ruhestandes gebührenden Sonderzahlung auszuzahlen.
 (3) Ist der sich nach Durchführung der der auszahlenden Stelle obliegenden Abzüge ergebende Betrag nicht durch 10 g teilbar, so sind Restbeträge bis einschließlich 5 g zu vernachlässigen und Restbeträge von mehr als 5 g als volle 10 g auszuzahlen.
 (4) Der Beamte ist verpflichtet, für die Möglichkeit vorzusorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Die Überweisung hat so zu erfolgen, daß der Monatsbezug und die Sonderzahlungen spätestens an den in den Abs. 1 und 2 angeführten Auszahlungstagen zur Verfügung stehen.
@@ -116,7 +116,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
   - d) § 65c des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40020184","since":"1999-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40020185","since":"1999-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
@@ -349,7 +349,7 @@ festzusetzen.
 (8) Der Bundesminister für Finanzen hat, soweit ihm eine Mitwirkung bei der Zuerkennung oder Bemessung von Nebengebühren zukommt, dafür zu sorgen, daß eine gleichmäßige Behandlung der Bundesbeamten im Bereich sämtlicher Bundesdienststellen gewährleistet ist.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR12113891","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 15a","id":"NOR40010658","since":"1999-08-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 § 15a. (1) Für Zeiträume, in denen
 - 1. die regelmäßige Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 herabgesetzt ist oder
@@ -1004,13 +1004,11 @@ Verwendungsabgeltung
 (9) Die Abs. 1 bis 8 sind nicht auf Stellvertreter anzuwenden, bei denen diese Stellvertretung wegen der damit verbundenen ständigen Aufgaben für die Zuordnung des Arbeitsplatzes zu einer bestimmten Funktionsgruppe maßgebend und deren Funktion daher auf Grund der Bezeichnung als „Stellvertreter-Funktion'' ausgewiesen ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12113876","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 39","id":"NOR12117390","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Gemeinsame Bestimmungen für Funktionszulage, Funktionsabgeltung,
 Verwendungszulage und Verwendungsabgeltung
-§ 39. (1) Die Bemessung
-- 1. der Funktionszulage und der Verwendungszulage nach § 34 und
-- 2. - wenn ein Beamter des Allgemeinen Verwaltungsdienstes vorübergehend auf einem höherwertigen Arbeitsplatz des Exekutivdienstes oder des Militärischen Dienstes verwendet wird - der Funktionsabgeltung und der Verwendungsabgeltung nach § 38 bedarf der Zustimmung des Bundesministers für Finanzen. Im Fall der Z 2 ist eine den Bemessungskriterien der §§ 37 und 38 entsprechende Abgeltungshöhe vorzusehen.
+§ 39. (1) Wird ein Beamter des Allgemeinen Verwaltungsdienstes vorübergehend auf einem höherwertigen Arbeitsplatz des Exekutivdienstes oder des Militärischen Dienstes verwendet, sind eine allfällige Funktionsabgeltung und eine allfällige Verwendungsabgeltung in einer den Bemessungskriterien der §§ 37 und 38 entsprechenden Höhe zu ermitteln.
 (2) In der Ausbildungsphase am Beginn des Dienstverhältnisses nach § 138 BDG 1979 gebührt nur dann eine Funktionszulage oder eine Funktionsabgeltung oder eine Verwendungszulage nach § 34 oder eine Verwendungsabgeltung nach § 38, wenn der Beamte im Wege eines Ausschreibungsverfahrens mit einer Leitungsfunktion betraut ist.
 (3) Für denselben Zeitraum kann dem Beamten nur eine einzige nach den §§ 37 und 38 anspruchsbegründende Verwendung nach diesen Bestimmungen abgegolten werden. Übt er zur selben Zeit mehrere solche Verwendungen aus, ist jene abzugelten, für die diese Bestimmungen den insgesamt höchsten Abgeltungsanspruch vorsehen.
 (4) Für eine Verwendung auf einem bestimmten Arbeitsplatz kann für denselben Zeitraum nicht mehr als einem Beamten eine Funktionsabgeltung oder Verwendungsabgeltung gebühren. Wird die Vertretung gleichzeitig von mehreren Bediensteten wahrgenommen, gebührt die Funktionsabgeltung oder Verwendungsabgeltung ausschließlich dem Beamten, der diese Vertretung nach Art und Umfang der Tätigkeit überwiegend wahrnimmt.
@@ -2372,14 +2370,11 @@ Verwendungsabgeltung
 (9) Die Abs. 1 bis 8 sind nicht auf Stellvertreter anzuwenden, bei denen diese Stellvertretung wegen der damit verbundenen ständigen Aufgaben für die Zuordnung des Arbeitsplatzes zu einer bestimmten Funktionsgruppe maßgebend und deren Funktion daher auf Grund der Bezeichnung als „Stellvertreter-Funktion'' ausgewiesen ist.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12113877","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 80","id":"NOR12117415","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Gemeinsame Bestimmungen für Funktionszulage, Funktionsabgeltung,
 Verwendungszulage und Verwendungsabgeltung
-§ 80. (1) Die Bemessung
-- 1. der Funktionszulage und der Verwendungszulage nach § 75 und
-- 2. - wenn ein Beamter des Exekutivdienstes vorübergehend auf einem höherwertigen Arbeitsplatz des Allgemeinen Verwaltungsdienstes oder des Militärischen Dienstes verwendet wird - der Funktionabgeltung und der Verwendungsabgeltung nach § 79
-bedarf der Zustimmung des Bundesministers für Finanzen. Im Fall der Z 2 ist eine den Bemessungskriterien der §§ 78 und 79 entsprechende Abgeltungshöhe vorzusehen.
+§ 80. (1) Wird ein Beamter des Exekutivdienstes vorübergehend auf einem höherwertigen Arbeitsplatz des Allgemeinen Verwaltungsdienstes oder des Militärischen Dienstes verwendet, sind eine allfällige Funktionsabgeltung und eine allfällige Verwendungsabgeltung in einer den Bemessungskriterien der §§ 78 und 79 entsprechenden Höhe zu ermitteln.
 (2) Für denselben Zeitraum kann dem Beamten des Exekutivdienstes nur eine einzige nach den §§ 78 und 79 anspruchbegründende Verwendung nach diesen Bestimmungen abgegolten werden. Übt er zur selben Zeit mehrere solche Verwendungen aus, ist jene abzugelten, für die diese Bestimmungen den insgesamt höchsten Abgeltungsanspruch vorsehen.
 (3) Für eine Verwendung auf einem bestimmten Arbeitsplatz kann für denselben Zeitraum nicht mehr als einem Beamten eine Funktionsabgeltung oder Verwendungsabgeltung gebühren.
 (4) Maßgebend für den Anspruch auf die Funktionsabgeltung und auf die Verwendungsabgeltung ist, daß der betreffende Arbeitsplatz dem Exekutivdienst zugeordnet ist. Der Anspruch besteht unabhängig davon, ob auch der Vertretene dem Exekutivdienst angehört.
@@ -2456,14 +2451,14 @@ Exekutivdienstes im Nachtdienst
 - 2. der Beamte für diesen Nachtdienst anstelle des Zeitguthabens eine Abgeltung beantragt.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12116904","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 83","id":"NOR12117418","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Vergütung für Beamte des Exekutivdienstes
 § 83. (1) Dem Beamten des Exekutivdienstes gebührt für wachespezifische Belastungen eine monatliche Vergütung. Diese Vergütung beträgt 1 115 S.
-(2) Die Vergütung nach Abs. 1 gebührt dem Beamten des Exekutivdienstes im halben Ausmaß, wenn
-- 1. seine regelmäßige Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 herabgesetzt ist oder
-- 2. er eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt.
-Diese Verminderung wird für den Zeitraum wirksam, für den die Maßnahme nach den Z 1 und 2 gilt.
+(2) Die Vergütung nach Abs. 1 gebührt dem Beamten des Exekutivdienstes
+- 1. bei Herabsetzung der regelmäßigen Wochendienstzeit nach den §§ 50a oder 50b BDG 1979 oder
+- 2. bei Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG
+in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verminderung wird für den Zeitraum wirksam, für den die Maßnahme nach den Z 1 und 2 gilt.
 (3) Auf die Vergütung nach Abs. 1 sind anzuwenden:
 - 1. § 15 Abs. 1 letzter Satz,
 - 2. § 15 Abs. 4 und 5,
@@ -2847,14 +2842,11 @@ die Funktionszulage für den vorübergehend zu besorgenden Arbeitsplatz betragli
 (9) Die Abs. 1 bis 8 sind nicht auf Stellvertreter anzuwenden, bei denen diese Stellvertretung wegen der damit verbundenen ständigen Aufgaben für die Zuordnung des Arbeitsplatzes zu einer bestimmten Funktionsgruppe maßgebend und deren Funktion daher auf Grund der Bezeichnung als „Stellvertreter-Funktion” ausgewiesen ist.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12113879","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 97","id":"NOR12117419","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Gemeinsame Bestimmungen für Funktionszulage, Funktionsabgeltung,
 Verwendungszulage und Verwendungsabgeltung
-§ 97. (1) Die Bemessung
-- 1. der Funktionszulage und der Verwendungszulage nach § 92 und
-- 2. - wenn eine Militärperson vorübergehend auf einem höherwertigen Arbeitsplatz des Allgemeinen Verwaltungsdienstes oder des Exekutivdienstes verwendet wird - der Funktionabgeltung und der Verwendungsabgeltung nach § 96
-bedarf der Zustimmung des Bundesministers für Finanzen. Im Fall der Z 2 ist eine den Bemessungskriterien der §§ 95 und 96 entsprechende Abgeltungshöhe vorzusehen.
+§ 97. (1) Wird eine Militärperson vorübergehend auf einem höherwertigen Arbeitsplatz des Allgemeinen Verwaltungsdienstes oder des Exekutivdienstes verwendet, sind eine allfällige Funktionsabgeltung und eine allfällige Verwendungsabgeltung in einer den Bemessungskriterien der §§ 95 und 96 entsprechenden Höhe zu ermitteln.
 (2) In der Ausbildungsphase am Beginn des Dienstverhältnisses nach § 148 BDG 1979 gebührt nur dann eine Funktionszulage oder eine Funktionsabgeltung oder eine Verwendungszulage nach § 92 oder eine Verwendungsabgeltung nach § 96, wenn die Militärperson im Wege eines Ausschreibungsverfahrens mit einer Leitungsfunktion betraut ist.
 (3) Für denselben Zeitraum kann der Militärperson nur eine einzige nach den §§ 95 und 96 anspruchsbegründende Verwendung nach diesen Bestimmungen abgegolten werden. Übt sie zur selben Zeit mehrere solche Verwendungen aus, ist jene abzugelten, für die diese Bestimmungen den insgesamt höchsten Abgeltungsanspruch vorsehen.
 (4) Für eine Verwendung auf einem bestimmten Arbeitsplatz kann für denselben Zeitraum nicht mehr als einer Militärperson eine Funktionsabgeltung oder Verwendungsabgeltung gebühren.
@@ -3190,16 +3182,16 @@ Vergütung für Beamte des Krankenpflegedienstes
 in dem Ausmaß, das der Arbeitszeit entspricht. Diese Verringerung der Vergütung wird abweichend vom Abs. 4a für den Zeitraum wirksam, für den die Maßnahme nach Z 1, 2 oder 3 gilt.
 
 ## § 112a
-<!-- {"label":"§ 112a","id":"NOR12111223","since":"1996-09-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 112a","id":"NOR12117421","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-ABSCHNITT XI
-ÜBERGANGSBESTIMMUNGEN
-UNTERABSCHNITT A
-Allgemeine Übergangsbestimmungen
-Haushaltszulage und Kinderzulage
+**ABSCHNITT XI**
+**ÜBERGANGSBESTIMMUNGEN**
+**UNTERABSCHNITT A**
+**Allgemeine Übergangsbestimmungen**
+**Haushaltszulage und Kinderzulage**
 § 112a. (1) Ansprüche auf den Grundbetrag der Haushaltszulage enden spätestens mit Ablauf des 30. April 1995.
 (2) Wenn die Voraussetzungen nach wie vor gegeben sind, gelten Ansprüche auf einen Steigerungsbetrag der Haushaltszulage ab 1. Mai 1995 als Ansprüche auf Kinderzulage.
-(3) Dem Beamten gebührt auf Antrag längstens bis zum Ablauf des 31. August 1998 eine Kinderzulage abweichend vom § 4 Abs. 1 für ein Kind, solange dessen Einkünfte oder die Einkünfte des Ehegatten des Kindes den Betrag von 5 098 S nicht übersteigen, auch dann, wenn für dieses nur deswegen keine Familienbeihilfe bezogen wird, weil dessen Einkünfte im Sinne des § 5 Abs. 2 bis 5 in der bis zum Ablauf des 31. August 1996 geltenden Fassung die Einkommensgrenze nach § 4 Abs. 2 übersteigen.
+(3) Das Außerkrafttreten des § 4 Abs. 3 in der bis zum Ablauf des 31. Juli 1999 geltenden Fassung bewirkt kein vorzeitiges Enden des Anspruches auf eine nach dieser Bestimmung oder einer gleichartigen früheren Bestimmung gewährten Kinderzulage.
 
 ## § 112b
 <!-- {"label":"§ 112b","id":"NOR12110484","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -3745,7 +3737,7 @@ der Verwendungsgruppe A die Dienstklassen IV bis VI.
 (8) Die §§ 8 und 10 sind auf die in den Abs. 2, 4, 5 und 7 angeführten Zeiten anzuwenden.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR12113897","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 128","id":"NOR12117435","since":"1999-08-01"} -->
 
 Überstellung
 § 128. (1) Wird ein Beamter der Dienstklasse V oder einer höheren Dienstklasse in eine gleichwertige oder höhere Verwendungsgruppe überstellt und hat er in der bisherigen Verwendungsgruppe bereits eine in seiner Dienstklasse auch für die neue Verwendungsgruppe vorgesehene Gehaltsstufe erreicht, so ändern sich abweichend vom § 12a Abs. 3 und 4 die Gehaltsstufe und der nächste Vorrückungstermin nicht.
@@ -4266,33 +4258,14 @@ Besondere Dienstzulage
 § 141. Den Wachebeamten gebührt eine ruhegenußfähige besondere Dienstzulage. Sie beträgt in der Verwendungsgruppe W 3 1 087 S, in der Verwendungsgruppe W 2 1 145 S und in der Verwendungsgruppe W 1 1 359 S.
 
 ## § 142
-<!-- {"label":"§ 142","id":"NOR12116929","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 142","id":"NOR12117436","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Dienstzulage
-§ 142. (1) Dem exekutivdiensttauglichen Wachebeamten der Verwendungsgruppe W 2, der eine in der Anlage 1 Z 56.3 zum BDG 1979 angeführte Grundausbildung erfolgreich absolviert hat und ständig mit der Wahrnehmung der Aufgaben einer im Abs. 2 angeführten Richtverwendung oder einer gemäß Abs. 3 gleichzuhaltenden Verwendung betraut ist, ist für die Dauer der Betrauung mit dieser Verwendung eine ruhegenußfähige Dienstzulage von 644 S zuzuerkennen. Diese Dienstzulage ist auch dem exekutivdiensttauglichen Wachebeamten der Verwendungsgruppe W 1 zuzuerkennen. Die Zuerkennung bedarf der Zustimmung des Bundesministers für Finanzen.
-(2) Richtverwendungen im Sinne des Abs. 1 sind:
-- 1. im Gendarmeriedienst
-Kommandant eines Gendarmeriepostens,
-Sachbearbeiter, wenn er auch unmittelbarer Vertreter des Kommandanten eines Gendarmeriepostens mit einem Personalstand von mindestens vier Beamten ist, Sachbearbeiter, wenn er auch zweiter Vertreter des Kommandanten eines Gendarmeriepostens mit einem Personalstand von mindestens 16 Beamten ist, Sachbearbeiter, wenn er auch dritter Vertreter des Kommandanten eines Gendarmeriepostens mit einem Personalstand von mindestens 22 Beamten ist,
-Sachbearbeiter bei einer Kriminal- oder Verkehrsabteilung,
-- 2. im Sicherheitswachdienst
-Wachkommandant in einem durchlaufend besetzten Wachzimmer mit einem Personalstand von mindestens 18 Beamten, Kommandant einer Verkehrsabteilung,
-Fahrdienstleiter bei der Bundespolizeidirektion Wien in der Marokkaner Kaserne,
-Stellvertreter des Dienstführenden der Polizeidiensthundegruppe Linz,
-Vertreter des Leiters der Fernmeldewerkstätte bei der Bundespolizeidirektion Graz,
-- 3. im Kriminaldienst Leiter einer kriminalpolizeilichen Einheit, Sachbearbeiter im staatspolizeilichen Büro oder in einem Bezirkspolizeikommissariat der Bundespolizeidirektion Wien, Gruppenführer-Stellvertreter im Büro für Erkennung, Kriminaltechnik, Fahndung,
-- 4. im Justizwachdienst
-Justizwachkommandant,
-Stellvertreter des Justizwachkommandanten bei der Außenstelle Asten oder Lankowitz, zweiter Stellvertreter des Justizwachkommandanten beim landesgerichtlichen Gefangenenhaus Innsbruck,
-zweiter Stellvertreter des Justizwachkommandanten und Lehrer an der Justizwachschule, Abteilungskommandant der Abteilung Strafvollzug im landesgerichtlichen Gefangenenhaus Korneuburg oder Steyr,
-Sachbearbeiter im Strafvollzug beim landesgerichtlichen Gefangenenhaus Salzburg oder Klagenfurt,
-Sachbearbeiter für Bauaufsicht beim landesgerichtlichen Gefangenenhaus Graz oder bei der Justizanstalt Sonnberg, Leiter des Bäckereibetriebes oder der Schuhmacherwerkstätte bei der Strafvollzugsanstalt Stein,
-Leiter des Buchbindereibetriebes beim landesgerichtlichen Gefangenenhaus 1 Wien,
-- 5. im Zollwachdienst
-Leiter einer Zollwachabteilung,
-Stellvertreter des Leiters einer Zollwachabteilung mit einem Personalstand von mindestens sieben Beamten,
-zweiter Stellvertreter des Leiters einer Zollwachabteilung mit einem Personalstand von mindestens 16 Beamten, Führer einer Abfertigungsgruppe bei einem Zollamt, Ausbildner in der Diensthundeabteilung Graßnitzberg, Rechnungsleger in selbständigen Zollkassen, Erhebungsbeamter im Zollfahndungsdienst bei einem Hauptzollamt.
-(3) Den im Abs. 2 angeführten Richtverwendungen sind jene Verwendungen der Verwendungsgruppe W 2 gleichzuhalten, denen zumindest gleiche dienstliche Bedeutung zukommt und bei denen die mit der Ausübung verbundene Verantwortung zumindest jenes Maß an Verantwortung erreicht, das für die Ausübung einer im Abs. 2 angeführten Richtverwendung erforderlich ist.
+§ 142. (1) Eine ruhegenußfähige Dienstzulage von 644 S gebührt
+- 1. dem exekutivdiensttauglichen Wachebeamten der Verwendungsgruppe W 2, der eine in der Anlage 1 Z 56.3 zum BDG 1979 angeführte Grundausbildung erfolgreich absolviert hat und dauernd mit der Wahrnehmung der Aufgaben eines Arbeitsplatzes der Funktionsgruppe 2 der Verwendungsgruppe E 2a oder eines höher bewerteten Arbeitsplatzes betraut ist, für die Dauer einer solchen Verwendung und
+- 2. dem exekutivdiensttauglichen Wachebeamten der Verwendungsgruppe W 1.
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 127/1999)
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 127/1999)
 (4) Die im Abs. 1 angeführte Dienstzulage ist auch dann der Bemessung des Ruhegenusses zugrunde zu legen, wenn sie der Beamte bis zum Beginn einer Dienstunfähigkeit bezogen hat, die für seine Versetzung in den Ruhestand maßgebend war.
 
 ## § 143
@@ -5271,7 +5244,7 @@ Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist dessen
 (Anm.: Abs. 10 und 11 Vollziehungsklausel)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12108281","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"Anl. 1","id":"NOR40011094","since":"1999-08-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Anlage
 -------------------
