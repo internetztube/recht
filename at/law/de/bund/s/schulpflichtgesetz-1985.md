@@ -287,14 +287,6 @@ Strafbestimmungen
 
 § 27. (Entfällt; Art. III der Kundmachung)
 
-## § 28
-<!-- {"label":"§ 28","id":"NOR12121430","since":"1985-02-22"} -->
-
-Übergangsbestimmungen
-§ 28. (1) Bis zu einer anderweitigen Regelung durch Bundesgesetz besteht im Land Vorarlberg für Mädchen, die ihre allgemeine Schulpflicht erfüllt haben, die Pflicht zum Besuch der hauswirtschaftlichen Berufsschule, wenn sie keine mittlere oder höhere Schule (einschließlich der land- und forstwirtschaftlichen Fachschulen und der höheren land- und forstwirtschaftlichen Lehranstalten) besuchen und nicht zum Besuch einer anderen Berufsschule verpflichtet sind.
-(2) Die hauswirtschaftliche Berufsschulpflicht beginnt mit dem der Beendigung der allgemeinen Schulpflicht folgenden Schuljahrsanfang und dauert zwei Schuljahre, längstens jedoch bis zur Erreichung des 18. Lebensjahres oder der früheren Verehelichung.
-(3) Die §§ 22 bis 24 sind sinngemäß anzuwenden.
-
 ## § 28a
 <!-- {"label":"§ 28a","id":"NOR12124403","since":"1993-08-01"} -->
 
