@@ -419,7 +419,16 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (2) Der Erlassung einer Verordnung auf Grund des zweiten Abschnittes dieses Gesetzes hat die Anhörung der Körperschaften voranzugehen, denen gesetzlich die Vertretung der in Betracht kommenden Interessen obliegt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12041139","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 44","id":"NOR12041224","since":"1999-08-20","amended_by":"BGBl. I Nr. 185/1999"} -->
 
 **Inkrafttreten**
-§ 44. § 8 tritt rückwirkend mit 1. Jänner 1996 in Kraft.
+§ 44. (1) Die §§ 2 Abs. 1 bis 6, 28a, 29 Abs. 2 und 43 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. April 2000 in Kraft.
+(2) § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 tritt mit 1. Jänner 2001 in Kraft.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12161818","since":"1999-08-20"} -->
+
+**Artikel IV**
+**Umsetzung**
+**(Anm.: aus BGBl. I Nr. 185/1999, zu BGBl. Nr. 448/1984)**
+Mit diesem Bundesgesetz werden die Richtlinie 97/7/EG über den Verbraucherschutz bei Vertragsabschlüssen im Fernabsatz, ABl. Nr. L 144 vom 4. Juni 1997, S 19, die Richtlinie 97/55/EG zur Änderung der Richtlinie 84/450/EWG über irreführende Werbung zwecks Einbeziehung der vergleichenden Werbung, ABl. Nr. L 290 vom 23. Oktober 1997, S 18, die Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 166 vom 11. Juni 1998, S 51, und die Richtlinie 99/34/EG zur Änderung der Richtlinie 85/374/EWG des Rates zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Haftung für fehlerhafte Produkte umgesetzt.
