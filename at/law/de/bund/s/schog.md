@@ -134,6 +134,18 @@ Die allgemeinbildenden höheren Schulen haben die Aufgabe, den Schülern eine um
 (2) Für jede allgemeinbildende höhere Schule sind ein Leiter und die erforderlichen weiteren Lehrer zu bestellen.
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
+## § 47
+<!-- {"label":"§ 47","id":"NOR12118456","since":"1987-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
+
+§ 47. Lehrplan der Berufsschulen.
+(1) Im Lehrplan (§ 6) der Berufsschulen sind als Pflichtgegenstände vorzusehen:
+- 1. Religion (nach Maßgabe der Bestimmungen des Religionsunterrichtsgesetzes);
+- 2. Unterrichtsgegenstände der Allgemeinbildung;
+- 3. betriebswirtschaftliche und die für den betreffenden Lehrberuf erforderlichen theoretischen und praktischen Unterrichtsgegenstände.
+(2) An jenen Berufsschulen, an denen Religion nach den Bestimmungen des Religionsunterrichtsgesetzes nicht als Pflichtgegenstand gelehrt wird, ist Religion als Freigegenstand vorzusehen.
+(3) In einem, zwei oder drei Pflichtgegenständen im Bereich des betriebswirtschaftlichen und fachtheoretischen Unterrichtes sind zwei Leistungsgruppen vorzusehen. Hievon hat eine Leistungsgruppe die zur Erfüllung der Aufgabe der Berufsschule notwendigen Erfordernisse und die andere ein erweitertes oder vertieftes Bildungsangebot zu vermitteln.
+(4) Ferner sind im Lehrplan Leibesübungen als unverbindliche Übung und eine lebende Fremdsprache als Freigegenstand vorzusehen.
+
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12118457","since":"1982-07-23","amended_by":"BGBl. Nr. 365/1982"} -->
 
