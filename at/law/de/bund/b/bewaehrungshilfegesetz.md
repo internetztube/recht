@@ -306,22 +306,35 @@ Die Berichte sind schriftlich zu erstatten, sofern das Gericht nicht anderes bes
 (7) Die Tätigkeit der Vertrauenspersonen ist eine ehrenamtliche.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12028156","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+<!-- {"label":"§ 29","id":"NOR12040837","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
 
 **SECHSTER ABSCHNITT**
-**Mitwirkung an außergerichtlichen Tatausgleichen und gemeinnützigen Leistungen**
-§ 29. (1) An Bemühungen um außergerichtliche Tatausgleiche (§ 7 des Jugendgerichtsgesetzes 1988) wirken auf Ersuchen der Staatsanwaltschaften und Gerichte Beamte und Vertragsbedienstete des Planstellenbereiches Bewährungshilfe des Bundesministeriums für Justiz mit, die für diese Tätigkeit besonders geeignet sind. Sie berichten der Staatsanwaltschaft oder dem Gericht im Einzelfall über das Ergebnis ihrer Mitwirkung an solchen Bemühungen.
-(2) Die §§ 7, 7a und 11 gelten für die Mitwirkung an außergerichtlichen Tatausgleichen dem Sinne nach.
+**Mitwirkung am außergerichtlichen Tatausgleich sowie Vermittlung bei gemeinnützigen Leistungen sowie Schulungen und Kursen**
+**Allgemeine Bestimmungen**
+§ 29. (1) Am außergerichtlichen Tatausgleich (§ 90g der Strafprozeßordnung 1975) sowie an der Vermittlung und Durchführung von gemeinnützigen Leistungen, Schulungen und Kursen (§ 51 des Strafgesetzbuches) wirken auch Beamte und Vertragsbedienstete des Planstellenbereichs Bewährungshilfe des Bundesministeriums für Justiz mit.
+(2) Soweit die Besorgung der im Abs. 1 erwähnten Aufgaben nicht einer privaten Vereinigung übertragen wird, ist am Sitz eines in Strafsachen tätigen Gerichtshofes erster Instanz für den Sprengel des Gerichtshofes eine Dienststelle für den außergerichtlichen Tatausgleich zu errichten und zu erhalten. Soweit dies wirtschaftlich geboten und mit der Wahrnehmung der Aufgaben nach Abs. 1 vereinbar erscheint, können Dienststellen geschaffen werden, die mehrere Sprengel von Gerichtshöfen erster Instanz umfassen.
+(3) Soweit sich aus den Bestimmungen dieses Abschnitts nichts anderes ergibt, gelten die Vorschriften des ersten und dritten Abschnitts dieses Bundesgesetzes sowie § 21 sinngemäß.
+(4) Auf Ersuchen der Staatsanwaltschaft oder des Gerichts hat sich der Leiter der zuständigen Dienst- oder Geschäftsstelle für den außergerichtlichen Tatausgleich dazu zu äußern, welche Vorgangsweise nach dem IXa. Hauptstück der Strafprozeßordnung 1975 zweckmäßig wäre (§ 90k Abs. 1 der Strafprozeßordnung 1975).
+(5) Ersucht die Staatsanwaltschaft oder das Gericht um die Mitwirkung eines Konfliktreglers (§ 90g Abs. 3 der Strafprozeßordnung 1975), so hat der Leiter der zuständigen Dienst- oder Geschäftsstelle für den außergerichtlichen Tatausgleich, ersucht die Staatsanwaltschaft oder das Gericht um die Mitwirkung eines Vermittlers (§§ 90d Abs. 4 und 90f Abs. 3 der Strafprozeßordnung 1975), so hat der Leiter der zuständigen Dienst- oder Geschäftsstelle für Bewährungshilfe einen solchen zu bestellen.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"NOR12028157","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+<!-- {"label":"§ 29a","id":"NOR12040838","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
 
-§ 29a. An der Vermittlung von gemeinnützigen Leistungen und anderen Auflagen (§§ 19, 20 des Jugendgerichtsgesetzes 1988) wirken auf Ersuchen der Gerichte Bewährungshelfer mit.
+**Konfliktregler**
+§ 29a. (1) Am außergerichtlichen Tatausgleich wirken auf Ersuchen der Staatsanwaltschaften und Gerichte in der Sozialarbeit erfahrene Personen, die für diese Tätigkeit besonders geeignet sind, als Konfliktregler mit.
+(2) Der Konfliktregler hat alle Beteiligten dabei zu unterstützen, einen Interessenausgleich herbeizuführen. Er nimmt mit dem Verdächtigen und dem Verletzten Verbindung auf und unterrichtet sie über das Wesen des außergerichtlichen Tatausgleichs, dessen wesentlichen Inhalt und Ablauf und die mit ihm verbundenen Auswirkungen. Der Konfliktregler erkundet die Bereitschaft des Verdächtigen, für die Tat einzustehen, sich mit deren Ursachen auseinanderzusetzen sowie allfällige Folgen der Tat auszugleichen, und belehrt ihn im Sinne des § 90j der Strafprozeßordnung 1975. Er wahrt die berechtigten Interessen des Verletzten (§ 90g Abs. 2 der Strafprozeßordnung 1975), klärt mit ihm mögliche Forderungen und Erwartungen ab und unterrichtet ihn im Sinne des § 90i der Strafprozeßordnung 1975.
+(3) Der Konfliktregler hat der Staatsanwaltschaft oder dem Gericht zu berichten (§ 90g Abs. 4 der Strafprozeßordnung 1975). Im Fall eines fehlgeschlagenen Ausgleichsversuchs kann sich der Bericht, soweit weitergehende Informationen eine positive Entwicklung eines Beteiligten gefährden würden, auf die Mitteilung beschränken, in welchem Umfang Gespräche stattgefunden haben.
+(4) Der Konfliktregler ist in Ausübung seiner Tätigkeit befugt, mit Zustimmung des Verdächtigen oder des Verletzten in gerichtliche und verwaltungsbehördliche Akten sowie in solche von Körperschaften des öffentlichen Rechts über Verfahren, welche diese Personen betreffen, Einsicht zu nehmen; auf sein Ersuchen sind ihm auch Ablichtungen daraus unentgeltlich zur Verfügung zu stellen.
+(5) Der Konfliktregler ist im Umfang seiner Tätigkeit jedermann gegenüber zur Verschwiegenheit verpflichtet, soweit die Geheimhaltung im Interesse eines Beteiligten erforderlich ist. Dies gilt insoweit nicht, als er als Zeuge in einem gerichtlichen Verfahren über den Inhalt einer getroffenen Ausgleichsvereinbarung vernommen wird.
 
 ## § 29b
-<!-- {"label":"§ 29b","id":"NOR12028158","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+<!-- {"label":"§ 29b","id":"NOR12040839","since":"2000-01-01","amended_by":"BGBl. I Nr. 55/1999"} -->
 
-§ 29b. Die §§ 19, 20 Abs. 1 und 5, 21 sowie der dritte Abschnitt dieses Bundesgesetzes gelten bei der Mitwirkung an Bemühungen um außergerichtliche Tatausgleiche und an der Vermittlung von gemeinnützigen Leistungen und anderen Auflagen dem Sinne nach.
+**Vermittlung von gemeinnützigen Leistungen sowie Schulungen und Kursen**
+§ 29b. (1) An der Vermittlung von gemeinnützigen Leistungen (§§ 90d und 90e der Strafprozeßordnung 1975) sowie Schulungen und Kursen (§ 51 des Strafgesetzbuches) sowie zur Beratung des Verdächtigen während deren Durchführung wirken auf Ersuchen der Staatsanwaltschaften und Gerichte in der Sozialarbeit erfahrene Personen als Vermittler mit.
+(2) Der Vermittler unterrichtet den Verdächtigen über das Wesen des Rücktritts von der Verfolgung nach den §§ 90d und 90f der Strafprozeßordnung 1975 sowie über den Inhalt der vorgeschlagenen gemeinnützigen Leistungen, der Schulung oder des Kurses und berät ihn erforderlichenfalls während der Durchführung. Er nimmt Kontakt mit der Einrichtung (§ 90e Abs. 2 der Strafprozeßordnung 1975) auf, holt ihre Zustimmung zur Erbringung der gemeinnützigen Leistungen ein und verständigt sie von deren Art und vom Ausmaß der zu erbringenden Leistungen. Er leitet den Verdächtigen bei seinen Bemühungen, zum Ausgleich der Folgen der Tat beizutragen, an und unterstützt ihn dabei.
+(3) Nach Beendigung seiner Tätigkeit hat der Vermittler der Staatsanwaltschaft oder dem Gericht zu berichten.
+(4) Für die Tätigkeit des Vermittlers gilt § 29a Abs. 4 und 5 sinngemäß.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12028159","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
