@@ -203,6 +203,32 @@ Die Akademie für Sozialarbeit hat die Aufgabe, aufbauend auf dem Bildungsgut ei
 § 85. Bundesakademien für Sozialarbeit
 Die öffentlichen Akademien für Sozialarbeit sind als „Bundesakademien für Sozialarbeit“ zu bezeichnen.
 
+## § 94
+<!-- {"label":"§ 94","id":"NOR12118505","since":"1985-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
+
+**TEIL C.**
+**Anstalten der Lehrerbildung und der Erzieherbildung.**
+**Abschnitt I.**
+**Bildungsanstalten für Kindergartenpädagogik**
+**Aufgabe der Bildungsanstalten für Kindergartenpädagogik**
+§ 94. (1) Die Bildungsanstalten für Kindergartenpädagogik haben die Aufgabe, den Schülern jene Berufsgesinnung sowie jenes Berufswissen und Berufskönnen zu vermitteln, die für die Erfüllung der Erziehungs- und Bildungsaufgaben in den Kindergärten erforderlich sind, und sie zugleich zur Hochschulreife zu führen.
+(2) An den Bildungsanstalten für Kindergartenpädagogik können Schüler auch zu Erziehern an Horten ausgebildet werden.
+
+## § 99
+<!-- {"label":"§ 99","id":"NOR12118510","since":"1985-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
+
+**Lehrer**
+§ 99. (1) Der Unterricht in den Klassen der Bildungsanstalten für Kindergartenpädagogik ist durch Fachlehrer zu erteilen.
+(2) Für jede Bildungsanstalt für Kindergartenpädagogik sind ein Leiter, ein Abteilungsvorstand für den Übungskindergarten und den Übungshort und die erforderlichen weiteren Lehrer, für einen eingegliederten Übungskindergarten die erforderlichen Übungskindergärtner und für einen allenfalls eingegliederten Übungshort die erforderlichen Übungshorterzieher zu bestellen.
+(3) Die Bestimmungen der §§ 42 Abs. 3 und 123 Abs. 2 finden Anwendung.
+
+## § 101
+<!-- {"label":"§ 101","id":"NOR12118512","since":"1985-09-01"} -->
+
+**§ 101. Bundes-Bildungsanstalten für Kindergartenpädagogik.**
+(1) Die öffentlichen Bildungsanstalten für Kindergartenpädagogik sind als „Bundes-Bildungsanstalten für Kindergartenpädagogik“ zu bezeichnen.
+(2) Die Festlegung eines Kindergartens oder Hortes als Besuchskindergarten bzw. Besuchshort für eine Bundes-Bildungsanstalt für Kindergartenpädagogik hat durch Vereinbarung des Bundes mit dem Erhalter des als Besuchskindergarten bzw. Besuchshort vorgesehenen Kindergartens bzw. Hortes zu erfolgen, sofern dieser Kindergarten bzw. Hort nicht vom Bund erhalten wird.
+
 ## § 115
 <!-- {"label":"§ 115","id":"NOR12118526","since":"1976-09-01","amended_by":"BGBl. Nr. 323/1975"} -->
 
@@ -229,6 +255,15 @@ Die Pädagogischen Akademien haben die Aufgabe, aufbauend auf dem Bildungsgut ei
 
 § 121. Aufnahmsvoraussetzungen
 Voraussetzung für die Aufnahme in eine Pädagogische Akademie ist die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule. Ferner ist die körperliche Eignung für die Ausbildung an der Pädagogischen Akademie nachzuweisen.
+
+## § 123
+<!-- {"label":"§ 123","id":"NOR12118534","since":"1985-09-01","amended_by":"BGBl. Nr. 365/1982"} -->
+
+§ 123. Lehrer
+(1) Für jede Pädagogische Akademie sind ein Direktor, ein Abteilungsvorstand für die Übungsschule sowie die erforderlichen weiteren Lehrer zu bestellen. Sofern an einer Pädagogischen Akademie neben dem Studiengang für das Lehramt an Volksschulen ein Studiengang für das Lehramt an Hauptschulen und Polytechnischen Lehrgängen geführt wird, ist für den zuletzt genannten Studiengang ein Abteilungsvorstand zu bestellen; dieser Abteilungsvorstand kann auch mit der Betreuung eines Studienganges für das Lehramt an Sonderschulen an der betreffenden Pädagogischen Akademie betraut werden. Sofern sich die Übungsschule in eine Übungsvolksschule und eine Übungshauptschule mit jeweils mindestens paralleler Führung jeder Schulstufe gliedert, ist für die Übungsvolksschule und für die Übungshauptschule je ein Abteilungsvorstand zu bestellen; im Falle der Führung einer Übungssonderschule ist auch für diese ein eigener Abteilungsvorstand zu bestellen, sofern sie mit mindestens 8 Klassen geführt wird.
+(2) Bei Bedarf können Unterrichtsveranstaltungen auf bestimmte oder unbestimmte Zeit Lehrbeauftragten übertragen werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer für die betreffende Schule bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet.
+(3) Der Unterricht in den Klassen der Übungsvolksschule und der Übungssonderschule mit der Volksschule vergleichbarer Organisationsform ist, von einzelnen Gegenständen abgesehen, durch Klassenlehrer zu erteilen. Der Unterricht in den Klassen der Übungshauptschule und der Übungssonderschule mit der Hauptschule vergleichbarer Organisationsform ist durch Fachlehrer zu erteilen.
+(4) Die Bestimmung des § 42 Abs. 3 findet Anwendung.
 
 ## § 126a
 <!-- {"label":"§ 126a","id":"NOR12118538","since":"1983-09-01"} -->
