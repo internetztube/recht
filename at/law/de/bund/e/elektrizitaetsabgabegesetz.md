@@ -59,13 +59,13 @@ language_status: "official"
 (5) Die Erhebung der Abgabe obliegt dem für die Erhebung der Umsatzsteuer des Abgabenschuldners sowie des Netzbetreibers zuständigen Finanzamt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12057923","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 6","id":"NOR40043791","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Aufzeichnungspflichten und Rechnungslegungspflichten**
 § 6. (1) Der Abgabenschuldner gemäß § 3 Abs. 1 sowie der Netzbetreiber gemäß § 3 Abs. 2 sind verpflichtet, Aufzeichnungen zu führen, aus denen sich die gelieferte oder verbrauchte bzw. weitergeleitete Menge elektrischer Energie ergibt.
 (2) Der Abgabenschuldner sowie der Netzbetreiber sind verpflichtet, im Falle der Lieferung bzw. Weiterleitung elektrischer Energie dem Empfänger spätestens in der Jahresabrechung die Elektrizitätsabgabe offen auszuweisen.
 (3) Der Empfänger der Lieferung der elektrischen Energie hat dem Abgabenschuldner sowie dem Netzbetreiber die weiterverrechnete Elektrizitätsabgabe zu ersetzen. Zahlt der Empfänger der elektrischen Energie an den Netzbetreiber das Netznutzungsentgelt und die Elektrizitätsabgabe, so gelten die Zahlungen als im entsprechenden Verhältnis geleistet. Für nicht vollständig gezahlte Elektrizitätsabgabe besteht keine Haftung des Netzbetreibers, wenn dieser die ihm zumutbaren Schritte zur Geltendmachung seines Anspruches unternommen hat.
-(4) Völkerrechtlich privilegierte Personen und Einrichtungen sind von der Elektrizitätsabgabe befreit.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40043793","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
