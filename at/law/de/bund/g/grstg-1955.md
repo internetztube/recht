@@ -100,6 +100,17 @@ Für die Besteuerung ist der Einheitswert maßgebend, der nach den Vorschriften 
 (1) Erstreckt sich der Steuergegenstand über mehrere Gemeinden, so ist der auf die einzelne Gemeinde entfallende Teilbetrag des Einheitswertes durch Zerlegung zu ermitteln (Zerlegungsanteil). In den Fällen, in denen der Steuergegenstand in der Gemeinde der Steuer nur mit einem Teil unterliegt, gilt als Zerlegungsanteil dieser Gemeinde nur der Teilbetrag des Einheitswertes, der sich für den in der Gemeinde gelegenen nicht befreiten Teil des Steuergegenstandes ergibt.
 (2) Für die Zerlegung sind die Verhältnisse in dem Feststellungszeitpunkt maßgebend, auf den der Einheitswert festgestellt ist.
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR12042551","since":"1963-01-01","amended_by":"BGBl. Nr. 146/1963"} -->
+
+UNTERABSCHNITT 2.
+Festsetzung der Steuermeßbeträge.
+§18. Steuermeßbetrag.
+(1) Bei der Berechnung der Grundsteuer ist von einem Steuermeßbetrag auszugehen. Dieser ist durch Anwendung der Steuermeßzahl (§19) auf den Einheitswert zu ermitteln und auf einen vollen Schillingbetrag abzurunden oder aufzurunden. Hiebei sind Beträge bis einschließlich 50 Groschen abzurunden, Beträge über 50 Groschen aufzurunden. Steuermeßbeträge unter 2 Schilling sind nicht festzusetzen.
+(2) Im Falle der Belastung des Grundbesitzes mit einem Baurecht ist für die Festsetzung des Steuermeßbetrages ohne Rücksicht auf die Dauer des Baurechtes der Gesamtwert maßgebend, der nach den Bestimmungen des Bewertungsgesetzes1955 für den Grund und Boden einschließlich der Gebäude ermittelt worden ist.
+(3) Im Falle der Belastung des Grundbesitzes mit einem Erbpachtrecht ist, wenn gegenüber dem Eigentümer des Grund und Bodens und gegenüber dem Berechtigten je ein besonderer Einheitswert festgestellt worden ist, für die Festsetzung des Steuermeßbetrages die Summe der beiden Einheitswerte maßgebend.
+(4) Für Grundbesitz, der für Betriebszwecke der Österreichischen Bundesbahnen benutzt wird und nach §2 Z1 lit.b von der Hälfte der an sich zu entrichtenden Grundsteuer befreit ist, ist die Steuerbefreiung in der Weise durchzuführen, daß der Steuermeßbetrag nur zur Hälfte festgesetzt wird.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12042555","since":"1956-01-01"} -->
 
@@ -108,6 +119,29 @@ Für die Besteuerung ist der Einheitswert maßgebend, der nach den Vorschriften 
 (2) Die Nachveranlagung gilt von dem Kalenderjahr an, das mit dem Nachfeststellungszeitpunkt beginnt.
 (3) Der Steuermeßbetrag ist auch dann nachträglich zu veranlagen, wenn der Grund für die Befreiung des Steuergegenstandes von der Grundsteuer wegfällt, eine Nachfeststellung des Einheitswertes aber deswegen nicht in Betracht kommt, weil ein Einheitswert auf den letzten Hauptfeststellungszeitpunkt oder einen späteren Feststellungszeitpunkt bereits festzustellen war.
 (4) Die Nachveranlagung gilt in den Fällen des Abs. 3 vom Beginn des auf den Wegfall des Befreiungsgrundes folgenden Kalenderjahres.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12042556","since":"1963-01-01","amended_by":"BGBl. Nr. 146/1963"} -->
+
+**§ 23. Steuerentrichtung bei Wegfall der Steuerpflicht.**
+(1) Die Steuerpflicht für den ganzen Steuergegenstand fällt weg, wenn dieser untergeht oder für ihn ein Befreiungsgrund eintritt. Bei Wegfall der Steuerpflicht für den ganzen Steuergegenstand ist die Steuer bis zum Schluß des laufenden Kalenderjahres zu entrichten.
+(2) Für einen Steuergegenstand, der mit einem anderen Steuergegenstand verbunden wird und dadurch die Eigenschaft als wirtschaftliche Einheit oder Untereinheit verliert, hat der bisherige Steuerpflichtige die Steuer bis zum Ende des Kalenderjahres zu entrichten.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12042557","since":"1963-01-01","amended_by":"BGBl. Nr. 146/1963"} -->
+
+UNTERABSCHNITT 3.
+Zerlegung der Steuermeßbeträge.
+§24. Voraussetzung der Zerlegung.
+Erstreckt sich der Steuergegenstand über mehrere Gemeinden, so ist der Steuermeßbetrag zu zerlegen und auf die einzelnen Gemeinden zu verteilen. Die Zerlegungsanteile sind auf einen vollen Schillingbetrag abzurunden oder aufzurunden. Hiebei sind Beträge bis einschließlich 50 Groschen abzurunden, Beträge über 50 Groschen aufzurunden.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12042558","since":"1963-01-01","amended_by":"BGBl. Nr. 146/1963"} -->
+
+§25. Zerlegungsstichtag.
+(1) Der Zerlegung des Steuermeßbetrages sind die Verhältnisse im Feststellungszeitpunkt zugrunde zu legen, auf den der für die Veranlagung des Steuermeßbetrages maßgebende Einheitswert festgestellt ist.
+(2) Ändern sich die Grundlagen für die Zerlegung, ohne daß der Einheitswert fortgeschrieben oder nachträglich festgestellt wird, so sind die Zerlegungsanteile nach dem Stand vom 1.Jänner des folgenden Jahres neu zu ermitteln.
+(3) Die Zerlegungsanteile eines Grundsteuermeßbetrages sind in den Fällen des Abs.2 nur dann neu zu ermitteln, wenn wenigstens bei einer Gemeinde der neue Anteil um mehr als ein Zehntel, mindestens aber um 100 Schilling von ihrem bisherigen Anteil abweicht.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12042559","since":"1956-01-01"} -->
@@ -138,3 +172,21 @@ Der Jahresbetrag der Steuer ist mit Steuerbescheid festzusetzen. Diese Festsetzu
 (2) Ist die Summe der Vorauszahlungen, die bis zur Zustellung des neuen Steuerbescheides entrichtet worden sind, größer als die Steuerschuld, die sich nach dem zugestellten Steuerbescheid für die vorangegangenen Fälligkeitszeitpunkte ergibt, so ist der Unterschiedsbetrag nach Zustellung des Steuerbescheides durch Aufrechnung oder Zurückzahlung auszugleichen.
 (3) Die Abs.1 und 2 gelten entsprechend, wenn die Steuerfestsetzung durch einen neuen Bescheid mit rückwirkender Kraft geändert wird.
 (4) Hatte der Steuerschuldner bis zur Zustellung des Steuerbescheides keine Vorauszahlungen zu entrichten, so hat er die nach dem Steuerbescheid für die vorangegangenen Fälligkeitszeitpunkte sich ergebende Steuerschuld innerhalb eines Monates nach Zustellung des Steuerbescheides zu entrichten.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12042566","since":"1963-01-01","amended_by":"BGBl. Nr. 146/1963"} -->
+
+ABSCHNITT IV.
+**Übergangs- und Schlußbestimmungen.**
+§31. Inkrafttreten, Aufhebung und Weitergeltung bisheriger
+Rechtsvorschriften.
+(1) Dieses Bundesgesetz tritt am 1.Jänner 1956 in Kraft. Abweichend vom §20 Abs.3 gelten die zum 1.Jänner 1956 festgesetzten Grundsteuermeßbeträge erst vom Beginn des Kalenderjahres 1958. Soweit der Grundsteuermeßbetrag durch Fortschreibungsveranlagung geändert wird, ist der Jahresbetrag der Grundsteuer für das Kalenderjahr 1958 auf Grund des zum 1.Jänner 1958 maßgebenden Grundsteuermeßbetrages festzusetzen. Bei der Berechnung der Grundsteuer für die Kalenderjahre 1956 und 1957 ist weiterhin von der für das Kalenderjahr 1955 geltenden Bemessungsgrundlage (Grundsteuermeßbetrag oder Erstarrungsbetrag) auszugehen; Änderungen in der Zurechnung des Steuergegenstandes oder von Teilen eines bisherigen Steuergegenstandes sind lediglich durch eine entsprechende Aufteilung der Bemessungsgrundlage auf die Steuerschuldner zu berücksichtigen. Andere Veränderungen des Steuergegenstandes sind nicht zu beachten. Die Verpflichtung zur Entrichtung von Vorauszahlungen gemäß §29 Abs.3 gilt erstmals für das Kalenderjahr 1958.
+(2) Soweit die Grundsteuer im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes zur Gänze von den Finanzämtern verwaltet wird, obliegt für die Kalenderjahre 1956 und 1957 die Verwaltung der Grundsteuer im bisherigen Umfang weiterhin den Finanzämtern.
+(3) Die in diesem Bundesgesetz nicht enthaltenen Vorschriften auf dem Gebiete der Grundsteuer sind unbeschadet der Bestimmungen des Abs.4 letztmalig für das Kalenderjahr 1955 anzuwenden.
+(4) Die im Wohnhaus-Wiederaufbaugesetz vom 16.Juni 1948, BGBl. Nr.130, und im Bundesgesetz vom 11.Juli 1951, BGBl. Nr.157, enthaltenen Vorschriften betreffend Grundsteuer sowie die auf dem Gebiete der Grundsteuer bestehenden Vorschriften über die Förderung von Arbeiterwohnstätten sind weiterhin anzuwenden.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12042567","since":"1963-01-01","amended_by":"BGBl. Nr. 146/1963"} -->
+
+**§ 32. Vollziehung.**
+Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
