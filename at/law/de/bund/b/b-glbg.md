@@ -214,27 +214,27 @@ Einteilung
 - 6. die Arbeitskreise für Gleichbehandlungsfragen (in der Folge „Arbeitskreise'' genannt) gemäß § 39 des Bundesgesetzes über die Organisation der Universitäten (UOG 1993), BGBl. Nr. 805/1993, § 106a des Universitäts-Organisationsgesetzes (UOG), BGBl. Nr. 258/1975, §§ 39 und 40 des Bundesgesetzes über die Organisation der Universitäten der Künste (KUOG), BGBl. I Nr. 130/1998, § 14b des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1970, und § 25a des Akademie-Organisationsgesetzes 1988, BGBl. Nr. 25.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12116406","since":"2000-01-01","amended_by":"BGBl. I Nr. 132/1999"} -->
+<!-- {"label":"§ 21","id":"NOR40010305","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 2. Abschnitt
 Gleichbehandlungskommission
 Einrichtung und Mitgliedschaft
-§ 21. (1) Beim Bundeskanzleramt ist die Gleichbehandlungskommission des Bundes (in der Folge „Kommission'' genannt) zu errichten.
+§ 21. (1) Beim Bundesministerium für soziale Sicherheit und Generationen ist die Gleichbehandlungskommission des Bundes (in der Folge „Kommission” genannt) zu errichten.
 (2) Der Kommission gehören als Mitglieder an:
-- 1. eine Vertreterin oder ein Vertreter des Bundeskanzleramtes, die oder der über eine mindestens dreijährige Erfahrung in der Vollziehung des Bundes-Gleichbehandlungsgesetzes verfügt,
+- 1. eine Vertreterin oder ein Vertreter des Bundesministeriums für soziale Sicherheit und Generationen, die oder der über eine mindestens dreijährige Erfahrung in der Vollziehung des Bundes-Gleichbehandlungsgesetzes verfügt,
 - 2. eine Person, die eine mindestens dreijährige Erfahrung im Bereich des Arbeits- und Sozialrechts oder des Dienstrechts des Bundes erworben hat,
-- 3. eine Vertreterin oder ein Vertreter des Bundesministeriums für Finanzen, die oder der über eine mindestens dreijährige einschlägige Tätigkeit in einer Dienstrechtsabteilung des Bundes verfügt,
+- 3. eine Vertreterin oder ein Vertreter des Bundesministeriums für öffentliche Leistung und Sport, die oder der über eine mindestens dreijährige einschlägige Tätigkeit in einer Dienstrechtsabteilung des Bundes verfügt,
 - 4. eine Vertreterin oder ein Vertreter der Interministeriellen Arbeitsgruppe für Gleichbehandlungsfragen,
 - 5. zwei Vertreterinnen oder Vertreter der
   - a) Gewerkschaft Öffentlicher Dienst oder
   - b) in Angelegenheiten von Post- und Fernmeldebediensteten der Gewerkschaft der Post- und Fernmeldebediensteten.
 Die Mitglieder (Ersatzmitglieder) nach Z 1 bis 3 müssen den Abschluß der rechtswissenschaftlichen Studien aufweisen.
 (3) Für jedes der in Abs. 2 Z 1 bis 5 genannten Mitglieder ist mindestens ein Ersatzmitglied zu bestellen.
-(4) Die in Abs. 2 Z 1 bis 3 genannten Mitglieder (Ersatzmitglieder) werden von der Bundeskanzlerin oder vom Bundeskanzler, die weiteren Mitglieder (Ersatzmitglieder) von den in Abs. 2 Z 4 und 5 genannten Institutionen für eine Funktionsdauer von fünf Jahren bestellt. Vor der Bestellung von Bediensteten anderer Ressorts (Zentralstellen) ist das Einvernehmen mit der Leiterin oder dem Leiter der betreffenden Zentralstelle herzustellen.
-(5) Die Bundeskanzlerin oder der Bundeskanzler hat je ein Mitglied der Kommission
+(4) Die in Abs. 2 Z 1 bis 3 genannten Mitglieder (Ersatzmitglieder) werden von der Bundesministerin oder vom Bundesminister für soziale Sicherheit und Generationen, die weiteren Mitglieder (Ersatzmitglieder) von den in Abs. 2 Z 4 und 5 genannten Institutionen für eine Funktionsdauer von fünf Jahren bestellt. Vor der Bestellung von Bediensteten anderer Ressorts (Zentralstellen) ist das Einvernehmen mit der Leiterin oder dem Leiter der betreffenden Zentralstelle herzustellen.
+(5) Die Bundesministerin oder der Bundesminister für soziale Sicherheit und Generationen hat je ein Mitglied der Kommission
 - 1. zur Vorsitzenden oder zum Vorsitzenden und
 - 2. zu deren oder dessen Stellvertreterin oder Stellvertreter zu bestellen.
-(6) Üben die in Abs. 2 Z 4 und 5 genannten Institutionen ihr Bestellungsrecht nicht binnen vier Wochen nach Aufforderung aus, so hat die Bundeskanzlerin oder der Bundeskanzler die erforderlichen Mitglieder (Ersatzmitglieder) selbst zu bestellen. Wiederbestellungen sind zulässig.
+(6) Üben die in Abs. 2 Z 4 und 5 genannten Institutionen ihr Bestellungsrecht nicht binnen vier Wochen nach Aufforderung aus, so hat die Bundesministerin oder der Bundesminister für soziale Sicherheit und Generationen die erforderlichen Mitglieder (Ersatzmitglieder) selbst zu bestellen. Wiederbestellungen sind zulässig.
 (7) Im Bedarfsfall ist die Kommission durch Neubestellung von Mitgliedern für den Rest der Funktionsdauer zu ergänzen.
 
 ## § 22
@@ -275,7 +275,7 @@ Gutachten der Gleichbehandlungskommission
 (8) Kommt die Leiterin oder der Leiter des Ressorts diesen Vorschlägen nicht innerhalb von zwei Monaten nach, ist dieser Umstand in den dem Nationalrat vorzulegenden Bericht über die Tätigkeit der Kommission nach § 51 aufzunehmen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12106952","since":"1993-02-13"} -->
+<!-- {"label":"§ 24","id":"NOR40010306","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 **Geschäftsführung der Gleichbehandlungskommission**
 § 24. (1) Die oder der Vorsitzende und im Falle ihrer oder seiner Verhinderung ihre oder seine Stellvertreterin oder ihr oder sein Stellvertreter hat die Kommission nach Bedarf einzuberufen.
@@ -284,7 +284,7 @@ Gutachten der Gleichbehandlungskommission
 (4) Die Kommission hat ihre Beschlüsse mit Stimmenmehrheit zu fassen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit ist die Meinung angenommen, für die die Vorsitzende oder der Vorsitzende gestimmt hat. Die oder der Vorsitzende hat ihre oder seine Stimme zuletzt abzugeben.
 (5) (Verfassungsbestimmung) Die Mitglieder der Gleichbehandlungskommission sind in Ausübung dieses Amtes selbständig und unabhängig.
 (6) Die Geschäftsordnung der Kommission ist durch Verordnung der Bundesregierung näher zu regeln.
-(7) Für die Sacherfordernisse der Kommission und für die Besorgung ihrer Kanzleigeschäfte hat das Bundeskanzleramt aufzukommen.
+(7) Für die Sacherfordernisse der Kommission und für die Besorgung ihrer Kanzleigeschäfte hat das Bundesministerium für soziale Sicherheit und Generationen aufzukommen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12116409","since":"2000-01-01","amended_by":"BGBl. I Nr. 132/1999"} -->
@@ -373,18 +373,18 @@ Tätigkeit der Arbeitsgruppen
 (2) Jede Vertreterin und jeder Vertreter des Dienstgebers im Ressort ist verpflichtet, der Arbeitsgruppe die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12108304","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 32","id":"NOR40010307","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 5. Abschnitt
 Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen
 Einrichtung und Mitgliedschaft
-§ 32. (1) Beim Bundeskanzleramt ist eine Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen (in der Folge „Interministerielle Arbeitsgruppe'' genannt) einzurichten.
+§ 32. (1) Beim Bundesministerium für soziale Sicherheit und Generationen ist eine Interministerielle Arbeitsgruppe für Gleichbehandlungsfragen (in der Folge „Interministerielle Arbeitsgruppe” genannt) einzurichten.
 (2) Der Interministeriellen Arbeitsgruppe gehören als Mitglieder an:
 - 1. die Vorsitzenden der bei den Zentralstellen eingerichteten Arbeitsgruppen,
 - 2. je zwei Vertreterinnen oder Vertreter der Gewerkschaft Öffentlicher Dienst und der Gewerkschaft der Post- und Fernmeldebediensteten,
 - 3. eine Vertreterin oder ein Vertreter der Verwaltungsakademie des Bundes.
 (3) Die im Abs. 2 Z 2 und 3 genannten Mitglieder werden von den genannten Institutionen für die Dauer von fünf Jahren bestellt. Wiederbestellungen sind zulässig.
-(4) Den Vorsitz in der Interministeriellen Arbeitsgruppe hat die Bundeskanzlerin oder der Bundeskanzler zu führen.
+(4) Den Vorsitz in der Interministeriellen Arbeitsgruppe hat die Bundesministerin oder der Bundesminister für soziale Sicherheit und Generationen zu führen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12106961","since":"1993-02-13"} -->
@@ -604,12 +604,12 @@ Verweisung auf andere Bundesgesetze
 § 49. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12116423","since":"2000-01-01","amended_by":"BGBl. I Nr. 132/1999"} -->
+<!-- {"label":"§ 50","id":"NOR40010308","since":"2000-04-01"} -->
 
 Berichtswesen
-§ 50. (1) Jede Leiterin oder jeder Leiter einer Zentralstelle hat bis zum 31. März des auf den Ablauf jedes zweijährigen Geltungszeitraumes der Frauenförderungspläne folgenden Jahres, erstmals bis zum 31. März 1996, der Bundeskanzlerin oder dem Bundeskanzler über den Stand der Verwirklichung der Gleichbehandlung und Frauenförderung in ihrem oder seinem Ressort im jeweils letzten Geltungszeitraum des Frauenförderungsplanes für das Ressort zu berichten.
-(2) Diese Berichte haben nach dienst- und besoldungsrechtlichen Kriterien gegliederte statistische und anonymisierte Daten sowie Vorschläge zum Abbau der Benachteiligungen von Frauen im Ressort zu enthalten. Die Bundeskanzlerin oder der Bundeskanzler hat durch Verordnung festzulegen, welche statistische und anonymisierte Daten in diese Berichte aufzunehmen sind und welche dieser Daten automationsunterstützt ermittelt, verarbeitet, übermittelt sowie veröffentlicht werden dürfen.
-(3) Der von der Bundeskanzlerin oder vom Bundeskanzler der Bundesregierung vorzulegende Bericht hat auch anonymisierte Angaben über die Tätigkeit der Gleichbehandlungskommission, insbesondere über die Verfahren vor der Kommission und die sonstige Tätigkeit der Kommission, gegliedert nach Ressorts, sowie Vorschläge zur Verwirklichung der Gleichbehandlung im Bundesdienst zu enthalten.
+§ 50. (1) Jede Leiterin oder jeder Leiter einer Zentralstelle hat bis zum 31. März des auf den Ablauf jedes zweijährigen Geltungszeitraumes der Frauenförderungspläne folgenden Jahres, erstmals bis zum 31. März 1996, der Bundesministerin oder dem Bundesminister für soziale Sicherheit und Generationen über den Stand der Verwirklichung der Gleichbehandlung und Frauenförderung in ihrem oder seinem Ressort im jeweils letzten Geltungszeitraum des Frauenförderungsplanes für das Ressort zu berichten.
+(2) Diese Berichte haben nach dienst- und besoldungsrechtlichen Kriterien gegliederte statistische und anonymisierte Daten sowie Vorschläge zum Abbau der Benachteiligungen von Frauen im Ressort zu enthalten. Die Bundesministerin oder der Bundesminister für soziale Sicherheit und Generationen hat durch Verordnung festzulegen, welche statistische und anonymisierte Daten in diese Berichte aufzunehmen sind und welche dieser Daten automationsunterstützt ermittelt, verarbeitet, übermittelt sowie veröffentlicht werden dürfen.
+(3) Der von der Bundesministerin oder vom Bundesminister für soziale Sicherheit und Generationen der Bundesregierung vorzulegende Bericht hat auch anonymisierte Angaben über die Tätigkeit der Gleichbehandlungskommission, insbesondere über die Verfahren vor der Kommission und die sonstige Tätigkeit der Kommission, gegliedert nach Ressorts, sowie Vorschläge zur Verwirklichung der Gleichbehandlung im Bundesdienst zu enthalten.
 (4) Die Bundesregierung hat dem Nationalrat bis zum 1. Oktober jedes zweiten Jahres, erstmalig zum 1. Oktober 1996, unter Bedachtnahme auf die Berichte nach Abs. 1 einen umfassenden Bericht über den Stand der Verwirklichung der Gleichbehandlung und Frauenförderung im Bundesdienst (Gleichbehandlungsbericht) vorzulegen.
 
 ## § 51
