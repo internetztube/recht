@@ -102,6 +102,12 @@ Doch ist im Falle der vorzeitigen Entlassung des Hilfsarbeiters, sei es in Folge
 **§. 84.**
 Wenn der Gewerbsinhaber ohne einen gesetzlich zulässigen Grund (§§. 82 und 101) einen Hilfsarbeiter vorzeitig entläßt oder durch Verschulden von seiner Seite dem letzteren Grund zur vorzeitigen Auflösung des Arbeitsverhältnisses gibt (§. 82a), so ist er verpflichtet dem Hilfsarbeiter den Lohn und die sonst vereinbarten Genüsse für die ganze Kündigungsfrist, beziehungsweise für den noch übrigen Theil der Kündigungsfrist zu vergüten.
 
+## § 86
+<!-- {"label":"§ 86","id":"NOR40042597","since":"1919-02-14","amended_by":"StGBl. Nr. 42/1919"} -->
+
+**§. 86.**
+Wenn ein Hilfsarbeiter ohne gesetzlich zulässigen Grund (§§ 82 und 101) das Arbeitsverhältnis vorzeitig auflöst, so haftet für den gemäß § 1162a des allgemeinen bürgerlichen Gesetzbuches dem Hilfsarbeiter obliegenden Schadenersatz auch jener Gewerbeinhaber, der ihn zum Vertragsbruche verleitet hat oder ihn vor rechtmäßiger Beendigung des früheren Arbeitsverhältnisses in Kenntnis der unrechtmäßigen Lösung in Verwendung nimmt oder in Arbeit behält.
+
 ## § 90
 <!-- {"label":"§ 90","id":"NOR40042599","since":"1885-06-08","amended_by":"RGBl. Nr. 22/1885"} -->
 
