@@ -95,6 +95,12 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 **Sicherung der Beiträge**
 § 39. Die Bestimmungen der §§ 232 und 233 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind auf Beitragsforderungen nach diesem Bundesgesetz mit der Maßgabe entsprechend anzuwenden, daß an Stelle der Abgabenbehörde der Versicherungsträger tritt. Gegen den Sicherstellungsauftrag ist das Rechtsmittel des Einspruches (§ 412 des Allgemeinen Sozialversicherungsgesetzes) gegeben.
 
+## § 42
+<!-- {"label":"§ 42","id":"NOR12098517","since":"1981-01-01","amended_by":"BGBl. Nr. 589/1981"} -->
+
+**Verzugszinsen und Verwaltungskostenersätze**
+§ 42. Die Bestimmungen über Eintreibung und Sicherung, Verjährung und Rückforderung von Beiträgen gelten entsprechend für Verzugszinsen und Verwaltungskostenersätze.
+
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12098521","since":"1979-01-01"} -->
 
