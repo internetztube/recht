@@ -13,12 +13,11 @@ language_status: "official"
 # Erklärung von Straßen als Eisenbahnzufahrtsstraßen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010394","since":"1987-10-29","amended_by":"LGBl. Nr. 62/1987"} -->
+<!-- {"label":"§ 1","id":"LBG40010395","since":"1988-03-02","amended_by":"LGBl. Nr. 13/1988"} -->
 
 A. Im Bezirk Neusiedl am See
 Bahnhöfe
-- 1. Bruck a.d. Leitha-Bruckneudorf:
-Von der Brucker Bundesstraße bei km. 6,5 bis zum westlichen Ende des Aufnahmegebäudes des Bahnhofes Bruck a.d. Leitha-Bruckneudorf, 135 Meter.
+- 1. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
 - 2. (aufgelassen gem. der Verordnung LGBl. Nr. 62/1987 und außer Kraft mit 62/1987)
 - 3. Zurndorf:
 Von der Nickelsdorfer Landesstraße bei km. 23,320 bis zum Gütermagazin des Bahnhofes Zurndorf, 877 Meter.
@@ -35,12 +34,9 @@ Von der Kittseer Bundesstraße (Bahn-km. 61,340) bis zu Einfahrt zu den Güterdi
 - 9. Neusiedl am See:
 Von der Neusiedler Landesstraße km. 36,727 bis zum Aufnahmsgebäude des Bahnhofes Neusiedl am See, 322 Meter.
 - 10. Weiden am See: Von der Hauptstraße in Weiden am See bis zum Bahnhof Weiden am See, 71 Meter.
-- 11. Gols:
-Von der nach Podersdorf führenden Straße bis zum Magazinplatz des Bahnhofes Gols, 157 Meter.
-- 12. Mönchhof:
-Von der Frauenkirchner Landesstraße bei km. 8,800 bis zum Bahnhofvorplatz, 568 Meter.
-- 13. Frauenkirchen:
-Von der bei km. 5,905 der Frauenkirchner Landesstraße beginnenden Gemeindestraße abzweigend bis zum Bahnhofvorplatz, 302 Meter.
+- 11. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
+- 12. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
+- 13. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
 - 14. St. Andrä:
 Von der bei km. 11,925 der Frauenkirchner Landesstraße beginnenden Ortsstraße bis zum Bahnhofvorplatz, 120 Meter.
 - 15. Wallern:
@@ -57,8 +53,7 @@ Von der Abzweigung der Gemeindestraße Oggau-Donnerskirchen (Bahn-km. 6,927) bis
 Von der Abzweigung des Gemeindeweges Donnerskirchen-Bahnhof
 (Bahn-km. 19,490) bis zum Magazinsplatz des Bahnhofes
 Donnerskirchen (Bahn-km. 19,462), 70 Meter.
-- 5. Purbach:
-Von dem zum See führenden Gemeindeweg bei Bahn-km. 23,270 bis zum Magazinsplatz des Bahnhofes Purbach (Bahn-km. 23,055), 226 Meter.
+- 5. (aufgelassen gem. der Verordnung LGBl. Nr. 13/1988 und außer Kraft mit LGBl. Nr. 13/1988)
 - 6. Breitenbrunn:
 Von der Eisenstädter Bundesstraße in Breitenbrunn bis zum Magazinsplatz des Bahnhofes Breitenbrunn (Bahn-km. 28,423), 1176 Meter.
 - 7. (aufgelassen gem. der Verordnung LGBl. Nr. 12/1960)
