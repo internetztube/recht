@@ -35,10 +35,10 @@ language_status: "official"
 (2) War die Fähigkeit zur Zeit der Tat aus einem dieser Gründe in hohem Grad vermindert, so ist das als mildernder Umstand bei der Bemessung der Strafe zu berücksichtigen. Das gilt aber nicht für Bewußtseinsstörungen, die auf selbst verschuldeter Trunkenheit beruhen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12063086","since":"1991-02-01"} -->
+<!-- {"label":"§ 4","id":"NOR40034169","since":"2002-08-01","amended_by":"BGBl. I Nr. 117/2002"} -->
 
 § 4. (1) Nicht strafbar ist, wer zur Zeit der Tat das 14. Lebensjahr noch nicht zurückgelegt hat.
-(2) War der Täter zur Zeit der Tat zwar 14, aber noch nicht 19 Jahre alt (Jugendlicher), so wird sie ihm nicht zugerechnet, wenn er aus besonderen Gründen noch nicht reif genug war, das Unerlaubte der Tat einzusehen oder dieser Einsicht gemäß zu handeln.
+(2) War der Täter zur Zeit der Tat zwar 14, aber noch nicht 18 Jahre alt (Jugendlicher), so wird sie ihm nicht zugerechnet, wenn er aus besonderen Gründen noch nicht reif genug war, das Unerlaubte der Tat einzusehen oder dieser Einsicht gemäß zu handeln.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12063087","since":"1991-02-01"} -->
@@ -400,12 +400,12 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (3) Wird über einen Soldaten eine Strafe verhängt, so ist davon dem Disziplinarvorgesetzten Mitteilung zu machen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40024048","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 47","id":"NOR40034170","since":"2002-08-01","amended_by":"BGBl. I Nr. 117/2002"} -->
 
 **4. Abschnitt: Abgekürztes Verfahren**
 **Strafverfügungen**
-§ 47. (1) Wenn von einem Gericht, einer Verwaltungsbehörde, einem Organ der öffentlichen Aufsicht oder einer Militärwache auf Grund eigener dienstlicher Wahrnehmung oder eines vor ihnen abgelegten Geständnisses eine Verwaltungsübertretung angezeigt oder wenn das strafbare Verhalten auf Grund automatischer Überwachung festgestellt wird, dann kann die Behörde ohne weiteres Verfahren durch Strafverfügung eine Geldstrafe bis zu 218 Euro festsetzen. In der Strafverfügung kann auch auf den Verfall beschlagnahmter Sachen oder ihres Erlöses erkannt werden, wenn der Wert der beschlagnahmten Sachen 72 Euro nicht übersteigt.
-(2) Die Behörde kann durch Verordnung zur Verfahrensbeschleunigung einzelne Tatbestände von Verwaltungsübertretungen bestimmen, für die sie unter Verwendung automationsunterstützter Datenverarbeitung durch Strafverfügung eine unter Bedachtnahme auf § 19 Abs. 1 in der Verordnung im vorhinein festgesetzte Geldstrafe bis zu 145 Euro verhängen darf.
+§ 47. (1) Wenn von einem Gericht, einer Verwaltungsbehörde, einem Organ der öffentlichen Aufsicht oder einer Militärwache auf Grund eigener dienstlicher Wahrnehmung oder eines vor ihnen abgelegten Geständnisses eine Verwaltungsübertretung angezeigt oder wenn das strafbare Verhalten auf Grund automatischer Überwachung festgestellt wird, dann kann die Behörde ohne weiteres Verfahren durch Strafverfügung eine Geldstrafe bis zu 365 Euro festsetzen. In der Strafverfügung kann auch auf den Verfall beschlagnahmter Sachen oder ihres Erlöses erkannt werden, wenn der Wert der beschlagnahmten Sachen 120 Euro nicht übersteigt.
+(2) Die Behörde kann durch Verordnung zur Verfahrensbeschleunigung einzelne Tatbestände von Verwaltungsübertretungen bestimmen, für die sie unter Verwendung automationsunterstützter Datenverarbeitung durch Strafverfügung eine unter Bedachtnahme auf § 19 Abs. 1 in der Verordnung im Vorhinein festgesetzte Geldstrafe bis zu 300 Euro verhängen darf.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40024049","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
@@ -428,10 +428,10 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (3) Wenn ein Einspruch nicht oder nicht rechtzeitig erhoben wird, dann ist die Strafverfügung zu vollstrecken.
 
 ## § 49a
-<!-- {"label":"§ 49a","id":"NOR40024050","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 49a","id":"NOR40034171","since":"2002-08-01","amended_by":"BGBl. I Nr. 117/2002"} -->
 
 **Anonymverfügung**
-§ 49a. (1) Die Behörde kann, soweit die Verwaltungsvorschriften nicht anderes bestimmen, durch Verordnung zur Verfahrensbeschleunigung einzelne Tatbestände von Verwaltungsübertretungen bestimmen, für die sie durch Anonymverfügung eine unter Bedachtnahme auf § 19 Abs. 1 im vorhinein festgesetzte Geldstrafe bis zu 72 Euro vorschreiben darf.
+§ 49a. (1) Die Behörde kann, soweit die Verwaltungsvorschriften nicht anderes bestimmen, durch Verordnung zur Verfahrensbeschleunigung einzelne Tatbestände von Verwaltungsübertretungen bestimmen, für die sie durch Anonymverfügung eine unter Bedachtnahme auf § 19 Abs. 1 im Vorhinein festgesetzte Geldstrafe bis zu 220 Euro vorschreiben darf.
 (2) Hat die Behörde durch Verordnung gemäß Abs. 1 eine Geldstrafe im vorhinein festgesetzt, so kann sie von der Ausforschung des unbekannten Täters (§ 34) vorerst Abstand nehmen und die Geldstrafe ohne Festsetzung einer Ersatzstrafe durch Anonymverfügung vorschreiben, wenn
 - 1. die Anzeige auf der dienstlichen Wahrnehmung eines Organs der öffentlichen Aufsicht oder auf automatischer Überwachung beruht und
 - 2. sowohl das Ausmaß der mit der Tat verbundenen Schädigung oder Gefährdung derjenigen Interessen, deren Schutz die Strafdrohung dient, als auch die nachteiligen Folgen, welche die Tat sonst nach sich gezogen hat, keine Bedachtnahme auf die Person des Täters erfordern.
@@ -449,10 +449,10 @@ erforderlich sind. Solche Amtshandlungen gelten als Amtshandlungen der sachlich 
 (9) Wird der Strafbetrag nach Ablauf der in Abs. 6 bezeichneten Frist oder nicht mittels Beleges (Abs. 4) bezahlt und weist der Beschuldigte die Zahlung im Zuge des Verwaltungsstrafverfahrens nach, so ist der Strafbetrag zurückzuzahlen oder anzurechnen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40024051","since":"2002-01-01","amended_by":"BGBl. I Nr. 137/2001"} -->
+<!-- {"label":"§ 50","id":"NOR40034172","since":"2002-08-01","amended_by":"BGBl. I Nr. 117/2002"} -->
 
 **Organstrafverfügung**
-§ 50. (1) Die Behörde kann besonders geschulte Organe der öffentlichen Aufsicht ermächtigen, wegen bestimmter von ihnen dienstlich wahrgenommener oder vor ihnen eingestandener Verwaltungsübertretungen mit Organstrafverfügung Geldstrafen einzuheben. Sofern in den Verwaltungsvorschriften für bestimmte Verwaltungsübertretungen der durch eine Organstrafverfügung einzuhebende Höchstbetrag nicht bestimmt ist, hat die Behörde einen einheitlich im vorhinein festzusetzenden Betrag bis zu 22 Euro zu bestimmen. Wenn die ermächtigende Behörde nicht zugleich Dienstbehörde ist, so kann die Ermächtigung nur mit Zustimmung der Dienstbehörde gegeben werden.
+§ 50. (1) Die Behörde kann besonders geschulte Organe der öffentlichen Aufsicht ermächtigen, wegen bestimmter von ihnen dienstlich wahrgenommener oder vor ihnen eingestandener Verwaltungsübertretungen mit Organstrafverfügung Geldstrafen einzuheben. Sofern in den Verwaltungsvorschriften für bestimmte Verwaltungsübertretungen der durch eine Organstrafverfügung einzuhebende Höchstbetrag nicht bestimmt ist, hat die Behörde einen einheitlich im Vorhinein festzusetzenden Betrag bis zu 36 Euro zu bestimmen. Wenn die ermächtigende Behörde nicht zugleich Dienstbehörde ist, kann die Ermächtigung nur mit Zustimmung der Dienstbehörde gegeben werden.
 (2) Die Behörde kann die Organe (Abs. 1) ferner ermächtigen, dem Beanstandeten einen zur postalischen Einzahlung des Strafbetrages geeigneten Beleg zu übergeben, oder, wenn keine bestimmte Person beanstandet wird, am Tatort zu hinterlassen. Der Beleg hat eine Identifikationsnummer zu enthalten, die automationsunterstützt gelesen werden kann.
 (3) Der Inhalt der Ermächtigung ist in einer dem Organ zu übergebenden Urkunde anzuführen. Das Organ ist verpflichtet, bei der Amtshandlung diese Urkunde auf Verlangen des Beanstandeten vorzuweisen.
 (4) Eine Organstrafverfügung hat die Tat, die Zeit und den Ort ihrer Begehung, den Strafbetrag und die Behörde, in deren Namen eingeschritten wurde, anzugeben. Falls ein Beleg gemäß Abs. 2 verwendet wird, hat das Organ zusätzlich jene Daten festzuhalten, die für eine allfällige Anzeigenerstattung an die Behörde erforderlich sind.
@@ -564,10 +564,10 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Berufung
 (2) Die Folgen der Bestrafung sind wiedergutzumachen. Soweit dies nicht möglich ist, ist gemäß dem Strafrechtlichen Entschädigungsgesetz, BGBl. Nr. 270/1969, zu entschädigen.
 
 ## § 52b
-<!-- {"label":"§ 52b","id":"NOR12066851","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 52b","id":"NOR40034173","since":"2002-08-01","amended_by":"BGBl. I Nr. 117/2002"} -->
 
 **Entscheidungspflicht**
-§ 52b. § 73 AVG ist nur in Privatanklagesachen und im landesgesetzlichen Abgabenstrafrecht anzuwenden. Örtlich zuständig ist der unabhängige Verwaltungssenat des Landes, in dem die Unterbehörde ihren Sitz hat. Wenn der der Unterbehörde zugewiesene Sprengel zur Gänze außerhalb des Landes liegt, in dem diese ihren Sitz hat, ist der unabhängige Verwaltungssenat des Landes örtlich zuständig, in dem der Sprengel liegt.
+§ 52b. § 73 AVG ist nur in Privatanklagesachen und im landesgesetzlichen Abgabenstrafrecht anzuwenden. Örtlich zuständig ist der unabhängige Verwaltungssenat des Landes, in dem die Unterbehörde ihren Sitz hat.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12063150","since":"1991-02-01"} -->
