@@ -31,11 +31,11 @@ language_status: "official"
 (3) Dem Antrag auf Zulassung zur Ergänzungsprüfung sind das Zeugnis über die bestandene andere Berufsprüfung, der Staatsbürgerschaftsnachweis sowie der Beleg über die Einzahlung der Prüfungsgebühr beizuschließen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12034220","since":"1988-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR12036527","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
 
 § 4. Gegenstand der Ergänzungsprüfung sind für einen Prüfungswerber,
 - 1. der die Notariatsprüfung bestanden hat und die Rechtsanwaltsprüfung ablegen will:
-Berufs- und Standesrecht der Rechtsanwälte sowie Kostenrecht (§ 20 Abs. 1 Z 4 RAPG);
+Berufs- und Standesrecht der Rechtsanwälte sowie Kostenrecht (§ 20 Z 8 RAPG);
 - 2. der die Rechtsanwaltsprüfung bestanden hat und die Notariatsprüfung ablegen will:
 notarielles Beurkundungsrecht; Berufs- und Standesrecht der Notare sowie Grundzüge des Tarifrechts; Vorschriften über die Amtsführung der Notare sowie Tarifrecht (§ 20 Abs. 1 Z 3 und 6 sowie Abs. 2 Z 6 NPG);
 - 3. der die Notariats- oder die Rechtsanwaltsprüfung bestanden hat und die Richteramtsprüfung ablegen will:
@@ -47,7 +47,7 @@ Vorschriften über die Amtsführung der Notare sowie Tarifrecht;
 Pflichten des Notars als Unternehmer, insbesondere Kenntnisse auf dem Gebiet des Arbeitnehmerschutzrechts und der Lehrlingsausbildung (§ 20 Abs. 1 Z 3 und 6 sowie Abs. 2 Z 4, 6 und 7 NPG);
   - b) die Rechtsanwaltsprüfung ablegen will:
 Berufs- und Standesrecht der Rechtsanwälte sowie Kostenrecht;
-Abgabenrecht einschließlich Finanzstrafrecht und Verfahrensrecht; Pflichten des Rechtsanwalts als Unternehmer, insbesondere Kenntnisse auf dem Gebiet des Arbeitnehmerschutzrechts und der Lehrlingsausbildung (§ 20 Abs. 1 Z 4 sowie Abs. 2 Z 4 und 6 RAPG).
+Abgabenrecht einschließlich Finanzstrafrecht und Verfahrensrecht; Pflichten des Rechtsanwalts als Unternehmer, insbesondere Kenntnisse auf dem Gebiet des Arbeitnehmerschutzrechts und der Lehrlingsausbildung (§ 20 Z 6 und 8 RAPG).
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12034221","since":"1988-01-01"} -->
