@@ -30,6 +30,11 @@ language_status: "official"
 - d) die Tage vom Samstag vor bis einschließlich Dienstag nach Pfingsten (Pfingstferien).
 (5) Außerdem dürfen in mehrtägigen Fachkursen oder in den im Lehrplan vorgesehenen Pflicht- und Freigegenständen in Spezialfächern im Rahmen der Sportlehrer-, Leibeserzieher- und Trainerausbildung auch Samstage und Sonntage, soweit sie nicht in die Weihnachtsferien fallen, vom Schulleiter einbezogen werden, wenn die Erteilung des Unterrichtes an den sonstigen Schultagen nicht stattfinden kann.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12120689","since":"1996-01-01","amended_by":"BGBl. Nr. 774/1996"} -->
+
+§ 3. Soweit Lehrgänge unter Einbeziehung von Formen des Fernunterrichtes geführt werden, darf der Unterricht auch während der Hauptferien und der Semesterferien (§ 2 Abs. 2) sowie an den gemäß § 2 Abs. 4 schulfreien Tagen – ausgenommen der 24., 25. und 26. Dezember – stattfinden, sofern dies im Hinblick auf die Berufstätigkeit der Lehrgangsteilnehmer erforderlich ist. Beginn und Ende des Lehrganges sowie die Schul- und Prüfungstage sind in diesem Rahmen vom Schulleiter festzusetzen.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12120690","since":"1980-10-01"} -->
 
