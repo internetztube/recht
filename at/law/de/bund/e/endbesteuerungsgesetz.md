@@ -13,12 +13,10 @@ language_status: "official"
 # Endbesteuerungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12052847","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 1","id":"NOR12054934","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-ABSCHNITT I
-Steuerabgeltung bei bestimmten Einkünften aus
-Kapitalvermögen und sonstigem Vermögen durch
-Abzug von Kapitalertragsteuer
+**ABSCHNITT I**
+**Steuerabgeltung bei bestimmten Einkünften aus Kapitalvermögen und sonstigem Vermögen durch Abzug von Kapitalertragsteuer**
 § 1. (1) Es ist bundesgesetzlich vorzusehen, daß bei der Besteuerung
 - 1. von Einkünften aus Kapitalvermögen (§ 27 des Einkommensteuergesetzes 1988), und zwar von
   - a) Kapitalerträgen aus Geldeinlagen bei Banken und sonstigen Forderungen gegenüber Banken (§ 1 des Kreditwesengesetzes), denen ein Bankgeschäft zugrunde liegt,
@@ -27,7 +25,8 @@ Abzug von Kapitalertragsteuer
   - d) Kapitalerträgen aus Ausschüttungen auf Partizipationskapital im Sinne des Bankwesengesetzes oder des Versicherungsaufsichtsgesetzes,
   - e) Rückvergütungen aus Anteilen an Erwerbs- und Wirtschaftsgenossenschaften mit Ausnahme der Rückvergütungen gemäß § 13 des Körperschaftsteuergesetzes 1988,
   - f) Zuwendungen jeder Art von Privatstiftungen an Begünstigte und Letztbegünstigte sowie
-- 2. des sonstigen Vermögens (§ 69 des Bewertungsgesetzes 1955), aus dem die Kapitalerträge im Sinne der Z 1 fließen, sowie des Erwerbes dieses Vermögens von Todes wegen die Steuern (Abs. 2) soweit diese Kapitalerträge nach der für das Kalenderjahr 1993 geltenden Rechtslage einem Kapitalertragsteuerabzug unterliegen - mit dem Kapitalertragsteuerabzug abgegolten sind. Für abzugsfreie Forderungswertpapiere ist bundesgesetzlich vorzusehen, daß die Abgeltung der Steuern auch dann eintritt, wenn im Wege der kuponauszahlenden Stelle ein Betrag in Höhe dieser Kapitalertragsteuer geleistet wird.
+- 2. des sonstigen Vermögens (§ 69 des Bewertungsgesetzes 1955), aus dem die Kapitalerträge im Sinne der Z 1 fließen, sowie des Erwerbes dieses Vermögens von Todes wegen die Steuern (Abs. 2) soweit diese Kapitalerträge nach der für das Kalenderjahr 1993 geltenden Rechtslage einem Kapitalertragsteuerabzug unterliegen – mit dem Kapitalertragsteuerabzug abgegolten sind. Für abzugsfreie Forderungswertpapiere ist bundesgesetzlich vorzusehen, daß die Abgeltung der Steuern auch dann eintritt, wenn im Wege der kuponauszahlenden Stelle ein Betrag in Höhe dieser Kapitalertragsteuer geleistet wird.
+Unter die Steuerabgeltung fallen ab der Veranlagung 1996 Forderungswertpapiere im Sinne des § 93 Abs. 3 Z 1 bis 3 nur dann, wenn sie bei ihrer Begebung sowohl in rechtlicher als auch in tatsächlicher Hinsicht einem unbestimmten Personenkreis angeboten werden; dies gilt hinsichtlich der Erbschafts- und Schenkungssteuer für Erwerbe von Todes wegen, wenn der Erblasser nach dem 31. Mai 1996 verstorben ist.
 (2) Abs. 1 gilt hinsichtlich
 - 1. Lit. a und b für die Einkommensteuer (Körperschaftsteuer) und Vermögensteuer, soweit die Steuerschuld ab 1. Jänner 1993 entstanden ist, sowie die Erbschafts- und Schenkungssteuer, wenn der Erblasser nach dem 31. Dezember 1992 verstorben ist.
 - 2. Lit. c bis f für die Einkommensteuer, soweit die Steuerschuld ab 1. Jänner 1994 entstanden ist.
