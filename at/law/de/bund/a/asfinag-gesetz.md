@@ -65,6 +65,12 @@ Es sind dies die Vereinbarungen mit dem Bundesland
 (2) Soweit der Bund für die in Abs. 1 genannten Verpflichtungen der in § 2 Abs. 3 angeführten Gesellschaften Haftungen übernommen hat, bleiben diese Haftungen des Bundes im bisherigen Ausmaß bestehen.
 (3) Diese bisher übernommenen Haftungen des Bundes sind mit dem Betrag, mit dem sie zum 31. Dezember 1982 aushaften, auf den in § 6 Abs. 2 lit. a festgesetzten Haftungsrahmen anzurechnen.
 
+## Art. 2 § 4
+<!-- {"label":"Art. 2 § 4","id":"NOR12149196","since":"1992-10-29","amended_by":"BGBl. Nr. 662/1992"} -->
+
+§ 4. (Anm.: Art. II) (1) Den in § 2 Abs. 3 angeführten Gesellschaften werden die Einnahmen aus den von ihnen namens des Bundes eingehobenen Benützungsentgelten insoweit überlassen, als sie damit ihre angemessenen Personal- und Verwaltungskosten, die Kosten der Einhebung der Benützungsentgelte und den Aufwand für die betriebliche und bauliche Erhaltung, nicht aber die Kosten für den Bauaufwand einschließlich allfälliger Erweiterungsmaßnahmen, das Tilgungserfordernis und den Zinsenaufwand aus Kreditoperationen decken können und zur Deckung dieser Ausgaben allfällige Zuschüsse der Bundesländer und sonstige Einnahmen nicht ausreichen. Benützungsentgelte, die nicht zur Deckung dieser Ausgaben dienen, sind an die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft abzuführen. Erweiterungsmaßnahmen können nach der Genehmigung durch den Bundesminister für wirtschaftliche Angelegenheiten bzw. den Bundesminister für Finanzen (§ 8 Abs. 2) durch die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft finanziert werden.
+(2) Ebenso haben die in § 2 Abs. 3 angeführten Gesellschaften jene Gelder, die aus vor dem 1. Jänner 1983 von ihnen durchgeführten Kreditoperationen im In- und Ausland oder aus Überweisungen des Bundes stammen und zu diesem Zeitpunkt noch nicht verbraucht sind, der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft zu überlassen.
+
 ## Art. 2 § 5
 <!-- {"label":"Art. 2 § 5","id":"NOR12149197","since":"1982-11-01"} -->
 
@@ -191,6 +197,14 @@ Nach Fertigstellung von verkehrswirksamen Abschnitten sind diese Strecken dem Bu
 Weiters ist der Tauernautobahn Aktiengesellschaft zur Planung, Errichtung und Erhaltung der Vollausbau des Katschberg- und des Tauerntunnels zu übertragen.
 Die Übertragung der Teilstrecke der A 2 Süd Autobahn Umfahrung Klagenfurt zur Planung und Errichtung umfaßt auch die Planung und Errichtung der Verlegung der Bundesstraßen B 83 Kärntner Straße und B 95 Turracher Straße im Bereich des Knotens Klagenfurt/Nord der A 2.
 
+## Art. 4 § 4
+<!-- {"label":"Art. 4 § 4","id":"NOR12149212","since":"1992-10-29"} -->
+
+§ 4. (Anm.: Art. IV) Im Falle der Übertragung nach § 1 ist der Arlberg Straßentunnel Aktiengesellschaft zur Planung, zur Errichtung und zur Erhaltung zu übertragen:
+- a) die Teilstrecke der S 16 Arlberg Schnellstraße von Langen bis Danöfen (Vollausbau),
+- b) die Teilstrecke der S 16 Arlberg Schnellstraße von Landeck/West bis Pians.
+Weiters ist der Arlberg Straßentunnel Aktiengesellschaft zur Planung die Teilstrecke der S 16 Arlberg Schnellstraße von Pians bis Flirsch/Ost und die Teilstrecke der B 315 Reschen Straße Umfahrung Landeck sowie zur Erhaltung die Teilstrecke der S 16 Arlberg Schnellstraße von Zams (A 12) bis Landeck/West zu übertragen.
+
 ## Art. 4 § 5
 <!-- {"label":"Art. 4 § 5","id":"NOR12149213","since":"1991-08-03"} -->
 
@@ -200,6 +214,17 @@ Die Übertragung der Teilstrecke der A 2 Süd Autobahn Umfahrung Klagenfurt zur 
 - c) die Teilstrecke der A 4 Ost Autobahn von Fischamend/West bis Parndorf (B 50).
 - d) Die Teilstrecke der A 4 Ostautobahn von Parndorf zur Staatsgrenze bei Nickelsdorf
 Nach Fertigstellung von verkehrswirksamen Abschnitten sind diese Strecken dem Bund (Bundesstraßenverwaltung) zur Erhaltung zu übergeben.
+
+## Art. 4 § 6
+<!-- {"label":"Art. 4 § 6","id":"NOR12149214","since":"1992-10-29"} -->
+
+§ 6. (Anm.: Art. IV) (1) Im Falle der Übertragung nach § 1 ist der Pyhrn Autobahn Aktiengesellschaft die ihr bisher nur zur Herstellung und Finanzierung übertragene Teilstrecke der A 9 Pyhrn Autobahn von Friesach bis Graz/Nord zur Erhaltung zu übertragen.
+(2) Im Falle der Übertragung nach § 1 ist der Pyhrn Autobahn Aktiengesellschaft zur Planung, Errichtung und Erhaltung zu übertragen:
+- a) die Teilstrecke der A 9 Pyhrn Autobahn von Sattledt bis Kirchdorf,
+- b) der Vollausbau der Strecke Rottenmann/Süd bis Gaishorn (Umfahrung Trieben),
+- c) die Teilstrecke der A 9 Pyhrn Autobahn vom Knoten Selzthal bis Rottenmann/Süd,
+- d) die Teilstrecke der A 9 Pyhrn Autobahn von Gaishorn bis Traboch.
+Weiters ist der Pyhrn Autobahn Aktiengesellschaft zur Planung und Errichtung die Teilstrecke der A 9 Pyhrn Autobahn von Kirchdorf bis Windischgarsten zu übertragen.
 
 ## Art. 4 § 7
 <!-- {"label":"Art. 4 § 7","id":"NOR12149215","since":"1988-07-01"} -->
