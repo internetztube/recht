@@ -215,6 +215,16 @@ der Beitragsgrundlage.
 (2) Die Erhöhung der Witwen(Witwer)rente wegen Krankheit oder Gebrechen ist auch für die Zeit der Minderung der Erwerbsfähigkeit vor der Anmeldung des Anspruches, längstens jedoch bis zu drei Monaten vor der Anmeldung zu gewähren. Das gleiche gilt für die Erhöhung von Waisenrenten, für die Erhöhung von Renten infolge Zuerkennung von Kinderzuschüssen sowie für die Weitergewährung von Kinderzuschüssen oder Waisenrenten.
 (3) Die Herabsetzung einer Rente wird, wenn der Herabsetzungsgrund in der Wiederherstellung oder Besserung des körperlichen oder geistigen Zustandes des Rentners oder seines Kindes (§ 105 Abs. 3 Z. 2) gelegen ist, mit dem Ablauf des Kalendermonates wirksam, der auf die Zustellung des Bescheides folgt, sonst mit dem Ende des Kalendermonates, in dem der Herabsetzungsgrund eingetreten ist.
 
+## § 38
+<!-- {"label":"§ 38","id":"NOR12095508","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+
+**Übertragung und Verpfändung von Leistungsansprüchen**
+§ 38. (1) Die Ansprüche auf Geldleistungen können unbeschadet der Bestimmungen des Abs. 3 rechtswirksam nur in folgenden Fällen übertragen oder verpfändet werden:
+- 1. zur Deckung von Vorschüssen, die dem Anspruchsberechtigten von der Versicherungsanstalt, vom Dienstgeber oder von einem Träger der Sozialhilfe auf Rechnung der Versicherungsleistung nach deren Anfall, jedoch vor deren Flüssigmachung gewährt wurden;
+- 2. zur Deckung von gesetzlichen Unterhaltsansprüchen gegen den Anspruchsberechtigten mit der Maßgabe, daß § 291b EO sinngemäß anzuwenden ist.
+(2) Der Anspruchsberechtigte kann mit Zustimmung der Versicherungsanstalt seine Ansprüche auf Geldleistungen auch in anderen als den in Abs. 1 angeführten Fällen ganz oder teilweise rechtswirksam übertragen; die Versicherungsanstalt darf die Zustimmung nur erteilen, wenn die Übertragung im Interesse des Anspruchsberechtigten oder seiner nahen Angehörigen gelegen ist.
+(3) Die nicht auf Geldleistungen gerichteten Ansprüche können weder übertragen noch verpfändet werden. Der Teilersatz der Bestattungskosten (§ 88 Z 2 lit. a) kann nur in den in Abs. 1 Z 1 angeführten Fällen übertragen oder verpfändet werden.
+
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12095509","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
 
@@ -244,14 +254,6 @@ der Beitragsgrundlage.
 - 2. von Trägern der gesetzlichen Sozialversicherung gewährte Vorschüsse (§ 368 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes).
 (2) Die Aufrechnung nach Abs. 1 Z. 1 ist nur bis zur Hälfte der zu erbringenden Geldleistung zulässig.
 (3) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung noch nicht ausgezahlt, ist die Aufrechnung nach Abs. 1 Z. 1 ohne Begrenzung bis zur vollen Höhe der noch nicht ausgezahlten Geldleistung zulässig.
-
-## § 47
-<!-- {"label":"§ 47","id":"NOR12095517","since":"1973-01-01"} -->
-
-**Hilflosenzuschuß**
-§ 47. (1) Beziehern einer Vollrente, die derart hilflos sind, daß sie ständig der Wartung und Hilfe bedürfen, gebührt auf Antrag zu der Rente ein Hilflosenzuschuß, wenn die Hilflosigkeit durch den Dienstunfall oder die Berufskrankheit verursacht worden ist.
-(2) Der Hilflosenzuschuß gebührt im Ausmaß der halben monatlichen Vollrente (§ 103 Abs. 2 Z. 1), höchstens jedoch mit dem Betrag von 1800 S. Dieser Betrag ändert sich jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956, BGBl. Nr. 54, einschließlich einer allfälligen Teuerungszulage ändert. Bei Bemessung des Hilflosenzuschusses bleiben Kinderzuschüsse (§ 105) und die Zusatzrente für Schwerversehrte (§ 104) außer Betracht.
-(3) Der Hilflosenzuschuß ruht während der Pflege in einer Krankenanstalt, Heilanstalt oder Siechenanstalt ab dem Beginn der fünften Woche dieser Pflege, wenn ein Träger der Sozialversicherung die Kosten der Pflege trägt.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12095518","since":"1988-01-01","amended_by":"BGBl. Nr. 612/1987"} -->
@@ -574,6 +576,15 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 § 94. (1) Bei einer wesentlichen Änderung der Verhältnisse, die für die Feststellung einer Rente maßgebend waren, hat die Versicherungsanstalt auf Antrag oder von Amts wegen die Rente neu festzustellen. Als wesentlich gilt eine Änderung der Verhältnisse nur, wenn durch sie die Minderung der Erwerbsfähigkeit des Versehrten durch mehr als drei Monate um mindestens 10 vH geändert wird, durch die Änderung ein Rentenanspruch entsteht oder wegfällt (§§ 101, 108 Abs. 1) oder die Schwerversehrtheit entsteht oder wegfällt (§ 103 Abs. 3).
 (2) Sind zwei Jahre nach Eintritt des Versicherungsfalles abgelaufen oder ist innerhalb dieser Frist die Dauerrente (§ 107) festgestellt worden, so kann die Rente immer nur in Zeiträumen von mindestens einem Jahr nach der letzten Feststellung neu festgestellt werden. Diese Frist gilt nicht, wenn in der Zwischenzeit eine Heilbehandlung abgeschlossen oder eine vorübergehende Verschlimmerung der Folgen des Dienstunfalles oder der Berufskrankheit wieder behoben wurde.
 
+## § 95
+<!-- {"label":"§ 95","id":"NOR12095575","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+
+**Abfinden von Renten**
+§ 95. (1) Versehrtenrenten von nicht mehr als 25 v. H. der Vollrente (§ 103 Abs. 2 Z. 1) können mit Zustimmung des Versehrten durch Gewährung eines dem Werte der Rente entsprechenden Kapitals abgefunden werden. Die Höhe des Abfindungskapitals wird durch Verordnung des Bundesministeriums für soziale Verwaltung bestimmt.
+(2) Auf Antrag des Anspruchsberechtigten kann die Versicherungsanstalt auch eine Versehrtenrente von mehr als 25 v. H. der Vollrente ganz oder teilweise mit dem dem Werte der Rente oder des Rententeiles entsprechenden Kapital abfinden, wenn die Verwendung des Abfindungsbetrages zum Zwecke der wirtschaftlichen Sicherung des Versehrten gewährleistet erscheint.
+(3) Der Anspruch auf Rente besteht trotz der Abfindung, solange die Folgen des Arbeitsunfalles oder der Berufskrankheit nachträglich eine wesentliche Verschlimmerung (§ 94 Abs. 1 zweiter Satz) erfahren. Die neuzubemessende Rente wird um den Betrag gekürzt, der dem Grad der der abgefundenen Rente zugrundegelegten Minderung der Erwerbsfähigkeit entspricht.
+(4) Durch die Abfindung werden Ansprüche auf Heilbehandlung, Ansprüche auf Versorgung mit Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln, die Kinderzuschüsse und die Ansprüche der Hinterbliebenen nicht berührt.
+
 ## § 95a
 <!-- {"label":"§ 95a","id":"NOR12095576","since":"1977-01-01","amended_by":"BGBl. Nr. 707/1976"} -->
 
@@ -673,6 +684,22 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 § 104. (1) Schwerversehrten (§ 103 Abs. 3) gebührt eine Zusatzrente in der Höhe von 20 v. H. ihrer Versehrtenrente beziehungsweise der Summe ihrer Versehrtenrenten.
 (2) Auf die Zusatzrente sind die Bestimmungen über die Versehrtenrenten nach diesem Bundesgesetz entsprechend anzuwenden.
 
+## § 105
+<!-- {"label":"§ 105","id":"NOR12095591","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+
+**Kinderzuschuß**
+§ 105. (1) Schwerversehrten wird für jedes Kind bis zum vollendeten 18. Lebensjahr ein Kinderzuschuß im Ausmaß von 10 v. H. der Versehrtenrente gewährt. Für die Dauer eines Anspruches auf Kinderzuschuß für ein im Abs. 2 zweiter Satz bezeichnetes Kind gebührt für dieses Kind, wenn es gleichzeitig als Kind im Sinne des Abs. 2 erster Satz gilt, aus diesen Gründen kein weiterer Kinderzuschuß. Der sich aus der Summe von Versehrtenrente und Zusatzrente (§ 104) ergebende Betrag des Kinderzuschusses darf den Betrag von 1 050 S nicht übersteigen. Die Rente und die Kinderzuschüsse dürfen zusammen die Bemessungsgrundlage nicht übersteigen.
+(2) Als Kinder im Sinne des Abs. 1 gelten:
+- 1. die ehelichen Kinder, die legitimierten Kinder und die Wahlkinder der Versicherten;
+- 2. die unehelichen Kinder einer weiblichen Versicherten;
+- 3. die unehelichen Kinder eines männlichen Versicherten, wenn seine Vaterschaft durch Urteil oder Anerkenntnis festgestellt ist (§ 163b ABGB);
+- 4. die Stiefkinder;
+- 5. die Enkel.
+Die in Z 4 und 5 genannten Personen gelten nur dann als Kinder, wenn sie mit dem Versicherten ständig in Hausgemeinschaft leben, die in Z 5 genannten Personen überdies nur dann, wenn sie gegenüber dem Versicherten im Sinne des § 141 ABGB unterhaltsberechtigt sind und sie und der Versicherte ihren Wohnsitz im Inland haben. Die ständige Hausgemeinschaft besteht weiter, wenn sich das Kind nur vorübergehend oder wegen schulmäßiger (beruflicher) Ausbildung oder zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält. Das gleiche gilt, wenn sich das Kind auf Veranlassung des Versicherten und überwiegend auf dessen Kosten oder auf Anordnung der Jugendfürsorge oder des Vormundschafts- (Pflegschafts-)gerichtes in Pflege eines Dritten befindet.
+(3) Der Kinderzuschuß ist auch nach Vollendung des 18. Lebensjahres, jedoch nur auf besonderen Antrag zu gewähren oder weiterzugewähren, wenn und solange das Kind
+- 1. sich in einer Schul- oder Berufsausbildung befindet, die seine Arbeitskraft überwiegend beansprucht, längstens bis zur Vollendung des 27. Lebensjahres; die Kindeseigenschaft von Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, verlängert sich nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, betreiben;
+- 2. seit der Vollendung des 18. Lebensjahres oder seit dem Ablauf des in Z. 1 genannten Zeitraumes infolge Krankheit oder Gebrechens erwerbsunfähig ist.
+
 ## § 106
 <!-- {"label":"§ 106","id":"NOR12095592","since":"1973-01-01","amended_by":"BGBl. Nr. 35/1973"} -->
 
@@ -710,6 +737,25 @@ Zur Inanspruchnahme der Leistungen aus den Versicherungsfällen der Krankheit un
 (3) Der Betrag nach Abs. 2 wird an den gezahlt, der die Kosten der Bestattung getragen hat. Bleibt ein Überschuß, so sind die in Abs. 4 genannten Personen in der dort angeführten Reihenfolge unter den dort bezeichneten Voraussetzungen bezugsberechtigt. Fehlen solche Berechtigte, so verbleibt der Überschuß der Versicherungsanstalt.
 (4) Wurden die Bestattungskosten auf Grund gesetzlicher, satzungsmäßiger oder vertraglicher Verpflichtung von anderen Personen als dem Ehegatten, den leiblichen Kindern, den Wahlkindern und den Stiefkindern, dem Vater, der Mutter, den Geschwistern bestritten, so gebührt der Teilersatz der Bestattungskosten zur Gänze diesen Personen in der angeführten Reihenfolge, wenn sie mit dem Verstorbenen zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben.
 (5) In den Fällen des Abs. 1 kann die Versicherungsanstalt unter Bedachtnahme auf die Familienverhältnisse des Verstorbenen und die wirtschaftliche Lage der Hinterbliebenen einen Zuschuß zu den Kosten der Überführung des Leichnams an den Ort des Wohnsitzes des Verstorbenen gewähren oder die Überführungskosten in voller Höhe übernehmen.
+
+## § 113
+<!-- {"label":"§ 113","id":"NOR12095599","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+
+**Rente der früheren Ehefrau (des früheren Ehemannes)**
+§ 113. (1) Die Bestimmungen über den Anspruch auf Witwen(Witwer)rente und das Ausmaß der Witwen(Witwer)rente – ausgenommen die Bestimmungen des § 112 Abs. 3 und 4 – gelten, soweit im folgenden nichts anderes bestimmt ist, sinngemäß für die frühere Ehefrau (den früheren Ehemann) des (der) verstorbenen Versicherten, wenn dieser (diese) zur Zeit seines (ihres) Todes aufgrund eines gerichtlichen Urteiles, eines gerichtlichen Vergleiches oder einer vor der Auflösung oder Nichtigerklärung der Ehe schriftlich eingegangenen Verpflichtung für den Lebensunterhalt seiner früheren Ehefrau (ihres früheren Ehemannes) aufzukommen oder dazu beizutragen hatte.
+(2) Die Witwen(Witwer)rente gebührt der früheren Ehefrau (dem früheren Ehemann) nur auf Antrag. Sie fällt, wenn der Antrag nicht innerhalb von drei Monaten nach dem Tod des (der) Versicherten gestellt wird, mit dem der Antragstellung folgenden Monatsersten, wenn der Antrag an einem Monatsersten gestellt wird, mit diesem Tage an.
+(3) Hat die frühere Ehefrau (der frühere Ehemann) gegen den verstorbenen Versicherten (die verstorbene Versicherte) nur einen befristeten Anspruch auf Unterhaltsleistungen gehabt, so besteht der Anspruch auf Witwen(Witwer)rente längstens bis zum Ablauf der Frist.
+(4) Die Witwen(Witwer)rente wird – wenn nicht die Voraussetzungen des Abs. 7 gegeben sind – mit dem Betrag gewährt, der dem gegen den (die) Versicherten (Versicherte) zur Zeit seines (ihres) Todes bestehenden Anspruch auf Unterhalt (Unterhaltsbeitrag), vermindert um einen der (dem) Anspruchsberechtigten nach dem (der) Versicherten gebührenden Versorgungsbezug, entspricht; sie darf die Höhe der der Witwe (dem Witwer) des (der) Versehrten unter Bedachtnahme auf die Bestimmung des § 116 gebührenden Witwen(Witwer)rente nicht übersteigen. Der der Bemessung der Witwen(Witwer)rente zugrunde gelegte Unterhaltsbeitrag ändert sich jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz, um den sich bei Bundesbeamten des Dienststandes das Gehalt der Gehaltsstufe 2 der Dienstklasse V nach dem Gehaltsgesetz 1956 einschließlich einer allfälligen Teuerungszulage ändert.
+(5) Eine Erhöhung der Unterhaltsleistungen durch gerichtlichen Vergleich oder durch schriftlichen Vertrag ist unbeachtlich, wenn zwischen dem Abschluß des Vergleiches oder des Vertrages und dem Sterbetag des (der) Versicherten nicht mindestens ein Jahr vergangen ist.
+(6) Unterhaltsleistungen, die die Erben des (der) verstorbenen Versicherten aufgrund gesetzlicher Verpflichtungen der früheren Ehefrau (dem früheren Ehemann) erbringen, sind auf die Witwen(Witwer)rente der früheren Ehefrau (des früheren Ehemannes) anzurechnen.
+(7) Abs. 4 erster Halbsatz ist nicht anzuwenden, wenn
+- a) das auf Scheidung lautende Urteil den Ausspruch nach § 61 Abs. 3 des Ehegesetzes enthält,
+- b) die Ehe mindestens fünfzehn Jahre gedauert hat,
+- c) die Frau (der Mann) im Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles das 40. Lebensjahr vollendet hat und
+- d) der Dienstunfall (die Berufskrankheit), durch den (die) der Tod des (der) Versicherten verursacht wurde, im Zeitpunkt der Rechtskraft des Scheidungsurteiles bereits eingetreten war.
+Die unter lit. c genannte Voraussetzung entfällt, wenn
+  - aa) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
+  - bb) nach dem Tod des Mannes (der Frau) eine Waisenrente für ein Kind im Sinne des § 56 Abs. 2 Z 2 und Abs. 3 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 56 Abs. 2 Z 6) mit dem anderen Elternteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
 
 ## § 114
 <!-- {"label":"§ 114","id":"NOR12095600","since":"1981-06-01","amended_by":"BGBl. Nr. 285/1981"} -->
