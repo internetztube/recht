@@ -23,7 +23,7 @@ language_status: "official"
 (2) Die Gebühren sind entweder feste Gebühren oder Hundert(Tausend)satzgebühren. Als feste Gebühren gelten auch die mit einem bestimmten Betrag festgesetzten Pauschalgebühren.
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR12039591","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR12039225","since":"1998-01-01","amended_by":"BGBl. I Nr. 127/1997"} -->
 
 Entstehung der Gebührenpflicht
 § 2. Der Anspruch des Bundes auf die Gebühr wird, soweit im folgenden nichts anderes bestimmt wird, begründet:
@@ -48,10 +48,10 @@ außerstreitigen Verfahren mit der Zustellung der Entscheidung an den Unterhalts
 Bücher oder Register mit der Vornahme der Eintragung; in den Fällen der Selbstberechnung der Grunderwerbsteuer (§ 11 Grunderwerbsteuergesetz 1987) wird der Anspruch des Bundes auf die Eintragungsgebühr nach Tarifpost 9 lit. b Z 1 bis 3 zu dem für die Fälligkeit der Grunderwerbsteuer maßgebenden Zeitpunkt begründet;
 - 5. hinsichtlich der Gebühren für die gerichtliche Hinterlegung von
 Urkunden (§§ 434 bis 437, 451 Abs. 2 ABGB), die pfandweise Beschreibung (§§ 90 bis 95 EO) sowie die Einreihung der Protokollsabschrift über den Zuschlag (§ 183 EO) mit der Bewilligung;
-- 6. hinsichtlich der Pauschalgebühren, die in Tarifpost 14 Z 1 und 2
-angeführt sind, mit der Abgabe der Erledigung des Antrages an die Geschäftsstelle zur Ausfertigung;
-- 7. hinsichtlich der in Tarifpost 14 Z 4 und 5 angeführten Anträge
-mit deren Überreichung; bei Protokollaranträgen mit dem Beginn der Niederschrift;
+- 6. hinsichtlich der Pauschalgebühren, die in Tarifpost 14 Z 1, 2
+und 7 angeführt sind, mit der Abgabe der Erledigung des Antrags an die Geschäftsstelle zur Ausfertigung;
+- 7. hinsichtlich der in Tarifpost 14 Z 4, 5 und 6 angeführten
+Anträge mit deren Überreichung, bei Protokollaranträgen mit dem Beginn der Niederschrift;
 - 8. bei Abschriften (Duplikaten, Abschriften aus der Urkundensammlung und den Hilfsverzeichnissen, der Urkundensammlung des Firmenbuchs sowie aus den Firmenbuch- und Schiffsregisterakten), Amtsbestätigungen (Zeugnissen) sowie bei Grundbuchs-, Firmenbuch- und Schiffsregisterauszügen mit deren Bestellung (Veranlassung);
 - 9. bei allen sonstigen Amtshandlungen und Verfahren mit deren
 Beginn.
@@ -117,13 +117,15 @@ Elektronischer Rechtsverkehr
 (4) Vorgänge nach § 89k Abs. 3 GOG sind gebührenfrei.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR12035849","since":"1992-01-01","amended_by":"BGBl. Nr. 694/1991"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR12039226","since":"1998-01-01","amended_by":"BGBl. I Nr. 127/1997"} -->
 
 IV. Zahlungspflicht
 § 7. (1) Zahlungspflichtig sind, soweit für die einzelnen Verfahrensarten nicht besondere Bestimmungen bestehen:
 - 1. bei zivilgerichtlichen Verfahren und Exekutionsverfahren der Antragsteller (Kläger, Rechtsmittelwerber, betreibender Gläubiger);
 bei prätorischen Vergleichen (§ 433 ZPO) und Vereinbarungen nach § 55a Abs. 2 EheG jedoch beide vertragschließenden Parteien ohne Rücksicht auf entgegenstehende Abreden;
-- 2. bei Eingaben und den die Eingaben vertretenden Protokollen die einschreitende Partei;
+- 2. bei Eingaben und den die Eingaben vertretenden Protokollen die einschreitende Partei (Ausnahme Z 2b);
+- 2a. bei Eintragungen der Zugehörigkeit einer Genossenschaft zu einem Revisionsverband oder zu einer sonstigen Revisionseinrichtung oder der Befreiung einer Genossenschaft von der Verbandspflicht sowie der Durchführung der Revision, die betroffene Gesellschaft;
+- 2b. bei Eingaben und den die Eingaben vertretenden Protokollen, mit denen eine in Z 2a angeführte Eintragung begehrt wird, die betroffene Genossenschaft;
 - 3. bei Abschriften (Duplikaten, Abschriften aus der Urkundensammlung und den Hilfsverzeichnissen, der Urkundensammlung des Firmenbuchs sowie aus den Firmenbuch- und Schiffsregisterakten), Amtsbestätigungen (Zeugnissen) sowie bei Grundbuchs-, Firmenbuch- und Schiffsregisterauszügen (Ergänzungen, Abschriften) derjenige, der darum ansucht oder in dessen Interesse diese Schriftstücke ausgestellt werden;
 - 4. bei anderen Amtshandlungen derjenige, der die Amtshandlung veranlaßt hat oder in dessen Interesse sie stattfindet.
 (2) Die Vertreter der Parteien sowie die sonstigen am Verfahren Beteiligten haften für die Gerichtsgebühren nicht, sofern nichts anderes gesetzlich festgelegt ist.
@@ -201,7 +203,7 @@ Besondere Bestimmungen
 (5) Bei Streitigkeiten über die Aufhebung eines Schiedsspruches (§§ 595 ff. ZPO, Artikel XXIII und XXV EGZPO) ist, mit der aus § 18 Abs. 2 Z 3 sich ergebenden Einschränkung, der Wert des Gegenstandes des im Schiedsspruch entschiedenen Streites maßgebend.
 
 ## Art. 1 § 16
-<!-- {"label":"Art. 1 § 16","id":"NOR12037863","since":"1994-12-01","amended_by":"BGBl. Nr. 912/1994"} -->
+<!-- {"label":"Art. 1 § 16","id":"NOR12039228","since":"1998-01-01","amended_by":"BGBl. I Nr. 130/1997"} -->
 
 Bewertung einzelner Streitigkeiten
 § 16. Die Bemessungsgrundlage beträgt:
@@ -374,7 +376,7 @@ D. ÄNDERUNG DER GEBÜHRENPFLICHT. RÜCKZAHLUNG VON GEBÜHREN
 (4) Der Anspruch auf Rückzahlung erlischt fünf Jahre nach Ablauf des Kalenderjahrs, in dem die Gebühr entrichtet wurde.
 
 ## Art. 1 § 31
-<!-- {"label":"Art. 1 § 31","id":"NOR12037801","since":"1994-08-27","amended_by":"BGBl. Nr. 682/1994"} -->
+<!-- {"label":"Art. 1 § 31","id":"NOR12039876","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 E. FEHLBETRÄGE UND HAFTUNG
 § 31. (1) Wird der Anspruch des Bundes auf eine Gebühr mit der Überreichung der Eingabe (§ 2 Z 1 lit. a bis c, e, h, Z 2 und 7) begründet und ist die Gebühr nicht oder nicht vollständig beigebracht worden oder die Einziehung erfolglos geblieben, so ist von den zur Zahlung verpflichteten Personen neben der fehlenden Gebühr ein Mehrbetrag von 50% des ausstehenden Betrages zu erheben; der Mehrbetrag darf jedoch 3 000 S nicht übersteigen.
@@ -393,7 +395,7 @@ Neufestsetzung von Gebühren und Bemessungsgrundlagen
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 5 Millionen Schilling sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR12039594","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR12039877","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 F. EINBRINGUNG
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -1193,7 +1195,7 @@ Inkrafttreten, Übergangsbestimmungen, Aufhebungen, Vollziehung
 (Anm.: Z 2 bis Z 21 betreffen andere Rechtsvorschriften)
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR12160336","since":"1997-09-13"} -->
+<!-- {"label":"Art. 12","id":"NOR12160363","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
 
 Artikel XII
 Inkrafttreten, Übergangsbestimmungen
