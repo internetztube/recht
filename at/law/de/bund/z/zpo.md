@@ -4112,10 +4112,10 @@ In Rechtsstreitigkeiten aus Wechseln findet die Wiedereinsetzung in den vorigen 
 (2) Die von einer Partei wirksam vorgenommene gerichtliche Aufkündigung kann gegen dieselbe von der anderen Partei in Vollzug gesetzt werden.
 
 ## § 562
-<!-- {"label":"§ 562","id":"NOR12020708","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 562","id":"NOR12039902","since":"1997-03-01","amended_by":"BGBl. I Nr. 22/1997"} -->
 
-§. 562.
-(1) Die gerichtliche Aufkündigung kann mittels Schriftsatz oder mündlich angebracht werden. Der Schriftsatz oder das über die Aufkündigung aufgenommene Protokoll hat insbesondere die Bezeichnung des Bestandgegenstandes, die Angabe des Zeitpunktes, in welchem der Bestandvertrag endigen soll, und endlich den Antrag zu enthalten, dem Gegner aufzutragen, entweder den Bestandgegenstand zur bestimmten Zeit bei sonstiger Execution zu übergeben oder zu übernehmen, oder gegen die Aufkündigung seine Einwendungen bei Gericht anzubringen. Zur Anbringung der Einwendungen ist eine Frist von vierzehn Tagen zu bestimmen.
+**§. 562.**
+(1) Die gerichtliche Aufkündigung kann mittels Schriftsatz oder mündlich angebracht werden. Der Schriftsatz oder das über die Aufkündigung aufgenommene Protokoll hat insbesondere die Bezeichnung des Bestandgegenstandes, die Angabe des Zeitpunktes, in welchem der Bestandvertrag endigen soll, und endlich den Antrag zu enthalten, dem Gegner aufzutragen, entweder den Bestandgegenstand zur bestimmten Zeit bei sonstiger Execution zu übergeben oder zu übernehmen, oder gegen die Aufkündigung seine Einwendungen bei Gericht anzubringen. Zur Anbringung der Einwendungen ist eine Frist von vier Wochen zu bestimmen.
 (2) Aufkündigungen, welche diesen Vorschriften nicht entsprechen oder bei einem unzuständigen Gerichte angebracht werden, sind, falls nicht der vorhandene Mangel gemäß §. 84 behoben werden kann, von amtswegen durch Beschluss zurückzuweisen.
 
 ## § 563
@@ -4133,12 +4133,12 @@ In Rechtsstreitigkeiten aus Wechseln findet die Wiedereinsetzung in den vorigen 
 (2) Erfolgt dennoch die Zustellung in den Fällen des §. 560 Z 1 und 2 erst nach Ablauf der daselbst bestimmten Kündigungsfristen, so ist die Aufkündigung dennoch wirksam, wenn gegen den gerichtlichen Auftrag binnen der dazu anberaumten Frist Einwendungen nicht angebracht werden.
 
 ## § 567
-<!-- {"label":"§ 567","id":"NOR12020713","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+<!-- {"label":"§ 567","id":"NOR12039903","since":"1997-03-01","amended_by":"BGBl. I Nr. 22/1997"} -->
 
 Auftrag zur Übergabe oder Übernahme des
 Bestandgegenstandes.
 §. 567.
-(1) Bei Bestandverträgen, welche ohne vorhergegangene Aufkündigung nach Ablauf einer bestimmten Zeit erlöschen, kann jede Partei noch vor Ablauf der Bestandzeit eine gerichtliche Verfügung beantragen, mittels welcher dem Gegner aufgetragen wird, den Bestandgegenstand zur bestimmten Zeit bei sonstiger Execution zu übergeben oder zu übernehmen, oder gegen diesen Auftrag binnen vierzehn Tagen Einwendungen bei Gericht anzubringen.
+(1) Bei Bestandverträgen, welche ohne vorhergegangene Aufkündigung nach Ablauf einer bestimmten Zeit erlöschen, kann jede Partei noch vor Ablauf der Bestandzeit eine gerichtliche Verfügung beantragen, mittels welcher dem Gegner aufgetragen wird, den Bestandgegenstand zur bestimmten Zeit bei sonstiger Execution zu übergeben oder zu übernehmen, oder gegen diesen Auftrag binnen vier Wochen Einwendungen bei Gericht anzubringen.
 (2) Wenn das Bestandverhältnis für mehr als sechs Monate eingegangen ist, kann dieser Antrag nur in den letzten sechs Monaten gestellt werden.
 (3) Die Bestimmung des §. 564 Absatz 1 ist auch auf die Zustellung solcher Anträge anzuwenden.
 (4) Bedarf es zur Aufhebung des Bestandvertrages einer Aufkündigung, so kann der Anspruch auf Übergabe oder Übernahme des Bestandgegenstandes schon vor Ablauf der Kündigungsfrist mittels Klage geltend gemacht und auch die Kündigung mit der Klage verbunden werden.
