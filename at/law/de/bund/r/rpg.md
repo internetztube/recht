@@ -230,7 +230,7 @@ Auszahlung
 § 28. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40012275","since":"2000-08-01","amended_by":"BGBl. I Nr. 109/2000"} -->
+<!-- {"label":"§ 29","id":"NOR40012276","since":"2000-10-26","amended_by":"BGBl. I Nr. 109/2000"} -->
 
 Aufhebung von Rechtsvorschriften,
 Inkrafttreten und Vollziehung
@@ -238,6 +238,7 @@ Inkrafttreten und Vollziehung
 (2) In der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 treten in Kraft:
 - 1. § 19 samt Überschrift mit Wirksamkeit vom 1. September 1996,
 - 2. § 14 Abs. 3, § 17, § 18 und § 20 mit Wirksamkeit vom 1. Juni 1997.
+(2a) § 1 Abs. 3, § 22, § 27 und § 29 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2000 treten mit 1. August 2000 in Kraft.
 (3) Folgende Rechtsvorschriften werden aufgehoben:
 - 1. §§ 16 und 17 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896,
 - 2. das Gesetz RGBl. Nr. 1/1911 über die Gerichtspraxis der nicht im richterlichen Vorbereitungsdienste stehenden Rechtspraktikanten und
