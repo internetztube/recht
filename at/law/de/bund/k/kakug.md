@@ -679,6 +679,16 @@ Hauptstück E.
 Gemeinsame Bestimmungen.
 § 42. Bewilligungen und Genehmigungen sowie deren Zurücknahme, ferner die Bestellung oder Abberufung leitender Ärzte, die die Landesbehörden auf Grund der einschlägigen Bestimmungen der Ausführungsgesetze der Länder zu diesem Teil dieses Bundesgesetzes erteilen beziehungsweise verfügen, sind dem Landeshauptmann unverzüglich bekanntzugeben. Bewilligungen und Genehmigungen sowie deren Zurücknahme sind überdies unverzüglich der Strukturkommission (§ 59c) bekannt zu geben.
 
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR40029741","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
+
+**Hauptstück F**
+**Kuranstalten**
+**Definitionen**
+§ 42a. (1) Kuranstalten sind Einrichtungen, die der stationären oder ambulanten Anwendung medizinischer Behandlungsarten dienen, die sich aus einem ortsgebundenen natürlichen Heilvorkommen oder dessen Produkten im Sinne des Abs. 2 ergeben.
+(2) Natürliche Heilvorkommen sind ortsgebundene natürliche Vorkommen, die auf Grund besonderer Eigenschaften und ohne Veränderung ihrer natürlichen Zusammensetzung eine wissenschaftlich anerkannte Heilwirkung ausüben oder erwarten lassen.
+(3) Neben den in Abs. 1 genannten Behandlungsarten ist in Kuranstalten auch die Anwendung solcher Zusatztherapien zulässig, die zur Ergänzung der Kurbehandlung nach ärztlicher Anordnung angewendet werden und bei denen nach dem Stand der medizinischen Wissenschaft davon auszugehen ist, dass die ärztliche Aufsicht über den Betrieb ausreicht, um schädliche Wirkungen auf das Leben oder die Gesundheit der behandelten Personen auszuschließen. Die Behandlung im Rahmen von Zusatztherapien hat nach den Grundsätzen und anerkannten Methoden der medizinischen Wissenschaft zu erfolgen.
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12130403","since":"1997-01-01","amended_by":"BGBl. Nr. 751/1996"} -->
 
@@ -909,19 +919,20 @@ Die Strukturkommission kann auf Vorschlag des beim ÖBIG eingerichteten Transpla
 
 Hauptstück E.
 Sanitäre Aufsicht.
-§ 60. (1) Die Bezirksverwaltungsbehörden haben unter Beiziehung der ihnen als Gesundheitsbehörde beigegebenen oder zur Verfügung stehenden Amtsärzte in den Krankenanstalten ihres örtlichen Wirkungsbereiches die Einhaltung der sanitären Vorschriften, die auf Grund des Ersten Teiles dieses Bundesgesetzes erlassen werden, zu überwachen.
-(2) Organen der örtlich zuständigen Bezirksverwaltungsbehörde ist jederzeit - bei Krankenanstalten in der Betriebsform selbständiger Ambulatorien während der Betriebszeit - auch unangemeldet zu allen Räumlichkeiten, Apparaten, sonstigen Anlagen und Einrichtungen der Krankenanstalten Zutritt zu gewähren. Auf ihr Verlangen ist diesen Organen in alle Unterlagen Einsicht zu gewähren, die den Betrieb der Anstalt betreffen. Die Einsicht nehmenden Organe sind auch berechtigt, von den eingesehenen Unterlagen kostenlos Abschriften und Kopien herzustellen.
-(3) Erlangt eine Bezirksverwaltungsbehörde davon Kenntnis, daß in einer Krankenanstalt ihres örtlichen Wirkungsbereiches sanitäre Vorschriften im Sinne des Abs. 1 verletzt werden bzw. verletzt wurden, so hat sie hievon unverzüglich den Landeshauptmann zu benachrichtigen. Ist nach den der Bezirksverwaltungsbehörde bekanntgewordenen Umständen damit zu rechnen, daß eine Gefährdung des Lebens oder der Gesundheit von Pfleglingen einer Krankenanstalt gegeben ist, so hat sie unverzüglich eine Einschau in der Krankenanstalt gemäß Abs. 2 vorzunehmen und dem Landeshauptmann hievon zu berichten.
+§ 60. (1) Die Bezirksverwaltungsbehörden haben unter Beiziehung der ihnen als Gesundheitsbehörde beigegebenen oder zur Verfügung stehenden Amtsärzte in den Krankenanstalten und Kuranstalten ihres örtlichen Wirkungsbereiches die Einhaltung der sanitären Vorschriften, die auf Grund des Ersten Teiles dieses Bundesgesetzes erlassen wurden, zu überwachen.
+(2) Organen der örtlich zuständigen Bezirksverwaltungsbehörden ist jederzeit - bei Krankenanstalten in der Betriebsform selbständiger Ambulatorien und Kuranstalten während der Betriebszeit - auch unangemeldet zu allen Räumlichkeiten, Apparaten, sonstigen Anlagen und Einrichtungen der Krankenanstalt bzw. Kuranstalt Zutritt zu gewähren. Auf ihr Verlangen ist diesen Organen in alle Unterlagen Einsicht zu gewähren, die den Betrieb der Anstalt betreffen. Die Einsicht nehmenden Organe sind auch berechtigt, von den eingesehenen Unterlagen kostenlos Abschriften und Kopien herzustellen.
+(3) Erlangt eine Bezirksverwaltungsbehörde davon Kenntnis, dass in einer Krankenanstalt oder Kuranstalt ihres örtlichen Wirkungsbereiches sanitäre Vorschriften im Sinne des Abs. 1 verletzt werden bzw. verletzt wurden, so hat sie hievon unverzüglich den Landeshauptmann zu benachrichtigen. Ist nach den der Bezirksverwaltungsbehörde bekannt gewordenen Umständen damit zu rechnen, dass eine Gefährdung des Lebens oder der Gesundheit von Pfleglingen einer Krankenanstalt bzw. Kurgästen einer Kuranstalt gegeben ist, so hat sie unverzüglich eine Einschau in der Krankenanstalt bzw. Kuranstalt gemäß Abs. 2 vorzunehmen und dem Landeshauptmann hievon zu berichten.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40029746","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
-§ 61. Werden in einer Krankenanstalt sanitäre Vorschriften im Sinne des § 60 Abs. 1 verletzt, so hat der Landeshauptmann dem Leiter der Anstalt die eheste Beseitigung der Mißstände mit Bescheid aufzutragen. Im Wiederholungsfalle sowie dann, wenn derartige anders nicht zu behebende gesundheitliche Mißstände vorliegen, daß die Krankenanstalt den Anforderungen der öffentlichen Gesundheitspflege nicht mehr entspricht, kann der Landeshauptmann die Weiterführung des Betriebes einer Krankenanstalt untersagen.
+§ 61. Werden in einer Krankenanstalt oder Kuranstalt sanitäre Vorschriften im Sinne des § 60 Abs. 1 verletzt, so hat der Landeshauptmann dem Rechtsträger die eheste Beseitigung der Missstände mit Bescheid aufzutragen. Im Wiederholungsfall sowie dann, wenn derartige anders nicht zu behebende gesundheitliche Missstände vorliegen, dass die Krankenanstalt oder Kuranstalt den Anforderungen der Gesundheitspflege nicht mehr entspricht, kann der Landeshauptmann die teilweise oder gänzliche Weiterführung des Betriebes einer Krankenanstalt oder Kuranstalt untersagen.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40029747","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
-§ 62. Wer Amtshandlungen im Sinne des § 60 Abs. 2 zu verhindern oder zu beeinträchtigen sucht, begeht, sofern die Tat nicht nach einer anderen Vorschrift mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung, die mit einer Geldstrafe bis zu 2180 Euro oder mit Arrest bis zu einem Monat zu ahnden ist. Liegen schwerwiegende Umstände vor, so kann sowohl eine Geldstrafe als auch eine Arreststrafe verhängt werden.
+§ 62. (1) Wer Amtshandlungen im Sinne des § 60 Abs. 2 verhindert oder beeinträchtigt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 180 € zu bestrafen.
+(2) Der Versuch ist strafbar.
 
 ## § 62a
 <!-- {"label":"§ 62a","id":"NOR12130424","since":"1982-06-19","amended_by":"BGBl. Nr. 273/1982"} -->
@@ -988,7 +999,7 @@ zum Zwecke der Transplantation
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40029749","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
 
-§ 67. (1) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich der im Ersten Teil dieses Bundesgesetzes enthaltenen Angelegenheiten ist der Bundeskanzler betraut.
+§ 67. (1) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich der im Ersten Teil und im § 63a dieses Bundesgesetzes enthaltenen Angelegenheiten ist der Bundesminister für soziale Sicherheit und Generationen betraut.
 (2) Mit der Vollziehung
 - 1. der §§ 43 und 44 ist, soweit damit Angelegenheiten der Universitätskliniken geregelt werden, der Bundesminister für Bildung, Wissenschaft und Kultur, soweit damit Angelegenheiten der Bundes-Hebammenakademien geregelt werden, der Bundesminister für soziale Sicherheit und Generationen,
 - 2. des § 46 ist der Bundesminister für Bildung, Wissenschaft und Kultur im Einvernehmen mit dem Bundesminister für Finanzen,
@@ -1087,3 +1098,16 @@ betraut.
 (5) Der 1. und der 2. Titel treten mit Ablauf des 31. Dezember 2004 außer Kraft.
 (6) Der 3. Titel tritt mit 1. Jänner 2005 in Kraft.
 (7) Mit der Vollziehung des 2. Titels ist der Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+
+## Art. 21
+<!-- {"label":"Art. 21","id":"NOR40029752","since":"2002-04-20"} -->
+
+**Artikel 21**
+**Änderung des Krankenanstaltengesetzes**
+**(Anm.: aus BGBl. I Nr. 65/2002, zu den §§ 42a, 42b, 42c, 42d und 63a, BGBl. Nr. 1/1957)**
+Das Krankenanstaltengesetz, BGBl. Nr. 1/1957, zuletzt geändert durch die Bundesgesetze BGBl. I Nr. 5/2001 und BGBl. I Nr. 136/2001, wird wie folgt geändert:
+**Titel 1**
+(Anm.: es folgen die Novellierungsanweisungen)
+**Titel 2**
+(1) Titel 1 tritt mit 1. Jänner 2002, jedoch nicht vor dem der Kundmachung des Verwaltungsreformgesetzes 2001, BGBl. I Nr. 65/2002, folgenden Tag in Kraft.
+(2) Die Länder haben die Ausführungsbestimmungen zu Titel 1 Z 2 und 4 innerhalb eines Jahres nach dem genannten In-Kraft-Tretens-Zeitpunkt zu erlassen.
