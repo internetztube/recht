@@ -13,7 +13,7 @@ language_status: "official"
 # Vereinfachtes Genehmigungsverfahren für Betriebsanlagen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12088120","since":"1996-10-09","amended_by":"BGBl. Nr. 543/1996"} -->
+<!-- {"label":"§ 1","id":"NOR12091101","since":"1999-02-01","amended_by":"BGBl. II Nr. 19/1999"} -->
 
 § 1. Folgende Arten von Betriebsanlagen sind dem vereinfachten Verfahren gemäß § 359b Abs. 1 GewO 1994 zu unterziehen:
 - 1. Betriebsanlagen zur Ausübung des Gastgewerbes gemäß § 142 Abs. 1 Z 2 bis 4 GewO 1994, in denen bis zu
@@ -37,27 +37,25 @@ oder
 oder
   - c) für höchstens so viele gewerblich genutzte Fahrzeuge (Kraftfahrzeuge oder Anhänger), wie sich aus dem Umrechnungsschlüssel „ein Fahrzeug gemäß lit. b entspricht zwei Fahrzeugen gemäß lit. a“ ergibt,
 die nur an Werktagen in der Zeit von 6 Uhr bis 22 Uhr bestimmungsgemäß verwendet werden, einschließlich der erforderlichen Bereiche für die Wartungsarbeiten an den abgestellten Fahrzeugen;
-- 11. Gasflächenversorgungsleitungsnetze mit einem Vordruckbereich bis einschließlich 0,4 MPa;
-- 12. Anlagen zur Herstellung von Betonwaren bis zu einer täglichen Verarbeitungsmenge von 5 t Zement;
-- 13. Anlagen zur Erzeugung von Kunststeinen bis zu einer täglichen Verarbeitungsmenge von 1 t Zement;
-- 14. Anlagen zur Be- oder Verarbeitung von Metallen überwiegend mittels spanabhebender Einrichtungen in einer Maschinenhalle;
-- 15. Anlagen zur Erzeugung oder Instandsetzung von Kommunikationsgeräten (Sende-, Empfangs- und Übertragungseinrichtungen) mit höchstens
+- 11. Anlagen zur Herstellung von Betonwaren bis zu einer täglichen Verarbeitungsmenge von 5 t Zement;
+- 12. Anlagen zur Erzeugung von Kunststeinen bis zu einer täglichen Verarbeitungsmenge von 1 t Zement;
+- 13. Anlagen zur Be- oder Verarbeitung von Metallen überwiegend mittels spanabhebender Einrichtungen in einer Maschinenhalle;
+- 14. Anlagen zur Erzeugung oder Instandsetzung von Kommunikationsgeräten (Sende-, Empfangs- und Übertragungseinrichtungen) mit höchstens
 20 Bearbeitungsplätzen;
-- 16. Anlagen zur Bearbeitung von tafelförmigen Metallen, in denen Abkantpressen bis zu einer Bearbeitungsbreite von 3,2 m eingesetzt werden (Bauspengleranlagen);
-- 17. Anlagen zur Erzeugung oder Instandhaltung von chirurgischen und medizinischen Instrumenten mit höchstens
+- 15. Anlagen zur Bearbeitung von tafelförmigen Metallen, in denen Abkantpressen bis zu einer Bearbeitungsbreite von 3,2 m eingesetzt werden (Bauspengleranlagen);
+- 16. Anlagen zur Erzeugung oder Instandhaltung von chirurgischen und medizinischen Instrumenten mit höchstens
 20 Bearbeitungsplätzen;
-- 18. Anlagen zur Herstellung oder Instandhaltung von Booten mit einem monatlichen Rohmaterialeinsatz von höchstens 10 t;
-- 19. Anlagen zur Verarbeitung von Textilien zu Kleidern, Wäschewaren oder Miederwaren mit höchstens 30 selbständigen Nähvorrichtungen in Gebäuden, in denen sich keine Wohnungen befinden;
-- 20. Anlagen zur kürschner- oder säcklermäßigen Bearbeitung von Fellen mit höchstens 20 selbständigen Nähvorrichtungen in Gebäuden, in denen sich keine Wohnungen befinden;
-- 21. Anlagen zur Herstellung oder Instandsetzung von Schuhwerk und Lederwaren mit höchstens 20 Maschinen zur Verbindung der einschlägigen Materialien;
-- 22. Anlagen zur Herstellung von Spielzeug mit Ausnahme von elektrisch betriebenem Spielzeug und von Chemiekästen;
-- 23. Anlagen zur Lagerung von Malerei- und Anstrichbetriebsmitteln bis zu einer Lagerfläche von 125 m2;
-- 24. Anlagen zur Bearbeitung von Natur- oder Kunststein, in denen Steinschneidgeräte mit einer Schneidtiefe von höchstens 12 cm in einer Maschinenhalle verwendet werden;
-- 25. Anlagen zum Entwickeln von Filmen oder Ausarbeiten von Fotografien bis zu einer monatlichen Menge an Entwicklungsgut von 26 000 m;
-- 26. Anlagen zur Reinigung von Tankeinrichtungen mit höchstens zwei Bearbeitungsplätzen;
-- 27. Anlagen zur Herstellung oder Instandsetzung von Waffen mit höchstens 20 Bearbeitungsplätzen;
-- 28. Anlagen zum Einstellen und Betreuen von höchstens 35 fremden Reittieren;
-- 29. Fernwärmeleitungsnetze zur flächenmäßigen Verteilung von Fernwärme.
+- 17. Anlagen zur Herstellung oder Instandhaltung von Booten mit einem monatlichen Rohmaterialeinsatz von höchstens 10 t;
+- 18. Anlagen zur Verarbeitung von Textilien zu Kleidern, Wäschewaren oder Miederwaren mit höchstens 30 selbständigen Nähvorrichtungen in Gebäuden, in denen sich keine Wohnungen befinden;
+- 19. Anlagen zur kürschner- oder säcklermäßigen Bearbeitung von Fellen mit höchstens 20 selbständigen Nähvorrichtungen in Gebäuden, in denen sich keine Wohnungen befinden;
+- 20. Anlagen zur Herstellung oder Instandsetzung von Schuhwerk und Lederwaren mit höchstens 20 Maschinen zur Verbindung der einschlägigen Materialien;
+- 21. Anlagen zur Herstellung von Spielzeug mit Ausnahme von elektrisch betriebenem Spielzeug und von Chemiekästen;
+- 22. Anlagen zur Lagerung von Malerei- und Anstrichbetriebsmitteln bis zu einer Lagerfläche von 125 m2;
+- 23. Anlagen zur Bearbeitung von Natur- oder Kunststein, in denen Steinschneidgeräte mit einer Schneidtiefe von höchstens 12 cm in einer Maschinenhalle verwendet werden;
+- 24. Anlagen zum Entwickeln von Filmen oder Ausarbeiten von Fotografien bis zu einer monatlichen Menge an Entwicklungsgut von 26 000 m;
+- 25. Anlagen zur Reinigung von Tankeinrichtungen mit höchstens zwei Bearbeitungsplätzen;
+- 26. Anlagen zur Herstellung oder Instandsetzung von Waffen mit höchstens 20 Bearbeitungsplätzen;
+- 27. Anlagen zum Einstellen und Betreuen von höchstens 35 fremden Reittieren;
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12083815","since":"1994-11-01"} -->
