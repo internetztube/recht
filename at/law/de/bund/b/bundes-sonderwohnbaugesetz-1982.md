@@ -62,6 +62,11 @@ language_status: "official"
 - 2. kann abgesehen werden, wenn der gesamte überschreitende Baukostenanteil aus Eigenmitteln des Förderungsnehmers
 finanziert wird und sichergestellt ist, daß der Förderungszweck trotzdem erreicht wird.
 
+## § 5b
+<!-- {"label":"§ 5b","id":"NOR12159419","since":"1999-01-01","amended_by":"BGBl. I Nr. 147/1999"} -->
+
+§ 5b. Die Höhe der nach § 5 ermittelten Zuschüsse bleibt gegenüber der bisherigen Vertragslage unverändert, wenn sich der Förderungswerber verpflichtet, eine Verringerung der Annuität durch Zinssatzsenkungen in Form einer Änderung des Vertrages über das Hypothekardarlehen, durch Laufzeitverlängerungen oder durch den Einsatz anderer Finanzierungsmittel den Mietern oder sonstigen Nutzungsberechtigten entgeltmindernd anzurechnen.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12149267","since":"1982-04-16"} -->
 
