@@ -539,6 +539,11 @@ ________________________
 (2) § 4 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 ist weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. Jänner 2002 entsteht. § 4 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 ist auf Waren anzuwenden, für welche die Steuerschuld nach dem 31. Dezember 2001 entsteht.
 (3) In der Zeit vom 1. Jänner 2002 bis 28. Februar 2002 dürfen Zigaretten in Automaten, die noch nicht auf Euro umgestellt sind, abweichend von dem nach § 5 Abs. 3 bestimmten Preis verkauft werden, sofern der Euro-Packungspreis lediglich auf den nächsthöheren oder nächstniedrigeren vollen Schillingpreis umgerechnet wurde.
 
+## § 44e
+<!-- {"label":"§ 44e","id":"NOR40043893","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+§ 44e. § 4 Abs. 3 in der Fassung des BGBl. I Nr. 71/2003 tritt am 1. Jänner 2004 in Kraft.
+
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12053490","since":"1995-01-01"} -->
 

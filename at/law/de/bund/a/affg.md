@@ -13,21 +13,22 @@ language_status: "official"
 # Ausfuhrfinanzierungsförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40010091","since":"2000-07-28","amended_by":"BGBl. I Nr. 64/2000"} -->
+<!-- {"label":"§ 1","id":"NOR40043593","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§ 1. (1) Der Bundesminister für Finanzen wird ermächtigt, bis 31. Dezember 2006 namens des Bundes Haftungen in Form von Garantien für von der Oesterreichischen Kontrollbank Aktiengesellschaft durchzuführende Kreditoperationen (Anleihen, Darlehen, Kredite oder sonstige Verpflichtungen) zu übernehmen, wenn der Erlös der Kreditoperationen
+§ 1. (1) Der Bundesminister für Finanzen wird ermächtigt, bis 31. Dezember 2006 namens des Bundes Haftungen in Form von Garantien für von dem Bevollmächtigten des Bundes gemäß § 5 Abs. 1 Ausfuhrförderungsgesetz 1981, BGBl. Nr. 215/1981, (AFG) durchzuführende Kreditoperationen (Anleihen, Darlehen, Kredite oder sonstige Verpflichtungen) zu übernehmen, wenn der Erlös der Kreditoperationen
 - a) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, für die der Bund die Haftung nach dem Ausfuhrförderungsgesetz 1981, BGBl. Nr. 215, oder dem Ausfuhrförderungsgesetz 1964, BGBl. Nr. 200, in der jeweils geltenden Fassung übernommen hat, oder
 - b) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, die den gesetzlichen Voraussetzungen einer Förderung nach dem Ausfuhrförderungsgesetz 1981, BGBl. Nr. 215, in der jeweils geltenden Fassung entsprechen und für die ein Kreditversicherer die Haftung übernommen hat, oder
 - c) zur vollen oder teilweisen Finanzierung von Beteiligungen oder sonstigen Investitionen im Ausland von Unternehmen im Inland, für die eine Garantie der Finanzierungsgarantie-Gesellschaft mit beschränkter Haftung/Ost-West-Fonds im Rahmen des Garantiegesetzes 1977 in der jeweils geltenden Fassung, der BÜRGES Förderungsbank des Bundesministeriums für wirtschaftliche Angelegenheiten Gesellschaft m. b. H. oder für die eine Haftung einer internationalen Organisation,
 - i) bei der die Republik Österreich Mitglied ist oder
   - ii) die im Finanzierungsbereich oder in der Entwicklungshilfe tätig ist,
 übernommen wurde, oder
-- d) zur Zwischenveranlagung im Rahmen des Exportfinanzierungsverfahrens der Oesterreichischen Kontrollbank Aktiengesellschaft oder
-- e) zur Bezahlung von Verpflichtungen der Oesterreichischen Kontrollbank Aktiengesellschaft, für die Garantien nach diesem Bundesgesetz übernommen worden sind,
+- d) zur Zwischenveranlagung im Rahmen des Exportfinanzierungsverfahrens durch den vom Bund Bevollmächtigten, oder
+- e) zur Bezahlung von Verpflichtungen des vom Bund Bevollmächtigten, für die Garantien nach diesem Bundesgesetz übernommen worden sind,
 dient.
 (2) Die Garantien werden übernommen:
-  - a) Zugunsten der Gläubiger der Oesterreichischen Kontrollbank Aktiengesellschaft für die Erfüllung von deren Verpflichtungen aus Kreditoperationen gemäß Abs. 1;
-  - b) zu Gunsten der Oesterreichischen Kontrollbank Aktiengesellschaft für den Bestand eines bestimmten Austauschverhältnisses zwischen Euro und einer anderen Währung (Kursrisiko) bei Kreditoperationen gemäß Abs. 1 für den jeweiligen Zeitraum, für den der Erlös der Kreditoperation zur Finanzierung gemäß Abs. 1 in Euro verwendet wird; die Garantien gemäß dieses Absatzes können für die gesamte Dauer der Kreditoperation oder jeweils für Teilabschnitte der Laufzeit der Kreditoperation übernommen werden.
+- a) Zugunsten der Gläubiger des vom Bund Bevollmächtigten für die Erfüllung von deren Verpflichtungen aus Kreditoperationen gemäß Abs. 1;
+- b) zu Gunsten des vom Bund Bevollmächtigten für den Bestand eines bestimmten Austauschverhältnisses zwischen Euro und einer anderen Währung (Kursrisiko) bei Kreditoperationen gemäß Abs. 1 für den jeweiligen Zeitraum, für den der Erlös der Kreditoperation zur Finanzierung gemäß Abs. 1 in Euro verwendet wird; die Garantien gemäß dieses Absatzes können für die gesamte Dauer der Kreditoperation oder jeweils für Teilabschnitte der Laufzeit der Kreditoperation übernommen werden.
+(2a) Garantien gemäß Abs. 2 dürfen im Falle eines Wechsels des Bevollmächtigen auch für den bisherigen Bevollmächtigten übernommen werden, soweit dies erforderlich ist, um aus dem Erlös von neu vorzunehmenden Kreditoperationen im Zeitpunkt des Wechsels des Bevollmächtigten bestehende Finanzierungen aufrecht halten zu können. Nach dem Wechsel eines Bevollmächtigungsverhältnisses ist der bisherige Bevollmächtigte verpflichtet, Rückflüsse aus Finanzierungen, einschließlich allfälliger Erträgnisse aus interimistisch erfolgten Veranlagungen, zur Rückzahlung jener Kreditoperationen zu verwenden, deren Erlöse in der Exportfinanzierung eingesetzt wurden.
 (3) Der Bundesminister für Finanzen ist ermächtigt, für jeweils höchstens 20 Milliarden Euro der in Abs. 1 genannten Kreditoperationen (Nettoerlös der Kreditoperation ohne Zinsen und Kosten) die Beschaffungskosten durch Zuschüsse zu vermindern.
 
 ## § 2
@@ -54,22 +55,22 @@ nur übernehmen
 - b) wenn der Euro-Gegenwert einer auf eine andere Währung als Euro lautenden Kreditoperation durch Änderung des Austauschverhältnisses zwischen dieser anderen Währung und Euro am Ende des jeweiligen Zeitraumes, für den der Euro-Gegenwert der Kreditoperation zur Finanzierung gemäß § 1 Abs. 1 verwendet wird, höher ist, als der Euro-Gegenwert der Kreditoperation in dieser anderen Währung am Anfang des genannten Zeitraumes.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12090180","since":"1999-01-01","amended_by":"BGBl. I Nr. 81/1998"} -->
+<!-- {"label":"§ 4","id":"NOR40043594","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§ 4. Ist bei Garantien gemäß § 1 Abs. 2 lit. b der Euro-Gegenwert der Währung der Kreditoperation am Ende des dort genannten Zeitraumes höher als am Anfang dieses Zeitraumes, hat der Bund der Oesterreichischen Kontrollbank Aktiengesellschaft den Differenzbetrag zu vergüten; ist der Euro-Gegenwert der Währung der Kreditoperation am Ende des dort genannten Zeitraumes niedriger als am Anfang dieses Zeitraumes, hat die Oesterreichische Kontrollbank Aktiengesellschaft dem Bund den Differenzbetrag zu vergüten.
+§ 4. Ist bei Garantien gemäß § 1 Abs. 2 lit. b der Euro-Gegenwert der Währung der Kreditoperation am Ende des dort genannten Zeitraumes höher als am Anfang dieses Zeitraumes, hat der Bund dem Bevollmächtigten den Differenzbetrag zu vergüten; ist der Euro-Gegenwert der Währung der Kreditoperation am Ende des dort genannten Zeitraumes niedriger als am Anfang dieses Zeitraumes, hat der vom Bund Bevollmächtigte diesem den Differenzbetrag zu vergüten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12069155","since":"1980-06-28","amended_by":"BGBl. Nr. 268/1980"} -->
+<!-- {"label":"§ 5","id":"NOR40043595","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§ 5. (1) Beträge, die gemäß § 4 von der Österreichischen Kontrollbank Aktiengesellschaft zu vergüten sind, sind laufend einem Konto des Bundes bei der Österreichischen Kontrollbank Aktiengesellschaft unverzinslich gutzuschreiben.
+§ 5. (1) Beträge, die gemäß § 4 von dem vom Bund Bevollmächtigten zu vergüten sind, sind laufend einem Konto des Bundes bei dem Bevollmächtigten des Bundes unverzinslich gutzuschreiben.
 (2) Wird der Bund aus Garantien gemäß § 1 Abs. 2 lit. b in Anspruch genommen, ist das jeweilige Guthaben auf dem Konto des Bundes gemäß Abs. 1 zu verwenden. Ist kein Guthaben vorhanden, hat der Bund sonstige Budgetmittel für diese Zahlungen zur Verfügung zu stellen.
-(3) Das Guthaben des Bundes gemäß Abs. 1 ist im Exportfinanzierungsverfahren der Österreichischen Kontrollbank Aktiengesellschaft einzusetzen.
+(3) Das Guthaben des Bundes gemäß Abs. 1 ist im Exportfinanzierungsverfahren des vom Bund Bevollmächtigten einzusetzen.
 (4) Übersteigt das Guthaben des Bundes gemäß Abs. 1 zum 31. Dezember eines Kalenderjahres 1 v. H. des gemäß § 2 Abs. 1 Z 1 festgesetzten Haftungsrahmens, ist der jeweils übersteigende Betrag bis zum 20. Jänner des folgenden Kalenderjahres an die Bundeskasse abzuführen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12069156","since":"1978-12-30","amended_by":"BGBl. Nr. 668/1978"} -->
+<!-- {"label":"§ 6","id":"NOR40043596","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-§ 6. Der Bundesminister für Finanzen kann zur Wahrung der Rechte bei der Übernahme von Haftungen einen Beauftragten und einen Stellvertreter des Beauftragten bei der Österreichischen Kontrollbank Aktiengesellschaft bestellen. Soweit dieses Bundesgesetz sich darauf bezieht, steht diesen Personen das Recht zu, in alle Bücher, Urkunden und sonstigen Schriften der Gesellschaft Einsicht zu nehmen und an allen Sitzungen teilzunehmen. Für die Tätigkeit des Beauftragten und seines Stellvertreters kann der Gesellschaft die Entrichtung eines jeweils durch den Bundesminister für Finanzen zu bestimmenden, an den Bundesschatz zu entrichtenden jährlichen Pauschalbetrages vorgeschrieben werden. Die Gebühr hat in einem angemessenen Verhältnis zu den mit der Tätigkeit verbundenen Aufwendungen zu stehen.
+§ 6. Der Bundesminister für Finanzen kann zur Wahrung der Rechte bei der Übernahme von Haftungen einen Beauftragten und einen Stellvertreter des Beauftragten bei dem Bevollmächtigten des Bundes bestellen. Soweit dieses Bundesgesetz sich darauf bezieht, steht diesen Personen das Recht zu, in alle Bücher, Urkunden und sonstigen Schriften der Gesellschaft Einsicht zu nehmen und an allen Sitzungen teilzunehmen. Für die Tätigkeit des Beauftragten und seines Stellvertreters kann der Gesellschaft die Entrichtung eines jeweils durch den Bundesminister für Finanzen zu bestimmenden, an den Bundesschatz zu entrichtenden jährlichen Pauschalbetrages vorgeschrieben werden. Die Gebühr hat in einem angemessenen Verhältnis zu den mit der Tätigkeit verbundenen Aufwendungen zu stehen.
 
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR12069158","since":"1991-06-29"} -->
