@@ -541,6 +541,21 @@ nicht übersteigen.
 **Persönliche Abgabenfreiheit**
 § 43. Der Versicherungsträger genießt die persönliche Gebührenfreiheit von den Stempel- und Rechtsgebühren. Inwieweit er körperschaftsteuerpflichtig ist, wird durch das Körperschaftsteuergesetz 1988, BGBl. Nr. 401 bestimmt.
 
+## § 44
+<!-- {"label":"§ 44","id":"NOR40006062","since":"1999-10-01","amended_by":"BGBl. I Nr. 106/1999"} -->
+
+**Sachliche Abgabenfreiheit**
+§ 44. (1) Von der Entrichtung der bundesrechtlich geregelten öffentlichen Abgaben, der Bundesverwaltungsabgaben sowie der Gerichts- und Justizverwaltungsgebühren, mit Ausnahme solcher in zivilgerichtlichen Verfahren und Exekutionsverfahren (§ 10 Abs. 3 des Gerichtsgebührengesetzes, BGBl. Nr. 501/1984), sind – unbeschadet des § 6 des Umsatzsteuergesetzes 1994 – befreit:
+- 1. Rechtsgeschäfte, Rechtsurkunden, sonstige Schriften sowie die im Verfahren vor den Gerichten und Verwaltungsbehörden durchgeführten Amtshandlungen, wenn sie die Übertragung von Liegenschaften, Räumen, Einrichtungsgegenständen und Gerätschaften betreffen, die zwischen dem Versicherungsträger und anderen Trägern der Sozialversicherung (dem Hauptverband der österreichischen Sozialversicherungsträger) vorgenommen wird, auch wenn diese Gegenstände nicht ganz oder überwiegend der Erfüllung der Aufgaben der Versicherungsträger dienen;
+- 2. Rechtsgeschäfte, Rechtsurkunden, sonstige Schriften und die im Verfahren vor den Gerichten, Verwaltungsbehörden, Einigungskommissionen, nach sozialversicherungsrechtlichen Vorschriften errichteten Kommissionen, Ausschüssen und Schiedsgerichten durchgeführten Amtshandlungen, wenn sie Rechtsverhältnisse betreffen, die begründet oder abgewickelt werden
+  - a) in Durchführung der in diesem Bundesgesetz geregelten Versicherungen zwischen dem Versicherungsträger einerseits und den Versicherten, den Anspruchswerbern und Anspruchsberechtigten auf Leistungen der Versicherung, den Vertragspartnern des Versicherungsträgers sowie den Trägern der Sozialhilfe andererseits,
+  - b) vom Versicherungsträger zur Beschaffung, Sicherung, Instandhaltung oder Erneuerung von Liegenschaften, Räumen, Einrichtungsgegenständen und Gerätschaften, die der Erfüllung der Aufgaben der Versicherung dienen, soweit sie nicht ausschließlich oder überwiegend für die Anlage von Vermögensbeständen bestimmt sind;
+- 3. alle Amtshandlungen, Urkunden und sonstigen Schriften, die zur Bildung der Verwaltungskörper des Versicherungsträgers notwendig sind;
+- 4. Kostenbeteiligungen (Zuzahlungen), die von den Versicherten bei der Inanspruchnahme der nach diesem Bundesgesetz gebührenden Leistungen zu tragen sind.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 106/1999)
+(3) Die Befreiung gemäß Abs. 1 besteht für Rechtsurkunden und sonstige Schriften nur so lange, als diese zur Begründung und Abwicklung der dort bezeichneten Rechtsverhältnisse verwendet werden. Wird davon ein anderer Gebrauch gemacht, so sind die in Betracht kommenden Abgaben nachträglich zu entrichten.
+(4) Das Disziplinarverfahren gegen Bedienstete des Versicherungsträgers ist von den Stempel- und Rechtsgebühren befreit.
+
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40034950","since":"1999-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
@@ -735,6 +750,20 @@ Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten
 § 66. (1) Der Anspruch auf Leistungen aus der Krankenversicherung, mit Ausnahme eines Anspruches auf Kostenerstattung oder auf einen Kostenzuschuß, ist vom Anspruchsberechtigten bei sonstigem Verlust binnen zwei Jahren nach seinem Entstehen, bei nachträglicher Feststellung der Versicherungspflicht oder Versicherungsberechtigung binnen zwei Jahren nach Rechtskraft dieser Feststellung geltend zu machen.
 (2) Der Anspruch auf Kostenerstattung oder auf einen Kostenzuschuß ist vom Anspruchsberechtigten bei sonstigem Verlust binnen 42 Monaten nach Inanspruchnahme der Leistung geltend zu machen. Bei nachträglicher Feststellung der Versicherungspflicht oder Versicherungsberechtigung verfällt der Anspruch frühestens nach Ablauf von zwei Jahren nach Rechtskraft dieser Feststellung.
 (3) Der Anspruch auf bereits fällig gewordene Raten zuerkannter Renten (Pensionen) verfällt nach Ablauf eines Jahres seit der Fälligkeit. Diese Frist wird gehemmt, solange dem Anspruchsberechtigten die Inanspruchnahme der Leistungen durch ein unabwendbares Hindernis nicht möglich ist.
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR40006088","since":"1999-10-01","amended_by":"BGBl. I Nr. 106/1999"} -->
+
+**Aufrechnung**
+§ 67. (1) Der Versicherungsträger darf auf die von ihm zu erbringenden Geldleistungen aufrechnen:
+- 1. vom Anspruchsberechtigten einem Versicherungsträger nach diesem oder einem anderen Bundesgesetz geschuldete fällige Beiträge (einschließlich Verzugszinsen, sonstiger Nebengebühren, Gerichts- und Justizverwaltungsgebühren), soweit das Recht auf Einforderung nicht verjährt ist;
+- 2. von Versicherungsträgern zu Unrecht erbrachte, vom Anspruchsberechtigten rückzuerstattende Leistungen, soweit das Recht auf Rückforderung nicht verjährt ist;
+- 3. von Versicherungsträgern gewährte Vorschüsse (§ 368 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes);
+- 4. vom Versicherten zu entrichtende Kostenanteile gemäß § 80;
+- 5. die sich aus der Anwendung des § 57 ergebenden Unterschiedsbeträge.
+(2) Die Aufrechnung gemäß Abs. 1 Z 1, 2 und 4 ist in der Unfall- und in der Pensionsversicherung nur bis zur Hälfte der zu erbringenden Geldleistung zulässig.
+(3) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung aus der Unfall- oder Pensionsversicherung noch nicht ausgezahlt, ist die Aufrechnung nach Abs. 1 Z 1, 2 und 4 ohne Begrenzung bis zur vollen Höhe der noch nicht ausgezahlten Geldleistung zulässig.
+(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 592/1983)
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40006089","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
