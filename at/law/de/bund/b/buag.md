@@ -34,17 +34,128 @@ language_status: "official"
 (2) Übt ein Arbeitnehmer während seines Urlaubes eine dem Erholungszweck widersprechende Erwerbstätigkeit aus, so findet Abs. 1 keine Anwendung, wenn die Erkrankung (der Unglücksfall) mit dieser Erwerbstätigkeit in ursächlichem Zusammenhang steht.
 (3) Der Arbeitnehmer hat dem Arbeitgeber nach dreitägiger Krankheitsdauer die Erkrankung unverzüglich mitzuteilen. Ist dies aus Gründen, die nicht vom Arbeitnehmer zu vertreten sind, nicht möglich, so gilt die Mitteilung als rechtzeitig erfolgt, wenn sie unmittelbar nach Wegfall des Hinderungsgrundes nachgeholt wird. Bei Wiederantritt des Dienstes hat der Arbeitnehmer ohne schuldhafte Verzögerung ein ärztliches Zeugnis oder eine Bestätigung des zuständigen Krankenversicherungsträgers über Beginn, Dauer und Ursache der Arbeitsunfähigkeit vorzulegen. Erkrankt der Arbeitnehmer während eines Urlaubes im Ausland, so muß dem ärztlichen Zeugnis eine behördliche Bestätigung darüber beigefügt sein, daß es von einem zur Ausübung des Arztberufes zugelassenen Arzt ausgestellt wurde. Eine solche behördliche Bestätigung ist nicht erforderlich, wenn die ärztliche Behandlung stationär oder ambulant in einer Krankenanstalt erfolgte und hierüber eine Bestätigung dieser Anstalt vorgelegt wird. Kommt der Arbeitnehmer diesen Verpflichtungen nicht nach, so ist Abs. 1 nicht anzuwenden.
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR40040263","since":"1987-10-01"} -->
+
+§9. (1) Fällt während des Urlaubes ein Feiertag gemäß §7 Abs.2 des Arbeitsruhegesetzes auf einen arbeitsfreien Samstag, so verlängert sich der Urlaub um diesen Tag.
+(2) Der Arbeitnehmer erhält hiefür von der Urlaubs- und Abfertigungskasse zusätzlich zum Urlaubsentgelt ein weiteres Entgelt in Höhe eines Sechstels des auf eine Woche entfallenden Urlaubsentgeltes. Dieses ist mit dem nächsten Urlaubsentgelt oder mit einer allfälligen Abfindung auszuzahlen.
+
 ## § 9a
 <!-- {"label":"§ 9a","id":"NOR40040264","since":"1976-12-27","amended_by":"BGBl. Nr. 393/1976"} -->
 
 **Ablöseverbot**
 § 9a. Vereinbarungen zwischen Arbeitgeber und Arbeitnehmer, die für den Nichtverbrauch des Urlaubes Geld oder sonstige vermögenswerte Leistungen des Arbeitgebers vorsehen, sind rechtsunwirksam.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR40040265","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
+
+**Abfindung**
+§ 10. (1) Der Arbeitnehmer hat Anspruch auf Abfindung im Ausmaß der bereits erworbenen Anwartschaften, wenn
+- a) er seit mindestens sechs Monaten in keinem Arbeitsverhältnis mehr steht, auf das dieses Bundesgesetz Anwendung findet;
+- b) er eine Pension nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, in der jeweils geltenden Fassung, zuerkannt erhalten hat.
+(2) Im Todesfall geht der Anspruch auf die Erben über.
+(3) Der Anspruch auf Abfindung richtet sich gegen die Urlaubs- und Abfertigungskasse.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40040268","since":"1973-01-01"} -->
 
 **Unabdingbarkeit**
 § 13. Die dem Arbeitnehmer durch dieses Bundesgesetz zustehenden Ansprüche können durch Arbeitsvertrag, Arbeits(Dienst)ordnung, Betriebsvereinbarung und - soweit dieses Bundesgesetz nichts anderes bestimmt - durch Kollektivvertrag weder aufgehoben noch beschränkt werden.
+
+## § 13h
+<!-- {"label":"§ 13h","id":"NOR40040276","since":"1987-10-01"} -->
+
+§ 13h. Für die Ansprüche auf Abfertigung gilt § 13 sinngemäß.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40040280","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
+
+ABSCHNITT IV
+ORGANISATION DER BAUARBEITER-URLAUBS- UND ABFERTIGUNGSKASSE
+Zweck und Wirkungsbereich; Mitglieder der Verwaltungsorgane
+§ 14. (1) Die Einhebung der Mittel für die Befriedigung der Ansprüche nach diesem Bundesgesetz und die Durchführung der damit zusammenhängenden Aufgaben obliegt der Bauarbeiter-Urlaubs- und Abfertigungskasse (Urlaubs- und Abfertigungskasse). Sie kann diese Aufgaben mittels einer elektronischen Datenverarbeitungsanlage erfüllen.
+(2) Die Urlaubs- und Abfertigungskasse ist eine Körperschaft öffentlichen Rechts mit dem Sitz in Wien. Ihr Wirkungsbereich erstreckt sich auf das gesamte Bundesgebiet.
+(3) Für den Bereich jedes Landes ist mit der Durchführung der in diesem Bundesgesetz angeführten Aufgaben eine Landesstelle betraut.
+(4) Die Urlaubs- und Abfertigungskasse wird gemeinsam von Vertretern der Arbeitgeber und Arbeitnehmer verwaltet, die von den zuständigen gesetzlichen Interessenvertretungen in die Verwaltungsorgane (§ 15) entsendet und, soweit es erforderlich ist, abberufen werden. Entsendet können nur österreichische Staatsangehörige werden, die das 24. Lebensjahr vollendet haben, eigenberechtigt sind und nicht nach dem Geschwornen- und Schöffenlistengesetz, BGBl. Nr. 135/1946, in der jeweils geltenden Fassung, wegen einer strafgerichtlichen Verurteilung zum Amte eines Geschwornen oder Schöffen unfähig sind. Treten Hinderungsgründe erst nach der Entsendung ein, so hat die entsprechende Körperschaft diesen Vertreter abzuberufen.
+(5) Die Mitglieder der Verwaltungsorgane üben ihre Tätigkeit ehrenamtlich aus. Sie haben jedoch Anspruch auf Ersatz der ihnen bei der Ausübung ihrer Tätigkeit erwachsenen Barauslagen. Dem Obmann (Stellvertreter) und den Mitgliedern des Vorstandes, dem Vorsitzenden (Stellvertreter) und den Mitgliedern des Kontrollausschusses, ferner den Vorsitzenden (Stellvertreter) und den Mitgliedern des für den Sachbereich der Abfertigungsregelung errichteten Vorstandes und Kontrollausschusses sowie den Obmännern (Stellvertretern) der Beiräte kann eine ihrer Funktion und dem Umfang ihrer Aufgaben angemessene Funktionsgebühr zuerkannt werden, deren Höhe vom Ausschuß festgesetzt wird. Mitglieder dieser Verwaltungskörper, die mehrere Funktionen ausüben, haben nur Anspruch auf eine Funktionsgebühr.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40040282","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
+
+Aufgaben der Verwaltungsorgane
+§ 16. (1) Den Ausschüssen vorbehalten sind für ihren Sachbereich die Beschlußfassung des Jahresvoranschlages und des Rechnungsabschlusses sowie die Beschlußfassung der Geschäftsordnungen der Verwaltungsorgane für den betreffenden Sachbereich. Dem Ausschuß für den Sachbereich der Urlaubsregelung ist überdies vorbehalten die Aufteilung und die Verwendung des Gebarungsüberschusses (§ 20), ferner die Beschlußfassung der Dienst- und Besoldungsordnung der Bediensteten der Urlaubs- und Abfertigungskasse sowie die Bestellung der Direktoren. Von grundsätzlichen Angelegenheiten der Geschäftsführung ist der jeweilige Ausschuß vom Vorstand dieses Sachbereiches in Kenntnis zu setzen. Darüber hinaus sind die Ausschüsse jeweils von grundsätzlichen Angelegenheiten der in den anderen Sachbereich fallenden Angelegenheiten, die von Bedeutung für den eigenen Sachbereich sind, zu informieren.
+(2) Den Vorständen obliegt jeweils die Geschäftsführung für den Sachbereich, dem Vorstand für den Sachbereich der Urlaubsregelung auch die Geschäftsführung in Angelegenheiten, die nicht nur einen Sachbereich betreffen. Zur gesetzlichen Vertretung der Urlaubs- und Abfertigungskasse sind der Obmann des Vorstandes für den Sachbereich der Urlaubsregelung und sein Stellvertreter und, soweit es Angelegenheiten des Sachbereiches der Abfertigungsregelung betrifft, der Obmann des Vorstandes für diesen Sachbereich und sein Stellvertreter berufen. Die näheren Bestimmungen über deren Stellvertretung hat die Geschäftsordnung zu regeln.
+(3) Den Jahresvoranschlag und den Rechnungsabschluß hat der jeweilige Vorstand im Einvernehmen mit dem zuständigen Kontrollausschuß dem zuständigen Ausschuß zur Beschlußfassung vorzulegen. Kommt dieses Einvernehmen nicht zustande, so ist in einer gemeinsamen Sitzung des Vorstandes mit dem Kontrollausschuß über die Vorlage zu beschließen. Für die Gültigkeit dieses Beschlusses ist die Mehrheit von zwei Dritteln der abgegebenen Stimmen erforderlich.
+(4) Die Dienst- und Besoldungsordnung der Bediensteten der Urlaubs- und Abfertigungskasse hat der Vorstand für den Sachbereich der Urlaubsregelung im Einvernehmen mit dem Kontrollausschuß dem für den Sachbereich zuständigen Ausschuß vorzulegen. Abs. 3 gilt sinngemäß.
+(5) Der Kontrollausschuß für den jeweiligen Sachbereich überwacht die Gebarung des Sachbereiches, der Kontrollausschuß für den Sachbereich der Urlaubsregelung auch die Gebarung der nicht nur einen Sachbereich betreffenden Angelegenheiten der Urlaubs- und Abfertigungskasse. Dem jeweiligen Kontrollausschuß sind auf Verlangen alle zur Ausübung seines Aufsichtsrechtes erforderlichen Geschäfts- und Rechnungsunterlagen vorzulegen und die notwendigen Mitteilungen zu machen. Er kann beim Bundesministerium für Arbeit und Soziales die Durchführung einer amtlichen Überprüfung der jeweiligen Gebarung beantragen.
+(6) Dem Beirat obliegt die Mitwirkung bei der Geschäftsführung der Landesstelle.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40040283","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
+
+**Bedienstete**
+§ 17. (1) Die Geschäfte der Urlaubs- und Abfertigungskasse werden unbeschadet der einzelnen Sachbereiche unter der Leitung der Direktion von Bediensteten besorgt, die dem Vorstand für den Sachbereich der Urlaubsregelung in dienstrechtlicher Hinsicht unterstehen. Die Direktoren werden auf Vorschlag dieses Vorstandes nach Anhörung des Kontrollausschusses durch den Ausschuß für den Sachbereich der Urlaubsregelung bestellt.
+(2) Die Rechte und Pflichten der Bediensteten und ihre Ansprüche auf Besoldung werden in einer Dienst- und Besoldungsordnung bestimmt, die vom Ausschuß für den Sachbereich der Urlaubsregelung zu beschließen ist. Sie bedarf zu ihrer Gültigkeit der Genehmigung durch den Bundesminister für Arbeit und Soziales.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40040284","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
+
+**Geschäftsordnung**
+§ 18. Die näheren Bestimmungen über die Einrichtung und Geschäftsführung der Urlaubs- und Abfertigungskasse und der Verwaltungsorgane der einzelnen Sachbereiche werden durch Geschäftsordnungen geregelt, die von den jeweiligen Ausschüssen zu beschließen und vom Bundesminister für Arbeit und Soziales zu genehmigen sind.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40040285","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
+
+**Jahresvoranschlag und Rechnungsabschluß**
+§ 19. (1) Die Ausschüsse haben auf Grund eines Entwurfes des zuständigen Vorstandes jährlich für das kommende Jahr jeweils einen Voranschlag über die finanziellen Erfordernisse und deren Bedeckung zu beschließen.
+(2) Die Rechnungsabschlüsse über die Gebarung des abgelaufenen Geschäftsjahres sind von den Ausschüssen jährlich zu beschließen. Das Geschäftsjahr ist das Kalenderjahr.
+(3) Die Jahresvoranschläge und die Rechnungsabschlüsse sind dem Bundesminister für Arbeit und Soziales vorzulegen.
+(4) Die zur Anlage verfügbaren Vermögensbestände der Urlaubs- und Abfertigungskasse sind in einer den Vorschriften über die Anlegung von Mündelgeld entsprechenden Art und Weise fruchtbringend anzulegen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40040289","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
+
+ABSCHNITT V
+VERFAHRENSVORSCHRIFTEN
+Meldepflicht; Vorschreibung der Zuschlagsleistungen
+§ 22. (1) Ein Arbeitgeber, der Arbeitnehmer im Sinne des § 1 Abs. 1 beschäftigt, hat diese bei Aufnahme einer Tätigkeit nach den §§ 1 bis 3 unter Bekanntgabe aller für die Berechnung der Zuschläge (§ 21a) maßgebenden Lohnangaben der Urlaubs- und Abfertigungskasse binnen zwei Wochen zu melden.
+(2) In der Folge hat der Arbeitgeber für jeden Zuschlagszeitraum von jedem beschäftigten Arbeitnehmer alle für die Berechnung der Zuschläge maßgebenden Lohnangaben und deren Veränderungen einschließlich des allfälligen Beginns und Endes des Arbeitsverhältnisses der Urlaubs- und Abfertigungskasse zwischen dem
+1. und 15. des dem Zuschlagszeitraum folgenden Monats mittels der ihm von der Urlaubs- und Abfertigungskasse übermittelten Vordrucke zu melden.
+(3) Beschäftigt der Arbeitgeber keine Arbeitnehmer im Sinne des § 1 Abs. 1 mehr, so hat er diesen Umstand der Urlaubs- und Abfertigungskasse bekanntzugeben. Werden nur saisonbedingt vorübergehend keine Arbeitnehmer mehr beschäftigt, so besteht die Verpflichtung zur Meldung gemäß Abs. 2 in Form einer Leermeldung bis zur Dauer von vier Zuschlagszeiträumen weiter.
+(4) Der Zuschlagszeitraum umfaßt die Kalenderwoche, in die der Erste eines Monats fällt, und die folgenden vollen Kalenderwochen des Monats. Der Umfang des Zuschlagszeitraumes kann durch Verordnung des Bundesministers für soziale Verwaltung anders festgesetzt werden, wenn die überwiegende Zahl der diesem Bundesgesetz unterliegenden Betriebe (Unternehmungen) einen anderen Zeitraum der Lohnverrechnung zugrunde legt.
+(5) Die Urlaubs- und Abfertigungskasse hat für den Zuschlagszeitraum die Zuschlagsleistungen auf Grund der Meldung des Arbeitgebers zu errechnen. Bei Nichteinhaltung der Meldepflicht kann die Urlaubs- und Abfertigungskasse die Zuschlagsleistungen des Arbeitgebers unter Zugrundelegung der letzten erstatteten Meldung oder auf Grund eigener Ermittlungen errechnen.
+(6) Der Arbeitgeber ist verpflichtet, anläßlich der auf die Zusendung der Vorschreibung über die Zuschlagsleistungen folgenden Lohnauszahlung dem Arbeitnehmer den für ihn bestimmten Abschnitt der Vorschreibung auszufolgen. Diese Verpflichtung gilt bei einem Arbeitgeber, der sich bei der Lohnverrechnung einer Datenverarbeitungsanlage bedient, als erfüllt, wenn die in diesem Abschnitt vorgesehenen Daten dem Arbeitnehmer auf andere geeignete Weise laufend zur Kenntnis gebracht werden. Scheidet der Arbeitnehmer vor der Zusendung der Vorschreibung an den Arbeitgeber aus dem Arbeitsverhältnis aus, so hat der Arbeitgeber diesen Abschnitt drei Monate vom Zusendungstermin an aufzubewahren und auf Verlangen des Arbeitnehmers diesem auszufolgen.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40040291","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
+
+Urlaubs- und Abfertigungskarte
+§ 24. (1) Die Urlaubs- und Abfertigungskasse hat für jeden Arbeitnehmer eine Urlaubs- und Abfertigungskarte auszustellen. Diese hat außer dem Namen und Geburtsdatum insbesondere das für jeden Arbeitnehmer vorbehaltende Kennzeichnen und das Ausstellungsdatum zu enthalten. Der Arbeitgeber ist verpflichtet, bei der Erstattung der Meldung gemäß § 22 Abs. 2 sich dieser Angaben zu bedienen.
+(2) Die Urlaubs- und Abfertigungskarte ist für die Dauer des Arbeitsverhältnisses vom Arbeitgeber zu verwahren. Bei Beendigung des Arbeitsverhältnisses ist die Urlaubs- und Abfertigungskarte nach Eintragung der Dauer des Arbeitsverhältnisses dem Arbeitnehmer gegen Bestätigung mit den Arbeitspapieren auszufolgen. Der Arbeitnehmer hat die Urlaubs- und Abfertigungskarte dem neuen Arbeitgeber zu übergeben.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40040296","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
+
+**Bevorrechtung**
+§ 28. (1) Die Zuschläge gemäß § 21 gelten als andere öffentliche Abgaben.
+(2) Im Verkehr der Urlaubs- und Abfertigungskasse mit Geldinstituten unterliegen Urlaubsentgelte keinen die Auszahlung an den Arbeitgeber des anspruchsberechtigten Arbeitnehmers oder die Rückzahlung an die Urlaubs- und Abfertigungskasse einschränkenden Bestimmungen.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR40040298","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
+
+**ABSCHNITT VI**
+**ALLGEMEINE BESTIMMUNGEN**
+**Rechts- und Verwaltungshilfe**
+§ 30. (1) Alle Behörden und Ämter, die Träger der Sozialversicherung und die Interessenvertretungen der Arbeitgeber und Arbeitnehmer sind verpflichtet, den im Vollzug dieses Bundesgesetzes an sie ergehenden Ersuchen der Urlaubs- und Abfertigungskasse im Rahmen ihrer sachlichen und örtlichen Zuständigkeit zu entsprechen. Zu dem gleichen Verhalten gegenüber den vorgenannten Behörden und Körperschaften ist die Urlaubs- und Abfertigungskasse verpflichtet.
+(2) Barauslagen, die der ersuchten Stelle aus der Hilfeleistung erwachsen, mit Ausnahme von Portokosten, sind von der ersuchenden Stelle zu erstatten.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40040301","since":"1987-10-01","amended_by":"BGBl. Nr. 618/1987"} -->
+
+**Aufsicht**
+§ 33. (1) Die Urlaubs- und Abfertigungskasse unterliegt der Aufsicht des Bundesministers für soziale Verwaltung. Mit der Ausübung dieser Aufsicht können bestimmte Bedienstete des Bundesministeriums betraut werden. Diesen können Aufwandsentschädigungen gewährt werden, deren angemessene Höhe das Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Finanzen festzusetzen hat.
+(2) Die Aufsicht erstreckt sich auf die Einhaltung der gesetzlichen Bestimmungen und der Geschäftsordnung, ferner auf die Gebarung und wichtige Fragen der Geschäftsführung. Die mit der Aufsicht betrauten Bediensteten sind berechtigt, an den Sitzungen der Verwaltungsorgane mit beratender Stimme teilzunehmen. Sie können in alle für die Gebarung maßgebenden Unterlagen Einsicht nehmen.
+(3) Zur Deckung der durch die Aufsicht nach Abs. 1 erwachsenden Kosten hat die Urlaubs- und Abfertigungskasse durch Entrichtung einer Aufsichtsgebühr beizutragen. Deren Höhe hat der Bundesminister für soziale Verwaltung nach Anhörung der Urlaubs- und Abfertigungskasse zu bestimmen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40040307","since":"1973-01-01"} -->
