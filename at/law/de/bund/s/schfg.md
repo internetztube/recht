@@ -416,18 +416,15 @@ Havarien
 (3) Die Kosten der Aufstellung, Instandhaltung und Entfernung der Tafelzeichen sind von der Bundeswasserstraßenverwaltung zu tragen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12158395","since":"1997-07-01"} -->
+<!-- {"label":"§ 37","id":"NOR40029629","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
-7. Hauptstück
-Behörden und Organe
-Behörden und ihre Zuständigkeit
+**7. Hauptstück**
+**Behörden und Organe**
+**Behörden und ihre Zuständigkeit**
 § 37. (1) Behörden erster Instanz im Sinne dieses Teiles sind:
 - 1. der Bundesminister für Wissenschaft und Verkehr als Schiffahrtspolizei für Wasserstraßen, ausgenommen in die Landesvollziehung fallende;
 - 2. die Bezirksverwaltungsbehörde für alle nicht unter Z 1 fallenden Gewässer sowie für Verwaltungsstrafverfahren.
-(2) Behörden zweiter Instanz im Sinne dieses Teiles sind:
-- 1. der Landeshauptmann für diejenigen Teile der Donau, die nicht Wasserstraßen sind, sowie für den Bodensee, den Neusiedlersee und die Grenzstrecken sonstiger Grenzgewässer;
-- 2. die Landesregierung für in die Landesvollziehung fallende Wasserstraßen sowie für andere Gewässer als Wasserstraßen, ausgenommen der Bodensee, der Neusiedlersee und die Grenzstrecken sonstiger Grenzgewässer;
-- 3. der unabhängige Verwaltungssenat für Verwaltungsstrafverfahren.
+(2) Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
 (3) Für die Erlassung von Verordnungen nach diesem Teil ist der Bundesminister für Wissenschaft und Verkehr zuständig, sofern in den Abs. 4 und 5 nichts anderes bestimmt ist.
 (4) Für die Erlassung von Verordnungen gemäß den §§ 15 Abs. 2 und 36 ist der Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten zuständig.
 (5) Soweit es sich nicht um Wasserstraßen oder um Grenzstrecken sonstiger Grenzgewässer handelt, ist für die Erlassung von Verordnungen gemäß § 17 Abs. 2 und 4 sowie von Verordnungen gemäß § 16 Abs. 2, deren Inhalt sich durch Schiffahrtszeichen ausdrücken läßt, der Landeshauptmann, für die Erlassung derartiger Verordnungen auf dem Neusiedlersee der Landeshauptmann von Burgenland zuständig.
@@ -587,7 +584,7 @@ Antrag
 - 6. die Angabe, ob die Anlage eine öffentliche oder eine private Schiffahrtsanlage sein soll.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12158407","since":"1997-07-01"} -->
+<!-- {"label":"§ 49","id":"NOR40029630","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 Erteilung der Bewilligung
 § 49. (1) Die Bewilligung ist zu erteilen, wenn bestehende Rechte (Abs. 3) nicht entgegenstehen, eine nach dem Wasserrechtsgesetz 1959 erforderliche Bewilligung erteilt wurde und Bedacht genommen wurde auf
@@ -614,11 +611,7 @@ Erteilung der Bewilligung
 (6) Im Bewilligungsbescheid ist festzustellen, ob die Schiffahrtsanlage als öffentliche oder als private Anlage zu gelten hat.
 (7) Auf Wasserstraßen darf die Bewilligung zur Errichtung von Schiffahrtsanlagen für den gewerbsmäßigen Umschlag unbeschadet des Abs. 1 nur erteilt werden, wenn hiefür ein volkswirtschaftliches Interesse besteht; dabei ist auf die gesetzlich vorgesehenen Pflichten bereits bewilligter öffentlicher Häfen Bedacht zu nehmen.
 (8) Im Verfahren hinsichtlich Schiffahrtsanlagen an Wasserstraßen, ausgenommen in die Landesvollziehung fallende, ist zur Gewährleistung der Erfordernisse der Schiffahrt (Abs. 4) der Schiffahrtspolizei Gelegenheit zur Stellungnahme zu geben.
-(9) Im Verfahren hinsichtlich Schiffahrtsanlagen an Wasserstraßen, ausgenommen Sportanlagen, sind anzuhören:
-- 1. wenn der Bundesminister für Wissenschaft und Verkehr zur Erteilung der Bewilligung zuständig ist, die Wirtschaftskammer Österreich, die Bundesarbeitskammer und der örtlich in Betracht kommende Landeshauptmann,
-- 2. wenn der Landeshauptmann oder die Landesregierung zur Erteilung der Bewilligung zuständig ist, die zuständige Landeskammer der Wirtschaftskammer Österreich sowie die zuständige Kammer für Arbeiter und Angestellte und
-- 3. die Gemeinde, in deren Gebiet die Schiffahrtsanlage liegt.
-(10) Ist der Bewilligungsinhaber auch Eigentümer der Schiffahrtsanlage, so geht im Falle der Übertragung des Eigentums die Bewilligung auf den neuen Eigentümer über. Die Übertragung ist vom neuen Bewilligungsinhaber der Behörde binnen zwei Wochen ab Eigentumsübergang anzuzeigen.
+(9) Ist der Bewilligungsinhaber auch Eigentümer der Schiffahrtsanlage, so geht im Falle der Übertragung des Eigentums die Bewilligung auf den neuen Eigentümer über. Die Übertragung ist vom neuen Bewilligungsinhaber der Behörde binnen zwei Wochen ab Eigentumsübergang anzuzeigen.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12158408","since":"1997-07-01"} -->
@@ -849,29 +842,16 @@ Hafenentgelte für öffentliche Häfen
 - 5. das Entstehen des Entgeltanspruches und den Zeitpunkt der Fälligkeit der Hafenentgelte.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12158428","since":"1997-07-01"} -->
+<!-- {"label":"§ 71","id":"NOR40029631","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
-7. Hauptstück
-Behörden und Organe
-Behörden und ihre Zuständigkeit
-§ 71. (1) Behörden erster Instanz im Sinne dieses Teiles sind
-- 1. der Bundesminister für Wissenschaft und Verkehr für
-  - a) Schiffahrtsanlagen auf Wasserstraßen, ausgenommen in die Landesvollziehung fallende, dem Bodensee, dem Neusiedlersee und den Grenzstrecken sonstiger Grenzgewässer, deren Errichtung als bevorzugter Wasserbau (§ 100 Abs. 2 des Wasserrechtsgesetzes 1959) bewilligt wurde und deren Überprüfung gemäß § 53 Abs. 1 erfolgt ist;
-  - b) Angelegenheiten nach diesem Teil hinsichtlich der Wasserstraßen, ausgenommen in die Landesvollziehung fallende, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer, soweit sie zwischenstaatliche Verhandlungen oder Abkommen erfordern;
-die Zuständigkeit des Bundesministers für auswärtige Angelegenheiten wird dadurch nicht berührt;
-  - c) die Genehmigung von Hafenentgelttarifen hinsichtlich öffentlicher Häfen auf Wasserstraßen, ausgenommen in die Landesvollziehung fallende, dem Bodensee, dem Neusiedlersee und den Grenzstrecken sonstiger Grenzgewässer;
-- 2. der Landeshauptmann für alle nicht in Z 1 genannten Angelegenheiten hinsichtlich Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer;
-- 3. die Landesregierung für die Genehmigung von Hafenentgelttarifen hinsichtlich aller nicht in Z 2 genannten Gewässer;
-- 4. die Bezirksverwaltungsbehörde für alle nicht unter Z 1 bis 3 fallenden Angelegenheiten sowie für Verwaltungsstrafverfahren.
-(2) Behörden zweiter Instanz im Sinne dieses Teiles sind:
-- 1. der Bundesminister für Wissenschaft und Verkehr für Angelegenheiten gemäß Abs. 1 Z 2;
-- 2. die Landesregierung für Angelegenheiten gemäß Abs. 1 Z 4, ausgenommen Verwaltungsstrafverfahren;
-- 3. der unabhängige Verwaltungssenat für Verwaltungsstrafverfahren.
-(3) Sind in einer Angelegenheit der Bundesminister für Wissenschaft und Verkehr, der Landeshauptmann oder die Landesregierung in erster Instanz zuständig, so können sie im Einzelfall zur Vornahme von Amtshandlungen, insbesondere auch zur Erlassung von Bescheiden, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist, die nachgeordneten Behörden ermächtigen, die für den betreffenden Fall an die Stelle des Bundesministers, des Landeshauptmannes oder der Landesregierung treten. Gesetzliche Mitwirkungs- und Anhörungsrechte werden hiedurch nicht berührt.
-(4) Erstreckt sich die gemäß § 47 bewilligungspflichtige Schiffahrtsanlage oder die gemäß § 66 bewilligungspflichtige Anlage oder Durchführung sonstiger Arbeiten in oder über dem Gewässer, für deren Bewilligung gemäß Abs. 1 Z 2 der Landeshauptmann zuständig ist, über mehrere Bundesländer oder soll sie sich dem Antrag nach über mehrere Bundesländer erstrecken, so ist der Landeshauptmann zuständig, in dessen Bundesland der überwiegende Teil der Schiffahrtsanlage oder Anlage liegt oder liegen soll oder der überwiegende Teil der sonstigen Arbeiten durchgeführt wird oder werden soll.
-(5) Für die Erlassung von Verordnungen nach diesem Teil ist der Bundesminister für Wissenschaft und Verkehr zuständig, sofern in Abs. 6 nichts anderes bestimmt ist.
-(6) Für die Erlassung von Verordnungen gemäß § 53 Abs. 4 ist hinsichtlich der Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer der Landeshauptmann, hinsichtlich der übrigen Gewässer die Landesregierung zuständig.
-(7) Die Überwachung der Einhaltung der Bestimmungen dieses Teiles und der auf Grund dieses Teiles erlassenen Verordnungen obliegt den im § 38 Abs. 2 bestimmten Organen.
+**7. Hauptstück**
+**Behörden und Organe**
+**Behörden und ihre Zuständigkeit**
+§ 71. (1) Behörde erster Instanz im Sinne dieses Teiles ist die Bezirksverwaltungsbehörde.
+(2) Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
+(3) Für die Erlassung von Verordnungen nach diesem Teil ist der Bundesminister für Wissenschaft und Verkehr zuständig, sofern in Abs. 6 nichts anderes bestimmt ist.
+(4) Für die Erlassung von Verordnungen gemäß § 53 Abs. 4 ist hinsichtlich der Wasserstraßen, ausgenommen in die Landesvollziehung fallende, derjenigen Teile der Donau, die nicht Wasserstraßen sind, des Bodensees, des Neusiedlersees und der Grenzstrecken sonstiger Grenzgewässer der Landeshauptmann, hinsichtlich der übrigen Gewässer die Landesregierung zuständig.
+(5) Die Überwachung der Einhaltung der Bestimmungen dieses Teiles und der auf Grund dieses Teiles erlassenen Verordnungen obliegt den im § 38 Abs. 2 bestimmten Organen.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40026681","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->

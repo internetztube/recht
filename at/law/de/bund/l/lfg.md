@@ -563,19 +563,19 @@ Flughafen ist ein öffentlicher Flugplatz, der für den internationalen Luftverk
 Der Bundesminister für öffentliche Wirtschaft und Verkehr hat die Anforderungen, die an die einzelnen Arten von Zivilflugplätzen (§§ 63 bis 65) im Hinblick auf den Betriebsumfang zu stellen sind, nach Maßgabe der Erfordernisse der Sicherheit der Luftfahrt durch Verordnung zu regeln (Zivilflugplatz-Verordnung).
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12145712","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+<!-- {"label":"§ 67","id":"NOR40029650","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
-§ 67. Vorarbeiten für Zivilflugplätze.
+**§ 67. Vorarbeiten für Zivilflugplätze.**
 (1) Erfordert die Planung eines Zivilflugplatzes Vorarbeiten auf fremden Grundstücken und will der Grundeigentümer deren Vornahme nicht gestatten, so hat ihn auf Antrag des Zivilflugplatz-Bewilligungswerbers die gemäß Abs. 2 zuständige Behörde zur Duldung der Vorarbeiten durch Bescheid zu verpflichten, wenn der Antragsteller verläßlich und das Vorhaben wirtschaftlich und technisch durchführbar ist (Verpflichtungsbescheid). Sie hat im Verpflichtungsbescheid einen angemessenen Zeitraum zu bestimmen, innerhalb dessen die Vorarbeiten beendet sein müssen.
-(2) Zuständig zur Erlassung des Verpflichtungsbescheides gemäß Abs. 1 ist, wenn es sich um die Planung eines Flughafens handelt, der Bundesminister für öffentliche Wirtschaft und Verkehr, in allen übrigen Fällen der Landeshauptmann.
+(2) Zuständig zur Erlassung des Verpflichtungsbescheides gemäß Abs. 1 ist, wenn es sich um die Planung eines Flughafens handelt, der Bundesminister für öffentliche Wirtschaft und Verkehr, in allen übrigen Fällen die Bezirksverwaltungsbehörde.
 (3) Den durch die Vorarbeiten verursachten Schaden hat der Antragsteller dem Grundeigentümer zu ersetzen. Wird eine Einigung über die Entschädigung nicht erzielt, so entscheidet das Gericht im Verfahren außer Streitsachen. Entschädigungsansprüche sind spätestens drei Monate nach dem Tage geltend zu machen, an dem der Antragsteller dem Grundeigentümer die Beendigung der Vorarbeiten nachweislich bekanntgegeben hat.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12145713","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+<!-- {"label":"§ 68","id":"NOR40029651","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **§ 68. Zivilflugplatz-Bewilligung.**
 (1) Zum Betrieb von Zivilflugplätzen ist eine Bewilligung erforderlich (Zivilflugplatz-Bewilligung). Das gleiche gilt für jede Änderung des bescheidmäßig festgelegten Betriebsumfanges eines Zivilflugplatzes.
-(2) Zur Erteilung der Bewilligung ist bei Flughäfen der Bundesminister für öffentliche Wirtschaft und Verkehr, bei Flugfeldern der Landeshauptmann zuständig.
+(2) Zur Erteilung der Bewilligung ist bei Flughäfen der Bundesminister für öffentliche Wirtschaft und Verkehr, bei Flugfeldern die Bezirksverwaltungsbehörde zuständig.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12145714","since":"1958-01-01"} -->
@@ -593,14 +593,14 @@ Zivilflugplatz-Bewilligung.
 (2) Dem Antrag ist ein Lageplan im geeigneten Maßstab mit den Flugplatzgrenzen und sämtlichen projektierten Bodeneinrichtungen in sechsfacher Ausfertigung beizufügen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12145715","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+<!-- {"label":"§ 70","id":"NOR40029652","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
-§ 70. Prüfung des Vorhabens.
+**§ 70. Prüfung des Vorhabens.**
 (1) Die zur Erteilung der Zivilflugplatz-Bewilligung zuständige Behörde (§ 68) hat nach Einlangen des Antrages gemäß § 69 vorerst zu prüfen, ob die in Aussicht genommene Land- oder Wasserfläche im Hinblick auf ihre Größe und Beschaffenheit sowie auf die Beschaffenheit ihrer Umgebung für den geplanten Zweck geeignet ist. Ergibt diese Prüfung, daß dies nicht der Fall ist, so ist der Antrag abzuweisen. Andernfalls ist der Antragsteller aufzufordern, in sechsfacher Ausfertigung vorzulegen:
 - a) Grundbuchsauszüge und Katasterpläne sämtlicher in den Zivilflugplatz einzubeziehenden Liegenschaften, und
 - b) Katasterpläne und die schriftliche Angabe der Grundbuchseinlagezahlen und der Eigentümer aller Liegenschaften, die von Beschränkungen im Sinne des § 69 Abs. 1 lit. d bis f betroffen werden.
 (2) Handelt es sich um die Errichtung eines Flughafens, so hat der Bundesminister für öffentliche Wirtschaft und Verkehr zunächst hinsichtlich der in Aussicht genommenen Lage des geplanten Flughafens mit den Bundesministerien für Landesverteidigung, für Handel und Wiederaufbau und für Land- und Forstwirtschaft das Einvernehmen herzustellen. Sodann ist den vom Vorhaben berührten Ländern und Gemeinden sowie der örtlich zuständigen Landwirtschaftskammer Gelegenheit zur Stellungnahme zu geben. Anschließend ist die Stellungnahme der Bundeskammer der gewerblichen Wirtschaft, des Österreichischen Arbeiterkammertages sowie der Unternehmer bereits bewilligter Flughäfen einzuholen.
-(3) Wenn es sich um die Errichtung eines Flugfeldes handelt, hat der Landeshauptmann den zuständigen Gemeinden und der Landwirtschaftskammer Gelegenheit zu geben, zu dem Vorhaben Stellung zu nehmen und die Stellungnahme des Bundesministers für Landesverteidigung einzuholen. Eine Zivilflugplatz-Bewilligung für ein Flugfeld darf nur erteilt werden, wenn der Bundesminister für Landesverteidigung eine zustimmende Stellungnahme abgegeben hat. Der Bundesminister für Landesverteidigung kann die Zustimmung verweigern, wenn zwingende Interessen der Landesverteidigung dies erfordern. Die Erteilung einer solchen Bewilligung ohne vorherige Einholung der Stellungnahme des Bundesministers für Landesverteidigung oder entgegen einer solchen Stellungnahme leidet an einem mit Nichtigkeit bedrohten Fehler.
+(3) Wenn es sich um die Errichtung eines Flugfeldes handelt, hat die Bezirksverwaltungsbehörde den zuständigen Gemeinden und der Landwirtschaftskammer Gelegenheit zu geben, zu dem Vorhaben Stellung zu nehmen und die Stellungnahme des Bundesministers für Landesverteidigung einzuholen. Eine Zivilflugplatz-Bewilligung für ein Flugfeld darf nur erteilt werden, wenn der Bundesminister für Landesverteidigung eine zustimmende Stellungnahme abgegeben hat. Der Bundesminister für Landesverteidigung kann die Zustimmung verweigern, wenn zwingende Interessen der Landesverteidigung dies erfordern. Die Erteilung einer solchen Bewilligung ohne vorherige Einholung der Stellungnahme des Bundesministers für Landesverteidigung oder entgegen einer solchen Stellungnahme leidet an einem mit Nichtigkeit bedrohten Fehler.
 (4) Vor Erlassung des Bescheides über die Zivilflugplatz-Bewilligung ist in allen Fällen eine mündliche Verhandlung durchzuführen. Ist eine Sicherheitszone (§ 86) vorgesehen, so ist die Anberaumung der mündlichen Verhandlung unbeschadet der Bestimmungen des § 41 des AVG. 1950 in jedem Falle durch Anschlag in den Gemeinden, die ganz oder teilweise im Bereich der geplanten Sicherheitszone liegen, kundzumachen. Erweist sich nach der mündlichen Verhandlung eine Erweiterung der vorgesehenen Sicherheitszone als erforderlich, so ist eine neue mündliche Verhandlung durchzuführen.
 
 ## § 71
@@ -678,12 +678,12 @@ Die Zivilflugplatz-Bewilligung ist von der Behörde, die sie erteilt hat, zu wid
 - e) der Flugplatzbetrieb gemäß § 76 untersagt worden ist und die festgestellten Mängel nicht fristgerecht behoben wurden.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12145723","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+<!-- {"label":"§ 78","id":"NOR40029653","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
-§ 78. Bewilligung von zivilen Bodeneinrichtungen.
+**§ 78. Bewilligung von zivilen Bodeneinrichtungen.**
 (1) Für die Errichtung, die Benützung sowie jede wesentliche Änderung einer Bodeneinrichtung auf einem Zivilflugplatz (zivile Bodeneinrichtung) ist eine Bewilligung erforderlich.
 (2) Zur Erteilung dieser Bewilligung ist der Bundesminister für öffentliche Wirtschaft und Verkehr zuständig, wenn die Höhe der Bodeneinrichtung die in § 85 Abs. 2 lit. a und b festgelegten Grenzen übersteigt oder wenn die Anlage eine optische oder elektrische Störwirkung (§ 94) hervorruft. Vor der Entscheidung ist der Bundesminister für Landesverteidigung anzuhören.
-(3) In allen Fällen, in denen der Bundesminister für öffentliche Wirtschaft und Verkehr nicht zuständig ist, hat der Landeshauptmann zu entscheiden.
+(3) In allen Fällen, in denen der Bundesminister für öffentliche Wirtschaft und Verkehr nicht zuständig ist, hat die Bezirksverwaltungsbehörde zu entscheiden.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12145724","since":"1958-01-01"} -->
@@ -694,10 +694,10 @@ Bodeneinrichtungen.
 (2) Die Bewilligung ist insoweit bedingt oder mit Auflagen zu erteilen, als dies zur Abwendung von Gefahren oder zur Gewährleistung eines zweckentsprechenden Betriebes notwendig ist.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12145725","since":"1958-01-01"} -->
+<!-- {"label":"§ 80","id":"NOR40029654","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 § 80. Abbruch ziviler Bodeneinrichtungen.
-Der Landeshauptmann hat unter Bedachtnahme auf die Erfordernisse der öffentlichen Sicherheit zu bestimmen, ob und inwieweit nach dem Widerruf einer Zivilflugplatz-Bewilligung der letzte Flugplatzhalter auf seine Kosten Bodeneinrichtungen abzutragen und jenen Zustand wiederherzustellen hat, der vor der Errichtung der zivilen Bodeneinrichtungen bestand.
+Die Bezirksverwaltungsbehörde hat unter Bedachtnahme auf die Erfordernisse der öffentlichen Sicherheit zu bestimmen, ob und inwieweit nach dem Widerruf einer Zivilflugplatz-Bewilligung der letzte Flugplatzhalter auf seine Kosten Bodeneinrichtungen abzutragen und jenen Zustand wiederherzustellen hat, der vor der Errichtung der zivilen Bodeneinrichtungen bestand.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12145726","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
@@ -886,14 +886,13 @@ Die Enteignung gemäß § 97 können beantragen:
 - d) in den Fällen des § 97 lit. b der Bund, vertreten durch den Bundesminister für Landesverteidigung.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR12145747","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+<!-- {"label":"§ 99","id":"NOR40029655","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
-§ 99. Sinngemäße Anwendung des
-Eisenbahnenteignungsgesetzes 1954.
+**§ 99. Sinngemäße Anwendung des Eisenbahnenteignungsgesetzes 1954.**
 (1) Hinsichtlich des Gegenstandes und des Umfanges der Enteignung, der Entschädigung, des Enteignungsverfahrens und des Vollzuges der Enteignung für Zwecke der Zivilluftfahrt gelten die Bestimmungen des Eisenbahnenteignungsgesetzes 1954, BGBl. Nr. 71, nach Maßgabe der folgenden Bestimmungen sinngemäß.
 (2) Auf Verlangen des von der Enteignung Betroffenen ist das ganze Grundstück oder die ganze Liegenschaft einzulösen, wenn der auf Grund der vorgesehenen Enteignung verbleibende Rest eines Grundstückes oder einer Liegenschaft nicht mehr zweckmäßig nutzbar ist.
 (3) Auf Verlangen des Enteigneten kann an die Stelle einer Geldentschädigung eine Entschädigung in Form einer gleichartigen Naturalleistung treten, wenn der Enteignungswerber ohne Verzögerung des Entschädigungsverfahrens hiezu imstande ist. Im Streitfalle hat das Gericht festzustellen, ob eine solche Entschädigung nach den Umständen des Falles tunlich und geeignet ist.
-(4) Der Landeshauptmann hat binnen sechs Wochen ab dem Zeitpunkt, ab welchem die Grundeinlösungspläne und die Verzeichnisse der in Anspruch genommenen Grundstücke und Rechte in der betreffenden Gemeinde aufgelegt waren, eine Verhandlung an Ort und Stelle anzuberaumen.
+(4) Die Bezirksverwaltungsbehörde hat binnen sechs Wochen ab dem Zeitpunkt, ab welchem die Grundeinlösungspläne und die Verzeichnisse der in Anspruch genommenen Grundstücke und Rechte in der betreffenden Gemeinde aufgelegt waren, eine Verhandlung an Ort und Stelle anzuberaumen.
 (5) Auf Grund des rechtskräftigen Enteignungsbescheides gelten Verträge der schuldrechtlich Nutzungsberechtigten, Gebrauchsberechtigten oder Bestandnehmer und der dinglich Berechtigten, soweit sie nicht enteignet werden können, als zum nächsten gesetzlichen Kündigungstermin aufgekündigt und die Vertragsgegenstände sind innerhalb der gesetzlichen Fristen zu räumen, wenn auch vertraglich etwas anderes vereinbart ist.
 (6) In den Fällen des § 97 lit. b, in denen ein öffentlicher Flugplatz von der Enteignung betroffen wird, hat der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für öffentliche Wirtschaft und Verkehr zu entscheiden. Die Enteignung ist zulässig, wenn die Interessen der Landesverteidigung die der Zivilluftahrt (Anm.: Richtig: Zivilluftfahrt) überwiegen.
 
@@ -1548,7 +1547,7 @@ Versicherungsnachweis
 (2) Der Versicherungsnachweis über die aufrechte Versicherung gemäß den §§ 163 bis 165 ist in den Luftfahrzeugen mitzuführen und jederzeit auf Verlangen den Organen der Aufsichtsbehörde, den Organen der Austro Control GmbH und sonstigen, mit der Überwachung der Einhaltung der in der Luftfahrt geltenden Rechts- und Sicherheitsvorschriften (§ 119 lit. e) betrauten Personen (§ 120) vorzulegen.
 
 ## § 169
-<!-- {"label":"§ 169","id":"NOR12159883","since":"1999-10-01","amended_by":"BGBl. I Nr. 105/1999"} -->
+<!-- {"label":"§ 169","id":"NOR40029656","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 XI. Teil
 Strafbestimmungen und einstweilige Zwangs- und Sicherheitsmaßnahmen
@@ -1559,16 +1558,21 @@ Strafbestimmungen
 - 3. der Verordnung (EWG) Nr. 2407/92 des Rates vom 23. Juli 1992 über die Erteilung von Betriebsgenehmigungen an Luftfahrtunternehmen, CELEX Nr. 392R2407, oder
 - 3a. den auf Grund der in Z 1 bis 3 genannten Normen erlassenen Bescheide und den darin enthaltenen Auflagen, oder
 - 4. den Anordnungen der Flugsicherungsorgane
-zuwiderhandelt oder zuwiderzuhandeln versucht, begeht, wenn nicht ein gerichtlich strafbarer Tatbestand vorliegt, eine Verwaltungsübertretung und ist vom Landeshauptmann mit einer Geldstrafe bis zu 300 000 S zu bestrafen. Liegen erschwerende Umstände vor, so kann neben einer Geldstrafe auch eine Freiheitsstrafe bis zu sechs Wochen verhängt werden. In Fällen der gewerbsmäßigen Beförderung von Personen ohne die nach § 102 erforderlichen Bewilligungen ist eine Geldstrafe von mindestens 50 000 S zu verhängen. Die Organe des öffentlichen Sicherheitsdienstes haben den Landeshauptmann durch Maßnahmen, die für die Einleitung und Durchführung von Verwaltungsstrafverfahren erforderlich sind, zu unterstützen.
+zuwiderhandelt oder zuwiderzuhandeln versucht, begeht, wenn nicht ein gerichtlich strafbarer Tatbestand vorliegt, eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 300 000 S zu bestrafen. Liegen erschwerende Umstände vor, so kann neben einer Geldstrafe auch eine Freiheitsstrafe bis zu sechs Wochen verhängt werden. In Fällen der gewerbsmäßigen Beförderung von Personen ohne die nach § 102 erforderlichen Bewilligungen ist eine Geldstrafe von mindestens 50 000 S zu verhängen. Die Organe des öffentlichen Sicherheitsdienstes haben die Bezirksverwaltungsbehörde durch Maßnahmen, die für die Einleitung und Durchführung von Verwaltungsstrafverfahren erforderlich sind, zu unterstützen.
 (2) Auf Zuwiderhandlungen, die von Angehörigen des Bundesheeres in Ausübung des Dienstes begangen werden, findet Abs. 1 keine Anwendung.
 (3) Verwaltungsübertretungen nach Abs. 1 sind auch strafbar, wenn sie bei der Verwendung eines Luftfahrzeuges österreichischer Staatszugehörigkeit (§ 15) im Ausland begangen werden und nicht bereits eine Strafverfolgung durch eine ausländische Behörde eingeleitet wurde.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR12157753","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->
+<!-- {"label":"§ 170","id":"NOR40029657","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
-Verzeichnis der Bestrafungen
+**Verzeichnis der Bestrafungen**
 § 170. (1) Die Austro Control GmbH hat ein Verzeichnis aller nach diesem Bundesgesetz rechtskräftig verhängten Strafen zu führen.
-(2) Der Landeshauptmann hat alle nach diesem Bundesgesetz rechtskräftig verhängten Strafen unter Angabe des Bestraften und Strafausmaßes der Austro Control GmbH mitzuteilen.
+(2) Die Bezirksverwaltungsbehörde hat alle nach diesem Bundesgesetz rechtskräftig verhängten Strafen unter Angabe des Bestraften und Strafausmaßes der Austro Control GmbH mitzuteilen.
+
+## § 170a
+<!-- {"label":"§ 170a","id":"NOR40029658","since":"2002-08-01"} -->
+
+§ 170a. Gegen Bescheide der Bezirksverwaltungsbehörde kann Berufung an den unabhängigen Verwaltungssenat des Landes erhoben werden.
 
 ## § 171
 <!-- {"label":"§ 171","id":"NOR12157754","since":"1997-09-01","amended_by":"BGBl. I Nr. 102/1997"} -->

@@ -665,10 +665,10 @@ zu bestellen. Die Sachverständigen müssen für diese Begutachtung besonders ge
 - 7. die Kosten einer verkehrspsychologischen Untersuchung gemäß § 8 oder § 28.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12157956","since":"1997-11-01"} -->
+<!-- {"label":"§ 35","id":"NOR40029625","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Behörden und Organe**
-§ 35. (1) Für die in diesem Bundesgesetz vorgesehenen Amtshandlungen ist, sofern darin nichts anderes bestimmt ist, in erster Instanz die Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde diese, und in zweiter Instanz der Landeshauptmann zuständig.
+§ 35. (1) Für die in diesem Bundesgesetz vorgesehenen Amtshandlungen ist, sofern darin nichts anderes bestimmt ist, in erster Instanz die Bezirksverwaltungsbehörde, im örtlichen Wirkungsbereich einer Bundespolizeibehörde diese zuständig. Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörde oder Bundespolizeibehörde entscheiden die unabhängigen Verwaltungssenate in den Ländern.
 (2) An der Vollziehung dieses Bundesgesetzes durch die Bezirksverwaltungsbehörden, die Bundespolizeibehörden und den Landeshauptmann haben mitzuwirken:
 - 1. die Organe der Bundesgendarmerie,
 - 2. die Organe der Bundessicherheitswachekorps,
@@ -681,7 +681,7 @@ zu bestellen. Die Sachverständigen müssen für diese Begutachtung besonders ge
 Sie unterstehen dabei in fachlicher Hinsicht der jeweils zuständigen Behörde.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40017083","since":"2001-03-31","amended_by":"BGBl. I Nr. 25/2001"} -->
+<!-- {"label":"§ 36","id":"NOR40029626","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Sonstige Zuständigkeiten**
 § 36. (1) Der Landeshauptmann ist zuständig für:
@@ -689,6 +689,7 @@ Sie unterstehen dabei in fachlicher Hinsicht der jeweils zuständigen Behörde.
   - a) an Fahrschulen zur Abhaltung von theoretischen Fahrprüfungen gemäß § 11 (Prüfungsstellen),
   - b) an geeignete Einrichtungen zur Ausstellung des Mopedausweises (§ 31) sowie eines Mopedausweises mit dem Vermerk “vierrädriges Leichtkraftfahrzeug” (§ 31a).
 - 2. die Bestellung von Sachverständigen (§ 34).
+Über die gegen Bescheide des Landeshauptmannes eingebrachten Berufungen haben die unabhängigen Verwaltungssenate in den Ländern zu entscheiden.
 (2) Der Bundesminister für Wissenschaft und Verkehr ist zuständig für die Erteilung von Ermächtigungen
 - 1. an geeignete Einrichtungen zur Durchführung von Nachschulungen von Probeführerscheinbesitzern (§ 4) und von Nachschulungen, Einstellungs- und Verhaltenstrainings- sowie Driver-Improvement-Kursen, Trainingsfahrten oder Aufbauseminaren gemäß § 24 Abs. 3,
 - 2. an geeignete Einrichtungen zur Durchführung verkehrspsychologischer Untersuchungen gemäß §§ 8 und 28 (verkehrspsychologische Untersuchungsstellen),

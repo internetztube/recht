@@ -318,14 +318,15 @@ werden, soweit durch diese Maßnahmen die Sicherheit und Gesundheit der Bevölke
 dienen. Weitere Ausnahmen sind erforderlichenfalls vom Landeshauptmann festzulegen.
 
 ## Art. 1 § 17
-<!-- {"label":"Art. 1 § 17","id":"NOR12140714","since":"1998-04-01"} -->
+<!-- {"label":"Art. 1 § 17","id":"NOR40029460","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **5. Abschnitt**
 **Vollziehung des Maßnahmenkatalogs**
 **Vollziehung, Behörde**
 § 17. (1) Sofern Abs. 2 nicht anderes bestimmt, ist die nach den anzuwendenden bundesrechtlichen Verwaltungsvorschriften für die jeweilige Angelegenheit zuständige Behörde mit der Vollziehung der in einem Maßnahmenkatalog gemäß § 10 angeordneten Maßnahmen betraut. Ist die Zuständigkeit mehrerer Behörden gegeben, ist die Bezirksverwaltungsbehörde zuständig; sofern auch eine Zuständigkeit des Landeshauptmanns besteht, dieser.
-(2) Erfolgt nach den anzuwendenden Verwaltungsvorschriften, ausgenommen das Berggesetz 1975, die Vollziehung einer Angelegenheit in unmittelbarer Bundesverwaltung, so ist für die Vollziehung der in einem Maßnahmenkatalog gemäß § 10 angeordneten Maßnahmen der Landeshauptmann zuständig.
+(2) Erfolgt nach den anzuwendenden Verwaltungsvorschriften die Vollziehung einer Angelegenheit in unmittelbarer Bundesverwaltung, so ist für die Vollziehung der in einem Maßnahmenkatalog gemäß § 10 angeordneten Maßnahmen die Bezirksverwaltungsbehörde, zuständig.
 (3) Die gemäß Abs. 1 und 2 zuständige Behörde kann im Einzelfall auf Antrag von den Anordnungen des Maßnahmenkatalogs (§ 10) mit Bescheid abweichende Maßnahmen zulassen, wenn durch diese bei der betreffenden Emissionsquelle eine gleichwertige Emissionsminderung erreicht wird.
+(4) Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörde oder des Landeshauptmannes entscheidet der unabhängige Verwaltungssenat, sofern nicht nach den gemäß Abs. 1 für die Zuständigkeit anzuwendenden Verwaltungsvorschriften eine andere Rechtsmittelbehörde zuständig ist.
 
 ## Art. 1 § 18
 <!-- {"label":"Art. 1 § 18","id":"NOR12140715","since":"1998-04-01"} -->

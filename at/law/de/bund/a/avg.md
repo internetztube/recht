@@ -703,6 +703,13 @@ Soweit gesetzlich nicht anderes bestimmt ist, entscheiden die unabhängigen Verw
 und jedermann die Einsichtnahme in den Bescheid gewährleistet ist.
 (3) Den Parteien ist eine schriftliche Ausfertigung des Bescheides zuzustellen.
 
+## § 67h
+<!-- {"label":"§ 67h","id":"NOR40029418","since":"2002-08-01","amended_by":"BGBl. I Nr. 65/2002"} -->
+
+**Entscheidung über Berufungen nach den Verwaltungsvorschriften**
+§ 67h. (1) In den Angelegenheiten des § 67a Abs. 1 Z 1 gilt § 66 mit der Maßgabe, dass der unabhängige Verwaltungssenat dann gemäß § 66 Abs. 4 in der Sache zu entscheiden hat, wenn die belangte Behörde dem nicht bei der Vorlage der Berufung unter Bedachtnahme auf die wesentliche Vereinfachung oder Beschleunigung des Verfahrens widerspricht.
+(2) Im Fall eines Widerspruchs der belangten Behörde hebt der unabhängige Verwaltungssenat den Bescheid auf, sofern dieser rechtswidrig ist. Rechtswidrigkeit liegt nicht vor, soweit die Gesetzgebung von einer bindenden Regelung des Verhaltens der Verwaltungsbehöde (Anm.: richtig: Verwaltungsbehörde) absieht und die Bestimmung dieses Verhaltens der Behörde selbst überlässt, die belangte Behörde aber davon im Sinne des Gesetzes Gebrauch gemacht hat.
+
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12065008","since":"1995-07-01","amended_by":"BGBl. Nr. 471/1995"} -->
 
