@@ -391,6 +391,21 @@ Aufgaben der Verwaltungsorgane
 § 20. (1) Ergibt sich in einem Geschäftsjahr für den Sachbereich der Urlaubsregelung ein Gebarungsüberschuß, so kann der Ausschuß beschließen, aus diesem Überschuß Maßnahmen zur Verbesserung der Arbeitssicherheit und des Gesundheitsschutzes der Arbeitnehmer oder soziale Einrichtungen oder Einrichtungen, die der Aus- und Weiterbildung der diesem Bundesgesetz unterliegenden Personen dienen, zu fördern.
 (2) Der Beschluß nach Abs. 1 hat auf Grund von Vorschlägen der Gruppen der Arbeitnehmer und Arbeitgeber im Ausschuß zu erfolgen, wobei das Vorschlagsrecht jeder Gruppe für die Hälfte des Gebarungsüberschusses zusteht. Die Gruppen können die Verwendungsmöglichkeiten des Abs. 1 im Rahmen des ihnen zustehenden Anteiles am Gebarungsüberschuß auch wahlweise oder gemeinsam in Anspruch nehmen. Über die Vorschläge der Gruppen ist ein gemeinsamer Beschluß zu fassen.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR40040287","since":"2003-01-01","amended_by":"BGBl. I Nr. 100/2002"} -->
+
+**Deckung des Aufwandes; Zuschläge zum Lohn**
+§ 21. (1) Der Aufwand der Urlaubs- und Abfertigungskasse an Urlaubsentgelten einschließlich der Leistungen gemäß § 21a Abs. 7, an Abfindungen gemäß § 10, an Entgelten gemäß § 9, an Nebenleistungen gemäß § 26, ferner der Aufwand der Urlaubs- und Abfertigungskasse an Abfertigungsbeiträgen an die Mitarbeitervorsorgekasse gemäß § 33b und an Abfertigungen gemäß Abschnitt III sowie der Aufwand an Verwaltungskosten wird durch die Entrichtung von Zuschlägen zum Lohn bestritten. Die Höhe dieser Zuschläge ist auf Antrag der zuständigen kollektivvertragsfähigen Körperschaften der Arbeitnehmer und Arbeitgeber durch Verordnung des Bundesministers für Arbeit und Soziales festzusetzen.
+(2) Für den Bereich der Urlaubsregelung ist die Festsetzung auf gemeinsamen Antrag der zuständigen kollektivvertragsfähigen Körperschaften der Arbeitnehmer und der Arbeitgeber so vorzunehmen, daß aus der Summe der Eingänge an Zuschlägen für den Urlaub der Aufwand der Urlaubs- und Abfertigungskasse für den Sachbereich der Urlaubsregelung einschließlich der anteiligen Verwaltungskosten gedeckt werden kann. Erfordert es die Gebarung, so ist durch Verordnung des Bundesministers für Arbeit und Soziales die entsprechende Änderung der Höhe des Zuschlages für den Sachbereich der Urlaubsregelung vorzunehmen.
+(3) Die Höhe des Zuschlages zur Deckung des Aufwandes für die Abfertigungsregelung einschließlich der anteiligen Verwaltungskosten ist jährlich einheitlich für Arbeitsverhältnisse, für die gemäß § 33a das Betriebliche Mitarbeitervorsorgegesetz – BMVG, BGBl. I Nr. 100/2002, gilt, und für Arbeitsverhältnisse, die dem Abschnitt III unterliegen, festzusetzen, wobei zu berücksichtigen sind:
+- 1. für Abfertigungen, für die gemäß § 33a das BMVG gilt:
+  - a) ein Abfertigungsbeitrag in Höhe des nach § 6 Abs. 1 BMVG festgelegten Prozentsatzes des für die Beschäftigungswoche gebührenden Lohnes, bezogen auf die Berechnungsgrundlage für den Sachbereich der Abfertigungsregelung nach § 21a Abs. 3, unter anteilsmäßiger Berücksichtigung von Sonderzahlungen, sowie
+  - b) für Zeiten nach § 7 BMVG, soweit eine Beitragspflicht des Arbeitgebers besteht, ein Abfertigungsbeitrag in Höhe desselben Prozentsatzes, bezogen auf die jeweilige Berechnungsgrundlage nach § 7 BMVG,
+- 2. für Abfertigungen nach Abschnitt III:
+  - a) die Betriebsergebnisse des vorjährigen Rechnungsabschlusses für den Sachbereich der Abfertigungsregelung sowie
+  - b) der voraussichtliche Leistungsaufwand des laufenden Jahres und des Folgejahres.
+(4) Die Urlaubs- und Abfertigungskasse hat der Mitarbeitervorsorgekasse nach § 33b von den eingehobenen Zuschlägen nach Abs. 3 binnen zwei Wochen nach deren Fälligkeit die Abfertigungsbeiträge zu überweisen.
+
 ## § 21a
 <!-- {"label":"§ 21a","id":"NOR40040288","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
