@@ -169,6 +169,110 @@ Vorschuß und Geldaushilfe
 (4) Die Bestimmungen der Abs. 1 bis 3 sind auf Vertragsbedienstete, mit denen ein Dienstverhältnis auf bestimmte Zeit eingegangen wurde, nicht anzuwenden.
 (5) Ist der Vertragsbedienstete unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
+## § 27
+<!-- {"label":"§ 27","id":"NOR12098098","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
+
+Anspruch auf Erholungsurlaub
+§ 27. (1) Der Vertragsbedienstete hat in jedem Kalenderjahr Anspruch auf Erholungsurlaub.
+(2) Der erstmalige Anspruch auf Erholungsurlaub entsteht, wenn das Dienstverhältnis ununterbrochen sechs Monate gedauert hat.
+
+## § 27c
+<!-- {"label":"§ 27c","id":"NOR12098099","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
+
+Erholungsurlaub bei Fünftagewoche
+§ 27c. (1) Gilt für einen Vertragsbediensteten die Fünftagewoche, so ist das Ausmaß des gebührenden Erholungsurlaubes (§§ 27a und 27b) in der Weise anzurechnen, daß an die Stelle von sechs Werktagen fünf Arbeitstage treten.
+(2) Ergeben sich bei der Umrechnung gemäß Abs. 1 Teile von Arbeitstagen, so sind diese auf ganze Arbeitstage aufzurunden.
+(3) Ist das Urlaubsausmaß eines Vertragsbediensteten auf Arbeitstage umzurechnen und fällt während der Zeit seines Erholungsurlaubes ein gesetzlicher Feiertag auf einen Samstag, so hat er Anspruch auf einen zusätzlichen Urlaubstag. Der Anspruch auf einen zusätzlichen Urlaubstag besteht auch dann, wenn ein Samstagfeiertag an das Ende eines mindestens fünf Tage dauernden Erholungsurlaubes anschließt.
+
+## § 27e
+<!-- {"label":"§ 27e","id":"NOR12098100","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
+
+Verbrauch des Erholungsurlaubes
+§ 27e. Über den Verbrauch des Erholungsurlaubes ist rechtzeitig vor jedem Urlaubsantritt unter Berücksichtigung der dienstlichen Interessen eine Vereinbarung zu treffen, wobei auf die persönlichen Verhältnisse des Vertragsbediensteten angemessen Rücksicht zu nehmen ist. Der Vertragsbedienstete hat Anspruch, soweit nicht zwingende dienstliche Gründe entgegenstehen, die Hälfte des Erholungsurlaubes ungeteilt zu verbrauchen.
+
+## § 27f
+<!-- {"label":"§ 27f","id":"NOR12098101","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
+
+**Vorgriff auf künftige Urlaubsansprüche**
+§ 27f. Dem Vertragsbediensteten kann bei Vorliegen besonders berücksichtigungswürdiger Umstände auf seinen Antrag der Verbrauch des ganzen oder eines Teiles des im nächsten Kalenderjahr gebührenden Erholungsurlaubes gewährt werden.
+
+## § 27g
+<!-- {"label":"§ 27g","id":"NOR12098102","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
+
+Erkrankung während des Erholungsurlaubes
+§ 27g. (1) Erkrankt ein Vertragsbediensteter während des Erholungsurlaubes, ohne dies vorsätzlich oder grob fahrlässig herbeigeführt zu haben, so sind auf Werktage (Arbeitstage) fallende Tage der Erkrankung, an denen der Vertragsbedienstete durch die Erkrankung dienstunfähig war, auf das Urlaubsausmaß nicht anzurechnen, wenn die Erkrankung länger als drei Kalendertage gedauert hat. Ist das Urlaubsausmaß des Vertragsbediensteten in Stunden ausgedrückt (§ 27d), so sind so viele Stunden auf das Urlaubsausmaß nicht anzurechnen, wie der Vertragsbedienstete während der Tage seiner Erkrankung nach dem Dienstplan Dienst zu leisten hätte.
+(2) Der Vertragsbedienstete hat der Dienststelle, mit der die Vereinbarung über den Erholungsurlaub getroffen wurde (§ 27e), nach dreitägiger Krankheitsdauer die Erkrankung unverzüglich mitzuteilen. Ist dies aus Gründen, die nicht vom Vertragsbediensteten zu vertreten sind, nicht möglich, so gilt die Mitteilung als rechtzeitig, wenn sie unmittelbar nach Wegfall des Hinderungsgrundes nachgeholt wird. Beim Wiederantritt des Dienstes hat der Vertragsbedienstete ohne schuldhafte Verzögerung ein ärztliches Zeugnis oder eine Bestätigung des zuständigen Krankenversicherungsträgers über Beginn und Dauer der Dienstunfähigkeit vorzulegen. Erkrankt der Vertragsbedienstete während eines Erholungsurlaubes im Ausland, so ist dem ärztlichen Zeugnis eine behördliche Bestätigung darüber beizufügen, daß es von einem zur Ausübung des Arztberufes zugelassenen Arzt ausgestellt wurde. Eine solche behördliche Bestätigung ist nicht erforderlich, wenn die ärztliche Behandlung (stationär oder ambulant) in einer Krankenanstalt erfolgt und hiefür eine Bestätigung dieser Anstalt vorgelegt wird. Kommt der Vertragsbedienstete diesen Verpflichtungen nicht nach, so ist Abs. 1 nicht anzuwenden.
+(3) Für Vertragsbedienstete, die bei einer Dienststelle des Bundes im Ausland verwendet werden und dort wohnen, gilt der Staat, in dem diese Dienststelle liegt oder für den sie zuständig ist, als Inland.
+(4) Erkrankt ein Vertragsbediensteter, der während eines Erholungsurlaubes eine dem Erholungszweck des Urlaubes widersprechende Erwerbstätigkeit ausübt, so ist Abs. 1 nicht anzuwenden, wenn die Erkrankung mit dieser Erwerbstätigkeit in ursächlichem Zusammenhang steht.
+(5) Die Bestimmungen der Abs. 1 bis 4 gelten auch für den Vertragsbediensteten, der infolge eines Unfalles dienstunfähig war.
+
+## § 27h
+<!-- {"label":"§ 27h","id":"NOR12098103","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
+
+Verfall des Erholungsurlaubes
+§ 27h. Der Anspruch auf Erholungsurlaub verfällt, wenn der Vertragsbedienstete den Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht hat. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des folgenden Kalenderjahres ein.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR12098092","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
+
+Unterbrechung des Erholungsurlaubes und
+Verhinderung des Urlaubsantrittes
+§ 28. (1) Die Vereinbarung über den Verbrauch des Erholungsurlaubes (§ 27e) schließt eine aus besonderen dienstlichen Rücksichten gebotene abändernde Anordnung nicht aus. Der Antritt oder die Fortsetzung des Erholungsurlaubes ist, sobald es der Dienst zuläßt, zu ermöglichen.
+(2) Für die durch eine unvorhergesehene Rückberufung vom Erholungsurlaub verursachten Reisen sind die Reisekosten nach den Bestimmungen der Reisegebührenvorschrift 1955, BGBl. Nr. 133, zu vergüten.
+
+## § 28a
+<!-- {"label":"§ 28a","id":"NOR12098093","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
+
+Entschädigung für den Erholungsurlaub
+§ 28a. (1) Der Vertragsbedienstete hat Anspruch auf eine Entschädigung, wenn das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Erholungsurlaubes endet (Urlaubsentschädigung).
+(2) Die Urlaubsentschädigung gebührt in der Höhe jenes Teiles des Monatsentgeltes und der Haushaltszulage, der dem Vertragsbediensteten während des Erholungsurlaubes zugekommen wäre, wenn er diesen in dem Kalenderjahr verbraucht hätte, in dem der Urlaubsanspruch entstanden ist.
+(3) Ein Anspruch auf Urlaubsentschädigung besteht nicht, wenn der Vertragsbedienstete
+- 1. in ein öffentlich-rechtliches Dienstverhältnis zum Bund übernommen wird,
+- 2. ohne wichtigen Grund vorzeitig austritt,
+- 3. aus seinem Verschulden entlassen wird oder
+- 4. wenn das Dienstverhältnis in den ersten sechs Monaten des Kalenderjahres durch einverständliche Lösung, Zeitablauf oder Kündigung seitens des Vertragsbediensteten endet.
+
+## § 28b
+<!-- {"label":"§ 28b","id":"NOR12098094","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
+
+Abfindung für den Erholungsurlaub
+§ 28b. (1) Der Vertragsbedienstete hat Anspruch auf eine Abfindung, wenn das Dienstverhältnis vor Verbrauch des Erholungsurlaubes endet und kein Anspruch auf Urlaubsentschädigung besteht (Urlaubsabfindung).
+(2) Die Urlaubsabfindung beträgt für jede Woche des Dienstverhältnisses seit Beginn des Kalenderjahres, in dem ein Erholungsurlaub nicht verbraucht wurde, ein Zweiundfünfzigstel des Teiles des Monatsentgeltes und der Haushaltszulage, der dem Vertragsbediensteten während des Erholungsurlaubes zugekommen wäre.
+(3) Wird der Vertragsbedienstete in ein öffentlich-rechtliches Dienstverhältnis zum Bund übernommen, so besteht kein Anspruch auf Urlaubsabfindung.
+
+## § 28c
+<!-- {"label":"§ 28c","id":"NOR12098095","since":"1977-01-01"} -->
+
+Verlust des Anspruches auf Erholungsurlaub
+und auf Urlaubsabfindung
+§ 28c. Der Vertragsbedienstete verliert den Anspruch auf Erholungsurlaub und auf Urlaubsabfindung, wenn er ohne wichtigen Grund vorzeitig austritt. Er verliert den Anspruch auf Erholungsurlaub, wenn er aus seinem Verschulden entlassen wird; der Anspruch auf Urlaubsabfindung bleibt ihm in diesem Fall gewahrt.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12098134","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
+
+Heimaturlaub
+§ 29. (1) Der Vertragsbedienstete, der bei einer Dienststelle des Bundes außerhalb Europas verwendet wird oder als Vertreter (Beobachter) Österreichs bei einer zwischenstaatlichen Organisation außerhalb Europas tätig ist, hat in angemessenen Zeitabständen Anspruch auf Heimaturlaub.
+(2) Das Ausmaß des Heimaturlaubes und die Festsetzung der Zeitabstände zwischen den Heimaturlauben hat so zu erfolgen, daß durch diesen Urlaub die Verbindung mit der Heimat aufrechterhalten werden kann und, soweit am Dienstort ungünstige klimatische Verhältnisse herrschen, für diese Verhältnisse ein Ausgleich geschaffen wird.
+(3) In jenem Kalenderjahr, in dem der Heimaturlaub gebührt, entfällt der Anspruch auf Erholungsurlaub.
+(4) Das Nähere ist durch Verordnung der Bundesregierung zu regeln, insbesondere inwieweit dem Vertragsbediensteten anläßlich des Heimaturlaubes für ihn, für seinen Ehegatten und für die bei der Bemessung der Haushaltszulage berücksichtigten Kinder die Kosten der Reise vom Dienstort nach Österreich und zurück zu ersetzen sind.
+
+## § 29a
+<!-- {"label":"§ 29a","id":"NOR12098096","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
+
+Sonderurlaub
+§ 29a. (1) Dem Vertragsbediensteten kann auf sein Ansuchen aus wichtigen persönlichen oder familiären Gründen oder aus einem sonstigen besonderen Anlaß ein Sonderurlaub gewährt werden.
+(2) Für die Zeit des Sonderurlaubes behält der Vertragsbedienstete den Anspruch auf die vollen Bezüge.
+(3) Der Sonderurlaub darf nur gewährt werden, wenn keine zwingenden dienstlichen Erfordernisse entgegenstehen, und darf die dem Anlaß angemessene Dauer nicht übersteigen.
+(4) Die Gewährung eines Sonderurlaubes, der ununterbrochen mehr als drei Monate dauern soll, bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
+
+## § 29c
+<!-- {"label":"§ 29c","id":"NOR12098097","since":"1977-01-01","amended_by":"BGBl. Nr. 319/1977"} -->
+
+Pflegeurlaub
+§ 29c. (1) Der Vertragsbedienstete, der wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen nachweislich an der Dienstleistung verhindert ist, hat, unbeschadet der Bestimmungen des § 29a, Anspruch auf Pflegeurlaub. Dieser Pflegeurlaub darf im Kalenderjahr sechs Werktage nicht übersteigen.
+(2) Als nahe Angehörige im Sinne des Abs. 1 sind der Ehegatte und Personen anzusehen, die mit dem Vertragsbediensteten in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Vertragsbedienstete in Lebensgemeinschaft lebt.
+(3) § 27c Abs. 1 und 2 sowie § 27d sind für den Pflegeurlaub sinngemäß anzuwenden.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12096243","since":"1971-08-06","amended_by":"BGBl. Nr. 281/1971"} -->
 
