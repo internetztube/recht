@@ -12,17 +12,6 @@ language_status: "official"
 
 # Burgenländisches Pflichtschulgesetz 1995
 
-## § 1
-<!-- {"label":"§ 1","id":"LBG40016054","since":"1995-06-23"} -->
-
-**Abschnitt I**
-**Allgemeine Bestimmungen**
-**§ 1**
-**Öffentliche Pflichtschulen und öffentliche Schülerheime**
-(1) Öffentliche Pflichtschulen im Sinne dieses Gesetzes sind die vom gesetzlichen Schulerhalter errichteten und erhaltenen Volks-, Haupt- und Sonderschulen, Polytechnischen Lehrgänge sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen.
-(2) Öffentliche Schülerheime im Sinne dieses Gesetzes sind die vom gesetzlichen Heimerhalter errichteten und erhaltenen Schülerheime, die ausschließlich oder vorwiegend für Schüler von Pflichtschulen bestimmt sind.
-(3) Nicht unter die Bestimmungen dieses Gesetzes fallen öffentliche Übungsschulen und öffentliche Übungsschülerheime, die einer öffentlichen Schule zum Zwecke lehrplanmäßig vorgesehener Übungen eingegliedert sind, sowie öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler solcher Übungsschulen bestimmt sind.
-
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40016055","since":"1995-06-23"} -->
 
