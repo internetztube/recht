@@ -82,6 +82,17 @@ Auszahlung
 (3) Ist der sich nach Durchführung der der auszahlenden Stelle obliegenden Abzüge ergebende Betrag nicht durch 10 g teilbar, so sind Restbeträge bis einschließlich 5 g zu vernachlässigen und Restbeträge von mehr als 5 g als volle 10 g auszuzahlen.
 (4) Der Beamte ist verpflichtet, für die Möglichkeit vorzusorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Die Überweisung hat so zu erfolgen, daß der Monatsbezug und die Sonderzahlungen spätestens an den in den Abs. 1 und 2 angeführten Auszahlungstagen zur Verfügung stehen.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR12099084","since":"1980-01-01","amended_by":"BGBl. Nr. 561/1979"} -->
+
+§ 10. (1) Die Vorrückung wird gehemmt
+- 1. durch eine bescheidmäßige Feststellung, daß der Beamte den von ihm zu erwartenden Arbeitserfolg trotz Ermahnung nicht aufgewiesen hat, vom Zeitpunkt der Rechtskraft dieses Bescheides an; die Dauer der Hemmung richtet sich nach der Anzahl der Kalenderjahre, für die diese bescheidmäßige Feststellung gilt;
+- 2. durch Nichtablegung einer für die dienstrechtliche Stellung des Beamten maßgebenden Prüfung innerhalb der hiefür festgesetzten Frist vom Zeitpunkt des fruchtlosen Ablaufes der Frist bis zum Nachholen der Prüfung; wird jedoch der Beamte wegen Nichtablegens der Prüfung in eine niedrigere Verwendungsgruppe überstellt, so gilt für diese Verwendungsgruppe die Hemmung als nicht eingetreten;
+- 3. durch Antritt eines Karenzurlaubes (Urlaubes gegen Entfall der Bezüge), soweit nicht gemäß § 75 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, oder gemäß § 75 des Richterdienstgesetzes, BGBl. Nr. 305/1961, etwas anderes verfügt wurde; eine Hemmung tritt jedoch nicht ein, wenn der Karenzurlaub nach § 15 des Mutterschutzgesetzes 1979, BGBl. Nr. 221, gewährt worden ist.
+(2) Die Zeit der Hemmung ist für den Lauf der Vorrückungsfrist (§ 8 Abs. 1) nicht zu berücksichtigen.
+(3) Hat sich der Beamte in den Fällen des Abs. 1 Z 1 und 2 nach dem Ablauf des Hemmungszeitraumes durch drei aufeinanderfolgende Jahre tadellos verhalten und ist in diesem Zeitraum keine Hemmung im Sinne des Abs. 1 Z 1 eingetreten, so ist ihm auf Antrag der Hemmungszeitraum für die Vorrückung anzurechnen. Diese Anrechnung wird mit dem auf die Antragstellung folgenden Monatsersten wirksam.
+(4) Der im Abs. 1 Z 3 angeführte Hemmungszeitraum wird mit dem Tag des Wiederantrittes des Dienstes zur Hälfte für die Vorrückung wirksam.
+
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR12095213","since":"1966-07-13","amended_by":"BGBl. Nr. 109/1966"} -->
 
@@ -100,6 +111,43 @@ Ersatz zu Unrecht empfangener Leistungen
 (2) Das Recht auf Rückforderung zu Unrecht entrichteter Leistungen (§ 13a) verjährt nach drei Jahren ab ihrer Entrichtung.
 (3) Was trotz Verjährung geleistet worden ist, kann nicht zurückgefordert werden.
 (4) Die Bestimmungen des bürgerlichen Rechtes über die Hemmung und Unterbrechung der Verjährung sind mit der Maßgabe anzuwenden, daß die Geltendmachung eines Anspruches im Verwaltungsverfahren einer Klage gleichzuhalten ist.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12099085","since":"1980-01-01","amended_by":"BGBl. Nr. 561/1979"} -->
+
+**Wiederaufnahme in den Dienststand**
+§ 14. Wird ein Beamter des Ruhestandes wieder in den Dienststand aufgenommen und ist damit keine Beförderung verbunden, so gebührt ihm die besoldungsrechtliche Stellung, die er im Zeitpunkt seiner Versetzung in den Ruhestand innegehabt hat. In diesem Fall ist dem Beamten in der Gehaltsstufe, die er anläßlich der Wiederaufnahme in den Dienststand erhält, die Zeit, die er vor seiner Versetzung in den Ruhestand in dieser Gehaltsstufe verbracht hat, soweit für die Vorrückung anzurechnen, als sie nach den damals geltenden Vorschriften für die Vorrückung wirksam gewesen ist.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12099086","since":"1980-01-01","amended_by":"BGBl. Nr. 561/1979"} -->
+
+Überstundenvergütung
+§ 16. (1) Dem Beamten gebührt für Überstunden (§ 49 des Beamten-Dienstrechtsgesetzes 1979), die nicht bis zum Ende des auf die Leistung der Überstunden folgenden Monates durch Freizeit ausgeglichen werden, eine Überstundenvergütung. Soweit nicht dienstliche Interessen entgegenstehen, kann die Frist für den Freizeitausgleich auf Antrag des Beamten oder mit dessen Zustimmung erstreckt werden.
+(2) Überstunden außerhalb der Nachtzeit (22.00 bis 6.00 Uhr) sind vor Überstunden in der Nachtzeit auszugleichen. Überstunden an Sonn- und Feiertagen sind nicht durch Freizeit auszugleichen.
+(3) Die Überstundenvergütung besteht aus der Grundvergütung und dem Überstundenzuschlag. Die Grundvergütung für die Überstunde ist durch die Teilung des die Bemessungsgrundlage bildenden Betrages durch die 4,33fache Anzahl der für den Beamten gemäß § 48 Abs. 2 des Beamten-Dienstrechtsgesetzes 1979 geltenden Wochenstundenzahl zu ermitteln. Die Bemessungsgrundlage besteht aus dem Gehalt zuzüglich einer allfälligen im § 15 Abs. 3 angeführten Zulage des Beamten. Der Überstundenzuschlag beträgt
+- 1. für Überstunden außerhalb der Nachtzeit 50 vH und
+- 2. für Überstunden während der Nachtzeit 100 vH der Grundvergütung.
+(4) Abrechnungszeitraum für die Überstundenvergütung ist der Kalendermonat. Die im Kalendermonat geleisteten Überstunden sind zusammenzuzählen. Für Bruchteile von Überstunden, die sich dabei ergeben, gebührt dem Beamten der verhältnismäßige Teil der Überstundenvergütung.
+(5) Die Teilnahme an Empfängen und gesellschaftlichen Veranstaltungen begründet, auch wenn sie dienstlich notwendig ist, keinen Anspruch auf Überstundenvergütung.
+
+## § 16a
+<!-- {"label":"§ 16a","id":"NOR12099087","since":"1980-01-01","amended_by":"BGBl. Nr. 561/1979"} -->
+
+Pauschalvergütung für verlängerten Dienstplan
+§ 16a. (1) Beamten, für die ein Dienstplan gemäß § 48 Abs. 6 des Beamten-Dienstrechtsgesetz 1979 gilt, gebührt für die über die im § 48 Abs. 2 des Beamten-Dienstrechtsgesetzes 1979 angeführte Wochendienstzeit hinausgehende, in den Dienstplan fallende Zeit, eine monatliche Pauschalvergütung.
+(2) Bei der Festsetzung der Pauschalvergütung ist auf das Ausmaß und die Intensität der Inanspruchnahme Bedacht zu nehmen. Eine einheitliche Festsetzung der Höhe der Pauschalvergütung für Beamte gleicher Verwendungsgruppen ist zulässig.
+(3) Die Festsetzung der Pauschalvergütung bedarf der Zustimmung des Bundeskanzlers und des Bundesministers für Finanzen.
+(4) Auf die Pauschalvergütung ist § 15 Abs. 2 letzter Satz und Abs. 3 bis 6 anzuwenden.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12099088","since":"1980-01-01","amended_by":"BGBl. Nr. 561/1979"} -->
+
+Sonn- und Feiertagsvergütung (Sonn- und Feiertagszulage)
+§ 17. (1) Soweit im Abs. 4 nichts anderes bestimmt ist, gebührt dem Beamten für jede Stunde der Dienstleistung an einem Sonntag oder gesetzlichen Feiertag an Stelle der Überstundenvergütung nach § 16 eine Sonn- und Feiertagsvergütung.
+(2) Die Sonn- und Feiertagsvergütung besteht aus der Grundvergütung nach § 16 Abs. 3 und einem Zuschlag. Der Zuschlag beträgt für Dienstleistungen bis einschließlich der achten Stunde 100 vH und ab der neunten Stunde 200 vH der Grundvergütung.
+(3) Ist bei Schicht- oder Wechseldienst regelmäßig an Sonn- und Feiertagen Dienst zu leisten und wird der Beamte turnusweise zu solchen Sonn- und Feiertagsdiensten unter Gewährung einer entsprechenden Ersatzruhezeit eingeteilt, so gilt der Dienst an dem Sonn- und Feiertag als Werktagsdienst; wird der Beamte während der Ersatzruhezeit zur Dienstleistung herangezogen, so gilt dieser Dienst als Sonntagsdienst.
+(4) Dem unter Abs. 3 fallenden Beamten, der an einem Sonntag oder gesetzlichen Feiertag Dienst leistet, gebührt für jede Stunde einer solchen Dienstleistung eine Sonn- oder Feiertagszulage im Ausmaß von 1,5 vT des Gehaltes der Gehaltsstufe 2 der Dienstklasse V zuzüglich einer allfälligen Teuerungszulage.
+(5) Die Abs. 4 und 5 des § 16 sind sinngemäß anzuwenden.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR12096362","since":"1972-12-01","amended_by":"BGBl. Nr. 214/1972"} -->
@@ -188,6 +236,20 @@ Vorschuß und Geldaushilfe
 (2) Der Vorschuß ist durch Abzug von den gebührenden Bezügen längstens binnen vier Jahren hereinzubringen; bei der Festsetzung der Abzugsraten ist auf die wirtschaftlichen Verhältnisse des Beamten billige Rücksicht zu nehmen. Der Beamte kann den Vorschuß auch vorzeitig zurückzahlen. Scheidet der Beamte aus dem Dienststand aus, so können zur Deckung eines noch nicht zur Gänze zurückgezahlten Vorschusses die dem ausscheidenden Beamten zustehenden Geldleistungen sowie die den Angehörigen und Hinterbliebenen zustehenden Geldleistungen - ausgenommen der Todesfallbeitrag, der Bestattungskostenbeitrag und der Pflegekostenbeitrag - herangezogen werden.
 (3) Wenn besonders berücksichtigungswürdige Gründe vorliegen, können auch ein höherer Vorschuß und längere Rückzahlungsfristen bewilligt werden. Zur Gewährung eines Vorschusses, der die Höhe des dreifachen Monatsbezuges übersteigt oder der binnen einem Zeitraum von mehr als vier Jahren zurückgezahlt werden soll, ist die Zustimmung des Bundesministeriums für Finanzen erforderlich.
 (4) Ist der Beamte unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12099089","since":"1980-01-01","amended_by":"BGBl. Nr. 561/1979"} -->
+
+Sachleistungen
+§ 24. (1) Werden einem Beamten neben seinem Monatsbezug Sachleistungen gewährt, so hat er hiefür eine angemessene Vergütung zu leisten, die im Wege der Aufrechnung hereingebracht werden kann. Bei der Festsetzung der Höhe der Vergütung ist auf die örtlichen Verhältnisse sowie auf die dem Bund erwachsenden Gestehungskosten Bedacht zu nehmen. Die Höhe der Vergütung wird allgemein von der Bundesregierung durch Verordnung oder im Einzelfall vom zuständigen Bundesministerium im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen festgesetzt.
+(2) Die Vergütung für Dienstkleider kann ermäßigt oder auch erlassen werden, wenn es das Interesse des Bundes geboten erscheinen läßt. Eine unentgeltliche Überlassung von Dienstkleidern in das Eigentum des Beamten ist jedoch nur zulässig, wenn die Tragdauer abgelaufen ist.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12099090","since":"1980-01-01","amended_by":"BGBl. Nr. 561/1979"} -->
+
+Vergütung für Nebentätigkeit
+§ 25. (1) Soweit die Nebentätigkeit eines Beamten nicht nach den Bestimmungen eines privatrechtlichen Vertrages zu entlohnen ist, gebührt dem Beamten eine angemessene Nebentätigkeitsvergütung. Ihre Bemessung bedarf der Zustimmung des Bundesministers für Finanzen.
+(2) Die Vergütungen, die eine juristische Person des privaten Rechts nach den für sie maßgebenden Bestimmungen einem Beamten für seine Nebentätigkeit in einem ihrer Organe zu leisten hätte, sind - mit Ausnahme der Sitzungsgelder und des Reisekostenersatzes - dem Bund (Bundesministerium für Finanzen) abzuführen. Für die Bemessung der Vergütung, die dem Beamten für eine solche Nebentätigkeit aus Bundesmitteln gebührt, gelten die Vorschriften des Abs. 1.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12098077","since":"1977-06-01","amended_by":"BGBl. Nr. 318/1977"} -->
@@ -634,12 +696,22 @@ Leiter der Generalprokuratur Leiter der Generalprokuratur
 (4) (Anm.: Zu den §§ 42 bis 44 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Art. V Abs. 6 und 7 ist auf Staatsanwälte sinngemäß anzuwenden.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12161234","since":"1972-12-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12161258","since":"1980-01-01"} -->
 
 Artikel VII
-(1) (Anm.: Inkrafttreten)
-(2) (Anm.: Zu den §§ 15 bis 20a des Gehaltsgesetzes 1956, BGBl. Nr. 54) Verordnungen auf Grund dieses Bundesgesetzes können rückwirkend mit dem Tag in Kraft treten, mit dem die gesetzlichen Bestimmungen, auf Grund derer sie erlassen wurden, in Kraft treten. Abänderungen solcher Verordnungen können mit Rückwirkung um höchstens drei Monate vor ihrer Kundmachung erlassen werden.
-(3) (Anm.: Vollziehungsklausel)
+(1) (Anm.: Zu § 73 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Bei Beamten, die gemäß § 141 des Beamten-Dienstrechtsgesetzes (Anm.: BGBl. Nr. 329/1977) in die Grundstufe der Verwendungsgruppe W 2 überstellt werden, gilt bei der Anwendung des § 73 Abs. 3 des Gehaltsgesetzes 1956 die in der Verwendungsgruppe W 3 tatsächlich zurückgelegte Dienstzeit, soweit sie nach der Erfüllung der Ernennungserfordernisse für die Grundstufe der Verwendungsgruppe W 2 liegt, als in der Grundstufe der Verwendungsgruppe W 2 zurückgelegt. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und Art. II Abs. 4 sind auf diese Zeit sinngemäß anzuwenden.
+(2) (Anm.: Zu § 73 Abs. 1 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Beamten, die gemäß § 141 des Beamten-Dienstrechtsgesetzes (Anm.: BGBl. Nr. 329/1977) in die Grundstufe der Verwendungsgruppe W 2 überstellt werden und die in diesem Zeitpunkt nach § 73 Abs. 1 des Gehaltsgesetzes 1956 in der Verwendungsgruppe W 3 Anspruch auf eine höhere als die für sie in der Grundstufe der Verwendungsgruppe W 2 in Betracht kommende Dienstzulage haben, gebührt an Stelle der in der Grundstufe vorgesehenen Dienstzulage die Dienstzulage nach der Verwendungsgruppe W 3 so lange weiter, bis in der Verwendungsgruppe W 2 eine gleichhohe oder höhere Dienstzulage gebührt.
+(3) (Anm.: Zum BDG, BGBl. Nr. 329/1977; aufgehoben durch
+§ 185 Abs. 2 Z 5 BDG 1979, BGBl. Nr. 333)
+(4) (Anm.: Zum BDG, BGBl. Nr. 329/1977; aufgehoben durch
+§ 185 Abs. 2 Z 5 BDG 1979, BGBl. Nr. 333)
+(5) (Anm.: Zum BDG, BGBl. Nr. 329/1977; aufgehoben durch
+§ 185 Abs. 2 Z 5 BDG 1979, BGBl. Nr. 333)
+(6) (Anm.: Zum BDG, BGBl. Nr. 329/1977; aufgehoben durch
+§ 185 Abs. 2 Z 5 BDG 1979, BGBl. Nr. 333)
+(7) (Anm.: Zum BDG, BGBl. Nr. 329/1977; aufgehoben durch
+§ 185 Abs. 2 Z 5 BDG 1979, BGBl. Nr. 333)
+(8) (Anm.: Zum BDG, BGBl. Nr. 329/1977; aufgehoben durch § 185 Abs. 2 Z 5 BDG 1979, BGBl. Nr. 333)
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12161322","since":"1979-07-01"} -->
