@@ -13,17 +13,17 @@ language_status: "official"
 # Mindesteinkommen der Sprengelhebammen
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12001738","since":"1973-01-01"} -->
+<!-- {"label":"§ 1","id":"LBG40010339","since":"1976-01-01","amended_by":"LGBl. Nr. 34/1975"} -->
 
 **§ 1**
-Sprengelhebammen, deren Reineinkommen aus der Hebammentätigkeit im vergangenen Kalenderjahr den Betrag von 20.000 S nicht erreicht hat, wird auf Antrag ein Zuschuß bis zur Höhe dieses Betrages gewährleistet.
+Sprengelhebammen, deren Reineinkommen aus der Hebammentätigkeit im vergangenen Kalenderjahr den Betrag von 25.000 S nicht erreicht hat, wird auf Antrag ein Zuschuß bis zur Höhe dieses Betrages gewährleistet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12001739","since":"1973-01-01"} -->
+<!-- {"label":"§ 2","id":"LBG40010340","since":"1976-01-01","amended_by":"LGBl. Nr. 34/1975"} -->
 
 **§ 2**
-(1) Die Gewährleistung entfällt bei verheirateten Sprengelhebmannen, wenn das Gesamtfamilieneinkommen im vergangenen Kalenderjahr den Betrag von 50.000 S erreicht hat.
-(2) Die Gewährleistung entfällt bei unverheirateten oder verwitweten Sprengelhebmannen, wenn das Gesamteinkommen im vergangenen Kalenderjahr den Betrag von 30.000 S erreicht hat.
+(1) Die Gewährleistung entfällt bei verheirateten Sprengelhebmannen, wenn das Gesamtfamilieneinkommen im vergangenen Kalenderjahr den Betrag von 62.500 S erreicht hat.
+(2) Die Gewährleistung entfällt bei unverheirateten oder verwitweten Sprengelhebmannen, wenn das Gesamteinkommen im vergangenen Kalenderjahr den Betrag von 37.500 S erreicht hat.
 (3) Die Gewährleistung entfällt ferner, wenn die Sprengelhebmanne aus einem nicht durch Krankheit verursachten Grund länger als einen Monat im Kalenderjahr ihren Beruf nicht ausübt, wobei der jährliche Erholungsurlaub berücksichtigt bleibt.
 
 ## § 3
