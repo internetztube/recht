@@ -167,7 +167,7 @@ Erbringung von Leistungen und Schaffung der dafür erforderlichen Voraussetzunge
 (5) Das erste Geschäftsjahr endet mit 31. Dezember 1996.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40043518","since":"1996-05-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 17","id":"NOR40043519","since":"1999-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Übernahme der Beamten und der Ruhe- und Versorgungsgenußempfänger**
 § 17. (1) Die bisher bei der Post- und Telegraphenverwaltung beschäftigten aktiven Beamten werden auf die Dauer ihres Dienststandes der Post und Telekom Austria Aktiengesellschaft oder ihrer Rechtsnachfolgerin oder einem der Unternehmen, die durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus der Post und Telekom Austria Aktiengesellschaft hervorgegangen sind und an denen sie oder die Post und Telekombeteiligungsverwaltungsgesellschaft direkt oder indirekt einen Anteil von mehr als 25% hält, zur Dienstleistung zugewiesen. Der Anwendungsbereich von Rechtsvorschriften des Bundes in ihrer jeweils geltenden Fassung, die auf Rechtsverhältnisse dieser Beamten abstellen, bleibt mit der Maßgabe unberührt, daß im § 24 Abs. 5 Z 2 sowie im ersten Satz des § 229 Abs. 3 des Beamten-Dienstrechtsgesetzes 1979 und jeweils im letzten Satz des § 105 Abs. 3 und 6 des Gehaltsgesetzes 1956 die Worte „im Einvernehmen mit dem Bundeskanzler”, und die Zustimmung des Bundeskanzlers oder des Bundesministers für Finanzen im § 15 des Gehaltsgesetzes 1956, im § 75 des Beamten-Dienstrechtsgesetzes 1979 und im § 68 der Reisegebührenvorschrift 1955 entfallen, soweit damit nicht Belastungen des Bundeshaushaltes verbunden sind.
@@ -217,10 +217,11 @@ Erbringung von Leistungen und Schaffung der dafür erforderlichen Voraussetzunge
 (2) Weiters tritt mit Inkrafttreten dieses Bundesgesetzes das Bundesgesetz über die Einrichtung und Aufgaben der Post- und Telekom Austria Beteiligungsgesellschaft, BGBl. Nr. 638/1994, außer Kraft.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12156881","since":"1996-05-01"} -->
+<!-- {"label":"§ 21","id":"NOR12159481","since":"1999-01-01","amended_by":"BGBl. I Nr. 6/1999"} -->
 
 **Übergangsbestimmungen**
-§ 21. Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Verwaltungsverfahren sind nach der bis zum Inkrafttreten dieses Bundesgesetzes geltenden Rechtslage mit der Maßgabe zu Ende zu führen, daß dem gemäß § 17 Abs. 2 eingerichteten Personalamt die Funktion einer Oberbehörde und den nach § 17 Abs. 3 eingerichteten Personalämtern die Funktion der erstinstanzlichen Behörde zukommt.
+§ 21. (1) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängige Verwaltungsverfahren sind nach der bis zum Inkrafttreten dieses Bundesgesetzes geltenden Rechtslage mit der Maßgabe zu Ende zu führen, daß dem gemäß § 17 Abs. 2 eingerichteten Personalamt die Funktion einer Oberbehörde und den nach § 17 Abs. 3 eingerichteten Personalämtern die Funktion der erstinstanzlichen Behörde zukommt.
+(2) Am 1. Jänner 1999 anhängige Dienstrechtsverfahren sind von den am 31. Dezember 1998 zuständigen Dienstbehörden weiter zu führen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12156882","since":"1996-05-01"} -->
@@ -234,6 +235,12 @@ Erbringung von Leistungen und Schaffung der dafür erforderlichen Voraussetzunge
 
 Vollziehung
 § 23. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 2, 3 und 4 der Bundesminister für Wissenschaft, Verkehr und Kunst, hinsichtlich § 3 Abs. 1 der Bundesminister für Wissenschaft, Verkehr und Kunst im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 14 Abs. 3 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
+
+## § 23a
+<!-- {"label":"§ 23a","id":"NOR12159482","since":"1999-01-01","amended_by":"BGBl. I Nr. 6/1999"} -->
+
+**Verweisungen auf andere Bundesgesetze**
+§ 23a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12157293","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
