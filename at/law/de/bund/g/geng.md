@@ -12,6 +12,25 @@ language_status: "official"
 
 # Genossenschaftsgesetz
 
+## § 5
+<!-- {"label":"§ 5","id":"NOR12019864","since":"1920-07-29","amended_by":"StGBl. Nr. 328/1920"} -->
+
+**§. 5.**
+Der Genossenschaftsvertrag muß enthalten:
+- 1. die Firma und den Sitz der Genossenschaft;
+- 2. den Gegenstand des Unternehmens;
+- 3. die Zeitdauer der Genossenschaft, im Falle dieselbe auf eine bestimmte Zeit beschränkt sein soll;
+- 4. die Bedingungen des Eintrittes der Genossenschafter, sowie die allfälligen besonderen Bestimmungen über das Ausscheiden (Austritt, Tod oder Ausschließung) derselben;
+- 5. den Betrag der Geschäftsantheile der einzelnen Genossenschafter und die Art der Bildung dieser Antheile;
+- 6. die Grundsätze, nach welchen die Bilanz aufzunehmen und der Gewinn zu berechnen ist, die Art und Weise, wie die Prüfung der Bilanz erfolgt, sowie die Bestimmung über die Vertheilung des Gewinnes und Verlustes unter die einzelnen Genossenschafter;
+- 7. die Art der Wahl und Zusammensetzung des Vorstandes und die Formen für die Legitimation der Mitglieder des Vorstandes, sowie der Stellvertreter derselben und der Beamten der Genossenschaft;
+- 8. die Form, in welcher die Zusammenberufung der Genossenschafter geschieht;
+- 9. die Bedingungen des Stimmrechtes der Genossenschafter und die Form, in welcher dasselbe ausgeübt wird;
+- 10. die Gegenstände, über welche nicht schon durch einfache Stimmenmehrheit der auf Zusammenberufung erschienenen Genossenschafter, sondern nur durch eine größere Stimmenmehrheit oder nach anderen Erfordernissen Beschluß gefaßt werden kann;
+- 11. die Art und Weise, in welcher die von der Genossenschaft ausgehenden Bekanntmachungen erfolgen;
+- 12. Die Angabe, ob die Haftung der Genossenschafter für die Verbindlichkeiten der Genossenschaft unbeschränkt, beschränkt oder auf den Geschäftsanteil eingeschränkt (§ 2, Absatz 3) ist, und im Falle der beschränkten Haftung, wenn die Haftung über das im § 76 bestimmte Maß ausgedehnt wird, die Angabe des Umfangs dieser Haftung.
+- 13. die Benennung der Mitglieder des ersten Vorstandes oder derjenigen Personen, welche die Registrirung der Genossenschaft zu erwirken haben.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12019871","since":"1873-07-01"} -->
 
@@ -138,6 +157,12 @@ Die Bestimmungen der §§. 78 und 79 haben auch in Beziehung auf die Fortdauer d
 
 **§. 82.**
 Mitglieder des Vorstandes und Liquidatoren, welche den Vorschriften der §§. 79 81 entgegenhandeln, sind persönlich und solidarisch zur Erstattung der geleisteten Zahlungen verpflichtet.
+
+## § 86a
+<!-- {"label":"§ 86a","id":"NOR12019949","since":"1920-07-29"} -->
+
+**Besondere Bestimmungen für Genossenschaften mit Geschäftsanteilshaftung**
+§ 86a. Auf die Genossenschaften mit Geschäftsanteilshaftung finden die Bestimmungen über Genossenschaften mit beschränkter Haftung mit den Änderungen sinngemäß Anwendung, die sich aus der Beschränkung der Haftung auf den Geschäftsanteil ergeben.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12019953","since":"1873-07-01"} -->
