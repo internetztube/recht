@@ -12,6 +12,11 @@ language_status: "official"
 
 # Ausfuhrförderungsgesetz
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12073204","since":"1993-12-31","amended_by":"BGBl. Nr. 961/1993"} -->
+
+§ 2. (Verfassungsbestimmung) Der Bundesminister für Finanzen ist ferner ermächtigt, die Finanzierung von Rechtsgeschäften gemäß § 1 Abs. 1 dadurch zu erleichtern, daß er für den Aussteller oder für den Akzeptanten namens des Bundes die Bürgschaft auf Wechseln übernimmt.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12073206","since":"1981-06-01"} -->
 
