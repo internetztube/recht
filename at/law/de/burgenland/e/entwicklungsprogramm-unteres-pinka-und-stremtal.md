@@ -132,17 +132,17 @@ Zur Verwirklichung der im Abschnitt II genannten Zielsetzungen werden die in den
 Im Flächenwidmungsplan sind bereits vor Festlegung der Trassen von Bundes- und Landesstraßen die für den Ausbau von Ortsdurchfahrten bzw. Ortsumfahrungen erforderlichen Flächen von der Bebauung freizuhalten. Desgleichen sind für Weinberggebiete die erforderlichen Erschließungsstraßen und Sammelparkplätze vorzusehen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40014477","since":"1989-06-01","amended_by":"LGBl. Nr. 29/1989"} -->
+<!-- {"label":"§ 13","id":"LBG40010310","since":"1991-12-04","amended_by":"LGBl. Nr. 92/1991"} -->
 
 **§ 13**
 **Grünflächen**
 (1) Die Grünflächen in Weinberggebieten sind im Flächenwidmungsplan nach Erfordernis und Zweckmäßigkeit als Kellerzone (Abs. 2), Sonderzonen (Abs. 3), Weinproduktionszonen (Abs. 4) und Bauverbotszonen (Abs. 5) gesondert auszuweisen.
-(2) Als Kellerzone sind solche Flächen auszuweisen, auf denen zwischen bereits bestehenden Weinkellern nur neue Kellergebäuden, als landwirtschaftliche Betriebsgebäude errichtet werden dürfen.
-(3) Als Sonderzone sind solche Flächen auszuweisen, auf denen Gruppen alter Keller von besonderer historischer, künstlerischer oder kultureller Qualität bestehen und Neubauten landwirtschaftlicher Betriebsgebäude dieser Art das Erscheinungsbild derartiger Gruppen nicht beeinträchtigen dürfen.
-(4) Als Weinproduktionszone sind solche Flächen auszuweisen, die im besonderen Maße für den Weinbau geeignet sind und auf denen keine oder nur wenige landwirtschaftliche Betriebsgebäude bestehen. Neubauten derartiger Gebäude dürfen nur bei unbedingtem Bedarf und betriebswirtschaftlicher Notwendigkeit errichtet werden.
-(5) Als Bauverbotszone sind solche Flächen auszuweisen, die empfindliche Landschaftsteile wie Kuppen, Hänge, weit sichtbare Stellen usw. umfassen und deren Bebauung aus Gründen des Landschaftsschutzes unzulässig ist.
-(6) Im Sinne des § 5 Abs. 2 lit. d dürfen Zu- und Umbauten der in den Zonen gemäß Absatz 2 bis 4 bestehenden keller zum Zwecke des Buschenschankes oder für Sanitäranlagen nur in der jeweiligen Art und im unbedingt notwendigen Ausmaß unter Wahrung des Charakters der Zone vorgenommen werden.
-(7) Die Zonen nach Abs. 2 bis 5 sind im Flächenwidmungsplan mit einer 0,5 mm starken Randlinie mit innerseitig in Abständen angefügten Buchstaben “Ke” (Kellerzone), “So” (Sonderzone), “Wp” (Weinproduktionszone) oder “Fr” (Bauverbotszone) zu kennzeichnen.
+(2) Als Kellerzone sind solche Flächen auszuweisen, auf denen zwischen bereits bestehenden Weinkellern nur Neu-, Um- und Zubauten von Kellergebäuden, die dem in ortsüblichem Ausmaß und in der ortsüblichen Bewirtschaftungsweise ausgeübten landwirtschaftlichen Betrieb dienen, errichtet werden dürfen.
+(3) Als Sonderzone sind solche Flächen auszuweisen, auf denen Gruppen alter Keller von besonderer historischer, künstlerischer oder kultureller Qualität bestehen und nur Neu-, Um- und Zubauten von Kellergebäuden dieser Art, die dem in ortsüblichem Ausmaß und in der ortsüblichen Bewirtschaftungsweise ausgeübten landwirtschaftlichen Betrieb dienen, errichtet werden dürfen.
+(4) Für die Beurteilung, ob im Sinne der Abs. 2 und 3 ein landwirtschaftlicher Betrieb ausgeübt wird, ist es nicht maßgeblich, ob der Betrieb auf die Erzielung eines Gewinnes oder eine kostendeckende Wirtschaftsführung ausgerichtet ist.
+(5) Als Weinproduktionszone sind solche Flächen auszuweisen, die im besonderen Maße für den Weinbau geeignet sind und auf denen keine oder nur wenige landwirtschaftliche Betriebsgebäude bestehen. Neu-, Zu- und Umbauten derartiger Gebäude dürfen nur bei unbedingtem Bedarf und betriebswirtschaftlicher Notwendigkeit errichtet werden.
+(6) Als Bauverbotszone sind solche Flächen auszuweisen, die empfindliche Landschaftsteile wie Kuppen, Hänge, weit sichtbare Stellen usw. umfassen und deren Bebauung aus Gründen des Landschaftsschutzes unzulässig ist.
+(7) Die Zonen nach Abs. 2, 3 und 5 sind im Flächenwidmungsplan mit einer 0,5 mm starken Randlinie mit innerseitig in Abständen angefügten Buchstaben “Ke” (Kellerzone). “So” (Sonderzone), “Wp” (Weinproduktionszone) oder “Fr” (Bauverbotszone) zu kennzeichnen.
 (8) Für Erholungs-, Spiel- und Sportzwecke sind ca. 5 m² Fläche pro Einwohner vorzusehen und im Flächenwidmungsplan entsprechend auszuweisen.
 
 ## § 14
