@@ -13,18 +13,20 @@ language_status: "official"
 # Produkthaftungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12034518","since":"1988-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR12036589","since":"1994-01-01","amended_by":"BGBl. Nr. 95/1993"} -->
 
 **Haftung**
 § 1. (1) Wird durch den Fehler eines Produkts ein Mensch getötet, am Körper verletzt oder an der Gesundheit geschädigt oder eine von dem Produkt verschiedene körperliche Sache beschädigt, so haftet für den Ersatz des Schadens
 - 1. der Unternehmer, der es hergestellt und in den Verkehr gebracht hat,
-- 2. der inländische Unternehmer, der es zum Vertrieb in das Inland eingeführt und hier in den Verkehr gebracht hat.
+- 2. der Unternehmer, der es zum Vertrieb in den Europäischen Wirtschaftsraum eingeführt und hier in den Verkehr gebracht hat (Importeur).
 (2) Kann der Hersteller oder – bei eingeführten Produkten – der Importeur (Abs. 1 Z 2) nicht festgestellt werden, so haftet jeder Unternehmer, der das Produkt in den Verkehr gebracht hat, nach Abs. 1, wenn er nicht dem Geschädigten in angemessener Frist den Hersteller beziehungsweise – bei eingeführten Produkten – den Importeur oder denjenigen nennt, der ihm das Produkt geliefert hat.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12034519","since":"1988-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR12036590","since":"1994-01-01","amended_by":"BGBl. Nr. 95/1993"} -->
 
-§ 2. Der Schaden durch die Beschädigung einer Sache ist nur mit dem 5 000 S übersteigenden Teil zu ersetzen.
+§ 2. Der Schaden durch die Beschädigung einer Sache ist nur zu ersetzen,
+- 1. wenn ihn nicht ein Unternehmer erlitten hat, der die Sache überwiegend in seinem Unternehmen verwendet hat, und
+- 2. überdies nur mit dem 7 900 S übersteigenden Teil.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12034520","since":"1988-07-01"} -->
@@ -71,9 +73,9 @@ language_status: "official"
 - 3. – wenn der in Anspruch Genommene nur einen Grundstoff oder ein Teilprodukt hergestellt hat – der Fehler durch die Konstruktion des Produkts, in welches der Grundstoff oder das Teilprodukt eingearbeitet worden ist, oder durch die Anleitungen des Herstellers dieses Produkts verursacht worden ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12034526","since":"1988-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR12036591","since":"1994-01-01","amended_by":"BGBl. Nr. 95/1993"} -->
 
-§ 9. Die Ersatzpflicht kann im voraus weder für Personenschäden noch für solche Sachschäden ausgeschlossen oder beschränkt werden, die ein Verbraucher erleidet.
+§ 9. Die Ersatzpflicht nach diesem Bundesgesetz kann im voraus weder ausgeschlossen noch beschränkt werden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12034527","since":"1988-07-01"} -->
@@ -96,10 +98,10 @@ language_status: "official"
 (3) Kann ein nach Abs. 1 oder 2 Rückersatzpflichtiger nicht festgestellt werden, so ist jeder Unternehmer rückersatzpflichtig, der das Produkt vor dem Rückersatzberechtigten in den Verkehr gebracht hat, wenn er nicht diesem in angemessener Frist den Hersteller oder denjenigen nennt, der ihm das Produkt geliefert hat.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12034530","since":"1988-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR12036592","since":"1994-01-01","amended_by":"BGBl. Nr. 95/1993"} -->
 
-**Verjährung**
-§ 13. Sofern nach diesem Bundesgesetz bestehende Ersatzansprüche nicht früher verjähren, verjähren sie 10 Jahre nach dem Zeitpunkt, zu dem der Ersatzpflichtige das Produkt in den Verkehr gebracht hat.
+**Erlöschung**
+§ 13. Sofern nach diesem Bundesgesetz bestehende Ersatzansprüche nicht früher verjähren, erlöschen sie zehn Jahre nach dem Zeitpunkt, zu dem der Ersatzpflichtige das Produkt in den Verkehr gebracht hat, es sei denn, der Geschädigte hat seinen Anspruch inzwischen gerichtlich geltend gemacht.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12034531","since":"1988-07-01"} -->
@@ -108,11 +110,11 @@ language_status: "official"
 § 14. Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, ist auf die darin vorgesehenen Ersatzansprüche das Allgemeine bürgerliche Gesetzbuch anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12034532","since":"1988-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR12036593","since":"1994-01-01","amended_by":"BGBl. Nr. 95/1993"} -->
 
 **Sonstige Ersatzansprüche**
 § 15. (1) Bestimmungen des Allgemeinen bürgerlichen Gesetzesbuchs und anderer Vorschriften, nach denen Schäden in weiterem Umfang oder von anderen Personen als nach diesem Bundesgesetz zu ersetzen sind, bleiben unberührt.
-(2) Dieses Bundesgesetz gilt nicht für Schäden durch ein nukleares Ereignis.
+(2) Dieses Bundesgesetz gilt nicht für Schäden durch ein nukleares Ereignis, die in einem von EFTA-Staaten und EG-Mitgliedstaaten ratifizierten internationalen Übereinkommen erfaßt sind.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12034533","since":"1988-07-01"} -->
@@ -121,10 +123,10 @@ language_status: "official"
 § 16. Hersteller und Importeure von Produkten sind verpflichtet, in einer Art und in einem Ausmaß, wie sie im redlichen Geschäftsverkehr üblich sind, durch das Eingehen einer Versicherung oder in anderer geeigneter Weise dafür Vorsorge zu treffen, daß Schadenersatzpflichten nach diesem Bundesgesetz befriedigt werden können.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12034534","since":"1988-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR12036594","since":"1994-01-01","amended_by":"BGBl. Nr. 95/1993"} -->
 
 **Zuschläge**
-§ 17. Der Bundesminister für Justiz wird ermächtigt, durch Verordnung zu dem im § 2 festgesetzten Betrag einen Zuschlag festzusetzen, wenn und soweit dies notwendig ist, um diese Haftungsbegrenzung den geänderten wirtschaftlichen Verhältnissen anzupassen. Der sich daraus ergebende Betrag, bis zu dem ein Schadenersatzanspruch ausgeschlossen ist, ist in der Verordnung festzustellen. Der Betrag ist auf einen durch 100 teilbaren Schillingbetrag aufzurunden.
+§ 17. Als Importeur im Sinn des § 1 Abs. 1 Z 2 gilt überdies derjenige Unternehmer, der das Produkt zum Vertrieb von einem EFTA-Staat in die Europäische Wirtschaftsgemeinschaft oder von der Europäischen Wirtschaftsgemeinschaft in einen EFTA-Staat oder von einem EFTA-Staat in einen anderen EFTA-Staat eingeführt und hier in den Verkehr gebracht hat. Dies gilt ab dem Tag, an dem das Luganer Übereinkommen vom 16. September 1988 über die gerichtliche Zuständigkeit und die Vollstreckung gerichtlicher Entscheidungen in Zivil- und Handelssachen für einen EG-Mitgliedstaat oder einen EFTA-Staat in Kraft tritt, nicht mehr für diejenigen Staaten, die das Übereinkommen ratifiziert haben, insoweit auf Grund dieser Ratifikationen ein zugunsten des Geschädigten erwirktes nationales Urteil gegen den Hersteller oder den Importeur im Sinn des § 1 Abs. 1 Z 2 vollstreckbar ist.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12034535","since":"1988-07-01"} -->
