@@ -18,6 +18,13 @@ language_status: "official"
 § 1. (1) Das Bundesministerium für Finanzen wird ermächtigt, zur Hilfeleistung an politische Verfolgte einen Betrag von insgesamt 550 Millionen Schilling zu widmen; dieser Betrag ist in einen zu diesem Zweck zu errichtenden Fonds einzubringen, dessen Aufgabe es ist, nach Maßgabe seiner Statuten Personen, die in der Zeit zwischen dem 5. März 1933 und dem 8. Mai 1945 aus politischen Gründen – mit Ausnahme wegen nationalsozialistischer Betätigung – verfolgt worden sind, ihren Wohnsitz und ständigen Aufenthalt im Auslande haben und keine im Opferfürsorgegesetz vorgesehenen Leistungen – ausgenommen Haftentschädigung – erhalten haben, Hilfe zu leisten.
 (2) Dieser Betrag ist innerhalb von elf Jahren, beginnend im Jahre 1955, in jährlichen Teilbeträgen, flüssigzumachen.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40026608","since":"1962-10-11","amended_by":"BGBl. Nr. 178/1962"} -->
+
+§ 1a. (1) Das Bundesministerium für Finanzen wird ermächtigt, dem auf Grund des § 1 Abs. 1 dieses Bundesgesetzes errichteten Fonds einen weiteren Betrag von 600 Millionen Schilling zuzuwenden. Dieser Betrag ist in fünfzehn gleichen aufeinanderfolgenden Vierteljahresraten zu je 40 Millionen Schilling zur Zahlung fällig. Die Fälligkeit der ersten Rate tritt zwei Monate nach Inkrafttreten des Finanz- und Ausgleichsvertrages zwischen der Republik Österreich und der Bundesrepublik Deutschland vom 27. November 1961 ein.
+(2) Der im Abs. 1 genannte Betrag ist nach Maßgabe der Fondsstatuten ausschließlich für Zuwendungen wegen Berufsschäden und wegen Schäden infolge des Abbruches oder einer mehr als 3 ½jährigen Unterbrechung einer Berufsausbildung oder einer vorberuflichen Ausbildung zu verwenden.
+(3) In den Statuten des Fonds ist sicherzustellen, daß Personen, die am 13. März 1938 die deutsche Staatsangehörigkeit besessen haben und infolge politischer Verfolgung aus Österreich ausgewandert sind, den im § 1 Abs. 1 genannten Begünstigten gleichgestellt werden. Der Ablauf der in den Fondsstatuten zur Stellung von Anträgen bestimmten Frist steht der Antragstellung der vorgenannten gleichgestellten Personen nicht entgegen; für derartige Anträge ist in den Fondsstatuten eine neue Frist zu setzen.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40026610","since":"1956-02-17"} -->
 
