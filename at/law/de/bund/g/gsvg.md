@@ -479,12 +479,6 @@ der Beitragsgrundlage zu leisten. Besteht für einen Beitragsmonat eine Pflichtv
 § 27a. (1) Die in der Krankenversicherung Pflichtversicherten haben für die Dauer der Pflichtversicherung einen Zusatzbeitrag in der Krankenversicherung im Ausmaß von 0,5 vH der Beitragsgrundlage (§ 25) zu leisten.
 (2) Alle für die Beiträge zur Pflichtversicherung in der Krankenversicherung geltenden Rechtsvorschriften sind auf den Zusatzbeitrag nach Abs. 1 anzuwenden.
 
-## § 27b
-<!-- {"label":"§ 27b","id":"NOR12098498","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
-
-**Abfuhr der Zusatzbeiträge an den Ausgleichsfonds für die Krankenanstaltenfinanzierung**
-§ 27b. Der Versicherungsträger hat die in einem Kalendervierteljahr bei ihm eingezahlten Zusatzbeiträge in der Krankenversicherung bis zum 20. des dem jeweiligen Kalendervierteljahr folgenden Kalendermonates an den Ausgleichsfonds für die Krankenanstaltenfinanzierung (§ 447f des Allgemeinen Sozialversicherungsgesetzes) abzuführen. Auf die Abfuhr dieser Zusatzbeiträge ist im übrigen § 63 des Allgemeinen Sozialversicherungsgesetzes anzuwenden.
-
 ## § 27c
 <!-- {"label":"§ 27c","id":"NOR40015869","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
