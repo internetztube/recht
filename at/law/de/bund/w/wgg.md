@@ -75,15 +75,15 @@ so gelten – frühestens mit Wirkung ab 1. Jänner 1994 – die Bestimmungen di
 (2) Der Bundesminister für wirtschaftliche Angelegenheiten kann durch Verordnung Prüfungsrichtlinien erlassen, die Regelungen über den Gegenstand, die Durchführung und die Auswertung der Prüfung, insbesondere Vorschriften über die Feststellung der wirtschaftlichen Verhältnisse und der Ordnungsmäßigkeit der Geschäftsgebarung, die Vorbereitung und den Verlauf der Prüfung sowie die Art und den Umfang der Berichterstattung zu enthalten haben. In der Verordnung ist insbesondere die Prüfung der Einhaltung des gesetzlichen Wirkungsbereiches der Bauvereinigung vorzusehen. Vor Erlassung der Verordnung ist auch jeder Revisionsverband im Sinne des Abs. 1 anzuhören.
 
 ## Art. 1 § 6
-<!-- {"label":"Art. 1 § 6","id":"NOR12154521","since":"1994-01-01","amended_by":"BGBl. Nr. 800/1993"} -->
+<!-- {"label":"Art. 1 § 6","id":"NOR40023653","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 **Mindestanzahl der Genossenschafter und Mindestkapital**
-§ 6. (1) Der Geschäftsanteil an einer Bauvereinigung in der Rechtsform einer Genossenschaft muß mindestens 3 000 S betragen und muß voll eingezahlt sein. Die Zahl der Genossenschafter hat mindestens 60 zu betragen. Kein Genossenschafter darf über mehr als eine Stimme in der Generalversammlung verfügen, sofern die Geschäftsanteile nicht mehrheitlich im Eigentum einer oder mehrerer Gebietskörperschaften stehen.
-(2) Das Mindeststammkapital einer Bauvereinigung in der Rechtsform einer Gesellschaft mit beschränkter Haftung sowie das Mindestgrundkapital einer Bauvereinigung in der Rechtsform einer Aktiengesellschaft hat jeweils zehn Millionen Schilling zu betragen und muß voll eingezahlt sein. Die Aktien müssen auf Namen lauten. Die Umwandlung dieser Aktien in Inhaberaktien muß im Gesellschaftsvertrag ausgeschlossen sein.
+§ 6. (1) Der Geschäftsanteil an einer Bauvereinigung in der Rechtsform einer Genossenschaft muß mindestens 218 € betragen und muß voll eingezahlt sein. Die Zahl der Genossenschafter hat mindestens 60 zu betragen. Kein Genossenschafter darf über mehr als eine Stimme in der Generalversammlung verfügen, sofern die Geschäftsanteile nicht mehrheitlich im Eigentum einer oder mehrerer Gebietskörperschaften stehen.
+(2) Das Mindeststammkapital einer Bauvereinigung in der Rechtsform einer Gesellschaft mit beschränkter Haftung sowie das Mindestgrundkapital einer Bauvereinigung in der Rechtsform einer Aktiengesellschaft hat jeweils 726 700 € zu betragen und muß voll eingezahlt sein. Die Aktien müssen auf Namen lauten. Die Umwandlung dieser Aktien in Inhaberaktien muß im Gesellschaftsvertrag ausgeschlossen sein.
 (3) Die Übertragung von Geschäftsanteilen an einer Gesellschaft mit beschränkter Haftung oder die Übertragung von Aktien muß an die Zustimmung des Aufsichtsrates gebunden sein.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR40026529","since":"2001-12-29","amended_by":"BGBl. I Nr. 162/2001"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40026139","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
 
 **Geschäftskreis**
 § 7. (1) Die Bauvereinigung hat sich nach ihrem Genossenschaftsvertrag (Gesellschaftsvertrag, Satzung) und tatsächlich mit der Errichtung und Verwaltung von Wohnungen mit einer Nutzfläche von höchstens 150 m2 mit normaler Ausstattung, von Eigenheimen mit höchstens zwei Wohnungen dieser Art und von Heimen sowie mit Sanierungen größeren Umfanges im Inland zu befassen und ihr Eigenkapital vornehmlich für diese Zwecke einzusetzen. Diesfalls wird die Bauvereinigung im eigenen Namen und auf eigene Rechnung tätig. Mit der Errichtung und Verwaltung zusammenhängende Geschäfte und Tätigkeiten können auch für andere gemeinnützige Bauvereinigungen vorgenommen werden. Die Verwaltung schließt alle Maßnahmen der Gebäudebewirtschaftung, insbesondere die Instandhaltung und Instandsetzung samt der Errichtung von Hauswerkstätten zur Durchführung kleinerer Instandhaltungs- und Instandsetzungsarbeiten im Umfang des nötigen Bedarfs sowie die Verbesserung mit ein.
@@ -202,7 +202,7 @@ dürfen, bei sonstiger Rechtsunwirksamkeit, nur abgeschlossen werden, wenn der A
 § 12. Gemeinnützige Bauvereinigungen müssen, sofern nicht schon in anderen Rechtsvorschriften die Einrichtung eines Aufsichtsrates vorgesehen ist, einen aus mindestens drei Mitgliedern bestehenden Aufsichtsrat haben.
 
 ## Art. 1 § 13
-<!-- {"label":"Art. 1 § 13","id":"NOR40008342","since":"2000-07-01","amended_by":"BGBl. I Nr. 36/2000"} -->
+<!-- {"label":"Art. 1 § 13","id":"NOR40026140","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
 
 **Überlassung von Räumlichkeiten und Liegenschaften**
 § 13. (1) Gemeinnützige Bauvereinigungen haben für die Überlassung des Gebrauchs einer Wohnung oder eines Geschäftsraumes aus dem Titel eines Miet- oder sonstigen Nutzungsvertrages, für die Übertragung des Eigentums (Miteigentum) an einer Baulichkeit oder für die Einräumung des Wohnungseigentums an einer Wohnung, einem Geschäftsraum oder an Einstellplätzen (Garagen) und Abstellplätzen ein angemessenes Entgelt (Preis) zu vereinbaren, das nicht höher, aber auch nicht niedriger angesetzt werden darf, als es zur Deckung der Aufwendungen für die Bewirtschaftung der Baulichkeit und unter Berücksichtigung eines im Sinne der Grundsätze des § 23 gerechtfertigten Betrages zur Deckung der Kosten der Wirtschaftsführung der Bauvereinigung sowie nach den Grundsätzen einer ordnungsmäßigen Wirtschaftsführung zur Bildung von Rücklagen erforderlich ist.
@@ -319,7 +319,7 @@ Erhaltung
 (4) Ist zur Finanzierung der Kosten einer nach Abs. 1 beantragten Erhaltungsarbeit, die nicht vorweg aufzutragen ist, die Einhebung eines erhöhten Entgelts erforderlich, so ist der Antrag abzuweisen, wenn die Mehrheit der Mieter oder sonstigen Nutzungsberechtigten – berechnet nach der Anzahl der im Zeitpunkt des Widerspruchs vermieteten Wohnungen und Geschäftsräume – der Baulichkeit und die Bauvereinigung der Vornahme der beantragten Arbeit widersprechen. Wird ein solcher Widerspruch nicht erhoben, so hat in diesem Fall so wie auch dann, wenn die Bauvereinigung neben der beantragten Erhaltungsarbeit, die nicht vorweg aufzutragen ist, noch andere unmittelbar heranstehende Erhaltungsarbeiten durchführen will, zu deren Finanzierung die Einhebung eines erhöhten Entgelts (§ 14 Abs. 2 bis 5) erforderlich ist, das Gericht (die Gemeinde) auf Antrag der Bauvereinigung, des von ihr oder des nach Abs. 2 bestellten Verwalters mit der Entscheidung nach Abs. 1 auch die Entscheidung über die Bewilligung zur Einhebung eines erhöhten Entgelts zu verbinden.
 
 ## Art. 1 § 14d
-<!-- {"label":"Art. 1 § 14d","id":"NOR12159397","since":"1999-09-01","amended_by":"BGBl. I Nr. 147/1999"} -->
+<!-- {"label":"Art. 1 § 14d","id":"NOR40030011","since":"2002-01-01","amended_by":"BGBl. I Nr. 71/2002"} -->
 
 **Erhaltungs- und Verbesserungsbeitrag**
 § 14d. (1) Die Bauvereinigung hat im Interesse einer rechtzeitigen und vorausschauenden Sicherstellung der Finanzierung der Kosten der jeweils erkennbaren und in absehbarer Zeit notwendig werdenden Erhaltungsarbeiten sowie von nützlichen Verbesserungsarbeiten die Entrichtung eines Erhaltungs- und Verbesserungsbeitrages zu verlangen, sofern der Miet- oder sonstige Nutzungsgegenstand in einem Gebäude gelegen ist, für das die Baubehörde den Abbruch weder bewilligt noch aufgetragen hat. Bei Verwendung eigenen oder fremden Kapitals gelten Verzinsung und Geldbeschaffungskosten als Kosten der Erhaltungs- und Verbesserungsarbeiten.
@@ -339,20 +339,20 @@ Diese Beträge sind entsprechend der Regelung des § 16 Abs. 6 des Mietrechtsges
 (9) Erhaltungs- und Verbesserungsbeiträge gemäß Abs. 2 Z 1 und 2 sind vom Zeitpunkt ihrer Einhebung bis zum Zeitpunkt ihrer Verwendung mit dem um zwei Prozentpunkte verminderten Periodenschnitt der Sekundärmarktrendite aller Bundesanleihen des jeweiligen vorangegangenen Kalenderjahres zu verzinsen. Die Zinsen sind den Erhaltungs- und Verbesserungsbeiträgen zuzuzählen und in der Jahresabrechnung gesondert auszuweisen.
 
 ## Art. 1 § 15
-<!-- {"label":"Art. 1 § 15","id":"NOR12148585","since":"1987-07-25","amended_by":"BGBl. Nr. 340/1987"} -->
+<!-- {"label":"Art. 1 § 15","id":"NOR40026141","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
 
 **Berechnung des Preises**
 § 15. (1) Der Preis für die Übertragung des Eigentums (Miteigentums) an Wohnhäusern, Heimen, Geschäftsräumen, Gemeinschaftseinrichtungen, Einstellplätzen (Garagen), Abstellplätzen oder für die Einräumung des Wohnungseigentums ist angemessen, wenn er unter Bedachtnahme auf § 13 gebildet wird. Wird ein Miteigentumsanteil übertragen, so gilt der dem Anteil entsprechende Betrag als angemessener Preis. Wurden öffentliche Wohnbauförderungsmittel verwendet, so ist nach dem bei der Endabrechnung angewendeten Berechnungsschlüssel aufzuteilen, sofern nicht anderes vereinbart wurde oder eine andere Aufteilung durch gerichtliche Entscheidung vorliegt.
 (2) In der Verordnung gemäß § 13 Abs. 3 ist bei der Erstellung der Richtlinien für die Ermittlung des Preises auf die Bildung einer Rücklage nach den Grundsätzen einer ordnungsmäßigen Wirtschaftsführung Bedacht zu nehmen.
 
 ## Art. 1 § 15a
-<!-- {"label":"Art. 1 § 15a","id":"NOR12154536","since":"1994-01-01","amended_by":"BGBl. Nr. 800/1993"} -->
+<!-- {"label":"Art. 1 § 15a","id":"NOR40026142","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
 
 **Fixpreis**
 § 15a. Abweichend von § 13 ist unter Bedachtnahme auf § 23 die Vereinbarung eines Fixpreises zulässig, wenn der Preis innerhalb einer Bandbreite gebildet wird. Die Untergrenze dieser Bandbreite bemißt sich nach den Kosten des Grunderwerbs, zuzüglich einer Abgeltung für notwendige und nützliche Aufwendungen und der Finanzierungskosten, und den Baukosten gemäß § 13 Abs. 2, ihre Obergrenze nach den Grund- und Baukosten sowie den Rücklagen gemäß § 13 Abs. 1 zuzüglich eines Pauschalsatzes zur Risikoabgeltung.
 
 ## Art. 1 § 15b
-<!-- {"label":"Art. 1 § 15b","id":"NOR40008345","since":"2000-07-01","amended_by":"BGBl. I Nr. 36/2000"} -->
+<!-- {"label":"Art. 1 § 15b","id":"NOR40026143","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
 
 **Antrag auf nachträgliche Übertragung in das Wohnungseigentum**
 § 15b. (1) Der Mieter oder sonstige Nutzungsberechtigte einer nach dem 30. Juni 2000 aus öffentlichen Mitteln geförderten Wohnung (Geschäftsraum) kann nach insgesamt zehnjähriger Miet- oder Nutzungsdauer einen Antrag auf nachträgliche Übertragung in das Wohnungseigentum an die Bauvereinigung stellen, wenn die Bauvereinigung die auf seine Wohnung (Geschäftsraum) entfallenden gesamten Herstellungskosten auch durch neben dem Entgelt eingehobene Grund- und Baukostenbeiträge im Ausmaß von mehr als 688,02 S (50 Euro) je Quadratmeter Nutzfläche des Miet- oder sonstigen Nutzungsgegenstandes finanziert hat. Dieser Satz vermindert oder erhöht sich jeweils zum 1. April entsprechend den durchschnittlichen Änderungen des von der Statistik Österreich für das vorangegangene Jahr verlautbarten Verbraucherpreisindex 1996 oder eines an seine Stelle getretenen Index.
@@ -368,7 +368,7 @@ Erfolgt keine Antragstellung gemäß Z 1 oder Bekanntgabe des Preises gemäß Z 
 (7) Als Weiterveräußerung gemäß Abs. 6 gilt nur ein Rechtsgeschäft unter Lebenden, ausgenommen die Übertragung des Anteiles am Mindestanteil (§ 9 Abs. 1 zweiter Satz Wohnungseigentumsgesetz 1975) an den Ehegatten sowie die Übertragung von Miteigentumsanteilen bei der Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse bei der Scheidung, Aufhebung oder Nichtigerklärung der Ehe an den früheren Ehegatten.
 
 ## Art. 1 § 15c
-<!-- {"label":"Art. 1 § 15c","id":"NOR40026530","since":"2000-07-01","amended_by":"BGBl. I Nr. 162/2001"} -->
+<!-- {"label":"Art. 1 § 15c","id":"NOR40026144","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
 
 Anspruch auf nachträgliche Übertragung in das Wohnungseigentum
 § 15c. Der Mieter oder sonstige Nutzungsberechtigte hat bei Vorliegen der Voraussetzungen des § 15b einen Anspruch auf Übertragung der Wohnung (des Geschäftsraumes) in das Wohnungseigentum:
@@ -379,7 +379,7 @@ Anspruch auf nachträgliche Übertragung in das Wohnungseigentum
 Der Satz in der Höhe von 50 € gemäß lit. a vermindert oder erhöht sich jeweils zum 1. April entsprechend den durchschnittlichen Änderungen des von der Statistik Österreich für das vorangegangene Jahr verlautbarten Verbraucherpreisindex 1996 oder eines an seine Stelle getretenen Index.
 
 ## Art. 1 § 15d
-<!-- {"label":"Art. 1 § 15d","id":"NOR40008347","since":"2000-07-01","amended_by":"BGBl. I Nr. 36/2000"} -->
+<!-- {"label":"Art. 1 § 15d","id":"NOR40026145","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
 
 Antrag auf Übertragung in das Wohnungseigentum nach Einhebung von
 Grundkosten neben dem Entgelt
@@ -413,7 +413,7 @@ Grundkosten neben dem Entgelt
 (6) Sämtliche vom Mieter oder sonstigen Nutzungsberechtigten neben dem Entgelt zu erbringende Beträge haben auf einer Berechnungsgrundlage (Preisbasis) zu beruhen, die nicht länger als ein Jahr, gerechnet vom Vertragsabschluß, zurückliegt. Die geleisteten Beträge sind im Falle der Vertragsauflösung vor Baubeginn zurückzuerstatten und mit dem sich aus § 14 Abs. 1 Z 3 ergebenden Zinsfuß jährlich zu verzinsen.
 
 ## Art. 1 § 17a
-<!-- {"label":"Art. 1 § 17a","id":"NOR40008348","since":"2000-07-01","amended_by":"BGBl. I Nr. 36/2000"} -->
+<!-- {"label":"Art. 1 § 17a","id":"NOR40026148","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
 
 § 17a. (1) Abweichend von § 13 Abs. 2 können vom Mieter oder sonstigen Nutzungsberechtigten neben dem Entgelt geleistete Grund- und Baukostenbeiträge nachträglich bis zum Ausmaß gemäß § 17 Abs. 1 unter sinngemäßer Anwendung des § 13 Abs. 2b durch Eigen- oder Fremdmittel ersetzt werden. Für die sich daraus ergebende Änderung der Entgeltberechnung ist § 14 Abs. 1 sinngemäß anzuwenden.
 (2) Im Falle einer Umfinanzierung gemäß Abs. 1 hat der Mieter oder sonstige Nutzungsberechtigte - unabhängig von der Auflösung seines Miet- oder sonstigen Nutzungsvertrages - binnen acht Wochen insoweit einen Anspruch auf Rückzahlung gemäß § 17 Abs. 1.
@@ -421,7 +421,7 @@ Grundkosten neben dem Entgelt
 (4) Für die von der Bauvereinigung zur Umfinanzierung eingesetzten Eigen- oder Fremdmittel können auch die Beträge gemäß § 14 Abs. 7 Z 1 verwendet werden.
 
 ## Art. 1 § 18
-<!-- {"label":"Art. 1 § 18","id":"NOR40026531","since":"2001-12-29","amended_by":"BGBl. I Nr. 162/2001"} -->
+<!-- {"label":"Art. 1 § 18","id":"NOR40026150","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
 
 **Zwingende Vertragsbestimmungen**
 § 18. (1) In Verträgen im Sinne des § 13 Abs. 1 sind die zu erbringenden Grund- und Baukosten getrennt anzuführen und Berechnungsgrundlagen (Preisbasis) aufzunehmen, die nicht länger als ein Jahr, gerechnet vom Vertragsabschluß, zurückliegen und die, sofern mit der Bauführung nicht innerhalb eines Jahres begonnen wird, mit Baubeginn entsprechend berichtigt werden. Ferner sind in den Miet- oder sonstigen Nutzungsverträgen der in § 17 Abs. 4 erster Satz angeführte Zeitpunkt sowie jene Beträge anzuführen, die im Zusammenhang mit dem erstmaligen Bezug des Miet- oder sonstigen Nutzungsgegenstandes als Grund- und Baukostenbeiträge zu leisten waren oder sind.
@@ -545,7 +545,7 @@ sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13, 18, 19, 21 und
 (5) Das Verfahren über einen Rechtsstreit ist zu unterbrechen, wenn die Entscheidung von einer Vorfrage abhängt, über die ein Verfahren nach Abs. 1 Z 6 bis 8, 10 und 11 bereits anhängig ist. Ist in einem Rechtsstreit wegen Kündigung oder Räumung die Höhe des geschuldeten Entgelts strittig, so hat das Gericht den Rechtsstreit zu unterbrechen und dem Beklagten eine Frist von sechs Wochen zur Einleitung eines Verfahrens nach Abs. 1 Z 6 zu setzen.
 
 ## Art. 1 § 23
-<!-- {"label":"Art. 1 § 23","id":"NOR12159408","since":"1999-09-01","amended_by":"BGBl. I Nr. 147/1999"} -->
+<!-- {"label":"Art. 1 § 23","id":"NOR40026152","since":"2002-01-01","amended_by":"BGBl. I Nr. 162/2001"} -->
 
 **Rechnungslegung, Wirtschaftlichkeit der Geschäftsführung und Verwaltung**
 § 23. (1) Geschäftsführung und Verwaltung einer gemeinnützigen Bauvereinigung müssen den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit entsprechen.
@@ -683,14 +683,14 @@ sind die Bestimmungen der §§ 13 bis 22 und § 39 Abs. 8 bis 13, 18, 19, 21 und
 (3) Die Landesregierung hat den Gerichten, die das Firmenbuch führen, sowie der Finanzlandesdirektion und dem Revisionsverband die auf Grund dieses Bundesgesetzes ergangenen Entscheidungen betreffend die Anerkennung, der Finanzlandesdirektion und dem Revisionsverband überdies die Änderungen gemäß Abs. 2 mitzuteilen.
 
 ## Art. 1 § 38
-<!-- {"label":"Art. 1 § 38","id":"NOR12148609","since":"1979-03-31"} -->
+<!-- {"label":"Art. 1 § 38","id":"NOR40023656","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 **Strafbestimmungen**
-§ 38. (1) Wer den im § 37 Abs. 1 ausgesprochenen Verboten zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 100 000 S zu bestrafen.
+§ 38. (1) Wer den im § 37 Abs. 1 ausgesprochenen Verboten zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 7 260 € zu bestrafen.
 (2) Neben der Strafe kann angeordnet werden, daß das Straferkenntnis innerhalb bestimmter Frist auf Kosten des Verpflichteten zu veröffentlichen ist. Die Veröffentlichung umfaßt den Spruch des Straferkenntnisses. Wenn besondere Umstände dafür sprechen, kann auch die Veröffentlichung der Begründung des Straferkenntnisses, allenfalls auch des Tatbestandes angeordnet werden. Die Art der Veröffentlichung ist in dem Straferkenntnis zu bestimmen.
 
 ## Art. 1 § 39
-<!-- {"label":"Art. 1 § 39","id":"NOR40043768","since":"2001-12-29","amended_by":"BGBl. I Nr. 63/2003"} -->
+<!-- {"label":"Art. 1 § 39","id":"NOR40043769","since":"2002-01-01","amended_by":"BGBl. I Nr. 63/2003"} -->
 
 **Übergangsbestimmungen**
 § 39. (1) Bauvereinigungen, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes auf Grund der Bestimmungen des Gesetzes über die Gemeinnützigkeit im Wohnungswesen vom 29. Feber 1940, deutsches RGBl. I S. 438, und der Verordnung zur Durchführung des Gesetzes über die Gemeinnützigkeit im Wohnungswesen vom 23. Juli 1940, deutsches RGBl. I S. 1012, als gemeinnützige Wohnungsunternehmen anerkannt sind, gelten unter Wahrung ihres örtlichen Geschäftsbereiches als auf Grund dieses Bundesgesetzes als gemeinnützig anerkannte Bauvereinigungen. Auf solche Bauvereinigungen finden die Bestimmungen dieses Bundesgesetzes mit Ausnahme der in § 6 Abs. 1 enthaltenen Regelung über die Mindestanzahl der Genossenschafter Anwendung.
