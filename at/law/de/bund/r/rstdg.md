@@ -680,29 +680,33 @@ Dienstalterszulage
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12103665","since":"1988-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
-Dienstzulage
-§ 68. Dem Präsidenten des Landes-, Handels- oder Kreisgerichtes oder des Jugendgerichtshofes gebührt eine ruhegenußfähige Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 13 der Gehaltsgruppe II. Befindet er sich in einer höheren Gehaltsstufe als der Gehaltsstufe 13, so gebührt ihm diese Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen seinem jeweiligen Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II.
+Dienstzulage.
+§ 68. Den Richtern und Richteramtsanwärtern gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. Die Hälfte der Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
 
 ## § 68a
 <!-- {"label":"§ 68a","id":"NOR12103666","since":"1988-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
-Verwendungszulage
-§ 68a. (1) Eine ruhegenußfähige Verwendungszulage gebührt
-- 1. im Ausmaß von 7 495 S
-  - a) dem Vorsteher des Bezirksgerichtes Innere Stadt Wien,
-  - b) dem Richter der Gehaltsgruppe II ab dem zweiten Jahr nach dem Anfall der Gehaltsstufe 13;
-- 2. im Ausmaß von 9 369 S
-  - a) dem Präsidenten eines Gerichtshofes erster Instanz, soweit er nicht unter Z. 3 angeführt ist,
-  - b) dem Vizepräsidenten des Oberlandesgerichtes,
-  - c) dem Richter der Gehaltsgruppe III bis einschließlich der Gehaltsstufe 12;
-- 3. im Ausmaß von 11 241 S
-  - a) dem Präsidenten des Landesgerichtes für Zivilrechtssachen Wien und dem Präsidenten des Landesgerichtes für Strafsachen Wien,
-  - b) dem Richter der Gehaltsgruppe III ab der Gehaltsstufe 13;
-- 4. im Ausmaß von 13 117 S
-  - a) dem Präsidenten des Oberlandesgerichtes,
-  - b) dem Vizepräsidenten des Obersten Gerichtshofes;
-- 5. im Ausmaß von 14 990 S dem Präsidenten des Obersten Gerichtshofes.
-(2) Durch die Verwendungszulage gelten alle Mehrleistungen des Richters in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Jeweils die Hälfte der Verwendungszulage gilt als Abgeltung für zeitliche Mehrleistungen.
+§ 68a. Die Dienstzulage beträgt in Hundertsätzen des Gehaltes eines Richters der Gehaltsgruppe I, Gehaltsstufe 1:
+Hundert-
+satz
+1. Richteramtsanwärter ohne Prüfung ....................... 6,1
+2. Richteramtsanwärter mit Prüfung ........................ 9,2
+3. Richter, soweit sie nicht unter Z 4 bis 8 angeführt sind 31,0
+4. a) Vorsteher des Bezirksgerichtes Innere Stadt Wien,
+b) Richter der Gehaltsgruppe II ab dem zweiten Jahr nach
+dem Anfall der Gehaltsstufe 13 ...................... 47,5
+5. a) Präsidenten eines Gerichtshofes erster Instanz,
+soweit sie nicht unter Z 6 angeführt sind,
+b) Vizepräsidenten eines Oberlandesgerichtes,
+c) Richter der Gehaltsgruppe III bis einschließlich der
+Gehaltsstufe 12 ..................................... 58,4
+6. a) Präsident des Landesgerichtes für Zivilrechtssachen
+Wien,
+b) Präsident des Landesgerichtes für Strafsachen Wien,
+c) Richter der Gehaltsgruppe III ab der Gehaltsstufe 13 69,4
+7. a) Präsidenten eines Oberlandesgerichtes,
+b) Vizepräsidenten des Obersten Gerichtshofes .......... 80,3
+8. Präsident des Obersten Gerichtshofes ................... 91,3
 
 ## § 68b
 <!-- {"label":"§ 68b","id":"NOR12094624","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
@@ -722,6 +726,17 @@ Verwendungszulage
 § 68d. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
 (2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 2 870 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 6 bis 9 sind sinngemäß anzuwenden.
 (3) Abs. 2 ist auch auf die im § 66 Abs. 2 letzter Satz und Abs. 11 genannten Richter anzuwenden, wenn ihre gemäß § 66 Abs. 3 und 6 bis 9 für die Vorrückung anrechenbare Dienstzeit die für den Anfall der Erhöhung des Gehaltes gemäß Abs. 2 erforderliche Dauer erreicht.
+
+## § 68e
+<!-- {"label":"§ 68e","id":"NOR12103667","since":"1988-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
+
+Aufwandsentschädigung.
+§ 68e. Den Richtern gebührt eine Aufwandsentschädigung; sie beträgt in Hundertsätzen des Gehaltes eines Richters der Gehaltsgruppe I, Gehaltsstufe 1:
+Hundert-
+satz
+1. Richter der Gehaltsstufen 1 bis 3 ...................... 1,46
+2. Richter der Gehaltsstufen 4 bis 6 ...................... 1,75
+3. alle übrigen Richter ................................... 2,63
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12094627","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
@@ -1630,8 +1645,12 @@ höchstens die Gehaltsstufe 13. Weiters gebührt abweichend vom Abs. 2 Z 2 dem R
 <!-- {"label":"Art. 7","id":"NOR12161491","since":"1988-01-01"} -->
 
 **Artikel VII**
-**(Anm.: aus BGBl. Nr. 136/1979, zu BGBl. Nr. 305/1961)**
-Maßnahmen, die im Hinblick auf die Änderung des Richterdienstgesetzes und des Beamten-Dienstrechtsgesetzes erforderlich sind, können sogleich nach der Kundmachung dieses Gesetzes getroffen werden. Sie werden frühestens mit 1. Juli 1979 wirksam.
+**(Anm.: aus BGBl. Nr. 230/1988, zu §§ 66 und 68a, BGBl. Nr. 305/1961)**
+(1) Umfaßt bei einem Richter oder bei einem Staatsanwalt, der in der Zeit vom 1. Juli 1979 bis einschließlich 31. Dezember 1987 aus dem Dienststand ausgeschieden ist, der der Ermittlung seines Ruhegenusses bzw. des Versorgungsgenusses seiner Hinterbliebenen zugrunde liegende ruhegenußfähige Monatsbezug eine Dienstzulage, so tritt an die Stelle der Dienstzulage die Ergänzungszulage nach § 66 Abs. 14 des Richterdienstgesetzes bzw. nach § 42 Abs. 5 des Gehaltsgesetzes 1956, jeweils in der Fassung dieses Bundesgesetzes.
+(2) Umfaßt bei einem Richter oder bei einem Staatsanwalt, der vor dem 1. Jänner 1988 aus dem Dienststand ausgeschieden ist, der der Ermittlung seines Ruhegenusses bzw. des Versorgungsgenusses seiner Hinterbliebenen zugrunde liegende ruhegenußfähige Monatsbezug eine Verwendungszulage nach § 68a des Richterdienstgesetzes oder nach § 45 des Gehaltsgesetzes 1956, jeweils in der Fassung vor diesem Bundesgesetz bzw. nach Art. II Abs. 6 der 7. Pensionsgesetz-Novelle, BGBl. Nr. 558/1980, so ist diese Verwendungszulage auch ab dem 1. Jänner 1988 der Ermittlung des Ruhegenusses bzw. Versorgungsgenusses zugrunde zu legen.
+(3) Die Verwendungszulage nach Abs. 2 erhöht sich jeweils um den Hundertsatz, um den sich das Gehalt der Gehaltsstufe 1 der Gehaltsgruppe I der Richter erhöht.
+(4) Nebengebühren, die auf Grund der im Art. VIII Abs. 2 dieses Bundesgesetzes angeführten Verordnungen (Anm.: Das sind die Verordnung, BGBl. Nr. 240/1979, über die Pauschalierung der Überstundenvergütungen für Richteramtsanwärter und Richter sowie die Verordnung, BGBl. Nr. 241/1979, über die Pauschalierung der Überstundenvergütungen für Staatsanwälte) für Zeiträume nach dem 31. Dezember 1987 ausbezahlt worden sind, sind auf die nach § 68a des Richterdienstgesetzes bzw. nach § 44 des Gehaltsgesetzes 1956, jeweils in der Fassung dieses Bundesgesetzes, gebührenden Dienstzulagen anzurechnen.
+(5) Gutschriften von Nebengebührenwerten nach dem Nebengebührenzulagengesetz in der Fassung vor diesem Bundesgesetz, die für Zeiträume vor dem 1. Jänner 1988 erworben worden sind, bleiben unberührt.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12161137","since":"1979-07-01"} -->
