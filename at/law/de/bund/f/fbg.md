@@ -331,6 +331,46 @@ bleiben unberührt.
 **Anwendung des Datenschutzgesetzes**
 § 38. Die §§ 8 Abs. 5, 11, 12, 25 und 32 bis 34 des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung, sind auf das Firmenbuch nicht anzuwenden.
 
+## § 39
+<!-- {"label":"§ 39","id":"NOR12040975","since":"1999-07-01","amended_by":"BGBl. I Nr. 74/1999"} -->
+
+**4. ABSCHNITT**
+**Bestimmungen über die Löschung vermögensloser Gesellschaften**
+**Auflösung zufolge Ablehnung des Konkurses mangels Masse**
+§ 39. (1) Jede in das Firmenbuch einzutragende Gesellschaft ist außer den in anderen Gesetzen genannten Fällen mit Rechtskraft des Beschlusses aufgelöst, durch den ein Konkurs mangels eines zur Deckung der Kosten des Konkursverfahrens voraussichtlich hinreichenden Vermögens nicht eröffnet wird.
+(2) Die Auflösung ist von Amts wegen in das Firmenbuch einzutragen.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12040976","since":"1999-07-01","amended_by":"BGBl. I Nr. 74/1999"} -->
+
+**Vermögenslosigkeit**
+§ 40. (1) Eine Kapitalgesellschaft, die kein Vermögen besitzt, kann auf Antrag der nach dem Sitz der Gesellschaft zuständigen gesetzlichen Interessenvertretung oder der Steuerbehörde oder von Amts wegen gelöscht werden; mit der Löschung gilt die Gesellschaft als aufgelöst. Eine Abwicklung findet nicht statt. Sofern das Vorhandensein von Vermögen nicht offenkundig ist, gilt eine Kapitalgesellschaft bis zum Beweis des Gegenteils auch dann als vermögenslos, wenn sie trotz Aufforderung durch das Gericht die Jahresabschlüsse und gegebenenfalls die Lageberichte (§§ 277 ff HGB) von zwei aufeinanderfolgenden Geschäftsjahren nicht vollständig vorlegt.
+(2) Vor der Löschung sind die nach dem Sitz der Gesellschaft zuständige gesetzliche Interessenvertretung und die Steuerbehörde zu hören, sofern diese nicht ohnehin selbst Antragsteller waren. Äußern sich diese Stellen binnen vier Wochen nicht, so gilt ihre Zustimmung als gegeben.
+(3) Gerichte und Steuerbehörden haben einander die erbetenen für die Vollziehung dieses Bundesgesetzes erforderlichen Auskünfte zu erteilen.
+(4) Stellt sich nach der Löschung das Vorhandensein von Vermögen heraus, das der Verteilung unterliegt, so findet die Abwicklung statt. Die Abwickler sind auf Antrag eines Beteiligten vom Gericht zu ernennen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12040977","since":"1999-07-01","amended_by":"BGBl. I Nr. 74/1999"} -->
+
+**Verfahren und Zustellungen**
+§ 41. Auf das einzuhaltende Verfahren ist der zweite Abschnitt mit folgender Maßgabe anzuwenden: Mißlingt eine Zustellung an der für Zustellungen maßgeblichen Geschäftsanschrift (§ 3 Z 4), so ist zunächst die Zustellung an den dem Gericht bekannten Privatanschriften der Mitglieder des vertretungsbefugten Organs der Gesellschaft zu versuchen.
+
+## § 42
+<!-- {"label":"§ 42","id":"NOR12040979","since":"1999-07-01","amended_by":"BGBl. I Nr. 74/1999"} -->
+
+**Löschung von Genossenschaften**
+§ 42. Die §§ 39 bis 41 finden auf Erwerbs- und Wirtschaftsgenossenschaften mit der Maßgabe Anwendung, daß bei Genossenschaften, die einem Revisionsverband angeschlossen sind, im Fall des § 40 Abs. 1 und 2 der Revisionsverband an die Stelle der gesetzlichen Interessenvertretung tritt.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12160382","since":"1999-07-01"} -->
+
+**Artikel II**
+**Inkrafttreten, Aufhebung des Amtslöschungsgesetzes, Vollziehungsklausel**
+**(Anm.: aus BGBl. I Nr. 74/1999, zu § 41, BGBl. Nr. 10/1991)**
+(1) Dieses Bundesgesetz tritt mit 1. Juli 1999 in Kraft. § 41 dritter und vierter Satz in der Fassung dieses Bundesgesetzes tritt jedoch erst mit 1. Jänner 2000 in Kraft; bis zu diesem Zeitpunkt ist die in dieser Bestimmung angeordnete öffentliche Bekanntmachung durch Anschlag an der Gerichtstafel und Veröffentlichung im „Amtsblatt zur Wiener Zeitung“ zu bewirken. Die Zustellung gilt als bewirkt, wenn seit der zuletzt vorgenommenen Veröffentlichung zwei Wochen verstrichen sind.
+(2) Mit Ablauf des 30. Juni 1999 tritt das Gesetz über die Auflösung und Löschung von Gesellschaften und Genossenschaften vom 9. Oktober 1934, dRGBl. I 914, außer Kraft.
+(3) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 40 Abs. 1 erster Satz und des § 40 Abs. 2 und 3 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen, im übrigen der Bundesminister für Justiz betraut.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160324","since":"1996-07-01"} -->
 
