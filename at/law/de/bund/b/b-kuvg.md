@@ -2359,6 +2359,13 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (5) Der Behandlungsbeitrag-Ambulanz nach § 63a ist für das Jahr 2001 erst für Behandlungsfälle ab dem 1. März 2001 einzuheben. Bis zu diesem Zeitpunkt ist § 63 Abs. 4 in der am 31. Dezember 2000 geltenden Fassung weiterhin anzuwenden.
 (6) Am 31. Dezember 2000 geltende, nach § 68 Abs. 3 vertraglich festgelegte Verpflegskosten pro Tag – ausgenommen Leistungen im Sinne des § 59 Abs. 1 zweiter Satz – für Privatkrankenanstalten, die vom Vertrag zwischen Hauptverband und Wirtschaftskammer Österreich erfasst sind, sind für das Jahr 2001 um 3,3% zu erhöhen.
 
+## § 198a
+<!-- {"label":"§ 198a","id":"NOR40021539","since":"2001-08-08","amended_by":"BGBl. I Nr. 102/2001"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 35/2001**
+§ 198a. (1) § 63 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2001 tritt rückwirkend mit 1. März 2001 in Kraft.
+(2) § 63a tritt rückwirkend mit Ablauf des 28. Februar 2001 außer Kraft.
+
 ## § 199
 <!-- {"label":"§ 199","id":"NOR40021345","since":"2001-07-11","amended_by":"BGBl. I Nr. 67/2001"} -->
 
@@ -2368,6 +2375,15 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (3) Die Überschrift des Abschnittes VIII des Vierten Teiles sowie § 159c treten mit Ablauf des 31. Dezember 2001 außer Kraft.
 (4) Schillingbeträge, die am 31. Dezember 2001 zur Bemessung einer (künftigen) Geldleistung bei der Versicherungsanstalt (beim Hauptverband) gespeichert sind, sind mit Wirksamkeit vom 1. Jänner 2002 in Euro umzurechnen.
 (5) Die Verordnung des Bundesministers für Arbeit und Soziales über die Durchführung der Kranken- und Unfallversicherung nach dem B-KUVG in den Zollausschlussgebieten der Gemeinden Jungholz und Mittelberg, BGBl. Nr. 496/1993, wird mit Ablauf des 31. Dezember 2001 aufgehoben.
+
+## § 200
+<!-- {"label":"§ 200","id":"NOR40021540","since":"2001-08-08","amended_by":"BGBl. I Nr. 102/2001"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 102/2001 (28. Novelle)**
+§ 200. (1) Es treten in Kraft.
+- 1. mit 1. August 2001 die §§ 1 Abs. 1 Z 13 und 17, 2 Abs. 1 Z 6, 3 Z 3 und 4, 7 Abs. 2 Z 2, 13 Abs. 2, 19 Abs. 1 Z 5, 20b Abs. 2, 26a Abs. 2 Z 4 und Abs. 3, 27, 30a in der Fassung der Z 11, 51 Abs. 3, 56 Abs. 3 Z 2 und 3 sowie Abs. 10, 59 Abs. 4, 60 samt Überschrift, 63 Abs. 1 bis 3, 69 Abs. 3 und 4, 83 Abs. 1, 108 samt Überschrift, 128, 147a Abs. 1 Z 7 und 8, 153a, 187 Abs. 2a, 193 Abs. 1 Z 2 und 194 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2001;
+- 2. mit 1. Oktober 2001, die §§ 1 Abs. 1 Z 18 und 19, 5 Abs. 1 Z 4, 6 Abs. 1 Z 3, 13 Abs. 1 Z 6 und 7, 19 Abs. 1 Z 5 und 6, 26 Abs. 1 Z 4 und 5, 30a in der Fassung der Z 10a und 84 in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2001.
+(2) § 151a tritt mit Ablauf des 31. Juli 2001 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
