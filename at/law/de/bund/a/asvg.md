@@ -63,6 +63,18 @@ language_status: "official"
 (2) Die Formalversicherung nach Abs. 1 endet, wenn nicht eine frühere Beendigung gemäß den §§ 16 Abs. 6, 17 Abs. 8, 19 Abs. 3 oder 19a Abs. 3 eintritt, mit dem Tage der Zustellung des Bescheides des Versicherungsträgers über das Ausscheiden aus der Versicherung.
 (3) Die Formalversicherung nach Abs. 1 hat die gleichen Rechtswirkungen wie die entsprechende freiwillige Versicherung.
 
+## § 22a
+<!-- {"label":"§ 22a","id":"NOR12093462","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
+
+**5. UNTERABSCHNITT**
+**Zusatzversicherung in der Unfallversicherung**
+§ 22a. (1) Der Bundesminister für soziale Verwaltung kann durch Verordnung folgende Personengruppen in die Zusatzversicherung in der Unfallversicherung einbeziehen, sofern die wirtschaftlichen Bedürfnisse der Angehörigen dieser Personengruppen die Einführung eines zusätzlichen Versicherungsschutzes rechtfertigen:
+- 1. die Mitglieder der im § 176 Abs. 1 Z. 7 genannten Freiwilligen Feuerwehren (Feuerwehrverbände),
+- 2. die Mitglieder der Landesverbände des im § 176 Abs. 1 Z. 7 genannten österreichischen Roten Kreuzes,
+- 3. die Mitglieder sonstiger im § 176 Abs. 1 Z. 7 genannten Körperschaften (Vereinigungen).
+(2) Das Verfahren zur Erlassung einer Verordnung nach Abs. 1 wird in den Fällen des Abs. 1 Z 1 auf Antrag eines Landes eingeleitet. Die Einbeziehung in die Zusatzversicherung erstreckt sich sodann auf sämtliche Mitglieder der Freiwilligen Feuerwehren (Feuerwehrverbände) des betreffenden Landes; in den Fällen des Abs. 1 Z 2 wird das Verfahren auf Antrag des österreichischen Roten Kreuzes, in den Fällen des Abs. 1 Z 3 auf Antrag der in Betracht kommenden Körperschaft (Vereinigung) eingeleitet.
+(3) Die Zusatzversicherung beginnt mit der Mitgliedschaft zu der jeweils in Betracht kommenden Körperschaft (Vereinigung), frühestens mit dem Wirksamkeitsbeginn der betreffenden Einbeziehungsverordnung. Die Zusatzversicherung endet mit dem Ende der Mitgliedschaft zu der jeweils in Betracht kommenden Körperschaft (Vereinigung).
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12093472","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
 
@@ -157,6 +169,14 @@ language_status: "official"
 § 60. (1) Der Dienstgeber ist berechtigt, den auf den Versicherten entfallenden Beitragsteil vom Entgelt in barem abzuziehen. Dieses Recht muß bei sonstigem Verlust spätestens bei der auf die Fälligkeit des Beitrages nächstfolgenden Entgeltzahlung ausgeübt werden, es sei denn, daß die nachträgliche Entrichtung der vollen Beiträge oder eines Teiles dieser vom Dienstgeber nicht verschuldet ist. Im Falle der nachträglichen Entrichtung der Beiträge ohne Verschulden des Dienstgebers dürfen dem Versicherten bei einer Entgeltzahlung nicht mehr Beiträge abgezogen werden, als auf zwei Lohnzahlungszeiträume entfallen.
 (2) Besteht das Entgelt in barem ganz oder teilweise aus Leistungen Dritter, so bleibt es der Vereinbarung zwischen dem Versicherten und dem Dienstgeber überlassen, auf welche Weise der Dienstgeber den auf den Versicherten entfallenden Beitragsteil einziehen kann. Die nach den im § 11 Abs. 3 lit. c genannten Vorschriften gebührende Vergütung für Verdienstentgang steht dem aus Leistungen Dritter bestehenden Entgelt gleich.
 (3) Abs. 1 erster Satz gilt entsprechend auch für Sonderbeiträge nach § 54 mit der Maßgabe, daß der auf den Versicherten entfallende Teil des Sonderbeitrages, sofern nicht eine andere Regelung nach § 54 Abs. 2 getroffen worden ist, nur von der Sonderzahlung abgezogen werden darf.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR12093513","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
+
+**Getrennte Einzahlung der Beitragsteile.**
+§ 61. (1) Der Versicherungsträger kann widerruflich anordnen, daß Dienstgeber, die mit der Entrichtung von Beiträgen im Rückstand sind, nur ihren Beitragsteil entrichten. Die von ihnen beschäftigten Versicherten haben ihren Beitragsteil an den Zahltagen selbst zu entrichten. Der Versicherungsträger kann hiebei den Obmann des Betriebsrates um seine Mitwirkung ersuchen.
+(2) Der Dienstgeber hat die Anordnung durch dauernden Aushang in den Arbeitsstätten den Versicherten bekanntzugeben und diese bei jeder Entgeltleistung darauf aufmerksam zu machen, daß sie ihren Beitragsteil selbst zu entrichten haben.
+(3) Einem gegen Verfügungen nach Abs. 1 eingebrachten Rechtsmittel kommt keine aufschiebende Wirkung zu.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12093514","since":"1956-01-01"} -->
@@ -320,6 +340,37 @@ language_status: "official"
 **Bare Leistungen an Stelle von Sachleistungen.**
 § 132. Die Träger der Krankenversicherung können in ihren Satzungen bestimmen, daß für Versicherte, deren Arbeitsverdienst einen in der Satzung festzusetzenden Betrag überschreitet, an Stelle der Sachleistungen bare Leistungen gewährt werden. Die Höhe der baren Leistungen darf 80 v. H. der dem Versicherten tatsächlich erwachsenen Kosten nicht überschreiten.
 
+## § 132a
+<!-- {"label":"§ 132a","id":"NOR12093614","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
+
+**ABSCHNITT II.**
+**Leistungen im Besonderen.**
+**1. UNTERABSCHNITT**
+**Früherkennung von Krankheiten und sonstige Maßnahmen zur Erhaltung der Volksgesundheit**
+**Jugendlichenuntersuchungen**
+§ 132a. (1) Die Träger der Krankenversicherung haben die bei ihnen pflichtversicherten Jugendlichen zwecks Überwachung ihres Gesundheitszustandes jährlich mindestens einmal einer ärztlichen Untersuchung zu unterziehen. Für die Durchführung der Untersuchung kommen insbesondere Vertragsärzte, Einrichtungen der Vertragsärzte und sonstiger Vertragspartner sowie eigene Einrichtungen in Betracht.
+(2) Als Jugendliche im Sinne des Abs. 1 gelten Personen nach Vollendung des 15. Lebensjahres, soweit sie aber das 15. Lebensjahr vor Beendigung der allgemeinen Schulpflicht vollendet haben, nach dem Ablauf des letzten Schuljahres, alle diese, solange sie das 19. Lebensjahr noch nicht vollendet haben.
+(3) Der Träger der Krankenversicherung hat dem Jugendlichen die im Zusammenhang mit der Untersuchung entstehenden Fahrtkosten nach Maßgabe der Bestimmungen des § 135 Abs. 4 zu ersetzen.
+(4) Der Bund ersetzt dem Träger der Krankenversicherung 50 v. H. der tatsächlich entstandenen nachgewiesenen Untersuchungskosten gemäß Abs. 1 sowie 60 v. H. des Aufwandes nach Abs. 3. Wenn dies der Verwaltungsvereinfachung dient, kann der Ersatz des Bundes durch einen Pauschbetrag abgegolten werden, der vom Bundesminister für soziale Verwaltung unter Bedachtnahme auf die Zahl der von den einzelnen Trägern der Krankenversicherung vorzunehmenden Untersuchungen, die durchschnittlichen Kosten der Untersuchungen und die durchschnittliche Höhe der entstehenden Fahrtkosten festzusetzen ist.
+(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 647/1982)
+(6) Der Hauptverband hat die nach seinen Richtlinien (§ 31 Abs. 3 Z. 18) ausgewerteten Ergebnisse der Jugendlichenuntersuchungen unverzüglich nach deren Vorliegen den Bundesministerien für Gesundheit und Umweltschutz, für Handel, Gewerbe und Industrie, für Land- und Forstwirtschaft sowie für soziale Verwaltung bekanntzugeben.
+
+## § 132c
+<!-- {"label":"§ 132c","id":"NOR12093616","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
+
+**Sonstige Maßnahmen zur Erhaltung der Volksgesundheit**
+§ 132c. (1) Maßnahmen zur Erhaltung der Volksgesundheit sind insbesondere
+- 1. humangenetische Vorsorgemaßnahmen insbesondere durch genetische Familienberatung, pränatale Diagnose und zytogenetische Untersuchungen;
+- 2. Impfung (aktive Immunisierung) gegen die Frühsommermeningoencephalitis;
+- 3. sonstige vordringliche Maßnahmen zur Erhaltung der Volksgesundheit.
+(2) Der Bundesminister für Gesundheit und Umweltschutz hat im Einvernehmen mit dem Bundesminister für soziale Verwaltung unter Bedachtnahme auf den Fortschritt der medizinischen Wissenschaft durch Verordnung zu bezeichnen:
+- 1. sonstige vordringliche Maßnahmen im Sinne des Abs. 1 Z 3;
+- 2. das Ziel der im Abs. 1 Z 1 bis 3 bezeichneten Maßnahmen sowie den Kreis der hiefür in Betracht kommenden Personen.
+(3) Die Durchführung der in Abs. 1 Z 1 bezeichneten Maßnahmen ist den Trägern der Krankenversicherung übertragen. Hinsichtlich der in Abs. 1 Z 2 und 3 festgelegten vordringlichen Maßnahmen zur Erhaltung der Volksgesundheit hat der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Gesundheit und Umweltschutz den Trägern der Krankenversicherung nach Anhörung des Hauptverbandes durch Verordnung die Mitwirkung durch Leistung eines Kostenzuschusses zu übertragen. Hiebei ist auf die sonstigen Leistungen der Träger der Krankenversicherung Bedacht zu nehmen. Die Höhe des Kostenzuschusses ist in der Satzung des Trägers der Krankenversicherung unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit zu regeln. § 132b Abs. 2 vorletzter Satz gilt entsprechend.
+(4) Die Ergebnisse der sonstigen Maßnahmen zur Erhaltung der Volksgesundheit sind über Verlangen dem Bundesministerium für Gesundheit und Umweltschutz sowie dem Bundesministerium für soziale Verwaltung bekanntzugeben.
+(5) Die im Zusammenhang mit der Durchführung der Maßnahmen entstehenden Fahrtkosten sind nach Maßgabe der Bestimmungen des § 135 Abs. 4 zu ersetzen.
+(6) § 132b Abs. 6 findet bei der Durchführung der sonstigen Maßnahmen zur Erhaltung der Volksgesundheit entsprechend Anwendung.
+
 ## § 142
 <!-- {"label":"§ 142","id":"NOR12093626","since":"1969-01-01","amended_by":"BGBl. Nr. 17/1969"} -->
 
@@ -382,6 +433,13 @@ language_status: "official"
 - 1. bei Arbeitsunfällen mit dem Unfallereignis;
 - 2. bei Berufskrankheiten mit dem Beginn der Krankheit (§ 120 Abs. 1 Z. 1) oder, wenn dies für den Versicherten günstiger ist, mit dem Beginn der Minderung der Erwerbsfähigkeit (§ 203).
 
+## § 178
+<!-- {"label":"§ 178","id":"NOR12093665","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
+
+**Bemessungsgrundlage für die Geldleistungen; Allgemeines.**
+§ 178. (1) Bei der Ermittlung der Bemessungsgrundlage nach den §§ 179 bis 182 sind alle Dienstverhältnisse, Erwerbstätigkeiten und sonstigen Tätigkeiten, sofern sie in die Unfallversicherung nach diesem Bundesgesetz oder nach dem Bauern-Sozialversicherungsgesetz einbezogen sind, zu berücksichtigen, auch wenn sie nebeneinander ausgeübt werden.
+(2) Die Bemessungsgrundlage beträgt jährlich höchstens das 360fache der täglichen Höchstbeitragsgrundlage in der Unfallversicherung (§ 45 Abs. 1) zuzüglich allfälliger nach § 179 zu berücksichtigender Sonderzahlungen.
+
 ## § 179
 <!-- {"label":"§ 179","id":"NOR12093666","since":"1965-01-01","amended_by":"BGBl. Nr. 301/1964"} -->
 
@@ -416,6 +474,14 @@ language_status: "official"
 **Unfallverhütung; Vorsorge für eine erste Hilfeleistung.**
 **Verpflichtung zur Unfallverhütung und Vorsorge für eine erste Hilfeleistung.**
 § 185. Die Träger der Unfallversicherung treffen nach Maßgabe der folgenden Bestimmungen Vorsorge für die Verhütung von Arbeitsunfällen und Berufskrankheiten (Unfallverhütung) sowie für eine wirksame erste Hilfe.
+
+## § 187
+<!-- {"label":"§ 187","id":"NOR12093677","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
+
+**Unfallverhütungsdienst.**
+§ 187. (1) Die Träger der Unfallversicherung haben einen Unfallverhütungsdienst einzurichten und die erforderlichen fachkundigen Organe zu bestellen.
+(2) Die fachkundigen Organe des Trägers der Unfallversicherung sind berechtigt, die Betriebe (Anstalten, Einrichtungen, Hochschulen, Schulen und dergleichen) zu betreten und zu besichtigen, sowie alle erforderlichen Auskünfte einzuholen. Das Organ hat sich vor Beginn der Betriebsbesichtigung beim Betriebsinhaber oder seinem Beauftragten unter Hinweis auf seinen Auftrag zu melden. Der Betriebsinhaber oder sein Beauftragter ist berechtigt und auf Verlangen des fachkundigen Organes verpflichtet, an der Betriebsbesichtigung teilzunehmen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 6/1968)
 
 ## § 188
 <!-- {"label":"§ 188","id":"NOR12093678","since":"1956-01-01"} -->
@@ -460,6 +526,12 @@ language_status: "official"
 
 **Richtlinien für die Unfallheilbehandlung.**
 § 194. In den vom Hauptverband gemäß § 31 Abs. 3 Z. 4 zu erlassenden Richtlinien ist auch die Zusammenarbeit der Träger der Kranken- und der Unfallversicherung bei der Durchführung der Unfallheilbehandlung, insbesondere hinsichtlich eines zweckmäßigen Verfahrens zur rechtzeitigen Erfassung der Verletzten für die Heilbehandlung, deren Zuweisung zu der erforderlichen fachärztlichen Behandlung oder Krankenanstaltspflege zu regeln. Hiebei kann bestimmt werden, daß der in Betracht kommende Facharzt über die weitere Art der Behandlung zu entscheiden hat und bei welcher Art von Verletzungen die Unfallheilbehandlung in besonders bezeichneten Krankenanstalten stattfinden soll.
+
+## § 194a
+<!-- {"label":"§ 194a","id":"NOR12093686","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
+
+**Kostenersatz anstelle von Unfallheilbehandlung**
+§ 194a. Der Träger der Unfallversicherung kann unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit durch die Satzung bestimmen, ob, unter welchen Voraussetzungen und inwieweit Versehrten, für die kein Anspruch auf Leistungen aus einer gesetzlichen Krankenversicherung besteht und die die Unfallheilbehandlung nicht in Anspruch genommen haben, an deren Stelle Geldleistungen zu gewähren sind.
 
 ## § 196
 <!-- {"label":"§ 196","id":"NOR12093688","since":"1982-01-01","amended_by":"BGBl. Nr. 588/1981"} -->
@@ -843,6 +915,17 @@ language_status: "official"
 
 **Verfahrensarten.**
 § 353. Das in diesem Teil geregelte Verfahren gliedert sich in das Verfahren in Leistungssachen (§ 354) und das Verfahren in Verwaltungssachen (§ 355).
+
+## § 355
+<!-- {"label":"§ 355","id":"NOR12093904","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
+
+**Verwaltungssachen.**
+§ 355. Alle nicht gemäß § 354 als Leistungssachen geltenden Angelegenheiten, für die nach § 352 die Bestimmungen dieses Teiles gelten, sind Verwaltungssachen. Insbesondere gehören zu den Verwaltungssachen die
+- 1. Feststellung der Versicherungspflicht, der Versicherungsberechtigung sowie des Beginnes und Endes der Versicherung,
+- 2. Feststellung der Versicherungszugehörigkeit und -zuständigkeit, in der Pensionsversicherung auch der Leistungszugehörigkeit und -zuständigkeit,
+- 3. Angelegenheiten der Beiträge der Versicherten und ihrer Dienstgeber, einschließlich der Beitragszuschläge nach § 113,
+- 4. Angelegenheiten der Überweisungen in der Pensionsversicherung bei der Aufnahme in ein pensionsversicherungsfreies Dienstverhältnis oder beim Ausscheiden aus einem solchen,
+- 5. Streitigkeiten zwischen den Versicherungsträgern bzw. den Versicherungsträgern und dem Hauptverband aus der Durchführung dieses Bundesgesetzes, insbesondere solche gemäß Abschnitt I des Fünften Teiles.
 
 ## § 364
 <!-- {"label":"§ 364","id":"NOR12093913","since":"1956-01-01"} -->
@@ -1234,6 +1317,16 @@ Die Klage muß in den Fällen der lit. a bei sonstigem Verlust des Klagerechtes 
 - 2. Reichen die Bestände der Betriebskrankenkasse nicht aus, um die laufenden Ausgaben der Krankenkasse zu decken, so hat der Betriebsunternehmer die erforderlichen Vorschüsse zu leisten.
 - 3. Reichen die Beitragseinnahmen selbst unter Heranziehung der Rücklagen zur Deckung der gesetzlichen Mindestleistungen nicht aus, so hat der Betriebsunternehmer die zur Deckung erforderlichen Zuschüsse zu leisten.
 - 4. Ergibt bei Auflösung der Betriebskrankenkasse die Schlußbilanz einen Fehlbetrag, so hat diesen der Betriebsunternehmer zu decken.
+
+## § 457
+<!-- {"label":"§ 457","id":"NOR12094028","since":"1983-01-01","amended_by":"BGBl. Nr. 647/1982"} -->
+
+**ABSCHNITT VIII.**
+**Versicherungsunterlagen für die Pensionsversicherung.**
+**Führung der Versicherungsunterlagen.**
+§ 457. (1) Die Träger der Krankenversicherung haben, soweit nichts anderes vorgesehen ist, für jeden Versicherten, für den sie Beiträge zu einer Pensionsversicherung einheben, die Versicherungsunterlagen, die zur Feststellung der Leistungen einer Pensionsversicherung erforderlich sind, für Zeiträume bis zum 31. Dezember 1971 genau aufzuzeichnen, diese Aufzeichnungen durch eine im Verordnungsweg zu bestimmende Frist aufzubewahren und auf Verlangen dem Hauptverband sowie dem zuständigen Träger der Pensionsversicherung bekanntzugeben.
+(2) Die Aufzeichnungen der Träger der Krankenversicherung haben alle aus der Geschäftsführung des Trägers der Krankenversicherung ermittelbaren Tatsachen zu enthalten, die zur Feststellung eines Leistungsanspruches aus der Pensionsversicherung notwendig sind.
+(3) Soweit die Beiträge zur Pensionsversicherung der Arbeiter und Angestellten unmittelbar an den Träger der Pensionsversicherung zu entrichten sind, hat dieser die Aufzeichnungen nach den Abs. 1 und 2 selbst zu führen und auf Verlangen dem Hauptverband bekanntzugeben.
 
 ## § 458
 <!-- {"label":"§ 458","id":"NOR12094029","since":"1973-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
@@ -1801,7 +1894,7 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (6) Die Bestimmungen des § 447b des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 70 dieses Bundesgesetzes treten am 1. Jänner 1968 mit der Maßgabe in Kraft, daß im Geschäftsjahr 1968 Anspruch auf Zuschüsse besteht, wenn die Voraussetzungen hiefür im Geschäftsjahr 1967 erfüllt waren; sie treten mit 31. Dezember 1970 außer Kraft.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161072","since":"1982-01-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161076","since":"1983-01-01","amended_by":"BGBl. Nr. 384/1983"} -->
 
 **Artikel VI**
 **Übergangsbestimmungen**
@@ -1843,34 +1936,19 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (3) Zur Vorbereitung der Durchführung der Zusatzversicherung in der Unfallversicherung gemäß § 22a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 7 können schon vor dem 1. Jänner 1980 von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an Maßnahmen getroffen, hiebei insbesondere Verordnungen gemäß § 22a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 7 erlassen werden. Solche Verordnungen treten frühestens mit 1. Jänner 1980 in Kraft.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"NOR12161069","since":"1982-01-01","amended_by":"BGBl. Nr. 588/1981"} -->
+<!-- {"label":"Art. 9","id":"NOR12161077","since":"1983-01-01"} -->
 
 **Artikel IX**
 **Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 585/1980, zu BGBl. Nr. 189/1955)**
-(1) Art. VII Abs. 2 der 34. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 530/1979, hat zu lauten:
-„(2) Soweit nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei Änderungen dieser Einheitswerte anläßlich der Hauptfeststellung (§ 20 des Bewertungsgesetzes 1955, BGBl. Nr. 148) zum 1. Jänner 1979 für die Zeit vor dem 1. Jänner 1982 nicht zu berücksichtigen.“
-(2) Art. VII Abs. 1 lit. b der 34. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 530/1979, hat zu lauten:
-- „b) neben der Voraussetzung des Abs. 1 lit. d die weitere Voraussetzung des § 14 Abs. 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger erfüllt sein muß.“
-(3) Abweichend von den Bestimmungen des § 80 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes leistet der Bund in der Pensionsversicherung für das Geschäftsjahr 1981 einen Beitrag in der Höhe des Betrages, um den 100,5 v.H. der Aufwendungen die Erträge übersteigen.
-(4) Die Träger der Pensionsversicherung haben Zuführungen an die Liquiditätsreserve nach § 444a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes für das Geschäftsjahr 1981 nicht vorzunehmen, wenn Abs. 3 bei ihnen zur Anwendung kommt.
-(5) Die Pensionsversicherungsanstalt der Angestellten hat, wenn Abs. 3 nicht anzuwenden ist, für das Geschäftsjahr 1981 die Bestimmungen des § 444a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes mit der Maßgabe anzuwenden, daß an die Stelle eines Drittels ein Viertel des im Rechnungsabschluß nachgewiesenen Gebarungsüberschusses tritt.
-(6) Der Beitrag des Bundes zum Ausgleichsfonds der Krankenversicherungsträger (§ 447a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes) ist für das Geschäftsjahr 1981 nicht zu leisten.
-(7) Abweichend von den Bestimmungen des § 447a Abs. 5 erster und zweiter Satz des Allgemeinen Sozialversicherungsgesetzes ist im Geschäftsjahr 1981 von den Jahreseinnahmen (§ 447a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes) der Rücklage nur so viel zuzuführen, daß sie am Ende dieses Geschäftsjahres 1,5 v.H. der Summe der Beitragseinnahmen der Gebietskrankenkassen, der Versicherungsanstalt des österreichischen Bergbaues und der Sozialversicherungsanstalt der gewerblichen Wirtschaft als Träger der Krankenversicherung im vorangegangenen Geschäftsjahr beträgt.
-(8) Die Allgemeine Unfallversicherungsanstalt hat im Jahre 1981 an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) einen Betrag von 350 Mill. S zu überweisen. Dieser Betrag ist je zur Hälfte am 20. April und am 20. September 1981 fällig.
-(9) Die Träger der Krankenversicherung, ausgenommen die Versicherungsanstalt der österreichischen Eisenbahnen als Träger der Krankenversicherung für die im § 472 des Allgemeinen Sozialversicherungsgesetzes bezeichneten Personen, haben abweichend von den Bestimmungen des § 444 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes für das Geschäftsjahr 1981
-- a) 1 v.H. der Erträge an Versicherungsbeiträgen an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) zu überweisen,
-- b) die Aufwendungen der Jugendlichen- und Gesundenuntersuchungen einschließlich der Kosten für die Errichtung und den Betrieb der hiezu erforderlichen eigenen Einrichtungen bzw. der Bereitstellung entsprechender Vertragseinrichtungen aus der gesonderten Rücklage zu bestreiten, soweit sie 1 v.H. der Erträge an Versicherungsbeiträgen übersteigen. Erreichen diese Aufwendungen nicht 1 v.H. an Versicherungsbeiträgen, ist der Unterschiedsbetrag dieser gesonderten Rücklage zuzuführen;
-hiebei sind die Erträge an Versicherungsbeiträgen um die gemäß § 447f Abs. 1 bis 4 des Allgemeinen Sozialversicherungsgesetzes zu leistenden Überweisungen zu vermindern. Für die Überweisung nach lit. a ist § 63a des Allgemeinen Sozialversicherungsgesetzes entsprechend anzuwenden. Reicht bei einem Träger der Krankenversicherung die gesonderte Rücklage zur Deckung des Restbetrages der Aufwendungen nach lit. b nicht aus, so sind ihm die übersteigenden Aufwendungen aus der Rücklage des Ausgleichsfonds der Krankenversicherungsträger (§ 447a Abs. 5 des Allgemeinen Sozialversicherungsgesetzes) zur Verfügung zu stellen.
-(10) Abweichend von den Bestimmungen des § 472a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes beträgt in der Krankenversicherung für die im § 472 des Allgemeinen Sozialversicherungsgesetzes bezeichneten Personen für das Geschäftsjahr 1981 der vom Dienstgeber zur Bestreitung von Ausgaben der erweiterten Heilbehandlung zu entrichtende Zuschlag zu den Beiträgen 0,43 v.H. der Beitragsgrundlage.
-(11) Die Versicherungsanstalt der österreichischen Eisenbahnen als Träger der Krankenversicherung für die im § 472 des Allgemeinen Sozialversicherungsgesetzes bezeichneten Personen hat abweichend von den im Zusammenhalt mit § 472b Z. 5 des Allgemeinen Sozialversicherungsgesetzes anzuwendenden Bestimmungen des § 444 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes für das Geschäftsjahr 1981
-- a) 1 v.H. der Erträge an Versicherungsbeiträgen der im § 472a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes bezeichneten gesonderten Rücklage zuzuführen,
-- b) die Aufwendungen der Gesundenuntersuchungen einschließlich der Kosten für die Errichtung und den Betrieb der hiezu erforderlichen eigenen Einrichtungen bzw. der Bereitstellung entsprechender Vertragseinrichtungen aus der im § 444 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes im Zusammenhalt mit § 472b Z. 5 des Allgemeinen Sozialversicherungsgesetzes bezeichneten gesonderten Rücklage zu bestreiten, soweit sie 1 v.H. der Erträge an Versicherungsbeiträgen übersteigen. Erreichen diese Aufwendungen nicht 1 v.H. an Versicherungsbeiträgen, ist der Unterschiedsbetrag dieser gesonderten Rücklage zuzuführen;
-hiebei sind die Erträge an Versicherungsbeiträgen um die gemäß § 447f Abs. 6 des Allgemeinen Sozialversicherungsgesetzes zu leistenden Überweisungen zu vermindern.
-(12) Die gemäß Art. VII Abs. 6 der 34. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 530/1979, am Ende des Geschäftsjahres 1980 erforderliche Höhe der Rücklage gemäß § 447a Abs. 5 des Allgemeinen Sozialversicherungsgesetzes vermindert sich um jene Beträge, die aufgrund des Art. VII Abs. 8 und 11 der 34. Novelle zum Allgemeinen Sozialversicherungsgesetz in diesem Geschäftsjahr den Krankenversicherungsträgern zur Verfügung gestellt werden mußten.
-(13) Die gemäß Abs. 7 am Ende des Geschäftsjahres 1981 erforderliche Höhe der Rücklage gemäß § 447a Abs. 5 des Allgemeinen Sozialversicherungsgesetzes vermindert sich
-- a) um die gemäß Abs. 12 in Abzug gebrachten Beträge und
-- b) um jene Beträge, die gemäß Abs. 9 den Krankenversicherungsträgern zur Verfügung gestellt werden mußten.
+**(Anm.: aus BGBl. Nr. 647/1982, zu BGBl. Nr. 189/1955)**
+(1) Abweichend von den Bestimmungen der §§ 108a, 108e und 108f des Allgemeinen Sozialversicherungsgesetzes betragen für das Jahr 1983 die Richtzahl und der Anpassungsfaktor (§§ 108a bzw. 108f des Allgemeinen Sozialversicherungsgesetzes) je 1,055.
+(2) Abweichend von den Bestimmungen des § 80 Abs. 1 erster Satz des Allgemeinen Sozialversicherungsgesetzes leistet der Bund in der Pensionsversicherung für das Geschäftsjahr 1983 einen Beitrag in der Höhe des Betrages, um den 100,5 vH der Aufwendungen die Erträge übersteigen.
+(3) Die Träger der Pensionsversicherung haben Zuführungen an die Liquiditätsreserve nach § 444a Abs. 2 des Allgemeinen Sozialversicherungsgesetzes für das Geschäftsjahr 1983 nicht vorzunehmen.
+(4) Der Beitrag des Bundes zum Ausgleichsfonds der Krankenversicherungsträger (§ 447a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes) ist für das Geschäftsfahr 1983 nicht zu leisten.
+(5) Der Hauptverband der österreichischen Sozialversicherungsträger hat aus der Rücklage gemäß § 447a Abs. 5 des Allgemeinen Sozialversicherungsgesetzes am 20. September 1983 an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) einen Betrag von 100 Millionen Schilling zu überweisen.
+(6) Die Allgemeine Unfallversicherungsanstalt hat im Jahre 1983 an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) einen Betrag von 150 Millionen Schilling, der am 20. April 1983 fällig ist, und einen Betrag von 250 Millionen Schilling, der am 20. September 1983 fällig ist, zu überweisen.
+(7) Die Versicherungsanstalt der österreichischen Eisenbahnen als Träger der Krankenversicherung für die im § 472 des Allgemeinen Sozialversicherungsgesetzes bezeichneten Personen hat im Jahre 1983 an den Ausgleichsfonds der Pensionsversicherungsträger (§ 447g des Allgemeinen Sozialversicherungsgesetzes) einen Betrag von 4 Millionen Schilling zu überweisen. Dieser Betrag ist am 20. September 1983 fällig.
+(8) Soweit nach den Bestimmungen des Allgemeinen Sozialversicherungsgesetzes die anläßlich der Hauptfeststellung zum 1. Jänner 1979 festgestellten Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei für Zeiträume nach dem 31. Dezember 1982 jeweils auch Erhöhungen dieser Einheitswerte gemäß Art. II Abs. 1 des Bewertungsänderungsgesetzes 1979, BGBl. Nr. 318, zu berücksichtigen.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12161054","since":"1977-01-01"} -->
