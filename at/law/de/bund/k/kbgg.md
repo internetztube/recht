@@ -22,7 +22,7 @@ language_status: "official"
 - 2. der Zuschuss zum Kinderbetreuungsgeld.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40021453","since":"2002-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40042974","since":"2004-01-01","amended_by":"BGBl. I Nr. 58/2003"} -->
 
 **Abschnitt 2**
 **Kinderbetreuungsgeld**
@@ -39,7 +39,7 @@ Vom Erfordernis der Erfüllung der Anwartschaft gemäß Z 1 ist abzusehen, wenn 
 (3) Zeiten der Pflichtversicherung in der Krankenversicherung nach dem GSVG bzw. nach dem BSVG sind Zeiten gemäß Abs. 2 Z 1 gleichzuhalten.
 (4) Für ein Kind ist ein gleichzeitiger Bezug von Kinderbetreuungsgeld durch beide Elternteile ausgeschlossen.
 (5) In Zweifelsfällen hat das Vorrecht auf Kinderbetreuungsgeld derjenige Elternteil, der die Betreuung des Kindes, für das Kinderbetreuungsgeld bezogen wird, überwiegend durchführt.
-(6) Bei Mehrlingsgeburten gebührt Kinderbetreuungsgeld nur für ein Kind.
+(6) Bei Mehrlingsgeburten gebührt Kinderbetreuungsgeld gemäß § 3a nur, wenn die Anspruchsvoraussetzungen nach diesem Bundesgesetz für jedes Mehrlingskind erfüllt sind.
 (7) Auf den Anspruch auf Kinderbetreuungsgeld kann verzichtet werden (§ 5 Abs. 6), wodurch sich der Anspruchszeitraum (§ 8) um den Zeitraum des Verzichts verkürzt. Ein Verzicht ist nur für ganze Kalendermonate möglich.
 
 ## § 3
@@ -48,6 +48,13 @@ Vom Erfordernis der Erfüllung der Anwartschaft gemäß Z 1 ist abzusehen, wenn 
 **Höhe**
 § 3. (1) Das Kinderbetreuungsgeld beträgt 14,53 Euro täglich.
 (2) Werden die im § 7 Abs. 2 vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht nachgewiesen, so beträgt das Kinderbetreuungsgeld ab dem 21. Lebensmonat des Kindes 7,27 Euro täglich.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40042975","since":"2004-01-01","amended_by":"BGBl. I Nr. 58/2003"} -->
+
+**Mehrlingsgeburten**
+§ 3a. (1) Bei Mehrlingsgeburten erhöht sich das Kinderbetreuungsgeld für das zweite und jedes weitere Kind um 50 vH des Betrages gemäß § 3 Abs. 1.
+(2) Werden für das zweite oder weitere Mehrlingskind die im § 7 Abs. 2 vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht nachgewiesen, so reduziert sich der Zuschlag für dieses Mehrlingskind gemäß Abs. 1 ab dem 21. Lebensmonat dieses Kindes um 50 vH.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40021455","since":"2002-01-01"} -->
@@ -78,7 +85,7 @@ Der Anspruch auf Kinderbetreuungsgeld für ein Kind ruht nicht, sofern ein Anspr
 (2) Abs. 1 Z 2 findet keine Anwendung, soweit der Krankenversicherungsträger auf Antrag des Leistungsbeziehers das Ruhen aus berücksichtigungswürdigen Gründen, wie insbesondere aus gesundheitlichen, familiären oder partnerschaftlichen Gründen, nachsieht.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40021458","since":"2002-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40047004","since":"2004-01-01","amended_by":"BGBl. I Nr. 122/2003"} -->
 
 **Mutter-Kind-Pass-Untersuchungen**
 § 7. (1) Im Zusammenhang mit der Geburt eines Kindes sowie der Gewährung des Kinderbetreuungsgeldes hat der Bundesminister für soziale Sicherheit und Generationen ein Mutter-Kind-Pass-Untersuchungsprogramm für die Schwangere und das Kind mittels Verordnung festzulegen und einen Mutter-Kind-Pass aufzulegen. Die Verordnung hat den Umfang, die Art und den Zeitpunkt der ärztlichen Untersuchungen zu bestimmen, wobei auf den jeweiligen Stand der medizinischen Erkenntnisse zur Sicherung der Gesundheit der Schwangeren und des Kindes Bedacht zu nehmen ist. In der Verordnung sind Untersuchungen der Schwangeren und weitere Untersuchungen des Kindes bis zur Vollendung des 62. Lebensmonats vorzusehen. Für den Nachweis der ärztlichen Untersuchungen hat der Mutter-Kind-Pass einen entsprechenden Vordruck zu enthalten.
@@ -86,7 +93,7 @@ Der Anspruch auf Kinderbetreuungsgeld für ein Kind ruht nicht, sofern ein Anspr
 (3) Ungeachtet des Abs. 2 besteht der Anspruch auf Kinderbetreuungsgeld gemäß § 3 Abs. 1, wenn die Vornahme der Untersuchungen aus Gründen, die nicht von den Kindeseltern zu vertreten sind, unterbleibt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40021459","since":"2002-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40047006","since":"2004-01-01","amended_by":"BGBl. I Nr. 122/2003"} -->
 
 **Gesamtbetrag der Einkünfte**
 § 8. (1) Der maßgebliche Gesamtbetrag der Einkünfte (§ 2 Abs. 1 Z 3) ist wie folgt zu ermitteln:
@@ -97,7 +104,7 @@ außer Ansatz. Wird nachgewiesen, in welchem Ausmaß Einkünfte vor Beginn oder 
 (2) Wird auf den Anspruch auf Kinderbetreuungsgeld verzichtet (§ 2 Abs. 7), so bleiben die während der Dauer des Verzichtes erzielten Einkünfte bei der Ermittlung des maßgeblichen Gesamtbetrages der Einkünfte gemäß Abs. 1 außer Ansatz.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40021460","since":"2002-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40047007","since":"2004-01-01","amended_by":"BGBl. I Nr. 122/2003"} -->
 
 **Abschnitt 3**
 **Zuschuss zum Kinderbetreuungsgeld**
@@ -283,7 +290,7 @@ Als versichert im Sinne der Z 2 gelten auch Angehörige, für die Anspruch auf L
 (2) Wenn sich die Zuerkennung oder die Bemessung einer Leistung nach diesem Bundesgesetz nachträglich als gesetzlich nicht begründet herausstellt, ist die Zuerkennung zu widerrufen oder die Bemessung rückwirkend zu berichtigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40021482","since":"2002-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR40047008","since":"2004-01-01","amended_by":"BGBl. I Nr. 122/2003"} -->
 
 **Rückforderung**
 § 31. (1) Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Leistungsbezieher zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn er den Bezug durch unwahre Angaben oder durch Verschweigung maßgebender Tatsachen herbeigeführt hat oder wenn er erkennen musste, dass die Leistung nicht oder nicht in dieser Höhe gebührte.
@@ -306,7 +313,7 @@ Der Bundesminister für soziale Sicherheit und Generationen wird ermächtigt, im
 (2) Dienstgeber (§ 35 ASVG, § 13 B-KUVG) und sonstige meldepflichtige Personen und Stellen (§ 36 ASVG) sind verpflichtet, den Krankenversicherungsträgern alle zur Feststellung des Gesamtbetrages der Einkünfte im Sinne des § 8 erforderlichen Auskünfte zu erteilen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40021484","since":"2002-01-01"} -->
+<!-- {"label":"§ 33","id":"NOR40047009","since":"2004-01-01","amended_by":"BGBl. I Nr. 122/2003"} -->
 
 **Abschnitt 8**
 **Auszahlung der Leistungen**
@@ -339,7 +346,7 @@ Der Bundesminister für soziale Sicherheit und Generationen wird ermächtigt, im
 (8) Der Hauptverband der österreichischen Sozialversicherungsträger hat auf Verlangen die in seinem Wirkungsbereich befindlichen Daten betreffend das Mutter-Kind-Pass-Untersuchungsprogramm dem Bundesminister für soziale Sicherheit und Generationen oder von diesem Bundesminister beauftragten Experten für den ausschließlichen Zweck der Evaluierung des Mutter-Kind-Pass-Untersuchungsprogrammes zur Verfügung zu stellen. Eine Weitergabe personenbezogener Daten ist untersagt.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40021487","since":"2002-01-01"} -->
+<!-- {"label":"§ 36","id":"NOR40042979","since":"2004-01-01","amended_by":"BGBl. I Nr. 58/2003"} -->
 
 **Abschnitt 10**
 **Datenerhebung**
@@ -361,7 +368,7 @@ Der Bundesminister für soziale Sicherheit und Generationen wird ermächtigt, im
 - 2. Dauer des Bezuges;
 - 3. Häufigkeit des Wechsels;
 - 4. Anzahl der Bezieher von Zuschuss;
-- 5. Anzahl der Personen mit Anspruch auf Kinderbetreuungsgeld gemäß § 3 Abs. 2.
+- 5. Anzahl der Personen mit Anspruch auf Kinderbetreuungsgeld gemäß § 3 Abs. 2 und § 3a Abs. 2.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40021488","since":"2002-01-01"} -->
