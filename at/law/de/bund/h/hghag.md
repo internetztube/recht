@@ -228,12 +228,13 @@ Das Entgelt der Dienstnehmer darf aus Anlaß der gemäß den vorstehenden Z 1 od
 § 23. Dienstgeber, die den Vorschriften des § 2 Abs. 1, des § 4, des § 5 Abs. 1, 3 und 4, des § 6 Abs. 1 und 2, des § 7 Abs. 1 sowie der §§ 8 und 22 zuwiderhandeln, werden, sofern die Tat nach anderen Vorschriften nicht einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde im Falle einer Zuwiderhandlung gegen die Vorschrift des § 22 mit einer Geldstrafe bis zu 290 Euro, wobei auch der Versuch strafbar ist, in allen übrigen Fällen mit einer Geldstrafe bis zu 218 Euro bestraft.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12094879","since":"1962-09-01"} -->
+<!-- {"label":"§ 25","id":"NOR40033108","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 **Übergangsbestimmungen.**
 § 25. (1) Die Bestimmungen dieses Bundesgesetzes sind, soweit die Abs. 2 und 3 nichts anderes bestimmen, auch auf Dienstverhältnisse anzuwenden, die bereits im Zeitpunkt seines Inkrafttretens bestehen.
 (2) Die Dauer einer vor Inkrafttreten dieses Bundesgesetzes vereinbarten Probezeit wird durch die Vorschriften dieses Bundesgesetzes nicht berührt.
 (3) Auf die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits bestehenden Dienstverhältnisse finden die Vorschriften über die Ausstellung des Dienstscheines mit der Maßgabe Anwendung, daß der Dienstschein innerhalb eines Monats nach Inkrafttreten dieses Bundesgesetzes auszustellen und auszuhändigen ist.
+(4) § 17 ist auf Dienstverhältnisse, deren vertraglich vereinbarter Beginn nach dem 31. Dezember 2002 liegt, nicht mehr anzuwenden, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, etwas anderes angeordnet wird. Er ist jedoch weiterhin auf Dienstverhältnisse anzuwenden, deren vertraglich vereinbarter Beginn vor dem 1. Jänner 2003 oder dem durch Verordnung festgelegten Zeitpunkt liegt. Soweit eine Vereinbarung gemäß § 47 Abs. 1 und 3 BMVG erfolgt, sind diese Bestimmungen bis zum In-Kraft-Treten dieser Vereinbarung anzuwenden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12094880","since":"1962-09-01"} -->
