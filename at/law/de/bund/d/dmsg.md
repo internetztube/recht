@@ -70,6 +70,12 @@ language_status: "official"
 § 7. (1) Besteht Gefahr, daß Denkmale (vor allem entgegen den Bestimmungen der §§ 4 bis 6) zerstört, verändert oder veräußert werden und dadurch das Interesse der Denkmalpflege wesentlich geschädigt würde, so hat die zuständige Bezirksverwaltungsbehörde auf Antrag des Bundesdenkmalamtes oder - bei Gefahr im Verzug - von Amts wegen die jeweils geeigneten Maßnahmen (einschließlich baulicher Art), Verfügungen und Verbote zur Abwendung dieser Gefahr zu treffen.
 (2) Maßnahmen, Verfügungen und Verbote gemäß Abs. 1 sind, wenn sie sich an einen unbestimmten Personenkreis wenden, durch Verordnung, andernfalls durch Bescheid zu treffen. In diesen Verfahren kommt dem Bundesdenkmalamt Parteistellung zu.
 
+## § 8
+<!-- {"label":"§ 8","id":"NOR12117899","since":"1996-10-01","amended_by":"BGBl. Nr. 785/1996"} -->
+
+§ 8. (1) Zur Vermeidung der Gefährdung und Beeinträchtigung des Bestandes oder Erscheinungsbildes von unbeweglichen Denkmalen durch Veränderung in ihrer Umgebung (zB durch Anbringung von Reklameschildern, Schaukästen, Aufschriften) hat die Bezirksverwaltungsbehörde auf Antrag des Bundesdenkmalamtes oder - bei Gefahr im Verzug - von Amts wegen Verbote zu erlassen.
+(2) Verbote und Anordnungen gemäß Abs. 1 sind, wenn sie sich an einen unbestimmten Personenkreis wenden, durch Verordnung, andernfalls durch Bescheid zu erlassen. In diesen Verfahren kommt dem Bundesdenkmalamt Parteistellung zu.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12117900","since":"1991-01-01","amended_by":"BGBl. Nr. 473/1990"} -->
 
