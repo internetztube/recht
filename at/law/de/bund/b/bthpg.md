@@ -260,13 +260,17 @@ des sich nach § 5 Abs. 6 und 7 ergebenden Betrages für je 5,7 Tage der gemäß
 (3) Die Abs. 1 und 2 sind auch auf die Hinterbliebenen nach den in Abs. 1 angeführten Ballett- und Chormitgliedern anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12107155","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 22","id":"NOR12107236","since":"1993-05-27","amended_by":"BGBl. Nr. 334/1993"} -->
 
 **Wirksamkeitsbeginn.**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. September 1958 in Kraft.
 (2) Die auf Grund dieses Bundesgesetzes zu erlassenden Verordnungen können vom Tage seiner Kundmachung an erlassen werden, treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
 (3) Mit dem Wirksamkeitsbeginn dieses Bundesgesetzes treten die Bundestheaterpensionsverordnung, BGBl. Nr. 440/1922, in der Fassung der Verordnung BGBl. Nr. 84/1926, insoweit im § 19 Abs. 5 nichts anderes bestimmt ist, und die Verordnung der Bundesregierung über die Pensionsüberleitung bei den Bundestheaterbediensteten, BGBl. Nr. 130/1951, außer Kraft.
 (4) § 1 Abs. 4 und § 2a Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
+(5) Es treten in Kraft
+- 1. § 10a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Juli 1993,
+- 2. § 10 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1994,
+- 3. § 6a Abs. 6 und die §§ 17a und 17b samt Überschriften in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1995.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12094457","since":"1958-09-01"} -->
@@ -300,3 +304,16 @@ des sich nach § 5 Abs. 6 und 7 ergebenden Betrages für je 5,7 Tage der gemäß
 (2) Bundestheaterbedienstete, die vor dem Inkrafttreten dieses Bundesgesetzes in ein öffentlich-rechtliches Dienstverhältnis zum Bund aufgenommen wurden oder bei Begründung des in den Abs. 1 und 2 umschriebenen Dienstverhältnisses bereits in einem solchen standen, verlieren drei Monate nach Inkrafttreten dieses Bundesgesetzes die Anwartschaft auf Pensionsversorgung nach diesem Bundesgesetz, wenn ihnen aus beiden Dienstverhältnissen Anwartschaft auf Pensionsversorgung zusteht. Dies gilt nicht, wenn der Dienstnehmer binnen dreier Monate nach Inkrafttreten dieses Bundesgesetzes auf Anwartschaft auf Pensionsversorgung bzw. Emeritierungsbezüge aus dem öffentlich-rechtlichen Dienstverhältnis verzichtet.
 (3) Die einem Bundestheaterbediensteten bereits gewährte Nachsicht gemäß § 3 Abs. 3 dieses Bundesgesetzes in der bisherigen Fassung bleibt unberührt.
 (4) Für Bundestheaterbedienstete, die bei Inkrafttreten dieses Bundesgesetzes bereits das 60. Lebensjahr vollendet haben und im Falle der Versetzung in den Ruhestand von Amts wegen den Anspruch auf Ruhegenuß im Ausmaß der vollen Ruhegenußbemessungsgrundlage bereits erlangt hätten, beträgt der Pensionsbeitrag weiterhin 5 v. H.
+
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR12161567","since":"1993-05-27"} -->
+
+**Artikel XV**
+**(Verfassungsbestimmung)**
+**Erhöhung von Ruhe- und Versorgungsbezügen und die Bemessung von Versorgungsbezügen**
+**(Anm.: aus BGBl. Nr. 334/1993, zu den §§ 6a, 10, 10a, 17a, 17b und 22, BGBl. Nr. 159/1958)**
+- 1. Im Dienstrecht sind die Erhöhungen der Ruhebezüge und der Versorgungsbezüge so zu regeln, daß sie der Aufwertung und der Anpassung der Pensionen in der gesetzlichen Sozialversicherung gleichwertig sind. Zur Herstellung dieser Gleichwertigkeit sind Pensionssicherungsbeiträge festzusetzen.
+- 2. Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist, sofern es sich nicht um eine Erhöhung gemäß Z 1 handelt, dessen sonstiges Einkommen zu berücksichtigen. Soweit es sich bei dieser Bemessung nicht um eine Erhöhung von Versorgungsbezügen auf eine Mindestversorgungsleistung handelt, ist dieses Einkommen nur in dem Ausmaß zu berücksichtigen, als es für Ansprüche oder Anwartschaften aus der Altersversorgung zugrunde zu legen ist.
+- 3. Es treten in Kraft
+  - a) Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Juli 1993,
+  - b) Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1995.
