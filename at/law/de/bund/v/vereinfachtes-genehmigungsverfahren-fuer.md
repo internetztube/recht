@@ -13,7 +13,7 @@ language_status: "official"
 # Vereinfachtes Genehmigungsverfahren für Betriebsanlagen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12086946","since":"1995-11-29","amended_by":"BGBl. Nr. 772/1995"} -->
+<!-- {"label":"§ 1","id":"NOR12088120","since":"1996-10-09","amended_by":"BGBl. Nr. 543/1996"} -->
 
 § 1. Folgende Arten von Betriebsanlagen sind dem vereinfachten Verfahren gemäß § 359b Abs. 1 GewO 1994 zu unterziehen:
 - 1. Betriebsanlagen zur Ausübung des Gastgewerbes gemäß § 142 Abs. 1 Z 2 bis 4 GewO 1994, in denen bis zu
@@ -57,7 +57,7 @@ die nur an Werktagen in der Zeit von 6 Uhr bis 22 Uhr bestimmungsgemäß verwend
 - 26. Anlagen zur Reinigung von Tankeinrichtungen mit höchstens zwei Bearbeitungsplätzen;
 - 27. Anlagen zur Herstellung oder Instandsetzung von Waffen mit höchstens 20 Bearbeitungsplätzen;
 - 28. Anlagen zum Einstellen und Betreuen von höchstens 35 fremden Reittieren;
-- 29. Fernwärmeleitungsnetze zur flächenmäßigen Verteilung von Fernwärme mit einer Betriebstemperatur von höchstens 120 ºC.
+- 29. Fernwärmeleitungsnetze zur flächenmäßigen Verteilung von Fernwärme.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12083815","since":"1994-11-01"} -->
