@@ -77,9 +77,10 @@ language_status: "official"
 (2) Urteile der deutschen Militärgerichte und der SS-Gerichte gelten, gleichviel ob sie innerhalb oder außerhalb der Republik Österreich gefällt worden sind, für das Gebiet dieser Republik als nicht erfolgt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40208160","since":"1946-05-25"} -->
+<!-- {"label":"§ 8","id":"NOR40219772","since":"1947-09-06","amended_by":"BGBl. Nr. 192/1947"} -->
 
-§ 8. Die nach § 7, Abs. (2), zu treffende Entscheidung darüber, ob die Verurteilung als nicht erfolgt gilt, obliegt dem Gerichtshofe erster Instanz, der von Amts wegen oder auf Antrag in nichtöffentlicher Sitzung nach Anhörung des Staatsanwaltes darüber zu erkennen hat.
+§ 8. (1) Die nach § 7, Abs. (2), zu treffende Entscheidung darüber, ob die Verurteilung als nicht erfolgt gilt, obliegt dem Gerichtshofe erster Instanz, der von Amts wegen oder auf Antrag in nichtöffentlicher Sitzung nach Anhörung des Staatsanwaltes darüber zu erkennen hat.
+(2) Sind der Vorsitzende und der Staatsanwalt übereinstimmend der Meinung, daß die Verurteilung als nicht erfolgt zu gelten halbe, so bedarf es keiner Beschlußfassung im Senate.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40208161","since":"1946-05-25"} -->
@@ -110,12 +111,12 @@ In den Fällen, in denen nach Aufhebung von Urteilen der Militär- oder SS-Geric
 (4) Gegen die außerhalb einer Hauptverhandlung ergangenen Entscheidungen der Gerichtshöfe erster Instanz steht die Beschwerde an den Gerichtshof zweiter Instanz offen; sie ist binnen acht Tagen anzubringen und hat aufschiebende Wirkung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40208164","since":"1946-05-25"} -->
+<!-- {"label":"§ 12","id":"NOR40219773","since":"1947-09-06","amended_by":"BGBl. Nr. 192/1947"} -->
 
 **Tilgung.**
 § 12. (1) Auf Ansuchen des Verurteilten sind
 - a) alle Verurteilungen wegen Vergehen oder Übertretungen, sofern der Verurteilte keine Vorstrafe wegen eines Verbrechens oder wegen eines aus Gewinnsucht begangenen Vergehens oder einer solchen Übertretung erlitten hat,
-- b) alle Verurteilungen wegen der in §§ 1 und 2, Abs. (1) und (2), dieses Bundesgesetzes angeführten strafbaren Handlungen,
+- b) alle Verurteilungen wegen der im § 1 angeführten strafbaren Handlungen oder wegen der im § 2, Abs. (1), bezeichneten Verbrechen.
 - c) alle Verurteilungen wegen anderer als der im § 3, Abs. (2), angeführten Verbrechen zu einer drei Jahre nicht übersteigenden Freiheitsstrafe, sofern keine Vorstrafe wegen eines Verbrechens oder wegen eines aus Gewinnsucht begangenen Vergehens oder einer solchen Übertretung vorliegt,
 zu tilgen, wenn die Tat vor dem Befreiungstag, im Falle des § 1 dieses Bundesgesetzes vor dem 25. November 1945 begangen worden ist und der Täter den Schaden nach Kräften gutgemacht hat.
 (2) Unter den vorstehenden Voraussetzungen ist die Tilgung auch allen österreichischen Staatsangehörigen zu gewähren, die von deutschen Gerichten außerhalb der Republik Österreich verurteilt worden sind.
