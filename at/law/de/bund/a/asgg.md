@@ -36,7 +36,7 @@ language_status: "official"
 § 3. In erster Instanz sind die Landesgerichte, für den Sprengel des Landesgerichts für Zivilrechtssachen Wien das Arbeits- und Sozialgericht Wien zur Entscheidung in Arbeits- und Sozialrechtssachen zuständig.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12011264","since":"1987-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR12014949","since":"1996-05-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 **2. Örtliche Zuständigkeiten**
 **1. Unterabschnitt – Arbeitsrechtssachen**
@@ -44,13 +44,14 @@ language_status: "official"
 - 1. in den Fällen der Z 1 bis 3 auch das Gericht, in dessen Sprengel
   - a) der Arbeitnehmer seinen Wohnsitz oder gewöhnlichen Aufenthalt während des Arbeitsverhältnisses hat oder wo er ihn im Zeitpunkt der Beendigung des Arbeitsverhältnisses hatte,
   - b) das Unternehmen seinen Sitz hat,
-  - c) regelmäßig wenigstens ein Teil der Arbeit zu leisten ist oder, sofern das Arbeitsverhältnis beendet ist, zuletzt zu leisten war oder
-  - d) das Entgelt zu zahlen ist oder, sofern das Arbeitsverhältnis beendet ist, zuletzt zu zahlen war;
+  - c) regelmäßig wenigstens ein Teil der Arbeit zu leisten ist oder, sofern das Arbeitsverhältnis beendet ist, zuletzt zu leisten war;
+  - d) das Entgelt zu zahlen ist oder, sofern das Arbeitsverhältnis beendet ist, zuletzt zu zahlen war oder
+  - e) bei grenzüberschreitender Entsendung oder Arbeitskräfteüberlassung aus EWR-Mitgliedstaaten die Arbeit zu leisten ist oder war hinsichtlich der sich aus dem Arbeitsverhältnis während der Dauer der Arbeitsleistung in Österreich ergebenden Ansprüche;
 - 2. in den Fällen der Z 4 nur das Gericht, in dessen Sprengel
   - a) die juristische Person ihren Sitz hat,
   - b) die Ruhegenüsse oder sonstigen Leistungen auszuzahlen sind oder
   - c) der Kläger seinen Wohnsitz oder gewöhnlichen Aufenthalt hat;
-- 3. in den Fällen der Z 5 und 6 nur das Gericht, in dessen Sprengel
+- 3. in den Fällen der Z 5, 5a und 6 nur das Gericht, in dessen Sprengel
   - a) die Bauarbeiter-Urlaubskasse beziehungsweise die Gehaltskasse ihren Sitz oder
   - b) der Kläger seinen Wohnsitz oder gewöhnlichen Aufenthalt hat.
 (2) Das Wahlrecht des Klägers nach Abs. 1 besteht auch in den Fällen, in denen die Rechtsstreitigkeit von einer im § 52 genannten Person geführt wird.
@@ -561,7 +562,7 @@ Zinsen
 § 49a. Die gesetzlichen Zinsen für Forderungen im Zusammenhang mit einem Arbeitsverhältnis (§ 50 Abs. 1) betragen zwei von Hundert pro Jahr über dem am Tag nach dem Eintritt der Fälligkeit geltenden Diskontsatz der Oesterreichischen Nationalbank (§ 48 Abs. 2 Nationalbankgesetz 1984, BGBl. Nr. 50, in der jeweils geltenden Fassung). Beruht aber die Verzögerung der Zahlung auf einer vertretbaren Rechtsansicht des Schuldners, so sind nur die sonstigen Bestimmungen über die gesetzlichen Zinsen anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12015044","since":"1995-01-01","amended_by":"BGBl. Nr. 624/1994"} -->
+<!-- {"label":"§ 50","id":"NOR12015238","since":"1996-05-01","amended_by":"BGBl. Nr. 624/1994"} -->
 
 Gegenstand der Arbeitsrechtssachen
 § 50. (1) Arbeitsrechtssachen sind bürgerliche Rechtsstreitigkeiten
@@ -982,7 +983,7 @@ Ersatz des Aufwandes für Verfahren in Sozialrechtssachen
 § 97. (Anm.: Änderung des IESG)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12015382","since":"1995-02-23","amended_by":"BGBl. Nr. 133/1995"} -->
+<!-- {"label":"§ 98","id":"NOR12015845","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 FÜNFTES HAUPTSTÜCK
 Schluß- und Übergangsbestimmungen
