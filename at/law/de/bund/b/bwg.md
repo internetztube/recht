@@ -535,8 +535,13 @@ ausgenommen sind Beteiligungen von Kreditinstituten an ihrem Zentralinstitut;
 
 **V. Ordnungsnormen**
 **Solvabilität**
-§ 22. (1) Die Eigenmittel jedes Kreditinstitutes und jeder Kreditinstitutsgruppe haben jederzeit zumindest 8 vH der Bemessungsgrundlage zu betragen. Der Bundesminister für Finanzen kann diesen Satz durch Verordnung auf 8,5 vH erhöhen wenn dies im volkswirtschaftlichen Interesse an einem funktionsfähigen Bankwesen gelegen ist. Unabhängig davon darf das bei Konzessionserteilung geforderte Anfangskapital oder die Anfangsdotation nicht unterschritten werden.
-(2) Die gewichteten Aktivposten, die außerbilanzmäßigen Geschäfte und die besonderen außerbilanzmäßigen Finanzgeschäfte bilden die Bemessungsgrundlage für die erforderlichen Eigenmittel. Diese wird wie folgt berechnet:
+§ 22. (1) Kreditinstitute und Kreditinstitutsgruppen haben jederzeit über anrechenbare Eigenmittel in Höhe der Summe der Beträge gemäß den Z 1 bis 4 zu verfügen:
+- 1. 8 vH der Bemessungsgrundlage gemäß Abs. 2; der Bundesminister für Finanzen kann diesen Satz durch Verordnung auf 8,5 vH erhöhen, wenn dies im volkswirtschaftlichen Interesse an einem funktionsfähigen Bankwesen gelegen ist,
+- 2. das Eigenmittelerfordernis für offene Devisenpositionen gemäß § 26 Abs. 1,
+- 3. das Eigenmittelerfordernis gemäß § 22b Abs. 1 und
+- 4. das Eigenmittelerfordernis gemäß § 29 Abs. 4.
+Ungeachtet des Eigenmittelerfordernisses gemäß Z 1 bis 4 haben Kreditinstitute das bei Konzessionserteilung geforderte Anfangskapital oder die geforderte Anfangsdotation als Mindestkapital zu halten.
+(2) Die gewichteten Aktivposten, die außerbilanzmäßigen Geschäfte und die besonderen außerbilanzmäßigen Finanzgeschäfte bilden mit Ausnahme der Positionen, für die das Eigenmittelerfordernis gemäß § 22b Abs. 1 berechnet wird, die Bemessungsgrundlage. Diese wird wie folgt berechnet:
 - 1. Die um Wertberichtigungen gekürzten Buchwerte der Aktivposten sind mit den in Abs. 3 genannten Gewichten zu multiplizieren;
 - 2. für die in Anlage 1 genannten außerbilanzmäßigen Geschäfte - abzüglich hiefür gebildeter Rückstellungen - ist der risikogewichtete Wert gemäß Abs. 4 zu ermitteln;
 - 3. für besondere außerbilanzmäßige Finanzgeschäfte gemäß Anlage 2 sind die potentiellen Kosten von Ersatzkontrakten bei Nichterfüllung durch den Vertragspartner (potentieller Eindeckungsaufwand zuzüglich eines allgemeinen Zuschlages) gemäß Abs. 5 und 6 zu ermitteln; für einzelne Geschäfte gebildete Rückstellungen können von diesem Wert abgezogen werden; diese Kosten werden mit dem zugehörigen Gewicht für den Vertragspartner gemäß Abs. 3 multipliziert, wobei das höchste Gewicht 50 vH beträgt.
@@ -600,40 +605,125 @@ sofern sie bei diesen nicht Eigenmittel darstellen;
 - 3. Posten mit unterdurchschnittlichem Kreditrisiko: 20 vH;
 - 4. Posten mit niedrigem Kreditrisiko: 0 vH.
 Danach werden die gemäß Z 1 bis 4 gewichteten Posten mit dem jeweiligen Gewicht entsprechend dem Verfahren für Aktivposten gemäß Abs. 3 multipliziert. Bei Pensionsgeschäften und Termingeschäften mit Aktivposten sind die Gewichte der betreffenden Aktivposten, bei Haftungen das Gewicht des Hauptschuldners maßgeblich.
-(5) Die besonderen außerbilanzmäßigen Finanzgeschäfte gemäß Anlage 2 sind nach einer der in Abs. 6 genannten Methoden zu gewichten. Die gewählte Methode ist für jede einzelne Währung oder für jede einzelne der in Anlage 2 genannten Geschäftsarten einheitlich anzuwenden. Ein Methodenwechsel ist nur vom Ursprungsrisikoansatz hin zum Marktbewertungsansatz zulässig. Von der Eigenmittelunterlegung sind jene Verträge ausgenommen, die an anerkannten Handelsplätzen gehandelt werden, an denen sie täglichen Einschußsätzen unterworfen sind, und Wechselkursverträge mit einer Ursprungslaufzeit von 14 Kalendertagen oder weniger. Besteht zwischen dem Kreditinstitut und seinem Vertragspartner ein gesonderter zweiseitiger Schuldumwandlungsvertrag, gemäß dem die zu einem bestimmten Zeitpunkt fälligen gegenseitigen Verpflichtungen automatisch mit anderen ähnlichen Verpflichtungen, die zum selben Zeitpunkt fällig sind, laufend in schuldersetzender Weise saldiert werden, so kann das Kreditinstitut den Anspruch aus dem jeweiligen Saldo der Eigenmittelunterlegung zu Grunde legen. Diese Bestimmung ist nur anwendbar, wenn das Kreditinstitut geprüft hat, daß die anzuwendenden Rechtsordnungen und die Vorschriften der zuständigen Aufsichtsbehörden dem nicht entgegenstehen. Der Bankprüfer hat die Zulässigkeit und Richtigkeit der vorgenommenen Kompensationen im bankaufsichtlichen Prüfungsbericht zu bestätigen.
-(6) Folgende Bewertungsmethoden sind zulässig:
-- 1. Marktbewertungsansatz (“marking to market“): In einem ersten Schritt ist für jeden Vertrag ein gegenwärtiger Marktwert zu ermitteln; als positiver Marktwert gilt jener Betrag, den man unter der Fiktion einer Vertragsauflösung als Differenzleistung zu den Marktpreisveränderungen vom Partner erhalten sollte; existiert für einen Vertrag kein liquider Markt, so kann als Marktwert jener rechnerische Wert herangezogen werden, der sich aus der Zugrundelegung von Marktbedingungen ergibt; die Summe aller Verträge mit positiven Marktwerten ergibt den potentiellen Eindeckungsaufwand; danach ist in einem zweiten Schritt für jeden Vertrag zur Erfassung des zukünftigen potentiellen Kreditrisikos ein allgemeiner Zuschlag zu ermitteln, der sich aus der Multiplikation der Nominalwerte aller Verträge mit den folgenden Prozentsätzen errechnet:
+(5) Die besonderen außerbilanzmäßigen Finanzgeschäfte der Anlage 2 sind gemäß dem Marktbewertungs- oder dem Ursprungsrisikoansatz (Abs. 6) und gemäß den Z 1 bis 6 zu gewichten:
+- 1. Die gewählte Methode ist für jede einzelne Währung oder für jede einzelne der in Anlage 2 genannten Geschäftsarten einheitlich anzuwenden;
+- 2. ein Methodenwechsel ist nur vom Ursprungsrisikoansatz hin zum Marktbewertungsansatz zulässig;
+- 3. Kreditinstitute, die § 22b Abs. 2 nicht anwenden, haben alle Geschäfte der Anlage 2 gemäß dem Marktbewertungsansatz zu gewichten, wobei § 22a Abs. 2 auch für jene Geschäfte anzuwenden ist, die nicht dem Wertpapier-Handelsbuch zuzurechnen sind;
+- 4. die in den Z 3 bis 6 der Anlage 2 genannten Geschäfte sind jedenfalls nach dem Marktbewertungsansatz zu gewichten;
+- 5. sieht ein Vertrag mehrfache Zahlungsströme vor, so ist der Nominalwert entsprechend der Risikostruktur des Vertrages anzupassen;
+- 6. folgende besondere außerbilanzmäßige Finanzgeschäfte sind nicht in die Bemessungsgrundlage einzubeziehen:
+  - a) Verträge, die an einer anerkannten Börse gehandelt oder über eine anerkannte Clearingstelle abgewickelt werden, sofern die geforderten Einschüsse täglich anzupassen sind;
+  - b) Wechselkursverträge, ausgenommen Goldverträge, mit einer Ursprungslaufzeit bis zu 14 Kalendertagen.
+(6) Bei Anwendung des Marktbewertungs- und des Ursprungsrisikoansatzes ist wie folgt vorzugehen:
+- 1. Marktbewertungsansatz („marking to market”):
+In einem ersten Schritt ist für jeden Vertrag ein gegenwärtiger Marktwert zu ermitteln; als positiver Marktwert gilt jener Betrag, den man unter der Annahme einer Vertragsauflösung als Differenzleistung zu den Marktpreisveränderungen vom Partner erhalten sollte; existiert für einen Vertrag kein liquider Markt, so kann als Marktwert jener rechnerische Wert herangezogen werden, der sich aus der Zugrundelegung von Marktbedingungen ergibt; die Summe aller Verträge mit positiven Marktwerten ergibt den potentiellen Eindeckungsaufwand; danach ist in einem zweiten Schritt für jeden Vertrag zur Erfassung des zukünftigen potentiellen Kreditrisikos ein allgemeiner Zuschlag zu ermitteln, der sich aus der Multiplikation der Nominalwerte aller Verträge mit den folgenden Hundertsätzen errechnet:
 ---------------------------------------------------------------------
-Restlaufzeit Zinssatz- Wechselkursverträge
-verträge und Verträge gem. Z 3
-bis 5 der Anlage 2
+Restlauf- Zinssatz Wechsel Verträge Edelmetall- Waren-
+zeit- verträge kurs- in verträge, verträge
+und Substanz- ausgenommen und
+Gold- werten Goldverträge Verträge
+verträge gemäß Z 6
+der
+Anlage 2
 ---------------------------------------------------------------------
-höchstens ein Jahr 0 vH 1 vH
-länger als ein Jahr 0,5 vH 5 vH
-Bei Floating/Floating-Zinsswaps („Basis-swaps“ in einer einzigen Währung ist kein allgemeiner Zuschlag zu berechnen; in einem dritten Schritt werden der potentielle Eindeckungsaufwand und der allgemeine Zuschlag addiert; die Summe ist mit jenen Risikogewichten zu multiplizieren, die den jeweiligen Vertragspartnern gemäß Abs. 3 zuzuordnen sind;
+höchstens 0,0 vH 1,0 vH 6,0 vH 7,0 vH 10,0 vH
+ein Jahr
+---------------------------------------------------------------------
+über ein 0,5 vH 5,0 vH 8,0 vH 7,0 vH 12,0 vH
+Jahr
+bis fünf
+Jahre
+---------------------------------------------------------------------
+über 1,5 vH 7,5 vH 10,0 vH 8,0 vH 15,0 vH
+fünf Jahre
+---------------------------------------------------------------------
+  - a) Bei Floating/Floating-Zinsswaps („Basisswaps”) in einer einzigen Währung und mit Zinsanpassungsperioden bis zu sechs Monaten ist kein allgemeiner Zuschlag zu berechnen;
+  - b) bei Verträgen mit mehrfachem Austausch des Nennwertes sind die Hundertsätze mit der Zahl der vertragsgemäßen Restzahlungen zu multiplizieren;
+  - c) bei Verträgen, bei denen das offene Risiko zu festgesetzten Zahlungsterminen ausgeglichen wird und die Vertragsbedingungen neu festgesetzt werden, sodaß der Marktwert des Vertrages zu diesen Terminen gleich Null ist, entspricht die Restlaufzeit gemäß Tabelle der Zeit bis zur nächsten Terminfestsetzung; bei Zinssatzverträgen, die diese Voraussetzungen erfüllen und deren vertragliche Restlaufzeit mehr als ein Jahr beträgt, sind die Nominalwerte zumindest mit 0,5 vH zu gewichten;
+in einem dritten Schritt werden der potentielle Eindeckungsaufwand und der allgemeine Zuschlag addiert; die Summe ist mit jenen Risikogewichten zu multiplizieren, die den jeweiligen Vertragspartnern gemäß Abs. 3 zuzuordnen sind;
 - 2. Ursprungsrisikoansatz:
-In einem ersten Schritt ist der Nominalwert eines jeden Vertrages mit den folgenden Prozentsätzen zu multiplizieren:
+In einem ersten Schritt ist der Nominalwert eines jeden Vertrages mit den folgenden Hundertsätzen zu multiplizieren:
 ---------------------------------------------------------------------
-Ursprungs- Zinssatz- Wechselkursverträge
-laufzeit verträge und Verträge gem. Z 3
-bis 5 der Anlage 2
+Ursprungslauf Zinssatzverträge Wechselkurs- und Goldverträge
 ---------------------------------------------------------------------
-höchstens ein Jahr 0,5 vH 2 vH
-mehr als ein Jahr 1 vH 5 vH
-und nicht mehr als
-2 Jahre
-zusätzliche 1 vH 3 vH
+höchstens
+ein Jahr 0,5 vH 2,0 vH
+---------------------------------------------------------------------
+mehr als ein Jahr
+und nicht mehr
+als zwei Jahre 1,0 vH 5,0 vH
+---------------------------------------------------------------------
+zusätzliche
 Berücksichtigung
 eines jeden
-weiteren Jahres
-Bei Zinssatzverträgen kann entweder die Ursprungs- oder die Restlaufzeit gewählt werden; die gewählte Laufzeitberechnung ist im Monatsausweis anzumerken in einem zweiten Schritt sind die so ermittelten Werte mit dem Gewicht des Vertragspartners gemäß Abs. 3 zu multiplizieren.
+weiteren Jahres 1,0 vH 3,0 vH
+---------------------------------------------------------------------
+Bei Zinssatzverträgen kann die Ursprungs- oder die Restlaufzeit gewählt werden; die gewählte Laufzeitmethode ist im Monatsausweis anzumerken; in einem zweiten Schritt sind die so ermittelten Werte mit dem Gewicht des Vertragspartners gemäß Abs. 3 zu multiplizieren.
+(6a) Vertragliche Netting-Vereinbarungen umfassen bilaterale Schuldumwandlungsverträge und sonstige bilaterale Aufrechnungsvereinbarungen. Ein bilateraler Schuldumwandlungsvertrag liegt vor, wenn gegenseitige Forderungen und Verpflichtungen automatisch so zusammengefaßt werden, daß sich bei jeder Schuldumwandlung ein einziger Nettobetrag ergibt und ein einziger rechtsverbindlicher neuer Vertrag geschaffen wird, der die früheren Verträge erlöschen läßt.
+(6b) Netting-Vereinbarungen können bei Ermittlung des Ausfallsrisikos in besonderen außerbilanzmäßigen Finanzgeschäften bei Erfüllung folgender Bedingungen berücksichtigt werden:
+- 1. Der Vertragspartner ist zum Abschluß einer Netting-Vereinbarung befugt; diese bedarf der Schriftform;
+- 2. die Netting-Vereinbarung schafft hinsichtlich der einbezogenen Geschäfte ein einheitliches Vertragsverhältnis zwischen dem Kreditinstitut und seinem Vertragspartner, sodaß das Kreditinstitut bei Nichterfüllung durch den Vertragspartner auf Grund von Zahlungsunfähigkeit, Konkurs, Liquidation oder ähnlichen Umständen nur das Recht auf Erhalt oder die Verpflichtung zur Zahlung des Saldos der positiven und negativen Marktwerte der einbezogenen Geschäfte hat;
+- 3. das Kreditinstitut verfügt über ein schriftliches Gutachten eines unabhängigen Sachverständigen, das befindet, wonach es das anwendbare Gesetz festlegt oder die zuständigen Gerichte oder Behörden im Streitfall entscheiden würden, daß sich die Ansprüche und Verpflichtungen des Kreditinstitutes aus Netting Vereinbarungen auf die in Z 2 beschriebene Differenz beschränken würden; werden Rahmenverträge verwendet, können die Rechtsauskünfte auch nach Gruppen oder Klassen von Netting Vereinbarungen abgefaßt sein; die Rechtsauskünfte, die dem Bundesminister für Finanzen, der Bundes-Wertpapieraufsicht (BWA) und der Oesterreichischen Nationalbank auf Verlangen vorzulegen sind, haben folgende Rechtsordnungen zu berücksichtigen:
+  - a) das Recht des Staates, in dem der Vertragspartner seinen Sitz hat; falls die ausländische Zweigstelle des Kreditinstitutes oder des Vertragspartners beteiligt ist, auch das Recht des Staates, in dem die Zweigstelle ansässig ist;
+  - b) das Recht, das für die einzelnen einbezogenen Geschäfte maßgeblich ist;
+  - c) das Recht, dem die Verträge oder Vereinbarungen unterliegen, die erforderlich sind, um das vertragliche Netting zu bewirken;
+- 4. das Kreditinstitut hat Verfahren einzurichten, die sicherstellen, daß die Rechtsgültigkeit der Netting Vereinbarungen im Lichte eventueller Änderungen der anzuwendenden Rechtsvorschriften zumindest einmal jährlich überprüft wird;
+- 5. die Verträge dürfen keine Bestimmungen enthalten, wonach eine nicht insolvente Vertragspartei die Möglichkeit hat, nur begrenzte oder keine Zahlungen an die Konkursmasse zu leisten, selbst wenn der Gemeinschuldner eine Nettoforderung hat (Ausstiegsklausel oder „walk-away clause”);
+- 6. dem Kreditinstitut liegen keine Informationen vor, wonach die zuständige ausländische Behörde die Rechtswirksamkeit der Netting-Vereinbarung nach den anzuwendenden Rechtsvorschriften bezweifelt;
+- 7. eine Mitteilung des Bundesministers für Finanzen gemäß Abs. 6c liegt nicht vor.
+(6c) Der Bankprüfer hat die Zulässigkeit und Richtigkeit der Netting-Vereinbarungen sowie die Erfüllung der Bedingungen des Abs. 6b im bankaufsichtlichen Prüfungsbericht zu bestätigen und zu erläutern. Die Oesterreichische Nationalbank hat dem Bundesminister für Finanzen auf Verlangen gutachtliche Äußerungen über die Zulässigkeit und Richtigkeit der Netting-Vereinbarungen sowie die Erfüllung der Bedingungen des Abs. 6b zu erstatten. Die Oesterreichische Nationalbank ist berechtigt, hierüber Informationen und Unterlagen von den zuständigen Behörden im Ausland einzuholen. Bestehen für den Bundesminister für Finanzen auf Grund dieser Ausführungen oder anderer Umstände Zweifel an der Rechtswirksamkeit der Netting-Vereinbarung, so hat er dies dem Kreditinstitut mitzuteilen; das Kreditinstitut hat eine Abschrift dieser Mitteilung dem Vertragspartner zur Verfügung zu stellen.
+(6d) Bei Berücksichtigung einer Netting-Vereinbarung gilt Abs. 6 wie folgt:
+- 1. Bilaterale Schuldumwandlungsverträge und Marktbewertungsansatz:
+die Marktwerte und die Nominalwerte sind unter Berücksichtigung des Schuldumwandlungsvertrages zu ermitteln;
+- 2. bilaterale Schuldumwandlungsverträge und Ursprungsrisikoansatz:
+die Nominalwerte sind unter Berücksichtigung des Schuldumwandlungsvertrages zu ermitteln;
+- 3. sonstige bilaterale Aufrechnungsvereinbarungen und Marktbewertungsansatz:
+  - a) für Verträge, die in die Aufrechnungsvereinbarung einbezogen sind, entspricht der Marktwert (Abs. 6 Z 1) jenem Betrag, der sich aus der Netting-Vereinbarung ergibt; falls aus der Aufrechnung eine Nettoverbindlichkeit entsteht, ist der Marktwert mit Null anzusetzen;
+  - b) bei Ermittlung des zukünftigen potentiellen Kreditrisikos sind heranzuziehen:
+    - aa) bei Devisentermingeschäften und anderen vergleichbaren Verträgen ist der aufgerechnete Nominalwert - ohne Anwendung des Abs. 6e - anzusetzen, wenn dieser den tatsächlichen Geldströmen entspricht und die Forderungen und Verbindlichkeiten in derselben Währung und am selben Wertstellungstag fällig werden;
+    - bb) in allen anderen Fällen die ursprünglichen Nominalwerte, im Ermessen des Kreditinstitutes gewichtet gemäß Abs. 6e;
+- 4. sonstige bilaterale Aufrechnungsvereinbarungen und Ursprungsrisikoansatz:
+  - a) bei Devisentermingeschäften und anderen vergleichbaren Verträgen, bei denen der aufgerechnete Nominalwert den tatsächlichen Geldströmen entspricht und bei denen die Forderungen und Verbindlichkeiten am selben Wertstellungstag und in derselben Währung fällig werden, ist der aufgerechnete Nominalwert heranzuziehen; die Tabelle in Abs. 6 Z 2 ist anzuwenden;
+  - b) für alle anderen in eine Aufrechnungsvereinbarung einbezogenen Verträge ist der Nominalwert jedes einzelnen Vertrages mit den folgenden Hundertsätzen zu multiplizieren:
+---------------------------------------------------------------------
+Ursprungslauf Zinssatzverträge Wechselkurs- und Goldverträge
+---------------------------------------------------------------------
+höchstens
+ein Jahr 0,35 vH 1,50 vH
+---------------------------------------------------------------------
+mehr als ein Jahr
+und nicht
+mehr als zwei Jahre... .0,75 vH 3,75 vH
+---------------------------------------------------------------------
+zusätzliche
+Berücksichtigung
+eines jeden weiteren
+Jahres 0,75 vH 2,25 vH
+---------------------------------------------------------------------
+(6e) In Anwendung des Abs. 6d Z 3 kann das zukünftige potentielle Kreditrisiko nach folgender Gleichung reduziert werden:
+PCE tief red = 0,4 x PCE tief brutto + 0,6 x NGR x PCE tief brutto wobei bedeutet:
+PCE tief red reduzierter Wert für das potentielle künftige
+Kreditrisiko für alle Verträge mit einem bestimmten
+Vertragspartner im Rahmen einer bilateralen
+Aufrechnungsvereinbarung;
+PCE tief brutto die Summe der Werte für potentielle künftige
+Kreditrisiken bei allen Verträgen mit einem
+bestimmten Vertragspartner, die in eine bilaterale
+Aufrechnungsvereinbarung einbezogen sind und
+berechnet werden, indem ihre Nominalwerte mit den in
+der Tabelle in Abs. 6 Z 1 angeführten Hundertsätzen
+multipliziert werden;
+NGR Netto-Brutto-Quotient gemäß Definition des Abs. 6f.
+(6f) Kreditinstitute können den Netto-Brutto-Quotient getrennt oder aggregiert berechnen; eine einmal gewählte Methode ist jedoch beizubehalten.
+- 1. Der Netto-Brutto-Quotient in der getrennten Berechnung ist der Quotient aus dem aufgerechneten Marktwert der Verträge mit einer bestimmten Vertragspartei im Rahmen einer bilateralen Aufrechnungsvereinbarung (Zähler) und der Summe aller Marktwerte der in die Aufrechnungsvereinbarung einbezogenen Verträge mit der gleichen Vertragspartei vor deren Aufrechnung (Nenner);
+- 2. der Netto-Brutto-Quotient gemäß der Aggregationsmethode ist der Quotient aus der Summe der auf bilateraler Basis für alle Vertragsparteien ermittelten aufgerechneten Marktwerte unter Berücksichtigung aller Verträge im Rahmen bilateraler Aufrechnungsvereinbarungen (Zähler) und der Summe der Marktwerte aller in eine Aufrechnungsvereinbarung einbezogenen Verträge vor deren Aufrechnung (Nenner).
 (7) Sofern außerbilanzmäßige Geschäfte oder besondere außerbilanzmäßige Finanzgeschäfte mit ausdrücklichen Haftungen versehen sind, können sie so gewichtet werden, als ob sie für den Haftenden eingegangen worden wären. Ist ein möglicher Ausfall aus diesen Geschäften im vollen Umfang durch einen als Sicherheit dienenden Wert abgesichert, der in Abs. 3 Z 1 lit. g und h oder in Abs. 3 Z 2 lit. g und l oder in der Verordnung des Bundesministers für Finanzen gemäß Abs. 3 Z 7 genannt ist, dann sind entsprechend der Sicherheit deren Gewichte anzuwenden.
 (8) Werden Aktivposten, außerbilanzmäßige Geschäfte oder besondere außerbilanzmäßige Finanzgeschäfte auf Grund einer ausdrücklichen Haftung oder einer entsprechenden Sicherheit niedriger gewichtet, so gilt das niedrigere Gewicht nur für den Teil, der durch die Haftung oder die entsprechende Sicherheit im vollem Umfang gesichert ist.
 (9) Abweichend zu Abs. 3 können Forderungen an Regionalregierungen und örtliche Gebietskörperschaften der Mitgliedstaaten unter den Voraussetzungen der Z 1 und 2 mit 0 vH gewichtet werden. Dies gilt auch für außerbilanzmäßige Geschäfte, die für diese entstehen, sowie für Forderungen anderer und für zugunsten anderer entstandene außerbilanzmäßige Geschäfte, die durch die betreffenden Regionalregierungen und örtlichen Gebietskörperschaften garantiert werden:
 - 1. Ein Mitgliedstaat hat gemäß Art. 7 der Richtlinie 89/647/EWG ein Gewicht von 0 vH für die jeweilige eigene Regionalregierung oder örtliche Gebietskörperschaft festgelegt und
 - 2. die Europäische Kommission hat dies dem Bundesministerium für Finanzen mitgeteilt.
 (10) Der Bundesminister für Finanzen kann durch Verordnung nachfolgende Bestimmungen ändern, wenn dies auf Grund von inhaltlich ausreichend bestimmten Verpflichtungen der Republik Österreich, die sich aus dem Beitritt zur Europäischen Union ergeben, erforderlich ist:
-- 1. Die vorübergehende Herabsetzung des Hundertsatzes gemäß Abs. 1 oder der in Abs. 3 vorgesehenen Gewichte zur Berücksichtigung von besonderen Situationen;
+- 1. Die vorübergehende Herabsetzung des Hundertsatzes gemäß Abs. 1 Z 1 oder der in Abs. 3 vorgesehenen Gewichte zur Berücksichtigung von besonderen Situationen;
 - 2. die Definition der Zone A (§ 2 Z 18);
 - 3. die Liste der multilateralen Entwicklungsbanken (Anlage 3);
 - 4. die Änderung der in Abs. 3 genannten Aktivposten zur Berücksichtigung der Entwicklungen auf den Finanzmärkten;
@@ -1244,12 +1334,29 @@ eine ordnungsgemäße Erfassung der Risikopositionen nicht mehr gewährleistet e
 <!-- {"label":"§ 27","id":"NOR12055630","since":"1998-01-01","amended_by":"BGBl. Nr. 753/1996"} -->
 
 **Großveranlagungen**
-§ 27. (1) Kreditinstitute und Kreditinstitutsgruppen haben das besondere bankgeschäftliche Risiko einer Großveranlagung jederzeit angemessen zu begrenzen.
-(2) Eine Großveranlagung liegt vor, wenn die gemäß den Z 1 bis 4 berechneten Aktivposten, außerbilanzmäßigen Geschäfte und besonderen außerbilanzmäßigen Finanzgeschäfte bei einem Kunden oder bei einer Gruppe verbundener Kunden 10 vH der anrechenbaren Eigenmittel des Kreditinstitutes bzw. der anrechenbaren konsolidierten Eigenmittel der Kreditinstitutsgruppe erreichen und mindestens sieben Millionen S betragen. Bei der Berechnung der Großveranlagung sind anzusetzen:
-- 1. Die im § 22 Abs. 3 genannten Aktivposten und außerbilanzmäßigen Geschäfte gemäß Anlage 1 zu § 22 mit 100 vH gewichtet;
-- 2. die in der Anlage 2 zu § 22 genannten besonderen außerbilanzmäßigen Finanzgeschäfte nach einer der Methoden des § 22 Abs. 6 berechnet, es unterbleibt jedoch die Vertragspartnergewichtung;
-- 3. nicht zu berücksichtigen sind bei Wechselkursgeschäften jene Kredite, die im Rahmen des üblichen Abrechnungsverfahrens für einen Zeitraum von 48 Stunden nach Leistung der Zahlung vergeben werden und bei Wertpapiergeschäften jene Kredite, die im Rahmen des üblichen Abrechnungsverfahrens für einen Zeitraum von fünf Arbeitstagen nach Leistung der Zahlung oder nach Lieferung der Wertpapiere vergeben werden, wobei der frühere Termin maßgeblich ist;
-- 4. Aktivposten sind unter Abzug der Wertberichtigungen anzusetzen, für außerbilanzmäßige Geschäfte und besondere außerbilanzmäßige Finanzgeschäfte gebildete Rückstellungen sind abzuziehen.
+§ 27. (1) Kreditinstitute und Kreditinstitutsgruppen haben das besondere bankgeschäftliche Risiko einer Großveranlagung jederzeit angemessen zu begrenzen. Ergänzend haben Kreditinstitute, die § 22b Abs. 2 nicht anwenden, das potentielle Veranlagungsrisiko aus Übernahmegarantien für Wertpapiere besonders zu berücksichtigen.
+(2) Eine Großveranlagung liegt vor, wenn die gemäß den Z 1 bis 4 berechneten Posten bei einem Kunden oder bei einer Gruppe verbundener Kunden 10 vH der anrechenbaren Eigenmittel des Kreditinstitutes bzw. der anrechenbaren konsolidierten Eigenmittel der Kreditinstitutsgruppe erreichen und mindestens sieben Millionen Schilling betragen. Bei der Berechnung der Großveranlagung sind anzusetzen:
+- 1. Die im § 22 Abs. 3 genannten Aktivposten mit ihren Buchwerten nach Abzug von Wertberichtigungen;
+- 2. die außerbilanzmäßigen Geschäfte gemäß Anlage 1 zu § 22 mit 100 vH gewichtet;
+- 3. die besonderen außerbilanzmäßigen Finanzgeschäfte der Anlage 2 zu § 22, berechnet nach einer der Methoden des § 22 Abs. 6, ohne Berücksichtigung der Vertragspartnergewichtung;
+- 4. die Positionen des Wertpapier-Handelsbuches mit den Werten gemäß lit. a bis e, soweit das Kreditinstitut § 22b Abs. 2 nicht anwendet:
+  - a) der Überschuß der Kaufpositionen über die Verkaufspositionen in allen von dem betreffenden Kunden begebenen Finanzinstrumenten, wobei
+    - aa) die Nettoposition in jedem dieser Instrumente nach den Verfahren der §§ 22d und 22e zu ermitteln ist,
+    - bb) Aktienindex-Terminkontrakte in die einzelnen Substanzwertpositionen des Index aufzuschlüsseln sind, wenn dieses Wahlrecht auch bei Ermittlung des Positionsrisikos ausgeübt wurde,
+    - cc) bei Übernahmegarantien die gewichteten Nettopositionen gemäß § 22k herangezogen werden können und
+    - dd) ein Überschuß der Verkaufspositionen über die Kaufpositionen nicht mit anderen Veranlagungen bei dem Kunden ausgleichbar ist;
+  - b) das Abwicklungsrisiko, gewichtet nach den Methoden des § 22l Z 1 oder 2,
+  - c) Vorleistungen gemäß § 22m, jedoch ohne die Vertragspartnergewichtung,
+  - d) die Summe der positiven Überschußbeträge bei Geschäften gemäß § 22n, jedoch ohne die Vertragspartnergewichtung, und
+  - e) Posten gemäß § 22o, wobei
+    - aa) Aktivposten und außerbilanzmäßige Geschäfte gemäß Anlage 1 zu § 22 mit 100 vH zu gewichten sind und
+    - bb) besondere außerbilanzmäßige Finanzgeschäfte nach einer der Methoden des § 22 Abs. 6 bewertet werden, jedoch die Vertragspartnergewichtung unterbleibt.
+(2a) Bei Berechnung der Großveranlagung sind nicht zu berücksichtigen: 1. Außerbilanzmäßige Geschäfte und besondere außerbilanzmäßige
+Finanzgeschäfte insoweit hierfür Rückstellungen gebildet wurden;
+- 2. Aktivposten, außerbilanzmäßige Geschäfte und besondere außerbilanzmäßige Finanzgeschäfte gemäß Abs. 2 Z 1 bis 3, sofern sie in Abs. 2 Z 4 erfaßt sind;
+- 3. bei Wechselkursgeschäften jene Kredite, die im Rahmen des üblichen Abrechnungsverfahrens für einen Zeitraum von 48 Stunden nach Leistung der Zahlung vergeben werden;
+- 4. bei Wertpapiergeschäften jene Kredite, die im Rahmen des üblichen Abrechnungsverfahrens für einen Zeitraum von fünf Arbeitstagen nach Leistung der Zahlung oder nach Lieferung der Wertpapiere vergeben werden, wobei der frühere Termin maßgeblich ist.
+(2b) Die Veranlagungen bei einer Gruppe verbundener Kunden (Abs. 4) sind durch Addition der gemäß Abs. 2 und 2a berechneten Werte der Einzelkunden der Gruppe zu ermitteln.
 (3) Für die Anwendung des Abs. 7 sind die gemäß Abs. 2 ermittelten Werte mit einem Gewicht von 100 vH zu versehen, sofern sie nicht gemäß den Z 1 bis 4 gesondert zu gewichten sind:
 - 1. Gewicht Null:
   - a) Großveranlagungen beim Bund, den Ländern, den Gemeinden, Zentralregierungen und Zentralbanken der Zone A und bei den Europäischen Gemeinschaften; hinsichtlich der Länder und Gemeinden hat der Bundesminister für Finanzen die Europäische Kommission zu unterrichten; Großveranlagungen bei Regionalregierungen eines Mitgliedstaates können mit Gewicht Null versehen werden, wenn der betreffende Mitgliedstaat für diese Forderungen ein Gewicht von Null gemäß Art. 4 Abs. 8 der Richtlinie 92/121/EWG nach seinem nationalen Recht vorgesehen hat;
@@ -1818,7 +1925,13 @@ Ausschließungsgründe liegen insbesondere vor, wenn:
 - 2. die rechtzeitige und vollständige Erfüllung der §§ 21 bis 27, 29 und 32 Abs. 9 sowie 73 Abs. 1 und 75;
 - 2a. die Einhaltung der §§ 10 bis 18 WAG;
 - 3. die Einhaltung der sonstigen Vorschriften dieses Bundesgesetzes und der anderen für Kreditinstitute wesentlichen Rechtsvorschriften;
-- 4. die Einhaltung des § 230a ABGB, der §§ 66 und 67 sowie der gemäß § 68 Abs. 2 erlassenen Verordnung.
+- 4. die Einhaltung des § 230a ABGB, der §§ 66 und 67 sowie der gemäß § 68 Abs. 2 erlassenen Verordnung;
+- 5. die Zuordnung von Positionen in das Wertpapier-Handelsbuch sowie etwaige Umbuchungen gemäß den internen Kriterien für deren Einbeziehung in das Wertpapier-Handelsbuch;
+- 6. bei Kreditinstituten, die § 22b Abs. 2 nicht anwenden,
+  - a) die Kriterien für die Festlegung der qualifizierten Aktiva;
+  - b) die Verfahren zur Ermittlung des Marktpreises gemäß § 22a Abs. 2;
+  - c) das Modell der Bewertung von Optionen, insbesondere die Festlegung der Volatilitäten und der sonstigen Parameter für die Ermittlung des Delta-Faktors gemäß § 22e Abs. 2;
+  - d) die Ermittlung der sonstigen, mit Optionen verbundenen Risiken gemäß § 22e Abs. 3.
 (5) Das Ergebnis dieser Prüfung ist in einen gesonderten bankaufsichtlichen Prüfungsbericht aufzunehmen. Dieser Bericht ist den Geschäftsleitern, den nach Gesetz oder Satzung bestehenden Aufsichtsorganen der Kreditinstitute gleichzeitig mit dem Prüfungsbericht über den Jahresabschluß so zeitgerecht zu übermitteln, daß die Vorlagefrist des § 44 Abs. 1 eingehalten werden kann.
 (6) Der Bankprüfer hat die Angaben gemäß § 44 Abs. 4 von Zweigstellen von Kreditinstituten gemäß § 9 Abs. 1 und Finanzinstituten gemäß § 11 Abs. 1 und § 13 Abs. 1, die Tätigkeiten gemäß § 1 Abs. 1 Z 2 bis 8, 11 und 15 bis 17 in Österreich erbringen, zu prüfen. Die Prüfung hat zu umfassen:
 - 1. die Richtigkeit und Übereinstimmung mit dem Jahresabschluß (§ 44 Abs. 3);
@@ -2355,10 +2468,9 @@ berechtigt sind, verwendet werden; Kreditinstitute nach Z 2 dürfen Worte, die d
 - 1. 2 vH der Unterschreitung der erforderlichen Eigenmittel gemäß § 22 Abs. 1 in Verbindung mit § 103, gerechnet pro Jahr für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes;
 - 2. 5 vH über der jeweiligen Bankrate der Unterschreitung der flüssigen Mittel ersten Grades gemäß § 25 Abs. 7, gerechnet pro Jahr, für 30 Tage; von dem Fehlbetrag auf das erforderliche Ausmaß an flüssigen Mitteln ersten Grades sind die Beträge, mit denen das Kreditinstitut sein Mindestreserve-Soll (§ 43 Abs. 7 des Nationalbankgesetzes) unterschreitet, abzusetzen;
 - 3. 2 vH der Unterschreitung der flüssigen Mittel zweiten Grades gemäß § 25 Abs. 12, gerechnet pro Jahr, für 30 Tage;
-- 4. 1 vH der Überschreitung der offenen Positionen gemäß § 26 Abs. 1, gerechnet pro Jahr, für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes;
-- 5. 0,5 vH der Überschreitung der offenen Positionen gemäß § 26 Abs. 2 und 3, gerechnet pro Jahr, für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes;
+- 4. 1 vH der Überschreitung der offenen Devisenpositionen gemäß § 26 Abs. 5, gerechnet pro Jahr, für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes;
+- 5. 0,5 vH der Überschreitung der offenen Fristigkeitspositionen gemäß § 26a Abs. 2 und 3, gerechnet pro Jahr, für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes;
 - 6. 2 vH der Überschreitung der Großveranlagungsgrenzen gemäß § 27 Abs. 7 in Verbindung mit § 103, gerechnet pro Jahr, für 30 Tage, ausgenommen bei Aufsichtsmaßnahmen nach § 70 Abs. 2 oder bei Überschuldung des Kreditinstitutes.
-- 7. 2 vH der Überschreitung der Grenzen für Beteiligungen gemäß § 29 Abs. 1 und 2 in Verbindung mit § 103, gerechnet pro Jahr, für 30 Tage, soweit sie nicht gemäß § 29 Abs. 4 durch Eigenmittel abgedeckt werden.
 (2) Die nach Abs. 1 zu zahlenden Zinsen sind an den Bund abzuführen.
 
 ## § 98
