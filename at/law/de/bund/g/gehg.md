@@ -22,6 +22,16 @@ language_status: "official"
 (2) Soweit in diesem Bundesgesetz von Beamten gesprochen wird, sind darunter die Bundesbeamten des Dienststandes zu verstehen.
 (3) Der Abschnitt I dieses Bundesgesetzes findet auf alle Beamten Anwendung, soweit nicht in den folgenden Abschnitten etwas anderes bestimmt ist.
 
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR12095213","since":"1966-07-13","amended_by":"BGBl. Nr. 109/1966"} -->
+
+Ersatz zu Unrecht empfangener Leistungen
+§ 13a. (1) Zu Unrecht empfangene Leistungen (Übergenüsse) sind, soweit sie nicht im guten Glauben empfangen worden sind, dem Bund zu ersetzen.
+(2) Die rückforderbaren Leistungen sind durch Abzug von den nach diesem Bundesgesetz gebührenden Leistungen hereinzubringen; hiebei können Raten festgesetzt werden. Bei der Festsetzung der Raten ist auf die wirtschaftlichen Verhältnisse des Ersatzpflichtigen Rücksicht zu nehmen. Ist die Hereinbringung durch Abzug nicht möglich, so ist der Ersatzpflichtige zum Ersatz zu verhalten. Leistet der Ersatzpflichtige nicht Ersatz, so sind die rückforderbaren Leistungen nach den Vorschriften des Verwaltungsvollstreckungsgesetzes 1950, BGBl. Nr. 172, hereinzubringen.
+(3) Die Verpflichtung zum Ersatz ist auf Verlangen mit Bescheid festzustellen.
+(4) Soweit die Ersatzforderung des Bundes durch Abzug hereinzubringen ist, geht sie den Forderungen anderer Personen vor.
+(5) Aus berücksichtigungswürdigen Gründen kann die Rückzahlung gestundet werden. Von der Hereinbringung rückforderbarer Leistungen kann vom zuständigen Bundesministerium im Einvernehmen mit dem Bundesministerium für Finanzen Abstand genommen werden, wenn die Hereinbringung eine besondere Härte bedeuten würde oder wenn das Verfahren zur Hereinbringung mit Kosten und Weiterungen verbunden wäre, die in keinem Verhältnis zum Rückforderungsbetrag stehen würden.
+
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12094258","since":"1956-02-01"} -->
 
