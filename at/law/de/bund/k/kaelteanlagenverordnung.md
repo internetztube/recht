@@ -12,6 +12,22 @@ language_status: "official"
 
 # Kälteanlagenverordnung
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12095986","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+
+**ABSCHNITT 1**
+**Allgemeine Bestimmungen**
+**Geltungsbereich**
+§ 1. (1) Die Bestimmungen dieser Verordnung gelten, soweit sie den Schutz der Arbeitnehmer regeln, für Betriebsstätten im Sinne des § 2 Abs. 3 des Arbeitsinspektionsgesetzes 1993, BGBl. Nr. 27, sowie für Betriebe, auf die das Bundesgesetz über die Verkehrs-Arbeitsinspektion, BGBl. Nr. 100/1988, anzuwenden ist, in denen Kälteanlagen mit einem Füllgewicht des Kältemittels von mehr als 1,5 kg verwendet werden, sofern andere Kältemittel als Luft oder Wasser verwendet werden.
+(2) Die Bestimmungen dieser Verordnung über den Schutz der Nachbarschaft gelten nur für solche Betriebe der im Abs. 1 genannten Art, deren Betriebsanlage einer Genehmigung nach dem III. Hauptstück der Gewerbeordnung bedarf.
+(3) Soweit in dieser Verordnung von Dienstnehmern gesprochen wird, sind darunter auch Lehrlinge zu verstehen.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12095987","since":"1995-01-01"} -->
+
+Anwendung der Allgemeinen Dienstnehmerschutzverordnung
+§ 2. (Anm.: Aufgehoben durch Art. I § 124 Abs. 3 Z 9, BGBl. Nr. 450/1994.)
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12095988","since":"1973-01-01","amended_by":"BGBl. Nr. 234/1972"} -->
 
@@ -32,6 +48,15 @@ language_status: "official"
 - a) Zur Gruppe 1 gehören Kältemittel, die nicht brennbar sind und keine oder nur eine geringe toxische Wirkung ausüben, wie Kohlendioxid oder fluorierte Chlor-Kohlenwasserstoffe der Paraffinreihe (Freon, Frigen oder andere Handelsbezeichnungen);
 - b) zur Gruppe 2 gehören Kältemittel, deren Gemische mit Luft eine untere Explosionsgrenze von 3,5 Volumsprozent und mehr haben, sowie Kältemittel mit toxischer oder ätzender Wirkung, wie Methylchlorid, Äthylchlorid, Ammoniak oder Schwefeldioxid;
 - c) zur Gruppe 3 gehören Kältemittel, deren Gemische mit Luft eine untere Explosionsgrenze von weniger als 3,5 Volumsprozent haben, wie Äthan, Äthylen, Propan oder Butan.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12095990","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+
+**ABSCHNITT 2**
+**Anforderungen an Kälteanlagen**
+**Allgemeine Grundsätze**
+§ 5. (1) Kälteanlagen müssen in bezug auf die verwendeten Baustoffe, ihre Bauart, Ausführung und Ausrüstung den anerkannten Regeln der Technik insoweit entsprechen, als diese auch dem Schutz des Lebens und der Gesundheit der Dienstnehmer oder dem Schutz der Nachbarschaft dienen.
+(Anm.: Abs. 2 aufgehoben durch Art. I § 124 Abs. 3 Z 8, BGBl. Nr. 450/1994.)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12095991","since":"1973-01-01","amended_by":"BGBl. Nr. 234/1972"} -->
@@ -195,6 +220,14 @@ language_status: "official"
 **Kältemittelvorräte**
 § 24. Vorräte an Kältemitteln für Kälteanlagen müssen in einem geeigneten, lüftbaren und abgesonderten Raum gelagert werden. Gasflaschen sind gegen Umfallen und in gefülltem Zustand auch gegen Wärmeeinwirkung zu sichern; bei der Lagerung sind Vorkehrungen zu treffen, durch die eine Verwechslung von Gasflaschen vermieden wird.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR12096010","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+
+**ABSCHNITT 5**
+**Schluß- und Übergangsbestimmungen**
+**Aushang**
+(Anm.: § 25 aufgehoben durch Art. I § 124 Abs. 3 Z 9, BGBl. Nr. 450/1994.)
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12096011","since":"1973-01-01","amended_by":"BGBl. Nr. 234/1972"} -->
 
@@ -203,8 +236,21 @@ language_status: "official"
 (3) Wenn es zum Schutz der Nachbarschaft erforderlich ist, kann die Gewerbebehörde bei der Genehmigung eines Betriebes, der unter die Bestimmungen des § 1 Abs. 1 und 2 dieser Verordnung fällt, gemäß dem III. Hauptstück der Gewerbeordnung Maßnahmen vorschreiben, die über die Vorschriften dieser Verordnung hinausgehen.
 (4) Die Gewerbebehörde kann bei der Genehmigung eines Betriebes, der unter die Bestimmungen des § 1 Abs. 1 und 2 dieser Verordnung fällt, gemäß dem III. Hauptstück der Gewerbeordnung auch andere als in dieser Verordnung vorgeschriebene Vorkehrungen bedingen, wenn und soweit die Belange des Nachbarschaftsschutzes dies zulassen und die Belange des Dienstnehmerschutzes nicht beeinträchtigt werden.
 
+## § 27
+<!-- {"label":"§ 27","id":"NOR12096012","since":"1995-01-01"} -->
+
+Behördenzuständigkeit
+§ 27. (Anm.: Aufgehoben durch Art. I § 124 Abs. 3 Z 8, BGBl. Nr. 450/1994.)
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12096013","since":"1973-01-01","amended_by":"BGBl. Nr. 234/1972"} -->
 
 **Strafbestimmungen**
 § 28. Übertretungen der Vorschriften dieser Verordnung werden nach Maßgabe der Vorschriften der Gewerbeordnung geahndet.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12096014","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
+
+**Übergangsbestimmungen**
+§ 29. (Anm.: Abs. 1 aufgehoben durch Art. I § 124 Abs. 3 Z 8, BGBl. Nr. 450/1994.)
+(2) Die Bestimmungen dieser Verordnung über den Schutz der Nachbarschaft finden auf bestehende, bereits genehmigte Betriebsanlagen nur insofern Anwendung, als die hiedurch erforderlichen Änderungen der Anlage ohne wesentliche Beeinträchtigung der erworbenen Rechte durchführbar sind.
