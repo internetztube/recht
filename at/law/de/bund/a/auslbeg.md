@@ -77,6 +77,17 @@ Sicherungsbescheinigung
 (4) Wird dem Antrag nicht oder nicht zur Gänze stattgegeben, ist darüber mit Bescheid abzusprechen.
 (5) Die Sicherungsbescheinigung kann widerrufen werden, wenn sich die nach § 4 Abs. 1, 2 oder 6 oder Abs. 3 Z 4 zu würdigenden Umständen wesentlich ändern.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR12097742","since":"1991-01-24","amended_by":"BGBl. Nr. 36/1991"} -->
+
+Kontingente
+§ 12. (1) (Anm.: aufgehoben durch VfGH, BGBl. Nr. 36/1991)
+(2) Der Bundesminister für soziale Verwaltung kann, sofern es die allgemeine Arbeitsmarkt- und Wirtschaftslage zuläßt, für bestimmte örtliche oder fachliche Bereiche sowie für bestimmte Zeiträume durch Verordnung Kontingente für die Beschäftigung von Ausländern festsetzen oder festgesetzte Kontingente ändern.
+(3) Auf Kontingente sind unbeschadet des § 18 Abs. 11 anzurechnen
+- a) die während der Laufzeit erteilten Beschäftigungsbewilligungen, ausgenommen jene für Lehrlinge,
+- b) die während der Laufzeit ausgestellten Sicherungsbescheinigungen, ausgenommen jene für Lehrlinge, und
+- c) die während der Laufzeit gemeldeten, auf Grund einer Arbeitserlaubnis eingegangenen Arbeitsverhältnisse.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12097744","since":"1990-10-01","amended_by":"BGBl. Nr. 450/1990"} -->
 
