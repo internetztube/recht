@@ -110,7 +110,7 @@ ausgestellt wurde, mit dem eine Ausbildung in einem gehobenen medizinisch-techni
 (2) Die Zulassung zur Berufsausübung ist an die Bedingung
 - 1. der erfolgreichen Absolvierung wahlweise eines Anpassungslehrganges oder einer Eignungsprüfung oder
 - 2. des Nachweises von Berufserfahrung
-zu knüpfen, wenn sich die absolvierte Ausbildung wesentlich von der entsprechenden österreichischen Ausbildung unterscheidet. Zur Beurteilung der ausländischen Ausbildung kann erforderlichenfalls ein Sachverständigengutachten eingeholt werden.
+zu knüpfen, wenn sich die absolvierte Ausbildung unter Berücksichtigung der im Rahmen der Berufserfahrung erworbenen Kenntnisse wesentlich von der entsprechenden österreichischen unterscheidet. Zur Beurteilung der ausländischen Ausbildung kann erforderlichenfalls ein Sachverständigengutachten eingeholt werden.
 (3) Ein Anpassungslehrgang ist die Ausübung des jeweiligen gehobenen medizinisch-technischen Dienstes in Österreich unter der Verantwortung eines (einer) qualifizierten Berufsangehörigen. Der Anpassungslehrgang hat mit einer Zusatzausbildung einherzugehen, sofern diese fachlich erforderlich ist. Der Anpassungslehrgang ist zu bewerten.
 (4) Eine Eignungsprüfung ist eine ausschließlich die beruflichen Kenntnisse und Fähigkeiten des (der) Antragstellers(in) betreffende Prüfung, in Österreich den jeweiligen gehobenen medizinisch-technischen Dienst auszuüben.
 (5) Der (Die) Antragsteller(in) hat neben dem Diplom insbesondere einen Nachweis der für die Erfüllung der Berufspflichten notwendigen körperlichen und geistigen Eignung sowie der Vertrauenswürdigkeit vorzulegen.
