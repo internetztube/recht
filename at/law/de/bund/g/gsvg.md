@@ -132,6 +132,16 @@ soweit dies nach den wirtschaftlichen Verhältnissen des Versicherten bzw. in de
 Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels der jährlich tatsächlich zufließenden Unterhaltsleistung, wenn die berechnete Unterhaltsforderung der Höhe nach trotz durchgeführter Zwangsmaßnahmen einschließlich gerichtlicher Exekutionsführung uneinbringlich oder die Verfolgung eines Unterhaltsanspruches in dieser Höhe offenbar aussichtslos ist.
 (4) Die Weiterversicherten haben für die Dauer der Versicherung einen Beitrag (Zusatzbeitrag) zu entrichten, der mit dem für Pflichtversicherte geltenden Beitragssatz (Zusatzbeitragssatz) zu bemessen ist.
 
+## § 32
+<!-- {"label":"§ 32","id":"NOR12098503","since":"1992-01-01","amended_by":"BGBl. Nr. 336/1993"} -->
+
+**Beiträge zur Familienversicherung in der Krankenversicherung**
+§ 32. (1) Versicherte, die gemäß § 10 eine Familienversicherung abgeschlossen haben, haben für die Dauer dieser Versicherung den Beitrag nach Maßgabe des Abs. 2 zu entrichten (Familienbeitrag).
+(2) Der Beitrag gemäß Abs. 1 beträgt für Familienangehörige im Sinne des § 10 Abs. 1
+- a) vor Vollendung des 18. Lebensjahres 25 vH,
+- b) nach Vollendung des 18. Lebensjahres 100 vH,
+des jeweiligen Beitrages (Zusatzbeitrages) des Pflichtversicherten. Hiebei sind für pflichtversicherte Pensionisten (§ 3 Abs. 1) die für Pflichtversicherte gemäß § 27 Abs. 1 Z 1 und § 27a geltenden Beitragshundertsätze auf die Pension einschließlich der Zuschüsse und Ausgleichszulagen anzuwenden.
+
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12098512","since":"1981-01-01","amended_by":"BGBl. Nr. 586/1980"} -->
 
@@ -310,6 +320,19 @@ gewährt werden.
 (3) Mittel der Krankenversicherung können auch zur Förderung und Unterstützung von gemeinnützigen Einrichtungen, die der Verhütung oder Früherkennung von Krankheiten, der Verhütung von Unfällen, ausgenommen Arbeitsunfälle, der Sicherstellung der Leistung ärztlicher Hilfe oder der Betreuung von Kranken dienen, sowie zur Förderung der Niederlassung von Vertragsärzten in medizinisch schlecht versorgten Gebieten und zur Aufrechterhaltung der Praxis in solchen Gebieten verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
 (4) Mittel der Krankenversicherung können auch zur Erforschung von Krankheits- bzw. Unfallursachen (ausgenommen Arbeitsunfälle) verwendet werden, wenn dies der Erfüllung der in den Abs. 1 und 2 genannten Aufgaben dient.
 (5) Beim Tod eines Versicherten, eines mitversicherten Familienangehörigen (§ 10) bzw. Angehörigen (§ 83) kann durch die Satzung nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers ein Zuschuß zu den Bestattungskosten gewährt werden. Dieser Zuschuß kann unter Bedachtnahme auf die wirtschaftlichen Verhältnisse desjenigen, der die Kosten der Bestattung getragen hat, bis zur Höhe von 6 000 S gezahlt werden.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR12098556","since":"1992-01-01","amended_by":"BGBl. Nr. 336/1993"} -->
+
+**Leistungen**
+§ 79. (1) Als Leistungen der Krankenversicherung sind nach Maßgabe der Bestimmungen dieses Bundesgesetzes zu gewähren:
+- 1. Zur Früherkennung von Krankheiten: Jugendlichenuntersuchungen und Vorsorge(Gesunden)untersuchungen (§§ 88 und 89);
+- 2. aus dem Versicherungsfall der Krankheit: Krankenbehandlung (§§ 90 bis 93), erforderlichenfalls medizinische Hauskrankenpflege (§ 99) oder Anstaltspflege (§§ 95, 96, 97 und 98);
+- 3. aus dem Versicherungsfall der Mutterschaft: Mutterschaftsleistungen (§ 102);
+- 4. Zahnbehandlung und Zahnersatz (§ 94).
+Zur Inanspruchnahme der Leistungen aus dem Versicherungsfall der Krankheit und der Mutterschaft sind auch die notwendigen Reise(Fahrt)- und Transportkosten (§ 103) zu gewähren.
+(2) Bei Bestand einer Zusatzversicherung (§ 9) sind Leistungen nach Maßgabe der Bestimmungen der §§ 105 bis 108 zu gewähren.
+(3) Die Leistungen der Krankenversicherung werden auch gewährt, wenn es sich um die Folgen eines Arbeitsunfalles oder einer Berufskrankheit (§§ 175 bis 177 des Allgemeinen Sozialversicherungsgesetzes) handelt.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR12098557","since":"1988-01-01","amended_by":"BGBl. Nr. 610/1987"} -->
