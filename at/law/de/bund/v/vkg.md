@@ -177,3 +177,20 @@ das Land;
 - 4. im übrigen der Bundesminister für Arbeit und Soziales, hinsichtlich der Befreiung von Bundesverwaltungsabgaben im Einvernehmen mit dem Bundesminister für Finanzen.
 (2) Mit der Vollziehung des Art. XVII (Übergangsbestimmung zum ASVG) ist der Bundesminister für Arbeit und Soziales betraut.
 (3) Mit der Wahrnehmung der dem Bund gemäß Art. 15 Abs. 8 B-VG zustehenden Rechte hinsichtlich des Art. V dieses Bundesgesetzes ist der Bundesminister für Arbeit und Soziales betraut.
+
+## Art. 24
+<!-- {"label":"Art. 24","id":"NOR12161524","since":"1990-07-14"} -->
+
+**Artikel XXIV**
+**Inkrafttreten und Vollziehung**
+**(Anm.: aus BGBl. Nr. 408/1990, zu §§ 2, 3, 4, 5, 6, 8, 9, 10, 11, BGBl. Nr. 651/1989)**
+(1) Die Art. I bis VIII und die Art. XI bis XXII treten mit 1. Juli 1990 in Kraft, soweit Abs. 3 nichts anderes bestimmt.
+(Anm.: Abs. 2 betrifft das Landarbeitsgesetz 1984, BGBl. Nr. 287/1984)
+(3) Ansprüche nach diesem Bundesgesetz haben nur Eltern, Adoptiv- oder Pflegeeltern, wenn das Kind nach dem 30. Juni 1990 geboren wurde. Die Meldefristen für die Inanspruchnahme von Karenzurlauben oder von zu vereinbarenden Teilzeitbeschäftigungen verlängern sich nach Geburten, die zwischen dem 1. Juli 1990 und der Kundmachung dieses Bundesgesetzes erfolgen, um vier Wochen nach der Kundmachung dieses Bundesgesetzes. Ansprüche von Eltern, Adoptiv- oder Pflegeeltern, deren Kind vor dem 1. Juli 1990 geboren wurde, richten sich nach den gesetzlichen Bestimmungen, die unmittelbar vor ihrer Änderung durch dieses Bundesgesetz gegolten haben.
+(Anm.: Abs. 4 Inkrafttretensbestimmung)
+(Anm.: Abs. 5 betrifft das Gehaltsgesetz 1956 sowie die Bundesforste-Dienstordnung 1986)
+(Anm.: Abs. 6 betrifft das Vertragsbedienstetengesetz 1948, BGBl. Nr. 86/1948, sowie die Bundesforste-Dienstordnung 1986, BGBl. Nr. 298/1986)
+(Anm.: Abs. 7 betrifft das Allgemeine Sozialversicherungsgesetz, BGBl. Nr. 189/1955)
+(Anm.: Abs. 8 betrifft das Betriebshilfegesetz, BGBl. Nr. 359/1982)
+(Anm.: Abs. 9 Inkrafttretensbestimmung)
+(Anm.: Abs. 10 und 11 Vollziehungsklausel)
