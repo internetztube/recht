@@ -85,11 +85,11 @@ ZIVILRECHTLICHE UND STRAFRECHTLICHE BESTIMMUNGEN
 (3) Der besonderen Bezeichnung eines Unternehmens stehen registrierte Marken, ferner solche Geschäftsabzeichen und sonstige zur Unterscheidung des Unternehmens von anderen Unternehmen bestimmte Einrichtungen, insbesondere auch Ausstattungen von Waren, ihrer Verpackung oder Umhüllung und von Geschäftspapieren, gleich, die innerhalb beteiligter Verkehrskreise als Kennzeichen des Unternehmens gelten.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR12035995","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
+<!-- {"label":"§ 9a","id":"NOR12036638","since":"1993-04-03","amended_by":"BGBl. Nr. 227/1993"} -->
 
 **Zugaben**
 § 9a. (1) Wer im geschäftlichen Verkehr zu Zwecken des Wettbewerbs
-- 1. in öffentlichen Bekanntmachungen oder anderen Mitteilungen, die für einen größeren Personenkreis bestimmt sind, ankündigt, daß er Verbrauchern neben Waren oder Leistungen unentgeltliche Zugaben (Prämien) gewährt, oder
+- 1. in öffentlichen Bekanntmachungen oder anderen Mitteilungen, die für einen größeren Personenkreis bestimmt sind, ankündigt, daß er Verbrauchern neben Waren oder Leistungen unentgeltliche Zugaben (Prämien) gewährt, oder Verbrauchern neben periodischen Druckwerken unentgeltliche Zugaben (Prämien) anbietet, ankündigt oder gewährt oder
 - 2. Unternehmern neben Waren oder Leistungen unentgeltliche Zugaben (Prämien) anbietet, ankündigt oder gewährt,
 kann auf Unterlassung und Schadenersatz in Anspruch genommen werden. Dies gilt auch dann, wenn die Unentgeltlichkeit der Zugabe durch Gesamtpreise für Waren oder Leistungen, durch Scheinpreise für eine Zugabe oder auf andere Art verschleiert wird.
 (2) Abs. 1 ist nicht anzuwenden, wenn die Zugabe besteht
@@ -100,7 +100,8 @@ kann auf Unterlassung und Schadenersatz in Anspruch genommen werden. Dies gilt a
 - 5. in einem bestimmten oder auf bestimmte Art zu berechnenden Geldbetrag, der der Ware nicht beigefügt ist,
 - 6. in einer bestimmten oder lediglich nach Bruchteilen zu berechnenden Menge derselben Ware,
 - 7. in der Erteilung von Auskünften oder Ratschlägen oder
-- 8. in der Einräumung einer Teilnahmemöglichkeit an einem Preisausschreiben (Gewinnspiel), bei dem der sich aus dem Gesamtwert der ausgespielten Preise im Verhältnis zur Zahl der ausgegebenen Teilnahmekarten (Lose) ergebende Wert der einzelnen Teilnahmekarte 5 S und der Gesamtwert der ausgespielten Preise 300 000 S nicht überschreitet.
+- 8. in der Einräumung einer Teilnahmemöglichkeit an einem Preisausschreiben (Gewinnspiel), bei dem der sich aus dem Gesamtwert der ausgespielten Preise im Verhältnis zur Zahl der ausgegebenen Teilnahmekarten (Lose) ergebende Wert der einzelnen Teilnahmekarte 5 S und der Gesamtwert der ausgespielten Preise 300 000 S nicht überschreitet; dies kann nur mittels eigener Teilnahmekarten erfolgen.
+Z 8 gilt nicht für Zugaben zu periodischen Druckwerken.
 
 ## § 9b
 <!-- {"label":"§ 9b","id":"NOR12035996","since":"1992-04-01"} -->
