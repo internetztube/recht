@@ -1638,7 +1638,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR12017374","since":"1996-08-01","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 151","id":"NOR12017375","since":"1996-08-21","amended_by":"BGBl. I Nr. 8/1999"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
@@ -1663,6 +1663,7 @@ Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsge
 - 5. Solange die Vertreter Österreichs im Europäischen Parlament nicht auf Grund einer allgemeinen Wahl gewählt sind, werden sie vom Nationalrat aus dem Kreis der Mitglieder der Bundesversammlung entsendet. Diese Entsendung erfolgt auf Grund von Vorschlägen der im Nationalrat vertretenen Parteien nach Maßgabe ihrer Stärke gemäß dem Grundsatz der Verhältniswahl. Für die Dauer der Entsendung können Mitglieder des Nationalrates und des Bundesrates gleichzeitig Mitglieder des Europäischen Parlamentes sein. Im übrigen gilt Art.23b Abs.1 und 2 sinngemäß. Wenn ein in das Europäische Parlament entsendetes Mitglied des Nationalrates auf sein Mandat als Mitglied des Nationalrates verzichtet, dann gilt Art.56 Abs.2 und 3.
 - 6. Z 5 tritt mit 22.Dezember 1994 in Kraft.
 (12) Art.59a, Art.59b und Art.95 Abs.4 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.392/1996 treten mit 1.August 1996 in Kraft. Bis zur Erlassung von landesgesetzlichen Vorschriften in Ausführung des Art.59a und des Art.95 Abs.4 gelten die entsprechenden bundesgesetzlichen Vorschriften in den betreffenden Ländern sinngemäß, sofern die Länder nicht bereits Regelungen im Sinne des Art.59a und des Art.95 Abs.4 erlassen haben.
+(13) Art.23e Abs.6 und Art.28 Abs.5 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.437/1996 treten mit 15.September 1996 in Kraft.
 --------------------------------------------------------------------
 *1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
