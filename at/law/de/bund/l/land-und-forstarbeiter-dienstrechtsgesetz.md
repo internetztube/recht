@@ -104,19 +104,21 @@ Dauer des Dienstvertrages
 (2) Akkord-, Stück- oder Gedinglöhne, akkordähnliche oder sonstige leistungsbezogene Prämien oder Entgelte werden mangels Vereinbarung nach Fertigstellung der Arbeit fällig und sind spätestens binnen zwei Wochen auszubezahlen. Der Anspruch gemäß § 11 Abs. 4 bleibt unberührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12099426","since":"1980-07-01"} -->
+<!-- {"label":"§ 13","id":"NOR12107451","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
-Urlaubszuschuß und Weihnachtsgeld
+**Urlaubszuschuß und Weihnachtsgeld**
 § 13. (1) Neben dem laufenden Entgelt gebührt dem Dienstnehmer ein Urlaubszuschuß und ein Weihnachtsgeld.
 (2) Beginnt oder endet das Dienstverhältnis während des Kalenderjahres, so gebühren dem Dienstnehmer die Sonderzahlungen (Abs. 1) entsprechend der im Kalenderjahr zurückgelegten Dienstzeit anteilsmäßig.
+(3) Dem Dienstnehmer, dessen Arbeitszeit beim Bund wegen Inanspruchnahme der Gleitpension auf ein im § 253c Abs. 2 des Allgemeinen Sozialversicherungsgesetzes – ASVG, BGBl. Nr. 189/1955, genanntes Ausmaß vermindert wird, gebühren Urlaubszuschuß und Weihnachtsgeld in dem der Vollbeschäftigung und der Beschäftigung mit verminderter Arbeitszeit entsprechenden Ausmaß im Kalenderjahr.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12099427","since":"1980-07-01"} -->
+<!-- {"label":"§ 14","id":"NOR12107452","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
 Deputate
 § 14. (1) Die als Teil des Entgeltes zu leistenden Naturalien (Deputate) sind in Waren einwandfreier Beschaffenheit und ortsüblicher Art und Güte zu gewähren. Die Deputate sind, sofern nicht anderes vereinbart wurde oder sofern nicht deren Art und Gebrauch eine frühere oder spätere Ausfolgung erfordern, in der Regel monatlich im vorhinein zu entrichten. Die Deputate können im Einvernehmen mit dem Dienstnehmer in Geld abgelöst werden.
 (2) Bei Gewährung von Deputaten an Landarbeiterfamilien ist auf die Anzahl der mitbeschäftigten und auch der arbeitsunfähigen Familienangehörigen sowie der noch nicht arbeitsfähigen Kinder des Dienstnehmers entsprechend Rücksicht zu nehmen.
 (3) Bei Lösung des Dienstverhältnisses vor Ablauf der vereinbarten Dauer sind die Deputate im Verhältnis der zurückgelegten Dienstzeit zu leisten; können die Deputate nicht in natura geleistet werden, so sind sie mit dem entsprechenden Geldwert zu vergüten.
+(4) Die Deputate sind den teilbeschäftigten Dienstnehmern in jenem Verhältnis zu gewähren, das dem Verhältnis der regelmäßig geleisteten Arbeitszeit zur regelmäßigen Wochenarbeitszeit entspricht.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12099428","since":"1980-07-01"} -->
@@ -241,16 +243,21 @@ von
 § 27. Hat ein Dienstverhältnis, das auf unbestimmte Zeit eingegangen wurde, während der arbeitsschwachen Zeit gedauert, so darf es vom Dienstnehmer außer aus wichtigen Gründen, die seinen vorzeitigen Austritt rechtfertigen (§ 30), erst zum Abschluß der Erntearbeit (im Forstbetrieb: der Schlägerungs- und Bringungsarbeiten) unter Einhaltung der gesetzlichen Kündigungsfrist gekündigt werden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12105029","since":"1991-07-01","amended_by":"BGBl. Nr. 364/1991"} -->
+<!-- {"label":"§ 28","id":"NOR12107453","since":"1993-07-01","amended_by":"BGBl. Nr. 518/1993"} -->
 
 Abfertigung
-§ 28. (1) War der Dienstnehmer ununterbrochen durch eine bestimmte Zeitdauer beim Bund oder in demselben Betrieb beschäftigt, so gebührt ihm bei Auflösung des Dienstverhältnisses eine Abfertigung. Das Mindestausmaß der Abfertigung beträgt nach drei vollendeten Dienstjahren 12 vH des Jahresentgeltes und erhöht sich für jedes weitere vollendete Dienstjahr um 4 vH bis zum vollendeten 25. Dienstjahr. Ab dem vollendeten 40. Dienstjahr erhöht sich die Abfertigung für jedes weitere vollendete Dienstjahr um 3 vH.
+§ 28. (1) War der Dienstnehmer durch eine bestimmte Zeit ununterbrochen beim Bund oder in demselben Betrieb beschäftigt, so gebührt ihm bei Auflösung des Dienstverhältnisses oder wenn dieses unter Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung beim Bund mit einem im § 253c Abs. 2 ASVG genannten verminderten Arbeitszeitausmaß fortgesetzt wird, eine Abfertigung. Das Mindestausmaß der Abfertigung beträgt nach drei vollendeten Dienstjahren 12 vH des Jahresentgeltes und erhöht sich für jedes weitere vollendete Dienstjahr um 4 vH bis zum vollendeten
+25. Dienstjahr. Ab dem vollendeten 40. Dienstjahr erhöht sich die Abfertigung für jedes weitere vollendete Dienstjahr um 3 vH.
 (2) Das Jahresentgelt umfaßt den Barlohn und die Naturalbezüge (§ 5 Abs. 2). Im Falle einer Ablösung der Naturalbezüge in Geld gelten für deren Bewertung die für die Zwecke der Sozialversicherung festgesetzten Bewertungssätze.
 (3) Der Anspruch auf Abfertigung besteht nicht, wenn der Dienstnehmer ohne wichtigen Grund vorzeitig austritt, wenn ihn ein Verschulden an der vorzeitigen Entlassung trifft oder wenn er selbst kündigt.
+(3a) (Anm.: wurde nicht vergeben)
+(3b) (Anm.: wurde nicht vergeben)
+(3c) Bei Fortsetzung des Dienstverhältnisses beim Bund oder in demselben Betrieb unter Inanspruchnahme einer Gleitpension wird die Abfertigung mit dem Zeitpunkt der Herabsetzung der Arbeitszeit auf ein im § 253c Abs. 2 ASVG genanntes Ausmaß fällig.
 (4) Der Anspruch auf Abfertigung bleibt erhalten, wenn
 - 1. Dienstnehmer
-  - a) bei Erreichen oder nach Überschreiten der für die (vorzeitige) Alterspension erforderlichen Altersgrenze oder
+  - a) ab Erreichung der für die (vorzeitige) Alterspension erforderlichen Altersgrenze oder
   - b) wegen Inanspruchnahme einer Pension aus einem Versicherungsfall der geminderten Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung oder
+  - c) wegen Inanspruchnahme einer vorzeitigen Alterspension wegen geminderter Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung oder
 - 2. Dienstnehmer
   - a) spätestens drei Monate nach der Geburt eines eigenen Kindes, nach der Annahme eines Kindes, das das zweite Lebensjahr noch nicht vollendet hat, an Kindes Statt oder nach der Übernahme eines solchen Kindes in unentgeltliche Pflege (§ 15 Abs. 6 Z 2 MSchG oder § 2 Abs. 2 Z 2 des Eltern-Karenzurlaubsgesetzes (EKUG), BGBl. Nr. 651/1989) oder
   - b) bei Inanspruchnahme eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder den §§ 2 bis 5 und 9 EKUG spätestens sechs Monate nach dessen Beendigung oder
@@ -258,6 +265,8 @@ Abfertigung
 das Dienstverhältnis auflösen. Die Abfertigung nach der Z 2 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor.
 (4a) Wird das Dienstverhältnis während einer Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG infolge Kündigung durch den Dienstgeber, unverschuldeter Entlassung, begründetem Austritt oder einvernehmlich beendet, so ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Jahresentgelts das vorangegangene Beschäftigungsausmaß des Dienstnehmers zugrunde zu legen.
 (4b) In den Fällen des Abs. 4 Z 2 lit. c ist bei der Ermittlung des für die Höhe der Abfertigung maßgebenden Jahresentgelts vom Durchschnitt der in den letzten fünf Jahren geleisteten Arbeitszeit unter Außerachtlassung der Zeiten eines Karenzurlaubes gemäß MSchG oder EKUG auszugehen.
+(4c) Der Anspruch auf Abfertigung bleibt weiters erhalten, wenn der Dienstnehmer wegen Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung das Dienstverhältnis auflöst oder mit einem im § 253c Abs. 2 ASVG genannten verminderten Arbeitszeitausmaß fortsetzt.
+(4d) Die Inanspruchnahme der Gleitpension ist hinsichtlich der Abfertigungsansprüche der Inanspruchnahme einer vorzeitigen Alterspension bei langer Versicherungsdauer gleichzuhalten. Sofern der Dienstnehmer bei Inanspruchnahme einer Gleitpension im Zeitpunkt der Herabsetzung der Arbeitszeit auf ein im § 253c Abs. 2 ASVG genanntes Ausmaß eine Abfertigung erhalten hat, sind die bis zu diesem Zeitpunkt zurückgelegten Dienstzeiten für einen weiteren Abfertigungsanspruch nicht zu berücksichtigen.
 (5) Wird das Dienstverhältnis durch den Tod des Dienstnehmers aufgelöst, so gebührt dessen gesetzlichen Erben, zu deren Erhaltung der Dienstnehmer im Zeitpunkt seines Todes gesetzlich verpflichtet war, eine Abfertigung nach Maßgabe der Abs. 1 und 2.
 
 ## § 29
