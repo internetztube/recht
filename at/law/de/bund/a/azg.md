@@ -55,13 +55,13 @@ Für diese Arbeitnehmer ist jedoch § 19 anzuwenden.
 (2) Aus Anlaß der mit dem Inkrafttreten dieses Bundesgesetzes eintretenden Arbeitszeitverkürzung darf das Entgelt der betroffenen Arbeitnehmer nicht gekürzt werden (Lohnausgleich). Ein nach Stunden bemessenes Entgelt ist dabei in dem gleichen Verhältnis zu erhöhen, in dem die Arbeitszeit verkürzt wird. Akkord-, Stück- und Gedinglöhne sowie auf Grund anderer Leistungslohnarten festgelegte Löhne sind entsprechend zu berichtigen. Durch Kollektivvertrag kann eine andere Regelung des Lohnausgleiches vereinbart werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12113690","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 4","id":"NOR40060402","since":"2004-12-31","amended_by":"BGBl. I Nr. 159/2004"} -->
 
 Andere Verteilung der Normalarbeitszeit
 § 4. (1) Zur Erreichung einer längeren Freizeit, die mit der wöchentlichen Ruhezeit oder einer Ruhezeit gemäß § 12 zusammenhängen muß, kann die Normalarbeitszeit an einzelnen Tagen regelmäßig gekürzt und die ausfallende Normalarbeitszeit auf die übrigen Tage der Woche verteilt werden. Die Betriebsvereinbarung, für Arbeitnehmer in Betrieben, in denen kein Betriebsrat errichtet ist, das Arbeitsinspektorat, kann eine andere ungleichmäßige Verteilung der Normalarbeitszeit innerhalb der Woche zulassen, soweit dies die Art des Betriebes erfordert. Die tägliche Normalarbeitszeit darf neun Stunden nicht überschreiten.
 (2) Fällt in Verbindung mit Feiertagen die Arbeitszeit an Werktagen aus, um den Arbeitnehmern eine längere zusammenhängende Freizeit zu ermöglichen, so kann die ausfallende Normalarbeitszeit auf die Werktage von höchstens sieben zusammenhängenden, die Ausfallstage einschließenden Wochen verteilt werden. Die tägliche Normalarbeitszeit darf zehn Stunden nicht überschreiten.
 (3) Der Zeitraum von sieben Wochen gemäß Abs. 2 (Einarbeitungszeitraum) kann durch Betriebsvereinbarung auf bis zu 13 Wochen verlängert werden. Der Kollektivvertrag kann die Betriebsvereinbarung zur weiteren Verlängerung des Einarbeitungszeitraumes ermächtigen oder den Einarbeitungszeitraum selbst verlängern. Die tägliche Normalarbeitszeit darf neun Stunden nicht überschreiten.
-(4) Die wöchentliche Normalarbeitszeit des Personals von Verkaufsstellen im Sinne des Öffnungszeitengesetzes 1991, BGBl. Nr. 50/1992, und sonstiger Arbeitnehmer des Handels kann in den einzelnen Wochen eines Durchrechnungszeitraumes von vier Wochen bis zu 44 Stunden ausgedehnt werden, wenn innerhalb dieses Zeitraumes die durchschnittliche wöchentliche Normalarbeitszeit 40 Stunden bzw. die durch Kollektivvertrag festgelegte Normalarbeitszeit nicht überschreitet. Der Kollektivvertrag kann
+(4) Die wöchentliche Normalarbeitszeit des Personals von Verkaufsstellen im Sinne des Öffnungszeitengesetzes 2003, BGBl. I Nr. 48/2003, und sonstiger Arbeitnehmer des Handels kann in den einzelnen Wochen eines Durchrechnungszeitraumes von vier Wochen bis zu 44 Stunden ausgedehnt werden, wenn innerhalb dieses Zeitraumes die durchschnittliche wöchentliche Normalarbeitszeit 40 Stunden bzw. die durch Kollektivvertrag festgelegte Normalarbeitszeit nicht überschreitet. Der Kollektivvertrag kann
 - 1. eine Verlängerung des Durchrechnungszeitraumes zulassen oder
 - 2. die Betriebsvereinbarung zur Verlängerung ermächtigen.
 Die tägliche Normalarbeitszeit darf neun Stunden nicht überschreiten.
@@ -229,17 +229,17 @@ Höchstgrenzen der Arbeitszeit
 (4) Wenn es aus betrieblichen Gründen notwendig ist, können durch Verordnung für bestimmte Arten oder Gruppen von Betrieben oder im Einzelfall durch Bewilligung des Arbeitsinspektorates Ausnahmen von der Bestimmung des Abs. 3 zugelassen werden.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40034219","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+<!-- {"label":"§ 12a","id":"NOR40060404","since":"2004-12-31","amended_by":"BGBl. I Nr. 159/2004"} -->
 
-ABSCHNITT 3a
-Nachtarbeit
-Definitionen und Arbeitszeit
+**ABSCHNITT 3a**
+**Nachtarbeit**
+**Definitionen und Arbeitszeit**
 § 12a. (1) Als Nacht im Sinne dieses Bundesgesetzes gilt die Zeit zwischen 22.00 Uhr und 05.00 Uhr.
 (2) Nachtarbeitnehmer im Sinne dieses Bundesgesetzes sind Arbeitnehmer, die
 - 1. regelmäßig oder
 - 2. sofern der Kollektivvertrag nicht anderes vorsieht, in mindestens 48 Nächten im Kalenderjahr
 während der Nacht mindestens drei Stunden arbeiten.
-(3) Nachtschwerarbeiter im Sinne dieses Bundesgesetzes sind Nachtarbeitnehmer, die Nachtarbeit im Sinne des Abs. 1 unter den in Art. VII Abs. 2, einer Verordnung nach Art. VII Abs. 3 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 NSchG genannten Bedingungen leisten.
+(3) Nachtschwerarbeiter im Sinne dieses Abschnittes sind Nachtarbeitnehmer, die Nachtarbeit im Sinne des Abs. 1 unter den in Art. VII Abs. 2, einer Verordnung nach Art. VII Abs. 3 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 NSchG genannten Bedingungen leisten.
 (4) Beträgt in den Fällen der Arbeitsbereitschaft gemäß § 5 die durchschnittliche tägliche Normalarbeitszeit der Nachtarbeitnehmer innerhalb eines Durchrechnungszeitraumes von 26 Wochen mehr als acht Stunden, so gebühren zusätzliche Ruhezeiten. Von der Summe aller Überschreitungen abzüglich der Summe aller Unterschreitungen der täglichen Normalarbeitszeit von acht Stunden im Durchrechnungszeitraum sind insgesamt zwei Drittel als zusätzliche Ruhezeiten zu gewähren.
 (5) Soweit nach diesem Bundesgesetz eine Tagesarbeitszeit von mehr als acht Stunden zulässig ist, darf für Nachtschwerarbeiter die durchschnittliche Arbeitszeit an Nachtarbeitstagen innerhalb eines Durchrechnungszeitraumes von 26 Wochen einschließlich der Überstunden acht Stunden nur dann überschreiten, wenn dies durch Normen der kollektiven Rechtsgestaltung zugelassen wird. In diesen Fällen gebühren zusätzliche Ruhezeiten im Gesamtausmaß der Summe aller Überschreitungen abzüglich der Summe aller Unterschreitungen der Tagesarbeitszeit von acht Stunden an Nachtarbeitstagen im Durchrechnungszeitraum.
 (6) Soweit die zusätzlichen Ruhezeiten nach Abs. 4 und 5 nicht bereits während des Durchrechnungszeitraumes gewährt werden, sind die zusätzlichen Ruhezeiten bis zum Ablauf von vier Kalenderwochen nach Ende des Durchrechnungszeitraumes, bei Schichtarbeit bis zum Ende des nächstfolgenden Schichtturnusses, zu gewähren. Jede zusätzliche Ruhezeit hat mindestens zwölf Stunden zu betragen und kann in Zusammenhang mit einer täglichen Ruhezeit nach § 12 oder einer wöchentlichen Ruhezeit nach dem Arbeitsruhegesetz, BGBl. Nr. 144/1983, gewährt werden.
@@ -761,7 +761,7 @@ Bezugnahme auf Richtlinien
 (3) Die Normen der kollektiven Rechtsgestaltung im Sinne des § 12a Abs. 5 sind längstens bis zum Ablauf des 31. Dezember 2002 zu erlassen oder anzupassen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40052748","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 33","id":"NOR40060433","since":"2004-12-31","amended_by":"BGBl. I Nr. 175/2004"} -->
 
 **Inkrafttreten und Vollziehung**
 § 33. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, am 5. Jänner 1970 in Kraft.
