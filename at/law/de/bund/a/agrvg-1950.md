@@ -12,6 +12,21 @@ language_status: "official"
 
 # Agrarverfahrensgesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12058508","since":"1967-03-08","amended_by":"BGBl. Nr. 77/1967"} -->
+
+**Abschnitt I.**
+Allgemeine Bestimmungen für das Verfahren der Agrarbehörden.
+**Anwendung des Allgemeinen Verwaltungsverfahrensgesetzes.**
+§ 1. Das Allgemeine Verwaltungsverfahrensgesetz 1950, BGBl. Nr. 172 (AVG. 1950), findet mit Ausnahme des § 78 in den Angelegenheiten der Bodenreform für die Agrarbehörden (Agrarbezirksbehörden, Ämter der Landesregierungen, Agrarsenate) mit den im nachfolgenden angeführten Änderungen und Ergänzungen Anwendung.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12058509","since":"1967-03-08","amended_by":"BGBl. Nr. 77/1967"} -->
+
+**Behörden.**
+§ 2. (1) Unter Behörden im Sinne des AVG. 1950 und dieses Gesetzes sind die im § 1 bezeichneten Behörden zu verstehen.
+(2) Im Verhältnisse zu den Agrarbezirksbehörden und dem Amt der Landesregierung ist der Landes-Agrarsenat, im Verhältnisse zu den Landes-Agrarsenaten der Oberste Agrarsenat die sachlich in Betracht kommende Oberbehörde im Sinne des AVG. 1950.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12058510","since":"1950-09-01"} -->
 
@@ -94,6 +109,12 @@ Verhandlungsschrift.
 **Rechtswirkung der Bescheide und Vergleiche, Vollstreckung.**
 § 14. Die Bescheide (Erkenntnisse) der Agrarbehörden und die von ihnen genehmigten Vergleiche (Übereinkommen) haben insbesondere auch hinsichtlich der Vollstreckbarkeit die Rechtswirkung gerichtlicher Urteile und Vergleiche, soweit es sich aber um Bescheide (Erkenntnisse) in Angelegenheiten handelt, zu deren Entscheidung außerhalb eines Agrarverfahrens die Behörden der allgemeinen staatlichen Verwaltung zuständig wären, die Rechtswirkung verwaltungsbehördlicher Bescheide.
 (Übergangsgesetz vom 1. Oktober 1920 in der Fassung BGBl. Nr. 368/1925, § 8 Abs. 5 Eingang und lit. a.)
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12058523","since":"1967-03-08","amended_by":"BGBl. Nr. 77/1967"} -->
+
+**Befreiung von Abgaben.**
+§ 15. Von den Stempel- und Rechtsgebühren befreit sind Eingaben, Verhandlungsschriften, Beilagen, Vollmachten, Erklärungen, sonstige Urkunden, amtliche Ausfertigungen, Bescheide (Erkenntnisse), Vergleiche und Zeugnisse, die zur Durchführung eines Verfahrens vor den Agrarbehörden zur Regelung der Flurverfassung (Zusammenlegung, Ordnung der rechtlichen und wirtschaftlichen Verhältnisse an agrargemeinschaftlichen Grundstücken durch Teilung oder Regulierung, Flurbereinigung), zur Regelung der Wald- und Weidennutzungsrechte sowie anderer Felddienstbarkeiten, ferner in Alpschutzangelegenheiten, nach den Güter- und Seilwegegesetzen und in den Angelegenheiten des landwirtschaftlichen Siedlungswesens erforderlich sind, sofern von diesen Schriften (Urkunden) kein anderer Gebrauch gemacht wird. Die zur Durchführung dieser Verfahren erforderlichen Vermögensübertragungen, Rechtserwerbungen und bücherlichen Eintragungen unterliegen keiner öffentlichen Abgabe.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12058524","since":"1950-09-01"} -->
