@@ -13,22 +13,28 @@ language_status: "official"
 # Lehrplan für Bewegung und Sport an allgemein bildenden höheren Schulen (Oberstufe), berufsbildenden mittleren und höheren Schulen (ausgenommen Bildungsanstalten) und Höheren land- und forstwirtschaftlichen Lehranstalten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12122589","since":"1989-01-21"} -->
+<!-- {"label":"§ 1","id":"NOR12126747","since":"1997-12-17","amended_by":"BGBl. II Nr. 395/1997"} -->
 
-§ 1. Für die Polytechnischen Lehrgänge, allgemeinbildenden höheren Schulen (Oberstufe), berufsbildenden mittleren und höheren Schulen sowie höheren land- und forstwirtschaftlichen Lehranstalten, jeweils einschließlich der Sonderformen, wird der in der Anlage enthaltene Lehrplan für Leibesübungen mit 1. September 1989 in Kraft gesetzt.
+§ 1. Für die allgemeinbildenden höheren Schulen (Oberstufe), berufsbildenden mittleren und höheren Schulen sowie höheren land- und forstwirtschaftlichen Lehranstalten, jeweils einschließlich der Sonderformen, wird der in der Anlage enthaltene Lehrplan für Leibesübungen mit 1. September 1989 in Kraft gesetzt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12122590","since":"1989-01-21"} -->
 
 § 2. Mit dem Inkrafttreten dieser Verordnung treten die entsprechenden Bestimmungen der in den genannten Schulen enthaltenen Lehrpläne für Leibesübungen außer Kraft.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12126748","since":"1997-12-17","amended_by":"BGBl. II Nr. 395/1997"} -->
+
+§ 3. Die Überschrift der Verordnung, § 1 sowie die Überschrift und der erste Absatz der Anlage zur Verordnung in der Fassung der Verordnung BGBl. II Nr. 395/1997 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12122591","since":"1989-09-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR12126749","since":"1997-12-17","amended_by":"BGBl. II Nr. 395/1997"} -->
 
 Anlage
 __________
-LEHRPLAN FÜR LEIBESÜBUNGEN AB DER 9. SCHULSTUFE
-Der folgende Lehrplan für Leibesübungen gilt für den Pflichtgegenstand und die Unverbindliche Übung „Leibesübungen“ an Polytechnischen Lehrgängen, an der Oberstufe der allgemeinbildenden höheren Schulen, an berufsbildenden mittleren und höheren Schulen sowie an höheren land- und forstwirtschaftlichen Lehranstalten, jeweils einschließlich der Sonderformen.
+**LEHRPLAN FÜR LEIBESÜBUNGEN AB DER 9. SCHULSTUFE (AUSGENOMMEN DIE**
+POLYTECHNISCHE SCHULE)
+Der folgende Lehrplan für Leibesübungen gilt für den Pflichtgegenstand und die Unverbindliche Übung „Leibesübungen“ an der Oberstufe der allgemeinbildenden höheren Schulen, an berufsbildenden mittleren und höheren Schulen sowie an höheren land- und forstwirtschaftlichen Lehranstalten, jeweils einschließlich der Sonderformen.
 I. Pflichtgegenstand „Leibesübungen“ Bildungs- und Lehraufgabe
 Der Unterrichtsgegenstand Leibesübungen hat die Aufgabe, die Schüler zu befähigen, in vielfältigen Bewegungssituationen eigenverantwortlich zu handeln und ihnen dadurch ein freudvolles Erleben allein und in Gemeinschaft mit anderen zu eröffnen. Der Unterrichtsgegenstand Leibesübungen soll zu sozialer Verantwortung gegenüber dem Mitmenschen und der Umwelt erziehen, zur Selbstentfaltung und Selbstfindung des jungen Menschen beitragen und damit sein gegenwärtiges und zukünftiges Leben bereichern.
 In Schulen mit besonderer Berücksichtigung der sportlichen Ausbildung sind diese Zielsetzungen unter Berücksichtigung des sportlichen Ausbildungsganges der Schule und einer damit verbundenen allfälligen Spezialisierung und der Orientierung an Wettkampfsportarten anzustreben.
