@@ -13,7 +13,7 @@ language_status: "official"
 # Umsatzsteuergesetz 1994 – Anhang (Binnenmarkt)
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40018955","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"Art. 1","id":"NOR40062053","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **Innergemeinschaftlicher Erwerb**
 Art. 1. (1) Der Umsatzsteuer unterliegt auch der innergemeinschaftliche Erwerb im Inland gegen Entgelt.
@@ -34,7 +34,8 @@ Eine vorübergehende Verwendung liegt vor, wenn der Unternehmer den Gegenstand v
 (Anm.: lit. d aufgehoben durch BGBl. Nr. 756/1996)
   - e) damit an dem Gegenstand durch einen anderen Unternehmer eine sonstige Leistung erbracht wird, sofern der Gegenstand nach Erbringung der sonstigen Leistung wieder zur Verfügung des Auftraggebers in den Mitgliedstaat gelangt, von dem aus der Gegenstand versendet oder befördert worden ist;
   - f) vorübergehend zur Ausführung einer sonstigen Leistung und der Unternehmer im Mitgliedstaat, von dem aus der Gegenstand verbracht wurde, einen Wohnsitz oder Sitz hat;
-  - g) während höchstens 24 Monaten, wenn für die Einfuhr des gleichen Gegenstands aus einem Drittland im Hinblick auf eine vorübergehende Verwendung die Regelung über die vollständige Befreiung von Eingangsabgaben bei der vorübergehenden Einfuhr gelten würde.
+  - g) während höchstens 24 Monaten, wenn für die Einfuhr des gleichen Gegenstands aus einem Drittland im Hinblick auf eine vorübergehende Verwendung die Regelung über die vollständige Befreiung von Eingangsabgaben bei der vorübergehenden Einfuhr gelten würde;
+  - h) zur Ausführung einer Lieferung von Gas über das Erdgasverteilungsnetz oder von Elektrizität, wenn sich der Ort dieser Lieferungen nach § 3 Abs. 13 oder 14 bestimmt.
 Bei Wegfall der unter lit. a bis g genannten Bedingungen gilt die Verbringung in diesem Zeitpunkt als erfolgt;
 (Anm.: Z 2 aufgehoben durch BGBl. Nr. 756/1996)
 (4) Ein innergemeinschaftlicher Erwerb im Sinne der Abs. 2 und 3 liegt nicht vor, wenn die folgenden Voraussetzungen erfüllt sind:
@@ -69,7 +70,7 @@ Diese Einrichtungen gelten nicht als Erwerber im Sinne des Abs. 2 Z 2. Die Abs. 
 Art. 2. Wer im Inland ein neues Fahrzeug liefert, das bei der Lieferung in das übrige Gemeinschaftsgebiet gelangt, wird, wenn er nicht Unternehmer im Sinne des § 2 ist, für diese Lieferung wie ein Unternehmer behandelt. Dasselbe gilt, wenn der Lieferer eines neuen Fahrzeugs Unternehmer im Sinne des § 2 ist und die Lieferung nicht im Rahmen des Unternehmens ausführt.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40018956","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"Art. 3","id":"NOR40062054","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **Lieferung**
 Art. 3. (1) Als Lieferung gegen Entgelt gilt:
@@ -81,7 +82,8 @@ Art. 3. (1) Als Lieferung gegen Entgelt gilt:
   - e) damit an dem Gegenstand durch einen anderen Unternehmer eine sonstige Leistung erbracht wird, sofern der Gegenstand nach Erbringung der sonstigen Leistung wieder zur Verfügung des Auftraggebers in den Mitgliedstaat gelangt, von dem aus der Gegenstand versendet oder befördert worden ist;
   - f) vorübergehend zur Ausführung einer sonstigen Leistung und der Unternehmer im Inland einen Wohnsitz oder Sitz hat;
   - g) während höchstens 24 Monaten in dem Gebiet eines anderen Mitgliedstaats, in dem für die Einfuhr des gleichen Gegenstands aus einem Drittland im Hinblick auf eine vorübergehende Verwendung die Regelung über die vollständige Befreiung von Eingangsabgaben bei der vorübergehenden Einfuhr gelten würde.
-Bei Wegfall der unter lit. a bis g genannten Bedingungen gilt die Verbringung in diesem Zeitpunkt als erfolgt.
+  - h) zur Ausführung einer Lieferung von Gas über das Erdgasverteilungsnetz oder von Elektrizität, wenn sich der Ort dieser Lieferungen nach § 3 Abs. 13 oder 14 bestimmt.
+Bei Wegfall der unter lit. a bis g genannten Bedingungen gilt die Verbringung in diesem Zeitpunkt als erfolgt;
 (Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 756/1996)
 Versandhandel
 (3) Wird bei einer Lieferung der Gegenstand durch den Lieferer oder einen von ihm beauftragten Dritten aus dem Gebiet eines Mitgliedstaates in das Gebiet eines anderen Mitgliedstaates befördert oder versendet, so gilt die Lieferung nach Maßgabe der Abs. 4 bis 7 dort als ausgeführt, wo die Beförderung oder Versendung endet. Das gilt auch, wenn der Lieferer den Gegenstand in das Gemeinschaftsgebiet eingeführt hat.
@@ -156,23 +158,23 @@ Der Gegenstand der Lieferung kann durch Beauftragte vor der Beförderung oder Ve
 (4) Hat der Unternehmer eine Lieferung als steuerfrei behandelt, obwohl die Voraussetzungen nach Abs. 1 nicht vorliegen, so ist die Lieferung dennoch als steuerfrei anzusehen, wenn die Inanspruchnahme der Steuerbefreiung auf unrichtigen Angaben des Abnehmers beruht und der Unternehmer die Unrichtigkeit dieser Angaben auch bei Beachtung der Sorgfalt eines ordentlichen Kaufmanns nicht erkennen konnte. In diesem Fall schuldet der Abnehmer die entgangene Steuer. In Abholfällen hat der Unternehmer die Identität des Abholenden festzuhalten.
 
 ## Art. 11
-<!-- {"label":"Art. 11","id":"NOR40048954","since":"2003-12-31","amended_by":"BGBl. I Nr. 134/2003"} -->
+<!-- {"label":"Art. 11","id":"NOR40062055","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **Ausstellung von Rechnungen in besonderen Fällen**
 Art. 11. (1) Führt der Unternehmer steuerfreie Lieferungen im Sinne des Art. 6 Abs. 1 aus, so ist er zur Ausstellung von Rechnungen verpflichtet, in denen er auf die Steuerfreiheit hinweist. Soweit Unternehmer Lieferungen im Sinne des Art. 3 Abs. 3 und sonstige Leistungen im Sinne des Art. 3a Abs. 1 bis 4 und 6 im Inland ausführen, sind sie zur Ausstellung von Rechnungen mit gesondertem Ausweis der Steuer verpflichtet. Der erste Satz gilt auch für Fahrzeuglieferer (Art. 2).
 (2) Wird in Rechnungen über steuerfreie Lieferungen im Sinne des Art. 7 oder über sonstige Leistungen im Sinne des Art. 3a Abs. 1 bis 4 und 6 abgerechnet, so sind die Umsatzsteuer-Identifikationsnummer des Unternehmers und die des Leistungsempfängers anzugeben. Das gilt nicht in den Fällen des Art. 1 Abs. 7 und des Art. 2.
 (3) Rechnungen über die innergemeinschaftlichen Lieferungen von neuen Fahrzeugen an die nicht in Art. 1 Abs. 2 Z 2 genannten Erwerber müssen die in Art. 1 Abs. 8 und 9 bezeichneten Merkmale enthalten. Das gilt auch in den Fällen des Art. 2.
-(4) Führt der Unternehmer Leistungen im Sinne des Art. 19 Abs. 1 Z 3 aus, für die der Leistungsempfänger die Steuer schuldet, ist in den Rechnungen auf die Steuerschuldnerschaft des Leistungsempfängers hinzuweisen. Die Vorschrift über den gesonderten Steuerausweis in einer Rechnung (§ 11 Abs. 1) findet keine Anwendung.
+(Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 180/2004)
 (5) § 11 Abs. 6 gilt nicht für Rechnungen über innergemeinschaftliche Lieferungen.
 
 ## Art. 12
-<!-- {"label":"Art. 12","id":"NOR12054642","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
+<!-- {"label":"Art. 12","id":"NOR40062056","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **Vorsteuerabzug**
 Art. 12. (1) Der Unternehmer kann neben den in § 12 Abs. 1 Z 1 und 2 genannten Vorsteuerbeträgen folgende Beträge abziehen:
 - 1. Die Steuer für den innergemeinschaftlichen Erwerb von Gegenständen für sein Unternehmen. Das gilt nicht für die sich auf Grund des Abs. 4 ergebende Steuer für den innergemeinschaftlichen Erwerb;
-- 2. die gemäß Art. 25 Abs. 5 geschuldeten Beträge für Lieferungen, die im Inland für sein Unternehmen ausgeführt worden sind;“
-- 3. die gemäß Art. 19 Abs. 1 Z 3 geschuldeten Beträge für sonstige Leistungen, die im Inland für sein Unternehmen ausgeführt worden sind.
+- 2. die gemäß Art. 25 Abs. 5 geschuldeten Beträge für Lieferungen, die im Inland für sein Unternehmen ausgeführt worden sind;”
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 180/2004)
 (2) Der Ausschluß vom Vorsteuerabzug (§ 12 Abs. 3) tritt nicht ein, wenn die Umsätze nach Art. 6 Abs. 1 steuerfrei sind oder steuerfrei wären.
 (3) Für Fahrzeuglieferer (Art. 2) gelten folgende Einschränkungen des Vorsteuerabzugs:
 - 1. Abziehbar ist nur die auf die Lieferung, die Einfuhr oder den innergemeinschaftlichen Erwerb des neuen Fahrzeugs entfallende Steuer.
@@ -181,14 +183,11 @@ Art. 12. (1) Der Unternehmer kann neben den in § 12 Abs. 1 Z 1 und 2 genannten 
 (4) § 12 Abs. 2 Z 2 gilt nicht für den innergemeinschaftlichen Erwerb.
 
 ## Art. 18
-<!-- {"label":"Art. 18","id":"NOR12054868","since":"1996-12-31","amended_by":"BGBl. Nr. 756/1996"} -->
+<!-- {"label":"Art. 18","id":"NOR40062057","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **Aufzeichnungspflichten**
-Art. 18. (1) Aus den Aufzeichnungen müssen die Bemessungsgrundlagen
-- – für den innergemeinschaftlichen Erwerb von
-Gegenständen und
-- – für die Lieferungen und sonstigen Leistungen,
-für die die Steuer gemäß Art. 19 Abs. 1 Z 3 und Art. 25 Abs. 5 geschuldet wird,
+Art. 18. (1) Aus den Aufzeichnungen müssen die Bemessungsgrundlagen – für den innergemeinschaftlichen Erwerb von Gegenständen und – für die Lieferungen, für die die Steuer gemäß Art. 25 Abs. 5
+geschuldet wird,
 jeweils getrennt nach Steuersätzen, sowie die hierauf entfallenden Steuerbeträge zu ersehen sein.
 Aus den Aufzeichnungen des Erwerbers, der eine inländische Umsatzsteuer-Identifikationsnummer verwendet, müssen die Entgelte für die Lieferungen im Sinne des Art. 25 Abs. 5 sowie die Umsatzsteuer-Identifikationsnummern der Empfänger dieser Lieferungen zu ersehen sein.
 (2) Gegenstände, die der Unternehmer zu seiner Verfügung vom Inland in das übrige Gemeinschaftsgebiet verbringt, müssen aufgezeichnet werden, wenn es sich um eine vorübergehende Verwendung im Sinne des Art. 3 Abs. 1 Z 1 lit. e bis g handelt.
@@ -208,10 +207,10 @@ Art. 19. (1) Steuerschuldner ist in den Fällen
 - 3. im Fall des Art. 7 Abs. 4 zweiter Satz in dem Zeitpunkt, in dem die Lieferung ausgeführt wird.
 
 ## Art. 20
-<!-- {"label":"Art. 20","id":"NOR12054645","since":"1995-01-06","amended_by":"BGBl. Nr. 21/1995"} -->
+<!-- {"label":"Art. 20","id":"NOR40062058","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **Veranlagungszeitraum und Einzelbesteuerung**
-Art. 20. (1) Bei der Berechnung der Steuer ist die Summe der Umsätze gem. Art. 1 Abs. 1, für welche die Steuerschuld im Laufe eines Veranlagungszeitraumes entstanden ist, zu berücksichtigen. Dem ermittelten Betrag sind die nach Art. 7 Abs. 4 zweiter Satz und gemäß Art. 19 Abs. 1 Z 3 geschuldeten Beträge hinzuzurechnen.
+Art. 20. (1) Bei der Berechnung der Steuer ist die Summe der Umsätze gem. Art. 1 Abs. 1, für welche die Steuerschuld im Laufe eines Veranlagungszeitraumes entstanden ist, zu berücksichtigen. Dem ermittelten Betrag sind die nach Art. 7 Abs. 4 zweiter Satz geschuldeten Beträge hinzuzurechnen.
 (2) Beim innergemeinschaftlichen Erwerb neuer Fahrzeuge durch andere Erwerber als die in Art. 1 Abs. 2 Z 2 genannten Personen ist die Steuer für jeden einzelnen steuerpflichtigen Erwerb zu berechnen (Fahrzeugeinzelbesteuerung).
 
 ## Art. 21
