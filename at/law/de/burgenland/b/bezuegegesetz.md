@@ -83,6 +83,15 @@ Den Mitgliedern der Landesregierung - mit Ausnahme des Landeshauptmannes - gebü
 - c) als Vertretungsorgan einer gesetzlichen beruflichen Vertretung oder eines Sozialversicherungsträgers,
 ist der Bezug des Mitgliedes des Landtages einschließlich einer allfälligen Amtszulage nur in dem Ausmaß auszuzahlen, um das die Summe der in lit. a bis c genannten Beträge hinter jenem Betrag zurückbleibt, der 112,5 v.H. des jeweiligen Gehaltes eines Landesbeamten des Dienststandes der Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen, entspricht. Für die erforderliche Vergleichsberechnung sind die Bruttobeträge heranzuziehen. Werden die in lit. a bis c genannten Beträge für einen längeren Zeitraum bezogen als für einen Monat, so sind sie verhältnismäßig umzurechnen. Hiebei gelten Einkünfte, die für einen nicht feststellbaren Zeitraum zufließen, als jährliche Einkünfte des betreffenden Kalenderjahres.
 
+## § 9
+<!-- {"label":"§ 9","id":"LBG12006560","since":"1998-07-01","amended_by":"LGBl. Nr. 13/1998"} -->
+
+**§ 9**
+(1) Die Mitglieder der Landesregierung - mit Ausnahme des Landeshauptmannes - haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten. Der monatliche Pensionsbeitrag beträgt 16 v.H. des Bezuges bzw. des gemäß § 7 Abs. 2 verringerten Bezuges und der Sonderzahlungen.
+(2) Auf Antrag eines ehemaligen Mitgliedes der Landesregierung, das keinen Anspruch auf Ruhebezug erlangt hat, hat das Land Burgenland die gemäß Abs. 1 geleisteten Pensionsbeiträge, soferne nicht § 11 Unvereinbarkeitsgesetz 1983, BGBl. Nr. 330, Anwendung findet, diesem Mitglied zu überweisen. Den Hinterbliebenen eines ehemaligen Mitgliedes der Landesregierung gebührt auf Antrag und unter sinngemäßer Anwendung des § 42 Abs. 1 und 2 des Pensionsgesetzes 1965 dieser Überweisungsbetrag, wenn dieses Mitglied am Sterbetag Anspruch darauf gehabt hätte.
+(2a) Abs. 2 ist nicht anzuwenden, wenn das Mitglied der Landesregierung nur deshalb keinen Anspruch auf Ruhebezug erlangt hat, weil es das 55. Lebensjahr noch nicht vollendet hat.
+(3) Zeiträume der früheren Funktionsausübung als Mitglied der Landesregierung, für die Beiträge gemäß Abs. 2 oder gemäß § 11 Unvereinbarkeitsgesetz 1983 überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied der Landesregierung nur dann bei der Ermittlung des Ruhe-(Versorgungs-)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Land Burgenland vom ehemaligen Mitglied der Landesregierung rückerstattet werden.
+
 ## § 10
 <!-- {"label":"§ 10","id":"LBG12004503","since":"1993-01-01","amended_by":"LGBl. Nr. 93/1992"} -->
 
@@ -207,15 +216,15 @@ Die Bezugsberechtigten dürfen auf die ihnen nach Abschnitt I dieses Gesetzes zu
 (Anm.: entfallen mit LGBL. Nr. 93/1992)
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40012494","since":"1993-01-01","amended_by":"LGBl. Nr. 93/1992"} -->
+<!-- {"label":"§ 28","id":"LBG12006561","since":"1998-07-01","amended_by":"LGBl. Nr. 13/1998"} -->
 
 **Artikel V**
-**§ 28**
-(1) Den Mitgliedern der Landesregierung - mit Ausnahme des Landeshauptmannes - gebühren nach Maßgabe der folgenden Bestimmungen auf Antrag monatliche Ruhebezüge, wenn ihre Funktionsdauer in einer oder in mehreren Funktionen unter Berücksichtigung des Abs. 3 zusammen wenigstens sieben Jahre betragen hat.
-(2) Der Ruhebezug wird auf der Grundlage des gemäß § 4 festgelegten Bezuges und der Funktionsdauer unter Berücksichtigung der Absätze 3 bis 5 und des § 29 ermittelt. Hat das Mitglied der Landesregierung mehrere Funktionen ausgeübt, so ist die mit dem höchsten Bezuge verbundene Funktion maßgebend.
+§ 28. (1) Den Mitgliedern der Landesregierung - mit Ausnahme des Landeshauptmannes - gebühren nach Maßgabe der folgenden Bestimmungen auf Antrag monatliche Ruhebezüge, wenn ihre Funktionsdauer in einer oder in mehreren Funktionen unter Berücksichtigung des Abs. 3 zusammen wenigstens sieben Jahre betragen hat.
+(2) Der Ruhebezug wird auf der Grundlage des gemäß § 4 festgelegten Bezuges und der Funktionsdauer unter Berücksichtigung der Absätze 3 bis 5 und des § 29 ermittelt. Der Ruhebezug wird auf der Grundlage des gemäß § 4 festgelegten Bezuges und der Funktionsdauer unter Berücksichtigung der Absätze 3 bis 6 und des § 29 ermittelt. Hat das Mitglied der Landesregierung mehrere Funktionen ausgeübt, so ist die mit dem höchsten Bezuge verbundene Funktion maßgebend.
 (3) Zeiten, die ein Mitglied der Landesregierung als Mitglied des Bgld. Landtages zurückgelegt hat, sind sowohl für die Begründung des Anspruches auf Ruhebezug als auch für die Bemessung des Ruhebezuges den Zeiten der Funktionsausübung als Mitglied der Landesregierung im Sinne des Abs. 1 zuzurechnen; hiebei ist jedes Jahr der Funktionsausübung als einer der Präsidenten des Landtages sechs Monaten und jedes Jahr der Funktionsausübung als sonstiges Mitglied des Landtages vier Monaten der Ausübung der im Abs. 1 genannten Funktionen gleichzuhalten. Für die Begründung des Anspruches auf Ruhebezug sind solche Zeiten nur bis zu einem Ausmaß von zwei Jahren anrechenbar.
 (4) Eine Zurechnung nach Abs. 3 hat nur zu erfolgen, soweit sie zur Erreichung des vollen Ruhebezuges erforderlich ist und soweit ein Pensionsbeitrag in jener Höhe geleistet wurde oder nachträglich geleistet wird, die sich aus § 9 in der bis zum Inkrafttreten dieses Gesetzes geltenden Fassung ergibt.
 (5) Eine mehrfache Berücksichtigung ein und desselben Zeitraumes ist unzulässig.
+(6) Die ruhebezugsfähige Funktionsdauer nach Abs. 2 ist in vollen Jahren und Monaten auszudrücken; Bruchteile eines Monates zählen als voller Monat.
 
 ## § 29
 <!-- {"label":"§ 29","id":"LBG12005165","since":"1994-04-21","amended_by":"LGBl. Nr. 22/1994"} -->
@@ -224,10 +233,11 @@ Die Bezugsberechtigten dürfen auf die ihnen nach Abschnitt I dieses Gesetzes zu
 (2) Die Bestimmungen des § 9 Abs. 1, 3, 4 und 5 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der ruhegenußfähigen Landesdienstzeit die Zeiten der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40012400","since":"1972-07-01"} -->
+<!-- {"label":"§ 30","id":"LBG12006590","since":"1998-07-01","amended_by":"LGBl. Nr. 13/1998"} -->
 
-**§ 30**
-Der Ruhebezug beträgt nach Vollendung des siebenten Jahres der Funktionsdauer 50 v.H. des Bezuges nach § 28 Abs. 2 und erhöht sich für jedes weitere Jahr der Funktionsdauer um 5 v.H. dieses Bezuges. Der Ruhebezug darf 80 v.H. des Bezuges nach § 28 Abs. 2 nicht übersteigen.
+§ 30. Der Ruhebezug beträgt nach Vollendung des siebenten Jahres der Funktionsdauer 50 % des Bezuges nach § 28 Abs. 2 und erhöht sich
+- 1. für jedes weitere Jahr der Funktionsdauer um 5 % und
+- 2. für jedes restliche Monat der Funktionsdauer um 0,417 % dieses Bezuges. Das sich daraus ergebende Prozentausmaß ist auf zwei Kommastellen zu runden. Der Ruhebezug darf 80 % des Bezuges nach § 28 Abs. 2 nicht übersteigen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"LBG12005166","since":"1994-04-21","amended_by":"LGBl. Nr. 22/1994"} -->
@@ -282,11 +292,10 @@ Zeiten, während welcher eine im Artikel 58 L-VG genannte Person mit der Fortfü
 (2) Auf die Versorgungsbezüge des überlebenden Ehegatten und der Waisen ist § 31 mit der Maßgabe anzuwenden, daß bei der im § 31 vorgesehenen Vergleichsberechnung jener Hundertsatz des Bezuges nach § 28 Abs. 2 zugrunde zu legen ist, der dem Hundertsatz des nach Abs. 1 bemessenen Versorgungsbezuges entspricht.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40012496","since":"1993-07-01","amended_by":"LGBl. Nr. 22/1994"} -->
+<!-- {"label":"§ 37","id":"LBG12006562","since":"1998-07-01","amended_by":"LGBl. Nr. 13/1998"} -->
 
-**§ 37**
-(1) Bei der in diesem Artikel geregelten Versorgung sind die Bestimmungen der §§ 11, 13 bis 13c, 16 Abs. 1, 20 Abs. 2, 5 und 6, 21, 23, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sinngemäß anzuwenden.
-(2) Die sinngemäße Anwendung der im Abs. 1 angeführten §§ 13a bis 13c des Pensionsgesetzes 1965 in der für die landesbeamten jeweils geltenden Fassung hat mit der Maßgabe zu erfolgen, daß an die Stelle des Ausdrucks ‚monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz‘ der Ausdruck ‚monatlich wiederkehrende Geldleistungen nach dem Art. V dieses Gesetzes‘ und an die Stelle des Ausdrucks ‚der Beamte des Ruhestandes und der ehemalige Beamte des Ruhestandes‘ der ausdruck ‚Beziher von Ruhe- und Versorgungsbezügen nach diesem Gesetz‘ tritt. Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat. Die sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen des § 31 auszuzahlende Ruhebezug zu bilden hat.
+§ 37. (1) Bei der in diesem Artikel geregelten Versorgung sind die Bestimmungen der §§ 11, 13, 13a, 15d, 16 Abs. 1, 20 Abs. 2, 5 und 6, 21, 23, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sinngemäß anzuwenden.
+(2) Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"LBG40012502","since":"1988-07-01"} -->
@@ -335,12 +344,128 @@ Personen, denen auf Grund dieses Gesetzes keine Ruhe-(Versorgungs-)bezüge gebü
 **§ 43**
 Auf Versorgungsbezüge für Hinterbliebene, die schon vor dem 1. Jänner 1995 Anspruch auf Versorgungsbezug erworben haben, sind die am 31. Dezember 1994 geltenden Bestimmungen über die Versorgungsbezüge weiterhin und § 62a Abs. 2 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung anzuwenden.
 
-## Art. 2
-<!-- {"label":"Art. 2","id":"LBG40012501","since":"1993-07-01","amended_by":"LGBl. Nr. 22/1994"} -->
+## § 44
+<!-- {"label":"§ 44","id":"LBG12006563","since":"1998-07-01","amended_by":"LGBl. Nr. 13/1998"} -->
 
-**Änderung des Burgenländischen Bezügegesetzes**
+**Artikel VII**
+**Besondere Übergangsbestimmungen für die Zeit nach dem Ablauf des 30. Juni 1998**
+**§ 44**
+**Zeitlicher Geltungsbereich**
+Die §§ 45 bis 51 sind auf Zeiträume anzuwenden, die nach dem Ablauf des 30. Juni 1998 liegen.
+
+## § 45
+<!-- {"label":"§ 45","id":"LBG12006564","since":"1998-07-01","amended_by":"LGBl. Nr. 13/1998"} -->
+
+**§ 45**
+**Weiteranwendung der Bestimmungen über Ruhe- und Versorgungsbezüge kraft Gesetzes**
+(1) Einen Anspruch auf Ruhebezug nach diesem Gesetz können nur mehr Personen erwerben, die mit Ablauf des 30. Juni 1998
+- 1. zehn Jahre an ruhebezugsfähiger Gesamtzeit im Sinne der gemäß Art. 2 Abs. 1 des Gesetzes LGBl. Nr. 93/1992 in der jeweils geltenden Fassung weiterhin anzuwendenden §§ 18 und 19 oder
+- 2. sieben Jahre an ruhebezugsfähiger Funktionsdauer im Sinne der §§ 28 und 29
+aufweisen.
+(2) Die Voraussetzungen des Abs. 1 gelten auch für die Erlangung eines Anspruches auf Versorgungsbezug nach einer in diesem Absatz angeführten Person.
+(3) Auf Personen nach den Abs. 1 und 2 sind für die Zeit nach dem 30. Juni 1998 folgende Rechtsvorschriften anzuwenden:
+- 1. das Burgenländische Landesbezügegesetz, LGBl. Nr. 12/1998, mit Ausnahme der §§ 11 bis 14,
+- 2. folgende in Betracht kommenden Bestimmungen dieses Gesetzes:
+  - a) vom Abschnitt I nur mehr der § 9,
+  - b) Abschnitt II, wenn die Voraussetzungen für den Anfall eines Ruhe- oder Versorgungsbezuges erfüllt sind, und
+  - c) Abschnitt III, soweit er sich auf die anzuwendenden Bestimmungen der Abschnitte I und II bezieht,
+- 3. Artikel 2 des Gesetzes LGBl. Nr. 93/1992 in der jeweils geltenden Fassung.
+(4) Auf Personen nach den Abs. 1 und 2 sind § 9, die Bestimmungen dieses Gesetzes über Ruhe- und Versorgungsbezüge sowie die im Abs. 3 Z 3 angeführte Bestimmung mit der Maßgabe anzuwenden, daß dem Pensionsbeitrag, dem allfälligen Ruhebezug und dem allfälligen Versorgungsbezug nicht die Bezüge (hinsichtlich des Pensionsbeitrages auch die Sonderzahlung) nach dem Burgenländischen Landesbezügegesetz zugrunde zu legen sind, sondern die Bezüge (hinsichtlich des Pensionsbeitrages auch die Sonderzahlung), auf die die betreffende Person jeweils nach diesem Gesetz in der Fassung der Gesetze LGBl. Nr. 93/1992 und Nr. 22/1994 Anspruch hätte.
+
+## § 46
+<!-- {"label":"§ 46","id":"LBG12006565","since":"1998-07-01","amended_by":"LGBl. Nr. 13/1998"} -->
+
+**§ 46**
+**Optionsrecht**
+(1) Personen, die am 30. Juni 1998 eine im Burgenländischen Landesbezügegesetz angeführte Funktion bekleiden und mit Ablauf des 30. Juni 1998 eine geringere als im § 45 Abs. 1 Z 1 oder 2 genannte ruhebezugsfähige Gesamtzeit oder ruhebezugsfähige Funktionsdauer aufweisen, können bis zum Ablauf des 30. November 1998 schriftlich erklären, daß auf sie weiterhin die im § 45 Abs. 3 Z 2 und 3 angeführten Rechtsvorschriften anzuwenden sind. Mitgliedern des Landtages steht dieses Optionsrecht nur unter der weiteren Voraussetzung zu, daß sie in den Anwendungsbereich des Art. 2 Abs. 1 des Gesetzes LGBl. Nr. 93/1992 in der jeweils geltenden Fassung fallen.
+(2) Personen, die vor Ablauf des 30. Juni 1998 aus einer in diesem Gesetz angeführten Funktion ohne Anspruch auf Ruhebezug nach diesem Gesetz ausgeschieden sind und am 30. Juni 1998 keine solche Funktion bekleiden, können, wenn sie in der Zeit nach dem 30. Juni 1998 mit einer Funktion nach dem Burgenländischen Landesbezügegesetz betraut werden, innerhalb von drei Monaten nach Übernahme der Funktion schriftlich erklären, daß auf sie weiterhin die Rechtsvorschriften nach § 45 Abs. 3 Z 2 und 3 anzuwenden sind.
+
+## § 47
+<!-- {"label":"§ 47","id":"LBG12006566","since":"1998-07-01","amended_by":"LGBl. Nr. 13/1998"} -->
+
+**§ 47**
+**Rechtsfolgen einer Option**
+(1) Auf Personen, die innerhalb offener Frist eine schriftliche Erklärung im Sinne des § 45 Abs. 1 oder 2 abgeben, sind die im § 45 Abs. 3 angeführten Rechtsvorschriften und § 45 Abs. 4 nach Maßgabe der Abs. 2 bis 10 anzuwenden.
+(2) Für den Erwerb eines Anspruches auf Ruhebezug sind auch in den Fällen des Abs. 1
+- 1. zehn Jahre an ruhebezugsfähiger Gesamtzeit im Sinne der §§ 18 und 19 oder
+- 2. sieben Jahre an ruhebezugsfähiger Funktionsdauer im Sinne der §§ 28 und 29 erforderlich. Für die Bemessung des Ruhebezuges zählen diese Zeiten jedoch nur, soweit sie vor dem 1. Juli 1998 liegen.
+Zeiten, für die Pensionsbeiträge überwiesen worden sind, zählen weder für den Erwerb eines Anspruches auf Ruhebezug, noch für die Bemessung des Ruhebezuges. Die Zeit der Funktionsausübung als Mitglied des Nationalrates, Bundesrates oder eines anderen Landtages zählt nur dann zur ruhebezugsfähigen Gesamtzeit, wenn für diese Zeit ein Beitrag nach § 9 Abs. 3 dieses Gesetzes in der Fassung des Gesetzes LGBl. Nr. 93/1992 bis spätestens 30.6.1998 geleistet wird.
+(3) An die Stelle des im § 20 Abs. 1 angeführten Ausmaßes der Bemessungsgrundlage von 50 % tritt ein Prozentsatz, der sich aus der Multiplikation der Anzahl der vor dem 1. Juli 1998 liegenden Monate nach Abs. 2 Z 1 mit der Zahl 0,41666 ergibt.
+(4) An die Stelle des im § 30 angeführten Ausmaßes der Bemessungsgrundlage von 50 % tritt ein Prozentsatz, der sich aus Multiplikation der Anzahl der vor dem 1. Juli 1998 liegenden Monate nach Abs. 2 Z 2 mit der Zahl 0,59523 ergibt.
+(5) Die Abs. 2 bis 4 sind auch bei der Bemessung von Versorgungsbezügen für Hinterbliebene nach den im Abs. 1 angeführten Personen anzuwenden.
+(6) Die im Abs. 1 angeführten Personen haben für Zeiten der ruhebezugsfähigen Gesamtzeit nach Abs. 2 Z 1 oder der ruhebezugsfähigen Funktionsdauer nach Abs. 2 Z 2, die nach dem 30. Juni 1998 liegen, einen Pensionsbeitrag zu leisten. Die Pensionsbeitragspflicht endet mit dem Monat, mit dem eine solche Person die im Abs. 2 Z 1 oder 2 angeführte Gesamtsumme an ruhebezugsfähiger Gesamtzeit oder an ruhebezugsfähiger Funktionsdauer erreicht.
+(7) Für die Bemessung des Pensionsbeitrages nach Abs. 6 ist der für die Höhe des Pensionsbeitrages gesetzlich vorgesehene Prozentsatz
+- 1. für Mitglieder des Burgenländischen Landtages, für den Amtsführenden Präsidenten und den Vizepräsidenten des Landesschulrates für Burgenland mit der Anzahl der vor dem 1. Juli 1998 liegenden Monate nach Abs. 2 Z 1 zu vervielfachen und durch die Zahl 120 zu teilen,
+- 2. für Mitglieder der Burgenländischen Landesregierung mit Ausnahme des Landeshauptmannes mit der Anzahl der vor dem 1. Juli 1998 liegenden Monate nach Abs. 2 Z 2 zu vervielfachen und durch die Zahl 84 zu teilen.
+(8) Personen nach § 46, die innerhalb offener Frist eine schriftliche Erklärung im Sinne des § 46 abgeben und denen vor dem Ablauf des 30. Juni 1998 ein Pensionsbeitrag gemäß § 9 Abs. 2 dieses Gesetzes oder gemäß Art. 2 Abs. 8 des Gesetzes LGBl. Nr. 93/1992 in der jeweils geltenden Fassung überwiesen worden ist, haben innerhalb der offenen Frist des § 46 schriftlich und unwiderruflich zu erklären, ob sie nach Beendigung der neuerlichen Funktionsausübung die überwiesenen Beiträge dem Land Burgenland gemäß § 9 Abs. 3 dieses Gesetzes oder gemäß Art. 2 Abs. 9 des Gesetzes LGBl. Nr. 93/1992 in der jeweils geltenden Fassung rückerstatten werden. Im Falle der rechtzeitigen Erklärung, die Pensionsbeiträge rückzuerstatten, gelten die Zeiten der früheren Funktionsausübung, für die Pensionsbeiträge überwiesen worden sind, als Zeiten gemäß Abs. 2 Z 1 oder Z 2. Die durch die fristgerechte Abgabe der Erklärung begründete Verpflichtung zur Rückerstattung überwiesener Pensionsbeiträge ist mit Bescheid festzustellen. Wird die Erklärung nicht fristgerecht abgegeben, ist eine Rückerstattung der überwiesenen Pensionsbeiträge nicht mehr möglich.
+(9) Auf eine im Abs. 1 genannte Person ist § 14 des Burgenländischen Landesbezügegesetzes (Pensionskassenregelung) bei Vorliegen der dort genannten Voraussetzungen mit der Maßgabe anzuwenden, daß der dort genannte Prozentsatz des vom Land zu leistenden Beitrages
+- 1. im Fall des Abs. 3 durch 120 zu teilen und anschließend mit der Zahl der Monate zu vervielfachen ist, um die die Zahl 120 die Anzahl der vor dem 1. Juli 1998 liegenden Monate nach Abs. 2 Z 1 übersteigt,
+- 2. im Fall des Abs. 4 durch 84 zu teilen und anschließend mit der Zahl der Monate zu vervielfachen ist, um die die Zahl 84 die Anzahl der vor dem 1. Juli 1998 liegenden Monate nach Abs. 2 Z 2 übersteigt.
+Der Beitrag des Landes gemäß § 4 Abs. 1 des Burgenländischen Pensionskassenvorsorgegesetzes, LGBl. Nr. 15/1998, verringert sich entsprechend.
+(10) Wird Abs. 9 auf § 14 Abs. 2 des Burgenländischen Landesbezügegesetzes angewendet, so verringern sich die nach den §§ 3 und 4 des Burgenländischen Landesbezügegesetzes gebührenden Bezüge abweichend vom § 14 Abs. 2 Z 1 des Burgenländischen Landesbezügegesetzes auf das Ausmaß, das sich aus der Teilung der Zahl 100 durch den um 100 erhöhten Prozentsatz gemäß Abs. 10 Z 1 ergibt.
+(11) In den Fällen der §§ 45 bis 47 sind auf die Berechnung der ruhebezugsfähigen Gesamtzeit und der ruhebezugsfähigen Funktionsdauer § 19 Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 93/1992 und § 28 Abs. 6 anzuwenden.
+
+## § 48
+<!-- {"label":"§ 48","id":"LBG12006567","since":"1998-07-01","amended_by":"LGBl. Nr. 13/1998"} -->
+
+**§ 48**
+**Vollständiger Übergang auf das Burgenländische Landesbezügegesetz**
+(1) Auf Personen,
+- 1. die unter § 46 fallen, aber innerhalb offener Frist eine schriftliche Erklärung im Sinne des § 46 nicht abgeben, oder
+- 2. die nicht in den Anwendungsbereich des Art. 2 Abs. 1 des Gesetzes LGBl. Nr. 93/1992 fallen und am 30. Juni 1998 die Funktion eines Mitgliedes des Burgenländischen Landtages bekleiden und mit Ablauf des 30. Juni 1998 eine geringere als im § 45 Abs. 1 Z 1 oder 2 genannte ruhebezugsfähige Gesamtzeit aufweisen oder
+- 3. die erst nach dem 30. Juni 1998 erstmals mit einer im Burgenländischen Landesbezügegesetz angeführten Funktion betraut werden,
+ist - soweit nicht Abs. 6 und § 49 ausdrücklich anderes anordnen - anstelle dieses Gesetzes und des Gesetzes LGBl. Nr. 93/1992 in der jeweils geltenden Fassung das Burgenländische Landesbezügegesetz anzuwenden.
+(2) Die im Abs. 1 Z 2 angeführten Personen sind berechtigt, für alle oder einzelne Monate der Ausübung der Funktion eines Mitgliedes des Landtages Pensionsbeiträge bis spätestens 30. November 1998 nachzuzahlen. Pensionsbeiträge können nur für jene Monate der Funktionsausübung nachgezahlt werden, die vor dem Ablauf des 30. Juni 1998 liegen. Auf die nachzuzahlenden Pensionsbeiträge ist Art. 2 Abs. 1 des Gesetzes LGBl. Nr. 93/1992 in der Fassung LGBl. Nr. 22/1994
+anzuwenden.
+(3) Die Pensionsbeiträge, die von den im Abs. 1 Z 1 angeführten Personen nach § 9 dieses Gesetzes und nach Art. 2 Abs. 1 des Gesetzes LGBL.NR. 93/1992 in der Fassung LGBL.NR. 22/1994 geleistet worden sind, sind mit den monatlich von der Österreichischen Nationalbank veröffentlichten Sekundärmarktrenditen der Bundesanleihen bis zum Stichtag 30. Juni 1998 entsprechend aufzuzinsen. Die aufgezinsten Pensionsbeiträge und die von den im Abs. 1 Z 2 angeführten Personen nach Abs. 2 fristgerecht nachgezahlten Pensionsbeiträge sind für die Überweisungsbeträge gemäß Abs. 4 bis 7 zu verwenden.
+(4) Das Land hat einen Überweisungsbetrag zu leisten
+- 1. für Personen nach § 46 Abs. 1, die innerhalb offener Frist eine schriftliche Erklärung im Sinne des § 46 nicht abgeben und denen vor dem Ablauf des 30. Juni 1998 kein Pensionsbeitrag gemäß § 9 Abs. 2 dieses Gesetzes oder gemäß Art. 2 Abs. 8 des Gesetzes LGBL.NR. 93/1992 in der Fassung LGBl. Nr. 22/ 1994 überwiesen worden ist,
+- 2. für Personen nach § 46 Abs. 2, die innerhalb offener Frist eine schriftliche Erklärung im Sinne des § 46 nicht abgeben und denen vor dem Ablauf des 30. Juni 1998 kein Pensionsbeitrag gemäß § 9 Abs. 2 dieses Gesetzes oder gemäß Art. 2 Abs. 8 des Gesetzes LGBL.NR. 93/1992 in der Fassung LGBl. Nr. 22/ 1994 überwiesen worden ist,
+- 3. für Personen nach § 46, die innerhalb offener Frist eine schriftliche Erklärung im Sinne des § 46 nicht abgeben und denen vor dem Ablauf des 30. Juni 1998 ein Pensionsbeitrag gemäß § 9 Abs. 2 dieses Gesetzes oder gemäß Art. 2 Abs. 8 des Gesetzes LGBl. Nr. 93/1992 in der Fassung LGBl. Nr. 22/1994 überwiesen worden ist, sofern der überwiesene Pensionsbeitrag dem Land Burgenland im Falle des § 46 Abs. 1 bis spätestens 30. September 1998 und im Falle des § 46 Abs. 2 innerhalb von drei Monaten nach Übernahme der Funktion rückerstattet wird und
+- 4. für die im Abs. 1 Z 2 angeführten Personen.
+(5) Der Überweisungsbetrag ist
+- 1. für die im Abs. 4 Z 1 und 4 angeführten Personen bis zum 28. Februar 1999,
+- 2. für die im Abs. 4 Z 2 angeführten Personen innerhalb von drei Monaten nach dem Ende der Frist für die im § 46 Abs. 2 vorgesehene Erklärung und
+- 3. für die im Abs. 4 Z 3 angeführten Personen innerhalb von drei Monaten nach dem Ende der Frist für die Rückerstattung der Pensionsbeiträge
+zu leisten.
+(6) Der Überweisungsbetrag ist an jenen Pensionsversicherungsträger zu leisten, der auf Grund der ausgeübten Erwerbstätigkeit zuständig ist oder auf Grund der zuletzt ausgeübten Erwerbstätigkeit zuständig war. War das Organ bis zum 30. Juni 1998 nach keinem anderen Bundesgesetz in der Pensionsversicherung pflichtversichert, so ist der Anrechnungsbetrag an die Pensionsversicherungsanstalt der Angestellten zu leisten. Dies gilt nicht für Organe, die in einem pensionsversicherungsfreien Dienstverhältnis standen. Auf diese Organe sind § 9 Abs. 2 dieses Gesetzes und Art. 2 Abs. 8 des Gesetzes LGBl. Nr. 93/1992 in der jeweils geltenden Fassung weiter anzuwenden. Für die Höhe des Überweisungsbetrages gilt § 311 ASVG mit der Maßgabe, daß der Berechnung des Überweisungsbetrages Entgelte nur soweit zugrundezulegen sind, als das Organ insgesamt die Höchstbeitragsgrundlage nicht erreicht hat. Die Monate, für die ein Überweisungsbetrag geleistet wird, gelten als Beitragsmonate der Pflichtversicherung nach den vom jeweiligen Pensionsversicherungsträger anzuwendenden sozialversicherungsrechtlichen Vorschriften. § 70 ASVG, § 127b GSVG und § 118b BSVG sind nicht anzuwenden.
+(7) Der nach der Überweisung gemäß Abs. 4 bis 6 verbleibende restliche Betrag nach Abs. 3 ist als Deckungserfordernis im Sinne des § 48 des Pensionskassengesetzes (PKG), BGBl. Nr. 281/1990, in der Fassung BGBl. I Nr. 64/1997, an die in einer Erklärung gemäß dem § 3 Abs. 2 des Burgenländischen Pensionskassenvorsorgegesetzes (Bgld. PKVG), LGBl. Nr. 15/1998 festgelegte Pensionskasse zu übertragen, mit der das Land einen Pensionskassenvertrag gemäß § 3 Abs. 1 Bgld. PKVG abgeschlossen hat. Wird keine Erklärung gemäß § 3 Abs. 2 Bgld. PKVG abgegeben, ist der nach der Überweisung gemäß Abs. 4 verbleibende restliche Beitrag nach Abs. 3 einem Versicherungsunternehmen für einen Versicherungsvertrag für eine Rentenversicherung ohne Rückkaufsrecht zu überweisen, sofern das Organ einen solchen Versicherungsvertrag abgeschlossen hat.
+
+## § 49
+<!-- {"label":"§ 49","id":"LBG12006568","since":"1998-07-01","amended_by":"LGBl. Nr. 13/1998"} -->
+
+**§ 49**
+**Weiteranwendung der Bestimmungen über Ruhe- und Versorgungsbezüge bei Unfähigkeit zur weiteren Funktionsausübung**
+(1) Auf Personen nach § 48 Abs. 1 Z 1, die
+- 1. wegen Unfähigkeit zur weiteren Funktionsausübung aus ihrer Funktion ausscheiden und
+- 2. bereits am 30. Juni 1998 die für ihre zum Zeitpunkt dieses Ausscheidens ausgeübte Funktion maßgebenden zeitlichen Voraussetzungen des § 18 Abs. 2 erfüllt haben,
+sind ab dem Zeitpunkt des Ausscheidens Abschnitt II und - soweit er sich auf Abschnitt II bezieht - Abschnitt III dieses Gesetzes sowie Art. 2 des Gesetzes LGBl. Nr. 93/1992 in der jeweils geltenden Fassung anzuwenden.
+(2) Für die Mitglieder der Landesregierung mit Ausnahme des Landeshauptmannes, die wegen Unfähigkeit zur weiteren Funktionsausübung aus ihrer Funktion als Mitglied der Landesregierung ausscheiden, gelten die Voraussetzungen des Abs. 1 Z 2 auch dann als erfüllt, wenn sie vor dem 1. Juli 1998 die Funktion eines Mitgliedes der Landesregierung bekleidet haben.
+(3) Scheidet eine Person gemäß Abs. 1 oder 2 mit Anspruch auf Pensionsversorgung nach Abschnitt II und - soweit er sich auf Abschnitt II bezieht - Abschnitt III dieses Gesetzes oder Art. 2 des Gesetzes LGBl. Nr. 93/1992, in der jeweils geltenden Fassung, aus der Funktion aus, ist § 12 Burgenländisches Landesbezügegesetz nicht anzuwenden.
+
+## § 50
+<!-- {"label":"§ 50","id":"LBG12006569","since":"1998-07-01","amended_by":"LGBl. Nr. 13/1998"} -->
+
+**§ 50**
+**Landeshauptmann**
+Für Personen, die die Funktion des Landeshauptmannes am 1. Juli 1998 ausüben oder vor dem 1. Juli 1998 ausgeübt haben und am 1. Juli 1998 keinen Anspruch auf Ruhebezug aus dieser Funktion haben (§ 49k des Bezügegesetzes, BGBl. Nr. 273/1973, in der Fassung BGBl. I Nr. 64/1967), gelten anstelle der §§ 45 bis 49 die §§ 49e bis 49j des Bezügegesetzes, BGBl. Nr. 273/1973, in der Fassung BGBl. I Nr. 64/1997 sinngemäß mit der Maßgabe, daß
+- 1. an die Stelle der Datumsangabe “31. Juli 1997” die Datumsangabe “30. Juni 1998”, an die Stelle der Datumsangabe “1. August 1997” die Datumsangabe “1. Juli 1998” und an die Stelle der Datumsangabe “31. Dezember 1997” die Datumsangabe “30. November 1998” treten,
+- 2. in § 49f Abs. 2 auch die Betrauung mit einer Funktion nach den bezügerechtlichen Regelungen des Landes nach dem Stichtag erfaßt ist und
+- 3. die Verweisungen auf Bestimmungen des Bundesbezügegesetzes durch Verweisungen auf vergleichbare Bestimmungen des Burgenländischen Landesbezügegesetzes ersetzt werden.
+
+## § 51
+<!-- {"label":"§ 51","id":"LBG12006570","since":"1998-07-01","amended_by":"LGBl. Nr. 13/1998"} -->
+
+**§ 51**
+**Amtsführender Präsident und Vizepräsident des Landesschulrates für Burgenland**
+Auf den Amtsführenden Präsidenten und den Vizepräsidenten des Landesschulrates für Burgenland sind die §§ 45 bis 49 mit der Maßgabe anzuwenden, daß die Verweisungen auf Bestimmungen dieses Gesetzes oder der Gesetze LGBl. Nr. 93/1992 oder LGBl. Nr. 22/1994 durch Verweisungen auf vergleichbare Bestimmungen des § 11 des Burgenländischen Schulaufsichtsgesetzes, LGBl. Nr. 5/1964, in der Fassung LGBl. Nr. 55/1994, ersetzt werden.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"LBG12006571","since":"1998-07-01","amended_by":"LGBl. Nr. 13/1998"} -->
+
+**Änderungen des Burgenländischen Bezügegesetzes**
 **A**
-**Gesetz vom 16. Juni 1988, LGBl. Nr. 52, mit dem das Burgenländische Bezügegesetz geändert wird.**
+Gesetz vom 16. Juni 1988, LGBl. Nr. 52, mit dem das Burgenländische Bezügegesetz geändert wird.
 **Artikel I**
 Das Burgenländische Bezügegesetz, LGBl. Nr. 14/1973, zuletzt geändert durch das Landesgesetz LGBl. Nr. 6/1986, wird wie folgt geändert:
 1. (1) Die Bezüge, die den im § 1 Abs. 1 des Burgenländischen Bezügegesetzes genannten obersten Organen gebühren, sind für die Zeit vom 1. Juli 1988 bis zum 31. Dezember 1988 auf der Bemessungsgrundlage des Gehaltes eines Landesbeamten des Dienstandes der Allgemeinen Verwaltung, Dienstklasse IX im Jahre 1987 zu ermitteln.
@@ -355,10 +480,11 @@ Gesetz vom 14. Dezember 1990, LGBl. Nr. 33/1991, mit dem das Burgenländische Be
 **Artikel II**
 Im Falle des Zusammentreffens von zwei oder mehreren Ruhebezügen (Versorgungsbezügen) ist der Art. I Z 6 nur anzuwenden, wenn mindestens einer dieser Ruhebezüge (Versorgungsbezüge) nach dem Zeitpunkt des Inkrafttretens dieses gesetzes anfällt.
 **C**
-Gesetz vom 22. Oktober 1992, LGBl. Nr. 93, mit dem das Burgenländische Bezügegesetz geändert wird..
+Gesetz vom 22. Oktober 1992, LGBl. Nr. 93, mit dem das Burgenländische Bezügegesetz geändert wird, in der Fassung des Gesetzes LGBl. Nr. 22/1994.
 **Artikel 1**
 **(Im Text des Gesetzes bereits eingearbeitet)**
 **Artikel 2**
+**(LGBl. Nr. 93/1992)**
 **Übergangsbestimmungen**
 (1) Die §§ 9 sowie 18 bis 26 des Burgenländischen Bezügegesetzes in der bis zum Inkrafttreten dieses Gesetzes geltenden Fassung sind nach Maßgabe der folgenden Absätze weiterhin anzuwenden auf:
 - 1. Mitglieder des Landtages und deren Hinterbliebene, deren Ruhe- oder Versorgungsbezugsanspruch vor dem Inkrafttreten dieses Gesetzes entstanden ist;
@@ -399,6 +525,18 @@ des Ruhebezuges, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Landta
 - 5. § 25 lautet:
 “§ 25
 Die Bestimmungen der §§ 11, 13 bis 13c, 16 Abs. 1, 20 Abs. 1, 2, 5 und 6, 21, 23, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sind sinngemäß anzuwenden. Die sinngemäße Anwendung der §§ 13a bis 13c des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß an die Stelle des Ausdrucks “der Beamte des Ruhestandes und der ehemalige Beamte des Ruhestandes” der Ausdruck “Bezieher von Ruhe- und Versorgungsbezügen nach diesem Gesetz” tritt. Die sinngemäße Anwendung des § 43 Abs. 2 des Pensiondgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen der §§ 24a und 26 auszuzahlende Ruhebezug zu bilden hat.”
+(11) Die im Abs. 1 angeführten Bestimmungen werden wie folgt geändert:
+a) § 19 Abs. 6 lautet:
+“(6) Die ruhebezugsfähige Gesamtzeit nach Abs. 2 ist in vollen Jahren und Monaten auszudrücken; Bruchteile eines Monates zählen als voller Monat.”
+- b) § 20 lautet:
+“§ 20
+Der Ruhebezug beträgt bei
+einer ruhebezugsfähigen Gesamtzeit von zehn Jahren 50 % des Bezuges nach § 19 Abs. 1 und erhöht sich
+- 1. für jedes weitere ruhebezugsfähige Jahr um 3 % und
+- 2. für jedes weitere ruhebezugsfähige Monat um 0,25 %
+dieses Bezuges. Der Ruhebezug darf 80 % des Bezuges nach § 19 Abs. 1 nicht übersteigen.”
+- c) § 25 erster Satz lautet:
+“Die Bestimmungen der §§ 11, 13, 13a, 16 Abs. 1, 20 Abs. 5a, 21, 23, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung und § 20 Abs. 1, 2, 5 und 6 in der bis zum Ablauf des 31. August 1995 geltenden Fassung sind sinngemäß anzuwenden.
 **D**
 Gesetz vom 27. Jänner 1994, LGBl. Nr. 22/1994, mit dem das Burgenländische Bezügegesetz geändert wird.
 **Artikel I**
@@ -415,3 +553,83 @@ Es treten in Kraft:
 - 3. Artikel I Z 10 und 14 und der mit Artikel II dem Artikel 2 des Gesetzes LGBl. Nr. 93/1992 angefügte Abs. 10 Z 4 mit 1. Jänner 1995,
 - 4. Artikel III mit 1. Jänner 1994 und
 - 5. die übrigen Bestimmungen mit dem auf die Kundmachung dieses Gesetzes folgenden Tag.
+**E**
+Auf Grund des Artikels 2 des Gesetzes LGBl. Nr. 93/1992 weiterhin anzuwendende §§ 9 sowie 18 bis 26 des Burgenländischen Bezügegesetzes in der bis zum 31. Dezember 1992 gültigen und gem. Artikel II des Gesetzes LGBl. Nr. 22/1994 geänderten Fassung:
+**§ 9 *1**
+(1) Die Mitglieder des Landtages, der Landeshauptmannstellvertreter und die Landesräte haben einen monatlichen Pensionsbeitrag sowie einen monatlichen Pensionsbeitrag von jeder Sonderzahlung zu entrichten.
+(2) *2 Der monatliche Pensionsbeitrag beträgt für Mitglieder des Landtages 13 v.H., für den Landeshauptmann-Stellvertreter und die Landesräte 16 v.H. des Bezuges bzw. des gemäß § 7 Abs. 2 oder § 8 *3 verringerten Bezuges und der Sonderzahlungen.
+(3) *4 Werden als Mitglied des Nationalrates oder Bundesrates oder eines anderen Landtages verbrachte Zeiten gemäß § 19 Abs. 2 lit. b eingerechnet, so ist nachträglich ein Beitrag zu leisten. Dieser beträgt
+- a) für Zeiten vom 1. Jänner 1961 bis 31. Dezember 1977 5 v.H.
+- b) für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 5,5 v.H.
+- c) für Zeiten vom 1. Jänner 1979 bis 31. Dezember 1979 6 v.H.
+- d) für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 6,5 v.H.
+- e) *5 für Zeiten vom 1. Jänner 1981 bis 31. Jänner 1983 7 v.H.
+- f) *6 für Zeiten vom 1. Feber 1983 an 13 v.H.
+der während dieser Zeiten als Mitglied des Nationalrates oder Bundesrates oder eines anderen Landtages erhaltenen Entschädigung samt Sonderzahlungen.
+*1 Fassung gemäß Art. I Z 1 des Gesetzes LGBl. Nr. 21/1979 *2 Fassung gemäß Art. I Z 6 des Gesetzes LGBl. Nr. 4/1983 und Z 2
+des Gesetzes LGBl. Nr. 47/1989
+*3 Fassung gemäß Art. II des Gesetzes LGBl. Nr. 22/1994 *4 Absatzbezeichnung geändert gemäß Art. I Z 7 des Gesetzes LGBl. Nr. 12/1981
+*5 Fassung gemäß Art. III Z 1 lit. a des Gesetzes LGBl. Nr. 22/1984 *6 Angefügt gemäß Art. III Z 1 lit. b des Gesetzes LGBl. Nr. 22/1984
+**§ 18**
+(1) Einem Mitglied des Landtages gebührt nach Maßgabe der folgenden Bestimmungen auf Antrag ein monatlicher Ruhebezug, wenn die ruhebezugsfähige Gesamtzeit (§ 19 Abs. 2) mindestens 10 Jahre beträgt.
+(2) § 8 des Pensionsgesetzes 1965, BGBl. Nr. 340, in der für die Landesbeamten jeweils geltenden Fassung ist mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der Dienstunfähigkeit die Unfähigkeit zur weiteren Funktionsausübung und an die Stelle der ruhegenußfähigen Gesamtdienstzeit die ruhebezugsfähige Gesamtzeit zu treten hat.
+**§ 19**
+(1) *1 Der Ruhebezug wird auf der Grundlage des gemäß § 3 festgelegten Bezuges sowie einer allfälligen Amtszulage für die vor dem Ausscheiden innegehabte letzte Funktion (§ 5 Abs. 1), sofern diese Funktion mindestens ein Jahr lang ausgeübt worden ist, und der ruhebezugsfähigen Gesamtzeit ermittelt. Eine Amtszulage ist auch dann bei der Ermittlung des Ruhebezuges zu berücksichtigen, wenn sie zwar nicht vor dem Ausscheiden, jedoch mindestens drei Jahre lang während der ruhebezugsfähigen Gesamtzeit gebührt hat. Haben mehrere Amtszulagen gebührt, so ist die höhere Amtszulage bei der Ermittlung des Ruhebezuges zu berücksichtigen, sofern sie mindestens drei Jahre lang gebührt hat.
+(2) Die ruhebezugsfähige Gesamtzeit setzt sich zusammen aus
+- a) der Zeit der Funktionsausübung als Mitglied des Landtages,
+- b) *2 der Zeit der Funktionsausübung als Mitglied des Nationalrates, Bundesrates oder eines anderen Landtages, wenn für diese Zeit ein Beitrag nach § 9 Abs. 3 geleistet wird,
+- c) der nach Abs. 3 angerechneten Zeit,
+- d) den nach Abs. 4 angerechneten Zeiten,
+- e) den nach Abs. 5 zugerechneten Zeiträumen.
+Eine mehrfache Berücksichtigung ein und desselben Zeitraumes ist unzulässig.
+(3) Die Zeit von 1934 bis 1945 ist zur Gänze anzurechnen, wenn das Mitglied des Landtages im Jahre 1934 Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den Jahren im Jahre 1945 neuerlich als Mitglied des Nationalrates oder des Landtages gewählt bzw. von einem neugewählten Landtag in den Bundesrat entsendet wurde.
+(4) *3 Zeiten, die ein Mitglied des Landtages als Landeshauptmann und als sonstiges Mitglied der Landesregierung zurückgelegt hat, sind, wenn sie keinen Anspruch auf Ruhebezug nach den Bestimmungen des Artikels VI des Bezügegesetzes *4, BGBl. Nr. 273/1972, bzw. des Artikels V begründen, auf Antrag für die Bemessung des Ruhebezuges nach diesem Artikel anzurechnen.
+(5) Die Bestimmungen des § 9 Abs. 1, 3, 4 und 5 des Pensionsgesetzes 1965 *5 in der für die Landesbeamten jeweils geltenden Fassung sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
+(6) Die ruhebezugsfähige Gesamtzeit nach Abs. 2 ist unter Anwendung der Bestimmungen des § 6 Abs. 3 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung in vollen Jahren drücken.
+*1 Fassung gem. Art. 1 Z 12 des Gesetzes LGBl. Nr. 4/1983 *2 Fassung gem. Art. 1 Z 12 des Gesetzes LGBl. Nr. 12/1981 *3 Fassung gem. Art. 1 Z 13 des Gesetzes LGBl. Nr. 4/1983 *4 Fassung gem. Art. II des Gesetzes LGBl. Nr. 22/1994 *5 Fassung gem. Art. II des Gesetzes LGBl. Nr. 22/1994
+**§ 20**
+(1) Der Ruhebezug beträgt bei einer ruhebezugsfähigen Gesamtzeit von zehn Jahren 50 v.H. des Bezuges nach § 19 Abs. 1. Er erhöht sich für jedes weitere Jahr um 3 v.H. dieses Bezuges.
+(2) Der Ruhebezug darf 80 v.H. des Bezuges nicht übersteigen.
+**§ 21**
+(1) Der Ruhebezug gebührt dem Mitglied ds Landtages von dem dem Ausscheiden aus der Funktion, frühestens jedoch von dem der Vollendung des 55. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
+(2) Wird der Antrag später als drei Monate nach dem sich aus Abs. 1 ergebenden Anfallstag gestellt, so gebührt der Ruhebezug von dem der Einbringung des Antrages folgenden Monatsersten an.
+(3)* Ein Ruhebezug gebührt frühestens nach so vielen Monaten, als die einmalige Entschädigung nach § 10 Abs. 2 ohne anteilsmäßige Berücksichtigung von Sonderzahlungen durch den im Monat des Ausscheidens gebührenden Bezug teilbar ist.
+(4)* Der Ruhebezug wird für die Zeit, während der das ehemalige Mitglied des Landtages, Bundespräsident, Mitglied der Bundsregierung, Staatssekretär, Mitglied der Volksanwaltschaft, Landeshauptmann, Präsident oder Vizepräsident des Rechnungshofes, Mitglied der Landesregierung, Mitglied des Nationalrates, des Bundesrates oder eines anderen Landtages ist, stillgelegt.
+* Angefügt gem. Art. III Z 7 des Gesetzes LGBl. Nr. 22/1984
+**§ 22**
+(1) Den Hinterbliebenen eines Mitgliedes des Landtages gebühren auf Antrag monatliche Versorgungsbezüge, wenn das Mitglied des Landtages am Sterbetag Anspruch auf Ruhebezug gehabt hat oder im Falle der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
+(2) Für die Beurteilung des Anspruches der Hinterbliebenen auf auf Versorgungsbezüge gelten im übrigen die Bestimmungen der §§ 14 Abs. 2 bis 4, 17 Abs. 1 bis 7, 18 Abs. 2 bis 4 und 19 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sinngemäß.
+(3) Der Versorgungsbezug eines Hinterbliebenen gebührt von dem dem Ableben des Mitgliedes des Landtages folgenden Monatsersten an. Wird der Antrag nicht binnen drei Monaten nach diesem Tag gestellt, gebührt der Versorgungsbezug von dem der Einbringung des Antages folgenden Monatsersten an.
+**§ 23***
+(1) Für die Ermittlung des Witwen- und Witwerversorgungsbezuges gilt als Berechnungsgrundlage des überlebenden Ehegatten § 15 Abs. 2 bis 5 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung mit der Maßgabe, daß an die Stelle des Ausdrucks “Sterbetag des Beamten” der Ausdruck “Sterbetag des Mitgliedes des Landtages” tritt.
+(2) Als Berechnungsgrundlage des verstorbenen Mitgliedes des Landtags, die der Ermittlung des Witwen(Witwer)versorgungsbezuges des überlebenden Ehegatten zugrunde zu legen ist, gilt der Bezug nach § 19 Abs. 1.
+* Fassung gem. Art. II des Gesetzes LGBl. Nr. 22/1994
+**§ 23a**
+(1) Das Ausmaß des Witwen- und Witwerversorgungsbezuges ergibt sich aus einem Hundertsatz des Ruhebezuges, auf den das Mitglied des Landtages am Sterbetag Anspruch gehabt hat oder im Fall der mit Ablauf dieses Tages eingetretenen Unfähigkeit zur weiteren Funktionsausübung gehabt hätte.
+(2) Als Ruhebezug nach Abs. 1 gilt der Ruhebezug, der der ruhebezugsfähigen Gesamtziet des Mitgliedes des Landtages und dem Bezug nach § 19 Abs. 1 entspricht.
+(3) Zur Ermittlung des Hundertsatzes ist vorerst die Berechnungsgrundlage des überlebenden Ehegatten durch die Berechnungsgrundlage des verstorbenen Mitgliedes des Landtages zu teilen. Diese Zahl ist auf drei Dezimalstellen zu runden und mit dem Faktor 24 zu vervielfachen.
+(4) Der Hundertsatz des Witwen(Witwer)versorgungsbezuges ergibt sich sodann aus der Verminderung der Zahl 76 im die gemäß Abs. 3 ermittelte Zahl. Er beträgt jedoch mindestens 40 und höchstens 60.
+(5) Kommen mehrere Berechnungsgrundlagen in Betracht, ist die Summe dieser Berechnungsgrundlagen für die Ermittlung nach Abs. 3 heranzuziehen.
+* Fassung gem. Art. II des Gesetzes LGBl. Nr. 22/1994
+**§ 23b***
+Der Waisenversorgungsbezug beträgt
+- 1. für jede Halbwaise 24 %
+- 2. für jede Vollwaise 36 %
+des Ruhebezuges, der der ruhebezugsfähigen Gesamtzeit des Mitgliedes des Landtages und dem Bezug nach § 19 Abs. 1 entspricht. * Fassung gem. Art. II des Gesetzes LGBl. Nr. 22/1994.
+**§ 24**
+Hat ein Mitglied des Landtages, das im Jahre 1934 dieser Körperschaft angehört hat, infolge politischer oder rassischer Verfolgung (§ 1 des Opferfürsorgegesetzes) den Tod gefunden, so gebühren seinen Hinterbliebenen Versorgungsbezüge unter voller Anrechnung der Zeit vom Ausscheiden aus der Körperschaft im Jahre 1934 bis zum 26. April 1945.
+**§ 24a***
+Auf die nach diesem Artikel zustehenden Ansprüche sind § 31 und § 36 Abs. 2 sinngemäß mit der Maßgabe anzuwenden, daß der im § 31 vorgesehenen Vergleichsberechnung die Ermittlungsgrundlage für den Ruhebezug eines Landesrates zugrunde zu legen ist.
+* Eingefügt gem. Art. III Z 8 des Gesetzes LGBl. Nr. 22/1984
+**§ 25***
+Die Bestimmungen der §§ 11, 13 bis 13c, 16 Abs. 1, 20 Abs. 1, 2, 5 und 6, 21, 23, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sind sinngemäß anzuwenden. Die sinngemäße Anwendung der §§ 13a bis 13c des pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß an die Stelle des Ausdrucks “monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz” der Ausdruck “monatlich wiederkehrende Geldleistungen nach diesem Artikel” und an die Stelle des Ausdrucks “der Beamte des Ruhestandes und der ehemalige Beamte des Ruhestandes” der Ausdruck “Bezieher von Ruhe- und Versorgungsbezügen nach diesem Gesetz” tritt. Die sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen der §§ 24a und 26 auszuzahlende Ruhebezug zu bilden hat.
+* Fassung gem. Art. II des Gesetzes LGBl. Nr. 22/1994
+**§ 26***
+(1) Sind in der nach § 19 Abs. 2 zu berücksichtigenden ruhebezugsfähigen Gesamtzeit Zeiträume enthalten, die auch der Ermittlung von gleichartigen Leistungen nach Vorschriften des Bundes oder eines anderen Bundeslandes (das sind sämtliche pensionsrechtliche Ansprüche, die auf Grund einer Funktionsausübung als Mitglied des Nationalrates, des Bundesrates, eines anderen Landtages, eines Gemeinderates, eines Gemeindevorstandes oder als Bürgermeister erwachsen sind) zugrunde zu legen sind, so gebühren die nach diesem Artikel in Betracht kommenden Leistungen nur unter der Voraussetzung, daß sie höher sind als die gebührenden (ungekürzten) gleichartigen Leistungen anderer Rechtsträger.
+(2) Ist eine dem Abs. 1 entsprechende Einschränkung in den in Betracht kommenden bundes- oder landesgesetzlichen Vorschriften nicht vorgesehen, so gebühren unter den im Abs. 1 normierten Voraussetzungen die nach diesem Artikel in Betracht kommenden Leistungen nur in dem Ausmaß, um das sie höher sind als die seitens anderer Rechtsträger gebührenden (ungekürzten) gleichartigen Leistungen.
+(3) In Fällen, in denen die sonstigen Voraussetzungen des Abs. 1 zutrefffen, jedoch die Leistungen des Landes Burgenland und eines anderen Rechtsträgers in gleicher Höhe gebühren, gebühren die nach diesem Artikel in Betracht kommenden Leistungen nur dann, wenn die zuletzt ausgeübte Funktion die eines Mitgliedes des Burgenländischen Landtages war. Ist eine dieser Bestimmungen entsprechende Einschränkung in den in Betracht kommenden bunds- und landesgesetzlichen Vorschriften nicht vorgesehen, so gebühren in solchen Fällen nach diesem Artikel keine Leistungen. * Fassung gem. Art. I Z 5 des Gesetzes LGBl. Nr. 21/1979
+**§ 27**
+(1)* Wird ein ehemaliges Mitglied des Landtages, das keinen Anspruch auf einen Ruhebezug erlangt hat, in den Nationalrat oder in einen anderen Landtag gewählt oder in den Bundesrat entsendet, so hat das Land Burgenland auf Antrag des Mitgliedes die nach § 9 geleisteten Beiträge dem Bund oder dem anderen Land zu überweisen. Diese Überweisung hat jedoch nur dann zu erfolgen, wenn auf Grund der in Betracht kommenden bundes- oder landesgesetzlichen Bestimmungen Mitglieder des Nationalrates, des Bundesrates oder eines anderen Landtages von ihren Entschädigungen Beiträge mindestens in der im § 9 Abs. 3 vorgesehenen Höhe zu leisten haben. Erreichen diese Beiträge nicht diese Höhe, so ist nur der entsprechende Teil der Überweisung zu leisten.
+(2) Zeiträume der früheren Funktionsausübung als Mitglied des Bgld. Landtages, für die Beiträge dem Bund oder einem anderen Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied des Bgld. Landtages nur dann bei der Ermittlung des Ruhe-(Versorgungs-)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Land Burgenland vom Bund oder dem anderen Land rückerstattet werden.
+* Fassung gem. Art. I Z 6 des Gesetzes LGBl. Nr. 21/1979 und
+gem. Art. I Z 13 des Gesetzes LGBl. Nr. 12/1981
