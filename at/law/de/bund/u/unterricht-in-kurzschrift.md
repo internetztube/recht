@@ -22,6 +22,11 @@ language_status: "official"
 
 § 3. Diese Verordnung tritt am 1. September 1969 in Kraft.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40007403","since":"1995-03-18","amended_by":"BGBl. Nr. 189/1995"} -->
+
+§ 4. Der Entfall des § 1 sowie der Anlage A dieser Verordnung durch die Verordnung BGBl. Nr. 189/1955 tritt mit 1. September 1995 in Kraft.
+
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40007405","since":"1969-09-01"} -->
 
