@@ -369,6 +369,11 @@ Teilnahmeberechtigt und aktiv wahlberechtigt an der Wahlveranstaltung sind Perso
 **Vorbereitende Maßnahmen**
 § 31. Von dem der Kundmachung dieses Bundesgesetzes folgenden Tag sind, soweit nicht bereits erfolgt, alle Maßnahmen zu setzen, die für eine unverzügliche Aufnahme der Tätigkeit der Gesellschaften erforderlich sind. Der Vorsitzende des Aufsichtsrates der Bundestheater-Holding GmbH hat unverzüglich nach Eintritt der Gesamtrechtsnachfolge gemäß § 5 Abs. 1 die Wahl der Mitglieder des Publikumsforums gemäß § 16 Abs. 2 durchzuführen.
 
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR40023940","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
+
+§ 31a. § 7 Abs. 2 in der Fassung BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12127506","since":"1998-08-04"} -->
 
