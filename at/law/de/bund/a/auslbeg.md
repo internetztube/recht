@@ -139,7 +139,7 @@ es sei denn, der Arbeitgeber macht glaubhaft, daß die Kündigung oder die Ableh
 (3) Die Voraussetzung der künstlerischen Tätigkeit des Ausländers im Sinne des Abs. 1 ist bei begründeten Zweifeln glaubhaft zu machen.
 
 ## § 4b
-<!-- {"label":"§ 4b","id":"NOR12112588","since":"1998-01-01","amended_by":"BGBl. I Nr. 78/1997"} -->
+<!-- {"label":"§ 4b","id":"NOR12117635","since":"2000-01-01","amended_by":"BGBl. I Nr. 120/1999"} -->
 
 Prüfung der Arbeitsmarktlage
 § 4b. (1) Die Lage und Entwicklung des Arbeitsmarktes im Sinne des § 4 Abs. 1 läßt die Erteilung einer Beschäftigungsbewilligung, insbesondere auch im Rahmen von Verordnungen gemäß § 9 des Fremdengesetzes 1997 für Saisonkräfte, nur zu, wenn für den zu besetzenden Arbeitsplatz keine Arbeitskräfte in folgender Reihenfolge vermittelt werden können:
@@ -152,7 +152,7 @@ Prüfung der Arbeitsmarktlage
 - 6. Ausländer, die nach mindestens dreijähriger erlaubter Beschäftigung im Inland einen Leistungsanspruch gemäß Z 3 erschöpft haben und seitdem durchgehend beim Arbeitsmarktservice zur Vermittlung vorgemerkt sind;
 - 7. Ausländer, die sich länger als drei Jahre erlaubt im Bundesgebiet aufhalten und deren Beschäftigung zur Sicherung des Lebensunterhaltes von Ehegatten und minderjährigen Kindern, die von ihnen wirtschaftlich abhängig sind und sich ebensolang im Bundesgebiet rechtmäßig aufhalten, notwendig ist;
 - 8. Ausländer, die sich länger als fünf Jahre erlaubt im Bundesgebiet aufhalten und deren Vermittlung auf offene Stellen nicht aussichtslos erscheint;
-- 9. Asylwerber gemäß den §§ 7a und 8 des Asylgesetzes 1991, BGBl. Nr. 8/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 76/1997.
+- 9. Asylwerber gemäß § 19 des Asylgesetzes 1997 (AsylG), BGBl. I Nr. 76.
 (2) Die Prüfung der Lage und Entwicklung des Arbeitsmarktes im Sinne des § 4 Abs. 1 entfällt, wenn dem Arbeitgeber für den zu besetzenden Arbeitsplatz eine gültige Sicherungsbescheinigung für den beantragten Ausländer ausgestellt wurde.
 (3) Wird eine Beschäftigungsbewilligung im Rahmen einer Verordnung gemäß § 9 des Fremdengesetzes 1997 für einen Ausländer beantragt, der über keinen Aufenthaltstitel verfügt, sind für den Fall, daß kein Ausländer nach der Reihenfolge des Abs. 1 herangezogen werden kann, auch alle sonstigen Ausländer, die über einen Aufenthaltstitel verfügen, zur Vermittlung auf den zu besetzenden Arbeitsplatz heranzuziehen.
 (4) Bei der Prüfung, ob für den zu besetzenden Arbeitsplatz anstelle des beantragten Ausländers Arbeitskräfte nach der Reihenfolge des Abs. 1 vermittelt werden können, ist zu beachten, daß die zu vermittelnden Arbeitskräfte einen höheren Integrationsgrad aufweisen als der beantragte Ausländer selbst.
@@ -219,13 +219,11 @@ Von einer beabsichtigten Maßnahme im Sinne der lit. a hat der Arbeitgeber die r
 § 10. Für die Beschäftigung auf Arbeitsplätzen in einem von Streik oder Aussperrung betroffenen Betrieb dürfen Beschäftigungsbewilligungen nicht erteilt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12112590","since":"1998-01-01","amended_by":"BGBl. I Nr. 78/1997"} -->
+<!-- {"label":"§ 11","id":"NOR12117636","since":"2000-01-01","amended_by":"BGBl. I Nr. 120/1999"} -->
 
 Sicherungsbescheinigung
 § 11. (1) Beabsichtigt ein Arbeitgeber, Ausländer für eine Beschäftigung im Bundesgebiet im Ausland anzuwerben, so ist ihm auf Antrag eine Sicherungsbescheinigung auszustellen. Sie hat zu enthalten, für welche Ausländer oder welche Anzahl von Ausländern bei Vorliegen der Voraussetzungen die Erteilung von Beschäftigungsbewilligungen in Aussicht gestellt wird.
-(2) Die Sicherungsbescheinigung darf nur ausgestellt werden, wenn
-- 1. die Voraussetzungen gemäß § 4 Abs. 1, 2 oder 6 und Abs. 3 Z 1, 4, 6, 8 und 12 gegeben sind und
-- 2. auf Grund der Angaben des Antragstellers angenommen werden kann, daß für den Ausländer eine ortsübliche Unterkunft im Sinne des § 4 Abs. 3 Z 5 zur Verfügung stehen wird.
+(2) Die Sicherungsbescheinigung darf nur ausgestellt werden, wenn die Voraussetzungen gemäß § 4 Abs. 1, 2 oder 6 und Abs. 3 Z 1, 4, 6, 8 und 12 vorliegen.
 (3) Die Geltungsdauer der Sicherungsbescheinigung ist mit längstens 26 Wochen zu befristen. Dabei ist auf die voraussichtliche Dauer der Einreise und Aufenthaltsnahme des Ausländers Bedacht zu nehmen. Wurde die Sicherungsbescheinigung für eine kürzere Geltungsdauer ausgestellt, ist eine Verlängerung bis zur Gesamtdauer von 26 Wochen zulässig. In begründeten Fällen ist eine Verlängerung bis zu einer Gesamtdauer von 36 Wochen zulässig.
 (4) Wird dem Antrag nicht oder nicht zur Gänze stattgegeben, ist darüber mit Bescheid abzusprechen.
 (5) Die Sicherungsbescheinigung kann widerrufen werden, wenn sich die nach § 4 Abs. 1, 2 oder 6 oder Abs. 3 Z 4 zu würdigenden Umständen wesentlich ändern.
@@ -407,7 +405,7 @@ Einschränkung des Geltungsbereiches
 § 17. Wenn die Lage und Entwicklung des Arbeitsmarktes in bestimmten Berufen oder wichtige öffentliche oder gesamtwirtschaftliche Interessen dies erfordern, kann der Bundesminister für soziale Verwaltung nach Anhörung der zuständigen kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer durch Verordnung festlegen, daß Befreiungsscheine für die Beschäftigung in diesen Berufen nicht gelten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12112595","since":"1998-01-01","amended_by":"BGBl. I Nr. 78/1997"} -->
+<!-- {"label":"§ 18","id":"NOR12117637","since":"2000-01-01","amended_by":"BGBl. I Nr. 120/1999"} -->
 
 Abschnitt IV
 Betriebsentsandte Ausländer
@@ -426,7 +424,7 @@ Voraussetzungen für die Beschäftigung; Entsendebewilligung
 (12) Die Beschäftigung von Ausländern, die nicht von § 1 Abs. 2 lit. m erfaßt sind und die von einem ausländischen Arbeitgeber mit Betriebssitz im Staatsgebiet eines Mitgliedstaates der Europäischen Union zur Erbringung einer vorübergehenden Dienstleistung in das Bundesgebiet entsandt werden, ist der regionalen Geschäftsstelle des Arbeitsmarktservice vor der Arbeitsaufnahme anzuzeigen. Die zuständige regionale Geschäftsstelle des Arbeitsmarktservice hat binnen sechs Wochen eine Anzeigebestätigung (EU-Entsendebestätigung) auszustellen. Für die Ausstellung der EU-Entsendebestätigung gelten, sofern in den folgenden Absätzen nicht anderes bestimmt ist, die Bestimmungen über die Entsendebewilligung. Sind die Voraussetzungen für die Ausstellung der EU-Entsendebestätigung nicht gegeben, gelten die übrigen Bestimmungen dieses Bundesgesetzes.
 (13) Die EU-Entsendebestätigung ist auszustellen, wenn
 - 1. der Ausländer im Staat des Betriebssitzes ordnungsgemäß und dauerhaft seit mindestens einem Jahr in einem direkten Arbeitsverhältnis zum entsendenden Arbeitgeber steht oder mit diesem einen unbefristeten Arbeitsvertrag abgeschlossen hat und über die entsprechenden Bewilligungen des Entsendestaates für die Beschäftigung von Drittstaatsangehörigen verfügt und
-- 2. die österreichischen Lohn- und Arbeitsbedingungen, insbesondere gemäß § 7 des Arbeitsvertragsrechts-Anpassungsgesetzes - AVRAG, BGBl. Nr. 459/1993, sowie die sozialversicherungsrechtlichen Bestimmungen eingehalten werden.
+- 2. die österreichischen Lohn- und Arbeitsbedingungen, insbesondere gemäß § 7b Abs. 1 und 2 des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, sowie die sozialversicherungsrechtlichen Bestimmungen eingehalten werden.
 (14) Die EU-Entsendebestätigung gemäß Abs. 12 ist für die Dauer von sechs Monaten auszustellen; sie kann jeweils um weitere sechs Monate, längstens jedoch für die Dauer der vom Arbeitgeber gemäß Abs. 12 zu erbringenden Dienstleistung, verlängert werden.
 (15) Bei der Ausstellung der EU-Entsendebestätigung entfällt die Prüfung der Lage und Entwicklung des Arbeitsmarktes (§ 4 Abs. 1, 2 und 6). Die Abs. 10 und 11 sind nicht anzuwenden.
 (16) Die Anzeige gemäß Abs. 12 ist vom Ausländer oder von dessen Arbeitgeber oder vom inländischen Auftraggeber des Arbeitgebers bei der regionalen Geschäftsstelle des Arbeitsmarktservice, in deren Sprengel die Arbeitsleistungen bzw. die Beschäftigung erbracht werden, schriftlich einzubringen.
@@ -508,13 +506,13 @@ Gemeinsame Bestimmungen
 § 25. Die Sicherungsbescheinigung, die Beschäftigungsbewilligung oder Entsendebewilligung, die Arbeitserlaubnis bzw. der Befreiungsschein enthebt den Ausländer nicht der Verpflichtung, den jeweils geltenden Vorschriften über die Einreise und den Aufenthalt von Ausländern nachzukommen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40000022","since":"1999-11-25","amended_by":"BGBl. I Nr. 199/1999"} -->
+<!-- {"label":"§ 26","id":"NOR12117638","since":"2000-01-01","amended_by":"BGBl. I Nr. 120/1999"} -->
 
 Überwachung, Auskunfts- und Meldepflicht
-§ 26. (1) Die Arbeitgeber sind verpflichtet, den Landesgeschäftsstellen des Arbeitsmarktservice und den regionalen Geschäftsstellen des Arbeitsmarktservice sowie den Trägern der Krankenversicherung und den Arbeitsinspektoraten auf deren Verlangen Anzahl und Namen der im Betrieb beschäftigten Ausländer bekanntzugeben. Die Arbeitgeber und die Ausländer sind auf Verlangen verpflichtet, den vorerwähnten Behörden und den Trägern der Krankenversicherung und den Arbeitsinspektoraten die zur Durchführung dieses Bundesgesetzes notwendigen Auskünfte zu erteilen und in die erforderlichen Unterlagen Einsicht zu gewähren.
+§ 26. (1) Die Arbeitgeber sind verpflichtet, den Landesgeschäftsstellen des Arbeitsmarktservice und den regionalen Geschäftsstellen des Arbeitsmarktservice sowie den Trägern der Krankenversicherung und den Arbeitsinspektoraten auf deren Verlangen Anzahl und Namen der im Betrieb beschäftigten Ausländer bekanntzugeben. Die Arbeitgeber und die Ausländer sind auf Verlangen verpflichtet, den vorerwähnten Behörden und den Trägern der Krankenversicherung und den Arbeitsinspektoraten die zur Durchführung dieses Bundesgesetzes notwendigen Auskünfte zu erteilen und in die erforderlichen Unterlagen Einsicht zu gewähren. Die Arbeitgeber haben dafür zu sorgen, daß bei ihrer Abwesenheit von der Betriebsstätte oder Arbeitsstelle eine dort anwesende Person den genannten Behörden und Rechtsträgern die erforderlichen Auskünfte erteilt und Einsicht in die erforderlichen Unterlagen gewährt.
 (2) Die im Abs. 1 genannten Behörden und die Träger der Krankenversicherung sind zur Durchführung ihrer Aufgaben berechtigt, die Betriebsstätten, Betriebsräume und auswärtigen Arbeitsstellen, die Aufenthaltsräume der Arbeitnehmer sowie bei begründetem Verdacht nicht ortsüblicher Unterbringung auch die vom Arbeitgeber den Arbeitnehmern beigestellten Wohnräume und Unterkünfte zu betreten.
 (3) Die im Abs. 1 genannten Behörden und die Träger der Krankenversicherung haben bei Betreten des Betriebes den Arbeitgeber, in jenen Fällen, in denen der Arbeitgeber Arbeitsleistungen bei einem Auftraggeber erbringen läßt, auch diesen, oder deren Bevollmächtigte und den Betriebsrat von ihrer Anwesenheit zu verständigen; hiedurch darf der Beginn der Betriebskontrolle nicht unnötig verzögert werden. Vor Beginn der Betriebskontrolle ist in Betrieben, die der Aufsicht der Bergbehörden unterliegen, jedenfalls der Bergbauberechtigte oder ein von ihm namhaft gemachter Vertreter zu verständigen. Auf Verlangen haben sich die einschreitenden Organe durch einen Dienstausweis auszuweisen. Dem Arbeitgeber, dessen Auftraggeber oder deren Bevollmächtigen sowie dem Betriebsrat steht es frei, die einschreitenden Organe bei der Amtshandlung im Betrieb zu begleiten; auf Verlangen der einschreitenden Organe sind der Arbeitgeber, dessen Auftraggeber oder deren Bevollmächtigte hiezu verpflichtet. Die Betriebskontrolle hat tunlichst ohne Störung des Betriebsablaufes zu erfolgen.
-(4) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 199/1999)
+(4) Der Arbeitgeber, dessen Auftraggeber oder die gemäß Abs. 1 zur Beauskunftung beauftragte Person haben über die Identität von Personen, die sich an einem in Abs. 2 genannten Ort oder in einem dem Arbeitgeber zurechenbaren Fahrzeug aufhalten, Auskunft zu geben, wenn Grund zur Annahme besteht, daß es sich bei den in Frage kommenden Personen offensichtlich um ausländische Arbeitskräfte handelt, die beschäftigt werden oder zu Arbeitsleistungen herangezogen werden sollen. Die einschreitenden Organe der in Abs. 1 genannten Behörden und die Träger der Krankenversicherung sind berechtigt, die Identität dieser Personen zu überprüfen. Der Baustellenkoordinator (§ 2 Abs. 7 des Bauarbeitenkoordinationsgesetzes - BauKG, BGBl. I Nr. 37/1999) hat im Rahmen seiner Tätigkeit auf der Baustelle an der Identitätsfeststellung mitzuwirken.
 (5) Der Arbeitgeber ist verpflichtet,
 - 1. den Beginn der Beschäftigung eines Ausländers, für den eine Beschäftigungsbewilligung erteilt oder ein Befreiungsschein ausgestellt wurde, und
 - 2. die Beendigung der Beschäftigung eines Ausländers, für den eine Beschäftigungsbewilligung erteilt oder ein Befreiungsschein ausgestellt wurde,
@@ -538,7 +536,7 @@ Datenübermittlung
 (2) Die Arbeitsinspektion ist verpflichtet, den Geschäftsstellen des Arbeitsmarktservice alle zur Wahrnehmung der nach diesem Bundesgesetz übertragenen Aufgaben notwendigen Daten, die sie im Rahmen von Kontrollen oder bei der Führung der zentralen Verwaltungsstrafevidenz erhoben hat, in einer für das Arbeitsmarktservice technisch geeigneten Form zur Verfügung zu stellen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40000024","since":"1999-11-25","amended_by":"BGBl. I Nr. 199/1999"} -->
+<!-- {"label":"§ 28","id":"NOR12117639","since":"2000-01-01","amended_by":"BGBl. I Nr. 120/1999"} -->
 
 **Strafbestimmungen**
 § 28. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen,
@@ -550,10 +548,10 @@ bei unberechtigter Beschäftigung von höchstens drei Ausländern für jeden unb
 - 2. wer
   - a) entgegen dem § 3 Abs. 4 einen Ausländer beschäftigt, ohne die Beschäftigung der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice anzuzeigen,
   - b) entgegen dem § 18 Abs. 5 und 6 die Arbeitsleistungen eines Ausländers in Anspruch nimmt, ohne die Beschäftigung der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice rechtzeitig anzuzeigen,
-  - c) entgegen dem § 26 Abs. 1 den Arbeitsinspektoraten, den regionalen Geschäftsstellen und den Landesgeschäftsstellen des Arbeitsmarktservice sowie den Trägern der Krankenversicherung auf deren Verlangen Anzahl und Namen der im Betrieb beschäftigten Ausländer nicht bekanntgibt (Anm.: richtig: bekannt gibt), die zur Durchführung dieses Bundesgesetzes notwendigen Auskünfte nicht erteilt oder in die erforderlichen Unterlagen nicht Einsicht gewährt,
+  - c) seinen Verpflichtungen gemäß § 26 Abs. 1 nicht nachkommt oder
   - d) entgegen dem § 26 Abs. 2 den im § 26 Abs. 1 genannten Behörden und Rechtsträgern den Zutritt zu den Betriebsstätten, Betriebsräumen, auswärtigen Arbeitsstellen, Aufenthaltsräumen der Arbeitnehmer, den vom Arbeitgeber den Arbeitnehmern beigestellten Wohnräumen oder Unterkünften nicht gewährt,
   - e) entgegen dem § 26 Abs. 3 die Durchführung der Amtshandlung beeinträchtigt, oder
-  - f) (Anm.: aufgehoben durch VfGH, BGBl. I Nr. 199/1999)
+  - f) entgegen § 26 Abs. 4 erster Satz als Arbeitgeber oder Auftraggeber seiner Verpflichtung, über die Identität von Personen Auskunft zu geben, nicht nachkommt,
 mit Geldstrafe von 2 000 S bis 30 000 S, im Fall der lit. c bis f von 30 000 S bis 50 000;
 - 3. wer die im § 14d Abs. 1 vorgesehenen Meldungen nicht erstattet mit einer Geldstrafe von 5 000 S bis 30 000 S;
 - 4. wer
@@ -588,15 +586,13 @@ zu bestrafen ist, hat das Arbeitsinspektorat Strafanzeige an die zuständige Ver
 (4) Der Arbeitgeber hat den Widerruf der Bestellung und das Ausscheiden von verantwortlichen Beauftragten nach Abs. 3 dem zuständigen Arbeitsinspektorat unverzüglich schriftlich mitzuteilen.
 
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR12112337","since":"1997-01-01","amended_by":"BGBl. Nr. 776/1996"} -->
+<!-- {"label":"§ 28b","id":"NOR12117640","since":"2000-01-01","amended_by":"BGBl. I Nr. 120/1999"} -->
 
 **Zentrale Verwaltungsstrafevidenz**
-§ 28b. (1) Der Bundesminister für Arbeit und Soziales hat öffentlichen Auftraggebern, die vor Vergabe öffentlicher Aufträge um diese Auskunft ersuchen, binnen zwei Wochen mitzuteilen, ob den im Ersuchen genannten Unternehmen (Bewerbern, Bietern und deren Subunternehmern) eine wesentliche Verletzung dieses Bundesgesetzes zuzurechnen ist.
-(2) Eine wesentliche Verletzung dieses Bundesgesetzes ist Bewerbern, Bietern und deren Subunternehmern im Sinne des Abs. 1 zuzurechnen, wenn in einer Betriebsstätte oder auf einer auswärtigen Arbeitsstelle eines Unternehmens des Bewerbers, Bieters oder Subunternehmers Ausländer entgegen den Bestimmungen dieses Bundesgesetzes beschäftigt wurden und entweder der Bewerber, Bieter oder Subunternehmer selbst oder ein verantwortliches Organ (§ 9 Abs. 1 VStG) oder ein verantwortlicher Beauftragter (§ 9 Abs. 2 oder 3 VStG) eines Unternehmens des Bewerbers, Bieters oder Subunternehmers deswegen nach dem 31. Oktober 1993 gemäß § 28 Abs. 1 Z 1 rechtskräftig bestraft wurde.
-(3) Für Zwecke der Erteilung von Auskünften nach Abs. 1 hat der Bundesminister für Arbeit und Soziales eine zentrale Evidenz der wegen Verletzungen dieses Bundesgesetzes in Unternehmen rechtskräftig verhängten Verwaltungsstrafen zu führen. Diese kann automationsunterstützt geführt werden.
-(4) Liegt kein rechtskräftiger Strafbescheid vor sowie in den Fällen des Abs. 5 hat die Auskunft nach Abs. 1 zu lauten, daß eine wesentliche Verletzung, die dem im Ersuchen genannten Unternehmen zuzurechnen ist, gemäß den Bestimmungen dieses Bundesgesetzes nicht vorliegt. Andernfalls hat die Auskunft zu lauten, daß eine wesentliche Verletzung, die dem im Ersuchen genannten Unternehmen zuzurechnen ist, gemäß den Bestimmungen dieses Bundesgesetzes vorliegt.
-(5) Der erste nach dem 31. Oktober 1993 ergangene rechtskräftige Strafbescheid ist bei Erteilung der Auskunft nach Abs. 1 nicht zu berücksichtigen. Der zweite nach dem 31. Oktober 1993 ergangene rechtskräftige Strafbescheid ist nach Ablauf eines Jahres nach Eintritt seiner Rechtskraft, jeder weitere rechtskräftige Strafbescheid nach Ablauf von zwei Jahren nach Eintritt der Rechtskraft des jeweils letzten Strafbescheides nicht mehr zu berücksichtigen.
-(6) Die Verwaltungsstrafbehörden und die unabhängigen Verwaltungssenate sind verpflichtet, nach Eintritt der Rechtskraft dem Bundesminister für Arbeit und Soziales unverzüglich eine Ablichtung aller Strafbescheide, die sich auf illegale Ausländerbeschäftigung in Unternehmen beziehen, zu übermitteln.
+§ 28b. (1) Der Bundesminister für Arbeit, Gesundheit und Soziales hat öffentlichen Auftraggebern für die Zwecke der Auftragsvergabe auf Verlangen binnen zwei Wochen Auskunft darüber zu geben, ob dem im Auskunftsersuchen genannten Unternehmen (Bewerber, Bieter, Subunternehmer) eine rechtskräftige Bestrafung gemäß § 28 Abs. 1 Z 1 zuzurechnen ist. In dieser Auskunft ist entweder die Anzahl der nach Abs. 2 zu berücksichtigenden Bestrafungen einschließlich der maßgeblichen Daten der Strafbescheide (Strafbehörde, Aktenzahl, Bescheid- und Rechtskraftdatum, Name und Geburtsdatum des Bestraften, Tatzeit, Zahl der beschäftigten Ausländer, verhängte Geldstrafen) anzugeben oder festzustellen, daß keine zu berücksichtigende Bestrafung vorliegt.
+(2) Eine Bestrafung gemäß § 28 Abs. 1 Z 1 ist dem im Auskunftsersuchen genannten Unternehmen zuzurechnen, wenn diese Bestrafung entweder gegen den Bewerber, Bieter oder Subunternehmer selbst oder gegen ein verantwortliches Organ (§ 9 Abs. 1 VStG) oder einen verantwortlichen Beauftragten (§ 9 Abs. 2 oder 3 VStG) rechtskräftig verhängt wurde. Die erste registrierte rechtskräftige Bestrafung ist dabei nicht zu berücksichtigen. Die zweite Bestrafung ist nach Ablauf eines Jahres nach Eintritt der Rechtskraft, jede weitere jeweils nach Ablauf von zwei Jahren nach Eintritt der Rechtskraft nicht mehr zu berücksichtigen. Rechtskräftige Bestrafungen wegen unberechtigter Beschäftigung mehrerer Ausländer zählen als eine Bestrafung, wenn diese Ausländer gleichzeitig oder in zeitlichem Zusammenhang am selben Ort beschäftigt wurden.
+(3) Für Zwecke der Erteilung von Auskünften nach Abs. 1 und § 30 Abs. 3 sowie für Zwecke der Beurteilung der Bewilligungsvoraussetzungen nach § 4 Abs. 3 Z 11 und 12 hat das Bundesministerium für Arbeit, Gesundheit und Soziales eine zentrale Evidenz verwaltungsbehördlicher Strafverfahren gemäß § 28 Abs. 1 Z 1 zu führen. Diese kann automationsunterstützt geführt werden.
+(4) Die Verwaltungsstrafbehörden und die unabhängigen Verwaltungssenate haben Ausfertigungen rechtskräftiger Bescheide, die sie in Strafverfahren gemäß § 28 Abs. 1 Z 1 erlassen haben, unverzüglich dem Bundesministerium für Arbeit, Gesundheit und Soziales zu übermitteln. Desgleichen haben sie Ausfertigungen rechtskräftiger Bescheide, mit denen eine Strafe gemäß § 28 Abs. 1 Z 1 gegen verantwortliche Beauftragte im Sinne von § 9 Abs. 2 letzter Satz und 3 VStG verhängt wurde, jenem Unternehmen zuzustellen, dem diese Bestrafung gemäß Abs. 2 zuzurechnen ist. In den Strafbescheid ist ein Hinweis darauf aufzunehmen, daß mit der rechtskräftigen Bestrafung die Eintragung des Beschuldigten und jenes Unternehmens, dem die Bestrafung zuzurechnen ist, in die Verwaltungsstrafevidenz verbunden ist.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12097774","since":"1988-07-01","amended_by":"BGBl. Nr. 231/1988"} -->
