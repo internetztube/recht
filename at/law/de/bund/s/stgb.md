@@ -381,18 +381,17 @@ erlitten hat, und zwar in beiden Fällen nur soweit die Haft nicht bereits auf e
 § 40. Bei nachträglicher Verurteilung ist die Zusatzstrafe innerhalb der im § 31 bestimmten Grenzen so zu bemessen, daß die Summe der Strafen jener Strafe entspricht, die bei gemeinsamer Aburteilung zu verhängen wäre. Wäre bei gemeinsamer Aburteilung keine höhere Strafe als die im früheren Urteil verhängte auszusprechen, so ist von einer Zusatzstrafe abzusehen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12039400","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 41","id":"NOR40017126","since":"2001-03-07","amended_by":"BGBl. I Nr. 19/2001"} -->
 
-Außerordentliche Strafmilderung bei Überwiegen der
-Milderungsgründe
+**Außerordentliche Strafmilderung bei Überwiegen der Milderungsgründe**
 § 41. (1) Überwiegen die Milderungsgründe die Erschwerungsgründe beträchtlich, und besteht begründete Aussicht, daß der Täter auch bei Verhängung einer das gesetzliche Mindestmaß unterschreitenden Freiheitsstrafe keine weiteren strafbaren Handlungen begehen werde, so kann erkannt werden:
 - 1. wenn die Tat mit lebenslanger Freiheitsstrafe bedroht ist oder wenn sie mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe bedroht ist, auf Freiheitsstrafe nicht unter einem Jahr;
 - 2. wenn die Tat zwar nicht mit lebenslanger Freiheitsstrafe, aber mit Freiheitsstrafe von mindestens zehn Jahren bedroht ist, auf Freiheitsstrafe nicht unter sechs Monaten;
 - 3. wenn die Tat mit Freiheitsstrafe von mindestens fünf Jahren bedroht ist, auf Freiheitsstrafe nicht unter drei Monaten;
 - 4. wann die Tat mit Freiheitsstrafe von mindestens einem Jahr bedroht ist, auf Freiheitsstrafe nicht unter einem Monat;
 - 5. wenn die Tat mit geringerer Freiheitsstrafe bedroht ist, auf Freiheitsstrafe von mindestens einem Tag.
-(2) Unter den Voraussetzungen des Abs. 1 Z. 3 und 4 muß jedoch auf Freiheitsstrafe von mindestens sechs Monaten erkannt werden, wenn die Tat den Tod eines Menschen zur Folge gehabt hat (§ 7 Abs. 2), mag dieser Umstand auch schon die Strafdrohung bestimmen.
-(3) Die §§ 43 und 43a StGB können auch angewendet werden, wenn auf eine Freiheitsstrafe von mehr als zwei bzw. drei Jahren erkannt wird oder zu erkennen wäre.
+(2) Unter den Voraussetzungen des Abs. 1 Z 3 und 4 muß jedoch auf Freiheitsstrafe von mindestens sechs Monaten erkannt werden, wenn die Tat den Tod eines Menschen zur Folge gehabt hat (§ 7 Abs. 2), mag dieser Umstand auch schon die Strafdrohung bestimmen.
+(3) Die §§ 43 und 43a können auch angewendet werden, wenn auf eine Freiheitsstrafe von mehr als zwei beziehungsweise drei, aber nicht mehr als fünf Jahren erkannt wird oder zu erkennen wäre, sofern die Milderungsgründe die Erschwerungsgründe beträchtlich überwiegen und begründete Aussicht besteht, dass der Täter auch bei Verhängung einer solchen Strafe keine weiteren strafbaren Handlungen begehen werde.
 
 ## § 41a
 <!-- {"label":"§ 41a","id":"NOR12039401","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
@@ -1840,12 +1839,6 @@ Vereitelung behördlich angeordneter Erziehungsmaßnahmen
 (2) Der Täter ist nur auf Antrag der Behörde zu verfolgen, die über die Fortsetzung der Erziehungsmaßnahme zu entscheiden hat.
 (3) § 195 Abs. 5 gilt entsprechend.
 
-## § 197
-<!-- {"label":"§ 197","id":"NOR12029746","since":"1975-01-01"} -->
-
-Verlassen eines Unmündigen
-§ 197. Wer eine unmündige Person, der gegenüber ihm eine Fürsorgepflicht obliegt, verläßt, um sich ihrer zu entledigen, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-
 ## § 198
 <!-- {"label":"§ 198","id":"NOR12029747","since":"1975-01-01"} -->
 
@@ -2089,7 +2082,7 @@ Beglaubigungszeichen
 (3) Nach Abs. 2 ist nicht zu bestrafen, wer freiwillig den Ausweis, bevor ihn ein Nichtberechtigter im Rechtsverkehr gebraucht hat, zurücknimmt oder auf andere Art die Gefahr beseitigt, daß der amtliche Ausweis in der im Abs. 2 bezeichneten Weise gebraucht werde.
 
 ## § 232
-<!-- {"label":"§ 232","id":"NOR12029781","since":"1975-01-01"} -->
+<!-- {"label":"§ 232","id":"NOR40017133","since":"2001-03-07","amended_by":"BGBl. I Nr. 19/2001"} -->
 
 Dreizehnter Abschnitt
 Strafbare Handlungen gegen die Sicherheit des Verkehrs mit Geld,
@@ -2097,13 +2090,14 @@ Wertpapieren und Wertzeichen
 Geldfälschung
 § 232. (1) Wer Geld mit dem Vorsatz nachmacht oder verfälscht, daß es als echt und unverfälscht in Verkehr gebracht werde, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer solches nachgemachtes oder verfälschtes Geld im Einverständnis mit einem an der Fälschung Beteiligten (§ 12) oder einem Mittelsmann mit dem Vorsatz übernimmt, es als echt und unverfälscht in Verkehr zu bringen.
+(3) Als Nachmachen von Geld gilt auch die Herstellung unter Nutzung der zur rechtmäßigen Herstellung bestimmten Einrichtungen oder Materialien, jedoch unter Missachtung der Rechte oder der Bedingungen, nach denen die zuständigen Stellen zur Geldausgabe befugt sind, und ohne die Zustimmung dieser Stellen.
 
 ## § 233
-<!-- {"label":"§ 233","id":"NOR12029782","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 233","id":"NOR40017134","since":"2001-03-07","amended_by":"BGBl. I Nr. 19/2001"} -->
 
 Weitergabe nachgemachten oder verfälschten Geldes
-§ 233. (1) Wer außer dem im § 232 Abs. 2 genannten Fall nachgemachtes oder verfälschtes Geld
-- 1. mit dem Vorsatz, daß es als echt und unverfälscht ausgegeben werde, von einem anderen übernimmt oder sich auf andere Weise verschafft oder
+§ 233. (1) Wer nachgemachtes oder verfälschtes Geld
+- 1. mit dem Vorsatz, dass es als echt und unverfälscht ausgegeben werde, einführt, ausführt, befördert, außer dem im § 232 Abs. 2 genannten Fall von einem anderen übernimmt oder sich sonst verschafft oder
 - 2. als echt und unverfälscht ausgibt,
 ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Wer die Tat an nachgemachtem oder verfälschtem Geld im Nennwert von mehr als 500 000 S begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
@@ -2132,10 +2126,10 @@ ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Wer die Tat an verringe
 (2) Ebenso ist zu bestrafen, wer eine der im Abs. 1 genannten Handlungen für einen anderen begeht, der, ohne sich dadurch strafbar zu machen, das Geld oder die Münze gutgläubig als echt und unverfälscht oder als vollwertig empfangen hat.
 
 ## § 237
-<!-- {"label":"§ 237","id":"NOR12029786","since":"1975-01-01"} -->
+<!-- {"label":"§ 237","id":"NOR40017135","since":"2001-03-07","amended_by":"BGBl. I Nr. 19/2001"} -->
 
-Fälschung besonders geschützter Wertpapiere
-§ 237. Nach den §§ 232, 233 oder 236 ist auch zu bestrafen, wer eine der dort mit Strafe bedrohten Handlungen in Beziehung auf Staats- oder Banknoten, die nicht gesetzliche Zahlungsmittel sind, Pfandbriefe, Teilschuldverschreibungen, Aktien oder sonstige Anteilscheine, Zins-, Genuß-, Gewinnanteil- oder Erneuerungsscheine begeht, sofern diese Wertpapiere auf Inhaber lauten.
+**Fälschung besonders geschützter Wertpapiere**
+§ 237. Nach den §§ 232, 233 oder 236 ist auch zu bestrafen, wer eine der dort mit Strafe bedrohten Handlungen in Beziehung auf Banknoten oder Geldmünzen, die nicht gesetzliche Zahlungsmittel sind, Pfandbriefe, Teilschuldverschreibungen, Aktien oder sonstige Anteilscheine, Zins-, Genuß-, Gewinnanteil- oder Erneuerungsscheine begeht, sofern diese Wertpapiere auf Inhaber lauten.
 
 ## § 238
 <!-- {"label":"§ 238","id":"NOR12029787","since":"1975-01-01"} -->
@@ -2150,10 +2144,10 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (4) Die Wiederverwendung eines schon verwendeten amtlichen Wertzeichens und die Entfernung des Entwertungsstempels von einem schon verwendeten amtlichen Wertzeichen sind gerichtlich nicht strafbar.
 
 ## § 239
-<!-- {"label":"§ 239","id":"NOR12029788","since":"1975-01-01"} -->
+<!-- {"label":"§ 239","id":"NOR40017136","since":"2001-03-07","amended_by":"BGBl. I Nr. 19/2001"} -->
 
-Vorbereitung einer Geld-, Wertpapier- oder Wertzeichenfälschung
-§ 239. Wer mit dem Vorsatz, sich oder einem anderen die Begehung einer der nach den §§ 232, 234, 237 oder 238 mit Strafe bedrohten Handlungen zu ermöglichen, ein Mittel oder Werkzeug, das nach seiner besonderen Beschaffenheit ersichtlich zu einem solchen Zweck bestimmt ist, anfertigt, sich oder einem anderen verschafft, feilhält oder einem anderen überläßt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+**Vorbereitung einer Geld-, Wertpapier- oder Wertzeichenfälschung**
+§ 239. Wer mit dem Vorsatz, sich oder einem anderen die Begehung einer der nach den §§ 232, 234, 237 oder 238 mit Strafe bedrohten Handlungen zu ermöglichen, ein Mittel oder Werkzeug, das nach seiner besonderen Beschaffenheit ersichtlich zu einem solchen Zweck bestimmt ist, ein Hologramm oder einen anderen der Sicherung gegen Fälschung dienenden Bestandteil von Geld, eines besonders geschützten Wertpapieres oder eines amtlichen Wertzeichens anfertigt, von einem anderen übernimmt, sich oder einem anderen verschafft, einem anderen überlässt oder sonst besitzt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 
 ## § 240
 <!-- {"label":"§ 240","id":"NOR12029789","since":"1975-01-01"} -->
@@ -2166,10 +2160,10 @@ Vorbereitung einer Geld-, Wertpapier- oder Wertzeichenfälschung
 (2) Der Täter ist auch nicht zu bestrafen, wenn die im Abs. 1 bezeichneten Gefahren nicht bestehen oder ohne sein Zutun beseitigt werden, er sich jedoch in Unkenntnis dessen freiwillig und ernstlich darum bemüht, sie zu beseitigen.
 
 ## § 241
-<!-- {"label":"§ 241","id":"NOR12029790","since":"1975-01-01"} -->
+<!-- {"label":"§ 241","id":"NOR40017137","since":"2001-03-07","amended_by":"BGBl. I Nr. 19/2001"} -->
 
-Geld, Wertpapiere und Wertzeichen des Auslands
-§ 241. Die Bestimmungen dieses Abschnitts gelten auch für Geld, Wertpapiere und Wertzeichen des Auslands.
+**Geld, Wertpapiere und Wertzeichen des Auslands**
+§ 241. Die Bestimmungen dieses Abschnitts gelten auch für Geld, Wertpapiere, Wertzeichen sowie zur Ausgabe als gesetzliches Zahlungsmittel bestimmte Banknoten und Geldmünzen des Auslands.
 
 ## § 242
 <!-- {"label":"§ 242","id":"NOR12029791","since":"1975-01-01"} -->
@@ -2858,6 +2852,17 @@ ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 **(Anm.: aus BGBl. I Nr. 58/2000, zu den §§ 159 und 167, BGBl. Nr. 60/1974)**
 (1) Dieses Bundesgesetz tritt mit 1. August 2000 in Kraft.
 (2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR40017156","since":"2001-03-07"} -->
+
+**Artikel IV**
+**In-Kraft-Treten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 19/2001, zu den §§ 1 und 61, BGBl. Nr. 60/1974)**
+(1) Die durch Art. II Z 3 (§ 41 Abs. 3 StGB) und 7 bis 12 (§§ 197, 232 Abs. 3, 233 Abs. 1, 237, 239, 241 StGB) geänderten Bestimmungen treten mit dem der Kundmachung folgenden Tag, die übrigen durch Art. I und II dieses Bundesgesetzes geänderten Bestimmungen mit 1. Juli 2001 in Kraft.
+(2) Die durch dieses Bundesgesetz geänderten Bestimmungen über Strafdrohungen und die Strafbemessung sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
+(3) Für Strafsachen junger Erwachsener (§ 46a Abs. 1 JGG in der Fassung des Art. I Z 9 dieses Bundesgesetzes), die vor dem 1. Juli 2001 anhängig geworden sind, bleibt das bisher zuständige Gericht auch nach dem 30. Juni 2001 weiterhin zuständig. Dies gilt auch für Verfahrenshandlungen, Entscheidungen und Verfügungen, die nach der rechtskräftigen Beendigung dieser Verfahren vorzunehmen sind oder vorgenommen werden, nicht aber für den Fall der Erneuerung des Strafverfahrens (§§ 292, 359, 362, 363a StPO). § 28 JGG ist in diesen Strafsachen nicht anzuwenden.
+(4) Bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an können organisatorische und personelle Maßnahmen im Zusammenhang mit den sich aus Art. I Z 9 (§ 46a Abs. 1 JGG) und Art. III Z 1 und 2 (§§ 26 Abs. 7 und 32 Abs. 6 des Gerichtsorganisationsgesetzes) ergebenden Änderungen der Zuständigkeit und der Geschäftsverteilung getroffen werden.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12160370","since":"1998-10-01"} -->
