@@ -1876,7 +1876,7 @@ zu enthalten.
 § 216. Die durch die Übergangsbestimmungen dieses Bundesgesetzes veranlaßten Eingaben und deren Beilagen sowie die durch die Übergangsbestimmungen dieses Bundesgesetzes veranlaßten Amtshandlungen sind von den Stempelgebühren, Bundesverwaltungsabgaben und Gerichtsgebühren befreit.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR12091530","since":"1999-01-01"} -->
+<!-- {"label":"§ 217","id":"NOR12091046","since":"2001-01-01"} -->
 
 **Anhängige Verfahren**
 § 217. (1) Für die vor Inkrafttreten dieses Bundesgesetzes begangenen und mit Strafe bedroht gewesenen Zuwiderhandlungen der im § 193 genannten Art gelten die bis dahin anzuwenden gewesenen Vorschriften.
@@ -1884,7 +1884,7 @@ zu enthalten.
 (3) Im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes nicht durch Bescheid rechtskräftig abgeschlossene Verfahren nach § 100 des Berggesetzes 1975, BGBl. 259, in der Fassung des Immissionsschutzgesetzes - Luft, BGBl. I Nr. 115/1997, sind nach §§ 81, 82, 83 und 116 mit der Maßgabe zu Ende zu führen, daß die Bestimmung des § 80 Abs. 2 Z 11 nicht anzuwenden ist.
 (4) Anhängige Verfahren nach dem gewerblichen Betriebsanlagenrecht für nunmehr als Bergbauanlagen geltende Betriebsanlagen bei Bergbauen auf mineralische Rohstoffe, die ab 1. Jänner 1999 zu den grundeigenen zählen oder die schon auf Grund der Rechtslage vor dem 1. Jänner 1999 grundeigen waren, dies jedoch nicht erkannt worden ist, sind nach den Bestimmungen dieses Bundesgesetzes zu Ende zu führen.
 (5) Anhängige Verfahren, welche die Gewinnung von mineralischen Rohstoffen zum Gegenstand haben, die ab 1. Jänner 1999 zu den grundeigenen zählen oder die schon auf Grund der Rechtslage vor dem 1. Jänner 1999 grundeigen waren, dies jedoch nicht erkannt worden ist, sind nach den Bestimmungen dieses Bundesgesetzes unter Bedachtnahme auf Abs. 3 zu Ende zu führen.
-(6) Die in den Abs. 2 bis 5 genannten Verfahren sind von den vor Inkrafttreten dieses Bundesgesetzes zuständigen Behörden zu Ende zu führen.
+(6) (Anm.: tritt mit Ablauf des 31. 12. 2000 außer Kraft)
 
 ## § 218
 <!-- {"label":"§ 218","id":"NOR12091531","since":"1999-01-01"} -->

@@ -77,7 +77,7 @@ Der Ruhebezug darf 50% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 ## § 5f
 <!-- {"label":"§ 5f","id":"NOR40020552","since":"2001-01-01","amended_by":"BGBl. I Nr. 86/2001"} -->
 
-§ 5f. Stirbt ein Mitglied des Verfassungsgerichtshofes während der Amtstätigkeit oder stirbt der Empfänger eines Ruhebezuges gemäß § 5b, so erhalten seine Hinterbliebenen einen Todfallsbeitrag sowie eine Versorgung. Auf den Todfallsbeitrag und die Versorgung sind die für Bundesbeamte und ihre Hinterbliebenen geltenden gleichartigen Bestimmungen anzuwenden. Der Bemessung der Versorgungsleistungen sind der Ruhebezug nach § 5b und die Zulage nach § 5c zugrunde zu legen.
+§ 5f. Stirbt ein Mitglied des Verfassungsgerichtshofes während der Amtstätigkeit oder stirbt der Empfänger eines Ruhebezuges gemäß § 5b, erhalten seine Hinterbliebenen eine Versorgung. Stirbt ein Mitglied des Verfassungsgerichtshofes während der Amtstätigkeit, gebührt seinen Hinterbliebenen ein Todesfallbeitrag. Auf den Todfallsbeitrag und die Versorgung sind die für Bundesbeamte und ihre Hinterbliebenen geltenden gleichartigen Bestimmungen anzuwenden. Der Bemessung der Versorgungsleistungen sind der Ruhebezug nach § 5b und die Zulage nach § 5c zugrunde zu legen.
 
 ## § 5g
 <!-- {"label":"§ 5g","id":"NOR40014186","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -89,7 +89,7 @@ Der Ruhebezug darf 50% der Ruhegenussbemessungsgrundlage nicht unterschreiten. A
 
 § 5h. Die Bestimmungen über den Beitrag gemäß § 13a des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind mit folgenden Maßgaben anzuwenden:
 - 1. An die Stelle des Ausdrucks „monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz” tritt der Ausdruck „Ruhe(Versorgungs)bezüge nach den §§ 5b bis 5g dieses Bundesgesetzes”.
-- 2. Der für Ansprüche nach Z 1 zu leistende Beitrag erhöht sich um jeweils 1,2 Prozentpunkte.
+- 2. Der für Ansprüche nach Z 1 zu leistende Beitrag erhöht sich um jeweils 4,7 Prozentpunkte.
 
 ## § 5i
 <!-- {"label":"§ 5i","id":"NOR12016256","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->

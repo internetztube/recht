@@ -1538,7 +1538,7 @@ Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 169 S)
 <!-- {"label":"§ 77","id":"NOR40066284","since":"2001-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Ausmaß und Entrichtung.**
-§ 77. (1) In der Krankenversicherung ist für Selbstversicherte, ausgenommen für Selbstversicherte nach § 19a, als Beitragssatz der gleiche Hundertsatz der Beitragsgrundlage wie im § 51 Abs. 1 Z 1 lit. a heranzuziehen. § 51b ist anzuwenden. Zahlungen, die für Gruppen von Selbstversicherten von einer Einrichtung zur wirtschaftlichen Selbsthilfe auf Grund einer Vereinbarung mit dem den Beitrag einziehenden Versicherungsträger geleistet werden, sind auf den Beitrag anzurechnen.
+§ 77. (1) In der Krankenversicherung ist für Selbstversicherte, ausgenommen für Selbstversicherte nach § 19a, als Beitragssatz der gleiche Hundertsatz der Beitragsgrundlage wie im § 51 Abs. 1 Z 1 lit. a heranzuziehen. Die §§ 51b Abs. 1 erster Satz und 51d sind anzuwenden. Zahlungen, die für Gruppen von Selbstversicherten von einer Einrichtung zur wirtschaftlichen Selbsthilfe auf Grund einer Vereinbarung mit dem den Beitrag einziehenden Versicherungsträger geleistet werden, sind auf den Beitrag anzurechnen.
 (2) In der Pensionsversicherung ist der Beitragssatz für alle Weiter- und Selbstversicherten, ausgenommen für Selbstversicherte nach § 19a, die Summe der jeweils geltenden Beitragssätze gemäß den §§ 51 Abs. 1 Z 3 lit. a und 51a. Für die Höherversicherung in der Pensionsversicherung sind Beiträge in einer vom Versicherten gewählten Höhe zu entrichten; der jährliche Beitrag darf das Sechzigfache der Höchstbeitragsgrundlage nach § 45 Abs. 1 nicht übersteigen.
 (2a) Der monatliche Beitrag für Selbstversicherte in der Kranken- und Pensionsversicherung gemäß § 19a beträgt 540 S (Anm. 1), wovon auf die Krankenversicherung 27,3% und auf die Pensionsversicherung 72,7% entfallen. An die Stelle des Betrages von 540 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (3) Der Beitragssatz für Selbstversicherte in der Unfallversicherung (§ 19) wird durch die Satzung des Versicherungsträgers im Rahmen des Erforderlichen festgesetzt.
@@ -1547,14 +1547,14 @@ Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 169 S)
 132 917 S (Anm. 3) für das Kalenderjahr 893 S (Anm. 5).
 An die Stelle der Beträge von 88 177 S (Anm. 2) und 132 917 S (Anm. 3) treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 9 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachten Beträge. An die Stelle der Beträge von 595 S (Anm. 4) und 893 S (Anm. 5) treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachten Beträge.
 (5) Die Beiträge nach den Abs. 1 bis 4 sind zur Gänze vom Versicherten zu tragen, soweit in den folgenden Absätzen nichts anderes bestimmt wird.
-(6) Weiterversicherte nach § 17, die aus der Pflichtversicherung ausgeschieden sind, um einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld in Höhe der Stufe 5, 6 oder 7 gemäß § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter gänzlicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung zu pflegen, haben in der Pensionsversicherung nur die Beitragsteile, die gemäß den §§ 51 Abs. 3 Z 3 lit. a und 51a Abs. 1 auf den Versicherten entfallen, zu tragen; die gemäß den genannten Bestimmungen auf den Dienstgeber entfallenden Beitragsteile sind aus Mitteln des Bundes zu tragen. Eine solche Beitragstragung durch den Bund kommt pro Pflegefall nur für eine einzige Person in Betracht und erfolgt auch während eines zeitweiligen stationären Pflegeaufenthaltes der pflegebedürftigen Person.
+(6) Weiterversicherte nach § 17, die aus der Pflichtversicherung ausgeschieden sind, um einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter gänzlicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung zu pflegen, haben in der Pensionsversicherung nur die Beitragsteile, die gemäß den §§ 51 Abs. 3 Z 3 lit. a und 51a Abs. 1 auf den Versicherten entfallen, zu tragen; die gemäß den genannten Bestimmungen auf den Dienstgeber entfallenden Beitragsteile sind aus Mitteln des Bundes zu tragen. Eine solche Beitragstragung durch den Bund kommt pro Pflegefall nur für eine einzige Person in Betracht und erfolgt auch während eines zeitweiligen stationären Pflegeaufenthaltes der pflegebedürftigen Person.
 (7) Für die nach § 18a Selbstversicherten sind die Beiträge zur Gänze aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 (__________________
-Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 561 S
-Anm. 2: für 2000: 130 377 S
-Anm. 3: für 2000: 196 528 S
-Anm. 4: für 2000: 1 046 S
-Anm. 5: für 2000: 1 571 S)
+Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 575 S
+Anm. 2: für 2001: 131 420 S
+Anm. 3: für 2001: 198 100 S
+Anm. 4: für 2001: 1 072 S
+Anm. 5: für 2001: 1 610 S)
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12113465","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -1745,7 +1745,7 @@ der Erträge an Versicherungsbeiträgen nicht übersteigen.
 - 1. unselbständigen Erwerbstätigkeit das aus dieser Tätigkeit gebührende Entgelt;
 - 2. selbständigen Erwerbstätigkeit der auf den Kalendermonat entfallende Teil der nachgewiesenen Einkünfte aus dieser Tätigkeit. Hinsichtlich der Ermittlung des Erwerbseinkommens aus einem land(forst)wirtschaftlichen Betrieb ist § 292 Abs. 5 und 7 entsprechend anzuwenden.
 Die im § 1 Z 4 lit. c des Teilpensionsgesetzes, BGBl. I Nr. 138/1997, genannten Bezüge sind dem Erwerbseinkommen aus einer die Pflichtversicherung begründenden Erwerbstätigkeit gleichzuhalten.
-(2) Bei der Anwendung des § 253c Abs. 2 und 3 ist ein im Anschluß an einen Entgeltbezug bestehender Anspruch auf Krankengeld dem Erwerbseinkommen im Ausmaß des vorher bezogenen Entgeltes gleichgestellt; weiters zählen bei der Anwendung dieser Bestimmungen Beträge, die für einen größeren Zeitraum als den Kalendermonat gebühren (zB Weihnachts- und Urlaubsgeld, Sonderzahlungen, Belohnungen), nicht zum Erwerbseinkommen.
+(2) Bei der Anwendung der §§ 253c Abs. 2 und 3 sowie 254 Abs. 6 bis 8 ist ein im Anschluss an einen Entgeltbezug bestehender Anspruch auf Krankengeld dem Erwerbseinkommen im Ausmaß des vorher bezogenen Entgeltes gleichgestellt; weiters zählen bei der Anwendung dieser Bestimmungen Beträge, die für einen größeren Zeitraum als den Kalendermonat gebühren (zB Weihnachts- und Urlaubsgeld, Sonderzahlungen, Belohnungen), nicht zum Erwerbseinkommen.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40011878","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
@@ -4096,7 +4096,7 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 - 1. das Vorliegen einer neutralen Zeit gemäß § 234 Abs. 1 Z 2, ausgenommen der Bezug einer Gleitpension,
 - 2. eine Ersatzzeit gemäß § 227 Abs. 1 Z 6,
 - 3. ein Zeitraum von höchstens neun Monaten, für den eine Vergütung aus Anlaß der Beendigung des Dienstverhältnisses (§ 49 Abs. 3 Z 7) gewährt wird,
-- 4. Zeiten der Arbeitslosigkeit, für die Kündigungsentschädigung, Urlaubsentschädigung oder Urlaubsabfindung gebührt,
+- 4. Zeiten der Arbeitslosigkeit, für die eine Kündigungsentschädigung oder eine Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung) gebührt,
 - 5. Zeiten des Bezuges von Überbrückungshilfe nach dem Überbrückungshilfegesetz,
 - 6. Zeiten des Bezuges einer Beihilfe zur Deckung des Lebensunterhaltes gemäß § 20 Abs. 2 lit. c in Verbindung mit § 25 Abs. 1 des Arbeitsmarktförderungsgesetzes oder einer Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice,
 - 7. das Vorliegen einer neutralen Zeit gemäß § 234 Abs. 1 Z 6 lit. b, wenn der (die) Versicherte innerhalb der letzten 300 Kalendermonate vor dem Stichtag mindestens 180 Beitragsmonate der Pflichtversicherung erworben hat.
@@ -4114,12 +4114,12 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
   - 2. a) am Stichtag 450 für die Bemessung der Leistung zu berücksichtigende Versicherungsmonate oder
   - b) 420 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung erworben sind,
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 201/1996)
-- 4. der (die) Versicherte am Stichtag (§ 223 Abs. 2) weder der Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und (oder) dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger unterliegt noch aus sonstigen selbständigen oder unselbständigen Erwerbstätigkeiten ein Erwerbseinkommen bezieht, das das gemäß § 5 Abs. 2 jeweils in Betracht kommende Monatseinkommen übersteigt. Eine Pflichtversicherung auf Grund einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes bleibt hiebei außer Betracht, sofern das aus dieser Beschäftigung erzielte Entgelt das nach § 5 Abs. 2 jeweils in Betracht kommende Monatseinkommen nicht übersteigt; das gleiche gilt für eine Pflichtversicherung in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz, wenn der Einheitswert des land(forst)wirtschaftlichen Betriebes 33 000 S nicht übersteigt. Eine Pflichtversicherung für die Zeit des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung gemäß § 11 Abs. 2 zweiter Satz bleibt ebenfalls außer Betracht.
+- 4. der (die) Versicherte am Stichtag (§ 223 Abs. 2) weder der Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und (oder) dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger unterliegt noch aus sonstigen selbständigen oder unselbständigen Erwerbstätigkeiten ein Erwerbseinkommen bezieht, das das gemäß § 5 Abs. 2 jeweils in Betracht kommende Monatseinkommen übersteigt. Eine Pflichtversicherung auf Grund einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes bleibt hiebei außer Betracht, sofern das aus dieser Beschäftigung erzielte Entgelt das nach § 5 Abs. 2 jeweils in Betracht kommende Monatseinkommen nicht übersteigt; das gleiche gilt für eine Pflichtversicherung in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz, wenn der Einheitswert des land(forst)wirtschaftlichen Betriebes 33 000 S nicht übersteigt. Eine Pflichtversicherung für die Zeit des Bezuges einer Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung) gemäß § 11 Abs. 2 zweiter Satz bleibt ebenfalls außer Betracht.
 (2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf. Zeiten, in denen die Pflichtversicherung in der Pensionsversicherung
 - 1. nach § 471h trotz Nichtüberschreitung der Geringfügigkeitsgrenze (§ 5 Abs. 2) oder
 - 2. nach § 2 Abs. 1 Z 4 GSVG trotz Nichtüberschreitung des zwölffachen Betrages nach § 5 Abs. 2 Z 2 bei Einkünften nach § 25 Abs. 1 GSVG aus dieser Erwerbstätigkeit
 (weiter) besteht, führen nicht zum Wegfall der Pension; in den Fällen der Z 2 gilt dies jedoch nur dann, wenn sowohl die Aufnahme der Ausübung der Erwerbstätigkeit als auch deren Unterbrechung oder Beendigung rechtzeitig (§ 18 GSVG) gemeldet wird.
-(3) Als Zeiten einer Erwerbstätigkeit im Sinne des Abs. 2 gelten auch Zeiten des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung.
+(3) Als Zeiten einer Erwerbstätigkeit im Sinne des Abs. 2 gelten auch Zeiten des Bezuges einer Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung).
 (4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 261 ermittelte Pension zu diesem Zeitpunkt gemäß § 261b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Alterspension gemäß § 253 Abs. 1.
 (5) Ein Antrag auf vorzeitige Alterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht.
 
@@ -4189,6 +4189,31 @@ für 2001: 24 702 S)
 - 4. er zu den in dieser Beschäftigung ausgeübten Berufen durch die Rehabilitation in der Unfallversicherung oder in der Pensionsversicherung befähigt wurde.
 Für die Feststellung des Eintrittes des Versicherungsfalles gilt § 223 Abs. 1 Z. 2 lit. a entsprechend.
 (5) Wurden Maßnahmen der Rehabilitation gewährt und wurde durch diese Maßnahmen das im § 300 Abs. 3 angestrebte Ziel erreicht, fällt die Invaliditätspension mit dem Monatsersten weg, ab dem das im Monat gebührende Erwerbseinkommen aus einer Beschäftigung, zu der der Pensionsbezieher durch die Rehabilitation befähigt wurde, das Zweifache der Bemessungsgrundlage und das 30fache der jeweils geltenden Höchstbeitragsgrundlage (§ 45 Abs. 1) übersteigt. Ist die Pension aus diesem Grund weggefallen, so lebt sie auf die dem Träger der Pensionsversicherung erstattete Anzeige mit dem Ersten des Monats wieder auf, in dem das Erwerbseinkommen unter die genannten Grenzbeträge abgesunken ist.
+(6) Bezieht eine Person, die Anspruch auf Invaliditätspension hat, in einem Kalendermonat ein Erwerbseinkommen (§ 91), das den Betrag gemäß § 5 Abs. 2 übersteigt, so wandelt sich der Anspruch auf die gemäß § 261 ermittelte Pension für diesen Kalendermonat in einen Anspruch auf Teilpension.
+(7) Die Höhe der Teilpension wird wie folgt ermittelt:
+- 1. Zunächst ist das Gesamteinkommen zu ermitteln, das ist die Summe aus der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension und dem Erwerbseinkommen.
+- 2. Die Teilpension gebührt in Höhe der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension, wenn das Gesamteinkommen 12 000 S (Anm. 1) nicht übersteigt; andernfalls ist die gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
+- 3. Der Anrechnungsbetrag gemäß Z 2 setzt sich aus Teilen des Gesamteinkommens zusammen: Für Gesamteinkommensteile von
+  - a) über 12 000 S (Anm. 1) bis 18 000 S (Anm. 2) sind 30%,
+  - b) über 18 000 S (Anm. 2) bis 24 000 S (Anm. 3) sind 40% und
+  - c) über 24 000 S (Anm. 3) sind 50%
+dieser Gesamteinkommensteile anzurechnen.
+- 4. Der Anrechnungsbetrag darf jedoch weder 50% der gemäß § 261 ohne den besonderen Steigerungsbetrag (§ 248) ermittelten Pension noch das Erwerbseinkommen übersteigen.
+An die Stelle dieser Schillingbeträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1999, die unter Bedachtnahme auf § 108 Abs. 9 mit dem Anpassungsfaktor (§ 108f) vervielfachten Beträge.
+(8) Der Prozentsatz der Teilpension gemäß Abs. 7 ist erstmalig auf Grund des Pensionsantrages festzustellen. Neufeststellungen dieses Prozentsatzes erfolgen sodann
+- 1. aus Anlaß jeder Anpassung von Pensionen gemäß § 108h;
+- 2. bei jeder Neuaufnahme einer Erwerbstätigkeit;
+- 3. auf besonderen Antrag des Pensionisten.
+(________________
+Anm. 1: gemäß BGBl. II Nr. 455/1998 für 1999: 12 180 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 12 253 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 12 351 S
+Anm. 2: für 1999: 18 270 S
+für 2000: 18 380 S
+für 2001: 18 527 S
+Anm. 3: für 1999: 24 360 S
+für 2000: 24 506 S
+für 2001: 24 702 S)
 
 ## § 255
 <!-- {"label":"§ 255","id":"NOR40011843","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
@@ -4256,7 +4281,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 **Alters(Invaliditäts)pension, Ausmaß**
 § 261. (1) Die Leistungen aus den Versicherungsfällen des Alters und die Invaliditätspension bestehen aus dem Steigerungsbetrag, bei Vorliegen einer Höherversicherung auch aus dem besonderen Steigerungsbetrag gemäß § 248 Abs. 1. Der Steigerungsbetrag ist ein Prozentsatz der Gesamtbemessungsgrundlage (§ 240).
 (2) Die Höhe des Prozentsatzes gemäß Abs. 1 ist die Summe der erworbenen Steigerungspunkte. Für je zwölf Versicherungsmonate gebühren zwei Steigerungspunkte. Bleibt ein Rest von weniger als zwölf Versicherungsmonaten, so gebührt für jeden Restmonat ein Zwölftel von zwei Steigerungspunkten. Die Summe der Steigerungspunkte ist auf drei Dezimalstellen zu runden.
-(3) Bei Inanspruchnahme der Invaliditätspension ist jeder Monat ab dem Stichtag bis zum Monatsersten nach Vollendung des 56. Lebensjahres bei der Berechnung der Steigerungspunkte gemäß Abs. 2 einem Versicherungsmonat gleichzuhalten. Fällt der Zeitpunkt der Vollendung des 56. Lebensjahres selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
+(3) Bei Inanspruchnahme der Invaliditätspension ist jeder Monat ab dem Stichtag bis zum Monatsersten nach Vollendung des 678. Lebensmonates bei der Berechnung der Steigerungspunkte gemäß Abs. 2 einem Versicherungsmonat gleichzuhalten. Fällt der Zeitpunkt der Vollendung des 678. Lebensmonates selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
 (4) Bei Inanspruchnahme einer Leistung vor dem Monatsersten nach der Erreichung des Regelpensionsalters (§ 253 Abs. 1) ist die nach Abs. 2 ermittelte Summe der Steigerungspunkte zu vermindern. Das Ausmaß der Verminderung beträgt für je zwölf Monate der früheren Inanspruchnahme drei Steigerungspunkte. Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Verminderung für jeden Restmonat ein Zwölftel von drei Steigerungspunkten. Abs. 2 letzter Satz ist anzuwenden. Das Höchstausmaß der Verminderung beträgt 15% der nach Abs. 2 ermittelten Summe der Steigerungspunkte, höchstens jedoch 10,5 Steigerungspunkte. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
 (5) Kommt Abs. 3 zur Anwendung, so darf der Steigerungsbetrag 60% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen, es sei denn, daß der Steigerungsbetrag ohne Berücksichtigung der Monate gemäß Abs. 3 höher ist. In diesem Fall gebührt der Steigerungsbetrag ohne Berücksichtigung der Monate gemäß Abs. 3.
 (6) Der Steigerungsbetrag darf 80% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen.
@@ -4302,7 +4327,7 @@ zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 
 - 3. Anspruch auf Invaliditäts(Alters)pension hatte, ohne nach dem Stichtag weitere Beitragszeiten der Pflichtversicherung erworben zu haben, diese Pension;
 - 4. Anspruch auf Invaliditätspension und nach dem Stichtag weitere Beitragszeiten der Pflichtversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz erworben hatte, diese Invaliditätspension; hiebei ist das Ausmaß des in der Invaliditätspension berücksichtigten Steigerungsbetrages (§ 261) um den auf die weiteren Beitragszeiten entfallenden Steigerungsbetrag und das Ausmaß des in der Invaliditätspension berücksichtigten besonderen Steigerungsbetrages (§ 248) unter Berücksichtigung weiterer Höherversicherungsbeiträge zu erhöhen. Wurden gemäß § 261 Abs. 3 Monate bei der Invaliditätspension angerechnet, so sind diese unter Berücksichtigung der weiteren Beitragszeiten entsprechend zu vermindern. Der Steigerungsbetrag der Pension darf 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen;
 - 5. Anspruch auf eine Leistung aus den Versicherungsfällen des Alters und nach deren Anfall weitere Beitragszeiten der Pflichtversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz oder dem Bauern-Sozialversicherungsgesetz erworben hatte, die unter Anwendung des § 261b zum Zeitpunkt des Todes zu ermittelnde Pension.
-In den Fällen der Z 1, 3 und 4 ist ein zur Invaliditätspension gebührender Zurechnungszuschlag ohne Anwendung des § 261a Abs. 3 zu ermitteln. Bei der Bemessung der Witwen(Witwer)pension haben Kinderzuschüsse sowie ein besonderer Steigerungsbetrag (§ 248) außer Ansatz zu bleiben. Zu der so bemessenen Witwen(Witwer)pension sind 60 vH des besonderen Steigerungsbetrages (§ 248) zuzuschlagen.
+Bei der Bemessung der Witwen(Witwer)pension haben Kinderzuschüsse sowie ein besonderer Steigerungsbetrag (§ 248) außer Ansatz zu bleiben. Zu der so bemessenen Witwen(Witwer)pension sind 60 vH des besonderen Steigerungsbetrages (§ 248) zuzuschlagen.
 (2) Zur Ermittlung des Hundertsatzes wird vorerst der Anteil der Berechnungsgrundlage der Witwe (des Witwers) in Prozent an der Berechnungsgrundlage des (der) Verstorbenen errechnet. Bei einem Anteil von 100% beträgt der Hundertsatz 40. Er erhöht oder vermindert sich für jeden Prozentpunkt des Anteiles, der 100 unterschreitet oder übersteigt, um 0,3. Er ist jedoch nach unten hin mit Null und nach oben hin mit 60 begrenzt. Teile von Prozentpunkten des Anteiles sind verhältnismäßig zu berücksichtigen.
 (3) Als Berechnungsgrundlage der Witwe (des Witwers) im Sinne des Abs. 2 gilt für den Fall, daß die Witwe (der Witwer) im Zeitpunkt des Todes des (der) Versicherten
 - 1. keine Pension aus der Pensionsversicherung bezieht, die zu dem durch den Tod ausgelösten Stichtag (§ 223 Abs. 2) zu ermittelnde Bemessungsgrundlage im Sinne des § 238, erhöht um 11 vH, aufgerundet auf volle Schilling;
@@ -4330,7 +4355,7 @@ Abs. 3 vorletzter und letzter Satz sind anzuwenden.
 - 12. auf Grund vertraglicher Pensionszusagen einer Gebietskörperschaft
 sowie der unbefristete Bezug eines außerordentlichen Versorgungsgenusses gleichzuhalten. Als Berechnungsgrundlage im Sinne der Abs. 3 und 4 für Bezüge gemäß Z 1 gilt die Berechnungsgrundlage gemäß § 15 Abs. 3, 4, 5 oder 6 des Pensionsgesetzes 1965; für Bezüge gemäß den Z 2 bis 12 und den unbefristeten Bezug eines außerordentlichen Versorgungsgenusses sind vergleichbare Berechnungsgrundlagen nach anderen Regelungen heranzuziehen.
 Kann eine vergleichbare Berechnungsgrundlage nicht ermittelt werden, so ist § 15a Abs. 6 des Pensionsgesetzes 1965 anzuwenden.
-(6) Erreicht die Summe aus eigenem Einkommen der Witwe (des Witwers) und der Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 248), nicht den Betrag von 20 000 S (Anm. 1), so ist, solange diese Voraussetzung zutrifft, der Hundertsatz der Witwen(Witwer)pension soweit zu erhöhen, daß die Summe aus eigenem Einkommen und Witwen(Witwer)pension den genannten Betrag erreicht. Der so ermittelte Hundertsatz darf 60 nicht überschreiten. In den Fällen, in denen eine mit dem Hundertsatz von 60 bemessene Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 248), den Betrag von 20 000 S (Anm. 1) überschreitet, tritt diese an die Stelle des Betrages von 20 000 S (Anm. 1). An die Stelle des Betrages von 20 000 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2001, der unter Bedachtnahme auf § 108 Abs. 9 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag. Als eigenes Einkommen gelten:
+(6) Erreicht die Summe aus eigenem Einkommen der Witwe (des Witwers) und der Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 248), nicht den Betrag von 20 000 S, so ist, solange diese Voraussetzung zutrifft, der Hundertsatz der Witwen(Witwer)pension soweit zu erhöhen, daß die Summe aus eigenem Einkommen und Witwen(Witwer)pension den genannten Betrag erreicht. Der so ermittelte Hundertsatz darf 60 nicht überschreiten. In den Fällen, in denen eine mit dem Hundertsatz von 60 bemessene Witwen(Witwer)pension, ausgenommen ein besonderer Steigerungsbetrag (§ 248), den Betrag von 20 000 S überschreitet, tritt diese an die Stelle des Betrages von 20 000 S. An die Stelle des Betrages von 20 000 S tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2001, der unter Bedachtnahme auf § 108 Abs. 9 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag. Als eigenes Einkommen gelten:
 - 1. jedes Einkommen aus selbständiger oder unselbständiger Erwerbstätigkeit,
 - 2. die im § 1 Z 4 lit. c des Teilpensionsgesetzes genannten Bezüge,
 - 3. wiederkehrende Geldleistungen
@@ -4353,8 +4378,8 @@ das 60fache der Höchstbeitragsgrundlage (§ 45), so ist – solange diese Vorau
 - 3. die Frau (der Mann) im Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles das 40. Lebensjahr vollendet hat. Die unter Z 3 genannte Voraussetzung entfällt, wenn
   - a) die Frau (der Mann) seit dem Zeitpunkt des Eintrittes der Rechtskraft des Scheidungsurteiles erwerbsunfähig ist oder
   - b) nach dem Tod des Mannes (der Frau) eine Waisenpension für ein Kind im Sinne des § 252 Abs. 1 Z 1 und Abs. 2 anfällt, sofern dieses Kind aus der geschiedenen Ehe stammt oder von den Ehegatten gemeinsam an Kindes Statt angenommen worden ist und das Kind in allen diesen Fällen im Zeitpunkt des Todes des in Betracht kommenden Elternteiles ständig in Hausgemeinschaft (§ 252 Abs. 1 letzter Satz) mit dem anderen Eheteil lebt. Das Erfordernis der ständigen Hausgemeinschaft entfällt bei nachgeborenen Kindern.
-(_______________________
-Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 16 936 S)
+(_________________
+Anm. 1: gemäß BGBl. II Nr. 421/2000 für das Jahr 2001: 20 160 S)
 
 ## § 265
 <!-- {"label":"§ 265","id":"NOR12093782","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
@@ -4401,7 +4426,7 @@ Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 16 936 S)
 - 2. die Wartezeit erfüllt ist (§ 236) und
 - 3. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Alterspension oder eine vorzeitige Alterspension bei langer Versicherungsdauer nach diesem Bundesgesetz oder nach dem Gewerblichen Sozialversicherungsgesetz oder nach dem Bauern-Sozialversicherungsgesetz erfüllt hat.
 (2) Anspruch auf die Berufsunfähigkeitspension hat auch, sofern die Wartezeit erfüllt ist, eine versicherte Ehegattin nach dem Tode des Ehegatten, wenn sie das 55. Lebensjahr vollendet und mindestens vier lebende Kinder geboren hat. Das gleiche gilt für eine versicherte Frau, deren Ehe mit dem verstorbenen früheren Ehegatten für nichtig erklärt, aufgehoben oder geschieden worden ist, wenn ihr der verstorbene frühere Ehegatte zur Zeit seines Todes Unterhalt (einen Unterhaltsbeitrag) auf Grund eines gerichtlichen Urteiles, eines gerichtlichen Vergleiches oder einer vor Auflösung (Nichtigerklärung) der Ehe eingegangenen vertraglichen Verpflichtung zu leisten hatte.
-(3) § 254 Abs. 3 bis 5 und § 256 sind entsprechend anzuwenden.
+(3) § 254 Abs. 3 bis 8 und § 256 sind entsprechend anzuwenden.
 
 ## § 273
 <!-- {"label":"§ 273","id":"NOR40011846","since":"2000-07-01","amended_by":"BGBl. I Nr. 43/2000"} -->
@@ -4458,7 +4483,7 @@ Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 16 936 S)
 - 2. die Wartezeit erfüllt ist (§ 236) und
 - 3. er (sie) am Stichtag (§ 223 Abs. 2) noch nicht die Voraussetzungen für eine Knappschaftsalterspension oder eine vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer nach diesem Bundesgesetz erfüllt hat.
 (2) Anspruch auf Knappschaftsvollpension hat auch, sofern die Wartezeit erfüllt ist, eine versicherte Ehegattin nach dem Tode des Ehegatten, wenn sie das 55. Lebensjahr vollendet und mindestens vier lebende Kinder geboren hat. Das gleiche gilt für eine versicherte Frau, deren Ehe mit dem verstorbenen früheren Ehegatten für nichtig erklärt, aufgehoben oder geschieden worden ist, wenn ihr der verstorbene frühere Ehegatte zur Zeit seines Todes Unterhalt (einen Unterhaltsbeitrag) auf Grund eines gerichtlichen Urteiles, eines gerichtlichen Vergleiches oder einer vor Auflösung (Nichtigerklärung) der Ehe eingegangenen vertraglichen Verpflichtung zu leisten hatte.
-(3) § 254 Abs. 3 bis 5 und § 256 sind anzuwenden.
+(3) Die §§ 254 Abs. 3 bis 8 und 256 sind anzuwenden.
 
 ## § 280
 <!-- {"label":"§ 280","id":"NOR12093802","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
@@ -4617,7 +4642,7 @@ für 2001: 165 781 S)
 (5) Der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb sind 70 vH des Versicherungswertes (§ 23 des Bauern-Sozialversicherungsgesetzes) dieses Betriebes zugrunde zu legen. § 23 Abs. 10 des Bauern-Sozialversicherungsgesetzes ist hiebei nicht anzuwenden. Dieser Betrag, gerundet auf volle Schilling, gilt als monatliches Nettoeinkommen aus einem land(forst)wirtschaftlichen Betrieb.
 (Anm.: Abs. 6 aufgehoben durch Art. IV Z 28 lit. d, BGBl. Nr. 704/1976)
 (7) Steht das Recht zur Bewirtschaftung des land(forst)wirtschaftlichen Betriebes auf eigene Rechnung und Gefahr nicht einer einzigen Person zu, so gilt das gemäß Abs. 5 ermittelte Nettoeinkommen nur im Verhältnis der Anteile am land(forst)wirtschaftlichen Betrieb als Nettoeinkommen.
-(8) Wurde die Bewirtschaftung eines land(forst)wirtschaftlichen Betriebes aufgegeben, der Betrieb übergeben, verpachtet oder auf andere Weise jemandem zur Bewirtschaftung überlassen, so ist bei Ermittlung des Einkommens des bisherigen Eigentümers (des Verpächters) ohne Rücksicht auf Art und Ausmaß der ausbedungenen Leistungen vom Einheitswert der übergebenen, verpachteten oder zur Bewirtschaftung überlassenen land(forst)wirtschaftlichen Flächen auszugehen, sofern die Übergabe (Verpachtung, Überlassung) nicht mehr als zehn Jahre, gerechnet vom Stichtag, zurückliegt. Bei einer Übergabe (Verpachtung, Überlassung) vor dem Stichtag ist vom durchschnittlichen Einheitswert (Abs. 10), in allen übrigen Fällen von dem auf die übergebenen Flächen entfallenden Einheitswert im Zeitpunkt der Übergabe (Verpachtung, Überlassung) auszugehen. Als monatliches Einkommen gilt für Personen, die mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben, bei einem Einheitswert von 77 000 S und darüber sowie bei alleinstehenden Personen bei einem Einheitswert von 54 000 S und darüber ein Betrag von 30% des jeweiligen Richtsatzes, und zwar
+(8) Wurde die Bewirtschaftung eines land(forst)wirtschaftlichen Betriebes aufgegeben, der Betrieb übergeben, verpachtet oder auf andere Weise jemandem zur Bewirtschaftung überlassen, so ist bei Ermittlung des Einkommens des bisherigen Eigentümers (des Verpächters) ohne Rücksicht auf Art und Ausmaß der ausbedungenen Leistungen vom Einheitswert der übergebenen, verpachteten oder zur Bewirtschaftung überlassenen land(forst)wirtschaftlichen Flächen auszugehen, sofern die Übergabe (Verpachtung, Überlassung) nicht mehr als zehn Jahre, gerechnet vom Stichtag, zurückliegt. Bei einer Übergabe (Verpachtung, Überlassung) vor dem Stichtag ist vom durchschnittlichen Einheitswert (Abs. 10), in allen übrigen Fällen von dem auf die übergebenen Flächen entfallenden Einheitswert im Zeitpunkt der Übergabe (Verpachtung, Überlassung) auszugehen. Als monatliches Einkommen gilt für Personen, die mit dem Ehegatten (der Ehegattin) im gemeinsamen Haushalt leben, bei einem Einheitswert von 77 000 S und darüber sowie bei alleinstehenden Personen bei einem Einheitswert von 54 000 S und darüber ein Betrag von 28% des jeweiligen Richtsatzes, und zwar
 - 1. für alleinstehende Personen und für Pensionsberechtigte auf Witwen(Witwer)pension bzw. auf Waisenpension des Richtsatzes nach § 293 Abs. 1 lit. a bb,
 - 2. für alle übrigen Personen des Richtsatzes nach § 293 Abs. 1 lit. a aa,
 gerundet auf volle Schilling. Diese Beträge vermindern sich für Einheitswerte unter 77 000 S und 54 000 S im Verhältnis des maßgeblichen Einheitswertes zu den genannten Einheitswerten, gerundet auf volle Schilling. Abs. 7 ist entsprechend anzuwenden.“
@@ -4627,8 +4652,8 @@ gerundet auf volle Schilling. Diese Beträge vermindern sich für Einheitswerte 
 (12) Als Einheitswert im Sinne der Abs. 8, 10 und 11 gilt der für Zwecke der Sozialversicherung maßgebliche Einheitswert. Einheitswerte aus der Zeit vor dem 1. Jänner 1983 sind mit dem Faktor 1,1575 zu vervielfachen.
 (13) In den Fällen des § 100 Abs. 2 erster Satz bleibt für die Anwendung der Abs. 8, 10 und 11 der Stichtag der erloschenen Pension weiterhin maßgebend. Das gleiche gilt für den Anfall einer Hinterbliebenenpension nach einem Pensionsempfänger, sofern der Anspruchsberechtigte auf Hinterbliebenenpension Eigentümer bzw. Miteigentümer des übergebenen (verpachteten, überlassenen) Betriebes bzw. der Fläche gewesen ist.
 (_________________
-Anm. 1: gemäß BGBl. II Nr. 513/1999 für 2000: 2 959 S
-Anm. 2: für 2000: 2 007 S)
+Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 2 983 S
+Anm. 2: für 2001: 2 057 S)
 
 ## § 293
 <!-- {"label":"§ 293","id":"NOR40011923","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
@@ -7858,7 +7883,7 @@ nicht anzuwenden.
 - 2. rückwirkend mit 1. August 1996 die §§ 28 Z 3, 131 Abs. 6, 135 Abs. 3 Z 2 und 136 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996;
 - 3. rückwirkend mit 1. Juli 1996 § 58 Abs. 6 erster Satz in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996.
 (2) Die §§ 107a Abs. 2, 121 Abs. 4 Z 3 lit. d, 122 Abs. 2 Z 1 lit. d, 124 Abs. 2 Z 1, 130 Abs. 3, 144 Überschrift, 144 Abs. 1, 145 Überschrift, 145 Abs. 1 und 2, 148, 149, 150, 189 Abs. 3, 302 Abs. 3, 322a, 332 Abs. 1, 338 Abs. 2a und 3, 361 Abs. 2, 447a Abs. 5 Z 3 zweiter Satz und 447f in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996 treten mit 1. Jänner 1997 in Kraft.
-(3) Mit 1. Jänner 2001 treten die in Abs. 2 genannten Bestimmungen in der am 31. Dezember 1996 geltenden Fassung wieder in Kraft.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 5/2001)
 (4) Die landesgesetzlichen Ausführungsbestimmungen zu den §§ 148, 149 Abs. 2, 189 Abs. 3 und 302 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996 sind innerhalb von sechs Monaten zu erlassen und rückwirkend mit 1. Jänner 1997 in Kraft zu setzen.
 (5) Die am 31. Dezember 1996 in Kraft stehenden privatrechtlichen Verträge mit Krankenanstalten, die ab 1. Jänner 1997 landesfondsfinanziert sind, gelten ab diesem Zeitpunkt als privatrechtliche Verträge gemäß § 148 Z 10 in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996.
 (6) Die Ausgaben für die Verpflegskosten gemäß § 149 Abs. 3 in der Fassung des Art. I Z 15 des Bundesgesetzes BGBl. Nr. 764/1996 (§ 98 Abs. 1 des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. II Z 9, § 92 Abs. 1 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. III Z 12 und § 68 Abs. 3 des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. IV Z 10 jeweils des Bundesgesetzes BGBl. Nr. 764/1996) und für die Pflegekostenzuschüsse gemäß § 150 Abs. 2 in der Fassung des Art. I Z 16 des Bundesgesetzes BGBl. Nr. 764/1996 (§ 98a des Gewerblichen Sozialversicherungsgesetzes in der Fassung des Art. II Z 10, § 93 Abs. 2 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. III Z 13 und § 68a des Beamten-Kranken- und Unfallversicherungsgesetzes in der Fassung des Art. IV Z 11 jeweils des Bundesgesetzes BGBl. Nr. 764/1996) haben sich im Durchschnitt der Jahre 1997 bis 2000 in einem Rahmen zu bewegen, der dem Finanzvolumen für die entsprechenden Leistungen im Jahre 1994, valorisiert mit den Beitragseinnahmen bis zum Jahre 2000, entspricht.
