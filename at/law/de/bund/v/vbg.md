@@ -444,8 +444,8 @@ Im Ausland verwendete Vertragsbedienstete
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12116653","since":"1999-01-01","amended_by":"BGBl. I Nr. 6/1999"} -->
 
-Sachleistungen
-§ 23. Für die Gewährung von Sachleistungen gelten die einschlägigen Bestimmungen für die Bundesbeamten mit der Maßgabe, daß dem Ausscheiden des Beamten aus dem Dienststand ohne gleichzeitige Auflösung des Dienstverhältnisses (§ 80 Abs. 5 Z 1 BDG 1979) das Enden des Dienstverhältnisses des Vertragsbediensteten, wenn aus diesem Anlaß eine Pensionsleistung nach dem ASVG gebührt, gleichzuhalten ist.
+**Sachleistungen**
+§ 23. Auf die Vertragsbediensteten sind die §§ 60 und 80 BDG 1979 und die §§ 24 bis 24c des Gehaltsgesetzes 1956 samt den dazu ergangenen Übergangsbestimmungen mit der Maßgabe anzuwenden, daß dem Ausscheiden des Beamten aus dem Dienststand ohne gleichzeitige Auflösung des Dienstverhältnisses (§ 80 Abs. 5 Z 1 BDG 1979) das Enden des Dienstverhältnisses des Vertragsbediensteten gleichzuhalten ist, wenn aus diesem Anlaß eine Pensionsleistung nach dem ASVG gebührt.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12110779","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
@@ -2239,15 +2239,6 @@ erfüllt.
 - 2. gemäß Anlage 1 Z 24.8 Abs. 2 (allenfalls in Verbindung mit Z 24.8 Abs. 3) BDG 1979 in der Fassung des Art. III
 erfüllt.
 (3) Für die in der Anlage Artikel II Abschnitt 2 Z 3 Abs. 2 lit. b und Z 4 Abs. 2 lit. b des Landeslehrer-Dienstrechtsgesetzes 1984 und in der Anlage 1 Z 24.7 Abs. 2 lit. b und Z 24.8 Abs. 2 lit. b BDG 1979 vorgesehenen Ergänzungsstudien an einem Pädagogischen Institut, Religionspädagogischen Institut, an einer Pädagogischen Akademie oder Religionspädagogischen Akademie (einschließlich der Ablegung der Zusatzprüfungen aus diesen Ergänzungsstudien) hat der Lehrer bei der Anmeldung einen Beitrag von 400 S zu leisten. Für die Teilnahme an den genannten Studienveranstaltungen stehen dem Lehrer keine Reisegebühren zu.
-
-## Art. 13
-<!-- {"label":"Art. 13","id":"NOR12161369","since":"1983-01-01"} -->
-
-Artikel XIII
-(1) (Anm.: Inkrafttreten)
-(2) (Anm.: Außerkrafttreten)
-(3) (Anm.: Zu § 38 Abs. 1 und § 41 Abs. 2 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86) Für eine gemeinsame Unterrichtserteilung in der (un)verbindlichen Übung "Lebende Fremdsprache" für die 3. und 4. Schulstufe innerhalb derselben Volksschulklasse ist Art. VII ab 1. September 1984 anzuwenden. Diese gemeinsame Unterrichtserteilung ist im Schuljahr 1983/84 letztmalig nach den für den Schulversuch "Lebende Fremdsprache" an Volksschulen maßgebenden Bestimmungen abzugelten.
-(4) (Anm.: Vollziehungsklausel)
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR12161526","since":"1990-07-14"} -->
