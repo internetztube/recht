@@ -53,12 +53,6 @@ language_status: "official"
 (2) Für Salz, welches nach dem Inkrafttreten dieses Bundesgesetzes in das Zollgebiet eingeführt wird, ist keine Monopolabgabe zu erheben.
 (3) § 36 des Behörden-Überleitungsgesetzes, StGBl. Nr. 94/1945, wird mit Ablauf des 31. Dezember 1978 aufgehoben.
 
-## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12046797","since":"1978-05-01"} -->
-
-Artikel II
-(Anm.: Änderung des Berggesetzes, BGBl. Nr. 259/1975)
-
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12046799","since":"1978-05-01"} -->
 
