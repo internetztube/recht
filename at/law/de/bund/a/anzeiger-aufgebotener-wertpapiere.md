@@ -32,6 +32,12 @@ language_status: "official"
 der Inhalt dieses Verzeichnisses ist nach dem Grund des Entfalles der Einschaltung in Gruppen zu ordnen; in diesen Gruppen sind auch diejenigen Wertpapiere und ähnlichen Urkunden anzuführen, bei denen der Entfall der weiteren Einschaltung im selben Jahr bereits verlautbart worden ist, außer es wird an geeigneter Stelle auf die frühere Verlautbarung des Entfalles hingewiesen.
 (2) Außerdem hat der Anzeiger im Jänner eines jeden Jahres ein vollständiges Verzeichnis aller Wertpapiere und ähnlichen Urkunden zu enthalten, von deren Aufgebot oder Verlust der Herausgeber Kenntnis erlangt hat, außer sie sind für kraftlos erklärt worden, das Kraftloserklärungsverfahren ist eingestellt worden oder die Verlustanzeige ist unwirksam geworden.
 
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR12038025","since":"1995-07-01","amended_by":"BGBl. Nr. 424/1995"} -->
+
+§ 3a. (1) Statt in der Form eines Heftes kann der Anzeiger auch als Lose-Blatt-Sammlung so eingerichtet werden, daß er die nach § 3 Abs. 2 anzuführenden Wertpapiere und ähnlichen Urkunden jeweils auf Grund monatlicher Ergänzungs- oder Austauschblätter enthält. In diesem Fall entfällt die Verpflichtung zur Herausgabe des jährlichen Verzeichnisses (§ 3 Abs. 2).
+(2) Im Einvernehmen mit dem einzelnen Bezieher können diesem die im Anzeiger enthaltenen Daten auch in maschinell lesbarer Form (Diskette) oder elektronisch übermittelt werden. Abs. 1 ist entsprechend anzuwenden.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12029042","since":"1972-06-01"} -->
 
@@ -44,9 +50,9 @@ der Inhalt dieses Verzeichnisses ist nach dem Grund des Entfalles der Einschaltu
 (2) Der Herausgeber hat allen mit der Zivilgerichtsbarkeit befaßten Gerichtshöfen erster Instanz und den Sicherheitsbehörden in den Landeshauptstädten den Anzeiger regelmäßig und unentgeltlich zu übersenden. Anderen Gerichten und Sicherheitsbehörden ist dasjenige Stück unentgeltlich zu übersenden, in dem das von ihnen erlassene Aufgebot beziehungsweise die mitgeteilte Verlustanzeige zum erstenmal eingeschaltet worden ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12029044","since":"1986-10-01","amended_by":"BGBl. Nr. 463/1986"} -->
+<!-- {"label":"§ 6","id":"NOR12038026","since":"1995-07-01","amended_by":"BGBl. Nr. 424/1995"} -->
 
-§ 6. (1) Das Entgelt, das dem Herausgeber für die Einschaltung in den Anzeiger zusteht, beträgt 3 vom Hundert des Wertes der Urkunde, mindestens aber 110 S, wenn sich die Einschaltung auf eine einzige Urkunde bezieht. Bezieht sich die Einschaltung auf Grund desselben Verfahrens auf mehrere Urkunden und würde das gesamte Entgelt den Betrag von 110 S nicht erreichen, so erhöht es sich auf diesen Betrag.
+§ 6. (1) Das Entgelt, das dem Herausgeber für die Einschaltung in den Anzeiger zusteht, beträgt bis zu einem Wert der einzelnen Urkunde von 200 000 S 3 vH, von einem darüber hinausgehenden Wert 1 vH. Es beträgt jedoch zumindest 140 S; bezieht sich die Einschaltung auf Grund desselben Verfahrens auf mehrere Urkunden, so ist hiebei vom Gesamtwert der Urkunden auszugehen.
 (2) Ist für den Wert der letzte Börsekurswert der Urkunde maßgebend, so bestimmt er sich nach dem amtlichen Kurs am Tag vor der Antragstellung; diesen Kurs hat der Antragsteller nachzuweisen.
 
 ## § 7
@@ -66,3 +72,8 @@ der Inhalt dieses Verzeichnisses ist nach dem Grund des Entfalles der Einschaltu
 <!-- {"label":"§ 9","id":"NOR12029047","since":"1972-06-01"} -->
 
 § 9. Das sich aus dem § 6 ergebende Entgelt ist nur für Edikte und Verlustanzeigen zu entrichten, die nach dem Inkrafttreten dieser Verordnung eingeschaltet werden. Für die bis dahin eingeschalteten Edikte und Verlustanzeigen sind die bisherigen Anordnungen anzuwenden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12038027","since":"1995-07-01","amended_by":"BGBl. Nr. 424/1995"} -->
+
+§ 10. § 3a und § 6 Abs. 1 in der Fassung der Verordnung BGBl. Nr. 424/1995 treten mit dem 1. Juli 1995 in Kraft. § 9 ist entsprechend anzuwenden.
