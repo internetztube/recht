@@ -393,33 +393,6 @@ Bei Scheidung aus anderen Gründen
 **Grundsatz**
 Die geschiedene Frau behält den Familiennamen des Mannes.
 
-## § 63
-<!-- {"label":"§ 63","id":"NOR12024803","since":"1938-08-01"} -->
-
-§ 63
-Wiederannahme eines früheren Namens
-(1) Die geschiedene Frau kann durch Erklärung gegenüber dem Standesbeamten ihren Familiennamen wieder annehmen. Die Erklärung bedarf der öffentlichen Beglaubigung.
-(2) In gleicher Weise kann die Frau einen früheren Ehenamen, den sie bei Eingehung der geschiedenen Ehe hatte, wieder annehmen, wenn aus der früheren Ehe Nachkommenschaft vorhanden ist. Die Wiederannahme ist ausgeschlossen, wenn die Frau allein oder überwiegend für schuldig erklärt ist.
-
-## § 64
-<!-- {"label":"§ 64","id":"NOR12024804","since":"1938-08-01"} -->
-
-§ 64
-Untersagung der Namensführung
-durch den Mann
-(1) Ist die Frau allein oder überwiegend schuldig, so kann ihr der Mann durch Erklärung gegenüber dem Standesbeamten die Weiterführung seines Namens untersagen. Die Erklärung bedarf der öffentlichen Beglaubigung. Der Standesbeamte soll der Frau die Erklärung mitteilen.
-(2) Mit dem Verlust des Mannesnamens erhält die Frau ihren Familiennamen wieder.
-
-## § 65
-<!-- {"label":"§ 65","id":"NOR12024805","since":"1938-08-01"} -->
-
-§ 65
-Untersagung der Namensführung
-durch das Vormundschaftsgericht
-(1) Macht die Frau sich nach der Scheidung einer schweren Verfehlung gegen den Mann schuldig oder führt sie gegen seinen Willen einen ehrlosen oder unsittlichen Lebenswandel, so kann ihr das Vormundschaftsgericht auf Antrag des Mannes die Weiterführung seines Namens untersagen. Ist der Mann gestorben, so kann ein naher Angehöriger den Antrag stellen, wenn die Frau gegen seinen Willen einen ehrlosen oder unsittlichen Lebenswandel führt oder wenn sie sich einer schweren Verfehlung gegen den Verstorbenen schuldig macht; nahe Angehörige in diesem Sinne sind Verwandte des Mannes bis zum zweiten Grade und, wenn er sich wieder verheiratet hatte, die Witwe.
-(2) Abs. 1 gilt entsprechend, wenn die Frau nach § 63 Abs. 2 einen früheren Ehenamen wieder angenommen hat.
-(3) Der Beschluß, der die Weiterführung des Namens untersagt, wird erst mit der Rechtskraft wirksam. Die Frau erhält damit ihren Familiennamen wieder.
-
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12024806","since":"1978-07-01","amended_by":"BGBl. Nr. 280/1978"} -->
 
@@ -879,6 +852,16 @@ Die folgenden Bestimmungen gelten sinngemäß auch für den geschiedenen Ehemann
 § 1. (1) Dieses Bundesgesetz tritt, soweit nicht der Abs. 2 etwas anderes bestimmt, mit dem 1. Jänner 1976 in Kraft.
 (2) Der Abs. 1 des § 93 des allgemeinen bürgerlichen Gesetzbuchs in der Fassung des Art. I und der Abs. 3 des § 93, soweit er sich auf den Abs. 1 bezieht, sowie der Art. II treten mit dem 1. Jänner 1977 in Kraft.
 (3) Bei den Ehen, die zwischen dem 1. Jänner und dem 31. Dezember 1976 geschlossen werden, erwirbt die Frau wie bisher den Familiennamen des Mannes.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR12160312","since":"1995-05-01"} -->
+
+**Artikel VII**
+**Übergangs- und Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 25/1995, zu § 65, BGBl. Nr. 807/1938)**
+- 1. Dieses Bundesgesetz tritt, sofern nichts anderes angeordnet ist, mit 1. Mai 1995 in Kraft.
+- 2. Verordnungen zur Durchführung dieses Bundesgesetzes können vom Tag seiner Kundmachung an erlassen werden. Sie dürfen frühestens mit Inkrafttreten dieses Bundesgesetzes wirksam werden.
+- 3. Der § 65 Ehegesetz und Tarifpost 12 lit. c Z 3 Gerichtsgebührengesetz sind in Verfahren weiter anzuwenden, die vor dem 7. November 1994 anhängig gemacht worden sind.
 
 ## Art. 18 § 2
 <!-- {"label":"Art. 18 § 2","id":"NOR12160195","since":"1978-01-01"} -->
