@@ -637,7 +637,7 @@ Schlußbestimmungen
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, das Bundesministerium für Unterricht, sofern aber Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, das Bundesministerium für Land- und Forstwirtschaft betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12116650","since":"1999-01-09","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 45","id":"NOR12117152","since":"1999-05-01","amended_by":"BGBl. I Nr. 70/1999"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -659,6 +659,7 @@ Schlußbestimmungen
 - 1. § 37a Abs. 1 Z 2 mit 1. Jänner 1998,
 - 2. § 13 Abs. 1 Z 3 und 5 sowie § 46 Abs. 3 mit 1. September 1998.
 (15) § 9 Abs. 1 lit. f und Abs. 3 lit. f, j, k und letzter Satz, § 15 Abs. 5a, § 27 Abs. 2 und § 37a Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 10/1999 treten mit 1. Jänner 1999 in Kraft.
+(16) § 9 Abs. 2 lit. i bis m, Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/1999 tritt mit 1. Juni 1999 in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12114683","since":"1998-09-01"} -->
