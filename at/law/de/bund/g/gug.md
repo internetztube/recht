@@ -220,12 +220,11 @@ language_status: "official"
 (2) Hinsichtlich der Grundstücksdatenbank ist die Betriebsordnung gemäß § 10 Datenschutzgesetz vom Bundesminister für Justiz im Rahmen seines Wirkungsbereiches im Einvernehmen mit dem Bundesminister für Bauten und Technik zu erlassen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40256386","since":"1981-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR12032154","since":"1988-01-01","amended_by":"BGBl. Nr. 646/1987"} -->
 
 **Gebühren**
-§ 29. (1) Für Grundbuchsabschriften über eine Einlage und für Abschriften aus den Hilfsverzeichnissen sind, soweit diese Abschriften im Weg der automationsunterstützten Datenverarbeitung hergestellt werden, für je zwölf angefangene Seiten im Format A 4 40 S an Gerichtsgebühren zu entrichten. Hierbei ist für die Gebührenbemessung nicht das Format des verwendeten Papiers maßgeblich, sondern der diesem Format entsprechende Umfang des Ausdrucks.
-(2) Innerhalb von sechs Monaten nach der Eröffnung des umgestellten Grundbuchs sind unbeglaubigte Grundbuchsabschriften von den Gerichtsgebühren befreit.
-(3) Für die Grundbuchsabfrage nach den §§ 6 bis 8 sind Verwaltungsabgaben zu entrichten, die vom Bundesminister für Bauten und Technik im Einvernehmen mit dem Bundesminister für Justiz in sinngemäßer Anwendung des § 47 Abs. 1 Vermessungsgesetz, festzusetzen sind.
+§ 29. (1) Innerhalb von sechs Monaten nach der Eröffnung des umgestellten Grundbuchs sind unbeglaubigte Grundbuchsabschriften von den Gerichtsgebühren befreit.
+(2) Für die Grundbuchsabfrage nach den §§ 6 bis 8 sind Verwaltungsabgaben zu entrichten, die vom Bundesminister für Bauten und Technik im Einvernehmen mit dem Bundesminister für Justiz in sinngemäßer Anwendung des § 47 Abs. 1 Vermessungsgesetz, festzusetzen sind.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12032155","since":"1981-01-01"} -->
