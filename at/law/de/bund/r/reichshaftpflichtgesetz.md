@@ -56,6 +56,20 @@ War der Getödtete oder Verletzte unter Mitleistung von Prämien oder anderen Be
 Die in den §§. 1. und 2. bezeichneten Unternehmer und der im § 1a bezeichnete Inhaber der Anlage sind nicht befugt, die Anwendung der in den §§. 1. bis 3a. enthaltenen Bestimmungen zu ihrem Vortheil durch Verträge (mittelst Reglements oder durch besondere Uebereinkunft) im Voraus auszuschließen oder zu beschränken.
 Vertragsbestimmungen, welche dieser Vorschrift entgegenstehen, haben keine rechtliche Wirkung.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR12019852","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 7a.
+Der im §. 1a bezeichnete Inhaber der Anlage und der im § 2 bezeichnete Unternehmer haften im Falle des § 7 Abs. 1 nur bis zu einer Jahresrente von 150 000 S.
+
+## § 7b
+<!-- {"label":"§ 7b","id":"NOR12019853","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+
+§. 7b.
+(1) Im Falle des § 1a haftet der Inhaber der Anlage für Sachschaden nur bis zum Betrag von 750 000 S, auch wenn durch dasselbe Ereignis mehrere Sachen beschädigt werden.
+(2) Sind auf Grund desselben Ereignisses an mehrere Personen Entschädigungen zu leisten, die insgesamt den Höchstbetrag von 750 000 S übersteigen, so verringern sich die einzelnen Entschädigungen in dem Verhältnis, in dem ihr Gesamtbetrag zu dem Höchstbetrag steht.
+(3) Abs. 1 und 2 gelten nicht für die Beschädigung von Grundstücken.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12019854","since":"1940-06-01","amended_by":"dRGBl. I S 713/1940"} -->
 
@@ -90,3 +104,14 @@ Für die Alpen- und Donau-Reichsgaue und für den Reichsgau Sudetenland gilt fol
 - 1. im Artikel 1 Nr. 1 dieses Gesetzes (§ 1a Abs. 4 des Reichshaftpflichtgesetzes) tritt an Stelle des § 254 des Bürgerlichen Gesetzbuchs der § 1304 des Allgemeinen Bürgerlichen Gesetzbuchs;
 - 2. im Artikel 1 Nr. 7 dieses Gesetzes (§ 9a des Reichshaftpflichtgesetzes) treten an Stelle der Worte „Unberührt bleiben die reichsgesetzlichen Vorschriften“ die Worte „Unberührt bleiben die Vorschriften des Allgemeinen Bürgerlichen Gesetzbuchs“;
 - 3. sind bei einem durch eine Anlage im Sinne des § 1a verursachten Schaden mehrere Haftpflichtige vorhanden, so haften sie zur ungeteilten Hand, auch soweit sie nicht Inhaber einer schädigenden Anlage sind.
+
+## Art. 41
+<!-- {"label":"Art. 41","id":"NOR12160135","since":"1989-08-01"} -->
+
+**Artikel XLI**
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 343/1989, zu den §§ 7a und 7b, dRGBl. S. 207/1871)**
+- 1. Dieses Bundesgesetz tritt mit dem 1. August 1989 in Kraft; dies soweit im folgenden nichts anderes bestimmt wird.
+(Anm.: Z 2 Übergangsrecht zu den sonstigen Artikeln der Sammelnovelle, BGBl. Nr. 343/1989.)
+- 3. Die Art. I Z 4 (§ 970a ABGB), IV (ReichshaftpflichtG), XVII (Gastwirtehaftung), XIX (LuftverkehrsG), XXVI (EKHG) und XXXIII (RohrleitungsG) sind auf Schadensereignisse anzuwenden, die sich nach dem 31. Juli 1989 ereignet haben.
+(Anm.: Z 4 bis 19 Übergangsrecht zu den sonstigen Artikeln der Sammelnovelle, BGBl. Nr. 343/1989.)
