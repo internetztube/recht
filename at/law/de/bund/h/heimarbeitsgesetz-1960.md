@@ -153,38 +153,6 @@ dem Österreichischen Statistischen Zentralamt in Wien, den nach dem örtlichen 
 **Verbot der Ausgabe von Heimarbeit**
 § 65. Auf Antrag des Arbeitsinspektorates kann die zuständige Verwaltungsbehörde Personen, die mehr als einmal wegen Zuwiderhandlungen nach § 64 bestraft oder nur deshalb nicht nach dieser Bestimmung bestraft wurde, weil die Tat nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, die Ausgabe oder Weitergabe von Heimarbeit dauernd oder für bestimmte Zeit verbieten.
 
-## § 66
-<!-- {"label":"§ 66","id":"NOR12094808","since":"1961-04-27"} -->
-
-VIII. Hauptstück
-Übergangsbestimmungen
-§ 66 (Anm.: gegenstandslos)
-
-## § 67
-<!-- {"label":"§ 67","id":"NOR12094809","since":"1961-04-27"} -->
-
-§ 67 (Anm.: gegenstandslos)
-
-## § 68
-<!-- {"label":"§ 68","id":"NOR12094810","since":"1961-04-27"} -->
-
-§ 68 (Anm.: gegenstandslos)
-
-## § 69
-<!-- {"label":"§ 69","id":"NOR12094811","since":"1961-04-27"} -->
-
-§ 69 (Anm.: gegenstandslos)
-
-## § 70
-<!-- {"label":"§ 70","id":"NOR12094812","since":"1961-04-27"} -->
-
-§ 70 (Anm.: gegenstandslos)
-
-## § 71
-<!-- {"label":"§ 71","id":"NOR12094813","since":"1961-04-27"} -->
-
-§ 71 (Anm.: gegenstandslos)
-
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12094814","since":"1961-04-27"} -->
 
