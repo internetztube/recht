@@ -29,30 +29,38 @@ Für die Bildungsanstalt für Sozialpädagogik und ihre Sonderformen werden die 
 Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr. 244/1965, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 518/1993, werden die Unterrichtsgegenstände der in den Anlagen enthaltenen Lehrpläne, soweit sie nicht schon in den Anlagen 1 bis 6 leg. cit. erfaßt sind, im Einvernehmen mit dem Bundeskanzler in die in der Rubrik „Lehrverpflichtungsgruppe“ der Stundentafel der Lehrpläne angeführten Lehrverpflichtungsgruppen eingereiht. Hinsichtlich jener Unterrichtsgegenstände, die bereits in den Anlagen 1 bis 6 leg. cit. erfaßt sind, wird in der Stundentafel die Lehrverpflichtungsgruppe in Klammern gesetzt.
 
 ## Art. 3 § 1
-<!-- {"label":"Art. 3 § 1","id":"NOR12108839","since":"1994-05-11","amended_by":"BGBl. Nr. 352/1994"} -->
+<!-- {"label":"Art. 3 § 1","id":"NOR12112038","since":"1996-07-12","amended_by":"BGBl. Nr. 328/1996"} -->
 
 **ARTIKEL III**
 § 1. (1) Art. I, Art. II sowie die Anlagen I, II und III dieser Verordnung jeweils in der Fassung der Verordnung BGBl. Nr. 701/1993 treten (mit Ausnahme der Lehrpläne für den Religionsunterricht) wie folgt in Kraft:
 - 1. Art. I, Art. II, die Abschnitte I bis IV der Anlage I sowie die Anlagen II und III mit 1. September 1993 und
 - 2. Abschnitt VI der Anlage I hinsichtlich der 1. und 2. Klasse mit 1. September 1993, hinsichtlich der 3. Klasse mit 1. September 1994, hinsichtlich der 4. Klasse mit 1. September 1995 und hinsichtlich der 5. Klasse mit 1. September 1996.
 (2) Die Abschnitte I, IIa und IV der Anlage I dieser Verordnung in der Fassung der Verordnungen BGBl. Nr. 481/1986 und BGBl. Nr. 352/1994 treten hinsichtlich der 3., 4. und 5. Klasse mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft. Die Anlagen II und III dieser Verordnung jeweils in der Fassung der Verordnung BGBl. Nr. 352/1994 treten mit 1. September 1994 in Kraft.
+(3) Artikel I und die Abschnitte I, IV und VI der Anlage I dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 328/1996 treten mit 1. September 1996 in Kraft.
 
 ## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR12101611","since":"1985-08-31"} -->
+<!-- {"label":"Art. 3 § 2","id":"NOR12112039","since":"1996-07-12","amended_by":"BGBl. Nr. 328/1996"} -->
 
 § 2. Die Anlagen II und III dieser Verordnung treten (mit Ausnahme der Lehrpläne für Religion) hinsichtlich des 1. Semesters mit 1. September 1985, des 2. Semesters mit 1. Feber 1986, des 3. Semesters mit 1. September 1986 und des 4. Semesters mit 1. Feber 1987 in Kraft.
+(2) Die Anlagen II und III dieser Verordnung (mit Ausnahme der Lehrpläne für den Religionsunterricht) jeweils in der Fassung der Verordnung BGBl. Nr. 328/1996 treten mit 1. September 1996 semesterweise aufsteigend in Kraft.
 
 ## Art. 3 § 3
-<!-- {"label":"Art. 3 § 3","id":"NOR12108840","since":"1994-05-11","amended_by":"BGBl. Nr. 352/1994"} -->
+<!-- {"label":"Art. 3 § 3","id":"NOR12112040","since":"1996-07-12","amended_by":"BGBl. Nr. 328/1996"} -->
 
-§ 3. Anlage I dieser Verordnung in der Fassung der Verordnungen BGBl. Nr. 481/1986 und BGBl. Nr. 352/1994 tritt hinsichtlich der 1. und 2. Klasse mit 31. August 1993, hinsichtlich der 3. Klasse mit 31. August 1994, hinsichtlich der 4. Klasse mit 31. August 1995 und hinsichtlich der 5. Klasse mit 31. August 1996 außer Kraft.
+§ 3. (1) Anlage I dieser Verordnung in der Fassung der Verordnungen BGBl. Nr. 481/1986 und BGBl. Nr. 352/1994 tritt hinsichtlich der 1. und 2. Klasse mit 31. August 1993, hinsichtlich der 3. Klasse mit 31. August 1994, hinsichtlich der 4. Klasse mit 31. August 1995 und hinsichtlich der 5. Klasse mit 31. August 1996 außer Kraft.
+(2) Die Anlagen II und III dieser Verordnung jeweils in der Fassung der Verordnung BGBl. Nr. 701/1993 treten (mit Ausnahme der Lehrpläne für den Religionsunterricht)
+hinsichtlich des 1. Semesters mit 1. September 1996,
+hinsichtlich des 2. Semesters mit 1. Februar 1997,
+hinsichtlich des 3. Semesters mit 1. September 1997 und
+hinsichtlich des 4. Semesters mit 1. Februar 1998
+außer Kraft.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12107633","since":"1993-10-16","amended_by":"BGBl. Nr. 701/1993"} -->
+<!-- {"label":"Art. 4","id":"NOR12112041","since":"1996-07-12","amended_by":"BGBl. Nr. 328/1996"} -->
 
 **ARTIKEL IV**
-Bekanntmachung
-Die in Anlage I unter Abschnitt V und in den Anlagen II und III jeweils unter Abschnitt III wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekanntgemacht.
+**Bekanntmachung**
+Die in den Anlagen I bis III jeweils unter Abschnitt V wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiemit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekanntgemacht.
 
 ## Anl. 1/01
 <!-- {"label":"Anl. 1/01","id":"NOR12108841","since":"1994-05-11","amended_by":"BGBl. Nr. 352/1994"} -->
