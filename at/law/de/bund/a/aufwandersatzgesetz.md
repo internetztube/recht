@@ -22,10 +22,10 @@ language_status: "official"
 (4) Der Anspruch auf Aufwandersatz ist im Verfahren nach § 58a ASGG geltend zu machen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12014252","since":"1993-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40022239","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Jährliche Anpassung**
-§ 2. Die Pauschalbeträge gemäß § 1 sind jährlich mit 1. Jänner unter Berücksichtigung der Entwicklung des vom Österreichischen Statistischen Zentralamt herausgegebenen Tariflohnindexes festzusetzen. Maßgebend ist dabei die Indexentwicklung im Zeitraum von einem Jahr bis zu dem 1. November, der dem 1. Jänner, an dem die Neufestsetzung wirksam werden soll, vorangeht. Dabei ist eine Aufrundung auf den nächsten vollen 100-Schilling-Betrag vorzunehmen.
+§ 2. Die Pauschalbeträge gemäß § 1 sind jährlich mit 1. Jänner unter Berücksichtigung der Entwicklung des vom Österreichischen Statistischen Zentralamt herausgegebenen Tariflohnindexes festzusetzen. Maßgebend ist dabei die Indexentwicklung im Zeitraum von einem Jahr bis zu dem 1. November, der dem 1. Jänner, an dem die Neufestsetzung wirksam werden soll, vorangeht. Dabei ist eine Aufrundung auf den nächsten vollen 5-Eurobetrag vorzunehmen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40022240","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
