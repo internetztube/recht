@@ -21,12 +21,11 @@ language_status: "official"
 (2) Die Bestimmungen dieses Artikels treten am 31. Mai 1970 in Kraft; sie treten mit Ablauf des 31. Dezember 1989 außer Kraft.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161210","since":"1976-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161211","since":"1979-01-01"} -->
 
 **Artikel II**
-**(Anm.: aus BGBl. Nr. 96/1975, zu § 16, BGBl. Nr. 22/1970)**
-(1) Dieses Bundesgesetz tritt mit 1. Jänner 1976 mit der Maßgabe in Kraft, daß die Bestimmungen des § 1 Abs. 1 (Art. I Z. 1), des § 4 (Art. I Z. 2), des § 5 (Art. I Z. 3), des § 9 Abs. 1 und 2 (Art. I Z. 6) und des § 16 Abs. 4, 5 und 6 (Art. I Z. 9) erstmals für die Berechnung der Ausgleichstaxe für das Kalenderjahr 1975 anzuwenden sind.
-(Anm.: Abs. 2 Vollziehungsklausel)
+**(Anm.: aus BGBl. Nr. 111/1979, zu § 1, BGBl. Nr. 22/1970)**
+Der Bundesminister für soziale Verwaltung ist ermächtigt, Dienstgebern, die gemäß Art. I Z. 1 (§ 1 Abs. 1 zweiter Satz) privilegiert sind, die vor Inkrafttreten dieses Bundesgesetzes rechtskräftig vorgeschriebenen und noch nicht gezahlten Ausgleichstaxen (§ 9 Abs. 2) nachzulassen.
 
 ## Art. 2 § 17
 <!-- {"label":"Art. 2 § 17","id":"NOR12096116","since":"1970-01-21"} -->
@@ -65,3 +64,12 @@ language_status: "official"
 <!-- {"label":"Art. 3 § 25","id":"NOR12096128","since":"1976-01-01","amended_by":"BGBl. Nr. 96/1975"} -->
 
 § 25. Alle bis einschließlich 31. Dezember 1974 bewilligten Abänderungen der Pflichtzahl gemäß § 1 Abs. 4 sind letztmals für die Berechnung der Ausgleichstaxe für das Kalenderjahr 1974 anzuwenden und verlieren mit dem Inkrafttreten dieses Bundesgesetzes ihre Wirksamkeit.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12161217","since":"1979-01-01"} -->
+
+**Artikel V**
+**INKRAFTTRETEN UND VOLLZIEHUNG**
+**(Anm.: aus BGBl. Nr. 111/1979, zu den §§ 1, 2, 4, 5 und 16, BGBl. Nr. 22/1970)**
+(1) Die Art. I bis III dieses Bundesgesetzes treten am 1. Jänner 1979 mit der Maßgabe in Kraft, daß Art. I Z. 1, 2, 3, 5, 6 und 19 sowie Art. III bereits für die Berechnung der Ausgleichstaxe für das Jahr 1978 anzuwenden sind. Art. IV tritt mit 1. Jänner 1980 in Kraft.
+(Anm.: Abs. 2 Vollziehungsklausel)
