@@ -12,6 +12,36 @@ language_status: "official"
 
 # Pornographiegesetz
 
+## Art. 1 § 1
+<!-- {"label":"Art. 1 § 1","id":"NOR12058546","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+**Artikel I.**
+**Gerichtliche Straf- und Verfahrensbestimmungen.**
+§ 1. (1) Eines Verbrechens macht sich schuldig, wer in gewinnsüchtiger Absicht
+- a) unzüchtige Schriften, Abbildungen, Laufbilder oder andere unzüchtige Gegenstände herstellt, verlegt oder zum Zwecke der Verbreitung vorrätig hält,
+- b) solche Gegenstände einführt, befördert oder ausführt,
+- c) solche Gegenstände anderen anbietet oder überläßt, sie öffentlich ausstellt, aushängt, anschlägt oder sonst verbreitet oder solche Laufbilder anderen vorführt,
+- d) sich öffentlich oder vor mehreren Leuten oder in Druckwerken oder verbreiteten Schriften zu einer der in den lit. a bis c bezeichneten Handlungen erbietet,
+- e) auf die in lit. d bezeichnete Weise bekanntgibt, wie von wem oder durch wen unzüchtige Gegenstände erworben oder ausgeliehen oder wo solche Gegenstände besichtigt werden können.
+(2) Die Tat wird mit Freiheitsstrafe bis zu einem Jahr bestraft. Neben der Freiheitsstrafe kann eine Geldstrafe bis zu 360 Tagessätzen verhängt werden.
+(3) Wurde die Tat mit Beziehung auf ein Druckwerk verübt, so sind die für das Vergehen nach § 516 StG. geltenden Bestimmungen des Preßgesetzes über den Verfall des Druckwerkes, die Unbrauchbarmachung der zu seiner Herstellung dienenden Platten und Formen, die vorläufige Beschlagnahme und das Strafverfahren in Preßsachen überhaupt dem Sinne nach anzuwenden.
+
+## Art. 1 § 2
+<!-- {"label":"Art. 1 § 2","id":"NOR12058547","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+§ 2. (1) Eines Vergehens macht sich schuldig, wer wissentlich
+- a) eine Schrift, Abbildung oder sonstige Darstellung, die geeignet ist, die sittliche oder gesundheitliche Entwicklung jugendlicher Personen durch Reizung der Lüsternheit oder Irreleitung des Geschlechtstriebes zu gefährden, oder einen solchen Film oder Schallträger einer Person unter 16 Jahren gegen Entgelt anbietet oder überläßt,
+- b) eine solche Schrift, Abbildung oder sonstige Darstellung auf eine Art ausstellt, aushängt, anschlägt oder sonst verbreitet, daß dadurch der anstößige Inhalt auch einem größeren Kreis von Personen unter 16 Jahren zugänglich wird,
+- c) einer Person unter 16 Jahren ein solches Laufbild oder einen solchen Schallträger vorführt oder eine Theateraufführung oder sonstige Darbietung oder Veranstaltung der bezeichneten Art zugänglich macht.
+(2) Die Tat wird, sofern sie nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen bestraft.
+
+## Art. 1 § 3
+<!-- {"label":"Art. 1 § 3","id":"NOR12058548","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+§ 3. (1) Im Strafurteil wegen eines nicht mit Beziehung auf ein Druckwerk begangenen Verbrechens nach § 1 sowie im Strafurteil wegen Vergehens nach § 2 sind die Gegenstände, auf die sich die mit Strafe bedrohte Handlung bezieht, für verfallen zu erklären, und zwar ohne Rücksicht darauf, wem sie gehören.
+(2) Im Strafurteil wegen Vergehens nach § 2 kann vom Verfall abgesehen werden, wenn er an der strafbaren Handlung Unbeteiligte unbillig hart träfe.
+(3) Personen, die ein Recht an den im Abs. 1 bezeichneten Gegenständen geltend machen, sind, wenn dies ausführbar ist, zur Hauptverhandlung zu laden. Sie haben in der Hauptverhandlung und dem nachfolgenden Verfahren, soweit es sich um den Verfall handelt, die Rechte des Angeklagten. Doch wird durch ihr Nichterscheinen das Verfahren und die Urteilsfällung nicht gehemmt. Auch können sie gegen ein in ihrer Abwesenheit gefälltes Urteil keinen Einspruch erheben. Die Frist zur Anmeldung von Rechtsmitteln beginnt für sie mit der Verkündung des Urteils, auch wenn sie dabei nicht anwesend waren.
+
 ## Art. 1 § 4
 <!-- {"label":"Art. 1 § 4","id":"NOR12058549","since":"1950-05-14"} -->
 
@@ -23,6 +53,11 @@ language_status: "official"
 <!-- {"label":"Art. 1 § 5","id":"NOR12058550","since":"1950-05-14"} -->
 
 § 5. Ist eine nach § 1 strafbare Handlung beim Betriebe eines Gewerbes oder einer anderen Unternehmung begangen worden, so kann im Strafurteil auch auf Entziehung des Gewerbes oder der Berechtigung zur Fortführung des Unternehmens auf bestimmte Zeit, und zwar höchstens auf die Dauer von fünf Jahren, erkannt werden, wenn der Unternehmer oder sein Stellvertreter von der strafbaren Handlung Kenntnis hatten oder es bei der Auswahl des Angestellten, der die Tat verübt hat, an der erforderlichen Sorgfalt fehlen ließen.
+
+## Art. 1 § 6
+<!-- {"label":"Art. 1 § 6","id":"NOR12058551","since":"1975-01-01"} -->
+
+§ 6. (Anm.: aufgehoben durch Art. IX Abs. 1 Strafrechtsanpassungsgesetz, BGBl. Nr. 422/1974).
 
 ## Art. 1 § 7
 <!-- {"label":"Art. 1 § 7","id":"NOR12058552","since":"1950-05-14"} -->
@@ -74,6 +109,17 @@ language_status: "official"
 
 § 14. (1) Wer einer auf Grund des § 10 oder des § 11 erlassenen Anordnung zuwiderhandelt, wird, sofern die Tat nicht nach anderen Bestimmungen einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, im Amtsbereich einer Bundespolizeibehörde, von dieser, mit Geldstrafe bis zu 3000 S oder mit Arrest bis zu einem Monat bestraft. Bei erschwerenden Umständen können beide Strafen nebeneinander verhängt werden.
 (2) Im Straferkenntnis können die Stücke des Druckwerkes, auf die sich die strafbare Handlung bezieht, für verfallen erklärt werden, sofern sie dem Täter oder einem Mitschuldigen gehören oder ihnen vom Verfügungsberechtigten überlassen worden sind.
+
+## Art. 3 § 15
+<!-- {"label":"Art. 3 § 15","id":"NOR12058560","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+**Artikel III.**
+**Verbotene Ankündigungen.**
+§ 15. (1) Es ist verboten, zum Zwecke der Anpreisung
+- a) in Ankündigungen von Schriften, Abbildungen oder sonstigen Darstellungen, Filmen, Schallträgern, Theateraufführungen oder sonstigen Darbietungen oder Veranstaltungen auf deren im Sinne des § 2 anstößigen Inhalt hinzuweisen;
+- b) in Ankündigungen von Druckwerken darauf hinzuweisen, daß die Verbreitung des Druckwerkes auf Grund der Bestimmungen des Artikels II Beschränkungen unterworfen war oder ist oder daß ein darauf abzielendes Verfahren anhängig ist oder anhängig gewesen ist.
+(2) Wer diesem Verbot zuwiderhandelt, wird, sofern die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, vom Gericht mit Geldstrafe bis zu 180 Tagessätzen oder mit Freiheitsstrafe bis zu drei Monaten bestraft.
+(3) Druckwerke, die in Ankündigungen einen nach Abs. 1 verbotenen Hinweis enthalten, können gemäß § 37 des Pressegesetzes vorläufig in Beschlag genommen werden.
 
 ## Art. 4 § 16
 <!-- {"label":"Art. 4 § 16","id":"NOR12058561","since":"1950-05-14"} -->
