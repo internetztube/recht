@@ -52,13 +52,13 @@ Geltungsbereich
 (2) Während der Wochenend- und Feiertagsruhe darf im Rahmen der §§10 bis 18 nur die unumgänglich notwendige Anzahl von Arbeitnehmern beschäftigt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12099990","since":"1984-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR12113676","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 Wochenendruhe
 § 3. (1) Der Arbeitnehmer hat in jeder Kalenderwoche Anspruch auf eine ununterbrochene Ruhezeit von 36 Stunden, in die der Sonntag zu fallen hat (Wochenendruhe). Während dieser Zeit darf der Arbeitnehmer nur beschäftigt werden, wenn dies auf Grund der §§ 2 Abs. 2, 10 bis 18 zulässig ist.
 (2) Die Wochenendruhe hat für alle Arbeitnehmer spätestens Samstag um 13 Uhr, für Arbeitnehmer, die mit unbedingt notwendigen Abschluß-, Reinigungs-, Instandhaltungs- oder Instandsetzungsarbeiten beschäftigt sind, spätestens Samstag um 15 Uhr zu beginnen.
 (3) In Betrieben mit einer werktags durchlaufenden mehrschichtigen Arbeitsweise hat die Wochenendruhe spätestens mit Ende der Nachtschicht zum Sonntag zu beginnen und darf frühestens mit Beginn der Nachtschicht zum Montag enden.
-(4) Wird in Verbindung mit Feiertagen eingearbeitet und die ausfallende Arbeitszeit auf die Werktage der die Ausfallstage einschließenden Wochen verteilt (§ 4 Abs. 3 des Arbeitszeitgesetzes, BGBl. Nr. 461/1969), so kann der Beginn der Wochenendruhe bis spätestens Samstag 18 Uhr aufgeschoben werden.
+(4) Wird in Verbindung mit Feiertagen eingearbeitet und die ausfallende Arbeitszeit auf die Werktage der die Ausfallstage einschließenden Wochen verteilt (§ 4 Abs. 2 und 3 des Arbeitszeitgesetzes, BGBl. Nr. 461/1969), so kann der Beginn der Wochenendruhe im Einarbeitungszeitraum bis spätestens Samstag 18 Uhr aufgeschoben werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12099991","since":"1984-07-01"} -->
@@ -86,6 +86,12 @@ Abweichende Regelung der wöchentlichen Ruhezeit
 (3) Wird ein Arbeitnehmer während der Ersatzruhe gemäß Abs. 1 beschäftigt, so ist diese Ersatzruhe im entsprechenden Ausmaß zu einer anderen, einvernehmlich festgesetzten Zeit nachzuholen.
 (4) Während der Ersatzruhe nach Abs. 3 dürfen Arbeitnehmer nur zur Abwendung einer unmittelbaren Gefahr für die Sicherheit des Lebens oder für die Gesundheit von Menschen oder bei Notstand beschäftigt werden. Hiefür gebührt keine weitere Ersatzruhe.
 (5) Die Ersatzruhe hat unmittelbar vor dem Beginn der folgenden wöchentlichen Ruhezeit zu liegen, soweit vor Antritt der Arbeit, für die Ersatzruhe gebührt, nicht anderes vereinbart wurde.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR12113677","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+
+**Rufbereitschaft**
+§ 6a. Rufbereitschaft außerhalb der Arbeitszeit darf nur während zwei wöchentlicher Ruhezeiten pro Monat vereinbart werden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12099994","since":"1990-07-01","amended_by":"BGBl. Nr. 413/1990"} -->
@@ -134,6 +140,12 @@ Feiertagsruhe
 - 8. der Betreuung, Beaufsichtigung und Versorgung mit Speisen und Getränken in Internaten und Heimen, wenn diese Internate und Heime auch während der Wochenend- oder Feiertagsruhe betrieben werden.
 (2) Der Arbeitgeber hat die nach Abs. 1 zulässigen Arbeiten dem Arbeitsinspektorat binnen vier Tagen nach ihrem erstmaligen Beginn schriftlich anzuzeigen. Die Anzeige hat die Gründe für die Arbeiten, die Anzahl der zur Arbeitsleistung benötigten Arbeitnehmer und den Zeitraum ihrer Durchführung zu enthalten. Entfallen die Gründe für diese Arbeiten, so hat dies der Arbeitgeber binnen vier Tagen schriftlich dem Arbeitsinspektorat anzuzeigen.
 
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR12113678","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+
+**Reisezeit**
+§ 10a. Verläßt der Arbeitnehmer über Auftrag des Arbeitgebers vorübergehend seinen Dienstort (Arbeitsstätte), um an anderen Orten seine Arbeitsleistung zu erbringen, ist eine Reisebewegung während der Wochenend- und Feiertagsruhe zulässig, wenn diese zur Erreichung des Reiseziels notwendig oder im Interesse des Arbeitnehmers gelegen ist.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12099999","since":"1984-07-01"} -->
 
@@ -159,6 +171,13 @@ Feiertagsruhe
 - 7. wegen der Gefahr des raschen Verderbens von Rohstoffen nicht aufgeschoben werden können und nach der Art des Betriebes auf einen bestimmten Zeitraum beschränkt sind.
 (2) Soweit dies nach der Art der Tätigkeit zweckmäßig ist, hat die Verordnung die nach Abs. 1 zulässigen Arbeiten einzeln anzuführen und das für die Durchführung notwendige Zeitausmaß festzulegen. Arbeiten, die im unmittelbaren Zusammenhang mit den nach Abs. 1 zulässigen Arbeiten stehen oder ohne die diese nicht durchführbar wären, sind zuzulassen, soweit sie nicht vor oder nach der Wochenend- oder Feiertagsruhe vorgenommen werden können.
 (3) Werden auf Grund einer Verordnung im Sinne der Abs. 1 und 2 Bauarbeiten im öffentlichen Interesse während der Wochenend- und Feiertagsruhe durchgeführt, so hat das bauausführende Unternehmen diese dem Arbeitsinspektorat unter Bekanntgabe der sachlichen Gründe und der erforderlichen Anzahl der Arbeitnehmer anzuzeigen. Eine Abschrift der Anzeige ist den zuständigen kollektivvertragsfähigen Interessenvertretungen der Arbeitgeber und Arbeitnehmer zu übermitteln. Die Anzeige hat innerhalb von 21 Tagen nach Bekanntwerden der Umstände zu erfolgen, welche die Arbeiten während der Wochenend- oder Feiertagsruhe erfordern.
+
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR12113679","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+
+**Ausnahmen durch Kollektivvertrag**
+§ 12a. (1) Der Kollektivvertrag kann weitere Ausnahmen von der Wochenend- und Feiertagsruhe zulassen, wenn dies zur Verhinderung eines wirtschaftlichen Nachteils sowie zur Sicherung der Beschäftigung erforderlich ist.
+(2) Soweit dies nach der Art der Tätigkeit zweckmäßig ist, hat der Kollektivvertrag die nach Abs. 1 zulässigen Arbeiten einzeln anzuführen und das für die Durchführung notwendige Zeitausmaß festzulegen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12113685","since":"1997-04-25","amended_by":"BGBl. I Nr. 46/1997"} -->
@@ -291,7 +310,7 @@ Bewachungsgewerbes
 - 3. Zur Aufrechterhaltung der ordnungsgemäßen Bewachung kann eine finanzielle Abgeltung der Ersatzruhe vorgesehen werden.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR12108824","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 22a","id":"NOR12113680","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 Abschnitt 5a
 Sonderbestimmungen für Lenker bestimmter Kraftfahrzeuge
@@ -299,6 +318,9 @@ Sonderbestimmungen für Lenker bestimmter Kraftfahrzeuge
 - 1. zur Güterbeförderung dienen und deren zulässiges Gesamtgewicht, einschließlich Anhänger oder Sattelanhänger, 3,5 Tonnen übersteigt, oder
 - 2. zur Personenbeförderung dienen und die nach ihrer Bauart und Ausstattung geeignet und dazu bestimmt sind, mehr als neun Personen einschließlich des Fahrers zu befördern,
 sind die §§ 2 bis 5 und 19 nicht anzuwenden, soweit diese auf die Dauer der wöchentlichen Ruhezeit Bezug nehmen. Auf diese Lenker sind die §§ 22b und 22c anzuwenden.
+(1a) Für den Kraftfahrlinienverkehr mit einer Linienstrecke von nicht mehr als 50 km sind die Abweichungen gemäß Abs. 1 nur anzuwenden, wenn durch Kollektivvertrag oder Betriebsvereinbarung
+- 1. eine Verlängerung der täglichen Lenkzeit auf mehr als zweimal wöchentlich neun Stunden zugelassen wurde (§ 14a Abs. 1 AZG) oder
+- 2. eine Verlängerung der wöchentlichen Lenkzeit zugelassen wurde (§ 14a Abs. 2 AZG).
 (2) Wiederholt eine Bestimmung dieses Abschnittes Bestimmungen der Verordnung (EWG) Nr. 3820/85 des Rates über die Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr, ABl. EG Nr. L 370 vom 31. Dezember 1985, S. 1, oder ist eine Angleichung durch Kollektivvertrag erfolgt, ist die jeweilige Bestimmung dieses Abschnittes im Geltungsbereich der Verordnung (EWG) Nr. 3820/85 nicht anzuwenden.
 
 ## § 22b
@@ -365,10 +387,10 @@ Behördenzuständigkeit und Verfahrensvorschriften
 (4) Anzeigen gemäß § 10 Abs. 2, § 11 Abs. 2 und 4 und § 12 Abs. 3 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12113614","since":"1997-01-11","amended_by":"BGBl. I Nr. 5/1997"} -->
+<!-- {"label":"§ 27","id":"NOR12113681","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 Strafbestimmungen
-§ 27. (1) Arbeitgeber und deren Bevollmächtigte, die den §§ 3, 4, 5 Abs. 1 und 2, §§ 6, 7, 8 und 9 Abs. 1 bis 3 und 5 und den §§ 10 bis 18, 22b, 22c Satz 2, 22d und 23 bis 25 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, von der Berghauptmannschaft mit einer Geldstrafe von 500 S bis 30 000 S zu bestrafen.
+§ 27. (1) Arbeitgeber und deren Bevollmächtigte, die den §§ 3, 4, 5 Abs. 1 und 2, §§ 6, 6a, 7, 8 und 9 Abs. 1 bis 3 und 5 und den §§ 10 bis 18, 22b, 22c Satz 2, 22d und 23 bis 25 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, von der Berghauptmannschaft mit einer Geldstrafe von 500 S bis 30 000 S zu bestrafen.
 (1a) Ebenso sind Arbeitgeber und deren Bevollmächtigte zu bestrafen, die die wöchentliche Ruhezeit gemäß Art. 6 Abs. 1 Unterabsatz 2 bis 4, Art. 8 Abs. 3 bis 6 oder Art. 12 Satz 2 der Verordnung (EWG) Nr. 3820/85 nicht gewähren.
 (2) Besteht bei einer Bezirksverwaltungsbehörde (Berghauptmannschaft) der Verdacht einer Zuwiderhandlung durch ein Organ einer Gebietskörperschaft, so hat die Behörde, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, welchem das der Zuwiderhandlung verdächtigte Organ untersteht, in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 (3) Kommt im internationalen Straßenverkehr als verletzte Verwaltungsvorschrift je nach der Fahrtstrecke entweder eine Bestimmung dieses Bundesgesetzes oder die entsprechende Vorschrift der Verordnung (EWG) Nr. 3820/85 in Frage, genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EWG) Nr. 3820/85.
@@ -432,11 +454,10 @@ Weitergelten von Rechtsvorschriften
 § 32. Verordnungen, die der Landeshauptmann auf Grund des § 1 Artikel VII oder IX des Gesetzes vom 16. Jänner 1895, RGBl. Nr. 21, betreffend die Regelung der Sonn- und Feiertagsruhe im Gewerbebetriebe, in der Fassung der Gesetze RGBl. Nr. 125/1905, StGBl. Nr. 282/1919 und BGBl. II Nr. 421/1934, BGBl. Nr. 548/1935, 194/1947 und 156/1958 erlassen hat und welche die Beschäftigung von Arbeitnehmern während der Wochenend- und Feiertagsruhe zulassen, gelten nach Inkrafttreten dieses Bundesgesetzes als bundesgesetzliche Regelung. Sie treten mit Neuerlassung der Verordnung des Landeshauptmannes, spätestens jedoch 18 Monate nach Inkrafttreten dieses Bundesgesetzes außer Kraft.
 
 ## § 32a
-<!-- {"label":"§ 32a","id":"NOR12108828","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 32a","id":"NOR12113682","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
-Verweisungen
-§ 32a. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-(2) Soweit in diesem Bundesgesetz auf Rechtsvorschriften der EG verwiesen wird, sind diese in der gemäß Anhang XIII des Abkommens über den Europäischen Wirtschaftsraum nach Maßgabe von Protokoll 1 über horizontale Anpassungen für Österreich jeweils geltenden Fassung anzuwenden.
+**Verweisungen**
+§ 32a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12113683","since":"1997-04-25","amended_by":"BGBl. I Nr. 46/1997"} -->

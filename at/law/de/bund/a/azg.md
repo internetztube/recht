@@ -13,17 +13,17 @@ language_status: "official"
 # Arbeitszeitgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12113171","since":"1997-01-01","amended_by":"BGBl. I Nr. 8/1997"} -->
+<!-- {"label":"§ 1","id":"NOR12113689","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 Abschnitt 1
 Geltungsbereich
 § 1. (1) Die Bestimmungen dieses Bundesgesetzes gelten für die Beschäftigung von Arbeitnehmern (Lehrlingen), die das 18. Lebensjahr vollendet haben.
 (2) Ausgenommen vom Geltungsbereich dieses Bundesgesetzes sind:
 - 1. Arbeitnehmer, die in einem Arbeitsverhältnis zu einer Gebietskörperschaft, zu einer Stiftung, zu einem Fonds oder zu einer Anstalt stehen, sofern diese Einrichtungen von Organen einer Gebietskörperschaft oder von Personen verwaltet werden, die hiezu von Organen einer Gebietskörperschaft bestellt sind; die Bestimmungen dieses Bundesgesetzes gelten jedoch für Arbeitnehmer, die nicht im Bereich der Hoheitsverwaltung tätig sind, sofern für ihr Arbeitsverhältnis ein Kollektivvertrag wirksam ist;
-- 2. Arbeitnehmer, für die die Vorschriften des Landarbeitsgesetzes, BGBl. Nr. 140/1948, gelten;
-- 3. Arbeitnehmer, für die die Vorschriften des Bäckereiarbeitergesetzes, BGBl. Nr. 69/1955, gelten;
+- 2. Arbeitnehmer im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287;
+- 3. Arbeitnehmer, für die die Vorschriften des Bäckereiarbeiter/innengesetzes 1996, BGBl. Nr. 410, gelten;
 - 4. Arbeitnehmer, für die die Vorschriften des Hausgehilfen- und Hausangestelltengesetzes, BGBl. Nr. 235/1962, gelten;
-- 5. Arbeitnehmer, für die die Vorschriften der Hausbesorgerordnung 1957, BGBl. Nr. 154, gelten;
+- 5. Arbeitnehmer, für die die Vorschriften des Hausbesorgergesetzes, BGBl. Nr. 16/1970, gelten;
 - 6. Lehr- und Erziehungskräfte an Unterrichts- und Erziehungsanstalten, soweit sie nicht unter Z 1 fallen;
 - 7. Arbeitnehmer, die im Rahmen des Bordpersonals von Luftverkehrsunternehmungen tätig sind;
 - 8. leitende Angestellte, denen maßgebliche Führungsaufgaben selbstverantwortlich übertragen sind;
@@ -50,30 +50,45 @@ Geltungsbereich
 (2) Aus Anlaß der mit dem Inkrafttreten dieses Bundesgesetzes eintretenden Arbeitszeitverkürzung darf das Entgelt der betroffenen Arbeitnehmer nicht gekürzt werden (Lohnausgleich). Ein nach Stunden bemessenes Entgelt ist dabei in dem gleichen Verhältnis zu erhöhen, in dem die Arbeitszeit verkürzt wird. Akkord-, Stück- und Gedinglöhne sowie auf Grund anderer Leistungslohnarten festgelegte Löhne sind entsprechend zu berichtigen. Durch Kollektivvertrag kann eine andere Regelung des Lohnausgleiches vereinbart werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12112120","since":"1996-07-01","amended_by":"BGBl. Nr. 417/1996"} -->
+<!-- {"label":"§ 4","id":"NOR12113690","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 Andere Verteilung der Normalarbeitszeit
-§ 4. (1) Die nach § 3 zulässige wöchentliche Normalarbeitszeit kann nach Maßgabe der folgenden Absätze abweichend von der nach § 3 Abs. 1 zulässigen tägliche Normalarbeitszeit verteilt werden.
-(2) Zur Erreichung einer längeren Freizeit, die entweder mit der Wochenruhe oder mit einer Ruhezeit gemäß § 12 zusammenhängen muß, kann die Normalarbeitszeit an einzelnen Tagen regelmäßig gekürzt und die ausfallende Normalarbeitszeit auf die übrigen Tage der Woche verteilt werden.
-(3) Fällt in Verbindung mit Feiertagen die Arbeitszeit an Werktagen aus, um den Arbeitnehmern eine längere zusammenhängende Freizeit zu ermöglichen, so kann die ausfallende Normalarbeitszeit auf die Werktage von höchstens sieben zusammenhängenden, die Ausfallstage einschließenden Wochen verteilt werden.
-(3a) Der Zeitraum von sieben Wochen gemäß Abs. 3 (Einarbeitungszeitraum) kann durch Betriebsvereinbarung auf bis zu 13 Wochen verlängert werden. Der Kollektivvertrag kann die Betriebsvereinbarung zur weiteren Verlängerung des Einarbeitungszeitraumes ermächtigen oder den Einarbeitungszeitraum selbst verlängern.
-(4) Das Arbeitsinspektorat kann eine ungleichmäßige Verteilung der Normalarbeitszeit innerhalb der Woche zulassen, soweit dies die Art des Betriebes erfordert.
-(5) Die Wochenarbeitszeit des Personals von Verkaufsstellen im Sinne des Ladenschlußgesetzes, BGBl. Nr. 156/1958, und sonstiger Arbeitnehmer des Handels kann in den einzelnen Wochen eines Durchrechnungszeitraumes von vier Wochen bis zu 44 Stunden ausgedehnt werden, wenn innerhalb dieses Zeitraumes die durchschnittliche Wochenarbeitszeit die nach § 3 zulässige Dauer bzw. die durch Kollektivvertrag festgelegte Normalarbeitszeit nicht überschreitet. Eine Verlängerung des Durchrechnungszeitraumes von vier Wochen kann durch Kollektivvertrag zugelassen werden. Der Kollektivvertrag kann auch die Betriebsvereinbarung und den Einzeldienstvertrag zur Verlängerung des Durchrechnungszeitraumes ermächtigen.
-(6) Der zur Erreichung der durchschnittlichen Normalarbeitszeit nach Abs. 5 im Durchrechnungszeitraum erforderliche Zeitausgleich ist unter Berücksichtigung der jeweiligen Betriebserfordernisse zusammenhängend zu gewähren. Ein Zeitausgleich von mehr als 4 Stunden kann in zwei Teilen gewährt werden, wobei ein Teil mindestens vier Stunden zu betragen hat.
-(7) Für Lenker und Beifahrer von Kraftfahrzeugen sowie Kutscher gelten, soweit nicht durch Kollektivvertrag etwas anderes bestimmt wird, die Abs. 5 und 6 mit der Maßgabe, daß der Durchrechnungszeitraum nur zwei Wochen beträgt.
-(8) Für Arbeitnehmer, auf welche die Abs. 5 bis 7 keine Anwendung finden, kann durch Kollektivvertrag zugelassen werden, daß die Normalarbeitszeit innerhalb eines mehrwöchigen Zeitraumes so verteilt wird, daß sie im wöchentlichen Durchschnitt die nach § 3 zulässige Dauer nicht überschreitet. Für Arbeitnehmer in Betrieben gemäß § 2 Abs. 2a des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG), BGBl. Nr. 414/1972, kann der Kollektivvertrag den Durchrechnungszeitraum bis auf ein Jahr ausdehnen.
-(9) Im Falle einer anderen Verteilung der Normalarbeitszeit nach Abs. 2, 3a, 4, 5, 7 und 8 darf die tägliche Normalarbeitszeit neun Stunden, im Falle einer anderen Verteilung der Normalarbeitszeit nach Abs. 3 sowie einer anderen Verteilung der Normalarbeitszeit nach Abs. 3a zweiter Satz für Betriebe gemäß § 2 Abs. 2a BUAG zehn Stunden nicht überschreiten.
+§ 4. (1) Zur Erreichung einer längeren Freizeit, die mit der wöchentlichen Ruhezeit oder einer Ruhezeit gemäß § 12 zusammenhängen muß, kann die Normalarbeitszeit an einzelnen Tagen regelmäßig gekürzt und die ausfallende Normalarbeitszeit auf die übrigen Tage der Woche verteilt werden. Die Betriebsvereinbarung, für Arbeitnehmer in Betrieben, in denen kein Betriebsrat errichtet ist, das Arbeitsinspektorat, kann eine andere ungleichmäßige Verteilung der Normalarbeitszeit innerhalb der Woche zulassen, soweit dies die Art des Betriebes erfordert. Die tägliche Normalarbeitszeit darf neun Stunden nicht überschreiten.
+(2) Fällt in Verbindung mit Feiertagen die Arbeitszeit an Werktagen aus, um den Arbeitnehmern eine längere zusammenhängende Freizeit zu ermöglichen, so kann die ausfallende Normalarbeitszeit auf die Werktage von höchstens sieben zusammenhängenden, die Ausfallstage einschließenden Wochen verteilt werden. Die tägliche Normalarbeitszeit darf zehn Stunden nicht überschreiten.
+(3) Der Zeitraum von sieben Wochen gemäß Abs. 2 (Einarbeitungszeitraum) kann durch Betriebsvereinbarung auf bis zu 13 Wochen verlängert werden. Der Kollektivvertrag kann die Betriebsvereinbarung zur weiteren Verlängerung des Einarbeitungszeitraumes ermächtigen oder den Einarbeitungszeitraum selbst verlängern. Die tägliche Normalarbeitszeit darf neun Stunden nicht überschreiten.
+(4) Die wöchentliche Normalarbeitszeit des Personals von Verkaufsstellen im Sinne des Öffnungszeitengesetzes 1991, BGBl. Nr. 50/1992, und sonstiger Arbeitnehmer des Handels kann in den einzelnen Wochen eines Durchrechnungszeitraumes von vier Wochen bis zu 44 Stunden ausgedehnt werden, wenn innerhalb dieses Zeitraumes die durchschnittliche wöchentliche Normalarbeitszeit 40 Stunden bzw. die durch Kollektivvertrag festgelegte Normalarbeitszeit nicht überschreitet. Der Kollektivvertrag kann
+- 1. eine Verlängerung des Durchrechnungszeitraumes zulassen oder
+- 2. die Betriebsvereinbarung zur Verlängerung ermächtigen.
+Die tägliche Normalarbeitszeit darf neun Stunden nicht überschreiten.
+(5) Der zur Erreichung der durchschnittlichen Normalarbeitszeit nach Abs. 4 im Durchrechnungszeitraum erforderliche Zeitausgleich ist unter Berücksichtigung der jeweiligen Betriebserfordernisse zusammenhängend zu gewähren. Ein Zeitausgleich von mehr als vier Stunden kann in zwei Teilen gewährt werden, wobei ein Teil mindestens vier Stunden zu betragen hat.
+(6) Für Arbeitnehmer, die nicht unter Abs. 4 fallen, kann der Kollektivvertrag zulassen, daß in einzelnen Wochen eines Durchrechnungszeitraumes von bis zu 52 Wochen die Normalarbeitszeit
+- 1. bei einem Durchrechnungszeitraum von bis zu acht Wochen auf höchstens 50 Stunden,
+- 2. bei einem längeren Durchrechnungszeitraum auf höchstens 48 Stunden
+ausgedehnt wird, wenn sie innerhalb dieses Zeitraumes im Durchschnitt 40 Stunden bzw. die durch Kollektivvertrag festgelegte Normalarbeitszeit nicht überschreitet. Der Kollektivvertrag kann einen längeren Durchrechnungszeitraum unter der Bedingung zulassen, daß der zur Erreichung der durchschnittlichen Normalarbeitszeit erforderliche Zeitausgleich jedenfalls in mehrwöchigen zusammenhängenden Zeiträumen verbraucht wird. Die tägliche Normalarbeitszeit darf neun Stunden nicht überschreiten.
+(7) Der Kollektivvertrag kann zulassen, daß die tägliche Normalarbeitszeit bei
+- 1. regelmäßiger Verteilung der gesamten Wochenarbeitszeit auf vier zusammenhängende Tage,
+- 2. Durchrechnung der Normalarbeitszeit (Abs. 6) mit einem Durchrechnungszeitraum von bis zu 52 Wochen, wenn der Zeitausgleich in mehrtägigen zusammenhängenden Zeiträumen verbraucht wird,
+- 3. Durchrechnung der Normalarbeitszeit (Abs. 6) mit einem Durchrechnungszeitraum von mehr als 52 Wochen, wenn der Zeitausgleich in mehrwöchigen zusammenhängenden Zeiträumen verbraucht wird,
+auf zehn Stunden ausgedehnt wird.
+(8) Der Kollektivvertrag kann bei einer Arbeitszeitverteilung gemäß Abs. 4 und 6 eine Übertragung von Zeitguthaben in den nächsten Durchrechnungszeitraum zulassen.
+(9) Die Betriebsvereinbarung kann Regelungen nach Abs. 6 und 7 zulassen, wenn
+- 1. der Kollektivvertrag die Betriebsvereinbarung dazu ermächtigt, oder
+- 2. für die betroffenen Arbeitnehmer mangels Bestehen einer kollektivvertragsfähigen Körperschaft auf Arbeitgeberseite kein Kollektivvertrag abgeschlossen werden kann und die Betriebsvereinbarung der zuständigen kollektivvertragsfähigen Körperschaft auf Arbeitnehmerseite (§ 6 ArbVG) übermittelt wurde.
+(10) Für Arbeitnehmer in Betrieben gemäß § 2 Abs. 2a des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes, BGBl. Nr. 414/1972, gilt Abs. 3 mit der Maßgabe, daß die tägliche Normalarbeitszeit bei Verlängerung des Einarbeitungszeitraumes durch Kollektivvertrag zehn Stunden nicht überschreiten darf. Abs. 7 Z 1 ist nicht anzuwenden.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR12095954","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 4a","id":"NOR12113691","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 Normalarbeitszeit bei Schichtarbeit
-§ 4a. (1) Bei mehrschichtiger Arbeitsweise ist ein Schichtplan zu erstellen. Innerhalb des Schichtturnusses darf die wöchentliche Normalarbeitszeit im Durchschnitt die Normalarbeitszeit gemäß § 3 nicht überschreiten. Die tägliche Normalarbeitszeit darf neun Stunden nicht überschreiten.
-(2) Der Kollektivvertrag kann eine Verlängerung der wöchentlichen Normalarbeitszeit innerhalb eines Schichtturnusses bis auf 42 Stunden zulassen, wenn die Wochenarbeitszeit innerhalb eines vom Kollektivvertrag festgelegten Zeitraumes im Durchschnitt die wöchentliche Normalarbeitszeit gemäß § 3 nicht überschreitet.
-(3) Bei Arbeiten, die werktags und sonntags einen ununterbrochenen Fortgang mit Schichtwechsel erfordern, kann die tägliche Normalarbeitszeit bis auf zwölf Stunden ausgedehnt werden,
+§ 4a. (1) Bei mehrschichtiger Arbeitsweise ist ein Schichtplan zu erstellen. Die wöchentliche Normalarbeitszeit darf
+- 1. innerhalb des Schichtturnusses oder
+- 2. bei Durchrechnung der Normalarbeitszeit gemäß § 4 Abs. 6 innerhalb des Durchrechnungszeitraumes
+im Durchschnitt 40 Stunden bzw. die durch Kollektivvertrag festgelegte Normalarbeitszeit nicht überschreiten.
+(2) Die tägliche Normalarbeitszeit darf neun Stunden nicht überschreiten. Sie kann in den Fällen des § 4 Abs. 3 und 7 bis auf zehn Stunden ausgedehnt werden.
+(3) Bei durchlaufender mehrschichtiger Arbeitsweise mit Schichtwechsel kann die tägliche Normalarbeitszeit bis auf zwölf Stunden ausgedehnt werden,
 - 1. am Wochenende (Beginn der Nachtschicht zum Samstag bis zum Ende der Nachtschicht zum Montag), wenn dies durch Betriebsvereinbarung geregelt ist, oder
 - 2. wenn dies mit einem Schichtwechsel in Verbindung steht.
-(4) Der Kollektivvertrag kann in den Fällen des Abs. 3 zulassen, daß die Normalarbeitszeit in einzelnen Wochen bis auf 56 Stunden ausgedehnt wird.
+(4) Der Kollektivvertrag kann zulassen, daß die Normalarbeitszeit in einzelnen Wochen bis auf 56 Stunden ausgedehnt wird.
 
 ## § 4b
 <!-- {"label":"§ 4b","id":"NOR12095955","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
@@ -96,87 +111,97 @@ Gleitende Arbeitszeit
 (2) Die tägliche Normalarbeitszeit darf neun Stunden nicht überschreiten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12095920","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 5","id":"NOR12113692","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
-Verlängerung der Normalarbeitszeit bei Arbeitsbereitschaft
-§ 5. (1) Die wöchentliche Normalarbeitszeit kann bis auf 60 Stunden, die tägliche Normalarbeitszeit für Arbeitnehmer bis auf zwölf Stunden und für Arbeitnehmerinnen bis auf zehn Stunden ausgedehnt werden, wenn
-- 1. der Kollektivvertrag dies zuläßt und
+**Verlängerung der Normalarbeitszeit bei Arbeitsbereitschaft**
+§ 5. (1) Die wöchentliche Normalarbeitszeit kann bis auf 60 Stunden, die tägliche Normalarbeitszeit bis auf zwölf Stunden ausgedehnt werden, wenn
+- 1. der Kollektivvertrag oder die Betriebsvereinbarung dies zuläßt und
 - 2. darüber hinaus in die Arbeitszeit des Arbeitnehmers regelmäßig und in erheblichem Umfang Arbeitsbereitschaft fällt.
-(1a) Abweichend von Abs. 1 kann durch Kollektivvertrag die tägliche Normalarbeitszeit für Arbeitnehmerinnen,
-- 1. die soziale Dienste für Personen leisten, die auf Grund besonderer persönlicher, familiärer oder gesundheitlicher Verhältnisse oder infolge außergewöhnlicher Ereignisse einer sozialen oder gesundheitlichen Gefährdung ausgesetzt sind und die einer kontinuierlichen Betreuung bedürfen, oder
-- 2. die bei Krankentransporten und Blutspendediensten beschäftigt sind,
-bis auf zwölf Stunden ausgedehnt werden.
-(2) Das Arbeitsinspektorat kann für Betriebe, Betriebsabteilungen oder für bestimmte Arbeiten, für die kein Kollektivvertrag wirksam ist, bei Vorliegen der in Abs. 1 oder 1a genannten Voraussetzungen eine Verlängerung der Normalarbeitszeit nach Maßgabe der Abs. 1 und 1a zulassen.
+(2) Eine Betriebsvereinbarung gemäß Abs. 1 ist nur zulässig, wenn
+- 1. der Kollektivvertrag die Betriebsvereinbarung dazu ermächtigt, oder
+- 2. für die betroffenen Arbeitnehmer kein Kollektivvertrag wirksam ist.
+(3) Das Arbeitsinspektorat kann für Betriebe, in denen kein Betriebsrat errichtet ist, eine Verlängerung der wöchentlichen Normalarbeitszeit bis auf 60 Stunden, der täglichen Normalarbeitszeit bis auf zwölf Stunden für Arbeitnehmer zulassen, wenn
+- 1. für die betroffenen Arbeitnehmer kein Kollektivvertrag wirksam ist und
+- 2. darüber hinaus in die Arbeitszeit des Arbeitnehmers regelmäßig und in erheblichem Umfang Arbeitsbereitschaft fällt.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR12095957","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 5a","id":"NOR12113693","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 Normalarbeitszeit bei besonderen Erholungsmöglichkeiten
 § 5a. (1) Besteht die Arbeitszeit überwiegend aus Arbeitsbereitschaft (§ 5) und bestehen für den Arbeitnehmer während der Arbeitszeit besondere Erholungsmöglichkeiten, kann der Kollektivvertrag für solche Arbeiten die Betriebsvereinbarung ermächtigen, dreimal pro Woche eine Ausdehnung der täglichen Normalarbeitszeit bis auf 24 Stunden zuzulassen, wenn durch ein arbeitsmedizinisches Gutachten festgestellt wurde, daß wegen der besonderen Arbeitsbedingungen der Arbeitnehmer im Durchschnitt nicht stärker gesundheitlich belastet wird als bei Ausübung der selben Tätigkeit im Rahmen einer Verlängerung der Normalarbeitszeit gemäß § 5.
 (2) Der Kollektivvertrag und die Betriebsvereinbarung haben alle Bedingungen festzulegen, unter denen die Verlängerung der täglichen Normalarbeitszeit im Einzelfall zulässig ist.
 (3) Innerhalb eines durch Kollektivvertrag festzusetzenden Durchrechnungszeitraumes darf die wöchentliche Normalarbeitszeit im Durchschnitt 60 Stunden, in einzelnen Wochen des Durchrechnungszeitraumes 72 Stunden nicht überschreiten.
+(4) Für Arbeitnehmer, die soziale Dienste für Personen leisten, die auf Grund besonderer persönlicher, familiärer oder gesundheitlicher Verhältnisse oder infolge außergewöhnlicher Ereignisse einer sozialen oder gesundheitlichen Gefährdung ausgesetzt sind und die einer kontinuierlichen Betreuung bedürfen, kann die Betriebsvereinbarung eine Ausdehnung der Normalarbeitszeit gemäß Abs. 1 bis 3 unter den genannten Voraussetzungen zulassen, wenn
+- 1. der Kollektivvertrag die Betriebsvereinbarung dazu ermächtigt, oder
+- 2. für die betroffenen Arbeitnehmer mangels Bestehen einer kollektivvertragsfähigen Körperschaft auf Arbeitgeberseite kein Kollektivvertrag abgeschlossen werden kann und die Betriebsvereinbarung der zuständigen kollektivvertragsfähigen Körperschaft auf Arbeitnehmerseite (§ 6 ArbVG) übermittelt wurde.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12095921","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 6","id":"NOR12113694","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 Überstundenarbeit
 § 6. (1) Überstundenarbeit liegt vor, wenn entweder
-- a) die Grenzen der nach den §§ 3 oder 5 zulässigen wöchentliche Normalarbeitszeit überschritten werden oder
-- b) die täglich Normalarbeitszeit überschritten wird, die sich auf Grund der Verteilung dieser wöchentliche Normalarbeitszeit gemäß den §§ 3 bis 5 und 18 Abs. 2 ergibt.
-(1a) Am Ende einer Gleitzeitperiode bestehende Zeitguthaben, die nach der Gleitzeitvereinbarung in die nächste Gleitzeitperiode übertragen werden können, gelten nicht als Überstunden.
+- 1. die Grenzen der nach den §§ 3 bis 5, 5a oder § 14 Abs. 2 zulässigen wöchentlichen Normalarbeitszeit überschritten werden oder
+- 2. die tägliche Normalarbeitszeit überschritten wird, die sich auf Grund der Verteilung dieser wöchentlichen Normalarbeitszeit gemäß den §§ 3 bis 5a und 18 Abs. 2 ergibt.
+(1a) Am Ende einer Gleitzeitperiode bestehende Zeitguthaben, die nach der Gleitzeitvereinbarung in die nächste Gleitzeitperiode übertragen werden können, sowie am Ende eines Durchrechnungszeitraumes bestehende Zeitguthaben, die gemäß § 4 Abs. 8 in den nächsten Durchrechnungszeitraum übertragen werden können, gelten nicht als Überstunden.
 (2) Arbeitnehmer dürfen zur Überstundenarbeit nur dann herangezogen werden, wenn diese nach den Bestimmungen dieses Bundesgesetzes zugelassen ist und berücksichtigungswürdige Interessen des Arbeitnehmers der Überstundenarbeit nicht entgegenstehen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12095922","since":"1970-01-05"} -->
+<!-- {"label":"§ 7","id":"NOR12113695","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 Verlängerung der Arbeitszeit bei Vorliegen eines höheren
 Arbeitsbedarfes
 § 7. (1) Bei Vorliegen eines erhöhten Arbeitsbedarfes kann die Arbeitszeit unbeschadet der Bestimmungen des § 8 über die nach den §§ 3 bis 5 zulässige Dauer um fünf Überstunden in der einzelnen Woche und darüber hinaus um höchstens sechzig Überstunden innerhalb eines Kalenderjahres verlängert werden. Wöchentlich sind jedoch nicht mehr als zehn Überstunden zulässig. Die Tagesarbeitszeit darf zehn Stunden nicht überschreiten.
-(2) Unbeschadet der nach Abs. 1 erster Satz zulässigen Überstunden können durch Kollektivvertrag bis zu fünf weitere Überstunden, für Lenker und Beifahrer von Kraftfahrzeugen sowie Kutscher, für Arbeitnehmer im Gast-, Schank- und Beherbergungsgewerbe, im Verkehrswesen sowie in bestimmten Arten oder Gruppen von Betrieben, in denen ähnlich gelagerte Verhältnisse vorliegen, jedoch bis zu zehn weitere Überstunden wöchentlich zugelassen werden. Dabei kann das Ausmaß der wöchentlichen Überstunden abweichend von Abs. 1 zweiter Satz festgelegt werden.
-(3) Wenn in den Fällen des § 5 von der dort vorgesehenen Möglichkeit einer kollektivvertraglichen Verlängerung der Wochenarbeitszeit nicht oder nur zum Teil Gebrauch gemacht wurde, kann durch Kollektivvertrag ein höheres als das nach Abs. 1 zulässige Ausmaß an Überstunden zugelassen werden. Die Tagesarbeitszeit darf in diesen Fällen jedoch dreizehn, für Arbeitnehmerinnen zehn Stunden, und die Wochenarbeitszeit sechzig Stunden nicht überschreiten.
-(4) Wurde die Wochenarbeitszeit auf Grund einer Bewilligung des Arbeitsinspektorates gemäß § 5 Abs. 2 verlängert, so sind die nach Abs. 1 in Betracht kommenden Überstunden nur insoweit zulässig, als die Tagesarbeitszeit dreizehn, für Arbeitnehmerinnen zehn Stunden, und die Wochenarbeitszeit sechzig Stunden nicht überschreitet.
-(5) Das Arbeitsinspektorat kann bei Nachweis eines dringenden Bedürfnisses auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer eine über das Ausmaß der Abs. 1 bis 3 hinausgehende Arbeitszeitverlängerung bewilligen. Eine Tagesarbeitszeit über zehn Stunden kann das Arbeitsinspektorat jedoch nur zulassen, wenn dies im öffentlichen Interesse erforderlich ist.
+(2) Unbeschadet der nach Abs. 1 erster Satz zulässigen Überstunden können durch Kollektivvertrag bis zu fünf weitere Überstunden, für Arbeitnehmer im Gast-, Schank- und Beherbergungsgewerbe, im Verkehrswesen sowie in bestimmten Arten oder Gruppen von Betrieben, in denen ähnlich gelagerte Verhältnisse vorliegen, jedoch bis zu zehn weitere Überstunden wöchentlich zugelassen werden. Dabei kann das Ausmaß der wöchentlichen Überstunden abweichend von Abs. 1 zweiter Satz festgelegt werden.
+(3) Unter den Voraussetzungen des § 5 Abs. 1 und 2 kann die Wochenarbeitszeit durch Überstunden bis auf 60 Stunden, die Tagesarbeitszeit bis auf 13 Stunden ausgedehnt werden. Bei Zulassung einer Verlängerung der Arbeitszeit durch das Arbeitsinspektorat gemäß § 5 Abs. 3 sind Überstunden nach Abs. 1 nur bis zu einer Tagesarbeitszeit von 13 Stunden und einer Wochenarbeitszeit von 60 Stunden zulässig.
+(4) Bei vorübergehend auftretendem besonderem Arbeitsbedarf können zur Verhinderung eines unverhältnismäßigen wirtschaftlichen Nachteils durch Betriebsvereinbarung, die den zuständigen kollektivvertragsfähigen Körperschaften der Arbeitgeber und der Arbeitnehmer sowie dem zuständigen Arbeitsinspektorat zu übermitteln ist, in höchstens zwölf Wochen des Kalenderjahres Überstunden bis zu einer Wochenarbeitszeit von 60 Stunden zugelassen werden, wenn andere Maßnahmen nicht zumutbar sind. Die Tagesarbeitszeit darf zwölf Stunden nicht überschreiten.
+(5) Darüber hinaus kann das Arbeitsinspektorat bei Nachweis eines dringenden Bedürfnisses auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer eine Arbeitszeitverlängerung bewilligen, soweit die Verlängerungsmöglichkeiten gemäß Abs. 1 bis 4 ausgeschöpft sind. Eine Tagesarbeitszeit über zehn Stunden und eine Wochenarbeitszeit über 60 Stunden kann das Arbeitsinspektorat jedoch nur zulassen, wenn dies im öffentlichen Interesse erforderlich ist.
+(6) Wird die gesamte Wochenarbeitszeit auf vier zusammenhängende Tage verteilt, kann der Kollektivvertrag zulassen, daß die Arbeitszeit an diesen Tagen durch Überstunden gemäß Abs. 1 und 2 bis auf zwölf Stunden ausgedehnt wird. Die Betriebsvereinbarung kann eine solche Arbeitszeitverlängerung zulassen, wenn
+- 1. der Kollektivvertrag die Betriebsvereinbarung dazu ermächtigt, oder
+- 2. für die betroffenen Arbeitnehmer mangels Bestehen einer kollektivvertragsfähigen Körperschaft auf Arbeitgeberseite kein Kollektivvertrag abgeschlossen werden kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12095923","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 8","id":"NOR12113696","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
-Verlängerung der Arbeitszeit zur Vornahme von
-Vor- und Abschlußarbeiten
+**Verlängerung der Arbeitszeit zur Vornahme von Vor- und Abschlußarbeiten**
 § 8. (1) Die für den Betrieb oder eine Betriebsabteilung zulässige Dauer der Arbeitszeit darf um eine halbe Stunde täglich, jedoch höchstens bis zu zehn Stunden täglich in folgenden Fällen ausgedehnt werden:
 - a) bei Arbeiten zur Reinigung und Instandhaltung, soweit sich diese Arbeiten während des regelmäßigen Betriebes nicht ohne Unterbrechung oder erhebliche Störung ausführen lassen,
 - b) bei Arbeiten, von denen die Wiederaufnahme oder Aufrechterhaltung des vollen Betriebes arbeitstechnisch abhängt,
 - c) bei Arbeiten zur abschließenden Kundenbedienung einschließlich der damit zusammenhängenden notwendigen Aufräumungsarbeiten.
-(2) Die Arbeitszeit darf in den Fällen des Abs. 1 für männliche Arbeitnehmer über zehn Stunden täglich verlängert werden, wenn eine Vertretung des Arbeitnehmers durch andere Arbeitnehmer nicht möglich ist und dem Arbeitgeber die Heranziehung betriebsfremder Personen nicht zugemutet werden kann.
+(2) Die Arbeitszeit darf in den Fällen des Abs. 1 über zehn Stunden täglich verlängert werden, wenn eine Vertretung des Arbeitnehmers durch andere Arbeitnehmer nicht möglich ist und dem Arbeitgeber die Heranziehung betriebsfremder Personen nicht zugemutet werden kann.
 (3) Durch Kollektivvertrag kann näher bestimmt werden, welche Arbeiten als Vor- und Abschlußarbeiten gelten.
-(4) Das Arbeitsinspektorat kann feststellen, ob bestimmte Arbeiten als Vor- und Abschlußarbeiten gelten.
-(5) Die Arbeitszeit gemäß § 5a Abs. 1 kann um eine halbe Stunde ausgedehnt werden, wenn dies zur Arbeitsübergabe unbedingt erforderlich ist.
+(4) Die Arbeitszeit gemäß § 5a Abs. 1 kann um eine halbe Stunde ausgedehnt werden, wenn dies zur Arbeitsübergabe unbedingt erforderlich ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12113179","since":"1997-01-01","amended_by":"BGBl. I Nr. 8/1997"} -->
+<!-- {"label":"§ 9","id":"NOR12113697","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 Höchstgrenzen der Arbeitszeit
-§ 9. (1) Die Tagesarbeitszeit darf zehn Stunden und die Wochenarbeitszeit 50 Stunden nicht überschreiten, sofern die Abs. 2 und 3 nicht anderes bestimmen. Diese Höchstgrenzen der Arbeitszeit dürfen auch beim Zusammentreffen einer anderen Verteilung der wöchentlichen Normalarbeitszeit mit Arbeitszeitverlängerungen nicht überschritten werden.
-(2) Die Tagesarbeitszeit darf in den Fällen der §§ 4a (Normalarbeitszeit bei Schichtarbeit), 5 (Arbeitsbereitschaft), 5a (besondere Erholungsmöglichkeiten), 7 Abs. 3 bis 5 (erhöhter Arbeitsbedarf), 8 Abs. 2 und 5 (Vor- und Abschlußarbeiten), 16 Abs. 2 bis 5 (Verlängerung der Einsatzzeit) und 18 Abs. 2 (Betriebe des öffentlichen Verkehrs) zehn Stunden insoweit überschreiten, als dies nach diesen Bestimmungen zulässig ist.
-(3) Die Wochenarbeitszeit darf im Falle des § 4c (Dekadenarbeit) 50 Stunden überschreiten und in den Fällen der §§ 4a Abs. 4 (Schichtarbeit), 5 (Arbeitsbereitschaft), 5a (besondere Erholungsmöglichkeiten), 7 Abs. 2 bis 5 (erhöhter Arbeitsbedarf), und 18 Abs. 3 (Betriebe des öffentlichen Verkehrs) 50 Stunden insoweit überschreiten, als dies nach diesen Bestimmungen zulässig ist.
+§ 9. (1) Die Tagesarbeitszeit darf zehn Stunden und die Wochenarbeitszeit 50 Stunden nicht überschreiten, sofern die Abs. 2 bis 4 nicht anderes bestimmen. Diese Höchstgrenzen der Arbeitszeit dürfen auch beim Zusammentreffen einer anderen Verteilung der wöchentlichen Normalarbeitszeit mit Arbeitszeitverlängerungen nicht überschritten werden.
+(2) Die Tagesarbeitszeit darf im Falle des § 14 Abs. 2 (Verlängerung der Arbeitszeit für Lenker) zehn Stunden überschreiten und in den Fällen der §§ 4a Abs. 3 (Normalarbeitszeit bei Schichtarbeit), 5 (Arbeitsbereitschaft), 5a (besondere Erholungsmöglichkeiten), 7 Abs. 3 bis 6 (erhöhter Arbeitsbedarf), 8 Abs. 2 und 5 (Vor- und Abschlußarbeiten) und 18 Abs. 2 (Betriebe des öffentlichen Verkehrs) zehn Stunden insoweit überschreiten, als dies nach diesen Bestimmungen zulässig ist.
+(3) Die Wochenarbeitszeit darf in den Fällen der §§ 4c (Dekadenarbeit) und 14 Abs. 2 (Verlängerung der Arbeitszeit für Lenker) 50 Stunden überschreiten und in den Fällen der §§ 4a Abs. 4 (Schichtarbeit), 5 (Arbeitsbereitschaft), 5a (besondere Erholungsmöglichkeiten), 7 Abs. 2 bis 5 (erhöhter Arbeitsbedarf) und 18 Abs. 3 (Betriebe des öffentlichen Verkehrs) 50 Stunden insoweit überschreiten, als dies nach diesen Bestimmungen zulässig ist.
+(4) (Anm.: Abs. 4 tritt mit 1. 1. 1998 in Kraft)
+(5) (Anm.: Abs. 5 tritt mit 1. 1. 1998 in Kraft)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12095925","since":"1972-01-01","amended_by":"BGBl. Nr. 238/1971"} -->
+<!-- {"label":"§ 10","id":"NOR12113699","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
-Überstundenvergütung
-§ 10. (1) Für Überstunden gebührt ein Zuschlag von 50 vH.
-(2) Der Berechnung des Zuschlages gemäß Abs. 1 ist der auf die einzelne Arbeitsstunde entfallende Normallohn zugrunde zu legen. Bei Akkord-, Stück- und Gedinglöhnen ist dieser nach dem Durchschnitt der letzten dreizehn Wochen zu bemessen. Durch Kollektivvertrag kann auch eine andere Berechnungsart vereinbart werden.
+**Überstundenvergütung**
+§ 10. (1) Für Überstunden gebührt
+- 1. ein Zuschlag von 50% oder
+- 2. eine Abgeltung durch Zeitausgleich. Der Überstundenzuschlag ist bei der Bemessung des Zeitausgleiches zu berücksichtigen oder gesondert auszuzahlen.
+(2) Der Kollektivvertrag kann festlegen, ob mangels einer abweichenden Vereinbarung eine Abgeltung in Geld oder durch Zeitausgleich zu erfolgen hat. Trifft der Kollektivvertrag keine Regelung oder kommt kein Kollektivvertrag zur Anwendung, kann die Betriebsvereinbarung diese Regelung treffen. Besteht keine Regelung, gebührt mangels einer abweichenden Vereinbarung eine Abgeltung in Geld.
+(3) Der Berechnung des Zuschlages ist der auf die einzelne Arbeitsstunde entfallende Normallohn zugrunde zu legen. Bei Akkord-, Stück- und Gedinglöhnen ist dieser nach dem Durchschnitt der letzten 13 Wochen zu bemessen. Durch Kollektivvertrag kann auch eine andere Berechnungsart vereinbart werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12095926","since":"1993-01-01","amended_by":"BGBl. Nr. 473/1992"} -->
+<!-- {"label":"§ 11","id":"NOR12113700","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
-Abschnitt 3
-Ruhepausen und Ruhezeiten
-Ruhepausen
-§ 11. (1) Beträgt die Gesamtdauer der Tagesarbeitszeit mehr als sechs Stunden, so ist die Arbeitszeit durch eine Ruhepause von mindestens einer halben Stunde zu unterbrechen. Wenn es im Interesse der Arbeitnehmer des Betriebes gelegen oder aus betrieblichen Gründen notwendig ist, können anstelle einer halbstündigen Ruhepause zwei Ruhepausen von je einer Viertelstunde oder drei Ruhepausen von je zehn Minuten gewährt werden.
+**Abschnitt 3**
+**Ruhepausen und Ruhezeiten**
+**Ruhepausen**
+§ 11. (1) Beträgt die Gesamtdauer der Tagesarbeitszeit mehr als sechs Stunden, so ist die Arbeitszeit durch eine Ruhepause von mindestens einer halben Stunde zu unterbrechen. Wenn es im Interesse der Arbeitnehmer des Betriebes gelegen oder aus betrieblichen Gründen notwendig ist, können anstelle einer halbstündigen Ruhepause zwei Ruhepausen von je einer Viertelstunde oder drei Ruhepausen von je zehn Minuten gewährt werden. Eine andere Teilung der Ruhepause kann aus diesen Gründen durch Betriebsvereinbarung, in Betrieben, in denen kein Betriebsrat errichtet ist, durch das Arbeitsinspektorat, zugelassen werden. Ein Teil der Ruhepause muß mindestens zehn Minuten betragen.
 (2) Eine Pausenregelung gemäß Abs. 1 zweiter Satz kann, sofern eine gesetzliche Betriebsvertretung besteht, nur mit deren Zustimmung getroffen werden.
 (3) Bei Arbeiten, die werktags und sonntags einen ununterbrochenen Fortgang erfordern, sind den in Wechselschichten beschäftigten Arbeitnehmern anstelle der Pausen im Sinne des Abs. 1 Kurzpausen von angemessener Dauer zu gewähren. Eine derartige Pausenregelung kann auch bei sonstiger durchlaufender mehrschichtiger Arbeitsweise getroffen werden.
 (4) Arbeitnehmern, die Nachtschwerarbeit im Sinne des Art. VII Abs. 2, einer Verordnung nach Art. VII Abs. 3 und 4 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 des Nachtschwerarbeitsgesetzes (NSchG), BGBl. Nr. 354/1981, leisten, ist während jeder Nacht, in der diese Arbeit geleistet wird, jedenfalls eine Kurzpause von mindestens 10 Minuten zu gewähren. Mit dem Arbeitsablauf üblicherweise verbundene Unterbrechungen in der Mindestdauer von zehn Minuten, die zur Erholung verwendet werden können, können auf die Kurzpausen angerechnet werden.
-(5) Das Arbeitsinspektorat kann, wenn es im Interesse der Arbeitnehmer des Betriebes gelegen oder aus betrieblichen Gründen notwendig ist, eine von Abs. 1 abweichende Pausenregelung zulassen.
+(5) Die Betriebsvereinbarung, in Betrieben, in denen kein Betriebsrat errichtet ist, das Arbeitsinspektorat, kann eine Verkürzung der Ruhepause auf mindestens 15 Minuten zulassen, wenn es im Interesse der Arbeitnehmer gelegen oder aus betrieblichen Gründen notwendig ist. Wird die Ruhepause gemäß Abs. 1 geteilt, muß ein Teil mindestens 15 Minuten betragen.
 (6) Das Arbeitsinspektorat kann ferner für Betriebe, Betriebsabteilungen oder für bestimmte Arbeiten (zum Beispiel Fließbandarbeiten) über die Bestimmungen des Abs. 1 hinausgehende Ruhepausen anordnen, wenn die Schwere der Arbeit oder der sonstige Einfluß der Arbeit auf die Gesundheit der Arbeitnehmer dies erfordert.
 (7) Kurzpausen im Sinne der Abs. 3 und 4 sowie Ruhepausen im Sinne des Abs. 6 gelten als Arbeitszeit.
 (8) Der Arbeitgeber hat das Arbeitsinspektorat unter Anschluß eines Schichtplanes von der Einführung der durchlaufenden mehrschichtigen Arbeitsweise sowie von der erstmaligen Heranziehung von Arbeitnehmern zu Arbeiten im Sinne des Art. VII NSchG binnen 14 Tagen zu verständigen.
@@ -184,13 +209,13 @@ Ruhepausen
 (10) Der Arbeitgeber hat dem Arbeitsinspektorat auf Verlangen eine Abschrift der Regelung über die Kurzpausen zu übermitteln.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12095927","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 12","id":"NOR12113701","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
-Ruhezeiten
-§ 12. (1) Nach Beendigung der Tagesarbeitszeit ist den Arbeitnehmern eine ununterbrochene Ruhezeit von mindestens elf Stunden zu gewähren. Durch Kollektivvertrag kann zugelassen werden, daß die ununterbrochene Ruhezeit für männliche Arbeitnehmer nur zehn Stunden beträgt.
-(2) Das Arbeitsinspektorat kann beim Nachweis eines dringenden Bedürfnisses Ausnahmen zulassen, wenn die Erholung des Arbeitnehmers durch andere Maßnahmen gesichert ist.
+**Ruhezeiten**
+§ 12. (1) Nach Beendigung der Tagesarbeitszeit ist den Arbeitnehmern eine ununterbrochene Ruhezeit von mindestens elf Stunden zu gewähren.
+(2) Der Kollektivvertrag kann die ununterbrochene Ruhezeit auf mindestens acht Stunden verkürzen. Solche Verkürzungen der Ruhezeit sind innerhalb der nächsten zehn Kalendertage durch entsprechende Verlängerung einer anderen täglichen oder wöchentlichen Ruhezeit auszugleichen. Eine Verkürzung auf weniger als zehn Stunden ist nur zulässig, wenn der Kollektivvertrag weitere Maßnahmen zur Sicherstellung der Erholung der Arbeitnehmer vorsieht.
 (2a) Bei Arbeiten, die werktags und sonntags einen ununterbrochenen Fortgang mit Schichtwechsel erfordern, kann die tägliche Ruhezeit einmal im Schichtturnus bei Schichtwechsel auf eine Schichtlänge, jedoch auf nicht weniger als acht Stunden verkürzt werden. Innerhalb des Schichtturnusses ist eine andere tägliche Ruhezeit entsprechend zu verlängern.
-(2b) Beträgt die tägliche Normalarbeitszeit gemäß § 5a mehr als zwölf Stunden, ist abweichend von Abs. 1 eine ununterbrochene Ruhezeit von mindestens 24 Stunden zu gewähren.
+(2b) Beträgt die tägliche Normalarbeitszeit gemäß § 5a mehr als zwölf Stunden, ist abweichend von Abs. 1 eine ununterbrochene Ruhezeit von mindestens 23 Stunden zu gewähren.
 (3) Den Arbeitnehmern gebührt wöchentlich eine ununterbrochene Wochenruhe von mindestens sechsunddreißig Stunden. Hievon kann in den Fällen der Schichtarbeit gemäß § 11 Abs. 3 nur insoweit abgewichen werden, als dies zur Ermöglichung des Schichtwechsels erforderlich ist.
 (4) Wenn es aus betrieblichen Gründen notwendig ist, können durch Verordnung für bestimmte Arten oder Gruppen von Betrieben oder im Einzelfall durch Bewilligung des Arbeitsinspektorates Ausnahmen von der Bestimmung des Abs. 3 zugelassen werden.
 
@@ -203,28 +228,35 @@ Ruhezeiten
 (2) Wiederholt eine Bestimmung dieses Abschnittes Bestimmungen der Verordnung (EWG) Nr. 3820/85 des Rates über die Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr, ABl. EG Nr. L 370 vom 31. Dezember 1985, S. 1, oder ist eine Angleichung durch Kollektivvertrag erfolgt, ist die jeweilige Bestimmung im Geltungsbereich der Verordnung (EWG) Nr. 3820/85 nicht anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12095929","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 14","id":"NOR12113702","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
-Arbeitszeit und Lenkzeit
-§ 14. (1) Die Arbeitszeit für Lenker umfaßt unbeschadet des § 2 die Lenkzeiten, die Zeiten für sonstige Arbeitsleistungen und die Zeiten der Arbeitsbereitschaft. Bei Teilung der täglichen Ruhezeit beginnt eine neue Tagesarbeitszeit und eine neue tägliche Lenkzeit nach Ablauf des letzten Teiles der Ruhezeit.
-(2) Innerhalb der nach Abschnitt 2 zulässigen Arbeitszeit darf die gesamte tägliche Lenkzeit zwischen zwei Ruhezeiten acht Stunden nicht überschreiten. Durch Kollektivvertrag kann zugelassen werden, daß die Lenkzeit bis zu neun Stunden, zweimal wöchentlich jedoch bis zu zehn Stunden ausgedehnt wird.
-(3) Innerhalb einer Woche darf die gesamte Lenkzeit 48 Stunden, innerhalb eines Zeitraumes von zwei aufeinanderfolgenden Wochen 90 Stunden nicht überschreiten. Durch Kollektivvertrag kann in den Fällen des § 7 Abs. 2 und 5 zugelassen werden, daß die wöchentliche Lenkzeit bis zu 56 Stunden ausgedehnt wird.
-(4) Für Betriebe, für die kein Kollektivvertrag wirksam ist, kann das Arbeitsinspektorat Verlängerungen der Lenkzeit nach Maßgabe der Abs. 2 und 3 zulassen. Für andere Betriebe kann das Arbeitsinspektorat in Einzelfällen Verlängerungen der Lenkzeit nach Maßgabe des Abs. 2 zulassen. Das Arbeitsinspektorat hat die gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer anzuhören und die Verlängerung zu bewilligen, wenn ein dringendes betriebliches Bedürfnis oder Interesse des Arbeitnehmers vorliegt.
+Arbeitszeit
+§ 14. (1) Die Arbeitszeit für Lenker umfaßt die Lenkzeiten, die Zeiten für sonstige Arbeitsleistungen und die Zeiten der Arbeitsbereitschaft ohne die Ruhepausen. Bei Teilung der täglichen Ruhezeit beginnt eine neue Tagesarbeitszeit nach Ablauf des mindestens achtstündigen Teiles der Ruhezeit, bei Unterbrechung der täglichen Ruhezeit bei kombinierter Beförderung nach Ablauf der gesamten Ruhezeit.
+(2) Der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, die Betriebsvereinbarung, kann zusätzlich zu den nach § 7 Abs. 1 zulässigen Überstunden weitere Überstunden zulassen, wenn die wöchentliche Arbeitszeit innerhalb eines Durchrechnungszeitraumes von bis zu 52 Wochen 55 Stunden nicht überschreitet und in den einzelnen Wochen des Durchrechnungszeitraumes 56 Stunden nur insoweit überschreitet, als in die Arbeitszeit Arbeitsbereitschaft zumindest in dem Ausmaß der Überschreitung fällt. Diese Arbeitszeitverlängerung ist für Lenker unzulässig, bei denen auf Grund der arbeitsvertraglichen Pflichten nicht das Lenken eines Kraftfahrzeuges im Vordergrund steht.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR12113703","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+
+Lenkzeit
+§ 14a. (1) Innerhalb der zulässigen Arbeitszeit darf die gesamte tägliche Lenkzeit zwischen zwei Ruhezeiten acht Stunden nicht überschreiten. Der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, die Betriebsvereinbarung, kann zulassen, daß die Lenkzeit bis auf neun Stunden, zweimal wöchentlich jedoch bis auf zehn Stunden ausgedehnt wird.
+(2) Innerhalb einer Woche darf die gesamte Lenkzeit 48 Stunden nicht überschreiten. Der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, die Betriebsvereinbarung, kann eine Verlängerung der wöchentlichen Lenkzeit bis auf 56 Stunden zulassen. Innerhalb eines Zeitraumes von zwei aufeinanderfolgenden Wochen darf die Lenkzeit 90 Stunden nicht überschreiten.
+(3) Bei Teilung der täglichen Ruhezeit beginnt eine neue tägliche Lenkzeit nach Ablauf des mindestens achtstündigen Teiles der Ruhezeit, bei Unterbrechung der täglichen Ruhezeit bei kombinierter Beförderung nach Ablauf der gesamten Ruhezeit.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12095930","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 15","id":"NOR12113704","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 Lenkpausen
-§ 15. (1) Nach einer ununterbrochenen Lenkzeit von höchstens vier Stunden ist eine Lenkpause von mindestens 30 Minuten einzulegen.
+§ 15. (1) Nach einer Lenkzeit von höchstens vier Stunden ist eine Lenkpause von mindestens 30 Minuten einzulegen.
 (2) Abweichend von Abs. 1 ist beim Lenken von Kraftfahrzeugen, die
 - 1. zur Güterbeförderung dienen und deren zulässiges Gesamtgewicht, einschließlich Anhänger oder Sattelanhänger, 3,5 Tonnen übersteigt, oder
 - 2. zur Personenbeförderung dienen und die nach ihrer Bauart und Ausstattung geeignet und dazu bestimmt sind, mehr als neun Personen einschließlich des Fahrers zu befördern,
-nach einer ununterbrochenen Lenkzeit von höchstens viereinhalb Stunden eine Lenkpause von mindestens 45 Minuten einzulegen.
+nach einer Lenkzeit von höchstens viereinhalb Stunden eine Lenkpause von mindestens 45 Minuten einzulegen.
 (3) Durch Kollektivvertrag kann zugelassen werden, daß die Lenkpause von mindestens 45 Minuten durch mehrere Lenkpausen von mindestens 15 Minuten ersetzt wird, die in die Lenkzeit oder unmittelbar nach dieser so einzufügen sind, daß bei Beginn des letzten Teiles der Lenkpause die Lenkzeit von viereinhalb Stunden noch nicht überschritten ist.
-(4) Für den Kraftfahrlinienverkehr mit einer Linienstrecke von nicht mehr als 50 km kann durch Kollektivvertrag auch zugelassen werden, daß die Lenkpause durch mehrere Lenkpausen von mindestens je zehn Minuten ersetzt wird, wenn die Gesamtdauer der Lenkpausen mindestens ein Sechstel der fahrplanmäßigen Lenkzeit beträgt.
-(5) Die Lenkzeit gilt auch dann als ununterbrochen, wenn sie durch kürzere Zeiträume unterbrochen wird, als sie für Lenkpausen vorgesehen sind.
-(6) Zeiten, die der Lenker im fahrenden Fahrzeug verbringt, ohne es zu lenken, können auf Lenkpausen angerechnet werden. Andere Arbeiten dürfen nicht ausgeübt werden.
-(7) Lenkpausen dürfen nicht auf die tägliche Ruhezeit angerechnet werden.
+(4) Für den Kraftfahrlinienverkehr mit einer Linienstrecke von nicht mehr als 50 km kann durch Kollektivvertrag, in Betrieben, für die kein Kollektivvertrag wirksam ist, durch Betriebsvereinbarung, auch zugelassen werden, daß die Lenkpause ersetzt wird durch
+- 1. mehrere Lenkpausen von mindestens je zehn Minuten, wenn die Gesamtdauer der Lenkpausen mindestens ein Sechstel der fahrplanmäßigen Lenkzeit beträgt oder
+- 2. eine Lenkpause von mindestens 30 Minuten nach einer ununterbrochenen Lenkzeit von höchstens viereinhalb Stunden.
+(5) Zeiten, die der Lenker im fahrenden Fahrzeug verbringt, ohne es zu lenken, können auf Lenkpausen angerechnet werden. Andere Arbeiten dürfen nicht ausgeübt werden.
+(6) Lenkpausen dürfen nicht auf die tägliche Ruhezeit angerechnet werden.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR12095958","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
@@ -275,36 +307,36 @@ Ausnahmen durch Verordnung
 (2) Soweit die Bundesregierung zum Abschluß von Regierungsübereinkommen gemäß Art. 66 Abs. 2 des Bundes-Verfassungsgesetzes in der Fassung von 1929 ermächtigt ist, können für den grenzüberschreitenden Straßenverkehr Abweichungen gemäß Abs. 1 zugelassen werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12095931","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 16","id":"NOR12113705","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 Einsatzzeit
-§ 16. (1) Die Einsatzzeit von Lenkern umfaßt die zwischen zwei Ruhezeiten anfallende Arbeitszeit und die Arbeitszeitunterbrechungen. Bei Teilung der täglichen Ruhezeit beginnt eine neue Einsatzzeit nach Ablauf des letzten Teiles der Ruhezeit.
+§ 16. (1) Die Einsatzzeit von Lenkern umfaßt die zwischen zwei Ruhezeiten anfallende Arbeitszeit und die Arbeitszeitunterbrechungen. Bei Teilung der täglichen Ruhezeit beginnt eine neue Einsatzzeit nach Ablauf des mindestens achtstündigen Teiles der Ruhezeit, bei Unterbrechung der täglichen Ruhezeit bei kombinierter Beförderung nach Ablauf der gesamten Ruhezeit.
 (2) Die Einsatzzeit darf zwölf Stunden nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
-(3) Durch Kollektivvertrag kann in den Fällen der Arbeitsbereitschaft (§ 5) zugelassen werden, daß die Einsatzzeit für Lenker von Kraftfahrzeugen, die
-- 1. zur Güterbeförderung dienen und deren zulässiges Gesamtgewicht, einschließlich Anhänger oder Sattelanhänger, 3,5 Tonnen übersteigt, oder
+(3) Für Lenker von Kraftfahrzeugen, die
+- 1. zur Güterbeförderung dienen und deren zulässiges Gesamtgewicht, einschließlich Anhänger oder Sattelanhänger, 3,5 Tonnen übersteigt oder
 - 2. zur Personenbeförderung dienen und die nach ihrer Bauart und Ausstattung geeignet und dazu bestimmt sind, mehr als neun Personen einschließlich des Fahrers zu befördern,
-über das in Abs. 2 genannte Ausmaß hinaus soweit verlängert wird, daß die vorgeschriebene tägliche Ruhezeit eingehalten wird.
-(4) Für Lenker der übrigen Kraftfahrzeuge kann durch Kollektivvertrag in den Fällen der Arbeitsbereitschaft (§ 5) zugelassen werden, daß die Einsatzzeit bis auf 14 Stunden verlängert wird.
-(5) Für Betriebe, für die kein Kollektivvertrag wirksam ist, kann das Arbeitsinspektorat nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und der Arbeitnehmer Ausnahmen im Sinne der Abs. 3 und 4 zulassen.
+kann der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, die Betriebsvereinbarung eine Verlängerung der Einsatzzeit soweit zulassen, daß die vorgeschriebene tägliche Ruhezeit eingehalten wird.
+(4) Für Lenker der übrigen Kraftfahrzeuge kann der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, die Betriebsvereinbarung, eine Verlängerung der Einsatzzeit bis auf 14 Stunden zulassen.
+(5) Abs. 2 bis 4 gelten nicht für Lenker, für die auf Grund der arbeitsvertraglichen Pflichten nicht das Lenken eines Kraftfahrzeuges im Vordergrund steht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12095932","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 17","id":"NOR12113706","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 Fahrtenbuch und Kontrollgerät
 § 17. (1) Lenker, die nicht im Kraftlinienverkehr eingesetzt sind, haben während des Dienstes ein persönliches Fahrtenbuch mit sich zu führen, in welches laufend die Angaben über die Dauer der Lenkzeit, sonstiger Arbeitsleistungen, der Arbeitsbereitschaft, der Ruhepausen und der Ruhezeiten, nach Arbeitstagen getrennt, einzutragen sind. Das Fahrtenbuch ist den zur Kontrolle Berechtigten über deren Verlangen vorzuweisen.
 (2) Dem Arbeitgeber obliegt die Ausgabe der persönlichen Fahrtenbücher sowie die Führung des Verzeichnisses über die verwendeten persönlichen Fahrtenbücher. Das Verzeichnis muß den Namen und die Empfangsbestätigung des Lenkers, dem das Buch zugeteilt ist, sowie die Buchnummer, das Ausgabedatum und das Datum des letzten vom Lenker vor der endgültigen Rückgabe des Fahrtenbuches an den Arbeitgeber nach Gebrauch ausgefüllten Tageskontrollblattes enthalten. Der Arbeitgeber hat mindestens einmal monatlich zu überprüfen, ob die Angaben gemäß Abs. 1 eingetragen wurden. Die persönlichen Fahrtenbücher sind nach deren Abschluß vom Arbeitgeber mindestens ein Jahr lang aufzubewahren; diese sowie das Verzeichnis sind den Kontrollorganen auf Verlangen auszuhändigen. Die persönlichen Fahrtenbücher sowie das Verzeichnis sind nach Abschluß der persönlichen Fahrtenbücher mindestens ein Jahr lang aufzubewahren und den Kontrollorganen auf Verlangen auszuhändigen.
 (3) Nähere Bestimmungen über die Merkmale, die Form, den Inhalt und die Vorschriften über die Führung des persönlichen Fahrtenbuches sowie deren Überprüfung durch den Arbeitgeber gemäß Abs. 2 sind durch Verordnung zu treffen. Ferner können durch Verordnung Ausnahmen und Erleichterungen in der Führung der Fahrtenbücher gestattet werden, wenn die Überwachung der Einhaltung der Arbeitszeitregelungen auf andere Weise hinlänglich sichergestellt ist.
-(4) Der Bundesminister für soziale Verwaltung kann in begründeten Einzelfällen nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer Ausnahmen von der Führung der Fahrtenbücher oder Erleichterungen bei der Führung derselben im Nahverkehr zulassen, wenn durch andere Maßnahmen Beginn und Ende der Arbeitsschicht, der Lenkzeit und der Ruhepausen nachgewiesen werden.
+(4) Im Nahverkehr ist das Fahrtenbuch oder ein anderer geeigneter Nachweis zu führen. Nahverkehr ist die Beförderung von Gütern oder Personen bis zu Entfernungen von 65 km, gerechnet in der Luftlinie vom Standort der Betriebsstätte. Ein geeigneter Nachweis liegt vor, wenn er Angaben über Beginn und Ende der Arbeitszeit, der Lenkzeit sowie der Lenkpausen und Ruhepausen enthält. Im Nachweis sind die Eintragungen laufend vorzunehmen. Der Arbeitgeber hat die vorgesehenen Nachweise dem für die Betriebsstätte zuständigen Arbeitsinspektorat zu übermitteln. Die Verwendung der Nachweise ist zulässig, wenn das Arbeitsinspektorat nicht innerhalb von vier Wochen schriftlich Einwendung erhebt. Der Arbeitgeber kann bei Einwendungen des Arbeitsinspektorates einen Feststellungsbescheid beantragen.
 (5) Abs. 1 bis 4 sind nicht anzuwenden, wenn das Kraftfahrzeug mit einem Kontrollgerät im Sinne der Verordnung (EWG) Nr. 3821/85 ausgerüstet ist.
 (6) Ist ein Kraftfahrzeug, das von der Verordnung (EWG) Nr. 3821/85 ausgenommen ist, mit einem derartigen Kontrollgerät ausgerüstet, gelten für die Verwendung des Kontrollgerätes und der Schaublätter Vorschriften nach Maßgabe der Art. 13 bis 16 der Verordnung (EWG) Nr. 3821/85.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12095933","since":"1970-01-05"} -->
+<!-- {"label":"§ 18","id":"NOR12113707","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 Abschnitt 5
 Sonderbestimmungen für Arbeitnehmer in Betrieben des
 öffentlichen Verkehrs
-§ 18. (1) Für Arbeitnehmer, die in den dem öffentlichen Verkehr dienenden Haupt- oder Nebenbahnbetrieben, in Straßenbahn- oder Oberleitungsomnibusbetrieben, im Schiffsdienst von Schiffahrtsunternehmungen und von Hafenbetrieben sowie in Betrieben der Luftfahrt tätig sind, gelten, soweit § 1 Abs. 2 nicht anderes bestimmt, die Bestimmungen der Abschnitte 2 und 3 nach Maßgabe der folgenden Absätze.
+§ 18. (1) Für Arbeitnehmer, die in den dem öffentlichen Verkehr dienenden Haupt- oder Nebenbahnbetrieben, in Straßenbahn- oder Oberleitungsomnibusbetrieben, in Haupt- oder Kleinseilbahnen, im Schiffsdienst von Schiffahrtsunternehmungen und von Hafenbetrieben sowie in Betrieben der Luftfahrt tätig sind, gelten, soweit § 1 Abs. 2 nicht anderes bestimmt, die Bestimmungen der Abschnitte 2 und 3 nach Maßgabe der folgenden Absätze.
 (2) Durch Kollektivvertrag kann zugelassen werden, daß die nach den §§ 3 oder 5 zulässige wöchentliche Normalarbeitszeit abweichend von § 4 und abweichend von der nach § 3 Abs. 1 zulässigen tägliche Normalarbeitszeit innerhalb eines mehrwöchigen Durchrechnungszeitraumes so verteilt wird, daß im wöchentlichen Durchschnitt die nach den §§ 3 oder 5 zulässige Wochenarbeitszeit nicht überschritten wird. Dabei, sowie in den Fällen der Überstundenarbeit abweichend von § 7 Abs. 1 und 2, darf die Tagesarbeitszeit zehn Stunden, in den Fällen des § 5 jedoch zwölf Stunden, insoweit überschreiten, als dies die Aufrechterhaltung des Verkehrs erfordert.
 (3) Für Arbeitnehmer, deren Arbeitsleistung Warte- und Bereitschaftszeiten einschließt, können durch Kollektivvertrag abweichend von den §§ 2 und 3 besondere Regelungen über das Ausmaß der Wochenarbeitsleistung, über die Bewertung der Warte- und Bereitschaftszeiten als Arbeitszeit sowie über die Art und Höhe der Abgeltung dieser Zeiten getroffen werden.
 (4) Durch Kollektivvertrag kann eine von den §§ 11 und 12 abweichende Regelung zugelassen werden, wenn es im Interesse der Arbeitnehmer des Betriebes gelegen oder aus betrieblichen Gründen notwendig ist.
@@ -324,56 +356,108 @@ Apotheken und Anstaltsapotheken
 § 19a. Für Arbeitnehmer, die als angestellte Apothekenleiter oder als pharmazeutische Fachkräfte in öffentlichen Apotheken und Anstaltsapotheken beschäftigt sind und deren Arbeitsleistung Bereitschaftszeiten einschließt, können durch Kollektivvertrag abweichend von den §§ 2, 3, 5 Abs. 1, 7 und 12 besondere Regelungen über das Ausmaß der Wochenarbeitsleistung, über die Verlängerung der Arbeitszeit bei Vorliegen eines erhöhten Arbeitsbedarfes, über die Bewertung von Bereitschaftszeiten als Arbeitszeit, über Ruhezeiten sowie über die Art und Höhe der Abgeltung dieser Zeiten getroffen werden.
 
 ## § 19b
-<!-- {"label":"§ 19b","id":"NOR12095936","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 19b","id":"NOR12113708","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
-Abschnitt 6a
-Vertragsrechtliche Bestimmungen
-Geltungsbereich
-§ 19b. (1) Dieser Abschnitt gilt für Arbeitsverhältnisse aller Art. (2) Dieser Abschnitt ist jedoch nicht auf Arbeitnehmer anzuwenden,
-die in einem Arbeitsverhältnis zu einer Gebietskörperschaft oder einem Gemeindeverband stehen. Die Bestimmungen dieses Abschnittes gelten jedoch für Arbeitnehmer, die in einem Arbeitsverhältnis zum Bund stehen, sofern für ihr Arbeitsverhältnis ein Kollektivvertrag wirksam ist.
+**ABSCHNITT 6a**
+**Vertragsrechtliche Bestimmungen**
+**Geltungsbereich**
+§ 19b. (1) Dieser Abschnitt gilt für Arbeitsverhältnisse aller Art.
+(2) Dieser Abschnitt ist jedoch nicht auf Arbeitnehmer anzuwenden, die in einem Arbeitsverhältnis zu einer Gebietskörperschaft oder einem Gemeindeverband stehen. Die Bestimmungen dieses Abschnittes gelten jedoch für Arbeitnehmer, die in einem Arbeitsverhältnis zum Bund stehen, sofern für ihr Arbeitsverhältnis ein Kollektivvertrag wirksam ist.
 (3) Ausgenommen sind weiters
-- 1. Arbeitnehmer, für die die Vorschriften des Landarbeitsgesetzes 1984, BGBl. Nr. 287, gelten;
+- 1. Arbeiter im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287,
 - 2. Arbeitnehmer, für die das Hausbesorgergesetz, BGBl. Nr. 16/1970, gilt;
 - 3. leitende Angestellte, denen maßgebliche Führungsaufgaben selbstverantwortlich übertragen sind;
 - 4. Heimarbeiter im Sinne des Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961.
+(4) Von den §§ 19e und 19f sind weiters ausgenommen:
+- 1. Arbeitnehmer, die in einem Arbeitsverhältnis zu einer Stiftung, zu einem Fonds oder zu einer Anstalt stehen, sofern diese Einrichtungen von Organen einer Gebietskörperschaft oder von Personen verwaltet werden, die hiezu von Organen einer Gebietskörperschaft bestellt sind;
+- 2. Arbeitnehmer, für die die Vorschriften des Bäckereiarbeiter/innengesetzes 1996, BGBl. Nr. 410, gelten;
+- 3. Arbeitnehmer, für die die Vorschriften des Hausgehilfen- und Hausangestelltengesetzes, BGBl. Nr. 235/1962, gelten;
+- 4. Lehr- und Erziehungskräfte an Unterrichts- und Erziehungsanstalten, soweit sie nicht unter Abs. 2 fallen;
+- 5. Arbeitnehmer, die im Rahmen des Bordpersonals von Luftverkehrsunternehmungen tätig sind;
+- 6. Arbeitnehmer, für die die Vorschriften des Krankenanstalten-Arbeitszeitgesetzes, BGBl. I Nr. 8/1997, gelten.
 
 ## § 19c
-<!-- {"label":"§ 19c","id":"NOR12095937","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 19c","id":"NOR12113709","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
-Teilzeitarbeit
-§ 19c. (1) Teilzeitarbeit liegt vor, wenn die vereinbarte Wochenarbeitszeit die gesetzliche Normalarbeitszeit oder eine durch Normen der kollektiven Rechtsgestaltung festgelegte kürzere Normalarbeitszeiten im Durchschnitt unterschreitet.
-(2) Ausmaß und Lage der Arbeitszeit und ihre Änderung sind zu vereinbaren, sofern sie nicht durch Betriebsvereinbarung festgesetzt werden.
-(3) Abweichend von Abs. 2 kann die Lage de Arbeitszeit vom Arbeitgeber geändert werden, wenn
+**Lage der Normalarbeitszeit**
+§ 19c. (1) Die Lage der Normalarbeitszeit und ihre Änderung ist zu vereinbaren, soweit sie nicht durch Normen der kollektiven Rechtsgestaltung festgesetzt wird.
+(2) Abweichend von Abs. 1 kann die Lage der Normalarbeitszeit vom Arbeitgeber geändert werden, wenn
 - 1. dies aus objektiven, in der Art der Arbeitsleistung gelegenen Gründen sachlich gerechtfertigt ist,
-- 2. dem Arbeitnehmer die Lage der Arbeitszeit für die jeweilige Woche mindestens zwei Wochen im vorhinein mitgeteilt wird,
+- 2. dem Arbeitnehmer die Lage der Normalarbeitszeit für die jeweilige Woche mindestens zwei Wochen im vorhinein mitgeteilt wird,
 - 3. berücksichtigungswürdige Interessen des Arbeitnehmers dieser Einteilung nicht entgegenstehen und
 - 4. keine Vereinbarung entgegensteht.
-(4) Teilzeitbeschäftigte Arbeitnehmer sind zur Arbeitsleistung über das vereinbarte Arbeitszeitausmaß (Mehrarbeit) nur insoweit verpflichtet, als
+(3) Von Abs. 2 Z 2 kann abgewichen werden, wenn dies in unvorhersehbaren Fällen zur Verhinderung eines unverhältnismäßigen wirtschaftlichen Nachteils erforderlich ist und andere Maßnahmen nicht zumutbar sind. Durch Normen der kollektiven Rechtsgestaltung können wegen tätigkeitsspezifischer Erfordernisse von Abs. 2 Z 2 abweichende Regelungen getroffen werden.
+
+## § 19d
+<!-- {"label":"§ 19d","id":"NOR12113710","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+
+Teilzeitarbeit
+§ 19d. (1) Teilzeitarbeit liegt vor, wenn die vereinbarte Wochenarbeitszeit die gesetzliche Normalarbeitszeit oder eine durch Normen der kollektiven Rechtsgestaltung festgelegte kürzere Normalarbeitszeit im Durchschnitt unterschreitet.
+(2) Ausmaß und Lage der Arbeitszeit und ihre Änderung sind zu vereinbaren, sofern sie nicht durch Normen der kollektiven Rechtsgestaltung festgesetzt werden. § 19c Abs. 2 und 3 sind anzuwenden.
+(3) Teilzeitbeschäftigte Arbeitnehmer sind zur Arbeitsleistung über das vereinbarte Arbeitszeitausmaß (Mehrarbeit) nur insoweit verpflichtet, als
 - 1. gesetzliche Bestimmungen, Normen der kollektiven Rechtsgestaltung oder der Arbeitsvertrag dies vorsehen,
 - 2. ein erhöhter Arbeitsbedarf vorliegt oder die Mehrarbeit zur Vornahme von Vor- und Abschlußarbeiten (§ 8) erforderlich ist, und
 - 3. berücksichtigungswürdige Interessen des Arbeitnehmers der Mehrarbeit nicht entgegenstehen.
-(5) Sofern in Normen der kollektiven Rechtsgestaltung oder Arbeitsverträgen Ansprüche nach dem Ausmaß der Arbeitszeit bemessen werden, ist bei Teilzeitbeschäftigten die regelmäßig geleistete Mehrarbeit zu berücksichtigen, dies insbesondere bei der Bemessung der Sonderzahlungen.
-(5a) Arbeitnehmern, deren Arbeitszeit bei demselben Arbeitgeber wegen Inanspruchnahme der Gleitpension auf ein im § 253c Abs. 2 ASVG genanntes Ausmaß vermindert wird, gebühren im Kalenderjahr der Umstellung sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988 in dem der Vollzeitbeschäftigung und der Beschäftigung mit verminderter Arbeitszeit entsprechenden Ausmaß im Kalenderjahr.
+(4) Sofern in Normen der kollektiven Rechtsgestaltung oder Arbeitsverträgen Ansprüche nach dem Ausmaß der Arbeitszeit bemessen werden, ist bei Teilzeitbeschäftigten die regelmäßig geleistete Mehrarbeit zu berücksichtigen, dies insbesondere bei der Bemessung der Sonderzahlungen.
+(5) Arbeitnehmern, deren Arbeitszeit bei demselben Arbeitgeber wegen Inanspruchnahme der Gleitpension auf ein im § 253c Abs. 2 ASVG genanntes Ausmaß vermindert wird, gebühren im Kalenderjahr der Umstellung sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988 in dem der Vollzeitbeschäftigung und der Beschäftigung mit verminderter Arbeitszeit entsprechenden Ausmaß im Kalenderjahr.
 (6) Teilzeitbeschäftigte Arbeitnehmer dürfen wegen der Teilzeitarbeit gegenüber vollzeitbeschäftigten Arbeitnehmern nicht benachteiligt werden, es sei denn, sachliche Gründe rechtfertigen eine unterschiedliche Behandlung. Freiwillige Sozialleistungen sind zumindest in jenem Verhältnis zu gewähren, das dem Verhältnis der regelmäßig geleisteten Arbeitszeit zur gesetzlichen oder kollektivvertraglichen Normalarbeitszeit entspricht. Im Streitfall hat der Arbeitgeber zu beweisen, daß eine Benachteiligung nicht wegen der Teilzeitarbeit erfolgt.
-(7) Durch Kollektivvertrag kann festgelegt werden, welcher Zeitraum für die Berechnung der regelmäßig geleisteten Mehrarbeit (Abs. 5) und für die Berechnung der Sozialleistungen (Abs. 6) heranzuziehen ist.
-(8) Die Abs. 2 bis 5 gelten nicht für Teilzeitbeschäftigungen gemäß § 15c des Mutterschutzgesetzes 1979, BGBl. Nr. 221, und § 8 des Eltern-Karenzurlaubsgesetzes, BGBl. Nr. 651/1989.
+(7) Durch Kollektivvertrag kann festgelegt werden, welcher Zeitraum für die Berechnung der regelmäßig geleisteten Mehrarbeit (Abs. 4) und für die Berechnung der Sozialleistungen (Abs. 6) heranzuziehen ist.
+(8) Die Abs. 2 bis 4 gelten nicht für Teilzeitbeschäftigungen gemäß § 15c des Mutterschutzgesetzes 1979, BGBl. Nr. 221, § 8 des Eltern-Karenzurlaubsgesetzes, BGBl. Nr. 651/1989, oder vergleichbarer österreichischer Rechtsvorschriften.
 
-## § 19d
-<!-- {"label":"§ 19d","id":"NOR12095938","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+## § 19e
+<!-- {"label":"§ 19e","id":"NOR12113711","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
-Unabdingbarkeit
-§ 19d. Die dem Arbeitnehmer auf Grund dieses Abschnittes zustehenden Rechte können durch Arbeitsvertrag weder aufgehoben noch beschränkt werden. Durch Normen der kollektiven Rechtsgestaltung können wegen tätigkeitsspezifischer Erfordernisse abweichende Regelungen von den Bestimmungen des § 19c Abs. 2 und Abs. 3 Z 2 getroffen werden.
+**Abgeltung von Zeitguthaben**
+§ 19e. (1) Besteht im Zeitpunkt der Beendigung des Arbeitsverhältnisses ein Guthaben des Arbeitnehmers an Normalarbeitszeit oder Überstunden, für die Zeitausgleich gebührt, ist das Guthaben abzugelten, soweit der Kollektivvertrag nicht die Verlängerung der Kündigungsfrist im Ausmaß des zum Zeitpunkt der Beendigung des Arbeitsverhältnisses bestehenden Zeitguthabens vorsieht und der Zeitausgleich in diesem Zeitraum verbraucht wird. Der Beendigung eines Arbeitsverhältnisses ist die Beendigung einer Arbeitskräfteüberlassung gleichzuhalten.
+(2) Für Guthaben an Normalarbeitszeit gebührt ein Zuschlag von 50%. Dies gilt nicht, wenn der Arbeitnehmer ohne wichtigen Grund vorzeitig austritt. Der Kollektivvertrag kann Abweichendes regeln.
+
+## § 19f
+<!-- {"label":"§ 19f","id":"NOR12113712","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+
+Abbau von Zeitguthaben
+§ 19f. (1) Wird bei Durchrechnung der Normalarbeitszeit (§ 4 Abs. 4 und 6) der Zeitpunkt des Ausgleichs von Zeitguthaben nicht im vorhinein festgelegt und wird der Ausgleich nicht binnen 13 Wochen gewährt, kann der Arbeitnehmer pro Halbjahr des Durchrechnungszeitraumes den Zeitpunkt des Ausgleichs von Zeitguthaben im Ausmaß einer wöchentlichen Normalarbeitszeit einseitig bestimmen, soweit durch Kollektivvertrag oder Betriebsvereinbarung nicht anderes festgelegt wird. Die Frist von 13 Wochen beginnt
+- 1. bei einem Durchrechnungszeitraum von bis zu 26 Wochen mit Ende des Durchrechnungszeitraumes,
+- 2. bei einem längeren Durchrechnungszeitraum nach Ablauf von 26 Wochen.
+(2) Wird bei Überstundenarbeit, für die Zeitausgleich gebührt, der Zeitpunkt des Ausgleichs nicht im vorhinein vereinbart und wird der Ausgleich nicht binnen 13 Wochen gewährt, kann der Arbeitnehmer binnen einer weiteren Woche bekanntgeben, daß er den Zeitpunkt des Ausgleichs zu einem späteren Zeitpunkt einseitig bestimmen wird. Mangels einer solchen Bekanntgabe ist die Überstunde gemäß § 10 Abs. 1 Z 1 und Abs. 3 abzugelten. Die Frist von 13 Wochen beginnt
+- 1. bei Überstunden, die bei Durchrechnung der Normalarbeitszeit (§ 4 Abs. 4 und 6) durch Überschreitung der durchschnittlichen wöchentlichen Normalarbeitszeit entstehen, mit Ende des Durchrechnungszeitraumes,
+- 2. in den übrigen Fällen, sobald ein Anspruch auf Zeitausgleich von 30 Stunden entstanden ist, spätestens jedoch nach einem Jahr.
+(3) Der Arbeitnehmer ist zur einseitigen Inanspruchnahme nur berechtigt, wenn er dem Arbeitgeber den gewünschten Zeitpunkt mindestens vier Wochen im vorhinein bekanntgegeben hat. Hat der Arbeitgeber jedoch binnen 14 Tagen nach dieser Bekanntgabe wegen des Verbrauches des Zeitguthabens die Klage eingebracht, so ist der Verbrauch des Zeitguthabens in diesem Zeitraum nur dann zulässig, wenn das Interesse des Arbeitnehmers an der Inanspruchnahme zu diesem Zeitpunkt höher zu bewerten ist als ein entgegenstehendes betriebliches Interesse.
+
+## § 19g
+<!-- {"label":"§ 19g","id":"NOR12113713","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+
+**Unabdingbarkeit**
+§ 19g. Die dem Arbeitnehmer auf Grund dieses Abschnittes zustehenden Rechte können durch Arbeitsvertrag weder aufgehoben noch beschränkt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12113172","since":"1997-01-01","amended_by":"BGBl. I Nr. 8/1997"} -->
+<!-- {"label":"§ 20","id":"NOR12113714","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 Abschnitt 7
 Ausnahmen
 Außergewöhnliche Fälle
-§ 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 14 bis 15b, 15e, 16, 18 und 19c Abs. 4 Z 1 und 2 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
+§ 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 14 bis 15b, 15e, 16, 18, 19c Abs. 4 Z 1 und 2, 20a und 20b Abs. 3 bis 5 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
 - a) zur Abwendung einer unmittelbaren Gefahr für die Sicherheit des Lebens oder für die Gesundheit von Menschen oder bei Notstand sofort vorgenommen werden müssen, oder
 - b) zur Behebung einer Betriebsstörung oder zur Verhütung des Verderbens von Gütern oder eines sonstigen unverhältnismäßigen wirtschaftlichen Sachschadens erforderlich sind, wenn unvorhergesehene und nicht zu verhindernde Gründe vorliegen und andere zumutbare Maßnahmen zur Erreichung dieses Zweckes nicht getroffen werden können.
 (2) Der Arbeitgeber hat die Vornahme von Arbeiten auf Grund des Abs. 1 ehestens, längstens jedoch binnen vier Tagen nach Beginn der Arbeiten dem Arbeitsinspektorat schriftlich anzuzeigen. Die Anzeige hat die Gründe der Arbeitszeitverlängerung sowie die Anzahl der zur Mehrarbeit herangezogenen Arbeitnehmer zu enthalten. Die Aufgabe der Mitteilung bei der Post gilt als Erstattung der Anzeige.
+
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR12113715","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+
+**Rufbereitschaft**
+§ 20a. (1) Rufbereitschaft außerhalb der Arbeitszeit darf nur an zehn Tagen pro Monat vereinbart werden. Der Kollektivvertrag kann zulassen, daß Rufbereitschaft innerhalb eines Zeitraumes von drei Monaten an 30 Tagen vereinbart werden kann.
+(2) Leistet der Arbeitnehmer während der Rufbereitschaft Arbeiten, kann
+- 1. die Tagesarbeitszeit bis auf zwölf Stunden ausgedehnt werden, wenn innerhalb von zwei Wochen ein entsprechender Ausgleich erfolgt, und
+- 2. die tägliche Ruhezeit unterbrochen werden, wenn innerhalb von zwei Wochen eine andere tägliche Ruhezeit um vier Stunden verlängert wird. Ein Teil der Ruhezeit muß mindestens acht Stunden betragen.
+
+## § 20b
+<!-- {"label":"§ 20b","id":"NOR12113716","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+
+**Reisezeit**
+§ 20b. (1) Reisezeit liegt vor, wenn der Arbeitnehmer über Auftrag des Arbeitgebers vorübergehend seinen Dienstort (Arbeitsstätte) verläßt, um an anderen Orten seine Arbeitsleistung zu erbringen, sofern der Arbeitnehmer während der Reisebewegung keine Arbeitsleistung zu erbringen hat.
+(2) Durch Reisezeiten können die Höchstgrenzen der Arbeitszeit überschritten werden.
+(3) Bestehen während der Reisezeit ausreichende Erholungsmöglichkeiten, kann die tägliche Ruhezeit verkürzt werden. Durch Kollektivvertrag kann festgelegt werden, in welchen Fällen ausreichende Erholungsmöglichkeiten bestehen.
+(4) Bestehen während der Reisezeit keine ausreichenden Erholungsmöglichkeiten, kann die tägliche Ruhezeit durch Kollektivvertrag höchstens auf acht Stunden verkürzt werden. Ergibt sich dabei am nächsten Arbeitstag ein späterer Arbeitsbeginn als in der Vereinbarung gemäß § 19c Abs. 1 vorgesehen, ist die Zeit zwischen dem vorgesehenen und dem tatsächlichen Beginn auf die Arbeitszeit anzurechnen.
+(5) Verkürzungen der täglichen Ruhezeit nach Abs. 3 und 4 sind nur zweimal pro Kalenderwoche zulässig.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12095940","since":"1970-01-05"} -->
@@ -419,10 +503,10 @@ Aushangpflicht
 (3) Ist die Lage der Ruhepausen generell festgesetzt, ist diese in den Aushang aufzunehmen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12095945","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 26","id":"NOR12113717","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 Aufzeichnungs- und Auskunftspflicht
-§ 26. (1) Der Arbeitgeber hat zur Überwachung der Einhaltung der in diesem Bundesgesetz geregelten Angelegenheiten in der Betriebsstätte Aufzeichnungen über die geleisteten Arbeitsstunden zu führen.
+§ 26. (1) Der Arbeitgeber hat zur Überwachung der Einhaltung der in diesem Bundesgesetz geregelten Angelegenheiten in der Betriebsstätte Aufzeichnungen über die geleisteten Arbeitsstunden zu führen. Der Beginn und die Dauer eines Durchrechnungszeitraumes sind festzuhalten.
 (2) Ist - insbesondere bei gleitender Arbeitszeit - vereinbart, daß die Arbeitszeitaufzeichnungen vom Arbeitnehmer zu führen sind, so hat der Arbeitgeber den Arbeitnehmer zur ordnungsgemäßen Führung dieser Aufzeichnungen anzuleiten. Nach Ende der Gleitzeitperiode hat der Arbeitgeber sich diese Aufzeichnungen aushändigen zu lassen und zu kontrollieren. Werden die Aufzeichnungen vom Arbeitgeber durch Zeiterfassungssystem geführt, so ist dem Arbeitnehmer nach Ende der Gleitzeitperiode auf Verlangen eine Abschrift der Arbeitszeitaufzeichnungen zu übermitteln, andernfalls ist ihm Einsicht zu gewähren.
 (3) Für Arbeitnehmer, die
 - 1. ihre Arbeitszeit überwiegend außerhalb der Arbeitsstätte verbringen und
@@ -435,42 +519,40 @@ Aufzeichnungs- und Auskunftspflicht
 - 2. die Betriebsvereinbarung keine längeren Ruhepausen als das Mindestausmaß gemäß § 11 vorsieht und
 - 3. von dieser Vereinbarung nicht abgewichen wird.
 (6) Die Arbeitgeber haben dem Arbeitsinspektorat die erforderlichen Auskünfte zu erteilen und auf Verlangen Einsicht in die Aufzeichnungen über die geleisteten Arbeitsstunden zu geben.
+(7) In der Abrechnung gemäß § 78 Abs. 5 EStG 1988 sind die geleisteten Überstunden auszuweisen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12113174","since":"1997-01-01","amended_by":"BGBl. I Nr. 8/1997"} -->
+<!-- {"label":"§ 27","id":"NOR12113718","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 Behördenzuständigkeit und Verfahrensvorschriften
 § 27. (1) Die nach den Bestimmungen dieses Bundesgesetzes den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrung des Arbeitnehmerschutzes sonst berufenen Behörden wahrzunehmen.
-(2) Bescheide gemäß § 4 Abs. 4, § 5 Abs. 2, § 7 Abs. 5, § 11 Abs. 5, § 12 Abs. 2 und 4, § 14 Abs. 4 und § 16 Abs. 5 sind zu befristen, wobei die Bewilligung über das Kalenderjahr nicht hinausgehen darf.
-(3) Berufungen gegen Bescheide gemäß § 8 Abs. 4 kommt keine aufschiebende Wirkung zu.
-(4) Über Berufungen gegen Bescheide der Arbeitsinspektorate entscheidet das Bundesministerium für soziale Verwaltung, soweit es sich jedoch um Bescheide einer Berghauptmannschaft handelt, das Bundesministerium für Handel, Gewerbe und Industrie.
-(5) Die den Arbeitsinspektoraten nach den Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse sind für Fälle, die sich über den Wirkungsbereich eines Arbeitsinspektorates hinaus erstrecken, vom Bundesministerium für soziale Verwaltung, für Fälle, die sich über den Wirkungsbereich einer Berghauptmannschaft hinaus erstrecken, vom Bundesministerium für Handel, Gewerbe und Industrie wahrzunehmen.
-(6) Anzeigen gemäß § 20 Abs. 2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
+(2) Bescheide nach den Bestimmungen dieses Bundesgesetzes sind zu widerrufen, wenn die entsprechenden Voraussetzungen weggefallen sind.
+(3) Über Berufungen gegen Bescheide der Arbeitsinspektorate entscheidet der Bundesminister für Arbeit, Gesundheit und Soziales, gegen Bescheide einer Berghauptmannschaft der Bundesminister für wirtschaftliche Angelegenheiten.
+(4) Meldungen nach §§ 7 Abs. 3, 11 Abs. 8, 17 Abs. 4 und § 20 Abs. 2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12113175","since":"1997-01-01","amended_by":"BGBl. I Nr. 8/1997"} -->
+<!-- {"label":"§ 28","id":"NOR12113719","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 § 28. (1) Arbeitgeber und deren Bevollmächtigte, die
-- 1. Arbeitnehmer über die Höchstgrenzen der täglichen oder wöchentlichen Arbeitszeit gemäß § 2 Abs. 2, § 4 Abs. 9, § 4a Abs. 3 oder 4, § 5 Abs. 1 oder 1a, § 5a Abs. 1 in Verbindung mit § 8 Abs. 5, § 5a Abs. 3, § 7 Abs. 1, 3 oder 4, § 8 Abs. 1 oder 2, § 9, § 18 Abs. 2 oder 3, oder § 19a hinaus einsetzen;
-- 2. Arbeitnehmer mit gemäß § 6 Abs. 2, § 7 Abs. 1 bis 3, § 8, oder § 19a unzulässiger Überstundenarbeit beschäftigen;
-- 3. Ruhepausen oder Kurzpausen gemäß § 11 Abs. 1, 3 oder 4 nicht gewähren;
-- 4. die tägliche Ruhezeit gemäß § 12 Abs. 1, 2a oder 2b oder § 19a nicht gewähren;
-- 5. die Meldepflichten gemäß § 11 Abs. 8 oder 10 oder § 20 Abs. 2, die Auflagepflichten gemäß § 24, die Aushangpflicht gemäß § 25, die Aufzeichnungspflichten gemäß § 26 Abs. 1, 2, 4 oder 5 oder die Auskunfts- und Einsichtspflichten gemäß § 26 Abs. 6 verletzen;
-- 6. Verordnungen gemäß § 12 Abs. 4, § 21 oder § 23 übertreten oder
-- 7. Bescheide gemäß § 4 Abs. 4, § 5 Abs. 2, § 7 Abs. 5, § 11 Abs. 5 oder 6 oder § 12 Abs. 2 oder 4 nicht einhalten,
+- 1. Arbeitnehmer über die Höchstgrenzen der täglichen oder wöchentlichen Arbeitszeit gemäß § 2 Abs. 2, § 7, § 8 Abs. 1, 2 oder 4, § 9, § 18 Abs. 2 oder 3, § 19a oder § 20a Abs. 2 Z 1 hinaus einsetzen;
+- 2. Ruhepausen oder Kurzpausen gemäß § 11 Abs. 1, 3, 4 oder 5 nicht gewähren;
+- 3. die tägliche Ruhezeit gemäß § 12 Abs. 1 bis 2b, § 19a, § 20a Abs. 2 Z 2 oder § 20b Abs. 4 nicht gewähren;
+- 4. die Meldepflichten an das Arbeitsinspektorat gemäß § 7 Abs. 3, § 11 Abs. 8 oder 10 oder § 20 Abs. 2, die Auflagepflichten gemäß § 24, die Aushangpflicht gemäß § 25, die Aufzeichnungspflichten gemäß § 26 Abs. 1 bis 5 oder die Auskunfts- und Einsichtspflichten gemäß § 26 Abs. 6 verletzen;
+- 5. Verordnungen gemäß § 12 Abs. 4, § 21 oder § 23 übertreten oder
+- 6. Bescheide gemäß § 4 Abs. 1, § 5 Abs. 3, § 11 Abs. 1, 5 und 6 oder § 12 Abs. 4 nicht einhalten,
+- 7. Arbeitnehmer entgegen § 20a Abs. 1 zur Rufbereitschaft heranziehen oder den Ausgleich gemäß § 20a Abs. 2 Z 1 nicht gewähren,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, von der Berghauptmannschaft mit einer Geldstrafe von 300 S bis 6 000 S zu bestrafen.
 (1a) Arbeitgeber und deren Bevollmächtigte, die
 - 1. die tägliche Ruhezeit gemäß § 15a oder § 15b Abs. 2 und 3 nicht gewähren;
 - 2. die tägliche Ruhezeit gemäß Art. 8 Abs. 1, 2, 6 oder 7 oder Art. 9 der Verordnung (EWG) Nr. 3820/85 nicht gewähren;
-- 3. Lenker über die gemäß § 14 Abs. 2 oder 3 zulässige Lenkzeit hinaus einsetzen,
+- 3. Lenker über die gemäß § 14a Abs. 1 und 2 zulässige Lenkzeit hinaus einsetzen;
 - 4. Lenker über die gemäß Art. 6 Abs. 1 Unterabsatz 1 oder Abs. 2 der Verordnung (EWG) Nr. 3820/85 , zulässige Lenkzeit hinaus einsetzen;
 - 5. Lenkpausen gemäß § 15 Abs. 1 bis 4 nicht gewähren;
 - 6. Lenkpausen gemäß Art. 7 Abs. 1, 2 oder 4 der Verordnung (EWG) Nr. 3820/85 nicht gewähren;
 - 7. Lenker über die gemäß § 16 Abs. 2 bis 4 zulässige Einsatzzeit hinaus einsetzen;
 - 8. die Pflichten betreffend das Fahrtenbuch gemäß § 17 Abs. 1 und 2 verletzen,
 - 9. die Pflichten betreffend den Linienfahrplan und den Arbeitszeitplan gemäß Art. 14 Abs. 1 bis 6 der Verordnung (EWG) Nr. 3820/85 verletzen;
-- 10. Verordnungen gemäß § 15e Abs. 1 oder § 17 Abs. 3 oder Regierungsübereinkommen gemäß § 15e Abs. 2 übertreten oder
-- 11. Bescheide gemäß § 14 Abs. 4, § 16 Abs. 5 oder § 17 Abs. 4 nicht einhalten,
+- 10. Verordnungen gemäß § 15e Abs. 1 oder § 17 Abs. 3 oder Regierungsübereinkommen gemäß § 15e Abs. 2 übertreten. (Anm.: richtig: Beistrich)
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, von der Berghauptmannschaft mit einer Geldstrafe von 1 000 S bis 25 000 S zu bestrafen.
 (1b) Arbeitgeber und deren Bevollmächtigte, die
 - 1. die Pflichten gemäß § 15d Satz 2 oder gemäß Art. 12 Satz 2 der Verordnung (EWG) Nr. 3820/85 verletzen oder
@@ -531,35 +613,26 @@ S. 415/1944.
 **Außerkrafttreten von Ausnahmegenehmigungen**
 § 31. Bescheide, die auf Grund von durch dieses Bundesgesetz außer Kraft gesetzten Arbeitszeitvorschriften erlassen wurden, verlieren spätestens mit dem Ablauf von drei Monaten nach dem Inkrafttreten dieses Bundesgesetzes ihre Wirksamkeit.
 
-## § 32
-<!-- {"label":"§ 32","id":"NOR12095951","since":"1975-01-06"} -->
-
-Weitergelten von Arbeitnehmerschutzvorschriften
-§ 32. (1) Soweit § 33 Abs. 2 Z 4 des Bundesgesetzes über die Beschäftigung von Kindern und Jugendlichen, BGBl. Nr. 146/1948, nicht anderes bestimmt, bleiben die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes geltenden Bestimmungen der
-- a) Glashüttenverordnung vom 23. Dezember 1938, Deutsches RGBl. I
-S. 1961 (GBl. f. d. LÖ. Nr. 1003/1939), in der Fassung der Verordnung vom 13. September 1940, Deutsches RGBl. I S. 1246,
-- b) Verordnung über die Herstellung, Verpackung, Lagerung und Einfuhr von Thomasmehl vom 30. Jänner 1931, Deutsches RGBl. I
-S. 17, in der Fassung der Verordnung vom 30. September 1931, Deutsches RGBl. I S. 525 (GBl. f. d. LÖ. Nr. 1436/1939), als Bundesgesetze vorläufig in Geltung.
-Die unter lit a und lit b genannten Vorschriften treten je mit dem Zeitpunkt außer Kraft, zu dem die darin geregelten Angelegenheiten auf Grund bestehender bundesgesetzlicher Vorschriften durch Verordnung geregelt werden. Die betreffenden Verordnungen haben das Außerkrafttreten der unter lit a und lit b bezeichneten Vorschriften festzustellen.
-(2) Die Bestimmungen der Nr. 54 erster bis dritter Satz der Ausführungsverordnung zur Arbeitszeitordnung vom 12. Dezember 1938, Deutsches RGBl. I S. 1799 (GBl. f. d. LÖ. Nr. 667/1939), bleiben als Bundesgesetz bis zu dem Zeitpunkt vorläufig in Geltung, in dem die betreffende Angelegenheit durch Verordnung gemäß § 17 Abs. 3 dieses Bundesgesetzes geregelt worden ist. Diese Verordnung hat das Außerkrafttreten der angeführten Bestimmungen der Nr. 54 der Ausführungsverordnung festzustellen.
-
 ## § 32a
-<!-- {"label":"§ 32a","id":"NOR12095952","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 32a","id":"NOR12113720","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
-Verweisungen
-§ 32a. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
-(2) Soweit in diesem Bundesgesetz auf Rechtsvorschriften der EG verwiesen wird, sind diese in der gemäß Anhang XIII des Abkommens über den Europäischen Wirtschaftsraum nach Maßgabe von Protokoll über horizontale Anpassungen für Österreich jeweils geltenden Fassung anzuwenden.
+**Verweisungen**
+§ 32a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 32b
-<!-- {"label":"§ 32b","id":"NOR12113177","since":"1997-01-01","amended_by":"BGBl. I Nr. 8/1997"} -->
+<!-- {"label":"§ 32b","id":"NOR12113721","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
-§ 32b. Kollektivverträge, die sich auf die Regelungen einzelner Arbeitsbedingungen beschränken und deren Wirkungsbereich sich fachlich auf die überwiegende Anzahl der Wirtschaftszweige und räumlich auf das ganze Bundesgebiet erstreckt, gelten nicht als Kollektivverträge im Sinne der §§ 5 Abs. 2, 14 Abs. 4 und 16 Abs. 5.
+§ 32b. Kollektivverträge, die sich auf die Regelungen einzelner Arbeitsbedingungen beschränken und deren Wirkungsbereich sich fachlich auf die überwiegende Anzahl der Wirtschaftszweige und räumlich auf das ganze Bundesgebiet erstreckt, gelten nicht als Kollektivverträge im Sinne des § 14 Abs. 2, § 14a Abs. 1 und 2, § 15 Abs. 4 sowie § 16 Abs. 3 und 4.
 
 ## § 32c
-<!-- {"label":"§ 32c","id":"NOR12095964","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 32c","id":"NOR12113722","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
 
 Übergangsbestimmungen
-§ 32c. Auf Lenker von Kraftfahrzeugen, die auf Grund der Ausnahmebestimmung des Art. II Abs. 1 der 15. Kraftfahrgesetz-Novelle, BGBl. Nr. 456/1993, noch nicht mit einem Kontrollgerät im Sinne der Verordnung (EWG) Nr. 3821/85 ausgerüstet sind, ist § 28 Abs. 1b Z 2 bis zum 31. Dezember 1994 nicht anzuwenden.
+§ 32c. (1) Auf Lenker von Kraftfahrzeugen, die auf Grund der Ausnahmebestimmung des Art. II Abs. 1 der 15. Kraftfahrgesetz-Novelle, BGBl. Nr. 456/1993, noch nicht mit einem Kontrollgerät im Sinne der Verordnung (EWG) Nr. 3821/85 ausgerüstet sind, ist § 28 Abs. 1b Z 2 bis zum 31. Dezember 1994 nicht anzuwenden.
+(2) Für die am 1. Mai 1997 anhängigen Verwaltungsverfahren der Arbeitsinspektorate und für rechtskräftige Bescheide in Angelegenheiten, die nach den Änderungen durch das Bundesgesetz, BGBl. I Nr. 46/1997, nicht mehr der Arbeitsinspektion zugewiesen sind, sowie Bescheide gemäß § 17 Abs. 4 gilt folgendes:
+- 1. Rechtskräftige Bescheide gemäß §§ 5 Abs. 2, 7 Abs. 5, 11 Abs. 5, 12 Abs. 2, 14 Abs. 4 und 16 Abs. 5 in der Fassung vor den Änderungen durch das Bundesgesetz BGBl. I Nr. 46/1997 bleiben unberührt.
+- 2. Anhängige Verwaltungsverfahren gemäß § 7 Abs. 5 sind nach der neuen Rechtslage weiterzuführen. Anhängige Verwaltungsverfahren gemäß §§ 5 Abs. 2, 8 Abs. 4, 11 Abs. 5, 12 Abs. 2, 14 Abs. 4 und 16 Abs. 5 sind einzustellen.
+- 3. Die durch Bescheid des Bundesministers für Arbeit, Gesundheit und Soziales gemäß § 17 Abs. 4 in der Fassung vor den Änderungen durch das Bundesgesetz BGBl. I Nr. 46/1997 zugelassenen Nachweise gelten als geeigneter Nachweis im Sinne des § 17 Abs. 4. Eine Übermittlung an das Arbeitsinspektorat gemäß § 17 Abs. 4 vierter Satz kann entfallen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12113723","since":"1997-04-25","amended_by":"BGBl. I Nr. 46/1997"} -->
