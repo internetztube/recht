@@ -351,6 +351,14 @@ Die Nachtzeit (§ 100 ZPO., § 30 EO.) umfaßt die Stunden von 22 bis 6 Uhr.
 (2) Bei der Beurteilung, ob eine Eingabe den Vorschriften des § 58 oder anderen Formvorschriften genügt, soll sich das Gericht von Kleinlichkeit fernhalten und vor Augen halten, daß der Zweck dieser Vorschriften ist, den Dienstbetrieb zu erleichtern, nicht ihn zu erschweren.
 (3) Die Behebung der Formgebrechen von Schriftsätzen, die im Rechtsmittelverfahren überreicht werden, ist sogleich vom Gericht I. Instanz zu veranlassen. Insbesondere sind vor der Vorlage die erforderlichen Vollmachten und sonstigen Beilagen beizuschaffen (§ 179 Abs. 4).
 
+## § 60
+<!-- {"label":"§ 60","id":"NOR12003905","since":"1954-09-25","amended_by":"BGBl. Nr. 95/1954"} -->
+
+**§ 60. Telegraphische Eingaben.**
+(1) Telegraphische Eingaben (§ 89 Abs. 2 GOG., § 6 StPO.) müssen in der sonst für Eingaben vorgeschriebenen Form mit Schriftsatz wiederholt werden, worin die telegraphische Eingabe bestätigt, allenfalls ergänzt wird; insbesondere kann dem Erfordernisse der Unterschrift durch die nachträgliche schriftliche Erklärung, mit dem Inhalte des Telegrammes einverstanden zu sein, genügt werden. Vor Einlangen dieses Schriftsatzes dürfen Beschlüsse, die die Rechte anderer Parteien berühren, nicht erlassen werden.
+(2) (Anm.: Aufgehoben durch VfGH, BGBl. Nr. 95/1954)
+(3) (Anm.: Aufgehoben durch VfGH, BGBl. Nr. 95/1954)
+
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12003907","since":"1953-01-01"} -->
 
