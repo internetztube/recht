@@ -119,6 +119,11 @@ Der häusliche Unterricht unterliegt keiner solchen Beschränkung.
 Für den Religionsunterricht in den Schulen ist von der betreffenden Kirche oder Religionsgesellschaft Sorge zu tragen.
 Dem Staate steht rücksichtlich des gesammten Unterrichts- und Erziehungswesens das Recht der obersten Leitung und Aufsicht zu.
 
+## Art. 17a
+<!-- {"label":"Art. 17a","id":"NOR12010327","since":"1982-06-16","amended_by":"BGBl. Nr. 262/1982"} -->
+
+Artikel 17a. Das künstlerische Schaffen, die Vermittlung von Kunst sowie deren Lehre sind frei.
+
 ## Art. 18
 <!-- {"label":"Art. 18","id":"NOR12000057","since":"1867-12-23"} -->
 
