@@ -131,11 +131,67 @@ Vorschuß und Geldaushilfe
 (3) Wenn besonders berücksichtigungswürdige Gründe vorliegen, können auch ein höherer Vorschuß und längere Rückzahlungsfristen bewilligt werden. Zur Gewährung eines Vorschusses, der die Höhe des dreifachen Monatsbezuges übersteigt oder der binnen einem Zeitraum von mehr als vier Jahren zurückgezahlt werden soll, ist die Zustimmung des Bundesministeriums für Finanzen erforderlich.
 (4) Ist der Beamte unverschuldet in Notlage geraten oder liegen sonst berücksichtigungswürdige Gründe vor, so kann ihm auch eine Geldaushilfe gewährt werden.
 
+## § 31
+<!-- {"label":"§ 31","id":"NOR12098077","since":"1977-06-01","amended_by":"BGBl. Nr. 318/1977"} -->
+
+Erreichung eines höheren Gehaltes
+§ 31. Der Beamte der Allgemeinen Verwaltung erreicht einen höheren Gehalt durch
+Vorrückung (§§ 8 und 10),
+Zeitvorrückung (§ 32),
+Beförderung (§ 33),
+Überstellung in eine höhere Verwendungsgruppe (§ 12a Abs. 1 bis 4 und § 34) und Neufestsetzung der besoldungsrechtlichen Stellung (§ 12a Abs. 5).
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12098078","since":"1977-06-01"} -->
+
+§ 35. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr. 318/1977)
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12098079","since":"1977-06-01"} -->
+
+§ 36. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr.318/1977)
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12098080","since":"1977-06-01"} -->
+
+§ 37. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr.318/1977)
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12098084","since":"1977-06-01"} -->
+
+§ 53. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr.318/1977)
+
+## § 62
+<!-- {"label":"§ 62","id":"NOR12098085","since":"1977-06-01","amended_by":"BGBl. Nr. 318/1977"} -->
+
+Überstellung
+§ 62. Wird ein Beamter des Schulaufsichtsdienstes zum Lehrer ernannt, so ist er bei der Überstellung so zu behandeln, als ob er bei der Ernennung zum Beamten des Schulaufsichtsdienstes zum Lehrer der Verwendungsgruppe L 1 ernannt worden oder in dieser Verwendungsgruppe geblieben wäre. Wird ein Beamter des Schulaufsichtsdienstes in die Verwendungsgruppe der Lehrer überstellt, in der er sich vor seiner Ernennung befunden hat, so gebührt ihm jedenfalls die Gehaltsstufe und allfällige Dienstalterszulage, die er erreicht hätte, wenn er in seiner Verwendungsgruppe als Lehrer geblieben wäre.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12098086","since":"1977-06-01","amended_by":"BGBl. Nr. 318/1977"} -->
+
+§ 63. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr.318/1977)
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12098087","since":"1977-06-01","amended_by":"BGBl. Nr. 318/1977"} -->
+
+§ 64. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr.318/1977)
+
 ## § 67
 <!-- {"label":"§ 67","id":"NOR12094258","since":"1956-02-01"} -->
 
 Dienstzulagen
 § 67. Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2, die mit der Schulaufsicht für ein ganzes Bundesland betraut sind, ohne einem Landesschulinspektor unterstellt zu sein, gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage, deren Höhe vom Bundesministerium für Unterricht im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen nach Maßgabe ihres Aufgabenkreises festgesetzt wird. Diese Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Beamten und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), der dem Beamten gebühren würde, wenn er zum Beamten der Verwendungsgruppe S 1 ernannt worden wäre, nicht übersteigen.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR12098088","since":"1977-06-01"} -->
+
+§ 69. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr.318/1977)
+
+## § 70
+<!-- {"label":"§ 70","id":"NOR12098089","since":"1977-06-01"} -->
+
+§ 70. (Anm.: Aufgehoben durch das Bundesgesetz BGBl. Nr.318/1977)
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12096054","since":"1970-09-01","amended_by":"BGBl. Nr. 245/1970"} -->
