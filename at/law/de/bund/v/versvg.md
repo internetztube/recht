@@ -1312,10 +1312,10 @@ language_status: "official"
 (4) In der Pflegekrankenversicherung ist der Versicherer verpflichtet, im Fall der Pflegebedürftigkeit die Aufwendungen, die für die Pflege der versicherten Person entstehen, im vereinbarten Umfang zu ersetzen (Pflegekostenversicherung) oder das vereinbarte Tagegeld zu leisten (Pflegetagegeldversicherung).
 
 ## § 178c
-<!-- {"label":"§ 178c","id":"NOR12037713","since":"1994-09-01","amended_by":"BGBl. Nr. 509/1994"} -->
+<!-- {"label":"§ 178c","id":"NOR12038777","since":"1996-09-01","amended_by":"BGBl. Nr. 447/1996"} -->
 
 § 178c. (1) Sagt der Versicherer allgemein zu, bestimmte medizinische Leistungen zur Gänze zu vergüten (Kostendeckungszusage), so endet die Wirksamkeit dieser Zusage nicht vor ihrem schriftlichen Widerruf. Die Zusage hat die Angabe zu umfassen, zu welchem Termin sie frühestens widerrufen werden kann; unterläßt der Versicherer diese Angabe, so kann er die Kostendeckungszusage vor Ablauf zweier Jahre nicht widerrufen.
-(2) Der Widerruf der Kostendeckungszusage wird nach Ablauf von drei Monaten wirksam. Ein Widerruf ist für solche stationären Heilbehandlungen ohne Wirkung, die vor dem Wirksamwerden der entsprechenden Mitteilung des Versicherers begonnen haben.
+(2) Der Widerruf der Kostendeckungszusage wird nach Ablauf von drei Wochen wirksam. Ein Widerruf ist für solche stationären Heilbehandlungen ohne Wirkung, die vor dem Wirksamwerden der entsprechenden Mitteilung des Versicherers begonnen haben.
 
 ## § 178d
 <!-- {"label":"§ 178d","id":"NOR12037714","since":"1994-09-01","amended_by":"BGBl. Nr. 509/1994"} -->
