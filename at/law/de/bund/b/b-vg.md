@@ -255,10 +255,10 @@ Artikel 29. (1) Der Bundespräsident kann den Nationalrat auflösen, er darf die
 (3) Nach einer gemäß Absatz 2 erfolgten Auflösung sowie nach Ablauf der Zeit, für die der Nationalrat gewählt ist, dauert die Gesetzgebungsperiode bis zum Tag, an dem der neugewählte Nationalrat zusammentritt.
 
 ## Art. 30
-<!-- {"label":"Art. 30","id":"NOR12002704","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 30","id":"NOR12006072","since":"1961-07-01","amended_by":"BGBl. Nr. 155/1961"} -->
 
 Artikel 30. (1) Der Nationalrat wählt aus seiner Mitte den Präsidenten, den zweiten und dritten Präsidenten.
-(2) Die Geschäfte des Nationalrates werden auf Grund eines besonderen Gesetzes und einer im Rahmen dieses Gesetzes vom Nationalrat zu beschließenden autonomen Geschäftsordnung geführt. Das Gesetz über die Geschäftsordnung kann nur bei Anwesenheit der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
+(2) Die Geschäfte des Nationalrates werden auf Grund eines besonderen Bundesgesetzes geführt. Das Bundesgesetz, betreffend die Geschäftsordnung des Nationalrates, kann nur bei Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
 (3) Die Ernennung der Angestellten der Kanzlei des Präsidenten des Nationalrates steht dem Präsidenten des Nationalrates zu.
 
 ## Art. 31
@@ -392,16 +392,18 @@ Artikel 50. (1) Alle politischen Staatsverträge, andere nur, sofern sie gesetz�
 (2) Auf Beschlüsse des Nationalrates über die Genehmigung von Staatsverträgen werden die Bestimmungen des Artikels 42, Absatz 1 bis 4, und, wenn durch den Staatsvertrag ein Verfassungsgesetz geändert wird, die Bestimmungen des Artikels 44, Absatz 1 sinngemäß angewendet.
 
 ## Art. 51
-<!-- {"label":"Art. 51","id":"NOR12002725","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 51","id":"NOR12006073","since":"1961-07-01","amended_by":"BGBl. Nr. 155/1961"} -->
 
-Artikel 51. (1) Dem Nationalrat ist spätestens zehn Wochen vor Ablauf des Finanzjahres von der Bundesregierung ein Voranschlag der Einnahmen und Ausgaben des Bundes für das folgende Finanzjahr vorzulegen.
+Artikel 51. (1) Dem Nationalrat ist spätestens zehn Wochen vor Ablauf des Finanzjahres von der Bundesregierung ein Voranschlag der Einnahmen und Ausgaben des Bundes für das folgende Finanzjahr vorzulegen. Sein Inhalt darf nicht vor Beginn der Beratung im Nationalrat veröffentlicht werden.
 (2) Bundesausgaben, die im Bundesfinanzgesetz oder in einem Sondergesetz nicht vorgesehen sind, bedürfen vor ihrer Vollziehung der verfassungsmäßigen Genehmigung des Nationalrates, die vom Bundesminister für Finanzen einzuholen ist. Bei Gefahr im Verzug darf eine solche Bundesausgabe, sofern sie 1,000.000 S nicht übersteigt, mit Zustimmung des Hauptausschusses des Nationalrates vollzogen werden; die Genehmigung des Nationalrates ist nachträglich anzusprechen.
-(3) Wird der von der Bundesregierung zeitgerecht (Absatz 1) dem Nationalrat vorgelegte Bundesvoranschlagsentwurf vom Nationalrat nicht vor Ablauf des Finanzjahres verfassungsmäßig genehmigt und bis dahin auch keine vorläufige Vorsorge durch Bundesgesetz getroffen, so sind in den ersten zwei Monaten des folgenden Finanzjahres die Steuern, Abgaben und Gefälle nach den bestehenden Vorschriften einzuheben und die Bundesausgaben auf Rechnung der gesetzlich festzustellenden Kredite mit Ausnahme von Ausgaben, die im letzten Bundesfinanzgesetz ihrer Art nach nicht besonders vorgesehen waren, zu bestreiten. Die Höchstgrenze der zulässigen Bundesausgaben bilden die in dem dem Nationalrat vorgelegten Bundesvoranschlagsentwurf enthaltenen Ausgabenkredite, wobei für jeden Monat ein Zwölftel dieser Kredite als Grundlage zu dienen hat. Die zur Erfüllung rechtsverbindlicher Verpflichtungen erforderlichen Ausgaben sind nach Maßgabe ihrer Fälligkeit zu bestreiten. Die Besetzung von Dienstposten erfolgt gleichfalls auf Grund des dem Nationalrat vorgelegten Entwurfes des Bundesfinanzgesetzes. Im übrigen bleiben die Bestimmungen des letzten Bundesfinanzgesetzes, soweit sie nicht Gebarungsziffern betreffen, sinngemäß auch für die erwähnten zwei Monate in Kraft.
+(3) Wird der von der Bundesregierung zeitgerecht (Absatz 1) dem Nationalrat vorgelegte Bundesvorschlagsentwurf vom Nationalrat nicht vor Ablauf des Finanzjahres verfassungsmäßig genehmigt und bis dahin auch keine vorläufige Vorsorge durch Bundesgesetz getroffen, so sind in den ersten zwei Monaten des folgenden Finanzjahres die Steuern, Abgaben und Gefälle nach den bestehenden Vorschriften einzuheben und die Bundesausgaben auf Rechnung der gesetzlich festzustellenden Kredite mit Ausnahme von Ausgaben, die im letzten Bundesfinanzgesetz ihrer Art nach nicht besonders vorgesehen waren, zu bestreiten. Die Höchstgrenze der zulässigen Bundesausgaben bilden die in dem dem Nationalrat vorgelegten Bundesvoranschlagsentwurf enthaltenen Ausgabenkredite, wobei für jeden Monat ein Zwölftel dieser Kredite als Grundlage zu dienen hat. Die zur Erfüllung rechtsverbindlicher Verpflichtungen erforderlichen Ausgaben sind nach Maßgabe ihrer Fälligkeit zu bestreiten. Die Besetzung von Dienstposten erfolgt gleichfalls auf Grund des dem Nationalrat vorgelegten Entwurfes des Bundesfinanzgesetzes. Im übrigen bleiben die Bestimmungen des letzten Bundesfinanzgesetzes, sie nicht Gebarungsziffern betreffen, sinngemäß auch für die erwähnten zwei Monate in Kraft.
 
 ## Art. 52
-<!-- {"label":"Art. 52","id":"NOR12002726","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+<!-- {"label":"Art. 52","id":"NOR12006074","since":"1961-07-01","amended_by":"BGBl. Nr. 155/1961"} -->
 
-Artikel 52. Der Nationalrat und der Bundesrat sind befugt, die Geschäftsführung der Bundesregierung zu überprüfen, deren Mitglieder über alle Gegenstände der Vollziehung zu befragen und alle einschlägigen Auskünfte zu verlangen sowie ihren Wünschen über die Ausübung der Vollziehung in Entschließungen Ausdruck zu geben.
+Artikel 52. (1) Der Nationalrat und der Bundesrat sind befugt, die Geschäftsführung der Bundesregierung zu überprüfen, deren Mitglieder über alle Gegenstände der Vollziehung zu befragen und alle einschlägigen Auskünfte zu verlangen sowie ihren Wünschen über die Ausübung der Vollziehung in Entschließungen Ausdruck zu geben.
+(2) Jedes Mitglied des Nationalrates und des Bundesrates ist befugt, in den Sitzungen des Nationalrates oder des Bundesrates kurze mündliche Anfragen an die Mitglieder der Bundesregierung zu richten.
+(3) Die nähere Regelung hinsichtlich des Fragerechtes wird durch das Bundesgesetz, betreffend die Geschäftsordnung des Nationalrates, sowie durch die Geschäftsordnung des Bundesrates getroffen.
 
 ## Art. 53
 <!-- {"label":"Art. 53","id":"NOR12002727","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -865,12 +867,12 @@ Artikel 120. (1) Die Festsetzung der weiteren Grundsätze für die Organisation 
 - 8. Bau- und Feuerpolizei.
 
 ## Art. 121
-<!-- {"label":"Art. 121","id":"NOR12003717","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
+<!-- {"label":"Art. 121","id":"NOR12006075","since":"1961-07-01","amended_by":"BGBl. Nr. 155/1961"} -->
 
 Fünftes Hauptstück.
 Rechnungs- und Gebarungskontrolle.
 Artikel 121. (1) Zur Überprüfung der Gebarung des Bundes, der Länder, der Gemeindeverbände, der Gemeinden und anderer durch Gesetz bestimmter Rechtsträger ist der Rechnungshof berufen.
-(2) Der Rechnungshof verfaßt den Bundesrechnungsabschluß und legt ihn dem Nationalrat vor.
+(2) Der Rechnungshof verfaßt den Bundesrechnungsabschluß und legt ihn dem Nationalrat vor. Der Inhalt des Bundesrechnungsabschlusses darf nicht vor Beginn der Beratung im Nationalrat veröffentlicht werden.
 (3) Alle Urkunden über Finanzschulden des Bundes sind, soweit sich aus ihnen eine Verpflichtung des Bundes ergibt, vom Präsidenten des Rechnungshofes, in dessen Verhinderung von seinem Stellvertreter, gegenzuzeichnen. Die Gegenzeichnung gewährleistet lediglich die Gesetzmäßigkeit der Schuldaufnahme und die ordnungsmäßige Eintragung in das Hauptbuch der Staatsschuld.
 
 ## Art. 122
@@ -925,9 +927,9 @@ Artikel 126b. (1) Der Rechnungshof hat die gesamte Staatswirtschaft des Bundes, 
 Artikel 126c. Der Rechnungshof ist befugt, die Gebarung der Träger der Sozialversicherung zu überprüfen.
 
 ## Art. 126d
-<!-- {"label":"Art. 126d","id":"NOR12003726","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
+<!-- {"label":"Art. 126d","id":"NOR12006077","since":"1961-07-01","amended_by":"BGBl. Nr. 155/1961"} -->
 
-Artikel 126d. (1) Der Rechnungshof erstattet dem Nationalrat über seine Tätigkeit jährlich spätestens bis zur ersten Sitzung der Herbsttagung Bericht. Überdies kann der Rechnunshof über einzelne Wahrnehmungen jederzeit unter allfälliger Antragstellung an den Nationalrat berichten. Der Rechnungshof hat jeden Bericht gleichzeitig mit der Vorlage an den Nationalrat dem Bundeskanzler mitzuteilen. Der Jahrestätigkeitsbericht des Rechnungshofes ist nach Vorlage an den Nationalrat zu veröffentlichen.
+Artikel 126d. (1) Der Rechnungshof erstattet dem Nationalrat über seine Tätigkeit jährlich spätestens bis zur ersten Sitzung der Herbsttagung Bericht. Überdies kann der Rechnunshof über einzelne Wahrnehmungen jederzeit unter allfälliger Antragstellung an den Nationalrat berichten. Der Rechnungshof hat jeden Bericht gleichzeitig mit der Vorlage an den Nationalrat dem Bundeskanzler mitzuteilen. Der Jahrestätigkeitsbericht des Rechnungshofes ist zu veröffentlichen; eine Veröffentlichung seines Inhaltes darf jedoch nicht vor Beginn der Beratung im Nationalrat erfolgen.
 (2) Für die Verhandlung der Berichte des Rechnungshofes wird im Nationalrat ein ständiger Ausschuß eingesetzt. Bei der Einsetzung ist der Grundsatz der Verhältniswahl einzuhalten. Der Ausschuß hat die Verhandlung jedes Berichtes binnen sechs Wochen durchzuführen. Dann erstattet er dem Nationalrat Bericht.
 
 ## Art. 127
