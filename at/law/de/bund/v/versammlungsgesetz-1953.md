@@ -115,12 +115,13 @@ language_status: "official"
 § 19. Übertretungen dieses Gesetzes sind, insofern darauf das allgemeine Strafgesetz keine Anwendung findet, von der Bezirksverwaltungsbehörde, im Amtsgebiet einer Bundespolizeibehörde aber von dieser Behörde, mit Arrest bis zu sechs Wochen oder mit Geldstrafe bis zu 360 Euro zu ahnden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12004668","since":"1953-08-08"} -->
+<!-- {"label":"§ 20","id":"NOR40034328","since":"2002-08-14","amended_by":"BGBl. I Nr. 127/2002"} -->
 
-§ 20. Das Bundesministerium für Inneres ist mit dem Vollzug dieses Gesetzes betraut.
+§ 20. Mit der Vollziehung dieses Bundesgesetzes, ausgenommen des § 19a, ist der Bundesminister für Inneres betraut; mit der Vollziehung des § 19a ist der Bundesminister für Justiz betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40021201","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 21","id":"NOR40034329","since":"2002-08-14","amended_by":"BGBl. I Nr. 127/2002"} -->
 
 § 21. (1) § 18 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Juli 1996 in Kraft.
 (2) § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
+(3) Die §§ 9, 9a, 19 und 19a in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2002 treten mit 1. September 2002 in Kraft.
