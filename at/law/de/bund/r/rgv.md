@@ -321,6 +321,7 @@ Dienstverrichtungen im Dienstort
 - b) die Tagesgebühr nach Abs.2, wenn die Dauer der Abwesenheit vom Wohnort zwölf Stunden übersteigt; übersteigt die Dauer der Abwesenheit acht Stunden, so gebühren zwei Drittel dieser Tagesgebühr, übersteigt die Dauer der Abwesenheit fünf Stunden, so gebührt ein Drittel dieser Tagesgebühr. Die sich bei der Teilung ergebenden Beträge werden auf durchS 0,10 teilbare Beträge aufgerundet. Als Abwesenheit vom Wohnort gilt die Zeit zwischen der fahrplanmäßigen Abfahrt des Massenbeförderungsmittels im Wohnort und der tatsächlichen Ankunft des Massenbeförderungsmittels im Wohnort.
 (4) Erkrankt oder stirbt der Beamte während der Dienstzuteilung, so finden sinngemäß die Bestimmungen des §14 Abs.2 und 3 Anwendung.
 (5) Wird der Beamte einer in seinem Wohnort gelegenen Dienststelle zugeteilt, so hat er weder auf eine Reisekostenvergütung noch auf die in den Abs.1 und 2 angeführten Gebühren einen Anspruch.
+(6) Im Falle einer Dienstzuteilung gemäß §38a Abs.1 des Beamten-Dienstrechtsgesetzes1979 (BDG1979), BGBl. Nr.333, sind die aus diesem Grund anfallenden Reisegebühren vom anfordernden Ressort zu tragen.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12108006","since":"1994-04-01","amended_by":"BGBl. Nr. 665/1994"} -->
@@ -403,11 +404,12 @@ in der Gebührenstufe ein Betrag von
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12109190","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
-ABSCHNITT VII
-Versetzung
-§27. (1) Der Beamte, der an einen anderen Dienstort versetzt wird, hat nach Maßgabe der Bestimmungen dieses Abschnittes Anspruch auf Ersatz der Kosten, die mit der Übersiedlung vom bisherigen Wohnort in den neuen Wohnort verbunden sind (Übersiedlungsgebühren). Ist der Beamte aus Anlaß des Wechsels des Dienstortes nicht in den neuen Dienstort, sondern in einen anderen Ort übersiedelt und tritt dadurch an die Stelle des Anspruches auf Trennungsgebühr der Anspruch auf Trennungszuschuß, so gebührt ihm, falls er von diesem anderen Ort innerhalb eines Zeitraumes von fünf Jahren nach der ersten Übersiedlung in den Dienstort übersiedelt, an Übersiedlungsgebühren der Reisekostenersatz (§29) und der Frachtkostenersatz (§30).
-(2) Der Anspruch auf Übersiedlungsgebühren und auf Trennungsgebühr (Trennungszuschuß) besteht nur im halben Ausmaß, wenn der Beamte die Versetzung erbeten hat. Diese Einschränkung gilt nicht, wenn sich der Beamte um einen ausgeschriebenen Dienstposten beworben hat.
+**ABSCHNITT VII**
+**Versetzung**
+§ 27. (1) Der Beamte, der an einen anderen Dienstort versetzt wird, hat nach Maßgabe der Bestimmungen dieses Abschnittes Anspruch auf Ersatz der Kosten, die mit der Übersiedlung vom bisherigen Wohnort in den neuen Wohnort verbunden sind (Übersiedlungsgebühren). Ist der Beamte aus Anlaß des Wechsels des Dienstortes nicht in den neuen Dienstort, sondern in einen anderen Ort übersiedelt und tritt dadurch an die Stelle des Anspruches auf Trennungsgebühr der Anspruch auf Trennungszuschuß, so gebührt ihm, falls er von diesem anderen Ort innerhalb eines Zeitraumes von fünf Jahren nach der ersten Übersiedlung in den Dienstort übersiedelt, an Übersiedlungsgebühren der Reisekostenersatz (§ 29) und der Frachtkostenersatz (§ 30).
+(2) Erfolgt die Versetzung von Amts wegen, ist sie während der ersten drei Monate reisegebührenrechtlich wie eine Dienstzuteilung zu behandeln.
 (3) Ein Anspruch auf Übersiedlungsgebühren besteht nicht im Falle des Diensttausches und bei der Wiedereinstellung im Ruhestand befindlicher Beamter.
+(4) Im Falle einer Versetzung gemäß § 38a Abs. 2 oder 3 BDG 1979 sind die aus diesem Grund anfallenden Reisegebühren vom anfordernden Ressort zu tragen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12093289","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
@@ -640,12 +642,19 @@ der Verkehrsabteilungen ....................... 1 260S,
 <!-- {"label":"§ 43","id":"NOR12109191","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
 Organe der Bundespolizeibehörden
-§43. Dienstverrichtungen im Dienstort begründen bei Wachebeamten und bei den rechtskundigen Beamten der Bundespolizeibehörden, die gemeinsam mit Wachebeamten eingesetzt werden, keinen Anspruch auf Reisezulage.
+§43. Dienstverrichtungen im Dienstort begründen
+- 1. bei Beamten des Exekutivdienstes,
+- 2. bei Wachebeamten und
+- 3. bei den rechtskundigen Beamten der Bundespolizeibehörden, die gemeinsam mit Beamten des Exekutivdienstes oder Wachebeamten eingesetzt werden,
+keinen Anspruch auf Reisezulage.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12109192","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
-§44. Die Bestimmungen der §§41 und 42 finden auf die Wachebeamten der Bundespolizeibehörden sinngemäß Anwendung.
+§44. Die §§41 und 42 sind
+- 1. auf die Beamten des Exekutivdienstes und
+- 2. auf die Wachebeamten
+der Bundespolizeibehörden anzuwenden.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12107836","since":"1995-01-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -821,8 +830,8 @@ Straßenbaudienst
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12109193","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
-Berufsoffiziere und Beamte der Heeresverwaltung
-§69. Für die Berufsoffiziere und die Beamten der Heeresverwaltung tritt an die Stelle des Dienstortes (§2 Abs.5) der Garnisonsort. Als im Garnisonsort gelegen sind auch die außerhalb des Gemeindegebietes der Garnison befindlichen Anlagen anzusehen, die für Zwecke der Kommandos, Truppen, Behörden und Anstalten der Garnison bestimmt sind. Das Amt für Landesverteidigung bestimmt im einzelnen, welche Anlagen zu einem Garnisonsort gehören.
+**Militärpersonen, Berufsoffiziere und Beamte der Heeresverwaltung**
+§ 69. Für Militärpersonen, Berufsoffiziere und die Beamten der Heeresverwaltung tritt an die Stelle des Dienstortes (§ 2 Abs. 5) der Garnisonsort. Als im Garnisonsort gelegen sind auch die außerhalb des Gemeindegebietes der Garnison befindlichen Anlagen anzusehen, die für Zwecke der Kommandos, Truppen, Behörden und Anstalten der Garnison bestimmt sind. Das Bundesministerium für Landesverteidigung bestimmt im einzelnen, welche Anlagen zu einem Garnisonsort gehören.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR12093326","since":"1956-02-01","amended_by":"BGBl. Nr. 54/1956"} -->
@@ -837,9 +846,9 @@ Berufsoffiziere und Beamte der Heeresverwaltung
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12109194","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
 
-§72. (1) Verläßt ein Berufsoffizier oder ein Beamter der Heeresverwaltung in einer geschlossenen Formation den Garnisonsort für länger als 24 Stunden, so erhält für je 24 Stunden der Abwesenheit als Übungsgebühr
-- a) der ledige Offizier (Beamte) die um 25vH gekürzte Tagesgebühr nach Tarif II;
-- b) der verheiratete Offizier (Beamte) die Tagesgebühr nach Tarif II,
+§72. (1) Verläßt eine Militärperson oder ein Berufsoffizier oder ein Beamter der Heeresverwaltung in einer geschlossenen Formation den Garnisonsort für länger als 24 Stunden, so erhält für je 24 Stunden der Abwesenheit als Übungsgebühr
+- a) die ledige Militärperson oder der ledige Offizier oder Beamte die um 25vH gekürzte Tagesgebühr nach Tarif II;
+- b) die verheiratete Militärperson oder der verheiratete Offizier oder Beamte die Tagesgebühr nach Tarif II,
 in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 (2) In den Fällen des Einsatzes nach §2 des Wehrgesetzes sind die Bestimmungen des Absatzes 1 mit der Maßgabe anzuwenden, daß die Gebühren von der um ein Drittel erhöhten Tagesgebühr nach Tarif II zu bemessen sind (Einsatzgebühr).
 (3) In den Fällen der Abs.1 und 2 gebührt kein Kilometergeld.
