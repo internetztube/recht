@@ -20,9 +20,9 @@ language_status: "official"
 - 1. Handelsakademie (Anlage A1)
 - 2. Handelsakademie für Berufstätige (Anlage A1B)
 - 3. Zweisprachige Handelsakademie (Anlage A2)
-- 4. (Anm.: tritt mit 1. 9. 1995 in Kraft)
-- 5. (Anm.: tritt mit 1. 9. 1995 in Kraft)
-- 6. (Anm.: tritt mit 1. 9. 1995 in Kraft)
+- 4. Aufbaulehrgang an Handelsakademien (Anlage A3)
+- 5. Kolleg an Handelsakademien (Anlage A4)
+- 6. Kolleg an Handelsakademien für Berufstätige (Anlage A4B)
 - 7. Zweisemestriger höherer Speziallehrgang für Controlling für Berufstätige (Anlage A5B)
 - 8. Zweisemestriger höherer Speziallehrgang für Marketing für Berufstätige (Anlage A6B)
 - 9. Zweisemestriger höherer Speziallehrgang für Wirtschaftssprache für Berufstätige (Anlage A7B)
@@ -33,7 +33,7 @@ language_status: "official"
 
 § 2. Für die Handelsschulen sowie deren Sonderformen werden die in den jeweils angeführten Anlagen enthaltenen Lehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen:
 - 1. Handelsschule (Anlage B1)
-- 2. (Anm.: tritt mit 1. 9. 1995 in Kraft)
+- 2. Zweisemestriger Vorbereitungslehrgang für Berufstätige für den Eintritt in den III. Jahrgang der Handelsakademie für Berufstätige (Anlage B2B)
 - 3. Einsemestriger betriebswirtschaftlicher Grundlehrgang für Körperbehinderte (Anlage B3)
 - 4. Zweisemestriger betriebswirtschaftlicher Lehrgang für Körperbehinderte (Anlage B4)
 - 5. Einsemestriger Speziallehrgang für Betriebswirtschaft für Techniker (Anlage B5)
