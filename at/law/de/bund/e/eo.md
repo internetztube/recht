@@ -942,6 +942,22 @@ Bei Zwangsverwaltung von gewerblichen Unternehmungen, Fabriksetablissements, Han
 (6) Soll nebst der bücherlichen Begründung des Rechtes die Übergabe der Liegenschaft an den betreibenden Gläubiger oder dessen Einführung in den Besitz des Rechtes stattfinden, so ist zugleich gemäß §. 349 vorzugehen.
 (Anm.: Abs. 7 gegenstandslos)
 
+## § 354
+<!-- {"label":"§ 354","id":"NOR12021305","since":"1980-04-01","amended_by":"BGBl. Nr. 120/1980"} -->
+
+**§. 354.**
+(1) Der Anspruch auf eine Handlung, die durch einen Dritten nicht vorgenommen werden kann und deren Vornahme zugleich ausschließlich vom Willen des Verpflichteten abhängt, wird dadurch vollstreckt, dass der Verpflichtete auf Antrag vom Executionsgerichte durch Geldstrafen oder durch Haft bis zur Gesammtdauer von sechs Monaten zur Vornahme der Handlung angehalten wird.
+(2) Die Exekution hat mit Androhung der für den Fall der Saumsal zu verhängenden Strafe zu beginnen; als erste Strafe darf nur eine Geldstrafe angedroht werden. Nach fruchtlosem Ablauf der in dieser Verfügung für die Vornahme der Handlung gewährten Frist ist das angedrohte Zwangsmittel auf Antrag des betreibenden Gläubigers zu vollziehen und zugleich unter jeweiliger Bestimmung einer neuerlichen Frist für die geschuldete Leistung ein stets schärferes Zwangsmittel anzudrohen. Der Vollzug desselben erfolgt nur auf Antrag des betreibenden Gläubigers.
+(Anm.: Abs. 3 aufgehoben durch Art. II Z 2, BGBl. Nr. 120/1980)
+
+## § 355
+<!-- {"label":"§ 355","id":"NOR12021306","since":"1980-04-01","amended_by":"BGBl. Nr. 120/1980"} -->
+
+Erwirkung von Duldungen und Unterlassungen.
+§ 355. (1) Die Exekution gegen den zur Unterlassung einer Handlung oder zur Duldung der Vornahme einer Handlung Verpflichteten geschieht dadurch, daß wegen eines jeden Zuwiderhandelns nach Eintritt der Vollstreckbarkeit des Exekutionstitels auf Antrag vom Exekutionsgericht anläßlich der Bewilligung der Exekution eine Geldstrafe verhängt wird. Wegen eines jeden weiteren Zuwiderhandelns hat das Exekutionsgericht auf Antrag eine weitere Geldstrafe oder eine Haft bis zur Gesamtdauer eines Jahres zu verhängen. Diese sind nach Art und Schwere des jeweiligen Zuwiderhandelns auszumessen.
+(2) Auf Antrag des betreibenden Gläubigers kann dem Verpflichteten vom Executionsgerichte die Bestellung einer Sicherheit für den durch ferneres Zuwiderhandeln entstehenden Schaden aufgetragen werden. Hiebei ist die Höhe und Art der zu leistenden Sicherheit, sowie die Zeit zu bestimmen, für welche sie zu haften hat. In Ansehung der Vollstreckung dieses Beschlusses gelten die Bestimmungen des §. 353 Absatz 2.
+(3) (Anm.: Aufgehoben durch Art. II Z 4, BGBl. Nr. 120/1980)
+
 ## § 357
 <!-- {"label":"§ 357","id":"NOR12021308","since":"1898-01-01"} -->
 
@@ -953,6 +969,12 @@ Leistet der Verpflichtete gegen die Vornahme einer Handlung, die er nach Inhalt 
 
 §. 358.
 Vor Erlassung der in den §§ 353 bis 357 angeführten gerichtlichen Entscheidungen und Verfügungen kann, sofern nicht Gefahr am Verzuge ist, der Verpflichtete einvernommen werden.
+
+## § 361
+<!-- {"label":"§ 361","id":"NOR12021312","since":"1980-04-01","amended_by":"BGBl. Nr. 120/1980"} -->
+
+**§. 361.**
+Die Haft darf nur verhängt werden, wenn der maßgebliche Sachverhalt bewiesen ist (§ 55 Abs. 2); sie darf in jeder einzelnen Strafverfügung nicht für länger als für die Dauer von zwei Monaten verhängt werden. Nach Ablauf der in der Strafverfügung angegebenen Haftzeit ist der Verpflichtete von amtswegen aus der Haft zu entlassen.
 
 ## § 365
 <!-- {"label":"§ 365","id":"NOR12021316","since":"1898-01-01"} -->
