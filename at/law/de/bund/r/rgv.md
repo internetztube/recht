@@ -986,7 +986,7 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
 § 73. Die Teilnahme an Lehrveranstaltungen (Kursen) zum Zwecke der eigenen Aus- und Fortbildung begründet nur dann einen Anspruch auf Leistungen nach diesem Bundesgesetz, wenn diese Teilnahme auf Grund eines Dienstauftrages und darüber hinaus außerhalb des Dienst- oder Wohnortes erfolgt. Wird dem Teilnehmer die Verpflegung unentgeltlich beigestellt, ist § 17 Abs. 3 anzuwenden. Wird dem Teilnehmer eine unentgeltliche Nächtigungsmöglichkeit zur Verfügung gestellt, entfällt der Anspruch auf Nächtigungsgebühr.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12116673","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 74","id":"NOR40020055","since":"2001-09-30","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 **III. HAUPTSTÜCK**
 **Vertragsbedienstete**
@@ -1036,7 +1036,8 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
     - dd) der Entlohnungsgruppe l 2a 2 ab der Entlohnungsstufe 5,
     - ee) der Entlohnungsgruppen l 1 und l pa,
   - e) Vertragslehrer des Entlohnungsschemas II L der Entlohnungsgruppen l 1 und l pa,
-  - f) Vertragsassistenten,
+    - f) aa) Vertragsassistenten und Assistenten,
+    - bb) Staff Scientists bis zur Entlohnungsstufe 6 (zweites Jahr),
   - g) Vertragsbedienstete des Entlohnungsschemas K
     - aa) der Entlohnungsgruppen k 5, k 4 und k 3 ab der Entlohnungsstufe 13,
     - bb) der Entlohnungsgruppen k 2 und k 1 ab der Entlohnungsstufe 8,
@@ -1045,14 +1046,15 @@ in beiden Fällen abzüglich des jeweils geltenden Verpflegssatzes.
     - aa) der Bewertungsgruppe v2/1 und v2/2 ab der Entlohnungsstufe 18,
     - bb) der Bewertungsgruppen v2/3 bis v2/6 in den Entlohnungsstufen 16 bis 20,
     - cc) der Bewertungsgruppe v1/1 in den Entlohnungsstufen 11 bis 16 und der Bewertungsgruppen v1/2 bis v1/4 in den Entlohnungsstufen 11 und 12,
-  - b) Vertragsdozenten bis Entlohnungsstufe 9,
+    - b) aa) Vertragsdozenten bis Entlohnungsstufe 9,
+    - bb) Staff Scientists ab der Entlohnungsstufe 6 (drittes Jahr),
 - 4. in die Gebührenstufe 3:
   - a) Vertragsbedienstete des Entlohnungsschemas v
     - aa) der Bewertungsgruppen v2/2 bis v2/6 in der Entlohnungsstufe 21,
     - bb) der Bewertungsgruppe v1/1 ab der Entlohnungsstufe 17,
     - cc) der Bewertungsgruppen v1/2 bis v1/4 ab der Entlohnungsstufe 13 und der Bewertungsgruppen v1/5 bis v1/7,
   - b) Vertragsdozenten ab der Entlohnungsstufe 10,
-  - c) Vertragsprofessoren und Rektoren.
+  - c) Vertragsprofessoren, Professoren, Rektoren und Vizerektoren.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12104837","since":"1990-01-01","amended_by":"BGBl. Nr. 447/1990"} -->
