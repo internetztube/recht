@@ -403,6 +403,12 @@ ist Voraussetzung, daß das Jahreszeugnis der zuletzt besuchten Schulstufe in ke
 (6) Die näheren Bestimmungen über den Übertritt in eine andere Schulart oder eine andere Form oder Fachrichtung einer Schulart hat der Bundesminister für Unterricht und Kunst durch Verordnung unter Bedachtnahme auf die Aufgaben und die Lehrpläne der einzelnen Schularten zu erlassen. Diese Bestimmungen sind so zu gestalten, daß allen geeigneten Schülern der Besuch der ihrer Begabung und ihrem Berufsziel entsprechenden Schulart bzw. Form und Fachrichtung einer Schulart ohne oder mit geringstem Zeitverlust möglich ist (§ 3 Abs. 1 des Schulorganisationsgesetzes).
 (7) Für die Aufnahme in eine Sonderschule nach dem Besuch einer Volks- oder Hauptschule und für die Aufnahme in die Volksschule oder die 2. bis 4. Stufe der Hauptschule nach dem Besuch einer Sonderschule mit eigenem Lehrplan hat die Schulbehörde im Verfahren nach § 8 bzw. § 8a des Schulpflichtgesetzes 1985 auf Grund der Leistungen des Schülers festzustellen, welche Stufe der aufnehmenden Schulart zu besuchen ist. Zeugnisse von Sonderschulen, in denen der Lehrplan der Volksschule, der Hauptschule oder des Polytechnischen Lehrganges angewendet wird, sind für den Übertritt in eine andere Schulart wie Zeugnisse der Volks- bzw. Hauptschule bzw. des Polytechnischen Lehrganges zu werten.
 
+## § 30
+<!-- {"label":"§ 30","id":"NOR12124134","since":"1992-09-01"} -->
+
+**Übertritt von Schülern der Hauptschule in allgemeinbildende höhere Schulen**
+§ 30. Für den Übertritt von Schülern der Hauptschule ist § 40 Abs. 2 und 3 des Schulorganisationsgesetzes anzuwenden, wobei für die allenfalls abzulegende Aufnahmsprüfung § 29 Abs. 5, 5a und 6 gilt.
+
 ## § 30a
 <!-- {"label":"§ 30a","id":"NOR12121773","since":"1989-06-03"} -->
 
