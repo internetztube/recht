@@ -76,6 +76,18 @@ und Einzelabwasserentsorgung gemäß § 13 Abs. 1 mit einem Kostenerfordernis un
 die Vorlage eines Sammelverzeichnisses der zuständigen Landes- oder Bundesdienststelle.
 (7) Im Sammelverzeichnis sind die unter Abs. 6 genannten Maßnahmen nach Gewässer, Ort und Art sowie Jahreskostenerfordernis genau zu bezeichnen. Bei Betriebsmaßnahmen und Kleinmeliorationen genügt die Angabe des Jahreskostenerfordernisses. Einzelbauvorhaben (§§ 6, 9 und 10) dürfen eine Bauzeit von zwei Jahren nicht übersteigen, müssen für sich abgeschlossen sein und keiner Ergänzung bedürfen. Über alle auf Grund der Sammelverzeichnisse bewilligten Bundesmittel ist bis spätestens Ende des folgenden Jahres dem Bundesminister für Land- und Forstwirtschaft ein Verwendungsnachweis vorzulegen, der den technischen Richtlinien zu entsprechen hat.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12133985","since":"1987-04-01","amended_by":"BGBl. Nr. 79/1987"} -->
+
+Gewährung und Ausmaß von Bundes- und Fondsmitteln
+§ 4. (1) Die Gewährung und Bereitstellung von Bundesmittel erfolgt durch den Bundesminister für Land- und Forstwirtschaft oder durch den Bundesminister für Bauten und Technik entsprechend ihrer Zuständigkeit nach dem Bundesministeriengesetz 1973, BGBl. Nr. 389.
+(2) Bei der Gewährung von Bundes- und Fondsmitteln sind unter Bedachtnahme auf die Art und das Ausmaß der voraussichtlichen Auswirkung der geplanten Maßnahme auf Wasserwirtschaft und Regionalstruktur, den wirtschaftlichen Anreiz und den zu erwartenden Erfolg vor allem das öffentliche Interesse, die technische Wirksamkeit und die Wirtschaftlichkeit der Maßnahme unter Einbeziehung der Folgekosten zu berücksichtigen. Zur Beurteilung des öffentlichen Interesses sind bei Gewährung von Bundes- oder Fondsmitteln für private Maßnahmen gemäß § 1 Abs. 1 Z 1, mit Ausnahme der Fälle des § 3 Abs. 6 Z 1, Stellungnahmen der berührten Gemeinden und Kammern vorzulegen. Zur Beurteilung der Wirtschaftlichkeit der geplanten Maßnahme kann die Vorlage von Alternativprojekten oder die Durchführung von Ideenwettbewerben verlangt werden.
+(3) Das Ausmaß der Gewährung von Bundes- und Fondsmitteln und die Darlehensbedingungen haben sich darauf zu beschränken, die Finanzierung von Maßnahmen gemäß § 1 einschließlich von Leistungen sicherzustellen, die die Voraussetzung für solche Maßnahmen bilden, wie die Herstellung von Zufahrtswegen zur Baustelle. Für andere mit der Verwirklichung dieser Maßnahmen verbundene Leistungen dürfen Bundes- oder Fondsmittel nicht gewährt oder bereitgestellt werden.
+(4) Für das Ausmaß der zu gewährenden oder bereitzustellenden Bundes- oder Fondsmittel für Maßnahmen gemäß § 1 Abs. 1 Z 1 einschließlich der damit in unmittelbarem Zusammenhang stehenden Maßnahmen gemäß § 1 Abs. 1 Z 2 lit. c sowie Z 3 und 4 sind die §§ 5 bis 19 sowie 28 bis 30 maßgebend. Für das Ausmaß der zu gewährenden Bundes- und Fondsmittel für sonstige Maßnahmen gemäß § 1 Abs. 1 Z 2 und 3 sowie für Stau- und Versuchsanlagen sind die §§ 25 und 26 maßgebend. Der zuständige Bundesminister kann hiezu nähere Bestimmungen in Förderungsrichtlinien erlassen, die im „Amtsblatt zur Wiener Zeitung'' kundzumachen sind.
+(5) Als örtliche Interessenten im Sinne dieses Bundesgesetzes gelten die Nutznießer nach § 44 des Wasserrechtsgesetzes 1959 und die beteiligten Gemeinden.
+(6) Ein Rechtsanspruch auf die Gewährung von Bundes- oder Fondsmittel besteht nicht.
+(7) Die Gewährung der Bundes- oder Fondsmittel hat schriftlich zu erfolgen und kann an Bedingungen, Auflagen und Vorbehalte geknüpft werden, die insbesondere der Sicherung der Einhaltung dieses Bundesgesetzes dienen und der Verfügbarkeit der Mittel Rechnung tragen.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12133986","since":"1985-04-20"} -->
 
@@ -156,6 +168,15 @@ Nähere Förderungsbestimmungen
 § 15. (1) Zur Instandhaltung und zum Betrieb der in den §§ 12, 13 und 14 genannten Anlagen dürfen Fondsmittel nicht gewährt werden. Eine Förderung ist ferner ausgeschlossen, wenn der beabsichtigte Zweck eines Vorhabens durch Anschluß an eine bestehende oder geplante regionale Anlage oder durch Zusammenschluß mit anderen Vorhaben besser erreicht werden kann, sofern dies dem Förderungswerber wirtschaftlich und technisch zumutbar ist.
 (2) Die Zustimmung zum Projekt gemäß § 3 Abs. 1 Z 3 gilt als erteilt, wenn sie nicht innerhalb von zwölf Wochen nach Einbringung des Förderungsantrages beim Wasserwirtschaftsfonds schriftlich versagt wird. Kann ein vor Einbringung des Antrages auf Gewährung von Fondsmitteln begonnener Bau mangels finanzieller Bedeckung nicht fortgesetzt werden, so ist bei Vorliegen der übrigen Voraussetzungen eine Förderung für die nach dem Zeitpunkt der Einbringung des Antrages hergestellten Teile der Anlage zulässig.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR12133998","since":"1987-04-01","amended_by":"BGBl. Nr. 79/1987"} -->
+
+Zusicherung und Zuzählung
+§ 16. (1) (Anm.: aufgehoben durch BGBl. Nr. 79/1987)
+(2) Die zugesicherten Beiträge und Darlehen sind in Teilbeträgen nach Maßgabe des Arbeitsfortschrittes flüssigzumachen. Die Vereinbarung, wonach die Zuzählung der Förderungsmittel in bestimmten Teilbeträgen und in regelmäßigen Zeitabständen erfolgt, sowie die Vereinbarung eines Rückbehaltes ist zulässig.
+(3) Die Zusicherung der Förderung kann widerrufen werden, wenn die in der schriftlichen Zusicherung festgesetzten Bedingungen und Auflagen vom Förderungswerber nicht erfüllt werden. Der Widerruf der Zusicherung ist nur zulässig, solange Förderungsbeträge noch nicht zugezählt sind.
+(4) Über den Anspruch auf zugesicherte Förderungsbeträge kann weder durch Abtretung, Anweisung oder Verpfändung noch auf eine andere Weise unter Lebenden verfügt werden. Dieser Anspruch kann auch nicht von Dritten in Exekution gezogen werden.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12134000","since":"1986-01-01","amended_by":"BGBl. Nr. 487/1985"} -->
 
@@ -190,6 +211,32 @@ Unterlagen und Ausfertigungen
 (2) Bei Vorhaben, die in mehreren Bau- und Finanzierungsabschnitten ausgeführt werden sollen, sind die im Abs. 1 angeführten Unterlagen nur hinsichtlich des zunächst zur Ausführung gelangenden Bauabschnittes vorzulegen. In diesem Fall müssen jedoch dem Fonds die zur Beurteilung des gesamten Vorhabens erforderlichen Unterlagen, insbesondere das generelle Projekt, zur Verfügung stehen.
 (3) Den Anträgen auf Gewährung eines Beitrages gemäß § 13 Abs. 1 sind unter Bedachtnahme auf § 4 Abs. 2 ein allenfalls erforderlicher wasserrechtlicher Bewilligungsbescheid, eine kurze Baubeschreibung, ein Übersichtslageplan, ein Verzeichnis der zur Förderung beantragten Teile der Anlage und eine Kostenzusammenstellung anzuschließen.
 (4) Ausfertigungen, die mittels automationsunterstützter Datenverarbeitungsanlagen hergestellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung. Hievon sind Endabrechnungen (§ 31) ausgenommen.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12134003","since":"1987-04-01","amended_by":"BGBl. Nr. 79/1987"} -->
+
+**Wasserwirtschaftsfonds**
+§ 21. (1) Zur Förderung der Errichtung und Erweiterung von Wasserversorgungs-, Abwasserableitungs- und Abwasserbehandlungsanlagen gemäß den §§ 12, 13 und 14 wird ein Wasserwirtschaftsfonds, in der Folge Fonds genannt, geschaffen.
+(2) (Anm.: aufgehoben durch BGBl. Nr. 79/1987)
+(3) Beim Bundesministerium für Bauten und Technik wird eine Kommission (Wasserwirtschaftsfondskommission) zur Begutachtung der vom Bundesminister für Bauten und Technik auf Grund dieses Bundesgesetzes zu erlassenden Richtlinien, der vom Fonds erstellten Investitions- und Bauprogramme und der Anträge auf Gewährung von Fondshilfe sowie zur Beratung des Bundesministers für Bauten und Technik in Angelegenheiten des Fonds von grundsätzlicher Bedeutung eingerichtet.
+(4) Die Kommission besteht aus elf Mitgliedern, die von der Bundesregierung auf Antrag des Bundesministers für Bauten und Technik nach dem Stärkeverhältnis der im Nationalrat vertretenen politischen Parteien und nach deren Anhörung für die Dauer der Gesetzgebungsperiode mit der Maßgabe bestellt werden, daß auf jede im Hauptausschuß des Nationalrates vertretene politische Partei zumindest ein Mitglied entfällt und für die Ermittlung, wieviele der übrigen Mitglieder auf jede im Nationalrat vertretene politische Partei entfallen, die Bestimmungen der Nationalratswahlordnung 1971, BGBl. Nr. 391/1970, über die Berechnung der Mandate im zweiten Ermittlungsverfahren sinngemäß anzuwenden sind. Für jedes Mitglied ist auf gleiche Weise ein Ersatzmitglied zu bestellen, welches das Mitglied oder ein anderes Mitglied seiner Partei bei dessen Verhinderung vertritt. Die Mitgliedschaft in der Kommission ist ein unbesoldetes Ehrenamt.
+(5) Die Kommission wählt aus ihrer Mitte mit Stimmenmehrheit den Vorsitzenden und dessen Stellvertreter. Die Einberufung der Kommission zur konstituierenden Sitzung obliegt dem Bundesminister für Bauten und Technik; die übrigen Sitzungen der Kommission werden vom Vorsitzenden, bei dessen Verhinderung von seinem Stellvertreter, einberufen. Auf Verlangen des Bundesministers für Bauten und Technik oder auf Verlangen von mindestens drei Kommissionsmitgliedern ist eine Sitzung innerhalb von 14 Tagen nach Stellung des Begehrens einzuberufen.
+(6) Der Bundesminister für Bauten und Technik kann der Kommission zur Begutachtung vorbehaltene Angelegenheiten gegen nachträgliche Vorlage an die Kommission erledigen, wenn
+- 1. die Kommission trotz ordnungsgemäßer Einberufung nicht zusammentritt,
+- 2. die Gewährung von Fondshilfe der Abwendung eines Notstandes oder der Beseitigung der Folgen eines solchen dient oder
+- 3. es sich um Anträge auf Gewährung von Darlehen gemäß § 12 Abs. 2 handelt.
+Anträge auf Abänderung bereits begutachteter Vorhaben sind der Kommission nur dann zur Begutachtung vorzulegen, wenn der Antrag eine wesentliche oder umfangreiche Abänderung des Vorhabens zum Inhalt hat oder eine Erhöhung der Kosten um mehr als 15 vH erwarten läßt.
+(7) Beschlüsse der Kommission können nur gefaßt werden, wenn alle Mitglieder eingeladen sind. Die Kommission entscheidet mit Stimmenmehrheit. Das Nähere wird in einer Geschäftsordnung geregelt, die von der Kommission beschlossen wird. Jedoch ist in dringenden Fällen oder in Angelegenheiten geringerer Bedeutung die Beschlußfassung der Kommission in der Form zulässig, daß ein vom Fonds formulierter Beschlußantrag bei den Mitgliedern der Kommission zur schriftlichen Beisetzung ihres Votums in Umlauf gesetzt wird.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12134005","since":"1987-04-01"} -->
+
+(Anm.: aufgehoben durch BGBl. Nr. 79/1987).
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12134006","since":"1987-04-01"} -->
+
+(Anm.: aufgehoben durch BGBl. Nr. 79/1987).
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12134007","since":"1985-04-20"} -->
@@ -265,6 +312,13 @@ Baudurchführung
 (2) Die Leistung der Landes- und Interessentenbeiträge hat nach Maßgabe des Baufortschrittes und in der Regel bar zu erfolgen. Den örtlichen Interessenten kann die Abstattung ihrer Beiträge durch Naturalleistungen ganz oder teilweise zugestanden werden, wenn hiedurch die Güte der Bauherstellung, der planmäßige Baufortschritt sowie dessen wirtschaftliche Durchführung nicht nachteilig beeinflußt wird.
 (3) Der Förderungsnehmer hat die von ihm geprüfte Abrechnung des fertiggestellten Vorhabens innerhalb Jahresfrist nach Fertigstellung mit den zur Beurteilung und Kollaudierung erforderlichen Unterlagen, insbesondere dem Abrechnungsbericht und den maßstab- und lagegerechten Ausführungsplänen in übersichtlicher Form vorzulegen. Legt der Förderungsnehmer die Abrechnung nicht fristgerecht vor, so kann deren ersatzweise Erstellung auf Kosten des Förderungsnehmers einem befugten Ziviltechniker übertragen werden.
 (4) Nach Vorliegen der Bauvollendungsmeldung, spätestens jedoch nach Vorliegen der Abrechnung ist die Kollaudierung und die endgültige Feststellung des Förderungsausmaßes zu veranlassen.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12134015","since":"1987-04-01","amended_by":"BGBl. Nr. 79/1987"} -->
+
+Abgabenbefreiungen
+§ 32. (1) Eingaben sowie Eintragungen und andere Amtshandlungen, die zur Durchführung von nach diesem Bundesgesetz geförderten Maßnahmen oder zur Einbringung der in diesem Bundesgesetz vorgesehenen Beiträge unmittelbar erforderlich sind, sind von den Gerichtsgebühren befreit.
+(2) Die Befreiung nach Abs. 1 ist auch dann gegeben, wenn Gebietskörperschaften, Gemeindeverbände, Wassergenossenschaften, Wasserverbände sowie sonstige Unternehmen im Sinne des § 12 Abs. 3 Wasserbauten der im § 1 bezeichneten Art ohne Förderung nach diesem Bundesgesetz durchführen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12134016","since":"1986-01-01","amended_by":"BGBl. Nr. 487/1985"} -->
