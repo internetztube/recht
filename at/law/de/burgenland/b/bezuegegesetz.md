@@ -134,10 +134,11 @@ Für die Dauer der Amtstätigkeit gebühren dem landeshauptmann und den übrigen
 Die Bezugsberechtigten dürfen auf die ihnen nach Abschnitt I dieses Gesetzes zukommenden Bezüge und sonstigen Gebühren nicht verzichten.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40012396","since":"1972-07-01"} -->
+<!-- {"label":"§ 17","id":"LBG40012465","since":"1986-03-01","amended_by":"LGBl. Nr. 6/1986"} -->
 
 **§ 17**
-§ 6 Abs. 3 und § 7 des Gehaltsgesetzes 1956, BGBl. Nr. 54, in der für die Landesbeamten jeweils geltenden Fassung finden sinngemäß Anwendung.
+(1) § 6 Abs. 3 und § 7 des Gehaltsgesetzes 1956, BGBl. Nr. 54, in der für die Landesbeamten jeweils geltenden Fassung finden sinngemäß Anwendung.
+(2) Im Falle von Ansprüchen auf Bezüge nach Abschnitt I dieses Gesetzes, auf Bezüge nach Abschnitt I des Bezügegesetzes, BGBl. Nr. 273/1972, sowie auf Bezüge als Mitglied einer anderen Landesregierung, als Mitglied eines anderen Landtages, als Bürgermeister oder Mitglied des Stadtsenates von Städten mit eigenem Statut ist § 40a des Pensionsgesetzes 1965 in der für die Landes- und Gemeindebeamten jeweils geltenden Fassung anzuwenden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG40012397","since":"1972-07-01"} -->
@@ -313,6 +314,17 @@ Zeiten, während welcher eine im Artikel 58 L-VG genannte Person mit der Fortfü
 **§ 37**
 (1) Bei der in diesem Artikel geregelten Versorgung sind die Bestimmungen der §§ 11, 13, 16 Abs. 1, 20 Abs. 2, 5 und 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 in der für die Landesbeamten jeweils geltenden Fassung sinngemäß anzuwenden.
 (2) Die sinngemäße Anwendung des im Abs. 1 angeführten § 20 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß das Erfordernis des Vorliegens einer Mindestdauer der Funktionsausübung zu entfallen hat. Die sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen des § 31 auszuzahlende Ruhebezug zu bilden hat.
+
+## § 37a
+<!-- {"label":"§ 37a","id":"LBG40012467","since":"1986-03-01","amended_by":"LGBl. Nr. 6/1986"} -->
+
+**Artikel Va**
+**§ 37a**
+(1) Wird neben einem Ruhebezug nach Art. IV oder V ein Erwerbseinkommen bezogen, so ist auf den Ruhebezug § 40a des Pensionsgesetzes 1965 in der für die landesbeamten jeweils geltenden Fassung anzuwenden. Dieses gilt nicht, wenn gleichzeitig Anspruch besteht auf
+- a) einen höheren Ruhebezug nach diesem Gesetz, auf den § 40a des Pensionsgesetzes 1965 anzuwenden ist, oder
+- b) einen anderen Ruhebezug, auf den § 40a des Pensionsgesetzes 1965 anzuwenden ist, oder
+- c) einen Ruhebezug nach der Bundesbahn-Pensionsordnung 1966.
+(2) Abs. 1 ist auf Witwenversorgungsbezüge nach diesem Gesetz sinngemäß anzuwenden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"LBG40012408","since":"1972-07-01"} -->
