@@ -817,7 +817,12 @@ gewährt worden ist: für alle von Z 2 erfaßten Karenzurlaube insgesamt drei Ja
 <!-- {"label":"§ 29d","id":"NOR12117471","since":"1999-06-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Auswirkungen des Karenzurlaubes auf den Arbeitsplatz
-§ 29d. Mit dem Antritt eines die Dauer von sechs Monaten übersteigenden Karenzurlaubes ist, wenn gesetzlich nichts anderes bestimmt ist, die Abberufung des Vertragsbediensteten von seinem Arbeitsplatz verbunden. In den letzten zwölf Monaten vor Antritt des Karenzurlaubes zurückgelegte Karenzurlaubszeiten sind für die Berechnung der Sechsmonatsfrist zusammenzuzählen.
+§ 29d. (1) Mit dem Antritt eines die Dauer von sechs Monaten übersteigenden Karenzurlaubes ist, wenn gesetzlich nichts anderes bestimmt ist, die Abberufung des Vertragsbediensteten von seinem Arbeitsplatz verbunden. In den letzten zwölf Monaten vor Antritt des Karenzurlaubes zurückgelegte Karenzurlaubszeiten sind für die Berechnung der Sechsmonatsfrist zusammenzuzählen.
+(2) Hat der Vertragsbedienstete einen Karenzurlaub nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG in Anspruch genommen, so hat er darauf Anspruch, nach Wiederantritt des Dienstes
+- 1. wieder mit jenem Arbeitsplatz, auf dem er vor Antritt des Karenzurlaubes verwendet wurde, oder
+- 2. wenn dieser Arbeitsplatz nicht mehr existiert, mit einem anderen gleichwertigen Arbeitsplatz seiner Dienststelle oder
+- 3. wenn ein solcher Arbeitsplatz nicht zur Verfügung steht, mit einem gleichwertigen Arbeitsplatz einer anderen Dienststelle
+betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienststelle ist nach Möglichkeit auf Wünsche des Vertragsbediensteten Bedacht zu nehmen, die sich auf die örtliche Lage des Arbeitsplatzes beziehen.
 
 ## § 29e
 <!-- {"label":"§ 29e","id":"NOR12113048","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
