@@ -805,11 +805,6 @@ Grenzvermarkung, Waren- und Viehverkehr mit dem Ausland, Zollwesen, Regelung und
 (6) Die Errichtung von Bundespolizeibehörden, die Festsetzung ihres örtlichen Wirkungsbereiches und auf Verwaltungsgebieten, auf denen die nach Artikel 10 ergehenden Bundesgesetze eine Vollziehung durch Bundespolizeibehörden vorsehen, ihres sachlichen Wirkungsbereiches, ferner die Erlassung der besonderen Dienstvorschriften für ihre Organe erfolgen durch Verordnung der Bundesregierung.
 (7) Ergibt sich in einzelnen Gemeinden die Notwendigkeit, wegen Gefährdung der öffentlichen Ruhe und Ordnung besondere Maßnahmen zu treffen, so kann der zuständige Bundesminister mit diesen Maßnahmen für die Dauer der Gefährdung eigene Bundesorgane betrauen.
 
-## Art. 102a
-<!-- {"label":"Art. 102a","id":"NOR12006156","since":"1962-07-18"} -->
-
-Artikel 102a. (Anm.: Aufgehoben durch Art. I Z 5 BGBl. Nr. 215/1962)
-
 ## Art. 103
 <!-- {"label":"Art. 103","id":"NOR12002778","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
 
