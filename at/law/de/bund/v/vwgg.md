@@ -150,12 +150,6 @@ Insoweit sich nicht schon hieraus eine bestimmte Reihung ergibt, sind für deren
 (2) Der Präsident hat ein Mitglied des Verwaltungsgerichtshofes zum Leiter des Evidenzbüros zu bestellen. Der Leiter des Evidenzbüros hat dem Präsidenten über Erkenntnisse und Beschlüsse, die von der bisherigen Rechtsprechung abweichen, zu berichten.
 (3) Dem Evidenzbüro obliegt insbesondere die Registrierung der Erkenntnisse des Verwaltungsgerichtshofes, im Bedarfsfall auch der Entscheidungen anderer oberster Gerichte und des einschlägigen Schrifttums. (BGBl. Nr. 298/1984, Art. I Z 11)
 
-## § 18
-<!-- {"label":"§ 18","id":"NOR12011203","since":"1985-01-05"} -->
-
-**Nichtrichterliches Personal und Sacherfordernisse**
-§ 18. Die Angelegenheiten des nichtrichterlichen Personals und der sachlichen Erfordernisse des Verwaltungsgerichtshofes werden unter der Verantwortung des Bundeskanzlers geführt.
-
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12011204","since":"1985-01-05"} -->
 
