@@ -303,11 +303,12 @@ besteht. § 25 StPO bleibt unberührt.
 (2) Den Sicherheitsbehörden obliegt das Aufsuchen von Gegenständen, die einem Menschen durch einen gefährlichen Angriff gegen das Vermögen entzogen worden sind oder die für die Klärung eines gefährlichen Angriffes (§ 22 Abs. 3) benötigt werden (Sachenfahndung).
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12063327","since":"1993-05-01"} -->
+<!-- {"label":"§ 25","id":"NOR12067198","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 Kriminalpolizeiliche Beratung
 § 25. (1) Den Sicherheitsbehörden obliegt zur Vorbeugung gefährlicher Angriffe gegen Leben, Gesundheit und Vermögen von Menschen die Förderung der Bereitschaft und Fähigkeit des Einzelnen, sich über eine Bedrohung seiner Rechtsgüter Kenntnis zu verschaffen und Angriffen entsprechend vorzubeugen.
 (2) Darüber hinaus obliegt es den Sicherheitsbehörden, Vorhaben, die der Vorbeugung gefährlicher Angriffe auf Leben, Gesundheit oder Vermögen von Menschen dienen, zu fördern.
+(3) Der Bundesminister für Inneres ist ermächtigt, bewährte geeignete Opferschutzeinrichtungen vertraglich damit zu beauftragen, Menschen, die von Gewalt bedroht sind, zum Zwecke ihrer Beratung und immateriellen Unterstützung anzusprechen (Interventionsstellen). Sofern eine solche Opferschutzeinrichtung überwiegend der Beratung und Unterstützung von Frauen dient, ist der Vertrag gemeinsam mit der Bundesministerin für Frauenangelegenheiten und Verbraucherschutz abzuschließen, sofern eine solche Einrichtung überwiegend der Beratung und Unterstützung von Kindern dient, gemeinsam mit dem Bundesminister für Umwelt, Jugend und Familie.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12063328","since":"1993-05-01"} -->
@@ -407,7 +408,7 @@ Verhältnismäßigkeit
 § 34. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, von Menschen Auskunft zu verlangen, von denen anzunehmen ist, sie könnten in Fällen der ersten allgemeinen Hilfeleistungspflicht sachdienliche Hinweise über das Vorliegen einer Gefährdung und über die Gefahrenquelle geben. Die Ausübung von Zwangsgewalt zur Durchsetzung dieser Befugnis ist unzulässig.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12066143","since":"1997-10-01","amended_by":"BGBl. I Nr. 104/1997"} -->
+<!-- {"label":"§ 35","id":"NOR12067199","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 Identitätsfeststellung
 § 35. (1) Die Organe des öffentlichen Sicherheitsdienstes sind zur Feststellung der Identität eines Menschen ermächtigt,
@@ -421,9 +422,22 @@ Identitätsfeststellung
   - a) um einen abgängigen Minderjährigen (§ 146b ABGB) oder
   - b) um einen Menschen, der auf Grund einer psychischen Krankheit das Leben oder die Gesundheit anderer ernstlich und erheblich gefährdet oder
   - c) um einen Untersuchungshäftling oder Strafgefangenen, der sich der Haft entzogen hat.
-- 6. wenn nach den Umständen angenommen werden kann, der Betroffene habe unmittelbar zuvor die Binnengrenze (§ 1 Abs. 9 Grenzkontrollgesetz) überschritten.
+- 6. wenn nach den Umständen anzunehmen ist, der Betroffene habe im Zuge einer noch andauernden Reisebewegung die Binnengrenze überschritten oder werde sie überschreiten;
+- 7. wenn der Betroffene entlang eines vom internationalen Durchzugsverkehr benützten Verkehrsweges unter Umständen angetroffen wird, die für grenzüberschreitend begangene gerichtlich strafbare Handlungen typisch sind.
 (2) Die Feststellung der Identität ist das Erfassen der Namen, des Geburtsdatums und der Wohnanschrift eines Menschen in dessen Anwesenheit. Sie hat mit der vom Anlaß gebotenen Verläßlichkeit zu erfolgen.
 (3) Die Organe des öffentlichen Sicherheitsdienstes haben Menschen, deren Identität festgestellt werden soll, hievon in Kenntnis zu setzen. Jeder Betroffene ist verpflichtet, an der Feststellung seiner Identität mitzuwirken und die unmittelbare Durchsetzung der Identitätsfeststellung zu dulden.
+
+## § 35a
+<!-- {"label":"§ 35a","id":"NOR12067200","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+
+Identitätsausweis
+§ 35a. (1) Auf Antrag haben Bundespolizeidirektionen und - außerhalb deren örtlichen Wirkungsbereiches - Bezirksverwaltungsbehörden Staatsbürgern, die ihren Hauptwohnsitz (Art. 6 Abs. 3 B-VG) in ihrem Sprengel haben, einen Identitätsausweis auszustellen, der deren Namen, Geschlecht, Geburtsdatum und Geburtsort (Identitätsdaten) sowie Lichtbild und den Ort des Hauptwohnsitzes zum Zeitpunkt der Ausstellung des Ausweises enthält. Die nähere Gestaltung dieses Identitätsausweises hat der Bundesminister für Inneres durch Verordnung zu regeln.
+(2) Der Inhaber eines Identitätsausweises ist verpflichtet, diesen unverzüglich der Behörde abzuliefern, wenn
+- 1. im Ausweis die behördlichen Eintragungen, Unterschriften oder Stempel unkenntlich geworden sind,
+- 2. das Lichtbild fehlt oder den Inhaber nicht mehr einwandfrei erkennen läßt oder
+- 3. sich Name oder Geschlecht des Inhabers geändert haben.
+(3) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, ihnen vorgewiesene Identitätsausweise dem Inhaber abzunehmen, wenn der Identitätsausweis gemäß Abs. 2 abzuliefern ist oder ein Identitätsdatum (Abs. 1) offenkundig falsch wiedergibt; das Dokument ist unverzüglich der Bundespolizeidirektion oder Bezirksverwaltungsbehörde vorzulegen, in deren Sprengel das Organ eingeschritten ist.
+(4) Sofern ein von einer Abnahme nach Abs. 3 Betroffener nach den Umständen dringend einen Identitätsausweis benötigt und die nach Abs. 1 erforderlichen Daten feststehen, kann mit Zustimmung der örtlich zuständigen Behörde ein Identitätsausweis von jeder anderen Behörde nach Abs. 1 ausgestellt werden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12063338","since":"1993-05-01"} -->
@@ -445,38 +459,41 @@ Die Sicherheitsbehörde hat in diesen Fällen die Organe des öffentlichen Siche
 (2) Sobald eine Besetzung für aufgelöst erklärt ist, sind alle Anwesenden verpflichtet, den Ort der Besetzung sofort zu verlassen und auseinanderzugehen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12063340","since":"1993-05-01"} -->
+<!-- {"label":"§ 38","id":"NOR12067201","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
-Wegweisung
+**Wegweisung**
 § 38. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Unbeteiligte wegzuweisen, die durch ihre Anwesenheit am Vorfallsort oder in dessen unmittelbarer Umgebung die Erfüllung der ersten allgemeinen Hilfeleistungspflicht oder die nach einem gefährlichen Angriff gebotene Klärung der maßgeblichen Umstände behindern. Dies gilt auch für Unbeteiligte, die durch ihre Anwesenheit die Privatsphäre jener Menschen unzumutbar beeinträchtigen, die von dem Vorfall betroffen sind.
 (2) Besteht an einem bestimmten Ort eine allgemeine Gefahr für Leben oder Gesundheit mehrerer Menschen oder für Eigentum oder Umwelt in großem Ausmaß, so sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, jedermann aus dem Gefahrenbereich zu weisen, solange die Sicherheitsbehörde nicht selbst gemäß § 36 Abs. 2 einschreiten kann.
 (3) Die Organe des öffentlichen Sicherheitsdienstes sind außerdem ermächtigt, jedermann aus einem Gefahrenbereich zu weisen, dessen Leben und Gesundheit dadurch gefährdet sind, daß einem gefährlichen Angriff ein Ende gesetzt wird.
+(4) Schließlich sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, Menschen von Stellen einer Einrichtung oder Anlage wegzuweisen, die für gefährliche Angriffe gegen Leben oder Gesundheit einer größeren Zahl von Menschen besonders anfällig ist, wenn diese Stelle nicht allgemein zugänglich und für einen solchen gefährlichen Angriff auch tatsächlich geeignet ist.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR12065719","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
+<!-- {"label":"§ 38a","id":"NOR12067202","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
-Wegweisung und Rückkehrverbot bei Gewalt in Wohnungen
+Wegweisung und Betretungsverbot bei Gewalt in Wohnungen
 § 38a. (1) Ist auf Grund bestimmter Tatsachen, insbesondere wegen eines vorangegangenen gefährlichen Angriffs, anzunehmen, es stehe ein gefährlicher Angriff auf Leben, Gesundheit oder Freiheit bevor, so sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, einen Menschen, von dem die Gefahr ausgeht, aus einer Wohnung, in der ein Gefährdeter wohnt, und deren unmittelbarer Umgebung wegzuweisen. Sie haben ihm zur Kenntnis zu bringen, auf welchen räumlichen Bereich sich die Wegweisung bezieht; dieser Bereich ist nach Maßgabe der Erfordernisse eines wirkungsvollen vorbeugenden Schutzes zu bestimmen.
-(2) Die Organe des öffentlichen Sicherheitsdienstes sind überdies ermächtigt, dem Betroffenen die Rückkehr in den nach Abs. 1 bestimmten Bereich zu untersagen; die Ausübung von Zwangsgewalt zur Durchsetzung dieses Rückkehrverbotes ist jedoch unzulässig. Bei einem Verbot, in die eigene Wohnung zurückzukehren, ist besonders darauf Bedacht zu nehmen, daß dieser Eingriff in das Privatleben des Betroffenen die Verhältnismäßigkeit (§ 29) wahrt. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, dem Betroffenen alle in seiner Gewahrsame befindlichen Schlüssel zur Wohnung abzunehmen; sie sind verpflichtet, ihm Gelegenheit zu geben, dringend benötigte Gegenstände des persönlichen Bedarfs mitzunehmen und sich darüber zu informieren, welche Möglichkeiten er hat, unterzukommen.
-(3) Im Falle eines Rückkehrverbotes sind die Organe des öffentlichen Sicherheitsdienstes verpflichtet, vom Betroffenen die Bekanntgabe einer Abgabestelle für Zwecke der Zustellung einer Information über die Aufhebung des Rückkehrverbotes oder einer einstweiligen Verfügung nach § 382b EO zu verlangen. Unterläßt er dies, kann die Zustellung solcher Schriftstücke so lange durch Hinterlegung ohne vorausgehenden Zustellversuch erfolgen, bis eine Bekanntgabe erfolgt; darauf ist der Betroffene hinzuweisen.
+(2) Unter den Voraussetzungen des Abs. 1 sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, einem Menschen das Betreten eines nach Abs. 1 festzulegenden Bereiches zu untersagen; die Ausübung von Zwangsgewalt zur Durchsetzung dieses Betretungsverbotes ist jedoch unzulässig. Bei einem Verbot, in die eigene Wohnung zurückzukehren, ist besonders darauf Bedacht zu nehmen, daß dieser Eingriff in das Privatleben des Betroffenen die Verhältnismäßigkeit (§ 29) wahrt. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, dem Betroffenen alle in seiner Gewahrsame befindlichen Schlüssel zur Wohnung abzunehmen; sie sind verpflichtet, ihm Gelegenheit zu geben, dringend benötigte Gegenstände des persönlichen Bedarfs mitzunehmen und sich darüber zu informieren, welche Möglichkeiten er hat, unterzukommen. Sofern sich die Notwendigkeit ergibt, daß der Betroffene die Wohnung, deren Betreten ihm untersagt ist, aufsucht, darf er dies nur in Gegenwart eines Organs des öffentlichen Sicherheitsdienstes tun.
+(3) Im Falle eines Betretungsverbotes sind die Organe des öffentlichen Sicherheitsdienstes verpflichtet, vom Betroffenen die Bekanntgabe einer Abgabestelle für Zwecke der Zustellung der Aufhebung des Betretungsverbotes oder einer einstweiligen Verfügung nach § 382b EO zu verlangen. Unterläßt er dies, kann die Zustellung solcher Schriftstücke so lange durch Hinterlegung ohne vorausgehenden Zustellversuch erfolgen, bis eine Bekanntgabe erfolgt; darauf ist der Betroffene hinzuweisen.
 (4) Die Organe des öffentlichen Sicherheitsdienstes sind weiters verpflichtet, den Gefährdeten von der Möglichkeit einer einstweiligen Verfügung nach § 382b EO und von geeigneten Opferschutzeinrichtungen (§ 25 Abs. 2) zu informieren.
-(5) Bei der Dokumentation der Anordnung eines Rückkehrverbotes ist nicht bloß auf die für das Einschreiten maßgeblichen Umstände, sondern auch auf jene Bedacht zu nehmen, die für ein Verfahren nach § 382b EO von Bedeutung sein können.
-(6) Die Anordnung eines Rückkehrverbotes ist der Sicherheitsbehörde unverzüglich bekanntzugeben und von dieser binnen 48 Stunden zu überprüfen. Hiezu kann die Sicherheitsbehörde alle Einrichtungen und Stellen beiziehen, die zur Feststellung des maßgeblichen Sachverhaltes beitragen können. Die Bezirksverwaltungsbehörde als Sicherheitsbehörde kann überdies die im öffentlichen Sanitätsdienst stehenden Ärzte heranziehen. Sie hat, sobald sich ergibt, daß die Voraussetzungen für die Anordnung des Rückkehrverbotes nicht mehr bestehen, dieses aufzuheben und hievon den Betroffenen und den Gefährdeten unverzüglich in Kenntnis zu setzen. Die nach Abs. 2 abgenommenen Schlüssel sind mit Aufhebung des Rückkehrverbotes dem Betroffenen auszufolgen, im Falle eines Antrages auf Erlassung einer einstweiligen Verfügung nach § 382b EO bei Gericht zu erlegen.
-(7) Das Rückkehrverbot endet mit Ablauf des siebenten Tages nach seiner Anordnung; es endet in jenen Fällen, in denen das Gericht die Sicherheitsbehörde von einem ohne unnötigen Aufschub eingebrachten Antrag auf Erlassung einer einstweiligen Verfügung nach § 382b EO in Kenntnis gesetzt hat, mit dem vom Gericht bekanntgegebenen Tag der Entscheidung, spätestens jedoch nach 14 Tagen.
+(5) Bei der Dokumentation der Anordnung eines Betretungsverbotes ist nicht bloß auf die für das Einschreiten maßgeblichen Umstände, sondern auch auf jene Bedacht zu nehmen, die für ein Verfahren nach § 382b EO von Bedeutung sein können.
+(6) Die Anordnung eines Betretungsverbotes ist der Sicherheitsbehörde unverzüglich bekanntzugeben und von dieser binnen 48 Stunden zu überprüfen. Hiezu kann die Sicherheitsbehörde alle Einrichtungen und Stellen beiziehen, die zur Feststellung des maßgeblichen Sachverhaltes beitragen können. Die Bezirksverwaltungsbehörde als Sicherheitsbehörde kann überdies die im öffentlichen Sanitätsdienst stehenden Ärzte heranziehen. Stellt die Sicherheitsbehörde fest, daß die Voraussetzungen für die Anordnung des Betretungsverbotes nicht bestehen, so hat sie dieses dem Betroffenen gegenüber unverzüglich aufzuheben; der Gefährdete ist unverzüglich darüber zu informieren, daß das Betretungsverbot aufgehoben werde; die Aufhebung des Betretungsverbotes sowie die Information des Gefährdeten haben nach Möglichkeit mündlich oder telefonisch durch ein Organ des öffentlichen Sicherheitsdienstes oder schriftlich durch persönliche Übergabe zu erfolgen. Die nach Abs. 2 abgenommenen Schlüssel sind mit Aufhebung des Betretungsverbotes dem Betroffenen auszufolgen, im Falle eines Antrages auf Erlassung einer einstweiligen Verfügung nach § 382b EO bei Gericht zu erlegen.
+(7) Die Einhaltung eines Betretungsverbotes ist zumindest einmal während der ersten drei Tage seiner Geltung durch Organe des öffentlichen Sicherheitsdienstes zu überprüfen. Das Betretungsverbot endet mit Ablauf des zehnten Tages nach seiner Anordnung; es endet im Falle eines binnen dieser Frist eingebrachten Antrages auf Erlassung einer einstweiligen Verfügung nach § 382b EO mit der Zustellung der Entscheidung des Gerichts an den Antragsgegner, spätestens jedoch mit Ablauf des zwanzigsten Tages nach Anordnung des Betretungsverbotes. Von der Einbringung eines Antrages auf Erlassung einer einstweiligen Verfügung nach § 382b EO hat das Gericht die Sicherheitsbehörde unverzüglich in Kenntnis zu setzen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12063341","since":"1993-05-01"} -->
+<!-- {"label":"§ 39","id":"NOR12067203","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
-**Betreten und Durchsuchen von Grundstücken und Räumen**
-§ 39. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Grundstücke und Räume zu betreten, sofern dies für die Erfüllung der ersten allgemeinen Hilfeleistungspflicht oder zur Abwehr eines gefährlichen Angriffs erforderlich ist.
-(2) Die Organe des öffentlichen Sicherheitsdienstes sind weiters ermächtigt, Grundstücke und Räume zu betreten, sofern dadurch ein zulässiger Waffengebrauch vermieden werden kann.
-(3) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Grundstücke, Räume und Kraftfahrzeuge zu durchsuchen, soweit dies der Suche
+Betreten und Durchsuchen von Grundstücken, Räumen und Fahrzeugen
+§ 39. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Grundstücke, Räume sowie Luft-, Land- und Wasserfahrzeuge (Fahrzeuge) zu betreten, sofern dies zur Erfüllung der ersten allgemeinen Hilfeleistungspflicht oder zur Abwehr eines gefährlichen Angriffs erforderlich ist.
+(2) Die Organe des öffentlichen Sicherheitsdienstes sind weiters ermächtigt, Grundstücke, Räume und Fahrzeuge zu betreten, sofern dadurch ein zulässiger Waffengebrauch vermieden werden kann.
+(3) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Grundstücke, Räume und Fahrzeuge zu durchsuchen, soweit dies der Suche
 - 1. nach einem Menschen dient, dessen Leben oder Gesundheit unmittelbar gefährdet erscheint;
 - 2. nach einem Menschen dient, von dem ein gefährlicher Angriff ausgeht;
 - 3. nach einer Sache dient, die für einen gefährlichen Angriff bestimmt ist.
-Sobald ein gefährlicher Angriff beendet ist, gelten für die Durchsuchung die Bestimmungen der StPO.
-(4) Behältnisse, die sich in Räumen befinden, dürfen die Organe des öffentlichen Sicherheitsdienstes unter den Voraussetzungen des Abs. 1 öffnen, unter den Voraussetzungen des Abs. 3 durchsuchen. Kraftfahrzeuge, die ihrer Bestimmung gemäß zu Wohnzwecken verwendet werden, dürfen nur unter den Voraussetzungen, die für Räume gelten, betreten oder durchsucht werden.
-(5) Bei Handhabung der Befugnisse der Abs. 3 und 4 ist besonders darauf zu achten, daß Eingriffe in die Rechtssphäre der Betroffenen die Verhältnismäßigkeit (§ 29) wahren und daß Verletzungen gesetzlich geschützter Berufsgeheimnisse möglichst vermieden werden. Die Bestimmungen der §§ 141 Abs. 3 und 142 Abs. 1, 2 und 4 StPO gelten sinngemäß, es sei denn, es würde der Zweck der Maßnahme dadurch vereitelt.
+(4) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, entlang der vom internationalen Durchzugsverkehr benützten Verkehrswege Transportmittel zu durchsuchen, wenn auf Grund bestimmter Tatsachen anzunehmen ist, daß mit derartigen Transportmitteln grenzüberschreitend gerichtlich strafbare Handlungen begangen werden. Ist für die Vornahme dieser Durchsuchung die Öffnung eines Zollverschlusses erforderlich, so haben die einschreitenden Organe des öffentlichen Sicherheitsdienstes gemäß § 27 Abs. 5 des Zollrechts-Durchführungsgesetzes, BGBl. Nr. 659/1994, vorzugehen.
+(5) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Behältnisse, auch wenn sich diese in Räumen befinden, unter den Voraussetzungen des Abs. 1 zu öffnen und unter den Voraussetzungen des Abs. 3 zu durchsuchen.
+(6) In Einrichtungen oder Anlagen, die für gefährliche Angriffe gegen Leben oder Gesundheit einer größeren Zahl von Menschen besonders anfällig sind, sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, Behältnisse zu öffnen, die sich nicht erkennbar in der Gewahrsame eines Menschen befinden.
+(7) Bei Handhabung der Befugnisse der Abs. 3 bis 6 ist besonders darauf zu achten, daß Eingriffe in die Rechtssphäre der Betroffenen die Verhältnismäßigkeit (§ 29) wahren und daß Verletzungen gesetzlich geschützter Berufsgeheimnisse möglichst vermieden werden. Die Bestimmungen der §§ 141 Abs. 3 und 142 Abs. 1, 2 und 4 StPO gelten sinngemäß, es sei denn, es würde der Zweck der Maßnahme dadurch vereitelt.
+(8) Nach einem gefährlichen Angriff gelten für die Durchsuchung von Grundstücken, Räumen, Fahrzeugen und Behältnissen ausschließlich die Bestimmungen der StPO.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12063342","since":"1993-05-01"} -->
@@ -547,12 +564,12 @@ sind unverzüglich – in den Fällen der Z 1 nach Feststellung des Sachverhalte
 (3) Im übrigen ist in diesen Fällen gemäß § 9 UbG vorzugehen. Die Sicherheitsbehörde ist ermächtigt, von der Vorführung in die Krankenanstalt (Abteilung) für Psychiatrie einen Angehörigen, der mit dem Betroffenen wohnt oder für ihn sorgt, sofern kein solcher bekannt ist, einen Angehörigen aus dem Kreis der Kinder, Ehegatten und Eltern von der Amtshandlung zu verständigen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12066022","since":"1997-01-11","amended_by":"BGBl. I Nr. 12/1997"} -->
+<!-- {"label":"§ 47","id":"NOR12067204","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
-Durchführung einer Anhaltung
+**Durchführung einer Anhaltung**
 § 47. (1) Jeder nach § 45 Festgenommene oder nach § 46 Vorgeführte hat das Recht, daß auf sein Verlangen ohne unnötigen Aufschub und nach seiner Wahl ein Angehöriger, in den Fällen des § 45 Abs. 1 Z 1 und des § 46 auch ein Rechtsbeistand, von der Festnahme (Vorführung) verständigt wird. Bei der Festnahme (Vorführung) und Anhaltung ist auf die Achtung der Menschenwürde des Betroffenen und auf die möglichste Schonung seiner Person Bedacht zu nehmen.
 (2) Für die Anhaltung von Menschen nach diesem Bundesgesetz oder nach der Strafprozeßordnung gilt § 53c Abs. 1 und 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52/1991.
-(3) Die Hausordnung für solche Anhaltungen in Hafträumen der Sicherheitsbehörden hat der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Justiz mit Verordnung zu erlassen. In den Hausordnungen sind die Rechte und Pflichten der Häftlinge unter Bedachtnahme auf die Aufrechterhaltung der Ordnung sowie unter Berücksichtigung der räumlichen und personellen Gegebenheiten zu regeln.
+(3) Die Hausordnung für solche Anhaltungen in Hafträumen der Sicherheitsbehörden hat der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Justiz mit Verordnung zu erlassen. In der Hausordnung sind die Rechte und Pflichten der Häftlinge unter Bedachtnahme auf die Gewährleistung der körperlichen Sicherheit der Angehaltenen, die Aufrechterhaltung der Ordnung in den Hafträumen sowie unter Berücksichtigung der in Hafträumen bestehenden räumlichen und personellen Gegebenheiten zu regeln.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12063350","since":"1993-05-01"} -->
@@ -613,18 +630,18 @@ Unmittelbare Zwangsgewalt
 § 52. Personenbezogene Daten dürfen von den Sicherheitsbehörden gemäß diesem Hauptstück nur verwendet werden, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist. Ermächtigungen nach anderen Bundesgesetzen bleiben unberührt.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12063355","since":"1993-05-01"} -->
+<!-- {"label":"§ 53","id":"NOR12067205","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 Zulässigkeit der Ermittlung und Verarbeitung
 § 53. (1) Die Sicherheitsbehörden dürfen personenbezogene Daten ermitteln und verarbeiten
-- 1. für die Feststellung einer Gefahrenquelle (§ 19 Abs. 3);
+- 1. für die Erfüllung der ersten allgemeinen Hilfeleistungspflicht (§ 19);
 - 2. für die Abwehr bandenmäßiger oder organisierter Kriminalität (§§ 16 Abs. 1 Z 2 und 21);
 - 3. für die Abwehr gefährlicher Angriffe (§§ 16 Abs. 2 und 3 sowie 21 Abs. 2);
 - 4. für die Vorbeugung wahrscheinlicher gefährlicher Angriffe gegen Leben, Gesundheit, Sittlichkeit, Freiheit, Vermögen oder Umwelt (§ 22 Abs. 2 und 3);
 - 5. um bei einem bestimmten Ereignis die öffentliche Ordnung aufrechterhalten zu können.
-Die automationsunterstützte Verarbeitung personenbezogener Daten ist nur in den Fällen der Z 2 bis 4 zulässig.
 (2) Die Sicherheitsbehörden dürfen für die Zwecke und unter den Voraussetzungen, die in Abs. 1 genannt sind, Daten verarbeiten, die sie in Vollziehung von Bundes- oder Landesgesetzen ermittelt haben; hiebei darf die Verknüpfung solcher Daten mit gemäß Abs. 1 verarbeiteten Daten nicht programmgesteuert erfolgen. Bestehende Übermittlungsverbote bleiben unberührt.
 (3) Die Sicherheitsbehörden sind berechtigt, von den Dienststellen der Gebietskörperschaften, den anderen Körperschaften des öffentlichen Rechtes und den von diesen betriebenen Anstalten die Auskünfte zu verlangen, die sie als wesentliche Voraussetzung für die Abwehr gefährlicher Angriffe oder für die Abwehr bandenmäßiger oder organisierter Kriminalität benötigen. Die ersuchte Stelle ist verpflichtet, die Auskunft zu erteilen; sie muß sich jedoch auf Namen, Geschlecht, Wohnanschrift, Geburtsdatum und Geburtsort sowie auf die von der Sicherheitsbehörde zum Gegenstand der Anfrage gemachten Umstände beschränken. Eine Verweigerung der Auskunft unter Berufung darauf, daß es sich um automationsunterstützt verarbeitete personenbezogene Daten handelt, ist nur zulässig, wenn die Auskunftsbeschränkung ausdrücklich auch Sicherheitsbehörden gegenüber gilt. Eine Verweigerung der Auskunft ist außerdem zulässig, soweit andere öffentliche Interessen die Abwehrinteressen deutlich überwiegen. Über die Amtsverschwiegenheit (Art. 20 Abs. 3 B-VG) hinausgehende sonstige gesetzliche Verpflichtungen zur Verschwiegenheit bleiben unberührt.
+(3a) Die Sicherheitsbehörden sind berechtigt, von den Betreibern öffentlicher Telekommunikationsdienste Auskunft über Namen, Anschrift und Teilnehmernummer eines bestimmten Anschlusses zu verlangen, wenn sie diese Daten als wesentliche Voraussetzung für die Erfüllung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben benötigen. Die Bezeichnung dieses Anschlusses kann für die Erfüllung der ersten allgemeinen Hilfeleistungspflicht oder die Abwehr gefährlicher Angriffe auch durch Bezugnahme auf ein von diesem Anschluß geführtes Gespräch durch Bezeichnung des Zeitpunktes und der passiven Teilnehmernummer erfolgen. Die ersuchte Stelle ist verpflichtet, die Auskunft unverzüglich und kostenlos zu erteilen.
 (4) Im übrigen sind die Sicherheitsbehörden für Zwecke des Abs. 1 berechtigt, personenbezogene Daten aus allen anderen verfügbaren Quellen durch Einsatz geeigneter Mittel, wie insbesondere durch Zugriff auf allgemein zugängliche Daten, Einholen von Auskünften, Beobachten und durch Einsatz von Bild- und Tonaufzeichnungsgeräten, zu ermitteln.
 
 ## § 54
@@ -690,7 +707,7 @@ Geheimschutzordnung
 - 2. Maßnahmen zur Gewährleistung der nachträglichen Feststellbarkeit des Zuganges zu solchen Informationen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12066144","since":"1997-10-01","amended_by":"BGBl. I Nr. 104/1997"} -->
+<!-- {"label":"§ 56","id":"NOR12067210","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 **Zulässigkeit der Übermittlung**
 § 56. (1) Die Sicherheitsbehörden dürfen – abgesehen von den Fällen des § 7 Abs. 1 Z 3 des Datenschutzgesetzes und des § 57 Abs. 3 – personenbezogene Daten nur übermitteln
@@ -699,7 +716,8 @@ Geheimschutzordnung
 - 3. den österreichischen Vertretungsbehörden im Ausland in Angelegenheiten der Sicherheitsverwaltung;
 - 4. den staatsanwaltschaftlichen Behörden, Finanzbehörden und Gerichten im Rahmen ihrer Tätigkeit im Dienste der Strafrechtspflege;
 - 5. anderen inländischen Behörden, soweit dies ausdrücklich gesetzlich vorgesehen ist oder für den Empfänger eine wesentliche Voraussetzung zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben bildet;
-- 6. an geeignete Opferschutzeinrichtungen (§ 25 Abs. 2), soweit dies zum Schutz gefährdeter Menschen erforderlich ist.
+- 6. an geeignete Opferschutzeinrichtungen (§ 25 Abs. 2), soweit dies zum Schutz gefährdeter Menschen erforderlich ist;
+- 7. an einen Menschen, dessen Rechtsgut durch einen gefährlichen Angriff bedroht ist, soweit dies für seine Kenntnis von Art und Umfang der Bedrohung erforderlich ist (§ 22 Abs. 4).
 (2) Die Übermittlung personenbezogener Daten ist aktenkundig zu machen. Übermittlungen aus einer automationsunterstützt geführten Evidenz können statt dessen protokolliert werden; die Protokollaufzeichnungen können nach drei Jahren gelöscht werden.
 (3) Erweisen sich übermittelte personenbezogene Daten im nachhinein als unvollständig oder unrichtig, so sind sie gegenüber dem Empfänger zu berichtigen, wenn dies zur Wahrung schutzwürdiger Interessen des Betroffenen erforderlich scheint. Dies gilt jedoch nicht für Auskünfte aus der Zentralen Informationssammlung (§ 57); Berichtigungen in Datensätzen der Zentralen Informationssammlung sind aber in allen weiteren Auskünften als solche kenntlich zu machen.
 
@@ -980,12 +998,12 @@ Störung der öffentlichen Ordnung
 (2) Bei Vorliegen erschwerender Umstände kann anstelle einer Geldstrafe eine Freiheitsstrafe bis zu zwei Wochen verhängt werden. Die Strafe darf jedoch nach Art und Maß nicht strenger sein, als sie das Gesetz für die im Rauschzustand begangene Tat (begangenen Taten) androht.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12065721","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
+<!-- {"label":"§ 84","id":"NOR12067216","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 **Sonstige Verwaltungsübertretungen**
 § 84. (1) Wer
 - 1. einem mit Verordnung gemäß § 36 Abs. 1 erlassenen Verbot zuwider einen Gefahrenbereich betritt oder sich in ihm aufhält oder
-- 2. ein Rückkehrverbot gemäß § 38a Abs. 2 mißachtet oder
+- 2. ein Betretungsverbot gemäß § 38a Abs. 2 mißachtet oder
 - 3. einer mit Verordnung gemäß § 49 Abs. 1 getroffenen Maßnahme, deren Nichtbefolgung mit Verwaltungsstrafe bedroht ist, zuwiderhandelt,
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 5 000 S, im Falle ihrer Uneinbringlichkeit mit Freiheitsstrafe bis zu zwei Wochen zu bestrafen.
 (2) Von der Festnahme eines Menschen, der bei einer Verwaltungsübertretung gemäß Abs. 1 auf frischer Tat betreten wurde und der trotz Abmahnung in der Fortsetzung der strafbaren Handlung verharrt oder sie zu wiederholen sucht (§ 35 Z 3 VStG), haben die Organe des öffentlichen Sicherheitsdienstes abzusehen, wenn weiteres gleichartiges strafbares Handeln durch Anwendung eines oder beider gelinderer Mittel nach § 81 Abs. 3 verhindert werden kann. In solchen Fällen ist § 81 Abs. 4 bis 6 sinngemäß anzuwenden.
@@ -997,10 +1015,11 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 5 000 S, im Fa
 § 85. Eine Verwaltungsübertretung liegt nicht vor, wenn eine Tat nach den §§ 81 bis 84 den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12063388","since":"1993-05-01"} -->
+<!-- {"label":"§ 86","id":"NOR12067217","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
-Verwaltungsstrafbehörden erster Instanz
-§ 86. Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden, im Wirkungsbereich einer Bundespolizeidirektion dieser.
+**Verwaltungsstrafbehörden erster Instanz**
+§ 86. (1) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden, im Wirkungsbereich einer Bundespolizeidirektion dieser.
+(2) Organe des öffentlichen Sicherheitsdienstes, die für den Bundesminister für Inneres oder die Sicherheitsdirektion Exekutivdienst versehen, sind ermächtigt, Maßnahmen zur Verhinderung von Verwaltungsübertretungen nach diesem Teil oder zur Einleitung von Verwaltungsstrafverfahren zu setzen; sie schreiten hiebei als Organe der zuständigen Bezirksverwaltungsbehörde oder Bundespolizeibehörde ein.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12063389","since":"1993-05-01"} -->
@@ -1021,20 +1040,20 @@ Beschwerden wegen Verletzung subjektiver Rechte
 (5) Ist für die Entscheidung des unabhängigen Verwaltungssenates gemäß Abs. 2 die Frage der Rechtmäßigkeit der Verwendung personenbezogener Daten nach den Bestimmungen des 4. Teiles maßgeblich, so hat der unabhängige Verwaltungssenat nach § 14 Abs. 3 des Datenschutzgesetzes vorzugehen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12065563","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 89","id":"NOR12067218","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 **Beschwerden wegen Verletzung von Richtlinien für das Einschreiten**
 § 89. (1) Insoweit mit einer Beschwerde an den unabhängigen Verwaltungssenat die Verletzung einer gemäß § 31 festgelegten Richtlinie behauptet wird, hat der unabhängige Verwaltungssenat sie der zur Behandlung einer Aufsichtsbeschwerde in dieser Sache zuständigen Behörde zuzuleiten.
 (2) Menschen, die in einer binnen sechs Wochen, wenn auch beim unabhängigen Verwaltungssenat (Abs. 1), eingebrachten Aufsichtsbeschwerde behaupten, beim Einschreiten eines Organs des öffentlichen Sicherheitsdienstes, von dem sie betroffen waren, sei eine gemäß § 31 erlassene Richtlinie verletzt worden, haben Anspruch darauf, daß ihnen die Dienstaufsichtsbehörde den von ihr schließlich in diesem Punkte als erwiesen angenommenen Sachverhalt mitteilt und sich hiebei zur Frage äußert, ob eine Verletzung vorliegt.
-(3) Von einer Mitteilung (Abs. 2) kann insoweit Abstand genommen werden, als der Beschwerdeführer schriftlich oder niederschriftlich erklärt, durch mündliche Äußerungen der Behörde klaglos gestellt worden zu sein.
+(3) Wenn dies dem Interesse des Beschwerdeführers dient, einen Vorfall zur Sprache zu bringen, kann die Dienstaufsichtsbehörde eine auf die Behauptung einer Richtlinienverletzung beschränkte Beschwerde zum Anlaß nehmen, eine außerhalb der Dienstaufsicht erfolgende Aussprache des Beschwerdeführers mit dem von der Beschwerde betroffenen Organ des öffentlichen Sicherheitsdienstes zu ermöglichen. Von einer Mitteilung (Abs. 2) kann insoweit Abstand genommen werden, als der Beschwerdeführer schriftlich oder niederschriftlich erklärt, klaglos gestellt worden zu sein.
 (4) Jeder, dem gemäß Abs. 2 mitgeteilt wurde, daß die Verletzung einer Richtlinie nicht festgestellt worden sei, hat das Recht, binnen 14 Tagen die Entscheidung des unabhängigen Verwaltungssenates zu verlangen, in dessen Sprengel das Organ eingeschritten ist; dasselbe gilt, wenn eine solche Mitteilung (Abs. 2) nicht binnen drei Monaten nach Einbringung der Aufsichtsbeschwerde ergeht. Der unabhängige Verwaltungssenat hat festzustellen, ob eine Richtlinie verletzt worden ist.
 (5) In Verfahren gemäß Abs. 4 vor dem unabhängigen Verwaltungssenat sind die §§ 67c bis 67g und 79a AVG sowie § 88 Abs. 5 dieses Bundesgesetzes anzuwenden. Der unabhängige Verwaltungssenat entscheidet durch eines seiner Mitglieder.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12063392","since":"1993-05-01"} -->
+<!-- {"label":"§ 90","id":"NOR12067219","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 **Beschwerden wegen Verletzung der Bestimmungen über den Datenschutz**
-§ 90. (1) Die Datenschutzkommission entscheidet gemäß § 14 des Datenschutzgesetzes über Beschwerden wegen Verletzung von Rechten durch Verwenden personenbezogener Daten entgegen den Bestimmungen des Datenschutzgesetzes oder des 4. Teiles dieses Bundesgesetzes. Davon ausgenommen ist die Beurteilung der Rechtmäßigkeit der Ermittlung von Daten durch die Ausübung von Befugnissen nach den Bestimmungen des 3. Teiles dieses Bundesgesetzes.
+§ 90. (1) Die Datenschutzkommission entscheidet gemäß § 14 des Datenschutzgesetzes über Beschwerden wegen Verletzung von Rechten durch Verwenden personenbezogener Daten in Angelegenheiten der Sicherheitsverwaltung entgegen den Bestimmungen des Datenschutzgesetzes. Davon ausgenommen ist die Beurteilung der Rechtmäßigkeit der Ermittlung von Daten durch die Ausübung verwaltungsbehördlicher Befehls- und Zwangsgewalt.
 (2) Soweit sich eine Beschwerde auf Daten des Beschwerdeführers bezieht, die gemäß § 62 Abs. 2 Z 2 der Geheimhaltung unterliegen, hat die Datenschutzkommission das Geheimnis auch in ihren Erledigungen zu wahren.
 
 ## § 91
@@ -1065,12 +1084,21 @@ Auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1
 (2) Die Gebühren sind, soferne sie nicht ohne weiteres entrichtet werden, von den Bezirksverwaltungsbehörden, im Wirkungsbereich einer Bundespolizeidirektion von dieser vorzuschreiben.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12063395","since":"1993-05-01"} -->
+<!-- {"label":"§ 93","id":"NOR12067220","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 7. Teil
+Informationspflichten
 Sicherheitsbericht
 § 93. (1) Die Bundesregierung hat dem National- und dem Bundesrat jährlich den Bericht über die innere Sicherheit zu erstatten.
-(2) Der Sicherheitsbericht enthält einen Bericht über die Vollziehung dieses Bundesgesetzes im abgelaufenen Jahre, der über die Schwerpunkte der Tätigkeit der Sicherheitsbehörden und der Organe des öffentlichen Sicherheitsdienstes Aufschluß gibt. Darüber hinaus enthält der Sicherheitsbericht die Kriminal- und die Verurteiltenstatistik dieses Jahres, Angaben über kriminalpolitisch wesentliche Entwicklungen aus der Sicht der Bundesminister für Inneres und für Justiz, statistische Angaben über die in diesem Jahre gemäß den §§ 88 bis 90 geführten Verfahren sowie über die gegen Organe des öffentlichen Sicherheitsdienstes erhobenen Vorwürfe aus disziplinar- und strafrechtlicher Sicht.
+(2) Der Sicherheitsbericht enthält einen Bericht über die Vollziehung dieses Bundesgesetzes im abgelaufenen Jahre, der über die Schwerpunkte der Tätigkeit der Sicherheitsbehörden, der Sicherheitsakademie und der Organe des öffentlichen Sicherheitsdienstes Aufschluß gibt. Darüber hinaus enthält der Sicherheitsbericht die Kriminal- und Verurteiltenstatistik dieses Jahres, Angaben über kriminalpolitisch wesentliche Entwicklungen aus der Sicht der Bundesminister für Inneres und für Justiz, das Ergebnis der stichprobenweise vorgenommenen Überprüfung der Gesetzmäßigkeit einzelner DNA-Untersuchungen (§ 67), statistische Angaben über die in diesem Jahr gemäß den §§ 88 bis 90 geführten Verfahren sowie über die gegen Organe des öffentlichen Sicherheitsdienstes erhobenen Vorwürfe aus disziplinar- und strafrechtlicher Sicht. Schließlich enthält der Sicherheitsbericht die in diesem Jahr vom Menschenrechtsbeirat erstatteten Empfehlungen samt den zugehörigen qualifizierten Mindermeinungen und den in diesem Zusammenhang getroffenen Maßnahmen.
+
+## § 93a
+<!-- {"label":"§ 93a","id":"NOR12067221","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+
+**Regierungsinformation**
+§ 93a. (1) Der Bundesminister für Inneres hat die anderen Mitglieder der Bundesregierung von Umständen zu unterrichten, die für die Wahrnehmung der gesetzlichen Aufgaben in deren Zuständigkeitsbereich oder für die Wahrung des Ansehens der Bundesregierung von Bedeutung sind; dies gilt nicht für Umstände aus dem Vollziehungsbereich des Bundesministers für Landesverteidigung.
+(2) Die Sicherheitsdirektion hat den Landeshauptmann von Umständen zu unterrichten, die für die Wahrnehmung der gesetzlichen Aufgaben des Landeshauptmannes oder der Landesregierung oder für die Wahrung von deren Ansehen von Bedeutung sind.
+(3) Zur Erfüllung der Aufgaben nach den Abs. 1 und 2 sind die Sicherheitsbehörden ermächtigt, personenbezogene Daten aus offenen Quellen zu ermitteln. Solche Daten sind nach fünf Jahren zu löschen, es sei denn, daß bereits früher erkennbar ist, daß ermittelte Daten zu weiterer Aufgabenerfüllung nicht benötigt werden.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12067222","since":"1999-08-14","amended_by":"BGBl. I Nr. 146/1999"} -->
@@ -1119,8 +1147,8 @@ Sicherheitsbericht
 (2) Mit dem Inkrafttreten der §§ 5a und 5b in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt das Überwachungsgebührengesetz, BGBl. Nr. 214/1964, außer Kraft.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12065723","since":"1996-12-31","amended_by":"BGBl. Nr. 759/1996"} -->
+<!-- {"label":"§ 98","id":"NOR12067224","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
-Vollziehung
+**Vollziehung**
 § 98. (1) Mit der Vollziehung der §§ 5a ausgenommen Abs. 3 Z 1, 5b, 91 Abs. 2 und 93 ist die Bundesregierung betraut.
-(2) Im übrigen ist mit der Vollziehung dieses Bundesgesetzes der Bundesminister für Inneres, hinsichtlich der §§ 31 Abs. 3 und 59 Abs. 3 im Einvernehmen mit den beteiligten Bundesministern, hinsichtlich der §§ 38a Abs. 5 und 47 Abs. 3 im Einvernehmen mit dem Bundesminister für Justiz betraut.
+(2) Im übrigen ist mit der Vollziehung dieses Bundesgesetzes der Bundesminister für Inneres, hinsichtlich der §§ 25 Abs. 3, 31 Abs. 3 und 59 Abs. 3 im Einvernehmen mit den beteiligten Bundesministern, hinsichtlich der §§ 38a Abs. 5 und 47 Abs. 3 im Einvernehmen mit dem Bundesminister für Justiz betraut.

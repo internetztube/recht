@@ -3897,8 +3897,8 @@ wenn sie mit dem Antragsgegner in häuslicher Gemeinschaft leben oder innerhalb 
 ## § 382c
 <!-- {"label":"§ 382c","id":"NOR12040736","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
-Verfahren und Anordnung
-§ 382c. (1) Von der Anhörung des Antragsgegners vor Erlassung der einstweiligen Verfügung nach § 382b Abs. 1 ist insbesondere abzusehen, wenn eine weitere Gefährdung durch den Antragsgegner unmittelbar droht. Dies kann sich vor allem aus einem Bericht der Sicherheitsbehörde ergeben, den das Gericht von Amts wegen beizuschaffen hat; die Sicherheitsbehörden sind verpflichtet, solche Berichte den Gerichten unverzüglich zu übersenden. Wird jedoch der Antrag ohne unnötigen Aufschub nach einem Rückkehrverbot gestellt (§ 38a Abs. 7 SPG), ist dieser dem Antragsgegner unverzüglich zuzustellen.
+**Verfahren und Anordnung**
+§ 382c. (1) Von der Anhörung des Antragsgegners vor Erlassung der einstweiligen Verfügung nach § 382b Abs. 1 ist insbesondere abzusehen, wenn eine weitere Gefährdung durch den Antragsgegner unmittelbar droht. Dies kann sich vor allem aus einem Bericht der Sicherheitsbehörde ergeben, den das Gericht von Amts wegen beizuschaffen hat; die Sicherheitsbehörden sind verpflichtet, solche Berichte den Gerichten unverzüglich zu übersenden. Wird jedoch der Antrag ohne unnötigen Aufschub nach einem Betretungsverbot gestellt (§ 38a Abs. 7 SPG), ist dieser dem Antragsgegner unverzüglich zuzustellen.
 (2) Der Auftrag zum Verlassen der Wohnung ist, wenn der Antragsteller nichts anderes beantragt, dem Antragsgegner durch das Vollstreckungsorgan beim Vollzug zuzustellen. Dieser Zeitpunkt ist dem Antragsteller mitzuteilen.
 (3) Vom Inhalt des Beschlusses, mit dem über einen Antrag auf Erlassung einer einstweiligen Verfügung nach § 382b entschieden wird, und von einem Beschluß, mit dem die einstweilige Verfügung aufgehoben wird, sind auch
 - 1. im örtlichen Wirkungsbereich einer Bundespolizeidirektion diese, sonst die örtlich zuständige Bezirksverwaltungsbehörde als Sicherheitsbehörde,
