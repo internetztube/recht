@@ -41,6 +41,20 @@ language_status: "official"
 **a) Pensionsversicherung der Arbeiter.**
 § 13. Zur Pensionsversicherung der Arbeiter gehören die in der Pensionsversicherung pflichtversicherten Personen hinsichtlich jener Beschäftigungen, die nicht die Zugehörigkeit zur Pensionsversicherung der Angestellten nach § 14 oder zur knappschaftlichen Pensionsversicherung nach § 15 begründen.
 
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR12093458","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
+
+**Selbstversicherung bei mehrfacher Beschäftigung.**
+§ 19a. (1) Personen, die gemäß § 5 Abs. 1 Z. 2 in einem oder mehreren Beschäftigungsverhältnissen von der Vollversicherung ausgenommen sind, können, solange sie ihren Wohnsitz im Inland haben, der Selbstversicherung in der Kranken- und Pensionsversicherung hinsichtlich dieses Beschäftigungsverhältnisses (dieser Beschäftigungsverhältnisse) beitreten, wenn ihnen von mehreren Dienstgebern zusammen ein Entgelt gebührt, das die in § 5 Abs. 2 genannten Beträge übersteigt.
+(2) Die Selbstversicherung beginnt mit dem auf den Beitritt folgenden Tag.
+(3) Die Selbstversicherung endet
+- 1. mit dem Wegfall ihrer Voraussetzungen;
+- 2. mit dem Tage des Austrittes;
+- 3. wenn der fällige Beitrag nicht binnen zwei Monaten nach Ablauf des Monates, für den er gelten soll, gezahlt worden ist, mit dem Ende des Monates, für den zuletzt ein Beitrag entrichtet worden ist.
+(4) Der Antrag auf Selbstversicherung ist unter Bedachtnahme auf § 26 bei jenem Krankenversicherungsträger zu stellen, der nach dem Wohnsitz des Antragstellers für die Pflichtversicherung zuständig wäre. Dieser Versicherungsträger ist auch zur Durchführung der Krankenversicherung zuständig. Ist der Antragsteller bereits bei einem anderen Krankenversicherungsträger pflichtversichert, so ist dieser Versicherungsträger zur Entgegennahme des Antrages und zur Durchführung der Versicherung zuständig.
+(5) Die nach Abs. 1 Selbstversicherten sind der Pensionsversicherung der Arbeiter zugehörig, es sei denn, daß sie bereits in der Pensionsversicherung der Angestellten oder in der knappschaftlichen Pensionsversicherung pflichtversichert sind. In diesem Falle sind sie auch in Ansehung der Selbstversicherung dem Versicherungszweig zugehörig, in dem die Pflichtversicherung besteht.
+(6) Bezüglich der Gewährung von Leistungen sowohl nach diesem Bundesgesetz als auch nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221 hat die Selbstversicherung nach Abs. 1 die gleichen Rechtswirkungen wie eine Pflichtversicherung in der Kranken- und in der Pensionsversicherung. Dies gilt auch in Ansehung der Berechtigung zur Weiterversicherung in der Pensionsversicherung.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12093472","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
 
@@ -60,6 +74,12 @@ language_status: "official"
 
 **Meldung nur pensionsversicherter Personen**
 § 37a. Für die Meldung der nur in der Pensionsversicherung pflichtversicherten Personen sind die Grundsätze der §§ 33 bis 35 mit der Maßgabe entsprechend anzuwenden, daß die Meldung beim Träger der Pensionsversicherung zu erstatten ist.
+
+## § 37b
+<!-- {"label":"§ 37b","id":"NOR12093481","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
+
+**Meldung der in der Zusatzversicherung Versicherten**
+§ 37b. Für die Meldungen der in der Zusatzversicherung in der Unfallversicherung gemäß § 22a Versicherten sind die Grundsätze der §§ 33 und 34 mit der Maßgabe entsprechend anzuwenden, daß die Meldungen von dem Rechtsträger, der die Einbeziehung in die Zusatzversicherung beantragt hat, bei der Allgemeinen Unfallversicherungsanstalt zu erstatten sind; das Nähere ist unter Bedachtnahme auf die besonderen Verhältnisse der in Betracht kommenden Versichertengruppen in der Satzung dieses Versicherungsträgers zu regeln.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12093484","since":"1956-01-01"} -->
@@ -213,6 +233,21 @@ language_status: "official"
 (4) Treffen mehrere Rentenansprüche aus der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz oder treffen Rentenansprüche aus einer dieser Pensionsversicherungen mit einem Rentenanspruch aus der Unfallversicherung zusammen, wobei in beiden in Betracht kommenden Versicherungszweigen die Voraussetzungen für den Hilflosenzuschuß (Abs. 1) erfüllt sein müssen, so ist der Hilflosenzuschuß von der Summe dieser Rentenansprüche unter Bedachtnahme auf die im Abs. 2 genannten Mindest- und Höchstbeträge zu ermitteln. Ist aber die halbe monatliche Vollrente aus der Unfallversicherung (§ 182a) höher als der im Abs. 2 genannte Höchstbetrag, gebührt der Hilflosenzuschuß in der Höhe der halben Vollrente.
 (5) In den Fällen des Abs. 4 erster Satz ist der Hilflosenzuschuß von dem Versicherungsträger festzustellen und flüssigzumachen, demgegenüber der höhere oder höchste Renten(Pensions)anspruch besteht. Erhöht sich jedoch nach Aufnahme der laufenden Zahlung des Hilflosenzuschusses der vom anderen Pensionsversicherungsträger flüssiggemachte Pensionsanspruch und wird dadurch zur höheren Leistung bzw. fällt eine höhere Pension neu an, tritt hinsichtlich der Zuständigkeit für die Feststellung bzw. Flüssigmachung des Hilflosenzuschusses keine Änderung ein. In den Fällen des Abs. 4 zweiter Satz ist der Hilflosenzuschuß vom Träger der Unfallversicherung festzustellen und flüssigzumachen.
 
+## § 110
+<!-- {"label":"§ 110","id":"NOR12093588","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
+
+**Sachliche Abgabenfreiheit.**
+§ 110. (1) Von der Entrichtung der bundesrechtlich geregelten öffentlichen Abgaben, der Bundesverwaltungsabgaben sowie der Gerichts- und Justizverwaltungsgebühren sind – unbeschadet des § 6 des Umsatzsteuergesetzes 1972 und der Bestimmungen des Abs. 2 – befreit:
+- 1. Rechtsgeschäfte, Rechtsurkunden und sonstige Schriften sowie die im Verfahren vor den Gerichten und Verwaltungsbehörden durchgeführten Amtshandlungen, wenn sie die Übertragung von Liegenschaften, Räumen, Einrichtungsgegenständen und Gerätschaften betreffen, die zwischen den Versicherungsträgern (dem Hauptverband) untereinander vorgenommen wird, auch wenn diese Gegenstände nicht ganz oder überwiegend der Erfüllung der Aufgaben der Versicherungsträger dienen oder wenn sie die Durchsetzung von Ersatzansprüchen gegen den Dienstgeber (§ 334) oder dritte Personen (§ 335) betreffen;
+- 2. Rechtsgeschäfte, Rechtsurkunden, sonstige Schriften und die im Verfahren vor den Gerichten, Verwaltungsbehörden, Einigungskommissionen, nach sozialversicherungsrechtlichen Vorschriften errichteten Kommissionen, Ausschüssen und Schiedsgerichten durchgeführten Amtshandlungen, wenn sie Rechtsverhältnisse betreffen, die begründet oder abgewickelt werden,
+  - a) in Durchführung der in diesem Bundesgesetz geregelten Versicherungen zwischen den Versicherungsträgern und dem Hauptverband einerseits und den Versicherten, deren Dienstgebern, den Anspruchswerbern und Anspruchsberechtigten auf Leistungen der Versicherung, den Vertragspartnern der Versicherung sowie den Trägern der Sozialhilfe anderseits,
+  - b) von den Versicherungsträgern und dem Hauptverband zur Beschaffung, Sicherung, Instandhaltung oder Erneuerung von Liegenschaften, Räumen, Einrichtungsgegenständen und Gerätschaften, die der Erfüllung der Aufgaben der Versicherung dienen, soweit sie nicht ausschließlich oder überwiegend für die Anlage von Vermögensbeständen bestimmt sind;
+- 3. alle Amtshandlungen, Urkunden und sonstigen Schriften, die zur Bildung der Verwaltungskörper der Versicherungsträger und des Hauptverbandes notwendig sind;
+- 4. Kostenbeteiligungen (Zuzahlungen), die von den Versicherten bei der Inanspruchnahme der nach diesem Bundesgesetz gebührenden Leistungen zu tragen sind.
+(2) In einem Exekutionsverfahren, das vom Versicherungsträger zur Eintreibung nicht rechtzeitig entrichteter Beiträge eingeleitet wird, ist der Verpflichtete von den Gerichts- und Justizverwaltungsgebühren nicht befreit.
+(3) Die Befreiung nach Abs. 1 besteht für Rechtsurkunden und sonstige Schriften nur so lange, als diese zur Begründung und Abwicklung der dort bezeichneten Rechtsverhältnisse verwendet werden. Wird davon ein anderer Gebrauch gemacht, so sind die in Betracht kommenden Abgaben nachträglich zu entrichten.
+(4) Das Disziplinarverfahren gegen Bedienstete der Versicherungsträger und des Hauptverbandes ist von den Stempel- und Rechtsgebühren befreit.
+
 ## § 112
 <!-- {"label":"§ 112","id":"NOR12093590","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
 
@@ -358,6 +393,12 @@ language_status: "official"
 **Gewährung der Unfallheilbehandlung durch den Träger der Unfallversicherung.**
 § 191. (1) Anspruch auf Unfallheilbehandlung besteht, wenn und soweit der Versehrte nicht auf die entsprechenden Leistungen aus einer gesetzlichen Krankenversicherung Anspruch hat bzw. für ihn kein solcher Anspruch besteht.
 (2) Der Träger der Unfallversicherung kann die Gewährung der sonst vom Träger der Krankenversicherung zu erbringenden Leistungen der im § 189 Abs. 2 bezeichneten Art jederzeit an sich ziehen. Er tritt dann hinsichtlich dieser Leistungen dem Versehrten und seinen Angehörigen gegenüber in alle Pflichten und Rechte des Trägers der Krankenversicherung ein. Der Träger der Unfallversicherung hat in diesen Fällen dem Träger der Krankenversicherung anzuzeigen, daß er von einem bestimmten Tage an die Heilbehandlung gewährt; von diesem Zeitpunkt an hat der Versehrte gegen den Träger der Krankenversicherung keinen Anspruch auf die entsprechenden Leistungen der Krankenversicherung.
+
+## § 192
+<!-- {"label":"§ 192","id":"NOR12093683","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
+
+**Unfallheilbehandlung für selbständig Erwerbstätige, deren mitversicherte Angehörige sowie für Schüler und Studenten**
+§ 192. Die gemäß § 7 Z. 2 lit. b teilversicherten Zwischenmeister (Stückmeister), die gemäß § 7 Z. 3 lit. c teilversicherten öffentlichen Verwalter, die gemäß den §§ 8 und 19 Unfallversicherten, die selbständig erwerbstätig sind, sowie ihre im Betrieb tätigen gemäß § 19 Abs. 1 Z. 2 versicherten Angehörigen, ferner die gemäß § 8 Abs. 1 Z. 3 lit. h und i dieses Bundesgesetzes teilversicherten Schüler und Studenten, die gemäß den §§ 3 und 11 Abs. 1 Z. 1 des Bauern-Sozialversicherungsgesetzes Unfallversicherten sowie die gemäß § 11 Abs. 1 Z. 2 des Bauern-Sozialversicherungsgesetzes versicherten Angehörigen erhalten die Heilbehandlung gemäß § 191 erst vom Beginn des dritten Monats nach dem Eintritt des Versicherungsfalles an. Der Träger der Unfallversicherung kann unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit durch die Satzung bestimmen, ob, unter welchen Voraussetzungen und inwieweit schon von einem früheren Zeitpunkt an Heilbehandlung nach § 191 oder an deren Stelle Geldleistungen zu gewähren sind.
 
 ## § 193
 <!-- {"label":"§ 193","id":"NOR12093684","since":"1956-01-01"} -->
@@ -556,6 +597,20 @@ Die Witwerpension gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftig
 **Abfindung.**
 § 291. § 269 ist entsprechend anzuwenden.
 
+## § 297
+<!-- {"label":"§ 297","id":"NOR12093822","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
+
+**Verwaltungshilfe der Träger der Sozialhilfe**
+§ 297. Der Träger der Pensionsversicherung kann, wenn nicht schon unter Berücksichtigung des ihm bekannten Nettoeinkommens der anzuwendende Richtsatz überschritten wird, zur Feststellung der Ausgleichszulage die Verwaltungshilfe des zuständigen Trägers der Sozialhilfe in Anspruch nehmen. Insbesondere kann der zuständige Träger der Sozialhilfe um die Ermittlung von Sachbezügen ersucht werden.
+
+## § 298
+<!-- {"label":"§ 298","id":"NOR12093823","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
+
+**Verpflichtung zur Anzeige von Änderungen des Nettoeinkommens und des in Betracht kommenden Richtsatzes**
+§ 298. (1) Der Pensionsberechtigte, der eine Ausgleichszulage bezieht, ist verpflichtet, jede Änderung des Nettoeinkommens oder der Umstände, die eine Änderung des Richtsatzes bedingen, dem Träger der Pensionsversicherung gemäß § 40 anzuzeigen.
+(2) Der Träger der Pensionsversicherung hat, beginnend mit dem Jahre 1976, jeden Pensionsberechtigten, der eine Ausgleichszulage bezieht, innerhalb von jeweils drei Jahren mindestens einmal zu einer Meldung seines Nettoeinkommens und seiner Unterhaltsansprüche sowie aller Umstände, die für die Höhe des Richtsatzes maßgebend sind, zu verhalten. Kommt der Pensionsberechtigte der Aufforderung des Versicherungsträgers innerhalb von zwei Monaten nach ihrer Zustellung nicht nach, so hat der Pensionsversicherungsträger die Ausgleichszulage mit dem dem Ablauf von weiteren zwei Monaten folgenden Monatsersten zurückzuhalten. Die Ausgleichszulage ist, sofern sie nicht wegzufallen hat, unter Bedachtnahme auf die Bestimmungen des § 296 nachzuzahlen, wenn der Pensionsberechtigte seine Meldepflicht erfüllt oder der Pensionsversicherungsträger auf andere Weise von der maßgebenden Sachlage Kenntnis erhalten hat.
+(3) Die Träger der Sozialhilfe haben bezüglich aller Bezieher einer Ausgleichszulage, die sich gewöhnlich in ihrem Zuständigkeitsbereich aufhalten, ihnen bekannt gewordene Änderungen des Nettoeinkommens oder der Umstände, die eine Änderung des Richtsatzes bedingen, dem Träger der Pensionsversicherung mitzuteilen.
+
 ## § 300
 <!-- {"label":"§ 300","id":"NOR12093825","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
 
@@ -663,11 +718,41 @@ Die Witwerpension gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftig
 § 322. (1) Die Versicherungsträger, die Krankenanstalten, Heil(Kur)anstalten, Erholungs- und Genesungsheime sowie ähnliche Einrichtungen betreiben, sollen mit anderen Versicherungsträgern, die diese Einrichtungen für ihre Versicherten in Anspruch nehmen, über die zu ersetzenden Verpflegskosten Vereinbarungen treffen.
 (2) Kommt eine Vereinbarung im Sinne des Abs. 1 nicht zustande, setzt der Hauptverband die Verpflegskosten mit verbindlicher Wirkung fest.
 
+## § 323
+<!-- {"label":"§ 323","id":"NOR12093861","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
+
+**ABSCHNITT II.**
+**Beziehungen der Versicherungsträger zu den Trägern der Sozialhilfe**
+**Pflichten der Träger der Sozialhilfe**
+§ 323. Die gesetzlichen Pflichten der Träger der Sozialhilfe zur Unterstützung Hilfsbedürftiger werden durch dieses Bundesgesetz nicht berührt.
+
+## § 327
+<!-- {"label":"§ 327","id":"NOR12093865","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
+
+**Ersatzleistungen aus der Pensionsversicherung.**
+§ 327. Aus den Renten der Pensionsversicherung gebührt dem Träger der Sozialhilfe Ersatz für jede Leistung der Sozialhilfe im Sinne des § 324, für die nicht schon ein Ersatzanspruch nach § 325 oder nach § 326 besteht. Andere Leistungen der Pensionsversicherung als die Renten dürfen zur Befriedigung des Ersatzanspruches nicht herangezogen werden.
+
 ## § 328
 <!-- {"label":"§ 328","id":"NOR12093866","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
 
 **Abgeltung des Ersatzanspruches bei Krankenbehandlung.**
 § 328. Kosten einer mit Arbeitsunfähigkeit verbundenen Krankenbehandlung (§§ 133 bis 137) sind mit einem Betrag abzugelten, der für jeden Tag der Dauer einer solchen Behandlung im Ausmaß des halben Krankengeldes (§ 141 Abs. 1) zu leisten ist.
+
+## § 329
+<!-- {"label":"§ 329","id":"NOR12093867","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
+
+**Abzug von den Geldleistungen der Sozialversicherung.**
+§ 329. Der Versicherungsträger hat die Beträge, die er zur Befriedigung der Ersatzansprüche der Träger der Sozialhilfe (§§ 324 bis 327) aufgewendet hat, von den Geldleistungen der Sozialversicherung abzuziehen, doch darf der Abzug bei wiederkehrenden Geldleistungen jeweils den halben Betrag der einzelnen fälligen Geldleistung nicht übersteigen. Für den Abzug bedarf es nicht der Zustimmung des Unterstützten.
+
+## § 330
+<!-- {"label":"§ 330","id":"NOR12093868","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
+
+**Frist für die Geltendmachung des Ersatzanspruches.**
+§ 330. (1) Der Ersatzanspruch des Trägers der Sozialhilfe für Sachleistungen ist ausgeschlossen, wenn er nicht spätestens sechs Monate nach Ablauf der Leistung der Sozialhilfe beim Versicherungsträger geltend gemacht wird.
+(2) Für Geldleistungen kann der Anspruch auf Ersatz vom Träger der Sozialhilfe nur erhoben werden, wenn
+- 1. die Leistung der Sozialhilfe innerhalb von 14 Tagen nach der Zuerkennung, sofern jedoch der Träger der Sozialhilfe erst später vom Anspruch des Versicherten auf die Geldleistungen aus der Sozialversicherung Kenntnis erhält, innerhalb von 14 Tagen nach diesem Zeitpunkt dem Versicherungsträger angezeigt wird und
+- 2. der Anspruch auf Ersatz spätestens innerhalb von zwei Monaten nach dem Tag geltend gemacht wird, an dem der Träger der Sozialhilfe vom Anfall der Geldleistung aus der Sozialversicherung durch den Versicherungsträger benachrichtigt worden ist.
+(3) Der Ersatzanspruch des Trägers der Sozialhilfe für Geldleistungen ist für eine Zeit ausgeschlossen, für die eine Geldleistung aus der Sozialversicherung fällig geworden ist, wenn der Träger der Sozialhilfe nach einer gemäß Abs. 2 Z. 1 erstatteten Anzeige vom Anfall der Geldleistung aus der Sozialversicherung durch den Versicherungsträger benachrichtigt worden ist.
 
 ## § 336
 <!-- {"label":"§ 336","id":"NOR12093874","since":"1956-01-01"} -->
@@ -726,6 +811,13 @@ Die Witwerpension gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftig
 § 366. (1) Anspruchswerber und Anspruchsberechtigte sind verpflichtet, sich einer ärztlichen Untersuchung oder einer Beobachtung in einer Krankenanstalt zu unterziehen, die der zuständige Versicherungsträger anordnet, um das Vorliegen und den Grad von gesundheitlichen Schädigungen festzustellen, die Voraussetzung für den Anspruch auf eine Leistung sind.
 (2) Wird einer Anordnung des Versicherungsträgers im Sinne des Abs. 1 nicht entsprochen, so kann er der Entscheidung über den Leistungsanspruch den Sachverhalt, soweit er festgestellt ist, zugrunde legen. Dies darf jedoch nur geschehen, wenn die Anordnung unter Androhung der Säumnisfolgen und mit Setzung einer angemessenen Frist vorgenommen wird. Die Anordnung ist aufzuheben, wenn die aufgeforderte Person glaubhaft macht, daß sie durch ein unvorhergesehenes oder unabwendbares Ereignis ohne ihr Verschulden verhindert war, der Anordnung fristgerecht nachzukommen.
 (3) Zur Klärung der Frage, ob ein Krankheitszustand ganz oder teilweise als Berufskrankheit anzusehen ist, kann der Träger der Unfallversicherung eine gutächtliche Äußerung des Arbeitsinspektionsarztes beim Zentralarbeitsinspektorate einholen. Einem Antrage des Arbeitsinspektionsarztes auf Vornahme von Ermittlungen, erforderlichenfalls von weiteren ärztlichen Untersuchungen hat der Versicherungsträger zu entsprechen.
+
+## § 369
+<!-- {"label":"§ 369","id":"NOR12093918","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
+
+**2. UNTERABSCHNITT.**
+**Verfahren über Ersatzansprüche der Träger der Sozialhilfe gemäß Abschnitt II des Fünften Teiles**
+§ 369. Im Verfahren über Ersatzansprüche der Träger der Sozialhilfe gemäß Abschnitt II des Fünften Teiles steht den Versicherungsträgern ein Bescheidrecht nicht zu.
 
 ## § 370
 <!-- {"label":"§ 370","id":"NOR12093919","since":"1956-01-01"} -->
@@ -958,6 +1050,14 @@ Die Witwerpension gebührt für die Dauer der Erwerbsunfähigkeit und Bedürftig
 
 § 403. (1) Auf das Verfahren über die im § 400 bezeichneten Berufungen finden, soweit nicht in diesem Bundesgesetz abweichende Bestimmungen getroffen sind, die Vorschriften des Ersten Abschnittes des Vierten Teiles und des Fünften Teiles der Zivilprozeßordnung, RGBl. Nr. 113/1895, in der jeweils geltenden Fassung sinngemäß Anwendung.
 (2) Auf das Verfahren über die im § 401 bezeichneten Rekurse finden, soweit nicht in diesem Bundesgesetz abweichende Bestimmungen getroffen sind, die Vorschriften des Dritten Abschnittes des Vierten Teiles der Zivilprozeßordnung sinngemäß Anwendung.
+
+## § 404
+<!-- {"label":"§ 404","id":"NOR12093954","since":"1980-01-01"} -->
+
+**Gutachten des Oberlandesgerichtes Wien.**
+§ 404. (1) Das Oberlandesgericht Wien hat auf Antrag des Bundesministeriums für Justiz über Rechtsfragen von grundsätzlicher Bedeutung, die in rechtskräftigen Entscheidungen in Leistungssachen, ausgenommen in Streitigkeiten über Ersatzansprüche der Träger der Sozialhilfe, nach diesem oder einem anderen Sozialversicherungsgesetz verschieden entschieden worden sind, ein Gutachten zu beschließen.
+(2) Das Oberlandesgericht Wien beschließt das Gutachten in nichtöffentlicher Sitzung in einem Senat von fünf Richtern. Der Senat setzt sich zusammen aus dem Präsidenten oder Vizepräsidenten des Oberlandesgerichtes Wien als Vorsitzenden und vier Richtern, die Mitglieder von Senaten sein müssen, denen die Entscheidung über Berufungen gemäß § 400 und Rekurse gemäß § 401 übertragen ist.
+(3) Das Oberlandesgericht Wien hat je eine Ausfertigung der von ihm beschlossenen Gutachten den Bundesministerien für Justiz und für soziale Verwaltung zuzustellen. Das Bundesministerium für Justiz hat diese Gutachten im Amtsblatt der österreichischen Justizverwaltung zu veröffentlichen.
 
 ## § 405
 <!-- {"label":"§ 405","id":"NOR12093955","since":"1956-01-01"} -->
@@ -1590,25 +1690,21 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (6) Die Bestimmungen des § 447b des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 70 dieses Bundesgesetzes treten am 1. Jänner 1968 mit der Maßgabe in Kraft, daß im Geschäftsjahr 1968 Anspruch auf Zuschüsse besteht, wenn die Voraussetzungen hiefür im Geschäftsjahr 1967 erfüllt waren; sie treten mit 31. Dezember 1970 außer Kraft.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12161059","since":"1979-01-01"} -->
+<!-- {"label":"Art. 6","id":"NOR12161064","since":"1980-01-01"} -->
 
 **Artikel VI**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 684/1978, zu BGBl. Nr. 189/1955)**
-(1) Die erstmaligen Meldungen für Personen, die nach den Bestimmungen dieses Bundesgesetzes der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz am 1. Jänner 1979 unterliegen und nicht schon zur Pflichtversicherung angemeldet sind, sind bis 31. März 1979 beim zuständigen Versicherungsträger zu erstatten. Die Bestimmungen der §§ 33 bis 38, 41 bis 43 und 111 bis 113 des Allgemeinen Sozialversicherungsgesetzes sind entsprechend anzuwenden.
-(2) Die Antragstellung für die Selbstversicherung gemäß § 18 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 11 ist auch in den Fällen zulässig, in denen die Antragsfrist gemäß § 18 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 11 am 1. Jänner 1979 noch nicht abgelaufen ist.
-(3) Leistungen, die ihrer Art nach als freiwillige soziale Zuwendungen im Sinne der Richtlinien gemäß § 31 Abs. 3 Z. 3 des Allgemeinen Sozialversicherungsgesetzes nach dem Stand vom 31. Dezember 1978 gelten, können auch nach dem 31. Dezember 1978 in dem vor dem 1. Mai 1978 vom zuständigen Verwaltungskörper des Versicherungsträgers beschlossenen Ausmaß, einschließlich des dem Versicherungsträger im Zusammenhang mit der Erbringung dieser Leistungen erwachsenen Sach- und Personalaufwandes, soweit er nicht von den einzelnen Bediensteten getragen wurde, weiter gewährt werden, auch wenn dadurch der Gesamtaufwand für freiwillige soziale Zuwendungen den Hundertsatz von 3,5 der laufenden Bezüge aller Sozialversicherungsbediensteten im abgelaufenen Geschäftsjahr übersteigt. In diesem Falle ist die Einführung neuer und die Erhöhung bisher gewährter freiwilliger sozialer Zuwendungen erst dann zulässig, wenn der Gesamtaufwand für freiwillige soziale Zuwendungen unter diesen Hundertsatz sinkt.
-(4) Ist eine Person, die am 1. Jänner 1979 auf Grund der Folgen eines Unfalles, der erst gemäß § 176 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. III Z. 1 einem Arbeitsunfall gleichgestellt wird, völlig erwerbsunfähig, so sind ihr die Leistungen aus der Unfallversicherung zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1979 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1979 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
-(5) Im Falle des durch einen Unfall verursachten Todes des Versicherten, der erst gemäß § 176 Abs. 4 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. III Z. 1 einem Arbeitsunfall gleichgestellt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1979 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1979 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
-(6) Die Bestimmungen des § 225 Abs. 1 Z. 1 lit. b des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 1 sind nur anzuwenden, wenn der Stichtag nach dem 31. Dezember 1978 liegt.
-(7) Die Bestimmungen des § 252 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 4 sind auf Antrag ab 1. Jänner 1979 auch auf Versicherungsfälle anzuwenden, in denen der Stichtag vor dem 1. Jänner 1979 liegt bzw. der Versicherungsfall vor dem 1. Jänner 1956 eingetreten ist. Die Leistung gebührt ab 1. Jänner 1979, wenn der Antrag bis 31. Dezember 1979 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
-(8) § 258 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes gilt nicht, wenn
-- a) der Eheschließung eine nach dem 1. Juli 1978 erfolgte Scheidung gemäß § 55 des Ehegesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 303/1978 vorangegangen ist und
-- b) diese darauffolgende Ehe in der Zeit vom 1. Juli 1978 bis 31. Dezember 1981 geschlossen worden ist und der Altersunterschied der Ehegatten nicht mehr als 25 Jahre betragen hat.
-(9) Die Bestimmung des § 264 Abs. 1 lit. a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 10 ist auf Antrag auch für rechtskräftig zuerkannte Hinterbliebenenpensionen anzuwenden, deren Stichtag im Kalenderjahr 1978 liegt. Wird der Antrag bis 31. Dezember 1980 gestellt, gebührt die neu berechnete Pension ab 1. Jänner 1979, in allen anderen Fällen ab dem der Antragstellung folgenden Monatsersten.
-(10) Leidet ein Versicherter am 1. Jänner 1979 an einer Krankheit, die erst auf Grund der Bestimmung des Art. V Z. 27 als Berufskrankheit anerkannt wird, so sind ihm die Leistungen der Unfallversicherung zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1979 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1979 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
-(11) Im Falle des durch eine Krankheit verursachten Todes des Versicherten, die erst auf Grund der Bestimmungen des Art. V Z. 27 als Berufskrankheit anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1979 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1979 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
-(12) Bis zum Wirksamwerden der Richtlinien nach § 31 Abs. 3 Z. 21 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 18 lit. c haben die Versicherungsträger bei Beurteilung der besonderen sozialen Schutzbedürftigkeit im Sinne des § 136 Abs. 5 des Allgemeinen Sozialversicherungsgesetzes nach Maßgabe der diesbezüglichen Empfehlung des Hauptverbandes der österreichischen Sozialversicherungsträger nach dem Stand vom 31. Dezember 1978 vorzugehen.
+**(Anm.: aus BGBl. Nr. 530/1979, zu BGBl. Nr. 189/1955)**
+(1) Die gemäß § 20 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der vor dem 1. Jänner 1980 geltenden Fassung bestehende Höherversicherung für Mitglieder der im § 176 Abs. 1 Z. 7 genannten Körperschaften (Vereinigungen), soweit sie am 31. Dezember 1979 noch aufrecht ist, endet mit Ablauf dieses Tages. Der zuständige Versicherungsträger hat aus dieser Versicherung, sofern und solange die Voraussetzungen hiefür gegeben sind und nicht Abs. 6 anwendbar ist, noch die vor diesem Zeitpunkt unter Berücksichtigung der Höherversicherung bescheidmäßig zuerkannten Geldleistungen sowie nach dem Tod des Beziehers einer derartigen Geldleistung die für Hinterbliebene in Betracht kommenden Geldleistungen zu gewähren.
+(2) Für die bis 31. Dezember 1979 eingezahlten Unfall- und Pensionsversicherungsbeiträge gebührt die Vergütung im Sinne des § 82 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes nach den am 31. Dezember 1979 in Geltung gestandenen Vorschriften.
+(3) Die Bestimmung des Art. II Z. 1 ist nur anzuwenden, wenn der Versicherungsfall nach dem 31. Dezember 1979 eingetreten ist.
+(4) Ist eine Person am 1. Jänner 1980 auf Grund der Folgen eines Unfalles, der erst gemäß § 175 Abs. 2 Z. 7 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. III Z. 1 als Arbeitsunfall anerkannt wird, völlig erwerbsunfähig, so sind ihr die Leistungen aus der Unfallversicherung zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1980 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1980 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
+(5) Im Falle des durch einen Unfall verursachten Todes des Versicherten, der erst gemäß § 175 Abs. 2 Z. 7 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. III Z. 1 als Arbeitsunfall anerkannt wird, sind die Leistungen der Unfallversicherung an die Hinterbliebenen zu gewähren, wenn der Versicherungsfall nach dem 31. Dezember 1955 eingetreten ist und der Antrag bis 31. Dezember 1980 gestellt wird. Die Leistungen sind frühestens ab 1. Jänner 1980 zu gewähren. Wird der Antrag später gestellt, gebühren die Leistungen ab dem auf die Antragstellung folgenden Monatsersten.
+(6) Werden die Mitglieder einer der im § 176 Abs. 1 Z. 7 des Allgemeinen Sozialversicherungsgesetzes genannten Körperschaften (Vereinigungen) durch Verordnung gemäß § 22a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 7 in die Zusatzversicherung in der Unfallversicherung einbezogen, so sind die im Zeitpunkt des Beginnes dieser Zusatzversicherung den Mitgliedern (den ehemaligen Mitgliedern) dieser Körperschaft (Vereinigung) bzw. deren Hinterbliebenen gebührenden Geldleistungen aus der Unfallversicherung auf Antrag von dem zur Gewährung dieser Leistungen bisher zuständigen Versicherungsträger neu festzustellen, wenn der Versicherungsfall in Ausübung der diesen Mitgliedern obliegenden Pflichten vor diesem Zeitpunkt eingetreten ist. Der Neufeststellung ist als Bemessungsgrundlage der 1½fache Betrag der sich gemäß § 181 Abs. 1 erster Satz des Allgemeinen Sozialversicherungsgesetzes jeweils ergebenden Bemessungsgrundlage zugrunde zu legen, sofern der gebührenden Geldleistung zu diesem Zeitpunkt nicht eine höhere Bemessungsgrundlage zugrunde liegt.
+(7) Eine gemäß Abs. 6 neufestgestellte Geldleistung gebührt ab dem Zeitpunkt des Beginnes der Zusatzversicherung in der Unfallversicherung (§ 22a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 7), wenn der Antrag innerhalb eines Jahres nach diesem Zeitpunkt gestellt wird, ansonsten ab dem der Antragstellung folgenden Monatsersten.
+(8) Die Bestimmungen des § 227 Z. 11, des § 228 Abs. 1 Z. 1 lit. b, 4, 7 und 8 sowie des § 234 Abs. 1 Z. 9 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. IV Z. 1, 2 und 3 lit. b sind nur anzuwenden, wenn der Stichtag nach dem 31. Dezember 1979 liegt.
+(9) § 455 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. V Z. 22 gilt für verbindliche Bestimmungen der Mustersatzung, die vor dem 1. Jänner 1980 in der Fachzeitschrift „Soziale Sicherheit“ verlautbart worden sind, mit der Maßgabe, daß die Wirkung der Verbindlichkeit nicht der Genehmigung des Bundesministers für soziale Verwaltung bedarf.
+(10) § 455 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. V Z. 22 ist auch dann anzuwenden, wenn eine am 31. Dezember 1979 geltende verbindliche Bestimmung der Mustersatzung nicht durch eine ihr entsprechende Änderung der Satzung eines Krankenversicherungsträgers (§ 435 Abs. 1 Z. 4 des Allgemeinen Sozialversicherungsgesetzes) zu diesem Zeitpunkt übernommen war, es sei denn, daß in der nach dem 31. Dezember 1979 nächstfolgenden Hauptversammlung dieses Krankenversicherungsträgers die Übernahme der verbindlichen Bestimmung der Mustersatzung in die Satzung (§ 435 Abs. 1 Z. 4 des Allgemeinen Sozialversicherungsgesetzes) beschlossen wird.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161060","since":"1979-01-01"} -->
@@ -1626,30 +1722,18 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (2) Bei der Anwendung des § 18 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 11 gilt die Voraussetzung, daß die Arbeitskraft der Antragstellerin überwiegend durch die Pflege und Erziehung des Kindes beansprucht worden ist, jedenfalls als erfüllt, wenn während der in Betracht kommenden Zeit Versicherungspflicht in der gesetzlichen Krankenversicherung nicht bestanden hat.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12161061","since":"1978-12-01"} -->
+<!-- {"label":"Art. 8","id":"NOR12161066","since":"1980-01-01"} -->
 
 **Artikel VIII**
-**Finanzausgleich zwischen der Pensionsversicherungsanstalt der Angestellten und der Pensionsversicherungsanstalt der Arbeiter**
-**(Anm.: aus BGBl. Nr. 684/1978, zu BGBl. Nr. 189/1955)**
-(1) Die Pensionsversicherungsanstalt der Angestellten hat für die Geschäftsjahre 1977 bis 1984 an die Pensionsversicherungsanstalt der Arbeiter einen Hundertsatz der Erträge an Versicherungsbeiträgen für Pflichtversicherte zu überweisen. Dieser Hundertsatz ergibt sich aus dem aliquoten Anteil an den Beiträgen zur Pflichtversicherung bei der Pensionsversicherungsanstalt der Angestellten, und zwar
-im Jahre 1977 für 49 000 Versicherte,
-in den Jahren 1978 und 1979 für je 64 000 Versicherte,
-im Jahre 1980 für 44 000 Versicherte,
-im Jahre 1981 für 34 000 Versicherte,
-im Jahre 1982 für 29 000 Versicherte,
-im Jahre 1983 für 24 000 Versicherte,
-im Jahre 1984 für 15 000 Versicherte.
-Der Hundertsatz ist auf drei Dezimalstellen zu runden.
-(2) Die Überweisungen nach Abs. 1 werden begrenzt mit der Maßgabe, daß
-- a) die Überweisungen für ein Geschäftsjahr 50 v. H. des Gebarungsüberschusses nicht übersteigen dürfen, der im Rechnungsabschluß für dieses Geschäftsjahr ohne Berücksichtigung der Überweisung nachzuweisen wäre, und
-- b) der Gebarungsüberschuß infolge der Überweisung nicht unter 1,5 v. H. des für dieses Geschäftsjahr erwachsenden Aufwandes – ausgenommen die Aufwendungen für die Ausgleichszulagen und die Wohnungsbeihilfen – sinkt.
-(3) Für das Geschäftsjahr 1977 ist die Differenz auf den für 1977 überwiesenen Betrag bis zum 31. Dezember 1978 nachzuentrichten.
-(4) Die Überweisung für das Geschäftsjahr 1978 ist in der Höhe des voraussichtlichen Gesamtbetrages bis zum 31. Dezember 1978 zu bevorschussen. Der Ausgleich ist innerhalb der ersten fünf Monate des Kalenderjahres 1979 vorzunehmen.
-(5) Die Überweisungen für die Geschäftsjahre 1979 bis 1984 sind spätestens bis zum 25. eines jeden Kalendermonates in der Höhe eines Zwölftels des voraussichtlichen Gesamtbetrages zu bevorschussen. Der Ausgleich ist innerhalb der ersten fünf Monate des folgenden Kalenderjahres vorzunehmen.
-(6) Bei der Ermittlung des Bundesbeitrages nach § 80 des Allgemeinen Sozialversicherungsgesetzes hat die Pensionsversicherungsanstalt der Angestellten bei den Aufwendungen die Überweisungen nach den Abs. 1 bis 5 außer Betracht zu lassen.
-(7) Bei der Ermittlung des Bundesbeitrages nach § 80 des Allgemeinen Sozialversicherungsgesetzes hat die Pensionsversicherungsanstalt der Arbeiter bei den Erträgen von der Überweisung für die Geschäftsjahre 1978 bis 1984 jeweils ein Viertel des Betrages außer Betracht zu lassen. Von der Restüberweisung für das Geschäftsjahr 1977 hat die Pensionsversicherungsanstalt der Arbeiter bei der Ermittlung des Bundesbeitrages für das Geschäftsjahr 1978 nach § 80 des Allgemeinen Sozialversicherungsgesetzes 5 906 052,78 S außer Betracht zu lassen.
-(8) Die nach Abs. 7 außer Betracht zu lassenden Mittel sind unmittelbar nach der Überweisung der Liquiditätsreserve nach § 444a des Allgemeinen Sozialversicherungsgesetzes zuzuführen.
-(9) Art. VIII der 32. Novelle zum Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 704/1976, wird aufgehoben.
+**Inkrafttreten**
+**(Anm.: aus BGBl. Nr. 530/1979, zu BGBl. Nr. 189/1955)**
+(1) Dieses Bundesgesetz tritt, soweit im folgenden nichts anderes bestimmt wird, am 1. Jänner 1980 in Kraft.
+(2) Es treten in Kraft:
+- a) rückwirkend mit dem 1. Jänner 1973 Art. VII Abs. 3;
+- b) rückwirkend mit dem 1. Jänner 1977 Art. VII Abs. 4;
+- c) rückwirkend mit dem 1. Jänner 1979 Art. VII Abs. 1;
+- d) mit dem Beginn des Beitragszeitraumes Jänner 1980 Art. I Z. 13.“
+(3) Zur Vorbereitung der Durchführung der Zusatzversicherung in der Unfallversicherung gemäß § 22a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 7 können schon vor dem 1. Jänner 1980 von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an Maßnahmen getroffen, hiebei insbesondere Verordnungen gemäß § 22a des Allgemeinen Sozialversicherungsgesetzes in der Fassung des Art. I Z. 7 erlassen werden. Solche Verordnungen treten frühestens mit 1. Jänner 1980 in Kraft.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12161053","since":"1977-01-01"} -->
