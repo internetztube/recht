@@ -13,9 +13,9 @@ language_status: "official"
 # Verordnung über die Volksgruppenbeiräte
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12013715","since":"1992-07-22","amended_by":"BGBl. Nr. 425/1992"} -->
+<!-- {"label":"§ 1","id":"NOR12014714","since":"1993-12-24","amended_by":"BGBl. Nr. 895/1993"} -->
 
-§ 1. Für die kroatische Volksgruppe, die slowenische Volksgruppe, die ungarische Volksgruppe, die tschechische Volksgruppe und die slowakische Volksgruppe werden Volksgruppenbeiräte eingerichtet.
+§ 1. Für die kroatische Volksgruppe, die slowenische Volksgruppe, die ungarische Volksgruppe, die tschechische Volksgruppe, die slowakische Volksgruppe und die Volksgruppe der Roma werden Volksgruppenbeiräte eingerichtet.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12008957","since":"1977-02-01"} -->
@@ -43,6 +43,11 @@ language_status: "official"
 § 6. Der Volksgruppenbeirat für die slowakische Volksgruppe besteht aus sechs Mitgliedern. Hievon sind drei Mitglieder auf Grund von Vorschlägen der im § 4 Abs. 2 Z 2 des Volksgruppengesetzes genannten Vereinigungen zu bestellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12013719","since":"1992-07-22","amended_by":"BGBl. Nr. 425/1992"} -->
+<!-- {"label":"§ 7","id":"NOR12014716","since":"1993-12-24","amended_by":"BGBl. Nr. 895/1993"} -->
 
-§ 7. Diese Verordnung tritt mit 1. Feber 1977 in Kraft.
+§ 7. Der Volksgruppenbeirat für die Volksgruppe der Roma besteht aus acht Mitgliedern. Hievon sind vier Mitglieder auf Grund von Vorschlägen der im § 4 Abs. 2 Z 2 des Volksgruppengesetzes genannten Vereinigungen zu bestellen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12014715","since":"1993-12-24","amended_by":"BGBl. Nr. 895/1993"} -->
+
+§ 8. Diese Verordnung tritt mit 1. Feber 1977 in Kraft.
