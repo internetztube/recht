@@ -1407,6 +1407,12 @@ Beweiskraft der Urkunden.
 §. 294.
 Privaturkunden begründen, sofern sie von den Ausstellern unterschrieben oder mit ihrem gerichtlich oder notariell beglaubigten Handzeichen versehen sind, vollen Beweis dafür, dass die in denselben enthaltenen Erklärungen von den Ausstellern herrühren.
 
+## § 295
+<!-- {"label":"§ 295","id":"NOR12020431","since":"1939-03-01"} -->
+
+§. 295.
+(Anm.: Aufgehoben durch Art. XVIII Z 1, dRGBl. I S 1999/1938)
+
 ## § 296
 <!-- {"label":"§ 296","id":"NOR12020432","since":"1898-01-01"} -->
 
@@ -1937,6 +1943,23 @@ Welchen Einfluss es auf die Herstellung des Beweises habe, wenn die Partei ohne 
 
 **§. 383.**
 Wenn eine Partei eine Erklärung abgegeben hat, in welcher sie sich erbietet, die zu beweisenden Umstände im Processe eidlich zu bestätigen, die eidliche Abhörung dieser Partei jedoch wegen ihres früheren Todes nicht stattfinden kann, so hat das Gericht die Erklärung nach §. 272 zu würdigen.
+
+## § 384
+<!-- {"label":"§ 384","id":"NOR12020520","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
+
+**Achter Titel.**
+**Sicherung von Beweisen.**
+**§. 384.**
+(1) Die Vornahme eines Augenscheines oder die Vernehmung von Zeugen und Sachverständigen kann zur Sicherung einer Beweisführung in jeder Lage des Rechtsstreites und selbst noch vor Beginn desselben beantragt werden, wenn zu besorgen ist, dass das Beweismittel sonst verloren oder die Benützung desselben erschwert werde.
+(2) Diese Beweisaufnahmen können auch, ohne daß die Voraussetzungen des Abs. 1 vorliegen, angeordnet werden, wenn der gegenwärtige Zustand einer Sache festgestellt werden soll und der Antragsteller ein rechtliches Interesse an dieser Feststellung hat.
+(3) Der Antrag ist bei dem Processgerichte, in dringenden Fällen aber sowie wenn ein Rechtsstreit noch nicht anhängig ist, bei dem Bezirksgerichte anzubringen, in dessen Sprengel die Sachen, welche in Augenschein zu nehmen sind oder die Grundlage des Sachverständigenbeweises zu bilden haben, oder die zu vernehmenden Personen sich befinden. Der Antrag kann zu gerichtlichem Protokoll angebracht werden.
+
+## § 385
+<!-- {"label":"§ 385","id":"NOR12020521","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
+
+**§. 385.**
+(1) Die antragstellende Partei hat die Thatsachen, über welche die Beweisaufnahme erfolgen soll, sowie die Beweismittel unter Benennung der zu vernehmenden Zeugen und der allenfalls vorgeschlagenen Sachverständigen anzugeben. Die Gründe, die den Antrag nach § 384 Abs. 1 oder 2 rechtfertigen, sind von der antragstellenden Partei darzulegen.
+(2) Die antragstellende Partei hat ferner den Gegner zu benennen. Hievon kann nur dann abgesehen werden, wenn sich aus den von der Partei dargelegten Umständen ergibt, dass sie nach Lage der Sache außerstande ist, den Gegner zu bezeichnen.
 
 ## § 386
 <!-- {"label":"§ 386","id":"NOR12020522","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->

@@ -67,6 +67,12 @@ language_status: "official"
 § 24. (1) Wird jemand in ein bestehendes Handelsgeschäft als Gesellschafter aufgenommen oder tritt ein neuer Gesellschafter in eine Handelsgesellschaft ein oder scheidet aus einer solchen ein Gesellschafter aus, so kann ungeachtet dieser Veränderung die bisherige Firma fortgeführt werden.
 (2) Bei dem Ausscheiden eines Gesellschafters, dessen Name in der Firma enthalten ist, bedarf es zur Fortführung der Firma der ausdrücklichen Einwilligung des Gesellschafters oder seiner Erben.
 
+## § 27
+<!-- {"label":"§ 27","id":"NOR12021560","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
+
+§ 27. (1) Wird ein zu einem Nachlasse gehörendes Handelsgeschäft von dem Erben fortgeführt, so finden auf die Haftung des Erben für die früheren Geschäftsverbindlichkeiten die Vorschriften des § 25 entsprechende Anwendung.
+(2) Die unbeschränkte Haftung nach § 25 Abs. 1 tritt nicht ein, wenn die Fortführung des Geschäfts vor dem Ablauf von drei Monaten eingestellt wird. Die dreimonatige Frist läuft von der Einantwortung der Verlassenschaft oder, wenn dem Erben die Besorgung und Benutzung der Verlassenschaft nach § 810 des österreichischen Bürgerlichen Gesetzbuchs überlassen worden ist, von der Erlassung dieser Anordnung. Ist der Erbe nicht eigenberechtigt und ist für ihn kein gesetzlicher Vertreter bestellt, so endet diese Frist nicht vor dem Ablauf von drei Monaten seit der Bestellung eines gesetzlichen Vertreters oder seit dem Eintritt der unbeschränkten Handlungsfähigkeit des Erben.
+
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12021569","since":"1939-03-01"} -->
 
@@ -310,6 +316,16 @@ Auflösung der Gesellschaft und Ausscheiden von Gesellschaftern.
 
 § 138. Ist im Gesellschaftsvertrage bestimmt, daß, wenn ein Gesellschafter kündigt oder stirbt oder wenn der Konkurs über sein Vermögen eröffnet wird, die Gesellschaft unter den übrigen Gesellschaftern fortbestehen soll, so scheidet mit dem Zeitpunkt, in welchem mangels einer solchen Bestimmung die Gesellschaft aufgelöst werden würde, der Gesellschafter, in dessen Person das Ereignis eintritt, aus der Gesellschaft aus.
 
+## § 139
+<!-- {"label":"§ 139","id":"NOR12021673","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
+
+§ 139. (1) Ist im Gesellschaftsvertrage bestimmt, daß im Falle des Todes eines Gesellschafters die Gesellschaft mit dessen Erben fortgesetzt werden soll, so kann jeder Erbe sein Verbleiben in der Gesellschaft davon abhängig machen, daß ihm unter Belassung des bisherigen Gewinnanteils die Stellung eines Kommanditisten eingeräumt und der auf ihn fallende Teil der Einlage des Erblassers als seine Kommanditeinlage anerkannt wird.
+(2) Nehmen die übrigen Gesellschafter einen dahingehenden Antrag des Erben nicht an, so ist dieser befugt, ohne Einhaltung einer Kündigungsfrist sein Ausscheiden aus der Gesellschaft zu erklären.
+(3) Die bezeichneten Rechte können von
+dem Erben nur innerhalb einer Frist von drei Monaten nach dem Zeitpunkt, in welchem er von dem Anfalle der Erbschaft Kenntnis erlangt hat, geltend gemacht werden. Auf den Lauf der Frist finden die für die Verjährung geltenden Vorschriften des § 206 des Bürgerlichen Gesetzbuchs entsprechende Anwendung. Ist bei dem Ablaufe der drei Monate das Recht zur Ausschlagung der Erbschaft noch nicht verloren, so endigt die Frist nicht vor dem Ablaufe der Ausschlagungsfrist.
+(4) Scheidet innerhalb der Frist des Abs. 3 der Erbe aus der Gesellschaft aus oder wird innerhalb der Frist die Gesellschaft aufgelöst oder dem Erben die Stellung eines Kommanditisten eingeräumt, so haftet er für die bis dahin entstandenen Gesellschaftsschulden nur nach Maßgabe der die Haftung des Erben für die Nachlaßverbindlichkeiten betreffenden Vorschriften des bürgerlichen Rechtes.
+(5) Der Gesellschaftsvertrag kann die Anwendung der Vorschriften der Abs. 1 bis 4 nicht ausschließen; es kann jedoch für den Fall, daß der Erbe sein Verbleiben in der Gesellschaft von der Einräumung der Stellung eines Kommanditisten abhängig macht, sein Gewinnanteil anders als der des Erblassers bestimmt werden.
+
 ## § 140
 <!-- {"label":"§ 140","id":"NOR12021674","since":"1939-03-01"} -->
 
@@ -492,6 +508,16 @@ Handelsgeschäfte.
 § 347. (1) Wer aus einem Geschäfte, das auf seiner Seite ein Handelsgeschäft ist, einem Anderen zur Sorgfalt verpflichtet ist, hat für die Sorgfalt eines ordentlichen Kaufmanns einzustehen.
 (2) Unberührt bleiben die Vorschriften des Bürgerlichen Gesetzbuchs, nach welchen der Schuldner in bestimmten Fällen nur grobe Fahrlässigkeit zu vertreten oder nur für diejenige Sorgfalt einzustehen hat, welche er in eigenen Angelegenheiten anzuwenden pflegt.
 
+## § 348
+<!-- {"label":"§ 348","id":"NOR12021777","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
+
+§ 348. Eine Vertragsstrafe, die von einem Kaufmann im Betriebe seines Handelsgewerbes versprochen ist, kann nicht auf Grund der Vorschriften des § 1336 Abs. 2 des österreichischen Bürgerlichen Gesetzbuchs herabgesetzt werden.
+
+## § 349
+<!-- {"label":"§ 349","id":"NOR12021778","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
+
+§ 349. Ein Bürge, für den die Bürgschaft ein Handelsgeschäft ist, haftet als Bürge und Zahler nach § 1357 des österreichischen Bürgerlichen Gesetzbuchs.
+
 ## § 351
 <!-- {"label":"§ 351","id":"NOR12021780","since":"1939-03-01"} -->
 
@@ -546,6 +572,14 @@ Handelsgeschäfte.
 § 368. (1) Bei dem Verkauf eines Pfandes tritt, wenn die Verpfändung auf der Seite des Pfandgläubigers und des Verpfänders ein Handelsgeschäft ist, an die Stelle der im § 1234 des Bürgerlichen Gesetzbuchs bestimmten Frist von einem Monat eine solche von einer Woche.
 (2) Diese Vorschrift findet auf das gesetzliche Pfandrecht des Kommissionärs, des Spediteurs, des Lagerhalters und des Frachtführers entsprechende Anwendung, auf das Pfandrecht des Spediteurs und des Frachtführers auch dann, wenn nur auf ihrer Seite der Speditions- oder Frachtvertrag ein Handelsgeschäft ist.
 
+## § 369
+<!-- {"label":"§ 369","id":"NOR12021799","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
+
+§ 369. (1) Ein Kaufmann hat wegen der fälligen Forderungen, welche ihm gegen einen anderen Kaufmann aus den zwischen ihnen geschlossenen beiderseitigen Handelsgeschäften zustehen, ein Zurückbehaltungsrecht an den beweglichen Sachen und Wertpapieren des Schuldners, welche mit dessen Willen auf Grund von Handelsgeschäften in seinen Besitz gelangt sind, sofern er sie noch im Besitze hat, insbesondere mittelst Konnossements, Ladescheins oder Lagerscheins darüber verfügen kann. Das Zurückbehaltungsrecht ist auch dann begründet, wenn das Eigentum an dem Gegenstande von dem Schuldner auf den Gläubiger übergegangen oder von einem Dritten für den Schuldner auf den Gläubiger übertragen, aber auf den Schuldner zurückzuübertragen ist.
+(2) Einem dinglich berechtigten Dritten gegenüber besteht das Zurückbehaltungsrecht nicht.
+(3) Das Zurückbehaltungsrecht ist ausgeschlossen, wenn die Zurückbehaltung des Gegenstandes der von dem Schuldner vor oder bei der Übergabe erteilten Anweisung oder der von dem Gläubiger übernommenen Verpflichtung, in einer bestimmten Weise mit dem Gegenstande zu verfahren, widerstreitet.
+(4) Der Schuldner kann die Ausübung des Zurückbehaltungsrechts durch Sicherheitsleistung abwenden. Die Sicherheitsleistung durch Bürgen ist ausgeschlossen.
+
 ## § 370
 <!-- {"label":"§ 370","id":"NOR12021800","since":"1939-03-01"} -->
 
@@ -553,6 +587,20 @@ Handelsgeschäfte.
 - 1. wenn über das Vermögen des Schuldners der Konkurs eröffnet ist oder der Schuldner seine Zahlungen eingestellt hat;
 - 2. wenn eine Zwangsvollstreckung in das Vermögen des Schuldners ohne Erfolg versucht ist.
 (2) Der Geltendmachung des Zurückbehaltungsrechts steht die Anweisung des Schuldners oder die Übernahme der Verpflichtung, in einer bestimmten Weise mit dem Gegenstande zu verfahren, nicht entgegen, sofern die im Abs. 1 Nr. 1, 2 bezeichneten Tatsachen erst nach der Übergabe des Gegenstandes oder nach der Übernahme der Verpflichtung dem Gläubiger bekannt werden.
+
+## § 371
+<!-- {"label":"§ 371","id":"NOR12021801","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
+
+§ 371. (1) Der Gläubiger ist kraft des Zurückbehaltungsrechts befugt, sich aus dem zurückbehaltenen Gegenstande für seine Forderung zu befriedigen. Der Gläubiger hat gegenüber einem an dem Gegenstand nach der Entstehung des Zurückbehaltungsrechts durch Pfändung entstandenen Pfandrecht in Ansehung der Befriedigung aus dem Gegenstand den Vorrang.
+(2) Die Befriedigung erfolgt nach den für das Pfandrecht geltenden Vorschriften des Bürgerlichen Gesetzbuchs. An die Stelle der im § 1234 des Bürgerlichen Gesetzbuchs bestimmten Frist von einem Monate tritt eine solche von einer Woche.
+(3) Sofern die Befriedigung nicht im Wege der Zwangsvollstreckung stattfindet, ist sie erst zulässig, nachdem der Gläubiger einen vollstreckbaren Titel für sein Recht auf Befriedigung gegen den Eigentümer oder, wenn der Gegenstand ihm selbst gehört, gegen den Schuldner erlangt hat; in dem letzteren Falle finden die den Eigentümer betreffenden Vorschriften des Bürgerlichen Gesetzbuchs über die Befriedigung auf den Schuldner entsprechende Anwendung. In Ermangelung des vollstreckbaren Titels ist der Verkauf des Gegenstandes nicht rechtmäßig.
+(4) Die Klage auf Gestattung der Befriedigung kann bei dem Gericht, in dessen Bezirke der Gläubiger seinen allgemeinen Gerichtsstand oder den Gerichtsstand der Niederlassung hat, erhoben werden.
+
+## § 372
+<!-- {"label":"§ 372","id":"NOR12021802","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
+
+§ 372. (1) In Ansehung der Befriedigung aus dem zurückbehaltenen Gegenstande gilt zu Gunsten des Gläubigers der Schuldner, sofern er bei dem Besitzerwerbe des Gläubigers der Eigentümer des Gegenstandes war, auch weiter als Eigentümer, sofern nicht der Gläubiger weiß, daß der Schuldner nicht mehr Eigentümer ist.
+(2) (Anm.: Aufgehoben durch Art. 8, § 16, Abs. 4 des dRGBl. I S 1999/1938.)
 
 ## § 373
 <!-- {"label":"§ 373","id":"NOR12021803","since":"1939-03-01"} -->
@@ -618,6 +666,12 @@ Handelsgeschäfte.
 (2) Er hat dem Kommittenten die erforderlichen Nachrichten zu geben, insbesondere von der Ausführung der Kommission unverzüglich Anzeige zu machen; er ist verpflichtet, dem Kommittenten über das Geschäft Rechenschaft abzulegen und ihm dasjenige herauszugeben, was er aus der Geschäftsbesorgung erlangt hat.
 (3) Der Kommissionär haftet dem Kommittenten für die Erfüllung des Geschäfts, wenn er ihm nicht zugleich mit der Anzeige von der Ausführung der Kommission den Dritten namhaft macht, mit dem er das Geschäft abgeschlossen hat.
 
+## § 385
+<!-- {"label":"§ 385","id":"NOR12021815","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
+
+§ 385. (1) Handelt der Kommissionär nicht gemäß den Weisungen des Kommittenten, so ist er diesem zum Ersatze des Schadens verpflichtet; der Kommittent braucht das Geschäft nicht für seine Rechnung gelten zu lassen.
+(2) Der Kommissionär ist berechtigt, von den Weisungen des Kommittenten abzuweichen, wenn er den Umständen nach annehmen darf, daß dieser bei Kenntnis der Sachlage die Abweichung billigen würde. Der Kommissionär hat vor der Abweichung dem Kommittenten Anzeige zu machen und seine Entschließung abzuwarten, wenn nicht mit dem Aufschub Gefahr verbunden ist.
+
 ## § 386
 <!-- {"label":"§ 386","id":"NOR12021816","since":"1939-03-01"} -->
 
@@ -675,6 +729,12 @@ Handelsgeschäfte.
 <!-- {"label":"§ 395","id":"NOR12021825","since":"1939-03-01"} -->
 
 § 395. Ein Kommissionär, der den Ankauf eines Wechsels übernimmt, ist verpflichtet, den Wechsel, wenn er ihn indossiert, in üblicher Weise und ohne Vorbehalt zu indossieren.
+
+## § 396
+<!-- {"label":"§ 396","id":"NOR12021826","since":"1939-03-01","amended_by":"dRGBl. I S 1999/1938"} -->
+
+§ 396. (1) Der Kommissionär kann die Provision fordern, wenn das Geschäft zur Ausführung gekommen ist. Ist das Geschäft nicht zur Ausführung gekommen, so hat er gleichwohl den Anspruch auf die Auslieferungsprovision, sofern eine solche ortsgebräuchlich ist; auch kann er die Provision verlangen, wenn die Ausführung des von ihm abgeschlossenen Geschäfts nur aus einem in der Person des Kommittenten liegenden Grunde unterblieben ist.
+(2) Der Kommittent ist zum Ersatz der Aufwendungen verpflichtet, die der Kommissionär zum Zweck der Ausführung des Auftrags gemacht hat und den Umständen nach für erforderlich halten durfte. Zu diesem Ersatz gehört auch die Vergütung für die Benutzung der Lagerräume und der Beförderungsmittel des Kommissionärs.
 
 ## § 397
 <!-- {"label":"§ 397","id":"NOR12021827","since":"1939-03-01"} -->
