@@ -540,14 +540,14 @@ Artikel 48. Bundesgesetze und die in Artikel 50 bezeichneten Staatsverträge wer
 ## Art. 49
 <!-- {"label":"Art. 49","id":"NOR12016019","since":"1997-01-01","amended_by":"BGBl. Nr. 659/1996"} -->
 
-Artikel 49. (1) Die Bundesgesetze und die in Artikel 50 bezeichneten Staatsverträge sind vom Bundeskanzler im Bundesgesetzblatt kundzumachen. Ihre verbindende Kraft beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem das Stück des Bundesgesetzblattes, das die Kundmachung enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt ist, auf das gesamte Bundesgebiet; dies gilt jedoch nicht für Staatsverträge, die durch Erlassung von Gesetzen zu erfüllen sind (Artikel 50 Absatz 2).
-(2) Anläßlich der Genehmigung von Staatsverträgen gemäß Art. 50 kann der Nationalrat beschließen, daß der Staatsvertrag oder einzelne genau bezeichnete Teile des Staatsvertrages nicht im Bundesgesetzblatt, sondern in anderer zweckentsprechender Weise kundzumachen sind. Ein solcher Beschluß des Nationalrates hat die Kundmachungsweise, die die Zugänglichkeit des Staatsvertrages für die Dauer seiner Geltung gewährleisten muß, anzugeben und ist vom Bundeskanzler im Bundesgesetzblatt kundzumachen. Die verbindende Kraft solcher Staatsverträge beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem das Stück des Bundesgesetzblattes, das die Kundmachung des Beschlusses des Nationalrates enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt ist, auf das gesamte Bundesgebiet.
+Artikel 49. (1) Die Bundesgesetze und die im Art. 50 bezeichneten Staatsverträge sind vom Bundeskanzler im Bundesgesetzblatt kundzumachen. Ihre verbindende Kraft beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem die Nummer des Bundesgesetzblattes, das die Kundmachung enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt ist, auf das gesamte Bundesgebiet; dies gilt jedoch nicht für Staatsverträge, die durch Erlassung von Gesetzen zu erfüllen sind (Art. 50 Abs. 2).
+(2) Anläßlich der Genehmigung von Staatsverträgen gemäß Art. 50 kann der Nationalrat beschließen, daß der Staatsvertrag oder einzelne genau bezeichnete Teile des Staatsvertrages nicht im Bundesgesetzblatt, sondern in anderer zweckentsprechender Weise kundzumachen sind. Ein solcher Beschluß des Nationalrates hat die Kundmachungsweise, die die Zugänglichkeit des Staatsvertrages für die Dauer seiner Geltung gewährleisten muß, anzugeben und ist vom Bundeskanzler im Bundesgesetzblatt kundzumachen. Die verbindende Kraft solcher Staatsverträge beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem die Nummer des Bundesgesetzblattes, das die Kundmachung des Beschlusses des Nationalrates enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt ist, auf das gesamte Bundesgebiet.
 (3) Über das Bundesgesetzblatt ergeht ein besonderes Bundesgesetz.
 
 ## Art. 49a
 <!-- {"label":"Art. 49a","id":"NOR12016020","since":"1997-01-01","amended_by":"BGBl. Nr. 659/1996"} -->
 
-Art. 49a. (1) Der Bundeskanzler ist gemeinsam mit den zuständigen Bundesministern ermächtigt, Bundesgesetze mit verbindlicher Wirkung in der geltenden Fassung durch Kundmachung im Bundesgesetzblatt wiederzuverlautbaren.
+Art. 49a. (1) Der Bundeskanzler ist gemeinsam mit den zuständigen Bundesministern ermächtigt, Bundesgesetze, mit Ausnahme dieses Gesetzes, und im Bundesgesetzblatt kundgemachte Staatsverträge mit verbindlicher Wirkung in der geltenden Fassung durch Kundmachung im Bundesgesetzblatt wiederzuverlautbaren.
 (2) Anläßlich der Wiederverlautbarung können
 - 1. überholte terminologische Wendungen richtiggestellt und veraltete Schreibweisen der neuen Schreibweise angepaßt werden;
 - 2. Bezugnahmen auf andere Rechtsvorschriften, die dem Stand der Gesetzgebung nicht mehr entsprechen, sowie sonstige Unstimmigkeiten richtiggestellt werden;
@@ -555,7 +555,7 @@ Art. 49a. (1) Der Bundeskanzler ist gemeinsam mit den zuständigen Bundesministe
 - 4. Kurztitel und Buchstabenabkürzungen der Titel festgesetzt werden;
 - 5. die Bezeichnungen der Artikel, Paragraphen, Absätze und dergleichen bei Ausfall oder Einbau einzelner Bestimmungen entsprechend geändert und hiebei auch Bezugnahmen darauf innerhalb des Textes der Rechtsvorschrift entsprechend richtiggestellt werden;
 - 6. Übergangsbestimmungen sowie noch anzuwendende frühere Fassungen des betreffenden Bundesgesetzes unter Angabe ihres Geltungsbereiches zusammengefaßt und gleichzeitig mit der Wiederverlautbarung gesondert kundgemacht werden.
-(3) Von dem der Herausgabe der Wiederverlautbarung folgenden Tag an sind alle Gerichte und Verwaltungsbehörden für die danach verwirklichten Tatbestände an den wiederverlautbarten Text des Bundesgesetzes gebunden.
+(3) Von dem der Herausgabe der Wiederverlautbarung folgenden Tag an sind alle Gerichte und Verwaltungsbehörden für die danach verwirklichten Tatbestände an den wiederverlautbarten Text gebunden.
 
 ## Art. 49b
 <!-- {"label":"Art. 49b","id":"NOR12014988","since":"1995-01-01","amended_by":"BGBl. Nr. 504/1994"} -->
