@@ -691,6 +691,14 @@ language_status: "official"
 **Empfänger außerordentlicher Ruhe(Versorgungs)genüsse.**
 § 484. Personen, die von einer öffentlich-rechtlichen Körperschaft, Anstalt, Stiftung oder einem öffentlichen Fonds, deren Bedienstete nach den Bestimmungen des Bundesangestellten-Krankenversicherungsgesetzes 1937, BGBl. Nr. 94, in der jeweils geltenden Fassung versichert sind, einen außerordentlichen, nicht auf Rechtsansprüchen beruhenden Ruhe(Versorgungs)genuß oder einen Unterhaltsbeitrag im Sinne des § 98 des Gesetzes vom 25. Jänner 1914, RGBl. Nr. 15 (Dienstpragmatik), oder anderer gleichartiger Vorschriften erhalten, sind nach den gleichen Bestimmungen versicherungspflichtig und für den Fall der Krankheit versichert.
 
+## § 484a
+<!-- {"label":"§ 484a","id":"NOR12094079","since":"1964-01-01"} -->
+
+**Krankenversicherung bei Beurlaubung gegen Einstellung der Bezüge.**
+§ 484a. (1) Die Krankenversicherung der Bundesangestellten ruht bei Versicherten nicht, die aus dem Grund der befristeten Verwendung bei zwischenstaatlichen Organisationen oder im Rahmen der Entwicklungshilfe gegen Einstellung der Bezüge beurlaubt sind.
+(2) Grundlage für die Bemessung der Beiträge und der Barleistungen (§§ 12 und 13 des Bundesangestellten-Krankenversicherungsgesetzes 1937) bildet die letzte unmittelbar vor der Beurlaubung bestandene Bemessungsgrundlage im Sinne des § 488 Abs. 2. Der Versicherungsbeitrag ist für die Dauer der Beurlaubung zur Gänze vom Versicherten zu entrichten.
+(3) Der Dienstgeber hat dem Versicherungsträger den Antritt und die Dauer eines Urlaubes im Sinne des Abs. 1 binnen drei Tagen zu melden.
+
 ## § 485
 <!-- {"label":"§ 485","id":"NOR12094080","since":"1962-01-01"} -->
 
@@ -1023,36 +1031,51 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (3) Zur Hereinbringung der nach Abs. 1 zu erstattenden Beträge kann mangels anderweitiger ausreichender Deckung auf rückständige Rentenbeträge und auf solche für die Zeit des vollständigen Unterhalts in einer Anstalt bis zu ihrer vollen Höhe, auf andere Rentenbeträge bis zu ihrer halben Höhe gegriffen werden. Kinderzuschüsse und Waisenrenten dürfen nicht herangezogen werden.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12161001","since":"1963-09-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161002","since":"1964-01-01"} -->
 
 **Artikel II.**
-**(Anm.: aus BGBl. Nr. 253/1963, zu BGBl. Nr. 189/1955)**
-Die auf Grund der Bestimmungen des Artikels I gebührende Ausgleichszulage ist von Amts wegen festzustellen.
+**Neubemessung der Renten (Pensionen).**
+**(Anm.: aus BGBl. Nr. 320/1963, zu BGBl. Nr. 189/1955)**
+(1) Ab 1. Jänner 1964 sind die Renten aus der Unfallversicherung, soweit sie nicht nach festen Beträgen bemessen sind, neu zu bemessen, und zwar, wenn der Versicherungsfall eingetreten ist
+| vor dem 1. Jänner 1960 | mit dem 1,060fachen, |
+| im Jahre 1960 | mit dem 1,049fachen, |
+| im Jahre 1961 | mit dem 1,019fachen |
+der nach Abs. 4 in Betracht kommenden Rente.
+Dies gilt entsprechend auch für andere Geldleistungen aus der Unfallversicherung, soweit sich deren Höhe nach der Bemessungsgrundlage (nach dem Jahresarbeitsverdienst) bemißt, sowie bei der Feststellung (Neufeststellung) von Leistungen nach dem 31. Dezember 1963. In den Fällen des § 180 Allgemeines Sozialversicherungsgesetz ist bei der Neubemessung an Stelle des Eintrittes des Versicherungsfalles von dem Zeitpunkt auszugehen, zu dem die Rente neu festgestellt wurde.
+(2) Ab 1. Jänner 1964 sind die Pensionen aus der Pensionsversicherung mit Ausnahme des Knappschaftssoldes neu zu bemessen, und zwar die Pensionen, bei denen der Stichtag liegt
+| vor dem 1. Jänner 1961 | mit dem 1,060fachen, |
+| im Jahre 1961 | mit dem 1,050fachen, |
+| im Jahre 1962 | mit dem 1,035fachen, |
+| im Jahre 1963 | mit dem 1,025fachen |
+der nach Abs. 4 in Betracht kommenden Pension.
+Für die Bemessung von Hinterbliebenenpensionen nach Pensionsempfängern ist hiebei der Faktor maßgebend, der dem Zeitraum entspricht, in den der für die Pension des verstorbenen Pensionsempfängers maßgebende Stichtag fällt.
+(3) Bei der Anwendung des Abs. 2 ist für Leistungsteile, die unter Zugrundelegung einer Bemessungsgrundlage gemäß § 239 beziehungsweise § 240 beziehungsweise § 250 Allgemeines Sozialversicherungsgesetz berechnet wurden, der Faktor maßgebend, der dem Zeitraum entspricht, in den der für die Bemessung dieser Leistungsteile maßgebende Bemessungszeitpunkt fällt.
+(4) Der Neubemessung nach den Abs. 1 und 2 ist die nach den bisherigen Vorschriften für den Monat Dezember 1963 gebührende Rente (Pension) einschließlich aller Zuschüsse, jedoch mit Ausnahme des Hilflosenzuschusses und der Ausgleichszulage, vor Anwendung von Kürzungs- und Ruhensbestimmungen zugrundezulegen. Die Neubemessung erfaßt im gleichen Ausmaß alle Renten(Pensions)bestandteile; der Kinderzuschuß zu Pensionen hat jedoch mindestens 53 S zu betragen.
+(5) Zu den neu bemessenen Renten (Pensionen) treten ein allfälliger Hilflosenzuschuß und eine allfällige Ausgleichszulage nach den hiefür geltenden Vorschriften.
+(6) Auf Grund der Neubemessung der Pensionen und auf Grund der sich aus § 292a Abs. 3 Allgemeines Sozialversicherungsgesetz, BGBl. Nr. 189/1955, in der Fassung des Art. I Z. 13 ergebenden Änderung des Gesamteinkommens ist eine Neufeststellung der Ausgleichszulagen im Sinne des § 296 Allgemeines Sozialversicherungsgesetz nicht vorzunehmen. Die sich aus der Neubemessung der Pensionen ergebenden Mehrbeträge vermindern eine zu der Pension gebührende Ausgleichszulage.
+(7) Leistungen nach § 529 Abs. 7, 8 oder 9 Allgemeines Sozialversicherungsgesetz sind ab 1. Jänner 1964 mit dem 1,060fachen der für den Monat Dezember 1963 gebührenden Leistungsansprüche zu bemessen. Die Hälfte der neu bemessenen Leistung gilt als Grundbetrag.
+(8) Die Neubemessung ist von Amts wegen vorzunehmen. Ein schriftlicher Bescheid über die Neubemessung ist nur zu erteilen, wenn der Berechtigte dies bis 31. Dezember 1964 verlangt.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161000","since":"1963-08-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161003","since":"1964-01-01"} -->
 
 **Artikel III.**
-**Wirksamkeitsbeginn.**
-**(Anm.: aus BGBl. Nr. 184/1963, zu BGBl. Nr. 189/1955)**
-(1) Dieses Bundesgesetz tritt, soweit nichts anderes bestimmt wird, am 1. August 1963 in Kraft.
-(2) Die Bestimmungen des Art. I Z. 15 treten mit der Maßgabe in Kraft, daß in den Fällen, in denen die Pflichtversicherung als Mitglied eines Landtages nach dem Bundesangestellten-Krankenversicherungsgesetz 1937 vor dem 1. August 1963 geendet hat, die dreiwöchige Frist zur Geltendmachung des Rechtes auf freiwillige Versicherung in der Krankenversicherung mit dem 1. August 1963 zu laufen beginnt.
-(3) Die Bestimmungen des Art. I Z. 12 treten rückwirkend mit 1. Jänner 1963 in Kraft.
-(4) Die Bestimmungen des Art. I Z. 1 treten mit 1. Oktober 1963 in Kraft.
+**Übergangsbestimmungen.**
+**(Anm.: aus BGBl. Nr. 320/1963, zu BGBl. Nr. 189/1955)**
+(1) Die Tierärztekammern haben bis 29. Februar 1964 den örtlich zuständigen Gebietskrankenkassen Verzeichnisse aller ihrer Pflichtmitglieder, die im Sprengel der einzelnen Gebietskrankenkassen ihren Wohnsitz haben, nach dem Stande vom 1. Jänner 1964 zu übergeben.
+(2) Personen, die nach den Bestimmungen dieses Bundesgesetzes als Pflichtversicherte in die Kranken- und Unfallversicherung einbezogen werden und die am 1. Jänner 1964 bei einem Versicherungsunternehmen vertragsmäßig kranken- oder unter Einschluß der Arbeitsunfälle unfallversichert sind, können den Versicherungsvertrag bis 30. Juni 1964 zum Ablauf des auf die Aufkündigung folgenden Kalendermonates aufkündigen. Für einen Zeitraum nach dem Erlöschen des Versicherungsvertrages bereits entrichtete Versicherungsbeiträge (Prämien) sind vom Versicherungsunternehmen nicht zu erstatten.
+(3) Die Bestimmungen des Art. I Z. 8 und 9 sind auf Antrag auch auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 31. Dezember 1955 liegt. In den Fällen, in denen der Antrag bis 31. Dezember 1964 gestellt wird, gebührt die Leistung beziehungsweise die Erhöhung der Leistung ab 1. Jänner 1964, sonst ab dem auf die Antragstellung folgenden Monatsersten.
+(4) Die Bestimmungen des Art. I Z. 17 gelten auch in den Fällen, in denen der Entschädigungsbetrag vor dem 1. Jänner 1964 freiwillig anerkannt oder rechtskräftig zugesprochen wurde, mit der Maßgabe, daß Zeiten der Untersuchungshaft oder Strafhaft, soweit sie nach dem Zeitpunkt liegen, ab dem von der betreffenden Versichertengruppe erstmals Beiträge entrichtet werden konnten, nur dann als Beitragszeiten gelten, wenn die Beiträge für diese Zeiten unter entsprechender Anwendung des § 48 des Allgemeinen Sozialversicherungsgesetzes nachentrichtet werden. Die Beiträge gelten als wirksam entrichtet, wenn sie bis zum 31. Dezember 1964 an den zuständigen Versicherungsträger eingezahlt werden.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12160992","since":"1961-01-01"} -->
+<!-- {"label":"Art. 4","id":"NOR12161004","since":"1964-01-01"} -->
 
 **Artikel IV.**
 **Schlußbestimmungen.**
-**(Anm.: aus BGBl. Nr. 294/1960, zu BGBl. Nr. 189/1955)**
-(1) Die Bestimmungen des Art. I Z. 10 lit. b finden nur in Fällen Anwendung, in denen der Beginn der Weiterversicherung nach dem 31. Dezember 1960 liegt.
-(2) Die Bestimmungen des Art. I Z. 20 sind auch anzuwenden, wenn der Versicherungsfall vor dem 1. Jänner 1961 eingetreten ist.
-(3) Für Personen, die gemäß § 515 Abs. 1 Z. 2 Allgemeines Sozialversicherungsgesetz als Weiterversicherte gelten und die im letzten Beitragszeitraum vor dem 1. Jänner 1956 den Beitrag zur Weiterversicherung von der damals in Geltung gestandenen Höchstbeitragsgrundlage entrichtet haben, kann die Beitragsgrundlage auf Antrag bis auf 3600 S monatlich erhöht werden. Die Erhöhung ist nur zulässig, wenn der Versicherte ein der beantragten höheren Beitragsgrundlage entsprechendes Gesamteinkommen nachweist. Sie wird mit dem der Antragstellung folgenden Monatsersten wirksam. Ein solcher Antrag kann nur bis längstens 31. Dezember 1961 bei sonstigem Ausschluß gestellt werden.
-(4) In den im § 522 Abs. 2 Allgemeines Sozialversicherungsgesetz bezeichneten Versicherungsfällen, auf die im übrigen noch die am 31. Dezember 1955 in Geltung gestandenen Vorschriften anzuwenden sind, gebührt die Witwenrente auch,
-- 1. wenn die im § 258 Abs. 2 und 3 Allgemeines Sozialversicherungsgesetz bezeichneten Voraussetzungen zutreffen, oder
-- 2. wenn nicht ein Ausschließungsgrund nach § 258 Abs. 2 und 3 Allgemeines Sozialversicherungsgesetz vorliegt, der Frau, deren Ehe mit dem Versicherten für nichtig erklärt, aufgehoben oder geschieden worden ist, wenn ihr der Versicherte zur Zeit seines Todes Unterhalt (einen Unterhaltsbeitrag) auf Grund eines gerichtlichen Urteiles, eines gerichtlichen Vergleiches oder einer vor Auflösung (Nichtigerklärung) der Ehe eingegangenen vertraglichen Verpflichtung zu leisten hatte, und zwar sofern und solange die Frau nicht eine neue Ehe geschlossen hat.
-Sind die Voraussetzungen für den Anspruch auf Witwenrente in diesen Fällen am 1. Jänner 1961 bereits erfüllt, so gebührt die Witwenrente ab diesem Tag, wenn der Antrag bis zum 30. Juni 1961 gestellt wird.
+**(Anm.: aus BGBl. Nr. 320/1963, zu BGBl. Nr. 189/1955)**
+(1) Die auf Grund der Bestimmungen des Art. I Z. 12 und 13 dieses Bundesgesetzes gebührende Ausgleichszulage ist von Amts wegen festzustellen.
+(2) Der Beitrag des Bundes zum Ausgleichsfonds der Krankenversicherungsträger (§ 447a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955) ist für das Jahr 1964 nicht zu leisten.
+(3) Die Allgemeine Unfallversicherungsanstalt hat am 15. April 1964 der Pensionsversicherungsanstalt der Arbeiter einen Betrag von 194,5 Millionen Schilling und der Versicherungsanstalt des österreichischen Bergbaues einen Betrag von 5,5 Millionen Schilling zu überweisen.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR12160993","since":"1962-01-01","amended_by":"BGBl. Nr. 13/1962"} -->
