@@ -20,14 +20,14 @@ language_status: "official"
 (2) Die Förderungsmaßnahmen haben mit dem Ziel, durch eine verstärkte Förderung der KMU das Beschäftigungsvolumen, die Innovationskraft und die Dynamik der Wirtschaft zu erhöhen der Sicherung oder Hebung der Ertragsfähigkeit (Strukturverbesserung) von bestehenden KMU durch Erleichterung von Marktanpassungsmaßnahmen und von Maßnahmen zur Verbesserung der Wettbewerbsfähigkeit sowie der Gründung von wettbewerbsfähigen KMU zu dienen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12087862","since":"1996-08-21"} -->
+<!-- {"label":"§ 2","id":"NOR12091102","since":"1999-01-01","amended_by":"BGBl. I Nr. 34/1999"} -->
 
 Förderungsarten
 § 2. (1) Die Förderung kann gewährt werden durch:
 - 1. Annuitäten-, Zinsen- und Kreditkostenzuschüsse;
 - 2. sonstige Geldzuwendungen;
 - 3. sonstige geldwerte Leistungen, wie Beratungen oder Serviceleistungen.
-(2) Als weitere Förderungsmaßnahme steht die Übernahme von Haftungen (Bürgschaften, Garantien) durch die im Bundeseigentum stehende „BÜRGES Förderungsbank des Bundesministeriums für wirtschaftliche Angelegenheiten Gesellschaft mit beschränkter Haftung'', im folgenden kurz BÜRGES genannt, nach Maßgabe ihrer rechtlichen und finanziellen Möglichkeiten zur Verfügung.
+(2) Als weitere Förderungsmaßnahme steht die Übernahme von Haftungen (Bürgschaften, Garantien) durch die im Bundeseigentum stehende „BÜRGES Förderungsbank des Bundesministeriums für wirtschaftliche Angelegenheiten Gesellschaft mit beschränkter Haftung'', im folgenden kurz BÜRGES genannt, und durch die Österreichische Hotel- und Tourismusbank Gesellschaft m. b. H., im folgenden kurz ÖHT genannt, nach Maßgabe ihrer rechtlichen und finanziellen Möglichkeiten zur Verfügung.
 (3) Die Gewährung einer Förderung durch mehr als eine der Maßnahmen nach Abs. 1 und Abs. 2 für dasselbe Vorhaben sowie durch gemeinsame, den Zielsetzungen dieses Gesetzes entsprechende Förderungsmaßnahmen mit anderen Rechtsträgern ist zulässig.
 (4) Ein Rechtsanspruch des Förderungswerbers auf Gewährung einer Förderung wird durch dieses Bundesgesetz unmittelbar nicht begründet.
 
@@ -69,10 +69,10 @@ Richtlinien
 (3) Diese Richtlinien sind im „Amtsblatt zur Wiener Zeitung'' kundzumachen. Aus besonderen in der Eigenart der betreffenden Förderung gelegenen Gründen, insbesondere wegen des Umfanges solcher Richtlinien, kann die Kundmachung auf den Hinweis beschränkt werden, daß Richtlinien erlassen wurden und wo in diese Einsicht genommen werden kann oder wo solche erhältlich sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12087865","since":"1996-08-21"} -->
+<!-- {"label":"§ 5","id":"NOR12091103","since":"1999-01-01","amended_by":"BGBl. I Nr. 34/1999"} -->
 
 Förderungsentscheidung
-§ 5. (1) Die Entscheidungsbefugnis steht dem Bundesminister für wirtschaftliche Angelegenheiten zu, der diese Befugnis in Fällen geringer finanzieller oder sachlicher Bedeutung an die Abwicklungsstelle delegieren kann. In diesem Fall entscheidet die Abwicklungsstelle im Namen und auf Rechnung des Bundes. Die Förderungsentscheidung ist vom Bundesminister für wirtschaftliche Angelegenheiten oder im Beauftragungsfall von der Abwicklungsstelle dem Förderungswerber in Form eines schriftlichen Förderungsanbotes zu übermitteln. Bietet die BÜRGES eine Haftungsübernahme an, so erfolgt dies im eigenen Namen und auf eigene Rechnung.
+§ 5. (1) Die Entscheidungsbefugnis steht dem Bundesminister für wirtschaftliche Angelegenheiten zu, der diese Befugnis in Fällen geringer finanzieller oder sachlicher Bedeutung an die jeweilige Abwicklungsstelle delegieren kann. In diesem Fall entscheidet die Abwicklungsstelle im Namen und auf Rechnung des Bundes. Die Förderungsentscheidung ist vom Bundesminister für wirtschaftliche Angelegenheiten oder im Beauftragungsfall von der jeweiligen Abwicklungsstelle dem Förderungswerber in Form eines schriftlichen Förderungsanbotes zu übermitteln. Bietet die BÜRGES oder die ÖHT eine Haftungsübernahme an, so erfolgt dies im eigenen Namen und auf eigene Rechnung.
 (2) Zur Sicherung des durch die Förderungsmaßnahme angestrebten Erfolges sind die erforderlichen Auflagen und Bedingungen in das Förderungsanbot aufzunehmen.
 
 ## § 6
@@ -82,22 +82,22 @@ Förderungsentscheidung
 § 6. Die Mittel für Förderungen nach diesem Bundesgesetz werden nach Maßgabe der jeweiligen bundesfinanzgesetzlichen Ermächtigung aufgebracht.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12087867","since":"1996-08-21"} -->
+<!-- {"label":"§ 7","id":"NOR12091104","since":"1999-01-01","amended_by":"BGBl. I Nr. 34/1999"} -->
 
 **Haftungen**
-§ 7. (1) Der Bundesminister für Finanzen wird ermächtigt, sich namens des Bundes vertraglich zu verpflichten, die BÜRGES schadlos zu halten, wenn diese aus der Erfüllung ihrer Verbindlichkeiten aus Förderungsmaßnahmen gemäß § 2 Abs. 2 Zahlungen zu leisten hat, soweit diese Zahlungen nicht im Rahmen jener Mittel Bedeckung finden, die der BÜRGES für Zahlungen zur Erfüllung von Leistungen aus übernommenen Haftungen zur Verfügung stehen. In diesem Vertrag ist jedenfalls auf die Absätze 2 bis 5 Bedacht zu nehmen sowie Aufbau und Verwendung einer Rücklage für Schadensfälle zu regeln.
-(2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem aushaftenden Gesamtobligo von 7 Milliarden Schilling an Kapital zuzüglich Zinsen und Kosten übernehmen.
-(3) Weiters darf der Bundesminister für Finanzen Verpflichtungen im Einzelfall nur bis zu einem Obligo von 10 Millionen Schilling an Kapital zuzüglich Zinsen und Kosten und für eine maximale Laufzeit von 20 Jahren übernehmen.
-(4) Der Bundesminister für Finanzen hat zur Wahrung der Rechte und Interessen des Bundes einen Beauftragten und einen Stellvertreter des Beauftragten zu bestellen. Der Beauftragte (Stellvertreter) hat die Voraussetzungen zur Übernahme der Verpflichtung des Bundes gemäß Abs. 1 bis 3 zu prüfen. Voraussetzung für die Übernahme der Verpflichtung des Bundes ist die Zustimmung des Beauftragten (Stellvertreters). Verweigert der Beauftragte (Stellvertreter) die Zustimmung, so kann die BÜRGES binnen acht Tagen, gerechnet vom Zeitpunkt der Verweigerung der Zustimmung an, beim Bundesminister für Finanzen die Erteilung der Zustimmung beantragen. Gleiches gilt, wenn der Beauftragte (Stellvertreter) nicht binnen zwei Wochen ab Kenntnis des Förderungsfalles entscheidet. Wird ein solcher Antrag nicht fristgerecht gestellt oder verweigert der Bundesminister für Finanzen die Zustimmung oder bestätigt er die Verweigerung der Zustimmung, so darf die BÜRGES eine solche Haftung nicht übernehmen. Die Zustimmung gilt als erteilt, wenn der Bundesminister für Finanzen nicht binnen zwei Wochen nach Einlangen des Antrages der BÜRGES eine Entscheidung trifft.
-(5) Dem Beauftragten und seinem Stellvertreter steht das Recht zu, in die Schriftstücke und Datenträger der BÜRGES Einsicht zu nehmen, soweit es für die Erfüllung ihrer Aufgaben gemäß Abs. 4 erforderlich ist. § 76 Abs. 9 BWG in der jeweils geltenden Fassung ist auf den Beauftragten (Stellvertreter) sinngemäß anzuwenden.
+§ 7. (1) Der Bundesminister für Finanzen wird ermächtigt, sich namens des Bundes vertraglich zu verpflichten, die BÜRGES und die ÖHT schadlos zu halten, wenn diese aus der Erfüllung ihrer Verbindlichkeiten aus Förderungsmaßnahmen gemäß § 2 Abs. 2 Zahlungen zu leisten haben, soweit diese Zahlungen nicht im Rahmen jener Mittel Bedeckung finden, die der BÜRGES und der ÖHT für Zahlungen zur Erfüllung von Leistungen aus übernommenen Haftungen zur Verfügung stehen. In dem jeweiligen Vertrag ist jedenfalls auf die Absätze 2 bis 5 Bedacht zu nehmen sowie Aufbau und Verwendung einer Rücklage für Schadensfälle zu regeln.
+(2) Der Bundesminister für Finanzen darf Verpflichtungen gemäß Abs. 1 nur bis zu einem aushaftenden Gesamtobligo von 10,5 Milliarden Schilling an Kapital zuzüglich Zinsen und Kosten einerseits für die BÜRGES und von 3,5 Milliarden Schilling an Kapital zuzüglich Zinsen und Kosten andererseits für die ÖHT übernehmen.
+(3) Weiters darf der Bundesminister für Finanzen Verpflichtungen im Einzelfall nur bis zu einem Obligo von 10 Millionen Schilling an Kapital zuzüglich Zinsen und Kosten im Falle der BÜRGES sowie von 25 Millionen Schilling an Kapitel zuzüglich Zinsen und Kosten im Falle der ÖHT und für eine maximale Laufzeit von 20 Jahren übernehmen.
+(4) Der Bundesminister für Finanzen hat zur Wahrung der Rechte und Interessen des Bundes je Abwicklungsstelle einen Beauftragten und einen Stellvertreter des Beauftragten zu bestellen. Der Beauftragte (Stellvertreter) hat die Voraussetzungen zur Übernahme der Verpflichtung des Bundes gemäß Abs. 1 bis 3 zu prüfen. Voraussetzung für die Übernahme der Verpflichtung des Bundes ist die Zustimmung des Beauftragten (Stellvertreters). Verweigert der Beauftragte (Stellvertreter) die Zustimmung, so kann die BÜRGES oder die ÖHT binnen acht Tagen, gerechnet vom Zeitpunkt der Verweigerung der Zustimmung an, beim Bundesminister für Finanzen die Erteilung der Zustimmung beantragen. Gleiches gilt, wenn der Beauftragte (Stellvertreter) nicht binnen zwei Wochen ab Kenntnis des Förderungsfalles entscheidet. Wird ein solcher Antrag nicht fristgerecht gestellt oder verweigert der Bundesminister für Finanzen die Zustimmung oder bestätigt er die Verweigerung der Zustimmung, so darf die BÜRGES oder die ÖHT eine solche Haftung nicht übernehmen. Die Zustimmung gilt als erteilt, wenn der Bundesminister für Finanzen nicht binnen zwei Wochen nach Einlangen des Antrages der BÜRGES oder der ÖHT eine Entscheidung trifft.
+(5) Dem Beauftragten und seinem Stellvertreter steht das Recht zu, in die Schriftstücke und Datenträger der BÜRGES und der ÖHT Einsicht zu nehmen, soweit es für die Erfüllung ihrer Aufgaben gemäß Abs. 4 erforderlich ist. § 76 Abs. 9 BWG in der jeweils geltenden Fassung ist auf den Beauftragten (Stellvertreter) sinngemäß anzuwenden.
 (6) Auf Haftungen gemäß Abs. 1 ist § 66 Abs. 2 BHG nicht anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12087868","since":"1996-08-21"} -->
+<!-- {"label":"§ 8","id":"NOR12091105","since":"1999-01-01","amended_by":"BGBl. I Nr. 34/1999"} -->
 
 Abgaben- und Gebührenbefreiungen
 § 8. (1) Die gemäß § 7 Abs. 1 erforderlichen Rechtsgeschäfte sind von den Rechtsgebühren befreit. Die durch dieses Bundesgesetz unmittelbar veranlaßten Eingaben sind von den Stempelgebühren befreit.
-(2) Grundbücherliche Eingaben und grundbücherliche Eintragungen zur pfandrechtlichen Sicherstellung der von der BÜRGES verbürgten oder garantierten Finanzierungen sind von den Gerichtsgebühren befreit.
+(2) Grundbücherliche Eingaben und grundbücherliche Eintragungen zur pfandrechtlichen Sicherstellung der von der BÜRGES oder ÖHT verbürgten oder garantierten Finanzierungen sind von den Gerichtsgebühren befreit.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12087869","since":"1995-01-01"} -->
