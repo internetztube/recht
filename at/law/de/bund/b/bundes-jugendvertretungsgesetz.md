@@ -65,7 +65,7 @@ language_status: "official"
 - 7. Wird vom Präsidium der Bundes-Jugendvertretung ein Geschäftsführer bestellt, so gehört dieser dem Präsidium mit beratender Stimme an.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40014163","since":"2001-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40023960","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 **Wirkungsbereich der Bundes-Jugendvertretung**
 § 6. Zum Wirkungsbereich der Vertretung der Anliegen und Interessen der Jugendlichen gegenüber den politischen und gesellschaftlichen Entscheidungsträgern auf Bundesebene nach diesem Bundesgesetz zählen unter anderem:
@@ -78,7 +78,7 @@ language_status: "official"
   - c) Vorschlägen für soziale, bildungspolitische, wirtschaftliche und kulturelle Maßnahmen der Regierungspolitik,
   - d) Vorschlägen zu Themen, die die Jugend sowie das Zusammenleben und Zusammenwirken der Generationen betreffen,
   - e) Empfehlungen für die Erlassung von Richtlinien gemäß § 8 Bundesjugendförderungsgesetz und
-  - f) Empfehlungen für die Gewährung von Förderungen jugendspezifischer Projekte nach § 7 Abs. 5 und 6 Bundesjugendförderungsgesetz, deren Antragssumme den Betrag von 200 000 S übersteigt.
+  - f) Empfehlungen für die Gewährung von Förderungen jugendspezifischer Projekte nach § 7 Abs. 5 und 6 Bundesjugendförderungsgesetz, deren Antragssumme den Betrag von 14 534,6 Euro übersteigt.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40014164","since":"2001-01-01"} -->
