@@ -600,6 +600,12 @@ Ausfertigung gerichtlicher Erledigungen.
 (4) Von mündlich verkündeten Beschlüssen, gegen welche der Partei ein abgesondertes Rechtsmittel nicht zusteht und welche auch nicht das Recht zur sofortigen Executionsführung begründen, sind den bei der Verkündung anwesenden Parteien nur auf Verlangen schriftliche Ausfertigungen zuzustellen.
 (5) In den Ausfertigungen der gerichtlichen Beschlüsse in bürgerlichen Rechtssachen der bedingten Zahlungsbefehle und der Zahlungsaufträge im Mandats- und Wechselverfahren kann die Bezeichnung der Rechtssache, der Parteien, des Streitgegenstandes, der Art und Zeit der Leistung und des Vollzuges durch Bezugnahme auf gleichzeitig mitgeteilte Protokolle, Schriftsätze und Rubriken ersetzt werden. Die Rechtsbelehrung kann, insofern sie nicht nach gesetzlicher Vorschrift einen Bestandteil der Entscheidung zu bilden hat, bei allen gerichtlichen Entscheidungen der Ausfertigung auf abgesondertem Blatte angeschlossen werden. Wenn dem Antrag einer Partei durch Versäumnis- oder Anerkenntnisurteil ohne Änderung stattgegeben wird, ist ihr keine Rechtsbelehrung zuzustellen.
 
+## § 79a
+<!-- {"label":"§ 79a","id":"NOR12160101","since":"1999-08-01","amended_by":"BGBl. I Nr. 164/1999"} -->
+
+§ 79a. (1) Wenn dies erforderlich scheint, hat das Gericht - gegebenenfalls unter Verwendung technischer Hilfsmittel - dafür zu sorgen, daß eine blinde oder hochgradig sehbehinderte Partei, die nicht vertreten ist, vom wesentlichen Inhalt der zugestellten Schriftstücke und der bei Gericht befindlichen Akten Kenntnis erlangen kann; die Kosten trägt der Bund.
+(2) Kann mit den Maßnahmen nach Abs. 1 das Auslangen nicht gefunden werden, ist in Verfahren in bürgerlichen Rechtssachen einer solchen Partei unabhängig von ihren Einkommens- und Vermögensverhältnissen auf Antrag Verfahrenshilfe (§ 64 Abs. 1 Z 3 und 4 ZPO) zu gewähren; für die Beigebung eines Verteidigers in Strafsachen ist § 41 Abs. 2 StPO mit der Maßgabe anzuwenden, daß auf die Einkommens- und Vermögensverhältnisse des Beschuldigten nicht Bedacht zu nehmen ist.
+
 ## § 80
 <!-- {"label":"§ 80","id":"NOR12013008","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
