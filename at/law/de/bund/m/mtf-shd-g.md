@@ -37,6 +37,21 @@ Begriffsbestimmungen.
 (3) Die psychiatrische Krankenpflege umfaßt die Betreuung, Beobachtung und Beschäftigung Nervenkranker und Geisteskranker sowie Rauschgiftsüchtiger und Trunksüchtiger.
 (4) Die in den Abs. 1 bis 3 angeführten Tätigkeiten schließen auch die Hilfeleistung bei ärztlichen Verrichtungen sowie die Ausführung ärztlicher Anordnungen bei der Heilbehandlung in den betreffenden Fachgebieten ein.
 
+## § 11
+<!-- {"label":"§ 11","id":"NOR12130829","since":"1969-07-01"} -->
+
+§ 11. (1) Krankenpflegeschüler(innen) sind in Internaten unterzubringen, sofern nicht in Ansehung des Einzugsgebietes der Schule die Gewähr besteht, daß die Ausbildung der Schüler(innen) auch ohne deren internatsmäßige Unterbringung in der dem Gesetz entsprechenden Art einwandfrei durchgeführt werden kann.
+(2) Schülern (Schülerinnen) einer internatsmäßig geführten Krankenpflegeschule kann durch die nach § 8 gebildete Kommission das Wohnen außerhalb des Internats bewilligt werden, soweit nicht die Ausbildung betreffende Rücksichten entgegenstehen. Die Kommission hat die Bewilligung zurückzuziehen, wenn die Ausbildung betreffende Rücksichten dies erfordern. Die Bestimmungen des § 8 Abs. 2 sind anzuwenden.
+(3) Der Träger der Krankenpflegeschule hat den Krankenpflegeschülern(innen) Verpflegung und Dienstkleidung zu gewähren. Sofern die Aufnahme in die Krankenpflegeschule nicht unter Erteilung der Nachsicht vom Erfordernis der österreichischen Staatsbürgerschaft (§ 9 Abs. 7) erfolgt ist, haben die Krankenpflegeschüler(innen) auch Anspruch auf eine monatliche Entschädigung, die nach Anhören der gesetzlichen Vertretung der Dienstnehmer vom Rechtsträger der Krankenpflegeschule ihrer Höhe nach festzusetzen und zu leisten ist. Diese Entschädigung ist im Krankheitsfalle für die Dauer von drei Monaten, längstens jedoch bis zum Ausscheiden aus der Krankenpflegeschule weiterzuzahlen.
+(4) Wir eine Krankenpflegeschule internatsmäßig geführt, richtet sich der Anspruch auf Verpflegung und Beistellung der Dienstkleidung (Abs. 3) gegen den Träger des Internats.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12130838","since":"1969-07-01"} -->
+
+B. Dauer und Art der Ausbildung.
+§ 19. (1) Die Ausbildung in der psychiatrischen Krankenpflege dauert drei Jahre. Sie umfaßt insbesondere die im § 10 Abs. 1 angeführten Fächer, ferner die Grundzüge der Psychiatrie, der Psychologie, der Neurologie und der psychiatrischen Medizin. Die Ausbildung ist unter besonderer Berücksichtigung der Pflege bei geistigen und seelischen Erkrankungen sowie der Pflege bei Nervenerkrankungen durchzuführen.
+(2) Für Personen, die bereits ein Diplom in einem Zweig des Krankenpflegefachdienstes (§ 4) erworben haben, dauert die Ausbildung in der psychiatrischen Krankenpflege ein Jahr. Die Ausbildung hat ergänzend auf jenen Sachgebieten zu erfolgen, deren Beherrschung für die psychiatrische Krankenpflege erforderlich ist.
+
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12130840","since":"1961-09-01"} -->
 
@@ -58,12 +73,30 @@ Begriffsbestimmungen.
 
 § 50. Nähere Vorschriften über die fachliche Eignung der zur Ausbildung erforderlichen Lehr- und Hilfskräfte, über die Lehrpläne der Kurse, die Durchführung der Kursabschlußprüfungen, die Wiederholung dieser Prüfungen, ferner über die Zusammensetzung der Prüfungskommission und schließlich über Form und Inhalt der Kursabschlußzeugnisse sind nach Maßgabe der Erfordernisse des jeweiligen Sanitätshilfsdienstes vom Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Unterricht durch Verordnung zu erlassen.
 
+## § 61
+<!-- {"label":"§ 61","id":"NOR12130897","since":"1969-07-01","amended_by":"BGBl. Nr. 95/1969"} -->
+
+**5. Hauptstück.**
+**Schluß- und Übergangsbestimmungen.**
+§ 61. Mit Geltungsbeginn dieses Bundesgesetzes tritt das Krankenpflegegesetz, BGBl. Nr. 93/1949, in der Fassung des Bundesgesetzes vom 18. Juli 1952, BGBl. Nr. 168, außer Kraft.
+
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12130898","since":"1961-09-01"} -->
 
 § 62. (1) Personen, die auf Grund der jeweils bis zum Inkrafttreten des Bundesgesetzes, BGBl. Nr. 93/1949, in Österreich in Geltung gestandenen Vorschriften sowie auf Grund einer nach dem genannten Bundesgesetz vorgeschriebenen Ausbildung oder auf Grund der Bestimmungen des § 17 des genannten Bundesgesetzes eine Berechtigung zur Ausübung der im § 5 Abs. 1 und 2 sowie im § 26 Abs. 1 bis 4 dieses Bundesgesetzes angeführten Tätigkeiten erlangt haben, behalten diese Berechtigung auch weiterhin. Der nach der Verordnung zur Abgrenzung der Berufstätigkeit der Hebammen von der Krankenpflege vom 19. Dezember 1939, Deutsches RGBl. I S. 2458, auf einem Krankenpflegediplom oder einem sonstigen Ausweis über die Berechtigung zur berufsmäßigen Ausübung der Krankenpflege angebrachte Ungültigkeitsvermerk ist als nicht beigesetzt anzusehen.
 (2) Eine vor dem Inkrafttreten dieses Bundesgesetzes nach dem 1. Mai 1949 im Inlande zurückgelegte Ausbildung für eine der im § 26 Abs. 1 bis 4 angeführten Tätigkeiten sowie eine hierüber abgelegte Prüfung ist als Ausbildung bzw. Diplomprüfung im Sinne dieses Bundesgesetzes anzuerkennen, sofern die Ausbildung in einem einschlägigen Lehrkurs zurückgelegt wurde, der mit Bewilligung der Sanitätsbehörden abgehalten worden ist. Um die nachträgliche Erteilung der Bewilligung kann innerhalb von sechs Monaten nach Inkrafttreten dieses Bundesgesetzes beim Bundesministerium für soziale Verwaltung angesucht werden. Die Bewilligung ist zu erteilen, wenn eine ausreichende Ausbildung für die betreffende Tätigkeit im Lehrkurs gewährleistet war.
 (3) Eine vor Inkrafttreten dieses Bundesgesetzes im Inlande zurückgelegte Ausbildung für die im § 5 Abs. 3 angeführte Tätigkeit sowie eine hierüber abgelegte Prüfung ist als Ausbildung bzw. Diplomprüfung im Sinne dieses Bundesgesetzes anzuerkennen, sofern die Ausbildung in einem einschlägigen Lehrkurs zurückgelegt wurde, der mit Bewilligung der Sanitätsbehörden abgehalten worden ist. Um die nachträgliche Erteilung der Bewilligung kann innerhalb von sechs Monaten nach Inkrafttreten dieses Bundesgesetzes beim Bundesministerium für soziale Verwaltung angesucht werden. Die Bewilligung ist zu erteilen, wenn eine ausreichende Ausbildung für die im § 5 Abs. 3 angeführte Tätigkeit im Lehrkurs gewährleistet war.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12130899","since":"1969-07-01","amended_by":"BGBl. Nr. 95/1969"} -->
+
+§ 63. (1) Außer den im § 62 genannten Personen sind unter den im Abs. 2 angeführten Voraussetzungen Personen zur Berufsausübung berechtigt, die eine Tätigkeit der in den §§ 5, 26, 37 und 44 lit. a bis i angeführten Art im Zeitpunkt des Wirksamkeitsbeginnes dieses Bundesgesetzes berufsmäßig ausüben.
+(2) Die im Abs. 1 genannten Personen haben sich binnen fünf Jahren nach Inkrafttreten dieses Bundesgesetzes zur Nachholung der theoretischen Kenntnisse einer ergänzenden Ausbildung zu unterziehen und aus den theoretischen Fächern eine Prüfung abzulegen. Diese Ausbildung hat im Rahmen eines bestehenden Dienstverhältnisses zu erfolgen. Kann nach Ablauf von fünf Jahren die erfolgreiche Ablegung der einschlägigen Prüfung nicht nachgewiesen werden, so dürfen die betreffenden Personen nur mehr eine im § 44 angeführte Tätigkeit ausüben. Bei den Personen, die eine der im § 44 angeführten Tätigkeiten ausgeübt haben, erlischt bei nicht fristgerechter erfolgreicher Ablegung der Prüfung die Berechtigung zur weiteren Berufsausübung.
+(3) Von der Verpflichtung zur Ablegung einer Ergänzungsprüfung sind lediglich jene Personen befreit, die eine Tätigkeit der im § 26 Abs. 5 und 6 angeführten Art seit 1. Jänner 1955 im Zusammenhang mit einer einschlägigen Abteilung eines Krankenhauses ausüben, deren Leiter dem Lehrkörper einer medizinischen Fakultät angehört.
+(4) Zur Vorbereitung auf die gemäß Abs. 2 abzulegenden Prüfungen können an den Krankenpflegeschulen sowie an Schulen für die medizinisch-technischen Dienste und nach Maßgabe des Bedarfes auch an Anstalten, an denen keine derartigen Schulen bestehen, Ergänzungslehrgänge abgehalten werden. Die Abhaltung derartiger Ergänzungslehrgange bedarf der Bewilligung des Bundesministeriums für soziale Verwaltung. Die Bewilligung ist zu erteilen, wenn Art und Umfang der einzurichtenden Lehrgänge eine ausreichende Vorbereitung für die gemäß Abs. 2 abzulegenden Prüfungen gewährleisten.
+(5) Personen, die nachweisen können, daß sie zur Vorbereitung auf die gemäß Abs. 2 abzulegende Prüfung mit der vorbereitenden Ausbildung vor dem 1. September 1966 begonnen haben, sie aber noch nicht abschließen konnten, sind bei erfolgreicher Ablegung der Ergänzungsprüfung so zu behandeln, als ob sie diese Prüfung fristgerecht abgelegt hätten. Das ihnen ausgestellte Prüfungszeugnis ist als Nachweis im Sinne des Abs. 2 anzuerkennen.
+(6) Eine nur auf einem der drei Fachgebiete des medizinischtechnischen Fachdienstes erfolgreich absolvierte Ergänzungsausbildung ist als Ergänzungsausbildung gemäß Abs. 2 anzuerkennen, sofern die Ausbildung in einem Lehrgang zurückgelegt wurde, der mit Bewilligung des Bundesministeriums für soziale Verwaltung abgehalten worden ist. Das darüber ausgestellte Prüfungszeugnis ist als Nachweis im Sinne des Abs. 2 anzuerkennen.
+(7) Die näheren Vorschriften über die Einrichtung und die Dauer der Ergänzungslehrgänge, Art und Umfang der ergänzenden Ausbildung, die Durchführung der Prüfungen, die Bestellung und Zusammensetzung der Prüfungskommission, schließlich über Form und Inhalt der Zeugnisse sind nach Maßgabe der Erfordernisse der jeweiligen Berufe vom Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Unterricht durch Verordnung zu erlassen.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12130900","since":"1961-09-01"} -->
@@ -79,3 +112,9 @@ Begriffsbestimmungen.
 <!-- {"label":"§ 66","id":"NOR12130902","since":"1961-09-01"} -->
 
 § 66. Die vor Inkrafttreten dieses Bundesgesetzes nach den jeweils geltenden Vorschriften erteilten Berechtigungen zur Errichtung und zum Betriebe von Krankenpflegeschulen oder von medizinischtechnischen Schulen bleiben unter der Voraussetzung aufrecht, daß die Schulen im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes tatsächlich betrieben werden.
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR12130903","since":"1969-07-01","amended_by":"BGBl. Nr. 95/1969"} -->
+
+§ 67. (1) Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für soziale Verwaltung, bezüglich der §§ 13, 16, 20, 22, 24, 36, 41, 42, 50, 58 und 63 im Einvernehmen mit dem Bundesministerium für Unterricht und bezüglich des § 12a Abs. 3 sowie des § 49 Abs. 1 letzter Satz im Einvernehmen mit dem Bundesministerium für Landesverteidigung betraut.
+(2) Dieses Bundesgesetz tritt am 1. September 1961 in Kraft. Die Durchführungsverordnungen können bereits von dem seiner Kundmachung nachfolgenden Tag an erlassen werden; sie treten frühestens zugleich mit diesem Bundesgesetz in Kraft.
