@@ -41,7 +41,7 @@ beinhalten.
 (3) Abweichend von Abs. 1 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40061689","since":"2003-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40061690","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Leitung von nachgeordneten Dienststellen
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
@@ -888,13 +888,13 @@ ab dem Tag der Befassung zu übermitteln.
 (5) Gibt die Aufnahmekommission innerhalb von zwei Wochen ab der Befassung durch die das Aufnahmeverfahren durchführende Dienststelle kein Gutachten ab, gilt dies als Zustimmung zu ihrer Feststellung.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12116661","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 76","id":"NOR40061695","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Entscheidung über die Verlängerung des Dienstverhältnisses
+**Entscheidung über die Verlängerung des Dienstverhältnisses**
 § 76. (1) Die für die Aufnahme zuständige Dienststelle hat nach Einlangen des Gutachtens der Aufnahmekommission, spätestens aber nach fruchtlosem Ablauf der im § 75 Abs. 5 angeführten Frist, zu entscheiden, ob das Dienstverhältnis
 - 1. befristet oder unbefristet verlängert wird oder
 - 2. nicht verlängert wird.
-(2) Im Fall einer befristeten Fortsetzung des Dienstverhältnisses nach Abs. 1 Z 1 ist § 4a Abs. 3 des Vertragsbedienstetengesetzes 1948 anzuwenden.
+(2) Im Fall einer befristeten Fortsetzung des Dienstverhältnisses nach Abs. 1 Z 1 ist § 4a Abs. 2 des Vertragsbedienstetengesetzes 1948 anzuwenden.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12105099","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
@@ -1029,7 +1029,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40048712","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 90","id":"NOR40061696","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 **Inkrafttreten**
 § 90. (1) (Verfassungsbestimmung) § 7 Abs. 6, § 18 Abs. 3 und § 34 Abs. 1 treten mit 1. September 1991 in Kraft.
@@ -1065,7 +1065,11 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 - 22. § 3 Z 5 lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2002 treten mit 1. Jänner 2003 in Kraft,
 - 23. in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003
   - a) § 3 Z 4, Z 6 lit. d und Z 8, § 20 Abs. 1, § 23 Abs. 3, § 41 Abs. 1, § 42 Abs. 2 und 3, § 44 Abs. 1 und § 49 Abs. 5 mit 1. Mai 2003,
-  - b) § 4a samt Überschrift, § 7 Abs. 2a und § 24 Z 1 mit 1. Jänner 2004.
+  - b) § 4a samt Überschrift, § 7 Abs. 2a und § 24 Z 1 mit 1. Jänner 2004,
+- 24. in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004
+  - a) § 3 Z 5 lit. c mit 1. Jänner 2003,
+  - b) § 4 Abs. 2 mit 1. Jänner 2004,
+  - c) § 1 Abs. 4, § 3 Z 6 lit. d und § 9 Abs. 3 mit 1. Jänner 2005.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem Tag seiner Kundmachung erlassen werden. Sie dürfen jedoch frühestens mit dem 1. Jänner 1990 in Kraft gesetzt werden.
 (4) Abweichend vom Abs. 2
 - 1. sind Aufnahmen als Ersatzkräfte gemäß § 24 Z 1 in der ab 1. September 1991 geltenden Fassung bereits ab 1. Juli 1991 zulässig,
