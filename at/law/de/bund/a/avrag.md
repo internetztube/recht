@@ -115,7 +115,7 @@ language_status: "official"
 Für Arbeitnehmer, die mit Bauarbeiten, die der Errichtung, der Instandsetzung, der Instandhaltung, dem Umbau oder dem Abriß von Bauwerken dienen, insbesondere mit Aushub, Erdarbeiten, Bauarbeiten im engeren Sinne, Errichtung und Abbau von Fertigbauelementen, Einrichtung oder Ausstattung, Umbau, Renovierung, Reparatur, Abbauarbeiten, Abbrucharbeiten, Wartung, Instandhaltung (Maler- und Reinigungsarbeiten), Sanierung, Reparaturen und Installationen an Anlagen in Kraftwerken beschäftigt sind, gelten die Abs. 1 und 3 jedenfalls ab dem ersten Tag der Beschäftigung in Österreich.
 
 ## § 7b
-<!-- {"label":"§ 7b","id":"NOR12116505","since":"1999-10-01","amended_by":"BGBl. I Nr. 179/1999"} -->
+<!-- {"label":"§ 7b","id":"NOR40022539","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Ansprüche gegen ausländische Arbeitgeber mit Sitz in einem**
 **EWR-Mitgliedstaat**
@@ -149,7 +149,7 @@ zu übermitteln. Der in Abs. 1 Z 4 bezeichnete Beauftragte oder der Arbeitnehmer
 (9) Wer als Arbeitgeber oder als in Abs. 1 Z 4 bezeichneter Beauftragter oder Arbeitnehmer (Abs. 3)
 - 1. die Meldung nach Abs. 3 nicht rechtzeitig erstattet oder
 - 2. die erforderlichen Unterlagen entgegen Abs. 5 nicht bereithält,
-begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe von bis zu 10 000 S, im Wiederholungsfall von 5 000 S bis zu 20 000 S zu bestrafen.
+begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe von bis zu 726 Euro, im Wiederholungsfall von 360 Euro bis zu 1 450 Euro zu bestrafen.
 
 ## § 7c
 <!-- {"label":"§ 7c","id":"NOR12117632","since":"1999-10-01"} -->
