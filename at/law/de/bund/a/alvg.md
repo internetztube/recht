@@ -278,14 +278,14 @@ Beginn des Bezuges
 (2) Waren jedoch die Voraussetzungen für den Anspruch auf Arbeitslosengeld bereits ab einem Samstag, Sonntag oder gesetzlichen Feiertag erfüllt und hat der Anspruch während dieses Samstages, Sonntages oder gesetzlichen Feiertages gemäß § 16 nicht geruht, so gebührt das Arbeitslosengeld rückwirkend ab dem betreffenden Samstag, Sonntag bzw. gesetzlichen Feiertag, sofern der Arbeitslose seinen Anspruch am darauffolgenden Werktag geltend gemacht hat.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR40003585","since":"2000-01-01","amended_by":"BGBl. I Nr. 15/2000"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR40009812","since":"2000-07-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 **Dauer des Bezuges**
 § 18. (1) Das Arbeitslosengeld wird für 20 Wochen gewährt. Es wird für 30 Wochen gewährt, wenn in den letzten fünf Jahren vor Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen in der Dauer von 156 Wochen nachgewiesen werden.
 (2) Die Bezugsdauer erhöht sich
 - a) auf 39 Wochen, wenn in den letzten zehn Jahren vor Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen von 312 Wochen nachgewiesen werden und der Arbeitslose bei Geltendmachung des Anspruches das 40. Lebensjahr vollendet hat,
 - b) auf 52 Wochen, wenn in den letzten 15 Jahren vor der Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen von 468 Wochen nachgewiesen werden und der Arbeitslose bei Geltendmachung des Anspruches das 50. Lebensjahr vollendet hat,
-(Anm.: lit. c aufgehoben durch BGBl. Nr. 502/1993)
+- c) auf 78 Wochen, wenn in den letzten 25 Jahren vor der Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen von 780 Wochen nachgewiesen werden und der Arbeitslose im Jahr 2000 dem Jahrgang 1940, im Jahr 2001 dem Jahrgang 1940 oder 1941 und im Jahr 2002 dem Jahrgang 1940, 1941 oder 1942 angehört und die Arbeitslose im Jahr 2000 dem Jahrgang 1945, im Jahr 2001 dem Jahrgang 1945 oder 1946 und im Jahr 2002 dem Jahrgang 1945, 1946 oder 1947 angehört.
 (3) Bei der Festsetzung der Bezugsdauer sind die im § 14 Abs. 4 angeführten Zeiten zu berücksichtigen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 502/1993)
 (5) Die Bezugsdauer verlängert sich um höchstens 156 Wochen um Zeiten, in denen der Arbeitslose an einer Maßnahme im Sinne des Abs. 6 teilnimmt. Diese Verlängerung kann um höchstens insgesamt 209 Wochen erfolgen,
@@ -668,7 +668,7 @@ Hiebei ist der monatliche Arbeitsverdienst von Lohnklasse zu Lohnklasse jeweils 
 (2) Das gleiche gilt für die Zeit eines laufenden Verfahrens auf Zuerkennung einer im Abs. 1 genannten Leistung. Wird ein derartiger Antrag rechtskräftig abgelehnt, ist eine allfällige gemäß § 23 Abs. 1 gewährte Leistung in Arbeitslosengeld bzw. Notstandshilfe umzuwandeln.
 
 ## Art. 2 § 23
-<!-- {"label":"Art. 2 § 23","id":"NOR12114845","since":"1998-10-01","amended_by":"BGBl. I Nr. 148/1998"} -->
+<!-- {"label":"Art. 2 § 23","id":"NOR40011486","since":"2000-07-01","amended_by":"BGBl. I Nr. 101/2000"} -->
 
 **Bevorschussung von Leistungen aus der Pensionsversicherung**
 § 23. (1) Arbeitslosen, die die Zuerkennung
@@ -1008,7 +1008,7 @@ Kontrollmeldungen
 (2) Den Gemeinden kann der ihnen aus der Mitwirkung nach Abs. 1 erwachsende Verwaltungsmehraufwand vergütet werden. Das gleiche gilt, wenn Gemeinden zu Zahlstellen im Sinne des § 51 Abs. 1 bestellt werden. Das Ausmaß der Vergütung bestimmt der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## Art. 3 § 56
-<!-- {"label":"Art. 3 § 56","id":"NOR12117828","since":"1999-07-01","amended_by":"BGBl. I Nr. 179/1999"} -->
+<!-- {"label":"Art. 3 § 56","id":"NOR12117829","since":"2000-07-01","amended_by":"BGBl. I Nr. 179/1999"} -->
 
 **Rechtsmittel**
 § 56. (1) Gegen Bescheide der regionalen Geschäftsstelle ist die Berufung an die Landesgeschäftsstelle zulässig. Gegen die Entscheidung der Landesgeschäftsstelle ist keine weitere Berufung zulässig.
