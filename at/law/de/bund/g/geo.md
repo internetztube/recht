@@ -1997,15 +1997,15 @@ Die Berechnung nimmt der Kostenbeamte jenes Gerichtes I. Instanz vor, bei dem da
 (2) Die Berechnung ist außen auf den Akt in auffallender Schrift oder durch Stampiglienaufdruck ersichtlich zu machen (zum Beispiel “Kosten bis S. 21 berechnet. 6. Oktober 1950, Unterschrift”).
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR12004057","since":"1973-12-01","amended_by":"BGBl. Nr. 569/1973"} -->
+<!-- {"label":"§ 212","id":"NOR12015296","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§ 212. Berechnung im Falle der Verfahrenshilfe.
+**§ 212. Berechnung im Falle der Verfahrenshilfe.**
 (1) Wenn in einem Streitverfahren für eine Verfahrenshilfe genießende Partei Kosten aus Amtsgeldern vorgeschossen wurden, so sind solche Kosten und die Gerichtsgebühren, von deren Entrichtung die Verfahrenshilfe genießende Partei vorläufig befreit war, einzubringen:
 - 1. von der Verfahrenshilfe genießenden Partei selbst, wenn ihr die Verfahrenshilfe entzogen oder sie sonst zur Nachzahlung der Beträge verpflichtet wird (§§ 68, 71 ZPO.);
 - 2. bei ihrem Gegner, wenn diesem der Ersatz der Prozeßkosten rechtskräftig auferlegt wurde oder er die Bezahlung durch Vergleich übernommen bat (§ 70 ZPO.).
 (2) Im Falle des Abs. 1 Z 2 hat der Kostenbeamte die Berechnung erst nach rechtskräftiger Beendigung des Verfahrens vorzunehmen.
 (3) Diese Bestimmungen gelten im Verfahren außer Streitsachen und im Strafverfahren auf Grund einer Privatanklage sinngemäß.
-(4) Im Exekutionsverfahren berechnet der Kostenbeamte des Exekutionsgerichtes die Gebühren und Kosten nach Abschluß des Exekutionsverfahrens, spätestens aber ein Jahr nach Beginn der Exekution.
+(4) (Anm.: aufgehoben durch BGBl. Nr. 519/1995)
 
 ## § 213
 <!-- {"label":"§ 213","id":"NOR12004058","since":"1973-12-01","amended_by":"BGBl. Nr. 569/1973"} -->
@@ -3684,31 +3684,6 @@ Eisenbahnbuchgericht den Exekutionsvollzug nach § 19 EO. an ein anderes Gericht
 (2) Anträge auf zwangsweise Räumung von unbeweglichen und diesen gleichzuhaltenden Sachen und der Vollzug solcher Exekutionen sind, falls der Titel vom Exekutionsgericht stammt, aktenmäßig als Fortsetzung des Verfahrens, in dem der Exekutionstitel entstanden ist, zu behandeln.
 (3) Ersuchen eines Exekutionsgerichtes um die Vornahme einzelner Exekutionshandlungen gehören ins Hc-Register (Anm.: jetzt: ADV-N-Register).
 
-## § 395
-<!-- {"label":"§ 395","id":"NOR12004240","since":"1953-01-01"} -->
-
-§ 395. Abschnitte des E-Registers.
-(1) Wo es zweckmäßig erscheint, ist für Zwangsverwaltungen und Zwangsversteigerungen unbeweglicher Sachen im E-Register ein eigener Abschnitt vorzubehalten. In diesen Abschnitt sind auch die in Spalte 10 durch ein Zw hervorgehobenen Zwangsverwertungsverfahren (§ 396 Z 6) zu übertragen; dabei ist die frühere Eintragung in der ersten Spalte des Registers mit Farbstift schräg durchzustreichen. Es kann jedoch auch für die Exekutionen in Rechte der in den §§ 334 ff. EO. bezeichneten Art ein weiterer eigener Abschnitt im E-Register vorbehalten werden, in den sogleich alle derartigen Exekutionen einzutragen sind.
-(2) In den Fällen des Abs. 1 ist nach § 393 Abs. 4 vorzugehen.
-
-## § 396
-<!-- {"label":"§ 396","id":"NOR12004241","since":"1953-01-01"} -->
-
-§ 396. Eintragungen im E-Register.
-- 1. In Spalte 3 und 4 ist auch der zu vollstreckende (zu sichernde) Anspruch anzugeben.
-- 2. In den Spalten 5 bis 11 ist der Tag des Bewilligungsbeschlusses anzugeben. Wird ein beim Exekutionsgericht gestellter Exekutionsantrag in I. Instanz abgelehnt, so ist nach § 386 Z 5 vorzugehen. Werden mehrere Exekutionsmittel beantragt, so ist jede in Betracht kommende Spalte auszufüllen. Dabei sind fortlaufende Buchstaben zu gebrauchen, auf die in Spalte 14 und in der Bemerkungsspalte Bezug zu nehmen ist.
-- 3. Wird Exekution zur Sicherstellung bewilligt (oder abgelehnt), so ist der Tagsangabe in den Spalten 5 bis 10 (dem waagrechten Strich) mit Farbstift ein “Si” voranzusetzen, das abgestrichen wird, wenn die Exekution in eine solche zur Hereinbringung übergeht. Wird die sicherungsweise Exekution in eine solche zur Hereinbringung umgewandelt, so ist sie nicht neu einzutragen.
-- 4. In Spalte 7 sind unter Voranstellung der Buchstaben Sch, VT, MV die Tage der Schätzungsvornahme, des Versteigerungstermines und des Meistbotverteilungsbeschlusses anzugeben.
-- 5. In Spalte 8 ist der Vollzug einer Pfändung durch die Buchstaben Pf, bei Nachpfändungen (§ 257 EO.) durch das Aktenzeichen des Pfändungsprotokolles ersichtlich zu machen.
-- 6. Wird die Zwangsverwaltung oder Verpachtung eines Rechtes bewilligt (§§ 334 ff. EO.), so sind außer dem Tage des Beschlusses in Spalte 10 die Buchstaben Zw einzutragen.
-- 7. In Spalte 12 ist der Tag einzutragen, an dem der Vollzugsauftrag mangels rechtzeitiger Anmeldung (§ 552) zurückgelegt wird.
-- 8. In Spalte 13 ist der Tag einzutragen, an dem ein Fahrnisverkaufsverfahren nach §§ 200 Z 3, 282 EO. eingestellt wird.
-- 9. Spalte 14 ist auszufüllen, wenn eine der in Spalte 5 bis 11 eingetragenen Exekutionsarten ganz eingestellt wird. Eine teilweise Einstellung (Einschränkung) der Exekution ist nicht einzutragen. Wird ein Zwangsversteigerungsverfahren nach § 200 Z 3 EO. eingestellt, so ist der Tag der Einstellung in Spalte 14 einzutragen und in der Bemerkungsspalte zu vermerken “§ 200 Z 3”.
-- 10. In der Bemerkungsspalte ist folgendes einzutragen:
-  - a) Werden einzelne Exekutionshandlungen oder wird der gesamte Exekutionsvollzug einem anderen Gericht übertragen (§§ 21, 22 EO.), so ist dies in gekürzter Form anzumerken.
-  - b) Wenn eine Pfändung nicht vorgenommen wird, weil gezahlt oder nichts pfändbares vorgefunden wird oder der Verpflichtete nicht auffindbar ist, ist in der Bemerkungsspalte Zl oder 0 (eine Null) oder n. a. einzusetzen. Ferner ist hier die Anordnung eines Verkaufstermines durch V und die Tagsangabe sowie die Aufschiebung oder Unterbrechung der Exekution durch Anführung der Gesetzesstelle (zum Beispiel § 42 Z 2 EO.) zu vermerken.
-  - c) Über die Anmerkung des Beitrittes siehe § 402.
-
 ## § 397
 <!-- {"label":"§ 397","id":"NOR12004242","since":"1953-01-01"} -->
 
@@ -5078,14 +5053,14 @@ Abt. 10, am...............19....
 (3) § 433 ZPO. verfolgt den Zweck, streitige Rechtsverhältnisse in einfachster Weise zu bereinigen. Hingegen sind die Gerichte weder verpflichtet noch berechtigt, zwischen den Parteien außergerichtlich zustande gekommene Vereinbarungen zu beurkunden und vollstreckbar zu machen. Diesem Zwecke hat vielmehr die Einrichtung des vollstreckbaren Notariatsaktes (§ 3 NO.) zu dienen.
 
 ## § 549
-<!-- {"label":"§ 549","id":"NOR12004394","since":"1953-01-01"} -->
+<!-- {"label":"§ 549","id":"NOR12004529","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 **2. Kapitel.**
 Durchführungsvorschriften zur Exekutionsordnung.
 § 549. Ersuchen um Exekutionsvollzug.
 (1) Wenn ein Gericht eine Exekution bewilligt, die von einem anderen inländischen Gerichte zu vollziehen ist, hat es das Exekutionsgericht in der Exekutionsbewilligung zu benennen und unverweilt, ohne die Rechtskraft der Exekutionsbewilligung abzuwarten, das Exekutionsgericht um den Vollzug zu ersuchen (§ 69 EO.), auch wenn eine Verfügung für den Vollzug nicht oder nur auf weiteren Antrag oder auf Anmelden des betreibenden Gläubigers zu treffen ist.
 (2) Das Ersuchen geschieht durch Übersendung der vom Exekutionsgericht benötigten Anzahl von Ausfertigungen der Exekutionsbewilligung; der schriftliche Antrag, dessen Gleichschriften und Beilagen sind anzuschließen. Beim Bewilligungsgericht bleibt, wenn der Antrag schriftlich eingebracht wurde, nur die Urschrift der Exekutionsbewilligung (der Aktenvermerk und Bewilligungsvermerk, § 112), falls der Antrag zu Protokoll gegeben wird, auch das Protokoll zurück. Wenn den Vorakten des Bewilligungsgerichtes eine auf den Empfang des Streitgegenstandes oder eine auf Geldempfang lautende Vollmacht beiliegt, ist sie auf Antrag des betreibenden Gläubigers dem Exekutionsgerichte zu übersenden. Gegebenenfalls ist die Fortdauer des Armenrechtes (§ 188 Abs. 3) zu bestätigen.
-(3) Ist das Exekutionsgericht einstweilen noch nicht bekannt, so sind die in Abs. 2 genannten Geschäftsstücke dem betreibenden Gläubiger zu übergeben.
+(3) (Anm.: aufgehoben durch Art. VII Z 3, BGBl. Nr. 519/1995).
 (4) Ist das Gericht, von dem der Titel stammt, ganz oder teilweise auch zum Vollzuge der Exekution berufen, so ist der Exekutionsantrag in der Regel (§ 18 Z 3) vom Exekutionsrichter zu erledigen. Hiezu ist ihm der Akt, in dem der Exekutionstitel erwachsen ist, vorzulegen. Erforderlichenfalls kann der Gerichtsvorsteher verfügen, daß der Richter, der mit dem Vorakte befaßt war, die Vollstreckbarkeit des Exekutionstitels zu bestätigen oder die Exekution zu bewilligen hat.
 
 ## § 550
@@ -5126,21 +5101,6 @@ Beteiligung.
 (5) Der Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) hat die mit seiner Amtshandlung in Zusammenhang stehenden Anträge und Erklärungen der Parteien entgegenzunehmen und erforderlichenfalls zu beurkunden.
 Nach Beendigung der Amtshandlung hat der Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) über den Vollzug oder über die Gründe, warum der Vollzug unterblieben ist (zum Beispiel § 46 EO.), sowie über vorgekommene Zwischenfälle ohne Aufschub schriftlich kurz zu berichten. Wurde über die Amtshandlung ein Protokoll aufgenommen, so wird der Bericht durch die Vorlage des Protokolls ersetzt. Hat der Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) einen Betrag oder einen Gegenstand übernommen (hereingebracht), so ist im Bericht (im Protokoll) deren Verwendung darzustellen und hiebei das in Benützung genommene Blatt des Quittungsheftes anzuführen.
 (6) Der Leiter der Vollzugsabteilung hat den Bericht (das Protokoll) zu prüfen, die Sache im Vollzugsbuche nach Ausfüllung der Spalte 6 abzustreichen und den Akt zur Erledigung vorzulegen.
-
-## § 554
-<!-- {"label":"§ 554","id":"NOR12004399","since":"1953-01-01"} -->
-
-§ 554. Exekution in öffentlichen Gebäuden, gegen Verkehrsanstalten und gegen Exterritoriale.
-(1) Soll eine Vollstreckungshandlung in einem öffentlichen Gebäude stattfinden, so hat der Vollstrecker vor dem Vollzug dem Amtsvorstand oder dessen Stellvertreter hievon Mitteilung zu machen.
-(2) Bei einer Exekution im das Eigentum einer ordentlichen Verkehrsanstalt hat das Exekutionsgericht die Aufsichtsbehörde zu ersuchen, daß sie zur Vollstreckungshandlung einen Vertreter entsendet, der die im Interesse des öffentlichen Verkehrs für notwendig befundenen Einschränkungen der Vollstreckungshandlung zu bezeichnen hat (§ 28 EO.).
-(3) Für Vollzugshandlungen gegen exterritoriale Personen und in der Wohnung exterritorialer Personen gelten die Bestimmungen des Rechtshilfeerlasses.
-
-## § 555
-<!-- {"label":"§ 555","id":"NOR12004400","since":"1953-01-01"} -->
-
-§ 555. Tod des Verpflichteten.
-(1) Ist der Verpflichtete schon vor Bewilligung der Exekution gestorben, so hat der Vollstrecker den Vollzugsauftrag mit Bericht zurückzulegen.
-(2) Ist der Verpflichtete nach Bewilligung der Exekution gestorben, so darf die Exekution -vorbehaltlich der Bestimmung des § 34 Abs. 2 EO. - nur vollzogen oder fortgesetzt werden, wenn dem Gericht oder dem Vollstrecker der Nachweis erbracht wird, daß zum Nachlasse des Verpflichteten eine Erbserklärung abgegeben und zu Gericht angenommen wurde oder daß zur Vertretung des Nachlasses ein Kurator bestellt worden ist.
 
 ## § 556
 <!-- {"label":"§ 556","id":"NOR12004401","since":"1953-01-01"} -->
@@ -5204,40 +5164,33 @@ I. Instanz an das Amt der Landesregierung (den Wiener Magistrat, das Revierberga
 (3) Der Name des Verpflichteten ist bei Liegenschaftsversteigerungen in den Ausfertigungen des Ediktes, die den in §§ 171 und 172 EO. Genannten zugestellt werden, immer anzugeben, in den zur Verlautbarung bestimmten Ediktsausfertigungen jedoch nur, wenn die Liegenschaft in keinem öffentlichen Buch eingetragen ist (§ 170 Z 1 EO) oder wenn anzunehmen ist, daß die Liegenschaft nur unter dem Namen des Besitzers bekannt ist.
 
 ## § 563
-<!-- {"label":"§ 563","id":"NOR12004408","since":"1953-01-01"} -->
+<!-- {"label":"§ 563","id":"NOR12004530","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 § 563. Fahrnispfändung und Pfändungsprotokoll.
 (1) Wenn eine Verwahrung der gepfändeten beweglichen Sachen nicht stattfindet, ist die Pfändung in einer für jedermann leicht erkennbaren Weise ersichtlich zu machen. Zu diesem Zwecke sind Pfändungsmarken nach GeoForm. Nr. 130 aufzukleben. Wo dies nicht möglich ist oder nicht genügen würde, sind an geeigneter Stelle Pfändungsanzeigen nach GeoForm. Nr. 131 anzubringen, in denen anzugeben ist, was gepfändet wurde.
-(2) Im Pfändungsprotokoll hat der Vollstrecker, wenn möglich, den Erlös, der bei einer Versteigerung voraussichtlich zu erzielen sein wird, mit Bleistift einzusetzen (Bleistiftwert).
+(2) (Anm.: Aufgehoben durch Art. VII Z 3, BGBl. Nr. 519/1995).
 (3) Solange Pfandrechte zu Recht bestehen, die in einem Pfändungsprotokoll beurkundet sind, geschieht die neuerliche Pfändung der bereits verzeichneten Gegenstände durch Anmerkung auf dem Pfändungsprotokoll (§§ 257 Abs. 1 und 2, 300 Abs. 1 EO.); die Pfändung weiterer in derselben Gewahrsame befindlicher Gegenstände geschieht durch Verzeichnung und Beschreibung in einem Anhange zu dem bestehenden Pfändungsprotokoll (Anschlußpfändung). Die Anmerkung der neuerlichen Pfändung liegt dem Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) ob. Über eine solche Pfändung ist ein kurzer, allenfalls mit Stampiglie herzustellender Bericht des Vollstreckers (Anm.: jetzt: Gerichtsvollzieher) an der durch die zeitliche Reihenfolge bestimmten Stelle des Aktes einzufügen.
 (4) Pfändungsprotokolle, die aus mehreren Bogen bestehen, sind zu heften. Die Erstaufnahme sowie jede Anmerkung ist mit fortlaufender Zahl zu versehen. Für die in Abs. 5 angeführten Vermerke ist bei jeder Pfandrechtseintragung ein besonderer Raum offenzuhalten.
 (5) Die Anordnung des Verkaufes sowie die gänzliche oder teilweise Einstellung oder Aufschiebung der Exekution oder des Verkaufsverfahrens sind vom Richter gelegentlich seiner Beschlußfassung im Pfändungsprotokoll bei der Pfandrechtseintragung des Gläubigers, allenfalls in gekürzter Form zu vermerken. Der Richter macht weiters ersichtlich, wenn eine Exekution nur zur Sicherung geführt oder wenn die vollstreckbare Forderung übertragen, gepfändet, überwiesen, eingeschränkt, ganz oder teilweise berichtigt wird. Die Durchführung einer Verwahrung, Schätzung oder eines Verkaufes hat der Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) an der durch die zeitliche Reihenfolge bestimmten Stelle des Pfändungsprotokolls mit roter Tinte zu vermerken, die Bezeichnung der verkauften Gegenstände hat der Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) mit roter Tinte durchzustreichen. Er vermerkt außerdem, wenn die Nämlichkeit von Gegenständen mit Gegenständen, die schon unter anderer Postzahl gepfändet wurden, festgestellt wird. Die ein Konkurs- oder Ausgleichsverfahren betreffenden Anmerkungen im Pfändungsprotokoll hat der Leiter der Geschäftsabteilung vorzunehmen. Der Gerichtsvorsteher kann weitere Anordnungen treffen, welche die Ersichtlichmachung der Verfahrensschritte im Pfändungsprotokoll bezwecken.
 
 ## § 564
-<!-- {"label":"§ 564","id":"NOR12004409","since":"1953-01-01"} -->
+<!-- {"label":"§ 564","id":"NOR12004531","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
-§ 564. Verwahrung und Schätzung beweglicher Sachen.
+**§ 564. Verwahrung und Schätzung beweglicher Sachen.**
 (1) Wenn das Gericht die Einleitung der Verwahrung (§ 259 EO.) bewilligt, kann die Auswahl der Person des Verwahrers dem Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) gegen nachträgliche Genehmigung durch den Richter übertragen werden.
 (2) Ist Verwahrung bewilligt worden, so ist der betreibende Gläubiger, falls er sich am Vollzuge nicht beteiligt hat, bei der Verständigung vom Pfändungsvollzug oder bei Mitteilung des Versteigerungsediktes (§ 253 Abs. 4 EO.) zu verständigen, ob und wie die Verwahrung durchgeführt wurde oder warum sie unterblieb.
 (3) Bargeld, Wertpapiere und andere Sachen, die sich zum gerichtlichen Erlag eignen, sind nach den Bestimmungen des IV. Hauptstückes beim Rechnungsführer oder in der Verwahrungsabteilung zu verwahren (§ 556 Abs. 1). Wechsel und andere indossable Papiere, nicht indossable Schecks, kaufmännische Anweisungen und Verpflichtungsscheine sowie alle Papiere, bei denen zur Erhaltung oder Ausübung der in ihnen verkörperten Rechte möglicherweise Vorkehrungen zu treffen sind (§ 297 EO.), sind vor dem Erlag dem Richter vorzuweisen.
-(4) Die Sachverständigen, die gepfändete bewegliche Sachen zu schätzen haben (§§ 271, 275, 280 EO.), sind, wenn der Richter im einzelnen Falle nichts anderes anordnet, nach der vom Vorsteher des Gerichtes ein- für allemal getroffenen Einteilung und Reihenfolge der beim Gerichte bestehenden Liste von Schätzleuten (§ 81) zu entnehmen. Sofern im einzelnen Falle von der Reihenfolge abgegangen werden muß, kann die Auswahl des Sachverständigen dem Vollstrecker gegen nachträgliche Genehmigung durch den Richter überlassen werden. Der Gerichtsvorsteher kann erfahrene Vollstrecker ein für allemal ermächtigen, beim Verkaufe von Wohnungseinrichtungsstücken und sonstigen Gegenständen minderen und allgemein bekannten Wertes den Schätzwert ohne Heranziehung eines Sachverständigen selbst zu bestimmen
+(4) (Anm.: Aufgehoben durch Art. VII Z 3, BGBl. Nr. 519/1995).
 
 ## § 565
-<!-- {"label":"§ 565","id":"NOR12004410","since":"1953-01-01"} -->
+<!-- {"label":"§ 565","id":"NOR12004532","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
 
 § 565. Verkauf.
-(1) Auch wenn der Verkauf mit demselben Beschluß wie die Pfändung bewilligt wurde (§ 264 Abs. 2 EO.), ist nach dem Vollzuge der Pfändung das Protokoll dem Richter zur Prüfung vorzulegen. Der Richter hat hiebei erforderlichenfalls anzuordnen, ob die gepfändeten Gegenstände an Ort und Stelle, in der Versteigerungshalle oder freihändig zu verkaufen sind. Sodann hat der Vollstrecker den Verkauf für einen Tag, an dem die Pfändungsbewilligung voraussichtlich rechtskräftig sein wird, und unter Bedachtnahme auf die dreiwöchige Frist des § 273 EO. festzusetzen. Wenn tunlich, hat der Vollstrecker schon bei der Pfändungsvornahme den Versteigerungstermin den Parteien bekanntzugeben; die Bekanntgabe ist im Pfändungsprotokoll zu bestätigen (§ 272 Abs. 2 EO.).
+(1) (Anm.: Aufgehoben durch Art. VII Z 3, BGBl. Nr. 519/1995).
 (2) Treten Gläubiger einem bereits eingeleiteten Verkaufsverfahren bei und wird sodann das führende Verkaufsverfahren eingestellt, so ist der Verkauf zugunsten der übrigen den Verkauf betreibenden Gläubiger zulässig, wenn zwischen der Pfändung zugunsten des ersten (führend gewesenen) betreibenden Gläubigers und dem Versteigerungstermine drei Wochen liegen, die Pfändungsbewilligung eines beigetretenen Gläubigers rechtskräftig und die Zustellung des Ediktes an die Parteien ausgewiesen ist. Bei neu gepfändeten Sachen muß vor dem Verkauf nicht nur eine der Pfändungsbewilligungen rechtskräftig, sondern auch eine neue Frist von drei Wochen abgelaufen sein. Der Richter kann unter den Voraussetzungen der §§ 266 und 273 EO. anordnen, daß der Verkauf schon vor Rechtskraft der Pfändungsbewilligung oder vor Ablauf der dreiwöchigen Frist stattfindet.
-(3) Die Bekanntmachung des vom Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) anberaumten Versteigerungstermines durch Edikt liegt der Vollzugsabteilung (Geschäftsabteilung des Exekutionsrichters) ob. In den für die Verlautbarung bestimmten Ausfertigungen des Ediktes darf der Name des Verpflichteten nur angegeben werden, wenn nach den Umständen des Falles anzunehmen ist, daß durch diese Anführung für den Erfolg der Versteigerung eine günstige Wirkung erzielt wird.
-(4) Nach § 272 Abs. 2 EO. ist allen den Verkauf betreibenden Gläubigern und dem Verpflichteten ein Edikt zuzustellen, soweit ihnen der Versteigerungstermin nicht schon bei der Pfändungsvornahme bekanntgegeben wurde. Ein Edikt erhält auch der Verwahrer und die Person, in deren Gewahrsame sich die zu verkaufenden Sachen allenfalls befinden. Das Edikt ist an der Gerichtstafel anzuschlagen und, wenn die Fahrnisse nicht von geringerem Werte sind, in der für amtliche Kundmachungen bestimmten Leitung - und nach dem Ermessen des Gerichtes auch noch in anderen Zeitungen - einzuschalten. Die ortsübliche Verlautbarung des Edikts (§ 71 EO.) ist zumeist nur in kleineren Orten wertvoll.
-(5) Gegenstände, die zum Zwecke der öffentlichen Versteigerung an einen anderen Ort übersendet werden sollen, sind vom Exekutionsgericht, allenfalls mit Hilfe eines Spediteurs, an das mit dem Exekutionsvollzuge betraute Bezirksgericht des Versteigerungsortes mit dem Ersuchen um Vornahme der Versteigerung zu übersenden; der ersuchte Richter hat den Vollzugsauftrag zu erteilen, die nötigen Weisungen zu erlassen und nach Prüfung des Vollzugsberichtes die Übersendung des erzielten Erlöses an das Exekutionsgericht anzuordnen.
-
-## § 566
-<!-- {"label":"§ 566","id":"NOR12004411","since":"1953-01-01"} -->
-
-§ 566. Verkauf aus freier Hand.
-(1) Der freihändige Verkauf von Wertpapier die bei einer Verwahrungsabteilung erliegen, ist dieser aufzutragen. Andere Wertpapiere sind womöglich börsenmäßig zu verkaufen; wenn dies nicht möglich sein sollte, ist der Verkauf durch das Österreichische Postsparkassenamt oder durch eine Bank zu bewirken. Das Exekutionsgericht kann auch ein anderes Gericht um den Verkauf ersuchen. Das ersuchte Gericht ist gegebenenfalls zu ermächtigen, die im § 268 Abs. 6 EO. vorgesehenen urkundlichen Erklärungen abzugeben oder durch einen Vollstrecker abgeben zu lassen.
-(2) Beim freihändigen Verkauf anderer Sachen hat der Vollstrecker seinem Bericht, wenn der Verkauf zum Börsen- oder Marktpreis bewilligt wurde, einen amtlichen Nachweis über diesen Preis und die allenfalls bezahlte Maklergebühr anzuschließen. Sollen die zu verkaufenden Gegenstände an einen anderen Ort übersendet oder ohne Übersendung an einem anderen Orte verkauft werden (§ 268 Abs. 3 und 4 EO.), so ist § 565 Abs. 5 entsprechend anzuwenden.
+(3) Die Bekanntmachung des vom Vollstrecker (Anm.: jetzt: Gerichtsvollzieher) anberaumten Versteigerungstermines durch Edikt liegt der Vollzugsabteilung (Geschäftsabteilung des Exekutionsrichters) ob.
+(4) (Anm.: Aufgehoben durch Art. VII Z 3, BGBl. Nr. 519/1995).
+(5) (Anm.: Aufgehoben durch Art. VII Z 3, BGBl. Nr. 519/1995).
 
 ## § 567
 <!-- {"label":"§ 567","id":"NOR12004412","since":"1953-01-01"} -->
