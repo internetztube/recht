@@ -86,16 +86,17 @@ sofern sie für das Kind Anspruch auf Familienbeihilfe nach dem Familienlastenau
 (2) Angehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind österreichischen Staatsbürgern gleichgestellt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40012082","since":"1995-07-01","amended_by":"LGBl. Nr. 89/1995"} -->
+<!-- {"label":"§ 8","id":"LBG12007304","since":"1999-06-29","amended_by":"LGBl. Nr. 36/1999"} -->
 
 **§ 8**
 **Familienzuschuß**
 (1) Der Familienzuschuß wird ab Antragstellung längstens auf die Dauer von zwölf aufeinanderfolgenden Monaten und bis zur Vollendung des 3. Lebensjahres gewährt. Er kann ab Antragstellung auch rückwirkend für drei Lebensmonate des Kindes gewährt werden, sofern die Förderungsvoraussetzungen für den gesamten Förderungszeitraum vorliegen.
 (2) Grundsätzlich wird der Familienzuschuß, der aus einer monatlichen finanziellen Zuwendung besteht, für jedes Kind im 3. Lebensjahr gewährt.
 (3) In jenen Fällen, in denen kein Anspruch auf Karenzurlaubsgeld besteht, kann der Familienzuschuß auch im 1. oder 2. Lebensjahr des Kindes beantragt werden.
-(4) Die Höhe des Familienzuschusses richtet sich nach dem gewichteten Pro-Kopf-Einkommen der Familie und wird nur gewährt, wenn dieses den Betrag von S 7.390,-- nicht übersteigt. Er beträgt zwischen S 790,-- und S 2.640,--. Die jeweilige Höhe ist aus der Anlage zu diesem Gesetz, die einen integrierten Bestandteil dieses Gesetzes bildet, zu entnehmen.
-(5) Das gewichtete Pro-Kopf-Einkommen der Familie ergibt sich aus dem anrechenbaren Familieneinkommen, geteilt durch den Gewichtungsfaktor.
-(6) Die Landesregierung wird ermächtigt, im Verordnungswege eine Anpassung der Beträge im Abs. 4 bzw. in der Anlage zu § 8 im Hinblick auf die wirtschaftliche Entwicklung und die zur Verfügung stehenden Mittel vorzunehmen.
+(4) Die Höhe des Familienzuschusses richtet sich nach dem gewichteten Pro-Kopf-Einkommen der Familie und wird nur gewährt, wenn dieses den Betrag von S 8.200,-- nicht übersteigt. Die Landesregierung wird ermächtigt, durch Verordnung eine Anpassung dieses Betrages vorzunehmen, der sich nach dem in der jeweils geltenden Fassung der aufgrund der §§ 292 g und 292 f Exekutionsordnung, RGBl. Nr. 79/1896, in der Fassung des Gesetzes BGBl. I Nr. 30/1998, erlassenen Verordnung enthaltenen niedrigsten monatlichen Nettolohn zu orientieren hat.
+(5) Der Familienzuschuß beträgt mindestens S 790,-- und höchstens S 2.640,--. Die Höhe ist aus der Anlage zu diesem Gesetz zu entnehmen. Die Landesregierung hat diese Beträge im Falle einer Anpassung des Betrages nach Abs. 4 im Verordnungswege möglichst verhältnismäßig anzugleichen.
+(6) Das gewichtete Pro-Kopf-Einkommen der Familie ergibt sich aus dem anrechenbaren Familieneinkommen, geteilt durch den Gewichtungsfaktor.
+(7) Die Landesregierung wird ermächtigt, im Verordnungswege eine Anpassung der Beträge nach Abs. 4 und Abs. 5 im Hinblick auf die wirtschaftliche Entwicklung und die zur Verfügung stehenden Mittel vorzunehmen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG12004564","since":"1993-07-01","amended_by":"LGBl. Nr. 74/1993"} -->
@@ -108,14 +109,15 @@ sofern sie für das Kind Anspruch auf Familienbeihilfe nach dem Familienlastenau
 (4) Bei der Ermittlung des Einkommens gemäß Abs. 1 bis 3 sind das Arbeitslosengeld, die Notstandshilfe, das Karenz- und Teilkarenzurlaubsgeld, Teilzeitbeihilfen, Unterhaltszahlungen, Zuschlag zur Geburtenbeihilfe gemäß §§ 35a bis 35f Familienlastenausgleichsgesetz 1967 sowie Pflegegeld für Pflegekinder einzubeziehen. Bei inzwischen eingetretener Einkommensverminderung ist unbeschadet des Abs. 2 das tatsächliche Einkommen zum Zeitpunkt der Antragstellung heranzuziehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40012066","since":"1992-01-01"} -->
+<!-- {"label":"§ 10","id":"LBG12007306","since":"1999-06-29","amended_by":"LGBl. Nr. 36/1999"} -->
 
 **§ 10**
 **Gewichtungsfaktoren**
 Der Gewichtungsfaktor wird durch das Zusammenzählen der Gewichtungseinheiten der einzelnen Familienmitglieder gebildet. Die Gewichtungseinheit für die einzelnen Familienmitglieder wird wie folgt festgelegt:
 | für einen unterhaltspflichtigen Erwachsenen | 1,0 |
 | für einen zweiten Erwachsenen | 0,8 |
-| für jedes unterhaltspflichtige Kind | 0,5. |
+| für jedes unterhaltspflichtige Kind | 0,5 |
+| für Alleinerzieher/Innen | 1,2. |
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG12004224","since":"1992-01-01"} -->
@@ -198,19 +200,19 @@ Die näheren Bestimmungen über die Geschäftsordnung des Familienbeirates, insb
 (2) Verordnungen auf Grund dieses Gesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen frühestens gleichzeitig mit diesem Gesetz in Kraft gesetzt werden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40012084","since":"1995-07-01","amended_by":"LGBl. Nr. 89/1995"} -->
+<!-- {"label":"Anl. 1","id":"LBG12007305","since":"1999-06-29","amended_by":"LGBl. Nr. 36/1999"} -->
 
 **Anlage zu § 8**
-**Familienzuschuss nach gewichtetem Pro-Kopf-Einkommen**
+**Familienzuschuß nach gewichtetem Pro-Kopf-Einkommen**
 | monatlicher Zuschuß | gewichtetes Pro-Kopf-Einkommen |
-| S 2.640,-- | S 6.360,-- |
-| S 2.455,-- | S 6.500,-- |
-| S 2.270,-- | S 6.580,-- |
-| S 2.085,-- | S 6.650,-- |
-| S 1.900,-- | S 6.800,-- |
-| S 1.715,-- | S 6.870,-- |
-| S 1.530,-- | S 6.950,-- |
-| S 1.345,-- | S 7.100,-- |
-| S 1.160,-- | S 7.170,-- |
-| S 975,-- | S 7.240,-- |
-| S 790,-- | S 7.390,-- |
+| S 2.640,-- | S 7.060,-- |
+| S 2.455,-- | S 7.210,-- |
+| S 2.270,-- | S 7.300,-- |
+| S 2.085,-- | S 7.380,-- |
+| S 1.900,-- | S 7.540,-- |
+| S 1.715,-- | S 7.620,-- |
+| S 1.530,-- | S 7.710,-- |
+| S 1.345,-- | S 7.880,-- |
+| S 1.160,-- | S 7.950,-- |
+| S 975,-- | S 8.030,-- |
+| S 790,-- | S 8.20,-- |
