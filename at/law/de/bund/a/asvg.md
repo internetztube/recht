@@ -354,7 +354,7 @@ In den Fällen der Z. 1 und 2 endet die Selbstversicherung frühestens mit dem A
 <!-- {"label":"§ 16a","id":"NOR12117674","since":"2000-01-01","amended_by":"BGBl. I Nr. 173/1999"} -->
 
 **Selbstversicherung in der Pensionsversicherung**
-§ 16a. (1) Personen, die das 15. Lebensjahr vollendet haben und nicht in einer gesetzlichen Pensionsversicherung pflicht- oder weiterversichert oder die nicht im § 2 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, angeführt sind, können sich, solange ihr Wohnsitz im Inland gelegen ist, in der Pensionsversicherung selbstversichern.
+§ 16a. (1) Personen, die das 15. Lebensjahr vollendet haben und nicht in einer gesetzlichen Pensionsversicherung pflicht- oder weiterversichert sind, können sich, solange ihr Wohnsitz im Inland gelegen ist, in der Pensionsversicherung selbstversichern. Ausgeschlossen von dieser Selbstversicherung sind jedoch Personen, die auf Grund eines Antrages nach § 5 GSVG von der Pflichtversicherung in der Pensionsversicherung ausgenommen sind.
 (2) Von der Selbstversicherung sind Personen für die Zeit ausgeschlossen, während der sie
 - 1. zu einer Weiterversicherung in der Pensionsversicherung berechtigt sind oder gemäß § 17 Abs. 1 Z 1 berechtigt wären,
 - 2. einen bescheidmäßig zuerkannten Anspruch auf eine monatlich wiederkehrende Geldleistung aus einer eigenen gesetzlichen Pensionsversicherung oder nach einem Sozialhilfegesetz der Länder haben oder
