@@ -76,12 +76,12 @@ Besorgung des Exekutivdienstes
 (3) Die Verpflichtung zur Entrichtung von Überwachungsgebühren trifft denjenigen, der das Vorhaben, dessen Überwachung bewilligt oder angeordnet wurde, durchführt. Wurde die Überwachung von einer anderen Person beantragt oder durch das Verschulden einer anderen Person verursacht, so sind die Überwachungsgebühren von dieser zu tragen. Treffen die Voraussetzungen auf mehrere Beteiligte zu, so trifft alle die Verpflichtung zur Entrichtung zu ungeteilter Hand.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12063308","since":"1993-05-01"} -->
+<!-- {"label":"§ 6","id":"NOR12066013","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
 
 Bundesminister für Inneres
 § 6. (1) Die Organisationseinheiten des Bundesministeriums für Inneres, die Angelegenheiten der Sicherheitsverwaltung besorgen, bilden die Generaldirektion für die öffentliche Sicherheit.
 (2) Die der Generaldirektion für die öffentliche Sicherheit beigegebenen oder zugeteilten Organe des öffentlichen Sicherheitsdienstes versehen für den Bundesminister für Inneres Exekutivdienst.
-(3) Aus Organen gemäß Abs. 2 kann der Bundesminister für Inneres für Zwecke einer wirksameren Bekämpfung organisierter Kriminalität durch Verordnung Sondereinheiten bilden und ihnen die ausschließliche oder schwerpunktmäßige Wahrnehmung dieser Aufgaben im gesamten Bundesgebiet auftragen. Solche Verordnungen dürfen erst erlassen werden, nachdem der zuständige Ausschuß (Unterausschuß) des Nationalrates über das Vorhaben des Bundesministers für Inneres beraten hat; dies gilt nicht für Sondereinheiten, die am Tage des Inkrafttretens dieses Bundesgesetzes bereits bestanden haben.
+(3) Der Bundesminister für Inneres kann im Einvernehmen mit dem Hauptausschuß des Nationalrates mit Verordnung für Zwecke einer wirksameren Bekämpfung organisierter Kriminalität oder, wenn wegen der hiezu gegen Menschen oder Sachen allenfalls erforderlichen Zwangsgewalt eine besondere Ausbildung erforderlich ist, zur Beendigung gefährlicher Angriffe aus Organen gemäß Abs. 2 Sondereinheiten bilden und ihnen die ausschließliche oder schwerpunktmäßige Wahrnehmung dieser Aufgaben im gesamten Bundesgebiet auftragen. Dies gilt nicht für Sondereinheiten, die am 1. Juli 1997 bereits bestanden haben.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12063309","since":"1993-05-01"} -->
@@ -160,7 +160,7 @@ Instanzenzug in Angelegenheiten der Sicherheitspolizei
 (2) Die Sicherheitsdirektoren haben den Bundesminister für Inneres über sicherheitspolizeilich erhebliche Ereignisse von nicht bloß regionaler Bedeutung zu informieren.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12063318","since":"1993-05-01"} -->
+<!-- {"label":"§ 16","id":"NOR12066012","since":"1998-01-01","amended_by":"BGBl. I Nr. 112/1997"} -->
 
 **3. Hauptstück**
 **Begriffsbestimmungen**
@@ -222,14 +222,15 @@ Gefahrenabwehr
 (2) Die Sicherheitsbehörden haben gefährlichen Angriffen unverzüglich ein Ende zu setzen. Hiefür ist dieses Bundesgesetz auch dann maßgeblich, wenn bereits ein bestimmter Mensch der strafbaren Handlung verdächtig ist.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12063927","since":"1993-05-01","amended_by":"BGBl. Nr. 662/1992"} -->
+<!-- {"label":"§ 22","id":"NOR12066014","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
 
 Vorbeugender Schutz von Rechtsgütern
 § 22. (1) Den Sicherheitsbehörden obliegt der besondere Schutz
 - 1. von Menschen, die tatsächlich hilflos sind und sich deshalb nicht selbst ausreichend vor gefährlichen Angriffen zu schützen vermögen;
 - 2. der verfassungsmäßigen Einrichtungen und ihrer Handlungsfähigkeit;
 - 3. der Vertreter ausländischer Staaten, internationaler Organisationen und anderer Völkerrechtssubjekte, der diesen zur Verfügung stehenden amtlichen und privaten Räumlichkeiten sowie des ihnen beigegebenen Personals in dem Umfang, in dem dies jeweils durch völkerrechtliche Verpflichtung vorgesehen ist;
-- 4. von Sachen, die ohne Willen eines Verfügungsberechtigten gewahrsamsfrei wurden und deshalb nicht ausreichend vor gefährlichen Angriffen geschützt sind.
+- 4. von Sachen, die ohne Willen eines Verfügungsberechtigten gewahrsamsfrei wurden und deshalb nicht ausreichend vor gefährlichen Angriffen geschützt sind;
+- 5. von Menschen, die über einen gefährlichen Angriff oder organisierte Kriminalität Auskunft erteilen können und deshalb besonders gefährdet sind.
 (2) Die Sicherheitsbehörden haben gefährlichen Angriffen auf Leben, Gesundheit, Freiheit, Sittlichkeit, Vermögen oder Umwelt vorzubeugen, sofern solche Angriffe wahrscheinlich sind.
 (3) Nach einem gefährlichen Angriff haben die Sicherheitsbehörden, unbeschadet ihrer Aufgaben nach der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, die maßgebenden Umstände, einschließlich der Identität des dafür Verantwortlichen, zu klären, soweit dies zur Vorbeugung weiterer gefährlicher Angriffe erforderlich ist. Sobald ein bestimmter Mensch der strafbaren Handlung verdächtig ist, gelten ausschließlich die Bestimmungen der StPO; die §§ 57 und 58 sowie die Bestimmungen über den Erkennungsdienst bleiben jedoch unberührt.
 (4) Hat die Sicherheitsbehörde Grund zur Annahme, es stehe ein gefährlicher Angriff gegen Leben, Gesundheit, Freiheit oder Vermögen bevor, so hat sie die betroffenen Menschen hievon nach Möglichkeit in Kenntnis zu setzen. Soweit diese das bedrohte Rechtsgut deshalb nicht durch zumutbare Maßnahmen selbst schützen, weil sie hiezu nicht in der Lage sind, haben die Sicherheitsbehörden die erforderlichen Schutzmaßnahmen zu treffen. Verzichtet jedoch derjenige, dessen Rechtsgut gefährdet ist, auf den Schutz ausdrücklich, so kann er unterbleiben, sofern die Hinnahme der Gefährdung nicht gegen die guten Sitten verstößt.
@@ -593,6 +594,12 @@ Besondere Bestimmungen für die Ermittlung
 (4) Die Ermittlung personenbezogener Daten mit Bild- und Tonaufzeichnungsgeräten ist nur für die Abwehr gefährlicher Angriffe oder für die Abwehr bandenmäßiger oder organisierter Kriminalität zulässig; sie darf unter den Voraussetzungen des Abs. 3 auch verdeckt erfolgen. § 120 Abs. 1 StGB und das Fernmeldegeheimnis bleiben jedoch unberührt.
 (5) Ist zu befürchten, daß es bei einer Zusammenkunft zahlreicher Menschen zu gefährlichen Angriffen gegen Leben, Gesundheit oder Eigentum von Menschen kommen werde, so dürfen die Sicherheitsbehörden zur Vorbeugung solcher Angriffe personenbezogene Daten Anwesender mit Bild- und Tonaufzeichnungsgeräten ermitteln; sie haben dies jedoch zuvor auf solche Weise anzukündigen, daß es einem möglichst weiten Kreis potentieller Betroffener bekannt wird. Die auf diese Weise ermittelten Daten dürfen auch zur Abwehr und Aufklärung gefährlicher Angriffe, die sich während der Zusammenkunft ereignen, verarbeitet werden.
 
+## § 54a
+<!-- {"label":"§ 54a","id":"NOR12066015","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+
+Legende
+§ 54a. Soweit Bundesbehörden, Behörden der mittelbaren Bundesverwaltung oder Bürgermeister gesetzlich zur Ausstellung von Urkunden berufen sind, haben sie auf Verlangen des Bundesministers für Inneres zum Zweck verdeckter Ermittlungen (§ 54 Abs. 3) Urkunden herzustellen, die über die Identität eines Menschen täuschen. Diese Urkunden dürfen nur im Rahmen des Auftrags der Sicherheitsbehörde im Rechtsverkehr verwendet werden.
+
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12063357","since":"1993-05-01"} -->
 
@@ -681,10 +688,10 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 § 61. Die Sicherheitsbehörden sind ermächtigt, die von ihnen verwendeten personenbezogenen Daten zu aktualisieren, wenn sie aktuellere Daten rechtmäßig ermittelt haben.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12063364","since":"1994-01-01"} -->
+<!-- {"label":"§ 62","id":"NOR12066016","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
 
 **Auskunftsrecht**
-§ 62. (1) § 11 des Datenschutzgesetzes findet auf alle nach diesem Hauptstück ermittelten und verarbeiteten personenbezogenen Daten Anwendung. Insoweit Daten nicht automationsunterstützt verarbeitet wurden oder Protokolldaten gemäß § 56 Abs. 2 betroffen sind, ist die Auskunft binnen drei Monaten zu erteilen.
+§ 62. (1) § 11 des Datenschutzgesetzes findet auf alle nach diesem Hauptstück, nach § 149d Abs. 1 Z 1 StPO sowie zur Verhinderung von strafbaren Handlungen nach § 149d Abs. 1 Z 3 StPO ermittelten und verarbeiteten personenbezogenen Daten Anwendung. Insoweit Daten nicht automationsunterstützt verarbeitet wurden oder Protokolldaten gemäß § 56 Abs. 2 betroffen sind, ist die Auskunft binnen drei Monaten zu erteilen.
 (2) In jenen Fällen, in denen
 - 1. die Behörde keine Daten des Antragstellers ermittelt oder verarbeitet hat oder
 - 2. das Wissen des Betroffenen um die Existenz oder den Inhalt des Datensatzes, die Fahndung, die Abwehr gefährlicher Angriffe oder die Abwehr bandenmäßiger oder organisierter Kriminalität gefährden oder erheblich erschweren würde,
@@ -956,12 +963,13 @@ sowohl zugunsten als auch zum Nachteil des Betroffenen Beschwerde wegen Rechtswi
 (2) Das oberste, mit der Führung der Organe des öffentlichen Sicherheitsdienstes betraute Organ kann gegen Bescheide gemäß § 5b, die der Abänderung im Instanzenzug nicht mehr unterliegen, wegen Rechtswidrigkeit Beschwerde an den Verwaltungsgerichtshof erheben. Die Beschwerdefrist beginnt mit der Zustellung der Entscheidung an die Behörde.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR12063394","since":"1993-05-01"} -->
+<!-- {"label":"§ 92","id":"NOR12066017","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
 
 Schadenersatz
 § 92. Der Bund haftet für Schäden,
 - 1. die entstehen, weil eine Sicherheitsbehörde das Einschreiten aufgeschoben hat (§ 23), soweit die Schäden sonst verhindert hätten werden können;
-- 2. die beim Gebrauch in Anspruch genommener Sachen zur Abwehr eines gefährlichen Angriffes an diesen Sachen entstehen.
+- 2. die beim Gebrauch in Anspruch genommener Sachen zur Abwehr eines gefährlichen Angriffes an diesen Sachen entstehen;
+- 3. die entstehen, weil Urkunden, die über die Identität eines Menschen täuschen (§ 54a), im Rechtsverkehr verwendet werden.
 Auf das Verfahren ist das Polizeibefugnis-Entschädigungsgesetz, BGBl. Nr. 735/1988, anzuwenden.
 
 ## § 92a

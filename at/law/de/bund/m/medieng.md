@@ -217,24 +217,31 @@ Schutz der Unschuldsvermutung
 - 4. es sich um eine unmittelbare Ausstrahlung im Rundfunk (Live-Sendung) handelt, ohne daß ein Mitarbeiter oder Beauftragter des Rundfunks die gebotene journalistische Sorgfalt außer acht gelassen hat, oder
 - 5. es sich um eine wahrheitsgetreue Wiedergabe der Äußerung eines Dritten handelt und ein überwiegendes Interesse der Öffentlichkeit an der Kenntnis der zitierten Äußerung bestanden hat.
 
+## Art. 1 § 7c
+<!-- {"label":"Art. 1 § 7c","id":"NOR12016279","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+
+Schutz vor verbotener Veröffentlichung
+§ 7c. (1) Wird in einem Medium eine Mitteilung über den Inhalt von Aufnahmen, Bildern oder schriftlichen Aufzeichnungen aus der Überwachung eines Fernmeldeverkehrs oder aus einer optischen oder akustischen Überwachung von Personen unter Verwendung technischer Mittel veröffentlicht, ohne daß insoweit von den Aufnahmen oder von den Bildern und schriftlichen Aufzeichnungen in öffentlicher Hauptverhandlung Gebrauch gemacht wurde, so hat jeder Betroffene, dessen schutzwürdige Interessen verletzt sind, gegen den Medieninhaber (Verleger) Anspruch auf eine Entschädigung für die erlittene Kränkung. Der Entschädigungsbetrag darf 500 000 S, ist die Veröffentlichung jedoch geeignet, die wirtschaftliche Existenz oder die gesellschaftliche Stellung des Betroffenen zu vernichten, eine Million Schilling nicht übersteigen; im übrigen ist § 6 Abs. 1 zweiter Satz anzuwenden.
+(2) In den im § 7a Abs. 3 erwähnten Fällen besteht kein Anspruch nach Abs. 1.
+
 ## Art. 1 § 8
-<!-- {"label":"Art. 1 § 8","id":"NOR12014308","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+<!-- {"label":"Art. 1 § 8","id":"NOR12016280","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
 
 Gemeinsame Bestimmungen
-§ 8. (1) Den Anspruch auf einen Entschädigungsbetrag nach den §§ 6, 7, 7a oder 7b kann der Betroffene in dem strafgerichtlichen Verfahren, an dem der Medieninhaber (Verleger) als Beschuldigter oder nach dem § 41 Abs. 6 beteiligt ist, bis zum Schluß der Hauptverhandlung oder Verhandlung geltend machen. Kommt es nicht zu einem solchen strafgerichtlichen Verfahren, so kann der Anspruch mit einem selbständigen Antrag geltend gemacht werden.
-(2) Das Gericht ist bei der Entscheidung über einen Entschädigungsanspruch nach den §§ 6, 7, 7a oder 7b an die rechtliche Beurteilung des Betroffenen nicht gebunden. Hat ein Betroffener auf Grund einer Veröffentlichung nach mehreren Bestimmungen Anspruch auf Entschädigung, so ist ein einziger Entschädigungsbetrag zu bestimmen, der das Höchstmaß des höchsten in Betracht kommenden Entschädigungsanspruchs nicht übersteigen darf; das Zusammentreffen mehrerer Ansprüche ist bei der Bemessung zu berücksichtigen.
+§ 8. (1) Den Anspruch auf einen Entschädigungsbetrag nach den §§ 6, 7, 7a, 7b oder 7c kann der Betroffene in dem strafgerichtlichen Verfahren, an dem der Medieninhaber (Verleger) als Beschuldigter oder nach dem § 41 Abs. 6 beteiligt ist, bis zum Schluß der Hauptverhandlung oder Verhandlung geltend machen. Kommt es nicht zu einem solchen strafgerichtlichen Verfahren, so kann der Anspruch mit einem selbständigen Antrag geltend gemacht werden.
+(2) Das Gericht ist bei der Entscheidung über einen Entschädigungsanspruch nach den §§ 6, 7, 7a, 7b oder 7c an die rechtliche Beurteilung des Betroffenen nicht gebunden. Hat ein Betroffener auf Grund einer Veröffentlichung nach mehreren Bestimmungen Anspruch auf Entschädigung, so ist ein einziger Entschädigungsbetrag zu bestimmen, der das Höchstmaß des höchsten in Betracht kommenden Entschädigungsanspruchs nicht übersteigen darf; das Zusammentreffen mehrerer Ansprüche ist bei der Bemessung zu berücksichtigen.
 (3) Das Vorliegen der Ausschlußgründe nach § 6 Abs. 2, § 7 Abs. 2, § 7a Abs. 3 und § 7b Abs. 2 hat der Medieninhaber (Verleger) zu beweisen. Beweise darüber sind nur aufzunehmen, wenn sich der Medieninhaber (Verleger) auf einen solchen Ausschlußgrund beruft.
 
 ## Art. 1 § 8a
-<!-- {"label":"Art. 1 § 8a","id":"NOR12014309","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->
+<!-- {"label":"Art. 1 § 8a","id":"NOR12016281","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
 
 Selbständiges Entschädigungsverfahren
 § 8a. (1) Für das Verfahren über einen selbständigen Antrag gelten, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, die Bestimmungen für das strafgerichtliche Verfahren auf Grund einer Privatanklage dem Sinne nach.
 (2) Der selbständige Antrag muß bei sonstigem Verlust des Anspruchs binnen sechs Monaten nach Beginn der dem Anspruch zugrundeliegenden Verbreitung bei dem nach § 41 Abs. 2 zuständigen Strafgericht eingebracht werden. Die Verhandlung und die Entscheidung in erster Instanz obliegen dem Einzelrichter. Dieser hat auch die sonst der Ratskammer nach den §§ 485 und 486 StPO zukommenden Entscheidungen zu treffen; gegen eine Entscheidung, womit das Verfahren eingestellt wird, steht dem Antragsteller die Beschwerde an den übergeordneten Gerichtshof zu. Die Öffentlichkeit der Verhandlung ist auf Verlangen des Antragstellers jedenfalls auszuschließen, soweit Tatsachen des höchstpersönlichen Lebensbereiches erörtert werden.
 (3) Im Verfahren über einen selbständigen Antrag sind die Bestimmungen der Zivilprozeßordnung (§§ 63 bis 73 ZPO) über die Verfahrenshilfe mit der Maßgabe sinngemäß anzuwenden, daß den Parteien gegen Beschlüsse in Verfahrenshilfeangelegenheiten die Beschwerde an den übergeordneten Gerichtshof zusteht.
 (4) Im Urteil, in dem ein Entschädigungsbetrag zuerkannt wird, ist eine Leistungsfrist von vierzehn Tagen festzusetzen. Das Urteil kann dem Grunde und der Höhe nach mit Berufung angefochten werden. Die Zuerkennung ist ein Exekutionstitel im Sinn des § 1 EO.
-(5) Im Verfahren über einen selbständigen Antrag auf Entschädigung nach den §§ 6, 7, 7a oder 7b hat das Gericht auf Antrag des Betroffenen die Veröffentlichung einer kurzen Mitteilung über das eingeleitete Verfahren anzuordnen, wenn anzunehmen ist, daß die Anspruchsvoraussetzungen vorliegen; im übrigen ist § 37 sinngemäß anzuwenden. Ist eine solche Veröffentlichung erfolgt und das Verfahren beendet worden, ohne daß dem Antragsteller eine Entschädigung zuerkannt worden ist, so ist § 39 Abs. 2 bis 6 sinngemäß anzuwenden.
-(6) Im Urteil, in dem auf Grund eines selbständigen Antrags eine Entschädigung nach den §§ 6, 7, 7a oder 7b zuerkannt wird, ist auf Antrag des Betroffenen auf Urteilsveröffentlichung zu erkennen; § 34 ist sinngemäß anzuwenden.
+(5) Im Verfahren über einen selbständigen Antrag auf Entschädigung nach den §§ 6, 7, 7a, 7b oder 7c hat das Gericht auf Antrag des Betroffenen die Veröffentlichung einer kurzen Mitteilung über das eingeleitete Verfahren anzuordnen, wenn anzunehmen ist, daß die Anspruchsvoraussetzungen vorliegen; im übrigen ist § 37 sinngemäß anzuwenden. Ist eine solche Veröffentlichung erfolgt und das Verfahren beendet worden, ohne daß dem Antragsteller eine Entschädigung zuerkannt worden ist, so ist § 39 Abs. 2 bis 6 sinngemäß anzuwenden.
+(6) Im Urteil, in dem auf Grund eines selbständigen Antrags eine Entschädigung nach den §§ 6, 7, 7a, 7b oder 7c zuerkannt wird, ist auf Antrag des Betroffenen auf Urteilsveröffentlichung zu erkennen; § 34 ist sinngemäß anzuwenden.
 
 ## Art. 1 § 10
 <!-- {"label":"Art. 1 § 10","id":"NOR12010090","since":"1982-01-01"} -->
@@ -374,12 +381,12 @@ Wahrnehmung journalistischer Sorgfalt
 (4) Die §§ 111 Abs. 3 und 112 StGB sind nicht anzuwenden.
 
 ## Art. 1 § 31
-<!-- {"label":"Art. 1 § 31","id":"NOR12010111","since":"1982-01-01"} -->
+<!-- {"label":"Art. 1 § 31","id":"NOR12016282","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
 
 Schutz des Redaktionsgeheimnisses
 § 31. (1) Medieninhaber (Verleger), Herausgeber, Medienmitarbeiter und Arbeitnehmer eines Medienunternehmens oder Mediendienstes haben das Recht, in einem Verfahren vor Gericht oder einer Verwaltungsbehörde als Zeugen die Beantwortung von Fragen zu verweigern, die die Person des Verfassers, Einsenders oder Gewährsmannes von Beiträgen und Unterlagen oder die ihnen im Hinblick auf ihre Tätigkeit gemachten Mitteilungen betreffen.
 (2) Das im Abs. 1 angeführte Recht darf nicht umgangen werden, insbesondere dadurch, daß dem Berechtigten die Herausgabe von Schriftstücken, Druckwerken, Bild- oder Tonträgern oder Datenträgern, Abbildungen und anderen Darstellungen mit solchem Inhalt aufgetragen wird oder diese beschlagnahmt werden.
-(3) Die Überwachung des Fernmeldeverkehrs von Anlagen eines Medienunternehmens nach § 149a Abs. 1 Z 2 StPO ist überdies nur zulässig, wenn sich das Strafverfahren auf eine strafbare Handlung bezieht, die mit lebenslanger Freiheitsstrafe oder mit einer zeitlichen Freiheitsstrafe, deren Untergrenze nicht weniger als fünf Jahre und deren Obergrenze mehr als zehn Jahre beträgt, bedroht ist.
+(3) Inwieweit die Überwachung des Fernmeldeverkehrs von Anlagen eines Medienunternehmens und eine optische oder akustische Überwachung von Personen unter Verwendung technischer Mittel in Räumlichkeiten eines Medienunternehmens zulässig sind, bestimmt die Strafprozeßordnung.
 
 ## Art. 1 § 33
 <!-- {"label":"Art. 1 § 33","id":"NOR12014322","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1993"} -->

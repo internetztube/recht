@@ -209,7 +209,7 @@ Unterbleiben des Verfalls
 (2) Von der Unterbringung ist abzusehen, wenn der Rechtsbrecher mehr als zwei Jahre in Strafhaft zu verbüßen hat, die Voraussetzungen für seine Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher vorliegen oder der Versuch einer Entwöhnung von vornherein aussichtslos scheint.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12029565","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+<!-- {"label":"§ 23","id":"NOR12039299","since":"1998-01-01","amended_by":"BGBl. I Nr. 112/1997"} -->
 
 Unterbringung in einer Anstalt für gefährliche Rückfallstäter
 § 23. (1) Wird jemand nach Vollendung des vierundzwanzigsten Lebensjahres zu einer mindestens zweijährigen Freiheitsstrafe verurteilt, so hat das Gericht zugleich seine Unterbringung in einer Anstalt für gefährliche Rückfallstäter anzuordnen,
@@ -381,9 +381,10 @@ erlitten hat, und zwar in beiden Fällen nur soweit die Haft nicht bereits auf e
 § 40. Bei nachträglicher Verurteilung ist die Zusatzstrafe innerhalb der im § 31 bestimmten Grenzen so zu bemessen, daß die Summe der Strafen jener Strafe entspricht, die bei gemeinsamer Aburteilung zu verhängen wäre. Wäre bei gemeinsamer Aburteilung keine höhere Strafe als die im früheren Urteil verhängte auszusprechen, so ist von einer Zusatzstrafe abzusehen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12029583","since":"1975-01-01"} -->
+<!-- {"label":"§ 41","id":"NOR12039400","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
 
-Außerordentliche Strafmilderung
+Außerordentliche Strafmilderung bei Überwiegen der
+Milderungsgründe
 § 41. (1) Überwiegen die Milderungsgründe die Erschwerungsgründe beträchtlich, und besteht begründete Aussicht, daß der Täter auch bei Verhängung einer das gesetzliche Mindestmaß unterschreitenden Freiheitsstrafe keine weiteren strafbaren Handlungen begehen werde, so kann erkannt werden:
 - 1. wenn die Tat mit lebenslanger Freiheitsstrafe bedroht ist oder wenn sie mit Freiheitsstrafe von zehn bis zu zwanzig Jahren oder mit lebenslanger Freiheitsstrafe bedroht ist, auf Freiheitsstrafe nicht unter einem Jahr;
 - 2. wenn die Tat zwar nicht mit lebenslanger Freiheitsstrafe, aber mit Freiheitsstrafe von mindestens zehn Jahren bedroht ist, auf Freiheitsstrafe nicht unter sechs Monaten;
@@ -391,6 +392,20 @@ Außerordentliche Strafmilderung
 - 4. wann die Tat mit Freiheitsstrafe von mindestens einem Jahr bedroht ist, auf Freiheitsstrafe nicht unter einem Monat;
 - 5. wenn die Tat mit geringerer Freiheitsstrafe bedroht ist, auf Freiheitsstrafe von mindestens einem Tag.
 (2) Unter den Voraussetzungen des Abs. 1 Z. 3 und 4 muß jedoch auf Freiheitsstrafe von mindestens sechs Monaten erkannt werden, wenn die Tat den Tod eines Menschen zur Folge gehabt hat (§ 7 Abs. 2), mag dieser Umstand auch schon die Strafdrohung bestimmen.
+(3) Die §§ 43 und 43a StGB können auch angewendet werden, wenn auf eine Freiheitsstrafe von mehr als zwei bzw. drei Jahren erkannt wird oder zu erkennen wäre.
+
+## § 41a
+<!-- {"label":"§ 41a","id":"NOR12039401","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+
+Außerordentliche Strafmilderung bei Zusammenarbeit mit den
+Strafverfolgungsbehörden
+§ 41a. (1) Offenbart der Täter einer nach den §§ 277, 278 oder 278a strafbaren Handlung oder einer strafbaren Handlung, die mit einer solchen Verabredung, Verbindung oder Organisation im Zusammenhang steht, einer Strafverfolgungsbehörde sein Wissen über Tatsachen, deren Kenntnis wesentlich dazu beiträgt,
+- 1. die aus der Verabredung, Verbindung oder Organisation entstandene Gefahr zu beseitigen oder erheblich zu vermindern,
+- 2. die Aufklärung einer solchen strafbaren Handlung über seinen eigenen Tatbeitrag hinaus zu fördern oder
+- 3. eine Person auszuforschen, die an einer solchen Verabredung führend teilgenommen hat oder in einer solchen Verbindung oder Organisation führend tätig war,
+so kann ein gesetzliches Mindestmaß der Strafe nach Maßgabe des § 41 unterschritten werden, wenn dies der Bedeutung der geoffenbarten Tatsachen im Verhältnis zur Schuld des Täters entspricht. § 41 Abs. 3 gilt entsprechend.
+(2) Abs. 1 gilt für den Beteiligten einer Verabredung, Verbindung oder Organisation, die nach dem Verbotsgesetz strafbar ist, und für den Täter einer strafbaren Handlung, die mit einer solchen Verabredung, Verbindung oder Organisation im Zusammenhang steht, entsprechend.
+(3) Bezieht sich das Wissen des Täters auf strafbare Handlungen, für die die österreichischen Strafgesetze nicht gelten, so ist Abs. 1 gleichwohl anzuwenden, soweit die Leistung von Rechtshilfe zulässig wäre.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12029584","since":"1988-03-01"} -->
@@ -402,24 +417,23 @@ Mangelnde Strafwürdigkeit der Tat
 - 3. eine Bestrafung nicht geboten ist, um den Täter von strafbaren Handlungen abzuhalten oder der Begehung strafbarer Handlungen durch andere entgegenzuwirken.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR12029585","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 43","id":"NOR12039402","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
 
-Fünfter Abschnitt
-Bedingte Strafnachsicht und bedingte Entlassung, Weisungen und
-Bewährungshilfe
-Bedingte Strafnachsicht
-§ 43. (1) Wird ein Rechtsbrecher zu einer zwei Jahre nicht übersteigenden Freiheitsstrafe oder zu einer Geldstrafe verurteilt, so hat ihm das Gericht die Strafe unter Bestimmung einer Probezeit von mindestens einem und höchstens drei Jahren bedingt nachzusehen, wenn anzunehmen ist, daß die bloße Androhung der Vollziehung allein oder in Verbindung mit anderen Maßnahmen genügen werde, um ihn von weiteren strafbaren Handlungen abzuhalten, und es nicht der Vollstreckung der Strafe bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken. Dabei sind insbesondere die Art der Tat, die Person des Rechtsbrechers, der Grad seiner Schuld, sein Vorleben und sein Verhalten nach der Tat zu berücksichtigen. Die bedingte Strafnachsicht ist jedoch ausgeschlossen, wenn die strafbare Handlung mit lebenslanger Freiheitsstrafe oder mit Freiheitsstrafe von mindestens zehn Jahren bedroht ist.
+**Fünfter Abschnitt**
+**Bedingte Strafnachsicht und bedingte Entlassung, Weisungen und Bewährungshilfe**
+**Bedingte Strafnachsicht**
+§43. (1) Wird ein Rechtsbrecher zu einer zwei Jahre nicht übersteigenden Freiheitsstrafe oder zu einer Geldstrafe verurteilt, so hat ihm das Gericht die Strafe unter Bestimmung einer Probezeit von mindestens einem und höchstens drei Jahren bedingt nachzusehen, wenn anzunehmen ist, daß die bloße Androhung der Vollziehung allein oder in Verbindung mit anderen Maßnahmen genügen werde, um ihn von weiteren strafbaren Handlungen abzuhalten, und es nicht der Vollstreckung der Strafe bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken. Dabei sind insbesondere die Art der Tat, die Person des Rechtsbrechers, der Grad seiner Schuld, sein Vorleben und sein Verhalten nach der Tat zu berücksichtigen.
 (2) Wird die Nachsicht nicht widerrufen, so ist die Strafe endgültig nachzusehen. Fristen, deren Lauf beginnt, sobald die Strafe vollstreckt ist, sind in einem solchen Fall ab Rechtskraft des Urteils zu berechnen.
 
 ## § 43a
-<!-- {"label":"§ 43a","id":"NOR12029586","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 43a","id":"NOR12039403","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
 
-Bedingte Nachsicht eines Teiles der Strafe
-§ 43a. (1) Wird auf eine Geldstrafe erkannt und treffen die Voraussetzungen des § 43 auf einen Teil der Strafe zu, so hat das Gericht diesen Teil bedingt nachzusehen.
-(2) Wäre auf eine Freiheitsstrafe von mehr als sechs Monaten, aber nicht mehr als zwei Jahren zu erkennen und liegen nicht die Voraussetzungen für eine bedingte Nachsicht der ganzen Strafe vor, so ist an Stelle eines Teiles der Freiheitsstrafe auf eine Geldstrafe bis zu 360 Tagessätzen zu erkennen, wenn im Hinblick darauf der verbleibende Teil der Freiheitsstrafe nach § 43 bedingt nachgesehen werden kann.
-(3) Wird auf eine Freiheitsstrafe von mehr als sechs Monaten, aber nicht mehr als zwei Jahren erkannt und kann, insbesondere im Hinblick auf frühere Verurteilungen des Rechtsbrechers, weder die ganze Strafe bedingt nachgesehen noch nach Abs. 2 vorgegangen werden, so ist unter den Voraussetzungen des § 43 ein Teil der Strafe bedingt nachzusehen. Der nicht bedingt nachgesehene Teil der Strafe muß mindestens einen Monat und darf nicht mehr als ein Drittel der Strafe betragen.
-(4) Wird auf eine Freiheitsstrafe von mehr als zwei, aber nicht mehr als drei Jahren erkannt und besteht eine hohe Wahrscheinlichkeit, daß der Rechtsbrecher keine weiteren strafbaren Handlungen begehen werde, so ist unter den Voraussetzungen des § 43 ein Teil der Strafe bedingt nachzusehen. Abs. 3 letzter Satz ist anzuwenden.
-(5) Die bedingte Nachsicht eines Teiles der Strafe ist ausgeschlossen, wenn die strafbare Handlung mit lebenslanger Freiheitsstrafe oder mit Freiheitsstrafe von mindestens zehn Jahren bedroht ist.
+**Bedingte Nachsicht eines Teiles der Strafe**
+§43a. (1) Wird auf eine Geldstrafe erkannt und treffen die Voraussetzungen des §43 auf einen Teil der Strafe zu, so hat das Gericht diesen Teil bedingt nachzusehen.
+(2) Wäre auf eine Freiheitsstrafe von mehr als sechs Monaten, aber nicht mehr als zwei Jahren zu erkennen und liegen nicht die Voraussetzungen für eine bedingte Nachsicht der ganzen Strafe vor, so ist an Stelle eines Teiles der Freiheitsstrafe auf eine Geldstrafe bis zu 360 Tagessätzen zu erkennen, wenn im Hinblick darauf der verbleibende Teil der Freiheitsstrafe nach §43 bedingt nachgesehen werden kann.
+(3) Wird auf eine Freiheitsstrafe von mehr als sechs Monaten, aber nicht mehr als zwei Jahren erkannt und kann, insbesondere im Hinblick auf frühere Verurteilungen des Rechtsbrechers, weder die ganze Strafe bedingt nachgesehen noch nach Abs.2 vorgegangen werden, so ist unter den Voraussetzungen des §43 ein Teil der Strafe bedingt nachzusehen. Der nicht bedingt nachgesehene Teil der Strafe muß mindestens einen Monat und darf nicht mehr als ein Drittel der Strafe betragen.
+(4) Wird auf eine Freiheitsstrafe von mehr als zwei, aber nicht mehr als drei Jahren erkannt und besteht eine hohe Wahrscheinlichkeit, daß der Rechtsbrecher keine weiteren strafbaren Handlungen begehen werde, so ist unter den Voraussetzungen des §43 ein Teil der Strafe bedingt nachzusehen. Abs.3 letzter Satz ist anzuwenden.
+(5) (Anm.: aufgehoben durch BGBl.I Nr.105/1997)
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12039037","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
@@ -613,7 +627,7 @@ in allen übrigen Fällen.
 § 63. Die österreichischen Strafgesetze gelten auch für Taten, die auf einem österreichischen Schiff oder Luftfahrzeug begangen worden sind, unabhängig davon, wo sich dieses befindet.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12039046","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 64","id":"NOR12039300","since":"1998-01-01","amended_by":"BGBl. I Nr. 112/1997"} -->
 
 Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze
 des Tatorts bestraft werden
@@ -1100,12 +1114,12 @@ Verletzung des Fernmeldegeheimnisses
 (3) Der Täter ist nur auf Verlangen des Verletzten zu verfolgen. Wird die Tat jedoch von einem Beamten in Ausübung seines Amtes oder unter Ausnützung der ihm durch seine Amtstätigkeit gebotenen Gelegenheit begangen, so hat der öffentliche Ankläger den Täter mit Ermächtigung des Verletzten zu verfolgen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR12029663","since":"1975-01-01"} -->
+<!-- {"label":"§ 120","id":"NOR12039404","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
 
 Mißbrauch von Tonaufnahme- oder Abhörgeräten
 § 120. (1) Wer ein Tonaufnahmegerät oder ein Abhörgerät benützt, um sich oder einem anderen Unbefugten von einer nicht öffentlichen und nicht zu seiner Kenntnisnahme bestimmten Äußerung eines anderen Kenntnis zu verschaffen, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer ohne Einverständnis des Sprechenden die Tonaufnahme einer nicht öffentlichen Äußerung eines anderen einem Dritten, für den sie nicht bestimmt ist, zugänglich macht oder eine solche Aufnahme veröffentlicht.
-(3) Der Täter ist nur auf Verlangen des Verletzten zu verfolgen.
+(3) Der Täter ist nur mit Ermächtigung des Verletzten zu verfolgen.
 
 ## § 121
 <!-- {"label":"§ 121","id":"NOR12029664","since":"1975-01-01"} -->
@@ -2403,14 +2417,14 @@ Verbreitung falscher, beunruhigender Gerüchte
 § 276. Wer ein Gerücht, von dem er weiß (§ 5 Abs. 3), daß es falsch ist, und das geeignet ist, einen großen Personenkreis zu beunruhigen und dadurch die öffentliche Ordnung zu gefährden, absichtlich verbreitet, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 277
-<!-- {"label":"§ 277","id":"NOR12029826","since":"1975-01-01"} -->
+<!-- {"label":"§ 277","id":"NOR12039301","since":"1998-01-01","amended_by":"BGBl. I Nr. 112/1997"} -->
 
 Verbrecherisches Komplott
 § 277. (1) Wer mit einem anderen die gemeinsame Ausführung eines Mordes (§ 75), einer erpresserischen Entführung (§ 102), einer Überlieferung an eine ausländische Macht (§ 103), eines Sklavenhandels (§ 104), eines Raubes (§ 142), einer gemeingefährlichen strafbaren Handlung nach den §§ 169, 171, 173, 176, 185 oder 186 oder eines Menschenhandels (§ 217) verabredet, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (2) Nach Abs. 1 ist nicht zu bestrafen, wer freiwillig durch eine Mitteilung an die Behörde (§ 151 Abs. 3) oder an den Bedrohten oder auf andere Art die beabsichtigte strafbare Handlung verhindert. Unterbleibt die strafbare Handlung ohne Zutun des Täters, so ist er nicht zu bestrafen, wenn er sich in Unkenntnis dessen freiwillig und ernstlich bemüht, die strafbare Handlung zu verhindern.
 
 ## § 278
-<!-- {"label":"§ 278","id":"NOR12039061","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
+<!-- {"label":"§ 278","id":"NOR12039302","since":"1998-01-01","amended_by":"BGBl. I Nr. 112/1997"} -->
 
 Bandenbildung
 § 278. (1) Wer sich mit zwei oder mehreren anderen mit dem Vorsatz verbindet, daß von einem oder mehreren Mitgliedern dieser Verbindung fortgesetzt Morde (§ 75) oder andere erhebliche Gewalttaten gegen Leib und Leben, erpresserische Entführungen (§ 102), Überlieferungen an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), ausbeuterische Schlepperei (§ 104a), Raubüberfälle (§ 142), Erpressungen (§ 144), Geldwäscherei (§ 165), gemeingefährliche strafbare Handlungen nach den §§ 169, 171, 173, 176, 177a, 177b, 185 oder 186 oder Menschenhandel (§ 217), strafbare Handlungen gegen die Sicherheit des Verkehrs mit Geld, Wertpapieren und Wertzeichen (§§ 232 bis 239) oder nicht nur geringfügige Sachbeschädigungen, Diebstähle oder Betrügereien ausgeführt werden, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
@@ -2512,7 +2526,7 @@ Falsche Beweisaussage vor einer Verwaltungsbehörde
 § 289. Wer vor einer Verwaltungsbehörde als Zeuge bei seiner förmlichen Vernehmung zur Sache falsch aussagt oder als Sachverständiger einen falschen Befund oder ein falsches Gutachten erstattet, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 
 ## § 290
-<!-- {"label":"§ 290","id":"NOR12029839","since":"1975-01-01"} -->
+<!-- {"label":"§ 290","id":"NOR12039716","since":"1998-01-01","amended_by":"BGBl. I Nr. 131/1997"} -->
 
 **Aussagenotstand**
 § 290. (1) Wer eine falsche Beweisaussage (§§ 288, 289) ablegt, um von sich oder einem Angehörigen Schande oder die Gefahr strafgerichtlicher Verfolgung oder eines unmittelbaren und bedeutenden vermögensrechtlichen Nachteils abzuwenden, ist nicht zu bestrafen, wenn er von der Verbindlichkeit zur Ablegung eines Zeugnisses befreit war oder hätte befreit werden können und wenn er
@@ -2604,11 +2618,12 @@ Begünstigung
 (2) Ein Gefangener, der einen anderen dazu verleitet, ihn zu befreien oder beim Entweichen zu unterstützen, ist nach Abs. 1 nicht zu bestrafen.
 
 ## § 301
-<!-- {"label":"§ 301","id":"NOR12029850","since":"1975-01-01"} -->
+<!-- {"label":"§ 301","id":"NOR12039405","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
 
 Verbotene Veröffentlichung
 § 301. (1) Wer einem gesetzlichen Verbot zuwider eine Mitteilung über den Inhalt einer Verhandlung vor einem Gericht oder einer Verwaltungsbehörde, in der die Öffentlichkeit ausgeschlossen war, in einem Druckwerk, im Rundfunk oder sonst auf eine Weise veröffentlicht, daß die Mitteilung einer breiten Öffentlichkeit zugänglich wird, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer auf eine im Abs. 1 bezeichnete Weise eine Mitteilung über die Beratung in einem Verfahren vor einem Gericht oder einer Verwaltungsbehörde, über eine solche Abstimmung oder deren Ergebnis veröffentlicht und wer die ihm in einem solchen Verfahren auf Grund einer gesetzlichen Bestimmung vom Gericht oder von der Verwaltungsbehörde auferlegte Pflicht zur Geheimhaltung verletzt.
+(3) Wer auf eine im Abs. 1 bezeichnete Weise eine Mitteilung über den Inhalt von Aufnahmen, Bildern oder schriftlichen Aufzeichnungen aus der Überwachung eines Fernmeldeverkehrs oder aus einer optischen oder akustischen Überwachung von Personen unter Verwendung technischer Mittel veröffentlicht, ist, wenn nicht zuvor entsprechende Bilder oder schriftliche Aufzeichnungen zum Akt genommen wurden (§ 149m Abs. 2 StPO), mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 302
 <!-- {"label":"§ 302","id":"NOR12029851","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -2688,7 +2703,7 @@ Verbotene Intervention
 (2) Unter leitenden Angestellten im Sinne der §§ 305 bis 308 sind Angestellte eines Unternehmens, auf dessen Geschäftsführung ihnen ein maßgeblicher Einfluß zusteht, zu verstehen. Ihnen stehen Geschäftsführer, Mitglieder des Vorstands oder Aufsichtsrats und Prokuristen ohne Angestelltenverhältnis gleich.
 
 ## § 310
-<!-- {"label":"§ 310","id":"NOR12036998","since":"1993-09-15","amended_by":"BGBl. Nr. 570/1993"} -->
+<!-- {"label":"§ 310","id":"NOR12039717","since":"1998-01-01","amended_by":"BGBl. I Nr. 131/1997"} -->
 
 Verletzung des Amtsgeheimnisses
 § 310. (1) Ein Beamter oder ehemaliger Beamter, der ein ihm ausschließlich kraft seines Amtes anvertrautes oder zugänglich gewordenes Geheimnis offenbart oder verwertet, dessen Offenbarung oder Verwertung geeignet ist, ein öffentliches oder ein berechtigtes privates Interesse zu verletzen, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
