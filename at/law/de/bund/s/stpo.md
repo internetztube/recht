@@ -169,11 +169,10 @@ language_status: "official"
 **Von der Staatsanwaltschaft**
 § 29. Bei jedem Gerichtshof erster Instanz wird ein Staatsanwalt, bei jedem Gerichtshofe zweiter Instanz ein Oberstaatsanwalt und beim Obersten Gerichtshof ein Generalprokurator mit der erforderlichen Anzahl von Stellvertretern bestellt. Die Stellvertreter der Staatsanwälte und Oberstaatsanwälte sowie des Generalprokurators sind, wo sie für diese auftreten, zu allen Amtshandlungen der Vertretenen gesetzlich berechtigt.
 
-## § 30
-<!-- {"label":"§ 30","id":"NOR12030324","since":"1975-12-31"} -->
+## § 31
+<!-- {"label":"§ 31","id":"NOR12030325","since":"1986-07-01","amended_by":"BGBl. Nr. 164/1986"} -->
 
-§ 30. (1) Die Mitglieder der Staatsanwaltschaft haben in dem ihnen angewiesenen Wirkungskreise das Interesse des Staates zu wahren; sie sind in ihren Amtsverrichtungen unabhängig von den Gerichten, bei denen sie bestellt sind.
-(2) Die Staatsanwälte bei den Gerichtshöfen erster Instanz sind den Oberstaatsanwälten bei den Gerichtshöfen zweiter Instanz und diese sowie der Generalprokurator beim Obersten Gerichtshofe dem Bundesministerium für Justiz unmittelbar untergeordnet.
+§ 31. Zum Geschäftskreise des Staatsanwaltes beim Gerichtshof erster Instanz gehört die Beteiligung an allen diesem zustehenden Vorerhebungen, Voruntersuchungen und Hauptverhandlungen wegen Verbrechen und Vergehen sowie an den beim Gerichtshof erster Instanz stattfindenden Berufungsverhandlungen über Entscheidungen der Bezirksgerichte und an den im Sprengel des Gerichtshofes erster Instanz abzuhaltenden Tagungen des Geschwornengerichtes. Er ist befugt, sich auch an den vor die Bezirksgerichte gehörigen Verhandlungen persönlich oder durch einen Stellvertreter zu beteiligen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12030326","since":"1975-12-31"} -->
@@ -187,6 +186,17 @@ language_status: "official"
 § 33. (1) Die Verhandlungen vor dem Obersten Gerichtshofe gehören in den Geschäftskreis des bei diesem bestellten Generalprokurators oder seiner Stellvertreter.
 (2) Der Generalprokurator beim Obersten Gerichtshofe kann von Amts wegen oder im Auftrage des Bundesministeriums für Justiz gegen Urteile der Strafgerichte, die auf einer Verletzung oder unrichtigen Anwendung des Gesetzes beruhen, sowie gegen jeden gesetzwidrigen Beschluß oder Vorgang eines Strafgerichtes, der zu seiner Kenntnis gelangt, eine Nichtigkeitsbeschwerde zur Wahrung des Gesetzes, und zwar auch dann noch erheben, wenn der Angeklagte oder der Ankläger in der gesetzlichen Frist vom Rechtsmittel der Nichtigkeitsbeschwerde keinen Gebrauch gemacht hat. Den Staatsanwälten liegt ob, die Fälle, die sie zu einer solchen Nichtigkeitsbeschwerde für geeignet halten, den Oberstaatsanwälten vorzulegen; diese haben zu beurteilen, ob die Fälle dem Generalprokurator beim Obersten Gerichtshof anzuzeigen seien.
 
+## § 34
+<!-- {"label":"§ 34","id":"NOR12030328","since":"1986-07-01","amended_by":"BGBl. Nr. 164/1986"} -->
+
+§ 34. (1) Die Staatsanwälte haben alle strafbaren Handlungen, die zu ihrer Kenntnis kommen und nicht bloß auf Verlangen des Verletzten oder eines anderen Beteiligten zu untersuchen und zu bestrafen sind, von Amts wegen zu verfolgen und daher wegen deren Untersuchung und Bestrafung durch das zuständige Gericht das Erforderliche zu veranlassen. (BGBl. Nr. 423/1974, Art. I Z. 10)
+(2) Sie können jedoch, falls dem Beschuldigten mehrere strafbare Handlungen zur Last liegen, von der Verfolgung einzelner absehen oder unter Vorbehalt späterer Verfolgung zurücktreten (§ 363 Abs. 1 Z. 3):
+- 1. wenn das voraussichtlich weder auf die Strafen oder sichernden Maßnahmen noch auf die mit der Verurteilung verbundenen Rechtsfolgen wesentlichen Einfluß hat;
+- 2. wenn der Beschuldigte wegen der übrigen strafbaren Handlungen an eine ausländische Behörde ausgeliefert wird und die im Inlande zu erwartenden Strafen oder sichernden Maßnahmen gegenüber denen, auf die voraussichtlich im Ausland erkannt werden wird, nicht ins Gewicht fallen.
+Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ein abermaliger Vorbehalt wegen einzelner strafbarer Handlungen unzulässig. Der Staatsanwalt kann ferner von der Verfolgung einer im Ausland begangenen strafbaren Handlung absehen oder zurücktreten, wenn der Täter schon im Auslande dafür gestraft worden und nicht anzunehmen ist, daß das inländische Gericht eine strengere Strafe verhängen werde. Die dem Privatbeteiligten nach den §§ 48, 49 und 449 zustehenden Rechte werden durch diese Bestimmungen nicht berührt. (BGBl. Nr. 423/1974, Art. I Z. 10)
+(3) Die Staatsanwälte haben darauf zu sehen, daß alle zur Erforschung der Wahrheit dienlichen Mittel gehörig benützt werden. Sie sind befugt, jederzeit vom Stande der anhängigen Untersuchungen durch Einsicht in die Akten Kenntnis zu nehmen oder deren Mitteilung zu verlangen und die geeigneten Anträge zu stellen, ohne daß jedoch das Strafverfahren dadurch aufgehalten werden darf. Nehmen sie Unregelmäßigkeiten oder Verzögerungen wahr, so haben sie auf gesetzliche Weise deren Abstellung zu veranlassen.
+(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 164/1986)
+
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12030329","since":"1975-12-31"} -->
 
@@ -197,11 +207,6 @@ language_status: "official"
 <!-- {"label":"§ 36","id":"NOR12030330","since":"1975-12-31"} -->
 
 § 36. Die Staatsanwälte sind befugt, sich in unmittelbare Verbindung mit Sicherheits- oder anderen Bundes-, Landes- oder Gemeindebehörden zu setzen und deren Unterstützung in Anspruch zu nehmen sowie auch erforderlichenfalls die bewaffnete Macht, ohne Dazwischenkunft einer anderen Behörde, zum Beistand aufzufordern. Die Sicherheitsbehörden und deren untergeordnete Organe haben ihren Anordnungen Folge zu leisten.
-
-## § 37
-<!-- {"label":"§ 37","id":"NOR12030331","since":"1975-12-31"} -->
-
-§ 37. Der Generalprokurator beim Obersten Gerichtshof und die Oberstaatsanwälte haben dem Bundesministerium für Justiz nach Ablauf jedes Jahres über die im Laufe des Jahres erledigten und über die noch anhängigen Strafsachen, über den Zustand und Gang der Rechtspflege sowie über die wahrgenommenen Gebrechen der Gesetzgebung und des Geschäftsganges Bericht zu erstatten.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12030332","since":"1975-12-31"} -->
@@ -2647,6 +2652,12 @@ Die Geschwornen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflich
 § 447. (1) Das Verfahren wegen der strafbaren Handlungen, die den Bezirksgerichten zur Untersuchung und Bestrafung zugewiesen sind, richtet sich zunächst nach den in diesem Hauptstück enthaltenen Vorschriften. In allen Punkten aber, worüber hier keine besondere Vorschrift erteilt ist, sind die Bestimmungen anzuwenden, die für das Verfahren vor den Gerichtshöfen erster Instanz gelten.
 (2) Als Verteidiger oder Vertreter bestellte Rechtsanwälte sind befugt, sich im Verfahren wegen der den Bezirksgerichten zur Bestrafung zugewiesenen strafbaren Handlungen durch in der Liste der Rechtsanwaltsanwärter eingetragene Personen vertreten zu lassen.
 (BGBl. Nr. 423/1974, Art. I Z. 126)
+
+## § 448
+<!-- {"label":"§ 448","id":"NOR12030781","since":"1986-07-01"} -->
+
+**I. Anklage**
+§ 448. Die öffentliche Anklage obliegt Bediensteten der Staatsanwaltschaft, die nicht rechtskundig sein müssen (Bezirksanwälte).
 
 ## § 449
 <!-- {"label":"§ 449","id":"NOR12030782","since":"1975-12-31"} -->
