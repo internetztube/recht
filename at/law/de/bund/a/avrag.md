@@ -259,7 +259,7 @@ begründet ist.
 § 18. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40029971","since":"2002-04-27","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"§ 19","id":"NOR40031573","since":"2002-06-26","amended_by":"BGBl. I Nr. 89/2002"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
@@ -276,7 +276,8 @@ begründet ist.
 - 11. § 7b Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2001 ereignen.
 - 12. § 3a und § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2002 treten mit 1. Juli 2002 in Kraft und gelten für Betriebsübergänge, die sich nach dem 30. Juni 2002 ereignen.
 § 6 Abs. 2 erster und zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2002 gilt auch für Betriebsübergänge vor dem 1. Juli 2002 mit der Maßgabe, dass die 5-Jahres-Frist mit 1. Juli 2002 zu laufen beginnt.
-- 12. § 7b Abs. 3 und 6, die Überschrift zu § 18 sowie § 19 Abs. 2 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2002 tritt mit 1. Juli 2002 in Kraft.
+- 12. (Anm.: richtig: 13.) § 7b Abs. 3 und 6, die Überschrift zu § 18 sowie § 19 Abs. 2 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2002 tritt mit 1. Juli 2002 in Kraft.
+- 14. Die §§ 11 Abs. 2 und 3, 14a, 14b, 15a und 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2002 treten mit 1. Juli 2002 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz der Bundesminister für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
