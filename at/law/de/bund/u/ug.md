@@ -149,11 +149,30 @@ language_status: "official"
 (11) Die Zuteilungen der Mittel erfolgen monatlich aliquot. Die monatlichen Zuweisungen können entsprechend den universitären Erfordernissen im Rahmen der zur Verfügung stehenden Globalbudgets verändert werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40050694","since":"2004-03-30","amended_by":"BGBl. I Nr. 21/2004"} -->
+<!-- {"label":"§ 13","id":"NOR40054376","since":"2004-10-01","amended_by":"BGBl. I Nr. 96/2004"} -->
 
 **Leistungsvereinbarung**
-§ 13. (Anm.: Abs. 1 und 2 aufgehoben durch VfGH, BGBl. I Nr. 21/2004)
-(3) Die Leistungsvereinbarung kann bei gravierenden Veränderungen der ihr zugrunde liegenden Rahmenbedingungen einvernehmlich abgeändert werden.
+§ 13. (1) Die Leistungsvereinbarung ist ein öffentlich-rechtlicher Vertrag. Sie ist zwischen den einzelnen Universitäten und dem Bund im Rahmen der Gesetze für jeweils drei Jahre abzuschließen.
+(2) Inhalt der Leistungsvereinbarung ist insbesondere:
+- 1. die von der Universität zu erbringenden Leistungen, die entsprechend den Zielen, leitenden Grundsätzen und Aufgaben der Universität in folgenden Bereichen festzulegen sind:
+  - a) strategische Ziele, Profilbildung, Universitäts- und Personalentwicklung:
+Die langfristigen und die innerhalb der Leistungsvereinbarungsperiode zu erreichenden Ziele sind festzulegen. Die Universität hat ihre besonderen Schwerpunkte und Stärken und den daraus abgeleiteten und zur Zielerreichung vorgesehenen Ressourceneinsatz bekannt zu geben. Es ist anzugeben, welche Fördermaßnahmen und Anreize zur Erreichung der Ziele in der Personalentwicklung erforderlich sind und welche Beiträge die Angehörigen der Universität leisten sollen.
+  - b) Forschung sowie Entwicklung und Erschließung der Künste:
+Die Universität hat insbesondere die geplanten und die weiterzuführenden Forschungsprojekte und Forschungsprogramme sowie die Vorhaben zur Entwicklung und Erschließung der Künste bekannt zu geben.
+  - c) Studien und Weiterbildung:
+Die Angaben zum Studienbetrieb und zu den Weiterbildungsaktivitäten sind durch entsprechende Statistiken über die quantitative Entwicklung in diesen Bereichen und mittels der Ergebnisse der Auswertung der Lehrveranstaltungsbeurteilungen nach Studien zu belegen. Auf dieser Basis sind die Vorhaben im Studien- und Weiterbildungsbereich sowie bei der Heranbildung von besonders qualifizierten Doktoranden und Postgraduierten zu bezeichnen und allfällige Änderungen der Lehr- und Lernorganisation zu definieren, mit denen den anzustrebenden Qualifikationsprofilen der Studierenden und der Forscherinnen und Forscher entsprochen werden soll.
+  - d) gesellschaftliche Zielsetzungen:
+Die Universität hat ihren Beitrag zur Entwicklung der Gesellschaft zu formulieren. Dazu zählen unter anderem Maßnahmen zur Erhöhung des Frauenanteils in leitenden Funktionen der Universität, Angebote für berufstätige Studierende, der Ausbau von gesellschaftlich relevanten Kunst-, Kultur- und Forschungsbereichen sowie der Wissens- und Technologietransfer.
+  - e) Erhöhung der Internationalität und Mobilität:
+Aktivitäten und Vorhaben in diesem Bereich beziehen sich insbesondere auf mehrjährige internationale Kooperationen mit Universitäten, mit anderen Forschungseinrichtungen und Institutionen aus dem Kunst- und Kulturbereich, auf gemeinsame Studien- und Austauschprogramme für Studierende, für das wissenschaftliche und künstlerische Personal sowie auf die Erhöhung des Anteils der ausländischen Studierenden und Postgraduierten.
+  - f) interuniversitäre Kooperationen:
+Die Universität hat ihre Aktivitäten zur gemeinsamen Nutzung von Organisationseinheiten und Leistungsangeboten mit anderen Universitäten zu bestimmen. Dabei sind Informationen über die Bereiche, das Ausmaß und die Auswirkungen der Kooperationen mit anderen österreichischen Universitäten zu liefern.
+- 2. die Leistungsverpflichtung des Bundes: Zuteilung des Grundbudgets, unter Berücksichtigung der Kriterien für das Grundbudget;
+- 3. Inhalt, Ausmaß und Umfang der Ziele sowie Zeitpunkt der Zielerreichung;
+- 4. Aufteilung der Zuweisung des Grundbudgets auf das Budgetjahr;
+- 5. Maßnahmen im Falle der Nichterfüllung der Leistungsvereinbarung;
+- 6. Berichtswesen und Rechenschaftslegung.
+(3) Die Leistungsvereinbarung kann bei gravierenden Veränderungen der ihr zugrunde liegenden Rahmenbedingungen einvernehmlich abgeändert werden. Kommt es zu keiner einvernehmlichen Abänderung kann die Schlichtungskommission (§ 13a) angerufen werden. Liegt eine gravierende Veränderung der zugrunde liegenden Rahmenbedingungen vor, hat die Schlichtungskommission unter sinngemäßer Anwendung des Abs. 8 eine abgeänderte Leistungsvereinbarung zu erlassen.
 (4) Das Grundbudget wird als Grundfinanzierung auf Grund der Leistungsvereinbarung festgelegt. Folgende Kategorien bilden die Basis für die Verhandlung und sind für die Bemessung des Grundbudgets maßgebend:
 - a) Bedarf,
 - b) Nachfrage,
@@ -168,8 +187,21 @@ Gesondert darzustellen sind zumindest:
 - 3. die in der Leistungsvereinbarung definierten Leistungsprozesse mit ihren Outputgrößen und Wirkungen.
 Die Bundesministerin oder der Bundesminister hat durch Verordnung Richtlinien für den Aufbau und die Gestaltung der Wissensbilanz zu erlassen.
 (7) Im dritten Jahr einer Leistungsperiode hat die Universität der Bundesministerin oder dem Bundesminister bis 30. April einen Entwurf für die nächste Leistungsvereinbarung vorzulegen. Die Bundesministerin oder der Bundesminister hat bis 31. August dazu Stellung zu nehmen. Die Verhandlungen über die Leistungsvereinbarung sind bis 31. Dezember abzuschließen.
-(8) Kommt eine Leistungsvereinbarung nicht rechtzeitig zustande, haben die Bundesministerin oder der Bundesminister und der Senat der Universität je eine fachlich geeignete Person in eine Schlichtungskommission zu entsenden. Diese beiden Mitglieder haben unverzüglich ein drittes Mitglied zu bestellen. Bei Nichteinigung innerhalb von vier Wochen hat der Präsident der Österreichischen Akademie der Wissenschaften dieses dritte Mitglied zu nominieren. Die Schlichtungskommission hat bei den Verhandlungspartnern innerhalb von sechs Wochen ab der Bestellung des dritten Mitglieds auf einen Abschluss der Leistungsvereinbarung hinzuwirken.
-(Anm.: Abs. 9 aufgehoben durch VfGH, BGBl. I Nr. 21/2004)
+(8) Kommt eine Leistungsvereinbarung nicht rechtzeitig zustande, bestimmt die Schlichtungskommission (§ 13a) auf Antrag der Bundesministerin oder des Bundesministers oder der betreffenden Universität im Rahmen der Bestimmungen dieses Bundesgesetzes unter Abwägung der wechselseitigen Interessen und auf der Grundlage des bisherigen Verhandlungsstandes den Inhalt der Leistungsvereinbarung durch Bescheid. Bis zur Rechtskraft dieses Bescheides gilt die Leistungsvereinbarung der vorhergehenden Leistungsperiode provisorisch weiter. Der Bescheid der Schlichtungskommission ersetzt die zu treffende Vereinbarung. Er steht dem späteren einvernehmlichen Abschluss einer Leistungsvereinbarung nach Abs. 1 nicht entgegen und tritt mit dem Abschluss einer solchen Vereinbarung außer Kraft.
+(9) Die Bundesministerin oder der Bundesminister stellt von Amts wegen oder auf Antrag jener Universität, die Vertragspartner einer Leistungsvereinbarung nach Abs. 1 ist, durch Bescheid die Gültigkeit oder allfällige Ungültigkeit dieser Leistungsvereinbarung fest. Dies gilt nicht für jene Leistungsvereinbarungen, die durch Bescheid der Schlichtungskommission errichtet wurden. Die Universität hat in diesem Verfahren Parteistellung sowie das Recht, gegen den das Verfahren abschließenden Bescheid vor dem Verwaltungsgerichtshof Beschwerde zu führen.
+(10) Die Bundesministerin oder der Bundesminister stellt von Amts wegen oder auf Antrag bescheidmäßig die aus einer Leistungsvereinbarung nach Abs. 1 oder Abs. 8 folgenden Verpflichtungen fest. Die Universität hat in diesem Verfahren Parteistellung sowie das Recht, gegen den das Verfahren abschließenden Bescheid vor dem Verwaltungsgerichtshof Beschwerde zu führen.
+
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR40054377","since":"2004-10-01","amended_by":"BGBl. I Nr. 96/2004"} -->
+
+**Schlichtungskommission**
+§ 13a. (1) Zur Entscheidung über Anträge nach § 13 Abs. 8 ist eine Schlichtungskommission beim Bundesministerium für Bildung, Wissenschaft und Kultur zu errichten.
+(2) Die Schlichtungskommission besteht aus einer Richterin oder einem Richter des Aktivstands als Vorsitzender oder Vorsitzendem und vier Beisitzern. Die oder der Vorsitzende und eine Stellvertreterin oder ein Stellvertreter für den Fall der Verhinderung sind von der Bundesministerin oder dem Bundesminister auf Vorschlag der Präsidentin oder des Präsidenten des Obersten Gerichtshofes für die Dauer einer Funktionsperiode von fünf Jahren zu bestellen. Eine Wiederbestellung ist zulässig. Je zwei Beisitzer werden im Einzelfall vom Rektorat im Einvernehmen mit dem Universitätsrat der beteiligten Universität und von der Bundesministerin oder dem Bundesminister über Aufforderung der oder des Vorsitzenden für die Dauer des laufenden Verfahrens entsendet. Die Schlichtungskommission ist beschlussfähig, wenn alle Mitglieder anwesend sind. Sie fasst ihre Beschlüsse mit Stimmenmehrheit; eine Stimmenthaltung ist nicht zulässig.
+(3) Die Beisitzer müssen eine entsprechende Tätigkeit in der wissenschaftlichen Lehre und Forschung oder im Universitätsmanagement aufweisen, die zur sachkundigen Beurteilung von Fragen der Steuerung und Finanzierung von Universitäten qualifiziert. Die Mitglieder der Schlichtungskommission dürfen keine Mitarbeiterinnen oder Mitarbeiter des für die Angelegenheiten der Universitäten zuständigen Bundesministeriums und keine Universitätsangehörigen gemäß § 94 der beteiligten Universität sein. Sie dürfen nicht Mitglieder der Bundesregierung oder einer Landesregierung, Mitglieder des Nationalrats, des Bundesrats oder eines sonstigen allgemeinen Vertretungskörpers und Funktionäre einer politischen Partei sowie Personen, die eine dieser Funktionen in den letzten vier Jahren ausgeübt haben, sein. Ferner müssen sie die Gewähr der Unabhängigkeit und Unparteilichkeit gegenüber den Parteien des Verfahrens erfüllen.
+(4) Die Schlichtungskommission hat auf das Verfahren das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden, sofern dieses Bundesgesetz nicht anderes anordnet. Der Schlichtungskommission sind von den Parteien alle sachdienlichen Informationen zugänglich zu machen. Sie kann ferner bei Bedarf geeignete Personen als Sachverständige heranziehen. Im Übrigen ist die Geschäftsordnung der Schlichtungskommission von der Bundesministerin oder vom Bundesminister nach Anhörung der oder des Vorsitzenden durch Verordnung zu regeln. Vor der Erlassung eines Bescheides hat die Schlichtungskommission auf den Abschluss oder die einvernehmliche Abänderung einer Leistungsvereinbarung innerhalb einer vierwöchigen Frist ab Antragstellung hinzuwirken.
+(5) Die Bundesministerin oder der Bundesminister hat die Vorsitzende oder den Vorsitzenden oder deren Stellvertreter mit Bescheid des Amtes zu entheben, wenn sich ergibt, dass die Voraussetzungen für die Bestellung nicht gegeben waren oder sie sich einer groben Verletzung oder dauernden Vernachlässigung ihrer Amtspflichten schuldig gemacht haben. Wird die Vorsitzende oder der Vorsitzende enthoben, ist die Stellvertreterin oder der Stellvertreter für die Dauer der laufenden Verfahren heranzuziehen, bis eine neue Vorsitzende oder ein neuer Vorsitzender bestellt wird.
+(6) Die Mitglieder der Schlichtungskommission sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden. Entscheidungen der Schlichtungskommission unterliegen weder der Aufhebung noch der Abänderung im Verwaltungsweg. Gegen die Entscheidung ist die Anrufung des Verwaltungsgerichtshofes durch jede der beiden Parteien zulässig.
+(7) Die Mitglieder der Schlichtungskommission haben Anspruch auf Ersatz der angemessenen Reisekosten und Barauslagen sowie auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die von der Bundesministerin oder vom Bundesminister durch Verordnung unter Bedachtnahme auf die Bedeutung und den Umfang der zu besorgenden Aufgaben festzusetzen ist.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40033908","since":"2002-10-01"} -->
@@ -482,19 +514,20 @@ Bei Missbrauch kann diese Berechtigung vom Rektorat entzogen werden.
 (4) Die Mitglieder der Ethikkommission unterliegen in dieser Funktion weder Weisungen der Organe der Krankenanstalt noch Weisungen der Organe der Universität.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40033925","since":"2002-10-01"} -->
+<!-- {"label":"§ 31","id":"NOR40054378","since":"2004-10-01","amended_by":"BGBl. I Nr. 96/2004"} -->
 
 **Gliederung des Klinischen Bereichs**
 § 31. (1) Der Klinische Bereich einer Medizinischen Universität umfasst jene Einrichtungen, die funktionell gleichzeitig Organisationseinheiten einer öffentlichen Krankenanstalt sind.
 (2) Die Organisationseinheiten einer Medizinischen Universität, in denen im Rahmen einer Krankenanstalt neben Forschungs- und Lehraufgaben auch ärztliche oder zahnärztliche Leistungen unmittelbar am Menschen erbracht werden, führen die Bezeichnung “Universitätsklinik”.
 (3) Die Organisationseinheiten einer Medizinischen Universität, in denen im Rahmen einer Krankenanstalt neben Forschungs- und Lehraufgaben auch ärztliche Leistungen mittelbar für den Menschen erbracht werden, führen die Bezeichnung “Klinisches Institut”.
+(4) Die Universitätskliniken und Klinischen Institute können in “Klinische Abteilungen” gegliedert werden. In diesem Fall obliegt der Leiterin oder dem Leiter der Klinischen Abteilung die Verantwortung für die zu erfüllenden ärztlichen Aufgaben gemäß § 7a Abs. 1 Krankenanstaltengesetz.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40033926","since":"2002-10-01"} -->
+<!-- {"label":"§ 32","id":"NOR40054379","since":"2004-10-01","amended_by":"BGBl. I Nr. 96/2004"} -->
 
 **Leitungsfunktionen im Klinischen Bereich**
-§ 32. (1) Zur Leiterin oder zum Leiter einer Organisationseinheit einer Medizinischen Universität, die gleichzeitig die Funktion einer Krankenabteilung oder einer gleichzuwertenden Einrichtung einer öffentlichen Krankenanstalt (§ 7 Abs. 4 und § 7a Krankenanstaltengesetz) hat, darf nur eine Universitätsprofessorin oder ein Universitätsprofessor mit einschlägiger Facharzt- oder Zahnarztqualifikation bestellt werden. Zur Stellvertreterin oder zum Stellvertreter der Leiterin oder des Leiters darf nur eine Universitätsangehörige oder ein Universitätsangehöriger mit entsprechender Qualifikation als Fachärztin oder Facharzt oder als Zahnärztin oder Zahnarzt bestellt werden. Vor der Bestellung ist dem Rechtsträger der Krankenanstalt Gelegenheit zur Stellungnahme zu geben.
-(2) Die Bestellung zur Leiterin oder zum Leiter sowie zur Stellvertreterin oder zum Stellvertreter der Leiterin oder des Leiters einer im Abs. 1 genannten Organisationseinheit hat zunächst zeitlich befristet zu erfolgen.
+§ 32. (1) Zur Leiterin oder zum Leiter einer Organisationseinheit oder einer Klinischen Abteilung einer Medizinischen Universität, die gleichzeitig die Funktion einer Krankenabteilung oder einer gleichzuwertenden Einrichtung einer öffentlichen Krankenanstalt (§ 7 Abs. 4 und § 7a Krankenanstaltengesetz) hat, darf nur eine Universitätsprofessorin oder ein Universitätsprofessor mit einschlägiger Facharzt- oder Zahnarztqualifikation bestellt werden. Zur Stellvertreterin oder zum Stellvertreter der Leiterin oder des Leiters darf nur eine Universitätsangehörige oder ein Universitätsangehöriger mit entsprechender Qualifikation als Fachärztin oder Facharzt oder als Zahnärztin oder Zahnarzt bestellt werden. Vor der Bestellung ist dem Rechtsträger der Krankenanstalt Gelegenheit zur Stellungnahme zu geben.
+(2) Die Bestellung zur Leiterin oder zum Leiter sowie zur Stellvertreterin oder zum Stellvertreter der Leiterin oder des Leiters einer im Abs. 1 genannten Organisationseinheit oder einer Klinischen Abteilung hat zunächst zeitlich befristet zu erfolgen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40033927","since":"2002-10-01"} -->
@@ -1219,7 +1252,7 @@ Nähere Bestimmungen zur Einhebung des Studienbeitrages sind durch die Bundesmin
 (2) Für die Verleihung des akademischen Grades ist diesfalls die Zulassung zum Studium an der Universität nicht erforderlich.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40033988","since":"2002-10-01"} -->
+<!-- {"label":"§ 94","id":"NOR40054381","since":"2004-10-01","amended_by":"BGBl. I Nr. 96/2004"} -->
 
 **III. Teil**
 **Angehörige der Universität**
@@ -1228,7 +1261,7 @@ Nähere Bestimmungen zur Einhebung des Studienbeitrages sind durch die Bundesmin
 § 94. (1) Zu den Angehörigen der Universität zählen:
 - 1. die Studierenden (§ 51 Abs. 3);
 - 2. die Forschungsstipendiatinnen und Forschungsstipendiaten;
-- 3. die Ärztinnen und Ärzte in Facharztausbildung;
+- 3. (Anm.: aufgehoben durch BGBl. I Nr. 96/2004)
 - 4. das wissenschaftliche und das künstlerische Universitätspersonal;
 - 5. das allgemeine Universitätspersonal;
 - 6. die Privatdozentinnen und Privatdozenten (§ 102);
@@ -1242,7 +1275,8 @@ Nähere Bestimmungen zur Einhebung des Studienbeitrages sind durch die Bundesmin
 - 2. das technische Personal;
 - 3. das Bibliothekspersonal;
 - 4. das Krankenpflegepersonal;
-- 5. die Ärztinnen und Ärzte zur ausschließlichen Erfüllung von Aufgaben im Rahmen einer öffentlichen Krankenanstalt.
+- 5. die Ärztinnen und Ärzte zur ausschließlichen Erfüllung von Aufgaben im Rahmen einer öffentlichen Krankenanstalt;
+- 6. die Ärztinnen und Ärzte in Facharztausbildung.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR40033989","since":"2002-10-01"} -->
@@ -1567,7 +1601,7 @@ oder dem Bundesminister nicht rechtzeitig vor, beträgt das Budget für das betr
 (25) Die Bestimmungen dieses Bundesgesetzes werden an den Universitäten mit 1. Jänner 2004 voll wirksam.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40056437","since":"2004-09-09","amended_by":"BGBl. I Nr. 116/2004"} -->
+<!-- {"label":"§ 122","id":"NOR40055872","since":"2004-10-01","amended_by":"BGBl. I Nr. 116/2004"} -->
 
 **2. Abschnitt**
 **Organisation**
@@ -1713,12 +1747,12 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (3) Angestellte, die in einem Arbeitsverhältnis zu einer teilrechtsfähigen Interuniversitären Einrichtung stehen, werden mit dem Tag des vollen Wirksamwerdens dieses Bundesgesetzes an jener Universität, welche die Nachfolgeeinrichtung dieser Interuniversitären Einrichtung ist, zu deren Arbeitnehmerinnen oder Arbeitnehmern. Ab diesem Zeitpunkt setzt diese Universität als Arbeitgeberin die Rechte und Pflichten der teilrechtsfähigen Interuniversitären Einrichtung fort. Ein im Rahmen der Teilrechtsfähigkeit befristet abgeschlossenes Arbeitsverhältnis endet mit Zeitablauf.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40034029","since":"2002-10-01"} -->
+<!-- {"label":"§ 135","id":"NOR40054383","since":"2004-10-01","amended_by":"BGBl. I Nr. 96/2004"} -->
 
 **Interessenvertretung der Arbeitnehmerinnen und Arbeitnehmer der Universität**
 § 135. (1) Für alle Arbeitnehmerinnen und Arbeitnehmer der Universität gilt das Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974.
 (2) Die Universität gilt als Betrieb im Sinne des § 34 ArbVG.
-(3) An jeder der in § 6 Z 1 bis 21 genannten Universitäten ist je ein Betriebsrat für das wissenschaftliche und künstlerische sowie für das allgemeine Universitätspersonal nach den Bestimmungen der §§ 50 ff ArbVG zu wählen. Die Ärztinnen und Ärzte in Facharztausbildung sowie die Ärztinnen und Ärzte gemäß § 94 Abs. 3 Z 5 sind zum Betriebsrat für das wissenschaftliche und künstlerische Personal aktiv und passiv wahlberechtigt. Gemäß § 22a des Behinderteneinstellungsgesetzes (BEinstG), BGBl. Nr. 92/1970, sind Behindertenvertrauenspersonen zu wählen.
+(3) An jeder der in § 6 Z 1 bis 21 genannten Universitäten ist je ein Betriebsrat für das wissenschaftliche und künstlerische sowie für das allgemeine Universitätspersonal nach den Bestimmungen der §§ 50 ff ArbVG zu wählen. Die Ärztinnen und Ärzte gemäß § 94 Abs. 3 Z 5 und Z 6 sind zum Betriebsrat für das wissenschaftliche und künstlerische Personal aktiv und passiv wahlberechtigt. Gemäß § 22a des Behinderteneinstellungsgesetzes (BEinstG), BGBl. Nr. 92/1970, sind Behindertenvertrauenspersonen zu wählen.
 (4) Der am Tag vor dem vollen Wirksamwerden dieses Bundesgesetzes an den Universitäten gemäß § 6 Z 1 bis 3 und 7 bis 21 eingerichtete Dienststellenausschuss für die Universitätslehrer bleibt bis zum Ablauf der am Stichtag noch laufenden Funktionsperiode bestehen. Ab dem Stichtag obliegt dem bestehenden Dienststellenausschuss für die Universitätslehrer die Funktion des Betriebsrats für das wissenschaftliche und künstlerische Personal im Sinne des Arbeitsverfassungsgesetzes.
 (5) Der am Tag vor dem vollen Wirksamwerden dieses Bundesgesetzes an den Universitäten gemäß § 6 Z 1 bis 3 und 7 bis 21 eingerichtete Dienststellenausschuss für die Bediensteten mit Ausnahme der Universitätslehrer bleibt bis zum Ablauf der am Stichtag noch laufenden Funktionsperiode bestehen. Ab dem Stichtag obliegt dem bestehenden Dienststellenausschuss für die Bediensteten mit Ausnahme der Universitätslehrer die Funktion des Betriebsrats für das allgemeine Universitätspersonal im Sinne des Arbeitsverfassungsgesetzes.
 (6) Die Dienststellenausschüsse für die Universitätslehrer und die Dienststellenausschüsse für die Bediensteten mit Ausnahme der Universitätslehrer an den Universitäten gemäß § 6 Z 1 bis 3 haben ab dem Zeitpunkt des vollen Wirksamwerdens dieses Bundesgesetzes auch die Funktion des entsprechenden Dienststellenausschusses an der Medizinischen Universität desselben Standorts wahrzunehmen.
@@ -1779,7 +1813,7 @@ entscheidet die Bundesministerin oder der Bundesminister.
 (4) Die Universitäten haben dafür zu sorgen, dass bestehenden Auflagen, Bedingungen und Widmungen bestmöglich entsprochen wird. Eine interne personenbezogene Drittmittel-Zuweisung des damit verbundenen Vermögenswertes ist dadurch nicht ausgeschlossen.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40034035","since":"2002-10-01"} -->
+<!-- {"label":"§ 141","id":"NOR40054384","since":"2004-10-01","amended_by":"BGBl. I Nr. 96/2004"} -->
 
 **6. Abschnitt**
 **Budget**
@@ -1795,10 +1829,11 @@ entscheidet die Bundesministerin oder der Bundesminister.
   - e) Universität für Bodenkultur Wien, Peter-Jordanstraße 65, bis einschließlich 2011;
   - f) Universitätszentrum Althanstraße: Verpflichtungen aus dem bestehenden Mietvertrag mit der Universitätszentrum Althanstraße Erweiterungsgesellschaft mbH bis einschließlich 2011 bzw. im Fall des Erwerbs der Liegenschaft durch die BIG die Mietaufwendungen ab 2004;
 - 4. den Kostenersätzen des Bundes gemäß § 55 Z 2 und 3 des Krankenanstaltengesetzes, die den Universitäten gemäß § 6 Z 4 bis 6 zusätzlich zum jährlichen Globalbetrag für die Jahre 2004 bis 2006 zur Verfügung zu stellen sind.
-(3) Für die erste Leistungsvereinbarungsperiode (§ 121 Abs. 17) gilt § 12 Abs. 7 mit der Maßgabe, dass der auf die Universität entfallende Anteil des Globalbetrags gemäß § 141 Abs. 1 und 2 an die Stelle eines Drittels des Globalbudgets tritt. § 13 Abs. 9 gilt mit der Maßgabe, dass 80 vH dieses Anteils an die Stelle des Drittels des Globalbudgets tritt.
+(3) Für die erste Leistungsvereinbarungsperiode (§ 121 Abs. 17) gilt § 12 Abs. 7 mit der Maßgabe, dass der auf die Universität entfallende Anteil des Globalbetrags gemäß § 141 Abs. 1 und 2 an die Stelle eines Drittels des Globalbudgets tritt.
 (4) Zusätzlich zu den Leistungen des Bundes gemäß Abs. 1 und 2 wird den Universitäten für das Jahr 2004 einmalig ein Betrag von 11 000 000 Euro und ab diesem Jahr ein jährlicher Betrag von 4 000 000 Euro zur Finanzierung der durch die Implementierung dieses Bundesgesetzes verursachten Aufwendungen zur Verfügung gestellt.
 (5) Zur Finanzierung von Anreizen für die erfolgreiche Umstrukturierung der Organisation und des Studienbereichs der Universitäten im Sinne der Profilentwicklung werden von der Bundesministerin oder vom Bundesminister vom Globalbudget jeder Universität für das Jahr 2005 0,4 vH und für das Jahr 2006 0,8 vH einbehalten.
 (6) Den Universitäten sind mit dem Zeitpunkt des vollen Wirksamwerdens dieses Bundesgesetzes die jeweils bestehenden Rücklagen gemäß § 53 Abs. 2 des Bundeshaushaltsgesetzes zur Verfügung zu stellen. Dies gilt auch für veranlagte Mittel.
+(7) Für die erste Leistungsperiode (§ 121 Abs. 17) ist § 13 Abs. 8 mit der Maßgabe anzuwenden, dass der auf die Universität entfallende Anteil des Globalbetrages gemäß § 141 Abs. 1 und 2 abzüglich des Teilbetrags für das formelgebundene Budget bis zur Rechtskraft des Bescheides als provisorisches Grundbudget der Universität gilt.
 
 ## § 142
 <!-- {"label":"§ 142","id":"NOR40034036","since":"2002-10-01"} -->
