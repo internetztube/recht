@@ -47,25 +47,25 @@ Staatsanwaltschaftliche Organe bei den Bezirksgerichten
 (4) Die Staatsanwälte und die Bezirksanwälte sind berechtigt, zur Durchführung ihrer dienstlichen Verrichtungen bei den Bezirksgerichten deren Geschäftsstellen in Anspruch zu nehmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12011461","since":"1986-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR12017341","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 Abschnitt III
 INNERE EINRICHTUNG DER STAATSANWALTSCHAFTLICHEN BEHÖRDEN.
 BERICHTE
 Referate und Gruppen
-§ 5. (1) Zum Zwecke der Verteilung der staatsanwaltschaftlichen Geschäfte sind in den staatsanwaltschaftlichen Behörden Referate zu bilden, denen bestimmte Tätigkeitsbereiche zugewiesen werden und die nach Möglichkeit mit einem, allenfalls auch mehreren Staatsanwälten zu besetzen sind.
-(2) Nach Maßgabe der Größe und des Aufgabenbereiches der staatsanwaltschaftlichen Behörde können mehrere Referate zu Gruppen zusammengefaßt werden, die jeweils einem Staatsanwalt (§ 3 Abs. 2) als Gruppenleiter unterstellt werden. Dem Gruppenleiter obliegen die Aufsicht über die ihm unterstellten Staatsanwälte und die Revision ihrer Erledigungen; daneben ist er in der Regel auch mit der Führung eines Referates zu betrauen.
-(3) Der Behördenleiter kann einem Staatsanwalt mit dessen Zustimmung bestimmte allgemein umschriebene Geschäfte zur selbständigen Behandlung übertragen. Dabei ist auf die Bedeutung dieser Geschäfte Bedacht zu nehmen.
-(4) Der Verzicht auf die Verfolgung wegen einer dem Schöffen- oder Geschwornengericht zugewiesenen strafbaren Handlung ist jedenfalls einer Revision vorzubehalten.
-(5) Gruppenleiter und Staatsanwälte, denen die selbständige Behandlung bestimmter Geschäfte übertragen wird, müssen über die entsprechende Eignung und Erfahrung verfügen und mindestens zehn Jahre als Staatsanwalt oder Richter tätig gewesen sein.
+§ 5. (1) Die nach den gesetzlich festgelegten Zuständigkeiten einer staatsanwaltschaftlichen Behörde zufallenden Geschäfte sind auf Referate aufzuteilen, die mit einem, allenfalls auch mit mehreren Staatsanwälten zu besetzen sind.
+(2) Referate dürfen nur nach Maßgabe der systemisierten Staatsanwaltsplanstellen (abzüglich der Planstellen mit besonderer gesetzlicher Zweckwidmung) eröffnet werden. Weder für die Sprengelstaatsanwälte noch für die auf Ersatzplanstellen nach dem Allgemeinen Teil des jährlichen Stellenplans ernannten Staatsanwälte dürfen eigene Referate eröffnet werden.
+(3) Bei staatsanwaltschaftlichen Behörden mit vier oder mehr systemisierten Staatsanwaltsplanstellen sind die Referate zu Gruppen zusammenzufassen, die vom Behördenleiter oder von einem Ersten Stellvertreter oder von einem allfälligen Gruppenleiter geleitet werden. Jedes Referat darf nur einer Gruppe zugeordnet werden. Die Zahl der Gruppen darf die Zahl der bei der staatsanwaltschaftlichen Behörde systemisierten Planstellen für den Leiter, für den (die) Ersten Stellvertreter und für den (die) Gruppenleiter nicht übersteigen.
+(4) Dem Leiter einer staatsanwaltschaftlichen Gruppe obliegt im Rahmen der Aufsicht über die unterstellten Staatsanwälte insbesondere auch die Revision ihrer Erledigungen. Der Behördenleiter kann einem Staatsanwalt, der über die entsprechende Eignung und Erfahrung verfügt und mindestens zehn Jahre als Staatsanwalt oder Richter tätig war, bestimmte allgemein umschriebene Geschäfte zur selbständigen Behandlung übertragen. Dabei ist auf die Bedeutung dieser Geschäfte Bedacht zu nehmen.
+(5) Der Verzicht auf die Verfolgung wegen einer dem Schöffen- oder Geschworenengericht zugewiesenen strafbaren Handlung ist jedenfalls einer Revision vorzubehalten.
 (6) Die Zusammenfassung von Referaten in Gruppen und die Übertragung bestimmter Geschäfte zur selbständigen Behandlung entbinden den Behördenleiter nicht von seinen Aufsichtspflichten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12011462","since":"1986-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR12017342","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 **Geschäftsverteilung**
-§ 6. (1) Die Leiter der staatsanwaltschaftlichen Behörden haben die Einteilung der Staatsanwälte auf die einzelnen Referate und Gruppen alljährlich so vorzunehmen, daß eine möglichst gleichmäßige Arbeitsbelastung erreicht wird.
-(2) Die Leiter der staatsanwaltschaftlichen Behörden können dabei einen Teil ihrer Befugnisse (§ 2 Abs. 2) dem Ersten Stellvertreter übertragen, soweit dies zu ihrer Entlastung notwendig ist.
+§ 6. (1) Die Leiter der staatsanwaltschaftlichen Behörden haben die Einteilung der Staatsanwälte auf die einzelnen Referate und deren erforderliche Zusammenfassung zu Gruppen alljährlich so vorzunehmen, daß eine möglichst gleichmäßige Auslastung aller Staatsanwälte erreicht wird. Zu diesem Zweck haben erforderlichenfalls auch der Behördenleiter, der (die) Erste(n) Stellvertreter und allfällige Gruppenleiter ein eigenes Referat zu führen.
+(2) Die Leiter der staatsanwaltschaftlichen Behörden können im Rahmen der Geschäftsverteilung einen Teil ihrer Befugnisse (§ 2 Abs. 2) dem Ersten Stellvertreter übertragen, soweit dies zum Auslastungsausgleich notwendig ist.
 (3) Die Geschäftsverteilungen der Staatsanwaltschaften sind ehestens – tunlichst vor ihrem Wirksamwerden – der Oberstaatsanwaltschaft zur Kenntnis zu bringen; aus wichtigen Gründen kann der Leiter der Oberstaatsanwaltschaft anordnen, daß die Geschäftsverteilung geändert wird.
 (4) Die Oberstaatsanwaltschaften und die Generalprokuratur haben ihre Geschäftsverteilung dem Bundesministerium für Justiz zur Kenntnis zu bringen.
 (5) Während des Kalenderjahres darf die Geschäftsverteilung nur aus schwerwiegenden Gründen geändert werden.
@@ -131,51 +131,57 @@ Geschäftsausweis der staatsanwaltschaftlichen Organe bei den Bezirksgerichten
 (2) Die Ausweise sind allmonatlich der Staatsanwaltschaft vorzulegen; diese prüft sie und sendet sie mit allfälligen Bemerkungen und Weisungen zurück.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12011468","since":"1986-07-01"} -->
+<!-- {"label":"§ 12","id":"NOR12017343","since":"1999-01-01"} -->
 
 Abschnitt IV
 DIENSTRECHTLICHE SONDERBESTIMMUNGEN
 Ernennungserfordernisse
-§ 12. Zum Staatsanwalt kann nur ernannt werden, wer
-- 1. im Sinne des Art. II des Richterdienstgesetzes Richter ist oder Richter war und wieder zum Richter ernannt werden könnte und
-- 2. am Tag der Wirksamkeit der Ernennung nach den für Richter geltenden besoldungsrechtlichen Bestimmungen zumindest in die Gehaltsstufe 2 einzureihen wäre.
+§ 12. Zum Staatsanwalt kann nur ernannt werden, wer die Ernennungserfordernisse nach § 26 des Richterdienstgesetzes, BGBl. Nr. 305/1961, erfüllt und eine zumindest einjährige Praxis als Richter bei einem Gericht oder als Staatsanwalt aufweist.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12014810","since":"1995-01-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 13","id":"NOR12017344","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
 
 Planstellen und Amtstitel
-§ 13. (1) Die auf Planstellen der Staatsanwaltschaften, Oberstaatsanwaltschaften und der Generalprokuratur ernannten Staatsanwälte führen folgende Amtstitel:
----------------------------------------------------------------------
-Planstelle ! Amtstitel
----------------------------------------------------------------------
-Staatsanwalt Staatsanwalt
----------------------------------------------------------------------
-Erster Stellvertreter des Leiters
-der Staatsanwaltschaft Erster Staatsanwalt
----------------------------------------------------------------------
-Leiter der Staatsanwaltschaft Leitender Staatsanwalt
----------------------------------------------------------------------
-Stellvertreter des Leiters der
-Oberstaatsanwaltschaft Oberstaatsanwalt
----------------------------------------------------------------------
-Erster Stellvertreter des Leiters
-der Oberstaatsanwaltschaft Erster Oberstaatsanwalt
----------------------------------------------------------------------
-Leiter der Oberstaatsanwaltschaft Leitender Oberstaatsanwalt
----------------------------------------------------------------------
-Stellvertreter des Leiters der
+§ 13. (1) Für Staatsanwälte sind nachstehende Planstellen und Amtstitel vorgesehen:
+--------------------------------------------------------------------
+Planstelle Amtstitel
+--------------------------------------------------------------------
+1. Staatsanwalt für den Sprengel der Staatsanwalt
+Oberstaatsanwaltschaft (Sprengelstaatsanwalt)
+--------------------------------------------------------------------
+2. Staatsanwalt Staatsanwalt
+--------------------------------------------------------------------
+3. Leiter einer staatsanwaltschaftlichen Staatsanwalt
+Gruppe (Gruppenleiter)
+--------------------------------------------------------------------
+4. Erster Stellvertreter des Leiters der Erster
+Staatsanwaltschaft Staatsanwalt
+--------------------------------------------------------------------
+5. Leiter der Staatsanwaltschaft Leitender
+Staatsanwalt
+--------------------------------------------------------------------
+6. Stellvertreter des Leiters der Oberstaatsanwalt
+Oberstaatsanwaltschaft
+--------------------------------------------------------------------
+7. Erster Stellvertreter des Leiters der Erster
+Oberstaatsanwaltschaft
+Oberstaatsanwalt
+--------------------------------------------------------------------
+8. Leiter der Oberstaatsanwaltschaft Leitender
+Oberstaatsanwalt
+--------------------------------------------------------------------
+9. Stellvertreter des Leiters der Generalanwalt
+Generalprokuratur
+--------------------------------------------------------------------
+10. Erster Stellvertreter des Leiters der Erster
 Generalprokuratur Generalanwalt
----------------------------------------------------------------------
-Erster Stellvertreter des Leiters
-der Generalprokuratur Erster Generalanwalt
----------------------------------------------------------------------
-Leiter der Generalprokuratur Generalprokurator
-(2) Zusätzlich zu den im Abs. 1 vorgesehenen Planstellen können bei den Oberstaatsanwaltschaften auch Staatsanwälte für den Sprengel der Oberstaatsanwaltschaft (Sprengelstaatsanwälte) ernannt werden. Sie führen den Amtstitel Staatsanwalt. Die Zahl der Sprengelstaatsanwälte darf 5 vH der bei der Oberstaatsanwaltschaft und den unterstellten Staatsanwaltschaften systemisierten Staatsanwaltsplanstellen nicht übersteigen. Die Verwendung der Sprengelstaatsanwälte ist vom Leiter der Oberstaatsanwaltschaft zu bestimmen; sie sind bei den unterstellten Staatsanwaltschaften für folgende Aufgaben einzusetzen:
+--------------------------------------------------------------------
+11. Leiter der Generalprokuratur Generalprokurator
+(2) Die Zahl der Sprengelstaatsanwälte darf 5 vH der bei der Oberstaatsanwaltschaft und den unterstellten Staatsanwaltschaften systemisierten Staatsanwaltsplanstellen nicht übersteigen. Die Verwendung der Sprengelstaatsanwälte ist vom Leiter der Oberstaatsanwaltschaft zu bestimmen; sie sind bei den unterstellten Staatsanwaltschaften für folgende Aufgaben einzusetzen:
 - 1. Vertretung von krankheits- oder unfallsbedingt abwesenden Staatsanwälten,
 - 2. Entlastung von Staatsanwälten, in deren Referaten Rückstände bestehen oder zu entstehen drohen,
 - 3. Vertretung von Staatsanwälten hinsichtlich jener Aufgaben, die sie wegen Bearbeitung von Akten ungewöhnlichen Umfangs nicht wahrnehmen können,
 - 4. Vertretung von suspendierten Staatsanwälten.
-Für einen Sprengelstaatsanwalt darf kein Referat (§ 5) gebildet werden.
 (3) Ein Sprengelstaatsanwalt kann aus den im Abs. 2 angeführten Gründen mit Verfügung des Bundesministers für Justiz bis zu sechs Monate je Kalenderjahr einer Staatsanwaltschaft außerhalb des Oberstaatsanwaltschaftssprengels zur Dienstleistung zugeteilt werden.
 (4) § 38 des Beamten-Dienstrechtsgesetzes 1979 ist auf Staatsanwälte mit der Maßgabe anzuwenden, daß eine Versetzung nur zu einer anderen Staatsanwaltschaft zulässig ist.
 
