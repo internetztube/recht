@@ -326,15 +326,15 @@ Beurkundung, Gegenzeichnung
 (2) Auf gemeinsamen Beschluß der Präsidenten des Landtages können Änderungen im Text des Gesetzesbeschlusses zur Behebung von Formfehlern, stilistischen oder sinnstörenden Fehlern vorgenommen werden.
 
 ## Art. 35
-<!-- {"label":"Art. 35","id":"LBG12002747","since":"1983-03-16","amended_by":"LGBl. Nr. 6/1983"} -->
+<!-- {"label":"Art. 35","id":"LBG12003730","since":"1990-06-09","amended_by":"LGBl. Nr. 36/1990"} -->
 
 **Artikel 35**
 **Kundmachung und Inkrafttreten**
-(1) Landesgesetze, Vereinbarungen gemäß Artikel 82, Verordnungen der und Kundmachungen der Landesregierung und des Landeshauptmannes sind im “Landesgesetzblatt für das Burgenland” zu verlautbaren. Verordnungen und Kundmachungen anderer Behörden können im Landesgesetzblatt verlautbart werden.
-(2) Die verbindende Kraft von Landesgesetzen, Vereinbarungen gemäß Artikel 82, Verordnungen und Kundmachungen beginnt, wenn in ihnen nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem das Stück des Landesgesetzblattes, das die Kundmachung enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt wird, auf das gesamte Landesgebiet.
+(1) Gesetzesbeschlüsse, Staatsverträge und Vereinbarungen gemäß Artikel 82 sowie Verordnungen der Landesregierung und des Landeshauptmannes sind im “Landesgesetzblatt für das Burgenland” zu verlautbaren. Bei Anlagen zu Verordnungen kann, wenn auf Grund ihres Umfanges oder ihrer technischen Gestaltung ein nicht vertretbarer Aufwand entstünde, gesetzlich eine andere Art der Verlautbarung bestimmt werden.
+(2) Die verbindliche Kraft von Landesgesetzen, Staatsverträgen und Vereinbarungen gemäß Artikel 82 sowie Verordnungen der Landesregierung und des Landeshauptmannes beginnt, wenn nicht ausdrücklich anderes bestimmt ist, nach Ablauf des Tages, an dem das Stück des Landesgesetzblattes, das die Kundmachung enthält, herausgegeben und versendet wird, und erstreckt sich, wenn nicht ausdrücklich anderes bestimmt wird, auf das gesamte Landesgebiet. Im Fall außerordentlicher Verhältnisse, in denen eine Verlautbarung von Verordnungen der Landesregierung oder des Landeshauptmannes im Landesgesetzblatt nicht rasch genug möglich ist, kann gesetzlich neben der Verlautbarung im Landesgesetzblatt auch eine andere Art der Verlautbarung bestimmt werden, wobei deren verbindliche Kraft mit dieser Verlautbarung beginnt.
 (3) Die Landesregierung wird ermächtigt, Rechtsvorschriften, die als Landesverfassungsgesetze oder Landesgesetze in Geltung stehen, in ihrer durch spätere Vorschriften ergänzten oder abgeänderten Fassung durch Kundmachung im Landesgesetzblatt mit rechtsverbindlicher Wirkung neu zu verlautbaren.
 (4) Die Berichtigung von Druckfehlern in den Verlautbarungen des Landesgesetzblattes obliegt dem Landeshauptmann.
-(5) Die näheren Bestimmungen sind durch Landesgesetz zu treffen.
+(5) Die näheren Bestimmungen über Verlautbarungen sind durch Landesgesetz zu treffen.
 
 ## Art. 36
 <!-- {"label":"Art. 36","id":"LBG12002375","since":"1982-10-04"} -->
@@ -402,6 +402,16 @@ Landesausschüsse
 (5) Die erstmalige Einberufung eines Landesausschusses obliegt dem Präsidenten des Landtages. Ein Landesausschuß ist einzusetzen, wenn dies ein Mitglied der Landesregierung oder mindestens ein Drittel der Mitglieder des Landtages beantragen. Der Antrag ist zu begründen.
 (6) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
+## Art. 42a
+<!-- {"label":"Art. 42a","id":"LBG40010634","since":"1990-06-09","amended_by":"LGBl. Nr. 36/1990"} -->
+
+**Artikel 42a**
+**Hauptausschuß**
+(1) Dem Hauptausschuß obliegt die Mitwirkung an der Erlassung von Notverordnungen durch die Landesregierung (Artikel 50).
+(2) Der Hauptausschuß besteht aus dem Obmann, dem Obmann-Stellvertreter und der vom Landtag zu bestimmenden Zahl von weiteren Mitgliedern, die jedoch sieben nicht übersteigen darf. Alle Mitglieder des Hauptausschusses werden vom Landtag aus seiner Mitte nach dem Grundsatz der Verhältniswahl gewählt, wobei jedoch unter Bedachtnahme auf diesen Grundsatz dem Hauptausschuß mindestens ein Mitglied jeder im Landtag vertretenen Partei angehören muß.
+(3) Für den Obmann, den Obmann-Stellvertreter sowie jedes weitere Mitglied ist in gleicher Weise ein Ersatzmitglied zu bestellen. Der Hauptausschuß wählt aus seiner Mitte einen Ersten und Zweiten Schriftführer.
+(4) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen. Darin ist insbesondere vorzusorgen, daß der Hauptausschuß jederzeit einberufen werden und zusammentreten kann.
+
 ## Art. 43
 <!-- {"label":"Art. 43","id":"LBG12002749","since":"1983-03-16","amended_by":"LGBl. Nr. 6/1983"} -->
 
@@ -418,6 +428,14 @@ Landesausschüsse
 **Artikel 44**
 **Fragerecht der Mitglieder des Landtages**
 Jedes Mitglied des Landtages hat das Recht, an die Mitglieder der Landesregierung schriftliche Anfragen sowie in den Sitzungen des Landtages kurze mündliche Anfragen zu richten. Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
+
+## Art. 44a
+<!-- {"label":"Art. 44a","id":"LBG12003731","since":"1990-06-09","amended_by":"LGBl. Nr. 36/1990"} -->
+
+**Artikel 44a**
+**Aktuelle Stunde**
+(1) Der Landtag ist befugt, über Themen von allgemeinem aktuellem Interesse aus dem Bereich der Vollziehung des Landes eine Aussprache durchzuführen; dabei können weder Anträge gestellt noch Beschlüsse gefaßt werden.
+(2) Die näheren Bestimmungen sind durch die Geschäftsordnung des Landtages zu treffen.
 
 ## Art. 45
 <!-- {"label":"Art. 45","id":"LBG12002384","since":"1982-10-04"} -->
@@ -462,13 +480,16 @@ Der Landtag hat auf Beschluß oder auf Verlangen von mindestens einem Drittel se
 (3) Die Bestimmungen der Absätze 1 und 2 gelten sinngemäß für den Fall der erforderlichen Nachwahl eines Mitgliedes des Bundesrates oder eines Ersatzmitgliedes.
 
 ## Art. 50
-<!-- {"label":"Art. 50","id":"LBG12002389","since":"1982-10-04"} -->
+<!-- {"label":"Art. 50","id":"LBG12003732","since":"1990-06-09","amended_by":"LGBl. Nr. 36/1990"} -->
 
-III. VOLLZIEHUNG DES LANDES
-A. LANDESREGIERUNG
-Artikel 50
-Organ der Vollziehung
-Die Landesregierung übt die Vollziehung des Landes aus.
+**III. VOLLZIEHUNG DES LANDES**
+**A. LANDESREGIERUNG**
+**Artikel 50**
+**Aufgaben**
+(1) Die Landesregierung übt die Vollziehung des Landes aus.
+(2) Wenn die sofortige Erlassung von Maßnahmen, die verfassungsgemäß einer Beschlußfassung des Landtages bedürfen, zur Abwehr eines offenkundigen, nicht wieder gutzumachenden Schadens für die Allgemeinheit zu einer Zeit notwendig wird, in der der Landtag nicht rechtzeitig zusammentreten kann oder in seiner Tätigkeit durch höhere Gewalt behindert ist, kann die Landesregierung im Einvernehmen mit dem Hauptausschuß (Artikel 42a) diese Maßnahmen durch vorläufige gesetzändernde Verordnungen treffen. Diese sind von der Landesregierung unverzüglich der Bundesregierung zur Kenntnis zu bringen.
+(3) Jede nach Absatz 2 erlassene Verordnung ist von der Landesregierung unverzüglich dem Landtag vorzulegen, den der Präsident des Landtages, sobald das Hindernis für das Zusammentreten des Landtages weggefallen ist, für einen der folgenden acht Tage einzuberufen hat. Binnen vier Wochen nach der Vorlage, bei einem länger als vier Wochen andauernden Hindernis für das Zusammentreten des Landtages binnen vier Wochen nach dem Wegfall dieses Hindernisses, hat der Landtag entweder an Stelle der Verordnung ein entsprechendes Landesgesetz zu beschließen oder durch Beschluß das Verlangen zu stellen, daß die Verordnung von der Landesregierung sofort außer Kraft gesetzt wird. Diesem Verlangen hat die Landesregierung unverzüglich zu entsprechen. Zum Zweck der rechtzeitigen Beschlußfassung des Landtages hat der Präsident die Vorlage spätestens am vorletzten Tag der vierwöchigen Frist zur Abstimmung zu stellen; die näheren Bestimmungen trifft die Geschäftsordnung des Landtages. Wird die Verordnung nach den vorhergehenden Bestimmungen von der Landesregierung aufgehoben, treten mit dem Tag des Inkrafttretens der Aufhebung die gesetzlichen Bestimmungen wieder in Wirksamkeit, die durch die Verordnung aufgehoben worden waren.
+(4) Die im Absatz 2 bezeichneten Verordnungen dürfen jedenfalls nicht eine Abänderung landesverfassungsgesetzlicher Bestimmungen bedeuten und weder eine dauernde finanzielle Belastung des Landes, noch eine finanzielle Belastung des Bundes oder der Gemeinden, noch finanzielle Verpflichtungen der Staatsbürger, noch eine Veräußerung von Landeseigentum, noch Maßnahmen in Angelegenheiten des Arbeiterrechtes sowie Arbeiter- und Angestelltenschutzes, soweit es sich um land- und forstwirtschaftliche Arbeiter und Angestellte handelt, noch endlich solche in Angelegenheiten der Kammern für Arbeiter und Angestellte auf land- und forstwirtschaftlichem Gebiet zum Gegenstand haben.
 
 ## Art. 51
 <!-- {"label":"Art. 51","id":"LBG12002390","since":"1982-10-04"} -->
@@ -566,12 +587,12 @@ Rechtliche Verantwortlichkeit der Mitglieder der Landesregierung
 (3) Die Landesregierung kann bei Aufstellung ihrer Geschäftsordnung beschließen, daß einzelne Gruppen von Angelegenheiten der mittelbaren Bundesverwaltung wegen ihres sachlichen Zusammenhanges mit Angelegenheiten des selbständigen Wirkungsbereiches des Landes im Namen des Landeshauptmannes von Mitgliedern der Landesregierung zu führen sind. In diesen Angelegenheiten sind die betreffenden Mitglieder der Landesregierung an die Weisungen des Landeshauptmannes ebenso gebunden (Artikel 20 B-VG) wie dieser an die Weisungen der Bundesregierung oder der einzelnen Bundesminister.
 
 ## Art. 60
-<!-- {"label":"Art. 60","id":"LBG12002394","since":"1982-10-04"} -->
+<!-- {"label":"Art. 60","id":"LBG12003733","since":"1990-06-09","amended_by":"LGBl. Nr. 36/1990"} -->
 
-Artikel 60
-Beschlußerfordernisse
+**Artikel 60**
+**Beschlußerfordernisse**
 (1) Zu einem Beschluß der Landesregierung ist, unbeschadet der Bestimmungen des Absatz 2, die Anwesenheit von mindestens vier Mitgliedern der Landesregierung und die einfache Mehrheit der abgegebenen Stimmen erforderlich.
-(2) Zu einem Beschluß, mit dem die Geschäftsordnung der Landesregierung, die Geschäftseinteilung des Amtes der Landesregierung oder die Landeshaushaltsordnung erlassen (abgeändert) werden oder mit dem der Erlassung (Abänderung) der Geschäftsordnung des Amtes der Landesregierung die Zustimmung erteilt wird, ist die Anwesenheit und die Zustimmung von mindestens fünf Mitgliedern der Landesregierung erforderlich.
+(2) Zu einem Beschluß, mit dem die Geschäftsordnung der Landesregierung, die Geschäftseinteilung des Amtes der Landesregierung oder die Landeshaushaltsordnung erlassen (abgeändert) werden oder mit dem der Erlassung (Abänderung) der Geschäftsordnung des Amtes der Landesregierung die Zustimmung erteilt wird, ist die Anwesenheit und die Zustimmung von mindestens fünf Mitgliedern der Landesregierung erforderlich. Die gleichen Beschlußerfordernisse kann die Landesregierung in der Geschäftsordnung der Landesregierung für Angelegenheiten vorsehen, die für das Land und seine Entwicklung von besonderer Wichtigkeit sind.
 (3) Die Beschlußfassung der Landesregierung kann auf Anordnung des Landeshauptmannes in dringenden Fällen ausnahmsweise auch im Umlaufwege erfolgen. Dem Beschlußantrag müssen mindestens zwei Drittel der Mitglieder der Landesregierung durch Beisetzung der Unterschrift auf dem Geschäftsstück zustimmen; das geschäftsordnungsgemäße Zustandekommen des Beschlusses wird vom Landesamtsdirektor bestätigt. Die näheren Bestimmungen sind durch die Geschäftsordnung der Landesregierung zu treffen.
 
 ## Art. 61
@@ -582,12 +603,14 @@ Beschlußerfordernisse
 Die Beschlüsse der Landesregierung werden durch den Landeshauptmann und das ihm unterstellte Amt der Landesregierung durchgeführt.
 
 ## Art. 62
-<!-- {"label":"Art. 62","id":"LBG12002396","since":"1982-10-04"} -->
+<!-- {"label":"Art. 62","id":"LBG12003734","since":"1990-06-09","amended_by":"LGBl. Nr. 36/1990"} -->
 
 **Artikel 62**
-**Amtsverschwiegenheit**
-(1) Die Mitglieder der Landesregierung und die ihnen nachgeordneten Organe sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse einer Gebietskörperschaft oder der Parteien geboten ist (Amtsverschwiegenheit). Die Amtsverschwiegenheit besteht für die Mitglieder der Landesregierung nicht gegenüber dem Landtag, wenn er derartige Auskünfte ausdrücklich verlangt.
-(2) Von der Verpflichtung zur Wahrung der Amtsverschwiegenheit können die Mitglieder der Landesregierung in den gesetzlich bestimmten Fällen durch einen unter sinngemäßer Anwendung des Artikels 60 Absatz 2 zu fassenden Beschluß der Landesregierung entbunden werden.
+**Amtsverschwiegenheit und Auskunftspflicht**
+(1) Die Mitglieder der Landesregierung und alle anderen Organe des Landes, der Gemeinden und der durch Landesgesetzgebung zu regelnden Selbstverwaltung sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, der umfassenden Landesverteidigung, der auswärtigen Beziehungen, im wirtschaftlichen Interesse einer Körperschaft des öffentlichen Rechts, zur Vorbereitung einer Entscheidung oder im überwiegenden Interesse der Parteien geboten ist (Amtsverschwiegenheit).
+(2) Die Amtsverschwiegenheit besteht für die Mitglieder der Landesregierung nicht gegenüber dem Landtag, wenn er derartige Auskünfte ausdrücklich verlangt.
+(3) Von der Verpflichtung zur Wahrung der Amtsverschwiegenheit können die Mitglieder der Landesregierung in den gesetzlich bestimmten Fällen durch einen unter sinngemäßer Anwendung des Artikels 60 Absatz 2 zu fassenden Beschluß der Landesregierung entbunden werden.
+(4) Die Organe des Landes, der Gemeinden, der Gemeindeverbände und der durch Landesgesetz geregelten Selbstverwaltungskörper haben über Angelegenheiten ihres Wirkungsbereiches Auskünfte zu erteilen, soweit dem eine gesetzliche Verschwiegenheitspflicht nicht entgegensteht; berufliche Vertretungen sind nur gegenüber den ihnen jeweils Zugehörigen auskunftspflichtig und dies insoweit, als dadurch die ordnungsgemäße Erfüllung ihrer gesetzlichen Aufgaben nicht verhindert wird.
 
 ## Art. 63
 <!-- {"label":"Art. 63","id":"LBG12002397","since":"1982-10-04"} -->
@@ -605,15 +628,16 @@ Die Beschlüsse der Landesregierung werden durch den Landeshauptmann und das ihm
 Die Mitglieder der Landesregierung - mit Ausnahme des Landeshauptmannes - erhalten aus Landesmitteln für die Ausübung ihrer Tätigkeit Bezüge. Die näheren Bestimmungen sind durch Landesgesetz zu treffen.
 
 ## Art. 65
-<!-- {"label":"Art. 65","id":"LBG12002399","since":"1982-10-04"} -->
+<!-- {"label":"Art. 65","id":"LBG12003735","since":"1990-06-09","amended_by":"LGBl. Nr. 36/1990"} -->
 
-B. LANDESHAUPTMANN
-Artikel 65
-Aufgaben des Landeshauptmannes
+**B. LANDESHAUPTMANN**
+**Artikel 65**
+**Aufgaben des Landeshauptmannes**
 (1) Der Landeshauptmann vertritt das Land. Er führt den Vorsitz in der Landesregierung und ist Vorstand des Amtes der Landesregierung.
 (2) Der Landeshauptmann unterfertigt die im Namen des Landes auszustellenden Urkunden von besonderer Wichtigkeit; sie sind mit dem Landessiegel zu versehen und von zwei weiteren Mitgliedern der Landesregierung mitzufertigen.
 (3) Der Landeshauptmann und die ihm unterstellten Landesbehörden üben die Vollziehung in den Angelegenheiten der mittelbaren Bundesverwaltung aus.
 (4) Der Landeshauptmann und die ihm unterstellten Behörden im Lande besorgen die ihnen übertragene Verwaltung des Bundesvermögens.
+(5) Wenn in Angelegenheiten der unmittelbaren Bundesverwaltung die sofortige Erlassung von Maßnahmen zur Abwehr eines offenkundigen, nicht wieder gutzumachenden Schadens für die Allgemeinheit zu einer Zeit notwendig wird, zu der die obersten Organe der Verwaltung des Bundes wegen höherer Gewalt nicht in der Lage sind, hat der Landeshauptmann an deren Stelle die Maßnahmen zu treffen.
 
 ## Art. 66
 <!-- {"label":"Art. 66","id":"LBG12002400","since":"1982-10-04"} -->
@@ -758,22 +782,24 @@ Für die Geschäftsordnung des Kontrollausschusses sind die Bestimmungen der Ges
 Der Landtag hat auf Beschluß oder auf Verlangen von mindestens einem Drittel seiner Mitglieder den Rechnungshof mit der Durchführung besonderer Akte der Gebarungsüberprüfung des Landes zu beauftragen.
 
 ## Art. 82
-<!-- {"label":"Art. 82","id":"LBG12002413","since":"1982-10-04"} -->
+<!-- {"label":"Art. 82","id":"LBG12003736","since":"1990-06-09","amended_by":"LGBl. Nr. 36/1990"} -->
 
-IV. VEREINBARUNGEN MIT DEM BUND UND DEN ANDEREN BUNDESLÄNDERN
+IV. STAATSVERTRÄGE UND VEREINBARUNGEN
 Artikel 82
-Gegenstand der Vereinbarungen
-(1) Das Land Burgenland und der Bund können untereinander Vereinbarungen über Angelegenheiten ihres jeweiligen Wirkungsbereiches schließen.
-(2) Das Land Burgenland kann mit den anderen Bundesländern über Angelegenheiten ihres selbständigen Wirkungsbereiches Vereinbarungen schließen; sie sind der Bundesregierung unverzüglich zur Kenntnis zu bringen.
+Gegenstand der Staatsverträge und Vereinbarungen
+(1) Das Land Burgenland kann in Angelegenheiten seines selbständigen Wirkungsbereiches Staatsverträge mit an Österreich angrenzenden Staaten oder deren Teilstaaten abschließen. Der Landeshauptmann hat dabei vor Aufnahme von Verhandlungen die Bundesregierung zu unterrichten und vor Abschluß des Staatsvertrages die Zustimmung der Bundesregierung einzuholen.
+(2) Das Land Burgenland und der Bund können untereinander Vereinbarungen über Angelegenheiten ihres jeweiligen Wirkungsbereiches schließen.
+(3) Das Land Burgenland kann in Angelegenheiten seines selbständigen Wirkungsbereiches mit den anderen Bundesländern Vereinbarungen schließen; sie sind der Bundesregierung unverzüglich zur Kenntnis zu bringen.
 
 ## Art. 83
-<!-- {"label":"Art. 83","id":"LBG12002414","since":"1982-10-04"} -->
+<!-- {"label":"Art. 83","id":"LBG12003737","since":"1990-06-09","amended_by":"LGBl. Nr. 36/1990"} -->
 
 **Artikel 83**
 **Genehmigungserfordernisse**
-(1) Gesetzesergänzende oder gesetzesändernde Vereinbarungen des Landes mit anderen Bundesländern oder dem Bund sowie Vereinbarungen, deren Inhalt auf die Erlassung oder Änderung von Landesgesetzen hinzielt, bedürfen der Zustimmung des Landtages.
-(2) Vereinbarungen des Landes mit dem Bund oder anderen Bundesländern, die nicht unter die Bestimmungen des Absatzes 1 fallen, sind dem Landtag zur Kenntnis zu bringen.
-(3) Für Vereinbarungen im Sinne der Absätze 1 und 2 gelten die Bestimmungen der Artikel 31 und 34 sinngemäß.
+(1) Gesetzesergänzende oder gesetzesändernde Staatsverträge des Landes mit an Österreich angrenzenden Staaten oder deren Teilstaaten sowie Staatsverträge, deren Inhalt die Erlassung oder Änderung eines Landesgesetzes erfordert, bedürfen der Zustimmung des Landtages.
+(2) Gesetzesergänzende oder gesetzesändernde Vereinbarungen des Landes mit anderen Bundesländern oder dem Bund sowie Vereinbarungen, deren Inhalt die Erlassung oder Änderung von Landesgesetzen erfordert, bedürfen der Zustimmung des Landtages.
+(3) Staatsverträge des Landes, die nicht unter die Bestimmung des Absatzes 1 fallen und Vereinbarungen des Landes, die nicht unter die Bestimmung des Absatzes 2 fallen, sind dem Landtag zur Kenntnis zu bringen.
+(4) Für Staatsverträge und Vereinbarungen im Sinne der Absätze 1 bis 3 gelten die Bestimmungen der Artikel 31 und 34 sinngemäß.
 
 ## Art. 84
 <!-- {"label":"Art. 84","id":"LBG12002415","since":"1982-10-04"} -->
