@@ -435,7 +435,7 @@ VI. Abschnitt:
 § 36. Sofern zur Abwicklung der Aufgaben nach diesem Bundesgesetz Personen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes dem Personalstand des Bundesministers für Umwelt, Jugend und Familie - Zentralleitung (Umwelt- und Wasserwirtschaftsfonds) angehörten, in einer gemäß § 11 betrauten Abwicklungsstelle tätig werden sollen, kann der Bundesminister für Umwelt, Jugend und Familie auf Wunsch der betroffenen Personen diese für die Dauer von maximal drei Jahren karenzieren.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12136992","since":"1994-01-12","amended_by":"BGBl. Nr. 30/1994"} -->
+<!-- {"label":"§ 37","id":"NOR12138769","since":"1995-08-05","amended_by":"BGBl. Nr. 505/1995"} -->
 
 VII. Abschnitt:
 **Übergangsbestimmungen**
@@ -448,6 +448,7 @@ VII. Abschnitt:
 - c) Stundungen gewähren, Laufzeiten verlängern, Sicherheiten freigeben und Verzugszinsen nachlassen.
 (5) Die nach § 6 Abs. 1 Z 1 aufgebrachten Mittel sind dem Fonds zur Erfüllung seiner Aufgaben gemäß Abs. 1 und 4 insoweit zur Verfügung zu stellen, als seine eigenen Mittel nicht ausreichen. Soweit der Fonds seine Mittel nicht mehr für die Aufgaben gemäß Abs. 1 und 4 benötigt, sind sie an den Bund zu überweisen und den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen.
 (5a) Der Fonds hat dem Bund aus seinem Reinvermögen jeweils Mittel in jenem Ausmaß zur Verfügung zu stellen, die erforderlich sind, um die Sondertranche Siedlungswasserwirtschaft (§ 6 Abs. 2a) mit einem Barwert von 2,3 Milliarden Schilling zu bedecken.
+(5b) Der Fonds ist ermächtigt, vorbereitende wirtschaftliche Analysen für Maßnahmen anzustellen, welche Auswirkungen auf den Finanzstatus zur Folge haben. Die Ermächtigung zur Setzung derartiger Maßnahmen bleibt einer besonderen bundesgesetzlichen Regelung vorbehalten.
 (6) Der Personal- und Sachaufwand des Fonds im Abwicklungszeitraum ist, sofern seine Einnahmen nicht ausreichen, vom Bund zu ersetzen. Bezüglich dieser Mittel ist die Bestimmung gemäß § 3 Abs. 1 UWFG in bezug auf § 2 Abs. 1 Z 6 und 7 UWFG nicht anzuwenden.
 (7) Alle Rechte und Pflichten des Fonds, die auf Grund des Umweltfondsgesetzes, BGBl. Nr. 567/1983 in der Fassung BGBl. Nr. 325/1990, des § 12a WBFG und der §§ 10 bis 12 des Umwelt- und Wasserwirtschaftsfondsgesetzes, BGBl. Nr. 79/1987 in der Fassung BGBl. Nr. 237/1991 (UWFG), entstanden sind, gehen mit Inkrafttreten dieses Bundesgesetzes auf den Bund über. Die Wahrnehmung dieser Aufgaben ist in dem Vertrag gemäß § 11 entsprechend zu regeln.
 (7a) Die vom Fonds rückgestellten Mittel für zugesagte Zuschüsse für den Zweck der betrieblichen Umweltförderung sind dem Bund zu überweisen.
