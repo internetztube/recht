@@ -13,9 +13,9 @@ language_status: "official"
 # Prüfungstaxengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12120049","since":"1976-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR12128713","since":"1999-04-01","amended_by":"BGBl. I Nr. 100/1999"} -->
 
-§ 1. Den Bundesbediensteten und Landeslehrern, die als Prüfer oder Mitglied einer Prüfungskommission bei den in der Anlage I angeführten Prüfungen tätig sind, gebühren hiefür die in der Anlage genannten Entschädigungen.
+§ 1. Den Bundesbediensteten und Landeslehrern, die als Prüfer oder Mitglied einer Prüfungskommission bei den in der Anlage I angeführten Prüfungen tätig sind, gebühren hiefür die in der Anlage genannten Entschädigungen, sofern andere Bundesvorschriften nicht Abweichendes bestimmen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12120050","since":"1976-01-01"} -->
@@ -23,10 +23,10 @@ language_status: "official"
 § 2. Die Bestimmungen des § 1 gelten auch für Personen, die nicht Bundesbedienstete oder Landeslehrer sind, sofern sie eine der in der Anlage genannten Tätigkeiten an öffentlichen Schulen des Bundes oder in Prüfungskommissionen des Bundes ausüben und für diese Prüfungen keine Prüfungsgebühren eingehoben werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12120051","since":"1993-05-01","amended_by":"BGBl. Nr. 517/1993"} -->
+<!-- {"label":"§ 3","id":"NOR12128714","since":"1999-04-01","amended_by":"BGBl. I Nr. 100/1999"} -->
 
 § 3. (1) Die in der Anlage I genannten Entschädigungen gebühren für jeden Prüfungskandidaten; sofern jedoch in der Anlage Prüfungsteile genannt werden, gebührt dem Prüfer die in der Anlage genannte Entschädigung für jeden Prüfungsteil.
-(2) Sofern bei schriftlichen Prüfungen im Rahmen von Externistenprüfungen (§ 42 des Schulunterrichtsgesetzes, BGBl. Nr. 455/1992) bei einer Prüfung nur über den Teilbereich eines Unterrichtsgegenstandes u. ä. Tests verwendet werden und dadurch der Arbeitsaufwand des Prüfers und sonstiger an der Prüfung Beteiligter geringer ist als bei der Durchführung sonstiger schriftlicher Prüfungen, hat der Bundesminister für Unterricht und Kunst generell durch Verordnung oder im Einzelfall die Prüfungsentschädigung im Verhältnis zur Prüfungsentschädigung für Externistenprüfungen gemäß der Anlage I unter Bedachtnahme auf das Verhältnis des Arbeitsumfanges festzusetzen.
+(2) Sofern bei schriftlichen Prüfungen im Rahmen von Externistenprüfungen (§ 42 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, in der Fassung BGBl. I Nr. 98/1999 bzw. § 42 des Schulunterrichtsgesetzes für Berufstätige, BGBl. I Nr. 33/1997, in der Fassung BGBl. I Nr. 99/1999) bei einer Prüfung nur über den Teilbereich eines Unterrichtsgegenstandes u. ä. Tests verwendet werden und dadurch der Arbeitsaufwand des Prüfers und sonstiger an der Prüfung Beteiligter geringer ist als bei der Durchführung sonstiger schriftlicher Prüfungen, hat der Bundesminister für Unterricht und Kunst generell durch Verordnung oder im Einzelfall die Prüfungsentschädigung im Verhältnis zur Prüfungsentschädigung für Externistenprüfungen gemäß der Anlage I unter Bedachtnahme auf das Verhältnis des Arbeitsumfanges festzusetzen.
 (3) Für die in der Anlage I Abschnitt II Z 2 im Rahmen der Fachbereichsarbeit geltenden Entschädigungen gebühren im Falle eines unterbrochenen bzw. nicht zu Ende geführten Betreuungsvorganges
 - a) dem ursprünglich vorgesehenen Prüfer, der
   - – aus Gründen die nicht er zu vertreten hat
@@ -35,6 +35,9 @@ kann, und dem die Betreuung fortsetzenden Prüfer jeweils die in Z 2 lit. a und 
 - b) dem Prüfer, der die Betreuung einer Fachbereichsarbeit deshalb nicht weiterführen kann, weil Schüler diese nicht fortsetzen, die in
   - aa) Z 2 lit. a angeführte Entschädigung voll, wenn zumindest ein Schüler bis zum Abschluß der Fachbereichsarbeit weiterbetreut wird, und im aliquoten Ausmaß (für jeden Monat, in dem eine Betreuung erfolgt, ein Sechstel der Entschädigung), wenn keiner der zu betreuenden Schüler die begonnene Fachbereichsarbeit zu Ende führt und die in
   - bb) Z 2 lit. b angeführte Entschädigung jedenfalls nur im aliquoten Ausmaß.
+(4) Von den in der Anlage I Abschnitt III Z 2a oder 2b bzw. Abschnitt V lit. d sublit. aa Z 3 im Rahmen der Diplom- oder der Abschlussarbeit vorgesehenen Entschädigungen gebühren im Falle eines unterbrochenen bzw. nicht zu Ende geführten Betreuungsvorganges
+- a) dem ursprünglich vorgesehenen Prüfer, der aus Gründen, die nicht er zu vertreten hat, die Betreuungstätigkeit für die Diplom- oder die Abschlussarbeit nicht mehr weiterführen kann, und dem die Betreuung fortsetzenden Prüfer die in Z 2a lit. a oder Z 2b lit. a oder Z 3 lit. a angeführte, jeweils zutreffende Entschädigung im aliquoten Ausmaß entsprechend dem Anteil der tatsächlichen zeitlichen Betreuung,
+- b) dem Prüfer, der die Betreuungstätigkeit für die Diplom- oder die Abschlussarbeit deshalb nicht weiterführen kann, weil Schüler diese nicht fortsetzen, die in Z 2a lit. a oder Z 2b lit. a oder Z 3 lit. a angeführte Entschädigung im aliquoten Ausmaß entsprechend dem Anteil der tatsächlichen zeitlichen Betreuung.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12120052","since":"1976-01-01"} -->
@@ -61,7 +64,7 @@ kann, und dem die Betreuung fortsetzenden Prüfer jeweils die in Z 2 lit. a und 
 § 7. Mit der Vollziehung dieses Bundesgesetzes ist, soweit sie nicht den Ländern obliegt, der Bundesminister für Unterricht und Kunst, hinsichtlich der land- und forstwirtschaftlichen Schulen jedoch der Bundesminister für Land- und Forstwirtschaft betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12127015","since":"1997-03-01","amended_by":"BGBl. I Nr. 35/1997"} -->
+<!-- {"label":"Anl. 1","id":"NOR12128716","since":"1999-04-01","amended_by":"BGBl. I Nr. 100/1999"} -->
 
 Anlage I
 ---------
@@ -265,6 +268,20 @@ Prüfer:
 für den mündlichen Teil ................................ 72,-
 für den schriftlichen, graphischen oder
 praktischen Teil ....................................... 130,-
+2a. Diplomarbeit (§ 34 SchUG bzw. § 33 SchUG-B):
+Prüfer:
+a) für die Betreuung je Schüler
+(bis höchstens fünf Schüler je Prüfer) .......... 1 171 S
+b) für die Korrektur und Beurteilung der Ergebnisse 174 S
+Bei mehreren Prüfern sind die Prüfungstaxen gemäß
+lit. a und b zu teilen.
+2b. Abschlussarbeit (§ 34 SchUG bzw. § 33 SchUG-B):
+Prüfer:
+a) für die Betreuung je Schüler
+(bis höchstens fünf Schüler je Prüfer) .......... 962 S
+b) für die Korrektur und Beurteilung der Ergebnisse 174 S
+Bei mehreren Prüfern sind die Prüfungstaxen gemäß
+lit. a und b zu teilen.
 3. Externistenreifeprüfung (§ 42 SchUG):
 a) Hauptprüfung:
 Vorsitzender ................................... 86,-
@@ -590,6 +607,14 @@ für den praktischen Teil .................... 86,-
 2. Vorprüfung (§§ 34 ff. SchUG):
 Vorsitzender ......................................... 58,-
 Prüfer der (mündlichen) Prüfung ...................... 72,-
+3. Diplomarbeit (§ 34 SchUG bzw. § 33 SchUG-B):
+Prüfer:
+a) für die Betreuung je Schüler
+(bis höchstens fünf Schüler je Prüfer) ....... 1 171 S
+b) für die Korrektur und Beurteilung der
+Ergebnisse ................................... 174 S
+Bei mehreren Prüfern sind die Prüfungstaxen gemäß lit. a
+und b zu teilen.
 bb) Eignungsprüfungen und Einstufungsprüfungen
 (§§ 6 ff., § 3 Abs. 6 und § 26 Abs. 2 SchUG):
 Vorsitzender ................................ 14,-
