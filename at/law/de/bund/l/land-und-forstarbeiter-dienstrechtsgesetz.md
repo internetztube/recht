@@ -997,7 +997,7 @@ Betriebliche Lehrlingsausbildung
 § 92a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12114068","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 93","id":"NOR12117614","since":"1999-07-24","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 8. ABSCHNITT
 Inkrafttreten
@@ -1006,6 +1006,7 @@ Inkrafttreten
 (3) In der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 treten in Kraft:
 - 1. § 94 mit 15. Februar 1997,
 - 2. § 1 Abs. 3, § 4, § 7a samt Überschrift, § 23 Abs. 2 Z 1a, § 28 Abs. 3a, § 29 samt Überschrift, § 48 Abs. 2, § 54 Abs. 1 Z 5 und 6, § 60 samt Überschrift, § 60a, § 60b, § 63 Abs. 4, die §§ 66 und 67 samt Überschriften, § 69 Z 5 bis 7 und die §§ 70 und 70a samt Überschriften mit 1. Juli 1997.
+(4) § 7a Abs. 1 Z 1, §§ 35a bis 35c samt Überschriften, § 37, § 37a samt Überschrift, § 38 Abs. 1 und 3, § 39 samt Überschrift, § 40 Abs. 1, § 41 samt Überschrift, § 42 Abs. 1 bis 4 und 6, § 42a samt Überschrift, § 43 Abs. 1 und 3, § 45 Abs. 2, § 46 Abs. 2a, § 48 Abs. 2, § 54 Abs. 1, § 55 Abs. 1, § 60 und § 61 Abs. 5 bis 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 treten mit 1. Juli 1999 in Kraft. Mit Ablauf des 30. Juni 1999 tritt § 43 Abs. 4 in der bis dahin geltenden Fassung außer Kraft.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12114069","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
