@@ -489,6 +489,17 @@ geschaffenen Exekutionstitels über Unterhaltsbeiträge;
 (Anm.: Abs. 2 bis 7 betreffen andere Rechtsvorschriften)
 (8) Art. IV lit. a (§ 17 Abs. 2 Z 6 RPflG) ist anzuwenden, wenn die Beschwerde nach dem 30. Juni 1996 bei Gericht angebracht wird.
 
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR12160337","since":"1997-09-13"} -->
+
+**Artikel XII**
+**Inkrafttreten, Übergangsbestimmungen**
+(Anm.: aus BGBl. I Nr. 114/1997, zu § 17a, BGBl. Nr. 560/1985)
+(1) Art. I bis X dieses Bundesgesetzes treten, soweit die folgenden Absätze nichts anderes bestimmen, mit 1. Oktober 1997 in Kraft.
+(Anm.: Abs. 2 bis 6 betreffen andere Rechtsvorschriften)
+(7) Art. IV (RpflG) ist auf Verfahren anzuwenden, die nach dem 30. September 1997 eröffnet werden.
+(Anm.: Abs. 8 bis 13 betreffen andere Rechtsvorschriften)
+
 ## Art. 34
 <!-- {"label":"Art. 34","id":"NOR12160266","since":"1992-03-01"} -->
 
