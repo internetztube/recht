@@ -28,6 +28,13 @@ language_status: "official"
 § 11. (1) Die gemäß den §§ 8 bis 10 freiwillig versicherten Personen können vom Versicherungsträger aus der in Betracht kommenden freiwilligen Versicherung ausgeschlossen werden, wenn die hiezu zu entrichtenden Beiträge für mehr als drei aufeinanderfolgende Monate ganz oder teilweise rückständig sind, mit dem Ende des dritten Monates.
 (2) Die Satzung hat zu bestimmen, unter welchen Bedingungen eine Wiederaufnahme in die Weiterversicherung, Familienversicherung und Zusatzversicherung möglich ist.
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR12098480","since":"1986-01-01","amended_by":"BGBl. Nr. 485/1984"} -->
+
+**Höherversicherung**
+§ 13. (1) Personen, die in der Pensionsversicherung nach diesem Bundesgesetz pflicht- oder weiterversichert sind, können sich höherversichern. Werden die Voraussetzungen für die Höherversicherung in mehreren Pensionsversicherungen nach diesem oder einem anderen Bundesgesetz erfüllt, ist die Höherversicherung während eines Kalenderjahres nur in einer Pensionsversicherung zulässig, wobei es dem Versicherten freisteht, für welche der in Betracht kommenden Pensionsversicherungen er sich entscheidet.
+(2) Die Höherversicherung wird durch die Zahlung des Beitrages für die Höherversicherung bewirkt.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12098482","since":"1979-01-01"} -->
 
@@ -441,6 +448,40 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 
 **Höherversicherung**
 § 235. Versicherte, die nach den Bestimmungen des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes Beiträge zur Höherversicherung wirksam entrichtet haben, sind ohne Rücksicht auf ihr Lebensalter berechtigt, Beiträge zur Höherversicherung nach diesem Bundesgesetz zu entrichten. Bei der Anwendung des § 141 sind auch Beiträge zu berücksichtigen, die nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz entrichtet worden sind.
+
+## § 236
+<!-- {"label":"§ 236","id":"NOR12098745","since":"1986-01-01","amended_by":"BGBl. Nr. 485/1984"} -->
+
+**Mindestbeitragsgrundlage**
+§ 236. Bei den in Art. II Abs. 3 der 24. Novelle zum Gewerblichen Selbständigen-Pensionsversicherungsgesetz, BGBl. Nr. 705/1976, bzw. im Art. II Abs. 6 der 5. Novelle zum Gewerblichen Selbständigen-Krankenversicherungsgesetz 1971, BGBl. Nr. 706/1976, bezeichneten Personen gilt abweichend von der Vorschrift des § 25 Abs. 5 als Mindestbeitragsgrundlage
+- a) in der Pensionsversicherung der Betrag von 4 920 S (Anm. 1) bei Versicherten nach Art. II Abs. 1 der 21. Novelle zum Gewerblichen Selbständigen-Pensionsversicherungsgesetz, BGBl. Nr. 32/1973, der Betrag von 2 746 S (Anm. 2),
+- b) in der Krankenversicherung der Betrag von 2 746 S (Anm. 2).
+An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge.
+(___________________
+Anm. 1: gemäß BGBl. Nr. 5/1986 für 1986: 5 122 S
+gemäß BGBl. Nr. 633/1986 für 1987: 5 332 S
+gemäß BGBl. Nr. 691/1987 für 1988: 5 497 S
+gemäß BGBl. Nr. 729/1988 für 1989: 5 640 S
+gemäß BGBl. Nr. 653/1989 für 1990: 5 781 S
+gemäß BGBl. Nr. 792/1990 für 1991: 6 030 S
+gemäß BGBl. Nr. 716/1991 für 1992: 6 362 S
+gemäß BGBl. Nr. 854/1992 für 1993: 6 750 S
+gemäß BGBl. Nr. 889/1993 für 1994: 7 155 S
+gemäß BGBl. Nr. 1026/1994 für 1995: 7 513 S
+gemäß BGBl. Nr. 808/1995 für 1996: 7 836 S
+gemäß BGBl. Nr. 732/1996 für 1997: 8 142 S
+Anm. 2: gemäß BGBl. Nr. 5/1986 für 1986: 2 859 S
+gemäß BGBl. Nr. 633/1986 für 1987: 2 976 S
+gemäß BGBl. Nr. 691/1987 für 1988: 3 068 S
+gemäß BGBl. Nr. 729/1988 für 1989: 3 148 S
+gemäß BGBl. Nr. 653/1989 für 1990: 3 227 S
+gemäß BGBl. Nr. 792/1990 für 1991: 3 366 S
+gemäß BGBl. Nr. 716/1991 für 1992: 3 551 S
+gemäß BGBl. Nr. 854/1992 für 1993: 3 768 S
+gemäß BGBl. Nr. 889/1993 für 1994: 3 994 S
+gemäß BGBl. Nr. 1026/1994 für 1995: 4 194 S
+gemäß BGBl. Nr. 808/1995 für 1996: 4 374 S
+gemäß BGBl. Nr. 732/1996 für 1997: 4 545 S)
 
 ## § 237
 <!-- {"label":"§ 237","id":"NOR12098746","since":"1984-01-01","amended_by":"BGBl. Nr. 591/1983"} -->
