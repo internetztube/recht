@@ -342,9 +342,9 @@ Rechtsstellung der Bewerber und Bewerberinnen
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40048703","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Ausnahmen von der Ausschreibungspflicht
+**Ausnahmen von der Ausschreibungspflicht**
 § 24. Von einer Ausschreibung kann abgesehen werden:
-- 1. bei Ersatzkräften für Bedienstete nach Punkt 4 des Allgemeinen Teiles des Stellenplanes, Anlage III des für das jeweilige Finanzjahr geltenden Bundesfinanzgesetzes,
+- 1. bei Ersatzkräften für Bedienstete nach Punkt 5 des Allgemeinen Teiles des Stellenplanes, Anlage II des für das jeweilige Finanzjahr geltenden Bundesfinanzgesetzes,
 - 2. bei Saisonarbeitskräften,
 - 3. bei sonstigen Tätigkeiten, deren voraussichtliche Dauer sechs Monate nicht überschreitet,
 - 4. bei Teilbeschäftigungen im Ausmaß, von weniger als einem Drittel der für eine Vollbeschäftigung vorgeschriebenen Wochendienstleistung,
