@@ -244,7 +244,7 @@ Fachausschüsse
 (2) Im Falle des Abs. 1 lit. a und e ist § 10 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40053722","since":"2004-11-26","amended_by":"BGBl. I Nr. 76/2004"} -->
+<!-- {"label":"§ 13","id":"NOR40061595","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Zentralausschüsse
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -262,7 +262,7 @@ Zentralausschüsse
   - a) die Bundeslehrer an allgemeinbildenden Schulen und die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
   - b) die Bundeslehrer an berufsbildenden Schulen und Anstalten der Lehrerbildung und der Erzieherbildung mit Ausnahme der lit. c und die Bundeserzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schüler dieser Schulen bestimmt sind,
   - c) die Bundeslehrer an Pädagogischen Akademien, Berufspädagogischen Akademien, Pädagogischen Instituten, land- und forstwirtschaftlichen Berufspädagogischen Akademien und Berufspädagogischen Instituten nach dem Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, sowie an Religionspädagogischen Akademien und Religionspädagogischen Instituten im Sinne des § 14 Abs. 2 des Privatschulgesetzes, BGBl. Nr. 244/1962,
-  - d) die beim Bundesministerium für Bildung, Wissenschaft und Kultur und den nachgeordneten Dienststellen im Bereich Bildung und Kultur verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrer und Bundeserzieher, sowie Beamte an den Bundesmuseen und der Nationalbibliothek
+  - d) die beim Bundesministerium für Bildung, Wissenschaft und Kultur und den nachgeordneten Dienststellen im Bereich Bildung und Kultur verwendeten Bundesbediensteten, ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrer und Bundeserzieher, sowie Beamte an den Bundesmuseen und der Österreichischen Nationalbibliothek
   - e) die Universitätslehrerinnen und Universitätslehrer der Ämter der Universitäten,
   - f) Bedienstete der Ämter der Universitäten mit Ausnahme der Universitätslehrerinnen und Universitätslehrer, Bedienstete an den nachgeordneten Dienststellen im Bereich Wissenschaft sowie Bundesbedienstete an den wissenschaftlichen Anstalten (mit Ausnahme der Bundesmuseen und der Österreichischen Nationalbibliothek).
 - 4. (Anm.: aufgehoben durch BGBl. I Nr. 76/2004)
@@ -311,16 +311,16 @@ Zentralausschüsse
 - b) anläßlich der Wahl der Dienststellenausschüsse die Leiter jener Dienststellen, bei denen der Dienststellenausschuß errichtet ist, anläßlich der Wahl der Fachausschüsse die Leiter jener Dienststellen, bei denen die Fachausschüsse errichtet sind, und anläßlich der Wahl der Zentralausschüsse die Leiter jener Dienststellen, bei denen die Zentralausschüsse errichtet sind, sowie die ständigen Vertreter dieser Dienststellenleiter, weiters Bedienstete, die als Repräsentanten der Dienstbehörde (des Dienstgebers) gegenüber den Dienststellenangehörigen fungieren (Personalreferenten), alle diese, soweit sie maßgebenden Einfluß auf Personalangelegenheiten haben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40053723","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
+<!-- {"label":"§ 16","id":"NOR40061596","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Wahlausschüsse
+**Wahlausschüsse**
 § 16. (1) Vor jeder Wahl eines Dienststellenausschusses ist bei der Dienststelle ein Dienststellenwahlausschuß zu bilden.
 (2) Der Dienststellenwahlausschuß besteht aus drei, fünf oder sieben Mitgliedern. Die Zahl der Mitglieder ist unter Berücksichtigung der Zahl der vom Dienststellenausschuß vertretenen Bediensteten durch Verordnung zu bestimmen. Für jedes Mitglied ist ein Ersatzmitglied zu bestellen, das das Mitglied im Verhinderungsfalle vertritt.
 (3) Die Mitglieder des Dienststellenwahlausschusses sind vom Dienststellenausschuß zu bestellen. Bei der Bestellung der Mitglieder des Dienststellenwahlausschusses ist das Stärkeverhältnis der im Dienststellenausschuß vertretenen Wählergruppen zu berücksichtigen. Die Auswahl der zu bestellenden Bediensteten obliegt jeweils jenen Mitgliedern des Dienststellenausschusses, deren Wählergruppe zu berücksichtigen ist.
 (4) Die Mitglieder des Dienststellenwahlausschusses müssen zum Dienststellenausschuß wählbar sein. Ein Bediensteter darf nur einem Wahlausschuß angehören. Der Dienststellenwahlausschuß hat aus seiner Mitte den Vorsitzenden, dessen Stellvertreter und den (die) Schriftführer zu wählen; die Bestimmung des § 22 Abs. 1 letzte drei Sätze findet sinngemäß Anwendung. Die Tätigkeit des Dienststellenwahlausschusses endet im Zeitpunkte des ersten Zusammentrittes des an seine Stelle tretenden neu bestellten Dienststellenwahlausschusses.
 (5) Jede für die Wahl des Dienststellen(Fach-, Zentral)ausschusses kandidierende Wählergruppe hat das Recht auf Entsendung einer Vertrauensperson (Wahlzeuge) in den Dienststellenwahlausschuß. Die Wahlzeugen müssen zum Dienststellen(Fach-, Zentral)ausschuß wählbar sein. Sie sind berechtigt, an den Sitzungen des Dienststellenwahlausschusses ohne Stimmrecht teilzunehmen.
 (6) Die Namen der Mitglieder der Wahlausschüsse sind öffentlich, jedenfalls aber durch Anschlag an der Amtstafel jener Dienststelle, bei der die Wahl stattfindet, von dem Ausschuß kundzumachen, dem die Bestellung des Wahlausschusses obliegt. § 22 Abs. 2 bis 4 findet mit der Maßgabe sinngemäße Anwendung, daß die erste Sitzung des Dienststellenwahlausschusses von seinem an Lebensjahren ältesten Mitglied, im Falle der Verhinderung oder Säumigkeit dieses Mitgliedes vom jeweils nächstältesten Mitglied, spätestens zwei Wochen nach der Bestellung des Wahlausschusses einzuberufen ist.
-(7) Wenn es aus organisatorischen Gründen erforderlich ist, kann der Dienststellenausschuss für größere Dienststellen, vor allem für solche mit Aussenstellen, in sinngemäßer Anwendung der Abs. 1 bis 6 neben der Dienststellenwahlkommission auch Sprengelwahlkommissionen bestellen. § 23 Abs. 3 ist anzuwenden. Für Bundesbedienstete, die nicht an einer Dienststelle des Bundes verwendet werden und nur für die Wahl des Zentralausschusses wahlberechtigt sind, können Sprengelwahlkommissionen an der Einrichtung, der sie zur dauernden Dienstleistung zugewiesen sind, bestellt werden.
+(7) Wenn es aus organisatorischen Gründen erforderlich ist, kann der Dienststellenausschuss für größere Dienststellen, vor allem für solche mit Aussenstellen, in sinngemäßer Anwendung der Abs. 1 bis 6 neben dem Dienststellenwahlausschuss auch Sprengelwahlkommissionen bestellen. § 23 Abs. 3 ist anzuwenden. Für Bundesbedienstete, die nicht an einer Dienststelle des Bundes verwendet werden und nur für die Wahl des Zentralausschusses wahlberechtigt sind, können Sprengelwahlkommissionen an der Einrichtung, der sie zur dauernden Dienstleistung zugewiesen sind, bestellt werden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12095284","since":"1967-04-14"} -->
@@ -663,7 +663,7 @@ Schlußbestimmungen
 § 44a. Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke umfassen Frauen und Männer gleichermaßen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40053726","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
+<!-- {"label":"§ 45","id":"NOR40061597","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -705,6 +705,7 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 - 4. Die Aufhebung des Abschnittes IIa sowie des Art. XI des Bundesgesetzes BGBl. Nr. 148/1988 mit 1. Jänner 2004.
 (24) § 11 Abs. 1 Z 7 und die Aufhebung des § 13 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2004 treten mit 1. Mai 2004 in Kraft. Die in diesem Zeitpunkt bestehenden Organe der Personalvertretung für die Bediensteten der Finanzverwaltung haben ihre Tätigkeit bis zum Ablauf der gesetzlichen Tätigkeitsdauer der Personalvertretungsorgane nach diesem Bundesgesetz weiterhin auszuüben. Ihre Rechte und Pflichten bestimmen sich nach diesem Bundesgesetz. § 1 Abs. 2 Z 4, § 11 Abs. 1, § 13 Abs. 1 Z 3 lit. d und f, § 16 Abs. 7, § 20 Abs. 3 zweiter und dritter Satz und § 44a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2004 ist erstmals auf die Vorbereitung und Durchführung der Wahl für die nächste gesetzliche Tätigkeitsperiode anzuwenden.
 (25) § 29 Abs. 2 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 tritt mit 1. Mai 2004 in Kraft.
+(26) § 9 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 tritt mit 1. Jänner 2005 in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40053727","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
