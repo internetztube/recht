@@ -238,7 +238,7 @@ Ergänzungszulage aus Anlaß einer Überstellung
 (4) Ist jedoch in der neuen Verwendungsgruppe die Summe aus Gehalt und ruhegenußfähigen Zulagen unter Einschluß der Ergänzungszulage nach Abs. 3 und der im Abs. 3 Z 1 bis 4 genannten Zulagen höher als der sich aus den Abs. 1 und 2 ergebende Vergleichsbezug unter Einschluß allfälliger im Abs. 3 Z 1 bis 4 genannten Zulagen, so vermindert sich die Ergänzungszulage um den Differenzbetrag zwischen diesen beiden Vergleichsbezügen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12114548","since":"1997-08-20","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 13","id":"NOR12114549","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Kürzung und Entfall der Bezüge
 § 13. (1) Ist der Beamte suspendiert und sein Monatsbezug aus diesem Anlaß gekürzt worden, so wird die Kürzung endgültig, wenn
@@ -347,7 +347,7 @@ gebühren dem Beamten abweichend vom § 15 Abs. 2 bis 5 keine pauschalierten Neb
 (2) Sonstige pauschalierte Nebengebühren gebühren in dem Ausmaß, das sich bei Anwendung des § 15 Abs. 2 bis 5 durch die auf Grund der Herabsetzung der Wochendienstzeit oder der Teilzeitbeschäftigung geänderten Verhältnisse ergibt. Die sich daraus ergebende Verringerung solcher pauschalierter Nebengebühren wird abweichend vom § 15 Abs. 6 für den Zeitraum wirksam, für den die Maßnahme nach Abs. 1 Z 1 oder 2 gilt.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12113892","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 16","id":"NOR12114552","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Überstundenvergütung
 § 16. (1) Dem Beamten gebührt für Überstunden, die
@@ -361,32 +361,30 @@ eine Überstundenvergütung.
 (4) Der Überstundenzuschlag beträgt
 - 1. für Überstunden außerhalb der Nachtzeit 50% und
 - 2. für Überstunden während der Nachtzeit (22.00 bis 6.00 Uhr) 100% der Grundvergütung.
-(5) In den Fällen des § 49 Abs. 2 Z 3 BDG 1979 beträgt der Überstundenzuschlag für Überstunden, die in der Zeit vom 1. Jänner 1993 bis zum 31. Dezember 1994 geleistet werden, abweichend vom Abs. 4
-- 1. für Überstunden außerhalb der Nachtzeit 25% und
-- 2. für Überstunden während der Nachtzeit 50% der Grundvergütung.
-(6) Die Überstundenvergütung gebührt bereits vor Ablauf der im § 49 Abs. 4 BDG 1979 angeführten Frist, wenn feststeht, daß ein Freizeitausgleich bis zum Ablauf dieser Frist nicht möglich sein wird und eine Fristerstreckung mangels Zustimmung des Beamten nicht in Betracht kommt.
-(7) Abrechnungszeitraum für die Überstundenvergütung ist der Kalendermonat. Die im Kalendermonat geleisteten Überstunden sind zusammenzuzählen. Für Bruchteile von Überstunden, die sich dabei ergeben, gebührt dem Beamten der verhältnismäßige Teil der Überstundenvergütung.
-(8) Die Teilnahme an Empfängen und gesellschaftlichen Veranstaltungen begründet, auch wenn sie dienstlich notwendig ist, weder einen Anspruch auf Freizeitausgleich noch einen Anspruch auf Überstundenvergütung.
-(9) Die Abs. 1 bis 8 sind auf zusätzliche Dienstleistungen im Sinne des § 50c Abs. 3 BDG 1979, des § 23 Abs. 6 MSchG und des § 10 Abs. 9 EKUG mit der Maßgabe anzuwenden, daß der Überstundenzuschlag nur für Zeiten gebührt, mit denen der Beamte die volle Wochendienstzeit überschreitet. Werden in einem solchen Fall Dienstleistungen erbracht, die mit verschieden hohen Überstundenzuschlägen abzugelten wären, so sind jene als Überstunden im Sinne des ersten Satzes abzugelten, für die die höheren Überstundenzuschläge gebühren.
+(5) Die Überstundenvergütung gebührt bereits vor Ablauf der im § 49 Abs. 3 BDG 1979 angeführten Frist, wenn feststeht, daß ein Freizeitausgleich bis zum Ablauf dieser Frist nicht möglich sein wird und eine Fristerstreckung mangels Zustimmung des Beamten nicht in Betracht kommt.
+(6) Abrechnungszeitraum für die Überstundenvergütung ist der Kalendermonat. Die im Kalendermonat geleisteten Überstunden sind zusammenzuzählen. Für Bruchteile von Überstunden, die sich dabei ergeben, gebührt dem Beamten der verhältnismäßige Teil der Überstundenvergütung.
+(7) Die Teilnahme an Empfängen und gesellschaftlichen Veranstaltungen begründet, auch wenn sie dienstlich notwendig ist, weder einen Anspruch auf Freizeitausgleich noch einen Anspruch auf Überstundenvergütung.
+(8) Die Abs. 1 bis 7 sind auf zusätzliche Dienstleistungen im Sinne des § 50c Abs. 3 BDG 1979, des § 23 Abs. 6 MSchG und des § 10 Abs. 9 EKUG mit der Maßgabe anzuwenden, daß der Überstundenzuschlag nur für Zeiten gebührt, mit denen der Beamte die volle Wochendienstzeit überschreitet. Werden in einem solchen Fall Dienstleistungen erbracht, die mit verschieden hohen Überstundenzuschlägen abzugelten wären, so sind jene als Überstunden im Sinne des ersten Satzes abzugelten, für die die höheren Überstundenzuschläge gebühren.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR12113885","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 16a","id":"NOR12114553","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Pauschalvergütung für verlängerten Dienstplan
 § 16a. (1) Beamten, für die ein Dienstplan gemäß § 48 Abs. 6 des Beamten-Dienstrechtsgesetz 1979 gilt, gebührt für die über die im § 48 Abs. 2 des Beamten-Dienstrechtsgesetzes 1979 angeführte Wochendienstzeit hinausgehende, in den Dienstplan fallende Zeit, eine monatliche Pauschalvergütung.
 (2) Bei der Festsetzung der Pauschalvergütung ist auf das Ausmaß und die Intensität der Inanspruchnahme Bedacht zu nehmen. Eine einheitliche Festsetzung der Höhe der Pauschalvergütung für Beamte gleicher Verwendungsgruppen ist zulässig.
 (3) Die Festsetzung der Pauschalvergütung bedarf der Zustimmung des Bundesministers für Finanzen.
 (4) Auf die Pauschalvergütung ist § 15 Abs. 2 letzter Satz und Abs. 3 bis 6 anzuwenden.
+(5) Erfüllt ein Beamter im Bereich des Bundesministeriums für Landesverteidigung innerhalb desselben Monats die Voraussetzung für die Pauschalvergütung einer bestimmten Höhe nicht für den gesamten Kalendermonat, so entfällt auf jeden Kalendertag ein Dreißigstel der entsprechenden Pauschalvergütung. In diesem Fall gilt § 15 Abs. 6 zweiter Satz nicht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12106683","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 17","id":"NOR12114554","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Sonn- und Feiertagsvergütung (Sonn- und Feiertagszulage)
 § 17. (1) Soweit im Abs. 4 nichts anderes bestimmt ist, gebührt dem Beamten für jede Stunde der Dienstleistung an einem Sonntag oder gesetzlichen Feiertag an Stelle der Überstundenvergütung nach § 16 eine Sonn- und Feiertagsvergütung.
 (2) Die Sonn- und Feiertagsvergütung besteht aus der Grundvergütung nach § 16 Abs. 3 und einem Zuschlag. Der Zuschlag beträgt für Dienstleistungen bis einschließlich der achten Stunde 100 vH und ab der neunten Stunde 200 vH der Grundvergütung.
 (3) Ist bei Schicht- oder Wechseldienst regelmäßig an Sonn- und Feiertagen Dienst zu leisten und wird der Beamte turnusweise zu solchen Sonn- und Feiertagsdiensten unter Gewährung einer entsprechenden Ersatzruhezeit eingeteilt, so gilt der Dienst an dem Sonn- und Feiertag als Werktagsdienst; wird der Beamte während der Ersatzruhezeit zur Dienstleistung herangezogen, so gilt dieser Dienst als Sonntagsdienst.
 (4) Dem unter Abs. 3 fallenden Beamten, der an einem Sonntag oder gesetzlichen Feiertag Dienst leistet, gebührt für jede Stunde einer solchen Dienstleistung eine Sonn- oder Feiertagszulage im Ausmaß von 1,5 vT des Gehaltes der Gehaltsstufe 2 der Dienstklasse V zuzüglich einer allfälligen Teuerungszulage.
-(5) § 16 Abs. 7 bis 9 ist anzuwenden.
+(5) § 16 Abs. 6 bis 8 ist anzuwenden.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR12113886","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
@@ -502,7 +500,7 @@ Vergütung nach § 23 des Volksgruppengesetzes
 (5) Die Abs. 1 bis 4 sind auf Beamte, die eine Dienstzulage gemäß § 59a Abs. 2 beziehen, und auf Beamte, die die Sprache einer Volksgruppe im Sinne des Abs. 1 ausschließlich in ihrer Eigenschaft als hiefür bestellter Dolmetscher oder Übersetzer verwenden, nicht anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12113893","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 21","id":"NOR12114555","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Besoldung der im Ausland verwendeten Beamten
 § 21. (1) Dem Beamten gebührt, solange er seinen Dienstort im Ausland hat und dort wohnen muß,
@@ -522,10 +520,7 @@ Die Bundesregierung kann die Bemessung durch Verordnung näher regeln.
 - 1. verbleibt er im ausländischen Dienst- und Wohnort, so gebührt die Auslandsverwendungszulage in dem Ausmaß, das sich durch die auf Grund der Abwesenheit vom Dienst geänderten Verhältnisse ergibt, oder
 - 2. hält er sich nicht im ausländischen Dienst- und Wohnort auf, so ruhen die Kaufkraftausgleichszulage und die Auslandsverwendungszulage;
 diese Änderung wird mit dem auf den Ablauf dieser Frist folgenden Tag bis zum letzten Tag der Abwesenheit wirksam.
-(6) Während
-- 1. einer Herabsetzung der regelmäßigen Wochendienstzeit des Beamten nach den §§ 50a oder 50b BDG 1979 oder
-- 2. einer Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG
-gebührt die Auslandsverwendungszulage dem Beamten in dem Ausmaß, das dem Anteil der herabgesetzten Wochendienstzeit an der für eine Vollbeschäftigung vorgesehenen Dienstzeit entspricht. Diese Verminderung wird für den Zeitraum wirksam, für den die Maßnahme nach den Z 1 und 2 gilt.
+(6) Die Auslandsverwendungszulage gebührt dem Beamten in jenem Ausmaß, das seinem Beschäftigungsausmaß entspricht. Eine Verminderung der Auslandsverwendungszulage ist für den Zeitraum wirksam, für den die regelmäßige Wochendienstzeit herabgesetzt ist.
 (7) Neu zu bemessen sind
 - 1. die Kaufkraftausgleichszulage
   - a) mit dem auf eine wesentliche Änderung des Kaufkraftverhältnisses nach Abs. 2 folgenden Monatsersten oder, wenn die Änderung mit einem Monatsersten erfolgt, mit diesem Tag oder
@@ -593,7 +588,7 @@ Sachleistungen
 (3) und (4) (Anm.: Aufgehoben durch BGBl. Nr. 387/1986 Art. I Z 3)
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR12116718","since":"1998-04-01","amended_by":"BGBl. I Nr. 6/1999"} -->
+<!-- {"label":"§ 24a","id":"NOR12117387","since":"1998-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Vergütung für Dienst- und Naturalwohnungen
 § 24a. (1) Der Beamte hat für eine Wohnung oder eine sonstige Räumlichkeit, die ihm nach § 80 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen überlassen oder zugewiesen worden ist, eine monatliche Vergütung zu leisten. Die Vergütung besteht aus der Grundvergütung und den auf die Wohnung oder die sonstige Räumlichkeit entfallenden Anteilen an den Betriebskosten und den öffentlichen Abgaben sowie an den Nebenkosten.
@@ -1028,12 +1023,12 @@ verwendet, so sind auf die Abgeltung des höherwertigen Arbeitsplatzes statt der
 - 2. vermindert sich im Falle des Abs. 2 der zu berücksichtigende Zeitraum um zwei Jahre.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"NOR12110166","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 40a","id":"NOR12114566","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Exekutivdienstliche Tätigkeiten
-§ 40a. (1) Dem Beamten des Höheren Dienstes bei den Bundespolizeibehörden und bei den Sicherheitsdirektionen gebührt,
+§ 40a. (1) Dem Beamten des Höheren Dienstes bei den Bundespolizeibehörden und bei den Sicherheitsdirektionen sowie dem Beamten des rechtskundigen Dienstes beim Bundesministerium für Inneres, welcher gemäß § 5 Abs. 2 Z 5 des Sicherheitspolizeigesetzes (SPG), BGBl. Nr. 566/1991, zur Ausübung unmittelbarer Befehls- und Zwangsgewalt ermächtigt ist, gebührt,
 - 1. solange er im Exekutivdienst oder im wissenschaftlichen oder amtsärztlichen Dienst verwendet wird oder mit Aufgaben der Wirtschaftspolizei betraut ist,
-- 2. wenn er infolge eines in seinem Dienst erlittenen Dienstunfalles nicht mehr in diesen, Dienst verwendet werden kann,
+- 2. wenn er infolge eines in seinem Dienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann,
 eine Exekutivdienstzulage von 1 043 S. Die Exekutivdienstzulage gebührt auch den Beamten des Höheren Dienstes an Justizanstalten.
 (2) Von der Exekutivdienstzulage und dem der Exekutivdienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 (3) Für die mit der dienstplanmäßigen Tätigkeit verbundene besondere Gefährdung gebührt
@@ -3130,7 +3125,7 @@ Berücksichtigung von Karenzurlauben für die Vorrückung
 § 112b. Auf Karenzurlaube, die vor dem 1. Mai 1995 angetreten worden sind, ist § 10 in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden.
 
 ## § 112c
-<!-- {"label":"§ 112c","id":"NOR12114596","since":"1998-04-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 112c","id":"NOR12117422","since":"1998-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Vergütung für Dienst- und Naturalwohnungen
 § 112c. (1) Grundvergütungen, die vor dem 1. Jänner 1987 für Dienst- oder Naturalwohnungen (nicht jedoch für die im § 24b Abs. 6 genannten Dienstwohnungen) mit rechtskräftigem Bescheid festgelegt worden sind, bleiben unverändert.
@@ -3142,12 +3137,12 @@ Vergütung für Dienst- und Naturalwohnungen
 vorgesehene Wertsicherung.
 
 ## § 112d
-<!-- {"label":"§ 112d","id":"NOR12114598","since":"1998-04-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 112d","id":"NOR12114599","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 § 112d. Solange es militärische Rücksichten erfordern, ist bei vom Bund gemieteten Wohnungen abweichend vom § 24a Abs. 2 Z 1 und Abs. 4 als Bemessungsgrundlage für die Grundvergütung der gemittelte Wert jener Hauptmietzinse heranzuziehen, die der Bund jeweils bei Neuvermietung von im Eigentum des Bundes stehenden Wohnungen erster und zweiter Qualität üblicherweise erhalten würde.
 
 ## § 112e
-<!-- {"label":"§ 112e","id":"NOR12114600","since":"1998-04-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 112e","id":"NOR12114601","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 § 112e. (1) Für eine im Ausland gelegene Dienstwohnung oder sonstige Räumlichkeit, die einem bei einer österreichischen Dienststelle im Ausland verwendeten Beamten überlassen oder zugewiesen worden ist, sind die Grundvergütung, die Anteile an den Betriebskosten und an den öffentlichen Abgaben sowie an den Nebenkosten nach Maßgabe der folgenden Absätze festzusetzen.
 (2) Die Bemessungsgrundlage für die Grundvergütung ist abweichend vom § 24a Abs. 2 und 4 jener Betrag, der sich aus
@@ -3172,7 +3167,7 @@ bestimmt.
 - 3. Für einen Beamten, dessen Monatsbezug mehr als 90 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung, aber höchstens 100 vH dieses Gehaltes ausmacht, darf die Grundvergütung für die Dienst- oder Naturalwohnung 25 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung nicht übersteigen.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40031186","since":"1998-06-17","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 113","id":"NOR40031187","since":"1998-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 § 113. (1) Wurde ein früheres Bundesdienstverhältnis des Beamten wegen Ausgliederung der Einrichtung, an der er tätig war, aus dem Bund beendet und hat der Beamte im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
 (2) Eine Berücksichtigung nach Abs. 1 ist ausgeschlossen, wenn
