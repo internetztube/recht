@@ -95,7 +95,7 @@ ZIVILRECHTLICHE UND STRAFRECHTLICHE BESTIMMUNGEN
 (5) § 58 des Markenschutzgesetzes 1970, BGBl. Nr. 260, in der jeweils geltenden Fassung, ist hinsichtlich der in den Abs. 1 und 3 genannten Kennzeichen sinngemäß anzuwenden.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR12036638","since":"1993-04-03","amended_by":"BGBl. Nr. 227/1993"} -->
+<!-- {"label":"§ 9a","id":"NOR40023665","since":"2002-01-01"} -->
 
 **Zugaben**
 § 9a. (1) Wer im geschäftlichen Verkehr zu Zwecken des Wettbewerbs
@@ -110,7 +110,7 @@ kann auf Unterlassung und Schadenersatz in Anspruch genommen werden. Dies gilt a
 - 5. in einem bestimmten oder auf bestimmte Art zu berechnenden Geldbetrag, der der Ware nicht beigefügt ist,
 - 6. in einer bestimmten oder lediglich nach Bruchteilen zu berechnenden Menge derselben Ware,
 - 7. in der Erteilung von Auskünften oder Ratschlägen oder
-- 8. in der Einräumung einer Teilnahmemöglichkeit an einem Preisausschreiben (Gewinnspiel), bei dem der sich aus dem Gesamtwert der ausgespielten Preise im Verhältnis zur Zahl der ausgegebenen Teilnahmekarten (Lose) ergebende Wert der einzelnen Teilnahmekarte 5 S und der Gesamtwert der ausgespielten Preise 300 000 S nicht überschreitet; dies kann nur mittels eigener Teilnahmekarten erfolgen.
+- 8. in der Einräumung einer Teilnahmemöglichkeit an einem Preisausschreiben (Gewinnspiel), bei dem der sich aus dem Gesamtwert der ausgespielten Preise im Verhältnis zur Zahl der ausgegebenen Teilnahmekarten (Lose) ergebende Wert der einzelnen Teilnahmekarte 0,36 € und der Gesamtwert der ausgespielten Preise 21 600 € nicht überschreitet; dies kann nur mittels eigener Teilnahmekarten erfolgen.
 Z 8 gilt nicht für Zugaben zu periodischen Druckwerken.
 
 ## § 9c
@@ -257,25 +257,25 @@ VERWALTUNGSRECHTLICHE BESTIMMUNGEN
 § 28a. Es ist verboten, im geschäftlichen Verkehr zu Zwecken des Wettbewerbs für Eintragungen in Verzeichnisse, wie etwa Branchen-, Telefon- oder ähnliche Register, mit Zahlscheinen, Erlagscheinen, Rechnungen, Korrekturangeboten oder ähnlichem zu werben oder diese Eintragungen auf solche Art unmittelbar anzubieten, ohne entsprechend unmißverständlich und auch graphisch deutlich darauf hinzuweisen, daß es sich lediglich um ein Vertragsanbot handelt.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12041222","since":"2000-04-01","amended_by":"BGBl. I Nr. 185/1999"} -->
+<!-- {"label":"§ 29","id":"NOR40023666","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 § 29. (1) Es ist untersagt, im geschäftlichen Verkehr durch Zusenden von Einladungen, Berechtigungsscheinen u. dgl. oder überhaupt durch schriftliche Mitteilungen, die für einen größeren Kreis von Personen bestimmt sind, zum Abschluß der in den §§ 27 und 28 verbotenen Verträge aufzufordern.
-(2) Wer diesem Verbot oder den in den §§ 27, 28 und 28a ausgesprochenen Verboten zuwiderhandelt, begeht - sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Handlung erfüllt - eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 40 000 S zu bestrafen.
+(2) Wer diesem Verbot oder den in den §§ 27, 28 und 28a ausgesprochenen Verboten zuwiderhandelt, begeht sofern die Tat nicht den Tatbestand einer gerichtlich strafbaren Handlung erfüllt eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 900 € zu bestrafen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12036003","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
+<!-- {"label":"§ 30","id":"NOR40023667","since":"2002-01-01"} -->
 
-2. Verbot des Hinweises auf eine Konkursmasse beim Verkauf von Waren
+**2. Verbot des Hinweises auf eine Konkursmasse beim Verkauf von Waren**
 § 30. (1) Wird in öffentlichen Bekanntmachungen oder in Mitteilungen, die für einen größeren Kreis von Personen bestimmt sind, der Verkauf von Waren angekündigt, die aus einer Konkursmasse stammen, aber nicht mehr zum Bestand der Konkursmasse gehören, so ist dabei jede Bezugnahme auf die Herkunft der Ware aus einer Konkursmasse verboten.
-(2) Wer diesem Verbot zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 40 000 S zu bestrafen.
+(2) Wer diesem Verbot zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 900 € zu bestrafen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12036004","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
+<!-- {"label":"§ 31","id":"NOR40023668","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 3. Anmaßung von Auszeichnungen und Vorrechten
 § 31. (1) Es ist untersagt, beim Betrieb eines Unternehmens dem Inhaber oder dem Unternehmen eine ihnen nicht zustehende Auszeichnung beizulegen oder fälschlich den Besitz einer von einer Behörde anerkannten oder verliehenen Befähigung, Befugnis oder Berechtigung zuzuschreiben oder eine Auszeichnung oder eine auf eines der erwähnten Vorrechte hinweisende Bezeichnung in einer Weise zu gebrauchen, die zur Täuschung über den Anlaß oder Grund der Verleihung der Auszeichnung oder über den Umfang des Vorrechts geeignet ist.
 (2) Mit Verordnung können Vorschriften darüber erlassen werden, welche Auszeichnungen und welche die im Abs. 1 angeführten Vorrechte betreffenden Bezeichnungen beim Betrieb eines Unternehmens geführt werden dürfen und in welcher Art und Weise der gestattete Gebrauch zulässig ist.
-(3) Wer dem im Abs. 1 ausgesprochenen Verbot und den Vorschriften der auf Grund des Abs. 2 erlassenen Verordnungen zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 40 000 S zu bestrafen.
+(3) Wer dem im Abs. 1 ausgesprochenen Verbot und den Vorschriften der auf Grund des Abs. 2 erlassenen Verordnungen zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 900 € zu bestrafen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40009466","since":"2000-09-01","amended_by":"BGBl. I Nr. 55/2000"} -->
@@ -304,11 +304,11 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (6) Die Abs. 1, 3 und 5 sind auf Lebensmittel, Verzehrprodukte und Zusatzstoffe nur insoweit anzuwenden, als durch Verordnung angeordnet werden kann, daß diese Waren nur in vorgeschriebenen Mengeneinheiten oder nur unter Ersichtlichmachung des Preises in Beziehung auf bestimmte Gewichts- oder Mengeneinheiten feilgehalten oder sonst in Verkehr gesetzt werden dürfen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12036006","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
+<!-- {"label":"§ 33","id":"NOR40023669","since":"2002-01-01","amended_by":"BGBl. I Nr. 136/2001"} -->
 
-§ 33. (1) Wer den Vorschriften einer auf Grund des § 32 erlassenen Verordnung zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 40 000 S zu bestrafen.
-(2) Im Fall der Bestrafung wegen Verstoßes gegen eine nach § 32 erlassene Kennzeichnungsverordnung ist auf Anbringung der fehlenden vorschriftsmäßigen Kennzeichnung auf den der Verfügung des Bestraften unterliegenden Gegenständen, gegebenenfalls unter Beseitigung der vorhandenen unrichtigen oder vorschriftswidrigen Kennzeichnung oder nach Erfordernis der diese tragenden Umhüllung oder Verpackung, oder, wenn eines oder das andere nicht möglich ist, auf den Verfall dieser Gegenstände zu erkennen. (BGBl. Nr. 120/1980, Art. I Z 14)
-(3) Wenn einer nach § 32 Abs. 5 erlassenen Verordnung zuwidergehandelt wurde, ist im Fall der Bestrafung die Beseitigung der unrichtigen oder vorschriftswidrigen oder die Anbringung der fehlenden vorschriftsmäßigen Bezeichnung der der Verfügung des Bestraften unterliegenden Gegenstände oder, wenn dies nicht möglich ist, deren Verfall anzuordnen. (BGBl. Nr. 120/1980, Art. I Z 14)
+§ 33. (1) Wer den Vorschriften einer auf Grund des § 32 erlassenen Verordnung zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 900 € zu bestrafen.
+(2) Im Fall der Bestrafung wegen Verstoßes gegen eine nach § 32 erlassene Kennzeichnungsverordnung ist auf Anbringung der fehlenden vorschriftsmäßigen Kennzeichnung auf den der Verfügung des Bestraften unterliegenden Gegenständen, gegebenenfalls unter Beseitigung der vorhandenen unrichtigen oder vorschriftswidrigen Kennzeichnung oder nach Erfordernis der diese tragenden Umhüllung oder Verpackung, oder, wenn eines oder das andere nicht möglich ist, auf den Verfall dieser Gegenstände zu erkennen.
+(3) Wenn einer nach § 32 Abs. 5 erlassenen Verordnung zuwidergehandelt wurde, ist im Fall der Bestrafung die Beseitigung der unrichtigen oder vorschriftswidrigen oder die Anbringung der fehlenden vorschriftsmäßigen Bezeichnung der der Verfügung des Bestraften unterliegenden Gegenstände oder, wenn dies nicht möglich ist, deren Verfall anzuordnen.
 (4) Zur Sicherung dieser Maßregeln, die auf Kosten des Verurteilten zu vollziehen sind, kann die Bezirksverwaltungsbehörde schon während des Verfahrens die Beschlagnahme der Gegenstände verfügen, durch deren den Anordnungen der Verordnung nicht entsprechende Beschaffenheit die Übertretung begangen wurde.
 (5) Ist die Verfolgung oder Verurteilung einer bestimmten Person nicht zulässig oder nicht ausführbar, so können die nach den Abs. 2 bis 4 zulässigen Verfügungen hinsichtlich der für den geschäftlichen Verkehr bestimmten Gegenstände selbständig getroffen werden. Gegen die Verfügung, die allen Beteiligten bekanntzugeben ist, steht jedem Beteiligten die Beschwerde zu.
 (6) Einer gegen die Beschlagnahme (Abs. 4 oder 5) erhobenen Beschwerde kommt keine aufschiebende Wirkung zu.
@@ -359,9 +359,9 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (4) Die Abs. 1 bis 3 gelten sinngemäß auch dann, wenn jemand den Ausverkauf ohne Bewilligung ankündigt. Die betreffende Gewerbeberechtigung endigt hiebei mit der tatsächlichen Beendigung der Ankündigung des Ausverkaufes; die Bezirksverwaltungsbehörde hat diese Endigung mit Bescheid festzustellen.
 
 ## § 33f
-<!-- {"label":"§ 33f","id":"NOR12036012","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
+<!-- {"label":"§ 33f","id":"NOR40023670","since":"2002-01-01"} -->
 
-§ 33f. Wer den Bestimmungen der §§ 33b, 33d Abs. 1 bis 3 und 33e Abs. 1, 3 und 4 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 40 000 S zu bestrafen. Bei Übertretungen des § 33d Abs. 3 ist zusätzlich die Strafe des Verfalls der nachgeschobenen Waren auszusprechen.
+§ 33f. Wer den Bestimmungen der §§ 33b, 33d Abs. 1 bis 3 und 33e Abs. 1, 3 und 4 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 2 900 € zu bestrafen. Bei Übertretungen des § 33d Abs. 3 ist zusätzlich die Strafe des Verfalls der nachgeschobenen Waren auszusprechen.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12036013","since":"1992-04-01","amended_by":"BGBl. Nr. 147/1992"} -->
