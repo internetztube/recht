@@ -25,7 +25,7 @@ language_status: "official"
 (3) Über die Seite 2 ist nach dem Ausfüllen und der Unterschrift des Führerscheinbesitzers von der Behörde eine selbsthaftende Folie anzubringen, die sich nicht ohne Beschädigung der auf dieser Seite enthaltenen Angaben und des Lichtbildes ablösen läßt. Das Lichtbild des Führerscheinbesitzers darf nicht höher als 40 mm und nicht breiter als 32 mm sein.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40038061","since":"2002-12-21","amended_by":"BGBl. II Nr. 495/2002"} -->
+<!-- {"label":"§ 2","id":"NOR40052143","since":"2004-05-26","amended_by":"BGBl. II Nr. 223/2004"} -->
 
 **Eintragungen in den Führerschein**
 § 2. (1) Die Behörde hat einzutragen
@@ -35,7 +35,7 @@ language_status: "official"
 - 2. auf Seite 4
   - a) bei befristeten Lenkberechtigungen das Ende der Gültigkeitsdauer der jeweiligen Lenkberechtigung,
   - b) allfällige Zahlencodes gemäß Abs. 2, wobei harmonisierte gemäß Abs. 3 den nationalen gemäß Abs. 4 voranzustellen sind, und unmittelbar hinter jeder Eintragung das Dienstsiegel anzubringen ist;
-- 3. auf Seite 5 auf Antrag des Führerscheinbesitzers die Blutgruppe; des weiteren ist allenfalls der Datumstempel und das Dienstsiegel der Behörde anzubringen, wenn ärztliche Kontrolluntersuchungen in kurzen Abständen als Bedingung vorgeschrieben sind;
+- 3. auf Seite 5 auf Antrag des Führerscheinbesitzers die Blutgruppe;
 - 4. auf Seite 6
   - a) die Lenkberechtigung für die Klasse F sowie die vorgezogene Lenkberechtigung für die Klasse B, die nur innerhalb Österreichs gültig sind, mit dem Datum des Beginns und eines allfälligen Endes der Gültigkeit;
   - b) der neue Ort des Hauptwohnsitzes des Führerscheinbesitzers im Falle eines Wechsels des Hauptwohnsitzes gemäß § 14 Abs. 5 FSG; dies gilt auch für Angehörige eines EWR-Staates, die ihren Hauptwohnsitz nach Österreich verlegen, wenn die Eintragung des Wohnortes in deren nationalen Führerschein vorgesehen ist.
@@ -136,18 +136,19 @@ nichtlinienmäßigen Personenverkehr - BO 1994; BGBl. Nr.
 (6) Wird einer Person ein Führerschein ausgehändigt, in dem ein oder mehrere der in Abs. 3 oder 4 genannten Zahlencodes vermerkt sind, so ist ihr deren Bedeutung in einem Merkblatt zur Kenntnis zu bringen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40005420","since":"2000-03-17","amended_by":"BGBl. II Nr. 88/2000"} -->
+<!-- {"label":"§ 3","id":"NOR40052145","since":"2004-05-26","amended_by":"BGBl. II Nr. 223/2004"} -->
 
 **Vorgangsweise bei der Eintragung**
 § 3. (1) Die Ausstellung des Führerscheines für die erteilten Lenkberechtigungen ist so vorzunehmen, daß auf Seite 3 des Führerscheines die Rubriken jener Fahrzeugklassen, für die keine Lenkberechtigung erteilt wird, durchzukreuzen oder durchzulochen sind. Die Schrift darf nicht wasserlöslich oder auf andere Weise entfernbar sein.
 (2) Bei der Entziehung der Lenkberechtigung einer oder mehrerer Klassen oder Unterklassen sind, sofern zumindest eine Klasse aufrecht bleibt, die Rubriken jener Fahrzeugklassen, für die die Lenkberechtigung entzogen wird, durchzukreuzen oder durchzulochen. Dies gilt auch für den Verzicht auf die Lenkberechtigung einer oder mehrerer Klassen oder Unterklassen.
 (3) Das Datum der Ersterteilung einer Lenkberechtigung ist für jede Klasse oder Unterklasse bei der Ausstellung von Duplikatführerscheinen oder einem Umtausch gemäß § 40 Abs. 2 oder 4 FSG auf Seite 3 erneut einzutragen. Bei der Erteilung einer Lenkberechtigung gemäß § 23 Abs. 3 FSG ist außerdem der Code 70 sowie in Klammern das internationale Unterscheidungszeichen des Staates einzutragen, der die ausländische Lenkberechtigung erteilt hat.
-(4) Bei Erteilung der Lenkberechtigung der Klasse A an Personen, die das 21. Lebensjahr noch nicht vollendet haben, ist auf Seite 3 des Führerscheines bei der für die Vorstufe A vorgesehenen Reihe in der Spalte „vom” das Datum der Erteilung der Lenkberechtigung einzutragen und bei der Klasse A das Datum der Erteilung der Lenkberechtigung der Klasse A gemäß § 18 Abs. 1 letzter Halbsatz
+(4) Bei Erteilung der Lenkberechtigung der Klasse A an Personen, die das 21. Lebensjahr noch nicht vollendet haben, ist auf Seite 3 des Führerscheines bei der für die Vorstufe A vorgesehenen Reihe in der Spalte “vom” das Datum der Erteilung der Lenkberechtigung einzutragen und bei der Klasse A das Datum der Erteilung der Lenkberechtigung der Klasse A gemäß § 18 Abs. 1 letzter Halbsatz
 FSG.
-(5) Bei Erteilung einer Lenkberechtigung der Klasse C an Personen, die die Voraussetzungen nach § 20 Abs. 2 Z 1 oder 2 FSG nicht erfüllen, ist auf Seite 3 des Führerscheines bei der Unterklasse C1 in der Spalte „vom” das Datum der Erteilung der Lenkberechtigung einzutragen und bei der Klasse C das Datum des 21. Geburtstages des Führerscheinbesitzers. Auf Seite 4 des Führerscheines ist unter der Spalte „bis zum” bei der Klasse C das Ende der Gültigkeit dieser Lenkberechtigung, gerechnet fünf Jahre ab der Vollendung des 21. Lebensjahres des Führerscheinbesitzers, einzutragen (§ 20 Abs. 3 erster Satz FSG).
+(5) Bei Erteilung einer Lenkberechtigung der Klasse C an Personen, die die Voraussetzungen nach § 20 Abs. 2 Z 1 oder 2 FSG nicht erfüllen, ist auf Seite 3 des Führerscheines bei der Unterklasse C1 in der Spalte “vom” das Datum der Erteilung der Lenkberechtigung einzutragen und bei der Klasse C das Datum des 21. Geburtstages des Führerscheinbesitzers. Auf Seite 4 des Führerscheines ist unter der Spalte “bis zum” bei der Unterklasse C1 das Ende der Gültigkeit dieser Lenkberechtigung, gerechnet zehn Jahre ab Erteilung der Lenkberechtigung für die Unterklasse C1 und bei der Klasse C das Ende der Gültigkeit dieser Lenkberechtigung, gerechnet fünf Jahre ab der Vollendung des 21. Lebensjahres des Führerscheinbesitzers, einzutragen (§ 20 Abs. 3 erster Satz FSG). Anlässlich der ersten Wiederholungsuntersuchung für die Klasse C sind die Gültigkeitsdauer für die Klasse C und die Unterklasse C1 gleichzuschalten.
 (6) Besitzern einer Lenkberechtigung der Klasse C, die vor Inkrafttreten des FSG erteilt wurde, ist bei der Neuausstellung des Führerscheines anläßlich der ärztlichen Kontrolluntersuchung gemäß § 20 Abs. 4 FSG oder aus anderen Gründen der nationale Zahlencode 105 einzutragen.
 (7) Besitzern einer Lenkberechtigung der Klasse B ist auf Antrag der Zahlencode 111 einzutragen, wenn die Voraussetzungen des § 2 Abs. 1 Z 2 lit. c FSG und des § 7 erfüllt sind.
 (8) Wird die Lenkberechtigung für die Klassen A, B und B+E auf Grund ärztlicher Gutachten befristet, können wiederholte Verlängerungen der Gültigkeitsdauer des Führerscheines auch in jene Reihen auf Seite 4 des Führerscheines eingetragen werden, die unterhalb jener der Lenkberechtigung für die Klassen A und B liegen.
+(9) Eintragungen der Codes 101.01 bis 101.06 sind anlässlich einer etwaigen Neuausstellung des Führerscheines durch die entsprechenden Codes gemäß § 2 Abs. 3 zu ersetzen. Dabei ist unter Anwendung der §§ 7 und 8 der Führerscheingesetz-Gesundheitsverordnung, BGBl. II Nr. 322/1997 in der geltenden Fassung, für die Codes 101.01 bis 101.04 der Code 01 mit einem entsprechenden Untercode zu verwenden, wenn das in § 7 Abs. 2 der Führerscheingesetz-Gesundheitsverordnung genannte Sehvermögen ohne Sehbehelf nicht erreicht wird. Dies ist durch eine ärztliche Untersuchung zu klären. Für Code 101.05 ist Code 43 gegebenenfalls mit einem Untercode zu verwenden. Für Code 101.06 ist Code 43.01 zu verwenden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12157970","since":"1997-11-01"} -->
@@ -239,21 +240,21 @@ FSG.
 (4) Wurde einer Person mit Hauptwohnsitz in Österreich vor Inkrafttreten des FSG auf Grund einer im EWR erteilten Lenkberechtigung ein österreichischer Führerschein ausgestellt, der jedoch nicht alle Klassen und Unterklassen der ausländischen Lenkberechtigung umfaßt, so kann diese Person bei der Wohnsitzbehörde beantragen, daß ihr ein neuer Führerschein ausgestellt wird, der auch diese im alten österreichischen Führerschein nicht eingetragenen Klassen und Unterklassen des ausländischen Führerscheines umfaßt, sofern die Gültigkeit dieser ausländischen Lenkberechtigung nicht bereits abgelaufen ist. Lenkberechtigungen der Klassen C und D sind jedoch auf fünf Jahre, gerechnet ab dem Datum der Erteilung, zu befristen. Für diese Neuausstellung eines Führerscheines sind sowohl der bisherige österreichische Führerschein als auch der nationale Führerschein, sofern er dem Antragsteller überlassen wurde, der Behörde abzuliefern.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40005437","since":"2000-03-17","amended_by":"BGBl. II Nr. 88/2000"} -->
+<!-- {"label":"§ 9","id":"NOR40052146","since":"2004-05-26","amended_by":"BGBl. II Nr. 223/2004"} -->
 
 **Gleichwertigkeit von Nicht-EWR-Führerscheinen**
 § 9. (1) Die Lenkberechtigung folgender Nicht-EWR-Staaten gilt gemäß § 23 Abs. 3 Z 5 FSG als unter den gleichen Voraussetzungen erteilt wie in Österreich:
-- 1. für alle Klassen: Andorra, Guernsey, Insel Man, Japan, Jersey, Malta, Monaco, San Marino, Schweiz, Ungarn;
-- 2. für die Klasse B: Israel, Kanada, Polen, Slowenien, Republik Südafrika, Republik Südkorea (wenn sie nach dem 1. Jänner 1997 erteilt wurde), Tschechische Republik, Slowakische Republik, Vereinigte Staaten von Amerika.
-(2) Der umgeschriebene Führerschein ist von der Behörde einzubehalten und der Ausstellungsbehörde zu übermitteln. Wird ein Führerschein nicht für alle darin eingetragenen Klassen umgeschrieben, so ist bei den umgeschriebenen Klassen der Vermerk „gilt nicht in Österreich” anzubringen und der Führerschein dem Besitzer wieder auszuhändigen. Kann der Vermerk auf Grund der Beschaffenheit des Führerscheines nicht angebracht werden, so ist der Führerschein von der Behörde aufzubewahren und dem Besitzer bei einer etwaigen Wiederausreise oder Aufgabe des österreichischen Hauptwohnsitzes diesem auf Antrag im Austausch gegen den österreichischen Führerschein wieder auszuhändigen.
+- 1. für alle Klassen: Andorra, Guernsey, Insel Man, Japan, Jersey, Monaco, San Marino, Schweiz;
+- 2. für die Klasse B: Israel, Kanada, Republik Südafrika, Republik Südkorea (wenn sie nach dem 1. Jänner 1997 erteilt wurde), Vereinigte Staaten von Amerika.
+(2) Der umgeschriebene Führerschein ist von der Behörde einzubehalten und der Ausstellungsbehörde zu übermitteln. Wird ein Führerschein nicht für alle darin eingetragenen Klassen umgeschrieben, so ist bei den umgeschriebenen Klassen der Vermerk “gilt nicht in Österreich” anzubringen und der Führerschein dem Besitzer wieder auszuhändigen. Kann der Vermerk auf Grund der Beschaffenheit des Führerscheines nicht angebracht werden, so ist der Führerschein von der Behörde aufzubewahren und dem Besitzer bei einer etwaigen Wiederausreise oder Aufgabe des österreichischen Hauptwohnsitzes diesem auf Antrag im Austausch gegen den österreichischen Führerschein wieder auszuhändigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12157976","since":"1997-11-01"} -->
+<!-- {"label":"§ 10","id":"NOR40052147","since":"2004-05-26","amended_by":"BGBl. II Nr. 223/2004"} -->
 
 **4. Abschnitt**
 **Mopedausweis**
 **Aussehen**
-§ 10. Der Mopedausweis hat nach Form und Inhalt dem Muster gemäß der Anlage 3 zu entsprechen; er ist grün. Die Herstellung von Mopedausweisen darf nur durch die Österreichische Staatsdruckerei AG erfolgen. Bei Inkrafttreten dieser Verordnung vorrätige Formulare von Mopedausweisen, die nicht der Anlage 3 entsprechen, dürfen weiter verwendet werden.
+§ 10. Der Mopedausweis hat nach Form und Inhalt dem Muster gemäß der Anlage 3 zu entsprechen; er ist grün. Die Herstellung von Mopedausweisen darf nur durch die Österreichische Staatsdruckerei AG erfolgen. Bei Inkrafttreten dieser Verordnung in der Fassung BGBl. II Nr. 223/2004 vorrätige Formulare von Mopedausweisen, die nicht der Anlage 3 entsprechen, dürfen weiter verwendet werden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12157977","since":"1997-11-01"} -->
@@ -294,13 +295,13 @@ wenn sie über qualifizierte Personen (§ 11 Abs. 4) und geeignete Räumlichkeit
 § 13. Den für den Wohnsitz des Ausweisinhabers örtlich zuständigen Behörden erster Instanz sind innerhalb einer Woche jene Personen bekanntzugeben, denen ein Mopedausweis ausgestellt wurde. Der Landeshauptmann kann im Ermächtigungsbescheid dem Ermächtigten auch das Recht zur Ausstellung von Duplikaten (§ 31 Abs. 4 FSG) der von ihm ausgestellten Mopedausweise übertragen. In diesem Fall ist auch die Ausstellung von Duplikaten der Behörde bekanntzugeben.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40038062","since":"2003-01-01","amended_by":"BGBl. II Nr. 495/2002"} -->
+<!-- {"label":"§ 13a","id":"NOR40052148","since":"2004-05-26","amended_by":"BGBl. II Nr. 223/2004"} -->
 
 **5. Abschnitt**
 **Zweite Ausbildungsphase**
 **Perfektionsfahrten**
 § 13a. (1) Im Rahmen der Perfektionsfahrt ist insbesondere auf die Blicktechnik, auf eine unfallvermeidende defensive Fahrweise und auf soziales Verhalten des jeweiligen Lenkers zu achten. Insbesondere ist dabei auch das Fehlverhalten anderer Verkehrsteilnehmer zu beobachten und der mögliche negative Einfluss auf den Fahrstil des Fahranfängers individuell zu analysieren. Es sind eventuelle Mängel in den theoretischen Kenntnissen oder im Fahrverhalten des Teilnehmers aufzuzeigen und Verbesserungsvorschläge zu unterbreiten.
-(2) Die Perfektionsfahrt sowie das darauf folgende Gespräch gemäß § 4a Abs. 5 FSG haben folgende Inhalte zu umfassen:
+(2) Die Perfektionsfahrt sowie das darauf folgende Gespräch gemäß § 4a Abs. 5 FSG haben aus folgenden Inhalten in der Dauer von insgesamt zwei Unterrichtseinheiten zu bestehen:
 - 1. Kontrolle der Sitzposition und Lenkradhaltung,
 - 2. ökonomisches Fahren,
 - 3. Befahren von Tunnels, wenn dies möglich ist,
@@ -317,11 +318,15 @@ wenn sie über qualifizierte Personen (§ 11 Abs. 4) und geeignete Räumlichkeit
 (3) Die Perfektionsfahrt umfasst
 - 1. eine Fahrt im Beisein eines Ausbildners in der Dauer von mindestens einer Unterrichtseinheit pro Teilnehmer,
 - 2. ein Gespräch mit dem Ausbildner in der Dauer von insgesamt höchstens einer Unterrichtseinheit, wobei dieses Gespräch in Gruppen mit bis zu drei Teilnehmern durchgeführt werden kann.
-(4) Die Perfektionsfahrt darf auch mit anderen als Schulfahrzeugen durchgeführt werden und ist im Rahmen des Betriebes einer Fahrschule unter Anleitung eines gemäß § 7 Abs. 1 der Verordnung über die vorgezogene Lenkberechtigung für die Klasse B (FSG-VBV, BGBl. II Nr. 54/1999 in der Fassung BGBl. II Nr. 52/2001) genannten Ausbildners abzuhalten.
+(4) Die Perfektionsfahrt darf auch mit anderen als Schulfahrzeugen durchgeführt werden und ist im Rahmen des Betriebes einer Fahrschule abzuhalten. Die Perfektionsfahrt darf nur von folgenden Personen durchgeführt werden:
+- 1. Fahrlehrer oder Fahrschullehrer im Sinne des § 7 Abs. 1 der Verordnung über die vorgezogene Lenkberechtigung für die Klasse B (FSG-VBV, BGBl. II Nr. 54/1999 in der Fassung BGBl. II Nr. 496/2002)
+- 2. Fahrlehrer, die folgende Voraussetzungen erfüllen:
+  - a. eine mindestens einjährige praktische Tätigkeit als Fahrlehrer und
+  - b. die Absolvierung einer Schulung im Ausmaß von acht Stunden (wovon sechs Stunden auf die fachspezifischen Inhalte und gesetzlichen Grundlagen und zwei Stunden auf die psychologischen Grundlagen zur Gesprächsführung, die auch in Gruppen von bis zu drei Teilnehmern durchgeführt werden können, entfallen) absolviert haben.
 (5) Eine Unterrichtseinheit im Sinne der §§ 13a bis 13c hat 50 Minuten zu betragen.
 
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR40038063","since":"2003-01-01","amended_by":"BGBl. II Nr. 495/2002"} -->
+<!-- {"label":"§ 13b","id":"NOR40052149","since":"2004-05-26","amended_by":"BGBl. II Nr. 223/2004"} -->
 
 **Fahrsicherheitstraining**
 § 13b. (1) Im Rahmen des Fahrsicherheitstrainings ist den Teilnehmern die Bedeutung fahrphysikalischer Grenzen im Hinblick auf die daraus resultierenden Unfallgefahren zu demonstrieren. Dabei ist der Zusammenhang zwischen Geschwindigkeit und Bremsweg je nach Fahrzeugzustand und Fahrbahnbeschaffenheit praktisch vor Augen zu führen. Weiters hat eine individuelle Unterweisung in den wichtigsten Notreaktionen (insbesondere Notbremsung) zu erfolgen. Der Instruktor hat auf individuelle fahrsicherheitsrelevante Defizite einzelner Teilnehmer einzugehen. Im Rahmen des Fahrsicherheitstrainings sind Übungen, die zur Selbstüberschätzung des Teilnehmers führen können, zu vermeiden. Das Fahrsicherheitstraining ist in Gruppen von mindestens sechs und höchstens zwölf Teilnehmern durchzuführen und hat sechs Unterrichtseinheiten zu umfassen.
@@ -371,31 +376,37 @@ wenn sie über qualifizierte Personen (§ 11 Abs. 4) und geeignete Räumlichkeit
   - c) Teilnahme an mindestens drei Fahrsicherheitstrainings pro angestrebter Klasse.
 Die Ausbildung gemäß Z 5 lit. a ist von Verkehrspsychologen durchzuführen, die gemäß § 7 Abs. 2 der Verordnung über verkehrspsychologische Nachschulungen (Nachschulungsverordnung - FSG-NV), BGBl. II Nr. 357/2002, zur Ausbildung von Psychologen zur Durchführung von Nachschulungen befugt sind. Die Ausbildung gemäß Z 5 lit. b ist von Personen durchzuführen, die zur Ausbildung des Fachgebietes “Pädagogik II” im Rahmen der Fahrschullehrerausbildung gemäß Anlage 10d Z 1 Abschnitt 13 der Kraftfahrgesetz-Durchführungsverordnung 1967 (BGBl. Nr. 399/1967 in der Fassung BGBl. II Nr. 376/2002) befugt sind. Die Ausbildung gemäß Z 6 hat in einer der in § 4a Abs. 6 Z 1 FSG genannten Institutionen oder beim Fachverband der Fahrschulen zu erfolgen. Für Fahrlehrer entfällt die Voraussetzung gemäß Z 5. Für Instruktoren und Fahrlehrer entfällt die Voraussetzung gemäß Z 6 lit.c, wenn sie in den letzten zwei Jahren bereits Fahrsicherheitstrainingskurse der angestrebten Klasse geleitet haben. Die Voraussetzungen gemäß Z 5 und 6 entfallen für Instruktoren oder Fahrlehrer, die bereits mindestens 40 Kurse je angestrebter Klasse als Instruktor für Fahrsicherheitstrainings geleitet haben.
 (5) Das Fahrsicherheitstraining darf nur auf einem im Bundesgebiet gelegenen Übungsplatz durchgeführt werden, dessen Absicherung eine Gefährdung von nicht mit dem Übungsbetrieb in Verbindung stehenden Personen oder eine Beschädigung solcher Sachen ausschließt und der hinsichtlich der Größe und Ausstattung folgenden Mindestkriterien entspricht:
-- 1. eine Länge des Platzes von mindestens 150 Metern, eine Breite von mindestens 40 Metern (nutzbare Fläche von mindestens 6 000 m2), um Bremsübungen mit einer Geschwindigkeit von mindestens 50 km/h und Kreisfahrten mit einer konstanten Geschwindigkeit von mindestens 30 km/h durchführen zu können;
-- 2. Vorhandensein einer permanenten Rutschfläche mit einer Länge von mindestens 40 Metern und einer Breite von mindestens vier Metern mit einem Sturzraum von je acht Metern seitlich und 30 Metern am Ende der Rutschfläche sowie einer geraden Anlaufspur von mindestens 30 Metern Länge und drei Metern Breite vor der Rutschfläche;
-- 3. Vorhandensein einer Rutschfläche in einer Kreisbahn in einem Sektor von mindestens 90 Grad und einem Außenradius von mindestens 20 Metern und einer Breite von mindestens vier Metern; diese Rutschfläche ist nicht erforderlich, wenn die Übungen gemäß Abs. 2 Z 2 lit. e und f mit einem Skid-car durchgeführt werden können;
-- 4. Vorhandensein einer Bewässerungsanlage, mit der die ständige Bewässerung der Rutschfläche möglich ist, wobei die Verwendung von chemischen Gleitmitteln nicht gestattet ist;
-- 5. Vorhandensein einer Geschwindigkeitsmessanlage mit Großanzeige, die es dem Teilnehmer und dem Instruktor ermöglicht, die jeweils gefahrene Geschwindigkeit während der Übung abzulesen;
-- 6. Vorhandensein von Sprechfunk in jedem teilnehmenden Fahrzeug und für den Instruktor;
-- 7. Vorhandensein eines Seminarraumes zur Durchführung des verkehrspsychologischen Gruppengespräches für insgesamt 14 Personen, eingerichtet zur Präsentation von Stand- und bewegten Bildern,
-- 8. Vorhandensein von geeignetem Schulungsmaterial und
-- 9. Vorhandensein von mindestens 30 Leitkegeln oder Kippstangen.
+- 1. Vorhandensein eines Platzes mit einer Länge von mindestens 150 Metern und einer Breite von mindestens 40 Metern (nutzbare Fläche von mindestens 6000 m²);
+- 2. Vorhandensein einer permanenten Rutschfläche mit einer Länge von mindestens 40 Metern und einer Breite von mindestens vier Metern, um Bremsübungen mit einer Geschwindigkeit von mindestens 50 km/h am Beginn der Rutschfläche durchführen zu können. Vor der Rutschfläche muss eine mindestens 50 Meter lange und mindestens 3 Meter breite Anlaufspur vorhanden sein, wobei die unmittelbar vor der Rutschfläche befindlichen 30 Meter der Anlaufspur eine gerade Verlängerung derselben darstellen müssen. Ab Beginn dieser Rutschfläche muss beidseitig ein befestigter (asphaltierter oder betonierter) Sturzraum von mindestens 3 Metern Breite vorhanden sein, der sich nach höchstens 15 Metern auf mindestens 8 Meter verbreitert und sich in der gesamten Breite (Breite der Rutschfläche und des Sturzraumes zu beiden Seiten) entlang der Rutschfläche und bis 30 Meter nach dem Ende der Rutschfläche erstreckt;
+- 3. Vorhandensein einer Rutschfläche in einer Kreisbahn in einem Sektor von mindestens 90 Grad, einem Außenradius von mindestens 20 Metern und einer Breite von mindestens vier Metern, um mit einer Geschwindigkeit von mindestens 30 km/h am Beginn der Rutschfläche Kurvenfahrten und Kurvenbremsübungen durchführen zu können. Ab Beginn dieser Rutschfläche muss beidseitig ein befestigter (asphaltierter oder betonierter) Sturzraum von mindestens 2 Metern Breite vorhanden sein, der sich auf der Kurvenaußenseite nach höchstens 10 Metern auf mindestens 8 Meter verbreitert und sich in der gesamten Breite (Breite der Rutschfläche und des Sturzraumes zu beiden Seiten) entlang der Rutschfläche und bis 15 Meter nach Ende der Rutschfläche erstreckt. Diese Rutschfläche ist nicht erforderlich, wenn die Übungen gemäß Abs. 2 Z 2 lit. e und f mit einem Skid-car durchgeführt werden können;
+- 4. Für die Abhaltung von Fahrsicherheitstrainings der Klasse A ist innerhalb des Übungsplatzes ein rutschflächenfreier befestigter (asphaltierter oder betonierter) Bereich von mindestens 1.500 m² mit einer Mindestlänge von 120 Metern notwendig, der die gefahrlose Durchführung der in Abs. 3 Z 2 vorgeschriebenen Übungen ermöglicht;
+- 5. Vorhandensein einer Bewässerungsanlage, mit der die ständige Bewässerung der Rutschfläche möglich ist, wobei die Verwendung von chemischen Gleitmitteln nicht gestattet ist;
+- 6. Vorhandensein einer Geschwindigkeitsmessanlage mit Großanzeige, die es dem Teilnehmer und dem Instruktor ermöglicht, die am Beginn der Rutschfläche gefahrene Geschwindigkeit abzulesen;
+- 7. Vorhandensein von Sprechfunk in jedem teilnehmenden Fahrzeug und für den Instruktor;
+- 8. Vorhandensein eines Seminarraumes und entsprechender sanitärer Einrichtungen zur Durchführung des theoretischen Teiles und des verkehrspsychologischen Gruppengespräches für insgesamt 14 Personen, eingerichtet zur Präsentation von Stand- und bewegten Bildern;
+- 9. Vorhandensein von geeignetem Schulungsmaterial und
+- 10. Vorhandensein von mindestens 30 Leitkegeln, Kippstangen oder dgl.
 Während der Durchführung der praktischen Übungen des Fahrsicherheitstrainings darf auf der für dieses Training bestimmten Fläche keine weitere Tätigkeit stattfinden.
-(6) Über die Berechtigung, als Instruktor tätig zu werden sowie über die Eignung eines Übungsplatzes zur Durchführung von Fahrsicherheitstrainings hat die Kommission gemäß § 4a Abs. 6 FSG zu entscheiden. In diesem Zusammenhang hat die Kommission über
+(6) Über die Berechtigung, als Instruktor tätig zu werden sowie über die Eignung der durchführenden Stelle zur Durchführung von Fahrsicherheitstrainings hat die Kommission gemäß § 4a Abs. 6 FSG zu entscheiden. In diesem Zusammenhang hat die Kommission über
 - 1. das Vorliegen der Voraussetzungen gemäß Abs. 4,
-- 2. das Vorliegen der Voraussetzungen des Abs. 5 über die Größe und Ausstattung des Übungsplatzes für das Fahrsicherheitstraining
-zu entscheiden. Liegen die Voraussetzungen gemäß Z 1 und 2 nicht mehr vor, ist die jeweilige Berechtigung durch einen Bescheid der Behörde zu widerrufen. Weiters können die Inhalte des Fahrsicherheitstrainings gemäß Abs. 2 und 3 von dieser Kommission konkret festgelegt werden. Die Kommission entscheidet mit Stimmenmehrheit wobei die in § 4a Abs. 6 Z 1 FSG genannten Vereine nur eine Stimme haben.
+- 2. das Vorliegen der Voraussetzungen des Abs. 5 über die Größe und Ausstattung des Übungsplatzes für das Fahrsicherheitstraining,
+- 3. die Anzahl der Gruppen, die zur selben Zeit den praktischen Teil auf dem Übungsplatz durchführen können
+zu entscheiden. Weiters sind die Inhalte des Fahrsicherheitstrainings gemäß Abs. 2 und 3 von dieser Kommission konkret festzulegen. Liegen die Voraussetzungen gemäß Z 1 und 2 nicht mehr vor, ist die zuständige Behörde zu verständigen. Diese hat die jeweilige Berechtigung durch einen Bescheid zu widerrufen. Die Kommission entscheidet mit Stimmenmehrheit, wobei die in § 4a Abs. 6 Z 1 FSG genannten Vereine nur eine Stimme haben.
 
 ## § 13c
-<!-- {"label":"§ 13c","id":"NOR40038064","since":"2003-01-01","amended_by":"BGBl. II Nr. 495/2002"} -->
+<!-- {"label":"§ 13c","id":"NOR40052150","since":"2004-05-26","amended_by":"BGBl. II Nr. 223/2004"} -->
 
 **Verkehrspsychologisches Gruppengespräch**
 § 13c. (1) Im Rahmen des verkehrspsychologischen Gruppengesprächs sind die für Fahranfänger typischen Unfalltypen, insbesondere der Alleinunfall und die zugrunde liegenden Unfallrisiken, wie beispielsweise Selbstüberschätzung, geringe soziale Verantwortungsbereitschaft oder Auslebenstendenzen unter aktiver Mitarbeit der Teilnehmer zu erarbeiten. Darüber hinaus hat auch eine individuelle Risikobetrachtung zu erfolgen, wobei die Teilnehmer dahin gehend anzuleiten sind, sich über potentiell unfallkausale persönliche Schwächen im Allgemeinen, aber vor allem auch im speziellen Zusammenhang mit situationsspezifischen Außenreizen (die zu erhöhter Irritierbarkeit, erhöhter Impulsivität, situationsspezifischer reaktiver Aggressivität oder Selbstüberforderung führen können) sowie mit Alkohol- oder Suchtmittelmissbrauch bewusst zu werden und darauf aufbauend individuelle unfallpräventive Lösungsstrategien zu erarbeiten.
 (2) Das verkehrspsychologische Gruppengespräch ist in Gruppen von mindestens sechs und höchstens zwölf Teilnehmern durchzuführen und hat zwei Unterrichtseinheiten zu umfassen.
-(3) Zur Durchführung des verkehrspsychologischen Gruppengesprächs befugt sind Psychologen gemäß § 1 Psychologengesetz, BGBl. Nr. 360/1990, die eine Ausbildung zum
+(3) Zur Durchführung des verkehrspsychologischen Gruppengesprächs befugt sind unbeschadet der Bestimmungen des Abs. 4 Psychologen gemäß § 1 Psychologengesetz, BGBl. Nr. 360/1990, die eine Ausbildung zum
 - 1. Kursleiter gemäß § 7 Abs. 1 der Verordnung über verkehrspsychologische Nachschulungen (Nachschulungsverordnung - FSG-NV), BGBl. II Nr. 357/2002, oder
 - 2. Verkehrspsychologen gemäß § 20 Abs. 1 und 2 der Führerscheingesetz-Gesundheitsverordnung (FSG-GV), BGBl. II Nr. 322/1997 in der Fassung BGBl. II Nr. 427/2002
-absolviert haben oder absolvieren.
+absolviert haben.
+(4) Psychologen, die sich in Ausbildung zum Kursleiter gemäß § 7 Abs. 1 FSG-NV oder Verkehrspsychologen gemäß § 20 Abs. 1 und 2 FSG-GV befinden, sind zur Durchführung des verkehrspsychologischen Gruppengesprächs befugt, wenn sie
+- 1. die Ausbildung gemäß § 13b Abs. 4 Z 6 lit. a absolviert und
+- 2. an mindestens drei Fahrsicherheitstrainings gemäß § 4a Abs. 4 Z 2 und 3 FSG als Hospitant teilgenommen haben.
+Die Psychologen haben die Kommission gemäß § 4a Abs. 6 FSG von der Absolvierung dieser Ausbildung zu verständigen.
 
 ## § 13d
 <!-- {"label":"§ 13d","id":"NOR40038065","since":"2003-01-01","amended_by":"BGBl. II Nr. 495/2002"} -->
@@ -406,7 +417,7 @@ absolviert haben oder absolvieren.
 | 2. | von der jeweiligen durchführenden Stelle für den jeweiligen Instruktor für die Überprüfung des Vorliegens der persönlichen Voraussetzungen bei einem Instruktor gemäß § 13b Abs. 4 ... | 80 €. |
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40038066","since":"2002-12-21","amended_by":"BGBl. II Nr. 495/2002"} -->
+<!-- {"label":"§ 14","id":"NOR40052151","since":"2004-05-26","amended_by":"BGBl. II Nr. 223/2004"} -->
 
 **6. Abschnitt**
 **Inkrafttreten**
@@ -414,13 +425,13 @@ absolviert haben oder absolvieren.
 (2) Mit Inkrafttreten dieser Verordnung treten die §§ 28b, 29 und 35a einschließlich der Anlagen 6 und 6a der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399, in der Fassung der Verordnung BGBl. II Nr. 80/1997 außer Kraft.
 (3) Formblätter gemäß Anlage 2, die nicht der Fassung BGBl. II Nr. 88/2000 entsprechen, dürfen bis 30. Juni 2000 weiter verwendet werden.
 (4) §§ 13a bis 13d treten mit 1. Jänner 2003 in Kraft.
+(5) § 2 Abs. 3 bis 5 in der Fassung BGBl. II Nr. 223/2004 treten mit 1. Juli 2004 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12157981","since":"1997-11-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40052152","since":"2004-05-26","amended_by":"BGBl. II Nr. 223/2004"} -->
 
 **Anlage 1**
-(Anm.: Anlage (Muster) nicht darstellbar, es wird daher auf die
-gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage (Muster) nicht darstellbar)
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40005439","since":"2000-03-17","amended_by":"BGBl. II Nr. 88/2000"} -->
@@ -429,8 +440,7 @@ gedruckte Form des BGBl. verwiesen.)
 (Anm.: Anlage (Formular) wird nicht dargestellt)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR12157983","since":"1997-11-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40052153","since":"2004-05-26","amended_by":"BGBl. II Nr. 223/2004"} -->
 
 **Anlage 3**
-(Anm.: Anlage (Muster) nicht darstellbar, es wird daher auf die
-gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage (Muster) nicht darstellbar)
