@@ -23,7 +23,7 @@ language_status: "official"
 (3) Der Abschnitt I dieses Bundesgesetzes findet auf alle Beamten Anwendung, soweit nicht in den folgenden Abschnitten etwas anderes bestimmt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12111206","since":"1996-05-01","amended_by":"BGBl. Nr. 375/1996"} -->
+<!-- {"label":"§ 2","id":"NOR12116455","since":"1999-09-01","amended_by":"BGBl. I Nr. 161/1999"} -->
 
 Besoldungsrechtliche Einteilung der Beamten
 § 2. Die Bezüge der Beamten richten sich nach der Zugehörigkeit zu einer der folgenden Besoldungsgruppen:
@@ -186,7 +186,7 @@ Die Einschränkung der Z 2 gilt nicht für Zeiten, die nur deshalb nicht voll f�
 (10) Wird ein Beamter in eine der im Abs. 2 Z 6 angeführten Verwendungsgruppen oder in die Verwendungsgruppe E 1 oder W 1 überstellt, so ist sein Vorrückungsstichtag mit Wirkung vom Tag der Überstellung insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 5 bis 8 eine Verbesserung für seine neue Verwendungsgruppe ergibt. Soweit sie in Betracht kommen, sind hiebei die Abs. 4, 5, 7 und 8 anzuwenden.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR12114545","since":"1997-10-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 12a","id":"NOR12116457","since":"1999-09-01","amended_by":"BGBl. I Nr. 161/1999"} -->
 
 Überstellung
 § 12a. (1) Überstellung ist die Ernennung zum Beamten einer anderen Besoldungs- oder Verwendungsgruppe.
@@ -220,7 +220,7 @@ Besoldungs- oder Verwendungsgruppen, ist seine besoldungsrechtliche Stellung mit
 (8) Bei Überstellungen nach den Abs. 3, 4, 6 und 7 und bei einer Änderung der besoldungsrechtlichen Stellung nach Abs. 5 ist die in der höchsten Gehaltsstufe einer Besoldungs- oder Verwendungsgruppe oder einer Dienstklasse, aus der eine Zeitvorrückung nicht mehr vorgesehen ist, verbrachte Zeit bis zum Ausmaß von vier Jahren für die Vorrückung und den Anfall der Dienstalterszulage zu berücksichtigen. Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 12b
-<!-- {"label":"§ 12b","id":"NOR12116544","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 12b","id":"NOR12117383","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Ergänzungszulage aus Anlaß einer Überstellung
 § 12b. (1) Ist nach einer Überstellung das jeweilige Gehalt in der neuen Verwendungsgruppe niedriger als das Gehalt, das dem Beamten jeweils in seiner bisherigen Verwendungsgruppe zukommen würde, so gebührt dem Beamten eine ruhegenußfähige Ergänzungszulage auf dieses Gehalt.
@@ -230,7 +230,7 @@ Ergänzungszulage aus Anlaß einer Überstellung
 (3) Bei der Ermittlung der Ergänzungszulage sind ruhegenußfähige Zulagen dem Gehalt zuzurechnen. Nicht zuzurechnen sind jedoch
 - 1. die Verwendungszulage,
 - 2. die Funktionszulage,
-- 3. die Dienstzulagen nach den §§ 44, 49a, 105 und 156d und
+- 3. die Dienstzulagen nach den §§ 44, 49a, 105 und 160 und
 - 4. die Dienstzulagen nach den §§ 68 und 169 des Richterdienstgesetzes.
 (4) Ist jedoch in der neuen Verwendungsgruppe die Summe aus Gehalt und ruhegenußfähigen Zulagen unter Einschluß der Ergänzungszulage nach Abs. 3 und der im Abs. 3 Z 1 bis 4 genannten Zulagen höher als der sich aus den Abs. 1 und 2 ergebende Vergleichsbezug unter Einschluß allfälliger im Abs. 3 Z 1 bis 4 genannten Zulagen, so vermindert sich die Ergänzungszulage um den Differenzbetrag zwischen diesen beiden Vergleichsbezügen.
 
@@ -2071,10 +2071,11 @@ für jede Monatswochenstunde je Klasse im Höchstausmaß der vor der Klausurprü
 - 2. für Lehrer der Verwendungsgruppen L 2 um 305 S für jeden vorzubereitenden Kandidaten. Abs. 1 letzter Satz ist anzuwenden.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12103502","since":"1988-09-01","amended_by":"BGBl. Nr. 288/1988"} -->
+<!-- {"label":"§ 64","id":"NOR12117410","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-Überstellung
-§ 64. Wird ein Beamter des Schulaufsichtsdienstes zum Lehrer ernannt, so ist er bei der Überstellung so zu behandeln, als ob er bei der Ernennung zum Beamten des Schulaufsichtsdienstes zum Lehrer der Verwendungsgruppe L 1 ernannt worden oder in dieser Verwendungsgruppe geblieben wäre. Wird ein Beamter des Schulaufsichtsdienstes in die Verwendungsgruppe der Lehrer überstellt, in der er sich vor seiner Ernennung befunden hat, so gebührt ihm jedenfalls die Gehaltsstufe und allfällige Dienstalterszulage, die er erreicht hätte, wenn er in seiner Verwendungsgruppe als Lehrer geblieben wäre.
+**Überstellung**
+§ 64. (1) Wird ein Beamter der Besoldungsgruppen „Schul- und Fachinspektoren“ oder „Beamte des Schulaufsichtsdienstes“ zum Lehrer ernannt, ist er bei der Überstellung so zu behandeln, als ob er bei der Ernennung in eine dieser Besoldungsgruppen zum Lehrer jener Verwendungsgruppe ernannt worden wäre, in die er nun ernannt wird.
+(2) Wird ein Beamter der Besoldungsgruppen „Schul- und Fachinspektoren“ oder „Beamte des Schulaufsichtsdienstes“ in die Verwendungsgruppe der Lehrer überstellt, in der er sich vor seiner Ernennung in eine der angeführten Besoldungsgruppen befunden hat, gebührt ihm jedenfalls die Gehaltsstufe und allfällige Dienstalterszulage, die er erreicht hätte, wenn er in seiner Verwendungsgruppe als Lehrer geblieben wäre.
 
 ## § 64a
 <!-- {"label":"§ 64a","id":"NOR12105530","since":"1992-01-01","amended_by":"BGBl. Nr. 276/1991"} -->
@@ -2099,54 +2100,48 @@ Lehrverpflichtung mit geblockter Dienstleistung
 (2) Ist bei der Ermittlung des ruhegenußfähigen Monatsbezuges eine nach diesem Abschnitt gebührende Dienstzulage zu berücksichtigen, deren Ausmaß von der durchschnittlichen Höhe der Dienstzulage während eines bestimmten Zeitraums abhängig ist, so verlängert sich der jeweils in Betracht kommende Zeitraum um Zeiten einer Freistellung gemäß § 213a oder § 213b BDG 1979. Die Zeiten der Freistellung sind bei der Ermittlung nicht zu berücksichtigen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12116897","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 65","id":"NOR12117411","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 ABSCHNITT VI
-Beamte des Schulaufsichtsdienstes
----------------------------------
+Schul- und Fachinspektoren
 Gehalt
-§ 65. (1) Das Gehalt des Beamten des Schulaufsichtsdienstes wird durch die Verwendungsgruppe und durch die Gehaltsstufe bestimmt und beträgt:
---------------------------------------------------------------------
-in der Verwendungssgruppe
-in der ---------------------------------------------------
-Gehaltsstufe S 2 S 1
----------------------------------------------------
+§ 65. (1) Dem Beamten der Besoldungsgruppe „Schul- und Fachinspektoren'' gebührt ein Fixgehalt. Das Fixgehalt wird durch die Verwendungsgruppe und durch die Fixgehaltsstufe bestimmt und beträgt:
+-----------------------------------------------------------
+in der Verwendungsgruppe
+in der --------------------------------------------
+Fixgehalts- SI 1 SI 2 FI 1 FI 2
+stufe --------------------------------------------
 Schilling
---------------------------------------------------------------------
-1 33 700 43 332
-2 35 302 45 566
-3 36 903 47 801
-4 38 502 50 036
-5 40 102 52 270
-6 42 784 54 506
-7 45 462 56 740
-8 48 140 59 469
-9 50 824 62 604
-10 53 503 65 747
-(2) Das Gehalt des Beamten beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1. Wird ein Landeslehrer zum Beamten des Schulaufsichtsdienstes ernannt, so gebührt ihm die Gehaltsstufe, die ihm zukäme, wenn er vor seiner Anstellung als Beamter des Schulaufsichtsdienstes Bundeslehrer gewesen wäre.
-(3) Beamten der Verwendungsgruppe S 1, die durch sechs Jahre dieser Verwendungsgruppe angehören, gebührt eine ruhegenußfähige Dienstzulage in der Höhe von 1 539 S. Diese Zulage erhöht sich auf 3 079 S, wenn diese Beamten der Verwendungsgruppe S 1 durch zwölf Jahre angehören. In die Zeiträume von sechs und zwölf Jahren sind einzurechnen:
-- 1. Zeiten, in denen der Beamte mit der Funktion eines Landesschulinspektors betraut war (§ 71),
-- 2. Zeiten als Direktor in der Dienstzulagengruppe I der Verwendungsgruppe L 1 mit einer Erhöhung von 15 vH (§ 57 Abs. 6) in dem zwei Jahre übersteigenden Ausmaß,
-- 3. Zeiten als Direktor in der Dienstzulagengruppe I der Verwendungsgruppe L 1 mit einer Erhöhung von 7,5 vH (§ 57 Abs. 6) in dem vier Jahre übersteigenden Ausmaß,
-- 4. Zeiten als Direktor in der Dienstzulagengruppe I der Verwendungsgruppe L 1 ohne Erhöhung gemäß § 57 Abs. 6 in dem sechs Jahre übersteigenden Ausmaß,
-- 5. Zeiten als Beamter der Verwendungsgruppe S 2 in dem acht Jahre übersteigenden Ausmaß.
-Werden unterschiedliche Zeiten zusammengezählt, sind zunächst die Zeiten mit den geringsten Abzügen und dann, aufsteigend nach dem Ausmaß der vorgesehenen Abzüge, die Zeiten mit höheren Abzügen zu berücksichtigen. Höhere Abzüge sind dabei um bereits abgerechnete niedrigere Abzüge zu vermindern.
-(4) Beamten der Verwendungsgruppe S 2, die durch zwölf Jahre dieser Verwendungsgruppe angehören und zwei Jahre in der höchsten Gehaltsstufe verbracht haben, gebührt eine ruhegenußfähige Dienstzulage in der Höhe von 1 806 S; in den Zeitraum von zwölf Jahren sind Zeiten einzurechnen, in denen der Beamte mit der Funktion eines Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2 betraut war (§ 71).
+-----------------------------------------------------------
+1 62 202 51 977 49 650 41 600
+2 68 104 58 672 54 451 46 851
+3 75 600 64 363 60 443 51 430
+(2) Das Fixgehalt der Schul- und Fachinspektoren beginnt mit der Fixgehaltsstufe 1. Zeiten, in denen der Beamte mit der Funktion eines Schul- oder Fachinspektors betraut war, sind entsprechend dem § 67 Abs. 2 bis 5 für die Vorrückung anzurechnen.
+(3) Der Schul- oder Fachinspektor rückt nach jeweils fünf Jahren in die nächsthöhere für ihn vorgesehene Fixgehaltsstufe vor. § 8 Abs. 3 und § 10 sind auf die Vorrückung mit der Maßgabe anzuwenden, daß sich § 10 Abs. 2 auf die im ersten Satz genannte Vorrückungsfrist bezieht.
+(4) Zeiten als Direktor einer Schule oder als Abteilungsvorstand an Berufsbildenden Höheren Schulen sowie Zeiten, in denen der Beamte mit einer dieser Funktionen betraut war, sind bis zum Höchstausmaß von fünf Jahren entsprechend dem § 67 Abs. 2 bis 5 für die Vorrückung in die Fixgehaltsstufe 2 anzurechnen.
+(5) Bei einer Anrechnung gemäß Abs. 4 erhöht sich die Verweildauer in der Fixgehaltsstufe 2 um die angerechneten Zeiten.
+(6) Durch das Fixgehalt und die nach § 66 gebührende Vergütung sind alle Mehrleistungen des Schul- oder Fachinspektors in zeitlicher und mengenmäßiger Hinsicht abgegolten. 13,65% des Fixgehaltes gelten als Abgeltung für zeitliche Mehrleistungen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12098116","since":"1978-01-01","amended_by":"BGBl. Nr. 662/1977"} -->
+<!-- {"label":"§ 66","id":"NOR12117412","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-Dienstalterszulage
-§ 66. Dem Beamten des Schulaufsichtsdienstes, der vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage in der Höhe von eineinhalb Vorrückungsbeträgen. Die Bestimmungen der §§ 8 und 10 sind sinngemäß anzuwenden.
+Vergütung für die Schul- und Fachinspektion
+§ 66. (1) Dem Beamten der Besoldungsgruppe „Schul- und Fachinspektoren'' gebührt eine nicht ruhegenußfähige monatliche Vergütung in der Höhe von 3,5% seines Gehaltes.
+(2) Auf die nach Abs. 1 gebührende Vergütung sind anzuwenden:
+- 1. § 15 Abs. 1 letzter Satz,
+- 2. § 15 Abs. 4 und 5,
+- 3. § 15a Abs. 2 und
+- 4. die für die nebengebührenzulagenrechtliche Behandlung von Überstunden maßgebenden Bestimmungen des Nebengebührenzulagengesetzes.
+(3) Anfall, Änderung und Einstellung dieser Vergütung werden mit dem auf den maßgebenden Tag folgenden Monatsersten oder, wenn der maßgebende Tag der Monatserste ist, mit diesem Tag wirksam. Die Vergütung fällt auch dann mit dem Monatsersten an, wenn der maßgebende Tag zwar nach dem Monatsersten, nicht aber nach dem ersten Arbeitstag des betreffenden Monats liegt. Maßgebend ist der Tag des Ereignisses, das den Anfall, die Änderung oder die Einstellung bewirkt. Die Bestimmungen des § 13 über die Kürzung und den Entfall der Bezüge bleiben unberührt.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12114584","since":"1997-02-15","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 67","id":"NOR40031164","since":"1999-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 Dienstzulagen
 § 67. Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2, die mit der Schulaufsicht für ein ganzes Bundesland betraut sind, ohne einem Landesschulinspektor unterstellt zu sein, gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage, deren Höhe vom Bundesministerium für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen nach Maßgabe ihres Aufgabenkreises festgesetzt wird. Diese Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Beamten und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), der dem Beamten gebühren würde, wenn er zum Beamten der Verwendungsgruppe S 1 ernannt worden wäre, nicht übersteigen.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12107178","since":"1993-07-01","amended_by":"BGBl. Nr. 256/1993"} -->
+<!-- {"label":"§ 71","id":"NOR40010715","since":"1999-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Betrauung mit Aufgaben der Schulaufsicht
 § 71. (1) Wird ein Lehrer mit der Funktion eines Beamten des Schulaufsichtsdienstes betraut, so gebührt ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine Dienstzulage. Die Höhe der Dienstzulage ist gleich dem Unterschiedsbetrag zwischen seinem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen) und dem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen), auf den er Anspruch hätte, wenn er zum Beamten des Schulaufsichtsdienstes der entsprechenden Verwendungsgruppe ernannt worden wäre. Das gleiche gilt sinngemäß, wenn ein Beamter des Schulaufsichtsdienstes mit der Funktion eines Beamten des Schulaufsichtsdienstes einer höheren Verwendungsgruppe betraut wird.
@@ -2939,7 +2934,7 @@ Vergütung im militärluftfahrttechnischen Dienst
 (4) Bei der Anwendung der Überstellungsbestimmungen gilt die für Militärpersonen der Verwendungsgruppen M BO 1 oder M ZO 1 an Stelle einer Hochschulbildung vorgeschriebene besondere Ausbildung als abgeschlossenes Hochschulstudium.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR12116912","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 103","id":"NOR12116458","since":"1999-09-01","amended_by":"BGBl. I Nr. 161/1999"} -->
 
 ABSCHNITT IX
 Beamte des Post- und Fernmeldewesens
@@ -2980,7 +2975,7 @@ Schilling
 (7) Wird ein im Abs. 5 Z 1 oder 2 angeführter Beamter auf eine andere Planstelle ernannt oder übergeleitet, so kommt für ihn eine allfällige Ergänzungszulage nach § 12b nicht in Betracht.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR12110482","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 104","id":"NOR12116459","since":"1999-09-01","amended_by":"BGBl. I Nr. 161/1999"} -->
 
 Außerordentliche Vorrückung und Dienstalterszulage
 § 104. (1) Dem Beamten, der fünf Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine außerordentliche Vorrückung in der Höhe des letzten Vorrückungsbetrages seiner Verwendungsgruppe.
@@ -2988,7 +2983,7 @@ Außerordentliche Vorrückung und Dienstalterszulage
 (3) Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR12116913","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 105","id":"NOR12116460","since":"1999-09-01","amended_by":"BGBl. I Nr. 161/1999"} -->
 
 Dienstzulage
 § 105. (1) Dem Beamten des Post- und Fernmeldewesens im PTA-Bereich gebührt eine ruhegenußfähige Dienstzulage, wenn er dauernd mit einer Verwendung betraut ist, die nach der Anlage 1 zum BDG 1979 oder durch Verordnung nach § 229 Abs. 3 BDG 1979 einer der nachstehend angeführten Dienstzulagengruppen zugeordnet ist. Sie beträgt:
@@ -3338,7 +3333,7 @@ b) Sonn- und Feiertagsentschädigung ................. 2,91%.”
 (8) An Stelle oder neben der im Abs. 7 angeführten Leistungsprämie können auch Belohnungen in Form von nichtmonetären, aber geldwerten Leistungen gewährt werden. Solche Leistungen können zB darin bestehen, dem Beamten eine von ihm angestrebte, nicht im Rahmen des allgemeinen Fortbildungsplanes vorgesehene berufliche Fortbildung zu ermöglichen, oder Freizeit einzuräumen. Der Gegenwert solcher Belohnungen ist auf die im Abs. 7 angeführte Untergrenze anzurechnen.
 
 ## § 113b
-<!-- {"label":"§ 113b","id":"NOR12117430","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 113b","id":"NOR40001939","since":"1999-09-01"} -->
 
 Ruhegenußfähigkeit von Mehrleistungsanteilen bestimmter Zulagen und
 Fixgehälter
@@ -3513,7 +3508,7 @@ so gebührt ihm unter den Voraussetzungen der Abs. 2 oder 3 eine Ergänzungszula
 § 117. Wird ein Beamter gemäß § 249 BDG 1979 in die Besoldungsgruppe der Beamten des Post- und Fernmeldewesens übergeleitet, so gebührt ihm die besoldungsrechtliche Stellung, die sich aus der Anwendung des § 107 ergibt. § 12b Abs. 3 ist mit der Maßgabe anzuwenden, daß auch eine allfällige Verwendungszulage und eine allfällige Dienstzulage nach § 105 bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR12116919","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 118","id":"NOR12116466","since":"1999-09-01","amended_by":"BGBl. I Nr. 161/1999"} -->
 
 UNTERABSCHNITT D
 Beamte der Allgemeinen Verwaltung und Beamte in handwerklicher
@@ -4147,7 +4142,7 @@ mit der Maßgabe anzuwenden, daß hiebei von der Einstufung in dieser höheren B
 wirksam sind.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR12116926","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 138","id":"NOR40031192","since":"1999-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 UNTERABSCHNITT E
 Wachebeamte
@@ -4476,7 +4471,7 @@ angehört, so ist auf sie § 146 (allenfalls in Verbindung mit § 147) auch dann
 (2) § 137 Abs. 3 und 4 ist anzuwenden.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR12110225","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 149","id":"NOR40031197","since":"1999-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 UNTERABSCHNITT F
 Berufsoffiziere
@@ -4696,22 +4691,20 @@ Vergütung im militärluftfahrttechnischen Dienst
 angehört, so ist auf sie § 154 (allenfalls in Verbindung mit § 155) auch dann anzuwenden, wenn sie sich zum Zeitpunkt der Ernennung nicht mehr in einer dieser Einstufungen befindet
 (2) § 137 Abs. 3 und 4 ist anzuwenden.
 
-## § 156a
-<!-- {"label":"§ 156a","id":"NOR12116559","since":"1999-01-01"} -->
+## § 157
+<!-- {"label":"§ 157","id":"NOR12116469","since":"1999-09-01"} -->
 
-Unterabschnitt G
-Staatsanwälte der Gehaltsgruppen I bis III
-Überleitung in die Gehaltsgruppen St 1 bis St 3
-§ 156a. (1) Ein Staatsanwalt des Dienststandes, der einer der Gehaltsgruppen I bis III angehört, kann durch eine schriftliche Erklärung nach Maßgabe der in § 42 Abs. 2 festgelegten Zuordnung seiner Planstelle seine Überleitung in die Gehaltsgruppen St 1 bis St 3 bewirken. Eine solche Erklärung ist rechtsunwirksam, wenn ihr der Staatsanwalt eine Bedingung beifügt.
-(2) Wird die Erklärung bis zum Ablauf des Jahres 1999 abgegeben, wird die Überleitung mit 1. Jänner 1999 oder mit dem in der Erklärung angegebenen Monatsersten des Jahres 1999 wirksam. Wird die Erklärung erst nach dem Jahr 1999 abgegeben, wird die Überleitung mit dem auf die Abgabe der Erklärung folgenden Monatsersten wirksam.
-(3) Wird ein Staatsanwalt der Gehaltsgruppen I bis III gemäß Abs. 1 in eine der Gehaltsgruppen St 1 bis St 3 übergeleitet, so bestimmen sich seine Gehaltsstufe und sein nächster Vorrückungstermin nach der Zeit, die für seine Vorrückung nach § 42 Abs. 3 maßgebend gewesen wäre. Eine (allfällige) Dienstzulage steht dem übergeleiteten Staatsanwalt nur nach Maßgabe des § 44 und eine (allfällige) Ergänzungszulage nur nach Maßgabe des § 43 zu. Die Aufwandsentschädigung des übergeleiteten Staatsanwaltes bestimmt sich nach § 45.
-(4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
+ABSCHNITT XII
+SCHLUSSBESTIMMUNGEN
+Teuerungszulagen
+§ 157. (1) Sofern es zur Anpassung der Monatsbezüge an geänderte Lebenshaltungskosten notwendig ist, können durch Verordnung der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates Teuerungszulagen gewährt werden. Diese Teuerungszulagen sind in Hundertsätzen festzusetzen. Sie können für die einzelnen Teile des Monatsbezuges (§ 3 Abs. 2) auch verschieden hoch festgesetzt werden.
+(2) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles des Monatsbezuges, zu dem sie gewährt werden.
 
-## § 156b
-<!-- {"label":"§ 156b","id":"NOR12116938","since":"1999-01-01"} -->
+## § 158
+<!-- {"label":"§ 158","id":"NOR12117439","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Planstellen für Staatsanwälte der Gehaltsgruppen I bis III
-§ 156b. (1) Für die in den Gehaltsgruppen I bis III ernannten Staatsanwälte sind folgende Planstellen vorgesehen:
+§ 158. (1) Für die in den Gehaltsgruppen I bis III ernannten Staatsanwälte sind folgende Planstellen vorgesehen:
 --------------------------------------------------------------------
 Gehaltsgruppe Planstelle
 --------------------------------------------------------------------
@@ -4765,17 +4758,17 @@ Schilling
 (7) Dem Leiter der Staatsanwaltschaft gebührt eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II.
 (8) Dem Leiter der Oberstaatsanwaltschaft gebührt eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe III.
 
-## § 156c
-<!-- {"label":"§ 156c","id":"NOR12116939","since":"1999-01-01"} -->
+## § 159
+<!-- {"label":"§ 159","id":"NOR12117440","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Dienstalterszulage der Staatsanwälte der Gehaltsgruppen I bis III
-§ 156c. Den Staatsanwälten der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 4 199 S. Die §§ 8 und 10 sind sinngemäß anzuwenden.
+§ 159. Den Staatsanwälten der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 4 199 S. Die §§ 8 und 10 sind sinngemäß anzuwenden.
 
-## § 156d
-<!-- {"label":"§ 156d","id":"NOR12117441","since":"1999-01-01"} -->
+## § 160
+<!-- {"label":"§ 160","id":"NOR12117442","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Dienstzulage der Staatsanwälte der Gehaltsgruppen I bis III
-§ 156d. (1) Den Staatsanwälten der Gehaltsgruppen I bis III gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Staatsanwälten der Gehaltsgruppe I Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. 45,36% der Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
+§ 160. (1) Den Staatsanwälten der Gehaltsgruppen I bis III gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Staatsanwälten der Gehaltsgruppe I Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. 45,36% der Dienstzulage gelten als Abgeltung für zeitliche Mehrleistungen.
 (2) Die Dienstzulage beträgt in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I:
 Hundert-
 satz
@@ -4811,84 +4804,8 @@ Oberstaatsanwaltschaft .............................. 11,35
 3. Leiter einer Staatsanwaltschaft ........................ 14,12
 4. Leiter einer Oberstaatsanwaltschaft .................... 28,24.
 
-## § 156e
-<!-- {"label":"§ 156e","id":"NOR12116940","since":"1999-01-01"} -->
-
-Leistungsstrukturzulage für bestimmte Staatsanwälte der
-Gehaltsgruppen I und II
-§ 156e. (1) Eine Leistungsstrukturzulage gebührt im nachgenannten Ausmaß:
-1. den Staatsanwälten der Gehaltsgruppe I
-in den Gehaltsstufen 6 bis 10 ................... 1 281 S,
-in der Gehaltsstufe 11 .......................... 1 179 S,
-in der Gehaltsstufe 12 .......................... 1 076 S,
-in der Gehaltsstufe 13 .......................... 974 S,
-in der Gehaltsstufe 14 .......................... 871 S,
-in der Gehaltsstufe 15 .......................... 769 S,
-in der Gehaltsstufe 16 .......................... 666 S,
-2. den Staatsanwälten der Gehaltsgruppe II
-in den Gehaltsstufen 10 bis 13 .................. 923 S,
-in der Gehaltsstufe 14 .......................... 820 S,
-in der Gehaltsstufe 15 .......................... 718 S,
-in der Gehaltsstufe 16 .......................... 615 S.
-(2) Steht dem Staatsanwalt die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
-
-## § 156f
-<!-- {"label":"§ 156f","id":"NOR12116564","since":"1999-01-01"} -->
-
-Aufwandsentschädigung der Staatsanwälte der
-Gehaltsgruppen I bis III
-§ 156f. Den Staatsanwälten der Gehaltsgruppen I bis III gebührt eine Aufwandsentschädigung; sie beträgt in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I:
-Hundert-
-satz
-1. Staatsanwälte der Gehaltsstufen 1 bis 3 .............. 1,37
-2. Staatsanwälte der Gehaltsstufen 4 bis 6 .............. 1,64
-3. alle übrigen Staatsanwälte der Gehaltsgruppen ........ 2,50.
-I bis III
-
-## § 156g
-<!-- {"label":"§ 156g","id":"NOR12116565","since":"1999-01-01"} -->
-
-Ernennung eines Richters der Gehaltsgruppen I bis III zum
-Staatsanwalt
-§ 156g. Wird ein Richter der Gehaltsgruppen I bis III zum Staatsanwalt ernannt, so ändern sich seine Gehaltsstufe und sein Vorrückungstermin nicht, sofern sich nicht aus § 42 Abs. 1 letzter Satz oder § 156b Abs. 5 oder 6 anderes ergibt.
-
-## § 157
-<!-- {"label":"§ 157","id":"NOR12109243","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
-
-ABSCHNITT XII
-SCHLUSSBESTIMMUNGEN
-Teuerungszulagen
-§ 157. (1) Sofern es zur Anpassung der Monatsbezüge an geänderte Lebenshaltungskosten notwendig ist, können durch Verordnung der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates Teuerungszulagen gewährt werden. Diese Teuerungszulagen sind in Hundertsätzen festzusetzen. Sie können für die einzelnen Teile des Monatsbezuges (§ 3 Abs. 2) auch verschieden hoch festgesetzt werden.
-(2) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles des Monatsbezuges, zu dem sie gewährt werden.
-
-## § 157a
-<!-- {"label":"§ 157a","id":"NOR12113919","since":"1997-02-15"} -->
-
-Automationsunterstützte Datenverarbeitung
-§ 157a. (1) Im Sinne des § 274a BDG 1979 ist der Bundesminister für Finanzen ermächtigt, soweit dies zur Wahrnehmung der ihm in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von § 274a Abs. 1 BDG 1979 erfaßten Personaldatensysteme direkt Einsicht zu nehmen. Die Einsichtnahme ist nur in jenen Bereichen zulässig, in denen dem Bundesminister für Finanzen ein Mitwirkungsrecht zukommt.
-(2) Der Bundesminister für Finanzen ist weiters ermächtigt, Daten aus den von § 274a Abs. 1 BDG 1979 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
-
-## § 158
-<!-- {"label":"§ 158","id":"NOR12109244","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
-
-Öffentlich-rechtliche Dienstverhältnisse zu Fonds, Stiftungen
-oder Anstalten
-§ 158. Auf Personen, die in einem öffentlich-rechtlichen Dienstverhältnis zu Fonds, Stiftungen oder Anstalten stehen, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind, sind die Bestimmungen dieses Bundesgesetzes dem Sinne nach so weit anzuwenden, als nicht etwas anderes bestimmt ist.
-
-## § 159
-<!-- {"label":"§ 159","id":"NOR12109309","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
-
-Verweisungen auf andere Bundesgesetze
-§ 159. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese - sofern nicht ausdrücklich anderes angeordnet wird - in der jeweils geltenden Fassung anzuwenden.
-
-## § 160
-<!-- {"label":"§ 160","id":"NOR12109310","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
-
-Verordnungen
-§ 160. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
-
 ## § 161
-<!-- {"label":"§ 161","id":"NOR12117652","since":"1999-07-24","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 161","id":"NOR12117444","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Inkrafttreten
 § 161. (1) Dieses Bundesgesetz tritt - unbeschadet der Vorschrift des § 91 - am 1. Feber 1956 in Kraft.
@@ -5082,10 +4999,116 @@ Mit Ablauf des 31. Juli 1999 tritt § 142 Abs. 2 und 3 in der bis zu diesem Zeit
 - 2. § 63b Abs. 1 und 5 mit 1. April 1999.
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR12109248","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 162","id":"NOR12117445","since":"1999-09-01"} -->
 
 Vollziehung
 § 162. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister betraut.
+
+## § 165
+<!-- {"label":"§ 165","id":"NOR12117455","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+Gehalt
+§ 165. (1) Das Gehalt des Beamten des Schulaufsichtsdienstes wird durch die Verwendungsgruppe und durch die Gehaltsstufe bestimmt und beträgt:
+-----------------------------------------------------------
+in der Verwendungsgruppe
+in der -------------------------------------------
+Gehaltsstufe S 2 S 1
+-------------------------------------------
+Schilling
+-----------------------------------------------------------
+1 33 700 43 332
+2 35 302 45 566
+3 36 903 47 801
+4 38 502 50 036
+5 40 102 52 270
+6 42 784 54 506
+7 45 462 56 740
+8 48 140 59 469
+9 50 824 62 604
+10 53 503 65 747
+(2) Das Gehalt des Beamten beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1. Wird ein Landeslehrer zum Beamten des Schulaufsichtsdienstes ernannt, gebührt ihm die Gehaltsstufe, die ihm zukäme, wenn er vor seiner Anstellung als Beamter des Schulaufsichtsdienstes Bundeslehrer gewesen wäre.
+(3) Beamten der Verwendungsgruppe S 1, die durch sechs Jahre dieser Verwendungsgruppe angehören, gebührt eine ruhegenußfähige Dienstzulage in der Höhe von 1 539 S. Diese Zulage erhöht sich auf 3 079 S, wenn diese Beamten der Verwendungsgruppe S 1 durch zwölf Jahre angehören. In die Zeiträume von sechs und zwölf Jahren sind einzurechnen:
+- 1. Zeiten, in denen der Beamte mit der Funktion eines Landesschulinspektors betraut war,
+- 2. Zeiten als Direktor in der Dienstzulagengruppe I der Verwendungsgruppe L 1 mit einer Erhöhung von 15 vH (§ 57 Abs. 6) in dem zwei Jahre übersteigenden Ausmaß,
+- 3. Zeiten als Direktor in der Dienstzulagengruppe I der Verwendungsgruppe L 1 mit einer Erhöhung von 7,5 vH (§ 57 Abs. 6) in dem vier Jahre übersteigenden Ausmaß,
+- 4. Zeiten als Direktor in der Dienstzulagengruppe I der Verwendungsgruppe L 1 ohne Erhöhung gemäß § 57 Abs. 6 in dem sechs Jahre übersteigenden Ausmaß,
+- 5. Zeiten als Beamter der Verwendungsgruppe S 2 in dem acht Jahre übersteigenden Ausmaß.
+Werden unterschiedliche Zeiten zusammengezählt, sind zunächst die Zeiten mit den geringsten Abzügen und dann, aufsteigend nach dem Ausmaß der vorgesehenen Abzüge, die Zeiten mit höheren Abzügen zu berücksichtigen. Höhere Abzüge sind dabei um bereits abgerechnete niedrigere Abzüge zu vermindern.
+(4) Beamten der Verwendungsgruppe S 2, die durch zwölf Jahre dieser Verwendungsgruppe angehören und zwei Jahre in der höchsten Gehaltsstufe verbracht haben, gebührt eine ruhegenußfähige Dienstzulage in der Höhe von 1 806 S; in den Zeitraum von zwölf Jahren sind Zeiten einzurechnen, in denen der Beamte mit der Funktion eines Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2 betraut war.
+
+## § 166
+<!-- {"label":"§ 166","id":"NOR12117456","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+**Dienstalterszulage**
+§ 166. Dem Beamten des Schulaufsichtsdienstes, der vier Jahre in der höchsten Gehaltsstufe verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage in der Höhe von eineinhalb Vorrückungsbeträgen. Die §§ 8 und 10 sind auf das Erreichen der Dienstalterszulage anzuwenden.
+
+## § 167
+<!-- {"label":"§ 167","id":"NOR12117457","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+Dienstzulagen
+§ 167. Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2, die mit der Schulaufsicht für ein ganzes Bundesland betraut sind, ohne einem Landesschulinspektor unterstellt zu sein, gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage, deren Höhe vom Bundesminister für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen nach Maßgabe ihres Aufgabenkreises festgesetzt wird. Diese Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Beamten und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), der dem Beamten gebühren würde, wenn er zum Beamten der Verwendungsgruppe S 1 ernannt worden wäre, nicht übersteigen.
+
+## § 168
+<!-- {"label":"§ 168","id":"NOR12117458","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+**Überstellung**
+§ 168. (1) Wird ein Beamter aus der Verwendungsgruppe S 2 in die Verwendungsgruppe S 1 überstellt, gebühren ihm die Gehaltsstufe und allfällige Dienstalterszulage, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner Gehaltsstufe als Beamter der bisherigen Verwendungsgruppe notwendig ist, in dem fünf Jahre übersteigenden Ausmaß als Beamter der Verwendungsgruppe S 1 zurückgelegt hätte. An die Stelle des Zeitraumes von fünf Jahren tritt ein solcher von sieben Jahren, wenn der Beamte keine abgeschlossene Hochschulbildung im Sinne der Ernennungserfordernisse für die Verwendungsgruppe L 1 aufweist.
+(2) § 12a Abs. 5 bis 8 und § 12b sind anzuwenden.
+
+## § 169
+<!-- {"label":"§ 169","id":"NOR12117459","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+Betrauung mit Aufgaben der Schulaufsicht
+§ 169. (1) Ist ein Lehrer vor dem 1. September 1999 mit der Funktion eines Beamten des Schulaufsichtsdienstes betraut worden, gebührt ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine Dienstzulage. Die Höhe der Dienstzulage ist gleich dem Unterschiedsbetrag zwischen seinem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen) und dem Gehalt (einschließlich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen), auf den er Anspruch hätte, wenn er zum Beamten des Schulaufsichtsdienstes der entsprechenden Verwendungsgruppe ernannt worden wäre. Das gleiche gilt sinngemäß, wenn ein Beamter des Schulaufsichtsdienstes mit der Funktion eines Beamten des Schulaufsichtsdienstes einer höheren Verwendungsgruppe betraut wird.
+(2) Ist ein Lehrer vor dem 1. September 1999 mit der Fachinspektion für einzelne Gegenstände betraut worden, gebührt ihm für die Dauer dieser Verwendung zu seinem Monatsbezug als Lehrer eine Dienstzulage. Die Höhe der Dienstzulage hat sich nach dem Aufgabenkreis des Fachinspektors zu richten und ist vom zuständigen Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung festzusetzen. Die Dienstzulage darf dabei den Unterschiedsbetrag zwischen
+- 1. dem Gehalt des Fachinspektors (einschließlich der ruhegenußfähigen Zulagen) und
+- 2. dem Gehalt (einschließlich der ruhegenußfähigen Zulagen), das dem Fachinspektor gebühren würde, wenn er zum Beamten des Schulaufsichtsdienstes ernannt worden wäre,
+nicht übersteigen.
+(3) Von diesen Dienstzulagen und dem entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
+(4) Scheidet der Lehrer vor Ablauf des Jahres 2002 durch Versetzung oder Übertritt in den Ruhestand aus dem Dienststand aus, sind die Dienstzulagen nach den Abs. 1 und 2 für die Bemessung des Ruhegenusses anrechenbar, wenn der Lehrer zu diesem Zeitpunkt der Besoldungsgruppe der Lehrer angehört und seit mindestens einem Jahr in einer den Anspruch auf diese Dienstzulage begründenden Verwendung steht.
+(5) Durch schriftliche Erklärung können Lehrer, die
+- 1. gemäß Abs. 1 mit der Funktion eines Beamten des Schulaufsichtsdienstes betraut sind oder
+- 2. gemäß Abs. 2 lediglich hinsichtlich eines Teiles ihres Beschäftigungsausmaßes mit der Fachinspektion für einzelne Gegenstände betraut sind oder
+- 3. lediglich vertretungsweise mit der Funktion als Fachinspektoren betraut sind,
+bewirken, daß auf sie statt der Abs. 1 bis 4 die Besoldungsregelung des § 71 anzuwenden ist.
+(6) Eine solche schriftliche Erklärung kann rechtswirksam frühestens am 1. April 1999 abgegeben werden. Sie ist rechtsunwirksam, wenn ihr der Lehrer eine Bedingung beigefügt hat.
+(7) Wird die schriftliche Erklärung bis spätestens zum 31. Dezember 1999 abgegeben, wird die Maßnahme nach Abs. 5 mit 1. September 1999 wirksam. Erfüllt jedoch ein Lehrer die Voraussetzungen für eine Maßnahme nach Abs. 5 erst ab einem nach dem 1. September gelegenen Tag des Jahres 1999, wird die Maßnahme mit diesem späteren Tag wirksam. Ist dieser Tag kein Monatserster, wird die Maßnahme nach Abs. 5 mit dem darauffolgenden Monatsersten wirksam.
+(8) Wird die schriftliche Erklärung nach Ablauf des 31. Dezember 1999 abgegeben, wird die Maßnahme nach Abs. 5 mit dem Monatsersten wirksam, der dem Tag dieser Abgabe folgt.
+(9) Die Fachinspektoren-Zulagenverordnung 1970, BGBl. Nr. 267, gilt als Verordnung im Sinne des Abs. 2. Sie ist ausschließlich auf Anspruchsfälle nach Abs. 2 anzuwenden.
+
+## § 170
+<!-- {"label":"§ 170","id":"NOR12117447","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+**ABSCHNITT XII**
+**SCHLUSSBESTIMMUNGEN**
+**Teuerungszulagen**
+§ 170. (1) Sofern es zur Anpassung der Monatsbezüge an geänderte Lebenshaltungskosten notwendig ist, können durch Verordnung der Bundesregierung im Einvernehmen mit dem Hauptausschuß des Nationalrates Teuerungszulagen gewährt werden. Diese Teuerungszulagen sind in Hundertsätzen festzusetzen. Sie können für die einzelnen Teile des Monatsbezuges (§ 3 Abs. 2) auch verschieden hoch festgesetzt werden.
+(2) Die Teuerungszulagen teilen das rechtliche Schicksal des Teiles des Monatsbezuges, zu dem sie gewährt werden.
+
+## § 171
+<!-- {"label":"§ 171","id":"NOR12117448","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+Automationsunterstützte Datenverarbeitung
+§ 171. (1) Im Sinne des § 280 BDG 1979 ist der Bundesminister für Finanzen ermächtigt, soweit dies zur Wahrnehmung der ihm in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von § 280 Abs. 1 BDG 1979 erfaßten Personaldatensysteme direkt Einsicht zu nehmen. Die Einsichtnahme ist nur in jenen Bereichen zulässig, in denen dem Bundesminister für Finanzen ein Mitwirkungsrecht zukommt.
+(2) Der Bundesminister für Finanzen ist weiters ermächtigt, Daten aus den von § 280 Abs. 1 BDG 1979 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
+
+## § 172
+<!-- {"label":"§ 172","id":"NOR12117449","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+**Öffentlich-rechtliche Dienstverhältnisse zu Fonds, Stiftungen oder Anstalten**
+§ 172. Auf Personen, die in einem öffentlich-rechtlichen Dienstverhältnis zu Fonds, Stiftungen oder Anstalten stehen, die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind, sind die Bestimmungen dieses Bundesgesetzes dem Sinne nach so weit anzuwenden, als nicht etwas anderes bestimmt ist.
+
+## § 173
+<!-- {"label":"§ 173","id":"NOR12117450","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+**Verweisungen auf andere Bundesgesetze**
+§ 173. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese sofern nicht ausdrücklich anderes angeordnet wird in der jeweils geltenden Fassung anzuwenden.
+
+## § 174
+<!-- {"label":"§ 174","id":"NOR12117451","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+**Verordnungen**
+§ 174. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 175
 <!-- {"label":"§ 175","id":"NOR12116471","since":"1999-08-18","amended_by":"BGBl. I Nr. 161/1999"} -->
@@ -5281,6 +5304,12 @@ Mit Ablauf des 31. Juli 1999 tritt § 142 Abs. 2 und 3 in der bis zu diesem Zeit
 - 1. § 28 Abs. 1, § 30 Abs. 1, § 31 Abs. 2, § 40a Abs. 1, § 40b Abs. 2 Z 1 bis 6, § 42 Abs. 1, § 44, § 48 Abs. 1, § 48a Abs. 1, § 50 Abs. 4, § 52 Abs. 1, § 55 Abs. 1, § 56 Abs. 2, § 57 Abs. 2, § 58 Abs. 4 und 6, § 59 Abs. 2, § 59a Abs. 1, 2, 2a, 3 und 5a Z 2, § 59b Abs. 1, 2, 3, 4, 5 und 6, § 60 Abs. 1, 3 und 4, § 60a Abs. 2, § 62a Abs. 2, 3 und 5, § 65 Abs. 1, 3 und 4, § 72 Abs. 1, § 74 Abs. 1, § 81 Abs. 2, § 82a Abs. 1, § 82b Abs. 4, § 83 Abs. 1, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 98 Abs. 2, § 101 Abs. 2 Z 2 bis 6, § 103 Abs. 2, 3 und 5, § 105 Abs. 1, 2 und 4, § 109 Abs. 1, § 111 Abs. 2, § 112 Abs. 1, § 114 Abs. 2 Z 1 bis 6 und Abs. 3, § 115 Abs. 1, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 138 Abs. 1, § 140 Abs. 1, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 156b Abs. 2, § 156c und § 156e Abs. 1 mit 1. Jänner 1999,
 - 2. § 63b Abs. 1 und 5 mit 1. April 1999.
 (34) § 2, § 12a Abs. 2 Z 1, § 103 Abs. 1, § 104 Abs. 1 und 2, § 105 Abs. 1 und 3, der Unterabschnitt D des XI. Abschnittes und die Änderung der Bezeichnungen der Unterabschnitte D bis H des XI. Abschnittes in der Fassung des Bundesgesetzes BGBl. I Nr. 161/1999 treten mit 1. September 1999 in Kraft. Gleichzeitig tritt § 105 Abs. 2 in der bis dahin geltenden Fassung außer Kraft.
+
+## § 176
+<!-- {"label":"§ 176","id":"NOR12117453","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+**Vollziehung**
+§ 176. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161429","since":"1986-04-01"} -->
