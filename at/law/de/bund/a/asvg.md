@@ -593,6 +593,17 @@ language_status: "official"
 § 380. (1) Für die Ablehnung von Mitgliedern der Schiedsgerichte gelten sinngemäß die Bestimmungen der §§ 19 bis 22 der Jurisdiktionsnorm, RGBl. Nr. 111/1895, in der jeweils geltenden Fassung. Die Ablehnung ist beim Schiedsgericht zu erklären.
 (2) Über die Ablehnung eines Beisitzers entscheidet der Vorsitzende, über die des ständigen Vorsitzenden oder eines seiner Stellvertreter das Oberlandesgericht Wien. Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig.
 
+## § 381
+<!-- {"label":"§ 381","id":"NOR12093930","since":"1974-01-01"} -->
+
+**Abteilungen des Schiedsgerichtes.**
+§ 381. (1) Bei jedem Schiedsgericht ist zu bilden:
+- a) eine land(forst)wirtschaftliche Abteilung für die Angelegenheiten der Kranken-, Unfall- und Pensionsversicherung der Dienstnehmer in land(forst)wirtschaftlichen Betrieben sowie für die Angelegenheiten der Unfallversicherung der selbständig Erwerbstätigen in land(forst)wirtschaftlichen Betrieben und ihre versicherten Familienangehörigen,
+- b) eine allgemeine Abteilung für die Angelegenheiten anderer Art.
+(2) Überdies können nach Bedarf folgende Abteilungen gebildet werden:
+- a) eine Abteilung für die Dienstnehmer des Bergbaues für die Angelegenheiten der Krankenversicherung und der Pensionsversicherung, soweit zu deren Durchführung die Versicherungsanstalt des österreichischen Bergbaues sachlich zuständig ist,
+- b) eine Abteilung für Eisenbahnbedienstete für die Angelegenheiten der Kranken-, der Unfall- und der Pensionsversicherung, soweit zu deren Durchführung die Versicherungsanstalt der österreichischen Eisenbahnen zuständig ist, ferner für die Angelegenheiten der zusätzlichen Pensionsversicherung von Bediensteten der Privatbahnunternehmungen (§ 479).
+
 ## § 382
 <!-- {"label":"§ 382","id":"NOR12093931","since":"1956-01-01"} -->
 
@@ -607,6 +618,18 @@ language_status: "official"
 § 384. (1) Durch die rechtzeitige Einbringung der Klage tritt der Bescheid des Versicherungsträgers im Umfang des Klagebegehrens außer Kraft; insoweit werden frühere Bescheide, die durch den außer Kraft getretenen Bescheid abgeändert worden sind, nicht wieder wirksam.
 (2) Der Versicherungsträger hat dem Kläger die Leistung, die Gegenstand der Klage ist, bis zur rechtskräftigen Beendigung des Verfahrens vorläufig insoweit zu gewähren, als dies dem außer Kraft getretenen Bescheid entspricht.
 (3) Die Bestimmung des Abs. 2 gilt nicht, wenn der Versicherungsträger im Hinblick auf eine Änderung der Verhältnisse während des Verfahrens einen neuen Bescheid erläßt, ferner bei Streitigkeiten über die Wiederaufnahme des Heilverfahrens Unfallverletzter.
+
+## § 386
+<!-- {"label":"§ 386","id":"NOR12093936","since":"1974-01-01"} -->
+
+**Vertretung vor dem Schiedsgericht.**
+§ 386. (1) Zur Vertretung vor dem Schiedsgericht sind außer Rechtsanwälten zuzulassen:
+- 1. handlungsfähige nahe Angehörige, und zwar der Ehegatte sowie Eltern, Großeltern, Kinder, Schwiegerkinder, Enkel und Geschwister der Partei oder ihres Ehegatten,
+- 2. der Dienstgeber der Partei oder Personen, die im gleichen Betriebe wie die Partei beschäftigt sind,
+- 3. Bevollmächtigte der gesetzlichen beruflichen Vertretung, kollektivvertragsfähigen Berufsvereinigung oder Gewerkschaft, die nach ihrem Wirkungsbereich für die Partei in Betracht kommt oder im Falle des Aufenthaltes im Inland in Betracht käme,
+- 4. bei juristischen Personen auch ein Mitglied eines geschäftsführenden Organes oder ein eigener Angestellter,
+- 5. bei Sozialversicherungsträgern überdies ein Mitglied eines geschäftsführenden Organs oder ein Angestellter eines anderen Versicherungsträgers oder des Hauptverbandes.
+(2) Mitglieder eines Schiedsgerichtes sind von der Vertretung vor diesem Schiedsgericht ausgeschlossen.
 
 ## § 387
 <!-- {"label":"§ 387","id":"NOR12093937","since":"1956-01-01"} -->
@@ -786,6 +809,18 @@ language_status: "official"
 **Nähere Vorschriften über die Führung der Versicherungsunterlagen.**
 § 459. Das Bundesministerium für soziale Verwaltung hat nach Anhörung des Hauptverbandes nähere Vorschriften über den Umfang, den Inhalt und die Form der von den Versicherungsträgern nach § 457 zu führenden Aufzeichnungen sowie über die Mitwirkung der Behörden der Arbeitslosenversicherung und der Kriegsopferversorgung nach § 458 zu erlassen.
 
+## § 461
+<!-- {"label":"§ 461","id":"NOR12094039","since":"1974-01-01"} -->
+
+**NEUNTER TEIL.**
+**Sonderbestimmungen.**
+**ABSCHNITT I.**
+**Versicherung der unständig beschäftigten Arbeiter in der Land- und Forstwirtschaft.**
+**Umfang der Versicherung.**
+§ 461. (1) Unständig beschäftigte Arbeiter in der Land- und Forstwirtschaft (§ 27) sind in der Kranken-, Unfall- und Pensionsversicherung nach Maßgabe der Bestimmungen dieses Abschnittes versichert (vollversichert).
+(2) Die Versicherung der unständig beschäftigten Arbeiter nach Abs. 1 wird, soweit in diesem Abschnitt nichts anderes bestimmt wird, in der Kranken- und Unfallversicherung nach den sonstigen Vorschriften über diese Versicherungen, in der Pensionsversicherung nach den sonstigen Vorschriften über die Pensionsversicherung der Arbeiter durchgeführt.
+(Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 31/1973)
+
 ## § 462
 <!-- {"label":"§ 462","id":"NOR12094040","since":"1962-01-01"} -->
 
@@ -802,6 +837,12 @@ language_status: "official"
 § 463. (1) Das Recht auf Weiterversicherung in der Krankenversicherung ist innerhalb von sechs Wochen nach dem letzten Arbeitstag der unständigen Beschäftigung (§ 462) geltend zu machen.
 (2) Für die Erfüllung der Vorversicherungszeit von 26 Wochen beziehungsweise sechs Wochen sind je vier Arbeitstage (§ 462 Abs. 3) als eine Woche zu zählen.
 
+## § 465
+<!-- {"label":"§ 465","id":"NOR12094043","since":"1974-01-01"} -->
+
+**Ausweis.**
+§ 465. Das Nähere über Form, Inhalt, Einziehung und Umtausch des Ausweises ist in den Satzungen der zuständigen Gebietskrankenkasse zu regeln. Das Bundesministerium für soziale Verwaltung kann nach Anhörung des Hauptverbandes bindende Richtlinien hierüber erlassen.
+
 ## § 467
 <!-- {"label":"§ 467","id":"NOR12094045","since":"1962-01-01"} -->
 
@@ -814,6 +855,13 @@ language_status: "official"
 
 **Leistungen aus der Unfallversicherung.**
 § 469. Bei der Ermittlung der Bemessungsgrundlage nach der Beitragsgrundlage in der Unfallversicherung sind für pflichtversicherte unständig Beschäftigte die Beitragsgrundlagen gemäß § 466 zu berücksichtigen. Im übrigen sind die Bestimmungen der §§ 178 bis 180 und 182 entsprechend anzuwenden.
+
+## § 471
+<!-- {"label":"§ 471","id":"NOR12094049","since":"1974-01-01"} -->
+
+**Meldestellen.**
+§ 471. (1) Die Gemeinden haben als Meldestellen an der Durchführung der Kranken-, Unfall- und Pensionsversicherung der unständig beschäftigten Arbeiter mitzuwirken, insbesondere die Meldungen der unständig beschäftigten Arbeiter entgegenzunehmen und an die zuständigen Gebietskrankenkassen weiterzuleiten, die Ausweise für unständig beschäftigte Arbeiter auszustellen, umzutauschen und der zuständigen Gebietskrankenkasse vorzulegen sowie die Richtigkeit der Eintragungen in den Ausweisen nachzuprüfen. Auf Verlangen der zuständigen Gebietskrankenkassen haben sie Verzeichnisse über die jeweils in ihrem Amtsbereich unständig beschäftigten Arbeiter zu führen und diese Verzeichnisse der zuständigen Gebietskrankenkasse auf deren Verlangen zu übermitteln.
+(2) In Gemeinden mit mehr als 10.000 Einwohnern haben die Gebietskrankenkassen, sofern es die örtlichen Verhältnisse erfordern, zur Durchführung der im Abs. 1 bezeichneten Aufgaben eigene Meldestellen zu errichten. In sonstigen Gemeinden können sie solche eigene Meldestellen errichten. Die Gemeinden haben diese Meldestellen bei der Erfüllung ihrer Aufgaben zu unterstützen.
 
 ## § 471a
 <!-- {"label":"§ 471a","id":"NOR12094050","since":"1973-01-01"} -->
