@@ -203,7 +203,7 @@ tätig sind. Soweit in dieser Verordnung personenbezogene Bezeichnungen wie zB B
 (9) Bei Fahrbetrieb ohne Fahrzeugführer ist durch Einfriedungen oder auf andere Weise das unbefugte Betreten, Befahren oder Benutzen des Bahnkörpers zu verhindern. Wenn es die Betriebssicherheit erfordert, kann die Behörde dies auf bestimmten Streckenabschnitten auch bei anderen Betriebsarten vorschreiben.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40005335","since":"2000-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR40005472","since":"2004-07-01"} -->
 
 Oberbau
 § 17. (1) Der Oberbau muß die vom maßgebenden Lastenzug bei der Streckenhöchstgeschwindigkeit ausgeübten statischen und dynamischen Kräfte sicher und ohne bleibende Verformung aufnehmen können.
@@ -225,7 +225,7 @@ nicht überschreiten.
 (8) Die Längsneigung der Gleise und die Zug- und Bremskräfte der Züge sind so aufeinander abzustimmen, daß
 - 1. die Züge auch unter ungünstigen Betriebsverhältnissen sicher zum Halten gebracht werden können und
 - 2. ein liegengebliebener Zug von einem anderen fortbewegt werden kann.
-(9) (Anm.: tritt mit 1. 7. 2004 in Kraft)
+(9) Fernstellbare Weichen müssen gegen Umstellen gesichert werden können, solange ihre beweglichen Teile von einem Zug besetzt sind.
 (10) Bewegliche Teile von Weichen, die mit mehr als 15 km/h gegen die Spitze befahren werden, müssen in ihren Endlagen formschlüssig festgelegt werden können.
 (11) (Anm.: tritt mit 1. 7. 2008 in Kraft)
 (12) Abschlüsse an Gleisenden sind zu kennzeichnen und so zu gestalten, daß sie den Erfordernissen genügen.
@@ -396,12 +396,12 @@ Die Forderung nach Beleuchtungsanlagen kann auch durch die allgemeine Straßenbe
 (11) Die Bestimmungen der Abs. 1, 2 und 4 gelten sinngemäß, wenn Stützmauern in Verbindung mit einer Sohle einen Trog bilden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40005348","since":"2000-07-01"} -->
+<!-- {"label":"§ 30","id":"NOR40005518","since":"2004-07-01"} -->
 
-Haltestellen
+**Haltestellen**
 § 30. (1) Haltestellen sind
 - 1. durch Zeichen als solche kenntlich zu machen; bei Haltestellen in Hoch- oder Tieflage sind die Zugänge zu kennzeichnen,
-- 2. (Anm.: tritt mit 1. 7. 2004 in Kraft)
+- 2. mit dem Namen der Haltestelle zu bezeichnen und mit Fahrplänen und Linienübersichten der diese Haltestelle anfahrenden Linien auszustatten und
 - 3. als Doppelhaltestelle zu kennzeichnen, wenn an einem Bahnsteig zwei Züge hintereinander halten und abgefertigt werden können.
 (2) Haltestellen sollen Bahnsteige aufweisen sowie Wetterschutz und Sitzmöglichkeiten bieten.
 (3) Bahnsteige sowie deren Zu- und Abgänge müssen eine lichte Durchgangshöhe von mindestens 2,50 m aufweisen; geringfügige Unterschreitungen durch Unterzüge, Beleuchtungskörper, Leiteinrichtungen oder ähnliche Einbauten sind zulässig.
