@@ -28,7 +28,8 @@ language_status: "official"
 § 3. Die Fahrtkostenvergütung ist erstmals spätestens drei Monate ab Bekanntgabe der Daten nach § 2 und in der Folge jeweils zum Monatsersten im voraus auszuzahlen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12065342","since":"1995-11-01"} -->
+<!-- {"label":"§ 4","id":"NOR40025013","since":"2001-11-22","amended_by":"BGBl. II Nr. 403/2001"} -->
 
 § 4. (1) Diese Verordnung tritt mit 1. November 1995 in Kraft.
+(1a) § 1 in der Fassung der Verordnung BGBl. II Nr. 403/2001 tritt mit 1. Jänner 2002 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Inneres, BGBl. Nr. 788/1994, außer Kraft.
