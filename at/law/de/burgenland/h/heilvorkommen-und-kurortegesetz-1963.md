@@ -320,11 +320,11 @@ Für nachstehende Personen können vom Bürgermeister Ermäßigungen der Kurtaxe
 | i) | Kinder und Enkelkinder von Kurgästen vom 6. bis zum 16. Lebensjahr | 50 v.H. |
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG12004913","since":"1963-12-01"} -->
+<!-- {"label":"§ 25","id":"LBG40010550","since":"1972-07-28","amended_by":"LGBl. Nr. 29/1972"} -->
 
 **§ 25**
 **Ausmaß und Berechnung der Kurtaxen**
-(1) Die Kurtaxe beträgt pro Person und Tag des Aufenthaltes im Kurbezirk mindestens 1, höchstens aber 4 Schilling. Die Landesregierung wird ermächtigt, die tatsächliche Höhe der Kurtaxe in den einzelnen Kurordnungen innerhalb des im 1. Satz festgelegten Rahmens festzusetzen. Sie ist weiters ermächtigt, in den Kurordnungen eine Staffelung der Kurtaxe nach innerem und äußerem Kurbezirk sowie nach Vor-, Haupt- und Nachsaison vorzunehmen.
+(1) Die Kurtaxe beträgt pro Person und Tag des Aufenthaltes im Kurbezirk mindestens einem, höchstens aber sechs Schilling. Innerhalb dieses Rahmens hat die Landesregierung die tatsächliche Höhe der Kurtaxe in den einzelnen Kurordnungen unter Berücksichtigung von Art und Umfang der vorhandenen Kuranlagen und Einrichtungen (§17 Abs. 4 lit. a) festzusetzen. Dabei kann eine Staffelung der Kurtaxe nach innerem und äußerem Kurbezirk sowie nach Vor-, Haupt- und Nachsaison vorgenommen werden.
 (2) Bei der Berechnung der Kurtaxe wird bei einem mehr als dreitägigem Aufenthalt der Ankunfts- und Abreisetag als 1 Tag gezählt. Die Kurtaxe darf nur für eine Aufenthaltsdauer bis zu 3 Monaten berechnet werden.
 
 ## § 26
@@ -506,19 +506,18 @@ Folgende in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigen
 (4) Mit der Vollziehung dieses Gesetzes ist die Landesregierung betraut. Durchführungsverordnungen zu dem vorliegenden Gesetz können bereits vom Tage seiner Kundmachung an erlassen werden; sie treten frühestens mit dem Geltungsbeginn des Gesetzes in Kraft. Die Kurordnungen für die bestehenden Kurorte sind längstens binnen drei Monaten nach dem Inkrafttreten dieses Gesetzes zu erlassen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG12004925","since":"1963-12-01"} -->
+<!-- {"label":"Anl. 1","id":"LBG40010568","since":"1972-07-28","amended_by":"LGBl. Nr. 29/1972"} -->
 
-**Anhang I**
-**(Zu § 3 Z 2)**
-Als Voraussetzung zur Anerkennung als Heilquelle muß das Quellwasser im Sinne des § 3 Z 2 folgende spezifische Beschaffenheit bzw. Inhaltsstoffe in folgenden Mindestmengen aufweisen:
+Anhang I
+(Zu § 3 Z. 2)
+Als Voraussetzung zur Anerkennung als Heilquelle muß das Quellwasser im Sinne des § 3 Z. 2 folgende spezifische Beschaffenheit bzw. Inhaltsstoffe in folgenden Mindestmengen aufweisen:
 - a) einen Mindestgehalt von 1 Gramm gelöster Stoffe im Kilogramm des Wassers oder
-- b) eine gleichbleibende Temperatur von mindestens 20ºC am Quellenaustritt oder
+- b) eine gleichbleibende Temperatur von mindestens 20 Grad C am Quellenaustritt oder
 - c) einen Mindestgehalt an natürlichem, freiem Kohlendioxyd am Quellenaustritt von 250 mg für Trinkkuren bzw. 1000 mg für Badekuren im Kilogramm des Quellwassers oder
 - d) unabhängig von der Gesamtmineralisierung einen Mindestgehalt an einem der folgend angeführten pharmakologisch wirksamen Inhaltsstoffe:
 Eisenquellen Eisen 10 mg/kg
 Jodquellen Jod 1 mg/kg
 Schwefelquellen titrierbaren Schwefel 1 mg/kg
-Arsenquellen 0,7 mg/kg
 Radonwässer:
 für Trinkkuren 100.10 - 9 Curie-Radiumemanation/kg
 für Badekuren 10.10 - 9 Curie-Radiumemanation/kg
@@ -555,31 +554,31 @@ Charakteristik des Quellwassers; Menge und Zusammensetzung der frei aufsteigende
 - g) Bewertung des Analysenbefundes und Diskussion etwaiger, seit der vorausgegangenen Analyse eingetretener Veränderungen des Quellwassers.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"LBG12004938","since":"1963-12-01"} -->
+<!-- {"label":"Anl. 4","id":"LBG40010572","since":"1972-07-28","amended_by":"LGBl. Nr. 29/1972"} -->
 
-**Anhang IV**
-**(Zu § 8)**
+Anhang IV
+(Zu § 8)
 Eine Kleine Heilwasseranalyse muß folgende Angaben umfassen:
 - a) Sinnesprüfung bei der Probenahme und im Laboratorium mit Datum;
 - b) physikalische und physikalisch-chemische Untersuchung:
-Quellschüttung, Quelltemperatur, Lufttemperatur, Wetter und vorausgegangene Witterung, Luftdruck, Dichte bei 20 ºC, elektrolytische Leitfähigkeit bei 20 ºC, Trockenrückstand bei 180 ºC, pH-Wert elektrometrisch an der Quelle bestimmt, radioaktive Spurenstoffe Radium und Radon, Menge der frei aufsteigenden Quellgase;
-- c) chemische Untersuchung; mindestens die Ionen: Kalium, Natrium, Ammonium, Calcium, Magnesium, Eisen, Mangan, Nitrit, Nitrat, Chlorid, Sulfat und Hydrogencarbonat, gegebenenfalls sonstige, die Quelle charakterisierende Bestandteile wie Jod, Arsen Hydrogensulfid in mg/kg, mval/kg und mval%; von nichtdissoziierten Bestandteilen meta-Kiesel-säure in mg/kg und mmol/kg; von Quellgasen freies Kohlen-dioxyd und, falls charakterisierend, Schwefelwasserstoff in mg/kg, mmol/kg und ml/kg bezogen auf 0 ºC und 760 mmHg;
-Summenbildung in den genannten Stoffgruppen, Zusammensetzung der frei aufsteigenden Quellgase, falls für die Quellnutzung wesentlich (z. B. Nutzung zu Kohlensäure-Gasbädern);
+Quellschüttung, Quelltemperatur, Lufttemperatur, Wetter und vorausgegangene Witterung, Luftdruck, Dichte bei 20 Grad C, elektrolytische Leitfähigkeit bei 20 Grad C, Trockenrückstand bei 180 Grad C, pH-Wert elektrometrisch an der Quelle bestimmt, radioaktive Spurenstoffe Radium und Radon, Menge der frei aufsteigenden Quellgase;
+- c) chemische Untersuchung; mindestens die Ionen: Kalium, Natrium, Ammonium, Calcium, Magnesium, Eisen, Mangan, Nitrit, Nitrat, Chlorid, Sulfat und Hydrogencarbonat, gegebenenfalls sonstige, die Quelle charakterisierende Bestandteile wie Jod, Hydrogensulfid in mg/kg, mval/kg und mval%; von nichtdissoziierten Bestandteilen meta-Kiesel-säure in mg/kg und mmol/kg; von Quellgasen freies Kohlen-dioxyd und, falls charakterisierend, Schwefelwasserstoff in mg/kg, mmol/kg und ml/kg bezogen auf 0 Grad C und 760 mmHg;
+Summenbildung in den genannten Stoffgruppen, Zusammensetzung der frei aufsteigenden Quellgase, falls für die Quellnutzung wesentlich (z.B. Nutzung zu Kohlensäure-Gasbädern);
 Kaliumpermanganatverbrauch; Charakteristik des Quellwassers;
 - d) Gehalt an wertbestimmenden, balneotherapeutisch maßgebenden Inhaltsstoffen am Ort des Gebrauches (badefertig gefüllte Wanne, Trinkauslaß, Inhalationsnebel) auch bei flüchtigen oder leicht veränderlichen Stoffen;
 - e) hygienisch-bakteriologische Untersuchung;
 - f) Bewertung des Analysenbefundes und Diskussion etwaiger seit der letzten vorausgegangenen Analyse eingetretener Veränderungen des Quellwassers.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"LBG40010575","since":"1963-12-01"} -->
+<!-- {"label":"Anl. 5","id":"LBG40010577","since":"1972-07-28","amended_by":"LGBl. Nr. 29/1972"} -->
 
-**Anhang V**
-**(Zu § 8)**
+Anhang V
+(Zu § 8)
 Eine Kontrollanalyse muß folgende Angaben umfassen:
 - a) Sinnesprüfung bei der Probenahme und im Laboratorium mit Datum;
 - b) physikalische und physikalisch-chemische Untersuchung:
-Quellschüttung, Quelltemperatur, Lufttemperatur, Wetter und vorausgegangene Witterung, Luftdruck, elektrolytische Leitfähigkeit bi 20° C, Trockenrückstand bsi 180°C, pH-Wert eletrometrisch an der Quelle bestimmt, Radon falls für die Quelle charakterisierend, Menge der frei aufsteigenden Quellgase, falls therapeutisch genutzt;
-- c) Chemische Untersuchung: Quantitative Bestimmung der Ionen Calcium, Magnesium, Eisen, Chlorid, Sulfat und Hydrogencarbonat, Berechnung von Natrium + Kalium als Natrium aus der Anionen- und Kationendifferenz, ferner charakterisierender Bestandteil wie Jod und Arsen in mg/kg, Mval/kg und Mval% sowie des titrierbaren Schwefels in mg/kg; freies Kohlendioxyd in mg/kg, mmol/kg und ml/kg bezogen auf 0°C und 760 mm Hg; Mengenmessung und Zusammensetzung der frei aufsteigenden Quellgase, falls für die Quellnutzung wesentlich (z. B. Nutzung zu Kohlensäuregas-Bädern);
+Quellschüttung, Quelltemperatur, Lufttemperatur, Wetter und vorausgegangene Witterung, Luftdruck, elektrolytische Leitfähigkeit bei 20° C, Trockenrückstand bei 180°C, pH-Wert eletrometrisch an der Quelle bestimmt, Radon falls für die Quelle charakterisierend, Menge der frei aufsteigenden Quellgase, falls therapeutisch genutzt;
+- c) Chemische Untersuchung: Quantitative Bestimmung der Ionen Calcium, Magnesium, Eisen, Chlorid, Sulfat und Hydrogencarbonat, Berechnung von Natrium + Kalium als Natrium aus der Anionen- und Kationendifferenz, ferner charakterisierender Bestandteil wie Jod in mg/kg, Mval/kg und Mval% sowie des titrierbaren Schwefels in mg/kg; freies Kohlendioxyd in mg/kg, mmol/kg und ml/kg bezogen auf 0°C und 760 mm Hg; Mengenmessung und Zusammensetzung der frei aufsteigenden Quellgase, falls für die Quellnutzung wesentlich (z.B. Nutzung zu Kohlensäuregas-Bädern);
 Ammoniak, Nitrate und Nitrite qualitativ, Kaliumpermanganatverbrauch; Charakteristik des Quellwassers;
 - d) Gehalt an wertbestimmenden, belneotherapeutsich maßgebenden Inhaltsstoffen am Ort des Gebrauches (badefertig gefüllte Wanne, Trinkauslaß, Inhalationsnebel) auch bei flüchtigen oder leicht veränderlichen Stofen;
 - e) Hygienisch-bakteriologische Untersuchung;
