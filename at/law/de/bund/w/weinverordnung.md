@@ -134,7 +134,7 @@ und nicht mehr als 2,8.
 L-Ascorbinsäure ist trocken und luftdicht verschlossen sowie lichtgeschützt aufzubewahren. Die angebrochene Packung muß hermetisch wiederverschließbar sein.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12135981","since":"1992-10-03"} -->
+<!-- {"label":"§ 4","id":"NOR12141766","since":"1997-05-22","amended_by":"BGBl. II Nr. 132/1997"} -->
 
 Weitere Weinbehandlungsmittel
 § 4. Zur Weinbehandlung ist weiters die Verwendung folgender Stoffe unter den angeführten Voraussetzungen zugelassen:
@@ -173,7 +173,7 @@ in Salzsäure unlösliche Anteile nicht mehr als 200 mg/kg
 Chlorid nicht mehr als 250 mg/kg
 Sulfat nicht mehr als 2 500 mg/kg
 Blei nicht mehr als 10 mg/kg
-Er darf zur Entsäuerung des Weines bis zu einem Mindestgehalt von 0,4 Gramm Weinsäure je Liter verwendet werden, wobei sich der Calciumgehalt des Weines auf nicht mehr als 220 Milligramm je Liter erhöhen darf. Überdies darf er auch mit kleinen Mengen des Calciumdoppelsalzes der D-Weinsäure und der L-Apfelsäure versetzt sein. Solche SO2 spezielle Kalkpräparate können allein („Doppelsalzentsäuerung'') oder in Kombination mit Weinsäure („verbesserte Doppeltsalzentsäuerung'') verwendet werden. Der kohlensäure Kalk darf mit reinem Wasser gewaschen, aber nur mit Wein (Most) angerührt werden.
+Er darf zur Entsäuerung des Weines bis zu einem Mindestgehalt von 0,4 Gramm Weinsäure je Liter verwendet werden, wobei sich der Calciumgehalt des Weines, ausgenommen Weine des Jahrganges 1996, auf nicht mehr als 220 Milligramm je Liter erhöhen darf. Überdies darf er auch mit kleinen Mengen des Calciumdoppelsalzes der D-Weinsäure und der L-Apfelsäure versetzt sein. Solche SO2 spezielle Kalkpräparate können allein („Doppelsalzentsäuerung'') oder in Kombination mit Weinsäure („verbesserte Doppeltsalzentsäuerung'') verwendet werden. Der kohlensäure Kalk darf mit reinem Wasser gewaschen, aber nur mit Wein (Most) angerührt werden.
 - 3. Metaweinsäure
 Metaweinsäure hat mindestens 32% veresterte Weinsäure und nach Hydrolyse mindestens 105% Weinsäure, bezogen auf das Ausgangsprodukt, zu enthalten.
 Sie darf zur Stabilisierung bis zu einem Ausmaß von 20 Gramm je 100 Liter zugegeben werden.
