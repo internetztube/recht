@@ -106,12 +106,12 @@ schriftlich zu informieren. Diese Information kann auch durch Aushang an einer g
 (4) Im übrigen gelten hinsichtlich der erworbenen Anwartschaften die Vorschriften des BPG mit der Maßgabe, daß an die Stelle der Beendigung des Arbeitsverhältnisses der Betriebsübergang tritt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40028941","since":"2002-07-01","amended_by":"BGBl. I Nr. 52/2002"} -->
+<!-- {"label":"§ 6","id":"NOR40033069","since":"2002-07-11","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 **Haftung bei Betriebsübergang**
 § 6. (1) Sofern andere gesetzliche Regelungen oder Gläubigerschutzbestimmungen für den Arbeitnehmer nicht günstigeres bestimmen, haften für Verpflichtungen aus einem Arbeitsverhältnis zum Veräußerer, die vor dem Zeitpunkt des Übergangs begründet wurden, der Veräußerer und der Erwerber zur ungeteilten Hand, wobei hinsichtlich der Haftung des Erwerbers § 1409 ABGB anzuwenden ist. Dies gilt insbesondere für Leistungen aus betrieblichen Pensionszusagen des Veräußerers, die im Zeitpunkt des Betriebsüberganges bereits erbracht werden.
 (2) Für Abfertigungsansprüche, die nach dem Betriebsübergang entstehen, haftet der Veräußerer fünf Jahre nach dem Betriebsübergang und nur mit jenem Betrag, der dem fiktiven Abfertigungsanspruch im Zeitpunkt des Betriebsübergangs entspricht. Für Ansprüche auf eine Betriebspension aus einem Leistungsfall nach dem Betriebsübergang haftet der Veräußerer fünf Jahre nach dem Betriebsübergang und nur mit jenem Betrag, der den im Zeitpunkt des Betriebsübergangs bestehenden Pensionsanwartschaften entspricht. Sofern zum Zeitpunkt des Betriebsübergangs Rückstellungen gemäß § 211 Abs. 2 des Handelsgesetzbuches für Abfertigungs- oder Pensionsanwartschaften mit der dafür nach § 14 Abs. 5 EStG oder § 11 BPG im gesetzlichen Ausmaß zu bildenden Wertpapierdeckung oder gleichwertige Sicherungsmittel auf den Erwerber übertragen werden, haftet der Veräußerer für die im ersten oder zweiten Satz genannten Beträge nur für eine allfällige Differenz zwischen dem Wert der übertragenen Sicherungsmittel und dem Wert der fiktiven Ansprüche jeweils zum Zeitpunkt des Betriebsübergangs; diese Haftung endet ein Jahr nach dem Betriebsübergang. Der Veräußerer hat die betroffenen Arbeitnehmer von der Übertragung der Sicherungsmittel zu informieren. Der Erwerber hat die vom Veräußerer übertragene Wertpapierdeckung oder die Sicherungsmittel zumindest in dem in den beiden ersten Sätzen genannten Zeitraum in seinem Vermögen zu halten. Die Wertpapierdeckung oder die Sicherungsmittel dürfen während dieses Zeitraums nur zur Befriedigung von Abfertigungs- oder Betriebspensionsansprüchen der Arbeitnehmer vermindert werden. Die übertragene Wertpapierdeckung darf während dieses Zeitraums auf die Verpflichtung des Erwerbers nach § 14 Abs. 5 oder 7 EStG nicht angerechnet werden.
-(3) Bei Spaltungen im Sinne des Spaltungsgesetzes, Art. I des Gesellschaftsrechtsänderungsgesetzes 1993, BGBl. Nr. 458/1993, gilt als Veräußerer jene Gesellschaft, der die Verbindlichkeiten nach dem Spaltungsplan zuzuordnen sind.
+(3) Bei Spaltungen im Sinne des Spaltungsgesetzes, Art. XIII des EU-Gesellschaftsrechtsänderungsgesetzes, BGBl. Nr. 304/1996, gilt als Veräußerer jene Gesellschaft, der die Verbindlichkeiten nach dem Spaltungsplan zuzuordnen sind.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12117629","since":"1999-10-01","amended_by":"BGBl. I Nr. 120/1999"} -->
@@ -295,7 +295,7 @@ begründet ist.
 § 18. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40031574","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
+<!-- {"label":"§ 19","id":"NOR40033070","since":"2002-07-11","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum *1) in Kraft.
@@ -311,9 +311,10 @@ begründet ist.
 - 10. § 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2001 tritt mit 1. Jänner 2001 in Kraft.
 - 11. § 7b Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft und ist auf Sachverhalte anzuwenden, die sich nach dem 31. Dezember 2001 ereignen.
 - 12. § 3a und § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2002 treten mit 1. Juli 2002 in Kraft und gelten für Betriebsübergänge, die sich nach dem 30. Juni 2002 ereignen.
-§ 6 Abs. 2 erster und zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2002 gilt auch für Betriebsübergänge vor dem 1. Juli 2002 mit der Maßgabe, dass die 5-Jahres-Frist mit 1. Juli 2002 zu laufen beginnt.
-- 12. (Anm.: richtig: 13.) § 7b Abs. 3 und 6, die Überschrift zu § 18 sowie § 19 Abs. 2 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2002 tritt mit 1. Juli 2002 in Kraft.
+§ 6 Abs. 2 erster und zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2002 gilt auch für Betriebsübergänge vor dem 1. Juli 2002 mit der Maßgabe, dass die Fünfjahresfrist mit 1. Juli 2002 zu laufen beginnt.
+- 13. § 7b Abs. 3 und 6, die Überschrift zu § 18 sowie § 19 Abs. 2 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2002 tritt mit 1. Juli 2002 in Kraft.
 - 14. Die §§ 11 Abs. 2 und 3, 14a, 14b, 15a und 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2002 treten mit 1. Juli 2002 in Kraft.
+- 15. § 2 Abs. 2 Z 12 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 tritt mit 1. Jänner 2003 in Kraft, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, etwas anderes angeordnet wird.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz der Bundesminister für Finanzen;
 - 1a. hinsichtlich des § 7b Abs. 3 und Abs. 6 der Bundesminister für Finanzen;

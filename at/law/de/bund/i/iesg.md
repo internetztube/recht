@@ -298,6 +298,15 @@ Vertretung von Anspruchsberechtigten
 § 13c. (1) Wird der Anspruchsberechtigte (§ 1 Abs. 1) im Verfahren nach diesem Bundesgesetz vor einer Geschäftsstelle durch einen bevorrechteten Gläubigerschutzverband vertreten, der statutengemäß in einem solchen Verfahren Anspruchsberechtigten ausnahmslos unentgeltlichen Rechtsschutz gewährt, schuldet der Fonds einem solchen Rechtsvertreter insbesondere für die im Zusammenhang mit der Ermittlung des Anspruches auf Insolvenz-Ausfallgeld nach § 3 Abs. 1 erster Satz aufgelaufenen Unkosten je vertretenem Anspruchsberechtigten eine pauschalierte Abgeltung von 59 Euro zuzüglich Umsatzsteuer; daran ändert nichts, dass ein solcher Gläubigerschutzverband sich diesbezüglich auf eigene Kosten eines Rechtsvertreters bzw. eines Steuerberaters bedient.
 (2) Der im Abs. 1 genannte Pauschalbetrag ist mit Wirkung ab 1. Jänner des Jahres 2003 und jedes darauffolgenden Jahres mit der Aufwertungszahl (§ 108a ASVG) des jeweiligen Kalenderjahres zu vervielfachen und kaufmännisch auf einen vollen Eurobetrag zu runden. Der neue Pauschalbetrag gilt hinsichtlich der in diesem Kalenderjahr vertretenen Anspruchsberechtigten.
 
+## § 13d
+<!-- {"label":"§ 13d","id":"NOR40033121","since":"2002-07-11","amended_by":"BGBl. I Nr. 100/2002"} -->
+
+Beiträge nach dem Betrieblichen Mitarbeitervorsorgegesetz
+§ 13d. (1) Für die vom Arbeitgeber zu leistenden Beiträge gemäß § 6 Abs. 1 des Betrieblichen Mitarbeitervorsorgegesetzes (BMVG), BGBl. I Nr. 100/2002, oder nach gleichartigen österreichischen Rechtsvorschriften gilt § 13a Abs. 1 bis 4 mit der Maßgabe, dass an die Stelle der Dienstnehmerbeitragsanteile zur gesetzlichen Sozialversicherung die MV-Kassenbeiträge treten.
+(2) Für die vom Arbeitgeber zu leistenden Übertragungsbeträge gemäß § 47 Abs. 3 BMVG oder nach gleichartigen österreichischen Rechtsvorschriften schuldet der Fonds der MV-Kasse die vom Arbeitgeber nicht bezahlten Beträge. § 13a Abs. 3 und 4 ist anzuwenden, wobei an die Stelle der Dienstnehmerbeitragsanteile zur gesetzlichen Sozialversicherung die Übertragungsbeträge treten und an die Stelle des Sozialversicherungsträgers die MV-Kasse tritt.
+(3) Abs. 1 gilt für die dem Sachbereich der Abfertigungsregelung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz unterliegenden Arbeitnehmer (Lehrlinge) und die diese beschäftigenden Betriebe (Unternehmungen) mit der Maßgabe, dass an die Stelle des Sozialversicherungsträgers die Bauarbeiter-Urlaubs- und Abfertigungskasse tritt. § 13b Abs. 2 zweiter Satz ist nicht anzuwenden.
+(4) Der Fonds hat die auf den Arbeitgeber entfallenden Verzugszinsen nach Maßgabe des § 6 Abs. 2 BMVG bis zum Ablauf des gemäß § 13a Abs. 3 jeweils in Frage kommenden Verrechnungszeitpunktes für die nach den Abs. 1 bis 3 erfolgenden Zahlungen zu entrichten.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40019656","since":"2001-08-01","amended_by":"BGBl. I Nr. 88/2001"} -->
 
