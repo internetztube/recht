@@ -91,7 +91,7 @@ language_status: "official"
 (3) Analysen, die dem Versorger die Qualitätsüberwachung ermöglichen, dürfen nur von zugelassenen Labors durchgeführt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40009061","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 4","id":"NOR40033509","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Besondere Voraussetzungen**
 § 4. (1) Pflanzgut von Zierpflanzen darf nur dann mit einem Hinweis auf die Sorte oder die Pflanzengruppe in Verkehr gebracht werden, wenn folgende Voraussetzungen erfüllt sind:
@@ -105,7 +105,7 @@ language_status: "official"
 (2) Pflanzgut von Gemüsearten darf nur in Verkehr gebracht werden, wenn die genannte Sorte
 - 1. in mindestens einem Vertragsstaat gemäß der Richtlinie 70/458/EWG (ABl. Nr. L 225 vom 12. 10. 1970, S 7) oder
 - 2. in mindestens einem Vertragsstaat amtlich
-zugelassenen ist. Für das Zulassungsverfahren gemäß Z 2 beim Bundesamt und Forschungszentrum für Landwirtschaft sind die Bestimmungen des ersten bis dritten Hauptstückes des vierten Teiles des Saatgutgesetzes 1997, BGBl. I Nr. 72, anzuwenden, jedoch mit der Maßgabe, dass anstelle des Begriffes Saatgut der Begriff Pflanzgut tritt und dass die Anhörung der Sortenzulassungskommission vor der Zulassung nicht erforderlich ist.
+zugelassenen ist. Für das Zulassungsverfahren gemäß Z 2 beim Bundesamt für Ernährungssicherheit sind die Bestimmungen des ersten bis dritten Hauptstückes des vierten Teiles des Saatgutgesetzes 1997, BGBl. I Nr. 72, anzuwenden, jedoch mit der Maßgabe, dass anstelle des Begriffes Saatgut der Begriff Pflanzgut tritt und dass die Anhörung der Sortenzulassungskommission vor der Zulassung nicht erforderlich ist.
 (3) Pflanzgut von Obstarten darf nur mit einem Hinweis auf die Sorte in Verkehr gebracht werden, wobei folgende Voraussetzungen erfüllt sein müssen:
 - 1. bei einer Einstufung als „CAC-Material” muß
   - a) die genannte Sorte entweder allgemein bekannt und in einem der Register gemäß § 12 Abs. 1 Z 1 und 2 oder in einem Verzeichnis gemäß § 12 Abs. 1 Z 4 eingetragen sein und
@@ -152,13 +152,16 @@ Bei Unterlagen, die keiner Sorte angehören, ist nur auf die betreffende Art ode
 § 7. Zur Behebung von vorübergehenden, mindestens in einem Mitgliedstaat auftretenden und innerhalb der Europäischen Gemeinschaft nicht zu beseitigenden Schwierigkeiten in der allgemeinen Versorgung mit Pflanzgut darf Pflanzgut einer bestimmten Kategorie, das weniger strengen Anforderungen unterworfen ist, auf Grund einer Ermächtigung der Kommission der Europäischen Gemeinschaften für einen bestimmten Zeitraum in Verkehr gebracht werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40009071","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 8","id":"NOR40033510","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Zulassung von Versorgern und Labors**
 § 8. (1) Die Zulassung von Versorgern mit Sitz oder Wohnsitz im Inland ist beim Landeshauptmann zu beantragen. Der Landeshauptmann hat Versorger mit Bescheid zuzulassen, wenn die Voraussetzungen gemäß Abs. 5 Z 1 vorliegen. Soweit dies zur Sicherung der Einhaltung der Vorschriften dieses Bundesgesetzes erforderlich ist, sind Bedingungen und Auflagen vorzuschreiben.
-(2) Die Zulassung von Labors mit Sitz im Inland ist beim Bundesamt und Forschungszentrum für Landwirtschaft zu beantragen. Das Bundesamt und Forschungszentrum für Landwirtschaft hat Labors mit Bescheid zuzulassen, wenn die Voraussetzungen gemäß Abs. 5 Z 2 vorliegen. Soweit dies zur Sicherung der Einhaltung der Vorschriften dieses Bundesgesetzes erforderlich ist, sind Bedingungen und Auflagen vorzuschreiben.
+(2) Die Zulassung von Labors mit Sitz im Inland ist beim Bundesamt für Ernährungssicherheit zu beantragen. Das Bundesamt für Ernährungssicherheit hat Labors mit Bescheid zuzulassen, wenn die Voraussetzungen gemäß Abs. 5 Z 2 vorliegen. Soweit dies zur Sicherung der Einhaltung der Vorschriften dieses Bundesgesetzes erforderlich ist, sind Bedingungen und Auflagen vorzuschreiben.
 (3) Als zugelassene Labors gelten
-- 1. Bundesämter und Bundesanstalten nach dem Bundesgesetz über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. Nr. 515/1994;
+- 1. folgende Einrichtungen:
+  - a) Bundesämter und Bundesanstalten nach dem Bundesgesetz über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. Nr. 515/1994;
+  - b) das Bundesamt für Ernährungssicherheit;
+  - c) die Österreichische Agentur für Gesundheit und Ernährungssicherheit GmbH;
 - 2. folgende Landesanstalten:
   - a) Lebensmitteluntersuchungsanstalt Kärnten;
   - b) Landwirtschaftliches Versuchszentrum Steiermark;
@@ -200,39 +203,39 @@ Bei Unterlagen, die keiner Sorte angehören, ist nur auf die betreffende Art ode
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat weiters mit Verordnung die vom Versorger routinemäßig zu kontrollierenden kritischen Punkte im Erzeugungsverfahren, den Inhalt und den Umfang der Aufzeichnungen sowie den Umfang und die Methoden der Probenahme festzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40009073","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 11","id":"NOR40033511","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Befugnisse und Pflichten der Behörden**
 § 11. (1) Die Organe der jeweils zuständigen Behörden sind befugt, während der Betriebszeiten alle für die Überprüfung der Einhaltung der Bestimmungen dieses Bundesgesetzes maßgeblichen Nachforschungen anzustellen, die entsprechenden Betriebsräume, Lager- und Erzeugungsstätten zu betreten und Proben - insbesondere auch im Hinblick auf Gemeinschaftsprüfungen und -tests - zu entnehmen. Versorger und Labors sind von der jeweils zuständigen Behörde regelmäßig - insbesondere im Hinblick auf die Einhaltung der Pflichten gemäß § 10 - zu überwachen.
-(2) Die Überwachung hat nach Möglichkeit im Zusammenhang mit den Überprüfungen nach dem Pflanzenschutzgesetz 1995 zu erfolgen. Die Probenahme zum Zwecke von Gemeinschaftsprüfungen und -tests kann auch von Organen des Bundesamtes und Forschungszentrums für Landwirtschaft durchgeführt werden.
+(2) Die Überwachung hat nach Möglichkeit im Zusammenhang mit den Überprüfungen nach dem Pflanzenschutzgesetz 1995 zu erfolgen. Die Probenahme zum Zwecke von Gemeinschaftsprüfungen und -tests kann auch von Organen des Bundesamtes für Ernährungssicherheit durchgeführt werden.
 (3) Die Organe der Behörden haben einen Ausweis mit sich zu führen, der beweist, daß sie im Auftrag der Behörden tätig sind, und diesen auf Verlangen des Betriebsinhabers vorzuweisen. Sie genießen in Ausübung ihres Dienstes den Schutz, der Beamten (§ 74 Z 4 StGB) gewährt wird.
 (4) Betriebsinhaber sind verpflichtet, den Überwachungsorganen auf deren Verlangen das Betreten zu gestatten, in die Aufzeichnungen Einsicht zu gewähren, alle zur Überprüfung der Einhaltung der Bestimmungen dieses Bundesgesetzes notwendigen Auskünfte zu erteilen sowie ihren Anordnungen bezüglich der überprüften Waren Folge zu leisten. Die Organe des öffentlichen Sicherheitsdienstes haben den Überwachungsorganen über deren Ersuchen zur Sicherung der Ausübung der angeführten Aufgaben im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 (5) Der Landeshauptmann hat Pflanzgut stichprobenweise auf die Einhaltung der Vorschriften dieses Bundesgesetzes hin zu überprüfen.
 (6) Die Behörden können natürlichen und juristischen Personen des öffentlichen oder privaten Rechts Aufgaben gemäß diesem Bundesgesetz, die unter ihrer Aufsicht und Kontrolle zu erfüllen sind, übertragen, sofern diese Personen und ihre Mitglieder am Ergebnis der von ihnen getroffenen Maßnahmen kein persönliches Interesse haben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40009074","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 12","id":"NOR40033512","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Registrierung von Sorten von Zierpflanzenarten und Obstarten**
 § 12. (1) Die Registrierung einer Sorte hat zu erfolgen durch Eintragung in
 - 1. das Sortenschutzregister gemäß Sortenschutzgesetz, BGBl. Nr. 108/1993,
 - 2. das Register gemäß Art. 87 der Verordnung (EG) Nr. 2100/94 des Rates (ABl. Nr. L 227 vom 1. 9. 1994, S 1),
-- 3. ein bis zur Erstellung eines gemeinschaftlichen Obstsortenregisters gültiges Register für Sorten von Obstarten, das vom Bundesamt und Forschungszentrum für Landwirtschaft zu führen ist, wenn
+- 3. ein bis zur Erstellung eines gemeinschaftlichen Obstsortenregisters gültiges Register für Sorten von Obstarten, das vom Bundesamt für Ernährungssicherheit zu führen ist, wenn
   - a) eine Eintragung in ein Register gemäß Z 1 oder 2 oder eine Eintragung gemäß Abs. 3 nicht vorliegt,
   - b) für die betreffende Sorte eine amtliche Beschreibung erfolgt ist und
   - c) diese Sorte bereits vor dem 1. Jänner 1993 in Verkehr gebracht wurde oder
-- 4. ein vom Versorger geführtes Verzeichnis, das dem Landeshauptmann und dem Bundesamt und Forschungszentrum für Landwirtschaft zugänglich sein und diesen auf Verlangen auch unentgeltlich zur Verfügung gestellt werden muß.
-(2) Die Eintragung in das Register gemäß Abs. 1 Z 3 ist rechtzeitig, mindestens jedoch zwei Monate vor der Anerkennung beim Bundesamt und Forschungszentrum für Landwirtschaft zu beantragen.
+- 4. ein vom Versorger geführtes Verzeichnis, das dem Landeshauptmann und dem Bundesamt für Ernährungssicherheit zugänglich sein und diesen auf Verlangen auch unentgeltlich zur Verfügung gestellt werden muß.
+(2) Die Eintragung in das Register gemäß Abs. 1 Z 3 ist rechtzeitig, mindestens jedoch zwei Monate vor der Anerkennung beim Bundesamt für Ernährungssicherheit zu beantragen.
 (3) Die Befristung der Sorteneintragung gemäß Abs. 1 Z 3 erlischt, wenn zwischenzeitlich in mindestens zwei Mitgliedstaaten eine Eintragung der betreffenden Sorte in ein amtliches Register erfolgt ist und diese Sorte von der Europäischen Gemeinschaft nach dem Verfahren des Art. 21 der Richtlinie 92/34/EWG bestätigt wurde.
 (4) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat zur Umsetzung von Rechtsvorschriften der Europäischen Gemeinschaft durch Verordnung festzulegen:
 - 1. die Angaben, die die Verzeichnisse gemäß Abs. 1 Z 4 zu enthalten haben, und
 - 2. die Anforderungen, denen die Verzeichnisse gemäß Abs. 1 Z 4 zu entsprechen haben.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40009081","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 13","id":"NOR40033513","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Anerkennung von Pflanzgut von Obstarten**
-§ 13. (1) Die Anerkennung von Pflanzgut von Obstarten ist vom Versorger beim Bundesamt und Forschungszentrum für Landwirtschaft zu beantragen.
+§ 13. (1) Die Anerkennung von Pflanzgut von Obstarten ist vom Versorger beim Bundesamt für Ernährungssicherheit zu beantragen.
 (2) Der Antrag hat insbesondere folgende Angaben zu enthalten:
 - 1. Name (Firma) und Anschrift des Antragstellers;
 - 2. Sortenbezeichnung und Vermehrungsstufe;
@@ -242,12 +245,12 @@ Bei Unterlagen, die keiner Sorte angehören, ist nur auf die betreffende Art ode
 - 6. Angaben zur phytosanitären Prüfung (§ 4 Abs. 3 Z 2 lit. b);
 - 7. allfällige Hinweise auf besondere, für den Anbau wichtige Eigenschaften (wie Boden, Klima oder Erziehungssystem);
 - 8. Nachweise über Art und Menge des Ausgangsmaterials.
-(3) Das Bundesamt und Forschungszentrum für Landwirtschaft hat über die Anerkennung von Pflanzgut eine Bescheinigung auszustellen, wenn die Voraussetzungen gemäß § 4 Abs. 3 Z 2 erfüllt sind, wobei die Erfüllung der Voraussetzung gemäß § 4 Abs. 3 Z 2 lit. b durch ein Labor oder durch Vorlage entsprechender Begleitdokumente (§ 5 Abs. 3) bestätigt sein muß. Ansonsten ist der Antrag mit Bescheid abzuweisen.
+(3) Das Bundesamt für Ernährungssicherheit hat über die Anerkennung von Pflanzgut eine Bescheinigung auszustellen, wenn die Voraussetzungen gemäß § 4 Abs. 3 Z 2 erfüllt sind, wobei die Erfüllung der Voraussetzung gemäß § 4 Abs. 3 Z 2 lit. b durch ein Labor oder durch Vorlage entsprechender Begleitdokumente (§ 5 Abs. 3) bestätigt sein muß. Ansonsten ist der Antrag mit Bescheid abzuweisen.
 (4) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat nach dem Stand der Wissenschaft und Technik durch Verordnung festzulegen:
 - 1. die Merkmale, auf welche sich die Untersuchungen mindestens zu erstrecken haben;
 - 2. die Mindestanforderungen für die Durchführung der Untersuchungen;
 - 3. weitere Erfordernisse für die Antragstellung, insbesondere Zeitpunkt.
-(5) Die Anerkennung ist vom Bundesamt und Forschungszentrum für Landwirtschaft mit Bescheid aufzuheben, wenn eine der Voraussetzungen gemäß Abs. 3 nicht oder nicht mehr erfüllt ist.
+(5) Die Anerkennung ist vom Bundesamt für Ernährungssicherheit mit Bescheid aufzuheben, wenn eine der Voraussetzungen gemäß Abs. 3 nicht oder nicht mehr erfüllt ist.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40009075","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
@@ -280,10 +283,10 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (2) Bei stichprobenartigen Untersuchungen ist eine Gebühr jedoch nur dann zu entrichten, wenn Zuwiderhandlungen gegen Bestimmungen dieses Bundesgesetzes festgestellt werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40009078","since":"2000-07-08","amended_by":"BGBl. I Nr. 39/2000"} -->
+<!-- {"label":"§ 17","id":"NOR40033514","since":"2002-07-20","amended_by":"BGBl. I Nr. 110/2002"} -->
 
 **Anwendbarkeit der Bestimmungen anderer Rechtsvorschriften**
-§ 17. (1) Soweit sich aus diesem Bundesgesetz nichts anderes ergibt, hat das Bundesamt und Forschungszentrum für Landwirtschaft das AVG anzuwenden. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist sachlich in Betracht kommende Oberbehörde und im Instanzenzug übergeordnete Behörde.
+§ 17. (1) Soweit sich aus diesem Bundesgesetz nichts anderes ergibt, hat das Bundesamt für Ernährungssicherheit das AVG anzuwenden. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist sachlich in Betracht kommende Oberbehörde und im Instanzenzug übergeordnete Behörde.
 (2) Soweit in diesem Bundesgesetz auf andere Rechtsvorschriften verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 18
