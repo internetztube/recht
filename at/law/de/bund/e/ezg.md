@@ -29,14 +29,14 @@ Anspruch auf Einsatzzulage
 (4) Bei Bediensteten, die der Anwendung des Nebengebührenzulagengesetzes, BGBl. Nr. 485/ 1971, unterliegen, sind auf 75 vH der Einsatzzulage die für die nebengebührenzulagenrechtliche Behandlung der anspruchsbegründenden Nebengebühren maßgebenden Bestimmungen des Nebengebührenzulagengesetzes anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12063832","since":"1992-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR12065185","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
 Höhe der Einsatzzulage
 § 2. (1) Die Einsatzzulage beträgt für einen Beamten
 - 1. bei einem Einsatz gemäß § 2 Abs. 1 lit. a WG das 2,8fache,
 - 2. bei einem Einsatz gemäß § 2 Abs. 1 lit. b oder c WG das Zweieinhalbfache
-des ihm nach dem Gehaltsgesetz 1956 gebührenden Monatsbezuges mit Ausnahme der Haushaltszulage, höchstens jedoch das Vierfache des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
-(2) Für einen Vertragsbediensteten gilt Abs. 1 mit der Maßgabe, daß an die Stelle des Monatsbezuges mit Ausnahme der Haushaltszulage das Monatsentgelt zuzüglich allfälliger Zulagen nach § 8a des Vertragsbedienstetengesetzes 1948 mit Ausnahme der Haushaltszulage tritt.
+des ihm nach dem Gehaltsgesetz 1956 gebührenden Monatsbezuges mit Ausnahme der Kinderzulage, höchstens jedoch das Vierfache des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
+(2) Für einen Vertragsbediensteten gilt Abs. 1 mit der Maßgabe, daß an die Stelle des Monatsbezuges mit Ausnahme der Kinderzulage das Monatsentgelt zuzüglich allfälliger Zulagen nach § 8a des Vertragsbedienstetengesetzes 1948 mit Ausnahme der Kinderzulage tritt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12063833","since":"1992-07-01"} -->
