@@ -140,10 +140,10 @@ Unterricht
 (4) Der zureichende Erfolg eines im Abs. 1 oder 2 genannten Unterrichtes ist jährlich vor Schulschluß durch eine Prüfung an einer im § 5 genannten entsprechenden Schule nachzuweisen, soweit auch die Schüler dieser Schulen am Ende des Schuljahres beurteilt werden. Wird ein solcher Nachweis nicht erbracht, so hat der Bezirksschulrat anzuordnen, daß das Kind seine Schulpflicht im Sinne des § 5 zu erfüllen hat. Gegen die Entscheidung des Bezirksschulrates ist kein ordentliches Rechtsmittel zulässig.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12121410","since":"1985-02-22"} -->
+<!-- {"label":"§ 12","id":"NOR12124058","since":"1992-08-01","amended_by":"BGBl. Nr. 456/1992"} -->
 
-**Besuch von im Inland gelegenen Schulen mit ausländischem Lehrplan**
-§ 12. (1) Die allgemeine Schulpflicht kann durch den Besuch von im Inland gelegenen Schulen, an denen nach ausländischem Lehrplan unterrichtet wird, erfüllt werden, wenn dies in zwischenstaatlichen Vereinbarungen vorgesehen, oder eine solche Schule durch Verordnung des Bundesministers für Unterricht, Kunst und Sport als zur Erfüllung der Schulpflicht geeignet anerkannt worden ist. (BGBl. Nr. 322/1975, Art. I Z 8)
+Besuch von im Inland gelegenen Schulen mit ausländischem Lehrplan
+§ 12. (1) Die allgemeine Schulpflicht kann durch den Besuch von im Inland gelegenen Schulen, an denen nach ausländischem Lehrplan unterrichtet wird, erfüllt werden, wenn dies in zwischenstaatlichen Vereinbarungen vorgesehen, oder eine solche Schule durch Verordnung des Bundesministers für Unterricht und Kunst als zur Erfüllung der Schulpflicht geeignet anerkannt worden ist.
 (2) Der Abschluß solcher zwischenstaatlicher Vereinbarungen beziehungsweise eine solche Anerkennung darf nur erfolgen, wenn der Unterricht im wesentlichen jenem an einer der im § 5 genannten Schulen gleichkommt und - soweit es sich um die Erfüllung der Schulpflicht durch Kinder österreichischer Staatsbürgerschaft handelt - ein zusätzlicher Unterricht nach österreichischem Lehrplan zur Erreichung des Lehrzieles einer entsprechenden österreichischen Schule erteilt wird.
 
 ## § 13
@@ -246,12 +246,12 @@ Personenkreis
 (4) Die Berufsschulpflicht kann auch durch den Besuch einer nicht mit dem Öffentlichkeitsrecht ausgestatteten Berufsschule erfüllt werden, doch ist in diesem Fall der zureichende Erfolg des Unterrichtes durch eine Prüfung über den Jahreslehrstoff am Ende eines jeden Schuljahres an einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Berufsschule nachzuweisen. Wird ein solcher Nachweis nicht erbracht, so hat der Landesschulrat anzuordnen, daß der Berufsschulpflichtige fernerhin eine öffentliche oder mit dem Öffentlichkeitsrecht ausgestattete Berufsschule zu besuchen hat. Gegen die Entscheidung des Landesschulrates ist kein ordentliches Rechtsmittel zulässig.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12121419","since":"1985-02-22"} -->
+<!-- {"label":"§ 23","id":"NOR12124059","since":"1992-08-01","amended_by":"BGBl. Nr. 456/1992"} -->
 
-**Befreiung vom Besuch der Berufsschule**
-§ 23. (1) Berufsschulpflichtige sind auf Ansuchen ihrer Eltern oder sonstigen Erziehungsberechtigten, volljährige Berufsschulpflichtige auf eigenes Ansuchen vom Besuch der Berufsschule insoweit zu befreien, als sie einen dem Lehrplan der betreffenden Berufsschule entsprechenden oder gleichwertigen Berufsschulunterricht oder einen mindestens gleichwertigen anderen Unterricht bereits mit Erfolg besucht haben. Die Gleichwertigkeit stellt der Bundesminister für Unterricht, Kunst und Sport nach Anhören der Landesschulräte (Kollegium) allgemein oder auf Antrag eines Landesschulrates im Einzelfall fest. (BGBl. Nr. 322/1975, Art. I Z 14)
-(2) Außerdem können Berufsschulpflichtige auf Ansuchen ihrer Eltern oder sonstigen Erziehungsberechtigten, volljährige Berufsschulpflichtige auf eigenes Ansuchen aus gesundheitlichen, wirtschaftlichen, sozialen oder sonstigen in ihrer Person liegenden Gründen vom Besuch der Berufsschule ganz oder teilweise, mit oder ohne Verpflichtung zur Ablegung von Prüfungen, befreit werden. Unter wirtschaftlichen Gründen im Sinne dieser Bestimmung sind auch besondere wirtschaftliche Umstände des Betriebes, in dem der Berufsschulpflichtige tätig ist, zu verstehen, wobei jedoch die Befreiung nur bei Schülern von ganzjährigen Berufsschulen zulässig ist und im Laufe eines Schuljahres zwei Unterrichtstage nicht übersteigen darf; in diesem Fall kann das Ansuchen um Befreiung auch vom Lehrberechtigten (Leiter des Ausbildungsbetriebes) gestellt werden. (BGBl. Nr. 322/1975, Art. I Z 14; BGBl. Nr. 232/1978, Art. II Z 2)
-(3) Der Landesschulrat hat über die bei ihm einzubringenden Ansuchen um Befreiung vom Besuch der Berufsschule zu entscheiden, und zwar in den Fällen des Abs. 1 auf Grund der Feststellung des Bundesministers für Unterricht, Kunst und Sport über die Gleichwertigkeit. Gegen die Entscheidung des Landesschulrates ist kein ordentliches Rechtsmittel zulässig. (BGBl. Nr. 322/1975, Art. I Z 14)
+Befreiung vom Besuch der Berufsschule
+§ 23. (1) Berufsschulpflichtige sind auf Ansuchen ihrer Eltern oder sonstigen Erziehungsberechtigten, volljährige Berufsschulpflichtige auf eigenes Ansuchen vom Besuch der Berufsschule insoweit zu befreien, als sie einen dem Lehrplan der betreffenden Berufsschule entsprechenden oder gleichwertigen Berufsschulunterricht oder einen mindestens gleichwertigen anderen Unterricht bereits mit Erfolg besucht haben. Die Gleichwertigkeit stellt der Bundesminister für Unterricht und Kunst nach Anhören der Landesschulräte (Kollegium) allgemein oder auf Antrag eines Landesschulrates im Einzelfall fest.
+(2) Außerdem können Berufsschulpflichtige auf Ansuchen ihrer Eltern oder sonstigen Erziehungsberechtigten, volljährige Berufsschulpflichtige auf eigenes Ansuchen aus gesundheitlichen, wirtschaftlichen, sozialen oder sonstigen in ihrer Person liegenden Gründen vom Besuch der Berufsschule ganz oder teilweise, mit oder ohne Verpflichtung zur Ablegung von Prüfungen, befreit werden. Unter wirtschaftlichen Gründen im Sinne dieser Bestimmung sind auch besondere wirtschaftliche Umstände des Betriebes, in dem der Berufsschulpflichtige tätig ist, zu verstehen, wobei jedoch die Befreiung nur bei Schülern von ganzjährigen Berufsschulen zulässig ist und im Laufe eines Schuljahres zwei Unterrichtstage nicht übersteigen darf; in diesem Fall kann das Ansuchen um Befreiung auch vom Lehrberechtigten (Leiter des Ausbildungsbetriebes) gestellt werden.
+(3) Der Landesschulrat hat über die bei ihm einzubringenden Ansuchen um Befreiung vom Besuch der Berufsschule zu entscheiden, und zwar in den Fällen des Abs. 1 auf Grund der Feststellung des Bundesministers für Unterricht und Kunst über die Gleichwertigkeit. Gegen die Entscheidung des Landesschulrates ist kein ordentliches Rechtsmittel zulässig. Zuständig zur Entscheidung ist der nach dem Wohnort des Berufsschulpflichtigen, sofern der Berufsschulpflichtige jedoch bereits eine Berufsschule besucht, der nach deren Standort örtlich zuständige Landesschulrat.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12121420","since":"1985-02-22"} -->
@@ -314,14 +314,16 @@ Strafbestimmungen
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR12121425","since":"1985-02-22"} -->
+<!-- {"label":"§ 30","id":"NOR12124061","since":"1992-08-01","amended_by":"BGBl. Nr. 456/1992"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
+(3) Die folgenden Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 456/1992 treten wie folgt in Kraft
+- 1. § 12 Abs. 1, § 23 Abs. 1 und 3 und § 31 Abs. 1 und 2 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt;
+- 2. § 5 Abs. 4 mit 1. September 1992.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12121426","since":"1985-02-22"} -->
+<!-- {"label":"§ 31","id":"NOR12124060","since":"1992-08-01","amended_by":"BGBl. Nr. 456/1992"} -->
 
-§ 31. (1) Soweit Verordnungen auf Grund dieses Bundesgesetzes vom Bundesminister für Unterricht, Kunst und Sport erlassen werden, hat er vorher die Landesschulräte anzuhören. Bei der Erlassung von Verordnungen betreffend die Berufsschulpflicht und den Besuch der Berufsschule hat er im Einvernehmen mit dem Bundesminister für Handel, Gewerbe und Industrie vorzugehen.
-(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Unterricht, Kunst und Sport, hinsichtlich des Abs. 1 zweiter Satz jedoch im Einvernehmen mit dem Bundesminister für Handel, Gewerbe und Industrie betraut; mit der Vollziehung des § 24a ist jedoch der Bundesminister für Finanzen betraut.
-(BGBl. Nr. 322/1975, Art. I Z 18)
+§ 31. (1) Soweit Verordnungen auf Grund dieses Bundesgesetzes vom Bundesminister für Unterricht und Kunst erlassen werden, hat er vorher die Landesschulräte anzuhören. Bei der Erlassung von Verordnungen betreffend die Berufsschulpflicht und den Besuch der Berufsschule hat er im Einvernehmen mit dem Bundesminister für Handel, Gewerbe und Industrie vorzugehen.
+(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Unterricht und Kunst, hinsichtlich des Abs. 1 zweiter Satz jedoch im Einvernehmen mit dem Bundesminister für Handel, Gewerbe und Industrie betraut; mit der Vollziehung des § 24a ist jedoch der Bundesminister für Finanzen betraut.
