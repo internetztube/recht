@@ -824,18 +824,18 @@ und in entsprechender Anwendung der Vorschriften über die allgemeinen Beiträge
 <!-- {"label":"§ 32b","id":"NOR40070788","since":"2005-01-01"} -->
 
 **Monitoring und Controlling**
-§ 32b. (1) Beim Hauptverband ist ein eigener Verwaltungskörper einzurichten, dem das Monitoring und Controlling des Verwaltungshandelns der Versicherungsträger obliegt (Controllinggruppe).
-(2) Die Controllinggruppe besteht aus neun Mitgliedern, von denen
-- 1. vier von dem Verwaltungsrat,
+§ 32b. (1) Die Controllinggruppe besteht aus neun Mitgliedern, von denen
+- 1. vier von der Trägerkonferenz,
 - 2. je eines vom Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz und von der Bundesministerin für Gesundheit und Frauen,
 - 3. eines vom Bundesminister für Finanzen und
 - 4. je eines vom Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz und von der Bundesministerin für Gesundheit und Frauen jeweils im Einvernehmen mit dem Bundesminister für Finanzen
-zu entsenden sind. Die Mitglieder nach Z 4 müssen Sachverständige auf dem Gebiet des Organisations-, Controlling- und Finanzwesens mit Erfahrung im Non-Profit-Bereich sein. Den Vorsitz in der Controllinggruppe führt der (die) aus ihrer Mitte zu wählende Vorsitzende, im Verhinderungsfall dessen (deren) Stellvertreter(in), der (die) auf dieselbe Weise zu wählen ist. Die Mitglieder der Controllinggruppe versehen ihr Amt auf Grund einer öffentlichen Verpflichtung; die Abschnitte II, IVa und VI des Achten Teiles sind sinngemäß anzuwenden.
-(3) Der Controllinggruppe obliegt die Prüfung der Maßnahmen im Zusammenhang mit
-- 1. den Zielvereinbarungen nach § 32a und
+zu entsenden sind. Mitglieder der Controllinggruppe können nur österreichische StaatsbürgerInnen sein, die nicht vom Wahlrecht in gesetzgebende Organe ausgeschlossen sind sowie am Tag der Entsendung das 18. Lebensjahr vollendet und ihren Wohnort im Inland haben; § 420 Abs. 6 ist sinngemäß anzuwenden. Die Mitglieder nach Z 4 müssen Sachverständige auf dem Gebiet des Organisations-, Controlling- und Finanzwesens mit Erfahrung im Non-Profit-Bereich sein. Den Vorsitz in der Controllinggruppe führt der (die) aus ihrer Mitte zu wählende Vorsitzende, im Verhinderungsfall dessen (deren) Stellvertreter(in), der (die) auf dieselbe Weise zu wählen ist.
+(1a) Für jedes Mitglied der Controllinggruppe ist gleichzeitig mit seiner Entsendung und auf dieselbe Art ein Stellvertreter/eine Stellvertreterin zu entsenden. Der/die StellvertreterIn hat das Mitglied zu vertreten, wenn es in Ausübung seines Amtes verhindert ist.
+(2) Der Controllinggruppe obliegt die Prüfung der Maßnahmen im Zusammenhang mit
+- 1. der Zielsteuerung nach § 441e und
 - 2. den in diesem Bundesgesetz festgelegten Zielen betreffend die Vollziehung der Sozialversicherung
-unter Zuhilfenahme der von den Versicherungsträgern vorzulegenden Finanzcontrolling-, Kosten- und Leistungsberichte und der Informationstechnologie-Berichte. Der Controllinggruppe obliegt weiters das begleitende Controlling im Bereich des Projektmanagements bei Projekten mit besonderer, trägerübergreifender Bedeutung für die Sozialversicherung. Der Vorsitzende hat die Ergebnisse der Controllinggruppe dem Bundesminister für soziale Sicherheit und Generationen, der Bundesministerin für Gesundheit und Frauen und dem Verwaltungsrat zu übermitteln. Der Hauptverband hat dem Bundesministerium für soziale Sicherheit und Generationen und dem Bundesministerium für Gesundheit und Frauen unverzüglich eine Stellungnahme zum Bericht der Controllinggruppe zu übermitteln.
-(4) Der Controllinggruppe sind auf ihr Verlangen alle Unterlagen der Versicherungsträger und des Hauptverbandes vorzulegen. Insbesondere sind die für das Reporting nach § 32d erforderlichen Berichte der Versicherungsträger so rechtzeitig an den Hauptverband zu übermitteln, dass eine ordnungsgemäße Prüfung durch die Controllinggruppe möglich ist.
+unter Zuhilfenahme der von den Versicherungsträgern vorzulegenden Finanzcontrolling-, Kosten- und Leistungsberichte und der Informationstechnologie-Berichte. Der Controllinggruppe obliegt weiters das begleitende Controlling im Bereich des Projektmanagements bei Projekten mit besonderer, trägerübergreifender Bedeutung für die Sozialversicherung. Der Vorsitzende hat die Ergebnisse der Controllinggruppe dem Bundesminister für soziale Sicherheit und Generationen, der Bundesministerin für Gesundheit und Frauen und der Trägerkonferenz zu übermitteln. Der Hauptverband hat dem Bundesministerium für soziale Sicherheit und Generationen und dem Bundesministerium für Gesundheit und Frauen unverzüglich eine Stellungnahme zum Bericht der Controllinggruppe zu übermitteln.
+(3) Der Controllinggruppe sind auf ihr Verlangen alle Unterlagen der Versicherungsträger und des Hauptverbandes vorzulegen. Insbesondere sind die für das Reporting nach § 32d erforderlichen Berichte der Versicherungsträger so rechtzeitig an den Hauptverband zu übermitteln, dass eine ordnungsgemäße Prüfung durch die Controllinggruppe möglich ist.
 
 ## § 32c
 <!-- {"label":"§ 32c","id":"NOR40061100","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
@@ -848,14 +848,30 @@ unter Zuhilfenahme der von den Versicherungsträgern vorzulegenden Finanzcontrol
 
 **Reporting**
 § 32d. (1) Der Hauptverband hat am Ende eines jeden Kalendervierteljahres dem Bundesministerium für soziale Sicherheit und Generationen und dem Bundesministerium für Gesundheit und Frauen auf der Grundlage des Berichtes der Controllinggruppe einen Finanzcontrollingbericht (einschließlich Cash Management) sowie am Ende eines jeden Kalenderhalbjahres einen übersichtlichen Kosten- und Leistungsbericht zu übermitteln.
-(2) Der Hauptverband hat am Ende eines jeden Kalenderhalbjahres im Rahmen eines laufenden Controllings ein Entwicklungsreporting im Informationstechnologie-Bereich einschließlich Chipkarte an das Bundesministerium für soziale Sicherheit und Generationen und an das Bundesministerium für Gesundheit und Frauen zu erstatten. Dieser Report bedarf der Zustimmung des Verwaltungsrates.
+(2) Der Hauptverband hat am Ende eines jeden Kalenderhalbjahres im Rahmen eines laufenden Controllings ein Entwicklungsreporting im Informationstechnologie-Bereich einschließlich Chipkarte an das Bundesministerium für soziale Sicherheit und Generationen und an das Bundesministerium für Gesundheit und Frauen zu erstatten. Dieser Report bedarf der Zustimmung der Trägerkonferenz.
 (3) Das Nähere über Inhalt und Form der in den Abs. 1 und 2 genannten Berichte wird durch Verordnung des Bundesministers für soziale Sicherheit und Generationen im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen geregelt.
 
 ## § 32e
 <!-- {"label":"§ 32e","id":"NOR40070789","since":"2005-01-01"} -->
 
-**Pflichtverletzung**
-§ 32e. Eine Verletzung der sich aus diesem Unterabschnitt ergebenden Berichtspflichten gilt als Pflichtverletzung im Sinne des § 423 Abs. 1 Z 2.
+**Angelobung**
+§ 32e. Der/die Vorsitzende der Controllinggruppe und der Stellvertreter/die Stellvertreterin des/der Vorsitzenden sind von der obersten Aufsichtsbehörde, die übrigen Mitglieder vom/von der Vorsitzenden anzugeloben.
+
+## § 32f
+<!-- {"label":"§ 32f","id":"NOR40061102","since":"2005-01-01"} -->
+
+**Entschädigungen**
+§ 32f. (1) Die Mitglieder der Controllinggruppe haben Anspruch auf Ersatz der Reise- und Aufenthaltskosten unter Anwendung der Richtlinien nach § 31 Abs. 5 Z 31.
+(2) Der/die Vorsitzende der Controllinggruppe und dessen/deren StellvertreterIn haben Anspruch auf Entschädigung. Das Nähere hat der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen durch Verordnung zu bestimmen, wobei die für ein Jahr zustehende Entschädigung 40% des einem Mitglied des Nationalrates jährlich gebührenden Bezuges nicht übersteigen darf.
+(3) Die Mitglieder der Controllinggruppe haben, soweit für sie nicht Abs. 2 gilt, Anspruch auf Sitzungsgeld, dessen Höhe der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen durch Verordnung festzusetzen hat.
+(4) Die Tätigkeit als Mitglied der Controllinggruppe begründet kein Dienstverhältnis zum Hauptverband.
+
+## § 32g
+<!-- {"label":"§ 32g","id":"NOR40070790","since":"2005-01-01"} -->
+
+**Enthebung**
+§ 32g. (1) Ein Mitglied der Controllinggruppe (oder dessen StellvertreterIn) ist seines Amtes zu entheben, wenn einer der in § 423 Abs. 1 Z 1, 2, 4 und 5 genannten Enthebungsgründe sinngemäß vorliegt. Die Enthebung des/der Vorsitzenden (ihres/ihrer StellvertreterIn) erfolgt durch die Aufsichtsbehörde, die der sonstigen Mitglieder (ihrer StellvertreterInnen) durch den Vorsitzenden/die Vorsitzende der Controllinggruppe. § 423 Abs. 3, 4, 7 und 8 sind sinngemäß anzuwenden.
+(2) Eine Verletzung der sich aus diesem Unterabschnitt ergebenden Berichtspflichten gilt als Pflichtverletzung im Sinne des § 423 Abs. 1 Z 2.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12113443","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -1687,6 +1703,15 @@ An die Stelle der Beträge von 9 801,04 € und 14 773,90 € treten ab 1. Jänn
 - 1. Wird im Bericht der Kommission eine Abweichung bei den Annahmen in Bezug auf die periodenbezogene Lebenserwartung und daraus resultierende Mehraufwendungen für das Pensionssystem festgestellt (§ 108e Abs. 9 Z 4), so hat der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz der Bundesregierung Vorschläge zur Sicherung der Nachhaltigkeit der Finanzierung zu erstatten. Dabei ist auf eine gleichmäßige Verteilung der Maßnahmen auf die Parameter „Beitragssatz“, „Kontoprozentsatz“, „Anfallsalter“, „Pensionsanpassung“ und „Bundesbeitrag“ zu achten.
 - 2. Wird im Bericht der Kommission eine Abweichung bei den – den Langfristszenarien zugrunde liegenden – sonstigen demographischen und wirtschaftlichen Annahmen festgestellt (§ 108e Abs. 9 Z 5), so hat der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz Maßnahmen zur Sicherung der langfristigen Finanzierung vorzuschlagen. Dabei ist auf eine gleichmäßige Verteilung der Maßnahmen auf die Parameter „Beitragssatz“, „Kontoprozentsatz“, „Anfallsalter“, „Pensionsanpassung“ und „Bundesbeitrag“ zu achten.
 (3) Die Bundesregierung hat auf der Grundlage der Berichte nach Abs. 2 dem Nationalrat einen „Bericht über die finanzielle Lage des Pensionssystems und die zu seiner Sicherung dienenden Maßnahmen“ vorzulegen.
+
+## § 79b
+<!-- {"label":"§ 79b","id":"NOR40060026","since":"2005-01-01"} -->
+
+**Teilversicherungs-, Ersatzzeiten- und Wanderversicherungsbericht**
+§ 79b. Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat jedes dritte Kalenderjahr, beginnend mit dem Kalenderjahr 2006, jeweils bis zum 30. November, der Bundesregierung einen Bericht vorzulegen über
+- 1. das Ausmaß der im abgelaufenen Kalenderjahr erworbenen Versicherungszeiten nach den §§ 8 Abs. 1 Z 2 lit. a bis g und 225 Abs. 1 Z 8 dieses Bundesgesetzes, nach § 3 Abs. 3 GSVG und nach § 4a BSVG samt den zugrunde liegenden Beitragsleistungen;
+- 2. das Ausmaß der Aufwendungen der Pensionsversicherungsträger für die Anrechnung der Versicherungszeiten nach Z 1 und der entsprechenden Ersatzzeiten bei Pensionsneuzuerkennungen im abgelaufenen Kalenderjahr;
+- 3. die beitrags- und leistungsrechtlichen Auswirkungen der Wanderversicherung nach § 251a dieses Bundesgesetzes, nach § 129 GSVG und nach § 120 BSVG.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40060027","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
@@ -6086,9 +6111,9 @@ Vor der Enthebung des Versicherungsvertreters (Stellvertreters) gemäß Z 4 oder
 (3) Der Beirat kann unter Bedachtnahme auf die Aufgaben des Versicherungsträgers (Hauptverbandes) in Fragen von grundsätzlicher Bedeutung seine Anhörung verlangen, Anträge stellen und Stellungnahmen abgeben. Darüber kann nur mit der absoluten Mehrheit der Stimmen aller Mitglieder des Beirates Beschluß gefaßt werden. Abweichend davon genügt für die Beschlussfassung über Anträge eines Beiratsmitgliedes nach § 440a Abs. 1 Z 1 oder 4 die absolute Stimmenmehrheit der in diesen Ziffern genannten Beiratsmitglieder.
 (4) Das Nähere über die Sitzungen und die Beschlußfassung hat die vom Beirat zu beschließende Geschäftsordnung zu bestimmen. Für die Beschlußfassung der Geschäftsordnung und jede ihrer Änderungen gilt Abs. 3 zweiter Satz.
 (5) Der Vorsitzende des Beirates und sein(e) Stellvertreter sind – unbeschadet des Anhörungsrechtes des Beirates in grundsätzlichen Fragen – berechtigt,
-- 1. an den Sitzungen der Generalversammlung (Hauptversammlung) und des Vorstandes (Verwaltungsrates) mit beratender Stimme teilzunehmen;
+- 1. an den Sitzungen der Generalversammlung (Trägerkonferenz) und des Vorstandes (Verbandsvorstandes) mit beratender Stimme teilzunehmen;
 - 2. die nach Abs. 3 beschlossenen Anträge und Stellungnahmen des Beirates im zuständigen Verwaltungskörper einzubringen.
-(6) Auf Antrag des Vorsitzenden hat der Beirat Vertreter in erforderlicher Anzahl zu wählen, die berechtigt sind, an den Sitzungen der Landesstellenausschüsse und der Ausschüsse des Vorstandes mit beratender Stimme teilzunehmen. Sie müssen der Personengruppe nach § 440a Abs. 1 Z 1 oder 4 angehören. Abs. 3 dritter Satz ist anzuwenden.
+(6) Auf Antrag des Vorsitzenden hat der Beirat Vertreter in erforderlicher Anzahl zu wählen, die berechtigt sind, an den Sitzungen der Landesstellenausschüsse und der Ausschüsse des Vorstandes (Verbandsvorstandes) mit beratender Stimme teilzunehmen. Sie müssen der Personengruppe nach § 440a Abs. 1 Z 1 oder 4 angehören. Abs. 3 dritter Satz ist anzuwenden.
 
 ## § 440a
 <!-- {"label":"§ 440a","id":"NOR40061106","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
@@ -6158,7 +6183,7 @@ Für den Vorsitzenden und die Vorsitzenden-Stellvertreter sind gleichzeitig mit 
 § 440f. (1) Den Vorsitz im Beirat hat der vom Beirat aus der Gruppe der im § 440a Abs. 1 Z 1 und 4 genannten Personen und für dessen Amtsdauer gewählte oder nach § 440a Abs. 3 Z 1 entsendete Vorsitzende zu führen. Für die Wahl ist die einfache Mehrheit sowohl aller Beiratsmitglieder als auch jener Gruppe der Beiratsmitglieder, welcher der zu Wählende angehört, erforderlich. Gleichzeitig ist auf dieselbe Art, ausgenommen im Falle des § 440a Abs. 3 Z 1, ein Stellvertreter zu wählen. Der Vorsitzende hat unbeschadet des Abs. 2 zu den Sitzungen einzuberufen.
 (2) Die erstmalige Sitzung des Beirates – mit Ausnahme des beim Hauptverband errichteten Beirates – ist vom Obmann des Versicherungsträgers einzuberufen. Er hat dabei auf die Wahl des Vorsitzenden des Beirates hinzuwirken. Bis zu dessen Wahl hat seine Obliegenheiten der Obmann wahrzunehmen.
 (3) Die Sitzungen des Beirates sind nicht öffentlich. Der ordnungsgemäß einberufene Beirat ist bei Anwesenheit des Vorsitzenden und von mindestens der Hälfte seiner Mitglieder beschlussfähig.
-(4) Der Obmann (Geschäftsführung) oder ein von ihm bestimmter Versicherungsvertreter und der leitende Angestellte oder ein von ihm bestimmter Bediensteter haben an den Sitzungen des Beirates mit beratender Stimme teilzunehmen.
+(4) Der Obmann (der/die Verbandsvorsitzende) oder ein von ihm bestimmter Versicherungsvertreter und der leitende Angestellte oder ein von ihm bestimmter Bediensteter haben an den Sitzungen des Beirates mit beratender Stimme teilzunehmen.
 
 ## § 441
 <!-- {"label":"§ 441","id":"NOR40061108","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
@@ -6288,47 +6313,23 @@ zu beschließen.
 ## § 442a
 <!-- {"label":"§ 442a","id":"NOR40061128","since":"2005-01-01"} -->
 
-**Aufgaben des Verwaltungsrates**
-§ 442a. (1) Der Verwaltungsrat hat mindestens einmal im Vierteljahr beim Hauptverband zusammenzutreten. Das Präsidium des Verwaltungsrates tagt in Permanenz.
-(2) Dem Verwaltungsrat allein obliegt
-- 1. die Beschlussfassung über den von der Geschäftsführung vorgelegten Jahresvoranschlag (Haushaltsplan einschließlich eines Investitionsplanes); dieser ist dem Bundesminister für soziale Sicherheit und Generationen und der Bundesministerin für Gesundheit und Frauen zur Kenntnis zu bringen;
-- 2. die ständige Überwachung der gesamten Gebarung des Hauptverbandes, insbesondere die Überprüfung der Buch- und Kassenführung und des Rechnungsabschlusses, und die Berichterstattung über die diesbezüglichen Wahrnehmungen gegenüber der Hauptversammlung;
-- 3. die Genehmigung des Rechnungsabschlusses und die Entlastung der Geschäftsführung; diese ist dem Bundesminister für soziale Sicherheit und Generationen und der Bundesministerin für Gesundheit und Frauen zur Kenntnis zu bringen;
-- 4. die Stellung eines Antrags auf Verfolgung von Ansprüchen gegen Mitglieder der Geschäftsführung in der Hauptversammlung;
-- 5. die Beschlussfassung über die Satzung, die Mustersatzung nach § 455 Abs. 2, die Musterkrankenordnung nach § 456 und die Mustergeschäftsordnung nach § 456a sowie über deren Änderungen;
-- 5a. die Beschlussfassung über die Richtlinien nach § 31 Abs. 5 Z 34 sowie über deren Änderungen;
-- 6. die Beschlussfassung einer Geschäftsordnung des Verwaltungsrates;
-- 7. die Beschlussfassung einer Geschäftsordnung der Geschäftsführung;
-- 8. bei qualifizierter Untätigkeit der Geschäftsführung die Vornahme jener Geschäftsführungstätigkeiten, die vorgenommen werden müssen, um drohende Schäden von Hauptverband, Versicherungsträgern bzw. Versicherten abzuwenden. Solche Beschlüsse sind dem Bundesminister für soziale Sicherheit und Generationen und der Bundesministerin für Gesundheit und Frauen unverzüglich zur Kenntnis zu bringen;
-- 9. die Beschlussfassung über die Höhe der jährlich zu erbringenden Zielerreichungs-Zuschüsse nach § 447c.
-(3) In folgenden Angelegenheiten bedürfen Beschlüsse der Geschäftsführung zu ihrer Wirksamkeit der Zustimmung des Verwaltungsrates:
-- 1. dauernde Veranlagung von Vermögensbeständen, soweit sie nicht unter Z 2 fallen;
-- 2. Beschlussfassung über Veränderungen im Bestand von Liegenschaften, insbesondere über die Erwerbung, Belastung oder Veräußerung von Liegenschaften, ferner über die Errichtung oder Erweiterung von Gebäuden; das Gleiche gilt bei der Schaffung von Einrichtungen, die Zwecken der Verwaltung dienen sollen, in eigenen oder fremden Gebäuden; Erhaltungs- oder Instandsetzungsarbeiten oder die Erneuerung des Inventars bedürfen nicht der Zustimmung des Verwaltungsrates, sofern sie nicht mit diesen Vorhaben in einem ursächlichen Zusammenhang stehen;
-- 3. Beteiligung an fremden Einrichtungen nach den §§ 23 Abs. 6, 24 Abs. 2 und 25 Abs. 2;
-- 4. Beschlussfassung über Angelegenheiten nach § 31 Abs. 3 Z 9 sowie Abs. 5 Z 1, 2 und 13;
-- 5. Beschlussfassung über Angelegenheiten nach § 31 Abs. 3 Z 11;
-- 6. Beschlussfassung über Angelegenheiten nach den §§ 447b und 447c;
-- 7. Beschlussfassung betreffend Überschreitungen des Jahresvoranschlages;
-- 8. Übernahme von Haftungen oder Beteiligung an Unternehmen.
-(4) Die Geschäftsführung ist verpflichtet, dem Verwaltungsrat alle Aufklärungen zu geben und alle Belege und Behelfe vorzulegen, die dieser zur Ausübung seiner Tätigkeit benötigt.
-(5) Die Mitglieder des Verwaltungsrates sind berechtigt, an den Sitzungen der Hauptversammlung mit beratender Stimme teilzunehmen. Die Mitglieder des Verwaltungsrates sind deshalb von jeder Sitzung der Hauptversammlung ebenso in Kenntnis zu setzen wie deren Mitglieder; in gleicher Weise sind sie auch mit den den Mitgliedern der Hauptversammlung etwa zur Verfügung gestellten Behelfen (Tagesordnung, Ausweise, Berichte und andere Behelfe) zu beteilen.
-(6) Auf Begehren der Geschäftsführung hat der Verwaltungsrat seine Anträge samt deren Begründung der Geschäftsführung auch schriftlich ausgefertigt zu übergeben. Der Verwaltungsrat ist berechtigt, seine Ausführungen binnen drei Tagen nach der durch die Geschäftsführung erfolgten Beschlussfassung zu ergänzen. Handelt es sich um Beschlüsse der Geschäftsführung, die zu ihrem Vollzug der Genehmigung der Aufsichtsbehörde bedürfen, so hat sie dem Ansuchen um Erteilung dieser Genehmigung die Ausführungen des Verwaltungsrates beizuschließen.
-(7) Der Verwaltungsrat kann mit Zweidrittelmehrheit die Einberufung einer außerordentlichen Hauptversammlung beschließen. Der Vorsitzende der Hauptversammlung ist verpflichtet, einen solchen Beschluss des Verwaltungsrates ohne Verzug zu vollziehen.
-(8) Beschließt die Hauptversammlung ungeachtet eines Antrages des Verwaltungsrates auf Verfolgung von Ansprüchen gegen Mitglieder der Geschäftsführung, von einer Verfolgung abzusehen, so hat der Verwaltungsrat hievon die Aufsichtsbehörde in Kenntnis zu setzen. Diese kann in einem solchen Fall auf Antrag des Verwaltungsrates dessen Präsidenten beauftragen, die Verfolgung namens des Hauptverbandes einzuleiten.
-(9) Der Verwaltungsrat kann abweichend von § 442b Abs. 1 in besonders begründeten Fällen nach vorheriger Befassung des Bundesministers für soziale Sicherheit und Generationen und der Bundesministerin für Gesundheit und Frauen beschließen, dass bestimmte Aufgaben des Hauptverbandes von ihm selbst wahrgenommen werden oder seiner Genehmigung bedürfen.
+**Aufgaben**
+§ 442a. Dem Sozial- und Gesundheitsforum Österreich obliegt die Beratung der Trägerkonferenz, des Verbandsvorstandes, des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz und der Bundesministerin für Gesundheit und Frauen in Fragen der allgemeinen sozialpolitischen Entwicklungen. Zu den Aufgaben des Sozial- und Gesundheitsforums Österreich zählt es insbesondere, aktuelle und künftige sozialpolitische Entwicklungen zu verfolgen, zu erforschen bzw. durch Vergabe von Forschungsaufträgen erforschen zu lassen, und auf dieser Grundlage Vorschläge zur Verbesserung der sozialen Leistungen oder zur Kostenminimierung bei den Sozialversicherungsträgern und beim Hauptverband zu erstatten. Die Forschungsergebnisse sind in einem jährlich herauszugebenden „Weißbuch der österreichischen Sozialpolitik“ zu veröffentlichen.
 
 ## § 442b
 <!-- {"label":"§ 442b","id":"NOR40061129","since":"2005-01-01"} -->
 
-**Aufgaben der Geschäftsführung**
-§ 442b. (1) Der Geschäftsführung obliegt die Besorgung jener Aufgaben des Hauptverbandes, die nicht durch Gesetz ausdrücklich anderen Verwaltungskörpern zugewiesen sind. Die Geschäftsführung vertritt den Hauptverband nach außen.
-(2) Ergibt sich die Notwendigkeit eines Beschlusses nach § 442a Abs. 3 zu einem Zeitpunkt, in dem der Verwaltungsrat nicht zusammengetreten ist, und kann auf Grund der Dringlichkeit der Sache nicht bis zur nächsten ordentlichen Sitzung des Verwaltungsrates zugewartet werden, so hat das Präsidium den Verwaltungsrat auf Antrag der Geschäftsführung zu einer außerordentlichen Sitzung einzuberufen.
+**Entschädigungen**
+§ 442b. (1) Die Tätigkeit als Mitglied des Sozial- und Gesundheitsforums Österreich erfolgt auf Grund einer öffentlichen Verpflichtung und begründet kein Dienstverhältnis zum Hauptverband.
+(2) Die Mitglieder des Sozial- und Gesundheitsforums Österreich haben Anspruch auf Ersatz der Reise- und Aufenthaltskosten unter Anwendung der Richtlinien nach § 31 Abs. 5 Z 31.
+(3) Der/die Vorsitzende des Sozial- und Gesundheitsforums Österreich und sein/ihr Stellvertreter oder seine/ihre Stellvertreterin haben Anspruch auf Entschädigung. Das Nähere hat der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen durch Verordnung zu bestimmen, wobei die für ein Jahr zustehende Entschädigung 40 % des einem Mitglied des Nationalrates jährlich gebührenden Bezuges nicht übersteigen darf.
+(4) Die Mitglieder des Sozial- und Gesundheitsforums Österreich haben, soweit für sie nicht Abs. 3 gilt, Anspruch auf Sitzungsgeld, dessen Höhe der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen durch Verordnung festzusetzen hat.
 
 ## § 442c
 <!-- {"label":"§ 442c","id":"NOR40071038","since":"2005-01-01"} -->
 
-**Aufgaben des Sozial- und Gesundheitsforums Österreich**
-§ 442c. Dem Sozial- und Gesundheitsforum Österreich obliegt die Beratung des Verwaltungsrates, der Geschäftsführung, Bundesministers für soziale Sicherheit und Generationen und der Bundesministerin für Gesundheit und Frauen in Fragen der allgemeinen sozialpolitischen Entwicklungen. Zu den Aufgaben des Sozial- und Gesundheitsforums Österreich zählt es insbesondere, aktuelle und künftige sozialpolitische Entwicklungen zu verfolgen, zu erforschen bzw. durch Vergabe von Forschungsaufträgen erforschen zu lassen, und auf dieser Grundlage Vorschläge zur Verbesserung der sozialen Leistungen oder zur Kostenminimierung bei den Sozialversicherungsträgern und dem Hauptverband zu erstatten. Die Forschungsergebnisse sind in einem jährlich herauszugebenden „Weißbuch der österreichischen Sozialpolitik“ zu veröffentlichen.
+**Enthebung**
+§ 442c. Ein Mitglied des Sozial- und Gesundheitsforums Österreich (oder dessen StellvertreterIn) ist seines Amtes zu entheben, wenn einer der in § 423 Abs. 1 Z 1, 2, 4 und 5 genannten Enthebungsgründe sinngemäß vorliegt. Die Enthebung des/der Vorsitzenden (ihres/ihrer StellvertreterIn) erfolgt durch die Aufsichtsbehörde, die der sonstigen Mitglieder (ihrer StellvertreterInnen) durch den Vorsitzenden/die Vorsitzende des Sozial- und Gesundheitsforums Österreich. § 423 Abs. 3, 4, 7 und 8 sind sinngemäß anzuwenden.
 
 ## § 443
 <!-- {"label":"§ 443","id":"NOR40049864","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
@@ -6996,9 +6997,9 @@ haben.
 <!-- {"label":"§ 473","id":"NOR40061162","since":"2005-01-01"} -->
 
 **Träger der Krankenversicherung.**
-§ 473. (1) Träger der Krankenversicherung für die im § 472 bezeichneten Personen ist die im § 23 Abs. 1 Z. 3 genannte Versicherungsanstalt der österreichischen Eisenbahnen.
-(2) Im Geschäftsbericht sind die Erfolgsrechnung und die statistischen Nachweisungen für die im Abs. 1 bezeichnete Krankenversicherung und für die Krankenversicherung der übrigen bei der Anstalt Versicherten getrennt aufzustellen. Die Schlußbilanz ist gemeinsam für beide Krankenversicherungen zu erstellen.
-(3) Die Satzung und die Krankenordnung der Versicherungsanstalt der österreichischen Eisenbahnen haben je einen besonderen Teil für die Krankenversicherung gemäß § 472 zu enthalten.
+§ 473. (1) Träger der Krankenversicherung für die im § 472 bezeichneten Personen ist die im § 23 Abs. 1 Z. 3 genannte Versicherungsanstalt für Eisenbahnen und Bergbau.
+(2) Im Geschäftsbericht sind die Erfolgsrechnung und die statistischen Nachweisungen für die im Abs. 1 bezeichnete Krankenversicherung und für die Krankenversicherung der übrigen bei der Anstalt Versicherten getrennt aufzustellen. Es ist eine gemeinsame Schlussbilanz zu erstellen.
+(3) Die Satzung und die Krankenordnung der Versicherungsanstalt für Eisenbahnen und Bergbau haben je einen besonderen Teil für die Krankenversicherung nach § 472 zu enthalten.
 
 ## § 474
 <!-- {"label":"§ 474","id":"NOR40061163","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
@@ -7011,7 +7012,7 @@ haben.
 <!-- {"label":"§ 475","id":"NOR40049885","since":"2005-01-01"} -->
 
 **Regelung aus Anlaß der Aufnahme in ein öffentlich-rechtliches Dienstverhältnis oder beim Ausscheiden aus einem solchen.**
-§ 475. Die Bestimmungen des § 10 Abs. 1 zweiter Satz und des § 11 Abs. 5 über den Wirksamkeitsbeginn des Ausscheidens aus einem öffentlich-rechtlichen Dienstverhältnis beziehungsweise der Aufnahme in ein solches in der Pflichtversicherung sind in der nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter geregelten Krankenversicherung bei der Versicherungsanstalt der österreichischen Eisenbahnen entsprechend anzuwenden.
+§ 475. Die Bestimmungen des § 10 Abs. 1 zweiter Satz und des § 11 Abs. 5 über den Wirksamkeitsbeginn des Ausscheidens aus einem öffentlich-rechtlichen Dienstverhältnis beziehungsweise der Aufnahme in ein solches in der Pflichtversicherung sind in der nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter geregelten Krankenversicherung bei der Versicherungsanstalt für Eisenbahnen und Bergbau entsprechend anzuwenden.
 
 ## § 476
 <!-- {"label":"§ 476","id":"NOR40049886","since":"2005-01-01"} -->
@@ -7019,13 +7020,13 @@ haben.
 **2. UNTERABSCHNITT.**
 **Unfallversicherung.**
 **Präventionsbeirat**
-§ 476. Zur Information des Bundesministers für Wissenschaft und Verkehr über Organisation und Tätigkeit des Präventionszentrums der Versicherungsanstalt der österreichischen Eisenbahnen hat diese einen Präventionsbeirat einzurichten.
+§ 476. Zur Information des Bundesministers für Wissenschaft und Verkehr über Organisation und Tätigkeit des Präventionszentrums der Versicherungsanstalt für Eisenbahnen und Bergbau hat diese einen Präventionsbeirat einzurichten.
 
 ## § 477
 <!-- {"label":"§ 477","id":"NOR40049890","since":"2005-01-01"} -->
 
 **Erhöhung der Renten bei Entfall des Schadenersatzanspruches gegen das Eisenbahnunternehmen.**
-§ 477. Die Satzung der Versicherungsanstalt der österreichischen Eisenbahnen kann die dem Verletzten gebührende Versehrtenrente um die Hälfte, die Hinterbliebenenrenten um zwei Drittel erhöhen, wenn dem Anspruchsberechtigten neben der Rente aus der Unfallversicherung ein gesetzlich begründeter Schadenersatzanspruch nach den gesetzlichen Bestimmungen über die erhöhte Haftpflicht der Eisenbahnen bei Dienst- und Arbeitsunfällen gegen ein dem öffentlichen Verkehr dienendes Eisenbahnunternehmen zustünde; im Falle einer solchen Erhöhung entfällt der Schadenersatzanspruch gegen das Unternehmen.
+§ 477. Die Satzung der Versicherungsanstalt für Eisenbahnen und Bergbau kann die dem Verletzten gebührende Versehrtenrente um die Hälfte, die Hinterbliebenenrenten um zwei Drittel erhöhen, wenn dem Anspruchsberechtigten neben der Rente aus der Unfallversicherung ein gesetzlich begründeter Schadenersatzanspruch nach den gesetzlichen Bestimmungen über die erhöhte Haftpflicht der Eisenbahnen bei Dienst- und Arbeitsunfällen gegen ein dem öffentlichen Verkehr dienendes Eisenbahnunternehmen zustünde; im Falle einer solchen Erhöhung entfällt der Schadenersatzanspruch gegen das Unternehmen.
 
 ## § 479
 <!-- {"label":"§ 479","id":"NOR40034321","since":"2002-09-01","amended_by":"BGBl. I Nr. 140/2002"} -->
