@@ -302,6 +302,15 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 (2) Ist ein Ausschußmitglied verhindert, so wird es durch ein gewähltes Ersatzmitglied desselben Klubs vertreten.
 (3) Ein verhindertes Ausschußmitglied kann statt durch ein Ersatzmitglied auch durch einen anderen Abgeordneten desselben Klubs nach schriftlicher Meldung beim Obmann des Ausschusses vertreten werden.
 
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR12011666","since":"1987-01-01","amended_by":"BGBl. Nr. 353/1986"} -->
+
+§ 32a
+(1) Dem insbesondere mit der Vorberatung von Bundesfinanzgesetzen betrauten Ausschuß obliegt auch die Mitwirkung an der Haushaltsführung gemäß Art. 51b und 51c Abs. 2 B-VG; er kann — bis auf Widerruf — bestimmte Aufgaben einem gemäß § 31 gewählten Ständigen Unterausschuß übertragen, dem auch die Mitwirkung an der Haushaltsführung gemäß Art. 51b und 51c Abs. 2 B-VG obliegt, wenn der Nationalrat vom Bundespräsidenten nach Art. 29 Abs. 1 B-VG aufgelöst wird.
+(2) Die Verhandlungen des Ständigen Unterausschusses sind, soweit er nicht anderes beschließt, vertraulich.
+(3) Der Ausschuß beziehungsweise sein Ständiger Unterausschuß sind auch außerhalb der Tagungen des Nationalrates (§ 46) einzuberufen, wenn sich die Notwendigkeit hiezu ergibt.
+(4) Vorlagen im Sinne des Art. 51b und 51c Abs. 2 B-VG hat der Präsident unmittelbar dem Ausschuß beziehungsweise dem Ständigen Unterausschuß zuzuweisen. Die Frist gemäß Art. 51b Abs. 2 letzter Satz B-VG beginnt mit der Zuweisung des Verhandlungsgegenstandes.
+
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12008328","since":"1975-10-01"} -->
 
