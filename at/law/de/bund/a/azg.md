@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitszeitgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12095916","since":"1970-01-05"} -->
+<!-- {"label":"§ 1","id":"NOR12113171","since":"1997-01-01","amended_by":"BGBl. I Nr. 8/1997"} -->
 
 Abschnitt 1
 Geltungsbereich
@@ -27,7 +27,8 @@ Geltungsbereich
 - 6. Lehr- und Erziehungskräfte an Unterrichts- und Erziehungsanstalten, soweit sie nicht unter Z 1 fallen;
 - 7. Arbeitnehmer, die im Rahmen des Bordpersonals von Luftverkehrsunternehmungen tätig sind;
 - 8. leitende Angestellte, denen maßgebliche Führungsaufgaben selbstverantwortlich übertragen sind;
-- 9. Heimarbeiter im Sinne des Heimarbeitsgesetzes, 1960, BGBl. Nr. 105/1961.
+- 9. Heimarbeiter im Sinne des Heimarbeitsgesetzes, 1960, BGBl. Nr. 105/1961;
+- 10. Dienstnehmer, die unter das Krankenanstalten-Arbeitszeitgesetz, BGBl. I Nr. 8/1997, fallen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12095917","since":"1970-01-05"} -->
@@ -151,13 +152,12 @@ Vor- und Abschlußarbeiten
 (5) Die Arbeitszeit gemäß § 5a Abs. 1 kann um eine halbe Stunde ausgedehnt werden, wenn dies zur Arbeitsübergabe unbedingt erforderlich ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12095924","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 9","id":"NOR12113179","since":"1997-01-01","amended_by":"BGBl. I Nr. 8/1997"} -->
 
 Höchstgrenzen der Arbeitszeit
 § 9. (1) Die Tagesarbeitszeit darf zehn Stunden und die Wochenarbeitszeit 50 Stunden nicht überschreiten, sofern die Abs. 2 und 3 nicht anderes bestimmen. Diese Höchstgrenzen der Arbeitszeit dürfen auch beim Zusammentreffen einer anderen Verteilung der wöchentlichen Normalarbeitszeit mit Arbeitszeitverlängerungen nicht überschritten werden.
-(2) Die Tagesarbeitszeit darf in den Fällen der §§ 4a (Normalarbeitszeit bei Schichtarbeit), 5 (Arbeitsbereitschaft), 5a (besondere Erholungsmöglichkeiten), 7 Abs. 3 bis 5 (erhöhter Arbeitsbedarf), 8 Abs. 2 und 5 (Vor- und Abschlußarbeiten), 16 Abs. 2 bis 5 (Verlängerung der Einsatzzeit), 18 Abs. 2 (Betriebe des öffentlichen Verkehrs) und 19 (Krankenanstalten und Kuranstalten) zehn Stunden insoweit überschreiten, als dies nach diesen Bestimmungen zulässig ist.
-(3) Die Wochenarbeitszeit darf im Falle des § 4c (Dekadenarbeit) 50 Stunden überschreiten und in den Fällen der §§ 4a Abs. 4 (Schichtarbeit), 5 (Arbeitsbereitschaft), 5a (besondere Erholungsmöglichkeiten), 7 Abs. 2 bis 5 (erhöhter Arbeitsbedarf), 18 Abs. 3 (Betriebe des öffentlichen Verkehrs) und
-19 (Krankenanstalten und Kuranstalten) 50 Stunden insoweit überschreiten, als dies nach diesen Bestimmungen zulässig ist.
+(2) Die Tagesarbeitszeit darf in den Fällen der §§ 4a (Normalarbeitszeit bei Schichtarbeit), 5 (Arbeitsbereitschaft), 5a (besondere Erholungsmöglichkeiten), 7 Abs. 3 bis 5 (erhöhter Arbeitsbedarf), 8 Abs. 2 und 5 (Vor- und Abschlußarbeiten), 16 Abs. 2 bis 5 (Verlängerung der Einsatzzeit) und 18 Abs. 2 (Betriebe des öffentlichen Verkehrs) zehn Stunden insoweit überschreiten, als dies nach diesen Bestimmungen zulässig ist.
+(3) Die Wochenarbeitszeit darf im Falle des § 4c (Dekadenarbeit) 50 Stunden überschreiten und in den Fällen der §§ 4a Abs. 4 (Schichtarbeit), 5 (Arbeitsbereitschaft), 5a (besondere Erholungsmöglichkeiten), 7 Abs. 2 bis 5 (erhöhter Arbeitsbedarf), und 18 Abs. 3 (Betriebe des öffentlichen Verkehrs) 50 Stunden insoweit überschreiten, als dies nach diesen Bestimmungen zulässig ist.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12095925","since":"1972-01-01","amended_by":"BGBl. Nr. 238/1971"} -->
@@ -310,14 +310,11 @@ Sonderbestimmungen für Arbeitnehmer in Betrieben des
 (4) Durch Kollektivvertrag kann eine von den §§ 11 und 12 abweichende Regelung zugelassen werden, wenn es im Interesse der Arbeitnehmer des Betriebes gelegen oder aus betrieblichen Gründen notwendig ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12095934","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 19","id":"NOR40179464","since":"1997-01-01","amended_by":"BGBl. I Nr. 8/1997"} -->
 
 **ABSCHNITT 6**
 **Sonderbestimmungen für bestimmte Arbeitnehmer in Heil- und Pflegeanstalten (Krankenanstalten) und Kuranstalten**
-§ 19. (1) Für Arbeitnehmer, die in Heil- und Pflegeanstalten (Krankenanstalten) sowie Kuranstalten als Angehörige von Gesundheitsberufen tätig sind oder die sonst zur Aufrechterhaltung des Betriebes in solchen Anstalten unumgänglich notwendig sind, gelten, soweit § 1 Abs. 2 nicht anderes bestimmt, die Bestimmungen der Abschnitte 2 und 3 nach Maßgabe der folgenden Absätze.
-(2) Unbeschadet der nach § 7 Abs. 1 erster Satz zulässigen Überstunden können durch Kollektivvertrag abweichend von § 7 Abs. 2 bis zu fünfzehn weitere Überstunden wöchentlich zugelassen werden. Die Tagesarbeitszeit darf in diesen Fällen jedoch dreizehn und die Wochenarbeitszeit sechzig Stunden nicht überschreiten.
-(3) Das Arbeitsinspektorat kann für Betriebe, Betriebsabteilungen oder für bestimmte Arbeiten, sofern hiefür kein Kollektivvertrag wirksam ist, eine Verlängerung der Arbeitszeit nach Maßgabe des Abs. 2 zulassen.
-(Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 446/1994)
+(Anm.: § 19 aufgehoben durch BGBl. I Nr. 8/1997)
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR12095935","since":"1975-01-06","amended_by":"BGBl. Nr. 2/1975"} -->
@@ -368,12 +365,12 @@ Unabdingbarkeit
 § 19d. Die dem Arbeitnehmer auf Grund dieses Abschnittes zustehenden Rechte können durch Arbeitsvertrag weder aufgehoben noch beschränkt werden. Durch Normen der kollektiven Rechtsgestaltung können wegen tätigkeitsspezifischer Erfordernisse abweichende Regelungen von den Bestimmungen des § 19c Abs. 2 und Abs. 3 Z 2 getroffen werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12095939","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 20","id":"NOR12113172","since":"1997-01-01","amended_by":"BGBl. I Nr. 8/1997"} -->
 
 Abschnitt 7
 Ausnahmen
 Außergewöhnliche Fälle
-§ 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 14 bis 15b, 15e, 16, 18, 19 und 19c Abs. 4 Z 1 und 2 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
+§ 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 14 bis 15b, 15e, 16, 18 und 19c Abs. 4 Z 1 und 2 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
 - a) zur Abwendung einer unmittelbaren Gefahr für die Sicherheit des Lebens oder für die Gesundheit von Menschen oder bei Notstand sofort vorgenommen werden müssen, oder
 - b) zur Behebung einer Betriebsstörung oder zur Verhütung des Verderbens von Gütern oder eines sonstigen unverhältnismäßigen wirtschaftlichen Sachschadens erforderlich sind, wenn unvorhergesehene und nicht zu verhindernde Gründe vorliegen und andere zumutbare Maßnahmen zur Erreichung dieses Zweckes nicht getroffen werden können.
 (2) Der Arbeitgeber hat die Vornahme von Arbeiten auf Grund des Abs. 1 ehestens, längstens jedoch binnen vier Tagen nach Beginn der Arbeiten dem Arbeitsinspektorat schriftlich anzuzeigen. Die Anzeige hat die Gründe der Arbeitszeitverlängerung sowie die Anzahl der zur Mehrarbeit herangezogenen Arbeitnehmer zu enthalten. Die Aufgabe der Mitteilung bei der Post gilt als Erstattung der Anzeige.
@@ -395,10 +392,10 @@ Außergewöhnliche Fälle
 (5) Bei Einführung einer Wochenarbeitszeit von zweiundvierzig Stunden tritt an Stelle des im Abs. 2 genannten Zuschlages von 7,5 vH ein solcher von 5 vH. Eine Arbeitsstunde ist daher dann mit 63 Minuten in Anschlag zu bringen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12095942","since":"1970-01-05"} -->
+<!-- {"label":"§ 23","id":"NOR12113173","since":"1997-01-01","amended_by":"BGBl. I Nr. 8/1997"} -->
 
 Ausnahmen im öffentlichen Interesse
-§ 23. Wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert, können durch Verordnung für einzelne Arten oder Gruppen von Betrieben Ausnahmen von den Bestimmungen der §§ 3, 4, 9, 11, 12, 14 bis 16, 18 und 19 zugelassen oder abweichende Regelungen hinsichtlich der Dauer der Ruhepausen getroffen werden.
+§ 23. Wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert, können durch Verordnung für einzelne Arten oder Gruppen von Betrieben Ausnahmen von den Bestimmungen der §§ 3, 4, 9, 11, 12, 14 bis 16, und 18 zugelassen oder abweichende Regelungen hinsichtlich der Dauer der Ruhepausen getroffen werden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12095943","since":"1995-01-01","amended_by":"BGBl. Nr. 446/1994"} -->
@@ -440,27 +437,27 @@ Aufzeichnungs- und Auskunftspflicht
 (6) Die Arbeitgeber haben dem Arbeitsinspektorat die erforderlichen Auskünfte zu erteilen und auf Verlangen Einsicht in die Aufzeichnungen über die geleisteten Arbeitsstunden zu geben.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12095946","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 27","id":"NOR12113174","since":"1997-01-01","amended_by":"BGBl. I Nr. 8/1997"} -->
 
 Behördenzuständigkeit und Verfahrensvorschriften
 § 27. (1) Die nach den Bestimmungen dieses Bundesgesetzes den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrung des Arbeitnehmerschutzes sonst berufenen Behörden wahrzunehmen.
-(2) Bescheide gemäß § 4 Abs. 4, § 5 Abs. 2, § 7 Abs. 5, § 11 Abs. 5, § 12 Abs. 2 und 4, § 14 Abs. 4, § 16 Abs. 5 und § 19 Abs. 3 sind zu befristen, wobei die Bewilligung über das Kalenderjahr nicht hinausgehen darf.
+(2) Bescheide gemäß § 4 Abs. 4, § 5 Abs. 2, § 7 Abs. 5, § 11 Abs. 5, § 12 Abs. 2 und 4, § 14 Abs. 4 und § 16 Abs. 5 sind zu befristen, wobei die Bewilligung über das Kalenderjahr nicht hinausgehen darf.
 (3) Berufungen gegen Bescheide gemäß § 8 Abs. 4 kommt keine aufschiebende Wirkung zu.
 (4) Über Berufungen gegen Bescheide der Arbeitsinspektorate entscheidet das Bundesministerium für soziale Verwaltung, soweit es sich jedoch um Bescheide einer Berghauptmannschaft handelt, das Bundesministerium für Handel, Gewerbe und Industrie.
 (5) Die den Arbeitsinspektoraten nach den Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse sind für Fälle, die sich über den Wirkungsbereich eines Arbeitsinspektorates hinaus erstrecken, vom Bundesministerium für soziale Verwaltung, für Fälle, die sich über den Wirkungsbereich einer Berghauptmannschaft hinaus erstrecken, vom Bundesministerium für Handel, Gewerbe und Industrie wahrzunehmen.
 (6) Anzeigen gemäß § 20 Abs. 2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12095947","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 28","id":"NOR12113175","since":"1997-01-01","amended_by":"BGBl. I Nr. 8/1997"} -->
 
 § 28. (1) Arbeitgeber und deren Bevollmächtigte, die
-- 1. Arbeitnehmer über die Höchstgrenzen der täglichen oder wöchentlichen Arbeitszeit gemäß § 2 Abs. 2, § 4 Abs. 9, § 4a Abs. 3 oder 4, § 5 Abs. 1 oder 1a, § 5a Abs. 1 in Verbindung mit § 8 Abs. 5, § 5a Abs. 3, § 7 Abs. 1, 3 oder 4, § 8 Abs. 1 oder 2, § 9, § 18 Abs. 2 oder 3, § 19 Abs. 2 oder § 19a hinaus einsetzen;
-- 2. Arbeitnehmer mit gemäß § 6 Abs. 2, § 7 Abs. 1 bis 3, § 8, § 19 Abs. 2 oder § 19a unzulässiger Überstundenarbeit beschäftigen;
+- 1. Arbeitnehmer über die Höchstgrenzen der täglichen oder wöchentlichen Arbeitszeit gemäß § 2 Abs. 2, § 4 Abs. 9, § 4a Abs. 3 oder 4, § 5 Abs. 1 oder 1a, § 5a Abs. 1 in Verbindung mit § 8 Abs. 5, § 5a Abs. 3, § 7 Abs. 1, 3 oder 4, § 8 Abs. 1 oder 2, § 9, § 18 Abs. 2 oder 3, oder § 19a hinaus einsetzen;
+- 2. Arbeitnehmer mit gemäß § 6 Abs. 2, § 7 Abs. 1 bis 3, § 8, oder § 19a unzulässiger Überstundenarbeit beschäftigen;
 - 3. Ruhepausen oder Kurzpausen gemäß § 11 Abs. 1, 3 oder 4 nicht gewähren;
 - 4. die tägliche Ruhezeit gemäß § 12 Abs. 1, 2a oder 2b oder § 19a nicht gewähren;
 - 5. die Meldepflichten gemäß § 11 Abs. 8 oder 10 oder § 20 Abs. 2, die Auflagepflichten gemäß § 24, die Aushangpflicht gemäß § 25, die Aufzeichnungspflichten gemäß § 26 Abs. 1, 2, 4 oder 5 oder die Auskunfts- und Einsichtspflichten gemäß § 26 Abs. 6 verletzen;
 - 6. Verordnungen gemäß § 12 Abs. 4, § 21 oder § 23 übertreten oder
-- 7. Bescheide gemäß § 4 Abs. 4, § 5 Abs. 2, § 7 Abs. 5, § 11 Abs. 5 oder 6, § 12 Abs. 2 oder 4 oder § 19 Abs. 3 nicht einhalten,
+- 7. Bescheide gemäß § 4 Abs. 4, § 5 Abs. 2, § 7 Abs. 5, § 11 Abs. 5 oder 6 oder § 12 Abs. 2 oder 4 nicht einhalten,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, von der Berghauptmannschaft mit einer Geldstrafe von 300 S bis 6 000 S zu bestrafen.
 (1a) Arbeitgeber und deren Bevollmächtigte, die
 - 1. die tägliche Ruhezeit gemäß § 15a oder § 15b Abs. 2 und 3 nicht gewähren;
@@ -485,11 +482,11 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 (4) Für Verstöße gegen die im Abs. 1a und 1b angeführten Rechtsvorschriften im internationalen Straßenverkehr beträgt die Verjährungsfrist abweichend von § 31 Abs. 2 VStG ein Jahr.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12095948","since":"1972-01-01","amended_by":"BGBl. Nr. 238/1971"} -->
+<!-- {"label":"§ 29","id":"NOR12113176","since":"1997-01-01","amended_by":"BGBl. I Nr. 8/1997"} -->
 
-Weitergelten von Regelungen
+**Weitergelten von Regelungen**
 § 29. (1) Soweit Kollektivverträge, Arbeitsordnungen oder Betriebsvereinbarungen für die Arbeitnehmer günstigere Bestimmungen vorsehen oder in Betrieben günstigere Regelungen bestehen, als sich nach den Bestimmungen dieses Bundesgesetzes ergibt, werden diese durch die Bestimmungen dieses Bundesgesetzes nicht berührt.
-(2) Im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende kollektivvertragliche Vereinbarungen in Angelegenheiten, in denen nach den Bestimmungen der §§ 3 Abs. 3 und 4, § 4 Abs. 7 und 9, § 5 Abs. 1 und 3, § 7 Abs. 2 und 3, § 10 Abs. 2, § 12 Abs. 1, § 14 Abs. 2, § 15 Abs. 3, § 16 Abs. 3 und 4, § 18 Abs. 2 bis 4 und § 19 Abs. 2 dieses Bundesgesetzes abweichende Regelungen durch Kollektivvertrag zugelassen sind, gelten als solche Regelungen, insoweit sie den vorgenannten Bestimmungen entsprechen.
+(2) Im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende kollektivvertragliche Vereinbarungen in Angelegenheiten, in denen nach den Bestimmungen der §§ 3 Abs. 3 und 4, § 4 Abs. 7 und 9, § 5 Abs. 1 und 3, § 7 Abs. 2 und 3, § 10 Abs. 2, § 12 Abs. 1, § 14 Abs. 2, § 15 Abs. 3, § 16 Abs. 3 und 4 und § 18 Abs. 2 bis 4 dieses Bundesgesetzes abweichende Regelungen durch Kollektivvertrag zugelassen sind, gelten als solche Regelungen, insoweit sie den vorgenannten Bestimmungen entsprechen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12095949","since":"1970-01-05"} -->
@@ -554,9 +551,9 @@ Verweisungen
 (2) Soweit in diesem Bundesgesetz auf Rechtsvorschriften der EG verwiesen wird, sind diese in der gemäß Anhang XIII des Abkommens über den Europäischen Wirtschaftsraum nach Maßgabe von Protokoll über horizontale Anpassungen für Österreich jeweils geltenden Fassung anzuwenden.
 
 ## § 32b
-<!-- {"label":"§ 32b","id":"NOR12095963","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 32b","id":"NOR12113177","since":"1997-01-01","amended_by":"BGBl. I Nr. 8/1997"} -->
 
-§ 32b. Kollektivverträge, die sich auf die Regelungen einzelner Arbeitsbedingungen beschränken und deren Wirkungsbereich sich fachlich auf die überwiegende Anzahl der Wirtschaftszweige und räumlich auf das ganze Bundesgebiet erstreckt, gelten nicht als Kollektivverträge im Sinne der §§ 5 Abs. 2, 14 Abs. 4, 16 Abs. 5 und 19 Abs. 3.
+§ 32b. Kollektivverträge, die sich auf die Regelungen einzelner Arbeitsbedingungen beschränken und deren Wirkungsbereich sich fachlich auf die überwiegende Anzahl der Wirtschaftszweige und räumlich auf das ganze Bundesgebiet erstreckt, gelten nicht als Kollektivverträge im Sinne der §§ 5 Abs. 2, 14 Abs. 4 und 16 Abs. 5.
 
 ## § 32c
 <!-- {"label":"§ 32c","id":"NOR12095964","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
