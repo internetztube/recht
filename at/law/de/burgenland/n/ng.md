@@ -129,12 +129,16 @@ Folgende Vorhaben bedürfen auf Flächen, die im rechtswirksamen Flächenwidmung
 (2) Die Instandsetzung von Anlagen, die im Sinne dieses Gesetzes oder der auf Grund dieses Gesetzes erlassenen Verordnungen bewilligt worden sind, ist vor Beginn der Instandsetzungsarbeiten der Behörde anzuzeigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40014604","since":"1991-03-01"} -->
+<!-- {"label":"§ 10","id":"LBG12004889","since":"1994-01-06","amended_by":"LGBl. Nr. 1/1994"} -->
 
 **§ 10**
-**Ersatzlebensräume**
-(1) Wird in den Fällen, in denen eine Bewilligung unter Heranziehung des § 6 Abs. 5 oder des § 8 Abs. 1 lit. b erteilt wird, durch die bewilligte Maßnahme der Lebensraum seltener, gefährdeter oder geschützter Tier- oder Pflanzenarten wesentlich beeinträchtigt oder vernichtet oder so kann dem Antragsteller die Bereitstellung eines geeigneten Ersatzlebensraumes vorgeschrieben werden.
-(2) Ist eine Vorschreibung nach Abs. 1 nicht möglich oder nicht zumutbar, so hat der Bewilligungswerber einen Geldbetrag zu entrichten, der den Kosten der Beschaffung eines geeigneten Ersatzlebensraumes entspricht. Der Geldbetrag ist von der für die Erteilung der Bewilligung zuständigen Behörde vorzuschreiben und einzuheben. Er bildet eine Einnahme des Landes und ist im Falle des Abs. 1 Gemeinde zur Verbesserung der ökologischen Infrastruktur oder im Zusammenhang mit naturnahen Erholungsformen, der Bildung oder der Umwelterziehung zu verwenden. § 48 Abs. 6 ist sinngemäß anzuwenden.
+**Ausgleich ökologischer Nachteile**
+(1) Wird in den Fällen, in denen eine Bewilligung unter Heranziehung des § 6 Abs. 5 oder § 8 Abs. 1 lit. b erteilt wird, durch die bewilligte Maßnahme
+- a) der Lebensraum seltener, gefährdeter oder geschützter Tier- oder Pflanzenarten wesentlich beeinträchtigt oder vernichtet oder
+- b) die landschaftliche Eigenart, der Landschaftscharakter, die Schönheit oder der Erholungswert eines Landschaftsteiles wesentlich und nachhaltig beeinträchtigt,
+so kann dem Bewilligungswerber im Falle des lit. a die Bereitstellung eines geeigneten Ersatzlebensraumes, im Falle des lit. b die Leistung einer Entschädigung für die Beeinträchtigung eines Landschaftsteiles vorgeschrieben werden, soferne keine Vereinbarung mit dem Bewilligungswerber getroffen werden kann.
+(2) Ist im Falle des Abs. 1 lit. a die Vorschreibung eines Ersatzlebensraumes nicht möglich oder zumutbar, so ist dem Bewilligungswerber ein Geldbetrag vorzuschreiben, der den Kosten der Beschaffung eines geeigneten Ersatzlebensraumes entspricht, soferne keine Vereinbarung mit dem Bewilligungswerber getroffen werden kann.
+(3) Der Geldbetrag ist von der für die Erteilung der Bewilligung zuständigen Behörde vorzuschreiben oder in einer Vereinbarung zwischen dem Land Burgenland und dem Bewilligungswerber festzulegen und in beiden Fällen von dieser Behörde einzuheben. Er bildet eine Einnahme des Landes und ist im Falle des Abs. 1 lit. a für die Erreichung der Ziele dieses Gesetzes, im Falle des Abs. 1 lit. b für Projekte der betroffenen Gemeinde zur Verbesserung der ökologischen Infrastruktur oder im Zusammenhang mit naturnahen Erholungsformen, der Bildung oder der Umwelterziehung zu verwenden. § 48 Abs. 6 ist sinngemäß anzuwenden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG12003951","since":"1991-03-01"} -->
@@ -573,36 +577,36 @@ Bei der Bemessung der Höhe der Entschädigung sind wirtschaftliche Vorteile, di
 (2) Bar erlegte Sicherheitsleistungen sind zur Deckung der Kosten einer allfälligen Ersatzvornahme im Verwaltungsvollstreckungsverfahren zu verwenden. Fällt der Zweck der Sicherstellung weg, ist die Sicherheitsleistung samt aufgelaufener Zinserträge zurückzuerstatten.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40014710","since":"1991-03-01"} -->
+<!-- {"label":"§ 50","id":"LBG40014711","since":"1994-01-06","amended_by":"LGBl. Nr. 1/1994"} -->
 
 **XII. Abschnitt**
 **Verfahren**
 **§ 50**
 **Ansuchen**
 (1) Die Erteilung von Bewilligungen nach diesem Gesetz ist schriftlich zu beantragen.
-(2) In einem Antrag sind Art, Lage, Umfang und Verwendung des Vorhabens anzugeben. Das Eigentum am betroffenen Grundstück ist glaubhaft zu machen. Ist der Antragsteller nicht Grundeigentümer, ist die Zustimmung des Eigentümers zur beantragten Maßnahme schriftlich nachzuweisen.
+(2) In einem Antrag sind Art, Lage, Umfang und Verwendung des Vorhabens anzugeben. Das Eigentum am betroffenen Grundstück ist glaubhaft zu machen. Ist der Antragsteller nicht Grundeigentümer, ist die Zustimmung des Eigentümers zur beantragten Maßnahme schriftlich nachzuweisen, es sei denn, daß auf Grund anderer gesetzlicher Regelungen für die beantragte Maßnahme eine Enteignung oder eine Einräumung von Zwangsrechten möglich ist.
 (3) Dem Antrag sind die zur Beurteilung des Vorhabens erforderlichen Unterlagen, insbesondere Pläne, Beschreibungen, Skizzen und dgl. in zweifacher Ausfertigung anzuschließen.
 (4) Die Behörde kann die Vorlage von Unterlagen verlangen, die zur Beurteilung der voraussichtlichen Auswirkungen eines Vorhabens auf die Natur (§ 1) sowie zur Bewertung des öffentlichen Interesses an der beantragten Maßnahme (§§ 6 Abs. 5, 8 Abs. 1 lit. b, 18 Abs. 3 lit. b) erforderlich sind. Aufgabe der Beurteilung der Auswirkungen auf die Natur ist es insbesondere, auf fachlicher Grundlage die Auswirkungen auf Tiere und Pflanzen, auf Biotope und Ökosysteme sowie auf die Landschaft zu identifizieren, zu beschreiben und zu bewerten.
-(5) Werden Angaben oder Unterlagen im Sinne der Abs. 2 bis 4 nicht oder nicht vollständig beigebracht, ist nach § 13 Abs. 3 AVG 1950 vorzugehen.
+(5) Werden Angaben oder Unterlagen im Sinne der Abs. 2 bis 4 nicht oder nicht vollständig beigebracht, ist nach § 13 Abs. 3 Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51, vorzugehen.
 (6) Widerspricht die bentragte Bewilligung dem Landesraumordnungsplan (§ 2a Raumplanungsgesetz 1969 in der jeweils geltenden Fassung) ist das Ansuchen ohne Durchführung eines Verfahrens abzuweisen.
 (7) Wenn über einen Antrag eine mündliche Verhandlung durchgeführt wird, ist diese nach Möglichkeit mit nach anderen Gesetzen erforderlichen mündlichen Verhandlungen zu verbinden.
 
 ## § 51
-<!-- {"label":"§ 51","id":"LBG40014616","since":"1991-03-01"} -->
+<!-- {"label":"§ 51","id":"LBG12004890","since":"1994-01-06","amended_by":"LGBl. Nr. 1/1994"} -->
 
 **§ 51**
 **Auflagen, Befristungen, Bedingungen**
-(1) Eine Bewilligung nach diesem Gesetz ist zu befristen oder an Auflagen oder Bedingungen zu binden, wenn dies nach dem Zweck, der Art der Ausführung oder der Beschaffenheit des Vorhabens oder der Maßnahme erforderlich und möglich ist. Im Falle der Befristung sind dem Antragsteller durch Auflagen die Maßnahmen, die im Interesse des Schutzes und der Pflege der Natur nach Ablauf der Frist zu treffen sind, aufzutragen. Die sich aus der Bewilligung und den damit verbundenen Bedingungen und Auflagen ergebenden Rechte und Pflichten haften auf dem Grundstück und treffen die jeweils dinglich Berechtigten (Eigentümer, Servitutsberechtigte, Fruchtnießer). Soweit von einer naturschutzbehördlichen Bewilligung mehrere Grundstücke erfaßt werden und die Schutzziele ein Zusammenwirken der Betroffenen erfordern, können die erforderlichen auf die Betroffenheit abgestellten organisatorischen und verfahrensrechtlichen Vorkehrungen (Bildung von Gemeinschaften und Regelung der Willensbildung) auch durch Auflagen getroffen werden.
+(1) Eine Bewilligung nach diesem Gesetz ist zu befristen oder an Auflagen oder Bedingungen zu binden, wenn dies nach dem Zweck, der Art der Ausführung oder der Beschaffenheit des Vorhabens oder der Maßnahme erforderlich und möglich ist. Im Falle der Befristung sind dem Antragsteller durch Auflagen die Maßnahmen, die im Interesse des Schutzes und der Pflege der Natur nach Ablauf der Frist zu treffen sind, aufzutragen. Die sich aus der Bewilligung und den damit verbundenen Bedingungen und Auflagen ergebenden Rechte und Pflichten haften auf dem Grundstück und treffen die jeweils dinglich Berechtigten (Eigentümer, Servitutsberechtigte, Fruchtnießer), wobei diese Folge im Falle des § 50 Abs. 2 erst mit Erteilung der Zustimmung des Grundeigentümers oder der rechtskräftigen Enteignung oder der rechtskräfitgen Einräumung von Zwangsrechten eintritt. Soweit von einer naturschutzbehördlichen Bewilligung mehrere Grundstücke erfaßt werden und die Schutzziele ein Zusammenwirken der Betroffenen erfordern, können die erforderlichen auf die Betroffenheit abgestellten organisatorischen und verfahrensrechtlichen Vorkehrungen (Bildung von Gemeinschaften und Regelung der Willensbildung) auch durch Auflagen getroffen werden.
 (2) Eine Versagung einer Bewilligung nach diesem Gesetz darf nicht erfolgen, wenn sich die Gründe dafür durch Auflagen beseitigen lassen. Hiedurch darf ein Vorhaben in seinem Wesen nicht verändert werden.
 (3) Umfaßt ein bewilligungspflichtiges Vorhaben mehr als eine bauliche Anlage und besteht nur hinsichtlich der Gesamtheit der baulichen Anlagen kein Versagungsgrund, so hat die Behörde festzulegen, in welcher Reichenfolge die baulichen Anlagen ausgeführt werden müssen, falls nicht die gleichzeitige Ausführung erfolgt.
 (4) Ergibt sich nach Rechtskraft einer Bewilligung, daß die jeweils wahrzunehmenden Schutzziele oder das öffentliche Interesse im Sinne des § 6 Abs. 5 oder die Voraussetzungen, die der Behörde als Grundlage für eine Ausnahmebewilligung gedient haben, durch die im Bewilligungsbescheid vorgeschriebenen Auflagen nicht hinreichend geschützt sind, kann die Behörde andere oder zusätzliche Auflagen unter Berücksichtigung der für die Bewilligung maßgeblichen Interessen vorschreiben.
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG40014617","since":"1991-03-01"} -->
+<!-- {"label":"§ 52","id":"LBG40014712","since":"1994-01-06","amended_by":"LGBl. Nr. 1/1994"} -->
 
 **§ 52**
 **Parteien**
-In Verfahren nach § 5 lit. a bis g kommt den Gemeinden, in deren Gebiet das Vorhaben vorgesehen ist, zum Schutze der öffentlichen Interessen im Sinne des § 1 die Stellung von Parteien zu (§ 8 AVG 1950). Dies gilt auch für solche Verfahren in Landschaftsschutzgebieten (§ 23).
+In Verfahren nach § 5 lit. a bis g kommt den Gemeinden, in deren Gebiet das Vorhaben vorgesehen ist, zum Schutze der öffentlichen Interessen im Sinne des § 1 die Stellung von Parteien zu (§ 8 Allgemeines Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51). Dies gilt auch für solche Verfahren in Landschaftsschutzgebieten (§ 23).
 
 ## § 53
 <!-- {"label":"§ 53","id":"LBG12003979","since":"1991-03-01"} -->
@@ -624,11 +628,11 @@ In Verfahren nach § 5 lit. a bis g kommt den Gemeinden, in deren Gebiet das Vor
 (2) Stellen Naturschutzorgane (§ 61) an Ort und Stelle fest, daß die Voraussetzungen des Abs. 1 gegeben sind, haben sie nach unverzüglicher Verständigung und über Anordnung der Behörde ohne weiteres Verfahren die Weiterführung der Arbeiten zu untersagen (vorläufige Arbeitseinstellung). Diese Anordnung tritt außer Kraft, wenn die Behörde nicht binnen einer Woche die Einstellung nach Abs. 1 verfügt. Einer Berufung kommt keine aufschiebende Wirkung zu.
 
 ## § 55
-<!-- {"label":"§ 55","id":"LBG40014618","since":"1991-03-01"} -->
+<!-- {"label":"§ 55","id":"LBG40014713","since":"1994-01-06","amended_by":"LGBl. Nr. 1/1994"} -->
 
 **§ 55**
 **Gefahr im Verzug und Wiederherstellung**
-(1) Wenn es nach Einleitung eines Verfahrens nach § 26 Abs. 1 zur sofortigen Hintanhaltung einer drohenden Zerstörung oder von schädlichen Eingriffen in ein Naturschutzgebiet (§ 21), einen geschützten Landschaftsteil (§ 24) oder in eine Naturhöhle (§ 38) erforderlich ist, kann mittels Mandatsbescheides im Sinne des § 57 AVG 1950, Unterlassung von schädigenden Eingriffen gegenüber dem Grundeigentümer oder sonst hierüber Verfügungsberechtigten von der Landesregierung verfügt werden. Dieser Bescheid tritt mit Wirksamkeit des § 26 Abs. 3, spätestens aber nach 6 Monaten, außer Kraft.
+(1) Wenn es nach Einleitung eines Verfahrens nach § 26 Abs. 1 zur sofortigen Hintanhaltung einer drohenden Zerstörung oder von schädlichen Eingriffen in ein Naturschutzgebiet (§ 21), einen geschützten Landschaftsteil (§ 24) oder in eine Naturhöhle (§ 38) erforderlich ist, kann mittels Mandatsbescheides im Sinne des § 57 Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51, Unterlassung von schädigenden Eingriffen gegenüber dem Grundeigentümer oder sonst hierüber Verfügungsberechtigten von der Landesregierung verfügt werden. Dieser Bescheid tritt mit Wirksamkeit des § 26 Abs. 3, spätestens aber nach 6 Monaten, außer Kraft.
 (2) Wurden Maßnahmen, die nach diesem Gesetz oder einer auf Grund dieses Gesetzes erlassenen Verordnung verboten oder bewilligungspflichtig sind, entgegen dem Verbot, ohne Bewilligung, abweichend von der Bewilligung oder entgegen einer Verfügung nach Abs. 1 ausgeführt oder ist eine Bewilligung nach § 53 Abs. 1 lit. c erloschen, ist die Wiederherstellung des rechtmäßigen Zustandes von der Behörde binnen angemessener festzusetzender Frist aufzutragen. ist die Wiederherstellung des rechtmäßigen Zustandes nicht möglich oder zweckmäßig oder würde dies den Zielsetzungen dieses Gesetzes widersprechen, können entsprechende Maßnahmen zur Herbeiführung eines den Interessen des Schutzes und der Pflege der Natur und Landschaft möglichst weitgehend Rechnung tragenden Zustandes vorgeschrieben werden.
 (3) Die Wiederherstellung oder sonstige nach Abs. 2 zu setzende Maßnahmen obliegen in den Fällen, in denen Maßnahmen abweichend von einer Bewilligung ausgeführt werden, dem Antragsteller oder dessen Rechtsnachfolger; im übrigen demjenigen, der die Maßnahmen veranlaßt oder gesetzt hat.
 (4) In Widerspruch zu § 11 errichtete, aufgestellte oder angebrachte Gegenstände, sind von der Gemeinde sofort zu entfernen. Die Gemeinde hat den Eigentümer des entfernten Gegenstandes oder den sonst darüber Verfügungsberechtigten unverzüglich mit Bescheid aufzufordern, diesen zu übernehmen, soferne es sich nicht um Plakate und ähnliche Gegenstände mit geringem Sachwert handelt.
