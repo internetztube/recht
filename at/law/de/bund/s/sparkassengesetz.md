@@ -362,6 +362,15 @@ Kreditvereine
 **Weitergeltung von Rechtsvorschriften**
 § 40. (1) Wird in den Rechtsvorschriften des Bundes auf Bestimmungen hingewiesen, an deren Stelle mit dem Inkrafttreten dieses Gesetzes neue Bestimmungen wirksam werden, so sind diese Hinweise auf die entsprechenden Bestimmungen dieses Gesetzes zu beziehen.
 
+## § 42
+<!-- {"label":"§ 42","id":"NOR12047035","since":"1995-01-06","amended_by":"BGBl. Nr. 22/1995"} -->
+
+Inkrafttreten
+§ 42. (1) Dieses Bundesgesetz tritt mit dem der Verlautbarung folgenden Monatsersten in Kraft.
+(2) Die nachstehend angeführten Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 treten mit dem 1. Jänner 1994 in Kraft:
+§ 1 Abs. 1 und 3, § 6 Abs. 2, § 9 Abs. 2 Z 7, § 14 Abs. 2, § 15, § 20, § 21, § 22 Abs. 1 und 3, § 23 Abs. 2 und 3, § 24 Abs. 1, 2 und 7, § 28 Abs. 2, § 29 Abs. 1, 2, 4 und 5, § 30, §§ 32 bis 37, § 39 Abs. 2, § 41, § 42, § 43, § 44 und § 45 sowie folgende §§ der Anlage zu § 24 - Prüfungsordnung für Sparkassen: § 1 Abs. 2, § 2 Abs. 2, § 3, § 4 Abs. 2, § 5, § 7, § 9, § 10 und § 12.
+(3) § 29 Abs. 1, 2 und 4 sowie § 44 in der Fassung des Bundesgesetzes BGBl. Nr. 22/1995 treten mit dem 31. Dezember 1994 in Kraft.
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12047036","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
