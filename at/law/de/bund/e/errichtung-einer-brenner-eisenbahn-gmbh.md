@@ -13,19 +13,14 @@ language_status: "official"
 # Errichtung einer „Brenner Eisenbahn GmbH“
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40054188","since":"2004-07-28","amended_by":"BGBl. I Nr. 87/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40054189","since":"2005-01-01","amended_by":"BGBl. I Nr. 87/2004"} -->
 
 § 1. (1) Für die Planung und den Bau der Hochleistungsstrecke Staatsgrenze bei Kufstein-Innsbruck-Staatsgrenze am Brenner ist eine Kapitalgesellschaft in Form einer Gesellschaft mit beschränkter Haftung mit einem Stammkapital von 363 364 Euro, dem Firmenwortlaut „Brenner Eisenbahn GmbH” - im folgenden als Gesellschaft bezeichnet - und dem Sitz in Innsbruck zu errichten, deren Anteile dem Bund zu mindestens 51% vorbehalten sind.
 (2) Die Gesellschaft kann sich als Mitglied an einer Europäischen wirtschaftlichen Interessenvereinigung (Verordnung (EWG) Nr. 2137/85 über die Schaffung einer Europäischen wirtschaftlichen Interessenvereinigung (EWIV), ABl. Nr. L 199 vom 31. Juli 1985 S. 1) oder an sonstigen Gesellschaften als Gesellschafter oder Aktionär beteiligen, wenn dies für die Planung oder den Bau des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben zweckmäßig ist.
 (3) Die Gesellschaft ist überdies berechtigt, im Zusammenhang mit durch Verordnung übertragenen Aufgaben ergänzende Projekte und Projektsteile zu planen und zu bauen, sofern hiefür die Kostentragung sichergestellt ist.
 
-## § 2
-<!-- {"label":"§ 2","id":"NOR12092049","since":"1999-06-01"} -->
-
-§ 2. Die Verwaltung der Anteilsrechte namens des Bundes obliegt dem Bundesminister für Wissenschaft und Verkehr. Dieser ist berechtigt, der Gesellschaft allgemeine Anweisungen über die Durchführung ihrer Aufgaben im Sinne dieses Bundesgesetzes zu erteilen und Auskünfte über ihre Tätigkeit zu verlangen. Der Gesellschaftsvertrag hat die Organe zur Durchführung solcher Anweisungen und zur Auskunftserteilung zu verpflichten.
-
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40054190","since":"2004-07-28","amended_by":"BGBl. I Nr. 87/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40054191","since":"2005-01-01","amended_by":"BGBl. I Nr. 87/2004"} -->
 
 § 3. (1) Der Bundesminister für Wissenschaft und Verkehr hat nach Herstellung des Einvernehmens mit dem Bundesminister für Finanzen der Gesellschaft die Planung und den Bau des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben durch Verordnung zu übertragen, wenn
 - 1. deren Durchführung nach den vorgegebenen verkehrspolitischen Grundsätzen geboten ist, und
@@ -35,7 +30,7 @@ language_status: "official"
 (4) Liegen vor Erlassung einer Verordnung zum Bau der Hochleistungsstrecke Staatsgrenze bei Kufstein-Innsbruck-Staatsgrenze am Brenner oder von Teilen derselben die zum Bau erforderlichen behördlichen Genehmigungen noch nicht vor, so kann der Bauzeit- und Kostenrahmen nach Vorliegen dieser Genehmigungen in einer gesonderten Verordnung des Bundesministers für Wissenschaft und Verkehr nach Herstellung des Einvernehmens mit dem Bundesminister für Finanzen festgesetzt werden. Von der Gesellschaft ist ein Bauzeit- und Kostenplan einzuholen.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40054192","since":"2004-07-28","amended_by":"BGBl. I Nr. 87/2004"} -->
+<!-- {"label":"§ 3a","id":"NOR40054193","since":"2005-01-01","amended_by":"BGBl. I Nr. 87/2004"} -->
 
 § 3a. Der Bundesminister für Wissenschaft und Verkehr kann nach Herstellung des Einvernehmens mit dem Bundesminister für Finanzen die Gesellschaft zur Planung und zum Bau des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben für Dritte mit Verordnung ermächtigen, wenn
 - 1. dies nach den vorgegebenen verkehrspolitischen Grundsätzen zweckmäßig ist, und
@@ -44,12 +39,12 @@ im Falle der Ermächtigung zum Bau überdies
 - 3. glaubhaft gemacht wird, daß für den Bau die Kostentragung auf rechtsgeschäftlicher Basis mit Dritten sichergestellt ist.
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR12092052","since":"1999-06-01","amended_by":"BGBl. I Nr. 81/1999"} -->
+<!-- {"label":"§ 3b","id":"NOR40054194","since":"2005-01-01","amended_by":"BGBl. I Nr. 87/2004"} -->
 
 § 3b. Vor Erlassung von Verordnungen nach § 3 oder § 3a hat die Gesellschaft die Art, den Umfang sowie die Kosten- und Zeitpläne der Vorhaben glaubhaft zu machen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12092053","since":"1999-06-01","amended_by":"BGBl. I Nr. 81/1999"} -->
+<!-- {"label":"§ 4","id":"NOR40054195","since":"2005-01-01","amended_by":"BGBl. I Nr. 87/2004"} -->
 
 § 4. Der Bund hat der Gesellschaft die Kosten der Planung und des Baues für die ihr nach § 3 übertragene Strecke bzw. übertragenen Streckenteile sowie den daraus erwachsenden Personal- und Sachaufwand einschließlich Kosten für die Nutzung und den Erwerb von Grundflächen nach § 6 zu ersetzen, soweit diese Kosten nicht von Dritten getragen werden. Die Gesellschaft hat hierzu im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr und dem Bundesminister für Finanzen einen jährlichen Finanzplan zu erstellen. Auf die Kosten sind der Gesellschaft die notwendigen Vorschüsse zu leisten.
 
@@ -60,7 +55,7 @@ im Falle der Ermächtigung zum Bau überdies
 (2) Die Gesellschaft hat bei Erfüllung ihrer Aufgaben auch die Erfordernisse einer wirtschaftlichen und zügigen Baudurchführung sowie eines leistungsfähigen und wirtschaftlichen Eisenbahnbetriebes zu beachten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40054197","since":"2004-07-28","amended_by":"BGBl. I Nr. 87/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40054198","since":"2005-01-01","amended_by":"BGBl. I Nr. 87/2004"} -->
 
 § 6. (1) Die Gesellschaft ist berechtigt, die zur Planung oder zum Bau des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben benötigten Grundstücke der Eisenbahninfrastruktur gemäß § 2 Bundesbahngesetz 1992 ohne Entrichtung eines Entgeltes zu benützen. Für diese Benützung ist jedoch von der Gesellschaft ein Entgelt, das mittels Schätzung nach den Grundsätzen der §§ 4 und 8 des Eisenbahnenteignungsgesetzes 1954 zu bemessen ist, zu entrichten, wenn der Hochleistungsstreckenteil Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben nach Abschluß des Baues nicht den Österreichischen Bundesbahnen zur Erhaltung und zum Betrieb übergeben werden. Sonstige zur Planung oder zum Bau des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben benötigte Grundflächen, die sich im Eigentum der Österreichischen Bundesbahnen oder des Bundes befinden, sind der Gesellschaft gegenEntgelt, das mittels Schätzung nach den Grundsätzen der §§ 4 und 8 des Eisenbahnenteignungsgesetzes 1954 zu bemessen ist, zur Nutzung zu überlassen, es sei denn, sie werden für andere vorrangige Zwecke der abgebenden Bundesstelle benötigt.
 (2) Soweit die Gesellschaft für die ihr nach § 3 übertragene Strecke bzw. übertragenen Streckenteile über die in Abs. 1 genannten hinaus weitere Grundflächen benötigt, hat sie diese in ihrem Namen und auf ihre Kosten zu erwerben.
@@ -76,16 +71,11 @@ im Falle der Ermächtigung zum Bau überdies
 (5) Bis zur Rechtswirksamkeit der mit Bundesgesetz zur Errichtung einer „Brenner Basistunnel Aktiengesellschaft“ angeordneten Übertragung des Teilbetriebes Brenner Basistunnel an die Brenner Basistunnel Aktiengesellschaft gelten die §§ 1 Abs. 2 und 3, 3 Abs. 1 bis 3, 3a, 3b, 4, 6 und 7 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2004 mit der Maßgabe, dass anstelle der Wortgruppe „des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck oder von Teilen derselben“ die Wortgruppe „der Hochleistungsstrecke Staatsgrenze bei Kufstein-Innsbruck-Staatsgrenze am Brenner oder von Teilen derselben“ und § 7 Abs. 3 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2004 mit der Maßgabe, dass anstelle der Wortgruppe „des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck“ die Wortgruppe „der Hochleistungsstrecke Staatsgrenze bei Kufstein-Innsbruck-Staatsgrenze am Brenner“ tritt.
 (6) Ab Rechtswirksamkeit der mit Bundesgesetz zur Errichtung einer „Brenner Basistunnel Aktiengesellschaft“ angeordneten Übertragung des Teilbetriebes Brenner Basistunnel an die Brenner Basistunnel Aktiengesellschaft sind die §§ 3 Abs. 1, 2 und 4, 3a, 6 Abs. 1 und 7a Abs. 1 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2002 mit der Maßgabe bis zum Ablauf des 31. Dezember 2004 anzuwenden, dass anstelle der Wortgruppe „der Hochleistungsstrecke Staatsgrenze bei Kufstein-Innsbruck-Staatsgrenze am Brenner oder von Teilen derselben“ die Wortgruppe „des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben“ tritt.
 
-## § 7a
-<!-- {"label":"§ 7a","id":"NOR12092057","since":"1999-06-01"} -->
-
-§ 7a. (1) Nach Abschluß des Baues der Hochleistungsstrecke Staatsgrenze bei Kufstein-Innsbruck-Staatsgrenze am Brenner oder von Teilen derselben hat die Brenner Eisenbahn GmbH für den Bund diese Strecken(teile) den Österreichischen Bundesbahnen zum Betrieb und zur Erhaltung zu übergeben. Der Bundesminister für Wissenschaft und Verkehr kann in der Verordnung nach § 3 festlegen, daß diese Strecke oder Teile derselben von der Brenner Eisenbahn GmbH der Schieneninfrastrukturfinanzierungs-GmbH zu übergeben sind, wenn dies für den Abschluß eines Vertrages über die Beteiligung Dritter an der Finanzierung (Public-Private-Partnership-Modell) dieser Strecke (Streckenteile) geboten ist.
-(2) Ist einem Dritten die Konzession nach dem Eisenbahngesetz 1957 zum Bau und zum Betrieb einer solchen Strecke (Streckenteiles) verliehen worden, sind diese Strecke (dieser Streckenteil) oder die bis zu diesem Zeitpunkt erbrachten Planungsleistungen sowie erworbene Rechte und Pflichten dem Dritten nach Aufhebung der Verordnung nach § 3 zu übergeben, wenn der Dritte in die erworbenen Rechte und Pflichten eintritt, soweit sie rechtlich überbindbar sind, und wenn der Dritte die bisherigen Kosten ersetzt bzw. diesbezüglich in einem Vertrag über die Beteiligung des Dritten an der Kostentragung (Public-Private-Partnership-Modell) anderes bestimmt ist. § 6 Abs. 1 ist zugunsten des Dritten sinngemäß anzuwenden.
-
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12092058","since":"1999-06-01","amended_by":"BGBl. I Nr. 81/1999"} -->
+<!-- {"label":"§ 8","id":"NOR40047906","since":"2005-01-01","amended_by":"BGBl. I Nr. 138/2003"} -->
 
-§ 8. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich § 3, § 3a und § 4 der Bundesminister für Wissenschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, im übrigen der Bundesminister für Wissenschaft und Verkehr betraut.
+**Vollziehung**
+§ 8. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich § 3 Abs. 3 der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen, im Übrigen der Bundesminister für Verkehr, Innovation und Technologie betraut.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40047907","since":"2003-12-31","amended_by":"BGBl. I Nr. 138/2003"} -->
