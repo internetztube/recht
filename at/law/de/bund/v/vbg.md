@@ -13,7 +13,7 @@ language_status: "official"
 # Vertragsbedienstetengesetz 1948
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12102466","since":"1986-08-01","amended_by":"BGBl. Nr. 388/1986"} -->
+<!-- {"label":"§ 1","id":"NOR12103217","since":"1988-03-19","amended_by":"BGBl. Nr. 147/1988"} -->
 
 ABSCHNITT I
 Allgemeine Bestimmungen
@@ -33,7 +33,8 @@ Anwendungsbereich
 - i) auf Schulärzte und Theaterärzte;
 - j) auf das technische Personal der Bundestheater;
 - k) auf Lehrlinge;
-- l) auf Personen, die nicht österreichische Staatsbürger sind und die bei einer im Ausland gelegenen Dienststelle des Bundes verwendet werden.
+- l) auf Personen, die nicht österreichische Staatsbürger sind und die bei einer im Ausland gelegenen Dienststelle des Bundes verwendet werden;
+- m) auf Personen, die im Bereich der Post- und Telegraphenverwaltung fallweise jeweils bis zu acht Wochen, insbesondere zur Erleichterung der Urlaubsabwicklung aufgenommen werden (Urlaubsersatzkräfte). Dies gilt nicht für solche Kräfte, die regelmäßig wiederkehrend als Ersatz für die Dauer der Dienstabwesenheit von Bediensteten aufgenommen werden.
 (4) Für die Vertragsbediensteten der Österreichischen Salinen, der Österreichischen Bundesbahnen, der "Österreichischen Bundesforste" und des Dorotheums, für die besondere Dienstordnungen bestehen, bleiben diese Dienstordnungen in Geltung. Sie können abgeändert oder durch neue Dienstordnungen ersetzt werden. Auf die unter eine solche Dienstordnung fallenden Vertragsbediensteten finden die Bestimmungen dieses Bundesgesetzes keine Anwendung.
 (5) Durch Verordnung der Bundesregierung können weitere Gruppen von Vertragsbediensteten des Bundes von der Anwendung dieses Bundesgesetzes ausgenommen und von der Anwendung ausgenommene Gruppen der Anwendung dieses Bundesgesetzes unterstellt werden.
 
