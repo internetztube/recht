@@ -115,7 +115,7 @@ Die Vereinbarung bedarf der Zustimmung des Bundesministers für Finanzen.
 (4) Scheidet ein Bundestheaterbediensteter aus dem Dienstverhältnis aus, ohne daß ein Anspruch auf einen laufenden Ruhe(Versorgungs)genuß erwachsen ist, so hat der Dienstgeber keinen Überweisungsbetrag nach § 311 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, zu leisten, wenn die Anwartschaft auf einen Ruhe(Versorgungs)genuß gewahrt bleibt (§ 4 Abs. 1). Der Dienstgeber hat binnen 18 Monaten nach Feststellung des Verlustes der Anwartschaft dem Pensionsversicherungsträger, der aus dem die Anwartschaft begründenden Dienstverhältnis zuletzt zuständig gewesen wäre, einen Überweisungsbetrag in der Höhe zu leisten, in der der Überweisungsbetrag zu leisten gewesen wäre, wenn der Dienstnehmer aus dem pensionsversicherungsfreien Dienstverhältnis ohne Wahrung der Anwartschaft auf einen laufenden Ruhe(Versorgungs)genuß ausgeschieden wäre.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12114025","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 5","id":"NOR12114026","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 **Ruhegenußbemessungsgrundlage**
 § 5. (1) Die Ruhegenußbemessungsgrundlage beträgt 80 v. H. der Ruhegenußermittlungsgrundlage.
@@ -211,7 +211,7 @@ der Nebengebührenzulage zum Ruhegenuß.
 § 9. Die für Bundesbeamte jeweils geltenden bundesgesetzlichen Vorschriften über den Todesfallbeitrag, den Bestattungskostenbeitrag und den Pflegekostenbeitrag sind sinngemäß anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12112020","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"§ 10","id":"NOR12114028","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 **Pensionsbeitrag**
 § 10. (1) Bundestheaterbedienstete des Dienststandes, auf die dieses Bundesgesetz anzuwenden ist, haben von ihren Dienstbezügen (§ 5 Abs. 2 und 3), von den Sonderzahlungen und vom Nebengebührendurchschnittssatz Pensionsbeiträge im Ausmaß der nachstehenden Prozentsätze zu entrichten.
@@ -225,7 +225,7 @@ des Dienstbezuges, der Sonderzahlungen und, sofern § 6a anzuwenden ist, des Neb
 des sich nach § 5 Abs. 6 und 7 ergebenden Betrages für je 5,7 Tage der gemäß § 7 Abs. 4 bis 6 in einem Spieljahr für die Bemessung des Ruhegenusses angerechneten Dienstzeit.
 (4) Die Pensionsbeiträge sind monatlich fällig, bei gegen Auftrittshonorar verpflichteten Bundestheaterbediensteten bei Auszahlung ihres Auftrittshonorars. Die Pensionsbeiträge sind, sofern nicht Abs. 5 Anwendung findet, von den Dienstbezügen und Sonderzahlungen einzubehalten. Stand ein Bundestheaterbediensteter des künstlerischen Personals in einem Spieljahr den Bundestheatern auf Grund einer vertraglichen Verpflichtung nicht mindestens acht Monate oder bei Verpflichtung gegen Auftrittshonorar nicht mindestens für 42 Auftritte zur Dienstleistung zur Verfügung, so hat er Pensionsbeiträge nur für jene Monate oder Auftritte zu entrichten, die für die Ruhegenußbemessung anrechenbar sind.
 (5) Pensionsbeiträge, die gemäß § 7 Abs. 3 auf Zeiträume entfallen, in denen der Bundestheaterbedienstete den Bundestheatern zur Dienstleistung nicht zur Verfügung stand, sind spätestens bis zum Ende des folgenden Spieljahres zu entrichten. Wenn die Pensionsbeiträge nicht bis zu diesem Zeitpunkt entrichtet werden, so unterbleibt die Anwendung der Bestimmung des § 7 Abs. 3.
-(6) Die Zeit einer Außerdienststellung nach § 29f des Vertragsbedienstetengesetzes 1948 in Verbindung mit § 17 Abs. 3 oder § 19 BDG 1979 zählt nicht zur für die Bemessung des Ruhegenusses anrechenbaren Gesamtdienstzeit, es sei denn, der Bedienstete hat sich zur Zahlung des Beitrages von den entfallenen Bezügen verpflichtet.
+(6) Die Zeit einer Außerdienststellung nach § 29h des Vertragsbedienstetengesetzes 1948 in Verbindung mit § 17 Abs. 3 oder § 19 BDG 1979 zählt nicht zur für die Bemessung des Ruhegenusses anrechenbaren Gesamtdienstzeit, es sei denn, der Bedienstete hat sich zur Zahlung des Beitrages von den entfallenen Bezügen verpflichtet.
 
 ## § 10a
 <!-- {"label":"§ 10a","id":"NOR12111504","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -343,7 +343,7 @@ erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete l
 (3) Die Abs. 1 und 2 sind auch auf die Hinterbliebenen nach den in Abs. 1 angeführten Ballett- und Chormitgliedern anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12112021","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"§ 22","id":"NOR12114029","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 **Wirksamkeitsbeginn.**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. September 1958 in Kraft.
@@ -361,6 +361,10 @@ erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete l
 - 1. § 2c, § 5 Abs. 1a bis 1c, § 6 Abs. 3, § 6a Abs. 4 und § 18b mit 1. Mai 1996,
 - 2. § 10a samt Überschrift mit 1. Juni 1996.
 (10) § 5 Abs. 2a bis 2c und § 10 Abs. 6 in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 treten mit 1. August 1996 in Kraft.
+(11) (Anm.: Abs. 11 wurde nicht vergeben)
+(12) In der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 treten in Kraft:
+- 1. § 4 Abs. 2, § 5 Abs. 4, § 8 Abs. 2 und § 23 mit 15. Februar 1997,
+- 2. § 5 Abs. 2a bis 2c und § 10 Abs. 6 mit 1. Juli 1997.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12114030","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
