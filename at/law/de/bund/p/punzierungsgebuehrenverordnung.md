@@ -80,9 +80,10 @@ Schilling
 (2) Die Punzierungskontrollgebühr ist zunächst getrennt nach der in § 3 Z 1 bis Z 6 vorgesehenen Gliederung zu berechnen, sodann ist jeweils die Summe der sich gemäß § 3 Z 1 und Z 4, gemäß § 3 Z 2 und Z 5 und gemäß § 3 Z 3 und Z 6 ergebenden Beträge zu bilden und jeder dieser Beträge auf einen vollen Schilling zu runden. Hiebei sind Beträge bis einschließlich 50 Groschen abzurunden, Beträge über 50 Groschen aufzurunden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40017551","since":"2001-04-01"} -->
+<!-- {"label":"§ 6","id":"NOR40026899","since":"2001-12-29","amended_by":"BGBl. II Nr. 485/2001"} -->
 
-§ 6. Diese Verordnung tritt mit 1. April 2001 in Kraft.
+§ 6. (1) Diese Verordnung tritt mit 1. April 2001 in Kraft.
+(2) Die §§ 1, 2, 3 und 5 Abs. 2 in der Fassung BGBl. II Nr. 485/2001 treten mit 1. Jänner 2002 in Kraft. Die Anlage I in der Fassung BGBl. II Nr. 485/2001 tritt mit 1. Jänner 2002 mit der Maßgabe in Kraft, dass Punzierungskontrollgebührenanmeldungen, die das Jahr 2001 betreffen, noch mit dem Formular zur Punzierungskontrollgebührenanmeldung in der bis 1. Jänner 2002 geltenden Fassung vorgenommen werden können.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40017552","since":"2001-04-01"} -->
