@@ -176,7 +176,7 @@ Beschäftigungsverbote nach der Entbindung
 (4) Weiters kann die gemäß § 36 zuständige Verwaltungsbehörde die Einrichtung von Stillräumen vorschreiben, wenn es die Verhältnisse des Einzelfalls erfordern.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12099216","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 10","id":"NOR40022134","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 Kündigungs- und Entlassungsschutz
 § 10. (1) Dienstnehmerinnen kann während der Schwangerschaft und bis zum Ablauf von vier Monaten nach der Entbindung rechtswirksam nicht gekündigt werden, es sei denn, daß dem Dienstgeber die Schwangerschaft beziehungsweise Entbindung nicht bekannt ist.
@@ -228,7 +228,7 @@ Kündigungs- und Entlassungsschutz
 (4) Die Dienstnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, in den Kalenderjahren, in die Zeiten des Bezuges von Wochengeld nach dem Allgemeinen Sozialversicherungsgesetz fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartigen Zeiten fallen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12117701","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 15","id":"NOR40022137","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 Karenzurlaub
 § 15. (1) Der Dienstnehmerin ist auf ihr Verlangen im Anschluß an die Frist des § 5 Abs. 1 und 2 ein Urlaub gegen Entfall des Arbeitsentgelts (Karenzurlaub) bis zum Ablauf des zweiten Lebensjahres des Kindes, soweit im folgenden nicht anderes bestimmt ist, zu gewähren, wenn sie mit dem Kind im gemeinsamen Haushalt lebt und das Kind überwiegend selbst betreut. Das gleiche gilt, wenn anschließend an die Frist nach § 5 Abs. 1 und 2 ein Gebührenurlaub verbraucht wurde oder die Dienstnehmerin durch Krankheit oder Unglücksfall an der Dienstleistung verhindert war.
@@ -237,7 +237,7 @@ Karenzurlaub
 (4) Wird Karenzurlaub nach Abs. 1 und 3 in Anspruch genommen, so erstreckt sich der Kündigungs- und Entlassungsschutz nach den §§ 10 und 12 bis zum Ablauf von vier Wochen nach Beendigung des Karenzurlaubes.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR12117702","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 15a","id":"NOR40022138","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 Teilung des Karenzurlaubes zwischen Mutter und Vater
 § 15a. (1) Der Karenzurlaub kann zweimal mit dem Vater geteilt werden. Jeder Teil des Karenzurlaubes der Dienstnehmerin muß mindestens drei Monate betragen. Er ist in dem in § 15 Abs. 1 festgelegten Zeitpunkt oder im unmittelbaren Anschluß an einen Karenzurlaub des Vaters anzutreten.
@@ -249,7 +249,7 @@ Teilung des Karenzurlaubes zwischen Mutter und Vater
 - 2. bei Inanspruchnahme von zwei Karenzurlaubsteilen nach Ende ihres zweiten Teiles, sofern die Dienstnehmerin die Inanspruchnahme des zweiten Karenzurlaubsteiles bis zum Ende der Frist des § 5 Abs. 1 bekanntgegeben hat.
 
 ## § 15b
-<!-- {"label":"§ 15b","id":"NOR12117703","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 15b","id":"NOR40022140","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 Aufgeschobener Karenzurlaub
 § 15b. (1) Die Dienstnehmerin kann mit dem Dienstgeber vereinbaren, daß sie drei Monate ihres Karenzurlaubes aufschiebt und bis zum Ablauf des siebenten Lebensjahres des Kindes verbraucht, sofern im folgenden nicht anderes bestimmt ist. Dabei sind die Erfordernisse des Betriebes und des Anlasses der Inanspruchnahme zu berücksichtigen. Aufgeschobener Karenzurlaub kann jedoch nur dann genommen werden, wenn der Karenzurlaub nach den §§ 15 oder 15a spätestens
@@ -263,7 +263,7 @@ geendet hat.
 (6) Wird der aufgeschobene Karenzurlaub im Rahmen eines anderen Dienstverhältnisses als jenem, das zur Zeit der Geburt des Kindes bestanden hat, in Anspruch genommen, bedarf es vor Antritt des aufgeschobenen Karenzurlaubes jedenfalls einer Vereinbarung mit dem neuen Dienstgeber.
 
 ## § 15c
-<!-- {"label":"§ 15c","id":"NOR12117704","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 15c","id":"NOR40022207","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 Karenzurlaub der Adoptiv- oder Pflegemutter
 § 15c. (1) Eine Dienstnehmerin, die ein Kind, welches das zweite Lebensjahr noch nicht vollendet hat,
@@ -278,7 +278,7 @@ mit dem Kind im selben Haushalt lebt und es überwiegend selbst pflegt, hat Ansp
 (4) Die §§ 10, 11, 12 Abs. 1, 2 und 4, 13 und 16 sind auf Karenzurlaube nach Abs. 1 und 3 mit der Maßgabe anzuwenden, daß anstelle der Bekanntgabe der Schwangerschaft (§ 10 Abs. 2) die Mitteilung von der Annahme an Kindes Statt oder von der Übernahme in Pflege tritt; in beiden Fällen muß mit der Mitteilung das Verlangen auf Gewährung eines Karenzurlaubes verbunden sein.
 
 ## § 15d
-<!-- {"label":"§ 15d","id":"NOR12117705","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 15d","id":"NOR40022208","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 Karenzurlaub bei Verhinderung des Vaters
 § 15d. (1) Ist der Vater, Adoptiv- oder Pflegevater, der das Kind überwiegend selbst betreut, durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert, das Kind selbst zu betreuen, so ist der Dienstnehmerin auf ihr Verlangen für die Dauer der Verhinderung, längstens jedoch bis zum Ablauf des zweiten Lebensjahres des Kindes ein Karenzurlaub zu gewähren. Dasselbe gilt bei Verhinderung eines Vaters, Adoptiv- oder Pflegevaters, der zulässigerweise nach Ablauf des zweiten Lebensjahres des Kindes Karenzurlaub in Anspruch nimmt.
@@ -293,7 +293,7 @@ Karenzurlaub bei Verhinderung des Vaters
 (5) Besteht Kündigungs- und Entlassungsschutz gemäß den §§ 10 und 12 nicht bereits auf Grund anderer Bestimmungen dieses Bundesgesetzes, so beginnt der Kündigungs- und Entlassungsschutz bei Inanspruchnahme eines Karenzurlaubes oder einer vereinbarten Teilzeitbeschäftigung wegen Verhinderung des Vaters mit der Meldung und endet vier Wochen nach Beendigung des Karenzurlaubes oder der Teilzeitbeschäftigung.
 
 ## § 15e
-<!-- {"label":"§ 15e","id":"NOR12117706","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 15e","id":"NOR40022209","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 Gemeinsame Vorschriften zum Karenzurlaub
 § 15e. (1) Die Dienstnehmerin kann neben ihrem karenzierten Dienstverhältnis eine geringfügige Beschäftigung im Sinne des § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes ausüben. Eine über die Geringfügigkeitsgrenze hinausgehende Erwerbstätigkeit ist nur vorübergehend zulässig. Eine Verletzung der Arbeitspflicht bei solchen Beschäftigungen hat keine Auswirkungen auf das karenzierte Dienstverhältnis. Der Zeitpunkt der Arbeitsleistung im Rahmen solcher Beschäftigungen ist zwischen Dienstnehmerin und Dienstgeber vor jedem Arbeitseinsatz zu vereinbaren.
@@ -306,13 +306,13 @@ Gemeinsame Vorschriften zum Karenzurlaub
 (6) Die Dienstnehmerin hat ihrem Dienstgeber den Wegfall des gemeinsamen Haushaltes mit dem Kind und der überwiegenden Betreuung des Kindes unverzüglich bekanntzugeben und über Verlangen des Dienstgebers ihren Dienst wieder anzutreten.
 
 ## § 15f
-<!-- {"label":"§ 15f","id":"NOR12117707","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 15f","id":"NOR40022210","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 Recht auf Information
 § 15f. Während eines Karenzurlaubes hat der Dienstgeber die Dienstnehmerin über wichtige Betriebsgeschehnisse, die die Interessen der karenzierten Dienstnehmerin berühren, insbesondere Konkurs, Ausgleich, betriebliche Umstrukturierungen und Weiterbildungsmaßnahmen zu informieren.
 
 ## § 15g
-<!-- {"label":"§ 15g","id":"NOR12117708","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 15g","id":"NOR40022211","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 Teilzeitbeschäftigung
 § 15g. (1) Teilzeitbeschäftigung, ihr Beginn, ihre Dauer, ihr Ausmaß und ihre Lage sind zwischen Dienstgeber und Dienstnehmerin zu vereinbaren. In Betrieben, in denen ein für die Dienstnehmerin zuständiger Betriebsrat errichtet ist, ist dieser auf Verlangen der Dienstnehmerin den Verhandlungen beizuziehen.
@@ -334,7 +334,7 @@ Teilzeitbeschäftigung
 (11) Der Kündigungs- und Entlassungsschutz gemäß den §§ 10 und 12 endet vier Wochen nach Beendigung der Teilzeitbeschäftigung. Dasselbe gilt während eines Rechtsstreites gemäß Abs. 7.
 
 ## § 15h
-<!-- {"label":"§ 15h","id":"NOR12117709","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 15h","id":"NOR40022212","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 Teilzeitbeschäftigung der Adoptiv- oder Pflegemutter
 § 15h. (1) Wird anstelle von Karenzurlaub Teilzeitbeschäftigung in Anspruch genommen, beträgt die zulässige Dauer der Teilzeitbeschäftigung die doppelte Anzahl der nicht in Anspruch genommenen Monate eines Karenzurlaubes gemäß § 15c.
@@ -347,7 +347,7 @@ beginnen.
 (4) Im übrigen ist § 15g anzuwenden.
 
 ## § 15i
-<!-- {"label":"§ 15i","id":"NOR12117710","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 15i","id":"NOR40022213","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 Spätere Geltendmachung des Karenzurlaubes
 § 15i. (1) Lehnt der Dienstgeber des Vaters eine Teilzeitbeschäftigung ab und nimmt der Vater keinen Karenzurlaub für diese Zeit in Anspruch, so kann die Dienstnehmerin für diese Zeit, längstens bis zum Ablauf des zweiten Lebensjahres des Kindes Karenzurlaub in Anspruch nehmen.
@@ -391,7 +391,7 @@ stehen, weiters für Dienstnehmerinnen in einem Dienstverhältnis zu einer Stift
 (2) Das Arbeitsinspektorat hat dem Dienststellenleiter in den Angelegenheiten der §§ 4, 4a, 5 Abs. 4 und 9 Abs. 3 und 4 Empfehlungen zu erteilen. § 89 des Bundes-Bedienstetenschutzgesetzes ist anzuwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12117712","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 20","id":"NOR40022219","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 § 20. (1) § 10 Abs. 3 bis 7 ist nicht anzuwenden.
 (2) Während der Dauer des in den §§ 10, 15, 15a, 15c und 15d geregelten Kündigungsschutzes und bis zum Ablauf von vier Monaten nach dem Aufhören dieses Schutzes kann ein Rechtsanspruch auf die Umwandlung eines kündbaren Dienstverhältnisses in ein unkündbares (definitives) Dienstverhältnis nicht erworben werden.
@@ -411,7 +411,7 @@ stehen, weiters für Dienstnehmerinnen in einem Dienstverhältnis zu einer Stift
 (2) Unbeschadet der im § 12 Abs. 2 angeführten Entlassungsgründe kann das Gericht die Zustimmung zur Entlassung erteilen, wenn sich nachträglich herausstellt, daß die Vertragsbedienstete die Aufnahme in das Dienstverhältnis durch unwahre Angaben, ungültige Urkunden oder durch Verschweigen von Umständen erschlichen hat, die ihre Aufnahme nach den Bestimmungen des Vertragsbedienstetengesetzes oder anderer österreichischer Rechtsvorschriften ausgeschlossen hätten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12117713","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 23","id":"NOR40022220","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 § 23. (1) § 15e Abs. 1 und Abs. 2 dritter Satz ist nicht anzuwenden.
 (2) Soweit in dienst- und besoldungsrechtlichen Vorschriften nicht anderes bestimmt ist, bescheidmäßig nicht anderes verfügt oder vertraglich nicht anderes vereinbart worden ist, bleibt die Zeit eines Karenzurlaubes gemäß § 15 Abs. 1 bei Rechtsansprüchen der Dienstnehmerin, die sich nach der Dauer der Dienstzeit richten, außer Betracht. § 15e Abs. 2 letzter Satz findet Anwendung.
@@ -454,7 +454,7 @@ RDG.
 § 24. Abschnitt II gilt mit den in den §§ 25 und 27 enthaltenen Abweichungen für Dienstnehmerinnen, die unter das Hausgehilfen- und Hausangestelltengesetz, BGBl. Nr. 235/1962, fallen, in privaten Haushalten beschäftigt und in die Hausgemeinschaft des Dienstgebers aufgenommen sind.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12117714","since":"2000-01-01","amended_by":"BGBl. I Nr. 153/1999"} -->
+<!-- {"label":"§ 25","id":"NOR40022221","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 § 25. Die §§ 7 (Verbot der Sonn- und Feiertagsarbeit), 16 (Dienst/Werkswohnung) und 17 (Auflegen des Gesetzes) sind nicht anzuwenden. Die §§ 15 bis 15d und § 15i (Karenzurlaub) gelten unter der Voraussetzung, daß für die Dauer des Karenzurlaubes die Hausgemeinschaft aufgelöst wird.
 
@@ -498,10 +498,10 @@ Sonderbestimmungen für Heimarbeiterinnen
 - 2. für Betriebe, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen, die gemäß § 22 des genannten Bundesgesetzes zuständige Behörde.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12110945","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+<!-- {"label":"§ 37","id":"NOR40022386","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **Strafbestimmungen**
-§ 37. (1) Dienstgeber oder deren Bevollmächtigte, die den § 2a, § 2b, § 3 Abs. 1, 3, 6 und 7, § 4 Abs. 1 bis 3, 5 und 6, § 4a, § 5 Abs. 1 bis 3, §§ 6 bis 8a, § 9 Abs. 1 und 2, § 17, § 31 Abs. 2, § 32 oder einem Bescheid nach § 4 Abs. 2 Z 9 und Abs. 5, § 5 Abs. 4, § 9 Abs. 3 und 4 zuwiderhandeln, sind, wenn die Tat nicht nach anderen Vorschriften mit strengerer Strafe bedroht ist, von der Bezirksverwaltungsbehörde (Berghauptmannschaft) mit einer Geldstrafe von 1 000 S bis 25 000 S, im Wiederholungsfalle von 3 000 S bis 50 000 S zu bestrafen.
+§ 37. (1) Dienstgeber oder deren Bevollmächtigte, die den § 2a, § 2b, § 3 Abs. 1, 3, 6 und 7, § 4 Abs. 1 bis 3, 5 und 6, § 4a, § 5 Abs. 1 bis 3, §§ 6 bis 8a, § 9 Abs. 1 und 2, § 17, § 31 Abs. 2, § 32 oder einem Bescheid nach § 4 Abs. 2 Z 9 und Abs. 5, § 5 Abs. 4, § 9 Abs. 3 und 4 zuwiderhandeln, sind, wenn die Tat nicht nach anderen Vorschriften mit strengerer Strafe bedroht ist, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 70 Euro bis 1 820 Euro, im Wiederholungsfalle von 220 Euro bis 3 630 Euro zu bestrafen.
 (2) Abs. 1 ist nicht anzuwenden, wenn die Zuwiderhandlung vom Organ einer Gebietskörperschaft begangen worden ist. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtige Organ untersteht (Art. 20 Abs. 1 erster Satz B-VG), zu erstatten, in allen anderen Fällen aber an die Aufsichtsbehörde.
 
 ## § 38
