@@ -58,12 +58,13 @@ language_status: "official"
 (5) Abschriften (Abs. 1) und Einsicht (Abs. 2) sind auch über Grundbücher zu gewähren, die bei anderen Gerichten geführt werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12039923","since":"1997-04-01","amended_by":"BGBl. I Nr. 30/1997"} -->
+<!-- {"label":"§ 6","id":"NOR40030067","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
 
 **Grundbuchsabfrage**
 § 6. (1) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann zur Abfrage von Eintragungen des Grundbuchs und der Hilfsverzeichnisse mit Ausnahme des Personenverzeichnisses aus der Grundstücksdatenbank mittels automationsunterstützter Datenverarbeitung (Grundbuchsabfrage) befugt.
 (2) Auch zur Abfrage des Personenverzeichnisses sind jedoch befugt:
-- 1. Notare, soweit sie als Gerichtskommissäre in Verlassenschaftssachen tätig werden, und nach Maßgabe des § 7;
+- 1. Notare, um als Gerichtskommissär in Verlassenschaftssachen oder als Erbenmachthaber verbücherte Rechte des Erblassers zu ermitteln, und nach Maßgabe des § 7;
+- 1a. Rechtsanwälte, um als Erbenmachthaber verbücherte Rechte des Erblassers zu ermitteln und um Personen, die im Personenverzeichnis eingetragen sind, Abschriften und Mitteilungen über die sie betreffenden Eintragungen zu erteilen;
 - 2. die Dienststellen des Bundes, der Länder und der Gemeinden sowie die Sozialversicherungsträger und der Hauptverband der Sozialversicherungsträger, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben notwendig ist.
 
 ## § 7
@@ -250,3 +251,11 @@ language_status: "official"
 **(Anm.: aus BGBl. I Nr. 30/1997 zu den §§ 2, 8 und 29, BGBl. Nr. 550/1980)**
 § 1. (1) Art. I tritt mit 1. Jänner 1998 in Kraft; im übrigen tritt dieses Bundesgesetz mit 1. April 1997 in Kraft.
 (2) Verordnungen auf Grund des Grundbuchsumstellungsgesetzes und des Vermessungsgesetzes jeweils in der Fassung dieses Bundesgesetzes dürfen bereits vor dem 1. April 1997 erlassen werden; sie dürfen jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR40030068","since":"2003-01-01"} -->
+
+**Artikel X**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 76/2002 zu § 6, BGBl. Nr. 550/1980)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit 1. Jänner 2003 in Wirksamkeit gesetzt werden.
