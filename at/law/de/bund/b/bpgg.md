@@ -326,8 +326,20 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (2) Die zur Durchführung dieses Bundesgesetzes erforderlichen Amtshandlungen, Eingaben und Vollmachten sind von den Stempelgebühren und Verwaltungsabgaben befreit.
 (3) Die Gebühren für die Zustellung der nach diesem Bundesgesetz gewährten Pflegegelder im Inland trägt der Bund bzw. der zuständige Unfallversicherungsträger.
 
+## § 21a
+<!-- {"label":"§ 21a","id":"NOR40044071","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+
+**3a. ABSCHNITT**
+**Zuwendungen aus dem Unterstützungsfonds**
+§ 21a. (1) Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung (§ 22 des Bundesbehindertengesetzes) können nach Maßgabe der für diesen Zweck zur Verfügung stehenden Mittel bei Vorliegen einer sozialen Härte an jemanden gewährt werden, der
+- 1. als naher Angehöriger seit mindestens einem Jahr eine pflegebedürftige Person, der zumindest ein Pflegegeld der Stufe 4 nach diesem Bundesgesetz gebührt, überwiegend pflegt und
+- 2. an der Erbringung der Pflegeleistung wegen Krankheit, Urlaub oder aus sonstigen wichtigen Gründen verhindert ist.
+(2) Ansuchen auf Gewährung einer Zuwendung nach Abs. 1 sind unter Anschluss der erforderlichen Unterlagen beim Bundessozialamt einzubringen.
+(3) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat nähere Bestimmungen über die Voraussetzungen, unter denen eine Zuwendung im Sinne des Abs. 1 gewährt werden kann (wie die Höhe der Zuwendung, besonders berücksichtigungswürdige Umstände), in Form von Richtlinien zu erlassen. Vor Erlassung dieser Richtlinien ist der Bundesbehindertenbeirat (§ 8 des Bundesbehindertengesetzes) zu hören. Diese Richtlinien haben sowohl im Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz als auch im Bundessozialamt zur Einsichtnahme aufzuliegen.
+(4) § 24 des Bundesbehindertengesetzes ist auf Zuwendungen nach diesem Abschnitt nicht anzuwenden; §§ 25 und 26 des Bundesbehindertengesetzes gelten sinngemäß.
+
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40019292","since":"2001-07-01","amended_by":"BGBl. I Nr. 69/2001"} -->
+<!-- {"label":"§ 22","id":"NOR40044072","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **4. ABSCHNITT**
 **Entscheidungsträger**
@@ -342,7 +354,7 @@ Für Personen nach
   - c) (Verfassungsbestimmung) Art. VI des Bezügegesetzes der Präsident des Nationalrates, sofern die Ansprüche auf ein Mitglied der Volksanwaltschaft, den Präsidenten oder Vizepräsidenten des Rechnungshofes zurückgehen,
   - d) Art. VI des Bezügegesetzes die Bundesregierung, sofern die Ansprüche auf ein Mitglied der Bundesregierung, einen Staatssekretär oder einen Landeshauptmann zurückgehen;
 - 5. § 3 Abs. 1 Z 4 lit. a und i im Bereich der Österreichischen Post Aktiengesellschaft und der Telekom Austria Aktiengesellschaft die gemäß § 17 Abs. 3 des Poststrukturgesetzes (PTSG), BGBl. Nr. 201/1996, eingerichteten nachgeordneten Personalämter, sowie im Bereich der Österreichischen Postbus Aktiengesellschaft das gemäß § 17 Abs. 2 PTSG eingerichtete Personalamt;
-- 6. § 3 Abs. 1 Z 4 lit. e der Bundeskanzler;
+- 6. § 3 Abs. 1 Z 4 lit. e der Präsident des Verfassungsgerichtshofes;
 - 7. § 3 Abs. 1 Z 1 lit. g, Z 5 lit. a, b und d, Z 6 lit. a und b sowie Z 8 das Bundesamt für Soziales und Behindertenwesen;
 - 7a. § 3 Abs. 1 Z 4 lit. j und l die Österreichischen Bundesbahnen;
 - 8. § 3 Abs. 1 Z 5 lit. c sowie Z 6 lit. c der Landeshauptmann;
