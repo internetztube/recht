@@ -97,10 +97,11 @@ bedingt ist und in der Abfindungsanmeldung erklärt wird. Brennfrist sind der Te
 § 11. Für die Abfindungsanmeldung ist der beim zuständigen Zollamt aufliegende Vordruck zu verwenden. Wird der dem Vordruck angeschlossene Zahlschein zur Entrichtung der Steuerschuld verwendet, so gilt die Zahlung an das Hauptzollamt als Zahlung an das zuständige Zollamt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12054887","since":"1996-05-01","amended_by":"BGBl. Nr. 115/1996"} -->
+<!-- {"label":"§ 12","id":"NOR12056161","since":"1997-03-22","amended_by":"BGBl. II Nr. 77/1997"} -->
 
 § 12. (1) Diese Verordnung tritt gleichzeitig mit dem Inkrafttreten des Alkohol – Steuer und Monopolgesetzes 1995 in Kraft.
 (2) § 2, § 3, § 4, die Anlage zu § 6 und § 12 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 115/1996 treten mit 1. Mai 1996 in Kraft.
+(3) § 6 Abs. 3 und die Anlage zu § 6 dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 77/1997 treten mit 1. Mai 1997 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12054886","since":"1996-05-01","amended_by":"BGBl. Nr. 115/1996"} -->
