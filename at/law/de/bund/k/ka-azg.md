@@ -13,7 +13,7 @@ language_status: "official"
 # Krankenanstalten-Arbeitszeitgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12117230","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
+<!-- {"label":"§ 1","id":"NOR40027519","since":"2002-07-01","amended_by":"BGBl. I Nr. 30/2002"} -->
 
 **ABSCHNITT 1**
 **Geltungsbereich**
@@ -38,8 +38,9 @@ als Angehörige von Gesundheitsberufen tätig sind oder deren Tätigkeit sonst z
 - 6. Hebammen gemäß Hebammengesetz, BGBl. Nr. 310/1994,
 - 7. Angehörige des kardiotechnischen Dienstes sowie Kardiotechniker/innen in Ausbildung gemäß Kardiotechnikergesetz, BGBl. I Nr. 96/1998,
 - 8. Gesundheitspsychologen/Gesundheitspsychologinnen und klinische Psychologen/Psychologinnen sowie Psychologen/Psychologinnen im Rahmen des Erwerbs praktischer fachlicher Kompetenz gemäß Psychologengesetz, BGBl. Nr. 360/1990,
-- 9. Psychotherapeuten/Psychotherapeutinnen sowie Psychotherapeuten/Psychotherapeutinnen in Ausbildung gemäß Psychotherapiegesetz, BGBl. Nr. 361/1990.
-- 10. Apothekenleiter/innen gemäß § 37 des Apothekengesetzes, RGBl. Nr. 5/1907 sowie andere vertretungsberechtigte Apotheker/innen in Anstaltsapotheken gemäß § 3a des Apothekengesetzes.
+- 9. Psychotherapeuten/Psychotherapeutinnen sowie Psychotherapeuten/Psychotherapeutinnen in Ausbildung gemäß Psychotherapiegesetz, BGBl. Nr. 361/1990,
+- 10. Apothekenleiter/innen gemäß § 37 des Apothekengesetzes, RGBl. Nr. 5/1907, sowie andere vertretungsberechtigte Apotheker/innen in Anstaltsapotheken gemäß § 3a des Apothekengesetzes,
+- 11. Sanitäter/Sanitäterinnen sowie Sanitäter/Sanitäterinnen in Ausbildung gemäß Sanitätergesetz, BGBl. I Nr. 30/2002.
 (3) Dieses Bundesgesetz gilt nicht für leitende Dienstnehmer/innen, denen maßgebliche Führungsaufgaben selbstverantwortlich übertragen sind.
 (4) Dieses Bundesgesetz gilt weiters nicht für die Beschäftigung von Dienstnehmer/innen, für die das Bundesgesetz über die Beschäftigung von Kindern und Jugendlichen 1987, BGBl. Nr. 599, gilt.
 
@@ -55,7 +56,7 @@ als Angehörige von Gesundheitsberufen tätig sind oder deren Tätigkeit sonst z
 - 3. Wochenarbeitszeit die Arbeitszeit innerhalb des Zeitraumes von Montag bis einschließlich Sonntag.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12117231","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
+<!-- {"label":"§ 3","id":"NOR40027520","since":"2002-07-01","amended_by":"BGBl. I Nr. 30/2002"} -->
 
 **Arbeitszeit**
 § 3. (1) Die Tagesarbeitszeit darf 13 Stunden nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
@@ -63,7 +64,7 @@ als Angehörige von Gesundheitsberufen tätig sind oder deren Tätigkeit sonst z
 - 1. innerhalb eines Durchrechnungszeitraumes von bis zu 17 Wochen im Durchschnitt 48 Stunden und
 - 2. in den einzelnen Wochen des Durchrechnungszeitraumes 60 Stunden
 nicht überschreiten, soweit im folgenden nicht anderes bestimmt wird.
-(3) Im Rahmen seiner Mitwirkungsbefugnis bei der Arbeitszeitgestaltung hat das jeweils zuständige betriebliche Vertretungsorgan das Einvernehmen mit Vertreter/innen der betroffenen Dienstnehmer/innen (§ 1 Abs. 2 Z 1 bzw. Z 2 bis 10), die den Verhandlungen beizuziehen sind, herzustellen.
+(3) Im Rahmen seiner Mitwirkungsbefugnis bei der Arbeitszeitgestaltung hat das jeweils zuständige betriebliche Vertretungsorgan das Einvernehmen mit Vertreter/innen der betroffenen Dienstnehmer/innen (§ 1 Abs. 2 Z 1 bzw. Z 2 bis 11), die den Verhandlungen beizuziehen sind, herzustellen.
 (4) Der Durchrechnungszeitraum gemäß § 4 Abs. 1, 4 und 5 kann durch Betriebsvereinbarung (Abs. 3) auf bis zu 26 Wochen ausgedehnt werden.
 (5) In Krankenanstalten, deren Rechtsträger eine Gebietskörperschaft ist und in denen eine Personalvertretung eingerichtet ist, können Regelungen gemäß Abs. 4 im Einvernehmen mit der Personalvertretung getroffen werden.
 
