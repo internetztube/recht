@@ -42,10 +42,10 @@ language_status: "official"
 (4) Kann auf Grund des Tests eine Neigung des Betroffenen nicht ausgeschlossen werden, unter psychischer Belastung mit Waffen unvorsichtig oder leichtfertig umzugehen, ist mit einer weitergehenderen Untersuchung nach den allgemein anerkannten Regeln und dem jeweiligen Stand der Wissenschaft vorzugehen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12066103","since":"1997-06-21"} -->
+<!-- {"label":"§ 4","id":"NOR40024979","since":"2002-01-01","amended_by":"BGBl. II Nr. 400/2001"} -->
 
-Kosten
-§ 4. Für die Erstellung eines Gutachtens gemäß § 3 Abs. 3 gebührt ein - im vorhinein zu entrichtendes - Entgelt in der Höhe von 2 500 S incl. USt.
+**Kosten**
+§ 4. Für die Erstellung eines Gutachtens gemäß § 3 Abs. 3 gebührt ein - im vorhinein zu entrichtendes - Entgelt in der Höhe von 181,68 € incl. USt.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12066104","since":"1997-06-21"} -->
