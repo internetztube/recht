@@ -538,8 +538,8 @@ Datenübermittlung
 **Strafbestimmungen**
 § 28. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde zu bestrafen
 - 1. wer,
-  - a) entgegen § 3 einen Ausländer beschäftigt, für den weder eine Beschäftigungsbewilligung (§§ 4 und 4c) erteilt noch eine Anzeigebestätigung (§ 3 Abs. 5) oder eine Arbeitserlaubnis (§ 14a) oder ein Befreiungsschein (§§ 15 und 4c) ausgestellt wurde, oder
-  - b) entgegen dem § 18 die Arbeitsleistungen eines Ausländers, der von einem ausländischen Arbeitgeber ohne einen im Bundesgebiet vorhandenen Betriebssitz im Inland beschäftigt wird, in Anspruch nimmt, ohne dass für den Ausländer eine Beschäftigungsbewilligung oder Entsendebewilligung erteilt wurde, oder
+  - a) entgegen § 3 einen Ausländer beschäftigt, für den weder eine Beschäftigungsbewilligung (§§ 4 und 4c) oder Zulassung als Schlüsselkraft (§ 12) erteilt noch eine Anzeigebestätigung (§ 3 Abs. 5) oder eine Arbeitserlaubnis (§ 14a) oder ein Befreiungsschein (§§ 15 und 4c) oder Niederlassungsnachweis (§ 24 FrG) ausgestellt wurde, oder
+  - b) entgegen dem § 18 die Arbeitsleistungen eines Ausländers, der von einem ausländischen Arbeitgeber ohne einen im Bundesgebiet vorhandenen Betriebssitz im Inland beschäftigt wird, in Anspruch nimmt, ohne dass für den Ausländer eine Beschäftigungsbewilligung oder Entsendebewilligung oder Anzeigebestätigung erteilt wurde, oder
   - c) entgegen der Untersagung der Beschäftigung eines Inhabers einer Arbeitserlaubnis (§ 14g) diesen beschäftigt,
 bei unberechtigter Beschäftigung von höchstens drei Ausländern für jeden unberechtigt beschäftigten Ausländer mit Geldstrafe von 1 000 Euro bis zu 5 000 Euro, im Falle der erstmaligen und weiteren Wiederholung von 2 000 Euro bis zu 10 000 Euro, bei unberechtigter Beschäftigung von mehr als drei Ausländern für jeden unberechtigt beschäftigten Ausländer mit Geldstrafe von 2 000 Euro bis zu 10 000 Euro, im Falle der erstmaligen und weiteren Wiederholung von 4 000 Euro bis zu 25 000 Euro;
 - 2. wer,

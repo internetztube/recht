@@ -3213,9 +3213,9 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 375. Wenn bei einem Beschuldigten ein nach allem Anscheine fremdes Gut gefunden wird, dessen Eigentümer er nicht angeben kann oder will, und wenn sich binnen einer angemessenen Frist niemand mit einem Eigentumsanspruche gemeldet hat, ist vom Untersuchungsrichter die Beschreibung eines solchen Gutes so abzufassen, daß es zwar vom Eigentümer erkannt werden kann, daß jedoch einige wesentliche Unterscheidungszeichen verschwiegen werden, um ihre Bezeichnung dem Eigentümer als Beweis seines Rechtes vorzubehalten.
 
 ## § 376
-<!-- {"label":"§ 376","id":"NOR40023194","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 376","id":"NOR40023195","since":"2003-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
 
-§ 376. (1) Eine solche Beschreibung ist durch Edikt an den Orten öffentlich bekanntzumachen, wo sich der Beschuldigte aufgehalten hat oder wo die ihm zur Last gelegten strafbaren Handlungen begangen wurden. In diesem Edikt ist der Eigentümer aufzufordern, daß er sich binnen Jahresfrist vom Tage der dritten Einschaltung des Ediktes melde und sein Eigentumsrecht nachweise.
+§ 376. (1) Eine solche Beschreibung ist durch Aufnahme in die Ediktsdatei öffentlich bekannt zu machen (§ 89j Abs. 1 GOG). In diesem Edikt ist der Eigentümer aufzufordern, sich binnen eines Jahres ab Bekanntmachung zu melden und sein Recht nachzuweisen.
 (2) Die Auffindung von Gegenständen, deren Wert 363 Euro nicht erreicht und derentwegen eine unverzügliche abgesonderte Bekanntmachung nicht aus anderen Gründen notwendig erscheint, kann von Zeit zu Zeit in gemeinsamen Edikten bekanntgemacht werden.
 
 ## § 377
