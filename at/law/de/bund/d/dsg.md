@@ -746,11 +746,12 @@ ist vom Bundeskanzler im Bundesgesetzblatt gemäß § 2 Abs. 3 BGBlG, BGBl. Nr. 
 § 59. Mit diesem Bundesgesetz wird die Richtlinie 95/46/EG des Europäischen Parlaments und des Rates vom 24. Oktober 1995 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr, ABl. Nr. L 281 vom 23. November 1995, S 31, umgesetzt.
 
 ## Art. 2 § 60
-<!-- {"label":"Art. 2 § 60","id":"NOR12017660","since":"2000-01-01"} -->
+<!-- {"label":"Art. 2 § 60","id":"NOR40023952","since":"2001-11-28","amended_by":"BGBl. I Nr. 136/2001"} -->
 
 **Inkrafttreten**
 § 60. (1) (Verfassungsbestimmung) Die Verfassungsbestimmungen des Art. 1, der §§ 35 Abs. 2, 37, 38 Abs. 1 und 61 Abs. 4 und 7 treten mit 1. Jänner 2000 in Kraft. Mit dem Inkrafttreten dieses Bundesgesetzes tritt das Datenschutzgesetz, BGBl. Nr. 565/1978 in der geltenden Fassung, außer Kraft.
 (2) Die übrigen Bestimmungen dieses Bundesgesetzes treten ebenfalls mit 1. Jänner 2000 in Kraft.
+(3) §§ 26 Abs. 6 und 52 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 treten mit 1. Jänner 2002 in Kraft.
 
 ## Art. 2 § 61
 <!-- {"label":"Art. 2 § 61","id":"NOR12017661","since":"2000-01-01"} -->
