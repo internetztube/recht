@@ -31,13 +31,13 @@ language_status: "official"
 - 2. Personenkraftwagen und andere hauptsächlich zur Personenbeförderung gebaute Kraftfahrzeuge (ausgenommen solche der Position 8702), einschließlich Kombinationskraftwagen und Rennwagen (Position 8703 der Kombinierten Nomenklatur).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40043811","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 3","id":"NOR40062102","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
 
 **Steuerbefreiungen**
 § 3. Von der Normverbrauchsabgabe sind befreit:
 - 1. Ausfuhrlieferungen. § 6 Abs. 1 Z 1 und § 7 UStG 1994 sind mit der Maßgabe anzuwenden, daß als Ausfuhrlieferungen auch Lieferungen in das übrige Gemeinschaftsgebiet (§ 1 Abs. 1 UStG 1994) gelten.
 - 2. Vorgänge in Bezug auf mehrspurige Kleinkrafträder der Klasse L 2 und in Bezug auf Personenkraftwagen und andere hauptsächlich zur Personenbeförderung gebaute Kraftfahrzeuge (ausgenommen solche der Position 8702) einschließlich Kombinationskraftwagen und Rennwagen, wenn sie nur elektrisch oder elektrohydraulisch angetrieben werden (aus Unterposition 8703 10 90 und 8703 90 der Kombinierten Nomenklatur).
-- 3. Vorgänge in Bezug auf Fahrschulkraftfahrzeuge, Miet-, Taxi- und Gästewagen, Kraftfahrzeuge, die zur kurzfristigen Vermietung, für Zwecke der Krankenbeförderung und des Rettungswesens verwendet werden, Leichenwagen, Einsatzfahrzeuge der Feuerwehren und Begleitfahrzeuge für Sondertransporte. Die Befreiung erfolgt im Wege der Vergütung (§ 12 Abs. 1 Z 3). Voraussetzung ist, dass der begünstigte Verwendungszweck auf Grund des Zulassungsverfahrens nachgewiesen wird.
+- 3. Vorgänge in Bezug auf Fahrschulkraftfahrzeuge, Miet-, Taxi- und Gästewagen, Kraftfahrzeuge, die zur kurzfristigen Vermietung, für Zwecke der Krankenbeförderung und des Rettungswesens verwendet werden, Leichenwagen, Einsatzfahrzeuge der Feuerwehren und Begleitfahrzeuge für Sondertransporte. Die Befreiung erfolgt im Wege der Vergütung (§ 12 Abs. 1 Z 3). Voraussetzung ist, dass der begünstigte Verwendungszweck nachgewiesen wird.
   - 4. a) Vorgänge in den Fällen des § 1 Z 1 und 2 nach Maßgabe der folgenden Voraussetzungen im Wege der Vergütung: Personen und Einrichtungen, die nach dem Bundesgesetz, BGBl. Nr. 257/1976, über die Umsatzsteuervergütung an ausländische Vertretungsbehörden und ihre im diplomatischen oder berufskonsularischen Rang stehenden Mitglieder, oder nach anderen vergleichbaren gesetzlichen Vorschriften zur Entlastung von der Umsatzsteuer berechtigt sind, haben auch Anspruch auf eine Entlastung von der Normverbrauchsabgabe. Hinsichtlich des Verfahrens und der Bedingungen für die Entlastung gelten die Bestimmungen des Bundesgesetzes, BGBl. Nr. 257/1976.
   - b) Vorgänge in den Fällen des § 1 Z 3 nach Maßgabe der folgenden Voraussetzungen: Die Entlastung steht im Bereich völkerrechtlicher Privilegien Personen und Einrichtungen zu, soweit und solange eine Steuerbefreiung von der Einfuhrumsatzsteuer besteht.
   - c) Unterliegt die Lieferung eines Kraftfahrzeuges nach § 6 Abs. 1 Z 6 lit. d UStG 1994 oder nach anderen vergleichbaren gesetzlichen Vorschriften nicht der Umsatzsteuer, so unterliegt die Lieferung (§ 1 Z 1) auch nicht der Normverbrauchsabgabe. § 6 Abs. 1 Z 6 lit. d UStG 1994 ist sinngemäß anzuwenden. Eine Nacherhebung der Normverbrauchsabgabe hat in sinngemäßer Anwendung des § 5 IStVG zu erfolgen.
@@ -148,6 +148,16 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c und d befreit, darf eine Zulassung nur d
 
 **Verweisungen**
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40062103","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+
+**Fahrzeuge mit fortschrittlichem Abgasverhalten**
+§ 14a. (1) Für Fahrzeuge im Sinne des § 2 Z 2, die mit Dieselmotoren angetrieben werden, gilt folgendes:
+- 1. Die Steuerschuld vermindert sich zwischen dem 1. Juli 2005 und dem 30. Juni 2007 um 300 Euro, wenn das Fahrzeug eine partikelförmige Luftverunreinigung von höchstens 0,005 g/km aufweist.
+- 2. Die Steuerschuld erhöht sich zwischen dem 1. Juli 2005 und dem 30. Juni 2006 um 0,75% der Bemessungsgrundlage, höchstens um 150 Euro und ab dem 1. Juli 2006 um 1,5% der Bemessungsgrundlage, höchstens um 300 Euro, wenn die partikelförmige Luftverunreinigung mehr als 0,005 g/km beträgt.
+- 3. Für Fahrzeuge mit einer Leistung von höchstens 80 kW tritt jeweils an die Stelle des Datums 1. Juli 2005 das Datum 1. Jänner 2006.
+(2) Die Befreiungen gemäß § 3 Z 3 sind nicht anzuwenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40043817","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
