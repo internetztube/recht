@@ -186,24 +186,6 @@ language_status: "official"
 **Eingeschränkte Zusatzprüfung**
 § 12. Nach erfolgreich abgelegter Lehrabschlußprüfung im Lehrberuf Blechschlosser oder im Lehrberuf Fahrzeugfertiger oder im Lehrberuf Lackierer oder im Lehrberuf Karosseur oder im Lehrberuf Kraftfahrzeugmechaniker oder im Lehrberuf Spengler kann eine im Vergleich zu § 27 Abs. 2 des Berufsausbildungsgesetzes eingeschränkte Zusatzprüfung im Lehrberuf Karosseriebautechnik abgelegt werden. Diese erstreckt sich auf den Gegenstand Fachgespräch. Für diese Zusatzprüfung gilt § 6.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR40000363","since":"1999-09-18"} -->
-
-Verhältniszahlen
-§ 13. (1) Für die Ausbildung werden folgende Verhältniszahlen gemäß § 8 Abs. 3 lit. a des Berufsausbildungsgesetzes (fachlich einschlägig ausgebildete Personen - Lehrlinge) festgelegt:
-1. eine fachlich einschlägig ausgebildete
-Person ................................ zwei Lehrlinge,
-2. auf jede weitere fachlich einschlägig
-ausgebildete Person ................... ein weiterer Lehrling.
-(2) Auf die Verhältniszahlen sind Lehrlinge in den letzten sieben Monaten ihrer Lehrzeit und Lehrlinge, denen mindestens zwei Lehrjahre ersetzt wurden, sowie fachlich einschlägig ausgebildete Personen, die nur vorübergehend oder aushilfsweise im Betrieb beschäftigt sind, nicht anzurechnen.
-(3) Werden in einem Betrieb in mehr als einem Lehrberuf Lehrlinge ausgebildet, dann sind Personen, die für mehr als einen dieser Lehrberufe fachlich einschlägig ausgebildet sind, nur auf die Verhältniszahl eines dieser Lehrberufe anzurechnen. Wenn aber in einem Betrieb nur eine einzige, jedoch für alle in Betracht kommenden Lehrberufe fachlich einschlägig ausgebildete Person beschäftigt ist, dürfen - unter Beachtung der für die einzelnen in Betracht kommenden Lehrberufe jeweils festgelegten Verhältniszahlen - insgesamt höchstens drei Lehrlinge ausgebildet werden.
-(4) Ein Ausbilder ist bei der Ermittlung der Verhältniszahlen gemäß Abs. 1 als eine fachlich einschlägig ausgebildete Person zu zählen. Wenn er jedoch mit Ausbildungsaufgaben in mehr als einem Lehrberuf betraut ist, ist er als eine fachlich einschlägig ausgebildete Person bei den Verhältniszahlen aller Lehrberufe zu zählen, in denen er Lehrlinge ausbildet.
-(5) Für die Ausbildung werden folgende Verhältniszahlen gemäß § 8 Abs. 3 lit. b des Berufsausbildungsgesetzes (Ausbilder - Lehrlinge) festgelegt:
-- 1. Auf je fünf Lehrlinge zumindest ein Ausbilder, der nicht ausschließlich mit Ausbildungsaufgaben betraut ist,
-- 2. auf je 15 Lehrlinge zumindest ein Ausbilder, der ausschließlich mit Ausbildungsaufgaben betraut ist.
-(6) Die Verhältniszahl gemäß Abs. 1 darf jedoch nicht überschritten werden.
-(7) Ein Ausbilder, der mit Ausbildungsaufgaben in mehr als einem Lehrberuf betraut ist, darf - unter Beachtung der für die einzelnen in Betracht kommenden Lehrberufe jeweils festgelegten Verhältniszahlen gemäß § 8 Abs. 3 lit. b des Berufsausbildungsgesetzes - insgesamt höchstens so viele Lehrlinge ausbilden, wie es der höchsten Verhältniszahl gemäß § 8 Abs. 3 lit. b des Berufsausbildungsgesetzes der in Betracht kommenden Lehrberufe entspricht.
-
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40000364","since":"1999-09-18"} -->
 
