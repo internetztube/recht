@@ -273,9 +273,15 @@ Soweit Beitragsgrundlagen nach Z 2 in Betracht kommen, gehören
 § 25. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für soziale Verwaltung, hinsichtlich der Bestimmungen der §§ 18 und 21 das Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Finanzen betraut.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40255283","since":"1961-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR12161133","since":"1962-01-01","amended_by":"BGBl. Nr. 114/1962"} -->
 
 **Artikel II.**
 **(Anm.: aus BGBl. Nr. 114/1962, zu BGBl. Nr. 290/1961)**
-(Anm.: Abs. 1 tritt mit 1.1.1962 in Kraft)
+(1) In der Pensionsversicherung und Unfallversicherung nach dem Allgemeinen Sozialversicherungsgesetz leistet der Bund für die Jahre 1962 bis 1965 jährlich einen Beitrag von 26˙536 Millionen Schilling. Hievon entfallen auf die
+Mill. S
+  - a) Pensionsversicherungsanstalt der Angestellten 24˙537
+  - b) Versicherungsanstalt des österreichischen Bergbaues 1˙560
+  - c) Allgemeine Unfallversicherungsanstalt 0˙310
+  - d) Versicherungsanstalt der österreichischen Eisenbahnen (Unfallversicherung) 0˙091
+  - e) Land- und Forstwirtschaftliche Sozialversicherungsanstalt (Unfallversicherung) 0˙038
 (2) Die Träger der Pensionsversicherung und Unfallversicherung nach dem Allgemeinen Sozialversicherungsgesetz haben rückwirkend vom 1. Jänner 1961 die Vergütungsbeträge des Bundes für auf ausländische Leistungen gewährte Vorschüsse zurückzuzahlen, wenn solche Vorschüsse in Leistungen nach dem Auslandsrenten-Übernahmegesetz umgewandelt werden.
