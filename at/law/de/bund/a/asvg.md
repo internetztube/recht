@@ -3668,6 +3668,20 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 **Beitragsgrundlage**
 § 471e. Bei fallweise beschäftigten Personen darf die allgemeine Beitragsgrundlage, die innerhalb eines Kalendermonates im Durchschnitt auf jeden Beschäftigungstag dieses Beitragszeitraumes entfällt, die Höchstbeitragsgrundlage nicht überschreiten. § 46 Abs. 3 letzter Satz ist nicht anzuwenden.
 
+## § 471g
+<!-- {"label":"§ 471g","id":"NOR12094056","since":"1994-07-01"} -->
+
+**Pflichtversicherung**
+§ 471g. Die in § 471f Abs. 1 bezeichneten Personen sind jeweils für den Kalendermonat pflichtversichert, in dem die Voraussetzungen gemäß § 12 Abs. 3 lit. g AlVG erfüllt sind. Das Arbeitsmarktservice hat die genannten Personen dem Träger der Krankenversicherung bekanntzugeben.
+
+## § 471h
+<!-- {"label":"§ 471h","id":"NOR12094057","since":"1994-07-01"} -->
+
+**Beitragsgrundlage, Beitragspflicht und Fälligkeit der Beiträge**
+§ 471h. (1) Beitragsgrundlage für den Kalendertag ist der Betrag von 467 S. An die Stelle dieses Betrages tritt ab Beginn eines jeden Beitragsjahres (§ 242 Abs. 6) der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
+(2) Die Beiträge für den in § 471g bezeichneten Kalendermonat hat zur Gänze der Versicherte zu tragen, wobei jedoch die für diesen Zeitraum vom Versicherten und seinem Dienstgeber bereits entrichteten Beiträge anzurechnen sind.
+(3) Die Beiträge gemäß Abs. 2 sind vom Träger der Krankenversicherung vorzuschreiben. Sie sind mit Ablauf des zweiten Werktages nach der Aufgabe der Beitragsvorschreibung zur Post bzw. mit dem Zeitpunkt der Zustellung durch Organe des Trägers der Krankenversicherung fällig.
+
 ## § 472
 <!-- {"label":"§ 472","id":"NOR12094058","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
 

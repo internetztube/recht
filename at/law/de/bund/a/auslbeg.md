@@ -150,7 +150,7 @@ Prüfung der Arbeitsmarktlage
 Ärztliche Untersuchung
 § 5. (1) Wenn es die epidemiologische Lage in den Herkunftsländern der Ausländer zur Abwendung einer Gefährdung der Volksgesundheit notwendig erscheinen läßt, kann der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Gesundheit und öffentlicher Dienst durch Verordnung festlegen, daß durch eine ärztliche Untersuchung festgestellt wird, daß der Ausländer von aktiven oder ausgedehnten inaktiven Formen der Tuberkulose, von ansteckenden Formen der Syphilis und von Anzeichen anderer anzeigepflichtiger Krankheiten frei ist. Dem ärztlichen Zeugnis sind ärztliche Zeugnisse ausländischer Stellen gleichzuhalten, die auf Grund zwischenstaatlicher Vereinbarungen ausgestellt wurden. Das Bazillenausscheidergesetz, StGBl. Nr. 153/1945, und das Tuberkulosegesetz, BGBl. Nr. 127/1968, werden nicht berührt.
 (2) Der Bundesminister für Arbeit und Soziales kann ferner durch Verordnung festlegen, daß auf Grund einer ergänzenden ärztlichen Untersuchung festzustellen ist, daß der Ausländer nicht an einer solchen Krankheit leidet oder einen körperlichen Zustand aufweist, wodurch er offensichtlich in seiner Arbeitsfähigkeit beeinträchtigt ist, oder eine solche Beeinträchtigung während der Geltungsdauer der Beschäftigungsbewilligung nicht zu erwarten ist. Dies gilt nicht, wenn es sich um Ausländer handelt, bei denen auf Grund der besonderen Art der beruflichen Tätigkeit oder sonstiger Umstände angenommen werden kann, daß sie in ihrer Arbeitsfähigkeit nicht erheblich beeinträchtigt sind.
-(3) Das ärztliche Zeugnis nach § 4 Abs. 3 Z 3 kann nachträglich vorgelegt werden. Wenn das ärztliche Zeugnis nicht innerhalb der in der Beschäftigungsbewilligung dafür zu bestimmenden Frist vorgelegt wird, erlischt die Beschäftigungsbewilligung. Die erloschene Beschäftigungsbewilligung ist dem Arbeitsamt zurückzustellen.
+(3) Das ärztliche Zeugnis nach § 4 Abs. 3 Z 3 kann nachträglich vorgelegt werden. Wenn das ärztliche Zeugnis nicht innerhalb der in der Beschäftigungsbewilligung dafür zu bestimmenden Frist vorgelegt wird, erlischt die Beschäftigungsbewilligung. Die erloschene Beschäftigungsbewilligung ist der regionalen Geschäftsstelle des Arbeitsmarktservice zurückzustellen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12109372","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -266,7 +266,7 @@ Einschränkung im öffentlichen Interesse
 - d) einer Gefährdung der Einhaltung der Höchstzahl gemäß § 13 oder
 - e) eines gemeinsamen Antrages der Bundeskammer der gewerblichen Wirtschaft oder der Präsidentenkonferenz der Landwirtschaftskammern Österreichs einerseits und des Österreichischen Gewerkschaftsbundes andererseits
 durch Verordnung festlegen, daß die Erteilung von Beschäftigungsbewilligungen davon abhängig zu machen ist, daß Ausländer in ihrem Heimatstaat angeworben worden sind. Je nach den Erfordernissen der Wahrung der im § 4 Abs. 1 oder 2 genannten Belange kann eine solche Maßnahme entweder für alle Ausländer oder für Ausländer aus bestimmten Staaten getroffen werden. Eine derartige Verordnung ist im Falle der lit. c im Einvernehmen mit dem Bundesminister für Gesundheit und Umweltschutz zu erlassen.
-(2) Eine solche Maßnahme kann bei Zutreffen der Voraussetzungen nach Abs. 1 für das gesamte Bundesgebiet oder für einen oder mehrere Landesarbeitsamtsbereiche verfügt werden, und zwar
+(2) Eine solche Maßnahme kann bei Zutreffen der Voraussetzungen nach Abs. 1 für das gesamte Bundesgebiet, für ein Bundesland oder für mehrere Bundesländer verfügt werden, und zwar
 - a) wenn keine Kontingente (§ 12) festgesetzt sind ohne jede Einschränkung und
 - b) wenn Kontingente festgesetzt sind
   - aa) in den Fällen des Abs. 1 lit. a, c oder e ohne jede Einschränkung und
@@ -304,11 +304,11 @@ Voraussetzungen der Beschäftigungsaufnahme mit Arbeitserlaubnis
 <!-- {"label":"§ 14d","id":"NOR12109374","since":"1994-07-01"} -->
 
 Beschäftigungsmeldung bei Arbeitserlaubnis
-§ 14d. (1) Der Arbeitgeber ist verpflichtet, dem örtlichen zuständigen Arbeitsamt
+§ 14d. (1) Der Arbeitgeber ist verpflichtet, der örtlichen zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice
 - 1. innerhalb von drei Tagen den Beginn der Beschäftigung anzuzeigen,
 - 2. die wesentlichen Lohn- und Arbeitsbedingungen mit Gegenzeichnung des Ausländers mitzuteilen und
 - 3. innerhalb von drei Tagen die Beendigung der Beschäftigung zu melden.
-(2) Das Arbeitsamt hat dem Vermittlungsausschuß laufend die Beschäftigungsaufnahme von Ausländern mit Arbeitserlaubnis zur Kenntnis zu bringen. Folgende Datenarten sind in diesem Zusammenhang den Ausschußmitgliedern zu übermitteln:
+(2) Die regionale Geschäftsstelle des Arbeitsmarktservice hat dem Regionalbeirat laufend die Beschäftigungsaufnahme von Ausländern mit Arbeitserlaubnis zur Kenntnis zu bringen. Folgende Datenarten sind in diesem Zusammenhang den Ausschußmitgliedern zu übermitteln:
 - 1. Name, Adresse und Art des Betriebes;
 - 2. Name, Geburtsdatum und berufliche Tätigkeit des Ausländers;
 - 3. das Datum der Beschäftigungsaufnahme.
@@ -325,12 +325,12 @@ Verlängerung der Arbeitserlaubnis
 ## § 14f
 <!-- {"label":"§ 14f","id":"NOR12109364","since":"1994-07-01"} -->
 
-Widerruf der Arbeitserlaubnis
+**Widerruf der Arbeitserlaubnis**
 § 14f. (1) Die Arbeitserlaubnis ist zu widerrufen, wenn
 - 1. der Ausländer im Antrag auf Ausstellung der Arbeitserlaubnis über wesentliche Tatsachen wissentlich falsche Angaben gemacht oder solche Tatsachen verschwiegen hat, oder
 - 2. der Ausländer während der Geltungsdauer der Arbeitserlaubnis seinen Aufenthalt im Bundesgebiet länger als sechs Monate im Kalenderjahr unterbricht, es sei denn, daß die Voraussetzungen für die Ausstellung einer Arbeitserlaubnis gemäß § 14a Abs. 1 vorliegen.
 (2) § 7 Abs. 8 gilt entsprechend.
-(3) Die widerrufene Arbeitserlaubnis ist dem zuständigen Arbeitsamt unverzüglich zurückzustellen.
+(3) Die widerrufene Arbeitserlaubnis ist der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice unverzüglich zurückzustellen.
 
 ## § 14g
 <!-- {"label":"§ 14g","id":"NOR12097754","since":"1990-10-01"} -->
@@ -374,10 +374,10 @@ Verlängerung
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12109365","since":"1994-07-01"} -->
 
-Widerruf
+**Widerruf**
 § 16. (1) Der Befreiungsschein ist zu widerrufen, wenn der Ausländer im Antrag auf Ausstellung eines Befreiungsscheines über wesentliche Tatsachen wissentlich falsche Angaben gemacht oder solche Tatsachen verschwiegen hat.
 (2) § 7 Abs. 8 gilt sinngemäß.
-(3) Der widerrufene Befreiungsschein ist dem zuständigen Arbeitsamt unverzüglich zurückzustellen.
+(3) Der widerrufene Befreiungsschein ist der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice unverzüglich zurückzustellen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12097758","since":"1988-07-01","amended_by":"BGBl. Nr. 231/1988"} -->
