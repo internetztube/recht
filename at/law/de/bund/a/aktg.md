@@ -278,7 +278,7 @@ Allgemeines
 (2) Enthält die Satzung Bestimmungen über die Zeitdauer der Gesellschaft oder über das genehmigte Kapital, so sind auch diese Bestimmungen einzutragen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12027279","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 33","id":"NOR12036731","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
 
 § 33. Veröffentlichung der Eintragung. Veröffentlichung der Eröffnungsbilanz
 (1) In die Veröffentlichung der Eintragung, für die im übrigen die allgemeinen handelsrechtlichen Vorschriften gelten, sind auch aufzunehmen:
@@ -286,7 +286,7 @@ Allgemeines
 - 2. der Ausgabebetrag der Aktien;
 - 3. der Name und das Geburtsdatum der Gründer und die Angabe, ob sie die sämtlichen Aktien übernommen haben.
 (2) Zugleich ist zu veröffentlichen, daß die mit der Anmeldung eingereichten Schriftstücke, namentlich die Prüfungsberichte der Mitglieder des Vorstands und des Aufsichtsrats sowie der Gründungsprüfer, beim Gericht eingesehen werden können.
-(3) Liegt eine Gründung mit Sacheinlagen oder Sachübernahmen (§ 20) vor, so hat der Vorstand unverzüglich nach der Eintragung der Gesellschaft die Eröffnungsbilanz, für die im übrigen die allgemeinen handelsrechtlichen Vorschriften gelten, auf den Tag der Errichtung der Gesellschaft (§ 21, § 30 Abs. 6) aufzustellen, nach ihrer Bestätigung durch die Prüfer (§ 25 Abs. 2 bis 5) dem Aufsichtsrat vorzulegen und innerhalb von drei Monaten nach der Eintragung der Gesellschaft in den Bekanntmachungsblättern zu veröffentlichen. Die Veröffentlichung ist zum Firmenbuch einzureichen. Wird ein Unternehmen (Betrieb) auf Grund einer auf einen höchstens sechs Monate vor der Errichtung der Gesellschaft liegenden Stichtag aufgestellten Bilanz als Sacheinlage eingebracht, so kann die Eröffnungsbilanz auf diesen Stichtag aufgestellt werden. Für die zu veröffentlichende Eröffungsbilanz gelten im übrigen die Vorschriften für den Jahresabschluß sinngemäß.
+(3) Liegt eine Gründung mit Sacheinlagen oder Sachübernahmen (§ 20) vor, so hat der Vorstand unverzüglich nach der Eintragung der Gesellschaft die Eröffnungsbilanz, für die im übrigen die allgemeinen handelsrechtlichen Vorschriften gelten, auf den Tag der Errichtung der Gesellschaft (§ 21, § 30 Abs. 6) aufzustellen, nach ihrer Bestätigung durch die Prüfer (§ 25 Abs. 2 bis 5) dem Aufsichtsrat vorzulegen und innerhalb von drei Monaten nach der Eintragung der Gesellschaft in den Bekanntmachungsblättern zu veröffentlichen. Die Veröffentlichung ist zum Firmenbuch einzureichen. Wird ein Unternehmen (Betrieb) auf Grund einer auf einen höchstens neun Monate vor der Errichtung der Gesellschaft liegenden Stichtag aufgestellten Bilanz als Sacheinlage eingebracht, so kann die Eröffnungsbilanz auf diesen Stichtag aufgestellt werden. Für die zu veröffentlichende Eröffungsbilanz gelten im übrigen die Vorschriften für den Jahresabschluß sinngemäß.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12027280","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -1746,19 +1746,25 @@ Wird der Verschmelzungsvertrag in den ersten zwei Jahren seit Eintragung der üb
 (2) Der Vorstand hat außer den im § 155 Abs. 3 Z 2 bis 4 bezeichneten Schriftstücken den Verschmelzungsvertrag und die Niederschriften der Verschmelzungsbeschlüsse in Ausfertigung oder öffentlich beglaubigter Abschrift zum Firmenbuch einzureichen.
 
 ## § 224
-<!-- {"label":"§ 224","id":"NOR12027469","since":"1966-01-01"} -->
+<!-- {"label":"§ 224","id":"NOR12036732","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
 
-§ 224. Durchführung der Verschmelzung
-(1) Die Verschmelzung kann ohne Erhöhung des Grundkapitals durchgeführt werden, soweit die übernehmende Gesellschaft Aktien der übertragenden Gesellschaft oder eigene Aktien besitzt.
-(2) Leistet die übernehmende Gesellschaft bare Zuzahlungen, so dürfen diese nicht den zehnten Teil des Gesamtnennbetrags der gewährten Aktien der übernehmenden Gesellschaft übersteigen.
+**Unterbleiben der Gewährung von Aktien**
+§ 224. (1) Die übernehmende Gesellschaft darf keine Aktien gewähren, soweit
+- 1. sie Aktien der übertragenden Gesellschaft besitzt;
+- 2. die übertragende Gesellschaft eigene Aktien besitzt.
+(2) Die übernehmende Gesellschaft darf von der Gewährung von Aktien absehen, soweit
+- 1. die Gesellschafter sowohl an der übernehmenden als auch an der übertragenden Gesellschaft im gleichen Verhältnis unmittelbar oder mittelbar beteiligt sind, es sei denn, daß dies dem Verbot der Rückgewähr der Einlagen und der Befreiung von Einlageverpflichtungen widerspricht;
+- 2. Gesellschafter der übertragenden Gesellschaft auf die Gewährung von Aktien verzichten.
+(3) Sofern die übertragende Gesellschaft Aktien an der übernehmenden Gesellschaft besitzt, sind diese, soweit erforderlich, zur Abfindung der Gesellschafter der übertragenden Gesellschaft zu verwenden.
+(4) Leistet die übernehmende Gesellschaft bare Zuzahlungen, so dürfen diese den zehnten Teil des Gesamtnennbetrags der gewährten Aktien der übernehmenden Gesellschaft nicht übersteigen.
 
 ## § 225
-<!-- {"label":"§ 225","id":"NOR12027470","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 225","id":"NOR12036733","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
 
 § 225. Anmeldung der Verschmelzung
 (1) Der Vorstand jeder Gesellschaft hat die Verschmelzung zur Eintragung in das Firmenbuch des Sitzes seiner Gesellschaft anzumelden.
 (2) Der Anmeldung sind der Verschmelzungsvertrag, die Niederschriften der Verschmelzungsbeschlüsse in Ausfertigung oder öffentlich beglaubigter Abschrift sowie, wenn die Verschmelzung der behördlichen Genehmigung bedarf, die Genehmigungsurkunde beizufügen.
-(3) Der Anmeldung zum Firmenbuch des Sitzes der übertragenden Gesellschaft ist ferner eine Bilanz der übertragenden Gesellschaft beizufügen, die für einen höchstens sechs Monate vor der Anmeldung liegenden Zeitpunkt aufgestellt worden ist (Schlußbilanz). Für diese Bilanz gelten die Vorschriften über die Jahresbilanz sinngemäß; sie braucht nicht veröffentlicht werden.
+(3) Der Anmeldung zum Firmenbuch des Sitzes der übertragenden Gesellschaft ist ferner eine Bilanz der übertragenden Gesellschaft beizufügen, die für einen höchstens neun Monate vor der Anmeldung liegenden Zeitpunkt aufgestellt worden ist (Schlußbilanz). Für diese Bilanz gelten die für Jahresabschlüsse anzuwendenden Bilanzierungs- und Bewertungsmethoden sinngemäß; sie braucht nicht veröffentlicht werden.
 
 ## § 226
 <!-- {"label":"§ 226","id":"NOR12027471","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -1778,13 +1784,6 @@ Wird der Verschmelzungsvertrag in den ersten zwei Jahren seit Eintragung der üb
 § 227. Gläubigerschutz
 (1) Den Gläubigern der übertragenden Gesellschaft ist, wenn sie sich binnen sechs Monaten nach der Veröffentlichung der Eintragung der Verschmelzung in das Firmenbuch des Sitzes der übertragenden Gesellschaft zu diesem Zwecke melden, Sicherheit zu leisten, soweit sie nicht Befriedigung verlangen können. Die Gläubiger sind in der Veröffentlichung der Eintragung auf dieses Recht hinzuweisen.
 (2) Das Recht, Sicherheitsleistung zu verlangen, steht solchen Gläubigern nicht zu, die im Fall des Konkurses ein Recht auf vorzugsweise Befriedigung aus einer nach gesetzlicher Vorschrift zu ihrem Schutz errichteten und behördlich überwachten Deckungsmasse haben.
-
-## § 228
-<!-- {"label":"§ 228","id":"NOR12027473","since":"1990-08-01"} -->
-
-§ 228. Wertansätze der übernehmenden Gesellschaft
-(1) Die in der Schlußbilanz der übertragenden Gesellschaft angesetzten Werte gelten für die Jahresbilanzen der übernehmenden Gesellschaft als Anschaffungskosten im Sinne des § 203 Abs. 2 HGB.
-(2) Übersteigt der Gesamtnennbetrag oder der höhere Gesamtausgabebetrag der für die Veräußerung des Vermögens der übertragenden Gesellschaft gewährten Aktien die in der Schlußbilanz angesetzten Werte der einzelnen Vermögensgegenstände, so darf der Unterschied, jedoch nur gesondert, unter die Posten des Anlagevermögens aufgenommen werden; der eingesetzte Betrag ist in jedem Geschäftsjahr zu mindestens einem Fünftel durch Abschreibungen zu tilgen.
 
 ## § 229
 <!-- {"label":"§ 229","id":"NOR12027474","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
@@ -1819,11 +1818,11 @@ Gesellschaft
 Nach Eintragung der Verschmelzung in das Firmenbuch des Sitzes der übertragenden Gesellschaft ist eine Anfechtung des Verschmelzungsbeschlusses dieser Gesellschaft gegen die übernehmende Gesellschaft zu richten.
 
 ## § 233
-<!-- {"label":"§ 233","id":"NOR12027478","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 233","id":"NOR12036734","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
 
 **Zweiter Unterabschnitt**
 **Verschmelzung durch Neubildung**
-§ 233. (1) Bei Verschmelzung von Aktiengesellschaften durch Bildung einer neuen Aktiengesellschaft gelten sinngemäß § 220 Abs. 1 Satz 1, Abs. 2 Satz 1, § 221, § 224 Abs. 2, § 225 Abs. 2 und 3, § 226 Abs. 2, 5 bis 7, §§ 227 bis 230, § 232; jede der sich vereinigenden Gesellschaften gilt als übertragende und die neue Gesellschaft als übernehmende; außerdem gelten die folgenden Vorschriften:
+§ 233. (1) Bei Verschmelzung von Aktiengesellschaften durch Bildung einer neuen Aktiengesellschaft gelten sinngemäß § 220 Abs. 1 Satz 1, Abs. 2 Satz 1, § 221, § 224 Abs. 2, § 225 Abs. 2 und 3, § 226 Abs. 2, 5 bis 7, §§ 227, 229, 230, 232; jede der sich vereinigenden Gesellschaften gilt als übertragende und die neue Gesellschaft als übernehmende; außerdem gelten die folgenden Vorschriften:
 (2) Wird der Verschmelzungsvertrag in den ersten zwei Jahren seit der Eintragung einer der beiden Gesellschaften ins Firmenbuch geschlossen, so gelten § 45 Abs. 2 und 3, § 46 Abs. 1 bis 4 sinngemäß.
 (3) Die Satzung der neuen Gesellschaft und die Bestellung ihrer Aufsichtsratsmitglieder bedürfen der Zustimmung der Hauptversammlungen der sich vereinigenden Gesellschaften.
 (4) Für die Bildung der neuen Gesellschaft gelten die Gründungsvorschriften der §§ 17, 21, 22, 23, 32, 34 Abs. 1 sinngemäß. Festsetzungen über Sondervorteile, Gründungsaufwand, Sacheinlagen und Sachübernahmen (§§ 19, 20), die in den Satzungen der sich vereinigenden Gesellschaften enthalten waren, sind in die Satzung der neuen Gesellschaft zu übernehmen. § 145 Abs. 3 über die Änderung dieser Festsetzungen bleibt unberührt.
@@ -1843,30 +1842,30 @@ Verschmelzung einer Gesellschaft mit beschränkter Haftung mit einer Aktiengesel
 (5) Die Geschäftsführer und, wenn ein Aufsichtsrat bestellt ist, die Aufsichtsratsmitglieder der Gesellschaft mit beschränkter Haftung sind als Gesamtschuldner zum Ersatz des Schadens verpflichtet, den die Gesellschaft, ihre Mitglieder und ihre Gläubiger durch die Verschmelzung erleiden. Geschäftsführer und Aufsichtsratsmitglieder, die bei Prüfung der Vermögenslage der Gesellschaften und bei Abschluß des Verschmelzungsvertrags die Sorgfalt eines ordentlichen Geschäftsleiters angewendet haben, sind von der Ersatzpflicht befreit. § 229 Abs. 2 und 3, § 230 gelten sinngemäß.
 
 ## § 235
-<!-- {"label":"§ 235","id":"NOR12027480","since":"1966-01-01"} -->
+<!-- {"label":"§ 235","id":"NOR12036735","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
 
 **ZEHNTER TEIL**
 **Vermögensübertragung. Gewinngemeinschaft**
 § 235. Verstaatlichung
 (1) Eine Aktiengesellschaft kann ihr Vermögen als Ganzes unter Ausschluß der Abwicklung auf den Bund, ein Bundesland oder eine Gemeinde übertragen.
-(2) Für die übertragende Gesellschaft gelten § 220 Abs. 1 Satz 1, Abs. 2 Satz 1, §§ 221, 225, 226 Abs. 3 bis 5, §§ 227 bis 230 und 232 sinngemäß.
+(2) Für die übertragende Gesellschaft gelten § 220 Abs. 1 Satz 1, Abs. 2 Satz 1, §§ 221, 225, 226 Abs. 3 bis 5, § 227, §§ 229, 230 und 232 sinngemäß.
 
 ## § 236
-<!-- {"label":"§ 236","id":"NOR12027481","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 236","id":"NOR12036736","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
 
 § 236. Vermögensübertragung auf einen Versicherungsverein auf
 Gegenseitigkeit
 (1) Eine Aktiengesellschaft, die den Betrieb von Versicherungsgeschäften zum Gegenstand hat, kann ihr Vermögen als Ganzes unter Ausschluß der Abwicklung auf einen Versicherungsverein auf Gegenseitigkeit übertragen.
-(2) Für die Vermögensübertragung gelten, soweit sich aus den folgenden Vorschriften nichts anderes ergibt, § 220 Abs. 1 Satz 1, Abs. 2 Satz 1, §§ 221, 225, 226 Abs. 3 bis 5, §§ 227 bis 232 sinngemäß.
+(2) Für die Vermögensübertragung gelten, soweit sich aus den folgenden Vorschriften nichts anderes ergibt, § 220 Abs. 1 Satz 1, Abs. 2 Satz 1, §§ 221, 225, 226 Abs. 3 bis 5, § 227, §§ 229 bis 232 sinngemäß.
 (3) Der Beschluß der obersten Vertretung des Versicherungsvereins auf Gegenseitigkeit bedarf einer Mehrheit, die mindestens drei Viertel der abgegebenen Stimmen umfaßt. Die Satzung kann diese Mehrheit durch eine größere ersetzen und noch andere Erfordernisse aufstellen.
 (4) Die übertragende Gesellschaft hat einen Treuhänder für den Empfang des Entgelts zu bestellen. Die Vermögensübertragung darf erst eingetragen werden, wenn der Treuhänder dem Gericht anzeigt, daß er im Besitz des Entgelts ist.
 (5) Der die Vermögensübertragung genehmigende Bescheid der Versicherungsaufsichtsbehörde ist zum Firmenbuch einzureichen.
 
 ## § 237
-<!-- {"label":"§ 237","id":"NOR12027482","since":"1966-01-01"} -->
+<!-- {"label":"§ 237","id":"NOR12036737","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
 
 § 237. Vermögensübertragung in anderer Weise
-(1) Eine Übertragung des ganzen Gesellschaftsvermögens einer Aktiengesellschaft, die nicht unter die §§ 219 bis 236 fällt, ist nur auf Grund eines Beschlusses der Hauptversammlung zulässig. Der Beschluß bedarf einer Mehrheit, die mindestens drei Viertel des bei der Beschlußfassung vertretenen Grundkapitals umfaßt; die Satzung kann diese Mehrheit durch eine größere Kapitalmehrheit ersetzen und noch andere Erfordernisse aufstellen.
+(1) Eine Übertragung des ganzen Gesellschaftsvermögens einer Aktiengesellschaft, die nicht unter den neunten Teil dieses Gesetzes und die §§ 235 und 236 fällt, ist nur auf Grund eines Beschlusses der Hauptversammlung zulässig. Der Beschluß bedarf einer Mehrheit, die mindestens drei Viertel des bei der Beschlußfassung vertretenen Grundkapitals umfaßt; die Satzung kann diese Mehrheit durch eine größere Kapitalmehrheit ersetzen und noch andere Erfordernisse aufstellen.
 (2) Der Vertrag, durch den sich die Gesellschaft zur Vermögensübertragung verpflichtet, bedarf der notariellen Beurkundung.
 (3) Wird aus Anlaß der Übertragung des Gesellschaftsvermögens die Auflösung der Gesellschaft beschlossen, so gelten die §§ 205 bis 214; die Abwickler sind zu den Geschäften und Rechtshandlungen befugt, die die Ausführung der beschlossenen Maßregel mit sich bringt. Der Anmeldung der Auflösung der Gesellschaft ist der Vertrag in Ausfertigung oder öffentlich beglaubigter Abschrift beizufügen.
 
@@ -1892,11 +1891,11 @@ Gegenseitigkeit
 (4) Der Nennbetrag der Geschäftsanteile kann abweichend von dem Nennbetrag der Aktien festgesetzt werden; der abweichenden Festsetzung muß jeder Aktionär zustimmen, der durch sie gehindert wird, dem Gesamtnennbetrag seiner Aktien entsprechend sich zu beteiligen.
 
 ## § 240
-<!-- {"label":"§ 240","id":"NOR12027485","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 240","id":"NOR12036738","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
 
 § 240. Anmeldung des Umwandlungsbeschlusses
 (1) Zugleich mit dem Umwandlungsbeschluß sind die Geschäftsführer zur Eintragung in das Firmenbuch anzumelden. Der Anmeldung muß eine von den Anmeldenden unterfertigte Liste der Gesellschafter mit den Angaben nach § 9 Abs. 2 Z 2 GmbHG beigefügt sein. Soweit Aktionäre unbekannt sind, ist dies unter Bezeichnung der Aktienurkunde und des auf die Aktie entfallenden Geschäftsanteils anzugeben.
-(2) Der Anmeldung ist die Bilanz beizufügen, die der Umwandlung zugrunde gelegt ist.
+(2) Der Anmeldung ist die Bilanz beizufügen, die der Umwandlung zugrunde gelegt ist. § 225 Abs. 3 gilt sinngemäß.
 
 ## § 241
 <!-- {"label":"§ 241","id":"NOR12027486","since":"1966-01-01"} -->
@@ -1937,12 +1936,12 @@ Den Gläubigern der Gesellschaft, deren Forderungen vor der Veröffentlichung de
 (3) Im Beschluß sind die Firma, die Art der Zusammensetzung des Vorstands und des Aufsichtsrats und die weiteren zur Durchführung der Umwandlung nötigen Abänderungen des Gesellschaftsvertrags festzusetzen.
 
 ## § 246
-<!-- {"label":"§ 246","id":"NOR12027491","since":"1990-08-01","amended_by":"BGBl. Nr. 475/1990"} -->
+<!-- {"label":"§ 246","id":"NOR12036739","since":"1993-07-01","amended_by":"BGBl. Nr. 458/1993"} -->
 
 § 246. Durchführung der Umwandlung
 (1) Die Gesellschafter, die für die Umwandlung gestimmt haben, sind in der Niederschrift namentlich anzuführen.
 (2) Die Gesellschafter haben den ersten Aufsichtsrat zu bestellen; die Bestellung bedarf notarieller Beurkundung. Wenn ein Aufsichtsrat schon für die Gesellschaft mit beschränkter Haftung bestand, können sie seine Mitglieder im Amt bestätigen.
-(3) Die Geschäftsführer haben eine Bilanz aufzustellen, die den §§ 189 bis 220 HGB entspricht.
+(3) Die Geschäftsführer haben eine Bilanz aufzustellen, die den §§ 189 bis 220 HGB entspricht. § 225 Abs. 3 gilt sinngemäß.
 
 ## § 247
 <!-- {"label":"§ 247","id":"NOR12027492","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
