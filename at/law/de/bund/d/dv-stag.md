@@ -508,9 +508,10 @@ Register
 § 52. Die Ausgabemittel für die Generalprokuratur werden auf Grund einer Bedarfsnachweisung vom Präsidenten des Obersten Gerichtshofes festgesetzt. Das Anweisungsrecht steht dem Leiter der Generalprokuratur zu. Die Auszahlung nimmt der Rechnungsführer des Obersten Gerichtshofes vor.
 
 ## Art. 2 § 53
-<!-- {"label":"Art. 2 § 53","id":"NOR12011637","since":"1986-07-01"} -->
+<!-- {"label":"Art. 2 § 53","id":"NOR40021833","since":"2001-09-01","amended_by":"BGBl. II Nr. 331/2001"} -->
 
-Artikel II
-Schlußbestimmungen
+**Artikel II**
+**Schlußbestimmungen**
 § 53. (1) Diese Verordnung tritt mit Ausnahme der Bestimmungen über die Registerführung mit 1. Juli 1986 in Kraft; die Bestimmungen über die Registerführung erlangen mit 1. Jänner 1987 ihre Wirksamkeit.
-(2) Mit dem Inkrafttreten der Bestimmungen dieser Verordnung verlieren alle bisherigen Vorschriften über die darin geregelten Angelegenheiten ihre Geltung; insbesondere verlieren die im Einvernehmen mit dem Bundesministerium für Inneres erlassene Verordnung des Bundesministeriums für Justiz vom 22. Oktober 1951, BGBl. Nr. 267, über die innere Einrichtung und Geschäftsordnung der Oberstaatsanwaltschaften und Staatsanwaltschaften und über die Besorgung des staatsanwaltschaftlichen Dienstes bei den Bezirksgerichten (StaGeo.) sowie die Verordnung der Bundesregierung vom 26. Juni 1979, BGBl. Nr. 275, über die Beschaffenheit, das Tragen und die Tragdauer des Amtskleides der Staatsanwälte ihre Wirksamkeit.
+(2) § 40 Z 1, 2, 4 und 5 in der Fassung der Verordnung BGBl. II Nr. 331/2001 treten mit 1. Oktober 2001 in Kraft. Amtskleider, die vor dem 1. Oktober 2001 beigestellt worden sind, können weiterverwendet werden.
+(3) Mit dem Inkrafttreten der Bestimmungen dieser Verordnung verlieren alle bisherigen Vorschriften über die darin geregelten Angelegenheiten ihre Geltung; insbesondere verlieren die im Einvernehmen mit dem Bundesministerium für Inneres erlassene Verordnung des Bundesministeriums für Justiz vom 22. Oktober 1951, BGBl. Nr. 267, über die innere Einrichtung und Geschäftsordnung der Oberstaatsanwaltschaften und Staatsanwaltschaften und über die Besorgung des staatsanwaltschaftlichen Dienstes bei den Bezirksgerichten (StaGeo.) sowie die Verordnung der Bundesregierung vom 26. Juni 1979, BGBl. Nr. 275, über die Beschaffenheit, das Tragen und die Tragdauer des Amtskleides der Staatsanwälte ihre Wirksamkeit.
