@@ -22,16 +22,17 @@ language_status: "official"
 (2) Das Ziel dieser Verfahren ist die Schaffung und Erhaltung solcher bäuerlicher Betriebe, deren Erträgnisse allein oder in Verbindung mit einem Nebenerwerb einer bäuerlichen Familie einen angemessenen Lebensunterhalt nachhaltig sichern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12001393","since":"1970-10-22"} -->
+<!-- {"label":"§ 2","id":"LBG40009591","since":"1972-03-12","amended_by":"LGBl. Nr. 11/1972"} -->
 
 **§ 2**
-Gegenstand von Siedlungsverfahren ist
+(1) Gegenstand von Siedlungsverfahren ist
 - 1. die Neuerrichtung von Betrieben;
 - 2. die Verlegung von Wohn- und Wirtschaftsgebäuden aus wirtschaftlich ungünstigen Orts- oder Hoflagen;
 - 3. die Übertragung von Betrieben, deren Eigentümer sie selbst nicht mehr bewirtschaften wollen oder wegen Krankheit oder Alters nicht mehr bewirtschaften können oder in der Landwirtschaft nicht hauptberuflich tätig sind, in das Eigentum von Personen, die für die Führung bäuerlicher Betriebe geeignet sind, insbesondere von weichenden Bauernkindern oder von land- oder forstwirtschaftlichen Dienstnehmern, sofern es sich hiebei nicht um Verwandte in gerader Linie, um den Ehegatten, ein Stiefkind, Wahlkind, Schwiegerkind oder um ein in Erziehung genommenes Kind handelt;
 - 4. die Umwandlung von Pacht in Eigentum, soweit es sich nicht um Pachtverhältnisse handelt, an denen Verwandte in gerader Linie, Ehegatten, Stiefkinder, Wahlkinder, Schwiegerkinder oder in Erziehung genommene Kinder beteiligt sind;
-- 5. die Aufstockung bestehender, vom Eigentümer selbst bewirtschafteter Betriebe mit Grundstücken, Gebäuden, agrargemeinschaftlichen Anteilsrechten oder Nutzungsrechten;
+- 5. die Aufstockung bestehender, vom Eigentümer selbst oder gemeinsam mit dem voraussichtlichen Betriebsnachfolger bewirtschafteter Betriebe mit Grundstücken, Gebäuden, agrargemeinschaftlichen bzw. genossenschaftlichen Anteilsrechten oder Nutzungsrechten oder Miteigentumsanteilen an land- und forstwirtschaftlich genutzten Grundstücken, wenn deren Teilung unzweckmäßig wäre;
 - 6. die Bereinigung ideell oder materiell geteilten Eigentums.
+(2) Die in Abs. 1 Z 5 bezeichneten Erwerbsvorgänge gelten dann nicht als Gegenstand von Siedlungsverfahren im Sinne des Abs. 1, wenn der voraussichtliche Betriebsnachfolger nicht binnen acht Jahren nach Vertragsabschluß die Bewirtschaftung des Betriebes übernommen hat.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG12001394","since":"1970-10-22"} -->
