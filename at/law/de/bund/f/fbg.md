@@ -76,11 +76,11 @@ bei Personengesellschaften des Handelsrechts und Erwerbsgesellschaften außerdem
 - 7. der Tag der Einreichung des Jahres- und Konzernabschlusses sowie deren Abschlußstichtag, falls die Einreichung des Jahresabschlusses oder des Konzernabschlusses vorgeschrieben ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12038602","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 5","id":"NOR12040553","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 § 5. Bei Aktiengesellschaften und Gesellschaften mit beschränkter Haftung sind ferner einzutragen:
 - 1. Name und Geburtsdatum des Vorsitzenden seiner Stellvertreter und der übrigen Mitglieder des Aufsichtsrats;
-- 2. die Höhe des Grund- oder Stammkapitals sowie dessen Erhöhung oder Herabsetzung und die darauf gerichteten Beschlüsse;
+- 2. die Höhe des Grund- oder Stammkapitals, dessen Erhöhung oder Herabsetzung und die darauf gerichteten Beschlüsse sowie bei Aktiengesellschaften die Art der Aktien (Nennbetragsaktien oder Stückaktien);
 - 3. der Tag der Einreichung des Jahres- und Konzernabschlusses (§§ 277 bis 280 HGB) sowie deren Abschlußstichtag;
 - 4. die Verschmelzung in den Fällen der §§ 219 ff Aktiengesetz 1965, die Vermögensübertragung in den Fällen der §§ 235 ff Aktiengesetz 1965, die Umwandlung in den Fällen der §§ 239 ff Aktiengesetz 1965 und nach dem UmwG, die Verschmelzung nach §§ 96 ff GmbHG sowie die Spaltung nach dem SpaltG;
 - 5. Urteile, durch die eine Aktiengesellschaft, eine Gesellschaft mit beschränkter Haftung oder ein in das Firmenbuch eingetragener Beschluß der Hauptversammlung einer Aktiengesellschaft oder der Generalversammlung einer Gesellschaft mit beschränkter Haftung rechtskräftig für nichtig erklärt werden;
@@ -337,6 +337,89 @@ bleiben unberührt.
 **Artikel III**
 **(Anm.: aus BGBl. I Nr. 10/1997, zu § 13, BGBl. Nr. 10/1991)**
 § 13 Abs. 2 des Firmenbuchgesetzes in der Fassung des Art. II Z 1 dieses Bundesgesetzes ist erst nach Errichtung des zentralen Gewerberegisters anzuwenden.
+
+## Art. 10 § 3
+<!-- {"label":"Art. 10 § 3","id":"NOR40161191","since":"1999-01-01"} -->
+
+**Artikel X**
+**Inkrafttreten, Übergangsbestimmungen und Vollziehung**
+**Vor dem 1. Jänner 1999 bereits eingetragene oder zur Eintragung angemeldete Aktiengesellschaften**
+**(Anm.: aus BGBl. I Nr. 125/1998, zu § 5, BGBl. Nr. 10/1991)**
+§ 3. Für vor dem 1. Jänner 1999 bereits eingetragene oder zur Eintragung in das Firmenbuch angemeldete Aktiengesellschaften gilt folgendes:
+- 1. Grundkapital und Aktien dürfen weiterhin auf einen in Schilling bestimmten Nennbetrag lauten.
+- 2. Die in den §§ 7, 8, 86, 211 und 225c AktG sowie in den §§ 242, 244, 245, 270 und 271 HGB angeführten Beträge sind in der bisher geltenden Fassung bis zur
+  - a) Anpassung der Aktiennennbeträge an die mit Inkrafttreten dieses Bundesgesetzes geltenden Nennbeträge oder
+  - b) Umstellung der Nennbetragsaktien auf Stückaktien weiter anzuwenden.
+- 3. Beschlüsse über die Erhöhung oder Herabsetzung des Grundkapitals sind nach dem 31. Dezember 2001 vom Gericht nur dann in das Firmenbuch einzutragen, wenn die Satzung an die mit Inkrafttreten dieses Bundesgesetzes geltenden Bestimmungen angepaßt ist oder gleichzeitig angepaßt wird.
+- 4. Werden bis 31. Dezember 2000 die Aktiennennbeträge an die mit Inkrafttreten dieses Bundesgesetzes geltenden Nennbeträge angepaßt oder die Nennbetragsaktien auf Stückaktien umgestellt und ergibt sich daraus eine Veränderung der gesetzlich zulässigen Zahl der Aufsichtsratsmitglieder, so kann die Zahl der Aufsichtsratsmitglieder bis längstens 31. Dezember 2001 beibehalten werden.
+
+## Art. 10 § 4
+<!-- {"label":"Art. 10 § 4","id":"NOR40161192","since":"1999-01-01"} -->
+
+**Artikel X**
+**Inkrafttreten, Übergangsbestimmungen und Vollziehung**
+**Nach dem 31. Dezember 1998 zur Eintragung angemeldete und bis zum 31. Dezember 2001 eingetragene Aktiengesellschaften mit Nennbetragsaktien**
+**(Anm.: aus BGBl. I Nr. 125/1998, zu § 5, BGBl. Nr. 10/1991)**
+§ 4. Für nach dem 31. Dezember 1998 zur Eintragung angemeldete und spätestens zum 31. Dezember 2001 in das Firmenbuch eingetragene Aktiengesellschaften, deren Grundkapital in Nennbetragsaktien zerlegt ist, gilt folgendes:
+- 1. Grundkapital und Aktien dürfen weiterhin auf einen in Schilling bestimmten Nennbetrag lauten.
+- 2. Die in den §§ 7, 8, 86, 211 und 225c AktG sowie in den §§ 242, 244, 245, 270 und 271 HGB angeführten Beträge sind in der bisher geltenden Fassung bis zur
+  - a) Anpassung der Aktiennennbeträge an die mit Inkrafttreten dieses Bundesgesetzes geltenden Nennbeträge oder
+  - b) Umstellung der Nennbetragsaktien auf Stückaktien weiter anzuwenden.
+- 3. Die Satzung ist bis spätestens 31. Dezember 2002 an die mit Inkrafttreten dieses Bundesgesetzes geltenden Bestimmungen anzupassen. Nach Ablauf dieser Frist sind Eintragungen auf Grund von Anmeldungen in das Firmenbuch nur dann vom Gericht vorzunehmen, wenn die Satzung an die mit Inkrafttreten dieses Bundesgesetzes geltenden Bestimmungen angepaßt ist oder gleichzeitig angepaßt wird. Beschlüsse über die Erhöhung oder Herabsetzung des Grundkapitals sind bereits nach dem 31. Dezember 2001 vom Gericht nur dann in das Firmenbuch einzutragen, wenn die Satzung an die mit Inkrafttreten dieses Bundesgesetzes geltenden Bestimmungen angepaßt ist oder gleichzeitig angepaßt wird.
+
+## Art. 10 § 5
+<!-- {"label":"Art. 10 § 5","id":"NOR40161196","since":"1999-01-01"} -->
+
+**Artikel X**
+**Inkrafttreten, Übergangsbestimmungen und Vollziehung**
+**Vor dem 1. Jänner 1999 bereits eingetragene oder zur Eintragung angemeldete Gesellschaften mit beschränkter Haftung**
+**(Anm.: aus BGBl. I Nr. 125/1998, zu § 5, BGBl. Nr. 10/1991)**
+§ 5. Für vor dem 1. Jänner 1999 bereits eingetragene oder zur Eintragung in das Firmenbuch angemeldete Gesellschaften mit beschränkter Haftung gilt folgendes:
+- 1. Das Stammkapital und die Stammeinlagen dürfen weiterhin auf einen in Schilling bestimmten Betrag lauten.
+- 2. Die in den §§ 6, 10, 29, 39, 45, 54, 58 und 89 GmbHG sowie die in den §§ 242, 244, 245, 270 und 271 HGB angeführten Beträge sind in der bisher geltenden Fassung bis zur Anpassung des Gesellschaftsvertrags an die mit Inkrafttreten dieses Bundesgesetzes geltenden Bestimmungen weiter anzuwenden.
+- 3. Beschlüsse über die Erhöhung oder Herabsetzung des Stammkapitals sind nach dem 31. Dezember 2001 vom Gericht nur dann in das Firmenbuch einzutragen, wenn der Gesellschaftsvertrag an die mit Inkrafttreten dieses Bundesgesetzes geltenden Bestimmungen angepaßt ist oder gleichzeitig angepaßt wird (Art. I § 13 dieses Bundesgesetzes).
+
+## Art. 10 § 6
+<!-- {"label":"Art. 10 § 6","id":"NOR40161199","since":"1999-01-01"} -->
+
+**Artikel X**
+**Inkrafttreten, Übergangsbestimmungen und Vollziehung**
+**Nach dem 31. Dezember 1998 zur Eintragung angemeldete und bis zum 31. Dezember 2001 eingetragene Gesellschaften mit beschränkter Haftung**
+**(Anm.: aus BGBl. I Nr. 125/1998, zu § 5, BGBl. Nr. 10/1991)**
+§ 6. Für nach dem 31. Dezember 1998 zur Eintragung angemeldete und spätestens zum 31. Dezember 2001 in das Firmenbuch eingetragene Gesellschaften mit beschränkter Haftung gilt folgendes:
+- 1. Stammkapital und Stammeinlagen dürfen weiterhin auf einen in Schilling bestimmten Nennbetrag lauten.
+- 2. Die §§ 6, 10, 39, 45, 54, 58 und 89 GmbHG sowie die §§ 242, 244, 245, 270 und 271 HGB in der Fassung dieses Bundesgesetzes sind mit der Maßgabe anzuwenden, daß die dort angeführten Beträge mit dem vom Rat der Europäischen Union gemäß Artikel 109 l Abs. 4 Satz 1 des EGVertrages unwiderruflich festgelegten Umrechnungskurs in Schilling umzurechnen sind.
+- 3. Eine Änderung des Gesellschaftsvertrags ist nach dem 31. Dezember 2001 nur dann in das Firmenbuch einzutragen, wenn die im Gesellschaftsvertrag enthaltenen, auf Schilling lautenden Beträge durch auf Euro lautende Beträge ersetzt wurden oder gleichzeitig ersetzt werden, wobei die Rückrechnung der Schilling-Beträge auf Euro-Beträge auf jenen Euro-Betrag, von dem nach Z 2 ausgegangen worden ist, erfolgt.
+
+## Art. 10 § 7
+<!-- {"label":"Art. 10 § 7","id":"NOR40161201","since":"1999-01-01"} -->
+
+**Artikel X**
+**Inkrafttreten, Übergangsbestimmungen und Vollziehung**
+(Anm.: zu § 5, BGBl. Nr. 10/1991)
+**Gerichtsgebührenbefreiung, Eintragung der Anpassung**
+§ 7. (1) Anmeldungen zur Eintragung in das Firmenbuch, die die Anpassung der Satzungen oder der Gesellschaftsverträge an die mit Inkrafttreten dieses Bundesgesetzes geltenden Bestimmungen zum Gegenstand haben, sowie Firmenbucheintragungen, die auf Grund solcher Anmeldungen vorgenommen werden, sind von den Gerichtsgebühren befreit, wenn die Anmeldung vor dem 1. Jänner 2003 beim Firmenbuchgericht eingelangt ist. Wird in der Eingabe, die die Anmeldung enthält, darüber hinaus noch die Vornahme weiterer Eintragungen begehrt, so sind für diese Eintragungen die Eintragungsgebühren nach Tarifpost 10 I lit. b bzw. c GGG und allfällige zusätzliche Gebühren für Einschaltungskosten (Tarifpost 10 Anmerkung 6 GGG) zu entrichten; hingegen ist auch in diesen Fällen die Eingabe von den Gerichtsgebühren nach Tarifpost 10 I lit. a GGG befreit.
+(2) In der Eintragung ist auf die Anpassung an die Bestimmungen dieses Bundesgesetzes hinzuweisen.
+
+## Art. 10 § 8
+<!-- {"label":"Art. 10 § 8","id":"NOR40161203","since":"1999-01-01"} -->
+
+**Artikel X**
+**Inkrafttreten, Übergangsbestimmungen und Vollziehung**
+**Eintragung der Art der Aktien und Anpassung der Satzung**
+**(Anm.: aus BGBl. I Nr. 125/1998, zu § 5, BGBl. Nr. 10/1991)**
+§ 8. (1) Der Vorstand hat bei bereits bestehenden Aktiengesellschaften die nach § 5 Z 2 FBG geforderten Angaben mit der nächsten Anmeldung zum Firmenbuch nachzuholen. Die Eintragung dieser Angaben ist von den Gerichtsgebühren befreit.
+(2) Behalten Aktiengesellschaften die Zerlegung des Grundkapitals in Nennbetragsaktien bei, so ist eine Anpassung der Satzung an § 17 AktG in der Fassung dieses Bundesgesetzes nicht erforderlich.
+
+## Art. 10 § 9
+<!-- {"label":"Art. 10 § 9","id":"NOR40161205","since":"1999-01-01"} -->
+
+**Artikel X**
+**Inkrafttreten, Übergangsbestimmungen und Vollziehung**
+**Umstellung von Nennbetragsaktien auf Stückaktien**
+**(Anm.: aus BGBl. I Nr. 125/1998, zu § 5, BGBl. Nr. 10/1991)**
+§ 9. (1) Hauptversammlungsbeschlüsse, mit denen eine Aktiengesellschaft ihre Nennbetragsaktien auf Stückaktien umstellt, können bereits vor Inkrafttreten dieses Bundesgesetzes gefaßt, aber erst nach dem 31. Dezember 1998 zur Eintragung in das Firmenbuch angemeldet werden. Die Änderung ist vom Gericht nur dann in das Firmenbuch einzutragen, wenn die Satzung an die mit Inkrafttreten dieses Bundesgesetzes geltenden Bestimmungen angepaßt ist oder gleichzeitig angepaßt wird.
+(2) Beschließt eine Aktiengesellschaft die Umstellung ihrer Nennbetragsaktien auf Stückaktien vor dem 1. Jänner 1999, so kann gleichzeitig von der Hauptversammlung beschlossen werden, dem Aufsichtsrat die Befugnis zu übertragen, die in der Satzung enthaltenen Schilling-Beträge durch Euro-Beträge zu ersetzen.
 
 ## Art. 22
 <!-- {"label":"Art. 22","id":"NOR12035684","since":"1991-01-01"} -->
