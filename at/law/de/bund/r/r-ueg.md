@@ -31,9 +31,10 @@ language_status: "official"
 § 3. Die Provisorische Staatsregierung beruft hervorragende Vertreter der Rechtsberufe in eine Kommission zur Vereinheitlichung und Vereinfachung der österreichischen Rechtsordnung. Die Kommission hat die Aufgabe, die nach § 1, Abs. (2), ergehenden Kundmachungen der Provisorischen Staatsregierung vorzubereiten und Vorschläge für eine möglichste Vereinheitlichung und Vereinfachung der gesamten österreichischen Rechtsordnung zu erstatten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12003341","since":"1945-04-10"} -->
+<!-- {"label":"§ 4","id":"NOR40045885","since":"2003-11-22","amended_by":"BGBl. I Nr. 100/2003"} -->
 
-§ 4. Dieses Verfassungsgesetz tritt rückwirkend mit 10. April 1945 in Kraft. Die Kundmachungen gemäß § 1, Abs. (2), können jedoch für die Aufhebung einzelner Rechtsvorschriften auch einen anderen Zeitpunkt bestimmen.
+§ 4. (1) Dieses Verfassungsgesetz tritt rückwirkend mit 10. April 1945 in Kraft. Die Kundmachungen gemäß § 1, Abs. (2), können jedoch für die Aufhebung einzelner Rechtsvorschriften auch einen anderen Zeitpunkt bestimmen.
+(2) Der Titel, § 1 Abs. 2 und 4 und § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2003 treten mit 1. Jänner 2004 in Kraft. Zugleich tritt § 3 außer Kraft.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12003342","since":"1945-04-10"} -->
