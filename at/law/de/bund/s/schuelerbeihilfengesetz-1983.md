@@ -19,6 +19,13 @@ language_status: "official"
 **(Verfassungsbestimmung)**
 Die Erlassung und Aufhebung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sowie die Vollziehung dieser Vorschriften sind auch in den Belangen Bundessache, hinsichtlich derer Art. 14a des Bundes-Verfassungsgesetzes in der Fassung von 1929 etwas anderes vorsieht.
 
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR12161655","since":"1989-01-01"} -->
+
+**Artikel II**
+**(Anm.: aus BGBl. Nr. 373/1989, zu den §§ 3, 4 und 5, BGBl. Nr. 455/1983)**
+Sonstige Bezüge gemäß § 67 Abs. 1 EStG 1972 in der Höhe bis zu 8 500 S sowie steuerfreie Zulagen und Zuschläge gemäß § 68 EStG 1972 gelten nicht als Einkünfte im Sinne dieses Bundesgesetzes.
+
 ## Art. 2 § 2
 <!-- {"label":"Art. 2 § 2","id":"NOR12121085","since":"1984-09-01","amended_by":"BGBl. Nr. 152/1984"} -->
 
@@ -169,7 +176,8 @@ welche Prüfungen als Einzelprüfungen zu berücksichtigen sind, ist unter Bedac
 (BGBl. Nr.285/1972, Art.I Z10; BGBl. Nr.183/1974, Art.I Z15)
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12121110","since":"1983-09-09"} -->
+<!-- {"label":"Art. 3","id":"NOR12161656","since":"1989-01-01"} -->
 
-**ARTIKEL III**
-Mit der Vollziehung des Art. I ist die Bundesregierung betraut.
+**Artikel III**
+**(Anm.: aus BGBl. Nr. 373/1989, zu den §§ 3 und 12, BGBl. Nr. 455/1983)**
+Die Berechnung zumutbarer Unterhaltsleistungen auf Grund von Schätzungen des zu erwartenden Jahreseinkommens für 1989 gemäß § 3 Abs. 3 des Schülerbeihilfengesetzes 1983 ist nach dem Einkommensteuergesetz 1988 und den Bestimmungen des Artikels I Z 3, 5, 6 und 17 vorzunehmen.
