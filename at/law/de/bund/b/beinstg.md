@@ -82,3 +82,24 @@ language_status: "official"
 **(Anm.: aus BGBl. Nr. 111/1979, zu den §§ 1, 2, 4, 5 und 16, BGBl. Nr. 22/1970)**
 (1) Die Art. I bis III dieses Bundesgesetzes treten am 1. Jänner 1979 mit der Maßgabe in Kraft, daß Art. I Z. 1, 2, 3, 5, 6 und 19 sowie Art. III bereits für die Berechnung der Ausgleichstaxe für das Jahr 1978 anzuwenden sind. Art. IV tritt mit 1. Jänner 1980 in Kraft.
 (Anm.: Abs. 2 Vollziehungsklausel)
+
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR12161214","since":"1987-01-01"} -->
+
+**Artikel VI**
+**Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 614/1987, zu § 22a Abs. 6, BGBl. Nr. 22/1970)**
+(Anm.: Abs. 1 betrifft das Kriegsopferversorgungsgesetz 1957 und das Heeresversorgungsgesetz)
+(Anm.: Abs. 2 und 3 betreffen das Heeresversorgungsgesetz)
+(Anm.: Abs. 4 betrifft das Opferfürsorgegesetz und das Kriegsopferversorgungsgesetz 1957)
+(Anm.: Abs. 5 betrifft das Verbrechensopfergesetz)
+(6) Art. V gilt auch für die Funktionsperiode der im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes gewählten Invalidenvertrauenspersonen (Stellvertreter). Art. III Abs. 3 des Bundesgesetzes BGBl. Nr. 394/1986, mit dem das Arbeitsverfassungsgesetz geändert wird, ist sinngemäß anzuwenden.
+
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR12161215","since":"1987-01-01"} -->
+
+**Artikel VIII**
+**Inkrafttreten**
+**(Anm.: aus BGBl. Nr. 614/1987, zu § 22a Abs. 6, BGBl. Nr. 22/1970)**
+(1) Art. II Z 11, 12 13 und 15 dieses Bundesgesetzes treten mit 1. Juli 1988 in Kraft. Art. V dieses Bundesgesetzes tritt, soweit nicht ein Beschluß des Betriebsrates gemäß Art. III Abs. 3 des Bundesgesetzes BGBl. Nr. 394/1986, mit dem das Arbeitsverfassungsgesetz geändert wird, vorliegt, mit 1. Jänner 1987 in Kraft.
+(2) Alle übrigen Bestimmungen dieses Bundesgesetzes treten mit 1. Jänner 1988 in Kraft.
