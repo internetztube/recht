@@ -1,0 +1,322 @@
+---
+title: "Gewerbliches Sozialversicherungsgesetz"
+short: "GSVG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 560/1978"
+source_id: "10008422"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Gewerbliches Sozialversicherungsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12098467","since":"1979-01-01"} -->
+
+**ERSTER TEIL**
+**Allgemeine Bestimmungen**
+**ABSCHNITT I**
+**Geltungsbereich**
+§ 1. Dieses Bundesgesetz regelt die Kranken- und die Pensionsversicherung der im Inland in der gewerblichen Wirtschaft selbständig Erwerbstätigen, die Pensionsversicherung sonstiger im Inland freiberuflich selbständig Erwerbstätiger sowie die Krankenversicherung der Bezieher einer Pension (Übergangspension) aus der Pensionsversicherung nach diesem Bundesgesetz.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12098478","since":"1979-01-01"} -->
+
+**Ausschluß aus der freiwilligen Versicherung**
+§ 11. (1) Die gemäß den §§ 8 bis 10 freiwillig versicherten Personen können vom Versicherungsträger aus der in Betracht kommenden freiwilligen Versicherung ausgeschlossen werden, wenn die hiezu zu entrichtenden Beiträge für mehr als drei aufeinanderfolgende Monate ganz oder teilweise rückständig sind, mit dem Ende des dritten Monates.
+(2) Die Satzung hat zu bestimmen, unter welchen Bedingungen eine Wiederaufnahme in die Weiterversicherung, Familienversicherung und Zusatzversicherung möglich ist.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12098482","since":"1979-01-01"} -->
+
+**ABSCHNITT III**
+**Versicherungsträger**
+**Sozialversicherungsanstalt der gewerblichen Wirtschaft**
+§ 15. (1) Träger der Kranken- und Pensionsversicherung nach diesem Bundesgesetz ist für das ganze Bundesgebiet die Sozialversicherungsanstalt der gewerblichen Wirtschaft mit dem Sitz in Wien.
+(2) Zur Erfüllung der dem Versicherungsträger obliegenden Aufgaben ist er berechtigt, nach Maßgabe der hiefür geltenden gesetzlichen Vorschriften
+- a) Krankenanstalten, Heil- und Kuranstalten, Erholungs- und Genesungsheime, sonstige Einrichtungen der Krankenbehandlung und
+- b) Einrichtungen zur Feststellung des Gesundheitszustandes
+zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu beteiligen. Die Neuerrichtung von Ambulatorien oder deren Erweiterung ist nur zulässig, wenn der Bedarf von der zur Genehmigung berufenen Behörde festgestellt ist. Der Versicherungsträger ist überdies berechtigt, nach Maßgabe der jeweils hiefür geltenden Vorschriften Einrichtungen zur Erfüllung der in den §§ 157 bis 169 bezeichneten Aufgaben, ausgenommen Einrichtungen zur Durchführung von Maßnahmen gemäß § 19 Abs. 1 lit. a oder b des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1968, zu errichten, zu erwerben und zu betreiben oder sich an Einrichtungen zur Erfüllung der in den §§ 157 bis 169 bezeichneten Aufgaben zu beteiligen.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12098486","since":"1979-01-01"} -->
+
+**Meldungen der freiwillig Versicherten**
+§ 19. Die gemäß den §§ 8, 9 und 12 freiwillig Versicherten haben alle für die Versicherung bedeutsamen Änderungen dem Versicherungsträger binnen der im § 18 Abs. 1 genannten Frist zu melden. Für die in der Krankenversicherung mitversicherten Familienangehörigen (§ 10) obliegt die gleiche Meldepflicht demjenigen, der die Anmeldung vorgenommen hat.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12098490","since":"1979-01-01"} -->
+
+**Verstöße gegen die Melde-, Anzeige- und Auskunftspflicht**
+§ 23. Personen, die der ihnen auf Grund dieses Bundesgesetzes obliegenden Verpflichtung zur Erstattung von Meldungen und Anzeigen nicht oder nicht rechtzeitig nachkommen, die Erfüllung der Auskunftspflicht oder die Vorlage von Belegen verweigern oder in den ihnen obliegenden Meldungen, Anzeigen und Auskünften unwahre Angaben machen, begehen, wenn die Handlung nicht nach anderer Bestimmung einer strengeren Strafe unterliegt, eine Verwaltungsübertretung und werden von der Bezirksverwaltungsbehörde mit Geld bis zu 6000 S, im Falle der Uneinbringlichkeit mit Arrest bis zu zwei Wochen bestraft.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR12098491","since":"1979-01-01"} -->
+
+**ABSCHNITT V**
+**Aufbringung der Mittel**
+**Arten der Aufbringung der Mittel**
+§ 24. Die Mittel der Kranken- und Pensionsversicherung sind durch Beiträge der Versicherten, in der Pensionsversicherung auch durch einen Beitrag des Bundes aufzubringen.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR12098513","since":"1979-01-01"} -->
+
+**Behandlung der Beiträge im Ausgleichs- und Konkursverfahren sowie bei der Zwangsverwaltung und Zwangsverpachtung im Exekutions- und Sicherungsverfahren**
+§ 38. (1) Für die Behandlung der Beiträge im Ausgleichs- und Konkursverfahren sind die jeweils geltenden Vorschriften der Konkurs- und der Ausgleichsordnung maßgebend.
+(2) Bei der Zwangsverwaltung von Betriebsliegenschaften sowie bei der Zwangsverwaltung oder Zwangsverpachtung von gewerblichen Unternehmungen, Handelsbetrieben und ähnlichen wirtschaftlichen Unternehmungen sind rückständige Beiträge aus dem letzten Jahr vor Bewilligung der Zwangsverwaltung oder Zwangsverpachtung, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb oder Unternehmen beziehen, vor den rückständigen Steuern und öffentlichen Abgaben zu berichtigen (§ 120 Abs. 2 Z. 3, § 121 Abs. 1, § 340 Abs. 2 und § 344 Exekutionsordnung). Im übrigen sind bei der Zwangsverwaltung von Betriebsliegenschaften rückständige Beiträge, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb beziehen, wie von der Liegenschaft zu entrichtende öffentliche Abgaben zu berichtigen (§ 120 Abs. 2 Z. 1 und § 124 Z. 2 Exekutionsordnung).
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12098514","since":"1979-01-01"} -->
+
+**Sicherung der Beiträge**
+§ 39. Die Bestimmungen der §§ 232 und 233 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind auf Beitragsforderungen nach diesem Bundesgesetz mit der Maßgabe entsprechend anzuwenden, daß an Stelle der Abgabenbehörde der Versicherungsträger tritt. Gegen den Sicherstellungsauftrag ist das Rechtsmittel des Einspruches (§ 412 des Allgemeinen Sozialversicherungsgesetzes) gegeben.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12098521","since":"1979-01-01"} -->
+
+**Sachliche Abgabenfreiheit**
+§ 46. (1) Von der Entrichtung der bundesrechtlich geregelten öffentlichen Abgaben, der Bundesverwaltungsabgaben sowie der Gerichts- und Justizverwaltungsgebühren sind unbeschadet des § 6 des Umsatzsteuergesetzes 1972 und der Bestimmungen des Abs. 2 befreit:
+- 1. Rechtsgeschäfte, Rechtsurkunden, sonstige Schriften sowie die im Verfahren vor den Gerichten und Verwaltungsbehörden durchgeführten Amtshandlungen, wenn sie die Übertragung von Liegenschaften, Räumen, Einrichtungsgegenständen und Gerätschaften betreffen, die zwischen dem Versicherungsträger und anderen Trägern der Sozialversicherung (dem Hauptverband der österreichischen Sozialversicherungsträger) vorgenommen wird, auch wenn diese Gegenstände nicht ganz oder überwiegend der Erfüllung der Aufgaben der Versicherungsträger dienen;
+- 2. Rechtsgeschäfte, Rechtsurkunden, sonstige Schriften und die im Verfahren vor den Gerichten, Verwaltungsbehörden, Einigungskommissionen, nach sozialversicherungsrechtlichen Vorschriften errichteten Kommissionen, Ausschüssen und Schiedsgerichten durchgeführten Amtshandlungen, wenn sie Rechtsverhältnisse betreffen, die begründet oder abgewickelt werden
+  - a) in Durchführung der in diesem Bundesgesetz geregelten Versicherungen zwischen dem Versicherungsträger einerseits und den Versicherten, den Anspruchswerbern und Anspruchsberechtigten auf Leistungen der Versicherung, den Vertragspartnern des Versicherungsträgers sowie den Trägern der Sozialhilfe andererseits,
+  - b) vom Versicherungsträger zur Beschaffung, Sicherung, Instandhaltung oder Erneuerung von Liegenschaften, Räumen, Einrichtungsgegenständen und Gerätschaften, die der Erfüllung der Aufgaben der Versicherung dienen, soweit sie nicht ausschließlich oder überwiegend für die Anlage von Vermögensbeständen bestimmt sind;
+- 3. alle Amtshandlungen, Urkunden und sonstigen Schriften, die zur Bildung der Verwaltungskörper des Versicherungsträgers notwendig sind;
+- 4. Kostenbeteiligungen (Zuzahlungen), die von den Versicherten bei der Inanspruchnahme der nach diesem Bundesgesetz gebührenden Leistungen zu tragen sind.
+(2) In einem Exekutionsverfahren, das vom Versicherungsträger zur Eintreibung nicht rechtzeitig entrichteter Beiträge eingeleitet wird, ist der Verpflichtete von den Gerichts- und Justizverwaltungsgebühren nicht befreit.
+(3) Die Befreiung gemäß Abs. 1 besteht für Rechtsurkunden und sonstige Schriften nur so lange, als diese zur Begründung und Abwicklung der dort bezeichneten Rechtsverhältnisse verwendet werden. Wird davon ein anderer Gebrauch gemacht, so sind die in Betracht kommenden Abgaben nachträglich zu entrichten.
+(4) Das Disziplinarverfahren gegen Bedienstete des Versicherungsträgers ist von den Stempel- und Rechtsgebühren befreit.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12098530","since":"1979-01-01"} -->
+
+**ZWEITER TEIL**
+**Leistungen**
+**ABSCHNITT I**
+**Allgemeine Bestimmungen über Leistungsansprüche**
+**Entstehen der Leistungsansprüche**
+§ 54. Die Ansprüche auf die Leistungen aus der Kranken- und Pensionsversicherung entstehen in dem Zeitpunkt, in dem die hiefür vorgesehenen Voraussetzungen erfüllt werden.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR12098532","since":"1979-01-01"} -->
+
+**Verschollenheit**
+§ 56. (1) Die Verschollenheit ist bei der Anwendung der Bestimmungen dieses Bundesgesetzes dem Tode gleichzuhalten. Als verschollen gilt hiebei, wessen Aufenthalt länger als ein Jahr unbekannt ist, ohne daß Nachrichten darüber vorliegen, ob er in dieser Zeit noch gelebt hat oder gestorben ist, sofern nach den Umständen hiedurch ernstliche Zweifel an seinem Fortleben begründet werden. Als verschollen gilt nicht, wessen Tod nach den Umständen nicht zweifelhaft ist.
+(2) Als Todestag ist der Tag anzunehmen, den der Verschollene nach den Umständen wahrscheinlich nicht überlebt hat, spätestens der erste Tag nach Ablauf des Jahres, während dessen keine Nachrichten im Sinne des Abs. 1 mehr eingelangt sind.
+(3) Wurde in einem gerichtlichen Todeserklärungsverfahren als Zeitpunkt des Todes ein früherer Zeitpunkt als der gemäß Abs. 2 anzunehmende Zeitpunkt festgestellt, so gilt der im gerichtlichen Verfahren festgestellte Zeitpunkt als Todestag.
+
+## § 69
+<!-- {"label":"§ 69","id":"NOR12098546","since":"1979-01-01"} -->
+
+**Rückwirkende Herstellung des gesetzlichen Zustandes bei Geldleistungen**
+§ 69. Ergibt sich nachträglich, daß eine Geldleistung bescheidmäßig infolge eines wesentlichen Irrtums über den Sachverhalt oder eines offenkundigen Versehens zu Unrecht abgelehnt, entzogen, eingestellt, zu niedrig bemessen oder zum Ruhen gebracht wurde, so ist mit Wirkung vom Tag der Auswirkung des Irrtums oder Versehens der gesetzliche Zustand herzustellen.
+
+## § 81
+<!-- {"label":"§ 81","id":"NOR12098558","since":"1979-01-01"} -->
+
+**Art der Leistungen**
+§ 81. (1) Die Leistungen der Krankenversicherung werden gewährt als
+- 1. Pflichtleistungen;
+- 2. freiwillige Leistungen.
+(2) Pflichtleistungen sind Leistungen, auf die ein Rechtsanspruch besteht. Die Satzung kann, um eine wirtschaftliche Leistungsgewährung sicherzustellen, bestimmen, für welche Untersuchungen und Behandlungen im Rahmen der Pflichtleistungen eine Bewilligungspflicht besteht.
+(3) Freiwillige Leistungen sind Leistungen, die auf Grund gesetzlicher oder satzungsmäßiger Vorschriften gewährt werden können, ohne daß auf sie ein Rechtsanspruch besteht. Die Satzung kann die Gewährung der freiwilligen Leistungen von der Zurücklegung einer Versicherungszeit beim Versicherungsträger, die mit höchstens zwölf Monaten festgesetzt werden darf, abhängig machen.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR12098561","since":"1979-01-01"} -->
+
+**Sonderregelung für Pensionisten**
+§ 84. Ist der Pensionist (§ 3 Abs. 1), ein mitversicherter Familienangehöriger (§ 10) oder ein Angehöriger des Pensionisten (§ 83) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
+
+## § 88
+<!-- {"label":"§ 88","id":"NOR12098565","since":"1979-01-01"} -->
+
+**2. Unterabschnitt**
+**Leistungen der Krankenversicherung im besonderen**
+**Jugendlichenuntersuchungen**
+§ 88. (1) Der Versicherungsträger hat die bei ihm pflichtversicherten Jugendlichen zwecks Überwachung ihres Gesundheitszustandes jährlich mindestens einmal einer ärztlichen Untersuchung zu unterziehen. Für die Durchführung der Untersuchungen kommen insbesondere Vertragsärzte, Einrichtungen der Vertragsärzte und sonstiger Vertragspartner sowie eigene Einrichtungen in Betracht.
+(2) Als Jugendliche im Sinne des Abs. 1 gelten Personen nach Vollendung des 15. Lebensjahres, soweit sie aber das 15. Lebensjahr vor Beendigung der allgemeinen Schulpflicht vollendet haben, nach dem Ablauf des letzten Schuljahres, alle diese, solange sie das 19. Lebensjahr noch nicht vollendet haben.
+(3) Der Versicherungsträger hat dem Jugendlichen die im Zusammenhang mit der Untersuchung entstehenden Fahrtkosten nach Maßgabe der Bestimmungen des § 103 zu ersetzen.
+(4) Der Bund ersetzt dem Versicherungsträger 50 v. H. der tatsächlich entstandenen, nachgewiesenen Untersuchungskosten gemäß Abs. 1 sowie 60 v. H. des Aufwandes gemäß Abs. 3. Wenn dies der Verwaltungsvereinfachung dient, kann der Ersatz des Bundes durch einen Pauschbetrag abgegolten werden, der vom Bundesminister für soziale Verwaltung unter Bedachtnahme auf die Zahl der vom Versicherungsträger vorzunehmenden Untersuchungen, die durchschnittlichen Kosten der Untersuchungen und die durchschnittliche Höhe der entstehenden Fahrtkosten festzusetzen ist.
+
+## § 154
+<!-- {"label":"§ 154","id":"NOR12098651","since":"1979-01-01"} -->
+
+**Verwaltungshilfe der Träger der Sozialhilfe**
+§ 154. Der Versicherungsträger kann, wenn nicht schon unter Berücksichtigung des ihm bekannten Nettoeinkommens der anzuwendende Richtsatz überschritten wird, zur Feststellung der Ausgleichszulage die Verwaltungshilfe des zuständigen Trägers der Sozialhilfe in Anspruch nehmen. Insbesondere kann der zuständige Träger der Sozialhilfe um die Ermittlung von Sachbezügen ersucht werden.
+
+## § 155
+<!-- {"label":"§ 155","id":"NOR12098652","since":"1979-01-01"} -->
+
+**Verpflichtung zur Anzeige von Änderungen des Nettoeinkommens und des in Betracht kommenden Richtsatzes**
+§ 155. (1) Der Pensionsberechtigte, der eine Ausgleichszulage bezieht, ist verpflichtet, jede Änderung des Nettoeinkommens oder der Umstände, die eine Änderung des Richtsatzes bedingen, dem Versicherungsträger gemäß § 20 anzuzeigen.
+(2) Der Versicherungsträger hat jeden Pensionsberechtigten, der eine Ausgleichszulage bezieht, innerhalb von jeweils drei Jahren mindestens einmal zu einer Meldung seines Nettoeinkommens und seiner Unterhaltsansprüche sowie aller Umstände, die für die Höhe des Richtsatzes maßgebend sind, zu verhalten. Kommt der Pensionsberechtigte der Aufforderung des Versicherungsträgers innerhalb von zwei Monaten nach ihrer Zustellung nicht nach, so hat der Versicherungsträger die Ausgleichszulage mit dem dem Ablauf von weiteren zwei Monaten folgenden Monatsersten zurückzuhalten. Die Ausgleichszulage ist, sofern sie nicht wegzufallen hat, unter Bedachtnahme auf die Bestimmungen des § 153 nachzuzahlen, wenn der Pensionsberechtigte seine Meldepflicht erfüllt oder der Versicherungsträger auf andere Weise von der maßgebenden Sachlage Kenntnis erhalten hat.
+(3) Die Träger der Sozialhilfe haben bezüglich aller Bezieher einer Ausgleichszulage, die sich gewöhnlich in ihrem Zuständigkeitsbereich aufhalten, ihnen bekannt gewordene Änderungen des Nettoeinkommens oder der Umstände, die eine Änderung des Richtsatzes bedingen, dem Versicherungsträger mitzuteilen.
+
+## § 158
+<!-- {"label":"§ 158","id":"NOR12098655","since":"1979-01-01"} -->
+
+**Maßnahmen der Rehabilitation**
+§ 158. (1) Zur Erreichung des im § 157 Abs. 3 angestrebten Zieles dienen die Maßnahmen gemäß den §§ 160 bis 162. Der Versicherungsträger gewährt diese Maßnahmen nach pflichtgemäßem Ermessen unter Berücksichtigung der Neigung, Eignung und der bisherigen Tätigkeit des Behinderten, bei den im § 157 Abs. 1 bezeichneten Pensionsbeziehern auch unter Berücksichtigung des Alters, des Zustandes des Leidens oder Gebrechens sowie der Dauer des Pensionsbezuges, sofern und solange die Erreichung dieses Zieles zu erwarten ist.
+(2) Unter Berücksichtigung der Auslastung der eigenen Einrichtungen kann der Versicherungsträger auch Angehörigen (§ 159) eines Versicherten oder eines Pensionisten oder Beziehern von Waisenpensionen (§ 138), die an einer körperlichen, geistigen oder psychischen Behinderung leiden, Maßnahmen der Rehabilitation gemäß § 160 Abs. 1 Z. 1 und 4 und § 162 gewähren; ihre Gewährung ist an die Voraussetzung geknüpft, daß ohne diese Maßnahmen dem Versicherten (Pensionisten) Auslagen erwachsen würden, die seine wirtschaftlichen Verhältnisse übersteigen.
+
+## § 161
+<!-- {"label":"§ 161","id":"NOR12098658","since":"1979-01-01"} -->
+
+**Berufliche Maßnahmen**
+§ 161. (1) Durch die beruflichen Maßnahmen der Rehabilitation soll der Behinderte in die Lage versetzt werden, seinen früheren oder, wenn dies nicht möglich ist, einen neuen Beruf auszuüben.
+(2) Die beruflichen Maßnahmen der Rehabilitation umfassen insbesondere:
+- 1. die berufliche Ausbildung zur Wiedergewinnung oder Erhöhung der Erwerbsfähigkeit und, insoweit der Behinderte in der Ausübung seines Berufes oder eines Berufes, der ihm zugemutet werden kann, wesentlich beeinträchtigt ist, die Ausbildung für einen neuen Beruf. Die berufliche Ausbildung wird so lange gewährt, als durch sie die Erreichung des angestrebten Zieles (§ 157 Abs. 3) zu erwarten ist;
+- 2. die Gewährung von Darlehen und/oder sonstigen Hilfsmaßnahmen zur Ermöglichung der Fortsetzung der Erwerbstätigkeit;
+- 3. die Hilfe zur Erlangung einer Arbeitsstelle oder einer anderen Erwerbsmöglichkeit.
+
+## § 178
+<!-- {"label":"§ 178","id":"NOR12098675","since":"1979-01-01"} -->
+
+**DRITTER TEIL**
+**Beziehungen der Versicherungsträger zueinander und zu den Trägern der Sozialhilfe; Ersatzleistungen; Schadenersatz und Haftung; Verfahren**
+**ABSCHNITT I**
+**Beziehungen der Versicherungsträger zueinander**
+**1. Unterabschnitt**
+**Ersatzansprüche im Verhältnis zu den Trägern der gesetzlichen Unfallversicherung**
+**Ersatzansprüche des Versicherungsträgers**
+§ 178. Der Versicherungsträger hat gegenüber den Trägern der gesetzlichen Unfallversicherung Anspruch auf den Ersatz des Aufwandes für Leistungen, die aus dem Versicherungsfall der Krankheit ab dem ersten Tag der fünften Woche nach dem Eintritt des Versicherungsfalles von ihm erbracht worden sind, wenn es sich hiebei gleichzeitig um einen Arbeitsunfall oder eine Berufskrankheit im Sinne der Bestimmungen der §§ 175 bis 177 des Allgemeinen Sozialversicherungsgesetzes handelt. Die Träger der Unfallversicherung haben dem Versicherungsträger den jeweiligen Aufwand für die erbrachten Leistungen nach Maßgabe der Bestimmungen des § 180 zu ersetzen.
+
+## § 179
+<!-- {"label":"§ 179","id":"NOR12098676","since":"1979-01-01"} -->
+
+**Ersatzansprüche der Träger der Unfallversicherung**
+§ 179. (1) Der Versicherungsträger hat den Trägern der gesetzlichen Unfallversicherung die Aufwendungen, die diese in den ersten vier Wochen nach dem Eintritt des Versicherungsfalles im Zusammenhang mit einem Arbeitsunfall oder einer Berufskrankheit für Leistungen der Krankenbehandlung des Versicherten erbracht haben, nach Maßgabe der Bestimmungen des § 180 zu ersetzen.
+(2) Hat der Träger der Unfallversicherung Aufwendungen für die Heilbehandlung oder für wiederkehrende Geldleistungen aus der Unfallversicherung gemacht, und stellt sich nachträglich heraus, daß die Krankheit nicht Folge eines Arbeitsunfalles ist, so hat der Versicherungsträger die Aufwendungen zu ersetzen, soweit sie nicht über die Aufwendungen für die entsprechenden Leistungen der Krankenversicherung hinausgehen.
+
+## § 180
+<!-- {"label":"§ 180","id":"NOR12098677","since":"1979-01-01"} -->
+
+**Ausmaß des Ersatzanspruches**
+§ 180. (1) Als Ersatz gemäß den §§ 178 und 179 Abs. 1 ist hinsichtlich der Krankenbehandlung für jeden Kalendertag der Behandlungszeit zu leisten:
+- a) bei einer als Anstaltspflege gewährten Krankenbehandlung (Unfallheilbehandlung) der für den Versicherungsträger jeweils geltende Pflegegebührenersatz sowie die notwendigen Transportkosten zum und vom Krankenhaus;
+- b) bei einer nicht als Anstaltspflege gewährten Krankenbehandlung (Unfallheilbehandlung) ohne Rücksicht auf den Eintritt der Arbeitsunfähigkeit für jeden Kalendertag des Behandlungszeitraumes, soweit jedoch zwischen den einzelnen ärztlichen Behandlungen mehr als 13 Kalendertage liegen, für jeden Behandlungstag ein Betrag in der Höhe von 25 v. H. des 360. Teiles der im § 181 Abs. 1 erster Satz des Allgemeinen Sozialversicherungsgesetzes festgesetzten Bemessungsgrundlage für die gemäß § 8 Abs. 1 Z. 3 lit. a des Allgemeinen Sozialversicherungsgesetzes in der Unfallversicherung Teilversicherten. Eine geschlossene Behandlungszeit, für die die Kosten der nicht als Anstaltspflege gewährten Krankenbehandlung (Unfallheilbehandlung) nach Kalendertagen abzugelten sind, liegt auch dann noch vor, wenn die Behandlung am selben Wochentag der zweiten Woche stattfindet.
+(2) Die gegenseitige Verrechnung der Ersatzansprüche kann auch durch Leistung von Pauschbeträgen auf Grund einer Vereinbarung, die zwischen dem Versicherungsträger und den Trägern der Unfallversicherung abzuschließen ist, durchgeführt werden.
+
+## § 181
+<!-- {"label":"§ 181","id":"NOR12098678","since":"1979-01-01"} -->
+
+**Geltendmachung des Ersatzanspruches**
+§ 181. (1) Findet die gegenseitige Abgeltung der Ersatzansprüche im Wege der Einzelabrechnung statt, so sind diese Ersatzansprüche nach Maßgabe der Bestimmungen des Abs. 2 vom ersatzberechtigten Versicherungsträger jeweils geltend zu machen.
+(2) Der Ersatzanspruch ist ausgeschlossen, wenn er nicht spätestens sechs Monate nach Beendigung der Leistungen bei dem zum Ersatz Verpflichteten geltend gemacht wird. Hat der Ersatzberechtigte ohne sein Verschulden erst nach Ablauf dieser Zeit davon Kenntnis erhalten, daß die Voraussetzungen für einen Ersatzanspruch zutreffen, so kann er noch innerhalb zweier Wochen nach dem Tag, an dem er diese Kenntnis erlangt hat, den Anspruch geltend machen.
+
+## § 182
+<!-- {"label":"§ 182","id":"NOR12098679","since":"1979-01-01"} -->
+
+**2. Unterabschnitt**
+**Sonstige Ersatzansprüche der Versicherungsträger untereinander**
+§ 182. Ersatzansprüche der Versicherungsträger untereinander sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, bei sonstigem Verlust des Anspruches binnen sechs Jahren von dem Tag an, an dem der Versicherungsträger die letzte Leistung erbracht hat, geltend zu machen.
+
+## § 184
+<!-- {"label":"§ 184","id":"NOR12098682","since":"1979-01-01"} -->
+
+**ABSCHNITT II**
+**Beziehungen des Versicherungsträgers zu den Trägern der Sozialhilfe**
+**Pflichten der Träger der Sozialhilfe**
+§ 184. Die gesetzlichen Pflichten der Träger der Sozialhilfe zur Unterstützung Hilfsbedürftiger werden durch dieses Bundesgesetz nicht berührt.
+
+## § 187
+<!-- {"label":"§ 187","id":"NOR12098685","since":"1979-01-01"} -->
+
+**Ersatzleistungen aus der Pensionsversicherung**
+§ 187. Aus den Pensionen gebührt dem Träger der Sozialhilfe Ersatz für jede Leistung der Sozialhilfe im Sinne des § 185, für die nicht schon ein Ersatzanspruch gegenüber einem Träger der Krankenversicherung oder der Unfallversicherung nach den Bestimmungen der §§ 325 und 326 des Allgemeinen Sozialversicherungsgesetzes besteht. Andere Leistungen der Pensionsversicherung als die Pensionen dürfen zur Befriedigung des Ersatzanspruches nicht herangezogen werden.
+
+## § 188
+<!-- {"label":"§ 188","id":"NOR12098686","since":"1979-01-01"} -->
+
+**Abzug von den Geldleistungen**
+§ 188. Der Versicherungsträger hat die Beträge, die er zur Befriedigung der Ersatzansprüche der Träger der Sozialhilfe für erbrachte Geldleistungen (§§ 185 bis 187) aufgewendet hat, von den Geldleistungen der Kranken- bzw. Pensionsversicherung abzuziehen, doch darf der Abzug bei wiederkehrenden Geldleistungen aus der Pensionsversicherung jeweils den halben Betrag der einzelnen fälligen Geldleistung nicht übersteigen. Für den Abzug bedarf es nicht der Zustimmung des Unterstützten.
+
+## § 189
+<!-- {"label":"§ 189","id":"NOR12098687","since":"1979-01-01"} -->
+
+**Frist für die Geltendmachung des Ersatzanspruches**
+§ 189. (1) Der Ersatzanspruch des Trägers der Sozialhilfe für Sachleistungen ist ausgeschlossen, wenn er nicht spätestens sechs Monate nach Ablauf der Leistung der Sozialhilfe beim Versicherungsträger geltend gemacht wird.
+(2) Für Geldleistungen kann der Anspruch auf Ersatz vom Träger der Sozialhilfe nur erhoben werden, wenn
+- 1. die Leistung der Sozialhilfe innerhalb von 14 Tagen nach der Zuerkennung, sofern jedoch der Träger der Sozialhilfe erst später vom Anspruch des Versicherten auf die Geldleistungen nach diesem Bundesgesetz Kenntnis erhält, innerhalb von 14 Tagen nach diesem Zeitpunkt, dem Versicherungsträger angezeigt wird und
+- 2. der Anspruch auf Ersatz spätestens innerhalb von zwei Monaten nach dem Tag geltend gemacht wird, an dem der Träger der Sozialhilfe vom Anfall der Geldleistung durch den Versicherungsträger benachrichtigt worden ist.
+(3) Der Ersatzanspruch des Trägers der Sozialhilfe für Geldleistungen ist für eine Zeit ausgeschlossen, für die eine Geldleistung fällig geworden ist, wenn der Träger der Sozialhilfe nach einer gemäß Abs. 2 Z. 1 erstatteten Anzeige vom Anfall dieser Geldleistung durch den Versicherungsträger benachrichtigt worden ist.
+
+## § 191
+<!-- {"label":"§ 191","id":"NOR12098689","since":"1979-01-01"} -->
+
+**Konkurrenz von Ersatzansprüchen mehrerer Versicherungsträger**
+§ 191. Trifft ein Ersatzanspruch des Versicherungsträgers mit Ersatzansprüchen anderer Träger der Sozialversicherung aus demselben Ereignis zusammen und übersteigen diese Ersatzansprüche zusammen die aus einer bestehenden Haftpflichtversicherung zur Verfügung stehende Versicherungssumme, so sind sie aus dieser unbeschadet der weiteren Haftung des Ersatzpflichtigen im Verhältnis ihrer Ersatzforderungen zu befriedigen. Ein gerichtlich festgestellter Schmerzengeldanspruch geht hiebei den Ersatzansprüchen der Versicherungsträger im Range vor.
+
+## § 192
+<!-- {"label":"§ 192","id":"NOR12098690","since":"1979-01-01"} -->
+
+**Verjährung der Ersatzansprüche**
+§ 192. Für die Verjährung der Ersatzansprüche nach diesem Bundesgesetz gelten die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
+
+## § 215
+<!-- {"label":"§ 215","id":"NOR12098718","since":"1979-01-01"} -->
+
+**ABSCHNITT IV**
+**Vermögensverwaltung**
+**Jahresvoranschlag**
+§ 215. (1) Der Versicherungsträger hat für jedes Geschäftsjahr einen Voranschlag aufzustellen.
+(2) Geschäftsjahr ist das Kalenderjahr.
+
+## § 228
+<!-- {"label":"§ 228","id":"NOR12098733","since":"1979-01-01"} -->
+
+**ABSCHNITT VII**
+**Versicherungsunterlagen**
+**Führung der Versicherungsunterlagen**
+§ 228. (1) Der Versicherungsträger hat für jeden Versicherten, für den er Beiträge zur Pensionsversicherung einhebt, die Versicherungsunterlagen, die zur Feststellung der Leistungen der Pensionsversicherung erforderlich sind, genau aufzuzeichnen, diese Aufzeichnungen durch eine im Verordnungsweg zu bestimmende Frist aufzubewahren und auf Verlangen dem Hauptverband der österreichischen Sozialversicherungsträger bekanntzugeben.
+(2) Der Bundesminister für soziale Verwaltung hat nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger nähere Vorschriften über den Umfang, den Inhalt und die Form der vom Versicherungsträger zu führenden Aufzeichnungen zu erlassen.
+
+## § 234
+<!-- {"label":"§ 234","id":"NOR12098743","since":"1979-01-01"} -->
+
+**Weiterversicherung**
+§ 234. (1) Personen, die am 31. Dezember 1978 auf Grund der bisherigen Vorschriften in der Krankenversicherung freiwillig versichert sind, gelten als freiwillig Versicherte im Sinne des § 8 bzw. des § 9 bzw. des § 10.
+(2) Personen, die am 31. Dezember 1978 auf Grund der bisherigen Vorschriften in der Pensionsversicherung freiwillig versichert sind, gelten als freiwillig Versicherte im Sinne des § 12 mit der Maßgabe, daß in der Selbstversicherung gemäß § 191 des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes die für Dezember 1978 in Geltung gestandene Beitragsgrundlage der Selbstversicherung als letzte Beitragsgrundlage der Pflichtversicherung im Sinne des § 33 Abs. 1 gilt. Der für die Zeit vor dem 1. Jänner 1970 bzw. für die Zeit vor dem 1. Juni 1975 bescheidmäßig zuerkannte Anspruch auf eine laufende Leistung aus einer eigenen Pensionsversicherung gilt nicht als Wegfall der Voraussetzungen für die freiwillige Versicherung; das gleiche gilt hinsichtlich eines für die Zeit vor dem 1. Juni 1975 bescheidmäßig zuerkannten Anspruches auf eine laufende Leistung aus einer eigenen gesetzlichen Pensionsversicherung, ungeachtet dessen gemäß Art. II Abs. 6 der 18. Novelle zum Gewerblichen Selbständigen-Pensionsversicherungsgesetz, BGBl. Nr. 447/1969, das Recht auf Weiterversicherung nach den bisherigen Vorschriften zugestanden ist.
+
+## § 235
+<!-- {"label":"§ 235","id":"NOR12098744","since":"1979-01-01"} -->
+
+**Höherversicherung**
+§ 235. Versicherte, die nach den Bestimmungen des Gewerblichen Selbständigen-Pensionsversicherungsgesetzes Beiträge zur Höherversicherung wirksam entrichtet haben, sind ohne Rücksicht auf ihr Lebensalter berechtigt, Beiträge zur Höherversicherung nach diesem Bundesgesetz zu entrichten. Bei der Anwendung des § 141 sind auch Beiträge zu berücksichtigen, die nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz entrichtet worden sind.
+
+## § 240
+<!-- {"label":"§ 240","id":"NOR12098749","since":"1979-01-01"} -->
+
+**Wanderversicherung**
+§ 240. (1) Die Bestimmungen des § 129 gelten nur für Leistungen, bei denen der Stichtag nach dem 31. Dezember 1978 liegt. Sie gelten nicht für Leistungen aus dem Versicherungsfall des Todes, wenn der Stichtag zwar nach dem 31. Dezember 1978 liegt, aber im Zeitpunkt des Todes ein zu einem Stichtag vor dem 1. Jänner 1979 bescheidmäßig zuerkannter Anspruch auf eine Leistung (Gesamtleistung) aus eigener Pensionsversicherung nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz, dem Allgemeinen Sozialversicherungsgesetz mit Ausnahme des Knappschaftssoldes und der Knappschaftspension oder dem Bauern-Pensionsversicherungsgesetz besteht oder ein solcher Anspruch auf Grund eines vor dem 1. Jänner 1979 eingeleiteten Verfahrens nachträglich für die Zeit bis zum Tode zuerkannt wird; wurden in der Leistung aus eigener Pensionsversicherung, für die der Stichtag nach dem 30. Juni 1958 liegt, vor dem Stichtag liegende Versicherungszeiten nach dem Allgemeinen Sozialversicherungsgesetz und (oder) dem Bauern-Pensionsversicherungsgesetz nicht berücksichtigt, so ist vor Anwendung des § 145 Abs. 1 lit. b oder c die Leistung aus eigener Pensionsversicherung gemäß Abs. 2 neu zu bemessen. Sind bei Eintritt des Versicherungsfalles des Todes Ansprüche auf zwei oder mehrere Leistungen aus eigener Pensionsversicherung gegeben, ist vor Anwendung des § 145 Abs. 1 lit. b oder c Abs. 2 mit der Maßgabe anzuwenden, daß sich die Leistungszuständigkeit nach dem später liegenden Stichtag richtet und die höhere bzw. höchste Bemessungsgrundlage heranzuziehen ist.
+(2) Die Bestimmungen des § 129 Abs. 7 Z. 1, 2 und 5 sind auf Antrag auf jene Leistungen aus der Pensionsversicherung anzuwenden, die am 1. Jänner 1979 gebühren und für die der Stichtag nach dem 30. Juni 1958, aber vor dem 1. Jänner 1979 liegt, wenn vor dem Stichtag liegende Versicherungszeiten nach dem Allgemeinen Sozialversicherungsgesetz und (oder) dem Bauern-Pensionsversicherungsgesetz nicht berücksichtigt wurden. Stichtag für die Neubemessung der Leistung ist der Tag der Antragstellung, wenn sie an einem Monatsersten erfolgt, sonst der der Antragstellung folgende Monaterste. Bei der Neubemessung verbleibt es bei der bisherigen Leistungszuständigkeit und den bisherigen Bemessungsgrundlagen nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz; in der Pensionsversicherung, in der bereits Versicherungsmonate festgestellt worden sind, erfolgt keine Neufeststellung von Versicherungsmonaten; neu festgestellte Versicherungsmonate sind nur insoweit zu berücksichtigen, als sie sich nicht mit bereits festgestellten Versicherungsmonaten decken; ergibt sich bei der Neubemessung ein niedrigerer Betrag als der vorher gebührende, ist dieser weiter zu gewähren. Eine sich aus der Anwendung der Bestimmungen des § 129 Abs. 7 Z. 1, 2 und 5 ergebende Erhöhung gebührt ab 1. Jänner 1979, wenn der Antrag bis zum 31. Dezember 1979 gestellt wird, sonst ab dem auf die Antragstellung folgenden Monatsersten.
+(3) Handelt es sich bei der gemäß Abs. 2 neu festzustellenden Leistung um eine Leistung aus dem Versicherungsfall des Todes und hatte der Verstorbene im Zeitpunkt des Todes einen bescheidmäßig zuerkannten Anspruch auf eine Leistung (Gesamtleistung) aus eigener Pensionsversicherung nach dem Gewerblichen Selbständigen-Pensionsversicherungsgesetz, dem Allgemeinen Sozialversicherungsgesetz oder dem Bauern-Pensionsversicherungsgesetz oder wurde ein solcher Anspruch auf Grund eines vor dem 1. Jänner 1979 eingeleiteten Verfahrens nachträglich für die Zeit bis zum Tode anerkannt, so gelten die Bestimmungen des Abs. 1 für die Neufeststellung der Leistung aus eigener Pensionsversicherung und die Leistungszuständigkeit entsprechend.
+
+## § 241
+<!-- {"label":"§ 241","id":"NOR12098751","since":"1979-01-01"} -->
+
+**Pensionsversicherungsfreies Dienstverhältnis**
+§ 241. Wurde ein Versicherter in ein pensionsversicherungsfreies Dienstverhältnis aufgenommen und liegt der Stichtag im Sinne des § 172 Abs. 7 nach dem 30. Juni 1958, aber vor dem 1. Jänner 1972, und rechnet der Dienstgeber nach den für ihn geltenden Vorschriften Beitragsmonate nach diesem Bundesgesetz für die Begründung des Anspruches auf einen Ruhe(Versorgungs)genuß bedingt oder unbedingt an, so sind dem Versicherten auf seinen Antrag die von ihm entrichteten Beiträge für solche Beitragsmonate, für die ein besonderer Pensionsbeitrag zur Entrichtung vorgeschrieben wurde, aufgewertet mit dem am 1. Jänner 1972 für das Jahr ihrer Entrichtung geltenden Aufwertungsfaktor (§ 47) zu erstatten; dasselbe gilt auch in den Fällen, in denen vor dem 1. Februar 1973 über Anträge gemäß § 308 des Allgemeinen Sozialversicherungsgesetzes in der vor dem 1. Jänner 1972 in Geltung gestandenen Fassung rechtskräftig entschieden worden ist. Die §§ 173 bis 177 gelten entsprechend.
+
+## § 242
+<!-- {"label":"§ 242","id":"NOR12098752","since":"1979-01-01"} -->
+
+**Rehabilitation**
+§ 242. Solange der Versicherungsträger über eigene Einrichtungen nicht verfügt, kann er in Anwendung der Bestimmungen des § 158 Abs. 2 Maßnahmen der Rehabilitation unter Berücksichtigung der Auslastung von Vertragseinrichtungen gewähren.
+
+## § 243
+<!-- {"label":"§ 243","id":"NOR12098753","since":"1979-01-01"} -->
+
+**3. Unterabschnitt**
+**Übergangsbestimmungen zum Dritten Teil**
+**Verfahren**
+§ 243. Ist auf Grund von Übergangsbestimmungen im Bereich der Gewerblichen Selbständigen-Pensionsversicherung der Anspruch auf eine Leistung oder auf Erhöhung einer Leistung von einer Antragstellung abhängig und ist das Recht auf Antragstellung am 31. Dezember 1978 noch nicht erloschen, so ist die in Betracht kommende Übergangsbestimmung auch nach dem 31. Dezember 1978 weiterhin anzuwenden.
+
+## § 244
+<!-- {"label":"§ 244","id":"NOR12098754","since":"1979-01-01"} -->
+
+**4. Unterabschnitt**
+**Übergangsbestimmungen zum Vierten Teil**
+**Verwaltungskörper**
+§ 244. Die am 31. Dezember 1978 im Amt befindlichen Verwaltungskörper haben die Geschäfte solange weiterzuführen, bis die neuen Verwaltungskörper zusammentreten. Die Zeit der Weiterführung der Geschäfte durch die alten Verwaltungskörper zählt auf die fünfjährige Amtsdauer der neuen Verwaltungskörper.
