@@ -12,6 +12,18 @@ language_status: "official"
 
 # Hausbesorgergesetz
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12096137","since":"1985-01-01","amended_by":"BGBl. Nr. 55/1985"} -->
+
+**Geltungsbereich**
+§ 1. (1) Die Vorschriften dieses Bundesgesetzes gelten für das privatrechtliche Dienstverhältnis von Hausbesorgern, soweit Abs. 2 nichts anderes bestimmt.
+(2) Die Vorschriften dieses Bundesgesetzes finden keine Anwendung auf das Dienstverhältnis von Personen, die Dienste eines Hausbesorgers
+- a) in Vertretung eines Hausbesorgers zu verrichten haben (§ 17),
+- b) in einem Hause verrichten, das den Zwecken einer der Gewerbeordnung unterliegenden Tätigkeit dient,
+- c) neben Diensten für den land- oder forstwirtschaftlichen Betrieb des Hauseigentümers gegen Entgelt verrichten,
+- d) in einem Gebäude verrichten, das ausschließlich oder überwiegend unmittelbar Amtszwecken einer Gebietskörperschaft dient, sofern diese Personen in einem Dienstverhältnis zu dieser Gebietskörperschaft stehen,
+- e) in einem Gebäude verrichten, das ausschließlich oder überwiegend Schulzwecken einer Gebietskörperschaft dient, sofern diese Personen in einem Dienstverhältnis zu dieser Gebietskörperschaft stehen.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12096138","since":"1970-07-01"} -->
 
@@ -79,6 +91,12 @@ language_status: "official"
 
 **Materialkostenersatz**
 §8. Als Ersatz für die Kosten der Beschaffung der zu den Reinigungsarbeiten gemäß §4 Abs.1 Z1 lit.a bis d erforderlichen Materialien hat der Landeshauptmann durch Verordnung eine angemessene Vergütung (Materialkostenersatz) in Form eines monatlichen Zuschlages zu dem Entgelt gemäß §7 Abs.5 lit.a und b festzusetzen, den der Hauseigentümer an den Hausbesorger monatlich im nachhinein zu leisten hat. Dieser Zuschlag ist kein Bestandteil des Entgeltes.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12096145","since":"1985-01-01"} -->
+
+Betriebskosten
+§ 9. (Anm.: aufgehoben durch BGBl. Nr. 55/1985).
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12096146","since":"1970-07-01"} -->
