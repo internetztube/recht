@@ -911,28 +911,28 @@ Gehalt
 § 42. (1) Das Gehalt des Staatsanwaltes wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt und beträgt
 ---------------------------------------------------------------------
 in der Gehaltsgruppe
-in der ------------------------------------------------------
-Gehalts- I II III
-stufe ------------------------------------------------------
+in der -------------------------------------------------------
+Gehaltsstufe I II III
+-------------------------------------------------------
 Schilling
 ---------------------------------------------------------------------
-1 20 805 - -
-2 23 251 - -
-3 25 700 - -
-4 28 148 - -
-5 30 595 - -
-6 33 043 - -
-7 35 494 - -
-8 37 940 38 143 -
-9 40 388 40 594 43 614
-10 42 835 43 040 46 062
-11 45 285 45 489 50 959
-12 47 733 47 938 58 304
-13 50 179 52 832 60 751
-14 52 628 57 728 63 200
-15 55 074 62 622 65 646
-16 57 524 65 072 68 095
-Das Gehalt des Leiters der Generalprokuratur beträgt 74 559 S.
+1 21 627 - -
+2 24 169 - -
+3 26 715 - -
+4 29 260 - -
+5 31 804 - -
+6 34 348 - -
+7 36 896 - -
+8 39 439 42 197 -
+9 41 983 44 740 45 337
+10 44 527 47 286 47 881
+11 47 074 49 832 52 972
+12 49 618 52 376 60 607
+13 52 161 54 919 63 151
+14 54 707 60 008 65 696
+15 57 249 65 096 68 239
+16 59 796 67 642 70 785
+Das Gehalt des Leiters der Generalprokuratur beträgt 77 504 S.
 (2) Es haben Anspruch auf ein Gehalt der
 - 1. Gehaltsgruppe I: Staatsanwälte, Erste Stellvertreter des Leiters einer Staatsanwaltschaft, Leiter einer Staatsanwaltschaft;
 - 2. Gehaltsgruppe II: Stellvertreter des Leiters einer Oberstaatsanwaltschaft, Erste Stellvertreter des Leiters einer Oberstaatsanwaltschaft, Leiter einer Oberstaatsanwaltschaft;
@@ -959,11 +959,11 @@ Hundert-
 satz
 1. Staatsanwälte, soweit sie nicht unter Z 2 bis 6
 angeführt sind ......................................... 39,8
-2. a) Leiter einer Staatsanwaltschaft, die nicht unter Z 3
-oder 4 angeführt ist,
+2. a) Leiter einer Staatsanwaltschaft, die nicht
+unter Z 3 oder 4 angeführt ist,
 b) Stellvertreter des Leiters einer
-Oberstaatsanwaltschaft ab dem zweiten Jahr nach dem
-Anfall der Gehaltsstufe 13 .......................... 47,5
+Oberstaatsanwaltschaft ab der
+Gehaltsstufe 13 ..................................... 47,50
 3. a) Leiter einer Staatsanwaltschaft am Sitz eines
 Oberlandesgerichtes, soweit sie nicht unter Z 4
 angeführt ist,
@@ -978,6 +978,13 @@ c) Stellvertreter des Leiters der Generalprokuratur .... 69,4
 6. Leiter der Generalprokuratur ........................... 91,3
 (3) Staatsanwälten der Gehaltsgruppe I, die bei einer Justizbehörde in den Ländern verwendet werden, gebührt - beginnend mit der Gehaltsstufe 13 der Gehaltsgruppe I - ein Zuschlag zu ihrer Dienstzulage im Ausmaß von 10,03% des Gehaltes eines Staatsanwaltes der Gehaltsstufe 1 der Gehaltsgruppe I.
 (4) Staatsanwälten der Gehaltsgruppe III und dem Leiter der Generalprokuratur gebührt zu ihrer Dienstzulage gemäß § 44 Abs. 2 Z 4 lit. c oder Z 5 oder Z 6 ein Zuschlag im Ausmaß von 11% des Gehaltes eines Staatsanwaltes der Gehaltsstufe 13 der Gehaltsgruppe III.
+(5) Folgenden Staatsanwälten gebührt ein Zuschlag zur Dienstzulage gemäß Abs. 2 oder gemäß den Abs. 2 und Abs. 3 in Hundertsätzen des Gehaltes eines Staatsanwaltes der Gehaltsgruppe I, Gehaltsstufe 1:
+Hundertsatz
+1. Leiter einer Staatsanwaltschaft ............. 16,50
+2. Erste Stellvertreter des Leiters einer
+Staatsanwaltschaft, die dauernd im
+erheblichen Ausmaß
+Justizverwaltungsaufgaben wahrnehmen ........ 13,26.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12103420","since":"1988-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
