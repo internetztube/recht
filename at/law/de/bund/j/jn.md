@@ -443,6 +443,13 @@ Wenn nach den darüber bestehenden gesetzlichen Vorschriften die Abhandlung übe
 (1) Welche Gerichte zur Bestellung eines Curators für einzelne Streitsachen oder Geschäfte berufen sind, ist nach den für einzelne Fälle von Curatelen erlassenen besonderen Vorschriften, nach den Bestimmungen des bürgerlichen Rechtes und endlich nach den für das gerichtliche Verfahren geltenden Bestimmungen zu beurtheilen.
 (2) In Ermanglung einer anderweitigen Vorschrift ist für die Bestellung eines Curators das Bezirksgericht zuständig, bei welchem die um die Bestellung eines Curators ansuchende Partei zur Zeit des Ansuchens ihren allgemeinen Gerichtsstand in Streitsachen hat.
 
+## § 113
+<!-- {"label":"§ 113","id":"NOR12020905","since":"1971-07-01","amended_by":"BGBl. Nr. 342/1970"} -->
+
+Legitimation unehelicher Kinder.
+§. 113.
+Sofern bei einer Legitimation unehelicher Kinder das Gericht mitzuwirken hat, ist hiezu, wenn für die zu legitimirende Person bereits ein Vormund oder Curator bestellt ist, die Vormundschafts- oder Curatelbehörde, sonst aber das Bezirksgericht zuständig, bei dem der Vater des zu legitimirenden unehelichen Kindes den allgemeinen Gerichtsstand in Streitsachen hat.
+
 ## § 113a
 <!-- {"label":"§ 113a","id":"NOR12020906","since":"1960-07-01","amended_by":"BGBl. Nr. 58/1960"} -->
 
@@ -460,6 +467,14 @@ Annahme an Kindesstatt.
 - 1. der Annehmende, im Falle der Annahme durch Ehegatten einer von ihnen, und das Wahlkind ihren gewöhnlichen Aufenthalt im Inland haben oder
 - 2. nur eine dieser Personen ihren gewöhnlichen Aufenthalt im Inland hat und überdies entweder die inländische Vormundschafts- oder Pflegschaftsgerichtsbarkeit für das Wahlkind gegeben ist oder keiner der Staaten, denen eine der genannten Personen angehört, in dieser Sache Gerichtsbarkeit für die Annahme an Kindesstatt gewährt.
 (3) Die vorstehenden Bestimmungen gelten für den Widerruf der Bewilligung und die Aufhebung der Wahlkindschaft sinngemäß.
+
+## § 114
+<!-- {"label":"§ 114","id":"NOR12020909","since":"1971-07-01","amended_by":"BGBl. Nr. 342/1970"} -->
+
+Anerkennung der Vaterschaft; vermögensrechtliche
+Ansprüche des unehelichen Kindes
+§ 114. (1) Hat bezüglich der Anerkennung der Vaterschaft zu einem unehelichen Kinde das Gericht mitzuwirken, so ist das Bezirksgericht zuständig, das zur Führung der Vormundschaft über das uneheliche Kind berufen oder vor Erreichung seiner Volljährigkeit berufen gewesen ist. In Ermangelung eines solchen im Inland ist das Bezirksgericht zuständig, in dessen Sprengel der Anerkennende seinen gewöhnlichen Aufenthalt hat. Fehlt auch ein solcher im Inland, ist aber das Kind oder der Anerkennende österreichischer Staatsbürger, so ist das Bezirksgericht Innere Stadt Wien zuständig.
+(2) Das zur Führung der Vormundschaft berufene Bezirksgericht ist auch zur Entscheidung über Unterhaltsansprüche und sonstige dem unehelichen Kinde gesetzlich aus dem Verhältnis zwischen Eltern und Kindern zustehende Ansprüche zuständig, sofern sie im Verfahren außer Streitsachen zu erledigen sind.
 
 ## § 117
 <!-- {"label":"§ 117","id":"NOR12020914","since":"1920-04-02","amended_by":"StGBl. Nr. 116/1920"} -->
