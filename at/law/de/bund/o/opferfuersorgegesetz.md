@@ -141,7 +141,7 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 § 10. Inhabern von Amtsbescheinigungen und Opferausweisen wird auf Ansuchen, soweit und solange die Bedürftigkeit gegeben ist, ein Nachlaß oder eine Ermäßigung von Studien- und Prüfungsgeldern gewährt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12107095","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+<!-- {"label":"§ 11","id":"NOR12108161","since":"1994-01-01","amended_by":"BGBl. Nr. 27/1994"} -->
 
 **Rentenfürsorge.**
 § 11. (1) Gegenstand der Rentenfürsorge sind die Opferrente, die Hinterbliebenenrente, die Unterhaltsrente und die Beihilfe.
@@ -152,7 +152,7 @@ Als Hinterbliebene nach Opfern gelten ferner die in lit. a und b angeführten Pe
 | a) anspruchsberechtigte Opfer | 9 791 S, |
 | b) anspruchsberechtigte Hinterbliebene | 8 783 S, |
 | c) anspruchsberechtigte Opfer, die verheiratet sind oder in Lebensgemeinschaft leben | 12 537 S. |
-Haben beide Ehegatten (Lebensgefährten) Anspruch auf Unterhaltsrente, gebührt Unterhaltsrente nach lit. c nur einem Ehegatten (Lebensgefährten). An die Stelle der angeführten Beträge treten mit Wirkung vom 1. Jänner 1994 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres die unter Bedachtnahme auf die Bestimmungen des § 11a vervielfachten Beträge.
+Haben beide Ehegatten (Lebensgefährten) Anspruch auf Unterhaltsrente, gebührt Unterhaltsrente nach lit. c nur einem Ehegatten (Lebensgefährten). An die Stelle der angeführten Beträge treten mit Wirkung vom 1. Jänner 1994 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres die unter Bedachtnahme auf die Bestimmungen des § 11a vervielfachten bzw. erhöhten Beträge.
 (6) Witwen (Witwer), Lebensgefährtinnen (Lebensgefährten) und Waisen nach Opfern, die unmittelbar vor dem Tod im Bezug einer Opferrente entsprechend einer Minderung der Erwerbsfähigkeit von mindestens 60 vH gestanden sind, erhalten, ohne daß ein Anspruch auf Zuerkennung einer Amtsbescheinigung gegeben ist, Hinterbliebenenrente gemäß Abs. 3 und Unterhaltsrente gemäß Abs. 5.
 (7) Witwen (Witwer), Lebensgefährtinnen (Lebensgefährten) und Waisen nach Inhabern einer Amtsbescheinigung erhalten bei Bedürftigkeit eine Beihilfe im Höchstausmaß des sich gemäß § 36 Abs. 2 zweiter Satz des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152, ergebenden Betrages. Die Beihilfe ist insoweit zu leisten, als das Einkommen der Witwe (des Witwers) oder der Lebensgefährtin (des Lebensgefährten) beziehungweise der Waise das Ausmaß der Unterhaltsrente zuzüglich eines Betrages von zwei Dritteln der Hinterbliebenenrente nicht erreicht. Sie gebührt mindestens im Betrag von 70 S monatlich.
 (8) Für die Leistung der Unterhaltsrente, der Beihilfen und der Zulagen gelten im übrigen die Vorschriften des Abs. 4 sinngemäß.
@@ -163,13 +163,13 @@ Haben beide Ehegatten (Lebensgefährten) Anspruch auf Unterhaltsrente, gebührt 
 (13) Auf die Unterhaltsrente ist jedes Einkommen im Sinne des § 13 des Kriegsopferversorgungsgesetzes 1957 anzurechnen; zum Einkommen zählen auch 30 v. H. des Einkommens des Lebensgefährten. Soweit das Einkommen aus laufenden Monatsbezügen besteht, sind in einzelnen Monaten anfallende Sonderzahlungen nicht als Einkommen zu werten. Gemäß Abs. 2 und 3 zuerkannte Renten sowie Beschädigten- und Hinterbliebenen(Grund)renten nach dem Kriegsopferversorgungsgesetz 1957 sind auf die Unterhaltsrente nicht anzurechnen.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR12106922","since":"1993-01-01","amended_by":"BGBl. Nr. 17/1993"} -->
+<!-- {"label":"§ 11a","id":"NOR12108162","since":"1994-01-01","amended_by":"BGBl. Nr. 27/1994"} -->
 
 **Anpassung von Versorgungsleistungen**
-§ 11a. (1) Der Bundesminister für soziale Verwaltung hat den für den Bereich des Allgemeinen Sozialversicherungsgesetzes 1955, BGBl. Nr. 189, festgesetzten Anpassungsfaktor auch für den Bereich des Opferfürsorgegesetzes mit Verordnung für verbindlich zu erklären. Der aus dem Ausgleichstaxfonds bereitgestellte Betrag (§ 6 Z 5), die Zulage (§ 11 Abs. 2), die Unterhaltsrenten (§ 11 Abs. 5) und das Sterbegeld (§ 12a) sind mit Wirkung vom 1. Jänner eines jeden Jahres mit diesem Anpassungsfaktor zu vervielfachen.
-(2) Die Anpassung ist in der Weise vorzunehmen, daß die im § 12a Abs. 1 angeführten Beträge mit Wirkung vom 1. Jänner 1978, der im § 6 Z 5 angeführte Betrag mit Wirkung vom 1. Jänner 1991, der im § 11 Abs. 2 angeführte Betrag mit Wirkung vom 1. Jänner 1992 und die im § 11 Abs. 5 angeführten Beträge mit Wirkung vom 1. Jänner 1994 mit dem jeweiligen Anpassungsfaktor (Abs. 1) zu vervielfachen und sodann auf volle Schillingbeträge zu runden sind. Mit Wirkung vom 1. Jänner der folgenden Jahre ist der Vervielfachung der für das jeweils vorangegangene Jahr ermittelte Betrag zugrunde zu legen.
-(3) Der Bundesminister für soziale Verwaltung hat die sich aus Abs. 2 ergebenden Beträge für jedes Jahr durch Verordnung festzustellen.
-(4) Der für das Kalenderjahr 1990 gemäß Abs. 1 festgesetzte Anpassungsfaktor ist um 0,01 zu erhöhen; die mit dem erhöhten Anpassungsfaktor vervielfachten Beträge sind mit Wirkung vom 1. Jänner 1991 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres der Anpassung zugrunde zu legen.
+§ 11a. (1) Der Bundesminister für Arbeit und Soziales hat den für den Bereich des ASVG festgesetzten Anpassungsfaktor auch für den Bereich des Opferfürsorgegesetzes mit Verordnung für verbindlich zu erklären. Der aus dem Ausgleichstaxfonds bereitgestellte Betrag (§ 6 Z 5), die Zulage (§ 11 Abs. 2) und das Sterbegeld (§ 12a) sind mit Wirkung vom 1. Jänner eines jeden Jahres mit diesem Anpassungsfaktor zu vervielfachen.
+(2) Die Regelung des Abs. 1 gilt auch für die Unterhaltsrenten (§ 11 Abs. 5), sofern keine über die Vervielfachung mit dem Anpassungsfaktor hinausgehende Erhöhung des Richtsatzes gemäß § 293 Abs. 1 lit. a ASVG stattfindet. Erfolgt eine derartige besondere Erhöhung des Richtsatzes, sind die Unterhaltsrenten gemäß § 11 Abs. 5 lit. a und b um den Betrag zu erhöhen, um den der Richtsatz gemäß § 293 Abs. 1 lit. a sublit. bb ASVG erhöht wird und die Unterhaltsrente gemäß § 11 Abs. 5 lit. c um den Betrag, um den der Richtsatz gemäß § 293 Abs. 1 lit. a sublit. aa ASVG erhöht wird.
+(3) Die Anpassung ist in der Weise vorzunehmen, daß die im § 12a Abs. 1 angeführten Beträge mit Wirkung vom 1. Jänner 1978, der im § 6 Z 5 angeführte Betrag mit Wirkung vom 1. Jänner 1991, der im § 11 Abs. 2 angeführte Betrag mit Wirkung vom 1. Jänner 1992 und die im § 11 Abs. 5 angeführten Beträge mit Wirkung vom 1. Jänner 1994 gemäß Abs. 1 und 2 zu vervielfachen bzw. zu erhöhen und auf volle Schillingbeträge zu runden sind. Mit Wirkung vom 1. Jänner der folgenden Jahre ist der Erhöhung der für das jeweils vorangegangene Jahr ermittelte Betrag zugrunde zu legen.
+(4) Der Bundesminister für Arbeit und Soziales hat die sich aus Abs. 3 ergebenden Beträge für jedes Jahr durch Verordnung festzustellen. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden.
 
 ## § 11b
 <!-- {"label":"§ 11b","id":"NOR12105770","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
