@@ -70,6 +70,13 @@ Sonderbestimmungen für Arbeitnehmer in Betrieben des
 (3) Für Arbeitnehmer, deren Arbeitsleistung Warte- und Bereitschaftszeiten einschließt, können durch Kollektivvertrag abweichend von den §§ 2 und 3 besondere Regelungen über das Ausmaß der Wochenarbeitsleistung, über die Bewertung der Warte- und Bereitschaftszeiten als Arbeitszeit sowie über die Art und Höhe der Abgeltung dieser Zeiten getroffen werden.
 (4) Durch Kollektivvertrag kann eine von den §§ 11 und 12 abweichende Regelung zugelassen werden, wenn es im Interesse der Arbeitnehmer des Betriebes gelegen oder aus betrieblichen Gründen notwendig ist.
 
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR12095935","since":"1975-01-06","amended_by":"BGBl. Nr. 2/1975"} -->
+
+Sonderbestimmungen für bestimmte Arbeitnehmer in öffentlichen
+Apotheken und Anstaltsapotheken
+§ 19a. Für Arbeitnehmer, die als angestellte Apothekenleiter oder als pharmazeutische Fachkräfte in öffentlichen Apotheken und Anstaltsapotheken beschäftigt sind und deren Arbeitsleistung Bereitschaftszeiten einschließt, können durch Kollektivvertrag abweichend von den §§ 2, 3, 5 Abs. 1, 7 und 12 besondere Regelungen über das Ausmaß der Wochenarbeitsleistung, über die Verlängerung der Arbeitszeit bei Vorliegen eines erhöhten Arbeitsbedarfes, über die Bewertung von Bereitschaftszeiten als Arbeitszeit, über Ruhezeiten sowie über die Art und Höhe der Abgeltung dieser Zeiten getroffen werden.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12095940","since":"1970-01-05"} -->
 
@@ -141,3 +148,15 @@ S. 415/1944.
 
 **Außerkrafttreten von Ausnahmegenehmigungen**
 § 31. Bescheide, die auf Grund von durch dieses Bundesgesetz außer Kraft gesetzten Arbeitszeitvorschriften erlassen wurden, verlieren spätestens mit dem Ablauf von drei Monaten nach dem Inkrafttreten dieses Bundesgesetzes ihre Wirksamkeit.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12095951","since":"1975-01-06"} -->
+
+Weitergelten von Arbeitnehmerschutzvorschriften
+§ 32. (1) Soweit § 33 Abs. 2 Z 4 des Bundesgesetzes über die Beschäftigung von Kindern und Jugendlichen, BGBl. Nr. 146/1948, nicht anderes bestimmt, bleiben die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes geltenden Bestimmungen der
+- a) Glashüttenverordnung vom 23. Dezember 1938, Deutsches RGBl. I
+S. 1961 (GBl. f. d. LÖ. Nr. 1003/1939), in der Fassung der Verordnung vom 13. September 1940, Deutsches RGBl. I S. 1246,
+- b) Verordnung über die Herstellung, Verpackung, Lagerung und Einfuhr von Thomasmehl vom 30. Jänner 1931, Deutsches RGBl. I
+S. 17, in der Fassung der Verordnung vom 30. September 1931, Deutsches RGBl. I S. 525 (GBl. f. d. LÖ. Nr. 1436/1939), als Bundesgesetze vorläufig in Geltung.
+Die unter lit a und lit b genannten Vorschriften treten je mit dem Zeitpunkt außer Kraft, zu dem die darin geregelten Angelegenheiten auf Grund bestehender bundesgesetzlicher Vorschriften durch Verordnung geregelt werden. Die betreffenden Verordnungen haben das Außerkrafttreten der unter lit a und lit b bezeichneten Vorschriften festzustellen.
+(2) Die Bestimmungen der Nr. 54 erster bis dritter Satz der Ausführungsverordnung zur Arbeitszeitordnung vom 12. Dezember 1938, Deutsches RGBl. I S. 1799 (GBl. f. d. LÖ. Nr. 667/1939), bleiben als Bundesgesetz bis zu dem Zeitpunkt vorläufig in Geltung, in dem die betreffende Angelegenheit durch Verordnung gemäß § 17 Abs. 3 dieses Bundesgesetzes geregelt worden ist. Diese Verordnung hat das Außerkrafttreten der angeführten Bestimmungen der Nr. 54 der Ausführungsverordnung festzustellen.
