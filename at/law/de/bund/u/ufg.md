@@ -260,7 +260,7 @@ II. Abschnitt:
 <!-- {"label":"§ 21","id":"NOR40028830","since":"2002-01-01","amended_by":"BGBl. I Nr. 47/2002"} -->
 
 **Forschung**
-§ 21. Forschungsvorhaben, die den Zwecken der Siedlungswasserwirtschaft dienen, können ganz oder teilweise aus den Mitteln nach § 6 Abs. 1 Z 1 finanziert werden. Hierbei sind §§ 10 bis 13 des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981 in der jeweils geltenden Fassung, anzuwenden. Hiefür dürfen jährlich höchstens 20 Millionen Schilling zur Verfügung gestellt werden. Aus diesen Mitteln können auch Beträge für Zwecke der Dokumentation von Forschungsergebnissen bereitgestellt werden.
+§ 21. Bei Forschungsvorhaben, die den Zwecken der Siedlungswasserwirtschaft dienen, sind §§ 10 bis 13 des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981 in der jeweils geltenden Fassung, anzuwenden. Hiefür dürfen jährlich höchstens 1,454 Millionen € zur Verfügung gestellt werden. Aus diesen Mitteln können auch Beträge für Zwecke der Dokumentation von Forschungsergebnissen bereitgestellt werden.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12136491","since":"1993-04-01"} -->
