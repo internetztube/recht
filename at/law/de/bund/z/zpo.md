@@ -421,6 +421,13 @@ Wenn das Verhalten einer der mit der Ausführung der Zustellung beauftragten Per
 (1) Hat eine Partei für einen Rechtsstreit Processvollmacht ertheilt, so haben bis zur Aufhebung der Processvollmacht (§. 36) alle diesen Rechtsstreit betreffenden Zustellungen an den namhaft gemachten Bevollmächtigten zu geschehen.
 (2) In Rechtssachen, die sich auf den Betrieb des Handelsgewerbes einer Person beziehen, kann die Zustellung für den Principal an den Procuristen geschehen.
 
+## § 113
+<!-- {"label":"§ 113","id":"NOR12020246","since":"1919-03-01"} -->
+
+§. 113.
+(1) So lange sich ein Rechtsanwalt nicht mit Zustimmung des gegnerischen Rechtsanwalts zur Besorgung der Zustellung bei Gericht bereit erklärt hat, sind die in der betreffenden Streitsache vorkommenden Zustellungen von amtswegen zu vollziehen.
+(2) Die durch Zustellung zwischen Rechtsanwälten im Vergleiche zur sonstigen Zustellung von amtswegen etwa erwachsenden Mehrkosten hat die Partei, deren Rechtsanwalt sich zur Besorgung der Zustellung erboten hat, und zwar ohne Anspruch auf Rückersatz zu tragen.
+
 ## § 116
 <!-- {"label":"§ 116","id":"NOR12020249","since":"1898-01-01"} -->
 
