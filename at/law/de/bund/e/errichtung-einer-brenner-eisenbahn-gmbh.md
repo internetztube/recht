@@ -41,12 +41,15 @@ im Falle der Ermächtigung zum Bau überdies
 ## § 3b
 <!-- {"label":"§ 3b","id":"NOR40054194","since":"2005-01-01","amended_by":"BGBl. I Nr. 87/2004"} -->
 
-§ 3b. Vor Erlassung von Verordnungen nach § 3 oder § 3a hat die Gesellschaft die Art, den Umfang sowie die Kosten- und Zeitpläne der Vorhaben glaubhaft zu machen.
+**Besonderes internationales Interesse**
+§ 3b. Im Hinblick auf das besondere internationale Interesse am Ausbau des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben ist auf die Möglichkeiten der Kostenbeteiligung eines Dritten (Public-Private-Partnership-Modell, Querfinanzierung Straße – Schiene) und der Bereitstellung von Gemeinschaftszuschüssen nach der Verordnung (EG) Nr. 2236/95 über die Grundregeln für die Gewährung von Gemeinschaftszuschüssen für transeuropäische Netze (ABl. Nr. L 228 vom 18. 9. 1995 S 1) insbesondere hinsichtlich grenzüberschreitender Projekte besonders Bedacht zu nehmen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40054195","since":"2005-01-01","amended_by":"BGBl. I Nr. 87/2004"} -->
 
-§ 4. Der Bund hat der Gesellschaft die Kosten der Planung und des Baues für die ihr nach § 3 übertragene Strecke bzw. übertragenen Streckenteile sowie den daraus erwachsenden Personal- und Sachaufwand einschließlich Kosten für die Nutzung und den Erwerb von Grundflächen nach § 6 zu ersetzen, soweit diese Kosten nicht von Dritten getragen werden. Die Gesellschaft hat hierzu im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr und dem Bundesminister für Finanzen einen jährlichen Finanzplan zu erstellen. Auf die Kosten sind der Gesellschaft die notwendigen Vorschüsse zu leisten.
+**Überwachung vertraglicher Verpflichtungen**
+§ 4. Der Bundesminister für Verkehr, Innovation und Technologie oder die von ihm betraute
+Schieneninfrastruktur-Dienstleistungsgesellschaft mbH hat die Einhaltung der von der Gesellschaft übernommenen vertraglichen Verpflichtungen für die Planung und den Bau des Hochleistungsstreckenteiles Staatsgrenze bei Kufstein-Innsbruck oder von Teilen desselben zu überwachen und die finanzielle Abwicklung der Zuschussverträge zu besorgen. Die hiezu erforderlichen Voraussetzungen, insbesondere die Vorlage der laufenden Tätigkeitsberichte einschließlich der Planerfüllung hinsichtlich Zeit und Kosten, ist in den Verträgen zu regeln.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40054196","since":"2004-07-28","amended_by":"BGBl. I Nr. 87/2004"} -->
