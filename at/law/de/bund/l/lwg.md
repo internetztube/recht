@@ -30,9 +30,9 @@ language_status: "official"
 - 7. für die Land- und Forstwirtschaft EU-Kofinanzierungsmöglichkeiten umfassend auszuschöpfen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12138683","since":"1995-05-05","amended_by":"BGBl. Nr. 298/1995"} -->
+<!-- {"label":"§ 2","id":"NOR12139788","since":"1996-08-01","amended_by":"BGBl. Nr. 420/1996"} -->
 
-Arten der Förderung und Maßnahmen
+**Arten der Förderung und Maßnahmen**
 § 2. (1) Als Arten der Förderung im Rahmen dieses Bundesgesetzes kommen in Betracht:
 - 1. Direktzahlungen,
 - 2. Zinsenzuschüsse,
@@ -46,6 +46,13 @@ Arten der Förderung und Maßnahmen
 - 6. Maßnahmen zur land- und forstwirtschaftlichen Investitionsförderung.
 (3) Der Bundesminister für Land- und Forstwirtschaft hat nach Maßgabe der haushaltsrechtlichen Vorschriften nähere Bestimmungen über die Abwicklung der Förderungen zu erlassen.
 (4) Der Bundesminister für Land- und Forstwirtschaft hat für die Gewährung von ausschließlich national finanzierten betrieblichen Förderungsmaßnahmen durch Verordnung bis 31. Dezember 1995 die ökologischen Mindestkriterien festzulegen.
+(5) (Verfassungsbestimmung) Die Gewährung von Förderungen auf Grund von privatwirtschaftlichen Vereinbarungen im Rahmen von Maßnahmen gemäß der Sonderrichtlinie für das Österreichische Programm zur Förderung einer umweltgerechten, extensiven und den natürlichen Lebensraum schützenden Landwirtschaft erfolgt nach Maßgabe nachstehender Festlegungen:
+- 1. Fruchtfolgestabilisierung:
+Die in der Sonderrichtlinie genannten Prämien werden gewährt zu 100% für die je Begrünungsstufe festgelegte Mindestbegrünungsfläche sowie zu 50% für die übrige Ackerfläche des Betriebes. Für eine Fläche, die gemäß Verordnung (EWG) Nr. 1765/92 des Rates zur Einführung einer Stützungsregelung für Erzeuger bestimmter landwirtschaftlicher Kulturpflanzen im Rahmen des Mehrfachantrages, der dem jeweiligen Antrag auf Fruchtfolgestabilisierung folgt, als Stillegungsfläche beantragt wird, wird in keinem Fall eine Prämie gewährt; war diese Fläche jedoch gemäß den Erfordernissen der Fruchtfolgestabilisierung im vorangegangenen Zeitraum desselben Getreidewirtschaftsjahres begrünt, wird sie jedoch zur Ermittlung der Begrünungsstufe herangezogen;
+- 2. Elementarförderung:
+Die Prämie für Ackerflächen abzüglich jener Fläche, die gemäß Verordnung (EWG) Nr. 1765/92 des Rates zur Einführung einer Stützungsregelung für Erzeuger bestimmter landwirtschaftlicher Kulturpflanzen im laufenden Getreidewirtschaftsjahr stillgelegt ist, beträgt bis zu einem Flächenausmaß bis zu 100 Hektar 500 S je Hektar, für das 100 Hektar übersteigende Ausmaß bis zu einem Ausmaß von 300 Hektar 450 S je Hektar, für das 300 Hektar übersteigende Ausmaß 400 S je Hektar;
+- 3. Maßnahmen, die nicht im gesamten Bundesgebiet angeboten werden müssen:
+Stellt das Land für Maßnahmen, die nicht im gesamten Bundesgebiet angeboten werden müssen, weniger Landesmittel zur Verfügung, als es zur Wahrung des Finanzierungsverhältnisses gemäß § 3 unter Berücksichtigung des vereinbarten Förderungsausmaßes erforderlich wäre, verringert sich das vereinbarte Förderungsausmaß durch entsprechende Absenkung des Anteils an Bundesmitteln einschließlich allfälliger EU-Mittel bis zur Erreichung des Finanzierungsverhältnisses gemäß § 3. Das Ausmaß der Reduzierung der Landesmittel darf hiebei 20% nicht überschreiten.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12138684","since":"1995-01-01","amended_by":"BGBl. Nr. 298/1995"} -->
@@ -105,13 +112,14 @@ Aufgaben der Kommission
 (3) (Anm.: aufgehoben durch BGBl. Nr. 298/1995)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12138688","since":"1995-01-01","amended_by":"BGBl. Nr. 298/1995"} -->
+<!-- {"label":"§ 9","id":"NOR12139789","since":"1996-08-01","amended_by":"BGBl. Nr. 420/1996"} -->
 
 Berichte des Bundesministers für Land- und
 Forstwirtschaft und deren Gliederung
 § 9. (1) Der Bundesminister für Land- und Forstwirtschaft hat der Bundesregierung bis 15. September eines jeden Jahres einen Bericht vorzulegen, der die Entwicklung und wirtschaftliche Lage der Landwirtschaft im abgelaufenen Kalenderjahr sowie die unter Berücksichtigung allfälliger Empfehlungen gemäß § 8 Abs. 1 Z 1 im folgenden Kalenderjahr erforderlichen Maßnahmen enthält (Grüner Bericht).
 (2) Die Bundesregierung hat auf Grund des Grünen Berichtes spätestens gleichzeitig mit dem Voranschlag der Einnahmen und Ausgaben des Bundes für das folgende Finanzjahr (Art. 51 Abs. 1 B-VG) dem Nationalrat einen „Bericht über die wirtschaftliche Lage der Landwirtschaft und der im folgenden Jahr zu treffenden Maßnahmen'' vorzulegen.
 (3) Der Grüne Bericht hat die wirtschaftliche Lage der Landwirtschaft im abgelaufenen Kalenderjahr, gegliedert nach Betriebsgrößen, Betriebsformen und Produktionsgebieten, unter besonderer Berücksichtigung von sozioökonomischen Betriebskategorien und von Bergbauernbetrieben und von Betrieben in benachteiligten förderungswürdigen Gebieten festzustellen. Weiter hat der Grüne Bericht insbesondere die Stellung der Landwirtschaft innerhalb der österreichischen Volkswirtschaft, die internationalen agrarwirtschaftlichen Rahmenbedingungen, die Entwicklung des agrarischen Außenhandels und die landwirtschaftliche Produktion zu behandeln. Dabei sind auch die Auswirkungen der durchgeführten Förderungsmaßnahmen darzustellen.
+(3a) Der Bundesminister für Land- und Forstwirtschaft hat jährlich für jede von der AMA für das Berichtsjahr durchgeführte Förderungsmaßnahme - unabhängig ob diese aus EU-Mitteln oder nationalen Mitteln finanziert wird - sowie für alle von ihr für das Berichtsjahr durchgeführten Förderungsmaßnahmen insgesamt sowohl für das gesamte Bundesgebiet als auch getrennt für jedes einzelne Land aggregierte Daten über die Förderungsmaßnahmen zu veröffentlichen, die jedenfalls folgende Angaben enthalten müssen: Anzahl der Förderungsfälle, Verteilung der Förderungsfälle auf Förderungsklassen jeweils in Stufen zu hunderttausend Schilling, ausbezahlte Förderungen je Förderungsklasse, prozentuelle Verteilung der Förderungsfälle auf die Förderungsklassen und durchschnittlicher Förderungsbetrag je Förderungsklasse.
 (4) Für den Grünen Bericht können alle hiezu geeigneten agrarökonomischen und statistischen Unterlagen herangezogen werden. Insbesondere sind Buchführungsergebnisse einer ausreichenden Anzahl landwirtschaftlicher Betriebe in repräsentativer Auswahl und Gruppierung zusammenzustellen und auszuwerten; dabei ist die Anzahl von 2 000 Erhebungsbetrieben nach Möglichkeit nicht zu unterschreiten. Hiezu kann eine für Belange der landwirtschaftlichen Buchführung hinreichend ausgestattete Institution beauftragt werden. Die Mitwirkung der landwirtschaftlichen Betriebe ist freiwillig.
 (5) Daten, die einzelne landwirtschaftliche Betriebe betreffen und die gemäß Abs. 5 oder anläßlich der Beratung ermittelt oder verarbeitet worden sind, dürfen ohne die ausdrückliche und schriftliche Zustimmung der Betroffenen für andere als die in Abs. 5 genannten Zwecke oder Zwecke der Beratung der Betroffenen nicht verwendet werden.
 (6) Der Bundesminister für Land- und Forstwirtschaft ist ermächtigt, anonymisierte einzelbetriebliche Buchführungsergebnisse eines Landes dem betreffenden Land für Zwecke der Feststellung der wirtschaftlichen Lage der Landwirtschaft dieses Landes gegen angemessene Vergütung zur Verfügung zu stellen. Die Höhe dieser Vergütung ist durch den Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen.
