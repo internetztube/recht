@@ -76,25 +76,28 @@ language_status: "official"
 § 7. Wird die Unternehmerprüfung bei Meisterprüfungen oder bei sonstigen Befähigungsprüfungen als Prüfungsteil durchgeführt, so ist auf dessen Durchführung § 3 anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12092140","since":"1999-07-01","amended_by":"BGBl. II Nr. 210/1999"} -->
+<!-- {"label":"§ 8","id":"NOR40050716","since":"2004-04-01","amended_by":"BGBl. II Nr. 114/2004"} -->
 
-Entfall des Prüfungsteiles Unternehmerprüfung
+**Entfall des Prüfungsteiles Unternehmerprüfung**
 § 8. (1) Der Prüfungsteil Unternehmerprüfung entfällt, wenn der Prüfungswerber durch Zeugnisse nachweist, daß er
 - 1. die Unternehmerprüfung als Einzelprüfung bereits erfolgreich abgelegt hat oder
-- 2. den Prüfungsteil Unternehmerprüfung im Rahmen einer Meisterprüfung oder einer Prüfung zum Nachweis der Befähigung für ein gebundenes Gewerbe bestanden hat oder
-- 3. im Rahmen einer Meisterprüfung den kaufmännisch-rechtskundlichen Teil bestanden hat oder
-- 4. bis zum Ablauf des 30. Juni 1993 im Rahmen der Erbringung des Befähigungsnachweises für ein konzessioniertes Gewerbe oder bis zum Ablauf des 30. Juni 1993 oder nach diesem Zeitpunkt im Rahmen der Erbringung des Befähigungsnachweises für ein gebundenes Gewerbe auf andere Art als durch die erfolgreiche Ablegung des Prüfungsteiles Unternehmerprüfung unternehmerische Kenntnisse in vergleichbarem Umfang nachgewiesen hat oder
+- 2. den Prüfungsteil Unternehmerprüfung im Rahmen einer Meisterprüfung oder einer Prüfung zum Nachweis der Befähigung für ein gebundenes Gewerbe oder für ein reglementiertes Gewerbe bestanden hat oder
+- 3. im Rahmen einer Meisterprüfung für ein Handwerk den kaufmännisch-rechtskundlichen Teil bestanden hat oder eine dem land- und forstwirtschaftlichen Berufsausbildungsgesetz entsprechende Meisterprüfung abgelegt hat oder
+- 4. bis zum Ablauf des 30. Juni 1993 im Rahmen der Erbringung des Befähigungsnachweises für ein konzessioniertes Gewerbe oder bis zum Ablauf des 30. Juni 1993 oder nach diesem Zeitpunkt im Rahmen der Erbringung des Befähigungsnachweises für ein gebundenes Gewerbe oder für ein nicht als Handwerk eingestuftes reglementiertes Gewerbe oder ein konzessioniertes Verkehrsgewerbe auf andere Art als durch die erfolgreiche Ablegung des Prüfungsteiles Unternehmerprüfung unternehmerische Kenntnisse in vergleichbarem Umfang nachgewiesen hat oder
 - 5. die Lehrabschlußprüfung in einem kaufmännischen Lehrberuf erfolgreich abgelegt hat oder
 - 6. eine ununterbrochene dreijährige Tätigkeit als Selbständiger oder in kaufmännisch leitender Stellung in einem Unternehmen absolviert hat.
 (2) Weiters entfällt der Prüfungsteil Unternehmerprüfung, wenn der Prüfungswerber durch Zeugnisse den erfolgreichen Abschluß einer der im folgenden genannten Schulen nachweist:
 - 1. Handelsakademie sowie deren Sonderformen gemäß § 75 Abs. 1 lit. a bis c und Abs. 3 des Schulorganisationsgesetzes,
 - 2. Höhere Lehranstalt für wirtschaftliche Berufe und deren Sonderformen gemäß § 77 Abs. 1 lit. a bis c des Schulorganisationsgesetzes,
-- 3. nicht unter eine andere Ziffer dieses Absatzes fallende berufsbildende höhere Schulen, sofern nachgewiesen wird, daß Unterricht im Ausmaß von mindestens 160 Unterrichtseinheiten in den Themenbereichen erteilt wurde, die Gegenstand der Unternehmerprüfung sind,
+- 2a. Höhere technische und gewerbliche Lehranstalten sowie deren Sonderformen gemäß § 73 Abs. 1 lit.a bis c des Schulorganisationsgesetzes,
+- 3. nicht unter eine andere Ziffer dieses Absatzes fallende berufsbildende höhere Schulen einschließlich der höheren land- und forstwirtschaftlichen Lehranstalten gemäß dem land- und forstwirtschaftlichen Bundesschulgesetz, sofern nachgewiesen wird, dass Unterricht im Ausmaß von mindestens 160 Unterrichtseinheiten in den Themenbereichen erteilt wurde, die Gegenstand der Unternehmerprüfung sind,
 - 4. dem Schulorganisationsgesetz unterliegende Speziallehrgänge, sofern durch Zeugnis nachgewiesen wird, daß Unterricht im Ausmaß von mindestens 160 Unterrichtseinheiten in den Themenbereichen erteilt wurde, die Gegenstand der Unternehmerprüfung sind,
 - 5. dreijährige Handelsschule oder eine mindestens dreijährige Privatschule mit Öffentlichkeitsrecht, in der eine der Handelsschule entsprechende betriebswirtschaftlich kaufmännische Ausbildung vermittelt wird,
 - 6. dreijährige Fachschule für wirtschaftliche Berufe,
 - 7. Hotelfachschule, Gastgewerbefachschule, Tourismusfachschule und Hotelfachlehrgang für Erwachsene der Salzburger Tourismusschulen Bischofshofen,
-- 8. nicht unter eine andere Ziffer dieses Absatzes fallende mindestens dreijährige berufsbildende mittlere Schulen, sofern durch Zeugnis nachgewiesen wird, daß Unterricht im Ausmaß von mindestens 160 Unterrichtseinheiten in den Themenbereichen erteilt wurde, die Gegenstand der Unternehmerprüfung sind,
+- 7a. mindestens dreijährige gewerbliche, technische und kunstgewerbliche Fachschulen,
+- 8. nicht unter eine andere Ziffer dieses Absatzes fallende mindestens dreijährige berufsbildende mittlere Schulen einschließlich der mindestens dreijährigen land- und forstwirtschaftlichen Fachschulen, sofern nachgewiesen wird, dass Unterricht im Ausmaß von mindestens
+160 Unterrichtseinheiten in den Themenbereichen erteilt wurde, die Gegenstand der Unternehmerprüfung sind,
 - 9. Werkmeisterschulen oder Bauhandwerkerschulen, sofern durch Zeugnis nachgewiesen wird, daß Unterricht im Ausmaß von mindestens 160 Unterrichtseinheiten in den Themenbereichen erteilt wurde, die Gegenstand der Unternehmerprüfung sind oder ein Zusatzlehrgang im Ausmaß von mindestens 80 Stunden erfolgreich besucht wurde, in dem die zur selbständigen Ausübung eines Gewerbes notwendigen unternehmerischen Kenntnisse vermittelt werden,
 - 10. Fachakademie, sofern durch Zeugnis nachgewiesen wird, daß Unterricht im Ausmaß von mindestens 160 Unterrichtseinheiten in den Themenbereichen erteilt wurde, die Gegenstand der Unternehmerprüfung sind,
 - 11. Meisterschule oder Meisterklasse, sofern durch Zeugnis nachgewiesen wird, daß Unterricht im Ausmaß von mindestens 160 Unterrichtseinheiten in den Themenbereichen erteilt wurde, die Gegenstand der Unternehmerprüfung sind,
@@ -113,6 +116,12 @@ Entfall des Prüfungsteiles Unternehmerprüfung
 - 10. ingenieurwissenschaftliche oder naturwissenschaftliche Studienrichtungen, sofern durch Zeugnis nachgewiesen wird, daß Lehrinhalte im Ausmaß von mindestens 160 Unterrichtseinheiten in den Themenbereichen vermittelt wurden, die Gegenstand der Unternehmerprüfung sind,
 - 11. Universitätslehrgänge und Lehrgänge universitären Charakters, sofern durch Zeugnis nachgewiesen wird, daß Lehrinhalte im Ausmaß von mindestens 160 Unterrichtseinheiten in den Themenbereichen vermittelt wurden, die Gegenstand der Unternehmerprüfung sind.
 (5) Weiters entfällt der Prüfungsteil Unternehmerprüfung, wenn der Prüfungswerber durch Zeugnisse nachweist, daß er einen Fachhochschul-Studiengang erfolgreich abgeschlossen hat, in dem Lehrinhalte im Ausmaß von mindestens 160 Unterrichtseinheiten in den Themenbereichen vermittelt wurden, die Gegenstand der Unternehmerprüfung sind.
+
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR40050717","since":"2004-04-01","amended_by":"BGBl. II Nr. 114/2004"} -->
+
+**Unternehmerführerschein**
+§ 8a. Die Unternehmerprüfung entfällt weiters, wenn der Prüfungswerber nachweist, dass er den Unternehmerführerschein der Wirtschaftskammer Österreich erfolgreich absolviert hat.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40050718","since":"2004-03-06","amended_by":"BGBl. II Nr. 114/2004"} -->
