@@ -734,9 +734,9 @@ Dienstzulage.
 § 68. Den Richtern und Richteramtsanwärtern gebührt eine ruhegenußfähige Dienstzulage, mit der alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten werden. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft. Die Hälfte der Dienstzulage gilt als Abgeltung für zeitliche Mehrleistungen.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR12103666","since":"1988-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 68a","id":"NOR12104904","since":"1990-07-01","amended_by":"BGBl. Nr. 330/1990"} -->
 
-§ 68a. Die Dienstzulage beträgt in Hundertsätzen des Gehaltes eines Richters der Gehaltsgruppe I, Gehaltsstufe 1:
+§ 68a. (1) Die Dienstzulage beträgt in Hundertsätzen des Gehaltes eines Richters der Gehaltsgruppe I, Gehaltsstufe 1:
 Hundert-
 satz
 1. Richteramtsanwärter ohne Prüfung ....................... 6,1
@@ -757,6 +757,7 @@ c) Richter der Gehaltsgruppe III ab der Gehaltsstufe 13 69,4
 7. a) Präsidenten eines Oberlandesgerichtes,
 b) Vizepräsidenten des Obersten Gerichtshofes .......... 80,3
 8. Präsident des Obersten Gerichtshofes ................... 91,3
+(2) Den Richtern der Gehaltsgruppe III sowie dem Präsidenten und den Vizepräsidenten des Obersten Gerichtshofes gebührt zur Dienstzulage gemäß Abs. 1 ein Zuschlag von 11 vH des Gehaltes eines Richters der Gehaltsgruppe III, Gehaltsstufe 13.
 
 ## § 68b
 <!-- {"label":"§ 68b","id":"NOR12104315","since":"1990-01-01","amended_by":"BGBl. Nr. 655/1989"} -->
@@ -1611,9 +1612,10 @@ Fristen.
 § 170. (Anm.: Gegenstandslos)
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR12094732","since":"1962-05-01"} -->
+<!-- {"label":"§ 171","id":"NOR12104905","since":"1990-07-01","amended_by":"BGBl. Nr. 330/1990"} -->
 
-§ 171. (Anm.: Gegenstandslos)
+§ 171. (1) Bei Richtern, die vor dem 1. Juli 1990 aus dem Dienststand ausgeschieden sind, ist der im § 68a Abs. 2 vorgesehene Zuschlag zur Dienstzulage der Bemessung des Ruhegenusses nicht zugrundezulegen.
+(2) Abs. 1 gilt für Hinterbliebene nach solchen Richtern hinsichtlich der Bemessung des Versorgungsgenusses.
 
 ## § 172
 <!-- {"label":"§ 172","id":"NOR12094733","since":"1962-05-01"} -->
