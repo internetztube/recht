@@ -25,7 +25,7 @@ language_status: "official"
 (3) Über die Seite 2 ist nach dem Ausfüllen und der Unterschrift des Führerscheinbesitzers von der Behörde eine selbsthaftende Folie anzubringen, die sich nicht ohne Beschädigung der auf dieser Seite enthaltenen Angaben und des Lichtbildes ablösen läßt. Das Lichtbild des Führerscheinbesitzers darf nicht höher als 40 mm und nicht breiter als 32 mm sein.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12157968","since":"1997-11-01"} -->
+<!-- {"label":"§ 2","id":"NOR40005418","since":"2000-03-17","amended_by":"BGBl. II Nr. 88/2000"} -->
 
 **Eintragungen in den Führerschein**
 § 2. (1) Die Behörde hat einzutragen
@@ -125,28 +125,33 @@ Kontrolluntersuchungen gemäß § 2 Abs. 3 letzter Satz der
 Führerscheingesetz-Gesundheitsverordnung (FSG-GV) zu verlängern
 105 Lenkberechtigung der Klasse C berechtigt zum Lenken von
 unbesetzten Fahrzeugen der Klasse D innerhalb Österreichs
+(ab TT.MM.JJJJ)
 110 Verlängerung der Probezeit
 110.01 Erste Verlängerung der Probezeit bis (TT.MM.JJJJ)
 110.02 Zweite Verlängerung der Probezeit bis (TT.MM.JJJJ)
 110.03 Dritte Verlängerung der Probezeit bis (TT.MM.JJJJ)
 111 Berechtigung zum Lenken von Krafträdern gemäß § 2 Abs. 1 Z 2
 lit. c FSG
+112 Berufskraftfahrer gemäß § 15 Abs. 1 Z 2 Betriebsordnung für den
+nichtlinienmäßigen Personenverkehr - BO 1994; BGBl. Nr.
+951/1993 idF BGBl. Nr. 1028/1994.
+113 Gewerbeprüfung Personenbeförderung gemäß § 15 Abs. 1 Z 2 BO 1994
 (5) Wird die Lenkberechtigung unter einer Bedingung, Befristung oder Beschränkung erteilt, sind die Zahlencodes 01 bis 55 sowie 72 bis 79 zu verwenden. Für die Bedingung regelmäßiger ärztlicher Kontrolluntersuchungen gemäß § 2 Abs. 3 FSG-GV ist der Zahlencode 104 sowie in Klammern die Anzahl der Monate, nach deren Ablauf die ärztliche Stellungnahme vorzulegen ist, einzutragen.
 (6) Wird einer Person ein Führerschein ausgehändigt, in dem ein oder mehrere der in Abs. 3 oder 4 genannten Zahlencodes vermerkt sind, so ist ihr deren Bedeutung in einem Merkblatt zur Kenntnis zu bringen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12157969","since":"1997-11-01"} -->
+<!-- {"label":"§ 3","id":"NOR40005420","since":"2000-03-17","amended_by":"BGBl. II Nr. 88/2000"} -->
 
 **Vorgangsweise bei der Eintragung**
 § 3. (1) Die Ausstellung des Führerscheines für die erteilten Lenkberechtigungen ist so vorzunehmen, daß auf Seite 3 des Führerscheines die Rubriken jener Fahrzeugklassen, für die keine Lenkberechtigung erteilt wird, durchzukreuzen oder durchzulochen sind. Die Schrift darf nicht wasserlöslich oder auf andere Weise entfernbar sein.
 (2) Bei der Entziehung der Lenkberechtigung einer oder mehrerer Klassen oder Unterklassen sind, sofern zumindest eine Klasse aufrecht bleibt, die Rubriken jener Fahrzeugklassen, für die die Lenkberechtigung entzogen wird, durchzukreuzen oder durchzulochen. Dies gilt auch für den Verzicht auf die Lenkberechtigung einer oder mehrerer Klassen oder Unterklassen.
 (3) Das Datum der Ersterteilung einer Lenkberechtigung ist für jede Klasse oder Unterklasse bei der Ausstellung von Duplikatführerscheinen oder einem Umtausch gemäß § 40 Abs. 2 oder 4 FSG auf Seite 3 erneut einzutragen. Bei der Erteilung einer Lenkberechtigung gemäß § 23 Abs. 3 FSG ist außerdem der Code 70 sowie in Klammern das internationale Unterscheidungszeichen des Staates einzutragen, der die ausländische Lenkberechtigung erteilt hat.
-(4) Bei Erteilung der Lenkberechtigung der Klasse A an Personen, die das 21. Lebensjahr noch nicht vollendet haben, ist auf Seite 3 des Führerscheines bei der für die Vorstufe A vorgesehenen Reihe in der Spalte „vom“ das Datum der Erteilung der Lenkberechtigung einzutragen und bei der Klasse A das Datum der Erteilung der Lenkberechtigung der Klasse A gemäß § 18 Abs. 1 letzter Halbsatz
+(4) Bei Erteilung der Lenkberechtigung der Klasse A an Personen, die das 21. Lebensjahr noch nicht vollendet haben, ist auf Seite 3 des Führerscheines bei der für die Vorstufe A vorgesehenen Reihe in der Spalte „vom” das Datum der Erteilung der Lenkberechtigung einzutragen und bei der Klasse A das Datum der Erteilung der Lenkberechtigung der Klasse A gemäß § 18 Abs. 1 letzter Halbsatz
 FSG.
-(5) Bei Erteilung einer Lenkberechtigung der Klasse C an Personen, die die Voraussetzungen nach § 20 Abs. 2 Z 1 oder 2 FSG nicht erfüllen, ist auf Seite 3 des Führerscheines bei der Unterklasse C1 in der Spalte „vom“ das Datum der Erteilung der Lenkberechtigung einzutragen und bei der Klasse C das Datum des 21. Geburtstages des Führerscheinbesitzers. Auf Seite 4 des Führerscheines ist unter der Spalte „bis zum“ bei der Klasse C das Ende der Gültigkeit dieser Lenkberechtigung, gerechnet fünf Jahre ab der Vollendung des 21. Lebensjahres des Führerscheinbesitzers, einzutragen (§ 20 Abs. 3 erster Satz FSG).
-(6) Besitzern einer Lenkberechtigung der Klasse C, die vor Inkrafttreten des FSG erteilt wurde, ist bei der Neuausstellung des Führerscheines anläßlich der ärztlichen Kontrolluntersuchung gemäß § 20 Abs. 4 FSG oder aus anderen Gründen der nationale Zahlencode 105 einzutragen. Der Zahlencode 105 ist auf Antrag auch in den Führerschein jener Personen einzutragen, die die Voraussetzungen des § 2 Abs. 1 Z 3.1. lit. c sublit. aa FSG erfüllen.
+(5) Bei Erteilung einer Lenkberechtigung der Klasse C an Personen, die die Voraussetzungen nach § 20 Abs. 2 Z 1 oder 2 FSG nicht erfüllen, ist auf Seite 3 des Führerscheines bei der Unterklasse C1 in der Spalte „vom” das Datum der Erteilung der Lenkberechtigung einzutragen und bei der Klasse C das Datum des 21. Geburtstages des Führerscheinbesitzers. Auf Seite 4 des Führerscheines ist unter der Spalte „bis zum” bei der Klasse C das Ende der Gültigkeit dieser Lenkberechtigung, gerechnet fünf Jahre ab der Vollendung des 21. Lebensjahres des Führerscheinbesitzers, einzutragen (§ 20 Abs. 3 erster Satz FSG).
+(6) Besitzern einer Lenkberechtigung der Klasse C, die vor Inkrafttreten des FSG erteilt wurde, ist bei der Neuausstellung des Führerscheines anläßlich der ärztlichen Kontrolluntersuchung gemäß § 20 Abs. 4 FSG oder aus anderen Gründen der nationale Zahlencode 105 einzutragen.
 (7) Besitzern einer Lenkberechtigung der Klasse B ist auf Antrag der Zahlencode 111 einzutragen, wenn die Voraussetzungen des § 2 Abs. 1 Z 2 lit. c FSG und des § 7 erfüllt sind.
-(8) Wird die Lenkberechtigung derart befristet, daß die regelmäßige Beibringung eines amtsärztlichen Gutachtens in kurzen Abständen verlangt wird, sodaß wiederholte Verlängerungen der Gültigkeitsdauer des Führerscheines erforderlich sind, so können für diese Eintragungen auch jene Reihen auf Seite 4 des Führerscheines verwendet werden, die unterhalb der der erteilten Lenkberechtigung gegenüberliegenden Reihe liegen.
+(8) Wird die Lenkberechtigung für die Klassen A, B und B+E auf Grund ärztlicher Gutachten befristet, können wiederholte Verlängerungen der Gültigkeitsdauer des Führerscheines auch in jene Reihen auf Seite 4 des Führerscheines eingetragen werden, die unterhalb jener der Lenkberechtigung für die Klassen A und B liegen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12157970","since":"1997-11-01"} -->
@@ -161,15 +166,15 @@ FSG.
 - 4. nach Ablauf der Entziehungsdauer der Lenkberechtigung für eine oder mehrere Klassen oder Unterklassen, sofern zumindest eine Klasse aufrecht geblieben war.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12157971","since":"1997-11-01"} -->
+<!-- {"label":"§ 5","id":"NOR40005423","since":"2000-03-17","amended_by":"BGBl. II Nr. 88/2000"} -->
 
 **2. Abschnitt**
 **Antrag auf Erteilung einer Lenkberechtigung**
 **Antragstellung**
-§ 5. Der Antrag auf Erteilung, Ausdehnung, Umschreibung oder Verlängerung einer Lenkberechtigung oder der Antrag auf Ausstellung eines neuen Führerscheines gemäß § 15 FSG ist mit einem Formblatt, das die in der Anlage 2 dargestellten Textblöcke enthält, in zweifacher Ausfertigung einzubringen. Der Antragsteller hat die von ihm auszufüllenden Rubriken dieses Formblattes vollständig und wahrheitsgetreu auszufüllen.
+§ 5. Der Antrag auf Erteilung, Ausdehnung, Umschreibung oder Verlängerung einer Lenkberechtigung oder der Antrag auf Ausstellung eines neuen Führerscheines gemäß § 15 FSG ist mit einem Formblatt, das die in der Anlage 2 dargestellten Textblöcke enthält, einzubringen. Der Antragsteller hat die von ihm auszufüllenden Rubriken dieses Formblattes vollständig und wahrheitsgetreu auszufüllen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12157972","since":"1997-11-01"} -->
+<!-- {"label":"§ 6","id":"NOR40005425","since":"2000-03-17","amended_by":"BGBl. II Nr. 88/2000"} -->
 
 Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen
 § 6. (1) Die Unterweisung in lebensrettenden Sofortmaßnahmen hat den Bewerbern um eine Lenkberechtigung für die Klassen A, B, C, F und G sowie die Unterklasse C1 durch theoretische Unterweisung und praktische Übungen in der Dauer von mindestens sechs Stunden die Grundzüge der Erstversorgung von Unfallverletzten im Straßenverkehr zu vermitteln. Sie hat folgende Sachgebiete zu umfassen:
@@ -185,7 +190,8 @@ Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen
 - 3. des Hospitaldienstes des souveränen Malteser Ritterordens,
 - 4. einer Ärztekammer,
 - 5. des Rettungs- oder Krankenbeförderungsdienstes einer Gebietskörperschaft,
-- 6. der Johanniter-Unfall-Hilfe in Österreich.
+- 6. der Johanniter-Unfall-Hilfe in Österreich,
+- 7. des Grünen Kreuzes - österreichweiter eigenständiger Rettungs-, Krankentransport und Sanitätshilfsdienst.
 (3) Die Bescheinigung gemäß Abs. 2 hat zu enthalten:
 - 1. Vor- und Zuname sowie Geburtsdatum des Unterwiesenen,
 - 2. Name, Anschrift und Unterschrift der Person, die die Unterweisung durchgeführt hat,
@@ -202,10 +208,10 @@ Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen
 5.2. ein Diplom in einem gehobenen medizinisch-technischen Dienst oder einem medizinisch-technischen Fachdienst oder ein Zeugnis in einem Sanitätshilfsdienst oder eine Bescheinigung über die Unterweisung in Erster Hilfe im Rahmen der Ausbildung in diesen Berufen,
 - 6. den Nachweis der abgeschlossenen Sanitätsgrundausbildung beim Bundesheer,
 - 7. eine Bescheinigung des österreichischen Zivilschutzverbandes über die Teilnahme an einem Lehrgang für Selbstschutz-Grundunterweisung,
-- 8. den Nachweis über die Absolvierung der Vorlesung „Erste Hilfe“ des 1. Studienabschnittes der Studienrichtung Medizin,
-- 9. den Nachweis über die Absolvierung des Lehrganges „Erste Hilfe im Feuerwehrdienst“ eines Landesfeuerwehrverbandes,
-- 10. den Nachweis über die Absolvierung der Vorlesung „Erste Hilfe“ der Studienrichtung Pharmazie,
-- 11. den Nachweis über die Absolvierung des Lehrganges „Erste Hilfe“ an den Bundesanstalten für Leibeserziehung,
+- 8. den Nachweis über die Absolvierung der Vorlesung „Erste Hilfe” des 1. Studienabschnittes der Studienrichtung Medizin,
+- 9. den Nachweis über die Absolvierung des Lehrganges „Erste Hilfe im Feuerwehrdienst” eines Landesfeuerwehrverbandes,
+- 10. den Nachweis über die Absolvierung der Vorlesung „Erste Hilfe” der Studienrichtung Pharmazie,
+- 11. den Nachweis über die Absolvierung des Lehrganges „Erste Hilfe” an den Bundesanstalten für Leibeserziehung,
 - 12. eine Bescheinigung über die Absolvierung des nach den Richtlinien des Österreichischen Roten Kreuzes geführten Kurses für Erste Hilfe des Österreichischen Bundesheeres,
 - 13. eine Bescheinigung des Johanniterordens über die Teilnahme an einem Kurs in Erster Hilfe oder
 - 14. eine Bescheinigung über die Teilnahme an einem Grundlehrgang für Zivildienstleistende.
@@ -236,13 +242,13 @@ Nachweis über die Unterweisung in lebensrettenden Sofortmaßnahmen
 (4) Wurde einer Person mit Hauptwohnsitz in Österreich vor Inkrafttreten des FSG auf Grund einer im EWR erteilten Lenkberechtigung ein österreichischer Führerschein ausgestellt, der jedoch nicht alle Klassen und Unterklassen der ausländischen Lenkberechtigung umfaßt, so kann diese Person bei der Wohnsitzbehörde beantragen, daß ihr ein neuer Führerschein ausgestellt wird, der auch diese im alten österreichischen Führerschein nicht eingetragenen Klassen und Unterklassen des ausländischen Führerscheines umfaßt, sofern die Gültigkeit dieser ausländischen Lenkberechtigung nicht bereits abgelaufen ist. Lenkberechtigungen der Klassen C und D sind jedoch auf fünf Jahre, gerechnet ab dem Datum der Erteilung, zu befristen. Für diese Neuausstellung eines Führerscheines sind sowohl der bisherige österreichische Führerschein als auch der nationale Führerschein, sofern er dem Antragsteller überlassen wurde, der Behörde abzuliefern.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12157975","since":"1997-11-01"} -->
+<!-- {"label":"§ 9","id":"NOR40005437","since":"2000-03-17","amended_by":"BGBl. II Nr. 88/2000"} -->
 
 **Gleichwertigkeit von Nicht-EWR-Führerscheinen**
-§ 9. (1) Die Lenkberechtigung folgender Nicht-EWR-Staaten gilt gemäß § 23 Abs. 3 Z 6 FSG als unter den gleichen Voraussetzungen erteilt wie in Österreich:
+§ 9. (1) Die Lenkberechtigung folgender Nicht-EWR-Staaten gilt gemäß § 23 Abs. 3 Z 5 FSG als unter den gleichen Voraussetzungen erteilt wie in Österreich:
 - 1. für alle Klassen: Andorra, Guernsey, Insel Man, Japan, Jersey, Malta, Monaco, San Marino, Schweiz, Ungarn;
-- 2. für die Klasse B: Israel, Kanada, Polen, Slowenien, Republik Südafrika, Republik Südkorea (wenn sie nach dem 1. Jänner 1997 erteilt wurde), Tschechische Republik, Vereinigte Staaten von Amerika.
-(2) Der umgeschriebene Führerschein ist von der Behörde einzubehalten und der Ausstellungsbehörde zu übermitteln. Wird ein Führerschein nicht für alle darin eingetragenen Klassen umgeschrieben, so ist bei den umgeschriebenen Klassen der Vermerk „gilt nicht in Österreich“ anzubringen und der Führerschein dem Besitzer wieder auszuhändigen. Kann der Vermerk auf Grund der Beschaffenheit des Führerscheines nicht angebracht werden, so ist der Führerschein von der Behörde aufzubewahren und dem Besitzer bei einer etwaigen Wiederausreise oder Aufgabe des österreichischen Hauptwohnsitzes diesem auf Antrag im Austausch gegen den österreichischen Führerschein wieder auszuhändigen.
+- 2. für die Klasse B: Israel, Kanada, Polen, Slowenien, Republik Südafrika, Republik Südkorea (wenn sie nach dem 1. Jänner 1997 erteilt wurde), Tschechische Republik, Slowakische Republik, Vereinigte Staaten von Amerika.
+(2) Der umgeschriebene Führerschein ist von der Behörde einzubehalten und der Ausstellungsbehörde zu übermitteln. Wird ein Führerschein nicht für alle darin eingetragenen Klassen umgeschrieben, so ist bei den umgeschriebenen Klassen der Vermerk „gilt nicht in Österreich” anzubringen und der Führerschein dem Besitzer wieder auszuhändigen. Kann der Vermerk auf Grund der Beschaffenheit des Führerscheines nicht angebracht werden, so ist der Führerschein von der Behörde aufzubewahren und dem Besitzer bei einer etwaigen Wiederausreise oder Aufgabe des österreichischen Hauptwohnsitzes diesem auf Antrag im Austausch gegen den österreichischen Führerschein wieder auszuhändigen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12157976","since":"1997-11-01"} -->
@@ -291,12 +297,13 @@ wenn sie über qualifizierte Personen (§ 11 Abs. 4) und geeignete Räumlichkeit
 § 13. Den für den Wohnsitz des Ausweisinhabers örtlich zuständigen Behörden erster Instanz sind innerhalb einer Woche jene Personen bekanntzugeben, denen ein Mopedausweis ausgestellt wurde. Der Landeshauptmann kann im Ermächtigungsbescheid dem Ermächtigten auch das Recht zur Ausstellung von Duplikaten (§ 31 Abs. 4 FSG) der von ihm ausgestellten Mopedausweise übertragen. In diesem Fall ist auch die Ausstellung von Duplikaten der Behörde bekanntzugeben.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12157980","since":"1997-11-01"} -->
+<!-- {"label":"§ 14","id":"NOR40005438","since":"2000-03-17","amended_by":"BGBl. II Nr. 88/2000"} -->
 
 **5. Abschnitt**
 **Inkrafttreten**
 § 14. (1) Diese Verordnung tritt mit 1. November 1997 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung treten die §§ 28b, 29 und 35a einschließlich der Anlagen 6 und 6a der Kraftfahrgesetz-Durchführungsverordnung 1967, BGBl. Nr. 399, in der Fassung der Verordnung BGBl. II Nr. 80/1997 außer Kraft.
+(3) Formblätter gemäß Anlage 2, die nicht der Fassung BGBl. II Nr. 88/2000 entsprechen, dürfen bis 30. Juni 2000 weiter verwendet werden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12157981","since":"1997-11-01"} -->
@@ -306,11 +313,10 @@ wenn sie über qualifizierte Personen (§ 11 Abs. 4) und geeignete Räumlichkeit
 gedruckte Form des BGBl. verwiesen.)
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12157982","since":"1997-11-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40005439","since":"2000-03-17","amended_by":"BGBl. II Nr. 88/2000"} -->
 
 **Anlage 2**
-(Anm.: Anlage (Formular) nicht darstellbar, es wird daher auf die
-gedruckte Form des BGBl. verwiesen.)
+(Anm.: Anlage (Formular) wird nicht dargestellt)
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR12157983","since":"1997-11-01"} -->
