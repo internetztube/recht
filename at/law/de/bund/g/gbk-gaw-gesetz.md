@@ -49,7 +49,7 @@ Diskriminierung ist jede benachteiligende Differenzierung, die ohne sachliche Re
 (3) Die in Gesetzen, in Verordnungen, in Instrumenten der kollektiven Rechtsgestaltung oder in generellen mehrere Arbeitnehmerinnen umfassende Verfügungen des Arbeitgebers getroffenen vorübergehenden Sondermaßnahmen zur beschleunigten Herbeiführung der De-facto-Gleichberechtigung von Frau und Mann im Sinne des Art. 4 der UN-Konvention zur Beseitigung jeder Form von Diskriminierung der Frau, BGBl. Nr. 443/1982, gelten nicht als Diskriminierung im Sinne dieses Gesetzes. Der Bund kann für besondere Aufwendungen, die Arbeitgebern bei der Durchführung vorübergehende Sondermaßnahmen entstehen, Förderungen gewähren.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR12114378","since":"1998-05-01","amended_by":"BGBl. I Nr. 44/1998"} -->
+<!-- {"label":"§ 2a","id":"NOR40022253","since":"2002-01-01"} -->
 
 **Rechtsfolgen der Verletzung des Gleichbehandlungsgebotes**
 § 2a. (1) Ist das Arbeitsverhältnis wegen einer vom Arbeitgeber zu vertretenden Verletzung des Gleichbehandlungsgebotes des § 2 Abs. 1 Z 1 nicht begründet worden, so ist der Arbeitgeber gegenüber dem Stellenwerber zum Schadenersatz im Ausmaß von bis zu zwei Monatsentgelten verpflichtet.
@@ -60,7 +60,7 @@ Diskriminierung ist jede benachteiligende Differenzierung, die ohne sachliche Re
 (5) Ist ein Arbeitnehmer wegen einer vom Arbeitgeber zu vertretenden Verletzung des Gleichbehandlungsgebotes des § 2 Abs. 1 Z 5 nicht beruflich aufgestiegen, so ist der Arbeitgeber gegenüber dem Arbeitnehmer zum Schadenersatz verpflichtet. Der Ersatzanspruch ist der Höhe nach begrenzt mit der Entgeltdifferenz für vier Monate zwischen dem Entgelt, das der Arbeitnehmer bei erfolgtem beruflichen Aufstieg erhalten hätte, und dem tatsächlich erhaltenen Entgelt.
 (5a) Machen mehrere Arbeitnehmer Ansprüche nach Abs. 5 klagsweise geltend, so ist der Ersatzanspruch des einzelnen diskriminierten Bewerbers begrenzt mit der durch die Anzahl der diskriminierten Kläger geteilten Entgeltdifferenz für vier Monate zwischen dem Entgelt, das der Arbeitnehmer bei erfolgtem beruflichen Aufstieg erhalten hätte, und dem tatsächlich erhaltenen Entgelt.
 (6) Bei Verletzung des Gleichbehandlungsgebotes des § 2 Abs. 1 Z 6 hat der Arbeitnehmer Anspruch auf Gewährung der gleichen Arbeitsbedingungen wie ein Arbeitnehmer des anderen Geschlechtes.
-(7) Ein infolge sexueller Belästigung im Zusammenhang mit seinem Arbeitsverhältnis diskriminierter Arbeitnehmer hat gegenüber dem Belästiger und im Fall des § 2 Abs. 1a Z 3 auch gegenüber dem Arbeitgeber Anspruch auf Ersatz des erlittenen Schadens. Soweit der Nachteil nicht in einer Vermögenseinbuße besteht, hat der Arbeitnehmer zum Ausgleich des durch die Verletzung der Würde entstandenen Nachteils Anspruch auf angemessenen, mindestens jedoch auf 5 000 S Schadenersatz.
+(7) Ein infolge sexueller Belästigung im Zusammenhang mit seinem Arbeitsverhältnis diskriminierter Arbeitnehmer hat gegenüber dem Belästiger und im Fall des § 2 Abs. 1a Z 3 auch gegenüber dem Arbeitgeber Anspruch auf Ersatz des erlittenen Schadens. Soweit der Nachteil nicht in einer Vermögenseinbuße besteht, hat der Arbeitnehmer zum Ausgleich des durch die Verletzung der Würde entstandenen Nachteils Anspruch auf angemessenen, mindestens jedoch auf 363,40 Euro Schadenersatz.
 (8) Ist das Arbeitsverhältnis vom Arbeitgeber wegen des Geschlechtes des Arbeitnehmers oder wegen der offenbar nicht unberechtigten Geltendmachung von Ansprüchen nach diesem Gesetz gekündigt oder vorzeitig beendet worden, so kann die Kündigung oder Entlassung beim Gericht angefochten werden.
 (9) Insoweit sich im Streitfall der Arbeitnehmer oder Stellenwerber auf einen Diskriminierungstatbestand im Sinne des § 2 Abs. 1 beruft, hat er diesen glaubhaft zu machen. Die Klage ist abzuweisen, wenn bei Abwägung aller Umstände eine höhere Wahrscheinlichkeit dafür spricht, daß ein anderes vom Arbeitgeber glaubhaft gemachtes Motiv für die unterschiedliche Behandlung ausschlaggebend war oder das andere Geschlecht unverzichtbare Voraussetzung für die auszuübende Tätigkeit ist.
 
@@ -202,10 +202,10 @@ zugestellt, beendet die Zustellung ebenfalls die Hemmung der Fristen zur gericht
 § 10c. Jeder Arbeitgeber hat einen Abdruck dieses Bundesgesetzes im Betrieb an geeigneter für die Arbeitnehmer leicht zugänglicher Stelle aufzulegen.
 
 ## § 10d
-<!-- {"label":"§ 10d","id":"NOR12099271","since":"1992-12-30","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 10d","id":"NOR40022254","since":"2002-01-01"} -->
 
 **Strafbestimmungen**
-§ 10d. Wer als privater Arbeitsvermittler gemäß den §§ 17 ff Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, in der jeweils geltenden Fassung, oder als mit der Arbeitsvermittlung betraute juristische Person öffentlichen Rechts entgegen der Bestimmung des § 2c einen Arbeitsplatz nur für Männer oder nur für Frauen ausschreibt, ist auf Antrag eines Stellenwerbers oder der Anwältin für Gleichbehandlungsfragen von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 5 000 S zu bestrafen.
+§ 10d. Wer als privater Arbeitsvermittler gemäß den §§ 17 ff Arbeitsmarktförderungsgesetz, BGBl. Nr. 31/1969, in der jeweils geltenden Fassung, oder als mit der Arbeitsvermittlung betraute juristische Person öffentlichen Rechts entgegen der Bestimmung des § 2c einen Arbeitsplatz nur für Männer oder nur für Frauen ausschreibt, ist auf Antrag eines Stellenwerbers oder der Anwältin für Gleichbehandlungsfragen von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 360 Euro zu bestrafen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12099273","since":"1985-07-13","amended_by":"BGBl. Nr. 290/1985"} -->
