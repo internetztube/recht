@@ -314,38 +314,71 @@ Bei der Bestellung von Mitgliedern nach Z 1 bis 4 ist darauf zu achten, dass die
 
 **Aufgaben des Stiftungsrates**
 § 21. (1) Dem Stiftungsrat obliegt, abgesehen von den sonstigen ihm durch dieses Bundesgesetz übertragenen Aufgaben,
-- 1. (Anm.: tritt mit 1. 1. 2002 in Kraft)
+- 1. die Überwachung der Geschäftsführung;
 - 2. die Bestellung und Abberufung des Generaldirektors;
 - 3. die Festlegung der Zahl der Direktoren sowie der Geschäftsverteilung gemäß § 24 Abs. 2;
-- 4. (Anm.: tritt mit 1. 1. 2002 in Kraft)
+- 4. die Vertretung des Österreichischen Rundfunks gegenüber dem Generaldirektor, insbesondere die Geltendmachung von Haftungsansprüchen;
 - 5. die Bestellung und Abberufung der Direktoren und Landesdirektoren auf Vorschlag des Generaldirektors;
-- 6. bis 15. (Anm.: tritt mit 1. 1. 2002 in Kraft)
-(2) (Anm.: tritt mit 1. 1. 2002 in Kraft)
-(3) (Anm.: tritt mit 1. 1. 2002 in Kraft)
-(4) (Anm.: tritt mit 1. 1. 2002 in Kraft)
+- 6. die Genehmigung der langfristigen Pläne für Programm, Technik und Finanzen und von Stellenplänen;
+- 7. die Beschlussfassung über die Festsetzung des Programmentgeltes (§ 23 Abs. 2 Z 8 und § 31) sowie die Genehmigung von Tarifwerken des Werbefunks (§ 23 Abs. 2 Z 8);
+- 8. die Genehmigung des Abschlusses von Kollektivverträgen, Vertragswerken mit kollektivvertragsähnlicher Wirkung und des Redakteurstatuts;
+- 9. die Beschlussfassung über eine Dienstordnung für den Österreichischen Rundfunk;
+- 10. die Beschlussfassung über Maßnahmen, die auf Grund von Prüfungsberichten zu ergreifen sind, einschließlich der Veröffentlichung von Prüfungsberichten soweit diese nicht nach § 39 zu veröffentlichen sind;
+- 11. die Prüfung und Genehmigung des Jahresabschlusses, die Prüfung des Konzernabschlusses sowie die Entlastung des Generaldirektors;
+- 12. die Beratung von grundsätzlichen Problemen des Rundfunks und seiner Programmgestaltung sowie der Einführung von Qualitätssicherungssystemen im Zusammenwirken mit der Geschäftsführung für Programme, die Entgegennahme von Berichten des Generaldirektors sowie die Beschlussfassung über Empfehlungen hierzu;
+- 13. die Beschlussfassung über Beschränkungen für kommerzielle Werbesendungen (§ 13);
+- 14. die Bestellung der Mitglieder der Prüfungskommission (§ 40 Abs. 2) und die Erteilung von Prüfungsaufträgen an diese;
+- 15. auf Vorschlag des Generaldirektors die Festlegung des Umfangs und der Art der Verbreitung des Hörfunkprogrammes und Online-Dienstes gemäß § 3 Abs. 6.
+(2) Weiters ist die Zustimmung des Stiftungsrates in den nachstehend angeführten Fällen notwendig:
+- 1. zu den vom Generaldirektor zu erlassenden allgemeinen Richtlinien für die Programmgestaltung, Programmerstellung und Programmkoordinierung in Hörfunk und Fernsehen (§ 23 Abs. 2 Z 1);
+- 2. zu den unter Beachtung der langfristigen Programmpläne (Abs. 1 Z 6) und der Programmrichtlinien (Z 1) vom Generaldirektor zu erstellenden und dem Stiftungsrat bis zum 15. November jeweils für das folgende Kalenderjahr vorzulegenden Sendeschemen für Hörfunk und Fernsehen (Jahressendeschemen) sowie zur Veranstaltung von Spartenprogrammen (§ 9 Abs. 2) sowie zur Festlegung des Werbeumfangs gemäß § 18;
+- 3. zum Erwerb, zur Veräußerung oder Belastung von Liegenschaften, wenn der Verkehrswert der Liegenschaft den Betrag von 500 000 € übersteigt;
+- 4. zur Übernahme von Bürgschaften oder sonstigen Haftungen zu Gunsten Dritter;
+- 5. zur Vornahme aller Geschäfte, die eine dauernde Belastung oder eine über den Rahmen des gewöhnlichen Geschäftsbetriebes hinausgehende Verpflichtung mit sich bringen, soweit diese nicht ohnehin im Rahmen der jährlichen Finanzpläne genehmigt wurden;
+- 6. zur Festsetzung der für jedes Geschäftsjahr aufzustellenden und dem Stiftungsrat bis zum 15. November vorzulegenden Ausgabenetats und Stellenpläne für das folgende Kalenderjahr und seiner Bedeckung (Finanz- und Stellenplan);
+- 7. zu Investitionsprogrammen und zur Vornahme von Neubauten, Umbauten, Neuanschaffungen und sonstigen Investitionen außerhalb der genehmigten und in Kraft befindlichen Investitionsprogramme, soweit sie nicht laufende Betriebsausgaben darstellen und ihr Wert im Einzelfall 1 Million Euro bzw. im Geschäftsjahr insgesamt 2 Millionen Euro übersteigt;
+- 8. zur Einführung bleibender sozialer Maßnahmen;
+- 9. zur Dotierung und Auflösung der Widmungsrücklage gemäß § 39 Abs. 2;
+- 10. zur Aufnahme von Anleihen, Darlehen und Krediten über 2 Millionen Euro;
+- 11. zum Erwerb und zur Veräußerung von Patent- und von Verwertungsrechten an Urheberrechten, deren Wert im Einzelfall 1 Million Euro übersteigt;
+- 12. zur Gewährung von Darlehen und Krediten, soweit sie nicht zum gewöhnlichen Geschäftsbetrieb gehören;
+- 13. zum Erwerb, zur Veräußerung und zur Belastung von Beteiligungen (§ 228 HGB) sowie zum Erwerb, zur Veräußerung und zur Stilllegung von Unternehmen und Betrieben;
+- 14. zur Errichtung und zur Schließung von Zweigniederlassungen sowie zur Gründung von Tochtergesellschaften;
+- 15. zur Aufnahme und Aufgabe von Geschäftszweigen und Produktionsarten;
+- 16. zur Erteilung von Prokura und Handlungsvollmacht an Direktoren und leitende Angestellte;
+- 17. zur Festlegung allgemeiner Grundsätze der Geschäftspolitik;
+- 18. zur Ausübung des Stimmrechtes in Gesellschafterversammlungen von verbundenen Unternehmen, sofern in der Gesellschafterversammlung ein Beschluss gefasst werden soll, der nach Gesetz oder Gesellschaftsvertrag einer Zustimmung von mindestens drei Viertel der abgegebenen Stimmen bedarf oder die Bestellung von Geschäftsführern, Vorstandsmitgliedern oder Aufsichtsratsmitgliedern zum Inhalt hat;
+- 19. zum Abschluss von Verträgen mit Medienunternehmen (§ 1 Abs. 1 Z 6 Mediengesetz) periodischer Druckwerke unter Offenlegung der Vertragstexte.
+(3) Der Generaldirektor hat überdies die Zustimmung des Stiftungsrates einzuholen, falls er bei verbundenen Unternehmen an Geschäften der in Abs. 2 bestimmten Art durch Weisung, Zustimmung oder Stimmabgabe mitwirkt.
+(4) Der Generaldirektor hat dem Stiftungsrat wie ein Vorstand dem Aufsichtsrat einer Aktiengesellschaft zu berichten, hiefür gelten die §§ 81 und 95 Abs. 2 Aktiengesetz, BGBl. Nr. 98/1965, sinngemäß. Die Mitglieder des Stiftungsrates sind ferner befugt, den Generaldirektor, die Direktoren und die Landesdirektoren im Rahmen der Sitzungen des Stiftungsrates über alle von ihnen zu besorgenden Aufgaben des Österreichischen Rundfunks zu befragen und alle einschlägigen Auskünfte zu verlangen. § 95 Abs. 3 AktG gilt sinngemäß.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40019610","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
 
 **Generaldirektor**
-§ 22. (1) Der Generaldirektor wird vom Stiftungsrat für die Dauer von fünf Jahren bestellt.
+§ 22. (1) Der Generaldirektor wird vom Stiftungsrat für die Dauer von fünf Jahren bestellt. Wird die Funktion des Generaldirektors vor Ablauf seiner Funktionsperiode vakant, so hat der Stiftungsrat bis zur Bestellung eines Generaldirektors für den Rest dieser Funktionsperiode eine geeignete Person mit der vorläufigen Führung der Geschäfte des Generaldirektors zu betrauen. Für die Dauer einer vorübergehenden Verhinderung des Generaldirektors hat der Stiftungsrat einen einstweiligen Vertreter aus dem Kreis der Direktoren oder Landesdirektoren zu bestellen.
 (2) Zur Erstattung von Vorschlägen für die Geschäftsverteilung (§ 24 Abs. 2), zur Ausschreibung der Posten der Direktoren und Landesdirektoren (§ 23 Abs. 2 Z 2) sowie zur Erstattung von Vorschlägen für die Bestellung von Direktoren und Landesdirektoren (§ 23 Abs. 2 Z 3) ist der gewählte Generaldirektor bereits vor Beginn seiner Funktionsperiode berufen.
-(3) (Anm.: tritt mit 1. 1. 2002 in Kraft)
-(4) (Anm.: tritt mit 1. 1. 2002 in Kraft)
-(5) (Anm.: tritt mit 1. 1. 2002 in Kraft)
+(3) Der Generaldirektor hat das Unternehmen unter eigener Verantwortung so zu leiten, wie es das Wohl des Unternehmens unter Berücksichtigung des öffentlichen Interesses und der Interessen der Arbeitnehmer erfordert. Der Generaldirektor ist außer an die sich aus den Gesetzen oder aus den Beschlüssen des Stiftungsrates ergebenden Pflichten an keinerlei Weisungen und Aufträge gebunden.
+(4) Der Generaldirektor hat dieselbe Sorgfaltspflicht und Verantwortlichkeit wie der Vorstand einer Aktiengesellschaft. Über Ansprüche gegen den Generaldirektor entscheiden die ordentlichen Gerichte nach den Bestimmungen der Zivilprozessordnung.
+(5) Der Generaldirektor kann vom Stiftungsrat nur mit Zweidrittelmehrheit abberufen werden.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40019612","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
 
-Aufgaben des Generaldirektors
-§ 23. (1) (Anm.: tritt mit 1. 1. 2002 in Kraft)
+**Aufgaben des Generaldirektors**
+§ 23. (1) Der Generaldirektor besorgt die Führung der Geschäfte des Österreichischen Rundfunks und vertritt ihn gerichtlich und außergerichtlich.
 (2) Dem Generaldirektor obliegt insbesondere
-- 1. (Anm.: tritt mit 1. 1. 2002 in Kraft)
+- 1. die Festlegung allgemeiner Richtlinien für die Programmgestaltung, Programmerstellung und Programmkoordinierung im Hörfunk und Fernsehen sowie die Erstellung der Jahressendeschemen jeweils mit Zustimmung des Stiftungsrates (§ 21 Abs. 2 Z 1 und 2);
 - 2. die Ausschreibung der Posten von Direktoren und Landesdirektoren;
 - 3. die Erstattung von Vorschlägen für die Bestellung und Abberufung von Direktoren und Landesdirektoren, bei Letzteren nach Einholung einer Stellungnahme des betreffenden Landes;
-- 4. bis 9. (Anm.: tritt mit 1. 1. 2002 in Kraft)
+- 4. die Erteilung von Prokura und Handlungsvollmacht an Direktoren und leitende Angestellte;
+- 5. die Kontrolle der Tätigkeit der Direktoren und Landesdirektoren sowie die Koordinierung ihrer Tätigkeit, vor allem auch hinsichtlich der Programmpläne für Hörfunk und Fernsehen unter Berücksichtigung der bundesstaatlichen Gliederung durch die Mitwirkung aller Studios;
+- 6. die Ausarbeitung von Vorschlägen an den Stiftungsrat für langfristige Pläne für Programm, Technik, Finanzen und für Stellenpläne im Zusammenwirken mit den Direktoren und Landesdirektoren;
+- 7. die Verteilung von Geschäften gemäß Abs. 3;
+- 8. die Erstattung von Vorschlägen über die Festsetzung des Programmentgelts (§ 21 Abs. 1 Z 7 und § 31) und des Tarifwerkes des Werbefunks (§ 21 Abs. 1 Z 7) an den Stiftungsrat;
+- 9. die Vollziehung der Beschlüsse des Stiftungsrates;
 - 10. die Erstattung von Vorschlägen zur Geschäftsverteilung gemäß § 24 Abs. 2.
-(3) (Anm.: tritt mit 1. 1. 2002 in Kraft)
+(3) Der Generaldirektor hat jene Geschäfte, die weder dem Stiftungsrat noch dem Publikumsrat noch ihm selbst vorbehalten sind, unter Wahrung des § 24 so zu verteilen, dass eine initiative Führung der wesentlichen Sach- und Gebietsbereiche ermöglicht wird.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40019613","since":"2001-08-01","amended_by":"BGBl. I Nr. 83/2001"} -->
@@ -437,10 +470,18 @@ nicht betraut werden.
 
 **Aufgaben des Publikumsrats**
 § 30. (1) Dem Publikumsrat obliegt
-- 1. (Anm.: tritt mit 1. 1. 2002 in Kraft)
+- 1. die Erstattung von Empfehlungen hinsichtlich der Programmgestaltung und von Vorschlägen für den technischen Ausbau;
 - 2. die Bestellung von sechs Mitgliedern des Stiftungsrates, wobei drei Mitglieder aus den auf Grund der Ergebnisse der Direktwahl bestellten sechs Mitgliedern des Publikumsrates stammen müssen und jedenfalls je ein Mitglied aus den Bereichen der gesetzlich anerkannten Kirchen und Religionsgesellschaften, der Hochschulen und der Kunst zu bestellen ist;
-(Anm.: Z 3 bis 8 treten 1.1.2002 in Kraft)
-(Anm.: Abs. 2 bis 5 treten 1.1.2002 in Kraft)
+- 3. die Anrufung des Bundeskommunikationssenates;
+- 4. die Genehmigung von Beschlüssen des Stiftungsrates, mit denen die Höhe des Programmentgelts (Radioentgelt, Fernsehentgelt) festgelegt wird;
+- 5. die Erstattung von Vorschlägen zur Erfüllung des gesetzlichen Auftrages in den in diesem Gesetz vorgesehenen Fällen, und Stellungnahme zur Anrechnung von Programmanteilen für Volksgruppen. Dazu können vom Publikumsrat Vertreter der Volksgruppenbeiräte angehört werden;
+- 6. die Erstattung von Empfehlungen an den Stiftungsrat hinsichtlich der Jahressendeschemen;
+- 7. die Erstattung von Empfehlungen zu Qualitätssicherungssystemen;
+- 8. die Erstattung von Empfehlungen zum Angebot von Sendungen für gehörlose und gehörbehinderte Menschen (§ 5 Abs. 3).
+(2) Der Publikumsrat ist zur Erfüllung der im Abs. 1 genannten Aufgaben befugt, den Generaldirektor, die Direktoren und die Landesdirektoren über alle von ihnen zu besorgenden Aufgaben des Österreichischen Rundfunks zu befragen und alle einschlägigen Auskünfte zu verlangen. Die Befragten haben die an sie gerichteten Anfragen längstens innerhalb von zwei Monaten schriftlich oder auf Verlangen auch mündlich zu beantworten. Eine Antwort darf nur soweit verweigert werden, als überwiegende Interessen des Österreichischen Rundfunks oder das öffentliche Interesse es erfordern.
+(3) Hat der Publikumsrat Empfehlungen hinsichtlich der Programmgestaltung erstattet, so hat der Generaldirektor innerhalb einer angemessenen, drei Monate nicht überschreitenden Frist dem Publikumsrat zu berichten, ob und in welcher Form der Empfehlung entsprochen worden ist oder aus welchen Gründen der Empfehlung nicht gefolgt wird.
+(4) An den Sitzungen des Publikumsrates hat der Generaldirektor oder ein von ihm bestellter Vertreter mit beratender Stimme teilzunehmen. Der Publikumsrat ist befugt, auf Grund eines an den Generaldirektor gerichteten Ersuchens die Anwesenheit eines Direktors oder eines Landesdirektors zu verlangen. Die Mitglieder des Stiftungsrates sind berechtigt, an den Sitzungen des Publikumsrates mit beratender Stimme teilzunehmen.
+(5) Der Publikumsrat kann – zusätzlich zu der vom Österreichischen Rundfunk selbst durchgeführten Meinungsbefragung – verlangen, dass der Österreichische Rundfunk einmal im Jahr eine repräsentative Teilnehmerbefragung zu vom Publikumsrat festzulegenden Themenbereichen durchführen lässt. Die Ergebnisse aller Meinungsbefragungen des Österreichischen Rundfunks sind dem Publikumsrat zur Kenntnis zu bringen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40019622","since":"2002-01-01","amended_by":"BGBl. I Nr. 83/2001"} -->
