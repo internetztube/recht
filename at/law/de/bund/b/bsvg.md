@@ -282,13 +282,13 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Der Versicherungsträger hat das Einlangen der Meldung auf Verlangen des Meldepflichtigen zu bestätigen, wenn der Vordruck für die Meldebestätigung vom Meldepflichtigen ordnungsgemäß ausgefüllt und freigemacht vorgelegt wird.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40022554","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2001"} -->
+<!-- {"label":"§ 20","id":"NOR40034930","since":"2003-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Auskunftspflicht der Versicherten und der Leistungs(Zahlungs)empfänger**
 § 20. (1) Die im § 2 Abs. 1 Z 1 genannten Personen sowie die Leistungsempfänger bzw. Zahlungsempfänger (§ 71), im Falle einer Bevollmächtigung gemäß § 16 Abs. 3 die Bevollmächtigten, haben dem Versicherungsträger auf Anfrage über alle Umstände, die für das Versicherungsverhältnis, die Anspruchsberechtigung sowie die Prüfung und Durchsetzung von Ansprüchen nach den §§ 178 ff. maßgeblich sind, längstens binnen zwei Wochen wahrheitsgemäß Auskunft zu erteilen. Sie haben innerhalb derselben Frist auf Verlangen des Versicherungsträgers auch alle Belege und Aufzeichnungen, die für diese Umstände von Bedeutung sind, zur Einsicht vorzulegen. Insbesondere haben sie alle für die Feststellung der Beiträge erforderlichen Auskünfte zu erteilen und die darauf bezüglichen Bescheide der Finanzbehörde und sonstige Einkommensnachweise zur Einsicht vorzulegen.
 (2) Ist zur Ermittlung der Beitragsgrundlage nicht oder nicht ausschließlich der Versicherungswert maßgeblich, so haben die im § 2 Abs. 1 Z 1 genannten Personen,
 - 1. deren Beitragsgrundlage gemäß § 23 Abs. 4 zu bilden ist, dem Versicherungsträger den letzten rechtskräftigen Einkommensteuerbescheid unverzüglich zur Einsicht vorzulegen,
-- 2. deren Beitragsgrundlage nach § 23 Abs. 4b zu bilden ist, die Einnahmen, die sich aus den Aufzeichnungen nach § 20a ergeben, bis spätestens 15. Februar des dem Beitragsjahr folgenden Kalenderjahres bekanntzugeben.
+- 2. deren Beitragsgrundlage nach § 23 Abs. 4b bis 4e zu bilden ist, die Einnahmen, die sich aus den Aufzeichnungen nach § 20a ergeben, bis spätestens 31. März des dem Beitragsjahr folgenden Kalenderjahres bekannt zu geben.
 (3) Kommt eine im Abs. 1 und 2 genannte Person ihrer Verpflichtung zur Vorlage des Einkommensteuerbescheides und der sonstigen Einkommensnachweise oder einer Aufforderung zur Vorlage von sonstigen Bescheiden der Finanzbehörden nicht rechtzeitig nach, so hat sie, solange sie dieser Pflicht nicht nachkommt, unbeschadet der Bestimmungen des Abs. 4 einen von der Höchstbeitragsgrundlage (§ 23 Abs. 9) zu bemessenden Beitrag zu leisten. Die Höhe der Beitragsgrundlage gemäß § 23 wird hiedurch nicht berührt.
 (4) Bei nachträglicher Erfüllung der Vorlage- und Auskunftspflicht ermäßigt sich der Beitrag gemäß Abs. 3 auf jenen Betrag, der bei rechtzeitiger Erfüllung der Vorlage- und Auskunftspflicht zu leisten gewesen wäre.
 (5) Fehlen die Unterlagen, sind sie unvollständig oder wird ihre Vorlage verweigert, so ist der Versicherungsträger berechtigt, die für das Versicherungsverhältnis maßgebenden Umstände auf Grund anderer Ermittlungen oder unter Heranziehung der Daten gleichgelagerter oder ähnlicher Betriebe (Versicherungsverhältnisse) festzustellen.
@@ -333,7 +333,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 aufzubringen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40034941","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
+<!-- {"label":"§ 23","id":"NOR40034944","since":"2003-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Beitragsgrundlage**
 § 23. (1) Grundlage für die Bemessung der Beiträge in der Kranken- und Pensionsversicherung ist für die gemäß § 2 Abs. 1 Z 1 Pflichtversicherten nach Maßgabe der folgenden Bestimmungen
@@ -545,10 +545,10 @@ außer Betracht zu lassen.
 (4) Die Verlängerung der Beitragspflicht gemäß Abs. 3 bewirkt keine Formalversicherung.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40018020","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"§ 33","id":"NOR40034948","since":"2003-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Fälligkeit und Einzahlung der Beiträge**
-§ 33. (1) Die Beiträge der gemäß § 2 Abs. 1 Z. 1 und § 3 Abs. 1 Z. 1 Pflichtversicherten und die Beiträge für die gemäß § 2 Abs. 1 Z 2 bis 4 Pflichtversicherten sind vierteljährlich im nachhinein vorzuschreiben (Vorschreibezeitraum). Sie sind mit dem Ablauf des Monates fällig, das dem Ende des Vorschreibezeitraumes folgt. Durch die Satzung des Versicherungsträgers kann auch eine halbjährliche oder jährliche Vorschreibung der Beiträge für die gemäß § 3 Abs. 1 Z. 1 Pflichtversicherten vorgesehen werden, wenn dies der Verwaltungsvereinfachung dient und mit den wirtschaftlichen Interessen der Versicherten vereinbar ist. Werden Beiträge auf Grund einer nachträglichen Feststellung der Einkünfte des Versicherten durch die Finanzbehörden (§ 23 Abs. 4) vorgeschrieben, sind sie mit Ablauf des Monates fällig, das der Vorschreibung folgt. Beiträge für Einnahmen auf Grund von Tätigkeiten gemäß § 2 Abs. 1 Z 1 letzter Satz, für die die Beitragsgrundlage nach § 23 Abs. 1 Z 3 zu bilden ist, sind am 30. April des Folgejahres fällig. Diese Beiträge sind innerhalb eines Jahres nach Fälligkeit in vier gleichen Teilbeträgen zu entrichten.
+§ 33. (1) Die Beiträge der gemäß § 2 Abs. 1 Z. 1 und § 3 Abs. 1 Z. 1 Pflichtversicherten und die Beiträge für die gemäß § 2 Abs. 1 Z 2 bis 4 Pflichtversicherten sind vierteljährlich im nachhinein vorzuschreiben (Vorschreibezeitraum). Sie sind mit dem Ablauf des Monates fällig, das dem Ende des Vorschreibezeitraumes folgt. Durch die Satzung des Versicherungsträgers kann auch eine halbjährliche oder jährliche Vorschreibung der Beiträge für die gemäß § 3 Abs. 1 Z. 1 Pflichtversicherten vorgesehen werden, wenn dies der Verwaltungsvereinfachung dient und mit den wirtschaftlichen Interessen der Versicherten vereinbar ist. Werden Beiträge auf Grund einer nachträglichen Feststellung der Einkünfte des Versicherten durch die Finanzbehörden (§ 23 Abs. 4) vorgeschrieben, sind sie mit Ablauf des Monates fällig, das der Vorschreibung folgt. Beiträge für Einnahmen auf Grund von betrieblichen Tätigkeiten nach § 2 Abs. 1 Z 1 letzter Satz sind am Ende des Kalendermonates, in dem die Vorschreibung erfolgt, fällig. Die Vorschreibung der Beiträge hat spätestens mit der dritten Quartalsvorschreibung in dem dem jeweiligen Beitragsjahr folgenden Jahr zu erfolgen.
 (2) Die Beiträge gemäß Abs. 1 schulden zur ungeteilten Hand die Personen, die auf ihre Rechnung und Gefahr den land(forst)wirtschaftlichen Betrieb führen oder auf deren Rechnung und Gefahr der Betrieb geführt wird, in den Fällen des § 2 Abs. 5 und § 3 Abs. 3 die Verlassenschaft. Die Beiträge sind auf Gefahr und Kosten des Beitragschuldners (der Beitragschuldner) an den Versicherungsträger unaufgefordert einzuzahlen. Die Beiträge zur Krankenversicherung und zur Pensionsversicherung bilden mit den Beiträgen zur Unfallversicherung der Bauern eine einheitliche Schuld. Teilzahlungen werden anteilsmäßig und bei Beitragsrückständen auf den jeweils ältesten Rückstand angerechnet.
 (3) Die Beiträge zur Weiterversicherung und zur Selbstversicherung sind zu Beginn eines jeden Kalendermonates fällig. Sie sind zum Fälligkeitstermin an den Versicherungsträger einzuzahlen.
 (4) Die Bestimmungen über Eintreibung und Sicherung, Haftung, Verjährung und Rückforderung von Beiträgen gelten entsprechend für Beitragszuschläge und Verwaltungskostenersätze.
@@ -653,7 +653,7 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 (5) Die Rückforderung ungebührlich entrichteter Beiträge steht dem Beitragsschuldner (§ 33 Abs. 2), in den Fällen des § 2 Abs. 5 und § 3 Abs. 3 der Verlassenschaft zu.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40022589","since":"2001-08-01","amended_by":"BGBl. I Nr. 101/2001"} -->
+<!-- {"label":"§ 41","id":"NOR40022590","since":"2003-01-01","amended_by":"BGBl. I Nr. 101/2001"} -->
 
 **Verwendung der Mittel**
 § 41. (1) Die Mittel der Versicherung dürfen nur für die gesetzlich vorgeschriebenen oder zulässigen Zwecke verwendet werden. Zu den zulässigen Zwecken gehören im Rahmen der Zuständigkeit des Versicherungsträgers auch die Aufklärung, Information und sonstige Formen der Öffentlichkeitsarbeit sowie die Mitgliedschaft zu gemeinnützigen Einrichtungen, die der Forschung nach den wirksamsten Methoden und Mitteln zur Erfüllung der Aufgaben der Sozialversicherung dienen.
@@ -1087,7 +1087,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 § 79. Ist der Pensionist (§ 4 Z. 1) oder ein Angehöriger des Pensionisten (§ 78) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40034963","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
+<!-- {"label":"§ 80","id":"NOR40037354","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
 
 **Arten der Erbringung der Leistungen, Kostenbeteiligung**
 § 80. (1) Die Leistungen werden als Sachleistungen, als Geldleistungen durch Kostenerstattung oder durch Kostenzuschüsse erbracht.
@@ -1110,7 +1110,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (7) Zahlungen, die auf Grund anderer gesetzlicher Bestimmungen für den Versicherten geleistet werden, sind auf den vom Versicherten zu entrichtenden Kostenanteil anzurechnen.
 
 ## § 80a
-<!-- {"label":"§ 80a","id":"NOR40006103","since":"2000-01-01","amended_by":"BGBl. I Nr. 2/2000"} -->
+<!-- {"label":"§ 80a","id":"NOR40061346","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
 
 **Leistungen bei mehrfacher Krankenversicherung**
 § 80a. Bei mehrfacher Krankenversicherung nach den Bestimmungen dieses oder eines anderen Bundesgesetzes sind die Sachleistungen (die Erstattung von Kosten anstelle von Sachleistungen) für ein und denselben Versicherungsfall nur einmal zu gewähren, und zwar von dem Versicherungsträger, den der (die) Versicherte zuerst in Anspruch nimmt. Die Barleistungen gebühren aus jeder der in Betracht kommenden Versicherungen.
@@ -1178,7 +1178,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (5) Die Satzung bestimmt unter Bedachtnahme auf Abs. 4, unter welchen Voraussetzungen für gehunfähig erkrankte Versicherte und Angehörige der Transport mit einem Krankentransportwagen zur Inanspruchnahme ärztlicher Hilfe sowie der Ersatz der Kosten für die Inanspruchnahme eines Lohnfuhrwerkes bzw. privaten Kraftfahrzeuges gewährt werden können. Die medizinische Notwendigkeit eines solchen Transportes muß ärztlich bescheinigt sein.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40025705","since":"2002-01-01","amended_by":"BGBl. II Nr. 475/2001"} -->
+<!-- {"label":"§ 86","id":"NOR40037355","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
 
 **Heilmittel**
 § 86. (1) Die Heilmittel umfassen
@@ -1299,7 +1299,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (4) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Hilfsmitteln erwachsen, gilt § 85 Abs. 4 und 5 entsprechend.
 
 ## § 96a
-<!-- {"label":"§ 96a","id":"NOR40025706","since":"2002-01-01","amended_by":"BGBl. II Nr. 475/2001"} -->
+<!-- {"label":"§ 96a","id":"NOR40037356","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
 
 **Medizinische Maßnahmen der Rehabilitation in der Krankenversicherung**
 § 96a. (1) Der Versicherungsträger als Krankenversicherungsträger gewährt, um den Erfolg der Krankenbehandlung zu sichern oder die Folgen der Krankheit zu erleichtern, im Anschluß an die Krankenbehandlung nach pflichtgemäßem Ermessen und nach Maßgabe des § 83 Abs. 2 medizinische Maßnahmen der Rehabilitation mit dem Ziel, den Gesundheitszustand der Versicherten und ihrer Angehörigen so weit wiederherzustellen, daß sie in der Lage sind, in der Gemeinschaft einen ihnen angemessenen Platz möglichst dauernd und ohne Betreuung und Hilfe einzunehmen.
@@ -1337,7 +1337,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 (8) Betriebshilfe oder Wochengeld (§ 98) gebühren weiblichen Personen, die auf Grund einer Erwerbstätigkeit nach diesem Bundesgesetz in der Krankenversicherung pflichtversichert sind.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40025707","since":"2002-01-01","amended_by":"BGBl. II Nr. 475/2001"} -->
+<!-- {"label":"§ 98","id":"NOR40037357","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
 
 **Betriebshilfe (Wochengeld)**
 § 98. (1) Den Anspruchsberechtigten nach § 97 Abs. 8 gebührt für die Dauer der letzten acht Wochen vor der Entbindung, für den Entbindungstag selbst und für die ersten acht Wochen nach der Entbindung eine Betriebshilfe nach Maßgabe der Abs. 2 und 3; Müttern nach Frühgeburten, Mehrlingsgeburten und Kaiserschnittentbindungen gebührt diese Leistung nach der Entbindung durch zwölf Wochen. Die Achtwochenfrist vor der voraussichtlichen Entbindung ist auf Grund eines ärztlichen Zeugnisses zu berechnen. Erfolgt die Entbindung zu einem anderen als dem vom Arzt angenommenen Zeitpunkt, so verkürzt oder verlängert sich die Frist vor der Entbindung entsprechend. Die Frist nach der Entbindung verlängert sich jedoch in jedem Fall bis zu dem Zeitpunkt, in dem unter der Annahme der Geltung der Vorschriften des Mutterschutzrechtes ein Beschäftigungsverbot enden würde. Über die Frist von acht Wochen vor der Entbindung hinaus gebührt die Leistung der Betriebshilfe, wenn bei Fortdauer der Tätigkeit Leben oder Gesundheit von Mutter oder Kind gefährdet wäre und dies durch ein amtsärztliches Zeugnis nachgewiesen wird.
@@ -1360,7 +1360,7 @@ von der Hilfe zur Entlastung der Wöchnerin verrichtet wird.
 § 99b. Der Ausgleichsfonds für Familienbeihilfen leistet der Sozialversicherungsanstalt der Bauern einen Beitrag in der Höhe von 70% der Aufwendungen für die Leistungen nach § 98 und in der Höhe von 100% der Aufwendungen für die Leistungen nach § 99.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40025708","since":"2002-01-01","amended_by":"BGBl. II Nr. 475/2001"} -->
+<!-- {"label":"§ 100","id":"NOR40037358","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
 
 **Maßnahmen zur Festigung der Gesundheit**
 § 100. (1) Der Versicherungsträger als Krankenversicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft sowie unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit Maßnahmen zur Festigung der Gesundheit gewähren.
@@ -1649,7 +1649,7 @@ hatte, es sei denn, daß der Anspruch gemäß lit. a oder b wegen Verbüßung ei
 - 7. Zeiten einer Untersuchungshaft, wenn das strafgerichtliche Verfahren gemäß § 90 oder § 109 der Strafprozeßordnung eingestellt worden ist oder mit einem Freispruch geendet hat, sowie Zeiten einer Strafhaft, wenn das wiederaufgenommene strafgerichtliche Verfahren eingestellt worden ist oder mit einem Freispruch geendet hat.
 
 ## § 113
-<!-- {"label":"§ 113","id":"NOR40022075","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 113","id":"NOR40022076","since":"2003-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
 
 **Bemessungsgrundlage**
 § 113. (1) Bemessungsgrundlage für die Leistungen aus der Pensionsversicherung ist die Summe der 180 höchsten monatlichen Gesamtbeitragsgrundlagen (§ 118) aus dem Zeitraum vom erstmaligen Eintritt in die Versicherung bis zum Ende des letzten vor dem Stichtag oder dem Bemessungszeitpunkt gemäß § 134 liegenden Kalenderjahres, geteilt durch 210. Liegen weniger als 180 Beitragsmonate vor, so ist die Bemessungsgrundlage die Summe der monatlichen Gesamtbeitragsgrundlagen aus den vorhandenen Beitragsmonaten, geteilt durch die um ein Sechstel erhöhte Zahl dieser Beitragsmonate. Die Bemessungsgrundlage ist auf Cent aufzurunden.
@@ -1823,7 +1823,7 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 (5) Ein Antrag auf vorzeitige Alterspension bei Arbeitslosigkeit gemäß Abs. 1 ist nicht zulässig, wenn bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes besteht. Dies gilt nicht für einen Anspruch auf Gleitpension gemäß § 122b Abs. 1 Z 1 lit. b.
 
 ## § 122b
-<!-- {"label":"§ 122b","id":"NOR40027145","since":"2002-01-01","amended_by":"BGBl. I Nr. 3/2002"} -->
+<!-- {"label":"§ 122b","id":"NOR40037359","since":"2003-01-01"} -->
 
 **Gleitpension**
 § 122b. (1) Anspruch auf Gleitpension hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
@@ -2028,7 +2028,7 @@ zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 
 (2) Der Kinderzuschuß beträgt 29,07 € monatlich.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40025711","since":"2002-01-01","amended_by":"BGBl. II Nr. 475/2001"} -->
+<!-- {"label":"§ 136","id":"NOR40037361","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
 
 **Witwen(Witwer)pension, Ausmaß**
 § 136. (1) Das Ausmaß der Witwen(Witwer)pension ergibt sich aus einem Hundertsatz der Pension des (der) Versicherten. Als Pension gilt, wenn der (die) Versicherte im Zeitpunkt des Todes
@@ -2158,7 +2158,7 @@ Anm. 2: für 2002: 152,18 €
 für 2003: 156,14 €)
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR40025713","since":"2002-01-01","amended_by":"BGBl. II Nr. 475/2001"} -->
+<!-- {"label":"§ 141","id":"NOR40039728","since":"2003-01-01","amended_by":"BGBl. II Nr. 146/2003"} -->
 
 **Richtsätze**
 § 141. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
@@ -2326,13 +2326,15 @@ sofern diese Tätigkeiten durch den Betriebsführer selbst oder in dessen ausdr�
 (2) Eine Krankheit, die ihrer Art nach nicht in der Anlage 1 zum ASVG enthalten ist, gilt im Einzelfall als Berufskrankheit, wenn der Versicherungsträger auf Grund gesicherter wissenschaftlicher Erkenntnisse feststellt, daß diese Krankheit ausschließlich oder überwiegend durch die Verwendung schädigender Stoffe oder Strahlen bei einer vom Versicherten ausgeübten Tätigkeit entstanden ist; diese Feststellung bedarf zu ihrer Wirksamkeit der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales.
 
 ## § 148f
-<!-- {"label":"§ 148f","id":"NOR40022090","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
+<!-- {"label":"§ 148f","id":"NOR40034979","since":"2003-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Bemessungsgrundlage für die Geldleistungen**
 § 148f. (1) Für die gemäß § 3 Abs. 1 Versicherten gilt als Bemessungsgrundlage ein jährlicher Betrag von 15 033,54 € (Anm. 1); dies gilt auch, wenn mehrere gemäß § 3 Abs. 1 versicherte Tätigkeiten vorliegen. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit dem jeweiligen Anpassungsfaktor (§ 45) vervielfachte Betrag.
-(2) Abweichend von Abs. 1 ist auch die Bemessungsgrundlage nach § 178 Abs. 1 ASVG in Verbindung mit § 181 ASVG zu bilden und mit der Bemessungsgrundlage nach Abs. 1 zu vergleichen. Als Bemessungsgrundlage für die Geldleistungen ist die höhere Bemessungsgrundlage heranzuziehen.
-(__________________
-Anm.: gemäß BGBl. II Nr. 475/2001 für 2002: 15 198,91 €)
+(2) Abweichend von Abs. 1 ist auch die Bemessungsgrundlage nach § 178 Abs. 1 ASVG in Verbindung mit § 181 Abs. 2 Z 2 ASVG zu bilden und mit der Bemessungsgrundlage nach Abs. 1 zu vergleichen. Als Bemessungsgrundlage für die Geldleistungen ist die höhere Bemessungsgrundlage heranzuziehen.
+(_________________
+Anm. 1: gemäß BGBl. II Nr. 479/2002 für 2003: 15 274,90 €
+gemäß BGBl. II Nr. 611/2003 für 2004: 15 427,65 €
+gemäß BGBl. II Nr. 531/2004 für 2005: 15 659,06 €)
 
 ## § 148g
 <!-- {"label":"§ 148g","id":"NOR40006206","since":"1999-01-01","amended_by":"BGBl. I Nr. 140/1998"} -->
@@ -2723,7 +2725,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (2) Als Angehöriger gilt jeweils auch eine Person aus dem Kreis der Eltern, Wahl-, Stief- und Pflegeeltern, der Kinder, Wahl-, Stief- und Pflegekinder, der Enkel oder der Geschwister des (der) Versicherten, die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt, wenn ein im gemeinsamen Haushalt lebender arbeitsfähiger Ehegatte nicht vorhanden ist. Angehöriger aus diesem Grund kann nur eine einzige Person sein.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40025716","since":"2002-01-01","amended_by":"BGBl. II Nr. 475/2001"} -->
+<!-- {"label":"§ 152","id":"NOR40037366","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
 
 **Medizinische Maßnahmen**
 § 152. (1) Die medizinischen Maßnahmen der Rehabilitation umfassen:
@@ -2804,7 +2806,7 @@ In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpa
 § 160. Der Versicherungsträger hat die von ihm jeweils zu treffenden Maßnahmen der Rehabilitation mit den in Frage kommenden Versicherungsträgern und Einrichtungen zu koordinieren und aufeinander abzustimmen. § 307c des Allgemeinen Sozialversicherungsgesetzes gilt entsprechend.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR40025718","since":"2002-01-01","amended_by":"BGBl. II Nr. 475/2001"} -->
+<!-- {"label":"§ 161","id":"NOR40037368","since":"2003-01-01","amended_by":"BGBl. II Nr. 479/2002"} -->
 
 **Gesundheitsvorsorge des Versicherungsträgers**
 § 161. (1) Der Versicherungsträger kann unter Berücksichtigung des Fortschrittes der medizinischen Wissenschaft, unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und auf die Auslastung der zur Verfügung stehenden Einrichtungen Versicherten und Pensionisten geeignete Maßnahmen der Gesundheitsvorsorge gewähren.
@@ -3478,7 +3480,7 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 (2) Der Bundesminister für soziale Verwaltung hat nach Anhörung des Hauptverbandes der österreichischen Sozialversicherungsträger nähere Vorschriften über den Umfang, den Inhalt und die Form der vom Versicherungsträger zu führenden Aufzeichnungen zu erlassen.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR40022628","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2001"} -->
+<!-- {"label":"§ 217","id":"NOR40034985","since":"2003-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Mitwirkung von Behörden und gesetzlichen beruflichen Vertretungen**
 § 217. (1) Die Finanzämter, die Behörden der Kriegsopferversorgung und die gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Pflichtversicherten haben dem Versicherungsträger die für die Leistungsansprüche der einzelnen Versicherten bedeutenden, von diesen Stellen im Rahmen ihres Wirkungsbereiches festgestellten Tatsachen bekanntzugeben. Die Auskunftspflicht der Finanzämter erstreckt sich nicht auf Tatsachen, die aus finanzbehördlichen Bescheiden ersichtlich sind.
@@ -3490,7 +3492,7 @@ Für die Beurteilung der Bonität von Kreditinstituten können Mindest-Ratings d
 - 5. Name und Anschrift eines allfälligen Zustellungsbevollmächtigten;
 - 6. Berechnungsgrundlagen bei Gesamtflächenänderungen, die gemäß § 21 Abs. 1 Z 1 lit. a des Bewertungsgesetzes zu keiner Wertfortschreibung führen.
 Sofern ein Einkommensteuerbescheid oder ein Bescheid zur Feststellung von Einkünften ergangen ist und Einkünfte aus land(forst)wirtschaftlicher Tätigkeit enthält, haben die Abgabenbehörden des Bundes darüber hinaus dem Versicherungsträger nach Maßgabe des Abs. 4 die erforderlichen Daten über die dem Bescheid zugrundeliegenden Einkünfte aus Tätigkeiten, deren Beitragsgrundlage gemäß der Anlage 2 nach § 23 Abs. 1 Z 2 und 3 sowie Abs. 1a zu bilden ist, unter Angabe des Namens (Familienname und Vorname), der Anschrift, des Geburtsdatums und der Versicherungsnummer des Steuerpflichtigen sowie des Namens und der Anschrift eines allfälligen Zustellungsbevollmächtigten zu übermitteln. Wird im Falle einer Beitragsgrundlagenoption nach § 23 Abs. 1a ein Einkommensteuerbescheid mangels eines einkommensteuerrechtlich maßgeblichen Einkommens nicht erlassen, so haben die Abgabenbehörden dies dem Versicherungsträger mitzuteilen.
-(2a) Der Versicherungsträger hat nach Maßgabe des Abs. 4 eine Beitragsgrundlagenoption nach § 23 Abs. 1a sowie deren Widerruf unter Angabe des Namens (Familienname und Vorname), der Anschrift und der Versicherungsnummer des Versicherten an die Abgabenbehörden des Bundes zu übermitteln.
+(2a) Der Versicherungsträger hat nach Maßgabe des Abs. 4 eine Beitragsgrundlagenoption nach § 23 Abs. 1a sowie deren Widerruf unter Angabe des Namens (Familienname und Vorname), der Anschrift und der Versicherungsnummer des Versicherten an die Abgabenbehörden des Bundes zu übermitteln. Weiters hat der Versicherungsträger unter Angabe des Namens (Familienname und Vorname), der Anschrift und der Versicherungsnummer des Versicherten an die Abgabenbehörden des Bundes jene Fälle zu übermitteln, in denen die Beitragsgrundlage nach § 23 Abs. 4e länger als drei Beitragsjahre zur Anwendung gelangt.
 (3) Die übermittelten Daten dürfen nur für Zwecke der Feststellung der Versicherungs- und Beitragspflicht sowie zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
 (4) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von in Abs. 2 und 2a genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
 
@@ -4728,7 +4730,7 @@ Nachzahlungsbeträge sind in Eurobeträgen vorzuschreiben und einzubringen. Wert
 | XX | 2 550 | 2 731 | 2 937 | 3 200 | 3 531 | 3 897 | 4 343 | 5 143 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40027169","since":"2002-01-01","amended_by":"BGBl. I Nr. 3/2002"} -->
+<!-- {"label":"Anl. 2","id":"NOR40034991","since":"2003-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
 
 **Anlage 2**
 **Beitragsrechtliche Zuordnung gemäß § 23 von Einkommen aus land- und forstwirtschaftlichen Unternehmertätigkeiten gemäß § 2 Abs. 1 Z 1**
@@ -4738,8 +4740,7 @@ Nachzahlungsbeträge sind in Eurobeträgen vorzuschreiben und einzubringen. Wert
 | 2.1 | Gewerbliche Nutztierhaltung einschließlich Lohnmast (§ 21 Abs. 1 Z 2 EStG 1988 in Verbindung mit § 30 Abs. 3 bis 7 des Bewertungsgesetzes 1955) | § 23 Abs. 1 Z 1, wenn ein Einheitswert festgestellt wird, oder § 23 Abs. 1 Z 2, wenn kein Einheitswert festgestellt wird |
 | 2.2 | Gewerbliche Pflanzenproduktion (Obst-Wein-Gemüse-Gartenbau) (§ 21 Abs. 1 Z 1 EStG 1988 in Verbindung mit § 30 Abs. 9 bis 11 des Bewertungsgesetzes 1955) | § 23 Abs. 1 Z 1, wenn ein Einheitswert festgestellt wird, oder § 23 Abs. 1 Z 2, wenn kein Einheitswert festgestellt wird |
 | 3. | Nebengewerbe der Land- und Forstwirtschaft gemäß § 2 Abs. 4 GewO 1994: |
-| 3.1.1 | Vermarktung überwiegend eigener Naturprodukte; Be- und Verarbeitung überwiegend eigener Naturprodukte sowie Mostbuschenschank, sofern die Einnahmen aus diesen Tätigkeiten 3 700 € nicht übersteigen | im § 23 Abs. 1 Z 1 enthalten |
-| 3.1.2 | Be- und Verarbeitung überwiegend eigener Naturprodukte sowie Mostbuschenschank, sofern die Einnahmen aus diesen Tätigkeiten 3 700 € übersteigen | § 23 Abs. 1 Z 3 |
+| 3.1 | Be- und Verarbeitung überwiegend eigener Naturprodukte sowie Mostbuschenschank unter Anwendung eines einmaligen Freibetrages von 3 700 € jährlich | § 23 Abs. 1 Z 3 |
 | 3.2.1 | Dienstleistungen mit oder ohne Betriebsmittel für andere land(forst)wirtschaftliche Betriebe einschließlich der Tätigkeit als Betriebshelfer im Rahmen eines Maschinen- und Betriebshilferinges sowie als Holzakkordant, sofern die Einnahmen aus diesen Tätigkeiten 24 200 € nicht übersteigen | in § 23 Abs. 1 Z 1 enthalten |
 | 3.2.2 | Dienstleistungen mit oder ohne Betriebsmittel für andere land(forst)wirtschaftliche Betriebe einschließlich der Tätigkeit als Betriebshelfer im Rahmen eines Maschinen- und Betriebshilferinges sowie als Holzakkordant, sofern die Einnahmen aus diesen Tätigkeiten 24 200 € übersteigen | § 23 Abs. 1 Z 3 |
 | 3.3 | Kommunaldienstleistungen gemäß § 2 Abs. 4 Z 4 lit. a bis c GewO 1994 | § 23 Abs. 1 Z 3 |
