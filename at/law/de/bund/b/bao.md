@@ -371,6 +371,12 @@ anvertraut oder zugänglich geworden sind, unbefugt offenbart oder verwertet.
 - b) wenn sie auf Grund einer gesetzlichen Verpflichtung erfolgt oder wenn sie im zwingenden öffentlichen Interesse gelegen ist oder
 - c) wenn ein schutzwürdiges Interesse offensichtlich nicht vorliegt oder ihr diejenigen zustimmen, deren Interessen an der Geheimhaltung verletzt werden könnten.
 
+## § 48b
+<!-- {"label":"§ 48b","id":"NOR12054960","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+§48b. (1) Die Abgabenbehörden sind verpflichtet, von ihnen aufgegriffene Umstände über Personen, die unter §4 Abs.3 Z12 oder Abs.4 ASVG fallen könnten, im Wege des Austausches von Nachrichten für Zwecke der Durchführung des Versicherungs-, Melde- und Beitragswesens den örtlich zuständigen Gebietskrankenkassen mitzuteilen.
+(2) Die Abgabenbehörden sind berechtigt, die zuständigen Behörden zu verständigen, wenn sie im Rahmen ihrer Tätigkeit zu einem begründeten Verdacht gelangen, daß eine Übertretung arbeitsrechtlicher, sozialversicherungsrechtlicher, gewerberechtlicher oder berufsrechtlicher Vorschriften vorliegt.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12043822","since":"1962-01-01"} -->
 
@@ -1129,15 +1135,15 @@ verpflichtet, für Zwecke der Erhebung der Abgaben vom Einkommen Bücher zu füh
 § 157. In Abgabenvorschriften enthaltene Bestimmungen über besondere Überwachungsmaßnahmen bleiben unberührt.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR12052921","since":"1993-12-01","amended_by":"BGBl. Nr. 818/1993"} -->
+<!-- {"label":"§ 158","id":"NOR12054962","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **E. Beistandspflicht.**
 §158. (1) Die Abgabenbehörden sind für Zwecke der Abgabenerhebung berechtigt, mit allen Dienststellen der Körperschaften des öffentlichen Rechtes (soweit sie nicht als gesetzliche Berufsvertretungen tätig sind) und mit der Oesterreichischen Nationalbank (in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung) unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartigen Ersuchschreiben ist mit möglichster Beschleunigung zu entsprechen oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
 (2) Die Beantwortung von Ersuchschreiben gemäß Abs.1 darf mit dem Hinweis auf gesetzliche Verpflichtungen zur Verschwiegenheit nur dann abgelehnt werden, wenn diese Verpflichtungen Abgabenbehörden gegenüber ausdrücklich auferlegt sind.
 (3) Die Dienststellen der Gebietskörperschaften sind ferner verpflichtet, den Abgabenbehörden jede zur Durchführung der Abgabenerhebung dienliche Hilfe zu leisten. Insbesondere haben die Gerichte Abschriften von abgabenrechtlich bedeutsamen Urteilen, Beschlüssen oder sonstigen Aktenstücken nach näherer Anordnung des Bundesministeriums für Justiz, die im Einvernehmen mit dem Bundesministerium für Finanzen zu treffen ist, den zuständigen Abgabenbehörden zu übermitteln.
-(4) Für Zwecke der Abgabenerhebung sind die Abgabenbehörden berechtigt, auf automationsunterstütztem Weg Einsicht in das
-automationsunterstützt geführte Grundbuch und in das
-automationsunterstützt geführte Firmenbuch zu nehmen. Diese Berechtigung umfaßt auch die Einsichtnahme in das Personenverzeichnis des Grundbuchs.
+(4) Für Zwecke der Abgabenerhebung sind die Abgabenbehörden berechtigt, auf automationsunterstütztem Weg Einsicht in das automationsunterstützt geführte Grundbuch, in das automationsunterstützt geführte Firmenbuch, in das
+automationsunterstützt geführte Zentrale Melderegister und in das
+automationsunterstützt geführte zentrale Gewerberegister zu nehmen. Die Berechtigung zur Einsicht in das Grundbuch umfaßt auch die Einsichtnahme in das Personenverzeichnis des Grundbuchs. Die Berechtigung zur Einsicht in das Firmenbuch umfaßt auch die bundesweite Suche nach im Zusammenhang mit den Rechtsträgern gespeicherten Personen.
 (5) Die Vorschriften zum Schutz des Brief-, Post- und Fernmeldegeheimnisses bleiben unberührt.
 
 ## § 159
@@ -1355,9 +1361,9 @@ nicht auch für die Erhebung der Abgaben vom Einkommen und Vermögen des Unterne
 (3) Abs. 1 und 2 sind sinngemäß auf Partizipationsscheine (§ 75 Abs. 4 Bewertungsgesetz 1955, BGBl. Nr. 148) anzuwenden.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR12043964","since":"1986-01-01","amended_by":"BGBl. Nr. 537/1985"} -->
+<!-- {"label":"§ 190","id":"NOR12054963","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§190. (1) Auf Feststellungen gemäß §§185 bis 189 finden die für die Festsetzung der Abgaben geltenden Vorschriften sinngemäß Anwendung. Dies gilt auch für Bescheide, mit denen ausgesprochen wird, daß die vorgenannten Feststellungen zu unterbleiben haben.
+§ 190. (1) Auf Feststellungen gemäß §§ 185 bis 189 finden die für die Festsetzung der Abgaben geltenden Vorschriften sinngemäß Anwendung. Die für die vorgenannten Feststellungen geltenden Vorschriften sind sinngemäß für Bescheide anzuwenden, mit denen ausgesprochen wird, daß solche Feststellungen zu unterbleiben haben.
 (2) Gesonderte Feststellungen sind, auch wenn sie mit der Festsetzung eines Steuermeßbetrages oder mit der Abgabenfestsetzung in einem Bescheid vereinigt sind, selbständig anfechtbar.
 
 ## § 191
@@ -2409,10 +2415,12 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR12052295","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
+<!-- {"label":"§ 323","id":"NOR12054964","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 §323. (1) Dieses Bundesgesetz tritt am 1.Jänner 1962 in Kraft.
 (2) §44 Abs.2 und die Bezeichnung des früheren §323 Abs.2 als §324 in der Fassung des Bundesgesetzes BGBl. Nr.257/1993 treten mit 1.Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
+(3) §61 in der Fassung des Bundesgesetzes BGBl. Nr.201/1996 tritt mit 1.September 1996 in Kraft. Verfügungen gemäß §71 Abs.1, die dem §61 in der Fassung dieses Bundesgesetzes entgegenstehen, verlieren insoweit mit dessen Inkrafttreten ihre Wirkung. Solange die Verständigung des Abgabepflichtigen vom Übergang der örtlichen Zuständigkeit als Folge der Änderung des §61 durch dieses Bundesgesetz nicht ergangen ist, können Anbringen auch noch bei der vor Inkrafttreten der Änderung des §61 durch dieses Bundesgesetz zuständig gewesenen Abgabenbehörde eingebracht werden.
+(4) §189 ist auf Zeitpunkte nach dem 31.Dezember 1993 nicht mehr anzuwenden.
 
 ## § 324
 <!-- {"label":"§ 324","id":"NOR12052296","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->

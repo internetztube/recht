@@ -61,15 +61,19 @@ des Bezuges, auf den jeweils ein Mitglied des Nationalrates Anspruch hätte, wen
 (2) Die Geldentschädigungen gemäß den §§ 4 und 5 und des Abs. 1 des vorliegenden Paragraphen sind exekutionsfrei.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR12004553","since":"1965-01-01","amended_by":"BGBl. Nr. 297/1964"} -->
+<!-- {"label":"§ 5b","id":"NOR12015831","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 5b. (1) Den Mitgliedern des Verfassungsgerichtshofes ist auf ihren Antrag nach Beendigung ihrer Amtstätigkeit ein monatlicher Ruhebezug zuzuerkennen. Der Ruhebezug gebührt von dem auf den Antrag folgenden Monatsersten an, frühestens jedoch nach Ablauf der Zeit, für die nach § 5 Abs. 1 die Geldentschädigung weiterbezogen wird.
-(2) Für den Ruhebezug gelten die pensionsrechtlichen Bestimmungen für öffentlich-rechtliche Bundesbedienstete mit der Maßgabe sinngemäß, daß kein Anspruch auf Ruhebezug besteht, wenn die Amtstätigkeit infolge eines der im § 10 Abs. 1 lit. b und c genannten Gründe endet, daß die Ruhegenußbemessungsgrundlage 80 vH der im § 4 Abs. 1 Z 4 festgesetzten Geldentschädigung beträgt, daß nach Vollendung von acht Jahren der Amtstätigkeit 50 vH der Ruhegenußbemessungsgrundlage gebühren und daß sich der Ruhebezug für jedes weitere volle Jahr der Amtstätigkeit um 6 vH der Ruhegenußbemessungsgrundlage erhöht.
+(2) Für den Ruhebezug gelten die pensionsrechtlichen Bestimmungen für öffentlich-rechtliche Bundesbedienstete mit der Maßgabe sinngemäß, daß kein Anspruch auf Ruhebezug besteht, wenn die Amtstätigkeit infolge eines der im § 10 Abs. 1 lit. b und c genannten Gründe endet, daß die Ruhegenußbemessungsgrundlage 80 vH der im § 4 Abs. 1 Z 4 festgesetzten Geldentschädigung beträgt, daß nach Vollendung von acht Jahren der Amtstätigkeit 50 vH der Ruhegenußbemessungsgrundlage gebühren und daß sich der Ruhebezug für jedes weitere volle Jahr der Amtstätigkeit um 6 vH der Ruhegenußbemessungsgrundlage erhöht. § 4 Abs. 3 bis 5 des Pensionsgesetzes 1965 ist mit den Maßgaben anzuwenden, daß
+- 1. anstelle der Versetzung in den Ruhestand die Amtsenthebung vor dem vollendeten 60. Lebensjahr nach § 10 Abs. 1 lit. a oder d dieses Bundesgesetzes zu treten hat und
+- 2. die Ruhegenußbemessungsgrundlage für jeden Monat, der zwischen dem Zeitpunkt der Amtsenthebung und dem Ablauf des Monates liegt, in dem das Mitglied sein 60. Lebensjahr vollendet haben wird, um 0,1667 Prozentpunkte zu kürzen ist.
+Der Ruhebezug darf 50% der Ruhegenußbemessungsgrundlage nicht unterschreiten.
 
 ## § 5c
-<!-- {"label":"§ 5c","id":"NOR12004554","since":"1965-01-01","amended_by":"BGBl. Nr. 297/1964"} -->
+<!-- {"label":"§ 5c","id":"NOR12015832","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 5c. (1) Jenen Mitgliedern, die die Funktion des Präsidenten, des Vizepräsidenten oder eines ständigen Referenten ausgeübt haben, gebühren zu dem Ruhebezug Zulagen. Die Zulage beträgt für jedes volle Jahr, in dem eine dieser Funktionen ausgeübt wurde, 8 v. H. des Differenzbetrages zwischen der Geldentschädigung nach § 4 Abs. 1 Z 1 bis 3 und der Geldentschädigung nach § 4 Abs. 1 Z 4, höchstens jedoch 80 v. H. des der höchsten innegehabten Funktion entsprechenden Differenzbetrages. Für die höhere Funktion nicht zur Auswirkung gelangende Zeiten sind dabei der Dauer der nächst niedrigeren innegehabten Funktion zuzurechnen.
+§ 5c. (1) Jenen Mitgliedern, die die Funktion des Präsidenten, des Vizepräsidenten oder eines ständigen Referenten ausgeübt haben, gebühren zu dem Ruhebezug Zulagen. Die Zulage beträgt für jedes volle Jahr, in dem eine dieser Funktionen ausgeübt wurde, 8 v. H. des Differenzbetrages zwischen der Geldentschädigung nach § 4 Abs. 1 Z 1 bis 3 und der Geldentschädigung nach § 4 Abs. 1 Z 4, höchstens jedoch 80 v. H. des der höchsten innegehabten Funktion entsprechenden Differenzbetrages. Für die höhere Funktion nicht zur Auswirkung gelangende Zeiten sind dabei der Dauer der nächst niedrigeren innegehabten Funktion zuzurechnen. Im Falle einer Kürzung der Ruhegenußbemessungsgrundlage nach § 5b Abs. 2 letzter Satz ist das im
+2. Satz festgelegte Höchstausmaß der Zulage entsprechend zu kürzen.
 (2) Hat das Mitglied noch keinen Anspruch auf Ruhebezug im Sinne des § 5b erworben, jedoch zumindest drei Jahre Funktionen nach Abs. 1 innegehabt, so ist ihm auf Antrag ein monatlicher Ruhebezug in Höhe der Zulage zuzuerkennen.
 
 ## § 5d
@@ -754,7 +758,7 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 § 88. Der Partei, die unterliegt oder die den Beschwerdeführer klaglos gestellt hat, kann auf Antrag der Ersatz der Prozeßkosten auferlegt werden. Das gleiche gilt sinngemäß für den Fall, daß der Beschwerdeführer die Beschwerde vor der mündlichen Verhandlung zurückzieht, ohne klaglos gestellt worden zu sein.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR12015538","since":"1995-12-16","amended_by":"BGBl. Nr. 820/1995"} -->
+<!-- {"label":"§ 89","id":"NOR12015834","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Dritter Abschnitt**
 **Schlußbestimmungen**
@@ -762,6 +766,10 @@ J. Bei Beschwerden wegen Verletzung verfassungsgesetzlich gewährleisteter Recht
 (2) § 5e und § 5h in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 treten mit 1. Jänner 1995 in Kraft.
 (3) § 5e in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 tritt mit 1. Mai 1995 in Kraft.
 (4) § 5e Abs. 2 und § 5h Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 820/1995 treten mit 1. Jänner 1996 in Kraft.
+(5) In der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten in Kraft:
+- 1. § 5b Abs. 2 und § 5c Abs. 1 mit 1. Mai 1996,
+- 2. § 5h mit 1. Juni 1996.
+(6) Auf Mitglieder des Verfassungsgerichtshofes, deren Amtsenthebung vor dem 16. Februar 1996 eingeleitet wurde, ist § 5b Abs. 2 in der bis zum Ablauf des 30. April 1996 geltenden Fassung anzuwenden.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR12014163","since":"1993-07-31","amended_by":"BGBl. Nr. 510/1993"} -->

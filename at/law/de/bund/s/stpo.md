@@ -2883,7 +2883,7 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (2) Werden Beschuldigte zu Wagen befördert, so haben die Gemeinden den nötigen Vorspann beizuschaffen und dafür die Vergütung nach den für den Vorspann bestehenden Vorschriften anzusprechen.
 
 ## § 381
-<!-- {"label":"§ 381","id":"NOR12036982","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 381","id":"NOR12038467","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 § 381. (1) Die Kosten des Strafverfahrens, die von der zum Kostenersatze verpflichteten Partei zu ersetzen sind, umfassen:
 - 1. einen Pauschalbetrag als Anteil an den im folgenden nicht besonders angeführten Kosten der Strafrechtspflege einschließlich der Kosten von Amtshandlungen der Sicherheitsbehörden und ihrer Organe im Dienste der Strafjustiz (Pauschalkostenbeitrag);
@@ -2897,10 +2897,10 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (BGBl. Nr. 267/1968, Art. I; BGBl. Nr. 145/1969, Art. II Z. 2)
 (2) Diese Kosten werden, soweit sich aus besonderen gesetzlichen Vorschriften nichts anderes ergibt, mit Ausnahme der unter Abs. 1 Z. 3, 7 und 8 bezeichneten Kosten vom Bunde vorgeschossen, vorbehaltlich des Rückersatzes nach den Bestimmungen der §§ 389 bis 391. (BGBl. Nr. 267/1968, Art. I; BGBl. Nr. 145/1969, Art. II Z. 2)
 (3) Der Pauschalkostenbeitrag (Abs. 1 Z 1) darf folgende Beträge nicht übersteigen:
-- 1. im Verfahren vor den Geschworenengerichten 30 000 S,
-- 2. im Verfahren vor den Schöffengerichten 15 000 S,
-- 3. im Verfahren vor dem Einzelrichter des Gerichtshofes erster Instanz 6 000 S,
-- 4. im Verfahren vor den Bezirksgerichten 3 000 S.
+- 1. im Verfahren vor den Geschworenengerichten 60 000 S,
+- 2. im Verfahren vor den Schöffengerichten 30 000 S,
+- 3. im Verfahren vor dem Einzelrichter des Gerichtshofes erster Instanz 12 000 S,
+- 4. im Verfahren vor den Bezirksgerichten 6 000 S.
 (4) Spricht ein Gerichtshof lediglich eine Verurteilung wegen einer in die Zuständigkeit der Bezirksgerichte fallenden strafbaren Handlung aus, so darf der Pauschalkostenbeitrag den für das Verfahren vor den Bezirksgerichten vorgesehenen Betrag nicht übersteigen. Im Verfahren vor den Bezirksgerichten auf Grund einer Privatanklage ist ein Pauschalkostenbeitrag nicht zu bestimmen, wenn keine Hauptverhandlung stattgefunden hat und auch keine Zeugen- oder Sachverständigengebühren aufgelaufen sind. (BGBl. Nr. 267/1968, Art. I; BGBl. Nr. 423/1974, Art. I Z. 109)
 (5) Bei Bemessung des Pauschalkostenbeitrages sind die Belastung der im Strafverfahren tätigen Behörden und Dienststellen und das Ausmaß der diesen erwachsenen, nicht besonders zu vergütenden Auslagen sowie das Vermögen, das Einkommen und die anderen für die wirtschaftliche Leistungsfähigkeit des Ersatzpflichtigen maßgebenden Umstände zu berücksichtigen. (BGBl. Nr. 267/1968, Art. I)
 (6) Die Kosten für die Beiziehung eines Dolmetschers sind bei Bemessung des Pauschalkostenbeitrages nicht zu berücksichtigen, wenn die Beiziehung notwendig war, weil der Angeklagte der Gerichtssprache nicht hinreichend kundig ist. Das gleiche gilt für Kosten, die daraus erwachsen, daß der Angeklagte wegen eines Gebrechens nicht fähig ist, sich mit dem Gericht zu verständigen, und eine Person zugezogen werden muß, die fähig ist, die Verständigung zwischen dem Gericht und dem Angeklagten zu vermitteln. Weitergehende Rechte, die sprachlichen Minderheiten bundesgesetzlich eingeräumt sind, bleiben unberührt. (BGBl. Nr. 267/1968, Art. I)

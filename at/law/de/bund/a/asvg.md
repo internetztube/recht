@@ -229,6 +229,36 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 3. für die knappschaftliche Pensionsversicherung die Versicherungsanstalt des österreichischen Bergbaues mit dem Sitz in Graz.
 (2) Die Träger der Pensionsversicherung führen die Pensionsversicherung, für die sie zuständig sind, nach den Vorschriften dieses Bundesgesetzes durch. Sie sind nach Maßgabe der jeweils hiefür geltenden Vorschriften berechtigt, Einrichtungen zur Erfüllung der in den §§ 300 bis 307d bezeichneten Aufgaben, ausgenommen Einrichtungen zur Durchführung von Maßnahmen gemäß § 34 Abs. 2 Z 2 und 3 des Arbeitsmarktservicegesetzes zu errichten, zu erwerben und zu betreiben oder sich an Einrichtungen zur Erfüllung der in den §§ 300 bis 307d bezeichneten Aufgaben zu beteiligen.
 
+## § 26
+<!-- {"label":"§ 26","id":"NOR12093466","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**2. UNTERABSCHNITT.**
+**Zuständigkeit der Versicherungsträger.**
+**Sachliche Zuständigkeit der Träger der Krankenversicherung.**
+§ 26. (1) Zur Durchführung der Krankenversicherung sind – unbeschadet der Bestimmungen des § 16 Abs. 5 über die Selbstversicherung – sachlich zuständig:
+- 1. die Gebietskrankenkassen, soweit nicht einer der unter Z. 3 bis 5 genannten Versicherungsträger zuständig ist;
+(Anm.: Z 2 aufgehoben durch Art. I Z 17 lit. c, BGBl. Nr. 31/1973)
+- 3. die Betriebskrankenkassen
+  - a) für Beschäftigte in Betrieben, für die sie errichtet sind, und für die in den Einrichtungen der Betriebskrankenkassen zur Krankenbehandlung Beschäftigten;
+  - b) für die Bezieher einer Rente aus einer Pensionsversicherung, soweit nicht die Rente von der Versicherungsanstalt der österreichischen Eisenbahnen oder der Versicherungsanstalt des österreichischen Bergbaues ausgezahlt wird, und zwar die Betriebskrankenkasse, die für die Krankenversicherung in der letzten Beschäftigung vor dem Entstehen des Rentenanspruches zuständig war, wenn aber der Bezieher der Rente im Zeitpunkt des Entstehens des Rentenanspruches selbstversichert war, nur unter der Voraussetzung, daß diese Selbstversicherung bei der Betriebskrankenkasse bestanden hat;
+  - c) für Personen, die unmittelbar vor Antritt des ordentlichen oder außerordentlichen Präsenzdienstes die Voraussetzungen der lit. a erfüllt hatten;
+- 4. die Versicherungsanstalt der österreichischen Eisenbahnen
+  - a) für die bei den öffentlichen Eisenbahnen im Sinne des Eisenbahngesetzes 1957, BGBl. Nr. 60, mit Ausnahme der Kleinseilbahnen, ferner bei deren Eigenbetrieben und den für den Bau, Betrieb und Verkehr dienenden Hilfseinrichtungen sowie bei den Schlaf- und Speisewagenbetrieben Beschäftigten, soweit nicht eine Betriebskrankenkasse zuständig ist;
+  - b) für die bei der Versicherungsanstalt der österreichischen Eisenbahnen Beschäftigten;
+  - c) für die Bezieher einer Rente aus einer Pensionsversicherung nach diesem Bundesgesetz, wenn die Rente durch die Versicherungsanstalt der österreichischen Eisenbahnen ausgezahlt wird, und für die Bezieher einer laufenden Geldleistung aus der zusätzlichen Pensionsversicherung bei einem der im § 479 genannten Institute.
+  - d) für die Bezieher einer Rente aus der Pensionsversicherung der Angestellten, wenn die Versicherungsanstalt der österreichischen Eisenbahnen für die Krankenversicherung in der letzten Beschäftigung vor dem Entstehen des Rentenanspruches zuständig war oder gewesen wäre;
+  - e) für Personen, die unmittelbar vor Antritt des ordentlichen oder außerordentlichen Präsenzdienstes die Voraussetzungen der lit. a oder b erfüllt hatten;
+- 5. die Versicherungsanstalt des österreichischen Bergbaues
+  - a) für die in knappschaftlichen Betrieben (§ 15 Abs. 2 und 3) Beschäftigten;
+  - b) für die gemäß § 15 Abs. 4 zur knappschaftlichen Pensionsversicherung gehörenden Personen;
+  - c) für die bei der Versicherungsanstalt des österreichischen Bergbaues Beschäftigten;
+  - d) für die Bezieher einer Rente aus einer Pensionsversicherung, wenn die Rente durch die Versicherungsanstalt des österreichischen Bergbaues ausgezahlt wird;
+  - e) für Personen, die unmittelbar vor Antritt des ordentlichen oder außerordentlichen Präsenzdienstes die Voraussetzungen der lit. a, b oder c erfüllt hatten;
+  - f) für Bezieher einer Sonderunterstützung gemäß § 1 Abs. 1 oder Art. V Abs. 7 des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973, in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996.
+(2) Wird ein Dienstnehmer in demselben Beschäftigungsverhältnis vorübergehend, jedoch nicht länger als drei Monate, in einer Art beschäftigt, die die Zugehörigkeit zu einem anderen Versicherungsträger begründen würde, so bleibt die Zuständigkeit des bisherigen Versicherungsträgers auch für die Dauer der vorübergehenden Beschäftigung unberührt.
+(3) Ist eine Betriebskrankenkasse gemäß Abs. 1 Z. 3 lit. b oder Abs. 4 zuständig und verlegt der Pensionsbezieher oder derjenige, dem eine Leistung der beruflichen Ausbildung gewährt wird, in der Folge seinen Wohnsitz, so geht auf seinen Antrag die sachliche Zuständigkeit zur Durchführung der Krankenversicherung auf die örtlich in Betracht kommende Gebietskrankenkasse mit dem der Antragstellung folgenden Monatsersten über.
+(4) Für Personen, denen Leistungen der beruflichen Ausbildung gewährt werden (§ 4 Abs. 1 Z. 8), bleibt für die Dauer dieser Ausbildung jener Träger der Krankenversicherung sachlich zuständig, der die der Ausbildung zuletzt vorangegangene Krankenversicherung durchgeführt hat.
+
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12093467","since":"1990-07-01","amended_by":"BGBl. Nr. 294/1990"} -->
 
@@ -419,6 +449,12 @@ haben während des Leistungsbezuges jede Aufnahme einer Erwerbstätigkeit sowie 
 **Behandlung der Beiträge im Ausgleichs- und Konkursverfahren sowie bei der Zwangsverwaltung und Zwangsverpachtung im Exekutions- und Sicherungsverfahren.**
 § 65. (1) Für die Behandlung der Beiträge im Ausgleichs- und Konkursverfahren sind die jeweils geltenden Vorschriften der Konkurs- und der Ausgleichsordnung maßgebend.
 (2) Bei der Zwangsverwaltung von Betriebsliegenschaften sowie bei der Zwangsverwaltung oder Zwangsverpachtung von gewerblichen Unternehmungen, Handelsbetrieben und ähnlichen wirtschaftlichen Unternehmungen sind rückständige Beiträge aus dem letzten Jahre vor Bewilligung der Zwangsverwaltung oder Zwangsverpachtung, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb oder Unternehmen beziehen, vor den rückständigen Steuern und öffentlichen Abgaben zu berichtigen (§ 120 Abs. 2 Z. 3, § 121 Abs. 1, § 340 Abs. 2 und § 344 Exekutionsordnung). Im übrigen sind bei der Zwangsverwaltung von Betriebsliegenschaften rückständige Beiträge, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb beziehen, wie von der Liegenschaft zu entrichtende öffentliche Abgaben zu berichtigen (§ 120 Abs. 2 Z. 1 und § 124 Z. 2 Exekutionsordnung).
+
+## § 66
+<!-- {"label":"§ 66","id":"NOR12093520","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Sicherung der Beiträge.**
+§ 66. Die Bestimmungen der §§ 232 und 233 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind auf Beitragsforderungen nach diesem Bundesgesetz mit der Maßgabe entsprechend anzuwenden, daß an Stelle der Abgabenbehörde der Versicherungsträger tritt, der nach § 58 Abs. 6 berufen ist, die Beitragsforderung rechtlich geltend zu machen. Gegen den Sicherstellungsauftrag ist das Rechtsmittel des Einspruches (§ 412) gegeben.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12093522","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
@@ -1134,6 +1170,14 @@ gewährt werden.
 (3) Kosmetische Behandlungen gelten als Krankenbehandlung, wenn sie zur Beseitigung anatomischer oder funktioneller Krankheitszustände dienen. Andere kosmetische Behandlungen können als freiwillige Leistungen gewährt werden, wenn sie der vollen Wiederherstellung der Arbeitsfähigkeit förderlich oder aus Berufsgründen notwendig sind. Als Leistung der Krankenbehandlung gilt auch die Übernahme der für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten bei einer Organbank.
 (4) Für Angehörige, die sonst einen gesetzlichen Anspruch auf Krankenbehandlung haben, besteht kein Anspruch auf die Leistungen der Krankenbehandlung nach diesem Bundesgesetz.
 (5) Befindet sich ein Versicherter (Angehöriger) in Anstaltspflege, so besteht für diese Zeit kein Anspruch auf Leistungen der Krankenbehandlung, soweit die entsprechenden Leistungen nach dem Krankenanstaltengesetz, BGBl. Nr. 1/1957, im Rahmen der Anstaltspflege zu gewähren sind.
+
+## § 134
+<!-- {"label":"§ 134","id":"NOR12093618","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Dauer der Krankenbehandlung.**
+§ 134. (1) Die Krankenbehandlung wird während der Versicherung für die Dauer der Krankheit ohne zeitliche Begrenzung gewährt.
+(2) Besteht die Notwendigkeit der Krankenbehandlung für eine Erkrankung, die vor dem Ende der Versicherung oder vor dem Ende des Anspruches auf eine der im § 122 Abs. 2 Z. 1 genannten Leistungen eingetreten ist, über diesen Zeitpunkt hinaus, so wird für diese Erkrankung, solange es sich um ein und denselben Versicherungsfall handelt, die Krankenbehandlung ohne zeitliche Begrenzung gewährt.
+(3) Für Versicherungsfälle, die nach dem Ende der Versicherung eintreten, sind die Leistungen der Krankenbehandlung an die im § 122 Abs. 2 Z 2 bis 4 bezeichneten Personen, auch für deren Familienangehörige, längstens durch 26 Wochen zu gewähren.
 
 ## § 137
 <!-- {"label":"§ 137","id":"NOR12093621","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
@@ -3813,19 +3857,12 @@ Name (Familienname und Vorname), Versicherungsnummer und Anschrift
 **Beitragsgrundlage**
 § 471e. Bei fallweise beschäftigten Personen darf die allgemeine Beitragsgrundlage, die innerhalb eines Kalendermonates im Durchschnitt auf jeden Beschäftigungstag dieses Beitragszeitraumes entfällt, die Höchstbeitragsgrundlage nicht überschreiten. § 46 Abs. 3 letzter Satz ist nicht anzuwenden.
 
-## § 471g
-<!-- {"label":"§ 471g","id":"NOR12094056","since":"1994-07-01"} -->
+## § 471f
+<!-- {"label":"§ 471f","id":"NOR12094055","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-**Pflichtversicherung**
-§ 471g. Die in § 471f Abs. 1 bezeichneten Personen sind jeweils für den Kalendermonat pflichtversichert, in dem die Voraussetzungen gemäß § 12 Abs. 3 lit. g AlVG erfüllt sind. Das Arbeitsmarktservice hat die genannten Personen dem Träger der Krankenversicherung bekanntzugeben.
-
-## § 471h
-<!-- {"label":"§ 471h","id":"NOR12094057","since":"1994-07-01"} -->
-
-**Beitragsgrundlage, Beitragspflicht und Fälligkeit der Beiträge**
-§ 471h. (1) Beitragsgrundlage für den Kalendertag ist der Betrag von 467 S. An die Stelle dieses Betrages tritt ab Beginn eines jeden Beitragsjahres (§ 242 Abs. 6) der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
-(2) Die Beiträge für den in § 471g bezeichneten Kalendermonat hat zur Gänze der Versicherte zu tragen, wobei jedoch die für diesen Zeitraum vom Versicherten und seinem Dienstgeber bereits entrichteten Beiträge anzurechnen sind.
-(3) Die Beiträge gemäß Abs. 2 sind vom Träger der Krankenversicherung vorzuschreiben. Sie sind mit Ablauf des zweiten Werktages nach der Aufgabe der Beitragsvorschreibung zur Post bzw. mit dem Zeitpunkt der Zustellung durch Organe des Trägers der Krankenversicherung fällig.
+**ABSCHNITT Ib**
+**Versicherung von nicht als arbeitslos geltenden Personen, die vorübergehend beschäftigt sind**
+(Anm.: § 471f aufgehoben durch BGBl. Nr. 201/1996)
 
 ## § 472
 <!-- {"label":"§ 472","id":"NOR12094058","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->

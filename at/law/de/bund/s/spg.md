@@ -936,13 +936,14 @@ Sicherheitsbericht
 (2) Der Sicherheitsbericht enthält einen Bericht über die Vollziehung dieses Bundesgesetzes im abgelaufenen Jahre, der über die Schwerpunkte der Tätigkeit der Sicherheitsbehörden und der Organe des öffentlichen Sicherheitsdienstes Aufschluß gibt. Darüber hinaus enthält der Sicherheitsbericht die Kriminal- und die Verurteiltenstatistik dieses Jahres, Angaben über kriminalpolitisch wesentliche Entwicklungen aus der Sicht der Bundesminister für Inneres und für Justiz, statistische Angaben über die in diesem Jahre gemäß den §§ 88 bis 90 geführten Verfahren sowie über die gegen Organe des öffentlichen Sicherheitsdienstes erhobenen Vorwürfe aus disziplinar- und strafrechtlicher Sicht.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12063396","since":"1993-05-01"} -->
+<!-- {"label":"§ 94","id":"NOR12065566","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **8. Teil**
 **Schlußbestimmungen**
 **Inkrafttreten**
 § 94. (1) Dieses Bundesgesetz tritt mit 1. Mai 1993 in Kraft, § 62 tritt mit 1. Jänner 1994 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem Inkrafttreten dieses Bundesgesetzes in Kraft gesetzt werden.
+(3) Die §§ 27a, 88 Abs. 4, 89 Abs. 5 und 92a in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Juli 1996, die §§ 5a, 5b, 48a und 91 Abs. 2 mit 1. August 1996 in Kraft.
 
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12063397","since":"1993-05-01"} -->
@@ -958,19 +959,20 @@ Sicherheitsbericht
 (2) Sofern am Tage des Inkrafttretens dieses Bundesgesetzes Sicherheitsdirektionen ihren Sitz außerhalb der Landeshauptstadt haben, kann dieser Zustand ungeachtet § 7 Abs. 1 aufrechterhalten werden.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12063399","since":"1993-05-01"} -->
+<!-- {"label":"§ 97","id":"NOR12065567","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Außerkrafttreten**
-§ 97. Mit dem Inkrafttreten dieses Bundesgesetzes treten – soweit sie noch in Kraft stehen – folgende Rechtsvorschriften außer Kraft:
+§ 97. (1) Mit dem Inkrafttreten dieses Bundesgesetzes treten – soweit sie noch in Kraft stehen – folgende Rechtsvorschriften außer Kraft:
 - 1. die Allerhöchste Entschließung vom 10. Juli 1850 über die Grundzüge für die Organisation der Polizeibehörden;
 - 2. der Erlaß des Ministeriums des Inneren vom 10. Dezember 1850, Zl. 6.370, über den Wirkungskreis der k. k. Polizeibehörden;
 - 3. die Kaiserliche Entschließung vom 25. April 1852 über den Wirkungskreis der obersten Polizeibehörde;
 - 4. der § 1 Abs. 2 und der § 3 des Gesetzes vom 27. November 1918, betreffend die Bundesgendarmerie, StGBl. Nr. 75, in der Fassung des Bundesgesetzes BGBl. Nr. 2/1936;
 - 5. die §§ 14, 16, 19 und 20 Abs. 3 des Behörden-Überleitungsgesetzes, StGBl Nr. 94/1945.
+(2) Mit dem Inkrafttreten der §§ 5a und 5b in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt das Überwachungsgebührengesetz, BGBl. Nr. 214/1964, außer Kraft.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12063400","since":"1993-05-01"} -->
+<!-- {"label":"§ 98","id":"NOR12065568","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Vollziehung
-§ 98. (1) Mit der Vollziehung des § 93 ist die Bundesregierung betraut.
+§ 98. (1) Mit der Vollziehung der §§ 5a ausgenommen Abs. 3 Z 1, 5b, 91 Abs. 2 und 93 ist die Bundesregierung betraut.
 (2) Im übrigen ist mit der Vollziehung dieses Bundesgesetzes der Bundesminister für Inneres, hinsichtlich der §§ 31 Abs. 3 und 59 Abs. 3 im Einvernehmen mit den beteiligten Bundesministern, hinsichtlich des § 47 Abs. 3 im Einvernehmen mit dem Bundesminister für Justiz betraut.
