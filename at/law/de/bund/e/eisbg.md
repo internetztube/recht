@@ -13,18 +13,21 @@ language_status: "official"
 # Eisenbahngesetz 1957
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12146245","since":"1957-03-08"} -->
+<!-- {"label":"§ 1","id":"NOR40046121","since":"2003-11-22","amended_by":"BGBl. I Nr. 103/2003"} -->
 
 ABSCHNITT I.
 Begriffsbestimmungen.
-§ 1. Eisenbahnen im Sinne dieses Bundesgesetzes sind:
-I. Öffentliche Eisenbahnen, und zwar:
-- 1. Haupt- und Nebenbahnen,
-- 2. Straßenbahnen,
-- 3. Haupt- und Kleinseilbahnen;
-II. Nicht-öffentliche Eisenbahnen, und zwar:
-- 1. Anschlußbahnen,
-- 2. Materialbahnen und Materialseilbahnen.
+§ 1. (1) Eisenbahnen im Sinne dieses Bundesgesetzes sind:
+- 1. Öffentliche Eisenbahnen, und zwar:
+  - a) Hauptbahnen;
+  - b) Nebenbahnen:
+  - c) Straßenbahnen;
+- 2. Nicht-öffentliche Eisenbahnen, und zwar:
+  - a) Anschlussbahnen;
+  - b) Materialbahnen;
+(2) Eisenbahnen sind weiters
+- 1. öffentliche Seilbahnen gemäß § 2 Z 1, 2 und 4 des Seilbahngesetzes 2003, BGBl. I Nr. 103/2003 und
+- 2. Materialseilbahnen mit Werksverkehr oder beschränkt-öffentlichem Verkehr gemäß § 2 Z 5 des Seilbahngesetzes 2003.
 
 ## § 1a
 <!-- {"label":"§ 1a","id":"NOR12159922","since":"1999-08-20","amended_by":"BGBl. I Nr. 166/1999"} -->
@@ -67,22 +70,6 @@ Eisenbahnunternehmen können Eisenbahninfrastrukturunternehmen, Eisenbahnverkehr
 (2) Für den öffentlichen Verkehr zwischen mehreren benachbarten Orten bestimmte Eisenbahnen gelten als Straßenbahnen, wenn sie infolge ihrer baulichen oder betrieblichen Einrichtungen oder nach der Art des von ihnen abzuwickelnden Verkehrs im wesentlichen den Ortsstraßenbahnen entsprechen.
 (3) Oberleitungs-Omnibusse gelten als Straßenbahnen, sofern es sich nicht um die Haftung für Schäden beim Betrieb eines Oberleitungs-Kraftfahrzeuges, wenn auch in Verbindung mit ortsfesten eisenbahntechnischen Einrichtungen, handelt.
 
-## § 6
-<!-- {"label":"§ 6","id":"NOR12146250","since":"1992-08-01"} -->
-
-§ 6. (1) Haupt- und Kleinseilbahnen sind für den öffentlichen Verkehr bestimmte durch Seile oder ähnliche Fördermittel bewegte Verkehrseinrichtungen.
-(2) Als Hauptseilbahnen gelten
-- 1. Standseilbahnen, deren Fahrbetriebsmittel auf, unter oder neben festen Führungen fahren;
-- 2. Seilschwebebahnen, deren geschlossene Fahrbetriebsmittel mit einem oder mehreren Seilen betrieblich lösbar oder nicht lösbar verbunden sind (Pendelbahnen, Umlaufbahnen und dergleichen);
-- 3. Seilschwebebahnen mit offenen Fahrbetriebsmitteln, die mit einem oder mehreren Seilen betrieblich lösbar verbunden sind (Sesselbahnen).
-(3) Als Kleinseilbahnen gelten
-- 1. Seilschwebebahnen mit offenen Fahrbetriebsmitteln, die mit dem Seil betrieblich nicht lösbar verbunden sind (Sessellifte);
-- 2. Sessellifte, die im Winter als Schlepplifte betrieben werden (Kombilifte);
-- 3. Beförderungseinrichtungen, bei denen die Fahrbetriebsmittel auf dem Boden nicht spurgebunden durch ein Seil fortbewegt werden, sowie Rückholanlagen von Sommerrodelbahnen (Schräglifte).
-(4) Nicht unter die Bestimmungen dieses Bundesgesetzes fallen:
-- 1. Beförderungsanlagen ohne Fahrbetriebsmittel, bei denen die mit Skiern oder anderen Sportgeräten auf dem Boden gleitenden oder fahrenden Personen durch ein Seil fortbewegt werden (Schlepplifte);
-- 2. spurgebundene, durch Seile bewegte Anlagen, die Beförderungszwecken innerhalb von Bauwerken dienen.
-
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12146251","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
 
@@ -92,14 +79,14 @@ Eisenbahnunternehmen können Eisenbahninfrastrukturunternehmen, Eisenbahnverkehr
 - 3. Anschlußbahnen ohne Eigenbetrieb.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12146252","since":"1957-03-08"} -->
+<!-- {"label":"§ 8","id":"NOR40046122","since":"2003-11-22","amended_by":"BGBl. I Nr. 103/2003"} -->
 
-§ 8. Materialbahnen sind für den nicht-öffentlichen Güterverkehr bestimmte Schienenbahnen, sofern sie nicht Anschlußbahnen sind. Materialseilbahnen sind für den nicht-öffentlichen Güterverkehr bestimmte Seilbahnen.
+§ 8. Materialbahnen sind für den nicht-öffentlichen Güterverkehr bestimmte Schienenbahnen, sofern sie nicht Anschlußbahnen sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12146253","since":"1957-03-08"} -->
+<!-- {"label":"§ 9","id":"NOR40046123","since":"2003-11-22"} -->
 
-§ 9. Auf Materialbahnen und Materialseilbahnen ohne beschränkt-öffentlichen Verkehr (§ 51 Abs. 4), die Bestandteil eines Bergwerkes, eines gewerblichen oder eines land- oder forstwirtschaftlichen Betriebes sind, sowie auf Bahnen, die ohne besondere Herstellung des Unterbaues angelegt werden (Feldbahnen), findet dieses Bundesgesetz keine Anwendung.
+§ 9. Auf Materialbahnen ohne beschränkt-öffentlichen Verkehr (§ 51 Abs. 4), die Bestandteil eines Bergwerkes, eines gewerblichen oder eines land- oder forstwirtschaftlichen Betriebes sind, sowie auf Bahnen, die ohne besondere Herstellung des Unterbaues angelegt werden (Feldbahnen), findet dieses Bundesgesetz keine Anwendung.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12146254","since":"1957-03-08"} -->
@@ -126,15 +113,15 @@ Eisenbahnunternehmen können Eisenbahninfrastrukturunternehmen, Eisenbahnverkehr
 so ist vorher die Entscheidung des Bundesministeriums für Verkehr und Elektrizitätswirtschaft einzuholen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40025721","since":"2002-04-01","amended_by":"BGBl. I Nr. 151/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40046124","since":"2003-11-22","amended_by":"BGBl. I Nr. 103/2003"} -->
 
 **Behördenzuständigkeit**
-§ 12. (1) Soweit sich aus diesem Gesetz keine andere Zuständigkeit ergibt, ist die Bezirksverwaltungsbehörde als Behörde zuständig für Materialbahnen und Materialseilbahnen ohne beschränktöffentlichen Verkehr (§ 51 Abs. 4) und ohne Werksverkehr (§ 51 Abs. 3) sowie für Anschlussbahnen.
+§ 12. (1) Soweit sich aus diesem Gesetz keine andere Zuständigkeit ergibt, ist die Bezirksverwaltungsbehörde als Behörde zuständig für Materialbahnen ohne beschränkt-öffentlichen Verkehr (§ 51 Abs. 4) und ohne Werksverkehr (§ 51 Abs. 3) sowie für Anschlussbahnen.
 (2) Soweit sich aus diesem Gesetz keine andere Zuständigkeit ergibt, ist der Landeshauptmann als Behörde zuständig für
 - 1. Nebenbahnen;
 - 2. Straßenbahnen;
-- 3. Seilbahnen gemäß § 6 Abs. 3;
-- 4. Materialbahnen und Materialseilbahnen gemäß § 8 mit beschränkt-öffentlichem oder mit Werksverkehr.
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 103/2003)
+- 4. Materialbahnen gemäß § 8 mit beschränkt-öffentlichem oder mit Werksverkehr.
 (3) Der Bundesminister für Verkehr, Innovation und Technologie ist als Behörde zuständig für:
 - 1. Hauptbahnen;
 - 2. die Verleihung einer Konzession nach § 17, die Erklärung der Behörde nach § 30 lit. b, die Erteilung von Genehmigungen nach § 21 Abs. 3 und § 26 Abs. 3 sowie von Bewilligungen nach § 29 Abs. 1 für Nebenbahnen;
@@ -251,13 +238,13 @@ Rechte des Eisenbahnunternehmens.
 (3) Das Eisenbahnunternehmen hat jeweils im Rahmen bestehender Rechtsvorschriften das Verhalten einschließlich der Ausbildung des Personals, das Tätigkeiten zur Gewährleistung der Sicherheit des Eisenbahnbetriebes und Eisenbahnverkehrs ausführt, durch allgemeine Anordnungen im Interesse der Sicherheit und Ordnung des Eisenbahnbetriebes und des Eisenbahnverkehrs zu regeln. Diese Anordnungen bedürfen der Genehmigung der Behörde, welche zu erteilen ist, wenn nicht öffentliche Verkehrsinteressen entgegenstehen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12159926","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 22","id":"NOR40046125","since":"2003-11-22","amended_by":"BGBl. I Nr. 103/2003"} -->
 
 § 22. (1) Das Eisenbahnunternehmen bzw. das Eisenbahnverkehrsunternehmen hat einen bedarfsgerechten und wirtschaftlich zumutbaren öffentlichen Verkehr auf Grund von Tarifen, und im Personenverkehr auch von Fahrplänen, anzubieten. Das Eisenbahninfrastrukturunternehmen hat die Schieneninfrastruktur Eisenbahnverkehrsunternehmen zwecks Eisenbahnverkehrs anzubieten und zur Verfügung zu stellen. Für die Benützung nach § 56 ist auf Grundlage der allgemeinen Kriterien (§ 67) zu regeln, wie das konkrete Benützungsentgelt festgesetzt wird.
 (2) Das Eisenbahnunternehmen hat die Veröffentlichung der Tarife und Fahrpläne, unter Einbeziehung der durchgehenden Verbindungen gemäß § 23, sowie der Regelungen für die Festsetzung des Benützungsentgeltes rechtzeitig vor ihrem Inkrafttreten auf seine Kosten zu veranlassen.
 (3) Die Behörde kann unter Anwendung der Verordnung (EWG) Nr. 1191/69 in der Fassung der Verordnung (EWG) Nr. 1893/91 Änderungen der Tarife anordnen. Außerhalb des Anwendungsbereiches dieser Verordnung kann die Behörde Änderungen der Fahrpläne anordnen, wenn dies im öffentlichen Interesse erforderlich ist und die Wirtschaftlichkeit des Eisenbahnunternehmens hiedurch nicht wesentlich beeinträchtigt wird.
 (4) Für die Tarife der Eisenbahnverkehrsunternehmen gelten auch die Bestimmungen des Eisenbahnbeförderungsrechtes.
-(5) Die Tarife der Straßenbahnen und Seilbahnen haben die Beförderungsbedingungen und alle zur Berechnung der Beförderungspreise notwendigen Angaben zu enthalten. Sie sind jedermann gegenüber in gleicher Weise anzuwenden. Die Beförderungsbedingungen bedürfen zu ihrer Gültigkeit der Genehmigung der Behörde. Diese ist zu erteilen, wenn öffentliche Interessen nicht entgegenstehen. Die zur Berechnung der Beförderungspreise notwendigen Angaben sowie die wesentlichen Bestimmungen der Beförderungsbedingungen sind durch Aushang an geeigneter Stelle bekanntzumachen
+(5) Die Tarife der Straßenbahnen haben die Beförderungsbedingungen und alle zur Berechnung der Beförderungspreise notwendigen Angaben zu enthalten. Sie sind jedermann gegenüber in gleicher Weise anzuwenden. Die Beförderungsbedingungen bedürfen zu ihrer Gültigkeit der Genehmigung der Behörde. Diese ist zu erteilen, wenn öffentliche Interessen nicht entgegenstehen. Die zur Berechnung der Beförderungspreise notwendigen Angaben sowie die wesentlichen Bestimmungen der Beförderungsbedingungen sind durch Aushang an geeigneter Stelle bekanntzumachen
 (6) Im Falle des Einsatzes des Bundesheeres gemäß § 2 des Wehrgesetzes 1990, BGBl. Nr. 305, kann die Behörde jederzeit die zur Erfüllung des Einsatzzweckes unbedingt notwendigen Änderungen der Tarife und Fahrpläne anordnen.
 
 ## § 23
@@ -285,9 +272,9 @@ Rechte des Eisenbahnunternehmens.
 § 27. Das Eisenbahnunternehmen hat über seinen Geschäftsbetrieb so Buch zu führen, daß die Behörde jederzeit die für die Wahrnehmung des Aufsichtsrechtes erforderlichen Feststellungen treffen kann; es hat der Behörde alle hiefür erforderlichen Auskünfte zu erteilen; es hat insbesondere auch die für die Eisenbahnstatistik nötigen Angaben rechtzeitig und vollständig zu liefern und den sich ausweisenden Aufsichtsorganen alle geschäftlichen Aufzeichnungen, Bücher und sonstigen Belege zur Einsicht und Prüfung vorzulegen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12159928","since":"2000-01-01","amended_by":"BGBl. I Nr. 166/1999"} -->
+<!-- {"label":"§ 28","id":"NOR40046126","since":"2003-11-22","amended_by":"BGBl. I Nr. 103/2003"} -->
 
-§ 28. Die Behörde hat Nebenbahnen, Straßenbahnen und Seilbahnen Erleichterungen von den ihnen nach den §§ 19 bis 27, 45 und 55 obliegenden Verpflichtungen zu gewähren, soweit hiedurch die Sicherheit der Betriebsführung nicht gefährdet ist und private Rechte oder öffentliche Interessen nicht entgegenstehen.
+§ 28. Die Behörde hat Nebenbahnen und Straßenbahnen Erleichterungen von den ihnen nach den §§ 19 bis 27, 45 und 55 obliegenden Verpflichtungen zu gewähren, soweit hiedurch die Sicherheit der Betriebsführung nicht gefährdet ist und private Rechte oder öffentliche Interessen nicht entgegenstehen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12146274","since":"1998-01-10","amended_by":"BGBl. I Nr. 15/1998"} -->
@@ -359,13 +346,13 @@ Betriebsbewilligung.
 (3) Die Behörde kann die nach Abs. 2 beantragte Betriebsbewilligung ohne weiteres erteilen, wenn die Eisenbahnanlagen, eisenbahntechnischen Einrichtungen oder Fahrbetriebsmittel unter der Leitung von im § 15 bezeichneten Personen ausgeführt wurden und keine Bedenken dagegen bestehen, daß ein sicherer Eisenbahnbetrieb gewährleistet ist. Ansonsten ist nach Lage des Falles insbesondere zu prüfen, ob die Eisenbahnanlagen, eisenbahntechnischen Einrichtungen oder Fahrbetriebsmittel der eisenbahnrechtlichen Baugenehmigung oder der Genehmigung gemäß § 36 entsprechend ausgeführt sind, die Sicherung gegen Zündung durch Funken (§ 40 Abs. 1) stattgefunden hat und die Betriebsmittel betriebssicher beschaffen sind.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12146283","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+<!-- {"label":"§ 38","id":"NOR40046127","since":"2003-11-22","amended_by":"BGBl. I Nr. 103/2003"} -->
 
 Anrainerbestimmungen.
 § 38. (1) Bei Haupt- und Nebenbahnen ist die Errichtung bahnfremder Anlagen jeder Art in einer Entfernung bis zu zwölf Meter von der Mitte des äußersten Gleises, bei Bahnhöfen innerhalb der Bahnhofsgrenze und bis zu zwölf Meter von dieser, verboten (Bauverbotsbereich).
 (2) Die Bestimmungen des Abs. 1 gelten auch für Straßenbahnen auf eigenem Bahnkörper in unverbautem Gebiet.
-(3) Bei Seilbahnen ist die Errichtung bahnfremder Anlagen jeder Art in einer Entfernung von zwölf Meter beiderseits des äußeren Seilstranges bei den Berg- und Talstationen innerhalb der Bahngrundgrenze und bis zu zwölf Meter von dieser, verboten (Bauverbotsbereich).
-(4) Die Behörde kann Ausnahmen von den Bestimmungen der Abs. 1 bis 3 erteilen, soweit dies mit den öffentlichen Verkehrsinteressen zu vereinbaren ist. Eine solche Bewilligung ist nicht erforderlich, wenn es über die Errichtung der bahnfremden Anlagen zwischen dem Eisenbahnunternehmen und dem Anrainer zu einer Einigung gekommen ist.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 103/2003)
+(4) Die Behörde kann Ausnahmen von den Bestimmungen der Abs. 1 bis 2 erteilen, soweit dies mit den öffentlichen Verkehrsinteressen zu vereinbaren ist. Eine solche Bewilligung ist nicht erforderlich, wenn es über die Errichtung der bahnfremden Anlagen zwischen dem Eisenbahnunternehmen und dem Anrainer zu einer Einigung gekommen ist.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR12146284","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
@@ -476,9 +463,9 @@ Für nicht-öffentliche Eisenbahnen geltende Bestimmungen.
 (4) Die Zulassung eines Werksverkehrs (erweiterten Werksverkehrs) oder eines beschränkt-öffentlichen Verkehrs ist zu widerrufen, wenn das Eisenbahnunternehmen die Voraussetzungen, die für die Zulassung maßgebend waren, nicht mehr erfüllt.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12146298","since":"1992-08-01","amended_by":"BGBl. Nr. 452/1992"} -->
+<!-- {"label":"§ 53","id":"NOR40046128","since":"2003-11-22","amended_by":"BGBl. I Nr. 103/2003"} -->
 
-§ 53. (1) Für das Verhalten gegenüber der Eisenbahn und im Eisenbahnverkehr gelten die Bestimmungen der §§ 39 bis 44 und § 46 sinngemäß; § 38 gilt sinngemäß, wenn dem Eisenbahnunternehmen die Gemeinnützigkeit zuerkannt wird. Wurden mit Genehmigung der Behörde auf Anschlußbahnen sowie auf Materialbahnen und Materialseilbahnen mit beschränkt-öffentlichem Verkehr Eisenbahnaufsichtsorgane bestimmt, so sind für diese die Bestimmungen des § 45 gleichfalls sinngemäß anzuwenden. Bei Anschlußbahnen, die von einem öffentlichen Eisenbahnunternehmen betrieben werden, können Eisenbahnbedienstete dieses Eisenbahnunternehmens auf der Anschlußbahn zu Eisenbahnaufsichtsorganen bestimmt werden.
+§ 53. (1) Für das Verhalten gegenüber der Eisenbahn und im Eisenbahnverkehr gelten die Bestimmungen der §§ 39 bis 44 und § 46 sinngemäß; § 38 gilt sinngemäß, wenn dem Eisenbahnunternehmen die Gemeinnützigkeit zuerkannt wird. Wurden mit Genehmigung der Behörde auf Anschlußbahnen sowie auf Materialbahnen mit beschränkt-öffentlichem Verkehr Eisenbahnaufsichtsorgane bestimmt, so sind für diese die Bestimmungen des § 45 gleichfalls sinngemäß anzuwenden. Bei Anschlußbahnen, die von einem öffentlichen Eisenbahnunternehmen betrieben werden, können Eisenbahnbedienstete dieses Eisenbahnunternehmens auf der Anschlußbahn zu Eisenbahnaufsichtsorganen bestimmt werden.
 (2) Für Anschlußbahnen und Materialbahnen mit beschränkt-öffentlichem Verkehr gelten die Bestimmungen der §§ 48 und 49 sinngemäß. Für die übrigen Materialbahnen gelten die Bestimmungen des § 49 mit der Maßgabe, daß die Kosten der Sicherungseinrichtungen, soweit nicht eine andere Vereinbarung besteht oder getroffen wird, vom Eisenbahnunternehmen allein zu tragen sind.
 
 ## § 54
