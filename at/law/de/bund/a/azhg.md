@@ -381,6 +381,11 @@ bezogenen Bereitstellungsprämien rückzuerstatten.
 (5) § 1 Abs. 1 Z 2, § 7 Abs. 1 Z 1, § 9, § 14
 und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2001 treten mit 1. April 2001 in Kraft.
 (6) Der Titel, die Überschriften vor § 1, die §§ 16 bis 24 samt Überschriften, die §§ 25 bis 29 sowie die Überschrift des 3. Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 treten mit 1. Juli 2002 in Kraft.
+(7) In der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 treten in Kraft:
+- 1. § 11 mit 1. Mai 2003,
+- 2. die §§ 15a und 25 bis 26, 27 Abs. 1 bis 3 und 5, 28 bis 30 samt Überschriften, die Überschrift des 4. Teiles und die Paragraphenbezeichnung “31” bis “35” mit 1. Dezember 2003,
+- 3. die §§ 1 Abs. 1 Z 3, 1 Abs. 6 Z 2 mit 1. Jänner 2004,
+- 4. die §§ 12 Abs. 4, 13, 27 Abs. 4 und 28 Abs. 3 mit 1. Jänner 2005.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40049144","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -388,6 +393,7 @@ und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2001 treten mit 1. Ap
 **Außerkrafttreten von Rechtsvorschriften**
 § 33. (1) Mit Inkrafttreten dieses Bundesgesetzes tritt das Bundesgesetz über Auslandseinsatzzulagen für Angehörige österreichischer Einheiten, die auf Ersuchen internationaler Organisationen zur Hilfeleistung in das Ausland entsandt werden, BGBl. Nr. 365/1991, in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995, außer Kraft.
 (2) Mit Ablauf des 31. Dezember 2001 tritt § 12 Abs. 5 in der zu diesem Zeitpunkt geltenden Fassung außer Kraft.
+(3) Mit Ablauf des 31. Dezember 2004 treten die §§ 27 Abs. 5 und 28 Abs. 4 in der zu diesem Zeitpunkt geltenden Fassung außer Kraft.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40048838","since":"2003-12-01","amended_by":"BGBl. I Nr. 130/2003"} -->
