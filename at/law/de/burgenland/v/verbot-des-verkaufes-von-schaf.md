@@ -19,9 +19,10 @@ language_status: "official"
 Der Verkauf von Schafmilch und Ziegenmilch, Schafmilch- und Ziegenmilcherzeugnissen, Frischkäse einschließlich Topfen aus Schafmilch oder Ziegenmilch (auch unter Mitverwendung von Kuhmilch hergestellt) ist verboten, soweit für diese Waren der Grenzwert Caesium 134 5 nci pro Kilogramm oder Liter überschritten wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12002966","since":"1986-07-22"} -->
+<!-- {"label":"§ 2","id":"LBG40010345","since":"1986-07-29","amended_by":"LGBl. Nr. 55/1986"} -->
 
-§ 2. Der Verkauf von anderen als im § 1 angeführten Käse aus Schafmilch oder Ziegenmilch (auch unter Mitverwendung von Kuhmilch hergestellt) ist verboten, soweit für diese Waren der Grenzwert Caesium 137 plus Caesium 134 pro Kilogramm überschritten wird.
+**§ 2**
+Der Verkauf von anderen als im § 1 angeführten Käse aus Schafmilch oder Ziegenmilch (auch unter Mitverwendung von Kuhmilch hergestellt) ist verboten, soweit für diese Waren der Grenzwert Caesium 137 plus Caesium 134 16 nci pro Kilogramm überschritten wird.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG12002967","since":"1986-07-22"} -->
