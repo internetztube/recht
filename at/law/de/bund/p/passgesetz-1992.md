@@ -205,11 +205,11 @@ language_status: "official"
 - 2. im Fall des Abs. 1 Z 2 die Streichung der Miteintragung, im Fall des Abs. 1 Z 3 die Entwertung vorzunehmen und sodann unverzüglich den Reisepass seinem Besitzer wieder auszufolgen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40017735","since":"2001-05-01","amended_by":"BGBl. I Nr. 44/2001"} -->
+<!-- {"label":"§ 16","id":"NOR40032786","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
 **Behörden**
 § 16. (1) Die Ausstellung, die Verlängerung der Gültigkeitsdauer, die Erweiterung des Geltungsbereiches, die Änderung, die Entziehung und die Einschränkung von Reisepässen obliegen
-- 1. bei gewöhnlichen Reisepässen im Inland den Bezirksverwaltungsbehörden, im örtlichen Wirkungsbereich einer Bundespolizeidirektion dieser, im Ausland den Vertretungsbehörden;
+- 1. bei gewöhnlichen Reisepässen im Inland den Bezirksverwaltungsbehörden, im örtlichen Wirkungsbereich einer Bundespolizeidirektion dem Bürgermeister, im Ausland den Vertretungsbehörden;
 - 2. bei Dienstpässen dem Bundesminister für Inneres;
 - 3. bei Diplomatenpässen dem Bundesminister für auswärtige Angelegenheiten.
 (2) Die örtliche Zuständigkeit richtet sich im Inland nach dem Hauptwohnsitz und in Ermangelung eines solchen nach dem Aufenthalt im Bundesgebiet. Die örtliche Zuständigkeit richtet sich im Ausland nach dem Hauptwohnsitz oder in Ermangelung eines solchen nach dem Aufenthalt im Ausland. Ein im Bundesgebiet oder ein nicht im Amtsbereich der Vertretungsbehörde gelegener Hauptwohnsitz steht der örtlichen Zuständigkeit der Vertretungsbehörde für die Ausstellung eines Reisepasses gemäß § 4a nicht entgegen. Wenn eine Person, die im Bundesgebiet ihren Hauptwohnsitz hat, die Ausstellung, Erweiterung des Geltungsbereiches oder Änderung eines gewöhnlichen Reisepasses ausgenommen eines zweiten Reisepasses (§ 10) bei einer anderen sachlich zuständigen Inlandsbehörde beantragt, in deren Sprengel sich die Person aufhält, obliegt dieser die passbehördliche Amtshandlung.
@@ -234,27 +234,27 @@ language_status: "official"
 (2) Der Bundesminister für Inneres kann überdies durch Verordnung amtlich ausgestellte Ausweise, aus denen die Identität und die Staatsbürgerschaft des Inhabers zu ersehen sind, als Paßersatz anerkennen, wenn gewährleistet ist, daß bei der Ausstellung die Bestimmungen der §§ 8 und 14 sinngemäß angewendet werden und der Ausweis entzogen wird, wenn nachträglich Tatsachen bekannt werden oder eintreten, die die Versagung der Ausstellung des Ausweises gerechtfertigt hätten oder rechtfertigen würden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40017738","since":"2001-10-01","amended_by":"BGBl. I Nr. 44/2001"} -->
+<!-- {"label":"§ 19","id":"NOR40032787","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
 **Personalausweise**
 § 19. (1) Der Besitz eines Reisepasses schließt die Ausstellung eines Personalausweises, der Besitz eines Personalausweises die Ausstellung eines Reisepasses nicht aus.
 (2) Auf die Ausstellung, die Gültigkeitsdauer und ihre Einschränkung, die Vorlagepflicht, die Versagung und die Entziehung von Personal ausweisen, sowie auf die Abnahme von Personalausweisen sind die diesbezüglichen, die gewöhnlichen Reisepässe betreffenden Bestimmungen dieses Bundesgesetzes einschließlich der §§ 9 Abs. 7 und 15 Abs. 5 mit der Maßgabe anzuwenden, daß Entziehungsverfahren auf gültige Personalausweise beschränkt sind.
 (3) Eine Änderung der die Person oder den Wohnort des Inhabers betreffenden Eintragungen im Personalausweis ist unzulässig.
 (4) Der Geltungsbereich der Personalausweise erstreckt sich auf jene Staaten, die Staatsbürgern die Einreise mit dem Personalausweis gestatten. Diese Staaten werden, wenn die Aufhebung der Paßpflicht auf einer zwischenstaatlichen Vereinbarung beruht, mit der Verlautbarung der zwischenstaatlichen Vereinbarung im Bundesgesetzblatt, in allen anderen Fällen durch Verlautbarung des Bundesministers für Inneres in der „Wiener Zeitung” bekanntgegeben.
-(5) Die Ausstellung, die Entziehung und die Einschränkung von Personalausweisen sowie die Miteintragung von Kindern und die Ungültigerklärung einer Miteintragung obliegt den Bezirksverwaltungsbehörden, im örtlichen Wirkungsbereich einer Bundespolizeidirektion dieser, die Entziehung, die Einschränkung der Gültigkeitsdauer sowie die Ungültigerklärung einer Miteintragung auch den Vertretungsbehörden.
+(5) Die Ausstellung, die Entziehung und die Einschränkung von Personalausweisen sowie die Miteintragung von Kindern und die Ungültigerklärung einer Miteintragung obliegt den Bezirksverwaltungsbehörden, im örtlichen Wirkungsbereich einer Bundespolizeidirektion dem Bürgermeister, die Entziehung, die Einschränkung der Gültigkeitsdauer sowie die Ungültigerklärung einer Miteintragung auch den Vertretungsbehörden.
 (6) Die örtliche Zuständigkeit richtet sich im Inland nach dem Hauptwohnsitz, in Ermangelung eines solchen nach dem Aufenthalt im Bundesgebiet. Wenn eine Person, die im Bundesgebiet ihren Hauptwohnsitz hat, die Ausstellung eines Personalausweises bei einer anderen sachlich zuständigen Behörde beantragt, in deren Sprengel sie sich aufhält, obliegt die Amtshandlung dieser Behörde. Verordnungen gemäß § 16 Abs. 3 können sich auch auf Anträge auf Ausstellung eines Personalausweises beziehen.
 (7) Auf Antrag des Inhabers ist ein vollstreckbar entzogener Personalausweis von der Behörde binnen eines Monats auszufolgen; diesfalls ist der Ausweis vor der Ausfolgung zu entwerten; er stellt kein gültiges Reisedokument dar.
 (8) Die örtliche Zuständigkeit für die Miteintragung von Kindern in Personalausweisen wird durch den Wohnsitz, in Ermangelung eines solchen durch den Aufenthalt des Inhabers des Personalausweises bestimmt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12065316","since":"1996-01-01","amended_by":"BGBl. Nr. 507/1995"} -->
+<!-- {"label":"§ 20","id":"NOR40032788","since":"2003-02-01"} -->
 
 **Sammelreisepässe**
 § 20. (1) Ein Sammelreisepaß berechtigt die Personen, für die er ausgestellt worden ist, zur gemeinsamen Ausreise aus dem Bundesgebiet und zur gemeinsamen Einreise in dieses, wenn jede Person zusätzlich einen amtlich ausgestellten Ausweis, aus dem die Identität zu ersehen ist, mit sich führt.
 (2) Ein Sammelreisepaß ist für eine gemeinsame Reise von mindestens fünf Personen auf Antrag jener Person auszustellen, die als Reiseleiter namhaft gemacht wird.
 (3) Für die Aufnahme einer Person in einen Sammelreisepaß gelten die Bestimmungen der §§ 4, 8 und 14 sinngemäß.
 (4) Die Gültigkeitsdauer und der Geltungsbereich des Sammelreisepasses sind entsprechend dem Reisezweck festzusetzen.
-(5) Die Ausstellung von Sammelreisepässen obliegt den Bezirksverwaltungsbehörden, im örtlichen Wirkungsbereich einer Bundespolizeidirektion dieser.
+(5) Die Ausstellung von Sammelreisepässen obliegt den Bezirksverwaltungsbehörden, im örtlichen Wirkungsbereich einer Bundespolizeidirektion dem Bürgermeister.
 (6) Die örtliche Zuständigkeit richtet sich nach dem Hauptwohnsitz des Reiseleiters.
 
 ## § 21
@@ -266,11 +266,11 @@ language_status: "official"
 (3) Die Vertretungsbehörde hat die Gültigkeitsdauer in dem zur Rückstellung erforderlichen Ausmaß festzusetzen und für die Einreise einen. bestimmten Grenzübergang vorzuschreiben.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12065317","since":"1996-01-01","amended_by":"BGBl. Nr. 507/1995"} -->
+<!-- {"label":"§ 22","id":"NOR40032789","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
 
 **Verfahrensbestimmungen für die Vertretungsbehörden; Instanzenzug**
 § 22. (1) Die Vertretungsbehörden haben bei den im § 16 Abs. 1 sowie im § 19 Abs. 5 genannten Amtshandlungen das AVG mit Ausnahme der §§ 76 bis 78 anzuwenden. § 17 gilt. Über die Berufung gegen einen Bescheid, der auf Grund dieser Bestimmungen von einer Vertretungsbehörde erlassen worden ist, entscheidet der Bundesminister für Inneres. Dieser ist für diesen Bereich auch die sachlich in Betracht kommende Oberbehörde im Sinne des AVG.
-(2) Über Berufungen gegen Bescheide von Bezirksverwaltungsbehörden und Bundespolizeidirektionen entscheidet die Sicherheitsdirektion in letzter Instanz.
+(2) Über Berufungen gegen Bescheide der Bezirksverwaltungsbehörde und des Bürgermeisters entscheidet die Sicherheitsdirektion in letzter Instanz.
 
 ## § 22a
 <!-- {"label":"§ 22a","id":"NOR40017739","since":"2001-05-01","amended_by":"BGBl. I Nr. 44/2001"} -->
