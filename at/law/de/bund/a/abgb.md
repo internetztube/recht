@@ -376,6 +376,13 @@ c) Übergabe des Vermögens.
 Haftung des Vormundes aus fremdem Verschulden.
 § 264. Insgemein hat ein Vormund nur für sein Verschulden und nicht auch für das Verschulden der ihm Untergeordneten zu haften. Hat er aber wissentlich unfähige Personen angestellet, hat er solche beybehalten, oder nicht auf den Ersatz des von ihnen verursachten Schadens gedrungen; so ist er auch dieser Nachlässigkeit wegen verantwortlich.
 
+## § 266
+<!-- {"label":"§ 266","id":"NOR12017992","since":"1956-07-29","amended_by":"BGBl. Nr. 157/1956"} -->
+
+Belohnung des Vormundes:
+a) jährliche
+§ 266. Emsigen Vormündern kann das Gericht aus den in Ersparung kommenden Einkünften eine verhältnißmäßige jährliche Belohnung zuerkennen; doch darf diese Belohnung nie mehr als fünf vom Hundert der reinen Einkünfte betragen.
+
 ## § 267
 <!-- {"label":"§ 267","id":"NOR12017993","since":"1812-01-01"} -->
 
