@@ -444,12 +444,6 @@ language_status: "official"
 § 319. (1) Ist die Einzelabrechnung der Ersatzansprüche zwischen Versicherungsträgern zugelassen, so sind diese Ersatzansprüche nach Maßgabe der Bestimmungen des Abs. 2 vom ersatzberechtigten Versicherungsträger geltend zu machen.
 (2) Der Ersatzanspruch ist ausgeschlossen, wenn er nicht spätestens sechs Monate nach Beendigung der Leistungen bei dem zum Ersatz Verpflichteten geltend gemacht wird. Hat der Ersatzberechtigte ohne sein Verschulden erst nach Ablauf dieser Zeit davon Kenntnis erhalten, daß die Voraussetzungen für einen Ersatzanspruch zutreffen, so kann er noch innerhalb von zwei Wochen nach dem Tage, an dem er diese Kenntnis erlangt hat, den Anspruch geltend machen.
 
-## § 319b
-<!-- {"label":"§ 319b","id":"NOR12093853","since":"1973-01-01"} -->
-
-**Ersatzanspruch der Landwirtschaftskrankenkassen.**
-§ 319b. Zu den gemäß §§ 315 und 317 ermittelten Ersatzansprüchen der Landwirtschaftskrankenkassen gegenüber der Land- und Forstwirtschaftlichen Sozialversicherungsanstalt gebührt ein Zuschlag in der 1,6fachen Höhe dieses Ersatzanspruches.
-
 ## § 320a
 <!-- {"label":"§ 320a","id":"NOR12093856","since":"1973-01-01"} -->
 
@@ -853,6 +847,14 @@ language_status: "official"
 - 4. die Bestimmungen des Siebenten Teiles über das Verfahren;
 - 5. die Bestimmungen des Achten Teiles über den Aufbau der Verwaltung; bei der Entsendung der Versicherungsvertreter in die Verwaltungskörper ist darauf Bedacht zu nehmen, daß die nach § 472 versicherten Dienstnehmer durch eine ihrer Zahl entsprechende Anzahl von Versicherungsvertretern vertreten sind.
 
+## § 473
+<!-- {"label":"§ 473","id":"NOR12094061","since":"1974-01-01","amended_by":"BGBl. Nr. 31/1973"} -->
+
+**Träger der Krankenversicherung.**
+§ 473. (1) Träger der Krankenversicherung für die im § 472 bezeichneten Personen ist die im § 23 Abs. 1 Z. 3 genannte Versicherungsanstalt der österreichischen Eisenbahnen.
+(2) Im Geschäftsbericht sind die Erfolgsrechnung und die statistischen Nachweisungen für die im Abs. 1 bezeichnete Krankenversicherung und für die Krankenversicherung der übrigen bei der Anstalt Versicherten getrennt aufzustellen. Die Schlußbilanz ist gemeinsam für beide Krankenversicherungen zu erstellen.
+(3) Die Satzung und die Krankenordnung der Versicherungsanstalt der österreichischen Eisenbahnen haben je einen besonderen Teil für die Krankenversicherung gemäß § 472 zu enthalten.
+
 ## § 475
 <!-- {"label":"§ 475","id":"NOR12094063","since":"1967-07-01","amended_by":"BGBl. Nr. 201/1967"} -->
 
@@ -1206,7 +1208,7 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 § 542. Weibliche Versicherte, denen in der Renten(Pensions)versicherung aus Anlaß der Eheschließung Beiträge erstattet worden sind und die aus einem der im § 500 angeführten Gründe einen sozialversicherungsrechtlichen Nachteil erlitten haben, können durch zinsenlose Rückzahlung des sechsfachen Erstattungsbetrages die durch die erstatteten Beiträge seinerzeit erworbenen Anwartschaften zurückerwerben. Teilzahlungen sind nach Maßgabe des § 502 Abs. 2 zweiter und dritter Satz zu bewilligen.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40218613","since":"1972-01-01","amended_by":"BGBl. Nr. 162/1972"} -->
+<!-- {"label":"Art. 2","id":"NOR12161044","since":"1974-01-01"} -->
 
 **Artikel II**
 **Übergangs- und Schlußbestimmungen**
@@ -1233,7 +1235,7 @@ in allen diesen Fällen jedoch mindestens mit dem 1,1667fachen dieser Rente;
 (Anm.: Abs. 20 und 21 aufgehoben durch BGBl. Nr. 162/1972)
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12161031","since":"1971-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR12161045","since":"1974-01-01"} -->
 
 **Artikel III**
 **Schlußbestimmungen**
