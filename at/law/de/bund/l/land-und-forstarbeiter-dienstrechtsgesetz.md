@@ -763,3 +763,10 @@ Inkrafttreten
 9. ABSCHNITT
 Vollziehung
 § 94. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler, in Angelegenheiten jedoch, die nur den Wirkungsbereich eines Bundesministers betreffen, dieser Bundesminister, betraut.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR12161323","since":"1982-01-01"} -->
+
+**Artikel III**
+**(Anm.: aus BGBl. Nr. 568/1981, zu BGBl. Nr. 280/1980)**
+Kollektivverträge, Arbeits- oder Dienstordnungen, Betriebsvereinbarungen und Einzeldienstverträge bleiben insoweit unberührt, als sie den Anspruch auf Abfertigung günstiger regeln als dieses Bundesgesetz.
