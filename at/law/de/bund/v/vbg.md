@@ -1833,7 +1833,7 @@ Aufnahme
 Das Ausmaß der Lehrtätigkeit als Vertragsprofessor ist anläßlich der Überstellung festzulegen. Dabei ist vom Ausmaß der Lehrtätigkeit als Vertragslehrer in dem für die Überstellung relevanten Zeitraum auszugehen. Diese Festlegung bedarf der Zustimmung des für die Angelegenheiten der Universitäten der Künste zuständigen Bundesministers und des Bundesministers für öffentliche Leistung und Sport.
 (5) Personen, die weder die österreichische Staatsbürgerschaft noch die Staatsangehörigkeit eines vom § 3 Abs. 1 Z 1 lit. b erfaßten Landes besitzen, können mit Zustimmung des für die Angelegenheiten der Universitäten und Universitäten der Künste zuständigen Bundesministers aufgenommen werden.
 (6) Auf Vertragsprofessoren sind die §§ 155 bis 160a, 165 und 167 sowie die Anlage 1 Z 19 BDG 1979 anzuwenden.
-(7) Auf Vertragsprofessoren ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 bis 4, 3b, 4 Abs. 4, 4a, 5a bis 6c, 9 bis 15, 19, 20, 22 Abs. 2 bis 4, 22a, 26, 27a Abs. 1 und 4 bis 7, 27d, 28a bis c, 29, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
+(7) Auf Vertragsprofessoren ist der Abschnitt I mit Ausnahme der §§ 2b, 3 Abs. 2 bis 4, 3b, 4 Abs. 4, 4a, 5a bis 6c, 9 bis 15, 19, 20, 22 Abs. 2 bis 4, 22a, 26, 27a Abs. 1 und 4 bis 7, 27d, 28b, 29, 30 Abs. 5 und 6 sowie § 36 insoweit anzuwenden, als sich aus den folgenden Bestimmungen nicht anderes ergibt.
 
 ## § 57a
 <!-- {"label":"§ 57a","id":"NOR12117492","since":"1999-10-01","amended_by":"BGBl. I Nr. 127/1999"} -->
