@@ -568,14 +568,15 @@ oder nur mit Geldstrafe bedroht ist.
 (4) Mit dem Eintritt der Verjährung werden auch die Abschöpfung der Bereicherung, der Verfall und vorbeugende Maßnahmen unzulässig.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12029601","since":"1975-01-01"} -->
+<!-- {"label":"§ 58","id":"NOR12040591","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
 Verlängerung der Verjährungsfrist
 § 58. (1) Tritt ein zum Tatbild gehörender Erfolg erst ein, nachdem die mit Strafe bedrohte Tätigkeit abgeschlossen worden ist oder das mit Strafe bedrohte Verhalten aufgehört hat, so endet die Verjährungsfrist nicht, bevor sie entweder auch vom Eintritt des Erfolges ab verstrichen ist oder seit dem im § 57 Abs. 2 bezeichneten Zeitpunkt ihr Eineinhalbfaches, mindestens aber drei Jahre abgelaufen sind.
 (2) Begeht der Täter während der Verjährungsfrist neuerlich eine mit Strafe bedrohte Handlung, die auf der gleichen schädlichen Neigung beruht, so tritt die Verjährung nicht ein, bevor auch für diese Tat die Verjährungsfrist abgelaufen ist.
 (3) In die Verjährungsfrist werden nicht eingerechnet:
 - 1. die Zeit, während der nach einer gesetzlichen Vorschrift die Verfolgung nicht eingeleitet oder fortgesetzt werden kann, soweit das Bundes-Verfassungsgesetz in der Fassung von 1929 und Abs. 4 nichts anderes bestimmen;
-- 2. die Zeit, während der wegen der Tat gegen den Täter ein Strafverfahren bei Gericht anhängig ist.
+- 2. die Zeit, während der wegen der Tat gegen den Täter ein Strafverfahren bei Gericht anhängig ist;
+- 3. die Zeit bis zur Erreichung der Volljährigkeit des Verletzten einer strafbaren Handlung nach den §§ 201, 202, 205, 206, 207, 212 oder 213.
 (4) Wird die Tat nur auf Verlangen, auf Antrag oder mit Ermächtigung eines dazu Berechtigten verfolgt, so wird der Lauf der Verjährung nicht dadurch gehemmt, daß die Verfolgung nicht verlangt oder beantragt oder die Ermächtigung nicht erteilt wird.
 
 ## § 59
@@ -627,7 +628,7 @@ in allen übrigen Fällen.
 § 63. Die österreichischen Strafgesetze gelten auch für Taten, die auf einem österreichischen Schiff oder Luftfahrzeug begangen worden sind, unabhängig davon, wo sich dieses befindet.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12039300","since":"1998-01-01","amended_by":"BGBl. I Nr. 112/1997"} -->
+<!-- {"label":"§ 64","id":"NOR12040592","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
 Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze
 des Tatorts bestraft werden
@@ -636,7 +637,7 @@ des Tatorts bestraft werden
 - 2. strafbare Handlungen, die jemand gegen einen österreichischen Beamten (§ 74 Z. 4) während oder wegen der Vollziehung seiner Aufgaben und die jemand als österreichischer Beamter begeht;
 - 3. falsche Beweisaussage vor Gericht (§ 288) und unter Eid abgelegte oder mit einem Eid bekräftigte falsche Beweisaussage vor einer Verwaltungsbehörde (§ 289) in einem Verfahren, das bei einem österreichischen Gericht oder einer österreichischen Verwaltungsbehörde anhängig ist;
 - 4. erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), ausbeuterische Schlepperei (§ 104a), Menschenhandel (§ 217), Geldfälschung (§ 232), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237), kriminelle Organisation (§ 278a Abs. 1) und die nach den §§ 28 Abs. 2 bis 5, 31 Abs. 2 sowie 32 Abs. 2 des Suchtmittelgesetzes strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
-- 4a. Beischlaf mit Unmündigen (§ 206), Unzucht mit Unmündigen (§ 207) und pornographische Darstellungen mit Unmündigen nach § 207a Abs. 1 und 2, wenn der Täter Österreicher ist und seinen gewöhnlichen Aufenthalt im Inland hat;
+- 4a. schwerer sexueller Mißbrauch von Unmündigen (§ 206), sexueller Mißbrauch von Unmündigen (§ 207) und pornographische Darstellungen mit Unmündigen nach § 207a Abs. 1 und 2, wenn der Täter Österreicher ist und seinen gewöhnlichen Aufenthalt im Inland hat;
 - 4b. Herstellung und Verbreitung von Massenvernichtungswaffen (§ 177a), wenn der Täter Österreicher ist, in bezug auf die Entwicklung atomarer Kampfmittel jedoch nur, soweit die Tat nicht im Auftrag oder unter der Verantwortung einer Vertragspartei des Vertrages über die Nichtweiterverbreitung von Atomwaffen, BGBl. Nr. 258/1970, die Atomwaffenstaat ist, begangen worden ist;
 - 5. Luftpiraterie (§ 185), damit im Zusammenhang begangene strafbare Handlungen gegen Leib und Leben oder gegen die Freiheit und vorsätzliche Gefährdung der Sicherheit der Luftfahrt (§ 186), wenn
   - a) die strafbare Handlung gegen ein österreichisches Luftfahrzeug gerichtet ist,
@@ -712,11 +713,11 @@ unmittelbare Täter im Inland begangen hat, sowie Hehlerei (§ 164) und Geldwäs
 § 71. Auf der gleichen schädlichen Neigung beruhen mit Strafe bedrohte Handlungen, wenn sie gegen dasselbe Rechtsgut gerichtet oder auf gleichartige verwerfliche Beweggründe oder auf den gleichen Charaktermangel zurückzuführen sind.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12029615","since":"1975-01-01"} -->
+<!-- {"label":"§ 72","id":"NOR12040593","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
-Angehörige
-§ 72. (1) Unter Angehörigen einer Person sind ihre Verwandten und Verschwägerten in gerader Linie, ihr Ehegatte und dessen Geschwister, ihre Geschwister und deren Ehegatten, Kinder und Enkel, die Geschwister ihrer Eltern und Großeltern, ihre Vettern und Basen, der Vater oder die Mutter ihres unehelichen Kindes, ihre Wahl- und Pflegeeltern, ihre Wahl- und Pflegekinder, ihr Vormund und ihre Mündel zu verstehen.
-(2) Personen verschiedenen Geschlechtes, die miteinander in außerehelicher Lebensgemeinschaft leben, werden wie Angehörige behandelt, Kinder und Enkel einer von ihnen werden wie Angehörige auch der anderen behandelt.
+**Angehörige**
+§72. (1) Unter Angehörigen einer Person sind ihre Verwandten und Verschwägerten in gerader Linie, ihr Ehegatte und dessen Geschwister, ihre Geschwister und deren Ehegatten, Kinder und Enkel, die Geschwister ihrer Eltern und Großeltern, ihre Vettern und Basen, der Vater oder die Mutter ihres unehelichen Kindes, ihre Wahl- und Pflegeeltern, ihre Wahl- und Pflegekinder, ihr Vormund und ihre Mündel zu verstehen.
+(2) Personen, die miteinander in Lebensgemeinschaft leben, werden wie Angehörige behandelt, Kinder und Enkel einer von ihnen werden wie Angehörige auch der anderen behandelt.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12029616","since":"1975-01-01"} -->
@@ -725,7 +726,7 @@ Angehörige
 § 73. Sofern das Gesetz nicht ausdrücklich auf die Verurteilung durch ein inländisches Gericht abstellt, stehen ausländische Verurteilungen inländischen gleich, wenn sie den Rechtsbrecher wegen einer Tat schuldig sprechen, die auch nach österreichischem Recht gerichtlich strafbar ist, und in einem den Grundsätzen des Art. 6 der europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren ergangen sind.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR12029617","since":"1989-01-01","amended_by":"BGBl. Nr. 599/1988"} -->
+<!-- {"label":"§ 74","id":"NOR12040594","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
 Andere Begriffsbestimmungen
 § 74. Im Sinn dieses Bundesgesetzes ist
@@ -733,6 +734,9 @@ Andere Begriffsbestimmungen
 - 2. jugendlich: wer das vierzehnte, aber noch nicht das neunzehnte Lebensjahr vollendet hat;
 - 3. minderjährig: wer das neunzehnte Lebensjahr noch nicht vollendet hat;
 - 4. Beamter: jeder, der bestellt ist, im Namen des Bundes, eines Landes, eines Gemeindeverbandes, einer Gemeinde oder einer anderen Person des öffentlichen Rechtes, ausgenommen einer Kirche oder Religionsgesellschaft, als deren Organ allein oder gemeinsam mit einem anderen Rechtshandlungen vorzunehmen, oder sonst mit Aufgaben der Bundes-, Landes- oder Gemeindeverwaltung betraut ist;
+- 4a. Beamter eines anderen Mitgliedstaates der Europäischen Union: jeder, der nach dem Strafrecht eines anderen Mitgliedstaates der Europäischen Union Beamter oder Amtsträger ist und auch bei sinngemäßer Anwendung der Z 4 Beamter wäre;
+- 4b. Gemeinschaftsbeamter: jeder, der Beamter oder Vertragsbediensteter im Sinne des Statuts der Beamten der Europäischen Gemeinschaften oder der Beschäftigungsbedingungen für die sonstigen Bediensteten der Europäischen Gemeinschaften ist oder der den Europäischen Gemeinschaften von den Mitgliedstaaten oder von öffentlichen oder privaten Einrichtungen zur Verfügung gestellt wird und dort mit Aufgaben betraut ist, die den Aufgaben der Beamten oder sonstigen Bediensteten der Europäischen Gemeinschaften entsprechen; Gemeinschaftsbeamte sind auch die Mitglieder von Einrichtungen, die nach den Verträgen zur Gründung der Europäischen Gemeinschaften errichtet wurden, und die Bediensteten dieser Einrichtungen, die Mitglieder der Kommission, des Gerichtshofs und des Rechnungshofs der Europäischen Gemeinschaften sowie die Organwalter und Bediensteten des Europäischen Polizeiamtes (Europol);
+- 4c. ausländischer Beamter: jeder, der in einem anderen Staat ein Amt in der Gesetzgebung, Verwaltung oder Justiz innehat, der eine öffentliche Aufgabe für einen anderen Staat oder eine Behörde oder ein öffentliches Unternehmen eines solchen wahrnimmt oder der Beamter oder Bevollmächtigter einer internationalen Organisation ist;
 - 5. gefährliche Drohung: eine Drohung mit einer Verletzung an Körper, Freiheit, Ehre oder Vermögen, die geeignet ist, dem Bedrohten mit Rücksicht auf die Verhältnisse und seine persönliche Beschaffenheit oder die Wichtigkeit des angedrohten Übels begründete Besorgnisse einzuflößen, ohne Unterschied, ob das angedrohte Übel gegen den Bedrohten selbst, gegen dessen Angehörige oder gegen andere unter seinen Schutz gestellte oder ihm persönlich nahestehende Personen gerichtet ist;
 - 6. Entgelt: jede einer Bewertung in Geld zugängliche Gegenleistung, auch wenn sie einer anderen Person zugute kommen soll als der, der sie angeboten oder gegeben wird;
 - 7. Urkunde: eine Schrift, die errichtet worden ist, um ein Recht oder ein Rechtsverhältnis zu begründen, abzuändern oder aufzuheben oder eine Tatsache von rechtlicher Bedeutung zu beweisen.
@@ -1412,6 +1416,16 @@ Untreue
 **Geschenkannahme durch Machthaber**
 § 153a. Wer für die Ausübung der ihm durch Gesetz, behördlichen Auftrag oder Rechtsgeschäft eingeräumten Befugnis, über fremdes Vermögen zu verfügen oder einen anderen zu verpflichten, einen nicht bloß geringfügigen Vermögensvorteil angenommen hat und pflichtwidrig nicht abführt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
 
+## § 153b
+<!-- {"label":"§ 153b","id":"NOR12040595","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
+
+Förderungsmißbrauch
+§ 153b. (1) Wer eine ihm gewährte Förderung mißbräuchlich zu anderen Zwecken als zu jenen verwendet, zu denen sie gewährt wurde, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(2) Nach Abs. 1 ist auch zu bestrafen, wer die Tat als leitender Angestellter (§ 309) einer juristischen Person oder einer Personengemeinschaft ohne Rechtspersönlichkeit, der die Förderung gewährt wurde, oder zwar ohne Einverständnis mit demjenigen, dem die Förderung gewährt wurde, aber als dessen leitender Angestellter (§ 309) begeht.
+(3) Wer die Tat in bezug auf einen 25 000 S übersteigenden Betrag begeht, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+(4) Wer die Tat in bezug auf einen 500 000 S übersteigenden Betrag begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(5) Eine Förderung ist eine Zuwendung, die zur Verfolgung öffentlicher Interessen aus öffentlichen Haushalten gewährt wird und für die keine angemessene geldwerte Gegenleistung erbracht wird; ausgenommen sind Zuwendungen mit Sozialleistungscharakter und Zuschüsse nach § 12 des Finanz-Verfassungsgesetzes 1948. Öffentliche Haushalte sind die Haushalte der Gebietskörperschaften, anderer Personen des öffentlichen Rechts, mit Ausnahme der Kirchen und Religionsgesellschaften, sowie der Gesamthaushaltsplan der Europäischen Gemeinschaften und die Haushalte, die von den Europäischen Gemeinschaften oder in deren Auftrag verwaltet werden.
+
 ## § 154
 <!-- {"label":"§ 154","id":"NOR12029700","since":"1975-01-01"} -->
 
@@ -1503,13 +1517,13 @@ Hehlerei
 (4) Wer eine Sache im Wert von mehr als 500 000 S verhehlt oder wer die Hehlerei gewerbsmäßig betreibt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Ebenso ist der Hehler zu bestrafen, wenn die mit Strafe bedrohte Handlung, durch die die Sache erlangt worden ist, aus einem anderen Grund als wegen gewerbsmäßiger Begehung mit einer Freiheitsstrafe bedroht ist, die fünf Jahre erreicht oder übersteigt, und der Hehler die Umstände kennt, die diese Strafdrohung begründen.
 
 ## § 165
-<!-- {"label":"§ 165","id":"NOR12036317","since":"1993-10-01","amended_by":"BGBl. Nr. 527/1993"} -->
+<!-- {"label":"§ 165","id":"NOR12040596","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
 Geldwäscherei
-§ 165. (1) Wer Vermögensbestandteile im Wert von mehr als 100 000 S, die aus dem Verbrechen eines anderen herrühren, verbirgt oder ihre Herkunft verschleiert, insbesondere indem er im Rechtsverkehr über den Ursprung oder die wahre Beschaffenheit dieser Vermögensbestandteile, das Eigentum oder sonstige Rechte an ihnen, die Verfügungsbefugnis über sie, ihre Übertragung oder darüber, wo sie sich befinden, falsche Angaben macht, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+§ 165. (1) Wer Vermögensbestandteile, die aus einem Verbrechen, einem Vergehen nach den §§ 304 bis 308 oder einem in die Zuständigkeit der Gerichte fallenden Finanzvergehen des Schmuggels oder der Hinterziehung von Eingangs- oder Ausgangsabgaben eines anderen herrühren, verbirgt oder ihre Herkunft verschleiert, insbesondere, indem er im Rechtsverkehr über den Ursprung oder die wahre Beschaffenheit dieser Vermögensbestandteile, das Eigentum oder sonstige Rechte an ihnen, die Verfügungsbefugnis über sie, ihre Übertragung oder darüber, wo sie sich befinden, falsche Angaben macht, ist mit Freiheitsstrafe bis zu zwei Jahren oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer wissentlich solche Vermögensbestandteile an sich bringt, verwahrt, anlegt, verwaltet, umwandelt, verwertet oder einem Dritten überträgt.
 (3) Wer die Tat in bezug auf einen 500 000 S übersteigenden Wert oder als Mitglied einer Bande begeht, die sich zur fortgesetzten Geldwäscherei verbunden hat, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
-(4) Ein Vermögensbestandteil rührt aus einem Verbrechen her, wenn ihn der Täter des Verbrechens durch die Tat erlangt oder für ihre Begehung empfangen hat oder wenn sich in ihm der Wert des ursprünglich erlangten oder empfangenen Vermögenswertes verkörpert.
+(4) Ein Vermögensbestandteil rührt aus einer strafbaren Handlung her, wenn ihn der Täter der strafbaren Handlung durch die Tat erlangt oder für ihre Begehung empfangen hat oder wenn sich in ihm der Wert des ursprünglich erlangten oder empfangenen Vermögenswertes verkörpert.
 
 ## § 165a
 <!-- {"label":"§ 165a","id":"NOR12036318","since":"1993-10-01","amended_by":"BGBl. Nr. 527/1993"} -->
@@ -1527,10 +1541,10 @@ Begehung im Familienkreis
 (3) Der Täter ist nur auf Verlangen des Verletzten zu verfolgen.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR12036319","since":"1993-10-01","amended_by":"BGBl. Nr. 527/1993"} -->
+<!-- {"label":"§ 167","id":"NOR12040597","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
 Tätige Reue
-§ 167. (1) Die Strafbarkeit wegen Sachbeschädigung, Datenbeschädigung, Diebstahls, Entziehung von Energie, Veruntreuung, Unterschlagung, dauernder Sachentziehung, Eingriffs in fremdes Jagd- oder Fischereirecht, Entwendung, Betrugs, betrügerischen Datenverarbeitungsmißbrauchs, Erschleichung einer Leistung, Notbetrugs, Untreue, Geschenkannahme durch Machthaber, Wuchers, betrügerischer Krida, Schädigung fremder Gläubiger, Begünstigung eines Gläubigers, fahrlässiger Krida, Vollstreckungsvereitelung und Hehlerei wird durch tätige Reue aufgehoben.
+§ 167. (1) Die Strafbarkeit wegen Sachbeschädigung, Datenbeschädigung, Diebstahls, Entziehung von Energie, Veruntreuung, Unterschlagung, dauernder Sachentziehung, Eingriffs in fremdes Jagd- oder Fischereirecht, Entwendung, Betrugs, betrügerischen Datenverarbeitungsmißbrauchs, Erschleichung einer Leistung, Notbetrugs, Untreue, Geschenkannahme durch Machthaber, Förderungsmißbrauchs, Wuchers, betrügerischer Krida, Schädigung fremder Gläubiger, Begünstigung eines Gläubigers, fahrlässiger Krida, Vollstreckungsvereitelung und Hehlerei wird durch tätige Reue aufgehoben.
 (2) Dem Täter kommt tätige Reue zustatten, wenn er, bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, wenngleich auf Andringen des Verletzten, so doch ohne hiezu gezwungen zu sein,
 - 1. den ganzen aus seiner Tat entstandenen Schaden gutmacht oder
 - 2. sich vertraglich verpflichtet, dem Verletzten binnen einer bestimmten Zeit solche Schadensgutmachung zu leisten. In letzterem Fall lebt die Strafbarkeit wieder auf, wenn der Täter seine Verpflichtung nicht einhält.
@@ -1887,19 +1901,22 @@ Schändung
 (3) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) oder eine Schwangerschaft zur Folge, so ist der Täter in den Fällen des Abs. 1 mit Freiheitsstrafe von einem bis zu zehn Jahren, in den Fällen des Abs. 2 mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen. Hat die Tat jedoch den Tod der mißbrauchten Person zur Folge, so ist der Täter in den Fällen des Abs. 1 mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, in den Fällen des Abs. 2 mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR12029755","since":"1975-01-01"} -->
+<!-- {"label":"§ 206","id":"NOR12040598","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
-Beischlaf mit Unmündigen
-§ 206. (1) Wer mit einer unmündigen Person den außerehelichen Beischlaf unternimmt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
-(2) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) oder eine Schwangerschaft der unmündigen Person zur Folge, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat sie aber den Tod der unmündigen Person zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren zu bestrafen.
+Schwerer sexueller Mißbrauch von Unmündigen
+§ 206. (1) Wer mit einer unmündigen Person den Beischlaf oder eine dem Beischlaf gleichzusetzende geschlechtliche Handlung unternimmt, ist mit Freiheitsstrafe von einem bis zu zehn Jahren zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer eine unmündige Person zur Vornahme oder Duldung des Beischlafes oder einer dem Beischlaf gleichzusetzenden geschlechtlichen Handlung mit einer anderen Person oder, um sich oder einen Dritten geschlechtlich zu erregen oder zu befriedigen, dazu verleitet, eine dem Beischlaf gleichzusetzende geschlechtliche Handlung an sich selbst vorzunehmen.
+(3) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) oder eine Schwangerschaft der unmündigen Person zur Folge, so ist der Täter mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren, hat sie aber den Tod der unmündigen Person zur Folge, mit Freiheitsstrafe von zehn bis zu zwanzig Jahren zu bestrafen.
+(4) Übersteigt das Alter des Täters das Alter der unmündigen Person nicht um mehr als drei Jahre, besteht die geschlechtliche Handlung nicht in der Penetration mit einem Gegenstand und hat die Tat weder eine schwere Körperverletzung (§ 84 Abs. 1) noch den Tod der unmündigen Person zur Folge, so ist der Täter nach Abs. 1 und 2 nicht zu bestrafen, es sei denn, die unmündige Person hätte das 13. Lebensjahr noch nicht vollendet.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR12029756","since":"1975-01-01"} -->
+<!-- {"label":"§ 207","id":"NOR12040599","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
-Unzucht mit Unmündigen
-§ 207. (1) Wer eine unmündige Person auf andere Weise als durch Beischlaf zur Unzucht mißbraucht oder zu einer unzüchtigen Handlung mit einer anderen Person oder, um sich oder einen Dritten geschlechtlich zu erregen oder zu befriedigen, dazu verleitet, eine unzüchtige Handlung an sich selbst vorzunehmen, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
-(2) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) zur Folge, so ist der Täter mit Freiheitsstrafe von einem bis zu zehn Jahren, hat sie aber den Tod der unmündigen Person zur Folge, mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen.
-(3) Übersteigt das Alter des Täters das Alter der unmündigen Person nicht um mehr als zwei Jahre und ist keine der Folgen des Abs. 2 eingetreten, so ist der Täter nach Abs. 1 nicht zu bestrafen.
+Sexueller Mißbrauch von Unmündigen
+§ 207. (1) Wer außer dem Fall des § 206 eine geschlechtliche Handlung an einer unmündigen Person vornimmt oder von einer unmündigen Person an sich vornehmen läßt, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer eine unmündige Person zu einer geschlechtlichen Handlung (Abs. 1) mit einer anderen Person oder, um sich oder einen Dritten geschlechtlich zu erregen oder zu befriedigen, dazu verleitet, eine geschlechtliche Handlung an sich selbst vorzunehmen.
+(3) Hat die Tat eine schwere Körperverletzung (§ 84 Abs. 1) zur Folge, so ist der Täter mit Freiheitsstrafe von einem bis zu zehn Jahren, hat sie aber den Tod der unmündigen Person zur Folge, mit Freiheitsstrafe von fünf bis zu fünfzehn Jahren zu bestrafen.
+(4) Übersteigt das Alter des Täters das Alter der unmündigen Person nicht um mehr als vier Jahre und ist keine der Folgen des Abs. 3 eingetreten, so ist der Täter nach Abs. 1 und 2 nicht zu bestrafen, es sei denn, die unmündige Person hätte das zwölfte Lebensjahr noch nicht vollendet.
 
 ## § 207a
 <!-- {"label":"§ 207a","id":"NOR12039059","since":"1997-03-01","amended_by":"BGBl. Nr. 762/1996"} -->
@@ -2297,12 +2314,12 @@ ein falsches Beweismittel herstellt oder ein echtes verfälscht, vernichtet, bes
 § 260. Wer ein Wehrmittel oder eine Einrichtung oder Anlage, die ausschließlich oder vorwiegend der Landesverteidigung oder dem Schutz der Zivilbevölkerung gegen Kriegsgefahren dient, oder einen dafür bestimmten Werkstoff entgegen einer übernommenen Verpflichtung nicht oder fehlerhaft herstellt oder liefert und dadurch wissentlich die Landesverteidigung, die Schlagkraft des Bundesheeres oder eines Teiles des Bundesheeres oder den Schutz der Zivilbevölkerung gefährdet, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 261
-<!-- {"label":"§ 261","id":"NOR12029810","since":"1975-01-01"} -->
+<!-- {"label":"§ 261","id":"NOR12040600","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
-Achtzehnter Abschnitt
-Strafbare Handlungen bei Wahlen und Volksabstimmungen
-Geltungsbereich
-§ 261. (1) Die Bestimmungen dieses Abschnitts gelten für die Wahl des Bundespräsidenten, für die Wahlen zu den allgemeinen Vertretungskörpern und zu den satzungsgebenden Organen (Vertretungskörpern) der gesetzlichen beruflichen Vertretungen, für die allgemeinen und unmittelbaren Wahlen in die mit der Vollziehung betrauten Organe einer Gemeinde sowie für Volksabstimmungen.
+**Achtzehnter Abschnitt**
+**Strafbare Handlungen bei Wahlen und Volksabstimmungen**
+**Geltungsbereich**
+§ 261. (1) Die Bestimmungen dieses Abschnitts gelten für die Wahl des Bundespräsidenten, für die Wahlen zu den allgemeinen Vertretungskörpern und zu den satzungsgebenden Organen (Vertretungskörpern) der gesetzlichen beruflichen Vertretungen, für die allgemeinen und unmittelbaren Wahlen in die mit der Vollziehung betrauten Organe einer Gemeinde, für die Wahl zum Europäischen Parlament sowie für Volksabstimmungen.
 (2) Einer Wahl oder Volksabstimmung steht das Unterschreiben eines Wahlvorschlags oder das Verfahren für ein Volksbegehren gleich.
 
 ## § 262
@@ -2643,57 +2660,58 @@ Mißbrauch der Amtsgewalt
 § 303. Ein Beamter, der fahrlässig durch eine gesetzwidrige Beeinträchtigung oder Entziehung der persönlichen Freiheit oder durch eine gesetzwidrige Hausdurchsuchung einen anderen an seinen Rechten schädigt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
 
 ## § 304
-<!-- {"label":"§ 304","id":"NOR12029853","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 304","id":"NOR12040601","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
 Geschenkannahme durch Beamte
-§ 304. (1) Ein Beamter, der für die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes von einem anderen für sich oder einen Dritten einen Vermögensvorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Ein Beamter, der für die pflichtgemäße Vornahme oder Unterlassung eines Amtsgeschäftes von einem anderen für sich oder einen Dritten einen Vermögensvorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
-(3) Übersteigt der Wert des Vermögensvorteils 25 000 S, so ist der Täter im Fall des Abs. 1 mit Freiheitsstrafe bis zu fünf Jahren und im Fall des Abs. 2 mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+§ 304. (1) Ein Beamter, ein Beamter eines anderen Mitgliedstaates der Europäischen Union oder ein Gemeinschaftsbeamter, der für die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes von einem anderen für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Ein Beamter, der für die pflichtgemäße Vornahme oder Unterlassung eines Amtsgeschäftes von einem anderen für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+(3) Übersteigt der Wert des Vorteils 25 000 S, so ist der Täter im Fall des Abs. 1 mit Freiheitsstrafe bis zu fünf Jahren und im Fall des Abs. 2 mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (4) Wer lediglich einen geringfügigen Vorteil annimmt oder sich versprechen läßt, ist nach Abs. 2 nicht zu bestrafen, es sei denn, daß die Tat gewerbsmäßig begangen wird.
 
 ## § 305
-<!-- {"label":"§ 305","id":"NOR12029854","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 305","id":"NOR12040602","since":"1998-10-01"} -->
 
 Geschenkannahme durch leitende Angestellte eines öffentlichen
 Unternehmens
-§ 305. (1) Wer für die Vornahme oder Unterlassung einer Rechtshandlung, die er als leitender Angestellter eines öffentlichen Unternehmens vornehmen kann, von einem anderen einen Vermögensvorteil für sich oder einen Dritten fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu einem Jahr, ist jedoch sein Vorsatz auf eine pflichtwidrige Vornahme oder Unterlassung der Rechtshandlung gerichtet, mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Erfolgt die Vornahme oder Unterlassung der Rechtshandlung pflichtgemäß, so ist der Täter nach Abs. 1 nicht zu bestrafen, wenn er lediglich einen geringfügigen Vermögensvorteil annimmt oder sich versprechen läßt und nicht gewerbsmäßig handelt.
+§ 305. (1) Wer für die Vornahme oder Unterlassung einer Rechtshandlung, die er als leitender Angestellter eines öffentlichen Unternehmens vornehmen kann, von einem anderen einen Vorteil für sich oder einen Dritten fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu einem Jahr, ist jedoch sein Vorsatz auf eine pflichtwidrige Vornahme oder Unterlassung der Rechtshandlung gerichtet, mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Erfolgt die Vornahme oder Unterlassung der Rechtshandlung pflichtgemäß, so ist der Täter nach Abs. 1 nicht zu bestrafen, wenn er lediglich einen geringfügigen Vorteil annimmt oder sich versprechen läßt und nicht gewerbsmäßig handelt.
 
 ## § 306
-<!-- {"label":"§ 306","id":"NOR12029855","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 306","id":"NOR12040603","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
-Geschenkannahme durch Sachverständige
-§ 306. Ein von einem Gericht oder einer anderen Behörde für ein bestimmtes Verfahren bestellter Sachverständiger, der für die Erstattung eines unrichtigen Befundes oder Gutachtens von einem anderen für sich oder einen Dritten einen Vermögensvorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+**Geschenkannahme durch Sachverständige**
+§ 306. Ein von einem Gericht oder einer anderen Behörde für ein bestimmtes Verfahren bestellter Sachverständiger, der für die Erstattung eines unrichtigen Befundes oder Gutachtens von einem anderen für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 306a
-<!-- {"label":"§ 306a","id":"NOR12029856","since":"1988-07-29","amended_by":"BGBl. Nr. 398/1988"} -->
+<!-- {"label":"§ 306a","id":"NOR12040604","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
 Geschenkannahme durch Mitarbeiter und sachverständige Berater
-§ 306a. (1) Wer als Mitarbeiter eines leitenden Angestellten eines öffentlichen Unternehmens die Geschäftsführung durch Auskünfte, Vorschläge oder Unterlagen regelmäßig beeinflußt und in dieser Eigenschaft für eine auf die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung durch den leitenden Angestellten gerichtete Beeinflussung für sich oder einen Dritten einen Vermögensvorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
-(2) Ebenso ist zu bestrafen, wer als gegen Entgelt tätiger sachverständiger Berater einen Beamten oder einen leitenden Angestellten eines öffentlichen Unternehmens bei der Führung der Amtsgeschäfte oder bei der Geschäftsführung durch Auskünfte, Vorschläge oder Unterlagen maßgebend beeinflußt und in dieser Eigenschaft für eine auf die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes durch den Beamten oder einer Rechtshandlung durch den leitenden Angestellten gerichtete Beeinflussung für sich oder einen Dritten einen Vermögensvorteil fordert, annimmt oder sich versprechen läßt.
+§ 306a. (1) Wer als Mitarbeiter eines leitenden Angestellten eines öffentlichen Unternehmens die Geschäftsführung durch Auskünfte, Vorschläge oder Unterlagen regelmäßig beeinflußt und in dieser Eigenschaft für eine auf die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung durch den leitenden Angestellten gerichtete Beeinflussung für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer als gegen Entgelt tätiger sachverständiger Berater einen Beamten oder einen leitenden Angestellten eines öffentlichen Unternehmens bei der Führung der Amtsgeschäfte oder bei der Geschäftsführung durch Auskünfte, Vorschläge oder Unterlagen maßgebend beeinflußt und in dieser Eigenschaft für eine auf die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes durch den Beamten oder einer Rechtshandlung durch den leitenden Angestellten gerichtete Beeinflussung für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen läßt.
 
 ## § 307
-<!-- {"label":"§ 307","id":"NOR12029857","since":"1988-07-29","amended_by":"BGBl. Nr. 398/1988"} -->
+<!-- {"label":"§ 307","id":"NOR12040605","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
 Bestechung
 § 307. (1) Wer
-- 1. einem Beamten für die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes (§ 304 Abs. 1),
+- 1. einem Beamten, einem Beamten eines anderen Mitgliedstaates der Europäischen Union oder einem Gemeinschaftsbeamten für die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes (§ 304 Abs. 1),
 - 2. einem leitenden Angestellten eines öffentlichen Unternehmens für die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung (§ 305 Abs. 1),
 - 3. einem Sachverständigen für die Erstattung eines unrichtigen Befundes oder Gutachtens (§ 306),
-- 4. einem Mitarbeiter eines leitenden Angestellten eines öffentlichen Unternehmens für eine auf die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung gerichtete Beeinflussung (§ 306a Abs. 1) oder
-- 5. einem gegen Entgelt tätigen sachverständigen Berater für eine auf die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes oder einer Rechtshandlung gerichtete Beeinflussung (§ 306a Abs. 2)
-für ihn oder einen Dritten einen Vermögensvorteil anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+- 4. einem Mitarbeiter eines leitenden Angestellten eines öffentlichen Unternehmens für eine auf die pflichtwidrige Vornahme oder Unterlassung einer Rechtshandlung gerichtete Beeinflussung (§ 306a Abs. 1),
+- 5. einem gegen Entgelt tätigen sachverständigen Berater für eine auf die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes oder einer Rechtshandlung gerichtete Beeinflussung (§ 306a Abs. 2) oder
+- 6. außer dem Fall der Z 1 einem ausländischen Beamten für die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäftes, um im internationalen Geschäftsverkehr einen Auftrag oder sonst einen unbilligen Vorteil zu erlangen oder zu behalten,
+für ihn oder einen Dritten einen Vorteil anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Wer
 - 1. einem Beamten für die pflichtgemäße Vornahme oder Unterlassung eines Amtsgeschäftes (§ 304 Abs. 2) oder
 - 2. einem leitenden Angestellten eines öffentlichen Unternehmens für die pflichtgemäße Vornahme oder Unterlassung einer Rechtshandlung (§ 305 Abs. 2)
-für ihn oder einen Dritten einen nicht bloß geringfügigen Vermögensvorteil anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen, es sei denn, daß dem Täter daraus, daß er diesen Vermögensvorteil angeboten, versprochen oder gewährt hat, nach den Umständen kein Vorwurf gemacht werden kann.
+für ihn oder einen Dritten einen nicht bloß geringfügigen Vorteil anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen, es sei denn, daß dem Täter daraus, daß er diesen Vorteil angeboten, versprochen oder gewährt hat, nach den Umständen kein Vorwurf gemacht werden kann.
 
 ## § 308
-<!-- {"label":"§ 308","id":"NOR12029858","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 308","id":"NOR12040606","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
 Verbotene Intervention
-§ 308. (1) Wer wissentlich unmittelbar oder mittelbar darauf Einfluß nimmt, daß ein Beamter, ein leitender Angestellter eines öffentlichen Unternehmens oder ein Mitglied eines allgemeinen Vertretungskörpers eine in seinen Aufgabenbereich fallende Dienstverrichtung oder Rechtshandlung parteilich vornehme oder unterlasse, und für diese Einflußnahme für sich oder einen Dritten einen Vermögensvorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Wer lediglich einen geringfügigen Vermögensvorteil annimmt oder sich versprechen läßt, ist nach Abs. 1 nicht zu bestrafen, es sei denn, daß die Tat gewerbsmäßig begangen wird. Eine Bestrafung nach Abs. 1 erfolgt unbeschadet einer Bestrafung nach den Bestimmungen über die Winkelschreiberei.
+§ 308. (1) Wer wissentlich unmittelbar oder mittelbar darauf Einfluß nimmt, daß ein Beamter, ein leitender Angestellter eines öffentlichen Unternehmens, ein Mitglied eines allgemeinen Vertretungskörpers oder ein ausländischer Beamter eine in seinen Aufgabenbereich fallende Dienstverrichtung oder Rechtshandlung parteilich vornehme oder unterlasse und für diese Einflußnahme für sich oder einen Dritten einen Vorteil fordert, annimmt oder sich versprechen läßt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Wer lediglich einen geringfügigen Vorteil annimmt oder sich versprechen läßt, ist nach Abs. 1 nicht zu bestrafen, es sei denn, daß die Tat gewerbsmäßig begangen wird.
 (3) Nach Abs. 1 ist nicht zu bestrafen, wer im Rahmen seiner Befugnisse zu entgeltlicher Vertretung handelt.
 
 ## § 309
@@ -2704,11 +2722,12 @@ Verbotene Intervention
 (2) Unter leitenden Angestellten im Sinne der §§ 305 bis 308 sind Angestellte eines Unternehmens, auf dessen Geschäftsführung ihnen ein maßgeblicher Einfluß zusteht, zu verstehen. Ihnen stehen Geschäftsführer, Mitglieder des Vorstands oder Aufsichtsrats und Prokuristen ohne Angestelltenverhältnis gleich.
 
 ## § 310
-<!-- {"label":"§ 310","id":"NOR12039717","since":"1998-01-01","amended_by":"BGBl. I Nr. 131/1997"} -->
+<!-- {"label":"§ 310","id":"NOR12040607","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
-Verletzung des Amtsgeheimnisses
+**Verletzung des Amtsgeheimnisses**
 § 310. (1) Ein Beamter oder ehemaliger Beamter, der ein ihm ausschließlich kraft seines Amtes anvertrautes oder zugänglich gewordenes Geheimnis offenbart oder verwertet, dessen Offenbarung oder Verwertung geeignet ist, ein öffentliches oder ein berechtigtes privates Interesse zu verletzen, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer als Mitglied eines Ausschusses gemäß Art. 53 B-VG bzw. eines nach Art. 52a B-VG eingesetzten ständigen Unterausschusses oder als zur Anwesenheit bei deren Verhandlungen Berechtigter ein ihm in vertraulicher Sitzung zugänglich gewordenes Geheimnis offenbart oder verwertet, dessen Offenbarung oder Verwertung geeignet ist, ein öffentliches oder ein berechtigtes privates Interesse zu verletzen.
+(2a) Ebenso ist zu bestrafen, wer - sei es auch nach seinem Ausscheiden aus dem Amt oder Dienstverhältnis - als Organwalter oder Bediensteter des Europäischen Polizeiamtes (Europol), als Verbindungsbeamter oder als zur Geheimhaltung besonders Verpflichteter (Art. 32 Abs. 2 des Europol-Übereinkommens, BGBl. III Nr. 123/1998) eine Tatsache oder Angelegenheit offenbart oder verwertet, die ihm ausschließlich kraft seines Amtes oder seiner Tätigkeit zugänglich geworden ist und deren Offenbarung oder Verwertung geeignet ist, ein öffentliches oder ein berechtigtes privates Interesse zu verletzen.
 (3) Offenbart der Täter ein Amtsgeheimnis, das verfassungsgefährdende Tatsachen (§ 252 Abs. 3) betrifft, so ist er nur zu bestrafen, wenn er in der Absicht handelt, private Interessen zu verletzen oder der Republik Österreich einen Nachteil zuzufügen. Die irrtümliche Annahme verfassungsgefährdender Tatsachen befreit den Täter nicht von Strafe.
 
 ## § 311
@@ -2775,9 +2794,9 @@ Voraussetzungen der Bestrafung
 § 319. Wer im Inland für eine fremde Macht oder eine über- oder zwischenstaatliche Einrichtung einen militärischen Nachrichtendienst einrichtet oder betreibt oder einen solchen Nachrichtendienst wie immer unterstützt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 
 ## § 320
-<!-- {"label":"§ 320","id":"NOR12029870","since":"1991-01-22","amended_by":"BGBl. Nr. 30a/1991"} -->
+<!-- {"label":"§ 320","id":"NOR12040608","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
-**Neutralitätsgefährdung**
+Neutralitätsgefährdung
 § 320. (1) Wer wissentlich im Inland während eines Krieges oder eines bewaffneten Konfliktes, an denen die Republik Österreich nicht beteiligt ist, oder bei unmittelbar drohender Gefahr eines solchen Krieges oder Konfliktes für eine der Parteien
 - 1. eine militärische Formation oder ein Wasser-, ein Land- oder ein Luftfahrzeug einer der Parteien zur Teilnahme an den kriegerischen Unternehmungen ausrüstet oder bewaffnet,
 - 2. ein Freiwilligenkorps bildet oder unterhält oder eine Werbestelle hiefür oder für den Wehrdienst einer der Parteien errichtet oder betreibt,
@@ -2785,7 +2804,10 @@ Voraussetzungen der Bestrafung
 - 4. für militärische Zwecke einen Finanzkredit gewährt oder eine öffentliche Sammlung veranstaltet oder
 - 5. eine militärische Nachricht übermittelt oder zu diesem Zweck eine Fernmeldeanlage errichtet oder gebraucht,
 ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
-(2) Abs. 1 ist in den Fällen nicht anzuwenden, in denen der Sicherheitsrat der Vereinten Nationen als Organ der kollektiven Sicherheit das Vorliegen einer Bedrohung des Friedens, eines Friedensbruches oder einer Angriffshandlung feststellt und militärische Maßnahmen nach Kapitel VII der Satzung der Vereinten Nationen zur Aufrechterhaltung oder Wiederherstellung des Weltfriedens und der internationalen Sicherheit beschließt.
+(2) Abs. 1 ist in den Fällen nicht anzuwenden, in denen
+- 1. der Sicherheitsrat der Vereinten Nationen als Organ der kollektiven Sicherheit das Vorliegen einer Bedrohung des Friedens, eines Friedensbruches oder einer Angriffshandlung feststellt und militärische Maßnahmen nach Kapitel VII der Satzung der Vereinten Nationen zur Aufrechterhaltung oder Wiederherstellung des Weltfriedens und der internationalen Sicherheit beschließt,
+- 2. Maßnahmen der Friedenssicherung einschließlich der Förderung der Demokratie, der Rechtsstaatlichkeit und des Schutzes der Menschenrechte im Rahmen der Organisation für Sicherheit und Zusammenarbeit in Europa (OSZE) getroffen werden oder
+- 3. ein Beschluß des Rates der Europäischen Union, gegen den Österreich nicht gestimmt hat, auf Grund des Titels V des Vertrages über die Europäische Union in der Fassung des Vertrages von Amsterdam nach Maßgabe des Artikels 23f des Bundes-Verfassungsgesetzes in der Fassung von 1929 durchgeführt wird.
 
 ## § 321
 <!-- {"label":"§ 321","id":"NOR12029871","since":"1975-01-01"} -->
@@ -2830,6 +2852,16 @@ ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 **(Anm.: aus BGBl. Nr. 527/1993, zu den §§ 164, 165, 165a, 167, 278 und 278a, BGBl. Nr. 60/1974)**
 (1) Dieses Bundesgesetz tritt mit 1. Oktober 1993 in Kraft.
 (2) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
+
+## Art. 5
+<!-- {"label":"Art. 5","id":"NOR12160370","since":"1998-10-01"} -->
+
+**Artikel V**
+**Inkrafttreten und Schlußbestimmungen**
+**(Anm.: aus BGBl. I Nr. 153/1998, zu den §§ 58, 64, 72, 74, 153b, 165, 167, 206, 207, 261, 304, 305, 306, 306a, 307, 308, 310 und 320, BGBl. Nr. 60/1974)**
+(1) Dieses Bundesgesetz tritt mit 1. Oktober 1998 in Kraft, Art. I Z 14 jedoch zugleich mit dem Inkrafttreten des Vertrages von Amsterdam.
+(2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruchs ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
+(3) § 58 Abs. 3 Z 3 StGB in der Fassung dieses Bundesgesetzes ist auch auf vor dem Inkrafttreten begangene Taten anzuwenden, sofern die Strafbarkeit zu diesem Zeitpunkt nicht bereits erloschen ist.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12160343","since":"1997-08-20"} -->

@@ -108,14 +108,14 @@ language_status: "official"
 § 12. Eine Abteilung des Gerichtshofes erster Instanz entscheidet als Ratskammer über Beschwerden gegen Beschlüsse des Untersuchungsrichters, soweit nicht der Gerichtshof zweiter Instanz zuständig ist, und in den übrigen vom Gesetz bezeichneten Fällen; sie faßt ihre Beschlüsse in Versammlungen von drei Richtern.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12039303","since":"1998-01-01","amended_by":"BGBl. I Nr. 112/1997"} -->
+<!-- {"label":"§ 13","id":"NOR12040609","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
 § 13. (1) Die Gerichtshöfe erster Instanz üben ihre Tätigkeit gemäß § 10 Z. 2 durch Einzelrichter oder als Schöffengerichte aus, die mit zwei Richtern und zwei Schöffen besetzt sind. Den Vorsitz im Schöffengericht führt ein Richter.
 (2) Die Hauptverhandlung und Urteilsfällung wegen der dem Gerichtshof erster Instanz zugewiesenen strafbaren Handlungen (§ 10 Z. 2) obliegt dem Schöffengericht in den Fällen
 - 1. der Androhung einer Freiheitsstrafe, deren Höchstmaß fünf Jahre übersteigt (§ 8 Abs. 3 erster Satz),
 - 2. der Tötung auf Verlangen (§ 77 StGB), der Mitwirkung am Selbstmord (§ 78 StGB) und der Tötung eines Kindes bei der Geburt (§ 79 StGB),
 - 3. des Räuberischen Diebstahls (§ 131 StGB), der Gewaltanwendung eines Wilderers (§ 140 StGB) und des minder schweren Raubes nach § 142 Abs. 2 StGB,
-- 4. der Vergewaltigung (§ 201 StGB), der geschlechtlichen Nötigung (§ 202 StGB), der Schändung (§ 205 StGB) und der Unzucht mit Unmündigen (§ 207 StGB),
+- 4. der Vergewaltigung (§ 201 StGB), der geschlechtlichen Nötigung (§ 202 StGB), der Schändung (§ 205 StGB) und des sexuellen Mißbrauchs von Unmündigen (§ 207 StGB),
 - 5. des Landfriedensbruches und des Landzwanges (§§ 274 und 275 StGB),
 - 6. des Mißbrauches der Amtsgewalt (§ 302 StGB) und
 - 7. des § 28 Abs. 2 bis 4 des Suchtmittelgesetzes,
@@ -244,13 +244,13 @@ sonst dem Einzelrichter.
 (2) Der Generalprokurator beim Obersten Gerichtshofe kann von Amts wegen oder im Auftrage des Bundesministeriums für Justiz gegen Urteile der Strafgerichte, die auf einer Verletzung oder unrichtigen Anwendung des Gesetzes beruhen, sowie gegen jeden gesetzwidrigen Beschluß oder Vorgang eines Strafgerichtes, der zu seiner Kenntnis gelangt, eine Nichtigkeitsbeschwerde zur Wahrung des Gesetzes, und zwar auch dann noch erheben, wenn der Angeklagte oder der Ankläger in der gesetzlichen Frist vom Rechtsmittel der Nichtigkeitsbeschwerde keinen Gebrauch gemacht hat. Den Staatsanwälten liegt ob, die Fälle, die sie zu einer solchen Nichtigkeitsbeschwerde für geeignet halten, den Oberstaatsanwälten vorzulegen; diese haben zu beurteilen, ob die Fälle dem Generalprokurator beim Obersten Gerichtshof anzuzeigen seien.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12030328","since":"1986-07-01","amended_by":"BGBl. Nr. 164/1986"} -->
+<!-- {"label":"§ 34","id":"NOR12040610","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
-§ 34. (1) Die Staatsanwälte haben alle strafbaren Handlungen, die zu ihrer Kenntnis kommen und nicht bloß auf Verlangen des Verletzten oder eines anderen Beteiligten zu untersuchen und zu bestrafen sind, von Amts wegen zu verfolgen und daher wegen deren Untersuchung und Bestrafung durch das zuständige Gericht das Erforderliche zu veranlassen. (BGBl. Nr. 423/1974, Art. I Z. 10)
-(2) Sie können jedoch, falls dem Beschuldigten mehrere strafbare Handlungen zur Last liegen, von der Verfolgung einzelner absehen oder unter Vorbehalt späterer Verfolgung zurücktreten (§ 363 Abs. 1 Z. 3):
+§ 34. (1) Die Staatsanwälte haben alle strafbaren Handlungen, die zu ihrer Kenntnis kommen und nicht bloß auf Verlangen des Verletzten oder eines anderen Beteiligten zu untersuchen und zu bestrafen sind, von Amts wegen zu verfolgen und daher wegen deren Untersuchung und Bestrafung durch das zuständige Gericht das Erforderliche zu veranlassen. Von der Verfolgung einer im Ausland begangenen strafbaren Handlung haben sie jedoch abzusehen oder zurückzutreten, wenn eine zwischenstaatliche Vereinbarung dazu verpflichtet.
+(2) Die Staatsanwälte können, falls dem Beschuldigten mehrere strafbare Handlungen zur Last liegen, von der Verfolgung einzelner absehen oder unter Vorbehalt späterer Verfolgung zurücktreten (§ 363 Abs. 1 Z. 3):
 - 1. wenn das voraussichtlich weder auf die Strafen oder sichernden Maßnahmen noch auf die mit der Verurteilung verbundenen Rechtsfolgen wesentlichen Einfluß hat;
 - 2. wenn der Beschuldigte wegen der übrigen strafbaren Handlungen an eine ausländische Behörde ausgeliefert wird und die im Inlande zu erwartenden Strafen oder sichernden Maßnahmen gegenüber denen, auf die voraussichtlich im Ausland erkannt werden wird, nicht ins Gewicht fallen.
-Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ein abermaliger Vorbehalt wegen einzelner strafbarer Handlungen unzulässig. Der Staatsanwalt kann ferner von der Verfolgung einer im Ausland begangenen strafbaren Handlung absehen oder zurücktreten, wenn der Täter schon im Auslande dafür gestraft worden und nicht anzunehmen ist, daß das inländische Gericht eine strengere Strafe verhängen werde. Die dem Privatbeteiligten nach den §§ 48, 49 und 449 zustehenden Rechte werden durch diese Bestimmungen nicht berührt. (BGBl. Nr. 423/1974, Art. I Z. 10)
+Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ein abermaliger Vorbehalt wegen einzelner strafbarer Handlungen unzulässig. Der Staatsanwalt kann ferner von der Verfolgung einer im Ausland begangenen strafbaren Handlung absehen oder zurücktreten, wenn der Täter schon im Ausland dafür bestraft oder dort nach außergerichtlichem Tatausgleich oder bedingter Verfahrensbeendigung außer Verfolgung gesetzt worden ist und es im Hinblick darauf keines inländischen Strafausspruchs bedarf. Die dem Privatbeteiligten nach den §§ 48, 49 und 449 zustehenden Rechte werden durch diese Bestimmungen nicht berührt.
 (3) Die Staatsanwälte haben darauf zu sehen, daß alle zur Erforschung der Wahrheit dienlichen Mittel gehörig benützt werden. Sie sind befugt, jederzeit vom Stande der anhängigen Untersuchungen durch Einsicht in die Akten Kenntnis zu nehmen oder deren Mitteilung zu verlangen und die geeigneten Anträge zu stellen, ohne daß jedoch das Strafverfahren dadurch aufgehalten werden darf. Nehmen sie Unregelmäßigkeiten oder Verzögerungen wahr, so haben sie auf gesetzliche Weise deren Abstellung zu veranlassen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 164/1986)
 
@@ -1271,12 +1271,13 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (2) Der Schutz der geistlichen Amtsverschwiegenheit nach Abs. 1 Z 1 darf bei sonstiger Nichtigkeit nicht umgangen werden, insbesondere nicht durch Überwachung eines Fernmeldeverkehrs oder durch Überwachung von Personen unter Verwendung technischer Mittel oder durch Überwachung in Beichtstühlen oder Räumlichkeiten, die zur geistlichen Aussprache bestimmt sind.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR12036861","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 152","id":"NOR12040611","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
 § 152. (1) Von der Verbindlichkeit zur Ablegung eines Zeugnisses sind befreit:
 - 1. Personen, die sich durch ihre Aussage der Gefahr strafgerichtlicher Verfolgung aussetzen würden oder die im Zusammenhang mit einem gegen sie geführten Strafverfahren Gefahr liefen, sich selbst zu belasten, auch wenn sie bereits verurteilt worden sind;
 - 2. Personen, die im Verfahren gegen einen Angehörigen (§ 72 StGB) aussagen sollen oder deren Aussage die Gefahr strafgerichtlicher Verfolgung eines Angehörigen mit sich brächte, wobei die durch eine Ehe begründete Eigenschaft einer Person als Angehöriger aufrecht bleibt, auch wenn die Ehe nicht mehr besteht;
-- 3. Personen, die zur Zeit ihrer Vernehmung das vierzehnte Lebensjahr noch nicht zurückgelegt haben und durch die dem Beschuldigten zur Last gelegte strafbare Handlung verletzt wurden, sofern die Parteien Gelegenheit hatten, sich an einer vorausgegangenen gerichtlichen Vernehmung zu beteiligen (§§ 162a, 247);
+- 2a. Personen, die durch die dem Beschuldigten zur Last gelegte strafbare Handlung in ihrer Geschlechtssphäre verletzt worden sein könnten, sofern die Parteien Gelegenheit hatten, sich an einer vorausgegangenen gerichtlichen Vernehmung zu beteiligen (§§ 162a, 247);
+- 3. Personen, die zur Zeit ihrer Vernehmung das vierzehnte Lebensjahr noch nicht zurückgelegt haben und durch die dem Beschuldigten zur Last gelegte strafbare Handlung verletzt worden sein könnten, sofern die Parteien Gelegenheit hatten, sich an einer vorausgegangenen gerichtlichen Vernehmung zu beteiligen (§§ 162a, 247);
 - 4. Verteidiger, Rechtsanwälte, Notare und Wirtschaftstreuhänder über das, was ihnen in dieser Eigenschaft bekannt geworden ist;
 - 5. Psychiater, Psychotherapeuten, Psychologen, Bewährungshelfer und Mitarbeiter anerkannter Einrichtungen zur psychosozialen Beratung und Betreuung über das, was ihnen in dieser Eigenschaft bekannt geworden ist;
 - 6. jedermann darüber, wie er sein Wahl- oder Stimmrecht ausgeübt hat, wenn dessen Ausübung gesetzlich für geheim erklärt ist.
@@ -1338,12 +1339,12 @@ Nimmt der Staatsanwalt später die vorbehaltene Verfolgung wieder auf, so ist ei
 (3) Der Vernehmung eines noch nicht Vierzehnjährigen, eines psychisch Kranken oder geistig Behinderten ist, soweit es in dessen Interesse zweckmäßig ist, jedenfalls eine Person seines Vertrauens beizuziehen.
 
 ## § 162a
-<!-- {"label":"§ 162a","id":"NOR12039422","since":"1998-01-01","amended_by":"BGBl. I Nr. 105/1997"} -->
+<!-- {"label":"§ 162a","id":"NOR12040633","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
-§ 162a. (1) Ist zu besorgen, daß die Vernehmung eines Zeugen in der Hauptverhandlung aus tatsächlichen oder rechtlichen Gründen nicht möglich sein werde, so hat der Untersuchungsrichter dem Ankläger, dem Privatbeteiligten und dem Beschuldigten sowie deren Vertretern Gelegenheit zu geben, sich an der Vernehmung zu beteiligen und Fragen an den Zeugen zu stellen. Die §§ 249 und 250 sind sinngemäß anzuwenden. Der Untersuchungsrichter kann die Ton- oder Bildaufnahme der Vernehmung veranlassen.
-(2) Im Interesse des Zeugen, besonders mit Rücksicht auf sein geringes Alter oder seinen seelischen oder gesundheitlichen Zustand, oder im Interesse der Wahrheitsfindung kann der Untersuchungsrichter die Gelegenheit zur Beteiligung derart beschränken, daß die Parteien und ihre Vertreter die Vernehmung des Zeugen, erforderlichenfalls unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung, mitverfolgen und ihr Fragerecht ausüben können, ohne bei der Befragung anwesend zu sein. Mit einer solchen Befragung kann der Untersuchungsrichter einen Sachverständigen beauftragen, wenn der Zeuge das vierzehnte Lebensjahr noch nicht vollendet hat.
-(3) Auf Verlangen der im § 152 Abs. 1 Z 2 und 3 erwähnten Personen hat sie der Untersuchungsrichter auf die im Abs. 1 beschriebene Weise und unter beschränkter Beteiligung der Parteien (Abs. 2) zu vernehmen.
-(4) Vor der Vernehmung hat der Untersuchungsrichter den Zeugen darüber zu belehren, daß in der Hauptverhandlung das Protokoll verlesen und Ton- oder Bildaufnahmen der Vernehmung vorgeführt werden können, auch wenn er sich im weiteren Verfahren der Aussage entschlagen sollte. Diese Belehrung kann durch den Sachverständigen erfolgen, wenn der Zeuge das vierzehnte Lebensjahr noch nicht vollendet hat.
+§ 162a. (1) Ist zu besorgen, daß die Vernehmung eines Zeugen in der Hauptverhandlung aus tatsächlichen oder rechtlichen Gründen nicht möglich sein werde, so hat der Untersuchungsrichter dem Ankläger, dem Privatbeteiligten und dem Beschuldigten sowie deren Vertretern Gelegenheit zu geben, sich an der Vernehmung zu beteiligen und Fragen an den Zeugen zu stellen. Die §§ 249 und 250 Abs. 1 und 2 sind sinngemäß anzuwenden. Der Untersuchungsrichter kann die Ton- oder Bildaufnahme der Vernehmung veranlassen.
+(2) Im Interesse des Zeugen, besonders mit Rücksicht auf sein geringes Alter oder seinen seelischen oder gesundheitlichen Zustand, oder im Interesse der Wahrheitsfindung kann der Untersuchungsrichter die Gelegenheit zur Beteiligung derart beschränken, daß die Parteien und ihre Vertreter die Vernehmung des Zeugen, erforderlichenfalls unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung, mitverfolgen und ihr Fragerecht ausüben können, ohne bei der Befragung anwesend zu sein. Mit einer solchen Befragung kann der Untersuchungsrichter einen Sachverständigen beauftragen, insbesondere wenn der Zeuge das vierzehnte Lebensjahr noch nicht vollendet hat.
+(3) Die im § 152 Abs. 1 Z 3 erwähnten Personen hat der Untersuchungsrichter auf die im Abs. 1 beschriebene Weise und unter beschränkter Beteiligung der Parteien (Abs. 2) zu vernehmen, wenn sie durch die dem Beschuldigten zur Last gelegte strafbare Handlung in ihrer Geschlechtssphäre verletzt worden sein könnten. Im übrigen hat der Untersuchungsrichter die im § 152 Abs. 1 Z 2, 2a und 3 erwähnten Personen auf solche Weise (Abs. 1 und 2) zu vernehmen, wenn sie dies verlangen.
+(4) Vor der Vernehmung hat der Untersuchungsrichter den Zeugen über seine Rechte nach Abs. 3 und darüber zu belehren, daß in der Hauptverhandlung das Protokoll verlesen und Ton- oder Bildaufnahmen der Vernehmung vorgeführt werden können, auch wenn er sich im weiteren Verfahren der Aussage entschlagen sollte. Diese Belehrungen und darüber abgegebene Erklärungen sind in das Protokoll aufzunehmen; sie können auch vom Sachverständigen (Abs. 2) durchgeführt werden. Auf das Alter und den Zustand des Zeugen ist bei jeder Belehrung Rücksicht zu nehmen.
 
 ## § 163
 <!-- {"label":"§ 163","id":"NOR12030465","since":"1975-12-31"} -->
@@ -1999,11 +2000,11 @@ so entscheidet der Gerichtshof zweiter Instanz: es werde der Anklage keine Folge
 (2) Der Vorsitzende hat unzulässige Fragen zurückzuweisen; Fragen, die sonst unangemessen erscheinen, kann er untersagen.
 
 ## § 250
-<!-- {"label":"§ 250","id":"NOR12036891","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 250","id":"NOR12040613","since":"1998-10-01","amended_by":"BGBl. I Nr. 153/1998"} -->
 
 § 250. (1) Der Vorsitzende ist befugt, ausnahmsweise den Angeklagten während der Abhörung eines Zeugen oder eines Mitangeklagten aus dem Sitzungssaal abtreten zu lassen. Er muß ihn aber, sobald er ihn nach seiner Wiedereinführung über den in seiner Abwesenheit verhandelten Gegenstand vernommen hat, von allem in Kenntnis setzen, was in seiner Abwesenheit vorgenommen wurde, insbesondere von den Aussagen, die inzwischen gemacht worden sind.
 (2) Ist diese Mitteilung unterblieben, so muß sie jedenfalls bei sonstiger Nichtigkeit vor Schluß des Beweisverfahrens nachgetragen werden.
-(3) Bei der Vernehmung von Zeugen, die nach § 152 Abs. 1 Z 2 oder 3 von der Verbindlichkeit zur Ablegung eines Zeugnisses befreit sind, die durch die strafbare Handlung in ihrer Geschlechtssphäre verletzt worden sein könnten oder deren Angaben zur Person unterbleiben (§ 166a), ist § 162a sinngemäß mit der Maßgabe anzuwenden, daß die für den Untersuchungsrichter erteilten Vorschriften vom Vorsitzenden zu beobachten sind. In diesem Fall ist auch den bei der Befragung nicht anwesenden Mitgliedern des Gerichtshofs Gelegenheit zu geben, die Vernehmung des Zeugen mitzuverfolgen und den Zeugen zu befragen.
+(3) Bei der Vernehmung von Zeugen hat der Vorsitzende § 162a Abs. 1 letzter Satz und Abs. 2 bis 4 sinngemäß anzuwenden. Dabei hat er auch den bei der Befragung nicht anwesenden Mitgliedern des Gerichtshofs Gelegenheit zu geben, die Vernehmung des Zeugen mitzuverfolgen und den Zeugen zu befragen.
 
 ## § 251
 <!-- {"label":"§ 251","id":"NOR12030558","since":"1975-12-31"} -->
