@@ -57,6 +57,11 @@ Erbringung von Leistungen und Schaffung der dafür erforderlichen Voraussetzunge
 § 5. (1) Der Aufsichtsrat besteht aus 18 Mitgliedern. Zwölf Mitglieder werden von der Hauptversammlung gewählt, eines davon über Vorschlag des Bundesministers für Finanzen. Die betriebliche Arbeitnehmervertretung entsendet aus ihrem Kreis sechs Mitglieder in den Aufsichtsrat. Die Mitgliedschaft der von der Arbeitnehmervertretung entsandten Mitglieder erlischt durch Widerruf der Entsendung durch die Arbeitnehmervertretung sowie mit dem Ende ihres Dienstverhältnisses zur Post und Telekom Austria Aktiengesellschaft. Den von der Hauptversammlung gewählten Mitgliedern des Aufsichtsrates gebührt für ihre Tätigkeit eine angemessene Vergütung, die von der Hauptversammlung jährlich festgesetzt wird. Die Mitglieder des Aufsichtsrates haben Anspruch auf Ersatz ihrer Barauslagen und auf ein angemessenes Sitzungsgeld.
 (2) Für die Rechte und Pflichten der Arbeitnehmervertreter im Aufsichtsrat gelten § 110 Abs. 3 und 4 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, sinngemäß.
 
+## § 6
+<!-- {"label":"§ 6","id":"NOR12156866","since":"1996-05-01"} -->
+
+§ 6. Neben den in § 95 des Aktiengesetzes 1965 angeführten Geschäften unterliegen auch der Abschluß und die Änderung von Kollektivverträgen und Betriebsvereinbarungen der Genehmigung des Aufsichtsrates. Weitere genehmigungspflichtige Geschäfte können in der Satzung und in der vom Aufsichtsrat für den Vorstand beschlossenen Geschäftsordnung vorgesehen und mit entsprechenden Betragsgrenzen festgelegt werden.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12156867","since":"1996-05-01"} -->
 
@@ -65,6 +70,21 @@ Erbringung von Leistungen und Schaffung der dafür erforderlichen Voraussetzunge
 (2) Werden innerhalb eines Unternehmensbereiches sowohl Dienstleistungen auf Grund besonderer oder ausschließlicher Rechte als auch im Wettbewerb erbracht, so ist dies in einer gesonderten Abrechnung darzustellen.
 (3) Der getrennten Rechnungslegung kann in einem Übergangszeitraum von zwei Jahren durch Verwendung der bestehenden Abrechnungsinstrumente entsprochen werden.
 (4) Die Dividende für das Geschäftsjahr 1996 ist direkt an den Bund abzuführen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12156868","since":"1996-05-01"} -->
+
+**Operative Unternehmenspläne**
+§ 8. (1) Der Aufsichtsrat hat durch Festlegung in der Geschäftsordnung vorzuschreiben, daß der Vorstand jährlich eine nach Unternehmensbereichen und Tochterunternehmen gegliederte, operative Unternehmensplanung vorzulegen hat.
+(2) In der Unternehmensplanung ist eine Trennung nach Diensten, die auf Grund besonderer oder ausschließlicher Rechte erbracht werden, und nach Diensten, die im Wettbewerb erbracht werden, vorzunehmen. Gewinne, die aus Diensten erzielt werden, die auf Grund besonderer oder ausschließlicher Rechte erbracht werden, dürfen nicht für Dienste, die im Wettbewerb erbracht werden, verwendet werden.
+(3) Der Vorstand hat längerfristige Pläne über die vorgesehenen Investitionen aufzustellen und dem Aufsichtsrat zur Beschlußfassung vorzulegen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12156869","since":"1996-05-01"} -->
+
+**Finanzielle Leistungen der Post und Telekom Austria**
+**Aktiengesellschaft**
+§ 9. Vor Ermittlung des Jahresüberschusses ist eine Konzessionsabgabe für das Jahr 1996 in der Höhe von 21,3% und 1997 in der Höhe von 18% des Umsatzes des reservierten Fernmeldedienstes, der auf Grund der jeweiligen Rechtslage ausschließlich von der Post und Telekom Austria Aktiengesellschaft erbracht wird, an den Bund abzuführen. Der jeweilige Betrag ist von der Gesellschaft am Ende jedes Kalendervierteljahres an den Bund abzuführen, eine genaue Abrechnung hat innerhalb von zwei Monaten nach Feststellung des Jahresabschlusses zu erfolgen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12156870","since":"1996-05-01"} -->
@@ -88,6 +108,15 @@ Erbringung von Leistungen und Schaffung der dafür erforderlichen Voraussetzunge
 (4) Die Organe der Post und Telekombeteiligungsverwaltungsgesellschaft sind der Vorstand, der Aufsichtsrat und die Generalversammlung.
 (5) Der Vorstand der Gesellschaft besteht aus zwei Mitgliedern, die vom Bundesminister für Finanzen auf höchstens sechs Jahre bestellt werden. Ihre Funktionen sind öffentlich auszuschreiben; hierbei finden die Bestimmungen des Bundesgesetzes vom 8. Oktober 1982 über die öffentliche Ausschreibung von Funktionen in Kapitalgesellschaften, an denen Bund, Länder oder Gemeinden beteiligt sind, BGBl. Nr. 521, Anwendung.
 (6) Der Aufsichtsrat besteht aus sechs Mitgliedern, sofern die Gesellschaft neben dem Vorstand auch andere Arbeitnehmer beschäftigt, sonst aus vier Mitgliedern. Der Bundesminister für Finanzen bestellt vier Mitglieder. Sofern die Gesellschaft neben dem Vorstand auch andere Arbeitnehmer beschäftigt, entsendet zwei Mitglieder die betriebliche Arbeitnehmervertretung aus ihrem Kreis. Die Bestellung der Aufsichtsratsmitglieder erfolgt auf sechs Jahre.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12156872","since":"1996-05-01"} -->
+
+§ 12. (1) Die Bestellung der Mitglieder des ersten Aufsichtsrates und die Bestellung der ersten Vorstandsmitglieder der Gesellschaft durch den Bundesminister für Finanzen hat binnen einer Frist von einem Monat nach Inkrafttreten dieses Bundesgesetzes zu erfolgen.
+§ 11 Abs. 5 ist bei der Bestellung der ersten Vorstandsmitglieder nicht anzuwenden. Die erste Sitzung des Aufsichtsrates wird durch den Bundesminister für Finanzen anberaumt. In dieser Sitzung ist zunächst die Wahl des ersten Vorsitzenden und der Stellvertreter vorzunehmen. Bei der Wahl des ersten Vorsitzenden führt das an Lebensjahren älteste Mitglied des Aufsichtsrates den Vorsitz. Bis zur Bestellung der ersten Geschäftsführer führt der Generaldirektor für die Post- und Telegraphenverwaltung die Geschäfte der Post und Telekombeteiligungsverwaltungsgesellschaft.
+(2) Die ersten Vorstandsmitglieder melden die Gesellschaft zur Eintragung in das Firmenbuch an. Die Gesellschaft ist unter Ausschluß der Wirkung des § 2 des Gesetzes über die Gesellschaft mit beschränkter Haftung rückwirkend auf den Stichtag ihrer Errichtung im Firmenbuch einzutragen, § 5 Z 2 des Firmenbuchgesetzes, BGBl. Nr. 10/1991, ist nicht anzuwenden. Die nach § 4 des Gesetzes über die Gesellschaft mit beschränkter Haftung fehlenden Angaben sind in den Gesellschaftsvertrag mit aufzunehmen. Dieser ist zur Eintragung in das Firmenbuch nachzureichen. Die Eröffnungsbilanz der Post und Telekombeteiligungsverwaltungsgesellschaft ist zusammen mit der Eröffnungsbilanz der Post und Telekom Austria Aktiengesellschaft aufzustellen und von einem vom Bundesminister für Finanzen zu bestellenden beeideten Wirtschaftsprüfer zu prüfen und zu bestätigen. Die Eröffnungsbilanz ist sodann dem Aufsichtsrat zur Feststellung vorzulegen und in den Bekanntmachungsblättern zu veröffentlichen. Diese Veröffentlichung ist zum Firmenbuch einzureichen.
+(3) Die Gläubiger jener Schulden, die von der Post und Telekombeteiligungsverwaltungsgesellschaft übernommen werden, sind zu verständigen.
+(4) Die für die Post und Telekom Austria Aktiengesellschaft vorgesehenen Befreiungen von Gebühren und Abgaben gelten auch für die Post und Telekombeteiligungsverwaltungsgesellschaft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12156873","since":"1996-05-01"} -->
