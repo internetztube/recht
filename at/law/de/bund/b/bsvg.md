@@ -295,7 +295,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 <!-- {"label":"§ 20a","id":"NOR40015891","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Aufzeichnungspflicht**
-§ 20a. Die im § 2 Abs. 1 Z 1 genannten Personen haben die zur Ermittlung der Beitragsgrundlage gemäß § 23 Abs. 4a erforderlichen Aufzeichnungen über die Einnahmen aus den entsprechenden Tätigkeiten zu führen.
+§ 20a. Die im § 2 Abs. 1 Z 1 genannten Personen haben die zur Ermittlung der Beitragsgrundlage gemäß § 23 Abs. 4b erforderlichen Aufzeichnungen über die Einnahmen aus den entsprechenden Tätigkeiten zu führen.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40006032","since":"1979-01-01"} -->
@@ -410,8 +410,12 @@ Die Beitragsgrundlage ist jeweils auf volle Schilling zu runden.
 <!-- {"label":"§ 26","id":"NOR40015897","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Beiträge in der Krankenversicherung für Pensionisten (Übergangsgeldbezieher)**
-§ 26. (1) Von jeder an eine der im § 4 Abs. 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 4 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 3,75 vH einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 5 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
-(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 315 vH der gemäß Abs. 1 einbehaltenen Beträge an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen.
+§ 26. (1) Von jeder an eine der im § 4 Abs. 1 genannten Personen zur Auszahlung gelangenden Pension und Pensionssonderzahlung mit Ausnahme von Waisenpensionen wie auch von jedem Übergangsgeld, das an eine der im § 4 Z 1 genannten Personen ausgezahlt wird, ist ein Betrag von 4,25% einzubehalten, wenn und solange sich der in Betracht kommende Pensionist (Übergangsgeldbezieher) ständig im Inland aufhält und nicht gemäß § 5 Abs. 1 oder 2 von der Pflichtversicherung ausgenommen ist. Zu den Pensionen sowie zu den Pensionssonderzahlungen zählen auch die Kinderzuschüsse und die Ausgleichszulagen. Der Einbehalt ist auch vorzunehmen, wenn sich der Pensionist (Übergangsgeldbezieher) ständig in einem Staat aufhält, mit dem ein zwischenstaatliches Übereinkommen besteht, auf Grund dessen Anspruch auf Sachleistungen bei Krankheit und Mutterschaft zu Lasten der österreichischen Sozialversicherung besteht, es sei denn, daß das Übereinkommen Gegenteiliges bestimmt.
+(1a) Personen nach Abs. 1, die Zusatzpensionsleistungen von regelmäßig aus öffentlichen Mitteln finanzierten Rechtsträgern beziehen, haben von diesen Zusatzpensionsleistungen einen Beitrag zu entrichten. Dabei ist
+- 1. der Beitragssatz nach Abs. 1 anzuwenden und
+- 2. die Zusatzpension nur in dem Ausmaß heranzuziehen, als sie zusammen mit der gesetzlichen Pension die monatliche Höchstbeitragsgrundlage nach § 23 Abs. 9 nicht übersteigt.
+Der Beitrag ist von der die Zusatzpensionsleistung auszahlenden Stelle einzubehalten und am Ende eines jeden Kalenderjahres an den jeweils zuständigen Krankenversicherungsträger zu überweisen. Als öffentliche Mittel im Sinne des ersten Satzes gelten insbesondere Steuern, Abgaben, Pflichtbeiträge und Umlagen.
+(2) Als Beitrag für die Pensionisten (Übergangsgeldbezieher) hat der Versicherungsträger als Träger der Pensionsversicherung nach diesem Bundesgesetz 439% der gemäß Abs. 1 einbehaltenen Beträge an die von ihm durchgeführte Krankenversicherung nach diesem Bundesgesetz zu überweisen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40006040","since":"1992-01-01","amended_by":"BGBl. Nr. 678/1991"} -->
@@ -433,11 +437,11 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 
 **Beiträge zur Weiterversicherung in der Pensionsversicherung**
 § 28. (1) Beitragsgrundlage für die Weiterversicherten in der Pensionsversicherung ist die sich gemäß § 118 Abs. 6 ergebende Gesamtbeitragsgrundlage des dem Ausscheiden aus der Pflichtversicherung vorangegangenen letzten Kalenderjahres; in den Fällen des § 9 Abs. 2 letzter Satz ist das Kalenderjahr vor dem Ausscheiden aus der Pflichtversicherung heranzuziehen, für das eine Gesamtbeitragsgrundlage bereits ermittelt werden konnte. Die Beitragsgrundlage ist mit dem sich gemäß § 33 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes ergebenden Faktor zu vervielfachen.
-(2) Die Weiterversicherung ist auf Antrag des Versicherten, soweit dies nach den wirtschaftlichen Verhältnissen des Antragstellers gerechtfertigt erscheint, auf einer niedrigeren als der gemäß Abs. 1 in Betracht kommenden Beitragsgrundlage, jedoch nicht unter dem Dreißigfachen des gemäß § 76a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes geltenden Mindestbetrages zuzulassen. Eine solche Änderung der Beitragsgrundlage gilt jeweils bis zum Ablauf des nächstfolgenden Kalenderjahres. Wurde die Weiterversicherung auf einer niedrigeren als der gemäß Abs. 1 in Betracht kommenden Beitragsgrundlage zugelassen, so hat der Versicherungsträger bei einer Änderung in den wirtschaftlichen Verhältnissen des Versicherten, auf dessen Antrag eine Erhöhung der Beitragsgrundlage bis auf das gemäß Abs. 1 in Betracht kommende Ausmaß vorzunehmen. Eine solche Erhöhung hat der Versicherungsträger auch von Amts wegen vorzunehmen, wenn ihm eine entsprechende Änderung in den wirtschaftlichen Verhältnissen des Versicherten bekannt wird. Solche Festsetzungen wirken in allen diesen Fällen nur für die Zukunft.
+(2) Die Weiterversicherung ist auf Antrag des Versicherten, soweit dies nach den wirtschaftlichen Verhältnissen des Antragstellers gerechtfertigt erscheint, auf einer niedrigeren als der gemäß Abs. 1 in Betracht kommenden Beitragsgrundlage, jedoch nicht unter dem Dreißigfachen des gemäß § 76 a Abs. 3 des Allgemeinen Sozialversicherungsgesetzes geltenden Mindestbetrages zuzulassen. Eine solche Änderung der Beitragsgrundlage gilt jeweils bis zum Ablauf des nächstfolgenden Kalenderjahres. Wurde die Weiterversicherung auf einer niedrigeren als der gemäß Abs. 1 in Betracht kommenden Beitragsgrundlage zugelassen, so hat der Versicherungsträger bei einer Änderung in den wirtschaftlichen Verhältnissen des Versicherten, auf dessen Antrag eine Erhöhung der Beitragsgrundlage bis auf das gemäß Abs. 1 in Betracht kommende Ausmaß vorzunehmen. Eine solche Erhöhung hat der Versicherungsträger auch von Amts wegen vorzunehmen, wenn ihm eine entsprechende Änderung in den wirtschaftlichen Verhältnissen des Versicherten bekannt wird. Solche Festsetzungen wirken in allen diesen Fällen nur für die Zukunft.
 (3) § 27 Abs. 3 gilt entsprechend.
 (4) Die Beitragsgrundlage ist ab 1. Jänner eines jeden Jahres mit dem sich gemäß § 33 Abs. 5 des Gewerblichen Sozialversicherungsgesetzes ergebenden Faktor zu vervielfachen. Der vervielfachte Betrag ist auf volle Schilling zu runden.
 (5) Die Weiterversicherten haben als Beitrag 22,8% der Beitragsgrundlage zu leisten, soweit in Abs. 6 nicht anderes bestimmt wird.
-(6) Weiterversicherte nach § 9, die aus der Pflichtversicherung ausgeschieden sind, um einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld in Höhe der Stufe 5, 6 oder 7 gemäß § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter gänzlicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung zu pflegen, haben nur einen Beitragsteil in der Höhe von 10,25% der Beitragsgrundlage selbst zu tragen; der verbleibende Beitragsteil in der Höhe von 12,55% der Beitragsgrundlage ist aus Mitteln des Bundes zu tragen. Eine solche Beitragstragung durch den Bund kommt pro Pflegefall nur für eine einzige Person in Betracht und erfolgt auch während eines zeitweiligen stationären Pflegeaufenthaltes der pflegebedürftigen Person.
+(6) Weiterversicherte nach § 9, die aus der Pflichtversicherung ausgeschieden sind, um einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter gänzlicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung zu pflegen, haben nur einen Beitragsteil in der Höhe von 10,25% der Beitragsgrundlage selbst zu tragen; der verbleibende Beitragsteil in der Höhe von 12,55% der Beitragsgrundlage ist aus Mitteln des Bundes zu tragen. Eine solche Beitragstragung durch den Bund kommt pro Pflegefall nur für eine einzige Person in Betracht und erfolgt auch während eines zeitweiligen stationären Pflegeaufenthaltes der pflegebedürftigen Person.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40006042","since":"1988-07-01","amended_by":"BGBl. Nr. 283/1988"} -->
@@ -1036,7 +1040,9 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 - c) im § 2 Abs. 1 des Bundesgesetzes über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, in der am 31. Dezember 1997 geltenden Fassung angeführt ist oder
 - d) eine Pension nach dem in lit. c genannten Bundesgesetz bezieht, oder
 - e) der Versicherungspflicht gemäß § 3 des Notarversicherungsgesetzes 1972 unterliegt oder eine Pension nach dem Notarversicherungsgesetz 1972 bezieht.
-(7) Durch die Satzung kann nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers bestimmt werden, daß auch Personen, die nicht als Angehörige des Pflichtversicherten gelten, alle diese, sofern sie ihren Lebensunterhalt überwiegend aus dem Ertrag des Betriebes bestreiten und hauptberuflich keiner Beschäftigung außerhalb des Betriebes nachgehen oder die von einem gemäß § 4 Z. 1 Pflichtversicherten überwiegend erhalten werden, den im Abs. 2 genannten Angehörigen gleichgestellt sind.
+(7) Durch die Satzung kann nach Maßgabe der finanziellen Leistungsfähigkeit des Versicherungsträgers bestimmt werden, dass eine Person den im Abs. 2 genannten Personen gleichgestellt ist,
+- 1. die mit dem (der) Versicherten nicht verwandt und nicht verschwägert ist und die seit mindestens zehn Monaten mit ihm (ihr) in Hausgemeinschaft lebt und ihm (ihr) seit dieser Zeit unentgeltlich den Haushalt führt und ein im gemeinsamen Haushalt lebender Ehegatte nicht vorhanden ist; Angehörige(r) aus diesem Grund kann nur eine einzige und andersgeschlechtliche Person sein;
+- 2. die ihren Lebensunterhalt überwiegend aus dem Ertrag des Betriebes bestreitet und hauptberuflich keiner Beschäftigung außerhalb des Betriebes nachgeht oder die von einem gemäß § 4 Z 1 Pflichtversicherten überwiegend erhalten wird.
 (8) Eine im Abs. 2 Z 1 sowie im Abs. 7 genannte Person gilt nicht als Angehöriger, wenn sie im Ausland eine Erwerbstätigkeit ausübt, die, würde sie im Inland ausgeübt werden, nach den Bestimmungen dieses oder eines anderen Bundesgesetzes die Versicherungspflicht in der Krankenversicherung begründet.
 (9) Kinder und Enkel (Abs. 2 Z 2 bis 6) gelten im Rahmen der Altersgrenzen des Abs. 4 Z 1 auch dann als Angehörige, wenn sie sich im Ausland in einer Schul- oder Berufsausbildung befinden; dies gilt auch bei nur vorübergehendem Aufenthalt im Inland.
 (10) Als Pflegekinder gemäß Abs. 2 Z 6 gelten auch Kinder, die von einem (einer) Versicherten gepflegt und erzogen werden, wenn sie mit dem (der) Versicherten
@@ -2027,12 +2033,7 @@ zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 
 
 **Kinderzuschüsse**
 § 135. (1) Zu den Leistungen aus den Versicherungsfällen des Alters und der Erwerbsunfähigkeit gebührt für jedes Kind (§ 119) ein Kinderzuschuß. Für die Dauer des Anspruches auf Kinderzuschuß gebührt für ein und dasselbe Kind kein weiterer Kinderzuschuß. Über das vollendete 18. Lebensjahr wird der Kinderzuschuß nur auf besonderen Antrag gewährt.
-(2) Der Kinderzuschuß beträgt 300 S (Anm. 1) monatlich.
-(_____________________
-Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 311 S
-gemäß BGBl. II Nr. 431/1997 für 1998: 315 S
-gemäß BGBl. II Nr. 455/1998 für 1999: 320 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 322 S)
+(2) Der Kinderzuschuß beträgt 400 S monatlich.
 
 ## § 136
 <!-- {"label":"§ 136","id":"NOR40011674","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
@@ -2582,7 +2583,10 @@ In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpa
 <!-- {"label":"§ 149f","id":"NOR40015902","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 **Zusatzrente für Schwerversehrte**
-§ 149f. (1) Schwerversehrten (§ 149e Abs. 3) gebührt eine Zusatzrente in der Höhe von 20% ihrer Betriebsrente.
+§ 149f. (1) Schwerversehrten (§ 149e Abs. 3) gebührt eine Zusatzrente
+- 1. bei einer unter 70% verminderten Erwerbsfähigkeit in der Höhe von 20%,
+- 2. bei einer um zumindest 70% verminderten Erwerbsfähigkeit in der Höhe von 50%
+ihrer Betriebsrente.
 (2) Auf die Zusatzrente sind die Bestimmungen über die Betriebsrente entsprechend anzuwenden.
 
 ## § 149g
