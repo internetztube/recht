@@ -2759,6 +2759,7 @@ gestellt werden.
 - 1. der Abs. 9 und 9a für Zeiten entstehen, die vor dem 1. August 2003 liegen, ist der Zeitraum vom 17. Juni 1998 bis zum 31. Juli 2003
 - 2. des Abs. 10 für Zeiten entstehen, die vor dem 1. August 2002 liegen, ist der Zeitraum vom 14. Juli 1997 bis zum 31. Juli 2002
 nicht auf die dreijährige Verjährungsfrist des § 18a anzurechnen.
+(16) Auf Aufnahmen in das Dienstverhältnis, die vor dem 1. September 2002 erfolgen, ist anstelle des § 26 Abs. 3 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 § 26 Abs. 3 in der bis zum 31. August 2002 geltenden Fassung weiterhin anzuwenden.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40019881","since":"2001-08-01","amended_by":"BGBl. I Nr. 87/2001"} -->
