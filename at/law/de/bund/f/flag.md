@@ -940,6 +940,14 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 § 50p. (1) Die §§ 5 Abs. 1, 6 Abs. 3, 8 Abs. 2 bis 4, 29 Abs. 1, 30c Abs. 1 lit. a bis lit. c, 30c Abs. 2 lit. a bis lit. c, 30c Abs. 3, 30f Abs. 1, 30f Abs. 3 lit. a, 30h Abs. 2, 30h Abs. 4, 30j Abs. 1 lit. b, 30n lit. a, 30n lit. b, 31h, 32 Abs. 2, 38 Abs. 1, 38d Abs. 2, 38i Abs. 1, 39 Abs. 5 lit. a, 39a Abs. 1, 39g, 39h, 40b, 41 Abs. 4 und 45 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2001 treten mit 1. Jänner 2002 in Kraft.
 (2) § 40a in der am 31. Dezember 2001 geltenden Fassung tritt mit 31. Dezember 2001 außer Kraft.
 
+## § 50q
+<!-- {"label":"§ 50q","id":"NOR40022131","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
+
+§ 50q. (1) Die §§ 39 Abs. 3, 39a Abs. 6 und 39e Abs. 10 in der am 31. Dezember 2001 geltenden Fassung treten mit 31. Dezember 2001 außer Kraft.
+(2) § 39j Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 tritt mit 1. September 2001 in Kraft.
+(3) Die §§ 9, 39j Abs. 1 bis 6, Abs. 8 und 9 sowie 39k in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft.
+(4) Die Abschnitte II und IIb sowie §§ 39e Abs. 1 bis 9 sind in Bezug auf Kinder anzuwenden, die bis einschließlich 31. Dezember 2001 geboren werden.
+
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12113206","since":"1997-01-11","amended_by":"BGBl. I Nr. 14/1997"} -->
 
