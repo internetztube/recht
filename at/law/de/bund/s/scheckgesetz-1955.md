@@ -451,12 +451,12 @@ Als Bankiers im Sinne dieses Bundesgesetzes sind anzusehen:
 - 2. die in das Handelsregister eingetragenen Firmen, die gewerbsmäßig Bankiergeschäfte betreiben.
 
 ## Art. 55
-<!-- {"label":"Art. 55","id":"NOR40281055","since":"1955-05-01"} -->
+<!-- {"label":"Art. 55","id":"NOR40281657","since":"1963-08-11","amended_by":"BGBl. Nr. 190/1963"} -->
 
 **Artikel 55.**
 (1) Die Vorlegung und der Protest eines Schecks können nur an einem Werktag stattfinden.
 (2) Fällt der letzte Tag einer Frist, innerhalb derer eine auf den Scheck bezügliche Handlung, insbesondere die Vorlegung, der Protest oder eine gleichbedeutende Feststellung vorgenommen werden muß, auf einen gesetzlichen Feiertag, so wird die Frist bis zum nächsten Werktag verlängert. Feiertage, die in den Lauf einer Frist fallen, werden bei der Berechnung der Frist mitgezählt.
-(3) Feiertage im Sinne des vorstehenden Absatzes sind außer den Sonntagen die nach dem Feiertagsruhegesetz, StGBl. Nr. 116/1945, in der jeweils geltenden Fassung als Feiertage bestimmten Tage.
+(3) Feiertage im Sinne des vorstehenden Absatzes sind außer den Sonntagen die nach dem Feiertagsruhegesetz 1957, BGBl. Nr. 153, in der jeweils geltenden Fassung als Feiertage bestimmten Tage; Samstage und der Karfreitag werden den Feiertagen gleichgestellt.
 (4) Im übrigen sind auf die Vorlegung des Schecks und den Protest die Vorschriften der Art. 79 bis 88 des Wechselgesetzes 1955, BGBl. Nr. 49/1955, sinngemäß anzuwenden.
 
 ## Art. 56
