@@ -555,6 +555,20 @@ von 18 Jahren ............................ 20 Monatsbezüge.
 (4) Die Abfertigung eines Universitäts(Hochschul)assistenten, dessen Dienstverhältnis gemäß Abs. 1 geendet hat und der eine ihm angetragene Planstelle im Bundesdienst, für die volle Hochschulbildung vorgeschrieben ist, nicht angenommen hat, darf jedoch im Falle des Abs. 2 fünf Monatsbezüge und im Falle des Abs. 3 zwölf Monatsbezüge nicht übersteigen.
 (5) Wird ein ehemaliger Universitäts(Hochschul)assistent, der eine Abfertigung erhalten hat, innerhalb von vier Jahren wieder in den Bundesdienst aufgenommen, so ist er verpflichtet, die Abfertigung nach Abs. 2 bis 4 soweit zu erstatten, als die ihrer Berechnung zugrunde gelegte Zahl der Monatsbezüge höher ist als die Zahl der Monatsentgelte einschließlich allfälliger Haushaltszulagen, die einem Vertragsbediensteten des Bundes mit gleicher für die Bemessung der Abfertigung anrechenbarer Dienstzeit zusteht. Der Erstattungsbetrag ist unter sinngemäßer Anwendung des § 13a Abs. 2 bis 4 hereinzubringen.
 
+## § 59a
+<!-- {"label":"§ 59a","id":"NOR12100140","since":"1983-09-01","amended_by":"BGBl. Nr. 656/1983"} -->
+
+§ 59a. (1) Für die Zeit, während der ein Abteilungsleiter an einem Pädagogischen Institut zusätzlich mit der Leitung des Pädagogischen Institutes betraut ist, gebührt ihm eine Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen der Dienstzulage, die ihm gemäß § 57 Abs. 9 gebührt, und jener
+Dienstzulage, die ihm gemäß § 57 Abs. 2 gebühren würde, wenn diese Bestimmung auf Leiter eines Pädagogischen Institutes anwendbar wäre. Bei der Ermittlung des Betrages, der sich nach § 57 Abs. 2 ergibt, sind die Bemessungskriterien des § 57 Abs. 9 erster bis dritter Satz mit der Maßgabe anzuwenden, daß sich die Dienstzulagengruppe nach der Zahl der Lehrer des Betreuungsbereiches des gesamten Pädagogischen Institutes richtet.
+(2) Die Dienstzulage nach Abs. 1 ist ruhegenußfähig
+- 1. im Ausmaß eines Drittels, wenn die Funktion des Leiters eines Pädagogischen Institutes durch ein Jahr ausgeübt wurde,
+- 2. im Ausmaß von zwei Dritteln, wenn die Funktion des Leiters eines Pädagogischen Institutes durch zwei Jahre ausgeübt wurde,
+- 3. im vollen Ausmaß, wenn die Funktion des Leiters eines Pädagogischen Institutes durch mindestens drei Jahre ausgeübt wurde.
+(3) Abs. 2 ist auch dann anzuwenden, wenn die nach Abs. 1 gebührende Dienstzulage vor dem Übertritt oder der Versetzung in den Ruhestand weggefallen ist. In diesem Fall ist bei der Bemessung des Ruhegenusses auszugehen:
+- 1. von jener Dienstzulagengruppe und allfälligen Erhöhung der Dienstzulage, die für den betreffenden Lehrer zuletzt wirksam war,
+- 2. von der Gehaltsstufe, der der Lehrer unmittelbar vor seinem Übertritt oder seiner Versetzung in den Ruhestand angehört hat.
+(4) Von der Dienstzulage nach Abs. 1 sowie von dem dieser Dienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
+
 ## § 61
 <!-- {"label":"§ 61","id":"NOR12100029","since":"1983-01-01","amended_by":"BGBl. Nr. 49/1983"} -->
 
@@ -847,17 +861,14 @@ Artikel IV
 (11) (Anm.: Gegenstandslos)
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12161337","since":"1982-01-01","amended_by":"BGBl. Nr. 565/1981"} -->
+<!-- {"label":"Art. 5","id":"NOR12161352","since":"1983-09-01"} -->
 
 Artikel V
-(1) (Anm.: Aufgehoben durch Art. XI Z 2 des Bundesgesetzes BGBl. Nr. 565/1981)
-(2) (Anm.: Aufgehoben durch Art. XI Z 2 des Bundesgesetzes BGBl. Nr. 565/1981)
-(3) (Anm.: Aufgehoben durch Art. XI Z 2 des Bundesgesetzes BGBl. Nr. 565/1981)
-(4) (Anm.: Aufgehoben durch Art. XI Z 2 des Bundesgesetzes BGBl. Nr. 565/1981)
-(5) (Anm.: Zu § 28 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Dem Beamten der Verwendungsgruppe D gebührt in der Gehaltsstufe 4 der Dienstklasse IV eine ruhegenußfähige und nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 17 der Dienstklasse III der Verwendungsgruppe D (zuzüglich einer Dienstalterszulage von zweieinhalb Vorrückungsbeträgen).
-(6) (Anm.: Zu § 39 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Dem Beamten der Verwendungsgruppe P 2 gebührt
-- 1. in der Gehaltsstufe 3 der Dienstklasse IV eine ruhegenußfähige und nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 17 der Dienstklasse III der Verwendungsgruppe P 2 (zuzüglich einer Dienstalterszulage von einem Vorrückungsbetrag),
-- 2. in der Gehaltsstufe 4 der Dienstklasse IV eine ruhegenußfähige und nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 17 der Dienstklasse III der Verwendungsgruppe P 2 (zuzüglich einer Dienstalterszulage von zweieinhalb Vorrückungsbeträgen).
+(Anm.: Zu den §§ 55 und 56 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
+(1) Die Ernennung einer Lehrers für Werkerziehung in die Verwendungsgruppe L 2b 1 kann frühestens mit Wirkung vom 1. September 1983 erfolgen, wenn dieser Lehrer die für diese Verwendungsgruppe vorgesehenen Erfordernisse ausschließlich nach Z 26.8 der Anlage 1 zum BDG 1979 erfüllt.
+(2) Wird ein im Abs. 1 angeführter Lehrer in die Verwendungsgruppe L 2b 1 ernannt, so gebührt ihm abweichend vom § 55 Abs. 1 des Gehaltsgesetzes 1956
+- 1. für die Zeit vom 1. September 1983 bis zum 30. April 1984 das für seine Gehaltsstufe maßgebende Gehalt (einschließlich einer allfälligen Dienstalterszulage) der Verwendungsgruppe L 2b 1, vermindert um 60 vH des Unterschiedsbetrages zwischen dem für ihn in der Verwendungsgruppe L 2b 1 vorgesehenen Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das in der gleichen Gehaltsstufe der Verwendungsgruppe L 3 vorgesehen ist;
+- 2. für den Zeitraum vom 1. Mai 1984 bis zum 31. Dezember 1984 das für seine Gehaltsstufe vorgesehene Gehalt (einschließlich einer allfälligen Dienstalterszulage) der Verwendungsgruppe L 2b 1, vermindert um 30 vH des Unterschiedsbetrages zwischen dem für ihn in der Verwendungsgruppe L 2b 1 vorgesehenen Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das in der gleichen Gehaltsstufe der Verwendungsgruppe L 3 vorgesehen ist.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12161319","since":"1979-07-01"} -->
@@ -889,11 +900,11 @@ Leiter der Generalprokuratur Leiter der Generalprokuratur
 (4) (Anm.: Zu den §§ 42 bis 44 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Art. V Abs. 6 und 7 ist auf Staatsanwälte sinngemäß anzuwenden.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12161338","since":"1981-07-01"} -->
+<!-- {"label":"Art. 7","id":"NOR12161343","since":"1983-09-01"} -->
 
-**Artikel VII**
-**(Anm.: aus BGBl. Nr. 565/1981, zu den §§ 28, 30a, 39, 40, 72 und 75, BGBl. Nr. 54/1956)**
-Ist das Gehalt einschließlich einer allfälligen Verwendungszulage, die der Beamte auf Grund der Überleitung nach der 37. Gehaltsgesetz-Novelle erhält, niedriger als das Gehalt einschließlich der entsprechenden Verwendungszulage, das ihm bis zum 30. Juni 1981 gebührt hat, so gebührt dem Beamten eine nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende, für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage von dem ihm gebührenden Gehalt (einschließlich einer allfälligen Verwendungszulage) auf das bis zum 30. Juni 1981 gebührende Gehalt einschließlich der entsprechenden Verwendungszulage. Haben sich die Bemessungskriterien des § 30a des Gehaltsgesetzes 1956 für die Verwendungszulage nach dem 30. Juni 1981 geändert, so ist diese Änderung der Verwendungszulage in beiden Vergleichspositionen zugrunde zu legen.
+Artikel VII
+(Anm.: Zu den §§ 55 und 56 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
+Sind die Beträge, die sich gemäß Art. V Abs. 2 ... für die monatlichen Bezüge ergeben, nicht durch volle Schillingbeträge teilbar, so sind Restbeträge von weniger als 50 g zu vernachlässigen und Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12161339","since":"1981-07-01"} -->
@@ -907,14 +918,51 @@ Ist das Gehalt einschließlich einer allfälligen Verwendungszulage, die der Bea
 ist ab 1. Juli 1981 bei der Anwendung des § 12a Abs. 9 zweiter und dritter Satz des Gehaltsgesetzes 1956 weiterhin von dem im Juni 1981 zugrunde gelegten bisherigen Gehalt (zuzüglich der für die Bemessung des Ruhegenusses anrechenbaren Zulagen ausgenommen die Verwendungszulage) auszugehen.
 (2) Das bisherige Gehalt und die gemäß Abs. 1 zu berücksichtigenden Zulagen sind um jenen Hundertsatz zu erhöhen, um den sich das ab 1. Jänner 1981 geltende Gehalt der Gehaltsstufe 2 der Dienstklasse V erhöht. Ist die sich auf diese Weise ergebende Summe von Gehalt und Zulagen nicht durch volle Schillingbeträge teilbar, so sind Restbeträge von weniger als 50 g zu vernachlässigen und Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden.
 
-## Art. 12
-<!-- {"label":"Art. 12","id":"NOR12161220","since":"1970-08-08"} -->
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR12161367","since":"1983-09-01"} -->
 
-Artikel XII
-(Anm.: Zu den §§ 26 und 27 des Gehaltsgesetzes 1956, BGBl. Nr.54)
-(1) Hat ein Beamter aus dem Anlaß der Anrechnung von Vordienstzeiten für die Vorrückung oder für die Bemessung des Ruhegenusses dem Bund eine Abfertigung erstattet, die er seinerzeit aus öffentlichen Mitteln erhalten hat, so ist ihm der Erstattungsbetrag auf Antrag zurückzugeben.
-(2) In den Fällen, in denen Zeiträume, die der seinerzeitigen Abfertigung zugrunde gelegt wurden, nach dem 27. April 1945 zur Berechnung einer nicht erstatteten Abfertigung herangezogen wurden, ist nur der Unterschied zwischen dem Betrag zurückzugeben, den der Beamte auf Grund der Auflösung des seinerzeitigen Dienstverhältnisses als Abfertigung erhalten hat, und dem Betrag, den der Beamte aus Anlaß der Anrechnung von Vordienstzeiten dem Bunde tatsächlich erstattet hat.
-(3) Dem Beamten sind ferner auf Antrag jene Abfertigungsbeträge auszuzahlen, auf die er nach dem 27. April 1945 anläßlich der Beendigung eines Bundesdienstverhältnisses verzichtet hat, wenn er binnen drei Monaten nach Beendigung dieses Dienstverhältnisses ein anderes Bundesdienstverhältnis eingegangen ist und die erstgenannte Bundesdienstzeit nicht der Bemessung einer später ausgezahlten Abfertigung zugrundegelegt wurde.
+Artikel IX
+(Anm.: Zu den §§ 55 und 56 des Gehaltsgesetzes 1956, BGBl. Nr. 54)
+(1) Die Ernennung eines Religionslehrers in die Verwendungsgruppe L 2b 1 kann frühestens mit Wirkung vom 1. September 1983 erfolgen, wenn dieser Lehrer die für diese Verwendungsgruppe vorgesehenen Erfordernisse ausschließlich nach Z 26.2 lit. b der Anlage 1 zum BDG 1979 erfüllt.
+(2) Wird ein im Abs. 1 angeführter Lehrer in die Verwendungsgruppe L 2b 1 ernannt, so gebührt ihm abweichend vom § 55 Abs. 1 des Gehaltsgesetzes 1956
+- 1. für die Zeit vom 1. September 1983 bis zum 30. April 1984 das für seine Gehaltsstufe maßgebende Gehalt (einschließlich einer allfälligen Dienstalterszulage) der Verwendungsgruppe L 2b 1, vermindert um 60 vH des Unterschiedsbetrages zwischen dem für ihn in der Verwendungsgruppe L 2b 1 vorgesehenen Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das in der gleichen Gehaltsstufe der Verwendungsgruppe L 3 vorgesehen ist;
+- 2. für den Zeitraum vom 1. Mai 1984 bis zum 31. Dezember 1984 das für seine Gehaltsstufe vorgesehene Gehalt (einschließlich einer allfälligen Dienstalterszulage) der Verwendungsgruppe L 2b 1, vermindert um 30 vH des Unterschiedsbetrages zwischen dem für ihn in der Verwendungsgruppe L 2b 1 vorgesehenen Gehalt (einschließlich einer allfälligen Dienstalterszulage) und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), das in der gleichen Gehaltsstufe der Verwendungsgruppe L 3 vorgesehen ist.
+
+## Art. 10
+<!-- {"label":"Art. 10","id":"NOR12161350","since":"1983-09-01"} -->
+
+Artikel X
+(1) (Anm.: Zu den §§ 55 und 56 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Sind die Beträge, die sich gemäß Art. IX Abs. 2 für die monatlichen Bezüge ergeben, nicht durch volle Schillingbeträge teilbar, so sind Restbeträge von weniger als 50 g zu vernachlässigen und Restbeträge von 50 g und mehr auf volle Schillingbeträge aufzurunden.
+(2) (Anm.: Zu den §§ 55, 59 und 60 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Auf Überstellungen gemäß Art. V Abs. 2 der 39. Gehaltsgesetz-Novelle und auf Überstellungen gemäß Art. IX Abs. 2 dieses Bundesgesetzes ist § 12a Abs. 9 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß auch die im § 59 Abs. 7 und § 60 Abs. 3 des Gehaltsgesetzes 1956 angeführten Dienstzulagen bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
+(3) (Anm.: Zu § 59 Abs. 13 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Auf die Berechnung einer allfälligen Dienstzulage nach § 59 Abs. 13 des Gehaltsgesetzes 1956 ist die im Art. V der 39. Gehaltsgesetz-Novelle oder im Art. IX dieses Bundesgesetzes vorgesehene Verminderung des Gehaltes und einer allfälligen Dienstalterszulage nicht anzuwenden.
+(4) (Anm.: Zur Anlage 1 Z 26.2 lit. b BDG 1979, BGBl. Nr. 333)
+
+## Art. 12
+<!-- {"label":"Art. 12","id":"NOR12161353","since":"1983-09-01"} -->
+
+**Artikel XII**
+**(Anm.: Zu § 59 des Gehaltsgesetzes 1956, BGBl. Nr. 54)**
+(1) Einem als Klassenlehrer verwendeten Volksschullehrer gebührt für die Unterrichtserteilung in der verbindlichen Übung “Lebende Fremdsprache” eine Dienstzulage. Diese Dienstzulage beträgt, wenn er in diesem Gegenstand dauernd unterrichtet, in der Zeit
+- 1. vom 1. September 1983 bis zum 31. Dezember 1983 725 S,
+- 2. ab dem 1. Jänner 1984 744 S
+je Monatswochenstunde. Durch diese Dienstzulage werden die Unterrichtsstunden in der verbindlichen Übung “Lebende Fremdsprache” zur Gänze abgegolten; sie sind daher weder auf das Ausmaß der Lehrverpflichtung anzurechnen, noch als Mehrdienstleistung zu vergüten.
+(2) Für eine vertretungsweise gehaltene Unterrichtsstunde in der verbindlichen Übung “Lebende Fremdsprache” gebührt eine Vergütung in der Höhe von 25 vH des in Abs. 1 angeführten Betrages.
+(3) Auf die Dienstzulage gemäß Abs. 1 und die Vergütung gemäß Abs. 2 sind die für die nebengebührenzulagenrechtliche Behandlung der Mehrdienstleistungsvergütung gemäß § 61 des Gehaltsgesetzes 1956 maßgebenden Bestimmungen des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, sinngemäß anzuwenden.
+
+## Art. 21
+<!-- {"label":"Art. 21","id":"NOR12161358","since":"1983-09-01"} -->
+
+Artikel XXI
+(1) (Anm.: Inkrafttreten und zu § 59 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Soweit in diesem Bundesgesetz nicht anderes angeordnet wird, treten in Kraft:
+...
+3. ... - für die Unterrichtserteilung in der 3. Schulstufe
+- Art. XII ... mit 1. September 1983,
+...
+- 6. - für die Unterrichtserteilung in der 4. Schulstufe - Art. XII mit 1. September 1984.
+(2) (Anm.: Änderung der 41. Gehaltsgesetz-Novelle, BGBl. Nr. 656/1983)
+(3) (Anm.: Zu § 59 des Gehaltsgesetzes 1956, BGBl. Nr. 54) Für eine gemeinsame Unterrichtserteilung in der (un)verbindlichen Übung "Lebende Fremdsprache" für die 3. und 4. Schulstufe innerhalb derselben Volksschulklasse ist Art. XII ab 1. September 1984 anzuwenden. Diese gemeinsame Unterrichtserteilung ist im Schuljahr 1983/84 letztmalig nach den für den Schulversuch "Lebende Fremdsprache" an Volksschulen maßgebenden Bestimmungen abzugelten.
+(4) (Anm.: Zu den §§ 82a bis 82e des Gehaltsgesetzes 1956, BGBl. Nr. 54) Verordnungen auf Grund dieses Bundesgesetzes können ab dem Tag seiner Kundmachung erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
+(5) (Anm.: Vollziehungsklausel)
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12098113","since":"1978-01-01","amended_by":"BGBl. Nr. 662/1977"} -->
