@@ -1128,11 +1128,6 @@ Meldungen an die Berghauptmannschaft
 
 § 145. Von einem vom Bundesministerium für Handel, Gewerbe und Industrie anerkannten Sachverständigen sind Fahrtregler und Sicherheitsapparate jährlich zu untersuchen.
 
-## § 146
-<!-- {"label":"§ 146","id":"NOR12069337","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
-
-§ 146. Jährlich sind von Betriebsaufsehern die obertägigen Bauten von Seilfahrtanlagen zu prüfen.
-
 ## § 147
 <!-- {"label":"§ 147","id":"NOR12069338","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
