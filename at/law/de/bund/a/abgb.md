@@ -5072,6 +5072,13 @@ Aufsuchen einer neuen Stellung.
 § 1163. (1) Bei Beendigung des Dienstverhältnisses ist dem Dienstnehmer auf sein Verlangen ein schriftliches Zeugnis über die Dauer und Art der Dienstleistung auszustellen. Verlangt der Dienstnehmer während der Dauer des Dienstverhältnisses ein Zeugnis, so ist ihm ein solches auf seine Kosten auszustellen. Eintragungen und Anmerkungen im Zeugnisse, durch die dem Dienstnehmer die Erlangung einer neuen Stellung erschwert wird, sind unzulässig.
 (2) Zeugnisse des Dienstnehmers, die sich in Verwahrung des Dienstgebers befinden, sind dem Dienstnehmer auf Verlangen jederzeit auszufolgen.
 
+## § 1164
+<!-- {"label":"§ 1164","id":"NOR12018904","since":"1947-02-22","amended_by":"BGBl. Nr. 159/1947"} -->
+
+Zwingende Vorschriften.
+§ 1164. (1) Die Berechtigungen des Dienstnehmers, die sich aus den Bestimmungen der §§ 1154, Absatz 3, 1156 bis 1159b, 1160 und 1162a bis 1163 ergeben, können durch den Dienstvertrag nicht aufgehoben oder beschränkt werden.
+(2) Der Anspruch des Dienstnehmers, auf das Entgeld nach § 1154b, Abs. (1), erster Satz, kann, wenn die Verhinderung länger als drei Tage gedauert hat, für die ersten drei Tage weder durch Einzeldienstvertrag noch durch Arbeitsordnung (Dienstordnung) aufgehoben oder beschränkt werden.
+
 ## § 1165
 <!-- {"label":"§ 1165","id":"NOR12018905","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
 
