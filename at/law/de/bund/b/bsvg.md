@@ -538,25 +538,24 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 „Soweit der Pensionsberechtigte nach dem 31. Dezember 1982 noch Eigentümer land(forst)wirtschaftlicher Flächen ist, ist in jenen Fällen, in denen der Stichtag der Pension, zu der die Ausgleichszulage gewährt wird, vor dem 1. Jänner 1983 gelegen ist, § 140 Abs. 7 und 8 des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1982 in Geltung gestandenen Fassung mit der Maßgabe anzuwenden, daß der Ermittlung des Einkommens gemäß § 140 Abs. 7 des Bauern-Sozialversicherungsgesetzes 21,6 vH des zuletzt festgestellten Einheitswertes zugrunde zu legen sind.“
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40006452","since":"1989-01-01"} -->
+<!-- {"label":"Art. 2","id":"NOR40006456","since":"1990-01-01"} -->
 
 **Artikel II**
 **Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 751/1988, zu BGBl. Nr. 559/1978)**
-(1) § 71 Abs. 4 bis 9 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 3 lit. b ist auch anzuwenden, wenn der Stichtag der Pension, die durch den Auszahlungsanspruch berührt wird, vor dem 1. Jänner 1989 liegt.
-(2) § 114 des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1987 in Geltung gestandenen Fassung ist von Amts wegen weiterhin auf männliche Versicherte der Geburtsjahrgänge bis 1927 und auf weibliche Versicherte der Geburtsjahrgänge bis 1932 anzuwenden, wenn dies für den Versicherten (die Versicherte) günstiger ist; die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+**(Anm.: aus BGBl. Nr. 644/1989, zu BGBl. Nr. 559/1978)**
+(1) Die Bestimmungen des § 56 Abs. 2 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 3 lit. a sind für Witwen(Witwer)pensionen, die bis 31. Dezember 1989 anfallen, mit der Maßgabe anzuwenden, daß ein Ruhen höchstens mit dem Betrag eintritt, um den das im Monat gebührende Erwerbseinkommen 7 233 S übersteigt.
+(2) § 140 Abs. 4, 7 und 9 bis 12 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 6 lit. b und c gilt auch für Versicherungsfälle, in denen der Stichtag der Pension, zu der die Ausgleichszulage gewährt werden soll, vor dem 1. Jänner 1990 liegt.
+(3) § 140 Abs. 8 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 6 lit. c gilt auch für Versicherungsfälle, in denen der Stichtag der Pension, zu der die Ausgleichszulage gewährt werden soll, vor dem 1. Jänner 1990 liegt. Die Ausgleichszulage bzw. der Mehrbetrag an Ausgleichszulage gebührt ab 1. Jänner 1990, wenn der Antrag bis 31. Dezember 1990 beim Versicherungsträger gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
+(4) § 142 Abs. 3 zweiter Satz des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 8 lit. b ist auf Antrag auch auf Leistungsansprüche anzuwenden, die am 31. Dezember 1989 bereits bestehen. Eine sich daraus ergebende Erhöhung der Leistungsansprüche gebührt ab 1. Jänner 1989, wenn der Antrag bis 31. Dezember 1990 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40006453","since":"1989-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR40006457","since":"1990-01-01"} -->
 
 **Artikel III**
 **Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 751/1988, zu BGBl. Nr. 559/1978)**
-(1) Für das Geschäftsjahr 1988 beträgt der Finanzierungsrahmen gemäß § 31 Abs. 5 lit. b des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 1 lit. b 10 Millionen Schilling.
-(2) Soweit nach sozialversicherungsrechtlichen Vorschriften Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei Änderungen dieser Einheitswerte anläßlich der Hauptfeststellung zum 1. Jänner 1988 für die Zeit vor dem 1. Jänner 1990 nicht zu berücksichtigen.
-(3) Dem Art. II der 11. Novelle zum Bauern-Sozialversicherungsgesetz, BGBl. Nr. 611/1987, wird folgender Abs. 9 angefügt:
-„(9) § 23 Abs. 3 dritter Satz des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1987 in Geltung gestandenen Fassung ist zur Bildung des Versicherungswertes im Rahmen der Ermittlung des Nettoeinkommens aus einem land(forst)wirtschaftlichen Betrieb gemäß § 140 Abs. 5 des Bauern-Sozialversicherungsgesetzes weiterhin anzuwenden, wenn diese Bestimmung bei Ansprüchen auf Ausgleichszulagen, die am 31. Dezember 1987 bereits festgestellt waren, für die Ermittlung des Nettoeinkommens herangezogen worden ist.“
-(4) Im Art. III Abs. 4 der 11. Novelle zum Bauern-Sozialversicherungsgesetz, BGBl. Nr. 611/1987, wird der Ausdruck „§ 31 Abs. 3 des Bauern-Sozialversicherungsgesetzes“ durch den Ausdruck „§ 31 Abs. 4 des Bauern-Sozialversicherungsgesetzes“ ersetzt.
+**(Anm.: aus BGBl. Nr. 644/1989, zu BGBl. Nr. 559/1978)**
+(1) Soweit nach sozialversicherungsrechtlichen Vorschriften Einheitswerte land(forst)wirtschaftlicher Betriebe heranzuziehen sind, sind hiebei Änderungen dieser Einheitswerte anläßlich der Hauptfeststellung zum 1. Jänner 1988 für die Zeit vor dem 1. Jänner 1991 nicht zu berücksichtigen.
+(2) Abweichend von den Bestimmungen des § 45 des Bauern-Sozialversicherungsgesetzes beträgt für das Jahr 1990 der Anpassungsfaktor (§ 45 des Bauern-Sozialversicherungsgesetzes) 1,030.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40006427","since":"1985-01-01"} -->
