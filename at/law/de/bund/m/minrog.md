@@ -1042,6 +1042,19 @@ Die Auflagen haben auch Maßnahmen zu umfassen, um schwere Unfälle (Abs. 1 Z 6)
 § 120. (1) Die Behörde hat dem Bergbauberechtigten, wenn die Bergbauanlage in einem Sanierungsgebiet gemäß einer auf Grund des § 10 Immissionsschutzgesetz - Luft (IG-L), BGBl. I Nr. 115/1997, erlassenen Verordnung liegt und von Anordnungen des Maßnahmenkatalogs betroffen ist (§ 10 IG-L), wenn es sich nicht um untertägige Bergbauanlagen handelt, mit Bescheid aufzutragen, zur Erfüllung dieser Anordnungen innerhalb einer dem hiefür erforderlichen Zeitaufwand angemessenen Frist ein Sanierungskonzept für die Anlage vorzulegen.
 (2) Ist das vom Bergbauberechtigten vorgelegte Sanierungskonzept zur Erfüllung der im Maßnahmenkatalog festgelegten Anforderungen geeignet, ist es von der Behörde erforderlichenfalls unter Vorschreibung von Auflagen zu genehmigen. Gleichzeitig ist dem Bergbauberechtigten die Verwirklichung des genehmigten Konzeptes innerhalb der sich aus dem Maßnahmenkatalog gemäß § 10 IG-L ergebenden Frist aufzutragen.
 
+## § 121
+<!-- {"label":"§ 121","id":"NOR12091435","since":"1999-10-01"} -->
+
+**Maßnahmen für Aufbereitungsanlagen**
+§ 121. (1) Für die im Anhang I der Richtlinie 96/61/EG des Rates vom 24. September 1996 über die integrierte Vermeidung und Verminderung der Umweltverschmutzung, Amtsblatt Nr. L 257/96, angeführten Aufbereitungsanlagen gelten zusätzlich zu §§ 119 und 120 die in den folgenden Absätzen angeführten Bestimmungen.
+(2) Das Ansuchen um Erteilung einer Herstellungs-(Errichtungs)Bewilligung hat Angaben über Roh- und Hilfsstoffe, sonstige Stoffe und Energie, die in der Bergbauanlage verwendet oder erzeugt werden, gegebenenfalls Angaben über erhebliche Auswirkungen der Emissionen auf die Umwelt sowie Angaben über die vorgesehenen Maßnahmen zur Überwachung der Emissionen in die Umwelt und ferner eine allgemein verständliche Zusammenfassung aller Angaben zu enthalten.
+(3) Wenn die beabsichtigte Herstellung (Errichtung) der im Abs. 1 genannten Bergbauanlage erhebliche Auswirkungen auf die Umwelt eines anderen Staates haben könnte, oder wenn ein Staat, der von den Auswirkungen des Vorhabens betroffen sein könnte, ein diesbezügliches Ersuchen stellt, hat die Behörde diesen Staat so früh wie möglich, spätestens im Zeitpunkt der Anberaumung einer mündlichen Verhandlung nach § 119 Abs. 2 über die beabsichtigte Herstellung (Errichtung) zu benachrichtigen, wobei verfügbare Informationen über mögliche grenzüberschreitende Auswirkungen als Unterlage beizuschließen sind.
+(4) Auf Grundlage der übermittelten Unterlagen sind von der Behörde erforderlichenfalls Konsultationen über mögliche grenzüberschreitende Auswirkungen und allfällige Maßnahmen zur Vermeidung oder Verminderung von schädlichen grenzüberschreitenden Umweltauswirkungen zu führen.
+(5) Die Behörde hat die Entscheidung über das Ansuchen zur Herstellung (Errichtung) der im Abs. 1 genannten Bergbauanlage dem betroffenen Staat zu übermitteln.
+(6) Für die Bestimmungen der Abs. 3 bis 5 gilt hinsichtlich Staaten, die nicht Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, der Grundsatz der Gegenseitigkeit.
+(7) Die Ergebnisse der Überwachung der Emissionen (Abs. 2) sowie alle Unfälle mit erheblichen Umweltauswirkungen sind unverzüglich der Behörde bekanntzugeben.
+(8) Eine über das zumutbare Maß hinausgehende Beeinträchtigung der Umwelt (§ 119 Abs. 5) liegt auch dann vor, wenn die in Erfüllung einer gemeinschaftsrechtlichen Verpflichtung für das Gebiet, in dem die Bergbauanlage hergestellt (errichtet) werden soll, festgestellten Immissionsgrenzwerte nicht eingehalten werden.
+
 ## § 122
 <!-- {"label":"§ 122","id":"NOR12091436","since":"1999-01-01"} -->
 
