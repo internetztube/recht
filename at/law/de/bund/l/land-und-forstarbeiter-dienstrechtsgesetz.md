@@ -145,7 +145,7 @@ Deputate
 (3) Der Anspruch des Dienstnehmers auf den verhältnismäßigen Anteil des Ernteertrages wird im Falle einer früheren Auflösung des Dienstverhältnisses zwei Wochen nach Einbringung der Ernte fällig. An Stelle des gebührenden Ernteertrages kann eine entsprechende Vergütung in Geld vereinbart werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12099431","since":"1980-07-01"} -->
+<!-- {"label":"§ 18","id":"NOR12104248","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
 
 Anspruch auf Entgeltfortzahlung
 § 18. (1) Wird ein Dienstnehmer durch Krankheit (Unglücksfall) an
@@ -164,7 +164,7 @@ von
 (4) Wenn innerhalb eines halben Jahres nach Wiederaufnahme der Arbeit neuerlich eine Dienstverhinderung wegen Krankheit (Unglücksfall) eintritt, so ist zunächst ein allfälliger Restanspruch nach Abs. 1 zu verbrauchen. Soweit die Gesamtdauer der Dienstverhinderungen die Anspruchsdauer nach Abs. 1 übersteigt, gebühren noch 40 vH des Entgeltes für die halben Zeiträume nach Abs. 1.
 (5) Wird ein Dienstnehmer durch Arbeitsunfall oder Berufskrankheit im Sinne der Vorschriften über die gesetzliche Unfallversicherung an der Leistung seiner Dienste verhindert, ohne daß er die Verhinderung vorsätzlich oder durch grobe Fahrlässigkeit herbeigeführt hat, so behält er seinen Anspruch auf das Entgelt ohne Rücksicht auf andere Zeiten einer Dienstverhinderung bis zur Dauer von acht Wochen. Der Anspruch auf das Entgelt erhöht sich auf die Dauer von zehn Wochen, wenn das Dienstverhältnis 15 Jahre ununterbrochen gedauert hat. Bei wiederholten Dienstverhinderungen, die im unmittelbaren ursächlichen Zusammenhang mit einem Arbeitsunfall oder einer Berufskrankheit stehen, besteht ein Anspruch auf Fortzahlung des Entgeltes innerhalb eines Dienstjahres nur insoweit, als die Dauer des Anspruches nach dem ersten oder zweiten Satz noch nicht erschöpft ist. Wenn ein Dienstnehmer gleichzeitig noch bei anderen Dienstgebern beschäftigt ist, so entsteht ein Anspruch nach diesem Absatz nur dann, wenn die Dienstverhinderung im Sinne dieses Absatzes beim Dienstgeber Bund eingetreten ist; andernfalls entstehen Ansprüche nach Abs. 1.
 (6) In Abs. 2 genannte Aufenthalte, die wegen eines Arbeitsunfalles oder einer Berufskrankheit bewilligt oder angeordnet werden, sind einer Dienstverhinderung gemäß Abs. 5 gleichzuhalten.
-(7) Die Leistungen für die in Abs. 2 genannten Aufenthalte gelten auch dann als auf Rechnung einer der im Abs. 2 genannten Stellen erbracht, wenn hiezu ein Kostenzuschuß mindestens in der halben Höhe der gemäß § 45 Abs. 1 lit. a ASVG geltenden Höchstbeitragsgrundlage für jeden Tag des Aufenthaltes gewährt wird.
+(7) Die Leistungen für die in Abs. 2 genannten Aufenthalte gelten auch dann als auf Rechnung einer der im Abs. 2 genannten Stellen erbracht, wenn hiezu ein Kostenzuschuß mindestens in der halben Höhe der gemäß § 45 Abs. 1 ASVG geltenden Höchstbeitragsgrundlage für jeden Tag des Aufenthaltes gewährt wird.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12099432","since":"1980-07-01"} -->
@@ -241,7 +241,7 @@ von
 § 27. Hat ein Dienstverhältnis, das auf unbestimmte Zeit eingegangen wurde, während der arbeitsschwachen Zeit gedauert, so darf es vom Dienstnehmer außer aus wichtigen Gründen, die seinen vorzeitigen Austritt rechtfertigen (§ 30), erst zum Abschluß der Erntearbeit (im Forstbetrieb: der Schlägerungs- und Bringungsarbeiten) unter Einhaltung der gesetzlichen Kündigungsfrist gekündigt werden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12099441","since":"1984-01-01","amended_by":"BGBl. Nr. 657/1983"} -->
+<!-- {"label":"§ 28","id":"NOR12104249","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
 
 Abfertigung
 § 28. (1) War der Dienstnehmer ununterbrochen durch eine bestimmte Zeitdauer beim Bund oder in demselben Betrieb beschäftigt, so gebührt ihm bei Auflösung des Dienstverhältnisses eine Abfertigung. Das Mindestausmaß der Abfertigung beträgt nach drei vollendeten Dienstjahren 12 vH des Jahresentgeltes und erhöht sich für jedes weitere vollendete Dienstjahr um 4 vH bis zum vollendeten 25. Dienstjahr. Ab dem vollendeten 40. Dienstjahr erhöht sich die Abfertigung für jedes weitere vollendete Dienstjahr um 3 vH.
@@ -249,8 +249,8 @@ Abfertigung
 (3) Der Anspruch auf Abfertigung besteht nicht, wenn der Dienstnehmer ohne wichtigen Grund vorzeitig austritt, wenn ihn ein Verschulden an der vorzeitigen Entlassung trifft oder wenn er selbst kündigt.
 (4) Der Anspruch auf Abfertigung bleibt erhalten, wenn
 - 1. Dienstnehmer bei Erreichen oder nach Überschreiten der für die (vorzeitige) Alterspension erforderlichen Altersgrenze oder
-- 2. weibliche Dienstnehmer spätestens drei Monate nach der Geburt eines Kindes, das das erste Lebensjahr noch nicht vollendet hat, an Kindes Statt (§ 15 Abs. 5 Z 1 des Mutterschutzgesetzes 1979) oder nach Übernahme eines solchen Kindes in unentgeltliche Pflege (§ 15 Abs. 5 Z 2 des Mutterschutzgesetzes 1979), bei Inanspruchnahme eines Karenzurlaubes gemäß § 15 des Mutterschutzgesetzes 1979 spätestens sechs Wochen nach dessen Beendigung,
-das Dienstverhältnis auflösen.
+- 2. Dienstnehmer spätestens drei Monate nach der Geburt eines eigenen Kindes, nach der Annahme eines Kindes, das das erste Lebensjahr noch nicht vollendet hat, an Kindes Statt oder nach der Übernahme eines solche Kindes in unentgeltliche Pflege (§ 15 Abs. 6 Z 2 MSchG oder § 2 Abs. 2 Z 2 des Eltern-Karenzurlaubsgesetzes - EKUG, BGBl. Nr. 651/ 1989), bei Inanspruchnahme eines Karenzurlaubes nach den §§ 15 bis 15b MSchG oder der §§ 2 bis 5 EKUG spätestens sechs Monate nach dessen Beendigung,
+das Dienstverhältnis auflösen. Die Abfertigung nach der Z 2 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor.
 (5) Wird das Dienstverhältnis durch den Tod des Dienstnehmers aufgelöst, so gebührt dessen gesetzlichen Erben, zu deren Erhaltung der Dienstnehmer im Zeitpunkt seines Todes gesetzlich verpflichtet war, eine Abfertigung nach Maßgabe der Abs. 1 und 2.
 
 ## § 29
@@ -283,10 +283,10 @@ Zeit zum Aufsuchen eines neuen Dienstplatzes
 - 5. die Arbeit beharrlich verweigert.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12099445","since":"1980-07-01"} -->
+<!-- {"label":"§ 32","id":"NOR12104250","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
 
-Rechtsfolgen der vorzeitigen Beendigung des Dienstverhältnisses
-§ 32. Wird der Dienstnehmer ohne wichtigen Grund vorzeitig entlassen oder trifft den Dienstgeber ein Verschulden an dem vorzeitigen Austritt des Dienstnehmers, dann behält dieser, unbeschadet weitergehenden Schadenersatzes, seine vertragsmäßigen Ansprüche auf das Entgelt für den Zeitraum, der bis zur Beendigung des Dienstverhältnisses durch Ablauf der bestimmten Vertragszeit oder durch ordnungsmäßige Kündigung durch den Dienstgeber hätte verstreichen müssen. Soweit das Entgelt Naturalbezüge umfaßt, ist deren Wert in Geld zu vergüten, wenn und soweit die Naturalleistung nicht möglich ist. Der Dienstnehmer muß sich auf das Entgelt anrechnen lassen, was er infolge des Unterbleibens der Dienstleistung erspart oder durch anderweitige Verwendung erworben oder zu erwerben absichtlich versäumt hat.
+**Rechtsfolgen der vorzeitigen Beendigung des Dienstverhältnisses**
+§ 32. (1) Wird der Dienstnehmer ohne wichtigen Grund vorzeitig entlassen oder trifft den Dienstgeber ein Verschulden an dem vorzeitigen Austritt des Dienstnehmers, dann behält dieser, unbeschadet weitergehenden Schadenersatzes, seine vertragsmäßigen Ansprüche auf das Entgelt für den Zeitraum, der bis zur Beendigung des Dienstverhältnisses durch Ablauf der bestimmten Vertragszeit oder durch ordnungsmäßige Kündigung durch den Dienstgeber hätte verstreichen müssen. Soweit das Entgelt Naturalbezüge umfaßt, ist deren Wert in Geld zu vergüten, wenn und soweit die Naturalleistung nicht möglich ist. Der Dienstnehmer muß sich auf das Entgelt anrechnen lassen, was er infolge des Unterbleibens der Dienstleistung erspart oder durch anderweitige Verwendung erworben oder zu erwerben absichtlich versäumt hat.
 (2) Soweit der im Abs. 1 genannte Zeitraum drei Monate nicht übersteigt, kann der Dienstnehmer das ganze für diese Zeit gebührende Entgelt ohne Abzug sofort, für den restlichen, über drei Monate hinausgehenden Zeitraum zur vereinbarten oder gesetzlichen Zeit fordern.
 
 ## § 33
@@ -412,13 +412,13 @@ Urlaub
 (5) Invalide im Sinne des Invalideneinstellungsgesetzes 1969 haben in jedem Dienstjahr Anspruch auf einen Zusatzurlaub im Ausmaß von drei Werktagen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12099462","since":"1980-07-01"} -->
+<!-- {"label":"§ 49","id":"NOR12104251","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
 
 Anrechnungsbestimmungen
 § 49. (1) Für die Bemessung des Urlaubsausmaßes sind Bundesdienstzeiten, die keine längeren Unterbrechnungen als jeweils drei Monate aufweisen, zusammenzurechnen. Diese Zusammenrechnung unterbleibt jedoch, wenn die Unterbrechung durch eine Kündigung des Dienstverhältnisses seitens des Dienstnehmers, durch einen vorzeitigen Austritt ohne wichtigen Grund oder eine vom Dienstnehmer verschuldete Entlassung eingetreten ist.
 (2) Für die Bemessung des Urlaubsausmaßes sind anzurechnen:
 - 1. Die in einem anderen Dienstverhältnis oder einem Beschäftigungsverhältnis im Sinne des Heimarbeitsgesetzes 1960, BGBl. Nr. 105/1961, im Inland zugebrachte Dienstzeit sowie die Beschäftigung als familieneigene Arbeitskraft im Sinne des § 3 Abs. 2 des Landarbeitsgesetzes, sofern sie mindestens je sechs Monate gedauert hat;
-- 2. die über die Erfüllung der allgemeinen Schulpflicht hinausgehende Zeit eines Studiums an einer inländischen allgemeinbildenden höheren oder einer berufsbildenden mittleren oder höheren Schule oder einer Akademie im Sinne des Schulorganisationsgesetzes 1962, BGBl. Nr. 242, oder an einer diesen gesetzlich geregelten Schularten vergleichbaren Schule, in dem für dieses Studium nach den schulrechtlichen Vorschriften geltenden Mindestausmaß, höchstens jedoch im Ausmaß von vier Jahren. Als Zeitpunkt des möglichen Studienabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzusehen. Zeiten des Studiums an einer vergleichbaren ausländischen Schule sind wie inländische Schulzeiten anzurechnen, wenn das Zeugnis einer solchen ausländischen Schule im Sinne der Europäischen Konvention über die Gleichwertigkeit von Reifezeugnissen (BGBl. Nr. 44/1957) oder eines entsprechenden internationalen Abkommens für die Zulassung zu den Universitäten als einem inländischen Reifezeugnis gleichwertig anzusehen ist oder, wenn es nach den Bestimmungen des Schulunterrichtsgesetzes, BGBl. Nr. 139/1974, über die Nostrifikation ausländischer Zeugnisse nostrifiziert werden kann;
+- 2. die über die Erfüllung der allgemeinen Schulpflicht hinausgehende Zeit eines Studiums an einer inländischen allgemeinbildenden höheren oder einer berufsbildenden mittleren oder höheren Schule oder einer Akademie im Sinne des Schulorganisationsgesetzes 1962, BGBl. Nr. 242, oder an einer diesen gesetzlich geregelten Schularten vergleichbaren Schule, in dem für dieses Studium nach den schulrechtlichen Vorschriften geltenden Mindestausmaß, höchstens jedoch im Ausmaß von vier Jahren. Als Zeitpunkt des möglichen Studienabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzusehen. Zeiten des Studiums an einer vergleichbaren ausländischen Schule sind wie inländische Schulzeiten anzurechnen, wenn das Zeugnis einer solchen ausländischen Schule im Sinne der Europäischen Konvention über die Gleichwertigkeit von Reifezeugnissen (BGBl. Nr. 44/1957) oder eines entsprechenden internationalen Abkommens für die Zulassung zu den Universitäten als einem inländischen Reifezeugnis gleichwertig anzusehen ist oder, wenn es nach den Bestimmungen des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, über die Nostrifikation ausländischer Zeugnisse nostrifiziert werden kann;
 - 3. Zeiten, für welche eine Haftentschädigung gemäß § 13a Abs. 1 oder § 13c Abs. 1 des Opferfürsorgegesetzes 1947, BGBl. Nr. 183, gebührt. Diese Anrechnung findet nicht statt, soweit ein Dienstverhältnis während der Haft aufrecht geblieben und aus diesem Grunde für die Urlaubsdauer zu berücksichtigen ist;
 - 4. Zeiten der Tätigkeit als Entwicklungshelfer für eine Entwicklungshilfeorganisation im Sinne des § 1 Abs. 2 Entwicklungshilfegesetz, BGBl. Nr. 474/1974;
 - 5. Zeiten einer im Inland zugebrachten selbständigen Erwerbstätigkeit, sofern sie mindestens je sechs Monate gedauert hat.
@@ -722,14 +722,14 @@ Auflösung des Lehrverhältnisses
 (2) In jedem Lehrjahr, in welchem der Lehrling keine Berufsschule oder keine einschlägige Fachschule besucht, hat er einen Fachkurs in der Dauer von mindestens einer Woche zu besuchen.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12099498","since":"1980-07-01"} -->
+<!-- {"label":"§ 85","id":"NOR12104252","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
 
-Kurse und Lehrgänge
+**Kurse und Lehrgänge**
 § 85. (1) In den Kursen und Lehrgängen ist das für die Erreichung des in Betracht kommenden Ausbildungszieles erforderliche Fachwissen zu vermitteln. Insbesondere muß
 - 1. ein Fachkurs geeignet sein, das für die Ablegung der in Betracht kommenden Facharbeiter- oder Gehilfenprüfung erforderliche Fachwissen unter Berücksichtigung der in der Lehre erworbenen praktischen Kenntnisse zu vermitteln,
 - 2. ein Vorbereitungskurs geeignet sein, dieses Fachwissen unter Berücksichtigung der in der betreffenden Tätigkeit erworbenen praktischen Kenntnisse zu vermitteln,
 - 3. ein Meisterlehrgang geeignet sein, den Lehrstoff in den in Betracht kommenden Fachgegenständen im gleichen Umfang zu vermitteln wie die einschlägige Fachschule.
-(2) Der Besuch der Fachkurse, Vorbereitungskurse und Lehrgänge kann durch den erfolgreichen Besuch eines diesen entsprechenden Kurses beziehungsweise Lehrganges bei den land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstellen (§ 105 Abs. 2 des Landarbeitsgesetzes) ersetzt werden.
+(2) Der Besuch der Fachkurse, Vorbereitungskurse und Lehrgänge kann durch den erfolgreichen Besuch eines diesen entsprechenden Kurses beziehungsweise Lehrganges bei den land- und forstwirtschaftlichen Lehrlings- und Fachausbildungsstellen (§ 136 Abs. 2 des Landarbeitsgesetzes 1984, BGBl. Nr. 287) ersetzt werden.
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR12099499","since":"1980-07-01"} -->
@@ -787,6 +787,11 @@ Kurse und Lehrgänge
 <!-- {"label":"§ 92","id":"NOR12099505","since":"1980-07-01"} -->
 
 § 92. Die als bundesgesetzliche Vorschriften geltenden arbeitsrechtlichen Regelungen in Landesgesetzen werden, soweit sie die unter den Geltungsbereich dieses Bundesgesetzes fallenden Dienstnehmer betreffen, aufgehoben.
+
+## § 92a
+<!-- {"label":"§ 92a","id":"NOR12104253","since":"1990-01-01","amended_by":"BGBl. Nr. 651/1989"} -->
+
+§ 92a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12099506","since":"1980-07-01"} -->
