@@ -440,7 +440,7 @@ zu betragen.
 (4) Für die Haushaltsführung der Gemeindeverbände gelten sinngemäß die Bestimmungen des IV. Hauptstückes der Bgld. Gemeindeordnung; hiebei tritt an die Stelle des Gemeinderates der Gemeindeverbandsausschuß und an die Stelle des Bürgermeisters der Obmann des Gemeindeverbandsausschusses.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40010186","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
+<!-- {"label":"§ 38","id":"LBG40010187","since":"2000-01-01","amended_by":"LGBl. Nr. 46/1999"} -->
 
 **IV. Teil**
 **Bestimmungen für die Bediensteten der Freistädte Eisenstadt und Rust**
@@ -449,7 +449,7 @@ zu betragen.
 **§ 38**
 **Beamte**
 (1) Auf die in einem öffentlich-rechtlichen (pragmatischen) Dienstverhältnis zur Freistadt Eisenstadt und zur Freistadt Rust stehenden Beamten sind, soweit im folgenden nicht anderes bestimmt wird, die für das Dienstrecht, einschließlich des Besoldungs- und Pensionsrechtes der Landesbeamten maßgebenden Gesetze in der jeweils geltenden Fassung sinngemäß anzuwenden. Die Bestimmungen über die Leistungsfeststellung sind nicht anzuwenden.
-(2) Die Erlassung von Teuerungszulagenverordnungen zur Anpassung der Monatsbezüge an geänderte Lebenshaltungskosten auf Grund des Gehaltsgesetzes 1956 (§ 157 Abs. 1) und des Pensionsgesetzes 1965 (§ 41 Abs. 4), die Erlassung von Verordnungen über die Mindestsätze für die Bemessung der Ergänzungszulage nach dem Pensionsgesetz 1965 (§ 26 Abs. 5) sowie die Erlassung von Verordnungen über die Festsetzung des Pensionssicherungsbeitrages auf Grund des Pensionsgesetzes 1965 (§ 13a Abs. 2) obliegt der Landesregierung.
+(2) Die Erlassung von Verordnungen über die Mindestsätze für die Bemessung der Ergänzungszulage nach dem Pensionsgesetz 1965 (§ 26 Abs. 5), die Erlassung von Verordnungen über die Feststellung der Aufwertungsfaktoren nach dem Pensionsgesetz 1965 (§ 4 Z 2) sowie die Erlassung von Verordnungen über die Festsetzung des Anpassungsfaktors nach dem Pensionsgesetz 1965 (§ 41 Abs. 3 und § 62h Abs. 5) obliegt der Landesregierung.
 
 ## § 39
 <!-- {"label":"§ 39","id":"LBG40010190","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
