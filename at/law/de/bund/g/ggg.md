@@ -369,7 +369,7 @@ Bemessungsgrundlagen
 § 31a. Der Bundesminister für Justiz hat durch Verordnung die in diesem Bundesgesetz und dessen Tarif angeführten festen Gebühren sowie die in den §§ 16, 17 und 19 Abs. 3 angeführten Bemessungsgrundlagen neu festzusetzen, sobald und soweit sich der vom Österreichischen Statistischen Zentralamt verlautbarte Verbraucherpreisindex 1986 oder der an seine Stelle tretende Index gegenüber der für Jänner 1992 verlautbarten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 10 vH geändert hat. Die neuen Beträge sind aus den Beträgen dieses Bundesgesetzes und dessen Tarifs im Verhältnis der Veränderung der für Jänner 1992 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden Indexzahl zu berechnen, jedoch auf volle zehn Schilling abzurunden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR12037866","since":"1995-01-01","amended_by":"BGBl. Nr. 912/1994"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR12037932","since":"1995-05-01","amended_by":"BGBl. Nr. 25/1995"} -->
 
 F. EINBRINGUNG
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -946,11 +946,8 @@ I (§§ 174, 251 ABGB), I I
 I 2. Erklärung der I I 330 S
 I Ehemündigkeit (§ 1 Abs. 2 I I
 I Ehegesetz), I I
-I 3. Untersagung der I I 330 S
-I Namensführung des I I
-I geschiedenen Ehemannes und I I
-I der geschiedenen Frau I I
-I (§ 65 Ehegesetz), I I
+I 3. (Anm.: aufgehoben durch I I
+I BGBl. Nr. 25/1995) I I
 I 4. Todeserklärung und I I 330 S
 I Beweisführung des Todes, I I
 I 5. Kraftloserklärung von I I 330 S
@@ -1121,6 +1118,16 @@ Inkrafttreten, Übergangsbestimmungen, Aufhebungen, Vollziehung
 - 14. Auf Anträge auf Eintragung in die öffentlichen Register ist dieses Bundesgesetz anzuwenden, wenn der Antrag nach dem 31. Dezember 1984 bei Gericht eingelangt ist.
 - 15. Für Abschriften (Duplikate, Abschriften aus der Urkundensammlung oder aus den Registerakten) und Amtsbestätigungen (Zeugnisse), Grundbuchs- und Registerauszüge, die einer Partei ausgestellt werden, sind die Vorschriften dieses Bundesgesetzes nur dann anzuwenden, wenn der Antragsteller die Ausstellung der Urkunde nach dem Inkrafttreten dieses Bundesgesetzes verlangt hat.
 - 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR12160313","since":"1995-05-01"} -->
+
+**Artikel VII**
+**Übergangs- und Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 25/1995, zu § 32, BGBl. Nr. 501/1984)**
+- 1. Dieses Bundesgesetz tritt, sofern nichts anderes angeordnet ist, mit 1. Mai 1995 in Kraft.
+- 2. Verordnungen zur Durchführung dieses Bundesgesetzes können vom Tag seiner Kundmachung an erlassen werden. Sie dürfen frühestens mit Inkrafttreten dieses Bundesgesetzes wirksam werden.
+- 3. Der § 65 Ehegesetz und Tarifpost 12 lit. c Z 3 Gerichtsgebührengesetz sind in Verfahren weiter anzuwenden, die vor dem 7. November 1994 anhängig gemacht worden sind.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12160300","since":"1994-03-05"} -->
