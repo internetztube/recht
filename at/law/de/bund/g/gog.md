@@ -272,7 +272,7 @@ Anzeige von Ausschließungs- und Befangenheitsgründen
 
 § 32. (1) Die nach den gesetzlich festgelegten Zuständigkeiten dem Gerichtshof zufallenden gerichtlichen Geschäfte sind jeweils für die Zeit vom 1. Februar bis 31. Jänner (Geschäftsverteilungsjahr) so unter die Richter zu verteilen, daß insgesamt eine möglichst gleichmäßige Auslastung aller Richter des Gerichtshofes erreicht wird, wobei die Wahrnehmung von Vertretungsaufgaben oder von Aufgaben der Justizverwaltung entsprechend (§ 31 Abs. 2) zu berücksichtigen ist, und daß eine die Rechtsschutzinteressen der Bevölkerung wahrende Rechtspflege sichergestellt wird. Rechtssachen, in denen bereits eine Beweisaufnahme stattgefunden hat, sind tunlichst in denjenigen Gerichtsabteilungen zu belassen, in denen sie bisher geführt worden sind. Rechtssachen, in denen bereits eine Rechtsmittelentscheidung ergangen ist, sind im Falle eines neuerlichen Rechtsmittels tunlichst derselben Senatsabteilung zuzuteilen.
 (2) Gerichtsabteilungen dürfen nur nach Maßgabe der systemisierten Richterplanstellen abzüglich der Planstellen mit besonderer gesetzlicher Zweckwidmung eröffnet werden. Weder für die Sprengelrichter noch für die auf Ersatzplanstellen nach dem Allgemeinen Teil des jährlichen Stellenplans ernannten Richter dürfen eigene Gerichtsabteilungen eröffnet werden. Die Leitung einer Gerichtsabteilung schließt nicht aus, daß der Richter in (anderen) Senatsabteilungen als Senatsmitglied eingesetzt wird.
-(3) Innerhalb jedes Senats verteilt der Senatsvorsitzende die Geschäfte und bestimmt für die einzelnen Rechtssachen die Berichterstatter. Er hat - unter Bedachtnahme auf seine Aufgaben als Vorsitzender - zum Auslastungsausgleich innerhalb des Senates auch selbst Urschriften von Urteilen und Beschlüssen abzufassen.
+(3) Bei Senatsabteilungen, in denen neben dem Vorsitzenden mehr als zwei weitere Richter tätig sind, hat die Geschäftsverteilung festzulegen, nach welchen generellen Grundsätzen der jeweils zur Entscheidung der Sache im Einzelfall zuständige Senat zu bilden ist. Innerhalb dieses Senats verteilt der Senatsvorsitzende die Geschäfte und bestimmt für die einzelnen Rechtssachen die Berichterstatter. Er hat - unter Bedachtnahme auf seine Aufgaben als Vorsitzender - zum Auslastungsausgleich innerhalb des Senates auch selbst Urschriften von Urteilen und Beschlüssen abzufassen.
 (4) Bei den Landesgerichten sind die im § 26 Abs. 3 und 3a genannten familienrechtlichen Angelegenheiten demselben Rechtsmittelsenat zuzuweisen; § 26 Abs. 3 (Anm. 1) zweiter Satz ist sinngemäß anzuwenden.
 (5) In Strafsachen sind die Verfahren wegen strafbarer Handlungen gegen die sexuelle Integrität und Selbstbestimmung (§§ 201 ff StGB) derselben Gerichtsabteilung zuzuweisen. Nach Maßgabe des Geschäftsumfanges dieser Strafsachen können sie auch zwei oder mehreren Gerichtsabteilungen zugewiesen werden
 (6) Die Jugendstrafsachen, die Jugendschutzsachen und die Strafsachen junger Erwachsener (§ 46a Abs. 1 JGG) sind derselben Gerichtsabteilung zuzuweisen. Eine weitere derartige Gerichtsabteilung darf nur dann eröffnet werden, wenn in den schon bestehenden Gerichtsabteilungen eine Auslastung von zumindest 50 vH in diesen Geschäftssparten verbleibt.
@@ -304,14 +304,14 @@ _____________________________
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40058157","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§. 37.
+**§. 37.**
 (1) Außer den Fällen, welche die Strafprocessordnung und die für die Ausübung der Gerichtsbarkeit in bürgerlichen Rechtsfragen geltenden Gesetze bezeichnen, bedarf bei Gerichtshöfen erster Instanz keiner Beschlussfassung des Senates:
 - 1. die einstweilige Zulassung eines Bevollmächtigten gemäß §. 38 der Civilprocessordnung bei Verhandlungen vor dem Vorsitzenden des Senates oder vor einem beauftragten Richter;
 - 2. die sich bei Liquidirung der Advocatengebühren (Artikel V des Einführungsgesetzes zur Civilprocessordnung) ergebenden Aufträge und Verfügungen;
 - 3. die Bewilligung der Verfahrenshilfe;
 - 3a. Die Entscheidung über das Begehren um Anmerkung einer Hypothekarklage oder um Anmerkung des Streites.
 - 4. die Aufforderung zur Erlegung von Urkunden gemäß §. 82 der Civilprocessordnung und zur Rückstellung von Urkunden gemäß §. 83 der Civilprocessordnung;
-- 5. die Entscheidung über die Wiedereinsetzung gegen die Versäumung der ersten Tagsatzung;
+- 5. die Entscheidung über die Wiedereinsetzung gegen die Versäumung der Frist für die Beantwortung der Klage;
 - 6. (Anm.: Aufgehoben durch Art. VI Z 4a BG BGBl. Nr. 135/1983)
 - 7. der Auftrag zur Zustellung der Berufungs- Revisions- und Rekursschrift an den Gegner und der von diesem überreichten Schriftsätze an den Berufungs- oder Rekurswerber und die Vorlage von Berufungen, Revisionen und Recursen und der dazu gehörigen Schriften und Acten an die Rechtmittelinstanz oder an das Gericht, das die Acten an die Rechtsmittelinstanz zu befördern hat;
 - 7a. Die Entscheidung über die Bestimmung der Zeugen- (§ 347 ZPO.) und Sachverständigengebühren (§ 365 ZPO.).
@@ -320,7 +320,7 @@ _____________________________
 - 8. Geschäftsstücke, die anderen Behörden zu ertheilende Auskünfte zum Gegenstande haben, sowie die Einholung von Auskünften bei anderen Behörden und die bei Anbringung von Klagen in einzelnen Fällen vorgeschriebene Verständigung anderer Behörden;
 - 9. Verwahrungsaufträge und Erfolglassungen, die der Bewirkung des Umtausches verloster Effecten, der Behebung neuer Couponsbögen, der Durchführung manipulativer depositenämtlicher Maßnahmen oder der Bewirkung des Erlages der festgesetzten Sicherheitsleistung für die Processkosten und deren Erfolglassung nach Beendigung des Verfahrens dienen;
 - 10. die Ertheilung von Bestätigungen über die gesetzmäßige Beschaffenheit der Handelsbücher;
-- 11. in Angelegenheiten der Gerichtsbarkeit außer Streitsachen (Kaiserliches Patent vom 9. August 1854, R. G. Bl. Nr. 208) alle Verfügungen, welche die Eröffnung oder die Leitung des Verfahrens und die Vorbereitung der meritorischen Beschlußfassung betreffen oder welche keinen entscheidenden Einfluss auf die Rechte der Parteien nehmen und nach dem Gesetze zweifellos sind, sowie die Bestimmung der Zeugen- und Sachverständigengebühren;
+- 11. in Angelegenheiten der Gerichtsbarkeit außer Streitsachen alle Verfügungen, welche die Eröffnung oder die Leitung des Verfahrens und die Vorbereitung der meritorischen Beschlußfassung betreffen oder welche keinen entscheidenden Einfluss auf die Rechte der Parteien nehmen und nach dem Gesetze zweifellos sind, sowie die Bestimmung der Zeugen- und Sachverständigengebühren;
 - 12. (Anm.: aufgehoben durch BGBl. Nr. 10/1991)
 - 13. die Erledigung der gerichtlichen Aufkündigung einer Hypothekarforderung;
 - 14. Beschwerden gegen Angestellte der Gerichtskanzlei, Vollstreckungsbeamte und Gerichtsdiener zur Abhilfe gegen Verweigerung oder Verzögerung der ihnen aufgetragenen Amtshandlungen oder wegen des von ihnen bei solchen Amtshandlungen beobachteten Verfahrens, sofern die Beschwerde beim Gerichte und nicht bei den im §. 78 bezeichneten Personen angebracht ist.
@@ -379,7 +379,7 @@ Die gerichtliche Beglaubigung ämtlicher Unterschriften zum Zwecke der Legalisir
 <!-- {"label":"§ 46","id":"NOR40058158","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 46. (1) Senatsabteilungen dürfen nur nach Maßgabe der systemisierten Senatspräsidentenplanstellen abzüglich der für den Leitenden Visitator gebundenen Senatspräsidentenplanstelle eröffnet werden. Der Präsident, der Vizepräsident und die anderen nach § 43 für Justizverwaltungssachen herangezogenen Senatspräsidenten und Richter des Oberlandesgerichtes dürfen in die Geschäftsverteilung jedoch nur in einem solchen Ausmaß einbezogen werden, das die für die Justizverwaltung gemäß § 43 gebundenen Arbeitskapazitäten nicht schmälert. Für den Präsidenten und den Vizepräsidenten sind mit deren Zustimmung zusätzliche Senatsabteilungen zu eröffnen.
-(2) Innerhalb jedes Senats verteilt der Senatsvorsitzende die Geschäfte und bestimmt für die einzelnen Rechtssachen die Berichterstatter. Er hat - unter Bedachtnahme auf seine Aufgaben als Vorsitzender - zum Auslastungsausgleich innerhalb des Senates auch selbst Urschriften von Urteilen und Beschlüssen abzufassen. Die Leitung einer Senatsabteilung schließt nicht aus, daß der Senatsvorsitzende in (anderen) Senatsabteilungen als Senatsmitglied eingesetzt wird.
+(2) Bei Senatsabteilungen, in denen neben dem Vorsitzenden mehr als zwei weitere Richter tätig sind, hat die Geschäftsverteilung festzulegen, nach welchen generellen Grundsätzen der jeweils zur Entscheidung der Sache im Einzelfall zuständige Senat zu bilden ist. Innerhalb dieses Senats verteilt der Senatsvorsitzende die Geschäfte und bestimmt für die einzelnen Rechtssachen die Berichterstatter. Er hat unter Bedachtnahme auf seine Aufgaben als Vorsitzender zum Auslastungsausgleich innerhalb des Senates auch selbst Urschriften von Urteilen und Beschlüssen abzufassen. Die Leitung einer Senatsabteilung schließt nicht aus, daß der Senatsvorsitzende in (anderen) Senatsabteilungen als Senatsmitglied eingesetzt wird.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12014795","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -620,10 +620,10 @@ Ausfertigung gerichtlicher Erledigungen.
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40058159","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-Register und Vormerkungen.
-§. 80.
-(1) Welche Register, Vormerkungen und Verzeichnisse bei jedem Gerichte zu führen sind, um die für die Erledigung der einzelnen Rechtssache nöthige Übersicht zu erhalten und zugleich die unentbehrlichen Anhaltspunkte für die Überwachung des gesammten Geschäftsganges und der Vollziehung der einzelnen gerichtlichen Verfügungen und Aufträge zu sichern, wird durch Verordnung des Justizministers, oder wenn sich die Nothwendigkeit besonderer Aufschreibungen für einzelne Oberlandesgerichtssprengel ergeben sollte, von dem Oberlandesgerichtspräsidenten mit Zustimmung des Justizministers bestimmt.
-(2) Diese Vorschriften haben auch die Gattung der Aufschreibungen zu bezeichnen, für welche die verschiedenen Register, Vormerkungen und Verzeichnisse bestimmt sind, die Form und Einrichtung der letzteren zu regeln, die Organe zu benennen, von welchen sie geführt werden sollen, und im einzelnen festzusetzen, wie bei deren Führung zu verfahren ist und in welcher Weise sowie für wie lange sie aufzubewahren sind.
+**Register und sonstige Geschäftsbehelfe**
+§ 80. (1) Bei jedem Gericht sind Register und sonstige Geschäftsbehelfe zu führen, um einen Überblick über die Gesamtheit der angefallenen Sachen, deren Auffindbarkeit und den Stand der einzelnen Angelegenheiten zu bieten, die für die Erledigung der einzelnen Rechtssache nötige Übersicht zu erhalten und zugleich die unentbehrlichen Anhaltspunkte für die Überwachung des gesamten Geschäftsganges und der Vollziehung der einzelnen gerichtlichen Verfügungen und Aufträge zu sichern.
+(2) In die Register und Geschäftsbehelfe dürfen nur solche Daten eingetragen werden, die erforderlich sind, um den Zweck des Registers oder Geschäftsbehelfs zu erfüllen. Die Führung der Register und sonstigen Geschäftsbehelfe sowie die Speicherung des Inhalts gerichtlicher Akten haben nach Maßgabe der technischen und personellen Möglichkeiten mit Hilfe der Verfahrensautomation Justiz (VJ) zu erfolgen. Die Daten der Register und sonstigen Geschäftsbehelfe dürfen vom Akteninhalt nicht abweichen.
+(3) Der Bundesminister für Justiz hat durch Verordnung zu bestimmen, welche Register und Geschäftsbehelfe bei den Gerichten zu führen sowie welche Gattung von Angelegenheiten darin einzutragen sind, welche Organe sie zu führen haben und wie lange sie aufzubewahren oder verfügbar zu halten sind. Die Form und Einrichtung der Register und Geschäftsbehelfe und wie bei deren Führung im einzelnen zu verfahren ist, ist im VJ-Online-Handbuch oder in sonstigen Erlässen zu regeln. Das VJ-Online-Handbuch ist in der jeweils aktuellen Fassung über die Intranethomepage der Justiz abrufbar zu halten; die sonstigen Erlässe sind dort zu verlautbaren.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12013009","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -637,32 +637,28 @@ Register und Vormerkungen.
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40058160","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-Geschäftsausweise
-§. 82.
-(1) Der Aufsichtsbehörde sind regelmäßig Geschäftsausweise zu erstatten. Der Zeitpunkt, in welchem die einzelnen Ausweise zu erstatten sind, sowie die Einrichtung derselben wird durch Verordnung des Justizministers bestimmt. Die Gerichtshöfe erster Instanz haben die Ausweise den Oberlandesgerichten, letztere aber diese Ausweise, sowie die von ihnen unmittelbar erstatteten Geschäftsausweise dem Justizministerium vorzulegen.
-(2) Der Bericht, mit welchem die Ausweise dem Justizministerium vorgelegt werden, hat ein gründliches Gutachten über den Gang der Rechtspflege im allgemeinen zu enthalten und die Verfügungen anzugeben, welche infolge der Geschäftsausweise bereits getroffen wurden, oder welche nach den Geschäftsausweisen nöthig scheinen, aber den Wirkungskreis des Oberlandesgerichtes überschreiten.
-(3) Ebensolche Berichte haben der Oberste Gerichts- und Cassationshof und der Generalprocurator sowie die Oberstaatsanwälte bei Vorlage ihrer regelmäßigen Geschäftsausweise an das Justizministerium zu erstatten.
+**Berichte**
+§ 82. Alljährlich haben die Landesgerichte den Oberlandesgerichten und diese dem Bundesministerium für Justiz ihre Wahrnehmungen über Zustand und Gang der Rechtspflege sowie über Mängel der Gesetzgebung oder des Geschäftsganges zu berichten und gegebenenfalls geeignete Änderungsvorschläge zu unterbreiten.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40058161","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-Geschäfte der freiwilligen Gerichtsbarkeit.
-§. 83.
-Die in Angelegenheiten der Gerichtsbarkeit außer Streitsachen von einem Gerichtshofe gefaßten Beschlüsse sind als nichtig aufzuheben, wenn der Senat bei der Beschlußfassung nicht vorschriftsmäßig besetzt war und dieser Mangel durch Recurs geltend gemacht oder von dem höheren Gerichte gelegentlich eines aus anderen Gründen erhobenen Recurses wahrgenommen wird. Zugleich ist eine neuerliche, bei gesetzmäßiger Besetzung des Gerichtes vorzunehmende Berathung anzuordnen.
+**Datenschutz in Angelegenheiten der Gerichtsbarkeit**
+§ 83. In Angelegenheiten der Gerichtsbarkeit richtet sich die Durchsetzung der im DSG 2000 geregelten Rechte des Betroffenen nach den Vorschriften dieses Bundesgesetzes und den jeweiligen Verfahrensvorschriften.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40058162","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§. 84.
-Wenn in einer Angelegenheit der Gerichtsbarkeit außer Streitsachen von einem Senate ein Beschluß gefaßt wird, der nach Überzeugung des Vorsitzenden auf offenbarer Verletzung oder unrichtiger Anwendung des Gesetzes beruht und Minderjährigen oder Pflegebefohlenen Nachtheil bringen oder das Gericht einer Ersatzpflicht aussetzen würde, so kann der Vorsitzende des Senates die Ausfertigung des Beschlusses einstweilen einstellen und die Acten dem übergeordneten Gerichte zur Entscheidung vorlegen.
+§ 84. Das Recht des Betroffenen auf Auskunft darüber, welche ihn betreffenden Daten verarbeitet werden, sowie das Recht des Betroffenen auf Richtigstellung und Löschung unrichtiger oder unzulässigerweise verarbeiteter personenbezogener Daten ist vor dem Gericht, das für die Eintragung der Daten zuständig ist (Auftraggeber nach § 4 Z 4 DSG 2000), geltend zu machen. Dieses hat bei Vorliegen der Voraussetzungen die Auskunft binnen acht Wochen zu erteilen sowie unrichtige oder unzulässigerweise verarbeitete personenbezogene Daten richtig zu stellen oder zu löschen. Die Entscheidung ergeht in bürgerlichen Rechtssachen im Verfahren außer Streitsachen, in Strafsachen nach den Bestimmungen der StPO. Gegen eine den Antrag abweisende Entscheidung ist ein ordentliches Rechtsmittel nicht zulässig.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40058163","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§. 85.
-(1) Gegen Parteien, die in Angelegenheiten der Gerichtsbarkeit außer Streitsachen in schriftlichen Eingaben die dem Gerichte schuldige Achtung durch beleidigende Ausfälle verletzen oder in schriftlichen Eingaben die andere Partei, einen Vertreter, Bevollmächtigten, Zeugen oder Sachverständigen beleidigen, kann unbeschadet der deshalb eintretenden strafgerichtlichen Verfolgung vom Gerichte eine Ordnungsstrafe (§. 220 der Civilprocessordnung) verhängt werden.
-(2) (Anm.: Aufgehoben durch Art. VI Z 6 BG, BGBl. Nr. 135/1983.)
-(3) Zum Zwecke der Aufrechthaltung der Ordnung bei Tagsatzungen und mündlichen Verhandlungen, die in Angelegenheiten der Gerichtsbarkeit außer Streitsachen stattfinden, sind die Vorschriften der Civilprocessordnung (§§. 197 bis 203) sinngemäß anzuwenden.
+§ 85. (1) Wer durch ein Organ der Gerichtsbarkeit in Ausübung dessen Tätigkeit in seinen in § 83 bezeichneten Rechten verletzt wurde, kann dem Bund gegenüber die Feststellung dieser Verletzung begehren.
+(2) Zur Entscheidung über diese Beschwerde ist in bürgerlichen Rechtssachen das im Instanzenzug übergeordnete Gericht, in Strafsachen jedoch der Gerichtshof zweiter Instanz zuständig. Betrifft die Beschwerde eine Verletzung durch ein Organ des Obersten Gerichtshofs, so ist dieser zur Entscheidung zuständig. Das Gericht entscheidet in bürgerlichen Rechtssachen im Verfahren außer Streitsachen, in Strafsachen nach den Bestimmungen der StPO, soweit im Folgenden nicht anderes bestimmt ist.
+(3) In der Beschwerde ist anzugeben und zu begründen, worin der Beschwerdeführer die Verletzung seines Rechtes erblickt. Die zum Anlass der Beschwerde genommene Entscheidung oder der entsprechende Vorgang ist genau zu bezeichnen. Der Tag, an dem der Betroffene von der Entscheidung oder dem Vorgang Kenntnis erlangt hat, ist anzuführen.
+(4) Der Betroffene kann sich bei der Erhebung der Beschwerde nur von einem Rechtsanwalt vertreten lassen. Die Beschwerde ist binnen einem Jahr ab dem Tag, an dem der Betroffene von der Entscheidung oder dem Vorgang Kenntnis erlangt hat, bei dem im Instanzenzug übergeordneten Gericht einzubringen. Nach Ablauf von drei Jahren nach der Entscheidung oder dem Vorgang kann die Feststellung nicht mehr begehrt werden.
+(5) Das Gericht hat auszusprechen, ob die behauptete Rechtsverletzung stattgefunden hat, und gegebenenfalls dem zuständigen Gericht die erforderlichen Aufträge zu erteilen. Gegen die Entscheidung ist ein Rechtsmittel an den Obersten Gerichtshof zulässig, sofern sie nicht ohnedies von diesem gefällt wurde und die Entscheidung von der Lösung einer Rechtsfrage abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt. Das Rechtsmittel muss von einem Rechtsanwalt unterschrieben sein. In einem stattgebenden Erkenntnis ist dem Bund der Ersatz der Beschwerdekosten an den Beschwerdeführer aufzuerlegen.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12013012","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -718,17 +714,17 @@ Zustellungen in Angelegenheiten der Gerichtsbarkeit außer Streitsachen sowie im
 ## § 89e
 <!-- {"label":"§ 89e","id":"NOR40058164","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§ 89e. (1) Personenbezogene Daten im Sinne des Datenschutzgesetzes dürfen nur zur Führung zusammenhängender Verfahren sowie zu statistischen Zwecken verknüpft werden. Die §§ 11 und 12 des Datenschutzgesetzes, BGBl. Nr. 565/1978, sind nicht anzuwenden.
-(2) Der Bund haftet für durch den Einsatz der automationsunterstützten Datenverarbeitung verursachte Schäden aus Fehlern bei der elektronischen Übermittlung von Eingaben und Erledigungen, sofern der Fehler entstanden ist
+**Haftung für IT-Einsatz**
+§ 89e. (1) Für die durch den Einsatz der Informations- und Kommunikationstechnik verursachten Schäden aus Fehlern bei der Führung gerichtlicher Geschäfte einschließlich der Justizverwaltungsgeschäfte sowie der dafür notwendigen Register und sonstigen Geschäftsbehelfe und der öffentlichen Register haftet der Bund. Die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht. Im Übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
+(2) Bei der elektronischen Übermittlung von Eingaben und Erledigungen haftet der Bund nach Abs. 1, sofern der Fehler entstanden ist
 - 1. bei Daten, die an das Gericht übermittelt worden sind, ab ihrem Einlangen bei der Bundesrechenzentrum GmbH;
-- 2. bei Daten, die vom Gericht zu übermitteln sind, bis zu ihrem Einlangen im Verfügungsbereich des Empfängers;
-die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht; im übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
+- 2. bei Daten, die vom Gericht zu übermitteln sind, bis zu ihrem Einlangen im Verfügungsbereich des Empfängers.
 
 ## § 89f
 <!-- {"label":"§ 89f","id":"NOR40058165","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§ 89f. (1) Der Bundesrechenzentrum GmbH obliegt nach Maßgabe seiner maschinellen und personellen Ausstattung die Mitwirkung an der automationsunterstützten Führung von Gerichtsverfahren als Dienstleister (§ 3 Z 4 DSG), soweit dies der Einfachheit, Zweckmäßigkeit und Kostenersparnis dient.
-(2) Die Übermittlung von Daten im Sinn des Abs. 1 durch den Dienstleister an andere Rechtsträger ist nur auf Grund eines Auftrags eines Auftraggebers (§ 3 Z 3 DSG) zulässig; die Bestimmungen, die für das auf automationsunterstützte Datenverarbeitung umgestellte Grundbuch gelten, bleiben jedoch unberührt.
+§ 89f. (1) Der Bundesrechenzentrum GmbH obliegt nach Maßgabe ihrer maschinellen und personellen Ausstattung die Mitwirkung an der automationsunterstützten Führung von Gerichtsverfahren als Dienstleister (§ 4 Z 5 DSG 2000), soweit dies der Einfachheit, Zweckmäßigkeit und Kostenersparnis dient.
+(2) Die Übermittlung von Daten im Sinn des Abs. 1 durch den Dienstleister an andere Rechtsträger ist nur auf Grund eines Auftrags eines Auftraggebers (§ 4 Z 4 DSG 2000) zulässig; die Bestimmungen, die für das auf automationsunterstützte Datenverarbeitung umgestellte Grundbuch gelten, bleiben jedoch unberührt.
 
 ## § 89g
 <!-- {"label":"§ 89g","id":"NOR12012885","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -738,18 +734,21 @@ die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereigni
 ## § 89h
 <!-- {"label":"§ 89h","id":"NOR40058166","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-Amtshilfe der Sozialversicherungsträger
-§ 89h. Die Sozialversicherungsträger und deren Hauptverband haben den Gerichten auf deren Ersuchen Auskünfte über verfahrenserhebliche Umstände zu erteilen; die Ersuchen und die Auskünfte haben möglichst automationsunterstützt zu erfolgen (§ 31 Abs. 3 Z 15 ASVG). Vorschriften, die für bestimmte Verfahren besonderes anordnen, bleiben unberührt.
+**Amtshilfe der Sozialversicherungsträger**
+§ 89h. Die Sozialversicherungsträger und deren Hauptverband (Anm. 1) haben den Gerichten auf deren Ersuchen Auskünfte über verfahrenserhebliche Umstände zu erteilen; die Ersuchen und die Auskünfte haben möglichst automationsunterstützt zu erfolgen (§ 31 Abs. 4 Z 3 lit. b ASVG). Vorschriften, die für bestimmte Verfahren besonderes anordnen, bleiben unberührt.
+(__________________
+Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 89i
 <!-- {"label":"§ 89i","id":"NOR40058167","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§ 89i. Soweit Parteien und Beteiligten ein Recht auf Akteneinsicht zusteht, haben sie nach Maßgabe der vorhandenen technischen Möglichkeiten Anspruch darauf, Ablichtungen der ihre Sache betreffenden Akten und Aktenteile zu erhalten.
+§ 89i. (1) Soweit Parteien und Beteiligten ein Recht auf Akteneinsicht zusteht, haben sie nach Maßgabe der vorhandenen technischen Möglichkeiten Anspruch darauf, Ablichtungen der ihre Sache betreffenden Akten und Aktenteile zu erhalten.
+(2) Den Parteien kann auch elektronische Einsicht in sämtliche gemäß § 219 Abs. 1 ZPO oder den §§ 45 Abs. 2, 46 Abs. 2 und 47 Abs. 2 Z 1 StPO zugängliche, ihre Sache betreffende Daten, die in der Verfahrensautomation Justiz gespeichert sind, nach Maßgabe der technischen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine ausreichende Sicherung vor Missbrauch durch dritte Personen ermöglicht werden.
 
 ## § 89j
 <!-- {"label":"§ 89j","id":"NOR40058168","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-Ediktsdatei
+**Ediktsdatei**
 § 89j. (1) Der Bundesminister für Justiz hat eine allgemein zugängliche Datenbank (Ediktsdatei) einzurichten, in die von den Gerichten die Daten jener gerichtlichen Bekanntmachungen aufzunehmen sind, die auf Grund gesetzlicher Vorschriften durch die Aufnahme in die Ediktsdatei bekanntzumachen sind. Wird eine solche Bekanntmachung angeordnet, so treten ihre Wirkungen mit der Aufnahme ihrer Daten in die Ediktsdatei ein.
 (2) Die Daten gerichtlicher Bekanntmachungen, die nicht durch die Aufnahme in die Ediktsdatei bekanntzumachen sind, können zur Erleichterung ihrer Kenntnisnahme nach Maßgabe des Abs. 3 Z 4 in die Ediktsdatei aufgenommen werden; einer solchen Aufnahme in die Ediktsdatei kommt die Wirkung einer gerichtlichen Bekanntmachung jedoch nicht zu.
 (3) Der Bundesminister für Justiz wird ermächtigt, nach Maßgabe der technischen und personellen Möglichkeiten sowie unter Bedachtnahme auf eine einfache und sparsame Verwaltung und eine Sicherung vor Mißbrauch durch Verordnung insbesondere festzulegen,
@@ -758,7 +757,7 @@ Ediktsdatei
 - 3. welche Bedingungen für einen sicheren Betrieb der Ediktsdatei einzuhalten sind sowie
 - 4. - im Fall des Abs. 2 - welche Daten ab welchem Zeitpunkt von den Gerichten in die Ediktsdatei aufzunehmen sind und ab welchem Zeitpunkt diese Daten zur Abfrage nicht mehr zur Verfügung zu stehen haben.
 (4) Fehler von Dateneingaben in die Ediktsdatei und fehlerhafte Abfragemöglichkeiten sind auf Antrag oder von Amts wegen von dem Gericht zu berichtigen, das für jenes Verfahren zuständig ist, in dem die Bekanntmachung vorgenommen worden ist. Der Antrag kann von jedem gestellt werden, der von einem Fehler der Dateneingabe oder ihrer Abfragbarkeit betroffen ist.
-(5) Für die durch den Einsatz der automationsunterstützten Datenverarbeitung verursachten Schäden aus Fehlern bei der Führung der Ediktsdatei haftet der Bund. Die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht. Im übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
+(5) (Anm.: aufgehoben durch BGBl. I Nr. 128/2004)
 
 ## § 89k
 <!-- {"label":"§ 89k","id":"NOR12016285","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
