@@ -19,10 +19,10 @@ language_status: "official"
 § 1. Schutzzertifikate, die in Österreich geltende Patente ergänzen, werden vom Österreichischen Patentamt nach Maßgabe von Verordnungen der Europäischen Gemeinschaft über die Schaffung ergänzender Schutzzertifikate erteilt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12039248","since":"1997-01-11"} -->
+<!-- {"label":"§ 2","id":"NOR40024955","since":"2002-01-01","amended_by":"BGBl. I Nr. 143/2001"} -->
 
 Anmeldung
-§ 2. (1) Die Anmeldung eines ergänzenden Schutzzertifikats hat beim Österreichischen Patentamt schriftlich zu erfolgen. Für jede Anmeldung ist eine Anmeldegebühr von 3 000 S zu zahlen.
+§ 2. (1) Die Anmeldung eines ergänzenden Schutzzertifikats hat beim Österreichischen Patentamt schriftlich zu erfolgen. Für jede Anmeldung ist eine Anmeldegebühr von 218 € zu zahlen.
 (2) Entspricht die Anmeldung nicht den vorgeschriebenen Erfordernissen, so ist der Anmelder aufzufordern, die Mängel innerhalb einer angemessenen Frist zu beheben. Werden die Mängel nicht innerhalb der gesetzten Frist behoben, so ist die Anmeldung zurückzuweisen.
 
 ## § 3
@@ -33,15 +33,15 @@ Anmeldung
 (2) Lizenzen, Vorbenützerrechte sowie Zwischenbenützerrechte am Grundpatent gelten, soweit keine entgegenstehenden Vereinbarungen getroffen wurden oder Entscheidungen ergangen sind, auch für das ergänzende Schutzzertifikat.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12039250","since":"1997-01-11"} -->
+<!-- {"label":"§ 4","id":"NOR40024959","since":"2002-01-01"} -->
 
 Jahresgebühren
 § 4. (1) Für jedes ergänzende Schutzzertifikat sind nach Maßgabe der in Anspruch genommenen Dauer Jahresgebühren zu zahlen. Die Jahresgebühr beträgt
-für das erste Jahr ........................................ 28 000 S,
-für das zweite Jahr ....................................... 32 000 S,
-für das dritte Jahr ....................................... 36 000 S,
-für das vierte Jahr ....................................... 40 000 S,
-für das fünfte Jahr ....................................... 44 000 S.
+für das erste Jahr ....................................... 2 034 €,
+für das zweite Jahr ....................................... 2 325 €,
+für das dritte Jahr ....................................... 2 616 €,
+für das vierte Jahr ....................................... 2 906 €,
+für das fünfte Jahr ....................................... 3 197 €.
 (2) Die Jahresgebühren werden jeweils für das kommende Jahr am letzten Tag des Monats fällig, der durch seine Benennung dem Monat entspricht, in den der Tag des Wirksamwerdens fällt. Sie können drei Monate vor ihrem Fälligkeitstag gezahlt werden und sind spätestens innerhalb von sechs Monaten nach dem Fälligkeitstag zu zahlen. Bei jeder Zahlung nach dem Fälligkeitstag ist neben der Jahresgebühr ein Zuschlag von 20 vH zu zahlen.
 (3) Wird das Schutzzertifikat erst nach dem Tag des Wirksamwerdens rechtskräftig erteilt, so sind die inzwischen fällig gewordenen Jahresgebühren innerhalb von sechs Monaten ab Zustellung des Erteilungsbeschlusses ohne Zuschlag zu zahlen.
 (4) Die Jahresgebühren können von jeder an dem Schutzzertifikat interessierten Person gezahlt werden.
