@@ -41,7 +41,7 @@ beinhalten.
 (3) Abweichend von Abs. 1 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40061688","since":"2003-05-01","amended_by":"BGBl. I Nr. 176/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40061689","since":"2003-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Leitung von nachgeordneten Dienststellen
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
@@ -335,28 +335,29 @@ Rechtsstellung der Bewerber und Bewerberinnen
 (3) Jede Ausschreibung ist gleichzeitig der zuständigen Landesgeschäftsstelle des Arbeitsmarktservice und dem Bundeskanzleramt mitzuteilen. Nach Möglichkeit ist sicherzustellen, daß den Arbeitsuchenden der gesamte Ausschreibungstext bekanntgegeben werden kann.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12106608","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 24","id":"NOR40048702","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Ausnahmen von der Ausschreibungspflicht
 § 24. Von einer Ausschreibung kann abgesehen werden:
 - 1. bei Ersatzkräften für Bedienstete nach Punkt 4 des Allgemeinen Teiles des Stellenplanes, Anlage III des für das jeweilige Finanzjahr geltenden Bundesfinanzgesetzes,
 - 2. bei Saisonarbeitskräften,
 - 3. bei sonstigen Tätigkeiten, deren voraussichtliche Dauer sechs Monate nicht überschreitet,
-- 4. bei Teilbeschäftigungen im Ausmaß, von weniger als einem Drittel der für eine Vollbeschäftigung vorgeschriebenen Wochendienstleistung und
+- 4. bei Teilbeschäftigungen im Ausmaß, von weniger als einem Drittel der für eine Vollbeschäftigung vorgeschriebenen Wochendienstleistung,
 - 5. bei Dienstverhältnissen, deren Dauer
   - a) durch eine gesetzliche Vorschrift oder von der Aufgabenstellung her begrenzt ist und
-  - b) einen Zeitraum von zwei Jahren nicht übersteigt.
+  - b) einen Zeitraum von zwei Jahren nicht übersteigt,
+- 6. bei Verwendungen in einer Organisationseinheit des Bundesheeres mit hohem Bereitschaftsgrad im Sinne des § 101a des Gehaltsgesetzes 1956, BGBl. Nr. 54.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12113980","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 25","id":"NOR40048704","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 Fälle, in denen eine Ausschreibung nicht einzuleiten ist
-§ 25. Eine Ausschreibung ist nicht einzuleiten:
-- 1. für Tätigkeiten im Rahmen des Kabinetts eines Bundesministers oder des Büros eines Staatssekretärs oder eines anderen in den §§ 5, 6 oder 8 Abs. 1 des Bezügegesetzes, BGBl. Nr. 273/1972, angeführten obersten Organs,
+§25. Eine Ausschreibung ist nicht einzuleiten:
+- 1. für Tätigkeiten im Rahmen des Kabinetts eines Bundesministers oder des Büros eines Staatssekretärs oder eines anderen in den §§5, 6 oder 8 Abs.1 des Bezügegesetzes, BGBl. Nr.273/1972, angeführten obersten Organs,
 - 2. für Bedienstete des Büros eines (Amtsführenden) Präsidenten des Landesschulrates oder des Stadtschulrates für Wien,
-- 3. für Bedienstete nach Art. 30 Abs. 5 B-VG,
+- 3. für Bedienstete nach Art.30 Abs.5 B-VG,
 - 4. bei Besetzung einer Planstelle mit einem oder einer geeigneten Bediensteten einer inländischen Gebietskörperschaft oder eines Gemeindeverbandes,
-- 5. bei Besetzung einer Planstelle mit einem Teilnehmer oder einer Teilnehmerin an der Eignungsausbildung nach den §§ 2b bis 2d des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86,
+- 5. bei Besetzung einer Planstelle mit einem Teilnehmer oder einer Teilnehmerin am Verwaltungspraktikum nach Abschnitt Ia des Vertragsbedienstetengesetzes1948, BGBl. Nr.86,
 - 6. bei Besetzung einer Planstelle mit einer Person, die sich bereits erfolgreich einem Ausschreibungs- oder Überprüfungsverfahren nach diesem Abschnitt für einen zumindest gleichwertigen Arbeitsplatz unterzogen hat und deren letzte Verwendung im Bundesdienst nicht länger als ein Jahr zurückliegt,
 - 7. bei Besetzung einer Planstelle mit einer Person, deren Bundesdienstverhältnis deswegen beendet wurde, weil die Einrichtung, an der sie tätig war, aus dem Bund ausgegliedert wurde.
 - 8. bei Besetzung einer Planstelle mit einer Person, die eine dreijährige erfolgreiche Verwendungsdauer im Bundesdienst auf einem zumindest gleichwertigen Arbeitsplatz (auf zumindest gleichwertigen Arbeitsplätzen) aufweist und
@@ -364,15 +365,15 @@ Fälle, in denen eine Ausschreibung nicht einzuleiten ist
   - b) die wegen der Betreuung eines Kindes aus dem Bundesdienst ausgeschieden ist und spätestens mit Beginn der Schulpflicht dieses Kindes oder eines weiteren von ihr zu betreuenden Kindes wieder in den Bundesdienst aufgenommen werden will.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12106609","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 26","id":"NOR40048705","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Bestimmungen für die Fälle der §§ 24 und 25
-§ 26. (1) Die Bestimmungen dieses Abschnittes über die Aufnahmeverfahren sind nicht anzuwenden:
-- 1. in den Fällen des § 24, wenn von einer Ausschreibung abgesehen wurde, und
-- 2. in den Fällen des § 25.
-(2) Werden Ersatzkräfte nach § 24 Z 1 ohne Ausschreibung in den Bundesdienst aufgenommen, ist die Dauer ihres Dienstverhältnisses mit höchstens acht Monaten zu begrenzen. Streben diese Bediensteten eine Verlängerung ihres Dienstverhältnisses an, ist ihr Verwendungserfolg nach § 75 zu überprüfen.
-(3) Werden die im § 24 Z 2 bis 5 angeführten Bediensteten ohne Ausschreibung in den Bundesdienst aufgenommen und streben sie eine Verwendung an, für die ein Ausschreibungs- und Aufnahmeverfahren vorgesehen ist und durchgeführt wird, haben sie sich diesem Ausschreibungs- und Aufnahmeverfahren zu unterziehen.
-(4) Streben die im § 25 Z 1 bis 3 angeführten Bediensteten eine Verwendung an, die nicht in den §§ 24 oder 25 angeführt ist, haben sie sich einem Überprüfungsverfahren nach § 79 zu unterziehen.
+**Bestimmungen für die Fälle der §§24 und 25**
+§26. (1) Die Bestimmungen dieses Abschnittes über die Aufnahmeverfahren sind nicht anzuwenden:
+- 1. in den Fällen des §24, wenn von einer Ausschreibung abgesehen wurde, und
+- 2. in den Fällen des §25.
+(2) Werden Ersatzkräfte nach §24 Z1 ohne Ausschreibung in den Bundesdienst aufgenommen, ist die Dauer ihres Dienstverhältnisses mit höchstens acht Monaten zu begrenzen. Streben diese Bediensteten eine Verlängerung ihres Dienstverhältnisses an, ist ihr Verwendungserfolg nach §75 zu überprüfen.
+(3) Werden die im §24 Z2 bis 6 angeführten Bediensteten ohne Ausschreibung in den Bundesdienst aufgenommen und streben sie eine Verwendung an, für die ein Ausschreibungs- und Aufnahmeverfahren vorgesehen ist und durchgeführt wird, haben sie sich diesem Ausschreibungs- und Aufnahmeverfahren zu unterziehen.
+(4) Streben die im §25 Z1 bis 3 angeführten Bediensteten eine Verwendung an, die nicht in den §§24 oder 25 angeführt ist, haben sie sich einem Überprüfungsverfahren nach §79 zu unterziehen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12105049","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
@@ -841,24 +842,24 @@ ab dem Tag der Befassung zu übermitteln.
 § 71. Widerspricht die nach § 70 Abs. 1 getroffene Entscheidung dem Gutachten der Aufnahmekommission, so sind der Aufnahmekommission die Gründe mitzuteilen, die für diese Entscheidung maßgebend waren.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12105094","since":"1991-09-01","amended_by":"BGBl. Nr. 366/1991"} -->
+<!-- {"label":"§ 72","id":"NOR40048710","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Unterabschnitt F
-Aufnahmeverfahren für Teilnehmer und Teilnehmerinnen an der
-Eignungsausbildung
-Anwendungsbereich
-§ 72. (1) Dieser Unterabschnitt ist auf die Aufnahme von Personen anzuwenden, die sich seit mindestens sechs Monaten in einer Eignungsausbildung nach den §§ 2b bis 2d des Vertragsbedienstetengesetzes 1948 befinden.
-(2) Die §§ 20 bis 23, 27 und 28 sind nicht anzuwenden.
+**Unterabschnitt F**
+**Aufnahmeverfahren für Teilnehmer und Teilnehmerinnen am**
+**Verwaltungspraktikum**
+**Anwendungsbereich**
+§72. (1) Dieser Unterabschnitt ist auf die Aufnahme von Personen anzuwenden, die sich seit mindestens sechs Monaten in einem Verwaltungspraktikum nach Abschnitt Ia des Vertragsbedienstetengesetzes1948 befinden.
+(2) Die §§20 bis 23, 27 und 28 sind nicht anzuwenden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR12106619","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 73","id":"NOR40048711","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
-Aufnahmeverfahren
+**Aufnahmeverfahren**
 § 73. (1) Gelangt die für die Aufnahme zuständige Dienststelle zur Auffassung, daß eine im § 72 angeführte Person für die vorgesehene oder angestrebte Planstelle im Bundesdienst geeignet ist und mit ihr daher ein Dienstverhältnis begründet werden soll, hat sie dies spätestens einen Monat vor dem vorgesehenen Beginn des Dienstverhältnisses der Aufnahmekommission mitzuteilen.
 (2) Auf das weitere Verfahren sind § 48, § 49 Abs. 2 bis 5, § 50 Abs. 3 und die §§ 51 und 52 anzuwenden.
 (3) Zu einem allfälligen Aufnahmegespräch können eingeladen werden:
 - 1. der vorgeschlagene Bewerber oder die vorgeschlagene Bewerberin,
-- 2. allfällige andere Personen, die sich im betreffenden Ressort seit mindestens sechs Monaten in einer Eignungsausbildung nach den §§ 2b bis 2d des Vertragsbedienstetengesetzes 1948 befinden und der Aufnahmekommission bekanntgeben, daß sie auf die betreffende Planstelle aufgenommen werden wollen.
+- 2. allfällige andere Personen, die sich im betreffenden Ressort seit mindestens sechs Monaten in einem Verwaltungspraktikum nach Abschnitt Ia des Vertragsbedienstetengesetzes 1948 befinden und der Aufnahmekommission bekanntgeben, daß sie auf die betreffende Planstelle aufgenommen werden wollen.
 (4) Die Aufnahmekommission hat der für die Aufnahme zuständigen Dienststelle ein begründetes Gutachten zu übermitteln. Das Gutachten hat zu enthalten, ob der vorgeschlagene Bewerber oder die vorgeschlagene Bewerberin auf die Planstelle aufgenommen werden soll oder nicht. Im Gutachten kann gegebenenfalls auch angeführt werden, daß eine im Abs. 3 Z 2 angeführte Person für die Aufnahme auf die vorgesehene Planstelle besser geeignet ist.
 
 ## § 74
@@ -1023,7 +1024,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40032063","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 90","id":"NOR40048712","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
 
 **Inkrafttreten**
 § 90. (1) (Verfassungsbestimmung) § 7 Abs. 6, § 18 Abs. 3 und § 34 Abs. 1 treten mit 1. September 1991 in Kraft.
@@ -1056,7 +1057,10 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 - 20. § 5 Abs. 2a, § 22 Abs. 2 und § 22 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/1999 mit 1. Jänner 2000,
   - 21. a) § 3, § 20 Abs. 1, § 23 Abs. 3, § 41 Abs. 1, § 42 Abs. 2 und 3, § 44 Abs. 1 und § 49 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 mit 1. April 2000,
   - b) § 5 Abs. 1a, § 5 Abs. 2 erster Satz und § 7 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 mit 1. Jänner 2002.
-- 21. § 3 Z 5 lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2002 treten mit 1. Jänner 2003 in Kraft.
+- 22. § 3 Z 5 lit. d in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2002 treten mit 1. Jänner 2003 in Kraft,
+- 23. in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003
+  - a) § 3 Z 4, Z 6 lit. d und Z 8, § 20 Abs. 1, § 23 Abs. 3, § 41 Abs. 1, § 42 Abs. 2 und 3, § 44 Abs. 1 und § 49 Abs. 5 mit 1. Mai 2003,
+  - b) § 4a samt Überschrift, § 7 Abs. 2a und § 24 Z 1 mit 1. Jänner 2004.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem Tag seiner Kundmachung erlassen werden. Sie dürfen jedoch frühestens mit dem 1. Jänner 1990 in Kraft gesetzt werden.
 (4) Abweichend vom Abs. 2
 - 1. sind Aufnahmen als Ersatzkräfte gemäß § 24 Z 1 in der ab 1. September 1991 geltenden Fassung bereits ab 1. Juli 1991 zulässig,
