@@ -132,6 +132,20 @@ vor dem Tag des vorgesehenen Dienstantrittes zuzustellen, sofern dies mit dem Zw
 (4) Einrichtungen, die von einem Streik oder einer Aussperrung betroffen sind, dürfen keine Zivildienstpflichtigen zugewiesen werden.
 (5) Bei der Zuweisung ist darauf Bedacht zu nehmen, daß dadurch bestehende Arbeitsplätze nicht gefährdet werden oder Arbeitsuchenden das Finden geeigneter Arbeitsplätze nicht erschwert wird.
 
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR12062040","since":"1989-02-01","amended_by":"BGBl. Nr. 598/1988"} -->
+
+§ 8a. (1) Der Bundesminister für Inneres kann den Rechtsträger der Einrichtung (§ 4 Abs. 1) anweisen, seiner Einrichtung zugewiesene Zivildienstleistende (§ 8 Abs. 1) zur Erbringung von Dienstleistungen nach § 21 Abs. 1
+- 1. in der Einrichtung selbst heranzuziehen oder
+- 2. an eine vom Bundesminister für Inneres bestimmte andere Einrichtung abzustellen.
+§ 21 Abs. 1 ist sinngemäß anzuwenden. Die nach den Ziffern 1 und 2 geleisteten Dienste gelten als ordentlicher Zivildienst gemäß § 7 Abs. 2.
+(2) Bei Verfügungen nach Abs. 1 ist nach Maßgabe der den Einsatz bedingenden Voraussetzungen auf die Aufrechterhaltung des Dienstbetriebes der Einrichtung Bedacht zu nehmen.
+(3) In den Fällen des Abs. 1 hat der Rechtsträger der Einrichtung die Zivildienstleistenden entsprechend anzuweisen.
+(4) Der Zivildienstleistende ist verpflichtet, einer Anordnung nach Abs. 3 unverzüglich Folge zu leisten.
+(5) In den Fällen, in denen der Zivildienstleistende nicht bei der bisherigen Einrichtung Dienst verrichtet, gilt er als der Einrichtung zugewiesen, zu der er nach Abs. 1 Z 2 abgestellt worden ist.
+(6) Sofern ein Einsatz nach Abs. 1 über die bescheidmäßig verfügte Dauer des ordentlichen Zivildienstes (§ 8 Abs. 1) hinaus erforderlich wird, ist der weitere Einsatz vom Bundesminister für Inneres bescheidmäßig zu verfügen und gilt als außerordentlicher Zivildienst gemäß § 21 Abs. 1.
+(7) Der Landeshauptmann und die Bezirksverwaltungsbehörden haben bei der Vollziehung der Abs. 1 und 6 mitzuwirken.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12061623","since":"1986-12-24"} -->
 
