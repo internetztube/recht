@@ -573,11 +573,6 @@ Allgemeine Bestimmungen über die Erhebung der Abgaben.
 
 §150. Über das Ergebnis der Buch- und Betriebsprüfung ist ein schriftlicher Bericht zu erstatten. Die Abgabenbehörde hat dem Abgabepflichtigen eine Abschrift des Prüfungsberichtes zu übermitteln.
 
-## § 152
-<!-- {"label":"§ 152","id":"NOR12043926","since":"1973-01-01"} -->
-
-§152. (Anm.: Aufgehoben durch Art.IV Z1 BG, BGBl. Nr.224/1972).
-
 ## § 153
 <!-- {"label":"§ 153","id":"NOR12043927","since":"1962-01-01"} -->
 
