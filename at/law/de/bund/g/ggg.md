@@ -149,20 +149,18 @@ Wirksamkeit der Verfahrenshilfe
 (2) Die Gebührenfreiheit auf Grund der Verfahrenshilfe gilt nur für das Verfahren, für das sie bewilligt wurde, und für das Rechtsmittelverfahren. Auf das Exekutionsverfahren erstreckt sie sich nur dann, wenn zwischen dem Abschluß des Verfahrens und der Einleitung der Exekution nicht mehr als ein Jahr verstrichen ist. Die Gebührenfreiheit im Exekutionsverfahren gilt auch für die im Laufe und aus Anlaß des Exekutionsverfahrens sich ergebenden Streitigkeiten.
 
 ## Art. 1 § 10
-<!-- {"label":"Art. 1 § 10","id":"NOR12035835","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"Art. 1 § 10","id":"NOR12041043","since":"1999-10-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 Persönliche Gebührenfreiheit aus anderen Gründen
-§ 10. Von der Zahlung der Gerichts- und Justizverwaltungsgebühren sind befreit:
-- 1. der Bund, die öffentlich-rechtlichen Fonds, deren Abgang der Bund zu decken hat, und die im jeweiligen Bundesfinanzgesetz bezeichneten Monopol- und Bundesbetriebe;
-- 2. die übrigen Gebietskörperschaften (einschließlich der Sozialhilfeverbände) im Rahmen ihres öffentlich-rechtlichen Wirkungskreises;
-- 3. alle sonstigen Körperschaften, Vereinigungen und Personen, soweit ihnen durch Gesetz die Befreiung von den Gerichts(Justizverwaltungs)gebühren zukommt, sofern sie in der Eingabe, bei Aufnahme des Protokolls oder Vornahme einer sonstigen Amtshandlung die Gebührenfreiheit unter Hinweis auf die gesetzliche Grundlage in Anspruch nehmen; diese Gebührenfreiheit erstreckt sich nicht auf die Gebühren für Grundbuchsauszüge (Ergänzungen, Abschriften) nach Tarifpost 9 lit. c, auf die Abschriftgebühr nach Tarifpost 9 lit. d sowie auf die Gebühren für Firmenbuch- und Schiffsregisterauszüge (Ergänzungen, Abschriften) nach Tarifpost 10
-III.
-- 4. der Masseverwalter (Konkursmasse) und der Gläubigerausschuß, außer
-  - a) die Gebühren für Rechtsstreitigkeiten, sofern die Konkursmasse als Klägerin oder als Rechtsmittelwerberin auftritt;
-  - b) die Pauschalgebühren;
-- 5. der Ausgleichsverwalter und der Gläubigerbeirat, ausgenommen bei
-Rechtsstreitigkeiten, die im Anschluß an das Ausgleichsverfahren geführt werden;
-- 6. der Staatsanwalt, wenn er als Partei einschreitet.
+§ 10. (1) Der Bund, die öffentlich-rechtlichen Fonds, deren Abgang der Bund zu decken hat, die im jeweiligen Bundesfinanzgesetz bezeichneten Monopol- und Bundesbetriebe sowie die übrigen Gebietskörperschaften (einschließlich der Sozialhilfeverbände) im Rahmen ihres öffentlich-rechtlichen Wirkungskreises sind von der Zahlung der Gerichts- und Justizverwaltungsgebühren mit Ausnahme der Pauschalgebühren in zivilgerichtlichen Verfahren und Exekutionsverfahren (Tarifposten 1 bis 4), der Eintragungsgebühren für bücherliche Eintragungen im Rahmen eines Exekutionsverfahrens (Tarifpost 9 lit. b in Verbindung mit Anmerkung 3 zur Tarifpost 4) und der Eintragungsgebühren für Vormerkungen von Pfandrechten gemäß § 38 lit. c GBG 1955 (Tarifpost 9 lit. b Z 4 in Verbindung mit Anmerkung 9 zur Tarifpost 9) befreit.
+(2) Die in gesetzlichen Vorschriften vorgesehene Befreiung sonstiger Körperschaften, Vereinigungen und Personen von den Gerichts- und Justizverwaltungsgebühren tritt nur ein, wenn sie in der Eingabe, bei Aufnahme des Protokolls oder Vornahme einer sonstigen Amtshandlung unter Hinweis auf die gesetzliche Grundlage in Anspruch genommen wird. Soweit Staatsverträge nicht entgegenstehen, erstreckt sich die Gebührenfreiheit nicht auf die Gebühren für Grundbuchsauszüge (Ergänzungen, Abschriften) nach Tarifpost 9 lit. c, auf die Abschriftgebühr nach Tarifpost 9 lit. d sowie auf die Gebühren für Firmenbuch- und Schiffsregisterauszüge (Ergänzungen, Abschriften) nach Tarifpost 10 III.
+(3) Die in nicht auf Staatsverträgen beruhenden gesetzlichen Vorschriften vorgesehene Befreiung sonstiger Körperschaften, Vereinigungen und Personen (Abs. 2) von den Gerichts- und Justizverwaltungsgebühren erstreckt sich nicht auf die Pauschalgebühren in zivilgerichtlichen Verfahren und Exekutionsverfahren (Tarifposten 1 bis 4) und die Eintragungsgebühren für bücherliche Eintragungen im Rahmen eines Exekutionsverfahrens (Tarifpost 9 lit. b in Verbindung mit Anmerkung 3 zur Tarifpost 4).
+(4) Von der Zahlung der Gerichts- und Justizverwaltungsgebühren sind weiters befreit:
+- 1. der Masseverwalter (Konkursmasse) und der Gläubigerausschuß, dies mit Ausnahme
+  - a) der Gebühren für Rechtsstreitigkeiten, sofern die Konkursmasse als Klägerin oder Rechtsmittelwerberin auftritt, und
+  - b) der Pauschalgebühren;
+- 2. der Ausgleichsverwalter und der Gläubigerbeirat, ausgenommen bei Rechtsstreitigkeiten, die im Anschluß an das Ausgleichsverfahren geführt werden;
+- 3. der Staatsanwalt, wenn er als Partei einschreitet.
 
 ## Art. 1 § 11
 <!-- {"label":"Art. 1 § 11","id":"NOR12033547","since":"1985-01-01"} -->
@@ -302,12 +300,12 @@ außerstreitigen Verfahren
 (2) Zur Entrichtung der Pauschalgebühr sind die Erben verpflichtet; sie sind berechtigt, von Vermächtnisnehmern und Noterben den Ersatz der Gebühr, die auf das auszufolgende Vermögen entfällt, zu fordern, es sei denn, daß ihnen der Erblasser die Gebührenentrichtung auferlegt hat.
 
 ## Art. 1 § 25
-<!-- {"label":"Art. 1 § 25","id":"NOR12035106","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"Art. 1 § 25","id":"NOR12041044","since":"1999-10-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
-IV. Grundbuchsachen
-Zahlungspflicht für die Eintragungsgebühr
+**IV. Grundbuchsachen**
+**Zahlungspflicht für die Eintragungsgebühr**
 § 25. (1) Für die Eintragungsgebühr sind zahlungspflichtig:
-- a) derjenige, der den Antrag auf Eintragung (Hinterlegung, pfandweise Beschreibung, Einreihung) stellt, im Falle des § 38 lit. c GBG 1955 derjenige, gegen den sich die Eintragung richtet,
+- a) derjenige, der den Antrag auf Eintragung (Hinterlegung, pfandweise Beschreibung, Einreihung) stellt,
 - b) derjenige, dem die Eintragung zum Vorteil gereicht und
 - c) bei Eintragungen im Wege der Zwangsvollstreckung auch der Verpflichtete, soweit die Eintragungsgebühr nicht nach § 75 EO dem Gläubiger zur Last fällt.
 (2) Ist ein nach § 38 lit. c GBG 1955 vorgemerktes Pfandrecht nachträglich gelöscht worden, weil sich in der Folge auf Grund einer rechtskräftigen Entscheidung einer Behörde herausgestellt hat, daß die der Pfandrechtseintragung zugrunde liegende Forderung von Anfang an nicht bestanden hat, so erlischt die im Abs. 1 lit. a vorgesehene Zahlungspflicht. Bereits entrichtete Gerichtsgebühren sind zurückzuzahlen; bei teilweiser Löschung des nach § 38 lit. c GBG 1955 vorgemerkten Pfandrechtes sind entrichtete Gerichtsgebühren verhältnismäßig zurückzuzahlen.
@@ -398,7 +396,7 @@ Neufestsetzung von Gebühren und Bemessungsgrundlagen
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 5 Millionen Schilling sind bei der Neufestsetzung der Gebühren - zusätzlich zu den Änderungen nach Abs. 1 - jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR12039877","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR12041049","since":"1999-10-01","amended_by":"BGBl. I Nr. 106/1999"} -->
 
 F. EINBRINGUNG
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -829,37 +827,37 @@ Abschriften) angefangene
 Seite 50 S
 Anmerkungen
 Zu Z I lit. a:
-  - 1. Der Eingabengebühr nach Tarifpost 10 I lit. a unterliegen
-Anträge auf Eintragung in das Firmenbuch, sonstige verfahrenseinleitende Anträge auf Vornahme einer Amtshandlung des Firmenbuchgerichts sowie Rechtsmittel in Firmenbuchsachen.
-  - 2. Die Eingabengebühr ist nur einmal zu entrichten; dies gilt auch
+- 1. Der Eingabengebühr nach Tarifpost 10 I lit. a unterliegen
+Anträge auf Eintragung in das Firmenbuch, sonstige verfahrenseinleitende Anträge auf Vornahme einer Amtshandlung des Firmenbuchgerichts, Einreichungen gemäß §§ 277 bis 281 HGB sowie Rechtsmittel in Firmenbuchsachen.
+- 2. Die Eingabengebühr ist nur einmal zu entrichten; dies gilt auch
 dann, wenn die Eingabe mehrere Anträge enthält.
-  - 3. Die Eingabengebühr bestimmt sich nach der bei Einbringung der Eingabe bestehenden Rechtsform des Rechtsträgers.
-  - 4. Die Pflicht zur Entrichtung der Eingabengebühr wird vom Ausgang
+- 3. Die Eingabengebühr bestimmt sich nach der bei Einbringung der Eingabe bestehenden Rechtsform des Rechtsträgers.
+- 4. Die Pflicht zur Entrichtung der Eingabengebühr wird vom Ausgang
 des Verfahrens nicht berührt; dies gilt auch dann, wenn die Eingabe zu keiner Eintragung im Firmenbuch geführt hat.
-  - 5. Die Anregung auf Vornahme einer amtswegigen Löschung ist
+- 5. Die Anregung auf Vornahme einer amtswegigen Löschung ist
 gebührenfrei.
 Zu Z I lit. b und c:
-  - 6. Fallen Einschaltungskosten für Veröffentlichungen im Inland an,
+- 6. Fallen Einschaltungskosten für Veröffentlichungen im Inland an,
 so ist hiefür eine zusätzliche Gebühr in Höhe von 3 000 S zu entrichten; ist Gegenstand der Veröffentlichung nur die Änderung der Geschäftsanschrift oder nur die Einreichung des Jahresabschlusses, so ermäßigt sich diese Gebühr auf die Hälfte. Kosten, die durch Veröffentlichungen von Anzeigungen im Amtsblatt der Europäischen Gemeinschaften entstehen, sind vom Rechtsträger zu ersetzen.
-  - 7. Die Eintragungsgebühr nach Tarifpost 10 I lit. b und c ist bei
+- 7. Die Eintragungsgebühr nach Tarifpost 10 I lit. b und c ist bei
 Zutreffen mehrerer dort angeführter Tatbestände für jede einzelne der Eintragungen zu entrichten.
-  - 8. Bei Eintragungen mehrerer vertretungsberechtigter Personen und Funktionen ist für jede einzelne dieser Eintragungen die Eintragungsgebühr nach Tarifpost 10 I lit. c zu entrichten.
-  - 9. Wird die Eintragung vertretungsberechtigter Personen und Funktionen geändert oder gelöscht, so ist in den Fällen, in denen gleichzeitig die Neueintragung vertretungsberechtigter Personen und Funktionen erfolgt (Wechsel bei den vertretungsberechtigten Personen und Funktionen), sowohl für die Änderung und Löschung als auch für die Neueintragung die Eintragungsgebühr nach Tarifpost 10 I lit. c zu entrichten.
-  - 10. Die Eintragungsgebühr für die Neueintragung, Änderung oder
+- 8. Bei Eintragungen mehrerer vertretungsberechtigter Personen und Funktionen ist für jede einzelne dieser Eintragungen die Eintragungsgebühr nach Tarifpost 10 I lit. c zu entrichten.
+- 9. Wird die Eintragung vertretungsberechtigter Personen und Funktionen geändert oder gelöscht, so ist in den Fällen, in denen gleichzeitig die Neueintragung vertretungsberechtigter Personen und Funktionen erfolgt (Wechsel bei den vertretungsberechtigten Personen und Funktionen), sowohl für die Änderung und Löschung als auch für die Neueintragung die Eintragungsgebühr nach Tarifpost 10 I lit. c zu entrichten.
+- 10. Die Eintragungsgebühr für die Neueintragung, Änderung oder
 Löschung vertretungsberechtigter Personen und Funktionen ist auch dann für jede einzelne dieser Eintragungen zu entrichten, wenn sich die Vertretungsbefugnis auf mehrere Personen gemeinsam bezieht (Kollektivvertretung) oder wenn Gegenstand der Eintragung eine Änderung im Vertretungsrecht (Änderung von Kollektivvertretung auf Einzelvertretung oder umgekehrt) ist.
-  - 11. Die Eintragung von Namensänderungen ist von den Eintragungsgebühren befreit.
-  - 12. Eintragungen in das Firmenbuch, die sich auf Änderungen der Höhe der Einlage eines Kommanditisten beziehen, unterliegen der Eintragungsgebühr nach Tarifpost 10 I lit. c Z 9; wird bei mehreren Kommanditisten die Höhe der Einlage geändert, so ist für jede Änderung die Gebühr zu entrichten.
-  - 13. Ausländische Rechtsträger, die im Firmenbuch eingetragen
+- 11. Die Eintragung von Namensänderungen ist von den Eintragungsgebühren befreit.
+- 12. Eintragungen in das Firmenbuch, die sich auf Änderungen der Höhe der Einlage eines Kommanditisten beziehen, unterliegen der Eintragungsgebühr nach Tarifpost 10 I lit. c Z 9; wird bei mehreren Kommanditisten die Höhe der Einlage geändert, so ist für jede Änderung die Gebühr zu entrichten.
+- 13. Ausländische Rechtsträger, die im Firmenbuch eingetragen
 werden, weil sie im Inland eine Zweigniederlassung errichten, unterliegen der Gebührenpflicht nach Tarifpost 10 I lit. b und c.
-  - 14. Die Eintragung der Zweigniederlassung eines Rechtsträgers
+- 14. Die Eintragung der Zweigniederlassung eines Rechtsträgers
 unterliegt der Gebührenpflicht nach Tarifpost 10 I lit. b.
-  - 15. Im Fall der Löschung eines Rechtsträgers sind alle damit
+- 15. Im Fall der Löschung eines Rechtsträgers sind alle damit
 verbundenen Löschungen von den Eintragungsgebühren befreit.
 Zu Z II:
-  - 16. Anmerkung 7 zu Tarifpost 9 gilt sinngemäß, wenn Pfandrechte
+- 16. Anmerkung 7 zu Tarifpost 9 gilt sinngemäß, wenn Pfandrechte
 für dieselbe Forderung an mehreren Schiffen erworben werden.
 Zu Z III:
-  - 17. Für Firmenbuchauszüge, die nur mehr im Wege der
+- 17. Für Firmenbuchauszüge, die nur mehr im Wege der
 automationsunterstützten Datenverarbeitung hergestellt werden, ist der Gebührenbemessung das Format DIN A4 zugrunde zu legen. Hiebei ist nicht das Format des verwendeten Papiers, sondern der diesem Format entsprechende Umfang des Ausdrucks maßgeblich. Die Gebühren für Abfragen nach den §§ 33 ff. FBG bestimmt der Bundesminister für Justiz hinsichtlich Höhe, Art und Zeitpunkt der Entrichtung unter Bedachtnahme auf den entstehenden Sach- und Personalaufwand durch Verordnung.
 - 17a. Ausdrucke aus der durch das Bundesministerium für Justiz im Rahmen der Firmenbuchdatenbank geführten Liste der zugelassenen Revisoren gemäß § 13 Abs. 2 GenRevG 1997 unterliegen der Gebühr nach Tarifpost 10 III. Die Anmerkung 17 und die auf Grund dieser Anmerkung erlassene Verordnung gelten auch für diese Ausdrucke.
 - 18. Soweit Firmenbuchauszüge aus dem händisch geführten Firmenbuch
