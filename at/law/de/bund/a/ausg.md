@@ -63,7 +63,7 @@ Leitung von nachgeordneten Dienststellen
   - a) Sicherheitsdirektionen,
   - b) Bundespolizeidirektionen,
   - c) Landesgendarmeriekommanden,
-  - d) die Gendarmeriezentralschule,
+  - d) Bildungszentrum Traiskirchen,
   - e) das Bundesasylamt,
 - 7. im Bereich des Bundesministeriums für Justiz:
   - a) Justizanstalten,
