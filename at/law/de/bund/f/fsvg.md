@@ -116,6 +116,17 @@ sind von der Pflichtversicherung in der Pensionsversicherung nach § 2 auf Antra
 (3) Werden Beiträge nach den Abs. 1 und 2 nicht erstattet, so hat der zuständige Versicherungsträger nach dem Allgemeinen Sozialversicherungsgesetz diese Beiträge an die Sozialversicherungsanstalt der gewerblichen Wirtschaft bis zum 30. Juni 1982 abzuführen. Die abgeführten Beiträge gelten als Beiträge zur Höherversicherung im Rahmen der Bestimmungen des § 33 Abs. 7 des Gewerblichen Sozialversicherungsgesetzes.
 (4) Mit der Erstattung von Beiträgen nach den Abs. 1 und 2 verlieren die in der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz zurückgelegten Versicherungszeiten jegliche Wirksamkeit.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR12098459","since":"1991-12-28","amended_by":"BGBl. Nr. 680/1991"} -->
+
+**Abschnitt IV**
+**SCHLUSSBESTIMMUNGEN**
+**Wirksamkeitsbeginn**
+§ 21. (1) Dieses Bundesgesetz tritt am 1. Jänner 1979 in Kraft.
+(2) Die §§ 5, 6, 11 Z 1 und 20b in der Fassung des Bundesgesetzes BGBl. Nr. 680/1991 treten mit 1. Jänner 1992 in Kraft.
+(3) § 14 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 680/1991 tritt mit 1. April 1991 in Kraft.
+(4) Zur Vorbereitung der Durchführung können schon vor dem 1. Jänner 1979 von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an Maßnahmen getroffen, hiebei insbesondere Verordnungen nach § 2 Abs. 2 erlassen werden. Solche Verordnungen treten frühestens mit 1. Jänner 1979 in Kraft.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12098463","since":"1979-01-01"} -->
 
