@@ -259,7 +259,7 @@ Verkehr mit dem Ausland
 (3) § 9 in der Fassung des Bundesgesetzes BGBl. Nr. 550/1994 tritt mit 1. Jänner 1995 in Kraft.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR40040405","since":"2003-04-26","amended_by":"BGBl. I Nr. 17/2003"} -->
+<!-- {"label":"§ 17b","id":"NOR40053682","since":"2004-07-15","amended_by":"BGBl. I Nr. 73/2004"} -->
 
 § 17b. (1) § 1 Abs. 1, §§ 16 und 16a, § 17b Abs. 3 sowie im Teil 2 der Anlage zu § 2 der sechste und siebente Tatbestand in Z 1 und die Z 13 im Abschnitt A, die Anfügung der Tatbestände im Abschnitt B, die Z 9, die Ersetzung eines Begriffes in Z 17 und die Z 25 im Abschnitt C, die Überschrift, der Entfall der Z 6 und die Neubezeichnung der bisherigen Z 7 im Abschnitt F, Abschnitt H, die Neubezeichnungen der bisherigen Abschnitte H bis J, die Neubezeichnung des bisherigen Abschnittes K einschließlich der Überschrift und der Entfall der Z 3 bis 7 und Z 9 bis 12, die Neubezeichnung des bisherigen Abschnittes L einschließlich der Überschrift und der Z 2 dieses Abschnittes, die Neubezeichnung des bisherigen Abschnittes M, die Z 10 sowie die Neubezeichnung des bisherigen Abschnittes N einschließlich der Überschrift, der Anfügung in Z 2 und Z 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 treten mit 1. Jänner 1995 in Kraft.
 (2) Bescheide und Dienstgebererklärungen auf Grund des § 16 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 1105/1994 können bereits ab seiner Kundmachung erlassen oder abgegeben werden, sie dürfen jedoch frühestens mit 1. Jänner 1995 in Kraft gesetzt werden.
@@ -295,6 +295,7 @@ Verkehr mit dem Ausland
   - b) aus dem Bundesministerium für soziale Sicherheit und Generationen in das Bundesministerium für Gesundheit und Frauen
 übernommenen Bediensteten.
 - 6. Zuständigkeitsvorschriften in besonderen Bundesgesetzen gelten auch insofern als entsprechend geändert (§ 16a), als sie mit Abschnitt F Z 1 des Teiles 2 der Anlage zu § 2, in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2003, nicht übereinstimmen.
+(16) Abschnitt K Z 13 und Abschnitt L Z 1 des Teiles 2 der Anlage zu § 2 in der Fassung BGBl. I Nr. 73/2004 treten mit 1. September 2004 in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12011688","since":"1986-02-21"} -->
