@@ -194,6 +194,12 @@ Abgeordneten zum Europäischen Parlament
 Vollziehung
 § 19. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich der §§ 3, 12 Abs. 3 und 10 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich der §§ 4, 5 und 13 Abs. 7 und 18 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und hinsichtlich des § 15 im Einvernehmen mit dem Bundesminister für Finanzen, betraut. Die Vollziehung des § 16 Abs. 2 fällt bezüglich der Stempelgebühren in die Zuständigkeit des Bundesministers für Finanzen.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR40021130","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+
+In-Kraft-Treten
+§ 20. Die §§ 7 Abs. 4 und 12 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001, treten mit 1. Jänner 2002 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12015778","since":"1996-03-15"} -->
 

@@ -12,6 +12,11 @@ language_status: "official"
 
 # Volksbefragungsgesetz 1989
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR40021204","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+
+§ 1. Volksbefragungen auf Grund des Artikels 49b des Bundes-Verfassungsgesetzes in der Fassung von 1929 unterliegen dem in diesem Bundesgesetz geregelten Verfahren.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12012793","since":"1989-07-01"} -->
 
@@ -156,18 +161,11 @@ language_status: "official"
 (2) Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben und sonstigen Schriften sind von den Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
 (3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
-## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR12012792","since":"1989-07-01"} -->
+## § 21
+<!-- {"label":"§ 21","id":"NOR40021206","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
 
-**Artikel I**
-§ 1. Volksbefragungen auf Grund des Artikels 49b des Bundes-Verfassungsgesetzes in der Fassung von 1929 unterliegen dem in diesem Bundesgesetz geregelten Verfahren.
-
-## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12014524","since":"1993-05-01"} -->
-
-**Artikel II**
-(1) Dieses Bundesgesetz tritt mit 1. Juli 1989 in Kraft.
-(2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 19 im Einvernehmen mit dem Bundesminister für Finanzen betraut; die Vollziehung des § 20 fällt bezüglich der Stempelgebühren in die Zuständigkeit des Bundesministers für Finanzen.
+§ 21. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 19 im Einvernehmen mit dem Bundesminister für Finanzen betraut; die Vollziehung des § 20 fällt bezüglich der Stempelgebühren und der Bundesverwaltungsabgaben in die Zuständigkeit des Bundesministers für Finanzen.
+(2) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12014525","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->

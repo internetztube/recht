@@ -164,6 +164,11 @@ language_status: "official"
 
 § 20. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 5 im Einvernehmen mit dem Bundesminister für auswärtige Angelegenheiten und dem Bundesminister für Landesverteidigung und hinsichtlich der §§ 18 und 19 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR40021203","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+
+§ 21. § 9 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12014509","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
 
