@@ -98,7 +98,7 @@ Musikinstrumentenbau (Anlagen 1C und 1C.1.6)
 Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr. 224/1965 (Anm.: richtig: BGBl. Nr. 244/1965), zuletzt geändert durch das Bundesgesetz BGBl. Nr. 518/1993, wurden die Unterrichtsgegenstände der in den Anlagen enthaltenen Lehrpläne, soweit sie nicht schon in den Anlagen 1 bis 6 dieses Bundesgesetzes erfaßt sind, im Einvernehmen mit dem Bundeskanzler in die in der Rubrik „Lehrverpflichtungsgruppe“ der Stundentafel der Lehrpläne angeführten Lehrverpflichtungsgruppe eingereiht. Hinsichtlich jener Unterrichtsgegenstände, die bereits in den Anlagen 1 bis 6 des genannten Bundesgesetzes erfaßt sind, wird in der Stundentafel die Lehrverpflichtungsgruppe in Klammern gesetzt.
 
 ## Art. 3 § 1
-<!-- {"label":"Art. 3 § 1","id":"NOR12110852","since":"1995-09-01","amended_by":"BGBl. Nr. 664/1995"} -->
+<!-- {"label":"Art. 3 § 1","id":"NOR12111870","since":"1996-06-22","amended_by":"BGBl. Nr. 281/1996"} -->
 
 **Artikel III**
 § 1. (1) Diese Verordnung tritt mit Ausnahme der Lehrpläne für den Religionsunterricht für die 1. Klasse mit 1. September 1986, die
@@ -114,6 +114,7 @@ Zugleich tritt Artikel I § 2 außer Kraft.
 (3) § 1 und die Anlagen dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 664/1995 treten wie folgt in Kraft:
 - 1. Artikel I § 1 und die nicht in Z 2 genannten Anlagen treten (mit Ausnahme der Lehrpläne für den Religionsunterricht) mit 1. September 1995 in Kraft.
 - 2. Die Anlagen 1A.4.2, 1A.4.3, 1B.5.6, 1B.5.7, 1E, 2E, 3A.2.1, 3A.3.5, 4A, 4A.1.1, 4A.1.2, 4A.1.3, 2B.5.1, 2B.5.2, 2B.5.3 und 2B.5.4 treten (mit Ausnahme der Lehrpläne für den Religionsunterricht) beginnend mit 1. September 1995 klassen- bzw. semesterweise aufsteigend in Kraft.
+(4) Artikel I § 2 und die Anlagen 1A, 1A.1.2, 1A.1.3, 1A.6.1, 1A.6.2, 1A.6.3, 1A.6.4, 1A.6.5, 1A.6.6, 1A.6.7, 1B.2.1, 1B.5.1, 1B.5.2, 1B.5.3, 1B.5.4, 1B.5.5, 1C.1.1, 1C.1.2, 1C.1.3, 1C.1.4, 1C.1.5, 1C.1.6, 1C.1.7, 1C.1.8, 1C.1.9, 1C.2.1, 1C.2.2, 1C.2.3, 1C.2.4, 1C.2.5, 1C.2.6, 2C.1.1, B/1, B/2, B/3, B/4, B/5, B/6, B/7, B/8, B/9, B/10, B/11, B/12, B/13, B/14, B/15, B/16, B/17, B/18, B/19, B/23, B/24, B/25 und C/4 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 281/1996 treten mit 1. September 1996 in Kraft. Schulautonome Lehrplanbestimmungen und Verordnungen der Schulbehörden erster Instanz dürfen bereits vor dem 1. September 1996 erlassen werden, sind jedoch frühestens mit diesem Tag in Kraft zu setzen.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12110853","since":"1995-09-01","amended_by":"BGBl. Nr. 664/1995"} -->
