@@ -280,7 +280,7 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (3) Die Gebühren für die Zustellung der nach diesem Bundesgesetz gewährten Pflegegelder im Inland trägt der Bund bzw. der zuständige Unfallversicherungsträger.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12109805","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 22","id":"NOR12112341","since":"1997-01-01","amended_by":"BGBl. Nr. 758/1996"} -->
 
 **4. ABSCHNITT**
 **Entscheidungsträger**
@@ -379,7 +379,7 @@ Für Personen nach
 § 32. Die Entscheidungsträger und Gerichte sind ermächtigt, die auf Grund der im § 3 genannten Normen verarbeiteten Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Generalien, Versicherungsnummer, Art und Einschätzung der Gesundheitsschädigung, das sind Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes zu ermitteln und zu verarbeiten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR12110289","since":"1995-07-01","amended_by":"BGBl. Nr. 131/1995"} -->
+<!-- {"label":"§ 33","id":"NOR12112340","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
 
 **Mitwirkung**
 § 33. (1) Die Entscheidungsträger und die übrigen Träger der Sozialversicherung, die Bezirksverwaltungsbehörden und Ämter der Landesregierungen sind verpflichtet, auf Verlangen einander sowie den Gerichten die zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes erforderlichen Daten im Sinne des Datenschutzgesetzes betreffend Generalien der Anspruchsberechtigten oder Anspruchswerber, Versicherungsnummer, Zugehörigkeit zum anspruchsberechtigten Personenkreis (§ 3), Art und Einschätzung der Gesundheitsschädigung, das sind Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zu übermitteln.
@@ -400,7 +400,7 @@ Für Personen nach
 - 14. Datum und Art der Anträge
 - 15. Datum und Art der Erledigungen.
 (3) Die Gemeinden, die Abgabenbehörden des Bundes, die öffentlichen und privaten Krankenanstalten sowie die Krankenfürsorgeanstalten sind verpflichtet, auf begründetes Ersuchen der Entscheidungsträger oder der Gerichte im Ermittlungsverfahren zur Durchführung dieses Bundesgesetzes mitzuwirken, wenn dies im Interesse der Einfachheit, Zweckmäßigkeit und Kostenersparnis gelegen ist. Die Mitwirkungspflicht umfaßt auch die Übermittlung von Daten im Sinne des Abs. 1.
-(4) Sind in Angelegenheiten nach diesem Bundesgesetz die im § 22 Abs. 1 Z 4, 6, 7 und 8 genannten Entscheidungsträger zuständig, so obliegen die Mitwirkung an der Berechnung und Zahlbarstellung des Pflegegeldes sowie die Mitwirkung an der Durchführung von Verfahren nach diesem Bundesgesetz dem Bundesrechenamt. Dies gilt jedoch nicht, wenn das Pflegegeld zu Leistungen nach dem Landeslehrer-Dienstrechtsgesetz oder dem Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz bezogen wird.
+(4) Sind in Angelegenheiten nach diesem Bundesgesetz die im § 22 Abs. 1 Z 4, 6, 7 und 8 genannten Entscheidungsträger zuständig, so obliegen die Mitwirkung an der Berechnung und Zahlbarstellung des Pflegegeldes sowie die Mitwirkung an der Durchführung von Verfahren nach diesem Bundesgesetz der Bundesrechenzentrum GmbH. Dies gilt jedoch nicht, wenn das Pflegegeld zu Leistungen nach dem Landeslehrer-Dienstrechtsgesetz oder dem Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetz bezogen wird.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12107355","since":"1993-07-01","amended_by":"BGBl. Nr. 457/1993"} -->
