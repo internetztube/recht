@@ -149,12 +149,12 @@ bei Eintritt des Leistungsfalls hat der Leistungsberechtigte einen Anspruch auf 
 § 10. Wurde die Wertanpassung weder ausgeschlossen noch etwas anderes vereinbart, so sind Leistungen aus direkten Leistungszusagen vom Arbeitgeber jährlich mit dem Anpassungsfaktor gemäß § 108f des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, aufzuwerten. Diese Anpassung kann unterbleiben, wenn die wirtschaftliche Lage des Unternehmens eine Wertanpassung nicht erlaubt und in Betrieben, in denen ein zuständiger Betriebsrat besteht, eine Beratung mit diesem Betriebsrat erfolgt ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12076757","since":"1990-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR12081932","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
 
 **Wertpapierdeckung und Insolvenz**
 § 11. (1) Die Wertpapiere, die zur Deckung der Pensionsrückstellung gemäß § 14 Abs. 7 EStG 1988 unter Berücksichtigung des § 116 Abs. 4 Z 4 EStG 1988 vorgeschrieben sind, bilden im Konkurs des Arbeitgebers eine zur Konkursmasse gehörende Sondermasse (§ 48 Abs. 1 der Konkursordnung) für die Ansprüche der Anwartschafts- und Leistungsberechtigten aus einer direkten Leistungszusage. Die Ansprüche der Anwartschafts- und Leistungsberechtigten sind im Ausgleichsverfahren insoweit bevorrechtete Forderungen (§ 23 Abs. 1 der Ausgleichsordnung), als sie durch Wertpapiere, die zur Deckung der Pensionsrückstellung gemäß § 14 Abs. 7 EStG 1988 unter Berücksichtigung des § 116 Abs. 4 Z 4 EStG 1988 vorgeschrieben sind, gedeckt oder soweit darüber hinaus Wertpapiere für diese Zwecke tatsächlich vorhanden sind. Der Übergang der Ansprüche der Anwartschafts- und Leistungsberechtigten gemäß § 11 IESG auf den Insolvenz-Ausfallgeld-Fonds kann nicht zum Nachteil der Anwartschafts- und Leistungsberechtigten geltend gemacht werden.
 (2) Die Wertpapiere im Sinne des Abs. 1 sind außer zur Befriedigung der Ansprüche der Anwartschafts- und Leistungsberechtigten der Exekution entzogen.
-(3) Die Wertpapiere im Sinne des Abs. 1 sind bei einer inländischen Bank, die zum Betrieb des Effekten- und Depotgeschäftes berechtigt ist (§ 1 Abs. 2 Z 5 Kreditwesengesetz), zu verwahren.
+(3) Die Wertpapiere im Sinne des Abs. 1 sind bei einem inländischen Kreditinstitut, die zum Betrieb des Effekten- und Depotgeschäftes berechtigt ist (§ 1 Abs. 2 Z 5 Kreditwesengesetz), zu verwahren.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12076758","since":"1990-07-01"} -->
