@@ -51,7 +51,7 @@ language_status: "official"
 (3) Außer den Monatsbezügen gebührt dem Beamten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Beamter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienststand jedenfalls der Monat des Ausscheidens aus dem Dienststand.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40010615","since":"1999-08-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 4","id":"NOR40010616","since":"2000-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Kinderzulage
 § 4. (1) Eine Kinderzulage von 200 S monatlich gebührt - soweit im Abs. 3 nicht anderes bestimmt ist - für jedes der folgenden Kinder, für das Familienbeihilfe nach dem Familienlastenausgleichsgesetz, BGBl. Nr. 376/1967, bezogen wird:
@@ -114,7 +114,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt word
   - d) § 65c des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40020186","since":"2000-04-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 12","id":"NOR40020189","since":"2000-09-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
 **Vorrückungsstichtag**
 § 12. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
@@ -238,7 +238,7 @@ Ergänzungszulage aus Anlaß einer Überstellung
 (4) Ist jedoch in der neuen Verwendungsgruppe die Summe aus Gehalt und ruhegenußfähigen Zulagen unter Einschluß der Ergänzungszulage nach Abs. 3 und der im Abs. 3 Z 1 bis 4 genannten Zulagen höher als der sich aus den Abs. 1 und 2 ergebende Vergleichsbezug unter Einschluß allfälliger im Abs. 3 Z 1 bis 4 genannten Zulagen, so vermindert sich die Ergänzungszulage um den Differenzbetrag zwischen diesen beiden Vergleichsbezügen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40001749","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 13","id":"NOR40010653","since":"2000-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Kürzung und Entfall der Bezüge
 § 13. (1) Ist der Beamte suspendiert und sein Monatsbezug aus diesem Anlaß gekürzt worden, so wird die Kürzung endgültig, wenn
@@ -252,6 +252,7 @@ Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbeha
 - 1. für die Dauer eines Karenzurlaubes;
 - 2. wenn der Beamte eigenmächtig länger als drei Tage dem Dienst fernbleibt, ohne einen ausreichenden Entschuldigungsgrund nachzuweisen, für die Gesamtdauer der ungerechtfertigten Abwesenheit vom Dienst.
 (4) In den Fällen des Abs. 3 ist für jeden Kalendertag vom ersten Tag der ungerechtfertigten Abwesenheit bzw. des Karenzurlaubes bis zum Tag des Wiederantrittes des Dienstes ein Dreißigstel des Monatsbezuges abzuziehen. Umfaßt ein solcher Fall einen ganzen Kalendermonat, entfällt für den betreffenden Monat der Anspruch auf Monatsbezug. Bereits ausbezahlte, nicht gebührende Bezüge sind hereinzubringen.
+(4a) Ist jedoch im Fall des Abs. 3 Z 1 der Beamte nach Beendigung des Karenzurlaubs am Dienstantritt wegen Krankheit, Unfall oder anderer wichtiger seine Person betreffende Gründe, an denen ihn kein Verschulden trifft, verhindert, tritt an die Stelle des Tages des Wiederantritts des Dienstes der auf das Ende des Karenzurlaubs folgende Arbeitstag.
 (5) Eine dem Beamten unter anteiliger Kürzung der Bezüge gewährte Dienstfreistellung gemäß § 17 Abs. 1 BDG 1979 bewirkt eine Kürzung der Dienstbezüge, die dem prozentuellen Ausmaß der Dienststunden entspricht, die im betreffenden Kalenderjahr durch die Dienstfreistellung entfallen sollen, mindestens jedoch im Ausmaß von 25% dieser Dienstbezüge. Ausgenommen sind die Ansprüche nach der Reisegebührenvorschrift 1955, BGBl. Nr. 133. Abweichend vom § 6 wird diese Kürzung für den Zeitraum wirksam, für den dem Beamten die Dienstfreistellung gewährt wurde. Die Dienstbezüge eines Beamten, der Mitglied des Nationalrates, des Bundesrates oder eines Landtages ist und der weder dienstfrei noch außer Dienst gestellt ist, sind um 25% zu kürzen.
 (6) Überschreitet der Beamte im Durchrechnungszeitraum das festgelegte prozentuelle Ausmaß der Dienstfreistellung nach Abs. 5, erhöht sich das Ausmaß der Bezugskürzung für den Durchrechnungszeitraum entsprechend. Der Beamte hat die dadurch entstandenen Übergenüsse abweichend vom § 13a Abs. 1 in jedem Fall dem Bund zu ersetzen.
 (7) Unterschreitet der Beamte im Durchrechnungszeitraum das festgelegte prozentuelle Ausmaß der Dienstfreistellung nach Abs. 5, vermindert sich das Ausmaß der Bezugskürzung für den Durchrechnungszeitraum entsprechend, darf aber 25% der Dienstbezüge nicht unterschreiten. Die Differenz ist dem Beamten nachzuzahlen.
@@ -557,7 +558,7 @@ entstanden sind, deren Ursache zwingend in der früheren Auslandsverwendung lieg
 (13) Die Abs. 1 bis 10 und 12 sind auch auf den Beamten anzuwenden, der seinen Dienstort in einem österreichischen Zollausschlußgebiet hat.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40001773","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 22","id":"NOR40010673","since":"2000-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Pensionsbeitrag
 § 22. (1) Der Beamte hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenußfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
@@ -584,6 +585,7 @@ umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 bis 3 angeführten Geldleistun
 keinen Anspruch auf Bezüge hat, ist kein Pensionsbeitrag zu leisten.
 (11) Rechtmäßig entrichtete Pensionsbeiträge kann der Beamte nicht zurückfordern. Hat der Beamte für die Zeit eines Karenzurlaubes Pensionsbeiträge entrichtet und erhält der Bund für diese Zeit oder einen Teil dieser Zeit einen Überweisungsbetrag nach den sozialversicherungsrechtlichen Bestimmungen, so ist der Überweisungsbetrag auf die in Betracht kommenden Monate gleichmäßig aufzuteilen. Die entrichteten Pensionsbeiträge sind dem Beamten insoweit zu erstatten, als sie durch die Teile des Überweisungsbetrages gedeckt sind.
 (12) Während der Rahmenzeit nach § 213a oder § 213b BDG 1979 umfaßt die Bemessungsgrundlage die in Abs. 2 Z 1 und 2 angeführten Geldleistungen in derjenigen Höhe, wie sie sich aus § 13 Abs. 12 und 13 ergibt.
+(13) Die Zeit der Außerdienststellung gemäß Art. 147 Abs. 2 vierter Satz B-VG ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, nur dann zu berücksichtigen, wenn der Beamte dies innerhalb des ersten Jahres der Außerdienststellung beantragt. In diesem Fall hat er Pensionsbeiträge von den durch die Außerdienststellung entfallenden Monatsbezügen und Sonderzahlungen zu entrichten.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40010679","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
@@ -2713,7 +2715,7 @@ des für den letzten Monat des Dienstverhältnisses gebührenden Monatsbezuges.
 (5) Die gemäß Abs. 4 zurückzuerstattende Abfertigung ist von jener Dienstbehörde mit Bescheid festzustellen, die im Zeitpunkt des Ablaufs des befristeten Dienstverhältnisses der Militärperson auf Zeit zuständig gewesen ist. Der Anspruch auf Rückerstattung der Abfertigung verjährt nach drei Jahren ab der Aufnahme in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft. Die §§ 13a Abs. 2 und 13b Abs. 4 sind anzuwenden.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40001932","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 91","id":"NOR40010728","since":"2000-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 UNTERABSCHNITT C
 Gemeinsame Bestimmungen
@@ -2736,8 +2738,7 @@ M ZO 1 4 3 285 7 188 13 459 21 589
 5 7 552 13 267 23 687 32 271
 6 9 100 15 332 25 959 34 335
 ____________________________________________________________________
-1a 570 684 799 912
-1b 684 799 912 1 028
+1 684 799 912 1 028
 2 799 1 028 1 255 1 711
 M BO 2 3 1 940 2 738 3 993 7 987
 und 4 2 509 3 424 5 477 10 838
@@ -2889,7 +2890,7 @@ abzüglich einer allfälligen Ergänzungszulage nach § 94,
 (5) Der Bezug einer Verwendungszulage nach § 92 Abs. 4 in Verbindung mit § 92 Abs. 6 schließt eine Ergänzungszulage nach Abs. 2 Z 1 aus.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40010734","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 95","id":"NOR40010735","since":"2000-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Funktionsabgeltung
 § 95. (1) Einer Militärperson, die vorübergehend, aber an mindestens 29 aufeinanderfolgenden Kalendertagen auf einem gegenüber ihrer Funktionsgruppe um mindestens zwei Funktionsgruppen höher zugeordneten Arbeitsplatz verwendet wird gebührt eine nicht ruhegenußfähige Funktionsabgeltung. Als eine vorübergehende Verwendung gelten insbesondere Tätigkeiten, die vertretungsweise oder im Zuge einer provisorischen Betrauung oder einer Dienstzuteilung ausgeübt werden.
@@ -3448,10 +3449,11 @@ Fixgehälter
 aus dem Dienststand ausgeschieden ist.
 
 ## § 113c
-<!-- {"label":"§ 113c","id":"NOR12111239","since":"1996-08-01","amended_by":"BGBl. Nr. 392/1996"} -->
+<!-- {"label":"§ 113c","id":"NOR40010745","since":"2000-09-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Außerdienststellung
-§ 113c. Auf Zeiträume, die vor dem 1. August 1996 liegen und in denen ein Beamter wegen Ausübung eines Mandates im Nationalrat, im Bundesrat oder in einem Landtag gemäß § 17 Abs. 3 und 5 BDG 1979 in der bis zum Ablauf des 31. Juli 1996 geltenden Fassung außer Dienst gestellt war, sind die §§ 2 und 3 des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, so anzuwenden, als würde dieser Beamte für jeden Monat der Außerdienststellung anspruchsbegründende Nebengebühren in der Höhe beziehen, die jeweils einem Zwölftel der Nebengebührenwerte entspricht, welche für ihn für das letzte Jahr vor der Außerdienststellung festgehalten worden sind.
+§ 113c. (1) Auf Zeiträume, die vor dem 1. August 1996 liegen und in denen ein Beamter wegen Ausübung eines Mandates im Nationalrat, im Bundesrat oder in einem Landtag gemäß § 17 Abs. 3 und 5 BDG 1979 in der bis zum Ablauf des 31. Juli 1996 geltenden Fassung außer Dienst gestellt war, sind die §§ 2 und 3 des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, so anzuwenden, als würde dieser Beamte für jeden Monat der Außerdienststellung anspruchsbegründende Nebengebühren in der Höhe beziehen, die jeweils einem Zwölftel der Nebengebührenwerte entspricht, welche für ihn für das letzte Jahr vor der Außerdienststellung festgehalten worden sind.
+(2) Beamte, die am 1. September 2000 Mitglieder des Verfassungsgerichtshofes sind, können einen Antrag nach § 22 Abs. 13 nur bis 30. September 2001 stellen. Wird ein solcher Antrag nicht gestellt, ist die Zeit ab der Außerdienststellung nach Art. 147 Abs. 2 vierter Satz B-VG nicht für zeitabhängige Rechte zu berücksichtigen.
 
 ## § 113e
 <!-- {"label":"§ 113e","id":"NOR40010746","since":"1999-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
