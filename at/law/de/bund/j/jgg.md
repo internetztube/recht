@@ -141,20 +141,11 @@ language_status: "official"
 § 18. Das Gericht kann die Probezeit nach einem Schuldspruch unter Vorbehalt der Strafe, nach einer bedingten Strafnachsicht oder einer bedingten Entlassung aus einer wegen einer Jugendstraftat verhängten Freiheitsstrafe nach Ablauf von mindestens einem Jahr vorzeitig beenden und das Absehen vom Strafausspruch, die bedingte Strafnachsicht oder die bedingte Entlassung für endgültig erklären, wenn neue Tatsachen bekräftigen, daß der Verurteilte keine weiteren strafbaren Handlungen begehen werde. Vor der Beschlußfassung ist der Bewährungshelfer zu hören.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40016955","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
+<!-- {"label":"§ 23","id":"NOR40041477","since":"2003-07-01","amended_by":"BGBl. I Nr. 30/2003"} -->
 
 **VIERTER ABSCHNITT**
 **Zuständigkeit und Geschäftsverteilung**
-**Jugendgerichtshof Wien**
-§ 23. In Wien besteht ein selbständiger Jugendgerichtshof. Dieser Gerichtshof ist berufen:
-- 1. für die Sprengel der in Wien gelegenen Bezirksgerichte
-  - a) zur Ausübung der Vormundschafts- und Pflegschaftsgerichtsbarkeit über Minderjährige, bei denen aus einem bestimmten Anlaß eine Gefährdung der persönlichen Entwicklung zu besorgen ist;
-  - b) zur Ausübung der den Bezirksgerichten zustehenden Gerichtsbarkeit in Jugendstrafsachen;
-- 2. für den Sprengel des Landesgerichtes für Zivilrechtssachen Wien
-  - a) zur Ausübung der Gerichtsbarkeit zweiter Instanz in den unter
-Z 1 lit. a angeführten Verfahren;
-  - b) zur Ausübung der den Gerichtshöfen erster Instanz zustehenden Gerichtsbarkeit in Jugendstrafsachen.
-- 3. zur Ausübung der Aufgaben des Vollzugsgerichtes für das Gefangenenhaus des Jugendgerichtshofes Wien sowie für Freiheitsstrafen und vorbeugende Maßnahmen, auf die vom Jugendgerichtshof Wien erkannt worden ist und die in einer anderen im Sprengel des Landesgerichtes für Zivilrechtssachen Wien gelegenen Justizanstalt vollzogen werden.
+(Anm.: § 23 aufgehoben durch BGBl. I Nr. 30/2003)
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12034449","since":"1989-01-01"} -->
@@ -192,10 +183,10 @@ Dieses Gericht ist berufen:
 (2) Dem Geschworenengericht müssen mindestens zwei Geschworene, dem Schöffengericht muß mindestens ein Schöffe des Geschlechtes des Angeklagten angehören.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40016958","since":"2001-07-01","amended_by":"BGBl. I Nr. 19/2001"} -->
+<!-- {"label":"§ 29","id":"NOR40041478","since":"2003-07-01","amended_by":"BGBl. I Nr. 30/2003"} -->
 
 **Örtliche Zuständigkeit**
-§ 29. Für Jugendstrafsachen und für Strafsachen wegen Straftaten, die vor Vollendung des einundzwanzigsten Lebensjahres begangen worden sind, ist das Gericht örtlich zuständig, in dessen Sprengel der Beschuldigte zur Zeit der Einleitung des Verfahrens seinen gewöhnlichen Aufenthalt hat.
+§ 29. Für Jugendstrafsachen ist das Gericht örtlich zuständig, in dessen Sprengel der Beschuldigte zur Zeit der Einleitung des Verfahrens seinen gewöhnlichen Aufenthalt hat.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12034455","since":"1989-01-01"} -->
@@ -368,10 +359,10 @@ Verwahrungs- und Untersuchungshaft bei jugendlichen Beschuldigten
 - 5. in bezirksgerichtlichen Jugendstrafsachen dem Beschuldigten durch Übernahme der Verteidigung Beistand zu leisten.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12034473","since":"1989-01-01"} -->
+<!-- {"label":"§ 49","id":"NOR40041479","since":"2003-07-01","amended_by":"BGBl. I Nr. 30/2003"} -->
 
 **Organe der Jugendgerichtshilfe**
-§ 49. (1) Für den Sprengel des Jugendgerichtshofes Wien besteht die Wiener Jugendgerichtshilfe. Bei Bedarf können weitere besondere Dienststellen der Justiz für Jugendgerichtshilfe eingerichtet werden. Alle Dienststellen der Justiz für Jugendgerichtshilfe können neben den Aufgaben nach dem § 48 auch mit der Betreuung von Untersuchungshäftlingen und Strafgefangenen betraut werden.
+§ 49. (1) Für das Bundesland Wien besteht die Wiener Jugendgerichtshilfe. Bei Bedarf können weitere besondere Dienststellen der Justiz für Jugendgerichtshilfe eingerichtet werden. Alle Dienststellen der Justiz für Jugendgerichtshilfe können neben den Aufgaben nach dem § 48 auch mit der Betreuung von Untersuchungshäftlingen und Strafgefangenen betraut werden.
 (2) Sonst haben die in Jugendstrafsachen tätigen Gerichtshöfe erster Instanz mit den Behörden, Vereinen und sonstigen Stellen, die sich in ihrem Sprengel der Jugendwohlfahrt widmen, das Einvernehmen zu pflegen und eine Liste der zur Jugendgerichtshilfe geeigneten und bereiten Stellen anzulegen. Die in dieser Liste verzeichneten Stellen bilden die Jugendgerichtshilfe. Die Liste ist auch den Ämtern der Landesregierungen und den Landesschulbehörden mitzuteilen.
 
 ## § 50
