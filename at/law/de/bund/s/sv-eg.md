@@ -46,12 +46,6 @@ das Notarversicherungsgesetz 1972, BGBl. Nr. 66/1972, in der jeweils geltenden F
 **Schutz bestehender Rechte in der Krankenversicherung der Rentner**
 § 3. Führt die Anwendung des Art. 28 oder 28a der Verordnung dazu, daß ein Bezieher einer Rente nach den österreichischen Rechtsvorschriften, der im Gebiet eines anderen Staates wohnt, für den die Verordnung gilt, den ihm nach einem von Österreich geschlossenen Abkommen über Soziale Sicherheit eingeräumten Anspruch auf Leistungen bei Krankheit oder Mutterschaft verliert, so ist diese Person für die Anwendung der Verordnung weiterhin so zu behandeln, als bestünde für sie ein Anspruch auf Leistungen nach den österreichischen Rechtsvorschriften, solange sie im Gebiet dieses anderen Staates wohnt.
 
-## § 5
-<!-- {"label":"§ 5","id":"NOR40134505","since":"2012-01-01","amended_by":"BGBl. I Nr. 122/2011"} -->
-
-**Berechnung der Rente bei sich zeitlich deckenden Kindererziehungszeiten und ausländischen Versicherungszeiten**
-§ 5. Führt Art. 15 der Durchführungsverordnung dazu, daß Zeiten der Kindererziehung nach §§ 227a oder 228a ASVG, § 116a GSVG oder § 107a BSVG durch in einem anderen Staat, für den die Verordnung gilt, zurückgelegte Zeiten verdrängt werden, so ist der nach Art. 46 Abs. 2 Buchstabe a der Verordnung errechnete theoretische Betrag um jenen Betrag zu erhöhen, der nach den österreichischen Rechtsvorschriften bei Berücksichtigung dieser Kindererziehungszeiten für diese Zeiten gebühren würde.
-
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12108120","since":"1994-01-01"} -->
 
