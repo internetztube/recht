@@ -25,6 +25,25 @@ language_status: "official"
 (2) Die Mittel des Betriebsratsfonds dürfen nur zu den im § 1 Abs. 1 bezeichneten Zwecken verwendet werden.
 (3) Jede Errichtung eines Betriebsratsfonds ist vom Betriebsrat unverzüglich schriftlich der zuständigen Arbeiterkammer bekanntzugeben.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12097420","since":"1987-08-01","amended_by":"BGBl. Nr. 366/1987"} -->
+
+**Verwaltung und Vertretung des Betriebsratsfonds**
+§ 4. (1) Die Verwaltung des Betriebsratsfonds obliegt dem Betriebsrat.
+(2) Vertreter des Betriebsratsfonds ist der Vorsitzende des Betriebsrates, bei seiner Verhinderung sein Stellvertreter (§ 10 Abs. 4 und 5 der Betriebsrats-Geschäftsordnung 1974, BGBl. Nr. 355).
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12097421","since":"1987-08-01","amended_by":"BGBl. Nr. 366/1987"} -->
+
+§ 5. Soweit § 10 nicht anderes bestimmt, beschließt über Leistungen aus dem Betriebsratsfonds der Betriebsrat und sind Anweisungen zu Leistungen aus dem Betriebsratsfonds vom Vorsitzenden des Betriebsrates zu unterfertigen und vom Kassaverwalter gegenzuzeichnen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12097423","since":"1987-08-01","amended_by":"BGBl. Nr. 366/1987"} -->
+
+§ 7. (1) Der Vorsitzende des Betriebsrates und die Rechnungsprüfer sind berechtigt, jederzeit die Aufzeichnungen des Kassaverwalters sowie den Kassastand zu überprüfen.
+(2) Auf Verlangen des Betriebsrates oder der Rechnungsprüfer sowie bei jedem Wechsel in der Person des Kassaverwalters hat der Kassaverwalter unverzüglich einen Kassaabschluß zu machen.
+(3) Werden Mängel wahrgenommen, so sind unverzüglich geeignete Maßnahmen zu ihrer Beseitigung zu treffen. Erforderlichenfalls hat der Vorsitzende des Betriebsrates dem Kassaverwalter aufzutragen, sich bis zu einer Beschlußfassung durch den Betriebsrat der Fortführung der Geschäfte zu enthalten, die in der Verwahrung des Kassaverwalters befindlichen Barmittel an sich zu nehmen und den Betriebsrat, die Rechnungsprüfer (§ 21) sowie die zuständige Arbeiterkammer unverzüglich davon in Kenntnis zu setzen.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12097425","since":"1974-08-17"} -->
 
@@ -82,11 +101,30 @@ language_status: "official"
 (2) Erreicht keiner der Wahlvorschläge die Mehrheit, so ist unmittelbar anschließend ein zweiter Wahlgang durchzuführen. In diesem Wahlgang können Stimmen gültig nur für die beiden Wahlvorschläge abgegeben werden, die im ersten Wahlgang die meisten Stimmen erhalten haben. Als gewählt gilt jener Wahlvorschlag, der die meisten gültigen Stimmen erhalten hat. Bei Stimmengleichheit entscheidet das Los.
 (3) Wurden keine Wahlvorschläge eingebracht, so können Stimmen gültig für jeden in der Betriebs(Gruppen)versammlung stimmberechtigten Arbeitnehmer, der nicht Mitglied (Ersatzmitglied) des Betriebsrates ist (Wahlwerber), abgegeben werden. Für jeden Rechnungsprüfer (Stellvertreter) ist ein gesonderter Wahlgang durchzuführen. Als gewählt gilt jeweils jener Wahlwerber, der die Mehrheit der abgegebenen Stimmen erhalten hat. Im übrigen gilt Abs. 2 sinngemäß.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR12097443","since":"1987-08-01","amended_by":"BGBl. Nr. 366/1987"} -->
+
+§ 25. (1) Unmittelbar nach der Feststellung des Wahlergebnisses hat der Vorsitzende der Betriebs(Gruppen)versammlung die Gewählten von ihrer Wahl zu verständigen. Erklärt ein Gewählter nicht binnen drei Tagen, daß er die Wahl ablehnt, so gilt sie als angenommen.
+(2) Der Vorsitzende hat das Ergebnis der Wahl im Betrieb durch Anschlag an der Ankündigungstafel des Betriebsrates kundzumachen und dem Betriebsinhaber, den zuständigen freiwilligen Berufsvereinigungen der Arbeitnehmer sowie der zuständigen Arbeiterkammer schriftlich mitzuteilen.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR12097445","since":"1987-08-01","amended_by":"BGBl. Nr. 366/1987"} -->
+
+**Tätigkeitsdauer**
+§ 26. Die Tätigkeit der Rechnungsprüfer (Stellvertreter) dauert vier Jahre. Sie beginnt mit der Feststellung des Wahlergebnisses oder mit Ablauf der Tätigkeitsdauer der früheren Rechnungsprüfer (Stellvertreter), wenn die Wahl vor diesem Zeitpunkt erfolgte. Die Wiederwahl ist zulässig.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12097447","since":"1974-08-17"} -->
 
 **Enthebung der Rechnungsprüfer**
 § 28. Die Betriebs(Gruppen)versammlung kann mit einfacher Mehrheit der abgegebenen Stimmen die Enthebung der Rechnungsprüfer (Stellvertreter) beschließen. Die Abstimmung ist geheim mittels Stimmzettels durchzuführen. Der Zählung der Stimmzettel ist ein Vertreter der Antragsteller beizuziehen.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12097449","since":"1987-08-01","amended_by":"BGBl. Nr. 366/1987"} -->
+
+§ 30. (1) Die Rechnungsprüfer haben die Ergebnisse ihrer Prüfungstätigkeit zum Gegenstand eines Berichtes an die nächste Betriebs(Gruppen)versammlung zu machen.
+(2) Die Rechnungsprüfer haben überdies den Betriebsrat von festgestellten Mängeln der Buch- oder Geschäftsführung unverzüglich schriftlich in Kenntnis zu setzen und Vorschläge für deren Beseitigung zu erstatten; erforderlichenfalls sind die festgestellten Mängel auch der zuständigen Arbeiterkammer schriftlich bekanntzugeben.
+(3) Festgestellte Mängel, die eine sofortige Untersuchung oder Beseitigung erfordern, sind dem Vorsitzenden des Betriebsrates (Stellvertreter) unverzüglich mündlich bekanntzugeben.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12097450","since":"1974-08-17"} -->
@@ -107,6 +145,13 @@ language_status: "official"
 § 33. (1) Der Revisor hat sich gegenüber dem Betriebsrat mit einem von der zuständigen Arbeiterkammer ausgestellten Ausweis und einem schriftlichen Auftrag zu legitimieren, aus dem die Befugnis zur Revision des Betriebsratsfonds hervorgeht.
 (2) Im übrigen gilt § 31 sinngemäß mit der Maßgabe, daß auch die Rechnungsprüfer zur Auskunftserteilung verpflichtet sind.
 
+## § 36
+<!-- {"label":"§ 36","id":"NOR12097455","since":"1987-08-01","amended_by":"BGBl. Nr. 366/1987"} -->
+
+§ 36. (1) Der Revisor hat das Ergebnis der Revision (Revisionsbericht) unverzüglich dem Betriebsrat und den Rechnungsprüfern schriftlich mitzuteilen. Im übrigen gilt § 30 Abs. 2 und 3 sinngemäß.
+(2) Der Betriebsrat hat den Revisionsbericht unverzüglich in einer Sitzung zu beraten und zum Gegenstand eines Berichtes an die nächste Betriebs(Gruppen)versammlung zu machen.
+(3) Der Revisor ist berechtigt, an dieser Betriebsratssitzung und dieser Betriebs(Gruppen)versammlung mit beratender Stimme teilzunehmen. Der Termin und Ort der Betriebsratssitzung und der Betriebs(Gruppen)versammlung sind der zuständigen Arbeiterkammer rechtzeitig bekanntzugeben.
+
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12097456","since":"1974-08-17"} -->
 
@@ -116,6 +161,21 @@ language_status: "official"
 <!-- {"label":"§ 39","id":"NOR12097458","since":"1974-08-17"} -->
 
 § 39. Der Betriebsinhaber hat die Zentralbetriebsratsumlage von der einbehaltenen Betriebsratsumlage in Abzug zu bringen und bei jeder Lohn- oder Gehaltsauszahlung (Überweisung) an den Zentralbetriebsratsfonds abzuführen. § 2 zweiter Satz gilt sinngemäß.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12097459","since":"1987-08-01","amended_by":"BGBl. Nr. 366/1987"} -->
+
+**Zentralbetriebsratsfonds**
+§ 40. (1) Die Eingänge aus der Zentralbetriebsratsumlage sowie sonstige für die im § 38 Abs. 1 bezeichneten Zwecke bestimmte Vermögenschaften bilden den mit Rechtspersönlichkeit ausgestatteten Zentralbetriebsratsfonds.
+(2) Die Mittel des Zentralbetriebsratsfonds dürfen nur zu den im § 38 Abs. 1 bezeichneten Zwecken verwendet werden.
+(3) Jede Errichtung eines Zentralbetriebsratsfonds ist vom Zentralbetriebsrat unverzüglich schriftlich der zuständigen Arbeiterkammer bekanntzugeben.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12097460","since":"1987-08-01","amended_by":"BGBl. Nr. 366/1987"} -->
+
+**Verwaltung und Vertretung des Zentralbetriebsratsfonds**
+§ 41. (1) Die Verwaltung des Zentralbetriebsratsfonds obliegt dem Zentralbetriebsrat. Die §§ 5 bis 9 gelten sinngemäß. § 10 gilt mit der Maßgabe sinngemäß, daß mit der vertretungsweisen Verwaltung auch jeder im Unternehmen bestellte Betriebsrat betraut werden kann.
+(2) Vertreter des Zentralbetriebsratsfonds ist der Vorsitzende des Zentralbetriebsrates, bei seiner Verhinderung sein Stellvertreter.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12097462","since":"1976-01-14","amended_by":"BGBl. Nr. 11/1976"} -->
@@ -128,3 +188,11 @@ language_status: "official"
 
 **Revision**
 § 44. Auf die Revision der Gebarung des Zentralbetriebsratsfonds sind die Bestimmungen des 5. Abschnittes sinngemäß anzuwenden.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12097464","since":"1987-08-01","amended_by":"BGBl. Nr. 366/1987"} -->
+
+**7. ABSCHNITT**
+**Gemeinsame Bestimmungen**
+**Bezeichnung weiblicher Funktionäre von Organen der Arbeitnehmerschaft**
+§ 45. Wird eine Frau in die Funktion des Vorsitzenden eines in dieser Verordnung genannten Organes der Arbeitnehmerschaft gewählt, so trägt sie die Bezeichnung „Vorsitzende“.
