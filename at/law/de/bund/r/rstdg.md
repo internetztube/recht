@@ -829,11 +829,8 @@ zumindest zehn ganze Richterplanstellen
 systemisiert sind, und Vorsteher des
 Exekutionsgerichtes Wien,
 b) Vizepräsidenten eines Gerichtshofes erster
-Instanz, die dauernd im erheblichen Ausmaß
-Justizverwaltungsaufgaben wahrnehmen,
-c) Vizepräsidenten eines Oberlandesgerichtes,
-die dauernd im erheblichen Ausmaß
-Justizverwaltungsaufgaben wahrnehmen ..... 12,40
+Instanz,
+c) Vizepräsidenten eines Oberlandesgerichtes 12,40
 3. a) Vorsteher eines Bezirksgerichtes, bei dem
 zumindest 20 ganze Richterplanstellen
 systemisiert sind, ausgenommen der
