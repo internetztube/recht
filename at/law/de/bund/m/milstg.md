@@ -350,13 +350,6 @@ Schluß- und Übergangsbestimmungen
 Inkrafttreten
 § 39. § 2 Z 1 und 2, § 5, § 6 Abs. 1, § 7, § 9, § 10 Abs. 2, § 11 Abs. 2 und § 38 Abs. 1 bis 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 
-## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12059553","since":"1971-01-01"} -->
-
-Artikel I
-- 1. - 7. (Anm.: Änderung des Strafgesetzes 1945, A.Slg. Nr. 2/1945)
-- 8. Der Anhang zum Allgemeinen Strafgesetz vom 27. Mai 1852, RGBl. Nr. 117 (Sonderbestimmungen für Soldaten), wird aufgehoben. Bis zur Erlassung eines Bundesgesetzes über den militärischen Waffengebrauch gilt § 577 des Strafgesetzes als Bestandteil dieses Bundesgesetzes weiter.
-
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12059554","since":"1971-01-01"} -->
 
