@@ -1,0 +1,27 @@
+---
+title: "Meldung der Dauer des Präsenz- oder Ausbildungsdienstes"
+short: "Meldung der Dauer des Präsenz- oder Ausbildungsdienstes"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 247/1998"
+source_id: "10009127"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Meldung der Dauer des Präsenz- oder Ausbildungsdienstes
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12115757","since":"1998-07-30"} -->
+
+§ 1. Das Bundesministerium für Landesverteidigung hat auf automationsunterstütztem Wege nach Maßgabe der technischen Möglichkeiten in Abstimmung mit dem Hauptverband der österreichischen Sozialversicherungsträger diesem folgende Daten betreffend die im § 8 Abs. 1 Z 1 lit. c ASVG genannten Personen zu übermitteln:
+- 1. die Vor- und Familiennamen, den Wohnsitz, soweit dieser im Inland liegt unter Angabe des Bundeslandes, sowie das Geburtsdatum,
+- 2. die Versicherungsnummer gemäß § 31 Abs. 4 Z 1 ASVG, sofern sie dem Bundesministerium für Landesverteidigung bekannt ist,
+- 3. die Art sowie den Beginn und das (voraussichtliche) Ende des Präsenz- oder Ausbildungsdienstes und
+- 4. die Adresse und die Telefonnummer der zur Beantwortung von Rückfragen des Sozialversicherungsträgers jeweils zuständigen Militärbehörde.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12115758","since":"1998-07-30"} -->
+
+§ 2. Die Übermittlung der im § 1 genannten Daten hat unverzüglich nach dem Beginn des jeweiligen Präsenz- oder Ausbildungsdienstes zu erfolgen. Änderungen dieser Daten sind unverzüglich nach deren Bekanntwerden zu übermitteln.
