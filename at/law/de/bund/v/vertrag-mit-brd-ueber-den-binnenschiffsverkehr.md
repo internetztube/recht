@@ -25,10 +25,10 @@ language_status: "official"
 (5) Die Schiffe einschließlich ihres mitgeführten Zugehörs dürfen im Rahmen der Genehmigung gemäß Abs. 1 ohne Ausstellung eines Vormerkscheines und ohne Leistung einer Sicherheit verwendet werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12151331","since":"1988-11-23"} -->
+<!-- {"label":"§ 2","id":"NOR40026749","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
-Strafbestimmung
-§ 2. Wer ohne Genehmigung gemäß § 1 Abs. 1 Kabotage betreibt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 100 000 S zu bestrafen.
+**Strafbestimmung**
+§ 2. Wer ohne Genehmigung gemäß § 1 Abs. 1 Kabotage betreibt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 7 267 Euro zu bestrafen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12151332","since":"1988-11-23"} -->

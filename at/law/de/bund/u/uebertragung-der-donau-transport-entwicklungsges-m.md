@@ -13,9 +13,9 @@ language_status: "official"
 # Übertragung der Donau Transport Entwicklungsges.m.b.H. an den Bund
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40013772","since":"2000-12-30"} -->
+<!-- {"label":"§ 1","id":"NOR40026714","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
-§ 1. Der Bundesminister für Verkehr, Innovation und Technologie wird ermächtigt, die Anteilsrechte an der Donau Transport Entwicklungsgesellschaft m.b.H. für den Bund zum Preis von 5 240 805,25 S zu erwerben.
+§ 1. Der Bundesminister für Verkehr, Innovation und Technologie wird ermächtigt, die Anteilsrechte an der Donau Transport Entwicklungsgesellschaft m.b.H. für den Bund zum Preis von 380 864 Euro zu erwerben.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40013774","since":"2000-12-30"} -->
