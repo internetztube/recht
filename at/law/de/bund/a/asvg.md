@@ -1102,6 +1102,21 @@ für 1997: 49 S)
 § 57. (1) Für die Dauer einer durch Krankheit hervorgerufenen gemeldeten Arbeitsunfähigkeit oder eines Anspruches auf Wochengeld sind allgemeine Beiträge nur zu entrichten, wenn und solange der (die) Versicherte während einer solchen Zeit Entgelt im Sinne des § 49 fortbezieht.
 (2) Für Versicherte ohne Entgelt, die nach § 138 Abs. 2 vom Anspruch auf Krankengeld ausgeschlossen sind, sind die allgemeinen Beiträge auch für die Dauer einer durch Krankheit hervorgerufenen Arbeitsunfähigkeit weiter zu entrichten.
 
+## § 58
+<!-- {"label":"§ 58","id":"NOR12115854","since":"1997-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+
+**Fälligkeit und Einzahlung der Beiträge.**
+§ 58. (1) Die allgemeinen Beiträge sind am letzten Tag des Kalendermonates fällig, in den das Ende des Beitragszeitraumes fällt, sofern die Beiträge nicht gemäß Abs. 4 vom Träger der Krankenversicherung dem Beitragsschuldner vorgeschrieben werden. Die gemäß Abs. 4 vorgeschriebenen Beiträge sind mit Ablauf des zweiten Werktages nach der Aufgabe der Beitragsvorschreibung zur Post bzw. mit dem Zeitpunkt der Zustellung durch Organe des Trägers der Krankenversicherung fällig. Die Satzung kann, sofern sie einen anderen als den im § 44 Abs. 2 erster Satz bezeichneten Beitragszeitraum bestimmt und für den Fall, daß durch Vereinbarung mit dem Dienstgeber ein abweichender Beitragszeitraum festgelegt wird, vorsehen, daß die Beiträge am letzten Tag des Beitragszeitraumes fällig werden. Die Fälligkeit der Sonderbeiträge wird durch die Satzung des Versicherungsträgers geregelt.
+(2) Die auf den Versicherten und den Dienstgeber, bei Heimarbeitern auf den Auftraggeber entfallenden Beiträge schuldet der Dienstgeber (Auftraggeber). Er hat diese Beiträge auf seine Gefahr und Kosten zur Gänze einzuzahlen. Die den Heimarbeitern gleichgestellten Personen (§ 4 Abs. 1 Z 7) schulden die Beiträge selbst und haben die Beiträge auf ihre Gefahr und Kosten ebenfalls zur Gänze selbst einzuzahlen.
+(3) Abweichend von Abs. 2 schulden
+- 1. der Auftraggeber (Dienstgeber, Gebietskörperschaft),
+- 2. der Auftragnehmer (Dienstnehmer)
+gemäß § 4 Abs. 4 und 5 für Beitragsnachzahlungen, die auf Grund unwahrer Auskünfte gemäß § 43 Abs. 2 zu entrichten sind, die jeweils auf sie entfallenden Beitragsteile. Sie haben die jeweiligen Beitragsteile auf eigene Gefahr und Kosten einzuzahlen.
+(4) Der Beitragsschuldner hat die Beiträge an den zuständigen Träger der Krankenversicherung unaufgefordert einzuzahlen, sofern die Beiträge nicht von diesem dem Beitragsschuldner vorgeschrieben werden. Der Träger der Krankenversicherung kann die Beiträge in den Fällen vorschreiben, in denen dies zur Erleichterung der Beitragseinzahlung zweckmäßig erscheint. Für die in der Unfall- und Pensionsversicherung Teilversicherten, für die nur in der Pensionsversicherung Teilversicherten und für die nur in der Unfallversicherung gemäß § 7 Z 3 lit. a Teilversicherten sind die Beiträge an den Träger der Krankenversicherung bzw. an den Träger der Pensionsversicherung einzuzahlen, bei dem die Meldungen gemäß § 33 Abs. 2 bzw. § 37a zu erstatten sind.
+(5) Bei der Berechnung der auf die Versicherten und deren Dienstgeber entfallenden Beiträge kann der Versicherungsträger aus Gründen der Verwaltungsvereinfachung allgemein Beträge unter fünf Groschen unberücksichtigt lassen; Beträge von fünf oder mehr Groschen können als zehn Groschen gerechnet werden.
+(6) Der Träger der Krankenversicherung, bei dem nach Abs. 4 die Beiträge einzuzahlen sind, ist ausschließlich berufen, die Beitragsforderung rechtlich geltend zu machen. Soweit ein Versicherungsträger Beiträge für andere Rechtsträger (Bund, Fonds, Interessenvertretungen, andere Versicherungsträger ua.) einhebt, wird er auch dann als deren Vertreter tätig, wenn er alle Beitragsforderungen in einem Betrag geltend macht. Dies gilt auch für die Einhebung von Zuschlägen, Nebengebühren usw. sowie im Verfahren vor Gerichten und Verwaltungsbehörden. Forderungen aus der Einhebung von Krankenscheingebühren (§§ 135 Abs. 3, 153 Abs. 4) gelten in diesem Zusammenhang als Beitragsforderungen.
+(7) Die Fälligkeit und die Einzahlung der Beiträge für die nur in der Unfallversicherung Teilversicherten mit Ausnahme der gemäß § 7 Z 3 lit. a Teilversicherten werden unter Bedachtnahme auf die besonderen Verhältnisse der in Betracht kommenden Versichertengruppen in der Satzung des Versicherungsträgers geregelt.
+
 ## § 58a
 <!-- {"label":"§ 58a","id":"NOR12093510","since":"1988-07-01"} -->
 
@@ -2424,6 +2439,31 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 § 145. (1) Der Erkrankte ist, wenn Anstaltspflege gemäß § 144 gewährt wird, in eine landesfondsfinanzierte Krankenanstalt einzuweisen. Hiebei sind Wünsche des Erkrankten insoweit zu berücksichtigen, als die Art der Krankheit es zuläßt und dadurch kein Mehraufwand für den Versicherungsträger eintritt.
 (2) In Fällen, in denen mit der Aufnahme in die Anstaltspflege bis zur Einweisung durch den Versicherungsträger ohne Gefahr für den Erkrankten nicht zugewartet werden konnte, ist die Aufnahme in eine landesfondsfinanzierte Krankenanstalt der Einweisung durch den Versicherungsträger gleichzuhalten, sofern die übrigen Voraussetzungen für den Anspruch auf Anstaltspflege gegeben sind. Die Krankenanstalt zeigt dem Versicherungsträger die Aufnahme binnen acht Tagen an.
 
+## § 148
+<!-- {"label":"§ 148","id":"NOR12115875","since":"1997-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+
+**Beziehungen zu den Krankenanstalten, die über Landesfonds finanziert werden**
+§ 148. (Grundsatzbestimmung) Die Beziehungen der Versicherungsträger zu den Rechtsträgern von Krankenanstalten, die über Landesfonds nach Art. 2 der Vereinbarung gemäß Art. 15a B-VG über die Reform des Gesundheitswesens und der Krankenanstaltenfinanzierung für die Jahre 1997 bis 2000 finanziert werden, sind gemäß Art. 12 Abs. 1 Z 1 B-VG nach folgenden Grundsätzen zu regeln:
+- 1. Die Krankenanstalten sind verpflichtet, die gemäß § 145 eingewiesenen Erkrankten in die allgemeine Gebührenklasse aufzunehmen.
+- 2. Die den Krankenanstalten gemäß § 27b des Krankenanstaltengesetzes gebührenden Zahlungen sind zur Gänze von den Landesfonds zu entrichten.
+- 3. Alle Leistungen der Krankenanstalten, insbesondere im stationären, halbstationären, tagesklinischen und ambulanten Bereich einschließlich der aus dem medizinischen Fortschritt resultierenden Leistungen, sind mit den folgenden Zahlungen abgegolten:
+  - a) LKF-Gebührenersätze der Landesfonds gemäß § 27b Abs. 2 KAG,
+  - b) Zahlungen der Landesfonds gemäß § 27b Abs. 3 KAG,
+  - c) Kostenbeiträge nach § 27a KAG,
+  - d) Ausgleichszahlungen gemäß § 27b Abs. 4 KAG.
+Ausgenommen davon sind Leistungen im Rahmen der Mutter-Kind-Paß-Untersuchungen, im Einvernehmen zwischen dem Hauptverband und den betroffenen Ländern ausgenommene Leistungen (Art. 11 der Vereinbarung gemäß Art. 15a B-VG über die Reform des Gesundheitswesens und der Krankenanstaltenfinanzierung für die Jahre 1997 bis 2000) und die im § 27 Abs. 2 des Krankenanstaltengesetzes angeführten Leistungen.
+- 4. Der Kostenbeitrag gemäß § 447f Abs. 6 ist von der Krankenanstalt für Rechnung des Landesfonds einzuheben.
+- 5. Die Versicherungsträger haben ohne Einschaltung des Landesfonds folgende Rechte gegenüber dem Rechtsträger der Krankenanstalt:
+  - a) das Recht auf Einsichtnahme in alle den Krankheitsfall betreffenden Unterlagen der Krankenanstalt (zB Krankengeschichte, Röntgenaufnahmen, Befunde);
+  - b) das Recht, Kopien dieser Unterlagen zu erhalten (§ 10 Abs. 1 Z 4 des Krankenanstaltengesetzes);
+  - c) das Recht, den Patienten durch einen beauftragten Facharzt in der Krankenanstalt im Einvernehmen mit dieser untersuchen zu lassen;
+  - d) das Recht, Ausfertigungen aller Unterlagen zu erhalten, auf Grund derer Zahlungen eines Landesfonds oder einer anderen Stelle für Leistungen einer Krankenanstalt abgerechnet werden (insbesondere Aufnahmeanzeige und Entlassungsanzeige samt Diagnosen, Versichertenzuständigkeitserklärung, Verrechnungsdaten); dieses Recht umfaßt auch die entsprechenden Statistiken; ferner das Recht auf Übermittlung von Daten der Leistungserbringung an den Patienten auf der Basis des LKF/LDF-Systems; diese Rechte können jedoch nur dann gegenüber einer Krankenanstalt geltend gemacht werden, wenn diese Unterlagen bzw. Daten nicht in angemessener Frist vom Landesfonds zur Verfügung gestellt werden.
+- 6. Die Länder haben Vorsorge zu treffen, daß der gesamte Datenaustausch zwischen Krankenanstalten und Versicherungsträgern spätestens ab 1. Jänner 1998 elektronisch vorzunehmen ist, wobei die Datensatzaufbauten und Codeverzeichnisse bundesweit einheitlich zu gestalten sind.
+- 7. Die Versicherungsträger haben das Recht auf laufende Information über die festgelegten vorläufigen und endgültigen Punktewerte durch den Landesfonds.
+- 8. Bei der Leistungsabrechnung gegenüber den Krankenanstalten und in Verfahren vor Gerichten und Verwaltungsbehörden, welche die Verrechnung von Zahlungen gemäß § 27b KAG gegenüber den Rechtsträgern der Krankenanstalten betreffen, gilt der jeweilige Landesfonds als Versicherungsträger. Der Landesfonds kann jedoch Handlungen, welche den Aufwand der Versicherungsträger erhöhen würden, rechtsgültig nur im Einvernehmen mit dem Hauptverband vornehmen. Dieses Einvernehmen kann rechtsgültig nur schriftlich hergestellt werden.
+- 9. Wenn Leistungen gemäß Z 3 gewährt werden, hat der Rechtsträger der Krankenanstalt oder der Landesfonds gegenüber dem Versicherten, Patienten oder den für ihn unterhaltspflichtigen Personen hieraus keinen Anspruch auf Gegenleistungen; ausgenommen hievon sind nur der Kostenbeitrag gemäß § 27a KAG und der Kostenbeitrag gemäß § 447f Abs. 6.
+- 10. Die Beziehungen der Versicherungsträger zu den Krankenanstalten werden durch privatrechtliche Verträge geregelt. Ansprüche auf Zahlungen können durch diese Verträge nicht rechtsgültig begründet werden, sofern es sich nicht um Leistungen nach Z 3 zweiter Satz handelt. Die Verträge sind zwischen dem Hauptverband im Einvernehmen mit den in Betracht kommenden Versicherungsträgern einerseits und dem Rechtsträger der Krankenanstalt andererseits im Einvernehmen mit dem zuständigen Landesfonds abzuschließen. Diese Verträge sind nur dann gültig, wenn sie schriftlich abgeschlossen wurden.
+
 ## § 149
 <!-- {"label":"§ 149","id":"NOR12093633","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
 
@@ -2433,6 +2473,16 @@ in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verha
 (3) Die Höhe der Verpflegskosten (stationäre Pflege) und die Zahlungsbedingungen hiefür sind durch Verträge festzulegen, die für die Träger der Sozialversicherung durch den Hauptverband abzuschließen sind. Nicht umfaßt hievon sind die von einem Träger der Sozialversicherung eingerichteten Krankenanstalten.
 (4) Für die von der Allgemeinen Unfallversicherungsanstalt eingerichteten Krankenanstalten sind die Höhe der Verpflegskosten und die Zahlungsbedingungen hiefür durch einen Vertrag festzulegen. Dieser ist für die Träger der Krankenversicherung durch den Hauptverband mit der Allgemeinen Unfallversicherungsanstalt abzuschließen.
 (5) § 447f Abs. 6 ist mit der Maßgabe anzuwenden, daß der Kostenbeitrag an den Träger der Sozialversicherung zu leisten ist.
+
+## § 150
+<!-- {"label":"§ 150","id":"NOR12115877","since":"1997-01-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+
+**Pflegekostenzuschuß des Versicherungsträgers bei Anstaltspflege**
+§ 150. (1) War die Anstaltspflege notwendig und unaufschiebbar, so hat der Versicherungsträger dem Versicherten einen Pflegekostenzuschuß zu leisten, wenn
+- 1. für die Gewährung der Anstaltspflege durch den Versicherungsträger nicht Vorsorge getroffen werden kann, weil landesfondsfinanzierte Krankenanstalten nicht zur Verfügung stehen und Verträge gemäß § 149 nicht zustande kommen, oder
+- 2. der Erkrankte in einer Krankenanstalt, mit der keine vertragliche Regelung gemäß § 149 besteht, ohne Einweisung durch den Versicherungsträger untergebracht wurde.
+(2) Der Pflegekostenzuschuß ist in der Satzung des Versicherungsträgers in einem Ausmaß festzusetzen, das der Regelung in den Verträgen gemäß § 149 Abs. 3 entspricht. Kommen keine Verträge zustande, so ist das Ausmaß des Pflegekostenzuschusses unter Bedachtnahme auf die finanzielle Leistungsfähigkeit aller Krankenversicherungsträger sowie das wirtschaftliche Bedürfnis der Versicherten festzusetzen.
+(3) § 447f Abs. 6 ist mit der Maßgabe anzuwenden, daß der 10%ige Kostenbeitrag vom Pflegekostenzuschuß zu berechnen und vom Träger der Sozialversicherung einzubehalten ist.
 
 ## § 150a
 <!-- {"label":"§ 150a","id":"NOR12093635","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
