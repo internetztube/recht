@@ -200,7 +200,7 @@ Mitgliedsbeiträge
 (3) Ebenso sind Ersatzansprüche des Dienstnehmers wegen einer vom Dienstgeber verschuldeten vorzeitigen Auflösung des Dienstverhältnisses einschließlich einer allfälligen Abfertigung sowie Ersatzansprüche wegen einer vom Dienstgeber verschuldeten Verzögerung des Dienstantrittes nur gegen den Dienstgeber geltend zu machen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40026033","since":"2002-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40049791","since":"2002-06-01","amended_by":"BGBl. I Nr. 5/2004"} -->
 
 Anspruch auf Anrechnung von Dienstzeiten
 § 19. (1) Den von der Gehaltskasse zu besoldenden Dienstnehmern sind ohne Ansuchen für die Vorrückung in höhere Bezüge anzurechnen:
@@ -216,10 +216,10 @@ Anspruch auf Anrechnung von Dienstzeiten
   - a) einer wissenschaftlichen, mit der pharmazeutischen Berufsausbildung zusammenhängenden Lehrtätigkeit an Instituten und Laboratorien der österreichischen Universitäten nach Abschluss des Doktoratstudiums im Höchstausmaß von fünf Jahren,
   - b) einer pharmazeutisch fachlichen Tätigkeit in behördlich autorisierten Untersuchungsanstalten, in der inländischen pharmazeutischen Industrie oder im inländischen pharmazeutischen Großhandel, bis zum Höchstausmaß von zwei Jahren,
   - c) einer Tätigkeit als Angestellter einer Standesvertretung der Apotheker oder des offiziellen Kundmachungsorgans der Gehaltskasse,
-- 5. Zeiten, während derer der Dienstnehmer - sofern er Bürger einer der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum ist - in einem Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum als angestellter Apotheker in einer öffentlichen Apotheke oder Anstaltsapotheke beschäftigt war,
-- 6. Zeiten einer Berufsbetätigung als Apotheker in öffentlichen Apotheken oder in Anstaltsapotheken außerhalb des Geltungsbereiches des Abkommens über den Europäischen Wirtschaftsraum für Staatsangehörige der Staaten, die Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, sowie Zeiten einer Berufstätigkeit als Apotheker in öffentlichen Apotheken oder in Anstaltsapotheken außerhalb Österreichs für Staatsangehörige von Staaten, die nicht Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sind, jeweils bis zum Höchstausmaß von zwei Jahren,
+- 5. Zeiten, während derer der Dienstnehmer - sofern er Bürger einer der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft ist - in einem Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum oder in der Schweiz als angestellter Apotheker in einer öffentlichen Apotheke oder Anstaltsapotheke beschäftigt war,
+- 6. Zeiten einer Berufstätigkeit als Apotheker in öffentlichen Apotheken oder in Anstaltsapotheken außerhalb des Geltungsbereichs des Abkommens über den Europäischen Wirtschaftsraum und der Schweiz für Staatsangehörige der Staaten, die Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum sind, oder für Staatsangehörige der Schweizerischen Eidgenossenschaft, sowie Zeiten einer Berufstätigkeit als Apotheker in öffentlichen Apotheken oder in Anstaltsapotheken außerhalb Österreichs für Staatsangehörige von Staaten, die nicht Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, oder nicht Staatsangehörige der Schweizerischen Eidgenossenschaft sind, jeweils bis zum Höchstausmaß von zwei Jahren,
 - 7. Zeiten der Ableistung der Wehrpflicht gemäß dem Wehrgesetz 1990, BGBl. Nr. 305, oder des Zivildienstes gemäß dem Zivildienstgesetz 1986, BGBl. Nr. 679.
-(3) Bei den Anrechnungsgründen der Abs. 1 und Abs. 2 Z 1 bis 4 sowie 6 und 7 sind für Bürger der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum die entsprechenden Zeiten in diesen Mitgliedstaaten den jeweiligen österreichischen Zeiten gleichzuhalten.
+(3) Bei den Anrechnungsgründen der Abs. 1 und Abs. 2 Z 1 bis 4 sowie 6 und 7 sind für Bürger der Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum und der Schweizerischen Eidgenossenschaft die entsprechenden Zeiten in diesen Mitgliedstaaten den jeweiligen österreichischen Zeiten gleichzuhalten.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40026034","since":"2002-01-01"} -->
