@@ -110,7 +110,7 @@ b) Zwangsstrafen
 § 12. Die den Verwaltungsbehörden in den Verwaltungsvorschriften eingeräumten besonderen Zwangsbefugnisse bleiben unberührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12063189","since":"1991-02-01"} -->
+<!-- {"label":"§ 13","id":"NOR12065018","since":"1995-07-22","amended_by":"BGBl. Nr. 472/1995"} -->
 
-§ 13. (1) Gegenstandslos (Art. IV der Kundmachung).
+§ 13. (1) § 7 zweiter Satz in der Fassung des Bundesgesetzes BGBl. Nr. 472/1995 tritt mit 1. Juli 1995 in Kraft.
 (2) Mit der Vollziehung ist der Bundeskanzler betraut.
