@@ -345,7 +345,7 @@ E. FEHLBETRÄGE UND HAFTUNG
 (4) Der Kostenbeamte kann von der Vorschreibung des Mehrbetrages nach Abs. 1 absehen, wenn dem Zahlungspflichtigen nicht zugemutet werden konnte, mit der Überreichung des Schriftsatzes bis zur Entscheidung über seinen in der Folge abgewiesenen Antrag auf Bewilligung der Verfahrenshilfe (§ 64 Abs. 1 Z 1 lit. a ZPO) zuzuwarten, und dieser Antrag bei Würdigung der Umstände des Einzelfalles - insbesondere im Hinblick auf den Inhalt des vorgelegten Vermögensbekenntnisses (§ 66 Abs. 1 ZPO) - nicht von vornherein als unberechtigt anzusehen war.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR12035109","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR12035110","since":"1990-01-01","amended_by":"BGBl. Nr. 654/1989"} -->
 
 F. EINBRINGUNG
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes 1962.
@@ -424,7 +424,7 @@ I I Streitwert
 I I zuzüglich 10 000 S
 I I
 Anmerkungen
-- 1. Der Pauschalgebühr nach Tarifpost 3 unterliegen Revisionsverfahren und Verfahren über Rekurse nach § 519 Abs. 1 Z 3
+- 1. Der Pauschalgebühr nach Tarifpost 3 unterliegen Revisionsverfahren und Verfahren über Rekurse nach § 519 Abs. 1 Z 2
 ZPO.
 - 2. Die Pauschalgebühr nach Tarifpost 3 ist ohne Rücksicht darauf zu entrichten, ob es sich um ein ordentliches oder außerordentliches Rechtsmittel handelt. Die Gebührenpflicht wird vom Ausgang des Verfahrens nicht berührt; dies gilt auch dann, wenn über das Rechtsmittel nicht entschieden wird. Nur in den Fällen, in denen eine außerordentliche Revision verworfen (zurückgewiesen) wird, weil die Entscheidung nicht von der Lösung einer Rechtsfrage des materiellen Rechts oder des Verfahrensrechts abhängt, der zur Wahrung der Rechtseinheit, Rechtssicherheit oder Rechtsentwicklung erhebliche Bedeutung zukommt, ermäßigt sich die Gebühr auf die Hälfte; bereits entrichtete Mehrbeträge sind zurückzuzahlen.
 - 3. Neben den Pauschalgebühren nach Tarifpost 3 sind in Verfahren dritter Instanz keine weiteren Gerichtsgebühren zu entrichten.
