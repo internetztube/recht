@@ -58,10 +58,10 @@ Auf dem Decrete ist die Bestätigung über die erfolgte Beeidigung beizusetzen.
 Der Legalisator hat vor seiner Beeidigung die Genehmigung seines Amtssiegels durch den Präsidenten des Gerichtshofes erster Instanz zu erwirken. Zu diesem Behufe hat derselbe die erforderliche Anzahl von Exemplaren des Siegelabdruckes mit beigefügter Unterschrift, welch letztere seinen Vor- und Zunamen und seine Eigenschaft als Legalisator in Grundbuchssachen enthalten muss, dem Präsidenten des Gerichtshofes erster Instanz vorzulegen. Ein Exemplar des Siegelabdruckes bleibt bei dem Gerichtshofpräsidenten zurück, je eines wird den sämmtlichen Grundbuchsgerichten des betreffenden Gerichtshofsprengels mitgetheilt und eines dem Oberlandesgerichte vorgelegt.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR12022749","since":"1898-05-24"} -->
+<!-- {"label":"§ 107","id":"NOR40020327","since":"1996-01-01","amended_by":"BGBl. Nr. 504/1994"} -->
 
-§ 107.
-Dem Präsidenten des Gerichtshofes erster Instanz liegt ob, die erfolgte Bestellung eines Legalisators, dessen Wohnsitz und Amtsgebiet, sowie den Tag des Beginnens der Wirksamkeit desselben im Amtsblatte zum "Boten für Tirol und Vorarlberg" (rücksichtlich der Gerichtshofsprengel Innsbruck und Bozen) oder in der Zeitschrift "La Patria" (rücksichtlich der Gerichtshofssprengel Trient und Rovereto), ferner durch Anschlag an der Amtstafel des Bezirksgerichtes, in dessen Sprengel der Legalisator seinen ordentlichen Wohnsitz hat, kundzumachen und außerdem die ortsübliche Verlautbarung im Amtsgebiete des Legalisators zu veranlassen.
+**§ 107.**
+Dem Präsidenten des Gerichtshofes erster Instanz liegt ob, die erfolgte Bestellung eines Legalisators, dessen Wohnsitz und Amtsgebiet, sowie den Tag des Beginnens der Wirksamkeit desselben im Amtsblatte zum “Boten für Tirol und Vorarlberg” (rücksichtlich der Gerichtshofsprengel Innsbruck und Bozen) oder in der Zeitschrift “La Patria” (rücksichtlich der Gerichtshofssprengel Trient und Rovereto), ferner durch Anschlag an der Amtstafel des Bezirksgerichtes, in dessen Sprengel der Legalisator seinen Hauptwohnsitz hat, kundzumachen und außerdem die ortsübliche Verlautbarung im Amtsgebiete des Legalisators zu veranlassen.
 In gleicher Weise ist für die öffentliche Kundmachung zu sorgen, wenn die Wirksamkeit des Legalisators aufhört.
 Das Oberlandesgericht hat von drei zu drei Jahren eine Liste aller gemäß Art. X G.-A.-R.-G. zur Legalisierung in Grundbuchssachen berufenen Personen mit Angabe von Namen, Beschäftigung und Wohnsitz derselben, sowie der ihnen zugewiesenen Amtsgebiete in den genannten Zeitschriften kundzumachen und je eine Ausfertigung der Liste allen Grundbuchsgerichten in Tirol mitzutheilen.
 Die Grundbuchsgerichte sind verpflichtet, in diesen Listen die jeweils vorfallenden Aenderungen, soweit sie ihnen durch die öffentlichen Kundmachungen bekannt werden, durchzuführen.
@@ -81,10 +81,10 @@ Das Legalisierungsregister wird dem Legalisator auf seine Kosten, mit den Seiten
 Der Legalisator darf sich keines anderen Legalisierungsregisters bedienen und darf ein neues erst benützen, wenn das alte vollgeschrieben ist. Das Register ist deutlich zu führen und soll von einer Geschäftszahl zur anderen kein Raum für eine ganze Zeile leer bleiben. In die Spalten 6 und 7 ist, wenn sie zutreffen, ein Kopfstrich (Anm.: Zeichen nicht darstellbar) einzusetzen; falls eine Spalte nicht zutrifft, ist ein wagrechter Strich über dieselbe zu ziehen.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR12022752","since":"1898-05-24"} -->
+<!-- {"label":"§ 110","id":"NOR40020328","since":"1996-01-01","amended_by":"BGBl. Nr. 504/1994"} -->
 
-§ 110.
-Der Vorsteher des Bezirksgerichtes, in dessen Sprengel der Legalisator seinen ordentlichen Wohnsitz hat, ist berufen, von Zeit zu Zeit in das Legalisierungsregister Einsicht zu nehmen, um sich von dessen ordnungsmäßiger Führung und von einer entsprechenden Geschäftsgebarung des Legalisators Ueberzeugung zu verschaffen.
+**§ 110.**
+Der Vorsteher des Bezirksgerichtes, in dessen Sprengel der Legalisator seinen Hauptwohnsitz hat, ist berufen, von Zeit zu Zeit in das Legalisierungsregister Einsicht zu nehmen, um sich von dessen ordnungsmäßiger Führung und von einer entsprechenden Geschäftsgebarung des Legalisators Ueberzeugung zu verschaffen.
 
 ## § 111
 <!-- {"label":"§ 111","id":"NOR12022753","since":"1898-05-24"} -->
