@@ -944,19 +944,22 @@ Anwendungsbereich
 (4) Der Besetzung einer freien Planstelle eines Vertragslehrers hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren ist § 203 Abs. 2 bis 6 BDG 1979 anzuwenden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12104877","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
+<!-- {"label":"§ 38","id":"NOR12110780","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Dienstvertrag
 § 38. (1) Der Vertragslehrer gilt als vollbeschäftigt (§ 4 Abs. 2 lit. e), wenn seine Wochenstundenanzahl das Ausmaß der Lehrverpflichtung erreicht, die für seine Fachgruppe oder für die seiner Entlohnungsgruppe entsprechende Verwendungsgruppe der im öffentlich-rechtlichen Dienstverhältnis stehenden Lehrer jeweils festgesetzt ist. Bei Vertragslehrern, die als Erzieher verwendet werden, ist das Ausmaß der ihrer Tätigkeit entsprechenden Wochenstundenanzahl eines Lehrers im Dienstvertrag festzulegen. Für diese Festlegung ist § 10 BLVG, BGBl. Nr. 244/1965 anzuwenden.
 (2) Das Dienstverhältnis gilt auch dann auf bestimmte Zeit eingegangen (§ 4 Abs. 3), wenn es von vornherein auf Unterrichtsperioden (Schuljahr, Semester, Trimester und dergleichen) abgestellt ist.
-(3) Wird der Vertragslehrer nur zur Vertretung oder für eine vorübergehende Verwendung aufgenommen, so findet die Bestimmung des § 4 Abs. 4 auf das Dienstverhältnis keine Anwendung.
+(3) (Anm.: aufgehoben durch BGBl. Nr. 522/1995)
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12103462","since":"1988-07-01","amended_by":"BGBl. Nr. 289/1988"} -->
+<!-- {"label":"§ 39","id":"NOR12110782","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
-Einreihung in Entlohnungsschemas
-§ 39. (1) Die Vertragslehrer sind, sofern im Abs. 2 nicht anderes bestimmt ist, in das Entlohnungsschema I L einzureihen.
-(2) Vertragslehrer, die nur zur Vertretung oder sonst für eine vorübergehende Verwendung aufgenommen werden (§ 38 Abs. 3), sind in das Entlohnungsschema II L einzureihen. Ebenso sind Vertragslehrer an Volks-, Haupt- und Sonderschulen, an Polytechnischen Lehrgängen, an Berufsschulen und an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, die nicht für eine dauernde Beschäftigung mit mehr als zehn Wochenstunden aufgenommen werden, in das Entlohnungsschema II L einzureihen.
+**Einreihung in das Entlohnungsschema I L**
+§39. (1) Die Vertragslehrer sind, sofern im §42b nicht anderes bestimmt ist, in das Entlohnungsschema I L einzureihen.
+(2) Im Dienstvertrag ist die Anzahl der Werteinheiten (Stunden)
+- 1. der gesicherten Verwendung und
+- 2. der nicht gesicherten Verwendung getrennt festzulegen.
+(3) Bei Vertragslehrern mit einer Gesamtverwendungsdauer im Lehrberuf an einer im §26 Abs.2 Z1 lit.b angeführten Einrichtung im Ausmaß von weniger als sieben Jahren können die Stunden der nicht gesicherten Verwendung vom Dienstgeber ohne Zustimmung des Dienstnehmers in Wegfall gebracht werden, wobei sich das Monatsentgelt entsprechend ändert.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12108709","since":"1994-01-01","amended_by":"BGBl. Nr. 389/1994"} -->
@@ -1075,6 +1078,69 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 
 § 42a. § 64a des Gehaltsgesetzes ist auf Lehrer an Volksschulen und Religionslehrer an Volksschulen des Entlohnungsschemas I L der Entlohnungsgruppe l 2a 2 mit der Maßgabe anzuwenden, daß an die Stelle der angeführten Verwendungsgruppen die gemäß § 40 Abs. 2 entsprechenden Entlohnungsgruppen treten.
 
+## § 42b
+<!-- {"label":"§ 42b","id":"NOR12110784","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+
+Einreihung in das Entlohnungsschema II L
+§ 42b. (1) Eine Einreihung in das Entlohnungsschema II L ist für Vertragslehrer vorgesehen, die ausschließlich in nicht gesicherter Verwendung stehen. Ebenso sind Vertragslehrer an Volks-, Haupt- und Sonderschulen, an Polytechnischen Lehrgängen und an Berufsschulen, die nicht für eine dauernde Beschäftigung mit mehr als zehn Wochenstunden aufgenommen werden, in das Entlohnungsschema II L einzureihen.
+(2) Als nicht gesicherte Verwendung gelten
+- 1. Verwendung zur Vertretung einer konkret bestellten Person (konkret bestellter Personen),
+- 2. Verwendung im Rahmen eines Schulversuches, wenn dessen Änderung oder Wegfall zu einem Entfall von Werteinheiten oder zum Entfall von Stunden eines bestimmten Unterrichtsgegenstandes führen kann,
+- 3. Verwendung in Gegenständen, die an einer Schule im Rahmen ihrer Schulautonomie geschaffen wurden,
+- 4. Verwendung in Freigegenständen und unverbindlichen Übungen,
+- 5. Verwendung in der Nachmittagsbetreuung,
+- 6. Verwendung in der Lehrerreserve,
+- 7. sonstige Verwendung, die als solche aus wichtigen organisatorischen Gründen nur für einen von vornherein begrenzten Zeitraum vorgesehen ist.
+(3) In den Fällen des Abs. 1 erster Satz ist im Dienstvertrag anzugeben, für welche der im Abs. 2 angeführten Verwendungen das Dienstverhältnis eingegangen wird.
+(4) § 4 Abs. 4 ist auf Vertragslehrer des Entlohnungsschemas II L nicht anzuwenden.
+
+## § 42c
+<!-- {"label":"§ 42c","id":"NOR12110785","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+
+Vertretung
+§ 42c. (1) Eine Vertretung gemäß § 42b Abs. 2 Z 1 liegt vor, wenn die vertretene Person
+- 1. zur Gänze abwesend oder deren Lehrverpflichtung herabgesetzt oder ermäßigt ist oder diese Person eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG ausübt oder
+- 2. einen Teil oder alle der ursprünglich für sie in Betracht gekommenen Stunden nicht unterrichtet, weil sie ihrerseits eine Vertretung nach Z 1 oder eine Vertretung übernommen hat, die durch einen solchen Vertretungsfall oder mehrere solcher Vertretungsfälle erforderlich geworden ist.
+(2) Abs. 1 Z 2 gilt auch für den Fall, daß eine Vertretung über mehrere Zwischenvertreter erfolgt, setzt aber in allen Fällen voraus, daß die Vertretung letztlich auf einen Vertretungsfall nach Abs. 1 Z 1 an derselben Schule zurückzuführen ist.
+(3) Im Fall des § 42b Abs. 2 Z 1 hat der Dienstvertrag den Namen der vertretenen Person (die Namen der vertretenen Personen) zu enthalten.
+
+## § 42d
+<!-- {"label":"§ 42d","id":"NOR12110786","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+
+**Dauer des Dienstverhältnisses im Entlohnungsschema II L**
+§ 42d. (1) Dienstverträge für Unterrichtstätigkeiten, die vor dem 1. Februar des betreffenden Unterrichtsjahres beginnen und mit dem Unterrichtsjahr enden, haben als Ende des Dienstverhältnisses an Stelle des Endes des Unterrichtsjahres das Ende des betreffenden Schuljahres vorzusehen.
+(2) Abs. 1 gilt nicht für eine Vertretung gemäß § 42b Abs. 2 Z 1, wenn anzunehmen ist, daß der Anlaß für die Vertretung während der Hauptferien entfällt und ein Dienstverhältnis für eine andere Verwendung ab dem Beginn des anschließenden Unterrichtsjahres nicht vorgesehen ist.
+
+## § 42e
+<!-- {"label":"§ 42e","id":"NOR12110787","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+
+Gesamtverwendungsdauer im Entlohnungsschema II L für Lehrer in nicht
+gesicherter Verwendung
+§ 42e. (1) Die Zeiträume einer Verwendung als Vertragslehrer des Entlohnungsschemas II L an einer im § 26 Abs. 2 Z 1 lit. b angeführten Einrichtung oder mehrerer solcher Verwendungen beim selben Dienstgeber dürfen für einen Vertragslehrer insgesamt sieben Jahre nicht übersteigen.
+(2) Abs. 1 ist auf Vertragslehrer des Entlohnungsschemas II L im Sinne des § 42b Abs. 1 letzter Satz nicht anzuwenden.
+
+## § 42f
+<!-- {"label":"§ 42f","id":"NOR12110788","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+
+Einrechnung in die Gesamtverwendungsdauer
+§ 42f. (1) In die im § 39 Abs. 3, im § 42e Abs. 1 und im § 47b angeführte Gesamtverwendungsdauer sind bis zum Höchstausmaß von insgesamt zwei Jahren einzurechnen:
+- 1. Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG,
+- 2. Zeiten eines Karenzurlaubes nach den §§ 15 bis 15b und 15d MSchG oder nach den §§ 2 bis 5 und 9 EKUG und
+- 3. Zeiten eines Präsenzdienstes oder eines Zivildienstes.
+(2) Voraussetzung für die Einrechnung in die Höchstdauer ist, daß der Vertragslehrer im letzten Unterrichtsjahr seiner Einreihung in das Entlohnungsschema II L mindestens während eines Semesters tatsächlich Unterricht erteilt hat.
+
+## § 42g
+<!-- {"label":"§ 42g","id":"NOR12110789","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+
+Einreihung von Vertragslehrern des Entlohnungsschemas II L in das
+Entlohnungsschema I L
+§ 42g. (1) Nach Ablauf der Gesamtverwendungsdauer nach § 42e Abs. 1 ist der Vertragslehrer in das Entlohnungsschema I L einzureihen wenn er
+- 1. innerhalb des Landesschulratsbereiches beschäftigt werden kann, wobei auf eine möglichst geringe Wegstrecke zum künftigen Dienstort Bedacht zu nehmen ist, und
+- 2. mit dieser Beschäftigung einverstanden ist und sie auch tatsächlich ausübt.
+(2) Eine Einreihung in das Entlohnungsschema I L vor Ablauf der Gesamtverwendungsdauer nach § 42e Abs. 1 ist zulässig.
+(3) Die Einreihung eines Vertragslehrers des Entlohnungsschemas II L in das Entlohnungsschema I L bedarf keiner Ausschreibung, wenn der Vertragslehrer bereits auf Grund eines Ausschreibungsverfahrens mit einer Tätigkeit im Entlohnungsschema II L betraut worden ist.
+(4) Stehen mehrere Vertragslehrer des Entlohnungsschemas II L gleichzeitig zur Einreihung in das Entlohnungsschema I L heran und können nicht alle verwendet werden, so sind zunächst jene in das Entlohnungsschema I L einzureihen, die die längere Verwendungsdauer als Lehrer aufweisen.
+
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12106635","since":"1993-02-01","amended_by":"BGBl. Nr. 873/1992"} -->
 
@@ -1180,21 +1246,25 @@ dem Ausmaß von drei Achtel ihrer Lehrverpflichtung als Erzieher
 verwendet werden, gebührt keine Erzieherzulage.
 
 ## § 44d
-<!-- {"label":"§ 44d","id":"NOR12101791","since":"1985-01-01","amended_by":"BGBl. Nr. 268/1985"} -->
+<!-- {"label":"§ 44d","id":"NOR12110790","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
-Auszahlung der Jahresentlohnung und der Dienstzulagen
-§ 44d. (1) Die Jahresentlohnung ist in gleich hohen Teilbeträgen als Monatsentgelt auszuzahlen. Wird die Zeit der Hauptferien von der Dauer des Dienstverhältnisses nicht erfaßt, so gebührt dem Vertragslehrer an Stelle dieses Monatsentgeltes ein Monatsentgelt, das sich ergeben hätte, wenn für jeden Monat der Unterrichtserteilung ein Zehntel der Jahresentlohnung ausgezahlt worden wäre.
-(2) Abs. 1 gilt bei der Anwendung des § 8a Abs. 1 zweiter Satz für die Berechnung des monatlichen Teilbetrages der Dienstzulagen sinngemäß.
+**Auszahlung der Jahresentlohnung und der Zulagen**
+§44d. (1) Die Jahresentlohnung ist in zwölf gleich hohen Teilbeträgen als Monatsentgelt auszuzahlen.
+(2) Wechselt das vertragliche Beschäftigungsausmaß, so ist dies bei der Bemessung des Monatsentgelts und der Kinderzulage anteilsmäßig zu berücksichtigen.
+(3) Hat das Dienstverhältnis nicht während des gesamten Unterrichtsjahres angedauert oder hat das vertragliche Beschäftigungsausmaß während des Unterrichtsjahres gewechselt, so ist dies bei der Bemessung des Monatsentgeltes und der Kinderzulage in den Hauptferien entsprechend zu berücksichtigen. Dies gilt nicht, wenn der Vertragslehrer spätestens ab Oktober des folgenden Schuljahres wieder im Lehrberuf beim selben Dienstgeber tätig ist.
+(4) Endet das Dienstverhältnis vor Ablauf des Unterrichtsjahres, so gebührt dem Vertragslehrer für die Zeit seiner Verwendung in diesem Unterrichtsjahr an Stelle des Monatsentgeltes nach Abs.1 ein Monatsentgelt in der Höhe von einem Zehntel der Jahresentlohnung.
+(5) Die Abs.1 bis 4 gelten auch für die Berechnung der monatlichen Teilbeträge der im §8a Abs.1 Satz 2 angeführten Zulagen. Soweit Zulagen nach diesem Bundesgesetz nicht in Form einer Jahresentlohnung, sondern in monatlichen Beträgen ausgedrückt sind, ist vom zwölffachen Monatsbetrag auszugehen.
+(6) Dem Vertragslehrer des Entlohnungsschemas II L gebühren auch Sonderzahlungen nach §8a Abs.2.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12110542","since":"1995-09-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 45","id":"NOR12110792","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
 
 Vergütung für Mehrdienstleistung
 § 45. (1) Soweit die folgenden Absätze nicht anderes bestimmen, ist
 § 61 des Gehaltsgesetzes 1956 auf Vertragslehrer sinngemäß
 anzuwenden.
 (2) Ein teilbeschäftigter Vertragslehrer des Entlohnungsschemas I L kann, wenn der Unterricht sonst nicht sichergestellt ist, in einem seine vertraglich bestimmte Lehrverpflichtung überschreitenden Ausmaß zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten oder seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden. Soweit dadurch eine volle Lehrverpflichtung nicht überschritten wird, ist auf die Vergütung § 61 Abs. 13 Z 2 des Gehaltsgesetzes 1956 in Verbindung mit § 61 Abs. 13 Z 1 des Gehaltsgesetzes 1956 sinngemäß anzuwenden.
-(3) Ein Vertragslehrer des Entlohnungsschemas II L kann unter den Voraussetzungen des Abs. 2 erster Satz zur Vertretung herangezogen werden. Für jede Stunde einer solchen Vertretung gebührt ihm 1,92 vH der für eine entsprechende Jahreswochenstunde gebührenden Jahresentlohnung. Für die Berechnung dieser Vergütung sind Teuerungszulagen und die Dienstzulagen gemäß § 44a der Jahresentlohnung zuzurechnen.
+(3) Ein Vertragslehrer des Entlohnungsschemas II L kann unter den Voraussetzungen des Abs. 2 Satz 1 zur Vertretung herangezogen werden. Für jede gemäß § 61 Abs. 5 oder 6 des Gehaltsgesetzes 1956 zu bezahlende Stunde einer solchen Vertretung gebührt ihm 1,92 vH der für eine entsprechende Jahreswochenstunde gebührenden Jahresentlohnung. Für die Berechnung der Vergütung sind Teuerungszulagen und die Dienstzulagen gemäß § 44a der Jahresentlohnung zuzurechnen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR12110537","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -1237,6 +1307,12 @@ Dienstfreistellung für Gemeindemandatare
 - 5. Die datums- und uhrzeitmäßige Festlegung nach § 29e Abs. 5 ist nicht erforderlich, wenn die Zeit der Dienstfreistellung auf Grund der Lehrfächerverteilung im Stundenplan bereits berücksichtigt ist.
 (2) § 29e ist auf Vertragslehrer, die eine im § 8 Abs. 1 BDG 1979 angeführte Leitungsfunktion ausüben, und auf Klassenlehrer nicht anzuwenden.
 
+## § 47b
+<!-- {"label":"§ 47b","id":"NOR12110794","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+
+Kündigung der Vertragslehrer des Entlohnungsschemas I L
+§ 47b. Bei Vertragslehrern des Entlohnungsschemas I L mit einer Gesamtverwendungsdauer im Lehrberuf an einer im § 26 Abs. 2 Z 1 lit. b angeführten Einrichtung von weniger als sieben Jahren ist der Kündigungsgrund des § 32 Abs. 2 lit. g auch dann erfüllt, wenn der Vertragslehrer nicht mehr innerhalb des Landesschulratsbereiches an einer Schule (oder an mehreren Schulen) zumindest im Ausmaß seiner gesicherten Stunden beschäftigt werden kann. Die im § 32 Abs. 2 lit. g enthaltene Kündigungsbeschränkung ist auch in diesem Fall anzuwenden.
+
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12108381","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
 
@@ -1245,12 +1321,16 @@ Kündigung der Vertragslehrer des Entlohnungsschemas II L
 (2) Die Kündigungsfrist beträgt für beide Teile einen Monat und hat mit dem Ablauf eines Kalendermonates zu enden. § 33a ist auf die Vertragslehrer des Entlohnungsschemas II L nicht anzuwenden.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR12110538","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 49","id":"NOR12110795","since":"1996-01-01"} -->
 
 Abfertigung der Vertragslehrer
 § 49. (1) § 35 Abs. 2 Z 1 ist nicht anzuwenden, wenn das Dienstverhältnis auf die Dauer von Unterrichtsperioden (§ 38 Abs. 2) eingegangen und ohne Unterbrechung erneuert oder verlängert wurde. Schulferien gelten dabei nicht als Unterbrechung im Sinne dieser Bestimmung.
 (2) Für die Bemessung der Abfertigung sind diese Dienstzeiten wie Zeiten eines einzigen durchgehenden Dienstverhältnisses zu behandeln; eine Abfertigung gebührt daher nach Abs. 1 in Verbindung mit § 35 lediglich am Ende dieser gesamten Periode.
 (3) Bei Vertragslehrern sind der Bemessung der Abfertigung an Stelle des für den letzten Monat des Dienstverhältnisses gebührenden Monatsentgeltes und der Kinderzulage das Monatsentgelt und die Kinderzulage zu Grunde zu legen, die sich - bei Anwendung der für den letzten Monat des Dienstverhältnisses maßgebenden Entgeltansätze - aus dem Durchschnitt der Wochenstundenzahl der letzten 24 Kalendermonate ergeben.
+(4) Wird ein Vertragslehrer des Entlohnungsschemas II L gemäß § 42g in das Entlohnungsschema I L eingereiht, besteht kein Anspruch auf Abfertigung.
+(5) Ist ein Vertragslehrer des Entlohnungsschemas II L aus dem Dienstverhältnis ausgeschieden und wird er innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses
+- 1. in ein Dienstverhältnis als Vertragslehrer oder
+- 2. in ein öffentlich-rechtliches Dienstverhältnis als Lehrer zu einer inländischen Gebietskörperschaft aufgenommen, so hat er dem Bund die anläßlich der Beendigung des bisherigen Dienstverhältnisses erhaltene Abfertigung zurückzuerstatten.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12110797","since":"1995-08-09","amended_by":"BGBl. Nr. 522/1995"} -->
@@ -1614,6 +1694,14 @@ so gebührt ihm unter den Voraussetzungen der Abs. 2 oder 3 eine Ergänzungszula
 - 1. dem Monatsentgelt (ohne Zulagen), das ihm gebühren würde, wenn er in der Entlohnungsgruppe l 2a 1 geblieben wäre, und
 - 2. der Dienstzulage, die ihm in diesem Fall gemäß § 60 Abs. 1 Z 1 des Gehaltsgesetzes 1956 in Verbindung mit § 41 Abs. 2 gebührt hätte.
 (4) Im übrigen teilt die Ergänzungszulage das rechtliche Schicksal der Dienstzulage, die im Fall des Verbleibens in der Entlohnungsgruppe l 2a 1 gemäß den §§ 59 Abs. 5 Z 1 und 60 Abs. 1 Z 1 des Gehaltsgesetzes 1956 in Verbindung mit § 41 Abs. 2 gebührt hätte.
+
+## § 73b
+<!-- {"label":"§ 73b","id":"NOR12110800","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+
+§ 73b. (1) § 39 Abs. 2 und 3 und § 47b sind auf Vertragslehrer nicht anzuwenden, die
+- 1. schon vor dem 1. Jänner 1996 dem Entlohnungsschema I L angehört haben und
+- 2. seither ununterbrochen in einem Dienstverhältnis (in Dienstverhältnissen) zu einer inländischen Gebietskörperschaft (zu inländischen Gebietskörperschaften) stehen.
+(2) Zeiten einer Gesamtverwendungsdauer im Lehrberuf gemäß § 39 Abs. 3, § 42e Abs. 1 und § 47b können auch vor dem 1. Jänner 1996 zurückgelegt worden sein.
 
 ## § 73c
 <!-- {"label":"§ 73c","id":"NOR12107431","since":"1993-07-01"} -->
