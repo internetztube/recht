@@ -116,3 +116,21 @@ Artikel V
 <!-- {"label":"Art. 5 § 2","id":"NOR12149218","since":"1982-11-01"} -->
 
 § 2. (Anm.: Art. V) Die in Artikel II § 2 Abs. 3 angeführten Rechtsvorschriften werden unter Berücksichtigung der Bestimmungen dieses Bundesgesetzes durch ein besonderes Bundesgesetz neu geregelt.
+
+## Art. 6 § 1
+<!-- {"label":"Art. 6 § 1","id":"NOR12149219","since":"1987-10-31","amended_by":"BGBl. Nr. 510/1987"} -->
+
+Artikel VI
+Finanzierung von Bundeshochbauten
+§ 1. Die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat weiters die Finanzierung von Hochbauten des Bundes für die Bereiche der Schulen der Unterrichtsverwaltung, der Schulen der Wissenschaftsverwaltung, der Bauten für die Landesverteidigung und der sonstigen Bundesgebäude bis zu einem Kostenbetrag von 5 000 Millionen Schilling zu übernehmen.
+
+## Art. 6 § 2
+<!-- {"label":"Art. 6 § 2","id":"NOR12149220","since":"1987-10-31","amended_by":"BGBl. Nr. 510/1987"} -->
+
+§ 2. (Anm.: Art. VI) Für die zur Erfüllung der Aufgabe gemäß § 1 erforderlichen Kreditoperationen der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und Haftungsübernahmen des Bundes gelten die Bestimmungen des Artikels II § 5 und § 6 sinngemäß.
+Der jeweils ausstehende Gesamtbetrag (Gegenwert) der Haftung darf 5 000 Millionen Schilling an Kapital und 5 000 Millionen Schilling an Zinsen und Kosten nicht übersteigen.
+
+## Art. 6 § 3
+<!-- {"label":"Art. 6 § 3","id":"NOR12149221","since":"1987-10-31","amended_by":"BGBl. Nr. 510/1987"} -->
+
+§ 3. (Anm.: Art. VI) Für den Kostenersatz des Bundes an die Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft und deren Forderung gegen den Bund auf Kostenersatz gelten die Bestimmungen des Artikels II § 10 und § 11 sinngemäß.
