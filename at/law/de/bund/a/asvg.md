@@ -1539,6 +1539,17 @@ Als Erwerbseinkommen auf Grund einer Erwerbstätigkeit gelten auch die im § 23 
 (2) Die Aufrechnung nach Abs. 1 Z. 1 und 2 ist nur bis zur Hälfte der zu erbringenden Geldleistung zulässig.
 (3) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung noch nicht ausgezahlt, ist die Aufrechnung nach Abs. 1 Z. 1 und 2 ohne Begrenzung bis zur vollen Höhe der noch nicht ausgezahlten Geldleistung zulässig.
 
+## § 104
+<!-- {"label":"§ 104","id":"NOR12093568","since":"1997-01-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Auszahlung der Leistungen.**
+§ 104. (1) Die laufenden Geldleistungen aus der Krankenversicherung, ferner das Familien- und Taggeld aus der Unfallversicherung sowie das Versehrtengeld gemäß § 212 Abs. 1 werden wöchentlich im nachhinein ausgezahlt. Die Satzung kann bestimmen, daß die Auszahlung auch für längere, längstens vier Wochen betragende Zeiträume im nachhinein vorgenommen wird. Die laufenden Geldleistungen aus der Krankenversicherung können, wenn die Leistungspflicht dem Grunde nach feststeht und dies im wirtschaftlichen Interesse des Versicherten liegt, vom Versicherungsträger bevorschußt werden.
+(2) Die Renten (Pensionen) und das Übergangsgeld aus der Unfall- und Pensionsversicherung werden monatlich im nachhinein am Ersten des Folgemonats ausgezahlt. Fällt der Auszahlungstermin der genannten Leistungen auf einen Samstag, Sonntag oder gesetzlichen Feiertag, so sind diese Leistungen so zeitgerecht anzuweisen, daß sie an dem diesen Tagen vorhergehenden Werktag dem Leistungsbezieher zur Verfügung stehen. Die Versicherungsträger können bei der baren Überweisung die Auszahlung auf einen anderen Tag als den Monatsersten vorverlegen.
+(3) Einmalige Geldleistungen sind binnen zwei Wochen nach der Feststellung der Anspruchsberechtigung auszuzahlen.
+(4) Alle Pensions- und Rentenzahlungen können auf volle 10 Groschen, alle übrigen Zahlungen auf volle Schilling gerundet werden.
+(5) Auf Verlangen des Versicherungsträgers haben die Anspruchsberechtigten Lebens- oder Witwen(Witwer)schaftsbestätigungen beizubringen. Solange diese Bestätigungen nicht beigebracht sind, können die Renten zurückgehalten werden.
+(6) Die Renten (Pensionen) und das Übergangsgeld aus der Unfall- und Pensionsversicherung sind in der Regel im Wege der Postsparkasse zu zahlen. Gebühren für die Auszahlung (Überweisung) von Geldleistungen aus der Unfall- und Pensionsversicherung sind vom Versicherungsträger zu tragen. Das gleiche gilt in der Krankenversicherung für die Auszahlung (Überweisung) der Geldleistungen sowie der anstelle von Sachleistungen gewährten Erstattungsbeträge.
+
 ## § 106
 <!-- {"label":"§ 106","id":"NOR12093571","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
 
@@ -3950,6 +3961,21 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 (3) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß § 276b Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf.
 (4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 284 ermittelte Pension zu diesem Zeitpunkt gemäß § 284b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Knappschaftsalterspension gemäß § 276 Abs. 1.
 (5) Ein Antrag auf vorzeitige Knappschaftsalterspension bei Arbeitslosigkeit gemäß Abs. 1 ist nicht zulässig, wenn bereits ein Anspruch auf eine vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit (§ 276d) besteht.
+
+## § 276b
+<!-- {"label":"§ 276b","id":"NOR12093796","since":"1997-01-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Vorzeitige Knappschaftsaltersrente bei langer Versicherungsdauer.**
+§ 276b. (1) Anspruch auf vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer hat der Versicherte nach Vollendung des 60. Lebensjahres, die Versicherte nach Vollendung des 55. Lebensjahres, wenn
+- 1. die Wartezeit (§ 236) erfüllt ist,
+  - 2. a) am Stichtag 450 für die Bemessung der Leistung zu berücksichtigende Versicherungsmonate oder
+  - b) 420 Beitragsmonate der Pflichtversicherung in der Pensionsversicherung erworben sind;
+(Anm.: Z 3 aufgehoben durch BGBl. Nr. 201/1996)
+- 4. der (die) Versicherte am Stichtag (§ 223 Abs. 2) weder der Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und (oder) dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger unterliegt noch aus sonstigen selbständigen oder unselbständigen Erwerbstätigkeiten ein Erwerbseinkommen bezieht, das das gemäß § 5 Abs. 2 lit. c jeweils in Betracht kommende Monatseinkommen übersteigt; als Erwerbseinkommen auf Grund einer sonstigen Erwerbstätigkeit gelten auch die im § 23 Abs. 2 des Bezügegesetzes bezeichneten Bezüge. Eine Pflichtversicherung auf Grund einer Beschäftigung als Hausbesorger im Sinne des Hausbesorgergesetzes bleibt hiebei außer Betracht, sofern das aus dieser Beschäftigung erzielte Entgelt das nach § 5 Abs. 2 lit. c jeweils in Betracht kommende Monatseinkommen nicht übersteigt; das gleiche gilt für eine Pflichtversicherung in der Pensionsversicherung nach dem Bauern-Sozialversicherungsgesetz, wenn der Einheitswert des land(forst)wirtschaftlichen Betriebes 33 000 S nicht übersteigt. Eine Pflichtversicherung für die Zeit des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung gemäß § 11 Abs. 2 zweiter Satz bleibt ebenfalls außer Betracht.
+(2) Die Pension gemäß Abs. 1 fällt mit dem Tag weg, an dem der (die) Versicherte eine Erwerbstätigkeit ausübt, die das Entstehen eines Anspruches gemäß Abs. 1 Z 4 ausschließen würde. Ist die Pension aus diesem Grund weggefallen und endet die Erwerbstätigkeit, so lebt die Pension auf die dem Träger der Pensionsversicherung erstattete Anzeige über das Ende der Erwerbstätigkeit im früher gewährten Ausmaß mit dem dem Ende der Erwerbstätigkeit folgenden Tag wieder auf.
+(3) Als Zeiten einer Erwerbstätigkeit im Sinne des Abs. 2 gelten auch Zeiten des Bezuges einer Urlaubsentschädigung oder Urlaubsabfindung.
+(4) Bei Vollendung des 65. Lebensjahres bei männlichen Versicherten, des 60. Lebensjahres bei weiblichen Versicherten, ist die gemäß § 284 ermittelte Pension zu diesem Zeitpunkt gemäß § 284b zu erhöhen; sie gebührt ab dem folgenden Monatsersten als Knappschaftsalterspension gemäß § 276 Abs. 1.
+(5) Ein Antrag auf vorzeitige Knappschaftsalterspension bei langer Versicherungsdauer gemäß Abs. 1 ist nicht zulässig, wenn bereits ein Anspruch auf eine vorzeitige Knappschaftsalterspension wegen geminderter Arbeitsfähigkeit (§ 276d) besteht.
 
 ## § 276c
 <!-- {"label":"§ 276c","id":"NOR12093797","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
