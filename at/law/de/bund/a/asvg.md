@@ -7685,6 +7685,12 @@ nicht anzuwenden.
 - 1. § 264 Abs. 5 Z 10a in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 mit 1. Jänner 1997,
 - 2. § 311 Abs. 5 2. Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 mit 1. Juli 1997.
 
+## § 571
+<!-- {"label":"§ 571","id":"NOR12113122","since":"1997-07-15","amended_by":"BGBl. I Nr. 79/1997"} -->
+
+§ 571. (1) Die §§ 51c und 57a in der Fassung des Bundesgesetzes BGBl. I Nr. 79/1997 treten mit 1. Juli 1997 in Kraft.
+(2) Die §§ 51 Abs. 2 und 53 Abs. 2 zweiter Satz treten mit Ablauf des 30. Juni 1997 außer Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
