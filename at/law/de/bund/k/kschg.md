@@ -133,6 +133,17 @@ Abzahlungsgeschäfte
 (2) Ein Abzahlungsgeschäft im Sinn dieser Bestimmungen ist ein Kaufvertrag über eine bewegliche körperliche Sache, auf Grund dessen der Unternehmer die Sache vor vollständiger Bezahlung dem Verbraucher zu übergeben und dieser das Entgelt in Teilzahlungen zu entrichten hat.
 (3) Das Gesamtentgelt im Sinn dieser Bestimmungen besteht aus dem Entgelt, das bei sofortiger Barzahlung zu entrichten wäre, (Barzahlungspreis) und allen Zinsen und sonstigen Zuschlägen.
 
+## § 17
+<!-- {"label":"§ 17","id":"NOR12031499","since":"1979-10-01"} -->
+
+**Gleichgestellte Geschäfte**
+§17. Die §§18 bis 25 gelten unter den im §16 genannten Voraussetzungen sinngemäß auch für andere Rechtsgeschäfte als Kaufverträge, wenn die Beteiligten damit den gleichen wirtschaftlichen Zweck verfolgen wie bei einem Abzahlungsgeschäft.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12031500","since":"1979-10-01"} -->
+
+§18. Wird der gleiche wirtschaftliche Zweck dadurch verfolgt, daß ein Dritter die Mittel für das Entgelt zur Verfügung stellt (Geldgeber), und hat der Verbraucher den dem Geldgeber geschuldeten Betrag in Teilbeträgen zu zahlen, so gilt der §17 auch für das Verhältnis des Verbrauchers zum Geldgeber, wenn die Verträge mit dem Unternehmer und dem Geldgeber für diese eine wirtschaftliche Einheit bilden; eine solche ist anzunehmen, wenn der Geldgeber und der Unternehmer im Rahmen dieses Vorganges zueinander in eine Rechtsbeziehung treten oder wenn sie miteinander wegen derartiger Finanzierungen in ständiger Geschäftsverbindung stehen. In diesem Fall kann der Verbraucher die Befriedigung des Geldgebers auch verweigern, soweit ihm Einwendungen aus seinem Rechtsverhältnis zum Unternehmer gegen diesen zustehen.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12031501","since":"1979-10-01"} -->
 
@@ -147,6 +158,25 @@ Abzahlungsgeschäfte
 Anzahlung
 § 20. (1) Der Verbraucher hat einen Teil des Barzahlungspreises spätestens bei der Übergabe der Sache anzuzahlen; die Anzahlung muß mindestens zehn vom Hundert des Barzahlungspreises und, soweit dieser 3 000 S übersteigt, mindestens zwanzig vom Hundert des Barzahlungspreises betragen. Wird als Anzahlung eine bewegliche körperliche Sache gegeben, so ist ihr gemeiner Wert anzurechnen. In den Fällen der §§ 18 und 19 kann der Verbraucher die Anzahlung entweder dem Unternehmer oder dem Geldgeber leisten.
 (2) Übergibt der Unternehmer dem Verbraucher die Sache, ohne die Mindestanzahlung (Abs. 1) erhalten zu haben, so hat er keinen Anspruch auf den der nicht geleisteten Anzahlung entsprechenden Teil des Kaufpreises.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12031503","since":"1979-10-01"} -->
+
+**Laufzeit**
+§21. Der Verbraucher hat die aushaftenden Teilzahlungsforderungen längstens binnen fünf Jahren seit der Übergabe der Sache zu tilgen. Ist eine längere Tilgungsfrist als fünf Jahre vereinbart worden, so hat der Unternehmer keinen Anspruch auf den Teil der Zinsen und sonstigen Zuschläge, der bei ihrer gleichmäßigen Aufteilung auf die gesamte Tilgungsfrist nach dem Ablauf von fünf Jahren zu zahlen wäre.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12031504","since":"1979-10-01"} -->
+
+**Nichterfüllung durch den Verbraucher**
+§22. (1) Hat sich in den Fällen des §18 der Geldgeber vorbehalten, dem Verbraucher wegen Nichterfüllung von dessen Pflichten die Benützung der Sache zu entziehen und diese freihändig zu verkaufen, so ist die Geltendmachung dieser Rechte nicht als Rücktritt vom Vertrag anzusehen, wenn die Voraussetzungen des §13 für den Terminsverlust vorliegen und dem Verbraucher für den Fall des Verkaufes der gesamte Erlös, mindestens aber der gemeine Wert, den die Sache zur Zeit des Verkaufes gehabt hat, angerechnet wird.
+(2) In den Fällen des §18 umfassen die den Geldgeber nach dem §4 Abs.1 Z1 treffenden Erstattungs- und Erhaltungspflichten auch die dem Unternehmer zugekommenen Leistungen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12031505","since":"1979-10-01"} -->
+
+**Gewährleistung**
+§23. Solange der Kaufpreis noch nicht vollständig gezahlt ist, kann der Anspruch auf Gewährleistung wegen Sachmängeln über die im §933 ABGB dafür vorgesehenen Fristen hinaus bis zur Fälligkeit der letzten Teilzahlung durch Klage geltend gemacht werden; die Geltendmachung durch Einrede bleibt dem Käufer darüber hinaus vorbehalten, wenn er bis dahin dem Verkäufer den Mangel angezeigt hat.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12031506","since":"1979-10-01"} -->
