@@ -50,10 +50,10 @@ wird wegen Vergehens mit strengem Arrest von sechs Monaten bis zu drei Jahren be
 (2) Die mit der Verurteilung wegen der Übertretung des Betruges nach den Gesetzen eintretenden Folgen treten auch bei der Verurteilung wegen Vergehens des Wuchers ein.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12025177","since":"1949-12-17"} -->
+<!-- {"label":"§ 6","id":"NOR40255541","since":"1952-09-14"} -->
 
 **Ausbeutung des Ehrenwortes.**
-§ 6. Wer sich von jemandem, für den der Bruch des Ehrenwortes den Verlust eines öffentlichen Amtes oder Dienstes zur Folge haben kann, die Erfüllung einer Verpflichtung aus einem Kreditgeschäft unter Ehrenwort oder einer ähnlichen Beteuerung versprechen läßt, wird vom Gericht wegen Übertretung mit strengem Arrest von einer Woche bis zu sechs Monaten bestraft. Neben der Freiheitsstrafe kann Geldstrafe bis zu 5000 S verhängt werden.
+§ 6. Wer sich von jemandem, für den der Bruch des Ehrenwortes den Verlust eines öffentlichen Amtes oder Dienstes zur Folge haben kann, die Erfüllung einer Verpflichtung aus einem Kreditgeschäft unter Ehrenwort oder einer ähnlichen Beteuerung versprechen läßt, wird vom Gericht wegen Übertretung mit strengem Arrest von einer Woche bis zu sechs Monaten bestraft. Neben der Freiheitsstrafe kann Geldstrafe bis zu 10.000 S verhängt werden.
 Auch kann die Abschaffung ausgesprochen werden. [Berücksichtigt sind die bei § 5, Abs. (1), bezogenen Gesetze.]
 
 ## § 7
