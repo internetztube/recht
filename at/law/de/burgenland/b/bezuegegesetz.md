@@ -361,9 +361,10 @@ Die Ruhebezüge gebühren auch vor Vollendung des 55. Lebensjahres. Der für die
 Personen, denen auf Grund dieses Gesetzes keine Ruhe-(Versorgungs-)bezüge gebühren, weil sie einen Anspruch auf Ruhe-(Versorgungs-)bezüge nach dem Bundesgesetz vom 9. Juli 1972, BGBl. Nr. 273, erworben haben, haben die seit 1. Juli 1972 auf Grund des Gesetzes vom 23. Juli 1965, LGBl. Nr. 30, ihnen ausbezahlten Ruhe-(Versorgungs-)bezüge dem Land zurückzuzahlen. Die Zurückzahlungsverpflichtung entfällt, wenn die Person vor dem Zeitpunkt der Beschlußfassung dieses Gesetzes verstorben ist.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"LBG40012498","since":"1988-07-01","amended_by":"LGBl. Nr. 52/1988"} -->
+<!-- {"label":"Art. 2","id":"LBG40012499","since":"1991-02-28","amended_by":"LGBl. Nr. 33/1991"} -->
 
 **Änderung des Burgenländischen Bezügegesetzes**
+**A**
 **Gesetz vom 16. Juni 1988, LGBl. Nr. 52, mit dem das Burgenländische Bezügegesetz geändert wird.**
 **Artikel I**
 Das Burgenländische Bezügegesetz, LGBl. Nr. 14/1973, zuletzt geändert durch das Landesgesetz LGBl. Nr. 6/1986, wird wie folgt geändert:
@@ -372,3 +373,9 @@ Das Burgenländische Bezügegesetz, LGBl. Nr. 14/1973, zuletzt geändert durch d
 2. (Im Text des Gesetzes bereits eingearbeitet)
 **Artikel II**
 Dieses Gesetz tritt mit 1. Juli 1988 in Kraft.
+**B**
+Gesetz vom 14. Dezember 1990, LGBl. Nr. 33/1991, mit dem das Burgenländische Bezügegesetz geändert wird.
+**Artikel I**
+(Im Text des Gesetzes bereits eingearbeitet)
+**Artikel II**
+Im Falle des Zusammentreffens von zwei oder mehreren Ruhebezügen (Versorgungsbezügen) ist der Art. I Z 6 nur anzuwenden, wenn mindestens einer dieser Ruhebezüge (Versorgungsbezüge) nach dem Zeitpunkt des Inkrafttretens dieses gesetzes anfällt.
