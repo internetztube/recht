@@ -35,11 +35,11 @@ language_status: "official"
 § 2. Pachtverträge (General-, Unter- und Einzelpachtverträge) können auf unbestimmte oder bestimmte Zeit abgeschlossen werden. Pachtverträge auf bestimmte Zeit sind nur zulässig, wenn die Vertragsdauer mindestens zehn Jahre beträgt; werden Pachtverträge auf eine kürzere Vertragsdauer abgeschlossen, so gelten diese Pachtverträge als auf zehn Jahre abgeschlossen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12146548","since":"1959-01-10"} -->
+<!-- {"label":"§ 3","id":"NOR12159413","since":"1999-09-01","amended_by":"BGBl. I Nr. 147/1999"} -->
 
 **Pachtbeschränkungen.**
 § 3. (1) Dem Inhaber eines Kleingartens sowie seinem Ehegatten ist die Pachtung eines weiteren Kleingartens im selben Bundesland nicht gestattet; dies gilt auch für den Eigentümer eines Kleingartens.
-(2) Unterpächter (§ 10) oder Einzelpächter (§ 18) eines Kleingartens kann nur eine einzelne natürliche Person sein.
+(2) Unterpächter (§ 10) oder Einzelpächter (§ 18) eines Kleingartens kann nur entweder eine einzelne natürliche Person oder können Ehegatten oder Lebensgefährten gemeinsam sein.
 (3) Dem Kleingärtner ist die Weiterverpachtung des Kleingartens nicht gestattet.
 
 ## § 4
@@ -99,12 +99,12 @@ language_status: "official"
 (3) Bei Grundstücken, die im Zeitpunkt des Abschlusses des Generalpachtvertrages bereits für eine im öffentlichen Interesse gelegene Verwendung bestimmt waren und nur bis zu ihrer bestimmungsgemäßen Verwendung einstweilen für eine kleingärtnerische Nutzung überlassen werden, kann über den Ersatz von Aufwendungen im Generalpachtvertrag eine andere Regelung getroffen werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12146555","since":"1959-01-10"} -->
+<!-- {"label":"§ 10","id":"NOR12159414","since":"1999-09-01","amended_by":"BGBl. I Nr. 147/1999"} -->
 
 **ABSCHNITT III.**
 **Unter- und Einzelpachtverträge.**
 **Unterpachtverträge.**
-§ 10. Die Generalpächter (§ 4) haben die von ihnen gepachteten Grundstücke (Grundstücksteile) an einzelne natürliche Personen in Unterpacht weiterzugeben, soweit diese Grundstücke (Grundstücksteile) nicht für Gemeinschaftseinrichtungen verwendet werden.
+§ 10. Die Generalpächter (§ 4) haben die von ihnen gepachteten Grundstücke (Grundstücksteile) an einzelne natürliche Personen beziehungsweise an Ehegatten oder Lebensgefährten gemeinsam in Unterpacht weiterzugeben, soweit diese Grundstücke (Grundstücksteile) nicht für Gemeinschaftseinrichtungen verwendet werden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12146556","since":"1990-03-22","amended_by":"BGBl. Nr. 158/1990"} -->
@@ -144,18 +144,19 @@ language_status: "official"
 (Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 135/1983)
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12146559","since":"1959-01-10"} -->
+<!-- {"label":"§ 14","id":"NOR12159416","since":"1999-09-01","amended_by":"BGBl. I Nr. 147/1999"} -->
 
 **Übertragung des Kleingartens.**
 § 14. (1) Die Übertragung der Rechte aus einem Unterpachtvertrag an einem Kleingarten auf eine andere Person bedarf zu ihrer Wirksamkeit der schriftlichen Zustimmung des Generalpächters.
-(2) Weigert sich der Generalpächter ohne wichtigen Grund, der Übertragung des Kleingartens an den Ehegatten, an einen Verwandten in gerader Linie oder an ein Wahlkind des Unterpächters zuzustimmen, so kann das Gericht auf Antrag des Kleingärtners die Zustimmung des Generalpächters ersetzen. Die Entscheidung ist vom Bezirksgericht, in dessen Sprengel der Kleingarten liegt, im Verfahren außer Streitsachen zu treffen.
+(2) Weigert sich der Generalpächter ohne wichtigen Grund, der Übertragung des Kleingartens an den Ehegatten, an den Lebensgefährten (§ 14 Abs. 3 zweiter Satz MRG), an einen Verwandten in gerader Linie oder an ein Wahlkind des Unterpächters zuzustimmen, so kann das Gericht auf Antrag des Kleingärtners die Zustimmung des Generalpächters ersetzen. Die Entscheidung ist vom Bezirksgericht, in dessen Sprengel der Kleingarten liegt, im Verfahren außer Streitsachen zu treffen.
 (3) Die Bestimmungen des Abs. 2 finden auf Eisenbahngrundstücke keine Anwendung.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12146560","since":"1959-01-10"} -->
+<!-- {"label":"§ 15","id":"NOR12159417","since":"1999-09-01","amended_by":"BGBl. I Nr. 147/1999"} -->
 
 **Tod des Unterpächters.**
 § 15. (1) Durch den Tod des Unterpächters wird der Unterpachtvertrag aufgelöst, es sei denn, daß binnen zwei Monaten der Ehegatte, Verwandte in gerader Linie oder Wahlkinder des Verstorbenen oder eine andere Person, die an der Bewirtschaftung des Kleingartens in den letzten fünf Jahren maßgeblich mitgewirkt hat, schriftlich die Bereitschaft erklären, den Unterpachtvertrag fortzusetzen. Der Generalpächter hat längstens binnen einem weiteren Monat den Eintritt einer dieser Personen in den Unterpachtvertrag schriftlich anzuerkennen. Falls mehrere Personen ihre Bereitschaft erklärt haben und eine Einigung darüber, wer von ihnen das Unterpachtverhältnis fortsetzen soll, nicht zustande gekommen ist, gilt folgendes: Der Ehegatte und die Kinder des Verstorbenen haben den Vorzug vor anderen Eintrittsberechtigten; unter diesen gehen diejenigen, die den Kleingarten bewirtschaftet haben, den übrigen vor. Soweit nach diesen Vorschriften mehrere Personen für das Eintrittsrecht in Betracht kommen, entscheidet der Generalpächter unter diesen nach seiner Wahl.
+(1a) Wenn Ehegatten oder Lebensgefährten gemeinsam Unterpächter sind und einer von ihnen stirbt, setzt der andere den Unterpachtvertrag allein fort; wenn auch er stirbt, gilt Abs. 1.
 (2) Die in den Unterpachtvertrag gemäß Abs. 1 eintretende Person wird mit dem Wert der Aufwendungen, für die im Falle der Auflösung des Unterpachtverhältnisses im Zeitpunkte des Todes des Unterpächters ein Entschädigungsanspruch gemäß § 16 Abs. 1 erster Satz gegeben wäre, Schuldner der Verlassenschaft.
 (3) Eine Person, die selbst oder deren Ehegatte bereits einen Kleingarten im selben Bundesland innehat, kann in den Vertrag nur eintreten, wenn sie den bisher innegehabten Kleingarten zuvor aufgegeben hat; dies gilt auch für den Eigentümer eines Kleingartens.
 (4) Das Eintrittsrecht nach Abs. 1 ist bei Eisenbahngrundstücken auf Personen beschränkt, die selbst Bedienstete des in Betracht kommenden Eisenbahnunternehmens sind oder von ihm einen Versorgungsgenuß beziehen; in diesem Fall erlischt der Unterpachtvertrag mit Ende des Jahres, in dem der Versorgungsgenuß endet.
@@ -227,3 +228,16 @@ language_status: "official"
 **Artikel II**
 **(Anm.: aus BGBl. Nr. 158/1990, zu den §§ 5, 6, 7, 11, 12, 18, 20, 23, BGBl. Nr. 6/1959)**
 Dieses Bundesgesetz ist auch für anhängige Verfahren, die im Zeitpunkt seines Inkrafttretens nicht rechtskräftig abgeschlossen sind, anzuwenden.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR12161797","since":"1999-09-01"} -->
+
+**Artikel IX**
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 147/1999, zu § 11, BGBl. Nr. 6/1959)**
+- 1. Artikel I Z 24, 25, 34, 36 und 39, Artikel II Z 1 bis 9, Artikel III Z 5 lit. a, Z 6, 7, 8 lit. a und Z 9, Artikel V Z 1 sowie Artikel VI Z 3 und 6 treten mit 1. Jänner 2000 in Kraft.
+- 2. Artikel VII und VIII treten mit 1. Jänner 1999 in Kraft.
+- 3. Im übrigen treten die Bestimmungen dieses Bundesgesetzes mit 1. September 1999 in Kraft.
+(Anm.: Z 3a. bis 9 betreffen andere Rechtsvorschriften)
+- 10. § 11a Kleingartengesetz gilt nur für Abrechnungsperioden, die nach dem 31. Dezember 1999 beginnen.
+- 11. Im übrigen sind die Bestimmungen dieses Bundesgesetzes ab dem jeweiligen Zeitpunkt ihres Inkrafttretens auch auf Verträge anzuwenden, die vor diesem Zeitpunkt geschlossen worden sind.
