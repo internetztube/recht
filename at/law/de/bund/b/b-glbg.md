@@ -294,7 +294,7 @@ Verfahren vor der Gleichbehandlungskommission
 (2) Die §§ 45 und 46 AVG sind jedoch mit der Maßgabe anzuwenden, daß eine Antragstellerin oder ein Antragsteller, der eine ihr oder ihm zugefügte Diskriminierung nach den §§ 3 bis 7, 46 und 47 oder eine Verletzung des Frauenförderungsgebotes nach den §§ 40 und 42 bis 44 behauptet, diesen Umstand lediglich glaubhaft zu machen hat. Die Vertreterin oder der Vertreter des Dienstgebers hat in diesem Fall darzulegen, daß
 - 1. nicht auf das Geschlecht bezogene Gründe für die unterschiedliche Behandlung maßgebend waren oder
 - 2. das Geschlecht unverzichtbare Voraussetzung für die Personalmaßnahme war oder ist.
-(3) Jede Vertreterin und jeder Vertreter des Dienstgebers ist verpflichtet, soweit keine Verpflichtung zur Amtsverschwiegenheit entgegensteht, der Kommission die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
+(3) Jede Vertreterin und jeder Vertreter des Dienstgebers ist verpflichtet, der Kommission die für die Durchführung ihrer Aufgaben erforderlichen Auskünfte zu erteilen.
 (4) Soweit keine Verpflichtung zur Amtsverschwiegenheit entgegensteht, ist der Kommission die Einsicht und Abschriftnahme (Ablichtung) in die für die Entscheidung des konkreten Falles notwendigen Bewerbungsunterlagen, Akten oder Aktenteile zu gestatten, deren Kenntnis für die Entscheidung des konkreten Falles erforderlich ist.
 (5) Von der Akteneinsicht ausgenommen sind Aktenbestandteile, soweit deren Einsichtnahme durch die Kommission
 - 1. eine Schädigung berechtigter Interessen einer Dienstnehmerin oder eines Dienstnehmers oder eine Gefährdung der Aufgaben der Behörde herbeiführen oder
