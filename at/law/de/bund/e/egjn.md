@@ -71,6 +71,14 @@ Unberührt bleiben:
 **Artikel VII.**
 Die Vorschriften der Concursordnung über die Gerichtsbarkeit im Concurse und insbesondere die Bestimmungen darüber, inwiefern Klagen beim Concursgerichte zu erheben sind, inwieweit die Zuständigkeit des Concursgerichtes eine ausschließliche ist und in welchen Fällen ein durch die Concurseröffnung unterbrochenes anhängiges Verfahren bei dem Concursgerichte wieder aufzunehmen ist, bleiben in Wirksamkeit.
 
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR12020760","since":"1971-06-25","amended_by":"BGBl. Nr. 217/1971"} -->
+
+**Artikel IX.**
+Die Vorschriften der Jurisdictionsnorm haben auch auf bürgerliche Rechtssachen Anwendung zu finden, welche durch Staatsverträge oder nach völkerrechtlichen Grundsätzen der inländischen Gerichtsbarkeit unterstellt und nicht durch gesetzliche Vorschriften der Gerichtsbarkeit der ordentlichen Gerichte entzogen sind.
+Die inländische Gerichtsbarkeit erstreckt sich auf Personen, die nach völkerrechtlichen Grundsätzen die Exterritorialität genießen, wenn und insofern sie sich den inländischen Gerichten freiwillig unterwerfen oder die Rechtssache ihre im Inlande gelegenen unbeweglichen Güter oder ihre dinglichen Rechte an inländischen Liegenschaften anderer Personen zum Gegenstande hat.
+Wenn es zweifelhaft ist, ob die inländische Gerichtsbarkeit über eine exterritoriale Person begründet oder die Exterritorialität zu Gunsten einer Person anerkannt ist, hat das Gericht hierüber die Erklärung des Justizministers einzuholen.
+
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12020761","since":"1895-09-23"} -->
 
