@@ -260,14 +260,14 @@ auf die Lehrverpflichtung anzurechnen beziehungsweise zu vergüten.
 erbracht werden, in die Lehrverpflichtung eingerechnet werden, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen entweder allgemein durch Verordnung oder im Einzelfall zu bestimmen. Maßgebend hiefür ist die aus der Nebenleistung erwachsende zusätzliche Belastung des Erziehers im Vergleich zu den im § 9 angeführten Leistungen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12114705","since":"1997-02-15","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 11","id":"NOR12117542","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Mitverwendung an einer Schule im Ausland
 § 11. (1) Wird der Lehrer mit einem Teil seiner Lehrverpflichtung an einer Schule im Ausland verwendet, sind die Unterrichtsstunden an der Schule im Ausland auf die Lehrverpflichtung anzurechnen.
 (2) Diese Unterrichtsstunden sind dabei mit jener Zahl von Werteinheiten je Wochenstunde anzurechnen, die sich
 - 1. ausgehend vom entsprechenden österreichischen Unterrichtsgegenstand (§ 2 Abs. 1) und
 - 2. unter Berücksichtigung einer abweichenden Dauer der Unterrichtsstunde und der jährlichen Unterrichtszeit ergibt.
-(3) Besteht kein entsprechender österreichischer Unterrichtsgegenstand, hat der zuständige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen jene Zahl von Werteinheiten im Einzelfall festzulegen, die der Anrechnung zugrunde zu legen ist. Maßgebend hiefür ist die zeitliche Belastung des Lehrers mit dem ausländischen Unterrichtsgegenstand im Vergleich zur zeitlichen Belastung mit den im § 2 Abs. 1 genannten Unterrichtsgegenständen.
+(3) Besteht kein entsprechender österreichischer Unterrichtsgegenstand, hat der zuständige Bundesminister jene Zahl von Werteinheiten im Einzelfall festzulegen, die der Anrechnung zugrunde zu legen ist. Maßgebend hiefür ist die zeitliche Belastung des Lehrers mit dem ausländischen Unterrichtsgegenstand im Vergleich zur zeitlichen Belastung mit den im § 2 Abs. 1 genannten Unterrichtsgegenständen.
 (4) Eine Verwendung nach Abs. 1 darf nur unterrichtliche Tätigkeiten umfassen und ist nur an Schulen in grenznahen Orten zulässig. Sie darf nicht so gestaltet sein, daß der Lehrer
 - 1. im Ausland wohnen muß oder
 - 2. an der Erfüllung seiner dienstlichen Aufgaben an der inländischen Schule beeinträchtigt wird.
@@ -290,11 +290,11 @@ Mitverwendung an einer Schule im Ausland
 (5) Die Beschäftigung von Lehrern in der Betreuung der individuellen Lernzeit und in der Betreuung der Freizeit im Betreuungsteil ganztägiger Schulformen ist - ausgenommen die vertretungsweise Betreuung - nur mit Zustimmung des Lehrers zulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12108341","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 13","id":"NOR12117543","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 Übergangs- und Schlußbestimmungen
-§ 13. (1) (Anm.: Gegenstandslos.)
-(2) (Anm.: Gegenstandslos)
+§ 13. (1) (Anm.: aufgehoben durch BGBl. I Nr. 127/1999)
+(2) (Anm.: aufgehoben durch BGBl. I Nr. 127/1999)
 (3) Lehrpflichtermäßigungen im öffentlichen Interesse, die nach § 8 in der bis 31. August 1993 geltenden Fassung gewährt wurden, sind auf das Gesamtausmaß von zehn Jahren gemäß § 8 Abs. 5 in der ab 1. September 1993 geltenden Fassung, höchstens jedoch mit fünf Jahren anzurechnen.
 
 ## § 14
@@ -311,7 +311,7 @@ Mitverwendung an einer Schule im Ausland
 (3) Zeiten einer Ermäßigung der Lehrverpflichtung nach § 8 Abs. 8 in der bis zum 30. Juni 1997 geltenden Fassung sind auf die Höchstdauer der Herabsetzung der Wochendienstzeit nach § 50a Abs. 3 BDG 1979 nicht anzurechnen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12117544","since":"1999-07-24","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 15","id":"NOR12117545","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 § 15. (1) Dieses Bundesgesetz tritt mit 1. September 1964 in Kraft.
 (2) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden. Dies gilt nicht für die im § 13 Abs. 1 enthaltene Zitierung.

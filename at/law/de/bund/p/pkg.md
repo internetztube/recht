@@ -13,7 +13,7 @@ language_status: "official"
 # Pensionskassengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12089064","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 1","id":"NOR12092145","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Eine Pensionskasse ist ein Unternehmen, das nach diesem Bundesgesetz berechtigt ist, Pensionskassengeschäfte zu betreiben.
@@ -28,6 +28,8 @@ language_status: "official"
 - 2. an die Stelle des Arbeitgebers tritt der Bund oder eine andere Gebietskörperschaft;
 - 3. an die Stelle der Beendigung des Arbeitsverhältnisses tritt das Ende des Anspruches auf einen Bezug nach dem BBG oder einer gleichartigen landesgesetzlichen Vorschrift;
 - 4. an die Stelle des § 5 Betriebspensionsgesetz (BPG) tritt § 7 Pensionskassenvorsorgegesetz (PKVG) oder eine gleichartige landesgesetzliche Vorschrift.
+(6) Für Pensionskassenzusagen gemäß § 78a des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, tritt in § 27 Abs. 5 und § 29 Abs. 3 an die Stelle des Betriebsrates der Österreichische Gewerkschaftsbund – Gewerkschaft Öffentlicher Dienst sowie in § 27 Abs. 5 Z 3 an die Stelle der Betriebsvereinbarung gemäß § 3 Abs. 1 BPG der Kollektivvertrag.
+(7) Für Anwartschaftsberechtigte gemäß § 5 Z 1 lit. a sublit. cc tritt an die Stelle des Arbeitgebers der Bund.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12090196","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
@@ -36,12 +38,17 @@ language_status: "official"
 (2) Wenn die jährlichen Veranlagungserträge abzüglich der Zinsenerträge gemäß § 48 (Anlage 2 zu § 30, Formblatt B, Pos. A. I. abzüglich der Zinsenerträge gemäß § 48) bezogen auf das für die Berechnung des Mindestertrages maßgebliche Vermögen (Anlage 2 zu § 30, Formblatt A, Summe der Aktivposten I. - X. und XI. Z 2 lit. a abzüglich des Passivposten III. Z 1) einer Veranlagungs- und Risikogemeinschaft im zeit- und volumsgewichteten Durchschnitt der letzten 60 Monate nicht mindestens die Hälfte der durchschnittlichen monatlichen Sekundärmarktrendite der Bundesanleihen oder eines an seine Stelle tretenden Indexes der vorangegangenen 60 Monate abzüglich 0,75 Prozentpunkte erreichen, so ist der Fehlbetrag dem Vermögen dieser Veranlagungs- und Risikogemeinschaft aus den Eigenmitteln der Pensionskasse gutzuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12076899","since":"1990-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR12092146","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 **Betriebliche Pensionskassen**
 § 3. (1) Betriebliche Pensionskassen sind berechtigt, Pensionskassengeschäfte für Anwartschafts- und Leistungsberechtigte eines Arbeitgebers durchzuführen.
 (2) Am Grundkapital betrieblicher Pensionskassen dürfen nur der beitragleistende Arbeitgeber und Arbeitnehmer, die bei diesen beschäftigt und Anwartschaftsberechtigte sind, beteiligt sein. Die Satzung der betrieblichen Pensionskasse hat Übertragungsbestimmungen für die Aktien vorzusehen.
 (3) Mehrere Arbeitgeber, die zu einem Konzern nach § 15 Aktiengesetz oder nach § 115 des Gesetzes über Gesellschaften mit beschränkter Haftung gehören, sind einem Arbeitgeber im Sinne des Abs. 1 gleichzuhalten.
+(4) Einem Konzern im Sinne des Abs. 3 sind auch gleichzuhalten:
+- 1. Der Bund samt
+  - a) jenen Gesellschaften, an denen eine nach dem 1. Jänner 1990 begründete unmittelbare mehrheitliche Kapitalbeteiligung des Bundes besteht, sowie
+  - b) jenen Stiftungen, Anstalten und Fonds, die gemäß Art. 126b Abs. 1 B-VG der Kontrolle des Rechnungshofes unterliegen;
+- 2. die durch ein Bundesgesetz oder auf Grund eines Bundesgesetzes jeweils zur Vertretung der Interessen ihrer Mitglieder errichteten Körperschaften öffentlichen Rechtes.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12076900","since":"1990-07-01"} -->
@@ -50,14 +57,15 @@ language_status: "official"
 § 4. Überbetriebliche Pensionskassen sind berechtigt, Pensionskassengeschäfte für Anwartschafts- und Leistungsberechtigte mehrerer Arbeitgeber durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12089065","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"§ 5","id":"NOR12092147","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 **Begriffsbestimmungen**
 § 5. Im Sinne dieses Bundesgesetzes sind:
 - 1. Anwartschaftsberechtigte: diejenigen natürlichen Personen, die
   - a) auf Grund
     - aa) eines bestehenden oder früheren Arbeitsverhältnisses oder
-    - bb) § 1 Abs. 2 BPG
+    - bb) § 1 Abs. 2 BPG oder
+    - cc) § 78a Abs. 1 Z 2 des Vertragsbedienstetengesetzes 1948
 in Folge von Beiträgen des Arbeitgebers und allenfalls auch eigener Beiträge einen Anspruch auf eine zukünftige Leistung entsprechend dem Pensionskassenvertrag haben oder
   - b) als Arbeitgeber den Arbeitnehmern seines Betriebes eine Beteiligung am Pensionskassensystem ermöglicht haben und für sich selbst Pensionskassenbeiträge leisten oder geleistet haben oder
   - c) als Mitglieder von Vertretungsorganen juristischer Personen des Privatrechts aus dieser Tätigkeit andere Einkünfte als solche aus nicht selbstständiger Tätigkeit gemäß § 25 EStG 1988 beziehen, wenn der Arbeitgeber Träger einer betrieblichen Pensionskasse ist oder zugunsten seiner Arbeitnehmer einer überbetrieblichen Pensionskasse beigetreten ist;
@@ -413,7 +421,7 @@ eine zusätzliche Zuweisung zur Schwankungsrückstellung zu beschließen.
 Abweichend von Z 1 kann in einer Veranlagungs- und Risikogemeinschaft gemäß § 24 Abs. 2 Z 1 lit. d auch für Anwartschaftsberechtigte Z 2 angewendet werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12090200","since":"1999-01-01","amended_by":"BGBl. I Nr. 126/1998"} -->
+<!-- {"label":"§ 25","id":"NOR12092148","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
 **Veranlagungsvorschriften**
 § 25. (1) Die Veranlagung des einer Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens darf nur in folgenden Vermögensgegenständen erfolgen:
@@ -471,7 +479,7 @@ der Gesamtwert solcher Wertpapiere darf durchgerechnet jedoch nur bis zu 5 vH de
 (5a) Veranlagungen in Anteilscheinen von Dachfonds im Sinne des § 20a InvFG 1993 sind abweichend von Abs. 3 Z 1 und Abs. 5 Z 1 lit. b insoweit zulässig, als
 - 1. deren Subfonds der Richtlinie 85/611/EWG unterliegen oder
 - 2. andere Subfonds insgesamt bis höchstens 20 vH des der Veranlagungs- und Risikogemeinschaft zugeordneten Vermögens erworben werden.
-Für Subfonds, die der Richtlinie 85/611/EWG unterliegen, können die Vereinfachungen des Abs. 4 angewendet werden.
+Die Vereinfachungen des Abs. 4 können entweder für den gesamten Dachfonds oder für dessen Subfonds, die der Richtlinie 85/611/EWG unterliegen, angewendet werden; eine Anwendung auf den Dachfonds und dessen Subfonds ist jedenfalls ausgeschlossen.
 (6) Veranlagungen in Aktien oder Geschäftsanteilen (§§ 75 ff. des Gesetzes über Gesellschaften mit beschränkter Haftung) von Kapitalgesellschaften, die in einem OECD-Mitgliedstaat ihren Sitz haben und deren ausschließlicher Unternehmenszweck in dem Erwerb und der Verwaltung von ertragbringenden Grundstücken und Gebäuden liegt, gelten als Veranlagungen nach Abs. 1 Z 3.
 (7) Wird bei Veranlagungen gemäß Abs. 1 Z 1 und 2, die auf ausländische Währung lauten, durch Kurssicherungsgeschäfte das Währungsrisiko beseitigt, so können diese Veranlagungen den auf Euro lautenden Veranlagungen zugeordnet werden.
 
