@@ -13,7 +13,7 @@ language_status: "official"
 # Angelegenheiten des eigenen Wirkungsbereiches nachstehend angeführten Gemeinden aus dem Bereich der örtlichen Baupolizei
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"LBG40006634","since":"2000-08-15","amended_by":"LGBl. Nr. 59/2000"} -->
+<!-- {"label":"Art. 1","id":"LBG40006635","since":"2002-01-05","amended_by":"LGBl. Nr. 7/2002"} -->
 
 - 1. In jenen Fällen, in denen nach der Gewerbeordnung die gewerbebehördliche Genehmigung der Betriebsanlage erforderlich ist: Feststellung in Zweifelsfällen, ob ein geringfügiges Bauvorhaben vorliegt oder ein Bauverfahren durchzuführen ist, Baufreigabe durch Anbringung eines Freigabevermerks, Erteilung von Baubewilligungen und Mitteilung eines beabsichtigten Abbruchs eines Gebäudes sowie Abbruchbewilligung. Die Übertragung bezieht sich auf den gesamten Bau, wenn auch nur ein Teil des Baues der gewerbebehördlichen Genehmigung unterliegt;
 - 2. für Bauten in Grünflächen (§ 16 des Burgenländischen Raumplanungsgesetzes): Feststellung in Zweifelsfällen, ob ein geringfügiges Bauvorhaben vorliegt oder ein Bauverfahren durchzuführen ist, Baufreigabe durch Anbringung eines Freigabevermerks, Erteilung von Baubewilligungen und Mitteilung eines beabsichtigten Abbruchs eines Gebäudes sowie Abbruchbewilligung;
@@ -72,7 +72,6 @@ Die Übertragung erfolgt bezüglich folgender Gemeinden:
   - - Neustift an der Lafnitz
   - - Oberwart
   - - Pinkafeld; die Übertragung der Bauagenden bezieht sich jedoch nicht auf die Z 1
-  - - Riedlingsdorf - die Übertragung der Bauagenden bezieht sich nur auf die Z 2 und Z 3 (Bauten im Grünland)
   - - Rotenturm an der Pinka
   - - Schandorf
   - - Wolfau
