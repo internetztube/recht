@@ -12,6 +12,12 @@ language_status: "official"
 
 # Lehrpläne – allgemeinbildende höhere Schulen
 
+## Art. 2
+<!-- {"label":"Art. 2","id":"NOR40070505","since":"2000-09-01","amended_by":"BGBl. II Nr. 133/2000"} -->
+
+**Artikel II**
+Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr. 244/1965, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 127/1999, werden die Unterrichtsgegenstände der in den Anlagen enthaltenen Lehrpläne, soweit sie nicht schon in den Anlagen 1 bis 6 leg. cit. erfasst sind, in die in den Stundentafeln der Lehrpläne angeführten Lehrverpflichtungsgruppen eingereiht. Hinsichtlich jener Unterrichtsgegenstände, die bereits in den Anlagen 1 bis 6 des oben angeführten Bundesgesetzes erfasst sind, wird in den Stundentafeln die Lehrverpflichtungsgruppe in Klammer gesetzt.
+
 ## Art. 3 § 1
 <!-- {"label":"Art. 3 § 1","id":"NOR40070506","since":"1985-09-01"} -->
 
