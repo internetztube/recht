@@ -27,10 +27,10 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, daß die P
 (6) (Anm.: aufgehoben durch BGBl. Nr. 297/1995)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12112115","since":"1996-05-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 2","id":"NOR40009822","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 **Ruhen des Anspruches**
-§ 2. Hinsichtlich des Ruhens der Sonderunterstützung bei Haft und Auslandsaufenthalt gilt § 89 des Allgemeinen Sozialversicherungsgesetzes. Weiters ruht die Sonderunterstützung während des Zeitraumes, für den Kündigungsentschädigung, Urlaubsentschädigung oder Urlaubsabfindung gebührt.
+§ 2. Hinsichtlich des Ruhens der Sonderunterstützung bei Haft und Auslandsaufenthalt gilt § 89 des Allgemeinen Sozialversicherungsgesetzes. Weiters ruht die Sonderunterstützung während des Zeitraumes, für den Kündigungsentschädigung oder eine Ersatzleistung für Urlaubsentgelt (Urlaubsabfindung, Urlaubsentschädigung) gebührt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12096593","since":"1974-01-01"} -->
@@ -164,7 +164,7 @@ Gleiches gilt in den Fällen der Z 1 auch wenn die Personen am 31. März 1996 ni
 (5) Der Bund hat der Versicherungsanstalt des österreichischen Bergbaues aus der Gebarung Arbeitsmarktpolitik den Aufwand für die Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes in der Höhe von 1 764 764 Schilling abzüglich der Beträge gemäß dem zweiten Satz mit Fälligkeit am 30. April 1996 zu ersetzen. Von vorgenannter Summe sind die Pensionsversicherungsbeiträge (§ 18 Abs. 4), die von den Arbeitgebern für den Monat April 1996 geleistet wurden, abzuziehen.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR40013518","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Art. 5","id":"NOR40013519","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Artikel V
 Wirksamkeitsbeginn
