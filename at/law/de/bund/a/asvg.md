@@ -693,6 +693,21 @@ In den Fällen der Z 1 hat der Hauptverband vor Erteilung der Zustimmung eine Be
 § 32. (1) Die Versicherungsträger und der Hauptverband sind Körperschaften des öffentlichen Rechtes und haben Rechtspersönlichkeit. Sie sind berechtigt, das Wappen der Republik Österreich in Siegeln, Drucksorten und Aufschriften zu führen.
 (2) Der allgemeine Gerichtsstand der Versicherungsträger und des Hauptverbandes ist das sachlich und örtlich zuständige Gericht ihres Sitzes.
 
+## § 33
+<!-- {"label":"§ 33","id":"NOR12093473","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**ABSCHNITT IV.**
+**Meldungen und Auskunftspflicht.**
+**An- und Abmeldung der Pflichtversicherten.**
+§ 33. (1) Die Dienstgeber (Auftraggeber) haben jeden von ihnen beschäftigten, nach diesem Bundesgesetz in der Krankenversicherung Pflichtversicherten (Vollversicherte und Teilversicherte) bei Beginn der Pflichtversicherung (§ 10) unverzüglich beim zuständigen Krankenversicherungsträger anzumelden und binnen sieben Tagen nach dem Ende der Pflichtversicherung abzumelden. Die An- sowie die Abmeldung des Dienstgebers wirkt auch für den Bereich der Unfall- und Pensionsversicherung, soweit der Beschäftigte in diesen Versicherungen pflichtversichert ist. Durch die Satzung des Trägers der Krankenversicherung kann die Meldefrist im allgemeinen bis zu sieben Tagen oder für einzelne Gruppen von Pflichtversicherten bis zu einem Monat erstreckt werden.
+(2) Abs. 1 gilt für die nur in der Unfall- und Pensionsversicherung sowie für die nur in der Unfallversicherung nach § 7 Z 3 lit. a Pflichtversicherten mit der Maßgabe, daß die Meldungen beim Träger der Krankenversicherung, der beim Bestehen einer Krankenversicherung nach diesem Bundesgesetz für sie sachlich und örtlich zuständig wäre, zu erstatten sind.
+(3) Für die gemäß § 4 Abs. 4 oder 5 beschäftigten Personen hat der Dienstgeber (Auftraggeber) die für diese Versicherung bedeutsamen Angaben und deren Änderungen, insbesondere
+- 1. die gemäß § 43 Abs. 2 Z 1 bis 5 vom Auftragnehmer gemeldeten Auskünfte,
+- 2. den Zeitpunkt des Vertragsabschlusses und den Erfüllungszeitpunkt oder die Vertragsdauer und
+- 3. die Art der Tätigkeit und die Höhe des vereinbarten Entgelts,
+zu melden. Die §§ 34 und 41 sind anzuwenden.
+(4) Die Anmeldung für die gemäß § 4 Abs. 4 und/oder 5 beschäftigten Personen kann unterbleiben, wenn auf Grund aller zum Zeitpunkt des Beginnes der Tätigkeit (Leistungserbringung) bekannten Umstände anzunehmen ist, daß der Betrag gemäß § 5a Abs. 1 im Durchschnitt der Kalendermonate der Pflichtversicherung auf Grund der Tätigkeit (Leistungserbringung) bzw. der Tätigkeiten (Leistungserbringungen) für ein und denselben Auftraggeber nicht überschritten wird und kein Dienstverhältnis gemäß § 4 Abs. 2 zum selben Auftraggeber (Dienstgeber) vorliegt. Bei Vorliegen eines Dienstverhältnisses gemäß § 4 Abs. 2 zum selben Auftraggeber (Dienstgeber) ist anstelle des Betrages gemäß § 5a Abs. 1 der Betrag gemäß § 5 Abs. 2 lit. c zu berücksichtigen. Bei einer Änderung der Umstände hat die Anmeldung unverzüglich ab Beginn des Monats, in welchem abzusehen ist, daß der Betrag gem. § 5a Abs. 1 im Durchschnitt der Kalendermonate des jeweiligen Kalenderjahres überschritten wird, zu erfolgen.
+
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12093474","since":"1997-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
@@ -1682,6 +1697,16 @@ Als Erwerbseinkommen auf Grund einer Erwerbstätigkeit gelten auch die im § 23 
 (5) Auf Verlangen des Versicherungsträgers haben die Anspruchsberechtigten Lebens- oder Witwen(Witwer)schaftsbestätigungen beizubringen. Solange diese Bestätigungen nicht beigebracht sind, können die Renten zurückgehalten werden.
 (6) Die Renten (Pensionen) und das Übergangsgeld aus der Unfall- und Pensionsversicherung sind in der Regel im Wege der Postsparkasse zu zahlen. Gebühren für die Auszahlung (Überweisung) von Geldleistungen aus der Unfall- und Pensionsversicherung sind vom Versicherungsträger zu tragen. Das gleiche gilt in der Krankenversicherung für die Auszahlung (Überweisung) der Geldleistungen sowie der anstelle von Sachleistungen gewährten Erstattungsbeträge.
 
+## § 105
+<!-- {"label":"§ 105","id":"NOR12093569","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Pensions(Renten)sonderzahlungen**
+§ 105. (1) Zu Renten aus der Unfallversicherung und Pensionen aus der Pensionsversicherung, die in den Monaten April bzw. September bezogen werden, gebührt je eine Sonderzahlung.
+(2) Wird die Pension (Rente) einer anderen Person oder Stelle als dem ehemals versicherten Berechtigten (den berechtigten Hinterbliebenen) auf Grund eines Anspruchsüberganges überwiesen, so werden die Sonderzahlungen nur geleistet, wenn sie dem Berechtigten ungeschmälert zukommen.
+(3) Die Sonderzahlung gebührt in der Höhe der für den Monat April bzw. September ausgezahlten Pension (Rente) einschließlich der Zuschüsse und der Ausgleichszulage. Ruht der Pensions(Renten)anspruch für den Monat April bzw. September ganz oder zum Teil wegen des Zusammentreffens mit einem Anspruch auf Krankengeld, so sind die Sonderzahlungen unter Außerachtlassung der Ruhensbestimmung des § 90 beziehungsweise des § 90a zu berechnen.
+(4) Die Sonderzahlungen sind zu im Monat April bzw. September laufenden Pensionen (Renten) in diesen Monaten, sonst zugleich mit der Aufnahme der laufenden Pensions(Renten)zahlung flüssigzumachen.
+(5) Ein schriftlicher Bescheid ist nur im Falle der Ablehnung und auch dann nur auf Begehren des Pensions(Renten)berechtigten zu erteilen.
+
 ## § 106
 <!-- {"label":"§ 106","id":"NOR12093571","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
 
@@ -1702,6 +1727,13 @@ Als Erwerbseinkommen auf Grund einer Erwerbstätigkeit gelten auch die im § 23 
 - 2. die Erstattung des zu Unrecht gezahlten Betrages in Teilbeträgen zulassen.
 (4) Zur Eintreibung der Forderungen der Versicherungsträger auf Grund der Rückforderungsbescheide ist den Versicherungsträgern die Einbringung im Verwaltungswege gewährt (§ 3 Abs. 3 Verwaltungsvollstreckungsgesetz 1950).
 (5) Das Recht auf Rückforderung nach Abs. 1 besteht im Falle des Todes des Anspruchsberechtigten gegenüber allen Personen, die zum Bezug der noch nicht erbrachten Leistungen berechtigt sind, soweit sie eine der im § 107a Abs. 1 bezeichneten Leistungen bezogen haben.
+
+## § 107a
+<!-- {"label":"§ 107a","id":"NOR12093573","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Bezugsberechtigung im Falle des Todes des Anspruchsberechtigten**
+§ 107a. (1) Ist im Zeitpunkt des Todes des Anspruchsberechtigten eine fällige Geldleistung (Erstattung von Kosten an Stelle von Sachleistungen) noch nicht ausgezahlt, so sind, sofern in diesem Bundesgesetz nichts anderes bestimmt wird, nacheinander der Ehegatte, die leiblichen Kinder, die Wahlkinder, die Stiefkinder, die Eltern, die Geschwister bezugsberechtigt, alle diese Personen jedoch nur, wenn sie mit dem Anspruchsberechtigten zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben. Steht der Anspruch mehreren Kindern, den Eltern oder mehreren Geschwistern des Verstorbenen zu, so sind sie zu gleichen Teilen bezugsberechtigt. Letztlich sind die Verlassenschaft nach dem Versicherten bzw. dessen Erben bezugsberechtigt.
+(2) Der Anspruch auf Kostenersatz gemäß § 131 Abs. 1 und 3 sowie auf Pflegekostenzuschuß gemäß § 150 steht nach dem Tode eines Versicherten den im Abs. 1 genannten Personen bzw. denjenigen Personen zu, die die Kosten an Stelle des Versicherten getragen haben.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12093574","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
@@ -1987,6 +2019,58 @@ gewährt werden.
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 609/1987)
 (2) Einer Krankheit im Sinne des Abs. 1 Z. 1 ist gleichzuhalten, wenn ein Versicherter (Angehöriger) in nicht auf Gewinn gerichteter Absicht einen Teil seines Körpers zur Übertragung in den Körper eines anderen Menschen spendet. Der Versicherungsfall der Krankheit gilt mit dem Zeitpunkt als eingetreten, in dem die erste ärztliche Maßnahme gesetzt wird, die der späteren Entnahme des Körperteiles voranzugehen hat.
 
+## § 121
+<!-- {"label":"§ 121","id":"NOR12093600","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Art der Leistungen.**
+§ 121. (1) Die Leistungen der Krankenversicherung werden gewährt als:
+- 1. Pflichtleistungen, und zwar als gesetzliche Mindestleistungen oder als satzungsmäßige Mehrleistungen;
+- 2. freiwillige Leistungen.
+(2) Pflichtleistungen sind Leistungen, auf die ein Rechtsanspruch besteht. Freiwillige Leistungen sind Leistungen, die auf Grund gesetzlicher oder satzungsmäßiger Vorschriften gewährt werden können, ohne daß auf sie ein Rechtsanspruch besteht.
+(3) Der Versicherungsträger kann unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit und das wirtschaftliche Bedürfnis der Versicherten über die gesetzlichen Mindestleistungen hinausgehende Mehrleistungen innerhalb der in den folgenden Bestimmungen festgesetzten Grenzen in der Satzung vorsehen (satzungsmäßige Mehrleistungen). Durch die Satzung kann der Anspruch auf Mehrleistungen von der Erfüllung einer Wartezeit von sechs Monaten innerhalb der letzten zwölf Monate vor Eintritt des Versicherungsfalles abhängig gemacht werden.
+(4) Sofern nach Maßgabe der Bestimmungen dieses Bundesgesetzes oder der Satzung der Anspruch von der Erfüllung einer Wartezeit abhängig ist, sind auf diese anzurechnen:
+- 1. Zeiten einer Krankenversicherung nach diesem oder einem anderen Bundesgesetz,
+- 2. Zeiten der Zugehörigkeit zu einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers,
+- 3. Zeiten, während derer der Versicherte Anspruch auf Leistungen aus dem Versicherungsfall der Krankheit, der Arbeitsunfähigkeit infolge Krankheit oder Mutterschaft hat, sofern dieser Anspruch nicht gemäß § 122 Abs. 2 Z. 2 oder Abs. 3 entstanden ist, und zwar
+  - a) die ersten drei Tage der Arbeitsunfähigkeit infolge Krankheit, für die gemäß § 138 Abs. 1 Anspruch auf Krankengeld nicht besteht,
+  - b) Zeiten eines Anspruches auf Kranken- oder Wochengeld, auch wenn dieser Anspruch ruht,
+  - c) Zeiten der Gewährung der Anstaltspflege oder der Unterbringung in einem Genesungs-, Erholungs- oder Kurheim oder in einer Sonderkrankenanstalt auf Rechnung eines Versicherungsträgers oder
+  - d) Zeiten eines Anspruches auf Ersatz der Verpflegskosten gemäß § 131 oder auf Pflegekostenzuschuß gemäß § 150 gegenüber einem Versicherungsträger;
+- 4. Zeiten, während derer die Voraussetzungen für die Angehörigeneigenschaft nach diesem oder einem anderen Bundesgesetz erfüllt waren, sowie Zeiten der Zugehörigkeit als Angehöriger zu einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers;
+(Anm.: Z 5 aufgehoben durch BGBl. Nr. 684/1978)
+(Anm.: Z 6 aufgehoben durch BGBl. Nr. 585/1980)
+- 7. bei Selbstversicherten nach § 16, sofern innerhalb von sechs Wochen
+  - a) nach dem Tod des Versicherten von dessen Angehörigen (§ 123),
+  - b) nach Nichtigerklärung, Aufhebung oder Scheidung der Ehe mit dem Versicherten vom früheren Ehegatten,
+  - c) nach dem Ausscheiden des Versicherten aus der Pflichtversicherung und Übernahme einer Erwerbstätigkeit im Ausland von dessen Angehörigen (§ 123)
+die Selbstversicherung aufgenommen wird, die in Z. 1 bis 3 bezeichneten Zeiten, die der Versicherte zurückgelegt hat.
+Zeiten der in der Z. 1 bis 7 genannten Art, die sich zeitlich decken, sind nur einfach zu zählen.
+
+## § 122
+<!-- {"label":"§ 122","id":"NOR12093601","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Anspruchsberechtigung während der Dauer der Versicherung und nach dem Ausscheiden aus der Versicherung.**
+§ 122. (1) Der Versicherte hat nach Maßgabe der folgenden Bestimmungen Anspruch auf die Leistungen der Krankenversicherung für sich und seine Angehörigen (§ 123), wenn der Versicherungsfall
+- a) während der Versicherung oder
+- b) vor dem auf das Ende der Versicherung nächstfolgenden Arbeitstag
+eingetreten ist (§ 120). Die Leistungen aus dem Versicherungsfall der Krankheit werden auch gewährt, wenn die Krankheit im Zeitpunkt des Beginnes der Versicherung bereits bestanden hat. Die Leistungen sind in allen diesen Fällen auch über das Ende der Versicherung hinaus weiterzugewähren, solange die Voraussetzungen für den Anspruch gegeben sind.
+(2) Für Versicherungsfälle, die nach dem Ende der Versicherung oder nach Ablauf des im Abs. 1 lit. b bezeichneten Zeitraumes eintreten, sind Leistungen, und zwar auch für Familienangehörige, nach Maßgabe der folgenden Bestimmungen zu gewähren:
+- 1. an Personen, die Anspruch aus dem Versicherungsfall der Krankheit, der Arbeitsunfähigkeit infolge Krankheit oder der Mutterschaft haben, sofern dieser Anspruch nicht gemäß Z. 2 oder Abs. 3 entstanden ist, und zwar
+  - a) während der ersten drei Tage der Arbeitsunfähigkeit infolge Krankheit, für die gemäß § 138 Abs. 1 ASVG Anspruch auf Krankengeld nicht besteht,
+  - b) während des Anspruches auf Kranken- oder Wochengeld, auch wenn dieser Anspruch ruht,
+  - c) während der Gewährung der Anstaltspflege oder der Unterbringung in einem Genesungs-, Erholungs- oder Kurheim oder in einer Sonderkrankenanstalt auf Rechnung eines Versicherungsträgers oder
+  - d) während des Anspruches auf Ersatz der Verpflegskosten gemäß § 131 oder auf Pflegekostenzuschuß gemäß § 150 gegenüber einem Versicherungsträger;
+- 2. an Personen, die innerhalb der letzten zwölf Monate vor dem Ausscheiden aus der durch eine Beschäftigung (ein Lehr- oder Ausbildungsverhältnis) begründeten Pflichtversicherung mindestens 26 Wochen oder unmittelbar vorher mindestens sechs Wochen versichert waren und sogleich nach dem Ausscheiden aus der Pflichtversicherung erwerbslos geworden sind, wenn der Versicherungsfall während der Erwerbslosigkeit und binnen drei Wochen nach dem Ausscheiden aus der Pflichtversicherung eintritt. War der Versicherte im Zeitpunkt des Ausscheidens aus der Pflichtversicherung infolge Krankheit arbeitsunfähig oder bestand zu diesem Zeitpunkt Anspruch auf Wochengeld, so beginnt die Frist von drei Wochen erst ab dem Erlöschen des Anspruches auf Krankengeld (Anstaltspflege) bzw. Wochengeld zu laufen. Die Frist von drei Wochen verlängert sich
+  - a) um die Dauer eines auf Grund der Bestimmungen des Wehrgesetzes 1990 zu leistenden ordentlichen oder außerordentlichen Präsenzdienstes – ausgenommen um Zeiten einer Pflichtversicherung gemäß § 8 Abs. 1 Z 1 lit. e und Z 5 – bzw. eines auf Grund der Bestimmungen des Zivildienstgesetzes zu leistenden ordentlichen oder außerordentlichen Zivildienstes bzw. eines Auslandsdienstes gemäß § 12b des Zivildienstgesetzes;
+  - b) um jenen Zeitraum, um den die Dauer des Anspruchsverlustes auf Arbeitslosengeld oder Notstandshilfe gemäß den §§ 10, 11 bzw. 25 Abs. 2 AlVG über die Frist von drei Wochen hinausgeht;
+- 3. an Personen, die gemäß § 12 Abs. 3 lit. g AlVG nicht als arbeitslos gelten bzw. die gemäß § 26 Abs. 3 lit. e AlVG keinen Anspruch auf Karenzurlaubsgeld haben;
+- 4. an Personen, denen das Karenzurlaubsgeld gemäß § 31 Abs. 1 AlVG gewährt wird, bis zur Vollendung des zweiten Lebensjahres des Kindes.
+(3) Über die Bestimmungen des Abs. 2 hinaus sind die Leistungen aus dem Versicherungsfall der Mutterschaft auch zu gewähren, wenn der Versicherungsfall nach dem Ende der Pflichtversicherung eintritt und der Beginn der 32. Woche vor dem Eintritt des Versicherungsfalles in den Zeitraum des Bestandes der beendeten Pflichtversicherung, die mindestens 13 Wochen bzw. drei Kalendermonate ununterbrochen gedauert haben muß, fällt; fallen in diesen Zeitraum auch Zeiten der Arbeitsunfähigkeit infolge Krankheit oder Zeiten eines Leistungsbezuges aus dem Versicherungsfall der Mutterschaft, so gelten solche Zeiten bei der Anwendung dieser Bestimmung als Zeiten der Pflichtversicherung. Dies gilt jedoch nicht, wenn die Pflichtversicherung auf Grund einer einvernehmlichen Lösung des Dienstverhältnisses, einer Kündigung durch die Dienstnehmerin, eines unberechtigten vorzeitigen Austrittes oder einer verschuldeten Entlassung der Dienstnehmerin geendet hat oder wenn die Dienstnehmerin aus einem dieser Gründe unmittelbar im Anschluß an einen Zeitraum des Bezuges eines Karenzurlaubsgeldes nach den Bestimmungen des Arbeitslosenversicherungsgesetzes 1977 ihre vorherige Beschäftigung nicht wieder aufgenommen hat. Die Voraussetzung von mindestens 13 Wochen bzw. drei Kalendermonaten entfällt, wenn die Versicherte in den letzten 36 Monaten vor dem Ausscheiden aus der Pflichtversicherung mindestens zwölf Monate in der Krankenversicherung nach diesem oder einem anderen Bundesgesetz pflichtversichert war. Tritt in der Zeit zwischen dem Ende der Pflichtversicherung und dem Eintritt des Versicherungsfalles oder danach während der Zeit, für die Anspruch auf Leistungen aus dem Versicherungsfall der Mutterschaft besteht, der Versicherungsfall der Krankheit ein, gebühren die Leistungen aus diesem Versicherungsfall.
+(4) Erwerbslosigkeit im Sinne des Abs. 2 Z. 2 liegt auch vor, wenn bei einem mehrfach Versicherten (§ 128) ein versicherungspflichtiges Beschäftigungsverhältnis endet und das Entgelt aus den weiterbestehenden Beschäftigungs(Lehr)verhältnissen den Betrag von 2 707 S (Anm. 1) monatlich nicht übersteigt; das gleiche gilt, wenn der aus der Pflichtversicherung Ausgeschiedene eine selbständige Erwerbstätigkeit ausübt, aus der er ein 2 707 S (Anm. 1) monatlich nicht übersteigendes Einkommen erzielt. An die Stelle des Betrages von 2 707 S (Anm. 1) tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. In sonstigen Fällen werden Leistungen nach Abs. 2 Z. 2 sowie nach Abs. 3 nicht gewährt, sobald die betreffende Person auf Grund dieses Bundesgesetzes oder auf Grund anderer gesetzlicher Vorschrift in der Krankenversicherung versichert ist oder wenn sie sich ins Ausland begibt. Die Selbstversicherung in der Krankenversicherung (§ 16), die Krankenversicherung wegen Bezuges einer Pension aus der Sozialversicherung oder eines Ruhe- bzw. Versorgungsbezuges aus einem öffentlich-rechtlichen Dienstverhältnis, ferner die Krankenversicherung der Kriegshinterbliebenen nach dem Kriegsopferversorgungsgesetz 1957 und die Krankenversicherung der Hinterbliebenen nach dem Heeresversorgungsgesetz lassen den Anspruch auf Leistungen nach Abs. 2 Z. 2 sowie nach Abs. 3 unberührt.
+(5) Wo im folgenden Versicherte als Anspruchsberechtigte genannt werden, sind hierunter, soweit nichts anderes bestimmt wird, auch die im Abs. 2 bezeichneten aus der Versicherung ausgeschiedenen anspruchsberechtigten Personen zu verstehen.
+(_________________
+Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 4 482 S)
+
 ## § 123
 <!-- {"label":"§ 123","id":"NOR12093602","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
 
@@ -2026,6 +2110,16 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 - 1. bis zum dritten Grad verwandt oder verschwägert sind und
 - 2. ständig in Hausgemeinschaft leben.
 
+## § 124
+<!-- {"label":"§ 124","id":"NOR12093603","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Sonderregelungen für Selbstversicherte und Rentner.**
+§ 124. (1) Bei den Selbstversicherten in der Krankenversicherung ist die Leistungspflicht allgemein, soweit nicht für einzelne Leistungen eine längere Wartezeit vorgesehen ist, von der Erfüllung einer Wartezeit von drei Monaten unmittelbar vor Eintritt des Versicherungsfalles abhängig. Dies gilt nicht für die im § 16 Abs. 2 bezeichneten Personen, sofern ihre Beiträge von der Beitragsgrundlage nach § 76 Abs. 1 Z 2 erster Halbsatz berechnet werden. Durch die Satzung kann die Wartezeit auf sechs Monate unmittelbar vor Eintritt des Versicherungsfalles erweitert werden. Die Satzung kann ferner für Selbstversicherte auch den Kreis der Angehörigen einschränken, doch dürfen die Kinder (§ 123 Abs. 2 Z. 2 bis 6) nicht ausgeschlossen werden.
+(2) Das Erfordernis der Erfüllung der Wartezeit entfällt, wenn der Selbstversicherte in den unmittelbar vor Beginn der Selbstversicherung vorangegangenen zwölf Monaten mindestens 26 Wochen oder unmittelbar vorher mindestens sechs Wochen nach diesem oder einem anderen Bundesgesetz krankenversichert war oder für ihn eine Anspruchsberechtigung in einer solchen Krankenversicherung bestand; ist die Pflichtversicherung oder die darauf beruhende Anspruchsberechtigung infolge einer Aussperrung oder eines Streiks erloschen, entfällt ebenfalls das Erfordernis der Erfüllung der Wartezeit. Die Frist von zwölf Monaten verlängert sich um die Zeiten, während derer der aus der Pflichtversicherung ausgeschiedene Selbstversicherte
+- 1. auf Rechnung eines Versicherungsträgers Anstaltspflege erhielt oder auf Rechnung eines Versicherungsträgers in einem Genesungs-, Erholungs- oder Kurheim oder in einer Sonderkrankenanstalt untergebracht war oder Anspruch auf Pflegegebührenersatz gemäß § 131 oder auf Pflegekostenzuschuß gemäß § 150 einem Versicherungsträger gegenüber hatte oder
+- 2. Kranken- oder Wochengeld bezogen hat.
+(3) Ist der Rentner (§ 8 Abs. 1 Z. 1) oder ein Angehöriger des Rentners (§ 123) in einer Versorgungsanstalt oder in einer Anstalt der Sozialhilfe, in der er im Rahmen seiner gesamten Betreuung ärztliche Hilfe und Heilmittel erhält, untergebracht, so besteht während der Dauer dieser Unterbringung für seine Person kein Anspruch auf diese Leistungen der Krankenversicherung.
+
 ## § 125
 <!-- {"label":"§ 125","id":"NOR12093604","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
 
@@ -2064,6 +2158,15 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (3) Erstreckt sich der örtliche Wirkungsbereich eines Versicherungsträgers über das Gebiet eines Landes hinaus, so kann dieser Versicherungsträger, sofern es zur besseren Betreuung der Versicherten und ihrer Angehörigen angebracht ist, einen anderen nach dem Wohnsitz oder gewöhnlichen Aufenthalt des Versicherten (der Angehörigen) zuständigen Versicherungsträger gegen Kostenersatz mit der Erbringung der Leistungen betrauen. Abs. 1 vorletzter und letzter Satz sind entsprechend anzuwenden.
 (4) Das Ersuchen um Betreuung von Versicherten (Angehörigen) ist an die Gebietskrankenkasse zu richten, in deren Sprengel der Wohnsitz oder gewöhnliche Aufenthalt des Versicherten (seiner Angehörigen) liegt.
 (5) Der Hauptverband kann mit Zustimmung des Bundesministers für soziale Verwaltung bindende Richtlinien über die Form der Inanspruchnahme sowie die Festsetzung und die Verrechnung des Kostenersatzes aufstellen. Diese Richtlinien sind in der Fachzeitschrift „Soziale Sicherheit“ zu verlautbaren.
+
+## § 130
+<!-- {"label":"§ 130","id":"NOR12093609","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Erkrankung im Ausland.**
+§ 130. (1) Hält sich ein in der Krankenversicherung Pflichtversicherter im dienstlichen Auftrag im Ausland auf, so erhält er für die Dauer des Auslandsaufenthaltes die ihm beim zuständigen Versicherungsträger zustehenden Leistungen vom Dienstgeber. Solange der Dienstgeber das Entgelt im Sinne des § 49 Abs. 1, 3 und 4 weiter gewährt, beschränkt sich die vorstehende Verpflichtung des Dienstgebers auf die Sachleistungen.
+(2) Der Dienstgeber hat binnen einem Monat den Eintritt des Versicherungsfalles dem Versicherungsträger mitzuteilen; dieser kann die Leistungen auch selbst erbringen.
+(3) Der Versicherungsträger erstattet dem Dienstgeber die Kosten. Als Ersatz der Kosten für Heilmittel ist höchstens ein Dreißigstel, für ärztliche Hilfe höchstens ein Zwanzigstel der Höchstbeitragsgrundlage (§ 45 Abs. 1) für jeden Kalendertag der Behandlungszeit zu bezahlen. Für Heilbehelfe sind höchstens jene Kosten zu ersetzen, die dem Versicherungsträger bei Inanspruchnahme der Leistung im Inland erwachsen wären. Für die Unterbringung in einer Krankenanstalt leistet der Versicherungsträger einen Pflegekostenzuschuß gemäß § 150 Abs. 2.
+(4) Die im Abs. 3 als Ersatz der Kosten für Heilmittel und ärztliche Hilfe für den Kalendertag der Behandlungszeit vorgesehenen Höchstsätze werden für jene Zeit verdoppelt, in welcher der Anspruch des Versicherten auf Krankengeld gemäß § 143 Abs. 1 Z. 3 zur Gänze ruht.
 
 ## § 131
 <!-- {"label":"§ 131","id":"NOR12093610","since":"1996-08-01","amended_by":"BGBl. Nr. 764/1996"} -->
@@ -2297,6 +2400,39 @@ In den Fällen des Abs. 1 Z. 3 hat eine Erhöhung der Geld- und Sachbezüge, die
 - 2. trotz Vorliegens der Voraussetzungen des § 144 Abs. 2 die Anstaltspflege ablehnt oder
 - 3. wiederholt Bestimmungen der Krankenordnung oder Anordnungen des behandelnden Arztes verletzt hat,
 in allen diesen Fällen, wenn der Versicherte vorher auf die Folgen seines Verhaltens schriftlich hingewiesen worden ist.
+
+## § 144
+<!-- {"label":"§ 144","id":"NOR12093628","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**4. UNTERABSCHNITT.**
+**Anstaltspflege, medizinische Hauskrankenpflege**
+**Gewährung der Pflege in Krankenanstalten, die über Landesfonds finanziert werden, oder der medizinischen Hauskrankenpflege**
+§ 144. (1) Pflege in der allgemeinen Gebührenklasse einer Krankenanstalt, die über Landesfonds finanziert wird (landesfondsfinanzierte Krankenanstalt), ist, sofern im Sprengel des Versicherungsträgers eine solche Krankenanstalt besteht und der Erkrankte nicht mit seiner Zustimmung in einer anderen Krankenanstalt untergebracht wird, zu gewähren, wenn und solange es die Art der Krankheit erfordert. § 134 gilt entsprechend. Wenn und solange es die Art der Krankheit zuläßt, ist anstelle von Anstaltspflege medizinische Hauskrankenpflege zu gewähren (§ 151). Die Anstaltspflege kann auch gewährt werden, wenn die Möglichkeit einer medizinischen Hauskrankenpflege nicht gegeben ist.
+(2) Der Erkrankte ist verpflichtet, sich einer Anstaltspflege zu unterziehen,
+- a) wenn die Art der Krankheit eine Behandlung oder Pflege erfordert, die bei häuslicher Pflege nicht gewährleistet ist, oder
+- b) wenn das Verhalten oder der Zustand des Erkrankten seine fortgesetzte Beobachtung erfordert, oder
+- c) wenn der Erkrankte wiederholt den Bestimmungen der Krankenordnung zuwidergehandelt hat, oder
+- d) wenn es sich um eine ansteckende Krankheit handelt.
+(3) Ist die Anstaltspflege oder die medizinische Hauskrankenpflege nicht durch die Notwendigkeit ärztlicher Behandlung bedingt (Asylierung), so wird sie nicht gewährt.
+(4) Als Anstaltspflege gilt nicht die Unterbringung in einem Heim für Genesende, die ärztlicher Behandlung und besonderer Wartung bedürfen (§ 2 Abs. 1 Z. 3 Krankenanstaltengesetz, BGBl. Nr. 1/1957), in einer Pflegeanstalt für chronisch Kranke, die ärztlicher Betreuung und besonderer Pflege bedürfen (§ 2 Abs. 1 Z. 4 Krankenanstaltengesetz, BGBl. Nr. 1/1957) oder in einer Sonderkrankenanstalt, die vorwiegend der Rehabilitation von Versicherten dient.
+(5) Sofern der körperliche Zustand des Erkrankten oder die Entfernung seines Wohnsitzes seine Beförderung in die oder aus der Anstalt erfordert, sind auch die notwendigen Kosten einer solchen Beförderung vom Versicherungsträger unter Bedachtnahme auf § 135 Abs. 4 zu übernehmen.
+
+## § 145
+<!-- {"label":"§ 145","id":"NOR12093629","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Einweisung in Krankenanstalten, die über Landesfonds finanziert werden**
+§ 145. (1) Der Erkrankte ist, wenn Anstaltspflege gemäß § 144 gewährt wird, in eine landesfondsfinanzierte Krankenanstalt einzuweisen. Hiebei sind Wünsche des Erkrankten insoweit zu berücksichtigen, als die Art der Krankheit es zuläßt und dadurch kein Mehraufwand für den Versicherungsträger eintritt.
+(2) In Fällen, in denen mit der Aufnahme in die Anstaltspflege bis zur Einweisung durch den Versicherungsträger ohne Gefahr für den Erkrankten nicht zugewartet werden konnte, ist die Aufnahme in eine landesfondsfinanzierte Krankenanstalt der Einweisung durch den Versicherungsträger gleichzuhalten, sofern die übrigen Voraussetzungen für den Anspruch auf Anstaltspflege gegeben sind. Die Krankenanstalt zeigt dem Versicherungsträger die Aufnahme binnen acht Tagen an.
+
+## § 149
+<!-- {"label":"§ 149","id":"NOR12093633","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Beziehungen zu anderen als in § 148 genannten Krankenanstalten**
+§ 149. (1) Der Erkrankte kann auch in eine eigene Krankenanstalt des Versicherungsträgers oder in eine andere als in § 148 genannte Krankenanstalt eingewiesen werden, mit der der leistungszuständige Versicherungsträger in einem Vertragsverhältnis steht, wenn im Sprengel des Versicherungsträgers keine Krankenanstalt im Sinne des § 148 besteht oder der Erkrankte zustimmt. In diesem Fall ist die Pflege in einer solchen Krankenanstalt der Pflege in einer Krankenanstalt im Sinne des § 148 bei der Anwendung der Bestimmungen des § 145 Abs. 2 gleichzuhalten. § 144 Abs. 3 gilt entsprechend.
+(2) (Grundsatzbestimmung) Die Verträge mit den in Abs. 1 genannten Krankenanstalten bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form und haben insbesondere nähere Bestimmungen über die Einweisung, die Einsichtnahme in alle Unterlagen für die Beurteilung des Krankheitsfalles, wie zB in die Krankengeschichte, Röntgenaufnahmen, Laboratoriumsbefunde, ferner über die ärztliche Untersuchung durch einen vom Versicherungsträger beauftragten Facharzt in der Anstalt im Einvernehmen mit dieser zu enthalten.
+(3) Die Höhe der Verpflegskosten (stationäre Pflege) und die Zahlungsbedingungen hiefür sind durch Verträge festzulegen, die für die Träger der Sozialversicherung durch den Hauptverband abzuschließen sind. Nicht umfaßt hievon sind die von einem Träger der Sozialversicherung eingerichteten Krankenanstalten.
+(4) Für die von der Allgemeinen Unfallversicherungsanstalt eingerichteten Krankenanstalten sind die Höhe der Verpflegskosten und die Zahlungsbedingungen hiefür durch einen Vertrag festzulegen. Dieser ist für die Träger der Krankenversicherung durch den Hauptverband mit der Allgemeinen Unfallversicherungsanstalt abzuschließen.
+(5) § 447f Abs. 6 ist mit der Maßgabe anzuwenden, daß der Kostenbeitrag an den Träger der Sozialversicherung zu leisten ist.
 
 ## § 150a
 <!-- {"label":"§ 150a","id":"NOR12093635","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
@@ -2751,6 +2887,23 @@ für 2001: 131 420 S)
 
 **Vorbeugende Maßnahmen gegen Berufskrankheiten**
 § 188a. Zur Abwendung der Gefahr des Entstehens oder Wiederentstehens einer Berufskrankheit bei einem Versicherten kann der Versicherungsträger Leistungen der im § 189 Abs. 2 angeführten Art gewähren.
+
+## § 189
+<!-- {"label":"§ 189","id":"NOR12093680","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**ABSCHNITT III.**
+**Leistungen.**
+**1. UNTERABSCHNITT.**
+**Leistungen im Falle einer körperlichen Schädigung des Versicherten.**
+**Unfallheilbehandlung.**
+§ 189. (1) Die Unfallheilbehandlung hat mit allen geeigneten Mitteln die durch den Arbeitsunfall oder die Berufskrankheit hervorgerufene Gesundheitsstörung oder Körperbeschädigung sowie die durch den Arbeitsunfall oder die Berufskrankheit verursachte Minderung der Erwerbsfähigkeit bzw. der Fähigkeit zur Besorgung der lebenswichtigen persönlichen Angelegenheiten zu beseitigen oder zumindest zu bessern und eine Verschlimmerung der Folgen der Verletzung oder Erkrankung zu verhüten.
+(2) Die Unfallheilbehandlung umfaßt insbesondere:
+- 1. ärztliche Hilfe;
+- 2. Heilmittel;
+- 3. Heilbehelfe;
+- 4. Pflege in Kranken-, Kur- und sonstigen Anstalten.
+In den Fällen der Z 1 bis 4 sowie im Zusammenhang mit der körpergerechten Anpassung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln können Reise- und Transportkosten nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten übernommen werden.
+(3) Grundsatzbestimmung. Gemäß Art. 12 Abs. 1 Z. 1 des Bundes-Verfassungsgesetzes in der Fassung von 1929 gilt als Grundsatz, daß die Unfallversicherungsträger im Rahmen der im § 148 geregelten Beziehungen zu den landesfondsfinanzierten Krankenanstalten den Krankenversicherungsträgern gleichgestellt sind.
 
 ## § 190
 <!-- {"label":"§ 190","id":"NOR12093681","since":"1956-01-01"} -->
@@ -4493,6 +4646,26 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 § 301. (1) Zur Erreichung des im § 300 Abs. 3 angestrebten Zieles dienen die Maßnahmen gemäß den §§ 302 bis 304. Die Pensionsversicherungsträger gewähren diese Maßnahmen nach pflichtgemäßem Ermessen unter Berücksichtigung der Neigung, Eignung und der bisherigen Tätigkeit des Behinderten, bei den im § 300 Abs. 1 bezeichneten Pensionsbeziehern auch unter Berücksichtigung des Alters, des Zustandes des Leidens oder Gebrechens sowie der Dauer des Pensionsbezuges, sofern und solange die Erreichung dieses Zieles zu erwarten ist.
 (2) Unter Berücksichtigung der Auslastung der eigenen Einrichtungen können die Pensionsversicherungsträger auch Angehörigen (§ 123) eines Versicherten oder eines Pensionisten oder Beziehern von Waisenpensionen (§ 260), die an einer körperlichen, geistigen oder psychischen Behinderung leiden, Maßnahmen der Rehabilitation gemäß § 302 Abs. 1 Z. 1 und 4 und § 304 gewähren; ihre Gewährung ist an die Voraussetzung geknüpft, daß ohne diese Maßnahmen dem Versicherten (Pensionisten) Auslagen erwachsen würden, die seine wirtschaftlichen Verhältnisse übersteigen.
 
+## § 302
+<!-- {"label":"§ 302","id":"NOR12093827","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Medizinische Maßnahmen**
+§ 302. (1) Die medizinischen Maßnahmen der Rehabilitation umfassen:
+- 1. die Unterbringung in Krankenanstalten, die vorwiegend der Rehabilitation dienen;
+- 2. die Gewährung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln einschließlich der notwendigen Änderung, Instandsetzung und Ersatzbeschaffung sowie der Ausbildung im Gebrauch der Hilfsmittel in sinngemäßer Anwendung des § 202;
+- 3. die Gewährung ärztlicher Hilfe sowie die Versorgung mit Heilmitteln und Heilbehelfen, wenn diese Leistungen unmittelbar im Anschluß an eine oder im Zusammenhang mit einer der in Z. 1 und 2 genannten Maßnahmen erforderlich sind.
+(Anm.: Z 4 aufgehoben durch BGBl. Nr. 411/1996)
+In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpassung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln können Reise- und Transportkosten nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen übernommen werden.
+(2) Die Maßnahmen nach Abs. 1 werden vom Pensionsversicherungsträger gewährt, wenn und soweit sie nicht aus einer gesetzlichen Krankenversicherung gewährt werden. Der Pensionsversicherungsträger kann die Gewährung der von einem Krankenversicherungsträger nach Maßgabe des § 154a zu erbringenden medizinischen Maßnahmen der Rehabilitation jederzeit an sich ziehen. Er tritt hinsichtlich dieser Maßnahmen dem Versicherten gegenüber in alle Pflichten und Rechte des Krankenversicherungsträgers ein, soweit die zu gewährenden Leistungen mit den medizinischen Maßnahmen der Rehabilitation in Zusammenhang stehen. Der Pensionsversicherungsträger hat in diesen Fällen dem Krankenversicherungsträger anzuzeigen, daß er von einem bestimmten Tag an die Gewährung übernimmt; von diesem Zeitpunkt an hat der Versicherte gegen den Krankenversicherungsträger keinen Anspruch auf die entsprechenden Leistungen der Krankenversicherung.
+(3) Grundsatzbestimmung. Gemäß Art. 12 Abs. 1 Z. 1 des Bundes-Verfassungsgesetzes in der Fassung von 1929 gilt als Grundsatz, daß die Pensionsversicherungsträger im Rahmen der im § 148 geregelten Beziehungen zu den landesfondsfinanzierten Krankenanstalten den Krankenversicherungsträgern gleichgestellt sind.
+(4) Werden Versicherte (Pensionisten) für Rechnung des Pensionsversicherungsträgers in einer der in Abs. 1 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 70 S (Anm. 1) pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1997, der unter Bedachtnahme auf § 108 Abs. 9 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag. Der Pensionsversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Pensionsversicherungsträger zu entrichten und darf für jeden Versicherten für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
+(________________
+Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 73 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 75 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 76 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 78 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
+
 ## § 303
 <!-- {"label":"§ 303","id":"NOR12093828","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
 
@@ -4776,6 +4949,19 @@ In den Fällen der lit. b und c kann der Dienstnehmer oder sein anspruchsberecht
 § 322. (1) Die Versicherungsträger, die Krankenanstalten, Heil(Kur)anstalten, Erholungs- und Genesungsheime sowie ähnliche Einrichtungen betreiben, sollen mit anderen Versicherungsträgern, die diese Einrichtungen für ihre Versicherten in Anspruch nehmen, über die zu ersetzenden Verpflegskosten Vereinbarungen treffen.
 (2) Kommt eine Vereinbarung im Sinne des Abs. 1 nicht zustande, setzt der Hauptverband die Verpflegskosten mit verbindlicher Wirkung fest.
 
+## § 322a
+<!-- {"label":"§ 322a","id":"NOR12093860","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Belastungsausgleich der Krankenversicherungsträger für den Aufwand für Anstalts(Entbindungsheim)pflege**
+§ 322a. (1) Die sich aus der Durchführung der Vereinbarung gemäß Art. 15a B-VG über die Reform des Gesundheitswesens und der Krankenanstaltenfinanzierung für die Jahre 1997 bis 2000 ergebenden unterschiedlichen Belastungen der Krankenversicherungsträger werden über ein vom Hauptverband zu führendes Verrechnungskonto nach Maßgabe der folgenden Abs. 2 bis 7 ausgeglichen.
+(2) Der Hauptverband hat für jeden Krankenversicherungsträger bis Ende Oktober des Folgejahres einen Erhöhungsprozentsatz der Beitragseinnahmen eines Geschäftsjahres gegenüber den Beitragseinnahmen des Jahres 1994 zu errechnen; dieser ist auf zwei Dezimalstellen zu runden. Die Beitragseinnahmen sind dabei ausgehend vom Jahr 1994 jährlich gegenüberzustellen. Für den Gesamterhöhungsprozentsatz ist das Produkt der Erhöhungsprozentsätze über die einzelnen Jahre zu bilden. Die Berechnung der jährlichen Erhöhungsprozentsätze bis zum Jahr 1997 hat unter Berücksichtigung der Bestimmungen des § 28 Abs. 6 und 7 des Krankenanstaltengesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 853/1995 zu erfolgen. Die Berechnung der jährlichen Erhöhungsprozentsätze für die Jahre 1998 bis 2000 hat unter Berücksichtigung der Bestimmungen des § 447f Abs. 1 zu erfolgen.
+(3) Der von jedem Krankenversicherungsträger im Jahr 1994 für Anstalts- und Entbindungsheimpflege aufgewendete Betrag ist um den Prozentsatz gemäß Abs. 2 erster Satz zu erhöhen (Sollbetrag).
+(4) Der von jedem Krankenversicherungsträger im Jahr 1994 für Anstalts- und Entbindungsheimpflege aufgewendete Betrag ist für das Geschäftsjahr 1997 mit dem Produkt der endgültigen Hundertsätze auf Grund der Bestimmungen des § 28 Abs. 6 und 7 des Krankenanstaltengesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 853/1995 für die Jahre 1995 bis 1997 zu erhöhen. Für jedes weitere Geschäftsjahr bis zum Jahr 2000 sind diese Beträge um jenen Prozentsatz zu erhöhen, um den die Pauschalbeiträge gemäß § 447f Abs. 1 für die jeweiligen Jahre angehoben werden. Die für jeden Krankenversicherungsträger errechneten Beträge sind mit dem Sollbetrag (Abs. 3) zu vergleichen.
+(5) Liegt der gemäß Abs. 4 ermittelte Betrag über dem Sollbetrag, hat der betreffende Krankenversicherungsträger Anspruch auf Zuweisung aus dem Verrechnungskonto nach Maßgabe der Bestimmungen der Abs. 7 und 8; allfällige Ansprüche sind jeweils bis 15. November eines jeden Folgejahres geltend zu machen.
+(6) Liegt der gemäß Abs. 4 ermittelte Betrag unter dem Sollbetrag, hat der Versicherungsträger die Differenz dem Hauptverband bis 15. November eines jeden Folgejahres zu melden.
+(7) Übersteigen die Ansprüche nach Abs. 5 die Summe der Differenzbeträge nach Abs. 6, hat der Hauptverband die betreffenden Krankenversicherungsträger aufzufordern, die entsprechenden Beträge auf das Verrechnungskonto bis 30. November eines jeden Folgejahres einzuzahlen; er hat ferner die gemäß Abs. 5 geltend gemachten Ansprüche nach Maßgabe der zur Verfügung stehenden Mittel aus dem Verrechnungskonto anteilig zu befriedigen.
+(8) Übersteigen die Differenzbeträge nach Abs. 6 die Summe der Ansprüche nach Abs. 5, hat der Hauptverband die betreffenden Krankenversicherungsträger aufzufordern, nur die dem tatsächlichen Erfordernis entsprechend anteilig gekürzten Differenzbeträge (Abs. 6) bis 30. November eines jeden Folgejahres auf das Verrechnungskonto einzuzahlen; er hat ferner die gemäß Abs. 5 geltend gemachten Ansprüche voll zu befriedigen.
+
 ## § 323
 <!-- {"label":"§ 323","id":"NOR12093861","since":"1980-01-01","amended_by":"BGBl. Nr. 530/1979"} -->
 
@@ -4845,6 +5031,22 @@ In den Fällen der lit. b und c kann der Dienstnehmer oder sein anspruchsberecht
 § 331. (1) Hinsichtlich der Bevorschussung der Renten aus der Pensionsversicherung bzw. des Übergangsgeldes aus der Pensions- oder Unfallversicherung aus den Mitteln der Arbeitslosenversicherung, der Rückerstattung solcher Leistungen an das Arbeitsamt und der Anrechnung auf die nachzuzahlenden Rentenbeträge gelten die einschlägigen Vorschriften des Arbeitslosenversicherungsgesetzes 1977, in der jeweils geltenden Fassung.
 (2) Beantragt ein Arbeitsloser die Zuerkennung einer Leistung aus einem der Versicherungsfälle des Alters, mit Ausnahme einer vorzeitigen Alterspension wegen geminderter Arbeitsfähigkeit oder Erwerbsunfähigkeit, oder eines Sonderruhegeldes nach dem Nachtschwerarbeitsgesetz, so erhält er auf Antrag, sofern mit der Zuerkennung der Leistung gerechnet werden kann, vom leistungszuständigen Pensionsversicherungsträger aus dessen Mitteln bis zur Entscheidung einen Vorschuß in der durchschnittlichen Höhe der beantragten Leistung. Sofern bekannt ist, daß die zu erwartende Leistung höher oder niedriger sein wird, ist der Vorschuß entsprechend zu erhöhen oder zu vermindern.
 
+## § 332
+<!-- {"label":"§ 332","id":"NOR12093870","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**ABSCHNITT IV.**
+**Schadenersatz und Haftung.**
+**Übergang von Schadenersatzansprüchen auf die Versicherungsträger.**
+§ 332. (1) Können Personen, denen nach den Bestimmungen dieses Bundesgesetzes Leistungen zustehen oder für die als Angehörige gemäß § 123 Leistungen zu gewähren sind, den Ersatz des Schadens, der ihnen durch den Versicherungsfall erwachsen ist, auf Grund anderer gesetzlicher Vorschriften beanspruchen, geht der Anspruch auf den Versicherungsträger insoweit über, als dieser Leistungen zu erbringen hat. Der Anspruch umfaßt auch die Aufwendungen des Landesfonds, die nach § 148 Z 2 von der Krankenanstalt in Rechnung gestellt werden. Der Versicherungsträger hat dem Landesfonds jenen Teil der Regreßeinnahmen, der nicht durch Mittel der Sozialversicherung gemäß § 447f Abs. 1 gedeckt ist, abzüglich eines anteilsmäßigen Verwaltungskostenersatzes für die Geltendmachung, zu überweisen. Ansprüche auf Schmerzengeld gehen auf den Versicherungsträger nicht über.
+(2) Der Versicherungsträger kann Ersatzbeträge, die der Ersatzpflichtige dem Versicherten (Angehörigen) oder seinen Hinterbliebenen in Unkenntnis des Überganges des Anspruches gemäß Abs. 1 geleistet hat, auf die nach diesem Bundesgesetz zustehenden Leistungsansprüche ganz oder zum Teil anrechnen. Soweit hienach Ersatzbeträge angerechnet werden, erlischt der nach Abs. 1 auf den Versicherungsträger übergegangene Ersatzanspruch gegen den Ersatzpflichtigen.
+(3) Ein Schadenersatzanspruch nach § 333 geht auf den Versicherungsträger nicht über.
+(4) § 328 ist auf Ersatzansprüche für Krankenbehandlung (§§ 133 bis 137) oder für Unfallheilbehandlung (§§ 135 bis 137 in Verbindung mit § 189) entsprechend anzuwenden.
+(5) Der Versicherungsträger kann einen im Sinne der Abs. 1 bis 4 auf ihn übergegangenen Schadenersatzanspruch gegen einen Dienstnehmer, der im Zeitpunkt des schädigenden Ereignisses in demselben Betrieb wie der Verletzte oder Getötete beschäftigt war, nur geltend machen, wenn
+- a) der Dienstnehmer den Versicherungsfall vorsätzlich oder grob fahrlässig verursacht hat oder
+- b) der Versicherungsfall durch ein Verkehrsmittel verursacht wurde, für dessen Betrieb auf Grund gesetzlicher Vorschrift eine erhöhte Haftpflicht besteht.
+In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruch unbeschadet der Bestimmungen des § 336 über das Zusammentreffen von Schadenersatzansprüchen verschiedener Versicherungsträger und den Vorrang eines gerichtlich festgestellten Schmerzensgeldanspruches nur bis zur Höhe der aus einer bestehenden Haftpflichtversicherung zur Verfügung stehenden Versicherungssumme geltend machen, es sei denn, daß der Versicherungsfall durch den Dienstnehmer vorsätzlich oder grob fahrlässig verursacht worden ist.
+(6) Abs. 5 gilt entsprechend für Schadenersatzansprüche gegen einen Schüler im Sinne des § 8 Abs. 1 Z 3 lit. h, sofern dieser im Zeitpunkt des Eintrittes des schädigenden Ereignisses dieselbe Schule besucht hat wie der Verletzte oder Getötete.
+
 ## § 333
 <!-- {"label":"§ 333","id":"NOR12093871","since":"1990-01-01","amended_by":"BGBl. Nr. 642/1989"} -->
 
@@ -4884,6 +5086,20 @@ In den Fällen der lit. b und c kann der Dienstnehmer oder sein anspruchsberecht
 **Verjährung der Ersatzansprüche.**
 § 337. (1) Der Ersatzanspruch des Versicherungsträgers gemäß § 334 verjährt in drei Jahren nach der ersten rechtskräftigen Feststellung der Entschädigungspflicht.
 (2) Im übrigen gelten für die Verjährung der Ersatzansprüche die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
+
+## § 338
+<!-- {"label":"§ 338","id":"NOR12093876","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**SECHSTER TEIL.**
+**Beziehungen der Träger der Sozialversicherung (des Hauptverbandes) zu den Ärzten, Dentisten, Hebammen, Apothekern, Krankenanstalten und anderen Vertragspartnern.**
+**ABSCHNITT I.**
+**Gemeinsame Bestimmungen.**
+**Regelung durch Verträge.**
+§ 338. (1) Die Beziehungen der Träger der Sozialversicherung (des Hauptverbandes) zu den freiberuflich tätigen Ärzten, Dentisten, Hebammen, Apothekern, freiberuflich tätigen klinischen Psychologen, freiberuflich tätigen Psychotherapeuten, Pflegepersonen, die medizinische Hauskrankenpflege gemäß § 151 erbringen, und anderen Vertragspartnern werden durch privatrechtliche Verträge nach Maßgabe der folgenden Bestimmungen geregelt. Diese Verträge bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form.
+(2) Durch die Verträge nach Abs. 1 ist die ausreichende Versorgung der Versicherten und ihrer anspruchsberechtigten Angehörigen mit den gesetzlich und satzungsmäßig vorgesehenen Leistungen sicherzustellen. Eigene Einrichtungen der Versicherungsträger dürfen für die Versorgung mit diesen Leistungen nur nach Maßgabe der hiefür geltenden gesetzlichen Vorschriften herangezogen werden.
+(2a) Die Versicherungsträger haben sich beim Abschluß von Verträgen nach Abs. 1 an eine vom Bund nach Abstimmung mit der Sozialversicherung und im Einvernehmen mit den Ländern festzulegenden Großgeräteplan zu halten. Verträge, die dem widersprechen, sind ungültig.
+(3) Die Abs. 1, 2 und 2a gelten entsprechend für die Regelung der Beziehungen der Träger der Sozialversicherung zu den Krankenanstalten.
+(4) Die Versicherungsträger sind ermächtigt, den Vertragspartnern alle die Versicherten (Angehörigen) betreffenden Informationen zu erteilen, soweit sie für die Erbringung von Leistungen aus dem Vertrag notwendig sind.
 
 ## § 339
 <!-- {"label":"§ 339","id":"NOR12093877","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
@@ -5214,6 +5430,25 @@ sind beendet, wenn der Hauptverband innerhalb von sechs Monaten ab der Übernahm
 (4) Die Gerichte erster Instanz haben mit dem Abschluß der Eintragung des Namens, des Geburtsdatums, des Sterbedatums und einer allfälligen Adresse des Verstorbenen in das gerichtliche Abhandlungsregister diese Daten unverzüglich an den Hauptverband automationsunterstützt zu übermitteln.
 (5) Die Personenstandsbehörde, die das Sterbebuch führt, hat jeden Todesfall der Gebietskrankenkasse ihres Zuständigkeitsbereiches mitzuteilen.
 
+## § 361
+<!-- {"label":"§ 361","id":"NOR12093910","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**ABSCHNITT II.**
+**Verfahren in Leistungssachen.**
+**1. UNTERABSCHNITT.**
+**Feststellung von Leistungsansprüchen durch die Versicherungsträger.**
+**Einleitung des Verfahrens.**
+§ 361. (1) Die Leistungsansprüche sind von den Versicherungsträgern im Rahmen ihrer örtlichen und sachlichen Zuständigkeit festzustellen
+- 1. in der Kranken- und in der Pensionsversicherung auf Antrag,
+- 2. in der Unfallversicherung von Amts wegen oder, sofern das Verfahren nicht auf diese Weise eingeleitet wurde, auf Antrag.
+Ein Antrag auf eine Pension aus den Versicherungsfällen der geminderten Arbeitsfähigkeit gilt auch als Antrag auf Leistungen der Rehabilitation.
+(2) Zur Stellung eines Antrages nach Abs. 1 ist der Anspruchswerber selbst oder sein gesetzlicher Vertreter berechtigt. Minderjährige, die das 14. Lebensjahr vollendet haben, können auch selbst den Antrag stellen. Der Anspruch auf die Leistungen der Krankenversicherung für Angehörige (§ 123) kann in den Fällen des § 89 Abs. 4 oder wenn der Versicherte die Antragstellung ohne triftigen Grund verweigert, auch vom Angehörigen selbst oder von dessen gesetzlichem Vertreter unmittelbar geltend gemacht werden. Der Kostenersatz nach § 131 Abs. 1 und 3 sowie der Pflegekostenzuschuß nach § 150 kann, wenn der Anspruchsberechtigte vor der Antragstellung verstorben ist, auch von den nach § 107a bezugsberechtigten Personen beantragt werden. Hinsichtlich eines Leistungsanspruches, aus dem ein auf Grund der Bestimmungen des Abschnittes II des Fünften Teiles vom Träger der Sozialhilfe geltend gemachter Ersatzanspruch zu befriedigen ist, ist auch der Träger der Sozialhilfe antragsberechtigt.
+(3) Der Antragsteller hat die zur Feststellung des geltend gemachten Anspruches erforderlichen Urkunden und in seinen Händen befindlichen Unterlagen über den Versicherungsverlauf beizubringen. Bei einem Antrag auf eine Leistung der Krankenversicherung, die von der Höhe einer Bemessungsgrundlage abhängig ist, hat der Antragsteller eine Bestätigung des Dienstgebers über die Höhe des Entgeltes beizubringen. Das Nähere über Form und Inhalt der Bestätigung bestimmt die Satzung. Der Dienstgeber ist zur Ausstellung solcher Bestätigungen sowie zur Ausstellung von Krankenscheinen (§ 135 Abs. 3) und Zahnbehandlungsscheinen (§ 153 Abs. 4) für die bei ihm beschäftigten Versicherten und für Angehörige im Sinne des § 123 Abs. 2 Z. 1 bis 4 dieser Versicherten verpflichtet. Das Nähere über die Ausstellung der Krankenscheine und der Zahnbehandlungsscheine für sonstige Angehörige des Versicherten bestimmt die Krankenordnung.
+(4) Anträge auf Leistungen sind bei dem örtlich und sachlich zuständigen Versicherungsträger einzubringen. Wird der Antrag
+- a) bei einem anderen Versicherungsträger oder
+- b) bei einer Behörde der allgemeinen staatlichen Verwaltung
+eingebracht, so ist er ohne unnötigen Aufschub an den zuständigen Versicherungsträger weiterzuleiten. Er gilt mit dem Tage des Einlangens bei der anderen Stelle als bei dem zuständigen Versicherungsträger rechtswirksam eingebracht. Wird der Antrag bei einer Gemeinde eingebracht, ist er je nach dem Begehren ohne unnötigen Aufschub an einen Versicherungsträger weiterzuleiten und gilt, wenn zwischen der Einbringung bei der Gemeinde und dem Einlangen bei einem Versicherungsträger nicht mehr als zwei Monate verstrichen sind, mit dem Tage des Einlangens bei der Gemeinde als beim zuständigen Versicherungsträger eingebracht.
+
 ## § 362
 <!-- {"label":"§ 362","id":"NOR12093911","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
 
@@ -5362,6 +5597,12 @@ nur zu erlassen, wenn der Berechtigte dies bis zum Ablauf des Kalenderjahres ver
 
 **Rechtszug an das Bundesministerium für soziale Verwaltung.**
 § 415. Die Berufung an das Bundesministerium für soziale Verwaltung gegen den Bescheid des Landeshauptmannes steht in den Fällen des § 413 Abs. 1 Z. 2 allgemein, in den Fällen des § 413 Abs. 1 Z. 1 jedoch nur zu, wenn über die Versicherungspflicht oder die Berechtigung zur Weiter- oder Selbstversicherung entschieden worden ist.
+
+## § 416
+<!-- {"label":"§ 416","id":"NOR12093966","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Sonstige Entscheidungsbefugnisse des Bundesministeriums für soziale Verwaltung.**
+§ 416. Streitigkeiten zwischen Versicherungsträgern in Verwaltungssachen, die nicht die Versicherungs(Leistungs)zugehörigkeit oder Versicherungs(Leistungs)zuständigkeit betreffen, und Streitigkeiten zwischen dem Hauptverband und den Versicherungsträgern entscheidet unter Ausschluß eines Bescheidrechtes der beteiligten Versicherungsträger das Bundesministerium für soziale Verwaltung. Durch die Einleitung eines Verfahrens zur Entscheidung über Zahlungsverpflichtungen betreffende Streitigkeiten werden diese Zahlungsverpflichtungen nicht gehemmt.
 
 ## § 417
 <!-- {"label":"§ 417","id":"NOR12093967","since":"1956-01-01"} -->
@@ -5843,6 +6084,21 @@ anzugehören haben.
 **Genehmigung der Veränderungen von Vermögensbeständen**
 § 447. Beschlüsse der Verwaltungskörper über Veränderungen im Bestand von Liegenschaften, insbesondere über die Erwerbung, Belastung oder Veräußerung von Liegenschaften, ferner über die Errichtung oder Erweiterung von Gebäuden bedürfen – nach Zustimmung des Hauptverbandes gemäß § 31 Abs. 7 Z 1 – zu ihrer Wirksamkeit der Genehmigung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Das gleiche gilt für Umbauten von Gebäuden, wenn damit eine Änderung des Verwendungszweckes verbunden ist. Erhaltungs- oder Instandsetzungsarbeiten, sofern sie nicht mit diesen Vorhaben in einem ursächlichen Zusammenhang stehen, fallen nicht unter die Genehmigungspflicht.
 
+## § 447a
+<!-- {"label":"§ 447a","id":"NOR12094011","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Ausgleichsfonds der Krankenversicherungsträger.**
+§ 447a. (1) Der beim Hauptverband errichtete Ausgleichsfonds hat eine ausgeglichene Gebarung bzw. eine ausreichende Liquidität der Gebietskrankenkassen, der Versicherungsanstalt des österreichischen Bergbaues und der Sozialversicherungsanstalt der gewerblichen Wirtschaft als Träger der Krankenversicherung zu gewährleisten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Für jedes Jahr ist ein Rechnungsabschluß zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß. Weiters ist zum Abschluß eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluß dem Bundesministerium für soziale Verwaltung vorzulegen.
+(2) Die Mittel des Ausgleichsfonds werden aufgebracht durch:
+- 1. die Beiträge der Krankenversicherungsträger (Abs. 3);
+- 2. sonstige Einnahmen.
+(3) Die Gebietskrankenkassen, die Versicherungsanstalt des österreichischen Bergbaues sowie die Sozialversicherungsanstalt der gewerblichen Wirtschaft als Träger der Krankenversicherung haben einen Beitrag im Ausmaß von 1,4 v. H. ihrer Beitragseinnahmen zu entrichten; bei der Versicherungsanstalt des österreichischen Bergbaues und bei der Sozialversicherungsanstalt der gewerblichen Wirtschaft ist hiebei nur von den Beitragseinnahmen des Versicherungsträgers als Träger der Krankenversicherung auszugehen. Dieser Beitrag ist von der Summe der für das vorhergehende Kalenderjahr fällig gewordenen Beiträge zu ermitteln; er ist in zwei gleichen Teilbeträgen jeweils am 1. April und am 1. Oktober eines jeden Kalenderjahres dem Hauptverband zu überweisen.
+(4) Von den Jahreseinnahmen (Abs. 2) sind 10 vH zur Bildung einer Rücklage zu verwenden, die nur zur Deckung eines außerordentlichen Aufwandes aus den im § 447c Abs. 1 lit. a angeführten Gründen herangezogen werden darf. Erreicht diese Rücklage die Höhe von 1 vH der Summe der Beitragseinnahmen der Gebietskrankenkassen, der Versicherungsanstalt des österreichischen Bergbaues und der Sozialversicherungsanstalt der gewerblichen Wirtschaft als Träger der Krankenversicherung im vorangegangenen Kalenderjahr, dann ist die Rücklage nicht weiter zu erhöhen. Die Rücklage ist zinsbringend in mündelsicheren inländischen Wertpapieren oder in Einlagen bei Kreditunternehmen anzulegen, auf welche die Voraussetzungen des § 446 Abs. 1 Z. 4 zutreffen.
+(5) Zur Deckung einer erhöhten Belastung einer Gebietskrankenkasse aus den im § 447b Abs. 8 angeführten Gründen ist eine besondere Rücklage zu bilden. Dieser Rücklage sind zuzuführen:
+- 1. die Vermögenserträgnisse eines Geschäftsjahres des Ausgleichsfonds für die Krankenanstaltenfinanzierung (§ 447f),
+- 2. 10 vH der Jahreseinnahmen (Abs. 2) des Ausgleichsfonds der Krankenversicherungsträger, erstmals für das Geschäftsjahr 1994,
+- 3. ein Betrag von jährlich 200 Millionen Schilling, erstmals für das Geschäftsjahr 1994. Dieser Betrag wird durch Überweisungen aller dem Hauptverband angehörenden Krankenversicherungsträger nach einem Schlüssel aufgebracht, der nach dem Verhältnis der Zusatzbeiträge der einzelnen Krankenversicherungsträger berechnet wird. Der Betrag ist entsprechend der Veränderung der Zusatzbeiträge in der Krankenversicherung gegenüber dem Jahr 1994 jährlich aufzuwerten.
+
 ## § 447b
 <!-- {"label":"§ 447b","id":"NOR12094012","since":"1994-07-01","amended_by":"BGBl. Nr. 450/1994"} -->
 
@@ -5898,6 +6154,75 @@ anzugehören haben.
 (6) Die sich aus der Anwendung des Abs. 1 für ein Geschäftsjahr ergebenden Zweckzuschüsse dürfen zusammen höchstens 60 v. H. der am Ende des vorangegangenen Geschäftsjahres frei verfügbaren Mittel des Ausgleichsfonds betragen. Wird diese Grenze überschritten, so sind die Zweckzuschüsse innerhalb des Höchstausmaßes verhältnismäßig zu kürzen.
 (7) Nach Vollendung des Vorhabens ist ohne Verzug, längstens jedoch ein Jahr nach Erteilung der Benützungsbewilligung, eine Endabrechnung über die Gesamtkosten vorzulegen.
 (8) Die Bestimmungen des § 447c Abs. 4 gelten entsprechend.
+
+## § 447f
+<!-- {"label":"§ 447f","id":"NOR12094016","since":"1997-01-01","amended_by":"BGBl. Nr. 764/1996"} -->
+
+**Beiträge der Träger der Sozialversicherung für die Krankenanstaltenfinanzierung; Ausgleichsfonds**
+§ 447f. (1) Die Träger der Sozialversicherung leisten an die Länder (Landesfonds) für die Jahre 1997 bis 2000 einen Pauschalbeitrag für Leistungen der Krankenanstalten gemäß § 148 Z 3. Der Pauschalbeitrag für das Jahr 1997 errechnet sich aus
+- 1. einem Betrag von 23 782 528 926 Schilling, vervielfacht mit den endgültigen Hundertsätzen für die Jahre 1995, 1996 und 1997 gemäß § 28 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957, in der Fassung des Bundesgesetzes BGBl. Nr. 853/1995, und
+- 2. einem Betrag, der nach den Grundsätzen der für das Jahr 1994 gemäß der Vereinbarung BGBl. Nr. 863/1992 geltenden Regelungen (Art. 18 und 19 dieser Vereinbarung) auf Basis der Daten des Jahres 1997 abgerechnet wird.
+Die Pauschalbeiträge für die Jahre 1998, 1999 und 2000 errechnen sich aus dem jeweiligen Jahresbeitrag des Vorjahres, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr gestiegen sind. Die Erhöhung der Krankenversicherungsbeiträge für Pensionisten im Jahr 1996 ist bei der Berechnung der Hundertsätze gemäß § 28 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957, in der Fassung des Bundesgesetzes BGBl. Nr. 853/1995 für die Jahre 1996 und 1997 sowie bei der Berechnung der Steigerungssätze für die Jahre 1998 bis 2000 nicht zu berücksichtigen.
+(2) Für das Jahr 1997 ist der Pauschalbeitrag gemäß Abs. 1 vorläufig in der Höhe von 37 000 Millionen Schilling zu überweisen. Der vorläufige Pauschalbeitrag für das Jahr 1998 ist bis 31. Dezember 1997 mit der Maßgabe zu berechnen, daß
+- 1. an die Stelle des Betrages gemäß Abs. 1 Z 1 der Betrag tritt, der sich aus der Vervielfachung mit den endgültigen Hundertsätzen für die Jahre 1995 und 1996 und dem vorläufigen Hundertsatz für das Jahr 1997 ergibt, und daß
+- 2. der Betrag gemäß Abs. 1 Z 2 auf der Basis der vorläufigen Daten des Jahres 1997 errechnet wird, und daß
+- 3. die Summe dieser Beträge mit dem vorläufigen Prozentsatz für das Jahr 1998 multipliziert wird, der der auf Grund der für das Jahr 1998 geschätzten Steigerung der Beitragseinnahmen der Träger der Krankenversicherung gegenüber den voraussichtlichen Beitragseinnahmen für das Jahr 1997 entspricht.
+(3) Die vorläufigen Pauschalbeiträge für die Jahre 1999 und 2000 sind aus dem Jahresbetrag des Pauschalbeitrages gemäß endgültiger Abrechnung für das jeweils zweitvorangegangene Jahr multipliziert mit den vorläufigen Prozentsätzen der Folgejahre zu errechnen. Dies sind die geschätzten prozentuellen Steigerungen der Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr. Die vorläufigen Pauschalbeiträge sind bis zum 31. Dezember des jeweiligen Vorjahres festzusetzen.
+(4) Der beim Hauptverband der österreichischen Sozialversicherungsträger errichtete Ausgleichsfonds für die Krankenanstaltenfinanzierung überweist an die Länder (Landesfonds)
+- 1. 70% des Pauschalbeitrages gemäß Abs. 1 in zwölf gleich hohen Monatsraten jeweils am 20. eines Monats, beginnend mit dem Monat April bis zum Monat März des Folgejahres, und
+- 2. 30% des Pauschalbeitrages gemäß Abs. 1 in vier gleich hohen Quartalsbeträgen jeweils am 20. April, 20. Juli, 20. Oktober und 20. Jänner des Folgejahres.
+Die endgültige Abrechnung des Pauschalbeitrages hat bis zum 31. Oktober des Folgejahres zu erfolgen, wobei Abrechnungsreste unverzüglich zu überweisen sind. Die erstmalige Monatsrate gemäß Z 1 ist abweichend von Z 1 am 7. April 1997 zu überweisen.
+(5) Die Überweisungen gemäß Abs. 4 sind auf die Länder (Landesfonds) gemäß folgendem Schlüssel zu verteilen:
+Burgenland 2,426210014%
+Kärnten 7,425630646%
+Niederösterreich 14,377317701%
+Oberösterreich 17,448140331%
+Salzburg 6,441599507%
+Steiermark 14,549590044%
+Tirol 7,696467182%
+Vorarlberg 4,114811946%
+Wien 25,520232629%.
+(6) Ausgenommen im ambulanten Bereich hat der (die) Versicherte bei Anstaltspflege eines Angehörigen nach diesem Bundesgesetz und nach dem Bauern-Sozialversicherungsgesetz und bei Anstaltspflege eines Versicherten nach dem Bauern-Sozialversicherungsgesetz an das Land (Landesfonds) einen Kostenbeitrag zu leisten. Dieser beträgt für jeden Verpflegstag 10 vH der am 31. Dezember 1996 in Geltung gestandenen Pflegegebührenersätze, vervielfacht mit dem Hundertsatz für das Jahr 1997 gemäß § 28 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957, in der Fassung des Bundesgesetzes BGBl. Nr. 853/1995. Diese Beträge sind jährlich anzupassen, wobei die Prozentsätze gemäß Abs. 1 dritter Satz anzuwenden sind. Solange keine endgültigen Prozentsätze vorliegen, sind die vorläufigen Prozentsätze heranzuziehen. Vom Kostenbeitrag ist abzusehen,
+- 1. sobald die in einem Zeitraum von zwölf Monaten begonnenen Zeiten der Anstaltspflege die Dauer von vier Wochen, gerechnet vom Tag der ersten Einweisung an, übersteigen,
+- 2. für Anstaltspflege, die aus dem Versicherungsfall der Mutterschaft geleistet wird,
+- 3. für Leistungen nach § 120 Abs. 2 dieses Bundesgesetzes und nach § 76 Abs. 2 des Bauern-Sozialversicherungsgesetzes (Organspenden) sowie nach § 80 Abs. 3 lit. b, d und g des Bauern-Sozialversicherungsgesetzes.
+(7) Mit den Pauschalbeiträgen der Träger der Sozialversicherung gemäß Abs. 1 und den Beiträgen der Versicherten gemäß Abs. 6 an die Länder (Landesfonds) sind alle Leistungen der im § 148 genannten Krankenanstalten insbesondere im stationären, halbstationären, tagesklinischen und ambulanten Bereich einschließlich der durch den medizinischen Fortschritt resultierenden Leistungen für Versicherte und anspruchsberechtigte Angehörige der Träger der Sozialversicherung nach Maßgabe des § 148 Z 3 zur Gänze abgegolten.
+(8) Der beim Hauptverband errichtete Ausgleichsfonds für die Krankenanstaltenfinanzierung hat die Überweisungen der Träger der Sozialversicherung nach Maßgabe der Abs. 1 bis 5 und die Aufbringung der dazu benötigten Mittel zu gewährleisten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Allfällige Vermögenserträgnisse eines Geschäftsjahres sind an den Ausgleichsfonds der Krankenversicherungsträger gemäß § 447a zu überweisen. Für jedes Jahr ist ein Rechnungsabschluß zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlußbilanz zum Ende des Jahres bestehen muß. Weiters ist zum Abschluß eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluß dem Bundesministerium für Arbeit und Soziales vorzulegen.
+(9) Auf Grund eines bis zum 31. Jänner 1997 von der Verbandskonferenz (§ 441 Abs. 1 Z 1) zu fassenden Beschlusses mit verbindlicher Wirkung im Sinne des § 31 Abs. 6 werden die Überweisungen des Ausgleichsfonds nach Maßgabe der Abs. 1 bis 5 für die Kalenderjahre 1997 bis 2000 von folgenden Versicherungsträgern aufgebracht:
+- 1. Wiener Gebietskrankenkasse,
+- 2. Niederösterreichische Gebietskrankenkasse,
+- 3. Burgenländische Gebietskrankenkasse,
+- 4. Oberösterreichische Gebietskrankenkasse,
+- 5. Steiermärkische Gebietskrankenkasse,
+- 6. Kärntner Gebietskrankenkasse,
+- 7. Salzburger Gebietskrankenkasse,
+- 8. Tiroler Gebietskrankenkasse,
+- 9. Vorarlberger Gebietskrankenkasse,
+- 10. Betriebskrankenkasse der Österreichischen Staatsdruckerei,
+- 11. Betriebskrankenkasse Austria Tabak,
+- 12. Betriebskrankenkasse der Wiener Verkehrsbetriebe,
+- 13. Betriebskrankenkasse Semperit,
+- 14. Betriebskrankenkasse der Neusiedler AG,
+- 15. Betriebskrankenkasse VOEST-ALPINE Donawitz,
+- 16. Betriebskrankenkasse Zeltweg,
+- 17. Betriebskrankenkasse Kindberg,
+- 18. Betriebskrankenkasse Kapfenberg,
+- 19. Betriebskrankenkasse Pengg,
+- 20. Versicherungsanstalt des österreichischen Bergbaues (als Träger der Krankenversicherung),
+- 21. Versicherungsanstalt der österreichischen Eisenbahnen (als Träger der Krankenversicherung),
+- 22. Versicherungsanstalt öffentlich Bediensteter (als Träger der Krankenversicherung),
+- 23. Sozialversicherungsanstalt der gewerblichen Wirtschaft (als Träger der Krankenversicherung),
+- 24. Sozialversicherungsanstalt der Bauern (als Träger der Krankenversicherung),
+- 25. Versicherungsanstalt der österreichischen Eisenbahnen (als Träger der Unfallversicherung),
+- 26. Versicherungsanstalt öffentlich Bediensteter (als Träger der Unfallversicherung),
+- 27. Allgemeine Unfallversicherungsanstalt,
+- 28. Sozialversicherungsanstalt der Bauern (als Träger der Unfallversicherung),
+- 29. Pensionsversicherungsanstalt der Angestellten,
+- 30. Pensionsversicherungsanstalt der Arbeiter,
+- 31. Versicherungsanstalt des österreichischen Bergbaues (als Träger der Pensionsversicherung),
+- 32. Sozialversicherungsanstalt der Bauern (als Träger der Pensionsversicherung).
+Die Aufteilung hat sich an der Inanspruchnahme der Leistungen gemäß § 148 Z 3 und an den Beitragseinnahmen der einzelnen Krankenversicherungsträger zu orientieren. Weiters sind mit diesem Beschluß der Verbandskonferenz die Höhe der vorschußweisen Zahlungen sowie deren Fälligkeitstermine festzulegen.
+(10) Alle von den Krankenversicherungsträgern an den Ausgleichsfonds für die Krankenanstaltenfinanzierung zu überweisenden Beträge sind so zu überweisen, daß die betreffenden Beträge beim Hauptverband am jeweils letzten Bankarbeitstag vor dem Überweisungstermin gemäß Abs. 4 bereits eingetroffen sind.
 
 ## § 447g
 <!-- {"label":"§ 447g","id":"NOR12094017","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
