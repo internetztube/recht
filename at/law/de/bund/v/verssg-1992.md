@@ -13,7 +13,7 @@ language_status: "official"
 # Versorgungssicherungsgesetz
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR12087395","since":"1997-01-01","amended_by":"BGBl. Nr. 790/1996"} -->
+<!-- {"label":"Art. 1","id":"NOR12090258","since":"1999-01-01","amended_by":"BGBl. I Nr. 176/1998"} -->
 
 **Artikel I**
 **(Verfassungsbestimmung)**
@@ -132,7 +132,7 @@ Begleitende Bestimmungen
 § 13. Die Gemeinden sind ermächtigt, zum Zwecke der Versorgungssicherung Meldedaten zu benützen.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR12087397","since":"1997-01-01","amended_by":"BGBl. Nr. 790/1996"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR12090259","since":"1999-01-01","amended_by":"BGBl. I Nr. 176/1998"} -->
 
 Errichtung und Aufgaben der
 Versorgungssicherungsausschüsse
@@ -206,7 +206,7 @@ Geltungsdauer und Vollziehung
 (5) Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
 
 ## Art. 2 § 22
-<!-- {"label":"Art. 2 § 22","id":"NOR12087399","since":"1997-01-01","amended_by":"BGBl. Nr. 790/1996"} -->
+<!-- {"label":"Art. 2 § 22","id":"NOR12090261","since":"1999-01-01","amended_by":"BGBl. I Nr. 176/1998"} -->
 
 § 22. Mit der Vollziehung des Art. II dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 14 Abs. 2 Z 1 der Bundeskanzler beziehungsweise nach Maßgabe ihrer Zuständigkeit der Bundesminister für auswärtige Angelegenheiten, der Bundesminister für Arbeit und Soziales, der Bundesminister für Finanzen, der Bundesminister für Inneres, der Bundesminister für Landesverteidigung, der Bundesminister für Land- und Forstwirtschaft, der Bundesminister für Gesundheit und Konsumentenschutz und der Bundesminister für Wissenschaft, Verkehr und Kunst;
@@ -215,12 +215,6 @@ Geltungsdauer und Vollziehung
 - 4. hinsichtlich des § 7 Abs. 4 vierter bis siebenter Satz und des § 11 der Bundesminister für Justiz;
 - 5. hinsichtlich des § 12 nach Maßgabe ihrer Zuständigkeit die Bundesregierung beziehungsweise der Bundesminister für Finanzen;
 - 6. im übrigen der Bundesminister für wirtschaftliche Angelegenheiten.
-
-## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12078130","since":"1992-07-01"} -->
-
-Artikel III
-Dieses Bundesgesetz tritt mit 1. Juli 1992 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12078132","since":"1992-07-01"} -->
