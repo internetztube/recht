@@ -1412,7 +1412,7 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (2) Der Schutz der geistlichen Amtsverschwiegenheit nach Abs. 1 Z 1 darf bei sonstiger Nichtigkeit nicht umgangen werden, insbesondere nicht durch Überwachung eines Fernmeldeverkehrs oder durch Überwachung von Personen unter Verwendung technischer Mittel oder durch Überwachung in Beichtstühlen oder Räumlichkeiten, die zur geistlichen Aussprache bestimmt sind.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR12041164","since":"2000-01-01","amended_by":"BGBl. I Nr. 125/1999"} -->
+<!-- {"label":"§ 152","id":"NOR40014491","since":"2001-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
 
 § 152. (1) Von der Verbindlichkeit zur Ablegung eines Zeugnisses sind befreit:
 - 1. Personen, die sich durch ihre Aussage der Gefahr strafgerichtlicher Verfolgung aussetzen würden oder die im Zusammenhang mit einem gegen sie geführten Strafverfahren Gefahr liefen, sich selbst zu belasten, auch wenn sie bereits verurteilt worden sind;
@@ -1420,7 +1420,7 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 - 2a. Personen, die durch die dem Beschuldigten zur Last gelegte strafbare Handlung in ihrer Geschlechtssphäre verletzt worden sein könnten, sofern die Parteien Gelegenheit hatten, sich an einer vorausgegangenen gerichtlichen Vernehmung zu beteiligen (§§ 162a, 247);
 - 3. Personen, die zur Zeit ihrer Vernehmung das vierzehnte Lebensjahr noch nicht zurückgelegt haben und durch die dem Beschuldigten zur Last gelegte strafbare Handlung verletzt worden sein könnten, sofern die Parteien Gelegenheit hatten, sich an einer vorausgegangenen gerichtlichen Vernehmung zu beteiligen (§§ 162a, 247);
 - 4. Verteidiger, Rechtsanwälte, Notare und Wirtschaftstreuhänder über das, was ihnen in dieser Eigenschaft bekannt geworden ist;
-- 5. Psychiater, Psychotherapeuten, Psychologen, Bewährungshelfer, Mitarbeiter anerkannter Einrichtungen zur psychosozialen Beratung und Betreuung sowie Mediatoren, die im Sinn des § 99 Abs. 1 Ehegesetz zwischen Ehegatten vermitteln, über das, was ihnen in dieser Eigenschaft bekannt geworden ist;
+- 5. Psychiater, Psychotherapeuten, Psychologen, Bewährungshelfer, Mitarbeiter anerkannter Einrichtungen zur psychosozialen Beratung und Betreuung sowie Mediatoren, die im Sinne des Art. XVI Kindschaftsrechts-Änderungsgesetz 2001 zwischen, wenngleich bloß möglichen, Parteien eines Pflegschaftsverfahrens oder ihren gesetzlichen Vertretern oder im Sinn des § 99 Abs. 1 Ehegesetz zwischen Ehegatten vermitteln, über das, was ihnen in dieser Eigenschaft bekannt geworden ist;
 - 6. jedermann darüber, wie er sein Wahl- oder Stimmrecht ausgeübt hat, wenn dessen Ausübung gesetzlich für geheim erklärt ist.
 (2) Den in Abs. 1 Z 4 und 5 erwähnten Personen stehen deren Hilfskräfte und jene Personen gleich, die zur Ausbildung an der berufsmäßigen Tätigkeit teilnehmen.
 (3) Das Recht der in Abs. 1 Z 4 und 5 sowie in Abs. 2 erwähnten Personen, sich des Zeugnisses zu entschlagen, darf bei sonstiger Nichtigkeit nicht umgangen werden.
@@ -1669,11 +1669,10 @@ nicht geboten erscheint, um den Verdächtigen von strafbaren Handlungen abzuhalt
 (4) Gegen einen Beschluß nach Abs. 3 steht dem Beschuldigten und dem Staatsanwalt die binnen drei Tagen nach Eröffnung des Beschlusses einzubringende Beschwerde an den Gerichtshof zweiter Instanz zu (§ 114). Erkennt der Gerichtshof zweiter Instanz auf Fortsetzung der Untersuchungshaft, so gilt § 179 Abs. 4 Z 1 bis 5 sinngemäß.
 
 ## § 183
-<!-- {"label":"§ 183","id":"NOR12030485","since":"1975-12-31"} -->
+<!-- {"label":"§ 183","id":"NOR40014492","since":"2001-01-01","amended_by":"BGBl. I Nr. 138/2000"} -->
 
 **III. Behandlung der Untersuchungshäftlinge**
-**(BGBl. Nr. 143/1972, Art. I Z. 2)**
-§ 183. (1) Auf die Anhaltung in Untersuchungshaft sind die Bestimmungen des Strafvollzugsgesetzes über den Vollzug von Freiheitsstrafen, deren Strafzeit ein Jahr nicht übersteigt, dem Sinne nach anzuwenden, es sei denn, daß in dieser Strafprozeßordnung etwas Besonderes bestimmt ist. (BGBl. Nr. 423/1974, Art. I Z. 54)
+§ 183. (1) Auf die Anhaltung in Untersuchungshaft sind die Bestimmungen des Strafvollzugsgesetzes über den Vollzug von Freiheitsstrafen, deren Strafzeit achtzehn Monate nicht übersteigt, dem Sinne nach anzuwenden, es sei denn, daß in dieser Strafprozeßordnung etwas Besonderes bestimmt ist.
 (2) Die Bestimmungen über die Anhaltung in Untersuchungshaft gelten auch für die vorläufige Verwahrung, wenn diese in einem gerichtlichen Gefangenenhaus durchgeführt wird.
 
 ## § 184
