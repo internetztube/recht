@@ -257,15 +257,15 @@ ASVG;
 § 21. Der Zuschuß bei Anspruch auf Karenzgeld bei Teilzeitbeschäftigung beträgt 50 vH des Zuschusses gemäß § 20.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40022401","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 22","id":"NOR40044011","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-**Teilzeitbeihilfe für unselbständig erwerbstätige Mütter**
+**Teilzeitbeihilfe für unselbständig Erwerbstätige**
 § 22. Der Zuschuß bei Anspruch auf Teilzeitbeihilfe gemäß § 14 beträgt bei Anspruch auf Teilzeitbeihilfe in Höhe des Karenzgeldes 100 vH des Zuschusses gemäß § 20 und bei Anspruch auf Teilzeitbeihilfe in halber Höhe des Karenzgeldes 50 vH des Zuschusses gemäß § 20.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40022402","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 23","id":"NOR40044012","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-**Teilzeitbeihilfe für selbständig erwerbstätige Mütter**
+**Teilzeitbeihilfe für selbständig Erwerbstätige**
 § 23. Der Zuschuß bei Anspruch auf Teilzeitbeihilfe gemäß § 99 BSVG oder § 102b GSVG beträgt bei Anspruch auf Teilzeitbeihilfe in Höhe des Karenzgeldes 100 vH des Zuschusses gemäß § 20 und bei Anspruch auf Teilzeitbeihilfe in halber Höhe des Karenzgeldes 50 vH des Zuschusses gemäß § 20.
 
 ## § 24
@@ -500,7 +500,7 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 - 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Gesundheit und Soziales.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40022411","since":"2001-08-08","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 57","id":"NOR40044014","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Inkrafttreten**
 § 57. (1) Dieses Bundesgesetz tritt mit Ausnahme des Abschnittes 6 und des § 50 mit 1. Juli 1997 in Kraft und gilt für Ansprüche auf Karenzgeld, Teilzeitbeihilfe und Zuschüsse zu diesen Leistungen auf Grund von Geburten nach dem 30. Juni 1997.
@@ -521,6 +521,8 @@ des der wiedereingestellten Arbeitnehmerin (dem wiedereingestellten Arbeitnehmer
 (16) § 49 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 tritt mit 1. September 2001 in Kraft.
 (17) Die §§ 2, 5, 7, 8, 9, 11, 12, 14, 15, 17, 20, 22, 23, 25, 28, 45 und 53 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft.
 (18) Die §§ 50 und 51 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 treten mit 1. Jänner 2002 in Kraft und gelten für Leistungen, die ab 1. Jänner 2002 anfallen.
+(19) Die §§ 1 Z 2, 2 Abs. 1 Z 1 und Abs. 7, 5 Abs. 1 Z 1 und Abs. 3, 10 Abs. 1, 14 Abs. 1 und 4 sowie 15 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Juli 2003 in Kraft.
+(20) § 11 Abs. 6 und § 39 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Juli 2003 in Kraft und gelten für Bezugszeiträume nach dem 31. Dezember 2001. Für frühere Bezugszeiträume gelten § 11 Abs. 6 weiterhin in der Fassung des Bundesgesetzes BGBl. I Nr. 153/1999 und § 39 weiterhin in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12112660","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->

@@ -335,7 +335,7 @@ Ist am 1. Juli 2003 noch kein rechtskräftiger Bescheid über die Versetzung in 
 § 23. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese sofern nicht ausdrücklich anderes angeordnet wird in der jeweils geltenden Fassung anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40035493","since":"2002-08-10","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 24","id":"NOR40043224","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Inkrafttreten**
 § 24. (1) Der Gesetzestitel und die Abschnitte 1 bis 6 samt Überschriften treten mit 1. Jänner 2001 in Kraft.
@@ -344,6 +344,9 @@ Ist am 1. Juli 2003 noch kein rechtskräftiger Bescheid über die Versetzung in 
 (4) Zustimmungen zu Karenzierungen nach § 22a Abs. 1 Z 2 und § 22c Abs. 1 Z 2 können nur bis zum Ablauf des 31. Dezember 2002 wirksam erteilt werden. Karenzurlaube nach den Abschnitten 2 bis 6 können spätestens am 31. Dezember 2003 angetreten werden. Auf diese Karenzurlaube sind die entsprechenden Bestimmungen der Abschnitte 2 bis 6 auch für Zeiträume anzuwenden, die nach dem 31. Dezember 2003 liegen.
 (5) § 12 Abs. 3, § 20 Abs. 3 und § 22c Abs. 4 treten in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 mit 1. Juli 2002 in Kraft.
 (6) § 22e in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 tritt mit 1. Jänner 2002 in Kraft.
+(5) (Anm.: richtig: (7)) In der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten in Kraft:
+- 1. § 22g Abs. 4a mit 1. Juli 2003,
+- 2. § 25 Abs. 4 bis 6 und die Aufhebung des § 10 Abs. 3 mit 1. Jänner 2004.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40024797","since":"2002-01-01","amended_by":"BGBl. I Nr. 155/2001"} -->
