@@ -23,3 +23,8 @@ Höhe der Zuschussleistung
 
 § 2. (1) Der Gebühren Info Service GmbH gebührt für die im Fernsprechentgeltzuschussgesetz genannten Tätigkeiten eine Abgeltung in Höhe von 180 S je bescheidmäßiger Erledigung. Für Zwecke der Umsatzsteuer gilt diese Verordnung nicht als Entgelt.
 (2) Die Abgeltung erfolgt bei Nachweis der Anspruchsgrundlagen durch den Bundesminister für Finanzen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40024891","since":"2001-11-10","amended_by":"BGBl. II Nr. 388/2001"} -->
+
+§ 3. Die Bestimmungen der §§ 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 388/2001 treten mit 1. Jänner 2002 in Kraft.
