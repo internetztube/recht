@@ -1002,111 +1002,6 @@ Kontrollmeldungen
 § 59. Auf das Verfahren in Angelegenheiten der Notstandshilfe und der Sondernotstandshilfe ist dieser Artikel sinngemäß anzuwenden.
 (BGBl. Nr. 289/1976, Art. I Z. 24 lit. c)
 
-## Art. 4 § 60
-<!-- {"label":"Art. 4 § 60","id":"NOR12098228","since":"1993-01-01","amended_by":"BGBl. Nr. 461/1993"} -->
-
-**ARTIKEL IV**
-**Finanzielle Bestimmungen**
-**Deckung des Aufwandes**
-§ 60. (1) Der Leistungs- und Verwaltungsaufwand nach den Bestimmungen
-- a) dieses Bundesgesetzes,
-- b) des Bundesgesetzes vom 30. November 1973, BGBl. Nr. 642, über die Gewährung einer Sonderunterstützung an Personen, die in bestimmten, von Betriebseinschränkung oder Betriebsstillegung betroffenen Betrieben beschäftigt waren, in der geltenden Fassung,
-- c) des Bundesgesetzes vom 12. Dezember 1968, BGBl. Nr. 31/1969, Arbeitsmarktförderungsgesetz in der geltenden Fassung
-- d) des § 12 Abs. 3 des Bauarbeiter-Schlechtwetterentschädigungsgesetzes 1957, BGBl. Nr. 129, in der geltenden Fassung,
-- e) des § 447g Abs. 3 des Allgemeinen Sozialversicherungsgesetzes in der geltenden Fassung und
-- f) des Artikels XXI des Bundesgesetzes, BGBl. Nr. 408/1990 in der jeweils geltenden Fassung.
-wird vorschußweise vom Bund bestritten. Ausgenommen von dieser Regelung ist der Aufwand für Beihilfen gemäß § 51a des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, in der Fassung des Bundesgesetzes BGBl. Nr. 25/1994. Dieser ist endgültig vom Bund zu bestreiten.
-(2) Der Aufwand gemäß Abs. 1 wird durch nachstehende Einnahmen gedeckt:
-- a) durch Beiträge der Dienstgeber und der Versicherten (Arbeitslosenversicherungsbeitrag),
-- b) durch einen Beitrag aus Mitteln des Ausgleichsfonds für Familienbeihilfen zum Gesamtaufwand (Barleistungen einschließlich der hierauf entfallenden Krankenversicherungsbeiträge), und zwar in Höhe von 50 vH im Jahre 1993 und in Höhe von 100 vH für Teilzeitbeihilfen für unselbständig erwerbstätige Mütter und für Wiedereinstellungsbeihilfen nach Artikel XXI des Bundesgesetzes BGBl. Nr. 408/1990 in der jeweils geltenden Fassung,
-- c) durch einen Beitrag des Bundes zur Arbeitsmarktpolitik gemäß Abs. 3, der endgültig vom Bund zu tragen ist,
-- d) durch einen Beitrag des Fonds der Arbeitsmarktverwaltung (§ 64) gemäß Abs. 4,
-- e) durch andere dem Bund für Zwecke der Arbeitsmarktpolitik zur Verfügung gestellte Mittel.
-(3) Der Beitrag gemäß Abs. 2 lit. c ist jährlich gemäß dem Bundesfinanzgesetz in Höhe von zweitausendfünfhundert Millionen Schilling zu leisten. Dieser Betrag ist jährlich, beginnend mit dem Beitrag für 1995, entsprechend dem vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 oder dem an seine Stelle tretenden Index zu erhöhen. Basis für die Anpassung ist der Gesamtindex für 1993. Die Erhöhung des genannten Betrages erfolgt jeweils in dem Verhältnis, in dem der Gesamtindex des vorangegangenen Jahres den Gesamtindex des Jahres 1993 übersteigt.
-(4) Der Beitrag des Fonds der Arbeitsmarktverwaltung (Abs. 2 lit. d) ist jährlich, soweit es die Vermögenslage des Fonds unter Hinzurechnung der Kreditaufnahmemöglichkeiten gemäß § 64 Abs. 2 Z 5 zuläßt, zum Ausgleich der Ausgaben und Einnahmen gemäß Abs. 1 und 2 (im folgenden „Gebarung der Arbeitsmarktverwaltung“ bezeichnet) in der Höhe zu leisten, wie in einem Kalenderjahr die Ausgaben gemäß Abs. 1 die Einnahmen gemäß Abs. 2 lit. a bis c sowie gemäß Abs. 2 lit. e übersteigen.
-(5) Ergibt sich in einem Kalenderjahr aus der Gebarung der Arbeitsmarktverwaltung ein Überschuß, so ist dieser dem Fonds der Arbeitsmarktverwaltung (§ 64) zuzuführen.
-(6) Ergibt sich in einem Kalenderjahr aus der Gebarung der Arbeitsmarktverwaltung trotz Anwendung der Bestimmungen des Abs. 4 ein Abgang, so ist dieser zunächst vom Bund zu tragen. In den Folgejahren sind die Bestimmungen des Abs. 5 diesfalls soweit nicht anzuwenden, soweit nicht die vom Bund getragenen Abgangsbeträge aus den Vorjahren vollständig abgedeckt sind.
-(7) Die Beiträge und Zuführungen gemäß Abs. 3 bis 6 sind nach Ende eines Kalenderjahres auf Grund des vorläufigen Rechnungsabschlusses der Gebarung der Arbeitsmarktverwaltung zu bemessen und unverzüglich so zu leisten, daß sie nach den Bestimmungen des Bundeshaushaltsgesetzes noch jenem Haushaltsjahr zugerechnet werden können, für das sie geleistet werden. Die endgültige Bemessung hat auf Grund des Bundesrechnungsabschlusses zu erfolgen; allenfalls verbleibende Restverbindlichkeiten sind unverzüglich wechselseitig auszugleichen. Vorschüsse auf die voraussichtlich entstehenden Verpflichtungen können nach Tunlichkeit auch während des Kalenderjahres geleistet werden.
-(8) Der Verwaltungsaufwand gemäß Abs. 1 umfaßt auch den Verwaltungsaufwand der Dienststellen der Arbeitsmarktverwaltung für die Vollziehung anderer als in Abs. 1 genannter Bundesgesetze, die eine Vollziehung durch die Arbeitsämter und Landesarbeitsämter vorsehen. Weiters umfaßt der Leistungsaufwand gemäß Abs. 1 auch die Leistungen an den Fonds der Arbeitsmarktverwaltung gemäß § 64a Abs. 2.
-
-## Art. 4 § 61
-<!-- {"label":"Art. 4 § 61","id":"NOR12098229","since":"1989-07-28"} -->
-
-**Arbeitslosenversicherungsbeitrag**
-§ 61. (1) Der Arbeitslosenversicherungsbeitrag beträgt:
-ab Beginn des Beitragszeitraumes August 1989 4,8 vH,
-ab Beginn des Beitragszeitraumes Jänner 1990 4,6 vH,
-ab Beginn des Beitragszeitraumes August 1990 4,4 vH
-der nach dem Allgemeinen Sozialversicherungsgesetz geltenden allgemeinen Beitragsgrundlage bis zur Höhe der gemäß § 45 des Allgemeinen Sozialversicherungsgesetzes in der Pensionsversicherung festgelegten Höchstbeitragsgrundlage.
-(2) Von Sonderzahlungen (§ 49 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes) sind Sonderbeiträge
-ab Beginn des Beitragszeitraumes August 1989 im Ausmaß von 4,8 vH,
-ab Beginn des Beitragszeitraumes Jänner 1990 im Ausmaß von 4,6 vH,
-ab Beginn des Beitragszeitraumes August 1990 im Ausmaß von 4,4 vH
-der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig werdenden Sonderzahlungen bis zu dem im § 54 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes angeführten Betrag der Höchstbeitragsgrundlage in der Pensionsversicherung zu berücksichtigen.
-(3) Der Arbeitslosenversicherungsbeitrag (Sonderbeitrag) ist vom Versicherten und vom Dienstgeber, soweit in den Abs. 4 bis 6 nichts anderes bestimmt ist, zu gleichen Teilen zu tragen. § 53 Abs. 1 ASVG bleibt hiedurch unberührt; § 53 Abs. 4 ASVG gilt sinngemäß.
-(4) Für Versicherte, die nur Anspruch auf Sachbezüge haben oder kein Entgelt erhalten, hat der Dienstgeber auch den auf den Versicherten entfallenden Beitragsteil zu tragen.
-(5) Der Arbeitslosenversicherungsbeitrag ist vom selbständigen Pecher zur Gänze zu tragen; davon ist ihm die Hälfte von den Besitzern der Wälder zu erstatten, in denen die Harzprodukte gewonnen werden.
-(6) Der Versicherte hat den Arbeitslosenversicherungsbeitrag (Sonderbeitrag) zur Gänze zu entrichten,
-- a) wenn der Beitrag vom Dienstgeber, der die Vorrechte der Exterritorialität genießt oder dem im Zusammenhang mit einem zwischenstaatlichen Vertrag oder der Mitgliedschaft Österreichs bei internationalen Organisationen besondere Privilegien oder Immunitäten eingeräumt sind, nicht entrichtet wird,
-- b) wenn der Dienstgeber im Inland keine Betriebsstätte (Niederlassung, Geschäftsstelle, Niederlage) hat,
-- c) für die Zeit einer Arbeitsunterbrechung infolge Urlaubs ohne Entgeltzahlung, solange die Arbeitslosenversicherungspflicht weiterbesteht.
-(7) Für den Arbeitslosenversicherungsbeitrag und für den Sonderbeitrag gelten die Vorschriften der gesetzlichen Krankenversicherung über den Abzug des Versichertenbeitrages vom Entgelt.
-(8) Selbstversicherte nach den Vorschriften des Allgemeinen Sozialversicherungsgesetzes haben den Arbeitslosenversicherungsbeitrag (Sonderbeitrag) dem zuständigen Krankenversicherungsträger einzuzahlen. Dem Selbstversicherten hat jeder Dienstgeber gegen Nachweis der bestehenden Selbstversicherung die Hälfte des Arbeitslosenversicherungsbeitrages (Sonderbeitrages) zu ersetzen, der auf das von ihm ausgezahlte Entgelt (§ 49 ASVG) entfällt; der Ersatzanspruch ist bei sonstigem Verlust spätestens innerhalb von zwei Monaten nach Zahlung des jeweiligen Entgelts vom Selbstversicherten geltend zu machen.
-(9) Für die Zeit des Präsenz(Zivil)dienstes ist kein Betrag zur Arbeitslosenversicherung zu leisten.
-(10) Der in den Abs. 1 und 2 festgesetzte Beitrag ist durch Verordnung des Bundesministers für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen
-- 1. zu erhöhen, wenn er dem voraussichtlichen Aufwand, der aus Mitteln der Arbeitslosenversicherung zu tragen ist, nicht mehr entspricht, wobei hinsichtlich der Festsetzung des Beitrages von der voraussichtlichen Entwicklung auf dem Arbeitsmarkt auszugehen und der Durchschnitt des Aufwandes der letzten vorangegangenen zwei Jahre zu berücksichtigen ist, oder
-- 2. zu senken, wenn die Mittel des Reservefonds (§ 64) die Höhe der durchschnittlichen jährlichen Einnahmen an Arbeitslosenversicherungsbeiträgen (Sonderbeiträgen) in den letzten fünf Jahren überschreiten.
-(11) Eine Verordnung gemäß Abs. 10 bedarf der Zustimmung des Hauptausschusses des Nationalrates.
-(12) Für die Versicherten der Knappschaftlichen Pensionsversicherung beträgt der Arbeitslosenversicherungsbeitrag (Sonderbeitrag) ab Beginn der Beitragsperiode 1984 2,2 vH, ab Beginn der Beitragsperiode 1985 4,4 vH und ab Beginn der Beitragsperiode 1986 jedenfalls den für die übrigen Versicherten festgesetzten Prozentsatz.
-
-## Art. 4 § 62
-<!-- {"label":"Art. 4 § 62","id":"NOR12098230","since":"1977-12-22"} -->
-
-§ 62. (1) Die Beiträge zur Arbeitslosenversicherung und die Sonderbeiträge sind durch die Träger der gesetzlichen Krankenversicherung gemeinsam mit dem Beitrag zur Krankenversicherung einzuheben.
-(2) Für den Arbeitslosenversicherungsbeitrag und für den Sonderbeitrag gelten die Vorschriften der gesetzlichen Krankenversicherung über die Berechnung, Fälligkeit, Einzahlung, Eintreibung, Beitragszuschläge, Sicherung, Verjährung und Rückforderung der Pflichtbeiträge entsprechend, soweit sich aus diesem Bundesgesetz nichts Abweichendes ergibt.
-
-## Art. 4 § 63
-<!-- {"label":"Art. 4 § 63","id":"NOR12098231","since":"1988-01-01"} -->
-
-§ 63. (1) Die Träger der Krankenversicherung haben die Beiträge an die vom Bundesminister für soziale Verwaltung bestimmte Stelle abzuführen. Die näheren Bestimmungen über das Verfahren bei Verrechnung und Abfuhr der Beiträge werden durch Verordnung getroffen.
-(2) Soweit die Träger der Krankenversicherung, ausgenommen die Betriebskrankenkassen, an der Durchführung der Arbeitslosenversicherung nach diesem oder einem anderen Bundesgesetz mitwirken, erhalten sie zur Abgeltung der ihnen daraus erwachsenden Kosten eine Vergütung aus den Beiträgen zur Arbeitslosenversicherung in der Höhe eines Hundertsatzes der abgeführten Beiträge. Das Nähere wird in der Verordnung des Bundesministers für Arbeit und Soziales zu § 82 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes geregelt. Dabei ist die Höhe des Hundertsatzes unter Zugrundelegung der Kostenrechnung festzusetzen.
-(3) Der Bundesminister für soziale Verwaltung kann durch Beauftragte bei den Trägern der Krankenversicherung in alle Aufzeichnungen Einsicht nehmen, die sich auf die Standesführung der Arbeitslosenversicherten und die Gebarung mit den Arbeitslosenversicherungsbeiträgen beziehen.
-
-## Art. 4 § 64
-<!-- {"label":"Art. 4 § 64","id":"NOR12098232","since":"1992-01-01","amended_by":"BGBl. Nr. 681/1991"} -->
-
-**Fonds der Arbeitsmarktverwaltung**
-§ 64. (1) Beim Bundesministerium für Arbeit und Soziales wird ein „Fonds der Arbeitsmarktverwaltung“ (im folgenden „Fonds“ genannt) eingerichtet. Dieser Fonds besitzt Rechtspersönlichkeit und hat seinen Sitz in Wien. Der Fonds wird nach außen vom Bundesminister für Arbeit und Soziales, in dessen Vertretung vom Leiter der Sektion Arbeitsmarktpolitik des Bundesministeriums für Arbeit und Soziales, vertreten. Die Verwaltung des Fonds obliegt dem Bundesministerium für Arbeit und Soziales. Dabei ist nach sinngemäßer Maßgabe der Vorschriften des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986 in der jeweils geltenden Fassung, und der übrigen haushaltsrechtlichen Bestimmungen das Einvernehmen mit dem Bundesministerium für Finanzen herzustellen, soweit sich aus diesem Bundesgesetz nichts anderes ergibt. Dem Fonds kommt hinsichtlich seiner Bediensteten Kollektivvertragsfähigkeit zu.
-(2) Dem Fonds obliegen:
-- 1. Die Wahrnehmung der Dienstgeberfunktion gegenüber den bei den Landesarbeitsämtern und Arbeitsämtern beschäftigten Bediensteten mit Ausnahme der Beamten. Diese Bediensteten bleiben unbeschadet dessen weisungsgebunden gegenüber den leitenden Bediensteten der Landesarbeitsämter und Arbeitsämter.
-- 2. Die Erlassung einer Dienst-, Besoldungs- und Pensionsordnung für seine Bediensteten.
-- 3. Die zusätzliche technische Ausstattung der Dienststellen der Arbeitsmarktverwaltung, soweit diese für die Durchführung ihrer Aufgaben erforderlich ist. Gleiches gilt für die Ausbildung des Personals.
-- 4. Die Verwaltung des Vermögens, das sich durch Zuführung der Überschüsse der Gebarung der Arbeitsmarktverwaltung gemäß § 60 Abs. 5 ergibt.
-- 5. Die Aufnahme von Krediten zur Finanzierung des Beitrages gemäß § 60 Abs. 2 lit. d in Verbindung mit § 60 Abs. 4, wenn die durch Rücklagenauflösung (§ 65 Abs. 1) freiwerdenden Mittel voraussichtlich nicht ausreichen werden, den Beitrag zu decken. Die insgesamt aushaftende Kreditschuld darf dabei 20 vH der in einem Jahr gemäß dem jeweils aktuellen bundesfinanzgesetzlichen Ansatz zu erwartenden Beitragseinnahmen nach § 60 Abs. 2 lit. a nicht übersteigen.
-- 6. Die Erstellung eines vorläufigen Voranschlages, eines Voranschlages und eines Rechnungsabschlusses für jedes Geschäftsjahr (Kalenderjahr) sowie die Verfassung eines Geschäftsberichtes. Der vorläufige Voranschlag muß jeweils bis zum 30. Juni und der Voranschlag bis zum 30. September des dem Geschäftsjahr vorangehenden Kalenderjahres, der Rechnungsabschluß und der Geschäftsbericht bis 30. April des dem Geschäftsjahr folgenden Kalenderjahres vorliegen. Der Rechnungsabschluß ist in den Amtlichen Nachrichten Arbeit – Gesundheit – Soziales zu veröffentlichen.
-(3) Die bei den Arbeitsämtern und Landesarbeitsämtern beschäftigten Vertragsbediensteten des Bundes werden ab 1. Jänner 1994 Bedienstete des Fonds. Der Fonds tritt im Hinblick auf diese Bediensteten in die Rechte und Pflichten des Bundes als Dienstgeber ein. Bis zu einer Regelung gemäß § 64 Abs. 2 Z 2 gelten für die übernommenen Bediensteten die bisher für sie maßgeblichen Bestimmungen des Dienst- und Besoldungsrechtes des Bundes, insbesondere das Vertragsbedienstetengesetz, weiter. Ebenso gelten für die übernommenen Bediensteten die Bestimmungen des Bundes-Personalvertretungsgesetzes, BGBl. Nr. 133/1967, weiter. Alle anderen Rechtsvorschriften für Bedienstete des Bundes sind für sie anzuwenden, als ob sie Vertragsbedienstete des Bundes wären. Beim Fonds zurückgelegte Dienstzeiten sind den Dienstzeiten als Vertragsbedienstete des Bundes gleichzuhalten. Die vorstehenden Bestimmungen gelten weiters für vom Fonds neu eingestellte Bedienstete.
-(4) Die Leistungen des Fonds und seiner Bediensteten für die Zwecke der Arbeitsmarktverwaltung sind für den Bund unentgeltlich. Jedoch hat der Bund für die nach Abs. 3 vom Fonds übernommenen sowie für die im Einvernehmen mit dem Bundesministerium für Finanzen zusätzlich eingestellten Bediensteten des Fonds diesem monatlich bis zum 5. jeden Monats die voraussichtlichen Personalaufwendungen zu bevorschussen. Diese Vorschüsse sind dem Verwaltungsaufwand der Arbeitsmarktverwaltung (§ 60 Abs. 1 lit. a) zuzurechnen. Der Fonds ist ermächtigt, zur Überbrückung kurzfristiger Liquiditätsschwierigkeiten beim Personalaufwand Kredite aufzunehmen.
-(5) Der Fonds ist von den Stempel- und Rechtsgebühren sowie von allen bundesgesetzlich geregelten Abgaben befreit.
-(6) Die Gebarung des Fonds unterliegt der Prüfung durch den Rechnungshof.
-(7) Dem Bundesrechenamt obliegt die Mitwirkung bei der Verrechnung des Fonds und bei der Besoldung seiner Bediensteten.
-
-## Art. 4 § 64a
-<!-- {"label":"Art. 4 § 64a","id":"NOR12109058","since":"1994-01-01"} -->
-
-§ 64a. (1) Kreditaufnahmen gemäß § 64 Abs. 2 Z 5 sowie gemäß § 64 Abs. 4 letzter Satz dürfen nur im Einvernehmen mit dem Bundesminister für Finanzen erfolgen. Bei der Aufnahme eines Kredites hat sich der Fonds der Bundesfinanzierungsagentur zu bedienen.
-(2) Der Bund hat dem Fonds jährlich die durch die Kreditaufnahmen gemäß § 64 Abs. 2 Z 5 entstehenden Ausgaben wie für Zinsen, Kreditvertrags- und Kontoführungsgebühren und sonstige Spesen sowie für Tilgungen im Rahmen der Gebarung der Arbeitsmarktverwaltung zu ersetzen. Dabei sind die Mittelzuführungen an den Fonds für diese Zwecke so rechtzeitig zu tätigen, daß dem Fonds die termingerechte Erfüllung seiner Verpflichtungen gegenüber den Kreditgebern möglich wird.
-(3) Der Bundesminister für Finanzen ist ermächtigt, die Ausfallshaftung für vom Fonds aufzunehmende Kredite jährlich bis zu der im Bundesfinanzgesetz festgelegten Höhe zu übernehmen.
-(4) Der Fonds ist berechtigt, in seinem jährlichen Rechnungsabschluß die Ersatzansprüche gegen den Bund aus den Bestimmungen des Abs. 3 in voller Höhe der aushaftenden Kreditschuld auszuweisen.
-
-## Art. 4 § 65
-<!-- {"label":"Art. 4 § 65","id":"NOR12098233","since":"1992-01-01","amended_by":"BGBl. Nr. 681/1991"} -->
-
-**Bildung der Rücklage durch den Fonds**
-§ 65. (1) Das durch Zuführung der Überschüsse der Gebarung der Arbeitsmarktverwaltung gemäß § 60 Abs. 5 vom Fonds erworbene Vermögen ist durch Bildung einer Rücklage zu binden und gewinnbringend so anzulegen, daß die dem Fonds zugewiesenen Aufgaben erfüllt werden können. Die Rücklage darf nur für Ausgaben, die aus gesetzlich – insbesondere in diesem Bundesgesetz – festgelegten Aufgaben des Fonds folgen, verkürzt oder aufgelöst werden.
-(2) Innerhalb der Rücklage ist eine besondere zweckgebundene Rücklage für Haftungsübernahmen gemäß §§ 27a Abs. 8 und 28 Abs. 5 sowie 35a und 36 Abs. 5 des Arbeitsmarktförderungsgesetzes zu bilden. Die durch diese Haftungsrücklage gebundenen Vermögenswerte des Fonds bleiben bei der Beurteilung der Vermögenslage des Fonds für Zwecke des Ausgleichs der Gebarung der Arbeitsmarktverwaltung (§ 60 Abs. 2 lit. d in Verbindung mit § 60 Abs. 3) außer Betracht.
-(3) Die Haftungsrücklage gemäß Abs. 2 beträgt 3 vH der durchschnittlichen jährlichen Ausgaben der Arbeitsmarktverwaltung in den letzten fünf Jahren (Berechnungsgrundlage). Diese Haftungsrücklage darf jedoch die verfügbaren Mittel des Fonds nicht übersteigen. Sie ist jährlich auf Grund des Bundesrechnungsabschlusses der Gebarung der Arbeitsmarktverwaltung (§ 60) des Vorjahres festzulegen. Vermindert sich auf Grund dieser Berechnung die notwendige Haftungsrücklage gegenüber der des Vorjahres, so ist die Rücklage nur insoweit aufzulösen, als die durch die Haftungsrücklage gebundenen Mittel nicht bereits auch durch Haftungsübernahmen in den Vorjahren zweckgebunden sind.
-(Anm.: Abs. 4 bis 11 aufgehoben durch BGBl. Nr. 25/1994)
-
 ## Art. 5 § 66
 <!-- {"label":"Art. 5 § 66","id":"NOR12098234","since":"1977-12-22"} -->
 
@@ -1122,7 +1017,7 @@ der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig
 (2) Die Versicherungspflicht beginnt mit dem Tag, an dem der Strafgefangene oder Untergebrachte seiner Arbeitspflicht nachkommt, und endet mit dem Tag, an dem er seiner Arbeitspflicht letztmalig nachkommt. Die Arbeitspflicht gilt insbesondere auch dann als erfüllt, wenn der Strafgefangene oder Untergebrachte wegen des Besuches eines Lehrganges zur Berufsausbildung oder -fortbildung oder wegen Krankheit nicht gearbeitet hat. Als Anwartschaftszeiten zählen nur drei Viertel der versicherungspflichtigen Zeiträume.
 (3) Als Bemessungsgrundlage gemäß § 21 gilt die nach Abs. 5 versicherte Arbeitsvergütung. Wenn jedoch die Anwartschaft auf Arbeitslosengeld ohne Heranziehung der Versicherungszeit nach Abs. 1 und 2 erfüllt wird, ist die Arbeitsvergütung bei der Bemessung des Arbeitslosengeldes außer Betracht zu lassen.
 (4) Die Bestätigung gemäß § 46 Abs. 4 ist von der Justizanstalt auszustellen und hat die Dauer der Freiheitsstrafe, die Dauer der Arbeitslosenversicherungspflicht und die Höhe der Beitragsgrundlage zu enthalten. Die Justizanstalt ist zur Ausstellung dieser Bestätigung verpflichtet. Die näheren Bestimmungen hierüber erläßt der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Justiz durch Verordnung.
-(5) Als Beitragsgrundlage gemäß § 61 Abs. 1 gilt die gemäß § 52 des Strafvollzugsgesetzes festgesetzte, um 25 vH erhöhte Arbeitsvergütung, die bei einer wöchentlichen Normalarbeitszeit nach dem Kollektivvertrag für die eisen- und metallerzeugende und -verarbeitende Industrie erzielt wird. Für versicherungspflichtige Zeiträume, in denen keine Arbeitsvergütung erzielt werden kann, ist als Beitragsgrundlage die letzte Beitragsgrundlage oder, wenn eine solche nicht vorliegt, die niedrigste mögliche Beitragsgrundlage heranzuziehen; für solche Zeiträume entrichtet der Bund (Bundesministerium für Justiz) den gesamten Beitrag.
+(5) Als Beitragsgrundlage gemäß § 2 des Arbeitsmarktpolitikfinanzierungsgesetzes, BGBl. Nr. 315/1994 gilt die gemäß § 52 des Strafvollzugsgesetzes festgesetzte, um 25 vH erhöhte Arbeitsvergütung, die bei einer wöchentlichen Normalarbeitszeit nach dem Kollektivvertrag für die eisen- und metallerzeugende und -verarbeitende Industrie erzielt wird. Für versicherungspflichtige Zeiträume, in denen keine Arbeitsvergütung erzielt werden kann, ist als Beitragsgrundlage die letzte Beitragsgrundlage oder, wenn eine solche nicht vorliegt, die niedrigste mögliche Beitragsgrundlage heranzuziehen; für solche Zeiträume entrichtet der Bund (Bundesministerium für Justiz) den gesamten Beitrag.
 (6) Für Strafgefangene sind die Beiträge zur Arbeitslosenversicherung an die Niederösterreichische Gebietskrankenkasse zu entrichten. Hiebei ist der Bund (Bundesministerium für Justiz) einem Dienstgeber gleichzuhalten. Die Meldung zur Arbeitslosenversicherung und die Beitragsabfuhr wird durch Verordnung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Justiz geregelt.
 (7) Bei Anwendung des § 69 (Rechtshilfe- und Auskunftspflicht) stehen die nach Abs. 1 und 2 der Arbeitslosenversicherungspflicht unterliegenden Personen den Arbeitnehmern und die Justizanstalten den Betriebsinhabern gleich.
 
