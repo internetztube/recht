@@ -276,11 +276,11 @@ language_status: "official"
 § 35. Gegen Personen, die offenbar mutwillig die Tätigkeit der Behörde in Anspruch nehmen oder in der Absicht einer Verschleppung der Angelegenheit unrichtige Angaben machen, kann die Behörde eine Mutwillensstrafe bis 726 Euro verhängen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12066793","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+<!-- {"label":"§ 36","id":"NOR40029412","since":"2002-05-01","amended_by":"BGBl. I Nr. 65/2002"} -->
 
 **Widmung und Vollzug der Ordnungs- und Mutwillensstrafen; Rechtsmittel**
 § 36. (1) Die Ordnungs- und Mutwillensstrafen fließen der Gebietskörperschaft zu, die den Aufwand der Behörde zu tragen hat. Die Bestimmungen des Verwaltungsstrafgesetzes über den Strafvollzug sind sinngemäß anzuwenden.
-(2) Gegen den Bescheid, mit dem eine Ordnungs- oder Mutwillensstrafe verhängt wird, ist Berufung an den unabhängigen Verwaltungssenat zulässig, der durch Einzelmitglied zu entscheiden hat.
+(2) Gegen den Bescheid, mit dem eine Ordnungs- oder Mutwillensstrafe verhängt wird, ist Berufung an den unabhängigen Verwaltungssenat zulässig. Dies gilt nicht in Angelegenheiten des eigenen Wirkungsbereichs der Gemeinde. Der unabhängige Verwaltungssenat hat durch Einzelmitglied zu entscheiden.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12066794","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
