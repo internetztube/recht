@@ -33,6 +33,94 @@ language_status: "official"
 (9) Tritt während der Prüfung ein unvorhergesehenes Ereignis ein, das die körperliche Sicherheit oder die Gesundheit der Prüfungskandidaten gefährdet oder den ordnungsgemäßen Ablauf der Prüfung schwerwiegend beeinträchtigt, so ist die Prüfung unverzüglich abzubrechen. In diesem Falle ist die Prüfung im selben Prüfungstermin mit neuer Aufgabenstellung nochmals durchzuführen.
 (10) Die schriftliche Prüfung ist an einem Tag durchzuführen. Sie darf nicht vor 7.30 Uhr beginnen und hat spätestens um 17.00 Uhr zu enden. Zwischen den schriftlichen Teilprüfungen ist eine angemessene Pause vorzusehen.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR12119898","since":"1976-06-05"} -->
+
+Durchführung der mündlichen und der praktischen Prüfung
+§ 10. (1) Die mündliche Prüfung und die praktische Prüfung können am Tag der schriftlichen Prüfung oder an dem dem Tag der schriftlichen Prüfung folgenden Tag stattfinden.
+(2) Der Schulleiter hat die für die ordnungsgemäße Durchführung der mündlichen und der praktischen Prüfung notwendigen Vorkehrungen zu treffen.
+(3) Im Rahmen einer mündlichen Teilprüfung dürfen zur selben Zeit nicht mehrere Prüfungskandidaten geprüft werden, doch ist während einer mündlichen Teilprüfung eines Prüfungskandidaten die Ausgabe von Aufgaben an andere Prüfungskandidaten zur Vorbereitung zulässig.
+(4) Im Rahmen der praktischen Prüfung ist die Prüfung mehrerer Prüfungskandidaten, sofern es die Eigenart des Prüfungsgebietes ermöglicht, zulässig.
+(5) Bedient sich ein Prüfungskandidat bei der Lösung einer Aufgabe unerlaubter Hilfsmittel oder Hilfen, ist die betreffende Aufgabe nicht zu beurteilen und eine neue Aufgabe zu stellen.
+(6) Die dem Prüfungskandidaten im Rahmen der mündlichen und der praktischen Prüfung gestellten Aufgaben sind im Prüfungsprotokoll zu vermerken.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12119899","since":"1976-06-05"} -->
+
+§ 11. (1) Dem Prüfungskandidaten sind im Rahmen der mündlichen Prüfung in jedem Prüfungsgebiet zwei voneinander unabhängige Aufgaben vorzulegen.
+(2) Ergibt sich aus der Lösung der Aufgaben keine sichere Beurteilungsgrundlage, so hat der Prüfer eine weitere Aufgabe zu stellen.
+(3) Zur Vorbereitung auf jede Aufgabe ist dem Prüfungskandidaten eine angemessene Frist einzuräumen.
+(4) Für die Prüfung ist jeweils nicht mehr Zeit zu verwenden, als für die Gewinnung einer sicheren Beurteilung erforderlich ist. Die Prüfungszeit darf für ein Prüfungsgebiet 20 Minuten nicht überschreiten, sofern nicht eine weitere Frage gemäß Abs. 2 gestellt wurde.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12119900","since":"1976-06-05"} -->
+
+Beurteilung der Leistungen bei der Eignungsprüfung
+§ 12. (1) Die Leistungen des Prüfungskandidaten bei der Eignungsprüfung sind bei jedem Prüfungsgebiet vom Prüfer zu beurteilen (Einzelbeurteilungen). Grundlage der Beurteilung der Leistungen sind die vom Prüfungskandidaten bei der Lösung der Aufgabe erwiesene Kenntnis des Prüfungsgebietes und Eigenständigkeit im Denken. Im übrigen finden die Bestimmungen des § 11 Abs. 2, 5 bis 7 und 9, des § 12 Abs. 1 Z 4, der §§ 13 und 14, des § 15 Abs. 1 lit. a, 2 bis 4 und des § 16 Abs. 1 Z 1 und 4 und Abs. 2 der Verordnung BGBl. Nr. 371/1974 über die Leistungsbeurteilung in Pflichtschulen sowie mittleren und höheren Schulen Anwendung.
+(2) Auf Grund der Prüfungsergebnisse nach Abs. 1 ist unter Berücksichtigung der bisherigen Schulleistungen in einer Konferenz der Prüfer unter dem Vorsitz des Schulleiters mit unbedingter Mehrheit der abgegebenen Stimmen festzusetzen, ob der Prüfungskandidat die Prüfung „bestanden'' oder wegen mangelnder Eignung „nicht bestanden'' hat (Gesamtbeurteilung). Bei Stimmengleichheit entscheidet der Schulleiter.
+(3) Zur Festsetzung der Gesamtbeurteilung sind die überprüften schriftlichen Prüfungsarbeiten und die den Prüfungskandidaten im Rahmen der mündlichen und der praktischen Prüfung gestellten Aufgaben allen Prüfern und dem Schulleiter zu Beginn der gemäß Abs. 2 abzuhaltenden Konferenz zugänglich zu machen.
+(4) Die von der Konferenz der Prüfer (Abs. 2) festgesetzte Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist diesem bekanntzugeben. Hat der Prüfungskandidat die Prüfung bestanden und wird er in die Schule aufgenommen, ist ihm die Gesamtbeurteilung zugleich mit der Aufnahme durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekanntzugeben. Hat der Prüfungskandidat die Prüfung nicht bestanden oder zwar bestanden, kann aber wegen Platzmangels oder mangels körperlicher Eignung nicht in die Schule aufgenommen werden, ist ihm die Gesamtbeurteilung zugleich mit der Ablehnung der Aufnahme schriftlich bekanntzugeben.
+(5) Die Einzelbeurteilungen (Abs. 1) und die Gesamtbeurteilung (Abs. 2) sind in das Prüfungsprotokoll aufzunehmen. Das Prüfungsprotokoll ist vom Vorsitzenden und von allen Prüfern zu unterfertigen.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12119901","since":"1976-06-05"} -->
+
+**Verhinderung und Rücktritt des Prüfungskandidaten**
+§ 13. (1) Ist ein Prüfungskandidat an der Ablegung einer schriftlichen Prüfungsarbeit (schriftlichen Teilprüfung) verhindert, darf er die betreffende schriftliche Teilprüfung in dem auf den Wegfall des Verhinderungsgrundes nächstfolgenden Prüfungstermin mit neuer Aufgabenstellung nachholen. Der Prüfungskandidat darf zu der anderen schriftlichen Teilprüfung und zur mündlichen Prüfung antreten, soweit das Prüfungsgebiet einer mündlichen Teilprüfung nicht auch Prüfungsgebiet der schriftlichen Teilprüfung, bei der der Prüfungskandidat verhindert war, ist. Im Prüfungsgebiet, in dem bei der schriftlichen Teilprüfung die Verhinderung bestand, darf die mündliche Teilprüfung erst im nächstfolgenden Prüfungstermin nach Nachholung der versäumten schriftlichen Teilprüfung abgelegt werden. Beurteilte schriftliche und mündliche Teilprüfungen behalten hiebei ihre Gültigkeit.
+(2) Ist ein Prüfungskandidat an der Ablegung einer mündlichen oder praktischen Teilprüfung in dem für die mündliche bzw. praktische Prüfung des betreffenden Termines vorgesehenen Zeitraum verhindert, so darf er die betreffende Teilprüfung in dem auf den Wegfall des Verhinderungsgrundes nächstfolgenden Prüfungstermin mit neuer Aufgabenstellung nachholen. Beurteilte schriftliche, mündliche oder praktische Teilprüfungen behalten hiebei ihre Gültigkeit. Ist ein Prüfungskandidat jedoch nur vorübergehend verhindert, ist ihm nach Möglichkeit Gelegenheit zur Fortsetzung der mündlichen bzw. praktischen Prüfung, erforderlichenfalls unter neuer Aufgabenstellung, zu geben.
+(3) Die Abs. 1 und 2 erster und zweiter Satz finden sinngemäß auf jene Fälle Anwendung, in denen der Prüfungskandidat von einer schriftlichen, einer mündlichen oder einer praktischen Teilprüfung zurücktritt. Nach Entgegennahme der Aufgabenstellung ist der Rücktritt nicht mehr zulässig; die betreffende Teilprüfung ist zu beurteilen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12119902","since":"1976-06-05"} -->
+
+**Zeugnis**
+§ 14. (1) Kann der Aufnahmsbewerber wegen Platzmangels nicht in die Schule aufgenommen werden, ist ihm auf sein Verlangen über die Einzelbeurteilungen durch die Prüfer und die Gesamtbeurteilung ein Zeugnis auszustellen.
+(2) Das Zeugnisformular für das Zeugnis über die Eignungsprüfung ist entsprechend der einen Bestandteil dieser Verordnung bildenden Anlage 1 zu gestalten.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12119903","since":"1976-06-05"} -->
+
+3. ABSCHNITT
+Standardisierte Untersuchungsverfahren
+Umfang des standardisierten Untersuchungsverfahren
+§ 15. (1) Das standardisierte Untersuchungsverfahren an den im § 3 Abs. 1 genannten Schulen hat zu umfassen:
+- a) Aufgaben, die die geistige Leistungsfähigkeit des Schülers prüfen,
+- b) Aufgaben, die die spezielle Eignung für die betreffende Schulart prüfen.
+(2) Sofern das standardisierte Untersuchungsverfahren über die im Abs. 1 genannten Aufgaben hinaus auch lehrzielorientierte Aufgaben umfaßt, ist hinsichtlich der letztgenannten Aufgaben auf den Lehrplan jener Schulstufe Bedacht zu nehmen, deren erfolgreicher Besuch Mindestvoraussetzung für die Aufnahme in die betreffende Schulart ist.
+(3) Die Arbeitszeit für das standardisierte Untersuchungsverfahren darf höchstens vier Stunden betragen; es darf nicht vor 7.30 Uhr beginnen und hat spätestens um 17.00 Uhr zu enden. Die für die Einführung in das Problem der Aufgabenstellung verwendete Zeit und die für die Beurteilung der Leistungen erforderliche Zeit ist in diese Zeit nicht einzurechnen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR12119904","since":"1976-06-05"} -->
+
+Durchführung des standardisierten Untersuchungsverfahrens
+§ 16. (1) Der Schulleiter hat die für die ordnungsgemäße Durchführung des standardisierten Untersuchungsverfahrens notwendigen Vorkehrungen, wie die Aufsichtsführung durch Lehrer in jedem Prüfungsraum, zu treffen; dabei ist auf die Zahl der Prüfungskandidaten Bedacht nehmen.
+(2) Die Prüfungskandidaten sind vor Beginn des standardisierten Untersuchungsverfahrens in das Problem der jeweiligen Aufgabenstellung einzuführen.
+(3) Die Prüfungskandidaten sind vor Beginn des standardisierten Untersuchungsverfahrens auf die Folgen des Gebrauches unerlaubter Hilfen gemäß Abs. 4 ausdrücklich hinzuweisen.
+(4) Vorgetäuschte Leistungen (z. B. wegen Gebrauches unerlaubter Hilfen) sind nicht zu beurteilen; in diesem Fall darf sich der Prüfungskandidat dem standardisierten Untersuchungsverfahren im nächstfolgenden Termin nochmals unterziehen.
+(5) Das Verlassen des Prüfungsraumes während des standardisierten Untersuchungsverfahrens ist nur in dringenden Fällen und nur einzeln zu gestatten; das Verlassen jenes Teiles des Schulgebäudes, in dem das Untersuchungsverfahren stattfindet, ist erst nach Ablieferung der Prüfungsarbeit zulässig. Bis zum Abschluß des Prüfungsverfahrens dürfen weder Arbeiten noch Teile davon oder Abschriften aus dem Prüfungsraum fortgenommen werden.
+(6) Jeder Prüfungskandidat hat nach Beendigung der Prüfungsarbeit diese, alle Entwürfe und Aufzeichnungen abzugeben und den Prüfungsraum unverzüglich zu verlassen.
+(7) Über den Verlauf des standardisierten Untersuchungsverfahrens hat der jeweils aufsichtsführende Lehrer ein Protokoll zu führen, in dem Beginn und Ende der Aufsicht, Beginn und Ende der Abwesenheit einzelner Prüfungskandidaten vom Prüfungsraum, der Zeitpunkt der Ablieferung der Prüfungsarbeiten sowie etwaige besondere Vorkommnisse, insbesondere solche nach Abs. 4, zu vermerken sind.
+(8) Jeder Prüfungskandidat hat das standardisierte Untersuchungsverfahren an dem Tag abzuschließen, an dem er damit begonnen hat.
+(9) Tritt während des standardisierten Untersuchungsverfahrens ein unvorhergesehenes Ereignis ein, das die körperliche Sicherheit oder die Gesundheit der Prüfungskandidaten gefährdet oder den ordnungsgemäßen Ablauf des Untersuchungsverfahrens schwerwiegend beeinträchtigt, so ist dieses unverzüglich abzubrechen. In diesem Falle ist der noch nicht abgeschlossene Teil des Untersuchungsverfahrens im selben Prüfungstermin nachzuholen.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12119905","since":"1976-06-05"} -->
+
+Beurteilung der Leistungen beim standardisierten
+Untersuchungsverfahren
+§ 17. (1) Hinsichtlich der Leistungsbeurteilung des Prüfungskandidaten tritt beim standardisierten Untersuchungsverfahren an die Stelle der Beurteilung der Leistungen in den einzelnen Prüfungsgebieten durch die Prüfer (Einzelbeurteilungen) das Bewertungsergebnis. Grundlage der Bewertung der Leistungen sind die vom Prüfungskandidaten bei der Lösung der Aufgaben erwiesene geistige Leistungsfähigkeit und spezielle Eignung für die betreffende Schulart. Sofern das Untersuchungsverfahren auch lehrzielorientierte Aufgaben umfaßt, ist die Bewertung der Leistungen überdies die vom Prüfungskandidaten bei der Lösung dieser Aufgaben erwiesene Kenntnis der betreffenden Sachgebiete zugrunde zu legen; hiebei ist auf die Forderung des Lehrplanes jener Schulstufen abzustellen, deren erfolgreicher Besuch Mindestvoraussetzung für die Aufnahme in die betreffende Schulart ist.
+(2) Auf Grund des Bewertungsergebnisses nach Abs. 1 ist unter Berücksichtigung der bisherigen Schulleistungen in einer Konferenz der Prüfer unter dem Vorsitz des Schulleiters mit unbedingter Mehrheit der abgegebenen Stimmen festzusetzen, ob der Prüfungskandidat die Prüfung „bestanden'' oder wegen mangelnder Eignung „nicht bestanden'' hat (Gesamtbeurteilung). Bei Stimmengleichheit entscheidet der Schulleiter.
+(3) Zur Festsetzung der Gesamtbeurteilung sind die überprüften Prüfungsarbeiten allen Prüfern und dem Schulleiter zu Beginn der gemäß Abs. 2 abzuhaltenden Konferenz zugänglich zu machen.
+(4) Die von der Konferenz der Prüfer (Abs. 2) festgesetzte Gesamtbeurteilung der Leistungen des Prüfungskandidaten ist diesem bekanntzugeben. Hat der Prüfungskandidat die Eignungsuntersuchung bestanden und wird er in die Schule aufgenommen, ist ihm die Gesamtbeurteilung zugleich mit der Aufnahme durch Anschlag an der Amtstafel der Schule oder in anderer geeigneter Weise bekanntzugeben. Hat der Prüfungskandidat die Eignungsuntersuchung nicht bestanden oder zwar bestanden, kann aber wegen Platzmangels oder mangels körperlicher Eignung nicht in die Schule aufgenommen werden, ist ihm die Gesamtbeurteilung zugleich mit der Ablehnung der Aufnahme schriftlich bekanntzugeben.
+(5) Die Gesamtbeurteilung ist in das Prüfungsprotokoll aufzunehmen. Das Prüfungsprotokoll ist vom Vorsitzenden und von allen Prüfern zu unterfertigen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12119906","since":"1976-06-05"} -->
+
+Verhinderung und Rücktritt des Prüfungskandidaten
+§ 18. (1) Ist ein Prüfungskandidat an der Ablegung des standardisierten Untersuchungsverfahrens verhindert, darf er das Untersuchungsverfahren in dem auf den Wegfall des Verhinderungsgrundes nächstfolgenden Prüfungstermin nachholen.
+(2) Abs. 1 findet sinngemäß auf jene Fälle Anwendung, in denen der Prüfungskandidat vom standardisierten Untersuchungsverfahren zurücktritt. Nach Entgegennahme der Aufgabenstellung ist ein Rücktritt nicht mehr zulässig; die Eignungsuntersuchung ist zu bewerten.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12119911","since":"1975-06-05"} -->
 
