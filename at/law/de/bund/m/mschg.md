@@ -35,13 +35,12 @@ language_status: "official"
 - 3. für Heimarbeiterinnen mit den in Abschnitt 10 vorgesehenen Abweichungen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40052549","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 2a","id":"NOR40057686","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Abschnitt 2
-Evaluierung
-Ermittlung, Beurteilung und Verhütung von Gefahren, Pflichten des
-Dienstgebers
-§ 2a. (1) Der Dienstgeber hat bei der Beschäftigung von Dienstnehmerinnen über die nach dem ArbeitnehmerInnenschutzgesetz - ASchG, BGBl. Nr. 450/1994, vorgesehenen Pflichten hinaus für Arbeitsplätze, an denen Frauen beschäftigt werden, die Gefahren für die Sicherheit und Gesundheit von werdenden und stillenden Müttern und ihre Auswirkungen auf die Schwangerschaft oder das Stillen zu ermitteln und zu beurteilen.
+**Abschnitt 2**
+**Evaluierung**
+**Ermittlung, Beurteilung und Verhütung von Gefahren, Pflichten des Dienstgebers**
+§ 2a. (1) Der Dienstgeber hat bei der Beschäftigung von Dienstnehmerinnen über die nach dem ArbeitnehmerInnenschutzgesetz ASchG, BGBl. Nr. 450/1994, vorgesehenen Pflichten hinaus für Arbeitsplätze, an denen Frauen beschäftigt werden, die Gefahren für die Sicherheit und Gesundheit von werdenden und stillenden Müttern und ihre Auswirkungen auf die Schwangerschaft oder das Stillen zu ermitteln und zu beurteilen.
 (2) Bei dieser Ermittlung und Beurteilung sind insbesondere Art, Ausmaß und Dauer der Einwirkung auf und Belastung für werdende bzw. stillende Mütter durch
 - 1. Stöße, Erschütterungen oder Bewegungen;
 - 2. Bewegen schwerer Lasten von Hand, gefahrenträchtig insbesondere für den Rücken- und Lendenwirbelbereich;
@@ -56,7 +55,8 @@ Dienstgebers
   - b) Arbeiten, bei denen die Dienstnehmerin polyzyklischen aromatischen Kohlenwasserstoffen ausgesetzt ist, die im Steinkohlenruß, Steinkohlenteer, Steinkohlenpech, Steinkohlenrauch oder Steinkohlenstaub vorhanden sind;
   - c) Arbeiten, bei denen die Dienstnehmerin Staub, Rauch oder Nebel beim Rösten oder bei der elektrolytischen Raffination von Nickelmatte ausgesetzt ist und
   - d) Starke-Säure-Verfahren bei der Herstellung von Isopropylalkohol;
-- 10. Bergbauarbeiten unter Tage
+- 10. Bergbauarbeiten unter Tage;
+- 11. Arbeiten in Druckluft (Luft mit einem Überdruck von mehr als 0,1 bar), insbesondere in Druckkammern und beim Tauchen.
 zu berücksichtigen.
 (3) Die Ermittlung und Beurteilung der Gefahren ist den sich ändernden Gegebenheiten anzupassen. Eine Überprüfung und erforderlichenfalls eine Anpassung hat insbesondere
 - 1. bei Einführung neuer Arbeitsmittel, Arbeitsstoffe oder Arbeitsverfahren,
@@ -89,9 +89,9 @@ zu erfolgen.
 (8) Ist die werdende Mutter durch notwendige schwangerschaftsbedingte Vorsorgeuntersuchungen, insbesondere solche nach der Mutter-Kind-Paß-Verordnung, BGBl. II Nr. 470/2001, die außerhalb der Arbeitszeit nicht möglich oder nicht zumutbar sind, an der Dienstleistung verhindert, hat sie Anspruch auf Fortzahlung des Entgelts.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40022382","since":"2001-08-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40057687","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-§ 4. (1) Werdende Mütter dürfen keinesfalls mit schweren körperlichen Arbeiten oder mit Arbeiten oder in Arbeitsverfahren beschäftigt werden, die nach der Art des Arbeitsvorganges oder der verwendeten Arbeitsstoffe oder -geräte für ihren Organismus oder für das werdende Kind schädlich sind.
+§ 4. (1) Werdende Mütter dürfen keinesfalls mit schweren körperlichen Arbeiten oder mit Arbeiten oder in Arbeitsverfahren beschäftigt werden, die nach der Art des Arbeitsvorganges oder der verwendeten Arbeitsstoffe oder geräte für ihren Organismus oder für das werdende Kind schädlich sind.
 (2) Als Arbeiten im Sinne des Abs. 1 sind insbesondere anzusehen:
 - 1. Arbeiten, bei denen regelmäßig Lasten von mehr als 5 kg Gewicht oder gelegentlich Lasten von mehr als 10 kg Gewicht ohne mechanische Hilfsmittel von Hand gehoben oder regelmäßig Lasten von mehr als 8 kg Gewicht oder gelegentlich Lasten von mehr als 15 kg Gewicht ohne mechanische Hilfsmittel von Hand bewegt oder befördert werden; wenn größere Lasten mit mechanischen Hilfsmitteln gehoben, bewegt oder befördert werden, darf die körperliche Beanspruchung nicht größer sein als bei vorstehend angeführten Arbeiten;
 - 2. Arbeiten, die von werdenden Müttern überwiegend im Stehen verrichtet werden müssen, sowie Arbeiten, die diesen in ihrer statischen Belastung gleichkommen, es sei denn, daß Sitzgelegenheiten zum kurzen Ausruhen benützt werden können; nach Ablauf der 20. Schwangerschaftswoche alle derartigen Arbeiten, sofern sie länger als vier Stunden verrichtet werden, auch dann, wenn Sitzgelegenheiten zum kurzen Ausruhen benützt werden können;
@@ -104,7 +104,8 @@ zu erfolgen.
 - 9. Akkordarbeiten, akkordähnliche Arbeiten, Fließarbeiten mit vorgeschriebenem Arbeitstempo, leistungsbezogene Prämienarbeiten und sonstige Arbeiten, bei denen durch gesteigertes Arbeitstempo ein höheres Entgelt erzielt werden kann, wie beispielsweise Arbeiten, für die Entgelt gebührt, das auf Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfassungsverfahren, Kleinstzeitverfahren oder ähnlichen Entgeltfindungsmethoden beruht, wenn die damit verbundene durchschnittliche Arbeitsleistung die Kräfte der werdenden Mutter übersteigt. Nach Ablauf der 20. Schwangerschaftswoche sind Akkordarbeiten, akkordähnliche Arbeiten, leistungsbezogene Prämienarbeiten sowie Fließarbeiten mit vorgeschriebenem Arbeitstempo jedenfalls untersagt; Arbeiten, für die Entgelt gebührt, das auf Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfassungsverfahren, Kleinstzeitverfahren oder ähnlichen Entgeltfindungsmethoden beruht, können im Einzelfall vom zuständigen Arbeitsinspektorat untersagt werden;
 - 10. Arbeiten, die von werdenden Müttern ständig im Sitzen verrichtet werden müssen, es sei denn, daß ihnen Gelegenheit zu kurzen Unterbrechungen ihrer Arbeit gegeben wird;
 - 11. Arbeiten mit biologischen Stoffen im Sinne des § 40 Abs. 4 Z 2 bis 4 ASchG, soweit bekannt ist, daß diese Stoffe oder die im Falle einer durch sie hervorgerufenen Schädigung anzuwendenden therapeutischen Maßnahmen die Gesundheit der werdenden Mutter oder des werdenden Kindes gefährden;
-- 12. Bergbauarbeiten unter Tage.
+- 12. Bergbauarbeiten unter Tage;
+- 13. Arbeiten in Druckluft (Luft mit einem Überdruck von mehr als 0,1 bar), insbesondere in Druckkammern und beim Tauchen.
 (3) Werdende Mütter dürfen nicht mit Arbeiten beschäftigt werden, bei denen sie mit Rücksicht auf ihre Schwangerschaft besonderen Unfallsgefahren ausgesetzt sind.
 (4) Im Zweifelsfall entscheidet das Arbeitsinspektorat, ob eine Arbeit unter ein Verbot gemäß den Abs. 1 bis 3 fällt.
 (5) Werdende Mütter dürfen mit Arbeiten,
@@ -115,23 +116,23 @@ nicht beschäftigt werden, wenn das Arbeitsinspektorat auf Antrag der Dienstnehm
 (6) Werdende Mütter, die selbst nicht rauchen, dürfen, soweit es die Art des Betriebes gestattet, nicht an Arbeitsplätzen beschäftigt werden, bei denen sie der Einwirkung von Tabakrauch ausgesetzt werden. Wenn eine räumliche Trennung nicht möglich ist, hat der Dienstgeber durch geeignete Maßnahmen dafür Sorge zu tragen, daß andere Dienstnehmer, die im selben Raum wie die werdende Mutter beschäftigt sind, diese nicht der Einwirkung von Tabakrauch aussetzen.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40022383","since":"2001-08-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 4a","id":"NOR40057688","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Beschäftigungsverbote für stillende Mütter
+**Beschäftigungsverbote für stillende Mütter**
 § 4a. (1) Stillende Mütter haben bei Wiederantritt des Dienstes dem Dienstgeber Mitteilung zu machen, daß sie stillen und auf Verlangen des Dienstgebers eine Bestätigung eines Arztes oder einer Mutterberatungsstelle vorzulegen.
-(2) Stillende Mütter dürfen keinesfalls mit Arbeiten oder Arbeitsverfahren gemäß § 4 Abs. 2 Z 1, 3, 4, 9 und 12 beschäftigt werden.
+(2) Stillende Mütter dürfen keinesfalls mit Arbeiten oder Arbeitsverfahren gemäß § 4 Abs. 2 Z 1, 3, 4, 9, 12 und 13 beschäftigt werden.
 (3) Im Zweifelsfall entscheidet das Arbeitsinspektorat, ob eine Arbeit unter ein Verbot gemäß Abs. 2 fällt.
 (4) Die Dienstnehmerin hat dem Dienstgeber mitzuteilen, wenn sie nicht mehr stillt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40022384","since":"2001-08-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40057689","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Beschäftigungsverbote nach der Entbindung
+**Beschäftigungsverbote nach der Entbindung**
 § 5. (1) Dienstnehmerinnen dürfen bis zum Ablauf von acht Wochen nach ihrer Entbindung nicht beschäftigt werden. Bei Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen beträgt diese Frist mindestens zwölf Wochen. Ist eine Verkürzung der Achtwochenfrist (§ 3 Abs. 1) vor der Entbindung eingetreten, so verlängert sich die Schutzfrist nach der Entbindung im Ausmaß dieser Verkürzung, höchstens jedoch auf 16 Wochen.
 (2) Dienstnehmerinnen dürfen nach ihrer Entbindung über die in Abs. 1 festgelegten Fristen hinaus zu Arbeiten nicht zugelassen werden, solange sie arbeitsunfähig sind. Die Dienstnehmerinnen sind verpflichtet, ihre Arbeitsunfähigkeit ohne Verzug dem Dienstgeber anzuzeigen und auf Verlangen des Dienstgebers eine ärztliche Bestätigung über die voraussichtliche Dauer der Arbeitsunfähigkeit vorzulegen. Kommt eine Dienstnehmerin diesen Verpflichtungen nicht nach, so verliert sie für die Dauer der Säumnis den Anspruch auf das Entgelt.
-(3) Dienstnehmerinnen dürfen bis zum Ablauf von zwölf Wochen nach ihrer Entbindung nicht mit den im § 4 Abs. 2 Z 1, 2, 3, 4, 8, 9 und 12 genannten Arbeiten beschäftigt werden.
+(3) Dienstnehmerinnen dürfen bis zum Ablauf von zwölf Wochen nach ihrer Entbindung nicht mit den in § 4 Abs. 2 Z 1, 2, 3, 4, 8, 9, 12 und 13 genannten Arbeiten beschäftigt werden.
 (4) Über die Bestimmungen der Abs. 1 bis 3 hinaus kann die gemäß § 36 zuständige Verwaltungsbehörde für eine Dienstnehmerin, die nach dem Zeugnis eines Arbeitsinspektionsarztes oder eines Amtsarztes in den ersten Monaten nach ihrer Entbindung nicht voll leistungsfähig ist, dem Dienstgeber die zum Schutz der Gesundheit der Dienstnehmerin notwendigen Maßnahmen auftragen.
-(5) (Anm.: aufgehoben durch BGBl. Nr. 434/1995)
+(Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 434/1995)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12099212","since":"1984-07-01","amended_by":"BGBl. Nr. 213/1984"} -->
@@ -232,12 +233,13 @@ Beschäftigungsverbote nach der Entbindung
 (4) Die Dienstnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, in den Kalenderjahren, in die Zeiten des Bezuges von Wochengeld nach dem Allgemeinen Sozialversicherungsgesetz fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartigen Zeiten fallen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40052556","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 15","id":"NOR40057690","since":"2004-11-16","amended_by":"BGBl. I Nr. 123/2004"} -->
 
-Abschnitt 5
-Karenz
-Anspruch auf Karenz
+**Abschnitt 5**
+**Karenz**
+**Anspruch auf Karenz**
 § 15. (1) Der Dienstnehmerin ist auf ihr Verlangen im Anschluss an die Frist des § 5 Abs. 1 und 2 Karenz gegen Entfall des Arbeitsentgelts bis zum Ablauf des zweiten Lebensjahres des Kindes, soweit im Folgenden nicht anderes bestimmt ist, zu gewähren, wenn sie mit dem Kind im gemeinsamen Haushalt lebt. Das gleiche gilt, wenn anschließend an die Frist nach § 5 Abs. 1 und 2 ein Gebührenurlaub verbraucht wurde oder die Dienstnehmerin durch Krankheit oder Unglücksfall an der Dienstleistung verhindert war.
+(1a) Eine gleichzeitige Inanspruchnahme von Karenz durch beide Elternteile ist ausgenommen im Falle des § 15a Abs. 2 nicht zulässig.
 (2) Die Karenz muss mindestens drei Monate betragen.
 (3) Die Dienstnehmerin hat Beginn und Dauer der Karenz dem Dienstgeber bis zum Ende der Frist des § 5 Abs. 1 bekannt zu geben. Die Dienstnehmerin kann ihrem Dienstgeber spätestens drei Monate vor dem Ende dieser Karenz bekannt geben, dass sie die Karenz verlängert und bis wann. Unbeschadet des Ablaufs dieser Fristen kann Karenz nach Abs. 1 vereinbart werden.
 (4) Wird Karenz nach Abs. 1 und 3 in Anspruch genommen, so erstreckt sich der Kündigungs- und Entlassungsschutz nach den §§ 10 und 12 bis zum Ablauf von vier Wochen nach Beendigung der Karenz.
