@@ -107,7 +107,7 @@ BWG;
 § 6 Abs. 2 Z 3 KSchG ist nicht anzuwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12052576","since":"1994-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40054305","since":"2004-08-01","amended_by":"BGBl. I Nr. 90/2004"} -->
 
 **Zweckbindung und Sicherung der Bausparmittel**
 § 8. (1) Die Spar- und Tilgungszahlungen der Bausparer sind für das Bauspargeschäft, vor allem zur angemessenen Verkürzung der Wartezeit, einzusetzen. Sie bilden mit verfügbaren Eigen- und Fremdmitteln sowie mit den wartenden Bausparern gutgeschriebenen kapitalisierten Zinsen die Zuteilungsmasse. Für künftige Auszahlungsverpflichtungen müssen zu Lasten der Zuteilungsmasse notwendige Vorsorgen in einem durch die kaufmännische Sorgfaltspflicht und die besonderen bauspartechnischen Liquiditätserfordernisse gebotenen Ausmaß getroffen werden.
@@ -118,6 +118,7 @@ BWG;
 - 3. durch Ankauf von festverzinslichen Wertpapieren, die zum amtlichen Börsenhandel im Inland, in einem Mitgliedstaat oder zum Handel auf einem Markt zugelassen sind, der von staatlich anerkannten Stellen geregelt und überwacht wird, regelmäßig stattfindet und der Öffentlichkeit direkt oder indirekt zugänglich ist.
 (4) Soweit Bauspareinlagen die Bauspardarlehen übersteigen, sind sie im Sinne der Absätze 2 und 3 zu veranlagen. Ein aus dieser Zwischenveranlagung im Vergleich zu Bauspardarlehen erzielter Mehrertrag ist zu 70 vH einem Fonds zur bauspartechnischen Absicherung zuzuführen. Beträge, die zum Bilanzstichtag 3 vH der Bauspareinlagen übersteigen, können dem Fonds wieder entnommen werden.
 (5) Darlehensforderungen und zugrundeliegende Pfandrechte dürfen für das Bauspargeschäft an ein anderes Kreditinstitut veräußert, beliehen oder verpfändet werden.
+(6) Zur Begrenzung der mit Veranlagungen verbundenen Zinsrisiken dürfen Sicherungsgeschäfte (Derivativverträge) herangezogen werden, die zur Verminderung der Gefahr künftiger Zinsrisiken im Verhältnis der Einlagen zu den Veranlagungen dienen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40020805","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
