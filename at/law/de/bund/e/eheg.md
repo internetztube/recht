@@ -19,17 +19,6 @@ language_status: "official"
 **Geschäftsunfähigkeit**
 Wer geschäftsunfähig ist, kann eine Ehe nicht eingehen.
 
-## § 4
-<!-- {"label":"§ 4","id":"NOR12024701","since":"1945-06-30"} -->
-
-B. Eheverbote
-§ 4. (Anm: Aufgehoben durch Art. I § 1 Z 1 StGBl. Nr. 31/1945.)
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR12024703","since":"1945-06-30"} -->
-
-§ 5. (Anm.: Aufgehoben durch Art. I § 1 Z 1 StGBl. Nr. 31/1945.)
-
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12024705","since":"1938-08-01"} -->
 
@@ -272,11 +261,6 @@ Ein Ehegatte kann Scheidung begehren, wenn der andere geisteskrank ist, die Kran
 **Ansteckende oder ekelerregende Krankheit**
 Ein Ehegatte kann Scheidung begehren, wenn der andere an einer schweren ansteckenden oder ekelerregenden Krankheit leidet und ihre Heilung oder die Beseitigung der Ansteckungsgefahr in absehbarer Zeit nicht erwartet werden kann.
 
-## § 53
-<!-- {"label":"§ 53","id":"NOR12024792","since":"1945-06-30"} -->
-
-§ 53. (Anm.: Aufgehoben durch Art. I § 1 Z 1 StGBl. Nr. 31/1945.)
-
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12024793","since":"1945-06-30","amended_by":"StGBl. Nr. 31/1945"} -->
 
@@ -309,11 +293,6 @@ Fristablauf
 (2) Die Scheidung ist nicht mehr zulässig, wenn seit dem Eintritt des Scheidungsgrundes zehn Jahre verstrichen sind.
 (3) Der Erhebung der Klage steht der Antrag auf Anberaumung eines Sühnetermins gleich, sofern die Ladung demnächst erfolgt. Der Antrag verliert diese Wirkung, wenn der Antragsteller im Sühnetermin nicht erscheint oder die Klage nicht binnen drei Monaten seit dem Abschluß des Sühneverfahrens erhebt.
 (4) Für die Sechs- und die Dreimonatsfrist gilt § 40 Abs. 3 und 4 entsprechend.
-
-## § 58
-<!-- {"label":"§ 58","id":"NOR12024798","since":"1945-06-30"} -->
-
-§ 58. (Anm.: Aufgehoben durch § 1 Z 1 StGBl. Nr. 31/1945.)
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12024799","since":"1938-08-01"} -->
@@ -464,11 +443,6 @@ Die Ehegatten können über die Unterhaltspflicht für die Zeit nach der Scheidu
 
 **§ 104**
 § 43 Abs. 2 Satz 2 gilt für den Fall, daß die Todeserklärung durch gerichtlichen Beschluß aufgehoben oder berichtigt wird.
-
-## § 106
-<!-- {"label":"§ 106","id":"NOR12024847","since":"1945-06-30"} -->
-
-§ 106. (Anm.: Aufgehoben durch Art. I § 1 Z 1 StGBl. Nr. 31/1945.)
 
 ## § 109
 <!-- {"label":"§ 109","id":"NOR12024850","since":"1938-08-01"} -->
