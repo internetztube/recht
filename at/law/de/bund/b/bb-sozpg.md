@@ -21,12 +21,12 @@ language_status: "official"
 § 1. Dieses Bundesgesetz gilt für Bundesbeamte, die einer ausgegliederten Einrichtung zur dauernden Dienstleistung zugewiesen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12112865","since":"1997-12-30"} -->
+<!-- {"label":"§ 2","id":"NOR40010762","since":"2000-10-01","amended_by":"BGBl. I Nr. 95/2000"} -->
 
 **Karenzurlaub vor Ruhestandsversetzung**
-§ 2. (1) Einer ausgegliederten Einrichtung zur dauernden Dienstleistung zugewiesene Beamte können frühestens mit dem Monatsersten, der der Vollendung ihres 55. Lebensjahres folgt, von Amts wegen unter Entfall der Bezüge beurlaubt (karenziert) werden, wenn keine wichtigen dienstlichen Gründe entgegenstehen und der Beamte
+§ 2. (1) Einer ausgegliederten Einrichtung zur dauernden Dienstleistung zugewiesene Beamte können frühestens mit dem Monatsersten, der der Vollendung ihres 678. Lebensmonats folgt, von Amts wegen unter Entfall der Bezüge beurlaubt (karenziert) werden, wenn keine wichtigen dienstlichen Gründe entgegenstehen und der Beamte
 - 1. der Karenzierung vor Antritt des Karenzurlaubes schriftlich zustimmt,
-- 2. abweichend von § 15 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, gleichzeitig die schriftliche Erklärung abgibt, spätestens mit dem 30. Juni oder 31. Dezember, der jeweils auf die Vollendung seines 60. Lebensjahres folgt, aus dem Dienststand ausscheiden zu wollen und
+- 2. abweichend von § 15 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, gleichzeitig die schriftliche Erklärung abgibt, spätestens mit dem 30. Juni oder 31. Dezember, der jeweils auf die Vollendung seines 738. Lebensmonats folgt, aus dem Dienststand ausscheiden zu wollen und
 - 3. sich vor Antritt des Karenzurlaubes schriftlich verpflichtet, während des Karenzurlaubes keine erwerbsmäßige Nebenbeschäftigung auszuüben, aus der er ein die jeweilige Geringfügigkeitsgrenze nach § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, übersteigendes Entgelt bezieht.
 (2) Auf Karenzurlaube nach Abs. 1 sind die §§ 75 bis 75b BDG 1979 nicht anzuwenden.
 (3) Karenzurlaube nach Abs. 1 sind für zeitabhängige Rechte zu berücksichtigen.
@@ -62,10 +62,10 @@ Pensionsbeiträge, auf die verzichtet wurde, gelten bei der Anwendung bundesgese
 (2) Auf vor Ablauf der Geltung angetretene Karenzurlaube nach § 2 sind die §§ 2 bis 4 weiterhin anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12112869","since":"1997-12-30"} -->
+<!-- {"label":"§ 6","id":"NOR40010764","since":"2000-10-01","amended_by":"BGBl. I Nr. 95/2000"} -->
 
 **Beschäftigungsausmaß**
-§ 6. Mit Zustimmung des Beamten kann seine regelmäßige Wochendienstzeit abweichend von § 50a BDG 1979 bis auf ein Viertel des für die Vollbeschäftigung vorgesehenen Ausmaßes herabgesetzt werden. Zeiten der Herabsetzung der Wochendienstzeit unter die Hälfte des für die Vollbeschäftigung vorgesehenen Ausmaßes sind abweichend von § 8 Abs. 1 des Gehaltsgesetzes 1956, BGBl. Nr. 54, nur zur Hälfte für die Vorrückung wirksam.
+§ 6. Mit Zustimmung des Beamten kann seine regelmäßige Wochendienstzeit abweichend von § 50a BDG 1979 bis auf ein Viertel des für die Vollbeschäftigung vorgesehenen Ausmaßes herabgesetzt werden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12112870","since":"1997-12-30"} -->
@@ -122,3 +122,12 @@ Pensionsbeiträge, auf die verzichtet wurde, gelten bei der Anwendung bundesgese
 - 1. § 3 samt Überschrift mit 30. Dezember 1997,
 - 2. § 9 samt Überschrift mit 18. August 1999.
 (3) § 2 Abs. 1 und § 14 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2000 sowie die Aufhebung des § 6 zweiter Satz durch das Bundesgesetz BGBl. I Nr. 95/2000 treten mit 1. Oktober 2000 in Kraft.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40010766","since":"2000-10-01","amended_by":"BGBl. I Nr. 95/2000"} -->
+
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 95/2000**
+§ 14. (1) Für einen am 1. Oktober 2000 in einen Karenzurlaub nach § 2 befindlichen Beamten tritt an die Stelle des in seiner Erklärung nach § 2 Abs. 1 Z 2 festgelegten Monatsletzten derjenige Monatsletzte, zu dem der Beamte frühestmöglich seine Versetzung in den Ruhestand durch Erklärung (§ 15 in Verbindung mit §§ 236b oder 236c BDG 1979) bewirken kann. § 236c Abs. 4 BDG 1979 ist nur auf Beamte anzuwenden, die am 30. Juni 2000 bereits ihr 59. Lebensjahr vollendet haben.
+(2) Für die im Abs. 1 angeführten Beamten ersetzt der Bund der ausgegliederten Einrichtung, der der Beamte zur Dienstleistung zugewiesen ist, den aus Leistungen nach § 4 Abs. 1 und 2 resultierenden Aufwand ab dem jeweiligen Monatsersten, zu dem der Ruhegenuss auf Grund der gemäß § 2 Abs. 1 Z 2 abgegebenen Erklärung angefallen wäre.
+(3) Für nicht von Abs. 1 erfasste Beamte, die ihr 55. Lebensjahr spätestens am 31. Dezember 2002 vollenden werden, tritt an die Stelle des im § 2 Abs. 1 angeführten 678. Lebensmonates der
+660. Lebensmonat. Im Fall einer Karenzierung eines solchen Beamten vor dem vollendeten 678. Lebensmonat erhöht sich der von der ausgegliederten Einrichtung nach § 3 zu leistende Ersatzbetrag um 30%.
