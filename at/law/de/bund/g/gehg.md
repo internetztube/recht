@@ -4563,7 +4563,7 @@ Verordnungen
 § 160. Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR12112706","since":"1997-08-20","amended_by":"BGBl. I Nr. 110/1997"} -->
+<!-- {"label":"§ 161","id":"NOR12112973","since":"1997-12-30","amended_by":"BGBl. I Nr. 138/1997"} -->
 
 Inkrafttreten
 § 161. (1) Dieses Bundesgesetz tritt - unbeschadet der Vorschrift des § 91 - am 1. Feber 1956 in Kraft.
@@ -4712,6 +4712,12 @@ des Bundesgesetzes BGBl. Nr. 375/1996 mit 1. Jänner 1997,
 (25) § 52a in der Fassung des Bundesgesetzes BGBl. I Nr. 109/1997 tritt mit 1. Oktober 1997 in Kraft und mit Ablauf des 28. Februar 1998 außer Kraft.
 (Anm.: Abs. 26 wurde nicht vergeben)
 (27) Die §§ 105 und 105a samt Überschriften und § 113b Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/1997 treten mit 1. Juli 1997 in Kraft.
+(28) In der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 treten in Kraft:
+- 1. § 20c Abs. 3 mit 1. Mai 1996,
+- 2. § 28 Abs. 1, § 31 Abs. 2, § 42 Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 55 Abs. 1, § 65 Abs. 1, § 72 Abs. 1, § 83a samt Überschrift, § 85 Abs. 1, § 87 Abs. 2, § 89 Abs. 1, § 103 Abs. 2 und 5, § 109 Abs. 1, § 114 Abs. 2, § 118 Abs. 3 bis 5, § 138 Abs. 1 und § 145a samt Überschrift mit 1. Jänner 1998,
+- 3. § 13 Abs. 12 bis 15, § 22 Abs. 12 und die §§ 61 und 63a samt Überschriften mit 1. September 1998,
+- 4. § 22 Abs. 2 bis 5, § 40a Abs. 1, § 57 Abs. 7, 9 und 11, die §§ 59c bis 59e, § 60a Abs. 1, § 81 Abs. 1, § 98 Abs. 1, § 113c samt Überschrift, § 113d, § 130, § 143 Abs. 1 und § 152 Abs. 1 sowie die Aufhebung der §§ 32 und 33 samt Überschriften, des § 36 Abs. 3 und 4, der bisherigen Abs. 7 und 11 des § 57, des § 58 Abs. 9, des § 59 Abs. 13, des § 59a Abs. 6, des § 88 samt Überschrift, des § 94 Abs. 3 und 4 und des § 142 Abs. 4 mit 1. Jänner 2003.
+§ 13 Abs. 12 bis 15 und § 22 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 treten mit Ablauf des 31. August 2013 außer Kraft.
 
 ## § 162
 <!-- {"label":"§ 162","id":"NOR12109248","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
