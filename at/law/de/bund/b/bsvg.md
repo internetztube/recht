@@ -1882,6 +1882,22 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 **Anrechnung von Beiträgen zur freiwilligen Versicherung für die Höherversicherung**
 § 133. Beiträge zur freiwilligen Versicherung in der Pensionsversicherung, die für Monate entrichtet wurden, die zum Stichtag auch Beitragsmonate der Pflichtversicherung nach diesem oder einem anderen Bundesgesetz, Beitragsmonate nach § 115 Abs. 1 Z 2 des Gewerblichen Sozialversicherungsgesetzes oder leistungswirksame Ersatzmonate nach diesem oder einem anderen Bundesgesetz sind, gelten als Beiträge zur Höherversicherung. Dies gilt nicht, wenn es sich um Ersatzmonate gemäß § 107a oder § 107b handelt.
 
+## § 134
+<!-- {"label":"§ 134","id":"NOR40006182","since":"2000-01-01","amended_by":"BGBl. I Nr. 179/1999"} -->
+
+**Erhöhung von Leistungen aus dem Versicherungsfall des Alters bei Inanspruchnahme einer Teilpension bzw. bei Wegfall der Pension**
+§ 134. (1) Wird in den Fällen des § 121 Abs. 2, in denen eine Teilpension gewährt wurde, die neben dem Pensionsbezug ausgeübte Erwerbstätigkeit eingestellt, so gebührt dem (der) Versicherten ein erhöhter Steigerungsbetrag, der nach den Abs. 3 und 4 zu berechnen ist. Das gleiche gilt in den Fällen des § 122b Abs. 9.
+(2) In den Fällen der §§ 122, 122a und 122c, in denen die Pension wegen einer Erwerbstätigkeit weggefallen ist, gebührt dem (der) Versicherten ab dem Erreichen des Anfallsalters für die Alterspension gemäß § 121 Abs. 1 ein erhöhter Steigerungsbetrag, der gemäß Abs. 5 und 6 zu berechnen ist.
+(3) Der Prozentsatz des Steigerungsbetrages der Pension, von der die Teilpension berechnet wurde, ist
+- 1. für je zwölf Kalendermonate des Bezuges der Teilpension
+  - a) bei einer Teilpension von mehr als 60% mit dem Faktor 1,01,
+  - b) bei einer Teilpension von 40% bis 60% mit dem Faktor 1,02,
+- 2. für je zwölf Kalendermonate des Wegfalles der Teilpension gemäß § 122b Abs. 6 mit dem Faktor 1,04
+zu vervielfachen. War ein Jahresausgleich durchzuführen, so ist die gemäß § 57 Abs. 1 ermittelte Teilpension für die Faktorenzuordnung maßgebend. Ein Rest von weniger als zwölf Monaten wird in der Weise berücksichtigt, daß für jeden restlichen Monat ein Zwölftel des um 1 verminderten Faktors zu errechnen und die Summe dieser Beträge aus den restlichen Monaten um 1 erhöht wird. Der sich ergebende Faktor ist auf fünf Dezimalstellen zu runden.
+(4) Der erhöhte Steigerungsbetrag ist der Hundertsatz gemäß Abs. 3 der zum auf den Zeitpunkt der Einstellung der Erwerbstätigkeit oder des Erreichens des Anfallsalters für die Alterspension gemäß § 121 Abs. 1 folgenden Monatsersten zu ermittelnden Gesamtbemessungsgrundlage. Er darf den jeweiligen zu erhöhenden Steigerungsbetrag nicht unterschreiten. Er darf überdies 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 113 Abs. 1, 114 Abs. 1, 117) nicht übersteigen.
+(5) Der Hundertsatz des Steigerungsbetrages der Pension ist für je zwölf Kalendermonate des Wegfalls der Pension, in denen eine Pflichtversicherung nach diesem Bundesgesetz, dem Allgemeinen Sozialversicherungsgesetz, dem Sozialversicherungsgesetz der freiberuflich selbständig Erwerbstätigen oder dem Gewerblichen Sozialversicherungsgesetz bestanden hat, mit dem Faktor 1,015 zu vervielfachen. Abs. 3 dritter und vierter Satz sind anzuwenden.
+(6) Der erhöhte Steigerungsbetrag ist der Hundertsatz gemäß Abs. 5 der zum auf die Vollendung des 65. Lebensjahres bei männlichen Versicherten, auf die Vollendung des 60. Lebensjahres bei weiblichen Versicherten folgenden Monatsersten zu ermittelnden Gesamtbemessungsgrundlage. Er darf den jeweiligen zu erhöhenden Steigerungsbetrag nicht unterschreiten. Er darf überdies 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 113 Abs. 1, 114 Abs. 1, 117) nicht übersteigen.
+
 ## § 134a
 <!-- {"label":"§ 134a","id":"NOR40006183","since":"1993-07-01","amended_by":"BGBl. Nr. 337/1993"} -->
 
