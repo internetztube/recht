@@ -201,6 +201,20 @@ Bedienstete
 
 § 38. Wird ein Personalvertreter bei einer österreichischen Dienststelle im Ausland verwendet, so ruht seine Funktion für die Dauer seiner Auslandsverwendung. Dies gilt nicht für den Personalvertreter, der in ein bei einer österreichischen Dienststelle im Ausland errichtetes Personalvertretungsorgan gewählt wurde, für die Dauer der Verwendung bei dieser Dienststelle.
 
+## § 39
+<!-- {"label":"§ 39","id":"NOR12098109","since":"1977-10-01","amended_by":"BGBl. Nr. 550/1977"} -->
+
+**ABSCHNITT IV**
+**Aufsicht über die Personalvertretung**
+**Personalvertretungs-Aufsichtsbehörde**
+§ 39. (1) Beim Bundeskanzleramt ist die Personalvertretungs-Aufsichtskommission (in der Folge „Kommission“ genannt) zu errichten.
+(2) Die Kommission hat aus drei Richtern, einem Bundesbediensteten als Vertreter des Dienstgebers und einem Bundesbediensteten als Vertreter der Dienstnehmer zu bestehen. Der Vorsitzende, dessen Stellvertreter und die weiteren Mitglieder der Kommission sind vom Bundespräsidenten auf Vorschlag der Bundesregierung mit Wirkung vom 1. Jänner eines Kalenderjahres für die Dauer von fünf Jahren zu bestellen. Für jedes Mitglied sind zwei Ersatzmänner zu bestellen, die in der Reihenfolge, in der sie bestellt werden, das Mitglied im Verhinderungsfalle vertreten. Auf die Ersatzmänner finden die für die Kommissionsmitglieder geltenden Bestimmungen sinngemäß Anwendung. Der Vorsitzende und dessen Stellvertreter müssen Richter sein. Eine neuerliche Bestellung ist zulässig.
+(3) (Verfassungsbestimmung) Ein Mitglied und zwei Ersatzmänner sind auf Vorschlag des Präsidenten des Nationalrates mit Wirkung vom 1. Jänner eines Kalenderjahres für die Dauer von fünf Jahren zu bestellen.
+(Anm.: Abs. 4 aufgehoben gemäß der Kundmachung BGBl. Nr. 550/1977)
+(5) Macht die Gewerkschaft der öffentlich Bediensteten innerhalb von vier Wochen nach Aufforderung durch den Bundeskanzler den Dienstnehmervertreter nicht namhaft, so obliegt die Namhaftmachung dem Bundeskanzler.
+(6) Wird die Kommission in einer Angelegenheit tätig, die die Personalvertretung beim Parlament betrifft, so hat in der Kommission an die Stelle des vom Bundeskanzler namhaft gemachten Vertreters der Dienstgeber der vom Präsidenten des Nationalrates namhaft gemachte Vertreter der Dienstgeber zu treten.
+(7) Die Mitglieder der Kommission sind in Ausübung dieses Amtes selbständig und unabhängig.
+
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12097666","since":"1975-07-09","amended_by":"BGBl. Nr. 363/1975"} -->
 
