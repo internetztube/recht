@@ -181,13 +181,13 @@ Wenn ungeachtet der ordnungsgemäßen Einberufung eine Wahlbehörde, insbesonder
 (2) Ob die Voraussetzungen der österreichischen Staatsbürgerschaft, der Eintragung von Angehörigen eines anderen Mitgliedsstaates der Europäischen Union in die Gemeinde-Wählerevidenz, des Nichtausschlusses vom Wahlrecht und des Wohnsitzes vorliegen, ist nach dem Stichtag (§ 3) zu beurteilen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40012279","since":"1996-01-01","amended_by":"LGBl. Nr. 9/1996"} -->
+<!-- {"label":"§ 17","id":"LBG40012282","since":"1997-07-10","amended_by":"LGBl. Nr. 26/1997"} -->
 
 **§ 17**
 **Wohnsitz**
 **(Verfassungsbestimmung)**
 (1) Der Wohnsitz einer Person im Sinne dieses Gesetzes ist jedenfalls an dem Ort begründet, an dem sie ihren Hauptwohnsitz hat.
-(2) Liegt ein Hauptwohnsitz im Burgenland nicht vor, so ist der Wohnsitz einer Person im Sinne dieses Gesetzes auch an dem Ort begründet, an dem sie sich in der erweislichen oder aus den Umständen hervorgehenden Absicht niedergelassen hat, diesen zu einem Mittelpunkt ihrer wirtschaftlichen, beruflichen, familiären oder gesellschaftlichen Lebensverhältnisse zu machen, wobei zumindest zwei dieser Kriterien erfüllt sein müssen. Dabei genügt es, daß der Ort nur bis auf weiteres zu diesem Mittelpunkt frei gewählt worden ist.
+(2) Ein Wohnsitz im Sinne dieses Gesetzes ist auch an dem Ort begründet, an dem sich die Person in der erweislichen oder aus den Umständen hervorgehenden Absicht niedergelassen hat, diesen zu einem Mittelpunkt ihrer wirtschaftlichen, beruflichen, familiären oder gesellschaftlichen Lebensverhältnisse zu machen, wobei zumindest zwei dieser Kriterien erfüllt sein müssen. Dabei genügt es, daß der Ort nur bis auf weiteres zu diesem Mittelpunkt frei gewählt worden ist.
 (3) Ein Wohnsitz gilt jedenfalls dann nicht als begründet, wenn der Aufenthalt
 - 1. bloß der Erholung oder Wiederherstellung der Gesundheit dient,
 - 2. lediglich zu Urlaubszwecken gewählt wurde oder
