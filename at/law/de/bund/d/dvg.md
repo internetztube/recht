@@ -133,6 +133,16 @@ angehört hat. Hat eine nachgeordnete Dienstbehörde einen Bescheid erlassen und
 **Zu den §§ 71 und 72 AVG**
 § 15. Für die Wiedereinsetzung in den vorigen Stand gilt, sofern das Dienstrechtsverfahren durch Bescheid abgeschlossen ist, § 14 sinngemäß.
 
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR12108287","since":"1994-01-01"} -->
+
+Zu § 73 AVG
+§ 15a. (1) Ist bei der obersten Dienstbehörde eine Berufung anhängig, so kann diese das Berufungsverfahren aussetzen, wenn
+- 1. wegen derselben Rechtsfrage eine Beschwerde beim Verwaltungsgerichtshof anhängig ist, in der die Rechtswidrigkeit des Inhaltes eines Berufungsbescheides der obersten Dienstbehörde behauptet wird, und
+- 2. überwiegende Interessen des Berufungswerbers nicht entgegenstehen.
+Der Lauf der Frist gemäß § 73 Abs. 1 AVG wird für die Dauer der Aussetzung des Berufungsverfahrens gehemmt.
+(2) Nach Abschluß des Verfahrens beim Verwaltungsgerichtshof, das Anlaß zur Aussetzung gemäß Abs. 1 gegeben hat, ist das Berufungsverfahren von Amts wegen fortzusetzen.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12105328","since":"1991-07-11","amended_by":"BGBl. Nr. 362/1991"} -->
 
