@@ -12,10 +12,20 @@ language_status: "official"
 
 # Impfschadengesetz
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR12131775","since":"1980-01-01","amended_by":"BGBl. Nr. 71/1980"} -->
+
+§ 1a. Der Bund hat ferner für Schäden, die durch eine Schutzimpfung auf Grund der Bestimmungen des Impfgesetzes vom 8. April 1874, deutsches RGBl., S. 31, in der Fassung der Kundmachung GBlÖ. 1939, Nr. 936, ab 27. April 1945 im Bundesgebiet verursacht worden sind, nach Maßgabe dieses Bundesgesetzes Entschädigung zu leisten.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12131780","since":"1973-08-01"} -->
 
 § 4. Der Anspruch auf Entschädigung für einen Impfschaden ist binnen drei Jahren von dem Zeitpunkt an, in welchem der Schaden dem Geschädigten bekannt wurde, geltend zu machen. Ist dem Geschädigten der Schaden nicht bekanntgeworden, so erlischt der Anspruch auf Entschädigung 30 Jahre nach der Vornahme der die Schädigung verursachenden Impfung.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR12131781","since":"1980-01-01"} -->
+
+§ 4a. Auf einen Impfschaden gemäß § 1a ist § 4 nicht anzuwenden. Der Anspruch auf Entschädigung für einen solchen Impfschaden ist spätestens bis 31. Dezember 1982 geltend zu machen; die Entschädigungsleistungen (§ 2) fallen mit dem Monat an, in dem die Voraussetzungen für die Zuerkennung erfüllt sind, frühestens jedoch mit 1. Jänner 1980.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12131782","since":"1973-08-01"} -->
