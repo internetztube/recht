@@ -719,18 +719,18 @@ Schilling
 2 21 549 17 137 15 226 14 824 14 486 14 132 13 773
 3 21 549 17 631 15 632 15 131 14 761 14 351 13 941
 4 22 332 18 125 16 038 15 438 15 034 14 571 14 109
-5 23 111 18 618 16 443 15 745 15 308 14 791 14 276
-6 24 239 19 111 16 849 16 052 15 583 15 010 14 444
-7 26 137 19 605 17 255 16 358 15 879 15 229 14 612
-8 28 040 21 053 17 781 16 666 16 175 15 447 14 779
-9 29 942 22 503 18 308 16 973 16 471 15 667 14 947
-10 31 839 23 951 18 833 17 300 16 767 15 898 15 115
-11 33 738 25 400 19 360 17 627 17 063 16 128 15 283
-12 35 639 26 848 19 887 17 954 17 359 16 357 15 463
-13 37 540 28 457 20 507 18 280 17 656 16 589 15 642
-14 39 440 30 066 21 126 18 607 18 006 16 819 15 822
+5 22 924 18 618 16 443 15 745 15 308 14 791 14 276
+6 23 571 19 111 16 849 16 052 15 583 15 010 14 444
+7 25 485 19 605 17 255 16 358 15 879 15 229 14 612
+8 26 805 21 053 17 781 16 666 16 175 15 447 14 779
+9 27 792 21 779 18 308 16 973 16 471 15 667 14 947
+10 31 327 23 266 18 833 17 300 16 767 15 898 15 115
+11 32 735 25 400 19 360 17 627 17 063 16 128 15 283
+12 35 382 26 655 19 887 17 954 17 359 16 357 15 463
+13 36 800 27 802 20 507 18 280 17 656 16 589 15 642
+14 38 912 30 066 21 126 18 607 18 006 16 819 15 822
 15 41 340 31 072 21 893 18 934 18 357 17 049 16 002
-16 43 242 32 078 22 659 19 654 19 137 17 290 16 182
+16 42 767 32 078 22 659 19 654 19 137 17 290 16 182
 17 45 140 33 086 23 462 20 375 19 916 17 531 16 363
 18 47 050 34 092 24 265 21 096 20 695 17 773 16 543
 19 49 687 36 297 25 067 21 383 20 985 18 014 16 722
@@ -751,26 +751,28 @@ Funktionszulage
 § 30. (1) Dem Beamten des Allgemeinen Verwaltungsdienstes gebührt eine ruhegenußfähige Funktionszulage, wenn er dauernd mit einem Arbeitsplatz betraut ist, der nach § 137 BDG 1979 einer der nachstehend angeführten Funktionsgruppen zugeordnet ist. Die Funktionszulage beträgt für Beamte
 ---------------------------------------------------------------------
 in der Funktionsstufe
-der in der -----------------------------------------
-Verwen- Funktions- 1 2 3 4
-dungs- gruppe -----------------------------------------
-gruppe Schilling
+------------------------------------------------
+der in der
+Ver- Funktions- 1 2 3 4
+wendungs- gruppe
+gruppe ------------------------------------------------
+Schilling
 ---------------------------------------------------------------------
-A 1 1 548 1 645 3 071 3 509
-2 2 741 4 386 9 870 16 450
-3 2 962 5 427 11 889 19 675
-4 3 157 6 909 12 937 20 751
-5 7 718 13 559 24 208 32 981
-6 9 300 15 669 26 529 35 091
+1 329 1 467 3 071 3 122
+2 548 1 645 4 630 5 558
+A 1 3 849 3 152 7 981 10 772
+4 900 3 577 10 164 17 214
+5 4 198 7 944 16 466 26 500
+6 7 786 11 039 23 117 29 550
 ---------------------------------------------------------------------
-A 2 1 329 548 768 988
-2 548 877 1 098 1 645
-3 1 864 2 632 3 838 7 677
-4 2 412 3 291 5 484 9 870
-5 2 962 3 838 6 580 11 514
-6 3 291 4 386 7 677 12 940
-7 3 838 5 484 8 773 14 257
-8 8 224 10 966 16 450 23 030
+1 200 420 552 658
+2 250 440 677 720
+3 350 716 1 293 1 638
+A 2 4 450 851 1 638 2 677
+5 600 1 308 3 604 5 820
+6 750 1 719 4 008 6 200
+7 982 2 019 5 633 8 361
+8 1 700 5 041 8 750 12 994
 ---------------------------------------------------------------------
 A 3 1 329 439 548 658
 2 548 713 877 1 098
@@ -949,7 +951,7 @@ so sind 84% des bisherigen Fixgehaltes der Bemessung der Ergänzungszulage nach 
 - 2. der neue Arbeitsplatz einer höheren Verwendungsgruppe zugeordnet ist als die bisherige Funktion.
 (11) Einem Beamten, der dauernd mit einem im § 254 Abs. 16 BDG 1979 angeführten Arbeitsplatz betraut ist, gebührt für jene Zeiträume, in denen der neue Bezug niedriger ist als der alte Bezug, eine ruhegenußfähige Ergänzungszulage in der Höhe des Unterschiedsbetrages zwischen diesen beiden Bezügen. Durch diese Ergänzungszulage gelten alle Mehrleistungen des Beamten in zeit- und mengenmäßiger Hinsicht als abgegolten. 35% dieser Ergänzungszulage gelten als Abgeltung für zeitliche Mehrleistungen. Für die Anwendung dieses Abs. bedeuten
 - 1. alter Bezug: Gehalt, Verwaltungsdienstzulage, Verwendungszulage und allfällige Dienstalterszulage und Teuerungszulage, die dem Beamten auf seinem Arbeitsplatz als Beamten der Allgemeinen Verwaltung bei Anwendung der am 1. Jänner 1994 für solche Verwendungen im Rechnungshof geltenden Beförderungspraxis gebührt hätten,
-- 2. neuer Bezug: Gehalt, Funktionszulage und allfällige Dienstalterszulage und Teuerungszulage des Beamten in seiner neuen Einstufung.
+- 2. neuer Bezug: Gehalt, Funktionszulage und allfällige Verwendungszulage, Dienstalterszulage und Teuerungszulage des Beamten in seiner neuen Einstufung.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12109213","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -1014,9 +1016,16 @@ Verwendungszulage und Verwendungsabgeltung
 (3) Für denselben Zeitraum kann dem Beamten nur eine einzige nach den §§ 37 und 38 anspruchsbegründende Verwendung nach diesen Bestimmungen abgegolten werden. Übt er zur selben Zeit mehrere solche Verwendungen aus, ist jene abzugelten, für die diese Bestimmungen den insgesamt höchsten Abgeltungsanspruch vorsehen.
 (4) Für eine Verwendung auf einem bestimmten Arbeitsplatz kann für denselben Zeitraum nicht mehr als einem Beamten eine Funktionsabgeltung oder Verwendungsabgeltung gebühren. Wird die Vertretung gleichzeitig von mehreren Bediensteten wahrgenommen, gebührt die Funktionsabgeltung oder Verwendungsabgeltung ausschließlich dem Beamten, der diese Vertretung nach Art und Umfang der Tätigkeit überwiegend wahrnimmt.
 (5) Maßgebend für den Anspruch auf Funktionsabgeltung und auf Verwendungsabgeltung ist, daß der betreffende Arbeitsplatz dem Allgemeinen Verwaltungsdienst zugeordnet ist. Der Anspruch besteht unabhängig davon, ob auch der Vertretene dem Allgemeinen Verwaltungsdienst angehört.
-(6) Werden Beamte des Allgemeinen Verwaltungsdienstes im Jahre 1995 auf einem Arbeitsplatz der Verwendungsgruppen B oder A verwendet, so sind auf die Abgeltung des höherwertigen Arbeitsplatzes statt der Bestimmungen über die Funktionszulage, die Funktionsabgeltung, die Verwendungszulage nach § 34 und die Verwendungsabgeltung nach § 38 die Bestimmungen über die Verwendungszulage nach § 121 und über die Verwendungsabgeltung nach § 122 anzuwenden. In diesem Fall ist der Bemessung der Verwendungszulage nach § 121 und der Verwendungsabgeltung nach § 122 jene besoldungsrechtliche Stellung zugrunde zu legen, die dem Beamten gebührte, wenn er der Besoldungsgruppe der Beamten der Allgemeinen Verwaltung und der Beamten in handwerklicher Verwendung angehörte. Dabei entsprechen
-- 1. der Verwendungsgruppe A 3 die Verwendungsgruppe C,
-- 2. den Verwendungsgruppen A 4 und A 5 die Verwendungsgruppe D.
+(6) Werden Beamte des Allgemeinen Verwaltungsdienstes in der Zeit
+- 1. vom 1. Jänner 1995 bis zum 31. Dezember 1995 auf einem Arbeitsplatz der Verwendungsgruppen A 1, A 2, E 1, M BO 1,
+M ZO 1, M BO 2 oder M ZO 2 oder
+- 2. vom 1. Jänner 1996 bis zum 31. Dezember 1997 auf einem Arbeitsplatz der Funktionsgruppen 7 bis 9 der Verwendungsgruppe A 1, M BO 1 oder M ZO 1
+verwendet, so sind auf die Abgeltung des höherwertigen Arbeitsplatzes statt der Bestimmungen über die Funktionszulage, die Funktionsabgeltung, die Verwendungszulage nach § 34 und die Verwendungsabgeltung nach § 38 die Bestimmungen über die Verwendungszulage nach § 121 und über die Verwendungsabgeltung nach § 122 anzuwenden.
+(7) Bei der Anwendung des Abs. 6 ist der Bemessung der Verwendungszulage nach § 121 und der Verwendungsabgeltung nach § 122 jene besoldungsrechtliche Stellung zugrunde zu legen, die dem Beamten gebührte, wenn er der Besoldungsgruppe der Beamten der Allgemeinen Verwaltung und der Beamten in handwerklicher Verwendung angehörte. Dabei entsprechen
+- 1. der Verwendungsgruppe A 1 die Verwendungsgruppe A,
+- 2. der Verwendungsgruppe A 2 die Verwendungsgruppe B,
+- 3. der Verwendungsgruppe A 3 die Verwendungsgruppe C,
+- 4. den Verwendungsgruppen A 4 und A 5 die Verwendungsgruppe D.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12109216","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -2140,17 +2149,17 @@ dungs- Funktions- 1 2 3 4
 gruppe gruppe ---------------------------------------------
 Schilling
 ---------------------------------------------------------------------
-E 1 1 658 768 877 988
-2 768 988 1 206 1 645
-3 1 864 2 632 3 838 7 677
-4 2 412 3 291 5 264 10 418
-5 2 632 3 509 5 702 11 185
-6 3 291 4 386 7 677 12 940
-7 3 838 4 935 8 224 14 257
-8 8 224 10 966 16 450 23 030
-9 8 773 12 064 18 094 27 416
-10 10 418 13 159 19 739 33 995
-11 13 159 15 352 21 932 37 284
+1 392 492 877 988
+2 500 600 1 206 1 425
+3 636 845 1 300 2 741
+4 764 1 255 1 400 4 617
+5 1 000 1 991 3 264 5 185
+E 1 6 1 200 2 100 3 702 6 940
+7 1 300 2 200 4 202 10 940
+8 2 100 3 500 9 306 17 200
+9 2 300 3 700 10 606 17 700
+10 2 600 4 000 13 794 18 300
+11 3 000 4 500 17 000 21 000
 ---------------------------------------------------------------------
 E 2a 1 658 768 877 988
 2 768 988 1 206 1 425
@@ -2292,10 +2301,12 @@ bedarf der Zustimmung des Bundeskanzlers. Im Fall der Z 2 ist eine den Bemessung
 (2) Für denselben Zeitraum kann dem Beamten des Exekutivdienstes nur eine einzige nach den §§ 78 und 79 anspruchbegründende Verwendung nach diesen Bestimmungen abgegolten werden. Übt er zur selben Zeit mehrere solche Verwendungen aus, ist jene abzugelten, für die diese Bestimmungen den insgesamt höchsten Abgeltungsanspruch vorsehen.
 (3) Für eine Verwendung auf einem bestimmten Arbeitsplatz kann für denselben Zeitraum nicht mehr als einem Beamten eine Funktionsabgeltung oder Verwendungsabgeltung gebühren.
 (4) Maßgebend für den Anspruch auf die Funktionsabgeltung und auf die Verwendungsabgeltung ist, daß der betreffende Arbeitsplatz dem Exekutivdienst zugeordnet ist. Der Anspruch besteht unabhängig davon, ob auch der Vertretene dem Exekutivdienst angehört.
-(5) Werden Beamte des Exekutivdienstes im Jahre 1995 auf einem Arbeitsplatz der Verwendungsgruppe W 1 verwendet, so sind auf die Abgeltung des höherwertigen Arbeitsplatzes statt der Bestimmungen über die Funktionszulage, die Funktionsabgeltung, die Verwendungszulage nach § 75 und die Verwendungsabgeltung nach § 79 die Bestimmungen über die Verwendungszulage nach § 121 und über die Verwendungsabgeltung nach § 122 anzuwenden. In diesem Fall ist der Bemessung der Verwendungszulage nach § 121 und der Verwendungsabgeltung nach § 122 jene besoldungsrechtliche Stellung zugrunde zu legen, die dem Beamten des Exekutivdienstes gebührte, wenn er der Besoldungsgruppe der Wachebeamten angehörte. Dabei entsprechen
-- 1. der Verwendungsgruppe E 2a die Verwendungsgruppe W 2,
-- 2. der Verwendungsgruppe E 2b, wenn der Beamte die Ernennungserfordernisse für die Verwendungsgruppe W 2 erfüllt, die Verwendungsgruppe W 2, ansonsten die Verwendungsgruppe
-W 3.
+(5) Werden Beamte des Exekutivdienstes in der Zeit
+- 1. vom 1. Jänner 1995 bis zum 31. Dezember 1995 auf einem Arbeitsplatz der Verwendungsgruppen E 1, A 1, A 2, M BO 1,
+M ZO 1, M BO 2 oder M ZO 2 oder
+- 2. vom 1. Jänner 1996 bis zum 31. Dezember 1997 auf einem Arbeitsplatz der Funktionsgruppen 7 bis 9 der Verwendungsgruppe A 1, M BO 1 oder M ZO 1
+verwendet, so sind auf die Abgeltung des höherwertigen Arbeitsplatzes statt der Bestimmungen über die Funktionszulage, die Funktionsabgeltung, die Verwendungszulage nach § 72 und die Verwendungsabgeltung nach § 79 die Bestimmungen über die Verwendungszulage nach § 121 und über die Verwendungsabgeltung nach § 122 anzuwenden.
+(6) Bei der Anwendung des Abs. 5 ist der Bemessung der Verwendungszulage nach § 121 und der Verwendungsabgeltung nach § 122 jene besoldungsrechtliche Stellung zugrunde zu legen, die dem Beamten gebührte, wenn er der Besoldungsgruppe der Wachebeamten angehörte.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12110187","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
@@ -2378,23 +2389,23 @@ Schilling
 ---------------------------------------------------------------------
 1 21 549 - - 14 941
 2 21 549 - - 15 216
-3 21 549 19 219 16 913 15 489
-4 22 332 19 219 16 913 15 764
-5 23 111 19 657 17 263 16 037
-6 24 239 20 097 17 613 16 311
-7 26 137 21 099 17 963 16 607
-8 28 040 22 101 18 489 16 905
-9 29 942 23 103 19 016 17 200
-10 31 839 24 686 19 541 17 496
-11 33 738 26 268 20 068 17 792
-12 35 639 26 996 20 595 18 088
-13 37 540 28 067 21 215 18 384
-14 39 440 29 504 21 834 18 736
-15 41 340 30 349 22 601 19 085
-16 43 242 31 282 23 367 19 865
-17 45 140 32 280 24 169 20 645
-18 47 050 33 277 24 974 21 428
-19 49 687 35 669 25 782 21 717
+3 21 549 18 419 16 913 15 489
+4 22 332 18 819 16 913 15 764
+5 22 924 18 957 17 263 16 037
+6 23 571 19 447 17 613 16 311
+7 25 485 19 999 17 963 16 607
+8 26 805 21 251 18 489 16 905
+9 27 792 22 153 19 016 17 200
+10 31 327 23 186 19 541 17 496
+11 32 735 25 418 20 068 17 792
+12 35 382 26 996 20 595 18 088
+13 36 800 28 067 21 215 18 384
+14 38 912 28 813 21 834 18 736
+15 41 340 29 654 22 601 19 085
+16 42 767 30 682 23 367 19 865
+17 45 140 31 780 24 169 20 645
+18 47 050 32 777 24 974 21 428
+19 49 687 34 969 25 782 21 717
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
 (3) § 13 Abs. 1 ist auf Berufsmilitärpersonen mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 80 bis 84 des Heeresdisziplinargesetzes 1994, BGBl. Nr. 522, an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
@@ -2466,16 +2477,16 @@ Schilling
 ---------------------------------------------------------------------
 1 21 549 - - 14 941 13 606
 2 21 549 - - 15 216 13 781
-3 21 549 19 219 16 913 15 489 13 957
-4 22 332 19 219 16 913 15 764 14 134
-5 23 111 19 657 17 263 16 037 14 310
-6 24 239 20 097 17 613 16 311 14 486
-7 26 137 21 099 17 963 16 607 14 662
-8 28 040 22 101 18 489 16 905 14 839
-9 29 942 23 103 19 016 17 200 15 015
-10 31 839 24 686 19 541 17 496 15 191
-11 33 738 26 268 20 068 17 792 15 367
-12 35 639 26 996 20 595 18 088 15 544
+3 21 549 18 419 16 913 15 489 13 957
+4 22 332 18 819 16 913 15 764 14 134
+5 22 924 18 957 17 263 16 037 14 310
+6 23 571 19 447 17 613 16 311 14 486
+7 25 485 19 999 17 963 16 607 14 662
+8 26 805 21 251 18 489 16 905 14 839
+9 27 792 22 153 19 016 17 200 15 015
+10 31 327 23 186 19 541 17 496 15 191
+11 32 735 25 418 20 068 17 792 15 367
+12 35 382 26 996 20 595 18 088 15 544
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
 (3) § 13 Abs. 1 ist auf Militärpersonen auf Zeit mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 80 bis 84 des Heeresdisziplinargesetzes 1994 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
@@ -2503,28 +2514,30 @@ Funktionszulage
 § 91. (1) Militärpersonen gebührt eine ruhegenußfähige Funktionszulage, wenn sie dauernd mit einem Arbeitsplatz betraut sind, der nach § 147 BDG 1979 einer der nachstehend angeführten Funktionsgruppen zugeordnet ist. Die Funktionszulage beträgt
 ---------------------------------------------------------------------
 in der Funktionsstufe
-in der in der ----------------------------------------
-Verwen- Funktions- 1 2 3 4
-dungsgruppe gruppe ----------------------------------------
+------------------------------------------------
+der in der
+Ver- Funktions- 1 2 3 4
+wendungs- gruppe
+gruppe ------------------------------------------------
 Schilling
 ---------------------------------------------------------------------
-1 548 1 645 3 071 3 509
-M BO 1 2 2 741 4 386 9 870 16 450
-und 3 2 962 5 427 11 889 19 675
-M ZO 1 4 3 157 6 909 12 937 20 751
-5 7 718 13 559 24 208 32 981
-6 9 300 15 669 26 529 35 091
+1 329 1 467 3 071 3 122
+M BO 1 2 548 1 645 4 630 5 558
+und 3 849 3 152 7 981 10 772
+M ZO 1 4 900 3 577 10 164 17 214
+5 4 198 7 944 16 466 26 500
+6 7 786 11 039 23 117 29 550
 ---------------------------------------------------------------------
-1a 548 658 768 877
-1b 658 768 877 988
-2 768 988 1 206 1 645
-M BO 2 3 1 864 2 632 3 838 7 677
-und 4 2 412 3 291 5 264 10 418
-M ZO 2 5 2 632 3 509 5 702 11 185
-6 3 291 4 386 7 677 12 940
-7 3 838 4 935 8 224 14 257
-8 8 224 10 966 16 450 23 030
-9 8 773 12 064 18 094 27 416
+1a 200 250 400 500
+1b 220 485 650 877
+2 300 500 700 988
+M BO 2 3 368 520 720 1 200
+und 4 420 1 365 1 705 2 500
+M ZO 2 5 500 1 415 2 879 3 879
+6 550 1 737 4 102 5 500
+7 900 1 800 5 101 6 200
+8 1 800 4 568 9 653 13 400
+9 2 000 5 268 11 450 15 000
 ---------------------------------------------------------------------
 1 329 439 548 658
 2 548 713 877 1 098
@@ -2707,9 +2720,16 @@ bedarf der Zustimmung des Bundeskanzlers. Im Fall der Z 2 ist eine den Bemessung
 (3) Für denselben Zeitraum kann der Militärperson nur eine einzige nach den §§ 95 und 96 anspruchsbegründende Verwendung nach diesen Bestimmungen abgegolten werden. Übt sie zur selben Zeit mehrere solche Verwendungen aus, ist jene abzugelten, für die diese Bestimmungen den insgesamt höchsten Abgeltungsanspruch vorsehen.
 (4) Für eine Verwendung auf einem bestimmten Arbeitsplatz kann für denselben Zeitraum nicht mehr als einer Militärperson eine Funktionsabgeltung oder Verwendungsabgeltung gebühren.
 (5) Maßgebend für den Anspruch auf Funktionsabgeltung und auf Verwendungsabgeltung ist, daß der betreffende Arbeitsplatz dem Militärischen Dienst zugeordnet ist. Der Anspruch besteht unabhängig davon, ob auch der Vertretene dem Militärischen Dienst angehört.
-(6) Werden Militärpersonen im Jahre 1995 auf einem Arbeitsplatz der Verwendungsgruppen H 1 oder H 2 verwendet, so sind auf die Abgeltung des höherwertigen Arbeitsplatzes statt der Bestimmungen über die Funktionszulage, die Funktionsabgeltung, die Verwendungszulage nach § 92 und die Verwendungsabgeltung nach § 96 die Bestimmungen über die Verwendungszulage nach § 121 und über die Verwendungsabgeltung nach § 122 anzuwenden. In diesem Fall ist der Bemessung der Verwendungszulage nach § 121 und der Verwendungsabgeltung nach § 122 jene besoldungsrechtliche Stellung zugrunde zu legen, die der Militärperson gebührte, wenn er der Besoldungsgruppe der Beamten der Allgemeinen Verwaltung und der Beamten in handwerklicher Verwendung angehörte. Dabei entsprechen
-- 1. den Verwendungsgruppen M BUO 1 und M ZUO 1 die Verwendungsgruppe C,
-- 2. den Verwendungsgruppen M BUO 2, M ZUO 2 und M ZCh die Verwendungsgruppe D.
+(6) Werden Militärpersonen in der Zeit
+- 1. vom 1. Jänner 1995 bis zum 31. Dezember 1995 auf einem Arbeitsplatz der Verwendungsgruppen M BO 1, M ZO 1, M BO 2,
+M ZO 2, A 1, A 2 oder E 1 oder
+- 2. vom 1. Jänner 1996 bis zum 31. Dezember 1997 auf einem Arbeitsplatz der Funktionsgruppen 7 bis 9 der Verwendungsgruppe M BO 1, M ZO 1 oder A 1
+verwendet, so sind auf die Abgeltung des höherwertigen Arbeitsplatzes statt der Bestimmungen über die Funktionszulage, die Funktionsabgeltung, die Verwendungszulage nach § 92 und die Verwendungsabgeltung nach § 96 die Bestimmungen über die Verwendungszulage nach § 121 und über die Verwendungsabgeltung nach § 122 anzuwenden.
+(7) Bei der Anwendung des Abs. 6 ist der Bemessung der Verwendungszulage nach § 121 und der Verwendungsabgeltung nach § 122 jene besoldungsrechtliche Stellung zugrunde zu legen, die der Militärperson gebührte, wenn sie als Berufsoffizier der Besoldungsgruppe der Berufsoffiziere oder als Beamter in Unteroffiziersfunktion der Besoldungsgruppe der Beamten der Allgemeinen Verwaltung und der Beamten in handwerklicher Verwendung angehörte. Dabei entsprechen
+- 1. den Verwendungsgruppen M BO 1 und M ZO 1 die Verwendungsgruppe H 1,
+- 2. den Verwendungsgruppen M BO 2 und M ZO 2 die Verwendungsgruppe H 2,
+- 3. den Verwendungsgruppen M BUO 1 und M ZUO 1 die Verwendungsgruppe C,
+- 4. den Verwendungsgruppen M BUO 2, M ZUO 2 und M ZCh die Verwendungsgruppe D.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR12110196","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
