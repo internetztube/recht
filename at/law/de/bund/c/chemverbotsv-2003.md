@@ -121,19 +121,34 @@ Antifoulings
 (3) Zinnorganische Verbindungen dürfen nicht als Stoffe sowie als Bestandteile von Stoffen und Zubereitungen in Verkehr gesetzt und verwendet werden, wenn sie auf Grund ihrer bioziden Wirkung in anwuchsverhindernden Anstrichmitteln wirken, deren Bestandteile chemisch nicht gebunden sind ("Freie Assoziationsfarben").
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40045986","since":"2003-08-01"} -->
+<!-- {"label":"§ 10","id":"NOR40046001","since":"2004-07-01"} -->
 
 Arsenverbindungen
 § 10. (1) Das Inverkehrsetzen und die Verwendung von Arsenverbindungen als Stoffe sowie als Bestandteile von Stoffen und Zubereitungen, die zur Aufbereitung von Brauchwasser im industriellen, gewerblichen und kommunalen Bereich, unabhängig von seiner Verwendung, bestimmt sind, sind verboten.
 (2) Das Inverkehrsetzen und die Verwendung von Arsenverbindungen als Stoffe sowie als Bestandteile von Stoffen und Zubereitungen, die zum Schutz von Holz bestimmt sind, sind verboten.
 (3) Abweichend von Abs. 2 dürfen Stoffe und Zubereitungen, die Arsenverbindungen gemäß Abs. 1 enthalten, nur in Form von Lösungen anorganischer Verbindungen von Kupfer-Chrom-Arsen (CCA), Typ C, unter der Voraussetzung, dass diese in Industrieanlagen im Vakuum oder unter Druck zur Imprägnierung von Holz zum Einsatz kommen, in Verkehr gesetzt und verwendet werden.
-(4) (Anm.: Tritt mit 1. 7. 2004 in Kraft)
-(5) (Anm.: Tritt mit 1. 7. 2004 in Kraft)
-(6) (Anm.: Tritt mit 1. 7. 2004 in Kraft)
-(7) (Anm.: Tritt mit 1. 7. 2004 in Kraft)
+(4) Das Inverkehrsetzen von Holz, das mit Arsenverbindungen gemäß Abs. 2 behandelt worden ist, ist verboten.
+(5) Abweichend von Abs. 4 darf gemäß Abs. 3 behandeltes Holz jedoch für die gewerbliche und industrielle Verwendung in Verkehr gesetzt werden; diesfalls nur ab jenem Zeitpunkt, ab dem das Holzschutzmittel vollständig fixiert ist und nur für jene Einsatzbereiche, in denen aus Gründen der Sicherheit von Menschen oder Tieren die Holzstruktur unversehrt bleiben muss sowie ein Hautkontakt der Öffentlichkeit für die Dauer ihrer Verwendung in nachgenannten Anwendungsbereichen unwahrscheinlich ist:
+- 1. als tragende Teile (zB Balken) in öffentlichen und landwirtschaftlichen Gebäuden, Bürogebäuden und Industriebetrieben,
+- 2. in Brücken und in ihren Kunstbauten,
+- 3. als Holzkonstruktionen in Binnengewässern und in Brackwasser, zB für Molen und Brücken,
+- 4. als Lärmschutz,
+- 5. als Lawinenschutz,
+- 6. als Leitplanken und Schranken an Straßen,
+- 7. als entrindete Rundnadelhölzer für Weidezäune,
+- 8. in Erdstützwänden,
+- 9. als Strom- und Telekommunikationsmasten und
+- 10. als Bahnschwellen für Untergrundbahnen.
+(6) Behandeltes Holz gemäß Abs. 3 darf nur dann in Verkehr gesetzt werden, wenn auf jedem behandelten Holz der Hinweis "Verwendung nur in Industrieanlagen und zu gewerblichen Zwecken, enthält Arsen" aufgebracht ist. Wird dieses Holz in Verpackungen in Verkehr gesetzt, so ist zusätzlich der Hinweis anzubringen: "Bei der Handhabung des Holzes Handschuhe tragen. Wird dieses Holz geschnitten oder anderweitig bearbeitet, Staubmaske und Augenschutz tragen. Abfälle dieses Holzes sind von zugelassenen Unternehmen als gefährliche Abfälle zu behandeln." Kennzeichnungsbestimmungen nach anderen Rechtsvorschriften bleiben unberührt.
+(7) Für das nach Abs. 3 zulässigerweise behandelte Holz ist der gewerblich-industrielle Gebrauch jedoch in folgenden Anwendungen verboten:
+- 1. in Holzkonstruktionen - unabhängig von ihrer Bestimmung - in Wohngebäuden,
+- 2. in Anwendungen mit dem Risiko eines wiederholten Hautkontakts,
+- 3. in Meeresgewässern,
+- 4. für landwirtschaftliche Zwecke außer Weidezäune und außer den gemäß Abs. 4 aufgezählten zulässigen Anwendungen,
+- 5. in Anwendungen, bei denen das behandelte Holz mit Zwischen- oder Endprodukten in Kontakt kommen kann, die für den menschlichen und tierischen Verzehr bestimmt sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40045987","since":"2003-09-11"} -->
+<!-- {"label":"§ 11","id":"NOR40046002","since":"2004-07-01"} -->
 
 Azofarbstoffe
 § 11. (1) Die Bestimmungen der Abs. 2 bis 4 finden insoweit Anwendung, als die in Abs. 2 angeführten Stoffe und die diese Stoffe enthaltenden Erzeugnisse (Abs. 2) durch den Regelungsbereich (Verbraucher-Gesundheitsschutz) der Azofarbstoffverordnung, BGBl. II Nr. 241/1998, in ihrer jeweils geltenden Fassung, nicht abgedeckt werden.
@@ -145,7 +160,7 @@ Azofarbstoffe
 nicht verwendet werden.
 (3) Das Inverkehrsetzen von Textil- und Ledererzeugnissen, die Abs. 2 nicht entsprechen, ist verboten.
 (4) Für die Prüfung der Einhaltung der im Abs. 2 festgelegten Masseanteile sind die durch eine Richtlinie der Europäischen Kommission zur Richtlinie 2002/61/EG auf Basis des Art. 2a der Richtlinie 76/769/EWG festgelegten Testmethoden ab jenem Zeitpunkt heranzuziehen, ab dem solche als gemeinschaftsrechtlich verbindlich anzuwenden sind. Werden entsprechende Testmethoden in einer solchen Richtlinie als nähere Ausführung zur Richtlinie 2002/61/EG festgelegt, dann gelten diese Ergänzungen (Testmethoden) mit dem gemeinschaftsrechtlichen In-Kraft-Treten der entsprechend im Amtsblatt der Europäischen Gemeinschaft veröffentlichten Richtlinie als Verordnung gemäß ChemG 1996 erlassen und kundgemacht. Diese Ergänzungen (Testmethoden) sind innerstaatlich ab jenem Zeitpunkt verbindlich, ab dem die Richtlinie für die Mitgliedstaaten ihre gemeinschaftliche Anwendung festlegt. Über die Veröffentlichung der Richtlinie im Amtsblatt der Europäischen Gemeinschaft, mit der diese Ergänzungen (Testmethoden) vorgenommen werden, einschließlich des gemeinschaftsrechtlichen In-Kraft-Tretens dieser Richtlinie und dem sich daraus ergebenden innerstaatlichen Zeitpunkt des In-Kraft-Tretens der Ergänzungen (Testmethoden) ergeht eine gesonderte Bekanntmachung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Bundesgesetzblatt.
-(5) (Anm.: Tritt mit 1. 7. 2004 in Kraft)
+(5) Die im Anhang B (Tabelle 2) angeführten Azofarbstoffe dürfen nicht als Stoffe sowie als Bestandteile von Stoffen und Zubereitungen in einer Konzentration von = 0,1 Masseprozent zum Färben von Textil- oder Ledererzeugnissen in Verkehr gesetzt und verwendet werden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40045988","since":"2004-01-01"} -->
