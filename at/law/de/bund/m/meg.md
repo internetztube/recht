@@ -707,15 +707,15 @@ Zulassung zur Eichung
 - 2. die Wäger der öffentlichen Wägeanstalten zu prüfen und zu vereidigen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12145356","since":"1950-11-18"} -->
+<!-- {"label":"§ 56","id":"NOR12153319","since":"1993-04-01","amended_by":"BGBl. Nr. 779/1992"} -->
 
-**Abschnitt E.**
-**Verfahren, Gebühren und Kosten.**
+Abschnitt E.
+Verfahren, Gebühren und Kosten.
 § 56. (1) Das Verfahren der Eichbehörden regelt, soweit sie behördliche Aufgaben nach diesem Bundesgesetz besorgen und nicht anders bestimmt ist, das Bundesgesetz vom 21. Juli 1925, BGBl. Nr. 274, über das Allgemeine Verwaltungsverfahren (Allgemeines Verwaltungsverfahrensgesetz-AVG.).
 (2) Der Antrag auf Eichung eines Meßgerätes kann bei jedem Eichamt oder beim Bundesamt für Eich- und Vermessungswesen gestellt werden.
 (3) Das Eichamt hat die eichtechnische Prüfung nach § 36 dieses Bundesgesetzes vorzunehmen oder, wenn es nach der gemäß § 32 Abs. 4 erlassenen Verordnung fachlich hiezu nicht befugt ist, den Antrag an die zuständige Eichbehörde weiterzuleiten.
 (4) Entspricht das Meßgerät den Eichvorschriften, so ist es durch Aufbringung des Eichstempels als geeicht zu kennzeichnen. Der Eichstempel besteht aus dem Eichzeichen und dem Jahreszeichen, denen in besonderen Fällen das Präzisionszeichen beigefügt wird. Entspricht das Meßgerät nicht den Eichvorschriften, so ist es zurückzuweisen.
-(5) Über die Eichung, über die Zurückweisung und über die Prüfung der Verkehrsfähigkeit eines Meßgerätes ist ein Bescheid nicht zu erlassen.
+(5) Über die Eichung und über die Prüfung der Verkehrsfähigkeit eines Meßgerätes ist ein Bescheid nicht zu erlassen.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR12145357","since":"1973-04-14","amended_by":"BGBl. Nr. 174/1973"} -->
