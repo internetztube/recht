@@ -1004,7 +1004,7 @@ der Vollpension nicht überschreiten.
 (3) In diesem Bundesgesetz angeführte Gehaltsgruppen oder Gehaltsstufen beziehen sich auf die Anlage 2 der AVB.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40058620","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 62","id":"NOR40061797","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 55 bis 60 und 64 mit 1. Oktober 2000 in Kraft.
@@ -1023,7 +1023,8 @@ der Vollpension nicht überschreiten.
 (8) § 2 Abs. 1 und 2, § 4, § 8, § 53 Abs. 2, § 53a Abs. 2, § 54a und § 64 samt Überschrift sowie die Aufhebung des § 53a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Jänner 2004 in Kraft.
 (9) In der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 treten in Kraft:
 - 1. § 53d Abs. 5 mit 1. Dezember 2003,
-- 2. § 2 Abs. 1, § 14 Abs. 3 bis 6 und 8, § 16 Abs. 3 und 4, § 53d Abs. 4a, § 64 Abs. 2 und § 65 samt Überschrift sowie die Aufhebung des § 38 Abs. 1 lit. c mit 1. Jänner 2004.
+- 2. § 2 Abs. 1, § 14 Abs. 3 bis 6 und 8, § 53d Abs. 4a, § 64 Abs. 2, die Überschrift zu § 65 und § 65 Abs. 2 sowie die Aufhebung des § 38 Abs. 1 lit. c mit 1. Jänner 2004,
+- 3. § 16 Abs. 3 und 4 und § 65 Abs. 1 mit 1. Oktober 2005.
 (10) Die §§ 14 bis 14d samt Überschriften und § 66 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 134/2004 treten mit 1. Juli 2004 in Kraft.
 (10) In der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 treten in Kraft:
 - 1. § 64 Abs. 4 (Anm.: von Novelle nicht betroffen) mit 1. Jänner 2004,
@@ -1066,10 +1067,10 @@ der Vollpension nicht überschreiten.
 | 2023 | 90,25% |
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40048637","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 65","id":"NOR40061798","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Übergangsbestimmungen zur Novelle BGBl. I Nr. 130/2003
-§ 65. (1) (Anm.: Tritt mit 1.10.2005 in Kraft.)
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 130/2003**
+§ 65. (1) § 16 Abs. 3 und 4 in der Fassung dieses Bundesgesetzes gilt auch für Personen, die am 30. September 2005 Anspruch auf wiederkehrende Leistungen nach diesem Bundesgesetz haben. Die Nachweise nach § 16 Abs. 4 sind erstmals für das Studienjahr 2004/05 zu erbringen.
 (2) § 38 Abs. 1 lit. c in der am 31. Dezember 2003 geltenden Fassung ist auf vor dem 1. Jänner 2004 eingetretene Todesfälle weiterhin anzuwenden.
 
 ## § 66
