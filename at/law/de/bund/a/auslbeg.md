@@ -120,6 +120,13 @@ Kontingente
 - b) die während der Laufzeit ausgestellten Sicherungsbescheinigungen, ausgenommen jene für Lehrlinge, und
 - c) die während der Laufzeit gemeldeten, auf Grund einer Arbeitserlaubnis eingegangenen Arbeitsverhältnisse.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR12097743","since":"1993-07-30","amended_by":"BGBl. Nr. 501/1993"} -->
+
+Bundeshöchstzahl
+§ 12a. (1) Die Gesamtzahl der unselbständig beschäftigten und arbeitslosen Ausländer darf den Anteil von 8 vH am österreichischen Arbeitskräftepotential (Gesamtzahl der unselbständig beschäftigten und arbeitslosen Inländer und Ausländer) nicht übersteigen. Diese Gesamtzahl hat der Bundesminister für Arbeit und Soziales jährlich kundzumachen.
+(2) Der Bundesminister für Arbeit und Soziales kann durch Verordnung die Gesamtzahl der unselbständig beschäftigten und arbeitslosen Ausländer bis zum Anteil von 10 vH am österreichischen Arbeitskräftepotential erhöhen, wenn es öffentliche und gesamtwirtschaftliche Interessen oder die Lage und Entwicklung des Arbeitsmarktes erfordern.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12097744","since":"1990-10-01","amended_by":"BGBl. Nr. 450/1990"} -->
 
@@ -427,6 +434,13 @@ Abgabenrechtliche Bestimmung
 Abschnitt VIIa
 Mitwirkung an der Vollziehung des Aufenthaltsgesetzes
 § 31a. Vor Feststellung, daß keine Bedenken gegen die Aufnahme einer Beschäftigung durch einen Ausländer gemäß § 5 Abs. 2 des Aufenthaltsgesetzes bestehen, ist gemäß § 23 Abs. 2 eingerichtete Unterausschuß anzuhören.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12097779","since":"1993-07-30","amended_by":"BGBl. Nr. 501/1993"} -->
+
+Abschnitt VIII
+Übergangsbestimmungen
+§ 32. Die zur Sicherung der Bundeshöchstzahl gemäß § 12a für das Kalenderjahr 1993 festgesetzten Landeshöchstzahlen gemäß § 13a kann der Bundesminister für Arbeit und Soziales auch während des Jahres 1993 durch Verordnung ändern.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12097780","since":"1976-01-01"} -->
