@@ -4412,6 +4412,11 @@ Die Anwartschaft (Pension) darf das im § 420 Abs. 5 und den darauf beruhenden R
 § 555. (1) Die §§ 23 Abs. 6, 447a Abs. 5, 447b Abs. 8 und 9, 447c Abs. 1 lit. d und e und 471f bis 471h in der Fassung des Bundesgesetzes BGBl. Nr. 450/1994 treten mit 1. Juli 1994 in Kraft.
 (2) Die §§ 24 Abs. 2, 172 Abs. 1, 186 und 343b in der Fassung des Bundesgesetzes BGBl. Nr. 450/1994 treten mit 1. Jänner 1995 in Kraft.
 
+## § 557
+<!-- {"label":"§ 557","id":"NOR12094175","since":"1994-08-24","amended_by":"BGBl. Nr. 665/1994"} -->
+
+§ 557. § 308 Abs. 4 Satz 1 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 tritt mit 1. Jänner 1995 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
