@@ -1284,7 +1284,7 @@ Als freiwillige Leistung kann der Versicherungsträger in solchen Fällen überd
 (3) Bei der Inanspruchnahme der Zahnbehandlung oder des Zahnersatzes als Sachleistung ist die Anspruchsberechtigung nachzuweisen.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40120912","since":"2002-04-20","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 95","id":"NOR40120893","since":"2003-12-31","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Umfang und Dauer der Anstaltspflege oder der medizinischen Hauskrankenpflege**
 § 95. (1) Anstaltspflege in Krankenanstalten im Sinne des Bundesgesetzes über Krankenanstalten und Kuranstalten, ist als Pflichtleistung ohne zeitliche Begrenzung zu gewähren, wenn und solange es die Krankheit erfordert. Wenn und solange es die Art der Krankheit zuläßt, ist anstelle von Anstaltspflege medizinische Hauskrankenpflege zu gewähren (§ 99). Anstaltspflege kann auch gewährt werden, wenn die Möglichkeit einer medizinischen Hauskrankenpflege nicht gegeben ist.
@@ -4497,6 +4497,26 @@ des jeweiligen Richtsatzes.
 
 **Schlussbestimmung zu Art. 74 Teil 3 des Budgetbegleitgesetzes 2003, BGBl. I Nr. 71**
 § 299. Die §§ 43a, 197 Abs. 5 Z 2 und 3, 198 Abs. 1 bis 3, 200 Abs. 2 bis 5, 209 Abs. 4, 216 Abs. 1 und 4, 218 Abs. 3, 218a, 219 Abs. 1 und 3, 220 Abs. 1 bis 3, 221, 222, 223 Abs. 1 und 3, 224, 226 Abs. 1, 227, 227a Abs. 2 und 3 und 230 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten rückwirkend mit 1. Mai 2003 in Kraft.
+
+## § 300
+<!-- {"label":"§ 300","id":"NOR40050037","since":"2003-12-31","amended_by":"BGBl. I Nr. 145/2003"} -->
+
+**Schlussbestimmung zu Art. 2 Teil 1 des Bundesgesetzes BGBl. I Nr. 145/2003 (28. Novelle)**
+§ 300. Die §§ 25 Abs. 6a und 92 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 treten mit 1. Jänner 2004 in Kraft.
+
+## § 301
+<!-- {"label":"§ 301","id":"NOR40050038","since":"2003-12-31","amended_by":"BGBl. I Nr. 145/2003"} -->
+
+**Schlussbestimmungen zu Art. 2 Teil 2 des Bundesgesetzes BGBl. I Nr. 145/2003 (28. Novelle)**
+§ 301. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2004 die §§ 5 Abs. 4, 25 Abs. 2 Z 3, 33a Abs. 1 und 2, 60 Abs. 1, 71 Abs. 2, 116 Abs. 7, 117a, 120 Abs. 2 lit. a, 132 Abs. 5, 133 Abs. 6, 139 Abs. 7, 162 Abs. 4, 172 Abs. 5, 176, 185 Abs. 1, 215 Abs. 1, 230 Abs. 3a und 4a, 297 sowie 298 Abs. 1, 2, 7, 8a, 9, 11 bis 13, 13b, 16 und 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003;
+- 2. rückwirkend mit 1. November 2003 die §§ 116a Abs. 6 und 116b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003.
+(2) Es treten außer Kraft:
+- 1. mit Ablauf des 31. Dezember 2003 § 143a Abs. 2;
+- 2. mit Ablauf des 31. Oktober 2003 § 116b Abs. 4.
+(3) Anträge auf Verminderung der Beitragsgrundlage um Sanierungsgewinne nach § 25 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 können erstmals für die Beitragsgrundlage des Jahres 2004 gestellt werden.
+(4) § 230 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 gilt nur für Bestellungen, die nach dem 31. Dezember 2003 erfolgen.
+(5) § 230 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2003 gilt nur für Bestellungen, die nach dem 31. Dezember 2003 erfolgen; eine solche Neubestellung darf erst dann vorgenommen werden, wenn die bereits vor dem 1. Jänner 2004 bestellten ständigen StellvertreterInnen des (der) leitenden Angestellten und des leitenden Arztes (der leitenden Ärztin) aus ihrer Funktion ausgeschieden sind.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
