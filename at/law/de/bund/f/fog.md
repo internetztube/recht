@@ -400,6 +400,11 @@ Förderungsbeiträge gemäß Abs. 2 gewährt werden.
 
 § 37. Das vom Österreichischen Bundesinstitut für den wissenschaftlichen Film in der Teilrechtsfähigkeit erworbene Vermögen wird der Universitätsbibliothek Wien übertragen. Die Universitätsbibliothek Wien haftet jedoch nur bis zur Höhe des übernommenen Vermögens anteilsmäßig für noch offene, in Geld zu entrichtende Verbindlichkeiten des aufgelösten Instituts.
 
+## § 38
+<!-- {"label":"§ 38","id":"NOR12127126","since":"1997-04-26","amended_by":"BGBl. I Nr. 49/1997"} -->
+
+§ 38. § 30a und § 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/1997 treten mit 1. Februar 1997 in Kraft.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12120738","since":"1991-08-03"} -->
 
