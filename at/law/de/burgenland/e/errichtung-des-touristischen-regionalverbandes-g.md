@@ -19,6 +19,22 @@ language_status: "official"
 In der Region Güssing wird im Interesse der Förderung des Tourismus der Regionalverband Güssing errichtet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40006637","since":"1993-12-23"} -->
+<!-- {"label":"§ 2","id":"LBG40006638","since":"1996-05-04","amended_by":"LGBl. Nr. 45/1996"} -->
 
-§ 2. Diesem Regionalverband gehören die örtlichen Tourismusverbände der Gemeinden Bocksdorf, Burgauberg-Neudauberg, Eberau, Gerersdorf-Sulz, Güssing, Güttenbach, Kukmirn, Olbendorf, Ollersdorf im Burgenland, Rauchwart, Rohr im Burgenland, Sankt Michael im Burgenland, Stegersbach und Strem an.
+**§ 2**
+Diesem Regionalverband gehören die örtlichen Tourismusverbände der folgenden Gemeinden an:
+Bildein
+Bocksdorf
+Burgauberg-Neudauberg
+Eberau
+Gerersdorf-Sulz
+Güssing
+Güttenbach
+Kukmirn
+Olbendorf
+Ollersdorf im Burgenland
+Rauchwart
+Rohr im Burgenland
+Sankt Michael im Burgenland
+Stegersbach
+Strem
