@@ -121,7 +121,7 @@ Artikel III
 (2) Mit dem Inkrafttreten dieser Verordnung treten die in der Verordnung über die Lehrpläne für Höhere technische und gewerbliche Lehranstalten und ihre Sonderformen, BGBl. Nr. 492/1977, in der Fassung der Verordnungen BGBl. Nr. 519/1982 und 109/1984 enthaltenen Lehrpläne der Höheren Lehranstalt für Berufstätige für Elektrotechnik (Anlage 2.2), der Höheren Lehranstalt für Berufstätige für elektrische Nachrichtentechnik und Elektronik (Anlage 2.3), des Kollegs für Elektrotechnik (Anlage 3.3.1) und des Kollegs für elektrische Nachrichtentechnik und Elektronik (Anlage 3.3.2) außer Kraft.
 
 ## Art. 3 § 1
-<!-- {"label":"Art. 3 § 1","id":"NOR12111086","since":"1995-10-07","amended_by":"BGBl. Nr. 665/1995"} -->
+<!-- {"label":"Art. 3 § 1","id":"NOR12111718","since":"1996-05-22","amended_by":"BGBl. Nr. 237/1996"} -->
 
 Artikel III
 § 1. (1) Diese Verordnung tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht) für den I. Jahrgang mit 1. September 1986, den II. Jahrgang mit 1. September 1987, den III. Jahrgang mit 1. September 1988, den IV. Jahrgang mit 1. September 1989 und den V. Jahrgang mit 1. September 1990 in Kraft.
@@ -163,6 +163,7 @@ hinsichtlich des III., IV. und V. Jahrganges mit 1. September 1996 aufsteigend i
 - 5. Die Anlagen 1.8, 1.9, 3.4.5, 3.6.1, 3.7, 7.7 und 8.2.1 treten (mit Ausnahme der Lehrpläne für den Religionsunterricht) beginnend mit 1. September 1995 jahrgangs- bzw. semesterweise aufsteigend in Kraft.
 - 6. Die Anlage 7.8 tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht) beginnend mit 1. September 1997 jahrgangsweise aufsteigend in Kraft.
 - 7. Die Anlage 7.9 tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht) beginnend mit 1. September 1998 jahrgangsweise aufsteigend in Kraft.
+(7) Artikel I § 2, die Anlagen 1, 1.1.1, 1.1.2, 1.1.4, 1.1.6, 1.1.7, 1.2.1, 1.2.2, 1.3.1, 1.3.1.1, 1.3.2, 1.3.2.1, 1.3.2.2, 1.4.1, 1.4.2, 1.4.3, 1.4.4, 1.4.5, 1.4.6, 1.4.7, 1.4.8, 1.4.9, 1.4.10, 1.4.11, 1.5.3, 1.5.4, 1.6.1, 1.6.1.1, 1.6.2, 1.6.3, 3, 3.2.1, 3.3.1, 3.3.2, 7, 7.3.2 und die gemäß der Verordnung BGBl. Nr. 665/1995 auslaufend außer Kraft tretenden Anlagen 1.2.1, 1.2.3, 1.2.4, 1.5.1 und 1.5.2 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 237/1996 treten mit 1. September 1996 in Kraft. Schulautonome Lehrplanbestimmungen und Verordnungen der Schulbehörden erster Instanz dürfen bereits vor dem 1. September 1996 erlassen werden, sind jedoch frühestens mit diesem Tag in Kraft zu setzen.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12111087","since":"1995-10-07","amended_by":"BGBl. Nr. 665/1995"} -->
