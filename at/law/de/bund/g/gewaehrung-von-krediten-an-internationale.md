@@ -45,7 +45,7 @@ language_status: "official"
 § 6. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40255181","since":"1973-08-03"} -->
+<!-- {"label":"Anl. 1","id":"NOR12045809","since":"1986-08-30","amended_by":"BGBl. Nr. 454/1986"} -->
 
 **Anlage**
 **Übereinkommen zwischen dem Bund, vertreten durch den Bundesminister für Finanzen, und der Oesterreichischen Nationalbank wegen Gewährung eines Kredites an die Republik Österreich zwecks Gewährung von Krediten an internationale Finanzinstitutionen**
@@ -54,6 +54,6 @@ Die Oesterreichische Nationalbank gewährt der Republik Österreich für den Ank
 **II.**
 Zur Verzinsung dieses Kredites werden der Oesterreichischen Nationalbank 4 v. H. p. a. (und zwar jährlich im nachhinein) vom jeweils aushaftenden Schuldbetrag vergütet.
 **III.**
-Die Rückzahlung des Kredites erfolgt nach einem tilgungsfreien Zeitraum von fünf Jahren in zehn gleichen aufeinanderfolgenden jährlichen Tilgungsraten zu 100 Millionen Schilling.
+Die Rückzahlung des Kredites erfolgt nach einem tilgungsfreien Zeitraum von 5 Jahren in 10 gleichen aufeinanderfolgenden jährlichen Tilgungsraten zu 100 Millionen Schilling. Vorzeitige Rückzahlungen durch internationale Finanzinstitutionen an die Republik Österreich führen jedoch zu entsprechenden vorzeitigen Rückzahlungen der Republik Österreich an die Oesterreichische Nationalbank.
 **IV.**
 Dieses Übereinkommen wird einen Tag nach Verlautbarung im Bundesgesetzblatt wirksam.
