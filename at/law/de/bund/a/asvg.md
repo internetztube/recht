@@ -524,7 +524,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (2) Die Träger der Pensionsversicherung führen die Pensionsversicherung, für die sie zuständig sind, nach den Vorschriften dieses Bundesgesetzes durch. Sie sind nach Maßgabe der jeweils hiefür geltenden Vorschriften berechtigt, Einrichtungen zur Erfüllung der in den §§ 300 bis 307d bezeichneten Aufgaben, ausgenommen Einrichtungen zur Durchführung von Maßnahmen gemäß § 34 Abs. 2 Z 2 und 3 des Arbeitsmarktservicegesetzes zu errichten, zu erwerben und zu betreiben oder sich an Einrichtungen zur Erfüllung der in den §§ 300 bis 307d bezeichneten Aufgaben zu beteiligen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40024045","since":"1998-08-01","amended_by":"BGBl. I Nr. 99/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40023287","since":"1999-06-12","amended_by":"BGBl. I Nr. 99/2001"} -->
 
 **2. UNTERABSCHNITT.**
 **Zuständigkeit der Versicherungsträger.**
@@ -6883,7 +6883,7 @@ der Pensionsversicherung der Angestellten oder der knappschaftlichen Pensionsver
 (3) Die in die Verwaltungskörper der in Abs. 1 bezeichneten Pensionsinstitute berufenen Versicherungsvertreter und die Mitglieder der bei diesen eingerichteten Beiräte unterliegen der Unfallversicherung im Sinne des § 8 Abs. 1 Z. 3 lit. e.
 
 ## § 479a
-<!-- {"label":"§ 479a","id":"NOR12094068","since":"1967-01-01","amended_by":"BGBl. Nr. 67/1967"} -->
+<!-- {"label":"§ 479a","id":"NOR12117185","since":"1999-06-12"} -->
 
 **ABSCHNITT IIa**
 **Krankenversicherung der öffentlich-rechtlichen Bediensteten der Wiener Stadtwerke – Verkehrsbetriebe**
@@ -6894,28 +6894,28 @@ der Pensionsversicherung der Angestellten oder der knappschaftlichen Pensionsver
 (2) Für die Durchführung der Krankenversicherung der im Abs. 1 genannten Personen und für die sonstigen Rechtsverhältnisse der Betriebskrankenkasse der Wiener Verkehrsbetriebe als Träger dieser Krankenversicherung gelten, soweit im folgenden nichts Abweichendes bestimmt wird, die Vorschriften des Ersten, Zweiten, Fünften, Sechsten, Siebenten, Achten und Zehnten Teiles dieses Bundesgesetzes.
 
 ## § 479b
-<!-- {"label":"§ 479b","id":"NOR12094069","since":"1967-01-01","amended_by":"BGBl. Nr. 67/1967"} -->
+<!-- {"label":"§ 479b","id":"NOR12117186","since":"1999-06-12"} -->
 
 **Beginn und Ende der Pflichtversicherung**
 § 479b. (1) Die Krankenversicherung der im § 479a Abs. 1 Z. 1 genannten Personen beginnt mit der Aufnahme in das öffentlich-rechtliche Dienstverhältnis. Die Krankenversicherung der im § 479a Abs. 1 Z. 2 genannten Personen beginnt mit dem Anfall des Ruhe(Versorgungs)genusses oder der außerordentlichen, nicht auf einem Rechtsanspruch beruhenden Zuwendung.
 (2) Die Krankenversicherung endet mit dem Ausscheiden aus dem öffentlich-rechtlichen Dienstverhältnis beziehungsweise mit dem Ablauf des Kalendermonates, für den letztmalig ein Ruhe(Versorgungs)genuß oder eine außerordentliche, nicht auf einem Rechtsanspruch beruhende Zuwendung ausgezahlt wird.
 
 ## § 479c
-<!-- {"label":"§ 479c","id":"NOR12094070","since":"1967-01-01","amended_by":"BGBl. Nr. 67/1967"} -->
+<!-- {"label":"§ 479c","id":"NOR12117187","since":"1999-06-12"} -->
 
 **Meldungen und Auskunftspflicht**
 § 479c. Die Bestimmungen im Ersten Teil dieses Bundesgesetzes über Meldungen und Auskunftspflicht gelten mit der Maßgabe, daß die Wiener Stadtwerke – Verkehrsbetriebe auch hinsichtlich der im § 479a Abs. 1 Z. 2 angeführten Versicherten die Verpflichtungen eines Dienstgebers zu erfüllen haben.
 
 ## § 479d
-<!-- {"label":"§ 479d","id":"NOR12115960","since":"1998-08-01","amended_by":"BGBl. I Nr. 138/1998"} -->
+<!-- {"label":"§ 479d","id":"NOR12117188","since":"1999-06-12","amended_by":"BGBl. I Nr. 68/1999"} -->
 
 **Beiträge**
 § 479d. (1) Die allgemeine Beitragsgrundlage und die Grundlage zur Berechnung der Sonderbeiträge richten sich nach den Bestimmungen des Ersten Teiles dieses Bundesgesetzes; diese Bestimmungen sind auf die im § 479a Abs. 1 Z. 2 angeführten Versicherten mit der Maßgabe anzuwenden, daß der in einem Kalendermonat gebührende Ruhe(Versorgungs)genuß beziehungsweise die außerordentliche, nicht auf einem Rechtsanspruch beruhende Zuwendung als allgemeine Beitragsgrundlage beziehungsweise als Grundlage für die Berechnung der Sonderbeiträge gilt.
 (2) Für die Berechnung der allgemeinen Beiträge und der Sonderbeiträge ist heranzuziehen
-- 1. für die im § 479a Abs. 1 Z 1 angeführten Versicherten ein Beitragssatz von 5,5 vH, wovon 3,15 vH auf die Versicherten und 2,35 vH auf die Wiener Stadtwerke–Verkehrsbetriebe entfallen,
-- 2. für die im § 479a Abs. 1 Z 2 angeführten Versicherten ein Beitragssatz von 5,75 vH, wovon 3,4 vH auf die Versicherten und 2,35 vH auf die Wiener Stadtwerke–Verkehrsbetriebe entfallen.
-Für die Berechnung der Zusatzbeiträge in der Krankenversicherung gilt der in § 51b Abs. 1 festgesetzte Hundertsatz. Zur Bestreitung der Ausgaben für Maßnahmen zur Festigung der Gesundheit kann die Betriebskrankenkasse der Wiener Verkehrsbetriebe in ihrer Satzung einen Zuschlag zu den Beiträgen im Ausmaß von höchstens 0,45 v. H. der Beitragsgrundlage festsetzen; dieser Zuschlag ist je zur Hälfte vom Versicherten und von den Wiener Stadtwerken – Verkehrsbetriebe zu tragen.
-(3) Durch Verordnung des Bundesministeriums für soziale Verwaltung kann der Beitragssatz für die im § 479a Abs. 1 Z. 2 angeführten Versicherten bis auf 7,6 vH erhöht werden, wenn nachgewiesen wird, daß die Summe der Aufwendungen in der Krankenversicherung für diesen Personenkreis bei Anwendung des Beitragssatzes nach Abs. 2 nicht gedeckt erscheint und die allgemeine finanzielle Lage der Betriebskrankenkasse der Wiener Verkehrsbetriebe dies erfordert. Eine solche Erhöhung ist ausschließlich von den Wiener Stadtwerken – Verkehrsbetriebe zu tragen.
+- 1. für die im § 479a Abs. 1 Z 1 angeführten Versicherten ein Beitragssatz von 5,5 vH, wovon 3,15 vH auf die Versicherten und 2,35 vH auf die Gemeinde Wien entfallen,
+- 2. für die im § 479a Abs. 1 Z 2 angeführten Versicherten ein Beitragssatz von 5,75 vH, wovon 3,4 vH auf die Versicherten und 2,35 vH auf die Gemeinde Wien entfallen.
+Für die Berechnung der Zusatzbeiträge in der Krankenversicherung gilt der in § 51b Abs. 1 festgesetzte Hundertsatz. Zur Bestreitung der Ausgaben für Maßnahmen zur Festigung der Gesundheit kann die Betriebskrankenkasse der Wiener Verkehrsbetriebe in ihrer Satzung einen Zuschlag zu den Beiträgen im Ausmaß von höchstens 0,45 v. H. der Beitragsgrundlage festsetzen; dieser Zuschlag ist je zur Hälfte vom Versicherten und von der Gemeinde Wien zu tragen.
+(3) Durch Verordnung des Bundesministeriums für soziale Verwaltung kann der Beitragssatz für die im § 479a Abs. 1 Z. 2 angeführten Versicherten bis auf 7,6 vH erhöht werden, wenn nachgewiesen wird, daß die Summe der Aufwendungen in der Krankenversicherung für diesen Personenkreis bei Anwendung des Beitragssatzes nach Abs. 2 nicht gedeckt erscheint und die allgemeine finanzielle Lage der Betriebskrankenkasse der Wiener Verkehrsbetriebe dies erfordert. Eine solche Erhöhung ist ausschließlich von der Gemeinde Wien zu tragen.
 
 ## § 479e
 <!-- {"label":"§ 479e","id":"NOR12094072","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
