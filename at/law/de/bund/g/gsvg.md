@@ -418,11 +418,11 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 3. vermindert um die auf Veräußerungsgewinne nach den Vorschriften des EStG 1988 entfallenden Beträge im Durchschnitt der Monate der Erwerbstätigkeit; diese Minderung tritt jedoch nur dann ein, wenn der Versicherte es beantragt und nur soweit, als der auf derartige Gewinne entfallende Betrag dem Sachanlagevermögen eines Betriebes des Versicherten oder einer Gesellschaft mit beschränkter Haftung, an der der Versicherte mit mehr als 25% beteiligt ist, zugeführt worden ist; diese Minderung ist bei der Feststellung der Ausnahme von der Pflichtversicherung gemäß § 4 Abs. 1 Z 5 und 6 nicht zu berücksichtigen; ein Antrag auf Minderung ist binnen einem Jahr ab dem Zeitpunkt des Eintritts der Fälligkeit des ersten Teilbetrags (§ 35 Abs. 3) der endgültigen Beiträge für jenen Zeitraum, für den eine Verminderung um den Veräußerungsgewinn begehrt wird, zu stellen.
 (3) Hat der Pflichtversicherte Einkünfte aus mehreren die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeiten, so ist die Summe der Einkünfte aus diesen Erwerbstätigkeiten für die Ermittlung der Beitragsgrundlage heranzuziehen.
 (4) Die Beitragsgrundlage gemäß Abs. 2 beträgt für jeden Beitragsmonat
-- 1. für Pflichtversicherte gemäß § 2 Abs. 1 Z 1 bis 3 mindestens 13 789 S (Anm. 1). Im Kalenderjahr des erstmaligen Eintritts einer Pflichtversicherung gemäß § 2 Abs. 1 Z 1 bis 3 und in den darauffolgenden zwei Kalenderjahren tritt an die Stelle des Betrages von 13 789 S(Anm. 1) der in Z 2 lit. a genannte Betrag;
+- 1. für Pflichtversicherte gemäß § 2 Abs. 1 Z 1 bis 3 mindestens 1 045,63 €. Im Kalenderjahr des erstmaligen Eintritts einer Pflichtversicherung gemäß § 2 Abs. 1 Z 1 bis 3 und in den darauffolgenden zwei Kalenderjahren tritt an die Stelle des Betrages von 1 045,63 € der in Z 2 lit. a genannte Betrag;
 - 2. für Pflichtversicherte gemäß § 2 Abs. 1 Z 4
-  - a) sofern sie ausschließlich eine betriebliche Tätigkeit ausüben, mindestens 7 400 S;
-  - b) sofern sie sonstige Erwerbstätigkeiten ausüben oder Leistungen im Sinne des § 4 Abs. 1 Z 6 lit. b beziehen, mindestens 3 830 S (Anm. 2);
-- 3. für Pflichtversicherte gemäß § 3 Abs. 1 Z 2 mindestens 7 400 S.
+  - a) sofern sie ausschließlich eine betriebliche Tätigkeit ausüben, mindestens 537,78 €;
+  - b) sofern sie sonstige Erwerbstätigkeiten ausüben oder Leistungen im Sinne des § 4 Abs. 1 Z 6 lit. b beziehen, mindestens 301,54 €;
+- 3. für Pflichtversicherte gemäß § 3 Abs. 1 Z 2 mindestens 537,78 €.
 Besteht für einen Beitragsmonat eine Pflichtversicherung gemäß § 2 Abs. 1 Z 1 bis 3 und § 2 Abs. 1 Z 4, gilt die Mindestbeitragsgrundlage eines Pflichtversicherten gemäß § 2 Abs. 1 Z 1 bis 3. An die Stelle der Beträge gemäß Z 1 und Z 2 lit. b treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge.
 (5) Die Beitragsgrundlage darf die Höchstbeitragsgrundlage nicht überschreiten. Höchstbeitragsgrundlage für den Beitragsmonat ist der gemäß § 48 jeweils festgesetzte Betrag.
 (6) Die endgültige Beitragsgrundlage tritt an die Stelle der vorläufigen Beitragsgrundlage, sobald die hiefür notwendigen Nachweise vorliegen.
@@ -430,13 +430,6 @@ Besteht für einen Beitragsmonat eine Pflichtversicherung gemäß § 2 Abs. 1 Z 
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 139/1998)
 (9) Beitragsgrundlage für die gemäß § 3 Abs. 2 und 5 Pflichtversicherten ist das Dreißigfache des Betrages gemäß § 44 Abs. 6 lit. a des Allgemeinen Sozialversicherungsgesetzes.
 (10) Als Beitragsmonat gilt jeweils der Kalendermonat, für den Beiträge zu entrichten sind.
-(_________________
-Anm. 1: gemäß BGBl. II Nr. 455/1998 für 1999: 14 009 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 14 289 S
-gemäß BGBl. II Nr. 421/2000 für 2001: 14 134 S
-Anm. 2: für 1999: 3 899 S
-für 2000: 3 977 S
-für 2001: 4 076 S)
 
 ## § 25a
 <!-- {"label":"§ 25a","id":"NOR40035446","since":"2002-01-01","amended_by":"BGBl. I Nr. 141/2002"} -->
@@ -1364,19 +1357,8 @@ gemäß BGBl. II Nr. 450/2009 für 2010: 7,17 €)
   - b) der Verschlimmerung einer bestehenden Krankheit;
 - 4. die Übernahme der Reisekosten in den Fällen der Z 1 bis 3 nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen;
 - 5. Übernahme von Kosten für Betriebshelfer bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des Versicherten; durch die Satzung kann überdies bestimmt werden, daß die Leistung der Betriebshilfe durch eine Beteiligung des Versicherungsträgers an Einrichtungen, die Betriebshilfe durch Bereitstellung hiefür geeigneter Personen betreiben, erfolgt.
-(3) Werden Versicherte (Angehörige) für Rechnung des Versicherungsträgers als Krankenversicherungsträger in einer der in Abs. 2 Z 1 bis 3 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch den Versicherungsträger als Krankenversicherungsträger) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 70 S (Anm. 1) und höchstens 180 S (Anm. 2) pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1997, die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge. Der Versicherungsträger als Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Krankenversicherungsträger zu entrichten.
+(3) Werden Versicherte (Angehörige) für Rechnung des Versicherungsträgers als Krankenversicherungsträger in einer der in Abs. 2 Z 1 bis 3 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch den Versicherungsträger als Krankenversicherungsträger) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 5,91 € und höchstens 15,02 € pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge. Der Versicherungsträger als Krankenversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Krankenversicherungsträger zu entrichten.
 (4) Die Maßnahmen zur Festigung der Gesundheit können auch nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 28 des Allgemeinen Sozialversicherungsgesetzes) durch Gewährung von Zuschüssen für Landaufenthalt und Aufenthalt in Kurorten bzw. Kuranstalten erbracht werden.
-(______________
-Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 73 S
-gemäß BGBl. II Nr. 431/1997 für 1998: 75 S
-gemäß BGBl. II Nr. 455/1998 für 1999: 76 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 78 S
-gemäß BGBl. II Nr. 421/2000 für 2001: 80 S
-Anm. 2: gemäß BGBl. Nr. 732/1996 für 1997: 187 S
-gemäß BGBl. II Nr. 431/1997 für 1998: 191 S
-gemäß BGBl. II Nr. 455/1998 für 1999: 194 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 198 S
-gemäß BGBl. II Nr. 421/2000 für 2001: 203 S)
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12098583","since":"1992-01-01","amended_by":"BGBl. Nr. 677/1991"} -->
@@ -1924,41 +1906,28 @@ für die weitere Dauer der Arbeitslosigkeit. Bei der Feststellung der Voraussetz
 **Gleitpension**
 § 131b. (1) Anspruch auf Gleitpension hat der Versicherte nach Vollendung des 738. Lebensmonates, die Versicherte nach Vollendung des 678. Lebensmonates, wenn
   - 1. a) die Voraussetzungen für die vorzeitige Alterspension bei langer Versicherungsdauer – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden unselbständigen Erwerbstätigkeit am Stichtag – erfüllt sind oder
-  - b) die Wartezeit (§ 120) erfüllt ist, am Stichtag mindestens 300 Versicherungsmonate erworben sind, innerhalb der letzten 180 Kalendermonate vor der Vollendung des 738. Lebensmonates bei Männern oder des 678. Lebensmonates bei Frauen mindestens 108 Beitragsmonate der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz vorliegen und seit der Vollendung des 738. Lebensmonates bei Männern oder des 678. Lebensmonates bei Frauen mindestens ein Jahr verstrichen ist;
+  - b) die Wartezeit (§ 120) erfüllt ist, am Stichtag mindestens 300 Versicherungsmonate erworben sind, innerhalb der letzten 180 Kalendermonate vor der Vollendung des 738. Lebensmonates bei Männern oder des 678. Lebensmonates bei Frauen mindestens 108 Beitragsmonate der Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz vorliegen – wobei die im § 120 Abs. 7 genannten Ersatzzeiten als Beitragszeiten der Pflichtversicherung nach dem ASVG gelten – und seit der Vollendung des 738. Lebensmonates bei Männern oder des 678. Lebensmonates bei Frauen mindestens ein Jahr verstrichen ist;
 - 2. die letzten 24 Kalendermonate vor dem Stichtag Beitragsmonate der Pflichtversicherung oder Ersatzmonate auf Grund von Arbeitslosengeldbezug gemäß § 227 Abs. 1 Z 5 des Allgemeinen Sozialversicherungsgesetzes oder Ersatzmonate gemäß § 227 Abs. 1 Z 6 des Allgemeinen Sozialversicherungsgesetzes sind;
 - 3. der Antrag auf Gleitpension vor dem Zeitpunkt der Erreichung des Regelpensionsalters (§ 130 Abs. 1) gestellt wird und gleichzeitig
   - a) im Falle einer im letzten Jahr vor dem Stichtag ausgeübten unselbständigen Erwerbstätigkeit erklärt wird, welches Ausmaß der wöchentlichen Arbeitszeit in diesem Zeitraum zu leisten war, und
   - b) nachgewiesen wird, daß Teilzeit im Ausmaß von höchstens 28 Wochenstunden oder – im Fall einer Teilzeitbeschäftigung im letzten Jahr vor dem Stichtag – von höchstens 70% der zuletzt geleisteten Arbeitszeit (lit. a) während des Bezuges der Gleitpension ohne Verpflichtung zur Mehrarbeit über diese Höchstgrenzen hinaus vereinbart worden ist bzw. in Anspruch genommen wird.
 (2) Die Gleitpension gebührt bis zum Zeitpunkt der Erreichung des Regelpensionsalters (§ 130 Abs. 1) als Teilpension, deren Höhe wie folgt ermittelt wird:
 - 1. Zunächst ist das Gesamteinkommen zu ermitteln, das ist die Summe aus der nach § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pension und dem Erwerbseinkommen.
-- 2. Wenn das Gesamteinkommen 12 000 S (Anm. 1) nicht übersteigt, gebührt die Teilpension
+- 2. Wenn das Gesamteinkommen 907,45 € nicht übersteigt, gebührt die Teilpension
   - a) in den Fällen des Abs. 1 Z 1 lit. a im Ausmaß von 80%,
   - b) in den Fällen des Abs. 1 Z 1 lit. b im Ausmaß von 60%
 der nach § 139 ohne den besonderen Steigerungsbetrag (§ 139) ermittelten Pension; andernfalls ist die nach § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelte Pension um einen Anrechnungsbetrag zu vermindern.
 - 3. Der Anrechnungsbetrag gemäß Z 2 setzt sich aus Teilen des Gesamteinkommens zusammen: Für Gesamteinkommensteile von
-  - a) über 12 000 S (Anm. 1) bis 16 000 S (Anm. 2) sind 30%,
-  - b) über 16 000 S (Anm. 2) bis 20 000 S (Anm. 3) sind 40%,
-  - c) über 20 000 S (Anm. 3) bis 24 000 S (Anm. 4) sind 50% und
-  - d) über 24 000 S (Anm. 4) sind 60%
+  - a) über 907,45 € bis 1 209,94 € sind 30%,
+  - b) über 1 209,94 € bis 1 512,43 € sind 40%,
+  - c) über 1 512,43 € bis 1 814,91 € sind 50% und
+  - d) über 1 814,91 € sind 60%
 dieser Gesamteinkommensteile anzurechnen. Der Anrechnungsbetrag darf jedoch das Ausmaß des Erwerbseinkommens nicht überschreiten.
 - 4. Die Teilpension gebührt jedoch im Ausmaß von mindestens 50% und
   - a) in den Fällen des Abs. 1 Z 1 lit. a von höchstens 80%,
   - b) in den Fällen des Abs. 1 Z 1 lit. b von höchstens 60%
 der gemäß § 139 ohne den besonderen Steigerungsbetrag (§ 141) ermittelten Pension.
-An die Stelle dieser Schillingbeträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1999, die unter Bedachtnahme auf § 51 mit dem Anpassungsfaktor (§ 47) vervielfachten Beträge.
-(_______________________
-Anm. 1: gemäß BGBl. II Nr. 455/1998 für 1999: 12 180 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 12 253 S
-gemäß BGBl. II Nr. 421/2000 für 2001: 12 351 S
-Anm. 2: für 1999: 16 240 S
-für 2000: 16 337 S
-für 2001: 16 468 S
-Anm. 3: für 1999: 20 300 S
-für 2000: 20 422 S
-für 2001: 20 585 S
-Anm. 4: für 1999: 24 360 S
-für 2000: 24 506 S
-für 2001: 24 702 S)
+An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit dem Anpassungsfaktor (§ 47) vervielfachten Beträge.
 (3) Der Prozentsatz der Teilpension gemäß Abs. 2 ist erstmalig auf Grund des Pensionsantrages festzustellen. Neufeststellungen dieses Prozentsatzes erfolgen sodann
 - 1. aus Anlaß jeder Anpassung von Pensionen gemäß § 50;
 - 2. bei jeder Neuaufnahme einer Erwerbstätigkeit;
@@ -2397,13 +2366,7 @@ gleichviel ob und in welcher Höhe die Unterhaltsleistung tatsächlich erbracht 
 In den Fällen der Z 1 bis 3 sowie im Zusammenhang mit der körpergerechten Anpassung von Körperersatzstücken, orthopädischen Behelfen und anderen Hilfsmitteln können Reise- und Transportkosten nach Maßgabe der Bestimmungen der Satzung unter Bedachtnahme auf die wirtschaftlichen Verhältnisse des Versicherten bzw. Angehörigen übernommen werden.
 (2) Die Maßnahmen nach Abs. 1 werden vom Versicherungsträger als Pensionsversicherungsträger gewährt, wenn und soweit sie nicht aus einer gesetzlichen Krankenversicherung gewährt werden. Der Versicherungsträger als Pensionsversicherungsträger kann die Gewährung der vom Versicherungsträger als Krankenversicherungsträger oder von einem anderen Krankenversicherungsträger nach Maßgabe des § 99a zu erbringenden medizinischen Maßnahmen der Rehabilitation jederzeit an sich ziehen. Er tritt hinsichtlich dieser Maßnahmen dem Versicherten gegenüber in alle Pflichten und Rechte des anderen Krankenversicherungsträgers ein, soweit die zu gewährenden Leistungen mit den medizinischen Maßnahmen der Rehabilitation in Zusammenhang stehen. Der Versicherungsträger hat in diesen Fällen dem anderen Krankenversicherungsträger anzuzeigen, daß er von einem bestimmten Tag an die Gewährung übernimmt; von diesem Zeitpunkt an hat der Versicherte gegen den anderen Krankenversicherungsträger keinen Anspruch auf die entsprechenden Leistungen der Krankenversicherung.
 (3) Grundsatzbestimmung. Gemäß Artikel 12 Abs. 1 Z. 1 des Bundes-Verfassungsgesetzes in der Fassung von 1929 gilt als Grundsatz, daß der Versicherungsträger im Rahmen der im § 148 des Allgemeinen Sozialversicherungsgesetzes geregelten Beziehungen zu den landesfondsfinanzierten Krankenanstalten den Krankenversicherungsträgern nach dem Allgemeinen Sozialversicherungsgesetz gleichgestellt ist.
-(4) Werden Versicherte (Pensionisten) für Rechnung des Versicherungsträgers als Pensionsversicherungsträger in einer der in Abs. 1 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 70 S (Anm. 1) pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1997, der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. Der Versicherungsträger als Pensionsversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Pensionsversicherungsträger zu entrichten und darf für jeden Versicherten für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
-(________________
-Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 73 S
-gemäß BGBl. II Nr. 431/1997 für 1998: 75 S
-gemäß BGBl. II Nr. 455/1998 für 1999: 76 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 78 S
-gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
+(4) Werden Versicherte (Pensionisten) für Rechnung des Versicherungsträgers als Pensionsversicherungsträger in einer der in Abs. 1 Z 1 angeführten Einrichtungen untergebracht, so haben diese eine Zuzahlung in der Höhe von 5,91 € pro Verpflegstag zu leisten. An die Stelle dieses Betrages tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachte Betrag. Der Versicherungsträger als Pensionsversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen, und zwar nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Pensionsversicherungsträger zu entrichten und darf für jeden Versicherten für höchstens 28 Kalendertage in jedem Kalenderjahr eingehoben werden.
 
 ## § 161
 <!-- {"label":"§ 161","id":"NOR12098658","since":"1979-01-01"} -->
@@ -2486,18 +2449,7 @@ gemäß BGBl. II Nr. 421/2000 für 2001: 80 S)
 § 100 Abs. 3 gilt entsprechend.
 (3) Der Versicherungsträger kann Krankenanstalten, die vorwiegend der Rehabilitation dienen, für diagnostische Zwecke zugänglich machen.
 (4) Der Versicherungsträger kann Maßnahmen der Gesundheitsvorsorge auch Angehörigen (§ 159) eines Versicherten gewähren, sofern die Gefahr einer tuberkulösen Erkrankung besteht.
-(5) Werden Versicherte (Pensionisten) für Rechnung des Versicherungsträgers als Pensionsversicherungsträger in einer der in Abs. 2 Z 1 bis 4 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch den Versicherungsträger als Pensionsversicherungsträger) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 70 S (Anm. 1) und höchstens 180 S (Anm. 2) pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 1997, die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge. Der Versicherungsträger als Pensionsversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Pensionsversicherungsträger zu entrichten.
-(________________
-Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 73 S
-gemäß BGBl. II Nr. 431/1997 für 1998: 75 S
-gemäß BGBl. II Nr. 455/1998 für 1999: 76 S
-gemäß BGBl. II Nr. 513/1999 für 2000: 78 S
-gemäß BGBl. II Nr. 421/2000 für 2001: 80 S
-Anm. 2: für 1997: 187 S
-für 1998: 191 S
-für 1999: 194 S
-für 2000: 198 S
-für 2001: 203 S)
+(5) Werden Versicherte (Pensionisten) für Rechnung des Versicherungsträgers als Pensionsversicherungsträger in einer der in Abs. 2 Z 1 bis 4 angeführten Einrichtungen (ausgenommen die Fälle der Zuschußgewährung durch den Versicherungsträger als Pensionsversicherungsträger) untergebracht, so haben diese eine Zuzahlung in der Höhe von mindestens 5,91 € und höchstens 15,02 € pro Verpflegstag zu leisten. An die Stelle dieser Beträge treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit der jeweiligen Aufwertungszahl (§ 47) vervielfachten Beträge. Der Versicherungsträger als Pensionsversicherungsträger hat bei Vorliegen einer besonderen sozialen Schutzbedürftigkeit des (der) Versicherten von der Einhebung der Zuzahlung abzusehen. Die Höhe der im Einzelfall in Betracht kommenden Zuzahlung sowie die Verpflichtung zur Befreiung von diesen Zuzahlungen bestimmt sich nach Maßgabe der vom Hauptverband hiezu erlassenen Richtlinien (§ 31 Abs. 5 Z 27 des Allgemeinen Sozialversicherungsgesetzes). Die Zuzahlung ist sogleich bei Antritt des Aufenthaltes im voraus an den Versicherungsträger als Pensionsversicherungsträger zu entrichten.
 
 ## § 170
 <!-- {"label":"§ 170","id":"NOR40022030","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
