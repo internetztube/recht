@@ -71,7 +71,7 @@ ferner müssen Einrichtungen für Anästhesiologie, für Hämodialyse, für Stra
 - c) Zentralkrankenanstalten mit grundsätzlich allen dem jeweiligen
 Stand der medizinischen Wissenschaft entsprechenden spezialisierten Einrichtungen.
 (2) Krankenanstalten, die neben den Aufgaben gemäß § 1 ganz oder teilweise der Forschung und Lehre einer Medizinischen Universität dienen, sind jedenfalls in diesem Umfang Zentralkrankenanstalten im Sinne des Abs. 1 lit. c.
-(3) Die Landesgesetzgebung kann bestimmen, dass die Voraussetzungen des Abs. 1 lit. a und b auch erfüllt sind, wenn die dort vorgesehenen Abteilungen oder sonstigen Organisationseinheiten örtlich getrennt untergebracht sind, sofern diese Abteilungen oder sonstigen Organisationseinheiten funktionell-organisatorisch verbunden sind. Ferner kann die Landesgesetzgebung bestimmen, dass von der Errichtung einzelner im Abs. 1 lit. b vorgesehenen Abteilungen abgesehen werden kann, wenn in jenem Einzugsbereich, in dem die Krankenanstalt vorgesehen ist, die betreffenden Abteilungen, Departments oder Fachschwerpunkte in einer anderen Krankenanstalt bereits bestehen und ein zusätzlicher Bedarf nicht gegeben ist.
+(3) Die Landesgesetzgebung kann bestimmen, dass die Voraussetzungen des Abs. 1 lit. b und c auch erfüllt sind, wenn die dort vorgesehenen Abteilungen oder sonstigen Organisationseinheiten örtlich getrennt untergebracht sind, sofern diese Abteilungen oder sonstigen Organisationseinheiten funktionell-organisatorisch verbunden sind. Ferner kann die Landesgesetzgebung bestimmen, dass von der Errichtung einzelner im Abs. 1 lit. b vorgesehenen Abteilungen abgesehen werden kann, wenn in jenem Einzugsbereich, in dem die Krankenanstalt vorgesehen ist, die betreffenden Abteilungen, Departments oder Fachschwerpunkte in einer anderen Krankenanstalt bereits bestehen und ein zusätzlicher Bedarf nicht gegeben ist.
 (4) Die Landesgesetzgebung kann für Krankenanstalten gemäß Abs. 1 lit. a und b für die medizinischen Sonderfächer Augenheilkunde und Optometrie, Hals-, Nasen- und Ohrenkrankheiten, Orthopädie und Orthopädische Chirurgie sowie Urologie weiters die Errichtung von Fachschwerpunkten als bettenführende Organisationseinheit mit acht bis vierzehn Betten und eingeschränktem Leistungsangebot vorsehen. Voraussetzung dafür ist, dass ein wirtschaftlicher Betrieb einer bettenführenden Abteilung mangels Auslastung nicht erwartet werden kann. Die Landesgesetzgebung kann weiters bestimmen, dass im Rahmen von Abteilungen für Innere Medizin Departments für Akutgeriatrie/Remobilisation, Psychosomatik und Pulmologie, im Rahmen von Abteilungen für Chirurgie Departments für Unfallchirurgie, Plastische Chirurgie und Mund-, Kiefer- und Gesichtschirurgie, im Rahmen von Abteilungen für Neurologie Departments für Akutgeriatrie/Remobilisation, und im Rahmen von Abteilungen für Kinder- und Jugendheilkunde Departments für Psychosomatik geführt werden können.
 
 ## § 3
@@ -82,19 +82,19 @@ Allgemeine Bestimmungen für die Errichtung
 und den Betrieb von Krankenanstalten.
 § 3. (1) Krankenanstalten bedürfen sowohl zu ihrer Errichtung wie auch zu ihrem Betriebe einer Bewilligung der Landesregierung. Anträge auf Erteilung der Bewilligung zur Errichtung einer Krankenanstalt haben den Anstaltszweck (§ 2 Abs 1) und das in Aussicht genommene Leistungsangebot genau zu bezeichnen.
 (2) Die Bewilligung zur Errichtung einer Krankenanstalt im Sinne des Abs. 1 darf nur erteilt werden, wenn insbesondere
-- a) nach dem angegebenen Anstaltszweck und dem in Aussicht genommenen Leistungsangebot im Hinblick auf das bereits bestehende Versorgungsangebot öffentlicher, privater gemeinnütziger und sonstiger Krankenanstalten mit Kassenverträgen sowie bei Errichtung einer Krankenanstalt in der Betriebsform eines selbständigen Ambulatoriums auch im Hinblick auf das Versorgungsangebot durch niedergelassene Kassenvertragsärzte, kasseneigene Einrichtungen und Vertragseinrichtungen der Kassen, bei Zahnambulatorien auch im Hinblick auf niedergelassene Dentisten mit Kassenvertrag, ein Bedarf gegeben ist;
+- a) nach dem angegebenen Anstaltszweck und dem in Aussicht genommenen Leistungsangebot im Hinblick auf das bereits bestehende Versorgungsangebot öffentlicher, privater gemeinnütziger und sonstiger Krankenanstalten mit Kassenverträgen sowie bei Errichtung einer Krankenanstalt in der Betriebsform eines selbständigen Ambulatoriums auch im Hinblick auf das Versorgungsangebot durch Ambulanzen der genannten Krankenanstalten und niedergelassene Kassenvertragsärzte, kasseneigene Einrichtungen und Vertragseinrichtungen der Kassen, bei Zahnambulatorien auch im Hinblick auf niedergelassene Dentisten mit Kassenvertrag, ein Bedarf gegeben ist;
 - b) das Eigentumsrecht oder sonstige Rechte zur Benützung der für die Anstalt in Aussicht genommenen Betriebsanlage nachgewiesen sind;
 - c) das für die Unterbringung der Anstalt geplante oder bereits vorhandene Gebäude den hinsichtlich der Aufführung oder Verwendung solcher Gebäude vorgesehenen bau-, feuer- und gesundheitspolizeilichen Vorschriften entspricht und
 - d) gegen den Bewerber keine Bedenken bestehen.
-(2a) Beabsichtigt der Träger der Krankenanstalt Mittel auf Grund der Vereinbarung gemäß Art. 15a B-VG über die Neustruktuierung des Gesundheitswesens und der Krankenanstaltenfinanzierung (im Folgenden kurz: Träger der Fondskrankenanstalt) in Anspruch zu nehmen, so hat er dies bereits im Antrag auf Erteilung der Errichtungsbewilligung bekannt zu geben. In diesem Fall ist neben den Voraussetzungen des Abs. 2 die Errichtungsbewilligung auch davon abhängig, dass die Errichtung nach dem angegebenen Anstaltszweck und dem in Aussicht genommenen Leistungsangebot dem jeweiligen Landeskrankenanstaltenplan entspricht.
+(2a) Beabsichtigt der Träger der Krankenanstalt Mittel auf Grund der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens (im Folgenden kurz: Träger der Fondskrankenanstalt) in Anspruch zu nehmen, so hat er dies bereits im Antrag auf Erteilung der Errichtungsbewilligung bekannt zu geben. In diesem Fall ist neben den Voraussetzungen des Abs. 2 die Errichtungsbewilligung auch davon abhängig, dass die Errichtung nach dem angegebenen Anstaltszweck und dem in Aussicht genommenen Leistungsangebot dem jeweiligen Landeskrankenanstaltenplan entspricht.
 (3) Im Bewilligungsverfahren nach Abs. 2 ist ein Gutachten des Landeshauptmannes einzuholen, das zu dem Antrag vom Standpunkt der sanitären Aufsicht Stellung nimmt.
 (4) Eine Bewilligung zum Betriebe einer Krankenanstalt darf nur erteilt werden, wenn insbesondere
 - a) die Bewilligung zur Errichtung im Sinne des Abs. 2 und bei Fondskrankenanstalten überdies eine Bewilligung gemäß Abs. 2a erteilt worden ist;
-- b) die für den unmittelbaren Betrieb der Krankenanstalt erforderlichen medizinischen Apparate und technischen Einrichtungen vorhanden sind und die Betriebsanlage sowie alle medizinischen Apparate und technischen Einrichtungen den sicherheitspolizeilichen und gesundheitspolizeilichen Vorschriften entsprechen, sowie überdies die Vorgaben des jeweiligen Landeskrankenanstaltenplanes erfüllt sind;
+- b) die für den unmittelbaren Betrieb der Krankenanstalt erforderlichen medizinischen Apparate und technischen Einrichtungen vorhanden sind und die Betriebsanlage sowie alle medizinischen Apparate und technischen Einrichtungen den sicherheitspolizeilichen und gesundheitspolizeilichen Vorschriften entsprechen sowie überdies die Vorgaben des jeweiligen Landeskrankenanstaltenplanes erfüllt sind;
 - c) die vorgesehenen Strukturqualitätskriterien erfüllt sind;
 - d) gegen die für den inneren Betrieb der Krankenanstalt vorgesehene Anstaltsordnung (§ 6) keine Bedenken bestehen;
 - e) ein geeigneter Arzt als verantwortlicher Leiter des ärztlichen Dienstes (§ 7 Abs. 1) und für die Leitung der einzelnen Abteilungen und sonstigen Organisationseinheiten fachlich geeignete Personen als verantwortliche Ärzte namhaft gemacht worden sind (§ 7 Abs. 4) sowie glaubhaft gemacht wird, daß auch im übrigen die nach dem Anstaltszweck und dem in Aussicht genommenen Leistungsangebot erforderliche personelle Ausstattung gesichert sein wird.
-(5) Ist der Rechtsträger der Krankenanstalt ein Krankenversicherungsträger, so bedarf es lediglich bei Ambulatorien einer Bewilligung zur Errichtung; diese ist zu erteilen, wenn ein Einvernehmen zwischen dem Krankenversicherungsträger und der zuständigen öffentlich-rechtlichen Interessenvertretung der Ärzte bzw. Dentisten oder zwischen dem Hauptverband der österreichischen Sozialversicherungsträger und der Österreichischen Ärztekammer bzw. der Österreichischen Dentistenkammer vorliegt (§ 339 ASVG). Liegt kein Einvernehmen vor, ist die Bewilligung zur Errichtung zu erteilen, wenn der Bedarf durch die Landesregierung festgestellt ist. Die beabsichtigte Errichtung einer allgemeinen Krankenanstalt durch einen Sozialversicherungsträger ist der Landesregierung anzuzeigen. Die Bewilligung zum Betriebe der Krankenanstalt eines Sozialversicherungsträgers ist zu erteilen, wenn die Voraussetzungen des Abs. 4 lit. b, c und d gegeben sind.
+(5) Ist der Rechtsträger der Krankenanstalt ein Krankenversicherungsträger, so bedarf es lediglich bei Ambulatorien einer Bewilligung zur Errichtung; diese ist zu erteilen, wenn ein Einvernehmen zwischen dem Krankenversicherungsträger und der zuständigen öffentlich-rechtlichen Interessenvertretung der Ärzte bzw. Dentisten oder zwischen dem Hauptverband der österreichischen Sozialversicherungsträger und der Österreichischen Ärztekammer bzw. der Österreichischen Dentistenkammer vorliegt (§ 339 ASVG). Liegt kein Einvernehmen vor, ist die Bewilligung zur Errichtung zu erteilen, wenn der Bedarf durch die Landesregierung festgestellt ist. Der erste und zweite Satz gelten auch dann, wenn der Krankenversicherungsträger Dritte mit dem Betrieb eines Ambulatoriums betraut. Die beabsichtigte Errichtung einer allgemeinen Krankenanstalt durch einen Sozialversicherungsträger ist der Landesregierung anzuzeigen. Die Bewilligung zum Betriebe der Krankenanstalt eines Sozialversicherungsträgers ist zu erteilen, wenn die Voraussetzungen des Abs. 4 lit. b, c und d gegeben sind.
 (6) Weiters hat die Landesgesetzgebung vorzusehen, daß in Verfahren zur Erteilung der Bewilligung zur Errichtung einer Krankenanstalt die gesetzliche Interessenvertretung privater Krankenanstalten und betroffene Sozialversicherungsträger, bei selbständigen Ambulatorien auch die zuständige Ärztekammer, sowie bei Zahnambulatorien auch die Österreichische Dentistenkammer, hinsichtlich des nach § 3 Abs. 2 lit. a zu prüfenden Bedarfes Parteistellung im Sinne des § 8 AVG und das Recht der Beschwerde gemäß Art. 131 Abs. 2 B-VG haben.
 (7) Im behördlichen Verfahren wegen Genehmigung der Errichtung von Ambulatorien eines Krankenversicherungsträgers haben die zuständige Ärztekammer und bei Zahnambulatorien auch die Österreichische Dentistenkammer Parteistellung im Sinne des § 8 AVG und das Recht der Beschwerde gemäß Art. 131 Abs. 2 B-VG, wenn
 - a) über das Vorhaben des Krankenversicherungsträgers kein Einvernehmen im Sinne des § 339 ASVG zustande gekommen ist,
@@ -284,7 +284,7 @@ Führung von Krankengeschichten und sonstigen Vormerkungen
   - a) die Vorgeschichte der Erkrankung (Anamnese), der Zustand des Pfleglings zur Zeit der Aufnahme (status praesens), der Krankheitsverlauf (decursus morbi), die angeordneten Maßnahmen sowie die erbrachten ärztlichen Leistungen einschließlich Medikation (insbesondere hinsichtlich Name, Dosis und Darreichungsform) und Aufklärung des Pfleglings und
   - b) sonstige angeordnete sowie erbrachte wesentliche Leistungen, insbesondere der pflegerischen, einer allfälligen psychologischen bzw. psychotherapeutischen Betreuung sowie Leistungen der medizinisch-technischen Dienste, darzustellen sind;
 - 3. die Krankengeschichten mindestens 30 Jahre, allenfalls in Mikrofilmen in doppelter Ausfertigung oder auf anderen gleichwertigen Informationsträgern, deren Lesbarkeit für den Aufbewahrungszeitraum gesichert sein muss, aufzubewahren; für Röntgenbilder und andere Bestandteile von Krankengeschichten, deren Beweiskraft nicht 30 Jahre hindurch gegeben ist, sowie bei ambulanter Behandlung kann durch die Landesgesetzgebung eine kürzere Aufbewahrungsfrist, mindestens jedoch zehn Jahre vorgesehen werden;
-- 4. den Gerichten und Verwaltungsbehörden in Angelegenheiten, in denen die Feststellung des Gesundheitszustandes für eine Entscheidung oder Verfügung im öffentlichen Interesse von Bedeutung ist, ferner den Sozialversicherungsträgern und Organen von Landesfonds im Sinne der Vereinbarung gemäß Art. 15a B-VG über die Neustrukturierung des Gesundheitswesens und der Krankenanstaltenfinanzierung bzw. von diesen beauftragten Sachverständigen, soweit dies zur Wahrnehmung der diesen obliegenden Aufgaben erforderlich ist, sowie einweisenden oder weiter behandelnden Ärzten oder Krankenanstalten kostenlos Kopien von Krankengeschichten und ärztlichen Äußerungen über den Gesundheitszustand von Pfleglingen zu übermitteln;
+- 4. den Gerichten und Verwaltungsbehörden in Angelegenheiten, in denen die Feststellung des Gesundheitszustandes für eine Entscheidung oder Verfügung im öffentlichen Interesse von Bedeutung ist, ferner den Sozialversicherungsträgern und Organen von Landesgesundheitsfonds im Sinne der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens bzw. von diesen beauftragten Sachverständigen, soweit dies zur Wahrnehmung der diesen obliegenden Aufgaben erforderlich ist, sowie einweisenden oder weiterbehandelnden Ärzten oder Krankenanstalten kostenlos Kopien von Krankengeschichten und ärztlichen Äußerungen über den Gesundheitszustand von Pfleglingen zu übermitteln;
 - 5. den mit dem öffentlichen Gesundheitsdienst betrauten Behörden alle Mitteilungen zu erstatten, die zur Einhaltung zwischenstaatlicher Verpflichtungen und zur Überwachung der Einhaltung bestehender Vorschriften erforderlich sind.
 - 6. über Entnahmen nach § 62 a Niederschriften zur Krankengeschichte aufzunehmen und gemäß Z 3 zu verwahren;
 - 7. bei der Führung der Krankengeschichte Verfügungen des Pfleglings, durch die dieser erst für den Fall des Verlustes seiner Handlungsfähigkeit das Unterbleiben bestimmter Behandlungsmethoden wünscht, zu dokumentieren, um darauf bei allfälligen künftigen medizinischen Entscheidungen Bedacht nehmen zu können;
@@ -299,7 +299,7 @@ Führung von Krankengeschichten und sonstigen Vormerkungen
 ## § 10a
 <!-- {"label":"§ 10a","id":"NOR40060866","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-§ 10a. (1) Die Landesgesetzgebung hat die Landesregierung zu verpflichten, für öffentliche Krankenanstalten gemäß § 2 Abs. 1 Z 1 und 2 mit Ausnahme der Pflegeabteilungen in öffentlichen Krankenanstalten für Psychiatrie und für private Krankenanstalten der im § 2 Abs. 1 Z 1 bezeichneten Art, die gemäß § 16 gemeinnützig geführte Krankenanstalten sind, einen Landeskrankenanstaltenplan durch Verordnung zu erlassen, der sich im Rahmen des Österreichischen Krankenanstaltenplanes einschließlich des Großgeräteplanes befindet.
+§ 10a. (1) Die Landesgesetzgebung hat die Landesregierung zu verpflichten, für Fondskrankenanstalten einen Landeskrankenanstaltenplan durch Verordnung zu erlassen, der sich im Rahmen des Österreichischen Krankenanstaltenplanes einschließlich des Großgeräteplanes bzw. des diesen ersetzenden Österreichischen Strukturplanes Gesundheit (im Folgenden: ÖSG) befindet.
 (2) Dabei sind, um eine verbindliche österreichweite Krankenanstalten- und Großgeräteplanung mit integrierter Leistungsangebotsplanung zu gewährleisten, die folgenden Grundsätze sicherzustellen:
 - 1. Die stationäre Akutversorgung soll durch leistungsfähige, bedarfsgerechte und in ihrem Leistungsspektrum aufeinander abgestimmte Krankenanstalten sichergestellt werden.
 - 2. Die Akutkrankenanstalten sollen eine möglichst gleichmäßige und bestmöglich erreichbare, aber auch wirtschaftlich und medizinisch sinnvolle Versorgung der österreichischen Bevölkerung gewährleisten.
@@ -319,9 +319,9 @@ Führung von Krankengeschichten und sonstigen Vormerkungen
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40060868","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-Wirtschaftsführung und Wirtschaftsaufsicht.
+**Wirtschaftsführung und Wirtschaftsaufsicht.**
 § 11. (1) Für jede Krankenanstalt sind eine hiefür geeignete Person als verantwortlicher Leiter der wirtschaftlichen, administrativen und technischen Angelegenheiten und das erforderliche Verwaltungspersonal zu bestellen. Für die Ausbildung und Weiterbildung der in der Krankenanstaltenverwaltung und -leitung tätigen Personen ist Vorsorge zu treffen.
-(2) Krankenanstalten, die Beiträge zum Betriebsabgang oder zum Errichtungsaufwand (§ 34) oder Zahlungen aus dem Landesfonds erhalten, unterliegen der wirtschaftlichen Aufsicht durch die Landesregierung und der Gebarungskontrolle durch den Rechnungshof. In Ländern, in denen auf Grund der Vereinbarung gemäß Art. 15a B-VG über die Neustrukturierung des Gesundheitswesens und der Krankenanstaltenfinanzierung Landesfonds (§ 27b) mit eigener Rechtspersönlichkeit bestehen, kann die Landesgesetzgebung vorsehen, dass die wirtschaftliche Aufsicht durch den Landesfonds wahrgenommen wird.
+(2) Krankenanstalten, die Beiträge zum Betriebsabgang oder zum Errichtungsaufwand (§ 34) oder Zahlungen aus dem Landesgesundheitsfonds (§ 27b) erhalten, unterliegen der wirtschaftlichen Aufsicht durch die Landesregierung und der Gebarungskontrolle durch den Rechnungshof. Die Landesgesetzgebung kann vorsehen, dass die wirtschaftliche Aufsicht durch den Landesgesundheitsfonds wahrgenommen wird.
 (3) Durch die Landesgesetzgebung sind Vorschriften über die Verwaltung und Wirtschaftsführung der Krankenanstalten, insbesondere über eine der Kostenermittlung und Kostenstellenrechnung zweckdienliche Form der Buchführung, zu erlassen. Krankenanstalten der in Abs. 2 erwähnten Art müssen jedenfalls alljährlich Voranschläge, Rechnungsabschlüsse und Dienstpostenpläne verfassen und der Landesregierung zur Genehmigung vorlegen.
 (4) Der Abschluß von Verträgen nach § 148 Z 10 ASVG bedarf, soweit sich die Verträge auf Krankenanstalten beziehen, deren Rechtsträger nicht das Land ist, zu seiner Rechtswirksamkeit der Genehmigung der Landesregierung.
 (5) Die Verträge sind innerhalb einer von der Landesgesetzgebung festzusetzenden Frist der Landesregierung vorzulegen; zur Vorlage ist jeder der Vertragspartner berechtigt. Die Genehmigung nach Abs. 4 gilt als erteilt, wenn die Landesregierung nicht innerhalb einer durch die Landesgesetzgebung festzusetzenden Frist, die zwei Monate nicht übersteigen darf, die Genehmigung schriftlich versagt.
@@ -485,9 +485,9 @@ Arzneimittelkommission
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40060872","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-Entlassung von Pfleglingen.
-§ 24. (1) Pfleglinge, die auf Grund des durch anstaltsärztliche Untersuchung festgestellten Behandlungserfolges der Anstaltspflege nicht mehr bedürfen, sind aus der Anstaltspflege zu entlassen. Anstaltsbedürftige Pfleglinge sind zu entlassen, wenn ihre Überstellung in eine andere Krankenanstalt notwendig wird und sichergestellt ist. Die von der Anstaltsleitung bestimmten Anstaltsärzte haben vor jeder Entlassung durch Untersuchung festzustellen, ob der Pflegling geheilt, gebessert oder ungeheilt entlassen wird.
-(2) Bei der Entlassung eines Pfleglings ist neben dem Entlassungsschein unverzüglich ein Arztbrief anzufertigen, der die für eine allfällige weitere medizinische Betreuung maßgebenden Angaben und Empfehlungen sowie allfällige Anordnungen für die Angehörigen der Gesundheits- und Krankenpflegeberufe im mitverantwortlichen Tätigkeitsbereich zu enthalten hat. Empfehlungen hinsichtlich der weiteren Medikation haben, wenn medizinisch vertretbar, den vom Hauptverband der österreichischen Sozialversicherungsträger herausgegebenen Erstattungskodex und die Richtlinie über die ökonomische Verschreibweise zu berücksichtigen. Dieser Arztbrief ist nach Entscheidung des Pfleglings
+**Entlassung von Pfleglingen.**
+§24. (1) Pfleglinge, die auf Grund des durch anstaltsärztliche Untersuchung festgestellten Behandlungserfolges der Anstaltspflege nicht mehr bedürfen, sind aus der Anstaltspflege zu entlassen. Anstaltsbedürftige Pfleglinge sind zu entlassen, wenn ihre Überstellung in eine andere Krankenanstalt notwendig wird und sichergestellt ist. Die von der Anstaltsleitung bestimmten Anstaltsärzte haben vor jeder Entlassung durch Untersuchung festzustellen, ob der Pflegling geheilt, gebessert oder ungeheilt entlassen wird.
+(2) Bei der Entlassung eines Pfleglings ist neben dem Entlassungsschein unverzüglich ein Arztbrief anzufertigen, der die für eine allfällige weitere medizinische Betreuung maßgebenden Angaben und Empfehlungen sowie allfällige Anordnungen für die Angehörigen der Gesundheits- und Krankenpflegeberufe im mitverantwortlichen Tätigkeitsbereich zu enthalten hat. Empfehlungen hinsichtlich der weiteren Medikation haben, wenn medizinisch vertretbar, den vom Hauptverband der österreichischen Sozialversicherungsträger herausgegebenen Erstattungskodex und die Richtlinie über die ökonomische Verschreibweise zu berücksichtigen. Erforderlichenfalls ist eine Bewilligung des chef- und kontrollärztlichen Dienstes der Krankenversicherungsträger einzuholen. Dieser Arztbrief ist nach Entscheidung des Pfleglings
 - 1. diesem, oder
 - 2. dem einweisenden oder weiterbehandelnden Arzt und
 - 3. bei Bedarf der für die weitere Pflege und Betreuung in Aussicht genommenen Einrichtung oder dem entsprechenden Angehörigen der Gesundheits- und Krankenpflegeberufe zu übermitteln. Bei Bedarf sind dem Arztbrief auch Angaben zu Maßnahmen im eigenverantwortlichen Tätigkeitsbereich anzufügen.
@@ -505,8 +505,8 @@ Leichenöffnung (Obduktion).
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40060873","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-Anstaltsambulatorien.
-§ 26. (1) In öffentlichen Krankenanstalten der im § 2 Abs. 1 Z 1 und 2 angeführten Arten sind Personen, die einer Aufnahme in Anstaltspflege nicht bedürfen, ambulant zu untersuchen oder zu behandeln, wenn es
+**Anstaltsambulatorien.**
+§26. (1) In öffentlichen Krankenanstalten der im §2 Abs.1 Z1 und 2 angeführten Arten sind Personen, die einer Aufnahme in Anstaltspflege nicht bedürfen, ambulant zu untersuchen oder zu behandeln, wenn es
 - 1. zur Leistung Erster ärztlicher Hilfe,
 - 2. zur Behandlung nach Erster ärztlicher Hilfe oder in Fortsetzung einer in der Krankenanstalt erfolgten Pflege, die im Interesse des Behandelten in derselben Krankenanstalt durchgeführt werden muß,
 - 3. zur Anwendung von Untersuchungs- und Behandlungsmethoden mit solchen Behelfen, die außerhalb der Anstalt in angemessener Entfernung vom Wohnort des Patienten nicht in geeigneter Weise oder nur in unzureichendem Ausmaß zur Verfügung stehen,
@@ -515,21 +515,22 @@ Anstaltsambulatorien.
 - 6. zur Durchführung klinischer Prüfungen von Arzneimitteln oder Medizinprodukten oder
 - 7. für Maßnahmen der Fortpflanzungsmedizin
 notwendig ist.
-(2) Ferner steht den im Abs. 1 genannten Krankenanstalten das Recht zu, Vorsorgeuntersuchungen ambulant durchzuführen. Die Aufnahme dieser Tätigkeit ist der Landesregierung anzuzeigen.
+(2) Ferner steht den im Abs.1 genannten Krankenanstalten das Recht zu, Vorsorgeuntersuchungen ambulant durchzuführen. Die Aufnahme dieser Tätigkeit ist der Landesregierung anzuzeigen.
+(3) Die Träger können ihrer Verpflichtung nach Abs.1 auch durch Vereinbarung mit anderen Rechtsträgern von Krankenanstalten, mit Gruppenpraxen oder anderen ärztlichen Kooperationsformen entsprechen. Dabei ist insbesondere sicherzustellen, dass alle einschlägigen Bestimmungen dieses Bundesgesetzes eingehalten werden. Solche Verträge bedürfen der Genehmigung der Landesregierung.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40060874","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-LKF-Gebühr; Pflege- und Sondergebühr
+**LKF-Gebühr; Pflege- und Sondergebühr**
 § 27. (1) Mit den LKF-Gebühren oder den Pflegegebühren der allgemeinen Gebührenklasse sind, unbeschadet Abs. 2 und § 27a, alle Leistungen der Krankenanstalt abgegolten.
-(2) Die Kosten der Beförderung des Pfleglings in die Krankenanstalt und aus derselben, die Beistellung eines Zahnersatzes - sofern diese nicht mit der in der Krankenanstalt durchgeführten Behandlung zusammenhängt -, die Beistellung orthopädischer Hilfsmittel (Körperersatzstücke) - soweit sie nicht therapeutische Behelfe darstellen -, ferner die Kosten der Bestattung eines in der Krankenanstalt Verstorbenen sind in den LKF-Gebühren oder den Pflegegebühren nicht inbegriffen. Gleiches gilt für Zusatzleistungen, die mit den medizinischen Leistungen nicht im Zusammenhang stehen und auf ausdrückliches Verlangen des Pfleglings erbracht werden.
-(3) Auslagen, die sich durch die Errichtung, Umgestaltung oder Erweiterung der Anstalt ergeben, ferner Abschreibungen vom Wert der Liegenschaften sowie Pensionen und der klinische Mehraufwand (§ 55) dürfen der Berechnung des Schillingwertes je LKF-Punkt als Grundlage für die Ermittlung der LKF-Gebühren sowie der Berechnung der Pflegegebühren nicht zu Grunde gelegt werden.
+(2) Die Kosten der Beförderung des Pfleglings in die Krankenanstalt und aus derselben, die Beistellung eines Zahnersatzes – sofern diese nicht mit der in der Krankenanstalt durchgeführten Behandlung zusammenhängt –, die Beistellung orthopädischer Hilfsmittel (Körperersatzstücke) – soweit sie nicht therapeutische Behelfe darstellen –, ferner die Kosten der Bestattung eines in der Krankenanstalt Verstorbenen sind in den LKF-Gebühren oder den Pflegegebühren nicht inbegriffen. Gleiches gilt für Zusatzleistungen, die mit den medizinischen Leistungen nicht im Zusammenhang stehen und auf ausdrückliches Verlangen des Pfleglings erbracht werden.
+(3) Auslagen, die sich durch die Errichtung, Umgestaltung oder Erweiterung der Anstalt ergeben, ferner Abschreibungen vom Wert der Liegenschaften sowie Pensionen und der klinische Mehraufwand (§ 55) dürfen der Berechnung des Eurowertes je LKF-Punkt als Grundlage für die Ermittlung der LKF-Gebühren sowie der Berechnung der Pflegegebühren nicht zu Grunde gelegt werden.
 (4) Durch die Landesgesetzgebung ist zu bestimmen:
 - 1. ob und welche weiteren Entgelte in der Sonderklasse neben den LKF-Gebühren oder den Pflegegebühren eingehoben werden können;
 - 2. ob und welches Entgelt für den fallweisen Beistand durch eine nicht in der Krankenanstalt angestellte Hebamme vorgeschrieben werden kann;
-- 3. ob und in welcher Höhe Beiträge für die ambulatorische Behandlung zu leisten sind, sofern diese Leistungen nicht durch den Landesfonds abgegolten werden;
+- 3. ob und in welcher Höhe Beiträge für die ambulatorische Behandlung zu leisten sind, sofern diese Leistungen nicht durch den Landesgesundheitsfonds abgegolten werden;
 - 4. in welchem Ausmaß und in welcher Weise die Kosten für die im Abs. 2 genannten Aufwendungen mit Ausnahme der Kosten einer erweiterten Heilfürsorge und der Beerdigung eingehoben werden können.
-(5) Ein anderes als das gesetzlich vorgesehene Entgelt (Abs. 1 bis einschließlich 4 und § 27a) darf von Pfleglingen oder ihren Angehörigen nicht eingehoben werden.
+(5) Ein anderes als das gesetzlich vorgesehene Entgelt (Abs. 1 bis einschließlich 4, §§ 27a und 46) darf von Pfleglingen oder ihren Angehörigen nicht eingehoben werden.
 (6) In den Fällen des § 23 Abs. 2 erster Satz werden die LKF-Gebühren oder die Pflegegebühren nur für eine Person in Rechnung gestellt. Im Übrigen dürfen in der allgemeinen Gebührenklasse Begleitpersonen zur Entrichtung eines Entgelts bis zur Höhe der durch ihre Unterbringung in der Krankenanstalt entstehenden Kosten verpflichtet werden.
 
 ## § 27a
@@ -545,39 +546,36 @@ LKF-Gebühr; Pflege- und Sondergebühr
 ## § 27b
 <!-- {"label":"§ 27b","id":"NOR40060878","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-Landesfonds
-§ 27b. (1) Die an sozialversicherten Pfleglingen in Fondskrankenanstalten erbrachten Leistungen sind mit Ausnahme allfälliger Sondergebühren gemäß § 27 Abs. 4 über Landesfonds abzurechnen. Die Landesgesetzgebung kann vorsehen, dass auch Leistungen, die für nicht sozialversicherte Pfleglinge in Fondskrankenanstalten erbracht werden, über den Landesfonds abgerechnet werden.
-(2) Leistungen der Fondskrankenanstalten, die an anstaltsbedürftigen Personen erbracht werden, sind über die Landesfonds leistungsorientiert durch nach den folgenden Grundsätzen zu ermittelnde LKF-Gebührenersätze abzurechnen:
-- 1. Auf Grundlage des österreichweit einheitlichen Systems der leistungsorientierten Diagnosenfallgruppen einschließlich des Bepunktungssystems in der jeweils aktuellen Fassung werden im LKF-Kernbereich die LKF-Punkte für den einzelnen Pflegling ermittelt.
-- 2. Die leistungsorientierte Mittelzuteilung aus dem Landesfonds an die Träger der Krankenanstalten kann auf die landesspezifischen Erfordernisse insofern Bedacht nehmen, als die Bepunktung je leistungsorientierter Diagnosenfallgruppe im LKF Steuerungsbereich nach Maßgabe der nachfolgenden Kriterien je Land unterschiedlich sein kann.
-- 3. In der Gestaltung des LKF-Steuerungsbereiches sind nur folgende Qualitätskriterien möglich:
-  - a) Krankenanstalten-Typ,
-  - b) Personalfaktor,
-  - c) Apparative Ausstattung,
-  - d) Bausubstanz,
-  - e) Auslastung,
-  - f) Hotelkomponente.
-- 4. Die Höhe der LKF-Gebührenersätze richtet sich nach der Dotation des Landesfonds und nach der Höhe der für den LKF-Kernbereich und LKF-Steuerungsbereich vorgesehenen Mittel.
-(3) Durch die Landesgesetzgebung ist zu bestimmen, in welcher Form ambulante Leistungen an Pfleglingen gemäß Abs. 1 und Leistungen im Nebenkostenstellenbereich durch den Landesfonds abgegolten werden. Dies kann durch die Landesgesetzgebung auch dem Landesfonds übertragen werden. Die Höhe der Abgeltung richtet sich nach der Dotation des Landesfonds und nach der Höhe der für diese Bereiche vorgesehenen Mittel.
-(4) Weiters können im Rahmen der Landesfonds Mittel für Ausgleichszahlungen vorgesehen werden.
-(5) Die Übereinstimmung mit den Zielen des Österreichischen Krankenanstaltenplanes einschließlich des Großgeräteplanes und die Übereinstimmung mit dem jeweiligen Landeskrankenanstaltenplan und die Erfüllung der Verpflichtung zur Dokumentation auf Grund des Bundesgesetzes über die Dokumentation im Gesundheitswesen, BGBl. Nr. 745/1996, zuletzt geändert durch BGBl. I Nr. 5/2001, ist Voraussetzung dafür, dass der Träger der Krankenanstalt Mittel auf der Grundlage der Vereinbarung gemäß Art. 15a B-VG über die Neustrukturierung des Gesundheitswesens und der Krankenanstaltenfinanzierung erhält.
+Landesgesundheitsfonds
+§ 27b. (1) Die an sozialversicherten Pfleglingen in Fondskrankenanstalten erbrachten Leistungen sind mit Ausnahme allfälliger Sondergebühren gemäß § 27 Abs. 4 über Landesgesundheitsfonds abzurechnen. Die Landesgesetzgebung kann vorsehen, dass auch Leistungen, die für nicht sozialversicherte Pfleglinge in Fondskrankenanstalten erbracht werden, über den Landesgesundheitsfonds abgerechnet werden.
+(2) Leistungen der Fondskrankenanstalten, die an anstaltsbedürftigen Personen erbracht werden, sind über die Landesgesundheitsfonds leistungsorientiert durch nach den folgenden Grundsätzen zu ermittelnde LKF-Gebührenersätze abzurechnen:
+- 1. Im LKF-Kernbereich werden auf Grundlage des österreichweit einheitlichen Systems der leistungsorientierten Diagnosefallgruppen einschließlich des Bepunktungssystems in der jeweils aktuellen Fassung die LKF-Punkte für den einzelnen Pflegling ermittelt.
+- 2. Im Rahmen des LKF-Steuerungsbereiches kann die leistungsorientierte Mittelzuteilung aus den Landesgesundheitsfonds auf besondere Versorgungsfunktionen bestimmter Krankenanstalten Rücksicht nehmen. Als besondere Versorgungsfunktionen im Rahmen der LKF-Abrechnung gelten:
+  - a) Zentralversorgung,
+  - b) Schwerpunktversorgung,
+  - c) Krankenanstalten mit speziellen fachlichen Versorgungsfunktionen und
+  - d) Krankenanstalten mit speziellen regionalen Versorgungsfunktionen.
+Bei der Zuordnung zu den Versorgungsstufen sind auch die Versorgungsfunktionen einzelner Abteilungen entsprechend ihrer Anzahl und Struktur zu berücksichtigen.
+(3) Bis zur Einführung eines bundesweit einheitlichen Abrechnungssystems für den ambulanten Bereich ist durch die Landesgesetzgebung zu bestimmen, in welcher Form ambulante Leistungen an Pfleglingen gemäß Abs. 1 und Leistungen im Nebenkostenstellenbereich durch den Landesgesundheitsfonds abgegolten werden. Dies kann durch die Landesgesetzgebung auch dem Landesgesundheitsfonds übertragen werden.
+(4) Weiters können im Rahmen der Landesgesundheitsfonds Mittel für Ausgleichszahlungen vorgesehen werden.
+(5) Die Übereinstimmung mit den Zielen des Österreichischen Krankenanstaltenplanes einschließlich des Großgeräteplanes bzw. des diesen ersetzenden ÖSG und die Übereinstimmung mit dem jeweiligen Landeskrankenanstaltenplan und die Erfüllung der Verpflichtung zur Dokumentation auf Grund des Bundesgesetzes über die Dokumentation im Gesundheitswesen, BGBl. Nr. 745/1996, zuletzt geändert durch BGBl. I Nr. 144/2003, ist Voraussetzung dafür, dass der Träger der Krankenanstalt Mittel auf der Grundlage der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens erhält.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40060879","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
 § 28. (1) Der Eurowert je LKF-Punkt als Grundlage für die Ermittlung der LKF-Gebühren, die Pflegegebühren und allfälligen Sondergebühren (§ 27 Abs. 4) sind vom Rechtsträger der Krankenanstalt für die Voranschläge und für die Rechnungsabschlüsse unter Bedachtnahme auf § 27 Abs. 3 kostendeckend zu ermitteln. Die LKF-Gebühren ermitteln sich als Produkt der für den einzelnen Pflegling ermittelten LKF-Punkte mit dem von der Landesregierung festgelegten Eurowert je LKF-Punkt. Gelangen LKF-Gebühren zur Verrechnung, ist das österreichweit einheitliche System der leistungsorientierten Diagnosenfallgruppen einschließlich des Bepunktungssystems in geeigneter Weise kundzumachen. Der für die LKF-Gebühren zur Verrechnung gelangende Eurowert je LKF-Punkt, die Pflegegebühren und Sondergebühren sind von der Landesregierung unter Bedachtnahme auf die Ausstattung und Einrichtung, wie sie durch die Funktion der Krankenanstalt erforderlich sind, und die ordnungsgemäße und wirtschaftliche Gebarung festzusetzen und im Landesgesetzblatt kundzumachen. In diese Kundmachung sind auch der kostendeckend ermittelte Eurowert, die kostendeckend ermittelten Pflegegebühren und Sondergebühren aufzunehmen.
-(2) Die Landesgesetzgebung hat für alle öffentlichen und gemäß § 16 gemeinnützig geführten privaten Krankenanstalten, die nicht Fondskrankenanstalten sind, sowie für jene Patientengruppen in Fondskrankenanstalten, die nicht über die Landesfonds abgerechnet werden, festzulegen, ob die Leistungen der allgemeinen Gebührenklasse durch LKF-Gebühren oder Pflegegebühren abgegolten werden.
+(2) Die Landesgesetzgebung hat für alle öffentlichen und gemäß § 16 gemeinnützig geführten privaten Krankenanstalten, die nicht Fondskrankenanstalten sind, sowie für jene Patientengruppen in Fondskrankenanstalten, die nicht über den Landesgesundheitsfonds abgerechnet werden, festzulegen, ob die Leistungen der allgemeinen Gebührenklasse durch LKF-Gebühren oder Pflegegebühren abgegolten werden.
 (3) Bei mehreren in ihrer Ausstattung, Einrichtung und Funktion gleichartigen öffentlichen Krankenanstalten im Bereich einer Gemeinde sind die LKF-Gebühren, die Pflegegebühren und allfälligen Sondergebühren einheitlich für diese Anstalten festzusetzen.
 (4) Die LKF-Gebühren, die Pflegegebühren und allfälligen Sondergebühren einer öffentlichen Krankenanstalt, die nicht von einer Gebietskörperschaft verwaltet wird, dürfen nicht niedriger sein als die LKF-Gebühren, die Pflege- und allfälligen Sondergebühren der nächstgelegenen von einer Gebietskörperschaft betriebenen öffentlichen Krankenanstalt mit gleichartigen oder annähernd gleichwertigen Einrichtungen, wie sie durch die Funktion dieser Krankenanstalt erforderlich sind. Die Feststellung der Gleichartigkeit oder annähernden Gleichwertigkeit obliegt der Landesregierung.
-(5) In den Fällen der Befundung oder Begutachung gemäß § 22 Abs. 3 zweiter Halbsatz sind die LKF-Gebühren oder die Pflegegebühren von den Trägern der Sozialversicherung in voller Höhe zu entrichten.
+(5) In den Fällen der Befundung oder Begutachtung gemäß § 22 Abs. 3 zweiter Halbsatz sind die LKF-Gebühren oder die Pflegegebühren von den Trägern der Sozialversicherung in voller Höhe zu entrichten.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40060880","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-§ 29. (1) Durch die Landesgesetzgebung kann die Aufnahme von Personen, die über keinen Wohnsitz im Bundesgebiet verfügen und die die voraussichtlichen LKF-Gebühren oder Pflege-(Sonder)Gebühren sowie Kostenbeiträge bzw. die voraussichtlichen tatsächlichen Behandlungskosten im Sinne des Abs. 2 nicht erlegen oder sicherstellen, auf die Fälle der Unabweisbarkeit (§ 22 Abs. 4) beschränkt werden.
-(2) Weiters kann die Landesgesetzgebung bestimmen, dass die Landesregierung bei der Aufnahme fremder Staatsangehöriger statt der LKF-Gebühren oder Pflege-(Sonder)Gebühren sowie Kostenbeiträge die Bezahlung der tatsächlich erwachsenden Behandlungskosten vorsehen kann. Dies gilt nicht für
+§ 29. (1) Durch die Landesgesetzgebung kann die Aufnahme von Personen, die über keinen Wohnsitz im Bundesgebiet verfügen und die die voraussichtlichen LKF-Gebühren oder Pflege(Sonder)gebühren sowie Kostenbeiträge bzw. die voraussichtlichen tatsächlichen Behandlungskosten im Sinne des Abs. 2 nicht erlegen oder sicherstellen, auf die Fälle der Unabweisbarkeit (§ 22 Abs. 4) beschränkt werden.
+(2) Weiters kann die Landesgesetzgebung bestimmen, dass die Landesregierung bei der Aufnahme fremder Staatsangehöriger statt der LKF-Gebühren oder Pflege(Sonder)gebühren sowie Kostenbeiträge die Bezahlung der tatsächlich erwachsenden Behandlungskosten vorsehen kann. Dies gilt nicht für
 - 1. Fälle der Unabweisbarkeit (§ 22 Abs. 4), sofern sie im Inland eingetreten sind,
-- 2. Flüchtlinge, denen im Sinne des Asylgesetzes 1997, BGBl. I Nr. 76/1997, zuletzt geändert durch die Kundmachung BGBl. I Nr. 41/1999, Asyl gewährt wurde, und Asylwerbern, denen im Sinne des Asylgesetzes 1997 eine vorläufige Aufenthaltsberechtigung bescheinigt wurde,
+- 2. Flüchtlinge, denen im Sinne des Asylgesetzes 1997, BGBl. I Nr. 76/1997, zuletzt geändert durch die Kundmachung BGBl. I Nr. 105/2003 Asyl gewährt wurde, und Asylwerbern, denen im Sinne des Asylgesetzes 1997 eine vorläufige Aufenthaltsberechtigung bescheinigt wurde,
 - 3. Personen, die in Österreich in einer gesetzlichen Krankenversicherung pflichtversichert sind oder Beiträge zu einer solchen Krankenversicherung entrichten, sowie Personen, die nach den sozialversicherungsrechtlichen Bestimmungen in der Krankenversicherung als Angehörige gelten,
 - 4. Personen, die einem Träger der Sozialversicherung auf Grund von zwischenstaatlichem oder überstaatlichem Recht über soziale Sicherheit zur Gewährung von Sachleistungen nach den für ihn geltenden Rechtsvorschriften zugeordnet sind und
 - 5. Personen, die Staatsangehörige von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) sind.
@@ -585,11 +583,10 @@ Landesfonds
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40060881","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-Einbringung der LKF-Gebühren, Pflege-(Sonder)Gebühren und
-Kostenbeiträge
-§ 30. (1) Vorschriften über die Einbringung von LKF-Gebühren oder Pflege-(Sonder)Gebühren und Kostenbeiträgen (§ 27a), insbesondere über das Verfahren zur Einbringung im Rückstandsfall gegenüber dem Pflegling selbst, über die Geltendmachung gegenüber dritten Personen und die Berechnung von Entgelten für Begleitpersonen von Pfleglingen (§ 27 Abs. 6 zweiter Satz), sind durch die Landesgesetzgebung zu erlassen.
-(2) Die Landesgesetzgebung kann festlegen, dass für zahlungsfähige Pfleglinge eine Vorauszahlung auf die zu erwartende LKF-Gebühr oder eine Vorauszahlung der Pflege-(Sonder)Gebühren für jeweils höchstens 30 Tage und der Kostenbeiträge für jeweils höchstens 28 Tage im Vorhinein zu entrichten ist.
-(3) In den nach Abs. 1 von der Landesgesetzgebung zu erlassenden Vorschriften ist jedenfalls festzulegen, dass auf Grund von Rückstandsausweisen öffentlicher Krankenanstalten für LKF-Gebühren oder Pflege-(Sonder)Gebühren und Kostenbeiträge gegen Pfleglinge die Vollstreckung im Verwaltungsweg zulässig ist, wenn die Vollstreckbarkeit von der Bezirksverwaltungsbehörde bestätigt wird.
+**Einbringung der LKF-Gebühren, Pflege(Sonder)gebühren und Kostenbeiträge**
+§ 30. (1) Vorschriften über die Einbringung von LKF-Gebühren oder Pflege(Sonder)gebühren und Kostenbeiträgen (§ 27a), insbesondere über das Verfahren zur Einbringung im Rückstandsfall gegenüber dem Pflegling selbst, über die Geltendmachung gegenüber dritten Personen und die Berechnung von Entgelten für Begleitpersonen von Pfleglingen (§ 27 Abs. 6 zweiter Satz), sind durch die Landesgesetzgebung zu erlassen.
+(2) Die Landesgesetzgebung kann festlegen, dass für zahlungsfähige Pfleglinge eine Vorauszahlung auf die zu erwartende LKF-Gebühr oder eine Vorauszahlung der Pflege(Sonder)gebühren für jeweils höchstens 30 Tage und der Kostenbeiträge für jeweils höchstens 28 Tage im Vorhinein zu entrichten ist.
+(3) In den nach Abs. 1 von der Landesgesetzgebung zu erlassenden Vorschriften ist jedenfalls festzulegen, dass auf Grund von Rückstandsausweisen öffentlicher Krankenanstalten für LKF-Gebühren oder Pflege(Sonder)gebühren und Kostenbeiträge gegen Pfleglinge die Vollstreckung im Verwaltungsweg zulässig ist, wenn die Vollstreckbarkeit von der Bezirksverwaltungsbehörde bestätigt wird.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12130385","since":"1957-01-08"} -->
@@ -599,7 +596,7 @@ Kostenbeiträge
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40060882","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-§ 32. Die LKF-Gebühren oder Pflege-(Sonder)Gebühren und Kostenbeiträge sind mit dem Tag der Vorschreibung fällig. Gesetzliche Verzugszinsen können nach Ablauf von sechs Wochen ab dem Fälligkeitstag verrechnet werden.
+§ 32. Die LKF-Gebühren oder Pflege(Sonder)gebühren und Kostenbeiträge sind mit dem Tag der Vorschreibung fällig. Gesetzliche Verzugszinsen können nach Ablauf von sechs Wochen ab dem Fälligkeitstag verrechnet werden.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12130387","since":"1957-01-08"} -->
@@ -612,17 +609,17 @@ Kostenbeiträge
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40060883","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-Deckung des Betriebsganges.
-§ 34. (1) Durch die Landesgesetzgebung ist anzuordnen, dass bei der Bildung von Beitragsbezirken und Krankenanstaltensprengeln gemäß § 33 der gesamte sich durch die Betriebs- und Erhaltungskosten gegenüber den Einnahmen ergebende Betriebsabgang in einem bestimmten Verhältnis vom Rechtsträger der Krankenanstalt, vom Beitragsbezirk, vom Krankenanstaltensprengel und vom Bundesland zu decken ist. Hiebei sind die Anteile des Beitragsbezirkes, des Krankenanstaltensprengels und des Bundeslandes so festzusetzen, dass sie zusammen mindestens die Hälfte des Betriebsabganges decken.
+**Deckung des Betriebsganges.**
+§ 34. (1) Durch die Landesgesetzgebung ist anzuordnen, dass bei der Bildung von Beitragsbezirken und Krankenanstaltensprengeln gemäß § 33 der gesamte sich durch die Betriebs- und Erhaltungskosten gegenüber den Einnahmen ergebende Betriebsabgang in einem bestimmten Verhältnis vom Rechtsträger der Krankenanstalt, vom Beitragsbezirk, vom Krankenanstaltensprengel und vom Bundesland zu decken ist. Hierbei sind die Anteile des Beitragsbezirkes, des Krankenanstaltensprengels und des Bundeslandes so festzusetzen, dass sie zusammen mindestens die Hälfte des Betriebsabganges decken.
 (2) Bei Krankenanstalten, die von einem Bundesland betrieben werden, kann im Einvernehmen mit der Gemeinde, in deren Gebiet die Krankenanstalt liegt (Sitzgemeinde), bestimmt werden, dass an Stelle des Rechtsträgers diese Gemeinde tritt.
-(3) Die Landesgesetzgebung kann die Regelungen gemäß Abs. 1 und 2 für Fondskrankenanstalten durch Finanzierungsregelungen über den Landesfonds zur Gänze oder teilweise ersetzen.
+(3) Die Landesgesetzgebung kann vorsehen, dass die Mittel zur Deckung des Betriebsabganges durch den Landesgesundheitsfonds verteilt werden.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40060884","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-Betriebsunterbrechung und Auflassung.
+**Betriebsunterbrechung und Auflassung.**
 § 35. (1) Die Rechtsträger öffentlicher Krankenanstalten sind verpflichtet, den Betrieb der Krankenanstalt ohne Unterbrechung aufrecht zu erhalten.
-(2) Der Verzicht auf das Öffentlichkeitsrecht und bei Krankenanstalten, die der Wirtschaftsaufsicht (§ 11 Abs. 2) unterliegen, auch die freiwillige Betriebsunterbrechung oder die Auflassung bedürfen der Genehmigung der Landesregierung. Die Landesregierung hat in dem Falle einer Fondskrankenanstalt das Bundesministerium für soziale Sicherheit und Generationen von der Sachlage in Kenntnis zu setzen.
+(2) Der Verzicht auf das Öffentlichkeitsrecht und bei Krankenanstalten, die der Wirtschaftsaufsicht (§ 11 Abs. 2) unterliegen, auch die freiwillige Betriebsunterbrechung oder die Auflassung bedürfen der Genehmigung der Landesregierung. Die Landesregierung hat in dem Falle einer Fondskrankenanstalt das Bundesministerium für Gesundheit und Frauen von der Sachlage in Kenntnis zu setzen.
 (3) Durch die Landesgesetzgebung kann vorgesehen werden, daß Krankenanstalten, die der Wirtschaftsaufsicht (§ 11 Abs. 2) nicht unterliegen, eine freiwillige Betriebsunterbrechung oder ihre Auflassung eine bestimmte Zeit vorher der Landesregierung anzuzeigen haben.
 
 ## § 36
@@ -716,9 +713,9 @@ in den Fällen der Z 2, 3 und 4 einschließlich der allenfalls nötigen Abwehr v
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40060886","since":"2004-12-31","amended_by":"BGBl. I Nr. 179/2004"} -->
 
-Hauptstück E.
-Gemeinsame Bestimmungen.
-§ 42. Bewilligungen und Genehmigungen sowie deren Zurücknahme, ferner die Bestellung oder Abberufung leitender Ärzte, die die Landesbehörden auf Grund der einschlägigen Bestimmungen der Ausführungsgesetze der Länder zu diesem Teil dieses Bundesgesetzes erteilen beziehungsweise verfügen, sind dem Landeshauptmann unverzüglich bekanntzugeben. Bewilligungen und Genehmigungen sowie deren Zurücknahme sind überdies unverzüglich der Strukturkommission (§ 59c) bekannt zu geben.
+**Hauptstück E.**
+**Gemeinsame Bestimmungen.**
+§ 42. Bewilligungen und Genehmigungen sowie deren Zurücknahme, ferner die Bestellung oder Abberufung leitender Ärzte, die die Landesbehörden auf Grund der einschlägigen Bestimmungen der Ausführungsgesetze der Länder zu diesem Teil dieses Bundesgesetzes erteilen beziehungsweise verfügen, sind dem Landeshauptmann unverzüglich bekanntzugeben. Bewilligungen und Genehmigungen sowie deren Zurücknahme sind überdies unverzüglich der Bundesgesundheitsagentur (§§ 56a ff) bekannt zu geben.
 
 ## § 42a
 <!-- {"label":"§ 42a","id":"NOR40029741","since":"2002-04-20","amended_by":"BGBl. I Nr. 65/2002"} -->
@@ -1100,20 +1097,17 @@ betraut.
 <!-- {"label":"Art. 1","id":"NOR40060907","since":"2004-12-31"} -->
 
 **Artikel 1**
-**Änderung des Krankenanstaltengesetzes**
-**(Anm.: aus BGBl. I Nr. 5/2001, zu den §§ 2a, 3, 4, 5b, 7, 7a, 8, 10, 10a, 11, 16, 17, 19, 21, 22, 27, 27a, 27b, 28, 29, 30, 32, 34, 35, 42, 56a, 57 bis 59i, BGBl. Nr. 1/1957)**
-(Anm.: 1. – 4. Titel betreffen die Änderungen des Krankenanstaltengesetzes)
-**5. Titel**
-(1) Das Vermögen des mit der KAG-Novelle 1996, BGBl. Nr. 751/1996, eingerichteten Strukturfonds geht mit allen Rechten und Verbindlichkeiten auf den mit §§ 56a ff dieses Bundesgesetzes eingerichteten Strukturfonds über. Beschlüsse der mit der KAG-Novelle 1996, BGBl. Nr. 751/1996, eingerichteten Strukturkommission (§ 59g) und daraus abgeleitete Rechte und Verbindlichkeiten bleiben aufrecht, sofern die gemäß § 59f Abs. 1 dieses Bundesgesetzes einzurichtende Strukturkommission nichts Gegenteiliges beschließt.
-(2) Die Landesgesetzgebung hat die Ausführungsbestimmungen zum 1. Titel innerhalb von sechs Monaten zu erlassen und mit 1. Jänner 2001 in Kraft zu setzen.
-(3) Die Landesgesetzgebung hat die Ausführungsbestimmungen zum 3. Titel innerhalb eines Jahres zu erlassen.
-(4) Die Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich 1. und 3. Titels steht dem Bundesminister für soziale Sicherheit und Generationen zu.
-(5) Der 2. Titel tritt mit 1. Jänner 2001 in Kraft.
-(6) Mit Ablauf des 31. Dezember 2004 treten außer Kraft:
-- 1. Titel Z 3 bis 5, 11, 13 bis 15 und 20 bis 29 und
-- 2. Titel Z 1 bis 7.
-(7) 3. und 4. Titel treten mit 1. Jänner 2005 in Kraft.
-(8) Mit der Vollziehung des 2. und 4. Titels ist der Bundesminister für soziale Sicherheit und Generationen betraut.
+**Bundesgesetz, mit dem das Bundesgesetz über Krankenanstalten- und Kuranstalten geändert wird (KAKuG-Novelle 2005)**
+**(Anm.: aus BGBl. I Nr. 179/2004, zu den §§ 2a, 3, 4, 10, 10a, 11, 16, 24, 26, 27, 27b, 28 – 30, 32, 34, 35 und 42, BGBl. Nr. 1/1957)**
+Das Bundesgesetz über Krankenanstalten- und Kuranstalten, BGBl. Nr. 1/1957, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 35/2004, wird wie folgt geändert:
+(Anm.: 1. und 2. Titel betreffen die Änderungen des Krankenanstalten- und Kuranstaltengesetzes.)
+**3. Titel**
+(1) Das Vermögen des mit der KAG-Novelle 2000, BGBl. I Nr. 5/2001, eingerichteten Strukturfonds geht mit allen Rechten und Verbindlichkeiten auf die mit §§ 56a ff dieses Bundesgesetzes eingerichtete Bundesgesundheitsagentur über. Beschlüsse der mit der KAG-Novelle 2000, BGBl. I Nr. 5/2001, eingerichteten Strukturkommission (§ 59f) und daraus abgeleitete Rechte und Verbindlichkeiten bleiben aufrecht, soferne die gemäß § 59g Abs. 1 dieses Bundesgesetzes einzurichtende Bundesgesundheitskommission nichts Gegenteiliges beschließt. Bis zur Einrichtung der Bundesgesundheitskommission gemäß § 59g Abs. 1 nimmt deren Aufgaben die mit der KAG-Novelle 2000, BGBl. I Nr. 5/2001, eingerichtete Strukturkommission wahr.
+(2) Die Landesgesetzgebung hat die Ausführungsbestimmungen zum 1. Titel nach Maßgabe des Abs. 2 innerhalb von sechs Monaten zu erlassen und mit 1. Jänner 2005 in Kraft zu setzen.
+(3) Bis zum Ablauf des 31. Dezember 2005 gilt hinsichtlich des LKF-Steuerungsbereiches § 27b Abs. 2 Z 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001 weiter. Bis zur Einrichtung von Landesgesundheitsfonds durch die Länder nehmen die Landesfonds die Aufgaben und Funktionen der Landesgesundheitsfonds wahr.
+(4) Die Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG hinsichtlich des 1. Titels steht dem Bundesminister für Gesundheit und Frauen zu.
+(5) Der 2. Titel tritt mit 1. Jänner 2005 in Kraft.
+(6) Mit der Vollziehung des 2. Titels ist der Bundesminister für Gesundheit und Frauen betraut.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40051473","since":"2004-04-30"} -->
