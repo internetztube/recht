@@ -71,6 +71,7 @@ zollfrei sind.
 § 9. Von der Befreiung von den Eingangsabgaben nach § 132 des Zollrechts-Durchführungsgesetzes sind die Verbrauchsteuern ausgeschlossen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12054365","since":"1995-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR12056381","since":"1997-06-20","amended_by":"BGBl. II Nr. 162/1997"} -->
 
-§ 10. Diese Verordnung tritt gleichzeitig mit den Verbrauchsteuergesetzen, zu deren Durchführung sie erlassen wird, in Kraft.
+§ 10. (1) Diese Verordnung tritt gleichzeitig mit den Verbrauchsteuergesetzen, zu deren Durchführung sie erlassen wird, in Kraft.
+(2) § 3a tritt mit 1. Juli 1997 in Kraft.
