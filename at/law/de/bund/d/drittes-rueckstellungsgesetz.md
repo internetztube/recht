@@ -119,11 +119,11 @@ language_status: "official"
 (4) In dritter Instanz entscheidet die Oberste Rückstellungskommission beim Obersten Gerichtshof.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40255106","since":"1947-03-28"} -->
+<!-- {"label":"§ 16","id":"NOR40008011","since":"1947-08-22","amended_by":"BGBl. Nr. 148/1947"} -->
 
 § 16. (1) Die Rückstellungskommissionen und die Rückstellungsoberkommissionen bestehen aus einem Vorsitzenden und der erforderlichen Zahl von Stellvertretern des Vorsitzenden und den Beisitzern.
 (2) Die Mitglieder der Kommissionen und Oberkommissionen werden von dem Oberlandesgerichtspräsidenten bestellt.
-(3) Die Vorsitzenden und deren Stellvertreter müssen zum Richteramt geeignet sein, hiebei bleibt die Altersgrenze außer Betracht.
+(3) Die Vorsitzenden und ihre Stellvertreter müssen Richter sein.
 (4) Die Beisitzer werden aus dem Kreise der zu fachmännischen Laienrichtern des Landesgerichtes (Handelsgerichtes Wien) und der zu Beisitzern bei den Arbeitsgerichten ernannten Personen bestellt. Weiters sind auf Grund gutachtlicher Vorschläge der Landwirtschaftskammern zu Beisitzern Personen zu bestellen, die infolge ihres Berufes über genaue Kenntnisse auf dem Gebiete der Land- und Forstwirtschaft verfügen. Für ihre Bestellung gelten sinngemäß die Vorschriften über die Ernennung der fachmännischen Laienrichter.
 (5) Soweit im folgenden nichts anderes bestimmt ist, gelten für die Mitglieder der Kommissionen und Oberkommissionen, die nicht Richter sind, sinngemäß die Bestimmungen über die fachmännischen Laienrichter aus dem Handelsstande.
 
@@ -135,9 +135,9 @@ language_status: "official"
 (3) Über Ansprüche mit einem Streitwerte, der 500 S nicht übersteigt, entscheidet der Vorsitzende der Rückstellungskommission oder sein Stellvertreter ohne Beisitzer. Der Oberlandesgerichtspräsident kann insbesondere auch Richter bei Bezirksgerichten zu Stellvertretern des Vorsitzenden bestellen; diesen soll die Entscheidung zugewiesen werden, wenn eine der Parteien im Sprengel des Bezirksgerichtes wohnt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40255107","since":"1947-03-28"} -->
+<!-- {"label":"§ 18","id":"NOR40008016","since":"1947-08-22","amended_by":"BGBl. Nr. 148/1947"} -->
 
-§ 18. (1) Die Oberste Rückstellungskommission besteht aus dem Vorsitzenden, der erforderlichen Zahl von Stellvertretern des Vorsitzenden und den Beisitzern. Sämtliche müssen Richter sein. Sämtliche müssen die Eignung zum Richteramt besitzen, hiebei bleibt die Altersgrenze außer Betracht.
+§ 18. (1) Die Oberste Rückstellungskommission besteht aus dem Vorsitzenden, der erforderlichen Zahl von Stellvertretern des Vorsitzenden und den Beisitzern. Sämtliche müssen Richter sein.
 (2) Die Mitglieder der Obersten Rückstellungskommission werden vom Präsidenten des Obersten Gerichtshofes bestellt.
 (3) Die Oberste Rückstellungskommission entscheidet in Senaten, bestehend aus dem Vorsitzenden oder einem seiner Stellvertreter und zwei Beisitzern. Die Bestimmungen des § 17, Abs. (2), gelten sinngemäß.
 
@@ -155,9 +155,9 @@ language_status: "official"
 (2) Über Beschwerden gegen Entscheidungen der Rückstellungskommissionen entscheidet die übergeordnete Rückstellungsoberkommission. Über Beschwerden gegen Entscheidungen der Oberkommissionen entscheidet die Oberste Rückstellungskommission.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40255108","since":"1947-03-28"} -->
+<!-- {"label":"§ 21","id":"NOR40008019","since":"1947-08-22","amended_by":"BGBl. Nr. 148/1947"} -->
 
-§ 21. (1) Gegen die Entscheidung der Rückstellungskommission steht binnen 14 Tagen die Beschwerde an die Rückstellungsoberkommission zu, wenn der Streitwert mehr als 1000 S beträgt.
+§ 21. (1) Gegen die Entscheidung der Rückstellungskommission steht binnen 14 Tagen die Beschwerde an die Rückstellungsoberkommission zu.
 (2) Gegen die Entscheidung der Rückstellungsoberkommission steht binnen 14 Tagen wegen unrichtiger rechtlicher Beurteilung die Beschwerde an die Oberste Rückstellungskommission zu, wenn der Streitwert mehr als 15 000 S beträgt. Eine Beschwerde gegen ein bestätigendes Erkenntnis der Rückstellungsoberkommission kann nur dann erhoben werden, wenn die Oberkommission sie für zulässig erklärt.
 
 ## § 22
