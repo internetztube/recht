@@ -483,11 +483,15 @@ Umkleideräume müssen nur dann vorhanden sein, wenn ein Wechsel der Bekleidung 
 <!-- {"label":"§ 37","id":"NOR12117071","since":"2002-11-01"} -->
 
 **Prüfung von Arbeitsmitteln**
-§ 37. (1) (Anm.: Tritt mit Inkrafttreten einer Verordnung nach diesem BG über die Prüfung von Arbeitsmitteln in Kraft.)
-(2) (Anm.: Tritt mit Inkrafttreten einer Verordnung nach diesem BG über die Prüfung von Arbeitsmitteln in Kraft.)
-(3) (Anm.: Tritt mit Inkrafttreten einer Verordnung nach diesem BG über die Prüfung von Arbeitsmitteln in Kraft.)
-(4) (Anm.: Tritt mit Inkrafttreten einer Verordnung nach diesem BG über die Prüfung von Arbeitsmitteln in Kraft.)
-(5) (Anm.: Tritt mit Inkrafttreten einer Verordnung nach diesem BG über die Prüfung von Arbeitsmitteln in Kraft.)
+§ 37. (1) Wenn es auf Grund der Art oder der Einsatzbedingungen für die Gewährleistung der Sicherheit und Gesundheit der Bediensteten erforderlich ist, müssen Arbeitsmittel vor der erstmaligen Inbetriebnahme, nach dem Aufbau an jedem neuen Einsatzort sowie nach größeren Instandsetzungen und wesentlichen Änderungen auf ihren ordnungsgemäßen Zustand, ihre korrekte Montage und ihre Stabilität überprüft werden (Abnahmeprüfungen). Dies gilt insbesondere für Krane, Aufzüge, Hebebühnen sowie bestimmte Zentrifugen und Hub- und Kipptore.
+(2) Arbeitsmittel, bei denen Abnahmeprüfungen durchzuführen sind, sind darüber hinaus in regelmäßigen Abständen auf ihren ordnungsgemäßen Zustand besonders zu überprüfen (wiederkehrende Prüfungen). Wiederkehrende Prüfungen sind weiters durchzuführen bei Arbeitsmitteln, die Belastungen und Einwirkungen ausgesetzt sind, durch die sie derart geschädigt werden können, daß dadurch entstehende Mängel des Arbeitsmittels zu gefährlichen Situationen für die Bediensteten führen können.
+(3) Arbeitsmittel, bei denen wiederkehrende Prüfungen durchzuführen sind, sind außerdem nach außergewöhnlichen Ereignissen, die schädigende Auswirkungen auf die Sicherheit des Arbeitsmittels haben können, auf ihren ordnungsgemäßen Zustand zu prüfen.
+(4) Abnahmeprüfungen, wiederkehrende Prüfungen und Prüfungen nach außergewöhnlichen Ereignissen dürfen nur durch geeignete fachkundige Personen durchgeführt werden.
+(5) Für Arbeitsmittel, bei denen Abnahmeprüfungen oder wiederkehrende Prüfungen durchzuführen sind, ist durch eine geeignete fachkundige Person auf der Grundlage einer Risikoanalyse und nach Maßgabe der vorgesehenen Einsatzbedingungen ein Plan für die Prüfung des Arbeitsmittels zu erstellen. Der Prüfplan hat zu enthalten:
+- 1. die Art, die Methode und die Häufigkeit der Prüfung,
+- 2. Kriterien zur Bewertung der Prüfung und die daraus zu ziehenden Schlußfolgerungen,
+- 3. Ereignisse, die eine außerordentliche Prüfung erforderlich machen und
+- 4. die Geltungsdauer des Prüfplans im Zusammenhang mit den Einsatzbedingungen des Arbeitsmittels.
 (6) Die Ergebnisse der Prüfung sind von der Person, die die Prüfung durchgeführt hat, schriftlich festzuhalten. Diese Aufzeichnungen sind vom Dienstgeber bis zum Ausscheiden des Arbeitsmittels aufzubewahren. Am Einsatzort des Arbeitsmittels müssen Aufzeichnungen oder Kopien über die letzte Abnahmeprüfung und über die wiederkehrenden Prüfungen vorhanden sein.
 (7) Arbeitsmittel dürfen nur benutzt werden, wenn die für sie erforderlichen Abnahmeprüfungen, wiederkehrenden Prüfungen und Prüfungen nach außergewöhnlichen Ereignissen durchgeführt wurden. Werden bei der Prüfung Mängel des Arbeitsmittels festgestellt, darf das Arbeitsmittel erst nach der Mängelbehebung benutzt werden.
 (8) Werden bei einer wiederkehrenden Prüfung Mängel des Arbeitsmittels festgestellt, darf das Arbeitsmittel abweichend von Abs. 7 auch vor Mängelbehebung wieder benutzt werden, wenn
@@ -897,7 +901,7 @@ zu erbringen.
 
 **Arbeitskleidung**
 § 71. (1) Die Arbeitskleidung muß den Erfordernissen der Tätigkeit entsprechen und so beschaffen sein, daß durch die Kleidung keine Gefährdung der Sicherheit und Gesundheit bewirkt wird.
-(2) (Anm.: Tritt mit Inkrafttreten einer Verordnung betreffend die Arbeitskleidung gemäß § 72 Z 6 in Kraft.)
+(2) Wenn die Art der Tätigkeit zum Schutz der Bediensteten eine bestimmte Arbeitskleidung erfordert oder wenn die Arbeitskleidung durch gesundheitsgefährdende oder ekelerregende Arbeitsstoffe verunreinigt wird, ist der Dienstgeber verpflichtet, auf seine Kosten den Bediensteten geeignete Arbeitskleidung zur Verfügung zu stellen und für eine ausreichende Reinigung dieser Arbeitskleidung zu sorgen.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12117106","since":"1999-06-01"} -->
