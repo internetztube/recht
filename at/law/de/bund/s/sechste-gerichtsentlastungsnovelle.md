@@ -63,11 +63,6 @@ Artikel IX. Kosten von Amtshandlungen außerhalb des Gerichtes (Reisegebühren, 
 
 § 2. Wenn die zur Berichtigung zunächst verpflichtete Partei das Armenrecht oder die Gebührenvormerkung genießt, sind die im § 1 genannten Kosten womöglich von dem zum Kostenersatz verpflichteten Gegner einzubringen. Gelingt dies nicht oder ist ein kostenersatzpflichtiger Gegner nicht vorhanden, so sind diese Kosten vorschußweise aus den Amtsgeldern zu bestreiten und zwecks späterer Einbringung vorzumerken.
 
-## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12002236","since":"1929-07-31"} -->
-
-Artikel X. Wenn bei Bestimmung einer Sachverständigengebühr in bürgerlichen Rechtssachen oder in Strafsachen für eine aus den Amtsgeldern des Gerichtes vorzuschießende oder zu bezahlende Sachverständigengebühr ein Betrag angemessen erachtet wird, der eine bestimmte, durch Verordnung festzusetzende Hürde überschreitet, sind die Akten dem übergeordneten Gerichte (Gerichtshof erster Instanz, Oberlandesgericht) vorzulegen, das die Gebühr in einem Senate von drei Richtern zu bestimmen hat. Der Beschluß dieses Gerichtes ist unanfechtbar.
-
 ## Art. 11 § 1
 <!-- {"label":"Art. 11 § 1","id":"NOR12002214","since":"1929-07-31"} -->
 
