@@ -1672,7 +1672,7 @@ Artikel 150. (1) Der Übergang zu der durch dieses Gesetz eingeführten bundesst
 (2) Gesetze, die erst einer neuen Fassung bundesverfassungsgesetzlicher Bestimmungen entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesverfassungsgesetzes an erlassen werden. Sie dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen in Kraft treten, soweit sie nicht lediglich Maßnahmen vorsehen, die für ihre mit dem Inkrafttreten der neuen bundesverfassungsgesetzlichen Bestimmungen beginnende Vollziehung erforderlich sind.
 
 ## Art. 151
-<!-- {"label":"Art. 151","id":"NOR12017368","since":"1999-01-09","amended_by":"BGBl. I Nr. 8/1999"} -->
+<!-- {"label":"Art. 151","id":"NOR12017600","since":"1999-08-14","amended_by":"BGBl. I Nr. 148/1999"} -->
 
 Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Jänner 1992 in Kraft. Am 1.Jänner 1992 vorhandene Wachkörper bleiben in ihrem Bestand unberührt; diese Bestimmung tritt mit 1.Jänner 1992 in Kraft.
 (2) Die Art.10 Abs.1 Z7, 52a, 78a bis 78c, Art.102 Abs.2, die Bezeichnungsänderungen im dritten Hauptstück und in Art.102 in der Fassung des Bundesverfassungsgesetzes BGBl. Nr.565/1991 treten mit 1.Mai 1993 in Kraft.
@@ -1709,7 +1709,8 @@ Artikel151. (1) Die Art.78d und 118 Abs.8 in der Fassung des Bundesverfassungsge
 - 2. die Wortfolge „Gesetz vom 8.Mai 1919, St. G. Bl. Nr.257, über das Staatswappen und das Staatssiegel der Republik Deutschösterreich mit den durch die Artikel2, 5 und 6 des Gesetzes vom 21.Oktober 1919, St. G. Bl. Nr.484, bewirkten Änderungen;“ mit Ablauf des 31.Juli 1981.
 (21) Die Wortfolge „oder durch die Ausübung unmittelbarer Befehls- und Zwangsgewalt“ im Art.144 Abs.3 tritt mit Ablauf des 31.Dezember 1990 außer Kraft.
 (22) Die Art.10 Abs.1 Z14, Art.15 Abs.3 und 4, 18 Abs.5, 21, 37 Abs.2, 51b Abs.6, 52b Abs.1, 60 Abs.2, 78d Abs.2, Art.102 Abs.1, die neue Absatzbezeichnung des Art.102 Abs.6 und die Art.118 Abs.8, 118a und 125 Abs.3 in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.8/1999 treten mit 1.Jänner 1999 in Kraft. Art.102 Abs.5 tritt mit Ablauf des 31.Dezember 1998 außer Kraft.
---------------------------------------------------------------------
+(23) Die Art.30 Abs.3 erster Satz, 127c, 129c Abs.4, 147 Abs.2 vierter und fünfter Satz und Art.147 Abs.6 erster Satz in der Fassung des Bundesverfassungsgesetzes BGBl.I Nr.148/1999 treten mit 1.August 1999 in Kraft.
+---------------------------------------------------------------------
 *1) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 152
