@@ -25,11 +25,12 @@ language_status: "official"
 (3) Als entwicklungsfähige Zellen sind befruchtete Eizellen und daraus entwickelte Zellen anzusehen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12036049","since":"1992-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40059099","since":"2004-12-31","amended_by":"BGBl. I Nr. 163/2004"} -->
 
 **Zulässigkeit**
 § 2. (1) Eine medizinisch unterstützte Fortpflanzung ist nur in einer Ehe oder eheähnlichen Lebensgemeinschaft zulässig.
-(2) Sie ist ferner nur zulässig, wenn nach dem Stand der Wissenschaft und Erfahrung alle anderen möglichen und zumutbaren Behandlungen zur Herbeiführung einer Schwangerschaft durch Geschlechtsverkehr erfolglos gewesen oder aussichtslos sind.
+(2) Sie ist ferner nur zulässig, wenn nach dem Stand der Wissenschaft und Erfahrung alle anderen möglichen und zumutbaren Behandlungen zur Herbeiführung einer Schwangerschaft durch Geschlechtsverkehr erfolglos gewesen oder aussichtslos sind oder ein Geschlechtsverkehr zur Herbeiführung einer Schwangerschaft den Ehegatten oder Lebensgefährten wegen der ernsten Gefahr der Übertragung einer schweren Infektionskrankheit auf Dauer nicht zumutbar ist.
+(3) Samen, Eizellen, Hoden- oder Eierstockgewebe dürfen auch für eine künftige medizinisch unterstützte Fortpflanzung entnommen und aufbewahrt werden, wenn ein körperliches Leiden oder dessen dem Stand der Wissenschaft entsprechende Behandlung eine ernste Gefahr bewirkt, dass eine Schwangerschaft nicht mehr durch Geschlechtsverkehr herbeigeführt werden kann.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12036050","since":"1992-07-01"} -->
@@ -53,11 +54,11 @@ language_status: "official"
 (3) Der Landeshauptmann hat die Zulassung zu widerrufen, wenn deren Voraussetzungen nicht mehr gegeben sind. Er hat ferner die Zulassung zu widerrufen bzw. die Anwendung der Methode nach § 1 Abs. 2 Z 1 mit dem Samen des Ehegatten oder Lebensgefährten zu untersagen, wenn die Bestimmungen dieses Bundesgesetzes schwerwiegend oder trotz Ermahnung wiederholt verletzt worden sind.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12036053","since":"1992-07-01"} -->
+<!-- {"label":"§ 6","id":"NOR40059100","since":"2004-12-31","amended_by":"BGBl. I Nr. 163/2004"} -->
 
 **Freiwilligkeit der Mitwirkung**
 **Benachteiligungsverbot**
-§ 6. (1) Kein Arzt ist verpflichtet, eine medizinisch unterstützte Fortpflanzung durchzuführen oder an ihr mitzuwirken. Dies gilt auch für im Krankenpflegefachdienst, in medizinisch-technischen Diensten oder in Sanitätshilfsdiensten tätige Personen.
+§ 6. (1) Kein Arzt ist verpflichtet, eine medizinisch unterstützte Fortpflanzung durchzuführen oder an ihr mitzuwirken. Dies gilt auch für im gehobenen Dienst für Gesundheits- und Krankenpflege, in medizinisch-technischen Diensten oder in Sanitätshilfsdiensten tätige Personen.
 (2) Niemand darf wegen der Durchführung einer den Bestimmungen dieses Bundesgesetzes entsprechenden medizinisch unterstützten Fortpflanzung, der Mitwirkung daran oder wegen der Weigerung, eine solche medizinisch unterstützte Fortpflanzung durchzuführen oder daran mitzuwirken, in welcher Art immer benachteiligt werden.
 
 ## § 7
@@ -69,7 +70,7 @@ language_status: "official"
 (3) Einer medizinisch unterstützten Fortpflanzung hat bei Lebensgefährten in jedem Fall, bei Ehegatten nur, wenn der Samen eines Dritten verwendet wird, eine eingehende Beratung durch ein Gericht oder einen Notar über die rechtlichen Folgen der Zustimmung (§ 8) voranzugehen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12036055","since":"1992-07-01"} -->
+<!-- {"label":"§ 8","id":"NOR40059101","since":"2004-12-31","amended_by":"BGBl. I Nr. 163/2004"} -->
 
 **Zustimmung**
 § 8. (1) Eine medizinisch unterstützte Fortpflanzung darf bei Ehegatten nur mit deren schriftlicher Zustimmung durchgeführt werden; bei Lebensgefährten muß die Zustimmung in Form eines gerichtlichen Protokolls oder eines Notariatsakts erteilt werden. Bei Verwendung von Samen eines Dritten bedarf die Zustimmung zu dieser Methode stets eines gerichtlichen Protokolls oder eines Notariatsakts.
@@ -80,6 +81,7 @@ language_status: "official"
 - 3. Vor- und Familiennamen, gegebenenfalls auch Geschlechtsnamen, Geburtstag und -ort, Staatsangehörigkeit und Wohnort der Frau und ihres Ehemannes oder Lebensgefährten sowie
 - 4. den Zeitraum, in dem die medizinisch unterstützte Fortpflanzung durchgeführt werden darf.
 (4) Die Zustimmung kann dem Arzt gegenüber von der Frau und vom Mann bis zur Einbringung von Samen oder Eizellen in den Körper der Frau widerrufen werden; bei der Vereinigung von Eizellen mit Samenzellen außerhalb des Körpers einer Frau kann die Zustimmung von der Frau bis zur Einbringung der entwicklungsfähigen Zellen in ihren Körper, vom Mann jedoch nur bis zur Vereinigung der Eizellen mit Samenzellen widerrufen werden. Der Widerruf bedarf keiner bestimmten Form; der Arzt hat den Widerruf schriftlich festzuhalten und hierüber auf Verlangen eine Bestätigung auszustellen.
+(5) Die Zustimmung beider Ehegatten oder Lebensgefährten darf zum Zeitpunkt der Einbringung von Samen, Eizellen oder entwicklungsfähigen Zellen in den Körper der Frau nicht älter als ein Jahr sein.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12036056","since":"1992-07-01"} -->
@@ -132,11 +134,11 @@ language_status: "official"
 § 16. Die Zurverfügungstellung von Samen für eine medizinisch unterstützte Fortpflanzung darf nicht Gegenstand eines entgeltlichen Rechtsgeschäfts sein.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12036064","since":"1992-07-01"} -->
+<!-- {"label":"§ 17","id":"NOR40059102","since":"2004-12-31","amended_by":"BGBl. I Nr. 163/2004"} -->
 
 **Aufbewahrung**
-§ 17. (1) Samen und Eizellen, die für eine medizinisch unterstützte Fortpflanzung verwendet werden sollen, sowie entwicklungsfähige Zellen dürfen höchstens ein Jahr aufbewahrt werden. Die Aufbewahrung hat dem jeweiligen Stand der Wissenschaft und Technik zu entsprechen.
-(2) Entwicklungsfähige Zellen dürfen weder den Personen, von denen sie stammen, noch anderen Personen oder Einrichtungen überlassen werden. Gleiches gilt für Samen oder Eizellen, die für eine medizinisch unterstützte Fortpflanzung verwendet werden sollen oder verwendet werden sollten.
+§ 17. (1) Samen, Eizellen sowie Hoden- und Eierstockgewebe dürfen nur in einer nach § 5 Abs. 2 zugelassenen Krankenanstalt, Samen auch durch einen Facharzt für Frauenheilkunde und Geburtshilfe, der eine Meldung gemäß § 5 Abs. 1 erstattet hat, entnommen und bis auf Widerruf oder bis zum Tod der Person, von der sie stammen, aufbewahrt werden. Entwicklungsfähige Zellen dürfen nur bis auf Widerruf der Frau, von der die Eizellen stammen, oder bis zum Tod eines der Ehegatten oder Lebensgefährten, höchstens jedoch zehn Jahre in einer nach § 5 Abs. 2 zugelassenen Krankenanstalt aufbewahrt werden. Die Aufbewahrung hat dem jeweiligen Stand der Wissenschaft und Technik zu entsprechen.
+(2) Samen, Eizellen, Hoden- und Eierstockgewebe, die für eine medizinisch unterstützte Fortpflanzung verwendet werden sollen oder verwendet werden sollten, sowie entwicklungsfähige Zellen dürfen nur einer nach § 5 Abs. 2 zugelassenen Krankenanstalt, Samen auch einem zur selbstständigen Berufsausübung berechtigten Facharzt für Frauenheilkunde und Geburtshilfe, der eine Meldung nach § 5 Abs. 1 erstattet hat, überlassen werden. Die Überlassung von Samen, Eizellen, Hoden- und Eierstockgewebe ist nur mit schriftlicher Zustimmung der Person, von der sie stammen, und die Überlassung entwicklungsfähiger Zellen nur mit schriftlicher Zustimmung beider Ehegatten oder Lebensgefährten zulässig. § 3 bleibt unberührt.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12036065","since":"1992-07-01"} -->
@@ -225,7 +227,7 @@ begeht eine Verwaltungsübertretung.
 (4) Für die Untersuchung und Bestrafung von Verwaltungsübertretungen nach den vorstehenden Bestimmungen ist in erster Instanz der Landeshauptmann zuständig.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12036076","since":"1992-07-01"} -->
+<!-- {"label":"Art. 5","id":"NOR40059103","since":"2004-12-31","amended_by":"BGBl. I Nr. 163/2004"} -->
 
 **Artikel V**
 **Schluß- und Übergangsbestimmungen**
@@ -236,7 +238,7 @@ begeht eine Verwaltungsübertretung.
 (5) § 137b und § 155 ABGB, soweit dieser die Zeugung durch den Ehemann oder die Durchführung einer medizinisch unterstützten Fortpflanzung mit dem Samen des Ehemanns betrifft, sowie § 163 Abs. 1 zweiter Satz und Abs. 4 ABGB jeweils in der Fassung dieses Bundesgesetzes gelten auch für Kinder, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits geboren sind.
 (6) Hat der Ehemann der Mutter vor dem Inkrafttreten dieses Bundesgesetzes einer medizinisch unterstützten Fortpflanzung mit dem Samen eines Dritten zugestimmt, so kann die Ehelichkeit des mit dem Samen des Dritten gezeugten Kindes nicht bestritten werden.
 (7) In vor dem Inkrafttreten dieses Bundesgesetzes anhängig gemachten Verfahren sind die bisher geltenden Vorschriften weiter anzuwenden.
-(8) Mit der Vollziehung dieses Bundesgesetzes sind die Bundesminister für Justiz sowie für Gesundheit, Sport und Konsumentenschutz betraut.
+(8) Mit der Vollziehung dieses Bundesgesetzes sind die Bundesministerin für Justiz und die Bundesministerin für Gesundheit und Frauen betraut.
 
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR40021427","since":"2002-01-01"} -->
