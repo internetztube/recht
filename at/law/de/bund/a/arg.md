@@ -100,6 +100,11 @@ Feiertagsruhe
 (6) Ist für die Normalarbeitszeit (§ 3 Arbeitszeitgesetz) an Feiertagen Zeitausgleich vereinbart, so muß dieser mindestens einen Kalendertag oder 36 Stunden umfassen.
 (7) Fällt ein Feiertag auf einen Sonntag, so sind die §§ 3 bis 5 anzuwenden.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR12099995","since":"1990-11-30"} -->
+
+§ 7a. Bei Vorliegen einer Verordnung des Landeshauptmannes gemäß § 3a des Sonn- und Feiertags-Betriebszeitengesetzes, BGBl. Nr. 129/1984, für das Offenhalten der Verkaufsstellen (§ 1 Abs. 1 bis 3 Öffnungszeitengesetz, BGBl. Nr. 156/1958, zuletzt geändert durch BGBl. Nr. 633a/1989) und eines Kollektivvertrages kann durch diesen an einem auf einen Samstag fallenden 8. Dezember die Beschäftigung von Arbeitnehmern zugelassen werden.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12099996","since":"1984-07-01"} -->
 
