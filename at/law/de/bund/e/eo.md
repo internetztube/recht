@@ -548,12 +548,18 @@ Mutwillensstrafe
 (2) Alle für eine beantragte richterliche Entscheidung oder Verfügung wesentlichen Umstände sind von dem Antragsteller zu beweisen. Ausgenommen den Antrag auf Bewilligung der Execution, kann das Gericht auch vor Beschlussfassungen, für die es das Gesetz nicht verlangt, behufs Feststellung der erheblichen Thatsachen die mündliche oder schriftliche Einvernehmung einer oder beider Parteien oder sonstiger Betheiligter anordnen und diese zur Beibringung der nöthigen Urkunden und anderen Beweise auffordern.
 (3) Das Gericht kann jedoch die ihm nöthig scheinenden Aufklärungen auch ohne Vermittlung der Parteien oder sonstigen Betheiligten einholen und zu diesem Zwecke von amtswegen alle hiezu geeigneten Erhebungen pflegen und nach Maßgabe der Vorschriften der Civilprocessordnung die erforderlichen Bescheinigungen oder Beweisaufnahmen anordnen.
 
-## § 56
-<!-- {"label":"§ 56","id":"NOR12020979","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+## § 55a
+<!-- {"label":"§ 55a","id":"NOR40009493","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 56.
+Berücksichtigung des Grundbuchsstands
+§ 55a. Ist für eine Entscheidung des Gerichts die Kenntnis des Grundbuchsstands von Bedeutung, so hat es diesen von Amts wegen zu erheben. Bei unverbücherten Liegenschaften und Superädifikaten ist in die Liegenschafts- und Bauverkehrskartei Einsicht zu nehmen.
+
+## § 56
+<!-- {"label":"§ 56","id":"NOR40009494","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+
+**§. 56.**
 (1) Wird nach den Vorschriften dieses Gesetzes eine mündliche Verhandlung anberaumt oder vom Gerichte die Einvernehmung von Parteien oder sonstigen Betheiligten angeordnet, so steht das Nichterscheinen der zur Verhandlung oder zur Einvernehmung gehörig geladenen Personen der Aufnahme und Fortsetzung der Verhandlung und der gerichtlichen Beschlussfassung nicht entgegen.
-(2) Wenn der Verhandlung oder Einvernehmung ein Antrag zugrunde liegt, so sind, falls das Gesetz nichts anderes bestimmt, diejenigen Personen, welche trotz gehöriger Ladung nicht erscheinen, als diesem Antrage zustimmend zu behandeln. Der wesentliche Inhalt des Antrages und die mit dem Nichterscheinen verbundenen Rechtsfolgen sind in der Ladung anzugeben.
+(2) Wenn der Verhandlung oder Einvernehmung ein Antrag einer Partei oder ein von Amts wegen in Aussicht genommenes Vorgehen des Gerichts zugrunde liegt, so sind, falls das Gesetz nichts anderes bestimmt, diejenigen Personen, die trotz gehöriger Ladung nicht erscheinen, als diesem Antrag oder diesem Vorgehen zustimmend zu behandeln. Der wesentliche Inhalt des Antrags oder des von Amts wegen in Aussicht genommenen Vorgehens und die mit dem Nichterscheinen verbundenen Rechtsfolgen sind in der Ladung anzugeben.
 (3) Die vorstehenden Bestimmungen gelten auch für die Versäumung von Fristen, die für schriftliche Erklärungen oder Äußerungen der Parteien oder sonstigen Betheiligten gegeben werden.
 
 ## § 57
@@ -668,15 +674,19 @@ Ersuchen an eine Behörde.
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 519/1995)
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12020994","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 71","id":"NOR40009495","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Bekanntmachung durch Edict.
-§. 71.
-(1) In allen Fällen, in welchen die Verständigung durch Edict zu geschehen hat, ist das vom Gerichte auszufertigende Edict an der Gerichtstafel anzuschlagen und durch ein- oder mehrmalige Einschaltung in die zu amtlichen Kundmachungen im Lande bestimmte Zeitung zu veröffentlichen.
-(2) Nach Ermessen des Gerichtes kann jedoch von amtswegen oder auf Antrag verfügt werden, dass:
-- 1. das Edict auch noch in anderen inländischen oder in ausländischen Zeitungen veröffentlicht werde,
-- 2. oder namentlich bei geringerem Werte der Executionsobjecte, die Verlautbarung durch die Zeitung ganz unterbleibe und an deren statt die Verlautbarung durch das Amtsblatt des Bezirkes oder durch Anheftung an die für öffentliche Kundmachungen bestimmte Stelle derjenigen Ortsgemeinde zu erfolgen habe, in deren Gebiete die in Execution gezogenen Gegenstände sich befinden oder die Execution geführt wird, oder dass die Verlautbarung in dieser Gemeinde in sonst ortsüblicher Weise geschehe.
-(3) Die Parteien und sonstige Betheiligte können verlangen, dass mit der vom Gerichte angeordneten Bekanntmachung auf ihre Kosten auch andere der im ersten und zweiten Absatze angegebenen Verlautbarungsarten verbunden werden.
+**Öffentliche Bekanntmachung, Ediktsdatei**
+§ 71. (1) Die öffentliche Bekanntmachung erfolgt durch Aufnahme in die Ediktsdatei.
+(2) Bei Versteigerungsedikten kann das Gericht jedoch von Amts wegen oder auf Antrag verfügen, dass das Edikt auch in Zeitungen veröffentlicht oder sonst bekannt gemacht wird, wenn dadurch offenkundig mehr Kaufinteressenten angesprochen werden. Die Parteien und sonstige Beteiligte können verlangen, dass mit der vom Gericht angeordneten Bekanntmachung auf ihre Kosten weitere entgeltliche Bekanntmachungen verbunden werden.
+
+## § 71a
+<!-- {"label":"§ 71a","id":"NOR40009496","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+
+Löschen der Daten der Ediktsdatei
+§ 71a. (1) Tagsatzungen, Termine und für Anträge eingeräumte Fristen sind nach dem dort vorgesehenen Termin bzw. dem Fristende zu löschen.
+(2) Soweit nichts anderes bestimmt ist, sind die Bestellungen von Kuratoren zu löschen, sobald der Kurator rechtskräftig seines Amtes enthoben wurde oder die Kuratel sonst erloschen ist.
+(3) Die übrigen Daten sind zu löschen, wenn seit der Aufnahme in die Ediktsdatei ein Monat vergangen ist.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR12020995","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -713,11 +723,17 @@ Kosten der Execution.
 (3) Bei der Exekution auf bewegliche körperliche Sachen sind die nach Bewilligung der Exekution entstandenen Kosten erst nach Bericht des Vollstreckungsorgans zu bestimmen.
 (4) Beschlüsse, mit denen die Exekutionskosten bestimmt werden, sind ab deren Erlassung vollstreckbar.
 
-## § 75
-<!-- {"label":"§ 75","id":"NOR12038099","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+## § 74a
+<!-- {"label":"§ 74a","id":"NOR40009497","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 75.
-Wenn ein Executionsverfahren aus einem der in den §§ 35, 36 und 39 Abs. 1 Z 1, 9 und 10 sowie § 54e angeführten Gründe eingestellt wird oder dessen Einstellung aus anderen, dem betreibenden Gläubiger bei Stellung des Antrages auf Executionsbewilligung oder bei Beginn des Executionsvollzuges schon bekannten Gründen erfolgen musste, so hat der betreibende Gläubiger auf Ersatz der gesammten bis zur Einstellung aufgelaufenen Executionskosten keinen Anspruch.
+**Barauslagen**
+§ 74a. Der betreibende Gläubiger, der einen Antrag im elektronischen Rechtsverkehr einbringt, braucht Barauslagen, wenn sie den Betrag von 30 Euro nicht übersteigen, nur auf Aufforderung des Gerichts zu belegen. Diese Aufforderung ist bei Bedenken gegen die Richtigkeit der verzeichneten Barauslagen oder auf Verlangen des Verpflichteten zu erlassen. § 54b Abs. 2 Z 3 und §§ 54c ff sind sinngemäß anzuwenden, wobei der Verpflichtete im Einspruch nur geltend machen kann, dass die vom betreibenden Gläubiger verzeichneten Barauslagen diesem nicht oder nicht in der geltend gemachten Höhe entstanden sind.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR40009498","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+
+**§. 75.**
+Wenn ein Executionsverfahren aus einem der in den §§ 35, 36 und 39 Abs. 1 Z 1, 9 und 10 sowie § 54e angeführten Gründe eingestellt wird oder dessen Einstellung aus anderen, dem betreibenden Gläubiger bei Stellung des Antrages auf Executionsbewilligung oder bei Beginn des Executionsvollzuges schon bekannten Gründen erfolgen musste, so hat der betreibende Gläubiger auf Ersatz der gesammten bis zur Einstellung aufgelaufenen Executionskosten keinen Anspruch. Dies gilt nicht, wenn die Exekution eingestellt wird, weil dem Verpflichteten im Titelverfahren die Wiedereinsetzung in den vorigen Stand bewilligt wurde.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR12020999","since":"1898-01-01"} -->
@@ -779,15 +795,16 @@ Zuständigkeit
 (2) Soweit nicht in diesem Titel etwas anderes bestimmt ist, sind die Bestimmungen über die Exekution inländischer Akte und Urkunden sinngemäß anzuwenden.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12038105","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 84","id":"NOR40009500","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Rekurs und Widerspruch
-§ 84. (1) Wenn dem Antrag stattgegeben wird, ohne daß die in §§ 79 bis 81 angeführten gesetzlichen Bedingungen vorhanden sind, kann der Antragsgegner gegen die Vollstreckbarerklärung neben Rekurs auch Widerspruch erheben.
-(2) Der Widerspruch ist innerhalb eines Monats bei dem Gericht zu erheben, das für die Vollstreckbarerklärung in erster Instanz zuständig ist. Befindet sich der Wohnsitz oder Sitz des Verpflichteten nicht im Inland, so beträgt die Frist zwei Monate.
-(3) Über den Widerspruch ist nach mündlicher Verhandlung durch Urteil zu entscheiden. Auf das Verfahren sind die Bestimmungen über das Verfahren vor den Bezirksgerichten (§§ 431ff. ZPO) anzuwenden.
-(4) Für das Verfahren über einen Rekurs gegen einen Beschluß über einen Antrag auf Vollstreckbarerklärung ist § 521a ZPO sinngemäß anzuwenden.
-(5) Ist der ausländische Exekutionstitel nach den Rechtsvorschriften des Ursprungsstaates noch nicht rechtskräftig, so kann das Gericht, das über einen Rekurs oder Widerspruch des Antragsgegners zu entscheiden hat, auf dessen Antrag das Verfahren zur Vollstreckbarerklärung bis zum Eintritt der Rechtskraft des ausländischen Exekutionstitels unterbrechen. Das Gericht kann außerdem die Vornahme selbst der nach § 84a Abs. 2 bereits zulässigen Exekutionshandlungen davon abhängig machen, daß der betreibende Gläubiger eine vom Gericht nach freiem Ermessen zu bestimmende Sicherheit für den dem Verpflichteten durch die Exekutionshandlungen drohenden Schaden leistet. Vor Nachweis des gerichtlichen Erlags der zu leistenden Sicherheit darf mit dem Vollzug der Exekutionshandlungen nicht begonnen werden.
-(6) Gegen die Entscheidung über einen wegen der Erteilung oder Versagung der Vollstreckbarerklärung erhobenen Rekurs ist ein weiterer Rekurs nicht deshalb unzulässig, weil das Gericht zweiter Instanz die angefochtene erstgerichtliche Entscheidung zur Gänze bestätigt hat.
+**Rekurs**
+§ 84. (1) Im Verfahren über einen Rekurs gegen einen Beschluss über den Antrag auf Vollstreckbarerklärung ist § 521a ZPO mit der Maßgabe sinngemäß anzuwenden, dass die Fristen für Rekurs und Rekursbeantwortung jeweils einen Monat betragen.
+(2) Wird dem Antrag auf Vollstreckbarerklärung ganz oder teilweise stattgegeben, so gilt für den Rekurs des Antragsgegners an das Gericht zweiter Instanz Folgendes:
+- 1. Befindet sich der Wohnsitz oder Sitz des Antragsgegners nicht im Inland und stellt der Rekurs dessen erste Möglichkeit dar, sich am Verfahren zu beteiligen, so beträgt die Frist für den Rekurs zwei Monate. Die Frist für die Rekursbeantwortung beträgt auch in diesem Fall einen Monat.
+- 2. Im Rekurs gegen die Vollstreckbarerklärung können Gründe für deren Versagung auch dann geltend gemacht werden, wenn sie in erster Instanz nicht aktenkundig waren. Der Antragsgegner ist dabei zur gleichzeitigen Geltendmachung aller nicht aktenkundigen Versagungsgründe bei sonstigem Ausschluss verpflichtet.
+(3) Wird der Antrag auf Vollstreckbarerklärung ganz oder teilweise abgewiesen und erhebt der Antragsteller dagegen Rekurs, so ist auf die Rekursbeantwortung des Antragsgegners Abs. 2 Z 1 erster Satz und Z 2 entsprechend anzuwenden.
+(4) Gegen die Entscheidung über einen wegen der Erteilung oder Versagung der Vollstreckbarerklärung erhobenen Rekurs ist ein weiterer Rekurs nicht deshalb unzulässig, weil das Gericht zweiter Instanz die angefochtene erstinstanzliche Entscheidung zur Gänze bestätigt hat.
+(5) Ist der ausländische Exekutionstitel nach den Rechtsvorschriften des Ursprungsstaates noch nicht rechtskräftig, so kann das mit einem Rekurs gegen die Entscheidung über den Antrag auf Vollstreckbarerklärung befasste Gericht auf Antrag des Antragsgegners das Verfahren zur Vollstreckbarerklärung bis zum Eintritt der Rechtskraft des ausländischen Exekutionstitels unterbrechen, wobei es dem Antragsgegner eine angemessene Frist für das Einlegen eines Rechtsmittels im Ursprungsstaat setzen kann. Das Gericht kann außerdem die Vornahme bereits zulässiger Exekutionshandlungen davon abhängig machen, dass der betreibende Gläubiger eine vom Gericht nach freiem Ermessen zu bestimmende Sicherheit für den dem Verpflichteten drohenden Schaden leistet.
 
 ## § 84a
 <!-- {"label":"§ 84a","id":"NOR12038106","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
@@ -820,9 +837,9 @@ Rekurs und Widerspruch
 so sind die vorstehenden Bestimmungen sinngemäß anzuwenden.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR12038110","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 86","id":"NOR40009501","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§ 86. Die vorstehenden Bestimmungen sind nicht anzuwenden, wenn in Staatsverträgen oder Verordnungen über die Voraussetzungen der Vollstreckbarerklärung oder Anerkennung ausländischer Akte und Urkunden abweichende Anordnungen enthalten sind.
+§ 86. Die vorstehenden Bestimmungen sind nicht anzuwenden, soweit nach Völkerrecht oder in Rechtsakten der Europäischen Union anderes bestimmt ist.
 
 ## § 86a
 <!-- {"label":"§ 86a","id":"NOR12038111","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
@@ -1214,722 +1231,679 @@ Gegen die in den §§. 99 und 100 bezeichneten Beschlüsse, sowie gegen die Besc
 findet ein Recurs nicht statt.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR12021056","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 133","id":"NOR40009502","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 **Dritte Abtheilung.**
 **Zwangsversteigerung.**
-**Einleitung.**
-**§. 133.**
-(1) Dem Antrage auf Bewilligung der Zwangsversteigerung müssen beiliegen:
-- 1. eine urkundliche Bescheinigung, dass die Liegenschaft, deren Versteigerung begehrt wird, im Eigenthume des Verpflichteten oder, falls die Liegenschaft in ein öffentliches Buch nicht eingetragen ist, im Besitze oder Mitbesitze des Verpflichteten steht;
-- 2. eine urkundliche Bescheinigung über die an der Liegenschaft bestehenden dinglichen Rechte und Lasten und die bücherlich eingetragenen Bestand-, Wiederkaufs- und Vorkaufsrechte.
-(2) Bei Liegenschaften, welche in einem öffentlichen Buche eingetragen sind, werden diese Bescheinigungen durch Vorlage eines mit dem Ausfertigungsdatum versehenen amtlichen Auszuges des öffentlichen Buches erbracht, aus dem der letzte Buchstand zu ersehen ist. Bei anderen Liegenschaften kann der Anforderung des Abs. 1 Z 2 durch Vorlage amtlich beglaubigter Abschriften aller pfandweisen Beschreibungen der fraglichen Liegenschaft und, wo ein Verfachbuch geführt wird, durch Vorlage eines mit dem Ausfertigungsdatum versehenen und den letzten Stand der Belastungen ergebenden Hypothekencertificates genügt werden.
-(3) Wenn der betreibende Gläubiger bei Liegenschaften, die in einem öffentlichen Buche nicht eingetragen sind, eine urkundliche Bescheinigung über den Besitz des Verpflichteten sich nicht zu verschaffen vermochte, hat der Entscheidung über den Versteigerungsantrag auf Begehren des Gläubigers eine Einvernehmung des Verpflichteten über die Frage des Liegenschaftsbesitzes vorauszugehen.
-(4) Von der Bewilligung der Versteigerung sind nebst dem betreibenden Gläubiger und dem Verpflichteten alle Personen zu verständigen, für welche nach den dem Gerichte vorgelegten Ausweisen auf der Liegenschaft ein Wiederkaufsrecht einverleibt ist oder pfandrechtlich sichergestellte Forderungen haften. Den Wiederkaufsberechtigten ist hiebei mitzutheilen, dass sie ihr Recht bei sonstigem Ausschlusse innerhalb eines Monates nach Zustellung dieser Verständigung auszuüben haben.
+**Exekutionsantrag**
+§ 133. (1) Zu Gunsten einer vollstreckbaren Geldforderung kann auf Antrag des betreibenden Gläubigers die Zwangsversteigerung einer Liegenschaft, eines Superädifikats oder eines Baurechts des Verpflichteten bewilligt werden.
+(2) Ist dem Antrag ein Verzeichnis der Personen, denen an der Liegenschaft oder dem Superädifikat dingliche Rechte zustehen oder zu deren Gunsten Bestand-, Wiederkaufs- und Vorkaufsrechte eingetragen sind, und ihrer Adressen nicht angeschlossen, so ist der Exekutionsantrag aus diesem Grund nicht abzuweisen. Das Gericht kann den betreibenden Gläubiger auffordern, binnen einer festzusetzenden Frist ein solches Verzeichnis vorzulegen.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR12021057","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 134","id":"NOR40009503","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-**§. 134.**
-(1) Bei Liegenschaften, die in einem öffentlichen Buche nicht eingetragen sind, hat das Executionsgericht, sobald es die Versteigerung bewilligt oder um den Vollzug einer bewilligten Versteigerung ersucht wird, die pfandweise Beschreibung der Liegenschaft (§§. 90 ff.) zu Gunsten der vollstreckbaren Forderung des betreibenden Gläubigers von amtswegen anzuordnen. Die bewilligte Versteigerung ist in dem Protokolle über die Vornahme der pfandweisen Beschreibung anzumerken.
-(2) Bei den in einem öffentlichen Buche eingetragenen Liegenschaften hat das Gericht, das die Versteigerung bewilligt, das Gericht, bei welchem sich die Einlage über die Liegenschaft befindet, von amtswegen zu ersuchen, die Bewilligung der Versteigerung bei der betreffenden Liegenschaft bücherlich anzumerken (Anmerkung der Einleitung des Versteigerungsverfahrens), wenn es aber selbst Buchbehörde ist, diese Anmerkung von amtswegen anzuordnen. In der Anmerkung ist der Name des betreibenden Gläubigers und die vollstreckbare Forderung anzugeben.
-(3) Wenn das Versteigerungsverfahren nach dem Stande des öffentlichen Buches undurchführbar ist, hat das Executionsgericht nach den Vorschriften des §. 101 vorzugehen.
+Superädifikat
+§ 134. Bei einem Superädifikat, für das bei Gericht keine Urkunden nach § 1 UHG hinterlegt oder eingereiht sind, hat der Gläubiger das Eigentum oder den Besitz des Verpflichteten zu behaupten und durch Urkunden glaubhaft zu machen. Fehlt die urkundliche Bescheinigung, so haben der Exekutionsbewilligung Erhebungen des Gerichtsvollziehers und eine Einvernahme des Verpflichteten über die Frage des Eigentums oder des Besitzes voranzugehen. Nach Bewilligung der Exekution hat das Exekutionsgericht von Amts wegen die pfandweise Beschreibung des Superädifikats (§§ 90 ff) zu Gunsten der vollstreckbaren Forderung des betreibenden Gläubigers anzuordnen.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR12021058","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+<!-- {"label":"§ 135","id":"NOR40009504","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 135.
-Die Anmerkung der Einleitung des Versteigerungsverfahrens hat die Folge, dass die bewilligte Versteigerung gegen jeden späteren Erwerber der Liegenschaft durchgeführt werden kann, und dass der Gläubiger zu dessen Gunsten die Anmerkung erfolgt, in Bezug auf die Befriedigung seiner vollstreckbaren Forderung sammt Nebengebüren aus dem Versteigerungserlöse allen Personen vorgeht, welche erst später bücherliche Rechte an der Liegenschaft erwerben oder die Versteigerung dieser Liegenschaft erwirken. Für die Priorität des Befriedigungsrechtes des betreibenden Gläubigers ist der Zeitpunkt maßgebend, in welchem das Ersuchen um den Vollzug der Anmerkung bei der Buchbehörde eingelangt ist, oder wenn die Buchbehörde selbst zur Bewilligung der Versteigerung berufen war, der Zeitpunkt der Anbringung des Versteigerungsantrages (§ 29 Allgemeines Grundbuchsgesetz 1955).
+**Betreibender Gläubiger mit Pfandrecht**
+§ 135. Ist für die hereinzubringende vollstreckbare Forderung schon ein Pfandrecht an der Liegenschaft des Verpflichteten rechtskräftig begründet, so bedarf es der Vorlage einer Ausfertigung des Exekutionstitels nicht; die Exekution ist im Rang dieses Pfandrechts zu bewilligen, wenn der betreibende Gläubiger dies beantragt und die Identität der Forderung nachweist.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR12021059","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 136","id":"NOR40009505","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-**§. 136.**
-(1) Sofern der Vollzug des Versteigerungsverfahrens in Ansehung mehrerer, in den Büchern verschiedener Gerichte eingetragenen Liegenschaften gemäß §§. 21 oder 22 einem dieser Gerichte ausschließlich übertragen wird, hat das zum Vollzuge des Versteigerungsverfahrens berufene Gericht den übrigen Gerichten, bei welchen das öffentliche Buch über einzelne der zu versteigernden Liegenschaften geführt wird, das Datum des bezüglichen ihm vorliegenden Buchauszuges bekannt zu geben.
-(2) Jedes dieser Gerichte hat sodann dem zum Vollzuge des Versteigerungsverfahrens berufenen Gerichte über die seit Ausfertigung des Buchauszuges neu eingetragenen Rechte und Lasten Mittheilung zu machen. Hiebei ist anzuzeigen, was aus den Acten über Wohnort und Wohnung der neu eingetragenen Berechtigten und über die Person ihrer Vertreter bekannt ist.
-(3) In gleicher Weise ist das zum Vollzuge des Versteigerungsverfahrens berufene Gericht von jeder weiteren Neueintragung zu benachrichtigen, bis von ihm entweder um Löschung der Anmerkung der Einleitung des Versteigerungsverfahrens oder um Anmerkung der vollzogenen Versteigerung ersucht wird.
-(4) Wenn das Versteigerungsverfahren nach dem Stande des öffentlichen Buches in Ansehung einzelner Liegenschaften undurchführbar ist, so ist dies dem zum Vollzuge des Versteigerungsverfahrens berufenen Gerichte mitzutheilen. Die Bestimmungen des §. 101 haben in diesem Falle mit Einschränkung auf die fraglichen Liegenschaften sinngemäße Anwendung zu finden.
+**Zustellungen**
+§ 136. (1) Die Bewilligung der Exekution ist dem betreibenden Gläubiger, dem Verpflichteten und allen Personen, für die auf der Liegenschaft ein Wiederkaufsrecht einverleibt ist, zuzustellen. Weicht die aus dem Grundbuch ersichtliche Adresse des Verpflichteten von der im Exekutionsantrag oder im Exekutionstitel angegebenen Adresse ab, so ist die Exekutionsbewilligung auch an die im Grundbuch angegebene Adresse zu übersenden.
+(2) Dem betreibenden Gläubiger ist zugleich der Erlag eines Kostenvorschusses binnen einer mindestens vierwöchigen Frist aufzutragen. Den Wiederkaufsberechtigten ist mitzuteilen, dass sie ihr Recht bei sonstigem Ausschluss innerhalb eines Monats nach Zustellung dieser Verständigung auszuüben haben.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR12021060","since":"1898-01-01"} -->
+<!-- {"label":"§ 137","id":"NOR40009506","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 137.
-Die Vorschriften des §. 136 sind bei Versteigerung von Liegenschaften sinngemäß anzuwenden, die in einem öffentlichen Buche nicht eingetragen sind, sofern pfandweise Beschreibungen der zu versteigernden Liegenschaft nach den Bestimmungen dieses Gesetzes auch von einem anderen Gerichte als demjenigen vollzogen werden können, welches zur Vornahme der Versteigerung berufen ist.
+**Anmerkung**
+§ 137. (1) Das Bewilligungsgericht hat von Amts wegen anzuordnen, dass die Bewilligung der Zwangsversteigerung bei der betreffenden Liegenschaft unter Angabe des betreibenden Gläubigers und der betriebenen Forderung bücherlich angemerkt wird (Anmerkung der Einleitung des Versteigerungsverfahrens). Ist das Bewilligungsgericht nicht auch Grundbuchsgericht, so hat es dieses unter Anschluss der erforderlichen Anzahl von Ausfertigungen um die Anmerkung zu ersuchen. Wurde die Zwangsversteigerung zur Hereinbringung einer schon pfandrechtlich sichergestellten Forderung bewilligt, so ist in der Anmerkung darauf hinzuweisen.
+(2) Bei Superädifikaten ist die bewilligte Versteigerung im Protokoll über die Vornahme der pfandweisen Beschreibung anzumerken.
+(3) Wenn das Versteigerungsverfahren nach dem Grundbuchsstand undurchführbar ist, ist § 101 sinngemäß anzuwenden.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR12021061","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 138","id":"NOR40009507","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Bewilligung des Versteigerungsverfahrens
-durch das Executionsgericht.
-§. 138.
-(1) Gläubiger, für deren vollstreckbare Forderung schon ein Pfandrecht an einer Liegenschaft rechtskräftig begründet ist, können den Antrag auf Bewilligung der Zwangsversteigerung unmittelbar bei dem Executionsgerichte stellen. Der Vorlage einer Ausfertigung des Executionstitels bedarf es nicht.
-(2) Bei Liegenschaften, die in einem öffentlichen Buche nicht eingetragen sind, ist die bewilligte Versteigerung in dem Protokolle über die vorausgegangene pfandweise Beschreibung der Liegenschaft (§§. 90 ff.) anzumerken.
+Wirkung der Anmerkung
+§ 138. (1) Die Anmerkung der Einleitung des Versteigerungsverfahrens hat die Folge, dass die bewilligte Versteigerung gegen jeden späteren Erwerber der Liegenschaft durchgeführt werden kann und dass der Gläubiger, zu dessen Gunsten die Anmerkung erfolgt, in Bezug auf die Befriedigung seiner vollstreckbaren Forderung samt Nebengebühren aus dem Versteigerungserlös allen Personen vorgeht, welche erst später bücherliche Rechte an der Liegenschaft erwerben oder die Versteigerung dieser Liegenschaft erwirken. Für die Priorität des Befriedigungsrechts des betreibenden Gläubigers ist der Zeitpunkt maßgebend, in welchem das Ersuchen um den Vollzug der Anmerkung beim Buchgericht eingelangt ist, oder wenn das Buchgericht selbst zur Bewilligung der Versteigerung berufen war, der Zeitpunkt der Anbringung des Versteigerungsantrags (§ 29 GBG). Bei Superädifikaten entscheidet der Zeitpunkt der pfandweisen Beschreibung oder der Anmerkung der Versteigerungsbewilligung auf dem Protokoll über die vorausgegangene pfandweise Beschreibung. Ein Rangvorbehalt nach § 58 GBG bleibt unberücksichtigt, wenn bis zur Anmerkung der Einleitung des Versteigerungsverfahrens hievon kein Gebrauch gemacht wurde.
+(2) Ab dem Zeitpunkt der Anmerkung der Einleitung des Versteigerungsverfahrens sind Rechtshandlungen des Verpflichteten, die die in Exekution gezogene Liegenschaft oder das Superädifikat sowie deren Zubehör betreffen und die nicht zur ordentlichen Verwaltung gehören, den Gläubigern und dem Ersteher gegenüber unwirksam.
 
 ## § 139
-<!-- {"label":"§ 139","id":"NOR12021062","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 139","id":"NOR40009508","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-**Beitritt.**
-**§. 139.**
-(1) Nach bücherlicher Anmerkung der Einleitung des Versteigerungsverfahrens kann, solange letzteres im Gange ist, zu Gunsten weiterer vollstreckbarer Forderungen ein besonderes Versteigerungsverfahren hinsichtlich derselben Liegenschaft nicht mehr eingeleitet werden. Bei Liegenschaften, die in einem öffentlichen Buche nicht eingetragen sind, entscheidet der Zeitpunkt der pfandweisen Beschreibung oder der Anmerkung der Versteigerungsbewilligung auf dem Protokolle über die vorausgegangene pfandweise Beschreibung (§. 138 Absatz 2).
+Beitritt.
+§. 139.
+(1) Nach Anmerkung der Einleitung des Versteigerungsverfahrens kann, solange dieses im Gang ist, zu Gunsten weiterer vollstreckbarer Forderungen ein besonderes Versteigerungsverfahren hinsichtlich derselben Liegenschaft oder desselben Superädifikats nicht mehr eingeleitet werden.
 (2) Alle Gläubiger, welchen während der Anhängigkeit eines Versteigerungsverfahrens die Zwangsversteigerung derselben Liegenschaft bewilligt wird, treten damit dem bereits eingeleiteten Versteigerungsverfahren bei; sie müssen dieses in der Lage annehmen, in der es sich zur Zeit ihres Beitrittes befindet.
 (3) Von da an haben die beitretenden Gläubiger dieselben Rechte, als wenn das Verfahren auf ihren Antrag eingeleitet worden wäre.
-(4) Das Executionsgericht, das nach den im Absatz 1 bezeichneten Acten die Versteigerung der nämlichen Liegenschaft bewilligt oder um den Vollzug einer bewilligten Versteigerung ersucht wird, hat den Gläubiger, der den Versteigerungsantrag gestellt hat, zu verständigen, dass und welchen anhängigen Versteigerungsverfahren er beigetreten sei. Von jedem Beitritte hat das Executionsgericht außerdem den Verpflichteten, sowie diejenigen Gläubiger zu verständigen, auf deren Antrag das Versteigerungsverfahren eingeleitet wurde oder die schon früher beigetreten sind.
+(4) Das Executionsgericht, das nach den im Absatz 1 bezeichneten Acten die Versteigerung der nämlichen Liegenschaft bewilligt oder um den Vollzug einer bewilligten Versteigerung ersucht wird, hat den Gläubiger, der den Versteigerungsantrag gestellt hat, zu verständigen, dass und welchen anhängigen Versteigerungsverfahren er beigetreten sei. Von jedem Beitritt hat das Exekutionsgericht auch den Verpflichteten zu verständigen.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR12021063","since":"1992-07-01","amended_by":"BGBl. Nr. 150/1992"} -->
+<!-- {"label":"§ 140","id":"NOR40009509","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 Anordnung und Vorbereitung der Schätzung; Zubehör
 §. 140.
 (1) Das Executionsgericht hat die Schätzung der zu versteigernden Liegenschaft anzuordnen; die Schätzung soll nicht vor Ablauf von drei Wochen seit der Bewilligung der Versteigerung vorgenommen werden.
 (2) Das Exekutionsgericht hat von Amts wegen die für die Schätzung benötigten Unterlagen anderer Behörden, insbesondere über den Einheitswert und über den Grundsteuermeßbetrag, beizuschaffen. Die Behörden sind zur Überlassung derselben verpflichtet.
-(3) Zugleich mit der Schätzung ist das auf der Liegenschaft befindliche Zubehör derselben (§§ 294 bis 297a ABGB; § 169 Berggesetz 1975) zu Gunsten der vollstreckbaren Forderung des betreibenden Gläubigers zu beschreiben und zu schätzen. Für die Beschreibung des Liegenschaftszubehörs sind §§ 253, 254 Abs. 1 und § 257 sinngemäß anzuwenden.
+(3) Zugleich mit der Schätzung ist das auf der Liegenschaft befindliche Zubehör derselben (§§ 294 bis 297a ABGB; § 169 Berggesetz 1975) zu Gunsten der vollstreckbaren Forderung des betreibenden Gläubigers zu beschreiben und zu schätzen. Für die Beschreibung des Liegenschaftszubehörs sind §§ 253, 254 Abs. 2 und § 257 sinngemäß anzuwenden.
 
 ## § 141
-<!-- {"label":"§ 141","id":"NOR12021064","since":"1992-07-01","amended_by":"BGBl. Nr. 150/1992"} -->
+<!-- {"label":"§ 141","id":"NOR40009510","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 Vornahme der Schätzung
 § 141. (1) Die Schätzung ist nach dem Liegenschaftsbewertungsgesetz vorzunehmen, soweit im folgenden nicht anderes bestimmt wird. Der für die Schätzung maßgebliche Stichtag ist der Tag der Befundaufnahme.
-(2) Zur Befundaufnahme und Beschreibung der Liegenschaft ist ein Schätzungstermin durchzuführen. Zu diesem sind der Verplichtete, der betreibende Gläubiger sowie alle Personen zu laden, für die nach dem Inhalt der dem Gericht darüber vorliegenden Urkunden (Ausweise) auf der Liegenschaft dingliche Rechte und Lasten begründet sind. Mit der Leitung des Schätzungstermins ist ein Vollstreckungsorgan zu beauftragen.
-(3) Zur Schätzung ist ein beeideter Sachverständiger beizuziehen. Sind Grundstücke verschiedener Kulturgattung, Flächenwidmung oder Nutzung zu schätzen, so sind für die einzelnen Arten von Grundstücken besondere Sachverständige beizuziehen, wenn dies zur richtigen Ermittlung des Wertes unerläßlich erscheint. Die Sachverständigen werden vom Exekutionsgericht bestellt.
+(2) Sind Grundstücke verschiedener Kulturgattung, Flächenwidmung oder Nutzung zu schätzen, so sind für die einzelnen Arten von Grundstücken besondere Sachverständige beizuziehen, wenn dies zur richtigen Ermittlung des Wertes unerlässlich erscheint.
+(3) Zur Befundaufnahme und Beschreibung der Liegenschaft sind der Verpflichtete, der betreibende Gläubiger sowie unter gleichzeitiger Verständigung von der Bewilligung der Versteigerung alle Personen zu laden, für die nach dem Inhalt der dem Gericht darüber vorliegenden Urkunden auf der Liegenschaft dingliche Rechte und Lasten begründet sind.
+(4) Der Sachverständige hat in das Gutachten auch einen Lageplan und bei Gebäuden auch einen Grundriss sowie zumindest ein Bild aufzunehmen.
+(5) Der Sachverständige haftet nach § 1299 ABGB dem Ersteher und allen Beteiligten für Vermögensnachteile, die er ihnen durch pflichtwidrige Führung seines Amtes verursacht.
 
 ## § 142
-<!-- {"label":"§ 142","id":"NOR12021065","since":"1992-07-01","amended_by":"BGBl. Nr. 150/1992"} -->
+<!-- {"label":"§ 142","id":"NOR40009512","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Unterbleiben der Schätzung
-§. 142.
-(1) Die Anordnung der Schätzung der Liegenschaft kann unterbleiben, wenn die Liegenschaft aus Anlaß eines früheren Versteigerungsverfahrens geschätzt wurde, seither nicht mehr als ein Jahr verstrichen ist und eine wesentliche Veränderung der Beschaffenheit der Liegenschaft inzwischen nicht stattgefunden hat. Unter der gleichen Voraussetzung kann von der neuerlichen Beschreibung und Schätzung des Zubehörs einer Liegenschaft abgesehen werden, falls sich während des seit dem früheren Exekutionsverfahren verstrichenen Jahres weder Beschaffenheit noch Umfang dieses Zubehörs wesentlich geändert haben.
+**Unterbleiben der Schätzung**
+**§. 142.**
+(1) Die Anordnung der Schätzung der Liegenschaft kann unterbleiben, wenn die Liegenschaft aus Anlass eines früheren gerichtlichen Verfahrens geschätzt wurde, seither nicht mehr als zwei Jahre verstrichen sind und eine wesentliche Veränderung der Beschaffenheit der Liegenschaft inzwischen nicht stattgefunden hat. Unter der gleichen Voraussetzung kann von der neuerlichen Beschreibung und Schätzung des Zubehörs einer Liegenschaft abgesehen werden, wenn sich seither weder Beschaffenheit noch Umfang dieses Zubehörs wesentlich geändert haben.
 (2) In einem solchen Falle wird das Ergebnis der früheren Beschreibung und Schätzung dem Versteigerungsverfahren zugrunde gelegt und die Beschreibung des Zubehörs durch Anmerkung auf dem bei der früheren Beschreibung aufgenommenen Protokolle vollzogen.
 (3) Der Beschlußfassung hat eine Einvernehmung beider Teile oder, wenn ein Antrag vorliegt, des Gegners des Antragstellers vorherzugehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR12021066","since":"1992-07-01","amended_by":"BGBl. Nr. 150/1992"} -->
+<!-- {"label":"§ 143","id":"NOR40009513","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 Umfang der Schätzung
-§ 143. (1) Bei der Schätzung ist zu ermitteln, welchen Wert die Liegenschaft bei Aufrechterhaltung der Belastungen und welchen Wert sie ohne diese Belastung hat. Außerdem sind die auf der Liegenschaft lastenden Dienstbarkeiten, Ausgedinge, anderen Reallasten, auf der Liegenschaft eingetragenen Bestandrechte und das Baurecht für sich zu schätzen und die ihnen entsprechenden Kapitalbeträge zu ermitteln.
+§ 143. (1) Bei der Schätzung ist zu ermitteln, welchen Wert die Liegenschaft bei Aufrechterhaltung der Belastungen und welchen Wert sie ohne diese Belastungen hat. Außerdem sind die auf der Liegenschaft lastenden Dienstbarkeiten, Ausgedinge, anderen Reallasten, auf der Liegenschaft eingetragenen Bestandrechte und das Baurecht für sich zu schätzen und die ihnen entsprechenden Kapitalbeträge zu ermitteln.
 (2) Wenn auf der Liegenschaft Lasten haften, die auf den Ersteher von Rechts wegen übergehen, ist nur der Wert zu ermitteln, den die Liegenschaft bei Aufrechterhaltung der Last hat. Eine abgesonderte Schätzung des aus der Last entspringenden Rechtes entfällt.
 (3) Bilden mehrere Grundbuchskörper eine wirtschaftliche Einheit, so ist zu ermitteln, welchen Wert jeder Grundbuchskörper für sich allein und welchen alle zusammen als wirtschaftliche Einheit haben.
-(4) Hat das Gericht die grundstücksweise Versteigerung eines Grundbuchskörpers bewilligt, so ist zu ermitteln, welchen Wert jedes einzelne Grundstück für sich allein und welchen Wert der gesamte Grundbuchskörper hat.
+(4) Ist offenkundig, dass ein höherer Erlös erzielt werden wird, wenn mehrere Grundstücke eines Grundbuchskörpers einzeln oder in Gruppen versteigert werden oder bei gemeinsamer Versteigerung mehrerer Eigentumswohnungen, so hat der Sachverständige auch zu ermitteln, welchen Wert die einzelnen Grundstücke eines Grundbuchskörpers oder die Gruppen von Grundstücken oder die gemeinsam zu versteigernden Eigentumswohnungen haben.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR12021067","since":"1992-07-01","amended_by":"BGBl. Nr. 150/1992"} -->
+<!-- {"label":"§ 144","id":"NOR40009514","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Festsetzung des Schätzwertes
-§ 144. Das Gericht hat den Schätzwert durch Beschluß festzusetzen. Vor der Festsetzung des Schätzwertes sind der Verpflichtete, der betreibende Gläubiger sowie alle Personen, für die nach dem Inhalt der dem Gericht darüber vorliegenden Urkunden (Ausweise) auf der Liegenschaft dingliche Rechte und Lasten begründet sind, einzuvernehmen (§ 55 Abs. 1). Auf Vorbringen im Rekurs gegen den Beschluß auf Festsetzung des Schätzwertes darf nur dann Rücksicht genommen werden, wenn es bei der Einvernehmung bereits erstattet wurde.
+Bekanntgabe des Schätzwerts
+§ 144. Dem Verpflichteten, dem betreibenden Gläubiger sowie allen Personen, für die nach dem Inhalt der dem Gericht darüber vorliegenden Urkunden auf der Liegenschaft dingliche Rechte und Lasten begründet sind, ist der Schätzwert bekannt zu geben. Sie sind gleichzeitig aufzufordern, ihre Einwendungen binnen einer festzusetzenden Frist geltend zu machen.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR12021068","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 145","id":"NOR40009515","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-**Vorlegung der Versteigerungsbedingungen.**
-**§. 145.**
-(1) Wenn nicht dem Versteigerungsantrage ein Entwurf der Versteigerungsbedingungen beigelegt wurde, ist dem betreibenden Gläubiger sogleich nach Einlangen der Protokolle über die Beschreibung und Schätzung der Liegenschaft aufzutragen, innerhalb einer bestimmten Frist dem Executionsgerichte einen solchen Entwurf vorzulegen oder sich über die Versteigerungsbedingungen zu Protokoll zu erklären, widrigens das Versteigerungsverfahren eingestellt würde.
-(2) Zu gleicher Zeit hat das Executionsgericht alle nöthigen Ergänzungen, Richtigstellungen und Verbesserungen der Beschreibungs- und Schätzungsprotokolle von amtswegen oder auf Antrag zu veranlassen.
-(3) Bei Liegenschaften, die in ein öffentliches Buch nicht eingetragen sind, hat das Executionsgericht außerdem alle Personen, welche dingliche Rechte an der zu versteigernden Liegenschaft in Anspruch nehmen, durch Edict aufzufordern, ihre Rechte und Ansprüche innerhalb einer bestimmten Frist bei Gericht anzumelden, widrigens auf dieselben im Versteigerungsverfahren nur insoweit Rücksicht genommen würde, als sie sich aus den Executionsacten ergeben.
+**Ergänzung der Schätzung**
+§ 145. Spätestens nach Ablauf der Frist zur Erstattung von Einwendungen gegen den Schätzwert hat das Exekutionsgericht alle nötigen Ergänzungen, Richtigstellungen und Verbesserungen des Schätzungsgutachtens von Amts wegen zu veranlassen.
 
 ## § 146
-<!-- {"label":"§ 146","id":"NOR12021069","since":"1898-01-01"} -->
+<!-- {"label":"§ 146","id":"NOR40009516","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Versteigerungsbedingungen.
-§. 146.
-Die Versteigerungsbedingungen haben zu enthalten:
-- 1. die deutliche Bezeichnung der Liegenschaft unter kurzer Angabe des mit derselben zu versteigernden Zubehörs und bei Versteigerung von Liegenschaftsantheilen die Angabe der Größe des Antheiles;
-- 2. Bestimmungen über die Art und Höhe der von den Bietern zu leistenden Sicherheit (Vadium);
-- 3. die Bezeichnung der Dienstbarkeiten, Ausgedinge und anderen nicht zu den Hypotheken gehörenden Lasten, welche der Ersteher ohne Anrechnung auf das Meistbot übernehmen muss;
-- 4. die Angabe des geringsten Gebotes;
-- 5. Bestimmungen über die Berichtigung des Meistbotes;
-- 6. die Angabe des Zeitpunktes für den Übergang der Gefahr, der Nutzungen und der Lasten;
-- 7. Bestimmungen über den Zeitpunkt und die Voraussetzungen der Übergabe der Liegenschaft an den Ersteher und der bücherlichen Einverleibung seines Eigenthumsrechtes.
+Änderung der gesetzlichen Versteigerungsbedingungen
+§ 146. (1) Das Gericht hat, wenn dadurch voraussichtlich ein höherer Erlös zu erzielen sein wird, auf Antrag oder, wenn dies in den Fällen der Z 1 bis 3 offenkundig ist, auch von Amts wegen nach Einvernahme des Verpflichteten, des betreibenden Gläubigers und aller Personen, für die nach Inhalt der dem Gericht darüber vorliegenden Urkunden auf der Liegenschaft oder dem Superädifikat dingliche Rechte begründet sind, festzulegen, dass
+- 1. mehrere Grundstücke eines Grundbuchskörpers einzeln oder in Gruppen zu versteigern sind und dass der Grundbuchskörper vor der Erteilung des Zuschlags zweimal, und zwar einmal als Ganzes und dann die einzelnen Grundstücke, ausgeboten werden soll;
+- 2. mehrere ein wirtschaftliches Ganzes bildende Grundbuchskörper gemeinsam ausgeboten werden sollen;
+- 3. wenn mit den Miteigentumsanteilen des Verpflichteten Wohnungseigentum an mehr als einer Wohnung verbunden ist, eine gemeinsame Versteigerung der einzelnen Eigentumswohnungen erfolgen soll;
+- 4. Dienstbarkeiten, Ausgedinge und andere Reallasten, denen der Vorrang vor dem Befriedigungsrecht des betreibenden Gläubigers oder einem eingetragenen Pfandrecht eines Gläubigers zukommt, vom Ersteher nicht oder nur unter Anrechnung auf das Meistbot zu übernehmen sind; hiezu ist auch die Zustimmung des Berechtigten erforderlich;
+- 5. ein höherer Betrag als geringstes Gebot der Versteigerung zugrunde gelegt wird; hiezu ist die Zustimmung des betreibenden Gläubigers erforderlich.
+Die Zustellung des Beschlusses kann unterbleiben, wenn das Versteigerungsedikt unverzüglich zugestellt wird.
+(2) Der Antrag nach Abs. 1 Z 1 und 3 ist spätestens innerhalb der zum Erlag des Kostenvorschusses für die Schätzung der Liegenschaft offen stehenden Frist, der Antrag nach Abs. 1 Z 2, 4 und 5 längstens bis 14 Tage nach Bekanntgabe des Schätzwerts zu stellen.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR12021070","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 147","id":"NOR40009517","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Vadium.
-§. 147.
-(1) Wenn nicht auf Antrag vom Richter etwas anderes festgestellt wird, muss die zu leistende Sicherheit zum mindesten den zehnten Theil des Schätzungswertes der Liegenschaft und des Zubehörs erreichen.
-(2) Von den Personen, welche sich namens des Staates, eines Landes oder einer unter staatlicher oder Landesverwaltung stehenden Anstalt als Bieter an der Versteigerung betheiligen, ist keine Sicherheitsleistung zu fordern.
-(3) In den Versteigerungsbedingungen kann dem Richter, der den Versteigerungstermin leitet, die Ermächtigung ertheilt werden, dem betreibenden Gläubiger, falls er sich an der Versteigerung betheiligt, oder Bietern, für die auf der Liegenschaft bücherlich sichergestellte Forderungen haften, eine besondere Sicherheitsleistung ganz oder theilweise zu erlassen.
+Vadium
+§ 147. (1) Die zu leistende Sicherheit beträgt 10% des Schätzwerts. Als Sicherheitsleistung kommen nur Sparurkunden in Betracht. Auch eine Sparurkunde im Sinn des § 31 Abs. 3 erster Satz Bankwesengesetz ist als Sicherheitsleistung geeignet. Das Gericht kann hierüber auch ohne Unterschrift des ursprünglich Berechtigten und ohne Angabe des Losungsworts verfügen.
+(2) Personen, die sich namens einer unter staatlicher oder Landesverwaltung stehenden Anstalt an der Versteigerung beteiligen und eine Bestätigung der für die Verwaltung zuständigen Bundes- oder Landesbehörde vorlegen, dass es sich um eine Anstalt der genannten Art handelt, sowie Personen, die sich namens des Staates oder eines Landes an der Versteigerung beteiligen, haben keine Sicherheitsleistung zu erlegen.
+(3) Der Richter, der den Versteigerungstermin leitet, kann dem betreibenden Gläubiger oder Personen, für die auf der Liegenschaft bücherlich sichergestellte Forderungen haften, die Sicherheitsleistung ganz oder teilweise erlassen, wenn die Forderung die Höhe des geringsten Gebots nicht übersteigt.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR12021071","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 148","id":"NOR40009518","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 148.
-(1) Das vom Meistbietenden erlegte Vadium ist bis zur vollständigen Erfüllung der dem Ersteher nach den Versteigerungsbedingungen obliegenden Verpflichtungen oder bis zur rechtskräftigen Versagung des Zuschlages in gerichtlicher Verwahrung zu halten.
-(2) Insofern dem Meistbietenden gemäß §. 147 Absatz 3, die Sicherheitsleistung erlassen wurde, ist ihm sogleich nach Schluss der Versteigerung die Veräußerung, Belastung oder Verpfändung der bücherlich sichergestellten Forderung zu untersagen und dieses Verbot von amtswegen im öffentlichen Buche bei der betreffenden Forderung anzumerken. Eintragungen, die gegen ihn nach dieser Anmerkung erwirkt werden, können die Verwendung der Forderung zur Befriedigung aller aus der Versteigerung wider den Meistbietenden sich ergebenden Ansprüche nicht hindern.
+Erlag des Vadiums; Veräußerungs- und Belastungsverbot
+§ 148. (1) Vor Zuschlagserteilung ist der Meistbietende zum Erlag des Vadiums aufzufordern. Erlegt er nicht unverzüglich, so ist ausgehend von dem dem Bietgebot des Meistbietenden vorangehenden Bietgebot die Versteigerung weiterzuführen und über den Meistbietenden, der die Sicherheitsleistung nicht erlegt hat, eine Ordnungsstrafe bis zu 10 000 Euro zu verhängen.
+(2) Das erlegte Vadium ist bis zum vollständigen Erlag des Meistbots oder bis zur rechtskräftigen Versagung des Zuschlags in gerichtlicher Verwahrung zu halten.
+(3) Insoweit dem Ersteher nach § 147 Abs. 3 die Sicherheitsleistung erlassen wurde, ist ihm sogleich nach Schluss der Versteigerung die Veräußerung, Belastung oder Verpfändung der bücherlich sichergestellten Forderung zu untersagen und dieses Verbot von Amts wegen im Grundbuch bei der betreffenden Forderung anzumerken. Eintragungen, die gegen ihn nach dieser Anmerkung erwirkt werden, können die Verwendung der Forderung zur Befriedigung aller aus der Versteigerung gegen den Ersteher sich ergebenden Ansprüche nicht hindern.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR12021072","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 149","id":"NOR40009519","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-**§. 149.**
-(1) Den übrigen Bietern ist die geleistete Sicherheit am Schlusse des Versteigerungstermines zurückzustellen und die geschehene Ausfolgung in dem über die Versteigerung aufgenommenen Protokolle unter Mitfertigung des betreffenden Bieters zu erwähnen.
-(2) Der Meistbietende kann die geleistete Sicherheit jederzeit durch eine andere zulässige Sicherstellung gleicher Höhe ersetzen und insbesondere gegen nachträglichen gerichtlichen Erlag des Vadiums in Barem oder in Wertpapieren die Aufhebung des zufolge §. 148 erlassenen Verbotes und die bücherliche Löschung der Anmerkung erwirken.
-(3) Jede als Sicherheitsleistung des Meistbietenden bei Gericht verwahrte Sache haftet von der Zeit ihrer Übergabe als Pfand für alle aus der Versteigerung wider den Meistbietenden sich ergebenden Ansprüche.
+**Verwahrung des Vadiums**
+§ 149. (1) Der Ersteher kann im Fall des § 148 Abs. 3 jederzeit durch nachträglichen Erlag des Vadiums (§ 147 Abs. 1) die Aufhebung des zufolge § 148 erlassenen Verbots und die bücherliche Löschung der Anmerkung erwirken.
+(2) Jede als Sicherheitsleistung des Erstehers bei Gericht verwahrte Sache haftet von der Zeit ihrer Übergabe als Pfand für alle aus der Versteigerung wider den Ersteher sich ergebenden Ansprüche.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR12021073","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 150","id":"NOR40009520","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-**Übernahme von Lasten.**
-**§. 150.**
-(1) Wenn nicht auf Antrag vom Richter mit Zustimmung des Berechtigten etwas anderes festgestellt wird, müssen Dienstbarkeiten, Ausgedinge und andere Reallasten, denen der Vorrang vor dem Befriedigungsrechte oder vor dem Pfandrechte des betreibenden Gläubigers zukommt, vom Ersteher ohne Anrechnung auf das Meistbot, die dem betreibenden Gläubiger nachfolgenden derlei Lasten aber nur insofern übernommen werden, als sie nach der ihnen zukommenden Rangordnung in der Vertheilungsmasse Deckung finden. Beim Vorhandensein mehrerer betreibender Gläubiger sind nur diejenigen Lasten ohne Anrechnung auf das Meistbot zu übernehmen, die dem in bester Priorität stehenden betreibenden Gläubiger vorangehen.
-(2) Nicht rechtzeitig ausgeübte Wiederkaufsrechte (§. 133 Abs. 4 letzter Satz) sind nach Durchführung des Versteigerungsverfahrens ohne Anspruch auf Entschädigung aus dem Meistbote zu löschen.
+Übernahme von Lasten.
+§. 150.
+(1) Dienstbarkeiten, Ausgedinge und andere Reallasten, denen der Vorrang vor dem Befriedigungsrecht eines betreibenden Gläubigers oder einem eingetragenen Pfandrecht zukommt, sind vom Ersteher ohne Anrechnung auf das Meistbot zu übernehmen. Nachfolgende Lasten sind nur insoweit zu übernehmen, als sie nach der ihnen zukommenden Rangordnung in der Verteilungsmasse Deckung finden.
+(2) Nicht rechtzeitig ausgeübte Wiederkaufsrechte sind nach Durchführung des Versteigerungsverfahrens ohne Anspruch auf Entschädigung aus dem Meistbote zu löschen.
 (3) Für bücherlich eingetragene Bestandrechte bleiben die Vorschriften des §. 1121 des a. b. G. B. maßgebend.
 
-## § 151
-<!-- {"label":"§ 151","id":"NOR12021074","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+## § 150a
+<!-- {"label":"§ 150a","id":"NOR40009521","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-**Geringstes Gebot.**
-**§. 151.**
-(1) Gebote, die bei Häusern nicht die Hälfte, bei Landgütern und Grundstücken nicht zwei Drittel des Schätzungswertes der Liegenschaft und ihres Zubehöres erreichen, dürfen bei der Versteigerung nicht berücksichtigt werden; auf Antrag kann vom Richter mit Zustimmung des betreibenden Gläubigers auch ein höherer Betrag als geringstes Gebot festgestellt werden.
-(2) In den Versteigerungsbedingungen ist das geringste Gebot ziffernmäßig anzugeben.
-(3) Wird im Versteigerungstermine weniger geboten, als das geringste Gebot beträgt, so darf der Verkauf der Liegenschaft nicht stattfinden. Bei Landgütern und Grundstücken kann vor Ablauf eines halben Jahres vom Versteigerungstermine die neuerliche Einleitung eines Versteigerungsverfahrens nicht beantragt werden.
+**Vorrangseinräumung**
+§ 150a. Im Fall einer nur relativ wirksamen Vorrangseinräumung im Sinne des § 30 Abs. 3 GBG ist bei der Meistbotsverteilung das vortretende Recht an seiner ursprünglichen Stelle zu berücksichtigen, wenn das Recht, das nach seinem ursprünglichen Rang vom Ersteher ohne Anrechnung auf das Meistbot zu übernehmen ist, zurücktritt und ein seiner Natur nach verschiedenes Recht vortritt.
+
+## § 151
+<!-- {"label":"§ 151","id":"NOR40009522","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+
+**Geringstes Gebot**
+§ 151. (1) Das geringste Gebot ist der halbe Schätzwert.
+(2) Gebote, die das geringste Gebot nicht erreichen, dürfen bei der Versteigerung nicht berücksichtigt werden.
+(3) Wird im Versteigerungstermin weniger geboten, als das geringste Gebot beträgt, so darf der Verkauf der Liegenschaft nicht stattfinden. Auf einen binnen zwei Jahren zu stellenden Antrag ist ein weiterer Versteigerungstermin anzuberaumen. Die neuerliche Versteigerung ist unter entsprechender Anwendung der für die erste Versteigerung geltenden Vorschriften durchzuführen. Lag der ersten Versteigerung ein höheres geringstes Gebot als der halbe Schätzwert zugrunde, so kann gleichzeitig beantragt werden, dass dieses auf den gesetzlich vorgeschriebenen Betrag herabgesetzt wird.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR12021075","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 152","id":"NOR40009523","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 **Berichtigung des Meistbotes.**
 **§. 152.**
-(1) Das Meistbot ist zu einem Viertel innerhalb vierzehn Tagen nach Rechtskraft des Zuschlages bar bei Gericht zu erlegen. Von weiteren Barerlägen ist der Ersteher in dem Maße befreit, als die Pfandgläubiger, deren Forderungen aus dem Meistbote voraussichtlich zum Zuge gelangen, mit der Übernahme der Schuld durch den Ersteher einverstanden sind oder pfandrechtlich sichergestellte Forderungen, Dienstbarkeiten, Ausgedinge und andere Reallasten vom Ersteher in Gemäßheit der Vorschriften dieses Gesetzes oder der Versteigerungsbedingungen in Anrechnung auf das Meistbot übernommen werden müssen; rückständige Renten, Unterhaltsgelder und andere wiederkehrende Leistungen, rückständige Zinsen der zur Übernahme bestimmten Forderungen sowie Process- und Executionskosten dürfen bei dieser Berechnung nicht in Anschlag gebracht werden.
-(2) Der hiernach erübrigende Theil des restlichen Meistbotes muss in zwei gleichen Raten binnen zwei Monaten nach Rechtskraft des Zuschlages bar bei Gericht erlegt werden; das als Vadium bei Gericht erlegte Bargeld kann zur Ergänzung der letzten Meistbotsrate verwendet werden, wenn der Ersteher allen sonstigen Bestimmungen der Versteigerungsbedingungen entsprochen hat.
-(3) Der Ersteher hat das Meistbot, soweit dasselbe nicht auf Forderungen und Lasten aufzurechnen ist, vom Tage der Ertheilung des Zuschlages bis zum Erlage zu verzinsen. Diese Zinsen, sowie die Zinsen der bar erlegten Meistbotsraten fallen in die Vertheilungsmasse.
+(1) Das Meistbot ist binnen zwei Monaten ab Rechtskraft der Zuschlagserteilung bei Gericht zu erlegen. Unterliegt die Übertragung des Eigentums landesgesetzlichen Grundverkehrsgesetzen, so beginnt die Frist mit der Rechtskraft des Beschlusses, womit der Zuschlag für wirksam erklärt wird. Der zu erlegende Betrag vermindert sich um jene Beträge, die auf Forderungen von Pfandgläubigern, die aus dem Meistbote voraussichtlich zum Zuge gelangen und mit der Übernahme der Schuld durch den Ersteher einverstanden sind oder auf pfandrechtlich sichergestellte Forderungen, Dienstbarkeiten, Ausgedinge und andere Reallasten, die vom Ersteher in Anrechnung auf das Meistbot übernommen werden müssen, entfallen. Rückständige Renten, Unterhaltsgelder und andere wiederkehrende Leistungen, rückständige Zinsen der zur Übernahme bestimmten Forderungen sowie Prozess- und Exekutionskosten dürfen bei dieser Berechnung nicht in Anschlag gebracht werden.
+(2) Auch das bei Gericht erlegte Vadium vermindert den zu erlegenden Betrag des Meistbots.
+(3) Der Ersteher hat das Meistbot, soweit es nicht auf Forderungen und Lasten aufzurechnen ist, vom Tag der Erteilung des Zuschlags bis zum Erlag mit 4% zu verzinsen. Diese Zinsen sowie die Zinsen der bei Gericht erlegten Beträge des Meistbots fallen in die Verteilungsmasse.
 (4) Die für die Erwerbung der Liegenschaft zu entrichtenden Übertragungsgebüren dürfen nicht in das Meistbot eingerechnet werden.
-(5) Mit Zustimmung des betreibenden Gläubigers und der auf der Liegenschaft pfandrechtlich sichergestellten Gläubiger können auf Antrag vom Richter andere Bestimmungen über die Berichtigung des Meistbotes festgestellt werden.
+(Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 59/2000)
 
 ## § 153
-<!-- {"label":"§ 153","id":"NOR12021076","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 153","id":"NOR40009524","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Kündigung pfandrechtlich sichergestellter Forderungen**
 **§. 153.**
 (1) Der Ersteher kann von ihm in Anrechnung auf das Meistbot übernommene pfandrechtlich sichergestellte Forderungen halbjährig kündigen und ohne Rücksicht auf die vertragsmäßig für die Rückzahlung geltenden Bestimmungen zurückzahlen, wenn die vertragsmäßig von der Forderung außer den Capitalsabschlagszahlungen dem Gläubiger zu entrichtenden wiederkehrenden Leistungen in ihrem jährlichen Gesammtbetrage vier von Hundert übersteigen.
 (2) Sofern vertragsmäßig kürzere Kündigungsfristen gelten, kommen diese dem Ersteher zu statten.
 
+## § 153a
+<!-- {"label":"§ 153a","id":"NOR40009525","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+
+**Nutzungsverhältnis bei Superädifikat**
+§ 153a. Bei Versteigerung eines Superädifikats tritt der Ersteher in das bestehende Nutzungsverhältnis ein. Der Eigentümer kann jedoch das Nutzungsverhältnis aus wichtigem Grund kündigen.
+
 ## § 154
-<!-- {"label":"§ 154","id":"NOR12021077","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 154","id":"NOR40009526","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 **Wiederversteigerung.**
 **§. 154.**
-(1) Wenn das Meistbot vom Ersteher nicht rechtzeitig und ordnungsmäßig berichtigt wird, findet auf Antrag die Wiederversteigerung der Liegenschaft auf Kosten und Gefahr des säumigen Erstehers statt. Der Antrag kann vom betreibenden Gläubiger, von jedem mit seiner Forderung auf der Liegenschaft pfandrechtlich sichergestellten Gläubiger, von den im §. 172 Abs. 1 Z 1 genannten öffentlichen Organen und vom Verpflichteten gestellt werden.
-(2) Die Wiederversteigerung unterbleibt, wenn der säumige Ersteher vor Ablauf der Frist zum Recurse gegen die Bewilligung der Wiederversteigerung die rückständigen, durch Barerlag zu berichtigenden Meistbotsraten sammt Zinsen bei Gericht erlegt. Mit Rechtskraft der Bewilligung der Wiederversteigerung verliert die erste Versteigerung ihre Wirksamkeit.
-(3) Die Wiederversteigerung ist unter entsprechender Anwendung der für die erste Versteigerung geltenden Vorschriften durchzuführen. Der neuerlichen Versteigerung sind die für die erste Versteigerung festgestellten Versteigerungsbedingungen mit der Abweichung zugrunde zu legen, dass das geringste Gebot (§. 151) bei der Wiederversteigerung stets die Hälfte des Schätzungswertes der Liegenschaft und ihres Zubehörs beträgt.
+(1) Wenn das Meistbot vom Ersteher nicht rechtzeitig und ordnungsgemäß berichtigt wird, findet auf Antrag oder von Amts wegen die Wiederversteigerung der Liegenschaft auf Kosten und Gefahr des säumigen Erstehers statt.
+(2) Die Wiederversteigerung unterbleibt, wenn der säumige Ersteher vor Ablauf der Frist zum Rekurs gegen die Anordnung der Wiederversteigerung den noch offenen Betrag des Meistbots samt Zinsen bei Gericht erlegt. Mit Rechtskraft der Anordnung der Wiederversteigerung verliert die erste Versteigerung ihre Wirksamkeit.
+(3) Die Wiederversteigerung ist unter entsprechender Anwendung der für die erste Versteigerung geltenden Vorschriften durchzuführen. Der säumige Ersteher ist vom Bieten nicht ausgeschlossen; er hat jedoch eine Sicherheitsleistung in der Höhe des geringsten Gebots vor dem Beginn des Bietens zu erlegen.
 (4) Von dem neuerlichen Versteigerungstermine sind auch jene Personen in Kenntnis zu setzen, für welche erst nach Anberaumung der ersten Versteigerung dingliche Rechte und Lasten begründet, oder Wiederkaufs- und Vorkaufsrechte eingetragen wurden.
 
 ## § 155
-<!-- {"label":"§ 155","id":"NOR12021078","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 155","id":"NOR40009527","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Haftung des säumigen Erstehers**
 **§. 155.**
-(1) Der säumige Ersteher haftet für den Ausfall am Meistbot, der sich bei der Wiederversteigerung ergibt, für die Kosten der Wiederversteigerung und für alle sonst durch seine Saumsal verursachten Schäden sowohl mit dem Vadium und den erlegten Meistbotsraten wie mit seinem übrigen Vermögen.
-(2) Der Ausfall am Meistbot und die Kosten der Wiederversteigerung sind von amtswegen durch Beschluss des Executionsgerichtes festzustellen; soweit diese Beträge nicht aus dem Vadium und den erlegten Meistbotsraten berichtigt werden können, findet zu ihrer Hereinbringung nach Rechtskraft des Beschlusses Execution statt. Diese kann vom betreibenden Gläubiger sowie von jeder der übrigen auf das Meistbot gewiesenen Personen beim Executionsgerichte beantragt und zu Gunsten der Vertheilungsmasse durchgeführt werden.
+(1) Der säumige Ersteher haftet für den Ausfall am Meistbot, der sich bei der Wiederversteigerung ergibt, für die Kosten der Wiederversteigerung, die entgangenen Zinsen nach § 152 Abs. 3 und für alle sonst durch seine Saumsal verursachten Schäden sowohl mit dem Vadium und dem erlegten Betrag des Meistbots wie mit seinem übrigen Vermögen.
+(2) Der Ausfall am Meistbot, die Kosten der Wiederversteigerung und die entgangenen Zinsen gemäß § 152 Abs. 3 sind von Amts wegen durch Beschluss des Exekutionsgerichtes festzustellen. Der festgestellte Betrag ist mit 4% zu verzinsen. Soweit diese Beträge nicht aus dem Vadium und dem erlegten Betrag des Meistbots berichtigt werden können, findet zu ihrer Hereinbringung nach Rechtskraft des Beschlusses Exekution statt. Diese kann vom betreibenden Gläubiger sowie von jeder der übrigen auf das Meistbot gewiesenen Personen beim Executionsgerichte beantragt und zu Gunsten der Vertheilungsmasse durchgeführt werden.
 (3) Auf den Betrag, um welchen das bei der Wiederversteigerung erzielte Meistbot das Meistbot der ersten Versteigerung überschreitet, hat der säumige Ersteher keinen Anspruch.
+(4) Bleibt die Wiederversteigerung erfolglos, so gilt als Ausfall am Meistbot der Unterschiedsbetrag zwischen dem geringsten Gebot (§ 151) und dem Meistbot des säumigen Erstehers.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR12021079","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 156","id":"NOR40009528","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 **Übergang der Gefahr, der Nutzungen und Lasten und Übergabe der Liegenschaft.**
 **§. 156.**
-(1) Die Gefahr der zur Versteigerung gelangten Liegenschaft geht mit dem Tage der Ertheilung des Zuschlages auf den Ersteher über. Von diesem Tage an gebüren ihm alle Früchte und Einkünfte der Liegenschaft. Dagegen hat er von da an die mit dem Eigenthume der Liegenschaft verbundenen Lasten, soweit sie nicht durch das Versteigerungsverfahren erlöschen, sowie die Steuern und öffentlichen Abgaben zu tragen, welche von der Liegenschaft zu entrichten sind, und die in Anrechnung auf das Meistbot übernommenen Schuldbeträge zu verzinsen.
-(2) Die Übergabe der Liegenschaft sowie des veräußerten Zubehörs an den Ersteher und die bücherliche Eintragung seines Eigenthumsrechtes hat erst nach Erfüllung aller Versteigerungsbedingungen zu erfolgen. Die Übergabe der Liegenschaft ist nach den Bestimmungen des §. 349 zu vollziehen.
+(1) Die Gefahr der zur Versteigerung gelangten Liegenschaft geht mit dem Tage der Ertheilung des Zuschlages auf den Ersteher über. Dies gilt auch dann, wenn die Übertragung des Eigentums landesgesetzlichen Grundverkehrsgesetzen unterliegt. Von diesem Tage an gebüren ihm alle Früchte und Einkünfte der Liegenschaft. Dagegen hat er von da an die mit dem Eigenthume der Liegenschaft verbundenen Lasten, soweit sie nicht durch das Versteigerungsverfahren erlöschen, sowie die Steuern und öffentlichen Abgaben zu tragen, welche von der Liegenschaft zu entrichten sind, und die in Anrechnung auf das Meistbot übernommenen Schuldbeträge zu verzinsen.
+(2) Die Übergabe der Liegenschaft sowie des veräußerten Zubehörs an den Ersteher und die bücherliche Eintragung seines Eigenthumsrechtes hat erst nach Erfüllung aller Versteigerungsbedingungen zu erfolgen. Die Übergabe der Liegenschaft ist nach den Bestimmungen des §. 349 zu vollziehen. Die Kosten einer zwangsweisen Räumung sind durch Beschluss des Exekutionsgerichtes festzusetzen; dem Verpflichteten ist die Zahlung an den Ersteher aufzutragen.
 
 ## § 157
-<!-- {"label":"§ 157","id":"NOR12021080","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 157","id":"NOR40009529","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Rückerstattung bei Aufhebung oder Unwirksamkeit des Zuschlags**
 **§. 157.**
-(1) Wenn der Zuschlag rechtskräftig aufgehoben wird, oder wenn er infolge der Bewilligung der Wiederversteigerung oder der gerichtlichen Annahme eines Überbotes seine Wirksamkeit verliert, hat der Ersteher die bezogenen Früchte und Einkünfte zurückzuerstatten. Er darf jedoch, falls nicht wegen seiner Saumsal Wiederversteigerung stattfindet, die von ihm in der Zwischenzeit entrichteten Steuern und öffentlichen Abgaben, die auf Erzielung der Früchte und Einkünfte verwendeten Kosten und die Zinsen der gerichtlich erlegten Meistbotsraten vom jeweiligen Erlagstage an in Abrechnung bringen.
+(1) Wenn der Zuschlag rechtskräftig aufgehoben wird oder wenn er infolge der Anordnung der Wiederversteigerung oder der gerichtlichen Annahme eines Überbots seine Wirksamkeit verliert, hat der Ersteher die bezogenen Früchte und Einkünfte zurückzuerstatten. Er darf jedoch, wenn nicht wegen seiner Saumsal Wiederversteigerung stattfindet, die von ihm in der Zwischenzeit entrichteten Steuern und öffentlichen Abgaben, die auf Erzielung der Früchte und Einkünfte verwendeten Kosten und die Zinsen des gerichtlich erlegten Betrags des Meistbots vom jeweiligen Erlagstag an in Abrechnung bringen.
 (2) Die Rückerstattung der bezogenen Früchte und Einkünfte ist vom Executionsgerichte auf Antrag einer der im §. 154 Absatz 1, genannten Personen durch Beschluss aufzutragen; hiebei sind die wegen Verwertung der Früchte nöthigen Anordnungen zu treffen. Vor Erlassung des Beschlusses ist der frühere Ersteher einzuvernehmen. Nach Rechtskraft des Beschlusses kann vom betreibenden Gläubiger sowie von jeder der übrigen auf das Meistbot gewiesenen Personen beim Executionsgerichte die Execution auf das Vermögen des früheren Erstehers beantragt und zu Gunsten der Vertheilungsmasse durchgeführt werden.
 (3) Die erstatteten Beträge oder der für erstattete Früchte erzielte Erlös sind in gerichtliche Verwahrung zu nehmen.
+(4) Wird der auf Grund landesgesetzlicher Grundverkehrsgesetze unter Vorbehalt erteilte Zuschlag nicht rechtswirksam, so sind für die Wiederversteigerung die entsprechenden landesgesetzlichen Sondervorschriften zu beachten.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR12021081","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 158","id":"NOR40009530","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-**Einstweilige Verwaltung.**
-**§. 158.**
-(1) So lange die zur Versteigerung gelangte Liegenschaft dem Ersteher noch nicht übergeben ist, kann der betreibende Gläubiger und jeder auf der Liegenschaft pfandrechtlich sichergestellte Gläubiger beim Executionsgerichte den Antrag auf Anordnung einer einstweiligen Verwaltung der versteigerten Liegenschaft stellen.
-(2) Die Einleitung einer solchen Verwaltung kann auch vom Ersteher im Versteigerungstermine oder später beantragt werden, sofern er nicht mit der Erfüllung der Versteigerungsbedingungen säumig ist.
+**Einstweilige Verwaltung**
+§ 158. (1) Ab Zuschlagserteilung, jedoch nur solange die zur Versteigerung gelangte Liegenschaft dem Ersteher noch nicht übergeben wurde, können der betreibende Gläubiger, jeder auf der Liegenschaft pfandrechtlich sichergestellte Gläubiger sowie der Ersteher, wenn er mit dem Erlag des Meistbotes nicht säumig ist, beim Exekutionsgericht den Antrag auf Anordnung einer einstweiligen Verwaltung der versteigerten Liegenschaft stellen.
+(2) Eine einstweilige Verwaltung ist auch dann zulässig, wenn der Zuschlag auf Grund landesgesetzlicher Grundverkehrsgesetze noch nicht rechtswirksam ist.
 
 ## § 159
-<!-- {"label":"§ 159","id":"NOR12021082","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 159","id":"NOR40009531","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 159.
+**Einstweilige Verwaltung – anzuwendende Bestimmungen**
+**§. 159.**
 Auf diese einstweilige Verwaltung sind die Vorschriften über die Zwangsverwaltung mit folgenden Abweichungen sinngemäß anzuwenden:
 - 1. Sofern nicht im einzelnen Falle mit Rücksicht auf die Person des Erstehers oder aus anderen wichtigen Gründen dagegen Bedenken obwalten, kann der Ersteher zum Verwalter ernannt werden;
-- 2. die dem betreibenden Gläubiger eingeräumte Einflussnahme auf die Verwaltung gebürt in gleichem Maße dem Gläubiger, welcher die Verwaltung nach der Versteigerung beantragt hat, sowie, falls er nicht selbst Verwalter ist, dem Ersteher, insolange er mit der Erfüllung der Versteigerungsbedingungen nicht säumig ist;
-- 3. die Verwaltung endet mit rechtskräftiger Einstellung des Versteigerungsverfahrens oder mit Übergabe der Liegenschaft an den Ersteher (§. 156 Absatz 2); bei Anordnung der Übergabe der Liegenschaft an den Ersteher hat das Executionsgericht die nach §. 130 erforderlichen Aufträge zu erlassen;
-- 4. aus den Erträgnissen sind nur die Kosten der Verwaltung und die im §. 120 Abs. 2 Z 1 bis 3 bezeichneten Auslagen, soweit sie während der Verwaltung fällig werden, zu berichtigen; die darnach erübrigenden Erträgnisse sind gerichtlich zu erlegen und werden dem Ersteher erst nach Erfüllung aller Versteigerungsbedingungen ausgefolgt; wenn der Zuschlag früher rechtskräftig aufgehoben wird, oder wenn er infolge der Bewilligung der Wiederversteigerung oder der gerichtlichen Annahme eines Überbotes seine Wirksamkeit verliert, fallen die gerichtlich erlegten Erträgnisse in die Vertheilungsmasse;
-- 5. an Stelle des Erstehers kann von amtswegen oder auf Antrag ein anderer Verwalter ernannt werden, wenn der Ersteher mit der Erfüllung der Versteigerungsbedingungen säumig wird oder wenn die Abnahme der Verwaltung aus anderen erheblichen Gründen nothwendig oder zweckmäßig erscheint.
+- 2. die dem betreibenden Gläubiger eingeräumte Einflussnahme auf die Verwaltung gebührt in gleichem Maß dem Gläubiger, der die Verwaltung nach der Versteigerung beantragt hat, sowie, wenn er nicht selbst Verwalter ist, dem Ersteher, so lange er mit dem Erlag des Meistbots nicht säumig ist;
+- 3. die Verwaltung endet mit rechtskräftiger Einstellung des Versteigerungsverfahrens oder mit Übergabe der Liegenschaft an den Ersteher (§ 156 Abs. 2); das Exekutionsgericht hat in diesen Fällen die nach § 130 erforderlichen Aufträge zu erlassen, außer der Ersteher wurde im zweiten Fall zum Verwalter bestellt;
+- 4. aus den Erträgnissen sind nur die Kosten der Verwaltung und die in § 120 Abs. 2 Z 1 bis 3 bezeichneten Auslagen, soweit sie während der Verwaltung fällig werden, zu berichtigen; die danach erübrigenden Erträgnisse sind gerichtlich zu erlegen und werden dem Ersteher erst nach dem Erlag des gesamten Meistbots ausgefolgt; wenn der Zuschlag früher rechtskräftig aufgehoben wird oder wenn er infolge der Anordnung der Wiederversteigerung oder der gerichtlichen Annahme eines Überbots seine Wirksamkeit verliert, fallen die gerichtlich erlegten Erträgnisse in die Verteilungsmasse;
+- 5. anstelle des Erstehers kann von Amts wegen oder auf Antrag ein anderer Verwalter ernannt werden, wenn der Ersteher mit dem Erlag des Meistbots säumig wird oder wenn die Abnahme der Verwaltung aus anderen erheblichen Gründen notwendig oder zweckmäßig erscheint.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR12021083","since":"1898-01-01"} -->
+<!-- {"label":"§ 160","id":"NOR40009532","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 160.
-Eine gemäß §. 158 angeordnete Verwaltung hat, wenn der Zuschlag rechtskräftig aufgehoben wird oder wenn er infolge der Bewilligung der Wiederversteigerung oder der gerichtlichen Annahme eines Überbotes seine Wirksamkeit verliert, bis zur Übergabe der Liegenschaft an den neuen Ersteher fortzudauern. Dem früheren Ersteher ist die Verwaltung abzunehmen. An Stelle des früheren Verwalters kann unter den im §. 159 Z. 1 angegebenen Voraussetzungen der neue Ersteher auf seinen Antrag zum Verwalter ernannt werden.
+**Einstweilige Verwaltung bei Aufhebung oder Unwirksamkeit des Zuschlags**
+§ 160. Eine gemäß § 158 angeordnete Verwaltung hat, wenn der Zuschlag rechtskräftig aufgehoben wird oder wenn er infolge der Anordnung der Wiederversteigerung oder der gerichtlichen Annahme eines Überbots seine Wirksamkeit verliert, bis zur Übergabe der Liegenschaft an den neuen Ersteher fortzudauern. Dem früheren Ersteher ist die Verwaltung abzunehmen. Wenn auf Grund landesgesetzlicher Grundverkehrsgesetze die erneute Versteigerung bewilligt wird, so ist dem Meistbietenden der ersten Versteigerung die einstweilige Verwaltung erst dann abzunehmen, wenn im neuerlichen Versteigerungstermin einem anderen Bieter der Zuschlag erteilt worden ist. Anstelle des früheren Verwalters kann unter den in § 159 Z 1 angegebenen Voraussetzungen der neue Ersteher auf seinen Antrag zum Verwalter ernannt werden.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR12021084","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 161","id":"NOR40009533","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Übergang der Zwangsverwaltung in eine einstweilige Verwaltung**
 **§. 161.**
 (1) Eine vor dem Versteigerungstermine zu Gunsten eines Gläubigers eingeleitete Zwangsverwaltung geht mit dem Tage des Zuschlages ohne Unterbrechung in eine Verwaltung zu Gunsten des Erstehers über (§§. 158 bis 160). Der Verwalter ist von der Ertheilung des Zuschlages von amtswegen zu verständigen. An seinerstatt kann unter den im §. 159 Z 1 angegebenen Voraussetzungen auf Antrag der Ersteher zum Verwalter ernannt werden.
 (2) Die Vertheilung der Erträgnisse, die auf die Zeit vor dem Tage des Zuschlages entfallen, hat nach den Vorschriften der §§. 122 bis 128 zu geschehen; wenn das Versteigerungsverfahren vor seinem Abschlusse eingestellt wird, erfolgt die Vertheilung der Erträgnisse ohne Rücksicht auf eine dazwischenliegende Verwaltung zu Gunsten des Erstehers.
 
-## § 162
-<!-- {"label":"§ 162","id":"NOR12021085","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
-
-**Feststellung der Versteigerungsbedingungen.**
-**§. 162.**
-(1) Wenn die vom betreibenden Gläubiger vorgeschlagenen Versteigerungsbedingungen den gesetzlichen Vorschriften entsprechen, hat das Executionsgericht dieselben ohne vorhergehende mündliche Verhandlung zu genehmigen. Wenn jedoch der betreibende Gläubiger einen nach dem Gesetze zulässigen Antrag auf Festsetzung abweichender Bedingungen stellt (§§. 147, 150, 151, 152), ist vom Executionsgerichte eine Tagsatzung zur Feststellung der Versteigerungsbedingungen anzuordnen. Zu dieser sind der Verpflichtete, der betreibende Gläubiger, sowie alle Personen zu laden, für welche nach Inhalt der dem Gerichte darüber vorliegenden Ausweise auf der Liegenschaft dingliche Rechte und Lasten begründet sind.
-(2) Für Personen, deren Ladung voraussichtlich nicht rechtzeitig bewirkt werden kann oder vergeblich versucht wurde, hat das Gericht einen Curator zu bestellen, welchem die Ladung zu behändigen ist. Soweit ein Widerstreit der Interessen nicht zu besorgen ist, kann die nämliche Person für mehrere Betheiligte zum Curator bestellt werden. Die Bekanntmachung der Bestellung des Curators durch Edict kann unterbleiben.
-(3) Der Curator vertritt die Person, für welche er bestellt ist, bis diese selbst erscheint oder dem Gerichte einen anderen Vertreter namhaft macht, oder ihre Interessen eine weitere Vertretung nicht mehr fordern.
-
-## § 163
-<!-- {"label":"§ 163","id":"NOR12021086","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
-
-**§. 163.**
-(1) Die Verhandlung über die Versteigerungsbedingungen ist nach Möglichkeit ohne Erstreckung der Tagsatzung zu Ende zu führen; bei dieser Verhandlung können von sämmtlichen geladenen Personen Anträge auf Abänderung der vorgeschlagenen Versteigerungsbedingungen gestellt werden. Auf Grund der Ergebnisse der Verhandlung sind die Versteigerungsbedingungen unter Bedachtnahme auf die Vorschriften der §§. 147 bis 157 vom Gerichte festzustellen.
-(2) Wird bei einer zur Verhandlung über die Versteigerungsbedingungen anberaumten Tagsatzung die Einstellung oder Aufschiebung des Versteigerungsverfahrens beantragt, so darf erst nach Abweisung dieses Antrages in die Verhandlung über die Versteigerungsbedingungen eingegangen werden. Das Gericht hat unter Würdigung aller Umstände zu bestimmen, ob mit der Beschlussfassung über die Versteigerungsbedingungen bis zum Eintritte der Rechtskraft des Abweisungsbeschusses (Anm.: Richtig: Abweisungsbeschlusses) zu warten ist.
-
-## § 164
-<!-- {"label":"§ 164","id":"NOR12021087","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
-
-**Vorläufige Feststellung des Lastenstandes.**
-**§. 164.**
-(1) Innerhalb acht Tagen nach der Verständigung von der Versteigerungsbewilligung kann jeder Gläubiger, dessen pfandrechtlich sichergestellter Forderung der Vorrang vor dem Befriedigungsrechte oder vor dem Pfandrechte des betreibenden Gläubigers zusteht, beim Executionsgerichte die vorläufige Feststellung der dem betreibenden Gläubiger vorangehenden Forderungen und Lasten (vorläufige Feststellung des Lastenstandes) beantragen.
-(2) Zum Zwecke dieser Feststellung hat das Gericht nach Vornahme der Schätzung eine Tagsatzung auf thunlichst kurze Zeit anzuberaumen und zu derselben die im §. 162 bezeichneten Personen zu laden. Die Tagsatzung darf nicht erstreckt werden.
-
-## § 165
-<!-- {"label":"§ 165","id":"NOR12021088","since":"1898-01-01"} -->
-
-§. 165.
-Die vorläufige Feststellung des Lastenstandes erfolgt nach dem letzten Grundbuchsstande und nach den amtlichen Mittheilungen und Ausweisen, die dem Gerichte über die Belastung der Liegenschaft und über die bei der Meistbotsvertheilung voraussichtlich zu berücksichtigenden Ansprüche und Rechte vorliegen. Wer bei der mündlichen Verhandlung die Unrichtigkeit solcher für die Feststellung des Lastenstandes wesentlicher Angaben behauptet, insbesondere wer Angaben über die Höhe oder Rangordnung von Ansprüchen und Lasten bestreitet, die hiebei in Anschlag zu bringen wären, oder wer geltend macht, dass dieselben schon ganz oder theilweise erloschen sind, muss seine Behauptung spätestens innerhalb fünf Tagen nach der Tagsatzung dem Gerichte glaubhaft machen, widrigens der Lastenstand nach Inhalt der obbezeichneten Acten und unter Beobachtung der im §. 166 angegebenen Grundsätze festgestellt wird.
-
-## § 166
-<!-- {"label":"§ 166","id":"NOR12021089","since":"1992-07-01"} -->
-
-§. 166.
-(1) Soweit sich nicht aus der mündlichen Verhandlung oder aus den vorliegenden Acten etwas anderes ergibt, sind bei der vorläufigen Feststellung des Lastenstandes bedingte Forderungen als unbedingt, betagte als fällig zu behandeln; bei Ansprüchen auf wiederkehrende Leistungen ist der gegenwärtige Capitalswert des Bezugsrechtes anzusetzen. Verzinslichen Forderungen muss, sofern sich nicht aus der mündlichen Verhandlung oder aus den vorliegenden Acten etwas anderes ergibt, ein einjähriger Zinsenrückstand hinzugeschlagen und unter derselben Beschränkung auch bei Rechten auf den Bezug wiederkehrender Leistungen ein einjähriger Rückstand der fällig gewordenen Leistungen angenommen werden. Simultanhypotheken sind bei jeder Liegenschaft nach dem im §. 222 Absatz 2, angegebenen Verhältnisse in Ansatz zu bringen; es sind jedoch der Berechnung, wenn alle mit der Simultanhypothek belasteten Liegenschaften versteigert werden, statt der Reste der Vertheilungsmassen die ermittelten Schätzwerte, wenn hingegen nur einzelne der simultan haftenden Liegenschaften versteigert werden, die Einheitswerte sämmtlicher simultan haftenden Liegenschaften zugrunde zu legen. Die Finanzbehörden sind zur Auskunft über die Einheitswerte verpflichtet.
-(2) Forderungen von unbestimmter Höhe sind nach dem angegebenen Höchstbetrage in Ansatz zu bringen; vorgemerkte Forderungen sind nur zu berücksichtigen, wenn die Rechtfertigungsfrist noch nicht abgelaufen ist oder der Rechtfertigungsprocess schon anhängig gemacht wurde.
-(3) Lasten und Rechte, die vom Ersteher ohne Anrechnung auf das Meistbot zu übernehmen oder nach Durchführung des Versteigerungsverfahrens ohne Anspruch auf Entschädigung zu löschen sind (§. 150), bleiben bei der vorläufigen Feststellung des Lastenstandes außer Ansatz.
-
-## § 167
-<!-- {"label":"§ 167","id":"NOR12021090","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
-
-**§. 167.**
-(1) Der Beschluss, durch welchen der Lastenstand vorläufig festgestellt wird, ist innerhalb acht Tagen nach der Tagsatzung dem Antragsteller, sowie den übrigen zur Tagsatzung geladenen Personen in schriftlicher Ausfertigung zuzustellen. Die Feststellung hat die Grundlage für die Beurtheilung der Zulässigkeit eines Widerspruches wegen mangelnder Deckung pfandrechtlich sichergestellter Ansprüche zu bilden (§§. 190 ff.); sie ist für die spätere Vertheilung des Meistbotes nicht bindend.
-(2) Gegen die Feststellung kann von jeder der zur Tagsatzung geladenen Personen Recurs erhoben werden.
-(3) Bei der Vorlage des Recurses hat das Executionsgericht dem Recursgerichte mitzutheilen, für welchen Tag der Versteigerungstermin anberaumt ist. Die Entscheidung über den Recurs muss dem Executionsgerichte spätestens am dritten Tage vor dem anberaumten Versteigerungstermine zugehen; gegen diese Entscheidung ist jeder weitere Recurs unzulässig.
-
-## § 168
-<!-- {"label":"§ 168","id":"NOR12021091","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
-
-**§. 168.**
-(1) Der Verpflichtete, sowie die übrigen zur Tagsatzung erschienenen Personen, die bei der Verhandlung wissentlich Unrichtiges vorbringen, haften dem betreibenden Gläubiger für den ihm dadurch verursachten Schaden; überdies kann das Gericht gegen diese Personen Muthwillensstrafen verhängen.
-(2) Der Antrag auf Schadenersatz kann vom betreibenden Gläubiger nach Durchführung des Versteigerungsverfahrens beim Executionsgerichte gestellt werden; das Gericht hat den Schaden nach freier Überzeugung festzustellen (§. 273 der Civilprocessordnung). Nach Rechtskraft des Beschlusses kann vom betreibenden Gläubiger beim Executionsgerichte wider den Schadenersatzpflichtigen die Execution beantragt werden.
-
 ## § 169
-<!-- {"label":"§ 169","id":"NOR12021092","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 169","id":"NOR40009534","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-**Versteigerungstermin.**
+**Anberaumung des Versteigerungstermins**
 **§. 169.**
-(1) Nach Feststellung der Versteigerungsbedingungen bestimmt das Gericht mittels öffentlicher Bekanntmachung (Edict) den Versteigerungstermin.
+(1) Nach Ablauf der Einwendungsfrist gegen den Schätzwert bestimmt das Gericht den Versteigerungstermin.
 (2) Dieser ist nach Ermessen des Gerichtes auf ein bis zwei Monate hinaus anzuberaumen. Zwischen der Bewilligung der Versteigerung und dem Versteigerungstermine muss ein Zeitraum von mindestens drei Monaten liegen; auf Wiederversteigerungen und auf neuerliche Versteigerungen infolge Versagung des Zuschlages (§. 188) findet letztere Bestimmung keine Anwendung.
-(3) Vor Eintritt der Rechtskraft der Versteigerungsbewilligung und vor rechtskräftiger Feststellung der Versteigerungsbedingungen darf die Versteigerung nicht vorgenommen werden.
-(4) Ist zur Zeit der Anberaumung des Versteigerungstermines die Frist zur Anfechtung des die Versteigerungsbedingungen feststellenden Beschlusses noch nicht verstrichen oder ein gegen diesen Beschluss angebrachter Recurs noch anhängig, so hat das Executionsgericht behufs Hintanhaltung einer Vereitlung des Versteigerungstermines bei der Terminsanberaumung hierauf entsprechend Rücksicht zu nehmen.
+(3) Vor Eintritt der Rechtskraft der Versteigerungsbewilligung und vor rechtskräftiger Entscheidung nach § 146 Abs. 1 darf die Versteigerung nicht vorgenommen werden.
+(4) Ist zur Zeit der Anberaumung des Versteigerungstermins die Frist zur Anfechtung des die Versteigerungsbedingungen ändernden Beschlusses noch nicht verstrichen oder ein gegen diesen Beschluss angebrachter Rekurs noch anhängig, so hat das Exekutionsgericht bei der Terminsanberaumung darauf entsprechend Rücksicht zu nehmen.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR12021093","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 170","id":"NOR40009536","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 170.
-Das Versteigerungsedict muss enthalten:
-- 1. die deutliche Bezeichnung der zur Versteigerung gelangenden Liegenschaft unter kurzer Bezeichnung des mit derselben zu versteigernden Zubehörs, die Angabe des Wertes der Liegenschaft und des Zubehörs und bei Versteigerung von Liegenschaftsantheilen auch die Angabe der Größe des Antheiles. Bei Liegenschaften, die in einem öffentlichen Buche nicht eingetragen sind, ist außerdem der gegenwärtige Besitzer der Liegenschaft zu nennen;
-- 2. Zeit und Ort der Versteigerung und Angabe des geringsten Gebotes;
-- 3. die Mittheilung, dass die Versteigerungsbedingungen und die auf die Liegenschaft sich beziehenden Urkunden, Schätzungsprotokolle u. s. w. bei dem zu benennenden Executionsgerichte eingesehen werden können;
-- 4. die Bekanntmachung, dass von den Personen, für welche zur Zeit an der Liegenschaft Rechte oder Lasten begründet sind oder im Laufe des Versteigerungsverfahrens begründet werden, nur diejenigen von den weiteren Vorkommnissen des Versteigerungsverfahrens durch besondere Zustellung verständigt werden, welche im Sprengel des Executionsgerichtes wohnen oder dem Gerichte einen am Gerichtsorte wohnhaften Zustellungsbevollmächtigten namhaft machen, während alle übrigen durch Anschlag bei Gericht von den Vorkommnissen des weiteren Verfahrens in Kenntnis gesetzt werden würden. In Ansehung der im §. 172 Z. 1 bezeichneten öffentlichen Organe findet letztere Bestimmung keine Anwendung;
-- 5. die Aufforderung, Rechte an der Liegenschaft, welche die Versteigerung unzulässig machen würden, spätestens im Versteigerungstermine vor Beginn der Versteigerung bei Gericht anzumelden, widrigens sie zum Nachteile eines gutgläubigen Erstehers in Ansehung der Liegenschaft selbst nicht mehr geltend gemacht werden könnten.
+Inhalt des Versteigerungsedikts
+§ 170. Das Versteigerungsedikt muss enthalten:
+- 1. die deutliche Bezeichnung der zur Versteigerung gelangenden Liegenschaft unter Angabe der genauen Adresse, der Einlagezahl und der Katastralgemeinde,
+- 2. eine kurze Bezeichnung des mitzuversteigernden Zubehörs,
+- 3. die Angabe des Wertes der Liegenschaft und des Zubehörs,
+- 4. die Grundstücksgröße und bei der Versteigerung von Liegenschaftsanteilen auch die Angabe der Größe des Anteils und, wenn damit Wohnungseigentum verbunden ist, einen Hinweis darauf und auf die Größe der Wohnung und der sonstigen Räumlichkeiten, die ausschließlich genutzt werden können (§ 1 Abs. 1 WEG),
+- 5. zusätzlich können die Benutzungsart und sonstige nach Auffassung des Verkehrs wesentliche Umstände aufgenommen werden,
+- 6. Zeit und Ort der Versteigerung, die Höhe des Vadiums und des geringsten Gebots,
+- 7. die Mitteilung, dass die auf die Liegenschaft sich beziehenden Urkunden, Schätzungsprotokolle usw. bei dem zu benennenden Exekutionsgericht eingesehen werden können und Ablichtungen des gesamten Schätzungsgutachtens gegen Kostenersatz erhältlich sind und eine Kurzfassung aus der Ediktsdatei zu ersehen ist,
+- 8. die Bezeichnung der Dienstbarkeiten, Ausgedinge und anderen nicht zu den Hypotheken gehörenden Lasten, welche der Ersteher ohne Anrechnung auf das Meistbot übernehmen muss,
+- 9. Festlegungen nach § 146 Abs. 1.
+
+## § 170a
+<!-- {"label":"§ 170a","id":"NOR40009537","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+
+**Weiterer Inhalt des Versteigerungsedikts**
+§ 170a. In das Versteigerungsedikt sind weiters aufzunehmen:
+- 1. die Aufforderung, Rechte an der Liegenschaft, welche die Versteigerung unzulässig machen würden, spätestens im Versteigerungstermin vor Beginn der Versteigerung bei Gericht anzumelden, widrigens sie zum Nachteil eines gutgläubigen Erstehers in Ansehung der Liegenschaft selbst nicht mehr geltend gemacht werden könnten,
+- 2. die Aufforderung an Gläubiger, für welche auf der Liegenschaft pfandrechtlich sichergestellte Forderungen haften, mit Ausnahme der Gläubiger mit bedingten Forderungen, bekannt zu geben, ob sie mit der Übernahme der Schuld durch den Ersteher unter gleichzeitiger Befreiung des bisherigen Schuldners einverstanden sind,
+- 3. die Aufforderung an die öffentlichen Organe, die zur Vorschreibung und Eintreibung der von der Liegenschaft zu entrichtenden Steuern, Zuschläge und sonstigen öffentlichen Abgaben berufen sind, in Ansehung der bereits pfandrechtlich sichergestellten Steuern, Zuschläge, Gebühren und sonstigen öffentlichen Abgaben sich nach Z 2 über die Art der Berichtigung dieser Ansprüche zu erklären und überdies spätestens im Versteigerungstermin vor Beginn der Versteigerung die bis dahin rückständigen, von der Liegenschaft zu entrichtenden, durch bücherliche Eintragung oder pfandweise Beschreibung noch nicht sichergestellten Steuern, Zuschläge, Gebühren und sonstigen öffentlichen Abgaben samt Zinsen und anderen Nebengebühren anzumelden, widrigens diese letzteren Ansprüche, ohne Rücksicht auf das ihnen sonst zustehende Vorrecht, erst nach voller Befriedigung des betreibenden Gläubigers aus der Verteilungsmasse berichtigt werden würden,
+- 4. bei Superädifikaten, die Aufforderung an alle Personen, die dingliche Rechte an dem zu versteigernden Superädifikat in Anspruch nehmen, ihre Rechte und Ansprüche innerhalb einer bestimmten Frist bei Gericht anzumelden, widrigens auf dieselben im Versteigerungsverfahren nur insoweit Rücksicht genommen würde, als sie sich aus den Exekutionsakten ergeben.
+
+## § 170b
+<!-- {"label":"§ 170b","id":"NOR40009538","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+
+Bekanntmachung des Versteigerungstermins
+§ 170b. (1) Das Versteigerungsedikt ist öffentlich bekannt zu machen.
+(2) (Anm.: tritt mit 1. 1. 2002 in Kraft)
+(3) (Anm.: tritt mit 1. 1. 2002 in Kraft)
 
 ## § 171
-<!-- {"label":"§ 171","id":"NOR12021094","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 171","id":"NOR40009539","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-**§. 171.**
-(1) Ausfertigungen des Versteigerungsedictes sind dem Verpflichteten, dem betreibenden Gläubiger und allen Personen zuzustellen, für welche nach den dem Gerichte darüber vorliegenden Ausweisen auf der Liegenschaft oder an den auf dieser Liegenschaft haftenden Rechten dingliche Rechte und Lasten bestehen oder Vorkaufsrechte einverleibt sind. Wenn für auf Inhaber lautende oder durch Indossament übertragbare Theilschuldverschreibungen Pfandrechte haften und diese Theilschuldverschreibungen von einer Unternehmung ausgegeben wurden, die unter besonderer staatlicher Aufsicht steht, so ist die für die Unternehmung bestimmte Ausfertigung des Versteigerungsedictes dem zur Aufsichtsübung berufenen Organe (Regierungscommissär) zuzustellen.
-(2) Gläubiger, für welche auf der Liegenschaft pfandrechtlich sichergestellte Forderungen haften, mit Ausnahme der Simultanpfandgläubiger und der Gläubiger mit bedingten Forderungen, sind gleichzeitig aufzufordern, spätestens acht Tage vor dem Versteigerungstermine die Erklärung abzugeben, ob sie die Berichtigung ihrer Forderungen durch Barzahlung verlangen oder mit der Übernahme der Schuld durch den Ersteher unter gleichzeitiger Befreiung des bisherigen Schuldners einverstanden sind. Dabei ist ihnen mitzutheilen, dass, wer nicht spätestens acht Tage vor dem Versteigerungstermine die Berichtigung durch Barzahlung fordert, mit der Übernahme der Schuld durch den Ersteher und der Entlassung seines früheren Schuldners einverstanden gilt; ein nachträgliches Verlangen der Barberichtigung kann nur mit Zustimmung des Erstehers berücksichtigt werden.
-(3) Wenn das Pfandrecht für Forderungen eingetragen ist, die aus einem gegebenen Credite, aus einer übernommenen Geschäftsführung oder aus dem Titel der Gewährleistung oder des Schadenersatzes entstehen können, ist an den Gläubiger außerdem die Aufforderung zu richten, spätestens im Versteigerungstermine vor Beginn der Versteigerung anzumelden, bis zu welchem Betrage ihm wider den Verpflichteten auf Grund des fraglichen Rechtsverhältnisses bestimmte Forderungen entstanden sind.
-(4) Diese Anmeldungen und Erklärungen sind beim Executionsgerichte schriftlich oder mündlich zu Protokoll anzubringen.
-(5) Die Zustellung des Versteigerungsedictes erfolgt nach den für die Zustellung von Klagen maßgebenden Vorschriften. Sofern das Executionsgericht mit der Anberaumung des Versteigerungstermines nicht bis nach Rechtskraft des die Versteigerungsbedingungen feststellenden Beschlusses zu warten für angemessen hält, ist die Verständigung vom Versteigerungstermine mit der Verständigung über die Versteigerungsbedingungen zu verbinden.
-(6) Der Versteigerungstermin ist außerdem in der Gemeinde, in welcher sich die zu versteigernde Liegenschaft befindet, in ortsüblicher Weise zu verlautbaren.
+**Zustellung des Versteigerungsedikts**
+§ 171. Ausfertigungen des Versteigerungsedikts sind dem Verpflichteten, dem betreibenden Gläubiger und allen Personen zuzustellen, für die nach den dem Gericht darüber vorliegenden Urkunden auf der Liegenschaft oder an den auf dieser Liegenschaft haftenden Rechten dingliche Rechte und Lasten bestehen oder Vorkaufsrechte einverleibt sind. Wird ein Miteigentumsanteil, mit dem nicht Wohnungseigentum verbunden ist, versteigert, so ist auch jedem Miteigentümer eine Ausfertigung des Edikts an die im Grundbuch angeführte Adresse zu übersenden.
 
 ## § 172
-<!-- {"label":"§ 172","id":"NOR12021095","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 172","id":"NOR40009540","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-**§. 172.**
-(1) Ausfertigungen des Versteigerungsedictes sind ferner zuzustellen:
-- 1. den öffentlichen Organen, welche zur Vorschreibung und Eintreibung der von der Liegenschaft zu entrichtenden Steuern, Zuschläge und sonstigen öffentlichen Abgaben berufen sind;
-- 2. wenn die Liegenschaft Eigenthum eines unter staatlicher Aufsicht stehenden Vereines oder einer solchen Gesellschaft oder Genossenschaft ist oder wenn zu Gunsten derartiger Vereine, Gesellschaften oder Genossenschaften auf der zu versteigernden Liegenschaft Forderungen oder Rechte haften, dem zur Ausübung der staatlichen Aufsicht bestellten Regierungscommissär;
-- 3. wenn die Liegenschaft Eigenthum einer öffentlichen, unter staatlicher Aufsicht stehenden Anstalt ist, der Aufsichtsbehörde, oder wenn die Liegenschaft zum Stammvermögen einer Gemeinde oder eines Bezirkes gehört, dem Landesausschusse;
-- 4. wenn die Liegenschaft Eigenthum einer durch Ausspruch einer Verwaltungsbehörde als öffentlich und gemeinnützig erklärten Anstalt ist, der staatlichen Verwaltungsbehörde erster Instanz, in deren Amtsbereiche sich die Liegenschaft befindet, oder wenn diese in einer Stadt mit eigenem Statut gelegen ist, der politischen Landesstelle.
-(2) Die in Abs. 1 Z 1 bezeichneten öffentlichen Organe sind bei Zustellung des Versteigerungsedictes aufzufordern, in Ansehung der bereits pfandrechtlich sichergestellten Steuern, Zuschläge, Gebüren und sonstigen öffentlichen Abgaben sich gemäß §. 171 Absatz 2, über die Art der Berichtigung dieser Ansprüche zu erklären und überdies spätestens im Versteigerungstermine vor Beginn der Versteigerung die bis dahin rückständigen, von der Liegenschaft zu entrichtenden, durch bücherliche Eintragung oder pfandweise Beschreibung noch nicht sichergestellten Steuern, Zuschläge, Gebüren und sonstigen öffentlichen Abgaben sammt Zinsen und anderen Nebengebüren anzumelden widrigens diese letzteren Ansprüche, ohne Rücksicht auf das ihnen sonst zustehende Vorrecht, erst nach voller Befriedigung des betreibenden Gläubigers aus der Vertheilungsmasse berichtigt werden würden.
+**Weitere Zustellungen**
+§ 172. Personen, zugunsten deren vor Aufnahme des Versteigerungsediktes in die Ediktsdatei um Einverleibung dinglicher Rechte und Lasten oder eines Vorkaufsrechtes im Grundbuch angesucht wurde, ist, falls sie von der Versteigerung noch nicht verständigt sind, eine Ausfertigung des Versteigerungsediktes zuzustellen.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR12021096","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 173","id":"NOR40009542","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-**§. 173.**
-(1) Das Executionsgericht hat von amtswegen zu verfügen, dass die Anberaumung des Versteigerungstermines im öffentlichen Buche bei der zu versteigernden Liegenschaft angemerkt werde.
-(2) Den Personen, zu Gunsten deren vor Vollzug dieser Anmerkung um Einverleibung dinglicher Rechte und Lasten oder eines Vorkaufsrechtes angesucht wurde, ist, falls sie von der Versteigerung noch nicht verständigt sind, eine Ausfertigung des Versteigerungsedictes (§. 171 Absatz 2 und 3) zuzustellen.
+**Verständigung bei einem Superädifikat**
+§ 173. Bei einem Superädifikat ist eine Ausfertigung des Versteigerungsedikts auch dem Eigentümer der Liegenschaft, auf dem sich das Superädifikat befindet, zu übersenden.
 
 ## § 174
-<!-- {"label":"§ 174","id":"NOR12021097","since":"1898-01-01"} -->
+<!-- {"label":"§ 174","id":"NOR40009543","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 174.
-Für Personen, an welche die Zustellung der Edictsausfertigung voraussichtlich nicht rechtzeitig bewirkt werden kann oder an welche die Zustellung fruchtlos versucht wurde, hat das Gericht einen Curator zu bestellen, dem die Ausfertigung zu behändigen ist (§. 162 Absatz 2 und 3).
+Kuratorbestellung
+§ 174. (1) Für Personen, an die die Zustellung der Ediktsausfertigung voraussichtlich nicht rechtzeitig bewirkt werden kann oder an die die Zustellung fruchtlos versucht wurde, hat das Gericht einen Kurator zu bestellen, dem die Ausfertigung zuzustellen ist. Die Bestellung ist öffentlich bekannt zu machen.
+(2) Soweit ein Widerstreit der Interessen nicht zu besorgen ist, kann dieselbe Person für mehrere Beteiligte zum Kurator bestellt werden. Das Exekutionsgericht hat den Kurator zu entheben, wenn die Person, für welche er bestellt ist, selbst erscheint oder dem Gericht einen anderen Vertreter namhaft macht oder ihre Interessen eine weitere Vertretung nicht mehr erfordern.
+(3) (Anm.: tritt mit 1. 1. 2002 in Kraft)
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR12021098","since":"1898-01-01"} -->
+<!-- {"label":"§ 175","id":"NOR40009545","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 175.
+**Prüfungspflichten und Anordnungen des Gerichts**
+**§. 175.**
 Das Gericht hat sich spätestens vierzehn Tage vor dem Versteigerungstermine durch Prüfung der Urkunden, welche zum Beweise der Kundmachung und der Zustellung zu dienen haben, die Gewissheit zu verschaffen, dass die in Beziehung auf die Bekanntmachung und Zustellung des Versteigerungsedictes ertheilten Anordnungen befolgt wurden. Bei wahrgenommenen Mängeln sind die erforderlichen Berichtigungen, Ergänzungen und Curatorsbestellungen in der Art zu verfügen, dass die Versteigerung in dem für sie bestimmten Termine ungehindert vorgenommen werden kann.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR12021099","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 176","id":"NOR40009546","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-**§. 176.**
-(1) Der Verpflichtete hat in der Zeit zwischen der Bekanntmachung und der Vornahme der Versteigerung Kauflustigen die Besichtigung der Liegenschaft und ihres Zubehörs zu gestatten.
-(2) Für die Besichtigung sind vom Gerichte auf Antrag unter thunlichster Berücksichtigung der Verhältnisse des Verpflichteten und der Anforderungen des ungestörten Wirtschaftsbetriebes bestimmte Tage und Stunden festzusetzen. Die Besichtigungszeit ist den Personen, welche in die Versteigerungsbedingungen und sonstigen Urkunden (§. 170 Z 3) Einsicht nehmen, bekanntzugeben.
+Besichtigung der Liegenschaft
+§. 176.
+(1) Der Verpflichtete hat in der Zeit zwischen der Bekanntmachung und der Vornahme der Versteigerung Kauflustigen die Besichtigung der Liegenschaft und ihres Zubehörs zu gestatten. Auch Dritte haben die Besichtigung zu dulden.
+(2) Für die Besichtigung sind vom Gerichte auf Antrag unter thunlichster Berücksichtigung der Verhältnisse des Verpflichteten und der Anforderungen des ungestörten Wirtschaftsbetriebes bestimmte Tage und Stunden festzusetzen. Sie (Anm.: gemeint: Die Besichtigungszeit) ist dem Verpflichteten und Dritten mitzuteilen; bei Häusern mit mehr als zwei vermieteten Wohnungen kann dies durch Anschlag im Haus geschehen.
 
 ## § 177
-<!-- {"label":"§ 177","id":"NOR12038993","since":"1997-05-01","amended_by":"BGBl. Nr. 759/1996"} -->
+<!-- {"label":"§ 177","id":"NOR40009548","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 177.
+**Versteigerungstermin**
+**§. 177.**
 (1) Der Versteigerungstermin ist öffentlich; er ist in der Regel an der Gerichtsstelle abzuhalten. Aus wichtigen Gründen kann die Versteigerung auf Antrag an dem Orte vorgenommen werden, an dem sich die Liegenschaft befindet.
-(2) Bei dem Termine sind nebst den Versteigerungsbedingungen alle das Versteigerungsverfahren betreffenden Urkunden, insbesondere der Catasterauszug, die Bestätigungen über die Steuerleistung, die Protokolle über die vorgenommenen Beschreibungen und Schätzungen, sowie die zum Nachweise der geschehenen Bekanntmachungen und Zustellungen dienenden Urkunden zur Einsicht aufzulegen.
+(2) Bei dem Termin sind alle das Versteigerungsverfahren betreffenden Urkunden, insbesondere der Katasterauszug, das Schätzungsgutachten und die zum Nachweis der geschehenen Bekanntmachungen und Zustellungen dienenden Urkunden zur Einsicht aufzulegen.
 (3) Die Leitung des Termins und der Versteigerung obliegt dem Richter. Er ist befugt, alle zur Wahrung der Ruhe und Ordnung, sowie zur Hintanhaltung unerlaubter Verabredungen, Einschüchterungen und sonstiger Verhinderungen von Anboten nöthigen Verfügungen zu treffen und sie zwangsweise, erforderlichenfalls mit Unterstützung der den Sicherheitsbehörden zur Verfügung stehenden Organe des öffentlichen Sicherheitsdienstes, durchzuführen. Er hat über alle während der Versteigerung von einzelnen Betheiligten vorgebrachten Einwendungen und Anträge zu entscheiden, unbeschadet der Befugnis dieser Personen, gegen die Ertheilung des Zuschlages später Widerspruch zu erheben.
+(4) Vereinbarungen, wonach jemand verspricht, bei einer Versteigerung als Mitbieter nicht zu erscheinen oder nur bis zu einem bestimmten Preis oder sonst nur nach einem gegebenen Maßstab oder gar nicht mitzubieten, sind ungültig. Die für die Erfüllung dieses Versprechens zugesicherten Beträge, Geschenke oder andere Vorteile können nicht eingeklagt werden. Was dafür wirklich gezahlt oder übergeben worden ist, kann zurückgefordert werden.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR12021101","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 178","id":"NOR40009549","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Verfahrensablauf**
 **§. 178.**
-(1) Nach Aufruf der Sache sind im Versteigerungstermine auf Verlangen die Versteigerungsbedingungen zu verlesen. Sodann hat der Richter bekannt zu geben:
-- 1. die Höhe der Steuern, Zuschläge, Gebüren und sonstigen öffentlichen Abgaben sammt Nebengebüren, deren Barzahlung verlangt wird (§. 172 Abs. 2);
-- 2. die von den Gläubigern in Bezug auf die Berichtigung ihrer Ansprüche oder die Übernahme der Schuld durch den Ersteher abgegebenen Erklärungen (§. 171 Absatz 2);
-- 3. die Höhe der auf Grund eines Credit- oder Cautionsverhältnisses vom Gläubiger angemeldeten Forderungen (§. 171 Absatz 3).
+(1) Vor der Aufforderung zum Bieten hat der Richter bekannt zu geben:
+- 1. die Höhe der Steuern, Zuschläge, Gebühren und sonstigen öffentlichen Abgaben samt Nebengebühren, deren Barzahlung verlangt wird;
+- 2. die von den Gläubigern in Bezug auf die Übernahme der Schuld durch den Ersteher abgegebenen Erklärungen;
+- 3. inwieweit von den gesetzlichen Versteigerungsbedingungen abgewichen wird;
+- 4. die Bestimmungen des § 148 und des § 177 Abs. 4.
 (2) Hierauf hat der Richter auf Befragen über die Versteigerungsbedingungen, über die Beträge der auf der Liegenschaft sichergestellten Forderungen, über die vom Ersteher zu übernehmenden Lasten, sowie über alle sonstigen die zu versteigernde Liegenschaft betreffenden Verhältnisse, sofern diese aus den Acten zu entnehmen sind, die erbetenen näheren Aufklärungen zu geben. Endlich ist die Reihenfolge zu verkünden, in welcher mehrere im selben Termine zur Versteigerung gelangende Liegenschaften desselben Verpflichteten, oder Antheile an Liegenschaften ausgeboten werden.
 
 ## § 179
-<!-- {"label":"§ 179","id":"NOR12021102","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 179","id":"NOR40009550","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Aufforderung zum Bieten**
 **§. 179.**
 (1) Hierauf wird zum Bieten aufgefordert.
-(2) Die Aufforderung zum Bieten darf erst nach Ablauf einer halben Stunde seit der als Beginn des Termines festgesetzten Zeit erfolgen.
+(2) Der die Versteigerung leitende Richter kann Versteigerungsstufen vorgeben. Die vorgegebenen Versteigerungsstufen dürfen höchstens drei Prozent des Schätzwerts betragen.
 
 ## § 180
-<!-- {"label":"§ 180","id":"NOR12021103","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+<!-- {"label":"§ 180","id":"NOR40009551","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 180.
+**Zulassung von Anboten und von Vertretern**
+**§. 180.**
 (1) Der Verpflichtete ist vom Bieten im eigenen und im fremden Namen ausgeschlossen. Gleiches gilt von dem den Termin leitenden Richter, dem Schriftführer und Ausrufer.
-(2) Anbote eines Vertreters dürfen nur zugelassen werden, wenn dessen Vertretungsbefugnis durch öffentliche Urkunden oder durch öffentlich beglaubigte Vollmacht nachgewiesen ist. Diese Urkunden sind bei den Gerichtsacten zurückzubehalten. Wenn dieser Nachweis dem Richter vor Beginn der Versteigerung erbracht wird, kann er auf Antrag beim Vorhandensein erheblicher Gründe gestatten, dass der Name des Vollmachtgebers erst nach Schluss der Versteigerung öffentlich bekanntgegeben werde. Der Beglaubigung der Vollmacht bedarf es nicht, wenn als Bevollmächtigter ein dem Gerichte bekannter Rechtsanwalt oder Notar einschreitet, der die Echtheit der Unterschrift unter Berufung auf seinen Amtseid bestätigt.
+(2) Anbote eines Vertreters dürfen nur zugelassen werden, wenn dessen Vertretungsbefugnis durch öffentliche Urkunden oder durch öffentlich beglaubigte Vollmacht nachgewiesen ist. Diese Urkunden sind bei den Gerichtsacten zurückzubehalten. Wenn dieser Nachweis dem Richter vor Beginn der Versteigerung erbracht wird, kann er auf Antrag beim Vorhandensein erheblicher Gründe gestatten, dass der Name des Vollmachtgebers erst nach Schluss der Versteigerung öffentlich bekanntgegeben werde. Schreitet als Bevollmächtigter ein Rechtsanwalt oder Notar ein, so ersetzt die Berufung auf die ihm erteilte Bevollmächtigung deren urkundlichen Nachweis.
 (3) Vertreter des Verpflichteten sind zum Bieten nicht zuzulassen.
-(4) Anbote, welche den festgestellten Versteigerungsbedingungen nicht entsprechen, insbesondere die Anbote von Personen, welche, ohne vom Erlage eines Vadiums befreit zu sein, das in den Versteigerungsbedingungen geforderte Vadium nicht erlegt haben, sind nicht zuzulassen.
+(4) Angebote, die den gesetzlichen Anforderungen nicht entsprechen, sind nicht zuzulassen.
 (5) Jeder Bieter, dessen Anbot von dem den Termin leitenden Richter zugelassen wurde, bleibt an dasselbe gebunden, bis ein höheres Anbot abgegeben wird. Durch Einstellung des Verfahrens wird der Bieter von seiner Verpflichtung frei.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR12021104","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 181","id":"NOR40009552","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Schluss der Versteigerung**
 **§. 181.**
 (1) Die Versteigerung ist fortzusetzen, solange höhere Anbote abgegeben werden. Auf Verlangen eines oder mehrerer Bieter kann eine kurze Überlegungsfrist bewilligt werden.
-(2) Die Versteigerung ist zu schließen, wenn ungeachtet einer zweimaligen Aufforderung innerhalb fünf Minuten nach der zweiten Aufforderung ein höheres Anbot nicht mehr abgegeben wird. Hierauf sind die Anwesenden vom Richter aufmerksam zu machen.
+(2) Die Versteigerung ist zu schließen, wenn ungeachtet einer zweimaligen Aufforderung kein höheres Anbot abgegeben wird und der Meistbietende das Vadium erlegt hat.
 (3) Vor dem Schlusse der Versteigerung hat der den Termin leitende Richter das letzte Anbot noch einmal vernehmlich bekannt zu machen. Der Schluss der Versteigerung ist zu verkünden.
 
 ## § 182
-<!-- {"label":"§ 182","id":"NOR12021105","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 182","id":"NOR40009553","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-**§. 182.**
+Widerspruchserhebung
+§. 182.
 (1) Nach Schluss der Versteigerung sind die Personen, die mitgeboten haben, sowie alle Anwesenden, die gemäß §§. 171 bis 173 vom Versteigerungstermine zu verständigen waren, vom Richter über die Gründe, aus welchen gegen die Ertheilung des Zuschlages Widerspruch erhoben werden kann, zu belehren und sodann zu befragen, ob und aus welchen Gründen sie Widerspruch erheben. Ein Widerspruch gegen die Ertheilung des Zuschlages wird nur berücksichtigt, wenn er im Versteigerungstermine selbst erhoben wird. Dasselbe gilt für das Vorbringen von Thatsachen, durch welche ein erhobener Widerspruch entkräftet werden soll.
 (2) Auf Erklärungen, welche nach Schluss des Versteigerungsprotokolles erfolgen, auf Vorbehalte und unbestimmte Erklärungen, sowie auf einen Widerspruch, der sich auf Umstände stützt, durch welche das Recht des Widersprechenden nicht berührt wird, ist bei der Entscheidung über die Ertheilung des Zuschlages kein Bedacht zu nehmen.
 
 ## § 183
-<!-- {"label":"§ 183","id":"NOR12021106","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+<!-- {"label":"§ 183","id":"NOR40009554","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 Ertheilung des Zuschlages.
 §. 183.
-(1) Wird kein Widerspruch erhoben, so ist dem Meistbietenden, dessen Anbot der Richter für zulässig befunden hat, der Zuschlag gleich im Versteigerungstermine mittels Beschlusses zu ertheilen und dieser Beschluss zu verkünden. Der Beschluss ist überdies dem Verpflichteten, dem betreibenden Gläubiger und dem Meistbietenden innerhalb acht Tagen nach dem Versteigerungstermine in schriftlicher Ausfertigung zuzustellen.
-(2) In dieser Ausfertigung sind die versteigerte Liegenschaft, das auf den Ersteher übergehende Zubehör, der Ersteher, das Gebot, für welches, und die Bedingungen, unter welchen der Zuschlag ertheilt wurde, zu bezeichnen. Die Angabe des Zubehörs kann durch Bezugnahme auf die bei Gericht liegenden Beschreibungs- und Schätzungsprotokolle, die Angabe der Bedingungen des Zuschlages durch Bezugnahme auf die gerichtlich festgestellten Versteigerungsbedingungen geschehen.
-(3) Die Ertheilung des Zuschlages ist innerhalb acht Tagen nach dem Versteigerungstermine durch Anschlag an der Gerichtstafel zu verlautbaren und im öffentlichen Buche anzumerken (§ 72 Allgemeines Grundbuchsgesetz 1955). In der Verlautbarung der Zuschlagsertheilung ist die Höhe des erzielten Meistbotes, die für die Überreichung von Überboten offenstehende Frist und der Mindestbetrag des zulässigen Überbotes bekanntzumachen.
+(1) Wird kein Widerspruch erhoben, so ist dem Meistbietenden, dessen Anbot der Richter für zulässig befunden hat, der Zuschlag gleich im Versteigerungstermine mittels Beschlusses zu ertheilen und dieser Beschluss zu verkünden. Der Beschluss ist überdies dem Verpflichteten, dem betreibenden Gläubiger und dem Meistbietenden innerhalb acht Tagen nach dem Versteigerungstermine in schriftlicher Ausfertigung zuzustellen. Bei Superädifikaten ist vom Zuschlag auch der Eigentümer der Liegenschaft, auf dem sich das Superädifikat befindet, zu verständigen. Unterliegt die Übertragung des Eigentums landesgesetzlichen Grundverkehrsgesetzen, so ist der Zuschlag unter Vorbehalt zu erteilen und bei Vorliegen der von dem jeweiligen Grundverkehrsgesetz festgelegten Voraussetzung für rechtswirksam zu erklären.
+(2) In dieser Ausfertigung sind die versteigerte Liegenschaft, das auf den Ersteher übergehende Zubehör, der Ersteher, das Gebot, für welches, und die Bedingungen, unter welchen der Zuschlag ertheilt wurde, zu bezeichnen. Die Angabe des Zubehörs kann durch Bezugnahme auf das Schätzungsgutachten, die Angabe der Bedingungen des Zuschlags durch Bezugnahme auf die Versteigerungsbedingungen geschehen.
+(3) Die Erteilung des Zuschlags ist innerhalb von acht Tagen nach dem Versteigerungstermin öffentlich bekannt zu machen und im Grundbuch anzumerken. In der Bekanntmachung der Zuschlagserteilung ist die Höhe des erzielten Meistbots anzugeben. Ist ein Überbot zulässig, so ist die für die Überreichung von Überboten offenstehende Frist und der Mindestbetrag des zulässigen Überbots öffentlich bekannt zu machen.
 (4) Wer vom Versteigerungstermine zu verständigen war, kann beantragen, dass diese Verlautbarung auf seine Kosten in die für amtliche Kundmachungen im Lande bestimmte Zeitung eingeschaltet werde.
 (5) Die Bestimmungen der Absätze 3 und 4 kommen auch dann zur Anwendung, wenn der Zuschlag unter Abweisung eines erhobenen Widerspruches ertheilt wird.
 
 ## § 184
-<!-- {"label":"§ 184","id":"NOR12021107","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 184","id":"NOR40009556","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-**§. 184.**
+Widerspruchsgründe
+§. 184.
 (1) Ein Widerspruch gegen die Ertheilung des Zuschlages an den Meistbietenden kann nur darauf gestützt werden, dass:
 - 1. die Frist zwischen dem Tage, an welchem der Versteigerungstermin anberaumt wurde, und dem Versteigerungstermine nicht einmal einen Monat betragen hat;
 - 2. die Bekanntmachung des Versteigerungstermines nicht den vorgeschriebenen Inhalt hatte oder nicht in der gesetzlich bestimmten Art veröffentlicht wurde;
 - 3. nicht alle vom Versteigerungstermin zu verständigenden Personen verständigt wurden;
 - 4. das Versteigerungsverfahren ohne Rücksicht auf einen etwa gefassten Einstellungsbeschluss fortgesetzt wurde;
 - 5. bei der Versteigerung die Bestimmungen der §§. 180 und 181 nicht beachtet oder ein Bieter mit Unrecht zurückgewiesen wurde;
-- 6. die Bedingungen, unter welchen das höchste Anbot abgegeben wurde, von den festgestellten Versteigerungsbedingungen abweichen, oder das Anbot, für welches der Zuschlag verlangt wird, nach diesen Versteigerungsbedingungen nicht zugelassen werden durfte;
-- 7. dem Meistbietenden die Fähigkeit zum Vertragsabschlusse oder zum Erwerbe der zu versteigernden Liegenschaft fehlt oder das höchste Anbot durch einen nicht gehörig ausgewiesenen Vertreter abgegeben wurde;
-- 8. das höchste Anbot nicht ausreicht, um die pfandrechtlich sichergestellte, dem betreibenden Gläubiger vorausgehende Forderung des Widerspruch erhebenden Gläubigers sammt ihren Nebengebüren voll zu berichtigen.
+- 6. die Bedingungen, unter denen das höchste Anbot abgegeben wurde, von den Versteigerungsbedingungen abweichen, oder das Anbot, für das der Zuschlag verlangt wird, nach diesen Versteigerungsbedingungen nicht zugelassen werden durfte;
+- 7. dem Meistbietenden die Fähigkeit zum Vertragsabschlusse oder zum Erwerbe der zu versteigernden Liegenschaft fehlt oder das höchste Anbot durch einen nicht gehörig ausgewiesenen Vertreter abgegeben wurde.
+- 8. (Anm.: aufgehoben durch BGBl. I Nr. 59/2000)
 (2) Die für den Widerspruch angeführten Gründe sind von amtswegen festzustellen.
 
 ## § 185
-<!-- {"label":"§ 185","id":"NOR12021108","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 185","id":"NOR40009558","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Entscheidung über den Widerspruch**
 **§. 185.**
 (1) Über einen erhobenen Widerspruch ist in der Regel gleich im Versteigerungstermine mittels Beschlusses zu entscheiden.
 (2) Versagt der Richter infolge des Widerspruches den Zuschlag, so ist nach Anhörung derjenigen Anwesenden, die vom Versteigerungstermine zu verständigen waren, mit Rücksicht auf die Beschaffenheit des geltend gemachten Mangels darüber zu entscheiden, ob die Versteigerung, nöthigenfalls nach vorheriger Behebung des Mangels, sogleich wieder aufgenommen und fortgesetzt werde, oder ob zur Durchführung der Versteigerung ein neuer Termin anzuordnen sei. Ersterenfalls sind, soweit nicht die Gründe des für berechtigt erkannten Widerspruches entgegenstehen, die Bieter, die bei der geschlossenen Versteigerung mitgewirkt haben, an ihre früher abgegebenen, nicht durch ein höheres Anbot entkräfteten Anbote gebunden.
 (3) Wenn über einen erhobenen Widerspruch nicht gleich im Versteigerungstermine entschieden werden kann, so ist der Beschluss, mittels dessen über den Widerspruch entschieden wird, innerhalb acht Tagen nach dem Versteigerungstermine dem Meistbietenden, dem betreibenden Gläubiger, dem Verpflichteten sowie allen sonst jeweils zum Recurse berechtigten Personen in schriftlicher Ausfertigung (§. 183 Absatz 2) zuzustellen.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR12021109","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+<!-- {"label":"§ 186","id":"NOR40009559","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 186.
-(1) Der Zuschlag ist zu versagen, wenn ein begründeter Widerspruch erhoben wurde oder wenn das Vorhandensein der im §. 184 Abs. 1 Z. 2, 3, 4, 6 und 7 angegebenen Mängel auf eine andere Weise offenbar wurde.
-(2) Wegen des im §. 184 Abs. 1 Z. 3 angeführten Umstandes ist der Zuschlag nicht zu versagen, wenn die nicht geladenen Personen dessenungeachtet im Versteigerungstermine erschienen sind oder zu demselben einen Vertreter entsendet haben. Auf den Mangel eines gesetzmäßigen Vadiums, sowie auf das Fehlen des Nachweises der Vertretungsbefugnis oder Bevollmächtigung ist trotz Widerspruches nicht Rücksicht zu nehmen, wenn diese Mängel vor Entscheidung über den Zuschlag durch nachträglichen Erlag oder Ergänzung der Sicherheit oder durch nachträgliche Beibringung der im §. 180 bezeichneten Urkunden beseitigt werden.
-(3) Die Versagung des Zuschlages ist im öffentlichen Buche anzumerken. Diese Anmerkung hat die Folge, dass im Falle der Aufhebung des Beschlusses in höherer Instanz die Rechtswirkungen der Anmerkung der Versteigerung (§ 72 Allgemeines Grundbuchsgesetz 1955), auf den Zeitpunkt der Anmerkung der Zuschlagsversagung zurückbezogen werden.
+**Versagung des Zuschlags**
+**§. 186.**
+(1) Der Zuschlag ist zu versagen, wenn ein begründeter Widerspruch erhoben wurde oder wenn das Vorhandensein der im §. 184 Abs. 1 Z 2, 3, 4, 6 und 7 angegebenen Mängel auf eine andere Weise offenbar wurde.
+(2) Wegen des im §. 184 Abs. 1 Z 3 angeführten Umstandes ist der Zuschlag nicht zu versagen, wenn die nicht geladenen Personen dessenungeachtet im Versteigerungstermine erschienen sind oder zu demselben einen Vertreter entsendet haben. Auf den Mangel eines gesetzmäßigen Vadiums, sowie auf das Fehlen des Nachweises der Vertretungsbefugnis oder Bevollmächtigung ist trotz Widerspruches nicht Rücksicht zu nehmen, wenn diese Mängel vor Entscheidung über den Zuschlag durch nachträglichen Erlag oder Ergänzung der Sicherheit oder durch nachträgliche Beibringung der im §. 180 bezeichneten Urkunden beseitigt werden.
+(3) Die Versagung des Zuschlages ist im öffentlichen Buche anzumerken. Diese Anmerkung hat die Folge, dass im Falle der Aufhebung des Beschlusses in höherer Instanz die Rechtswirkungen der Anmerkung der Erteilung des Zuschlages (§ 72 GBG) auf den Zeitpunkt der Anmerkung der Zuschlagsversagung zurückbezogen werden.
 
 ## § 187
-<!-- {"label":"§ 187","id":"NOR12021110","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 187","id":"NOR40009560","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 187.
-(1) Der Beschluss, durch welchen der Zuschlag ertheilt wird, kann nur von denjenigen Personen mittels Recurs angefochten werden, welche im Versteigerungstermine anwesend und wegen Erhebung des Widerspruchs zu befragen waren. Die Anfechtung kann auf einen der im §. 184 angeführten Umstände oder darauf gegründet werden, dass der Zuschlag mit dem Inhalte des über den Versteigerungstermin aufgenommenen Protokolles oder anderer nach Vorschrift dieses Gesetzes bei der Entscheidung über den Zuschlag zu berücksichtigender Acten nicht übereinstimmt, oder dass sich das Meistbot auf ein anderes Grundstück bezieht. Wegen der im §. 184 angeführten Mängel Recurs einzulegen, sind nur jene Personen befugt, welche wegen dieser Mängel im Versteigerungstermine erfolglos Widerspruch erhoben haben. Der in §. 184 Abs. 1 Z. 3, angeführte Mangel kann innerhalb einer Frist von 14 Tagen nach dem Versteigerungstermine von den gemäß § 171 Absatz 1, von der Versteigerung zu verständigenden Personen auch dann mit Rekurs geltend gemacht werden, wenn sie im Versteigerungstermine nicht anwesend waren.
+**Rekurs gegen Zuschlagserteilung oder –versagung**
+**§. 187.**
+(1) Der Beschluss, durch welchen der Zuschlag ertheilt wird, kann nur von denjenigen Personen mittels Recurs angefochten werden, welche im Versteigerungstermine anwesend und wegen Erhebung des Widerspruchs zu befragen waren. Die Anfechtung kann auf einen der im §. 184 angeführten Umstände oder darauf gegründet werden, dass der Zuschlag mit dem Inhalte des über den Versteigerungstermin aufgenommenen Protokolles oder anderer nach Vorschrift dieses Gesetzes bei der Entscheidung über den Zuschlag zu berücksichtigender Acten nicht übereinstimmt, oder dass sich das Meistbot auf ein anderes Grundstück bezieht. Wegen der im §. 184 angeführten Mängel Recurs einzulegen, sind nur jene Personen befugt, welche wegen dieser Mängel im Versteigerungstermine erfolglos Widerspruch erhoben haben. Der in §. 184 Abs. 1 Z 3, angeführte Mangel kann innerhalb einer Frist von 14 Tagen nach dem Versteigerungstermine von den gemäß § 171 erster Satz von der Versteigerung zu verständigenden Personen auch dann mit Rekurs geltend gemacht werden, wenn sie im Versteigerungstermine nicht anwesend waren.
 (2) Die vom Gerichte als Ersteher bezeichnete Person kann die Ertheilung des Zuschlages auch dann anfechten, wenn ihr der Zuschlag nicht, oder unter anderen als den in der Ausfertigung des Zuschlagsbeschlusses angegebenen Bedingungen zu ertheilen gewesen wäre.
 (3) Der Recurs gegen die Versagung des Zuschlages kann nur darauf gestützt werden, dass die Versagung mit dem Inhalte des über den Versteigerungstermin aufgenommenen Protokolles oder anderer nach Vorschrift dieses Gesetzes bei der Entscheidung über den Zuschlag zu berücksichtigender Acten nicht übereinstimmt oder dass keiner der in diesem Gesetze angegebenen Versagungsgründe vorliegt. Zur Anbringung eines solchen Recurses ist nicht berechtigt, wer im Versteigerungstermine gegen die Ertheilung des Zuschlages Widerspruch erhoben hat.
 (4) Von der Erledigung des Recurses sind der Meistbietende, der betreibende Gläubiger und der Verpflichtete in Kenntnis zu setzen, wenngleich sie nicht Beschwerdeführer sind.
 (5) Die nach der Recursentscheidung erforderlichen weiteren Verfügungen hat das Gericht erster Instanz von amtswegen zu treffen.
 
 ## § 188
-<!-- {"label":"§ 188","id":"NOR12021111","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 188","id":"NOR40009561","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Neuerliche Versteigerung**
 **§. 188.**
-(1) Nach Rechtskraft des den Zuschlag versagenden Beschlusses ist die vom Meistbietenden geleistete Sicherheit auf dessen Anlangen zurückzugeben, oder in dem Falle des §. 148 Absatz 2, das gegen den Meistbietenden erlassene Verbot aufzuheben und die bücherliche Anmerkung zu löschen.
-(2) Ist eine erneuerte Versteigerung zulässig, so wird hiezu auf Antrag des betreibenden Gläubigers neuerlich ein Versteigerungstermin anberaumt. Dieser Antrag muss jedoch innerhalb eines Monates nach Eintritt der Rechtskraft der Zuschlagsversagung beim Executionsgerichte angebracht werden, widrigens das Versteigerungsverfahren auf Antrag des Verpflichteten mit der Wirkung einzustellen ist, dass wegen derselben vollstreckbaren Forderung vom betreibenden Gläubiger vor Ablauf eines halben Jahres eine neuerliche Versteigerung der in Execution gezogenen Liegenschaft nicht beantragt werden kann. Diese Rechtsfolgen sind dem betreibenden Gläubiger bei der Verständigung von der Versagung des Zuschlages bekanntzugeben.
-(3) Der neue Versteigerungstermin ist unter Beobachtung der Vorschriften über die Bestimmung und Bekanntmachung des ersten Versteigerungstermines anzuberaumen, und es ist bei demselben die Versteigerung auf Grund der für den früheren Termin festgestellten Versteigerungsbedingungen vorzunehmen. Die Bestimmung des §. 170 Z 4 gilt auch in Bezug auf die Bekanntmachung des neuen Versteigerungstermines.
-(4) Kann die Versteigerung nach rechtskräftiger Versagung des Zuschlages nicht erneuert werden, so hat das Gericht das Versteigerungsverfahren einzustellen.
+(1) Nach Rechtskraft des den Zuschlag versagenden Beschlusses ist die vom Meistbietenden geleistete Sicherheit auf dessen Antrag oder von Amts wegen zurückgegeben oder im Fall des § 148 Abs. 3 das gegen den Meistbietenden erlassene Verbot aufzuheben und die bücherliche Anmerkung zu löschen.
+(2) Ist eine neuerliche Versteigerung zulässig, so ist von Amts wegen oder auf Antrag des betreibenden Gläubigers nach Eintritt der Rechtskraft der Zuschlagsversagung neuerlich ein Versteigerungstermin anzuberaumen.
+(3) Kann die Versteigerung nach rechtskräftiger Versagung des Zuschlages nicht erneuert werden, so hat das Gericht das Versteigerungsverfahren einzustellen.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR12021112","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 189","id":"NOR40009562","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Rechtsfolgen der Zuschlagserteilung**
 **§. 189.**
 (1) Die durch rechtskräftige Ertheilung des Zuschlages erworbenen Rechte des Erstehers können nicht deshalb angefochten werden, weil der Executionstitel, auf welchem die Bewilligung der Zwangsversteigerung beruht, aufgehoben worden ist oder nachträglich aufgehoben wird.
-(2) Der Ersteher kann wegen Unrichtigkeit der Angaben, die in den Versteigerungsbedingungen oder in den vor der Versteigerung mitgetheilten Acten über die versteigerte Liegenschaft oder über deren Zubehör enthalten waren, keinen Anspruch auf Gewährleistung erheben.
-
-## § 190
-<!-- {"label":"§ 190","id":"NOR12021113","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
-
-**Besondere Bestimmungen über den Widerspruch wegen mangelnder Deckung pfandrechtlich sichergestellter Ansprüche.**
-**§. 190.**
-(1) Aus dem im §. 184 Abs. 1 Z 8 angeführten Grunde kann jeder Gläubiger Widerspruch erheben, dessen pfandrechtlich sichergestellter Forderung der Vorrang vor dem Befriedigungsrechte oder vor dem Pfandrechte des betreibenden Gläubigers zusteht, sofern auf Grund eines gemäß §. 164 angebrachten Antrages die vorläufige Feststellung des Lastenstandes stattgefunden hat.
-(2) Wenn mehrere Gläubiger das Versteigerungsverfahren betreiben, können nur diejenigen Gläubiger Widerspruch erheben, deren pfandrechtlich sichergestellte Forderungen dem in bester Priorität stehenden betreibenden Gläubiger vorangehen.
-(3) Bei der Wiederversteigerung ist ein Widerspruch wegen mangelnder Deckung pfandrechtlich sichergestellter Ansprüche (§. 184 Abs. 1 Z 8) unzulässig.
-
-## § 191
-<!-- {"label":"§ 191","id":"NOR12021114","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
-
-**§. 191.**
-(1) Der Berechnung, ob die Forderung des dem Zuschlage widersprechenden Gläubigers im höchsten Anbote volle Deckung findet, ist die vorläufige Feststellung des Lastenstandes (§§. 167 und 206) unter Berücksichtigung der zum Versteigerungstermine angemeldeten Steuern, Zuschläge, Gebüren und sonstigen öffentlichen Abgaben sammt Nebengebüren, sowie der nachträglich etwa noch vorgekommenen, in das Grundbuch eingetragenen Änderungen zugrunde zu legen.
-(2) Über einen gemäß §. 184 Abs. 1 Z 8 erhobenen Widerspruch ist immer gleich im Versteigerungstermine zu entscheiden.
-(3) Wegen Berücksichtigung oder Abweisung eines solchen Widerspruches kann die Entscheidung über den Zuschlag nicht angefochten werden.
-
-## § 192
-<!-- {"label":"§ 192","id":"NOR12021115","since":"1898-01-01"} -->
-
-§. 192.
-Der Widerspruch kann dadurch entkräftet werden, dass der Meistbietende oder derjenige, der nächst ihm das höchste Anbot im Versteigerungstermine gemacht hat, sich sogleich im Termine bereit erklärt, die Liegenschaft um das höchste Anbot sammt dem zur vollen Deckung des widersprechenden Gläubigers noch fehlenden Betrage zu erwerben. Wenn von beiden Personen solche Anerbieten gemacht werden, ist der Zuschlag dem Meistbietenden zu ertheilen.
-
-## § 193
-<!-- {"label":"§ 193","id":"NOR12021116","since":"1898-01-01"} -->
-
-§. 193.
-Wird infolge des Widerspruches der Zuschlag versagt, so ist nach Rechtskraft des Beschlusses das Versteigerungsverfahren von amtswegen einzustellen. Der betreibende Gläubiger hat in diesem Falle auf den Ersatz der Kosten des Versteigerungsverfahrens keinen Anspruch; mehrere betreibende Gläubiger haben die Kosten nach Verhältnis ihrer Forderungen zu tragen.
+(2) Der Ersteher kann wegen Unrichtigkeit der Angaben, die im Versteigerungsedikt oder in den vor der Versteigerung mitgetheilten Acten über die versteigerte Liegenschaft oder über deren Zubehör enthalten waren, keinen Anspruch auf Gewährleistung erheben.
 
 ## § 194
-<!-- {"label":"§ 194","id":"NOR12021117","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 194","id":"NOR40009563","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 **Protokoll über den Versteigerungstermin.**
 **§. 194.**
 (1) Das über den Versteigerungstermin aufzunehmende Protokoll hat insbesondere anzugeben:
 - 1. die Namen des Richters, des Schriftführers und derjenigen anwesenden Personen, die vom Versteigerungstermine zu verständigen waren;
 - 2. die Zeit des Beginnes des Termins, der Aufforderung zur Abgabe von Anboten und des Schlusses der Versteigerung;
-- 3. die Namen der Bieter und die von jedem derselben geleistete Sicherheit;
+- 3. die Namen der Bieter und jeweils deren Geburtsdatum, Adresse und Staatsangehörigkeit sowie beim Ersteher zusätzlich die von ihm geleistete Sicherheit;
 - 4. alle bei der Versteigerung vorgekommenen, zugelassenen oder vom Richter zurückgewiesenen Anbote;
 - 5. die im Termine verkündete Entscheidung über den Zuschlag;
-- 6. bei Erhebung von Widersprüchen gegen die Ertheilung des Zuschlages den Namen der Widerspruch erhebenden Personen, die für den Widerspruch angeführten Gründe, die vorgebrachten Beweise und das aus den Erklärungen der Betheiligten sich ergebende Sachverhältnis;
-- 7. die Rückstellung des Vadiums an die Bieter.
+- 6. bei Erhebung von Widersprüchen gegen die Ertheilung des Zuschlages den Namen der Widerspruch erhebenden Personen, die für den Widerspruch angeführten Gründe, die vorgebrachten Beweise und das aus den Erklärungen der Betheiligten sich ergebende Sachverhältnis.
+(Anm.: Z 7 aufgehoben durch BGBl. I Nr. 59/2000)
 (2) Das Protokoll ist von den Personen zu unterschreiben, die beim Versteigerungsacte als Bieter mitgewirkt oder gegen den Zuschlag Widerspruch erhoben haben. Wird die Unterschrift verweigert, so ist dies unter Angabe des hiefür geltend gemachten Grundes in einem Anhange zum Protokolle zu beurkunden.
-(3) Der Meistbietende hat auch die vorliegenden Versteigerungsbedingungen zu unterfertigen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 59/2000)
 
 ## § 195
-<!-- {"label":"§ 195","id":"NOR12021118","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 195","id":"NOR40009564","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 **Überbot.**
 **§. 195.**
 (1) Wenn das Meistbot, für das der Zuschlag ertheilt wurde, drei Viertel des Schätzungswertes der Liegenschaft und des Zubehörs nicht erreicht, kann die Versteigerung durch ein Überbot unwirksam gemacht werden.
-(2) Ein solches Überbot ist zu berücksichtigen, wenn dem Überbieter kein ihn vom Bieten im Versteigerungstermine ausschließendes Hindernis entgegensteht und wenn er sich bereit erklärt, einen, das frühere Meistbot mindestens um den vierten Theil übersteigenden Preis zu entrichten und die für die frühere Versteigerung festgestellten Versteigerungsbedingungen zu erfüllen.
+(2) Ein solches Überbot ist zu berücksichtigen, wenn dem Überbieter kein ihn vom Bieten im Versteigerungstermin ausschließendes Hindernis entgegensteht und wenn er sich bereit erklärt, einen das frühere Meistbot mindestens um ein Viertel übersteigenden Preis zu entrichten und die für die frühere Versteigerung geltenden Versteigerungsbedingungen zu erfüllen. Unterliegt die Übertragung des Eigentums landesgesetzlichen Grundverkehrsgesetzen, so sind die entsprechenden Vorschriften zu beachten.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR12021119","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 196","id":"NOR40009565","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-**§. 196.**
-(1) Das Überbot ist innerhalb vierzehn Tagen nach Verlautbarung der Zuschlagsertheilung (§. 183 Absatz 3 und 5) beim Executionsgerichte anzubringen. Gleichzeitig ist dem Gerichte nachzuweisen, dass der Überbieter den vierten Theil des von ihm angebotenen Kaufpreises durch gerichtlichen oder notariellen Erlag von Bargeld oder von inländischen Wertpapieren sichergestellt hat, die sich zur gerichtlichen Sicherheitsleistung eignen.
+Anbringung des Überbots
+§. 196.
+(1) Das Überbot ist innerhalb von 14 Tagen nach öffentlicher Bekanntmachung der Zuschlagserteilung beim Exekutionsgericht anzubringen. Gleichzeitig ist dem Gericht anzubieten, dass ein Viertel des angebotenen Kaufpreises durch gerichtlichen oder notariellen Erlag von Bargeld oder Sparurkunden binnen sieben Tagen nach gerichtlicher Aufforderung sichergestellt werden wird.
 (2) Ein Zurückziehen des Überbots ist unzulässig.
 
 ## § 197
-<!-- {"label":"§ 197","id":"NOR12021120","since":"1898-01-01"} -->
+<!-- {"label":"§ 197","id":"NOR40009566","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+Entkräftung des Überbots
 §. 197.
 Von jedem Überbote ist der Ersteher zu verständigen. Er kann die angebrachten Überbote dadurch entkräften, dass er innerhalb dreier Tage, nachdem ihm das letzte rechtzeitig eingelangte Überbot mitgetheilt wurde, sein Meistbot auf den Betrag des höchsten Überbots erhöht. Die Erklärung darüber ist beim Executionsgerichte mittels Schriftsatz oder zu Protokoll abzugeben; sobald der Schriftsatz beim Executionsgerichte eingelangt oder das Protokoll geschlossen ist, kann die Erklärung nicht mehr zurückgezogen werden.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR12021121","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 198","id":"NOR40009567","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Annahme des Überbots**
 **§. 198.**
-(1) Nach Ablauf der für die Erklärung des Erstehers bestimmten Frist hat das Executionsgericht über die Annahme der eingelangten Überbote Beschluss zu fassen. Wenn der Ersteher das Meistbot gemäß §. 197 erhöht, sind sämmtliche Überbote zurückzuweisen. Sonst ist unter mehreren Überbietern derjenige zuzulassen, welcher den höchsten Preis angeboten hat; bei Gleichheit der Überbote gibt das Zuvorkommen den Ausschlag.
+(1) Nach Ablauf der für die Erklärung des Erstehers bestimmten Frist hat das Exekutionsgericht den Überbieter, dessen Angebot angenommen werden soll, zum Erlag der angebotenen Sicherheitsleistung (§ 196 Abs. 1) oder Nachweis des notariellen Erlags aufzufordern und nach dem Einlangen über die Annahme der eingelangten Überbote Beschluss zu fassen. Wenn der Ersteher das Meistbot gemäß §. 197 erhöht, sind sämmtliche Überbote zurückzuweisen. Sonst ist unter mehreren Überbietern derjenige zuzulassen, welcher den höchsten Preis angeboten hat; bei Gleichheit der Überbote gibt das Zuvorkommen den Ausschlag.
 (2) Der Ersteher, die Überbieter, der betreibende Gläubiger, der Verpflichtete, sowie alle Personen, welche gegen die dem Überbote vorausgegangene Zuschlagsertheilung Recurs erhoben haben, sind von der Entscheidung zu verständigen und können sie mittels Recurs anfechten. Das Unterlassen der Anfechtung der gerichtlichen Überbotsannahme seitens derjenigen, welche gegen die Zuschlagsertheilung Recurs erhoben haben, gilt als Zurücknahme dieses Recurses.
 
 ## § 199
-<!-- {"label":"§ 199","id":"NOR12021122","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+<!-- {"label":"§ 199","id":"NOR40009568","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 199.
-(1) Mit Eintritt der Rechtskraft einer gerichtlichen Überbotsannahme verliert die frühere Versteigerung ihre Wirksamkeit. Das Gericht hat von amtswegen den früheren Zuschlag aufzuheben und dem Überbieter den Zuschlag zu ertheilen. Dieser Beschluss ist dem Überbieter, dessen Überbot angenommen wurde, dem Verpflichteten, dem betreibenden Gläubiger und dem früheren Ersteher innerhalb acht Tagen nach Rechtskraft der Überbotsannahme in schriftlicher Ausfertigung zuzustellen (§. 183 Absatz 2). Binnen derselben Frist ist die Ertheilung des Zuschlages durch Anschlag an der Gerichtstafel zu verlautbaren und im öffentlichen Buche anzumerken; dieser Anmerkung kommt die Rechtswirkung einer Anmerkung der Versteigerung (§ 72 Allgemeines Grundbuchsgesetz 1955) zu. Gegen den Beschluss, durch welchen der Zuschlag ertheilt wird, ist ein weiteres Überbot unzulässig.
-(2) Der Überbieter, dessen Überbot angenommen wurde, gilt von dem Tage der Ertheilung des Zuschlages an als Ersteher und hat alle in Gemäßheit der Vorschriften dieses Gesetzes und der Versteigerungsbedingungen dem Ersteher obliegenden Verpflichtungen zu erfüllen, dagegen hat er von diesem Tage auf alle Nutzungen Anspruch, die dem Ersteher nach den Vorschriften dieses Gesetzes oder nach den Versteigerungsbedingungen vom Tage der Zuschlagsertheilung an gebüren.
-(3) Das in gerichtlicher Verwahrung befindliche Vadium des früheren Erstehers sammt den aufgelaufenen Zinsen, die von ihm schon erlegten Meistbotsraten sammt den hinzugekommenen Zinsen und die von den nicht zugelassenen Überbietern erlegten Gelder und Wertpapiere sind zurückzustellen; in Ansehung der als Vadium dienenden Hypothekarforderungen ist gemäß §. 188 Absatz 1, vorzugehen.
+**Rechtsfolgen der Annahme des Überbots**
+**§. 199.**
+(1) Mit Eintritt der Rechtskraft einer gerichtlichen Überbotsannahme verliert die frühere Versteigerung ihre Wirksamkeit. Das Gericht hat von amtswegen den früheren Zuschlag aufzuheben und dem Überbieter den Zuschlag zu ertheilen. Dieser Beschluss ist dem Überbieter, dessen Überbot angenommen wurde, dem Verpflichteten, dem betreibenden Gläubiger und dem früheren Ersteher innerhalb acht Tagen nach Rechtskraft der Überbotsannahme in schriftlicher Ausfertigung zuzustellen (§. 183 Absatz 2). Binnen derselben Frist ist die Erteilung des Zuschlages öffentlich bekannt zu machen und im Grundbuch anzumerken; dieser Anmerkung kommt die Rechtswirkung einer Anmerkung der Erteilung des Zuschlages (§ 72 GBG) zu. Gegen den Beschluss, durch welchen der Zuschlag ertheilt wird, ist ein weiteres Überbot unzulässig.
+(2) Der Überbieter, dessen Überbot angenommen wurde, gilt von dem Tag der Erteilung des Zuschlags an als Ersteher und hat alle in Gemäßheit der Vorschriften dieses Gesetzes dem Ersteher obliegenden Verpflichtungen zu erfüllen, dagegen hat er von diesem Tag auf alle Nutzungen Anspruch, die dem Ersteher nach den Vorschriften dieses Gesetzes vom Tag der Zuschlagserteilung an gebühren.
+(3) Das in gerichtlicher Verwahrung befindliche Vadium des früheren Erstehers samt den aufgelaufenen Zinsen, der von ihm schon erlegte Betrag des Meistbots samt den hinzugekommenen Zinsen und die von den nicht zugelassenen Überbietern erlegten Gelder und Sparurkunden sind zurückzustellen; in Ansehung der als Vadium dienenden Hypothekarforderungen ist nach § 188 Abs. 1 vorzugehen.
 (4) Eine nach §. 158 bewilligte einstweilige Verwaltung der Liegenschaft findet von Ertheilung des Zuschlages an zu Gunsten des Überbieters statt. War die Liegenschaft schon dem Ersteher übergeben, so hat das Executionsgericht von amtswegen eine einstweilige Verwaltung (§§. 159 ff.) anzuordnen.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR12021123","since":"1898-01-01"} -->
+<!-- {"label":"§ 200","id":"NOR40009569","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Einstellung und Aufschiebung des Versteigerungsverfahrens.
-§. 200.
+**Einstellung der Exekution**
+**§. 200.**
 Außer den sonst in diesem Gesetze bezeichneten Fällen ist das Versteigerungsverfahren durch Beschluss einzustellen:
-- 1. wenn ein Dritter unter entsprechender Sicherheitsleistung die Liegenschaft um einen Preis übernehmen will, der ihren Schätzungswert um mindestens ein Viertel übersteigt, und sich zugleich bereit erklärt, sämmtliche bei Bestimmung des Schätzungswertes als aufrecht bleibend in Anschlag gebrachten Belastungen ohne Anrechnung auf diesen Preis zu übernehmen, sowie alle dem Verpflichteten zur Last fallenden Kosten zu tragen, dafern diesem Anerbieten von den auf das Meistbot gewiesenen Personen, die zur Verhandlung über das Anerbieten erschienen sind und deren Ansprüche durch den Übernahmspreis nicht unzweifelhaft vollständig gedeckt sind, zugestimmt wird; ein Widerspruch des Verpflichteten hindert die gerichtliche Genehmigung des Antrages nicht, doch ist der Verpflichtete vor der Entscheidung einzuvernehmen; für die Vertheilung des Übernahmspreises sowie für die infolge einer solchen Übernahme zu bewirkenden bücherlichen Einverleibungen und Löschungen haben die Vorschriften der §§. 209 bis 237 zu gelten;
+(Anm.: Z 1 aufgehoben durch BGBl. I Nr. 59/2000)
 - 2. wenn ein Pfandgläubiger die vollstreckbare Forderung, wegen deren Versteigerung bewilligt wurde, unter gleichzeitigem Ersatz aller dem Verpflichteten zur Last fallenden Kosten einlöst und Einstellung der Versteigerung beantragt; einen solchen Antrag kann auch der betreibende Gläubiger stellen, der die Forderungen aller übrigen betreibenden Gläubiger unter Ersatz der dem Verpflichteten zur Last fallenden Kosten einlöst;
-- 3. wenn der betreibende Gläubiger vor Beginn der Versteigerung von der Fortsetzung der Execution absteht; wegen der vollstreckbaren Forderung des betreibenden Gläubigers kann vor Ablauf eines halben Jahres seit der Einstellung eine neue Versteigerung nicht beantragt werden;
+- 3. wenn der betreibende Gläubiger vor Beginn der Versteigerung von der Fortsetzung der Exekution absteht (§ 39 Abs. 1 Z 6 letzter Fall); wegen der vollstreckbaren Forderung des betreibenden Gläubigers kann vor Ablauf eines halben Jahres seit dem Antrag auf Einstellung eine neue Versteigerung nicht beantragt werden;
 - 4. wenn der Verpflichtete vor Beginn der Versteigerung allen betreibenden Gläubigern die volle Befriedigung ihrer vollstreckbaren Forderungen samt Nebengebühren und die Bezahlung der bis dahin aufgelaufenen Kosten des Versteigerungsverfahrens anbietet, die dazu erforderlichen Geldbeträge dem Richter, der den Versteigerungstermin leitet, übergibt oder gerichtlich erlegt und die Einstellung beantragt; soweit die Kosten des Versteigerungsverfahrens noch nicht bestimmt sind, ist zu deren Deckung ein vom Richter festzusetzender Betrag als Sicherstellung zu übergeben.
 
-## § 201
-<!-- {"label":"§ 201","id":"NOR12021124","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+## § 200a
+<!-- {"label":"§ 200a","id":"NOR40009570","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+Zahlungsvereinbarung
+§ 200a. Das Versteigerungsverfahren ist auf Antrag des betreibenden Gläubigers oder mit dessen Zustimmung durch Beschluss ohne Auferlegung einer Sicherheitsleistung aufzuschieben, wenn zwischen den Parteien eine Zahlungsvereinbarung getroffen wurde. Ein Aufschub ist bis zum Beginn der Versteigerung möglich. Die Versteigerung kann erst nach Ablauf von drei Monaten ab Einlangen des Aufschiebungsantrags bei Gericht fortgesetzt werden. Wird die Fortsetzung nicht innerhalb eines Jahres beantragt, so ist die Exekution einzustellen.
+
+## § 201
+<!-- {"label":"§ 201","id":"NOR40009571","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+
+**Vorrang der Zwangsverwaltung**
 **§. 201.**
 (1) Auf Antrag des Verpflichteten kann statt des Versteigerungsverfahrens die Zwangsverwaltung der Liegenschaft zu Gunsten der vollstreckbaren Forderung des betreibenden Gläubigers durch Beschluss angeordnet und das Versteigerungsverfahren aufgeschoben werden, wenn der durchschnittliche jährliche Ertragsüberschuss aus der Bewirtschaftung der zu versteigernden Liegenschaft hinreicht, um die bei Begründung des Schuldverhältnisses oder nachträglich zwischen dem Gläubiger und Schuldner vereinbarten Annuitäten oder sonstigen Capitalsabschlagszahlungen sammt den laufenden Zinsen zu decken.
 (2) Dasselbe kann auf Antrag des Verpflichteten geschehen, wenn zwar eine terminweise Tilgung der vollstreckbaren Forderung nicht vereinbart war, diese Forderung aber sammt Nebengebüren aus den voraussichtlichen Ertragsüberschüssen im Laufe eines Jahres getilgt werden kann.
 
 ## § 202
-<!-- {"label":"§ 202","id":"NOR12021125","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 202","id":"NOR40009572","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Zwangsverwaltung – Aufschiebung**
 **§. 202.**
-(1) Anträge auf Aufschiebung des Versteigerungsverfahrens, die sich auf §. 201 gründen, müssen bei sonstigem Ausschluss innerhalb vierzehn Tagen nach Verständigung des Verpflichteten von der Bewilligung der Versteigerung angebracht werden. Einstellungsanträge nach §. 200 Z 1 die nicht spätestens acht Tage vor dem anberaumten Versteigerungstermin angebracht werden, sind ohne weiteres Verfahren zurückzuweisen.
-(2) Wenn zur Zeit, da der Einstellungs- oder Aufschiebungsantrag angebracht wird, die Schätzung noch nicht stattgefunden hat, kann das Executionsgericht behufs Hintanhaltung einer voraussichtlich vergeblichen Aufwendung von Kosten auf Antrag oder von amtswegen verfügen, dass die Schätzung bis zur Entscheidung über den Antrag zu unterbleiben hat.
-
-## § 203
-<!-- {"label":"§ 203","id":"NOR12021126","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
-
-**§. 203.**
-(1) Zur mündlichen Verhandlung über einen gemäß §. 200 Z 1 und 2 angebrachten Einstellungs- oder über einen Aufschiebungsantrag nach §. 201, sind der Antragsteller, der Verpflichtete, der betreibende Gläubiger sowie diejenigen auf das Meistbot gewiesenen Personen zu laden, deren Rechte oder Ansprüche nach Lage der Sache durch die Entscheidung über den Antrag berührt werden. Falls der Antrag zurückgewiesen wird, hat der Antragsteller die Kosten der Verhandlung und der Erhebungen zu tragen, die infolge seines Antrages nothwendig werden.
-(2) Über Einstellungsanträge nach §. 200 Z 3 und 4 ist ohne mündliche Verhandlung zu entscheiden.
-
-## § 204
-<!-- {"label":"§ 204","id":"NOR12021127","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
-
-**§. 204.**
-(1) Wenn ein Antrag auf Übernahme der Liegenschaft (§. 200 Z 1) gestellt wird, ist das Versteigerungsverfahren, sobald die vom Antragsteller geleistete Sicherheit vom Gerichte für genügend befunden wurde, hinsichtlich der zu übernehmenden Liegenschaft aufzuschieben. Die geleistete Sicherheit verfällt, unbeschadet aller aus der genehmigten Übernahme wider den Antragsteller sich ergebenden Ansprüche, zu Gunsten der Vertheilungsmasse, wenn der Antragsteller nach Genehmigung seines Antrages mit der Zahlung des Übernahmspreises und der Kosten säumig wird. In Bezug auf die Hereinbringung des Übernahmspreises sammt Zinsen gelten die Bestimmungen des §. 155 Absatz 2.
-(2) Nach Genehmigung der Übernahme und Bezahlung des Übernahmspreises sammt Nebengebüren hat das Gericht das Versteigerungsverfahren einzustellen. Bei Saumsal in der Bezahlung des Übernahmspreises ist das aufgeschobene Versteigerungsverfahren auf Antrag oder von amtswegen wieder aufzunehmen.
+(1) Anträge auf Aufschiebung des Versteigerungsverfahrens, die sich auf §. 201 gründen, müssen bei sonstigem Ausschluss innerhalb vierzehn Tagen nach Verständigung des Verpflichteten von der Bewilligung der Versteigerung angebracht werden.
+(2) Wenn zur Zeit, da der Aufschiebungsantrag angebracht wird, die Schätzung noch nicht stattgefunden hat, kann das Exekutionsgericht zur Hintanhaltung einer voraussichtlich vergeblichen Aufwendung von Kosten auf Antrag oder von Amts wegen verfügen, dass die Schätzung bis zur Entscheidung über den Antrag zu unterbleiben hat.
 
 ## § 205
-<!-- {"label":"§ 205","id":"NOR12021128","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 205","id":"NOR40009573","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-**§. 205.**
-(1) Von jeder Einstellung oder Aufschiebung eines Versteigerungsverfahrens sind nebst dem Verpflichteten der betreibende Gläubiger, die im §. 172 Abs. 1 Z 1 bezeichneten öffentlichen Organe, sowie alle übrigen Personen besonders zu verständigen, welche nach den Vorschriften dieses Gesetzes von den Vorfällen des Versteigerungsverfahrens jeweils durch Zustellung schriftlicher Beschlussausfertigungen zu benachrichtigen sind. Der betreibende Gläubiger, zu dessen Gunsten die Einleitung des Versteigerungsverfahrens im öffentlichen Buche angemerkt wurde (§. 134), ist gleichzeitig von den ihm nach §. 208 zustehenden Befugnissen und von der Frist zu verständigen, binnen deren diese Befugnisse auszuüben sind.
-(2) Nach Bekanntmachung des Versteigerungstermines muss die Einstellung oder Aufschiebung überdies in derselben Weise öffentlich verlautbart werden, wie die Anberaumung des Versteigerungstermines.
+**Verständigung von der Einstellung oder Aufschiebung**
+§ 205. Von jeder Einstellung oder Aufschiebung eines Versteigerungsverfahrens sind neben dem Verpflichteten der betreibende Gläubiger sowie alle übrigen Personen besonders zu verständigen, die von den Vorfällen des Versteigerungsverfahrens jeweils durch Zustellung schriftlicher Beschlussausfertigungen zu benachrichtigen sind. Von der rechtskräftigen Einstellung ist auch der nach § 158 oder 199 bestellte Verwalter der Liegenschaft zu verständigen. Der betreibende Gläubiger, zu dessen Gunsten die Einleitung des Versteigerungsverfahrens im Grundbuch angemerkt wurde, ist gleichzeitig von den ihm nach § 208 zustehenden Befugnissen und von der Frist zu verständigen, binnen deren diese Befugnisse auszuüben sind.
 
 ## § 206
-<!-- {"label":"§ 206","id":"NOR12021129","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 206","id":"NOR40009574","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 206.
-(1) Erfolgt die Einstellung oder Aufschiebung aus einem Grunde, der nicht in gleicher Weise gegen alle Gläubiger wirkt, die das Versteigerungsverfahren betreiben (§§ 35 bis 37, 39, 40, 145, 188, 200 Z. 3, 201), so ist das Versteigerungsverfahren zugunsten der übrigen betreibenden Gläubiger fortzusetzen.
-(2) Wenn wegen des Ausscheidens eines betreibenden Gläubigers die vorhandene Feststellung des Lastenstandes nicht mehr alle Forderungen und Lasten umfasst, die dem nunmehr in bester Priorität stehenden betreibenden Gläubiger vorangehen, hat das Executionsgericht die fehlenden Posten rechtzeitig vor dem Versteigerungstermine von amtswegen festzustellen. Die Ergänzung geschieht unter Beobachtung der Vorschriften der §§. 165 und 166 auf Grund der Einvernehmung des Verpflichteten, des betreibenden Gläubigers und der diesem vorangehenden Berechtigten, deren Ansprüche und Rechte bei der früheren Feststellung des Lastenstandes unberücksichtigt blieben, durch Beschluss.
-(3) Gegen den Beschluss findet ein Recurs nicht statt. Der betreibende Gläubiger kann aber die Versagung des Zuschlages mittels Recurs anfechten, wenn sie sich auf einen nach §. 184 Abs. 1 Z. 8 erhobenen Widerspruch gründet und der Lastenstand infolge einer bei seiner Ergänzung unterlaufenen Verletzung der Vorschriften der §§. 165 und 166 zu hoch beziffert ist.
+**Ausscheiden eines betreibenden Gläubigers**
+**§. 206.**
+Erfolgt die Einstellung oder Aufschiebung aus einem Grunde, der nicht in gleicher Weise gegen alle Gläubiger wirkt, die das Versteigerungsverfahren betreiben (§§ 35 bis 37, 39, 40, 188, 200 Z 3, 200a, 201), so ist das Versteigerungsverfahren zugunsten der übrigen betreibenden Gläubiger fortzusetzen.
+(Anm.: Abs. 2 und 3 aufgehoben durch BGBl. I Nr. 59/2000)
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR12021130","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 207","id":"NOR40009575","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 207.
-(1) Nach Ablauf von vierzehn Tagen seit rechtskräftiger Einstellung eines Versteigerungsverfahrens hat das Executionsgericht von amtswegen die Löschung aller auf dieses Versteigerungsverfahren sich beziehenden bücherlichen Anmerkungen zu veranlassen. Von der rechtskräftigen Einstellung ist auch der gemäß §§. 158 oder 199 bestellte Verwalter der Liegenschaft zu verständigen.
+**Löschung der bücherlichen Anmerkungen**
+**§. 207.**
+(1) Nach Ablauf von vierzehn Tagen seit rechtskräftiger Einstellung eines Versteigerungsverfahrens hat das Executionsgericht von amtswegen die Löschung aller auf dieses Versteigerungsverfahren sich beziehenden bücherlichen Anmerkungen zu veranlassen.
 (2) Erfolgt die Einstellung des Versteigerungsverfahrens nur in Ansehung eines oder einzelner Gläubiger, so sind nur diejenigen bücherlichen Anmerkungen zu löschen, welche zu Gunsten des aus dem Versteigerungsverfahren ausscheidenden Gläubigers eingetragen sind.
 
 ## § 208
-<!-- {"label":"§ 208","id":"NOR12021131","since":"1955-06-11","amended_by":"BGBl. Nr. 39/1955"} -->
+<!-- {"label":"§ 208","id":"NOR40009576","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 208.
-(1) Innerhalb der im §. 207 Absatz 1, angegebenen Frist können alle Gläubiger, zu deren Gunsten die Einleitung des Versteigerungsverfahrens im öffentlichen Buche angemerkt wurde (§. 134), beim Executionsgerichte den Antrag stellen, dass in der Rangordnung dieser Anmerkung für ihre vollstreckbare Forderung das Pfandrecht auf die in Execution gezogene Liegenschaft einverleibt werde.
-(2) Für die Bewilligung und den Vollzug dieser Einverleibung gelten die Bestimmungen des Allgemeinen Grundbuchsgesetzes 1955. BGBl. Nr. 39, mit der im §. 88 Abs. 2 Z. 2 des gegenwärtigen Gesetzes vorgeschriebenen Abweichung. Einer solchen Einverleibung des Pfandrechtes steht nicht entgegen, dass die Liegenschaft inzwischen vom Verpflichteten veräußert oder belastet wurde.
+**Pfandrechtseintragung**
+**§. 208.**
+(1) Innerhalb der im §. 207 Absatz 1, angegebenen Frist können alle Gläubiger, zu deren Gunsten die Einleitung des Versteigerungsverfahrens im öffentlichen Buche angemerkt wurde (§ 137), beim Executionsgerichte den Antrag stellen, dass in der Rangordnung dieser Anmerkung für ihre vollstreckbare Forderung das Pfandrecht auf die in Execution gezogene Liegenschaft einverleibt werde.
+(2) Für die Bewilligung und den Vollzug dieser Einverleibung gelten die Bestimmungen des GBG mit der Abweichung, dass die Rekursfrist 14 Tage beträgt. Einer solchen Einverleibung des Pfandrechtes steht nicht entgegen, dass die Liegenschaft inzwischen vom Verpflichteten veräußert oder belastet wurde.
 (3) Dagegen kann einem nach Absatz 1 gestellten Antrage nicht Folge gegeben werden, wenn das Versteigerungsverfahren deshalb eingestellt wurde, weil ein Executionsverfahren zu Gunsten der bestimmten Forderung überhaupt unzulässig ist, weil der Executionstitel rechtskräftig aufgehoben oder unwirksam erklärt wurde oder weil der zu vollstreckende Anspruch berichtigt oder dem Gläubiger rechtskräftig aberkannt wurde.
 
 ## § 209
-<!-- {"label":"§ 209","id":"NOR12021132","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 209","id":"NOR40009577","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-**Meistbotsvertheilung.**
+**Anberaumung der Meistbotsverteilungstagsatzung**
 **§. 209.**
-(1) Spätestens nach vollständiger Berichtigung des Meistbotes hat das Gericht zur Verhandlung über die Vertheilung des Meistbotes von amtswegen oder auf Antrag eine Tagsatzung anzuberaumen. Zur Antragstellung sind nebst dem Ersteher alle diejenigen Personen berechtigt, welche die Wiederversteigerung der Liegenschaft nach §. 154 begehren können.
-(2) Zur Tagsatzung sind außer dem Verpflichteten und den im §. 172 Abs. 1 Z 1 bezeichneten öffentlichen Organen der betreibende Gläubiger und alle Personen zu laden, für welche nach den dem Gerichte darüber vorliegenden Ausweisen an der versteigerten Liegenschaft oder an den auf dieser Liegenschaft haftenden Rechten dingliche Rechte und Lasten bestehen.
+(1) Spätestens nach vollständiger Berichtigung des Meistbots hat das Gericht von Amts wegen zur Verhandlung über die Verteilung des Meistbots eine Tagsatzung anzuberaumen.
+(2) Zur Tagsatzung sind außer dem Verpflichteten der betreibende Gläubiger und alle Personen zu laden, für die nach den dem Gericht darüber vorliegenden Urkunden an der versteigerten Liegenschaft oder an den auf dieser Liegenschaft haftenden Rechten dingliche Rechte und Lasten bestehen.
 (3) Dem Ersteher ist die Anberaumung der Tagsatzung mit dem Beifügen mitzutheilen, dass es ihm freistehe, an derselben theilzunehmen.
-(4) Die Anberaumung der Tagsatzung ist überdies durch Anschlag an der Gerichtstafel bekannt zu machen. Zwischen dem Anschlag bei Gericht und der Tagsatzung soll eine Frist von mindestens vierzehn Tagen liegen.
+(4) Die Anberaumung der Tagsatzung ist öffentlich bekannt zu machen. Zwischen der Aufnahme in die Ediktsdatei und der Tagsatzung soll eine Frist von mindestens vier Wochen liegen.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR12021133","since":"1898-01-01"} -->
+<!-- {"label":"§ 210","id":"NOR40009578","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 210.
-Die mit ihren Ansprüchen auf das Meistbot gewiesenen Personen sind bei der Ladung aufzufordern, ihre Ansprüche an Capital, Zinsen, wiederkehrenden Leistungen, Kosten und sonstigen Nebenforderungen vor oder bei der Tagsatzung anzumelden und die zum Nachweise ihrer Ansprüche dienenden Urkunden, falls sich dieselben nicht schon bei Gericht befinden, spätestens bei der Tagsatzung in Urschrift oder beglaubigter Abschrift vorzulegen, widrigens ihre Ansprüche bei der Vertheilung nur insoweit berücksichtigt würden, als sie aus dem öffentlichen Buche, den Pfändungs- und sonstigen Executionsacten als rechtsbeständig und zur Befriedigung geeignet erhellen.
+**Forderungsanmeldung**
+§ 210. (1) Die mit ihren Ansprüchen auf das Meistbot gewiesenen Personen sind bei der Ladung aufzufordern, ihre Ansprüche an Kapital, Zinsen, wiederkehrenden Leistungen, Kosten und sonstigen Nebenforderungen spätestens 14 Tage vor der Tagsatzung anzumelden und die zum Nachweis ihrer Ansprüche dienenden Urkunden, falls sich diese nicht schon bei den Zwangsversteigerungsakten befinden, gleichzeitig in Urschrift oder Abschrift vorzulegen, widrigens ihre Ansprüche bei der Verteilung nur insoweit berücksichtigt würden, als sie sich aus dem Grundbuch als rechtsbeständig und zur Befriedigung geeignet ergeben.
+(2) Auch Forderungen, die nach Ablauf der in Abs. 1 genannten Frist, spätestens aber bei der Tagsatzung angemeldet werden, sind bei der Verteilung zu berücksichtigen. Muss auf Grund der verspäteten Anmeldung die Verhandlung von Amts wegen oder auf Antrag eines anwesenden Gläubigers erstreckt werden, so hat das Exekutionsgericht nach freier Überzeugung (§ 273 ZPO) die Kosten jedes nach § 209 Abs. 2 und 3 zu verständigenden und bei der erstreckten Tagsatzung anwesenden Beteiligten für die Teilnahme an der erstreckten Verhandlung festzusetzen und deren Bezahlung dem säumigen Gläubiger aufzuerlegen. Wenn ein Beteiligter durch einen Rechtsanwalt vertreten wird, sind die Kosten nach dem Rechtsanwaltstarifgesetz zu bemessen.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR12021134","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 211","id":"NOR40009579","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Angabe des Entschädigungs- oder Kapitalbetrags**
 **§. 211.**
-(1) Bei Dienstbarkeiten, Ausgedingen und anderen Reallasten, bei einverleibten Bestandrechten sowie bei anderen nach den Versteigerungsbedingungen und nach dem Ergebnisse der Versteigerung vom Ersteher nicht zu übernehmenden Rechten und Lasten muss der Betrag der wegen Nichtüberweisung beanspruchten Entschädigung angegeben werden, bei pfandrechtlicher Sicherstellung von Forderungen aber, welche aus einem gegebenen Credit, aus einer übernommenen Geschäftsführung oder aus dem Titel der Gewährleistung oder des Schadenersatzes entstehen können, falls er nicht schon zum Versteigerungstermine angemeldet wurde, der Betrag, mit welchem Befriedigung beansprucht wird.
+(1) Bei Dienstbarkeiten, Ausgedingen und anderen Reallasten, bei einverleibten Bestandrechten sowie bei anderen nach den Versteigerungsbedingungen und nach dem Ergebnis der Versteigerung vom Ersteher nicht zu übernehmenden Rechten und Lasten muss der Betrag, der wegen Nichtüberweisung beanspruchten Entschädigung angegeben werden, bei Höchstbetragshypotheken der Betrag, mit dem Befriedigung beansprucht wird.
 (2) Wer bereit ist, seinen sichergestellten Anspruch auf Entrichtung von Renten und anderen wiederkehrenden Leistungen und Zahlungen gegen einen bestimmten Capitalsbetrag aufzugeben, hat diesen Betrag zu bezeichnen.
-(3) Wenn die versteigerte Liegenschaft in ein öffentliches Buch nicht aufgenommen ist, und insbesondere dort, wo Verfachbücher geführt werden, ist von den Pfandgläubigern die Rangordnung des von ihnen behaupteten Pfandrechtes unter Bezeichnung der Zeit, von welcher an das Pfandrecht in Anspruch genommen wird, anzugeben.
+(3) Bei Superädifikaten ist von den Pfandgläubigern die Rangordnung des von ihnen behaupteten Pfandrechts unter Bezeichnung der Zeit, von der an das Pfandrecht in Anspruch genommen wird, anzugeben.
 (4) Nach Beendigung der Vertheilungstagsatzung ist eine Ergänzung der Anmeldung unstatthaft.
+(5) Bei einer Höchstbetragshypothek reicht zum Nachweis des zum Zeitpunkt der letzten vom Verpflichteten unwidersprochen gebliebenen Saldomitteilung offenen Betrags die Vorlage dieser Saldomitteilung aus.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR12021135","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 212","id":"NOR40009580","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Verhandlung über die Ansprüche**
 **§. 212.**
 (1) Bei der Tagsatzung haben die erschienenen Personen über die bei der Vertheilung des Meistbotes zu berücksichtigenden Ansprüche und die Reihenfolge ihrer Befriedigung zu verhandeln. Der zur Tagsatzung erschienene Verpflichtete hat alle vom Gerichte oder von einem der Anwesenden geforderten Aufklärungen zu geben, welche für die Prüfung der Richtigkeit und Rangordnung der aus dem Meistbote zu berichtigenden Ansprüche nöthig sind.
 (2) Ansprüche, welche selbst beim Ausfallen vorausgehender bestrittener Ansprüche aus dem Versteigerungserlöse nicht zum Zuge kommen würden, sind in die Verhandlung nicht einzubeziehen.
 (3) Kann die Verhandlung an einem Tage nicht beendet werden, so ist die Fortsetzung derselben für einen der nächsten Tage anzuordnen und dies den anwesenden Personen bei Unterbrechung der Verhandlung zu verkünden. Einer neuerlichen Ladung der im §. 209 bezeichneten Personen bedarf es nicht.
 
 ## § 213
-<!-- {"label":"§ 213","id":"NOR12021136","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 213","id":"NOR40009581","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Widerspruchsrecht**
 **§. 213.**
-(1) Gegen die Berücksichtigung angemeldeter oder aus den öffentlichen Büchern, den Pfändungs- und sonstigen Executionsacten zu entnehmender Ansprüche bei der Vertheilung, gegen die Höhe der an Capital und Nebengebüren angesprochenen Beträge und gegen die für einzelne Forderungen begehrte Rangordnung kann von allen zur Tagsatzung erschienenen Berechtigten Widerspruch erhoben werden, deren Ansprüche beim Ausfallen des bestrittenen Rechtes aus dem Versteigerungserlöse zum Zuge kommen könnten; die Befugnis zum Widerspruche steht unter dieser Voraussetzung insbesondere auch den Afterpfandgläubigern zu. Der Verpflichtete kann nur gegen die Berücksichtigung solcher Ansprüche Widerspruch erheben, für welche ein Executionstitel nicht vorliegt.
+(1) Gegen die Berücksichtigung angemeldeter oder aus dem Grundbuch zu entnehmender Ansprüche bei der Verteilung, gegen die Höhe der an Kapital- und Nebengebühren angesprochenen Beträge und gegen die für einzelne Forderungen begehrte Rangordnung kann von allen zur Tagsatzung erschienenen Berechtigten Widerspruch erhoben werden, deren Ansprüche beim Ausfallen des bestrittenen Rechts aus dem Versteigerungserlös zum Zug kommen könnten; die Befugnis zum Widerspruch steht unter dieser Voraussetzung insbesondere auch den Afterpfandgläubigern zu. Der Verpflichtete kann nur gegen die Berücksichtigung solcher Ansprüche Widerspruch erheben, für welche ein Executionstitel nicht vorliegt.
 (2) Im Falle der Erhebung eines Widerspruches hat der die Verhandlung leitende Richter die Erzielung eines Einverständnisses nach Möglichkeit zu fördern. Kommt ein solches Einverständnis nicht zustande, so sind alle für die Entscheidung des Gerichtes maßgebenden Umstände im Wege der Vernehmung der durch den fraglichen Widerspruch betroffenen anwesenden Personen ins Klare zu setzen.
 (3) Das über die Tagsatzung aufzunehmende Protokoll hat den wesentlichen Inhalt der von den Betheiligten abgegebenen, für die Vertheilung erheblichen Erklärungen zu enthalten.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR12021137","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 214","id":"NOR40009582","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Verteilungsbeschluss**
 **§. 214.**
-(1) Nach den Ergebnissen dieser Verhandlung ist auf Grund der erfolgten Anmeldungen, der Acten des Versteigerungsverfahrens und der bis zum Tage der Anmerkung der Zuschlagsertheilung ergänzten Buchauszüge über die Vertheilung Beschluss zu fassen.
+(1) Nach den Ergebnissen dieser Verhandlung ist auf Grund der erfolgten Anmeldungen, der Akten des Versteigerungsverfahrens und des Grundbuchsstandes über die Verteilung Beschluss zu fassen.
 (2) Soweit die im einzelnen Falle davon betroffenen berechtigten Personen einig sind, erfolgt die Vertheilung nach Maßgabe dieses Einverständnisses; andernfalls sind dabei die nachfolgenden Vorschriften zu beobachten.
 
 ## § 215
-<!-- {"label":"§ 215","id":"NOR12021138","since":"1898-01-01"} -->
+<!-- {"label":"§ 215","id":"NOR40009583","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Vertheilungsmasse.
-§. 215.
+**Vertheilungsmasse.**
+**§. 215.**
 Die Vertheilungsmasse bilden:
-- 1. das Meistbot oder Überbot, die zur Erhöhung des Meistbots gegebenen Beträge (§§. 192 und 197) und die Zinsen hievon, soweit letztere nicht nach den Vorschriften dieses Gesetzes oder nach den Versteigerungsbedingungen dem Ersteher zufallen;
-- 2. die Erträgnisse einer während des Versteigerungsverfahrens angeordneten einstweiligen Verwaltung (§. 159 Z. 4);
-- 3. das Vadium des säumigen Erstehers und die von diesem erlegten Meistbotsraten, soweit sie nach den Vorschriften dieses Gesetzes oder nach den Versteigerungsbedingungen in die Vertheilungsmasse fallen, sowie die vom Ersteher geleisteten sonstigen Ersätze sammt Zinsen (§. 155);
+- 1. das Meistbot oder Überbot, die zur Erhöhung des Meistbots gegebenen Beträge (§ 197) und die Zinsen hievon, soweit letztere nicht nach den Vorschriften dieses Gesetzes dem Ersteher zufallen;
+- 2. die Erträgnisse einer während des Versteigerungsverfahrens angeordneten einstweiligen Verwaltung (§. 159 Z 4);
+- 3. das Vadium des säumigen Erstehers und die von diesem erlegten Meistbotsraten, soweit sie nach den Vorschriften dieses Gesetzes in die Verteilungsmasse fallen, sowie die vom Ersteher geleisteten sonstigen Ersätze samt Zinsen (§ 155);
 - 4. die vom Ersteher gemäß §. 157 geleisteten Rückerstattungen und alle übrigen nach den Vorschriften dieses Gesetzes in die Vertheilungsmasse fließenden Beträge.
 
 ## § 216
-<!-- {"label":"§ 216","id":"NOR12040738","since":"1999-09-01","amended_by":"BGBl. I Nr. 147/1999"} -->
+<!-- {"label":"§ 216","id":"NOR40009584","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Allgemeine Vertheilungsgrundsätze.
+Rangordnung der zu berichtigenden Ansprüche
 §. 216.
 (1) Aus der Vertheilungsmasse sind in nachfolgender Rangordnung zu berichtigen:
 - 1. falls während des Versteigerungsverfahrens zu Gunsten der auf das Meistbot gewiesenen Personen eine Verwaltung stattgefunden hat, die im §. 120 Abs. 2 Z. 4 bezeichneten Auslagen und Vorschüsse;
-- 2. soweit nicht infolge verspäteter Anmeldung die Bestimmung des §. 172 letzter Absatz, zur Anwendung kommt, die aus den letzten drei Jahren vor dem Tage der Ertheilung des Zuschlages rückständigen, von der Liegenschaft zu entrichtenden Steuern sammt Zuschlägen, Vermögensübertragungsgebüren und sonstige von der Liegenschaft zu entrichtende öffentliche Abgaben, die nach den bestehenden Vorschriften ein gesetzliches Pfand- oder Vorzugsrecht genießen, sowie die nicht länger als drei Jahre rückständigen Verzugszinsen dieser Steuern und Abgaben, und zwar die Zuschläge in gleicher Rangordnung mit den Steuern und Abgaben, welche die Grundlage ihrer Bemessung bilden;
+- 2. die aus den letzten drei Jahren vor dem Tage der Ertheilung des Zuschlages rückständigen, von der Liegenschaft zu entrichtenden Steuern sammt Zuschlägen, Vermögensübertragungsgebüren und sonstige von der Liegenschaft zu entrichtende öffentliche Abgaben, die nach den bestehenden Vorschriften ein gesetzliches Pfand- oder Vorzugsrecht genießen, sowie die nicht länger als drei Jahre rückständigen Verzugszinsen dieser Steuern und Abgaben, und zwar die Zuschläge in gleicher Rangordnung mit den Steuern und Abgaben, welche die Grundlage ihrer Bemessung bilden. Diese Ansprüche sind jedoch ohne Rücksicht auf das ihnen sonst zustehende Vorrecht erst nach voller Befriedigung des betreibenden Gläubigers aus der Verteilungsmasse zu berichtigen, wenn sie nicht spätestens im Versteigerungstermin vor Beginn der Versteigerung angemeldet wurden;
 - 3. die aus den letzten drei Jahren vor dem Tage der Erteilung des Zuschlages rückständigen Forderungen gemäß § 13c Abs. 3 des Wohnungseigentumsgesetzes 1975, wobei Ansprüche mehrerer Miteigentümer untereinander den gleichen Rang haben;
 - 4. die auf der Liegenschaft pfandrechtlich sichergestellten Forderungen, einschließlich der pfandrechtlich sichergestellten Steuer- und Gebürenforderungen, die nicht pfandrechtlich sichergestellte Forderung des betreibenden Gläubigers, die Deckung für die vom Ersteher in Anrechnung auf das Meistbot zu übernehmenden Dienstbarkeiten, Ausgedinge und andere Reallasten und die Entschädigungsansprüche für einverleibte Bestandrechte sowie für andere vom Ersteher nach den Versteigerungsbedingungen und dem Ergebnisse der Versteigerung nicht zu übernehmende Rechte und Lasten, sämmtliche nach der Rangordnung der bezüglichen bücherlichen Eintragungen oder nach der Zeitfolge der pfandweisen Beschreibungen und der sonst nachgewiesenen Rechtsbegründungsacte.
 (2) Die gerichtlich bestimmten Process- und Executionskosten, die durch die Geltendmachung eines der in Abs. 1 Z. 2 bis 4 angeführten Ansprüche entstanden sind, und die nicht länger als drei Jahre vor dem Tage der Ertheilung des Zuschlages rückständigen, aus einem Vertrage oder aus dem Gesetze gebürenden Zinsen, Renten, Unterhaltsgelder und sonstigen wiederkehrenden Leistungen genießen gleiche Priorität mit dem Capitale oder Bezugsrechte. Eine gleiche Priorität wie dem Capitale kommt auch den Ansprüchen aus einem für den Fall der vorzeitigen Rückzahlung einer bücherlich sichergestellten Forderung geschlossenen Vertrage zu. Bei Unzulänglichkeit der Vertheilungsmasse sind diese Nebengebüren vor dem Capitale zu berichtigen.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR12021140","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 217","id":"NOR40009585","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Rest der Verteilungsmasse**
 **§. 217.**
 (1) Sofern die Vertheilungsmasse durch die bisher angeführten Leistungen nicht erschöpft ist, sind aus ihr zu berichtigen:
 - 1. die länger als drei Jahre rückständigen, von der Liegenschaft zu entrichtenden Steuern sammt Zuschlägen, Vermögensübertragungsgebüren, und sonstige von der Liegenschaft zu entrichtende öffentliche Abgaben, die nach den bestehenden Vorschriften ein gesetzliches Pfandrecht genießen;
@@ -1937,23 +1911,25 @@ Allgemeine Vertheilungsgrundsätze.
 (2) Ein nach Berichtigung aller dieser Ansprüche erübrigender Rest der Vertheilungsmasse ist dem Verpflichteten zuzuweisen.
 
 ## § 218
-<!-- {"label":"§ 218","id":"NOR12021141","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
+<!-- {"label":"§ 218","id":"NOR40009586","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Besondere Bestimmungen.
-§. 218.
+**Gleiche Rangordnung**
+**§. 218.**
 (1) Bei Unzulänglichkeit der Vertheilungsmasse sind die eine gleiche Rangordnung genießenden Ansprüche sammt Nebengebüren nach Verhältnis ihrer Gesammtbeträge zu berichtigen.
 (2) Forderungen, zu deren Hereinbringung vor Einleitung des Versteigerungsverfahrens die Zwangsverwaltung der Liegenschaft angeordnet wurde, gelangen in der gemäß §. 104 dem Befriedigungsrechte des Gläubigers zukommenden Rangordnung aus der Vertheilungsmasse zum Zuge, wenngleich dieser Gläubiger auf der Liegenschaft weder pfandrechtlich sichergestellt, noch dem Versteigerungsverfahren beigetreten ist.
 
 ## § 219
-<!-- {"label":"§ 219","id":"NOR12021142","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 219","id":"NOR40009587","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Renten und wiederkehrende Leistungen**
 **§. 219.**
 (1) Pfandrechtlich sichergestellte Ansprüche auf jährliche Renten, Unterhaltsgelder und andere wiederkehrende Zahlungen werden aus der Vertheilungsmasse in der Art berichtigt, dass zunächst die bis zum Tage der Ertheilung des Zuschlages rückständigen Leistungen (§§. 216 und 217) bezahlt und sodann das Capital, das erforderlich ist, um die vom Tage der Ertheilung des Zuschlages an verfallenden Leistungen aus seinen Zinsen zu berichtigen, zinstragend angelegt wird.
 (2) Das durch Erlöschen des Bezugsrechtes frei werdende Capital ist, soweit thunlich, schon im voraus nach Maßgabe der Priorität ihrer Ansprüche den Berechtigten, deren Ansprüche aus der Vertheilungsmasse nicht mehr voll zum Zuge gelangen, und in Ermanglung solcher dem Verpflichteten zu überweisen.
 
 ## § 220
-<!-- {"label":"§ 220","id":"NOR12021143","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 220","id":"NOR40009588","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Pfandrechtlich sichergestellte Forderungen unter auflösender Bedingung**
 **§. 220.**
 (1) Pfandrechtlich sichergestellte Forderungen unter auflösender Bedingung sind durch Zuweisung des nach §§. 216 und 217 auf die Forderung entfallenden Barbetrages zu berichtigen; der Gläubiger hat die Rückleistung des Empfangenen für den Fall des Eintrittes der Bedingung sicherzustellen.
 (2) Wird die Sicherstellung verweigert, so ist der zur Berichtigung erforderliche Betrag für die Zeit, bis der Nichteintritt der Bedingung gewiss ist, zinstragend anzulegen. Die bis dahin laufenden Zinsen sind dem bedingt berechtigten Gläubiger als Ersatz der ihm vertragsmäßig gebürenden Zinsen, wenn aber die Forderung eine unverzinsliche ist, den aus der Vertheilungsmasse nicht mehr voll zum Zuge gelangenden Berechtigten nach der Rangordnung ihrer Ansprüche oder mangels solcher dem Verpflichteten zuzuweisen. Die Sicherstellung gilt als verweigert, wenn sich der Gläubiger nicht spätestens bei der letzten Vertheilungstagsatzung zu deren Leistung bereit erklärt oder wenn er die rechtzeitig angebotene Sicherheit vor Rechtskraft des Vertheilungsbeschlusses nicht leistet.
@@ -1961,77 +1937,93 @@ Besondere Bestimmungen.
 (4) Forderungen, hinsichtlich deren im öffentlichen Buche eine Streitanmerkung oder die Anmerkung der Löschungsklage eingetragen ist, sind wie Forderungen unter auflösender Bedingung zu behandeln.
 
 ## § 221
-<!-- {"label":"§ 221","id":"NOR12021144","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 221","id":"NOR40009589","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Pfandrechtlich sichergestellte Forderungen unter aufschiebender Bedingung**
 **§. 221.**
 (1) Die Beträge, welche aus der Vertheilungsmasse nach barer Berichtigung der dem Gläubiger nach §§. 216 und 217 zukommenden Nebengebüren auf pfandrechtlich sichergestellte Forderungen unter aufschiebender Bedingung entfallen, sind für die Zeit bis zum Eintritte der Bedingung zinstragend anzulegen.
 (2) Die Zinsen sind dem bedingt berechtigten Gläubiger, wenn diesem aber der Zinsenbezug nicht gebürt, den im §. 220 Absatz 2, genannten Personen zuzuweisen. Für die Verwendung des frei werdenden Capitales gelten die Vorschriften des §. 219 Absatz 2.
 
 ## § 222
-<!-- {"label":"§ 222","id":"NOR12021145","since":"1992-07-01","amended_by":"BGBl. Nr. 150/1992"} -->
+<!-- {"label":"§ 222","id":"NOR40009590","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 222
+**Simultanhypothek**
+**§. 222**
 (1) Forderungen, für die eine Simultanhypothek bestellt ist, sind durch Barzahlung aus der Vertheilungsmasse zu berichtigen (§§. 216 und 217).
 (2) Werden sämmtliche für die Forderung ungetheilt haftenden Liegenschaften versteigert, so haben die einzelnen Vertheilungsmassen zur Befriedigung der Forderung mit jener Theilsumme beizutragen, die sich zur Forderung einschließlich ihrer Nebengebüren verhält, wie der bei jeder einzelnen Liegenschaft nach Berichtigung der vorausgehenden Ansprüche erübrigende Rest der Vertheilungsmasse zur Summe aller dieser Reste.
 (3) Fordert der Gläubiger die Bezahlung in einem anderen Verhältnisse, so können die nachstehenden Berechtigten, die infolge dessen weniger erhalten, als wenn der Gläubiger seine Befriedigung gemäß Absatz 2 aus allen versteigerten Liegenschaften genommen hätte, begehren, dass aus den einzelnen Vertheilungsmassen der Betrag, welcher nach der in Absatz 2 vorgesehenen Vertheilung auf die ungetheilt haftende Forderung entfallen wäre, insoweit an sie abgeführt werde, als dies zur Deckung ihres Ausfalles nothwendig ist.
 (4) Wenn nicht sämtliche mitverhafteten Liegenschaften zur Versteigerung gelangen, sind der Berechnung des den nachstehenden Berechtigten gebührenden Ersatzes anstelle der Restbeträge der einzelnen Verteilungsmassen die Einheitswerte sämtlicher ungeteilt haftender Liegenschaften zugrunde zu legen. Die Finanzbehörden sind zur Auskunft über die Einheitswerte verpflichtet. Der Ersatzanspruch der nachstehenden Berechtigten ist in diesem Falle zu deren Gunsten auf den nicht versteigerten, mitverhafteten Liegenschaften in der Rangordnung der ganz oder theilweise getilgten und gleichzeitig zu löschenden Forderung des befriedigten Simultanpfandgläubigers einzuverleiben. Diese Einverleibung ist vom Gerichte auf Antrag zu verfügen.
 
 ## § 223
-<!-- {"label":"§ 223","id":"NOR12021146","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 223","id":"NOR40009591","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Andere pfandrechtlich sichergestellte Forderungen**
 **§. 223.**
-(1) Alle anderen pfandrechtlich sichergestellten Forderungen, einschließlich der pfandrechtlich sichergestellten Steuern- und Gebürenforderungen sind, wenn nicht ihre Barzahlung spätestens acht Tage vor dem Versteigerungstermine begehrt wurde, durch Übernahme der Schuld in Anrechnung auf das Meistbot zu berichtigen. Gläubiger, die rechtzeitig die Barzahlung begehrten, können von diesem Begehren während der Vertheilungstagsatzung zurücktreten und sich mit der Übernahme der Schuld durch den Ersteher und der Befreiung ihres früheren Schuldners einverstanden erklären.
+(1) Auch alle anderen pfandrechtlich sichergestellten Forderungen, einschließlich der pfandrechtlich sichergestellten Steuern- und Gebührenforderungen sind durch Barzahlung zu berichtigen. Der Gläubiger kann sich aber noch in der Verteilungstagsatzung mit der Übernahme der Schuld in Anrechnung auf das Meistbot durch den Ersteher und der Befreiung des früheren Schuldners einverstanden erklären.
 (2) Bei Berichtigung von pfandrechtlich sichergestellten Forderungen durch Übernahme sind lediglich die bis zum Tage der Ertheilung des Zuschlages rückständigen Zinsen, sowie die sonstigen Nebengebüren (§§. 216 und 217) durch Barzahlung aus der Vertheilungsmasse zu berichtigen.
-(3) Wenn die bare Berichtigung von unverzinslichen betagten Forderungen begehrt wird, ist der aus der Vertheilungsmasse auf die Forderung entfallende Betrag für die Zeit bis zum Eintritte der Fälligkeit zinstragend anzulegen. Die bis zum Fälligkeitstage laufenden Zinsen sind den aus der Vertheilungsmasse nicht mehr voll zum Zuge gelangenden Berechtigten nach der Rangordnung ihrer Ansprüche, mangels solcher Berechtigter aber dem Verpflichteten zuzuweisen.
+(3) Bei Berichtigung von unverzinslichen betagten Forderungen durch Barzahlung ist der aus der Verteilungsmasse auf die Forderung entfallende Betrag für die Zeit bis zum Eintritt der Fälligkeit zinstragend anzulegen. Die bis zum Fälligkeitstage laufenden Zinsen sind den aus der Vertheilungsmasse nicht mehr voll zum Zuge gelangenden Berechtigten nach der Rangordnung ihrer Ansprüche, mangels solcher Berechtigter aber dem Verpflichteten zuzuweisen.
 (4) Für unverzinsliche betagte Forderungen, die in Anrechnung auf das Meistbot übernommen werden, hat der Ersteher vom Tage der Ertheilung des Zuschlages bis zum Eintritte der Fälligkeit Zinsen in der Höhe der gesetzlichen Zinsen zu entrichten. Diese Zinsen sind nach den Bestimmungen des vorhergehenden Absatzes zu verwenden.
 
 ## § 224
-<!-- {"label":"§ 224","id":"NOR12021147","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 224","id":"NOR40009592","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-**§. 224.**
-(1) Wenn auf der Liegenschaft das Pfandrecht für Forderungen begründet ist, die aus einem gegebenen Credite, aus einer übernommenen Geschäftsführung oder aus dem Titel der Gewährleistung oder des Schadenersatzes entstehen können (Credit-, Cautionshypothek), so sind die bis zur letzten Vertheilungstagsatzung bereits entstandenen Forderungen des Gläubigers an Capital und Nebengebüren in Gemäßheit der sonst für pfandrechtlich sichergestellte Forderungen der gleichen Art geltenden Vorschriften durch Barzahlung (zinstragende Anlegung) oder Übernahme zu berichtigen.
-(2) Der hiedurch nicht aufgezehrte Theil des angegebenen Höchstbetrages wird durch Zuweisung eines entsprechenden Barbetrages aus der Vertheilungsmasse berichtigt. Dieser Betrag ist zinstragend anzulegen. Die Zinsen sind, unbeschadet der Verwendung des erlegten Betrages für die dem Gläubiger neu entstehenden Ansprüche, den aus der Vertheilungsmasse nicht mehr voll zum Zuge gelangenden Berechtigten nach der Rangordnung ihrer Ansprüche oder in Ermanglung solcher dem Verpflichteten zuzuweisen. Diesen Personen fällt auch nach Maßgabe der Priorität ihrer Ansprüche zu, was nach Beendigung des Credits- oder Cautionsverhältnisses von dem erlegten Capitale erübrigt (§. 219 Absatz 2).
+**Höchstbetragshypothek**
+§ 224. Bei einer Höchstbetragshypothek sind die bis zur letzten Verteilungstagsatzung bereits entstandenen Forderungen des Gläubigers an Kapital und Nebengebühren in Gemäßheit der sonst für pfandrechtlich sichergestellte Forderungen der gleichen Art geltenden Vorschriften durch Barzahlung (zinstragende Anlegung) oder Übernahme zu berichtigen.
 
 ## § 225
-<!-- {"label":"§ 225","id":"NOR12021148","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 225","id":"NOR40009593","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Dienstbarkeiten und Reallasten**
 **§. 225.**
-(1) Mit welchem Betrage Dienstbarkeiten und Reallasten von unbeschränkter Dauer zu bewerten sind, die der Ersteher nach den Versteigerungsbedingungen und dem Ergebnisse der Versteigerung in Anrechnung auf das Meistbot zu übernehmen hat, ist vom Richter unter Berücksichtigung der Ergebnisse der Schätzung (§. 144) zu bestimmen. Bei Dienstbarkeiten und Reallasten, die zum Bezuge wiederkehrender Leistungen berechtigen, ist dieser Betrag dem Capitale gleich, das erforderlich ist, um die vom Tage der Ertheilung des Zuschlages an verfallenden Leistungen oder deren Geldwert aus den Zinsen zu berichtigen. Der Betrag, der auf eine vom Ersteher übernommene Last entfällt, wird diesem ausgefolgt.
+(1) Mit welchem Betrage Dienstbarkeiten und Reallasten von unbeschränkter Dauer zu bewerten sind, die der Ersteher nach den Versteigerungsbedingungen und dem Ergebnisse der Versteigerung in Anrechnung auf das Meistbot zu übernehmen hat, ist vom Richter unter Berücksichtigung der Ergebnisse der Schätzung (§ 143) zu bestimmen. Bei Dienstbarkeiten und Reallasten, die zum Bezuge wiederkehrender Leistungen berechtigen, ist dieser Betrag dem Capitale gleich, das erforderlich ist, um die vom Tage der Ertheilung des Zuschlages an verfallenden Leistungen oder deren Geldwert aus den Zinsen zu berichtigen. Der Betrag, der auf eine vom Ersteher übernommene Last entfällt, wird diesem ausgefolgt.
 (2) Bei Dienstbarkeiten und Reallasten von beschränkter Dauer, die der Ersteher in Anrechnung auf das Meistbot übernimmt, ist das Deckungscapital zinstragend anzulegen. Die Zinsen gebüren für die Dauer der fraglichen Last dem Ersteher. In Bezug auf das frei werdende Deckungscapital ist im Sinne des §. 219 Absatz 2, zu verfahren.
 
 ## § 226
-<!-- {"label":"§ 226","id":"NOR12021149","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 226","id":"NOR40009594","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Einverleibte Ausgedinge**
 **§. 226.**
 (1) Einverleibte Ausgedinge sind wie Reallasten von beschränkter Dauer, die zu wiederkehrenden Leistungen verpflichten, nach den Vorschriften des §. 225 zu behandeln.
 (2) Der Ersteher hat dem Berechtigten die ihm kraft des übernommenen Ausgedinges gebürenden Natural- und Geldleistungen zu gewähren. Ist die aus der Vertheilungsmasse auf das Ausgedinge entfallende Deckung zu gering, um aus ihren Zinsen diese Leistung oder ihren Geldwert voll zu berichtigen, so darf der Ersteher die zur unverkürzten Aufrechthaltung der Ausgedingsleistungen erforderlichen Ergänzungsbeträge aus dem Deckungscapitale entnehmen.
 (3) Mit Zustimmung des Ausgedingsberechtigten und der auf das Deckungscapital gewiesenen Personen kann das Gericht verfügen, dass, wo Altersversorgungscassen bestehen, das Deckungscapital in eine solche Casse zu Gunsten des Ausgedingsberechtigten eingezahlt werde.
 
 ## § 227
-<!-- {"label":"§ 227","id":"NOR12021150","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 227","id":"NOR40009595","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Entschädigungsansprüche**
 **§. 227.**
 (1) Dienstbarkeiten und Reallasten, mit Ausnahme der Ausgedinge, für welche aus der Vertheilungsmasse nicht mehr die volle Deckung erübrigt, sind aufzuheben; an ihre Stelle tritt der Entschädigungsanspruch für die nicht überwiesene Last. Die Entschädigung ist vom Richter zu bestimmen und nach Zulänglichkeit der Vertheilungsmasse in der Rangordnung, die dem aufgehobenen Rechte zukam, durch Barzahlung zu berichtigen.
 (2) Das Gleiche gilt betreffs der Entschädigungsansprüche für ein nicht auf den Ersteher überwiesenes einverleibtes Bestandrecht.
 
 ## § 228
-<!-- {"label":"§ 228","id":"NOR12021151","since":"1898-01-01"} -->
+<!-- {"label":"§ 228","id":"NOR40009596","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 228.
+**Bücherliche Vormerkungen**
+**§. 228.**
 Bücherliche Vormerkungen sind nur dann zu berücksichtigen, wenn spätestens bei der letzten Vertheilungstagsatzung nachgewiesen wird, dass das Verfahren zur Rechtfertigung der Vormerkung sich im Zuge befindet, oder wenn zu dieser Zeit die Frist für die Einleitung dieses Verfahrens noch nicht abgelaufen ist.
 
 ## § 229
-<!-- {"label":"§ 229","id":"NOR12021152","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 229","id":"NOR40009597","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 **Vertheilungsbeschluss.**
 **§. 229.**
-(1) Im Vertheilungsbeschlusse ist zunächst der gesammte Betrag der Vertheilungsmasse auszuweisen. Sodann sind die an die einzelnen Berechtigten abzuführenden oder für sie zu erlegenden Barbeträge, die vom Ersteher in Anrechnung auf das Meistbot übernommenen Lasten und Schulden sammt Nebengebüren und die den übernommenen Lasten und Schulden entsprechenden Deckungsbeträge ziffermäßig, nach der Rangordnung der hiedurch zu befriedigenden oder sicherzustellenden Rechte und Ansprüche mit der Bemerkung aufzuführen, inwieweit die Ansprüche der Berechtigten an Capital und Nebengebüren getilgt sind.
+(1) Im Verteilungsbeschluss ist zunächst der gesamte Betrag der Verteilungsmasse auszuweisen. Sodann sind die an die einzelnen Berechtigten abzuführenden oder für sie zu erlegenden Barbeträge, die vom Ersteher in Anrechnung auf das Meistbot übernommenen Lasten und Schulden samt Nebengebühren und die den übernommenen Lasten und Schulden entsprechenden Deckungsbeträge ziffernmäßig, nach der Rangordnung der hiedurch zu befriedigenden oder sicherzustellenden Rechte und Ansprüche aufzuführen.
 (2) Im Vertheilungsbeschlusse ist ferner anzugeben, wie die Zinsen fruchtbringend angelegter Beträge zu verwenden sind, wie mit frei werdenden Beträgen zu verfahren ist, welche Sicherheit bei barer Berichtigung von Forderungen unter auflösender Bedingung zu leisten ist, welche Berechtigte, mit welchem Betrage und in welcher Reihenfolge sie auf Ersatz im Sinne des §. 222 Anspruch haben, und welcher Betrag der Masse zu Gunsten des Verpflichteten erübrigt.
 (3) Der Vertheilungsbeschluss ist allen zur Tagsatzung geladenen Personen zuzustellen.
 
-## § 231
-<!-- {"label":"§ 231","id":"NOR12021154","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+## § 230
+<!-- {"label":"§ 230","id":"NOR40009598","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+Gläubiger unbekannten Aufenthalts
+§ 230. (1) Ist der Gläubiger einer auf der Liegenschaft pfandrechtlich sichergestellten Forderung unbekannten Aufenthalts, so ist für ihn ein Abwesenheitskurator nach § 276 ABGB zu bestellen. Der auf diese Forderung entfallende Betrag kann nicht durch Übernahme der Schuld durch den Ersteher beglichen werden, sondern nur durch Barzahlung. Gibt der Kurator nicht binnen fünf Jahren ab Rechtskraft des Meistbotverteilungsbeschlusses den Gläubiger oder dessen Rechtsnachfolger dem Gericht bekannt, so ist der Betrag in einer Nachtragsverteilung an die Gläubiger zu verteilen.
+(2) Die Bestellung des Kurators obliegt dem Exekutionsgericht. Das Verfahren richtet sich nach den Bestimmungen dieses Bundesgesetzes.
+§ 174 Abs. 1 zweiter Satz und Abs. 2 sind anzuwenden. Die Kosten des Kurators hat zunächst der betreibende Gläubiger zu tragen, unbeschadet seines Ersatzanspruchs nach § 74.
+(3) (Anm.: tritt mit 1. 1. 2002 in Kraft)
+
+## § 231
+<!-- {"label":"§ 231","id":"NOR40009600","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+
+**Entscheidung über den Widerspruch**
 **§. 231.**
 (1) Wenn die Entscheidung über einen bei der Vertheilungstagsatzung erhobenen Widerspruch von der Ermittlung und Feststellung streitiger Thatumstände abhängt, so ist die Erledigung des Widerspruches im Vertheilungsbeschlusse auf den Rechtsweg zu verweisen; sonst ist über den Widerspruch sogleich im Vertheilungsbeschlusse zu entscheiden. Ansprüche, gegen welche sich ein auf den Rechtsweg verwiesener Widerspruch richtet, sind im Vertheilungsbeschlusse vorläufig so zu behandeln, als ob sie hinsichtlich des geforderten Betrages und der behaupteten Rangordnung unbestritten wären.
 (2) Wer infolge Widerspruches auf den Rechtsweg verwiesen ist, muss sich binnen einem Monate nach Zustellung des Vertheilungsbeschlusses darüber ausweisen, dass er das zur Erledigung des Widerspruches nothwendige Streitverfahren bereits anhängig gemacht habe, widrigens der Vertheilungsbeschluss auf Antrag eines jeden durch den Widerspruch betroffenen Berechtigten ohne Rücksicht auf den Widerspruch ausgeführt wird. Dies ist im Vertheilungsbeschlusse bekanntzugeben.
@@ -2039,40 +2031,44 @@ Bücherliche Vormerkungen sind nur dann zu berücksichtigen, wenn spätestens be
 (4) Die Befugnis desjenigen, der Widerspruch erhoben hat, gegen Personen, die auf Grund des Vertheilungsbeschlusses Befriedigung erlangt haben, sein besseres Recht im Wege der Klage geltend zu machen, wird weder durch die Versäumung der für die Erhebung der Klage bestimmten Frist, noch durch die Ausführung des Vertheilungsbeschlusses verwirkt.
 
 ## § 232
-<!-- {"label":"§ 232","id":"NOR12021155","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 232","id":"NOR40009601","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Verfahrensbestimmungen**
 **§. 232.**
 (1) Zur Entscheidung über die auf den Rechtsweg verwiesenen Widersprüche ist das Executionsgericht zuständig. Die in Ansehung desselben Anspruches von mehreren Personen erhobenen Widersprüche können von diesen als Streitgenossen in einer gemeinschaftlichen Klage geltend gemacht werden.
 (2) Das Urtheil, welches in dem Processe über einen bei der Vertheilungstagsatzung erhobenen Widerspruch erfließt, ist für und gegen sämmtliche betheiligte Gläubiger und Berechtigte, sowie für und gegen den Verpflichteten (§. 14 der Civilprocessordnung) wirksam.
 
 ## § 233
-<!-- {"label":"§ 233","id":"NOR12021156","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 233","id":"NOR40009602","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Inhalt des Urteils**
 **§. 233.**
 (1) In dem Urtheile, durch welches einem erhobenen Widerspruche stattgegeben wird, ist, auch ohne ein darauf gerichtetes Begehren, auf Grund des Vertheilungsbeschlusses und der Acten des Vertheilungsverfahrens zu bestimmen, welchem Gläubiger und in welchem Betrage der streitige Theil der Masse auszuzahlen sei.
 (2) Stehen solcher Bestimmung nach Ermessen des Gerichtes erhebliche Schwierigkeiten entgegen, so ist im Urtheile ein neuerliches Vertheilungsverfahren anzuordnen und nach Rechtskraft des Urtheils von amtswegen einzuleiten. Diese neuerliche Vertheilung hat sich auf den durch den Widerspruch betroffenen Theil der Masse zu beschränken. Die durch Barzahlung, Schuldübernahme oder Deckungserlag aus dem Versteigerungserlöse bereits befriedigten Betheiligten sind diesem neuen Verfahren nicht beizuziehen.
 
 ## § 234
-<!-- {"label":"§ 234","id":"NOR12021157","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 234","id":"NOR40009603","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Rekurs gegen Verteilungsbeschluss**
 **§. 234.**
-(1) Zur Anfechtung des Vertheilungsbeschlusses mittels Recurs sind der Verpflichtete und die zur Vertheilungstagsatzung erschienenen Berechtigten nur im Umfange des ihnen gemäß §. 213 zustehenden Widerspruchsrechtes befugt. Auf Anfechtungsgründe, die zwar mittels Widerspruches hätten geltend gemacht werden können, aber bei der Vertheilungstagsatzung nicht vorgebracht wurden, ist keine Rücksicht zu nehmen.
+(1) Zur Anfechtung des Vertheilungsbeschlusses mittels Recurs sind der Verpflichtete und die zur Vertheilungstagsatzung erschienenen Berechtigten nur im Umfange des ihnen gemäß §. 213 zustehenden Widerspruchsrechtes befugt.
 (2) Die Bestimmungen des §. 233 sind auch auf die Entscheidung über den Recurs anzuwenden.
 
 ## § 235
-<!-- {"label":"§ 235","id":"NOR12021158","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 235","id":"NOR40009604","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
+**Meistbotsrest**
 **§. 235.**
 (1) Wenn dem Widerspruche gegen die Anrechnung einer pfandrechtlich sichergestellten Forderung auf das Meistbot in dem Vertheilungsbeschlusse, in der Entscheidung über einen dagegen erhobenen Recurs oder in dem über den Widerspruch ergangenen Urtheile Folge gegeben wird, so ist sofort nach Eintritt der Rechtskraft dem Ersteher vom Executionsgerichte der Auftrag zu ertheilen, den Meistbotsrest, welcher dem nicht anrechenbaren Betrage der pfandrechtlich sichergestellten Forderung sammt Nebengebüren gleichkommt, sowie dessen gesetzliche Zinsen vom Tage der Ertheilung des Zuschlages an binnen der nächsten vierzehn Tage bei Gericht zu erlegen.
 (2) Auf Grund dieses Auftrages findet nach Ablauf der Frist auf Antrag zur Hereinbringung des restlichen Meistbotes sammt Zinsen Execution auf das Vermögen des Erstehers statt. Zur Antragstellung ist jede der zur Vertheilungstagsatzung geladenen Personen berechtigt; der Antrag ist beim Executionsgerichte zu stellen.
 (3) Mit dem eingezahlten Meistbotreste ist nach §. 233 Absatz 2, zu verfahren.
 
 ## § 236
-<!-- {"label":"§ 236","id":"NOR12021159","since":"1929-07-31","amended_by":"BGBl. Nr. 222/1929"} -->
+<!-- {"label":"§ 236","id":"NOR40009605","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Ausführung des Vertheilungsbeschlusses.
-§. 236.
-(1) Nach Rechtskraft des Vertheilungsbeschlusses sind die den einzelnen Berechtigten zur Barzahlung überwiesenen Beträge, sofern hinsichtlich derselben kein Rechtsstreit anhängig oder die zur Erhebung der Klage anberaumte Frist bereits fruchtlos verstrichen ist, auszufolgen.
+**Ausfolgungsbeschluss**
+**§. 236.**
+(1) Im Verteilungsbeschluss sind die für den Erlös bezugsberechtigten Personen und die diesen auszufolgenden Beträge anzugeben. Diese Beträge sind nach Eintritt der Rechtskraft den bezugsberechtigten Personen auszufolgen. Diese Verfügungen können auch gesondert getroffen werden.
 (2) Wegen Bewirkung der angeordneten zinstragenden Anlegung ist in Ermanglung einer anderweitigen Einigung unter den Personen, welchen diese Beträge oder deren Zinsen bestimmt sind, vom Executionsgerichte das Geeignete zu veranlassen (§. 77).
 (3) Soweit der Vertheilungsbeschluss wegen eines anhängigen Rechtsstreites nicht ausgeführt werden kann, bleiben die entsprechenden Beträge bis zur rechtskräftigen Entscheidung in gerichtlicher Verwahrung.
 
@@ -2086,28 +2082,29 @@ Ausführung des Vertheilungsbeschlusses.
 (3) Die Löschung der auf der versteigerten Liegenschaft eingetragenen, vom Ersteher nicht übernommenen Lasten und Rechte kann erst nach Rechtskraft des Vertheilungsbeschlusses vom Executionsgerichte auf Antrag des Erstehers bewilligt werden; mit diesem Antrage kann das im ersten Absatze bezeichnete Begehren verbunden werden.
 
 ## § 238
-<!-- {"label":"§ 238","id":"NOR12021161","since":"1898-01-01"} -->
+<!-- {"label":"§ 238","id":"NOR40009606","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Versteigerung von Liegenschaftsantheilen.
-§. 238.
-Soweit das Gesetz nicht unterscheidet, sind dessen Bestimmungen über die Versteigerung von Liegenschaften auch auf die Versteigerung von einzelnen Liegenschaftsantheilen zu beziehen, auf welche Execution geführt wird.
+**Versteigerung von Liegenschaftsanteilen und nicht verbücherten Liegenschaften**
+**§. 238.**
+(1) Soweit das Gesetz nicht unterscheidet, sind dessen Bestimmungen über die Versteigerung von Liegenschaften auch auf die Versteigerung von einzelnen Liegenschaftsantheilen zu beziehen, auf welche Execution geführt wird.
+(2) Wird auf eine Liegenschaft Exekution geführt, die in ein öffentliches Buch nicht eingetragen ist, so gelten hiefür die Bestimmungen über Superädifikate sinngemäß.
 
 ## § 239
-<!-- {"label":"§ 239","id":"NOR12021162","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 239","id":"NOR40009607","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Recurs.
-§. 239.
+**Recurs.**
+**§. 239.**
 (1) Ein Recurs findet nicht statt gegen Beschlüsse, durch welche:
-- 1. Wiederkaufsberechtigte und Pfandgläubiger von der Bewilligung der Versteigerung verständigt werden (§. 133 Abs. 4 letzter Satz) oder die bücherliche Anmerkung der Einleitung des Versteigerungsverfahrens angeordnet wird;
-- 2. gemäß §§. 134 und 140 die Beschreibung und Schätzung der zu versteigernden Liegenschaft und des Liegenschaftszubehörs angeordnet wird;
+- 1. Wiederkaufsberechtigte und Pfandgläubiger von der Bewilligung der Versteigerung verständigt werden oder die bücherliche Anmerkung der Einleitung des Versteigerungsverfahrens angeordnet wird;
+- 2. gemäß §§. 134 und 140 die Beschreibung und Schätzung der zu versteigernden Liegenschaft und des Liegenschaftszubehörs angeordnet wird; die Zahl der zur Schätzung beizuziehenden Sachverständigen bestimmt und die Sachverständigen ernannt werden;
 - 3. zufolge §. 142 bestimmt wird, dass eine neuerliche Beschreibung oder Schätzung nicht stattzufinden habe;
-- 4. dem betreibenden Gläubiger die Vorlage eines Entwurfes der Versteigerungsbedingungen oder eine bezügliche Erklärung zu Protokoll aufgetragen wird;
+- 4. der Versteigerungstermin bestimmt wird;
 - 5. nach §. 158 die Verwaltung der versteigerten Liegenschaft angeordnet wird;
 - 6. die Aufschiebung der Schätzungsvornahme im Sinne des §. 202 verfügt wird;
 - 7. zu den Bewertungen im Meistbotsvertheilungsverfahren Sachverständige beigezogen werden;
 - 8. wegen rechtskräftiger Einstellung oder wegen Durchführung des Versteigerungsverfahrens die Löschung der dieses Verfahren betreffenden bücherlichen Anmerkungen verfügt wird.
-(2) Gegen den Beschluss, durch welchen die Zahl der zur Schätzung beizuziehenden Sachverständigen bestimmt und die Sachverständigen ernannt werden, sowie gegen die während des Versteigerungstermines und während der Vertheilungstagsatzung gefassten und verkündeten Beschlüsse ist ein abgesonderter Recurs nicht zulässig.
-(3) Gegen die Entscheidung über Rekurse, die wider den Verteilungsbeschluß erhoben werden, ist ein weiterer Rekurs nicht deshalb unzulässig, weil das Gericht zweiter Instanz den angefochtenen erstgerichtlichen Beschluß zur Gänze bestätigt hat.
+(2) Gegen die während des Versteigerungstermins und während der Verteilungstagsatzung gefassten und verkündeten Beschlüsse ist ein abgesonderter Rekurs nicht zulässig.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 59/2000)
 
 ## § 240
 <!-- {"label":"§ 240","id":"NOR12021163","since":"1975-10-01"} -->
@@ -2314,10 +2311,10 @@ Allgemeine Sperrfrist
 § 252i. Ein Antrag auf Exekutionsbewilligung oder neuerlichen Vollzug, der sich gegen einen Verpflichteten richtet, bei dem in einem anderen Verfahren innerhalb der letzten sechs Monate ein Vollzug nicht durchgeführt werden konnte, weil keine pfändbaren Gegenstände vorgefunden wurden, ist zu bewilligen, jedoch erst sechs Monate nach dem letzten ergebnislosen Vollzugsversuch zu vollziehen, wenn nicht ein früherer Vollzugsversuch erfolgversprechend ist. Der betreibende Gläubiger ist davon zu verständigen. Macht der betreibende Gläubiger glaubhaft, daß beim Verpflichteten zwischenzeitig pfändbare Gegenstände vorhanden sind, so ist der Vollzug vor Ablauf dieser Frist durchzuführen.
 
 ## § 252j
-<!-- {"label":"§ 252j","id":"NOR12038128","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 252j","id":"NOR40009608","since":"2000-10-01"} -->
 
 Aufschiebung
-§ 252j. Die Exekution ist auf Antrag des betreibenden Gläubigers oder mit dessen Zustimmung vor Begründung eines Pfandrechts aufzuschieben, wenn zwischen den Parteien eine Zahlungsvereinbarung getroffen wurde. Sie kann erst nach Ablauf von drei Monaten fortgesetzt werden. Wird die Fortsetzung nicht innerhalb von zwei Jahren beantragt, so ist die Exekution einzustellen.
+§ 252j. Die Exekution ist auf Antrag des betreibenden Gläubigers oder mit dessen Zustimmung aufzuschieben, wenn zwischen den Parteien eine Zahlungsvereinbarung getroffen wurde. Sie kann erst nach Ablauf von drei Monaten fortgesetzt werden. Wird die Fortsetzung nicht innerhalb von zwei Jahren beantragt, so ist die Exekution einzustellen.
 
 ## § 253
 <!-- {"label":"§ 253","id":"NOR12038130","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
@@ -2488,12 +2485,13 @@ Innehalten mit der Anordnung des Verkaufs
 (2) Auch Gegenstände, die nach § 268 aus freier Hand zu verkaufen sind, sind auf Antrag des betreibenden Gläubigers zu versteigern, wenn sie innerhalb von vier Wochen aus freier Hand nicht verkauft werden.
 
 ## § 271
-<!-- {"label":"§ 271","id":"NOR12038149","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 271","id":"NOR40009609","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Übernahmsantrag
-§. 271.
+**Übernahmsantrag**
+**§. 271.**
 (1) Wenn sich jemand spätestens 14 Tage vor dem Versteigerungstermin unter gleichzeitiger Leistung einer Sicherheit in der Höhe von mindestens einem Viertel des Schätzungswertes bereit erklärt, die gepfändeten Sachen im ganzen oder größere Partien derselben um einen Preis zu übernehmen, welcher ihren Schätzungswert um mindestens ein Viertel übersteigt, und nebst den etwaigen Schätzungskosten auch alle bisher aufgelaufenen, dem Verpflichteten zur Last fallenden Executionskosten ohne Anrechnung auf den Übernahmspreis zu tragen, so kann das Gericht diesem Antrage nach Einvernehmung des Verpflichteten stattgeben, wenn der betreibende Gläubiger und diejenigen Personen zustimmen, die ein Pfandrecht an diesen Gegenständen erworben haben, deren Forderungen aber durch den Übernahmspreis nicht unzweifelhaft vollständig gedeckt werden.
-(2) Für das weitere Verfahren, einschließlich der Aufschiebung und Einstellung der Versteigerung, gelten die Vorschriften des §. 204.
+(2) Wenn ein Übernahmsantrag gestellt wird und die Sicherheit geleistet wurde, ist das Exekutionsverfahren aufzuschieben. Die geleistete Sicherheit verfällt, unbeschadet aller aus dem genehmigten Übernahmsantrag gegen den Antragsteller sich ergebenden Ansprüche, zu Gunsten der Verteilungsmasse, wenn der Antragsteller nach Genehmigung seines Antrags mit der Zahlung des Übernahmspreises und der Kosten säumig wird. In Bezug auf die Hereinbringung des Übernahmspreises samt Zinsen gilt § 155 Abs. 2.
+(3) Nach Genehmigung des Übernahmsantrags und Bezahlung des Übernahmspreises samt Nebengebühren hat das Gericht das Exekutionsverfahren einzustellen. Bei Saumsal in der Bezahlung des Übernahmspreises ist das aufgeschobene Verfahren auf Antrag oder von Amts wegen wieder aufzunehmen.
 
 ## § 272
 <!-- {"label":"§ 272","id":"NOR12038150","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
@@ -2624,11 +2622,11 @@ Durchführung der Versteigerung
 (3) Die Bediensteten der Auktionshalle und des Versteigerungshauses sind vom Bieten ausgeschlossen.
 
 ## § 278
-<!-- {"label":"§ 278","id":"NOR12038163","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 278","id":"NOR40009611","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 Erteilung des Zuschlags
 §. 278.
-(1) Der Zuschlag an den Meistbietenden erfolgt, wenn ungeachtet einer zweimaligen an die Bieter gerichteten Aufforderung ein höheres Anbot nicht mehr abgegeben wird. Im übrigen sind § 179 Abs. 1, § 180 Abs. 1, 3 und 5 sowie § 181 Abs. 1 und 3 anzuwenden.
+(1) Der Zuschlag an den Meistbietenden erfolgt, wenn ungeachtet einer zweimaligen an die Bieter gerichteten Aufforderung ein höheres Anbot nicht mehr abgegeben wird. Im übrigen sind § 179, § 180 Abs. 1, 3 und 5 sowie § 181 Abs. 1 und 3 anzuwenden.
 (2) Dem Meistbietenden kann bei Gegenständen nach § 274 Abs. 1, die im Versteigerungshaus oder in der Auktionshalle verkauft werden, eine Zahlungsfrist von acht Tagen eingeräumt werden. Sonstige Gegenstände werden nur gegen Barzahlung verkauft. Dem Ersteher ist auf sein Verlangen eine Bestätigung über den Kauf auszustellen.
 (3) Dem Meistbietenden sind die Gegenstände erst nach Bezahlung zu übergeben. Er hat sie sofort danach oder bei der Versteigerung in der Auktionshalle oder einem Versteigerungshaus spätestens am folgenden Tag zu übernehmen und wegzubringen. Der Ersteher hat wegen eines Mangels der veräußerten Sachen keinen Anspruch auf Gewährleistung.
 (4) Hat der Meistbietende den bar zu zahlenden Kaufpreis nicht bis zum Schluß der Versteigerung erlegt, so ist die ihm zugeschlagene Sache im selben Termin neuerlich auszubieten; sonst bei einem neuen Versteigerungstermin. Der Meistbietende wird bei der neuerlichen Versteigerung zu einem Anbot nicht zugelassen; er haftet für einen etwaigen Ausfall, ohne den Mehrerlös beanspruchen zu können. In bezug auf die Hereinbringung des Ausfalls vom Kaufpreis gilt § 155 Abs. 2.
@@ -2666,11 +2664,11 @@ Neuerlicher Verwertungsversuch
 (3) Können die Sachen nicht binnen vier Wochen verkauft werden, so kann das Exekutionsgericht anordnen, daß die Sachen auf Gefahr und Kosten des Verpflichteten einem Dritten in Verwahrung gegeben werden.
 
 ## § 282
-<!-- {"label":"§ 282","id":"NOR12038168","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 282","id":"NOR40009612","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Einstellung des Verkaufsverfahrens
-§. 282.
-(1) In Ansehung des Abstehens von der Exekution sowie der Einstellung des Verkaufsverfahrens sind § 200 Z 3 und 4, § 203 Abs. 2 und § 206 Abs. 1 sinngemäß anzuwenden; § 200 Z 3 mit der Maßgabe, daß die Frist drei Monate beträgt.
+**Einstellung des Verkaufsverfahrens**
+**§. 282.**
+(1) In Ansehung des Abstehens von der Exekution sowie der Einstellung des Verkaufsverfahrens ist § 200 Z 3 und 4 sinngemäß anzuwenden.
 (2) Im Falle der Fortsetzung des Verkaufsverfahrens gemäß § 206 Absatz 1, sind die Gläubiger, wider welche der Einstellungs- oder Aufschiebungsgrund wirkt, nach Maßgabe des ihnen allenfalls zustehenden Pfandrechtes aus dem Verkaufserlöse zu befriedigen (§ 285 Absatz 3).
 (3) Von der Einstellung des Verkaufsverfahrens sind nur der Verpflichtete und die betreibenden Gläubiger zu verständigen.
 
@@ -2702,13 +2700,13 @@ Verwendung des Verkaufserlöses.
 (4) Das Begehren um Kostenersatz muss vom betreibenden Gläubiger bei sonstigem Ausschlusse vor Beendigung des Versteigerungstermines gestellt werden.
 
 ## § 285
-<!-- {"label":"§ 285","id":"NOR12038171","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 285","id":"NOR40009613","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 Verteilungstagsatzung
 §. 285.
 (1) Steht dem betreibenden Gläubiger nach Inhalt der Pfändungsacten nicht das alleinige Pfandrecht zu oder hat die Versteigerung zu Gunsten mehrerer betreibender Gläubiger stattgefunden, so ist der Erlös vom Vollstreckungsorgane bei Gericht zu erlegen und vom Executionsgerichte zu vertheilen.
 (2) Wenn der Erlös bis zur Vertheilung fruchtbringend angelegt wurde, sind die Zinsen zur Vertheilungsmasse zu schlagen; desgleichen ist die gemäß §. 271 oder §. 280 verfallene Sicherheit und der vom säumigen Meistbietenden gemäß §. 278 geleistete Ersatz in die Vertheilungsmasse einzubeziehen.
-(3) Die Vertheilungstagsatzung ist vom Executionsgerichte von amtswegen anzuberaumen. Zur Tagsatzung sind der Verpflichtete und alle aus den Pfändungsacten ersichtlichen, noch nicht vollständig befriedigten Gläubiger zu laden, deren Pfandrecht nicht bereits gemäß §. 256 Absatz 2, erloschen ist. Die Gläubiger sind zugleich aufzufordern, ihre Ansprüche an Kapital, Zinsen, Kosten und sonstigen Nebenforderungen vor oder bei der Tagsatzung anzumelden und die zum Nachweise ihrer Ansprüche dienenden Urkunden, falls sich diese nicht schon bei Gericht befinden, spätestens bei der Tagsatzung in Urschrift oder beglaubigter Abschrift vorzulegen, widrigens ihre Ansprüche bei der Verteilung nur insoweit berücksichtigt würden, als zu deren Gunsten die Exekution durch Versteigerung bewilligt und das Verkaufsverfahren nachträglich nicht wieder eingestellt wurde.
+(3) Die Vertheilungstagsatzung ist vom Executionsgerichte von amtswegen anzuberaumen. Zur Tagsatzung sind der Verpflichtete und alle aus den Pfändungsacten ersichtlichen, noch nicht vollständig befriedigten Gläubiger zu laden, deren Pfandrecht nicht bereits gemäß §. 256 Absatz 2, erloschen ist. Die Gläubiger sind zugleich aufzufordern, ihre Ansprüche an Kapital, Zinsen, Kosten und sonstigen Nebenforderungen vor oder bei der Tagsatzung anzumelden und die zum Nachweise ihrer Ansprüche dienenden Urkunden, falls sich diese nicht schon bei Gericht befinden, spätestens bei der Tagsatzung in Urschrift oder Abschrift vorzulegen, widrigens ihre Ansprüche bei der Verteilung nur insoweit berücksichtigt würden, als zu deren Gunsten die Exekution durch Versteigerung bewilligt und das Verkaufsverfahren nachträglich nicht wieder eingestellt wurde.
 
 ## § 286
 <!-- {"label":"§ 286","id":"NOR12038172","since":"1996-07-01","amended_by":"BGBl. Nr. 519/1995"} -->
@@ -2766,7 +2764,7 @@ Unpfändbare Forderungen.
 (3) Die Unpfändbarkeit von Renten und Beihilfen nach Abs. 1 Z 14 gilt nicht bei einer Exekution wegen einer Forderung nach § 291b Abs. 1 Z 1.
 
 ## § 290a
-<!-- {"label":"§ 290a","id":"NOR12040436","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 290a","id":"NOR40009614","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 Beschränkt pfändbare Forderungen
 § 290a. (1) Forderungen auf folgende Leistungen dürfen nur nach Maßgabe des § 291a oder des § 291b gepfändet werden:
@@ -2782,7 +2780,7 @@ Beschränkt pfändbare Forderungen
   - e) Familien- und Taggeld,
   - f) Krankengeld;
 - 6. Leistungen der gesetzlichen Sozialversicherung aus dem Versicherungsfall der Mutterschaft, insbesondere das Wochengeld aus der Krankenversicherung und nach dem Betriebshilfegesetz sowie die Sonderunterstützung nach dem Mutterschutzgesetz;
-- 7. Leistungen, die für die Dauer der Arbeitslosigkeit zu gewähren sind, wie das Arbeitslosengeld, die Notstandshilfe, die Überbrückungshilfe und die erweiterte Überbrückungshilfe nach dem Überbrückungshilfegesetz sowie die Sonderunterstützung nach dem Sonderunterstützungsgesetz;
+- 7. Leistungen, die für die Dauer der Arbeitslosigkeit zu gewähren sind, wie das Arbeitslosengeld, die Notstandshilfe, die Überbrückungshilfe und die erweiterte Überbrückungshilfe nach dem Überbrückungshilfegesetz, das Weiterbildungsgeld sowie die Sonderunterstützung nach dem Sonderunterstützungsgesetz;
 - 8. Beihilfen des Arbeitsmarktservice, die zur Deckung des Lebensunterhalts gewährt werden;
 - 9. wiederkehrende Leistungen aus Versicherungsverträgen, wenn diese Verträge zur Versorgung des Versicherungsnehmers oder seiner unterhaltsberechtigten Angehörigen eingegangen sind;
 - 10. gesetzliche Unterhaltsleistungen;
@@ -3151,29 +3149,30 @@ Umfang des Pfandrechts
 (3) Daß ein gerichtliches Pfandrecht nach § 291c Abs. 2 erlischt, ist nach Abs. 1 bis 2 unbeachtlich, sobald es wieder auflebt.
 
 ## § 301
-<!-- {"label":"§ 301","id":"NOR12021250","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 301","id":"NOR40009615","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Drittschuldnererklärung
-§. 301.
+**Drittschuldnererklärung**
+**§. 301.**
 (1) Sofern der betreibende Gläubiger nichts anderes beantragt, hat das Gericht dem Drittschuldner gleichzeitig mit dem Zahlungsverbot aufzutragen, sich binnen vier Wochen darüber zu erklären:
 - 1. ob und inwieweit er die gepfändete Forderung als begründet anerkenne und Zahlung zu leisten bereit sei;
 - 2. ob und von welchen Gegenleistungen seine Zahlungspflicht abhängig sei;
 - 3. ob und welche Ansprüche andere Personen auf die gepfändete Forderung erheben, insbesondere solche nach § 300 a;
 - 4. ob und wegen welcher Ansprüche zu Gunsten anderer Gläubiger an der Forderung ein Pfandrecht bestehe, auch wenn das Verfahren nach § 291 c Abs. 2 eingestellt wurde;
-- 5. ob und von welchem Gläubiger, sowie bei welchem Gerichte die gepfändete Forderung eingeklagt sei;
-- 6. bei beschränkt pfändbaren Geldforderungen:
-entsprechend den Angaben des Verpflichteten, ob und in welcher Höhe diesen Unterhaltspflichten treffen sowie ob und in welcher Höhe die Unterhaltsberechtigten ein eigenes Einkommen beziehen;
-- 7. bei Arbeitsentgelt: ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat, wenn ja, welcher Teil und von wem.
+- 5. die vom Verpflichteten bekannt gegebenen Unterhaltspflichten.
 (2) Der Drittschuldner hat seine Erklärung dem Exekutionsgericht, eine Abschrift davon dem betreibenden Gläubiger zu übersenden. Er ist auch berechtigt, seine Erklärung vor dem Exekutionsgericht oder dem Bezirksgericht seines Aufenthalts zu Protokoll zu geben. Dieses Protokoll ist von Amts wegen dem Exekutionsgericht, eine Ausfertigung davon dem betreibenden Gläubiger zu übersenden.
 (3) Hat der Drittschuldner seine Pflichten nach Abs. 1 schuldhaft nicht, vorsätzlich oder grob fahrlässig unrichtig oder unvollständig erfüllt, so ist dem Drittschuldner trotz Obsiegens im Drittschuldnerprozeß (§ 308) der Ersatz der Kosten des Verfahrens aufzuerlegen. § 43 Abs. 2 ZPO gilt sinngemäß. Überdies haftet der Drittschuldner dem betreibenden Gläubiger für den Schaden, der dadurch entsteht, daß er seine Pflichten schuldhaft überhaupt nicht, vorsätzlich oder grob fahrlässig unrichtig oder unvollständig erfüllt hat. Diese Folgen sind dem Drittschuldner bei Zustellung des Auftrags bekanntzugeben.
+(4) Wurde eine wiederkehrende Forderung gepfändet, so hat der Drittschuldner den betreibenden Gläubiger von der nach wie vor bestehenden Beendigung des der Forderung zugrunde liegenden Rechtsverhältnisses innerhalb einer Woche nach Ende des Monats, der dem Monat folgt, in dem das Rechtsverhältnis beendet wurde, zu verständigen. Abs. 3 ist anzuwenden, wobei die Haftung auf 1 000 Euro je Bezugsende beschränkt ist.
 
 ## § 302
-<!-- {"label":"§ 302","id":"NOR12021251","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 302","id":"NOR40009616","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Kosten des Drittschuldners für seine Erklärung
-§ 302. (1) Für die mit der Abgabe der Erklärung verbundenen Kosten stehen dem Drittschuldner als Ersatz, soweit nicht höhere Kosten nachgewiesen werden, 150 S zu.
+**Kosten des Drittschuldners für seine Erklärung**
+§ 302. (1) Für die mit der Abgabe der Erklärung verbundenen Kosten stehen dem Drittschuldner als Ersatz zu:
+- 1. 25 Euro, wenn eine wiederkehrende Forderung gepfändet wurde und diese besteht;
+- 2. 15 Euro in den sonstigen Fällen.
+In diesen Beträgen ist die Umsatzsteuer enthalten.
 (2) Die Kosten sind vorläufig vom betreibenden Gläubiger zu tragen; ihm ist deren Ersatz an den Drittschuldner vom Gericht aufzuerlegen. Die zuerkannten Beträge sind von Amts wegen als Kosten des Exekutionsverfahrens zu bestimmen. Mehrere betreibende Gläubiger haben die Kosten zu gleichen Teilen zu tragen.
-(3) Der Drittschuldner ist im Fall des Abs. 1 berechtigt, den ihm als Kostenersatz zustehenden Betrag von 150 S von dem dem Verpflichteten zustehenden Betrag der überwiesenen Forderung einzubehalten, sofern dadurch der unpfändbare Betrag nicht geschmälert wird; sonst von dem dem betreibenden Gläubiger zustehenden Betrag. § 292h Abs. 3 ist anzuwenden.
+(3) Der Drittschuldner ist im Fall des Abs. 1 berechtigt, den ihm als Kostenersatz zustehenden Betrag von dem dem Verpflichteten zustehenden Betrag der überwiesenen Forderung einzubehalten, sofern dadurch der unpfändbare Betrag nicht geschmälert wird; sonst von dem dem betreibenden Gläubiger zustehenden Betrag. § 292h Abs. 3 ist anzuwenden.
 
 ## § 303
 <!-- {"label":"§ 303","id":"NOR12021252","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -3326,11 +3325,11 @@ Durch die Überweisung der gepfändeten Forderung an Zahlungsstatt geht die Ford
 (2) Vor Beschlussfassung über den Antrag sind die übrigen Gläubiger, welche an der Forderung ein Pfandrecht erworben haben, und, wenn es ohne erhebliche Verzögerung geschehen kann, der Verpflichtete einzuvernehmen. Wird dem Antrage Folge gegeben, so ist ein früher ergangener Überweisungsbeschluss unter Verständigung des Drittschuldners und sämmtlicher übrigen Betheiligten aufzuheben.
 
 ## § 318
-<!-- {"label":"§ 318","id":"NOR12021267","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
+<!-- {"label":"§ 318","id":"NOR40009617","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Verkauf einer Forderung
-§. 318.
-(1) Der Verkauf einer gepfändeten Forderung ist unter sinngemäßer Anwendung der Bestimmungen über den Verkauf gepfändeter beweglicher Sachen (§§. 264 bis 276, 278, 281, 282 und 289) zu vollziehen. Dabei hat der Nennwert der Forderung den Ausrufspreis zu bilden. Die über die verkaufte Forderung vorhandenen Urkunden sind dem Käufer bei Erlag des Kaufpreises von dem Vollstreckungsorgane zu übergeben. Betreffs der erforderlichen schriftlichen Übertragungserklärungen haben die Bestimmungen des §. 305 Absatz 1, sinngemäße Anwendung zu finden.
+**Verkauf einer Forderung**
+**§. 318.**
+(1) Der Verkauf einer gepfändeten Forderung ist unter sinngemäßer Anwendung der Bestimmungen über den Verkauf gepfändeter beweglicher Sachen (§§. 264 bis 276, 278, 281 und 282) zu vollziehen. Dabei hat der Nennwert der Forderung den Ausrufspreis zu bilden. Die über die verkaufte Forderung vorhandenen Urkunden sind dem Käufer bei Erlag des Kaufpreises von dem Vollstreckungsorgane zu übergeben. Betreffs der erforderlichen schriftlichen Übertragungserklärungen haben die Bestimmungen des §. 305 Absatz 1, sinngemäße Anwendung zu finden.
 (2) Für die Verwendung des Verkaufserlöses gelten die Vorschriften der §§. 283 bis 287.
 
 ## § 319
@@ -3604,24 +3603,50 @@ Bei Zwangsverwaltung von gewerblichen Unternehmungen, Fabriksetablissements, Han
 (Anm.: Abs. 7 gegenstandslos)
 
 ## § 351
-<!-- {"label":"§ 351","id":"NOR12021301","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 351","id":"NOR40009618","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 **Aufhebung einer Gemeinschaft und Grenzberichtigung.**
 **§. 351.**
 (1) Die durch einen vollstreckbaren Titel angeordnete körperliche Theilung einer gemeinschaftlichen unbeweglichen Sache, die in gleicher Weise angeordnete Erbtheilung oder Theilung einer anderen Vermögensmasse und die durch einen vollstreckbaren Titel angeordnete Berichtigung einer streitigen Grenze sind durch einen richterlichen Beamten des Executionsgerichtes, mit entsprechender Bedachtnahme auf die Vorschriften der §§. 841 bis 853 a. b. G. B. unter Zuziehung der Betheiligten auszuführen.
 (2) Die im Theilungs- und Grenzberichtigungsverfahren ergehenden Beschlüsse des Richters können mit Ausnahme des Beschlusses, wodurch die Theilung oder der Grenzlauf endgiltig bestimmt werden, mittels Recurs nicht angefochten werden.
+(3) § 74 ist im Teilungsverfahren nicht anzuwenden. Die entstandenen Barauslagen sind auf die Parteien im Verhältnis ihrer Miteigentumsanteile aufzuteilen; Barauslagen, die eine Partei in einem darüber hinausgehenden Ausmaß vorläufig bestritten hat, sind ihr, soweit sie zur Rechtsverwirklichung notwendig waren, auf ihr Verlangen zu erstatten.
 
 ## § 352
-<!-- {"label":"§ 352","id":"NOR12021302","since":"1992-07-01","amended_by":"BGBl. Nr. 150/1992"} -->
+<!-- {"label":"§ 352","id":"NOR40009619","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Versteigerung einer gemeinschaftlichen Liegenschaft.
-§. 352.
-Betrifft der Anspruch die gerichtliche Versteigerung einer gemeinschaftlichen Liegenschaft zum Zwecke der Auseinandersetzung, so haben auf dessen Vollstreckung die Bestimmungen der §§ 272 bis 279 des kaiserlichen Patentes vom 9. August 1854, R. G. Bl. Nr. 208, Anwendung zu finden.
+**Versteigerung einer gemeinschaftlichen Liegenschaft**
+§ 352. Auf die Vollstreckung des Anspruchs der gerichtlichen Versteigerung einer gemeinschaftlichen Liegenschaft zum Zwecke der Auseinandersetzung sind die Bestimmungen über die Zwangsversteigerung von Liegenschaften mit folgenden Abweichungen sinngemäß anzuwenden:
+- 1. Die dem betreibenden Gläubiger oder dem Verpflichteten im Verfahren eingeräumten Rechte und aufgetragenen Pflichten treffen alle Miteigentümer.
+- 2. Die Vorlage eines Interessentenverzeichnisses ist nicht erforderlich.
+- 3. Die Exekutionsbewilligung ist dem Vorkaufsberechtigten zuzustellen; er ist zum Versteigerungstermin zu laden.
+- 4. Dinglich Berechtigte sind nicht Beteiligte des Verfahrens. Sie sind nicht einzuvernehmen, sie sind zu Tagsatzungen nicht zu laden; Beschlüsse sind ihnen nicht zuzustellen.
+- 5. Die Einstellung nach § 39 Abs. 1 Z 6 bedarf auch der Zustimmung des Verpflichteten.
+- 6. Hinsichtlich der Kosten des Verfahrens gilt § 351 Abs. 3.
 
 ## § 352a
-<!-- {"label":"§ 352a","id":"NOR12021303","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 352a","id":"NOR40009620","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§ 352a. Im Teilungsverfahren nach den §§ 351 oder 352 ist der § 74 nicht anzuwenden. Die entstandenen Barauslagen sind auf die Parteien im Verhältnis ihrer Miteigentumsanteile aufzuteilen; Barauslagen, die eine Partei in einem darüberhinausgehenden Ausmaß vorläufig bestritten hat, sind ihr, soweit sie zur Rechtsverwirklichung notwendig waren, auf ihr Verlangen zu erstatten.
+**Versteigerungsbedingungen**
+§ 352a. (1) Die betreibende Partei kann mit dem Exekutionsantrag, die verpflichtete Partei innerhalb von 14 Tagen nach Zustellung der Exekutionsbewilligung von den gesetzlichen Bestimmungen bei der Zwangsversteigerung abweichende Versteigerungsbedingungen vorlegen. Hierüber ist eine Tagsatzung abzuhalten, zu der alle Miteigentümer zu laden sind. Diese Versteigerungsbedingungen hat das Gericht zu genehmigen, wenn alle übrigen Miteigentümer zustimmen und sie keine unerlaubten oder ungültigen Bestimmungen enthalten.
+(2) Die Rechte dinglich Berechtigter bleiben von der Versteigerung unberührt. Diese Lasten sind vom Ersteher ohne Anrechnung auf das Meistbot zu übernehmen, auch wenn sie durch das Meistbot nicht gedeckt sind. Auch ein eingetragenes Wiederkaufsrecht bleibt unberührt. § 1408 ABGB gilt. Abweichungen hievon sind unzulässig.
+(3) Das geringste Gebot ist der Schätzwert. Die Versteigerungsbedingungen können anderes vorsehen, nicht jedoch weniger als drei Viertel des Schätzwerts.
+(4) Einer Schätzung bedarf es nicht, wenn sich die Miteigentümer vor dem Schätzungstermin auf einen Ausrufpreis einigen. Im Versteigerungsedikt ist darauf hinzuweisen, dass keine Schätzung erfolgt ist. Im Übrigen tritt der Ausrufpreis, soweit in gesetzlichen Bestimmungen auf den Schätzwert abgestellt wird, an dessen Stelle.
+
+## § 352b
+<!-- {"label":"§ 352b","id":"NOR40010351","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+
+Versteigerung
+§ 352b. Bei der Versteigerung gilt Folgendes:
+- 1. Die Frist des § 169 Abs. 2 gilt nicht.
+- 2. Der Verpflichtete ist vom Bieten nicht ausgeschlossen.
+- 3. (Anm.: tritt mit 1. 1. 2002 in Kraft)
+- 4. (Anm.: tritt mit 1. 1. 2002 in Kraft)
+
+## § 352c
+<!-- {"label":"§ 352c","id":"NOR40009622","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
+
+**Verteilung**
+§ 352c. Das Meistbot ist nach dem Einvernehmen der Parteien aufzuteilen. Einigen sich die Parteien nicht, so hat das Gericht hierüber nach mündlicher Verhandlung durch Urteil zu entscheiden. Auf das Verfahren sind die Bestimmungen über das Verfahren vor den Bezirksgerichten (§§ 431 ff ZPO) anzuwenden.
 
 ## § 353
 <!-- {"label":"§ 353","id":"NOR12021304","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -3640,10 +3665,10 @@ Betrifft der Anspruch die gerichtliche Versteigerung einer gemeinschaftlichen Li
 (Anm.: Abs. 3 aufgehoben durch Art. II Z 2, BGBl. Nr. 120/1980)
 
 ## § 355
-<!-- {"label":"§ 355","id":"NOR12021306","since":"1980-04-01","amended_by":"BGBl. Nr. 120/1980"} -->
+<!-- {"label":"§ 355","id":"NOR40009623","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 Erwirkung von Duldungen und Unterlassungen.
-§ 355. (1) Die Exekution gegen den zur Unterlassung einer Handlung oder zur Duldung der Vornahme einer Handlung Verpflichteten geschieht dadurch, daß wegen eines jeden Zuwiderhandelns nach Eintritt der Vollstreckbarkeit des Exekutionstitels auf Antrag vom Exekutionsgericht anläßlich der Bewilligung der Exekution eine Geldstrafe verhängt wird. Wegen eines jeden weiteren Zuwiderhandelns hat das Exekutionsgericht auf Antrag eine weitere Geldstrafe oder eine Haft bis zur Gesamtdauer eines Jahres zu verhängen. Diese sind nach Art und Schwere des jeweiligen Zuwiderhandelns auszumessen.
+§ 355. (1) Die Exekution gegen den zur Unterlassung einer Handlung oder zur Duldung der Vornahme einer Handlung Verpflichteten geschieht dadurch, dass wegen eines jeden Zuwiderhandelns nach Eintritt der Vollstreckbarkeit des Exekutionstitels auf Antrag vom Exekutionsgericht anlässlich der Bewilligung der Exekution eine Geldstrafe verhängt wird. Wegen eines jeden weiteren Zuwiderhandelns hat das Exekutionsgericht auf Antrag eine weitere Geldstrafe oder eine Haft bis zur Gesamtdauer eines Jahres zu verhängen. Diese sind nach Art und Schwere des jeweiligen Zuwiderhandelns, unter Bedachtnahme auf die wirtschaftliche Leistungsfähigkeit des Verpflichteten und das Ausmaß der Beteiligung an der Zuwiderhandlung auszumessen.
 (2) Auf Antrag des betreibenden Gläubigers kann dem Verpflichteten vom Executionsgerichte die Bestellung einer Sicherheit für den durch ferneres Zuwiderhandeln entstehenden Schaden aufgetragen werden. Hiebei ist die Höhe und Art der zu leistenden Sicherheit, sowie die Zeit zu bestimmen, für welche sie zu haften hat. In Ansehung der Vollstreckung dieses Beschlusses gelten die Bestimmungen des §. 353 Absatz 2.
 (3) (Anm.: Aufgehoben durch Art. II Z 4, BGBl. Nr. 120/1980)
 
@@ -3667,12 +3692,12 @@ Leistet der Verpflichtete gegen die Vornahme einer Handlung, die er nach Inhalt 
 Vor Erlassung der in den §§ 353 bis 357 angeführten gerichtlichen Entscheidungen und Verfügungen kann, sofern nicht Gefahr am Verzuge ist, der Verpflichtete einvernommen werden.
 
 ## § 359
-<!-- {"label":"§ 359","id":"NOR12021310","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 359","id":"NOR40009624","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-Geldstrafen.
-§ 359. (1) Die Geldstrafe darf je Antrag 80 000 S nicht übersteigen.
-(2) Ist die Geldstrafe zu Unrecht verhängt worden oder fällt die Pflicht zu ihrer Zahlung nachträglich weg, so ist der erhaltene Betrag dem Verpflichteten zurückzuzahlen. Über die Rückzahlungspflicht hat auf Antrag des Verpflichteten das Exekutionsgericht durch Beschluß zu entscheiden.
-(3) Die zur Erwirkung von Handlungen, Duldungen oder Unterlassungen verhängten Geldstrafen sind unter Vorbehalt einer Rückzahlungspflicht nach Abs. 2 vom Exekutionsgericht dem Träger der Sozialhilfe zu überweisen, der für den Ort zuständig ist, in dem der Verpflichtete seinen gewöhnlichen Aufenthalt hat; falls aber der Verpflichtete im Inland keinen gewöhnlichen Aufenthalt hat, ist der Ort maßgebend, an dem das Exekutionsgericht seinen Sitz hat. Bekämpft der Verpflichtete die Exekution durch einen Rechtsbehelf, bevor die Geldstrafe dem Träger der Sozialhilfe überwiesen worden ist, so ist sie erst nach rechtskräftiger Entscheidung über diesen Rechtsbehelf zu überweisen.
+**Geldstrafen.**
+§ 359. (1) Die Geldstrafe darf je Antrag 100 000 Euro nicht übersteigen.
+(2) Ist die Geldstrafe zu Unrecht verhängt worden oder wird der Antrag vor Rechtskraft des Strafbeschlusses zurückgezogen, so ist der erhaltene Betrag dem Verpflichteten zurückzuzahlen. Über die Rückzahlungspflicht hat auf Antrag des Verpflichteten das Exekutionsgericht durch Beschluß zu entscheiden.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 59/2000)
 
 ## § 360
 <!-- {"label":"§ 360","id":"NOR12021311","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -3818,10 +3843,10 @@ Selbst ohne solche Bescheinigung ist die Vornahme von Executionshandlungen zur S
 (2) Die Zulässigkeit einstweiliger Verfügungen wird dadurch nicht ausgeschlossen, dass der Anspruch der antragstellenden Partei (gefährdete Partei) ein betagter oder bedingter ist.
 
 ## § 379
-<!-- {"label":"§ 379","id":"NOR12038180","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 379","id":"NOR40009625","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-1. Zur Sicherung von Geldforderungen.
-§. 379.
+**1. Zur Sicherung von Geldforderungen.**
+**§. 379.**
 (1) Zur Sicherung von Geldforderungen sind einstweilige Verfügungen unstatthaft, soweit die Partei zu gleichem Zwecke die Vornahme von Executionshandlungen auf das Vermögen des Gegners erwirken kann (§. 370 ff.).
 (2) Sonst können zur Sicherung von Geldforderungen einstweilige Verfügungen getroffen werden:
 - 1. wenn wahrscheinlich ist, daß ohne sie der Gegner der gefährdeten Partei durch Beschädigen, Zerstören, Verheimlichen oder Verbringen von Vermögensstücken, durch Veräußerung oder andere Verfügungen über Gegenstände seines Vermögens, insbesondere durch darüber mit dritten Personen getroffene Vereinbarungen die Hereinbringung der Geldforderung vereiteln oder erheblich erschweren würde;
@@ -3829,8 +3854,11 @@ Selbst ohne solche Bescheinigung ist die Vornahme von Executionshandlungen zur S
 (3) Zur Sicherung von Geldforderungen kann angeordnet werden:
 - 1. die Verwahrung und Verwaltung von beweglichen körperlichen Sachen des Gegners der gefährdeten Partei (§. 259 ff.), einschließlich der Hinterlegung von Geld;
 - 2. das gerichtliche Verbot der Veräußerung oder Verpfändung beweglicher körperlicher Sachen mit der Wirkung, dass eine verbotswidrige Veräußerung oder Verpfändung ungiltig ist, dafern nicht der Erwerber infolge sinngemäßer Anwendung der §§. 367 und 456 a. b. G. B. oder durch die Vorschriften der Artikel 306 und 307 des Handelsgesetzbuches geschützt ist;
-- 3. das gerichtliche Drittverbot, wenn der Gegner der gefährdeten Partei an eine dritte Person eine Geldforderung oder einen Anspruch auf Leistung oder Herausgabe von anderen Sachen zu stellen hat. Dieses Verbot wird dadurch vollzogen, dass dem Gegner der gefährdeten Partei jede Verfügung über den Anspruch und insbesondere dessen Einziehung untersagt und an den Dritten der Befehl gerichtet wird, bis auf weitere gerichtliche Anordnung das dem Gegner der gefährdeten Partei Geschuldete nicht zu zahlen und die diesem gebürenden Sachen weder auszufolgen noch sonst in Ansehung ihrer etwas zu unternehmen, was die Executionsführung auf die Geldforderung oder auf die geschuldeten oder herauszugebenden Sachen vereiteln oder erheblich erschweren könnte.
-(4) Ein Verbot der Veräußerung, Belastung oder Verpfändung von Liegenschaften, Liegenschaftsantheilen und bücherlichen Rechten darf zur Sicherung von Geldforderungen nicht erlassen werden; ebensowenig darf zu diesem Zwecke die Verwaltung von Liegenschaften angeordnet werden.
+- 3. das gerichtliche Drittverbot, wenn der Gegner der gefährdeten Partei an eine dritte Person eine Geldforderung oder einen Anspruch auf Leistung oder Herausgabe von anderen Sachen zu stellen hat. Dieses Verbot wird dadurch vollzogen, dass dem Gegner der gefährdeten Partei jede Verfügung über den Anspruch und insbesondere dessen Einziehung untersagt und an den Dritten der Befehl gerichtet wird, bis auf weitere gerichtliche Anordnung das dem Gegner der gefährdeten Partei Geschuldete nicht zu zahlen und die diesem gebürenden Sachen weder auszufolgen noch sonst in Ansehung ihrer etwas zu unternehmen, was die Executionsführung auf die Geldforderung oder auf die geschuldeten oder herauszugebenden Sachen vereiteln oder erheblich erschweren könnte;
+- 4. die Verwaltung von Liegenschaften des Gegners der gefährdeten Partei;
+- 5. das Verbot der Veräußerung und Belastung von Liegenschaften oder bücherlichen Rechten des Gegners der gefährdeten Partei.
+(4) Die Pfändung von Sachen des Gegners der gefährdeten Partei darf nicht angeordnet werden.
+(5) Zur Sicherung von Forderungen gegen einen Erben können bei Vorhandensein der in Abs. 2 angegebenen Voraussetzungen zu Gunsten der Gläubiger des Erben in Ansehung des ihm angefallenen Erbgutes vor der Einantwortung einstweilige Verfügungen getroffen werden. Je nach dem zu erreichenden Zweck können mit der einstweiligen Verfügung die notwendigen Sicherungsmittel (§§ 379 und 382) angeordnet werden.
 
 ## § 380
 <!-- {"label":"§ 380","id":"NOR12021332","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -3925,19 +3953,19 @@ Sicherung des dringenden Wohnbedürfnisses eines Ehegatten
 (4) Die Zeit, für die die einstweilige Verfügung getroffen wird, darf über den Zeitpunkt nicht hinausgehen, ab dem ein die Ehewohnung betreffender Anspruch im Zusammenhang mit einem Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe nicht mehr geltend gemacht werden kann oder ein Verfahren darüber rechtskräftig beendet ist.
 
 ## § 383
-<!-- {"label":"§ 383","id":"NOR12021336","since":"1990-03-01","amended_by":"BGBl. Nr. 96/1990"} -->
+<!-- {"label":"§ 383","id":"NOR40009626","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
-§. 383.
-(1) Die im § 382 Abs. 1 Z 2 bezeichnete Verwaltung ist in Ansehung von Liegenschaften unter entsprechender Anwendung der über die Zwangsverwaltung von Liegenschaften erlassenen Vorschriften, in allen übrigen Fällen aber nach §§. 334 bis 339 und 341 bis 344 oder in sinngemäßer Anwendung dieser Bestimmungen durchzuführen. Die zu verwahrenden oder verwaltenden beweglichen Sachen sind durch das Vollstreckungsorgan dem Gegner der gefährdeten Partei wegzunehmen und dem Verwahrer oder Verwalter zu übergeben.
+**§. 383.**
+(1) Die im § 379 Abs. 3 Z 4 und im § 382 Abs. 1 Z 2 bezeichnete Verwaltung ist in Ansehung von Liegenschaften unter entsprechender Anwendung der über die Zwangsverwaltung von Liegenschaften erlassenen Vorschriften, in allen übrigen Fällen aber nach §§. 334 bis 339 und 341 bis 344 oder in sinngemäßer Anwendung dieser Bestimmungen durchzuführen. Die zu verwahrenden oder verwaltenden beweglichen Sachen sind durch das Vollstreckungsorgan dem Gegner der gefährdeten Partei wegzunehmen und dem Verwahrer oder Verwalter zu übergeben.
 (2) Die Ertragsüberschüsse, die sich nach Bestreitung aller aus den Erträgnissen zu berichtigenden Kosten und Auslagen ergeben, sind, soweit nicht Rechte dritter Personen entgegenstehen, dem Gegner der gefährdeten Partei auszufolgen, bei Bestrittenheit des Eigenthums an der Sache aber gerichtlich zu erlegen.
 
 ## § 384
-<!-- {"label":"§ 384","id":"NOR12021337","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 384","id":"NOR40009627","since":"2000-10-01","amended_by":"BGBl. I Nr. 59/2000"} -->
 
 **§. 384.**
 (1) Wenn dem Gegner der gefährdeten Partei die Vornahme oder die Unterlassung bestimmter Handlungen und Veränderungen zur Pflicht gemacht wurde, haben behufs Durchführung dieser gerichtlichen Verfügungen die Vorschriften der §§. 353 bis 358 entsprechend Anwendung zu finden.
 (2) Die Untersagung der Veräußerung, Belastung oder Verpfändung von Liegenschaften und bücherlichen Rechten ist von amtswegen in dem öffentlichen Buche, in welchem die Liegenschaft oder das fragliche Recht eingetragen ist, anzumerken.
-(3) Durch Eintragungen, welche nach Vollzug dieser Anmerkung auf Grund einer vom Gegner der gefährdeten Partei dem Verbote zuwider vorgenommenen freiwilligen Verfügung erfolgen, wird der gefährdeten Partei gegenüber nur für den Fall ein Recht bewirkt, als der von ihr auf die Liegenschaft oder das bücherliche Recht erhobene Anspruch rechtskräftig abgewiesen wird.
+(3) Durch Eintragungen, welche nach Vollzug dieser Anmerkung auf Grund einer vom Gegner der gefährdeten Partei dem Verbote zuwider vorgenommenen freiwilligen Verfügung erfolgen, wird der gefährdeten Partei gegenüber nur für den Fall ein Recht bewirkt, als die von ihr geltend gemachte Geldforderung oder der von ihr auf die Liegenschaft oder das bücherliche Recht erhobene Anspruch rechtskräftig abgewiesen wird.
 
 ## § 385
 <!-- {"label":"§ 385","id":"NOR12021338","since":"1990-03-01","amended_by":"BGBl. Nr. 96/1990"} -->
@@ -4115,11 +4143,28 @@ Inkrafttreten
 § 404. § 290a Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12160153","since":"1922-09-01"} -->
+<!-- {"label":"Art. 3","id":"NOR40009628","since":"2000-10-01"} -->
 
-**Artikel III.**
-**(Anm.: Zu § 293 EO, RGBl. Nr. 79/1896.)**
-Soweit noch bestehende Vorschriften gewisse Forderungen der Exekution wegen Geldforderungen ganz entziehen oder nur in bestimmten Grenzen oder unter bestimmten Beschränkungen unterwerfen, finden die Bestimmungen des § 293 EO. in der Fassung des Artikels I, Z 4, dieses Gesetzes Anwendung.
+**Artikel III**
+**Inkrafttreten, Übergangsbestimmungen**
+**(Anm.: zu RGBl. Nr. 79/1896)**
+(1) Dieses Bundesgesetz tritt, soweit im Folgenden nicht anderes bestimmt ist, mit 1. Oktober 2000 in Kraft. Es ist auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag nach dem 30. September 2000 bei Gericht eingelangt ist. Tritt der betreibende Gläubiger einem anhängigen Versteigerungsverfahren bei, so ist dieses Bundesgesetz nur anzuwenden, wenn der Exekutionsantrag des führenden betreibenden Gläubigers nach dem 30. September 2000 bei Gericht eingelangt ist.
+(2) § 56 Abs. 2 EO in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn die Verhandlung oder Einvernehmung nach dem 30. September 2000 verfügt wird.
+(3) §§ 71, 71a, 170 Z 7, soweit er sich auf die Ediktsdatei bezieht, § 170b Abs. 2 und 3, § 174 Abs. 3, § 176 Abs. 2 zweiter Satz, § 183 Abs. 3 letzter Satz, § 184 Abs. 1 Z 1, § 230 Abs. 3, § 352b Z 3 und 4 EO in der Fassung dieses Bundesgesetzes treten mit 1. Jänner 2002 in Kraft.
+(4) § 272 Abs. 5 EO in der Fassung dieses Bundesgesetzes tritt mit 1. Jänner 2002 in Kraft.
+(5) §§ 172 und 173 EO in der derzeit geltenden Fassung sind in Exekutionsverfahren, in denen das Versteigerungsedikt nach § 71 EO in der derzeit geltenden Fassung bekannt gemacht wurde, weiterhin anzuwenden.
+(6) Bis 31. Dezember 2001 erfolgt die öffentliche Bekanntmachung nach § 170b Abs. 1 EO in der Fassung dieses Bundesgesetzes durch Edikt nach § 71 EO in der derzeit geltenden Fassung; die öffentliche Bekanntmachung nach § 174 Abs. 1, § 183 Abs. 3, § 199 Abs. 1, § 209 Abs. 4 und § 230 Abs. 2 EO in der Fassung dieses Bundesgesetzes durch Anschlag an der Gerichtstafel.
+(7) § 141 Abs. 4 zweiter Satz in der Fassung dieses Bundesgesetzes tritt mit 1. September 2001 in Kraft.
+(8) § 74a EO in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn der Antrag nach dem 30. September 2000 bei Gericht eingelangt ist.
+(9) § 82 EO in der Fassung dieses Bundesgesetzes tritt zu demselben Zeitpunkt in Kraft wie die Verordnung (EG) des Rates über die gerichtliche Zuständigkeit und die Anerkennung und Vollstreckung von Entscheidungen in Zivil- und Handelssachen.
+(10) §§ 84 und 86 EO in der Fassung dieses Bundesgesetzes sind anzuwenden, wenn der Antrag auf Vollstreckbarerklärung nach dem 30. September 2000 bei Gericht eingelangt ist.
+(11) Auf die Exekution eines Superädifikats sind die Bestimmungen dieses Bundesgesetzes anzuwenden, wenn der Exekutionsantrag oder der im Rahmen der Fahrnisexekution gestellte Antrag auf neuerlichen Vollzug nach dem 30. September 2000 bei Gericht eingelangt ist, wenn nicht bereits ein Pfandrecht am Superädifikat begründet wurde.
+(12) § 292l EO in der Fassung dieses Bundesgesetzes ist auch auf bereits am 1. Oktober 2000 anhängige Verfahren anzuwenden.
+(13) § 301 Abs. 1 und § 302 EO in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn der Auftrag zur Drittschuldnererklärung nach dem 30. September 2000 erteilt worden ist.
+(14) § 301 Abs. 4 EO in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn das Rechtsverhältnis nach dem 30. September 2000 beendet wird.
+(15) §§ 352 bis 352c EO, mit Ausnahme von § 352b Z 3 und 4 EO, in der Fassung dieses Bundesgesetzes sind auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag nach dem 31. Dezember 2000 bei Gericht eingelangt ist.
+(16) §§ 355 und 359 EO in der Fassung dieses Bundesgesetzes ist anzuwenden, wenn der Strafantrag nach dem 30. September 2000 bei Gericht eingelangt ist. Die Geldstrafen fließen dem Bund zu.
+(17) §§ 379, 383 und 384 EO in der Fassung dieses Bundesgesetzes sind auf Verfahren anzuwenden, in denen der Antrag nach dem 30. September 2000 bei Gericht eingelangt ist.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160156","since":"1992-07-01"} -->
