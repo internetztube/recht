@@ -60,6 +60,15 @@ Ernennung der richterlichen und staatsanwaltschaftlichen Beamten.
 §. 18.
 Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlichen Beamten werden durch das gegenwärtige Gesetz nicht berührt.
 
+## § 20
+<!-- {"label":"§ 20","id":"NOR12000095","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+Fachmännische Laienrichter.
+§. 20.
+Das Amt eines fachmännischen Laienrichters ist ein Ehrenamt. Zu demselben befähigt ist jeder unbescholtene Inländer, der infolge seines Berufes über eine genaue Kenntnis des Handels-, Schiffahrts- oder Bergbaubetriebes und der dafür geltenden Gesetze und Gewohnheiten verfügt, das dreißigste Lebensjahr vollendet hat und nicht im Genusse seiner bürgerlichen Rechte oder der Verfügung über sein Vermögen durch Gesetz oder richterliche Anordnung beschränkt ist.
+Die fachmännischen Laienrichter aus dem Handelsstande werden auf gutächtlichen Vorschlag der Handels- und Gewerbekammer des Bezirkes für die Dauer von drei Jahren ernannt; eine Wiederernennung ist nicht ausgeschlossen. Die näheren Vorschriften über die bei Erstattung dieser Vorschläge zu beobachtenden Grundsätze sind dem Verordnungswege vorbehalten.
+Das Amt eines fachmännischen Laienrichters anzunehmen, ist niemand verpflichtet.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12000096","since":"1975-01-01","amended_by":"BGBl. Nr. 499/1974"} -->
 
@@ -126,12 +135,31 @@ An welchen Orten und zu welcher Zeit regelmäßig Gerichtstage abgehalten werden
 Welche Geschäfts- und Amtshandlungen auf den Gerichtstagen vorgenommen werden dürfen, wird im Verordnungswege bestimmt. Urtheile können auch auf Gerichtstagen nur von einem der bei dem Bezirksgerichte bestellten Einzelrichter gefällt werden.
 Der Ort, an welchem der Gerichtstag abgehalten wird, gilt für die dort zu erledigenden Geschäfte als Amtssitz des betreffenden Bezirksgerichtes.
 
+## § 30
+<!-- {"label":"§ 30","id":"NOR12000105","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+Gerichtshöfe erster Instanz.
+§. 30.
+Jeder Gerichtshof erster Instanz (Landes-, Kreis- und Handelsgerichte) ist mit einem Präsidenten, wenn nöthig einem Vicepräsidenten, sowie der erforderlichen Anzahl von Räthen und anderen stimmführenden Mitgliedern und richterlichen Hilfsbeamten besetzt.
+Die Präsidenten größerer Kreisgerichte können in die V. Rangsclasse eingereiht werden.
+Stimmführende Mitglieder der Gerichtshöfe sind die für den Gerichtshof ernannten Rathssecretäre und Adjuncten, welchen für die Ausübung der Gerichtsbarkeit das Stimmrecht übertragen wurde; Adjuncten kann das Stimmrecht in Civilsachen nicht übertragen werden. Die Übertragung des Stimmrechtes geschieht auf Grund eines vom Gerichtshofe erster Instanz erstatteten Vorschlages nach Anhörung des Oberlandesgerichtspräsidenten durch den Justizminister.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR12000106","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
 
 §. 31.
 Der Präsident des Gerichtshofes erster Instanz führt die Aufsicht über sämmtliche bei diesem Gerichtshofe angestellte oder verwendete Personen und überwacht die ihnen zugewiesenen Amtsgeschäfte.
 Die Vicepräsidenten haben den Präsidenten in seinen Amtsverrichtungen zu vertreten und zu unterstützen. In Ermangelung oder Verhinderung des Vicepräsidenten wird der Präsident des Gerichtshofes erster Instanz, sofern nicht der Präsident des Oberlandesgerichtes eine andere Anordnung trifft, durch dasjenige Mitglied des Gerichtshofes vertreten, das dem Range nach das älteste ist.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12000107","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+§. 32.
+Vor Ablauf jedes Jahres werden vom Präsidenten des Gerichtshofes für die Dauer des nächstfolgenden Jahres die Senate zur Ausübung der Gerichtsbarkeit in bürgerlichen Rechtsfragen (Erkenntnis-, Berufungssenate, Senate für Angelegenheiten außer Streitsachen), die Senate für die Verhandlungen in Strafsachen und die Rathskammern sowie die sonstigen für Angelegenheiten der Justizverwaltung und für Personalangelegenheiten vorgeschriebenen Senate zusammengesetzt und die Geschäfte unter die Senate derselben Art vertheilt. Der Präsident hat hiebei anzugeben, welchen Senaten er sich anschließen wird. Die Berufungssenate in bürgerlichen Streitsachen sind nach Möglichkeit vom Präsidenten mit Räthen zu besetzen.
+Außer den Vorsitzenden und den ständigen Mitgliedern der einzelnen Senate sind zugleich für alle Senate die Ersatzmänner (Vertreter), sowohl für die Vorsitzenden als für die Mitglieder, und die Reihe ihres Eintrittes zu bestimmen. Jedes stimmführende Mitglied kann zum Mitgliede mehrerer Senate bestellt werden.
+Dies gilt auch für Handelssenate.
+Einem Senate in Civilsachen, den Rahtskammern oder einem zur Ausübung der Strafgerichtsbarkeit berufenen Senate darf nicht mehr als ein mit dem Stimmrecht betrauter richterlicher Beamter (§. 30, Absatz 3) als Mitglied angehören.
+Für die Bildung der Gerichtshöfe des Geschwornengerichtes bleiben die Vorschriften der Strafprocessordnung in Wirksamkeit.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12000109","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
@@ -155,6 +183,31 @@ In einem Senate von zehn stimmführenden Mitgliedern des Gerichtshofes unter dem
 - 2. über Anträge in Gesetzgebungssachen und über Vorschläge zu Änderungen in der Einrichtung und Besetzung des Gerichtshofes oder der ihm unterstehenden Gerichte oder in den für diese oder einzelne Organe derselben erlassenen Dienstesvorschriften;
 - 3. über Verfügungen, die zur Durchführung oder Anwendung von Gesetzen oder Anordnungen an die unterstehenden Gerichte erlassen werden sollen, und über Belehrungen, die von diesen Gerichten erbeten werden;
 - 4. (Anm.: Aufgehoben durch Art. VI Z 1 BG, BGBl. Nr. 222/1929)
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12000112","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+§. 37.
+Außer den Fällen, welche die Strafprocessordnung und die für die Ausübung der Gerichtsbarkeit in bürgerlichen Rechtsfragen geltenden Gesetze bezeichnen, bedarf bei Gerichtshöfen erster Instanz keiner Beschlussfassung des Senates:
+- 1. die einstweilige Zulassung eines Bevollmächtigten gemäß §. 38 der Civilprocessordnung bei Verhandlungen vor dem Vorsitzenden des Senates oder vor einem beauftragten Richter;
+- 2. die sich bei Liquidirung der Advocatengebühren (Artikel V des Einführungsgesetzes zur Civilprocessordnung) ergebenden Aufträge und Verfügungen;
+- 3. die Bewilligung der Verfahrenshilfe;
+- 3a. Die Entscheidung über das Begehren um Anmerkung einer Hypothekarklage oder um Anmerkung des Streites.
+- 4. die Aufforderung zur Erlegung von Urkunden gemäß §. 82 der Civilprocessordnung und zur Rückstellung von Urkunden gemäß §. 83 der Civilprocessordnung;
+- 5. die Entscheidung über die Wiedereinsetzung gegen die Versäumung der ersten Tagsatzung;
+- 6. (Anm.: Aufgehoben durch Art. VI Z 4a BG BGBl. Nr. 135/1983)
+- 7. der Auftrag zur Zustellung der Berufungs- Revisions- und Rekursschrift an den Gegner und der von diesem überreichten Schriftsätze an den Berufungs- oder Rekurswerber und die Vorlage von Berufungen, Revisionen und Recursen und der dazu gehörigen Schriften und Acten an die Rechtmittelinstanz oder an das Gericht, das die Acten an die Rechtsmittelinstanz zu befördern hat;
+- 7a. Die Entscheidung über die Bestimmung der Zeugen- (§ 347 ZPO.) und Sachverständigengebühren (§ 365 ZPO.).
+- 7b. Die Bewilligung der einverständlichen Scheidung, wenn infolge einer Scheidungsklage außerhalb einer mündlichen Streitverhandlung ein Vergleich zustande kommt, demzufolge beide Teile einverständlich um die Scheidung ansuchen.
+- 7c. Die Entscheidung über die Kosten einer Beweisaufnahme zur Sicherung von Beweisen und über die Kosten des Gegners des Antragstellers für seine Beteiligung bei der Beweisaufnahme (§ 388 ZPO.).
+- 8. Geschäftsstücke, die anderen Behörden zu ertheilende Auskünfte zum Gegenstande haben, sowie die Einholung von Auskünften bei anderen Behörden und die bei Anbringung von Klagen in einzelnen Fällen vorgeschriebene Verständigung anderer Behörden;
+- 9. Verwahrungsaufträge und Erfolglassungen, die der Bewirkung des Umtausches verloster Effecten, der Behebung neuer Couponsbögen, der Durchführung manipulativer depositenämtlicher Maßnahmen oder der Bewirkung des Erlages der festgesetzten Sicherheitsleistung für die Processkosten und deren Erfolglassung nach Beendigung des Verfahrens dienen;
+- 10. die Ertheilung von Bestätigungen über die gesetzmäßige Beschaffenheit der Handelsbücher;
+- 11. in Angelegenheiten der Gerichtsbarkeit außer Streitsachen (Kaiserliches Patent vom 9. August 1854, R. G. Bl. Nr. 208) alle Verfügungen, welche die Eröffnung oder die Leitung des Verfahrens und die Vorbereitung der meritorischen Beschlußfassung betreffen oder welche keinen entscheidenden Einfluss auf die Rechte der Parteien nehmen und nach dem Gesetze zweifellos sind, sowie die Bestimmung der Zeugen- und Sachverständigengebühren;
+- 12. Die Aufforderung der Beteiligten zur Bewirkung der vorgeschriebenen Anmeldungen zum Handels- und Genossenschaftsregister, mit Einschluß der Verhängung von Ordnungsstrafen, die Anordnung der im Handels- und Genossenschaftsregister von Amts wegen zu vollziehenden Anmerkungen, die Bewilligung amtlicher Zeugnisse aus dem Handels- und Genossenschaftsregister oder dessen Urkunden, sowie alle Verfügungen, welche bloß die Leitung des Verfahrens und die Vorbereitung der meritorischen Beschlußfassung betreffen oder deren Erledigung nach dem Gesetze zweifellos ist. Die Aufsicht über die Ausführung der Registereintragungen obliegt dem Vorsitzenden des Senates oder dem von ihm damit betrauten Richter.
+- 13. die Erledigung der gerichtlichen Aufkündigung einer Hypothekarforderung;
+- 14. Beschwerden gegen Angestellte der Gerichtskanzlei, Vollstreckungsbeamte und Gerichtsdiener zur Abhilfe gegen Verweigerung oder Verzögerung der ihnen aufgetragenen Amtshandlungen oder wegen des von ihnen bei solchen Amtshandlungen beobachteten Verfahrens, sofern die Beschwerde beim Gerichte und nicht bei den im §. 78 bezeichneten Personen angebracht ist.
+Die unter Z 1 bis 14 aufgezählten Geschäfte werden vom Vorsitzenden oder dem beauftragten Mitglied des Senats als Einzelrichter erledigt, die unter Z 11 und 12 genannten Geschäfte jedoch nur dann, wenn nicht auf seinen Antrag der Senat ihre Erledigung übernimmt.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12000113","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
@@ -207,6 +260,17 @@ Ebenso entscheidet er über Revisionen in bürgerlichen Rechtsstreitigkeiten in 
 **Organisirungsgesetze.**
 **§. 48.**
 Soweit im gegenwärtigen Gesetze oder in der Jurisdictionsnorm, der Civilprocessordnung, der Executionsordnung und in den dazu erlassenen Einführungsgesetzen nicht etwas anderen angeordnet ist, bleiben die Vorschriften der mit Ministerialverordnung vom 19. Jänner 1853, R. G. Bl. Nr. 10, kundgemachten Allerhöchsten Entschließung vom 14. September 1852, über die Einrichtung der Gerichtsbehörden, die Vorschriften des Gesetzes vom 26. April 1873, R. G. Bl. Nr. 62, betreffend den Vorgang bei Änderungen in den Sprengeln der Gerichtshöfe erster Instanz, und die Bestimmungen des §. 2 des Gesetzes vom 11. Juni 1868, R. G. Bl. Nr. 59, betreffend die Organisirung der Bezirksgerichte, in Wirksamkeit.
+
+## § 49
+<!-- {"label":"§ 49","id":"NOR12000124","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+Gerichtskanzlei.
+§. 49.
+Die Gerichtskanzlei bei Gerichtshöfen besteht aus dem Vorsteher und der erforderlichen Anzahl von leitenden Beamten (§. 18 der Jurisdictionsnorm), sonstigen Kanzleibeamten und Kanzleigehilfen.
+Die Gerichtskanzlei bei Bezirksgerichten besteht aus Kanzleibeamten und Kanzleigehilfen; nach Maßgabe des Geschäftsumfanges können auch leitende Beamte angestellt werden. Die Geschäftsleitung in der Gerichtskanzlei eines Bezirksgerichtes wird, sofern kein leitender Beamter bestellt ist, von demjenigen Beamten der Gerichtskanzlei ausgeübt, dem sie der Vorsteher des Bezirksgerichtes überträgt.
+Die Übertragung der Geschäftsleitung ist jederzeit widerruflich.
+Durch Verordnung ist festzustellen, wie weit bei einzelnen Gerichten für die Erledigung von Rechnungsarbeiten durch Bestellung von Beamten der Gerichtskanzlei oder von Kanzleigehilfen Vorsorge zu treffen ist, die zum Rechnungsdienste befähigt oder sonst rechnungsverständig sind.
+Soweit die Zwecke des Vorbereitungsdienstes dadurch keine Beeinträchtigung erfahren, können Auscultanten und Rechtspraktikanten, die sich im Vorbereitungsdienste befinden, nach Maßgabe der hiefür zu erlassenden besonderen Vorschriften während ihrer Beschäftigung bei Gerichten auch zu Geschäften der Gerichtskanzlei verwendet werden.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12000176","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
@@ -350,6 +414,15 @@ Die Gerichte und deren Personal haben die Anordnungen der mit der Aufsicht betra
 **§. 77.**
 Der Oberste Gerichts- und Cassationshof ist befugt, anlässlich der Ausübung seines richterlichen Amtes wahrgenommene Gebrechen im Geschäftsgange der Gerichte erster und zweiter Instanz zu rügen und dem Justizminister von den wahrgenommenen Gebrechen und von den zu deren Abstellung dienlichen Anordnungen Mittheilung zu machen.
 
+## § 78
+<!-- {"label":"§ 78","id":"NOR12000153","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+§. 78.
+Beschwerden der Betheiligten gegen Gerichte, Gerichtsvorsteher und richterliche Beamte wegen Verweigerung oder Verzögerung der Rechtspflege können bei dem Vorsteher des unmittelbar übergeordneten Gerichtes oder, wenn sie gegen das Mitglied eines Gerichtshofes erhoben werden, auch beim Präsidenten dieses Gerichtshofes angebracht werden. Alle nicht offenbar ungegründeten (Anm.: richtig: unbegründeten) Beschwerden sind dem betreffenden Gerichte oder richterlichen Beamten mit der Aufforderung mitzutheilen, binnen bestimmter Frist der Beschwerde abzuhelfen und darüber Anzeige zu erstatten, oder die entgegenstehenden Hindernisse bekanntzugeben. Mit der Aufforderung kann unter Umständen die Androhung von Disciplinarmaßregeln verbunden werden.
+Beschwerden, die gegen Oberlandesgerichte oder gegen den Obersten Gerichts- und Cassationshof wegen Verweigerung oder Verzögerung der Rechtspflege erhoben werden, sind bei den Präsidenten dieser Gerichtshöfe, Beschwerden, welche gegen die Präsidenten selbst gerichtet sind, beim Justizministerium anzubringen und in sinngemäßer Anwendung der Vorschriften des ersten Absatzes zu erledigen.
+Gegen Beamte der Gerichtskanzlei und Vollstreckungsbeamte können Beschwerden wegen Nichtbefolgung oder unrichtiger Vollziehung der ihnen gesetzlich obliegenden oder vom Gerichte aufgetragenen Amtshandlungen, sofern nicht für einzelne Fälle etwas anderes angeordnet ist, mündlich oder schriftlich bei den mit der Aufsicht über die Gerichtkanzlei betrauten richterlichen Beamten, bei dem Executionscommissär oder bei dem Vorsteher des Gerichtes angebracht werden, bei dem der Beamte verwendet wird.
+Wer in einer Aufsichtsbeschwerde die dem Gerichte schuldige Achtung durch beleidigende Ausfälle verletzt oder Richter, Beamte, Parteien, Vertreter, Bevollmächtigte, Zeugen oder Sachverständige grundlos beleidigt, ist, unbeschadet der deshalb eintretenden strafgerichtlichen Verfolgung vom Vorsteher des Gerichtes oder der Justizbehörde, bei der die Beschwerde eingebracht wurde, mit einer Ordnungstrafe (§ 220 der Zivilprozeßordnung) zu belegen.
+
 ## § 80
 <!-- {"label":"§ 80","id":"NOR12000156","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
 
@@ -388,6 +461,14 @@ Die in Angelegenheiten der Gerichtsbarkeit außer Streitsachen von einem Gericht
 §. 84.
 Wenn in einer Angelegenheit der Gerichtsbarkeit außer Streitsachen von einem Senate ein Beschluß gefaßt wird, der nach Überzeugung des Vorsitzenden auf offenbarer Verletzung oder unrichtiger Anwendung des Gesetzes beruht und Minderjährigen oder Pflegebefohlenen Nachtheil bringen oder das Gericht einer Ersatzpflicht aussetzen würde, so kann der Vorsitzende des Senates die Ausfertigung des Beschlusses einstweilen einstellen und die Acten dem übergeordneten Gerichte zur Entscheidung vorlegen.
 
+## § 85
+<!-- {"label":"§ 85","id":"NOR12000161","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+§. 85.
+(1) Gegen Parteien, die in Angelegenheiten der Gerichtsbarkeit außer Streitsachen in schriftlichen Eingaben die dem Gerichte schuldige Achtung durch beleidigende Ausfälle verletzen oder in schriftlichen Eingaben die andere Partei, einen Vertreter, Bevollmächtigten, Zeugen oder Sachverständigen beleidigen, kann unbeschadet der deshalb eintretenden strafgerichtlichen Verfolgung vom Gerichte eine Ordnungsstrafe (§. 220 der Civilprocessordnung) verhängt werden.
+(2) (Anm.: Aufgehoben durch Art. VI Z 6 BG, BGBl. Nr. 135/1983.)
+(3) Zum Zwecke der Aufrechthaltung der Ordnung bei Tagsatzungen und mündlichen Verhandlungen, die in Angelegenheiten der Gerichtsbarkeit außer Streitsachen stattfinden, sind die Vorschriften der Civilprocessordnung (§§. 197 bis 203) sinngemäß anzuwenden.
+
 ## § 87
 <!-- {"label":"§ 87","id":"NOR12000163","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
 
@@ -410,6 +491,14 @@ Postsendungen und telegraphische Depeschen.
 §. 89.
 Bei gesetzlichen oder richterlichen Fristen, die in bürgerlichen Rechtssachen einer Partei zur Abgabe von Erklärungen, Anbringung von Anträgen, Überreichung von Schriftsätzen oder zur Vornahme anderer, ein gerichtliches Verfahren betreffenden Handlungen offen stehen, werden die Tage des Postenlaufes in die Frist nicht eingerechnet.
 Schriftliche Eingaben an das Gericht können auch im telegraphischen Wege erfolgen; insbesondere kann die Erhebung der Berufung, Revision oder des Recurses telegraphisch geschehen. Die näheren Vorschriften über die geschäftliche Behandlung solcher Depeschen sind im Verordnungswege zu erlassen.
+
+## § 90
+<!-- {"label":"§ 90","id":"NOR12000166","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+
+Vertreter für Verfahrenshilfe genießende Parteien
+§. 90.
+(Anm.: Aufgehoben durch Art. VI Z 7 BG, BGBl. Nr. 135/1983)
+Wenn eine Verfahrenshilfe genießende Partei in einem nicht dem Anwaltszwange unterliegenden streitigen oder in einem außerstreitigen Verfahren bei einem Gerichte außerhalb ihres Wohnsitzes oder ständigen Aufenthaltes Anträge zu stellen oder Erklärungen abzugeben hat, sind die Bestimmungen des § 64, Z. 4, Z. P. O. sinngemäß anzuwenden.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12000167","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
