@@ -341,19 +341,19 @@ aufzubringen.
 - 3. bei Ausübung von betrieblichen Tätigkeiten im Sinne des § 2 Abs. 1 Z 1 letzter Satz die gemäß Abs. 4b ermittelte Beitragsgrundlage, soweit sie nicht schon nach Maßgabe der Anlage 2 im Versicherungswert gemäß Z 1 oder in den Einkünften gemäß Z 2 enthalten ist.
 Treffen mehrere dieser Beitragsgrundlagen zusammen, so ist deren Summe für die Ermittlung der Beitragsgrundlage des Pflichtversicherten maßgebend (monatliche Beitragsgrundlage).
 (1a) Wird bei einem land(forst)wirtschaftlichen Betrieb ein Einheitswert des land(forst)wirtschaftlichen Vermögens nach den §§ 29 bis 50 BewG 1955 festgestellt, so kann der Betriebsführer (§ 2 Abs. 1 Z 1) beantragen, dass an Stelle des Versicherungswertes (Abs. 2) als Beitragsgrundlage die im Einkommensteuerbescheid ausgewiesenen Einkünfte heranzuziehen sind (Beitragsgrundlagenoption). Der Antrag ist bis zum 31. März des dem Beitragsjahr folgenden Jahres zu stellen, ab dem die Beitragsgrundlagenoption wirksam werden soll. Ein solcher Antrag kann nur widerrufen werden, wenn eine Änderung in der Führung des land(forst)wirtschaftlichen Betriebes eintritt. Führen mehrere Personen ein und denselben land(forst)wirtschaftlichen Betrieb auf gemeinsame Rechnung und Gefahr, bedarf der Optionsantrag der Zustimmung aller Betriebsführer.
-(2) Der Versicherungswert ist ein Hundertsatz des Einheitswertes des land(forst)wirtschaftlichen Betriebes. Hiebei ist von dem zuletzt im Sinne des § 25 des Bewertungsgesetzes festgestellten Einheitswert des land(forst)wirtschaftlichen Betriebes auszugehen. Der Versicherungswert ist jeweils zum 1. Jänner eines jeden Kalenderjahres neu festzustellen und auf volle Schilling zu runden.
+(2) Der Versicherungswert ist ein Hundertsatz des Einheitswertes des land(forst)wirtschaftlichen Betriebes. Hiebei ist von dem zuletzt im Sinne des § 25 des Bewertungsgesetzes festgestellten Einheitswert des land(forst)wirtschaftlichen Betriebes auszugehen. Der Versicherungswert ist jeweils zum 1. Jänner eines jeden Kalenderjahres neu festzustellen und auf Cent zu runden.
 Der Hundertsatz beträgt:
-- 1. bei Einheitswerten bis zu 70 000 S 7,73510;
-- 2. für je weitere 1 000 S Einheitswert
+- 1. bei Einheitswerten bis zu 5 000 € 13,34110;
+- 2. für je weitere 100 € Einheitswert
 bei Einheitswerten
-von 71 000 S bis 120 000 S 8,59456
-von 121 000 S bis 150 000 S 6,98308
-von 151 000 S bis 200 000 S 4,83444
-von 201 000 S bis 300 000 S 3,92127
-von 301 000 S bis 400 000 S 2,90066
-von 401 000 S bis 500 000 S 2,14864
-von 501 000 S bis 600 000 S 1,61148
-über 600 000 S 1,23547.
+von 5 100 € bis 8 700 € 14,82346
+von 8 800 € bis 10 900 € 12,04405
+von 11 000 € bis 14 500 € 8,33822
+von 14 600 € bis 21 800 € 6,76321
+von 21 900 € bis 29 000 € 5,00291
+von 29 100 € bis 36 300 € 3,70588
+von 36 400 € bis 43 600 € 2,77940
+ab 43 700 € 2,13087. (Anm. 1)
 Diese Hundertsätze sind mit Wirksamkeit ab 1. Jänner eines jeden Jahres, mit Ausnahme der Jahre 2000 und 2001, unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) mit der Maßgabe zu vervielfachen, daß die sich ergebenden Hundertsätze auf fünf Dezimalstellen zu runden sind. Die sich hienach ergebenden Hundertsätze sind durch Verordnung des Bundesministers für soziale Verwaltung festzustellen.
 (3) Bei Bildung des Versicherungswertes gemäß Abs. 2 sind in den nachstehenden Fällen folgende Werte als Einheitswerte zugrunde zu legen:
 - a) wenn der Pflichtversicherte mehrere land(forst)wirtschaftliche Betriebe führt, die Summe der Einheitswerte aller Betriebe;
@@ -363,7 +363,7 @@ Diese Hundertsätze sind mit Wirksamkeit ab 1. Jänner eines jeden Jahres, mit A
 - e) wenn der land(forst)wirtschaftliche Betrieb zur Gänze gepachtet ist, ein um ein Drittel verminderter Einheitswert; ist ein solcher Betrieb von mehreren Personen anteilsmäßig gepachtet, so ist lit. b sinngemäß anzuwenden;
 - f) bei Erwerb oder Veräußerung einer land(forst)wirtschaftlichen Fläche (Übertragung von Eigentumsanteilen an einer solchen), wenn gemäß § 21 Abs. 1 Z 1 lit. a des Bewertungsgesetzes der Einheitswert nicht neu festgestellt wird, ein um den anteilsmäßigen Ertragswert dieser Flächen (des Eigentumsanteiles) erhöhter bzw. verminderter Einheitswert;
 - g) im Falle der gesetzlichen Vermutung gemäß § 2 Abs. 1 Z 1 der anteilsmäßige Ertragswert der Waldfläche.
-Eine Teilung des Einheitswertes gemäß lit. b und e findet jedoch nicht statt, wenn Ehegatten ein und denselben land(forst)wirtschaftlichen Betrieb auf gemeinsame Rechnung und Gefahr führen. Wenn ein Ehegatte vom anderen Ehegatten oder wenn Kinder (§ 2 Abs. 1 Z 2) und Eltern (Großeltern, Wahleltern, Stiefeltern, Schwiegereltern) voneinander land(forst)wirtschaftliche Flächen (Miteigentumsanteile) bzw. land(forst)wirtschaftliche Betriebe gepachtet haben, ist dem Pächter, abweichend von lit. d und e, der volle Ertragswert der gepachteten Flächen (des gepachteten Betriebes) anzurechnen. Die sich gemäß lit. a bis f ergebenden Einheitswerte (Summe der Einheitswerte) sind auf volle tausend Schilling abzurunden.
+Eine Teilung des Einheitswertes gemäß lit. b und e findet jedoch nicht statt, wenn Ehegatten ein und denselben land(forst)wirtschaftlichen Betrieb auf gemeinsame Rechnung und Gefahr führen. Wenn ein Ehegatte vom anderen Ehegatten oder wenn Kinder (§ 2 Abs. 1 Z 2) und Eltern (Großeltern, Wahleltern, Stiefeltern, Schwiegereltern) voneinander land(forst)wirtschaftliche Flächen (Miteigentumsanteile) bzw. land(forst)wirtschaftliche Betriebe gepachtet haben, ist dem Pächter, abweichend von lit. d und e, der volle Ertragswert der gepachteten Flächen (des gepachteten Betriebes) anzurechnen. Die sich gemäß lit. a bis f ergebenden Einheitswerte (Summe der Einheitswerte) sind auf volle hundert Euro abzurunden.
 (4) Kann ein Versicherungswert im Sinne des Abs. 2 nicht ermittelt werden oder ist eine Beitragsgrundlagenoption gemäß Abs. 1a erfolgt, so sind für die Ermittlung der Beitragsgrundlage die im jeweiligen Kalenderjahr auf einen Kalendermonat im Durchschnitt entfallenden Einkünfte aus einer Erwerbstätigkeit, die die Pflichtversicherung nach diesem Bundesgesetz begründet, heranzuziehen; als Einkünfte gelten die Einkünfte im Sinne des Einkommensteuergesetzes 1988. Im Falle einer Beitragsgrundlagenoption nach Abs. 1a ist dem Vorliegen eines Einkommensteuerbescheides die Mitteilung der Abgabenbehörde gleichzuhalten, dass keine für die Einkommensteuer maßgeblichen Einkünfte aus einer Erwerbstätigkeit, die die Pflichtversicherung nach diesem Bundesgesetz begründet, vorliegen. Umfasst der Einkommensteuerbescheid auch Zeiträume, denen eine Vollpauschalierung zu Grunde liegt, so sind diese bei der Durchschnittsbetrachtung nicht zu berücksichtigen. Beitragsgrundlage ist der ermittelte Betrag,
 - 1. zuzüglich der vom Versicherungsträger im Beitragsjahr im Durchschnitt der Monate der Erwerbstätigkeit vorgeschriebenen Beiträge zur Kranken- und Pensionsversicherung nach diesem oder einem anderen Bundesgesetz; letztere nur so weit sie als Betriebsausgaben im Sinne des § 4 Abs. 4 Z 1 lit. a EStG 1988 gelten;
 - 2. vermindert um die auf Veräußerungsgewinne nach den Vorschriften des EStG 1988 entfallenden Beträge im Durchschnitt der Monate der Erwerbstätigkeit.
@@ -374,27 +374,31 @@ Eine Teilung des Einheitswertes gemäß lit. b und e findet jedoch nicht statt, 
 wird kein Einkommensteuerbescheid erlassen, so gilt die vorläufige Beitragsgrundlage als endgültige;
 - 2. einer Beitragsgrundlagenoption nach Abs. 1a bis zum Vorliegen eines rechtskräftigen Einkommensteuerbescheides für das jeweilige Beitragsjahr die nach Abs. 2 ermittelte Beitragsgrundlage unter Beachtung der Mindestbeitragsgrundlage nach Abs. 10 lit. a zweiter Fall.
 (4b) Werden Einkünfte auf Grund von Tätigkeiten gemäß § 2 Abs. 1 Z 1 letzter Satz, für die die Beitragsgrundlage nach Abs. 1 Z 3 zu bilden ist, erzielt, so ist die Beitragsgrundlage auf Basis von 30% der sich aus den Aufzeichnungen nach § 20a ergebenden Einnahmen (inklusive Umsatzsteuer) aus diesen Tätigkeiten zu ermitteln. Jeweils ein Zwölftel hievon gilt als monatliche Beitragsgrundlage; werden hingegen Tätigkeiten gemäß § 2 Abs. 1 Z 1 letzter Satz unterjährig begonnen oder eingestellt, so sind die maßgeblichen Einnahmen auf die Monate der tatsächlichen Ausübung umzulegen.
-(5) Änderungen des Einheitswertes gemäß Abs. 3 lit. b, c, d und f sowie durch sonstige Flächenänderungen werden mit dem ersten Tag des Kalendermonates wirksam, der der Änderung folgt. Sonstige Änderungen des Einheitswertes werden mit dem ersten Tag des Kalendervierteljahres wirksam, das der Zustellung des Bescheides der Finanzbehörde erster Instanz folgt. Im übrigen ist Abs. 3 entsprechend anzuwenden.
+(5) Änderungen des Einheitswertes gemäß Abs. 3 lit. b, c, d und f sowie durch sonstige Flächenänderungen werden mit dem ersten Tag des Kalendermonates wirksam, der der Änderung folgt. Sonstige Änderungen des Einheitswertes werden mit dem ersten Tag des Kalendervierteljahres wirksam, das der Zustellung des Bescheides der Finanzbehörde erster Instanz folgt. Eine entgegen § 16 Abs. 2 nicht gemeldete Flächenänderung ist für die Dauer ihrer Nichtmeldung einer sonstigen Änderung gleichzuhalten. Im übrigen ist Abs. 3 entsprechend anzuwenden.
 (6) Beitragsgrundlage ist
 - 1. für die gemäß § 2 Abs. 1 Z 2 Pflichtversicherten ein Drittel der gemäß Abs. 1 ermittelten Beitragsgrundlage, die für den von den Eltern bzw. Groß-, Wahl-, Stief- oder Schwiegereltern des Pflichtversicherten geführten land(forst)wirtschaftlichen Betrieb, in dem diese Pflichtversicherten hauptberuflich beschäftigt sind, ermittelt wird,
 - 2. für Ehegatten, von denen beide nach § 2a Abs. 2 bzw. § 2b Abs. 2 als Kind bzw. Schwiegerkind auf Grund einer Beschäftigung im selben land(forst)wirtschaftlichen Betrieb pflichtversichert sind, jeweils ein Sechstel der Beitragsgrundlage, die für den land(forst)wirtschaftlichen Betrieb ermittelt wird, zuzüglich der Einkünfte nach Abs. 4, 4a und 4b,
 - 3. für Ehegatten, von denen beide nach § 2a Abs. 1 bzw. § 2b Abs. 1 pflichtversichert sind, die Hälfte der Beitragsgrundlage, die für den land(forst)wirtschaftlichen Betrieb ermittelt wird, zuzüglich die Hälfte der Einkünfte nach Abs. 4, 4a und 4b;
 - 4. für eine gemäß § 2 Abs. 1 Z 4 pflichtversicherte Person die Hälfte der gemäß Abs. 1 für den Betriebsführer ermittelten Beitragsgrundlage jenes Betriebes, in dem diese Person hauptberuflich beschäftigt ist.
-Die Beitragsgrundlage ist jeweils auf volle Schilling zu runden.
+Die Beitragsgrundlage ist jeweils auf Cent zu runden.
 (7) Beitragsgrundlage für die gemäß § 2 Abs. 5 als Pflichtversicherte geltenden Personen ist die letzte Beitragsgrundlage vor dem Tod des gemäß § 2 Abs. 1 Z. 1 Pflichtversicherten.
 (8) Beitragsgrundlage für die gemäß § 2 Abs. 6 Pflichtversicherten ist das Dreißigfache des Betrages gemäß § 44 Abs. 6 lit. a des Allgemeinen Sozialversicherungsgesetzes.
 (9) Die Beitragsgrundlage darf die Höchstbeitragsgrundlage nicht überschreiten. Höchstbeitragsgrundlage ist
 - a) für die gemäß § 2 Abs. 1 Z 1 und § 2 Abs. 1 Z 3 Pflichtversicherten der gemäß § 48 und § 53a des Gewerblichen Sozialversicherungsgesetzes jeweils festgesetzte Betrag;
-- b) für die gemäß § 2 Abs. 1 Z 2 Pflichtversicherten ein Drittel des in lit. a genannten Betrages, gerundet auf volle Schilling;
-- c) für die gemäß § 2 Abs. 1 Z 4 Pflichtversicherten die Hälfte des in lit. a genannten Betrages, gerundet auf volle Schilling.
+- b) für die gemäß § 2 Abs. 1 Z 2 Pflichtversicherten ein Drittel des in lit. a genannten Betrages, gerundet auf Cent;
+- c) für die gemäß § 2 Abs. 1 Z 4 Pflichtversicherten die Hälfte des in lit. a genannten Betrages, gerundet auf Cent.
 (10) Die Beitragsgrundlage beträgt mindestens
-- a) für die gemäß § 2 Abs. 1 Z 1 oder 3 Pflichtversicherten mit Ausnahme der in lit. c genannten Versicherten 7 338 S monatlich (Mindestbeitragsgrundlage); im Falle der Option gemäß Abs. 1a für die Beitragsgrundlage nach Abs. 4 24 533 S (Mindestbeitragsgrundlage). An die Stelle dieser Beträge tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2001, der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag;
+- a) für die gemäß § 2 Abs. 1 Z 1 oder 3 Pflichtversicherten mit Ausnahme der in lit. c genannten Versicherten 546,61 € (Anm. 2) monatlich (Mindestbeitragsgrundlage); im Falle der Option gemäß Abs. 1a für die Beitragsgrundlage nach Abs. 4 1 827,45 € (Anm. 3) (Mindestbeitragsgrundlage). An die Stelle dieser Beträge tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 47 mit der jeweiligen Aufwertungszahl (§ 45) vervielfachte Betrag;
 - b) für die gemäß § 2 Abs. 1 Z 2 Pflichtversicherten mit Ausnahme der in lit. d genannten Versicherten den Betrag nach § 5 Abs. 2 Z 2 ASVG (Mindestbeitragsgrundlage);
-- c) für die gemäß §§ 2a Abs. 1 und 2b Abs. 1 gemeinsam mit ihrem Ehegatten Pflichtversicherten in der Pensionsversicherung und Krankenversicherung jeweils die Hälfte des in lit. a genannten Betrages gerundet auf volle Schilling;
-- d) für die gemäß §§ 2a Abs. 2 und 2b Abs. 2 gemeinsam als Ehegatten auf Grund einer Beschäftigung im selben land(forst)wirtschaftlichen Betrieb Pflichtversicherten in der Pensionsversicherung und Krankenversicherung jeweils die Hälfte des in lit. b genannten Betrages gerundet auf volle Schilling;
-- e) für die gemäß § 2 Abs. 1 Z 4 Pflichtversicherten die Hälfte des in lit. a genannten Betrages, gerundet auf volle Schilling (Mindestbeitragsgrundlage).
+- c) für die gemäß §§ 2a Abs. 1 und 2b Abs. 1 gemeinsam mit ihrem Ehegatten Pflichtversicherten in der Pensionsversicherung und Krankenversicherung jeweils die Hälfte des in lit. a genannten Betrages gerundet auf Cent;
+- d) für die gemäß §§ 2a Abs. 2 und 2b Abs. 2 gemeinsam als Ehegatten auf Grund einer Beschäftigung im selben land(forst)wirtschaftlichen Betrieb Pflichtversicherten in der Pensionsversicherung und Krankenversicherung jeweils die Hälfte des in lit. b genannten Betrages gerundet auf Cent;
+- e) für die gemäß § 2 Abs. 1 Z 4 Pflichtversicherten die Hälfte des in lit. a genannten Betrages, gerundet auf Cent (Mindestbeitragsgrundlage).
 (11) Als Beitragsmonat gilt jeweils der Kalendermonat, für den Beiträge zu entrichten sind.
 (12) Die vorläufigen Beitragsgrundlagen gemäß Abs. 4a, die zum Stichtag (§ 104 Abs. 2) noch nicht nachbemessen sind, gelten als endgültig.
+(______________________
+Anm. 1: zu den Prozentsätzen vgl. BGBl. II Nr. 474/2001
+Anm. 2: gemäß BGBl. II Nr. 475/2001 für 2002: 556,45 €
+Anm. 3: für 2002: 1 860,34 €)
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40022583","since":"2002-01-01","amended_by":"BGBl. I Nr. 101/2001"} -->
@@ -4445,6 +4449,14 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 **Schlussbestimmungen zu Art. 9 des Bundesgesetzes BGBl. I Nr. 131/2001**
 § 282. (1) Die §§ 44 Abs. 1, 241 Abs. 1 lit. d und 269 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 treten mit 1. Jänner 2002 in Kraft.
 (2) § 44 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2001 ist auf alle Schriften und Amtshandlungen anzuwenden, bezüglich deren der Anspruch auf die Gebühr nach dem 31. Dezember 2001 begründet wird.
+
+## § 285
+<!-- {"label":"§ 285","id":"NOR40034989","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2002"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 142/2002 (26. Novelle)**
+§ 285. (Anm.: Abs. 1 bis 3a treten mit 21.8.2002 in Kraft)
+(4) § 99a in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2001 ist für Geburten ab dem 1. Juli 2000 bis einschließlich 31. Dezember 2001, mit der Maßgabe anzuwenden, dass der Bezug von Kinderbetreuungsgeld eines Elternteils nach dem KBGG, BGBl. I Nr. 103/2001, ab dem 1. Jänner 2002 das Ruhen der Teilzeitbeihilfe dieses Elternteils zur Folge hat.
+(Anm.: Abs. 5 tritt mit 21.8.2002 in Kraft)
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
