@@ -58,13 +58,13 @@ language_status: "official"
 (8) Gewinne der Austro Control GmbH sind an den (die) Eigentümer abzuführen.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR12083526","since":"1994-01-01","amended_by":"BGBl. Nr. 656/1994"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR12088368","since":"1997-01-01","amended_by":"BGBl. Nr. 757/1996"} -->
 
 **Abgabenbefreiung**
 § 5. (1) Die Austro Control GmbH ist von der Umsatzsteuer befreit.
 (2) Die Austro Control GmbH gilt als Dienststelle des Bundes im Sinne
 - 1. der §§ 34 Abs. 7 und 39 Abs. 6 der Anlage zum Fernmeldegebührengesetz (Fernmeldegebührenordnung), BGBl. Nr. 170/1970, und
-- 2. des Bundesrechenamtsgesetzes, BGBl. Nr. 123/1978.
+- 2. des Bundesgesetzes über die Bundesrechenzentrum GmbH, BGBl. Nr. 757/1996.
 
 ## Art. 1 § 6
 <!-- {"label":"Art. 1 § 6","id":"NOR12081709","since":"1994-01-01"} -->
