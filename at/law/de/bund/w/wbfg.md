@@ -13,7 +13,7 @@ language_status: "official"
 # Wasserbautenförderungsgesetz 1985
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12137835","since":"1994-07-01","amended_by":"BGBl. Nr. 516/1994"} -->
+<!-- {"label":"§ 1","id":"NOR40044178","since":"2003-12-22","amended_by":"BGBl. I Nr. 82/2003"} -->
 
 Gegenstand, Ziele und finanzielle Mittel
 § 1. (1) Im Interesse eines ausgeglichenen Wasserhaushaltes und der notwendigen Wasservorsorge sowie zur Gewährleistung einer ausreichenden Wasserversorgung und geordneten Abwasserentsorgung, des notwendigen Schutzes gegen Wasserverheerungen, Lawinen, Muren und Rutschungen und zur Erfüllung der Aufgaben der landeskulturellen Wasserwirtschaft können Bundes- oder Fondsmittel unter Beachtung dieser Ziele und nach Maßgabe dieses Bundesgesetzes für folgende Maßnahmen gewährt werden:
@@ -26,7 +26,7 @@ Gegenstand, Ziele und finanzielle Mittel
   - f) Schutz des ober- und unterirdischen Wassers vor Verunreinigung, wie die Abdichtung von Mülldeponien, Ableitung und Behandlung der anfallenden Abwässer und Behandlung der Rückstände aus Abwasserreinigungsanlagen, allenfalls gemeinsam mit Abfallstoffen, einschließlich der erforderlichen Vorflutbeschaffung.
   - g) Sicherung und Sanierung von Altlasten;
   - h) Errichtung, Erweiterung oder Verbesserung von Abfallbehandlungsanlagen, soweit diese zur Sanierung von Altlasten erforderlich sind.
-  - i) Sicherung und Verbesserung der ökologischen Funktionsfähigkeit der Gewässer, soweit damit die in § 1 Abs. 1 Z 1 lit. a oder b angeführten Ziele miterfüllt werden.
+  - i) Sicherung und Verbesserung des ökologischen Zustandes der Gewässer, soweit damit die in § 1 Abs. 1 Z 1 lit. a oder b angeführten Ziele miterfüllt werden.
 - 2. Erstellung folgender Unterlagen einschließlich der hiefür erforderlichen Vorleistungen und Versuche, die im Zusammenhang mit den in Z 1 genannten Maßnahmen stehen:
   - a) wasserwirtschaftliche Planungen und Untersuchungen, Grundsatzkonzepte, Gefahrenzonenpläne und mathematische Modelle;
   - b) Regionalstudien, generelle Projekte und Gutachten;
@@ -36,7 +36,7 @@ Gegenstand, Ziele und finanzielle Mittel
 (2) Für die im Abs. 1 angeführten Maßnahmen sind die im jeweiligen Bundesfinanzgesetz beim Bundesministerium für Land- und Forstwirtschaft für Wasserbauten und Wasserwirtschaft einschließlich des Schutzes gegen Wildbäche und Lawinen sowie die beim Bundesministerium für Bauten und Technik für Wasserbauten veranschlagten Aufwands- und Förderungskredite und die Mittel des Wasserwirtschaftsfonds (§ 21) zu verwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12137836","since":"1994-07-01","amended_by":"BGBl. Nr. 516/1994"} -->
+<!-- {"label":"§ 2","id":"NOR40044179","since":"2003-12-22","amended_by":"BGBl. I Nr. 82/2003"} -->
 
 Begriffsbestimmungen
 § 2. Im Sinne dieses Bundesgesetzes gelten
@@ -56,7 +56,7 @@ Begriffsbestimmungen
 - 14. als abwasserbezogene Maßnahmen innerbetrieblicher Art alle Maßnahmen, die die Verbesserung der Beschaffenheit, die Verminderung des Anfalles von betrieblichem Abwasser oder die Beseitigung oder Verwertung der bei der Abwasserbehandlung anfallenden Stoffe bewirken;
 - 15. als Klärschlammbehandlungsanlagen Anlagen (Bauwerke und zugehörige Einrichtungen), die zur Beseitigung oder Verwertung der bei der Abwasserbehandlung anfallenden Stoffe oder deren gemeinsamer Behandlung mit Abfallstoffen dienen; dazu gehören auch Betriebs- und Nebengebäude einschließlich der Erst- und Mindestausstattung;
 - 16. als Sofortmaßnahmen Maßnahmen, die insbesondere nach Hochwasserereignissen der Vermeidung von Schadensausweitungen dienen, wie die möglichst umgehende Räumung der Flüsse und Bäche und ihre Rückführung in das ursprüngliche Bett, die Behebung von örtlichen Ufer- und Dammschäden sowie die Sanierung von Rutschungen.
-- 17. als ökologische Funktionsfähigkeit die Fähigkeit zur Aufrechterhaltung des Wirkungsgefüges zwischen dem in einem Gewässer und seinem Umland gegebenen Lebensraum und seiner organismischen Besiedelung entsprechend der natürlichen Ausprägung des betreffenden Gewässertyps.
+- 17. Als ökologischer Zustand gilt der in § 30a Abs. 3 Z 2 WRG 1959 definierte Zustand.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40022822","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
@@ -362,7 +362,7 @@ Wasserwirtschaftliche Unterlagen
 (BGBl. Nr. 565/1979, Art. I Z 13)
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12137837","since":"1994-07-01","amended_by":"BGBl. Nr. 516/1994"} -->
+<!-- {"label":"§ 26","id":"NOR40044180","since":"2003-12-22","amended_by":"BGBl. I Nr. 82/2003"} -->
 
 Vorsorge- und Ersatzmaßnahmen, Stau- und Versuchsanlagen
 § 26. (1) Die Kosten für Vorsorgemaßnahmen gemäß § 1 Abs. 1 Z 3 an Grenzgewässern und sonstigen vom Bund betreuten Gewässern (§ 8), die auf einem generellen Projekt beruhen und dem Hochwasser- und Geschieberückhalt sowie der Freihaltung häufig überfluteter Uferbereiche dienen, sind aus Bundesmitteln zu bestreiten.
@@ -372,7 +372,7 @@ Vorsorge- und Ersatzmaßnahmen, Stau- und Versuchsanlagen
 (5) Stauanlagen, die lediglich zur Speicherung von Wasser für die Bodenbewässerung bestimmt sind, können gemäß § 10, Stauanlagen für die Wasserversorgung gemäß den §§ 12 und 13 Abs. 1 gefördert werden.
 (6) Stauanlagen einschließlich von Wehrbauten, die zu anderen als den im Abs. 5 oder in den §§ 5 und 9 genannten Zwecken errichtet werden, können in sinngemäßer Anwendung der §§ 6 bis 10 und 12 bis 14 nach dem Verhältnis des hiedurch einer Gewässerregulierung, Wildbachverbauung, Wasserversorgung, Abwasserbeseitigung oder Bewässerung erwachsenden Nutzens gefördert werden.
 (7) Werden im Zusammenhang mit Wasserbauten der im § 1 Abs. 1 Z 1 lit. d bis f bezeichneten Art Versuchsanlagen errichtet, so können die Kosten hiefür zunächst vom Bund bestritten oder aus Fondsmitteln gefördert und bei der endgültigen Abrechnung dann in angemessener Weise mit jenem Betrag berücksichtigt werden, der dem bleibenden Wirtschaftserfolg entspricht.
-(8) Für Maßnahmen zur Sicherung und Verbesserung der ökologischen Funktionsfähigkeit der Gewässer, soweit sie auch den in § 1 Abs. 1 Z 1 lit. a oder b genannten Zielen dienen und die auf einem Grundsatzkonzept oder einem generellen Projekt beruhen, sind die §§ 5 bis 9 sinngemäß anzuwenden.
+(8) Für Maßnahmen zur Sicherung und Verbesserung des ökologischen Zustandes der Gewässer, soweit sie auch den in § 1 Abs. 1 Z 1 lit. a oder b genannten Zielen dienen und die auf einem Grundsatzkonzept oder einem generellen Projekt beruhen, sind die §§ 5 bis 9 sinngemäß anzuwenden.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40022823","since":"2002-01-01","amended_by":"BGBl. I Nr. 108/2001"} -->
@@ -448,10 +448,11 @@ betraut.
 (2) Die Wahrnehmung der Aufgaben des Bundes als Träger von Privatrechten nach diesem Bundesgesetz obliegt bezüglich der Errichtung und Indstandhaltung von Wasserbauten an der Donau, der March und der Thaya von der Staatsgrenze bei Bernhardsthal bis zur Einmündung in die March sowie an der Enns von Flußkilometer 2,7 bis zur Mündung in die Donau und an der Traun von Flußkilometer 1,8 bis zur Mündung in die Donau, ferner bezüglich der Verwaltung des Wasserwirtschaftsfonds dem Bundesminister für Bauten und Technik, bezüglich der übrigen Maßnahmen dem Bundesminister für Land- und Forstwirtschaft.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40022824","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 35","id":"NOR40044181","since":"2003-12-22","amended_by":"BGBl. I Nr. 82/2003"} -->
 
 § 35. (1) Die §§ 1 Abs. 1 Z 1 lit. i, 2 Z 17 und 26 Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 516/1994 treten mit 1. Juli 1994 in Kraft.
 (2) § 3 Abs. 1 Z 3, § 3 Abs. 6 Z 1 und Z 2 sowie § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2001 treten mit 1. Jänner 2002 in Kraft.
+(3) Artikel II der WRG-Novelle 2003 BGBl. I Nr. 82/2003 tritt mit 22. Dezember 2003 in Kraft. Bis zur Erlassung einer Verordnung die den ökologischen Zustand näher determiniert, findet Anhang D zum WRG 1959 Anwendung.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161709","since":"1986-01-01"} -->
