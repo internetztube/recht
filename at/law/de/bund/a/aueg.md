@@ -125,7 +125,7 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 § 10a. Eine Arbeitskraft, die aus dem Ausland nach Österreich überlassen wird, hat unbeschadet des auf das Arbeitsverhältnis anzuwendenden Rechts für die Dauer der Überlassung zwingend Anspruch auf bezahlten Urlaub nach § 2 des Urlaubsgesetzes (UrlG), BGBl. Nr. 390/1976, sofern das Urlaubsausmaß nach den Rechtsvorschriften des Heimatstaates geringer ist. Nach Beendigung der Überlassung behält diese Arbeitskraft den der Dauer der Überlassung entsprechenden aliquoten Teil der Differenz zwischen dem nach österreichischem Recht höheren Urlaubsanspruch und dem Urlaubsanspruch, der ihr nach den Rechtsvorschriften des Heimatstaates zusteht. Ausgenommen von dieser Urlaubsregelung sind Arbeitnehmer, für die die Urlaubsregelung des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG), BGBl. Nr. 412/1972, gilt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12103816","since":"1988-07-01"} -->
+<!-- {"label":"§ 11","id":"NOR40009824","since":"2000-07-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 **Vertragliche Vereinbarungen**
 § 11. (1) Der Überlasser darf eine Arbeitskraft an einen Dritten nur nach Abschluß einer ausdrücklichen Vereinbarung überlassen, die unabhängig von der einzelnen Überlassung insbesondere folgende Bedingungen zwingend festzulegen hat:
@@ -142,7 +142,7 @@ die überlassenen Arbeitskräfte als Fachkräfte erforderlich sind und der Wert 
 - 5. die Verfalls- oder Verjährungsvorschriften verkürzen;
 - 6. die überlassene Arbeitskraft für die Zeit nach dem Ende des Vertragsverhältnisses zum Überlasser, insbesondere durch Konventionalstrafen, Reugelder oder Einstellungsverbote, in ihrer Erwerbstätigkeit beschränken.
 (3) Vereinbarungen, die sonstige Konventionalstrafen oder Reugeld vorsehen, sind nur insoweit zulässig, als sie nicht nach Gegenstand, Zeit oder Ort und im Verhältnis zu dem geschäftlichen Interesse, das der Überlasser an der Einhaltung der jeweiligen vertraglichen Verpflichtungen hat, eine unbillige finanzielle Belastung der überlassenen Arbeitskraft bewirken.
-(4) Über die Vereinbarung ist der Arbeitskraft ein Dienstzettel auszustellen, der die in Abs. 1 Z 1 bis 5 genannten Angaben enthalten muß. Verweigert der Überlasser die Ausstellung des Dienstzettels oder entspricht dieser nicht der Vereinbarung, so ist die Arbeitskraft nicht verpflichtet, der Überlassung Folge zu leisten.
+(4) Über die Vereinbarung ist der Arbeitskraft ein Dienstzettel auszustellen, der die in Abs. 1 Z 1 bis 5 genannten Angaben enthalten muß. Weiters muss der Dienstzettel zum Ausdruck bringen, ob das Bauarbeiter-Urlaubs- und Abfertigungsgesetz und das Bauarbeiter-Schlechtwetterentschädigungsgesetz zur Anwendung kommen. Verweigert der Überlasser die Ausstellung des Dienstzettels oder entspricht dieser nicht der Vereinbarung, so ist die Arbeitskraft nicht verpflichtet, der Überlassung Folge zu leisten.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12103817","since":"1988-07-01"} -->
