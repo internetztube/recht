@@ -36,7 +36,7 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
 - 9. Arbeitsmarktservice Wien in Wien für das Bundesland Wien.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40028040","since":"2002-07-01","amended_by":"BGBl. II Nr. 23/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40040061","since":"2003-03-17","amended_by":"BGBl. II Nr. 183a/2003"} -->
 
 § 3. Die regionalen Geschäftsstellen (RGS) des Arbeitsmarktservice sind für folgende Bereiche zuständig:
 - 1. im Bereich der LGS Burgenland
@@ -87,14 +87,15 @@ umfaßt den im folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
   - d) Arbeitsmarktservice Gmunden in Gmunden für den politischen Bezirk Gmunden
   - e) Arbeitsmarktservice Grieskirchen in Grieskirchen für den politischen Bezirk Grieskirchen
   - f) Arbeitsmarktservice Kirchdorf an der Krems in Kirchdorf an der Krems für den politischen Bezirk Kirchdorf an der Krems
-  - g) Arbeitsmarktservice Linz in Linz für die Stadt Linz und die politischen Bezirke Linz-Land und Urfahr-Umgebung
+  - g) Arbeitsmarktservice Linz in Linz für die Stadt Linz und den politischen Bezirk Urfahr-Umgebung
   - h) Arbeitsmarktservice Perg in Perg für den politischen Bezirk Perg
   - i) Arbeitsmarktservice Ried im Innkreis in Ried im Innkreis für den politischen Bezirk Ried im Innkreis
   - j) Arbeitsmarktservice Rohrbach in Rohrbach für den politischen Bezirk Rohrbach
   - k) Arbeitsmarktservice Schärding in Schärding für den politischen Bezirk Schärding
-  - l) Arbeitsmarktservice Steyr für die Stadt Steyr und den politischen Bezirk Steyr-Land
-  - m) Arbeitsmarktservice Vöcklabruck in Vöcklabruck für den politischen Bezirk Vöcklabruck
-  - n) Arbeitsmarktservice Wels in Wels für die Stadt Wels und den politischen Bezirk Wels-Land
+  - l) Arbeitsmarktservice Steyr in Steyr für die Stadt Steyr und den politischen Bezirk Steyr-Land
+  - m) Arbeitsmarktservice Traun in Traun für den politischen Bezirk Linz-Land
+  - n) Arbeitsmarktservice Vöcklabruck in Vöcklabruck für den politischen Bezirk Vöcklabruck
+  - o) Arbeitsmarktservice Wels in Wels für die Stadt Wels und den politischen Bezirk Wels-Land
 - 5. im Bereich der LGS Salzburg:
   - a) Arbeitsmarktservice Bischofshofen in Bischofshofen für den politischen Bezirk Sankt Johann im Pongau
   - b) Arbeitsmarktservice Hallein in Hallein für den politischen Bezirk Hallein
