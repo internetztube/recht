@@ -106,7 +106,7 @@ Zuständigkeit, Verfahren
 (2) Die Beiträge gemäß § 5b sind vom Dienstgeber binnen vier Wochen nach Beendigung des Dienstverhältnisses zu entrichten. Im Falle der Einbringung einer Klage über die Berechtigung der Beendigung des Dienstverhältnisses ist die Verjährung der Beiträge ab der Klagseinbringung bis zur Zustellung der Ausfertigung der Entscheidung des Gerichtes an den zuständigen Krankenversicherungsträger gemäß § 68 ASVG gehemmt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12111494","since":"1996-01-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 6","id":"NOR12112693","since":"1996-05-01","amended_by":"BGBl. I Nr. 93/1997"} -->
 
 Sonstige Beiträge und Überweisungen
 § 6. (1) Der Beitrag gemäß § 1 Abs. 1 Z 2 ist jährlich in Höhe von 2 500 Millionen Schilling zu leisten. Dieser Betrag ist jährlich, beginnend mit dem Beitrag für 1998, entsprechend dem vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index zu erhöhen. Basis für die Anpassung ist der Gesamtindex für 1993. Die Erhöhung des genannten Betrages erfolgt jeweils in dem Verhältnis, in dem der Gesamtindex des vorangegangenen Jahres den Gesamtindex des Jahres 1993 übersteigt.
@@ -143,10 +143,11 @@ Vorschußpflichten und Abrechnung
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich § 6 Abs. 2 der Bundesminister für Umwelt, Jugend und Familie, hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12111390","since":"1996-03-30","amended_by":"BGBl. Nr. 153/1996"} -->
+<!-- {"label":"§ 10","id":"NOR12111495","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 Inkrafttreten
 § 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
 (2) § 1, § 6 und § 7 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. Mai 1995 in Kraft.
 (3) § 1 Abs. 1, §§ 5a bis 5c und § 7 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 153/1996 treten mit 1. April 1996 in Kraft.
 § 5b ist nicht anzuwenden, wenn das Dienstverhältnis vor dem 1. April 1996 gekündigt worden ist und auf Grund von Kündigungsfristen oder auch Kündigungsterminen nach dem 31. März 1996 beendet wird.
+(4) § 1 Abs. 2 und § 6 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Jänner 1996 in Kraft.

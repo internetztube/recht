@@ -92,6 +92,11 @@ Die Vereinbarung bedarf der Zustimmung des Bundesministers für Finanzen.
 (4) Wird ein Bundestheaterbediensteter des Ruhestandes, der vor seiner Ruhestandsversetzung nach einem der Schemata des technischen oder des künstlerischen Personals entlohnt wurde, wieder in den Dienststand aufgenommen (reaktiviert), so gebührt ihm die besoldungsrechtliche Stellung, die er im Zeitpunkt seiner Versetzung in den Ruhestand innehatte. In diesem Falle ist dem Bundestheaterbediensteten in der Gehaltsstufe, die er anläßlich der Reaktivierung erhält, die Zeit, die er vor seiner Ruhestandsversetzung in dieser Gehaltsstufe verbracht hat, für die Vorrückung anzurechnen.
 (5) Bei Bundestheaterbediensteten, die nicht unter Abs. 4 fallen, darf bei Wiederaufnahme des Dienstes der Bezug nicht weniger betragen als der bisherige Ruhebezug.
 
+## § 2c
+<!-- {"label":"§ 2c","id":"NOR12111500","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+§ 2c. Versetzungen in den Ruhestand haben so zu erfolgen, daß sie mit Ablauf eines Monatsletzten wirksam werden.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12110444","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
 
@@ -110,10 +115,15 @@ Die Vereinbarung bedarf der Zustimmung des Bundesministers für Finanzen.
 (4) Scheidet ein Bundestheaterbediensteter aus dem Dienstverhältnis aus, ohne daß ein Anspruch auf einen laufenden Ruhe(Versorgungs)genuß erwachsen ist, so hat der Dienstgeber keinen Überweisungsbetrag nach § 311 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, zu leisten, wenn die Anwartschaft auf einen Ruhe(Versorgungs)genuß gewahrt bleibt (§ 4 Abs. 1). Der Dienstgeber hat binnen 18 Monaten nach Feststellung des Verlustes der Anwartschaft dem Pensionsversicherungsträger, der aus dem die Anwartschaft begründenden Dienstverhältnis zuletzt zuständig gewesen wäre, einen Überweisungsbetrag in der Höhe zu leisten, in der der Überweisungsbetrag zu leisten gewesen wäre, wenn der Dienstnehmer aus dem pensionsversicherungsfreien Dienstverhältnis ohne Wahrung der Anwartschaft auf einen laufenden Ruhe(Versorgungs)genuß ausgeschieden wäre.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12110446","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 5","id":"NOR12111501","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Ruhegenußbemessungsgrundlage**
 § 5. (1) Die Ruhegenußbemessungsgrundlage beträgt 80 v. H. der Ruhegenußermittlungsgrundlage.
+(1a) Für jeden Monat, der zwischen dem Zeitpunkt der Wirksamkeit der Versetzung in den zeitlichen Ruhestand und dem Ablauf des Monates liegt, in dem der Bundestheaterbedienstete frühestens Anspruch auf Versetzung in den dauernden Ruhestand gehabt hätte, ist die Ruhegenußbemessungsgrundlage von 80% um 0,1667 Prozentpunkte zu kürzen. Das sich aus dieser Kürzung ergebende Prozentausmaß der Ruhegenußbemessungsgrundlage ist auf zwei Kommastellen zu runden.
+(1b) Eine Kürzung nach Abs. 1a findet nicht statt
+- 1. im Falle des im Dienststand eingetretenen Todes des Bundestheaterbediensteten,
+- 2. wenn die Ruhestandsversetzung wegen vorübergehender oder dauernder Dienstunfähigkeit auf einen Dienstunfall oder eine Berufskrankheit zurückzuführen ist und dem Bundestheaterbediensteten aus diesem Grund eine Versehrtenrente aus der Unfallversicherung der öffentlich Bediensteten gebührt.
+(1c) Die Ruhegenußbemessungsgrundlage darf 62% der Ruhegenußermittlungsgrundlage nicht unterschreiten.
 (2) Als Ruhegenußermittlungsgrundlage gilt, abgesehen von den Bestimmungen der Abs. 4 bis 8, der letzte vertragsmäßig monatlich im voraus gebührende volle Dienstbezug bis zum Höchstausmaß von monatlich 31 900,– S. Der Betrag von 31 900,– S ändert sich jeweils um den gleichen Hundertsatz, um den der Gehalt eines Beamten des Dienststandes der Allgemeinen Verwaltung in der Dienstklasse VIII, Gehaltsstufe 7 zuzüglich allfälliger Teuerungszulagen geändert wird. Sonderzulagen, die Kinderzulage, Pauschalien aller Art, Zulagen für besonders bezeichnete Dienstleistungen, insbesondere die den Nebengebühren nach § 15 des Gehaltsgesetzes 1956, BGBl. Nr. 54, entsprechen, bleiben außer Betracht.
 (3) Ist zum Zeitpunkt des Ausscheidens eines Bundestheaterbediensteten aus dem Dienststand der
 - 1. für die nächste Vorrückung oder
@@ -129,7 +139,7 @@ Die Vereinbarung bedarf der Zustimmung des Bundesministers für Finanzen.
 - d) bei Orchestersolisten der Höchstbezug einschließlich der Dienstalterszulage eines Mitgliedes des Orchesters der Staatsoper.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12110447","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 6","id":"NOR12111502","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Berechnung des Ruhegenusses**
 § 6. (1) Der monatliche Ruhegenuß beträgt bei einer für die Bemessung des Ruhegenusses anrechenbaren Gesamtdienstzeit (§ 7) von 15 Jahren 50% der Ruhegenußbemessungsgrundlage und erhöht sich
@@ -141,16 +151,18 @@ Die Vereinbarung bedarf der Zustimmung des Bundesministers für Finanzen.
   - b) sonstiger Bundestheaterbediensteter um 0,167%,
 der Ruhegenußbemessungsgrundlage. Das sich daraus ergebende Prozentausmaß ist auf zwei Kommastellen zu runden.
 (2) Angerechnete Ruhegenußvordienstzeiten und zugerechnete Zeiten (§ 7 Abs. 1 Z 4) gelten immer als Zeiten gemäß Abs. 1 Z 1 lit. b oder Z 2 lit. b.
-(3) Der Ruhegenuß darf die Ruhegenußbemessungsgrundlage und den letzten vollen Dienstbezug, verringert um den Pensionsbeitrag, nicht übersteigen.
+(3) Der Ruhegenuß darf
+- 1. die Ruhegenußbemessungsgrundlage nach § 5 Abs. 1 bis 1c und den letzten vollen Dienstbezug, verringert um den Pensionsbeitrag, nicht übersteigen und
+- 2. 40% der Ruhegenußermittlungsgrundlage nicht unterschreiten.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR12110033","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
+<!-- {"label":"§ 6a","id":"NOR12111503","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Nebengebührenzulage**
 § 6a. (1) Einem Bundestheaterbediensteten, der Anspruch auf Ruhegenuß hat, gebührt eine Nebengebührenzulage. Bundestheaterbediensteten, die gegen Auftrittshonorar verpflichtet oder bei denen Nebengebühren vertraglich ausgeschlossen waren, gebührt keine Nebengebührenzulage zum Ruhegenuß. Ihren Hinterbliebenen und Angehörigen gebührt keine Nebengebührenzulage zum Versorgungsgenuß.
 (2) Anspruchsbegründende Nebengebühren sind die den Bundestheaterbediensteten zukommenden Nebengebühren für Mehrdienstleistungen (in zeitlicher oder mengenmäßiger Hinsicht), für Erschwernisse oder für Gefährdungen.
 (3) Die im Durchschnitt gebührenden anspruchsbegründenden Nebengebühren sind in einem Nebengebührendurchschnittssatz zusammengefaßt, der 8,3 v. H. des ruhegenußfähigen Monatsbezuges, höchstens jedoch 892 S beträgt.
-(4) Die Bemessungsgrundlage für die Nebengebührenzulage zum Ruhegenuß beträgt 80 v. H. des dem ruhegenußfähigen Monatsbezug entsprechenden Nebengebührendurchschnittssatzes.
+(4) Die Bemessungsgrundlage für die Nebengebührenzulage zum Ruhegenuß beträgt 80 v. H. des dem ruhegenußfähigen Monatsbezug entsprechenden Nebengebührendurchschnittssatzes. Im Falle einer Kürzung der Ruhegenußbemessungsgrundlage nach § 5 Abs. 1a bis 1c ist die Bemessungsgrundlage für die Nebengebührenzulage entsprechend zu kürzen.
 (5) Die Höhe der Nebengebührenzulage zum Ruhegenuß ergibt sich aus der Multiplikation der Bemessungsgrundlage nach Abs. 4 mit dem der Ruhegenußbemessung zugrunde liegenden Hundertsatz.
 (6) Die Nebengebührenzulage zum Versorgungsgenuß beträgt:
 - 1. für den überlebenden Ehegatten den gemäß § 17a dieses Bundesgesetzes in Verbindung mit § 15a Abs. 3 des Pensionsgesetzes 1965 ermittelten Hundertsatz,
@@ -286,6 +298,11 @@ der Ruhegenußbemessungsgrundlage. Das sich daraus ergebende Prozentausmaß ist 
 erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete längstens bis zum Ende des nach Z 1 oder 2 jeweils in Frage kommenden Zeitraums aus dem Dienststand oder aus dem Dienstverhältnis aus, so sind der Bundestheaterbedienstete, seine Hinterbliebenen und Angehörigen so zu behandeln, als ob die Vorrückung im Zeitpunkt des Ausscheidens aus dem Dienststand oder aus dem Dienstverhältnis bereits eingetreten wäre oder der Bundestheaterbedienstete in diesem Zeitpunkt bereits Anspruch auf die Dienstalterszulage gehabt hätte. Auf Bundestheaterbedienstete, die zwischen 1. Mai und 31. Dezember 1995 aus dem Dienststand oder aus dem Dienstverhältnis ausscheiden, ist § 5 Abs. 3 in der bis 30. April 1995 geltenden Fassung weiterhin anzuwenden.
 (3) § 7 Abs. 7 in der bis 30. April 1995 geltenden Fassung ist auf Bundestheaterbedienstete, die bis 31. Dezember 1995 aus dem Dienststand oder aus dem Dienstverhältnis ausscheiden, weiterhin anzuwenden, wenn dies für sie günstiger ist.
 
+## § 18b
+<!-- {"label":"§ 18b","id":"NOR12111505","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+§ 18b. Auf Bundestheaterbedienstete, deren Versetzung in den Ruhestand vor dem 16. Februar 1996 eingeleitet worden ist, ist § 5 in der bis zum Ablauf des 30. April 1996 geltenden Fassung weiter anzuwenden.
+
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12094453","since":"1958-09-01"} -->
 
@@ -319,7 +336,7 @@ erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete l
 (3) Die Abs. 1 und 2 sind auch auf die Hinterbliebenen nach den in Abs. 1 angeführten Ballett- und Chormitgliedern anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12110452","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 22","id":"NOR12111506","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Wirksamkeitsbeginn.**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. September 1958 in Kraft.
@@ -333,6 +350,9 @@ erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete l
 (6) § 1 Abs. 1a, Abs. 3 und Abs. 4 sowie § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 389/1994 treten mit 1. Jänner 1994 in Kraft.
 (7) § 6a Abs. 6 und § 17a in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 treten mit 1. Jänner 1995 in Kraft.
 (8) § 3 Abs. 1, § 4 Abs. 1, § 5 Abs. 2 und 3, § 6 samt Überschrift, § 7 Abs. 7, § 9 samt Überschrift, § 10 Abs. 2 und 3 und § 18a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 297/1995 treten mit 1. Mai 1995 in Kraft.
+(9) In der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten in Kraft:
+- 1. § 2c, § 5 Abs. 1a bis 1c, § 6 Abs. 3, § 6a Abs. 4 und § 18b mit 1. Mai 1996,
+- 2. § 10a samt Überschrift mit 1. Juni 1996.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR12094457","since":"1958-09-01"} -->
