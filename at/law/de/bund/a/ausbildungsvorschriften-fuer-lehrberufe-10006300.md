@@ -198,22 +198,6 @@ Sofern Ausbilder bestellt wurden, die ausschließlich mit Ausbildungsaufgaben be
 Die Zahl der Lehrlinge darf jedoch die sich aus der Verhältniszahl nach § 8 Abs. 3 lit. a Berufsausbildungsgesetz ergebende Zahl der Lehrlinge nicht überschreiten.
 Besitzt ein Ausbilder die fachliche Eignung zur Ausbildung in mehreren Lehrberufen, so darf er - unter Beachtung der für die einzelnen Lehrberufe geltenden Höchstzahlen - insgesamt höchstens so viele Lehrlinge ausbilden, als der Verhältniszahl in jenem dieser Lehrberufe entspricht, dessen Ausbildungsvorschrift die höchste Verhältniszahl im Sinne des § 8 Abs. 3 lit. b Berufsausbildungsgesetz vorsieht.
 
-## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR12072638","since":"1980-01-01"} -->
-
-Anlage 4
-------------
-Ausbildungsvorschriften
-für den Lehrberuf Kachelhersteller
-(Anm.: Aufgehoben durch V BGBl. Nr. 15/1980)
-
-## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12072639","since":"1980-01-01"} -->
-
-**Anlage 5**
-**Ausbildungsvorschriften für den Lehrberuf Keramformer**
-(Anm.: Aufgehoben durch V BGBl. Nr. 15/1980)
-
 ## Anl. 8
 <!-- {"label":"Anl. 8","id":"NOR12069491","since":"1972-08-15"} -->
 
