@@ -65,7 +65,7 @@ language_status: "official"
 (BGBl. Nr. 357/1982, Art. I Z 1)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12016406","since":"1998-01-01","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 7","id":"NOR40048068","since":"2004-01-01","amended_by":"BGBl. I Nr. 136/2003"} -->
 
 § 7. (1) Förderungsmittel nach diesem Bundesgesetz können Verlegern periodischer Druckschriften gewährt werden, sofern diese Druckschriften
 - 1. mindestens viermal jährlich und höchstens vierzigmal jährlich zum Verkauf erscheinen und nicht mehr als 50 vH der Auflage gratis abgeben;
@@ -80,23 +80,22 @@ language_status: "official"
 - 1. zum gewaltsamen Kampf gegen die Demokratie oder den Rechtsstaat aufrufen, oder
 - 2. Gewalt gegen Menschen als Mittel der Politik befürworten, oder
 - 3. wiederholt zur allgemeinen Mißachtung der Rechtsordnung auf einem bestimmten Rechtsgebiet auffordern.
-(2a) Auf Verlangen eines Mitgliedes des Beirates hat der Vorsitzende des Beirates vom Bundeskanzleramt ein Gutachten über die Frage einzuholen, ob die Förderung einer Druckschrift die gesetzlichen Erfordernisse des Abs. 2 erfüllt.
+(2a) Der Vorsitzende des Beirates hat auf Verlangen eines Beiratmitgliedes vom Bundeskanzleramt ein Gutachten über die Frage einzuholen, ob bei einer Druckschrift ein Ausschlussgrund gemäß Abs. 2 vorliegt. Das Verlangen des Beiratmitgliedes hat einen konkreten Beitrag eines Druckwerkes und den möglichen Ausschlussgrund nach Abs. 2 zu spezifizieren.
 (3) Von der Förderung sind periodische Druckschriften ausgeschlossen,
 - 1. an denen Gebietskörperschaften oder juristische Personen des öffentlichen Rechts mit Ausnahme von gesetzlich anerkannten Kirchen und Religionsgesellschaften als Eigentümer, Herausgeber oder Verleger beteiligt sind oder
 - 2. die von einer Gebietskörperschaft eine andere Förderung erhalten.
 (4) Förderungsmittel dürfen nur gewährt werden, wenn sich Eigentümer, Herausgeber und Verleger der zu fördernden periodischen Druckschrift verpflichten, diese ausschließlich zur Deckung von Aufwendungen für die geförderte periodische Druckschrift zu verwenden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12010877","since":"1984-09-21"} -->
+<!-- {"label":"§ 8","id":"NOR40048069","since":"2004-01-01","amended_by":"BGBl. I Nr. 136/2003"} -->
 
-§ 8. (1) Ansuchen um Zuteilung von Förderungsmitteln für periodische Druckschriften sind innerhalb der ersten drei Monate eines jeden Kalenderjahres bei dem im § 9 genannten Beirat einzubringen. Einem solchen Ansuchen ist die im § 7 Abs. 2 (Anm.:
-richtig: bis 31. 12. 1997: § 7 Abs. 3, ab 1. 1. 1998: § 7 Abs. 4) genannte Verpflichtungserklärung und ein vollständiges und überprüfbares Verzeichnis aller Kosten und Erträge anzuschließen, die der Druckschrift im letzten Kalenderjahr entstanden sind.
-(2) Die Verteilung der Förderungsmittel nach Maßgabe der Förderungswürdigkeit obliegt der Bundesregierung; diese hat bei der Zuteilung auf die Vorschläge des gemäß § 9 eingerichteten Beirates Bedacht zu nehmen.
+§ 8. (1) Ansuchen um Zuteilung von Förderungsmitteln für periodische Druckschriften sind innerhalb der ersten drei Monate eines jeden Kalenderjahres bei dem im § 9 genannten Beirat einzubringen. Einem solchen Ansuchen ist die im § 7 Abs. 2 (Anm.: richtig: § 7 Abs. 4) genannte Verpflichtungserklärung und ein vollständiges und überprüfbares Verzeichnis aller Kosten und Erträge anzuschließen, die der Druckschrift im letzten Kalenderjahr entstanden sind.
+(2) Die Verteilung der Förderungsmittel nach Maßgabe der Förderungswürdigkeit obliegt der nach dem KommAustria-Gesetz, Art. I BGBl. I Nr. 32/2001, eingerichteten Kommunikationsbehörde Austria (KommAustria); diese hat bei der Zuteilung auf die Vorschläge des gemäß § 9 eingerichteten Beirates Bedacht zu nehmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40042674","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 9","id":"NOR40048070","since":"2004-01-01","amended_by":"BGBl. I Nr. 136/2003"} -->
 
-§ 9. (1) Beim Bundeskanzleramt ist ein weiterer Beirat einzurichten.
+§ 9. (1) Bei der KommAustria ist ein Beirat einzurichten.
 Ihm gehören an:
 - 1. je ein Vertreter der im Hauptausschuß des Nationalrates vertretenen politischen Parteien;
 - 2. je ein Vertreter des Österreichischen Gewerkschaftsbundes und der für die journalistischen Mitarbeiter von Zeitschriften zuständigen Gewerkschaft;
@@ -109,15 +108,15 @@ Ihm gehören an:
 - 9. ein Wirtschaftstreuhänder.
 (2) Die Mitglieder gemäß Abs. 1 Z 1 werden dem Bundeskanzler von den dort genannten Parteien, die Mitglieder gemäß Abs. 1 Z 2 werden dem Bundeskanzler von den dort genannten Rechtsträgern vorgeschlagen. Das Mitglied gemäß Abs. 1 Z 3 wird dem Bundeskanzler von einer gemeinsamen Konferenz aller Institute für Publizistikwissenschaften an den österreichischen Universitäten vorgeschlagen, in der alle an diesen Instituten Habilitierten sowie je ein Assistentenvertreter und ein Vertreter der Studierenden der publizistischen Wissenschaften, der von der Österreichischen Hochschülerschaft bestellt wird, stimmberechtigt sind. Der im Abs. 1 Z 4 genannte Vertreter wird von der Österreichischen Rektorenkonferenz einvernehmlich mit der Akademie der Wissenschaften vorgeschlagen. Der im Abs. 1 Z 5 genannte Vertreter wird dem Bundeskanzler von einer gemeinsamen Konferenz der mit Fragen der Volksbildung befaßten Einrichtungen Österreichs vorgeschlagen. Der im Abs. 1 Z 6 genannte Vertreter ist dem Bundeskanzler von den gesetzlich anerkannten Kirchen und Religionsgesellschaften einvernehmlich vorzuschlagen. Die Mitglieder gemäß Abs. 1 Z 8 werden dem Bundeskanzler von den dort genannten Vereinigungen vorgeschlagen. Das Mitglied gemäß Abs. 1 Z 9 wird dem Bundeskanzler vom Präsidenten der Kammer der Wirtschaftstreuhänder vorgeschlagen.
 (3) Die gemäß Abs. 2 Vorschlagsberechtigten haben dem Bundeskanzler für jedes Mitglied ein Ersatzmitglied vorzuschlagen.
-(4) Die Mitglieder und Ersatzmitglieder des Beirates werden von der Bundesregierung für eine Funktionsperiode von drei Kalenderjahren bestellt. Sie üben ihre Funktion ehrenamtlich aus. In unmittelbarer Aufeinanderfolge darf ein Mitglied oder Ersatzmitglied dem Beirat nur während zwei Funktionsperioden angehören. Die Mitglieder und Ersatzmitglieder sind zur Verschwiegenheit über Tatsachen verpflichtet, die ihnen ausschließlich gemäß § 8 Abs. 1 bekannt werden.
-(5) Der Beirat ist erstmals vom Bundeskanzler einzuberufen. Der Bundeskanzler hat die Sitzung zu eröffnen und bis zur Wahl des Vorsitzenden den Vorsitz zu führen. Der Beirat hat aus dem Kreis seiner Mitglieder einen Vorsitzenden und einen Stellvertreter zu wählen. Im Fall der Verhinderung des Vorsitzenden hat der Stellvertreter den Vorsitz zu führen.
+(4) Die Mitglieder und Ersatzmitglieder des Beirates werden vom Bundeskanzler für eine Funktionsperiode von drei Kalenderjahren bestellt. Sie üben ihre Funktion ehrenamtlich aus. In unmittelbarer Aufeinanderfolge darf ein Mitglied oder Ersatzmitglied dem Beirat nur während zwei Funktionsperioden angehören. Die Mitglieder und Ersatzmitglieder sind zur Verschwiegenheit über Tatsachen verpflichtet, die ihnen ausschließlich gemäß § 8 Abs. 1 bekannt werden.
+(5) Der Beirat ist erstmals von der KommAustria einzuberufen. Ein Vertreter der KommAustria hat die Sitzung zu eröffnen und bis zur Wahl des Vorsitzenden den Vorsitz zu führen. Der Beirat hat aus dem Kreis seiner Mitglieder einen Vorsitzenden und einen Stellvertreter zu wählen. Im Fall der Verhinderung des Vorsitzenden hat der Stellvertreter den Vorsitz zu führen.
 (6) Der Beirat ist beschlußfähig, wenn mindestens die Hälfte der Mitglieder, darunter der Vorsitzende oder sein Stellvertreter, anwesend ist; er faßt seine Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen. Ist ein Mitglied verhindert, so wird es durch das für dieses Mitglied bestellte Ersatzmitglied vertreten.
 (7) Der Beirat hat sich eine Geschäftsordnung zu geben, deren Zustandekommen einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen bedarf.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12016988","since":"1998-01-31","amended_by":"BGBl. I Nr. 35/1998"} -->
+<!-- {"label":"§ 10","id":"NOR40048071","since":"2004-01-01","amended_by":"BGBl. I Nr. 136/2003"} -->
 
-§ 10. (1) Verlegern periodischer Druckschriften, deren Förderung unter Bedachtnahme auf ein Gutachten des Beirates (§ 9) von der Bundesregierung beschlossen wird, gebühren nach Maßgabe der im jährlichen Bundesfinanzgesetz hiefür vorgesehenen Mittel - unbeschadet der Abs. 4 und 5 - Förderungsbeträge. Die Förderung wird jeweils nur für ein Finanzjahr bewilligt.
+§ 10. (1) Verlegern periodischer Druckwerke, die unter Bedachtnahme auf ein Gutachten des gemäß § 9 eingerichteten Beirates als förderungswürdig erachtet werden, gebühren nach Maßgabe der im jährlichen Bundesfinanzgesetz hiefür vorgesehenen Mittel – unbeschadet der Abs. 4 und 5 – Förderungsbeträge. Die Förderung wird jeweils nur für ein Finanzjahr gewährt.
 (2) Die Förderung beträgt mindestens 4 vT, höchstens jedoch 4 vH der im Bundesfinanzgesetz hiefür vorgesehenen Mittel. Sie ist im Einzelfall unter Bedachtnahme auf ein Gutachten des Beirates unter Berücksichtigung des Umfanges, der Auflage, der Ausstattung und der wirtschaftlichen Lage einer periodischen Druckschrift festzusetzen, wobei auf die Erhaltung der Vielfalt und Vielzahl zu achten ist.
 (3) (Entfällt; BGBl. Nr. 357/1982, Art. I Z 10)
 (4) Sollte der Gesamtbetrag der nach Abs. 2 zu gewährenden Zuwendungen an die als förderungswürdig festgestellten Verleger die Höhe der vorgesehenen Mittel überschreiten, so sind die gemäß Abs. 2 zu gewährenden Förderungsbeträge anteilsmäßig zu kürzen.
@@ -125,12 +124,12 @@ Ihm gehören an:
 (6) § 4 Abs. 3 und § 5 sind sinngemäß anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12012946","since":"1989-06-01","amended_by":"BGBl. Nr. 245/1989"} -->
+<!-- {"label":"§ 11","id":"NOR40048072","since":"2004-01-01"} -->
 
-§ 11. Die Bundesregierung hat dem Hauptausschuß des Nationalrates jährlich, spätestens bis 31. März des folgenden Haushaltsjahres, die Gründe ihrer Beschlüsse vorzulegen.
+§ 11. Die KommAustria hat dem Bundeskanzler in einem schriftlichen Bericht die für die Förderungsvergabe maßgeblichen Gründe darzulegen. Der Bundeskanzler hat den Förderbericht dem Hauptausschuss des Nationalrates jährlich, spätestens bis 31. März des folgenden Haushaltsjahres, vorzulegen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40042676","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 12","id":"NOR40048073","since":"2004-01-01","amended_by":"BGBl. I Nr. 136/2003"} -->
 
 **ABSCHNITT III**
 § 12. (1) § 2 Abs. 3 gilt in den Jahren 1973 bis 1978 mit der Maßgabe, daß bis zu 50 vH der den Rechtsträgern gewährten Förderungsmittel für unbewegliches Vermögen aufgewendet werden dürfen, das der Unterbringung dieser Rechtsträger dient.
@@ -140,11 +139,16 @@ Ihm gehören an:
 (5) § 2 Abs. 2 letzter Satz und § 3 Abs. 2 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 treten mit 1. Jänner 2000 in Kraft.
 (6) § 12 Abs. 2 in der Fassung BGBl. I Nr. 129/2000 tritt mit 1. Jänner 2001 in Kraft.
 (7) § 2 Abs. 2 und § 12 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 treten mit 1. Jänner 2003 in Kraft.
+(8) Die Bestimmungen des § 7 Abs. 2a, § 8 Abs. 2, § 9 Abs. 1, 4 und 5, § 10 Abs. 1, § 11, § 12 und § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2003 treten mit 1. Jänner 2004 in Kraft.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12016409","since":"1998-01-01","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 13","id":"NOR40048074","since":"2004-01-01","amended_by":"BGBl. I Nr. 136/2003"} -->
 
-§ 13. Mit der Vollziehung dieses Bundesgesetzes und mit der Vertretung des Bundes als Träger von Privatrechten ist die Bundesregierung, hinsichtlich des § 5 der Bundesminister für Justiz betraut. Die Vorbereitung und Durchführung der Beschlüsse der Bundesregierung obliegt dem Bundeskanzler.
+§ 13. (1) Mit der Vollziehung von Abschnitt I und mit der Vertretung des Bundes als Träger von Privatrechten in Bezug auf Abschnitt I ist die Bundesregierung, hinsichtlich des § 5 der Bundesminister für Justiz betraut. Die Vorbereitung und Durchführung der Beschlüsse der Bundesregierung obliegt dem Bundeskanzler.
+(2) Mit der Vollziehung von Abschnitt II und mit der Vertretung des Bundes als Träger von Privatrechten in Bezug auf Abschnitt II ist der Bundeskanzler betraut.
+(3) Die administrative Unterstützung der KommAustria in Angelegenheiten dieses Bundesgesetzes obliegt der RTR-GmbH unter der Verantwortung des Geschäftsführers für den Fachbereich Rundfunk (§ 5 Abs. 1 in Verbindung mit Abs. 3 Z 3 KOG).
+(4) Der zum Zeitpunkt des In-Kraft-Tretens des Bundesgesetzes BGBl. I Nr. 136/2003 bestehende Beirat gilt bis zum Ablauf der Funktionsperiode der Mitglieder als nach § 9 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2003 eingerichtet.
+(5) Sofern in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird und nicht ausdrücklich auf eine bestimmte Fassung verwiesen wird, sind diese jeweils in ihrer geltenden Fassung anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160070","since":"1991-05-11"} -->
