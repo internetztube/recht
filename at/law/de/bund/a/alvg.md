@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitslosenversicherungsgesetz 1977
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40163658","since":"1999-07-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40163659","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2014"} -->
 
 **Artikel I**
 **Umfang der Versicherung**
@@ -196,7 +196,7 @@ verliert er für die Dauer der Weigerung, jedenfalls aber für die Dauer der auf
 § 13. Wenn die Arbeitslosigkeit die unmittelbare Folge eines durch Streik verursachten Betriebsstillstandes ist, gebührt während dessen Dauer kein Arbeitslosengeld; das gleiche gilt für den Fall einer Aussperrung in einem Betrieb, sofern sie als Abwehrmaßnahme gegen einen Teilstreik, eine passive Resistenz oder eine sonstige die Fortführung der Arbeiten in diesem Betrieb vereitelnde Kampfmaßnahmen erfolgt.
 
 ## Art. 2 § 14
-<!-- {"label":"Art. 2 § 14","id":"NOR40022439","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"Art. 2 § 14","id":"NOR40044051","since":"2002-07-01","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 **Anwartschaft**
 § 14. (1) Bei der erstmaligen Inanspruchnahme des Arbeitslosengeldes ist die Anwartschaft erfüllt, wenn der Arbeitslose in den letzten 24 Monaten vor Geltendmachung des Anspruches (Rahmenfrist) insgesamt 52 Wochen im Inland arbeitslosenversicherungspflichtig beschäftigt war. Handelt es sich jedoch um einen Arbeitslosen, der das Arbeitslosengeld vor Vollendung des 25. Lebensjahres beantragt, ist die Anwartschaft erfüllt, wenn
@@ -219,7 +219,7 @@ in beiden Fällen innerhalb von drei Monaten nach dem Ende der Beschäftigung od
 (7) Wird nach einem Bezug von Weiterbildungsgeld Arbeitslosengeld in Anspruch genommen, so gilt dies als weitere Inanspruchnahme im Sinne des Abs. 2.
 
 ## Art. 2 § 15
-<!-- {"label":"Art. 2 § 15","id":"NOR40022440","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"Art. 2 § 15","id":"NOR40031565","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
 
 § 15. (1) Die Rahmenfrist (§ 14 Abs. 1 bis 3) verlängert sich um höchstens drei Jahre um Zeiträume, in denen der Arbeitslose im Inland
 - 1. in einem arbeitslosenversicherungsfreien Dienstverhältnis gestanden ist;
@@ -331,7 +331,7 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 (5) Familienzuschläge für Ehegatten (Lebensgefährten) gebühren jedenfalls nur dann, wenn auch Familienzuschläge für minderjährige Kinder, Enkel, Stiefkinder, Wahl- oder Pflegekinder gebühren. Der Familienzuschlag für Ehegatten (Lebensgefährten) gebührt jedoch, wenn für das volljährige Kind, den Enkel, das Stiefkind, Wahl- oder Pflegekind eine Familienbeihilfe wegen Behinderung gebührt.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR40022445","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR40031567","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
 
 § 21. (1) Für die Festsetzung des Grundbetrages des Arbeitslosengeldes ist bei Geltendmachung bis 30. Juni das Entgelt des vorletzten Kalenderjahres aus den beim Hauptverband der Sozialversicherungsträger gespeicherten Jahresbeitragsgrundlagen aus arbeitslosenversicherungspflichtigem Entgelt, mangels solcher aus anderen für Zwecke der Sozialversicherung gespeicherten Jahresbeitragsgrundlagen heranzuziehen. Bei Geltendmachung nach dem 30. Juni ist das Entgelt des letzten Kalenderjahres heranzuziehen. Liegen die nach den vorstehenden Sätzen heranzuziehenden Jahresbeitragsgrundlagen nicht vor, so sind jeweils die letzten vorliegenden Jahresbeitragsgrundlagen eines vorhergehenden Jahres heranzuziehen. Durch Teilung des Entgelts der maßgeblichen Jahresbeitragsgrundlagen durch zwölf ergibt sich das monatliche Bruttoeinkommen. Zeiten, in denen der Arbeitslose infolge Erkrankung (Schwangerschaft) nicht das volle Entgelt oder wegen Beschäftigungslosigkeit kein Entgelt bezogen hat, sowie Zeiten des Bezuges einer Lehrlingsentschädigung, wenn es für den Arbeitslosen günstiger ist, bleiben bei der Heranziehung der Beitragsgrundlagen außer Betracht. In diesem Fall ist das Entgelt durch die Zahl der Versicherungstage zu teilen und mit 30 zu vervielfachen. Jahresbeitragsgrundlagen, die einen Zeitraum enthalten, in dem Karenz(urlaubs)geld oder Kinderbetreuungsgeld bezogen wurde, bleiben außer Betracht, wenn diese niedriger als die sonst heranzuziehenden Jahresbeitragsgrundlagen sind. Sind die heranzuziehenden Jahresbeitragsgrundlagen zum Zeitpunkt der Geltendmachung älter als vier Jahre, so sind diese mit den Aufwertungsfaktoren gemäß § 108 Abs. 4 ASVG der betreffenden Jahre aufzuwerten.
 (2) Liegen noch keine Jahresbeitragsgrundlagen vor, so ist für die Festsetzung des Grundbetrages des Arbeitslosengeldes das Entgelt der letzten sechs Kalendermonate vor der Geltendmachung des Arbeitslosengeldes heranzuziehen. Sonderzahlungen im Sinne der gesetzlichen Sozialversicherung (§ 49 ASVG) sind anteilsmäßig zu berücksichtigen. Durch Teilung des Entgelts der letzten sechs Kalendermonate durch sechs ergibt sich das monatliche Bruttoeinkommen. Abs. 1 fünfter und sechster Satz ist anzuwenden.
@@ -355,10 +355,11 @@ Der Familienzuschlag gebührt nicht, wenn den zuschlagsberechtigten Personen zug
 (4) Die Summe aus dem Nettoeinkommen und dem Leistungsanspruch im Kalendermonat darf den Höchstbetrag (§ 12 Abs. 3 lit. g) nicht übersteigen. Übersteigt die Summe aus dem Nettoeinkommen und dem nach der Anrechnung verbleibenden Leistungsanspruch im Kalendermonat den Höchstbetrag, so vermindert sich der Leistungsanspruch entsprechend.
 
 ## Art. 2 § 22
-<!-- {"label":"Art. 2 § 22","id":"NOR12107755","since":"1993-07-30","amended_by":"BGBl. Nr. 502/1993"} -->
+<!-- {"label":"Art. 2 § 22","id":"NOR40030000","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
 
-§ 22. (1) Arbeitslose, die eine Leistung aus einem der Versicherungsfälle des Alters aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 560/1978, oder dem Bauern-Sozialversicherungsgesetz bzw. dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978,, ein Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz, BGBl. Nr. 354/1981, oder einen Ruhegenuß aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen bzw. die Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters erfüllen, haben keinen Anspruch auf Arbeitslosengeld.
-(2) Das gleiche gilt für die Zeit eines laufenden Verfahrens auf Zuerkennung einer im Abs. 1 genannten Leistung. Wird ein derartiger Antrag rechtskräftig abgelehnt, ist eine allfällige gemäß § 23 Abs. 1 gewährte Leistung in Arbeitslosengeld bzw. Notstandshilfe umzuwandeln.
+Ausschluss bei Anspruch auf Alterspension
+§ 22. (1) Arbeitslose, die eine Leistung aus einem der Versicherungsfälle des Alters aus der Pensionsversicherung nach dem Allgemeinen Sozialversicherungsgesetz, dem Gewerblichen Sozialversicherungsgesetz, BGBl. Nr. 560/1978, dem Bauern-Sozialversicherungsgesetz oder dem Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger, BGBl. Nr. 624/1978, ein Sonderruhegeld nach dem Nachtschicht-Schwerarbeitsgesetz, BGBl. Nr. 354/1981, oder einen Ruhegenuss aus einem Dienstverhältnis zu einer öffentlich-rechtlichen Körperschaft beziehen oder die Anspruchsvoraussetzungen für eine Pension aus einem der Versicherungsfälle des Alters erfüllen, haben keinen Anspruch auf Arbeitslosengeld.
+(2) Das gleiche gilt für die Zeit eines laufenden Verfahrens auf Zuerkennung einer im Abs. 1 genannten Leistung. Wird ein derartiger Antrag rechtskräftig abgelehnt, ist eine allfällige gemäß § 23 Abs. 1 gewährte Leistung in Arbeitslosengeld oder Notstandshilfe umzuwandeln.
 
 ## Art. 2 § 23
 <!-- {"label":"Art. 2 § 23","id":"NOR40017945","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
@@ -398,12 +399,12 @@ beantragt haben, kann bis zur Entscheidung über ihren Antrag auf diese Leistung
 (8) Rückforderungen von Karenzgeld oder Teilzeitbeihilfe gemäß § 39 des Karenzgeldgesetzes (KGG), BGBl. I Nr. 47/1997, können auf die zu erbringenden Leistungen aus der Arbeitslosenversicherung bis zur Hälfte derselben aufgerechnet werden; sie vermindern den Anspruch auf die zu erbringenden Leistungen, auch wenn er gepfändet ist.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR40013501","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40030001","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
 
 Abschnitt 2
 Leistungen zur Beschäftigungsförderung
 Weiterbildungsgeld
-§ 26. (1) Personen, die eine Bildungskarenz gemäß § 11 oder eine Freistellung gegen Entfall des Arbeitsentgeltes gemäß § 12 des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, in Anspruch nehmen, und die Anwartschaft erfüllen, gebührt für diese Zeit ein Weiterbildungsgeld in der Höhe des Karenzgeldes gemäß § 7 KGG bei Erfüllung der nachstehenden Voraussetzungen:
+§ 26. (1) Personen, die eine Bildungskarenz gemäß § 11 oder eine Freistellung gegen Entfall des Arbeitsentgeltes gemäß § 12 des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, in Anspruch nehmen, und die Anwartschaft erfüllen, gebührt für diese Zeit ein Weiterbildungsgeld in der Höhe des Kinderbetreuungsgeldes gemäß § 3 Abs. 1 KBGG bei Erfüllung der nachstehenden Voraussetzungen:
 - 1. Bei einer Bildungskarenz gemäß § 11 AVRAG muß die Teilnahme an einer Weiterbildungsmaßnahme nachgewiesen werden.
 - 2. Bei einer Freistellung gegen Entfall des Arbeitsentgeltes gemäß § 12 AVRAG muß die Einstellung einer nicht nur geringfügig beschäftigten Ersatzarbeitskraft, die zuvor Arbeitslosengeld oder Notstandshilfe bezogen hat, nachgewiesen werden.
 (2) Zeiten, die für die Beurteilung der Anwartschaft auf Arbeitslosengeld oder Karenzgeld herangezogen wurden, können bei der Beurteilung der Anwartschaft nicht nochmals berücksichtigt werden.
@@ -415,7 +416,7 @@ Weiterbildungsgeld
 (8) Das Weiterbildungsgeld gilt als Ersatzleistung gemäß § 3 Abs. 1 Z 5 lit. a des Einkommensteuergesetzes 1988, BGBl. Nr. 400.
 
 ## Art. 2 § 26a
-<!-- {"label":"Art. 2 § 26a","id":"NOR40017946","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"Art. 2 § 26a","id":"NOR40030002","since":"2002-07-01"} -->
 
 § 26a. Personen, die das 45. Lebensjahr vollendet haben, gebührt ein Weiterbildungsgeld gemäß § 26 in der Höhe des Arbeitslosengeldes, mindestens jedoch in der Höhe des Karenzgeldes.
 
@@ -473,7 +474,7 @@ Sicherung der Ersatzzeiten in der Pensionsversicherung
 (2) Wurde die Notstandshilfe im Jahre 1992 für die Dauer von 39 Wochen zuerkannt und liegt das Höchstausmaß im Jahre 1993, so verlängert sich die Dauer ohne Antrag auf 52 Wochen.
 
 ## Art. 2 § 36
-<!-- {"label":"Art. 2 § 36","id":"NOR40030003","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2002"} -->
+<!-- {"label":"Art. 2 § 36","id":"NOR40030004","since":"2002-07-01","amended_by":"BGBl. I Nr. 68/2002"} -->
 
 § 36. (1) Der Bundesminister für Wirtschaft und Arbeit erlässt nach Anhörung der gesetzlichen Interessenvertretungen der Dienstgeber und der Dienstnehmer Richtlinien über das Ausmaß der Notstandshilfe. In diesen Richtlinien kann das Ausmaß insbesondere nach Familienstand, Sorgepflichten, Alter des Arbeitslosen und Dauer der Arbeitslosigkeit abgestuft werden. Die Notstandshilfe darf jedoch mit keinem höheren Betrag als dem des Arbeitslosengeldes festgesetzt werden und unbeschadet der Bestimmungen des Abs. 2 nicht unter 75 vH des Arbeitslosengeldes sinken.
 (2) In den nach Abs. 1 zu erlassenden Richtlinien sind auch die näheren Voraussetzungen im Sinne des § 33 Abs. 4 festzulegen, unter denen Notlage als gegeben anzusehen ist. Bei der Beurteilung der Notlage sind die gesamten wirtschaftlichen Verhältnisse des (der) Arbeitslosen selbst sowie des mit dem Arbeitslosen (der Arbeitslosen) im gemeinsamen Haushalt lebenden Ehepartners (des Lebensgefährten bzw. der Lebensgefährtin) zu berücksichtigen. Durch eine vorübergehende Abwesenheit (Kur-, Krankenhausaufenthalt, Arbeitsverrichtung an einem anderen Ort u. a.) wird der gemeinsame Haushalt nicht aufgelöst. Weiters sind unter Beachtung der vorstehenden Grundsätze Bestimmungen darüber zu treffen, inwieweit für den Fall, daß das der Beurteilung zugrundeliegende Einkommen nicht ausreicht, um die Befriedigung der notwendigen Lebensbedürfnisse des Arbeitslosen sicherzustellen, Notstandshilfe unter Anrechnung des Einkommens mit einem Teilbetrag gewährt werden kann. Bei der Anrechnung von Notstandshilfe auf Notstandshilfe ist sicherzustellen, daß die Anrechnung nicht wechselseitig erfolgt.
