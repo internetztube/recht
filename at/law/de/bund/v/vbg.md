@@ -1144,7 +1144,7 @@ Ausschreibung und Besetzung freier Planstellen für Vertragslehrer
 (3) Bei Vertragslehrern mit einer Gesamtverwendungsdauer im Lehrberuf an einer im §26 Abs.2 Z1 lit.b angeführten Einrichtung im Ausmaß von weniger als sieben Jahren können die Stunden der nicht gesicherten Verwendung vom Dienstgeber ohne Zustimmung des Dienstnehmers in Wegfall gebracht werden, wobei sich das Monatsentgelt entsprechend ändert.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40034673","since":"2002-09-01","amended_by":"BGBl. I Nr. 119/2002"} -->
+<!-- {"label":"§ 40","id":"NOR40060261","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Entlohnungsgruppen des Entlohnungsschemas I L
 § 40. (1) Das Entlohnungsschema I L umfasst die Entlohnungsgruppen l pa, l 1, l 2a 2, l 2a 1, l 2b 1 und l 3.
@@ -1169,11 +1169,10 @@ Personen, die je nach Verwendung die Befähigungsprüfung für Kindergärtnerinn
 aufweisen.
 (5) Die Nichterfüllung nachstehender gemäß Abs. 2 vorgeschriebener Voraussetzungen für die Einreihung in die Entlohnungsgruppen kann aus dienstlichen Gründen nachgesehen werden, wenn ein gleich geeigneter Bewerber, der allen Erfordernissen entspricht, nicht vorhanden ist:
 - 1. Zurücklegung einer Berufspraxis nach Abschluss der vorgeschriebenen Ausbildung gemäß § 202 Abs. 1 BDG 1979,
-- 2. Berufspraxis gemäß Anlage 1 Z 23.1 Abs. 2 BDG 1979,
-- 3. Berufspraxis gemäß Anlage 1 Z 23.1 Abs. 4 lit. b BDG 1979,
-- 4. Unterrichtspraktikum gemäß Anlage 1 Z 23.1 Abs. 6 BDG 1979,
-- 5. Berufspraxis gemäß Anlage 1 Z 23.5 lit. b BDG 1979,
-- 6. Berufspraxis gemäß Anlage 1 Z 24.1 Abs. 4 BDG 1979.
+- 2. Berufspraxis gemäß Anlage 1 Z 23.1 Abs. 2 und 3 BDG 1979,
+- 3. Berufspraxis gemäß Anlage 1 Z 23.1 Abs. 5 lit. b BDG 1979,
+- 4. Unterrichtspraktikum gemäß Anlage 1 Z 23.1 Abs. 7 BDG 1979,
+- 5. Berufspraxis gemäß Anlage 1 Z 24.1 Abs. 3 BDG 1979.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40047683","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -1304,11 +1303,11 @@ Vertretung
 (2) Abs. 1 gilt nicht für eine Vertretung gemäß § 42b Abs. 2 Z 1, wenn anzunehmen ist, daß der Anlaß für die Vertretung während der Hauptferien entfällt und ein Dienstverhältnis für eine andere Verwendung ab dem Beginn des anschließenden Unterrichtsjahres nicht vorgesehen ist.
 
 ## § 42e
-<!-- {"label":"§ 42e","id":"NOR12110787","since":"1996-01-01","amended_by":"BGBl. Nr. 522/1995"} -->
+<!-- {"label":"§ 42e","id":"NOR40060263","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 Gesamtverwendungsdauer im Entlohnungsschema II L für Lehrer in nicht
 gesicherter Verwendung
-§ 42e. (1) Die Zeiträume einer Verwendung als Vertragslehrer des Entlohnungsschemas II L an einer im § 26 Abs. 2 Z 1 lit. b angeführten Einrichtung oder mehrerer solcher Verwendungen beim selben Dienstgeber dürfen für einen Vertragslehrer insgesamt sieben Jahre nicht übersteigen.
+§ 42e. (1) Die Zeiträume einer Verwendung als Vertragslehrer des Entlohnungsschemas II L an einer im § 26 Abs. 2 Z 1 lit. b angeführten Einrichtung oder mehrerer solcher Verwendungen beim selben Dienstgeber dürfen für einen Vertragslehrer insgesamt sieben Jahre nicht übersteigen. Vorangegangene Zeiträume einer Verwendung als Vertragslehrer des Entlohnungsschemas I L oder in einem öffentlich-rechtlichen Dienstverhältnis an einer im § 26 Abs. 2 Z 1 lit. b angeführten Einrichtung oder mehrerer solcher Verwendungen sind für diesen Zeitraum anzurechnen.
 (2) Abs. 1 ist auf Vertragslehrer des Entlohnungsschemas II L im Sinne des § 42b Abs. 1 letzter Satz nicht anzuwenden.
 
 ## § 42f
@@ -1368,7 +1367,7 @@ l 2b 1 771,6
 l 3 729,6
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40047687","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 44a","id":"NOR40060268","since":"2004-09-01","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 **Dienstzulagen und Erzieherzulage der Vertragslehrer des Entlohnungsschemas II L**
 §44a. (1) Den nachstehend angeführten Gruppen von Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L gebührt für jede Jahreswochenstunde eine Dienstzulage:
@@ -1386,10 +1385,10 @@ In der Entlohnungsgruppe l 3 erhöht sich diese Dienstzulage bei den in Abs.1 Z1
 - 2. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 2 zu erfüllen, an Hauptschulen oder Sonderschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 33,3€ jährlich;
 - 3. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31.Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 3 zu erfüllen, an Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 60,9€ jährlich.
 - 4. (Anm.: aufgehoben durch BGBl.I Nr.119/2002)
-(5) Für jede Jahreswochenstunde gebührt eine Dienstzulage von 21,8€ jährlich:
+(5) Für jede Jahreswochenstunde gebührt eine Dienstzulage von 22,3Euro jährlich:
 - 1. Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die, ohne die im Abs.1 Z3 oder 4 angeführten Befähigungen aufzuweisen, in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden, und
 - 2. Religionslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die an Hauptschulen, Sonderschulen oder Polytechnischen Schulen verwendet werden;
-die Dienstzulage erhöht sich bei den an Polytechnischen Schulen verwendeten Vertragslehrern um 18,1€. Der erste Satz ist auf Vertragslehrer der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die die gemäß §43 Abs.2 auf Vertragslehrer der Entlohnungsgruppe l 2b 1 anzuwendenden Erfordernisse der Anlage 1 zum BDG1979 ausschließlich nach Z26.2 lit.b oder Z26.8 dieser Anlage erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 6,5€ und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 5,4€ beträgt; Abs.4 ist auf diese Lehrer nicht anzuwenden.
+die Dienstzulage erhöht sich bei den an Polytechnischen Schulen verwendeten Vertragslehrern um 18,5 Euro. Der erste Satz ist auf Vertragslehrer der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die die gemäß §43 Abs.2 auf Vertragslehrer der Entlohnungsgruppe l 2b 1 anzuwendenden Erfordernisse der Anlage 1 zum BDG1979 ausschließlich nach Z26.2 lit.b oder Z26.8 in der gemäß §248a BDG1979 anzuwendenden Fassung dieser Anlage erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 6,6Euro und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 5,5Euro beträgt; Abs.4 ist auf diese Lehrer nicht anzuwenden.
 (6) Vertragslehrern des Entlohnungsschemas II L an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt, wenn sie den Unterricht tatsächlich in beiden Sprachen zu erteilen haben, für die Dauer dieser Verwendung für jede Jahreswochenstunde eine Dienstzulage von 37,0€ jährlich.
 (7) Vertragslehrern des Entlohnungsschemas II L im Sinne des §16a Z3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr.101/1959, mit Zusatzausbildung in Slowenisch gebührt, wenn Abs.6 auf sie nicht anzuwenden ist, für jede Jahreswochenstunde eine Dienstzulage von 7,9€ jährlich.
 (8) Vertragslehrern des Entlohnungsschemas II L gebührt für die Dauer einer Verwendung als Klassenlehrer an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen eine Dienstzulage. Die Dienstzulage beträgt für jede Jahreswochenstunde der Verwendung als Klassenlehrer
