@@ -1169,7 +1169,7 @@ in den jeweiligen Fächern.
 (4) Gegen Entscheidungen gemäß Abs. 1 ist eine Berufung nicht zulässig.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40037494","since":"2003-04-01"} -->
+<!-- {"label":"§ 84","id":"NOR40043038","since":"2003-08-15","amended_by":"BGBl. I Nr. 66/2003"} -->
 
 **Gewerbliche Masseure**
 § 84. (1) Personen, die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes
@@ -1187,7 +1187,7 @@ sind berechtigt, bis zum Ablauf des 31. Dezember 2007 eine Aufschulung zum Heilm
 (4) Personen, die die kommissionelle Abschlussprüfung gemäß Abs. 3 Z 2 mit Erfolg abgelegt haben, ist ein Zeugnis, in dem jedenfalls die gesetzliche Grundlage für die Antrittsberechtigung, der Prüfungserfolg sowie die Berufsbezeichnung “Heilmasseur”/”Heilmasseurin” anzuführen sind, auszustellen.
 (5) Die Ausbildung und die kommissionelle Abschlussprüfung gemäß Abs. 3 dürfen zweimal wiederholt werden. Wird die zweite Wiederholungsprüfung nicht erfolgreich absolviert, ist die Absolvierung der verkürzten Ausbildung zum medizinischen Masseur gemäß § 26 und in weiterer Folge die Absolvierung des Aufschulungsmoduls zum Heilmasseur zulässig.
 (6) Ein Zeugnis gemäß Abs. 4 gilt als Qualifikationsnachweis gemäß § 36 Z 4.
-(7) Gewerbliche Masseure, deren qualifizierte Leistungserbringung durch Abrechnung mit den gesetzlichen Krankenversicherungsträgern zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes nachgewiesen ist, können auch ohne Aufschulung eine Tätigkeit als Heilmasseur ausüben.
+(7) Gewerbliche Masseure, deren qualifizierte Leistungserbringung durch direkte Abrechnung mit den gesetzlichen Krankenversicherungsträgern zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes nachgewiesen ist, können auch ohne Aufschulung eine Tätigkeit als Heilmasseur ausüben.
 
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40037495","since":"2003-04-01"} -->
@@ -1223,9 +1223,10 @@ festzulegen.
 § 88. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Sicherheit und Generationen betraut.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40037499","since":"2003-04-01"} -->
+<!-- {"label":"§ 89","id":"NOR40043039","since":"2003-08-15","amended_by":"BGBl. I Nr. 66/2003"} -->
 
 **In-Kraft-Treten**
 § 89. (1) Dieses Bundesgesetz, mit Ausnahme der §§ 11 Abs. 2, 41 Abs. 2 und 64 Abs. 3, tritt mit 1. März 2003, jedoch nicht vor dem vierten der Kundmachung folgenden Monatsersten, in Kraft.
 (2) §§ 11 Abs. 2, 41 Abs. 2 und 64 Abs. 3 treten mit In-Kraft-Treten des Abkommens zwischen der Europäischen Gemeinschaft einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, frühestens jedoch mit In-Kraft-Treten dieses Bundesgesetzes in Kraft.
 (3) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Sie treten frühestens mit In-Kraft-Treten dieses Bundesgesetzes in Kraft.
+(4) § 82a in der Fassung des Bundesgesetzes BGBl. I Nr. XXX/2003 (Anm.: richtig: BGBl. I Nr. 66/2003) tritt mit 1. April 2003 in Kraft.
