@@ -502,6 +502,16 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 | für das Jahr 1986 | 10,3 vH. |
 (3) Art. IV Abs. 3 der 7. Novelle zum Bauern-Sozialversicherungsgesetz, BGBl. Nr. 592/1983, wird aufgehoben.
 
+## Art. 6
+<!-- {"label":"Art. 6","id":"NOR40006436","since":"1987-01-01"} -->
+
+**Artikel VI**
+**Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 564/1986, zu BGBl. Nr. 559/1978)**
+(1) Abweichend von den Bestimmungen des § 108a des Allgemeinen Sozialversicherungsgesetzes beträgt für das Jahr 1987 die Aufwertungszahl (§ 108a des Allgemeinen Sozialversicherungsgesetzes) 1,041.
+(2) Abweichend von den Bestimmungen des § 47 des Gewerblichen Sozialversicherungsgesetzes beträgt für das Jahr 1987 die Aufwertungszahl (§ 47 des Gewerblichen Sozialversicherungsgesetzes) 1,041.
+(3) Abweichend von den Bestimmungen des § 45 des Bauern-Sozialversicherungsgesetzes beträgt für das Jahr 1987 die Aufwertungszahl (§ 45 des Bauern-Sozialversicherungsgesetzes) 1,041.
+
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR40006390","since":"1979-01-01"} -->
 
