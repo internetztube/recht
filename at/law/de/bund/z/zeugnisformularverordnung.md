@@ -20,14 +20,14 @@ language_status: "official"
 (2) Durch die Verordnung werden auf Grund besonderer Vorschriften in das Zeugnis aufzunehmende Vermerke (zB Überbeglaubigungen) nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12124816","since":"1993-04-01","amended_by":"BGBl. Nr. 272/1993"} -->
+<!-- {"label":"§ 2","id":"NOR12125895","since":"1995-05-06","amended_by":"BGBl. Nr. 303/1995"} -->
 
-§ 2. (1) Die Zeugnisformulare für Jahreszeugnisse, Lehrgangszeugnisse und Kurszeugnisse, Abschlußzeugnisse, Reifeprüfungszeugnisse, Reife- und Befähigungsprüfungszeugnisse (einschließlich der Zeugnisse für Vorprüfungen und Zusatzprüfungen zur Reifeprüfung bzw. zur Reife- und Befähigungsprüfung), Befähigungsprüfungszeugnisse und Abschlußprüfungszeugnisse sowie für Schulbesuchsbestätigungen sind entsprechend den folgenden Bestimmungen und den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 14 (Anm.: Anlagen nicht darstellbar) zu gestalten.
+§ 2. (1) Die Zeugnisformulare für Jahreszeugnisse, Lehrgangszeugnisse und Kurszeugnisse, Abschlußzeugnisse, Reifeprüfungszeugnisse, Diplomprüfungszeugnisse, Reife- und Befähigungsprüfungszeugnisse (einschließlich der Zeugnisse für Vorprüfungen und Zusatzprüfungen zur Reifeprüfung bzw. zur Reife- und Befähigungsprüfung), Befähigungsprüfungszeugnisse und Abschlußprüfungszeugnisse sowie für Schulbesuchsbestätigungen sind entsprechend den folgenden Bestimmungen und den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 14 zu gestalten (Anm.: Anlagen nicht darstellbar); Anlage 5 (Anm.: Anlage nicht darstellbar) findet auf Diplomprüfungszeugnisse mit der Maßgabe Anwendung, daß an die Stelle der Worte „Reifeprüfungszeugnis'' und „Reifeprüfung'' die Worte „Diplomprüfungszeugnis'' und „Diplomprüfung'' treten.
 (2) Insoweit Zeugnisse für bestimmte Schularten, Schulformen oder Fachrichtungen hergestellt werden, können jene Textstellen der Anlagen 2 bis 14 (Anm.: Anlagen nicht darstellbar) entfallen, die für die betreffende Schulart, Schulform bzw. Fachrichtung nicht in Betracht kommen.
 (3) In dem für die Bezeichnung der Schule und des Standortes vorgesehenen Raum ist bei Privatschulen mit Öffentlichkeitsrecht ein Hinweis auf die Verleihung dieses Rechtes aufzunehmen.
 (4) In dem für die Bezeichnung der Pflichtgegenstände, der Freigegenstände, der verbindlichen Übungen und der unverbindlichen Übungen vorgesehenen Raum sind die betreffenden Unterrichtsgegenstände bzw. Übungen in der Reihenfolge ihrer Nennung in dem in Betracht kommenden Lehrplan anzuführen. Ferner ist in diesem Zusammenhang die Teilnahme an etwaigen lehrplanmäßig vorgesehenen therapeutischen und funktionellen Übungen sowie an Pflicht- und Wahlseminaren zu vermerken.
 (5) Bei den lebenden Fremdsprachen ist die Bezeichnung der Fremdsprache sowie erforderlichenfalls der Vermerk „(Erste lebende Fremdsprache)'', „(Zweite lebende Fremdsprache)'' bzw. „(Dritte lebende Fremdsprache)'' anzuführen.
-(6) Die Beurteilung der Leistungen ist in Abschlußzeugnissen, Reifeprüfungszeugnissen, Reife- und Befähigungsprüfungszeugnissen, Befähigungsprüfungszeugnissen und Abschlußprüfungszeugnissen in Worten, in den übrigen Fällen in Ziffern zu schreiben. Wenn der Unterricht in Leistungsgruppen erfolgt, ist bei der Beurteilung die vom Schüler besuchte Leistungsgruppe anzugeben; an Berufsschulen ist ein diesbezüglicher Vermerk nur beim Besuch von Pflichtgegenständen mit erweitertem oder vertieftem Bildungsangebot aufzunehmen, sofern dieser Vermerk nicht wegen der besonderen Bezeichnung dieser Pflichtgegenstände entbehrlich ist. Die Beurteilung des Verhaltens in der Schule ist jedenfalls in Worten zu schreiben.
+(6) Die Beurteilung der Leistungen ist in Abschlußzeugnissen, Reifeprüfungszeugnissen, Diplomprüfungszeugnissen, Reife- und Befähigungsprüfungszeugnissen, Befähigungsprüfungszeugnissen und Abschlußprüfungszeugnissen in Worten, in den übrigen Fällen in Ziffern zu schreiben. Wenn der Unterricht in Leistungsgruppen erfolgt, ist bei der Beurteilung die vom Schüler besuchte Leistungsgruppe anzugeben; an Berufsschulen ist ein diesbezüglicher Vermerk nur beim Besuch von Pflichtgegenständen mit erweitertem oder vertieftem Bildungsangebot aufzunehmen, sofern dieser Vermerk nicht wegen der besonderen Bezeichnung dieser Pflichtgegenstände entbehrlich ist. Die Beurteilung des Verhaltens in der Schule ist jedenfalls in Worten zu schreiben.
 (7) Sofern ein Pflichtgegenstand oder ein Freigegenstand besucht wurde, jedoch nicht beurteilt werden konnte, ist statt der Beurteilung der Vermerk „nicht beurteilt'' aufzunehmen; trifft die Voraussetzung bei mehreren im Zeugnisformular nacheinander stehenden Pflichtgegenständen oder Freigegenständen zu, kann ein Vermerk für diese gemeinsam gesetzt werden.
 (8) Die in den §§ 3 bis 8 vorgesehenen Zeugnisvermerke sind unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür kein Platz zur Verfügung, können sie auch nach den Unterschriften gesetzt werden, sind jedoch ebenfalls mit Datum, Unterschriften und Rundsiegel zu fertigen. Vermerke können auf den Zeugnisformularen vorgedruckt werden, sind jedoch in diesem Falle bei Nichtzutreffen zu streichen.
 (9) Freie Stellen der Zeugnisformulare in dem für die Leistungsbeurteilung, für Teilnahmevermerke und sonstige Vermerke vorgesehenen Raum sind durchzustreichen.
@@ -277,15 +277,14 @@ Lehrberufe. . . . . . . . . . . . . . . . . . . . erreicht und
 damit die Berufsschulpflicht in diesen Lehrberufen erfüllt.''.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12124819","since":"1993-04-01","amended_by":"BGBl. Nr. 272/1993"} -->
+<!-- {"label":"§ 6","id":"NOR12125898","since":"1995-05-06","amended_by":"BGBl. Nr. 303/1995"} -->
 
-Reifeprüfungszeugnis, Reife- und
-Befähigungsprüfungszeugnis,
-Befähigungsprüfungszeugnis,
+Reifeprüfungszeugnis, Diplomprüfungszeugnis, Reife- und
+Befähigungsprüfungszeugnis, Befähigungsprüfungszeugnis,
 Abschlußprüfungszeugnis
 § 6. (1) Die Leistungen des Prüfungskandidaten bei einer allfälligen Vorprüfung zu einer Reifeprüfung oder einer Reife- und Befähigungsprüfung sind, mit Ausnahme der Vorprüfung in Form einer Fachbereichsarbeit an allgemeinbildenden höheren Schulen (Abs. 2), in einem Vorprüfungszeugnis (Anlagen 8 und 9) (Anm.: Anlagen nicht darstellbar) zu beurkunden. In das Vorprüfungszeugnis ist gegebenenfalls folgender Vermerk mit der erforderlichen Ergänzung aufzunehmen: „Er/Sie ist berechtigt, die Vorprüfung zur Reifeprüfung/Reife- und Befähigungsprüfung aus dem/den Prüfungsgebiet(en) ...... zum ...... Termin ...... zu wiederholen.''.
 (2) Über die Vorprüfung in Form einer Fachbereichsarbeit im Rahmen der Reifeprüfung an allgemeinbildenden höheren Schulen ist nur dann ein Vorprüfungszeugnis (Anlage 8) (Anm.: Anlage nicht darstellbar) auszustellen, wenn die Beurteilung der Fachbereichsarbeit auf „Nicht genügend'' lautet. In das Vorprüfungszeugnis ist ein Vermerk über die Form der Vorprüfung als Fachbereichsarbeit sowie über das durch die negativ abgeschlossene Fachbereichsarbeit behandelte Thema aufzunehmen.
-(3) In das Reifeprüfungszeugnis (Anlagen 5 und 5a) (Anm.: Anlagen nicht darstellbar), in das Reife- und Befähigungsprüfungszeugnis (Anlagen 6 und 7) (Anm.: Anlagen nicht darstellbar), in das Befähigungsprüfungszeugnis (Anlage 11) (Anm.: Anlage nicht darstellbar) und in das Abschlußprüfungszeugnis (Anlage 12) (Anm.: Anlage nicht darstellbar) sind folgende Vermerke mit der erforderlichen Ergänzung aufzunehmen:
+(3) In das Reifeprüfungszeugnis bzw. das Diplomprüfungszeugnis (Anlagen 5 und 5a) (Anm.: Anlagen nicht darstellbar), in das Reife- und Befähigungsprüfungszeugnis (Anlagen 6 und 7) (Anm.: Anlagen nicht darstellbar), in das Befähigungsprüfungszeugnis (Anlage 11) (Anm.: Anlage nicht darstellbar) und in das Abschlußprüfungszeugnis (Anlage 12) (Anm.: Anlage nicht darstellbar) sind folgende Vermerke mit der erforderlichen Ergänzung aufzunehmen:
 - 1. für den Fall, daß Vorprüfungen abgelegt wurden, der Vermerk über die Ablegung (allenfalls mit dem Hinweis auf die Form der Vorprüfung als Fachbereichsarbeit sowie das durch die Fachbereichsarbeit behandelte Thema) und die Beurteilung der Vorprüfung; dies gilt nicht, wenn eine Vorprüfung in Form einer Fachbereichsarbeit an allgemeinbildenden höheren Schulen negativ beurteilt und die Reifeprüfung mit geänderter Prüfungsform fortgesetzt wurde;
 - 2. der Vermerk über einen etwaigen Entfall von Prüfungsgebieten;
 - 3. bei der Ablegung einer Schwerpunktprüfung den Pflichtgegenstand/die Pflichtgegenstände, in dem/denen die Schwerpunktprüfung abgelegt wurde;
@@ -293,17 +292,13 @@ Abschlußprüfungszeugnis
 „Er/Sie hat in der/im ..... Klasse/Jahrgang den Freigegenstand
 ......... im Gesamtausmaß von ... Wochenstunden erfolgreich
 besucht.'';
-5. Vermerke über allfällige Berechtigungen neben der Berechtigung
-zum Besuch von Universitäten und Hochschulen künstlerischer
-Richtung (z.B. über die Berechtigung zur Führung der
-Standesbezeichnung „Ingenieur'');
-6. wenn die Beurteilung in einem oder mehreren Prüfungsgebieten auf
-„Nicht genügend'' lautet:
+- 5. Vermerke über allfällige Berechtigungen neben der Berechtigung zum Besuch von Universitäten und Hochschulen künstlerischer Richtung (z.B. über die Berechtigung zur Führung der Standesbezeichnung „Ingenieur'');
+- 6. wenn die Beurteilung in einem oder mehreren Prüfungsgebieten auf „Nicht genügend'' lautet:
 „Er/Sie ist gemäß § 40 Abs. 2/Abs. 4 des
-Schulunterrichtsgesetzes berechtigt, zum ...... Termin ......
-zur Wiederholung der Reifeprüfung/Reife- und
+Schulunterrichtsgesetzes berechtigt, zum ... Termin ... zur
+Wiederholung der Reifeprüfung/Diplomprüfung/Reife- und
 Befähigungsprüfung/Befähigungsprüfung/Abschlußprüfung aus
-dem/den Prüfungsgebiet(en) ......... anzutreten.''.
+dem/den Prüfungsgebiet(en) ... anzutreten.''.
 (4) Bei erfolgreicher Ablegung der Reifeprüfung in den allgemeinbildenden höheren Schulen oder der Reife- und Befähigungsprüfung ist das Reifeprüfungszeugnis oder das Reife- und Befähigungsprüfungszeugnis mit dem Jahreszeugnis über die letzte Schulstufe zu verbinden. Bei erfolgreicher Ablegung der Befähigungsprüfung oder der Reife- und Befähigungsprüfung am Kolleg für Erzieher ist das Befähigungsprüfungszeugnis oder das Reife- und Befähigungsprüfungszeugnis mit dem Semesterzeugnis über das letzte Semester zu verbinden.
 (5) An den berufsbildenden mittleren und höheren Schulen, den Bildungsanstalten für Kindergartenpädagogik und den Bildungsanstalten für Erzieher sowie an den Werkschulheimen und am Realgymnasium mit zusätzlicher Ausbildung in Metallurgie am Bundesrealgymnasium in Reutte ist in die Zeugnisse (Abs. 1 bis 4) die Angabe des Lehrplanes aufzunehmen, nach dem unterrichtet worden ist. Hiebei ist die diesbezügliche Nummer des Bundesgesetzblattes zu zitieren und die Stundentafel wiederzugeben.
 
@@ -346,12 +341,13 @@ Sonderbestimmungen
 - 3. im Falle des § 33 Abs. 3 der Verordnung über die Abschlußprüfung in den gewerblichen, technischen und kunstgewerblichen Fachschulen, BGBl. Nr. 271/1993, hinsichtlich der Abschlußprüfung in gewerblichen, technischen und kunstgewerblichen Fachschulen bis 31. August 1994.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12124823","since":"1993-04-28","amended_by":"BGBl. Nr. 272/1993"} -->
+<!-- {"label":"§ 12","id":"NOR12125900","since":"1995-05-06","amended_by":"BGBl. Nr. 303/1995"} -->
 
 Inkrafttreten
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Unterricht und Kunst, BGBl. Nr. 292/1975, in der Fassung der Verordnungen BGBl. Nr. 236/1978, 235/1982 und 239/1984 außer Kraft.
 (3) § 2 Abs. 6, die Überschrift des § 3, § 3 Abs. 1 und 7, § 6 samt Überschrift, § 7 samt Überschrift, § 10 Abs. 2, § 11 samt Überschrift und die Anlagen 2, 4, 5a, 6, 7, 8, 11 (Anm.: wurde mit BGBl. Nr. 272/1993 nicht novelliert) und 13 dieser Verordnung jeweils in der Fassung der Verordnung BGBl. Nr. 272/1993 treten mit 1. April 1993 in Kraft.
+(4) § 3 Abs. 1 Z 4a und Abs. 8, § 5 Abs. 2 Z 2, § 6 Abs. 4 und 5 dieser Verordnung sowie die Anlagen 2, 5, 5a, 6, 7 und 11 dieser Verordnung jeweils in der Fassung der Verordnung BGBl. Nr. 303/1995 treten mit 1. Juni 1995 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
