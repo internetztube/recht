@@ -68,7 +68,7 @@ Artikel 8. Die deutsche Sprache ist, unbeschadet der den sprachlichen Minderheit
 Artikel 9. Die allgemein anerkannten Regeln des Völkerrechtes gelten als Bestandteile des Bundesrechtes.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR12005929","since":"1961-01-01","amended_by":"BGBl. Nr. 148/1960"} -->
+<!-- {"label":"Art. 10","id":"NOR12006973","since":"1969-01-22","amended_by":"BGBl. Nr. 27/1969"} -->
 
 Artikel 10. (1) Bundessache ist die Gesetzgebung und die Vollziehung in folgenden Angelegenheiten:
 - 1. Bundesverfassung, insbesondere Wahlen zum Nationalrat, Volksabstimmungen auf Grund der Bundesverfassung;
@@ -79,7 +79,7 @@ Abschiebung, Abschaffung, Ausweisung und Auslieferung sowie Durchlieferung;
 - 4. Bundesfinanzen, insbesondere öffentliche Abgaben, die ausschließlich oder teilweise für den Bund einzuheben sind;
 Monopolwesen;
 - 5. Geld-, Kredit-, Börse- und Bankwesen; Maß- und Gewichts-, Normen- und Punzierungswesen;
-- 6. Zivilrechtswesen einschließlich des wirtschaftlichen Assoziationswesens; Strafrechtswesen mit Ausschluß des Verwaltungsstrafrechtes und Verwaltungsstrafverfahrens in Angelegenheiten, die in den selbständigen Wirkungsbereich der Länder fallen; Justizpflege; Einrichtungen zum Schutz der Gesellschaft gegen verbrecherische, verwahrloste oder sonst gefährliche Personen, wie Zwangsarbeits- und ähnliche Anstalten; Verwaltungsgerichtsbarkeit;
+- 6. Zivilrechtswesen einschließlich des wirtschaftlichen Assoziationswesens, jedoch mit Ausschluß von Regelungen, die den Grundstücksverkehr für Ausländer verwaltungsbehördlichen Beschränkungen unterwerfen; Strafrechtswesen mit Ausschluß des Verwaltungsstrafrechtes und Verwaltungsstrafverfahrens in Angelegenheiten, die in den selbständigen Wirkungsbereich der Länder fallen; Justizpflege; Einrichtungen zum Schutz der Gesellschaft gegen verbrecherische, verwahrloste oder sonst gefährliche Personen, wie Zwangsarbeits- und ähnliche Anstalten; Verwaltungsgerichtsbarkeit;
 Urheberrecht; Pressewesen; Enteignung zu Zwecken der Assanierung, sonstige Enteignung, soweit sie nicht Angelegenheiten betrifft, die in den selbständigen Wirkungsbereich der Länder fallen;
 Angelegenheiten der Notare, der Rechtsanwälte und verwandter Berufe;
 - 7. Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, ausgenommen die örtliche Sicherheitspolizei; Vereins- und Versammlungsrecht; Personenstandsangelegenheiten einschließlich des Matrikenwesens und der Namensänderung; Fremdenpolizei und Meldewesen; Waffen-, Munitions- und Sprengmittelwesen, Schießwesen;
