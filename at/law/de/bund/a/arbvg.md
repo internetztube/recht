@@ -81,12 +81,13 @@ language_status: "official"
 § 7. Für Arbeitsverhältnisse zu juristischen Personen öffentlichen Rechts, die den Vorschriften dieses Hauptstückes unterliegen, sind diese selbst kollektivvertragsfähig, soweit sie nicht für Arbeitsverhältnisse bestimmter Betriebs- oder Verwaltungsbereiche einer anderen kollektivvertragsfähigen Körperschaft angehören.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12096976","since":"1993-07-01","amended_by":"BGBl. Nr. 460/1993"} -->
+<!-- {"label":"§ 8","id":"NOR12113076","since":"1997-07-01","amended_by":"BGBl. I Nr. 63/1997"} -->
 
-Kollektivvertragsangehörigkeit
+**Kollektivvertragsangehörigkeit**
 § 8. Kollektivvertragsangehörig sind, sofern der Kollektivvertrag nicht anderes bestimmt, innerhalb seines räumlichen, fachlichen und persönlichen Geltungsbereiches
 - 1. die Arbeitgeber und die Arbeitnehmer, die zur Zeit des Abschlusses des Kollektivvertrages Mitglieder der am Kollektivvertrag beteiligten Parteien waren oder später werden;
-- 2. die Arbeitgeber, auf die der Betrieb oder ein Teil des Betriebes eines der in Z 1 bezeichneten Arbeitgeber übergeht.
+- 2. die Arbeitgeber, auf die der Betrieb oder ein Teil des Betriebes eines der in Z 1 bezeichneten Arbeitgeber übergeht;
+- 3. die Arbeitgeber, die im Rahmen eines verbundenen Gewerbes fachübergreifende Leistungen erbringen, hinsichtlich der Kollektivverträge in den ausgeübten Wirtschaftsbereichen, in denen keine Kollektivvertragsangehörigkeit nach Z 1 oder 2 besteht.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12096977","since":"1974-07-01"} -->
