@@ -650,10 +650,10 @@ Im Flurbereinigungsverfahren sind die Bestimmungen für die Zusammenlegung mit n
 (5) Ist der Obmann verhindert, sind seine Geschäfte vom Obmannstellvertreter zu führen. Für die Wahl des Obmannstellvertreters sind die Bestimmungen der Abs. 1 und 2 sinngemäß anzuwenden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG12004556","since":"1970-10-22"} -->
+<!-- {"label":"§ 52","id":"LBG40009662","since":"1993-01-01","amended_by":"LGBl. Nr. 11/1993"} -->
 
 **§ 52**
-(1) Als Obmann oder als Mitglied des Verwaltungsausschusses ist nur wählbar, wer zum Gemeinderat einer burgenländischen Gemeinde wählbar ist. Die durchgeführte Wahl ist der Agrarbehörde anzuzeigen.
+(1) Als Obmann oder als Mitglied des Verwaltungsausschusses ist nur wählbar, wer keine gerichtlichen Verurteilungen aufwiest, die einen Wahlausschließungsgrund im Sinne des § 18 Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, darstellen würden. Die durchgeführte Wahl ist der Agrarbehörde anzuzeigen.
 (2) Der Obmann oder ein Mitglied des Verwaltungsausschusses ist von der Agrarbehörde mit Bescheid abzuberufen, wenn ein Umstand bekannt wird, der seine Wählbarkeit ursprünglich ausgeschlossen hätte, oder wenn ein solcher Umstand nach erfolgter Wahl eintritt.
 
 ## § 53
