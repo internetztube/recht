@@ -412,11 +412,11 @@ Artikel 40. (1) Die Beschlüsse der Bundesversammlung werden von ihrem Vorsitzen
 (2) Die Beschlüsse der Bundesversammlung über eine Kriegserklärung sind vom Bundeskanzler amtlich kundzumachen.
 
 ## Art. 41
-<!-- {"label":"Art. 41","id":"NOR12012615","since":"1988-07-01","amended_by":"BGBl. Nr. 341/1988"} -->
+<!-- {"label":"Art. 41","id":"NOR12012625","since":"1989-07-01","amended_by":"BGBl. Nr. 685/1988"} -->
 
 D. Der Weg der Bundesgesetzgebung.
 Artikel 41. (1) Gesetzesvorschläge gelangen an den Nationalrat als Anträge seiner Mitglieder oder des Bundesrates sowie als Vorlagen der Bundesregierung.
-(2) Jeder von 100 000 Stimmberechtigten oder von je einem Sechstel der Stimmberechtigten dreier Länder gestellte Antrag (Volksbegehren) ist von der Hauptwahlbehörde dem Nationalrat zur Behandlung vorzulegen. Das Volksbegehren muß in Form eines Gesetzentwurfes gestellt werden.
+(2) Jeder von 100 000 Stimmberechtigten oder von je einem Sechstel der Stimmberechtigten dreier Länder gestellte Antrag (Volksbegehren) ist von der Hauptwahlbehörde dem Nationalrat zur Behandlung vorzulegen. Das Volksbegehren muß eine durch Bundesgesetz zu regelnde Angelegenheit betreffen und kann in Form eines Gesetzesantrages gestellt werden.
 
 ## Art. 42
 <!-- {"label":"Art. 42","id":"NOR12011519","since":"1987-01-01","amended_by":"BGBl. Nr. 212/1986"} -->
@@ -483,6 +483,13 @@ Art. 49a. (1) Der Bundeskanzler ist gemeinsam mit den zuständigen Bundesministe
 - 5. die Bezeichnungen der Artikel, Paragraphen, Absätze und dergleichen bei Ausfall oder Einbau einzelner Bestimmungen entsprechend geändert und hiebei auch Bezugnahmen darauf innerhalb des Textes der Rechtsvorschrift entsprechend richtiggestellt werden;
 - 6. Übergangsbestimmungen sowie noch anzuwendende frühere Fassungen des betreffenden Bundesgesetzes unter Angabe ihres Geltungsbereiches zusammengefaßt und gleichzeitig mit der Wiederverlautbarung gesondert kundgemacht werden.
 (3) Von dem der Herausgabe der Wiederverlautbarung folgenden Tag an sind alle Gerichte und Verwaltungsbehörden für die danach verwirklichten Tatbestände an den wiederverlautbarten Text des Bundesgesetzes gebunden.
+
+## Art. 49b
+<!-- {"label":"Art. 49b","id":"NOR12012626","since":"1989-07-01","amended_by":"BGBl. Nr. 685/1988"} -->
+
+Artikel49b. (1) Eine Volksbefragung über eine Angelegenheit von grundsätzlicher und gesamtösterreichischer Bedeutung, zu deren Regelung der Bundesgesetzgeber zuständig ist, hat stattzufinden, sofern der Nationalrat dies auf Grund eines Antrages seiner Mitglieder oder der Bundesregierung nach Vorberatung im Hauptausschuß beschließt. Wahlen sowie Angelegenheiten, über die ein Gericht oder eine Verwaltungsbehörde zu entscheiden hat, können nicht Gegenstand einer Volksbefragung sein.
+(2) Ein Antrag gemäß Abs.1 hat einen Vorschlag für die der Volksbefragung zugrunde zu legende Fragestellung zu enthalten. Diese hat entweder aus einer mit „ja“ oder „nein“ zu beantwortenden Frage oder aus zwei alternativen Lösungsvorschlägen zu bestehen.
+(3) Volksbefragungen sind unter sinngemäßer Anwendung von Art.45 und 46 durchzuführen. Die Hauptwahlbehörde hat das Ergebnis einer Volksbefragung dem Nationalrat sowie der Bundesregierung vorzulegen.
 
 ## Art. 50
 <!-- {"label":"Art. 50","id":"NOR12012627","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
@@ -1318,7 +1325,7 @@ Artikel 140a. (1) Der Verfassungsgerichtshof erkennt über die Rechtswidrigkeit 
 (2) Stellt der Verfassungsgerichtshof die Gesetz- oder Verfassungswidrigkeit eines Staatsvertrages fest, der durch Erlassung von Gesetzen oder Verordnungen zu erfüllen ist, so erlischt die Wirksamkeit des Genehmigungsbeschlusses oder der Anordnung, den Staatsvertrag durch Verordnung zu erfüllen.
 
 ## Art. 141
-<!-- {"label":"Art. 141","id":"NOR12012648","since":"1989-01-01","amended_by":"BGBl. Nr. 685/1988"} -->
+<!-- {"label":"Art. 141","id":"NOR12012649","since":"1989-07-01","amended_by":"BGBl. Nr. 685/1988"} -->
 
 Artikel 141. (1) Der Verfassungsgerichtshof erkennt
 - a) über Anfechtungen der Wahl des Bundespräsidenten, von Wahlen zu den allgemeinen Vertretungskörpern und zu den gesetzgebenden Organen (Vertretungskörpern) der gesetzlichen beruflichen Vertretungen;
