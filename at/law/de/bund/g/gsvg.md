@@ -3981,6 +3981,12 @@ ab dem 1. Jänner 2000 in der Kranken- und Pensionsversicherung nach diesem Bund
   - b) die Hinterbliebenenversorgungsgenuß-Zuschußleistung zum 31. Dezember 1999, die aus Leistungsteilen für Beitragsgrundlagen unter der jeweils geltenden Höchstbeitragsgrundlage entstanden ist, nicht um mehr als 175 S monatlich höher ist als bei Neuberechnung dieser Leistung unter Anwendung des am 1. Jänner 1999 geltenden Leistungsrechtes.
 Leistungsteile für Beitragsgrundlagen über der jeweils geltenden Höchstbeitragsgrundlage sind der Bemessung des besonderen Steigerungsbetrages nicht zugrunde zu legen, wenn sich dieser dadurch um mehr als 100 S monatlich erhöhen würde.
 
+## § 282
+<!-- {"label":"§ 282","id":"NOR12117789","since":"1999-08-20","amended_by":"BGBl. I Nr. 179/1999"} -->
+
+**Schlußbestimmung zu Art. 7 des Bundesgesetzes BGBl. I Nr. 179/1999**
+§ 282. Die §§ 131b Abs. 2 Z 4, Abs. 7 und Abs. 9 bis 12 sowie 143 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/1999 treten mit 1. Jänner 2000 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
