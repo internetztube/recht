@@ -70,11 +70,11 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 - 8. Ersatz der Bestattungskosten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12096396","since":"1991-01-01","amended_by":"BGBl. Nr. 741/1990"} -->
+<!-- {"label":"§ 3","id":"NOR12112668","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
 **Ersatz des Verdienst- oder Unterhaltsentganges**
 § 3. (1) Hilfe nach § 2 Z 1 ist monatlich jeweils in Höhe des Betrages zu erbringen, der dem Beschädigten durch die erlittene Körperverletzung oder Gesundheitsschädigung (§ 1 Abs. 4) als Verdienst oder den Hinterbliebenen durch den Tod des Unterhaltspflichtigen als Unterhalt entgangen ist oder künftighin entgeht. Sie darf jedoch zusammen mit dem Einkommen nach Abs. 2 den Betrag von monatlich 23 411 S nicht überschreiten. Diese Grenze erhöht sich auf 33 533 S, sofern der Anspruchsberechtigte seinen Ehegatten überwiegend erhält. Die Grenze erhöht sich weiters um 2 457 S für jedes Kind (§ 1 Abs. 6). Für Witwen (Witwer) bildet der Betrag von 23 411 S die Einkommensgrenze. Die Grenze beträgt für Waisen bis zur Vollendung des 24. Lebensjahres 8 740 S, falls beide Elternteile verstorben sind 13 133 S und nach Vollendung des 24. Lebensjahres 15 527 S, falls beide Elternteile verstorben sind 23 411 S. Diese Beträge sind ab 1. Jänner 1992 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres mit dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. Die vervielfachten Beträge sind auf volle Schillinge zu runden. Übersteigt die Hilfe nach § 2 Z 1 zusammen mit dem Einkommen nach Abs. 2 die Einkommensgrenze, so ist der Ersatz des Verdienst- oder Unterhaltsentganges um den die Einkommensgrenze übersteigenden Betrag zu kürzen.
-(2) Als Einkommen gelten alle tatsächlich erzielten und erzielbaren Einkünfte in Geld oder Güterform einschließlich allfälliger Erträgnisse vom Vermögen, soweit sie ohne Schmälerung der Substanz erzielt werden können, sowie allfälliger Unterhaltsleistungen, soweit sie auf einer Verpflichtung beruhen. Außer Betracht bleiben bei der Feststellung des Einkommens Familienbeihilfen nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, Leistungen der Sozialhilfe und der freien Wohlfahrtspflege sowie Einkünfte, die wegen des besonderen körperlichen Zustandes gewährt werden (Hilflosenzuschuß, Pflegezulage, Blindenzulage und gleichartige Leistungen). Auf einer Verpflichtung beruhende Unterhaltsleistungen sind nicht anzurechnen, soweit sie nur wegen der Handlung im Sinne des § 1 Abs. 2 gewährt werden.
+(2) Als Einkommen gelten alle tatsächlich erzielten und erzielbaren Einkünfte in Geld oder Güterform einschließlich allfälliger Erträgnisse vom Vermögen, soweit sie ohne Schmälerung der Substanz erzielt werden können, sowie allfälliger Unterhaltsleistungen, soweit sie auf einer Verpflichtung beruhen. Außer Betracht bleiben bei der Feststellung des Einkommens Familienbeihilfen nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, Leistungen der Sozialhilfe und der freien Wohlfahrtspflege sowie Einkünfte, die wegen des besonderen körperlichen Zustandes gewährt werden (Pflegegeld, Pflegezulage, Blindenzulage und gleichartige Leistungen). Auf einer Verpflichtung beruhende Unterhaltsleistungen sind nicht anzurechnen, soweit sie nur wegen der Handlung im Sinne des § 1 Abs. 2 gewährt werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12096397","since":"1972-09-01"} -->
@@ -151,15 +151,16 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 § 9a. Reisekosten, die einem Hilfeleistungsempfänger (Hilfeleistungswerber) dadurch erwachsen, daß er einer Vorladung durch eine zur Durchführung dieses Bundesgesetzes berufene Stelle Folge leistet oder die ihm nach § 5 Abs. 4 entstehen, sind nach Maßgabe des § 49 des Kriegsopferversorgungsgesetzes 1957 zu ersetzen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12109809","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
+<!-- {"label":"§ 10","id":"NOR12112669","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
 
-**Beginn und Ende der Hilfeleistungen, Rückersatz**
-§ 10. (1) Leistungen nach § 2 Z. 1 und 7 dürfen nur von dem Monat an erbracht werden, in dem die Voraussetzungen hiefür erfüllt sind, sofern das Ansuchen binnen sechs Monaten nach der Körperverletzung oder Gesundheitsschädigung (§ 1 Abs. 2) bzw. nach dem Tod des Beschädigten (§ 1 Abs. 5) gestellt wird. Für die Leistungen nach § 2 Z. 2 bis 6 und Z. 8 beträgt diese Frist zwei Jahre. Wird ein Ansuchen erst nach Ablauf der jeweils vorgesehenen Frist gestellt, so sind die Leistungen nach § 2 Z. 1 bis 7 von dem Monat an zu erbringen, in dem um diese angesucht wird.
+**Beginn und Ende der Hilfeleistungen, Rückersatz und Ruhen**
+§ 10. (1) Leistungen nach § 2 Z. 1 und 7 dürfen nur von dem Monat an erbracht werden, in dem die Voraussetzungen hiefür erfüllt sind, sofern das Ansuchen binnen sechs Monaten nach der Körperverletzung oder Gesundheitsschädigung (§ 1 Abs. 2) bzw. nach dem Tod des Beschädigten (§ 1 Abs. 5) gestellt wird. Für die Leistungen nach § 2 Z. 2 bis 6 und Z. 8 beträgt diese Frist zwei Jahre. Wird ein Ansuchen erst nach Ablauf der jeweils vorgesehenen Frist gestellt, so sind die Leistungen nach § 2 Z 1 bis 7 mit Beginn des auf das Ansuchen folgenden Monates zu erbringen.
 (2) Die Hilfeleistung endet, wenn sich die für die Hilfeleistung maßgebenden Umstände ändern, nachträglich ein Ausschließungsgrund (§ 8) eintritt oder nachträglich hervorkommt, daß die Voraussetzungen für eine Hilfeleistung nicht gegeben sind.
 (3) Hilfeleistungen sind nur zu erbringen, wenn sich der Empfänger vorher verpflichtet,
 - 1. jede für den Bezug der Leistung maßgebende Änderung unverzüglich dem zuständigen Bundesamt für Soziales und Behindertenwesen zu melden und
 - 2. unberechtigt empfangene Hilfeleistungen zu ersetzen, falls er den Bezug oder Fortbezug der Leistung vorsätzlich oder grob fahrlässig durch unwahre Angaben, Verschweigung maßgebender Tatsachen oder Verletzung der Meldepflicht nach Z. 1 herbeigeführt hat, dies vorbehaltlich sonstiger bürgerlich-rechtlicher Ansprüche des Bundes.
 (4) Auf die Rückforderung entgegen den Abs. 2 und 3 zu Unrecht bezogener Beträge kann das Bundesamt für Soziales und Behindertenwesen bei Vorliegen berücksichtigungswerter Umstände, besonders in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Empfängers oder wenn das Verfahren zur Schadloshaltung des Bundes mit Kosten oder Weiterungen verbunden wäre, die in keinem Verhältnis zum Schadensbetrage stünden, verzichten. Eine Vereinbarung über die Erstattung in Teilbeträgen ist zulässig; Stundungszinsen sind nicht vorzuschreiben.
+(5) Hilfe nach § 2 Z 7 ruht während einer mit voller Verpflegung verbundenen Heilbehandlung ab dem Tag, der auf den Beginn der Heilbehandlung folgt.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12096406","since":"1972-09-01"} -->
@@ -185,6 +186,12 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 
 **Härteausgleich**
 § 14a. Sofern sich aus den Vorschriften dieses Bundesgesetzes besondere Härten ergeben, kann der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen gleichartige Leistungen als Ausgleich gewähren. Ein Anspruch auf einen solchen Ausgleich besteht weder nach dem Gesetz noch auf Grund der Auslobung.
+
+## § 15b
+<!-- {"label":"§ 15b","id":"NOR12112670","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+**Übergangsrecht**
+§ 15b. § 10 Abs. 1 letzter Satz in der bis zum 31. Dezember 1997 geltenden Fassung ist auf Verfahren weiter anzuwenden, in denen das Ansuchen vor dem 1. Jänner 1998 gestellt wurde und über die Hilfeleistungen noch nicht entschieden wurde.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12112671","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
