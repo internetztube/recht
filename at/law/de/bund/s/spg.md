@@ -102,11 +102,13 @@ Bundespolizeidirektionen
 (2) In Angelegenheiten des Sachaufwandes, in Personalangelegenheiten sowie in den übrigen die Organisation und Führung einer Bundespolizeidirektion betreffenden Angelegenheiten untersteht der Polizeidirektor (Polizeipräsident) unmittelbar dem Bundesminister für Inneres.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12063311","since":"1993-05-01"} -->
+<!-- {"label":"§ 9","id":"NOR12067192","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 Bezirksverwaltungsbehörden
 § 9. (1) Außerhalb des örtlichen Wirkungsbereiches der Bundespolizeidirektionen obliegt die Sicherheitsverwaltung den Bezirksverwaltungsbehörden. Die Bezirksgendarmeriekommanden und ihre nachgeordneten Dienststellen sind diesen bei Besorgung der Sicherheitsverwaltung unterstellt.
 (2) Für die Bezirksverwaltungsbehörde versehen die ihnen unterstellten oder beigegebenen Organe des öffentlichen Sicherheitsdienstes den Exekutivdienst.
+(3) Auf Antrag einer Gemeinde können die Angehörigen ihres Gemeindewachkörpers der Bezirksverwaltungsbehörde mit deren Zustimmung unterstellt werden, um sicherheitspolizeilichen Exekutivdienst (§ 5 Abs. 3) zu versehen. Die Unterstellung erfolgt mit Verordnung des Sicherheitsdirektors und hat unter Bedachtnahme auf die Leistungsfähigkeit des Wachkörpers den Umfang der übertragenen Aufgaben (§§ 19 bis 27a) im einzelnen festzulegen. Die Unterstellung ist vom Sicherheitsdirektor auf Antrag der Bezirksverwaltungsbehörde einzuschränken oder aufzuheben, soweit der Gemeindewachkörper die ihm übertragenen Aufgaben nicht erfüllt.
+(4) Die Angehörigen des Gemeindewachkörpers versehen hiebei den Exekutivdienst, soweit er darin besteht, die erste allgemeine Hilfeleistungspflicht (§ 19) zu erfüllen, gefährlichen Angriffen durch Maßnahmen, die keinen Aufschub dulden, ein Ende zu setzen (§ 21 Abs. 2), hilflose Menschen und gewahrsamsfreie Sachen vorbeugend zu schützen (§ 22 Abs. 1 Z 1 und 4), wahrscheinlichen gefährlichen Angriffen bei Gewalt in Wohnungen vorzubeugen oder Streitfälle zu schlichten (§ 26) unmittelbar für die Bezirksverwaltungsbehörde. Dies gilt nicht, soweit bei der Erfüllung solcher Aufgaben das Gebiet der Gemeinde zu überschreiten oder aus anderem Grunde ein Zusammenwirken mit Angehörigen der Bundesgendarmerie geboten ist; in solchen Amtshandlungen oder im Rahmen der Erfüllung anderer mit Verordnung gemäß Abs. 3 zugewiesener Aufgaben unterstehen die Angehörigen der Gemeindewachkörper dem Bezirksgendarmeriekommando und haben es unverzüglich von der Amtshandlung in Kenntnis zu setzen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12063312","since":"1993-05-01"} -->
@@ -114,6 +116,21 @@ Bezirksverwaltungsbehörden
 **Landesgendarmeriekommanden, Bezirksgendarmeriekommanden**
 § 10. (1) In Angelegenheiten des Sachaufwandes, in Personalangelegenheiten sowie in den übrigen die Organisation und Führung betreffenden Angelegenheiten unterstehen die Landesgendarmeriekommanden unmittelbar dem Bundesminister für Inneres (Gendarmeriezentralkommando).
 (2) Die Angelegenheiten des inneren Dienstes der Landes- und Bezirksgendarmeriekommanden werden von diesen selbst besorgt. Ihnen obliegt die Organisation des Streifendienstes innerhalb des Landes oder des Bezirkes. Soweit sie für den inneren Dienst automationsunterstützt Daten verarbeiten, sind sie Auftraggeber (§ 3 Z 3 des Datenschutzgesetzes).
+
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR12067193","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+
+Sicherheitsakademie
+§ 10a. (1) Die Sicherheitsakademie ist die zentrale Ausbildungs- und Forschungsstätte der Sicherheitsexekutive, das sind die Sicherheitsbehörden und die diesen beigegebenen oder unterstellten Wachkörper. Die Sicherheitsakademie wird als unselbständige Anstalt des Bundes errichtet und untersteht unmittelbar dem Bundesminister für Inneres.
+(2) Der Sicherheitsakademie obliegt die Ausbildung der Führungs- und Lehrkräfte des Bundesministeriums für Inneres, der nachgeordneten Behörde sowie von Führungs- und Lehrkräften der Wachkörper der Sicherheitsexekutive, die Erfüllung von Forschungsaufgaben, deren Fragestellung für die Aufgabenerfüllung der Sicherheitsexekutive Bedeutung zukommt, sowie die Erstellung von Gutachten in den der Sicherheitsakademie anvertrauten Lehr- und Forschungsgebieten. Nähere Bestimmungen über Zugang zur Ausbildung, einschließlich der Objektivierung der Auswahl und über die Durchführung der einzelnen Lehrgänge, Seminare und Schulungen sowie die Festsetzung der Gebührensätze für Teilnehmer, die in keinem Dienstverhältnis zum Bund stehen, hat der Bundesminister für Inneres durch Verordnung zu erlassen.
+(3) Die Leitung der Sicherheitsakademie obliegt dem Direktor, der von einem Beirat beraten wird. Die Bestellung und die nur einmal zulässige Verlängerung der Bestellung des Direktors auf jeweils fünf Jahre erfolgt durch den Bundesminister für Inneres nach Anhörung des Beirates. Zum Direktor darf nur bestellt werden, wer auf Grund seiner Erfahrungen in der Verwaltungsführung oder seiner bisherigen wissenschaftlichen Tätigkeit Gewähr dafür bietet, daß er die Sicherheitsakademie zu führen, in die internationale Zusammenarbeit im Bereich ihrer Tätigkeitsfelder einzubinden und ihr die notwendige inhaltliche Ausrichtung zu geben vermag.
+(4) Der Beirat besteht aus zehn Mitgliedern, die vom Bundesminister für Inneres nach den Grundsätzen einer Vertretung der maßgeblichen Zuständigkeiten und Interessen zu bestellen sind. Nähere Bestimmungen über Zusammensetzung, Aufgaben und Geschäftsführung des Beirates hat der Bundesminister für Inneres durch Verordnung zu erlassen.
+Insbesondere ist der Beirat zu hören:
+- 1. bei der Bestellung und Abberufung des Direktors;
+- 2. bei der Gestaltung des Lehrangebots;
+- 3. bei der Einführung neuer Lehrgänge;
+- 4. bei der Bestimmung von Forschungsschwerpunkten;
+- 5. bei der Erlassung von Verordnungen nach Abs. 2.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12063313","since":"1993-05-01"} -->
@@ -139,12 +156,13 @@ mit Verordnung zur selbständigen Besorgung übertragen.
 § 13. Die formale Behandlung der von den Sicherheitsdirektionen, den Bundespolizeidirektionen und der Bundesgendarmerie zu besorgenden Geschäfte ist vom Bundesminister für Inneres jeweils in einer einheitlichen Kanzleiordnung festzulegen; hiebei ist auch zu bestimmen, in welchem Umfang diese formale Behandlung automationsunterstützt erfolgen darf. Für die Bundespolizeidirektion Wien können, soweit dies wegen der Größe dieser Behörde erforderlich ist, Abweichungen von der sonst für die Bundespolizeidirektionen geltenden Kanzleiordnung vorgesehen werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12063316","since":"1993-05-01"} -->
+<!-- {"label":"§ 14","id":"NOR12067194","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 **Örtlicher Wirkungsbereich der Sicherheitsbehörden in Angelegenheiten der Sicherheitspolizei**
 § 14. (1) Den Sicherheitsbehörden obliegt die Ausübung der Sicherheitspolizei (§ 3) innerhalb ihres örtlichen Wirkungsbereiches. Behält sich der Bundesminister für Inneres oder der Sicherheitsdirektor eine von einer nachgeordneten Sicherheitsbehörde geführte Amtshandlung durch Weisung vor, so hat der Angewiesene dies aktenkundig zu machen und dem übergeordneten Organ unverzüglich eine Gleichschrift zu übermitteln. Die nachgeordnete Behörde darf in dieser Angelegenheit nur mehr auf Grund neuerlicher Weisung des Bundesministers für Inneres oder des Sicherheitsdirektors tätig werden.
 (2) Der Bundesminister für Inneres kann der Sicherheitsdirektion mit Verordnung bestimmte Angelegenheiten, insbesondere im Bereich der Vorbeugung, für das Gebiet eines Bundeslandes vorbehalten. Vor Erlassung einer solchen Verordnung ist der Landesregierung Gelegenheit zu einer Äußerung zu geben.
-(3) In Fällen, in denen keine örtlich zuständige Behörde die notwendigen Maßnahmen rechtzeitig setzen kann, dürfen die Organe des öffentlichen Sicherheitsdienstes außerhalb des Sprengels der Behörde, der sie beigegeben, zugeteilt oder unterstellt sind, sicherheitspolizeiliche Amtshandlungen führen. Diese gelten als Amtshandlungen der örtlich zuständigen Bundespolizeidirektion oder Bezirksverwaltungsbehörde; das einschreitende Organ des öffentlichen Sicherheitsdienstes hat diese Behörde von der Amtshandlung unverzüglich zu benachrichtigen.
+(3) In Fällen, in denen keine örtlich zuständige Behörde die notwendigen Maßnahmen rechtzeitig setzen kann, dürfen die zu sicherheitspolizeilichem Exekutivdienst ermächtigten Organe des öffentlichen Sicherheitsdienstes außerhalb des Sprengels der Behörde, der sie beigegeben, zugeteilt oder unterstellt sind, sicherheitspolizeiliche Amtshandlungen führen. Diese gelten als Amtshandlungen der örtlich zuständigen Bundespolizeidirektion oder Bezirksverwaltungsbehörde; das einschreitende Organ des öffentlichen Sicherheitsdienstes hat diese Behörde von der Amtshandlung unverzüglich zu benachrichtigen.
+(4) Die Angehörigen eines Gemeindewachkörpers, die der Bezirksverwaltungsbehörde unterstellt sind, um sicherheitspolizeilichen Exekutivdienst zu versehen, dürfen für diese im Rahmen der Übertragungsverordnung außerhalb des Gebietes der Gemeinde sicherheitspolizeiliche Amtshandlungen führen, sofern sonst die notwendigen Maßnahmen nicht rechtzeitig gesetzt werden können. Von solchen Amtshandlungen ist das Bezirksgendarmeriekommando unverzüglich in Kenntnis zu setzen.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR12066142","since":"1997-10-01","amended_by":"BGBl. I Nr. 104/1997"} -->
@@ -158,6 +176,31 @@ Instanzenzug in Angelegenheiten der Sicherheitspolizei
 **Sicherheitspolizeiliche Informationspflicht**
 § 15. (1) Die Bezirksverwaltungsbehörden und die Bundespolizeidirektionen haben den Sicherheitsdirektor über sicherheitspolizeilich erhebliche Ereignisse von nicht bloß lokaler Bedeutung zu informieren.
 (2) Die Sicherheitsdirektoren haben den Bundesminister für Inneres über sicherheitspolizeilich erhebliche Ereignisse von nicht bloß regionaler Bedeutung zu informieren.
+
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR12067195","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+
+**Menschenrechtsbeirat**
+§ 15a. (Verfassungsbestimmung) (1) Der Bundesminister für Inneres wird in Fragen der Wahrung der Menschenrechte vom Menschenrechtsbeirat beraten. Hiezu obliegt es dem Menschenrechtsbeirat, die Tätigkeit der Sicherheitsbehörden, der sonst dem Bundesminister für Inneres nachgeordneten Behörden und der zur Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt ermächtigten Organe unter dem Gesichtspunkt der Wahrung der Menschenrechte zu beobachten und begleitend zu überprüfen. Der Menschenrechtsbeirat wird hiezu aus eigenem oder über Ersuchen des Bundesministers für Inneres tätig und hat diesem Verbesserungen vorzuschlagen.
+(2) Dem Menschenrechtsbeirat gehören elf Mitglieder und ebenso viele Ersatzmitglieder an, die bei Besorgung ihrer Aufgaben an keine Weisungen gebunden sind. Für die Vorsitzende oder den Vorsitzenden und den Vertreter oder die Vertreterin des oder der Vorsitzenden kommt dem Präsidenten des Verfassungsgerichtshofes das Vorschlagsrecht zu; sie sind aus dem Kreis der Mitglieder des Verfassungs- und Verwaltungsgerichtshofs sowie jener Menschen auszuwählen, denen an einer österreichischen Universität die Lehrbefugnis für Verfassungsrecht zukommt.
+
+## § 15b
+<!-- {"label":"§ 15b","id":"NOR12067196","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+
+Mitglieder des Menschenrechtsbeirates
+§ 15b. (1) Die Mitglieder und Ersatzmitglieder des Menschenrechtsbeirates werden mit deren Zustimmung vom Bundesminister für Inneres für eine Funktionsperiode von drei Jahren bestellt; sie üben ihre Funktion ehrenamtlich aus. Diese endet durch Ablauf der Funktionsperiode, durch Abberufung seitens des Bundesministers für Inneres oder durch Verzicht oder Tod des Mitglieds.
+(2) Für je ein Mitglied und Ersatzmitglied kommt dem Bundeskanzler und dem Bundesminister für Justiz, für je ein Mitglied und Ersatzmitglied kommt jeweils einer von fünf vom Bundesminister für Inneres bestimmten privaten gemeinnützigen Einrichtungen, die sich der Wahrung der Menschenrechte widmen, das Vorschlagsrecht zu; die Abberufung dieser Mitglieder und Ersatzmitglieder sowie der oder des Vorsitzenden und des Vertreters oder der Vertreterin des oder der Vorsitzenden erfolgt schriftlich und begründet.
+
+## § 15c
+<!-- {"label":"§ 15c","id":"NOR12067197","since":"1999-09-01"} -->
+
+**Erfüllung der Aufgaben des Menschenrechtsbeirates**
+§ 15c. (1) Der Menschenrechtsbeirat ist ermächtigt, jede Dienststelle der Sicherheitsexekutive und jeden Ort der Ausübung verwaltungsbehördlicher Befehls- und Zwangsgewalt durch die Sicherheitsexekutive durch eine Delegation oder eine Kommission zu besuchen. Die begleitende Überprüfung der Anhaltung von Menschen an Dienststellen der Sicherheitsexekutive erfolgt durch Kommissionen; diese sind nach regionalen Gesichtspunkten in solcher Anzahl einzurichten, daß die Aufgabenerfüllung gewährleistet ist.
+(2) Eine Delegation besteht aus vom Beirat bestimmten und nicht vertretbaren Mitgliedern oder Ersatzmitgliedern. Eine Kommission besteht aus Experten unter der Leitung einer auf dem Gebiet der Menschenrechte anerkannten Persönlichkeit, die vom Beirat beigezogen und im voraus oder aus bestimmtem Anlaß benannt worden sind. Experten, die der Sicherheitsexekutive angehören, sind als Mitglieder solcher Kommissionen ausgeschlossen, die Dienststellen der Sicherheitsexekutive besuchen sollen, an denen Menschen angehalten werden können.
+(3) Die Mitglieder des Menschenrechtsbeirates und die beigezogenen Experten unterliegen der Verpflichtung zur Wahrung des Amtsgeheimnisses und sind nicht verpflichtet, die Identität einer Auskunftsperson preiszugeben oder gerichtlich strafbares Verhalten anzuzeigen.
+(4) Die Sicherheitsexekutive ist verpflichtet, den Menschenrechtsbeirat bei seiner Tätigkeit zu unterstützen. Der Leiter einer besuchten Dienststelle ist verpflichtet, Einsicht in Unterlagen zu gewähren und Auskünfte zu erteilen und unterliegt hiebei nicht der Verpflichtung zur Wahrung des Amtsgeheimnisses. Außerdem hat er der Delegation oder Kommission Zutritt zu sämtlichen Räumlichkeiten zu gewähren und dem Wunsch der Delegation oder Kommission nach Kontakt mit bestimmten Angehaltenen ohne Anwesenheit Dritter zu entsprechen.
+(5) Zur Bewältigung der Aufgaben stellt der Bundesminister für Inneres dem Menschenrechtsbeirat die notwendigen Mittel zur Verfügung.
+(6) Der Bundesminister für Inneres hat nach Anhörung des Beirates mit Verordnung eine Geschäftsordnung des Menschenrechtsbeirates zu erlassen und hiebei vorzusehen, daß bei Stimmengleichheit dem Vorsitz die entscheidende Stimme zukommt; im übrigen regelt die Geschäftsordnung insbesondere die Einberufung, den Ablauf und die Protokollierung von Sitzungen, die Willensbildung bei der Erstattung von Empfehlungen, die Kriterien für das Vorliegen einer qualifizierten Mindermeinung und die Durchführung von Besuchen bei Dienststellen durch Delegationen und Kommissionen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12066012","since":"1998-01-01","amended_by":"BGBl. I Nr. 112/1997"} -->
@@ -601,15 +644,50 @@ Legende
 § 54a. Soweit Bundesbehörden, Behörden der mittelbaren Bundesverwaltung oder Bürgermeister gesetzlich zur Ausstellung von Urkunden berufen sind, haben sie auf Verlangen des Bundesministers für Inneres zum Zweck verdeckter Ermittlungen (§ 54 Abs. 3) Urkunden herzustellen, die über die Identität eines Menschen täuschen. Diese Urkunden dürfen nur im Rahmen des Auftrags der Sicherheitsbehörde im Rechtsverkehr verwendet werden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR12063357","since":"1993-05-01"} -->
+<!-- {"label":"§ 55","id":"NOR12067206","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 Sicherheitsüberprüfung
-§ 55. (1) Die Sicherheitsbehörden dürfen
-- 1. für Zwecke einer im öffentlichen Interesse gelegenen Sicherung von Tatsachen, die unter strafrechtlichem Geheimhaltungsschutz stehen, oder
-- 2. in sonstigen Angelegenheiten der Sicherheitsverwaltung mit ausdrücklicher, schriftlich erteilter Zustimmung des Betroffenen
-personenbezogene Daten verarbeiten, die sie in Vollziehung von Bundes- oder Landesgesetzen ermittelt haben (Sicherheitsüberprüfung). Bestehende Übermittlungsverbote bleiben unberührt.
-(2) Eine Sicherheitsüberprüfung ist jedenfalls vorzunehmen, wenn der Betroffene für eine Funktion vorgesehen ist, bei der er verwaltungsbehördliche Befehls- und Zwangsgewalt auszuüben oder maßgebenden Einfluß auf das Zustandekommen sonstiger Verwaltungsakte oder anderer wichtiger behördlicher Entscheidungen zu nehmen hat, und die Gebietskörperschaft darum ersucht.
-(3) Außerdem dürfen die Sicherheitsbehörden für Zwecke des vorbeugenden Schutzes von Organwaltern verfassungsmäßiger Einrichtungen (§ 22 Abs. 1 Z 2) und von Vertretern ausländischer Staaten, internationaler Organisationen oder anderer Völkerrechtssubjekte (§ 22 Abs. 1 Z 3) Sicherheitsüberprüfungen von Menschen vornehmen, die sich im räumlichen Umfeld der Geschützten aufhalten.
+§ 55. (1) Sicherheitsüberprüfung ist die Abklärung der Vertrauenswürdigkeit eines Menschen anhand personenbezogener Daten, die Aufschluß darüber geben, ob Anhaltspunkte dafür bestehen, daß er gefährliche Angriffe begehen werde.
+(2) Bei der Einbeziehung von Daten in eine Sicherheitsüberprüfung ist die Verhältnismäßigkeit zwischen den Interessen des Privat- und Familienlebens des Betroffenen gegenüber den zwingenden öffentlichen Interessen, insbesondere zur erforderlichen Geheimhaltung jener Informationen zu wahren, zu denen der Betroffene bei der Wahrnehmung der Funktion, die er innehat oder anstrebt, Zugang hat oder erhalten würde; soweit diese Funktion auch Zugang zu Information aus dem Bereich ausländischer Behörden, internationaler Organisationen oder sonstiger zwischenstaatlicher Einrichtungen eröffnet, ist bei der Durchführung der Sicherheitsüberprüfung auf Geheimschutzstandards dieser Behörden oder Organisationen Bedacht zu nehmen.
+(3) Eine Information ist
+- 1. „vertraulich'', wenn sie unter strafrechtlichem Geheimhaltungsschutz steht und ihre Geheimhaltung im öffentlichen Interesse gelegen ist;
+- 2. „geheim'', wenn sie vertraulich ist und ihre Preisgabe zudem die Gefahr erheblicher Schädigung volkswirtschaftlicher Interessen einer Gebietskörperschaft oder erheblicher Schädigung der auswärtigen Beziehungen oder der Interessen des Bundes an der Aufrechterhaltung der öffentlichen Sicherheit oder der umfassenden Landesverteidigung schaffen würde;
+- 3. „streng geheim'', wenn sie geheim ist und überdies ihr Bekanntwerden eine schwere Schädigung nach Z 2 wahrscheinlich machen würde.
+(4) Die Sicherheitsüberprüfung bezieht jene personenbezogenen Daten ein, die die Sicherheitsbehörden in Vollziehung von Bundes- oder Landesgesetzen ermittelt haben; darüber hinaus dürfen Daten durch Anfragen an andere Behörden oder sonst ermittelt werden, wenn der Betroffene eine Funktion innehat oder anstrebt, mit der ein Zugang zu geheimer Information oder zu Information verbunden ist, die durch Überwachungsmaßnahmen nach § 149d Abs. 1 Z 3 StPO gewonnen worden ist (erweiterte Ermittlungsermächtigung).
+
+## § 55a
+<!-- {"label":"§ 55a","id":"NOR12067207","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+
+Fälle der Sicherheitsüberprüfung
+§ 55a. (1) Eine Sicherheitsüberprüfung darf erfolgen:
+- 1. zur Sicherung gesetzmäßiger Amtsausübung oder der Geheimhaltung vertraulicher Information;
+- 2. für Zwecke des vorbeugenden Schutzes von Organwaltern verfassungsmäßiger Einrichtungen (§ 22 Abs. 1 Z 2) und von Vertretern ausländischer Staaten, internationaler Organisationen oder anderer Völkerrechtssubjekte (§ 22 Abs. 1 Z 3) hinsichtlich von Menschen, die sich im räumlichen Umfeld des Geschützten aufhalten.
+(2) Eine Sicherheitsüberprüfung gemäß Abs. 1 Z 1 hat zu erfolgen:
+- 1. auf Ersuchen jener Behörde, in deren Planstellenbereich der Betroffene einen Arbeitsplatz wahrnimmt oder anstrebt, bei dem er verwaltungsbehördliche Befehls- und Zwangsgewalt auszuüben oder maßgebenden Einfluß auf das Zustandekommen sonstiger Verwaltungsakte oder anderer wichtiger behördlicher Entscheidungen zu nehmen hat;
+- 2. auf Ersuchen des Bundesministers für auswärtige Angelegenheiten vor der Erteilung eines Exequatur zugunsten des Leiters einer konsularischen Vertretung oder des Agrement zugunsten des Leiters einer diplomatischen Mission;
+- 3. auf Ersuchen jenes Unternehmens, in dem der Betroffene eine Tätigkeit wahrnimmt oder anstrebt, bei der er Zugang zu vertraulicher Information hat, deren Verwertung im Ausland (§ 124 StGB) eine Schädigung des Unternehmens bewirken würde;
+- 4. wenn der Betroffene Zugang zu Informationen erhalten soll, die durch Überwachungsmaßnahmen nach § 149d Abs. 1 Z 3 StPO gewonnen worden sind;
+- 5. wenn der Betroffene mit einem Menschen, der Zugang zu streng geheimer Information hat, im gemeinsamen Haushalt lebt und volljährig ist.
+(3) Überdies hat eine Sicherheitsüberprüfung auf Ersuchen eines Organs der Europäischen Gemeinschaften oder einer anderen internationalen Organisation zu erfolgen, wenn ein österreichischer Staatsbürger oder ein Mensch mit Hauptwohnsitz in Österreich eine Tätigkeit ausüben soll, bei der er Zugang zu vertraulicher Information dieser Organisation erhalten soll.
+(4) Solange die Voraussetzungen nach Abs. 1 bis 3 erfüllt sind, darf eine Sicherheitsüberprüfung nach drei Jahren wiederholt werden. Sicherheitsüberprüfungen gemäß Abs. 2 Z 4 sind nach zwei Jahren zu wiederholen.
+
+## § 55b
+<!-- {"label":"§ 55b","id":"NOR12067208","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+
+**Durchführung der Sicherheitsüberprüfung**
+§ 55b. (1) Außer in den Fällen des § 55a Abs. 1 Z 2 und Abs. 2 Z 2 ist eine Sicherheitsüberprüfung nur auf Grund der Zustimmung und einer Erklärung des Betroffenen hinsichtlich seines Vorlebens und seiner gegenwärtigen Lebensumstände (Sicherheitserklärung) durchzuführen. Die Zustimmung muß auch für die Übermittlung des Ergebnisses der Überprüfung an den Dienstgeber oder die anfragende Behörde vorliegen. Der Bundesminister für Inneres hat Muster der Sicherheitserklärung einschließlich der Zustimmungserklärung entsprechend den Geheimschutzstufen (§ 55 Abs. 3) mit Verordnung zu erlassen. Die Sicherheitserklärung eines Menschen, der Zugang zu streng geheimer Information erhalten soll, hat die Überprüfung auch jener Menschen vorzusehen, die mit dem Geheimnisträger im gemeinsamen Haushalt leben und volljährig sind.
+(2) Sicherheitsüberprüfungen auf Grund eines Ersuchens einer internationalen Organisation oder in bezug auf Funktionen bei einem obersten Organ des Bundes sind dem Bundesminister für Inneres vorbehalten.
+(3) Soweit die Ermächtigung, eine Sicherheitsüberprüfung durchzuführen, eine erweiterte Ermittlungsermächtigung (§ 55 Abs. 4) einschließt, haben sich die Ermittlungen auf die Überprüfung der Angaben des Betroffenen in der Sicherheitserklärung zu beschränken. Widersprechen die Ergebnisse solcher Ermittlungen den Angaben des Betroffenen, so ist diesem Gelegenheit zu einer Äußerung zu geben.
+(4) Die Sicherheitsbehörden sind ermächtigt, von den Dienststellen der Gebietskörperschaften, der anderen Körperschaften des öffentlichen Rechts und der von diesen betriebenen Anstalten Auskünfte zu verlangen, die sie zur Überprüfung der Angaben des Betroffenen in der Sicherheitserklärung benötigen. Die ersuchte Stelle ist verpflichtet, die Auskunft zu erteilen; eine Verweigerung der Auskunft unter Berufung auf eine Auskunftsbeschränkung ist in solchen Fällen nur zulässig, wenn diese sowohl dem Betroffenen als auch Sicherheitsbehörden gegenüber gilt.
+(5) In den Fällen des § 55a Abs. 2 Z 3 hat das Unternehmen, das um die Durchführung der Sicherheitsüberprüfung ersucht hat, deren Kosten zu tragen. Hiezu hat der Bundesminister für Inneres mit Verordnung Pauschalsätze zu bestimmen, die dem durchschnittlichen Aufwand einer Sicherheitsüberprüfung je nach der Geheimschutzstufe (§ 55 Abs. 3) entsprechen. Die Sicherheitsüberprüfung ist nach der Entrichtung der Gebühr durchzuführen.
+
+## § 55c
+<!-- {"label":"§ 55c","id":"NOR12067209","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+
+Geheimschutzordnung
+§ 55c. Der Bundesminister für Inneres hat nach Anhörung des Datenschutzrates für die Handhabung der Überwachungsmaßnahmen nach § 149d Abs. 1 Z 3 StPO und des automationsunterstützten Datenabgleichs nach § 149i StPO eine Geheimschutzordnung als generelle Weisung zu erlassen. Diese hat jedenfalls zu enthalten:
+- 1. allgemeine Verhaltensregeln für den Umgang mit Informationen, die durch solche Überwachungsmaßnahmen gewonnen worden sind, insbesondere hinsichtlich ihrer Vervielfältigung und Aufbewahrung;
+- 2. Maßnahmen zur Gewährleistung der nachträglichen Feststellbarkeit des Zuganges zu solchen Informationen.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12066144","since":"1997-10-01","amended_by":"BGBl. I Nr. 104/1997"} -->
@@ -713,28 +791,28 @@ Pflicht zur Richtigstellung oder Löschung
 (3) Sollen Daten, die nicht automationsunterstützt verarbeitet worden sind, gelöscht werden, so sind die Datenträger auszuscheiden und zu vernichten, es sei denn, es wäre sichergestellt, daß die Daten nach Übergabe an das Österreichische Staatsarchiv von den Sicherheitsbehörden nicht weiter verwendet werden können.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR12063366","since":"1993-05-01"} -->
+<!-- {"label":"§ 64","id":"NOR12067211","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 3. Hauptstück
 Erkennungsdienst
 Begriffsbestimmungen
 § 64. (1) Erkennungsdienst ist das Ermitteln personenbezogener Daten durch erkennungsdienstliche Maßnahmen sowie das Verarbeiten, Benützen, Übermitteln, Überlassen und Löschen dieser Daten.
-(2) Erkennungsdienstliche Maßnahmen sind technische Verfahren zur Feststellung von Merkmalen eines Menschen, die seine Wiedererkennung ermöglichen und die nicht mit einem Eingriff in die körperliche Integrität verbunden sind, wie insbesondere die Abnahme von Papillarlinienabdrücken, die Herstellung von Abbildungen, die Feststellung äußerlicher körperlicher Merkmale, die Vornahme von Messungen oder die Erhebung von Stimm- oder Schriftproben.
+(2) Erkennungsdienstliche Maßnahmen sind technische Verfahren zur Feststellung von Merkmalen eines Menschen, die seine Wiedererkennung ermöglichen, wie insbesondere die Abnahme von Papillarlinienabdrücken, die Vornahme von Mundhöhlenabstrichen, die Herstellung von Abbildungen, die Feststellung äußerlicher körperlicher Merkmale, die Vornahme von Messungen oder die Erhebung von Stimm- oder Schriftproben.
 (3) Erkennungsdienstliche Behandlung ist das Ermitteln personenbezogener Daten durch erkennungsdienstliche Maßnahmen, an dem der Betroffene mitzuwirken hat.
 (4) Erkennungsdienstliche Daten sind personenbezogene Daten, die durch erkennungsdienstliche Maßnahmen ermittelt worden sind.
 (5) Personsfeststellung ist eine abgesicherte und plausible Zuordnung erkennungsdienstlicher Daten zu Namen, Geschlecht, Geburtsdatum, Geburtsort und Namen der Eltern eines Menschen.
 (6) Soweit die Zulässigkeit einer Maßnahme nach diesem Hauptstück vom Verdacht abhängt, der Betroffene habe einen gefährlichen Angriff begangen, bleibt diese Voraussetzung auch nach einer rechtskräftigen Verurteilung wegen der entsprechenden gerichtlich strafbaren Handlung (§ 16 Abs. 2) bestehen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12063367","since":"1993-05-01"} -->
+<!-- {"label":"§ 65","id":"NOR12067212","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
-**Erkennungsdienstliche Behandlung**
-§ 65. (1) Die Sicherheitsbehörden sind ermächtigt, Menschen, die im Verdacht stehen, einen gefährlichen Angriff begangen zu haben, erkennungsdienstlich zu behandeln. Hievon kann so lange abgesehen werden, als nicht zu befürchten ist, der Betroffene werde weitere gefährliche Angriffe begehen.
+Erkennungsdienstliche Behandlung
+§ 65. (1) Die Sicherheitsbehörden sind ermächtigt, einen Menschen, der in Verdacht steht, eine mit Strafe bedrohte Handlung begangen zu haben, erkennungsdienstlich zu behandeln, wenn der Betroffene im Rahmen bandenmäßiger oder organisierter Kriminalität tätig wurde oder dies sonst zur Vorbeugung gefährlicher Angriffe des Betroffenen erforderlich scheint.
 (2) Die Sicherheitsbehörden sind ermächtigt, im Zusammenhang mit der Klärung der Umstände eines bestimmten gefährlichen Angriffes Menschen erkennungsdienstlich zu behandeln, wenn diese nicht im Verdacht stehen, den gefährlichen Angriff begangen zu haben, aber Gelegenheit hatten, Spuren zu hinterlassen, soweit dies zur Auswertung vorhandener Spuren notwendig ist.
 (3) Die Sicherheitsbehörden sind ermächtigt, Menschen erkennungsdienstlich zu behandeln, deren Identität gemäß § 35 Abs. 1 Z 3 festgestellt werden muß und die über ihre Identität keine ausreichenden Aussagen machen wollen oder können, sofern eine Anknüpfung an andere Umstände nicht möglich ist oder unverhältnismäßig wäre.
 (4) Wer erkennungsdienstlich zu behandeln ist, hat an den dafür erforderlichen Handlungen mitzuwirken.
-(5) Die Sicherheitsbehörden haben jeden, den sie erkennungsdienstlich behandeln, schriftlich darüber in Kenntnis zu setzen, wie lange erkennungsdienstliche Daten aufbewahrt werden und welche Möglichkeiten früherer Löschung bestehen.
-(6) Die Sicherheitsbehörden sind ermächtigt, Namen, Geschlecht, frühere Namen, Geburtsdatum, Geburtsort, Namen der Eltern und Aliasdaten eines Menschen (erkennungsdienstliche Identitätsdaten) zu ermitteln, den sie erkennungsdienstlich behandelt haben. In den Fällen des Abs. 1 sind die Sicherheitsbehörden ermächtigt, eine Personsfeststellung vorzunehmen.
+(5) Die Sicherheitsbehörden haben jeden, den sie erkennungsdienstlich behandeln, schriftlich darüber in Kenntnis zu setzen, wie lange erkennungsdienstliche Daten aufbewahrt werden und welche Möglichkeiten vorzeitiger Löschung (§§ 73 und 74) bestehen. In den Fällen des Abs. 1 ist der Betroffene außerdem darauf hinzuweisen, daß die erkennungsdienstliche Behandlung deshalb erfolgte, um der Begehung gefährlicher Angriffe durch sein Wissen um die Möglichkeit seiner Wiedererkennung entgegenzuwirken.
+(6) Die Sicherheitsbehörden sind ermächtigt, Namen, Geschlecht, frühere Namen, Geburtsdatum, Geburtsort, Namen der Eltern und Aliasdaten eines Menschen (erkennungsdienstliche Identitätsdaten), den sie erkennungsdienstlich behandelt haben, zu ermitteln und zusammen mit den erkennungsdienstlichen Daten zu verarbeiten. In den Fällen des Abs. 1 sind die Sicherheitsbehörden ermächtigt, eine Personsfeststellung vorzunehmen.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR12063368","since":"1993-05-01"} -->
@@ -742,6 +820,14 @@ Begriffsbestimmungen
 **Erkennungsdienstliche Maßnahmen an Leichen**
 § 66. (1) Wenn die Identität eines Toten nicht feststeht, sind die Sicherheitsbehörden ermächtigt, sie durch erkennungsdienstliche Maßnahmen an der Leiche festzustellen.
 (2) Besteht die Vermutung, vorhandene Spuren eines gefährlichen Angriffes seien von jemandem hinterlassen worden, der danach verstorben ist, so können die Sicherheitsbehörden diesen Verdacht durch erkennungsdienstliche Maßnahmen an der Leiche überprüfen.
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR12067213","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+
+DNA-Untersuchungen
+§ 67. (1) Die DNA eines Menschen darf im Rahmen seiner erkennungsdienstlichen Behandlung nur ermittelt werden, wenn der Betroffene in Verdacht steht, einen gefährlichen Angriff begangen zu haben, und wenn in Hinblick auf diese Tat oder die Persönlichkeit des Betroffenen erwartet werden kann, dieser werde bei Begehung weiterer gefährlicher Angriffe Spuren hinterlassen, die seine Wiedererkennung auf Grund der ermittelten genetischen Information ermöglichen würden.
+(2) Genetische Information, die durch erkennungsdienstliche Maßnahmen ermittelt wurde, darf ausschließlich für Zwecke des Erkennungsdienstes ausgewertet werden. Die molekulargenetische Untersuchung hat durch einen Dienstleister zu erfolgen, dem zwar das gesamte Untersuchungsmaterial auszufolgen, nicht aber erkennungsdienstliche Identitätsdaten des Betroffenen zu übermitteln sind.
+(3) Die Sicherheitsbehörden haben vertraglich dafür vorzusorgen, daß der Dienstleister nur jene Bereiche in der DNA untersucht, die der Wiedererkennung dienen, sowie dafür, daß er das Untersuchungsmaterial vernichtet, wenn die Sicherheitsbehörde zur Löschung der erkennungsdienstlichen Daten verpflichtet ist.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12063370","since":"1993-05-01"} -->
@@ -761,12 +847,12 @@ Begriffsbestimmungen
 (2) Die Behörde hat durch geeignete Maßnahmen, allenfalls auch, indem sie die Hilfe anderer Sicherheitsbehörden in Anspruch nimmt, sicherzustellen, daß Verwechslungen vermieden werden. Ausschließlich zu diesem Zwecke, jedoch nur mit ihrer Zustimmung, dürfen auch Daten jener Personen ermittelt und benützt werden, die verwechselt werden können.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR12063372","since":"1993-05-01"} -->
+<!-- {"label":"§ 70","id":"NOR12067214","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 Erkennungsdienstliche Evidenzen
 § 70. (1) Jede Sicherheitsbehörde hat erkennungsdienstliche Daten, die sie im Rahmen einer erkennungsdienstlichen Behandlung oder anders als gemäß § 68 Abs. 1 durch eine erkennungsdienstliche Maßnahme ermittelt hat, so lange zu verarbeiten, bis sie zu löschen sind.
 (2) Darüber hinaus kann der Bundesminister für Inneres für Zwecke der regionalen oder überregionalen Zusammenfassung spezieller Daten Sicherheitsbehörden mit Verordnung ermächtigen, der Art nach bestimmte erkennungsdienstliche Daten zu verarbeiten, die im Rahmen einer erkennungsdienstlichen Behandlung gemäß § 65 Abs. 1 sowie einer Maßnahme gemäß § 66 Abs. 1 von ihnen selbst oder von anderen Behörden ermittelt wurden.
-(3) Jede Sicherheitsbehörde ist ermächtigt, erkennungsdienstliche Daten, die sie verarbeitet hat, zu aktualisieren, wenn sie aktuellere Daten rechtmäßig ermittelt hat.
+(3) Jede Sicherheitsbehörde ist ermächtigt, erkennungsdienstliche Daten, die sie verarbeitet hat, zu aktualisieren, wenn sie aktuellere Daten rechtmäßig ermittelt hat. Personenbezogene Daten, die eine Sicherheitsbehörde rechtmäßig ermittelt hat, dürfen im Erkennungsdienst verwendet werden, als wären sie nach den Bestimmungen dieses Hauptstückes ermittelt worden, wenn deren Ermittlung als erkennungsdienstliche Daten zu dem Zeitpunkt zulässig wäre, in dem die Daten verwendet werden sollen.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12066147","since":"1997-10-01","amended_by":"BGBl. I Nr. 104/1997"} -->
@@ -844,10 +930,10 @@ Zentrale erkennungsdienstliche Evidenz
 (4) Steht die Verpflichtung zur Mitwirkung gemäß § 65 Abs. 4 fest, so kann der Betroffene, wenn er angehalten wird, zur erkennungsdienstlichen Behandlung vorgeführt werden.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12063380","since":"1993-05-01"} -->
+<!-- {"label":"§ 78","id":"NOR12067215","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
-Ausübung unmittelbarer Befehls- und Zwangsgewalt
-§ 78. Die erkennungsdienstliche Behandlung kann, soweit es tatsächlich möglich ist, durch Ausübung unmittelbarer Befehls- und Zwangsgewalt durchgesetzt werden.
+**Ausübung unmittelbarer Zwangsgewalt**
+§ 78. Die erkennungsdienstliche Behandlung kann, soweit es tatsächlich möglich ist und damit kein Eingriff in die körperliche Integrität verbunden ist, durch Ausübung unmittelbarer Zwangsgewalt durchgesetzt werden.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12063381","since":"1993-05-01"} -->
@@ -1011,11 +1097,14 @@ Sicherheitsbericht
 § 95. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR12063398","since":"1993-05-01"} -->
+<!-- {"label":"§ 96","id":"NOR12067223","since":"1999-09-01","amended_by":"BGBl. I Nr. 146/1999"} -->
 
 Übergangsbestimmungen
 § 96. (1) Daten, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes aus früheren Ermittlungen bei den Sicherheitsbehörden aufbewahrt werden und die nach den Bestimmungen dieses Bundesgesetzes nicht hätten ermittelt werden dürfen, sind spätestens ein Jahr nach dem Inkrafttreten dieses Bundesgesetzes zu löschen.
 (2) Sofern am Tage des Inkrafttretens dieses Bundesgesetzes Sicherheitsdirektionen ihren Sitz außerhalb der Landeshauptstadt haben, kann dieser Zustand ungeachtet § 7 Abs. 1 aufrechterhalten werden.
+(3) Von Menschen, bei denen in bezug auf einen vor dem 1. Oktober 1997 erfolgten gefährlichen Angriff die Voraussetzungen des § 67 Abs. 1 nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 146/1999 vorliegen, darf genetische Information im Rahmen einer erkennungsdienstlichen Behandlung ermittelt werden, wenn
+- 1. der Betroffene wegen der dem gefährlichen Angriff entsprechenden gerichtlich strafbaren Handlung verurteilt worden ist, es sich hiebei um ein Verbrechen (§ 17 StGB) handelt und die Verurteilung noch nicht getilgt ist oder wenn
+- 2. eine Strafverfolgung oder Verurteilung des Betroffenen wegen eines Verbrechens infolge mangelnder Zurechnungsfähigkeit des Betroffenen unterblieben ist.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR12065567","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -1035,21 +1124,3 @@ Sicherheitsbericht
 Vollziehung
 § 98. (1) Mit der Vollziehung der §§ 5a ausgenommen Abs. 3 Z 1, 5b, 91 Abs. 2 und 93 ist die Bundesregierung betraut.
 (2) Im übrigen ist mit der Vollziehung dieses Bundesgesetzes der Bundesminister für Inneres, hinsichtlich der §§ 31 Abs. 3 und 59 Abs. 3 im Einvernehmen mit den beteiligten Bundesministern, hinsichtlich der §§ 38a Abs. 5 und 47 Abs. 3 im Einvernehmen mit dem Bundesminister für Justiz betraut.
-
-## Art. 6 § 1
-<!-- {"label":"Art. 6 § 1","id":"NOR40013509","since":"1997-10-01"} -->
-
-Artikel VI
-Geheimschutzordnung
-(Anm.: zu BGBl. Nr. 566/1991)
-§ 1. Der Bundesminister für Inneres hat nach Anhörung des Datenschutzrates für die Handhabung der Überwachungsmaßnahmen nach § 149d Abs. 1 Z 3 StPO und des automationsunterstützten Datenabgleichs nach § 149i StPO eine Geheimschutzordnung als generelle Weisung zu erlassen. Diese hat jedenfalls zu enthalten:
-- 1. allgemeine Verhaltensregeln für den Umgang mit Informationen, die durch solche Überwachungsmaßnahmen gewonnen worden sind, insbesondere hinsichtlich ihrer Vervielfältigung und Aufbewahrung;
-- 2. Maßnahmen zur Gewährleistung der nachträglichen Feststellbarkeit des Zuganges zu solchen Informationen.
-
-## Art. 6 § 2
-<!-- {"label":"Art. 6 § 2","id":"NOR40013510","since":"1997-10-01"} -->
-
-Besondere Sicherheitsüberprüfung
-(Anm.: zu BGBl. Nr. 566/1999)
-§ 2. (Anm.: Art. VI) (1) Bedienstete, denen schwerpunktmäßig die Handhabung von Observationsmaßnahmen zur Bekämpfung organisierter Kriminalität obliegt, sind alle zwei Jahre einer besonderen Sicherheitsprüfung nach § 55 SPG zu unterziehen; diese hat der besonderen Geheimschutzwürdigkeit von Informationen, die durch Überwachungsmaßnahmen nach § 149d Abs. 1 Z 3 StPO gewonnen worden sind, Rechnung zu tragen.
-(2) Bedienstete, die dem Bundesministerium für Inneres beigegeben oder zugeteilt sind und im Einzelfall Zugang zu Informationen erhalten sollen, die durch Überwachungsmaßnahmen nach § 149d Abs. 1 Z 3 StPO gewonnen worden sind, sind vor einem solchen Zugang einer Sicherheitsüberprüfung zu unterziehen, die der besonderen Geheimschutzwürdigkeit solcher Informationen Rechnung trägt.
