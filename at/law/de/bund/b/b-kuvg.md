@@ -2137,6 +2137,14 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 
 § 186. § 1 Abs. 1 Z 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit dem Zeitpunkt in Kraft, in dem für das betreffende Land des Amtsführenden Präsidenten und des Vizepräsidenten eines Landesschulrates (des Stadtschulrates für Wien) § 32 des Übergangsgesetzes vom 1. Oktober 1920, in der Fassung BGBl. Nr. 368/1925, außer Kraft tritt.
 
+## § 187
+<!-- {"label":"§ 187","id":"NOR12113521","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
+
+§ 187. (1) § 56 Abs. 9 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 tritt mit 1. Jänner 1998 in Kraft.
+(2) Die §§ 24b Abs. 1 und 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 2000 in Kraft.
+(3) § 2 Abs. 1 Z 5 tritt mit Ablauf des 31. Dezember 1999 außer Kraft.
+(4) Bezieher eines Ruhe(Versorgungs)bezuges, die am 31. Dezember 1999 gemäß § 2 Abs. 1 Z 5 von der Krankenversicherung nach diesem Bundesgesetz ausgenommen sind, bleiben ausgenommen, solange jener Sachverhalt unverändert bleibt, der für die Ausnahme von der Krankenversicherung am 31. Dezember 1999 maßgeblich war.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
