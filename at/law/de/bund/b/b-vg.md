@@ -657,11 +657,11 @@ Artikel 82. (1) Alle Gerichtsbarkeit geht vom Bund aus.
 (2) Die Urteile und Erkenntnisse werden im Namen der Republik verkündet und ausgefertigt.
 
 ## Art. 83
-<!-- {"label":"Art. 83","id":"NOR12002757","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 83","id":"NOR12006852","since":"1968-02-29","amended_by":"BGBl. Nr. 73/1968"} -->
 
 Artikel 83. (1) Die Verfassung und Zuständigkeit der Gerichte wird durch Bundesgesetz festgestellt.
 (2) Niemand darf seinem gesetzlichen Richter entzogen werden.
-(3) Ausnahmegerichte sind nur in den durch die Gesetze über das Verfahren in Strafsachen geregelten Fällen zulässig.
+(3) (Anm.: Aufgehoben durch Art. I Z 1 BGBl. Nr. 73/1968)
 
 ## Art. 84
 <!-- {"label":"Art. 84","id":"NOR12002758","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -669,9 +669,9 @@ Artikel 83. (1) Die Verfassung und Zuständigkeit der Gerichte wird durch Bundes
 Artikel 84. Die Militärgerichtsbarkeit ist außer für Kriegszeiten aufgehoben.
 
 ## Art. 85
-<!-- {"label":"Art. 85","id":"NOR12002759","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 85","id":"NOR12006853","since":"1968-02-29","amended_by":"BGBl. Nr. 73/1968"} -->
 
-Artikel 85. Die Todesstrafe im ordentlichen Verfahren ist abgeschafft.
+Artikel 85. Die Todesstrafe ist abgeschafft.
 
 ## Art. 86
 <!-- {"label":"Art. 86","id":"NOR12002760","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
