@@ -154,9 +154,10 @@ der Rechtskraft der Feststellung ist die Endgültigkeit des Beurteilungsergebnis
   - e) einer Tätigkeit oder Ausbildung bei einer inländischen Gebietskörperschaft, soweit auf sie die arbeitsmarktpolitischen Förderungsmaßnahmen des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, anzuwenden waren und diese Zeit in einer Beschäftigung mit mindestens der Hälfte des für vollbeschäftigte Dienstnehmer vorgeschriebenen Ausmaßes zurückgelegt wurde;
 - 5. die Zeit einer Verwendung oder Ausbildung, wenn sie in der Anlage 1 des Beamten-Dienstrechtsgesetzes 1979, in einer Verordnung zu diesem Bundesgesetz oder in einer gemäß § 233 Abs. 4 BDG 1979 weiter anzuwendenden Rechtsvorschrift für die Verwendung des Beamten
   - a) in einer der im § 12a Abs. 2 Z 3 angeführten Besoldungs- oder Verwendungsgruppen über das Erfordernis der abgeschlossenen Hochschulbildung hinaus vorgeschrieben ist;
-  - b) in einer der Verwendungsgruppen B, L 2b, W 1 oder H 2 über das Erfordernis der erfolgreichen Ablegung der Reifeprüfung an einer höheren Schule hinaus vorgeschrieben ist;
+  - b) in einer der Verwendungsgruppen B, L 2b, W 1, H 2, K 1 oder
+K 2 über das Erfordernis der erfolgreichen Ablegung der Reifeprüfung an einer höheren Schule hinaus vorgeschrieben ist;
 ferner die nach der Erlangung des Reifezeugnisses einer höheren Schule für die Ausbildung zur Ablegung der Befähigungsprüfung für den Fremdsprachunterricht aufgewendete Zeit, soweit sie ein Jahr nicht übersteigt;
-- 6. bei Beamten, die in die Verwendungsgruppen B, L 2b, H 2, PT 1 bis PT 4 oder in eine der im § 12a Abs. 2 Z 2 und 3 angeführten Besoldungs- oder Verwendungsgruppen aufgenommen werden, die Zeit des erfolgreichen Studiums an einer höheren Schule bis zu dem Zeitpunkt, an dem der Beamte den Abschluß dieser Ausbildung auf Grund der schulrechtlichen Vorschriften frühestens hätte erreichen können; mögliche schulrechtliche Ausnahmegenehmigungen sind nicht zu berücksichtigen. Als Zeitpunkt des möglichen Schulabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzunehmen;
+- 6. bei Beamten, die in die Verwendungsgruppen B, L 2b, H 2, PT 1 bis PT 4, K1 oder K 2 in eine der im § 12a Abs. 2 Z 2 und 3 angeführten Besoldungs- oder Verwendungsgruppen aufgenommen werden, die Zeit des erfolgreichen Studiums an einer höheren Schule bis zu dem Zeitpunkt, an dem der Beamte den Abschluß dieser Ausbildung auf Grund der schulrechtlichen Vorschriften frühestens hätte erreichen können; mögliche schulrechtliche Ausnahmegenehmigungen sind nicht zu berücksichtigen. Als Zeitpunkt des möglichen Schulabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzunehmen;
 - 7. die Zeit eines abgeschlossenen Studiums an einer Akademie oder den Akademien verwandten Lehranstalt, das für den Beamten Ernennungserfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Verwendungsgruppe L 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums;
 - 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Kunsthochschule oder einer staatlichen Kunstakademie, das für den Beamten Ernennungserfordernis gewesen ist,
   - a) bei Studien, auf die die Bestimmungen des Allgemeinen Hochschul-Studiengesetzes, BGBl. Nr. 177/1966, und die nach ihm erlassenen besonderen Studiengesetze anzuwenden sind, bis zu der in den Studiengesetzen und Studienordnungen für die betreffende Studienrichtung oder den betreffenden Studienzweig vorgesehenen Studiendauer; hat der Beamte an das Diplomstudium, auf das bereits die Bestimmungen des Allgemeinen Hochschul-Studiengesetzes anzuwenden waren, das zugehörige Doktoratsstudium angeschlossen, und
@@ -1716,9 +1717,7 @@ Im übrigen gelten für das Gehalt der Wachebeamten die Bestimmungen des Abschni
 <!-- {"label":"§ 73","id":"NOR12105719","since":"1991-01-01","amended_by":"BGBl. Nr. 466/1991"} -->
 
 Dienstzulagen
-§ 73. (1) Dem Wachebeamten gebührt eine ruhegenußfähige
-Dienstzulage. Sie beträgt während der Dauer des provisorischen
-Dienstverhältnisses 261 S und nach der Definitivstellung
+§ 73. (1) Dem Wachebeamten gebührt eine ruhegenußfähige Dienstzulage. Sie beträgt während der Dauer des provisorischen Dienstverhältnisses 276 S und nach der Definitivstellung
 ---------------------------------------------------------------------
 in der Verwendungsgruppe W 3
 ---------------------------+-----------------------------------------
@@ -1726,11 +1725,11 @@ Dienstzeit I Dienstzulage
 ---------------------------+-----------------------------------------
 Jahre I Schilling
 ---------------------------+-----------------------------------------
-- 418
-10 541
-16 762
-22 965
-30 1 149
+- 443
+10 573
+16 807
+22 1 022
+30 1 217
 ---------------------------------------------------------------------
 in der Verwendungsgruppe W 2
 ---------------------------------------------------------------------
@@ -1740,11 +1739,11 @@ in der I 1 I 2
 I-------------------+------------------------------
 I Schilling
 --------------------------------------+------------------------------
-Grundstufe 541 965
-Dienst- a) 1 149 1 643
-stufe 1 b) 1 455 2 080
-Dienststufe 2 2 080 2 569
-Dienststufe 3 3 063 3 667
+Grundstufe 573 1 022
+Dienst- a) 1 217 1 740
+stufe 1 b) 1 541 2 203
+Dienststufe 2 2 203 2 721
+Dienststufe 3 3 244 3 883
 ---------------------------------------------------------------------
 in der Verwendungsgruppe W 1
 ---------+--------------------------------------------+--------------
@@ -1752,11 +1751,11 @@ in den I bei Führung eines Amtstitels, der einem I Dienstzulage
 Dienst- I der nachstehend angeführten Amtstitel I--------------
 klassen I vergleichbar ist I Schilling
 ---------+--------------------------------------------+--------------
-III I Leutnant I 1 227
-und I Oberleutnant I 1 440
-IV I Hauptmann I 1 874
+III I Leutnant I 1 299
+und I Oberleutnant I 1 525
+IV I Hauptmann I 1 985
 ---------+--------------------------------------------+--------------
-ab der Dienstklasse V 2 053
+ab der Dienstklasse V 2 174
 (2) In der Verwendungsgruppe W 3 wird die Dienstzulage durch die tatsächliche Dienstzeit in der Verwendungsgruppe bestimmt. Die als zeitverpflichteter Soldat, als gemäß § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogener Beamter oder Vertragsbediensteter oder als Vertragsbediensteter des Wachdienstes zurückgelegte Zeit ist hiebei der tatsächlichen Dienstzeit zuzurechnen.
 (3) Eine Dienstzulage der Dienststufe 1 nach den unter lit. b angeführten Ansätzen gebührt den Wachebeamten der Verwendungsgruppe W 2, die
 - 1. die Grundausbildung für dienstführende Wachebeamte oder für Kriminalbeamte der Verwendungsgruppe W 2 (Anlage 1 Z 12.3 des Beamten-Dienstrechtsgesetzes 1979) gemäß den §§ 25 bis 35 des Beamten-Dienstrechtsgesetzes 1979 erfolgreich abgeschlossen haben oder die die Ernennungserfordernisse für die Verwendungsgruppe W 2 gemäß § 239 Abs. 2 BDG 1979 erfüllt haben, oder
@@ -1890,7 +1889,7 @@ in der Dienstklasse V ................................. 549 S.
 § 77. (1) Dem Berufsoffizier gebührt,
 - 1. solange er im Truppendienst verwendet wird,
 - 2. wenn er infolge eines im Truppendienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann,
-eine Truppendienstzulage von 861 S.
+eine Truppendienstzulage von 912 S.
 (2) Für den Berufsoffizier, der auf Grund seiner Ausbildung zur Verwendung als Militärpilot für einen Einsatz des Bundesheeres gemäß § 2 Abs. 1 lit. a des Wehrgesetzes 1990, befähigt ist und als Militärpilot verwendet wird, erhöht sich die Truppendienstzulage um das Fünffache des im Abs. 1 genannten Betrages.
 (3) Von der Truppendienstzulage und dem der Truppendienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
@@ -2380,9 +2379,9 @@ ABSCHNITT XI
 ## § 85d
 <!-- {"label":"§ 85d","id":"NOR12105725","since":"1991-01-01","amended_by":"BGBl. Nr. 466/1991"} -->
 
-§ 85d. (1) Beamten, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine für die Bemessung des Ruhegenusses anrechenbare Heeresdienstzulage in der Höhe von 1 945 S.
+§ 85d. (1) Beamten, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen werden, gebührt für die Dauer dieser Verwendung eine für die Bemessung des Ruhegenusses anrechenbare Heeresdienstzulage in der Höhe von 2 060 S.
 (2) Auf die im Abs. 1 angeführten Beamten sind die §§ 30b und 30c in Verbindung mit § 78 Abs. 4 erster Satz sowie der § 77 mit der Maßgabe anzuwenden, daß
-- 1. die Höhe der Truppendienstzulage 435 S beträgt und
+- 1. die Höhe der Truppendienstzulage 461 S beträgt und
 - 2. sich die Truppendienstzulage für Beamte, auf welche die im § 77 Abs. 2 genannten Voraussetzungen zutreffen, um das Fünffache des im § 77 Abs. 1 genannten Betrages erhöht.
 (3) § 75 Abs. 4 ist auf die dem Anwendungsbereich des Heeresdisziplinargesetzes 1985 unterliegenden Beamten, die nach § 11 des Wehrgesetzes 1990 zur Ausübung einer Unteroffiziersfunktion herangezogen sind, sinngemäß anzuwenden.
 
