@@ -63,11 +63,6 @@ Allgemeine Bestimmungen
 § 7. § 4 Abs. 1 Z. 1 und die §§ 5 und 6 gelten auch für Darstellungen, die der amtlichen Ausführungsform der Auszeichnung oder des Zeichens ähnlich (§ 14) sind. Befugt geführte Auszeichnungen und Zeichen der im § 4 Abs. 1 Z. 1 bezeichneten Art können jedoch auch dann, wenn sie anderen derartigen Auszeichnungen oder Zeichen ähnlich (§ 14) sind, Bestandteile von Marken bilden (§ 5) und zur Kennzeichnung von Waren oder Dienstleistungen gebraucht werden (§ 6).
 (BGBl. Nr. 79/1969, Art. I Z. 2)
 
-## § 8
-<!-- {"label":"§ 8","id":"NOR12028528","since":"1977-08-01"} -->
-
-§ 8. (Anm.: Aufgehoben durch Art. I Z 5 BG, BGBl. Nr. 350/1977)
-
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12028529","since":"1977-08-01","amended_by":"BGBl. Nr. 350/1977"} -->
 
@@ -102,11 +97,6 @@ Allgemeine Bestimmungen
 
 § 14. Ähnlich im Sinne dieses Bundesgesetzes sind Zeichen, wenn die Gefahr besteht, daß sie im geschäftlichen Verkehr verwechselt werden. Daß ein Zeichen aus Worten, das andere aus bildlichen Darstellungen besteht, schließt für sich allein die Ähnlichkeit nicht aus.
 (BGBl. Nr. 79/1969, Art. I Z. 5)
-
-## § 15
-<!-- {"label":"§ 15","id":"NOR12028535","since":"1977-08-01"} -->
-
-§ 15. (Anm.: Aufgehoben durch Art. I Z 9 BG, BGBl. Nr. 350/1977)
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12028536","since":"1970-12-01"} -->
@@ -322,41 +312,6 @@ kann sich der Markeninhaber jedoch nicht berufen, sofern der Löschungsantrag in
 (3) Die im § 17 Abs. 4, im § 28 Abs. 6 und im § 29 Abs. 2 vorgesehenen Veröffentlichungen erfolgen im Österreichischen Markenanzeiger. Die Bewilligung der Wiedereinsetzung ist im Österreichischen Markenanzeiger zu verlautbaren, wenn dadurch das Markenrecht wiederhergestellt wird.
 (4) Bringt der auf Löschung belangte Markeninhaber innerhalb der ihm gesetzten Frist keine Gegenschrift ein, so hat die Nichtigkeitsabteilung die begehrte Löschung der Marke oder Einschränkung des Waren- oder Dienstleistungsverzeichnisses ohne weiteres Verfahren zu verfügen.
 
-## § 43
-<!-- {"label":"§ 43","id":"NOR12028565","since":"1977-08-01"} -->
-
-§ 43. (Anm.: Aufgehoben durch Art. I Z 32 BG, BGBl. Nr. 350/1977)
-
-## § 44
-<!-- {"label":"§ 44","id":"NOR12028566","since":"1977-08-01"} -->
-
-§ 44. (Anm.: Aufgehoben durch Art. I Z 32 BG, BGBl. Nr. 350/1977)
-
-## § 45
-<!-- {"label":"§ 45","id":"NOR12028567","since":"1977-08-01"} -->
-
-§ 45. (Anm.: Aufgehoben durch Art. I Z 32 BG, BGBl. Nr. 350/1977)
-
-## § 46
-<!-- {"label":"§ 46","id":"NOR12028568","since":"1977-08-01"} -->
-
-§ 46. (Anm.: Aufgehoben durch Art. I Z 32 BG, BGBl. Nr. 350/1977)
-
-## § 47
-<!-- {"label":"§ 47","id":"NOR12028569","since":"1977-08-01"} -->
-
-§ 47. (Anm.: Aufgehoben durch Art. I Z 32 BG, BGBl. Nr. 350/1977)
-
-## § 48
-<!-- {"label":"§ 48","id":"NOR12028570","since":"1977-08-01"} -->
-
-§ 48. (Anm.: Aufgehoben durch Art. I Z 32 BG, BGBl. Nr. 350/1977)
-
-## § 49
-<!-- {"label":"§ 49","id":"NOR12028571","since":"1977-08-01"} -->
-
-§ 49. (Anm.: Aufgehoben durch Art. I Z 32 BG, BGBl. Nr. 350/1977)
-
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12028572","since":"1970-12-01"} -->
 
@@ -411,11 +366,6 @@ ist vom Gericht mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 <!-- {"label":"§ 57","id":"NOR12028579","since":"1970-12-01"} -->
 
 § 57. Ergibt sich im Lauf eines gerichtlichen Verfahrens, daß die Entscheidung von der Vorfrage abhängt, ob das Markenrecht, dessen Verletzung behauptet wird, nach Maßgabe der Bestimmungen dieses Gesetzes besteht, und hat das Gericht das Verfahren bis zur rechtskräftigen Entscheidung der Vorfrage durch das Patentamt, bei dem die Vorfrage schon vor Beginn oder während des gerichtlichen Verfahrens anhängig gemacht worden ist, unterbrochen, so ist diese Entscheidung dem Urteil zugrunde zu legen.
-
-## § 58
-<!-- {"label":"§ 58","id":"NOR12028580","since":"1977-08-01"} -->
-
-§ 58. (Anm.: Aufgehoben durch Art. I Z 40 BG, BGBl. Nr. 350/1977)
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12028581","since":"1970-12-01"} -->
