@@ -41,7 +41,7 @@ language_status: "official"
 (5) Seitens des parlamentarischen Mitarbeiters bestehen gegenüber dem Bund keine wie immer gearteten Rechtsansprüche aus seinem Vertrag mit dem Mitglied des Nationalrates. Durch die ausbezahlte Vergütung wird die Republik Österreich auch nicht Dienstgeber.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40032771","since":"2002-07-17","amended_by":"BGBl. I Nr. 107/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40042232","since":"2003-07-01","amended_by":"BGBl. I Nr. 40/2003"} -->
 
 **Vergütungsfähige Aufwendungen**
 § 3. (1) Der monatliche Vergütungsanspruch für die Aufwendungen nach Abs. 2 ist der Höhe nach begrenzt mit 100 vH des monatlichen Gehalts eines Bundesbeamten der allgemeinen Verwaltung, Dienstklasse V, Gehaltsstufe 9 zuzüglich der anteiligen Sonderzahlungen.
@@ -52,6 +52,7 @@ Das laufende Entgelt für die Dienstverträge einschließlich aller Abgaben und 
 - 2. die Abfertigung, die dem Dienstnehmer nach dem Angestelltengesetz für jenen Zeitraum gebührt, den er nach den Bestimmungen dieses Bundesgesetzes in den Diensten des Mitgliedes verbracht hat;
 - 3. der Beitrag des Arbeitgebers für den Arbeitnehmer nach dem Betrieblichen Mitarbeitervorsorgegesetz - BMVG (BGBl. I Nr. 100/2002).
 (3a) Der Vergütungsanspruch für das Jahr 1997 erhöht sich um die in § 1 Z 1 und § 2 Z 1 des Bundesgesetzes über eine Einmalzahlung für den öffentlichen Dienst in den Jahren 1996 und 1997, BGBl. Nr. 201/1996, genannten Beträge. Soweit der Abgeordnete diese Beträge für Leistungen an auf Grund von Dienstverträgen beschäftigte parlamentarische Mitarbeiter verwendet, finden auf diese Zahlungen die §§ 6 und 7 des Art. 17 des Strukturanpassungsgesetzes 1996, BGBl. Nr. 201/1996, sinngemäß Anwendung.
+(3b) Der Vergütungsanspruch erhöht sich für den Monat Juli 2003 um eine einmalige Abfindung im Ausmaß von 100 Euro.
 (4) Für Aufwandersatz (insbesondere Reisekosten) wird ein Vergütungsanspruch nicht gewährt.
 (5) Auf Ansprüche nach diesem Bundesgesetz kann nicht rechtswirksam zugunsten anderer Personen verzichtet werden.
 
