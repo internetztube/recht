@@ -109,7 +109,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40030641","since":"2002-05-25","amended_by":"BGBl. I Nr. 84/2002"} -->
+<!-- {"label":"§ 14","id":"NOR40053611","since":"2004-07-15","amended_by":"BGBl. I Nr. 72/2004"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -230,7 +230,8 @@ sonstige Eingaben im öffentlichen Fürsorgewesen;
 - 23. Anträge auf Bekanntgabe von Umweltdaten nach dem Umweltinformationsgesetz, BGBl. Nr. 495/1993, in der jeweils geltenden Fassung, und nach gleichartigen landesgesetzlichen Vorschriften;
 - 24. Ansuchen um Ausstellung und Vornahme der im § 14 Tarifpost 8 Abs. 1 und 2, Tarifpost 9 und Tarifpost 16 angeführten Schriften und Amtshandlungen;
 - 25. Anfragen über das Bestehen von Rechtsvorschriften oder deren Anwendung;
-- 26. Eingaben um Ausstellung von Bescheinigungen und Genehmigungen in Angelegenheiten der Verordnung (EG) Nr. 939/97 der Kommission vom 26. Mai 1997 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tiere und Pflanzenarten durch Überwachung des Handels in der jeweils geltenden Fassung.
+- 26. Eingaben um Ausstellung von Bescheinigungen und Genehmigungen in Angelegenheiten der Verordnung (EG) Nr. 939/97 der Kommission vom 26. Mai 1997 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tiere und Pflanzenarten durch Überwachung des Handels in der jeweils geltenden Fassung;
+- 27. Eingaben um Ausstellung von Strafregisterbescheinigungen für ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz.
 Tarifpost 7
 Protokolle (Niederschriften)
 (1) 1. Protokolle, die an Stelle einer Eingabe errichtet werden, unterliegen der für die Eingabe, die sie
@@ -417,7 +418,8 @@ Trauungs-, Todesfälle, um die im diplomatischen Wege von auswärtigen Behörden
 - 23. Verschlußanerkenntnisse, die auf Grund zollrechtlicher Vorschriften von den Zollbehörden ausgestellt oder anerkannt werden;
 - 24. Bescheinigungen in Angelegenheiten der Verordnung (EG) Nr. 939/97 der Kommission vom 26. Mai 1997 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 338/97 des Rates über den Schutz von Exemplaren wild lebender Tiere und Pflanzenarten durch Überwachung des Handels in der jeweils geltenden Fassung;
 - 25. Zeugnisse über Dienstleistungen;
-- 26. von inländischen Gerichten ausgestellte Zeugnisse; in Justizverwaltungsangelegenheiten jedoch nur, wenn hiefür eine Justizverwaltungsgebühr vorgesehen ist.
+- 26. von inländischen Gerichten ausgestellte Zeugnisse; in Justizverwaltungsangelegenheiten jedoch nur, wenn hiefür eine Justizverwaltungsgebühr vorgesehen ist;
+- 27. Strafregisterbescheinigungen, die als Nachweis der persönlichen Eignung zur Verwendung als ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz dienen.
 (Anm.: Tarifpost 15)
 - 15. Zulassungsscheine und Überstellungsfahrtscheine (§§ 41 und 46 KFG, BGBl. Nr. 267, in der jeweils geltenden Fassung)
 (1) Bescheinigungen, die von einer gemäß § 40a KFG 1967, BGBl.
@@ -887,7 +889,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (4) Bescheide, mit denen die Bewilligung zur Selbstberechnung der Hundertsatzgebühren gemäß § 3 Abs. 4 erteilt worden sind und die dem § 33 Tarifpost 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/1999 entgegenstehen, verlieren insoweit mit dessen Inkrafttreten ihre Wirkung.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40050269","since":"2004-02-28","amended_by":"BGBl. I Nr. 10/2004"} -->
+<!-- {"label":"§ 37","id":"NOR40053613","since":"2004-07-15","amended_by":"BGBl. I Nr. 72/2004"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
@@ -901,6 +903,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (10) Die festen Gebührensätze, die Pauschalbeträge des § 14 Tarifpost 8 Abs. 4, Tarifpost 9 Abs. 5 und Tarifpost 16 Abs. 5, §§ 3 Abs. 2, 3, 4 erster Satz, 4a erster Satz und 5; 6; 9 Abs. 1; 11; 13 Abs. 4; 14 Tarifpost 4 Abs. 1 Z 2 und Abs. 2; Tarifpost 5 Abs. 2; Tarifpost 6 Abs. 2 Z 6; Abs. 5 Z 1, 4, 4a und 7; Tarifpost 9 Abs. 4; Tarifpost 13; Tarifpost 14 Abs. 1 und 2 Z 25; 16 Abs. 6; 18 Abs. 1 und 4; 23; 25; 30; 33 Tarifpost 1; Tarifpost 5 Abs. 4 Z 3 und Abs. 5; Tarifpost 7 Abs. 1; Tarifpost 8 Abs. 4 erster Satz; Tarifpost 17 Abs. 1 Z 6; Tarifpost 18 Abs. 2; Tarifpost 20 Abs. 1; Tarifpost 22 Abs. 3 und 6, jeweils in der Fassung des BGBl. I Nr. 144/2001, treten mit 1. Jänner 2002 in Kraft und sind auf alle Sachverhalte anzuwenden, für welche die Gebührenschuld nach dem 31. Dezember 2001 entsteht.
 §§ 3 Abs. 2, 3, 4 erster Satz, 4a erster Satz und 5; 4; 6; 9 Abs. 1; 11; 13 Abs. 4; 14 Tarifpost 1 Abs. 1 Z 2 lit. c; Tarifpost 3; Tarifpost 4 Abs. 1 Z 2 und 3 und Abs. 2; Tarifpost 5 Abs. 2; Tarifpost 6 Abs. 2 Z 6; Abs. 5 Z 1, 4, 4a und 7; Tarifpost 7 Abs. 1 Z 3; Tarifpost 9 Abs. 4; Tarifpost 10; Tarifpost 11; Tarifpost 13; Tarifpost 14 Abs. 1 und 2 Z 25; Tarifpost 15 Abs. 5; 16 Abs. 6; 18 Abs. 1 und 4; 19 Abs. 3; 23; 25; 27; 30; 33 Tarifpost 1; Tarifpost 5 Abs. 4 Z 3 und Abs. 5; Tarifpost 7 Abs. 1; Tarifpost 8 Abs. 4 erster Satz; Tarifpost 12; Tarifpost 14; Tarifpost 17 Abs. 1 Z 5 und 6; Tarifpost 18 Abs. 2; Tarifpost 20 Abs. 1; Tarifpost 22 Abs. 3 und 6, jeweils in der Fassung vor dem BGBl. I Nr. 144/2001, sind letztmalig auf Sachverhalte anzuwenden, für welche die Gebührenschuld vor dem 1. Jänner 2002 entsteht.
 (11) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2004 tritt mit 1. März 2004 in Kraft und mit 31. Dezember 2006 außer Kraft.
+(12) § 14 Tarifpost 6 Abs. 5 Z 24, Tarifpost 8 Abs. 1, 5, 6 und 7 und Tarifpost 9 Abs. 5, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2004 treten mit 1. August 2004 in Kraft und sind auf alle Sachverhalte anzuwenden, bei denen die Eingabe um Ausstellung der betreffenden Schrift oder um Vornahme der betreffenden Amtshandlung nach dem 31. Juli 2004 eingebracht wird. § 14 Tarifpost 6 Abs. 5 Z 24, Tarifpost 8 Abs. 1 und 5 sowie Tarifpost 9 Abs. 5, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 72/2004, sind letztmalig auf Sachverhalte anzuwenden, bei denen die Eingabe um Ausstellung der betreffenden Schrift oder um Vornahme der betreffenden Amtshandlung vor dem 1. August 2004 eingebracht wird.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
