@@ -27,12 +27,12 @@ language_status: "official"
 (3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze oder gemeinschaftsrechtlicher Rechtsakte verwiesen wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12054535","since":"1995-08-01","amended_by":"BGBl. Nr. 516/1995"} -->
+<!-- {"label":"§ 2","id":"NOR40047796","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-§ 2. (1) Das im § 1 genannte gemeinschaftliche Zollrecht, dieses Bundesgesetz und die in Durchführung dieses Bundesgesetzes ergangenen Verordnungen sowie die allgemeinen abgabenrechtlichen Vorschriften und das in Österreich anwendbare Völkerrecht, soweit sie sich auf Einfuhr- oder Ausfuhrabgaben beziehen (Zollrecht im Sinn des Artikels 1 des Zollkodex), gelten weiters in allen nicht vom Zollkodex erfaßten gemeinschaftsrechtlich und innerstaatlich geregelten Angelegenheiten des Warenverkehrs über die Grenzen des Anwendungsgebietes, einschließlich der Erhebung von Abgaben (sonstige Eingangs- oder Ausgangsabgaben) und anderen Geldleistungen, soweit in diesem Bundesgesetz oder in den betreffenden Rechtsvorschriften die Vollziehung der Zollverwaltung übertragen und nicht ausdrücklich anderes bestimmt ist.
-(2) Das Zollrecht gilt sinngemäß für den Warenverkehr zwischen Teilen des Zollgebietes der Gemeinschaft, in denen die Sechste Richtlinie des Rates (77/388/EWG) vom 17. Mai 1977 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Umsatzsteuern, ABl. EG Nr. L 145 vom 13. Juni 1977, S. 1, keine Anwendung findet, und anderen Teilen des Zollgebietes der Gemeinschaft, in denen die vorgenannten Vorschriften anwendbar sind, wenn dieser Warenverkehr für steuerliche Zwecke wie eine Einfuhr oder Ausfuhr zu behandeln ist. Im Hinblick auf Artikel 7a des EG-Vertrages besteht jedoch keine Gestellungspflicht und sind Kontrollen in systematischer Form unzulässig.
-(3) Auf Fristen, die im Zollrecht oder in Entscheidungen im Rahmen des Zollrechts festgesetzt werden, ist die Verordnung (EWG, Euratom) Nr. 1182/71 des Rates vom 3. Juni 1971 zur Festlegung der Regeln für die Fristen, Daten und Termine, ABl. EG Nr. L 124 vom 8. Juni 1971, S. 1, (Fristenverordnung) anzuwenden.
-(4) Soweit die Anwendung von Bestimmungen des Zollrechts von Wertgrenzen abhängig ist, ist als Wert der Rechnungspreis unter Abzug von Rabatten und Skonti, in Ermangelung eines solchen Preises der Zollwert maßgebend.
+§2. (1) Das im §1 genannte gemeinschaftliche Zollrecht, dieses Bundesgesetz und die in Durchführung dieses Bundesgesetzes ergangenen Verordnungen sowie die allgemeinen abgabenrechtlichen Vorschriften und das in Österreich anwendbare Völkerrecht, soweit sie sich auf Einfuhr- oder Ausfuhrabgaben beziehen (Zollrecht im Sinn des Artikels 1 des Zollkodex), gelten weiters in allen nicht vom Zollkodex erfaßten gemeinschaftsrechtlich und innerstaatlich geregelten Angelegenheiten des Warenverkehrs über die Grenzen des Anwendungsgebietes, einschließlich der Erhebung von Abgaben (sonstige Eingangs- oder Ausgangsabgaben) und anderen Geldleistungen, soweit in diesem Bundesgesetz oder in den betreffenden Rechtsvorschriften die Vollziehung der Zollverwaltung übertragen und nicht ausdrücklich anderes bestimmt ist.
+(2) Das Zollrecht gilt sinngemäß für den Warenverkehr zwischen Teilen des Zollgebietes der Gemeinschaft, in denen die Sechste Richtlinie des Rates (77/388/EWG) vom 17.Mai 1977 zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Umsatzsteuern, ABl. EG Nr.L145 vom 13.Juni 1977,S. 1, keine Anwendung findet, und anderen Teilen des Zollgebietes der Gemeinschaft, in denen die vorgenannten Vorschriften anwendbar sind, wenn dieser Warenverkehr für steuerliche Zwecke wie eine Einfuhr oder Ausfuhr zu behandeln ist. Im Hinblick auf Artikel7a des EG-Vertrages besteht jedoch keine Gestellungspflicht und sind Kontrollen in systematischer Form unzulässig.
+(3) Auf Fristen, die im Zollrecht oder in Entscheidungen im Rahmen des Zollrechts festgesetzt werden, ist die Verordnung (EWG, Euratom) Nr.1182/71 des Rates vom 3.Juni 1971 zur Festlegung der Regeln für die Fristen, Daten und Termine, ABl. EG Nr.L124 vom 8.Juni 1971,S. 1, (Fristenverordnung) anzuwenden.
+(4) Soweit die Anwendung von Bestimmungen des Zollrechts von Wertgrenzen abhängig ist, ist als Wert der Rechnungspreis unter Abzug von Rabatten und Skonti, in Ermangelung eines solchen Preises der Zollwert maßgebend. Das gilt nicht, wenn in der betreffenden Regelung ausdrücklich anderes bestimmt ist.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40018967","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
@@ -87,7 +87,7 @@ Begriffsbestimmungen
 § 5a. Eine unrichtige Bezeichnung einer Partei in einer Entscheidung ist auf Antrag oder von Amts wegen zu berichtigen, wenn nach dem Inhalt der Entscheidung und nach den tatsächlich gegebenen Umständen, insbesondere durch die Anführung der Bezeichnung eines Unternehmens der Partei in deren Anbringen, über die Nämlichkeit der Partei kein Zweifel besteht. Die Entscheidung wird durch die Berichtigung für die Partei rückwirkend auf den Zeitpunkt ihrer Bekanntgabe wirksam.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40018969","since":"2001-06-30","amended_by":"BGBl. I Nr. 61/2001"} -->
+<!-- {"label":"§ 6","id":"NOR40047798","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 Abschnitt B
 Zollverwaltung
@@ -99,6 +99,7 @@ Aufgaben der Zollverwaltung
 - - die Vollziehung der gemäß § 9 übertragenen Kontrollbefugnisse,
 - - die Vollziehung der Verbote und Beschränkungen im Sinn des § 29,
 - - die zwischenstaatliche Amtshilfe (Abschnitt G).
+- - die Vollziehung der mit dem Ausländerbeschäftigungsgesetz und Arbeitsvertragsrechts-Anpassungsgesetz zugewiesenen Aufgaben.
 (2) Die Organisation der Zollbehörden und Zollstellen sowie ihre sachlichen und örtlichen Zuständigkeiten bestimmen sich nach dem Abgabenverwaltungsorganisationsgesetz, BGBl. Nr. 18/1975, soweit in diesem Bundesgesetz oder in den Verbrauchsteuergesetzen nicht besondere Regelungen getroffen werden. Ergibt sich nach diesen Bestimmungen keine örtliche Zuständigkeit, so gilt § 69 BAO.
 
 ## § 7
@@ -498,23 +499,24 @@ Zu Art. 38 ZK
 (4) Die Finanzlandesdirektionen können mit von ihnen nach § 21 erlassenen Verordnungen oder Bescheiden nach Maßgabe des Artikels 38 Abs. 4 ZK die Beförderungspflicht aufheben oder abweichend von Abs. 1 festlegen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR12056533","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 51","id":"NOR40047809","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-Zu Art. 53 ZK
+**Zu Art. 53 ZK**
 § 51. (1) Bei ungenütztem Verstreichen der Frist nach Artikel 49 ZK oder, wenn bei einer Zollstelle vorübergehend verwahrte Waren zu verderben drohen, sind die Waren zu beschlagnahmen und sodann nach Abs. 2 zu verwerten.
 (2) Die Verwertung der Waren hat gemäß Artikel 867a ZK-DVO und unter sinngemäßer Anwendung der §§ 37 bis 52 der Abgabenexekutionsordnung über die Verwertung beweglicher körperlicher Sachen zu erfolgen. Ist auf Grund der im Einzelfall gegebenen besonderen Umstände eine solche Verwertung nicht möglich, insbesondere weil sich kein Käufer findet, oder würde durch die Verwertung nachteilig in die Wettbewerbsverhältnisse eingegriffen werden, so können vorübergehend verwahrte Waren im Rahmen der Zollbefreiungsverordnung karitativen Zwecken zugeführt werden; der Empfänger steht unter Zollaufsicht. Eine Verwertung ist unzulässig, wenn dadurch das Leben oder die Gesundheit von Menschen, Tieren oder Pflanzen nachteilig beeinflußt würde. Waren, die nicht verwertet werden können, sind zu vernichten oder zu zerstören.
+(3) Sofern im Einzelfall lediglich sonstige Eingangs- oder Ausgangsabgaben sowie andere Geldleistungen zu erheben sind, können vorübergehend verwahrte Waren, für die sich kein Käufer findet, dritten Personen unentgeltlich überlassen werden, falls es dadurch zu keinen nachteiligen Auswirkungen auf Wettbewerbsverhältnisse kommt.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR12056534","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 52","id":"NOR40047810","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-Zu Art. 56 ZK
-§ 52. Eine Vernichtung oder Zerstörung im Sinn des Artikels 56 ZK ist nur nach Maßgabe des § 51 Abs. 2 zulässig.
+**Zu Art. 56 ZK**
+§ 52. Eine Vernichtung oder Zerstörung im Sinn des Artikels 56 ZK ist nur nach Maßgabe des § 51 Abs. 2 und 3 zulässig.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12056535","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 53","id":"NOR40047811","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-Zu Art. 57 ZK
-§ 53. Handelt es sich bei Waren im Sinn des Artikels 57 ZK um herrenloses Gut, so sind die Waren nach den Vorschriften des § 51 Abs. 2 zu verwerten. Der § 18 des Finanzstrafgesetzes ist in diesen Fällen nicht anzuwenden. Die Veräußerung anderer Waren im Sinn des Artikels 57 ZK ist nur zulässig, wenn dies in anderen bundesgesetzlichen Vorschriften eingeräumt ist.
+**Zu Art. 57 ZK**
+§ 53. Handelt es sich bei den Waren im Sinn des Artikels 57 ZK um herrenloses Gut, so sind die Waren nach den Vorschriften des § 51 Abs. 2 und 3 zu verwerten. Der § 18 des Finanzstrafgesetzes ist in diesen Fällen nicht anzuwenden. Die Veräußerung anderer Waren im Sinn des Artikels 57 ZK ist nur zulässig, wenn dies in anderen bundesgesetzlichen Vorschriften eingeräumt ist.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40018975","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
@@ -619,12 +621,12 @@ Zu Art. 100 ZK
 § 64. Der Übertragung der Rechte und Pflichten des Lagerhalters auf eine andere Person ist zuzustimmen, wenn diese andere Person dieselben Voraussetzungen erfüllt wie der Lagerhalter.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40018982","since":"2001-06-30","amended_by":"BGBl. I Nr. 61/2001"} -->
+<!-- {"label":"§ 66","id":"NOR40047818","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-Zu Art. 167 bis 181 ZK
-§ 66. (1) Durch Bundesgesetz können Teile des Anwendungsgebietes zu Freizonen erklärt werden.
-(2) Die Errichtung von Freilagern bedarf der Bewilligung der Zollbehörde; für die Bewilligung ist das Hauptzollamt zuständig, in dessen Bereich das Freilager gelegen ist. Die Bewilligung ist zu erteilen, wenn dies aus volkswirtschaftlichen Gründen geboten ist und der Förderung des internationalen Warenverkehrs dient. Die Bewilligung wird nur erteilt, wenn die betreffende Person Gewähr für die Einhaltung der Zollvorschriften bietet und wenn die nach Artikel 168 ZK vorgesehenen Maßnahmen nicht mit einem zu dem wirtschaftlichen Bedürfnis außer Verhältnis stehenden Verwaltungsaufwand verbunden sind. In der Bewilligung ist die Auflage zu stellen, daß die Räume eines Freilagers unter Verschluß zu halten sind. Besteht wegen der Art der Waren oder wegen der Form der Behandlung der Waren hiefür kein Bedarf, kann in der Bewilligung auf den Verschluß des Freilagers oder von Teilen des Freilagers verzichtet werden.
-(3) Zollbehörden im Sinn der Artikel 168 bis 181 ZK sind die Hauptzollämter.
+**Zu Art. 167 bis 181 ZK**
+§ 66. (1) Der Bundesminister für Finanzen kann mit Verordnung Teile des Anwendungsgebiets zu Freizonen erklären.
+(2) Die Errichtung von Freilagern bedarf der Bewilligung des Zollamtes, in dessen Bereich das Freilager gelegen ist. Falls das Freilager im Bereich mehrerer Zollämter gelegen ist, ist dasjenige Zollamt zuständig für die Bewilligungserteilung, in dessen Bereich sich der flächenmäßig größte Teil des Freilagers befindet. Die Bewilligung ist zu erteilen, wenn dies aus volkswirtschaftlichen Gründen geboten ist und der Förderung des internationalen Warenverkehrs dient. Die Bewilligung wird nur erteilt, wenn die betreffende Person Gewähr für die Einhaltung der Zollvorschriften bietet und wenn die nach Artikel 168 ZK vorgesehenen Maßnahmen nicht mit einem zu dem wirtschaftlichen Bedürfnis außer Verhältnis stehenden Verwaltungsaufwand verbunden sind. In der Bewilligung ist die Auflage zu stellen, dass die Räume eines Freilagers unter Verschluss zu halten sind. Besteht wegen der Art der Waren oder wegen der Form der Behandlung der Waren hiefür kein Bedarf, kann in der Bewilligung auf den Verschluss des Freilagers oder von Teilen des Freilagers verzichtet werden.
+(3) Zuständig im Sinne der Art. 168 bis 181 ZK ist das Zollamt, in dessen Bereich die Freizone oder das Freilager gelegen ist. Sofern die Bereiche mehrerer Zollämter betroffen sind, ist das Zollamt zuständig, in dessen Bereich sich der flächenmäßig größte Teil der Freizone oder des Freilagers befindet.
 (4) Personen, welche Waren in eine Freizone oder in ein Freilager verbringen oder aus einer Freizone oder aus einem Freilager verbringen, und Personen, welche Waren in einer Freizone oder in einem Freilager be- oder verarbeiten, lagern, ein-, aus- oder umladen, ver-, aus- oder umpacken, umfüllen, teilen, zerlegen, zusammenfügen, mischen, sondern, reinigen, bezeichnen oder umbezeichnen, benützen oder vernichten, sowie in einer Freizone oder einem Freilager gelegene Betriebe, in denen solche Tätigkeiten ausgeübt werden, unterliegen unbeschadet der Artikel 175 und 176 ZK der Zollaufsicht im Sinn des Abschnittes C.
 (5) Waren, deren Lagerung eine besondere Beaufsichtigung oder deren Behandlung eine besondere Fachkunde erfordert, bei denen die Gefahr einer Selbstentzündung oder Explosion besteht oder die durch Verbreitung starker Gerüche oder auf andere Weise für Menschen, für die übrigen Waren oder für die Umwelt schädigend sein können, sowie Gifte dürfen nur dann in eine Freizone oder in ein Freilager verbracht werden, wenn darin die dazu erforderlichen besonderen Einrichtungen für die Aufnahme solcher Waren vorhanden sind.
 
@@ -765,9 +767,9 @@ Zu Art. 236 bis 241 ZK
 § 82. Zuständig für die Erstattung oder den Erlaß im Sinn der Artikel 236 bis 239 ZK ist die Zollbehörde, in deren Bereich die buchmäßige Erfassung des zu erstattenden oder zu erlassenden Betrages erfolgt ist. Sollen die Erstattung oder der Erlaß im Zusammenhang mit nachträglichen buchmäßigen Erfassungen erfolgen, ist hiefür auch die Zollbehörde zuständig, die die nachträglichen buchmäßigen Erfassungen durchführt.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12056550","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
+<!-- {"label":"§ 83","id":"NOR40047822","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-§ 83. Artikel 239 ZK in Verbindung mit Artikel 905 ZK-DVO gilt für die Erstattung und den Erlaß von sonstigen Eingangs- und Ausgangsabgaben mit der Maßgabe, daß die Vorlage an die Kommission unterbleibt und die Artikel 906 bis 909 ZK-DVO nicht anzuwenden sind. Ein besonderer Fall ist in diesem Zusammenhang dann gegeben, wenn sich die Abgabenbelastung als unbillig nach Lage der Sache erweist oder wenn die Existenz des Abgabenschuldners durch die Abgabenbelastung ernstlich gefährdet ist.
+§ 83. Artikel 239 ZK in Verbindung mit Artikel 905 ZK-DVO gilt für die Erstattung und den Erlaß von sonstigen Eingangs- und Ausgangsabgaben mit der Maßgabe, daß die Vorlage an die Kommission unterbleibt und die Artikel 906 bis 909 ZK-DVO nicht anzuwenden sind. Ein besonderer Fall ist in diesem Zusammenhang dann gegeben, wenn sich die Abgabenbelastung als unbillig nach Lage der Sache erweist oder wenn die Existenz des Abgabenschuldners durch die Abgabenbelastung ernstlich gefährdet ist. Liegt ein besonderer Fall auf Grund der ernstlichen Gefährdung der Existenz des Abgabenschuldners vor, ist die betrügerische Absicht oder grobe Fahrlässigkeit des Beteiligten kein Ausschließungsgrund für die Gewährung einer Erstattung oder eines Erlasses, sofern alle sonstigen Voraussetzungen vorliegen und eine Gesamtbetrachtung für eine Entscheidung zugunsten des Antragstellers spricht.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12053888","since":"1995-01-01"} -->
@@ -947,16 +949,18 @@ ist im Sinne des Artikels 49 der Zollbefreiungsverordnung die Einfuhrabgabenfrei
 (2) Sind für die im Hinblick auf Abs. 1 einfuhrabgabepflichtigen Treibstoffe neben dem Zoll auch andere Einfuhrabgaben zu entrichten, so kann das Zollamt zur Vereinfachung des Verfahrens einheitliche Bemessungsgrundlagen und alle Einfuhrabgaben umfassende Pauschalsätze anwenden, wenn der Anmelder keine Festsetzung der einzelnen Einfuhrabgaben verlangt. Die Verrechnung der einzelnen Einfuhrabgaben entsprechend den für sie anzuwendenden finanzgesetzlichen Ansätzen ist sicherzustellen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40018993","since":"2001-07-01","amended_by":"BGBl. I Nr. 61/2001"} -->
+<!-- {"label":"§ 98","id":"NOR40047826","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
 
-Abschnitt F
-Kosten und sonstige Nebenansprüche
-Allgemeine Bestimmungen
+**Abschnitt F**
+**Kosten und sonstige Nebenansprüche**
+**Allgemeine Bestimmungen**
 § 98. (1) An Nebenansprüchen sind im Verfahren der Zollbehörden zu erheben
 - 1. Kosten, und zwar:
   - a) Kommissionsgebühren nach Maßgabe der §§ 99 bis 102,
   - b) Verwaltungsabgaben nach Maßgabe der §§ 104 und 105,
   - c) Barauslagenersätze nach Maßgabe der §§ 106 und 107;
+  - d) Auslagenersätze für Verwahrungs- und Lagerkosten, die dem Bund im Falle der Lagerung beschlagnahmter Waren bei privaten Lagerhaltern entstehen, höchstens jedoch im Ausmaß des § 104. Diese Beschränkung der Höhe der Verwahrungs- und Lagerkosten findet keine Anwendung, wenn eine Lagerung in einem Zolllager des Typs F auf Grund der Natur der betroffenen Waren nicht möglich oder nicht tunlich ist.
+  - e) Bereinigungsgebühren im Sinne von Art. 9 des A.T.A.-Abkommens bzw. Art. 11 der Anlage A des Übereinkommens von Istanbul in Höhe des Doppelten der nach § 101 Abs. 2 für Beamte der Verwendungsgruppe A 2 bestimmten Personalkostenersätze, höchstens jedoch 10% der Eingangsabgaben.
 - 2. Kreditzinsen und Säumniszinsen nach Maßgabe des Abschnitts D und Ausgleichszinsen nach Maßgabe der Zollkodex-Durchführungsverordnung;
 - 3. Abgabenerhöhungen nach Maßgabe des § 108;
 - 4. sonstige Nebenansprüche im Sinn des § 3 Abs. 2 BAO, soweit im Abschnitt D nicht anderes bestimmt ist.
@@ -1029,10 +1033,10 @@ Barauslagenersätze
 § 107. Der aus der Erteilung von Auskünften nach § 7 Abs. 3 erwachsende Personal- und Sachaufwand entsprechend den aufgewendeten Stunden oder Teilen von Stunden ist zu ersetzen. Zur Berechnung des Personalaufwandes sind die nach § 101 Abs. 2 für Beamte der Verwendungsgruppe A 2 bestimmten Personalkostensätze heranzuziehen. Zur Berechnung des Sachaufwandes hat der Bundesminister für Finanzen nach den durchschnittlichen auf eine Stunde bezogenen Kosten des Einsatzes der automationsunterstützten Datenverarbeitung Pauschalsätze mit Verordnung zu bestimmen.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40019003","since":"2002-01-01","amended_by":"BGBl. I Nr. 61/2001"} -->
+<!-- {"label":"§ 108","id":"NOR40047828","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 Abgabenerhöhung
-§ 108. (1) Entsteht außer den Fällen des Abs. 2 eine Zollschuld nach den Artikeln 202 bis 205 oder 210 oder 211 ZK oder ist eine Zollschuld gemäß Artikel 220 ZK nachzuerheben, dann ist eine Abgabenerhöhung zu entrichten, die dem Betrag entspricht, der für den Zeitraum zwischen dem Entstehen der Zollschuld und dem der buchmäßigen Erfassung, bei Nacherhebung gemäß Art. 220 ZK zwischen der Fälligkeit der ursprünglich buchmäßig erfassten Zollschuld und der buchmäßigen Erfassung der nachzuerhebenden Zollschuld, an Säumniszinsen angefallen wäre. Die Verpflichtung zur Entrichtung der Verwaltungsabgaben nach § 105 bleibt unberührt.
+§ 108. (1) Entsteht außer den Fällen des Abs. 2 eine Zollschuld nach den Artikeln 202 bis 205 oder 210 oder 211 ZK oder ist eine Zollschuld gemäß Artikel 220 ZK nachzuerheben, dann ist eine Abgabenerhöhung zu entrichten, die dem Betrag entspricht, der für den Zeitraum zwischen dem Entstehen der Zollschuld und dem der buchmäßigen Erfassung, bei Nacherhebung gemäß Art. 220 ZK zwischen der Fälligkeit der ursprünglich buchmäßig erfassten Zollschuld und der buchmäßigen Erfassung der nachzuerhebenden Zollschuld, an Säumniszinsen angefallen wäre. Dies gilt nicht, wenn und soweit die Zollbehörde selbst ein überwiegendes Verschulden an der Entstehung der Zollschuld oder an der Nacherhebung oder am entstandenen Nebenanspruch trifft. Die Verpflichtung zur Entrichtung der Verwaltungsabgaben nach § 105 bleibt unberührt.
 (2) Durch Entrichtung einer Abgabenerhöhung in Höhe des verkürzten Eingangs- oder Ausgangsabgabenbetrages kann sich ein Reisender, der hinsichtlich mitgeführter Waren eine Zollzuwiderhandlung begeht, von der Verfolgung eines dadurch begangenen Finanzvergehens befreien, wenn der auf die Waren entfallende Eingangs- oder Ausgangsabgabenbetrag nicht mehr als 400 Euro beträgt und der Reisende schriftlich auf die Einbringung eines Rechtsbehelfs (§§ 85a ff.) und auf einen Antrag nach Artikel 236 ZK verzichtet. Dies gilt nicht, wenn die Überlassung der Waren wegen Fehlens der gesetzlichen Voraussetzungen nicht zulässig ist. Die Regelung ist auch anwendbar, wenn keine Eingangs- oder Ausgangsabgaben zu erheben sind.
 
 ## § 109
@@ -1138,7 +1142,7 @@ Vollstreckungshilfe
 (2) Nach Maßgabe des Artikels 229 ZK und des § 78 kann die ersuchte Behörde mit Zustimmung der ersuchenden Behörde der Person, auf die sich das Ersuchen bezieht, eine sonstige Zahlungserleichterung gewähren, sofern nicht die Voraussetzungen der Richtlinie dafür gegeben sind, die Unterstützung nicht zu gewähren. Die von der ersuchten Behörde wegen dieser Zahlungserleichterung erhobenen Zinsen sind an den Staat zu überweisen, in dem die ersuchende Behörde ihren Sitz hat. An den Staat, in dem die ersuchende Behörde ihren Sitz hat, sind ferner alle sonstigen Zinsen zu überweisen, die gemäß den innerstaatlichen Rechts- und Verwaltungsvorschriften für Zahlungsverzug erhoben werden.
 
 ## § 120
-<!-- {"label":"§ 120","id":"NOR40032062","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"§ 120","id":"NOR40047830","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
 
 **Abschnitt H**
 **Inkrafttreten, Übergangs- und Schlußbestimmungen**
@@ -1152,6 +1156,7 @@ Vollstreckungshilfe
 (1g) § 2a Abs. 4, § 4 Abs. 3, § 48 Abs. 4, § 54 Abs. 1, § 54a Abs. 4, § 55 Abs. 6, §§ 59, 63 Abs. 1, § 67 Abs. 2, § 74 Abs. 2, § 78 Abs. 2 und 3, § 98 Abs. 1, § 99 Abs. 2, § 100 Abs. 1, § 101 Abs. 2, §§ 105, 107 und § 134 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2001 tritt mit 1. Juli 2001, § 85c, § 95 Nr. 3 und § 108 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2001 tritt mit 1. Jänner 2002 in Kraft. Die §§ 38a, 47, 48 Abs. 1, § 62 Abs. 1, §§ 65 und 103 treten mit 1. Juli 2001, § 43 tritt mit 1. Jänner 2002 außer Kraft. § 85c in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2001 ist auf Verfahren anzuwenden, in denen die Beschwerde an den Berufungssenat nach dem 1. Jänner 2002 erhoben oder eine Entscheidung eines Berufungssenates vom Verwaltungs- oder Verfassungsgerichtshof nach dem 1. Jänner 2002 aufgehoben wird.
 (1h) Die §§ 85c und 85e in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2002 treten mit 1. Jänner 2003 in Kraft. Die Zuständigkeit für Entscheidungen über Beschwerden, die mit In-Kraft-Treten noch nicht entschieden worden sind, geht mit diesem Zeitpunkt auf den unabhängigen Finanzsenat über; dies gilt auch für noch offene Fälle betreffend Sachverhalte vor dem EU-Beitritt. § 120 Abs. 1c dritter Satz ist mit 1. Jänner 2003 nicht mehr anzuwenden.
 (1i) (Verfassungsbestimmung) § 85d in der Fassung des Bundesgesetzes BGBl. I Nr. 97/2002 tritt mit 1. Jänner 2003 in Kraft.
+(1j) § 4 Abs. 2 Z 13, § 10 Abs. 1, § 15a Abs. 1 und 6, § 19 Abs. 1 und 2, § 20 Abs. 2, 4 und 5, § 21 Abs. 1 und 2, § 24 Abs. 2, § 26 Abs. 2, § 27 Abs. 4 und 5, § 27a Abs. 1, § 50 Abs. 4, § 54 Abs. 1 und 2, § 54a Abs. 2, 3 und 4, § 55 Abs. 2 und 6, § 59 Abs. 2, § 62 Abs. 3 Z 2, § 63 Abs. 1, § 72 Abs. 5, § 77 Abs. 1, § 79 Abs. 1, § 85a Abs. 2, § 87 Abs. 3, § 88 Abs. 2, § 106 Abs. 2 und § 109 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2003 treten mit 1. Mai 2004 in Kraft.
 (2) Gleichzeitig treten außer Kraft:
 - 1. das Zollgesetz 1988, BGBl. Nr. 644, in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993,
 - 2. das Wertzollgesetz 1980, BGBl. Nr. 221/1980, in der Fassung des Bundesgesetzes BGBl. Nr. 377/1989,
