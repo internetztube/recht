@@ -27,71 +27,78 @@ language_status: "official"
 (2) Die gemäß Abs. 1 geänderten Taxansätze sind im Bedarfsfalle zu jedem Kalendervierteljahr kundzumachen. Die geänderten Taxansätze dürfen erst mit dem der Verlautbarung folgenden Monatsersten angewendet werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40040109","since":"1962-07-01","amended_by":"BGBl. II Nr. 210/2000"} -->
+<!-- {"label":"§ 3","id":"NOR40048929","since":"2004-01-01","amended_by":"BGBl. II Nr. 629/2003"} -->
 
-Gewährung von Nachlässen
-§ 3. (1) Die Apotheker und hausapothekenführenden Ärzte haben dem Bund, den Ländern und Gemeinden sowie den von ihnen verwalteten Fonds und Anstalten, den Trägern der Sozialversicherung und gemeinnützigen Krankenanstalten als begünstigte Bezieher bei der Rechnungslegung über die abgegebenen Waren einen Nachlass nach Maßgabe der folgenden Bestimmungen zu gewähren.
-(2) Der Nachlass wird von der ohne Mehrwertsteuer berechneten
-Endsumme der Rechnungsbeträge vor Abzug der Rezept- und
-Verordnungsgebühren sowie etwaiger Kostenanteile erstellt und
-beträgt
-1. für Apotheker bei einem Jahresumsatz der rechnungslegenden
-Apotheke mit allen begünstigten Beziehern
-a) bis 3 000 000,00 S (220 000 Euro) ............... 5,71 vH,
-b) von 3 000 001,00 S (220 000,01 Euro) bis
-4 000 000,00 S (290 000,00 Euro) ................ 7,62 vH,
-c) von 4 000 001,00 S (290 000,01 Euro) bis
-8 000 000,00 S (580 000,00 Euro) ................ 10,67 vH,
-d) von 8 000 001,00 S (580 000,01 Euro) bis
-12 000 000,00 S (870 000,00 Euro) ............... 11,72 vH,
-e) über 12 000 000,00 S (870 000,00 Euro) .......... 12,10 vH;
-2. für hausapothekenführende Ärzte bei einem Jahresumsatz des
-rechnungslegenden hausapothekenführenden Arztes mit allen
-begünstigten Beziehern
-a) bis 600 000,00 S (43 600,00 Euro) ............... 5,50 vH,
-b) von 600 000,01 S (43 600,01 Euro) bis
-900 000,00 S (65 400,00 Euro) ................... 6,50 vH,
-c) über 900 000,00 S (65 400,00 Euro) .............. 11,20 vH;
-Arzneispezialitäten der Anlage A I Z 2b mit einem Apothekeneinstandspreis von mehr als 2 800,00 S (203,43 Euro) sind von der Nachlassgewährung ausgenommen.
-(3) Der Zeitraum für die Nachlassgewährung läuft, soweit nicht Abs. 4 anzuwenden ist, jeweils vom 1. Juli bis zum 30. Juni des folgenden Jahres; hiebei ist für die Feststellung der Höhe des Nachlasses gemäß Abs. 2 der Jahresumsatz mit allen begünstigten Beziehern in der Zeit vom 1. Jänner bis zum 31. Dezember des dem Beginn des Zeitraumes für die Nachlassgewährung vorangegangenen Kalenderjahres heranzuziehen.
-(4) Im Falle der Neuerrichtung einer öffentlichen Apotheke oder der erstmaligen Bewilligung zur Führung einer ärztlichen Hausapotheke ist der Apotheker bzw. der die Hausapotheke führende Arzt berechtigt, ab dem Eröffnungstag bis zum Ablauf des Zwölften vollen Kalendermonates des Betriebes den in Abs. 2 Z 1 lit. a bzw. Abs. 2 Z 2 lit. a festgesetzten Nachlass vorläufig zu verrechnen.
-(5) Wird eine öffentliche Apotheke von einem anderen Apotheker übernommen oder die Bewilligung zur Führung einer ärztlichen Hausapotheke dem Nachfolger eines Arztes, der am selben Ort eine ärztliche Hausapotheke geführt hat, erteilt, so ist bis zum 30. Juni des der Übernahme bzw. der Bewilligung folgenden Jahres der gleiche Nachlass zu gewähren, zu dem der übergebende Apotheker bzw. der bisher die Hausapotheke führende Arzt verpflichtet gewesen wäre.
-(6) Jahresumsatz im Sinne dieser Verordnung ist die Summe aller von der Apotheke bzw. dem hausapothekenführenden Arzt in einem Kalenderjahr für Rechnung von begünstigten Beziehern getätigten Umsätze. Die Höhe des Jahresumsatzes ergibt sich durch Addition der von der Apotheke bzw. dem hausapothekenführenden Arzt gegenüber den begünstigten Beziehern bei den Rechnungslegungen ausgewiesenen Endsummen der ohne Mehrwertsteuer, jedoch vor Abzug der Pflichtnachlässe und vor Abzug der Rezept- und Verordnungsgebühren sowie etwaiger Kostenanteile ermittelten Rechnungsbeträge.
+**Aufschläge für begünstigte Bezieher**
+§ 3. (1) Die Apothekerinnen/Apotheker und hausapothekenführenden Ärztinnen/Ärzte haben dem Bund, den Ländern und Gemeinden sowie den von ihnen verwalteten Fonds und Anstalten, den Trägern der Sozialversicherung und gemeinnützigen Krankenanstalten als begünstigte Bezieher nach Maßgabe des Abs. 2 abweichend von Anlage A I Z 2a einen ermäßigten Zuschlag auf den Apothekeneinstandspreis zu verrechnen.
+(2) Werden Arzneispezialitäten durch eine öffentliche Apotheke oder eine/einen hausapothekenführende/n Ärztin/Arzt abgegeben, so ist dem Apothekeneinstandspreis
+- 1. bis zu 10,- Euro ein Zuschlag von 37 vH (= 37% Rohverdienst),
+- 2. von 10,16 Euro bis 20,- Euro ein Zuschlag von 35 vH (= 25,9% Rohverdienst),
+- 3. von 20,46 Euro bis 30,- Euro ein Zuschlag von 32 vH (= 24,2% Rohverdienst),
+- 4. von 30,95 Euro bis 60,- Euro ein Zuschlag von 28 vH (= 21,9% Rohverdienst),
+- 5. von 62,45 Euro bis 100,- Euro ein Zuschlag von 23vH (= 18,7% Rohverdienst),
+- 6. von 104,25 Euro bis 120,- Euro ein Zuschlag von 18 vH (= 15,3% Rohverdienst),
+- 7. von 124,22 Euro bis 150,- Euro ein Zuschlag von 14 vH (= 12,3% Rohverdienst),
+- 8. von 155,46 Euro bis 200,- Euro ein Zuschlag von 10 vH (= 9,1% Rohverdienst),
+- 9. von 207,56 Euro bis 350,- Euro ein Zuschlag von 6 vH (= 5,7% Rohverdienst),
+- 10. über 357,08 Euro ein Zuschlag von 3,9 vH (= 3,8% Rohverdienst) hinzuzurechnen.
+Beträgt der Apothekeneinstandspreis der Arzneispezialitäten
+- 11. 10,01 bis 10,15 Euro, so beträgt der Verkaufspreis 13,70 Euro,
+- 12. 20,01 bis 20,45 Euro, so beträgt der Verkaufspreis 27,- Euro,
+- 13. 30,01 bis 30,94 Euro, so beträgt der Verkaufspreis 39,60 Euro,
+- 14. 60,01 bis 62,44 Euro, so beträgt der Verkaufspreis 76,80 Euro,
+- 15. 100,01 bis 104,24 Euro, so beträgt der Verkaufspreis 123,- Euro,
+- 16. 120,01 bis 124,21 Euro, so beträgt der Verkaufspreis 141,60 Euro,
+- 17. 150,01 bis 155,45 Euro, so beträgt der Verkaufspreis 171,- Euro,
+- 18. 200,01 bis 207,55 Euro, so beträgt der Verkaufspreis 220,- Euro,
+- 19. 350,01 bis 357,07 Euro, so beträgt der Verkaufspreis 371,- Euro.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40048930","since":"2004-01-01","amended_by":"BGBl. II Nr. 629/2003"} -->
+
+**Sondernachlässe für begünstigte Bezieher**
+§ 3a. (1) Die Apothekerinnen und Apotheker, deren Jahresumsatz mit allen begünstigten Beziehern über dem Medianwert der Umsätze aller öffentlichen Apotheken mit begünstigten Beziehern liegt, und die hausapothekenführenden Ärztinnen und Ärzte mit einem Jahresumsatz der/des rechnungslegenden hausapothekenführenden Ärztin/Arztes mit allen begünstigten Beziehern über 65 400,- Euro, haben den begünstigten Beziehern einen Sondernachlass zu gewähren.
+(2) Der Sondernachlass beträgt für Apotheken 2,5 vH der den Medianwert übersteigenden ohne Mehrwertsteuer berechneten Endsumme der Rechnungsbeträge vor Abzug der Rezept- und Verordnungsgebühren sowie etwaiger Kostenanteile. Arzneispezialitäten mit einem Apothekeneinstandspreis von mehr als 200,- Euro sind von der Sondernachlassgewährung ausgenommen.
+(3) Der Sondernachlass für hausapothekenführende Ärztinnen/Ärzte beträgt 3,6 vH der ohne Mehrwertsteuer berechneten Endsumme der Rechnungsbeträge vor Abzug der Rezept- und Verordnungsgebühren sowie etwaiger Kostenanteile. Arzneispezialitäten mit einem Apothekeneinstandspreis von mehr als 200,- Euro sind von der Nachlassgewährung ausgenommen.
+(4) Der Zeitraum für die Sondernachlassgewährung für Apothekerinnen/Apotheker läuft jeweils vom 1. Jänner bis zum 31. Dezember. Der Zeitraum für die Sondernachlassgewährung für hausapothekenführende Ärztinnen/Ärzte läuft jeweils vom 1. Juli bis zum 30. Juni des Folgejahres.
+(5) Wird eine öffentliche Apotheke von einer/einem andere/n Apothekerin/Apotheker übernommen oder die Bewilligung zur Führung einer ärztlichen Hausapotheke der/dem Nachfolgerin/Nachfolger einer/eines Ärztin/Arztes, die/der am selben Ort eine ärztliche Hausapotheke geführt hat, erteilt, so ist bis zur nächsten Festsetzung der Sondernachlass zu gewähren, wenn die/der übergebende Apothekerin/Apotheker bzw. die/der bisher die Hausapotheke führende Ärztin/Arzt dazu verpflichtet gewesen wäre.
+(6) Im Falle der Neuerrichtung einer öffentlichen Apotheke oder der erstmaligen Bewilligung zur Führung einer ärztlichen Hausapotheke hat die/der Apothekerin/Apotheker bzw. die/der die Hausapotheke führende Ärztin/Arzt den Sondernachlass entsprechend den Bestimmungen des Abs. 1 bis 4 und 7 sowie der §§ 4 und 5 zu gewähren.
+(7) Zur Feststellung des Medianwertes nach Abs. 1 werden nur Betriebe herangezogen, die im gesamten Kalenderjahr geöffnet haben. Für diese Apotheken werden sämtliche Umsätze mit begünstigten Beziehern mit Ausnahme der Arzneispezialitäten mit einem Apothekeneinstandspreis von mehr als 200 Euro aufgelistet. Der in der Mitte dieser geordneten Reihe liegende Wert bei einer geraden Anzahl von Betrieben das arithmetische Mittel von den beiden in der Mitte liegenden Betrieben ist Basis für die Ermittlung des Sondernachlasses.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40040110","since":"1962-07-01","amended_by":"BGBl. II Nr. 210/2000"} -->
+<!-- {"label":"§ 4","id":"NOR40048931","since":"2004-01-01","amended_by":"BGBl. II Nr. 629/2003"} -->
 
-§ 4. (1) Die Pharmazeutische Gehaltskasse für Österreich hat auf Grund des von den Apothekern im vorangegangenen Kalenderjahr erzielten Jahresumsatzes (§ 3 Abs. 6) die Höhe des den begünstigten Beziehern zustehenden Nachlasses festzustellen, der bei Rechnungslegungen über Umsätze einzuräumen ist, die für deren Rechnung in der Zeit vom 1. Juli des laufenden Jahres bis zum 30. Juni des folgenden Jahres getätigt werden bzw. festzustellen, ob für die Höhe des Nachlasses die Bestimmungen des § 3 Abs. 4 oder 5 maßgebend sind.
-(2) Die Namen der Apotheken sind von der Pharmazeutischen Gehaltskasse für Österreich unter Angabe der Höhe des jeweils zu gewährenden Nachlasses in einem Verzeichnis zusammenzufassen. Dieses Verzeichnis ist bis 30. Juni des laufenden Jahres dem Hauptverband der österreichischen Sozialversicherungsträger und den sonstigen in Betracht kommenden begünstigten Beziehern zuzuleiten. Die Pharmazeutische Gehaltskasse für Österreich hat gleichzeitig den Apothekern die Höhe des von ihnen den begünstigten Beziehern zu gewährenden Nachlasses bekannt zu geben. Der Hauptverband der österreichischen Sozialversicherungsträger hat die ihm angeschlossenen Träger der Sozialversicherung hievon in Kenntnis zu setzen.
-(3) Innerhalb von sechs Wochen nach Zustellung des Verzeichnisses bzw. nach Bekanntgabe der Höhe des Nachlasses an den Apotheker kann seitens der begünstigten Bezieher, der Apotheker bzw. des Hauptverbandes der österreichischen Sozialversicherungsträger ein Antrag auf Berichtigung oder Ergänzung des Verzeichnisses bei der Pharmazeutischen Gehaltskasse für Österreich eingebracht werden. Über den Antrag entscheidet die Pharmazeutische Gehaltskasse für Österreich nach nochmaliger Prüfung der Sach- und Rechtslage. Auf Verlangen hat die Pharmazeutische Gehaltskasse für Österreich dem Hauptverband der österreichischen Sozialversicherungsträger Einsicht in die bezüglichen Unterlagen zu gewähren.
-(4) Im Falle der Neuerrichtung einer öffentlichen Apotheke ist die Pharmazeutische Gehaltskasse für Österreich nach Ablauf der im § 3 Abs. 4 genannten Frist verpflichtet, den in den ersten zwölf vollen Kalendermonaten nach dem Eröffnungstag der Apotheke tatsächlich getätigten Umsatz mit den begünstigten Beziehern und den auf Grund dieses Umsatzes für den Zeitraum ab dem Eröffnungstag bis zum Ablauf des Zwölften vollen Kalendermonates gemäß § 3 Abs. 2 Z 1 zu verrechnenden Nachlass von Amts wegen endgültig festzustellen. Diese Feststellung gilt so lange, bis eine Einstufung zum 1. Juli gemäß § 3 Abs. 2 Z 1 und Abs. 3 möglich ist. Der beteiligte Apotheker, die betroffenen begünstigten Bezieher sowie der Hauptverband der österreichischen Sozialversicherungsträger sind vom Ergebnis der Feststellung zu benachrichtigen. Bei Veränderung des bisher gewährten Nachlasses hat der beteiligte Apotheker den begünstigten Beziehern die Differenzbeträge zurückzuerstatten.
+§ 4. (1) Die Pharmazeutische Gehaltskasse für Österreich hat auf Grund des von den Apothekerinnen/Apothekern im vorangegangenen Kalenderjahr erzielten Jahresumsatzes vorläufig festzustellen, ob den begünstigten Beziehern ein Sondernachlass zusteht. Dieser ist bei Rechnungslegungen von Umsätzen einzuräumen, die für deren Rechnung in der Zeit vom 1. Jänner bis zum 31. Dezember des laufenden Jahres getätigt werden.
+(2) Die Namen der Apotheken nach Abs. 1 und nach § 3a Abs. 5 und 6 sind von der Pharmazeutischen Gehaltskasse für Österreich in einem Verzeichnis zusammenzufassen. Dieses Verzeichnis ist bis 31. Jänner des laufenden Jahres dem Hauptverband der österreichischen Sozialversicherungsträger und den sonstigen in Betracht kommenden begünstigten Beziehern zuzuleiten. Die Pharmazeutische Gehaltskasse für Österreich hat gleichzeitig die Apothekerinnen/Apotheker zu informieren. Der Hauptverband der österreichischen Sozialversicherungsträger hat die ihm angeschlossenen Träger der Sozialversicherung hievon in Kenntnis zu setzen.
+(3) Die endgültige Feststellung über den jeweils zu gewährenden Sondernachlass hat von der Pharmazeutischen Gehaltskasse für Österreich bis 30. Juni des Folgejahres zu erfolgen. Diese Feststellung sind dem Hauptverband der österreichischen Sozialversicherungsträger, den in Betracht kommenden begünstigten Beziehern sowie den Apothekerinnen/Apothekern mitzuteilen. Allfällige Differenzbeträge sind mit den in Betracht kommenden begünstigten Beziehern zu verrechnen.
+(4) Innerhalb von sechs Wochen nach Zustellung des Verzeichnisses bzw. nach Bekanntgabe der Höhe des Sondernachlasses an die/den Apothekerin/Apotheker kann seitens der begünstigten Bezieher, der Apothekerinnen/Apotheker bzw. des Hauptverbandes der österreichischen Sozialversicherungsträger ein Antrag auf Berichtigung oder Ergänzung des Verzeichnisses bei der Pharmazeutischen Gehaltskasse für Österreich eingebracht werden. Über den Antrag entscheidet die Pharmazeutische Gehaltskasse für Österreich nach nochmaliger Prüfung der Sach- und Rechtslage. Auf Verlangen hat die Pharmazeutische Gehaltskasse für Österreich dem Hauptverband der österreichischen Sozialversicherungsträger Einsicht in die bezüglichen Unterlagen zu gewähren.
+(5) Die Pharmazeutische Gehaltskasse für Österreich hat im Rahmen der monatlichen Rechnungslegung mit den begünstigten Beziehern den nach den vorstehenden Bestimmungen zu berücksichtigenden Sondernachlass festzustellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40040111","since":"1962-07-01","amended_by":"BGBl. II Nr. 210/2000"} -->
+<!-- {"label":"§ 5","id":"NOR40048932","since":"2004-01-01","amended_by":"BGBl. II Nr. 629/2003"} -->
 
-§ 5. (1) Hausapothekenführende Ärzte, auf die die Voraussetzungen des § 3 Abs. 2 Z 2 lit. a oder b zutreffen, haben alljährlich bis 30. April dem Hauptverband der österreichischen Sozialversicherungsträger eine Zusammenstellung über die Höhe der im vergangenen Kalenderjahr mit den begünstigten Beziehern getätigten Umsätze zu übermitteln.
-(2) Der Hauptverband der österreichischen Sozialversicherungsträger und die Österreichische Ärztekammer haben einvernehmlich die Höhe des Nachlasses festzustellen, der für die Zeit vom 1. Juli des laufenden Jahres bis zum 30. Juni des folgenden Jahres zu gewähren ist, soweit nicht für die Höhe des Nachlasses die Bestimmungen des § 3 Abs. 4 oder 5 maßgebend sind.
-(3) Die Namen jener hausapothekenführenden Ärzte, die zur Gewährung eines Nachlasses gemäß § 3 Abs. 2 lit. a oder b verpflichtet sind, sind vom Hauptverband der österreichischen Sozialversicherungsträger in einem Verzeichnis unter Angabe der Höhe des jeweils zu gewährenden Nachlasses zusammenzufassen. Dieses Verzeichnis ist bis zum 30. Juni vom Hauptverband der österreichischen Sozialversicherungsträger, der Österreichischen Ärztekammer, den Sozialversicherungsträgern und den sonstigen in Betracht kommenden begünstigen Beziehern zuzuleiten. Die Österreichische Ärztekammer hat den in diesem Verzeichnis angeführten Ärzten die Höhe des von ihnen den begünstigten Beziehern zu gewährenden Nachlasses bekannt zu geben.
-(4) Jeder begünstigte Bezieher oder der eine Hausapotheke führende Arzt kann innerhalb von sechs Wochen einen Antrag auf Berichtigung oder Ergänzung des Verzeichnisses bzw. auf Berichtigung der Höhe des Nachlasses beim Hauptverband der österreichischen Sozialversicherungsträger einbringen. Über den Antrag entscheiden der Hauptverband der österreichischen Sozialversicherungsträger und die Österreichische Ärztekammer einvernehmlich nach nochmaliger Prüfung der Sach- und Rechtslage.
-(5) Hat im Falle der erstmaligen Bewilligung zur Führung einer ärztlichen Hausapotheke der die Hausapotheke führende Arzt bis zum Ablauf von zwölf vollen Kalendermonaten ab dem Eröffnungstag den begünstigen Beziehern den im § 3 Abs. 2 Z 2 lit. a festgesetzten Nachlass gewährt (§ 3 Abs. 4), so ist der Hauptverband der österreichischen Sozialversicherungsträger von Amts wegen bzw. über Antrag eines ihm angeschlossenen Trägers der Sozialversicherung nach Ablauf der ersten zwölf vollen Kalendermonate nach dem Eröffnungstag verpflichtet, von dem die Hausapotheke führenden Arzt innerhalb einer angemessenen Frist die Vorlage einer Zusammenstellung über die Höhe der in den ersten zwölf vollen Kalendermonaten der Führung der Hausapotheke mit den begünstigten Beziehern getätigten Umsätze zu verlangen. Der Hauptverband hat sodann im Einvernehmen mit der Österreichischen Ärztekammer auf Grund des in den ersten zwölf vollen Kalendermonaten nach dem Eröffnungstag tatsächlich getätigten Umsatzes mit den begünstigten Beziehern zu überprüfen, in welcher Höhe der nach § 3 Abs. 2 vorgesehene Nachlass für die Zeit ab dem Eröffnungstag bis zum Ablauf des vollen zwölften Kalendermonates zu gewähren ist, und diesen endgültig festzustellen. Diese Feststellung gilt dann weiter bis zum 30. Juni des zweitfolgenden Kalenderjahres ab dem Eröffnungstag. Übermittelt der die Hausapotheke führende Arzt nicht innerhalb der gesetzten angemessenen Frist dem Hauptverband der österreichischen Sozialversicherungsträger die verlangte Zusammenstellung, so gelten die Voraussetzungen für einen Nachlass gemäß § 3 Abs. 2 Z 2 lit. a bzw. b als nicht erfüllt, und den begünstigten Beziehern ist ein Nachlass gemäß § 3 Abs. 2 Z 2 lit. c zu gewähren.
-(6) Vom Ergebnis der Überprüfung bzw. von der Feststellung nach Abs. 5 durch den Hauptverband der österreichischen Sozialversicherungsträger, dass die Voraussetzungen für einen Nachlass gemäß § 3 Abs. 2 Z 2 lit. a bzw. b als nicht erfüllt gelten, sind der die Hausapotheke führende Arzt durch die Österreichische Ärztekammer, die Sozialversicherungsträger und die sonstigen in Betracht kommenden begünstigten Bezieher durch den Hauptverband der österreichischen Sozialversicherungsträger zu benachrichtigen.
-(7) Hat die vom Hauptverband der österreichischen Sozialversicherungsträger im Einvernehmen mit der Österreichischen Ärztekammer gemäß Abs. 5 durchgeführte Überprüfung ergeben, dass den begünstigten Beziehern bereits ab dem Eröffnungstag der ärztlichen Hausapotheke höhere bzw. wegen der Nichtvorlage der Zusammenstellung Nachlässe gemäß § 3 Abs. 2 Z 2 lit. c zugestanden wären, so sind die Differenzbeträge von dem die Hausapotheke führenden Arzt den begünstigten Beziehern unaufgefordert zurückzuerstatten und bei allen künftigen Rechnungslegungen bereits der richtig berechnete Nachlass zu gewähren.
-(8) Sofern das im Abs. 4 und 5 vorgesehene Einvernehmen zwischen dem Hauptverband der österreichischen Sozialversicherungsträger und der Österreichischen Ärztekammer nicht erzielt werden kann, hat auf Antrag einer der beiden Körperschaften der Bundesminister für soziale Sicherheit und Generationen zu entscheiden.
+§ 5. (1) Hausapothekenführende Ärztinnen/Ärzte, auf die die Voraussetzungen des § 3a Abs. 1 zutreffen, haben alljährlich bis 30. April dem Hauptverband der österreichischen Sozialversicherungsträger eine Zusammenstellung über die Höhe der im vergangenen Kalenderjahr mit den begünstigten Beziehern getätigten Umsätze zu übermitteln.
+(2) Der Hauptverband der österreichischen Sozialversicherungsträger und die Österreichische Ärztekammer haben einvernehmlich festzustellen, welche hausapothekenführenden Ärztinnen/Ärzte für die Zeit vom 1. Juli bis zum 30. Juni des Folgejahres einen Sondernachlass zu gewähren haben.
+(3) Die Namen jener hausapothekenführenden Ärztinnen/Ärzte, die zur Gewährung eines Sondernachlasses verpflichtet sind, sind vom Hauptverband der österreichischen Sozialversicherungsträger in einem Verzeichnis zusammenzufassen. Dieses Verzeichnis ist bis zum 30. Juni vom Hauptverband der österreichischen Sozialversicherungsträger der Österreichischen Ärztekammer, den Sozialversicherungsträgern und den sonstigen in Betracht kommenden begünstigen Beziehern zuzuleiten. Die Österreichische Ärztekammer hat die in diesem Verzeichnis angeführten Ärztinnen/Ärzte zu informieren.
+(4) Jeder begünstigte Bezieher oder die/der eine Hausapotheke führende Ärztin/Arzt kann innerhalb von sechs Wochen einen Antrag auf Berichtigung oder Ergänzung des Verzeichnisses beim Hauptverband der österreichischen Sozialversicherungsträger einbringen. Über den Antrag entscheiden der Hauptverband der österreichischen Sozialversicherungsträger und die Österreichische Ärztekammer einvernehmlich nach nochmaliger Prüfung der Sach- und Rechtslage.
+(5) Der Hauptverband der österreichischen Sozialversicherungsträger ist im Falle der erstmaligen Bewilligung zur Führung einer ärztlichen Hausapotheke von Amts wegen bzw. über Antrag eines ihm angeschlossenen Trägers der Sozialversicherung nach Ablauf der ersten zwölf vollen Kalendermonate nach dem Eröffnungstag verpflichtet, von der/dem die Hausapotheke führenden Ärztin/Arzt innerhalb einer angemessenen Frist die Vorlage einer Zusammenstellung über die Höhe der in den ersten zwölf vollen Kalendermonaten der Führung der Hausapotheke mit den begünstigten Beziehern getätigten Umsätze zu verlangen. Der Hauptverband hat sodann im Einvernehmen mit der Österreichischen Ärztekammer auf Grund des in den ersten zwölf vollen Kalendermonaten nach dem Eröffnungstag tatsächlich getätigten Umsatzes mit den begünstigten Beziehern zu überprüfen, ob der nach § 3a vorgesehene Sondernachlass für die Zeit ab dem Eröffnungstag bis zum Ablauf des vollen zwölften Kalendermonates zu gewähren ist, und diesen endgültig festzustellen. Diese Feststellung gilt dann weiter bis zum 30. Juni des zweitfolgenden Kalenderjahres ab dem Eröffnungstag. Übermittelt die/der die Hausapotheke führende Ärztin/Arzt nicht innerhalb der gesetzten angemessenen Frist dem Hauptverband der österreichischen Sozialversicherungsträger die verlangte Zusammenstellung, so gelten die Voraussetzungen für einen Sondernachlass gemäß § 3a als erfüllt und den begünstigten Beziehern ist ein Sondernachlass zu gewähren.
+(6) Vom Ergebnis der Überprüfung bzw. von der Feststellung nach Abs. 5 durch den Hauptverband der österreichischen Sozialversicherungsträger, dass die Voraussetzungen für einen Sondernachlass als erfüllt gelten, sind die/der die Hausapotheke führende Ärztin/Arzt durch die Österreichische Ärztekammer, die Sozialversicherungsträger und die sonstigen in Betracht kommenden begünstigten Bezieher durch den Hauptverband der österreichischen Sozialversicherungsträger zu benachrichtigen.
+(7) Hat die vom Hauptverband der österreichischen Sozialversicherungsträger im Einvernehmen mit der Österreichischen Ärztekammer gemäß Abs. 5 durchgeführte Überprüfung ergeben, dass den begünstigten Beziehern bereits ab dem Eröffnungstag der ärztlichen Hausapotheke Sondernachlässe zugestanden wären, so sind die Differenzbeträge von der/dem die Hausapotheke führenden Ärztin/Arzt den begünstigten Beziehern unaufgefordert zurückzuerstatten und bei allen künftigen Rechnungslegungen bereits der richtig berechnete Sondernachlass zu gewähren.
+(8) Sofern das im Abs. 4 und 5 vorgesehene Einvernehmen zwischen dem Hauptverband der österreichischen Sozialversicherungsträger und der Österreichischen Ärztekammer nicht erzielt werden kann, hat auf Antrag einer der beiden Körperschaften die Bundesministerin/der Bundesminister für Gesundheit und Frauen zu entscheiden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40040112","since":"1962-07-01","amended_by":"BGBl. II Nr. 210/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40048933","since":"2004-01-01","amended_by":"BGBl. II Nr. 629/2003"} -->
 
-Rechnungslegung
 § 6. (1) Die Apotheker sowie die hausapothekenführenden Ärzte und Tierärzte sind berechtigt, zu den nach den Grundsätzen der Österreichischen Arzneitaxe ermittelten Preisen von Arzneimitteln einen Zuschlag von 15 vH in Anrechnung zu bringen.
 (2) Die Abgabe von Arzneimitteln auf Rechnung der begünstigten Bezieher und die Abgabe von Arzneimitteln durch Apotheker an hausapothekenführende Ärzte und Tierärzte ist von der in Abs. 1 getroffenen Regelung ausgenommen.
-(3) Die Apotheker sind berechtigt, den begünstigten Beziehern bei der Abrechnung der auf ihre Kosten abzugebenden Waren zu der nach den Bestimmungen des § 3 ermittelten Endsumme des rechnungsmäßigen Nettobetrages einen Zuschlag in der Höhe von 5 vH dieser Endsumme in Anrechnung zu bringen.
+(3) (Anm.: aufgehoben durch BGBl. II Nr. 629/2003)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40040113","since":"1962-07-01","amended_by":"BGBl. II Nr. 210/2000"} -->
+<!-- {"label":"§ 7","id":"NOR40048934","since":"2004-01-01","amended_by":"BGBl. II Nr. 629/2003"} -->
 
 § 7. (1) Wenn keine andere Vereinbarung getroffen wurde, ist dem Zahlungspflichtigen über die auf Rechnung der begünstigten Bezieher abgegebenen Waren im Laufe des der Abgabe folgenden Monates Rechnung zu legen. Andernfalls ist der begünstigte Bezieher berechtigt, nach Ablauf von zwei weiteren Monaten die verspätet eingereichte Rechnung um 1 vH pro Monat zu kürzen.
 (2) Die Apotheker und hausapothekenführenden Ärzte sind berechtigt, innerhalb einer Frist von drei Monaten vom Tage der Rechnungslegung Berichtigungen ihrer Abrechnungen vorzunehmen.
-(3) Die Rechnungen für die im § 3 genannten begünstigten Bezieher sind binnen 14 Tagen nach Eingang zu begleichen. Wird diese Zahlungsfrist überschritten, so kann bei einer Überschreitung bis zu drei Monaten der jeweils zu gewährende Nachlass um 1 vH gekürzt, bei Überschreitung von mehr als drei Monaten zur Gänze gestrichen werden.
+(3) Die Rechnungen für die im § 3 genannten begünstigten Bezieher sind binnen 14 Tagen nach Eingang zu begleichen. Wird diese Zahlungsfrist überschritten, so können Verzugszinsen in Höhe von 1 vH des Rechnungsbetrages pro Monat in Rechnung gestellt werden.
 (4) Ergibt die Überprüfung der Rechnungen durch den Zahlungspflichtigen eine Taxdifferenz, so ist diese dem Rechnungsleger, unbeschadet der gesetzlichen Verjährungsfrist von drei Jahren, unter Abschluss der beanstandeten Verschreibungen innerhalb von sechs Monaten nach Eingang der Rechnungen bekannt zu geben.
 
 ## § 8
@@ -107,7 +114,7 @@ Rechnungslegung
 § 9. Die Taxkommission kann für die Errechnung aller nach den Bestimmungen der Anlage (Grundsätze) festzusetzenden Preise einen Unterausschuss (Taxausschuss) bilden, dem je zwei Mitglieder und Ersatzmitglieder der Österreichischen Apothekerkammer und des Hauptverbandes der österreichischen Sozialversicherungsträger anzugehören haben. Den Vorsitz führt ein Bediensteter des Bundesministeriums für Gesundheit und Frauen. Der Taxausschuss kann auf Antrag eines Mitgliedes zu den Beratungen Experten beiziehen, wenn die Beiziehung zur Behandlung besonderer fachlicher Angelegenheiten erforderlich ist. Der Taxausschuss kann von der Taxkommission ermächtigt werden, einstimmig gefasste Beschlüsse, welche die Berechnung der Taxansätze betreffen, unmittelbar der Bundesministerin/dem Bundesminister für Gesundheit und Frauen vorzulegen. Fragen, über die keine Einigung erzielt werden konnte, oder Fragen von allgemeiner grundsätzlicher Bedeutung sind der Taxkommission zur Beratung vorzulegen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40048935","since":"2003-12-31","amended_by":"BGBl. II Nr. 629/2003"} -->
+<!-- {"label":"§ 10","id":"NOR40048936","since":"2004-01-01","amended_by":"BGBl. II Nr. 629/2003"} -->
 
 Übergangs- und Schlussbestimmungen
 § 10. Diese Verordnung tritt mit 1. Juli 1962 in Kraft.
@@ -144,99 +151,43 @@ Rechnungslegung
 (25) Anlage B in der Fassung der Verordnung BGBl. II Nr. 629/2003 tritt mit 1. Jänner 2004 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40040118","since":"2000-07-01","amended_by":"BGBl. II Nr. 210/2000"} -->
+<!-- {"label":"Anl. 1","id":"NOR40048939","since":"2004-01-01","amended_by":"BGBl. II Nr. 629/2003"} -->
 
-Anlage A
-Grundsätze zur Ermittlung der Arzneimittelpreise
-I.
-Allgemeine Bestimmungen
+**Anlage A**
+**Grundsätze zur Ermittlung der Arzneimittelpreise**
+**I.**
+**Allgemeine Bestimmungen**
 - 1. Der Verkaufspreis eines vom Apotheker zur Abgabe hergestellten Arzneimittels setzt sich zusammen:
-A. aus den Preisen der zur Herstellung erforderlichen Arzneimittel,
-B. aus den Vergütungen für die Arbeiten, die nach den im Einzelfalle gegebenen Anweisungen zur Herstellung des abgabefertigen Arzneimittels aufgewendet werden müssen,
-C. aus dem Preis des zur Aufnahme des Arzneimittels verwendeten Gefäßes,
-D. aus dem Betrag der Mehrwertsteuer, soweit diese berechnet werden darf.
-2a. Werden Arzneimittel in einer zur Abgabe an die Verbraucher
-bestimmten fertigen Packung durch eine öffentliche Apotheke
-aus dem Handel bezogen und in dieser Packung abgegeben, so ist
-dem Apothekeneinstandspreis
-bis zu 101,00 S (7,29 Euro) ein
-Zuschlag von 55% ................... (= 35,5% Rohverdienst),
-von 105,07 S (7,59 Euro) bis
-216,00 S (15,70 Euro) ein Zuschlag
-von 49% ............................ (= 32,9% Rohverdienst),
-von 223,51 S (16,26 Euro) bis
-361,97 S (26,25 Euro) ein Zuschlag
-von 44% ............................ (= 30,6% Rohverdienst),
-von 375,00 S (27,20 Euro) bis
-868,50 S (63,09 Euro) ein Zuschlag
-von 39% ............................ (= 28,1% Rohverdienst),
-von 900,92 S (65,45 Euro) bis
-1 249,43 S (90,74 Euro) ein Zuschlag
-von 34% ............................ (= 25,4% Rohverdienst),
-von 1 297,86 S (94,27 Euro) bis
-1 500,00 S (108,99 Euro) ein Zuschlag
-von 29% ............................ (= 22,5% Rohverdienst),
-von 1 560,49 S (113,39 Euro) bis
-1 800,00 S (130,80 Euro) ein Zuschlag
-von 24% ............................ (= 19,4% Rohverdienst),
-von 1 867,79 S (135,74 Euro) bis
-2 800,00 S (203,43 Euro) ein Zuschlag
-von 19,5% .......................... (= 16,3% Rohverdienst),
-von 2 909,57 S (211,40 Euro) bis
-5.000,00 S (363,30 Euro) ein
-Zuschlag von 15% ................... (= 13,0% Rohverdienst),
-und über 5.111,12 S (371,37 Euro)
-ein Zuschlag von 12,5% ............. (= 11,1% Rohverdienst),
-hinzuzurechnen.
-Beträgt der Apothekeneinstandspreis
-der Arzneispezialitäten
-101,01 S (7,30 Euro) bis 105,06 S
-(7,58 Euro), so beträgt der
-Verkaufspreis ...................... 156,50 S (11,30 Euro),
-216,01 S (15,71 Euro) bis 223,50 S
-(16,25 Euro), so beträgt der
-Verkaufspreis ...................... 322,00 S (23,40 Euro),
-361,98 S (26,26 Euro) bis 374,99 S
-(27,19 Euro), so beträgt der
-Verkaufspreis ...................... 521,00 S (37,80 Euro),
-868,51 S (63,10 Euro) bis 900,91 S
-(65,44 Euro), so beträgt der
-Verkaufspreis ...................... 1 207,00 S (87,70 Euro),
-1 249,44 S (90,75 Euro) bis
-1 297,85 S (94,26 Euro), so beträgt
-der Verkaufspreis .................. 1 674,00 S (121,60 Euro),
-1 500,01 S (109,00 Euro) bis
-1 560,48 S (113,38 Euro), so beträgt
-der Verkaufspreis .................. 1 935,00 S (140,60 Euro),
-1 800,01 S (130,81 Euro) bis
-1 867,78 S (135,73 Euro), so beträgt
-der Verkaufspreis .................. 2 232,00 S (162,20 Euro),
-2 800,01 S (203,44 Euro) bis
-2 909,56 S (211,39 Euro), so beträgt
-der Verkaufspreis .................. 3 346,00 S (243,10 Euro),
-5 000,01 S (363,31 Euro) bis
-5 111,11 S (371,37 Euro), so beträgt
-der Verkaufspreis .................. 5 750,00 S (417,80 Euro).
-2b. Werden Arzneimittel in einer zur Abgabe an die Verbraucher
-bestimmten fertigen Packung durch hausapothekenführende Ärzte
-abgegeben, darf der Verkaufspreis nicht höher sein als jener
-Verkaufspreis, der in der öffentlichen Apotheke verrechnet
-werden darf. Davon ausgenommen ist die Abgabe von
-Arzneispezialitäten mit einem Apothekeneinstandspreis von mehr
-als 2 800,00 S (203,43 Euro) an begünstigte Bezieher. Für
-Arzneispezialitäten für begünstigte Bezieher mit einem
-Apothekeneinstandspreis
-von 2 800,01 S (203,44 Euro) bis
-5 000,00 S (362,50 Euro) beträgt
-der Höchstzuschlag ................ 200,00 S (14,50 Euro),
-von 5.000,01 S (362,51 Euro) bis
-10 000,00 S (724,00 Euro) beträgt
-der Höchstzuschlag ................ 250,00 S (18,10 Euro),
-ab 10 000,01 S (724,01 Euro)
-beträgt der Höchstzuschlag ........ 300,00 S (21,80 Euro).
+  - A. aus den Preisen der zur Herstellung erforderlichen Arzneimittel,
+  - B. aus den Vergütungen für die Arbeiten, die nach den im Einzelfalle gegebenen Anweisungen zur Herstellung des abgabefertigen Arzneimittels aufgewendet werden müssen,
+  - C. aus dem Preis des zur Aufnahme des Arzneimittels verwendeten Gefäßes,
+  - D. aus dem Betrag der Mehrwertsteuer, soweit diese berechnet werden darf.
+- 2a. Werden Arzneimittel in einer zur Abgabe an die Verbraucher bestimmten fertigen Packung durch eine öffentliche Apotheke aus dem Handel bezogen und in dieser Packung abgegeben, so ist dem Apothekeneinstandspreis
+| bis zu 101,00 S (7,29 Euro) ein Zuschlag von 55% ....................... | (= 35,5% Rohverdienst), |
+| von 105,07 S (7,59 Euro) bis 216,00 S (15,70 Euro) ein Zuschlag von 49% ......................................................................................... | (= 32,9% Rohverdienst), |
+| von 223,51 S (16,26 Euro) bis 361,97 S (26,25 Euro) ein Zuschlag von 44% ......................................................................................... | (= 30,6% Rohverdienst), |
+| von 375,00 S (27,20 Euro) bis 868,50 S (63,09 Euro) ein Zuschlag von 39% ......................................................................................... | (= 28,1% Rohverdienst), |
+| von 900,92 S (65,45 Euro) bis 1 249,43 S (90,74 Euro) ein Zuschlag von 34% ......................................................................... | (= 25,4% Rohverdienst), |
+| von 1 297,86 S (94,27 Euro) bis 1 500,00 S (108,99 Euro) ein Zuschlag von 29% ......................................................................... | (= 22,5% Rohverdienst), |
+| von 1 560,49 S (113,39 Euro) bis 1 800,00 S (130,80 Euro) ein Zuschlag von 24% ......................................................................... | (= 19,4% Rohverdienst), |
+| von 1 867,79 S (135,74 Euro) bis 2 800,00 S (203,43 Euro) ein Zuschlag von 19,5% ...................................................................... | (= 16,3% Rohverdienst), |
+| von 2 909,57 S (211,40 Euro) bis 5.000,00 S (363,30 Euro) ein Zuschlag von 15% .......................................................................... | (= 13,0% Rohverdienst), |
+| und über 5.111,12 S (371,37 Euro) ein Zuschlag von 12,5% ........ hinzuzurechnen. | (= 11,1% Rohverdienst), |
+| Beträgt der Apothekeneinstandspreis der Arzneispezialitäten |
+| 101,01 S (7,30 Euro) bis 105,06 S (7,58 Euro), so beträgt der Verkaufspreis ................................................................................. | 156,50 S (11,30 Euro), |
+| 216,01 S (15,71 Euro) bis 223,50 S (16,25 Euro), so beträgt der Verkaufspreis ................................................................................. | 322,00 S (23,40 Euro), |
+| 361,98 S (26,26 Euro) bis 374,99 S (27,19 Euro), so beträgt der Verkaufspreis ................................................................................. | 521,00 S (37,80 Euro), |
+| 868,51 S (63,10 Euro) bis 900,91 S (65,44 Euro), so beträgt der Verkaufspreis ................................................................................. | 1 207,00 S (87,70 Euro), |
+| 1 249,44 S (90,75 Euro) bis 1 297,85 S (94,26 Euro), so beträgt der Verkaufspreis ................................................................................. | 1 674,00 S (121,60 Euro), |
+| 1 500,01 S (109,00 Euro) bis 1 560,48 S (113,38 Euro), so beträgt der Verkaufspreis ........................................................................... | 1 935,00 S (140,60 Euro), |
+| 1 800,01 S (130,81 Euro) bis 1 867,78 S (135,73 Euro), so beträgt der Verkaufspreis ........................................................................... | 2 232,00 S (162,20 Euro), |
+| 800,01 S (203,44 Euro) bis 2 909,56 S (211,39 Euro), so beträgt der Verkaufspreis ........................................................................... | 2 . 3 346,00 S (243,10 Euro), |
+| 5 000,01 S (363,31 Euro) bis 5 111,11 S (371,37 Euro), so beträgt der Verkaufspreis .......................................................................... | 5 750,00 S (417,80 Euro). |
+- 2b. Werden Arzneispezialitäten durch hausapothekenführende Ärztinnen/Ärzte abgegeben, darf der Verkaufspreis nicht höher sein als jener Verkaufspreis, der in öffentlichen Apotheken verrechnet werden darf.
 - 2c. Der Betrag der Mehrwertsteuer ist, soweit diese berechnet werden darf, hinzuzurechnen.
 Telegrammgebühr, Fernsprechgebühr, Porto, Zoll usw. darf der Apotheker dann berechnen, wenn ihm derartige besondere Unkosten nachweislich entstanden sind und der Besteller vorher auf sie hingewiesen worden war.
-Bei Bezug eines Arzneimittels aus einem Mitgliedstaat der Europäischen Union ist im Rahmen der gesamten Vertriebskette nur eine Großhandels- und eine Apothekenspanne zu verrechnen; Bezugsquelle und -preis sind auf Verlangen nachzuweisen.
+Bei Bezug eines Arzneimittels aus einem Mitgliedstaat der Europäischen Union ist im Rahmen der gesamten Vertriebskette nur eine Großhandels- und eine Apothekenspanne zu verrechnen;
+Bezugsquelle und -preis sind auf Verlangen nachzuweisen.
 - 3. Wenn auf dem Rezept Angaben fehlen, die die Preisberechnung beeinflussen, so sind sie vom Apotheker hinzuzufügen.
 - 4. Zur Ermittlung des Verkaufspreises der Arzneimittel sind die einzelnen nach den Bestimmungen unter Z 1 oder Z 2 errechneten Preise, Vergütungen und Zuschläge sowie der Betrag der Mehrwertsteuer, soweit diese berechnet werden darf, zusammenzuzählen; die einzelnen Posten sind nötigenfalls auf ganze Groschen (Cent) kaufmännisch zu runden. Aus der Summe ist der Verkaufspreis durch kaufmännische Rundung auf 50 Groschen (5 Cent) zu ermitteln.
 - 5. Auf dem Rezept sind gesondert zu vermerken:
@@ -246,211 +197,69 @@ Bei Bezug eines Arzneimittels aus einem Mitgliedstaat der Europäischen Union is
 - 6. Bei Inanspruchnahme der Apotheke außerhalb der festgesetzten Betriebszeiten beziehungsweise außerhalb einer Zeit, in der die Apotheke wegen des Bereitschaftsdienstes offen gehalten wird, ist der Apotheker berechtigt, in der Zeit von 20 Uhr bis 8 Uhr eine Zusatzgebühr von 41,67 S (3,00 Euro), an Sonn- und Feiertagen in der Zeit von 8 Uhr bis 20 Uhr eine Zusatzgebühr von 15,00 S (1,00 Euro) zu berechnen.
 Der hausapothekenführende Arzt darf bei Inanspruchnahme der Hausapotheke während der Zeit von 20 Uhr bis 7 Uhr eine Zusatzgebühr von 20,83 S (1,50 Euro) berechnen, wenn in einem dringenden Fall das Arzneimittel an einen in seiner Behandlung stehenden Kranken, jedoch ohne unmittelbar vorangegangene ärztliche Untersuchung oder Behandlung ausgefolgt wird. Dabei hat der hausapothekenführende Arzt auf dem Rezept "expeditio nocturna" und die Zeit der Expedition zu vermerken. Der hausapothekenführende Arzt darf die Zusatzgebühr bei Inanspruchnahme der Hausapotheke während der Zeit von 20 Uhr bis 7 Uhr auch dann berechnen, wenn das Rezept von einem anderen Arzt, der keine eigene Hausapotheke führt, ausgestellt wurde. Diese von Apothekern (hausapothekenführenden Ärzten) verrechenbaren Zusatzgebühren sind gesondert auf den Rezepten zu vermerken.
 Bei der Abgabe eines Arzneimittels, das der Suchtgiftverordnung 1997, BGBl. II Nr. 374/1997 in der gültigen Fassung, unterliegt, ist der Apotheker oder der hausapothekenführende Arzt befugt, eine Zusatzgebühr von 7,00 S (50 Cent) (Suchtgiftgebühr) zu verrechnen.
-II.
-Die Berechnung der Arzneimittelpreise
-  - a) Grundsätze zur Ermittlung der Preisansätze der Arzneitaxe:
+**II.**
+**Die Berechnung der Arzneimittelpreise**
+a) Grundsätze zur Ermittlung der Preisansätze der Arzneitaxe:
 - 7. Die Festsetzung der Preise in der Arzneitaxe geht von einem Grundansatz aus, der je nachdem es sich um ein Arzneimittel handelt, das von den Apotheken in rohem oder bearbeitetem Zustand gekauft oder im eigenen Apothekenbetrieb hergestellt wird, nach den Bestimmungen unter Z 8 oder 9 ermittelt wird.
 - 8. Der Grundansatz für Arzneimittel, die nicht im eigenen Apothekenbetrieb hergestellt, sondern in rohem oder bearbeitetem Zustand gekauft werden, wird in folgender Weise ermittelt:
 Zuerst wird der aus den Preismitteilungen von drei berechtigten Arzneimittelgroßhändlern errechnete Mittelpreis als Einkaufspreis einzelner Waren festgestellt. Maßgebend ist der Einkaufspreis für die übliche Einkaufsmenge (Großhandels-Meldung).
 Dem Einkaufspreis wird ein Zuschlag von 100% hinzugezählt.
 - 9. Der Grundansatz für Arzneimittel, die im eigenen Apothekenbetrieb hergestellt werden, ergibt sich aus den Ansätzen für die zur Herstellung im Einzelfalle verwendeten Arzneimittelmengen und der Vergütung für die zur Herstellung erforderlichen Arbeiten.
 Maßgebend ist die Herstellungsmenge von 1 kg, wenn üblicherweise 10 g oder mehr verordnet wird, andernfalls ist die Menge von 100 g maßgebend.
-Die Ansätze für die verwendeten Arzneimittelmengen werden durch Teilung der entsprechenden, nach Z 8 ermittelten Grundansätze im Verhältnis der verarbeiteten Mengen ermittelt. Für die Anfertigung wird, sofern die Herstellungsmenge von 1 kg der Preisberechnung zu Grunde gelegt wird, die entsprechende nachstehend bestimmte Vergütung, sofern die Herstellungsmenge von 100 g der Preisberechnung zu Grunde gelegt wird, unbeschadet der nachstehenden Bestimmung unter lit. a, ein Fünftel dieser Vergütung in die Berechnung eingesetzt.
+Die Ansätze für die verwendeten Arzneimittelmengen werden durch Teilung der entsprechenden, nach Z 8 ermittelten Grundansätze im Verhältnis der verarbeiteten Mengen ermittelt.
+Für die Anfertigung wird, sofern die Herstellungsmenge von 1 kg der Preisberechnung zu Grunde gelegt wird, die entsprechende nachstehend bestimmte Vergütung, sofern die Herstellungsmenge von 100 g der Preisberechnung zu Grunde gelegt wird, unbeschadet der nachstehenden Bestimmung unter lit. a, ein Fünftel dieser Vergütung in die Berechnung eingesetzt.
 Als Vergütungen sind in die Berechnung einzusetzen:
-a) für die Herstellung von
-Destillaten und kohlensäurefreiem
-Wasser, einschließlich aller
-Nebenarbeiten, für 1 kg oder
-weniger ........................ 60,50 S (4,40 Euro)
-b) für die Entkeimung nach den
-Bestimmungen des Arzneibuches, für
-1 kg ........................... 189,90 S (13,80 Euro)
-c) für das Kochen von Ölen oder
-weingeisthaltigen Flüssigkeiten,
-einschließlich des etwa
-erforderlichen Abdampfens, Pressens
-und Filterns, für 1 kg ......... 189,90 S (13,80 Euro)
-d) für die Herstellung von Mischungen
-von Flüssigkeiten, für 1 kg .... 24,80 S (1,80 Euro)
-e) für die Herstellung von Lösungen,
-einschließlich der Extraktion
-und Filtration von Salzen, für
-1 kg ........................... 48,20 S (3,50 Euro)
-von Balsamen oder Ölen, für
-1 kg ........................... 71,60 S (5,20 Euro)
-ist bei der Herstellung von
-Lösungen Erwärmen erforderlich,
-so erhöhen sich diese
-Vergütungen um je .............. 48,20 S (3,50 Euro)
-f) für die Herstellung von Ceraten,
-Pflastern oder Seifen, für
-1 kg ........................... 189,90 S (13,80 Euro)
-g) für die Mengung von feinen
-Pulvern, für 1 kg .............. 48,20 S (3,50 Euro)
-für die Mengung von Tees oder
-groben Pulvern, für 1 kg ....... 24,80 S (1,80 Euro)
-h) für die Herstellung von
-Salben, Pasten, für 1 kg
-ohne Schmelzen ................. 94,90 S (6,90 Euro)
-für die Herstellung von
-Emulsionen ohne Schmelzen ...... 119,70 S (8,70 Euro)
-wenn dabei Schmelzen
-erforderlich ist ............... 189,90 S (13,80 Euro)
-i) für die Herstellung von Tinkturen,
-Elixieren, Weinen oder Essigen,
-wenn dabei eine Extraktion von
-Pflanzenstoffen erforderlich ist,
-für 1 kg ....................... 238,00 S (17,30 Euro)
-Zum Ausgleich des bei der
-Herstellung von Tinkturen,
-Elixieren, Weinen und Essigen
-entstehenden Stoffverlustes wird
-die Summe aus den Ansätzen der
-Bestandteile und der Vergütung für
-die Arbeit um ein Neuntel erhöht.
-k) für die Herstellung von Sirupen,
-für 1 kg ....................... 94,90 S (6,90 Euro)
-wenn dabei eine Extraktion eines
-Arzneimittels erforderlich ist . 189,90 S (13,80 Euro)
-l) für die Herstellung von Extrakten
-auf je 1 kg der auszuziehenden
-Stoffe bei dünnen Extrakten .... 143,10 S (10,40 Euro)
-bei dicken Extrakten ........... 283,50 S (20,60 Euro)
-bei Trockenextrakten ........... 568,30 S (41,30 Euro)
-bei Fluidextrakten ............. 283,50 S (20,60 Euro)
+| a) | für die Herstellung von Destillaten und kohlensäurefreiem Wasser, einschließlich aller Nebenarbeiten, für 1 kg oder weniger ........................................................................................................ | 60,50 S (4,40 Euro) |
+| b) | für die Entkeimung nach den Bestimmungen des Arzneibuches, für 1 kg .......................................................................................... | 189,90 S (13,80 Euro) |
+| c) | für das Kochen von Ölen oder weingeisthaltigen Flüssigkeiten, einschließlich des etwa erforderlichen Abdampfens, Pressens und Filterns, für 1 kg ........................................................................... | 189,90 S (13,80 Euro) |
+| d) | für die Herstellung von Mischungen von Flüssigkeiten, für 1 kg ....................................................................................................... | 24,80 S (1,80 Euro) |
+| e) | für die Herstellung von Lösungen, einschließlich der Extraktion und Filtration von Salzen, für 1 kg ............................................... | 48,20 S (3,50 Euro) |
+| von Balsamen oder Ölen, für 1 kg ................................................ | 71,60 S (5,20 Euro) |
+| ist bei der Herstellung von Lösungen Erwärmen erforderlich, so erhöhen sich diese Vergütungen um je ......................................... | 48,20 S (3,50 Euro) |
+| f) | für die Herstellung von Ceraten, Pflastern oder Seifen, für 1 kg ....................................................................................................... | 189,90 S (13,80 Euro) |
+| g) | für die Mengung von feinen Pulvern, für 1 kg ............................ | 48,20 S (3,50 Euro) |
+| für die Mengung von Tees oder groben Pulvern, für 1 kg ........... | 24,80 S (1,80 Euro) |
+| h) | für die Herstellung von Salben, Pasten, für 1 kg ohne Schmelzen ....................................................................................................... | 94,90 S (6,90 Euro) |
+| für die Herstellung von Emulsionen ohne Schmelzen ................. | 119,70 S (8,70 Euro) |
+| wenn dabei Schmelzen erforderlich ist ........................................ | 189,90 S (13,80 Euro) |
+| i) | für die Herstellung von Tinkturen, Elixieren, Weinen oder Essigen, wenn dabei eine Extraktion von Pflanzenstoffen erforderlich ist, für 1 kg .............................................................. | 238,00 S (17,30 Euro) |
+| Zum Ausgleich des bei der Herstellung von Tinkturen, Elixieren, Weinen und Essigen entstehenden Stoffverlustes wird die Summe aus den Ansätzen der Bestandteile und der Vergütung für die Arbeit um ein Neuntel erhöht. |
+| k) | für die Herstellung von Sirupen, für 1 kg .................................... | 94,90 S (6,90 Euro) |
+| wenn dabei eine Extraktion eines Arzneimittels erforderlich ist | 189,90 S (13,80 Euro) |
+| l) | für die Herstellung von Extrakten auf je 1 kg der auszuziehenden Stoffe bei dünnen Extrakten ........................................................ | 143,10 S (10,40 Euro) |
+| bei dicken Extrakten .................................................................... | 283,50 S (20,60 Euro) |
+| bei Trockenextrakten ................................................................... | 568,30 S (41,30 Euro) |
+| bei Fluidextrakten ........................................................................ | 283,50 S (20,60 Euro) |
 Im vorstehenden unter lit. a bis l nicht verzeichnete Arbeiten sind nach den Bestimmungen unter Z 16 zu vergüten.
 - 10. Bei allen Berechnungen sind Bruchteile eines Groschens (Cents) auf einen vollen Groschen (Cent) kaufmännisch zu runden; dh. bei einem Wert bis 4 ist abzurunden, ab einem Wert von 5 ist aufzurunden. Ein Runden "von hinten", also von der letzten verfügbaren Dezimalstelle auf die vorletzte, von der vorletzten auf die vorvorletzte usw. ist nicht zulässig.
 - 11. Für Arzneimittel, die nach Stückzahl oder Flächenmaß eingekauft werden, finden die vorstehenden Bestimmungen sinngemäß Anwendung.
-  - b) Grundsätze zur Berechnung der Preise für Arzneimittel, die in
-der Arzneitaxe nicht angeführt sind:
+b) Grundsätze zur Berechnung der Preise für Arzneimittel, die in der Arzneitaxe nicht angeführt sind:
 - 12. Für Arzneimittel, die in der Arzneitaxe nicht angeführt sind, sind die Preise nach den vorstehenden Bestimmungen sinngemäß zu berechnen.
 - 13a. Ist zur Herstellung einer magistralen Zubereitung eine Arzneispezialität zu verwenden und weicht die verschriebene Menge vom Inhalt einer im Handel befindlichen Packung ab, ist bei der Preisberechnung von der nächstgrößeren Packung, die über der verschriebenen Menge liegt, auszugehen, sofern diese nicht mehr als das Zehnfache der kleinsten Packung beinhaltet. Für die verbrauchte Menge ist das Doppelte des aliquoten Apothekeneinstandspreises, jedoch nicht mehr als der Verkaufspreis der abgabefertigen Packung zu berechnen.
 - 13b. Wird zur Herstellung einer magistralen Zubereitung eine Arzneispezialität benötigt, für deren Haltbarkeit der Erzeuger nicht länger als zwei Jahre Gewähr leistet, ist die verschriebene Menge aus der geringstmöglichen Anzahl von im Handel befindlichen Packungen, bei der die geringste Restmenge verbleibt, zu entnehmen.
 Für die zur Gänze verbrauchten Packungen ist der Verkaufspreis zu berechnen. Von der kleinsten Packung, deren Inhalt nicht vollständig verbraucht wurde, ist für die verbrauchte Menge das Doppelte des aliquoten Apothekeneinstandspreises, jedoch höchstens der Verkaufspreis der ganzen Packung in Rechnung zu stellen.
 Von den eine Hausapotheke führenden Ärzten (Tierärzten) im Anbruch entnommene und an Patienten unmittelbar verabreichte Injektionen sind mit dem aliquoten Teil des Apothekenverkaufspreises der größten für den Bezug durch hausapothekenführende Ärzte in Betracht kommenden Normalpackung zu verrechnen.
-  - c) Grundsätze zur Berechnung der Preise für die zur Herstellung
-eines Arzneimittels erforderlichen Arzneimittelmengen:
+c) Grundsätze zur Berechnung der Preise für die zur Herstellungeines Arzneimittels erforderlichen Arzneimittelmengen:
 - 14. Die Preise für die zur Anfertigung eines Arzneimittels erforderlichen Arzneimittelmengen werden nach Verhältnis der verwendeten Mengen aus den in der Arzneitaxe festgesetzten Preisansätzen berechnet.
 Für Arzneimittel, die nach Stückzahl oder Flächenmaß berechnet werden, finden die vorstehenden Bestimmungen sinngemäß Anwendung.
 - 15. Der niedrigste in die Berechnung des Verkaufspreises eines Arzneimittels einzusetzende Preis beträgt für gereinigtes (destilliertes) Wasser 70 Groschen (5 Cent), für alle anderen in der Arzneitaxe angeführte Mittel 4,20 Schilling (30 Cent). Der niedrigste Preis für Arzneimittel, die in der Arzneitaxe nicht angeführt sind, beträgt 4,20 Schilling (30 Cent). Für die zur Herstellung isotoner Lösungen, zB Augentropfen und Augenwässer, erforderlichen Hilfsstoffe (Natriumchlorid oder Kaliumnitrat) darf ein Mindestansatz von 4,20 Schilling (30 Cent) verrechnet werden.
 Für die zur Einstellung einer Lösung auf einen bestimmten pH-Wert erforderlichen Pufferlösungen inklusive des allfälligen Zusatzes eines Konservierungsmittels beträgt der Mindestansatz 4,20 Schilling (30 Cent).
-  - d) Vergütungen für die zur Herstellung der vom Apotheker zur Abgabe vorbereiteten Arzneimittel aufgewendeten Arbeiten (Rezepturtaxe):
+d) Vergütungen für die zur Herstellung der vom Apotheker zur Abgabe vorbereiteten Arzneimittel aufgewendeten Arbeiten (Rezepturtaxe):
 - 16. Für die Herstellung eines Arzneimittels und seine Vorbereitung zur Abgabe wird einschließlich eines etwa erforderlichen Papierbeutels vergütet:
-Apotheke Haus-
-apotheke
-Schilling Schilling
-(Euro) (Euro)
-a) für ein Arzneimittel bis 300 g, das
-durch Mischen mehrerer Flüssigkeiten
-bereitet wird, sowie für die Mengung
-von geschnittenen Pflanzenteilen
-bis zu 100 g 13,80 6,90
-(1,00) (0,50)
-einschließlich einer Teilung bis zu
-6 Teilen 27,50 10,50
-(2,00) (0,75)
-b) für Lösung oder Anreibung eines oder
-mehrerer nicht flüssiger Arzneimittel
-(ausgenommen das Gebrauchsfertigmachen
-einer Arzneispezialität), für die
-Herstellung von Schleim aus
-Eibischwurzel, Traganth, Quittensamen
-oder dgl. bis 300 g, einschließlich
-einer Teilung bis zu 6 Teilen, für die
-Mengung von Pulvern, für die
-Herstellung von Granulaten, Pasten,
-Salben bis zu 100 g einschließlich einer
-Teilung bis zu 6 Teilen, für die
-Anfertigung von abgeteilten Pulvern bis
-zu 6 Stück, für die Herstellung von
-Tabletten oder Pastillen bis zu 6 Stück,
-für die Herstellung von Pillen bis zu
-30 Stück, von Pillen über je 2 g und
-von Bissen für Tiere bis zu 3 Stück
-einschließlich des Bestreuungsmittels,
-für das Streichen eines Pflasters bis
-zu 100 cm2, für die Herstellung eines
-Pflasters bis zu 100 g einschließlich
-des Streichens desselben bis zu
-100 cm2, für die Herstellung von
-rektal oder vaginal zu
-verabreichenden Zäpfchen, Kugeln
-oder Stäbchen bis zu 3 Stück 34,40 13,80
-(2,50) (1,00)
-Gebrauchsfertigmachung von
-Arzneispezialitäten 13,80 13,80
-(1,00) (1,00)
-c) für die Herstellung einer Abkochung
-oder eines Aufgusses, einer Tinktur,
-einer Emulsion, einer Gallerte, einer
-Saturation bis zu 300 g, einschließlich
-einer Teilung bis zu 6 Teilen, für das
-Abdampfen einer Flüssigkeit bis zu
-100 g, für das Füllen, Zuschmelzen von
-Ampullen bis zu 3 Stück 41,30 13,80
-(3,00) (1,00)
-d) für das Entkeimen oder Auskochen
-eines Gefäßes bis zu einer
-Inhaltsmenge von 300 ml oder eines
-Gerätes, für das Entkeimen eines
-Arzneimittels nebst Gefäß bis 300 g,
-für die Herstellung einer Lösung
-unter aseptischen Bedingungen nebst
-Gefäß bis 300 g (ausgenommen das
-Lösen einer Arzneispezialität),
-auch bei Abgabe in geteilter oder
-vervielfältigter Form bis zu
-3 Teilen nebst Gefäß, für die
-Herstellung von Augentropfen unter
-aseptischen Bedingungen nebst Gefäß
-bis zu 30 g 55,00 13,80
-(4,00) (1,00)
-Lösen oder Mischen einer
-Arzneispezialität 27,50 -
-(2,00)
-e) für das Füllen von Kapseln
-einschließlich der Vergütung für
-die Kapseln bis zu 6 Stück ist ein
-Zuschlag von 13,80 3,45
-(1,00) (0,25)
-zu berechnen; der gleiche Zuschlag
-ist für die Herstellung einer
-isotonen Lösung ohne bestimmten
-ph-Wert unter aseptischen Bedingungen
-bis zu 300 g (Augentropfen bis zu
-30 g) zu berechnen; dieser Zuschlag
-ist dreifach zu berechnen, wenn eine
-Lösung bis zu 300 g (Augentropfen bis
-zu 30 g) auf einen bestimmten ph-Wert
-eingestellt werden soll
-f) bei Überschreitung der unter lit. a
-bis e angegebenen Gewichtsmengen,
-Stückzahlen oder Flächenmaße ist für
-jede darüber hinaus abzugebende
-kleinere bis gleich große Menge ein
-Zuschlag von 6,90 3,45
-(0,50) (0,25)
-zu verrechnen;
-g) Zusatzvergütung im Rahmen eines
-Suchtgiftprogrammes je
-Dauerverordnung 206,40 -
-(15,00)
-h) Vergütung für jede Füllung von
-parenteralen Applikationshilfen
-(zB Schmerzpumpen) 96,30 -
-(7,00)
-  - i) sind zur Herstellung eines Arzneimittels Arbeiten aus
-verschiedenen der oben angegebenen
-Gruppen lit. a bis c auszuführen,
-so ist nur die jeweils höchste
-Vergütung zu berechnen. Sind zur Herstellung eines Arzneimittels
-mehrere Arbeiten derselben Gruppe
-erforderlich, so ist die
-entsprechende Vergütung nur einmal
-zu berechnen
-  - e) Vergütung für Gefäße:
-    - 17. Für die Aufnahme der Arzneimittel ist ein zweckmäßiges Abgabebehältnis zu verwenden. Die Auswahl der Gefäße wird vor allem von den chemisch/physikalischen Eigenschaften des Arzneimittels und der vorgesehenen Art der Anwendung bestimmt. Die Arzneimittel sind unter Verwendung der geringstmöglichen Zahl von Gefäßen abzugeben.
-    - 18. Für die Gefäße, in denen die Arzneimittel abgegeben werden, gelten die in der Taxe der Gefäße festgesetzten Preise.
+| Apotheke | Hausapotheke |
+| Schilling (Euro) | Schilling (Euro) |
+| a) | für ein Arzneimittel bis 300 g, das durch Mischen mehrerer Flüssigkeiten bereitet wird, sowie für die Mengung von geschnittenen Pflanzenteilen bis zu 100 g einschließlich einer Teilung bis zu 6 Teilen | 13,80 (1,00) 27,50 (2,00) | 6,90 (0,50) 10,50 (0,75) |
+| b) | für Lösung oder Anreibung eines oder mehrerer nicht flüssiger Arzneimittel (ausgenommen das Gebrauchsfertigmachen einer Arzneispezialität), für die Herstellung von Schleim aus Eibischwurzel, Traganth, Quittensamen oder dgl. bis 300 g, einschließlich einer Teilung bis zu 6 Teilen, für die Mengung von Pulvern, für die Herstellung von Granulaten, Pasten, Salben bis zu 100 g einschließlich einer Teilung bis zu 6 Teilen, für die Anfertigung von abgeteilten Pulvern bis zu 6 Stück, für die Herstellung von Tabletten oder Pastillen bis zu 6 Stück, für die Herstellung von Pillen bis zu 30 Stück, von Pillen über je 2 g und von Bissen für Tiere bis zu 3 Stück einschließlich des Bestreuungsmittels, für das Streichen eines Pflasters bis zu 100 cm2, für die Herstellung eines Pflasters bis zu 100 g einschließlich des Streichens desselben bis zu 100 cm2, für die Herstellung von rektal oder vaginal zu verabreichenden Zäpfchen, Kugeln oder Stäbchen bis zu 3 Stück Gebrauchsfertigmachung von Arzneispezialitäten | 34,40 (2,50) 13,80 (1,00) | 13,80 (1,00) 13,80 (1,00) |
+| c) | für die Herstellung einer Abkochung oder eines Aufgusses, einer Tinktur, einer Emulsion, einer Gallerte, einer Saturation bis zu 300 g, einschließlich einer Teilung bis zu 6 Teilen, für das Abdampfen einer Flüssigkeit bis zu 100 g, für das Füllen, Zuschmelzen von Ampullen bis zu 3 Stück | 41,30 (3,00) | 13,80 (1,00) |
+| d) | für das Entkeimen oder Auskochen eines Gefäßes bis zu einer Inhaltsmenge von 300 ml oder eines Gerätes, für das Entkeimen eines Arzneimittels nebst Gefäß bis 300 g, für die Herstellung einer Lösung unter aseptischen Bedingungen nebst Gefäß bis 300 g (ausgenommen das Lösen einer Arzneispezialität), auch bei Abgabe in geteilter oder vervielfältigter Form bis zu 3 Teilen nebst Gefäß, für die Herstellung von Augentropfen unter aseptischen Bedingungen nebst Gefäß bis zu 30 g Lösen oder Mischen einer Arzneispezialität | 55,00 (4,00) 27,50 (2,00) | 13,80 (1,00) - |
+| e) | für das Füllen von Kapseln einschließlich der Vergütung für die Kapseln bis zu 6 Stück ist ein Zuschlag von zu berechnen; der gleiche Zuschlag ist für die Herstellung einer isotonen Lösung ohne bestimmten ph-Wert unter aseptischen Bedingungen bis zu 300 g (Augentropfen bis zu 30 g) zu berechnen; dieser Zuschlag ist dreifach zu berechnen, wenn eine Lösung bis zu 300 g (Augentropfen bis zu 30 g) auf einen bestimmten ph-Wert eingestellt werden soll | 13,80 (1,00) | 3,45 (0,25) |
+| f) | bei Überschreitung der unter lit. a bis e angegebenen Gewichtsmengen, Stückzahlen oder Flächenmaße ist für jede darüber hinaus abzugebende kleinere bis gleich große Menge ein Zuschlag von zu verrechnen; | 6,90 (0,50) | 3,45 (0,25) |
+| g) | Zusatzvergütung im Rahmen eines Suchtgiftprogrammes je Dauerverordnung | 206,40 (15,00) | - |
+| h) | Vergütung für jede Füllung von parenteralen Applikationshilfen (zB Schmerzpumpen) | 96,30 (7,00) | - |
+| i) | sind zur Herstellung eines Arzneimittels Arbeiten aus verschiedenen der oben angegebenen Gruppen lit. a bis c auszuführen, so ist nur die jeweils höchste Vergütung zu berechnen. Sind zur Herstellung eines Arzneimittels mehrere Arbeiten derselben Gruppe erforderlich, so ist die entsprechende Vergütung nur einmal zu berechnen |
+e) Vergütung für Gefäße:
+- 17. Für die Aufnahme der Arzneimittel ist ein zweckmäßiges Abgabebehältnis zu verwenden. Die Auswahl der Gefäße wird vor allem von den chemisch/physikalischen Eigenschaften des Arzneimittels und der vorgesehenen Art der Anwendung bestimmt. Die Arzneimittel sind unter Verwendung der geringstmöglichen Zahl von Gefäßen abzugeben.
+- 18. Für die Gefäße, in denen die Arzneimittel abgegeben werden, gelten die in der Taxe der Gefäße festgesetzten Preise.
 Für die Gefäßauswahl gelten folgende Mindestanforderungen:
 Trockene Arzneimittel, ungeteilte Pulvermischungen, geschnittene Pflanzenteile und Teemischungen in Papierbeuteln; Kapseln, Tabletten, Pastillen, Pillen, Granulate sowie trockene Arzneimittel, die vorsichtig aufzubewahren sind und ungeteilte trockene Mischungen, die vorsichtig oder sehr vorsichtig aufzubewahrende Arzneimittel enthalten, in Salbentiegeln;
 dickflüssige Emulsionen und Suspensionen in Weithalsgefäßen aus Kunststoff;
@@ -460,23 +269,20 @@ Gele und Augensalben in Salbentuben;
 Augentropfen in entkeimten Augentropfflaschen;
 magistral herzustellende entkeimte Lösungen in den laut Gefäßtaxe vorgesehenen Gläsern aus Neutralglas;
 tropfenweise einzunehmende Arzneimittel in Glasflaschen mit Tropfeinsatz, Nasentropfen in Pipettenflaschen, abgeteilte Pulver in Faltkartons.
-    - 19. Für die Gefäße, in denen die Arzneimittel abgegeben werden, gelten die in der Taxe der Gefäße festgesetzten Preise.
-III.
-Besondere Bestimmungen für die Preisberechnung und die Abgabe von Arzneimitteln auf Kosten des Bundes, der Länder und der Gemeinden
-sowie der von ihnen verwalteten öffentlichen Fonds und Anstalten,
-der Träger der Sozialversicherung und gemeinnütziger
-Krankenanstalten
-    - 20. Werden Arzneimittel in zur Abgabe an die Verbraucher bestimmten Packungen mit verschieden großem Inhalt in den Handel gebracht, so ist, wenn in der Verordnung eine genaue Angabe über den Inhalt fehlt, die kleinste Packung abzugeben und zu berechnen, bei Verordnung einer großen Packung die nächstgrößere (zweitkleinste).
+- 19. Für die Gefäße, in denen die Arzneimittel abgegeben werden, gelten die in der Taxe der Gefäße festgesetzten Preise.
+**III.**
+**Besondere Bestimmungen für die Preisberechnung und die Abgabe von Arzneimitteln auf Kosten des Bundes, der Länder und der Gemeinden sowie der von ihnen verwalteten öffentlichen Fonds und Anstalten, der Träger der Sozialversicherung und gemeinnütziger Krankenanstalten**
+- 20. Werden Arzneimittel in zur Abgabe an die Verbraucher bestimmten Packungen mit verschieden großem Inhalt in den Handel gebracht, so ist, wenn in der Verordnung eine genaue Angabe über den Inhalt fehlt, die kleinste Packung abzugeben und zu berechnen, bei Verordnung einer großen Packung die nächstgrößere (zweitkleinste).
 Weicht die verordnete Menge vom Inhalt einer Packung ab, so ist die nächstkleinere Packung oder ein Vielfaches dieser Packung, jedoch nicht mehr als die verordnete Menge, abzugeben und zu berechnen.
 Verordnet der Arzt zum äußerlichen Gebrauch bestimmte Arzneimittel, die in zur Abgabe an die Verbraucher bestimmten Packungen mit verschiedenem Gehalt an wirksamen Stoffen in den Handel gebracht werden, ohne nähere Angabe über diesen Gehalt, so ist, sofern der verordnende Arzt nicht zu erreichen ist, das Arzneimittel mit dem schwächsten Gehalt an wirksamen Stoffen abzugeben und zu berechnen.
 Werden Arzneimittel in gleich großen, aber verschieden aufgemachten zur Abgabe an die Verbraucher bestimmten Packungen in den Handel gebracht, so ist das Arzneimittel in der billigeren Packung abzugeben und zu berechnen.
-    - 21. Die Abgabe von Gefäßen auf Rechnung der begünstigten Bezieher hat zu den unter Z 18 angeführten Mindestanforderungen zu erfolgen.
+- 21. Die Abgabe von Gefäßen auf Rechnung der begünstigten Bezieher hat zu den unter Z 18 angeführten Mindestanforderungen zu erfolgen.
 Die Abgabe von Salben, Pasten, weichen Seifen, Gallerten, gepressten Zäpfchen und Vaginalkugeln, Stäbchen und Ampullen hat je nach Erfordernis in Salbentiegeln bzw. Salbentuben zu erfolgen, in Mengen über 100 g jedenfalls in Salbentiegeln.
-    - 22. Die Zusatzgebühr nach Z 6 darf von Apotheken nur dann den in Überschrift zu Abschnitt III angeführten Beziehern verrechnet werden, wenn das Rezept den handschriftlichen Vermerk des Arztes "expeditio nocturna" oder einen anderen Vermerk des Arztes (zB "Erste Hilfe", "per. vit."), der auf die Dringlichkeit einer Arzneimittelabgabe während der Sperrzeit hinweist, enthält.
+- 22. Die Zusatzgebühr nach Z 6 darf von Apotheken nur dann den in Überschrift zu Abschnitt III angeführten Beziehern verrechnet werden, wenn das Rezept den handschriftlichen Vermerk des Arztes "expeditio nocturna" oder einen anderen Vermerk des Arztes (zB "Erste Hilfe", "per. vit."), der auf die Dringlichkeit einer Arzneimittelabgabe während der Sperrzeit hinweist, enthält.
 Anderenfalls ist sie vom Überreicher des Rezeptes einzuheben. Wird sie dem Versicherungsträger verrechnet, so ist die Zeit der Inanspruchnahme der Apotheke auf dem Rezept zu vermerken und vom Expedienten die Unterschrift beizusetzen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40041937","since":"2003-07-01","amended_by":"BGBl. II Nr. 298/2003"} -->
+<!-- {"label":"Anl. 2","id":"NOR40048948","since":"2004-01-01","amended_by":"BGBl. II Nr. 629/2003"} -->
 
 Anlage B
 Gramm Cent
@@ -489,7 +295,7 @@ Absinthii tinctura composita 10 29
 Acaciae gummi 10 60
 Acaciae gummi desenzymatum 10 166
 Acaciae gummi mucilago 10 29
-Aceton 10 10
+Aceton 10 11
 Acetylcystein 1 182
 Acetyldigoxin (alpha-Acet...) 0,01
 Acetylmethionin 10
@@ -513,7 +319,7 @@ Aloes tinctura composita *) 10 42
 Althaeae flos *) 10 99
 Althaeae folium 10 20
 Althaeae radix 10 36
-Althaeae radix (pulv.) 10 54
+Althaeae radix (pulv.) 10 62
 Althaeae sirupus 10 18
 Aluminiumacetattartrat *) 10
 Aluminiumchlorid Hexahydrat 10 39
@@ -529,15 +335,15 @@ Aminobenzoesäure/(para-Amino...) 10 277
 Ammoniak 100 85
 Ammoniakemulsion 100 540
 Ammoniak-Kampferemulsion 100 648
-Ammoniak-Lösung/Konzentrierte 10 9
-Ammoniumacetat krist.gereinigt *) 10 79
+Ammoniak-Lösung/Konzentrierte 10 10
+Ammoniumacetat krist.gereinigt *) 10 89
 Ammoniumbituminosulfonat 1
 Ammoniumbromid 10 240
 Ammoniumcarbonat (pulv.) *) 10 7
 Ammoniumchlorid 10 14
 Ammoniumnitrat *) 10
 Ammoniumphosphat *) 10
-Ammoniumsulfat *) 10 52
+Ammoniumsulfat *) 10 58
 Amygdalae oleum raffinatum 10 23
 Amygdalae oleum virginum 10
 Amygdalarum aetheroleum *) 1 4
@@ -563,7 +369,7 @@ Arachidis oleum hydrogenatum 10 29
 Arnicae flos 10 144
 Arnicae radix 10 753
 Arnicae tinctura 10 40
-Aromatische Salbe 10 54
+Aromatische Salbe 10 60
 Artemisiae herba *) 10 20
 Artemisiae radix *) 10 82
 Asa foetida *) 10 255
@@ -575,7 +381,7 @@ Aurantii amari extractum fluidum 10 115
 Aurantii amari floris aqua *) 10 19
 Aurantii amari flos 10 174
 Aurantii amari folium *) 10 51
-Aurantii amari pericarpii aetheroleum *) 1 6
+Aurantii amari pericarpii aetheroleum *) 1 7
 Aurantii amari pericarpium 10 24
 Aurantii amari sirupus 10 25
 Aurantii amari tinctura 10 28
@@ -588,11 +394,11 @@ Basilici herba *) 10 31
 Basiscreme (Glaxo) 10 29
 Basissalbe (Glaxo) 10 29
 Basunguent 10 20
-Belladonnae folii extractum siccum normatum 1 66
+Belladonnae folii extractum siccum normatum 1 95
 Belladonnae folium 10 60
 Belladonnae pulvis normatus 10
 Belladonnae radix 10 68
-Belladonnae tinctura 10 79
+Belladonnae tinctura 10 91
 Bellidis flos *) 10 41
 Bentonit 10 151
 Benzaldehyd *) 10
@@ -617,7 +423,7 @@ Betainhydrochlorid 1 36
 Betamethason-V 1,22% Cordes (r) RK 1 85
 Betamethasonvalerat 0,01
 Betulae folium 10 20
-Betulae pix *) 10 31
+Betulae pix *) 10 44
 Bimsstein (pulv.) *) 10 4
 Biobase 10 47
 Biotin 0,1 393
@@ -626,8 +432,8 @@ Bismutcarbonat 1
 Bismutnitrat/Schweres, basisches 1
 Bitterorangenwein 100
 Blei(II)-oxid 10 76
-Bleipflaster/Einfaches *) 10 40
-Bleipflastersalbe *) 10 69
+Bleipflaster/Einfaches *) 10 46
+Bleipflastersalbe *) 10 85
 Boldi folium 10 23
 Boraginis herba *) 10 25
 Boraginis oleum *) 1 43
@@ -639,8 +445,8 @@ Bucco folium *) 10 173
 Bufexamac 1 244
 Bursae pastoris herba *) 10 20
 Cacao oleum 10 45
-Cajeputi aetheroleum rectificatum *) 1 19
-Calami aetheroleum *) 1 47
+Cajeputi aetheroleum rectificatum *) 1 23
+Calami aetheroleum *) 1 51
 Calami radix 10 24
 Calami radix (decorticata) *) 10 35
 Calami radix (pulv.) 10 28
@@ -657,7 +463,7 @@ Calciumchlorid 10 33
 Calciumchlorid/Getrocknetes *) 10 48
 Calciumcitrat 10 23
 Calciumfluorid *) 1
-Calciumgluconat 10 36
+Calciumgluconat 10 40
 Calciumglycerophosphat 10 239
 Calciumhydrogenphosphat-Dihydrat 10 20
 Calciumhydroxid 10 8
@@ -666,13 +472,13 @@ Calciumlactat-Pentahydrat 10 32
 Calciumlävulinat-Dihydrat 10
 Calciumpantothenat 1 11
 Calciumphosphinat *) 1
-Calendulae extractum fluidum *) 10 148
-Calendulae flos 10 28
+Calendulae extractum fluidum *) 10 181
+Calendulae flos 10 32
 Campher (D-Campher) 10 122
 Campher/Racemischer 10 30
 Campherlösung/Alkoholische 10 18
 Campherlösung/Ölige 10 56
-Campheröl *) 10 45
+Campheröl *) 10 50
 Camphersalbe *) 10 58
 Capilli veneris herba *) 10 49
 Capsici extractum 1 241
@@ -685,15 +491,15 @@ Carbo Ligni pulveratus *) 10 30
 Carbopol 940 (R) 10 147
 Cardamomi aetheroleum *) 1
 Cardui benedicti herba 10 18
-Cardui mariae fructus *) 10 19
+Cardui mariae fructus *) 10 21
 Carmellose-Natrium 10 70
 Carnaubawachs 10
 Carrageen 10 59
-Carvi aetheroleum 1 38
+Carvi aetheroleum 1 43
 Carvi fructus 10 17
 Carvi fructus (pulv.) 10 32
 Carvi spiritus (3‰) *) 10 9
-Caryophylli floris aetheroleum 1 16
+Caryophylli floris aetheroleum 1 20
 Caryophylli flos 10 48
 Caryophylli flos (pulv.) 10 54
 Caryophylli tinctura *) 10 32
@@ -706,7 +512,7 @@ Catechu *) 10 79
 Cedri ligni oleum *) 10 164
 Cefaloridin *) 1
 Celluloseacetatphthalat 1
-Centaurii herba 10 23
+Centaurii herba 10 31
 Centellae asiaticae herba 10 42
 Cerasorum stipes *) 10 29
 Cetrimid 1
@@ -715,10 +521,10 @@ Cetylpalmitat 10 29
 Cetylpyridiniumchlorid 0,1
 Cetylstearylalkohol (Typ A)/Emulgierender 10 31
 Chamaenerii herba angustifolii *) 10 32
-Chamomillae romanae flos 10 75
+Chamomillae romanae flos 10 96
 Chelidonii herba 10 32
 Chenopodii ambrosioidis herba *) 10 14
-Chinawein 100 255
+Chinawein 100 281
 Chinidinhydrochlorid *) 1 135
 Chinidinsulfat 1 200
 Chinindihydrochlorid 1
@@ -757,12 +563,12 @@ Cinnamomi chinensis (Cassiae) cortex *) 10 36
 Cinnamomi cortex 10 57
 Cinnamomi cortex (pulv.) 10 56
 Cinnamomi tinctura 10 37
-Cinnamomi zeylanici corticis aetheroleum 0,1 20
+Cinnamomi zeylanici corticis aetheroleum 0,1 22
 Citri pericarpium *) 10 27
 Citronellae aetheroleum 1 12
 Citronellae Spiritus (3‰) *) 10 8
 Citronensäure-Monohydrat 10 9
-Clioquinol *) 1 88
+Clioquinol *) 1 113
 Clobetasol 0,5% Cordes (R) RK 1 96
 Clotrimazol 0,1 15
 Clotrimazol 10% Cordes (R) RK 1 47
@@ -778,7 +584,7 @@ Coffeincitrat 1 18
 Coffein-Monohydrat 1 29
 Coffein-Natriumbenzoat 1 6
 Coffein-Natriumsalicylat 1 11
-Colae extractum 1 34
+Colae extractum 1 45
 Colae extractum fluidum 10 342
 Colae semen 10 25
 Colae semen (pulv.) 10 32
@@ -790,11 +596,11 @@ Colophonium 100 128
 Condurango cortex 10 30
 Condurango extractum fluidum 10 135
 Condurango tinctura *) 10 29
-Convolvuli herba *) 10 31
+Convolvuli herba *) 10 39
 Cordes (R) Basis 10 65
 Cordes (R) RK 10 92
 Coriandri aetheroleum *) 1
-Coriandri fructus 10 16
+Coriandri fructus 10 18
 Coriandri fructus (pulv.) 10 18
 Corticotropin 0,1
 Cortisonacetat 0,1
@@ -804,11 +610,11 @@ Crataegi tinctura (1 : 5) *) 10 37
 Croci flos 1 324
 Cubebae fructus *) 10 93
 Cucurbitae semen *) 10 21
-Cumarin *) 0,1 4
+Cumarin *) 0,1 7
 Cupressi aetheroleum *) 1
 Curcumae xanthorrhizae rhizoma 10 40
 Curcumae xanthorrhizae rhizoma (pulv.) 10 36
-Cyani flos *) 10 165
+Cyani flos *) 10 210
 Cyanocobalamin 0,01
 Cydoniae semen *) 10 128
 Decoderm (R) Basis 10 28
@@ -845,7 +651,7 @@ Droserae herba *) 10 101
 Dulcamarae stipes *) 10 41
 Ebuli radix *) 10 21
 Echinaceae angustifolii herba *) 10 48
-Einfache Salbe 10 81
+Einfache Salbe 10 103
 Eisen/Gepulvertes *) 10 84
 Eisen(II)-chlorid *) 10
 Eisen(II)-gluconat 1
@@ -856,7 +662,7 @@ Eisen(III)-chloridlösung 10 14
 Eisenammoniumcitrat *) 1
 Eisenglycerophosphat *) 1 13
 Eisenlactat *) 10
-Eisenlösung/Aromatische 100 236
+Eisenlösung/Aromatische 100 286
 Eisenzucker 10 30
 Eleutherococci radix 10 45
 Emetindihydrochlorid-Pentahydrat 0,01
@@ -866,7 +672,7 @@ Ephedrin/Wasserfreies 0,1
 Ephedrin-Hemihydrat 0,1
 Ephedrinhydrochlorid 0,1 5
 Epinephrinhydrogentartrat 0,01 10
-Epinephrinhydrogentartrat-Lösung 0,1% 1 21
+Epinephrinhydrogentartrat-Lösung 0,1% 1 26
 Equiseti herba 10 14
 Ergocalciferol 0,01
 Ergometrinhydrogenmaleat 0,01
@@ -879,7 +685,7 @@ Essig *) 100 35
 Essigsäure 10 8
 Essigsäure/Verdünnte 10 4
 Essigsäure 99% 10 16
-Essigsaure-weinsaure Tonerdelösung 100 179
+Essigsaure-weinsaure Tonerdelösung 100 197
 Estradiolbenzoat 0,1 140
 Estradiol-Hemihydrat 0,1 374
 Etacrynsäure 1
@@ -917,7 +723,7 @@ Faex medicinalis siccata zur Pillenbereitung 10
 Fagi pix 10 10
 Flufenaminsäure *) 1
 Fluorescein-Natrium 0,1 10
-Foeniculi aetheroleum 1 16
+Foeniculi aetheroleum 1 20
 Foeniculi amari fructus 10 20
 Foeniculi amari fructus (pulv.) 10 23
 Foeniculi aqua 10 19
@@ -926,31 +732,31 @@ Foeniculi spiritus (3‰) *) 10 8
 Folsäure 0,1 64
 Formaldehyd-Lösung 35% 10 7
 Formaldehyd-Seifenlösung 100
-Fragariae folium *) 10 22
+Fragariae folium *) 10 27
 Frangulae cortex 10 20
 Frangulae cortex (pulv.) 10 28
 Frangulae corticis extractum fluidum 10
 Frangulae corticis extractum siccum normatum 1
 Fructose 10 18
 Fuchsin *) 1
-Fucus 10 57
+Fucus 10 67
 Fumariae herba *) 10 23
 Furosemid 0,1
 Galactose 10
 Galangae radix *) 10 39
-Galeopsidis herba *) 10 34
+Galeopsidis herba *) 10 38
 Galla 10 76
 Gallae tinctura 10 41
-Gaultheriae aetheroleum *) 1 22
+Gaultheriae aetheroleum *) 1 47
 Gelatine (pulv.) 10 35
 Genistae tinctoriae herba *) 10 34
 Gentamicin 1% Cordes (R) RK 1 48
 Gentianae extractum 1
-Gentianae radix 10 46
-Gentianae radix (pulv.) 10 68
-Gentianae tinctura 10 32
-Gentianaviolett 1 205
-Geranii aetheroleum *) 1 68
+Gentianae radix 10 58
+Gentianae radix (pulv.) 10 77
+Gentianae tinctura 10 37
+Gentianaviolett 1 170
+Geranii aetheroleum *) 1 82
 Ginseng radix 10 373
 Gips/Gebrannter 100 30
 Glucose/Wasserfreie 10
@@ -976,14 +782,14 @@ Guajacolcarbonat *) 1
 Guajazulen *) 0,1
 Guarana (pulv.) *) 1 7
 Halothan 1
-Hamamelidis cortex *) 10 71
-Hamamelidis corticis aqua *) 10 95
+Hamamelidis cortex *) 10 84
+Hamamelidis corticis aqua *) 10 116
 Hamamelidis extractum fluidum *) 1 21
 Hamamelidis folium 10 67
 Harnstoff 10 19
 Harpagophyti radix 10 44
 Hartfett 10 25
-Hartparaffin 10 11
+Hartparaffin 10 13
 Harunganae cortex *) 10 87
 Harunganae folium *) 10 54
 Hederae terrestris herba *) 10 30
@@ -992,7 +798,7 @@ Heparin-Natrium 0,1
 Hepaticae herba *) 10 79
 Herniariae herba 10 22
 Hibisci sabdariffae flos 10 24
-Hippocastani extractum fluidum *) 10 97
+Hippocastani extractum fluidum *) 10 116
 Hippocastani folium *) 10 20
 Hippocastani semen *) 10 19
 Hirudo *) 1 St.
@@ -1002,7 +808,7 @@ Holzessig/Gereinigter *) 100 219
 Homatropinhydrobromid 0,01 7
 Homatropinhydrochlorid *) 0,01
 Homatropinmethylbromid 0,01
-Hydrochinon *) 1 65
+Hydrochinon *) 1 88
 Hydrocortison 0,1
 Hydrocortisonacetat 0,1 42
 Hydroxychinolin-Kaliumsulfat 1
@@ -1018,7 +824,7 @@ Imperatoriae radix *) 10 176
 Indometacin 1 190
 Inosit 1 27
 Iod 1 19
-Iod-Iodatlösung 10 13
+Iod-Iodatlösung 10 19
 Iodlösung/Alkoholische 10 14
 Iodlösung/Wässerige 10 8
 Iodoform 1 57
@@ -1059,7 +865,7 @@ Kaliummonohydrogenphosphat 10 123
 Kalium-Natriumtartrat 10 48
 Kaliumnitrat 10 39
 Kaliumnitrit *) 10
-Kaliumpermanganat 10 47
+Kaliumpermanganat 10 71
 Kaliumphosphinat *) 1
 Kaliumrhodanid *) 1
 Kaliumsorbat 1 3
@@ -1068,11 +874,11 @@ Kaliumsulfid *) 100 486
 Kalk/Gebrannter *) 100
 Kalkemulsion 100 564
 Kieselerde/Gereinigte *) 10 16
-Kohlegranulat 10 97
+Kohlegranulat 10 115
 Kollodium 10 56
 Kollodium/Elastisches 10 57
-Kölnischwasser *) 10 25
-Kondurangowein 100 247
+Kölnischwasser *) 10 28
+Kondurangowein 100 282
 Kreosot *) 1 106
 Kresol 10
 Kühlsalbe 10 34
@@ -1082,7 +888,7 @@ Kupferacetat *) 1
 Kupferoxid *) 1
 Lacca 10 61
 Lactose-Monohydrat 10 5
-Lamii albi flos *) 10 226
+Lamii albi flos *) 10 369
 Lauri folium *) 10 40
 Lauri fructus (pulv.) *) 10 44
 Lauri fructus *) 10 32
@@ -1090,18 +896,18 @@ Lauri oleum 10 77
 Lavandulae aetheroleum 1 34
 Lavandulae flos 10 48
 Lavandulae spiritus *) 10 9
-Lebertran (Typ A) 10 16
+Lebertran (Typ A) 10 21
 Lebertran (Typ B) 10
 Lebertran-Zinkpaste *) recent.
 Lecithinum vegetabile 1 4
 Ledi palustris herba *) 10 34
 Leinkrautsalbe *) 10 28
 Leonuri cardiacae herba *) 10 19
-Levistici radix 10 27
+Levistici radix 10 32
 Levomenol *) 1
 Lichen islandicus 10 33
 Lidocainhydrochlorid 1 31
-Limonis aetheroleum 1 15
+Limonis aetheroleum 1 19
 Linariae herba *) 10 25
 Lindan 1
 Lini oleum 10 20
@@ -1110,7 +916,7 @@ Lini semen (pulv.) 10 14
 Lini seminis placenta (pulv.) *) 100 204
 Liquibas (R) 10 59
 Liquiritiae extractum 10
-Liquiritiae extractum fluidum 10 90
+Liquiritiae extractum fluidum 10 101
 Liquiritiae extractum fluidum ethanolicum 10 90
 normatum
 Liquiritiae pulvis compositus 10 21
@@ -1128,7 +934,7 @@ Lupuli flos 10 39
 Lupuli glandula *) 1 32
 Lycopodium 10 81
 Macrogol 400 10 32
-Macrogol 4000 10 20
+Macrogol 4000 10 23
 Macrogolsalbe 10 42
 Macrogolstearat 400 10 65
 Magnesiumcarbonat/Leichtes basisches 10 23
@@ -1136,13 +942,13 @@ Magnesiumcarbonat/Schweres basisches 10
 Magnesiumchlorid-Hexahydrat 10 24
 Magnesiumcitrat *) 10 46
 Magnesiummonohydrogenphosphat *) 10 92
-Magnesiumoxid/Leichtes 10 17
+Magnesiumoxid/Leichtes 10 19
 Magnesiumperoxyd 10 76
 Magnesiumstearat 10 12
 Magnesiumsulfat/Getrocknetes 10 18
 Magnesiumsulfat-Heptahydrat 10 3
 Magnesiumtrisilicat 10 126
-Majoranae aetheroleum *) 1 97
+Majoranae aetheroleum *) 1 109
 Majoranae herba *) 10 30
 Malagawein *) 100 129
 Malvae arboreae flos *) 10 45
@@ -1156,24 +962,24 @@ Manna 10 101
 Mannae sirupus *) 10 21
 Mannitol 10 28
 Marrubii herba 10 32
-Masticis solutio composita 10 169
+Masticis solutio composita 10 187
 Mastix 1 44
 Mate folium *) 10 26
 Matricariae aetheroleum 0,1 52
 Matricariae aqua *) 10 29
-Matricariae extractum fluidum 10 231
+Matricariae extractum fluidum 10 265
 Matricariae flos 10 26
 Matricariae tinctura 10 30
 Maydis amylum 10 11
 Melaleucae aetheroleum *) 1
 Meliloti herba *) 10 21
-Melissae folium 10 28
+Melissae folium 10 35
 Melissae spiritus compositus 10 9
 Menadion 0,1
 Menthae crispae folium *) 10 43
 Menthae piperitae aetheroleum 1 27
 Menthae piperitae aqua 10 19
-Menthae piperitae folium 10 26
+Menthae piperitae folium 10 30
 Menthae piperitae spiritus 10 36
 Menthae piperitae tinctura *) 10 30
 Menthol 1 17
@@ -1205,7 +1011,7 @@ Minoxidil 1 675
 Monobromcampher *) 1
 Morphinhydrochlorid 0,1 41
 Myristicae arillus *) 1 9
-Myristicae fragantis aetheroleum 1 29
+Myristicae fragantis aetheroleum 1 48
 Myristicae semen *) 1 6
 Myrrha 10 31
 Myrrhae tinctura 10 55
@@ -1229,20 +1035,20 @@ Natriumcromoglicat 0,1
 Natriumdihydrogenphosphat-Dihydrat 10 22
 Natriumdodecylsulfat 1 5
 Natriumedetat 1 55
-Natriumfluorid 1 16
+Natriumfluorid 1 34
 Natriumglycerophosphat 1 9
 Natriumglycerophosphat-Lösung 50% *) 1 5
 Natriumglycocholat *) 1
 Natriumhydrogencarbonat 100 21
 Natriumhydrogensulfit/Getrocknetes 10 7
-Natriumhydroxid 10 8
+Natriumhydroxid 10 10
 Natriumhydroxydlösung 30% 10 7
 Natriumhydroxydlösung 7% 100 47
 Natriumiodid 1 22
 Natriummetabisulfit 10
 Natriummonohydrogenphosphat/Wasserfreies 10
 Natriummonohydrogenphosphat-Dodecahydrat 10 19
-Natriumnitrat *) 10 52
+Natriumnitrat *) 10 91
 Natriumnitrit *) 10 104
 Natriumsalicylat 10 97
 Natriumsilicat *) 1
@@ -1256,7 +1062,7 @@ Natronseife 10
 Neomycinsulfat 1
 Neostigminbromid 0,1
 Neostigminmetilsulfat 0,1
-Nicethamid 1 62
+Nicethamid 1 101
 Nicotinamid 1 10
 Nicotinsäure 1 22
 Nitrazepam 0,1
@@ -1267,11 +1073,11 @@ Noscapinhydrochlorid-Monohydrat 0,1
 Nystatin 1 316
 Olibanum *) 10 23
 Olivae oleum raffinatum 10
-Olivae oleum virginum 10 28
+Olivae oleum virginum 10 33
 Ölsäure 10 34
 Ononidis radix 10 21
 Opii tinctura 10 437
-Opodeldok 100 237
+Opodeldok 100 261
 Opodeldok/Flüssiger *) 10 21
 Origani (vulgaris) herba *) 10 21
 Origani cretici aetheroleum *) 1
@@ -1283,11 +1089,11 @@ Oxytetracyclin 1
 Oxytetracyclinhydrochlorid 1
 Paeoniae flos *) 10 65
 Pankreas-Pulver 1 52
-Papaverinhydrochlorid 0,1 11
+Papaverinhydrochlorid 0,1 12
 Paracetamol 1 6
 Paradichlorbenzol *) 10
-Paraffin/Dickflüssiges 10 8
-Paraformaldehyd *) 10 112
+Paraffin/Dickflüssiges 10 6
+Paraformaldehyd *) 10 124
 Paraldehyd 10 98
 Passiflorae herba 10 33
 Pasta Cordes (R) 10 48
@@ -1331,8 +1137,8 @@ Pimentae fructus *) 10 48
 Pimpinellae radix *) 10 68
 Pimpinellae tinctura *) 10 39
 Pinaceae pix 10
-Pini abietis aetheroleum *) 1 41
-Pini aetheroleum *) 1 12
+Pini abietis aetheroleum *) 1 46
+Pini aetheroleum *) 1 14
 Pini pumilionis aetheroleum 1 34
 Pini resina *) 10 102
 Pini turiones *) 10 33
@@ -1359,12 +1165,12 @@ Polyvinylalkohol *) 1
 Prednisolon 0,1 89
 Prednisolon 4% Cordes (R) RK 1 75
 Prednison 0,1
-Primulae extractum 1 79
+Primulae extractum 1 108
 Primulae extractum fluidum 10 801
 Primulae flos cum calycibus *) 10 60
 Primulae radix 10 44
-Primulae sirupus 10 28
-Primulae tinctura 10 88
+Primulae sirupus 10 32
+Primulae tinctura 10 126
 Procainhydrochlorid 1 19
 Progesteron 0,1 40
 Propanol/(2-Propanol) 10 10
@@ -1383,8 +1189,8 @@ Pyrethri radix *) 10 85
 Pyridoxinhydrochlorid 1 45
 Pyrogallol *) 1
 Quassiae lignum *) 10 37
-Quebracho cortex *) 10 48
-Quebracho tinctura *) 10 33
+Quebracho cortex *) 10 69
+Quebracho tinctura *) 10 40
 Quecksilber(II)-amidchlorid *) 1 126
 Quecksilber(II)-chlorid 1 134
 Quecksilberamidochloridsalbe *) 10 173
@@ -1393,7 +1199,7 @@ Quecksilbersulfid/Rotes *) 1
 Quercus cortex 100 124
 Quercus cortex (pulv.) 100 347
 Quercus semen tostum (pulv.) *) 10 33
-Quillajae cortex 10 43
+Quillajae cortex 10 67
 Quillajae cortex (pulv.) 10
 Rapae oleum raffinatum 10 9
 Ratanhiae radix 10 27
@@ -1404,31 +1210,31 @@ Rhamni catharticae fructus *) 10
 Rhamni purshianae cortex 10 47
 Rhamni purshianae extractum *) 1
 Rhamni purshianae extractum fluidum *) 10
-Rhei extractum 1 58
+Rhei extractum 1 65
 Rhei radix 10 33
 Rhei radix (pulv.) 10 54
 Rhei tinctura aquosa *) 10 25
-Rhei tinctura vinosa *) 10 36
+Rhei tinctura vinosa *) 10 40
 Rhoeados flos *) 10 67
 Rhois aromaticae tinctura *) 10 34
-Riboflavin 1 43
+Riboflavin 1 48
 Ricini oleum hydrogenatum 10
 Ricini oleum virginum 10 16
 Rifamycin-Natrium 1
 Ringelblumensalbe *) 10 57
 Rizinusölemulsion *) recent.
 Rosae aqua *) 10 19
-Rosae arteficiale aetheroleum *) 1 16
+Rosae arteficiale aetheroleum *) 1 18
 Rosae pseudo-fructus 10 21
 Rosae pseudo-fructus cum seminibus *) 10 18
-Rosmarini aetheroleum 1 17
+Rosmarini aetheroleum 1 20
 Rosmarini folium 10 18
 Rosmarini spiritus *) 10 9
-Rosmarinsalbe *) 10 117
+Rosmarinsalbe *) 10 142
 Rubi fruticosi folium *) 10 19
 Rubi Idaei folium *) 10 19
 Rubi Idaei sirupus *) 10 13
-Rusci tinctura aetherea *) 10 30
+Rusci tinctura aetherea *) 10 37
 Rutae herba *) 10 31
 Rutin 0,1
 Rutin wasserlöslich *) 0,1 28
@@ -1444,14 +1250,14 @@ Salicylsäurephenylester 1 14
 Salicylspiritus 1% *) 100 81
 Salicyl-Zinkpaste 10 22
 Salpetersäure 100 222
-Salviae aetheroleum *) 1 16
-Salviae extractum fluidum *) 10 119
+Salviae aetheroleum *) 1 22
+Salviae extractum fluidum *) 10 138
 Salviae officinalis folium 10 16
 Salviae tinctura 10 27
-Salzsäure 10% 10 4
-Salzsäure 20% 100 61
-Salzsäure 36% 100 74
-Sambuci flos 10 28
+Salzsäure 10% 10 5
+Salzsäure 20% 100 69
+Salzsäure 36% 100 87
+Sambuci flos 10 32
 Sambuci fructus *) 10 38
 Sambuci succus inspissatus *) 10
 Saniculae radix (Dentariae) *) 10
@@ -1466,10 +1272,10 @@ Schwefel/Gereinigter 10 6
 Schwefel/Sublimierter *) 10 4
 Schwefel zum äußerlichen Gebrauch 10 14
 Schwefelkalklösung 100 213
-Schwefelsalbe/Zusammengesetzte 10 40
+Schwefelsalbe/Zusammengesetzte 10 47
 Schwefelsäure 100 136
 Schwefelsäure/Verdünnte 100 38
-Schweineschmalz 10 72
+Schweineschmalz 10 96
 Scolopendrii herba *) 10 77
 Scopolaminhydrobromid 0,01 53
 Secalis cornuti desoleati pulvis normatus *) 1
@@ -1479,7 +1285,7 @@ Senegae sirupus 10 29
 Senegae tinctura *) 10 83
 Sennae folium 10 20
 Sennae folium (pulv.) 10 26
-Sennae folium spiritu extractum *) 10 30
+Sennae folium spiritu extractum *) 10 42
 Sennae fructus acutifoliae 10 24
 Sennae fructus angustifoliae 10 21
 Serpylli herba (pulv.) *) 10 39
@@ -1492,7 +1298,7 @@ Silbereiweiß 1 151
 Silbernitrat 1 124
 Silbernitrat-Ätzstift 1
 Silbernitrat-Kaliumnitrat-Ätzstift 1
-Siliciumdioxid/Hochdisperses 1 5
+Siliciumdioxid/Hochdisperses 1 6
 Simmondsiae cera liquida *) 10 129
 Sinapis semen 10 17
 Sinapis semen (pulv.) 10 21
@@ -1512,7 +1318,7 @@ Species carminativae 10 25
 Species cholagogae 10 29
 Species diureticae 10 28
 Species laxantes 10 33
-Species laxantes St. Germain *) 10 39
+Species laxantes St. Germain *) 10 47
 Species majales 10 28
 Species pectorales 10 33
 Species sedativae 10 44
@@ -1521,8 +1327,8 @@ Spicae aetheroleum *) 1 47
 Spiraeae ulmariae herba *) 10 21
 Stearinsäure 10 19
 Stearylalkohol 1 4
-Steinkohlenteer 10 70
-Steinkohlenteerlösung 10 50
+Steinkohlenteer 10 99
+Steinkohlenteerlösung 10 64
 Steinsalz *) 100 82
 Stoechados flos *) 10 46
 Streptomycinsulfat 1
@@ -1536,17 +1342,17 @@ Sulfadimidin-Natrium 1 13
 Sulfaguanidin 1
 Sulfanilacetamid 1
 Sulfanilamid 1 23
-Sulfathiazol 1 23
+Sulfathiazol 1 28
 Sulfiram *) 1
 Sulfoguajacol 10 103
 Sulfoguajacolsirup 10 29
 Sulfosalicylsäure *) 1 18
 Süßwein (roter) 100
 Süßwein (weißer) 100 100
-Süßwein/Südlicher 100 112
+Süßwein/Südlicher 100 128
 Suxamethoniumchlorid 0,1
 Talkum 10 5
-Tamarindorum pulpa depurata *) 10
+Tamarindorum pulpa depurata *) 10 28
 Tanaceti parthenii herba 10 73
 Tanaceti vulgaris aetheroleum *) 1
 Tanaceti vulgaris herba *) 10 20
@@ -1577,7 +1383,7 @@ Thymi sirupus 10 36
 Thymi sirupus compositus 10 31
 Thymol 1 37
 Tiliae flos 10 36
-Tinctura amara 10 31
+Tinctura amara 10 34
 Tinctura aromatica 10 35
 Tinctura carminativa *) 10 102
 Titandioxid 10 38
@@ -1619,23 +1425,21 @@ Urticae tinctura (1 : 5) *) 10 27
 Uvae ursi folium 10 27
 Uvae ursi folium (pulv.) 10 31
 Valerianae aetheroleum *) 1
-Valerianae extractum *) (Anm.: richtig:
-Valerianae extractum
-siccum) 1 77
-Valerianae extractum fluidum *) 10 153
+Valerianae extractum siccum 1 97
+Valerianae extractum fluidum *) 10 193
 Valerianae radix 10 27
 Valerianae radix (pulv.) 10 34
 Valerianae tinctura 10 30
 Valerianae tinctura aetherea 10 37
-Vanillae fructus *) 1 93
-Vanillae tinctura *) 10 232
+Vanillae fructus *) 1 106
+Vanillae tinctura *) 10 259
 Vanillin 1 20
 Vaselin/Gelbes 10 7
-Vaselin/Weißes 10 7
+Vaselin/Weißes 10 8
 Verbasci flos 10 51
 Verbenae herba *) 10 22
 Veronicae herba *) 10 22
-Viburni prunifolii cortex *) 10 72
+Viburni prunifolii cortex *) 10 80
 Viburni prunifolii extractum fluidum *) 10
 Vincae minoris herba *) 10 43
 Vini gallici spiritus 60% *) 10 7
@@ -1673,7 +1477,7 @@ Zimtsäure *) 1
 Zingiberis rhizoma 10 33
 Zingiberis rhizoma (pulv.) 10 35
 Zingiberis tinctura *) 10 29
-Zinkchlorid 10 126
+Zinkchlorid 10 148
 Zinkleim 100 159
 Zinkoxid 10 13
 Zinkoxydsalbe 10 39
@@ -1686,7 +1490,7 @@ Zuckercouleur *) 10 21
 Taxe der Gefäße
 Cent
 1. a) Gläser, rund, braun (mit enger Öffnung)
-10 g Inhalt, das Stück 39
+10 g Inhalt, das Stück 44
 20 g Inhalt, das Stück 43
 30 g Inhalt, das Stück 48
 50 g Inhalt, das Stück 49
@@ -1698,7 +1502,7 @@ Cent
 500 g Inhalt, das Stück 137
 1 000 g Inhalt, das Stück 202
 1. b) Gläser, rund, braun (mit weiter Öffnung)
-50 g Inhalt, das Stück 122
+50 g Inhalt, das Stück 123
 100 g Inhalt, das Stück 129
 150 g Inhalt, das Stück
 200 g Inhalt, das Stück 148
@@ -1716,7 +1520,7 @@ Cent
 20 g Inhalt, das Stück 49
 30 g Inhalt, das Stück 53
 50 g Inhalt, das Stück 50
-100 g Inhalt, das Stück 61
+100 g Inhalt, das Stück 67
 4. Augentropfenflaschen
 10 g Inhalt, das Stück 104
 20 g Inhalt, das Stück
@@ -1730,12 +1534,12 @@ Hals)
 10 g Inhalt, das Stück 67
 20 g Inhalt, das Stück 72
 30 g Inhalt, das Stück 111
-50 g Inhalt, das Stück 122
+50 g Inhalt, das Stück 126
 100 g Inhalt, das Stück 148
 6. b) Flaschen aus Neutralglas für entkeimte Lösungen (mit weitem
 Hals)
-300 g Inhalt, das Stück 393
-500 g Inhalt, das Stück 499
+300 g Inhalt, das Stück 467
+500 g Inhalt, das Stück 621
 1 000 g Inhalt, das Stück 852
 7. Ampullen, weiß
 1 ml Inhalt, das Stück 2
