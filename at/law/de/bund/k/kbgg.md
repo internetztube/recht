@@ -451,7 +451,7 @@ Der Bundesminister für soziale Sicherheit und Generationen wird ermächtigt, im
 - 2. hinsichtlich der übrigen Bestimmungen der Bundesminister für soziale Sicherheit und Generationen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40042980","since":"2003-08-13","amended_by":"BGBl. I Nr. 58/2003"} -->
+<!-- {"label":"§ 49","id":"NOR40047010","since":"2003-12-17","amended_by":"BGBl. I Nr. 122/2003"} -->
 
 **In-Kraft-Treten**
 § 49. (1) Dieses Bundesgesetz tritt - mit Ausnahme der §§ 24 Abs. 4 und 38 Abs. 3 - am 1. Jänner 2002 in Kraft und ist für Geburten nach dem 31. Dezember 2001 anzuwenden.
@@ -460,3 +460,4 @@ Der Bundesminister für soziale Sicherheit und Generationen wird ermächtigt, im
 (4) § 38 Abs. 3 tritt mit 1. September 2001 in Kraft.
 (5) § 2 Abs. 6, § 3a, § 7 Abs. 2 und 3, § 9 Abs. 3, § 33 Abs. 3 und § 36 Abs. 2 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2003 treten mit 1. Jänner 2004 in Kraft.
 (6) Auf Geburten bis 31. Oktober 2003 ist § 3a Abs. 2 nicht anzuwenden.
+(7) Die §§ 7 Abs. 3, 8 Abs. 2, 9 Abs. 1 Z 4, 9 Abs. 2, 9 Abs. 4, 31 Abs. 2 erster Satz und 33 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2003 treten mit 1. Jänner 2004 in Kraft.
