@@ -67,6 +67,38 @@ Stillzeit
 § 5 Abs. 5 ist sinngemäß anzuwenden.
 (4) Auf Antrag des Arbeitsinspektorates kann die zuständige Verwaltungsbehörde (§ 36) die Einrichtung von Stillräumen vorschreiben.
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR12099220","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+
+§ 13. Im Verfahren nach § 10 Abs. 3 und 4 ist die Dienstnehmerin Partei.
+
+## § 15a
+<!-- {"label":"§ 15a","id":"NOR12099223","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+
+Teilung des Karenzurlaubes zwischen Mutter und Vater
+§ 15a. (1) Verzichtet die Dienstnehmerin zu Gunsten (Anm.: richtig: zugunsten) des Vaters, Adoptiv- oder Pflegevaters (§ 2 Abs. 2 Z 1 und 2 des Eltern-Karenzurlaubsgesetzes, BGBl. Nr. 651/1989 oder gleichartige österreichische Rechtsvorschriften) auf einen Teil ihres Karenzurlaubes, gilt folgendes:
+- 1. Der Karenzurlaub muß mindestens drei Monate betragen. Er ist im in § 15 Abs. 1 festgelegten Zeitpunkt oder im unmittelbaren Anschluß an einen Karenzurlaub des Vaters anzutreten. Der Karenzurlaub darf nicht unterbrochen werden.
+- 2. Beginn und Dauer des Karenzurlaubes sind dem Dienstgeber spätestens vier Wochen nach der Entbindung, bei Annahme an Kindes Statt oder Übernahme in unentgeltliche Pflege (§ 15 Abs. 6) unverzüglich bekanntzugeben.
+- 3. Der Dienstgeber ist verpflichtet, der Dienstnehmerin auf deren Verlangen eine Bestätigung über Beginn und Dauer des Karenzurlaubes auszustellen. Diese Bestätigung ist von der Dienstnehmerin mitzuunterfertigen.
+- 4. Der Kündigungs- und Entlassungsschutz gemäß den §§ 10 und 12 endet vier Wochen nach dem Ende des letzten Karenzurlaubes, spätestens jedoch vier Wochen nach dem ersten Geburtstag des Kindes. Bei Inanspruchnahme eines Karenzurlaubes durch die Mutter im zweiten Lebensjahr des Kindes verlängert sich der Kündigungs- und Entlassungsschutz bis vier Wochen nach Ende dieses Karenzurlaubes.
+(2) Im übrigen sind die §§ 11 und 15 Abs. 2, 3 und 6 anzuwenden.
+
+## § 15b
+<!-- {"label":"§ 15b","id":"NOR12099224","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+
+Karenzurlaub bei Verhinderung des Vaters
+§ 15b. (1) Ist der Vater, Adoptiv- oder Pflegevater, der das Kind überwiegend selbst betreut, durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert, das Kind selbst zu betreuen, so ist der Dienstnehmerin auf ihr Verlangen für die Dauer der Verhinderung, längstens jedoch bis zum Ablauf des zweiten Lebensjahres des Kindes ein Karenzurlaub zu gewähren.
+(2) Ein unvorhersehbares und unabwendbares Ereignis liegt nur vor bei:
+- 1. Tod,
+- 2. Aufenthalt in einer Heil- und Pflegeanstalt,
+- 3. Verbüßung einer Freiheitsstrafe sowie bei einer anderweitigen auf behördlicher Anordnung beruhenden Anhaltung,
+- 4. schwerer Erkrankung,
+- 5. Wegfall des gemeinsamen Haushaltes des Vaters, Adoptiv- oder Pflegevaters mit dem Kind oder der überwiegenden Betreuung des Kindes gemäß § 3 Abs. 5 oder § 8 Abs. 3 Satz 2 EKUG oder gleichartiger österreichischer Rechtsvorschriften.
+(3) Die Dienstnehmerin hat Beginn und voraussichtliche Dauer des Karenzurlaubes unverzüglich bekanntzugeben und die anspruchsbegründenden Umstände nachzuweisen.
+(4) Der Anspruch auf Karenzurlaub steht auch dann zu, wenn die Dienstnehmerin bereits Karenzurlaub verbraucht, eine vereinbarte Teilzeitbeschäftigung angetreten oder beendet oder für einen späteren Zeitpunkt Karenzurlaub oder Teilzeitbeschäftigung angemeldet hat.
+(5) Hat die Dienstnehmerin auf Karenzurlaub zugunsten des Vaters verzichtet oder keine Teilzeitbeschäftigung vereinbart, so beginnt der Kündigungs- und Entlassungsschutz gemäß den §§ 10 und 12 bei Inanspruchnahme eines Karenzurlaubes oder einer vereinbarten Teilzeitbeschäftigung wegen Verhinderung des Vaters mit der Meldung und endet vier Wochen nach Beendigung des Karenzurlaubes oder der Teilzeitbeschäftigung.
+(6) Im übrigen sind die §§ 11 und 15 Abs. 2, 3 und 6 anzuwenden.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12099227","since":"1987-01-01","amended_by":"BGBl. Nr. 563/1986"} -->
 
@@ -91,6 +123,13 @@ Sonderbestimmungen für Bedienstete in bestimmten Zweigen des
 - 3. gemäß Art. 14 Abs. 2 B-VG,
 - 4. gemäß Art. 14a Abs. 3 B-VG
 stehen, weiters für Dienstnehmerinnen in einem Dienstverhältnis zu einer Stiftung, einer Anstalt oder einem Fonds, auf das nach dem Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, dessen § 1 Abs. 2 sinngemäß anzuwenden ist. (BGBl. Nr. 342/1978, Art. I Z 9)
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12099231","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+
+§ 20. (1) § 10 Abs. 3 bis 7 ist nicht anzuwenden.
+(2) Während der Dauer des in den §§ 10 und 15 geregelten Kündigungsschutzes und bis zum Ablauf von vier Monaten nach dem Aufhören dieses Schutzes kann ein Rechtsanspruch auf die Umwandlung eines kündbaren Dienstverhältnisses in ein unkündbares (definitives) Dienstverhältnis nicht erworben werden.
+(3) Die Definitivstellung nach Ablauf der im Abs. 2 genannten Frist wirkt auf den Zeitpunkt zurück, in dem sie ohne die Aufschiebung im Sinne des Abs. 2 erfolgt wäre.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12099241","since":"1979-06-01"} -->
