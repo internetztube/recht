@@ -121,7 +121,7 @@ des Ausgangsbetrages nach § 1.
 (3) Eine Pensionsregelung für neu oder weiter bestellte Funktionäre der Oesterreichischen Nationalbank hat den Grundsätzen der entsprechenden bezügerechtlichen Regelung des Bundes zu folgen, wobei früher erworbene Anwartschaften auf Pensionsansprüche gegenüber der Oesterreichischen Nationalbank unter Zugrundelegung der Bemessungsgrundlage des nach der Wiederbestellung gebührenden Bezuges gewahrt bleiben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12016206","since":"1997-08-01"} -->
+<!-- {"label":"§ 11","id":"NOR40001632","since":"2000-01-12","amended_by":"BGBl. I Nr. 5/2000"} -->
 
 **Inkrafttreten**
 § 11. (1) Dieses Bundesverfassungsgesetz tritt mit 1. August 1997 in Kraft.
@@ -133,6 +133,8 @@ des Ausgangsbetrages nach § 1.
 (7) Die §§ 4 bis 7 sind nicht auf Personen anzuwenden, die am 1. August 1997 Ruhe- oder Versorgungsbezüge von Rechtsträgern beziehen, die der Kontrolle des Rechnungshofes unterliegen, wenn und solange sie keine Bezüge von solchen Rechtsträgern beziehen. Die Ruhe- und Versorgungsbezüge dieser Personen werden nicht erhöht, solange ihre Summe den Betrag nach § 38 in Verbindung mit § 30a des Bezügegesetzes übersteigt. Ruhebezüge, die auf Grund von freiwilligen Beitragsleistungen bezogen werden, sind nicht zu berücksichtigen.
 (8) Der Bericht nach § 8 ist erstmals für die Jahre 1998 und 1999 zu erstatten. Im Jahr 1998 ist ein Bericht zu erstatten, der nur die Angaben gemäß § 8 Abs. 4 enthält.
 (9) § 10 Abs. 1 Z 1 und § 10 Abs. 3 treten mit 1. Juli 1997 in Kraft.
+(10) § 3 in der Fassung des Bundesverfassungsgesetzes, BGBl. I Nr. 5/2000, tritt mit 1. September 1999 in Kraft.
+(11) § 6 in der Fassung des Bundesverfassungsgesetzes, BGBl. I Nr. 5/2000 tritt mit 1. August 1997 in Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12016207","since":"1997-08-01"} -->
