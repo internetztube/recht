@@ -411,7 +411,7 @@ TEIL 1
 - 17. Legalisierung (Überbeglaubigung) von Urkunden, deren Ausstellung in den Ressortbereich fällt.
 
 ## Anl. 2A
-<!-- {"label":"Anl. 2A","id":"NOR40040406","since":"2003-05-01","amended_by":"BGBl. I Nr. 17/2003"} -->
+<!-- {"label":"Anl. 2A","id":"NOR40056442","since":"2005-01-01","amended_by":"BGBl. I Nr. 118/2004"} -->
 
 **Anlage zu § 2**
 **TEIL 2**
@@ -478,7 +478,7 @@ Dazu gehören insbesondere auch die Angelegenheiten der österreichischen Delega
 - 14. Angelegenheiten der Kunst; Bundestheater.
 - 15. Angelegenheiten der Filmförderung, soweit es sich nicht um Schul- oder Kulturfilme handelt.
 - 16. Angelegenheiten des Sports.
-- 17. Allgemeine Angelegenheiten des Tierschutzes, im Einvernehmen mit dem Bundesministerium für Gesundheit und Frauen, dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sowie dem Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz.
+- 17. (Anm.: aufgehoben durch BGBl. I Nr. 118/2004)
 
 ## Anl. 2B
 <!-- {"label":"Anl. 2B","id":"NOR40040407","since":"2003-05-01","amended_by":"BGBl. I Nr. 17/2003"} -->
@@ -563,7 +563,7 @@ Dazu gehört insbesondere auch das Finanzcontrolling für ausgegliederte Rechtst
 - 11. Verhandlungen über die Aufnahme von Anleihen bei der Internationalen Bank für Wiederaufbau und Entwicklung oder bei sonstigen Völkerrechtssubjekten. Verhandlungen über die Gewährung von Staatskrediten. Angelegenheiten internationaler Finanzinstitutionen und des Rates für die Zusammenarbeit auf dem Gebiet des Zollwesens sowie des Verkehrs mit diesen.
 
 ## Anl. 2E
-<!-- {"label":"Anl. 2E","id":"NOR40040411","since":"2003-05-01","amended_by":"BGBl. I Nr. 17/2003"} -->
+<!-- {"label":"Anl. 2E","id":"NOR40056443","since":"2005-01-01","amended_by":"BGBl. I Nr. 118/2004"} -->
 
 E. Bundesministerium für Gesundheit und Frauen
 - 1. Angelegenheiten des Gesundheitswesens.
@@ -586,7 +586,7 @@ Angelegenheiten des Verkehrs mit tierärztlichen Mitteln, Desinfektionsmitteln u
 Angelegenheiten der Futtermittelhygiene und -kontrolle. Angelegenheiten der Schlachttier- und Fleischuntersuchung. Angelegenheiten der Tierkörperbeseitigung.
 Aus-, Fort- und Weiterbildung des Personals der öffentlichen Veterinärverwaltung.
 Angelegenheiten der Tierärzte und der sonstigen Veterinärpersonen einschließlich der Angelegenheiten ihrer beruflichen Vertretung.
-Allgemeine Angelegenheiten des Tierschutzes, unbeschadet der führenden Zuständigkeit des Bundeskanzleramtes und der Mitzuständigkeit anderer Bundesministerien.
+Allgemeine Angelegenheiten des Tierschutzes.
 - 3. Angelegenheiten des Sanitäts- und Veterinärpersonals.
 Dazu gehören insbesondere auch:
 Angelegenheiten der Ärzte, Zahnärzte, Apotheker, Dentisten, Hebammen, klinische Psychologen, Gesundheitspsychologen, Psychotherapeuten und der sonstigen Sanitäts- und Veterinärpersonen einschließlich der Angelegenheiten ihrer beruflichen Vertretung.
@@ -679,7 +679,7 @@ Angelegenheiten des Dienstbetriebes der Justizwache. Angelegenheiten der Auslief
 - 12. (Anm.: aufgehoben durch BGBl. I Nr. 17/2003)
 
 ## Anl. 2I
-<!-- {"label":"Anl. 2I","id":"NOR40040416","since":"2003-05-01","amended_by":"BGBl. I Nr. 17/2003"} -->
+<!-- {"label":"Anl. 2I","id":"NOR40056444","since":"2005-01-01","amended_by":"BGBl. I Nr. 118/2004"} -->
 
 Anlage zu § 2
 -------------
@@ -730,10 +730,10 @@ Dazu gehören insbesondere auch Angelegenheiten der Ersatzvornahme bei Deponien,
 - 20. Allgemeine Angelegenheiten des Schutzes vor ionisierenden Strahlen.
 - 21. Allgemeine Angelegenheiten der Nuklearkoordination.
 - 22. Angelegenheiten des Giftverkehrs.
-- 23. Allgemeine Angelegenheiten des Tierschutzes, unbeschadet der führenden Zuständigkeit des Bundeskanzleramtes und der Mitzuständigkeit anderer Bundesministerien.
+- 23. (Anm.: aufgehoben durch BGBl. I Nr. 118/2004)
 
 ## Anl. 2J
-<!-- {"label":"Anl. 2J","id":"NOR40040418","since":"2003-05-01","amended_by":"BGBl. I Nr. 17/2003"} -->
+<!-- {"label":"Anl. 2J","id":"NOR40056445","since":"2005-01-01","amended_by":"BGBl. I Nr. 118/2004"} -->
 
 Anlage zu § 2
 -------------
@@ -767,7 +767,7 @@ Beschwerden in Konsumentenangelegenheiten.
 Förderung von Verbrauchervertretungen, insbesondere zur Sicherstellung der Beratung, Information und Rechtsdurchsetzung.
 Evaluierung der Konsumentenpolitik, Verbraucherforschung, Verbraucherbildung, Verbraucherinformation.
 Angelegenheiten des Schutzes vor gefährlichen Produkten, soweit es sich nicht um gewerbe- oder wettbewerbsrechtliche Angelegenheiten handelt.
-- 17. Allgemeine Angelegenheiten des Tierschutzes, unbeschadet der führenden Zuständigkeit des Bundeskanzleramtes und der Mitzuständigkeit anderer Bundesministerien.
+- 17. (Anm.: aufgehoben durch BGBl. I Nr. 118/2004)
 - 18. (Anm.: aufgehoben durch BGBl. I Nr. 17/2003)
 - 19. (Anm.: aufgehoben durch BGBl. I Nr. 17/2003)
 - 20. (Anm.: aufgehoben durch BGBl. I Nr. 17/2003)
