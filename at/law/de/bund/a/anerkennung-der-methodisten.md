@@ -13,6 +13,6 @@ language_status: "official"
 # Anerkennung der Methodisten
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40007271","since":"1951-04-10"} -->
+<!-- {"label":"Art. 1","id":"NOR40051874","since":"2004-05-04","amended_by":"BGBl. II Nr. 190/2004"} -->
 
-Die Anerkennung der Anhänger des Methodistischen Religionsbekenntnisses als Religionsgesellschaft unter der Bezeichnung „Methodistenkirche in Österreich” wird hiermit ausgesprochen.
+Die Anerkennung der Anhänger des Methodistischen Religionsbekenntnisses als Religionsgesellschaft unter der Bezeichnung „Evangelisch-methodistische Kirche in Österreich“ wird hiermit ausgesprochen.
