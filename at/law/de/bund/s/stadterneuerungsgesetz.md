@@ -201,14 +201,14 @@ nicht übersteigen. Hat bereits eine Eigentumsübertragung stattgefunden, bei we
 § 18. Die Bezirksverwaltungsbehörde hat das Enteignungsverfahren nach rechtskräftiger Abweisung des Widerspruches fortzusetzen.
 
 ## Art. 1 § 19
-<!-- {"label":"Art. 1 § 19","id":"NOR12148231","since":"1974-05-29"} -->
+<!-- {"label":"Art. 1 § 19","id":"NOR40048284","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
-Enteignungsverfahren
+**Enteignungsverfahren**
 § 19. (1) Über den Antrag auf Enteignung entscheidet die Bezirksverwaltungsbehörde (§ 13 Abs. 1). Die Bestimmungen des Eisenbahnenteignungsgesetzes 1954, BGBl. Nr. 71, in der geltenden Fassung, über das Verfahren finden sinngemäß Anwendung, sofern dieses Bundesgesetz nichts anderes bestimmt.
 (2) Der Enteignungsbescheid hat zugleich eine Bestimmung über die Höhe der Entschädigung zu enthalten. Die Entschädigung ist, sofern sie nicht durch ein zulässiges Übereinkommen zwischen dem Eigentümer und dem Enteignungswerber in sinngemäßer Anwendung der Bestimmungen des § 22 des Eisenbahnenteignungsgesetzes 1954 bestimmt wird, nach Einholung eines Gutachtens der Gutachterkommission zu ermitteln (§ 23).
 (3) Der schriftlich auszufertigende Enteignungsbescheid hat insbesondere das zu enteignende Grundstück, ferner die dinglichen Rechte und alle Rechte im Sinne des § 21, die auf Grund der Enteignung erlöschen, weiters die Höhe der Entschädigung, das Bauvorhaben, zu dessen Durchführung die Enteignung bewilligt wird, sowie die Frist für die Vollendung des Baues zu bezeichnen; auf die Voraussetzungen, unter denen die Enteignung zu widerrufen ist (§ 28), ist im Enteignungsbescheid hinzuweisen.
 (4) Der Enteignungsbescheid ist dem Eigentümer, dem Enteignungswerber und sämtlichen auf Grund eines dinglichen Rechtes Berechtigten zuzustellen. Die auf Grund eines obligatorischen Rechtes Berechtigten sind vom Eintritt der Rechtskraft des Enteignungsbescheides unter Anschluß einer Ausfertigung desselben zu verständigen.
-(5) Dem Eigentümer und dem Enteignungswerber steht es frei, binnen eines Jahres nach Rechtskraft des Enteignungsbescheides die Entscheidung über die Höhe der Entschädigung bei jenem Bezirksgericht zu beantragen, in dessen Sprengel sich der Gegenstand der Enteignung befindet. Mit Anrufung des Gerichtes tritt die verwaltungsbehördliche Entscheidung über die Höhe der Entschädigung außer Kraft. Der Antrag auf gerichtliche Festsetzung der Entschädigung kann ohne Zustimmung des Antragsgegners nicht zurückgenommen werden. Bei Zurücknahme des Antrages gilt der im Enteignungsbescheid bestimmte Entschädigungsbetrag als vereinbart.
+(5) Dem Eigentümer und dem Enteignungswerber steht es frei, binnen eines Jahres nach Rechtskraft des Enteignungsbescheides die Entscheidung über die Höhe der Entschädigung bei jenem Landesgericht zu beantragen, in dessen Sprengel sich der Gegenstand der Enteignung befindet. Mit Anrufung des Gerichtes tritt die verwaltungsbehördliche Entscheidung über die Höhe der Entschädigung außer Kraft. Der Antrag auf gerichtliche Festsetzung der Entschädigung kann ohne Zustimmung des Antragsgegners nicht zurückgenommen werden. Bei Zurücknahme des Antrages gilt der im Enteignungsbescheid bestimmte Entschädigungsbetrag als vereinbart.
 (6) Das Gericht hat die Entschädigung nach den Bestimmungen dieses Bundesgesetzes festzusetzen. Für das gerichtliche Verfahren zur Ermittlung der Entschädigung, für deren Feststellung im Wege des Übereinkommens sowie für die Wahrnehmung der Ansprüche, welche dritten Personen auf die Befriedigung aus der Entschädigung auf Grund ihrer dinglichen Rechte zustehen, finden die Bestimmungen des Eisenbahnenteignungsgesetzes 1954 sinngemäß Anwendung.
 
 ## Art. 1 § 20
@@ -447,3 +447,17 @@ Das Wohnbauförderungsgesetz 1968 in der Fassung der Bundesgesetze vom 10. Juli 
 - 5. ist hinsichtlich des Art. I § 33 Abs. 3 letzter Satz der Bundesminister für Justiz
 - 6. sind hinsichtlich der in den Z 1 bis 5 nicht angeführten Bestimmungen des Art. I die Landesregierungen.
 (2) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG sowie – unbeschadet der Bestimmungen des § 1 Abs. 1 – mit der Erlassung von Durchführungsverordnungen nach Art. 11 Abs. 3 B-VG zu den von den Ländern zu vollziehenden Bestimmungen sind nach Maßgabe der Bestimmungen des Bundesministeriengesetzes 1973 die Bundesminister für Bauten und Technik und für Handel, Gewerbe und Industrie betraut.
+
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40048286","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu Art. 1 § 19, BGBl. Nr. 287/1974)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
+
+## Art. 32 § 15
+<!-- {"label":"Art. 32 § 15","id":"NOR40055935","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 112/2003, zu Art. I § 19, BGBl. Nr. 287/1974)**
+§ 15. Soweit in Bundesgesetzen zur Entscheidung über die Entschädigung wegen einer Enteignung das Bezirksgericht berufen wird, tritt mit dem In-Kraft-Treten dieses Bundesgesetzes an dessen Stelle das mit der Ausübung der Gerichtsbarkeit in bürgerlichen Rechtssachen betraute Landesgericht, in dessen Sprengel der Gegenstand der Enteignung liegt. Diese Änderung ist nur auf Verfahren anzuwenden, bei denen der Antrag auf Enteignung nach dem 31. Dezember 2004 bei der Behörde einlangt. Verfahren, bei denen der Antrag auf Enteignung vor diesem Zeitpunkt eingelangt ist, sind nach den bis dahin geltenden Zuständigkeitsvorschriften zu Ende zu führen.

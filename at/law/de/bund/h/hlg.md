@@ -74,15 +74,15 @@ language_status: "official"
 (11) Insoweit nicht Abs. 10 anzuwenden ist, tritt eine Verordnung nach Abs. 1 drei Jahre nach ihrem In-Kraft-Treten außer Kraft. Dieses Außer-Kraft-Treten hat der Bundesminister für Verkehr, Innovation und Technologie im Bundesgesetzblatt kundzumachen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12076505","since":"1989-03-24"} -->
+<!-- {"label":"§ 6","id":"NOR40048292","since":"2005-01-01","amended_by":"BGBl. I Nr. 112/2003"} -->
 
 § 6. (1) Der Landeshauptmann hat in einem Enteignungsbescheid (§§ 2 und 3 des Eisenbahnenteignungsgesetzes 1954) für den Bau einer Hochleistungsstrecke zugleich mit Gegenstand und Umfang der Enteignung die Höhe der Entschädigung unter Setzung einer angemessenen Leistungsfrist festzusetzen. Die Höhe der Entschädigung ist auf Grund einer Sachverständigenschätzung nach den Bestimmungen des Eisenbahnenteignungsgesetzes 1954 zu ermitteln. Im Falle eines Übereinkommens über die Höhe der Entschädigung tritt im Enteignungsbescheid an die Stelle der Entscheidung über die Entschädigung die Beurkundung des Übereinkommens. Die Leistungsfrist beginnt mit der Rechtskraft des Enteignungsbescheides.
-(2) Eine Berufung bezüglich der Höhe der nach Abs. 1 festgesetzten Entschädigung ist unzulässig, doch steht es jedem der beiden Teile frei, binnen drei Monaten nach Rechtskraft des Enteignungsbescheides die Entscheidung über die Höhe der Entschädigung bei jenem Bezirksgericht zu begehren, in dessen Sprengel sich der Gegenstand der Enteignung befindet. Auf das Recht zur Anrufung des Gerichtes sind die Parteien hinzuweisen. Mit der Anrufung des Gerichtes tritt die verwaltungsbehördliche Entscheidung über die Entschädigung außer Kraft. Der Antrag auf gerichtliche Festsetzung der Entschädigung kann ohne Zustimmung des Antraggegners nicht zurückgenommen werden. Bei Zurücknahme des Antrages gilt die im Enteignungsbescheid festgesetzte Entschädigung als vereinbart.
+(2) Eine Berufung bezüglich der Höhe der nach Abs. 1 festgesetzten Entschädigung ist unzulässig, doch steht es jedem der beiden Teile frei, binnen drei Monaten nach Rechtskraft des Enteignungsbescheides die Entscheidung über die Höhe der Entschädigung bei jenem Landesgericht zu begehren, in dessen Sprengel sich der Gegenstand der Enteignung befindet. Auf das Recht zur Anrufung des Gerichtes sind die Parteien hinzuweisen. Mit der Anrufung des Gerichtes tritt die verwaltungsbehördliche Entscheidung über die Entschädigung außer Kraft. Der Antrag auf gerichtliche Festsetzung der Entschädigung kann ohne Zustimmung des Antraggegners nicht zurückgenommen werden. Bei Zurücknahme des Antrages gilt die im Enteignungsbescheid festgesetzte Entschädigung als vereinbart.
 (3) Der Vollzug des rechtskräftigen Enteignungsbescheides kann jedoch nicht gehindert werden, sobald der vom Landeshauptmann ermittelte Entschädigungsbetrag, soweit ihn das Eisenbahnunternehmen noch nicht geleistet hat, gerichtlich erlegt ist.
 (4) Für die Rückübereignung sind die Regelungen nach § 20a des Bundesstraßengesetzes 1971 sinngemäß anzuwenden, wenn der für eine Hochleistungsstrecke enteignete Gegenstand ganz oder zum Teil nicht für den Enteignungszweck verwendet wird.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40026751","since":"2002-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR12076506","since":"1989-03-24"} -->
 
 **Abschnitt II**
 **Planungs- und Baugesellschaft**
@@ -91,7 +91,7 @@ language_status: "official"
 (3) Die Eisenbahn-Hochleistungsstrecken-AG ist überdies berechtigt, im Zusammenhang mit durch Verordnung übertragenen Aufgaben ergänzende Projekte und Projektsteile zu planen und zu bauen, sofern hiefür die Kostentragung sichergestellt ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12092039","since":"1999-06-01"} -->
+<!-- {"label":"§ 8","id":"NOR40256907","since":"1989-03-24"} -->
 
 § 8. (1) Der Bundesminister für Wissenschaft und Verkehr kann unter Bedachtnahme auf die bei den Österreichischen Bundesbahnen verfügbaren Kapazitäten nach Herstellung des Einvernehmens mit dem Bundesminister für Finanzen der Eisenbahn-Hochleistungsstrecken-AG die Planung und den Bau von Hochleistungsstrecken oder von Teilen derselben durch Verordnung übertragen, wenn
 - 1. deren Durchführung nach den vorgegebenen verkehrspolitischen Grundsätzen geboten ist, und
@@ -124,7 +124,7 @@ language_status: "official"
 § 10. Die Eisenbahn-Hochleistungsstrecken-AG bedarf keiner Konzession nach dem Eisenbahngesetz 1957, soweit sie in Erfüllung der ihr übertragenen Aufgaben nach § 8 tätig ist. Für die Planung und den Bau von Hochleistungsstrecken kommen ihr die Rechte und Pflichten eines Eisenbahnunternehmens zu.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12092042","since":"1999-06-01"} -->
+<!-- {"label":"§ 11","id":"NOR12076510","since":"1989-03-24"} -->
 
 § 11. Der Bund hat der Eisenbahn-Hochleistungsstrecken-AG die Kosten der Planung und des Baues für die ihr nach § 8 übertragenen Strecken(teile) sowie den daraus erwachsenden Personal- und Sachaufwand einschließlich Kosten für die Nutzung und den Erwerb von Grundflächen nach § 13 zu ersetzen, soweit diese Kosten nicht von Dritten getragen werden. Die Eisenbahn-Hochleistungsstrecken-AG hat hierzu im Einvernehmen mit dem Bundesminister für Wissenschaft und Verkehr und dem Bundesminister für Finanzen einen jährlichen Finanzplan zu erstellen. Auf die Kosten sind der Eisenbahn-Hochleistungsstrecken-AG die notwendigen Vorschüsse zu leisten.
 
@@ -134,7 +134,7 @@ language_status: "official"
 § 12. Die Eisenbahn-Hochleistungsstrecken-AG ist so weit von der Körperschaftsteuer, der Gewerbesteuer nach dem Ertrag, von der Vermögensteuer und von dem Erbschaftssteueräquivalent befreit, als sich ihre Tätigkeit auf die Durchführung der ihr gesetzlich zugewiesenen bzw. nach § 8 übertragenen Aufgaben beschränkt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12092043","since":"1999-06-01"} -->
+<!-- {"label":"§ 13","id":"NOR12076512","since":"1989-03-24"} -->
 
 § 13. (1) Die Eisenbahn-Hochleistungsstrecken-AG ist berechtigt, die zur Planung oder zum Bau einer Hochleistungsstrecke oder von Teilen derselben benötigten Grundstücke der Eisenbahninfrastruktur gemäß § 2 Bundesbahngesetz 1992 ohne Entrichtung eines Entgeltes zu benützen. Für diese Benützung ist jedoch von der Eisenbahn-Hochleistungsstrecken-AG ein Entgelt, das mittels Schätzung nach den Grundsätzen der §§ 4 und 8 des Eisenbahnenteignungsgesetzes 1954 zu bemessen ist, zu entrichten, wenn die Hochleistungsstrecke oder Teile derselben nach Abschluß des Baues nicht den Österreichischen Bundesbahnen zur Erhaltung und zum Betrieb übergeben werden. Sonstige zur Planung oder zum Bau einer Hochleistungsstrecke oder von Teilen derselben benötigten Grundflächen, die sich im Eigentum der Österreichischen Bundesbahnen oder des Bundes befinden, sind der Eisenbahn-Hochleistungsstrecken-AG gegen Entgelt, das mittels Schätzung nach den Grundsätzen der §§ 4 und 8 des Eisenbahnenteignungsgesetzes 1954 zu bemessen ist, zur Nutzung zu überlassen, es sei denn, sie werden für andere vorrangige Zwecke der abgebenden Bundesstelle benötigt.
 (2) Soweit die Eisenbahn-Hochleistungsstrecken-AG für die ihr nach § 8 übertragenen Strecken(teile) über die in Abs. 1 genannten hinaus weitere Grundflächen benötigt, hat sie diese auf ihre Kosten im Namen der Österreichischen Bundesbahnen zu erwerben. In einer Verordnung nach § 8 kann der Bundesminister für Wissenschaft und Verkehr jedoch festlegen, daß diese Grundflächen auf Kosten der Eisenbahn-Hochleistungsstrecken-AG im Namen der Schieneninfrastrukturfinanzierungs-GmbH zu erwerben sind, wenn dies zur Vorbereitung und zum Abschluß von Verträgen über die Beteiligung Dritter an der Finanzierung (Public-Private-Partnership-Modell) von Hochleistungsstrecken geboten erscheint. Ist ein Erwerb dieser Grundflächen nur im Wege der Enteignung möglich, hat dieser im Namen und auf Kosten der Eisenbahn-Hochleistungsstrecken-AG zu erfolgen; diese Grundflächen sind der Schieneninfrastrukturfinanzierungs-Gesellschaft mbH nach Verwirklichung des Enteignungszweckes von der Eisenbahn-Hochleistungsstrecken-AG unentgeltlich ins Eigentum zu übertragen.
@@ -144,13 +144,13 @@ language_status: "official"
 Der Verkaufserlös aus Veräußerungen ist mit den Kosten nach § 11 zu verrechnen. Die Berechtigung zur Veräußerung durch die Eisenbahn-Hochleistungsstrecken-AG ist mittels Bestätigung durch den Bundesminister für Wissenschaft und Verkehr jeweils nachzuweisen; diese Bestätigungen gelten als öffentliche Urkunden. Vor Ausstellung der Bestätigung zur Berechtigung der Veräußerung von Grundflächen gemäß Z 1 sind die Österreichischen Bundesbahnen anzuhören.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12092044","since":"1999-06-01"} -->
+<!-- {"label":"§ 14","id":"NOR12076513","since":"1989-03-24"} -->
 
 § 14. (1) Nach Abschluß des Baues von Hochleistungsstrecken oder von Teilen derselben hat die Eisenbahn-Hochleistungsstrecken-AG für den Bund diese Strecken(teile) den Österreichischen Bundesbahnen zum Betrieb und zur Erhaltung zu übergeben. Der Bundesminister für Wissenschaft und Verkehr kann in der Verordnung nach § 8 festlegen, daß diese Strecken(teile) von der Eisenbahn-Hochleistungsstrecken-AG der Schieneninfrastrukturfinanzierungs-GmbH zu übergeben sind, wenn dies für den Abschluß eines Vertrages über die Beteiligung Dritter an der Finanzierung (Public-Private-Partnership-Modell) dieser Strecken(teile) geboten ist.
 (2) Ist einem Dritten die Konzession nach dem Eisenbahngesetz 1957 zum Bau und zum Betrieb einer solchen Strecke (Streckenteiles) verliehen worden, sind diese Strecke (dieser Streckenteil) oder die bis zu diesem Zeitpunkt erbrachten Planungsleistungen sowie erworbene Rechte und Pflichten dem Dritten nach Aufhebung der Verordnung nach § 8 zu übergeben, wenn der Dritte in die erworbenen Rechte und Pflichten eintritt, soweit sie rechtlich überbindbar sind, und wenn der Dritte die bisherigen Kosten ersetzt bzw. diesbezüglich in einem Vertrag über die Beteiligung des Dritten an der Kostentragung (Public-Private-Partnership-Modell) anderes bestimmt ist. § 13 Abs. 1 ist zugunsten des Dritten sinngemäß anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12092045","since":"1999-06-01","amended_by":"BGBl. I Nr. 81/1999"} -->
+<!-- {"label":"§ 15","id":"NOR40047908","since":"2005-01-01","amended_by":"BGBl. I Nr. 138/2003"} -->
 
 **Abschnitt III**
 **Vollziehung**
@@ -184,3 +184,17 @@ Der Verkaufserlös aus Veräußerungen ist mit den Kosten nach § 11 zu verrechn
 **Übergangsbestimmung**
 **(Anm.: aus BGBl. Nr. 655/1994, zu den §§ 3 und 4, BGBl. Nr. 135/1989)**
 Nach den bisher geltenden Bestimmungen sind Anhörungen (§ 4), die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes eingeleitet sind, fortzusetzen und auf deren Grundlage ergehende Verordnungen (§ 3) zu erlassen.
+
+## Art. 31
+<!-- {"label":"Art. 31","id":"NOR40048293","since":"2005-01-01"} -->
+
+**Artikel XXXI**
+**Justizverwaltungsmaßnahmen**
+**(Anm.: aus BGBl. I Nr. 112/2003, zu § 6, BGBl. Nr. 135/1989)**
+Mit Rücksicht auf dieses Bundesgesetz dürfen bereits von dem seiner Kundmachung folgenden Tag an Verordnungen erlassen sowie sonstige organisatorische und personelle Maßnahmen getroffen werden. Die Verordnungen dürfen frühestens mit dem 1. Jänner 2005 in Wirksamkeit gesetzt werden.
+
+## Art. 32 § 15
+<!-- {"label":"Art. 32 § 15","id":"NOR40055932","since":"2005-01-01"} -->
+
+**(Anm.: aus BGBl. I Nr. 112/2003, zu § 6, BGBl. Nr. 135/1989)**
+§ 15. Soweit in Bundesgesetzen zur Entscheidung über die Entschädigung wegen einer Enteignung das Bezirksgericht berufen wird, tritt mit dem In-Kraft-Treten dieses Bundesgesetzes an dessen Stelle das mit der Ausübung der Gerichtsbarkeit in bürgerlichen Rechtssachen betraute Landesgericht, in dessen Sprengel der Gegenstand der Enteignung liegt. Diese Änderung ist nur auf Verfahren anzuwenden, bei denen der Antrag auf Enteignung nach dem 31. Dezember 2004 bei der Behörde einlangt. Verfahren, bei denen der Antrag auf Enteignung vor diesem Zeitpunkt eingelangt ist, sind nach den bis dahin geltenden Zuständigkeitsvorschriften zu Ende zu führen.
