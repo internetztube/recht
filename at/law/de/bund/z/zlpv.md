@@ -323,7 +323,7 @@ und sonstiges ziviles Luftfahrtpersonal.
 (3) Nach Abschluß der schriftlichen Prüfungen können Zivilfluglehrer in die Prüfungsarbeiten ihrer Schüler Einsicht nehmen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12146369","since":"1958-10-16"} -->
+<!-- {"label":"§ 19","id":"NOR40056028","since":"2004-09-11","amended_by":"BGBl. II Nr. 354/2004"} -->
 
 § 19. Allgemeine Bestimmungen über die praktischen
 Prüfungen für Zivilluftfahrer.
@@ -334,7 +334,7 @@ Prüfungen für Zivilluftfahrer.
 (5) Der Gleitflug hat bei Motorflugzeugen mit vollständig gedrosselten Motoren zu erfolgen, wobei jedoch oberhalb einer Höhe von 600 m über Platz zur Erwärmung des Motors kurz Gas gegeben werden kann.
 (6) Bei Signallandungen hat der Bewerber auf das vereinbarte Zeichen (Signal) hin sofort in Gleitflug überzugehen und die ihm gestellte Aufgabe zu lösen.
 (7) Seitengleitflüge während des Anschwebens sind in der Anflugachse ohne erhebliche Richtungsänderung und ohne übermäßige Geschwindigkeitszunahme mindestens fünf Sekunden lang zu fliegen.
-(8) Bei der Ausführung von Signallandungen (§ 31 Abs. 5 und § 39 Abs. 5 lit. b), Höhenflügen (§ 32 Abs. 3 und § 66 Abs. 3 lit. a) und Geschicklichkeitsflügen (§ 68 Abs. 6) müssen Höhenschreiber verwendet werden.
+(8) (Anm.: aufgehoben durch BGBl. II Nr. 354/2004)
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12146370","since":"1958-10-16"} -->
@@ -346,11 +346,11 @@ Die Prüfungen für Zivilfluglehrer und Lehrer des sonstigen zivilen Luftfahrtpe
 - b) einen Probevortrag zum Nachweis der pädagogischen Eignung aus einem Fachgebiet der angestrebten Lehrberechtigung, das dem Bewerber spätestens eine Woche vor der Prüfung von der Prüfungskommission bekanntzugeben ist.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12146371","since":"1958-10-16"} -->
+<!-- {"label":"§ 21","id":"NOR40056030","since":"2004-09-11"} -->
 
 § 21. Unterbrechung und Abbruch der Prüfung.
 (1) Die Prüfungskommission hat die Prüfung zu unterbrechen, wenn dies wegen ungünstiger Wetterverhältnisse oder aus anderen zwingenden Gründen notwendig ist. In einem solchen Fall hat der Vorsitzende der Prüfungskommission zu bestimmen, wo und wann die Prüfung fortzusetzen ist.
-(2) Die Prüfungskommission hat die Prüfung abzubrechen, wenn der Bewerber nach Ansicht der Prüfungskommission die erforderliche fachliche Befähigung nicht besitzt. Insbesondere ist die Prüfung abzubrechen, wenn das zur Prüfung verwendete Zivilluftfahrzeug durch einen Führungsfehler des Bewerbers beschädigt wird. Das Bundesamt für Zivilluftfahrt hat die Fortsetzung der Prüfung anzuordnen, wenn bei voller Würdigung des Gutachtens der Prüfungskommission eine erfolgreiche Ablegung der Prüfung dennoch möglich erscheint.
+(2) Die Prüfungskommission hat die Prüfung abzubrechen, wenn der Bewerber nach Ansicht der Prüfungskommission die erforderliche fachliche Befähigung nicht besitzt. Insbesondere ist die Prüfung abzubrechen, wenn das zur Prüfung verwendete Zivilluftfahrzeug durch einen Führungsfehler des Bewerbers beschädigt wird. Die zuständige Behörde hat die Fortsetzung der Prüfung anzuordnen, wenn bei voller Würdigung des Gutachtens der Prüfungskommission eine erfolgreiche Ablegung der Prüfung dennoch möglich erscheint.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12146372","since":"1958-10-16"} -->
@@ -519,7 +519,7 @@ für Privatpiloten.
 (4) Wenn die Grundberechtigung um eine oder mehrere Typenberechtigungen C erweitert werden soll, so hat der Bewerber außerdem auf Flugzeugen dieser Typen mit einem abgestellten Motor in 800 m Höhe über Platz einen Vollkreis nach links und anschließend einen Vollkreis nach rechts zu fliegen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12146384","since":"1958-10-16"} -->
+<!-- {"label":"§ 34","id":"NOR40056040","since":"2004-09-11","amended_by":"BGBl. II Nr. 354/2004"} -->
 
 § 34. Verlängerung und Erneuerung der Berechtigung
 für Privatpiloten.
@@ -527,7 +527,7 @@ für Privatpiloten.
 (2) Kann der Bewerber Motorflüge in der Gesamtdauer von wenigstens 700 Stunden nachweisen, so genügt es, wenn er innerhalb der letzten 24 Monate vor der Antragstellung Motorflüge von insgesamt wenigstens zwölf Stunden Dauer ausgeführt hat. Davon müssen jedoch Flüge von wenigstens fünf Stunden Dauer mit mindestens sechs Landungen innerhalb der letzten zwölf Monate ausgeführt worden sein.
 (3) Für die Verlängerung von Typenberechtigungen B und C hat der Bewerber nachzuweisen, daß er innerhalb der letzten 24 Monate vor der Antragstellung Motorflüge von insgesamt wenigstens fünf Stunden Dauer mit Motorflugzeugen jeder Type ausgeführt hat, auf die sich die Berechtigungen erstrecken. Diese Flüge sind auf die in den Abs. 1 und 2 bezeichneten Flüge anzurechnen.
 (4) Für die Erneuerung ruhender Berechtigungen gemäß §§ 28 und 33 Abs. 1 hat der Bewerber seine fachliche Befähigung bei einer theoretischen Prüfung nach den Bestimmungen der §§ 18 und 30 und einer praktischen Prüfung nach den Bestimmungen der §§ 19 und 31 nachzuweisen, wenn die Berechtigungen nicht länger als drei Jahre geruht haben.
-(5) Haben die Berechtigungen länger als drei Jahre geruht, so hat der Bewerber außerdem nachzuweisen, daß er nach Ablegung der im Abs. 4 bezeichneten theoretischen und praktischen Prüfung einen Navigations-Dreieckflug nach den Bestimmungen des § 32 Abs. 2 und 4 ausgeführt hat.
+(5) Haben die Berechtigungen länger als drei Jahre geruht, so hat der Bewerber außerdem nachzuweisen, dass er nach Ablegung der im Abs. 4 bezeichneten theoretischen und praktischen Prüfung einen Navigationsflug nach den Bestimmungen des § 32 Abs. 2 und 3 ausgeführt hat.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12146385","since":"1958-10-16"} -->
@@ -1812,13 +1812,13 @@ Gemeinschaftsrechtliche Bestimmungen
 Der Flugdienstberaterschein berechtigt, Flüge im Rahmen eines Luftbeförderungsunternehmens vom Standpunkt der Sicherheit des Flugbetriebes vorzubereiten und zu überwachen.
 
 ## § 156
-<!-- {"label":"§ 156","id":"NOR12146506","since":"1958-10-16"} -->
+<!-- {"label":"§ 156","id":"NOR40056082","since":"2004-09-11"} -->
 
 § 156. Bewerbung um einen Flugdienstberaterschein.
 (1) Wer sich um einen Flugdienstberaterschein bewirbt, muß nachweisen, daß er
 - a) die Reifeprüfung an einer mittleren Lehranstalt abgelegt hat und
 - b) mindestens zwölf Monate innerhalb der letzten 24 Monate vor der Antragstellung die Tätigkeit eines Flugdienstberaters unter der Aufsicht eines solchen ausgeübt hat oder mindestens 24 Monate innerhalb der letzten 36 Monate als Pilot, Bordnavigator, Bordfunker oder Bordtelephonist im Fluglinienverkehr tätig gewesen ist.
-(2) Von dem Erfordernis der Reifeprüfung (Abs. 1 lit. a) kann das Bundesamt für Zivilluftfahrt ausnahmsweise absehen, wenn anzunehmen ist, daß der Bewerber auf Grund seiner Erfahrungen und seiner erwiesenen Befähigung auf dem Gebiet der Zivilluftfahrt die zur Ausübung der angestrebten Berechtigung erforderliche Eignung in besonderem Ausmaße besitzt.
+(2) Von dem Erfordernis der Reifeprüfung (Abs. 1 lit. a) kann die zuständige Behörde ausnahmsweise absehen, wenn anzunehmen ist, daß der Bewerber auf Grund seiner Erfahrungen und seiner erwiesenen Befähigung auf dem Gebiet der Zivilluftfahrt die zur Ausübung der angestrebten Berechtigung erforderliche Eignung in besonderem Ausmaße besitzt.
 
 ## § 157
 <!-- {"label":"§ 157","id":"NOR12146507","since":"1958-10-16"} -->
@@ -1910,10 +1910,11 @@ fliegerärztlicher Sachverständigengutachten.
 (2) Bis 30. Juni 1959 können fliegerärztliche Sachverständigengutachten wie bisher eingeholt werden. Für die Erstellung dieser Gutachten gelten jedoch die Bestimmungen dieser Verordnung.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40045116","since":"2003-09-17","amended_by":"BGBl. II Nr. 442/2003"} -->
+<!-- {"label":"§ 167","id":"NOR40056085","since":"2004-09-11","amended_by":"BGBl. II Nr. 354/2004"} -->
 
 In- und Außer-Kraft-Treten
-§ 167. § 1, § 15 Abs. 1, § 16 Abs. 3, § 27 Abs. 1 und 4, § 40 Abs. 4, § 52 Abs. 2, § 140, § 146 Abs. 1, § 147, § 153 Abs. 1, die Gliederungsüberschrift vor § 154a, die §§ 154a bis 154d jeweils samt Überschrift und die Anlage II in der Fassung der Verordnung BGBl. II Nr. 442/2003 treten mit 15. September 2003 in Kraft.
+§ 167. (1) § 1, § 15 Abs. 1, § 16 Abs. 3, § 27 Abs. 1 und 4, § 40 Abs. 4, § 52 Abs. 2, § 140, § 146 Abs. 1, § 147, § 153 Abs. 1, die Gliederungsüberschrift vor § 154a, die §§ 154a bis 154d jeweils samt Überschrift und die Anlage II in der Fassung der Verordnung BGBl. II Nr. 442/2003 treten mit 15. September 2003 in Kraft.
+(2) § 1 Abs. 1, 3, 5, 6 und 7, § 2 Abs. 1 und 3, § 5 Abs. 1, § 6 Abs. 1 und 2, § 8 Abs. 1 und 4, § 9, § 10 Abs. 1, 3, 6 und 8, § 11, § 13, § 14 Abs. 3 und 4, § 15 Abs. 1 und 2, § 16 Abs. 3, § 17 Abs. 1, 5 und 7, § 19 Abs. 3, 4, 5 und 6, § 22 Abs. 1 und 2, § 23 samt Überschrift, § 27 Abs. 4, § 29 Abs. 1 und 4, § 30 samt Überschrift, § 31 samt Überschrift, § 32 samt Überschrift, § 33, § 34 Abs. 1, 2 und 3, § 36 Abs. 1 und 2, § 37 Abs. 1 und 2, die §§ 38 bis 40 jeweils samt Überschrift, § 49 Abs. 1 und 3, § 50 Abs. 1 und 3, § 51 samt Überschrift, § 52 Abs. 2, § 53 Abs. 1, § 60 Abs. 1 und 2, § 61 samt Überschrift, § 62 samt Überschrift, § 63 Abs. 1, § 67 samt Überschrift, § 74 samt Überschrift, die §§ 79a bis 79f jeweils samt Überschrift, die Gliederungsüberschrift vor § 111a, die §§ 111a bis 111k jeweils samt Überschrift, § 112 Abs. 2 und 3, § 154b Abs. 1, die Gliederungsüberschrift vor § 159a, § 159a samt Überschrift, § 166a samt Überschrift, Anhang II und Anhang IV in der Fassung der Verordnung BGBl. II Nr. 354/2004 treten mit 15. September 2004 mit der Maßgabe in Kraft, dass für vor dem 15. September 2004 begonnene Ausbildungen die Bestimmungen dieser Verordnung in der Fassung BGBl. II Nr. 442/2003 verbindlich sind.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12146517","since":"1979-01-01","amended_by":"BGBl. Nr. 549/1978"} -->
