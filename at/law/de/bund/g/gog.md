@@ -36,80 +36,6 @@ die Bezirksrichter (Vorsteher der Bezirksgerichte) und die bei den Bezirksgerich
 Die richterlichen Hilfsbeamten sind theils auf bestimmte Dienstorte, theils lediglich für den Sprengel des Oberlandesgerichtes ernannt. Zu den ersteren gehören die Rathssecretäre und Gerichtsadjuncten, solange ihnen nicht das Stimmrecht ertheilt wurde oder sie nicht als Einzelrichter bestellt sind, zu den letzteren die Auscultanten und die für den ganzen Oberlandesgerichtssprengel in bestimmter Anzahl ernannten Gerichtsadjuncten. Diese Anzahl darf in keinem Oberlandesgerichtssprengel den sechsten Theil der auf einen bestimmten Dienstplatz ernannten Gerichtsadjuncten übersteigen; Adjunctenstellen, die aus besonderen Gründen nur vorübergehend zur Besetzung gelangen, sind in diese Zahl nicht einzurechnen.
 Den richterlichen Hilfsbeamten können alle jene Geschäfte des streitigen oder außerstreitigen Verfahrens, sowie des Strafverfahrens übertragen werden, welche nicht eine richterliche Entscheidung enthalten. Die Geschäfte des Untersuchungsrichters, des beauftragten oder ersuchten Richters dürfen Auscultanten nicht übertragen werden.
 
-## § 4
-<!-- {"label":"§ 4","id":"NOR12000079","since":"1962-05-01"} -->
-
-Befähigung zum Richteramte.
-§. 4.
-(Anm.: Aufgehoben durch § 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR12000080","since":"1962-05-01"} -->
-
-Richterlicher Vorbereitungsdienst und Richteramtsprüfung
-§. 5.
-(Anm.: Aufgehoben durch § 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR12000081","since":"1962-05-01"} -->
-
-§. 6.
-(Anm.: Aufgehoben durch § 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
-
-## § 7
-<!-- {"label":"§ 7","id":"NOR12000082","since":"1962-05-01"} -->
-
-§. 7.
-(Anm.: Aufgehoben durch § 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
-
-## § 8
-<!-- {"label":"§ 8","id":"NOR12000083","since":"1962-05-01"} -->
-
-§. 8.
-(Anm.: Aufgehoben durch § 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
-
-## § 9
-<!-- {"label":"§ 9","id":"NOR12000084","since":"1962-05-01"} -->
-
-§. 9.
-(Anm.: Aufgehoben durch § 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
-
-## § 10
-<!-- {"label":"§ 10","id":"NOR12000085","since":"1962-05-01"} -->
-
-§. 10.
-(Anm.: Aufgehoben durch § 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
-
-## § 11
-<!-- {"label":"§ 11","id":"NOR12000086","since":"1962-05-01"} -->
-
-§. 11.
-(Anm.: Aufgehoben durch § 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR12000087","since":"1962-05-01"} -->
-
-§. 12.
-(Anm.: Aufgehoben durch § 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
-
-## § 13
-<!-- {"label":"§ 13","id":"NOR12000088","since":"1962-05-01"} -->
-
-§. 13.
-(Anm.: Aufgehoben durch § 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
-
-## § 14
-<!-- {"label":"§ 14","id":"NOR12000089","since":"1962-05-01"} -->
-
-§. 14.
-(Anm.: Aufgehoben durch § 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
-
-## § 15
-<!-- {"label":"§ 15","id":"NOR12000090","since":"1962-05-01"} -->
-
-§. 15.
-(Anm.: Aufgehoben durch § 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
-
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12000091","since":"1945-07-10"} -->
 
@@ -133,13 +59,6 @@ Rechtspraktikanten, welche die von ihnen angelobten Pflichten vernachlässigen o
 Ernennung der richterlichen und staatsanwaltschaftlichen Beamten.
 §. 18.
 Die Bestimmungen über die Ernennung der richterlichen und staatsanwaltschaftlichen Beamten werden durch das gegenwärtige Gesetz nicht berührt.
-
-## § 19
-<!-- {"label":"§ 19","id":"NOR12000094","since":"1962-05-01"} -->
-
-Dienstverhältnis der Gerichtspersonen.
-§. 19.
-(Anm.: Aufgehoben durch § 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12000097","since":"1959-05-22","amended_by":"BGBl. Nr. 126/1959"} -->
@@ -266,26 +185,6 @@ Zuständigkeitsbestimmungen und Revisionsentscheidung durch den Obersten Gericht
 §. 43.
 (Anm.: Aufgehoben durch § 5 BG, RGBl. 41/1907)
 Ebenso entscheidet er über Revisionen in bürgerlichen Rechtsstreitigkeiten in Senaten von sechs Räthen und einem Vorsitzenden, wenn auch die Revision gegen gleichlautende Urtheile gerichtet ist und auf deren Zulassung erkannt werden soll.
-
-## § 44
-<!-- {"label":"§ 44","id":"NOR12000119","since":"1962-05-01"} -->
-
-Richterliche Hilfsbeamte.
-§. 44.
-(Anm.: Aufgehoben durch §. 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
-
-## § 45
-<!-- {"label":"§ 45","id":"NOR12000120","since":"1962-05-01"} -->
-
-§. 45.
-(Anm.: Aufgehoben durch §. 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
-
-## § 46
-<!-- {"label":"§ 46","id":"NOR12000121","since":"1962-05-01"} -->
-
-Supplirungen und Aushilfsleistungen.
-§. 46.
-(Anm.: Aufgehoben durch § 173 Abs. 2 Z 3 BG, BGBl. Nr. 305/1961)
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12000123","since":"1945-07-10","amended_by":"StGBl. Nr. 47/1945"} -->
