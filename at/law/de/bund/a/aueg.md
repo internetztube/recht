@@ -303,12 +303,13 @@ des Betriebes zulässig ist;
 (3) Die Eingänge aus den gemäß Abs. 1 verhängten Geldstrafen fließen dem Arbeitsmarktservice zu.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12117649","since":"1999-07-23","amended_by":"BGBl. I Nr. 120/1999"} -->
+<!-- {"label":"§ 23","id":"NOR40009825","since":"2000-07-08","amended_by":"BGBl. I Nr. 44/2000"} -->
 
 **Inkrafttreten**
 § 23. (1) § 1 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 460/1993 tritt mit 1. Juli 1993 in Kraft.
 (2) Die §§ 1 Abs. 3, 13 Abs. 4 und 5, 15, 17, 18 Abs. 1, 19 Abs. 1 bis 3, 20 Abs. 1, 21 Abs. 1 und 22 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 314/1994 treten mit 1. Juli 1994 in Kraft. Bis zum Inkrafttreten des § 5 Z 1 lit. b des Bundessozialämtergesetzes (Art. 33 des Arbeitsmarktservice-Begleitgesetzes, BGBl. Nr. 314/1994) obliegen die Aufgaben und Befugnisse der Bundesämter für Soziales und Behindertenwesen den jeweiligen Landesgeschäftsstellen des Arbeitsmarktservice.
 (3) Die §§ 1, 10a, 12a, 13, 16a und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 120/1999 treten mit 1. Oktober 1999 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach dem 30. September 1999 ereignen.
+(4) § 11 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Juli 2000 in Kraft.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12103832","since":"1988-07-01"} -->
