@@ -81,7 +81,7 @@ Anfall und Einstellung des Monatsbezuges
 Auszahlung
 § 7. (1) Der Monatsbezug ist am Ersten jedes Monats oder, wenn der Monatserste kein Arbeitstag ist, am vorhergehenden Arbeitstag im vorhinein auszuzahlen.
 (2) Die für das erste Kalendervierteljahr gebührende Sonderzahlung ist am 1. März, die für das zweite Kalendervierteljahr gebührende Sonderzahlung am 1. Juni, die für das dritte Kalendervierteljahr gebührende Sonderzahlung am 1. September und die für das vierte Kalendervierteljahr gebührende Sonderzahlung am 1. Dezember auszuzahlen. Sind diese Tage keine Arbeitstage, so ist die Sonderzahlung am vorhergehenden Arbeitstag auszuzahlen. Scheidet ein Beamter vor Ablauf eines Kalendervierteljahres aus dem Dienstverhältnis aus, so ist die Sonderzahlung binnen einem Monat nach Beendigung des Dienstverhältnisses auszuzahlen. Wird ein Beamter in den Ruhestand versetzt, so ist eine ihm allenfalls für die Zeit des Dienststandes noch gebührende Sonderzahlung (§ 3 Abs. 3 zweiter Satz) zusammen mit der nächsten ihm als Beamten des Ruhestandes gebührenden Sonderzahlung auszuzahlen.
-(3) Ist der sich nach Durchführung der der auszahlenden Stelle obliegenden Abzüge ergebende Betrag nicht durch 10 g teilbar, so sind Restbeträge bis einschließlich 5 g zu vernachlässigen und Restbeträge von mehr als 5 g als volle 10 g auszuzahlen.
+(3) Ergeben sich bei der Ermittlung des Auszahlungsbetrages oder einzelner Bestandteile der Bezüge Beträge, die nicht durch 10 Cent teilbar sind, sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr auf volle 10 Cent aufzurunden („kaufmännische Rundung'').
 (4) Der Beamte ist verpflichtet, für die Möglichkeit vorzusorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Die Überweisung hat so zu erfolgen, daß der Monatsbezug und die Sonderzahlungen spätestens an den in den Abs. 1 und 2 angeführten Auszahlungstagen zur Verfügung stehen.
 
 ## § 8
@@ -492,7 +492,7 @@ Fahrtkostenzuschuß
 2. ab 1. Jänner 2002 .................................. 40,7 Euro
 monatlich, jedenfalls aber die Kosten eines vom Beamten zu benützenden innerstädtischen Massenbeförderungsmittels im Dienstort.
 (3a) Müssen vom Beamten im Dienstort mehrere innerstädtische Massenbeförderungsmittel benützt werden, die nicht miteinander in Tarifgemeinschaft stehen, so ist für die Berechnung der Kosten des innerstädtischen Massenbeförderungsmittels jenes Massenbeförderungsmittel heranzuziehen, dessen monatliche Kosten den im Abs. 3 angeführten Betrag am weitesten übersteigen.
-(4) Der Fahrtkostenzuschuß gebührt im Ausmaß von elf Zwölfteln des Betrages, um den die notwendigen monatlichen Fahrtauslagen (Abs. 1 Z 3) den Eigenanteil übersteigen. Der Auszahlungsbetrag ist in der Weise auf volle Schillinge zu runden, daß Beträge unter 50 Groschen unberücksichtigt bleiben und Beträge von 50 und mehr Groschen auf den nächsten vollen Schillingbetrag ergänzt werden.
+(4) Der Fahrtkostenzuschuß gebührt im Ausmaß von elf Zwölfteln des Betrages, um den die notwendigen monatlichen Fahrtauslagen (Abs. 1 Z 3) den Eigenanteil übersteigen.
 (5) Kein Bestandteil der monatlichen Fahrtauslagen sind die Kosten für einen Ermäßigungsausweis eines öffentlichen Beförderungsmittels. Diese Kosten sind, sofern der Beamte Anspruch auf Auszahlung eines Fahrtkostenzuschusses hat, gemeinsam mit dem Betrag zu ersetzen, der für den auf die Geltendmachung dieser Kosten folgenden übernächsten Monat gebührt.
 (6) Der Beamte ist vom Anspruch auf Fahrtkostenzuschuß ausgeschlossen, solange er
 - 1. Anspruch auf Leistungen nach den §§ 22 und 34 der Reisegebührenvorschrift 1955, hat, oder
@@ -651,7 +651,7 @@ der Bemessungsgrundlage. Aus wichtigen dienstlichen Gründen kann mit Zustimmung
 - 1. für die im Abs. 2 genannten Wohnungen und sonstigen Baulichkeiten, die ab dem 1. April 1997 festgesetzt worden sind, und
 - 2. für die in Abs. 2 Z 1 genannten Wohnungen und sonstigen Baulichkeiten, die vor dem 1. April 1997 festgesetzt worden sind,
 vermindern oder erhöhen sich jeweils im Ausmaß der Änderung des Hauptmietzinses mit Wirksamkeit dieser Änderung.
-(6) Die Grundvergütungen für die im Abs. 2 Z 2 genannten Wohnungen und sonstigen Baulichkeiten, die vor dem 1. April 1997 festgesetzt worden sind, vermindern oder erhöhen sich in dem Maße, das sich aus der Veränderung des vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index gegenüber der für Juli 1993 verlautbarten Indexzahl ergibt, wobei Änderungen so lange nicht zu berücksichtigen sind, als sie 10 vH der für Juli 1993 verlautbarten Indexzahl und in der Folge 5 vH der sodann maßgebenden Indexzahl, die jedoch jeweils ohne Bedachtnahme auf Rundungsvorschriften zu ermitteln ist, nicht übersteigen. Bei der Berechnung der jeweiligen neuen Beträge sind Beträge, die 5 Groschen nicht übersteigen, auf die nächstniedrigeren 10 Groschen abzurunden und Beträge, die 5 Groschen übersteigen, auf die nächsthöheren 10 Groschen aufzurunden. Die jeweiligen neuen Beträge gelten ab dem der Verlautbarung der Indexveränderung durch die Bundesanstalt "Statistik Österreich" folgenden übernächsten Monatsersten.
+(6) Die Grundvergütungen für die im Abs. 2 Z 2 genannten Wohnungen und sonstigen Baulichkeiten, die vor dem 1. April 1997 festgesetzt worden sind, vermindern oder erhöhen sich in dem Maße, das sich aus der Veränderung die Bundesanstalt "Statistik Österreich" verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index gegenüber der für Juli 1993 verlautbarten Indexzahl ergibt, wobei Änderungen so lange nicht zu berücksichtigen sind, als sie 10 vH der für Juli 1993 verlautbarten Indexzahl und in der Folge 5 vH der sodann maßgebenden Indexzahl, die jedoch jeweils ohne Bedachtnahme auf Rundungsvorschriften zu ermitteln ist, nicht übersteigen. Bei der Berechnung der jeweiligen neuen Beträge sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Restbeträge von 5 Cent und mehr auf volle 10 Cent aufzurunden („kaufmännische Rundung”). Die jeweiligen neuen Beträge gelten ab dem der Verlautbarung der Indexveränderung durch die Bundesanstalt "Statistik Österreich" folgenden übernächsten Monatsersten.
 (7) Soweit über das Benützungsentgelt für Grundstücke, Garagen oder PKW-Abstellplätze nicht eine privatrechtliche Vereinbarung getroffen ist, sind die Abs. 1, 2, 5 und 6 mit den nachstehenden Abweichungen anzuwenden. Das Benützungsentgelt ist
 - 1. für eine Garage in der Höhe des Zwanzigfachen,
 - 2. für einen PKW-Abstellplatz in der Höhe des Zehnfachen jenes Betrages festzusetzen, der vom Bundesminister für Justiz im Bundesgesetzblatt jeweils als Kategoriebetrag für einen Quadratmeter Nutzfläche einer Wohnung erster Qualität verlautbart wird. Ist die Garage nicht beheizt oder der Abstellplatz nicht überdacht, ist ein Benützungsentgelt nur in der Höhe von 80 vH dieser Größe vorzuschreiben.
@@ -740,27 +740,27 @@ in der Verwendungsgruppe
 in der ________________________________________________
 Gehalts- A 1 A 2 A 3 A 4 A 5 A 6 A 7
 stufe ________________________________________________
-Schilling
+Euro
 ______________________________________________________________
-1 23403 18338 16468 16158 15846 15537 15224
-2 23403 18843 16884 16472 16126 15763 15395
-3 23403 19349 17300 16787 16408 15987 15567
-4 24219 19856 17717 17102 16688 16213 15739
-5 25028 20361 18132 17416 16968 16438 15911
-6 26203 20867 18548 17731 17250 16663 16083
-7 28177 21382 18964 18045 17554 16887 16255
-8 30157 22888 19503 18360 17857 17111 16426
-9 32136 24396 20043 18675 18160 17336 16598
-10 34110 25902 20581 19010 18464 17573 16771
-11 36085 27411 21127 19345 18767 17809 16943
-12 38063 28917 21675 19681 19071 18044 17127
-13 40040 30591 22319 20015 19375 18281 17311
-14 42018 32264 22964 20350 19734 18517 17495
-15 43994 33311 23762 20685 20094 18753 17680
-16 45973 34358 24559 21432 20894 19000 17864
-17 47947 35407 25394 22182 21705 19247 18050
-18 49935 36453 26229 22933 22515 19495 18234
-19 52678 38747 27064 23231 22817 19742 18418
+1 1714,4 1343,4 1206,4 1183,6 1160,8 1138,1 1115,2
+2 1714,4 1380,3 1236,8 1206,7 1181,3 1154,7 1127,7
+3 1714,4 1417,4 1267,3 1229,7 1201,9 1171,1 1140,4
+4 1774,2 1454,5 1297,9 1252,8 1222,5 1187,7 1153,0
+5 1833,4 1491,5 1328,2 1275,8 1243,0 1204,2 1165,5
+6 1919,5 1528,6 1358,7 1298,9 1263,6 1220,6 1178,2
+7 2064,1 1566,3 1389,2 1321,8 1285,9 1237,0 1190,7
+8 2209,1 1676,6 1428,7 1345,0 1308,1 1253,5 1203,2
+9 2354,1 1787,1 1468,2 1368,0 1330,3 1270,0 1215,9
+10 2498,7 1897,4 1507,7 1392,6 1352,6 1287,3 1228,5
+11 2643,4 2008,0 1547,6 1417,1 1374,8 1304,6 1241,2
+12 2788,3 2118,3 1587,8 1441,7 1397,1 1321,8 1254,6
+13 2933,1 2240,9 1635,0 1466,2 1419,3 1339,1 1268,1
+14 3078,0 2363,5 1682,2 1490,7 1445,6 1356,4 1281,6
+15 3222,7 2440,1 1740,7 1515,2 1472,0 1373,7 1295,1
+16 3367,7 2516,9 1799,0 1570,0 1530,6 1391,8 1308,6
+17 3512,4 2593,7 1860,2 1624,9 1590,0 1409,9 1322,2
+18 3657,9 2670,4 1921,4 1679,9 1649,3 1428,1 1335,7
+19 3858,9 2838,4 1982,6 1701,8 1671,5 1446,2 1349,2
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
 
 ## § 29
@@ -837,14 +837,14 @@ Fixgehalt
 § 31. (1) Dem Beamten der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe A 1 gebührt anstelle des Gehaltes nach § 28, einer allfälligen Dienstalterszulage nach § 29 und einer Funktionszulage ein Gehalt (Fixgehalt) nach Abs. 2.
 (2) Das Fixgehalt beträgt für Beamte
 1. in der Funktionsgruppe 7
-a) für die ersten fünf Jahre ..................... 88 854 S,
-b) ab dem sechsten Jahr .......................... 94 192 S,
+a) für die ersten fünf Jahre ................... 6 508,9 Euro,
+b) ab dem sechsten Jahr ........................ 6 900,0 Euro,
 2. in der Funktionsgruppe 8
-a) für die ersten fünf Jahre ..................... 95 182 S,
-b) ab dem sechsten Jahr .......................... 100 520 S,
+a) für die ersten fünf Jahre ................... 6 972,4 Euro,
+b) ab dem sechsten Jahr ........................ 7 363,5 Euro,
 3. in der Funktionsgruppe 9
-a) für die ersten fünf Jahre ..................... 100 520 S,
-b) ab dem sechsten Jahr .......................... 107 939 S.
+a) für die ersten fünf Jahre ................... 7 363,5 Euro,
+b) ab dem sechsten Jahr ........................ 7 907,0 Euro.
 (3) Für die Vorrückung in das höhere Fixgehalt der betreffenden Funktionsgruppe sind
 - 1. § 10 anzuwenden und
 - 2. Zeiten einzurechnen, die
@@ -1184,17 +1184,17 @@ in der Gehaltsgruppe
 in der _____________________________________________
 Gehaltsstufe St 1 St 2 St 3
 _____________________________________________________________
-Schilling
+Euro
 _____________________________________________________________
-1 40 867 - -
-2 46 589 - -
-3 51 791 - -
-4 56 993 60 842 -
-5 62 195 67 084 81 649
-6 66 876 73 326 88 932
-7 70 518 79 569 96 215
-8 73 639 85 291 107 939
-Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 121 476 S.
+1 2 993,7 - -
+2 3 412,9 - -
+3 3 793,9 - -
+4 4 175,0 4 457,0 -
+5 4 556,1 4 914,2 5 981,1
+6 4 898,9 5 371,5 6 514,6
+7 5 165,7 5 828,8 7 048,2
+8 5 394,4 6 247,9 7 907,0
+Ein festes Gehalt gebührt dem Leiter der Generalprokuratur im Ausmaß von 8 898,6 Euro.
 (2) Es haben Anspruch auf ein Gehalt der
 - 1. Gehaltsgruppe St 1:
   - a) Staatsanwälte für den Sprengel der Oberstaatsanwaltschaft (Sprengelstaatsanwälte),
@@ -1275,31 +1275,31 @@ Gehalt der Universitätsprofessoren
 § 48. (1) Das Gehalt der Universitätsprofessoren (§ 154 Z 1 lit. a und Z 2 lit. a BDG 1979) beträgt:
 _____________________________________________________________
 für
-_____________________________________________
-in der Universitäts- Außer- Ordentliche
-Gehaltsstufe professoren ordentliche Universitäts-
+in der _____________________________________________
+Gehaltsstufe Universitäts- Außer- Ordentliche
+professoren ordentliche Universitäts-
 (§ 21 UOG Universitäts- professoren
 1993, professoren
 § 22 KUOG)
 _____________________________________________
-Schilling
+Euro
 _____________________________________________________________
-1 38 699 34 368 44 968
-2 40 627 35 451 47 141
-3 42 794 36 530 49 313
-4 44 968 37 613 51 484
-5 47 141 38 699 54 374
+1 2 834,9 2 517,6 3 294,1
+2 2 976,1 2 597,0 3 453,3
+3 3 134,8 2 676,0 3 612,4
+4 3 294,1 2 755,3 3 771,4
+5 3 453,3 2 834,9 3 983,1
 _______________
-6 49 313 40 627 57 289
-7 51 484 42 794 61 073
-8 54 374 44 968 64 866
-9 57 289 47 141 68 654
-10 61 073 49 313 72 446
-11 64 866 51 484 -
-12 68 654 54 374 -
-13 72 446 57 289 -
-14 - 61 073 -
-15 - 64 866 -
+6 3 612,4 2 976,1 4 196,6
+7 3 771,4 3 134,8 4 473,9
+8 3 983,1 3 294,1 4 751,7
+9 4 196,6 3 453,3 5 029,2
+10 4 473,9 3 612,4 5 307,0
+11 4 751,7 3 771,4 -
+12 5 029,2 3 983,1 -
+13 5 307,0 4 196,6 -
+14 - 4 473,9 -
+15 - 4 751,7 -
 (2) Das Gehalt des Universitätsprofessors beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1.
 (3) Soweit es zur Gewinnung eines Wissenschafters oder Künstlers aus dem In- oder Ausland notwendig ist, kann der Bundespräsident bei der Ernennung zum Universitätsprofessor (§ 21 des Bundesgesetzes über die Organisation der Universitäten, BGBl. Nr. 805/1993 - UOG 1993, § 22 des Bundesgesetzes über die Organisation der Universitäten der Künste, BGBl. I Nr. 130/1998 - KUOG) oder zum Ordentlichen Universitätsprofessor ein höheres als das nach § 48 Abs. 2 gebührende Gehalt gewähren.
 (4) In der Verwendungsgruppe der Universitätsprofessoren (§ 21 UOG 1993, § 22 KUOG) ist Abs. 3 bezüglich der zweiten besoldungsrechtlichen Kategorie (§ 21 Abs. 4 und § 22 Abs. 1 Z 3 UOG 1993, § 22 Abs. 7 und § 23 Abs. 1 Z 3 KUOG) mit der Maßgabe anzuwenden, daß anläßlich der Ernennung eine Einstufung nur in die Gehaltsstufen 1 bis 5 zulässig ist.
@@ -1317,27 +1317,27 @@ _______________
 
 Gehalt der Universitätsdozenten
 § 48a. (1) Das Gehalt des Universitätsdozenten (§ 154 Z 1 lit. b und Z 2 lit. b BDG 1979) beträgt:
-_____________________________________________________________
-in der Gehaltsstufe Schilling
-_____________________________________________________________
+____________________________________________________
+in der Gehaltsstufe Euro
+____________________________________________________
 1 -
-2 25 520
-3 26 335
-4 27 145
-5 33 262
-6 35 239
-7 37 214
-8 39 191
-9 41 168
-10 43 145
-11 45 121
-12 47 100
-13 49 076
-14 51 057
-15 53 423
-16 56 167
-17 58 910
-18 61 654
+2 1 869,4
+3 1 929,2
+4 1 988,5
+5 2 436,6
+6 2 581,4
+7 2 726,1
+8 2 870,9
+9 3 015,7
+10 3 160,5
+11 3 305,3
+12 3 450,3
+13 3 595,1
+14 3 740,1
+15 3 913,4
+16 4 114,4
+17 4 315,4
+18 4 516,4
 (2) Das Gehalt des Universitätsdozenten beginnt, soweit im folgenden nichts anderes bestimmt wird, mit der Gehaltsstufe 2.
 (3) Bei der Überstellung eines Universitätsassistenten mit der Lehrbefugnis als Universitätsdozent zum Universitätsdozenten gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner bisherigen Gehaltsstufe notwendig war, als Universitätsdozent zurückgelegt hätte.
 (4) Wird ein Bundeslehrer oder ein Beamter des höheren Dienstes in wissenschaftlicher Verwendung mit der Lehrbefugnis als Universitätsdozent zum Universitätsdozenten überstellt, gebühren ihm die Gehaltsstufe und der Vorrückungstermin, die sich ergeben würden, wenn er vor seiner Überstellung zum Universitätsdozenten zunächst zum Universitätsassistenten ernannt worden wäre.
@@ -1402,7 +1402,7 @@ Besondere Dienstalterszulage
 
 Kollegiengeldabgeltung an Universitäten
 § 51. (1) Universitätsprofessoren (§ 154 Z 1 lit. a BDG 1979) und Universitätsdozenten (§ 154 Z 1 lit. b BDG 1979) gebührt für jedes Semester, in dem sie Lehrveranstaltungen abgehalten haben, eine Kollegiengeldabgeltung nach den folgenden Bestimmungen.
-(2) Der Grundbetrag von 50 500 S gebührt für eine tatsächliche Lehrtätigkeit von acht Semesterstunden (§ 7 Abs. 3 des Universitäts-Studiengesetzes, BGBl. I Nr. 48/1997). Der Grundbetrag erhöht sich jeweils mit 1. Oktober eines Jahres um den Prozentsatz, um den das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung, einschließlich einer allfälligen Teuerungszulage, in dem dem jeweiligen 1. Oktober vorangegangenen Jahr angestiegen ist.
+(2) Der Grundbetrag von 3 973,2 Euro gebührt für eine tatsächliche Lehrtätigkeit von acht Semesterstunden (§ 7 Abs. 3 UniStG). Dieser Betrag erhöht sich mit 1. Oktober 2002 und jeweils mit 1. Oktober der folgenden Jahre um den Prozentsatz, um den das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung, einschließlich einer allfälligen Teuerungszulage, in dem dem jeweiligen 1. Oktober vorangegangenen Jahr angestiegen ist.
 (3) Für eine über acht Semesterstunden hinausgehende Lehrtätigkeit gebührt ein Zuschlag von 10% des Grundbetrages je Semesterstunde. Die gesamte Kollegiengeldabgeltung darf für Universitätsprofessoren 140% und für Universitätsdozenten 120% des Grundbetrages nicht übersteigen.
 (4) Der Grundbetrag vermindert sich um je 12,5% für jede auf acht fehlende Semesterstunde. Für eine Lehrtätigkeit von weniger als drei Semesterstunden gebührt keine Kollegiengeldabgeltung.
 (5) Lehrveranstaltungen, die gemeinsam mit einem anderen Universitätslehrer (§ 23 Abs. 1 UOG, § 19 Abs. 2 Z 1 UOG 1993) abgehalten werden, sind auf die der Berechnung der Kollegiengeldabgeltung zugrundeliegende Anzahl von Semesterstunden anteilig anzurechnen.
@@ -1411,7 +1411,7 @@ Kollegiengeldabgeltung an Universitäten
 (8) Die gemäß § 165 Abs. 4 BDG 1979 festgesetzten Lehrveranstaltungen eines Universitätsprofessors an der eigenen Universität sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen, andere Lehrveranstaltungen an der eigenen Universität nur im Höchstausmaß von zwei Semesterstunden. Lehrveranstaltungen an einer anderen Universität oder Universität der Künste sind in die Berechnung der Kollegiengeldabgeltung nur einzubeziehen, wenn für diese Lehrveranstaltungen Bedarf auf Grund der Studienvorschriften besteht und dieser Bedarf vom zuständigen Organ dieser Universität oder Universität der Künste bestätigt worden ist.
 (9) Alle gemäß § 172a BDG 1979 festgelegten Lehrveranstaltungen eines Universitätsdozenten an der eigenen Universität sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen, andere Lehrveranstaltungen an der eigenen Universität nur im Höchstausmaß von zwei Semesterstunden. Lehrveranstaltungen an einer anderen Universität oder Universität der Künste sind in die Berechnung der Kollegiengeldabgeltung nur einzubeziehen, wenn für diese Lehrveranstaltungen Bedarf auf Grund der Studienvorschriften besteht und dieser Bedarf vom zuständigen Organ dieser Universität oder Universität der Künste bestätigt worden ist.
 (10) Werden einem Universitätsprofessor oder Universitätsdozenten von einer anderen Fakultät, Universität oder Universität der Künste Lehraufträge erteilt, gebührt ihm eine Lehrveranstaltungs-Abgeltung gemäß § 1 oder eine Remuneration gemäß § 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen, BGBl. Nr. 463/1974, nur dann, wenn diese Lehraufträge zur Vertretung einer vorübergehend unbesetzten Planstelle eines Universitätsprofessors bestimmt sind und überdies die gesamte Lehrtätigkeit des Universitätsprofessors über zwölf Semesterstunden bzw. die gesamte Lehrtätigkeit des Universitätsdozenten über zehn Semesterstunden hinausgeht.
-(11) Eine gemäß § 52 Abs. 1 Z 2 in der bis zum Ablauf des 28. Februar 1998 geltenden Fassung in Form eines Zuschlages zur gemäß § 51 gebührenden Kollegiengeldabgeltung gewährte höhere Kollegiengeldabgeltung darf zusammen mit der Kollegiengeldabgeltung gemäß Abs. 1 bis 8 und 10 den Betrag von 110 741 S je Semester nicht übersteigen.
+(11) Eine gemäß § 52 Abs. 1 Z 2 in der bis zum Ablauf des 28. Februar 1998 geltenden Fassung in Form eines Zuschlages zur gemäß § 51 gebührenden Kollegiengeldabgeltung gewährte höhere Kollegiengeldabgeltung darf zusammen mit der Kollegiengeldabgeltung gemäß Abs. 1 bis 8 und 10 den Betrag von 8 047,9 Euro je Semester nicht übersteigen.
 
 ## § 51a
 <!-- {"label":"§ 51a","id":"NOR40013863","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -1419,14 +1419,15 @@ Kollegiengeldabgeltung an Universitäten
 Kollegiengeldabgeltung an Universitäten der Künste
 § 51a. (1) (Ordentlichen) Universitätsprofessoren (§ 154 Z 2 lit. a BDG 1979) und Universitätsdozenten (§ 154 Z 2 lit. b BDG 1979) gebührt für jedes Semester, in dem sie Lehrveranstaltungen in einem Zentralen Künstlerischen Fach oder in einem anderen künstlerischen Fach persönlich abgehalten haben, eine Kollegiengeldabgeltung nach den folgenden Bestimmungen.
 (2) Für die nachstehend angeführte tatsächlich geleistete Lehrtätigkeit gebührt folgende Kollegiengeldabgeltung:
-1. für 12 bis 13 Semesterstunden (§ 7 Abs. 3 UniStG) ... 18 029 S,
-2. für 14 bis 15 Semesterstunden ....................... 36 057 S,
-3. für 16 bis 17 Semesterstunden ....................... 43 268 S,
-4. für 18 bis 19 Semesterstunden ....................... 50 480 S,
-5. für 20 bis 21 Semesterstunden ....................... 57 691 S,
-6. für 22 bis 23 Semesterstunden ....................... 64 903 S,
-7. ab 24 Semesterstunden ............................... 72 114 S.
-Diese Beträge erhöhen sich jeweils mit 1. Oktober eines Jahres um den Prozentsatz, um den das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung, einschließlich einer allfälligen Teuerungszulage, in dem dem jeweiligen 1. Oktober vorangegangenen Studienjahr angestiegen ist.
+1. für 12 bis 13 Semesterstunden (§ 7 Abs. 3
+UniStG) ................................. 1 390,7 Euro,
+2. für 14 bis 15 Semesterstunden ........... 2 781,1 Euro,
+3. für 16 bis 17 Semesterstunden ........... 3 337,4 Euro,
+4. für 18 bis 19 Semesterstunden ........... 3 893,7 Euro,
+5. für 20 bis 21 Semesterstunden ........... 4 449,9 Euro,
+6. für 22 bis 23 Semesterstunden ........... 5 006,1 Euro,
+7. ab 24 Semesterstunden ................... 5 562,5 Euro.
+Diese Beträge erhöhen sich mit 1. Oktober 2002 und jeweils mit 1. Oktober der folgenden Jahre um den Prozentsatz, um den das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung, einschließlich einer allfälligen Teuerungszulage, in dem dem jeweiligen 1. Oktober vorangegangenen Jahr angestiegen ist.
 (3) Für eine Lehrtätigkeit von weniger als zwölf Semesterstunden gebührt keine Kollegiengeldabgeltung. Abs. 2 Z 7 ist auf Universitätsdozenten nicht anzuwenden.
 (4) Lehrveranstaltungen, die gemeinsam mit einem anderen Universitätslehrer mit der Lehrbefugnis für das gesamte Fach (§ 20 Abs. 2 Z 1 lit. a bis e KUOG, § 9 Abs. 1 Z 1 und 5 sowie Abs. 3 KH-OG, § 7 Z 1 AOG) abgehalten werden, sind auf die der Berechnung der Kollegiengeldabgeltung zugrundeliegende Anzahl von Semesterstunden anteilig anzurechnen.
 (5) Lehrveranstaltungen, die ein (Ordentlicher) Universitätsprofessor oder ein Universitätsdozent nach seinem künstlerischen Gesamtkonzept gemeinsam mit einem Bundes- oder Vertragslehrer, Universitätsassistenten oder Lehrbeauftragten abhält, sind bei der Berechnung der Kollegiengeldabgeltung für diesen (Ordentlichen) Universitätsprofessor oder Universitätsdozenten nur im halben Stundenausmaß zu berücksichtigen.
@@ -1435,12 +1436,12 @@ Diese Beträge erhöhen sich jeweils mit 1. Oktober eines Jahres um den Prozents
 (8) Die gemäß § 165 Abs. 4 BDG 1979 festgesetzten Lehrveranstaltungen eines Universitätsprofessors an der eigenen Universität der Künste sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen, andere Lehrveranstaltungen an der eigenen Universität der Künste nur im Höchstausmaß von zwei Semesterstunden. Lehrveranstaltungen an einer anderen Universität der Künste oder Universität sind in die Berechnung der Kollegiengeldabgeltung nur einzubeziehen, wenn für diese Lehrveranstaltungen Bedarf auf Grund der Studienvorschriften besteht und dieser Bedarf vom zuständigen Organ dieser Universität der Künste oder Universität bestätigt worden ist.
 (9) Alle gemäß § 172a BDG 1979 festgelegten Lehrveranstaltungen eines Universitätsdozenten an der eigenen Universität der Künste sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen, andere Lehrveranstaltungen an der eigenen Universität der Künste nur im Höchstausmaß von zwei Semesterstunden. Lehrveranstaltungen an einer anderen Universität der Künste sind in die Berechnung der Kollegiengeldabgeltung nur einzubeziehen, wenn für diese Lehrveranstaltungen Bedarf auf Grund der Studienvorschriften besteht und dieser Bedarf vom zuständigen Organ dieser Universität der Künste oder Universität bestätigt worden ist.
 (10) Werden einem (Ordentlichen) Universitätsprofessor oder Universitätsdozenten von einer anderen Universität der Künste oder Universität Lehraufträge erteilt, gebührt ihm eine Lehrveranstaltungs-Abgeltung gemäß § 1 oder eine Remuneration gemäß § 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen, BGBl. Nr. 463/1974, nur dann, wenn diese Lehraufträge zur Vertretung einer vorübergehend unbesetzten Planstelle eines Universitätsprofessors bestimmt sind und überdies die gesamte Lehrtätigkeit des (Ordentlichen) Universitätsprofessors über 25 Semesterstunden bzw. die gesamte Lehrtätigkeit des Universitätsdozenten über 23 Semesterstunden hinausgeht.
-(11) Eine gemäß § 52 Abs. 1 Z 2 in der bis zum Ablauf des 28. Februar 1998 geltenden Fassung in Form eines Zuschlages zur gemäß § 51a gebührenden Kollegiengeldabgeltung gewährte höhere Kollegiengeldabgeltung darf zusammen mit der Kollegiengeldabgeltung gemäß Abs. 1 bis 8 und 10 den Betrag von 110 741 S je Semester nicht übersteigen.
+(11) Eine gemäß § 52 Abs. 1 Z 2 in der bis zum Ablauf des 28. Februar 1998 geltenden Fassung in Form eines Zuschlages zur gemäß § 51a gebührenden Kollegiengeldabgeltung gewährte höhere Kollegiengeldabgeltung darf zusammen mit der Kollegiengeldabgeltung gemäß Abs. 1 bis 8 und 10 den Betrag von 8 047,9 Euro je Semester nicht übersteigen.
 (12) Auf die Abgeltung der Lehrtätigkeit von (Ordentlichen) Universitätsprofessoren und Universitätsdozenten für Lehrveranstaltungen aus einem wissenschaftlichen (künstlerisch-wissenschaftlichen) Fach ist § 51 anzuwenden.
 (13) Hält ein (Ordentlicher) Universitätsprofessor oder ein Universitätsdozent im Rahmen seiner Lehrbefugnis Lehrveranstaltungen sowohl aus einem Zentralen Künstlerischen Fach oder in einem anderen künstlerischen Fach als auch aus einem wissenschaftlichen (künstlerisch-wissenschaftlichen) Fach ab, sind diese Lehrveranstaltungen je nach ihrer fachlichen Zugehörigkeit in die Berechnung der Kollegiengeldabgeltung gemäß Abs. 1 und gemäß § 51 einzubeziehen.
 (14) Lehrveranstaltungen, mit deren Abhaltung ein für ein (Zentrales) künstlerisches Fach ernannter (Ordentlicher) Universitätsprofessor oder Universitätsdozent außerhalb seines Nominalfaches beauftragt wurde, sind je nach der fachlichen Zuordnung dieser Lehrveranstaltungen in die Berechnung der Kollegiengeldabgeltung gemäß Abs. 1 oder gemäß § 51 einzubeziehen.
 (15) In den Fällen der Abs. 13 und 14 gebührt eine Kollegiengeldabgeltung gemäß Abs. 1 jedoch nur, wenn der Anteil der Lehrveranstaltungen aus dem (Zentralen) künstlerischen Fach mindestens zwölf Semesterstunden beträgt. In diesem Fall ist bezüglich der Abgeltung der Lehrveranstaltungen aus dem wissenschaftlichen (künstlerisch-wissenschaftlichen) Fach § 51 Abs. 4 zweiter Satz nicht anzuwenden.
-(16) Die Kollegiengeldabgeltungen gemäß Abs. 1 bis 10 und gemäß § 51 dürfen zusammen den Betrag von 72 114 S je Semester nicht übersteigen. Auf diesen Betrag ist Abs. 2 letzter Satz anzuwenden.
+(16) Die Kollegiengeldabgeltungen gemäß Abs. 1 bis 10 und gemäß § 51 dürfen zusammen den Betrag von 5 562,5 Euro je Semester nicht übersteigen. Auf diesen Betrag ist Abs. 2 letzter Satz anzuwenden.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40013864","since":"2002-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -2095,8 +2096,8 @@ herabgesetzten - und nicht einer vollen - Lehrverpflichtung überschreitet, trit
 
 Vergütung für die Führung der Klassenvorstandsgeschäfte
 § 61a. (1) Einem Lehrer, der mit der Führung der Klassenvorstandsgeschäfte für ein Schuljahr betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von
-- 1. 2 000 S in der Verwendungsgruppe L 1,
-- 2. 1 750 S in den übrigen Verwendungsgruppen.
+- 1. 146,5 Euro in der Verwendungsgruppe L 1,
+- 2. 128,2 Euro in den übrigen Verwendungsgruppen.
 (2) Abs. 1 ist auf Lehrer der Verwendungsgruppe LP A sowie auf Klassenlehrer an allgemein bildenden Übungsschulen nicht anzuwenden.
 (3) Auf die Vergütung nach Abs. 1 sind die für die nebengebührenzulagenrechtliche Behandlung maßgebenden Bestimmungen des Nebengebührenzulagengesetzes anzuwenden.
 (4) Wird während eines Monates ein anderer Lehrer mit der Führung der Klassenvorstandsgeschäfte betraut, ist die Vergütung für diesen Monat unter den betreffenden Lehrern entsprechend der Dauer der Betrauung aufzuteilen. Für Kalendermonate, in denen diese Tätigkeit nicht ausgeübt wird, entfällt die Vergütung zur Gänze.
@@ -2109,27 +2110,27 @@ Vergütung für Kustodiate und Nebenleistungen
 § 61b. (1) Einem Lehrer, der für ein Schuljahr eine der angeführten organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlungen (Kustodiate) verwaltet oder eine der angeführten Nebenleistungen erbringt, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
 1. für die in der Anlage 2 angeführten Tätigkeiten jeweils im
 Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe II
-a) für Lehrer der Verwendungsgruppe L 1 und L PA ..... 1 600 S,
-b) für Lehrer der übrigen Verwendungsgruppen ......... 1 350 S,
+a) für Lehrer der Verwendungsgruppe L 1 und L PA ... 117,2 Euro,
+b) für Lehrer der übrigen Verwendungsgruppen ........ 98,9 Euro,
 2. für die in der Anlage 3 angeführten Tätigkeiten
 jeweils im Ausmaß einer Wochenstunde der
 Lehrverpflichtungsgruppe V
-a) für Lehrer der Verwendungsgruppe L 1 und L PA ..... 1 250 S,
-b) für Lehrer der übrigen Verwendungsgruppen ......... 1 100 S,
+a) für Lehrer der Verwendungsgruppe L 1 und L PA .... 91,6 Euro,
+b) für Lehrer der übrigen Verwendungsgruppen ........ 80,6 Euro,
 3. für die in der Anlage 4 Abschnitt A und B angeführten
 Tätigkeiten an allgemein bildenen Übungsschulen sowie
 die in der Anlage 4 Abschnitt C Z 1 angeführten
 Tätigkeiten an mittleren und höheren Schulen jeweils
 im Ausmaß einer Wochenstunde der
 Lehrverpflichtungsgruppe VI
-a) für Lehrer der Verwendungsgruppe L 1 und L PA ..... 1 100 S,
-b) für Lehrer der übrigen Verwendungsgruppen ......... 900 S,
+a) für Lehrer der Verwendungsgruppe L 1 und L PA .... 80,6 Euro,
+b) für Lehrer der übrigen Verwendungsgruppen ...... 65,9 Euro,
 4. für die in der Anlage 4 Abschnitt C Z 2 angeführten
 Tätigkeiten an mittleren und höheren Schulen im Ausmaß
 einer halben Wochenstunde der
 Lehrverpflichtungsgruppe VI
-a) für Lehrer der Verwendungsgruppe L 1 .............. 550 S,
-b) für Lehrer der übrigen Verwendungsgruppen ......... 450 S.
+a) für Lehrer der Verwendungsgruppe L 1 ........... 40,3 Euro,
+b) für Lehrer der übrigen Verwendungsgruppen ...... 33,0 Euro.
 (2) Zusätzlich zu den gemäß Abs. 1 sowie auf Grund einer Verordnung gemäß Abs. 3 an einer Schule zustehenden Vergütungen kann der Schulleiter für besondere Nebenleistungen an mittleren und höheren Schulen
 - 1. mit mindestens 11 Klassen Tätigkeiten im Ausmaß von einer Wochenstunde
 - 2. mit mindestens 20 Klassen Tätigkeiten im Ausmaß von zwei Wochenstunden
@@ -2163,7 +2164,7 @@ Vergütung für die Klassenführung bei den Landeslehrern
 
 Vergütung für die Verwaltung von Sammlungen (Kustodiate) bei
 Landeslehrern
-§ 61d. (1) Für die in der Anlage 5 angeführte Verwaltung einer organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlung (Kustodiat) sowie für die in dieser Anlage angeführten Nebenleistungen gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung von 550 S.
+§ 61d. (1) Für die in der Anlage 5 angeführte Verwaltung einer organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrmittelsammlung (Kustodiat) sowie für die in dieser Anlage angeführten Nebenleistungen gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung von 40,3 Euro.
 (2) Auf die Vergütung nach Abs. 1 sind die für die nebengebührenzulagenrechtliche Behandlung maßgebenden Bestimmungen des Nebengebührenzulagengesetzes anzuwenden.
 (3) Wird während eines Monats ein anderer Lehrer mit Tätigkeiten im Sinne des Abs. 1 betraut, ist die Vergütung für diesen Monat unter den betreffenden Lehrern entsprechend der Dauer der Betrauung aufzuteilen. Für Kalendermonate, in denen diese Tätigkeit nicht ausgeübt wird, entfällt die Vergütung zur Gänze.
 (4) Das landesgesetzlich zuständige Organ kann unter Berücksichtigung der unterschiedlichen Belastung der Lehrer durch die Nebenleistungen eine von Z 1 bis 6 in Verbindung mit Z 7 der Anlage 5 abweichende Verteilung der für die betreffende Schule vorgesehenen Tätigkeiten vornehmen. In diesem Fall ändert sich die Höhe der Vergütung entsprechend.
@@ -2176,7 +2177,7 @@ Vergütungen für die Führung der Klassenvorstandsgeschäfte,
 Kustodiate und Nebenleistungen an land- und forstwirtschaftlichen
 Berufs- und Fachschulen
 § 61e. (1) Für folgende von einem Lehrer an einer land- und forstwirtschaftlichen Berufsschule auftragsgemäß erbrachte Nebenleistungen gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
-- 1. für die Führung der Klassenvorstandsgeschäfte an land- und forstwirtschaftlichen Berufsschulen in der Höhe von 1 500 S, bei Führung der Klassenvorstandsgeschäfte für mehr als drei Klassen in der doppelten Höhe,
+- 1. für die Führung der Klassenvorstandsgeschäfte an land- und forstwirtschaftlichen Berufsschulen in der Höhe von 109,9 Euro, bei Führung der Klassenvorstandsgeschäfte für mehr als drei Klassen in der doppelten Höhe,
 - 2. für die Verwaltung
   - a) der Schüler- und Lehrerbüchereien,
   - b) der audiovisuellen Unterrichtsbehelfe (Bild- und Tonträger),
@@ -2185,12 +2186,12 @@ Berufs- und Fachschulen
   - e) der Einrichtungen für Leibesübungen einschließlich der Sportgeräte,
   - f) der Lehrmittelsammlung für den allgemeinbildenden Unterricht,
   - g) der Lehrmittelsammlung fur den fachtheoretischen Unterricht,
-sofern diese Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden, im Ausmaß einer halben Wochenstunde der Lehrverpflichtungsgruppe 5 in der Höhe von 550 S,
-- 3. für die Verwaltung einer organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrwerkstätte im Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe 5 in der Höhe von 1 100 S.
+sofern diese Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden, im Ausmaß einer halben Wochenstunde der Lehrverpflichtungsgruppe 5 in der Höhe von 40,3 Euro,
+- 3. für die Verwaltung einer organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrwerkstätte im Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe 5 in der Höhe von 80,6 Euro.
 (2) Für folgende von einem Lehrer an einer land- und forstwirtschaftlichen Fachschule auftragsgemäß erbrachte Nebenleistungen gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung im nachstehenden Ausmaß:
 - 1. für die Führung der Klassenvorstandsgeschäfte an land- und forstwirtschaftlichen Fachschulen
-  - a) für Lehrer der Verwendungsgruppe L 1 in der Höhe von 1 900 S,
-  - b) für Lehrer der übrigen Verwendungsgruppen in der Höhe von 1 700 S,
+  - a) für Lehrer der Verwendungsgruppe L 1 in der Höhe von 139,2 Euro,
+  - b) für Lehrer der übrigen Verwendungsgruppen in der Höhe von 124,5 Euro,
 - 2. für die Verwaltung
   - a) der Schüler- und Lehrerbüchereien,
   - b) der Schülerbücherei und
@@ -2198,14 +2199,14 @@ sofern diese Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tats�
   - d) der audiovisuellen Unterrichtsbehelfe (Bild- und Tonträger),
   - e) der Laboratoriumseinrichtungen,
   - f) der Lehrmittelsammlung für den fachtheoretischen Unterricht,
-sofern die Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden, im Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe 2 für Lehrer der Verwendungsgruppe L 1 in der Höhe von 1 500 S,
-für Lehrer der übrigen Verwendungsgruppen in der Höhe von 1 300 S,
+sofern die Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden, im Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe 2 für Lehrer der Verwendungsgruppe L 1 in der Höhe von 109,9 Euro,
+für Lehrer der übrigen Verwendungsgruppen in der Höhe von 95,2 Euro,
 - 3. für die Verwaltung
   - a) der Einrichtungen für Leibesübungen einschließlich der Sportgeräte,
   - b) der Schreib- und Büromaschinen,
   - c) der Lehrmittelsammlung für den allgemeinbildenden Unterricht,
-sofern die Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden, im Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe 5 für Lehrer der Verwendungsgruppe L 1 in der Höhe von 1 250 S, für Lehrer der übrigen Verwendungsgruppen in der Höhe von 1 100 S,
-- 4. für die Verwaltung einer organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrwerkstätte im Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe 5 in der Höhe von 1 250 S für Lehrer der Verwendungsgruppe L 1 und in der Höhe von 1 100 S für Lehrer einer der Verwendungsgruppen L 2 oder
+sofern die Sammlungen (Kustodiate) organisationsmäßig vorgesehen sind, tatsächlich bestehen und nicht von einem anderen Bediensteten besorgt werden, im Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe 5 für Lehrer der Verwendungsgruppe L 1 in der Höhe von 91,6 Euro, für Lehrer der übrigen Verwendungsgruppen in der Höhe von 80,6 Euro,
+- 4. für die Verwaltung einer organisationsmäßig vorgesehenen und tatsächlich bestehenden Lehrwerkstätte im Ausmaß einer Wochenstunde der Lehrverpflichtungsgruppe 5 in der Höhe von 91,6 Euro für Lehrer der Verwendungsgruppe L 1 und in der Höhe von 80,6 Euro für Lehrer einer der Verwendungsgruppen L 2 oder
 L 3.
 (3) Auf die Vergütungen nach den Abs. 1 und 2 sind die für die nebengebührenzulagenrechtliche Behandlung maßgebenden Bestimmungen des Nebengebührenzulagengesetzes anzuwenden.
 (4) Wird während eines Monats ein anderer Lehrer mit Tätigkeiten im Sinne des Abs. 1 betraut, ist die Vergütung für diesen Monat unter den betreffenden Lehrern entsprechend der Dauer der Betrauung aufzuteilen. Für Kalendermonate, in denen diese Tätigkeit nicht ausgeübt wird, entfällt die Vergütung zur Gänze.
@@ -2283,15 +2284,15 @@ Abgeltung für die Vorbereitung auf die mündliche Prüfung im
 Rahmen einer Reifeprüfung, Reife- und Diplomprüfung,
 Diplomprüfung und Abschlußprüfung
 § 63b. (1) Für die Vorbereitung von Prüfungskandidaten auf die mündliche Prüfung im Rahmen einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung und Abschlußprüfung nach der Klausurprüfung gebührt
-- 1. Lehrern der Verwendungsgruppen L PA und L 1 eine Abgeltung von 2 768 S und
-- 2. Lehrern der übrigen Verwendungsgruppen eine Abgeltung von 2 414 S
+- 1. Lehrern der Verwendungsgruppen L PA und L 1 eine Abgeltung von 202,8 Euro und
+- 2. Lehrern der übrigen Verwendungsgruppen eine Abgeltung von 176,8 Euro
 für jede Monatswochenstunde je Klasse im Höchstausmaß der vor der Klausurprüfung für ihn an dieser Klasse vorgesehenen einschlägigen Unterrichtsstunden. Im Fall einer Unterschreitung des Ausmaßes einer Monatswochenstunde gebührt die Abgeltung im aliquoten Ausmaß entsprechend dem Anteil der tatsächlichen zeitlichen Betreuung.
 (2) War in dem für die Zulassung zur Prüfung maßgebenden Jahrgang der betreffende Unterrichtsgegenstand nicht stundenplanmäßig zu unterrichten, ist bei der Anwendung des Abs. 1 von der Zahl der Monatswochenstunden auszugehen, die für diesen Gegenstand stundenplanmäßig in jenem Jahrgang vorgesehen waren, in dem dieser Gegenstand zuletzt unterrichtet worden ist.
 (3) Sind für die gemäß Abs. 1 für eine Klasse vorgesehene Prüfung mehrere Prüfungstermine vorgesehen, gebührt die Abgeltung nach Abs. 1 ausschließlich für einen Prüfungstermin.
 (4) Hatte der Lehrer in einem bestimmten Unterrichtsgegenstand eine Gruppe von Schülern verschiedener Klassen stundenplanmäßig gemeinsam zu unterrichten, zählt diese Gruppe für den Lehrer bei der Anwendung der Abs. 1 bis 3 als eine einzelne Klasse.
 (5) Die Abgeltung nach Abs. 1 erhöht sich
-- 1. für Lehrer der Verwendungsgruppen L PA und L 1 um 356 S und
-- 2. für Lehrer der übrigen Verwendungsgruppen um 310 S für jeden vorzubereitenden Kandidaten. Abs. 1 letzter Satz ist anzuwenden.
+- 1. für Lehrer der Verwendungsgruppen L PA und L 1 um 26,1 Euro und
+- 2. für Lehrer der übrigen Verwendungsgruppen um 22,7 Euro für jeden vorzubereitenden Kandidaten. Abs. 1 letzter Satz ist anzuwenden.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12117410","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -2334,11 +2335,11 @@ in der Verwendungsgruppe
 in der _____________________________________________
 Fixgehalts- SI 1 SI 2 FI 1 FI 2
 stufe _____________________________________________
-Schilling
+Euro
 _____________________________________________________________
-1 63 635 53 257 50 895 42 724
-2 69 626 60 052 55 768 48 054
-3 77 234 65 828 61 850 52 701
+1 4 661,5 3 901,3 3 728,3 3 129,7
+2 5 100,4 4 399,0 4 085,2 3 520,1
+3 5 657,7 4 822,2 4 530,8 3 860,6
 (2) Das Fixgehalt der Schul- und Fachinspektoren beginnt mit der Fixgehaltsstufe 1. Zeiten, in denen der Beamte mit der Funktion eines Schul- oder Fachinspektors betraut war, sind entsprechend dem § 67 Abs. 2 bis 5 für die Vorrückung anzurechnen.
 (3) Der Schul- oder Fachinspektor rückt nach jeweils fünf Jahren in die nächsthöhere für ihn vorgesehene Fixgehaltsstufe vor. § 8 Abs. 3 und § 10 sind auf die Vorrückung mit der Maßgabe anzuwenden, daß sich § 10 Abs. 2 auf die im ersten Satz genannte Vorrückungsfrist bezieht.
 (4) Zeiten als Direktor einer Schule oder als Abteilungsvorstand an Berufsbildenden Höheren Schulen sowie Zeiten, in denen der Beamte mit einer dieser Funktionen betraut war, sind bis zum Höchstausmaß von fünf Jahren entsprechend dem § 67 Abs. 2 bis 5 für die Vorrückung in die Fixgehaltsstufe 2 anzurechnen.
@@ -2405,27 +2406,27 @@ in der Verwendungsgruppe
 in der _____________________________________________
 Gehalts- E 1 E 2a E 2b E 2c
 stufe _____________________________________________
-Schilling
+Euro
 _____________________________________________________________
-1 - - 16 824 15 742
-2 - - 17 049 15 967
-3 - - 17 433 16 192
-4 21 893 19 375 18 189 16 473
-5 22 829 19 826 18 572 16 754
-6 23 764 20 930 18 954 17 065
-7 24 700 21 341 19 337 17 375
-8 25 634 21 751 19 718 17 686
-9 26 569 22 162 20 100 -
-10 28 579 22 572 20 483 -
-11 30 589 22 983 21 419 -
-12 31 618 23 521 22 360 -
-13 33 095 24 954 23 196 -
-14 34 573 25 758 23 594 -
-15 35 601 26 562 24 536 -
-16 36 630 27 424 25 477 -
-17 37 659 28 287 26 419 -
-18 38 688 29 148 27 359 -
-19 41 075 29 676 27 886 -
+1 - - 1 232,5 1 153,2
+2 - - 1 248,9 1 169,7
+3 - - 1 277,0 1 186,2
+4 1 603,7 1 419,3 1 332,5 1 206,7
+5 1 672,3 1 452,4 1 360,5 1 227,3
+6 1 740,8 1 533,2 1 388,5 1 250,1
+7 1 809,4 1 563,3 1 416,5 1 272,8
+8 1 877,8 1 593,4 1 444,4 1 295,5
+9 1 946,3 1 623,4 1 472,4 -
+10 2 093,6 1 653,5 1 500,5 -
+11 2 240,8 1 683,6 1 569,0 -
+12 2 316,2 1 723,0 1 638,0 -
+13 2 424,4 1 828,0 1 699,2 -
+14 2 532,6 1 886,9 1 728,4 -
+15 2 607,9 1 945,7 1 797,3 -
+16 2 683,3 2 008,9 1 866,3 -
+17 2 758,7 2 072,1 1 935,3 -
+18 2 834,1 2 135,2 2 004,2 -
+19 3 008,9 2 173,9 2 042,8 -
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
 
 ## § 73
@@ -2760,27 +2761,27 @@ in der Verwendungsgruppe
 in der _____________________________________________
 Gehalts- M BO 1 M BO 2 M BUO 1 M BUO 2
 stufe _____________________________________________
-Schilling
+Euro
 _____________________________________________________________
-1 23 403 - - 16 592
-2 23 403 - - 16 874
-3 23 403 20 980 18 613 17 154
-4 24 219 20 980 18 613 17 436
-5 25 028 21 435 18 972 17 716
-6 26 203 21 893 19 331 17 996
-7 28 177 22 936 19 690 18 300
-8 30 157 23 978 20 229 18 605
-9 32 136 25 020 20 769 18 908
-10 34 110 26 668 21 315 19 211
-11 36 085 28 313 21 863 19 514
-12 38 063 29 071 22 412 19 818
-13 40 040 30 185 23 056 20 121
-14 42 018 31 680 23 701 20 482
-15 43 994 32 559 24 499 20 841
-16 45 973 33 530 25 295 21 652
-17 47 947 34 568 26 130 22 464
-18 49 935 35 606 26 967 23 278
-19 52 678 38 094 27 808 23 579
+1 1 714,4 - - 1 215,5
+2 1 714,4 - - 1 236,1
+3 1 714,4 1 536,9 1 363,5 1 256,6
+4 1 774,2 1 536,9 1 363,5 1 277,2
+5 1 833,4 1 570,2 1 389,8 1 297,8
+6 1 919,5 1 603,7 1 416,1 1 318,3
+7 2 064,1 1 680,1 1 442,4 1 340,5
+8 2 209,1 1 756,5 1 481,9 1 362,9
+9 2 354,1 1 832,8 1 521,4 1 385,1
+10 2 498,7 1 953,5 1 561,4 1 407,3
+11 2 643,4 2 074,1 1 601,6 1 429,5
+12 2 788,3 2 129,6 1 641,8 1 451,8
+13 2 933,1 2 211,1 1 688,9 1 474,0
+14 3 078,0 2 320,7 1 736,2 1 500,4
+15 3 222,7 2 385,0 1 794,7 1 526,7
+16 3 367,7 2 456,2 1 852,9 1 586,1
+17 3 512,4 2 532,3 1 914,1 1 645,6
+18 3 657,9 2 608,3 1 975,5 1 705,2
+19 3 858,9 2 790,6 2 037,0 1 727,3
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
 (3) § 13 Abs. 1 ist auf Berufsmilitärpersonen mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 80 bis 84 des Heeresdisziplinargesetzes 1994, BGBl. Nr. 522, an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
@@ -2799,14 +2800,14 @@ Fixgehalt
 § 87. (1) Der Berufsmilitärperson der Funktionsgruppe 7, 8 oder 9 der Verwendungsgruppe M BO 1 gebührt anstelle des Gehaltes nach § 85, einer allfälligen Dienstalterszulage nach § 86 und einer Funktionszulage ein Gehalt (Fixgehalt) nach Abs. 2.
 (2) Das Fixgehalt beträgt für Berufsmilitärpersonen
 1. in der Funktionsgruppe 7
-a) für die ersten fünf Jahre ..................... 88 854 S,
-b) ab dem sechsten Jahr .......................... 94 192 S,
+a) für die ersten fünf Jahre ................... 6 508,9 Euro,
+b) ab dem sechsten Jahr ........................ 6 900,0 Euro,
 2. in der Funktionsgruppe 8
-a) für die ersten fünf Jahre ..................... 95 182 S,
-b) ab dem sechsten Jahr .......................... 100 520 S,
+a) für die ersten fünf Jahre ................... 6 972,4 Euro,
+b) ab dem sechsten Jahr ........................ 7 363,5 Euro,
 3. in der Funktionsgruppe 9
-a) für die ersten fünf Jahre ..................... 100 520 S,
-b) ab dem sechsten Jahr .......................... 107 939 S.
+a) für die ersten fünf Jahre ................... 7 363,5 Euro,
+b) ab dem sechsten Jahr ........................ 7 907,0 Euro.
 (3) Für die Vorrückung in das höhere Fixgehalt der betreffenden Funktionsgruppe sind
 - 1. § 10 anzuwenden und
 - 2. Zeiten einzurechnen, die
@@ -2850,20 +2851,20 @@ in der Verwendungsgruppe
 in der _____________________________________________
 Gehaltsstufe M ZO 1 M ZO 2 M ZUO 1 M ZUO 2 M ZCh
 _____________________________________________
-Schilling
+Euro
 _____________________________________________________________
-1 23 403 - - 16 592 15 224
-2 23 403 20 528 - 16 874 15 403
-3 23 403 20 980 18 613 17 154 15 584
-4 24 219 20 980 18 613 17 436 15 765
-5 25 028 21 435 18 972 17 716 15 945
-6 26 203 21 893 19 331 17 996 16 126
-7 28 177 22 936 19 690 18 300 16 306
-8 30 157 23 978 20 229 18 605 16 488
-9 32 136 25 020 20 769 18 908 16 668
-10 34 110 26 668 21 315 19 211 16 848
-11 36 085 28 313 21 863 19 514 17 029
-12 38 063 29 071 22 412 19 818 17 210
+1 1 714,4 - - 1 215,5 1 115,2
+2 1 714,4 1 503,7 - 1 236,1 1 128,3
+3 1 714,4 1 536,9 1 363,5 1 256,6 1 141,6
+4 1 774,2 1 536,9 1 363,5 1 277,2 1 154,8
+5 1 833,4 1 570,2 1 389,8 1 297,8 1 168,1
+6 1 919,5 1 603,7 1 416,1 1 318,3 1 181,3
+7 2 064,1 1 680,1 1 442,4 1 340,5 1 194,5
+8 2 209,1 1 756,5 1 481,9 1 362,9 1 207,8
+9 2 354,1 1 832,8 1 521,4 1 385,1 1 221,0
+10 2 498,7 1 953,5 1 561,4 1 407,3 1 234,2
+11 2 643,4 2 074,1 1 601,6 1 429,5 1 247,4
+12 2 788,3 2 129,6 1 641,8 1 451,8 1 260,7
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
 (3) § 13 Abs. 1 ist auf Militärpersonen auf Zeit mit der Abweichung anzuwenden, daß im Anwendungsbereich der §§ 80 bis 84 des Heeresdisziplinargesetzes 1994 an die Stelle der in der Z 2 genannten Disziplinarstrafen die Disziplinarstrafen des Disziplinararrestes und der Degradierung treten.
 
@@ -3338,28 +3339,28 @@ in der Verwendungsgruppe
 in der _____________________________________________
 Gehalts- K 6 K 5 K 4 K 3 K 2 K 1
 stufe _____________________________________________
-Schilling
+Euro
 _____________________________________________________________
-1 17111 18567 19086 22148 20218 22461
-2 17411 19036 19572 22726 20772 23094
-3 17708 19509 20060 23308 21336 23725
-4 18011 19981 20546 23887 21900 24357
-5 18312 20452 21038 24468 22466 24989
-6 18618 20927 21529 25048 23628 26293
-7 18929 21405 22023 25629 24792 27595
-8 19329 22021 22657 26374 25957 28900
-9 19729 22637 23292 27120 27120 30205
-10 20128 23253 23927 27866 28285 31506
-11 20529 23869 24562 28613 29448 32809
-12 20931 24484 25199 29356 30613 34114
-13 21336 25100 25831 30102 31777 35416
-14 21741 25870 26628 31035 32939 36719
-15 22148 26639 27419 31970 34106 38026
-16 22552 27411 28214 32902 35267 39329
-17 22960 28179 29006 33834 36432 40632
-18 23364 28950 29801 34767 37596 41935
-19 23769 29720 30593 35698 38759 43239
-20 24176 30487 31386 36630 39923 44541
+1 1253,5 1360,1 1398,2 1622,4 1481,1 1645,4
+2 1275,4 1394,4 1433,8 1664,8 1521,6 1691,8
+3 1297,2 1429,1 1469,4 1707,4 1563,0 1738,0
+4 1319,4 1463,7 1505,1 1749,8 1604,3 1784,3
+5 1341,4 1498,2 1541,1 1792,4 1645,7 1830,6
+6 1363,9 1533,0 1577,1 1834,8 1730,8 1926,0
+7 1386,6 1568,0 1613,3 1877,4 1816,1 2021,5
+8 1416,0 1613,1 1659,7 1932,0 1901,5 2117,0
+9 1445,2 1658,2 1706,2 1986,7 1986,7 2212,7
+10 1474,5 1703,4 1752,7 2041,3 2072,0 2307,9
+11 1503,8 1748,5 1799,2 2096,0 2157,2 2403,4
+12 1533,3 1793,6 1846,0 2150,5 2242,5 2499,0
+13 1563,0 1838,7 1892,3 2205,1 2327,8 2594,3
+14 1592,6 1895,1 1950,6 2273,4 2413,0 2689,8
+15 1622,4 1951,4 2008,5 2342,0 2498,4 2785,5
+16 1652,0 2008,0 2066,8 2410,2 2583,4 2881,0
+17 1681,9 2064,2 2124,8 2478,5 2668,8 2976,5
+18 1711,5 2120,7 2183,0 2546,8 2754,1 3071,9
+19 1741,2 2177,1 2241,1 2615,1 2839,3 3167,4
+20 1771,0 2233,3 2299,2 2683,3 2924,5 3262,8
 (2) Das Gehalt beginnt mit der Gehaltsstufe 1.
 
 ## § 110
@@ -3632,24 +3633,24 @@ Verwendungsgruppe E, Verwendungsgruppe D,
 Dienstklasse III Dienstklasse III
 _____________________________________________________________
 die Gehalts- die Gehalts-
-stufe Schilling stufe Schilling
+stufe Euro stufe Euro
 _____________________________________________________________
-19 16 638 18 19 993
-20 16 809 19 20 863
+19 1 218,8 18 1 464,6
+20 1 231,3 19 1 528,3
 b) in den Verwendungsgruppen A, H 1, B, W 1, H 2, C und W 2
 _____________________________________________________________
 die Gehaltsstufe
-in der ___________________________________________
+in der ______________________________________________
 Dienst- 10 9 7
-klasse ___________________________________________
-Schilling
+klasse ______________________________________________
+Euro
 _____________________________________________________________
-IV 27 023 - -
-V 32 578 - -
-VI 40 842 - -
-VII 57 290 - -
-VIII - 76 361 -
-IX - - 91 624
+IV 1 979,5 - -
+V 2 386,5 - -
+VI 2 991,9 - -
+VII 4 196,7 - -
+VIII - 5 593,8 -
+IX - - 6 711,8
 2. Beamte in handwerklicher Verwendung
 _____________________________________________________________
 in der Dienstklasse
@@ -3660,13 +3661,13 @@ Gehaltsstufe in der Verwendungsgruppe
 _____________________________________________
 P 1 P 2 P 3 P 4 P 5
 _____________________________________________
-Schilling
+Euro
 _____________________________________________________________
-10 27 023 - - - -
-18 - 20 540 19 993 - -
-19 - 21 224 20 863 17 788 16 638
-20 - - - 18 010 16 809
-3. Universitätsprofessoren
+10 1979,5 - - - -
+18 - 1504,6 1464,6 - -
+19 - 1554,8 1528,3 1303,0 1218,8
+20 - - - 1319,3 1231,3
+3. Universitäts(Hochschul)professoren
 _____________________________________________________________
 für
 _________________________________________
@@ -3675,43 +3676,42 @@ Gehaltsstufe Universitäts- Universitäts-
 professoren (Hochschul)-
 professoren
 _____________________________________________________________
-Schilling
+Euro
 _____________________________________________________________
-11 - 76 232
-16 68 654 -
+11 - 5 584,3
+16 5 029,2 -
 4. Lehrer
 ____________________________________________________________________
 in in der Verwendungsgruppe
 der ___________________________________________________________
 Ge- L 3 L 2b 1 L 2b 2 L 2b 3 L 2a 1 L 2a 2 L 1 L PA
 halts- ___________________________________________________________
-stufe Schilling
+stufe Euro
 ____________________________________________________________________
-18 27462 33900 36585 37253 39456 45226 - -
-19 28485 35206 37967 38636 40870 46996 55425 63045
-20 - - - - - - 58166 65933
+18 2011,7 2483,3 2680,0 2728,9 2890,3 3313,0 - -
+19 2086,7 2579,0 2781,3 2830,2 2993,9 3442,7 4060,1 4618,3
+20 - - - - - - 4260,9 4829,8
 5. Beamte des Schulaufsichtsdienstes
 _____________________________________________________________
 in der Verwendungssgruppe
 in der __________________________________________
 Gehaltsstufe S 2 S 1
 __________________________________________
-Schilling
+Euro
 _____________________________________________________________
-11 57 529 70 416
+11 4 214,2 5 158,2
 6. Beamte der Post- und Telegraphenverwaltung
---------------------------------------------------------------------
-in der Verwendungsgruppe
----------------------------------------------------------
-in der
-Gehalts- PT 9 PT 8 PT 7 PT 6 PT 5 PT 4 PT 3 PT 2 PT 1
-stufe ---------------------------------------------------------
-Schilling
---------------------------------------------------------------------
-18 17 821 21 678 22 588 26 898 29 200 33 852 35 999 38 479 45 529
-19 18 065 22 255 23 207 - - - - - -
+____________________________________________________________________
+in in der Verwendungsgruppe
+der ______________________________________________________________
+Ge- PT 9 PT 8 PT 7 PT 6 PT 5 PT 4 PT 3 PT 2 PT 1
+halts-______________________________________________________________
+stufe Euro
+____________________________________________________________________
+18 1295 1575,4 1641,5 1954,8 2122,0 2460 2616 2796 3309
+19 1313 1617,3 1686,5 - - - - - -
 Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Dienstalterszulage außer Betracht zu lassen.
-(3) Einem Staatsanwalt, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Staatsanwalt mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 3 874 S.
+(3) Einem Staatsanwalt, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Staatsanwalt mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 283,8 Euro.
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 5/1999)
 
 ## § 115
@@ -3774,26 +3774,26 @@ ____________________________________________________________________
 in in der Verwendungsgruppe
 der _____________________________________________________________
 Ge- PF 9 PF 8 PF 7 PF 6 PF 5 PF 4 PF 3 PF 2 PF 1
-halts- _____________________________________________________________
-stufe Schilling
+halts-_____________________________________________________________
+stufe Euro
 ____________________________________________________________________
-1 15543 16150 16292 16787 16787 18786 18786 18786 22559
-2 15665 16299 16490 16958 16958 19167 19167 19167 22559
-3 15792 16475 16711 17185 17980 19623 19623 19623 22559
-4 15928 16677 16960 17472 18033 20154 20166 20166 23696
-5 16074 16908 17235 17809 18190 20755 20797 21280 24901
-6 16223 17165 17537 18208 18452 21433 21523 22021 26172
-7 16382 17447 17866 18668 18832 22180 22342 22876 27517
-8 16548 17760 18221 19202 19317 22996 23244 23838 28927
-9 16720 18098 18610 19792 19913 23882 24236 24916 30405
-10 16902 18461 19033 20441 20614 24838 25313 26105 31950
-11 17091 18867 19485 21154 21432 25858 26483 27407 33568
-12 17287 19303 19964 21935 22364 26949 27744 28820 35248
-13 17491 19768 20472 22771 23406 28106 29088 30347 37000
-14 17701 20259 21009 23669 24557 29332 30517 31984 38822
-15 17921 20779 21576 24629 25815 30627 32037 33737 40707
-16 18148 21335 22175 25646 27185 31994 33647 35604 42663
-17 18382 21918 22801 26724 28661 33427 35343 37578 44689
+1 1138,6 1183,0 1193,4 1229,7 1229,7 1376,1 1376,1 1376,1 1652,5
+2 1147,5 1193,9 1208,0 1242,3 1242,3 1404,0 1404,0 1404,0 1652,5
+3 1156,8 1206,9 1224,2 1258,8 1317,1 1437,5 1437,5 1437,5 1652,5
+4 1166,8 1221,6 1242,4 1279,9 1321,0 1476,3 1477,2 1477,2 1735,9
+5 1177,5 1238,6 1262,5 1304,6 1332,5 1520,4 1523,4 1558,8 1824,1
+6 1188,4 1257,4 1284,6 1333,8 1351,7 1570,0 1576,6 1613,1 1917,2
+7 1200,0 1278,1 1308,8 1367,5 1379,5 1624,7 1636,7 1675,8 2015,7
+8 1212,2 1301,0 1334,8 1406,7 1415,1 1684,6 1702,7 1746,3 2119,0
+9 1224,8 1325,8 1363,3 1449,8 1458,7 1749,5 1775,4 1825,2 2227,3
+10 1238,1 1352,4 1394,2 1497,4 1510,1 1819,5 1854,3 1912,3 2340,5
+11 1252,0 1382,1 1427,4 1549,6 1570,0 1894,2 1940,0 2007,7 2459,0
+12 1266,3 1414,0 1462,5 1606,8 1638,3 1974,2 2032,4 2111,2 2582,1
+13 1281,3 1448,1 1499,7 1668,1 1714,6 2058,9 2130,8 2223,1 2710,4
+14 1296,7 1484,1 1539,0 1733,8 1798,9 2148,7 2235,5 2343,0 2843,9
+15 1312,8 1522,1 1580,6 1804,2 1891,1 2243,6 2346,8 2471,4 2982,0
+16 1329,4 1562,9 1624,4 1878,7 1991,4 2343,7 2464,8 2608,2 3125,2
+17 1346,6 1605,6 1670,2 1957,7 2099,5 2448,6 2589,0 2752,8 3273,7
 (3) Das Gehalt des Beamten der Post- und Fernmeldehoheitsverwaltung beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1.
 
 ## § 117b
@@ -3887,72 +3887,72 @@ in der Verwendungsgruppe
 in der _____________________________________________
 Gehaltsstufe E D C B A
 _____________________________________________
-Schilling
+Euro
 _____________________________________________________________
-1 13 555 14 176 14 800 16 670 20 919
-2 13 728 14 457 15 174 17 135 -
-3 13 900 14 738 15 546 17 603 -
-4 14 070 15 019 15 922 18 068 -
-5 14 239 15 300 16 295 18 539 -
-6 14 411 15 577 16 670 19 038 -
-7 14 583 15 859 17 041 19 553 -
-8 14 754 16 138 17 415 - -
-9 14 925 16 420 17 787 - -
-10 15 098 16 699 18 162 - -
-11 15 269 16 980 18 539 - -
-12 15 440 17 259 18 938 - -
-13 15 609 17 538 - - -
-14 15 782 17 819 - - -
-15 15 953 18 102 - - -
-16 16 126 18 382 - - -
-17 16 295 19 165 - - -
-18 16 467 - - - -
+1 992,9 1 038,4 1 084,1 1 221,1 1 532,4
+2 1 005,6 1 059,1 1 111,5 1 255,2 -
+3 1 018,2 1 079,6 1 138,8 1 289,5 -
+4 1 030,7 1 100,2 1 166,3 1 323,6 -
+5 1 043,1 1 120,8 1 193,7 1 358,0 -
+6 1 055,6 1 141,1 1 221,1 1 394,6 -
+7 1 068,3 1 161,7 1 248,3 1 432,3 -
+8 1 080,8 1 182,2 1 275,7 - -
+9 1 093,3 1 202,8 1 303,0 - -
+10 1 106,0 1 223,3 1 330,4 - -
+11 1 118,5 1 243,9 1 358,0 - -
+12 1 131,1 1 264,3 1 387,3 - -
+13 1 143,4 1 284,7 - - -
+14 1 156,1 1 305,3 - - -
+15 1 168,7 1 326,1 - - -
+16 1 181,3 1 346,6 - - -
+17 1 193,7 1 403,9 - - -
+18 1 206,3 - - - -
 (4) Das Gehalt beträgt für Beamte in handwerklicher Verwendung in
 der Dienstklasse III
 _____________________________________________________________
 in der Verwendungsgruppe
-in der _____________________________________________
-Gehaltsstufe P 1 P 2 P 3 P 4 P 5
 _____________________________________________
-Schilling
+in der P 1 P 2 P 3 P 4 P 5
+Gehaltsstufe _____________________________________________
+Euro
 _____________________________________________________________
-1 14 800 14 490 14 176 13 866 13 555
-2 15 174 14 800 14 457 14 086 13 728
-3 15 546 15 112 14 738 14 302 13 900
-4 15 922 15 424 15 019 14 520 14 070
-5 16 295 15 736 15 300 14 738 14 239
-6 16 670 16 047 15 577 14 955 14 411
-7 17 041 16 355 15 859 15 174 14 583
-8 17 415 16 670 16 138 15 393 14 754
-9 17 787 16 980 16 420 15 609 14 925
-10 18 162 17 291 16 699 15 828 15 098
-11 18 539 17 603 16 980 16 047 15 269
-12 18 938 17 915 17 259 16 264 15 440
-13 19 345 18 227 17 538 16 483 15 609
-14 19 767 18 539 17 819 16 699 15 782
-15 - 18 870 18 102 16 919 15 953
-16 - 19 209 18 382 17 135 16 126
-17 - 19 870 19 165 17 354 16 295
-18 - - - 17 573 16 467
+1 1 084,1 1 061,5 1 038,4 1 015,7 992,9
+2 1 111,5 1 084,1 1 059,1 1 031,9 1 005,6
+3 1 138,8 1 107,0 1 079,6 1 047,7 1 018,2
+4 1 166,3 1 129,8 1 100,2 1 063,6 1 030,7
+5 1 193,7 1 152,7 1 120,8 1 079,6 1 043,1
+6 1 221,1 1 175,5 1 141,1 1 095,5 1 055,6
+7 1 248,3 1 198,1 1 161,7 1 111,5 1 068,3
+8 1 275,7 1 221,1 1 182,2 1 127,6 1 080,8
+9 1 303,0 1 243,9 1 202,8 1 143,4 1 093,3
+10 1 330,4 1 266,6 1 223,3 1 159,5 1 106,0
+11 1 358,0 1 289,5 1 243,9 1 175,5 1 118,5
+12 1 387,3 1 312,3 1 264,3 1 191,4 1 131,1
+13 1 417,1 1 335,2 1 284,7 1 207,5 1 143,4
+14 1 448,0 1 358,0 1 305,3 1 223,3 1 156,1
+15 - 1 382,3 1 326,1 1 239,4 1 168,7
+16 - 1 407,2 1 346,6 1 255,2 1 181,3
+17 - 1 455,6 1 403,9 1 271,3 1 193,7
+18 - - - 1 287,3 1 206,3
 (5) Das Gehalt beträgt für Beamte der Allgemeinen Verwaltung in den
 Dienstklassen IV bis IX und für Beamte in handwerklicher Verwendung
 in der Dienstklasse IV
 _____________________________________________________________
-in der Verwendungsgruppe
-in der _____________________________________________
+in der Dienstklasse
+in der _______________________________________________
 Gehaltsstufe IV V VI VII VIII IX
-_____________________________________________
-Schilling
+_______________________________________________
+Euro
 _____________________________________________________________
-1 - - 29670 36017 48420 68733
-2 - 25265 30550 37170 50948 72549
-3 19993 26148 31425 38317 53475 76361
-4 20863 27023 32578 40842 57290 80181
-5 21742 27906 33727 43369 61101 83995
-6 22622 28787 34872 45898 64915 87807
-7 23503 29670 36017 48420 68733 -
-8 24388 30550 37170 50948 72549 -
-9 25265 31425 38317 53475 - -
+1 - - 2173,4 2638,4 3546,9 5035,0
+2 - 1850,8 2237,9 2722,8 3732,2 5314,5
+3 1464,6 1915,4 2302,0 2806,9 3917,3 5593,8
+4 1528,3 1979,5 2386,5 2991,9 4196,7 5873,6
+5 1592,7 2044,2 2470,7 3177,0 4475,9 6153,0
+6 1657,2 2108,7 2554,5 3362,2 4755,3 6432,2
+7 1721,7 2173,4 2638,4 3546,9 5035,0 -
+8 1786,5 2237,9 2722,8 3732,2 5314,5 -
+9 1850,8 2302,0 2806,9 3917,3 - -
 (6) Das Gehalt beginnt mit der Gehaltsstufe 1. Abweichend hievon beginnt das Gehalt
 - 1. in der Dienstklasse IV
   - a) in den Verwendungsgruppen D, C, P 2 und P 1 mit der Gehaltsstufe 3,
@@ -5067,24 +5067,24 @@ in der Gehaltsgruppe
 in der ___________________________________________
 Gehaltsstufe I II III
 ___________________________________________
-Schilling
+Euro
 ____________________________________________________________________
-1 26 368 - -
-2 29 158 - -
-3 31 951 - -
-4 34 744 - -
-5 37 536 - -
-6 40 329 - -
-7 43 125 - -
-8 44 956 47 298 -
-9 47 610 50 089 50 743
-10 50 266 52 883 53 535
-11 52 925 55 677 59 123
-12 55 579 58 470 67 502
-13 58 232 61 259 70 294
-14 61 026 66 844 73 088
-15 63 818 72 429 75 878
-16 66 613 75 224 78 672
+1 1 931,6 - -
+2 2 135,9 - -
+3 2 340,6 - -
+4 2 545,1 - -
+5 2 749,6 - -
+6 2 954,3 - -
+7 3 159,1 - -
+8 3 293,2 3 464,8 -
+9 3 487,6 3 669,3 3 717,1
+10 3 682,2 3 873,9 3 921,6
+11 3 877,0 4 078,5 4 331,0
+12 4 071,4 4 283,2 4 944,8
+13 4 265,8 4 487,5 5 149,3
+14 4 470,4 4 896,6 5 354,0
+15 4 675,0 5 305,7 5 558,4
+16 4 879,7 5 510,5 5 763,0
 (3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 gerundeten Dienstzeit von sechs Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 anzuwenden.
 (4) Durch die Ernennung eines Staatsanwalts zum Staatsanwalt einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 5 oder 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
 (5) Abweichend vom Abs. 4 gebührt dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des § 8 Abs. 2 zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe I oder II gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 3 ergeben.
@@ -5201,27 +5201,27 @@ in der Verwendungssgruppe
 in der __________________________________________
 Gehaltsstufe S 2 S 1
 __________________________________________
-Schilling
+Euro
 ____________________________________________________________________
-1 34 706 44 482
-2 36 332 46 749
-3 37 957 49 018
-4 39 580 51 287
-5 41 204 53 554
-6 43 926 55 824
-7 46 644 58 091
-8 49 362 60 861
-9 52 086 64 043
-10 54 806 67 233
+1 2 542,4 3 258,5
+2 2 661,5 3 424,6
+3 2 780,5 3 590,8
+4 2 899,4 3 757,0
+5 3 018,4 3 923,0
+6 3 217,7 4 089,4
+7 3 416,9 4 255,4
+8 3 616,0 4 458,3
+9 3 815,5 4 691,4
+10 4 014,7 4 925,1
 (2) Das Gehalt des Beamten beginnt, soweit im folgenden nicht anderes bestimmt wird, mit der Gehaltsstufe 1. Wird ein Landeslehrer zum Beamten des Schulaufsichtsdienstes ernannt, gebührt ihm die Gehaltsstufe, die ihm zukäme, wenn er vor seiner Anstellung als Beamter des Schulaufsichtsdienstes Bundeslehrer gewesen wäre.
-(3) Beamten der Verwendungsgruppe S 1, die durch sechs Jahre dieser Verwendungsgruppe angehören, gebührt eine ruhegenußfähige Dienstzulage in der Höhe von 1 562 S. Diese Zulage erhöht sich auf 3 125 S, wenn diese Beamten der Verwendungsgruppe S 1 durch zwölf Jahre angehören. In die Zeiträume von sechs und zwölf Jahren sind einzurechnen:
+(3) Beamten der Verwendungsgruppe S 1, die durch sechs Jahre dieser Verwendungsgruppe angehören, gebührt eine ruhegenußfähige Dienstzulage in der Höhe von 114,4 Euro. Diese Zulage erhöht sich auf 228,9 Euro, wenn diese Beamten der Verwendungsgruppe S 1 durch zwölf Jahre angehören. In die Zeiträume von sechs und zwölf Jahren sind einzurechnen:
 - 1. Zeiten, in denen der Beamte mit der Funktion eines Landesschulinspektors betraut war,
 - 2. Zeiten als Direktor in der Dienstzulagengruppe I der Verwendungsgruppe L 1 mit einer Erhöhung von 15 vH (§ 57 Abs. 6) in dem zwei Jahre übersteigenden Ausmaß,
 - 3. Zeiten als Direktor in der Dienstzulagengruppe I der Verwendungsgruppe L 1 mit einer Erhöhung von 7,5 vH (§ 57 Abs. 6) in dem vier Jahre übersteigenden Ausmaß,
 - 4. Zeiten als Direktor in der Dienstzulagengruppe I der Verwendungsgruppe L 1 ohne Erhöhung gemäß § 57 Abs. 6 in dem sechs Jahre übersteigenden Ausmaß,
 - 5. Zeiten als Beamter der Verwendungsgruppe S 2 in dem acht Jahre übersteigenden Ausmaß.
 Werden unterschiedliche Zeiten zusammengezählt, sind zunächst die Zeiten mit den geringsten Abzügen und dann, aufsteigend nach dem Ausmaß der vorgesehenen Abzüge, die Zeiten mit höheren Abzügen zu berücksichtigen. Höhere Abzüge sind dabei um bereits abgerechnete niedrigere Abzüge zu vermindern.
-(4) Beamten der Verwendungsgruppe S 2, die durch zwölf Jahre dieser Verwendungsgruppe angehören und zwei Jahre in der höchsten Gehaltsstufe verbracht haben, gebührt eine ruhegenußfähige Dienstzulage in der Höhe von 1 833 S; in den Zeitraum von zwölf Jahren sind Zeiten einzurechnen, in denen der Beamte mit der Funktion eines Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2 betraut war.
+(4) Beamten der Verwendungsgruppe S 2, die durch zwölf Jahre dieser Verwendungsgruppe angehören und zwei Jahre in der höchsten Gehaltsstufe verbracht haben, gebührt eine ruhegenußfähige Dienstzulage in der Höhe von 134,3 Euro; in den Zeitraum von zwölf Jahren sind Zeiten einzurechnen, in denen der Beamte mit der Funktion eines Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2 betraut war.
 
 ## § 166
 <!-- {"label":"§ 166","id":"NOR12117456","since":"1999-09-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -5585,33 +5585,35 @@ Artikel IV
 (1) Einem Universitäts(Hochschul)assistenten, der sich vor dem 1. Jänner 1978 im Dienststand befunden hat, gebührt zu seinem Gehalt gemäß § 48 Abs. 1 des Gehaltsgesetzes 1956 eine ruhegnußfähige Ergänzungszulage auf den jeweiligen Gehalt der entsprechenden Gehaltsstufe des Gehaltes gemäß Abs. 3.
 (2) Einem Universitäts(Hochschul)assistenten, der vor dem 1. Jänner 1978 im Bezug einer Verwendungszulage gemäß § 30a Abs. 1 Z 2 des Gehaltsgesetzes 1956 im Zusammenhang mit § 48 Abs. 8 des Gehaltsgesetzes 1956 in der bis zum 31. Dezember 1977 geltenden Fassung stand, gebührt ab 1. Jänner 1978 zu seinem Gehalt und einer allfälligen ruhegenußfähigen Ergänzungszulage gemäß Abs. 1 eine weitere ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen der jeweiligen Dienstzulage gemäß § 48 Abs. 2 des Gehaltsgesetzes 1956 und der ihm vor dem 1. Jänner 1978 zuerkannten Verwendungszulage. Bei der Ermittlung der vor dem 1. Jänner 1978 zuerkannten Verwendungszulage ist der auf volle Schillingbeträge gerundete durchschnittliche Vorrückungsbetrag zwischen den Gehaltsstufen 8 und 13 aus dem Gehalt gemäß Abs. 3 heranzuziehen.
 (3) Der Berechnung der Ergänzungszulage ist folgender Gehalt zugrunde zu legen:
-____________________________________________________
-Gehaltsstufe Gehalt in Schilling
-____________________________________________________
-2 22 897
-3 22 897
-4 22 897
-5 22 897
-6 24 477
-7 27 625
-8 29 206
-9 30 785
-10 32 358
-11 33 940
-12 35 514
-13 37 093
-14 38 670
-15 40 245
-16 40 937
-17 41 620
-18 1. und 2. Jahr 42 301
-18 ab 3. Jahr 42 989
+____________________________________________________________________
+Gehaltsstufe Gehalt in Euro
+____________________________________________________________________
+2 1 677,3
+3 1 677,3
+4 1 677,3
+5 1 677,3
+6 1 793,1
+7 2 023,6
+8 2 139,5
+9 2 255,1
+10 2 370,4
+11 2 486,3
+12 2 601,5
+13 2 717,2
+14 2 832,7
+15 2 948,1
+16 2 998,8
+17 3 048,8
+18 1. und 2. Jahr 3 098,7
+18 ab 3. Jahr 3 149,1
 (4) Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 873/1992 tritt mit 1. Jänner 1993 in Kraft.
 (5) Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 tritt mit 1. Jänner 1994 in Kraft.
 (6) Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 43/1995 tritt mit 1. Jänner 1995 in Kraft.
 (7) Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 tritt mit 1. Jänner 1998 in Kraft.
 (8) Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 tritt mit 1. Jänner 1999 in Kraft.
 (9) Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2000 tritt mit 1. Jänner 2000 in Kraft.
+(10) Abs. 3 in der Fassung des Art. 47 Abschnitt 47.1 des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2001 in Kraft.
+(11) Abs. 3 in der Fassung des Art. 47 Abschnitt 47.2 des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2002 in Kraft.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12161468","since":"1988-05-01"} -->
