@@ -81,7 +81,7 @@ language_status: "official"
 (4) Bei Wegfall der Voraussetzungen für die Ausnahme von der Besteuerung gemäß Abs. 3 tritt Steuerpflicht ein; hievon hat der Versicherungsnehmer den Versicherer unverzüglich in Kenntnis zu setzen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12056045","since":"1997-11-29","amended_by":"BGBl. I Nr. 130/1997"} -->
+<!-- {"label":"§ 5","id":"NOR40018864","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 **Steuerberechnung**
 § 5. (1) Die Steuer wird für jede einzelne Versicherung berechnet. Die Bemessungsgrundlage ist
@@ -95,10 +95,10 @@ language_status: "official"
 (4) In Fällen, in denen die Feststellung der Unterlagen für die Steuerfestsetzung unverhältnismäßig schwierig sein würde, kann die Berechnung und Entrichtung der Steuer im Pauschverfahren zugelassen werden.
 (5) Für die Steuerberechnung gemäß Abs. 1 Z 3 sind die im Typenschein oder im Bescheid über die Einzelgenehmigung eingetragenen Werte maßgebend. Bei unterschiedlichen Angaben über die Motorleistung ist die kleinere Zahl maßgebend. Ist die Motorleistung nicht in Kilowatt angegeben, hat die Umrechnung gemäß § 64 des Maß- und Eichgesetzes 1950, BGBl. Nr. 152, in der Fassung des Bundesgesetzes BGBl. Nr. 174/1973, zu erfolgen. Bruchteile von Kilowatt sind auf volle Kilowatt aufzurunden. Fehlt eine entsprechende Eintragung, ist bei Krafträdern ein Hubraum von 350 Kubikzentimeter, bei allen übrigen Kraftfahrzeugen eine Motorleistung von 50 Kilowatt anzusetzen.
 (6) Werte in fremder Währung sind zur Berechnung der Steuer nach den für die Umsatzsteuer geltenden Vorschriften umzurechnen.
-(7) Bei der Berechnung der Steuer für die einzelne Versicherung sind die vom Versicherungsentgelt und von der Versicherungssumme zu berechnende Versicherungssteuer sowie die motorbezogene Versicherungssteuer jeweils auf einen vollen Schillingbetrag zu runden; hiebei werden Beträge von weniger als 50 Groschen abgerundet. Beträge ab einschließlich 50 Groschen aufgerundet.
+(7) (Anm.: aufgehoben durch BGBl. I Nr. 59/2001)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40007752","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40018865","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 **Steuersatz**
 § 6. (1) Die Steuer beträgt:
@@ -122,7 +122,7 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
   - – halbjährlich zu entrichten ist, um 6%;
   - – vierteljährlich zu entrichten ist, um 8%;
   - – monatlich zu entrichten ist, um 10%.
-- 2a. Der in Euro berechnete Steuerbetrag ist auf den nächstliegenden Cent auf- oder abzurunden. Bei einem Ergebnis genau in der Mitte wird der Betrag aufgerundet. Die Umrechnung der gemäß Z 1 und Z 2 in Euro sowie der nach den beiden ersten Sätzen zu berechnenden Steuerbeträge in Schilling hat nach dem vom Rat der Europäischen Union gemäß Art. 123 Abs. 4 erster Satz des EG-Vertrages unwiderruflich festgelegten Umrechnungskurs zu erfolgen. Der ermittelte Betrag ist auf den nächstliegenden Schilling auf- oder abzurunden. Bei einem Ergebnis genau in der Mitte wird der Betrag aufgerundet.
+(Anm.: Z 2a aufgehoben durch BGBl. I Nr. 59/2001)
 - 3. Für Zeiträume, die kürzer sind als ein Monat, ist die motorbezogene Versicherungssteuer für den von einem vollen Monat abweichenden Zeitraum anteilig zu entrichten. Hiebei ist der Monat mit 30 Tagen anzusetzen.
 - 4. Wird für zwei oder drei Kraftfahrzeuge nur ein Zulassungsschein ausgefertigt (Wechselkennzeichen), so ist die Steuer gemäß Z 1 bis 3 nur für das Kraftfahrzeug zu entrichten, das der höchsten Steuer unterliegt; dabei bleiben Kraftfahrzeuge, die gemäß § 4 Abs. 3 steuerbefreit sind oder gemäß Z 1 der motorbezogenen Versicherungssteuer nicht unterliegen, unberücksichtigt.
 - 5. Im Versicherungsschein sind die Bemessungsgrundlage und die Steuer gesondert auszuweisen.
@@ -179,7 +179,7 @@ Im übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
 § 11. Versicherungsscheine, die von inländischen oder von den zum Geschäftsbetrieb im Inlande zugelassenen ausländischen Versicherern ausgestellt werden, unterliegen nicht der im Gebührengesetz in seiner jeweils geltenden Fassung für Versicherungsscheine festgesetzten Gebühr.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40007754","since":"2000-05-20","amended_by":"BGBl. I Nr. 26/2000"} -->
+<!-- {"label":"§ 12","id":"NOR40018866","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
 
 **Vollziehung und Aufhebung bisher geltender Rechtsvorschriften**
 § 12. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
@@ -210,6 +210,8 @@ Nr. 26/2000 ist auf die motorbezogene Versicherungssteuer für Kraftfahrzeuge an
 Der Versicherungsnehmer hat die motorbezogene Versicherungssteuer, die auf
   - c) Versicherungsentgelte gemäß lit. a entfällt, die vor dem 1. Juli 2000 fällig werden und auf die § 6 Abs. 3 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 nicht angewendet wurde, im Ausmaß des Unterschiedsbetrages zwischen der Steuer in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000 und der Steuer in der Fassung vor diesem Bundesgesetz,
   - d) Versicherungsentgelte gemäß lit. b entfällt, bei Aufforderung an den Versicherer zu entrichten. Die §§ 38 und 39 des Versicherungsvertragsgesetzes 1958, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung gelten entsprechend. Abweichend von § 8 Abs. 1 hat der Versicherer die motorbezogene Versicherungssteuer gemäß lit. c spätestens am 15. September 2000 (Fälligkeitstag) und die motorbezogene Versicherungssteuer gemäß lit. d spätestens am 15. November 2000 (Fälligkeitstag) zu entrichten. Der Versicherer haftet für die auf diese Versicherungszeiträume entfallende motorbezogene Versicherungssteuer; die Haftung entfällt, wenn der Versicherer gemäß § 38 des Versicherungsvertragsgesetzes 1958, BGBl. Nr. 2/1959, in der jeweils geltenden Fassung vom Versicherungsvertrag zurückgetreten ist oder dem Versicherungsnehmer eine Zahlungsfrist im Sinne des § 39 Abs. 1 des Versicherungsvertragsgesetzes 1958 bestimmt hat. Bescheide über die Bewilligung auf Pauschalbesteuerung (§ 5 Abs. 4) der motorbezogenen Versicherungssteuer gelten mit der Maßgabe weiter, dass auf die Zahlung des Versicherungsentgeltes für Kraftfahrzeuge, die in das Pauschalverfahren einbezogen sind, lit. a und b entsprechend anzuwenden ist.
+- 16. § 5 Abs. 7 und § 6 Abs. 3 Z 2a, jeweils in der Fassung vor
+dem Bundesgesetz BGBl. I Nr. 59/2001, sind auf alle Zahlungen von Versicherungsentgelten anzuwenden, die vor dem 1. Jänner 2002 fällig werden.
 (4) Die §§ 1, 6 Abs. 4 und 5, 7 Abs. 1 bis 3, 8 Abs. 6 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten unter Berücksichtigung der im § 6 Abs. 4 durch das Bundesgesetz BGBl. Nr. 818/1993 getroffenen Änderung gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *1) in Kraft.
 ---------------------------------------------------------------------
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
