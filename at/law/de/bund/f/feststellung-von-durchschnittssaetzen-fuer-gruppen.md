@@ -36,3 +36,8 @@ c) für die Warmwasserkosten ................................. 4 S.
 § 4. Wird der Bestandnehmer in einem Kraftfahrzeugleasingvertrag zum Abschluß einer Versicherung verpflichtet, so ist diese mit folgenden Werten anzusetzen:
 - a) bei Verpflichtung zum Abschluß einer Haftpflichtversicherung mit 6% der jährlichen Gebührenbemessungsgrundlage pro Versicherungsjahr,
 - b) bei Verpflichtung zum Abschluß einer Kaskoversicherung mit 10% der jährlichen Gebührenbemessungsgrundlage pro Versicherungsjahr.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40025548","since":"2001-12-22","amended_by":"BGBl. II Nr. 469/2001"} -->
+
+§ 5. § 3 in der Fassung der Verordnung BGBl. II Nr. 469/2001 ist ab 1. Jänner 2002 anzuwenden.
