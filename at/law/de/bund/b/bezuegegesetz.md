@@ -29,6 +29,17 @@ language_status: "official"
 
 § 4. Der Anfangsbezug eines Mitgliedes des Bundesrates beträgt 50 v. H. des Anfangsbezuges eines Mitgliedes des Nationalrates.
 
+## Art. 2 § 5
+<!-- {"label":"Art. 2 § 5","id":"NOR12007552","since":"1981-01-01","amended_by":"BGBl. Nr. 545/1980"} -->
+
+§ 5. Der Bezug des Bundespräsidenten entspricht 400 vH des jeweiligen Gehaltes eines Bundesbeamten des Dienststandes der Allgemeinen Verwaltung, Dienstklasse IX, Gehaltsstufe 6, zuzüglich allfälliger Teuerungszulagen.
+
+## Art. 2 § 8
+<!-- {"label":"Art. 2 § 8","id":"NOR12007555","since":"1981-01-01","amended_by":"BGBl. Nr. 545/1980"} -->
+
+§ 8. (1) Der Bezug der Präsidenten des Nationalrates, des Vorsitzenden des Bundesrates und seiner Stellvertreter erhöht sich für die Dauer ihrer Amtstätigkeit um eine Amtszulage, die 90 vH des ihnen gebührenden Bezuges (§§ 3, 4 und 7) beträgt; der Bezug der Obmänner der Klubs (im Falle der Bestellung eines geschäftsführenden Klubobmannes jedoch nur der Bezug dieses geschäftsführenden Klubobmannes) erhöht sich für die Dauer ihrer Amtstätigkeit um eine Amtszulage, die 66 vH des ihnen gebührenden Bezuges (§§ 3, 4 und 7) beträgt.
+(2) Die Amtszulage gebührt den Präsidenten des Nationalrates von dem Monat an, in dem sie gewählt werden, dem Vorsitzenden des Bundesrates und seinen Stellvertretern von dem Monat an, in dem ihre Berufung zum Vorsitzenden oder ihre Wahl zu Stellvertretern erfolgt, den Obmännern der Klubs von dem Monat ihrer Bestellung an.
+
 ## Art. 2 § 11
 <!-- {"label":"Art. 2 § 11","id":"NOR12007558","since":"1972-07-01"} -->
 
@@ -44,6 +55,12 @@ language_status: "official"
 
 Artikel III
 § 15. Für die in diesem Bundesgesetz geregelten Bezüge gilt - unbeschadet der Bestimmung des § 2 Abs. 1 und 2 - auch der Monat als ganzer, in den der Beginn oder das Ende der Amtswirksamkeit fällt.
+
+## Art. 3 § 17
+<!-- {"label":"Art. 3 § 17","id":"NOR12007564","since":"1981-01-01","amended_by":"BGBl. Nr. 545/1980"} -->
+
+§ 17. (1) Dem Bundespräsidenten und dem Bundeskanzler gebührt eine Amtswohnung. Wird eine Amtswohnung nicht in Anspruch genommen, so sind die nachgewiesenen Miet- und Betriebskosten für die Haltung einer angemessenen Wohnung zu ersetzen.
+(2) Dem Bundespräsidenten, den Mitgliedern der Bundesregierung, den Präsidenten des Nationalrates, dem Vorsitzenden des Bundesrates, dem Präsidenten und dem Vizepräsidenten des Rechnungshofes, den Landeshauptmännern sowie den Staatssekretären gebührt ein Dienstwagen. Wird ein solcher nicht zur Verfügung gestellt, so ist eine Entschädigung zu gewähren, deren Höhe unter Berücksichtigung der mit der Beistellung eines Dienstwagens verbundenen Betriebskosten vom Bundesminister für Finanzen zu bestimmen ist. Ferner ist mit Einverständnis des Vorsitzenden des Bundesrates dessen Dienstwagen auch seinen Stellvertretern in der Bundeshauptstadt für Dienstfahrten zur Verfügung zu stellen.
 
 ## Art. 3 § 20
 <!-- {"label":"Art. 3 § 20","id":"NOR12007567","since":"1972-07-01"} -->
@@ -107,6 +124,19 @@ Artikel IV
 
 § 31. Die Bestimmungen der §§ 11, 13, 16 Abs. 1, 20 Abs. 1, 2, 5 und 6, 21, 23, 27, 28, 32 bis 40, 41 Abs. 1 bis 3 und 42 bis 45 des Pensionsgesetzes 1965 sind sinngemäß anzuwenden. Die sinngemäße Anwendung des § 43 Abs. 2 des Pensionsgesetzes 1965 hat mit der Maßgabe zu erfolgen, daß die Bemessungsgrundlage des Todesfallbeitrages der nach den Bestimmungen des § 32 auszuzahlende Ruhebezug zu bilden hat.
 
+## Art. 4 § 33
+<!-- {"label":"Art. 4 § 33","id":"NOR12007581","since":"1981-01-01","amended_by":"BGBl. Nr. 545/1980"} -->
+
+§ 33. (1) Wird ein ehemaliges Mitglied des Nationalrates oder des Bundesrates, das keinen Anspruch auf einen Ruhebezug erlangt hat, in einen Landtag gewählt, so hat der Bund auf Antrag des Mitgliedes die nach § 12 geleisteten Beiträge dem Land zu überweisen. Diese Überweisung hat jedoch nur dann zu erfolgen, wenn auf Grund der in Betracht kommenden landesgesetzlichen Bestimmungen Mitglieder des Landtages von ihren Entschädigungen Beiträge mindestens in der im § 12 Abs. 3 vorgesehenen Höhe zu leisten haben. Erreichen diese Beiträge nicht diese Höhe, so ist nur der entsprechende Teil der Überweisung zu leisten.
+(2) Zeiträume der früheren Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates, für die Beiträge einem Land überwiesen worden sind, sind nach Beendigung einer neuerlichen Funktionsausübung als Mitglied des Nationalrates oder des Bundesrates nur dann bei der Ermittlung des Ruhe-(Versorgungs-)bezuges zu berücksichtigen, wenn die überwiesenen Beiträge dem Bund vom Land rückerstattet werden.
+
+## Art. 6 § 36
+<!-- {"label":"Art. 6 § 36","id":"NOR12007584","since":"1981-01-01","amended_by":"BGBl. Nr. 545/1980"} -->
+
+§ 36. (1) Wird ein oberstes Organ im Sinne des § 35 Abs. 1 während der Ausübung seiner Funktion durch Krankheit oder Unfall zur weiteren Funktionsausübung unfähig und beträgt die Funktionsdauer unter Berücksichtigung der Bestimmungen des § 35 Abs. 3 bis 6 noch nicht vier Jahre, dann ist es so zu behandeln, als ob es eine Funktionsdauer von vier Jahren aufzuweisen hätte.
+(2) Die Bestimmungen des § 9 Abs. 1, 2 und 4 bis 6 des Pensionsgesetzes 1965 sind mit der Maßgabe sinngemäß anzuwenden, daß an die Stelle der obersten Dienstbehörde die Bundesregierung, an die Stelle der ruhegenußfähigen Bundesdienstzeit die Zeiten der Funktionsausübung und an die Stelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion zu treten hat.
+(3) (Verfassungsbestimmung) Hinsichtlich des Präsidenten und des Vizepräsidenten des Rechnungshofes hat im Sinne des Abs. 2 der Präsident des Nationalrates an die Stelle der obersten Dienstbehörde zu treten.
+
 ## Art. 6 § 37
 <!-- {"label":"Art. 6 § 37","id":"NOR12007585","since":"1972-07-01"} -->
 
@@ -164,6 +194,11 @@ Für diese obersten Organe gelten aber folgende Bestimmungen:
 - 1. Die Ruhebezüge gebühren frühestens ab dem Zeitpunkt des Inkrafttretens dieses Bundesgesetzes, wenn der Antrag binnen sechs Monaten nach dem Inkrafttreten gestellt wird. In allen übrigen Fällen gebührt der Ruhebezug frühestens von dem der Einbringung des Antrages folgenden Monatsersten an.
 - 2. Mit der Erlangung des Anspruches auf Ruhebezug erlischt ein außerordentlicher Versorgungsgenuß. Die nach diesem Zeitpunkt allenfalls noch ausgezahlten außerordentlichen Versorgungsgenüsse sind auf die nach den Bestimmungen der Artikel IV und VI gebührenden Ruhebezüge anzurechnen.
 (2) Auf die Hinterbliebenen von obersten Organen sind die Bestimmungen des Abs. 1 sinngemäß anzuwenden.
+
+## Art. 7 § 49
+<!-- {"label":"Art. 7 § 49","id":"NOR12007598","since":"1981-01-01"} -->
+
+§ 49. (Anm.: Aufgehoben durch Art. II Z 17 BG BGBl. Nr. 545/1980.)
 
 ## Art. 9 § 51
 <!-- {"label":"Art. 9 § 51","id":"NOR12007600","since":"1972-07-01"} -->
