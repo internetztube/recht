@@ -79,9 +79,10 @@ language_status: "official"
 § 9. Mit dem Übergang des Vermögens gemäß § 1 Abs. 1 endet die Zuständigkeit des Bundesministeriums für Inneres gemäß Bundesministeriengesetz 1973, BGBl. Nr. 389, Anlage zu § 2 Teil 2 Abschnitt G Z 10.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR12072511","since":"1993-05-27","amended_by":"BGBl. Nr. 334/1993"} -->
+<!-- {"label":"§ 9a","id":"NOR12087680","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 9a. § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 tritt mit 1. Juli 1993 in Kraft.
+§ 9a. (1) § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 tritt mit 1. Juli 1993 in Kraft.
+(2) § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 tritt mit 1. Juni 1996 in Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12072512","since":"1979-02-21"} -->
