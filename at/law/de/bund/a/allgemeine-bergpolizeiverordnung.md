@@ -1168,11 +1168,6 @@ Elektrische Zündung.
 
 § 171. Elektrische Zünder dürfen nur mit einer Zündmaschine und aus gedeckter Stellung gezündet werden. Das Zünden mittels Starkstromes oder anderer Stromquellen ist verboten.
 
-## § 172
-<!-- {"label":"§ 172","id":"NOR40008770","since":"1997-07-01"} -->
-
-§ 172. (Anm.: aufgehoben durch BGBl. II Nr. 108/1997)
-
 ## § 173
 <!-- {"label":"§ 173","id":"NOR40008771","since":"1975-10-01"} -->
 
@@ -1866,21 +1861,6 @@ Verbot der Schießarbeit.
 Fluchtörter.
 § 281. In schlagwetter- und kohlenstaubgefährdeten Gruben ist für jedes Sprengort ein Fluchtort zu bestimmen und als solches zu bezeichnen. Dieses Fluchtort darf nicht im ausziehenden Wetterstrom des Sprengortes liegen.
 
-## § 282
-<!-- {"label":"§ 282","id":"NOR40008880","since":"1997-07-01"} -->
-
-§ 282. (Anm.: aufgehoben durch BGBl. II Nr. 108/1997)
-
-## § 283
-<!-- {"label":"§ 283","id":"NOR40008881","since":"1997-07-01"} -->
-
-§ 283. (Anm.: aufgehoben durch BGBl. II Nr. 108/1997)
-
-## § 284
-<!-- {"label":"§ 284","id":"NOR40008882","since":"1997-07-01"} -->
-
-§ 284. (Anm.: aufgehoben durch BGBl. II Nr. 108/1997)
-
 ## § 285
 <!-- {"label":"§ 285","id":"NOR40008883","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
@@ -2178,11 +2158,6 @@ Sanitäre Einrichtungen.
 <!-- {"label":"§ 345","id":"NOR40008945","since":"1975-10-01"} -->
 
 § 345. Bohrhämmer sind mit besonderen Vorrichtungen zu halten oder zu stützen, soweit es die Arbeit zuläßt.
-
-## § 346
-<!-- {"label":"§ 346","id":"NOR40008946","since":"1997-07-01"} -->
-
-§ 346. (Anm.: aufgehoben durch BGBl. II Nr. 108/1997)
 
 ## § 347
 <!-- {"label":"§ 347","id":"NOR40008947","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
