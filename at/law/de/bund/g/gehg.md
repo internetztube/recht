@@ -106,10 +106,3 @@ ABSCHNITT X
 <!-- {"label":"§ 96","id":"NOR12094270","since":"1956-02-01"} -->
 
 § 96. Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, ist mit seiner Vollziehung jedes Bundesministerium, und zwar insoweit betraut, als es oberste Dienstbehörde ist.
-
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12094271","since":"1956-02-01"} -->
-
-Anlage
-Überleitungstabellen
-(Anm.: Gegenstandslos)
