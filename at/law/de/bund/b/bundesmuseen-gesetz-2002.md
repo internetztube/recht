@@ -232,9 +232,10 @@ language_status: "official"
 - 10. im Übrigen der Bundesminister für Bildung, Wissenschaft und Kultur.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40027220","since":"2002-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40059359","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
 
-§ 22. Dieses Bundesgesetz sowie die Anlage A treten mit 1. Jänner 2002 in Kraft. Das Bundesmuseen-Gesetz, BGBl. I Nr. 115/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
+§ 22. (1) Dieses Bundesgesetz sowie die Anlage A treten mit 1. Jänner 2002 in Kraft. Das Bundesmuseen-Gesetz, BGBl. I Nr. 115/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
+(2) Die §§ 5 Abs. 4 und 15 Abs. 1 sowie die Anlage A in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 treten mit 1. Jänner 2005 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40027221","since":"2002-01-01"} -->
