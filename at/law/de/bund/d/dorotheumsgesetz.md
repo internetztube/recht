@@ -77,6 +77,11 @@ language_status: "official"
 
 § 9. Mit dem Übergang des Vermögens gemäß § 1 Abs. 1 endet die Zuständigkeit des Bundesministeriums für Inneres gemäß Bundesministeriengesetz 1973, BGBl. Nr. 389, Anlage zu § 2 Teil 2 Abschnitt G Z 10.
 
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR12072511","since":"1993-05-27","amended_by":"BGBl. Nr. 334/1993"} -->
+
+§ 9a. § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 tritt mit 1. Juli 1993 in Kraft.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12072512","since":"1979-02-21"} -->
 
@@ -88,3 +93,16 @@ language_status: "official"
 - 5. hinsichtlich § 8 Z 1 bis 3 und § 9 die Bundesregierung;
 - 6. hinsichtlich § 8 Z 4 der Bundesminister für Inneres im Einvernehmen mit dem Bundeskanzler und dem Bundesminister für Finanzen;
 - 7. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen.
+
+## Art. 15
+<!-- {"label":"Art. 15","id":"NOR12160904","since":"1993-05-27"} -->
+
+**Artikel XV**
+**(Verfassungsbestimmung)**
+**Erhöhung von Ruhe- und Versorgungsbezügen und die Bemessung von Versorgungsbezügen**
+**(Anm.: aus BGBl. Nr. 334/1993, zu § 4, BGBl. Nr. 66/1979)**
+- 1. Im Dienstrecht sind die Erhöhungen der Ruhebezüge und der Versorgungsbezüge so zu regeln, daß sie der Aufwertung und der Anpassung der Pensionen in der gesetzlichen Sozialversicherung gleichwertig sind. Zur Herstellung dieser Gleichwertigkeit sind Pensionssicherungsbeiträge festzusetzen.
+- 2. Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist, sofern es sich nicht um eine Erhöhung gemäß Z 1 handelt, dessen sonstiges Einkommen zu berücksichtigen. Soweit es sich bei dieser Bemessung nicht um eine Erhöhung von Versorgungsbezügen auf eine Mindestversorgungsleistung handelt, ist dieses Einkommen nur in dem Ausmaß zu berücksichtigen, als es für Ansprüche oder Anwartschaften aus der Altersversorgung zugrunde zu legen ist.
+- 3. Es treten in Kraft
+  - a) Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Juli 1993,
+  - b) Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1995.
