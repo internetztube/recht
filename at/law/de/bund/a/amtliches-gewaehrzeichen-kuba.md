@@ -1,0 +1,23 @@
+---
+title: "Amtliches Gewährzeichen - Kuba"
+short: "Amtliches Gewährzeichen - Kuba"
+type: "kundmachungen"
+first_published: "BGBl. Nr. 140/1982"
+source_id: "10002554"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Amtliches Gewährzeichen - Kuba
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR12032654","since":"1982-03-20"} -->
+
+Auf Grund des § 6 Abs. 2 des Markenschutzgesetzes 1970, BGBl. Nr. 260, in der Fassung der Markenschutzgesetz-Novelle 1977, BGBl. Nr. 350, wird im Einvernehmen mit dem Bundesminister für Auswärtige Angelegenheiten kundgemacht, daß § 6 Abs. 1 des Markenschutzgesetzes 1970 auf das in der Anlage angeführte kubanische amtliche Gewährzeichen in zwei Ausführungsformen zur Kennzeichnung der Qualität kubanischer Industrieerzeugnisse Anwendung findet.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12032655","since":"1982-03-20"} -->
+
+/Dokumente/Bundesnormen/NOR12032655/image001.jpg
