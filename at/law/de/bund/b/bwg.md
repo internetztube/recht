@@ -13,7 +13,7 @@ language_status: "official"
 # Bankwesengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40028722","since":"2002-04-02","amended_by":"BGBl. I Nr. 45/2002"} -->
+<!-- {"label":"§ 1","id":"NOR40033122","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 **I. Allgemeine Bestimmungen**
 **Kredit- und Finanzinstitute**
@@ -53,6 +53,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt.
   - b) die Verwaltung von Kundenportefeuilles mit Verfügungsvollmacht im Auftrag des Kunden;
   - c) die Vermittlung von Geschäftsgelegenheiten zum Erwerb oder zur Veräußerung von einem oder mehrerer der in Z 7 lit. b bis f genannten Instrumente;
 - 20. die Ausgabe von elektronischem Geld (E-Geldgeschäft)
+- 21. die Hereinnahme und Veranlagung von Abfertigungsbeiträgen (Mitarbeitervorsorgekassengeschäft)
 (2) Ein Finanzinstitut ist, wer kein Kreditinstitut im Sinne des Abs. 1 ist und berechtigt ist, eine oder mehrere der folgenden Tätigkeiten gewerbsmäßig durchzuführen, sofern er diese als Haupttätigkeit betreibt:
 - 1. Der Abschluß von Leasingverträgen (Leasinggeschäft);
 - 2. der schaltermäßige Ankauf von ausländischen Zahlungsmitteln (zB Geldsorten, Schecks, Reisekreditbriefen und Anweisungen) und der schaltermäßige Verkauf von ausländischen Geldsorten sowie von Reiseschecks (Wechselstubengeschäft);
@@ -65,7 +66,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt.
 (5) Bei der Entscheidung von Rechtsstreitigkeiten aus Bankgeschäften ist der Einwand, daß dem Anspruch ein als Spiel oder Wette zu beurteilendes Differenzgeschäft zugrunde liegt, unzulässig, sofern zumindest eine Vertragspartei zur gewerblichen Durchführung solcher Bankgeschäfte berechtigt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40028723","since":"2002-04-02","amended_by":"BGBl. I Nr. 45/2002"} -->
+<!-- {"label":"§ 2","id":"NOR40033123","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes sind:
@@ -223,9 +224,10 @@ ein Pensionsgeschäft des Wertpapier-Handelsbuches aus Sicht des die Wertpapiere
 - 56. Szenario-Matrix-Methode: die Ermittlung der Optionsrisiken mit Hilfe einer Neubewertung von Optionsrisiken anhand unterschiedlicher Szenarien;
 - 57. Kreditrisiko: das Risiko, das in der Gefahr eines teilweisen oder vollständigen Ausfalls vertraglich vereinbarter Zahlungen besteht; § 51 Abs. 14 bleibt unberührt;
 - 58. Elektronisches Geld (E-Geld): gegen Eintausch von “kleinen” Geldbeträgen auf elektronischem Datenträger gespeicherter Geldwert, der von anderen Unternehmen als der ausgebenden Stelle als Zahlungsmittel akzeptiert wird. Der auf elektronischen Datenträgern gespeicherte E-Geldwert darf pro Kunde und E-Geld-Institut (§ 1 E-Geldgesetz) den Betrag von 2 000 Euro nicht überschreiten. Der Eintauschpreis darf nicht geringer sein als der Wert des ausgegebenen E-Geldbetrages. Die Entgegennahme des Geldbetrages stellt dann keine Entgegennahme von Einlagen oder anderen rückzahlbaren Geldern im Sinne von Artikel 3 der Richtlinie 2000/12/EG oder das Einlagengeschäft gemäß § 1 Abs. 1 Z 1 dar, wenn der entgegengenommene Betrag unmittelbar gegen E-Geld eingetauscht wird. E-Geld fällt nicht unter § 1 Abs. 1 Z 6; E-Geld ist keine Einlage und fällt nicht unter § 93 Abs. 2 und 2a.
+- 59. Abfertigungsbeiträge: die Beiträge gemäß §§ 6 und 7 des Betrieblichen Mitarbeitervorsorgegesetzes - BMVG, BGBl. I Nr. 100/2002, die der Mitarbeitervorsorgekasse (MV-Kasse) tatsächlich zugeflossen sind, einschließlich allfälliger Verzugszinsen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40028724","since":"2002-04-02","amended_by":"BGBl. I Nr. 45/2002"} -->
+<!-- {"label":"§ 3","id":"NOR40033124","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 **Ausnahmen**
 § 3. (1) Die Bestimmungen dieses Bundesgesetzes finden keine Anwendung auf
@@ -261,7 +263,11 @@ dies gilt in gleicher Weise für solche von Mitgliedern einer Kooperationsbörse
 - 2. keine Berechtigung zur Erbringung von Bankgeschäften gemäß § 1 Abs. 1 Z 1 bis 18 hat und
 - 3. wessen Berechtigung zur Erbringung des Finanzdienstleistungsgeschäftes sich nicht auf die §§ 9 ff gründet,
 gilt nicht als Kreditinstitut gemäß § 1 Abs. 1 und unterliegt nicht den Bestimmungen dieses Bundesgesetzes, sondern denen des WAG; ausgenommen sind jene Fälle, in denen das WAG Gegenteiliges anordnet.
-(6) Auf Kreditinstitute, die eine Konzession ausschließlich zum Betrieb des E-Geldgeschäfts beantragen, ist § 5 Abs. 1 Z 5 mit der Maßgabe anzuwenden, dass an die Stelle von 5 Millionen Euro Anfangskapital 1 Million Euro treten, und auf Kreditinstitute, die ausschließlich zum Betrieb des E-Geldgeschäftes berechtigt sind, ist § 1 Abs. 3, § 25 Abs. 2 bis 14 sowie § 29 nicht anzuwenden; auf Zulassungen, die ausschließlich zum Betrieb des E-Geldgeschäftes berechtigen, ist § 8 Abs. 1 Z 1 nicht anzuwenden.
+(6) Auf Kreditinstitute, die eine Konzession ausschließlich zum Betrieb des E-Geldgeschäfts beantragen, ist § 5 Abs. 1 Z 5 mit der Maßgabe anzuwenden, dass an die Stelle von 5 Millionen Euro Anfangskapital 1 Million Euro treten, und auf Kreditinstitute, die ausschließlich zum Betrieb des E-Geldgeschäftes berechtigt sind, ist § 1 Abs. 3, § 25 Abs. 2 bis 14 sowie § 29 nicht anzuwenden; auf Zulassungen, die ausschließlich zum Betrieb des E-Geldgeschäftes berechtigen, ist § 8 Abs. 1 Z 1 nicht anzuwenden. Auf Kreditinstitute, die ausschließlich zum Betrieb des E-Geldgeschäftes berechtigt sind, ist § 69a Abs. 2 mit der Maßgabe anzuwenden, dass bei Berechnung der Kostenzahl das Gesamteigenmittelerfordernis, das sich aus dem im Quartalsausweis gemäß § 5 E-Geldgesetz für das letztvorangegangene vierte Quartal eines Kalenderjahres ausgewiesene Eigenmittelerfordernis gemäß § 4 E-Geldgesetz in Verbindung mit dem Eigenmittelerfordernis dieses Absatzes errechnet, heranzuziehen ist.
+(7) Auf Kreditinstitute, die zum Betrieb des Mitarbeitervorsorgekassengeschäfts berechtigt sind,
+- a) ist § 5 Abs. 1 Z 5 mit der Maßgabe anzuwenden, dass an die Stelle von 5 Millionen Euro Anfangskapital 1,5 Millionen Euro treten,
+- b) ist § 69a Abs. 2 mit der Maßgabe anzuwenden, dass bei Berechnung der Kostenzahl das im Quartalsausweis gemäß § 39 BMVG für das letztvorangegangene vierte Quartal eines Kalenderjahres ausgewiesene Eigenmittelerfordernis gemäß § 20 BMVG mitheranzuziehen ist,
+- c) sind § 1 Abs. 3, § 25 Abs. 2 bis 14 sowie § 29 nicht anzuwenden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40020538","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
@@ -1565,7 +1571,7 @@ Als Finanzinstitute im Sinne dieser Bestimmung gelten auch Unternehmen, die als 
 - 10. Positionen, die in die Konsolidierung eines Kurs-, Liquiditäts-, Zinsänderungs- oder Wertpapierrisikos einfließen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40014737","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
+<!-- {"label":"§ 31","id":"NOR40014738","since":"2002-07-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **VII. Spareinlagen**
 **Sparurkunden**
@@ -1725,7 +1731,7 @@ sowie
 - 3. die Überprüfung der Ermittlung der Risikopositionen des Wertpapier-Handelsbuches durch den Bankprüfer und durch Prüfer gemäß § 70 Abs. 1 Z 3 jederzeit möglich ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40014744","since":"2002-01-01","amended_by":"BGBl. I Nr. 2/2001"} -->
+<!-- {"label":"§ 40","id":"NOR40014745","since":"2002-07-01","amended_by":"BGBl. I Nr. 2/2001"} -->
 
 **Geldwäscherei**
 § 40. (1) Die Kredit- und Finanzinstitute haben die Identität eines Kunden festzuhalten:
@@ -1749,7 +1755,7 @@ die vor dem 1. August 1996 eröffnet oder eingegangen worden sind, sind nur dann
 (7) Nach dem 30. Juni 2002 sind Sparkonten, für die noch keine Identitätsfeststellung gemäß Abs. 1 erfolgt ist, als besonders gekennzeichnete Konten zu führen. Ein- und Auszahlungen auf und von diesen Konten dürfen erst durchgeführt und Überweisungen erst gutgeschrieben werden, wenn die Identitätsfeststellung gemäß Abs. 1 erfolgt ist.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40020616","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 41","id":"NOR40020617","since":"2002-07-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 § 41. (1) Ergibt sich der begründete Verdacht,
 - 1. daß eine bereits erfolgte, eine laufende oder eine bevorstehende Transaktion der Geldwäscherei dient, oder
@@ -2122,10 +2128,10 @@ Ausschließungsgründe liegen insbesondere vor, wenn:
   - b) die Form der Ausweisung hereingenommener Mündelgeldspareinlagen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40028727","since":"2002-04-02","amended_by":"BGBl. I Nr. 45/2002"} -->
+<!-- {"label":"§ 69","id":"NOR40033125","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 **XIV. Aufsicht**
-§ 69. Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die Einhaltung der Vorschriften dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Gesetzes betreffend die Wahrung der Rechte der Besitzer von Pfandbriefen, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des Beteiligungsfondsgesetzes und des E-Geldgesetzes durch
+§ 69. Die FMA hat unbeschadet der ihr in anderen Bundesgesetzen zugewiesenen Aufgaben die Einhaltung der Vorschriften dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Gesetzes betreffend die Wahrung der Rechte der Besitzer von Pfandbriefen, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des Beteiligungsfondsgesetzes, des E-Geldgesetzes und des BMVG durch
 - 1. Kreditinstitute gemäß § 1 Abs. 1,
 - 2. Kreditinstitute gemäß § 1 Abs. 1, die im Wege der Niederlassungs- oder der Dienstleistungsfreiheit in anderen Mitgliedstaaten tätig werden, nach Maßgabe des § 16 Abs. 1,
 - 3. in einem Mitgliedstaat zugelassene Kreditinstitute im Sinne von Art. 1 Nr. 1 erster Gedankenstrich der Richtlinie 2000/12/EG, die ihren Sitz in dem betreffenden Mitgliedstaat haben und im Wege der Niederlassungs- oder der Dienstleistungsfreiheit in Österreich tätig werden, nach Maßgabe des § 15 und
@@ -2149,7 +2155,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 (7) Sind auf ein Kreditinstitut sowohl die Voraussetzungen des Abs. 4 als auch des Abs. 6 anwendbar, so ist nur Abs. 4 anzuwenden.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40028728","since":"2002-04-02","amended_by":"BGBl. I Nr. 45/2002"} -->
+<!-- {"label":"§ 70","id":"NOR40033126","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 § 70. (1) Zur Erfüllung ihrer Aufgaben nach § 69 Z 1 und 2 kann die FMA unbeschadet der ihr auf Grund anderer Bestimmungen dieses Bundesgesetzes zustehenden Befugnisse jederzeit im Sinne einer laufenden Überwachung der Kreditinstitute und der Kreditinstitutsgruppen
 - 1. von den Kreditinstituten sowie von übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe die Vorlage von Zwischenabschlüssen, von Ausweisen in bestimmter Form und Gliederung und von Prüfungsberichten verlangen, ferner von den Kreditinstituten sowie von den übergeordneten Kreditinstituten für Unternehmen der Kreditinstitutsgruppe und deren Organen Auskünfte über alle Geschäftsangelegenheiten fordern, in die Bücher, Schriftstücke und Datenträger Einsicht nehmen und durch die Bankprüfer und andere Wirtschaftsprüfer und Wirtschaftsprüfungsgesellschaften, die zuständigen Prüfungs- und Revisionsverbände und durch sonstige Sachverständige alle erforderlichen Prüfungen vornehmen lassen; die im § 62 genannten Ausschließungsgründe sind anzuwenden; auf den Umfang der Auskunfts-, Vorlage- und Einschaurechte der FMA und die Verpflichtung zur Verfügbarkeit von Unterlagen im Inland ist § 60 Abs. 3 anzuwenden;
@@ -2168,7 +2174,7 @@ zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktio
 - 1. einen Rechtsanwalt oder
 - 2. einen Wirtschaftstreuhänder
 vorläufig als Regierungskommissär bestellen. Diese Bestellung tritt mit der Bestellung eines Rechtsanwaltes oder Wirtschaftsprüfers nach dem ersten Satz außer Kraft.
-(4) Liegt eine Konzessionsvoraussetzung gemäß § 5 Abs. 1 Z 1 bis 13 oder gemäß § 5 Abs. 4 nach Erteilung der Konzession nicht mehr vor oder verletzt ein Kreditinstitut Bestimmungen dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbanken- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Gesetzes betreffend die Wahrung der Rechte der Besitzer von Pfandbriefen, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des Beteiligungsfondsgesetzes, des E-Geldgesetzes, einer auf Grund dieser Bundesgesetze erlassenen Verordnung oder eines Bescheides, so hat die FMA
+(4) Liegt eine Konzessionsvoraussetzung gemäß § 5 Abs. 1 Z 1 bis 13 oder gemäß § 5 Abs. 4 nach Erteilung der Konzession nicht mehr vor oder verletzt ein Kreditinstitut Bestimmungen dieses Bundesgesetzes, des Sparkassengesetzes, des Bausparkassengesetzes, der Einführungsverordnung zum Hypothekenbanken- und zum Pfandbriefgesetz, des Hypothekenbankgesetzes, des Pfandbriefgesetzes, des Gesetzes betreffend die Wahrung der Rechte der Besitzer von Pfandbriefen, des Bankschuldverschreibungsgesetzes, des Investmentfondsgesetzes, des Depotgesetzes, des Beteiligungsfondsgesetzes, des E-Geldgesetzes, des BMVG, einer auf Grund dieser Bundesgesetze erlassenen Verordnung oder eines Bescheides, so hat die FMA
 - 1. dem Kreditinstitut unter Androhung einer Zwangsstrafe aufzutragen, den rechtmäßigen Zustand binnen jener Frist herzustellen, die im Hinblick auf die Umstände des Falles angemessen ist;
 - 2. im Wiederholungs- oder Fortsetzungsfall den Geschäftsleitern des Kreditinstitutes die Geschäftsführung ganz oder teilweise zu untersagen, es sei denn, daß dies nach Art und Schwere des Verstoßes unangemessen wäre, und die Wiederherstellung des rechtmäßigen Zustandes durch nochmaliges Vorgehen gemäß Z 1 erwartet werden kann; in diesem Fall ist die erstverhängte Zwangsstrafe zu vollziehen und der Auftrag unter Androhung einer höheren Zwangsstrafe zu wiederholen;
 - 3. die Konzession zurückzunehmen, wenn andere Maßnahmen nach diesem Bundesgesetz die Funktionsfähigkeit des Kreditinstitutes nicht sicherstellen können.
@@ -2516,7 +2522,7 @@ mit der für Verschmelzungen vorgesehenen Mehrheit zu fassen.
 (10) Sind bei dem einbringenden Kreditinstitut ein Staatskommissär und dessen Stellvertreter bestellt, so werden diese mit der Eintragung der Aktiengesellschaft in das Firmenbuch deren Staatskommissär und dessen Stellvertreter. Bei mehreren einbringenden Kreditinstituten, bei denen ein Staatskommissär und dessen Stellvertreter bestellt sind, werden der Staatskommissär der aufnehmenden Aktiengesellschaft und dessen Stellvertreter mit deren Eintragung der Aktiengesellschaft in das Firmenbuch deren Staatskommissär und dessen Stellvertreter. Die bei den anderen einbringenden Kreditinstituten bestellten Staatskommissäre und deren Stellvertreter sind vom Bundesminister für Finanzen zum Zeitpunkt der Eintragung der Einbringung in das Firmenbuch abzuberufen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40020689","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 93","id":"NOR40033478","since":"2002-07-01","amended_by":"BGBl. I Nr. 100/2002"} -->
 
 **XIX. Einlagensicherung und Anlegerentschädigung**
 § 93. (1) Kreditinstitute, die sicherungspflichtige Einlagen gemäß Abs. 2 entgegennehmen oder sicherungspflichtige Wertpapierdienstleistungen gemäß Abs. 2a durchführen, haben der Sicherungseinrichtung im Rahmen ihres Fachverbandes anzugehören. Gehört ein solches Kreditinstitut der Sicherungseinrichtung nicht an, so erlischt seine Berechtigung (Konzession) zur Entgegennahme sicherungspflichtiger Einlagen gemäß Abs. 2 und zur Durchführung sicherungspflichtiger Wertpapierdienstleistungen gemäß Abs. 2a; § 7 Abs. 2 ist anzuwenden.
@@ -2527,7 +2533,8 @@ mit der für Verschmelzungen vorgesehenen Mehrheit zu fassen.
 (2a) Sicherungspflichtige Wertpapierdienstleistungen sind:
 - 1. Das Depotgeschäft (§ 1 Abs. 1 Z 5),
 - 2. der Handel auf eigene oder fremde Rechnung mit Instrumenten gemäß § 1 Abs. 1 Z 7 lit. b bis f,
-- 3. das Loroemissionsgeschäft (§ 1 Abs. 1 Z 11).
+- 3. das Loroemissionsgeschäft (§ 1 Abs. 1 Z 11),
+- 4. das Mitarbeitervorsorgekassengeschäft (§ 1 Abs. 1 Z 21).
 Weiters haben der Sicherungseinrichtung alle Kreditinstitute des Fachverbandes anzugehören, die von der im § 1 Abs. 3 genannten Berechtigung zum Betrieb des Finanzdienstleistungsgeschäfts nach § 1 Abs. 1 Z 19 lit. b Gebrauch machen.
 (3) Jeder Fachverband hat eine Sicherungseinrichtung zu unterhalten, die alle diesem Fachverband angehörenden Kreditinstitute mit der Berechtigung zur Entgegennahme sicherungspflichtiger Einlagen und zur Durchführung sicherungspflichtiger Wertpapierdienstleistungen aufzunehmen hat. Die Sicherungseinrichtungen sind in der Form von Haftungsgesellschaften als juristische Personen zu betreiben. Die Sicherungseinrichtungen haben alle Kreditinstitute und Zweigstellen von Kreditinstituten gemäß Abs. 7 mit der Berechtigung zur Entgegennahme von Einlagen gemäß Abs. 2 oder zur Durchführung sicherungspflichtiger Wertpapierdienstleistungen nach Abs. 2a aufzunehmen. Die Sicherungseinrichtungen haben insgesamt zu gewährleisten, daß, falls
 - 1. über ein Mitgliedsinstitut der Konkurs eröffnet wird,
@@ -2684,7 +2691,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (4) Wer als Verantwortlicher (§ 9 VStG) eines Kreditinstitutes, wenn auch nur fahrlässig, dem Verbot der Verfügung über Konten gemäß § 78 Abs. 7 zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist von der FMA mit Freiheitsstrafe bis zu sechs Wochen oder mit einer Geldstrafe bis zu 35 000 Euro zu bestrafen.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40020698","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 99","id":"NOR40020699","since":"2002-07-01","amended_by":"BGBl. I Nr. 97/2001"} -->
 
 § 99. Wer
 - 1. es als Verantwortlicher (§ 9 VStG) eines Finanzinstitutes unterläßt, der FMA die Angaben gemäß § 12 Abs. 3 oder die Anzeige gemäß § 12 Abs. 5 zu übermitteln;
