@@ -99,7 +99,7 @@ legen ist ........................................... 30
 im Privatinteresse der Partei gelegen ist ........... 30
 
 ## Anl. 2/01
-<!-- {"label":"Anl. 2/01","id":"NOR12060798","since":"1984-07-01","amended_by":"BGBl. Nr. 235/1984"} -->
+<!-- {"label":"Anl. 2/01","id":"NOR12062879","since":"1990-12-08","amended_by":"BGBl. Nr. 740/1990"} -->
 
 **B. Besonderer Teil**
 **I. Paßwesen, Fremdenpolizeiwesen, Meldewesen,**
@@ -214,9 +214,13 @@ außerhalb der Amtsräume
 a) bei lebensgefährlicher Erkrankung
 eines Verlobten ................................... 50
 b) in allen anderen Fällen ........................... 500
-29. Beurkundung und Beglaubigung von Erklärungen
-(§ 53 PStG) .......................................... 30
-30. Entgegennahme von Erklärungen (§ 54 PStG) ............ 30
+29. Beurkundung und Beglaubigung von
+Erklärungen (§ 53 PStG), ausgenommen
+Erklärungen über die Anerkennung der
+Vaterschaft zu einem unehelichen Kind ................ 30
+30. Entgegennahme von Erklärungen (§ 54 PStG),
+ausgenommen Erklärungen über die Anerkennung
+der Vaterschaft zu einem unehelichen Kind ............ 30
 31. Ausstellung einer Bestätigung (§ 55 PStG) ............ 20
 32. Änderung des Familien- oder Vornamens (§§ 1 und 11
 des Gesetzes über die Änderung von Familien-
@@ -229,11 +233,10 @@ aber vor Erlangung der österreichischen Staats-
 bürgerschaft durch die Partei geändert wurde und
 nunmehr in den ursprünglichen deutschen Namen
 rückgeführt wird.
-33. Einsichtgewährung in die Statuten eines Vereins
-(§ 5 Abs. 2 Vereinsgesetz 1951, BGBl. Nr. 233). ...... 15
+33. (Anm.: aufgehoben durch BGBl. Nr. 740/1990)
 
 ## Anl. 2/02
-<!-- {"label":"Anl. 2/02","id":"NOR12060870","since":"1983-03-01"} -->
+<!-- {"label":"Anl. 2/02","id":"NOR12062887","since":"1990-12-08","amended_by":"BGBl. Nr. 740/1990"} -->
 
 II. Waffen-, Schieß- und Sprengmittelwesen
 34. Ausstellung
@@ -279,147 +282,140 @@ b) Genehmigung von Verschleißräumen und Ver-
 schleißlagern sowie der Änderung bestehender
 Verschleißräume und Verschleißlager ............... 600
 c) Genehmigung eines Verbrauchslagers ................ 300
-38. Anbringen von Beschußzeichen an Handfeuerwaffen
-gemäß § 15 Beschußgesetz, BGBl. Nr. 141/1951, in
-der Fassung des Bundesgesetzes BGBl. Nr. 241/1971:
+38. Anbringen von Beschußzeichen an
+Handfeuerwaffen gemäß § 15
+Beschußgesetz, BGBl. Nr. 141/1951,
+in der Fassung des Bundesgesetzes
+BGBl. Nr. 233/1984:
 A. Nach Vorbeschuß (§ 5 Abs. 2 Beschußgesetz):
 1. je Lauf von Flinten und mehrläufigen
 Gewehren ....................................... 50
 2. bei Nachholung des Vorbeschusses an
 fertigen Flinten und Gewehren, je Lauf ......... 30
-B. Nach Endbeschuß (§ 5 Abs. 1 Beschußgesetz)
-in den Beschußämtern:
-1. Langwaffen
+B. Nach Endbeschuß (§ 5 Abs. 1 Beschußgesetz) in den
+Beschußämtern:
+1. Langwaffen:
 a) je Büchsenlauf .............................. 100
-b) je Kleinkaliberlauf für Randfeuerpatronen ... 50
-c) je Flintenlauf .............................. 80
-2. Kurzwaffen
+b) je Flintenlauf .............................. 80
+2. Kurzwaffen:
 a) je Pistole (ein- oder mehrläufig) ........... 70
 b) je Revolver ................................. 80
-3. Sonstige Schießgeräte
-a) je Viehbetäubungs- oder -tötungsapparat ..... 40
-b) je Bolzensetzapparat ........................ 40
-c) je Ersatzlauf für Bolzensetzapparate ........ 30
-4. Höchstbeanspruchte Waffenteile ................. Die
-gleichen Sätze
+3. Sonstige Schießgeräte:
+a) je Viehbetäubungs- oder -tötungsapparat,
+je Bolzensetzapparat u. dgl. ................ 60
+b) je Böllerkanone oder je Prangerstutzen
+uä. ......................................... 100
+4. Vorderladerwaffen:
+a) je Langwaffe pro Lauf ....................... 100
+b) je Pistole (ein- oder mehrläufig) ........... 90
+c) je Revolver ................................. 160
+5. Höchstbeanspruchte
+Waffenteile .................. die gleichen Sätze
 wie für das
 Anbringen der
-Beschußzeichen
-an vollständigen
-Waffen
-C. Nach Endbeschuß (§ 5 Abs. 1 Beschußgesetz)
-in Nebenstellen mit von der Partei beige-
-stellten Hilfspersonen und Hilfsmitteln:
-1. Langwaffen
-a) je Büchsenlauf ............................. 20
-b) je Kleinkaliberlauf für Randfeuer-
-patronen ................................... 10
-c) je Flintenlauf ............................. 20
-2. Kurzwaffen
-a) je Pistole (ein- oder mehrläufig) .......... 20
-b) je Revolver ................................ 20
-3. Sonstige Schießgeräte
-a) je Viehbetäubungs- oder -tötungsapparat .... 20
-b) je Bolzensetzapparat ....................... 20
-c) je Ersatz für Bolzensetzapparate ........... 10
-D. Nach verstärktem Beschuß (§ 11 Abs. 1 Be-
-schußgesetz):
+Beschußzeichen an
+vollständigen Waffen
+C. Nach Endbeschuß (§ 5 Abs. 1 Beschußgesetz) in Nebenstellen
+mit von der Partei beigestellten Hilfspersonen und
+Hilfsmitteln:
+1. Langwaffen:
+a) je Büchsenlauf .............................. 30
+b) je Flintenlauf .............................. 30
+2. Kurzwaffen:
+a) je Pistole (ein- oder mehrläufig) ........... 30
+b) je Revolver ................................. 30
+3. Sonstige Schießgeräte:
+a) je Viehbetäubungs- oder -tötungsapparat,
+je Bolzensetzapparat u. dgl. ................ 30
+b) je Böllerkanone oder je Prangerstutzen ....... 40
+4. Vorderladerwaffen:
+a) je Langwaffe pro Lauf ....................... 40
+b) je Pistole (ein- oder mehrläufig) ........... 30
+c) je Revolver ................................. 50
+5. Höchstbeanspruchte
+Waffenteile ................... die gleichen Sätze
+wie für das Anbringen
+der Beschußzeichen an
+vollständigen Waffen
+D. Nach verstärktem Beschuß
+(§ 11 Abs. 1 Beschußgesetz):
 1. Langwaffen:
 a) je Büchsenlauf .............................. 130
-b) je Kleinkaliberlauf für Randfeuer-
-patronen .................................... 80
-c) je Flintenlauf .............................. 110
+b) je Flintenlauf .............................. 110
 2. Kurzwaffen:
 a) je Pistole (ein- oder mehrläufig) ........... 100
 b) je Revolver ................................. 100
 3. Sonstige Schießgeräte:
-a) je Viehbetäubungs- oder -tötungsapparat ..... 60
-b) je Bolzensetzapparat ........................ 60
-c) je Ersatzlauf für Bolzensetzapparate ........ 50
-E. Für das Anbringen der Protokollzahl als Rück-
-gabezeichen bei Waffen, die den amtlichen
-Beschuß nicht bestanden haben (§ 7 Abs. 1
-des Beschußgesetzes) .............................. 20
-39. A. Für die Erteilung der Genehmigung zur Ver-
-wendung des Patronentypenprüfzeichens (§ 10
-Abs. 2 der 6. Beschußverordnung, BGBl.
-Nr. 189/1980):
+je Viehbetäubungs- oder -tötungsapparat,
+je Bolzensetzapparat u. dgl. ................... 90
+E. Für das Anbringen der Protokollzahl als
+Rückgabezeichen bei Waffen, die den
+amtlichen Beschuß nicht bestanden
+haben (§ 7 Abs. 1 Beschußgesetz) .................. 30
+F. 1. Für die Erteilung der Genehmigung zur
+Verwendung des Beschußzeichens für
+Typenprüfung (§ 12 Abs. 1 der
+7. Beschußverordnung,
+BGBl. Nr. 26/1985) ............................. 4500
+2. Für die Ausstellung der Bestätigung über
+die Durchführung der Kontrollprüfung
+(§ 13 Abs. 4 der 7. Beschußverordnung) ......... 800
+39. A. Für die Erteilung der Genehmigung zur
+Verwendung des Patronentypenprüfzeichens
+(§ 10 Abs. 2 der 6. Beschußverordnung,
+BGBl. Nr. 189/1980):
 1. Kugelpatronen:
-a) bei der Überprüfung mit der Mindest-
-anzahl (§ 7 Abs. 2 der 6. Beschußver-
-ordnung) je Kaliber ......................... 500
-b) bei der Überprüfung eines Loses bis
-35 000 Stück (§ 6 Abs. 2 der 6. Be-
-schußverordnung) je Kaliber ................. 2 300
-c) bei der Überprüfung eines Loses bis
-150 000 Stück (§ 6 Abs. 2 der 6. Be-
-schußverordnung) je Kaliber ................. 3 600
-d) bei der Überprüfung eines Loses bis
-500 000 Stück (§ 6 Abs. 2 der 6. Be-
-schußverordnung) je Kaliber ................. 4 100
-e) bei der Überprüfung eines Loses bis
-1 500 000 Stück (§ 6 Abs. 2 der
-6. Beschußverordnung) je Kaliber ............ 4 500
+a) bei der Überprüfung mit der
+Mindestanzahl (§ 7 Abs. 2 der
+6. Beschußverordnung) je Kaliber ............ 600
+b) bei der Überprüfung eines Loses
+(§ 6 Abs. 2 der
+6. Beschußverordnung) je Kaliber ............ 3000
 2. Schrotpatronen:
-a) bei der Überprüfung mit der Mindest-
-anzahl (§ 7 Abs. 2 der 6. Beschuß-
-verordnung) je Kaliber ...................... 300
-b) bei der Überprüfung eines Loses bis
-35 000 Stück (§ 6 Abs. 2 der 6. Be-
-schußverordnung) je Kaliber ................. 1 200
-c) bei der Überprüfung eines Loses bis
-150 000 Stück (§ 6 Abs. 2 der 6. Be-
-schußverordnung) je Kaliber ................. 1 900
-d) bei der Überprüfung eines Loses bis
-500 000 Stück (§ 6 Abs. 2 der 6. Be-
-schußverordnung) je Kaliber ................. 2 700
-e) bei der Überprüfung eines Loses bis
-1 500 000 Stück (§ 6 Abs. 2 der 6. Be-
-schußverordnung) je Kaliber ................. 4 200
-B. Für die Erteilung der Genehmigung zur Durch-
-führung der Fabrikationskontrolle (§ 18
-Abs. 3 der 6. Beschußverordnung):
+a) bei der Überprüfung mit der
+Mindestanzahl (§ 7 Abs. 2 der
+6. Beschußverordnung) je Kaliber ............ 400
+b) bei der Überprüfung eines Loses
+(§ 6 Abs. 2 der
+6. Beschußverordnung) je Kaliber ............. 1700
+B. Für die Erteilung der Genehmigung zur
+Durchführung der Fabrikationskontrolle
+(§ 18 Abs. 3 der 6. Beschußverordnung):
 1. Kugelpatronen:
-a) bei der Kontrolle der Prüfeinrichtungen
+bei der Kontrolle der Prüfeinrichtungen
 (§ 18 Abs. 2 der 6. Beschußverordnung)
-je Kaliber .................................. 2 500
-b) bei jedem zusätzlichen Meßlauf des
-gleichen Kalibers ........................... 800
-c) bei jeder zusätzlichen Waffe für die
-Funktionsprüfung ............................ 100
+je Kaliber ..................................... 2500
 2. Schrotpatronen:
-a) bei der Kontrolle der Prüfeinrichtungen
+bei der Kontrolle der Prüfeinrichtungen
 (§ 18 Abs. 2 der 6. Beschußverordnung)
-je Kaliber .................................. 1 700
-b) bei jedem zusätzlichen Meßlauf des
-gleichen Kalibers ........................... 400
-c) bei jeder zusätzlichen Waffe für die
-Funktionsprüfung ............................ 100
-C. Für die Ausstellung der Bestätigung über die
-Durchführung der Inspektionskontrolle (§ 21
-Abs. 3 der 6. Beschußverordnung):
-- 1. Kugelpatronen:
-a) bei der Inspektionskontrolle gemäß
-§ 21 Abs. 1 Z 1 der 6. Beschußverordnung .... 3 900
-b) bei der Inspektionskontrolle gemäß
-§ 21 Abs. 1 Z 2 der 6. Beschußverordnung .... 1 600
-2. Schrotpatronen:
-a) bei der Inspektionskontrolle gemäß
-§ 21 Abs. 1 Z 1 der 6. Beschußverordnung .... 2 500
-b) bei der Inspektionskontrolle gemäß
-§ 21 Abs. 1 Z 2 der 6. Beschußverordnung .... 1 000
-D. Für die Erlassung eines Bescheides im Sinne
-des § 21 Abs. 4 der 6. Beschußverordnung:
+je Kaliber ..................................... 1800
+C. Für die Ausstellung der Bestätigung über
+die Durchführung der Inspektionskontrolle
+(§ 21 Abs. 3 der 6. Beschußverordnung):
 1. Kugelpatronen:
 a) bei der Inspektionskontrolle gemäß
-§ 21 Abs. 1 Z 1 der 6. Beschußverordnung .... 4 100
+§ 21 Abs. 1 Z 1 der
+6. Beschußverordnung je Kaliber.............. 2300
 b) bei der Inspektionskontrolle gemäß
-§ 21 Abs. 1 Z 2 der 6. Beschußverordnung .... 1 800
+§ 21 Abs. 1 Z 2 der
+6. Beschußverordnung je Kaliber.............. 1600
+c) bei der Inspektionskontrolle gemäß
+§ 21 Abs. 1 Z 2 der
+6. Beschußverordnung, bei
+vorhergegangener Patronentypenprüfung
+mit der Mindestanzahl, je Kaliber............ 500
 2. Schrotpatronen:
 a) bei der Inspektionskontrolle gemäß
-§ 21 Abs. 1 Z 1 der 6. Beschußverordnung .... 2 800
+§ 21 Abs. 1 Z 1 der
+6. Beschußverordnung je Kaliber ............. 1300
 b) bei der Inspektionskontrolle gemäß
-§ 21 Abs. 1 Z 2 der 6. Beschußverordnung .... 1 200
+§ 21 Abs. 1 Z 2 der
+6. Beschußverordnung je Kaliber ............. 1000
+c) bei der Inspektionskontrolle gemäß
+§ 21 Abs. 1 Z 2 der
+6. Beschußverordnung, bei
+vorhergegangener Patronentypenprüfung
+mit der Mindestanzahl, je Kaliber ........... 300
 
 ## Anl. 2/03
 <!-- {"label":"Anl. 2/03","id":"NOR12060871","since":"1983-03-01"} -->
@@ -483,34 +479,30 @@ Genossenschaft (§ 2 Genossenschaftsnovelle
 1934, BGBl. II Nr. 195) .............................. 1 200
 
 ## Anl. 2/05
-<!-- {"label":"Anl. 2/05","id":"NOR12060873","since":"1983-03-01"} -->
+<!-- {"label":"Anl. 2/05","id":"NOR12062880","since":"1990-12-08","amended_by":"BGBl. Nr. 740/1990"} -->
 
-V. Geld-, Kredit-, Bausparkassen-, Börse- und Lotteriewesen
+V. Geld-, Kredit-, Bausparkassen-, Pensionskassen- und Glücksspielwesen
 50. Erteilung der Konzession zum Betrieb von
 Bankgeschäften (§ 4 Abs. 1 des Kreditwesen-
 gesetzes, BGBl. Nr. 63/1979) ......................... 4 500
-51. Bewilligung nach den §§ 8, 14 und 15 des
-Kreditwesengesetzes .................................. 2 000
-52. Genehmigung der Bestellung als Depotbank oder
-Genehmigung der Übertragung der Verwaltung
-eines Kapitalanlagefonds (§ 22 bzw. § 15
-Abs. 2 Investmentfondsgesetz BGBl. Nr. 192/1963) ..... 3 000
-53. Sonstige Genehmigungen für Kapitalanlagefonds
-(§ 20 Abs. 5 und § 21 Abs. 1 Investmentfonds-
-gesetz) .............................................. 1 000
-54. Genehmigung zur Errichtung einer Börse (§ 1
-Börsegesetz, RGBl. Nr. 67/1875) ...................... 4 500
-55. Genehmigung des Börsestatutes oder einer
-Änderung des Börsestatutes (§ 2 Abs. 1 und 3
-Börsegesetz und § 2 Abs. 2 Gesetz vom
-4. Jänner 1903, RGBl. Nr. 10) ........................ 3 000
-56. Bewilligung zur Zulassung von Wertpapieren
-zum Handel an der Börse und zur Notierung
-im Amtlichen Kursblatt gemäß § 9 Börsegesetz,
-soweit es sich um Emissionen handelt, für die
-ein Börsefondsbeitrag zu entrichten ist .............. 3 000
-57. Erstreckung der zur Notierung von Wert-
-papieren bewilligten Frist (§ 9 Börsegesetz) ......... 300
+51. Bewilligung nach den §§ 8, 8a,
+14a Abs. 7 und 15 Abs. 3 des
+Kreditwesengesetzes .................................. 2000
+52. Genehmigung der Fondsbestimmungen nach § 21
+Abs. 1 Investmentfondsgesetz, BGBl. Nr. 192/1963,
+der Bestellung der Depotbank nach § 22
+Investmentfondsgesetz und Genehmigung nach
+§ 15 Abs. 2 Investmentfondsgesetz .................... 3000
+53. (Anm.: aufgehoben durch BGBl. Nr. 740/1990)
+54. (Anm.: aufgehoben durch BGBl. Nr. 740/1990)
+55. Erteilung einer Konzession zum Betrieb von
+Pensionskassengeschäften (§ 8 Abs. 1
+Pensionskassengesetz) ................................ 4500
+56. Genehmigung des Geschäftsplanes und der Änderung des
+Geschäftsplanes einer Pensionskasse (§ 20 Abs. 4
+Pensionskassengesetz) ................................ 300
+57. Bewilligung zur Verschmelzung oder Umwandlung einer
+Pensionskasse (§ 40 Pensionskassengesetz) ............ 2000
 58. Erlaubnis zum Betrieb einer Bausparkasse
 (§ 112 in Verbindung mit § 5 des Gesetzes
 über die Beaufsichtigung der privaten Ver-
@@ -521,27 +513,24 @@ planes einer Bausparkasse (§ 112 in Ver-
 bindung mit § 13 des Gesetzes über die Be-
 aufsichtigung der privaten Versicherungs-
 unternehmungen und Bausparkassen) .................... 2 000
-60. Bewilligung von Ausspielungen (§ 36
-Glücksspielgesetz, BGBl. Nr. 169/1962)
+60. Bewilligung von sonstigen Ausspielungen
+(§ 36 Glücksspielgesetz, BGBl. Nr. 620/1989)
 a) Juxausspielungen .................................. 20
 b) Glückshäfen ....................................... 30
-c) Tombolaveranstaltungen ............................ 200
-d) Lotterien ......................................... 500
+c) Tombolaspiele ..................................... 200
+d) sonstige Nummernlotterien ......................... 500
 61. Bewilligung zum Betrieb einer Spielbank
 (§ 21 Glücksspielgesetz) ............................. 4 500
 62. Genehmigung der Besuchs- und Spielordnung
-einer Spielbank (§ 25 Abs. 2 Glücksspiel-
-gesetz) .............................................. 1 000
-63. Bewilligung an eine Spielbankunternehmung
-zum Betrieb einer anderen Unternehmung oder
-zur Beteiligung an einer anderen Unternehmung
-(§ 22 Abs. 2 Glücksspielgesetz in der Fassung
-des Bundesgesetzes BGBl. Nr. 171/1965) ............... 2 000
-64. Feststellung gemäß § 49 Abs. 1 Glücksspiel-
-gesetz ............................................... 500
+einer Spielbank (§ 26 Abs. 2
+Glücksspielgesetz) ................................... 1000
+63. Bewilligung von Beteiligungen nach § 24
+Glücksspielgesetz .................................... 2000
+64. Feststellung gemäß § 50 Abs. 1
+Glücksspielgesetz .................................... 500
 
 ## Anl. 2/06
-<!-- {"label":"Anl. 2/06","id":"NOR12060874","since":"1983-03-25","amended_by":"BGBl. Nr. 181/1983"} -->
+<!-- {"label":"Anl. 2/06","id":"NOR12062881","since":"1990-12-08","amended_by":"BGBl. Nr. 740/1990"} -->
 
 VI. Gesundheitswesen und Lebensmittelkontrolle
 65. Erteilung der Niederlassungsbewilligung für
@@ -635,20 +624,16 @@ von Suchtgiften (§ 18 Abs. 1 Suchtgiftver-
 ordnung 1979)
 a) bis 100 kg ........................................ 120
 b) über 100 kg ....................................... 250
-87. Ausstellung eines Giftbezugscheines (§ 4
-Giftgesetz 1951, BGBl. Nr. 235; § 16 Abs. 2
-Muster 3 Giftverordnung, BGBl. Nr. 362/1928) ......... 30
-88. Ausstellung einer Giftbezugslizenz (§ 4 Gift-
-gesetz 1951; § 16 Abs. 2 Muster 4 Giftver-
-ordnung) ............................................. 300
-89. Zulassung eines Schädlingsbekämpfungsmittels
-zur erleichterten Abgabe (§ 31 Abs. 3 Giftver-
-ordnung) ............................................. 500
-90. Zulassung eines Schädlingsbekämpfungsmittels
-zum freien Verkehr (§ 35 Giftverordnung) ............. 500
-91. Bewilligung zur erleichterten Abgabe von hiefür
-zugelassenen Schädlingsbekämpfungsmitteln
-(§ 32 Abs. 2 Giftverordnung) ......................... 300
+87. Ausstellung eines Giftbezugsscheines
+(§ 29 Abs. 1 Z 1 Chemikaliengesetz,
+BGBl. Nr. 326/1987, § 2
+Giftverordnung 1989, BGBl. Nr. 212) .................. 30
+88. Ausstellung einer Giftbezugslizenz
+(§ 29 Abs. 1 Z 2 Chemikaliengesetz,
+§ 2 Giftverordnung 1989) ............................. 300
+89. (Anm.: aufgehoben durch BGBl. Nr. 740/1990)
+90. (Anm.: aufgehoben durch BGBl. Nr. 740/1990)
+91. (Anm.: aufgehoben durch BGBl. Nr. 740/1990)
 92. Zulassung einer pharmazeutischen Spezialität
 (§§ 1 und 7 Verordnung BGBl. Nr. 99/1947) ............ 250
 93. Zulassung von gesundheitsbezogenen Angaben
@@ -795,36 +780,10 @@ der Ansätze
 der Tarifpost 114
 
 ## Anl. 2/08
-<!-- {"label":"Anl. 2/08","id":"NOR12060876","since":"1983-03-01"} -->
+<!-- {"label":"Anl. 2/08","id":"NOR12062882","since":"1990-12-08","amended_by":"BGBl. Nr. 740/1990"} -->
 
 VIII. Veterinärwesen
-- 117. Ausstellung oder Verlängerung eines Tierpasses (§ 8 Tierseuchengesetz, RGBl. Nr. 177/1909):
-1. Ausstellung eines Einzeltierpasses bei
-a) Großvieh (Einhufer und Rinder)
-je Tier ........................................ 40
-b) Kälbern, Schafen, Ziegen und Schweinen,
-je Tier ........................................ 20
-c) Lämmern, Kitzen und Ferkeln, je Tier ........... 5
-2. Ausstellung eines Gesamttierpasses ............... die Sätze
-der Z 1
-für je drei
-Tiere
-3. Ausstellung eines Einzeltierpasses oder
-Gesamttierpasses für den Almauftrieb, den
-Auftrieb vom Haupt- zum Nebenbetrieb
-oder züchterische Veranstaltungen ................ die Sätze
-der Z 1
-für je zehn
-Tiere eines
-Tierbesitzers
-4. Ausstellung eines Einzeltierpasses oder
-Gesamttierpasses für den Marktauftrieb .......... die Hälfte
-der Sätze
-der Z 1 und 2
-5. Verlängerung von Tierpässen für den
-kleinen Grenzverkehr bei Arbeits- und
-Weidetieren, für jede Verlängerung inner-
-halb desselben Jahres je Tier ..................... 10
+117. (Anm.: aufgehoben durch BGBl. Nr. 740/1990)
 118. Genehmigung der Ausfolgung eines vom
 Wasenmeister oder von Organen einer Tier-
 körperverwertungsanstalt eingefangenen Hundes
@@ -950,7 +909,7 @@ des Wasserrechtes sowie Wechsel
 der Wasserberechtigung ......................... frei
 
 ## Anl. 2/10
-<!-- {"label":"Anl. 2/10","id":"NOR12060878","since":"1983-03-01"} -->
+<!-- {"label":"Anl. 2/10","id":"NOR12062883","since":"1990-12-08","amended_by":"BGBl. Nr. 740/1990"} -->
 
 X. Angelegenheiten des Gewerbes und der Industrie
 132. Feststellungsbescheid über das Vorliegen der
@@ -973,9 +932,9 @@ b) sonst ............................................. 500
 losen mit Inländern hinsichtlich der Ge-
 werbeausübung (§ 14 Abs. 2 GewO 1973) ................ 1 200
 135. Nachsichten
-a) Nachsicht vom vorgeschriebenen Be-
-fähigungsnachweis (§ 28 Abs. 1 bis 5
-GewO 1973) ........................................ 550
+a) Nachsicht vom vorgeschriebenen
+Befähigungsnachweis (§ 28 Abs. 1 bis 5
+und § 28a GewO 1973) .............................. 550
 b) Nachsicht von den Voraussetzungen für
 die Zulassung zur Meisterprüfung oder
 zu einer Prüfung im Sinne des § 22 Abs. 1
@@ -1038,9 +997,10 @@ c) der Verlegung des Betriebes eines konzessio-
 nierten Gewerbes in einer weiteren Betriebs-
 stätte in einen anderen Standort (§ 49 Abs. 3
 GewO 1973) ........................................ 400
-142. Erteilung der Auszeichnung, im geschäftlichen
-Verkehr das Staatswappen der Republik
-Österreich führen zu dürfen (§ 68 GewO 1973) ......... 4 500
+142. Erteilung der Auszeichnung, im
+geschäftlichen Verkehr das Wappen der
+Republik Österreich (Bundeswappen) führen
+zu dürfen (§ 68 GewO 1973) ........................... 4500
 143. Zulassung von Maßnahmen im Sinne des § 69
 Abs. 1 GewO 1973, die von den Bestimmungen
 einer Verordnung gemäß § 69 Abs. 1 GewO 1973
@@ -1054,40 +1014,50 @@ kehr gebracht oder im Inland ausgestellt
 werden, und ob Leben und Gesundheit der
 Benützer auf andere Weise hinreichend ge-
 sichert sind (§ 71 Abs. 4 GewO 1973) ................. 400
-145. Genehmigung einer gewerblichen Betriebs-
-anlage (§ 77 Abs. 1 GewO 1973)
-a) bei Verwendung von Motoren von mehr
-als 40 Kilowatt ................................... 4 500
-b) bei Verwendung von Motoren von 20 Kilowatt
-bis einschließlich 40 Kilowatt .................... 2 000
+145. Genehmigung einer gewerblichen
+Betriebsanlage (§§ 77 Abs. 1 und
+359b GewO 1973)
+a) bei Verwendung von Motoren von
+mehr als 50 Kilowatt .............................. 4500
+b) bei Verwendung von Motoren von
+20 Kilowatt bis einschließlich
+50 Kilowatt ....................................... 2000
 c) sonst ............................................. 400
-Maßgebend ist bei den Motoren die Gesamtzahl
-der Kilowatt, die zum Betrieb der Maschinen not-
-wendig sind. Umformaggregate sind nicht anzu-
-rechnen, wenn der umgeformte Strom zum Antrieb
+Maßgebend ist bei den Motoren die
+Gesamtzahl der Kilowatt, die zum
+Betrieb der Maschine notwendig sind.
+Umformaggregate sind nicht anzurechnen,
+wenn der umgeformte Strom zum Antrieb
 von Motoren verwendet wird.
-146. Erteilung der Betriebsbewilligung für eine ge-
-gewerbliche Betriebsanlage (§ 78 Abs. 2 und 3
-GewO 1973) ......................................... die Hälfte
-der Tarifpost 145
-147. Ausspruch der Zulässigkeit von Abweichungen
-von den im Betriebsanlagengenehmigungsbescheid
-vorgeschriebenen Auflagen (§ 78 Abs. 4 GewO 1973) .... 250
+146. Erteilung der Betriebsbewilligung für eine
+gewerbliche Betriebsanlage
+(§ 78 Abs. 2 und 3 GewO 1973) ..... die Hälfte der Tarifpost
+145 bzw. der Tarifpost
+149
+147. Ausspruch der Zulässigkeit von
+Abweichungen von dem dem
+Genehmigungsbescheid oder dem
+Betriebsbewilligungsbescheid
+entsprechenden Zustand
+(§ 78 Abs. 4 GewO 1973) ............................. 250
 148. Verlängerung der Frist zur Inbetriebnahme
 einer genehmigten gewerblichen Betriebsanlage
 (§ 80 Abs. 2 und 3 GewO 1973) ........................ 250
-149. Genehmigung der Änderung einer genehmigten ge-
-werblichen Betriebsanlage (§ 81 GewO 1973)
-a) bei Verwendung von Motoren von mehr als
-40 Kilowatt ....................................... 1 200
-b) bei Verwendung von Motoren von 20 Kilowatt
-bis einschließlich 40 Kilowatt .................... 600
+149. Genehmigung der Änderung einer genehmigten
+gewerblichen Betriebsanlage (§ 81 Abs. 1
+GewO 1973)
+a) bei Verwendung von Motoren von
+mehr als 50 Kilowatt .............................. 1200
+b) bei Verwendung von Motoren von
+20 Kilowatt bis einschließlich
+50 Kilowatt ....................................... 600
 c) sonst ............................................. 120
-Die Berechnung ist nach der Vorschrift des
-letzten Absatzes der Tarifpost 147 durchzu-
-führen, wobei die Zahl der Kilowatt der
-ganzen Betriebsanlage unter Berücksichtigung
-der Änderung zugrunde zu legen ist.
+Die Berechnung ist nach der Vorschrift
+des letzten Absatzes der Tarifpost 145
+durchzuführen, wobei die Zahl der Kilowatt
+der ganzen Betriebsanlage unter
+Berücksichtigung der Änderung zugrunde zu
+legen ist.
 150. Zulassung von Abweichungen von den Vorschriften
 der auf Grund des § 82 Abs. 1 GewO 1973 er-
 lassenen Verordnungen (§ 82 Abs. 3 GewO 1973) ........ 250
@@ -1173,9 +1143,8 @@ dRGBl. 1935 I S 1451, und in Verbindung mit
 der Verordnung dRGBl. 1939 I S 1950) ................. 400
 164. Bewilligung der Ankündigung eines Ausver-
 kaufes oder einer ausverkaufsähnlichen Ver-
-anstaltung (§ 2 der Verordnung BGBl.
-Nr. 508/1933 in der Fassung des Bundesge-
-setzes BGBl. Nr. 145/1947)
+anstaltung (§ 2 des Ausverkaufsgesetzes
+1985, BGBl. Nr. 51)
 a) gültig bis zu drei Monaten ........................ 400
 b) gültig für mehr als drei Monate
 oder im Falle der Verlängerung einer
@@ -1268,7 +1237,7 @@ bestimmter elektrotechnischer Sicherheitsvor-
 schriften (§ 10 Elektrotechnikgesetz) ................ 600
 
 ## Anl. 2/12
-<!-- {"label":"Anl. 2/12","id":"NOR12060880","since":"1983-03-01"} -->
+<!-- {"label":"Anl. 2/12","id":"NOR12062884","since":"1990-12-08","amended_by":"BGBl. Nr. 740/1990"} -->
 
 XII. Dampfkesselwesen
 185. Erteilung einer Ausnahmebewilligung von den
@@ -1298,32 +1267,54 @@ lastungsgesetz) ...................................... 300
 nahme von Werkstoffen, Prüfung von Schweißern
 und Beurteilung von Schweißbetrieben (Art. 48
 Punkte II und VIII Verwaltungsentlastungsgesetz) ..... 2 000
-189. Genehmigung der Errichtung und Inbetriebnahme
-von Dampfkesselanlagen (§ 4 Abs. 1 Dampfkessel-
-Emissionsgesetz, BGBl. Nr. 559/1980)
-a) mit einer Brennstoffwärmeleistung von über
-50 kW bis einschließlich 200 kW ................... 500
-b) mit einer Brennstoffwärmeleistung bis ein-
-schließlich 600 kW ................................ 800
-c) mit einer Brennstoffwärmeleistung bis ein-
-schließlich 2 MW .................................. 1 200
-d) mit einer Brennstoffwärmeleistung bis ein-
-schließlich 10 MW ................................. 2 000
-e) mit einer Brennstoffwärmeleistung von über
-10 MW ............................................. 3 000
-190. Bewilligung des Betriebes von Dampfkessel-
-anlagen (§ 4 Abs. 10 und 11 Dampfkessel-
-Emissionsgesetz)
-a) ohne Emissionsmessung gemäß § 8 Abs. 2 ............ 600
-b) mit Emissionsmessung gemäß § 8 Abs. 2 ............. 2 000
+189. Genehmigung der Errichtung
+und Inbetriebnahme von Dampfkesselanlagen
+(§ 4 Abs. 1 Luftreinhaltegesetz für
+Kesselanlagen, BGBl. Nr. 380/1988)
+a) mit einer Brennstoffwärmeleistung
+von über 50 kW bis einschließlich
+200 kW ............................................ 500
+b) mit einer Brennstoffwärmeleistung von
+über 200 kW bis einschließlich 600 kW ............. 800
+c) mit einer Brennstoffwärmeleistung von
+über 600 kW bis einschließlich 2 MW ............... 1200
+d) mit einer Brennstoffwärmeleistung von
+über 2 MW bis einschließlich 10 MW ................ 2000
+e) mit einer Brennstoffwärmeleistung von
+über 10 MW ........................................ 3000
+190. Bewilligung des Betriebes von
+Dampfkesselanlagen (§ 4 Abs. 10 und 11
+Luftreinhaltegesetz für Kesselanlagen)
+a) ohne Emissionsmessung gemäß
+§ 8 Abs. 2 ......................................... 600
+b) mit Emissionsmessung gemäß
+§ 8 Abs. 2 ......................................... 2000
 191. Genehmigung von Änderungen an einer bereits
 genehmigten Dampfkesselanlage (§ 5 Abs. 1
-Dampfkessel-Emissionsgesetz)
-a) mit einer Brennstoffwärmeleistung bis ein-
-schließlich 500 kW ................................ 200
-b) mit einer Brennstoffwärmeleistung bis ein-
-schließlich 2 MW .................................. 500
-c) mit einer Brennstoffwärmeleistung über 2 MW ....... 1 000
+Luftreinhaltegesetz für Kesselanlagen)
+a) mit einer Brennstoffwärmeleistung bis
+einschließlich 500 kW .............................. 200
+b) mit einer Brennstoffwärmeleistung bis
+einschließlich 2 MW ................................ 500
+c) mit einer Brennstoffwärmeleistung
+über 2 MW .......................................... 1000
+191a. Genehmigung von Sanierungsmaßnahmen
+(§ 12 Abs. 10 Luftreinhaltegesetz
+für Kesselanlagen) von Dampfkesselanlagen
+a) mit einer Brennstoffwärmeleistung
+bis einschließlich 600 kW ......................... 200
+b) mit einer Brennstoffwärmeleistung
+von über 600 kW bis einschließlich
+2 MW .............................................. 600
+c) mit einer Brennstoffwärmeleistung
+von über 2 MW bis einschließlich
+10 MW ............................................. 1500
+d) mit einer Brennstoffwärmeleistung
+über 10 MW ........................................ 4000
+191b. Verlängerung der Sanierungsfrist
+einer Dampfkesselanlage gemäß
+§ 12 Abs. 9 oder 12
+Luftreinhaltegesetz für Kesselanlagen ................ 2000
 
 ## Anl. 2/13
 <!-- {"label":"Anl. 2/13","id":"NOR12060881","since":"1983-03-01"} -->
@@ -1798,7 +1789,7 @@ Festsetzung wesentlich im Privat-
 interesse der Partei liegt ........................... 150
 
 ## Anl. 2/17
-<!-- {"label":"Anl. 2/17","id":"NOR12060885","since":"1983-03-01"} -->
+<!-- {"label":"Anl. 2/17","id":"NOR12062885","since":"1990-12-08","amended_by":"BGBl. Nr. 740/1990"} -->
 
 XVII. Kraftfahrwesen
 287. Erteilung der Bewilligung zum Anbringen
@@ -1842,8 +1833,8 @@ zeuge (§ 30 Abs. 1 KFG 1967) für die zweite und
 jede weitere Ausführung
 a) eines Kraftrades (§ 2 Z 4 KFG 1967) ............... 210
 b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder
-Gelenkkraftfahrzeuges (§ 2 Z 13 KFG
-1967) ............................................. 390
+Gelenkkraftfahrzeuges (§ 2 Z 13
+KFG 1967) ......................................... 390
 c) eines nicht unter lit. b fallenden Kraft-
 wagens (§ 2 Z 3 KFG 1967), eines Sattelzug-
 fahrzeuges (§ 2 Z 11 KFG 1967) oder eines
@@ -1957,97 +1948,279 @@ KFG 1967) oder eines Sattelanhängers
 g) eines nicht unter lit. e oder f
 fallenden Anhängers (§ 2 Z 2 KFG
 1967) ............................................. 160
-295. Erteilung der Genehmigung oder Ausnahme-
-genehmigung einer Type von Teilen oder
-Ausrüstungsgegenständen von Kraftfahr-
-zeugen oder Anhängern oder von Sturz-
-helmen für Kraftfahrer (§ 35 Abs. 1 KFG
-1967) sowie Erteilung der Genehmigung
-einer Type von Teilen oder Ausrüstungs-
-gegenständen, die nicht zur Feilbietung
-oder Verwendung im Inland bestimmt sind
-und die den Vorschriften des KFG 1967
-oder der auf Grund dieses Bundesgesetzes
+294a. Erteilung der Genehmigung von nicht
+wesentliche technische Merkmale
+betreffenden Änderungen einer Type
+von Fahrzeugen oder Fahrgestellen,
+die den Vorschriften des KFG 1967
+oder der aufgrund dieses Bundesgesetzes
 erlassenen Verordnungen nicht entsprechen
-und für Österreich auf Grund internationaler
-Vereinbarungen die Verpflichtung zur Ge-
-nehmigung besteht (§ 35 Abs. 6 KFG 1967),
-sowie Anerkennung einer ausländischen Ge-
-nehmigung oder Kennzeichnung einer Type von
-Teilen oder Ausrüstungsgegenständen oder von
-Sturzhelmen für Kraftfahrer (§ 35 Abs. 4
-KFG 1967), und zwar
-a) eines Sicherheitsgurtes (§ 4 Abs. 5
-KFG 1967) ......................................... 400
-b) eines Sturzhelmes (§ 5 Abs. 1 zweiter
-Satz KFG 1967) .................................... 600
+- Ausnahmegenehmigung (§ 34 Abs. 1 KFG 1967)
+-, sowie einer Type von Fahrzeugen oder
+Fahrgestellen, die den Vorschriften dieses
+Bundesgesetzes oder dieser Verordnungen nicht
+entsprechen, die jedoch den Bestimmungen
+internationaler Vereinbarungen entsprechen,
+die für Österreich gelten (§ 28 Abs. 7
+KFG 1967),
+und zwar
+a) eines Kraftrades
+(§ 2 Z 4 KFG 1967) ............................... 280
+b) eines Omnibusses (§ 2 Z 7 KFG 1967)
+oder Gelenkkraftfahrzeuges (§ 2 Z 13
+KFG 1967) ........................................ 450
+c) eines nicht unter lit. b fallenden
+Kraftwagens (§ 2 Z 3 KFG 1967),
+eines Sattelzugfahrzeuges
+(§ 2 Z 11 KFG 1967) oder
+eines Spezialkraftwagens
+(§ 2 Z 22a KFG 1967) ............................. 400
+d) eines Sonderkraftfahrzeuges
+(§ 2 Z 23 KFG 1967) .............................. 450
+e) eines Sonderanhängers
+(§ 2 Z 27 KFG 1967) .............................. 210
+f) eines Omnibusanhängers (§ 2 Z 25a
+KFG 1967) oder eines Sattelanhängers
+(§ 2 Z 12 KFG 1967) .............................. 240
+g) eines nicht unter lit. e oder f
+fallenden Anhängers
+(§ 2 Z 2 KFG 1967) ............................... 160
+294b. Erteilung der Genehmigung von nicht
+wesentliche technische Merkmale betreffenden
+Änderungen einer Type von Fahrzeugen oder
+Fahrgestellen, die den Vorschriften des
+KFG 1967 oder der aufgrund dieses Bundesgesetzes
+erlassenen Verordnungen nicht entsprechen
+- Ausnahmegenehmigung (§ 34 Abs. 1 KFG 1967) -,
+sowie einer Type von Fahrzeugen oder
+Fahrgestellen, die den Vorschriften dieses
+Bundesgesetzes oder dieser Verordnungen nicht
+entsprechen, die jedoch den Bestimmungen
+internationaler Vereinbarungen entsprechen, die
+für Österreich gelten (§ 28 Abs. 7 KFG 1967),
+mit mehreren Ausführungsformen für die zweite
+und jede weitere Ausführungsform, und zwar
+a) eines Kraftrades (§ 2 Z 4 KFG 1967) .............. 30
+b) eines Omnibusses (§ 2 Z 7 KFG 1967)
+oder Gelenkkraftfahrzeuges (§ 2 Z 13
+KFG 1967) ........................................ 45
+c) eines nicht unter lit. b fallenden
+Kraftwagens (§ 2 Z 3 KFG 1967), eines
+Sattelzugfahrzeuges (§ 2 Z 11 KFG 1967)
+oder eines Spezialkraftwagens
+(§ 2 Z 22a KFG 1967) ............................. 40
+d) eines Sonderkraftfahrzeuges
+(§ 2 Z 23 KFG 1967) .............................. 45
+e) eines Sonderanhängers
+(§ 2 Z 27 KFG 1967) .............................. 20
+f) eines Omnibusanhängers
+(§ 2 Z 25a KFG 1967) oder eines
+Sattelanhängers (§ 2 Z 12 KFG 1967) .............. 25
+g) eines nicht unter lit. e oder f
+fallenden Anhängers
+(§ 2 Z 2 KFG 1967) ............................... 15
+295. Erteilung der Genehmigung oder
+Ausnahmegenehmigung einer Type von Teilen
+oder Ausrüstungsgegenständen von Kraftfahrzeugen
+oder Anhängern oder von Sturzhelmen für Kraftfahrer
+(§ 35 Abs. 1 KFG 1967) sowie Erteilung der
+Genehmigung einer Type von Teilen oder
+Ausrüstungsgegenständen, die nicht zur
+Feilbietung oder Verwendung im Inland
+bestimmt sind und die den Vorschriften
+des KFG 1967 oder der aufgrund dieses
+Bundesgesetzes erlassenen Verordnungen
+nicht entsprechen und für Österreich aufgrund
+internationaler Vereinbarungen die Verpflichtung
+zur Genehmigung besteht (§ 35 Abs. 6 KFG 1967),
+sowie Anerkennung einer ausländischen
+Genehmigung oder Kennzeichnung einer Type
+von Teilen oder Ausrüstungsgegenständen oder
+von Sturzhelmen für Kraftfahrer
+(§ 35 Abs. 4 KFG 1967), und zwar
+a) eines Sicherheitsgurtes
+(§ 4 Abs. 5 KFG 1967) ............................. 400
+b) eines Sturzhelmes
+(§ 5 Abs. 1 zweiter Satz KFG 1967) ................ 600
 c) eines Reifens (§ 7 Abs. 1 KFG 1967) ............... 900
 d) eines Stoffes gemäß § 10 Abs. 1 oder
 2 KFG 1967 ........................................ 600
-e) von Sicherheitsglas (§ 10 Abs. 1 und
-2 KFG 1967) ....................................... 900
+e) von Sicherheitsglas
+(§ 10 Abs. 1 und 2 KFG 1967) ...................... 900
 f) eines Scheinwerfers für Fernlicht oder
 für Abblendlicht (§ 14 Abs. 1 KFG 1967) ........... 900
-g) eines Scheinwerfers für Fernlicht und
-Abblendlicht (§ 14 Abs. 1 KFG 1967) ............... 1 200
-h) einer Leuchte für eine Lichtart, auch
-wenn sie mit einem Scheinwerfer ver-
-einigt ist ........................................ 600
-i) einer Leuchte für mehrere Lichtarten,
-auch wenn die Leuchte mit einem Schein-
-werfer vereinigt ist, je Lichtart ................. 400
-j) eines Rückstrahlers (§ 14 Abs. 5, § 16
-Abs. 1 und 2 und § 104 Abs. 5 lit. b KFG
-1967) ............................................. 400
-k) eines Rückstrahlers, der mit einer Leuchte
-eine gemeinsame Lichtaus- und Lichtein-
-trittsfläche hat (§ 14 Abs. 8 letzter Satz
-KFG 1967) ......................................... 200
-l) eines Blinkgebers für einen Fahrtrichtungs-
-anzeiger mit einer Einrichtung, durch die
-der Lenker von seinem Platz aus erkennen
-kann, daß die Blinkleuchten wirksam sind
+g) einer Leuchte für eine Lichtart, auch
+wenn sie mit einem Scheinwerfer
+vereinigt ist ..................................... 600
+h) einer Leuchte für mehrere Lichtarten,
+auch wenn die Leuchte mit einem
+Scheinwerfer vereinigt ist, je Lichtart ........... 400
+i) eines Rückstrahlers (§ 14 Abs. 5,
+§ 16 Abs. 1 und 2 und § 104 Abs. 5
+lit. b KFG 1967) .................................. 400
+j) eines Rückstrahlers, der mit einer
+Leuchte eine gemeinsame Lichtaus- und
+Lichteintrittsfläche hat (§ 14 Abs. 8
+letzter Satz KFG 1967) ............................ 200
+k) eines Blinkgebers für einen
+Fahrtrichtungsanzeiger mit einer
+Einrichtung, durch die der Lenker von
+seinem Platz aus erkennen kann, daß
+die Blinkleuchten wirksam sind
 (§ 19 Abs. 1 KFG 1967) ............................ 900
-m) einer Vorrichtung zum Abgeben von akus-
-tischen Warnzeichen mit einem Schallerzeuger
-(§ 22 Abs. 1 KFG 1967) ............................ 600
-n) einer Vorrichtung zum Abgeben von akustischen
-Warnzeichen mit mehreren Schallerzeugern
-(§ 22 Abs. 1 KFG 1967) je Schallerzeuger .......... 400
-o) eines Blinkgebers für eine Alarmblinkanlage
-mit einer Einrichtung, durch die der Lenker
-von seinem Platz aus erkennen kann, daß die
-Alarmblinkanlage eingeschaltet ist (§ 22
-Abs. 2 KFG 1967) .................................. 550
-p) einer Vorrichtung zum Abgeben von Warnzeichen
-mit aufeinanderfolgenden, verschieden hohen
-Tönen (§ 22 Abs. 5 oder 6 KFG 1967) ............... 900
-q) eines Rückblickspiegels (§ 23 Abs. 1 KFG 1967) .... 400
-r) einer Heizvorrichtung (§ 25 Abs. 1 KFG 1967) ...... 600
-s) eines Sitzes für Zugmaschinen oder Motor-
-karren (§§ 90 Abs. 4 und 91 Abs. 2 KFG 1967) ...... 900
-t) einer Schutzvorrichtung für Zugmaschinen
-oder Motorkarren (§§ 90 Abs. 4 und 91 Abs. 2
+l) einer Vorrichtung zum Abgeben von
+akustischen Warnzeichen mit einem
+Schallerzeuger (§ 22 Abs. 1 KFG 1967) ............. 600
+m) einer Vorrichtung zum Abgeben von
+akustischen Warnzeichen mit mehreren
+Schallerzeugern (§ 22 Abs. 1 KFG 1967)
+je Schallerzeuger ................................. 400
+n) eines Blinkgebers für eine
+Alarmblinkanlage mit einer Einrichtung,
+durch die der Lenker von seinem Platz aus
+erkennen kann, daß die Alarmblinkanlage
+eingeschaltet ist (§ 22 Abs. 2
+KFG 1967) ......................................... 550
+o) einer Vorrichtung zum Abgeben von
+Warnzeichen mit aufeinanderfolgenden,
+verschieden hohen Tönen
+(§ 22 Abs. 5 oder 6 KFG 1967) ..................... 900
+p) eines Rückblickspiegels
+(§ 23 Abs. 1 KFG 1967) ............................ 400
+q) einer Heizvorrichtung
+(§ 25 Abs. 1 KFG 1967) ............................ 600
+r) eines Sitzes für Zugmaschinen oder
+Motorkarren (§§ 90 Abs. 4 und 91 Abs. 2
 KFG 1967) ......................................... 900
-u) eines zusätzlichen Aufbaues, zusätzlichen
-Sitzes oder einer zusätzlichen Vorrichtung
-zur Beförderung von Gütern (§ 35 Abs. 3
-KFG 1967) ......................................... 1 500
-v) eines sonstigen Teiles oder Ausrüstungs-
-gegenstandes ...................................... 900
-w) einer Warnvorrichtung gemäß § 5 Abs. 1
-zweiter Satz KFG 1967 ............................. 1 500
-296. Erteilung der Genehmigung einer Type eines
-Kraftfahrzeuges hinsichtlich der Regelung
-Nr. 15 zum Übereinkommen über die Annahme
-einheitlicher Bedingungen für die Ge-
-nehmigung der Ausrüstungsgegenstände
-und Teile von Kraftfahrzeugen und die
+s) einer Schutzvorrichtung für Zugmaschinen
+oder Motorkarren (§§ 90 Abs. 4 und 91
+Abs. 2 KFG 1967) .................................. 900
+t) eines zusätzlichen Aufbaues,
+zusätzlichen Sitzes oder einer
+zusätzlichen Vorrichtung zur Beförderung
+von Gütern (§ 35 Abs. 3 KFG 1967) ................. 1500
+u) eines sonstigen Teiles oder
+Ausrüstungsgegenstandes ........................... 900
+v) eines Motors von Fahrzeugen gemäß
+§ 1d Abs. 1 Z 3 KDV hinsichtlich der
+Auspuffgase ....................................... 2000
+w) von Kraftstoffanlagen von Fahrzeugen
+gemäß § 1d Abs. 1 Z 3 KDV hinsichtlich
+der Einhaltung der Bestimmungen des
+§ 8a Abs. 1 KDV ................................... 800
+295a. Erteilung der Genehmigung von Änderungen
+einer genehmigten Type von Teilen oder
+Ausrüstungsgegenständen von Kraftfahrzeugen
+oder Anhängern oder von Sturzhelmen für
+Kraftfahrer (§ 35 Abs. 1 KFG 1967) sowie
+Erteilung der Genehmigung einer Type von
+Teilen oder Ausrüstungsgegenständen, die
+nicht zur Feilbietung oder Verwendung im
+Inland bestimmt sind und die den
+Vorschriften des KFG 1967 oder der
+aufgrund dieses Bundesgesetzes erlassenen
+Verordnungen nicht entsprechen und für
+Österreich aufgrund internationaler
+Vereinbarungen die Verpflichtung zur
+Genehmigung besteht (§ 35 Abs. 6 KFG 1967),
+sowie Anerkennung einer ausländischen
+Genehmigung oder Kennzeichnung einer Type
+von Teilen oder Ausrüstungsgegenständen
+oder von Sturzhelmen für Kraftfahrer
+(§ 35 Abs. 4 KFG 1967), und zwar
+a) eines Sicherheitsgurtes
+(§ 4 Abs. 5 KFG 1967) ............................ 40
+b) eines Sturzhelmes (§ 5 Abs. 1 zweiter
+Satz KFG 1967) ................................... 60
+c) eines Reifens (§ 7 Abs. 1 KFG 1967) .............. 90
+d) eines Stoffes gemäß § 10 Abs. 1
+oder 2 KFG 1967 .................................. 60
+e) von Sicherheitsglas
+(§ 10 Abs. 1 und 2 KFG 1967) ..................... 90
+f) eines Scheinwerfers für Fernlicht
+oder für Abblendlicht
+(§ 14 Abs. 1 KFG 1967) ........................... 90
+g) einer Leuchte für eine Lichtart,
+auch wenn sie mit einem Scheinwerfer
+vereinigt ist .................................... 60
+h) einer Leuchte für mehrere Lichtarten,
+auch wenn die Leuchte mit einem
+Scheinwerfer vereinigt ist,
+je Lichtart ...................................... 40
+i) eines Rückstrahlers (§ 14 Abs. 5,
+§ 16 Abs. 1 und 2 und § 104 Abs. 5
+lit. b KFG 1967) ................................. 40
+j) eines Rückstrahlers, der mit einer
+Leuchte eine gemeinsame Lichtaus- und
+Lichteintrittsfläche hat (§ 14 Abs. 8
+letzter Satz KFG 1967) ........................... 20
+k) eines Blinkgebers für einen
+Fahrtrichtungsanzeiger mit einer
+Einrichtung, durch die der Lenker
+von seinem Platz aus erkennen kann,
+daß die Blinkleuchten wirksam sind
+(§ 19 Abs. 1 KFG 1967) .......................... 90
+l) einer Vorrichtung zum Abgeben von
+akustischen Warnzeichen mit einem
+Schallerzeuger (§ 22 Abs. 1
+KFG 1967) ........................................ 60
+m) einer Vorrichtung zum Abgeben von
+akustischen Warnzeichen mit mehreren
+Schallerzeugern (§ 22 Abs. 1 KFG 1967)
+je Schallerzeuger ................................ 40
+n) eines Blinkgebers für eine
+Alarmblinkanlage mit einer Einrichtung,
+durch die der Lenker von seinem Platz aus
+erkennen kann, daß die Alarmblinkanlage
+eingeschaltet ist (§ 22 Abs. 2
+KFG 1967) ........................................ 50
+o) einer Vorrichtung zum Abgeben von
+Warnzeichen mit aufeinanderfolgenden,
+verschieden hohen Tönen (§ 22 Abs. 5
+oder 6 KFG 1967) ................................. 90
+p) eines Rückblickspiegels
+(§ 23 Abs. 1 KFG 1967) ........................... 40
+q) einer Heizvorrichtung (§ 25 Abs. 1
+KFG 1967) ........................................ 60
+r) eines Sitzes für Zugmaschinen oder
+Motorkarren (§§ 90 Abs. 4 und 91
+Abs. 2 KFG 1967) ................................. 90
+s) einer Schutzvorrichtung für Zugmaschinen
+oder Motorkarren (§§ 90 Abs. 4 und 91
+Abs. 2 KFG 1967) ................................. 90
+t) eines zusätzlichen Aufbaues,
+zusätzlichen Sitzes oder einer
+zusätzlichen Vorrichtung zur
+Beförderung von Gütern (§ 35 Abs. 3
+KFG 1967) ........................................ 150
+u) eines sonstigen Teiles oder
+Ausrüstungsgegenstandes .......................... 90
+v) eines Motors von Fahrzeugen gemäß
+§ 1d Abs. 1 Z 3 KDV hinsichtlich
+der Auspuffgase .................................. 200
+w) von Kraftstoffanlagen von Fahrzeugen
+gemäß § 1d Abs. 1 Z
+3 KDV hinsichtlich
+der Einhaltung der Bestimmungen des
+§ 8a Abs. 1 KDV ................................... 80
+296. Erteilung der Genehmigung einer Type von
+Teilen oder Ausrüstungsgegenständen von
+Kraftfahrzeugen oder Anhänger oder Sturzhelmen
+für Kraftfahrer (§ 35 Abs. 1 KFG 1967) auf
+der Grundlage einer Regelung zum Übereinkommen
+über die Annahme einheitlicher Bedingungen
+für die Genehmigung von Ausrüstungsgegenständen
+und Teilen von Kraftfahrzeugen und die
 gegenseitige Anerkennung der Genehmigung
-(BGBl. Nr. 177/1971) ................................. 1 500
+(BGBl. Nr. 177/1971) ................................. 1500
 297. Erteilung der Genehmigung einer Änderung
-einer Type eines Kraftfahrzeuges hin-
-sichtlich der Regelung Nr. 15 ........................ 800
+einer Type auf der Grundlage einer Regelung
+zum Übereinkommen über die Annahme
+einheitlicher Bedingungen für die Genehmigung
+von Ausrüstungsgegenständen und Teilen von
+Kraftfahrzeugen und die gegenseitige
+Anerkennung der Genehmigung
+(BGBl. Nr. 177/1971) ................................. 800
 298. Erteilung der Genehmigung eines einzelnen
 Kraftfahrzeuges oder Anhängers oder eines
 Fahrgestelles solcher Fahrzeuge (§ 31
@@ -2143,7 +2316,7 @@ b) für mehrmalige Fahrten auf bestimmten
 Straßenzügen ...................................... 600
 303. Eingeschränkte Zulassung eines Fahrzeuges,
 das in den örtlichen Wirkungsbereichen von
-mehr als zwei Landeshauptmännern ver-
+zwei oder mehreren Landeshauptmännern ver-
 wendet werden soll (§ 40 Abs. 4 KFG 1967)
 a) für eine einmalige Fahrt auf bestimmten
 Straßenzügen einschließlich einer all-
@@ -2169,7 +2342,7 @@ b) für mehrmalige Fahrten auf be-
 stimmten Straßenzügen ......................... 600
 II. wenn jedoch die Probefahrten in
 den örtlichen Wirkungsbereichen
-von mehr als zwei Landeshauptmännern
+von zwei oder mehreren Landeshauptmännern
 durchgeführt werden sollen
 a) für eine einmalige Fahrt auf
 bestimmten Straßenzügen ein-
@@ -2189,7 +2362,7 @@ grenzen überschreiten (§ 46 Abs. 3 KFG 1967)
 I. für eine Überstellungsfahrt ...................... 400
 II. wenn jedoch die Überstellungsfahrt
 in den örtlichen Wirkungsbereichen von
-mehr als zwei Landeshauptmännern
+zwei oder mehreren Landeshauptmännern
 durchgeführt werden soll ......................... 700
 308. Bekanntgabe des Namens und der Anschrift
 des Zulassungsbesitzers oder des Be-
@@ -2220,12 +2393,13 @@ der Kennzeichentafeln (§ 52 Abs. 1 KFG 1967) ......... 180
 316. Wiederausfolgung des hinterlegten Zu-
 lassungsscheines und der hinterlegten
 Kennzeichentafeln (§ 52 Abs. 2 KFG 1967) ............. 90
-317. 1. Ermächtigung von Vereinen oder zur
-Reparatur von Kraftfahrzeugen be-
-rechtigen Gewerbetreibenden zur Ab-
-gabe von Gutachten für wieder-
-kehrende und besondere Überprüfungen
-(§ 57 Abs. 4 KFG 1967) ............................ 600
+317. 1. Ermächtigung von Vereinen oder zur Reparatur
+von Kraftfahrzeugen berechtigten
+Gewerbetreibenden zur Prüfung von
+Fahrtschreiberanlagen (§ 24 Abs. 5 KFG 1967)
+oder zur Abgabe von Gutachten für
+wiederkehrende und besondere Überprüfungen
+(§ 57 Abs. 4 KFG 1967) ............................... 600
 2. Erweiterung einer gemäß Z 1 erteilten
 Ermächtigung auf eine oder mehrere
 Gruppe(n) von Kraftfahrzeugen ..................... 300
@@ -2336,7 +2510,7 @@ allfälligen Rückfahrt ......................... 300
 b) für mehrmalige Fahrten auf bestimmten
 Straßenzügen .................................. 600
 II. wenn jedoch die Fahrzeuge in den örtlichen
-Wirkungsbereichen von mehr als zwei
+Wirkungsbereichen von zwei oder mehreren
 Landeshauptmännern verwendet werden sollen
 a) für eine einmalige Fahrt auf bestimmten
 Straßenzügen einschließlich einer all-
@@ -2359,7 +2533,7 @@ allfälligen Rückfahrt ......................... 200
 b) für mehrmalige Fahrten auf bestimmten
 Straßenzügen .................................. 400
 II. wenn jedoch die Fahrten in den örtlichen
-Wirkungsbereichen von mehr als zwei
+Wirkungsbereichen von zwei oder mehreren
 Landeshauptmännern durchgeführt werden
 sollen
 a) für eine einmalige Fahrt auf bestimmten
@@ -2379,7 +2553,7 @@ fälligen Rückfahrt ............................ 200
 b) für mehrmalige Fahrten auf bestimmten
 Straßenzügen .................................. 400
 II. wenn jedoch die Fahrzeuge in den örtlichen
-Wirkungsbereichen von mehr als zwei
+Wirkungsbereichen von zwei oder mehreren
 Landeshauptmännern verwendet werden sollen
 a) für eine einmalige Fahrt auf bestimmten
 Straßenzügen einschließlich einer all-
@@ -2419,7 +2593,7 @@ fälligen Rückfahrt ............................ 200
 b) für mehrmalige Fahrten auf bestimmten
 Straßenzügen .................................. 400
 II. wenn jedoch die Fahrten in den örtlichen
-Wirkungsbereichen von mehr als zwei
+Wirkungsbereichen von zwei oder mehreren
 Landeshauptmännern durchgeführt werden sollen
 a) für eine einmalige Fahrt auf bestimmten
 Straßenzügen einschließlich einer all-
@@ -2451,7 +2625,7 @@ fälligen Rückfahrt ............................ 200
 b) für mehrmalige Fahrten auf bestimmten
 Straßenzügen .................................. 400
 II. wenn jedoch die Fahrzeuge in den örtlichen
-Wirkungsbereichen von mehr als zwei Landes-
+Wirkungsbereichen von zwei oder mehreren Landes-
 hauptmännern verwendet werden sollen
 a) für eine einmalige Fahrt auf bestimmten
 Straßenzügen einschließlich einer all-
@@ -2473,7 +2647,7 @@ fälligen Rückfahrt ............................ 200
 b) für mehrmalige Fahrten auf bestimmten
 Straßenzügen ................................. 400
 II. wenn jedoch die Fahrzeuge in den örtlichen
-Wirkungsbereichen von mehr als zwei
+Wirkungsbereichen von zwei oder mehreren
 Landeshauptmännern verwendet werden
 sollen
 a) für eine einmalige Fahrt auf bestimmten
@@ -2578,14 +2752,14 @@ die Lenkerprüfung (§ 126 Abs. 4
 KFG 1967) ............................................ 120
 359. Erteilung der Bewilligung, ein Kraft-
 fahrzeug oder einen Anhänger, die vor
-dem Inkrafttreten des KFG 1967 zum Ver-
-kehr zugelassen worden sind und
-die zwar den bisherigen Vorschriften,
+dem Inkrafttreten des KFG 1967 zum
+Verkehr zugelassen worden sind
+und die zwar den bisherigen Vorschriften,
 aber nicht den Bestimmungen des KFG 1967
 und den auf Grund dieses Bundesgesetzes
-erlassenen Verordnungen entsprechen,
-sowie Fahrzeuge, die kraftfahrrechtlichen
-Vorschriften, die nach ihrer erstmaligen
+erlassenen Verordnungen entsprechen, sowie
+Fahrzeuge, die kraftfahrrechtlichen Vor-
+schriften, die nach ihrer erstmaligen
 Zulassung in Kraft treten, nicht
 entsprechen, weiterhin in ihrem bis-
 herigen Zustand auf Straßen mit
@@ -2603,7 +2777,7 @@ ordnung festgesetzt ist (§ 63 Abs. 2
 KDV 1967) ............................................ 300
 362. Erteilung der Genehmigung des Bauart-
 musters einer Verpackung (Versandstück-
-muster) (§ 5 Abs. 1 GGSt., BGBl. Nr. 209/1979) ....... 750
+muster) (§ 5 Abs. 1 GGSt., BGBl. Nr. 209/1979) ........ 750
 363. Erteilung der Genehmigung des Bauart-
 musters einer Verpackung (Versandstück-
 muster) durch Gültigkeitserklärung aus-
@@ -2614,8 +2788,9 @@ Verpackung (§ 5 Abs. 9 GGSt.) ........................ 400
 Verpackung durch Gültigkeitserklärung
 ausländischer Zeugnisse (§ 5 Abs. 9
 GGSt.) ............................................... 250
-366. Erteilung der Ausnahmegenehmigung einer Verpackung
-oder eines Versandstückes (§ 6 GGSt.) ................ 800
+366. Erteilung der Ausnahmegenehmigung einer
+Verpackung oder eines
+Versandstückes (§ 6 GGSt.) ........................... 800
 367. Erteilung der Genehmigung des Bauart-
 musters eines Containers (§ 9 GGSt.) ................. 750
 368. Erteilung der Genehmigung des Bauart-
@@ -2984,7 +3159,7 @@ oder von auf Grund des Berggesetzes 1975
 erlassenen Verordnungen .............................. 1 000
 
 ## Anl. 2/20
-<!-- {"label":"Anl. 2/20","id":"NOR12060888","since":"1983-03-01"} -->
+<!-- {"label":"Anl. 2/20","id":"NOR12062886","since":"1990-12-08","amended_by":"BGBl. Nr. 740/1990"} -->
 
 XX. Verschiedenes
 435. Entscheidung im Verfahren nach § 30 Abs. 2
@@ -2996,10 +3171,7 @@ Nr. 97/1952) ......................................... 600
 437. Anbringung eines Pfandzeichens oder
 eines Tilgungszeichens nach den §§ 1
 und 5 Mastkreditgesetz, BGBl. Nr. 210/1932 ........... 20
-438. Erteilung einer Bewilligung zur
-Verwendung des österreichischen Wein-
-gütesiegels (§ 19a Weingesetz 1961,
-BGBl. Nr. 187) ....................................... 500
+438. (Anm.: aufgehoben durch BGBl. Nr. 740/1990)
 439. Erteilung einer Genehmigung zur Er-
 zeugung oder Inverkehrsetzung eines
 Pflanzenschutzmittels (§ 13 Pflanzen-
@@ -3049,16 +3221,16 @@ von den Beschränkungen der Austausch-
 möglichkeiten der zu lagernden Pflicht-
 notstandsreserven an Erdöl und Erdöl-
 produkten (§ 8 Abs. 2 des Erdöl-Bevor-
-ratungs- und Meldegesetzes, BGBl.
-Nr. 318/1976) ........................................ 300
+ratungs- und Meldegesetzes 1982,
+BGBl. Nr. 546)........................................ 300
 444. Erteilung der Genehmigung zur Haltung
 von Reserven an anderen Energieträgern
 anstelle von Pflichtnotstandsreserven
 an Erdöl und Erdölprodukten (§ 8 Abs. 3
-des Erdöl-Bevorratungs- und Meldegesetzes) ........... 300
+des Erdöl-Bevorratungs- und Meldegesetzes 1982)....... 300
 445. Erteilung der Genehmigung auf Verminderung
 des Prozentsatzes der Vorräte an Erdöl und
 Erdölprodukten, die aus technischen
 Gründen auch im ernstesten Notfall nicht
-verfügbar sind (§ 9 Abs. 2 des Erdöl-
-Bevorratungs- und Meldegesetzes) ..................... 300
+verfügbar sind (§ 8 Abs. 2 des Erdöl-
+Bevorratungs- und Meldegesetzes 1982)................. 300
