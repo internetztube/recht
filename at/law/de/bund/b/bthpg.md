@@ -110,6 +110,13 @@ in dem im § 7 Abs. 3 oder 4 genannten Ausmaß zur Verfügung stand oder
 
 § 2d. Versetzungen in den Ruhestand haben so zu erfolgen, daß sie mit Ablauf eines Monatsletzten wirksam werden.
 
+## § 2f
+<!-- {"label":"§ 2f","id":"NOR40058655","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Vorzeitige Versetzung in den dauernden Ruhestand auf Antrag**
+§ 2f. (1) Der Bundestheaterbedienstete ist auf seinen schriftlichen Antrag frühestens mit Ablauf des Monats, in dem er sein 62. Lebensjahr vollendet, in den dauernden Ruhestand zu versetzen, sofern er zum Zeitpunkt der Wirksamkeit der Versetzung in den Ruhestand eine anrechenbare Dienstzeit nach § 7 von 450 Monaten aufweist.
+(2) § 2b Abs. 1 zweiter und dritter Satz ist anzuwenden.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40020523","since":"2000-10-01","amended_by":"BGBl. I Nr. 86/2001"} -->
 
@@ -134,7 +141,7 @@ in dem im § 7 Abs. 3 oder 4 genannten Ausmaß zur Verfügung stand oder
 § 5. Der Ruhegenuß wird auf der Grundlage der Ruhegenußberechnungsgrundlage, der Ruhegenußbemessungsgrundlage und der für die Bemessung des Ruhegenusses anrechenbaren Gesamtdienstzeit ermittelt.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40043467","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 5a","id":"NOR40103906","since":"2005-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
 
 Ruhegenußberechnungsgrundlage
 § 5a. (1) Die Ruhegenußberechnungsgrundlage ist wie folgt zu ermitteln:
@@ -150,7 +157,7 @@ Ruhegenußberechnungsgrundlage
 - 3. Der Quotient ist die Beitragsgrundlage.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40069217","since":"2003-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 5b","id":"NOR40069218","since":"2005-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 **Ruhegenußbemessungsgrundlage**
 § 5b. (1) Die volle Ruhegenußbemessungsgrundlage beträgt 80% der Ruhegenußberechnungsgrundlage.
@@ -230,18 +237,55 @@ der Nebengebührenzulage zum Ruhegenuß.
 § 9. Die für Bundesbeamte jeweils geltenden bundesgesetzlichen Vorschriften über den Todesfallbeitrag, den Bestattungskostenbeitrag und den Pflegekostenbeitrag sind sinngemäß anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40031416","since":"2003-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 10","id":"NOR40058660","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Pensionsbeitrag**
 § 10. (1) Bundestheaterbedienstete des Dienststandes, auf die dieses Bundesgesetz anzuwenden ist, haben von ihren Dienstbezügen, von den Sonderzahlungen und vom Nebengebührendurchschnittssatz Pensionsbeiträge im Ausmaß der nachstehenden Prozentsätze zu entrichten.
 (2) Der Pensionsbeitrag beträgt für
 - 1. Ballettmitglieder und Solosänger 15,69%,
 - 2. die sonstigen Bundestheaterbediensteten 12,55%
-des Dienstbezuges, der Sonderzahlungen und – sofern § 6a anzuwenden ist – des Nebengebührendurchschnittssatzes. Der der Bemessung des Pensionsbeitrages zugrunde zu legende Dienstbezug darf 5 096,3 € nicht berschreiten. Der Betrag von 5 096,3 € ändert sich erstmals zum 1. Jänner 2003 jeweils um den gleichen Hundertsatz, um den das Gehalt eines Beamten der Allgemeinen Verwaltung der Dienstklasse VIII, Gehaltsstufe 7, zuzüglich allfälliger Teuerungszulagen geändert wird.
+des Dienstbezuges, der Sonderzahlungen und – sofern § 6a anzuwenden ist – des Nebengebührendurchschnittssatzes. Der der Bemessung des Pensionsbeitrages zugrunde zu legende Dienstbezug darf 5 096,3 € nicht überschreiten. Der Betrag von 5 096,3 € ändert sich erstmals zum 1. Jänner 2003 jeweils um den gleichen Hundertsatz, um den das Gehalt eines Beamten der Allgemeinen Verwaltung der Dienstklasse VIII, Gehaltsstufe 7, zuzüglich allfälliger Teuerungszulagen geändert wird.
+(2a) Der Pensionsbeitrag beträgt für Bundestheaterbedienstete der in den folgenden Tabellen angeführten Geburtsjahrgänge abweichend von Abs. 2 und von § 18c Abs. 4 bis 7 den sich aus den folgenden Tabellen ergebenden Prozentsatz der Bemessungsgrundlage:
+| anstelle des für sie im Jahr 2004 maßgeblichen Beitragssatzes von 12,55% für Bezugsteile | anstelle des für sie im Jahr 2004 maßgeblichen Beitragssatzes von 11,05% für Bezugsteile | anstelle des für sie im Jahr 2004 maßgeblichen Beitragssatzes von 15,69% für Bezugsteile | anstelle des für sie im Jahr 2004 maßgeblichen Beitragssatzes von 13,82% für Bezugsteile |
+| Der Beitrags-satz beträgt für Bundes-theaterbe-dienstete der Geburts-jahrgänge | bis zur monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | über der monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | bis zur monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | über der monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | bis zur monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | über der monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | bis zur monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG | über der monatli-chen Höchst-beitrags-grundlage nach § 45 ASVG |
+| ab 1986 | - | - | 10,25% | 0,00% | - | - | 10,25% | 0,00% |
+| 1985 | - | - | 10,25% | 0,00% | - | - | 10,25% | 0,00% |
+| 1984 | - | - | 10,25% | 0,00% | - | - | 10,25% | 0,00% |
+| 1983 | - | - | 10,32% | 0,98% | - | - | 10,69% | 1,72% |
+| 1982 | - | - | 10,34% | 1,23% | - | - | 10,81% | 2,15% |
+| 1981 | - | - | 10,36% | 1,47% | - | - | 10,92% | 2,58% |
+| 1980 | - | - | 10,37% | 1,72% | - | - | 11,03% | 3,01% |
+| 1979 | - | - | 10,39% | 1,96% | - | - | 11,14% | 3,44% |
+| 1978 | - | - | 10,41% | 2,21% | - | - | 11,25% | 3,87% |
+| 1977 | - | - | 10,43% | 2,46% | - | - | 11,36% | 4,30% |
+| 1976 | - | - | 10,45% | 2,70% | - | - | 12,12% | 7,23% |
+| 1975 | - | - | 10,68% | 5,90% | - | - | 12,20% | 7,55% |
+| 1974 | - | - | 10,69% | 6,12% | - | - | 12,28% | 7,88% |
+| 1973 | - | - | 10,71% | 6,35% | - | - | 12,37% | 8,20% |
+| 1972 | - | - | 10,73% | 6,57% | - | - | 12,45% | 8,52% |
+| 1971 | - | - | 10,74% | 6,79% | - | - | 12,53% | 8,84% |
+| 1970 | - | - | 10,76% | 7,01% | - | - | 12,62% | 9,17% |
+| 1969 | - | - | 10,77% | 7,23% | - | - | 12,70% | 9,49% |
+| 1968 | - | - | 10,79% | 7,45% | - | - | 12,78% | 9,81% |
+| 1967 | - | - | 10,81% | 7,67% | - | - | 12,87% | 10,13% |
+| 1966 | - | - | 10,82% | 7,89% | - | - | 12,95% | 10,46% |
+| 1965 | - | - | 10,84% | 8,11% | - | - | 13,03% | 10,78% |
+| 1964 | - | - | 10,85% | 8,33% | - | - | 13,12% | 11,10% |
+| 1963 | - | - | 10,87% | 8,56% | - | - | 13,20% | 11,42% |
+| 1962 | - | - | 10,89% | 8,78% | - | - | 13,28% | 11,75% |
+| 1961 | - | - | 10,90% | 9,00% | - | - | 13,37% | 12,07% |
+| 1960 | - | - | 10,92% | 9,22% | - | - | 13,45% | 12,39% |
+| 1959 | 12,21% | 10,72% | 10,93% | 9,44% | 15,25% | 14,43% | 13,53% | 12,71% |
+| 1958 | 12,26% | 10,79% | 10,95% | 9,66% | 15,38% | 14,80% | 13,62% | 13,04% |
+| 1957 | 12,31% | 11,22% | 10,97% | 9,88% | 15,51% | 15,17% | 13,70% | 13,36% |
+| 1956 | 12,35% | 11,47% | 10,98% | 10,10% | 15,64% | 15,53% | 13,78% | 13,68% |
+| 1955 | 12,40% | 11,73% | 11,00% | 10,32% | 15,69% | 15,69% | 13,82% | 13,82% |
+Als monatliche Höchstbeitragsgrundlage nach § 45 ASVG gilt jeweils das Dreißigfache der täglichen Höchstbeitragsgrundlage nach § 45 Abs. 1 ASVG. Für die Beitragsentrichtung von der Sonderzahlung gilt Folgendes: Beträgt die Sonderzahlung höchstens die Hälfte der jeweiligen monatlichen Höchstbeitragsgrundlage nach § 45 ASVG, so gilt für die gesamte Sonderzahlung der für Bezugsteile bis zur monatlichen Höchstbeitragsgrundlage vorgesehene Beitragssatz. Ist die Sonderzahlung höher als die halbe monatliche Höchstbeitragsgrundlage nach § 45 ASVG, so gilt für den Teil der Sonderzahlung bis zur Hälfte der monatlichen Höchstbeitragsgrundlage der für Bezugsteile bis zur monatlichen Höchstbeitragsgrundlage vorgesehene Beitragssatz, für den Rest der Sonderzahlung der für Bezugsteile über der monatlichen Höchstbeitragsgrundlage vorgesehene Beitragssatz.
 (3) Der Pensionsbeitrag beträgt für Bundestheaterbedienstete mit Auftrittshonorar
 - 1. in den Fällen des Abs. 2 Z 1 3,49%,
 - 2. in den Fällen des Abs. 2 Z 2 2,79%
-des sich nach § 5 Abs. 14 und 15 ergebenden Betrages für je 5,7 Tage der gemäß § 7 Abs. 4 bis 6 in einem Spieljahr für die Bemessung des Ruhegenusses angerechneten Dienstzeit. Auf die im ersten Satz angeführte Bemessungsbasis ist Abs. 2 zweiter und dritter Satz anzuwenden.
+des sich nach § 5a Abs. 2 ergebenden Betrages für je 5,7 Tage der gemäß § 7 Abs. 4 bis 6 in einem Spieljahr für die Bemessung des Ruhegenusses angerechneten Dienstzeit. Auf die im ersten Satz angeführte Bemessungsbasis ist Abs. 2 zweiter und dritter Satz anzuwenden.
+(3a) Die in Abs. 3 festgelegten Prozentsätze vermindern sich für Bundestheaterbedienstete der in der Tabelle in Abs. 2a angeführten Geburtsjahrgänge im selben Verhältnis wie die in der Tabelle angeführten Prozentsätze gegenüber den im Jahr 2004 maßgeblichen Prozentsätzen.
 (4) Die Pensionsbeiträge sind monatlich fällig, bei gegen Auftrittshonorar verpflichteten Bundestheaterbediensteten bei Auszahlung ihres Auftrittshonorars. Die Pensionsbeiträge sind, sofern nicht Abs. 5 Anwendung findet, von den Dienstbezügen und Sonderzahlungen einzubehalten. Stand ein Bundestheaterbediensteter des künstlerischen Personals in einem Spieljahr den Bundestheatern auf Grund einer vertraglichen Verpflichtung nicht mindestens acht Monate oder bei Verpflichtung gegen Auftrittshonorar nicht mindestens für 42 Auftritte zur Dienstleistung zur Verfügung, so hat er Pensionsbeiträge nur für jene Monate oder Auftritte zu entrichten, die für die Ruhegenußbemessung anrechenbar sind.
 (5) Pensionsbeiträge, die gemäß § 7 Abs. 3 auf Zeiträume entfallen, in denen der Bundestheaterbedienstete den Bundestheatern zur Dienstleistung nicht zur Verfügung stand, sind spätestens bis zum Ende des folgenden Spieljahres zu entrichten. Wenn die Pensionsbeiträge nicht bis zu diesem Zeitpunkt entrichtet werden, so unterbleibt die Anwendung der Bestimmung des § 7 Abs. 3.
 (6) Der nach § 29f des Vertragsbedienstetengesetzes 1948 in Verbindung mit § 17 Abs. 3 oder § 19 BDG 1979 außer Dienst gestellte Bundestheaterbedienstete hat Pensionsbeiträge auch von den durch die Außerdienststellung entfallenden Bezügen zu entrichten.
@@ -253,14 +297,14 @@ des sich nach § 5 Abs. 14 und 15 ergebenden Betrages für je 5,7 Tage der gemä
 § 10a. Die Bestimmungen über den Beitrag gemäß § 13a und § 91 Abs. 5 und 6 des Pensionsgesetzes 1965, BGBl. Nr. 340, sind auf die nach diesem Bundesgesetz gebührenden monatlich wiederkehrenden Leistungen anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40043471","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 11","id":"NOR40058661","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
-**Anpassung der Ruhe(Versorgungs)genüsse**
-§ 11. (1) Die nach diesem Bundesgesetz gebührenden Ruhe- und Versorgungsgenüsse sind mit Wirkung vom 1. Jänner eines jeden Jahres mit dem jeweils in Betracht kommenden Anpassungsfaktor nach Abs. 2 zu vervielfachen, wenn auf sie bereits
+Anpassung der Ruhe(Versorgungs)genüsse
+§ 11. (1) Die nach diesem Bundesgesetz gebührenden Ruhe- und Versorgungsbezüge sind zum selben Zeitpunkt und im selben Ausmaß wie die Pensionen in der gesetzlichen Pensionsversicherung anzupassen, wenn auf sie bereits
 - 1. vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat oder
 - 2. sie von Ruhegenüssen abgeleitet werden, auf die vor dem 1. Jänner des betreffenden Jahres ein Anspruch bestanden hat.
 Die erstmalige Anpassung eines Ruhegenusses ist abweichend vom ersten Satz erst mit Wirksamkeit ab 1. Jänner des dem Beginn des Anspruches auf den Ruhegenuss zweitfolgenden Kalenderjahres vorzunehmen.
-(2) Der Anpassungsfaktor entspricht dem für das jeweilige Kalenderjahr gemäß § 108 Abs. 5 und § 108f ASVG festgesetzten Anpassungsfaktor.
+(2) Die in § 617 Abs. 10 ASVG festgelegte Vorgangsweise bei der Pensionsanpassung ist bei vor dem 1. Jänner 1955 geborenen Bundestheaterbediensteten, die sich am 31. Dezember 2004 im Dienststand befinden, bei den ersten drei Anpassungen ihres Ruhebezuges oder der von diesem abgeleiteten Versorgungsbezüge anzuwenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12094449","since":"1977-01-01","amended_by":"BGBl. Nr. 688/1976"} -->
@@ -302,7 +346,7 @@ des Ruhegenusses.
 § 18. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40066967","since":"2004-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 18a","id":"NOR40066968","since":"2005-01-01","amended_by":"BGBl. I Nr. 80/2005"} -->
 
 **Übergangsbestimmungen zur Novelle BGBl. Nr. 297/1995**
 § 18a. (1) Die §§ 3 Abs. 1, § 4 Abs. 1 und 5b Abs. 7 sind auf Bundestheaterbedienstete, die vor dem 1. Mai 1995 in ein Dienstverhältnis zu einer österreichischen Gebietskörperschaft aufgenommen worden sind und seither bis zum Zeitpunkt ihres Ausscheidens aus dem Dienststand oder ihres Todes ununterbrochen in einem Dienstverhältnis zu einer österreichischen Gebietskörperschaft stehen oder unter Wahrung der Anwartschaft auf Ruhegenuß nach diesem Bundesgesetz aus dem Dienstverhältnis ausgeschieden sind, mit folgenden Maßgaben anzuwenden:
@@ -402,7 +446,7 @@ erforderliche Zeitraum bereits verstrichen, so sind der Bundestheaterbedienstete
 (5) Die in den Abs. 3 und 4 genannten Beträge sowie der Divisor in Abs. 4 Z 1 sind mit dem jeweiligen Anpassungsfaktor gemäß § 108 Abs. 5 und § 108f ASVG zu vervielfachen.
 
 ## § 18g
-<!-- {"label":"§ 18g","id":"NOR40043477","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 18g","id":"NOR40089194","since":"2005-01-01","amended_by":"BGBl. I Nr. 53/2007"} -->
 
 Übergangsbestimmungen zur Novelle BGBl. I Nr. 86/2001
 Versetzung in den Ruhestand
@@ -518,7 +562,7 @@ beim Ausmaß des Ruhegenusses zu veranschlagen. Ausschließlich durch arbeitsfre
 (6) Die Anpassungen für die Jahre 2004 und 2005 haben entsprechend den Verordnungen des Bundesministers für soziale Sicherheit, Generationen und Konsumentenschutz nach § 607 Abs. 3a ASVG zu erfolgen.
 
 ## § 18k
-<!-- {"label":"§ 18k","id":"NOR40058665","since":"2004-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 18k","id":"NOR40058666","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 Erhöhung des Ruhebezuges
 § 18k. (1) Anlässlich der Bemessung des Ruhebezuges ist - allenfalls nach Anwendung der §§ 18d bis 18f - ein weiterer Vergleichsruhebezug unter Anwendung aller am 31. Dezember 2003 geltenden Bemessungsvorschriften zu berechnen. Falls erforderlich ist der Ruhebezug durch einen Erhöhungsbetrag soweit zu erhöhen, dass er 90% des Vergleichsruhebezuges beträgt.
@@ -548,8 +592,55 @@ __________________________________________
 2023 90,25%
 (2) Eine allfällige Kürzung nach § 5b und eine allfällige Zurechnung nach § 9 des Pensionsgesetzes 1965 sind im Rahmen der Bemessung des Vergleichsruhebezuges bis zum Ablauf jenes Monates zu berechnen, zu dem der Bundestheaterbedienstete nach der am 31. Dezember 2003 geltenden Rechtslage frühestens auf seinen Antrag in den Ruhestand versetzt werden können hätte.
 
+## § 18l
+<!-- {"label":"§ 18l","id":"NOR40058667","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 142/2004**
+§ 18l. § 5b Abs. 2b, § 11 Abs. 1 und § 18k Abs. 1b sind auf vor dem 1. Jänner 2005 angefallene Ruhegenüsse anzuwenden.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40058668","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**ABSCHNITT III**
+**Sonderbestimmungen für nach dem 31. Dezember 1954 geborene Bundestheaterbedienstete**
+**Parallelrechnung**
+§ 19. (1) Abschnitt III gilt nur für Bundestheaterbedienstete, die nach dem 31. Dezember 1954 geboren sind und sich am 31. Dezember 2004 im Dienststand befinden.
+(2) Dem Bundestheaterbediensteten gebührt der nach den Bestimmungen dieses Bundesgesetzes bemessene Ruhebezug nur in dem Ausmaß, das dem Prozentausmaß nach § 6 bzw. § 18j Abs. 1 entspricht, das sich aus der von ihm bis zum 31. Dezember 2004 erworbenen, für die Bemessung des Ruhegenusses anrechenbaren Gesamtdienstzeit ergibt.
+(3) Neben dem Ruhebezug ist für den Bundestheaterbediensteten eine Pension unter Anwendung des APG zu bemessen. § 16 Abs. 5 APG ist dabei nicht anzuwenden. Die Pension nach dem APG gebührt in dem Ausmaß, das der Differenz des Prozentsatzes nach Abs. 2 auf 100% entspricht.
+(4) Zugerechnete Zeiten (§ 7 Abs. 1 Z 4) sind bei der Anwendung der Abs. 2, 3 und 6 nicht zu berücksichtigen. Bei angerechneten Zeiträumen ist jeweils die tatsächliche zeitliche Lagerung des angerechneten Zeitraums maßgebend.
+(5) Die Gesamtpension des unter diesen Abschnitt fallenden Bundestheaterbediensteten setzt sich aus dem anteiligen Ruhebezug nach Abs. 2 und aus der anteiligen Pension nach Abs. 3 zusammen.
+(6) Eine Parallelrechnung ist nicht durchzuführen, wenn der Anteil der ab 1. Jänner 2005 erworbenen anrechenbaren Dienstzeit an der gesamten anrechenbaren Dienstzeit nach § 7 weniger als 5% oder weniger als 12 Monate beträgt. Der Ruhebezug ist in diesem Fall nach den Bestimmungen dieses Bundesgesetzes mit Ausnahme dieses Abschnitts zu bemessen.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40058776","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Verweisungen auf andere Bundesgesetze**
+§ 21. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
+
+## § 21a
+<!-- {"label":"§ 21a","id":"NOR40058671","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+Kontomitteilung
+§ 21a. (1) Die Bundestheater-Holding GmbH informiert ab dem Jahr 2007 jeden Bundestheaterbediensteten einmal jährlich über sein Pensionskonto (Kontomitteilung). Die Kontomitteilung enthält die bis zum 31. Dezember des jeweiligen Vorjahres relevanten Daten.
+(2) Die Kontomitteilung soll nach Möglichkeit automationsunterstützt erfolgen. Darüber hinaus ist nach Maßgabe der technischen Voraussetzungen dafür vorzusorgen, dass das Pensionskonto auch automationsunterstützt eingesehen werden kann.
+(3) Ergibt sich nachträglich, dass die in der Kontomitteilung enthaltenen Daten unrichtig waren, so sind diese unverzüglich richtig zu stellen und der Bundestheaterbedienstete darüber zu informieren.
+
+## § 21b
+<!-- {"label":"§ 21b","id":"NOR40058672","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Nachträgliche Anrechnung von Zeiten**
+§21b. (1) Auf Antrag des unter diesen Abschnitt fallenden Bundestheaterbediensteten sind Ruhegenussvordienstzeiten nachträglich anzurechnen, die er von der Anrechnung ausgeschlossen hat. Der für die Anrechnung dieser Zeiten nach §56 des Pensionsgesetzes1965 zu entrichtende besondere Pensionsbeitrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Tag, an dem das Dienstverhältnis des Bundestheaterbediensteten begonnen hat, bis zum Tag der Antragstellung erhöht hat.
+(2) Wurden Beitragsmonate durch Leistung eines Erstattungsbetrages nach den jeweils anzuwendenden sozialversicherungsrechtlichen Bestimmungen entfertigt, so ist für die Berücksichtigung dieser entfertigten Monate als Versicherungszeit im Sinne des §3 APG der seinerzeit empfangene Erstattungsbetrag als besonderer Pensionsbeitrag an den Bund zu leisten. Der Erstattungsbetrag ist mit jenem auf drei Kommastellen gerundeten Faktor zu vervielfachen, um den sich das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung einschließlich einer allfälligen Teuerungszulage seit dem Monat der Auszahlung des Erstattungsbetrages an den Bundestheaterbediensteten bis zum Datum des Antrages auf nachträgliche Entrichtung eines besonderen Pensionsbeitrages oder Erstattungsbetrages erhöht hat. Der Nachweis über die Anzahl der entfertigten Monate ist vom Bundestheaterbediensteten zu erbringen und der Monat der Auszahlung des Erstattungsbetrages von ihm glaubhaft zu machen.
+
+## § 21c
+<!-- {"label":"§ 21c","id":"NOR40058673","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Anwendung dieses Bundesgesetzes auf die Gesamtpension**
+§ 21c. (1) Der Beitrag und der zusätzliche Beitrag nach § 10a sind nur vom anteiligen Ruhebezug nach § 19 Abs. 2 oder vom entsprechenden Teil des Versorgungsbezuges zu entrichten.
+(2) Im Anwendungsbereich dieses Bundesgesetzes tritt die Gesamtpension nach § 19 Abs. 5 an die Stelle des Ruhebezuges. Das gilt nicht für Bestimmungen, die für die Bemessung des Ruhebezuges nach § 19 Abs. 2 maßgebend sind.
+
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40058675","since":"2004-12-16","amended_by":"BGBl. I Nr. 142/2004"} -->
+<!-- {"label":"§ 22","id":"NOR40058777","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 **Wirksamkeitsbeginn.**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. September 1958 in Kraft.
