@@ -798,7 +798,7 @@ Artikel 93. Amnestien wegen gerichtlich strafbarer Handlungen werden durch Bunde
 Artikel 94. Die Justiz ist von der Verwaltung in allen Instanzen getrennt.
 
 ## Art. 95
-<!-- {"label":"Art. 95","id":"NOR12007831","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
+<!-- {"label":"Art. 95","id":"NOR12008923","since":"1978-01-01","amended_by":"BGBl. Nr. 539/1977"} -->
 
 Viertes Hauptstück.
 Gesetzgebung und Vollziehung der Länder.
@@ -806,12 +806,7 @@ A. Allgemeine Bestimmungen.
 Artikel 95. (1) Die Gesetzgebung der Länder wird von den Landtagen ausgeübt. Deren Mitglieder werden auf Grund des gleichen, unmittelbaren, geheimen und persönlichen Verhältniswahlrechtes aller nach den Landtagswahlordnungen wahlberechtigten männlichen und weiblichen Bundesbürger gewählt, die im Land ihren ordentlichen Wohnsitz haben. Die Bestimmungen des Artikels 26, Absatz 1, letzter Satz, finden sinngemäß Anwendung; die Gründe, aus denen die Nichtteilnahme an der Wahl als entschuldigt gilt, dürfen nicht weiter gezogen sein als in der Wahlordnung zum Nationalrat.
 (2) Die Landtagswahlordnungen dürfen die Bedingungen des aktiven und passiven Wahlrechtes nicht enger ziehen als die Wahlordnung zum Nationalrat.
 (3) Die Wähler üben ihr Wahlrecht in Wahlkreisen aus, von denen jeder ein geschlossenes Gebiet umfassen muß. Die Zahl der Abgeordneten ist auf die Wahlkreise im Verhältnis der Bürgerzahl zu verteilen. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig.
-(4) Die Zahl der Mitglieder der Landtage ist durch die Landesgesetzgebung nach der Bürgerzahl so zu bemessen, daß sie höchstens beträgt:
-bei Ländern mit einer Bürgerzahl bis zu 500.000: sechsunddreißig,
-bei Ländern mit einer Bürgerzahl bis zu 1,000.000:
-achtundvierzig und
-bei Ländern mit einer Bürgerzahl bis zu 1,500.000: sechsundfünfzig.
-(5) Öffentlichen Bediensteten, einschließlich der Angehörigen des Bundesheeres, ist, im Falle sie sich um ein Mandat in einem Landtage bewerben oder zu Abgeordneten eines Landtages gewählt werden, die für die Bewerbung um ein Landtagsmandat oder die Ausübung eines solchen erforderliche freie Zeit zu gewähren. Das Nähere bestimmen die Dienstvorschriften.
+(4) Öffentlichen Bediensteten, einschließlich der Angehörigen des Bundesheeres, ist, im Falle sie sich um ein Mandat in einem Landtage bewerben oder zu Abgeordneten eines Landtages gewählt werden, die für die Bewerbung um ein Landtagsmandat oder die Ausübung eines solchen erforderliche freie Zeit zu gewähren. Das Nähere bestimmen die Dienstvorschriften.
 
 ## Art. 96
 <!-- {"label":"Art. 96","id":"NOR12002770","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
@@ -892,11 +887,10 @@ Artikel 105. (1) Der Landeshauptmann vertritt das Land. Er trägt in den Angeleg
 Artikel 106. Zur Leitung des inneren Dienstes des Amtes der Landesregierung wird ein rechtskundiger Verwaltungsbeamter als Landesamtsdirektor bestellt. Er ist auch in den Angelegenheiten der mittelbaren Bundesverwaltung das Hilfsorgan des Landeshauptmannes.
 
 ## Art. 108
-<!-- {"label":"Art. 108","id":"NOR12002783","since":"1945-12-19","amended_by":"StGBl. Nr. 4/1945"} -->
+<!-- {"label":"Art. 108","id":"NOR12008924","since":"1978-01-01","amended_by":"BGBl. Nr. 539/1977"} -->
 
-**B. Die Bundeshauptstadt Wien.**
-Artikel 108. (1) Für die Bundeshauptstadt Wien als Land hat der Gemeinderat auch die Funktion des Landtages, der Stadtsenat auch die Funktion der Landesregierung, der Bürgermeister auch die Funktion des Landeshauptmannes, der Magistrat auch die Funktion des Amtes der Landesregierung und der Magistratsdirektor auch die Funktion des Landesamtsdirektors.
-(2) Die Zahl der Mitglieder des Gemeinderates darf einhundert nicht übersteigen.
+B. Die Bundeshauptstadt Wien.
+Artikel 108. Für die Bundeshauptstadt Wien als Land hat der Gemeinderat auch die Funktion des Landtages, der Stadtsenat auch die Funktion der Landesregierung, der Bürgermeister auch die Funktion des Landeshauptmannes, der Magistrat auch die Funktion des Amtes der Landesregierung und der Magistratsdirektor auch die Funktion des Landesamtsdirektors.
 
 ## Art. 109
 <!-- {"label":"Art. 109","id":"NOR12007837","since":"1975-01-01","amended_by":"BGBl. Nr. 444/1974"} -->
@@ -1056,10 +1050,10 @@ Artikel 126. Kein Mitglied des Rechnungshofes darf an der Leitung und Verwaltung
 Artikel 126a. Entstehen zwischen dem Rechnungshof und der Bundesregierung oder einem Bundesminister oder einer Landesregierung Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Rechnungshofes regeln, so entscheidet auf Anrufung durch die Bundes(Landes)regierung oder den Rechnungshof der Verfassungsgerichtshof in nichtöffentlicher Verhandlung. Das Verfahren wird durch Bundesgesetz geregelt.
 
 ## Art. 126b
-<!-- {"label":"Art. 126b","id":"NOR12008108","since":"1975-10-01","amended_by":"BGBl. Nr. 409/1975"} -->
+<!-- {"label":"Art. 126b","id":"NOR12008925","since":"1978-01-01","amended_by":"BGBl. Nr. 539/1977"} -->
 
 Artikel 126b. (1) Der Rechnungshof hat die gesamte Staatswirtschaft des Bundes, ferner die Gebarung von Stiftungen, Fonds und Anstalten zu überprüfen die von Organen des Bundes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen des Bundes bestellt sind.
-(2) Der Kontrolle des Rechnungshofes unterliegt weiter die Gebarung von Unternehmungen, die der Bund allein betreibt oder an denen der Bund finanziell beteiligt ist. Überprüft der Rechnungshof die Gebarung einer solchen Unternehmung, so kann er auch die Gebarung von Unternehmungen überprüfen, an denen diese Unternehmung finanziell beteiligt ist. Einer finanziellen Beteiligung ist die treuhändige Verwaltung von Bundesvermögen, die Übernahme der Ertrags- oder Ausfallshaftung für eine Unternehmung, die Gewährung eines zur Führung einer Unternehmung notwendigen Darlehens aus Bundesmitteln oder die Zuwendung einer demselben Zwecke dienenden Beihilfe aus Bundesmitteln gleichzuhalten.
+(2) Der Rechnungshof überprüft weiter die Gebarung von Unternehmungen, an denen der Bund allein oder gemeinsam mit anderen der Zuständigkeit des Rechnungshofes unterliegenden Rechtsträgern mit mindestens 50 v. H. des Stamm-, Grund- oder Eigenkapitals beteiligt ist oder die der Bund allein oder gemeinsam mit anderen solchen Rechtsträgern betreibt. Einer solchen finanziellen Beteiligung ist die Beherrschung von Unternehmungen durch andere finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen gleichzuhalten. Die Zuständigkeit des Rechnungshofes erstreckt sich auch auf Unternehmungen jeder weiteren Stufe, bei denen die Voraussetzungen gemäß diesem Absatz vorliegen.
 (3) Der Rechnungshof ist befugt, die Gebarung öffentlich-rechtlicher Körperschaften mit Mitteln des Bundes zu überprüfen.
 (4) Der Rechnungshof hat auf Beschluß des Nationalrates oder auf Verlangen von Mitgliedern des Nationalrates in seinen Wirkungsbereich fallende besondere Akte der Gebarungsüberprüfung durchzuführen. Die nähere Regelung wird durch das Bundesgesetz über die Geschäftsordnung des Nationalrates getroffen. Desgleichen hat der Rechnungshof auf begründetes Ersuchen der Bundesregierung oder eines Bundesministers solche Akte durchzuführen und das Ergebnis der ersuchenden Stelle mitzuteilen.
 (5) Die Überprüfung des Rechnungshofes hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner auf die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu erstrecken.
@@ -1076,11 +1070,11 @@ Artikel 126d. (1) Der Rechnungshof erstattet dem Nationalrat über seine Tätigk
 (2) Für die Verhandlung der Berichte des Rechnungshofes wird im Nationalrat ein ständiger Ausschuß eingesetzt. Bei der Einsetzung ist der Grundsatz der Verhältniswahl einzuhalten.
 
 ## Art. 127
-<!-- {"label":"Art. 127","id":"NOR12003727","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
+<!-- {"label":"Art. 127","id":"NOR12008926","since":"1978-01-01","amended_by":"BGBl. Nr. 539/1977"} -->
 
 Artikel 127. (1) Der Rechnungshof hat die in den selbständigen Wirkungsbereich der Länder fallende Gebarung sowie die Gebarung von Stiftungen, Fonds und Anstalten zu überprüfen, die von Organen eines Landes oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen eines Landes bestellt sind. Die Überprüfung hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner auf die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung zu erstrecken; sie umfaßt jedoch nicht die für die Gebarung maßgebenden Beschlüsse der verfassungsmäßig zuständigen Vertretungskörper.
 (2) Die Landesregierungen haben alljährlich die Voranschläge und Rechnungsabschlüsse dem Rechnungshof zu übermitteln.
-(3) Unternehmungen, die ein Land allein betreibt oder an denen alle finanziellen Anteile einem Land zustehen, unterliegen der Überprüfung wie die übrige Gebarung des Landes. Dies gilt auch für Unternehmungen, an denen außer einem Land ausschließlich öffentlich-rechtliche Gebietskörperschaften finanziell beteiligt sind. Andere Unternehmungen, an denen das Land finanziell beteiligt ist, überprüft der Rechnungshof nur auf begründetes Ersuchen der Landesregierung. Hinsichtlich des Begriffes der finanziellen Beteiligung gilt Artikel 126b, Absatz 2, sinngemäß.
+(3) Der Rechnungshof überprüft weiter die Gebarung von Unternehmungen, an denen das Land allein oder gemeinsam mit anderen der Zuständigkeit des Rechnungshofes unterliegenden Rechtsträgern mit mindestens 50 v. H. des Stamm-, Grund- oder Eigenkapitals beteiligt ist oder die das Land allein oder gemeinsam mit anderen solchen Rechtsträgern betreibt. Hinsichtlich des Begriffes der finanziellen Beteiligung gilt Art. 126b Abs. 2 sinngemäß. Die Zuständigkeit des Rechnungshofes erstreckt sich auch auf Unternehmungen jeder weiteren Stufe, bei denen die Voraussetzungen gemäß diesem Absatz vorliegen.
 (4) Der Rechnungshof ist befugt, die Gebarung öffentlich-rechtlicher Körperschaften mit Mitteln des Landes zu überprüfen.
 (5) Das Ergebnis seiner Überprüfung hat der Rechnungshof der Landesregierung zur Vorlage an den Landtag und zur allfälligen Abgabe einer Äußerung mitzuteilen, die binnen drei Wochen zu erstatten ist. Die Landesregierung hat die auf Grund des Prüfungsergebnisses getroffenen Maßnahmen innerhalb von drei Monaten dem Rechnungshof mitzuteilen.
 (6) Der Rechnungshof hat den an den Landtag erstatteten Bericht samt einer allfälligen Äußerung der Landesregierung auch der Bundesregierung zur Kenntnis zu bringen.
@@ -1088,11 +1082,11 @@ Artikel 127. (1) Der Rechnungshof hat die in den selbständigen Wirkungsbereich 
 (8) Die Bestimmungen dieses Artikels gelten auch für die Überprüfung der Gebarung der Stadt Wien, wobei an die Stelle des Landtages der Gemeinderat und an Stelle der Landesregierung der Stadtsenat tritt.
 
 ## Art. 127a
-<!-- {"label":"Art. 127a","id":"NOR12003728","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
+<!-- {"label":"Art. 127a","id":"NOR12008935","since":"1978-01-01","amended_by":"BGBl. Nr. 539/1977"} -->
 
 Artikel 127a. (1) Der Kontrolle durch den Rechnungshof unterliegt die Gebarung der Gemeinden mit mindestens 20.000 Einwohnern sowie die Gebarung von Stiftungen, Fonds und Anstalten, die von Organen einer Gemeinde oder von Personen (Personengemeinschaften) verwaltet werden, die hiezu von Organen einer Gemeinde bestellt sind. Die Überprüfung hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner auf die Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung zu erstrecken.
 (2) Die Bürgermeister haben alljährlich die Voranschläge und Rechnungsabschlüsse dem Rechnungshof und gleichzeitig der Landesregierung zu übermitteln.
-(3) Unternehmungen, die eine Gemeinde allein betreibt oder an denen alle finanziellen Anteile einer solchen Gemeinde zustehen, unterliegen der Überprüfung des Rechnungshofes wie die übrige Gebarung der Gemeinde. Dies gilt, sofern nicht ohnedies die Prüfungszuständigkeit des Rechnungshofes gemäß Artikel 127, Absatz 3, Satz 2, gegeben ist, auch für Unternehmungen, an denen außer einer Gemeinde mit mindestens 20.000 Einwohnern ausschließlich öffentlich-rechtliche Gebietskörperschaften finanziell beteiligt sind. Andere Unternehmungen, an denen die Gemeinde finanziell beteiligt ist, überprüft der Rechnungshof nur auf begründetes Ersuchen der Landesregierung. Hinsichtlich des Begriffes der finanziellen Beteiligung gilt Artikel 126b, Absatz 2, sinngemäß.
+(3) Der Rechnungshof überprüft weiter die Gebarung von Unternehmungen, an denen eine Gemeinde mit mindestens 20 000 Einwohnern allein oder gemeinsam mit anderen der Zuständigkeit des Rechnungshofes unterliegenden Rechtsträgern mit mindestens 50 v. H. des Stamm-, Grund- oder Eigenkapitals beteiligt ist oder die die Gemeinde allein oder gemeinsam mit anderen solchen Rechtsträgern betreibt. Hinsichtlich des Begriffes der finanziellen Beteiligung gilt Art. 126b Abs. 2 sinngemäß. Die Zuständigkeit des Rechnungshofes erstreckt sich auch auf Unternehmungen jeder weiteren Stufe, bei denen die Voraussetzungen gemäß diesem Absatz vorliegen.
 (4) Der Rechnungshof ist befugt, die Gebarung öffentlich-rechtlicher Körperschaften mit Mitteln einer Gemeinde mit mindestens 20.000 Einwohnern zu überprüfen.
 (5) Das Ergebnis seiner Überprüfung hat der Rechnungshof dem Bürgermeister zur Vorlage an den Gemeinderat und zur allfälligen Abgabe einer Äußerung mitzuteilen, die binnen drei Wochen zu erstatten ist. Nach Ablauf dieser Frist übermittelt der Rechnungshof das Prüfungsergebnis samt einer allenfalls abgegebenen Äußerung der Landesregierung, die die Vorlage dem Landtag mitteilt. Der Bürgermeister hat die auf Grund des Prüfungsergebnisses getroffenen Maßnahmen innerhalb von drei Monaten dem Rechnungshof mitzuteilen.
 (6) Der Rechnungshof hat das Ergebnis seiner Gebarungsüberprüfung auch der Bundesregierung mitzuteilen.
@@ -1279,10 +1273,10 @@ Artikel 146. (1) Die Exekution der Erkenntnisse des Verfassungsgerichtshofes üb
 (2) Die Exekution der übrigen Erkenntnisse des Verfassungsgerichtshofes liegt dem Bundespräsidenten ob. Sie ist nach dessen Weisungen durch die nach seinem Ermessen hiezu beauftragten Organe des Bundes oder der Länder einschließlich des Bundesheeres durchzuführen. Der Antrag auf Exekution solcher Erkenntnisse ist vom Verfassungsgerichtshof beim Bundespräsidenten zu stellen. Die erwähnten Weisungen des Bundespräsidenten bedürfen, wenn es sich um Exekutionen gegen den Bund oder gegen Bundesorgane handelt, keiner Gegenzeichnung nach Artikel 67.
 
 ## Art. 147
-<!-- {"label":"Art. 147","id":"NOR12002826","since":"1945-12-19","amended_by":"StGBl. Nr. 232/1945"} -->
+<!-- {"label":"Art. 147","id":"NOR12008936","since":"1978-01-01","amended_by":"BGBl. Nr. 539/1977"} -->
 
 Artikel 147. (1) Der Verfassungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten, zwölf weiteren Mitgliedern und sechs Ersatzmitgliedern.
-(2) Den Präsidenten, den Vizepräsidenten, sechs weitere Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Vorschlag der Bundesregierung; diese Mitglieder sind aus dem Kreis der Richter, Verwaltungsbeamten und Professoren an den rechts- und staatswissenschaftlichen Fakultäten der Universitäten zu entnehmen. Die übrigen sechs Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Grund von Dreiervorschlägen, die für drei Mitglieder und zwei Ersatzmitglieder der Nationalrat und für drei Mitglieder und ein Ersatzmitglied der Bundesrat erstatten. Drei Mitglieder und zwei Ersatzmitglieder müssen ihren ständigen Wohnsitz außerhalb der Bundeshauptstadt Wien haben. Verwaltungsbeamte, die zu Mitgliedern des Verfassungsgerichtshofes ernannt werden, sind, soweit und solange sie nicht im Ruhestandsverhältnis sind, außer Dienst zu stellen.
+(2) Den Präsidenten, den Vizepräsidenten, sechs weitere Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Vorschlag der Bundesregierung; diese Mitglieder sind aus dem Kreis der Richter, Verwaltungsbeamten und Professoren eines rechtswissenschaftlichen Faches an einer Universität zu entnehmen. Die übrigen sechs Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Grund von Dreiervorschlägen, die für drei Mitglieder und zwei Ersatzmitglieder der Nationalrat und für drei Mitglieder und ein Ersatzmitglied der Bundesrat erstatten. Drei Mitglieder und zwei Ersatzmitglieder müssen ihren ständigen Wohnsitz außerhalb der Bundeshauptstadt Wien haben. Verwaltungsbeamte, die zu Mitgliedern des Verfassungsgerichtshofes ernannt werden, sind, soweit und solange sie nicht im Ruhestandsverhältnis sind, außer Dienst zu stellen.
 (3) Der Präsident, der Vizepräsident sowie die übrigen Mitglieder und die Ersatzmitglieder müssen die rechts- und staatswissenschaftlichen Studien vollendet und bereits durch mindestens zehn Jahre eine Berufsstellung bekleidet haben, für die die Vollendung dieser Studien vorgeschrieben ist.
 (4) Dem Verfassungsgerichtshof können nicht angehören: Mitglieder der Bundesregierung oder einer Landesregierung, ferner Mitglieder des Nationalrates, des Bundesrates oder sonst eines allgemeinen Vertretungskörpers; für Mitglieder dieser Vertretungskörper, die auf eine bestimmte Gesetzgebungs- oder Funktionsperiode gewählt wurden, dauert die Unvereinbarkeit auch bei vorzeitigem Verzicht auf das Mandat bis zum Ablauf der Gesetzgebungs- oder Funktionsperiode fort. Endlich können dem Verfassungsgerichtshof Personen nicht angehören, die Angestellte oder sonstige Funktionäre einer politischen Partei sind.
 (5) Zum Präsidenten oder Vizepräsidenten des Verfassungsgerichtshofes kann nicht bestellt werden, wer eine der im Absatz 4 bezeichneten Funktionen in den letzten vier Jahren bekleidet hat.
