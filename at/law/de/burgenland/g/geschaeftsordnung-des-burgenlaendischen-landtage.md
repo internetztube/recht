@@ -193,16 +193,17 @@ Die Zahlen der Mandate der einzelnen Parteien im Landtag sind, nach ihrer Größ
 (3) Teilt ein Landtagsabgeordneter dem Präsidenten des Landtages eine Verhinderung von mehr als 30 Tagen mit und ist diese nicht durch Krankheit begründet, so hat der Präsident des Landtages dies dem Landtag bekanntzugeben. Wird gegen die Triftigkeit des Grundes der Abwesenheit eine Einwendung erhoben, so entscheidet der Landtag ohne Debatte, ob der Landtagsabgeordnete aufzufordern ist, unverzüglich an den Sitzungen des Landtages wieder teilzunehmen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG12002434","since":"1993-06-22","amended_by":"LGBl. Nr. 50/1993"} -->
+<!-- {"label":"§ 18","id":"LBG40002462","since":"2002-02-07","amended_by":"LGBl. Nr. 24/2002"} -->
 
-Mandatsverlust
-§ 18. (1) Ein Landtagsabgeordneter wird seines Mandates verlustig:
+**§ 18**
+**Mandatsverlust**
+(1) Ein Landtagsabgeordneter wird seines Mandates verlustig:
 - a) wenn er die Angelobung nicht in der im Artikel 23 L-VG vorgeschriebenen Weise oder überhaupt nicht leistet oder sie unter Bedingungen oder Vorbehalten leisten will;
 - b) wenn er durch 30 Tage den Eintritt in den Landtag verzögert hat oder durch 30 Tage ohne einen vom Landtag anerkannten triftigen Grund den Sitzungen des Landtages ferngeblieben ist und der nach Ablauf der 30 Tage an ihn öffentlich und im Landtag gerichteten Aufforderung des Präsidenten des Landtages, binnen weiterer 30 Tage zu erscheinen oder seine Abwesenheit zu rechtfertigen, nicht Folge geleistet hat;
 - c) wenn seine Wahl durch den Verfassungsgerichtshof für ungültig erklärt wird;
 - d) wenn er nach erfolgter Wahl die Wählbarkeit verliert;
 - e) wegen Unvereinbarkeit.
-(2) Wird einer der im Absatz 1 lit. a, b und d genannten Fälle dem Präsidenten des Landtages zur Kenntnis gebracht, so hat er dies dem Landtag bekanntzugeben, der mit einfacher Mehrheit den im Artikel 141 Absatz 1 lit. c B-VG vorgesehenen Antrag beschließt. In den Fällen des Absatz 1 lit. e finden die Vorschriften des § 10 des Unvereinbarkeitsgesetzes 1983, BGBl. Nr. 330, mit der Maßgabe Anwendung, daß der Landtag mit einfacher Mehrheit den in dieser Bestimmung vorgesehenen Antrag beschließt.
+(2) Wird einer der im Absatz 1 lit. a, b und d genannten Fälle dem Präsidenten des Landtages zur Kenntnis gebracht, so hat er dies dem Landtag bekanntzugeben, der mit einfacher Mehrheit den im Artikel 141 Absatz 1 lit. c B-VG vorgesehenen Antrag beschließt. In den Fällen des Absatz 1 lit. e finden die Vorschriften des § 10 des Unvereinbarkeitsgesetzes 1983, BGBl. Nr. 330, in der Fassung des Bundesgesetzes BGBl. I Nr. 191/1999 und der Kundmachung BGBl. I Nr. 194/1999, mit der Maßgabe Anwendung, daß der Landtag mit einfacher Mehrheit den in dieser Bestimmung vorgesehenen Antrag beschließt.
 (3) Wird ein Beschluß nach Absatz 2 vom Landtag gefaßt, so hat der Präsident des Landtages den Antrag namens des Landtages beim Verfassungsgerichthof einzubringen.
 (4) Nach Einlangen eines Erkenntnisses des Verfassungsgerichtshofes beim Präsidenten des Landtages, mit dem der Verlust eines Mandates ausgesprochen wird, hat der Präsident des Landtages jene Person, die durch das Erkenntnis des Verfassungsgerichtshofes ihres Mandates für verlustig erklärt worden ist, hievon zu verständigen. Der Verlust des Mandates tritt an jenem Tag ein, der der Zustellung des Erkenntnisses an den Präsidenten des Landtages folgt. Der Präsident des Landtages hat in der nächsten Sitzung des Landtages das Erkenntnis bekanntzugeben.
 (5) Absatz 4 gilt sinngemäß auch für den Fall, daß der Verfassungsgerichthof einer Wahlanfechtung stattgegeben hat, weil eine nicht wählbare Person für gewählt erklärt oder einer wählbaren Person die Wählbarkeit zu Unrecht aberkannt worden ist.
@@ -220,7 +221,7 @@ Mandatsverlust
 (3) Diese Bestimmungen gelten sinngemäß auch für die Beratungen in den Ausschüssen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG12004623","since":"1993-06-22","amended_by":"LGBl. Nr. 50/1993"} -->
+<!-- {"label":"§ 20","id":"LBG40002463","since":"2002-02-07","amended_by":"LGBl. Nr. 24/2002"} -->
 
 V. Verhandlungsgegenstände des Landtages und Verfahren
 Verhandlungsgegenstände
@@ -233,20 +234,21 @@ Verhandlungsgegenstände
 - 6. Staatsverträge des Landes mit an Österreich angrenzenden Staaten oder deren Teilstaaten sowie Vereinbarungen des Landes mit dem Bund oder mit anderen Ländern
 - 7. Berichte über den Verkehr des Landtages nach außen
 - 8. Berichte der Landesregierung; Regierungserklärung
-- 9. Prüfungsaufträge an den Rechnungshof, Berichte des Rechnungshofes
-- 10. Berichte des Landeskontrollausschusses
-- 11. Berichte der Volksanwaltschaft
-- 12. Einsprüche gegen Gesetzesbeschlüsse, Mitteilungen der Bundesregierung im Rahmen deren Mitwirkung an der Landesgesetzgebung
-- 13. Anfragen und Anfragebeantwortungen
-- 14. Aussprache über Themen von allgemeinem aktuellen Interesse (Aktuelle Stunde)
-- 15. Wahlen
-- 16. Berichte von Untersuchungsausschüssen
-- 17. Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Landtages
-- 18. Ersuchen im Zusammenhang mit der behördlichen Verfolgung von Landtagsabgeordneten
-- 19. Bittschriften und Eingaben an den Landtag
-- 20. Einsetzung von Landesausschüssen
-- 21. Berichte der Landesausschüsse
-- 22. Entschließungen und Anträge betreffend die Abhaltung von Enqueten
+- 9. Prüfungsverlangen an den Landes-Rechnungshof, Berichte des Landes-Rechnungshofs, Ersuchen um Beurteilung der finanziellen Auswirkungen von Gesetzesvorhaben des Landes durch den Landes-Rechnungshof und die dazu einlangenden Stellungnahmen des Landes-Rechnungshofs
+- 10. Prüfungsaufträge an den Rechnungshof, Berichte des Rechnungshofes
+- 11. Berichte des Landeskontrollausschusses
+- 12. Berichte der Volksanwaltschaft
+- 13. Einsprüche gegen Gesetzesbeschlüsse, Mitteilungen der Bundesregierung im Rahmen deren Mitwirkung an der Landesgesetzgebung
+- 14. Anfragen und Anfragebeantwortungen
+- 15. Aussprache über Themen von allgemeinem aktuellen Interesse (Aktuelle Stunde)
+- 16. Wahlen und sonstige dem Landtag obliegende Bestellungen
+- 17. Berichte von Untersuchungsausschüssen
+- 18. Ersuchen um die Ermächtigung zur Verfolgung von Personen wegen Beleidigung des Landtages
+- 19. Ersuchen im Zusammenhang mit der behördlichen Verfolgung von Landtagsabgeordneten
+- 20. Bittschriften und Eingaben an den Landtag
+- 21. Einsetzung von Landesausschüssen
+- 22. Berichte der Landesausschüsse
+- 23. Entschließungen und Anträge betreffend die Abhaltung von Enqueten
 (2) Verhandlungsgegenstände, die vor Beendigung der Gesetzgebungsperiode nicht abschließend behandelt werden, gelten als erledigt.
 
 ## § 21
@@ -336,10 +338,10 @@ Vorlagen der Landesregierung
 (4) Wird dem Begehren des Landtagsabgeordneten nicht entsprochen, so hat auf dessen Verlangen das Mitglied der Landesregierung dies im Landtag zu begründen.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"LBG12006553","since":"1998-06-17","amended_by":"LGBl. Nr. 45/1998"} -->
+<!-- {"label":"§ 28a","id":"LBG40002464","since":"2002-02-07","amended_by":"LGBl. Nr. 24/2002"} -->
 
-**Wahrung des Datenschutzes**
-§ 28a. (1) Im Rahmen der Tätigkeit des Landtages ist bei der Weitergabe von Informationen, selbst wenn sie im Zuge von Beratungen in nicht öffentlichen Sitzungen bekannt werden, das Grundrecht auf Datenschutz gemäß § 1 des Datenschutzgesetzes, BGBl. Nr. 565/1978, zuletzt geändert mit Bundesgesetz BGBl. Nr. 632/1994, im Einklang mit dem Grundsatz der Öffentlichkeit parlamentarischer Tätigkeit zu wahren.
+Wahrung des Datenschutzes
+§ 28a. (1) Im Rahmen der Tätigkeit des Landtages ist bei der Weitergabe von Informationen, selbst wenn sie im Zuge von Beratungen in nicht öffentlichen Sitzungen bekannt werden, das Grundrecht auf Datenschutz gemäß § 1 des Datenschutzgesetzes 2000 - DSG 2000, BGBl. I Nr. 165/1999, im Einklang mit dem Grundsatz der Öffentlichkeit parlamentarischer Tätigkeit zu wahren.
 (2) Hat das zuständige Organ bzw. ein Mitglied des Landtages gegen die Weitergabe von Informationen Bedenken, so darf es die Informationen nur in einer den Erfordernissen des Absatz 1 entsprechenden Weise weitergeben.
 
 ## § 29
@@ -437,11 +439,11 @@ Entschließungen und Abhaltung von Enqueten
 (7) Über die Verhandlungen in einer Enquete werden, sofern die dem Teilnehmerkreis der Enquete angehörenden Abgeordneten für Teile derselben nicht anderes beschließen, stenographische Protokolle verfaßt und vervielfältigt herausgegeben.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG12004630","since":"1993-06-22","amended_by":"LGBl. Nr. 50/1993"} -->
+<!-- {"label":"§ 36","id":"LBG40002465","since":"2002-02-07","amended_by":"LGBl. Nr. 24/2002"} -->
 
 **Vervielfältigung und Verteilung von Verhandlungsunterlagen**
 § 36. Folgende Schriftsätze sind zu vervielfältigen und an die Landtagsabgeordneten zu verteilen:
-Volksbegehren, selbständige Anträge von Landtagsabgeordneten, selbständige Anträge von Ausschüssen, Vorlagen der Landesregierung, Notverordnungen der Landesregierung, Staatsverträge des Landes mit an Österreich angrenzenden Staaten oder deren Teilstaaten sowie Vereinbarungen des Landes mit dem Bund oder mit anderen Ländern, Berichte über den Verkehr des Landtages nach außen, Berichte der Landesregierung, Regierungserklärungen, Prüfungsaufträge an den Rechnungshof, Berichte des Rechnungshofes, Berichte des Landeskontrollausschusses, Berichte der Volksanwaltschaft, Einsprüche gegen Gesetzesbeschlüsse, Mitteilungen der Bundesregierung im Rahmen deren Mitwirkung an der Landesgesetzgebung, Anfragen und Anfragebeanwortungen, Anträge auf Durchführung einer Aussprache über Themen von allgemeinem aktuellem Interesse (Aktuelle Stunde), Wahlvorschläge, Berichte und Minderheitsberichte von Ausschüssen, Berichte des Immunitätsausschusses, Berichte von Untersuchungsausschüssen, Bittschriften und Eingaben an den Landtag, Anträge betreffend die Einsetzung von Landesausschüssen, Berichte der Landesausschüsse sowie Anträge betreffend Entschließungen und die Abhaltung von Enqueten.
+Volksbegehren, selbständige Anträge von Landtagsabgeordneten, selbständige Anträge von Ausschüssen, Vorlagen der Landesregierung, Notverordnungen der Landesregierung, Staatsverträge des Landes mit an Österreich angrenzenden Staaten oder deren Teilstaaten sowie Vereinbarungen des Landes mit dem Bund oder mit anderen Ländern, Berichte über den Verkehr des Landtages nach außen, Berichte der Landesregierung, Regierungserklärungen, Prüfungsverlangen an den Landes-Rechnungshof, Berichte des Landes-Rechnungshofs, Ersuchen um Beurteilung der finanziellen Auswirkungen von Gesetzesvorhaben des Landes durch den Landes-Rechnungshof und die dazu einlangenden Stellungnahmen des Landes-Rechnungshofs, Prüfungsaufträge an den Rechnungshof, Berichte des Rechnungshofes, Berichte des Landeskontrollausschusses, Berichte der Volksanwaltschaft, Einsprüche gegen Gesetzesbeschlüsse, Mitteilungen der Bundesregierung im Rahmen deren Mitwirkung an der Landesgesetzgebung, Anfragen und Anfragebeanwortungen, Anträge auf Durchführung einer Aussprache über Themen von allgemeinem aktuellem Interesse (Aktuelle Stunde), Wahl- und Besetzungsvorschläge, Berichte und Minderheitsberichte von Ausschüssen, Berichte des Immunitätsausschusses, Berichte von Untersuchungsausschüssen, Bittschriften und Eingaben an den Landtag, Anträge betreffend die Einsetzung von Landesausschüssen, Berichte der Landesausschüsse sowie Anträge betreffend Entschließungen und die Abhaltung von Enqueten.
 
 ## § 37
 <!-- {"label":"§ 37","id":"LBG12002443","since":"1982-10-04"} -->
@@ -612,12 +614,12 @@ Landesausschüsse
 (9) Die Bestimmungen über die Bildung der Ausschüsse und die Geschäftsbehandlung in den Ausschüssen (§§ 38 bis 49) sind im übrigen sinngemäß anzuwenden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"LBG40000674","since":"2000-07-12","amended_by":"LGBl. Nr. 49/2000"} -->
+<!-- {"label":"§ 53","id":"LBG40002466","since":"2002-02-07","amended_by":"LGBl. Nr. 24/2002"} -->
 
 Untersuchungsausschüsse
 § 53. (1) Der Landtag kann durch Beschluß Untersuchungsausschüsse einsetzen. Der Antrag ist beim Präsidenten des Landtages einzubringen und hat den Gegenstand der Untersuchung sowie die Zusammensetzung des Untersuchungsausschusses zu enthalten. Jedem Untersuchungsausschuß muß jedoch mindestens ein Mitglied jeder in der Präsidialkonferenz vertretenen Partei angehören. Sollte eine Partei einen ihr zustehenden Wahlvorschlag nicht erstatten, hindert dies nicht die Aufnahme der Tätigkeit des Ausschusses, sofern mindestens zwei Drittel der Ausschußmitglieder gewählt worden sind.
 (2) An Verhandlungen der Untersuchungsausschüsse des Landtages dürfen Mitglieder der Landesregierung nur auf Grund einer besonderen Einladung teilnehmen.
-(3) Alle öffentlichen Ämter sowie Unternehmungen, Anstalten, Stiftungen und Fonds, die der Kontrolle des Kontrollamtes unterliegen (Artikel 74 Absatz 1 L-VG), sind verpflichtet, dem Ersuchen dieser Ausschüsse um Beweiserhebung in angemessener Frist Folge zu leisten und auf Verlangen ihre Akten vorzulegen.
+(3) Alle Rechtsträger, die der Kontrolle des Landes-Rechnungshofs unterliegen, sind verpflichtet, dem Ersuchen dieser Ausschüsse um Beweiserhebungen in angemessener Frist Folge zu leisten und auf Verlangen ihre Akten vorzulegen.
 (4) Für Beweiserhebungen der Untersuchungsausschüsse sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 - AVG, BGBl. Nr. 51, zuletzt geändert mit Bundesgesetz BGBl. I Nr. 29/2000, sinngemäß anzuwenden.
 (5) Die Sitzungen der Untersuchungsausschüsse sind nicht öffentlich, außer der Untersuchungsausschuss beschließt im Einzelfall anderes. Fernseh- sowie Hörfunkaufnahmen und - übertragungen sowie Film-, Lichtbild- und Tonbandaufnahmen mit Ausnahme des amtlichen Tonbandprotokolles sind unzulässig. Die Öffentlichkeit kann auch wieder ausgeschlossen werden, wenn es vom Untersuchungsausschuss nach Entfernung der Zuhörer beschlossen wird. Beschlüsse gemäß § 43 Abs. 1 haben jedenfalls den Ausschluss der Öffentlichkeit zur Folge.
 (6) Der Untersuchungsausschuss hat eine durch ihre Ausbildung und bisherige Tätigkeit besonders qualifizierte Person mit der Leitung des Ermittlungsverfahrens zu betrauen, die insbesondere für die Einhaltung der Verfahrensvorschriften und für den Schutz der Grund- und Persönlichkeitsrechte Sorge zu tragen hat. Diese Person darf nicht dem Landtag angehören und ist im Untersuchungsausschuss nicht stimmberechtigt.
@@ -874,7 +876,7 @@ Sitzungsberichte
 (5) Die Stenographischen Protokolle und ihre Beilagen sind den Landtagsabgeordneten zuzumitteln.
 
 ## § 78
-<!-- {"label":"§ 78","id":"LBG12006040","since":"1996-05-04","amended_by":"LGBl. Nr. 44/1996"} -->
+<!-- {"label":"§ 78","id":"LBG40002467","since":"2002-02-07","amended_by":"LGBl. Nr. 24/2002"} -->
 
 **IX. Gebarungskontrolle des Landes**
 **Landeskontrollausschuß**
@@ -887,42 +889,23 @@ Sitzungsberichte
 (4) Der Kontrollausschuß ist nur dem Landtag verantwortlich. Seine Mitglieder sind zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer Kontrolltätigkeit bekanntgewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse einer Gebietskörperschaft oder der Parteien geboten ist, wenn sie davon nicht vom Ausschuß selbst entbunden sind.
 (5) Die Mitglieder des Kontrollausschusses behalten ihre Funktion, bis ein neugewählter Landtag den Kontrollausschuß gewählt hat. Der Kontrollausschuß ist in der ersten Sitzung des Landtages zu wählen.
 (6) Die Sitzungen des Kontrollausschusses sind vertraulich. Der Kontrollausschuß kann durch einen mit einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen gefaßten Beschluß die Vertraulichkeit aufheben.
-(7) Die Mitglieder der Landesregierung und die Präsidenten des Landtages sind verpflichtet, über Einladung des Obmannes (Obmann-Stellvertreters) des Kontrollausschusses an den Sitzungen des Kontrollausschusses zur Erteilung von Auskünften und Aufklärungen teilzunehmen. Der Kontrollausschuß hat das Recht, Landesbedienstete zur Erteilung von Auskünften und Aufklärungen den Sitzungen des Kontrollausschusses beizuziehen.
+(7) Die Mitglieder der Landesregierung und die Präsidenten des Landtages sind verpflichtet, über Einladung des Obmannes (Obmann-Stellvertreters) des Kontrollausschusses an den Sitzungen des Kontrollausschusses zur Erteilung von Auskünften und Aufklärungen teilzunehmen. Der Direktor des Landes-Rechnungshofs hat an den Beratungen des Kontrollausschusses über die dem Landtag übermittelten Berichte des Landes-Rechnungshofs teilzunehmen; er hat das Recht, in den Beratungen des Ausschusses bei Behandlung dieser Berichte gehört zu werden und deren Inhalt kurz darstellen. Der Kontrollausschuß hat das Recht, Landesbedienstete zur Erteilung von Auskünften und Aufklärungen den Sitzungen des Kontrollausschusses beizuziehen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"LBG12002477","since":"1982-10-04"} -->
+<!-- {"label":"§ 79","id":"LBG40002468","since":"2002-02-07","amended_by":"LGBl. Nr. 24/2002"} -->
 
 Einberufung und Beschlußfähigkeit
-§ 79. (1) Der Kontrollausschuß ist nach Bedarf, mindestens aber einmal vierteljährlich, vom Obmann einzuberufen. Er ist verpflichtet, den Ausschuß zu einer Sitzung einzuberufen, wenn dies von mindestens zwei Mitgliedern des Kontrollausschusses verlangt oder vom Vorstand des Kontrollamtes beantragt wird.
+§ 79. (1) Der Kontrollausschuß ist nach Bedarf, mindestens aber einmal vierteljährlich, vom Obmann einzuberufen. Er ist verpflichtet, den Ausschuß zu einer Sitzung einzuberufen, wenn dies von mindestens zwei Mitgliedern des Kontrollausschusses verlangt oder vom Direktor des Landes-Rechnungshofs beantragt wird.
 (2) Der Kontrollausschuß beschließt mit einfacher Stimmenmehrheit. Er ist beschlußfähig, wenn mindestens drei Mitglieder (Ersatzmitglieder) anwesend sind. Den Vorsitz führt der Obmann; im Fall seiner Verhinderung wird er vom Obmann-Stellvertreter vertreten.
 (3) Die Tagesordnung wird vom Obmann festgelegt.
 
 ## § 80
-<!-- {"label":"§ 80","id":"LBG40011985","since":"1981-10-04"} -->
+<!-- {"label":"§ 80","id":"LBG40002469","since":"2002-02-07","amended_by":"LGBl. Nr. 24/2002"} -->
 
+**X. Ordnungsbestimmungen**
 **§ 80**
-**Berichtspflichten**
-(1) Über die bei Ausübung seines Kontrollrechtes gemachten Wahrnehmungen hat der Kontrollausschuß dem Landtag jeweils, mindestens aber halbjährlich, Bericht zu erstatten und die ihm nötig erscheinenden Anträge zu stellen.
-(2) Wird ein Beschluß über einen derartigen Bericht an den Landtag im Kontrollausschuß stimmenmehrheitlich gefaßt, haben mindestens zwei Mitglieder das Recht, einen Minderheitsbericht dem Landtag zur weiteren Behandlung vorzulegen. Dieser Minderheitsbericht ist spätestens eine Stunde vor Beginn der Sitzung des Landtages, in der der Ausschußbericht behandelt werden soll, der Landtagsdirektion zuzustellen.
-
-## § 81
-<!-- {"label":"§ 81","id":"LBG40011990","since":"1993-06-22","amended_by":"LGBl. Nr. 50/1993"} -->
-
-**§ 81**
-**Landeskontrollamt**
-(1) Zur Ausübung seiner Kontrolltätigkeit bedient sich der Kontrollausschuß des Kontrollamtes. Dessen Geschäftsgang wird durch eine vom Kontrollausschuß zu beschließende Geschäftsordnung geregelt.
-(2) Die Leitung des Kontrollamtes obliegt einem rechtskundigen Verwaltungsbeamten (Kontrollamtsdirektor), der vom Kontrollausschuß mit einer Mehrheit von mindestens zwei Dritteln bestellt und abberufen wird. In gleicher Weise ist ein rechtskundiger Verwaltungsbeamter als Stellvertreter zu bestellen. Der Kontrollamtsdirektor und der Kontrollamtsdirektor-Stellvertreter sind nur dem Kontrollausschuß verantwortlich. Das erforderliche Personal für das Kontrollamt hat die Landesregierung über gemeinsamen Vorschlag des Obmannes und des Obmann-Stellvertreters des Kontrollausschusses beizustellen. Die Dienstaufsicht und das Weisungsrecht gegenüber den beim Kontrollamt verwendeten Bediensteten übt der Obmann des Kontrollausschusses aus.
-(3) Das Kontrollamt hat Überprüfungen im Sinne des Artikels 74 L-VG durchzuführen, wenn dies der Landtag oder der Kontrollausschuß beschließt oder drei seiner Mitglieder verlangen. Die Prüfungsaufträge sind vom Obmann des Kontrollausschusses längstens innerhalb von vier Wochen dem Kontrollamt zu übermitteln. Sie sind entsprechend ihrem Einlangen, längstens jedoch innerhalb von drei Monaten in Behandlung zu nehmen.
-(4) Das Kontrollamt hat auf begründetes Ersuchen der Landesregierung in deren Wirkungsbereich fallende besondere Akte der Gebahrungsüberprüfung durchzuführen und das Ergebnis der Landesregierung und dem Kontrollausschuß mitzuteilen.
-(5) Die der Überprüfung des Kontrollausschusses unterliegenden Einrichtungen (Artikel 74 Absatz 1 L-VG) haben dem Kontrollamt alle verlangten Auskünfte zu erteilen und jedem Verlangen zu entsprechen, das das Kontrollamt zum Zwecke der Durchführung der Überprüfung im einzelnen Fall stellt. Insbesondere sind über Verlangen die einschlägigen Bücher, Akten und Belege zu übermitteln oder bei einer an Ort und Stelle durchgeführten Prüfung vorzulegen.
-(6) Das Kontrollamt hat dem Kontrollausschuß regelmäßig über seine Tätigkeit zu berichten. Über besondere Wahrnehmungen hat das Kontrollamt dem Kontrollausschuß unverzüglich Bericht zu erstatten.
-
-## § 82
-<!-- {"label":"§ 82","id":"LBG12002479","since":"1982-10-04"} -->
-
-X. Ordnungsbestimmungen
-Ordnungsbefugnisse des Präsidenten des Landtages
-§ 82. (1) Der Präsident kann im Zuge der Beratungen auch während der Rede eines zur Teilnahme an den Beratungen Berechtigten das Wort ergreifen.
+**Ordnungsbefugnisse des Präsidenten des Landtages**
+(1) Der Präsident kann im Zuge der Beratungen auch während der Rede eines zur Teilnahme an den Beratungen Berechtigten das Wort ergreifen.
 (2) Sobald der Präsident zu sprechen beginnt, hat der Redner seine Rede solange zu unterbrechen, bis der Präsident seine Ausführungen beendet hat, widrigenfalls ihm das Wort entzogen werden kann.
 (3) Abweichungen vom Gegenstand ziehen den Ruf des Präsidenten „zur Sache“ nach sich. Nach dem dritten Ruf „zur Sache“ kann der Präsident dem Redner das Wort entziehen.
 (4) Wurde einem Redner wegen Abweichung vom Gegenstand das Wort entzogen, so kann der Landtag ohne Debatte beschließen, daß er den Redner dennoch hören will.
@@ -930,132 +913,30 @@ Ordnungsbefugnisse des Präsidenten des Landtages
 (6) Wenn jemand, der zur Teilnahme an den Beratungen des Landtages berechtigt ist, Anlaß zum Ordnungsruf gegeben hat, kann dieser vom Präsidenten auch am Schluß derselben Sitzung oder am Beginn der nächsten Sitzung ausgesprochen werden.
 (7) Ein Ruf „zur Sache“ oder „zur Ordnung“ kann von jedem, der zur Teilnahme an den Beratungen berechtigt ist, vom Präsidenten verlangt werden. Der Präsident entscheidet hierüber endgültig.
 
+## § 81
+<!-- {"label":"§ 81","id":"LBG40002470","since":"2002-02-07","amended_by":"LGBl. Nr. 24/2002"} -->
+
+**§ 81**
+**Abordnungen**
+Abordnungen werden weder zu den Verhandlungen des Landtages noch seiner Ausschüsse zugelassen.
+
+## § 82
+<!-- {"label":"§ 82","id":"LBG40002471","since":"2002-02-07","amended_by":"LGBl. Nr. 24/2002"} -->
+
+**XI. Schlussbestimmungen**
+**§ 82**
+**Änderung der Geschäftsordnung**
+Dieses Gesetz kann nur auf Grund von selbständigen Anträgen von Landtagsabgeordneten geändert werden. Solche Anträge sind nach Durchführung der ersten Lesung einer Ausschußberatung zu unterziehen. Der Ausschuß hat schriftlich Bericht zu erstatten.
+
 ## § 83
-<!-- {"label":"§ 83","id":"LBG12002480","since":"1982-10-04"} -->
-
-Abordnungen
-§ 83. Abordnungen werden weder zu den Verhandlungen des Landtages noch seiner Ausschüsse zugelassen.
-
-## § 84
-<!-- {"label":"§ 84","id":"LBG12002481","since":"1982-10-04"} -->
-
-XI. Schlussbestimmungen
-Änderung der Geschäftsorndung
-§ 84. Dieses Gesetz kann nur auf Grund von selbständigen Anträgen von Landtagsabgeordneten geändert werden. Solche Anträge sind nach Durchführung der ersten Lesung einer Ausschußberatung zu unterziehen. Der Ausschuß hat schriftlich Bericht zu erstatten.
-
-## § 85
-<!-- {"label":"§ 85","id":"LBG12002482","since":"1982-10-04"} -->
+<!-- {"label":"§ 83","id":"LBG40002472","since":"2002-02-07","amended_by":"LGBl. Nr. 24/2002"} -->
 
 Inkrafttreten
-§ 85. (1) Dieses Gesetz tritt am 4. Oktober 1982 in Kraft.
+§ 83. (1) Dieses Gesetz tritt am 4. Oktober 1982 in Kraft.
 (2) Gleichzeitig tritt das Gesetz vom 25. April 1924, betreffend die Geschäftsordnung des Burgenländischen Landtages, LGBl. Nr. 27 i. d.g.F. außer Kraft.
 (3) (Verfassungsbestimmung) Gleichzeitig treten die Bestimmungen der §§ 28 D und 80 A des Gesetzes vom 25. April 1924, betreffend die Geschäftsordnung des Burgenländischen Landtages, LGBl. Nr. 27 i. d.g.F. außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40011994","since":"1998-06-17","amended_by":"LGBl. Nr. 45/1998"} -->
+<!-- {"label":"Anl. 1","id":"LBG40011997","since":"2002-02-07","amended_by":"LGBl. Nr. 24/2002"} -->
 
-**GESCHÄFTSORDNUNG DES BURGENLÄNDISCHEN LANDTAGES**
-I. EINBERUFUNG UND BILDUNG DES LANDTAGES
-§ 1 Aufgaben des Landtages
-§ 2 Verhandlungssprache
-§ 3 Einberufung zur ersten Sitzung
-§ 4 Angelobung der Landtagsabgeordneten
-§ 5 Wahl der Präsidenten des Landtages
-§ 6 Abberufung der Präsidenten des Landtages
-§ 7 Vertretung der Präsidenten des Landtages
-§ 8 Wahl der Mitglieder der Landesregierung
-§ 9 Angelobung der Mitglieder der Landesregierung
-§ 10 Landtagsklubs
-§ 11 Präsidialkonferenz
-II. GESCHÄFTSFÜHRUNG DER PRÄSIDENTEN DES LANDTAGES UND
-LANDTAGSDIREKTION
-§ 12 Geschäftsführung des Präsidenten des Landtages
-§ 13 Gemeinsam auszuübende Rechte der Präsidenten des Landtages
-§ 14 Landtagsdirektion
-§ 15 Schriftführer und Ordner
-III. RECHTE UND PFLICHTEN DER LANDTAGSABGEORDNETEN
-§ 16 Hinterlegung des Wahlscheines , Sitz und Stimme
-§ 17 Teilnahmepflicht
-§ 18 Mandatsverlust
-IV. RECHTE UND PFLICHTEN DER MITGLIEDER DER LANDESREGIERUNG
-§ 19 Teilnahmerecht und –pflicht
-V. VERHANDLUNGSGEGENSTÄNDE DES LANDTAGES UND VERFAHREN
-§ 20 Verhandlungsgegenstände
-§ 21 Volksbegehren
-§ 22 Selbständige Anträge von Landtagsabgeordneten
-§ 23 Selbständige Anträge von Ausschüsse
-§ 24 Dringlichkeitsanträge
-§ 25 Vorlagen der Landesregierung
-§ 25a Notverordnungen der Landesregierung
-§ 26 Vereinbarungen des Landes mit dem Bund oder mit anderen Ländern
-§ 27 Prüfungsaufträge an den Rechnungshof, Berichte des
-Rechnungshofes
-§ 28 Überprüfung der Geschäftsführung der Landesregierung,
-Auskunftsrecht und Akteneinsicht
-§ 28a Wahrung ds Datenschutzes
-§ 29 Schriftliche Anfrage
-§ 30 Dringliche Anfrage
-§ 31 Kurze mündliche Anfrage
-§ 31a Aussprache über Themen von allgemeinem akturellen Interesse
-§ 32 Anfragen an den Präsidenten des Landtages und die Obmänner der
-Ausschüsse
-§ 33 Anfechtung von Landesgesetzen
-§ 34 Bittschriften und Eingaben
-§ 35 Entschließungen und Abhaltung von Enqueten
-§ 36 Vervielfältigung und Verteilung von Verhandlungsunterlagen
-§ 37 Sachliche Immunität
-VI. BILDUNG DER AUSSCHÜSSE UND VERFAHREN
-§ 38 Bildung der Ausschüsse
-§ 39 Konstituierung der Ausschüsse
-§ 40 Rechte und Pflichten des Obmannes
-§ 41 Zutritt zu den Ausschußsitzungen
-§ 42 Beiziehung von Nichtmitgliedern
-§ 43 Vertrauliche Sitzungen
-§ 44 Teilnahmepflicht und Erlöschen des Ausschussmandates
-§ 45 Beschlußfähigkeit und Geschäftsbehandlung
-§ 46 Berichterstattung der Ausschüsse
-§ 47 Minderheitsberichte
-§ 48 Entscheidung über Vorfragen
-§ 49 Verhandlungsschrift
-§ 50 Unterausschüsse
-§ 50a Hauptausschuß
-§ 50b Ausschuß für europäische Integration und grenzüberschreitende
-Zusammenarbeit in Europa
-§ 51 Immunitätsausschuß
-§ 52 Landesausschüsse
-§ 53 Untersuchungsausschüsse
-VII.TAGUNGEN UND SITZUNGEN DES LANDTAGES
-§ 54 Einberufung
-§ 55 Öffentlichkeit
-§ 56 Verlauf
-VIII. GESCHÄFTSBEHANDLUNG IN DEN SITZUNGEN DES LANDTAGES
-§ 57 Erste Lesung
-§ 58 Fristsetzung
-§ 59 Zweite Lesung
-§ 60 Generaldebatte
-§ 61 Spezialdebatte
-§ 62 Rückverweisung an den Ausschuß
-§ 63 Dritte Lesung
-§ 64 Wortmeldung und Wortergreifung
-§ 65 Tatsächliche Berichtigung
-§ 66 Wortmeldungen ur Geschäftsordnung
-§ 67 Redezeit
-§ 68 Schluß der Rednerliste
-§ 69 Schluß der Debatte
-§ 70 Reihung der Anträge
-§ 71 Beschlußfähigkeit und Beschlusserfordernisse
-§ 72 Ausübung des Stimmrechtes
-§ 73 Abstimmung
-§ 74 Durchführung von Wahlen
-§ 75 Engere Wahl und Losentscheidung
-§ 76 Amtliche Verhandlungsschrift
-§ 77 Sitzungsberichte
-IX. GEBARUNGSKONTROLLE DES LANDES
-§ 78 Landeskontrollauschuß
-§ 79 Einberufung und Beschlussfähigkeit
-X. ORDNUNGSBESTIMMUNGEN
-§ 80 Ordnungsbefugnisse des Präsidenten des Landtages
-§ 81 Abordnungen
-XI. SCHLUSSBESTIMMUNGEN
-§ 82 Änderung der Geschäftsordnung
-§ 83 Inkrafttreten
+Laut LGBl. Nr. 24/2002 wird das Inhaltsverzeichnis unmittelbar nach der Promulgationsklauses eingefügt.
