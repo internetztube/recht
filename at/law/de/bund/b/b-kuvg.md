@@ -2155,6 +2155,11 @@ Die Anwartschaft (Pension) darf das im § 132 Abs. 5 und den darauf beruhenden R
 (3) § 2 Abs. 1 Z 5 tritt mit Ablauf des 31. Dezember 1999 außer Kraft.
 (4) Bezieher eines Ruhe(Versorgungs)bezuges, die am 31. Dezember 1999 gemäß § 2 Abs. 1 Z 5 von der Krankenversicherung nach diesem Bundesgesetz ausgenommen sind, bleiben ausgenommen, solange jener Sachverhalt unverändert bleibt, der für die Ausnahme von der Krankenversicherung am 31. Dezember 1999 maßgeblich war.
 
+## § 188
+<!-- {"label":"§ 188","id":"NOR12115515","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+§ 188. § 22a und § 26c, jeweils samt Überschrift, sowie § 55 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
