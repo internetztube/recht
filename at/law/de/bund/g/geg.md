@@ -58,9 +58,9 @@ ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechts
 (2) Der Abs.1 gilt sinngemäß auch für Geldbeträge und bewegliche körperliche Sachen, die in die Verwahrung der gerichtlichen Gefangenenhäuser, Strafvollzugsanstalten oder Anstalten nach §21 Abs.1 oder 2, §22 oder §23 StGB genommen werden. Der Bundesminister für Justiz wird ermächtigt, durch Verordnung Eigengeldbeträge und bewegliche körperliche Sachen vom Zurückbehaltungsrecht zur Gänze oder zum Teil auszunehmen, wenn und insoweit dies im Interesse des Strafvollzuges gelegen oder erforderlich ist, um den Verwahrungs- und Untersuchungshäftlingen, den Strafgefangenen oder den Untergebrachten die Möglichkeit zu sichern, von den ihnen in den einschlägigen Vorschriften zugestandenen Begünstigungen Gebrauch zu machen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12026984","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 6","id":"NOR12038464","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 6. (1) Wenn der Zahlungspflichtige die geschuldeten Beträge nicht sogleich erlegt oder diese nicht aus einem Kostenvorschuß berichtigt werden können, wird die Einbringung dieser Beträge von dem hiezu bestimmten Beamten des Gerichtes erster Instanz (Kostenbeamter) veranlaßt (Zahlungsauftrag). Der Zahlungsauftrag hat eine Aufstellung der geschuldeten Beträge und die Aufforderung zu enthalten, den Betrag binnen 14 Tagen bei Zwangsfolge einzuzahlen (Einhebung). Für die Einhebung ist vom Zahlungspflichtigen eine Einhebungsgebühr von 50 S zu entrichten. Der Zahlungsauftrag ist ein Exekutionstitel im Sinne der Exekutionsordnung.
+§ 6. (1) Wenn der Zahlungspflichtige die geschuldeten Beträge nicht sogleich erlegt oder diese nicht aus einem Kostenvorschuß berichtigt werden können, wird die Einbringung dieser Beträge von dem hiezu bestimmten Beamten des Gerichtes erster Instanz (Kostenbeamter) veranlaßt (Zahlungsauftrag). Der Zahlungsauftrag hat eine Aufstellung der geschuldeten Beträge und die Aufforderung zu enthalten, den Betrag binnen 14 Tagen bei Zwangsfolge einzuzahlen (Einhebung). Für die Einhebung ist vom Zahlungspflichtigen eine Einhebungsgebühr von 100 S zu entrichten. Der Zahlungsauftrag ist ein Exekutionstitel im Sinne der Exekutionsordnung.
 (2) Die im Gerichtsverfahren erteilte Vollmacht gilt - ausgenommen für die Eintreibung (§ 11) - auch für das Einbringungsverfahren.
 
 ## § 6a
@@ -135,9 +135,9 @@ ausländischen Behörde aus Anlaß der Erledigung eines Zustellungs- oder Rechts
 (2) Die Bestimmung des Abs. 1 findet auf die im § 1 Z. 3 genannten Kosten keine Anwendung. Wann von deren Einbringung abzusehen ist, bestimmt die Strafprozeßordnung.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12027052","since":"1994-07-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 14","id":"NOR12038465","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-§ 14. (1) Der Kostenbeamte hat vor Erlassung des Zahlungsauftrages (§ 6 Abs. 1) den Zahlungspflichtigen aufzufordern, fällig gewordene Gerichtsgebühren oder Kosten binnen vierzehn Tagen zu entrichten (Zahlungsaufforderung). Von einer Zahlungsaufforderung kann insbesondere dann abgesehen werden, wenn mit der Entrichtung des Betrages nicht gerechnet werden kann.
+§ 14. (1) Der Kostenbeamte kann vor Erlassung des Zahlungsauftrages (§ 6 Abs. 1) den Zahlungspflichtigen auffordern, fällig gewordene Gerichtsgebühren oder Kosten binnen 14 Tagen zu entrichten (Zahlungsaufforderung). Eine Zahlungsaufforderung soll insbesondere dann ergehen, wenn mit der Entrichtung des Betrages gerechnet werden kann.
 (2) Machen die im § 89a Abs. 1 GOG genannten Personen von der Gebührenentrichtung durch Abbuchung und Einziehung nach § 4 Abs. 2 GGG Gebrauch und ist die Einziehung erfolglos geblieben, so ist von der vorherigen Erlassung einer Zahlungsaufforderung abzusehen.
 
 ## § 14a
@@ -191,6 +191,11 @@ Insbesondere verlieren ihre Wirksamkeit:
   - f) vom 7. Februar 1942, Deutsche Justiz S. 117, in der Fassung der Allgemeinen Verfügung vom 4. Juni 1942, Deutsche Justiz S. 388, über Kriegsvereinfachungen im Kostenwesen;
   - g) vom 12. Mai 1943, Deutsche Justiz S. 270, über Erinnerungen gegen den Kostenansatz;
   - h) vom 28. März 1935, Deutsche Justiz S. 480, in der Fassung der Allgemeinen Verfügungen vom 7. Februar 1942, Deutsche Justiz S. 117, vom 24. Juli 1944, Deutsche Justiz S. 219, und vom 8. September 1944, Deutsche Justiz S. 238, sowie die Allgemeinen Verfügungen vom 25. Oktober 1941, Deutsche Justiz S. 1022, vom 7. April 1943, Deutsche Justiz S. 231, und vom 6. August 1943, Deutsche Justiz S. 405, über den Erlaß von Gerichtskosten und anderen Justizverwaltungsabgaben.
+
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR12038466","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+§ 19a. § 6 Abs. 1 und § 14 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12027001","since":"1962-11-01"} -->
