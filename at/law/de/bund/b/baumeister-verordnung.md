@@ -13,14 +13,14 @@ language_status: "official"
 # Baumeister-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40038498","since":"2003-01-29"} -->
+<!-- {"label":"§ 1","id":"NOR40051226","since":"2004-04-21","amended_by":"BGBl. II Nr. 160/2004"} -->
 
 **Zugangsvoraussetzungen**
 § 1. (1) Durch die im Folgenden angeführten Belege ist die fachliche Qualifikation für das unbeschränkte Baumeistergewerbe (§ 94 Z 5 GewO 1994) als erfüllt anzusehen:
   - 1. a) das Zeugnis über den erfolgreichen Abschluss der Studienrichtung Architektur oder Bauingenieurwesen oder Wirtschaftsingenieurwesen - Bauwesen oder Kulturtechnik und Wasserwirtschaft oder den erfolgreichen Abschluss eines fachlich einschlägigen Fachhochschul-Studienganges und eine mindestens dreijährige fachliche Tätigkeit, davon zwei Jahre als Bauleiter oder Polier, oder
   - b) das Zeugnis über den erfolgreichen Abschluss der Studienrichtung Architektur an einer Kunsthochschule und eine mindestens vierjährige fachliche Tätigkeit, davon zwei Jahre als Bauleiter oder Polier, oder
   - c) das Zeugnis über den erfolgreichen Abschluss einer berufsbildenden höheren Schule oder deren Sonderformen, deren Ausbildung im Bereich der Bautechnik liegt, und eine mindestens vierjährige fachliche Tätigkeit, davon zwei Jahre als Bauleiter oder Polier, oder
-  - d) das Zeugnis über die erfolgreiche Ablegung der Lehrabschlussprüfung im Lehrberuf Tiefbau oder Maurer oder Zimmerer bzw. Zimmerei oder Schalungsbauer und eine mindestens sechsjährige, nicht im Rahmen eines Lehrverhältnisses zurückgelegte fachliche Tätigkeit, davon zwei Jahre als Bauleiter oder Polier, oder
+  - d) das Zeugnis über die erfolgreiche Ablegung der Lehrabschlussprüfung im Lehrberuf Tiefbau oder Maurer oder Zimmerer bzw. Zimmerei oder Schalungsbauer oder bautechnischer Zeichner und eine mindestens sechsjährige, nicht im Rahmen eines Lehrverhältnisses zurückgelegte fachliche Tätigkeit, davon zwei Jahre als Bauleiter oder Polier, oder
   - e) das Zeugnis über den erfolgreichen Abschluss einer nicht in lit. c angeführten berufsbildenden Schule oder ihrer Sonderformen einschließlich der Schulversuche, deren schwerpunktmäßige Ausbildung im Bereich der Bautechnik liegt, und eine mindestens sechsjährige fachliche Tätigkeit, davon zwei Jahre als Bauleiter oder Polier, und
 - 2. das Zeugnis über die erfolgreich abgelegte Befähigungsprüfung für das Baumeistergewerbe.
 (2) Die fachliche Tätigkeit im Sinne des Abs. 1 Z 1 lit. a bis e hat Planungstätigkeiten und ausführende Tätigkeiten zu umfassen.
@@ -36,7 +36,7 @@ language_status: "official"
 (2) Tätigkeiten gemäß Absatz 1 Z 1 und 3 sind nur zu berücksichtigen, wenn sie nicht vor mehr als zehn Jahren beendet worden sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40038500","since":"2003-01-29"} -->
+<!-- {"label":"§ 3","id":"NOR40051227","since":"2004-04-21","amended_by":"BGBl. II Nr. 160/2004"} -->
 
 **Übergangsbestimmung**
-§ 3. Zeugnisse über die erfolgreich abgelegte Konzessionsprüfung für das Gewerbe der Baumeister, die gemäß der Verordnung des Bundesministers für Handel, Gewerbe und Industrie vom 27. Februar 1990, BGBl. Nr. 107, in der Fassung der Kundmachung BGBl. Nr. 37/1996 über den Befähigungsnachweis für die konzessionierten Baugewerbe erworben worden sind, sowie Zeugnisse über die erfolgreich abgelegte Befähigungsprüfung für das Baumeistergewerbe, die gemäß der Verordnung des Bundesministers für wirtschaftliche Angelegenheiten über den Befähigungsnachweis für die Baugewerbe (Baugewerbe-Befähigungsnachweisverordnung), BGBl. Nr. 294/1996, erworben worden sind, gelten als Zeugnisse über die erfolgreich abgelegte Prüfung gemäß § 1 Abs. 1 Z 2.
+§ 3. Zeugnisse über die erfolgreich abgelegte Befähigungs-(Konzessions)Prüfung für das Gewerbe der Baumeister, die gemäß vor In-Kraft-Treten dieser Verordnung geltenden Vorschriften erworben worden sind, gelten als Zeugnisse über die erfolgreich abgelegte Prüfung gemäß § 1 Abs. 1 Z 2.
