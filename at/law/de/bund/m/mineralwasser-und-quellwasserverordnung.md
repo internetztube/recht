@@ -30,6 +30,13 @@ language_status: "official"
 - 1. Es hat seinen Ursprung in einem unterirdischen Wasservorkommen und wird aus einer oder mehreren natürlichen oder künstlich erschlossenen Quellen gewonnen.
 - 2. Es ist von ursprünglicher Reinheit.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40060565","since":"2004-12-21","amended_by":"BGBl. II Nr. 500/2004"} -->
+
+**Anforderungen an natürliches Mineralwasser**
+§ 2a. (1) In natürlichem Mineralwasser dürfen die in Anhang III genannten Bestandteile nur bis zu den darin festgelegten Grenzwerten enthalten sein. Diese Bestandteile müssen im Wasser natürlich vorkommen und dürfen nicht aus einer etwaigen Verunreinigung der Quelle stammen.
+(2) Für die Analyse der in Anhang III genannten Bestandteile sind die in Anhang IV genannten Leistungsmerkmale einzuhalten.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40000060","since":"1999-09-10"} -->
 
@@ -50,14 +57,17 @@ language_status: "official"
 - 4. Erfüllt das aus der Quelle gewonnene natürliche Mineralwasser oder Quellwasser nicht mehr die mikrobiologischen Anforderungen gemäß § 3, enthält es chemische Verunreinigungen oder geben sonstige Umstände einen Hinweis auf eine Verunreinigung der Quelle, so unterlässt der Abfüller unverzüglich jede Gewinnung und Abfüllung zum Zweck des Inverkehrbringens solange, bis die Ursache der Verunreinigung beseitigt ist und das Wasser wieder den mikrobiologischen und chemischen Anforderungen entspricht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40000062","since":"1999-09-10"} -->
+<!-- {"label":"§ 5","id":"NOR40060567","since":"2004-12-21","amended_by":"BGBl. II Nr. 500/2004"} -->
 
 § 5. (1) Die Behandlung natürlichen Mineralwassers und Quellwassers erfolgt nur nach den Grundsätzen, dass keine Stoffe zugesetzt werden dürfen, ausgenommen das Versetzen oder Wiederversetzen mit Kohlendioxid; insbesondere dürfen keine Verfahren, welche den Keimgehalt verändern könnten, angewandt werden.
 (2) Folgende Verfahren für die Behandlung von natürlichem Mineralwasser und Quellwasser sind zulässig:
 - 1. das Abtrennen unbeständiger Inhaltsstoffe, wie Eisen- und Schwefelverbindungen durch Filtration oder Dekantation gegebenfalls nach Belüftung;
 - 2. das Abtrennen von Eisen-, Mangan- und Schwefelverbindungen sowie von Arsen bestimmter Wässer durch eine Behandlung unter Verwendung von mit Ozon angereicherter Luft;
 - 3. der vollständige oder teilweise Entzug des freien Kohlendioxids durch ausschließlich physikalische Verfahren.
-(3) Die Zusammensetzung des natürlichen Mineralwassers darf durch eine Behandlung gemäß Abs. 2 Z 1 und 2 in den wesentlichen, seine Eigenschaften bestimmenden Bestandteilen nicht verändert werden.
+(3) Die Zusammensetzung des natürlichen Mineralwassers und Quellwassers darf durch eine Behandlung gemäß Abs. 2 Z 1 und 2 in den wesentlichen, seine Eigenschaften bestimmenden Bestandteilen nicht verändert werden.
+(4) Die Behandlung von natürlichem Mineralwasser und Quellwasser mit ozonangereicherter Luft gemäß Abs. 2 Z 2 ist nur zulässig, wenn
+- 1. das Wasser vor der Behandlung den mikrobiologischen Kriterien gemäß § 3 entspricht, und
+- 2. die Behandlung nicht zur Bildung von Rückständen führt, deren Konzentrationen die Grenzwerte gemäß Anhang V überschreiten oder ein gesundheitliches Risiko darstellen können.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40000063","since":"1999-09-10"} -->
@@ -66,26 +76,22 @@ language_status: "official"
 (2) Die zur Abfüllung verwendeten Behältnisse sind mit einem Verschluss zu versehen, der geeignet ist, Veränderungen der Eigenschaften oder Verunreinigungen des Wassers zu verhindern.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40000064","since":"1999-09-10"} -->
+<!-- {"label":"§ 7","id":"NOR40060569","since":"2004-12-21","amended_by":"BGBl. II Nr. 500/2004"} -->
 
-Besondere Bestimmungen für Quellwasser
-§ 7. Quellwasser muss den Anforderungen der
-- 1. Verordnung über Wasser für den menschlichen Gebrauch, BGBl. II Nr. 235/1998, in der jeweils geltenden Fassung, sofern diese nicht im Widerspruch zu § 3 stehen,
-- 2. Trinkwasser-Pestizidverordnung, BGBl. Nr. 448/1991, in der jeweils geltenden Fassung und
-- 3. Trinkwasser-Nitratverordnung, BGBl. Nr. 557/1989, in der jeweils geltenden Fassung
-entsprechen.
+**Besondere Bestimmungen für Quellwasser**
+§ 7. Quellwasser muss den Anforderungen der Verordnung über die Qualität von Wasser für den menschlichen Gebrauch (Trinkwasserverordnung – TWV), BGBl. II Nr. 304/2001, in der jeweils geltenden Fassung, entsprechen. Hinsichtlich der mikrobiologischen Anforderungen gilt § 3 dieser Verordnung.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40000065","since":"1999-09-10"} -->
+<!-- {"label":"§ 8","id":"NOR40060571","since":"2004-12-21","amended_by":"BGBl. II Nr. 500/2004"} -->
 
 § 8. Unbeschadet der Lebensmittelkennzeichnungsverordnung 1993, BGBl. Nr. 72, in der jeweils geltenden Fassung sind Quellwässer wie folgt zu kennzeichnen:
-(1) Die handelsübliche Sachbezeichnung für Quellwässer ist „Quellwasser”:
-- 1. Als „kohlensäurehaltiges Quellwasser” ist ein Wasser zu bezeichnen, das nach einer eventuellen Dekantation und nach der Abfüllung denselben Gehalt an Quellkohlensäure wie am Quellaustritt besitzt, auch wenn das im Verlauf dieser Behandlung und unter Berücksichtigung üblicher technischer Toleranzen frei gewordene Kohlendioxid durch eine entsprechende Menge Kohlendioxids desselben Quellvorkommens ersetzt wurde.
-- 2. Als „Quellwasser mit eigener Quellkohlensäure versetzt” ist ein Wasser zu bezeichnen, dessen Gehalt an Kohlendioxid, das dem gleichen Quellvorkommen entstammt, nach eventueller Dekantation und nach der Abfüllung, höher ist als am Quellaustritt.
-- 3. Als „Quellwasser mit Kohlensäure versetzt” ist ein Wasser zu bezeichnen, das mit Kohlendioxid versetzt wurde, das eine andere Herkunft hat als das Quellvorkommen, aus dem das Wasser stammt.
+(1) Die handelsübliche Sachbezeichnung für Quellwässer ist „Quellwasser“:
+- 1. Als „kohlensäurehaltiges Quellwasser“ ist ein Wasser zu bezeichnen, das nach einer eventuellen Dekantation und nach der Abfüllung denselben Gehalt an Quellkohlensäure wie am Quellaustritt besitzt, auch wenn das im Verlauf dieser Behandlung und unter Berücksichtigung üblicher technischer Toleranzen frei gewordene Kohlendioxid durch eine entsprechende Menge Kohlendioxids desselben Quellvorkommens ersetzt wurde.
+- 2. Als „Quellwasser mit eigener Quellkohlensäure versetzt“ ist ein Wasser zu bezeichnen, dessen Gehalt an Kohlendioxid, das dem gleichen Quellvorkommen entstammt, nach eventueller Dekantation und nach der Abfüllung, höher ist als am Quellaustritt.
+- 3. Als „Quellwasser mit Kohlensäure versetzt“ ist ein Wasser zu bezeichnen, das mit Kohlendioxid versetzt wurde, das eine andere Herkunft hat als das Quellvorkommen, aus dem das Wasser stammt.
 (2) Weitere zwingende Kennzeichnungselemente sind:
 - 1. der Ort der Gewinnung und der Name der Quelle,
-- 2. die Angabe über eine Behandlung, wenn das Wasser gemäß § 5 Abs. 2 Z 2 behandelt wurde.
+- 2. der Hinweis: „Dieses Wasser ist einem zugelassenen Oxidationsverfahren mit ozonangereicherter Luft unterzogen worden“, wenn eine Behandlung gemäß § 5 Abs. 2 Z 2 stattgefunden hat.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40000066","since":"1999-09-10"} -->
@@ -95,24 +101,24 @@ entsprechen.
 (3) Wird auf den Etiketten oder Aufschriften für ein Quellwasser eine andere Handelsbezeichnung als der Name der Quelle oder der Ort ihrer Nutzung verwendet, so muss die Angabe des Ortes oder der Name der Quelle in Buchstaben angebracht sein, die mindestens eineinhalbmal so hoch und breit sind wie der größte Buchstabe, der für diese Handelsbezeichnung benutzt wird; dies gilt sinngemäß auch für die Werbung.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40000067","since":"1999-09-10"} -->
+<!-- {"label":"§ 10","id":"NOR40060573","since":"2004-12-21","amended_by":"BGBl. II Nr. 500/2004"} -->
 
-Besondere Bestimmungen für natürliches Mineralwasser
+**Besondere Bestimmungen für natürliches Mineralwasser**
 § 10. Unbeschadet der Lebensmittelkennzeichnungsverordnung 1993, BGBl. Nr. 72, in der jeweils geltenden Fassung sind natürliche Mineralwässer wie folgt zu kennzeichnen:
-(1) Die handelsübliche Sachbezeichnung für natürliche Mineralwässer ist „natürliches Mineralwasser”:
-- 1. Als „natürliches kohlensäurehaltiges Mineralwasser” ist ein Wasser zu bezeichnen, das nach einer eventuellen Dekantation und nach der Abfüllung denselben Gehalt an Quellkohlensäure wie am Quellaustritt besitzt, auch wenn das im Verlauf dieser Behandlung und unter Berücksichtigung üblicher technischer Toleranzen frei gewordene Kohlendioxid durch eine entsprechende Menge Kohlendioxids desselben Quellvorkommens ersetzt wurde.
-- 2. Als „natürliches Mineralwasser mit eigener Quellkohlensäure versetzt” ist ein Wasser zu bezeichnen, dessen Gehalt an Kohlendioxid, das dem gleichen Quellvorkommen entstammt, nach eventueller Dekantation und nach der Abfüllung, höher ist als am Quellaustritt.
-- 3. Als „natürliches Mineralwasser mit Kohlensäure versetzt” ist ein Wasser zu bezeichnen, das mit Kohlendioxid versetzt wurde,
+(1) Die handelsübliche Sachbezeichnung für natürliche Mineralwässer ist „natürliches Mineralwasser“:
+- 1. Als „natürliches kohlensäurehaltiges Mineralwasser“ ist ein Wasser zu bezeichnen, das nach einer eventuellen Dekantation und nach der Abfüllung denselben Gehalt an Quellkohlensäure wie am Quellaustritt besitzt, auch wenn das im Verlauf dieser Behandlung und unter Berücksichtigung üblicher technischer Toleranzen frei gewordene Kohlendioxid durch eine entsprechende Menge Kohlendioxids desselben Quellvorkommens ersetzt wurde.
+- 2. Als „natürliches Mineralwasser mit eigener Quellkohlensäure versetzt“ ist ein Wasser zu bezeichnen, dessen Gehalt an Kohlendioxid, das dem gleichen Quellvorkommen entstammt, nach eventueller Dekantation und nach der Abfüllung, höher ist als am Quellaustritt.
+- 3. Als „natürliches Mineralwasser mit Kohlensäure versetzt“ ist ein Wasser zu bezeichnen, das mit Kohlendioxid versetzt wurde,
 das eine andere Herkunft hat als das Quellvorkommen, aus dem
 das Wasser stammt.
-- 4. Natürliches Mineralwasser kann zusätzlich als „Säuerling” bezeichnet werden, wenn es aus einer natürlich oder künstlich erschlossenen Quelle stammt, einen natürlichen Gehalt an Kohlendioxid von mehr als 250 mg/l aufweist und, abgesehen von einem weiteren Zusatz an Kohlendioxid, keine anderen Veränderungen erfahren hat. Die Möglichkeit zur Behandlung gemäß § 5 bleibt davon unberührt.
-- 5. Anstelle von „Säuerling” gemäß Z 4 kann die Bezeichnung „Sprudel” für Säuerlinge verwendet werden, die unter natürlichem Gas oder hydrostatischem Druck hervortreten. Der Zusatz von Kohlendioxid zu einem Sprudel ist statthaft.
+- 4. Natürliches Mineralwasser kann zusätzlich als „Säuerling“ bezeichnet werden, wenn es aus einer natürlich oder künstlich erschlossenen Quelle stammt, einen natürlichen Gehalt an Kohlendioxid von mehr als 250 mg/l aufweist und, abgesehen von einem weiteren Zusatz an Kohlendioxid, keine anderen Veränderungen erfahren hat. Die Möglichkeit zur Behandlung gemäß § 5 bleibt davon unberührt.
+- 5. Anstelle von „Säuerling“ gemäß Z 4 kann die Bezeichnung „Sprudel“ für Säuerlinge verwendet werden, die unter natürlichem Gas oder hydrostatischem Druck hervortreten. Der Zusatz von Kohlendioxid zu einem Sprudel ist statthaft.
 (2) Weitere zwingende Kennzeichnungselemente sind:
 - 1. der Ort der Gewinnung und der Name der Quelle,
-- 2. die Angabe der analytischen Zusammensetzung unter Nennung der charakteristischen Bestandteile (Analysenauszug),
-- 3. die Angabe über eine Behandlung, wenn das Wasser gemäß § 5 Abs. 2 Z 2 behandelt wurde,
-- 4. im Zusammenhang mit der Sachbezeichnung die Angaben „Kohlensäure ganz entzogen”, oder „Kohlensäure teilweise entzogen”, wenn eine Behandlung gemäß § 5 Abs. 2 Z 3 stattgefunden hat und
-- 5. die Angabe „fluoridhaltig”, wenn das Wasser mehr als 1,5 mg/l Fluorid enthält. Natürliches Mineralwasser, dessen Gehalt an Fluorid 1,5 mg/l übersteigt, ist zusätzlich zu dieser Angabe mit einem deutlich sicht- und lesbaren Hinweis über den tatsächlichen Fluoridgehalt zu versehen („Enthält x mg/l Fluorid”).
+- 2. die Angabe der analytischen Zusammensetzung unter Nennung der charakteristischen Bestandteile (Analysenauszug); bei einem Gehalt von mehr als 1,5 mg/l Fluorid der vorhandene Fluoridgehalt,
+- 3. der Hinweis: „Dieses Wasser ist einem zugelassenen Oxidationsverfahren mit ozonangereicherter Luft unterzogen worden“, wenn eine Behandlung gemäß § 5 Abs. 2 Z 2 stattgefunden hat; der Hinweis ist in unmittelbarer Nähe des Kennzeichnungselementes gemäß Z 2 anzubringen,
+- 4. im Zusammenhang mit der Sachbezeichnung die Angaben „Kohlensäure ganz entzogen“, oder „Kohlensäure teilweise entzogen“, wenn eine Behandlung gemäß § 5 Abs. 2 Z 3 stattgefunden hat und
+- 5. der Hinweis: „Enthält mehr als 1,5 mg/l Fluorid: Für Säuglinge und Kinder unter 7 Jahren nicht zum regelmäßigen Verzehr geeignet“, wenn das Wasser mehr als 1,5 mg/l Fluorid enthält. Dieser Hinweis ist deutlich lesbar in unmittelbarer Nähe der Sachbezeichnung anzubringen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40000068","since":"1999-09-10"} -->
@@ -122,29 +128,42 @@ das Wasser stammt.
 (3) Wird auf den Etiketten oder Aufschriften für ein natürliches Mineralwasser eine andere Handelsbezeichnung als der Name der Quelle oder der Ort ihrer Nutzung verwendet, so muss die Angabe des Ortes oder der Name der Quelle in Buchstaben angebracht sein, die mindestens eineinhalbmal so hoch und breit sind wie der größte Buchstabe, der für diese Handelsbezeichnung benutzt wird; dies gilt sinngemäß auch für die Werbung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40000069","since":"1999-09-10"} -->
+<!-- {"label":"§ 12","id":"NOR40060575","since":"2004-12-21","amended_by":"BGBl. II Nr. 500/2004"} -->
 
 § 12. (1) Auf Verpackungen und Etiketten sowie bei jeglicher Art von Werbung sind Angaben, Bezeichnungen, Hersteller- oder Handelsmarken, Abbildungen und andere bildliche und nicht bildliche Zeichen untersagt, die:
 - 1. Merkmale vortäuschen, die das natürliche Mineralwasser vor allem hinsichtlich der Herkunft, der Analysenergebnisse oder ähnlicher auf die Garantie für Echtheit abgestellter Angaben nicht besitzt;
-- 2. bei einem abgefüllten Wasser, das nicht gemäß § 13 anerkannt wurde, zu einer Verwechslung mit einem natürlichen Mineralwasser führen können, insbesondere die Angabe „Mineralwasser”.
+- 2. bei einem abgefüllten Wasser, das nicht gemäß § 13 anerkannt wurde, zu einer Verwechslung mit einem natürlichen Mineralwasser führen können, insbesondere die Angabe „Mineralwasser“.
 (2) Hinweise, wonach ein natürliches Mineralwasser Eigenschaften der Verhütung, Behandlung oder Heilung einer menschlichen Krankheit besitzt, sind unzulässig.
 (3) Die in Anhang I aufgeführten Angaben sind jedoch zulässig, sofern die darin festgelegten entsprechenden Kriterien oder, in Ermangelung solcher Kriterien, die durch spezielle Vorschriften festgelegten Kriterien beachtet werden und sofern die Angaben auf physikalisch-chemischen Analysen oder erforderlichenfalls pharmakologischen, physiologischen und klinischen Untersuchungen nach wissenschaftlich anerkannten Verfahren gemäß § 13 Abs. 1 zweiter Absatz beruhen.
-(4) Die Angaben „regt die Verdauung an”, „kann den Gallenfluß fördern”, „kann mild abführend wirken”, „kann harntreibend wirken” oder ähnliche sind als gesundheitsbezogene Angaben zulassungspflichtig gemäß § 9 Abs. 3 LMG 1975.
+(4) Die Angaben „regt die Verdauung an“, „kann den Gallenfluss fördern“, „kann mild abführend wirken“ oder ähnliche Angaben sind zulässig, sofern dies mit dem Schutz der Verbraucher vor Täuschung vereinbar ist.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40000070","since":"1999-09-10"} -->
+<!-- {"label":"§ 13","id":"NOR40060577","since":"2004-12-21","amended_by":"BGBl. II Nr. 500/2004"} -->
 
-Anerkennung für natürliche Mineralwässer
-§ 13. (1) Natürliches Mineralwasser darf nur in Verkehr gebracht werden, wenn es von der Bundesministerin für Frauenangelegenheiten und Verbraucherschutz anerkannt ist. Diese Anerkennung ist auf Antrag zu erteilen, wenn die Voraussetzungen dieser Verordnung erfüllt sind. Mit dem Antrag auf Anerkennung sind Unterlagen - insbesondere Gutachten, die darlegen, dass die Anforderungen dieser Verordnung erfüllt sind - vorzulegen.
+**Anerkennung für natürliche Mineralwässer**
+§ 13. (1) Natürliches Mineralwasser darf nur in Verkehr gebracht werden, wenn es von der Bundesministerin für Gesundheit und Frauen anerkannt ist. Diese Anerkennung ist auf Antrag zu erteilen, wenn die Voraussetzungen dieser Verordnung erfüllt sind. Mit dem Antrag auf Anerkennung sind Unterlagen – insbesondere Gutachten, die darlegen, dass die Anforderungen dieser Verordnung erfüllt sind – vorzulegen.
 Hiezu sind folgende Überprüfungen nach wissenschaftlich anerkannten Verfahren gemäß den Kriterien für die Anwendung der Anforderungen in Anhang II durchzuführen:
-- - geologische, hydrologische und hydrogeologische,
-- - physikalische, physikalisch-chemische und chemische,
-- - mikrobiologische und hygienische,
-- - ernährungsphysiologische bei Wässern mit weniger als 1 000 mg gelöster Mineralstoffe oder weniger als 250 mg freien Kohlendioxids in einem Liter oder bei einer Mineralisierung von mehr als 6,5 g/l.
+- – geologische, hydrologische und hydrogeologische,
+- – physikalische, physikalisch-chemische und chemische,
+- – mikrobiologische und hygienische,
+- – ernährungsphysiologische bei Wässern mit weniger als 1000 mg gelöster Mineralstoffe oder weniger als 250 mg freien Kohlendioxids in einem Liter oder bei einer Mineralisierung von mehr als 6,5 g/l; weiters in jenen Fällen, in denen eine Auslobung gemäß § 12 Abs. 4 erfolgt.
 (2) Der Anerkennung nach Abs. 1 steht die von der zuständigen Behörde eines anderen Staates, der Vertragspartner des EWR-Abkommens ist, für ein natürliches Mineralwasser aus dem Boden dieses Staates oder eines Drittlandes, erteilte amtliche Anerkennung gleich.
-(3) a) Für natürliches Mineralwasser aus dem Boden eines Staates, der nicht Vertragspartner des EWR-Abkommens ist, und das nicht gemäß Abs. 2 von einem Vertragspartner des EWR-Abkommens anerkannt worden ist, gilt Abs. 1.
-- b) Mit dem Antrag auf Anerkennung sind Unterlagen gemäß Abs. 1 sowie eine Bescheinigung der zuständigen Behörde des Staates, in dem das natürliche Mineralwasser gewonnen worden ist, vorzulegen, die bestätigt, dass es den Anforderungen dieser Verordnung entspricht und die Einhaltung der Nutzungsvoraussetzungen seiner Quellen gemäß Anhang II der Richtlinie 80/777/EWG des Rates vom 15. Juli 1980 zur Angleichung der Rechtsvorschriften über die Gewinnung von und den Handel mit natürlichen Mineralwässern gewährleistet ist.
-- c) Die Bescheinigung darf nicht älter als fünf Jahre sein. Sie ist vor Ablauf von fünf Jahren jeweils zu erneuern. Die Anerkennung erlischt, wenn die erneuerte Bescheinigung nicht innerhalb der Frist beim Bundeskanzleramt eingelangt ist; andernfalls ist das Wasser nicht mehr verkehrsfähig.
+  - (3) a) Für natürliches Mineralwasser aus dem Boden eines Staates, der nicht Vertragspartner des EWR-Abkommens ist, und das nicht gemäß Abs. 2 von einem Vertragspartner des EWR-Abkommens anerkannt worden ist, gilt Abs. 1.
+  - b) Mit dem Antrag auf Anerkennung sind Unterlagen gemäß Abs. 1 sowie eine Bescheinigung der zuständigen Behörde des Staates, in dem das natürliche Mineralwasser gewonnen worden ist, vorzulegen, die bestätigt, dass es den Anforderungen dieser Verordnung entspricht und die Einhaltung der Nutzungsvoraussetzungen seiner Quellen gemäß Anhang II der Richtlinie 80/777/EWG des Rates vom 15. Juli 1980 zur Angleichung der Rechtsvorschriften über die Gewinnung von und den Handel mit natürlichen Mineralwässern gewährleistet ist.
+  - c) Die Bescheinigung darf nicht älter als fünf Jahre sein. Sie ist vor Ablauf von fünf Jahren jeweils zu erneuern. Die Anerkennung erlischt, wenn die erneuerte Bescheinigung nicht innerhalb der Frist beim Bundesministerium für Gesundheit und Frauen eingelangt ist; andernfalls ist das Wasser nicht mehr verkehrsfähig.
+(4) Die Anerkennung ist zurückzunehmen, wenn die Voraussetzungen für ihre Erteilung nicht mehr oder nur mehr in eingeschränktem Umfang gegeben sind.
+
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR40060579","since":"2004-12-21","amended_by":"BGBl. II Nr. 500/2004"} -->
+
+**Meldung der Behandlung von natürlichen Mineralwässern und Quellwässern**
+§ 13a. (1) Natürliches Mineralwasser und Quellwasser, das mit ozonangereicherter Luft gemäß § 5 behandelt wurde, darf nur in Verkehr gebracht werden, wenn die Behandlung beim Bundesministerium für Gesundheit und Frauen gemeldet wurde.
+(2) Mit der Meldung gemäß Abs. 1 sind/ist
+- 1. Unterlagen vorzulegen, aus denen hervorgeht, dass
+  - a) der Einsatz einer solchen Behandlung aufgrund der Zusammensetzung des Wassers aus Eisen-, Mangan- und Schwefelverbindungen sowie Arsen gerechtfertigt ist und
+  - b) alle nötigen Maßnahmen getroffen wurden, um die Wirksamkeit und die Unschädlichkeit der Behandlung zu gewährleisten.
+- 2. ein Etikett des natürlichen Mineralwassers oder Quellwassers vorzulegen.
+(3) Die Bundesministerin für Gesundheit und Frauen hat die Anwendung des Verfahrens zu untersagen, wenn die Vorschriften dieser Verordnung nicht eingehalten werden.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40000071","since":"1999-09-10"} -->
@@ -153,16 +172,20 @@ Hiezu sind folgende Überprüfungen nach wissenschaftlich anerkannten Verfahren 
 § 14. Mit Inkrafttreten dieser Verordnung tritt die Mineralwasserverordnung, BGBl. Nr. 552/1994, außer Kraft.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40000072","since":"1999-09-10"} -->
+<!-- {"label":"§ 15","id":"NOR40060580","since":"2004-12-21","amended_by":"BGBl. II Nr. 500/2004"} -->
 
-§ 15. (1) Natürliches Mineralwasser, das nicht dieser Verordnung entspricht, sondern der Mineralwasserverordnung, BGBl. Nr. 552/1994, darf noch bis 30. September 1999 in Verkehr gebracht und bis zum vollständigen Abbau der Bestände in Verkehr belassen werden.
-(2) Quellwasser, das dieser Verordnung nicht entspricht, darf noch bis 30. September 1999 in Verkehr gebracht und bis zum vollständigen Abbau der Bestände in Verkehr belassen werden.
+§ 15. (1) Natürliches Mineralwasser und Quellwasser, das nicht der Verordnung, BGBl. II Nr. 500/2004 entspricht, aber vor deren In-Kraftt-Teten entsprechend den Bestimmungen der Mineralwasser- und Quellwasserverordnung, BGBl. II Nr. 309/1999, abgefüllt und etikettiert wurde, darf bis zum Abbau der Bestände in Verkehr gebracht werden.
+(2) Die in Anhang III genannten Grenzwerte für natürliches Mineralwasser, ausgenommen jene für Fluor und Nickel, sind ab dem 1. Jänner 2006 einzuhalten. Die Grenzwerte für Fluor und Nickel sind ab dem 1. Jänner 2008 einzuhalten. Es gilt der Zeitpunkt der Abfüllung.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40000073","since":"1999-09-10"} -->
+<!-- {"label":"§ 16","id":"NOR40060581","since":"2004-12-21","amended_by":"BGBl. II Nr. 500/2004"} -->
 
-Bezugnahme auf Richtlinien
-§ 16. Durch diese Verordnung werden die Richtlinien 80/777/EWG, ABl. L 229 vom 30. August 1980, und 96/70/EG, ABl. L 299 vom 23. November 1996, in österreichisches Recht umgesetzt.
+**Bezugnahme auf Richtlinien**
+§ 16. Durch diese Verordnung werden die Richtlinien
+- 1. 80/777/EWG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Gewinnung von und den Handel mit natürlichen Mineralwässern (ABl. Nr. L 229 vom 30.8.1980),
+- 2. 96/70/EG des Europäischen Parlaments und des Rates zur Änderung der Richtlinie 80/777/EG des Rates zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Gewinnung von und den Handel mit natürlichen Mineralwässern (ABl. Nr. L 299 vom 23.11.1996),
+- 3. 2003/40/EG der Kommission zur Festlegung des Verzeichnisses, der Grenzwerte und der Kennzeichnung der Bestandteile natürlicher Mineralwässer und der Bedingungen für die Behandlung natürlicher Mineralwässer und Quellwässer mit ozonangereicherter Luft (ABl. Nr. L 126 vom 22.5.2003)
+in österreichisches Recht umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40000094","since":"1999-09-10"} -->
@@ -217,3 +240,68 @@ Außerdem: Beträgt der Gesamtionengehalt mehr als 200 mg/l, darf die chemische 
 | 1.3 | Anweisungen für die klinischen und pharmakologischen Untersuchungen. |
 | 1.3.1 | Die Art der Untersuchungen, die nach wissenschaftlich anerkannten Verfahren vorzunehmen sind, muss den besonderen Eigenschaften des natürlichen Mineralwassers und seinen Wirkungen auf den menschlichen Organismus, zB Diurese, Magen- und Darmfunktion, Ausgleich von Mineralstoffmangel, entsprechen. |
 | 1.3.2 | Die Feststellung, dass eine große Anzahl klinischer Beobachtungen beständige und übereinstimmende Ergebnisse zeigt, kann gegebenenfalls anstelle der Untersuchungen nach 1.3.1 anerkannt werden. In geeigneten Fällen können die klinischen Untersuchungen anstelle der Untersuchungen nach 1.3.1 anerkannt werden, sofern sich mit einer großen Anzahl beständiger und übereinstimmender Beobachtungen die gleichen Ergebnisse erzielen lassen. |
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"NOR40060582","since":"2004-12-21","amended_by":"BGBl. II Nr. 500/2004"} -->
+
+**ANHANG III**
+**Grenzwerte für natürlich vorkommende Bestandteile in natürlichen Mineralwässern**
+| Bestandteile | Grenzwerte (in mg/l) |
+| Antimon | 0,0050 |
+| Arsen | 0,010 (insgesamt) |
+| Barium | 1,0 |
+| Blei | 0,010 |
+| Bor | (*) |
+| Cadmium | 0,003 |
+| Chrom | 0,050 |
+| Cyanid | 0,070 |
+| Fluorid | 5,0 |
+| Kupfer | 1,0 |
+| Nickel | 0,020 |
+| Nitrat | 50(**) |
+| Nitrit | 0,1 |
+| Mangan | 0,50 |
+| Quecksilber | 0,0010 |
+| Selen | 0,010 |
+(*) Die Festlegung eines gemeinschaftsweiten Grenzwertes erfolgt bis zum 1. Jänner 2006.
+(**) Für in Österreich gewonnene natürliche Mineralwässer gilt ein Grenzwert von 25 mg/l.
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"NOR40060583","since":"2004-12-21","amended_by":"BGBl. II Nr. 500/2004"} -->
+
+**ANHANG IV**
+**Leistungsmerkmale (*) für die Analyse der Bestandteile gemäß Anhang III**
+| Bestandteile | Richtigkeit in % des Grenzwertes (Anmerkung 1) | Präzision in % des Grenzwertes (Anmerkung 2) | Nachweisgrenzen in % des Grenzwertes (Anmerkung 3) | Anmerkungen |
+| Antimon | 25 | 25 | 25 |
+| Arsen | 10 | 10 | 10 |
+| Barium | 25 | 25 | 25 |
+| Blei | 10 | 10 | 10 |
+| Bor | siehe Anhang III |
+| Cadmium | 10 | 10 | 10 |
+| Chrom | 10 | 10 | 10 |
+| Cyanid | 10 | 10 | 10 | Anmerkung 4 |
+| Fluorid | 10 | 10 | 10 |
+| Kupfer | 10 | 10 | 10 |
+| Nickel | 10 | 10 | 10 |
+| Nitrat | 10 | 10 | 10 |
+| Nitrit | 10 | 10 | 10 |
+| Mangan | 10 | 10 | 10 |
+| Quecksilber | 20 | 10 | 20 |
+| Selen | 10 | 10 | 10 |
+(*) Die Analyseverfahren zur Messung der Konzentrationen der in Anhang III genannten Bestandteile müssen mindestens dem Grenzwert entsprechende Konzentrationen mit spezifischer Exaktheit, Präzision und Nachweisgrenze messen können. Ungeachtet der Sensitivität des verwendeten Analyseverfahrens wird das Ergebnis mit mindestens genauso vielen Dezimalstellen angegeben wie bei den in Anhang III vorgesehenen Grenzwerten.
+Anmerkung 1: Richtigkeit ist die systematische Messabweichung, die sich als Differenz zwischen dem Mittelwert aus einer großen Anzahl von wiederholten Messungen und dem wahren Wert ergibt.
+Anmerkung 2: Präzision ist die zufällige Messabweichung, die in der Regel als die Standardabweichung (innerhalb einer Messwertreihe und zwischen Messwertreihen) der Streuung von Ergebnissen um den Mittelwert ausgedrückt wird. Eine annehmbare Präzision entspricht der zweifachen relativen Standardabweichung.
+Anmerkung 3: Nachweisgrenze ist
+    - – entweder die dreifache relative Standardabweichung (innerhalb einer Messwertreihe) einer natürlichen Probe mit einer niedrigen Konzentration des Bestandteils oder
+    - – die fünffache relative Standardabweichung (innerhalb einer Messwertreihe) einer Blindprobe.
+Anmerkung 4: Mit dem Verfahren sollte der Gesamtcyanidgehalt in allen Formen bestimmt werden können.
+
+## Anl. 5
+<!-- {"label":"Anl. 5","id":"NOR40060584","since":"2004-12-21","amended_by":"BGBl. II Nr. 500/2004"} -->
+
+**ANHANG V**
+**Grenzwerte für Rückstände in natürlichen Mineralwässern und Quellwässern, die mit ozonangereicherter Luft behandelt wurden**
+| Rückstände der Behandlung | Grenzwerte in (µg/l) |
+| Gelöstes Ozon | 50 |
+| Bromate | 3 |
+| Bromoforme | 1 |
