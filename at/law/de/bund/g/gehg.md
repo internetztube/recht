@@ -341,7 +341,7 @@ festzusetzen.
 - 1. die Wochendienstzeit nach den §§ 50a oder 50b auf die Hälfte herabgesetzt ist oder
 - 2. der Beamte eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt,
 gebühren dem Beamten abweichend vom § 15 Abs. 2 bis 5 keine pauschalierten Nebengebühren der im § 15 Abs. 1 Z 1 und 3 bis 5 angeführten Art. Laufende pauschalierte Nebengebühren dieser Art erlöschen abweichend vom § 15 Abs. 6 mit dem Wirksamwerden einer Maßnahme nach den Z 1 oder 2.
-(2) Sonstige pauschalierte Nebengebühren gebühren in dem Ausmaß, das sich bei Anwendung des § 15 Abs. 2 bis 5 durch die auf Grund der Herabsetzung der Wochendienstzeit oder der Teilzeitbeschäftigung geänderten Verhältnisse ergibt. Die sich daraus ergebende Verringerung solcher pauschalierter Nebengebühren wird abweichend vom § 15 Abs. 6 für den Zeitraum wirksam, für den die Maßnahme nach Z 1 oder 2 gilt.
+(2) Sonstige pauschalierte Nebengebühren gebühren in dem Ausmaß, das sich bei Anwendung des § 15 Abs. 2 bis 5 durch die auf Grund der Herabsetzung der Wochendienstzeit oder der Teilzeitbeschäftigung geänderten Verhältnisse ergibt. Die sich daraus ergebende Verringerung solcher pauschalierter Nebengebühren wird abweichend vom § 15 Abs. 6 für den Zeitraum wirksam, für den die Maßnahme nach Abs. 1 Z 1 oder 2 gilt.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12106682","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
@@ -828,22 +828,24 @@ Beförderung
 <!-- {"label":"§ 38","id":"NOR12109521","since":"1994-01-01","amended_by":"BGBl. Nr. 665/1994"} -->
 
 Exekutivdienst
-§ 38. (1) Dem Beamten des rechtskundigen Dienstes bei den Bundespolizeibehörden und bei den Sicherheitsdirektionen gebührt,
-- 1. solange er im Exekutivdienst oder im wissenschaftlichen Dienst verwendet wird oder mit Aufgaben der Wirtschaftspolizei betraut ist,
-- 2. wenn er infolge eines in seinem Dienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann, eine Exekutivdienstzulage von 989 S. Die Exekutivdienstzulage gebührt auch den Beamten des Höheren Dienstes an Justizanstalten.
+§ 38. (1) Dem Beamten des Höheren Dienstes bei den Bundespolizeibehörden und bei den Sicherheitsdirektionen gebührt,
+- 1. solange er im Exekutivdienst oder im wissenschaftlichen oder amtsärztlichen Dienst verwendet wird oder mit Aufgaben der Wirtschaftspolizei betraut ist,
+- 2. wenn er infolge eines in seinem Dienst erlittenen Dienstunfalles nicht mehr in diesem Dienst verwendet werden kann,
+eine Exekutivdienstzulage von 1 014 S. Die Exekutivdienstzulage gebührt auch den Beamten des Höheren Dienstes an Justizanstalten.
 (2) Von der Exekutivdienstzulage und dem der Exekutivdienstzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 (3) Für die mit der dienstplanmäßigen Tätigkeit verbundene besondere Gefährdung gebührt
-- 1. dem Beamten des höheren Dienstes, der ständig im Bereich einer Justizanstalt (mit Ausnahme der Justizwachschule) leitenden Vollzugsdienst versieht,
+- 1. dem Beamten des Höheren Dienstes, der ständig im Bereich einer Justizanstalt (mit Ausnahme der Justizwachschule) leitenden Vollzugsdienst versieht,
 - 2. dem Beamten, der ständig als Erzieher an Justizanstalten unmittelbaren Gefangenenaufsichtsdienst versieht,
-- 3. dem Beamten des rechtskundigen Dienstes bei den Bundespolizeibehörden und Sicherheitsdirektionen und
-- 4. dem Beamten, der als Erzieher an Justizanstalten unmittelbaren Gefangenenaufsichtsdienst versieht, aber nicht unter Z 2 fällt,
+- 3. dem Beamten des rechtskundigen Dienstes bei den Bundespolizeibehörden und Sicherheitsdirektionen,
+- 4. dem Beamten des amtsärztlichen Dienstes bei den Bundespolizeibehörden und Sicherheitsdirektionen,
+- 5. dem Beamten, der als Erzieher an Justizanstalten unmittelbaren Gefangenenaufsichtsdienst versieht, aber nicht unter Z 2 fällt,
 an Stelle der im § 19b vorgesehenen Nebengebühr eine monatliche Vergütung.
 (4) Die Vergütung beträgt
-- 1. für die unter Abs. 3 Z 1 und 2 angeführten Beamten 9,52%,
-- 2. für die unter Abs. 3 Z 3 angeführten Beamten 6,51%,
-- 3. für die unter Abs. 3 Z 4 angeführten Beamten 6,35%
+- 1. für die unter Abs. 3 Z 1 und 2 angeführten Beamten 10,95%,
+- 2. für die unter Abs. 3 Z 3 angeführten Beamten 7,48%,
+- 3. für die unter Abs. 3 Z 4 und 5 angeführten Beamten 7,30%
 des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung.
-(5) Auf die Vergütung nach den Abs. 3 und 4 sind die für Wachebeamte geltenden Bestimmungen des § 74a Abs. 2 und 4 bis 8 mit der Maßgabe anzuwenden, daß für die im Abs. 3 Z 3 angeführten Beamten die Bestimmungen für die Wachebeamten des Sicherheitswachdienstes gelten.
+(5) Auf die Vergütung nach den Abs. 3 und 4 sind die für Wachebeamte geltenden Bestimmungen des § 74a Abs. 2 und 4 bis 8 mit der Maßgabe anzuwenden, daß für die im Abs. 3 Z 3 und 4 angeführten Beamten die Bestimmungen für die Wachebeamten des Sicherheitswachdienstes gelten.
 
 ## § 38a
 <!-- {"label":"§ 38a","id":"NOR12108240","since":"1994-01-01"} -->
