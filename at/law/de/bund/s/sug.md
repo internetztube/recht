@@ -65,16 +65,16 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, daß die P
 § 6. Arbeitslosen, die Sonderunterstützung bereits bezogen haben, ist auf Antrag der Fortbezug der Sonderunterstützung zu gewähren, sofern nicht die Anspruchsvoraussetzungen für die Gewährung einer im § 4 genannten Pension erfüllt sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12112116","since":"1996-08-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 7","id":"NOR40059386","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 **Krankenversicherung**
 § 7. (1) Die Bezieher von Sonderunterstützung sind gemäß Artikel II Abschnitt 5 des Arbeitslosenversicherungsgesetzes 1977 mit der Maßgabe krankenversichert, daß
 - 1. Dienstnehmer, die während ihres letzten Dienstverhältnisses bei der Versicherungsanstalt des österreichischen Bergbaues krankenversichert waren, bei dieser Versicherungsanstalt, Dienstnehmer, die während des letzten Dienstverhältnisses bei einer Betriebskrankenkasse krankenversichert waren, bei dieser Betriebskrankenkasse, alle übrigen Dienstnehmer bei der Gebietskrankenkasse ihres Wohnortes versicherungszuständig sind,
-- 2. der Beitrag zur Krankenversicherung 7,25 vH beträgt,
+- 2. der Beitrag zur Krankenversicherung 7,4 vH beträgt,
 - 3. als Beitragsgrundlage die Sonderunterstützung einschließlich der Sonderzahlungen (§ 5 Abs. 4) bzw. bei deren Ruhen gemäß § 2 die sich aus § 89 ASVG ergebende Leistung gilt und
 - 4. für die Leistungen aus der Krankenversicherung der Anspruch auf Sonderunterstützung dem Bezug einer Pension gleichsteht.
 (2) Für die Zeit von der Antragstellung auf Zuerkennung der Sonderunterstützung bis zum Erhalt der darüber ergangenen Erledigung sind die §§ 10 Abs. 7, 12 Abs. 5 zweiter Satz und 79 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes, der § 6 Abs. 2 des Gewerblichen Sozialversicherungsgesetzes bzw. der § 6 Abs. 2 des Bauern-Sozialversicherungsgesetzes über die vorläufige Krankenversicherung anzuwenden.
-(3) Abweichend von § 42 des Arbeitslosenversicherungsgesetzes 1977 ist der Krankenversicherungsbeitrag gemäß Abs. 1 Z 2 im Ausmaß von 3,75 vH von der Sonderunterstützung einzubehalten. Dies gilt jedoch nicht für Ansprüche gemäß Art. IV Abs. 3.
+(3) Der Krankenversicherungsbeitrag gemäß Abs. 1 Z 2 ist von der Sonderunterstützung einzubehalten. Dies gilt jedoch nicht für Ansprüche gemäß Art. IV Abs. 3. Das Ausmaß des einbehaltenen Beitrages beträgt bei Bezügen, die vor dem Jahr 2004 angefallen sind, im Jahr 2005 4,25 vH und im Jahr 2006 und im Jahr 2007 4,75 vH. Bei Bezügen, die im Jahr 2004 angefallen sind, beträgt das Ausmaß des Beitrages im Jahr 2005 3,75 vH, im Jahr 2006 4,25 vH und im Jahr 2007 4,75 vH. Bei Bezügen, die im Jahr 2005 oder später anfallen, beträgt der Beitrag in den Jahren 2005 und 2006 4,25 vH und im Jahr 2007 4,75 vH. Ab dem Jahr 2008 ist der Krankenversicherungsbeitrag gemäß Abs. 1 Z 2 in einem Ausmaß, das dem jeweils aktuellen Krankenversicherungsbeitrag für Bezieher einer Pension nach dem ASVG (§ 8 Abs. 1 Z 1 ASVG in Verbindung mit § 73 Abs. 1 Z 1 ASVG) entspricht, von der Sonderunterstützung einzubehalten.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12111609","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -164,7 +164,7 @@ Gleiches gilt in den Fällen der Z 1 auch wenn die Personen am 31. März 1996 ni
 (5) Der Bund hat der Versicherungsanstalt des österreichischen Bergbaues aus der Gebarung Arbeitsmarktpolitik den Aufwand für die Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes in der Höhe von 1 764 764 Schilling abzüglich der Beträge gemäß dem zweiten Satz mit Fälligkeit am 30. April 1996 zu ersetzen. Von vorgenannter Summe sind die Pensionsversicherungsbeiträge (§ 18 Abs. 4), die von den Arbeitgebern für den Monat April 1996 geleistet wurden, abzuziehen.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR40013519","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Art. 5","id":"NOR40059401","since":"2004-12-11","amended_by":"BGBl. I Nr. 136/2004"} -->
 
 Artikel V
 Wirksamkeitsbeginn
@@ -193,6 +193,7 @@ Wirksamkeitsbeginn
 (14) § 13 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 7/1998 tritt mit 1. Jänner 1998 in Kraft und mit Ablauf des 31. Dezember 1999 außer Kraft.
 (15) § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 tritt mit 1. Jänner 2001 in Kraft.
 (16) Art. V Abs. 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit 1. Jänner 2001 in Kraft.
+(17) Die §§ 1 Abs. 2, 4, 5 Abs. 5, 7 Abs. 1 Z 1, 8, 9, 10 Abs. 1, 11, 12 Abs. 1 und 2 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 treten mit 1. Jänner 2005 in Kraft.
 
 ## Art. 6
 <!-- {"label":"Art. 6","id":"NOR12096613","since":"1974-01-01"} -->
