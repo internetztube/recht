@@ -46,7 +46,7 @@ Ziele und leitende Grundsätze von Fachhochschul-Studiengängen
 - 9. Die Lehrveranstaltungen sind einer Bewertung durch die Studierenden zu unterziehen; die Bewertungsergebnisse dienen der Qualitätssicherung und sind für die pädagogisch-didaktische Weiterbildung der Lehrenden heranzuziehen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40029195","since":"2002-05-01","amended_by":"BGBl. I Nr. 58/2002"} -->
+<!-- {"label":"§ 4","id":"NOR40029196","since":"2003-01-01","amended_by":"BGBl. I Nr. 58/2002"} -->
 
 **Studierende**
 § 4. (1) Fachhochschul-Studiengänge sind bei Erfüllung der fachlichen Voraussetzungen, ohne Unterschied der Geburt, des Geschlechts, der Rasse, des Standes, der Klasse und des Bekenntnisses allgemein zugänglich.
@@ -60,17 +60,7 @@ Ziele und leitende Grundsätze von Fachhochschul-Studiengängen
 (5) Wenn es das Ausbildungsziel des betreffenden Studienganges erfordert, haben Studienanfänger mit einer einschlägigen beruflichen Qualifikation Zusatzprüfungen nachzuweisen. Die Benennung der einschlägigen beruflichen Qualifikationen und die Zusatzprüfungen werden vom Fachhochschulrat auf Antrag des Erhalters für den beantragten Studiengang festgelegt oder im Einzelfall, für nicht im Anerkennungsbescheid geregelte Qualifikationen, vom Leiter des Lehrkörpers oder vom Fachhochschulkollegium festgelegt. Diese Entscheidung ist innerhalb von zwei Monaten dem Fachhochschulrat zur Kenntnis zu bringen.
 (6) Studienanfänger mit einschlägiger beruflicher Qualifikation haben die vorgeschriebenen Zusatzprüfungen entweder vor Aufnahme des Studiums abzulegen oder bis zu einem bestimmten Zeitpunkt des Studiums, jedenfalls vor Eintritt in das zweite Studienjahr, nachzuweisen. Im Falle eines Teilzeitstudiums kann eine angemessene Verlängerung dieser Frist vorgesehen werden. Die Zusatzprüfungen und die dafür erforderlichen Qualifikationen können an Einrichtungen der Erwachsenenbildung, die vom Bund als Förderungsempfänger anerkannt sind, an staatlich organisierten Lehrgängen, an privaten Werkmeisterschulen mit Öffentlichkeitsrecht, oder an Einrichtungen, die Fachhochschul-Studiengänge durchführen, abgelegt bzw. erworben werden.
 (7) Ist im Anerkennungsbescheid für einen Studiengang die Beherrschung der deutschen Sprache gefordert, so hat der Studierende den entsprechenden Nachweis zu erbringen.
-(8) Anläßlich der Aufnahme der Studierenden und der Verleihung eines akademischen Grades sind, unbeschadet der Bestimmungen des Bundesstatistikgesetzes 1965, BGBl. Nr. 91, statistische, auch automationsunterstützte, Erhebungen unter Angabe allfälliger Personenkennzeichen zulässig über:
-- 1. Geschlecht, Geburtsdatum und Staatsbürgerschaft des Studierenden;
-- 2. letzter gewöhnlicher Aufenthaltsort des Studierenden vor Beginn des Studiums und Wohnsitz im Zeitpunkt der Erhebung;
-- 3. Beruf der Eltern und deren Stellung im Beruf, Schulbildung der Eltern;
-- 4. Zahl der Geschwister, in Schulausbildung, Berufsausbildung oder beruflicher Tätigkeit;
-- 5. Familienstand, Zahl der Kinder des Studierenden, Berufstätigkeit, Studium des Ehegatten;
-- 6. berufliche Tätigkeit des Studierenden, Bezug der Studienbeihilfe und von Stipendien;
-- 7. Vorbildung des Studierenden;
-- 8. bisherige Studien (Hochschule/Fakultät, Studienrichtung, Fachhochschul-Studiengang);
-- 9. Studien- und Berufsziele des Studierenden.
-Die bei den statistischen Erhebungen in Erfüllung der Auskunftspflicht gemachten Angaben der Studierenden beziehungsweise Absolventen sind geheimzuhalten. Wer der Auskunftspflicht durch Verweigerung der Auskunft nicht nachkommt oder wissentlich unvollständige oder wahrheitswidrige Angaben macht, begeht eine Verwaltungsübertretung, die gemäß § 11 des Bundesstatistikgesetzes geahndet wird. Der Erhalter eines Fachhochschul-Studienganges hat die ausgefüllten Statistikblätter zu sammeln und dem Österreichischen Statistischen Zentralamt zuzuleiten.
+(8) (Anm.: aufgehoben durch BGBl. I Nr. 12/2002)
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40029197","since":"2002-05-01","amended_by":"BGBl. I Nr. 58/2002"} -->
