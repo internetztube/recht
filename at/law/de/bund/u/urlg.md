@@ -1,0 +1,146 @@
+---
+title: "Urlaubsgesetz"
+short: "URLG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 390/1976"
+source_id: "10008376"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Urlaubsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12097970","since":"1976-08-04"} -->
+
+**Abschnitt 1**
+**Erholungsurlaub**
+**Geltungsbereich**
+§ 1. (1) Die Bestimmungen dieses Abschnittes gelten für Arbeitnehmer aller Art, deren Arbeitsverhältnis auf einem privatrechtlichen Vertrag beruht.
+(2) Ausgenommen sind
+- 1. Arbeitsverhältnisse der land- und forstwirtschaftlichen Arbeiter, auf die das Landarbeitsgesetz, BGBl. Nr. 140/1948, anzuwenden ist;
+- 2. Heimarbeiter, auf die das Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, anzuwenden ist;
+- 3. Arbeitsverhältnisse zu einem Land, einem Gemeindeverband oder einer Gemeinde;
+- 4. Arbeitsverhältnisse zum Bund, auf die dienstrechtliche Vorschriften anzuwenden sind, die den Urlaubsanspruch zwingend regeln;
+- 5. Arbeitsverhältnisse zu Stiftungen, Anstalten oder Fonds, auf die das Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, gemäß § 1 Abs. 2 VBG sinngemäß anzuwenden ist;
+- 6. Arbeitsverhältnisse, auf die das Bauarbeiter-Urlaubsgesetz 1972, BGBl. Nr. 414/1972, anzuwenden ist;
+- 7. Arbeitsverhältnisse, auf die das Schauspielergesetz, BGBl. Nr. 441/1922, anzuwenden ist.
+(3) Die §§ 5 und 12 sind auch auf Arbeitsverhältnisse im Sinne des Abs. 2 Z 7 anzuwenden.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12097972","since":"1976-08-04"} -->
+
+**Anrechnungsbestimmungen**
+§ 3. (1) Für die Bemessung des Urlaubsausmaßes sind Dienstzeiten bei demselben Arbeitgeber, die keine längeren Unterbrechungen als jeweils drei Monate aufweisen, zusammenzurechnen. Diese Zusammenrechnung unterbleibt jedoch, wenn die Unterbrechung durch eine Kündigung des Arbeitsverhältnisses seitens des Arbeitnehmers, durch einen vorzeitigen Austritt ohne wichtigen Grund oder eine vom Arbeitnehmer verschuldete Entlassung eingetreten ist.
+(2) Für die Bemessung des Urlaubsausmaßes sind anzurechnen:
+- 1. die in einem anderen Arbeitsverhältnis oder einem Beschäftigungsverhältnis im Sinne des Heimarbeitsgesetzes 1960, BGBl. Nr. 105/61, im Inland zugebrachte Dienstzeit, sofern sie mindestens je sechs Monate gedauert hat;
+- 2. die über die Erfüllung der allgemeinen Schulpflicht hinausgehende Zeit eines Studiums an einer inländischen allgemeinbildenden höheren oder einer berufsbildenden mittleren oder höheren Schule oder einer Akademie im Sinne des Schulorganisationsgesetzes 1962, BGBl. Nr. 242, oder an einer diesen gesetzlich geregelten Schularten vergleichbaren Schule, in dem für dieses Studium nach den schulrechtlichen Vorschriften geltenden Mindestausmaß, höchstens jedoch im Ausmaß von vier Jahren. Als Zeitpunkt des möglichen Studienabschlusses ist bei Studien, die mit dem Schuljahr enden, der 30. Juni und bei Studien, die mit dem Kalenderjahr enden, der 31. Dezember anzusehen. Zeiten des Studiums an einer vergleichbaren ausländischen Schule sind wie inländische Schulzeiten anzurechnen, wenn das Zeugnis einer solchen ausländischen Schule im Sinne der Europäischen Konvention über die Gleichwertigkeit von Reifezeugnissen (BGBl. Nr. 44/1957) oder eines entsprechenden internationalen Abkommens für die Zulassung zu den Universitäten als einem inländischen Reifezeugnis gleichwertig anzusehen ist oder wenn es nach den Bestimmungen des Schulunterrichtsgesetzes (Bundesgesetz vom 6. Februar 1974, BGBl. Nr. 139) über die Nostrifikation ausländischer Zeugnisse nostrifiziert werden kann;
+- 3. die gewöhnliche Dauer eines mit Erfolg abgeschlossenen Hochschulstudiums bis zum Höchstausmaß von fünf Jahren;
+- 4. Zeiten, für welche eine Haftentschädigung gemäß § 13a Abs. 1 oder § 13c Abs. 1 des Opferfürsorgegesetzes 1947, BGBl. Nr. 183, gebührt. Diese Anrechnung findet nicht statt, soweit ein Arbeitsverhältnis während der Haft aufrecht geblieben und aus diesem Grunde für die Urlaubsdauer zu berücksichtigen ist;
+- 5. Zeiten der Tätigkeit als Entwicklungshelfer für eine Entwicklungshilfeorganisation im Sinne des § 1 Abs. 2 des Bundesgesetzes vom 10. Juli 1974, BGBl. Nr. 474;
+- 6. Zeiten einer im Inlande zugebrachten selbständigen Erwerbstätigkeit, sofern sie mindestens je sechs Monate gedauert hat.
+(3) Zeiten nach Abs. 2 Z 1, 5 und 6 sind insgesamt nur bis zum Höchstausmaß von fünf Jahren anzurechnen. Zeiten nach Z 2 sind darüber hinaus bis zu einem Höchstausmaß von weiteren zwei Jahren anzurechnen.
+(4) Fallen anrechenbare Zeiten zusammen, so sind sie für die Bemessung der Urlaubsdauer nur einmal zu berücksichtigen.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12097974","since":"1976-08-04"} -->
+
+**Erkrankung während des Urlaubes**
+§ 5. (1) Erkrankt (verunglückt) ein Arbeitnehmer während des Urlaubes, ohne dies vorsätzlich oder grob fahrlässig herbeigeführt zu haben, so werden auf Werktage fallende Tage der Erkrankung, an denen der Arbeitnehmer durch die Erkrankung arbeitsunfähig war, auf das Urlaubsausmaß nicht angerechnet, wenn die Erkrankung länger als drei Kalendertage gedauert hat.
+(2) Übt ein Arbeitnehmer während seines Urlaubes eine dem Erholungszweck widersprechende Erwerbstätigkeit aus, so findet Abs. 1 keine Anwendung, wenn die Erkrankung (der Unglücksfall) mit dieser Erwerbstätigkeit in ursächlichem Zusammenhang steht.
+(3) Der Arbeitnehmer hat dem Arbeitgeber nach dreitägiger Krankheitsdauer die Erkrankung unverzüglich mitzuteilen. Ist dies aus Gründen, die nicht vom Arbeitnehmer zu vertreten sind, nicht möglich, so gilt die Mitteilung als rechtzeitig erfolgt, wenn sie unmittelbar nach Wegfall des Hinderungsgrundes nachgeholt wird. Bei Wiederantritt des Dienstes hat der Arbeitnehmer ohne schuldhafte Verzögerung ein ärztliches Zeugnis oder eine Bestätigung des zuständigen Krankenversicherungsträgers über Beginn, Dauer und Ursache der Arbeitsunfähigkeit vorzulegen. Erkrankt der Arbeitnehmer während eines Urlaubes im Ausland, so muß dem ärztlichen Zeugnis eine behördliche Bestätigung darüber beigefügt sein, daß es von einem zur Ausübung des Arztberufes zugelassenen Arzt ausgestellt wurde. Eine solche behördliche Bestätigung ist nicht erforderlich, wenn die ärztliche Behandlung stationär oder ambulant in einer Krankenanstalt erfolgte und hierüber eine Bestätigung dieser Anstalt vorgelegt wird. Kommt der Arbeitnehmer diesen Verpflichtungen nicht nach, so ist Abs. 1 nicht anzuwenden.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12097975","since":"1976-08-04"} -->
+
+**Urlaubsentgelt**
+§ 6. (1) Während des Urlaubes behält der Arbeitnehmer den Anspruch auf das Entgelt nach Maßgabe der folgenden Bestimmungen.
+(2) Ein nach Wochen, Monaten oder längeren Zeiträumen bemessenes Entgelt darf für die Urlaubsdauer nicht gemindert werden.
+(3) In allen anderen Fällen ist für die Urlaubsdauer das regelmäßige Entgelt zu zahlen. Regelmäßiges Entgelt ist jenes Entgelt, das dem Arbeitnehmer gebührt hätte, wenn der Urlaub nicht angetreten worden wäre.
+(4) Bei Akkord-, Stück- oder Gedinglöhnen, akkordähnlichen oder sonstigen leistungsbezogenen Prämien oder Entgelten ist das Urlaubsentgelt nach dem Durchschnitt der letzten dreizehn voll gearbeiteten Wochen unter Ausscheidung nur ausnahmsweise geleisteter Arbeiten zu berechnen.
+(5) Durch Kollektivvertrag im Sinne des § 18 Abs. 4 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, kann geregelt werden, welche Leistungen des Arbeitgebers als Urlaubsentgelt anzusehen sind. Die Berechnungsart für die Regelung der Höhe des Urlaubsentgeltes kann durch Kollektivvertrag abweichend von Abs. 3 und 4 geregelt werden.
+(6) Das Urlaubsentgelt ist bei Antritt des Urlaubes für die ganze Urlaubsdauer im voraus zu zahlen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR12097976","since":"1976-08-04"} -->
+
+**Ablöseverbot**
+§ 7. Vereinbarungen zwischen Arbeitgeber und Arbeitnehmer, die für den Nichtverbrauch des Urlaubes Geld oder sonstige vermögenswerte Leistungen des Arbeitgebers vorsehen, sind rechtsunwirksam.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12097977","since":"1976-08-04"} -->
+
+**Aufzeichnungen**
+§ 8. (1) Der Arbeitgeber hat Aufzeichnungen zu führen, aus denen hervorgeht
+- 1. der Zeitpunkt des Dienstantrittes des Arbeitnehmers, die angerechneten Dienstzeiten und die Dauer des dem Arbeitnehmer zustehenden bezahlten Urlaubes;
+- 2. die Zeit, in welcher der Arbeitnehmer seinen bezahlten Urlaub genommen hat;
+- 3. das Entgelt, das der Arbeitnehmer für die Dauer des bezahlten Urlaubes erhalten hat, und der Zeitpunkt der Auszahlung;
+- 4. wenn das Urlaubsjahr nicht nach dem Arbeitsjahr berechnet wird, der Zeitpunkt, ab dem die Umstellung gilt, und die Norm, auf Grund der die Umstellung erfolgt ist, sowie das Ausmaß der dem Arbeitnehmer für den Umstellungszeitraum gebührenden Urlaubsansprüche und der Zeitraum, in dem dieser Urlaub verbraucht wurde.
+(2) Die Verpflichtung nach Abs. 1 ist auch dann erfüllt, wenn diese Angaben aus Aufzeichnungen hervorgehen, die der Arbeitgeber zum Nachweis der Erfüllung anderer Verpflichtungen führt.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12097983","since":"1976-08-04"} -->
+
+**Strafbestimmungen**
+§ 13. Arbeitgeber oder deren gesetzliche Vertreter, die den Bestimmungen des § 8 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde, soweit es sich um Betriebe handelt, die der bergbehördlichen Aufsicht unterstehen, von der Berghauptmannschaft, mit einer Geldstrafe bis 3 000 S zu bestrafen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12097984","since":"1976-08-04"} -->
+
+**Weitergelten von Regelungen**
+§ 14. (1) Im Zeitpunkt des Inkrafttretens dieses Abschnittes bestehende, für die Arbeitnehmer günstigere Regelungen in Kollektivverträgen, Arbeits(Dienst)ordnungen, Betriebsvereinbarungen oder Arbeitsverträgen werden durch die Bestimmungen dieses Bundesgesetzes nicht berührt.
+(2) Im Zeitpunkt des Inkrafttretens dieses Abschnittes bestehende Vereinbarungen durch Kollektivvertrag oder Betriebsvereinbarung in Angelegenheiten, in denen nach den Bestimmungen der §§ 2 Abs. 4 oder 6 Abs. 5 abweichende Regelungen durch Kollektivvertrag oder Betriebsvereinbarung zulässig sind, gelten als solche Regelungen, soweit sie den vorgenannten Bestimmungen entsprechen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12097985","since":"1976-08-04"} -->
+
+**Abschnitt 2**
+**Pflegefreistellung**
+**Geltungsbereich**
+§ 15. (1) Die Bestimmungen dieses Abschnittes gelten für Arbeitnehmer aller Art, deren Arbeitsverhältnis auf einem privatrechtlichen Vertrag beruht.
+(2) Ausgenommen sind
+- 1. Arbeitsverhältnisse der land- und forstwirtschaftlichen Arbeiter, auf die das Landesarbeitsgesetz 1948, BGBl. Nr. 140, anzuwenden ist;
+- 2. Heimarbeiter, auf die das Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961, anzuwenden ist;
+- 3. Arbeitsverhältnisse zu einem Land, einem Gemeindeverband oder einer Gemeinde;
+- 4. Arbeitsverhältnisse zum Bund, auf die dienstrechtliche Vorschriften anzuwenden sind, welche den wesentlichen Inhalt des Arbeitsverhältnisses zwingend regeln;
+- 5. Arbeitsverhältnisse zu Stiftungen, Anstalten oder Fonds, auf die das Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, gemäß § 1 Abs. 2 VBG sinngemäß anzuwenden ist.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12097987","since":"1976-08-04"} -->
+
+**Unabdingbarkeit**
+§ 17. Die Rechte, die dem Arbeitnehmer auf Grund des § 16 zustehen, können durch Arbeitsvertrag, Arbeits(Dienst)ordnung, Betriebsvereinbarung oder Kollektivvertrag weder aufgehoben noch beschränkt werden.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12097988","since":"1976-08-04"} -->
+
+**Günstigere Regelungen**
+§ 18. Gesetzliche Vorschriften, Kollektivverträge, Arbeits- (Dienst)ordnungen, Betriebsvereinbarungen oder Arbeitsverträge, die den Anspruch auf Pflegefreistellung im Sinne des § 16 günstiger regeln, bleiben insoweit unberührt.
+
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR12097996","since":"1976-08-04"} -->
+
+**Artikel VIII**
+**Außerkrafttreten von Vorschriften**
+(1) Mit dem Wirksamwerden des Art. 1 Abschnitt 1 dieses Bundesgesetzes treten außer Kraft:
+- 1. Die §§ 17a, 17b und 17c Angestelltengesetz BGBl. Nr. 292/1921,
+- 2. die §§ 15a, 15b und 15c Gutsangestelltengesetz, BGBl. Nr. 538/1923,
+- 3. § 32 Abs. 2 Kinder- und Jugendlichen-Beschäftigungsgesetz, BGBl. Nr. 146/1948;
+ferner, insoweit nicht die Länder gemäß Art. 21 B VG zur Regelung zuständig sind:
+- 4. das Arbeiterurlaubsgesetz 1959, BGBl. Nr. 24,
+- 5. das Bundesgesetz vom 13. Mai 1964, BGBl. Nr. 108, betreffend Erkrankung während des Urlaubes.
+(2) Soweit in anderen Bundesgesetzen auf die durch dieses Bundesgesetz aufgehobenen Vorschriften verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR12097997","since":"1976-08-04"} -->
+
+**Artikel IX**
+**Übergangsbestimmungen**
+(1) Bis zum Inkrafttreten des § 6 gelten die Bestimmungen der Abs. 2 bis 5 dieses Artikels.
+(2) Während des Urlaubes behält der Arbeitnehmer den Anspruch auf das Entgelt.
+(3) Der Berechnung des Urlaubsentgeltes nach Abs. 2 ist das Entgelt zugrunde zu legen, das sich aus der für den Arbeitnehmer geltenden Normalarbeitszeit ergibt.
+(4) Ist Verpflegung vereinbart und nimmt sie der Arbeitnehmer während des Urlaubes nicht in Anspruch, so ist ihm an ihrer Stelle ein Betrag in der Höhe seiner auf die Dauer des Urlaubes entfallenden Geldbezüge zu vergüten.
+(5) Die Beträge nach Abs. 2 bis 4 sind bis Antritt des Urlaubes für die ganze Urlaubsdauer in voraus zu bezahlen.
+(6) Ein durch dieses Bundesgesetz bewirktes erhöhtes Urlaubsausmaß gebührt erstmals für jenes Urlaubsjahr, das ab dem Inkrafttreten dieses Bundesgesetzes beginnt. Für das Urlaubsjahr, in das der 31. Dezember 1976 fällt, gebührt das zusätzliche Urlaubsausmaß aliquot in der Weise, daß für je begonnene zwei Monate, die in das Jahr 1977 fallen, ein zusätzlicher Urlaubstag gebührt.
