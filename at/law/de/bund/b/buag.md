@@ -614,7 +614,7 @@ Errichtung einer Mitarbeitervorsorgekasse
 (5) Für die Betriebe der Wildbach- und Lawinenverbauung erfolgt die Vorschreibung und Einhebung der mit Verordnung BGBl. II Nr. 120/1998 festgesetzten Zuschläge für den Sachbereich der Winterfeiertagsregelung ab einschließlich dem Zuschlagszeitraum 98/7. Hinsichtlich der Anwendung des § 6 Abs. 4 und 5 für die Winterfeiertage 1998/1999 gilt für Arbeitnehmer in diesen Betrieben, daß als Kalenderjahr im Sinne des § 6 Abs. 4 und als erstes Kalenderjahr im Sinne des § 6 Abs. 5 jeweils das Jahr 1998 heranzuziehen ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40052750","since":"2004-06-23","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 40","id":"NOR40058983","since":"2004-12-16","amended_by":"BGBl. I Nr. 143/2004"} -->
 
 Wirksamkeitsbeginn
 § 40. (1) Dieses Bundesgesetz tritt am 1. Jänner 1973 in Kraft. §§ 13a Abs. 1 Z 5 und 5a, 13e Abs. 1 erster Satz und Abs. 3, 13f Abs. 2, 25a Abs. 7 und 29 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. Nr. 835/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -630,6 +630,7 @@ Wirksamkeitsbeginn
 - 2. Für Anwartschaftsperioden, deren Anwartschaftswochen teils vor, teils nach dem 1. Jänner 2001 liegen, sind für die Berechnung des Urlaubsentgelts und Abfindung für jene Anwartschaftswochen, die vor dem 1. Jänner 2001 liegen, die Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 113/1998 heranzuziehen, für Anwartschaftswochen, die nach dem 31. Dezember 2000 liegen, die Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2000 heranzuziehen.
 (1i) §§ 13a Abs. 1 Z 5a, 13e Abs. 1 erster Satz zweiter Satzteil, 13f Abs. 2 und 13g zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 113/1998 sind auf die Auflösung von Arbeitsverhältnissen bei Insolvenz des Arbeitgebers weiterhin anzuwenden, wenn der Beschluss über die Eröffnung eines Insolvenzverfahrens nach § 1 Abs. 1 Insolvenz-Entgeltsicherungsgesetz (IESG) bzw. über einen anderen Insolvenztatbestand nach § 1 Abs. 1 Z 3 bis 6 IESG vor dem 1. Jänner 2001 gefasst worden ist.
 (1j) § 21a Abs. 8, § 25 Abs. 4 und § 32 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
+(1k) § 13a Abs. 1 und § 13c Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 143/2004 treten mit 1. Jänner 2005 in Kraft.
 (2) Verordnungen zu diesem Bundesgesetz können vor dem im Abs. 1 bezeichneten Zeitpunkt erlassen werden; sie treten frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
 (3) Abschnitt VIa und § 38 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft. § 21 Abs. 1 erster Satz, Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Jänner 2003 in Kraft, soweit nicht durch Verordnung gemäß § 46 Abs. 1 letzter Satz BMVG etwas anderes angeordnet wird.
 (4) Die Urlaubs- und Abfertigungskasse hat nach dem 31. Dezember 2005 jedem Arbeitnehmer mitzuteilen, ob er den Bestimmungen des Abschnittes III unterliegt. Arbeitnehmer, die bis 31. Dezember 2006 keine solche Mitteilung erhalten oder ihre Zuordnung zum Abschnitt III nicht bis 31. Dezember 2006 geltend machen, unterliegen den Bestimmungen des BMVG.
