@@ -66,7 +66,7 @@ Die Wascheinrichtungen für Geschirr und Wäsche müssen von Wasch- und Duschanl
 (16) Am Campingplatz muß einwandfreies Trinkwasser in ausreichender Menge vorhanden sein. Hiebei ist ein täglicher Bedarf von mindestens 50 Liter für jede Person anzunehmen. Eine ausreichende Anzahl von Trinkwasserentnahmestellen ist vorzusehen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12002686","since":"1983-03-01"} -->
+<!-- {"label":"§ 4","id":"LBG40009473","since":"1991-05-17","amended_by":"LGBl. Nr. 47/1991"} -->
 
 **§ 4**
 **Sonstige Einrichtungen**
@@ -87,6 +87,7 @@ Die Wascheinrichtungen für Geschirr und Wäsche müssen von Wasch- und Duschanl
   - d) des nächsten Krankenhauses
   - e) des nächsten Postamtes
   - f) der nächsten Feuerwehr
+  - g) der nächsten Rot Kreuz Rettungsstelle
 - 4. Lage der nächsten Fernsprechstelle.
 
 ## § 5
@@ -245,20 +246,20 @@ auszuweisen. Die Gemeinde hat den Betrieb zu untersagen, wenn hygienische Mißst
 (2) Das Aufstellen von Mobilheimen auf Mobilheimplätzen bedarf keiner Bewilligung nach der Bgld. Bauordnung.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG12002701","since":"1983-03-01"} -->
+<!-- {"label":"§ 20","id":"LBG40009474","since":"1991-05-17","amended_by":"LGBl. Nr. 47/1991"} -->
 
 **§ 20**
 **Begriffsbestimmungen**
 (1) Unter einem Mobilheimplatz ist eine Fläche zu verstehen, die dem Aufstellen von mehr als fünf Mobilheimen vorbehalten ist.
-(2) Mobilheim im Sinne dieses Gesetzes ist ein freistehendes, transportables Gebäude bis zu einer Grundfläche von 40 m2, das nicht der Befriedigung eines ständigen Wohnbedürfnisses, sondern der Erholung während der Freizeit dient. Bei der Ermittlung der Grundfläche werden Vorbauten eingerechnet.
+(2) Mobilheim im Sinne dieses Gesetzes ist ein rechteckiges, freistehendes, transportables Gebäude bis zu einer Grundfläche von 40 m2, das nicht der Befriedigung eines ständigen Wohnbedürfnisses, sondern der Erholung während der Freizeit dient. Bei der Ermittlung der Grundfläche werden Vorbauten eingerechnet.
 (3) Ein auf einem Mobilheimplatz nicht nur vorübergehend aufgestellter Wohnwagen gilt als Mobilheim.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG12002702","since":"1983-03-01"} -->
+<!-- {"label":"§ 21","id":"LBG40009475","since":"1991-05-17","amended_by":"LGBl. Nr. 47/1991"} -->
 
 **§ 21**
 **Flächenwidmung**
-Mobilheimplätze dürfen nur errichtet und betrieben werden, wenn die für die Errichtung und den Betrieb vorgesehenen Flächen im Flächenwidmungsplan als Baugebiet für Erholungs- oder Fremdenverkehrseinrichtungen sind und ein rechtswirksamer Bebauungsplan (Teilbebauungsplan) besteht.
+Mobilheimplätze dürfen nur errichtet und betrieben werden, wenn die für die Errichtung und den Betrieb vorgesehenen Flächen im Flächenwidmungsplan als Baugebiet für Erholungs- oder Fremdenverkehrseinrichtungen gewidmet sind.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG12002703","since":"1983-03-01"} -->
@@ -288,25 +289,25 @@ Mobilheimplätze dürfen nur errichtet und betrieben werden, wenn die für die E
 (3) Sofern im Bebauungsplan (Teilbebauungsplan) oder im Aufstellplan nicht größere Abstände vorgesehen sind, muß der Abstand von Mobilheim zu Mobilheim mindestens zwei Meter betragen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG12002705","since":"1983-03-01"} -->
+<!-- {"label":"§ 24","id":"LBG40009476","since":"1991-05-17","amended_by":"LGBl. Nr. 47/1991"} -->
 
 **§ 24**
 **Gestaltung der Mobilheime**
-(1) Die Mobilheimhöhe darf drei Meter nicht überschreiten.
+(1) Gemessen vom verglichenen Niveau des jeweiligen Aufstellplatzes darf die Höhe des Mobilheimes insgesamt 3,50 m nicht überschreiten.
 (2) Eine Unterkellerung von Mobilheimen ist verboten.
-(3) Im Aufstellplan darf die Errichtung eines leicht demontierbaren Vorbaues (Türvorbauten, Schutzdächer, Freitreppen, offene und geschlossene Veranden, u. dgl.) vorgesehen werden, wenn hiedurch das äußere Erscheinungsbild des Mobilheimplatzes nicht beeinträchtigt wird. Ein Vorbau darf höchstens zwei Drittel der Länge des Mobilheimes betragen und höchstens 2,50 m breit sein.
+(3) Im Aufstellplan darf die Errichtung eines leicht demontierbaren Vorbaues (Türvorbauten, Schutzdächer, Freitreppen, offene und geschlossene Veranden, u. dgl.) vorgesehen werden, wenn hiedurch das äußere Erscheinungsbild des Mobilheimplatzes nicht beeinträchtigt wird. Ein Vorbau darf nur längsseitig angebracht werden und darf höchstens zwei Drittel der Länge des Mobilheimes, jedenfalls aber drei Meter betragen und höchstens 2,50 m breit sein.
 (4) Mobilheime müssen so ausgeführt sein, daß sie den Anforderungen der Sicherheit, der Festigkeit, des Brandschutzes sowie der Hygiene entsprechen.
 (5) Die sichere Verwahrung von Gasflaschen ist zu gewährleisten.
 (6) In jedem Mobilheim ist ein geeignetes Handfeuerlöschgerät in stets gebrauchsfähigem Zustand an gut sichtbarer und leicht erreichbarer Stelle bereitzuhalten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG12002706","since":"1983-03-01"} -->
+<!-- {"label":"§ 25","id":"LBG40009477","since":"1991-05-17","amended_by":"LGBl. Nr. 47/1991"} -->
 
 **§ 25**
 **Gestaltung der Freiflächen**
 (1) Die unbebauten Flächen des Mobilheimplatzes (Freiflächen) sind gärtnerisch auszugestalten und in gepflegtem Zustand zu erhalten.
-(2) Die Errichtung einer Gerätehütte aus schwerentflammbarem Material bis zu einer bebauten Fläche von drei m2 und bis zu einer Höhe von 1,80 m ist unbeschadet der Bestimmung des § 22 Abs. 3 in der von der Bebauung freizuhaltenden Fläche (§ 23 Abs. 2) zulässig.
-(3) Aufstellplätze und Gemeinschaftsflächen dürfen zur Abgrenzung untereinander bis zu einer Höhe von 60 cm eingefriedet werden, wenn hiedurch das einheitliche Erscheinungsbild des Mobilheimplatzes nicht beeinträchtigt wird. Gemauerte Einfriedungen sind nicht gestattet.
+(2) Die Errichtung einer Gerätehütte, die ausschließlich zur Aufbewahrung von Gartenbearbeitungsgeräten, Freizeit- und Sportgeräten und ähnlichem dient, aus schwerentflammbarem Material bis zu einer bebauten Fläche von 4 m2 und bis zu einer Höhe von 2,20 m ist, unbeschadet der Bestimmung des § 22 Abs. 3, in der von der Bebauung freizuhaltenden Fläche (§ 23 Abs. 2) zulässig.
+(3) Aufstellplätze und Gemeinschaftsflächen dürfen zur Abgrenzung untereinander bis zu einer Höhe von einem Meter eingefriedet werden, wenn hiedurch das einheitliche Erscheinungsbild des Mobilheimplatzes nicht beeinträchtigt wird. Gemauerte Einfriedungen sind nicht gestattet.
 
 ## § 26
 <!-- {"label":"§ 26","id":"LBG12002707","since":"1983-03-01"} -->
@@ -328,13 +329,14 @@ Mobilheimplätze dürfen nur errichtet und betrieben werden, wenn die für die E
 (2) Dem für den Bewilligungswerber bestimmten Bewilligungsbescheid ist der Aufstellplan, der dem Verfahren zugrunde lag, anzuschließen; der Aufstellplan bildet einen Bestandteil des Bewilligungsbescheides.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG12002709","since":"1983-03-01"} -->
+<!-- {"label":"§ 28","id":"LBG40009478","since":"1991-05-17","amended_by":"LGBl. Nr. 47/1991"} -->
 
 **§ 28**
-**Anwendung von Bestimmungen des 1. Abschnittes**
-(1) Die Bestimmungen des 1. Abschnittes dieses Gesetzes finden mit Ausnahme der §§ 1, 2 Abs. 1, 4 Abs. 3 und 4 und 8 Abs. 3 sinngemäß Anwendung.
-(2) § 3 Abs. 3, 10 und 12 findet mit der Maßgabe Anwendung, daß für je höchstens 40 Frauen und je höchstens 80 Männer einer Sitzzelle und für je höchstens 100 Männer ein Pissoirstand, für je höchstens 50 Personen eine Waschgelegenheit sowie für je höchstens 100 Personen ein Geschirrspülbecken und ein Wäschespülbecken vorhanden sein müssen.
+**Anwendung des 1. Abschnittes**
+(1) Die Bestimmungen des 1. Abschnittes dieses Gesetzes finden mit Ausnahme der §§ 1, 2 Abs. 1, 4 Abs. 3 und 4 und 8 Abs. 3 Z 1 sinngemäß Anwendung.
+(2) § 3 Abs. 3, 10 und 12 findet mit der Maßgabe Anwendung, daß für je höchstens 80 Frauen und je höchstens 160 Männer eine Sitzzelle und für je höchstens 200 Männer ein Pissoirstand, für je höchstens 100 Personen eine Waschgelegenheit sowie für je höchstens 200 Personen ein Geschirrspülbecken und ein Wäschespülbecken vorhanden sein müssen.
 (3) § 7 Abs. 2 findet Anwendung, wenn die für den Mobilheimplatz vorgesehene Fläche dem § 21 widerspricht.
+(4) § 16 Abs. 3 findet mit der Maßgabe Anwendung, daß die Bezirksverwaltungsbehörde neben der Sperre des gesamten Mobilheimplatzes bei Nichtbefolgung von Aufträgen durch den Betreiber auch die Sperre von einzelnen Aufstellplätzen verfügen kann.
 
 ## § 29
 <!-- {"label":"§ 29","id":"LBG40002040","since":"1983-03-01"} -->
@@ -360,3 +362,17 @@ Mobilheimplätze dürfen nur errichtet und betrieben werden, wenn die für die E
 **§ 30**
 **Eigener Wirkungsbereich der Gemeinde**
 Die in diesem Gesetz geregelten Aufgaben der Gemeinde (§§ 5 Abs. 2, 7 Abs. 1, 18 und 28) sind solche des eigenen Wirkungsbereiches.
+
+## § 31
+<!-- {"label":"§ 31","id":"LBG40009479","since":"1991-05-17","amended_by":"LGBl. Nr. 47/1991"} -->
+
+**§ 31**
+**Wirksamkeitsbeginn und Übergangsbestimmungen**
+(1) Dieses Gesetz tritt am 1. März 1983 in Kraft. Mit Inkrafttreten dieses Gesetzes verliert das Bgld. Campinggesetz vom 15. Dezember 1969, LGBl. Nr. 14/1970 seine Wirksamkeit.
+(2) Bestehende Campingplätze dürfen vorläufig weiterbetrieben werden, sie haben jedoch spätestens ein Jahr nach Inkrafttreten dieses Gesetzes den Bestimmungen dieses Gesetzes zu entsprechen.
+(3) Die im Zeitpunkt des Inkrafttretens dieses Gesetzes bestehenden Mobilheimplätze dürfen vorläufig weiterbetrieben werden. Ihre Inhaber haben jedoch innerhalb von sechs Monaten nach Inkrafttreten dieses Gesetzes bei der Bezirksverwaltungsbehörde um die Bewilligung zur Errichtung des Mobilheimplatzes nach den Bestimmungen dieses Gesetzes anzusuchen. In dem Bescheid, mit dem die Errichtung und der Betrieb eines Mobilheimplatzes bewilligt wird, hat die Bezirksverwaltungsbehörde unbeschadet der Bestimmung des Abs. 4 und unter Bedachtnahme auf Abs. 5 und 6 auch den Zeitpunkt zu bestimmen, bis zu welchem allenfalls notwendige Änderungen durchgeführt sein müssen. Dabei ist darauf Rücksicht zu nehmen, daß eine Gefährdung des Lebens und der Gesundheit der Gäste des Mobilheimplatzes ausgeschlossen wird und die Maßnahmen möglichst ohne unverhältnismäßigen Kostenaufwand durchführbar sind und größere Betriebsstörungen vermieden werden.
+(4) Die Errichtungs- und Betriebsbewilligung gemäß Abs. 3 darf nur für die Dauer von fünf Jahren erteilt werden, wenn die Fläche des Mobilheimplatzes im Flächenwidmungsplan nicht als Baugebiet für Erholungs- oder Fremdenverkehrseinrichtungen ausgewiesen ist oder kein rechtswirksamer Bebauungsplan (Teilbebauungsplan) besteht. Die Frist beginnt mit Rechtskraft der Errichtungsbewilligung zu laufen.
+(5) Die Inhaber von bestehenden Mobilheimplätzen haben diese innerhalb von fünf Jahren nach dem Inkrafttreten dieses Gesetzes den Bestimmungen der §§ 23 Abs. 2, 24 Abs. 3 sowie 26 Abs. 1 und 3 anzupassen.
+(6) § 23 Abs. 3 findet auf bereits aufgestellte Mobilheime keine Anwendung. Jedoch ist auf bestehenden Mobilheimplätzen ein solcher Abstand von Mobilheim zu Mobilheim einzuhalten, daß keine feuerpolizeilichen Bedenken bestehen. Bei Neuvergabe eines Aufstellplatzes eines bestehenden Mobilheimplatzes oder bei Verlängerung eines privatrechtlichen Vertrages über die Benützung eines Aufstellplatzes auf bestehenden Mobilheimplätzen, ist das Mobilheim so aufzustellen, daß der Abstand von Mobilheim zu Mobilheim zwei Meter oder zur Aufstellplatzgrenze zumindest einen Meter beträgt.
+(7) Nach Ablauf von zwei Jahren nach dem Inkrafttreten dieses Gesetzes darf unbeschadet der Bestimmungen der Abs. 4, 5 und 6 ein Mobilheimplatz nur nach Maßgabe der Bestimmungen dieses Gesetzes betrieben werden.
+(8) Die nach Abs. 4 rechtskräftig erteilten Bewilligungen gelten für die Dauer von zehn Jahren, wenn die Fläche des Mobilheimplatzes im Flächenwidmungsplan nicht als Baugebiet für Erholungs- und Fremdenverkehrseinrichtungen ausgewiesen war; sie gelten unbefristet, wenn kein rechtswirksamer Bebauungsplan (Teilbebauungsplan) bestanden hat. Diese Frist beginnt mit Rechtskraft der Errichtungsbewilligung zu laufen.
