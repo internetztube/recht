@@ -92,24 +92,22 @@ language_status: "official"
 (3) Bei Spaltungen im Sinne des Spaltungsgesetzes, Art. I des Gesellschaftsrechtsänderungsgesetzes 1993, BGBl. Nr. 458/1993, gilt als Veräußerer jene Gesellschaft, der die Verbindlichkeiten nach dem Spaltungsplan zuzuordnen sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12111063","since":"1996-01-01","amended_by":"BGBl. Nr. 895/1995"} -->
+<!-- {"label":"§ 7","id":"NOR12117629","since":"1999-10-01","amended_by":"BGBl. I Nr. 120/1999"} -->
 
-Ansprüche gegen ausländische Arbeitgeber ohne Sitz in Österreich
-§ 7. (1) Beschäftigt ein Arbeitgeber ohne Sitz in Österreich, der nicht Mitglied einer kollektivvertragsfähigen Körperschaft in Österreich ist, einen Arbeitnehmer mit gewöhnlichem Arbeitsort in Österreich, so hat dieser Arbeitnehmer Anspruch zumindest auf jenes gesetzliche oder kollektivvertragliche Entgelt, das am Arbeitsort vergleichbaren Arbeitnehmern von vergleichbaren Arbeitgebern gebührt.
-(2) Abs. 1 gilt, unbeschadet des auf das Arbeitsverhältnis anzuwendenden Rechts, zwingend auch für einen Arbeitnehmer, der von einem Arbeitgeber ohne Sitz in Österreich für Arbeiten im Rahmen einer Arbeitskräfteüberlassung oder zur Erbringung einer fortgesetzten Arbeitsleistung nach Österreich entsandt wird. Der Arbeitgeber und dessen Auftraggeber als Unternehmer haften als Gesamtschuldner für die Ansprüche des Arbeitnehmers gemäß der vorstehenden Bestimmung in Verbindung mit Abs. 1.
-(3) Abs. 2 gilt nicht für einen entsandten Arbeitnehmer, der bei
-- 1. Montagearbeiten und Reparaturen im Zusammenhang mit Lieferungen von Anlagen und Maschinen an einen Betrieb oder
-- 2. für die Inbetriebnahme solcher Anlagen und Maschinen nötigen Arbeiten, die von inländischen Arbeitnehmern nicht erbracht werden können,
-beschäftigt wird, wenn diese Arbeiten insgesamt in Österreich nicht länger als drei Monate dauern.
-(4) Arbeitgeber ohne Sitz in Österreich, die Arbeitnehmer in den in Abs. 2 angeführten Fällen nach Österreich entsenden, und deren inländische Auftraggeber haben die für die Entgeltermittlung (Abs. 1) notwendigen Unterlagen (zB Aufzeichnung im Sinne der Richtlinie des Rates über die Pflicht des Arbeitgebers zur Unterrichtung des Arbeitnehmers über die für seinen Arbeitsvertrag oder sein Arbeitsverhältnis geltenden Bedingungen - 91/533/EWG sowie Unterlagen über die Anmeldung des Arbeitnehmers zur Sozialversicherung im Entsendestaat) am Arbeits(Einsatz)ort im Inland bereitzuhalten, sofern für den entsandten Arbeitnehmer in Österreich keine Sozialversicherungspflicht besteht.
-(5) Das Arbeitsinspektorat ist berechtigt, die Arbeitsstelle zu betreten, das Bereithalten der Unterlagen nach Abs. 4 und die Einhaltung der Bestimmungen des Abs. 2 zu überwachen sowie Abschriften von den Unterlagen nach Abs. 4 anzufertigen. Bei innerhalb eines Arbeitstages wechselnden Arbeits(Einsatz)orten sind die erforderlichen Unterlagen am ersten Arbeits(Einsatz)ort bereitzuhalten. Erfolgt eine Kontrolle an einem der anderen Arbeits(Einsatz)orte, sind die Unterlagen binnen 24 Stunden dem Kontrollorgan nachweislich zu übermitteln. Wird ein Verstoß gegen diese Vorschriften festgestellt, kann das Arbeitsinspektorat eine Anzeige an die Bezirksverwaltungsbehörde erstatten. Im übrigen haben die Träger der Sozialversicherung die Einhaltung der sozialversicherungsrechtlichen Bestimmungen und die Bundesämter für Soziales und Behindertenwesen die Einhaltung der Bestimmungen des Arbeitskräfteüberlassungsgesetzes, BGBl. Nr. 196/1988, in der geltenden Fassung hinsichtlich der nach Österreich entsandten Arbeitnehmer zu überwachen.
+**Ansprüche von Arbeitnehmern mit gewöhnlichem Arbeitsort in Österreich gegen ausländische Arbeitgeber ohne Sitz in Österreich**
+§ 7. Beschäftigt ein Arbeitgeber ohne Sitz in Österreich, der nicht Mitglied einer kollektivvertragsfähigen Körperschaft in Österreich ist, einen Arbeitnehmer mit gewöhnlichem Arbeitsort in Österreich, so hat dieser Arbeitnehmer zwingend Anspruch zumindest auf jenes gesetzliche, durch Verordnung festgelegte oder kollektivvertragliche Entgelt, das am Arbeitsort vergleichbaren Arbeitnehmern von vergleichbaren Arbeitgebern gebührt.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR12111064","since":"1996-01-01","amended_by":"BGBl. Nr. 895/1995"} -->
+<!-- {"label":"§ 7a","id":"NOR12117630","since":"1999-10-01","amended_by":"BGBl. I Nr. 120/1999"} -->
 
-§ 7a. Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde im Falle der Z 1 mit einer Geldstrafe von 5 000 S bis 20 000 S, im Wiederholungsfall von 10 000 S bis 40 000 S und in den Fällen der Z 2 mit einer Geldstrafe von 30 000 S bis 120 000 S, im Wiederholungsfall von 60 000 S bis 240 000 S zu bestrafen,
-- 1. wer als Arbeitgeber ohne Sitz in Österreich oder als inländischer Auftraggeber (als Unternehmer) entgegen § 7 Abs. 4 die erforderlichen Unterlagen nicht bereithält oder übermittelt;
-- 2. wer als Unternehmer die Arbeitsleistung eines Arbeitnehmers in Anspruch nimmt, dem das gemäß § 7 gebührende Entgelt vorenthalten wird.
+**Ansprüche gegen ausländische Arbeitgeber ohne Sitz in einem EWR-Mitgliedstaat**
+§ 7a. (1) § 7 gilt, unbeschadet des auf das Arbeitsverhältnis anzuwendenden Rechts, zwingend auch für einen Arbeitnehmer, der von einem Arbeitgeber ohne Sitz in einem Mitgliedstaat des Europäischen Wirtschaftsraumes für Arbeiten im Rahmen einer Arbeitskräfteüberlassung oder zur Erbringung einer fortgesetzten Arbeitsleistung nach Österreich entsandt wird.
+(2) Der Arbeitgeber nach Abs. 1 und dessen Auftraggeber als Unternehmer haften als Gesamtschuldner für die sich nach Abs. 1 ergebenden Entgeltansprüche des Arbeitnehmers.
+(3) Ein entsandter Arbeitnehmer eines im Abs. 1 bezeichneten Arbeitgebers hat unbeschadet des auf das Arbeitsverhältnis anzuwendenden Rechts für die Dauer der Entsendung zwingend Anspruch auf bezahlten Urlaub nach § 2 des Urlaubsgesetzes (UrlG), BGBl. Nr. 390/1976, sofern das Urlaubsausmaß nach den Rechtsvorschriften des Heimatstaates geringer ist; nach Beendigung der Entsendung behält dieser Arbeitnehmer den der Dauer der Entsendung entsprechenden aliquoten Teil der Differenz zwischen dem nach österreichischem Recht höheren Urlaubsanspruch und dem Urlaubsanspruch, der ihm nach den Rechtsvorschriften des Heimatstaates zusteht. Ausgenommen von dieser Urlaubsregelung sind Arbeitnehmer, für die die Urlaubsregelung des Bauarbeiter-Urlaubs- und Abfertigungsgesetzes (BUAG), BGBl. Nr. 414/1972, gilt.
+(4) Für einen entsandten Arbeitnehmer, der bei Montagearbeiten und Reparaturen im Zusammenhang mit Lieferungen von Anlagen und Maschinen an einen Betrieb oder bei für die Inbetriebnahme solcher Anlagen und Maschinen nötigen Arbeiten, die von inländischen Arbeitnehmern nicht erbracht werden können, beschäftigt wird, gilt
+- 1. Abs. 1 nicht, wenn es sich um kollektivvertragliches Entgelt im Sinne des Abs. 1 handelt und diese Arbeiten in Österreich insgesamt nicht länger als drei Monate dauern;
+- 2. Abs. 3 nicht, wenn diese Arbeiten in Österreich insgesamt nicht länger als acht Tage dauern.
+Für Arbeitnehmer, die mit Bauarbeiten, die der Errichtung, der Instandsetzung, der Instandhaltung, dem Umbau oder dem Abriß von Bauwerken dienen, insbesondere mit Aushub, Erdarbeiten, Bauarbeiten im engeren Sinne, Errichtung und Abbau von Fertigbauelementen, Einrichtung oder Ausstattung, Umbau, Renovierung, Reparatur, Abbauarbeiten, Abbrucharbeiten, Wartung, Instandhaltung (Maler- und Reinigungsarbeiten), Sanierung, Reparaturen und Installationen an Anlagen in Kraftwerken beschäftigt sind, gelten die Abs. 1 und 3 jedenfalls ab dem ersten Tag der Beschäftigung in Österreich.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12108891","since":"1995-01-01","amended_by":"BGBl. Nr. 450/1994"} -->
@@ -176,10 +174,10 @@ die Herabsetzung der Normalarbeitszeit vereinbart werden. In Betrieben, in denen
 (2) Läßt der Arbeitnehmer eine entgegen Abs. 1 ausgesprochene Kündigung gegen sich gelten, hat er einen Ersatzanspruch im Sinne des § 29 AngG oder des § 1162b ABGB. Bei der Berechnung dieses Ersatzanspruches ist das ungeschmälerte Entgelt zugrunde zu legen, das zum Beendigungszeitpunkt ohne eine Vereinbarung im Sinne der §§ 11 bis 14 zugestanden wäre.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12112678","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"§ 16","id":"NOR12117633","since":"1999-10-01","amended_by":"BGBl. I Nr. 120/1999"} -->
 
 **Unabdingbarkeit**
-§ 16. Die Rechte, die dem Arbeitnehmer auf Grund der §§ 2 bis 7 zustehen, können durch Arbeitsvertrag oder Normen der kollektiven Rechtsgestaltung weder aufgehoben noch beschränkt werden.
+§ 16. Die Rechte, die dem Arbeitnehmer auf Grund der §§ 2 bis 15 zustehen, können durch Arbeitsvertrag oder Normen der kollektiven Rechtsgestaltung weder aufgehoben noch beschränkt werden.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12112679","since":"1998-01-01","amended_by":"BGBl. I Nr. 139/1997"} -->
