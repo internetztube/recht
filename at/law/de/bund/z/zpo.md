@@ -2842,14 +2842,6 @@ In dem das Verfahren erledigenden Urtheile ist auszusprechen, ob der an den Bekl
 §. 554.
 Kann dem in der Klage gestellten Antrage auf Erlassung eines Zahlungsauftrages nicht stattgegeben werden, so ist, falls sich die Klage zur Bestimmung der Tagsatzung zur mündlichen Verhandlung vor diesem Gerichte eignet, nach Vorschrift des Gesetzes vorzugehen; außer diesem Falle ist die Klage als zur Einleitung des Verfahrens nicht geeignet zurückzuweisen.
 
-## § 555
-<!-- {"label":"§ 555","id":"NOR12020701","since":"1979-10-01"} -->
-
-Zweiter Abschnitt.
-Verfahren in Wechselstreitigkeiten.
-§. 555.
-(Anm.: Aufgehoben durch § 36 Z 16, BGBl. Nr 140/1979)
-
 ## § 556
 <!-- {"label":"§ 556","id":"NOR12020702","since":"1898-01-01"} -->
 
