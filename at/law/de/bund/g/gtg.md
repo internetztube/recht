@@ -148,10 +148,10 @@ wobei unter Tieren und Pflanzen organismen- und standortbedingt allenfalls betro
 (2) Die Behörde hat im Falle des Abs. 1 von Amts wegen oder auf Antrag des Betreibers nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission die Sicherheitsstufe dieser Arbeit mit GVO unter Bedachtnahme auf die Bestimmungen des § 6 mit Bescheid festzustellen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40031695","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
+<!-- {"label":"§ 8","id":"NOR40057786","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Verordnungsermächtigung**
-§ 8. Der Bundesminister für soziale Sicherheit und Generationen hat zur Gewährleistung der Sicherheit (§ 1 2 1) nach dem Stand von Wissenschaft und Technik unter Berücksichtigung internationaler Richtlinien und Empfehlungen nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur
+§ 8. Der Bundesminister für Gesundheit und Frauen hat zur Gewährleistung der Sicherheit (§ 1 2 1) nach dem Stand von Wissenschaft und Technik unter Berücksichtigung internationaler Richtlinien und Empfehlungen nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur
 - 1. Kriterien für die Sicherheitseinstufung und die Zuordnung von Spender- und Empfängerorganismen zu Risikogruppen festzulegen und
 - 2. Beispiele für die Zuordnung von Spender- und Empfängerorganismen zu Risikogruppen anzuführen.
 
@@ -194,10 +194,10 @@ schriftlich mitzuteilen.
 (5) Bei Unfällen gemäß Abs. 3 sind der örtlich zuständige Landeshauptmann sowie die örtlich zuständige Bezirksverwaltungsbehörde und Gemeinde zu verständigen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40031698","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
+<!-- {"label":"§ 12","id":"NOR40057787","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Verordnungsermächtigung**
-§ 12. Der Bundesminister für soziale Sicherheit und Generationen hat nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission unter Bedachtnahme auf die in § 3 Abs. 1 und 2 genannten Grundsätze durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Wirtschaft und Arbeit und mit dem Bundesminister für Bildung, Wissenschaft und Kultur und nach dem Stand von Wissenschaft und Technik und unter Bedachtnahme auf einschlägige Regelungen der EU und sonstiger internationaler Richtlinien und Empfehlungen nähere Bestimmungen
+§ 12. Der Bundesminister für Gesundheit und Frauen hat nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission unter Bedachtnahme auf die in § 3 Abs. 1 und 2 genannten Grundsätze durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Wirtschaft und Arbeit und mit dem Bundesminister für Bildung, Wissenschaft und Kultur und nach dem Stand von Wissenschaft und Technik und unter Bedachtnahme auf einschlägige Regelungen der EU und sonstiger internationaler Richtlinien und Empfehlungen nähere Bestimmungen
 - 1. über organisatorische und technische Sicherheitsmaßnahmen bei Arbeiten mit GVO in geschlossenen Systemen, die für die jeweilige Sicherheitsstufe unter besonderer Berücksichtigung der Art der vorzunehmenden Arbeiten mit GVO notwendig sind,
 - 2. über Anforderungen an gentechnische Anlagen zur Vermeidung, Begrenzung und Beseitigung der Auswirkungen von Unfällen,
 - 3. über Kriterien für die Sicherheitsmaßnahmen in Räumen zur Haltung transgener Pflanzen oder Tiere,
@@ -206,10 +206,10 @@ schriftlich mitzuteilen.
 festzulegen und Beispiele für anerkannte Wirt-Vektor-Systeme anzuführen.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40031699","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
+<!-- {"label":"§ 12a","id":"NOR40057788","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Verordnungsermächtigung**
-§ 12a. (1) Der Bundesminister für soziale Sicherheit und Generationen hat, nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur nach dem Stand von Wissenschaft und Technik und unter Bedachtnahme auf Anhang II Teil C der Richtlinie 90/219/EWG über die Anwendung genetisch veränderter Mikroorganismen in geschlossenen Systemen in der jeweils geltenden Fassung, Typen von GVO aufzulisten, die sicher für die menschliche Gesundheit und die Umwelt sind.
+§ 12a. (1) Der Bundesminister für Gesundheit und Frauen hat, nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur nach dem Stand von Wissenschaft und Technik und unter Bedachtnahme auf Anhang II Teil C der Richtlinie 90/219/EWG über die Anwendung genetisch veränderter Mikroorganismen in geschlossenen Systemen in der jeweils geltenden Fassung, Typen von GVO aufzulisten, die sicher für die menschliche Gesundheit und die Umwelt sind.
 (2) Arbeiten mit GVO in geschlossenen Systemen, bei denen ausschließlich Typen von GVO einbezogen werden, die in dieser Liste angeführt sind, unterliegen nicht den Vorschriften der Abschnitte II. und IVa.
 
 ## § 13
@@ -271,10 +271,10 @@ andernfalls vom Betreiber eine andere geeignete Person zu bestellen ist.
 (8) Von der Bestellung eines Komitees für die biologische Sicherheit gemäß Abs. 1 kann abgesehen werden, wenn die Arbeit mit GVO nur die Lagerung und den innerbetrieblichen Transport von GVO umfaßt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40031714","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
+<!-- {"label":"§ 17","id":"NOR40057789","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Verordnungsermächtigung**
-§ 17. Der Bundesminister für soziale Sicherheit und Generationen hat, soweit dies im Interesse der Sicherheit (§ 1 Z 1) erforderlich ist, nach dem Stand von Wissenschaft und Technik und nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur nähere Bestimmungen über die erforderlichen Erfahrungen im Arbeiten mit GVO und die Kenntnisse insbesondere von Sicherheitsmaßnahmen zu erlassen, über die die Beauftragten für die biologische Sicherheit, die Projektleiter und die Mitglieder eines Komitees für biologische Sicherheit verfügen müssen.
+§ 17. Der Bundesminister für Gesundheit und Frauen hat, soweit dies im Interesse der Sicherheit (§ 1 Z 1) erforderlich ist, nach dem Stand von Wissenschaft und Technik und nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur nähere Bestimmungen über die erforderlichen Erfahrungen im Arbeiten mit GVO und die Kenntnisse insbesondere von Sicherheitsmaßnahmen zu erlassen, über die die Beauftragten für die biologische Sicherheit, die Projektleiter und die Mitglieder eines Komitees für biologische Sicherheit verfügen müssen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12137661","since":"1995-01-01"} -->
@@ -305,10 +305,10 @@ vor Beginn der Arbeiten bei der Behörde unter Anschluss der in der Anlage 1 hie
 vor Beginn der Arbeiten bei der Behörde unter Anschluss der in der Anlage 1 hierfür genannten Unterlagen zu beantragen. Der Antrag und die dazugehörigen Unterlagen sind im Original und in einer Kopie vorzulegen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40031717","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
+<!-- {"label":"§ 21","id":"NOR40057790","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Verordnungsermächtigung**
-§ 21. Der Bundesminister für soziale Sicherheit und Generationen hat, soweit dies unter Bedachtnahme auf die Zweckmäßigkeit, Raschheit und Einfachheit eines Verfahrens zur Prüfung einer Anmeldung gemäß § 19 oder eines Antrages gemäß § 20 und zur Beurteilung der Voraussetzungen gemäß § 23 erforderlich ist, unter Bedachtnahme auf die Gewährleistung der Sicherheit (§ 1 Z 1) und auf den Stand von Wissenschaft und Technik und nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur nähere Bestimmungen über Inhalt, Umfang und Form der der Anmeldung gemäß § 19 oder dem Antrag gemäß § 20 anzuschließenden Unterlagen zu erlassen. In der Verordnung kann auch angeordnet werden, daß diese Unterlagen unter Verwendung der von der Behörde zur Verfügung gestellten Programme auf elektronischen Datenträgern vorzulegen sind.
+§ 21. Der Bundesminister für Gesundheit und Frauen hat, soweit dies unter Bedachtnahme auf die Zweckmäßigkeit, Raschheit und Einfachheit eines Verfahrens zur Prüfung einer Anmeldung gemäß § 19 oder eines Antrages gemäß § 20 und zur Beurteilung der Voraussetzungen gemäß § 23 erforderlich ist, unter Bedachtnahme auf die Gewährleistung der Sicherheit (§ 1 Z 1) und auf den Stand von Wissenschaft und Technik und nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur nähere Bestimmungen über Inhalt, Umfang und Form der der Anmeldung gemäß § 19 oder dem Antrag gemäß § 20 anzuschließenden Unterlagen zu erlassen. In der Verordnung kann auch angeordnet werden, daß diese Unterlagen unter Verwendung der von der Behörde zur Verfügung gestellten Programme auf elektronischen Datenträgern vorzulegen sind.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40031718","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
@@ -356,10 +356,10 @@ vor Beginn der Arbeiten bei der Behörde unter Anschluss der in der Anlage 1 hie
 - 4. eine gutachterliche Befassung des wissenschaftlichen Ausschusses der Gentechnikkommission gemäß §§ 86, 91 und 92 für die Dauer von höchstens drei Wochen, wenn die Behörde ein Feststellungsverfahren gemäß § 7, § 9 Abs. 3 oder § 10 Abs. 3 durchführt oder ein Gutachten gemäß § 26 einholt.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12137669","since":"1995-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40057791","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Behördliches Verfahren bei Arbeiten mit transgenen Tieren**
-§ 26. Bei Arbeiten mit GVO, für die eine Genehmigung des Tierversuches nach dem Tierversuchsgesetz 1988 erforderlich ist, sind die gemäß Anlage 1 lit. B dieses Bundesgesetzes vorzulegenden Unterlagen dem Antrag auf Genehmigung des Tierversuches beizulegen. Die nach dem Tierversuchsgesetz 1988 zuständige Behörde hat vor ihrer Entscheidung im Wege des Bundesministers für Gesundheit, Sport und Konsumentenschutz eine Stellungnahme des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission einzuholen, wenn
+§ 26. Bei Arbeiten mit GVO, für die eine Genehmigung des Tierversuches nach dem Tierversuchsgesetz 1988 erforderlich ist, sind die gemäß Anlage 1 lit. B dieses Bundesgesetzes vorzulegenden Unterlagen dem Antrag auf Genehmigung des Tierversuches beizulegen. Die nach dem Tierversuchsgesetz 1988 zuständige Behörde hat vor ihrer Entscheidung im Wege des Bundesministers für Gesundheit und Frauen eine Stellungnahme des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission einzuholen, wenn
 - 1. über eine Einstufung dieser Arbeit in die Sicherheitsstufe 1 Zweifel bestehen oder
 - 2. bei Arbeiten zu anderen als biomedizinischen Zwecken oder Zwecken der entwicklungsbiologischen Forschung Grund zur Annahme besteht, daß die Artgrenze durchbrochen wird.
 
@@ -380,10 +380,10 @@ vor Beginn der Arbeiten bei der Behörde unter Anschluss der in der Anlage 1 hie
 (4) Über die öffentliche Anhörung ist eine Niederschrift zu erstellen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40031727","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
+<!-- {"label":"§ 29","id":"NOR40057792","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Verordnungsermächtigung**
-§ 29. Der Bundesminister für soziale Sicherheit und Generationen hat, soweit dies im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit der Anhörung erforderlich ist, im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur durch Verordnung nähere Bestimmungen über Kundmachung und Ablauf des Anhörungsverfahrens, Art und Umfang der Einsichtnahme in den Antrag und die dazugehörigen Unterlagen unter besonderer Berücksichtigung der Vertraulichkeit von Daten gemäß § 105, über die Anberaumung und den Ablauf des Anhörungstermines festzulegen.
+§ 29. Der Bundesminister für Gesundheit und Frauen hat, soweit dies im Interesse der Zweckmäßigkeit, Raschheit und Einfachheit der Anhörung erforderlich ist, im Einvernehmen mit dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur durch Verordnung nähere Bestimmungen über Kundmachung und Ablauf des Anhörungsverfahrens, Art und Umfang der Einsichtnahme in den Antrag und die dazugehörigen Unterlagen unter besonderer Berücksichtigung der Vertraulichkeit von Daten gemäß § 105, über die Anberaumung und den Ablauf des Anhörungstermines festzulegen.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR12137673","since":"1995-01-01"} -->
@@ -451,7 +451,7 @@ vor Beginn der Arbeiten bei der Behörde unter Anschluss der in der Anlage 1 hie
 (2) Ist nach dem Stand von Wissenschaft und Technik bei einer Freisetzung bestimmter GVO ein Risiko für die Sicherheit (§ 1 Z 1) auszuschließen, so hat die Behörde auf Antrag eine Freisetzung dieser GVO zu genehmigen, auch wenn die Stufe gemäß Abs. 1 Z 1 nicht durchlaufen ist.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12137680","since":"1995-01-01"} -->
+<!-- {"label":"§ 37","id":"NOR40057794","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Genehmigungsantrag**
 § 37. (1) Jede Freisetzung bedarf der Genehmigung durch die Behörde.
@@ -473,16 +473,16 @@ Methoden und Verfahren zur Vermeidung oder Minimierung der Vermehrung des GVO au
 - 1. diese Informationen der Behörde zu melden,
 - 2. die im Antrag aufgeführten Maßnahmen zu überprüfen und anzupassen und
 - 3. die im Interesse der Sicherheit (§ 1 Z 1) erforderlichen Maßnahmen zu ergreifen.
-(6) Der Antragsteller hat eine Kopie des Antrages (Abs. 2) und der Meldung (Abs. 5) unverzüglich dem Bundesministerium für Umwelt, Jugend und Familie zu übermitteln, welches seine Stellungnahme zu diesem Antrag der Behörde übermittelt.
+(6) Der Antragsteller hat eine Kopie des Antrages (Abs. 2) und der Meldung (Abs. 5) unverzüglich dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln, welches seine Stellungnahme zu diesem Antrag der Behörde übermittelt.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12137681","since":"1995-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR40057796","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Verordnungsermächtigung**
-§ 38. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat, soweit dies unter Bedachtnahme auf die Zweckmäßigkeit, Raschheit und Einfachheit eines Verfahrens zur Prüfung eines Antrages gemäß § 37 Abs. 2 bis 4 und zur Beurteilung der Voraussetzungen gemäß § 40 Abs. 1 erforderlich ist, unter Bedachtnahme auf die Sicherheit (§ 1 Z 1) und auf den Stand von Wissenschaft und Technik und nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, dem Bundesminister für Umwelt, Jugend und Familie, dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Wissenschaft und Forschung durch Verordnung nähere Bestimmungen über Inhalt, Umfang und Form des Antrages gemäß § 37 Abs. 2 bis 4 und der diesem anzuschließenden Unterlagen festzulegen. In der Verordnung kann auch angeordnet werden, daß diese Unterlagen unter Verwendung der von der Behörde zur Verfügung gestellten Programme auf elektronischen Datenträgern vorzulegen sind.
+§ 38. Der Bundesminister Bundesminister für Gesundheit und Frauen hat, soweit dies unter Bedachtnahme auf die Zweckmäßigkeit, Raschheit und Einfachheit eines Verfahrens zur Prüfung eines Antrages gemäß § 37 Abs. 2 bis 4 und zur Beurteilung der Voraussetzungen gemäß § 40 Abs. 1 erforderlich ist, unter Bedachtnahme auf die Sicherheit (§ 1 Z 1) und auf den Stand von Wissenschaft und Technik und nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft (Anm.: richtig: Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft), dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur durch Verordnung nähere Bestimmungen über Inhalt, Umfang und Form des Antrages gemäß § 37 Abs. 2 bis 4 und der diesem anzuschließenden Unterlagen festzulegen. In der Verordnung kann auch angeordnet werden, daß diese Unterlagen unter Verwendung der von der Behörde zur Verfügung gestellten Programme auf elektronischen Datenträgern vorzulegen sind.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12137682","since":"1995-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR40057798","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Behördliches Verfahren**
 § 39. (1) Die Behörde hat dem Antragsteller den Eingang und das Eingangsdatum des Antrages sowie der beigefügten Unterlagen unverzüglich durch Eingangsstempel oder sonst schriftlich zu bestätigen.
@@ -490,9 +490,9 @@ Methoden und Verfahren zur Vermeidung oder Minimierung der Vermehrung des GVO au
 (3) Die Behörde hat vor der Entscheidung über die Genehmigung einer Freisetzung, außer im Fall eines vereinfachten behördlichen Verfahrens gemäß § 42, ein Anhörungsverfahren gemäß § 43 durchzuführen und ein Gutachten des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission einzuholen.
 (4) Die Behörde hat der EFTA-Überwachungsbehörde und dem Ständigen Ausschuß der EFTA-Staaten eine Zusammenfassung des Antrages gemäß § 37 Abs. 2 binnen 30 Tagen nach seinem Eingang zu übermitteln.
 (5) Die Behörde hat
-- a) dem Bundesministerium für Umwelt, Jugend und Familie den Eingang des Antrages (Abs. 1), den Inhalt einer Aufforderung gemäß Abs. 2 und der auf Grund dieser Aufforderung einlangenden weiteren Informationen unverzüglich mitzuteilen,
-- b) das Bundesministerium für Umwelt, Jugend und Familie zum Anhörungsverfahren (§ 43) zu laden und
-- c) dem Bundesministerium für Umwelt, Jugend und Familie ihre Entscheidungen (§§ 40 und 48) und die Meldungen und Mitteilungen des Betreibers (§§ 45 Abs. 3, 46, 47 und 49 Abs. 2) unverzüglich zur Kenntnis zu bringen.
+- a) dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft den Eingang des Antrages (Abs. 1), den Inhalt einer Aufforderung gemäß Abs. 2 und der auf Grund dieser Aufforderung einlangenden weiteren Informationen unverzüglich mitzuteilen,
+- b) das Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zum Anhörungsverfahren (§ 43) zu laden und
+- c) dem Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ihre Entscheidungen (§§ 40 und 48) und die Meldungen und Mitteilungen des Betreibers (§§ 45 Abs. 3, 46, 47 und 49 Abs. 2) unverzüglich zur Kenntnis zu bringen.
 
 ## § 39a
 <!-- {"label":"§ 39a","id":"NOR12142354","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
@@ -525,10 +525,10 @@ Methoden und Verfahren zur Vermeidung oder Minimierung der Vermehrung des GVO au
 (2) Die Mitteilung des Ergebnisses des Ermittlungsverfahrens an eine Partei gemäß § 39a Abs. 1 Z 2 bis 6 hemmt die Frist gemäß § 40 Abs. 1 nicht.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12137685","since":"1995-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR40057802","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Vereinfachtes behördliches Verfahren**
-§ 42. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat, wenn mit der Freisetzung bestimmter GVO genügend Erfahrungen gesammelt worden sind, unter Bedachtnahme auf Art. 6 Abs. 5 der im Anhang XX zum Abkommen über den Europäischen Wirtschaftsraum enthaltenen Richtlinie 90/220/EWG und nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, dem Bundesminister für Umwelt, Jugend und Familie, dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Wissenschaft und Forschung die näheren Bestimmungen für die Durchführung vereinfachter behördlicher Verfahren für die Freisetzung von solchen GVO festzulegen, die im Hinblick auf ihre Sicherheit vergleichbar sind.
+§ 42. Der Bundesminister für Gesundheit und Frauen hat, wenn mit der Freisetzung bestimmter GVO genügend Erfahrungen gesammelt worden sind, unter Bedachtnahme auf Art. 6 Abs. 5 der im Anhang XX zum Abkommen über den Europäischen Wirtschaftsraum enthaltenen Richtlinie 90/220/EWG und nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft (Anm.: richtig: Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft), dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur die näheren Bestimmungen für die Durchführung vereinfachter behördlicher Verfahren für die Freisetzung von solchen GVO festzulegen, die im Hinblick auf ihre Sicherheit vergleichbar sind.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12142357","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
@@ -544,10 +544,10 @@ Methoden und Verfahren zur Vermeidung oder Minimierung der Vermehrung des GVO au
 - f) die Mitglieder des zuständigen wissenschaftlichen Ausschusses.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12137687","since":"1995-01-01"} -->
+<!-- {"label":"§ 44","id":"NOR40057804","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Verordnungsermächtigung**
-§ 44. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat, soweit dies unter Bedachtnahme auf die Zweckmäßigkeit, Raschheit und Einfachheit der Anhörung erforderlich ist, im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung durch Verordnung nähere Bestimmungen über Kundmachung und Ablauf des Anhörungsverfahrens, Art und Umfang der Einsichtnahme in den Antrag und die dazugehörigen Unterlagen, unter besonderer Berücksichtigung der Vertraulichkeit von Daten gemäß § 105, über die Anberaumung und den Ablauf des Anhörungstermines festzulegen.
+§ 44. Der Bundesminister für Gesundheit und Frauen hat, soweit dies unter Bedachtnahme auf die Zweckmäßigkeit, Raschheit und Einfachheit der Anhörung erforderlich ist, im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur durch Verordnung nähere Bestimmungen über Kundmachung und Ablauf des Anhörungsverfahrens, Art und Umfang der Einsichtnahme in den Antrag und die dazugehörigen Unterlagen, unter besonderer Berücksichtigung der Vertraulichkeit von Daten gemäß § 105, über die Anberaumung und den Ablauf des Anhörungstermines festzulegen.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12137688","since":"1995-01-01"} -->
@@ -592,10 +592,10 @@ schriftlich mitzuteilen.
 (4) Bei einem Unfall ist vom Betreiber und erforderlichenfalls von der Behörde eine Kontrolle (Monitoring) der Auswirkungen des Unfalls auf die Sicherheit (§ 1 Z 1) durchzuführen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12137693","since":"1995-01-01"} -->
+<!-- {"label":"§ 50","id":"NOR40057809","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Verordnungsermächtigung**
-§ 50. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann, soweit dies nach dem Stand von Wissenschaft und Technik im Interesse der Sicherheit (§ 1 Z 1) erforderlich ist, nach Anhörung des zuständigen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Wissenschaft und Forschung nähere Vorschriften zur Vermeidung, Begrenzung und Beseitigung der Auswirkungen von Unfällen im Zuge von Freisetzungen erlassen.
+§ 50. Der Bundesminister für Gesundheit und Frauen kann, soweit dies nach dem Stand von Wissenschaft und Technik im Interesse der Sicherheit (§ 1 Z 1) erforderlich ist, nach Anhörung des zuständigen Ausschusses der Gentechnikkommission durch Verordnung im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft (Anm.: richtig: Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft) und dem Bundesminister für Bildung, Wissenschaft und Kultur nähere Vorschriften zur Vermeidung, Begrenzung und Beseitigung der Auswirkungen von Unfällen im Zuge von Freisetzungen erlassen.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12137694","since":"1995-01-01"} -->
@@ -621,10 +621,10 @@ schriftlich mitzuteilen.
 (4) Die Aufzeichnungen müssen zumindest zehn Jahre nach Beendigung der Freisetzung aufbewahrt werden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR12137696","since":"1995-01-01"} -->
+<!-- {"label":"§ 53","id":"NOR40057810","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Verordnungsermächtigung**
-§ 53. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat, soweit dies im Interesse der Sicherheit (§ 1 Z 1) nach dem Stand von Wissenschaft und Technik erforderlich ist, nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, dem Bundesminister für Umwelt, Jugend und Familie, dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Wissenschaft und Forschung nähere Bestimmungen über Inhalt, Art und Form der Aufzeichnungen gemäß § 52 festzulegen.
+§ 53. Der Bundesminister für Gesundheit und Frauen hat, soweit dies im Interesse der Sicherheit (§ 1 Z 1) nach dem Stand von Wissenschaft und Technik erforderlich ist, nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft (Anm.: richtig: Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft), dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur nähere Bestimmungen über Inhalt, Art und Form der Aufzeichnungen gemäß § 52 festzulegen.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR12137697","since":"1995-01-01"} -->
@@ -664,10 +664,10 @@ enthalten muß.
 (5) Wenn auf Grund der Ergebnisse einer Freisetzung nach dem Stand von Wissenschaft und Technik mit dem Inverkehrbringen und der Verwendung des Erzeugnisses keine nachteiligen Auswirkungen auf die Sicherheit (§ 1 Z 1) zu erwarten sind, kann die Behörde auf die Vorlage einer oder mehrerer Unterlagen gemäß Abs. 2 Z 7 lit. b, c oder d sublit. cc, dd oder ee verzichten.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12137699","since":"1995-01-01"} -->
+<!-- {"label":"§ 56","id":"NOR40057813","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Verordnungsermächtigung**
-§ 56. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie, dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Wissenschaft und Forschung unter Bedachtnahme auf die Zweckmäßigkeit, Raschheit und Einfachheit des Antragsverfahrens durch Verordnung nähere Bestimmungen über Inhalt, Umfang und Form der Unterlagen gemäß § 55 Abs. 2 erlassen. Hiebei sind die nach dem Stand von Wissenschaft und Technik zu stellenden Anforderungen und Methoden
+§ 56. Der Bundesminister für Gesundheit und Frauen kann nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, dem Bundesminister für Wirtschaft und Arbeit und dem Bundesminister für Bildung, Wissenschaft und Kultur unter Bedachtnahme auf die Zweckmäßigkeit, Raschheit und Einfachheit des Antragsverfahrens durch Verordnung nähere Bestimmungen über Inhalt, Umfang und Form der Unterlagen gemäß § 55 Abs. 2 erlassen. Hiebei sind die nach dem Stand von Wissenschaft und Technik zu stellenden Anforderungen und Methoden
 - 1. für die Erfassung von Reinheit, Stabilität oder möglicher Toxizität des Erzeugnisses,
 - 2. zum Nachweis, zur Identifikation und Charakterisierung von GVO im Erzeugnis,
 - 3. für die Erfassung der Überlebensdauer und Überlebensbedingungen des im Erzeugnis enthaltenen GVO und
@@ -716,13 +716,13 @@ Liegt eine der in den Z 1 bis 3 genannten Voraussetzungen nicht vor, hat die Beh
 (2) Entsprechend der im Verfahren gemäß Art. 16 und 21 der Richtlinie 90/220/EWG ergehenden Entscheidungen der EFTA-Überwachungsbehörde und der EG-Kommission (erforderlichenfalls des Gemeinsamen EWR-Ausschusses) hat die Behörde das Inverkehrbringen von Erzeugnissen einzuschränken, zu verbieten oder wieder zuzulassen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12137704","since":"1995-01-01"} -->
+<!-- {"label":"§ 61","id":"NOR40057823","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Sicherheitsmaßnahmen**
-§ 61. In Fällen einer drohenden Gefahr für die Sicherheit (§ 1 Z 1) hat der Bundesminister für Gesundheit, Sport und Konsumentenschutz dem Hersteller oder Importeur durch Bescheid aufzutragen, die betroffenen Verkehrskreise über die von den Erzeugnissen ausgehenden Risken und über Sicherheits- und Beseitigungsmaßnahmen zu informieren und erforderlichenfalls zur Rückgabe dieser Erzeugnisse aufzufordern.
+§ 61. In Fällen einer drohenden Gefahr für die Sicherheit (§ 1 Z 1) hat der Bundesminister für Gesundheit und Frauen dem Hersteller oder Importeur durch Bescheid aufzutragen, die betroffenen Verkehrskreise über die von den Erzeugnissen ausgehenden Risken und über Sicherheits- und Beseitigungsmaßnahmen zu informieren und erforderlichenfalls zur Rückgabe dieser Erzeugnisse aufzufordern.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12137705","since":"1995-01-01"} -->
+<!-- {"label":"§ 62","id":"NOR40057824","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Verpackung und Kennzeichnung**
 § 62. (1) Erzeugnisse gemäß § 54 Abs. 1 dürfen nur in den Verkehr gebracht werden, wenn ihre Verpackung und Kennzeichnung der im Antrag (§ 55 Abs. 2) vorgesehenen Verpackung und Kennzeichnung unter Berücksichtigung allfälliger behördlicher Anordnungen gemäß § 58 Abs. 5 und 6 entsprechen.
@@ -733,16 +733,16 @@ Liegt eine der in den Z 1 bis 3 genannten Voraussetzungen nicht vor, hat die Beh
 - 4. genaue Einsatzbedingungen, gegebenenfalls einschließlich der Umweltgegebenheiten oder des geographischen Bereichs der EWR-Staaten, für den sich das Erzeugnis eignet,
 - 5. Angaben über die im Falle einer unbeabsichtigten Verbreitung oder eines Mißbrauchs zu ergreifenden Maßnahmen und
 - 6. spezifische Anleitungen oder Empfehlungen betreffend Lagerung und Handhabung enthält.
-(3) Wenn auf Grund anderer Rechtsvorschriften für bestimmte Arten von Erzeugnissen gemäß § 54 Abs. 1 vergleichbare Kennzeichnungsvorschriften bestehen, hat der Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem zur Vollziehung des diese andere Kennzeichnungsvorschrift enthaltenden Bundesgesetzes berufenen Bundesminister durch Verordnung zu bestimmen, daß auf diese Arten von Erzeugnissen die Kennzeichnungsvorschriften der Abs. 1 und 2 keine Anwendung finden.
-(4) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat - soweit dies im Interesse der Sicherheit (§ 1 Z 1) oder zur Information der Anwender oder Verwender erforderlich ist - unter Bedachtnahme auf einschlägige Richtlinien der EG oder sonstiger internationaler Richtlinien im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für wirtschaftliche Angelegenheiten durch Verordnung zu bestimmen, daß Sachen, die aus Teilen von GVO bestehen oder solche enthalten, ausgenommen solche, die aus GVO oder deren Teilen oder deren Kulturüberständen isoliert wurden, gewerbsmäßig an Dritte nur mit einem oder mehreren in der Verordnung anzuführenden Kennzeichnungselementen gemäß Abs. 2 abgegeben werden dürfen.
+(3) Wenn auf Grund anderer Rechtsvorschriften für bestimmte Arten von Erzeugnissen gemäß § 54 Abs. 1 vergleichbare Kennzeichnungsvorschriften bestehen, hat der Bundesminister für Gesundheit und Frauen im Einvernehmen mit dem zur Vollziehung des diese andere Kennzeichnungsvorschrift enthaltenden Bundesgesetzes berufenen Bundesminister durch Verordnung zu bestimmen, daß auf diese Arten von Erzeugnissen die Kennzeichnungsvorschriften der Abs. 1 und 2 keine Anwendung finden.
+(4) Der Bundesminister für Gesundheit und Frauen hat - soweit dies im Interesse der Sicherheit (§ 1 Z 1) oder zur Information der Anwender oder Verwender erforderlich ist - unter Bedachtnahme auf einschlägige Richtlinien der EG oder sonstiger internationaler Richtlinien im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Wirtschaft und Arbeit durch Verordnung zu bestimmen, daß Sachen, die aus Teilen von GVO bestehen oder solche enthalten, ausgenommen solche, die aus GVO oder deren Teilen oder deren Kulturüberständen isoliert wurden, gewerbsmäßig an Dritte nur mit einem oder mehreren in der Verordnung anzuführenden Kennzeichnungselementen gemäß Abs. 2 abgegeben werden dürfen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12137706","since":"1995-01-01"} -->
+<!-- {"label":"§ 63","id":"NOR40057829","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Soziale Unverträglichkeit**
 § 63. (1) Soziale Unverträglichkeit von Erzeugnissen gemäß § 54 Abs. 1 liegt vor, wenn auf Grund sachlicher Grundlagen anzunehmen ist, daß solche Erzeugnisse zu einer nicht ausgleichbaren Belastung der Gesellschaft oder gesellschaftlicher Gruppen führen könnten, und wenn diese Belastung für die Gesellschaft aus volkswirtschaftlichen, sozialen oder sittlichen Gründen nicht annehmbar erscheint.
-(2) Die Bundesregierung hat auf Vorschlag des Bundesministers für Gesundheit, Sport und Konsumentenschutz das gewerbsmäßige Inverkehrbringen solcher Erzeugnisse gemäß § 54 Abs. 1 durch Verordnung zu untersagen, deren Inverkehrbringen eine soziale Unverträglichkeit erwarten läßt.
-(3) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat nach Anhörung der Gentechnikkommission einen Vorschlag gemäß Abs. 2 zu erstatten, sobald abzusehen ist, daß solche Erzeugnisse in Österreich gewerbsmäßig in den Verkehr gebracht werden könnten.
+(2) Die Bundesregierung hat auf Vorschlag des Bundesministers für Gesundheit und Frauen das gewerbsmäßige Inverkehrbringen solcher Erzeugnisse gemäß § 54 Abs. 1 durch Verordnung zu untersagen, deren Inverkehrbringen eine soziale Unverträglichkeit erwarten läßt.
+(3) Der Bundesminister für Gesundheit und Frauen hat nach Anhörung der Gentechnikkommission einen Vorschlag gemäß Abs. 2 zu erstatten, sobald abzusehen ist, daß solche Erzeugnisse in Österreich gewerbsmäßig in den Verkehr gebracht werden könnten.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12137707","since":"1995-01-01"} -->
@@ -787,14 +787,14 @@ bestimmte Zwecke
 § 67. Arbeitgebern und Versicherern einschließlich deren Beauftragten und Mitarbeitern ist es verboten, Ergebnisse von Genanalysen von ihren Arbeitnehmern, Arbeitsuchenden oder Versicherungsnehmern oder Versicherungswerbern zu erheben, zu verlangen, anzunehmen oder sonst zu verwerten.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12137711","since":"1995-01-01"} -->
+<!-- {"label":"§ 68","id":"NOR40057830","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Einrichtungen zur Durchführung von Genanalysen am Menschen zu**
 **medizinischen Zwecken**
 § 68. (1) Die Durchführung von Genanalysen im Sinne des § 65 Abs. 1 Z 1 darf nur in hiefür zugelassenen Einrichtungen erfolgen.
-(2) Die Zulassung ist vom Leiter der Einrichtung, in der die Durchführung von derartigen Genanalysen beabsichtigt ist, beim Bundesminister für Gesundheit, Sport und Konsumentenschutz zu beantragen.
-(3) Die Zulassung ist vom Bundesminister für Gesundheit, Sport und Konsumentenschutz nach Anhörung des zuständigen wissenschaftlichen Ausschusses zu erteilen, wenn auf Grund der personellen und sachlichen Ausstattung eine dem Stand von Wissenschaft und Technik entsprechende Durchführung der Genanalysen und der Schutz der dabei anfallenden genanalytischen Daten gemäß § 71 sichergestellt ist.
-(4) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat die Zulassung, wenn die Voraussetzungen für ihre Erteilung nicht mehr gegeben sind, zu widerrufen oder bei Vorliegen schwerer Mängel sonst geeignete Auflagen, verbunden mit der Anordnung aufzuerlegen, bis zur Erfüllung dieser Auflagen keine Genanalysen gemäß § 65 Abs. 1 Z 1 mehr durchzuführen.
+(2) Die Zulassung ist vom Leiter der Einrichtung, in der die Durchführung von derartigen Genanalysen beabsichtigt ist, beim Bundesminister für Gesundheit und Frauen zu beantragen.
+(3) Die Zulassung ist vom Bundesminister für Gesundheit und Frauen nach Anhörung des zuständigen wissenschaftlichen Ausschusses zu erteilen, wenn auf Grund der personellen und sachlichen Ausstattung eine dem Stand von Wissenschaft und Technik entsprechende Durchführung der Genanalysen und der Schutz der dabei anfallenden genanalytischen Daten gemäß § 71 sichergestellt ist.
+(4) Der Bundesminister für Gesundheit und Frauen hat die Zulassung, wenn die Voraussetzungen für ihre Erteilung nicht mehr gegeben sind, zu widerrufen oder bei Vorliegen schwerer Mängel sonst geeignete Auflagen, verbunden mit der Anordnung aufzuerlegen, bis zur Erfüllung dieser Auflagen keine Genanalysen gemäß § 65 Abs. 1 Z 1 mehr durchzuführen.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR12137712","since":"1995-01-01"} -->
@@ -832,10 +832,10 @@ der untersuchten Person zu empfehlen, ihren möglicherweise betroffenen Verwandt
 (2) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, bleiben das Datenschutzgesetz, BGBl. Nr. 565/1978, sowie Vorschriften, die besondere Verschwiegenheits- oder Meldepflichten beinhalten, unberührt.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12137715","since":"1995-01-01"} -->
+<!-- {"label":"§ 72","id":"NOR40057831","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Verordnungsermächtigung**
-§ 72. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat, wenn dies zur Sicherung einer einwandfreien Durchführung von Genanalysen und von damit im Zusammenhang stehenden Beratungen geboten ist, im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung unter Bedachtnahme auf den jeweiligen Stand von Wissenschaft und Technik nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung nähere Vorschriften über die personelle und sachliche Ausstattung der Einrichtungen gemäß § 68, die Veranlassung der Genanalysen gemäß § 65 Abs. 1 Z 1, die gemäß § 65 Abs. 2 und 3 zu erteilende Aufklärung, die Beratung gemäß § 69 Abs. 2 und den Datenschutz vorzuschreiben.
+§ 72. Der Bundesminister für Gesundheit und Frauen hat, wenn dies zur Sicherung einer einwandfreien Durchführung von Genanalysen und von damit im Zusammenhang stehenden Beratungen geboten ist, im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur unter Bedachtnahme auf den jeweiligen Stand von Wissenschaft und Technik nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission durch Verordnung nähere Vorschriften über die personelle und sachliche Ausstattung der Einrichtungen gemäß § 68, die Veranlassung der Genanalysen gemäß § 65 Abs. 1 Z 1, die gemäß § 65 Abs. 2 und 3 zu erteilende Aufklärung, die Beratung gemäß § 69 Abs. 2 und den Datenschutz vorzuschreiben.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12137716","since":"1995-01-01"} -->
@@ -853,25 +853,25 @@ der untersuchten Person zu empfehlen, ihren möglicherweise betroffenen Verwandt
 und nur dann durchgeführt werden, wenn nach dem Stand von Wissenschaft und Technik ausgeschlossen werden kann, daß dadurch eine Veränderung des Erbmaterials der Keimbahn erfolgt. Ist nach dem Stand von Wissenschaft und Technik das Risiko einer Veränderung des Erbmaterials der Keimbahn nicht völlig auszuschließen, so darf die somatische Gentherapie nur angewendet werden, wenn dieses Risiko von dem von der Anwendung der somatischen Gentherapie zu erwartenden Vorteil für die Gesundheit dieses Menschen überwogen wird, und nur bei Menschen, die mit Sicherheit keine Nachkommen haben können; Zellen der Keimbahn eines auf diese Weise behandelten Menschen dürfen nicht zur Herstellung von Embryonen außerhalb des Körpers einer Frau verwendet werden.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12137718","since":"1995-01-01"} -->
+<!-- {"label":"§ 75","id":"NOR40057832","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Einrichtungen zur Durchführung der somatischen Gentherapie**
 § 75. (1) Eine somatische Gentherapie an Menschen darf nur von einem Arzt in einer gemäß Abs. 3 zugelassenen Krankenanstalt durchgeführt werden.
-(2) Die Zulassung ist vom ärztlichen Leiter der Krankenanstalt, in der die Anwendung einer somatischen Gentherapie beabsichtigt ist, beim Bundesminister für Gesundheit, Sport und Konsumentenschutz zu beantragen.
-(3) Die Zulassung ist vom Bundesminister für Gesundheit, Sport und Konsumentenschutz nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission zu erteilen, wenn auf Grund der personellen und sachlichen Ausstattung eine dem Stand von Wissenschaft und Technik entsprechende Durchführung der somatischen Gentherapie am Menschen und der besondere Schutz allenfalls anfallender genanalytischer Daten gemäß § 71 sichergestellt ist.
-(4) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat die Zulassung, wenn die Voraussetzungen für ihre Erteilung nicht mehr gegeben sind, zu widerrufen und bei Vorliegen schwerer Mängel geeignete Auflagen, verbunden mit der Anordnung aufzuerlegen, bis zur Erfüllung dieser Auflagen keine somatische Gentherapie am Menschen mehr durchzuführen.
+(2) Die Zulassung ist vom ärztlichen Leiter der Krankenanstalt, in der die Anwendung einer somatischen Gentherapie beabsichtigt ist, beim Bundesminister für Gesundheit und Frauen zu beantragen.
+(3) Die Zulassung ist vom Bundesminister für Gesundheit und Frauen nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission zu erteilen, wenn auf Grund der personellen und sachlichen Ausstattung eine dem Stand von Wissenschaft und Technik entsprechende Durchführung der somatischen Gentherapie am Menschen und der besondere Schutz allenfalls anfallender genanalytischer Daten gemäß § 71 sichergestellt ist.
+(4) Der Bundesminister für Gesundheit und Frauen hat die Zulassung, wenn die Voraussetzungen für ihre Erteilung nicht mehr gegeben sind, zu widerrufen und bei Vorliegen schwerer Mängel geeignete Auflagen, verbunden mit der Anordnung aufzuerlegen, bis zur Erfüllung dieser Auflagen keine somatische Gentherapie am Menschen mehr durchzuführen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12137719","since":"1995-01-01"} -->
+<!-- {"label":"§ 76","id":"NOR40057833","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Klinische Prüfungen zum Zweck der somatischen Gentherapie**
-§ 76. Die Vorschriften des Arzneimittelgesetzes über klinische Prüfungen gelten für die klinische Prüfung im Rahmen einer somatischen Gentherapie am Menschen mit der Maßgabe, daß eine solche klinische Prüfung nur durchgeführt werden darf, wenn hiefür eine Genehmigung des Bundesministers für Gesundheit, Sport und Konsumentenschutz vorliegt.
+§ 76. Die Vorschriften des Arzneimittelgesetzes über klinische Prüfungen gelten für die klinische Prüfung im Rahmen einer somatischen Gentherapie am Menschen mit der Maßgabe, daß eine solche klinische Prüfung nur durchgeführt werden darf, wenn hiefür eine Genehmigung des Bundesministers für Gesundheit und Frauen vorliegt.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12137720","since":"1995-01-01"} -->
+<!-- {"label":"§ 77","id":"NOR40057834","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Behördliche Entscheidung**
-§ 77. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat über Antrag des Prüfungsleiters nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission und des Arzneimittelbeirates - soweit dessen Befassung auf Grund des Anlaßfalles im Arzneimittelgesetz vorgesehen ist - eine Genehmigung zur Durchführung einer klinischen Prüfung zum Zweck der somatischen Gentherapie am Menschen zu erteilen, wenn die Voraussetzungen der §§ 74 und 75 erfüllt sind und - falls im Rahmen einer klinischen Prüfung zum Zweck der somatischen Gentherapie am Menschen GVO verwendet werden - keine Freisetzung dieser GVO als Folge der durchgeführten Gentherapie zu erwarten ist, außer es liegt eine Genehmigung zur Freisetzung (§ 40) vor.
+§ 77. Der Bundesminister für Gesundheit und Frauen hat über Antrag des Prüfungsleiters nach Anhörung des zuständigen wissenschaftlichen Ausschusses der Gentechnikkommission und des Arzneimittelbeirates - soweit dessen Befassung auf Grund des Anlaßfalles im Arzneimittelgesetz vorgesehen ist - eine Genehmigung zur Durchführung einer klinischen Prüfung zum Zweck der somatischen Gentherapie am Menschen zu erteilen, wenn die Voraussetzungen der §§ 74 und 75 erfüllt sind und - falls im Rahmen einer klinischen Prüfung zum Zweck der somatischen Gentherapie am Menschen GVO verwendet werden - keine Freisetzung dieser GVO als Folge der durchgeführten Gentherapie zu erwarten ist, außer es liegt eine Genehmigung zur Freisetzung (§ 40) vor.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12137721","since":"1995-01-01"} -->
@@ -961,14 +961,15 @@ verursacht worden ist.
 (2) Eine Verpflichtung zur Deckungsvorsorge besteht nicht, wenn der Bund oder ein Land Betreiber ist.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12137723","since":"1994-07-13"} -->
+<!-- {"label":"§ 80","id":"NOR40057838","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
-V. ABSCHNITT
-Gentechnikkommission und Gentechnikbuch Einrichtung einer Gentechnikkommission
-§ 80. Zur Beratung über alle sich aus der Vollziehung dieses Gesetzes ergebenden Fragen und zur Erstellung des Gentechnikbuches werden beim Bundesministerium für Gesundheit, Sport und Konsumentenschutz die Gentechnikkommission (Kommission) und ihre wissenschaftlichen Ausschüsse eingerichtet.
+**V. ABSCHNITT**
+**Gentechnikkommission und Gentechnikbuch**
+**Einrichtung einer Gentechnikkommission**
+§ 80. Zur Beratung über alle sich aus der Vollziehung dieses Gesetzes ergebenden Fragen und zur Erstellung des Gentechnikbuches werden beim Bundesministerium für Gesundheit und Frauen die Gentechnikkommission (Kommission) und ihre wissenschaftlichen Ausschüsse eingerichtet.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12142370","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+<!-- {"label":"§ 81","id":"NOR40057839","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 Zusammensetzung der Gentechnikkommission
 § 81. (1) Der Kommission haben anzugehören:
@@ -991,13 +992,13 @@ das Vorschlagsrecht haben die entsendenden Bundesminister;
   - c) ein Arzt - das Vorschlagsrecht haben die drei medizinischen Fakultäten Österreichs,
   - d) eine mit Umweltproblemen vertraute Person - das Vorschlagsrecht hat das Umweltbundesamt,
   - e) ein Vertreter, der durch die Österreichische Arbeitsgemeinschaft für Rehabilitation vorzuschlagen ist.
-(2) Die Mitglieder der Kommission sind vom Bundesminister für Gesundheit, Sport und Konsumentenschutz auf Grund der Vorschläge gemäß Abs. 1 für die Dauer von fünf Jahren zu bestellen. Für jedes Mitglied ist - ebenfalls für fünf Jahre - ein Ersatzmitglied zu bestellen; das Vorschlagsrecht hiezu besteht in gleicher Weise wie für die zu vertretenden Mitglieder.
+(2) Die Mitglieder der Kommission sind vom Bundesminister für Gesundheit und Frauen auf Grund der Vorschläge gemäß Abs. 1 für die Dauer von fünf Jahren zu bestellen. Für jedes Mitglied ist - ebenfalls für fünf Jahre - ein Ersatzmitglied zu bestellen; das Vorschlagsrecht hiezu besteht in gleicher Weise wie für die zu vertretenden Mitglieder.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12137725","since":"1994-07-13"} -->
+<!-- {"label":"§ 82","id":"NOR40057841","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Vorsitzender**
-§ 82. Der Vorsitzende der Kommission ist der Vertreter des Bundesministeriums für Gesundheit, Sport und Konsumentenschutz, der stellvertretende Vorsitzende ist der Vertreter des Bundesministeriums für Wissenschaft und Forschung.
+§ 82. Der Vorsitzende der Kommission ist der Vertreter des Bundesministeriums für Gesundheit und Frauen, der stellvertretende Vorsitzende ist der Vertreter des Bundesministeriums für Bildung, Wissenschaft und Kultur.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12137726","since":"1994-07-13"} -->
@@ -1016,17 +1017,17 @@ das Vorschlagsrecht haben die entsendenden Bundesminister;
 - 3. die Erstellung des Berichts über die Anwendung der Gentechnik (§ 99 Abs. 5).
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12142371","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+<!-- {"label":"§ 85","id":"NOR40057842","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Ständige wissenschaftliche Ausschüsse**
-§ 85. (1) Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat als wissenschaftliche Ausschüsse der Kommission
+§ 85. (1) Der Bundesminister für Gesundheit und Frauen hat als wissenschaftliche Ausschüsse der Kommission
 - 1. einen wissenschaftlichen Ausschuß für Arbeiten mit GVO im geschlossenen System,
 - 2. einen wissenschaftlichen Ausschuß für Freisetzungen und Inverkehrbringen und
 - 3. einen wissenschaftlichen Ausschuß für Genanalyse und Gentherapie am Menschen einzurichten.
-(2) Die Mitglieder der wissenschaftlichen Ausschüsse sind vom Bundeskanzler auf Grund der Vorschläge gemäß §§ 86 bis 89 für die Dauer von fünf Jahren zu bestellen. Für jedes Mitglied ist - ebenfalls auf fünf Jahre - ein Ersatzmitglied zu bestellen; das Nominierungsrecht hiezu besteht in gleicher Weise wie für die zu vertretenden Mitglieder.
+(2) Die Mitglieder der wissenschaftlichen Ausschüsse sind vom Bundesminister für Gesundheit und Frauen auf Grund der Vorschläge gemäß §§ 86 bis 89 für die Dauer von fünf Jahren zu bestellen. Für jedes Mitglied ist - ebenfalls auf fünf Jahre - ein Ersatzmitglied zu bestellen; das Nominierungsrecht hiezu besteht in gleicher Weise wie für die zu vertretenden Mitglieder.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40031730","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
+<!-- {"label":"§ 86","id":"NOR40057843","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Aufgaben und Zusammensetzung des wissenschaftlichen Ausschusses für Arbeiten mit GVO im geschlossenen System**
 § 86. (1) Dem wissenschaftlichen Ausschuß für Arbeiten mit GVO im geschlossenen System obliegt die Begutachtung von Anmeldungen und Anträgen für Arbeiten mit GVO gemäß dem II. Abschnitt, die Abgabe von Stellungnahmen in den Feststellungsverfahren gemäß §§ 7, 9 Abs. 3, 10 Abs. 3 und 26 Z 2 sowie die Vorbereitung von Abschnitten des Gentechnikbuches und die Abgabe von Stellungnahmen zu Verordnungsentwürfen gemäß diesem Bundesgesetz betreffend Arbeiten mit GVO im geschlossenen System.
@@ -1034,7 +1035,7 @@ das Vorschlagsrecht haben die entsendenden Bundesminister;
 - 1. je ein Experte aus den Bereichen
   - a) Molekularbiologie,
   - b) molekulare Virologie,
-  - c) molekulare Mikrobiologie (nominiert vom Bundesminister für soziale Sicherheit und Generationen),
+  - c) molekulare Mikrobiologie (nominiert vom Bundesminister für Gesundheit und Frauen),
   - d) Hygiene (nominiert vom Bundesminister für Wirtschaft und Arbeit),
   - e) Genetik,
   - f) Ökologie insbesondere mikrobielle Ökologie (nominiert vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft);
@@ -1046,20 +1047,19 @@ das Vorschlagsrecht haben die entsendenden Bundesminister;
   - e) mit Tieren: ein Experte für Zoologie zuzuziehen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40031731","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
+<!-- {"label":"§ 87","id":"NOR40057844","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
-Aufgaben und Zusammensetzung des wissenschaftlichen Ausschusses für
-Freisetzungen und Inverkehrbringen
+**Aufgaben und Zusammensetzung des wissenschaftlichen Ausschusses für Freisetzungen und Inverkehrbringen**
 § 87. (1) Dem wissenschaftlichen Ausschuß für Freisetzungen und Inverkehrbringen obliegt die Begutachtung von Anträgen für Freisetzungen von GVO in die Umwelt und von Anträgen für das Inverkehrbringen von Erzeugnissen gemäß dem III. Abschnitt sowie die Vorbereitung von Abschnitten des Gentechnikbuches und die Abgabe von Stellungnahmen zu Verordnungsentwürfen gemäß diesem Bundesgesetz betreffend den III. Abschnitt.
 (2) Diesem wissenschaftlichen Ausschuss haben anzugehören:
 - 1. je ein Experte aus den Bereichen
-  - a) Molekularbiologie (nominiert vom Bundesminister für soziale Sicherheit und Generationen),
+  - a) Molekularbiologie (nominiert vom Bundesminister für Gesundheit und Frauen),
   - b) Ökologie (nominiert vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft) und das unter § 81 Abs. 1 Z 6 lit. d genannte Mitglied der Gentechnikkommission;
 - 2. zusätzlich zu den unter Abs. 2 Z 1 genannten Experten sind bei der Begutachtung betreffend Freisetzung von
-  - a) Mikroorganismen: ein Experte für molekulare Mikrobiologie (nominiert vom Bundesminister für Wirtschaft und Arbeit), ein Experte für mikrobielle Ökologie (nominiert vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft), ein Experte für Pflanzen- oder Tierpathologie (nominiert vom Bundesminister für soziale Sicherheit und Generationen), ein Experte für Umwelthygiene (nominiert vom Bundesminister für Wirtschaft und Arbeit),
-  - b) Pflanzen: ein Experte für Pflanzengenetik (nominiert vom Bundesminister für Bildung, Wissenschaft und Kultur), je ein Experte für Pflanzenzucht, Vegetationskunde, Pflanzenphysiologie, Bodenkunde, Insektenkunde, Mykologie und für Populationsbiologie (jeweils nominiert vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft) sowie ein Experte für Pflanzenpathologie (nominiert vom Bundesminister für soziale Sicherheit und Generationen),
-  - c) Tieren: ein Experte für Tiergenetik (nominiert vom Bundesminister für soziale Sicherheit und Generationen) sowie je ein Experte für Tierzucht und Zoologie (nominiert vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft) zuzuziehen;
-- 3. Zusätzlich zu den unter Abs. 2 Z 1 und 2 genannten Experten sind bei der Begutachtung von Anträgen betreffend das In-Verkehr-Bringen von Erzeugnissen gemäß § 54 Abs. 1 ein Experte für Toxikologie (nominiert vom Bundesminister für soziale Sicherheit und Generationen) und ein Experte für Qualitätssicherung und Kennzeichnung (nominiert vom Bundesminister für Wirtschaft und Arbeit) zuzuziehen.
+  - a) Mikroorganismen: ein Experte für molekulare Mikrobiologie (nominiert vom Bundesminister für Wirtschaft und Arbeit), ein Experte für mikrobielle Ökologie (nominiert vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft), ein Experte für Pflanzen- oder Tierpathologie (nominiert vom Bundesminister für Gesundheit und Frauen), ein Experte für Umwelthygiene (nominiert vom Bundesminister für Wirtschaft und Arbeit),
+  - b) Pflanzen: ein Experte für Pflanzengenetik (nominiert vom Bundesminister für Bildung, Wissenschaft und Kultur), je ein Experte für Pflanzenzucht, Vegetationskunde, Pflanzenphysiologie, Bodenkunde, Insektenkunde, Mykologie und für Populationsbiologie (jeweils nominiert vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft) sowie ein Experte für Pflanzenpathologie (nominiert vom Bundesminister für Gesundheit und Frauen),
+  - c) Tieren: ein Experte für Tiergenetik (nominiert vom Bundesminister für Gesundheit und Frauen) sowie je ein Experte für Tierzucht und Zoologie (nominiert vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft) zuzuziehen;
+- 3. Zusätzlich zu den unter Abs. 2 Z 1 und 2 genannten Experten sind bei der Begutachtung von Anträgen betreffend das In-Verkehr-Bringen von Erzeugnissen gemäß § 54 Abs. 1 ein Experte für Toxikologie (nominiert vom Bundesminister für Gesundheit und Frauen) und ein Experte für Qualitätssicherung und Kennzeichnung (nominiert vom Bundesminister für Wirtschaft und Arbeit) zuzuziehen.
 (3) Bei der Begutachtung von Anträgen betreffend Freisetzungen und bei der Vorbereitung von Abschnitten des Gentechnikbuches und der Abgabe von Stellungnahmen zu Verordnungsentwürfen gemäß dem III. Abschnitt Teil A dieses Bundesgesetzes ist ein Vertreter des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit beratender Stimme beizuziehen; diesem ist Gelegenheit zu geben, die Stellungnahme des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft (§ 37 Abs. 6) zu erläutern.
 
 ## § 88
@@ -1088,20 +1088,20 @@ Genanalyse und Gentherapie am Menschen
 zuzuziehen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40053681","since":"2004-07-15","amended_by":"BGBl. I Nr. 73/2004"} -->
+<!-- {"label":"§ 89","id":"NOR40057845","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
-Nominierungsrecht für Experten der wissenschaftlichen Ausschüsse
+**Nominierungsrecht für Experten der wissenschaftlichen Ausschüsse**
 § 89. (1) Das Nominierungsrecht für die Experten hat, sofern in den §§ 86 bis 88 nicht anderes bestimmt wird, die Österreichische Akademie der Wissenschaften (ÖAW). Die Nominierung erfolgt durch die Gesamtsitzung der ÖAW auf Grund einer öffentlichen Ausschreibung.
-(2) Der Bundeskanzler und die Bundesminister üben ihre Nominierungsrechte auf Grund von Dreiervorschlägen aus. Die Erstellung dieser Dreiervorschläge erfolgt durch die Gesamtsitzung der ÖAW auf Grund einer öffentlichen Ausschreibung im Sinne der Vielfalt wissenschaftlicher Lehrmeinungen im Einvernehmen mit dem Fonds zur Förderung der wissenschaftlichen Forschung und der Österreichischen Forschungsförderungsgesellschaft mbH.
-(3) Der Präsident der ÖAW hat die in den wissenschaftlichen Ausschüssen gemäß Abs. 1 und 2 zu besetzenden Positionen im “Amtsblatt zur Wiener Zeitung” öffentlich auszuschreiben. Zusätzlich kann der Präsident der ÖAW diese Positionen nach Maßgabe der finanziellen Bedeckung der Kosten auch in anderer geeigneter Weise ausschreiben. Die Bewerbungs- und Vorschlagsfrist hat mindestens drei Wochen zu betragen.
-(4) Gleichzeitig mit der Übermittlung der Nominierungen gemäß Abs. 1 und der Dreiervorschläge gemäß Abs. 2 ist dem Bundeskanzler eine Liste aller auf Grund der öffentlichen Ausschreibung gemäß Abs. 3 eingelangten Bewerbungen und Dreiervorschläge sowie eine Begründung für deren Erstellung zu übermitteln.
+(2) Der Bundesminister für Gesundheit und Frauen und die Bundesminister üben ihre Nominierungsrechte auf Grund von Dreiervorschlägen aus. Die Erstellung dieser Dreiervorschläge erfolgt durch die Gesamtsitzung der ÖAW auf Grund einer öffentlichen Ausschreibung im Sinne der Vielfalt wissenschaftlicher Lehrmeinungen im Einvernehmen mit dem Fonds zur Förderung der wissenschaftlichen Forschung und der Österreichischen Forschungsförderungsgesellschaft mbH.
+(3) Der Präsident der ÖAW hat die in den wissenschaftlichen Ausschüssen gemäß Abs. 1 und 2 zu besetzenden Positionen im „Amtsblatt zur Wiener Zeitung“ öffentlich auszuschreiben. Zusätzlich kann der Präsident der ÖAW diese Positionen nach Maßgabe der finanziellen Bedeckung der Kosten auch in anderer geeigneter Weise ausschreiben. Die Bewerbungs- und Vorschlagsfrist hat mindestens drei Wochen zu betragen.
+(4) Gleichzeitig mit der Übermittlung der Nominierungen gemäß Abs. 1 und der Dreiervorschläge gemäß Abs. 2 ist dem Bundesminister für Gesundheit und Frauen eine Liste aller auf Grund der öffentlichen Ausschreibung gemäß Abs. 3 eingelangten Bewerbungen und Dreiervorschläge sowie eine Begründung für deren Erstellung zu übermitteln.
 (5) Diese Liste aller auf Grund der öffentlichen Ausschreibung gemäß Abs. 3 eingelangten Bewerbungen, die Nominierungen und Dreiervorschläge der ÖAW sowie die Begründung für deren Erstellung sind im Anhang des nächstfolgenden Berichts über die Anwendung der Gentechnik gemäß § 99 Abs. 5 zu veröffentlichen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12137733","since":"1994-07-13"} -->
+<!-- {"label":"§ 90","id":"NOR40057846","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Vorsitz in den wissenschaftlichen Ausschüssen**
-§ 90. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat für jeden wissenschaftlichen Ausschuß einen Bediensteten seines Bundesministeriums zum Vorsitzenden zu bestellen; dieser hat beratende Stimme. Für den Fall der Verhinderung des Vorsitzenden hat der Bundesminister für Gesundheit, Sport und Konsumentenschutz für dessen Vertretung zu sorgen.
+§ 90. Der Bundesminister für Gesundheit und Frauen hat für jeden wissenschaftlichen Ausschuß einen Bediensteten seines Bundesministeriums zum Vorsitzenden zu bestellen; dieser hat beratende Stimme. Für den Fall der Verhinderung des Vorsitzenden hat der Bundesminister für Gesundheit und Frauen für dessen Vertretung zu sorgen.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12137734","since":"1994-07-13"} -->
@@ -1137,15 +1137,15 @@ zu enthalten.
 (3) Die ständigen wissenschaftlichen Ausschüsse haben der Kommission den ihren Aufgabenbereich betreffenden Teil des Berichtes über die Anwendungen der Gentechnik (§ 99 Abs. 5) zu übermitteln.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR12137737","since":"1994-07-13"} -->
+<!-- {"label":"§ 94","id":"NOR40057847","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
-Mitglieder der Kommission und ihrer wissenschaftlichen Ausschüsse
+**Mitglieder der Kommission und ihrer wissenschaftlichen Ausschüsse**
 § 94. (1) Die Funktionsperiode eines Mitgliedes oder Ersatzmitgliedes der Kommission oder eines Mitgliedes ihrer wissenschaftlichen Ausschüsse endet durch
 - 1. Zeitablauf,
 - 2. Tod,
 - 3. Abberufung über Vorschlag der nominieren den Stelle(n),
 - 4. Rücktritt des Mitgliedes oder Ersatzmitgliedes oder
-- 5. Abberufung durch den Bundesminister für Gesundheit, Sport und Konsumentenschutz wegen groben Verstoßes gegen die Geschäftsordnung oder die Verschwiegenheitspflicht (§ 96).
+- 5. Abberufung durch den Bundesminister für Gesundheit und Frauen wegen groben Verstoßes gegen die Geschäftsordnung oder die Verschwiegenheitspflicht (§ 96).
 (2) Die Kommission und ihre Ausschüsse sind auch dann beschlußfähig, wenn nicht alle Mitglieder nominiert wurden.
 (3) Die Tätigkeit in der Kommission und in ihren wissenschaftlichen Ausschüssen ist ehrenamtlich. Allfällige Reisekosten sind den Mitgliedern und Ersatzmitgliedern der Kommission und ihrer wissenschaftlichen Ausschüsse und den sachkundigen Personen, die gemäß § 95 beigezogen werden, nach der höchsten Gebührenstufe der Reisegebührenvorschrift 1955, BGBl. Nr. 133, zu ersetzen.
 
@@ -1163,30 +1163,30 @@ Mitglieder der Kommission und ihrer wissenschaftlichen Ausschüsse
 § 96. Die Mitglieder der Kommission und ihrer Ausschüsse sowie die gemäß § 95 Abs. 1 hinzugezogenen sachkundigen Personen und Vertrauenspersonen sind über Informationen und Wahrnehmungen, die sie in dieser Eigenschaft gewonnen haben ausgenommen Daten, die der Öffentlichkeit zugänglich waren oder sind , während der Dauer ihrer Funktionsperiode und auch danach zur Verschwiegenheit verpflichtet.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12137740","since":"1994-07-13"} -->
+<!-- {"label":"§ 97","id":"NOR40057848","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Geschäftsordnung**
-§ 97. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz hat eine Geschäftsordnung für die Kommission und ihre wissenschaftlichen Ausschüsse zu erlassen.
+§ 97. Der Bundesminister für Gesundheit und Frauen hat eine Geschäftsordnung für die Kommission und ihre wissenschaftlichen Ausschüsse zu erlassen.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR12137741","since":"1994-07-13"} -->
+<!-- {"label":"§ 98","id":"NOR40057849","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Geschäftsstelle**
-§ 98. Für die laufenden Geschäfte der Kommission und ihrer Ausschüsse ist beim Bundesministerium für Gesundheit, Sport und Konsumentenschutz eine Geschäftsstelle einzurichten. Diese ist von einem rechtskundigen Beamten zu leiten.
+§ 98. Für die laufenden Geschäfte der Kommission und ihrer Ausschüsse ist beim Bundesministerium für Gesundheit und Frauen eine Geschäftsstelle einzurichten. Diese ist von einem rechtskundigen Beamten zu leiten.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR12137742","since":"1994-07-13"} -->
+<!-- {"label":"§ 99","id":"NOR40057850","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Gentechnikbuch, Bericht über die Anwendung der Gentechnik**
-§ 99. (1) Dem Bundesminister für Gesundheit, Sport und Konsumentenschutz obliegt die Herausgabe des Gentechnikbuches. Im Gentechnikbuch dokumentiert die Kommission den Stand von Wissenschaft und Technik für Arbeiten mit GVO, für Freisetzungen von GVO und für das Inverkehrbringen von Erzeugnissen, sowie für Genanalysen und somatische Gentherapie am Menschen.
+§ 99. (1) Dem Bundesminister für Gesundheit und Frauen obliegt die Herausgabe des Gentechnikbuches. Im Gentechnikbuch dokumentiert die Kommission den Stand von Wissenschaft und Technik für Arbeiten mit GVO, für Freisetzungen von GVO und für das Inverkehrbringen von Erzeugnissen, sowie für Genanalysen und somatische Gentherapie am Menschen.
 (2) Die einzelnen Abschnitte des Gentechnikbuches sind der Kommission von dem jeweils zuständigen wissenschaftlichen Ausschuß zur Beschlußfassung vorzuschlagen. In den wissenschaftlichen Ausschüssen ist für einen derartigen Vorschlag eine Mehrheit von zwei Drittel der abgegebenen Stimmen erforderlich.
 (3) Die Kommission hat einzelne vom zuständigen wissenschaftlichen Ausschuß vorgeschlagene Abschnitte des Gentechnikbuches mit einfacher Mehrheit anzunehmen oder an diesen zur weiteren Bearbeitung zurückzuweisen.
-(4) In Vollziehung der §§ 8, 12, 17, 21, 35, 38, 50, 53, 56 und 72 können Teile des Gentechnikbuches als Verordnung erlassen werden. Diese Teile sind im Bundesgesetzblatt zu veröffentlichen. Der Bundesminister für Gesundheit, Sport und Konsumentenschutz kann von der Erlassung von Verordnungen Abstand nehmen oder von ihm in Vollziehung der obgenannten Bestimmungen erlassene Verordnungen aufleben, wenn und insoweit das Gentechnikbuch hinreichend Klarheit über die in diesen Fällen zu beachtenden Grundsätze geschaffen hat und der angestrebte Regelungszweck durch das Gentechnikbuch sichergestellt wird.
+(4) In Vollziehung der §§ 8, 12, 17, 21, 35, 38, 50, 53, 56 und 72 können Teile des Gentechnikbuches als Verordnung erlassen werden. Diese Teile sind im Bundesgesetzblatt zu veröffentlichen. Der Bundesminister für Gesundheit und Frauen kann von der Erlassung von Verordnungen Abstand nehmen oder von ihm in Vollziehung der obgenannten Bestimmungen erlassene Verordnungen aufleben, wenn und insoweit das Gentechnikbuch hinreichend Klarheit über die in diesen Fällen zu beachtenden Grundsätze geschaffen hat und der angestrebte Regelungszweck durch das Gentechnikbuch sichergestellt wird.
 (5) Die Kommission hat auf der Grundlage der ihr von den ständigen wissenschaftlichen Ausschüssen übermittelten Berichte (§ 93 Abs. 3) in dreijährigen Abständen erstmals 1998 - einen Bericht zu erstellen, der eine zusammenfassende Darstellung
 - a) der in Österreich durchgeführten Arbeiten mit GVO in geschlossenen Systemen,
 - b) des in Österreich erfolgten Freisetzens von GVO und Inverkehrbringens von Erzeugnissen gemäß dem III. Abschnitt und
 - c) über allgemeine Angelegenheiten der in Österreich durchgeführten Genanalysen und Gentherapien am Menschen
-zu enthalten hat. Die Kommission hat die dabei beobachteten Entwicklungen im Hinblick auf die Beachtung der in § 3 festgehaltenen Grundsätze zu bewerten und die bildungs- und forschungspolitischen und wirtschaftlichen Konsequenzen der beobachteten Entwicklung für Österreich zu untersuchen und darzustellen. Dieser Bericht ist vom Bundesminister für Gesundheit, Sport und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung unter Beifügung einer Darstellung der von ihnen getroffenen Maßnahmen zur Förderung der Sicherheitsforschung (§ 102) dem Nationalrat vorzulegen.
+zu enthalten hat. Die Kommission hat die dabei beobachteten Entwicklungen im Hinblick auf die Beachtung der in § 3 festgehaltenen Grundsätze zu bewerten und die bildungs- und forschungspolitischen und wirtschaftlichen Konsequenzen der beobachteten Entwicklung für Österreich zu untersuchen und darzustellen. Dieser Bericht ist vom Bundesminister für Gesundheit und Frauen im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur unter Beifügung einer Darstellung der von ihnen getroffenen Maßnahmen zur Förderung der Sicherheitsforschung (§ 102) dem Nationalrat vorzulegen.
 
 ## § 100
 <!-- {"label":"§ 100","id":"NOR40031732","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
@@ -1229,19 +1229,19 @@ Nachschau zu halten und dabei zum Zweck der Überprüfung der Einhaltung der Bes
 (2) Die Behörde hat ohne vorherige Genehmigung freigesetzte GVO durch Bescheid zu beschlagnahmen; § 109 Abs. 4 zweiter und dritter Satz sind auf solche GVO anzuwenden.
 
 ## § 101c
-<!-- {"label":"§ 101c","id":"NOR12142377","since":"1998-07-01","amended_by":"BGBl. I Nr. 73/1998"} -->
+<!-- {"label":"§ 101c","id":"NOR40057854","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Gentechnikregister**
-§ 101c. (1) Erzeugnisse gemäß § 54 Abs. 1 sind unverzüglich nach der Genehmigung ihres Inverkehrbringens unter einer fortlaufenden Nummer (Gentechnikregister-Nummer) in das beim Bundeskanzler geführte Register (Gentechnikregister) einzutragen.
+§ 101c. (1) Erzeugnisse gemäß § 54 Abs. 1 sind unverzüglich nach der Genehmigung ihres Inverkehrbringens unter einer fortlaufenden Nummer (Gentechnikregister-Nummer) in das beim Bundesminister für Gesundheit und Frauen geführte Register (Gentechnikregister) einzutragen.
 (2) In das Gentechnikregister sind der Zeitpunkt der Genehmigung des Inverkehrbringens und Angaben gemäß § 62 Abs. 2 einzutragen.
 (3) Jedermann kann in das Gentechnikregister während der Amtsstunden Einsicht nehmen, an Ort und Stelle Abschriften selbst anfertigen oder nach Maßgabe der vorhandenen technischen Möglichkeiten auf seine Kosten Kopien anfertigen lassen.
 (4) Die Ermittlung und Verarbeitung von Daten zum Zweck der automationsunterstützten Führung des Gentechnikregisters ist zulässig.
 
 ## § 101d
-<!-- {"label":"§ 101d","id":"NOR40031733","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
+<!-- {"label":"§ 101d","id":"NOR40057856","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Sicherheitsdokumentation**
-§ 101d. (1) Für die Kontrolle der Sicherheit (§ 1 Z 1) von in Verkehr gebrachten Erzeugnissen gemäß § 54 Abs. 1 ist beim Bundesministerium für soziale Sicherheit und Generationen eine Dokumentationsstelle über sicherheitsrelevante Eigenschaften und für die Identifikation der in diesen Erzeugnissen enthaltenen GVO notwendige Informationen einzurichten.
+§ 101d. (1) Für die Kontrolle der Sicherheit (§ 1 Z 1) von in Verkehr gebrachten Erzeugnissen gemäß § 54 Abs. 1 ist beim Bundesministerium für Gesundheit und Frauen eine Dokumentationsstelle über sicherheitsrelevante Eigenschaften und für die Identifikation der in diesen Erzeugnissen enthaltenen GVO notwendige Informationen einzurichten.
 (2) Die dafür erforderlichen Angaben und Informationen werden der Dokumentationsstelle mit dem Antrag auf Genehmigung des Inverkehrbringens von Erzeugnissen (§ 54 Abs. 1) übermittelt. Diese Angaben haben jedenfalls zu enthalten:
 - 1. Bezeichnung des Erzeugnisses und der darin enthaltenen GVO,
 - 2. Name und Anschrift des Genehmigungsinhabers,
@@ -1315,11 +1315,11 @@ berührt werden, die Daten angeben, die vertraulich behandelt und somit der Öff
 - 3. die zuständigen Behörden ausländischer Staaten, sofern dies zur Abwehr einer konkreten Gefährdung des Lebens oder der Gesundheit von Menschen oder der Umwelt erforderlich ist, oder sofern dies zwischenstaatliche Vereinbarungen vorsehen.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40031736","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
+<!-- {"label":"§ 107","id":"NOR40057858","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **XI. ABSCHNITT**
 **Mitteilungspflichten an die Europäische Kommission**
-§ 107. Der Bundesminister für soziale Sicherheit und Generationen hat der Europäischen Kommission unter Berücksichtigung der Bestimmungen über die Vertraulichkeit gemäß § 105 und den Datenverkehr gemäß § 106
+§ 107. Der Bundesminister für Gesundheit und Frauen hat der Europäischen Kommission unter Berücksichtigung der Bestimmungen über die Vertraulichkeit gemäß § 105 und den Datenverkehr gemäß § 106
 - 1. so rasch wie möglich alle Unfälle bei Arbeiten mit GVO im geschlossenen System mitzuteilen und dabei Einzelheiten über die Umstände des Unfalls, die Identität und Mengen der freigesetzten GVO, die angewandten Notfallmaßnahmen und ihre Wirksamkeit sowie eine Analyse des Unfalls einschließlich Empfehlungen zur Begrenzung seiner Auswirkungen und Vermeidung ähnlicher Unfälle in der Zukunft anzugeben,
 - 2. zum Ende eines jeden Jahres einen zusammenfassenden Bericht über zur Genehmigung beantragte Arbeiten in den Sicherheitsstufen 3 und 4 in geschlossenen Systemen, in dem auch die Beschreibung, der Zweck und die Risken der GVO anzugeben sind, zu übermitteln und alle drei Jahre und zum ersten Mal am 5. Juni 2003 einen zusammenfassenden Bericht über seine Erfahrungen mit der Anwendung der EG-Richtlinie 90/219/EG in der Fassung der EG-Richtlinie 98/81/EG zu übermitteln,
 - 3. die behördlichen Entscheidungen gemäß § 40 mitzuteilen,
@@ -1441,10 +1441,10 @@ Der Versuch ist strafbar.
 - 18. im Übrigen der Bundesminister für soziale Sicherheit und Generationen.
 
 ## § 112
-<!-- {"label":"§ 112","id":"NOR40031739","since":"2002-07-01","amended_by":"BGBl. I Nr. 94/2002"} -->
+<!-- {"label":"§ 112","id":"NOR40057861","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 **Umsetzungshinweis**
-§ 112. Durch dieses Bundesgesetz wird die Richtlinie 98/81/EWG des Rates vom 26. Oktober 1998 zur Änderung der Richtlinie 90/219/EWG über die Anwendung genetisch veränderter Mikroorganismen in geschlossenen Systemen, ABl. Nr. L 330 vom 26. Oktober 1998 S 13, umgesetzt.
+§ 112. Durch dieses Bundesgesetz werden die Richtlinie 90/219/EWG in der Fassung der Richtlinie 98/81/EG und die Richtlinie 2001/18/EG des Europäischen Parlaments und des Rates vom 12. März 2001 über die absichtliche Freisetzung genetisch veränderter Organismen in die Umwelt und zur Aufhebung der Richtlinie 90/220/EWG des Rates, ABl. Nr. L 106 vom 17. April 2001, in der Fassung der Verordnungen (EG) Nr. 1829/2003 und (EG) Nr. 1830/2003, ABl. Nr. L 268 vom 18. Oktober 2003, umgesetzt.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40021882","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -1458,12 +1458,13 @@ Der Versuch ist strafbar.
 (4) Die Funktionsperiode der zum Zeitpunkt des Inkrafttretens gemäß Abs. 1 bestellten Mitglieder der wissenschaftlichen Ausschüsse endet am 31. Oktober 1998.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR12137756","since":"1995-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR40057863","since":"2004-11-17"} -->
 
-**Artikel III**
-**Inkrafttreten**
-(1) Dieses Bundesgesetz tritt mit Ausnahme des Artikels I V. Abschnitt Gentechnikkommission am 1. Jänner 1995 in Kraft.
-(2) Verordnungen auf Grund des Artikels I dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden; sie treten frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft.
+**Artikel 3**
+**(Anm.: aus BGBl. I Nr. 126/2004, zu den §§ 2, 3, 4, 35, 37, 38, 39, 40, 41, 42, 46, 46a, 48, 49, 54, 55, 56, 58, 58a bis 58e, 59, 60, 62, 62a bis 62c, 79k bis 79m, 81, 100, 100a, 101, 101c, 101e, 105, 109 und 111, BGBl. Nr. 510/1994)**
+(1) Die §§ 2, 3, 4, 35, 37, 38, 39, 40, 41, 42, 46, 46a, 48, 49, 54, 55, 56, 58, 58a bis 58e, 59, 60, 62, 62a bis 62c, 79k bis 79m, 81, 100, 100a, 101, 101c, 101e, 105, 109 und 111 des Gentechnikgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2004 treten mit dem der Kundmachung des Bundesgesetzes BGBl. I Nr.126/2004 folgenden Monatsersten in Kraft
+(2) Die zum Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes anhängigen Verfahren sind nach den bis zu diesem Zeitpunkt geltenden Bestimmungen bis zum rechtskräftigen Abschluss fortzusetzen.
+(3) Verordnungen aufgrund dieses Bundesgesetzes können bereits von dem seiner Kundmachung folgenden Tag an erlassen werden; sie treten frühestens mit dem in Abs. 1 bezeichneten Zeitpunkt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12137757","since":"1995-01-01"} -->
@@ -1591,13 +1592,13 @@ B) Arbeiten mit gentechnisch veränderten Pflanzen und Tieren
 - 5. notwendige Änderungen oder Ergänzungen der Beschreibung von Sicherheitsmaßnahmen, von Methoden zur schadlosen Beseitigung der GVO, von Methoden zur Identifizierung und zum Nachweis der GVO und von Maßnahmen zur Unfallverhütung.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12137758","since":"1995-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40057862","since":"2004-11-17","amended_by":"BGBl. I Nr. 126/2004"} -->
 
 Anlage 2
 --------
 An das
-Bundesministerium für Gesundheit,
-Sport und Konsumentenschutz
+Bundesministerium für
+Gesundheit und Frauen
 Radetzkystraße 2
 1030 Wien Datum:
 Formblatt zur Meldung von Genanalysen gemäß § 73
