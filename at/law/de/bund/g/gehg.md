@@ -598,16 +598,17 @@ Vergütung für Dienst- und Naturalwohnungen
   - b) sonstigen Räumlichkeiten
 der Hauptmietzins, den der Bund zu leisten hat,
 - 2. im Eigentum des Bundes stehenden Baulichkeiten oder bei Baulichkeiten, für die der Bund die Kosten der notwendigen Erhaltung trägt, obgleich sie nicht im Eigentum des Bundes stehen, sowie bei sonstigen Baulichkeiten jeweils jener Hauptmietzins, den der Bund bei Neuvermietung der Baulichkeit üblicherweise erhalten würde.
-(3) Die Grundvergütung beträgt für
+(3) Für Beamte des Dienststandes beträgt die Grundvergütung für
 - 1. Naturalwohnungen 75 vH,
 - 2. Dienstwohnungen 50 vH
 der Bemessungsgrundlage. Aus wichtigen dienstlichen Gründen kann mit Zustimmung des Bundesministers für Finanzen die Grundvergütung mit einem niedrigeren Hundertsatz bemessen werden.
-(4) Die Grundvergütungen
+(4) Wird die tatsächliche Benützung der Naturalwohnung nach § 80 Abs. 9 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen Beamten des Ruhestandes oder Hinterbliebenen des Beamten, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, gestattet, so beträgt die Grundvergütung 100 vH der Bemessungsgrundlage. Für Beamte des Ruhestandes ist die Grundvergütung mit Wirksamkeit von dem auf das Ausscheiden aus dem Dienststand folgenden Monatsersten neu zu bemessen. Für die Hinterbliebenen des Beamten ist die Grundvergütung mit Wirksamkeit von dem auf den Tod des Beamten folgenden Monatsersten neu zu bemessen.
+(5) Die Grundvergütungen
 - 1. für die im Abs. 2 genannten Wohnungen und sonstigen Baulichkeiten, die ab dem 1. April 1997 festgesetzt worden sind, und
 - 2. für die in Abs. 2 Z 1 genannten Wohnungen und sonstigen Baulichkeiten, die vor dem 1. April 1997 festgesetzt worden sind,
 vermindern oder erhöhen sich jeweils im Ausmaß der Änderung des Hauptmietzinses mit Wirksamkeit dieser Änderung.
-(4a) Die Grundvergütungen für die im Abs. 2 Z 2 genannten Wohnungen und sonstigen Baulichkeiten, die vor dem 1. April 1997 festgesetzt worden sind, vermindern oder erhöhen sich in dem Maße, das sich aus der Veränderung des vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index gegenüber der für Juli 1993 verlautbarten Indexzahl ergibt, wobei Änderungen so lange nicht zu berücksichtigen sind, als sie 10 vH der für Juli 1993 verlautbarten Indexzahl und in der Folge 5 vH der sodann maßgebenden Indexzahl, die jedoch jeweils ohne Bedachtnahme auf Rundungsvorschriften zu ermitteln ist, nicht übersteigen. Bei der Berechnung der jeweiligen neuen Beträge sind Beträge, die 5 Groschen nicht übersteigen, auf die nächstniedrigeren 10 Groschen abzurunden und Beträge, die 5 Groschen übersteigen, auf die nächsthöheren 10 Groschen aufzurunden. Die jeweiligen neuen Beträge gelten ab dem der Verlautbarung der Indexveränderung durch das Österreichische Statistische Zentralamt folgenden übernächsten Monatsersten.
-(5) Soweit über das Benützungsentgelt für Grundstücke, Garagen oder PKW-Abstellplätze nicht eine privatrechtliche Vereinbarung getroffen ist, sind die Abs. 1, 2, 4 und 4a mit den nachstehenden Abweichungen anzuwenden. Das Benützungsentgelt ist
+(6) Die Grundvergütungen für die im Abs. 2 Z 2 genannten Wohnungen und sonstigen Baulichkeiten, die vor dem 1. April 1997 festgesetzt worden sind, vermindern oder erhöhen sich in dem Maße, das sich aus der Veränderung des vom Österreichischen Statistischen Zentralamt verlautbarten Verbraucherpreisindex 1986 oder des an seine Stelle tretenden Index gegenüber der für Juli 1993 verlautbarten Indexzahl ergibt, wobei Änderungen so lange nicht zu berücksichtigen sind, als sie 10 vH der für Juli 1993 verlautbarten Indexzahl und in der Folge 5 vH der sodann maßgebenden Indexzahl, die jedoch jeweils ohne Bedachtnahme auf Rundungsvorschriften zu ermitteln ist, nicht übersteigen. Bei der Berechnung der jeweiligen neuen Beträge sind Beträge, die 5 Groschen nicht übersteigen, auf die nächstniedrigeren 10 Groschen abzurunden und Beträge, die 5 Groschen übersteigen, auf die nächsthöheren 10 Groschen aufzurunden. Die jeweiligen neuen Beträge gelten ab dem der Verlautbarung der Indexveränderung durch das Österreichische Statistische Zentralamt folgenden übernächsten Monatsersten.
+(7) Soweit über das Benützungsentgelt für Grundstücke, Garagen oder PKW-Abstellplätze nicht eine privatrechtliche Vereinbarung getroffen ist, sind die Abs. 1, 2, 5 und 6 mit den nachstehenden Abweichungen anzuwenden. Das Benützungsentgelt ist
 - 1. für eine Garage in der Höhe des Zwanzigfachen,
 - 2. für einen PKW-Abstellplatz in der Höhe des Zehnfachen jenes Betrages festzusetzen, der vom Bundesminister für Justiz im Bundesgesetzblatt jeweils als Kategoriebetrag für einen Quadratmeter Nutzfläche einer Wohnung erster Qualität verlautbart wird. Ist die Garage nicht beheizt oder der Abstellplatz nicht überdacht, ist ein Benützungsentgelt nur in der Höhe von 80 vH dieser Größe vorzuschreiben.
 
@@ -3127,14 +3128,15 @@ Berücksichtigung von Karenzurlauben für die Vorrückung
 ## § 112c
 <!-- {"label":"§ 112c","id":"NOR12117422","since":"1998-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
-Vergütung für Dienst- und Naturalwohnungen
-§ 112c. (1) Grundvergütungen, die vor dem 1. Jänner 1987 für Dienst- oder Naturalwohnungen (nicht jedoch für die im § 24b Abs. 6 genannten Dienstwohnungen) mit rechtskräftigem Bescheid festgelegt worden sind, bleiben unverändert.
+**Vergütung für Dienst- und Naturalwohnungen**
+§ 112c. (1) Grundvergütungen, die vor dem 1. Jänner 1987 für Dienst- oder Naturalwohnungen mit rechtskräftigem Bescheid festgelegt worden sind, bleiben für Beamte des Dienststandes unverändert.
 (2) Ist für eine Dienst- oder Naturalwohnung, die dem Beamten vor dem 1. Jänner 1987 überlassen oder zugewiesen worden ist, die Grundvergütung bis zum 1. Jänner 1987 noch nicht mit rechtskräftigem Bescheid festgesetzt worden, so ist die Grundvergütung nach den Bemessungsgrundlagen festzusetzen, die am Tage der Überlassung oder Zuweisung der Dienst- oder Naturalwohnung maßgebend gewesen sind.
 (3) Die Höhe der nach Abs. 1 oder 2 ermittelten oder festgesetzten Grundvergütung bildet zum Stichtag 1. Jänner 1987 für die Zeit
 - 1. vom 1. Jänner 1987 bis zum 31. März 1998 die Basis für die im § 24a Abs. 4 und
 - 2. vom 1. April 1998 bis zum 30. Juni 1998 die Basis für die im § 24a Abs. 4 und 4a und
 - 3. ab dem 1. Juli 1998 die Basis für die im § 24a Abs. 5 und 6
 vorgesehene Wertsicherung.
+(4) Waren auf einen Beamten die Abs. 1 oder 2 anzuwenden und wird diesem Beamten nach seinem Ausscheiden aus dem Dienststand oder seinen Hinterbliebenen, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, die tatsächliche Benützung der Naturalwohnung nach § 80 Abs. 9 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen gestattet, so ist die Grundvergütung mit Wirksamkeit von dem auf das Ausscheiden aus dem Dienststand oder auf den Tod folgenden Monatsersten nach § 24a neu zu bemessen bzw. zu bemessen.
 
 ## § 112d
 <!-- {"label":"§ 112d","id":"NOR12114599","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
@@ -3158,6 +3160,12 @@ bestimmt.
 (4) Die auf die Wohnung oder die sonstige Räumlichkeit entfallenden Anteile an den Betriebskosten, den öffentlichen Abgaben sowie an den Nebenkosten sind gemäß § 24b Abs. 5 und nach einer Bemessung nach Abs. 2 Z 2 in monatlichen Pauschalbeträgen festzusetzen.
 (5) Das Benützungsentgelt gemäß § 24a Abs. 5 ist ebenfalls erst nach einer Bemessung nach Abs. 2 Z 2 vorzuschreiben.
 
+## § 112f
+<!-- {"label":"§ 112f","id":"NOR12117424","since":"1998-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+§ 112f. (1) Wurde die tatsächliche Benützung der Naturalwohnung nach § 80 Abs. 9 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen vor dem 1. Juli 1998 Beamten des Ruhestandes oder Hinterbliebenen des Beamten, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, gestattet, so ist die Grundvergütung nach § 24a Abs. 4 mit Wirksamkeit vom 1. Juli 1998 neu zu bemessen.
+(2) Übersteigt bei einer Neubemessung nach Abs. 1 die Höhe der Grundvergütung 25 vH des Haushaltseinkommens des Naturalwohnungsbenützers und der mit ihm im gemeinsamen Haushalt lebenden Personen, so kann mit Zustimmung des Bundesministers für Finanzen die Grundvergütung mit einem niedrigeren Hundertsatz bemessen werden.
+
 ## § 112g
 <!-- {"label":"§ 112g","id":"NOR12114603","since":"1998-04-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
@@ -3165,6 +3173,13 @@ bestimmt.
 - 1. Für einen Beamten, dessen Monatsbezug höchstens 80 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung ausmacht, darf die Grundvergütung für die Dienst- oder Naturalwohnung 20 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung nicht übersteigen.
 - 2. Für einen Beamten, dessen Monatsbezug mehr als 80 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung, aber höchstens 90 vH dieses Gehaltes ausmacht, darf die Grundvergütung für die Dienst- oder Naturalwohnung 22,5 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung nicht übersteigen.
 - 3. Für einen Beamten, dessen Monatsbezug mehr als 90 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung, aber höchstens 100 vH dieses Gehaltes ausmacht, darf die Grundvergütung für die Dienst- oder Naturalwohnung 25 vH des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 der Dienstklasse V der Beamten der Allgemeinen Verwaltung nicht übersteigen.
+
+## § 112h
+<!-- {"label":"§ 112h","id":"NOR12117425","since":"1998-07-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+
+§ 112h. Für die Zeit vom 1. Juli 1998 bis 31. März 2005 ist
+§ 24a auf Beamte des Ruhestandes oder Hinterbliebene des Beamten,
+die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, mit folgender Abweichung anzuwenden: Übersteigt die Grundvergütung für eine Naturalwohnung, deren tatsächliche Benützung nach § 80 Abs. 9 BDG 1979 oder nach vergleichbaren gesetzlichen Bestimmungen Beamten des Ruhestandes oder Hinterbliebenen des Beamten, die mit diesem bis zu dessen Tod im gemeinsamen Haushalt gelebt haben, ab dem 1. Juli 1998, aber noch vor dem 1. April 2005, gestattet worden ist, 25 vH des Haushaltseinkommens des Naturalwohnungsbenützers und der mit ihm im gemeinsamen Haushalt lebenden Personen, kann mit Zustimmung des Bundesministers für Finanzen die Grundvergütung bis längstens 31. März 2005 mit einem niedrigeren Hundertsatz bemessen werden.
 
 ## § 113
 <!-- {"label":"§ 113","id":"NOR40031187","since":"1998-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
