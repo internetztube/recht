@@ -118,11 +118,6 @@ Sozialversicherungsgesetzes bzw. § 120 des Bauern-Sozialversicherungsgesetzes l
 **Anwendung der Vorschriften des Arbeitslosenversicherungsgesetzes 1958**
 § 13. Im übrigen gelten die §§ 1, 8, 9 Abs. 1, 3 und 4, 10 bis 15, 17 Abs. 2, 22 Abs. 1, 24, 25, 44 bis 48, 49 Abs. 2, 50 bis 55, 57 sowie 67 bis 73 des Arbeitslosenversicherungsgesetzes 1977 sinngemäß.
 
-## § 14
-<!-- {"label":"§ 14","id":"NOR12096603","since":"1994-07-01"} -->
-
-§ 14 (Anm.: aufgehoben durch BGBl. Nr. 314/1994)
-
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12096604","since":"1988-01-01","amended_by":"BGBl. Nr. 609/1987"} -->
 
