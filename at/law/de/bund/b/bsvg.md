@@ -498,15 +498,15 @@ gemäß BGBl. II Nr. 513/1999 für 2000: 165 S)
 <!-- {"label":"§ 31","id":"NOR40027110","since":"2001-01-01","amended_by":"BGBl. I Nr. 3/2002"} -->
 
 **Bundesbeitrag**
-§ 31. (1) Der Bund leistet zur Krankenversicherung nach diesem Bundesgesetz für das Geschäftsjahr 1998 einen Beitrag in der Höhe von 649 Millionen Schilling. Der Beitrag des Bundes für jedes weitere Geschäftsjahr ist so festzustellen, daß der jeweils für das vorangegangene Geschäftsjahr geltende Beitrag mit dem jeweils für das Geschäftsjahr festgesetzten Anpassungsfaktor (§ 45) zu vervielfachen ist. Der sich hienach ergebende Betrag ist auf volle tausend Schilling zu runden.
+§ 31. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 101/2000)
 (2) In der Pensionsversicherung nach diesem Bundesgesetz leistet der Bund für jedes Geschäftsjahr einen Betrag in der Höhe der für dieses Jahr fällig gewordenen Beiträge gemäß § 24 Abs. 2. Hiefür ist vor allem das Aufkommen an Abgabe von land- und forstwirtschaftlichen Betrieben nach dem Bundesgesetz, BGBl. Nr. 166/1960, zu verwenden.
 (3) Über den Betrag gemäß Abs. 2 hinaus leistet der Bund für jedes Geschäftsjahr einen Beitrag in der Höhe des Betrages, um den die Aufwendungen die Erträge übersteigen. Hiebei sind
 - 1. ab 1. Jänner 1996 bei den Aufwendungen die Ausgleichszulagen sowie der Verwaltungs- und Verrechnungsaufwand des Versicherungsträgers als Pensionsversicherungsträger mit Ausnahme der Vergütungen an Sozialversicherungsträger, bei den Erträgen der Bundesbeitrag gemäß Abs. 3 und die Ersätze für Ausgleichszulagen sowie der Beitrag gemäß § 31e,
-- 2. ab 1. Jänner 1998 bei den Aufwendungen die Ausgleichszulagen, bei den Erträgen der Bundesbeitrag gemäß Abs. 3 und die Ersätze für Ausgleichszulagen
+- 2. ab 1. Jänner 1998 bei den Aufwendungen die Ausgleichszulagen, der Wertausgleich und die Leistungen für Kriegsgefangene nach dem Kriegsgefangenenentschädigungsgesetz, BGBl. I Nr. 142/2000, und bei den Erträgen der Bundesbeitrag nach Abs. 3 sowie die Ersätze für Ausgleichszulagen, für den Wertausgleich und für die Leistungen für Kriegsgefangene nach dem Kriegsgefangenenentschädigungsgesetz
 außer Betracht zu lassen.
 (4) Der Bund leistet zur Unfallversicherung für jedes Geschäftsjahr einen Beitrag in der Höhe eines Drittels der für dieses Jahr fällig gewordenen Beiträge gemäß § 30 Abs. 1 und 6 sowie in der Höhe eines Drittels der in diesem Geschäftsjahr eingezahlten Beiträge gemäß § 30 Abs. 3.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 22/1994)
-(6) Der dem Versicherungsträger gemäß Abs. 1, 2, 3 und 4 gebührende Beitrag des Bundes ist monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
+(6) Der dem Versicherungsträger gemäß Abs. 2, 3 und 4 gebührende Beitrag des Bundes ist monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
 
 ## § 31a
 <!-- {"label":"§ 31a","id":"NOR40006045","since":"1998-01-01"} -->
@@ -651,7 +651,7 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 **Unterstützungsfonds**
 § 42. (1) Der Versicherungsträger kann einen Unterstützungsfonds anlegen.
 (2) Dem Unterstützungsfonds können
-- 1. für den Bereich der Krankenversicherung bis zu 3 vT der Erträge an Versicherungsbeiträgen zuzüglich des Beitrages des Bundes nach § 31 Abs. 1,
+- 1. für den Bereich der Krankenversicherung bis zu 3 vT der Erträge an Versicherungsbeiträgen,
 - 2. für den Bereich der Unfallversicherung bis zu 1 vT der Erträge an Versicherungsbeiträgen nach § 30 Abs. 1, 3 und 6 zuzüglich des Beitrages des Bundes nach § 31 Abs. 4,
 - 3. für den Bereich der Pensionsversicherung bis zu 1,25 vT der Erträge an Versicherungsbeiträgen zuzüglich des Beitrages des Bundes nach § 31 Abs. 2
 überwiesen werden.
