@@ -2731,6 +2731,11 @@ Kreditinstitute aus Mitgliedstaaten (§ 9 Abs. 1), die in Österreich sicherungs
 - 33. (zu § 94 Abs. 3)
 Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bestehende Unternehmen, die in ihrer Firma die Bezeichnung „Finanz-Holding“ oder eine Bezeichnung, in der dieses Wort enthalten ist, verwenden, haben ihre Firma bis zum 1. Jänner 1998 zu ändern.
 
+## § 103a
+<!-- {"label":"§ 103a","id":"NOR12057726","since":"1999-01-01","amended_by":"BGBl. I Nr. 63/1999"} -->
+
+§ 103a. Verbleiben nach der Gutschrift einer Überweisung im Sinne des Art. 8 Abs. 3 der Verordnung (EG) Nr. 974/98 des Rates vom 3. Mai 1998 über die Einführung des Euro, ABl. Nr. L 139/1 vom 11. Mai 1998, Rundungsdifferenzen, so gilt die der Überweisung zugrunde liegende Verbindlichkeit dennoch als erfüllt. Der Empfänger der Überweisung ist in diesem Fall verpflichtet, die Zahlung anzunehmen. Der Auftraggeber der Überweisung hat keinen Anspruch auf Rückersatz des die zugrundeliegende Verbindlichkeit allenfalls übersteigenden Betrages.
+
 ## § 104
 <!-- {"label":"§ 104","id":"NOR12052478","since":"1994-01-01"} -->
 
