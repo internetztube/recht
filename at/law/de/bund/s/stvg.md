@@ -392,12 +392,12 @@ Der Aufschub darf jedoch in den Fällen der Z. 1 nur für die Dauer von höchste
 - 2. Personaldokumente sind nicht zu hinterlegen, sondern zu den Personalakten zu nehmen. Sie sind nicht auszufolgen, wenn und solange Tatsachen die Annahme rechtfertigen, daß der Verurteilte die Dokumente benützen will, um sich einer wegen einer gerichtlich strafbaren Handlung, die mit mehr als sechs Monaten Freiheitsstrafe bedroht ist, eingeleiteten Strafverfolgung oder Strafvollstreckung, die im Inland gegen ihn schwebt, zu entziehen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12037095","since":"1994-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
+<!-- {"label":"§ 42","id":"NOR12037096","since":"1996-01-01","amended_by":"BGBl. Nr. 799/1993"} -->
 
 **Hygiene**
 § 42. (1) Die Anstalten sind sauber zu halten.
 (2) Die Strafgefangenen haben ihren Körper so zu pflegen, wie es Gesundheit und Reinlichkeit erfordern. Bei einer Überwachung der Körperpflege sind Ehrgefühl und Menschenwürde zu wahren. Soweit eine Gefährdung oder ein Mißbrauch zu befürchten ist, haben Haarschneiden und Rasieren in Gegenwart eines Strafvollzugsbediensteten stattzufinden. Weigert sich ein Strafgefangener trotz Belehrung, seinen Körper zu pflegen oder pflegen zu lassen, sodaß er Ekel erregt oder sich oder andere an der Gesundheit gefährdet, so ist er insoweit einer zwangsweisen Körperpflege zu unterwerfen, als es zur Behebung dieses Zustandes erforderlich ist.
-(3) Jeder Strafgefangene hat so oft wie es nötig ist, mindestens aber einmal wöchentlich, ein warmes Brause- oder Vollbad zu erhalten. Kann ein solches Bad nicht gegeben werden, so hat jeder Strafgefangene statt dessen so viel warmes Wasser zu bekommen, daß er sich gründlich reinigen kann.
+(3) Die Strafgefangenen haben täglich so viel warmes Wasser zu bekommen, daß sie sich gründlich reinigen können. Darüber hinaus ist ihnen so oft, wie es nötig ist, mindestens aber zweimal wöchentlich, Gelegenheit zu einem warmen Brause- oder Vollbad zu geben.
 (4) Die sanitären Anlagen müssen hygienisch eingerichtet und so beschaffen sein, daß die Strafgefangenen jederzeit in sauberer und schicklicher Weise ihren Bedürfnissen nachkommen können.
 
 ## § 43
