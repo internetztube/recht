@@ -121,6 +121,16 @@ language_status: "official"
 (4) Treffen mehrere Pensionsansprüche aus der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz oder treffen Pensionsansprüche aus einer dieser Pensionsversicherungen mit einem Rentenanspruch aus der Unfallversicherung nach dem Allgemeinen Sozialversicherungsgesetz zusammen, wobei in beiden in Betracht kommenden Versicherungszweigen die Voraussetzungen für den Hilflosenzuschuß erfüllt sein müssen, so ist der Hilflosenzuschuß von der Summe dieser Pensions(Renten)ansprüche unter Bedachtnahme auf die im Abs. 2 genannten Mindest- und Höchstbeträge zu ermitteln. Ist aber die halbe Vollrente aus der gesetzlichen Unfallversicherung höher als der im Abs. 2 genannte Höchstbetrag, gebührt der Hilflosenzuschuß in der Höhe der halben Vollrente.
 (5) In den Fällen des Abs. 4 erster Satz ist der Hilflosenzuschuß von dem Versicherungsträger festzustellen und flüssigzumachen, demgegenüber der höhere oder höchste Pensions(Renten)anspruch besteht. Erhöht sich jedoch nach Aufnahme der laufenden Zahlung des Hilflosenzuschusses der vom anderen Pensionsversicherungsträger flüssiggemachte Pensionsanspruch und wird dadurch zur höheren Leistung bzw. fällt eine höhere Pension neu an, tritt hinsichtlich der Zuständigkeit für die Feststellung bzw. Flüssigmachung des Hilflosenzuschusses keine Änderung ein. In den Fällen des Abs. 4 zweiter Satz ist der Hilflosenzuschuß vom Träger der Unfallversicherung festzustellen und flüssigzumachen.
 
+## § 76
+<!-- {"label":"§ 76","id":"NOR40006098","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
+
+**Eintritt des Versicherungsfalles**
+§ 76. (1) Der Versicherungsfall gilt als eingetreten:
+- 1. im Versicherungsfall der Krankheit mit dem Beginn der Krankheit, das ist des regelwidrigen Körper- oder Geisteszustandes, der die Krankenbehandlung notwendig macht;
+- 2. im Versicherungsfall der Mutterschaft mit dem Beginn der achten Woche vor der voraussichtlichen Entbindung; wenn aber die Entbindung vor diesem Zeitpunkt erfolgt, mit der Entbindung; ist der Tag der voraussichtlichen Entbindung nicht festgestellt worden, mit dem Beginn der achten Woche vor der Entbindung.
+(Anm.: Z 3 aufgehoben durch BGBl. Nr. 611/1987)
+(2) Einer Krankheit im Sinne des Abs. 1 Z. 1 ist gleichzuhalten, wenn ein Versicherter (Angehöriger) in nicht auf Gewinn gerichteter Absicht einen Teil seines Körpers zur Übertragung in den Körper eines anderen Menschen spendet. Der Versicherungsfall der Krankheit gilt mit dem Zeitpunkt als eingetreten, in dem die erste ärztliche Maßnahme gesetzt wird, die der späteren Entnahme des Körperteiles voranzugehen hat.
+
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40006099","since":"1979-01-01"} -->
 
@@ -140,6 +150,18 @@ language_status: "official"
 § 82a. (1) Der Versicherungsträger hat unbeschadet seiner anderweitigen gesetzlichen Aufgaben sonstige Maßnahmen zur Erhaltung der Volksgesundheit durchzuführen. § 132c des Allgemeinen Sozialversicherungsgesetzes gilt, soweit im folgenden nichts anderes bestimmt wird, entsprechend.
 (2) Die im Zusammenhang mit den Maßnahmen zur Erhaltung der Volksgesundheit entstehenden Fahrtkosten sind nach Maßgabe der Bestimmungen des § 85 Abs. 4 zu ersetzen.
 
+## § 83
+<!-- {"label":"§ 83","id":"NOR40006108","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
+
+**Krankenbehandlung**
+§ 83. (1) Die Krankenbehandlung umfaßt:
+- 1. ärztliche Hilfe;
+- 2. Heilmittel;
+- 3. Heilbehelfe.
+(2) Die Krankenbehandlung muß ausreichend und zweckmäßig sein, sie darf jedoch das Maß des Notwendigen nicht überschreiten. Durch die Krankenbehandlung sollen die Gesundheit, die Arbeitsfähigkeit und die Fähigkeit für die lebenswichtigen persönlichen Bedürfnisse zu sorgen, nach Möglichkeit wiederhergestellt, gefestigt oder gebessert werden. Die Leistungen der Krankenbehandlung werden, soweit in diesem Bundesgesetz nichts anderes bestimmt wird, als Sachleistungen erbracht.
+(3) Kosmetische Behandlungen gelten als Krankenbehandlung, wenn sie zur Beseitigung anatomischer oder funktioneller Krankheitszustände dienen. Andere kosmetische Behandlungen können als freiwillige Leistungen gewährt werden, wenn sie der vollen Wiederherstellung der Arbeitsfähigkeit förderlich oder aus Berufsgründen notwendig sind. Als Leistung der Krankenbehandlung gilt auch die Übernahme der für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten bei einer Organbank.
+(4) Für Angehörige (§ 78), die sonst einen gesetzlichen Anspruch auf Krankenbehandlung haben, besteht kein Anspruch auf die Leistungen der Krankenbehandlung nach diesem Bundesgesetz.
+
 ## § 84
 <!-- {"label":"§ 84","id":"NOR40006109","since":"1979-01-01"} -->
 
@@ -147,6 +169,12 @@ language_status: "official"
 § 84. (1) Die Krankenbehandlung wird während der Versicherung für die Dauer der Krankheit ohne zeitliche Begrenzung gewährt.
 (2) Besteht die Notwendigkeit der Krankenbehandlung für eine Erkrankung, die vor dem Ende der Versicherung eingetreten ist, über diesen Zeitpunkt hinaus, so wird für diese Erkrankung, solange es sich um ein und denselben Versicherungsfall handelt, die Krankenbehandlung ohne zeitliche Begrenzung gewährt.
 (3) Wird im Falle des Abs. 2 während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit der Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung versicherungszuständig, so geht die Zuständigkeit zur Erbringung von Leistungen aus dem betreffenden Versicherungsfall auf den versicherungszuständig gewordenen Träger der Krankenversicherung mit der Maßgabe über, daß dieser die Leistungen nach den für ihn geltenden Vorschriften weiterzugewähren hat.
+
+## § 93a
+<!-- {"label":"§ 93a","id":"NOR40006120","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
+
+**Kostenersatz bei Organtransplantationen für die Anmelde- und Registrierungskosten**
+§ 93a. Der Versicherungsträger hat die für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten zu übernehmen. Der entsprechende Betrag wird an den gezahlt, der diese Kosten getragen hat. Das Nähere wird unter Bedachtnahme auf die im Einzelfall vorliegenden besonderen Erfordernisse des Anmelde- und Registrierungsverfahrens in der Satzung des Trägers der Krankenversicherung geregelt; dabei kann der Träger der Krankenversicherung unter Bedachtnahme auf seine finanzielle Leistungsfähigkeit auch eine Obergrenze für die Übernahme der Anmelde- und Registrierungskosten vorsehen.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR40006142","since":"1981-01-01","amended_by":"BGBl. Nr. 587/1980"} -->
@@ -165,6 +193,12 @@ language_status: "official"
 
 **Bemessungsgrundlage für die erhöhte Alterspension**
 § 115. Hat der Versicherte einen Anspruch auf die erhöhte Alterspension gemäß § 134 erworben, so gebühren, wenn es für ihn günstiger ist, die auf die Zeit bis zum Beginn des Pensionsaufschubes entfallenden Steigerungsbeträge von der Bemessungsgrundlage, die sich bei Beginn des Pensionsaufschubes nach den am Stichtag der erhöhten Alterspension in Geltung gestandenen Rechtsvorschriften ergeben hätte.
+
+## § 124a
+<!-- {"label":"§ 124a","id":"NOR40006171","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
+
+**Feststellung der Erwerbsunfähigkeit**
+§ 124a. Der Versicherte ist berechtigt, vor Stellung eines Antrages auf die Pension einen Antrag auf Feststellung der Erwerbsunfähigkeit zu stellen, über den der Versicherungsträger in einem gesonderten Verfahren (§ 182 Z 4) zu entscheiden hat.
 
 ## § 126
 <!-- {"label":"§ 126","id":"NOR40006174","since":"1981-06-01","amended_by":"BGBl. Nr. 284/1981"} -->
@@ -236,6 +270,13 @@ language_status: "official"
 **Pflichten der Träger der Sozialhilfe**
 § 172. Die gesetzlichen Pflichten der Träger der Sozialhilfe zur Unterstützung Hilfsbedürftiger werden durch dieses Bundesgesetz nicht berührt.
 
+## § 174
+<!-- {"label":"§ 174","id":"NOR40006276","since":"1988-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
+
+**Ersatzleistungen aus der Krankenversicherung**
+§ 174. (1) Aus den Leistungen der Krankenversicherung gebührt dem Träger der Sozialhilfe Ersatz nur, wenn die Leistung der Sozialhilfe wegen der Krankheit oder der Mutterschaft gewährt wurde, auf die sich der Anspruch des Unterstützten gegen den Versicherungsträger gründet.
+(2) Leistungen der Sozialhilfe, die wegen Krankheit oder Mutterschaft gewährt werden, sind aus den ihnen entsprechenden Leistungen der Krankenversicherung zu ersetzen.
+
 ## § 175
 <!-- {"label":"§ 175","id":"NOR40006277","since":"1979-01-01"} -->
 
@@ -278,14 +319,6 @@ language_status: "official"
 **Jahresvoranschlag**
 § 203. (1) Der Versicherungsträger hat für jedes Geschäftsjahr einen Voranschlag aufzustellen.
 (2) Geschäftsjahr ist das Kalenderjahr.
-
-## § 205
-<!-- {"label":"§ 205","id":"NOR40006312","since":"1983-01-01"} -->
-
-**Liquiditätsreserve**
-§ 205. (1) Der Versicherungsträger hat in der Pensionsversicherung durch Einlagen im Sinne des § 206 Abs. 1 Z. 4 eine kurzfristig verfügbare Liquiditätsreserve zu bilden. Die Liquiditätsreserve hat am Ende eines Geschäftsjahres ein Achtundzwanzigstel des Pensionsaufwandes dieses Jahres zu betragen (Sollbetrag).
-(2) Solange der Sollbetrag nicht erreicht ist, ist jährlich mindestens ein Drittel des im Rechnungsabschluß nachgewiesenen Gebarungsüberschusses der Liquiditätsreserve zuzuführen.
-(3) Bei Bedarf an flüssigen Mitteln zur Behebung einer vorübergehend ungünstigen Kassenlage ist nach Tunlichkeit die Liquiditätsreserve im notwendigen Ausmaß aufzulösen. Jede Verfügung über die Liquiditätsreserve bedarf der vorhergehenden Genehmigung durch den Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen. Sinkt durch Verfügungen über die Liquiditätsreserve deren Stand unter den Sollbetrag, so ist die Liquiditätsreserve nach Wegfall der vorübergehend ungünstigen Kassenlage in entsprechender Anwendung der Bestimmungen der Abs. 1 und 2 auf das Ausmaß des Sollbetrages zu erhöhen.
 
 ## § 216
 <!-- {"label":"§ 216","id":"NOR40006325","since":"1979-01-01"} -->
@@ -467,7 +500,7 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 „Soweit der Pensionsberechtigte nach dem 31. Dezember 1982 noch Eigentümer land(forst)wirtschaftlicher Flächen ist, ist in jenen Fällen, in denen der Stichtag der Pension, zu der die Ausgleichszulage gewährt wird, vor dem 1. Jänner 1983 gelegen ist, § 140 Abs. 7 und 8 des Bauern-Sozialversicherungsgesetzes in der am 31. Dezember 1982 in Geltung gestandenen Fassung mit der Maßgabe anzuwenden, daß der Ermittlung des Einkommens gemäß § 140 Abs. 7 des Bauern-Sozialversicherungsgesetzes 21,6 vH des zuletzt festgestellten Einheitswertes zugrunde zu legen sind.“
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40006432","since":"1986-01-01","amended_by":"BGBl. Nr. 611/1987"} -->
+<!-- {"label":"Art. 2","id":"NOR40006439","since":"1988-01-01","amended_by":"BGBl. Nr. 751/1988"} -->
 
 **Artikel II**
 **Übergangsbestimmungen**
@@ -481,7 +514,7 @@ Die Überweisungen nach lit. a sind monatlich in der Höhe eines Zwölftels des 
 (7) Soweit nach Abs. 6 § 140 Abs. 12 des Bauern-Sozialversicherungsgesetzes in der Fassung des Art. I Z 29 lit. b nicht anzuwenden ist, ist eine Vervielfachung der Einkommensbeträge unter Bedachtnahme auf § 47 des Bauern-Sozialversicherungsgesetzes für das Kalenderjahr 1986 nur mit dem Faktor 1,03 vorzunehmen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40006422","since":"1984-01-01"} -->
+<!-- {"label":"Art. 3","id":"NOR40006440","since":"1988-01-01","amended_by":"BGBl. Nr. 751/1988"} -->
 
 **Artikel III**
 **Schlußbestimmungen**
