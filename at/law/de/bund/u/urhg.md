@@ -1,0 +1,504 @@
+---
+title: "Urheberrechtsgesetz"
+short: "URHG"
+type: "bundesgesetze"
+first_published: "BGBl. Nr. 111/1936"
+source_id: "10001848"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Urheberrechtsgesetz
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR12024402","since":"1936-07-01"} -->
+
+**I. Hauptstück.**
+**Urheberrecht an Werken der Literatur und der Kunst.**
+**I. Abschnitt.**
+**Das Werk.**
+**Werke der Literatur und der Kunst.**
+§ 1. (1) Werke im Sinne dieses Gesetzes sind eigentümliche geistige Schöpfungen auf den Gebieten der Literatur, der Tonkunst, der bildenden Künste und der Filmkunst.
+(2) Ein Werk genießt als Ganzes und in seinen Teilen urheberrechtlichen Schutz nach den Vorschriften dieses Gesetzes.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR12024403","since":"1936-07-01"} -->
+
+Werke der Literatur.
+§ 2. Werke der Literatur im Sinne dieses Gesetzes sind:
+- 1. Sprachwerke aller Art;
+- 2. Bühnenwerke, deren Ausdrucksmittel Gebärden und andere Körperbewegungen sind (choreographische und pantomimische Werke);
+- 3. Werke wissenschaftlicher oder belehrender Art, die in bildlichen Darstellungen in der Fläche oder im Raume bestehen, sofern sie nicht zu den Werken der bildenden Künste zählen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12024405","since":"1936-07-01"} -->
+
+**Werke der Filmkunst.**
+§ 4. Unter Werken der Filmkunst (Filmwerke) versteht dieses Gesetz Laufbildwerke, wodurch die den Gegenstand des Werkes bildenden Vorgänge und Handlungen entweder bloß für das Gesicht oder gleichzeitig für Gesicht und Gehör zur Darstellung gebracht werden, ohne Rücksicht auf die Art des bei der Herstellung oder Aufführung des Werkes verwendeten Verfahrens.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR12024406","since":"1936-07-01"} -->
+
+**Bearbeitungen.**
+§ 5. (1) Übersetzungen und andere Bearbeitungen werden, soweit sie eine eigentümliche geistige Schöpfung des Bearbeiters sind, unbeschadet des am bearbeiteten Werke bestehenden Urheberrechtes, wie Originalwerke geschützt.
+(2) Die Benutzung eines Werkes bei der Schaffung eines anderen macht dieses nicht zur Bearbeitung, wenn es im Vergleich zu dem benutzten Werke ein selbständiges neues Werk darstellt.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR12024409","since":"1936-07-01"} -->
+
+**Veröffentlichte Werke.**
+§ 8. Ein Werk ist veröffentlicht, sobald es mit Einwilligung des Berechtigten der Öffentlichkeit zugänglich gemacht worden ist.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR12024411","since":"1936-07-01"} -->
+
+**II. Abschnitt.**
+**Der Urheber.**
+§ 10. (1) Urheber eines Werkes ist, wer es geschaffen hat.
+(2) In diesem Gesetz umfaßt der Ausdruck „Urheber“, wenn sich nicht aus dem Hinweis auf die Bestimmung des Absatzes 1 das Gegenteil ergibt, außer dem Schöpfer des Werkes auch die Personen, auf die das Urheberrecht nach seinem Tode übergegangen ist.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR12024412","since":"1936-07-01"} -->
+
+**Miturheber.**
+§ 11. (1) Haben mehrere gemeinsam ein Werk geschaffen, bei dem die Ergebnisse ihres Schaffens eine untrennbare Einheit bilden, so steht das Urheberrecht allen Miturhebern gemeinschaftlich zu.
+(2) Jeder Miturheber ist für sich berechtigt, Verletzungen des Urheberrechtes gerichtlich zu verfolgen. Zu einer Änderung oder Verwertung des Werkes bedarf es des Einverständnisses aller Miturheber. Verweigert ein Miturheber seine Einwilligung ohne ausreichenden Grund, so kann ihn jeder andere Miturheber auf deren Erteilung klagen. Hat der Beklagte im Inland keinen allgemeinen Gerichtsstand, so sind die Gerichte, in deren Sprengel der erste Wiener Gemeindebezirk liegt, zuständig.
+(3) Die Verbindung von Werken verschiedener Art wie die eines Werkes der Tonkunst mit einem Sprachwerk oder einem Filmwerk begründet an sich keine Miturheberschaft.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR12024413","since":"1936-07-01"} -->
+
+Vermutung der Urheberschaft.
+§ 12. (1) Wer auf den Vervielfältigungsstücken eines erschienenen Werkes oder auf einem Urstück eines Werkes der bildenden Künste in der üblichen Weise als Urheber bezeichnet wird, gilt bis zum Beweis des Gegenteils als Urheber (§ 10, Absatz 1) des Werkes, wenn die Bezeichnung in der Angabe seines wahren Namens oder eines von ihm bekanntermaßen gebrauchten Decknamens oder - bei Werken der bildenden Künste - in einem solchen Künstlerzeichen besteht.
+(2) Dasselbe gilt von dem, der bei einem öffentlichen Vortrag, einer öffentlichen Aufführung oder Vorführung oder bei einer Rundfunksendung des Werkes auf die im Absatz 1 angegebene Art als Urheber bezeichnet wird, wenn nicht die im Absatz 1 aufgestellte Vermutung der Urheberschaft für einen anderen spricht.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR12024414","since":"1936-07-01"} -->
+
+**Ungenannte Urheber.**
+§ 13. Solange der Urheber (§ 10, Absatz 1) eines erschienenen Werkes nicht auf eine Art bezeichnet worden ist, die nach § 12 die Vermutung der Urheberschaft begründet, gilt der Herausgeber oder, wenn ein solcher auf den Werkstücken nicht angegeben ist, der Verleger als mit der Verwaltung des Urheberrechtes betrauter Bevollmächtigter des Urhebers. Auch ist der Herausgeber oder Verleger in einem solchen Falle berechtigt, Verletzungen des Urheberrechtes im eigenen Namen gerichtlich zu verfolgen.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR12024415","since":"1936-07-01"} -->
+
+**III. Abschnitt**
+**Das Urheberrecht.**
+**1. Verwertungsrechte.**
+§ 14. (1) Der Urheber hat mit den vom Gesetz bestimmten Beschränkungen das ausschließliche Recht, das Werk auf die ihm durch die folgenden Vorschriften vorbehaltenen Arten zu verwerten (Verwertungsrechte).
+(2) Der Urheber einer Übersetzung oder anderen Bearbeitung darf diese auf die ihm vorbehaltenen Arten nur verwerten, soweit ihm der Urheber des bearbeiteten Werkes das ausschließliche Recht oder die Bewilligung dazu (Bearbeitungs- oder Übersetzungsrecht) erteilt.
+(3) Die öffentliche Mitteilung des Inhaltes eines Werkes der Literatur oder der Filmkunst ist dem Urheber vorbehalten, solange weder das Werk noch dessen wesentlicher Inhalt mit Einwilligung des Urhebers veröffentlicht ist.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR12024416","since":"1936-07-01"} -->
+
+Vervielfältigungsrecht.
+§ 15. (1) Der Urheber hat das ausschließliche Recht, das Werk - gleichviel in welchem Verfahren und in welcher Menge - zu vervielfältigen.
+(2) Eine Vervielfältigung liegt namentlich auch in dem Festhalten des Vortrages oder der Aufführung eines Werkes auf Mitteln zur wiederholbaren Wiedergabe für Gesicht oder Gehör (Bild- oder Schallträger), wie zum Beispiel auf Filmstreifen oder Schallplatten.
+(3) Solchen Schallträgern stehen der wiederholbaren Wiedergabe von Werken dienende Mittel gleich, die ohne Schallaufnahme durch Lochen, Stanzen, Anordnen von Stiften oder auf ähnliche Art hergestellt werden (Drehorgeln, Spieldosen u. dgl.).
+(4) Bei Plänen und Entwürfen zu Werken der bildenden Künste umfaßt das Vervielfältigungsrecht auch das ausschließliche Recht, das Werk danach auszuführen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR12024419","since":"1936-07-01"} -->
+
+Vortrags-, Aufführungs- und Vorführungsrecht.
+§ 18. (1) Der Urheber hat das ausschließliche Recht, ein Sprachwerk öffentlich vorzutragen oder aufzuführen, ein Werk der im § 2, Z. 2, bezeichneten Art, ein Werk der Tonkunst oder ein Filmwerk öffentlich aufzuführen und ein Werk der bildenden Künste durch optische Einrichtung öffentlich vorzuführen.
+(2) Dabei macht es keinen Unterschied, ob der Vortrag oder die Aufführung unmittelbar oder mit Hilfe von Bild- oder Schallträgern vorgenommen wird.
+(3) Zu den öffentlichen Vorträgen, Aufführungen und Vorführungen gehört auch die Benutzung einer Rundfunksendung zu einer öffentlichen Wiedergabe des gesendeten Werkes durch Lautsprecher oder durch eine andere technische Einrichtung sowie die auf eine solche Art bewirkte öffentliche Wiedergabe von Vorträgen, Aufführungen oder Vorführungen eines Werkes außerhalb des Ortes (Theater, Saal, Platz, Garten u. dgl.), wo sie stattfinden.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR12024420","since":"1936-07-01"} -->
+
+**2. Schutz geistiger Interessen.**
+**Schutz der Urheberschaft.**
+§ 19. (1) Wird die Urheberschaft an einem Werke bestritten oder wird das Werk einem anderen als seinem Schöpfer zugeschrieben, so ist dieser berechtigt, die Urheberschaft für sich in Anspruch zu nehmen. Nach seinem Tode steht in diesem Fällen den Personen, auf die das Urheberrecht übergegangen ist, das Recht zu, die Urheberschaft des Schöpfers des Werkes zu wahren.
+(2) Ein Verzicht auf dieses Recht ist unwirksam.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR12024421","since":"1936-07-01"} -->
+
+**Urheberbezeichnung.**
+§ 20. (1) Der Urheber bestimmt, ob und mit welcher Urheberbezeichnung das Werk zu versehen ist.
+(2) Eine Bearbeitung darf mit der Urheberbezeichnung nicht auf eine Art versehen werden, die der Bearbeitung den Anschein eines Originalwerkes gibt.
+(3) Vervielfältigungsstücke von Werken der bildenden Künste darf durch die Urheberbezeichnung nicht der Anschein eines Urstückes verliehen werden.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR12024422","since":"1936-07-01"} -->
+
+**Werkschutz.**
+§ 21. (1) Wird ein Werk auf eine Art, die es der Öffentlichkeit zugänglich macht, benutzt oder zum Zweck der Verbreitung vervielfältigt, so dürfen auch von dem zu einer solchen Werknutzung Berechtigten an dem Werke selbst, an dessen Titel oder an der Urheberbezeichnung keine Kürzungen, Zusätze oder andere Änderungen vorgenommen werden, soweit nicht der Urheber einwilligt oder das Gesetz die Änderung zuläßt. Zulässig sind insbesondere Änderungen, die der Urheber dem zur Benutzung des Werkes Berechtigten nach den im redlichen Verkehr geltenden Gewohnheiten und Gebräuchen nicht untersagen kann, namentlich Änderungen, die durch die Art oder den Zweck der erlaubten Werknutzung gefordert werden.
+(2) Für Urstücke von Werken der bildenden Künste gelten die Vorschriften des Absatzes 1 auch dann, wenn die Urstücke nicht auf eine Art benutzt werden, die das Werk der Öffentlichkeit zugänglich macht.
+(3) Die Erteilung der Einwilligung zu nicht näher bezeichneten Änderungen hindert den Urheber nicht, sich Entstellungen, Verstümmelungen und anderen Änderungen des Werkes zu widersetzen, die seine geistigen Interessen am Werke schwer beeinträchtigen.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR12024423","since":"1936-07-01"} -->
+
+**3. Pflichten des Besitzers eines Werkstückes.**
+§ 22. Der Besitzer eines Werkstückes hat es dem Urheber auf Verlangen zugänglich zu machen, soweit es notwendig ist, um das Werk vervielfältigen zu können; hiebei hat der Urheber die Interessen des Besitzers entsprechend zu berücksichtigen. Der Besitzer ist nicht verpflichtet, dem Urheber das Werkstück zu dem angeführten Zwecke herauszugeben; auch ist er dem Urheber gegenüber nicht verpflichtet, für die Erhaltung des Werkstückes zu sorgen.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR12024424","since":"1936-07-01"} -->
+
+**4. Übertragung des Urheberrechtes.**
+§ 23. (1) Das Urheberrecht ist vererblich; in Erfüllung einer auf den Todesfall getroffenen Anordnung kann es auch auf Sondernachfolger übertragen werden.
+(2) Wird die Verlassenschaft eines Miturhebers von niemand erworben und auch nicht als erbloses Gut vom Staat übernommen, so geht das Miturheberrecht auf die anderen Miturheber über. Dasselbe gilt im Falle des Verzichtes eines Miturhebers auf sein Urheberrecht, soweit dieser Verzicht wirkt.
+(3) Im übrigen ist das Urheberrecht unübertragbar.
+(4) Geht das Urheberrecht auf mehrere Personen über, so sind auf sie die für Miturheber (§ 11) geltenden Vorschriften entsprechend anzuwenden.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR12024426","since":"1936-07-01"} -->
+
+**6. Exekutionsbeschränkungen.**
+§ 25. (1) Verwertungsrechte sind der Exekution wegen Geldforderungen entzogen.
+(2) Die wegen einer Geldforderung auf ein Werkstück geführte Exekution ist unzulässig, wenn durch dessen Verkauf das Verbreitungsrecht des Urhebers oder eines Werknutzungsberechtigten verletzt würde.
+(3) Absatz 2 gilt nicht für Werkstücke, die zur Zeit der Pfändung von dem zu ihrer Verbreitung Berechtigten oder mit seiner Einwilligung verpfändet sind.
+(4) Bei Werken der bildenden Künste wird durch das Verbreitungsrecht die Exekution auf Werkstücke nicht gehindert, die von dem zur Verbreitung Berechtigten zum Verkauf bereitgestellt sind.
+(5) Mittel, die ausschließlich zur Vervielfältigung eines Werkes bestimmt sind (wie Formen, Platten, Steine, Holzstöcke, Filmstreifen u. dgl.) und einem dazu Berechtigten gehören, dürfen wegen einer Geldforderung nur gleich einem Zugehör des Vervielfältigungsrechtes mit diesem in Exekution gezogen werden.
+(6) Dasselbe gilt entsprechend für Mittel, die ausschließlich zur Aufführung eines Filmwerkes bestimmt sind (Filmstreifen u. dgl.) und einem dazu Berechtigten gehören.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR12024428","since":"1936-07-01"} -->
+
+**Übertragung der Werknutzungsrechte.**
+§ 27. (1) Werknutzungsrechte sind vererblich und veräußerlich.
+(2) Auf Sondernachfolger kann ein Werknutzungsrecht in der Regel nur mit Einwilligung des Urhebers übertragen werden. Die Einwilligung kann nur aus einem wichtigen Grunde verweigert werden. Sie gilt als erteilt, wenn der Urheber sie nicht binnen zwei Monaten nach dem Empfang der schriftlichen Aufforderung des Werknutzungsberechtigten oder dessen, auf den das Werknutzungsrecht übertragen werden soll, versagt; auf diese Wirkung muß in der Aufforderung ausdrücklich hingewiesen sein.
+(3) Wer ein Werknutzungsrecht im Wege der Sondernachfolge erwirbt, hat an Stelle des Veräußerers die Verbindlichkeiten zu erfüllen, die diesem nach dem mit dem Urheber geschlossenen Vertrag obliegen. Für das dem Urheber gebührende Entgelt sowie für den Schaden, den der Erwerber im Falle der Nichterfüllung einer der aus diesem Vertrag für ihn entspringenden Pflichten dem Urheber zu ersetzen hat, haftet der Veräußerer dem Urheber wie ein Bürge und Zahler.
+(4) Vom Veräußerer mit dem Erwerber ohne Einwilligung des Urhebers getroffene Vereinbarungen, die dem Absatz 3 zum Nachteil des Urhebers widersprechen, sind diesem gegenüber unwirksam.
+(5) Die Haftung des Erwerbers für einen schon vor der Übernahme gegen den Veräußerer entstandenen Schadenersatzanspruch des Urhebers richtet sich nach den allgemeinen Vorschriften.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR12024430","since":"1936-07-01"} -->
+
+**Vorzeitige Auflösung des Vertragsverhältnisses.**
+§ 29. (1) Wird von einem Werknutzungsrecht ein dem Zwecke seiner Bestellung entsprechender Gebrauch überhaupt nicht oder nur in so unzureichendem Maße gemacht, daß wichtige Interessen des Urhebers beeinträchtigt werden, so kann dieser, wenn ihn kein Verschulden daran trifft, das Vertragsverhältnis, soweit es das Werknutzungsrecht betrifft, vorzeitig lösen.
+(2) Die Auflösung kann erst nach fruchtlosem Ablauf einer vom Urheber dem Werknutzungberechtigten gesetzten angemessenen Nachfrist erklärt werden. Der Setzung einer Nachfrist bedarf es nicht, wenn die Ausübung des Werknutzungsrechtes dem Erwerber unmöglich ist oder von ihm verweigert wird oder wenn die Gewährung einer Nachfrist überwiegende Interessen des Urhebers gefährdet.
+(3) Auf das Recht, das Vertragsverhältnis aus den im Absatz 1 bezeichneten Gründen zu lösen, kann im voraus für eine drei Jahre übersteigende Frist nicht verzichtet werden. In diese Frist wird die Zeit nicht eingerechnet, in der der Werknutzungsberechtigte durch Umstände, die auf seiten des Urhebers liegen, daran verhindert war, das Werk zu benutzen.
+(4) Die Wirksamkeit der vom Urheber abgegebenen Erklärung, das Vertragsverhältnis aufzulösen, kann nicht bestritten werden, wenn der Werknutzungsberechtigte diese Erklärung nicht binnen 14 Tagen nach ihrem Empfang zurückweist.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12024431","since":"1936-07-01"} -->
+
+§ 30. (1) Bei den im § 28, Absatz 2, Z 1 und 2, bezeichneten Werknutzungsrechten gelten die Vorschriften des § 29 nur, wenn der Werknutzungsberechtigte zur Ausübung seines Rechtes verpflichtet ist.
+(2) Durch die Vorschriften des § 29 werden die dem Urheber nach Vertrag oder Gesetz zustehenden Rechte nicht berührt, den Vertrag aus anderen Gründen aufzuheben, vom Vertrag zurückzutreten oder dessen Erfüllung zu begehren sowie Schadenersatz wegen Nichterfüllung zu verlangen.
+
+## § 31
+<!-- {"label":"§ 31","id":"NOR12024432","since":"1936-07-01"} -->
+
+**Werknutzungsrechte an künftigen Werken.**
+§ 31. (1) Auch über erst zu schaffende Werke kann im voraus gültig verfügt werden.
+(2) Hat sich der Urheber verpflichtet, einem anderen Werknutzungsrechte an allen nicht näher oder nur der Gattung nach bestimmten Werken einzuräumen, die er zeit seines Lebens oder binnen einer fünf Jahre übersteigenden Frist schaffen wird, so kann jeder Teil den Vertrag kündigen, sobald seit dessen Abschluß fünf Jahre abgelaufen sind. Auf das Kündigungsrecht kann im voraus nicht verzichtet werden. Die Kündigungsfrist beträgt drei Monate, wenn keine kürzere Frist vereinbart ist. Durch die Kündigung wird das Vertragsverhältnis nur hinsichtlich der Werke beendet, die zur Zeit des Ablaufs der Kündigungsfrist noch nicht vollendet sind.
+(3) Durch die Vorschrift des Absatzes 2 werden andere Rechte, den Vertrag aufzuheben, nicht berührt.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR12024433","since":"1936-07-01"} -->
+
+**Konkurs und Ausgleich.**
+§32. (1) Hat der Urheber einem anderen das ausschließliche Recht eingeräumt, ein Werk zu vervielfältigen und zu verbreiten, und wird gegen den Werknutzungsberechtigten das Ausgleichsverfahren oder über sein Vermögen der Konkurs eröffnet, so wird die Anwendung der Vorschriften der Ausgleichsordnung und der Konkursordnung über noch nicht erfüllte zweiseitige Verträge dadurch nicht ausgeschlossen, daß der Urheber dem Werknutzungsberechtigten das zu vervielfältigende Werkstück schon vor der Eröffnung des Ausgleichverfahrens oder des Konkurses übergeben hat.
+(2) Ist zur Zeit der Eröffnung des Ausgleichsverfahrens oder des Konkurses mit der Vervielfältigung des Werkes noch nicht begonnen worden, so kann der Urheber vom Vertrag zurücktreten. Auf Antrag des Schuldners oder Masseverwalters hat der Ausgleichs- oder Konkurskommissär eine Frist zu bestimmen, nach deren Ablauf der Urheber den Rücktritt nicht mehr erklären kann.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR12024435","since":"1936-07-01"} -->
+
+**Gesamtausgaben.**
+§ 34. Der Urheber, der einem anderen das ausschließliche Recht eingeräumt hat, ein Werk der Literatur oder Tonkunst zu vervielfältigen und zu verbreiten, behält gleichwohl das Recht, das Werk in einer Gesamtausgabe zu vervielfältigen und zu verbreiten, sobald seit dem Ablauf des Kalenderjahrs, in dem das Werk erschienen ist, zwanzig Jahre verstrichen sind. Dieses Recht kann durch Vertrag weder beschränkt noch aufgehoben werden.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR12024436","since":"1936-07-01"} -->
+
+**Vorbehalt bei Werken der bildenden Künste.**
+§ 35. Der Urheber, der einem anderen das ausschließliche Recht eingeräumt hat, ein Werk der bildenden Künste zu vervielfältigen und zu verbreiten, behält gleichwohl das Recht, es in Aufsätzen über die künstlerische Tätigkeit des Schöpfers des Werkes oder als Probe seines Schaffens zu vervielfältigen und zu verbreiten.
+
+## § 36
+<!-- {"label":"§ 36","id":"NOR12024437","since":"1936-07-01"} -->
+
+**Beiträge zu Sammlungen.**
+§ 36. (1) Wird ein Werk als Beitrag zu einer periodischen Sammlung (Zeitung, Zeitschrift, Jahrbuch, Almanach u. dgl.) angenommen, so bleibt der Urheber berechtigt, das Werk anderweit zu vervielfältigen und zu verbreiten, wenn nichts anderes vereinbart und wenn auch nicht aus den Umständen zu entnehmen ist, daß der Herausgeber oder Verleger der Sammlung das Recht, das Werk darin zu vervielfältigen und zu verbreiten, als ausschließliches Recht in dem Sinn erwerben soll, daß das Werk sonst nicht vervielfältigt oder verbreitet werden darf.
+(2) Ein solches ausschließliches Recht erlischt bei Beiträgen zu einer Zeitung sogleich nach dem Erscheinen des Beitrages in der Zeitung. Bei Beiträgen zu anderen periodisch erscheinenden Sammlungen sowie bei Beiträgen, die zu einer nicht periodisch erscheinenden Sammlung angenommen werden und für deren Überlassung dem Urheber kein Anspruch auf ein Entgelt zusteht, erlischt ein solches ausschließliches Recht, wenn seit dem Ablauf des Kalenderjahrs, in dem der Beitrag in der Sammlung erschienen ist, ein Jahr verstrichen ist.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR12024438","since":"1936-07-01"} -->
+
+§ 37. Nimmt der Herausgeber oder Verleger einer periodisch erscheinenden Sammlung ein Werk als Beitrag an und wird über die Zeit nichts vereinbart, wann der Beitrag in der Sammlung zu vervielfältigen und zu verbreiten ist, so ist der Herausgeber oder Verleger im Zweifel dazu nicht verpflichtet. Der Urheber kann aber in diesem Falle das Recht des Herausgebers oder Verlegers für erloschen erklären, wenn der Beitrag nicht binnen einem Jahre nach der Ablieferung in der Sammlung erscheint; der Anspruch des Urhebers auf das Entgelt bleibt unberührt. § 29, Absatz 4, gilt entsprechend.
+
+## § 39
+<!-- {"label":"§ 39","id":"NOR12024440","since":"1936-07-01"} -->
+
+Urheber.
+§ 39. (1) Wer an der Schaffung eines gewerbsmäßig hergestellten Filmwerkes derart mitgewirkt hat, daß der Gesamtgestaltung des Werkes die Eigenschaft einer eigentümlichen geistigen Schöpfung zukommt, kann vom Hersteller verlangen, auf dem Film und in Ankündigungen des Filmwerkes als dessen Urheber genannt zu werden.
+(2) Die Urheberbezeichnung (Absatz 1) ist in den Ankündigungen von öffentlichen Aufführungen und von Rundfunksendungen des Filmwerkes anzuführen.
+(3) Zu einer nach § 21 nur mit Einwilligung des Urhebers zulässigen Änderung des Filmwerkes, seines Titels und der Urheberbezeichnung bedarf es, unbeschadet der Vorschrift des § 38, Absatz 2, der Einwilligung der in der Urheberbezeichnung genannten Urheber.
+(4) Zur Verwertung von Bearbeitungen und Übersetzungen des Filmwerkes bedarf es außer der Einwilligung des Filmherstellers auch der Einwilligung der in der Urheberbezeichnung genannten Urheber.
+(5) Verweigert der Urheber die nach den Absätzen 3 und 4 erforderliche Einwilligung ohne ausreichenden Grund, so kann ihn der Filmhersteller auf die Erteilung der Einwilligung klagen. Hat der Beklagte im Inland keinen allgemeinen Gerichtsstand, so sind die Gerichte, in deren Sprengel der erste Wiener Gemeindebezirk liegt, zuständig.
+
+## § 40
+<!-- {"label":"§ 40","id":"NOR12024441","since":"1936-07-01"} -->
+
+**Verwertungsrechte und Werknutzungsrechte.**
+§ 40. (1) Die dem Filmhersteller zustehenden Verwertungsrechte sind vererblich und veräußerlich und können ohne Einschränkung in Exekution gezogen werden. Werden sie auf einen anderen übertragen, so kann dem Erwerber auch das Recht eingeräumt werden, sich als Hersteller des Filmwerkes zu bezeichnen. In diesem Falle gilt der Erwerber fortan als Filmhersteller und genießt auch den diesem nach § 38, Absatz 2, zukommenden Schutz.
+(2) Werknutzungsrechte an gewerbsmäßig hergestellten Filmwerken können, wenn mit dem Hersteller nichts anderes vereinbart worden ist, ohne dessen Einwilligung auf einen anderen übertragen werden.
+(3) Die Vorschriften des § 29 gelten für Werknutzungsrechte an gewerbsmäßig hergestellten Filmwerken nicht.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR12024442","since":"1936-07-01"} -->
+
+VII. Abschnitt.
+Beschränkungen der Verwertungsrechte.
+1. Freie Werknutzungen.
+Freie Werknutzungen im Interesse der Rechtspflege und der Verwaltung.
+§ 41. Der Benutzung eines Werkes zu Beweiszwecken im Verfahren vor den Gerichten oder vor anderen Behörden sowie für Zwecke der Strafrechtspflege und der öffentlichen Sicherheit steht das Urheberrecht nicht entgegen.
+
+## § 43
+<!-- {"label":"§ 43","id":"NOR12024445","since":"1936-07-01"} -->
+
+Freie Werknutzungen an Werken der Literatur.
+§ 43. (1) Reden, die in einer zur Besorgung öffentlicher Angelegenheiten zuständigen Versammlung oder im Verfahren vor den Gerichten oder anderen Behörden gehalten werden, sowie öffentlich gehaltene politische Reden dürfen zum Zweck der Berichterstattung vervielfältigt, verbreitet, öffentlich vorgetragen und durch Rundfunk gesendet werden.
+(2) Ist eine Rede dieser Art auf einem Schallträger festgehalten worden, so darf dieser nur mit Einwilligung des Urhebers verbreitet werden.
+(3) Die Vervielfältigung und Verbreitung der im Absatz 1 bezeichneten Reden in Sammlungen solcher Werke ist dem Urheber vorbehalten.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR12024446","since":"1936-07-01"} -->
+
+§ 44. (1) Einzelne in einer Zeitung oder Zeitschrift enthaltene Aufsätze über wirtschaftliche, politische oder religiöse Tagesfragen dürfen in anderen Zeitungen und Zeitschriften vervielfältigt und verbreitet werden. Dies gilt jedoch nicht, wenn die Vervielfältigung ausdrücklich verboten wird. Zu einem solchen Verbot genügt der Vorbehalt der Rechte bei dem Aufsatz oder am Kopfe der Zeitung oder Zeitschrift.
+(2) In einer Zeitung oder Zeitschrift enthaltene Aufsätze, deren Vervielfältigung nach Absatz 1 zulässig ist, dürfen auch öffentlich vorgetragen und durch Rundfunk gesendet werden.
+(3) Einfache Mitteilungen darstellende Presseberichte (vermischte Nachrichten, Tagesneuigkeiten) genießen keinen urheberrechtlichen Schutz. Für solche Presseberichte gilt § 79.
+
+## § 45
+<!-- {"label":"§ 45","id":"NOR12024447","since":"1936-07-01"} -->
+
+§ 45. (1) Einzelne Sprachwerke oder Werke der im § 2, Z. 3, bezeichneten Art dürfen nach ihrem Erscheinen in einem durch den Zweck gerechtfertigten Umfang in einer Sammlung vervielfältigt und verbreitet werden, die Werke mehrerer Urheber enthält und ihrer Beschaffenheit und Bezeichnung nach zum Kirchen-, Schul- oder Unterrichtsgebrauch bestimmt ist; ein Werk der im § 2, Z. 3, bezeichneten Art darf bloß zur Erläuterung des Inhaltes aufgenommen werden.
+(2) Auch dürfen erschienene Sprachwerke in einem durch den Zweck gerechtfertigten Umfang zu Rundfunksendungen verwendet werden, deren Benutzung zum Schulgebrauch von der Unterrichtsbehörde für zulässig erklärt worden ist und die als Schulfunk bezeichnet werden.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR12024448","since":"1936-07-01"} -->
+
+§ 46. Zulässig sind die Vervielfältigung und die Verbreitung sowie der öffentliche Vortrag und die Rundfunksendung:
+- 1. wenn einzelne Stellen eines veröffentlichten Sprachwerkes angeführt werden;
+- 2. wenn einzelne Sprachwerke oder Werke der im § 2, Z. 3, bezeichneten Art nach ihrem Erscheinen in einem durch den Zweck gerechtfertigten Umfang in ein die Hauptsache bildendes wissenschaftliches Werk aufgenommen werden; ein Werk der im § 2, Z. 3, bezeichneten Art darf nur zur Erläuterung des Inhaltes aufgenommen werden.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR12024449","since":"1936-07-01"} -->
+
+§ 47. (1) Kleine Teile eines Sprachwerkes oder Sprachwerke von geringem Umfang dürfen nach ihrem Erscheinen als Text eines zum Zweck ihrer Vertonung geschaffenen Werkes der Tonkunst in Verbindung mit diesem vervielfältigt, verbreitet, öffentlich vorgetragen und durch Rundfunk gesendet werden.
+(2) Doch gebührt dem Urheber des vertonten Sprachwerkes ein angemessener Anteil an dem Entgelt, das der zur öffentlichen Aufführung oder Rundfunksendung des Werkes der Tonkunst ausschließlich Berechtigte für die Bewilligung von öffentlichen Aufführungen oder von Rundfunksendungen dieses Werkes in Verbindung mit dem vertonten Sprachwerk erhält.
+(3) Absatz 1 gilt nicht für die Vervielfältigung und Verbreitung von Sprachwerken auf Schallträgern.
+(4) Absatz 1 gilt ferner weder für Sprachwerke, die ihrer Gattung nach zur Vertonung bestimmt sind, wie die Texte zu Oratorien, Opern, Operetten und Singspielen, noch für Sprachwerke, die als Text eines Werkes der Tonkunst mit einem die Anwendung des Absatzes 1 ausschließenden Vorbehalt erschienen sind.
+
+## § 48
+<!-- {"label":"§ 48","id":"NOR12024450","since":"1936-07-01"} -->
+
+§ 48. Kleine Teile eines Sprachwerkes und Sprachwerke von geringem Umfang, die vertont worden sind, dürfen nach ihrem Erscheinen auch abgesondert von dem Werke der Tonkunst vervielfältigt und verbreitet werden:
+- 1. zum Gebrauch der Zuhörer, die einer unmittelbaren persönlichen Wiedergabe der verbundenen Werke am Aufführungsorte beiwohnen, mit Andeutung dieser Bestimmung;
+- 2. in Programmen, worin die Rundfunksendung der verbundenen Werke angekündigt wird;
+- 3. in Aufschriften auf Schallträgern oder in Beilagen dazu; die Schallträger dürfen nicht mit Verletzung eines ausschließlichen Rechtes, die darauf festgehaltenen Werke zu vervielfältigen oder zu verbreiten, hergestellt oder verbreitet, die Beilagen müssen als solche bezeichnet sein.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR12024452","since":"1936-07-01"} -->
+
+§ 50. (1) Zulässig ist der öffentliche Vortrag eines erschienenen Sprachwerkes, wenn die Zuhörer weder ein Eintrittsgeld noch sonst ein Entgelt entrichten und der Vortrag keinerlei Erwerbszwecken dient oder wenn sein Ertrag ausschließlich für wohltätige Zwecke bestimmt ist.
+(2) Diese Vorschrift gilt aber nicht, wenn die Mitwirkenden ein Entgelt erhalten; sie gilt ferner nicht, wenn der Vortrag mit Hilfe eines Schallträgers vorgenommen wird, der mit Verletzung eines ausschließlichen Rechtes, das darauf festgehaltene Sprachwerk zu vervielfältigen oder zu verbreiten, hergestellt oder verbreitet worden ist.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12024453","since":"1936-07-01"} -->
+
+Freie Werknutzungen an Werken der Tonkunst.
+§ 51. Einzelne erschienene Lieder dürfen in einer Sammlung von Singstimmen vervielfältigt und verbreitet werden, die Werke mehrerer Urheber vereinigt und ihrer Beschaffenheit und Bezeichnung nach zum Gesangsunterricht in Schulen bestimmt ist.
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR12024456","since":"1936-07-01"} -->
+
+Freie Werknutzungen an Werken der bildenden Künste.
+§ 54. Es ist zulässig:
+- 1. Werke der bildenden Künste nach bleibend zu einer öffentlichen Sammlung gehörenden Werkstücken in den vom Eigentümer der Sammlung für ihre Besucher herausgegebenen Verzeichnissen zu vervielfältigen und zu verbreiten;
+- 2. veröffentlichte Werke der bildenden Künste nach Werkstücken, die versteigert werden sollen oder sonst zum Kauf angeboten werden, in Verzeichnissen der feilgebotenen Werkstücke oder in ähnlichen Werbeschriften zu vervielfältigen und zu verbreiten; doch dürfen solche Werbeschriften vom Herausgeber nur unentgeltlich oder zu einem die Herstellungskosten nicht übersteigenden Preise verbreitet werden;
+- 3. einzelne erschienene Werke der bildenden Künste in einem die Hauptsache bildenden wissenschaftlichen oder seiner Beschaffenheit und Bezeichnung nach zum Schul- oder Unterrichtsgebrauch bestimmten Sprachwerke bloß zur Erläuterung des Inhaltes oder in einem solchen Schulbuche zum Zwecke der Kunsterziehung der Jugend zu vervielfältigen und zu verbreiten;
+- 4. veröffentlichte Werke der bildenden Künste bei einem die Hauptsache bildenden wissenschaftlichen oder belehrenden Vortrag bloß zur Erläuterung des Inhaltes durch optische Einrichtungen öffentlich vorzuführen und die dazu notwendigen Vervielfältigungsstücke herzustellen;
+- 5. Werke der Baukunst nach einem ausgeführten Bau oder andere Werke der bildenden Künste nach Werkstücken, die sich an einem dem öffentlichen Verkehr dienenden Orte bleibend befinden, zu vervielfältigen, zu verbreiten, durch optische Einrichtungen öffentlich vorzuführen und durch Rundfunk zu senden; ausgenommen sind das Nachbauen von Werken der Baukunst, die Vervielfältigung eines Werkes der Malkunst oder der graphischen Künste zur bleibenden Anbringung an einem Orte der genannten Art sowie die Vervielfältigung von Werken der Plastik durch die Plastik.
+
+## § 59
+<!-- {"label":"§ 59","id":"NOR12024461","since":"1936-07-01"} -->
+
+**3. Benutzung von Rundfunksendungen.**
+§ 59. Rundfunksendungen von Sprachwerken sowie der Tonkunst dürfen zu öffentlichen Vorträgen und Aufführungen der gesendeten Werke mit Hilfe von Lautsprechern benutzt werden, wenn der Veranstalter einer solchen öffentlichen Wiedergabe die Bewilligung dazu von der zuständigen Verwertungsgesellschaft (§ 3 des Verwertungsgesellschaftsgesetzes, B. G. Bl. Nr. 112/1936) erhalten hat. Die Verwertungsgesellschaft hat das Entgelt für solche Bewilligungen auf gleiche Weise zu verteilen wie das Entgelt, das sie von der den allgemeinen Inlandsrundspruchdienst besorgenden öffentlichen Telegraphenanstalt für die Bewilligung erhält, Sprachwerke oder Werke der Tonkunst durch Rundfunk zu senden.
+
+## § 63
+<!-- {"label":"§ 63","id":"NOR12024469","since":"1936-07-01"} -->
+
+Lieferungswerke.
+§ 63. Bei Werken, die in inhaltlich nicht abgeschlossenen Abteilungen (Lieferungen) veröffentlicht werden und bei denen die Veröffentlichung die für den Beginn der Schutzfrist maßgebende Tatsache darstellt, wird die Schutzfrist von der Veröffentlichung der letzten Lieferung berechnet.
+
+## § 64
+<!-- {"label":"§ 64","id":"NOR12024470","since":"1936-07-01"} -->
+
+**Berechnung der Schutzfristen.**
+§ 64. Bei Berechnung der Schutzfristen (§§ 60 bis 63) ist das Kalenderjahr, in dem die für den Beginn der Frist maßgebende Tatsache eingetreten ist, nicht mitzuzählen.
+
+## § 65
+<!-- {"label":"§ 65","id":"NOR12024471","since":"1936-07-01"} -->
+
+**Die Schutzfrist überdauernde Rechte.**
+§ 65. Der Schöpfer eines Werkes kann die ihm nach den §§ 19 und 21, Absatz 3, zustehenden Rechte zeit seines Lebens geltend machen, wenngleich die Schutzfrist schon abgelaufen ist.
+
+## § 75
+<!-- {"label":"§ 75","id":"NOR12024481","since":"1936-07-01"} -->
+
+**Sondervorschriften für Lichtbildnisse von Personen.**
+§ 75. (1) Von einem auf Bestellung aufgenommenen Lichtbildnis einer Person dürfen, wenn nichts anderes vereinbart ist, der Besteller und seine Erben sowie der Abgebildete und nach seinem Tode die mit ihm in gerader Linie Verwandten und sein überlebender Ehegatte einzelne Vervielfältigungsstücke herstellen oder durch einen anderen, auch gegen Entgelt, herstellen lassen, in einem photographischen Verfahren aber nur dann, wenn sie sich in einem solchen Verfahren hergestellte Vervielfältigungsstücke von dem Berechtigten überhaupt nicht oder nur mit unverhältnismäßig großen Schwierigkeiten beschaffen können.
+(2) Vervielfältigungsstücke, deren Herstellung nach Absatz 1 zulässig ist, dürfen unentgeltlich verbreitet werden.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR12024484","since":"1936-07-01"} -->
+
+**III. Abschnitt.**
+Brief- und Bildnisschutz.
+**Briefschutz.**
+§ 77. (1) Briefe, Tagebücher und ähnliche vertrauliche Aufzeichnungen dürfen weder öffentlich vorgelesen noch auf eine andere Art, wodurch sie der Öffentlichkeit zugänglich gemacht werden, verbreitet werden, wenn dadurch berechtigte Interessen des Verfassers oder, falls er gestorben ist, ohne die Veröffentlichung gestattet oder angeordnet zu haben, eines nahen Angehörigen verletzt würden.
+(2) Nahe Angehörige im Sinne des Absatzes 1 sind die Verwandten in auf- und absteigender Linie sowie der überlebende Ehegatte. Die mit dem Verfasser im ersten Grade Verwandten und der überlebende Ehegatte genießen diesen Schutz zeit ihres Lebens, andere Angehörige nur, wenn seit dem Ablauf des Todesjahres des Verfassers zehn Jahre noch nicht verstrichen sind.
+(3) Briefe dürfen auch dann nicht auf die im Absatz 1 bezeichnete Art verbreitet werden, wenn hiedurch berechtigte Interessen dessen, an den der Brief gerichtet ist, oder, falls er gestorben ist, ohne die Veröffentlichung gestattet oder angeordnet zu haben, eines nahen Angehörigen verletzt würden. Absatz 2 gilt entsprechend.
+(4) Die Absätze 1 bis 3 gelten ohne Rücksicht darauf, ob die im Absatz 1 bezeichneten Schriften den urheberrechtlichen Schutz dieses Gesetzes genießen oder nicht. Die Anwendung urheberrechtlicher Bestimmungen auf solche Schriften bleibt unberührt.
+(5) Die Absätze 1 bis 3 gelten nicht für Schriften, die, wenngleich nicht ausschließlich, zum amtlichen Gebrauch verfaßt worden sind.
+(6) Die Vorschriften des § 41 gelten entsprechend.
+
+## § 78
+<!-- {"label":"§ 78","id":"NOR12024485","since":"1936-07-01"} -->
+
+**Bildnisschutz.**
+§ 78. (1) Bildnisse von Personen dürfen weder öffentlich ausgestellt noch auf eine andere Art, wodurch sie der Öffentlichkeit zugänglich gemacht werden, verbreitet werden, wenn dadurch berechtigte Interessen des Abgebildeten oder, falls er gestorben ist, ohne die Veröffentlichung gestattet oder angeordnet zu haben, eines nahen Angehörigen verletzt würden.
+(2) Die Vorschriften der §§ 41 und 77, Absatz 2 und 4, gelten entsprechend.
+
+## § 80
+<!-- {"label":"§ 80","id":"NOR12024487","since":"1936-07-01"} -->
+
+**Titelschutz.**
+§ 80. (1) Im geschäftlichen Verkehr darf weder der Titel oder die sonstige Bezeichnung eines Werkes der Literatur oder Kunst noch die äußere Ausstattung von Werkstücken für ein anderes Werk auf eine Weise verwendet werden, die geeignet ist, Verwechslungen hervorzurufen.
+(2) Absatz 1 gilt auch für Werke der Literatur und der Kunst, die den urheberrechtlichen Schutz dieses Gesetzes nicht genießen.
+
+## § 82
+<!-- {"label":"§ 82","id":"NOR12024489","since":"1936-07-01"} -->
+
+Beseitigungsanspruch.
+§ 82. (1) Wer in einem auf dieses Gesetz gegründeten Ausschließungsrechte verletzt wird, kann verlangen, daß der dem Gesetz widerstreitende Zustand beseitigt werde.
+(2) Der Verletzte kann insbesondere verlangen, daß die den Vorschriften dieses Gesetzes zuwider hergestellten oder verbreiteten sowie die zur widerrechtlichen Verbreitung bestimmten Vervielfältigungsstücke vernichtet und daß die ausschließlich zur widerrechtlichen Vervielfältigung bestimmten Mittel (Formen, Steine, Platten, Filmstreifen u. dgl.) unbrauchbar gemacht werden.
+(3) Enthalten die im Absatz 2 bezeichneten Eingriffsgegenstände oder Eingriffsmittel Teile, deren unveränderter Bestand und deren Gebrauch durch den Beklagten das Ausschließungsrecht des Klägers nicht verletzen, so hat das Gericht diese Teile in dem die Vernichtung oder Unbrauchbarmachung aussprechenden Urteil zu bezeichnen. Bei der Vollstreckung sind diese Teile, soweit es möglich ist, von der Vernichtung oder Unbrauchbarmachung auszunehmen, wenn der Verpflichtete die damit verbundenen Kosten im voraus bezahlt. Zeigt sich im Exekutionsverfahren, daß die Unbrauchbarmachung von Eingriffsmitteln unverhältnismäßig große Kosten erfordern würde, und werden diese vom Verpflichteten nicht im voraus bezahlt, so ordnet das Exekutionsgericht nach Einvernehmung der Parteien die Vernichtung dieser Eingriffsmittel an.
+(4) Kann der dem Gesetz widerstreitende Zustand auf eine andere als die im Absatz 2 bezeichnete, mit keiner oder einer geringeren Wertvernichtung verbundene Art beseitigt werden, so kann der Verletzte nur Maßnahmen dieser Art begehren. Namentlich dürfen Werkstücke nicht bloß deshalb vernichtet werden, weil die Quellenangabe fehlt oder dem Gesetz nicht entspricht.
+(5) Statt der Vernichtung von Eingriffsgegenständen oder Unbrauchbarmachung von Eingriffsmitteln kann der Verletzte verlangen, daß ihm die Eingriffsgegenstände oder Eingriffsmittel von ihrem Eigentümer gegen eine angemessene, die Herstellungskosten nicht übersteigende Entschädigung überlassen werden.
+(6) Der Beseitigungsanspruch richtet sich gegen den Eigentümer der Gegenstände, die den der Beseitigung des gesetzwidrigen Zustandes dienenden Maßnahmen unterliegen. Der Anspruch kann während der Dauer des verletzten Rechtes so lange geltend gemacht werden, als solche Gegenstände vorhanden sind.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR12024490","since":"1936-07-01"} -->
+
+**Unterlassungs- und Beseitigungsanspruch bei Werken der bildenden Künste.**
+§ 83. (1) Ist ein Urstück eines Werkes der bildenden Künste unbefugt geändert worden, so kann der Urheber, soweit im folgenden nichts anderes bestimmt ist, nur verlangen, daß die Änderung auf dem Urstück als nicht vom Schöpfer des Werkes herrührend gekennzeichnet oder daß eine darauf befindliche Urheberbezeichnung beseitigt oder berichtigt werde.
+(2) Ist die Wiederherstellung des ursprünglichen Zustandes möglich und stehen ihr nicht überwiegende öffentliche Interessen oder überwiegende Interessen des Eigentümers entgegen, so kann der Schöpfer des Werkes nach seiner Wahl an Stelle der im Absatz 1 bezeichneten Maßnahmen verlangen, daß ihm die Wiederherstellung gestattet werde.
+(3) Bei Werken der Baukunst kann der Urheber auf Grund des § 81 eine unbefugte Änderung nicht untersagen. Auch kann er nicht verlangen, daß Bauten abgetragen, umgebaut oder ihm nach § 82, Absatz 5, überlassen werden. Doch ist auf sein Verlangen je nach der Sachlage eine der im Absatz 1 bezeichneten Maßnahmen zu treffen oder auf dem Nachbau eine der Wahrheit entsprechende Urheberbezeichnung anzubringen.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR12024491","since":"1936-07-01"} -->
+
+**Unterlassungs- und Beseitigungsanspruch in den Fällen der §§ 79 und 80.**
+§ 84. (1) Im Falle des § 79 können Unterlassungs- und Beseitigungsansprüche nicht nur vom Nachrichtensammler geltend gemacht werden, sondern auch von jedem Unternehmer, der mit dem Täter in Wettbewerb steht, sowie von Vereinigungen zur Förderung wirtschaftlicher Interessen von Unternehmern, wenn diese Interessen durch die Tat berührt werden.
+(2) Im Falle des § 80 können Unterlassungs- und Beseitigungsansprüche von einer solchen Vereinigung sowie von jedem Unternehmer geltend gemacht werden, der sich damit befaßt, Stücke des Werkes, dessen Titel, Bezeichnung oder Ausstattung für ein anderes Werk verwendet wird, in Verkehr zu bringen oder es öffentlich vorzutragen, aufzuführen oder vorzuführen, und dessen Interessen durch die Tat beeinträchtigt werden. Bei urheberrechtlich geschützten Werken ist dazu stets auch der Urheber berechtigt.
+(3) Eingriffsgegenstände unterliegen in den Fällen der §§ 79 und 80 dem Beseitigungsanspruch nur, wenn sie zur widerrechtlichen Verbreitung bestimmt sind. Ein Anspruch auf Überlassung von Eingriffsgegenständen oder Eingriffsmitteln (§ 82, Absatz 5) besteht in diesem Fällen nicht.
+
+## § 88
+<!-- {"label":"§ 88","id":"NOR12024496","since":"1936-07-01"} -->
+
+**Haftung des Inhabers eines Unternehmens.**
+§ 88. (1) Wird der einen Anspruch auf angemessenes Entgelt (§ 86) begründende Eingriff im Betrieb eines Unternehmens von einem Bediensteten oder Beauftragten begangen, so trifft die Pflicht zur Zahlung des Entgeltes den Inhaber des Unternehmens.
+(2) Hat ein Bediensteter oder Beauftragter im Betrieb eines Unternehmens diesem Gesetz zuwidergehandelt, so haftet, unbeschadet einer allfälligen Ersatzpflicht dieser Personen, der Inhaber des Unternehmens für den Ersatz des dadurch verursachten Schadens (§ 87, Absatz 1 bis 3), wenn ihm die Zuwiderhandlung bekannt war oder bekannt sein mußte. Auch trifft ihn in einem solchen Falle die Pflicht zur Herausgabe des Gewinnes nach § 87, Absatz 4.
+
+## § 89
+<!-- {"label":"§ 89","id":"NOR12024497","since":"1936-07-01"} -->
+
+**Haftung mehrerer Verpflichteter.**
+§ 89. Soweit derselbe Anspruch auf ein angemessenes Entgelt (§ 86), auf Schadenersatz (§ 87, Absatz 1 bis 3) oder auf Herausgabe des Gewinnes (§ 87, Absatz 4) gegen mehrere Personen begründet ist, haften sie zur ungeteilten Hand.
+
+## § 92
+<!-- {"label":"§ 92","id":"NOR12024500","since":"1936-07-01"} -->
+
+Vernichtung und Unbrauchbarmachung von
+Eingriffsgegenständen und Eingriffsmitteln.
+§ 92. (1) In dem Urteil, womit ein Angeklagter des Vergehens nach § 91 schuldig erkannt wird, ist auf Antrag des Privatanklägers die Vernichtung der zur widerrechtlichen Verbreitung bestimmten Eingriffsgegenstände sowie die Unbrauchbarmachung der ausschließlich zur widerrechtlichen Vervielfältigung bestimmten Eingriffsmittel anzuordnen. Solche Eingriffsgegenstände und Eingriffsmittel unterliegen diesen Maßnahmen ohne Rücksicht darauf, wem sie gehören. Bauten sind diesen Maßnahmen nicht unterworfen. Die Vorschriften des § 82, Absatz 3, gelten entsprechend.
+(2) Kann keine bestimmte Person verfolgt oder verurteilt werden, so hat das Strafgericht auf Antrag des Verletzten die im Absatz 1 bezeichneten Maßnahmen im freisprechenden Erkenntnis oder in einem selbständigen Verfahren anzuordnen, wenn die übrigen Voraussetzungen dieser Maßnahmen vorliegen. Im selbständigen Verfahren erkennt hierüber das Gericht, das zur Durchführung des Strafverfahrens zuständig wäre, nachdem die etwa erforderlichen Erhebungen gepflogen worden sind, nach mündlicher Verhandlung durch Urteil. Auf die Verhandlung, die Entscheidung und ihre Veröffentlichung sowie auf die Anfechtung der Entscheidung sind die Vorschriften entsprechend anzuwenden, die für die Entscheidung über den Strafanspruch gelten. Für den Kostenersatz gelten dem Sinne nach die allgemeinen Vorschriften über den Ersatz der Kosten des Strafverfahrens; wird dem Antrag stattgegeben, so trifft die Kostenersatzpflicht die an dem Verfahren als Gegner des Antragstellers Beteiligten.
+(3) In den Fällen der Absätze 1 und 2 sind, soweit es möglich ist, auch die Eigentümer der der Vernichtung oder Unbrauchbarmachung unterliegenden Gegenstände zur Verhandlung zu laden. Sie sind, soweit es sich um die gesetzlichen Voraussetzungen dieser Maßnahmen handelt, berechtigt, tatsächliche Umstände, vorzubringen, Anträge zu stellen und gegen die Entscheidung die nach der Strafprozeßordnung zulässigen Rechtsmittel zu ergreifen. Wegen Nichtigkeit können sie das Urteil auch dann anfechten, wenn das Gericht die ihm nach den Absätzen 1 und 2 zustehenden Befugnisse überschritten hat. Sie können ihre Sache selbst oder durch einen Bevollmächtigten führen und sich eines Rechtsbeistandes aus der Zahl der in die Verteidigerliste eingetragenen Personen bedienen. Die Frist zur Erhebung von Rechtsmitteln beginnt für sie mit der Verkündung des Urteils, auch wenn sie dabei nicht anwesend waren. Gegen ein in ihrer Abwesenheit gefälltes Urteil können sie keinen Einspruch erheben.
+
+## § 93
+<!-- {"label":"§ 93","id":"NOR12024501","since":"1936-07-01"} -->
+
+Beschlagnahme.
+§ 93. (1) Zur Sicherung der auf Grund des § 92 beantragten Maßnahmen können die ihnen unterliegenden Eingriffsgegenstände und Eingriffsmittel auf Antrag des Privatanklägers vom Strafgericht in Beschlag genommen werden.
+(2) Das Strafgericht hat über einen solchen Antrag sofort zu entscheiden. Es kann die Bewilligung der Beschlagnahme von dem Erlag einer Sicherstellung abhängig machen. Die Beschlagnahme ist auf das unbedingt notwendige Maß zu beschränken. Sie muß aufgehoben werden, wenn eine angemessene Sicherheit dafür geleistet wird, daß die beschlagnahmten Gegenstände nicht auf eine unerlaubte Art benutzt und dem Zugriff des Gerichtes nicht entzogen werden.
+(3) Wird die Beschlagnahme nicht schon früher aufgehoben, so bleibt sie bis zur rechtskräftigen Erledigung des Verfahrens über den Antrag auf Vernichtung der Eingriffsgegenstände oder Unbrauchbarmachung der Eingriffsmittel und, wenn im Urteil hierauf erkannt wird, bis zur Vollstreckung der angeordneten Maßnahmen aufrecht.
+(4) Gegen Beschlüsse, betreffend die Anordnung, Einschränkung oder Aufhebung der Beschlagnahme, kann binnen drei Tagen Beschwerde erhoben werden; sie hat nur dann aufschiebende Wirkung, wenn sie sich gegen die Aufhebung oder Beschränkung der Beschlagnahme richtet.
+(5) Erkennt das Gericht nicht auf Vernichtung oder Unbrauchbarmachung der beschlagnahmten Gegenstände, so hat der Antragsteller dem von der Beschlagnahme Betroffenen alle hiedurch verursachten vermögensrechtlichen Nachteile zu ersetzen. Kommt es infolge einer von den Parteien getroffenen Vereinbarung zu keiner Entscheidung über den Antrag auf Vernichtung oder Unbrauchbarmachung, so kann der Betroffene den Anspruch auf Ersatz nur erheben, wenn er sich ihn in der Vereinbarung vorbehalten hat.
+(6) Der Anspruch auf den nach Absatz 5 gebührenden Ersatz ist im ordentlichen Rechtswege geltend zu machen.
+
+## § 101
+<!-- {"label":"§ 101","id":"NOR12024510","since":"1936-07-01"} -->
+
+**V. Hauptstück.**
+**Übergangs- und Schlußbestimmungen.**
+§ 101. (1) Die urheberrechtlichen Vorschriften dieses Gesetzes gelten, soweit es nichts anderes bestimmt, auch für die vor seinem Inkrafttreten geschaffenen Werke der Literatur und der Kunst, die nicht schon früher infolge Ablaufs der Schutzfrist freigeworden sind.
+(2) Werke, die zur Zeit des Inkrafttretens dieses Gesetzes urheberrechtlichen Schutz genießen, weil sie nach älteren Vorschriften als im Inland erschienen anzusehen sind, bleiben gleich den im Inland erschienenen Werken geschützt, auch wenn sie nach § 9 nicht zu den im Inland erschienenen Werken gehören.
+(3) Der durch Verordnung gewährte Gegenseitigkeitsschutz im Verhältnis zu fremden Staaten erstreckt sich auch auf den Schutz nach diesem Gesetze.
+
+## § 102
+<!-- {"label":"§ 102","id":"NOR12024511","since":"1936-07-01"} -->
+
+§ 102. (1) Wem das Urheberrecht an den aus unterscheidbaren Beiträgen verschiedener Mitarbeiter gebildeten, gleichwohl ein einheitliches Ganzes darstellenden Werken, die vor dem Inkrafttreten dieses Gesetzes von Behörden, Korporationen, Unterrichtsanstalten und öffentlichen Instituten, von Vereinen oder Gesellschaften herausgegeben worden sind (§ 40 des Urheberrechtsgesetzes, St. G. Bl. Nr. 417/1920), zusteht, ist nach dem neuen Gesetz zu beurteilen. Doch stehen die Werknutzungsrechte an solchen Sammelwerken im Zweifel den genannten Herausgebern zu.
+(2) Wem das Urheberrecht an einem gegen Entgelt bestellten Porträt (§ 13 des Urheberrechtsgesetzes, St. G. Bl. Nr. 417/1920) zusteht, das vor dem Inkrafttreten des neuen Gesetzes geschaffen wurde, ist nach diesem zu beurteilen. Doch stehen die Werknutzungsrechte an einem solchen Porträt im Zweifel dem Besteller zu.
+
+## § 103
+<!-- {"label":"§ 103","id":"NOR12024512","since":"1936-07-01"} -->
+
+§ 103. Ist die Ausübung des Urheberrechtes vor dem Inkrafttreten dieses Gesetzes einem anderen beschränkt oder unbeschränkt überlassen worden, so erstreckt sich diese Verfügung im Zweifel nicht auf Befugnisse, die dem Urheber durch dieses Gesetz neu eingeräumt werden.
+
+## § 104
+<!-- {"label":"§ 104","id":"NOR12024513","since":"1936-07-01"} -->
+
+§ 104. Die Verwertungsrechte an einem gewerbsmäßig hergestellten Filmwerk stehen auch dann, wenn es vor dem Inkrafttreten dieses Gesetzes geschaffen worden ist, nach § 38 dem Filmhersteller zu, soweit dem nicht eine diese Rechte des Filmherstellers einschränkende Vereinbarung der Parteien entgegensteht. Will der Urheber ein nach § 38 dem Filmhersteller zukommendes Verwertungsrecht an einem solchen Werke für sich in Anspruch nehmen, so muß er sein Recht bei sonstigem Verlust binnen einem Jahre nach dem Inkrafttreten dieses Gesetzes geltend machen.
+
+## § 105
+<!-- {"label":"§ 105","id":"NOR12024514","since":"1936-07-01"} -->
+
+§ 105. Die Rechte der Urheber von Übersetzungen, die vor dem Inkrafttreten dieses Gesetzes erlaubterweise erschienen sind, ohne daß es der Einwilligung des Urhebers des übersetzten Werkes bedurfte, werden durch dieses Gesetz nicht berührt.
+
+## § 106
+<!-- {"label":"§ 106","id":"NOR12024515","since":"1936-07-01"} -->
+
+§ 106. (1) Soweit die freie Verbreitung von Vervielfältigungsstücken eines Werkes nach den bisherigen Vorschriften zulässig ist, dürfen vor dem Inkrafttreten dieses Gesetzes hergestellte Vervielfältigungsstücke auch weiterhin frei verbreitet werden, wenngleich ihre Verbreitung ohne Einwilligung des Berechtigten nach den Vorschriften dieses Gesetzes über freie Werknutzungen nicht erlaubt ist.
+(2) Die Gesetzmäßigkeit der Beschaffenheit von Vervielfältigungsstücken, die vor dem Inkrafttreten dieses Gesetzes hergestellt worden sind, ist nach den bisherigen Vorschriften zu beurteilen.
+
+## § 107
+<!-- {"label":"§ 107","id":"NOR12024516","since":"1936-07-01"} -->
+
+§ 107. Der zu einem Werke der Tonkunst gehörige Text, der vor dem Inkrafttreten dieses Gesetzes erlaubterweise (§ 25, Z 5, des Urheberrechtsgesetzes, St. G. Bl. Nr. 417/1920) in Verbindung mit dem Werke der Tonkunst herausgegeben worden ist, darf in dieser Verbindung auch weiterhin auf die nach § 47, Absatz 1 und 3, zulässige Art benutzt werden. Dabei ist jedoch die Vorschrift des § 47, Absatz 2, anzuwenden.
+
+## § 108
+<!-- {"label":"§ 108","id":"NOR12024517","since":"1936-07-01"} -->
+
+§ 108. Ist ein Werk der Literatur oder Tonkunst vor dem Inkrafttreten dieses Gesetzes auf eine Vorrichtung zur mechanischen Wiedergabe für das Gehör übertragen worden, so erlischt mit dem Inkrafttreten dieses Gesetzes das nach § 23, Absatz 3, und § 28, Absatz 2, des Urheberrechtsgesetzes, St. G. Bl. Nr. 417/1920, an der Übertragung bestehende Urheberrecht der danach als Bearbeiter geltenden Personen. Das vom Urheber einem anderen eingeräumte Recht, ein Werk zur mechanischen Wiedergabe für das Gehör zu verwerten, bleibt unberührt. Doch erstreckt sich dieses Recht im Zweifel weder auf Mittel, die zur gleichzeitigen wiederholbaren Wiedergabe für Gesicht und Gehör bestimmt sind, noch darauf, das Werk mit Hilfe von Schallträgern öffentlich vorzutragen oder aufzuführen oder durch Rundfunk zu senden.
+
+## § 109
+<!-- {"label":"§ 109","id":"NOR12024518","since":"1936-07-01"} -->
+
+§ 109. (1) Die Vorschriften der §§ 66 bis 72 gelten zugunsten der im § 66 Abs. 1 bezeichneten Personen auch dann, wenn der Vortrag oder die Aufführung eines Werkes der Literatur oder Tonkunst vor dem Inkrafttreten dieses Gesetzes stattgefunden hat.
+(2) Ist der Vortrag oder die Aufführung vor dem Inkrafttreten dieses Gesetzes mit Einwilligung des nach § 66 Abs. 1, Verwertungsberechtigten auf einem Bild- oder Schallträger festgehalten worden, so ist mit dieser Einwilligung dem Hersteller des Bild- oder Schallträgers im Zweifel auch das ausschließliche Nutzungsrecht eingeräumt worden, diesen auf die dem Verwertungsberechtigten nach § 66 vorbehaltene Art zu vervielfältigen und zu verbreiten. Auch enthält die Einwilligung in einem solchen Fall im Zweifel die Erteilung der Erlaubnis, die Bild- oder Schallträger mit dem Namen der vortragenden oder aufführenden Person zu bezeichnen.
+
+## § 111
+<!-- {"label":"§ 111","id":"NOR12024520","since":"1936-07-01"} -->
+
+§ 111. Für die vor dem Inkrafttreten dieses Bundesgesetzes aufgenommenen Lichtbilder (§§ 73 bis 75) gelten die Vorschriften der §§ 101 bis 103 und 106 entsprechend.
+
+## § 112
+<!-- {"label":"§ 112","id":"NOR12024521","since":"1936-07-01"} -->
+
+§ 112. Schallträger sind nach § 76 geschützt, auch wenn die Aufnahme der akustischen Vorgänge vor dem Inkrafttreten dieses Gesetzes stattgefunden hat.
+
+## § 113
+<!-- {"label":"§ 113","id":"NOR12024522","since":"1936-07-01"} -->
+
+§ 113. (1) Das Urheberrechtsgesetz, R. G. Bl. Nr. 197/1895, wird in seiner derzeit geltenden Fassung (Vollzugsanweisung St. G. Bl. Nr. 417/1920 und Verordnung B. G. Bl. Nr. 555/1933) aufgehoben. Desgleichen wird die Verordnung B. G. Bl. Nr. 347/1933 außer Kraft gesetzt.
+(Anm.: Abs. 2 Änderung des ABGB, JGS. Nr. 946/1811.)
+(Anm.: Abs. 3 Änderung des Bundesgesetzes gegen den unlauteren Wettbewerb, BGBl. Nr. 531/1923.)
+(4) § 57, Absatz 4, des Patentgesetzes, B. G. Bl. Nr. 366/1925, bleibt unberührt.

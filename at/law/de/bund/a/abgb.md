@@ -5108,6 +5108,12 @@ Gewährleistung für Mängel.
 **Erlöschen durch Tod.**
 § 1171. Ein Werkvertrag über Arbeiten, bei denen es auf die besonderen persönlichen Eigenschaften des Unternehmers ankommt, erlischt durch dessen Tod und seine Erben können nur den Preis für den zubereiteten brauchbaren Stoff und einen dem Werte der geleisteten Arbeit angemessenen Teil des Entgelts fordern. Stirbt der Besteller, so bleiben die Erben an den Vertrag gebunden.
 
+## § 1172
+<!-- {"label":"§ 1172","id":"NOR12018914","since":"1936-07-01","amended_by":"BGBl. Nr. 111/1936"} -->
+
+**3. Verlagsvertrag.**
+§ 1172. Durch den Verlagsvertrag verpflichtet sich der Urheber eines Werkes der Literatur, der Tonkunst oder der bildenden Künste oder sein Rechtsnachfolger, das Werk einem anderen zur Vervielfältigung und Verbreitung für eigene Rechnung zu überlassen, dieser (der Verleger) dagegen, das Werk zu vervielfältigen und die Vervielfältigungsstücke zu verbreiten.
+
 ## § 1173
 <!-- {"label":"§ 1173","id":"NOR12018915","since":"1917-01-01","amended_by":"RGBl. Nr. 69/1916"} -->
 
