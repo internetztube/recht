@@ -864,7 +864,7 @@ Strafbestimmungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40017979","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40018159","since":"2001-05-09","amended_by":"BGBl. I Nr. 47/2001"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -926,8 +926,9 @@ Strafbestimmungen
 (59) Die §§ 14 Abs. 4, 15 Abs. 1 und 5 sowie 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 treten mit 1. Oktober 2000 in Kraft und gelten für Neuansprüche ab 1. Oktober 2000, wobei Zeiten, für die ein Sicherungsbeitrag gemäß § 5d AMPFG in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 entrichtet wurde, nur dann auf die Anwartschaft anzurechnen sind, wenn sie nicht bereits gemäß § 15 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 zur Rahmenfristerstreckung herangezogen wurden.
 (60) § 23 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 tritt mit 1. Jänner 2001 in Kraft; für Vorschüsse auf eine Leistung gemäß § 23 Abs. 1 Z 1 mit einem Pensionsstichtag vor dem 1. Jänner 2001 gilt jedoch weiterhin die bisherige Obergrenze, wenn diese höher als die neue Obergrenze ist.
 (61) Die §§ 15 Abs. 3 Z 4, 16 Abs. 5, 20 Abs. 4 und 5, 36 Abs. 1, 3 und 5 sowie 49 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
-(62) Die §§ 11, 12 Abs. 4, 14 Abs. 1 und 2, 19 Abs. 1 und 2, 20 Abs. 1, 21 und 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft und gelten für neue Ansprüche auf Arbeitslosengeld oder Weiterbildungsgeld und Zuerkennungen von Notstandshilfe, die nach Ablauf des 31. Dezember 2000 anfallen.
+(62) Die §§ 11, 12 Abs. 4, 14 Abs. 1 und 2, 19 Abs. 1 und 2, 20 Abs. 1, 21 und 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft und gelten für neue Ansprüche auf Arbeitslosengeld oder Weiterbildungsgeld und Zuerkennungen von Notstandshilfe, die nach Ablauf des 31. Dezember 2000 anfallen. § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 gilt überdies bei Geltendmachung eines Anspruches auf Fortbezug von Arbeitslosengeld gemäß § 19 nach einem Unterbrechungs- oder Ruhenszeitraum von mehr als 62 Tagen ab 1. Jänner 2002.
 (63) Die §§ 71, 72 und 73 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft und sind auf Sachverhalte anzuwenden, die sich nach Ablauf des 31. Dezember 2000 ereignen.
+(64) Die §§ 18 Abs. 7 lit. b und Abs. 9 sowie 36a Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/2001 treten mit 1. Jänner 2001 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40017949","since":"2001-04-18","amended_by":"BGBl. I Nr. 33/2001"} -->
@@ -945,7 +946,7 @@ Strafbestimmungen
 (10) Die §§ 15 Abs. 5 und 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 treten mit Ablauf des 31. Dezember 2003 außer Kraft; sie sind jedoch auf laufende Fälle weiter anzuwenden.
 
 ## Art. 7 § 81
-<!-- {"label":"Art. 7 § 81","id":"NOR40013508","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"Art. 7 § 81","id":"NOR40018160","since":"2001-05-09","amended_by":"BGBl. I Nr. 47/2001"} -->
 
 **Übergangsrecht**
 § 81. (1) Dienstnehmer, die ihren Anspruch auf Arbeitslosengeld nach Ablauf des 31. Juli 1993 geltend machen, haben Anspruch auf Arbeitslosengeld gemäß § 18 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. Nr. 682/1991 und der auf Grund des § 18 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 232/1988 erlassenen Verordnung des Bundesministers für Arbeit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, wenn
@@ -956,7 +957,7 @@ Strafbestimmungen
 (3) Freiwillige Zuwendungen des Dienstgebers an ehemalige Dienstnehmer, die auf Grund eines Sozialplanes, der vor dem 1. Mai 1995 abgeschlossen wurde, gewährt werden, gelten nicht als Einkommen im Sinne des § 36a.
 (4) § 66 in der am 31. Dezember 1994 geltenden Fassung ist auf die ehemaligen Zollausschlußgebiete Jungholz und Mittelberg bis zur Herstellung der Währungsunion weiter anzuwenden.
 (5) Ansprüche auf Grund des § 36a Abs. 3 in der Fassung vor dem Bundesgesetzblatt BGBl. I Nr. 87/1999 können geltend gemacht werden, wenn dies vor dem 23. April 1999 beantragt und noch nicht rechtskräftig entschieden worden ist.
-(6) Für die Festsetzung der Lohnklasse gemäß § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 vor Ablauf des 31. Dezember 2000 angewendete Bemessungsgrundlagen bleiben für die Festsetzung des Grundbetrages gemäß § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 bis zur Erfüllung einer neuen Anwartschaft gewahrt.
+(6) Für die Festsetzung der Lohnklasse gemäß § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 vor Ablauf des 31. Dezember 2000 angewendete Bemessungsgrundlagen bleiben für die Festsetzung des Grundbetrages gemäß § 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 bis zur Erfüllung einer neuen Anwartschaft gewahrt. Wenn das Zuerkennungsjahr der Notstandshilfe vor dem Jahr 1998 liegt, sind die gewahrten Bemessungsgrundlagen mit Wirkung ab 1. Jänner 2001 mit dem für das Zuerkennungsjahr der Notstandshilfe geltenden Aufwertungsfaktor gemäß § 1 Z 3 der Kundmachung BGBl. II Nr. 513/1999 aufzuwerten und für die Bemessung des Grundbetrages des Arbeitslosengeldes heranzuziehen.
 (7) Im Jahr 2001 sind die Beträge gemäß § 20 Abs. 4 sowie gemäß § 21 Abs. 3, 4 und 5 kaufmännisch nicht auf einen Cent, sondern auf volle zehn Groschen zu runden.
 
 ## Art. 24
