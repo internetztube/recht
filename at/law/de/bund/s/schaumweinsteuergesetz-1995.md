@@ -561,6 +561,13 @@ ________________
 § 48c. (1) § 4 Abs. 1 Z 3 letzter Satz, § 7 Abs. 2 vorletzter und letzter Satz, § 9 Abs. 4, § 13 Abs. 3 letzter Satz, § 16 Abs. 5 und 6, § 17 Abs. 3, § 20 Abs. 1 erster Satz, Abs. 5 letzter Satz und Abs. 6 erster Satz, § 23 Abs. 5 letzter Satz, § 28 Abs. 2, § 29 Abs. 2, § 30 Abs. 1 Z 7 und 8 sowie Abs. 3, § 32 Abs. 4, § 33 vorletzter und letzter Satz, § 35 Abs. 2 Z 5 lit. c und § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten am 1. Jänner 2001 in Kraft. § 3 Abs. 1, § 18 und § 41 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten am 1. Jänner 2002 in Kraft.
 (2) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2000 ist weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. Jänner 2002 entstanden ist. § 3 Abs. 1 BGBl. I Nr. 142/2000 ist auf Waren anzuwenden, für welche die Steuerschuld nach dem 31. Dezember 2001 entsteht.
 
+## § 48d
+<!-- {"label":"§ 48d","id":"NOR40051968","since":"2004-06-05","amended_by":"BGBl. I Nr. 57/2004"} -->
+
+§ 48d. (1) § 3 Abs. 1 Z 1 und Z 2 und § 41 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2004 treten am 1. April 2005 in Kraft.
+(2) § 6 und § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2003 sind nach dem 31. März 2005 auf Schaumwein nicht mehr anzuwenden.
+(3) § 3 Abs. 1 Z 1 und Z 2, § 6, § 7 und § 41 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2003 sind weiter auf Schaumwein anzuwenden, für den die Steuerschuld vor dem 1. April 2005 entstanden ist.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12053328","since":"1995-01-01"} -->
 
