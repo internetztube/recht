@@ -2922,7 +2922,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (3) Die Pensionsversicherungsträger treffen überdies Maßnahmen der Rehabilitation (§ 301); sie können Maßnahmen der Gesundheitsvorsorge treffen. Nach Maßgabe des § 73 haben sie Beiträge zur Krankenversicherung der Pensionisten zu entrichten bzw. den Aufwand für diese Krankenversicherung zu tragen.
 
 ## § 223
-<!-- {"label":"§ 223","id":"NOR12093720","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 223","id":"NOR12115888","since":"1996-09-01","amended_by":"BGBl. I Nr. 138/1998"} -->
 
 **Eintritt des Versicherungsfalles.**
 § 223. (1) Der Versicherungsfall gilt als eingetreten:
@@ -3208,6 +3208,100 @@ hatte, es sei denn, daß der Anspruch nach lit. a oder b wegen Verbüßung einer
 - a) der Versicherungsfall die Folge eines Arbeitsunfalles (§§ 175 und 176) oder einer Berufskrankheit (§ 177) ist, der (die) bei einem in der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz Pflichtversicherten oder bei einem nach § 19a Selbstversicherten eingetreten ist, oder
 - b) der Stichtag (§ 223 Abs. 2) vor dem vollendeten 27. Lebensjahr des (der) Versicherten liegt und der (die) Versicherte mindestens sechs Versicherungsmonate, die nicht auf einer Selbstversicherung gemäß § 16a beruhen, erworben hat;
 - c) der Versicherungsfall die Folge einer anerkannten Dienstbeschädigung im Sinne der für Wehrpflichtige geltenden versorgungsrechtlichen Vorschriften ist.
+
+## § 236
+<!-- {"label":"§ 236","id":"NOR12093737","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Erfüllung der Wartezeit**
+§ 236. (1) Die Wartezeit ist erfüllt, wenn am Stichtag (§ 223 Abs. 2) Versicherungsmonate im Sinne des § 235 Abs. 2 in folgender Mindestzahl vorliegen:
+- 1. für eine Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit sowie aus dem Versicherungsfall des Todes
+  - a) wenn der Stichtag vor Vollendung des 50. Lebensjahres liegt, 60 Monate;
+  - b) wenn der Stichtag nach Vollendung des 50. Lebensjahres liegt, erhöht sich die Wartezeit nach lit. a je nach dem Lebensalter des (der) Versicherten für jeden weiteren Lebensmonat um jeweils einen Monat bis zum Höchstausmaß von 180 Monaten;
+- 2. für eine Leistung aus einem Versicherungsfall des Alters, und zwar
+  - a) für die Alterspension (Knappschaftsalterspension) 180 Monate;
+  - b) für die vorzeitige Alterspension (Knappschaftsalterspension) wegen geminderter Arbeitsfähigkeit 180 Beitragsmonate der Pflichtversicherung;
+  - c) für die vorzeitige Alterspension (Knappschaftsalterspension) bei Arbeitslosigkeit, die vorzeitige Alterspension (Knappschaftsalterspension) bei langer Versicherungsdauer – unbeschadet des § 276 Abs. 3 –, die Gleitpension (Knappschaftsgleitpension) und den Knappschaftssold 240 Monate.
+(2) Die gemäß Abs. 1 für die Erfüllung der Wartezeit erforderliche Mindestzahl von Versicherungsmonaten muß
+- 1. im Falle des Abs. 1 Z 1 innerhalb der letzten 120 Kalendermonate vor dem Stichtag liegen; dieser Zeitraum verlängert sich, wenn der Stichtag nach Vollendung des 50. Lebensjahres liegt, je nach dem Lebensalter des (der) Versicherten für jeden weiteren Lebensmonat um jeweils zwei Kalendermonate bis zum Höchstausmaß von 360 Kalendermonaten;
+- 2. im Falle des Abs. 1 Z 2 lit. a bis c innerhalb der letzten 360 Kalendermonate vor dem Stichtag liegen.
+(Anm.: Z 3 aufgehoben durch BGBl. Nr. 201/1996)
+(3) Fallen in die Zeiträume gemäß Abs. 2 neutrale Monate (§ 234), so verlängern sich die Zeiträume um diese Monate.
+(4) Die Wartezeit ist auch erfüllt
+- 1. für die Alterspension (Knappschaftsalterspension) und für Leistungen aus einem Versicherungsfall der geminderten Arbeitsfähigkeit und des Todes, wenn bis zum Stichtag
+  - a) mindestens 180 Beitragsmonate, ausgenommen Zeiten einer Selbstversicherung gemäß § 16a, soweit sie zwölf Versicherungsmonate überschreiten, oder
+  - b) Beitragsmonate und/oder nach dem 31. Dezember 1955 zurückgelegte sonstige Versicherungsmonate in einem Mindestausmaß von 300 Monaten erworben sind;
+- 2. für die vorzeitige Alterspension (Knappschaftsalterspension) bei Arbeitslosigkeit, die vorzeitige Alterspension (Knappschaftsalterspension) bei langer Versicherungsdauer, die Gleitpension (Knappschaftsgleitpension) und die vorzeitige Alterspension (Knappschaftsalterspension) wegen geminderter Arbeitsfähigkeit, wenn bis zum Stichtag mindestens 240 Beitragsmonate der Pflichtversicherung erworben sind.
+(5) Für den Knappschaftssold müssen während der für die Erfüllung der Wartezeit erforderlichen Versicherungsmonate wenigstens durch 120 Monate wesentlich bergmännische oder ihnen gleichgestellte Arbeiten (Abs. 6) verrichtet worden sein. Bei Angestellten müssen für die Knappschaftspension während der für die Erfüllung der Wartezeit erforderlichen Versicherungsmonate wenigstens durch 30 Monate solche Arbeiten verrichtet worden sein. Als Angestellte sind Personen anzusehen, die, wenn nicht ihre Zugehörigkeit zur knappschaftlichen Pensionsversicherung begründet wäre, nach § 14 zur Pensionsversicherung der Angestellten gehören würden.
+(6) Als wesentlich bergmännische oder ihnen gleichgestellte Arbeiten gelten die in der Anlage 9 zu diesem Bundesgesetz bezeichneten Arbeiten unter den dort angeführten Voraussetzungen. Eine solche Arbeit gilt für einen nicht dienstunfähigen Versicherten als nicht unterbrochen,
+- a) wenn er aus betrieblichen Gründen eine sonstige Tätigkeit nicht länger als drei Monate im Kalenderjahr ausübt, oder
+- b) wenn er als Mitglied des Betriebsrates von diesen Arbeiten freigestellt worden ist.
+
+## § 238
+<!-- {"label":"§ 238","id":"NOR12093739","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Bemessungsgrundlage**
+§ 238. (1) Bemessungsgrundlage für die Leistungen aus der Pensionsversicherung ist die Summe der 180 höchsten monatlichen Gesamtbeitragsgrundlagen (§ 242 bzw. § 244a) aus dem Zeitraum vom erstmaligen Eintritt in die Versicherung bis zum Ende des letzten vor dem Stichtag oder dem Bemessungszeitpunkt gemäß den §§ 261b oder 284b liegenden Kalenderjahres, geteilt durch 210. Liegen weniger als 180 Beitragsmonate vor, so ist die Bemessungsgrundlage die Summe der monatlichen Gesamtbeitragsgrundlagen aus den vorhandenen Beitragsmonaten, geteilt durch die um ein Sechstel erhöhte Zahl dieser Beitragsmonate. Die Bemessungsgrundlage ist auf volle Schilling aufzurunden.
+(2) Bei der Anwendung des Abs. 1 bleiben außer Betracht:
+  - 1. a) Beitragsmonate nach diesem Bundesgesetz, die vor dem 1. Jänner 1956 liegen, es sei denn, daß Beitragsmonate nur in diesem Zeitraum vorhanden sind;
+  - b) Beitragsmonate nach dem Gewerblichen Sozialversicherungsgesetz, die vor dem 1. Jänner 1958 liegen, es sei denn, daß Beitragsmonate nur in diesem Zeitraum vorhanden sind;
+  - c) Beitragsmonate nach dem Bauern-Sozialversicherungsgesetz, die vor dem 1. Jänner 1972 liegen, es sei denn, daß Beitragsmonate nur in diesem Zeitraum vorhanden sind;
+- 2. Beitragsmonate der freiwilligen Versicherung, die auch Zeiten enthalten, während welcher Krankengeld, Arbeitslosengeld, Notstandshilfe oder Karenzurlaubsgeld aus gesetzlicher Versicherung bezogen wurde, wenn es für den Versicherten günstiger ist; dies gilt entsprechend auch für Beitragsmonate der Pflichtversicherung, welche Zeiten enthalten, während welcher berufliche Maßnahmen der Rehabilitation (§§ 198 bzw. 303 dieses Bundesgesetzes sowie § 161 des Gewerblichen Sozialversicherungsgesetzes und § 153 des Bauern-Sozialversicherungsgesetzes) gewährt wurden bzw. Zeiten einer Beschäftigung enthalten, zu deren Ausübung ihn diese Maßnahmen befähigt haben;
+- 3. Beitragsmonate der Pflichtversicherung, die Zeiten enthalten, während welcher der Versicherte eine Beihilfe zur Deckung des Lebensunterhaltes gemäß § 20 Abs. 2 lit. c in Verbindung mit § 25 Abs. 1 des Arbeitsmarktförderungsgesetzes oder eine Beihilfe zur Deckung des Lebensunterhaltes durch das Arbeitsmarktservice bezogen hat;
+- 4. Beitragsmonate der Pflichtversicherung, die Zeiten nach den §§ 225 Abs. 1 Z 5 zweiter Halbsatz bzw. 226 Abs. 2 lit. c zweiter Halbsatz enthalten;
+- 5. Beitragsmonate der Pflichtversicherung, die Zeiten des Bezuges einer Lehrlingsentschädigung gemäß § 17 des Berufsausbildungsgesetzes enthalten.
+(3) Die Bemessungsgrundlage nach Abs. 1 ist für alle Versicherungsmonate anzuwenden, sofern in diesem Bundesgesetz nichts anderes bestimmt wird.
+
+## § 239
+<!-- {"label":"§ 239","id":"NOR12093741","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Bemessungsgrundlage für Zeiten der Kindererziehung (§§ 227a, 228a)**
+§ 239. (1) Die Bemessungsgrundlage für Zeiten der Kindererziehung beträgt 6 500 S (Anm. 1). An die Stelle des Betrages von 6 500 S tritt ab 1. Jänner eines jeden Jahres der unter Bedachtnahme auf § 108 Abs. 9 mit dem jeweiligen Anpassungsfaktor (§ 108f) vervielfachte Betrag.
+(2) Überschneiden sich Zeiten der Kindererziehung mit Monaten einer Selbstversicherung für die Zeit der Pflege eines behinderten Kindes bis zur Vollendung des 4. Lebensjahres dieses Kindes gemäß § 18a oder einer Ersatzzeit gemäß § 227 Abs. 1 Z 3 und § 228 Abs. 1 Z 5, ist für diese Versicherungsmonate nur die Bemessungsgrundlage gemäß den §§ 238 bzw. 241 anzuwenden. Überschneiden sich Zeiten der Kindererziehung mit Monaten einer leistungsunwirksamen Ersatzzeit, ist für diese Versicherungsmonate nur die Bemessungsgrundlage gemäß Abs. 1 anzuwenden.
+(3) Überschneiden sich Zeiten der Kindererziehung und andere Versicherungsmonate mit Ausnahme von Monaten einer Selbstversicherung für die Zeit der Pflege eines behinderten Kindes bis zur Vollendung des 4. Lebensjahres dieses Kindes gemäß § 18a, einer Ersatzzeit gemäß § 227 Abs. 1 Z 3 und § 228 Abs. 1 Z 5 und einer leistungsunwirksamen Ersatzzeit, wird für diese sich überschneidenden Zeiten die Bemessungsgrundlage gemäß den §§ 238 bzw. 241 und die Bemessungsgrundlage gemäß Abs. 1 zusammengezählt.
+(Anm.: Abs. 4 aufgehoben durch Art. 34 Z 82, BGBl. Nr. 201/1996)
+(__________________
+Anm. 1: gemäß BGBl. Nr. 732/1996 für 1997: 6 500 S
+gemäß BGBl. II Nr. 431/1997 für 1998: 6 586 S
+gemäß BGBl. II Nr. 455/1998 für 1999: 6 685 S
+gemäß BGBl. II Nr. 513/1999 für 2000: 8 312 S
+gemäß BGBl. II Nr. 421/2000 für 2001: 6 521 S
+gemäß BGBl. II Nr. 475/2001 für 2002: 479,11 €
+gemäß BGBl. II Nr. 479/2002 für 2003: 481,51 €
+gemäß BGBl. II Nr. 611/2003 für 2004: 486,33 €
+gemäß BGBl. II Nr. 531/2004 für 2005: 493,62 €
+gemäß BGBl. II Nr. 446/2005 für 2006: 505,96 €
+gemäß BGBl. II Nr. 532/2006 für 2007: 514,06 €
+gemäß BGBl. II Nr. 359/2007 für 2008: 522,80 €
+gemäß BGBl. II Nr. 7/2009 für 2009: 539,53 €
+gemäß BGBl. II Nr. 450/2009 für 2010: 547,62 €
+gemäß BGBl. II Nr. 403/2010 für 2011: 554,19 €
+gemäß BGBl. II Nr. 398/2011 für 2012: 569,15 €
+gemäß BGBl. II Nr. 441/2012 für 2013: 585,09 €
+gemäß BGBl. II Nr. 434/2013 für 2014: 599,13 €
+gemäß BGBl. II Nr. 288/2014 für 2015: 609,32 €
+gemäß BGBl. II Nr. 417/2015 für 2016: 616,63 €
+gemäß BGBl. II Nr. 391/2016 für 2017: 621,56 €
+gemäß BGBl. II Nr. 339/2017 für 2018: 631,50 €
+gemäß BGBl. II Nr. 329/2018 für 2019: 644,13 €
+gemäß BGBl. II Nr. 348/2019 für 2020: 655,72 €
+gemäß BGBl. II Nr. 576/2020 für 2021: 665,56 €
+gemäß BGBl. II Nr. 590/2021 für 2022: 677,54 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 716,84 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 786,37 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 822,54 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 844,75 €)
+
+## § 240
+<!-- {"label":"§ 240","id":"NOR12093742","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Berücksichtigung der Bemessungsgrundlagen bei der Berechnung des Steigerungsbetrages**
+§ 240. Für die Berechnung des Steigerungsbetrages gemäß den §§ 261 ff. und 284 ff. ist eine Gesamtbemessungsgrundlage zu bilden. Die Gesamtbemessungsgrundlage ist die Summe der Bemessungsgrundlagen (§§ 238 Abs. 1, 239, 241) aller für das Ausmaß der Pension nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Bauern-Sozialversicherungsgesetz und dem Freiberuflichen-Sozialversicherungsgesetz zu berücksichtigenden Versicherungsmonate geteilt durch die Summe der Versicherungsmonate. Die Gesamtbemessungsgrundlage ist auf volle Schilling aufzurunden.
+
+## § 241
+<!-- {"label":"§ 241","id":"NOR12093743","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Bemessungsgrundlage in besonderen Fällen**
+§ 241. Läßt sich eine Bemessungsgrundlage nach § 238 Abs. 1 nicht ermitteln, so ist die Bemessungsgrundlage gleich einem Vierzehntel der Bemessungsgrundlage, die für die Leistungen der Unfallversicherung gilt bzw. die bei einem Arbeitsunfall zum Stichtag gegolten hätte; Erhöhungen dieser Bemessungsgrundlage nach § 180 sind hiebei zu berücksichtigen.
 
 ## § 242
 <!-- {"label":"§ 242","id":"NOR12093745","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
@@ -3513,6 +3607,39 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 **Waisenrente.**
 § 260. Anspruch auf Waisenrente haben nach dem Tode des (der) Versicherten die Kinder im Sinne des § 252 Abs. 1 Z. 1 bis 4 und Abs. 2. Über das vollendete 18. Lebensjahr hinaus wird Waisenrente nur auf besonderen Antrag gewährt.
 
+## § 261
+<!-- {"label":"§ 261","id":"NOR12093774","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Alters(Invaliditäts)pension, Ausmaß**
+§ 261. (1) Die Leistungen aus den Versicherungsfällen des Alters und die Invaliditätspension bestehen aus dem Steigerungsbetrag, bei Vorliegen einer Höherversicherung auch aus dem besonderen Steigerungsbetrag gemäß § 248 Abs. 1. Zur Invaliditätspension gebührt ein Zurechnungszuschlag nach Maßgabe des § 261a. Der Steigerungsbetrag ist ein Hundertsatz der Gesamtbemessungsgrundlage (§ 240).
+(2) Der Hundertsatz gemäß Abs. 1 beträgt
+- 1. für Versicherungsmonate mit Ausnahme von Versicherungsmonaten für Zeiten der Kindererziehung (§§ 227a, 228a) für je zwölf Versicherungsmonate
+bis zum 360. Monat 1,830,
+vom 361. Monat an 1,675;
+- 2. für Versicherungsmonate für Zeiten der Kindererziehung für je zwölf Versicherungsmonate 1,830.
+Ein Rest von weniger als zwölf Versicherungsmonaten wird in der Weise berücksichtigt, daß für jeden restlichen Monat ein Zwölftel des nach der zeitlichen Lagerung in Betracht kommenden Hundertsatzes heranzuziehen ist; der sich ergebende Hundertsatz ist auf drei Dezimalstellen zu runden.
+(3) Bei Inanspruchnahme
+- 1. einer Leistung nach Vollendung des 61. Lebensjahres bei Männern bzw. nach Vollendung des 56. Lebensjahres bei Frauen ist der Steigerungsbetrag um einen Prozentsatz zu erhöhen;
+- 2. einer Leistung vor Vollendung des 61. Lebensjahres bei Männern bzw. vor Vollendung des 56. Lebensjahres bei Frauen ist der Steigerungsbetrag um einen Prozentsatz zu vermindern.
+Dies gilt nicht, wenn zu diesem Zeitpunkt bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes bestanden hat.
+(4) In den Fällen des Abs. 3 Z 1 beträgt der Prozentsatz der Erhöhung für jeden Monat der späteren Inanspruchnahme ab dem Monatsersten nach Vollendung des 61. Lebensjahres bei Männern bzw. des 56. Lebensjahres bei Frauen 0,320000. Dieser Prozentsatz vermindert sich bei Vorliegen von mehr als 360 Versicherungsmonaten für jeden weiteren Versicherungsmonat um 0,000643. Dabei sind höchstens 48 Monate des späteren Pensionsantrittes zu berücksichtigen.
+(5) In den Fällen des Abs. 3 Z 2 beträgt der Prozentsatz der Verminderung für jeden Monat der früheren Inanspruchnahme vor dem Monatsersten nach Vollendung des 61. Lebensjahres bei Männern bzw. des 56. Lebensjahres bei Frauen für jeden auf 480 Versicherungsmonate fehlenden Versicherungsmonat 0,007190. Dabei sind höchstens zwölf Monate des früheren Pensionsantrittes zu berücksichtigen. Der Steigerungsbetrag gebührt jedoch mindestens in der nach Abs. 1 und 2 ermittelten Höhe begrenzt mit 60 vH der Gesamtbemessungsgrundlage.
+(6) Der Steigerungsbetrag gemäß Abs. 1 darf 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen.
+
+## § 261b
+<!-- {"label":"§ 261b","id":"NOR12093776","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Erhöhung von Leistungen aus dem Versicherungsfall des Alters bei Inanspruchnahme einer Teilpension bzw. bei Wegfall der Pension**
+§ 261b. (1) Wird in den Fällen der §§ 253 Abs. 2 und 253c, in denen eine Teilpension gewährt wurde, die neben dem Pensionsbezug ausgeübte Erwerbstätigkeit eingestellt, und verzichtet der (die) Versicherte in den Fällen des § 253c auf die Gleitpension, oder vollendet der (die) Versicherte in den Fällen des § 253c das 65. Lebensjahr (das 60. Lebensjahr), so gebührt dem (der) Versicherten ein erhöhter Steigerungsbetrag, der gemäß Abs. 3 und 4 zu berechnen ist.
+(2) In den Fällen der §§ 253a, 253b und 253d, in denen die Pension wegen einer Erwerbstätigkeit weggefallen ist, gebührt dem (der) Versicherten ab dem Erreichen des Anfallsalters für die Alterspension gemäß § 253 Abs. 1 ein erhöhter Steigerungsbetrag, der gemäß Abs. 5 und 6 zu berechnen ist.
+(3) Der Hundertsatz des Steigerungsbetrages der Pension, von der die Teilpension berechnet wurde, ist für je zwölf Kalendermonate der Inanspruchnahme der Teilpension
+bei einer Teilpension von 70 vH und mehr mit dem Faktor 1,009,
+bei einer Teilpension von 50 vH mit dem Faktor 1,015
+zu vervielfachen. Der Wegfall der Teilpension gemäß § 253c Abs. 5 und 6 ist dabei einer Teilpension von 50 vH gleichzuhalten. Ein Rest von weniger als zwölf Monaten wird in der Weise berücksichtigt, daß für jeden restlichen Monat ein Zwölftel des um 1 verminderten Faktors zu errechnen und die Summe dieser Beträge aus den restlichen Monaten um 1 erhöht wird. Der sich ergebende Faktor ist auf fünf Dezimalstellen zu runden.
+(4) Der erhöhte Steigerungsbetrag ist der Hundertsatz gemäß Abs. 3 der zum auf den Zeitpunkt der Einstellung der Erwerbstätigkeit oder des Erreichens des Anfallsalters für die Alterspension gemäß § 253 Abs. 1 folgenden Monatsersten zu ermittelnden Gesamtbemessungsgrundlage. Er darf den jeweiligen zu erhöhenden Steigerungsbetrag nicht unterschreiten. Er darf überdies 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen.
+(5) Der Hundertsatz des Steigerungsbetrages der Pension ist für je zwölf Kalendermonate des Wegfalls der Pension, in denen eine Pflichtversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Sozialversicherungsgesetz der freiberuflich selbständig Erwerbstätigen oder dem Bauern-Sozialversicherungsgesetz bestanden hat, mit dem Faktor 1,015 zu vervielfachen. Abs. 3 dritter und vierter Satz sind anzuwenden.
+(6) Der erhöhte Steigerungsbetrag ist der Hundertsatz gemäß Abs. 5 der zum auf die Vollendung des 65. Lebensjahres bei männlichen Versicherten, auf die Vollendung des 60. Lebensjahres bei weiblichen Versicherten folgenden Monatsersten zu ermittelnden Gesamtbemessungsgrundlage. Er darf den jeweiligen zu erhöhenden Steigerungsbetrag nicht unterschreiten. Er darf überdies 80 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen.
+
 ## § 261c
 <!-- {"label":"§ 261c","id":"NOR12093777","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
@@ -3712,6 +3839,40 @@ gemäß BGBl. II Nr. 455/1998 für 1999: 1 089 S
 gemäß BGBl. II Nr. 513/1999 für 2000: 1 096 S
 gemäß BGBl. II Nr. 421/2000 für 2001: 1 105 S)
 
+## § 284
+<!-- {"label":"§ 284","id":"NOR12093806","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Knappschaftsalters(voll)pension, Ausmaß**
+§ 284. (1) Die Leistungen aus den Versicherungsfällen des Alters mit Ausnahme des Knappschaftssoldes und die Knappschaftsvollpension bestehen aus dem Steigerungsbetrag, bei Vorliegen einer Höherversicherung auch aus dem besonderen Steigerungsbetrag gemäß § 248 Abs. 1 und ferner bei Vorliegen wesentlich bergmännischer Tätigkeit aus dem Leistungszuschlag gemäß Abs. 7. Zur Knappschaftsvollpension gebührt ein Zurechnungszuschlag nach Maßgabe des § 284a. Der Steigerungsbetrag ist ein Hundertsatz der Gesamtbemessungsgrundlage (§ 240).
+(2) Der Hundertsatz gemäß Abs. 1 beträgt
+- 1. für Versicherungsmonate mit Ausnahme von Versicherungsmonaten für Zeiten der Kindererziehung (§§ 227a, 228a) für je zwölf Versicherungsmonate
+bis zum 360. Monat 2,0,
+vom 361. Monat an 1,8;
+- 2. für Versicherungsmonate für Zeiten der Kindererziehung für je zwölf Versicherungsmonate 2,0.
+Ein Rest von weniger als zwölf Versicherungsmonaten wird in der Weise berücksichtigt, daß für jeden restlichen Monat ein Zwölftel des nach der zeitlichen Lagerung in Betracht kommenden Hundertsatzes heranzuziehen ist; der sich ergebende Hundertsatz ist auf drei Dezimalstellen zu runden.
+(3) Bei Inanspruchnahme
+- 1. einer Leistung nach Vollendung des 61. Lebensjahres bei Männern bzw. nach Vollendung des 56. Lebensjahres bei Frauen ist der Steigerungsbetrag um einen Prozentsatz zu erhöhen;
+- 2. einer Leistung vor Vollendung des 61. Lebensjahres bei Männern bzw. vor Vollendung des 56. Lebensjahres bei Frauen ist der Steigerungsbetrag um einen Prozentsatz zu vermindern.
+Dies gilt nicht, wenn zu diesem Zeitpunkt bereits ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus einer gesetzlichen Pensionsversicherung mit Ausnahme von Pensionen aus dem Versicherungsfall des Todes bestanden hat.
+(4) In den Fällen des Abs. 3 Z 1 beträgt der Prozentsatz der Erhöhung für jeden Monat der späteren Inanspruchnahme ab dem Monatsersten nach Vollendung des 61. Lebensjahres bei Männern bzw. des 56. Lebensjahres bei Frauen 0,320000. Dieser Prozentsatz vermindert sich bei Vorliegen von mehr als 360 Versicherungsmonaten für jeden weiteren Versicherungsmonat um 0,000643. Dabei sind höchstens 48 Monate des späteren Pensionsantrittes zu berücksichtigen.
+(5) In den Fällen des Abs. 3 Z 2 beträgt der Prozentsatz der Verminderung für jeden Monat der früheren Inanspruchnahme vor dem Monatsersten nach Vollendung des 61. Lebensjahres bei Männern bzw. des 56. Lebensjahres bei Frauen für jeden auf 480 Versicherungsmonate fehlenden Versicherungsmonat 0,007190. Dabei sind höchstens zwölf Monate des früheren Pensionsantrittes zu berücksichtigen. Der Steigerungsbetrag gebührt jedoch mindestens in der nach Abs. 1 und 2 ermittelten Höhe begrenzt mit 66 vH der Gesamtbemessungsgrundlage.
+(6) Der Steigerungsbetrag gemäß Abs. 1 darf 87 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen.
+(7) Als monatlicher Leistungszuschlag gebühren für je zwölf Monate wesentlich bergmännischer Tätigkeit oder ihr gleichgestellter Tätigkeit (§ 236 Abs. 3) 3 vT der Bemessungsgrundlage. Volle Monate, während derer Anspruch auf Knappschaftspension, Knappschaftsvollpension oder eine Leistung aus einem Versicherungsfall des Alters mit Ausnahme des Knappschaftssoldes bestand, sind hiebei nicht zu zählen.
+
+## § 284b
+<!-- {"label":"§ 284b","id":"NOR12093808","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Erhöhung von Leistungen aus dem Versicherungsfall des Alters bei Inanspruchnahme einer Teilpension bzw. bei Wegfall der Pension**
+§ 284b. (1) Wird in den Fällen der §§ 276 Abs. 2 und 276c, in denen eine Teilpension gewährt wurde, die neben dem Pensionsbezug ausgeübte Erwerbstätigkeit eingestellt, und verzichtet der (die) Versicherte in den Fällen des § 276c auf die Knappschaftsgleitpension, oder vollendet der (die) Versicherte in den Fällen des § 276c das 65. Lebensjahr (das 60. Lebensjahr), so gebührt dem (der) Versicherten ein erhöhter Steigerungsbetrag, der gemäß Abs. 3 und 4 zu berechnen ist.
+(2) In den Fällen der §§ 276a, 276b und 276d, in denen die Pension wegen einer Erwerbstätigkeit weggefallen ist, gebührt dem (der) Versicherten ab dem Erreichen des Anfallsalters für die Alterspension gemäß § 276 Abs. 1 ein erhöhter Steigerungsbetrag, der gemäß Abs. 5 und 6 zu berechnen ist.
+(3) Der Hundertsatz des Steigerungsbetrages der Pension, von der die Teilpension berechnet wurde, ist für je zwölf Kalendermonate der Inanspruchnahme der Teilpension
+bei einer Teilpension von 70 vH und mehr mit dem Faktor 1,009,
+bei einer Teilpension von 50 vH mit dem Faktor 1,015
+zu vervielfachen. Der Wegfall der Teilpension gemäß § 276c Abs. 5 und 6 ist dabei einer Teilpension von 50 vH gleichzuhalten. Ein Rest von weniger als zwölf Monaten wird in der Weise berücksichtigt, daß für jeden restlichen Monat ein Zwölftel des um 1 verminderten Faktors zu errechnen und die Summe dieser Beträge aus den restlichen Monaten um 1 erhöht wird. Der sich ergebende Faktor ist auf fünf Dezimalstellen zu runden.
+(4) Der erhöhte Steigerungsbetrag ist der Hundertsatz gemäß Abs. 3 der zum auf den Zeitpunkt der Einstellung der Erwerbstätigkeit oder des Erreichens des Anfallsalters für die Knappschaftsalterspension gemäß § 276 Abs. 1 und 2 folgenden Monatsersten zu ermittelnden Gesamtbemessungsgrundlage. Er darf den jeweiligen zu erhöhenden Steigerungsbetrag nicht unterschreiten. Er darf überdies 87 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen.
+(5) Der Hundertsatz des Steigerungsbetrages der Pension ist für je zwölf Kalendermonate des Wegfalls der Pension, in denen eine Pflichtversicherung nach diesem Bundesgesetz, dem Gewerblichen Sozialversicherungsgesetz, dem Sozialversicherungsgesetz der freiberuflich selbständig Erwerbstätigen oder dem Bauern-Sozialversicherungsgesetz bestanden hat, mit dem Faktor 1,015 zu vervielfachen. Abs. 3 dritter und vierter Satz sind anzuwenden.
+(6) Der erhöhte Steigerungsbetrag ist der Hundertsatz gemäß Abs. 5 der zum auf die Vollendung des 65. Lebensjahres bei männlichen Versicherten, auf die Vollendung des 60. Lebensjahres bei weiblichen Versicherten folgenden Monatsersten zu ermittelnden Gesamtbemessungsgrundlage. Er darf den jeweiligen zu erhöhenden Steigerungsbetrag nicht unterschreiten. Er darf überdies 87 vH der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) nicht übersteigen.
+
 ## § 284c
 <!-- {"label":"§ 284c","id":"NOR12093809","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
 
@@ -3722,6 +3883,16 @@ vom 66. bis zum 70. Lebensjahr 3 vH,
 vom 71. Lebensjahr an 5 vH
 der Knappschaftsalterspension gemäß § 276, die nach den am Stichtag der erhöhten Knappschaftsalterspension in Geltung gestandenen Rechtsvorschriften mit Beginn des Pensionsaufschubes gebührt hätte.
 (2) Für die Berechnung der Knappschaftsalterspension gemäß § 284 sind auch die nach der Erreichung des Anfallsalters erworbenen Versicherungszeiten heranzuziehen.
+
+## § 285
+<!-- {"label":"§ 285","id":"NOR12093810","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+
+**Knappschaftspension, Ausmaß**
+§ 285. (1) Die Knappschaftspension besteht aus den im § 284 Abs. 1 angeführten Bestandteilen.
+(2) Als Hundertsatz für den Steigerungsbetrag gebührt für jeden Versicherungsmonat 0,1.
+(3) Liegt der Stichtag (§ 223 Abs. 2) bei Eintritt des Versicherungsfalles der geminderten Arbeitsfähigkeit vor der Vollendung des 50. Lebensjahres, erhöht sich der sich nach Abs. 2 ergebende Hundertsatz für je zwölf Monate ab dem Stichtag bis zum Monatsersten nach Vollendung des 50. Lebensjahres um 1,2 mit der Maßgabe, daß der so ermittelte Hundertsatz für den Steigerungsbetrag 28 nicht übersteigt (Zurechnungszuschlag). § 284 Abs. 2 zweiter Satz gilt entsprechend.
+(4) Bei der Bemessung des Steigerungsbetrages und des besonderen Steigerungsbetrages sind nur Versicherungsmonate der knappschaftlichen Pensionsversicherung und Beitragsmonate aus der Angestelltenversicherung gemäß § 235 Abs. 2 bis zum Höchstausmaß von 280 Versicherungsmonaten zu berücksichtigen.
+(5) Als monatlicher Leistungszuschlag gebühren für je zwölf Monate wesentlich bergmännischer Tätigkeit oder ihr gleichgestellter Tätigkeit (§ 236 Abs. 3) 1,5 vT der Bemessungsgrundlage. § 284 Abs. 7 zweiter Satz ist hiebei anzuwenden.
 
 ## § 286
 <!-- {"label":"§ 286","id":"NOR12093811","since":"1961-01-01","amended_by":"BGBl. Nr. 294/1960"} -->
