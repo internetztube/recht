@@ -42,7 +42,7 @@ language_status: "official"
 § 4. Beabsichtigt eine Wählergruppe, einen Bediensteten als Wahlzeugen (§ 16 Abs. 5 des Bundes-Personalvertretungsgesetzes) in den Dienststellenwahlausschuß zu entsenden, so hat sie dies dem Vorsitzenden des Dienststellenwahlausschusses unter Angabe des Namens, der Geburtsdaten, der Anschrift, des Diensttitels und der Dienststelle des Wahlzeugen schriftlich mitzuteilen. Erfüllt der Bedienstete die Voraussetzungen für die Bestellung als Wahlzeuge, so hat ihm der Vorsitzende des Dienststellenwahlausschusses schriftlich zu bescheinigen, daß er berechtigt ist, an den Sitzungen des Dienststellenwahlausschusses ohne Stimmrecht teilzunehmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12095294","since":"1967-07-12"} -->
+<!-- {"label":"§ 5","id":"NOR12103080","since":"1987-09-26","amended_by":"BGBl. Nr. 463/1987"} -->
 
 **Ausschreibung der Wahl; Wahlkundmachung**
 § 5. (1) Der Zentralwahlausschuß hat den Beschluß, betreffend die Ausschreibung der Wahl des Dienststellenausschusses dem Dienststellenwahlausschuß und dem zuständigen Dienststellenleiter so zeitgerecht schriftlich mitzuteilen, daß die Kundmachung unter Berücksichtigung der sechswöchigen Frist des § 20 Abs. 1 des Bundes-Personalvertretungsgesetzes erfolgen kann. Der Dienststellenleiter hat diese Ausschreibung der Wahl unverzüglich nach der Zustellung kundzumachen.
@@ -52,7 +52,7 @@ language_status: "official"
 - c) den Ort in der Dienststelle, an dem die Wählerliste (§ 6) und ein Abdruck dieser Verordnung eingesehen werden können;
 - d) die Frist (§ 20 Abs. 2 des Bundes-Personalvertretungsgesetzes), während der die Wählerliste zur Einsicht aller der Dienststelle angehörenden Bediensteten aufliegt;
 - e) den Hinweis, daß Einwendungen gegen die Wählerliste (§ 7 Abs. 1) während der Auflagefrist beim Vorsitzenden des Dienststellenwahlausschusses einzubringen sind und daß verspätet eingebrachte Einwendungen unberücksichtigt bleiben;
-- f) den Hinweis, daß Wahlvorschläge schriftlich beim Vorsitzenden des Dienststellenwahlausschusses spätestens drei Wochen vor dem (ersten) Wahltage eingebracht werden müssen, widrigenfalls sie nicht berücksichtigt werden; ferner den Hinweis, daß die Wahlvorschläge nicht mehr Bewerber (Wahlwerber) enthalten dürfen als die doppelte Zahl der zu wählenden Mitglieder des Dienststellenausschusses, widrigenfalls jene Wahlwerber, die diese Zahl überschreiten, als nicht angeführt gelten;
+- f) den Hinweis, daß Wahlvorschläge schriftlich beim Vorsitzenden des Dienststellenwahlausschusses spätestens drei Wochen vor dem (ersten) Wahltage eingebracht werden müssen, widrigenfalls sie nicht berücksichtigt werden; ferner den Hinweis, daß die Wahlvorschläge nicht mehr Bewerber (Wahlwerber) enthalten dürfen als die dreifache Zahl der zu wählenden Mitglieder des Dienststellenausschusses, widrigenfalls jene Wahlwerber, die diese Zahl überschreiten, als nicht angeführt gelten;
 schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Dienststelle, die jeder Wahlvorschlag aufweisen muß;
 - g) den Hinweis, daß die zugelassenen Wahlvorschläge ab dem siebenten Tage vor dem (ersten) Wahltage am gleichen Orte, an dem die Wählerliste aufliegt, zur Einsicht der Wahlberechtigten aufliegen und darüber hinaus im Anschlusse an diese Kundmachung angeschlagen werden;
 - h) den Hinweis, daß Stimmen gültig nur mit einem amtlichen Stimmzettel abgegeben werden können;
@@ -192,10 +192,10 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (5) Im Zweifel hat der Wähler seine Identität durch Urkunde, Zeugen oder dergleichen nachzuweisen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12097710","since":"1975-10-17","amended_by":"BGBl. Nr. 525/1975"} -->
+<!-- {"label":"§ 22","id":"NOR12103081","since":"1987-09-26","amended_by":"BGBl. Nr. 463/1987"} -->
 
 **Briefwahl**
-§ 22. (1) Wahlberechtigte, die zur brieflichen Stimmabgabe berechtigt sind (§ 11), können ihre ausgefüllten Stimmzettel dem Dienststellenwahlausschuß durch die Post einsenden. Der Stimmzettel muß sich in dem vom Dienststellenwahlausschuß übermittelten Umschlag (Wahlkuvert) befinden, der zur Wahrung des Wahlgeheimnisses keinerlei Aufschrift oder Zeichen tragen darf, die auf die Person des Wählers schließen lassen. Dieser Umschlag ist in den vom Dienststellenwahlausschuß ebenfalls übermittelten zweiten Umschlag (Briefumschlag) zu legen und im Postwege dem Dienststellenwahlausschuß zu übermitteln.
+§ 22. (1) Wahlberechtigte, die zur brieflichen Stimmabgabe berechtigt sind (§ 11), können ihre ausgefüllten Stimmzettel dem Dienststellenwahlausschuß durch die Post einsenden. Der Stimmzettel muß sich in dem vom Dienststellenwahlausschuß übermittelten Umschlag (Wahlkuvert) befinden, der zur Wahrung des Wahlgeheimnisses keinerlei Aufschrift oder Zeichen tragen darf, die auf die Person des Wählers schließen lassen. Dieser Umschlag ist in den vom Dienststellenwahlausschuß ebenfalls übermittelten zweiten Umschlag (Briefumschlag) zu legen und im Postwege dem Dienststellenwahlausschuß zu übermitteln. Bedienstete mit österreichischer Staatsbürgerschaft, die bei einer Dienststelle im Ausland verwendet werden, dürfen ihre Stimme auch unter Benützung der Dienst- oder Kurierpost abgeben.
 (2) Der verschlossene Briefumschlag ist so rechtzeitig zu übermitteln, daß er spätestens bis zum Ablauf der für die Stimmabgabe festgesetzten Zeit beim Dienststellenwahlausschuß einlangt.
 (3) Der Vorsitzende des Dienststellenwahlausschusses hat auf den einlangenden Briefumschlägen Datum und Uhrzeit des Einlangens zu vermerken. Die eingelangten Briefumschläge sind von ihm uneröffnet unter Verschluß bis zu deren Eröffnung gemäß Abs. 4 aufzubewahren.
 (4) Nach Beendigung der Stimmabgabe (§ 23 Abs. 1) hat der Vorsitzende des Dienststellenwahlausschusses vor diesem Ausschuß die übermittelten Briefumschläge zu öffnen und das uneröffnete Wahlkuvert in die Wahlurne zu legen. Die Abgabe der Stimme ist im Abstimmungsverzeichnis (§ 21 Abs. 3) mit dem Hinweis “Briefwähler” einzutragen. Der Briefumschlag ist vom Dienststellenwahlausschuß zu den Wahlakten zu nehmen. Zu spät einlangende Briefumschläge, Briefumschläge von Bediensteten, die ihr Wahlrecht vor dem Dienststellenwahlausschuß bereits unmittelbar ausgeübt haben (§ 21 Abs. 4) und Briefumschläge von Bediensteten, die gemäß § 15 Abs. 4 des Bundes-Personalvertretungsgesetzes das Wahlrecht am Wahltag nicht besitzen, sind uneröffnet mit dem Vermerk “Zu spät eingelangt” oder “Wahlrecht unmittelbar ausgeübt” oder “Nicht wahlberechtigt” zu den Wahlakten zu legen; der Vorgang ist in der Niederschrift (§ 19 Abs. 1) zu vermerken.
@@ -217,11 +217,11 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 (2) Das Wahlergebnis und die zu seiner Ermittlung führenden Feststellungen und Berechnungen sind in der Niederschrift (§ 19 Abs. 1) festzuhalten oder dieser anzuschließen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12095307","since":"1967-07-12"} -->
+<!-- {"label":"§ 25","id":"NOR12103082","since":"1987-09-26","amended_by":"BGBl. Nr. 463/1987"} -->
 
 § 25. (1) Die auf die Wählergruppe entfallenden Mandate sind den im Wahlvorschlag angegebenen Bewerbern nach der Reihe ihrer Nennung zuzuteilen.
 (2) Erscheint ein Wahlwerber, der in mehreren Wahlvorschlägen genannt ist, als mehrfach gewählt, so hat er über Aufforderung des Dienststellenwahlausschusses binnen einer Woche zu erklären, für welchen Wahlvorschlag er sich entscheidet; auf den anderen Listen ist er nach Abgabe seiner Erklärung zu streichen. Unterläßt der Wahlwerber die fristgerechte Erklärung, so ist er auf sämtlichen Listen zu streichen.
-(3) Die auf einem Wahlvorschlag den gewählten Mitgliedern des Dienststellenausschusses folgenden Wahlwerber gelten als Ersatzmänner dieser Mitglieder (§ 21 Abs. 4 des Bundes-Personalvertretungsgesetzes). Scheidet der Ersatzmann aus dem Dienststellenausschuß aus, weil der Grund des Ruhens der Mitgliedschaft jenes Mitgliedes des Dienststellenausschusses, an dessen Stelle er getreten ist, in Wegfall kommt, so tritt er wieder an seine ursprüngliche Stelle auf der Liste der Ersatzmänner.
+(3) Die auf einem Wahlvorschlag den gewählten Mitgliedern des Dienststellenausschusses folgenden Wahlwerber gelten als Ersatzmitglieder dieser Mitglieder (§ 21 Abs. 4 des Bundes-Personalvertretungsgesetzes). Scheidet das Ersatzmitglied aus dem Dienststellenausschuß aus, weil der Grund des Ruhens der Mitgliedschaft jenes Mitgliedes des Dienststellenausschusses, an dessen Stelle es getreten ist, in Wegfall kommt, so tritt es wieder an seine ursprüngliche Stelle auf der Liste der Ersatzmitglieder.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12095308","since":"1967-07-12"} -->
@@ -262,10 +262,10 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 § 31. Der Fachwahlausschuß (§ 17 Abs. 1 des Bundes-Personalvertretungsgesetzes) besteht dann, wenn der Fachausschuß weniger als 1000 Bedienstete vertritt, aus drei Mitgliedern. Vertritt der Fachausschuß 1000 bis 2000 Bedienstete, so besteht der Fachwahlausschuß aus fünf Mitgliedern, vertritt er mehr als 2000 Bedienstete, so besteht der Fachwahlausschuß aus sieben Mitgliedern.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12095312","since":"1967-07-12"} -->
+<!-- {"label":"§ 32","id":"NOR12103083","since":"1987-09-26","amended_by":"BGBl. Nr. 463/1987"} -->
 
 32. (1) Die Ausschreibung der Wahl des Fachausschusses ist von den Dienststellenwahlausschüssen des Fachausschußbereiches zugleich mit der Ausschreibung der Wahl des Dienststellenausschusses in der gleichen Art wie die Ausschreibung dieser Wahl kundzumachen.
-(2) Die Wahlkundmachung im Sinne des § 5 Abs. 2 hat auch die Zahl der zu wählenden Mitglieder des Fachausschusses, den Hinweis, daß Wahlvorschläge schriftlich beim Vorsitzenden des Fachwahlausschusses spätestens drei Wochen vor dem (ersten) Wahltage eingebracht werden müssen, widrigenfalls sie nicht berücksichtigt werden, den Hinweis, daß die Wahlvorschläge nicht mehr Bewerber (Wahlwerber) enthalten dürfen, als die doppelte Zahl der zu wählenden Mitglieder des Fachausschusses, widrigenfalls jene Wahlwerber, die diese Zahl überschreiten, als nicht angeführt gelten und die Mindestzahl der Unterschriften von zum Fachausschuß Wahlberechtigten, die jeder Vorschlag aufweisen muß, zu enthalten.
+(2) Die Wahlkundmachung im Sinne des § 5 Abs. 2 hat auch die Zahl der zu wählenden Mitglieder des Fachausschusses, den Hinweis, daß Wahlvorschläge schriftlich beim Vorsitzenden des Fachwahlausschusses spätestens drei Wochen vor dem (ersten) Wahltage eingebracht werden müssen, widrigenfalls sie nicht berücksichtigt werden, den Hinweis, daß die Wahlvorschläge nicht mehr Bewerber (Wahlwerber) enthalten dürfen, als die dreifache Zahl der zu wählenden Mitglieder des Fachausschusses, widrigenfalls jene Wahlwerber, die diese Zahl überschreiten, als nicht angeführt gelten und die Mindestzahl der Unterschriften von zum Fachausschuß Wahlberechtigten, die jeder Vorschlag aufweisen muß, zu enthalten.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12095313","since":"1967-07-12"} -->
@@ -317,10 +317,10 @@ schließlich die Mindestzahl der Unterschriften von Wahlberechtigten der Diensts
 § 40. Der Zentralwahlausschuß (§ 18 Abs. 1 des Bundes-Personalvertretungsgesetzes) besteht dann, wenn der Zentralausschuß weniger als 4000 Bedienstete vertritt, aus fünf Mitgliedern. Vertritt der Zentralausschuß 4000 bis 8000 Bedienstete, so besteht der Zentralwahlausschuß aus sieben Mitgliedern, vertritt er mehr als 8000 Bedienstete, so besteht der Zentralwahlausschuß aus neun Mitgliedern.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12095320","since":"1967-07-12"} -->
+<!-- {"label":"§ 41","id":"NOR12103084","since":"1987-09-26","amended_by":"BGBl. Nr. 463/1987"} -->
 
 § 41. (1) Die Ausschreibung der Wahl des Zentralausschusses ist von den Dienststellenwahlausschüssen des Zentralausschußbereiches zugleich mit der Ausschreibung der Wahl des Dienststellenausschusses in der gleichen Art wie die Ausschreibung dieser Wahl kundzumachen.
-(2) Die Wahlkundmachung im Sinne des § 5 Abs. 2 hat auch die Zahl der zu wählenden Mitglieder des Zentralausschusses, den Hinweis, daß Wahlvorschläge schriftlich beim Vorsitzenden des Zentralwahlausschusses spätestens drei Wochen vor dem (ersten) Wahltage eingebracht werden müssen, widrigenfalls sie nicht berücksichtigt werden, den Hinweis, daß die Wahlvorschläge nicht mehr Bewerber (Wahlwerber) enthalten dürften, als die doppelte Zahl der zu wählenden Mitglieder des Zentralausschusses, widrigenfalls jene Wahlwerber, die diese Zahl überschreiten, als nicht angeführt gelten, und die Mindestzahl der Unterschriften von zum Zentralausschuß Wahlberechtigten, die jeder Wahlvorschlag aufweisen muß, zu enthalten.
+(2) Die Wahlkundmachung im Sinne des § 5 Abs. 2 hat auch die Zahl der zu wählenden Mitglieder des Zentralausschusses, den Hinweis, daß Wahlvorschläge schriftlich beim Vorsitzenden des Zentralwahlausschusses spätestens drei Wochen vor dem (ersten) Wahltage eingebracht werden müssen, widrigenfalls sie nicht berücksichtigt werden, den Hinweis, daß die Wahlvorschläge nicht mehr Bewerber (Wahlwerber) enthalten dürfen, als die dreifache Zahl der zu wählenden Mitglieder des Zentralausschusses, widrigenfalls jene Wahlwerber, die diese Zahl überschreiten, als nicht angeführt gelten, und die Mindestzahl der Unterschriften von zum Zentralausschuß Wahlberechtigten, die jeder Wahlvorschlag aufweisen muß, zu enthalten.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12095321","since":"1967-07-12"} -->
