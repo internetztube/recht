@@ -95,7 +95,8 @@ Vermessungswesen;
 - 14. Organisation und Führung der Bundespolizei und der Bundesgendarmerie; Regelung der Errichtung und der Organisierung sonstiger Wachkörper, einschließlich ihrer Bewaffnung und des Rechtes zum Waffengebrauch;
 - 15. militärische Angelegenheiten; Kriegsschadenangelegenheiten und Fürsorge für Kriegsteilnehmer und deren Hinterbliebene; Fürsorge für Kriegsgräber; aus Anlaß eines Krieges oder im Gefolge eines solchen zur Sicherung der einheitlichen Führung der Wirtschaft notwendig erscheinende Maßnahmen, insbesondere auch hinsichtlich der Versorgung der Bevölkerung mit Bedarfsgegenständen;
 - 16. Einrichtung der Bundesbehörden und sonstigen Bundesämter;
-Dienstrecht der Bundesangestellten.
+Dienstrecht der Bundesangestellten;
+- 17. Bevölkerungspolitik, soweit sie die Gewährung von Kinderbeihilfen und die Schaffung eines Lastenausgleiches im Interesse der Familie zum Gegenstand hat.
 (2) In den nach Absatz 1, Z 10, ergehenden Bundesgesetzen kann die Landesgesetzgebung ermächtigt werden, zu genau zu bezeichnenden einzelnen Bestimmungen Ausführungsbestimmungen zu erlassen. Für diese Landesgesetze sind die Bestimmungen des Artikels 15, Absatz 6, sinngemäß anzuwenden. Die Vollziehung der in solchen Fällen ergehenden Ausführungsgesetze steht dem Bund zu, doch bedürfen die Durchführungsverordnungen, soweit sie sich auf die Ausführungsbestimmungen des Landesgesetzes beziehen, des vorherigen Einvernehmens mit der betreffenden Landesregierung.
 
 ## Art. 11
