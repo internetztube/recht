@@ -79,6 +79,11 @@ Dabei ist auf die völkerrechtlichen Verpflichtungen Österreichs, die Grundsät
 § 9. (1) Mit dem Inkrafttreten dieses Bundesverfassungsgesetzes tritt das Bundesverfassungsgesetz über die Entsendung österreichischer Einheiten zur Hilfeleistung in das Ausland auf Ersuchen internationaler Organisationen, BGBl. Nr. 173/1965, außer Kraft.
 (2) In Bundesgesetzen wird die Verweisung auf das Bundesverfassungsgesetz über die Entsendung österreichischer Einheiten zur Hilfeleistung in das Ausland auf Ersuchen internationaler Organisationen durch die Verweisung auf dieses Bundesverfassungsgesetz ersetzt.
 
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR12016994","since":"1998-01-15","amended_by":"BGBl. I Nr. 30/1998"} -->
+
+§ 9a. § 2 Abs. 4 und § 4 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998, treten mit 1. Jänner 1998 in Kraft.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12016472","since":"1997-04-22"} -->
 
