@@ -37,6 +37,16 @@ language_status: "official"
 - g) Dienstgeber, soweit ihre Dienstnehmer gemäß lit. f von der Beitragspflicht ausgenommen sind.
 (4) Für Dienstnehmer, die bei einem der im § 5 Abs. 1 genannten Versicherungsträger in der gesetzlichen Krankenversicherung pflichtversichert sind, besteht die Beitragspflicht nach diesem Bundesgesetz nicht, solange für den Dienstnehmer ein Beitrag zur gesetzlichen Krankenversicherung nicht fällig wird.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR12145434","since":"1997-01-01","amended_by":"BGBl. Nr. 600/1996"} -->
+
+**Beitragshöhe.**
+§ 3. (1) Der Beitrag beträgt für jeden beitragspflichtigen Dienstnehmer (Heimarbeiter)
+- a) der in der Krankenversicherung pflichtversichert ist, 5 v. T. der allgemeinen Beitragsgrundlage in der Krankenversicherung (in der Krankenversicherung der Bundesangestellten der Bemessungsgrundlage) beziehungsweise, wenn der Dienstnehmer (Heimarbeiter) zwar nicht in der Krankenversicherung, jedoch in der Pensionsversicherung pflichtversichert ist, der allgemeinen Beitragsgrundlage in der Pensionsversicherung;
+- b) der weder in der Krankenversicherung noch in der Pensionsversicherung pflichtversichert ist, 5 v. T. des Arbeitsverdienstes aus dem Dienstverhältnis, für das der Beitrag zu entrichten ist.
+Der Beitrag darf jedoch keinesfalls 5 v. T. der jeweiligen Höchstbeitragsgrundlage in der Krankenversicherung nach dem Allgemeinen Sozialversicherungsgesetz, BGBl. Nr. 189/1955, überschreiten. Von der Beitragsentwicklung ausgenommen sind Personen, die gemäß § 5 Abs. 2 letzter Satz des Allgemeinen Sozialversicherungsgesetz als nicht geringfügig beschäftigt gelten.
+(2) Der Dienstgeber (Auftraggeber) hat, soweit er nicht gemäß § 2 Abs. 3 lit. g von der Beitragspflicht ausgenommen ist, einen gleich hohen Beitrag für jeden von ihm beschäftigten beitragspflichtigen Dienstnehmer (Heimarbeiter) zu leisten.
+
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12145435","since":"1952-01-01"} -->
 
