@@ -584,18 +584,22 @@ Zulassung zur Prüfung
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12128675","since":"2000-04-01","amended_by":"BGBl. I Nr. 98/1999"} -->
 
-Prüfungsgebiete, Aufgabenstellungen, Prüfungsvorgang
-§ 37. (1) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat durch Verordnung nach den Aufgaben und dem Lehrplan der betreffenden Schulart die Prüfungsgebiete zu bestimmen und die näheren Vorschriften über die Durchführung der Prüfungen auf Grund der §§ 35 bis 41 zu erlassen (Prüfungsvorschriften). Ein Prüfungsgebiet hat einen oder mehrere Unterrichtsgegenstände zu umfassen.
-(2) Die Aufgabenstellungen der Hauptprüfung sind wie folgt zu bestimmen:
-- 1. für die einzelnen Prüfungsteile der Klausurprüfung nach Einholung von Vorschlägen der Prüfer durch die Schulbehörde erster Instanz;
-- 2. jeweils für das betreffende Prüfungsgebiet der mündlichen Prüfung vom Prüfer mit Zustimmung des Vorsitzenden der Prüfungskommission.
-(3) Die Aufgabenstellung einer Vorprüfung in der Form einer Fachbereichsarbeit hat einvernehmlich durch den (die) zuständigen Prüfer und den Prüfungskandidaten zu erfolgen; sie bedarf der Zustimmung der Schulbehörde erster Instanz. Die Aufgabenstellungen bei anderen Formen der Vorprüfung sind jeweils für das betreffende Prüfungsgebiet vom Prüfer mit Zustimmung des Vorsitzenden der Prüfungskommission zu bestimmen.
-(4) Die Prüfung ist so zu gestalten, daß der Prüfungskandidat bei der Lösung der Aufgaben seine Kenntnisse des Prüfungsgebietes, seine Einsicht in die Zusammenhänge zwischen verschiedenen Sachgebieten sowie seine Eigenständigkeit im Denken und in der Anwendung des Lehrstoffes nachweisen kann.
-(5) Besteht eine Prüfung gemäß § 34 Abs. 1 Z 2 aus einer verpflichtenden Vorprüfung und einer Hauptprüfung, so ist der Prüfungskandidat zur Ablegung der Hauptprüfung berechtigt, sofern diese Vorprüfung nicht mit „Nicht genügend'' beurteilt worden ist. Im Falle der Beurteilung einer Vorprüfung in Form einer Fachbereichsarbeit mit „Nicht genügend'' ist § 36 Abs. 6 anzuwenden.
-(6) Soweit Prüfungsteile der Hauptprüfung in Form von schriftlichen Klausurprüfungen abzulegen sind, darf der Prüfungskandidat die mündliche Prüfung auch dann ablegen, wenn für höchstens zwei Prüfungsteile der Klausurprüfung die Teilbeurteilung mit „Nicht genügend'' festgesetzt wird (§ 38 Abs. 2). Im Rahmen der mündlichen Prüfung hat der Prüfungskandidat in den Prüfungsgebieten, für die hinsichtlich der Prüfungsteile der Klausurprüfung die Teilbeurteilung mit „Nicht genügend'' festgesetzt wurde, zusätzliche Prüfungen abzulegen, wenn sie nicht ohnehin Prüfungsteile der mündlichen Prüfung sind.
-(7) Die Klausurprüfung sowie die Vorprüfungen, die in Klausurform abgehalten werden, sind unter entsprechender Aufsicht und unter Ausschluß einer Beeinträchtigung der Selbständigkeit der Leistungen des Prüfungskandidaten durchzuführen.
-(8) Die mündliche Prüfung ist öffentlich und vor der jeweiligen Prüfungskommission abzuhalten, wobei Prüfer von Prüfungsgebieten ausschließlich der Klausurprüfung von der Anwesenheitsverpflichtung ausgenommen sind. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.
-(9) Die Vorprüfung in Form einer Fachbereichsarbeit ist als Hausarbeit durchzuführen, während deren Erstellung der Prüfungskandidat kontinuierlich vom Prüfer zu betreuen ist. Auf die Wahrung der Selbständigkeit der Leistungen des Prüfungskandidaten ist zu achten.
+**Prüfungsgebiete, Aufgabenstellungen, Prüfungsvorgang**
+§ 37. (1) Der zuständige Bundesminister hat durch Verordnung nach den Aufgaben und dem Lehrplan der betreffenden Schulart (Schulform, Fachrichtung) unter Bedachtnahme auf die Gleichwertigkeit der Prüfungen die näheren Bestimmungen über die Prüfungsgebiete, die Aufgabenstellungen und die Durchführung der Prüfungen festzulegen.
+(2) Die Aufgabenstellungen sind wie folgt zu bestimmen:
+- 1. für die einzelnen Prüfungsgebiete der Klausurprüfung (Klausurarbeiten), soweit in den nachstehenden Ziffern nicht anderes angeordnet wird, auf Vorschlag des Prüfers durch die Schulbehörde erster Instanz,
+- 2. für die einzelnen Prüfungsgebiete der Vorprüfung und der mündlichen Prüfung (mündliche Teilprüfungen) durch den Prüfer mit Zustimmung des Vorsitzenden der Prüfungskommission,
+- 3. für die Fachbereichsarbeit im Rahmen der Vorprüfung sowie für Themen einer Diplom- oder Abschlussarbeit im Rahmen der Klausurprüfung durch den Prüfer im Einvernehmen mit dem Prüfungskandidaten und der Schulbehörde erster Instanz,
+- 4. im Falle des Abs. 6 Z 1 auf Vorschlag des Prüfers durch die Schulbehörde erster Instanz oder im Falle der organisatorischen Undurchführbarkeit durch den Schulleiter im Einvernehmen mit dem Prüfer und
+- 5. für Jahresprüfungen durch den Prüfer.
+(3) Die Prüfung ist so zu gestalten, dass der Prüfungskandidat bei der Lösung der Aufgaben seine Kenntnisse des Prüfungsgebietes, seine Einsicht in die Zusammenhänge zwischen verschiedenen Sachgebieten sowie seine Eigenständigkeit im Denken und in der Anwendung des Lehrstoffes nachweisen kann.
+(4) Bei der Fachbereichsarbeit im Rahmen der Vorprüfung sowie der Diplom- oder Abschlussarbeit im Rahmen der Klausurprüfung ist in einem gegenüber Abs. 3 erhöhten Ausmaß auf die Selbständigkeit der Leistungen des Prüfungskandidaten zu achten. Während deren Erstellung ist der Prüfungskandidat kontinuierlich vom Prüfer zu betreuen.
+(5) Der Prüfungskandidat ist berechtigt, zur mündlichen Prüfung anzutreten, wenn die Klausurprüfung erfolgreich beendet ist oder nicht mehr als zwei Klausurarbeiten der Klausurprüfung mit „Nicht genügend“ beurteilt wurden; sofern es sich hiebei ausschließlich um schriftliche Klausurarbeiten handelt, hat der Prüfungskandidat bei der mündlichen Prüfung jeweils eine zusätzliche mündliche Teilprüfung abzulegen, wenn sie nicht ohnehin Prüfungsteile der mündlichen Prüfung sind. Wurden mehr als zwei Klausurarbeiten der Klausurprüfung mit „Nicht genügend“ beurteilt, so ist die Gesamtbeurteilung der abschließenden Prüfung mit „nicht bestanden“ festzusetzen.
+(6) Wurden Prüfungsgebiete der Klausurprüfung wegen gerechtfertigter Verhinderung nicht beurteilt, so ist der Prüfungskandidat berechtigt,
+- 1. die betreffenden Klausurarbeiten nach Möglichkeit im selben Prüfungstermin abzulegen, wovon die Schulbehörde erster Instanz in Kenntnis zu setzen ist, und
+- 2. zu allen mündlichen Teilprüfungen, mit Ausnahme derjenigen, die einem nicht beurteilten Prüfungsgebiet der Klausurprüfung entsprechen, anzutreten.
+Z 1 findet nicht Anwendung, wenn die Klausurprüfung wegen vorgetäuschter Leistungen nicht beurteilt wurde.
+(7) Die mündliche Prüfung ist öffentlich und vor der jeweiligen Prüfungskommission abzuhalten, wobei Prüfer von Prüfungsgebieten ausschließlich der Klausurprüfung von der Anwesenheitsverpflichtung ausgenommen sind. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12128676","since":"1999-05-01","amended_by":"BGBl. I Nr. 98/1999"} -->
@@ -1088,7 +1092,7 @@ Schulgesundheitspflege
 ## § 68
 <!-- {"label":"§ 68","id":"NOR12128686","since":"2000-04-01","amended_by":"BGBl. I Nr. 98/1999"} -->
 
-Handlungsfähigkeit des nichteigenberechtigten Schülers
+**Handlungsfähigkeit des nichteigenberechtigten Schülers**
 § 68. Ab der 9. Schulstufe ist der nichteigenberechtigte Schüler (Prüfungskandidat) zum selbständigen Handeln in nachstehenden Angelegenheiten befugt, sofern die Kenntnisnahme durch die Erziehungsberechtigten nachgewiesen wird. Die Kenntnisnahme hat an lehrgangsmäßigen Berufsschulen zu entfallen. Die Erziehungsberechtigten können durch Erklärung dem Klassenvorstand gegenüber auf die Kenntnisnahme in allen oder einzelnen in lit. a bis w genannten Angelegenheiten schriftlich verzichten, diesen Verzicht jedoch jederzeit schriftlich widerrufen.
 - a) Ansuchen um Befreiung vom Besuch einzelner Pflichtgegenstände (§ 4 Abs. 4),
 - b) Ansuchen um Bewilligung zur Ablegung der Aufnahms- oder Eignungsprüfung im Herbsttermin oder zu einem späteren Zeitpunkt (§ 6 Abs. 3),
@@ -1106,8 +1110,8 @@ Handlungsfähigkeit des nichteigenberechtigten Schülers
 - n) Ansuchen um Bewilligung zur Wiederholung einer Schulstufe (§ 27 Abs. 2),
 - o) Ansuchen um Aufschub der Aufnahmsprüfung anläßlich des Übertrittes in eine andere Schulart oder eine andere Form oder Fachrichtung einer Schulart (§ 29 Abs. 5, auch im Zusammenhalt mit § 30),
 - p) Ansuchen um Verlängerung der Höchstdauer für den Abschluss einer mindestens dreistufigen mittleren oder höheren Schule (§ 32 Abs. 8),
-- q) Ansuchen um Bewilligung zur Ablegung der Reifeprüfung, der Reife- und Diplomprüfung, der Diplomprüfung oder der Abschlußprüfung im ersten Nebentermin (§ 36 Abs. 7),
-- r) Ansuchen um Zulassung zur Wiederholung der Reifeprüfung, der Reife- und Diplomprüfung, der Diplomprüfung oder der Abschlußprüfung oder eines Teiles der genannten Prüfungen (§ 40),
+- q) Ansuchen um Bewilligung zum erstmaligen Antreten zur abschließenden Prüfung in dem dem Haupttermin nächstfolgenden Termin (§ 36a Abs. 3),
+- r) Ansuchen um Zulassung zur Wiederholung von Teilprüfungen der abschließenden Prüfung (§ 40),
 - s) Anmeldung zur Ablegung von Zusatzprüfungen zur Reifeprüfung (§ 41 Abs. 1) und Ansuchen gemäß § 41 Abs. 2,
 - t) Ansuchen um Zulassung zur Ablegung einer Externistenprüfung (§ 42 Abs. 5), Ansuchen um Zulassung zur Wiederholung der im § 42 Abs. 12 genannten Prüfungen,
 - u) Benachrichtigung von einer Verhinderung am Schulbesuch, Ansuchen um Erteilung der Erlaubnis zum Fernbleiben von der Schule (§ 45 Abs. 3 und 4),
@@ -1343,10 +1347,13 @@ Schulverzeichnisse, Protokolle, Formblätter
 ## § 82b
 <!-- {"label":"§ 82b","id":"NOR12128694","since":"2000-04-01","amended_by":"BGBl. I Nr. 98/1999"} -->
 
-§ 82b. (1) (Anm.: Tritt mit 1. 4. 2000 in Kraft)
-(2) (Anm.: Tritt mit 1. 4. 2000 in Kraft)
-(3) Bis zum Ablauf des 31. März 2000 lautet § 37 Abs. 8:
-„(8) Die mündliche Prüfung ist öffentlich und vor der jeweiligen Prüfungskommission abzuhalten, wobei Prüfer von Prüfungsgebieten ausschließlich der Klausurprüfung von der Anwesenheitsverpflichtung ausgenommen sind. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.''
+**Übergangsrecht zum 8. Abschnitt**
+§82b. (1) Für die Durchführung der abschließenden Prüfung (der Wiederholung der abschließenden Prüfung) sowie von Zusatzprüfungen zur Reifeprüfung finden hinsichtlich jener Schüler, die im Hauptprüfungstermin des Schuljahres 1998/99 zum Antreten zur Prüfung berechtigt waren, die Bestimmungen der §§34 bis 41 in der am 1.Mai 1999 geltenden Fassung Anwendung.
+(2) Abweichend von §36 Abs.2 Z1 und 2 haben im Schuljahr 1999/2000 die Hauptprüfungen stattzufinden:
+- 1. für das erstmalige Antreten innerhalb der letzten zehn Wochen des Unterrichtsjahres (Haupttermin),
+- 2. im Übrigen innerhalb der ersten sechs Wochen eines jeden Semesters und innerhalb der letzten zehn Wochen des Unterrichtsjahres.
+(3) Bis zum Ablauf des 31.März 2000 lautet §37 Abs.8:
+„(8) Die mündliche Prüfung ist öffentlich und vor der jeweiligen Prüfungskommission abzuhalten, wobei Prüfer von Prüfungsgebieten ausschließlich der Klausurprüfung von der Anwesenheitsverpflichtung ausgenommen sind. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.“
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR12127815","since":"1998-01-10","amended_by":"BGBl. I Nr. 22/1998"} -->
