@@ -2420,12 +2420,6 @@ Die Verhandlung über die Berufung gegen ein Urtheil, dessen Ergänzung gemäß 
 (3) Sodann sind die Anträge der Parteien und der durch die Berufung getroffene Theil des erstrichterlichen Urtheiles sammt den Entscheidungsgründen, und wenn es der Vorsitzende oder der Berufungssenat für zweckdienlich erachten, auch die bezüglichen Theile des Verhandlungsprotokolles erster Instanz durch den Schriftführer vorzulesen.
 (4) Hierauf werden die Parteien mit ihren Vorträgen gehört. Stimmt der Vortrag einer Partei mit dem Inhalte der Processacten nicht überein, so hat der Vorsitzende darauf aufmerksam zu machen.
 
-## § 487
-<!-- {"label":"§ 487","id":"NOR12020630","since":"1933-12-21"} -->
-
-§. 487.
-(Anm.: Aufgehoben durch Art. II Z 6, BGBl. Nr. 554/1933)
-
 ## § 490
 <!-- {"label":"§ 490","id":"NOR12020633","since":"1898-01-01"} -->
 
