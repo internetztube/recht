@@ -73,3 +73,12 @@ Für die Gesetzgebung des Landes Salzburg wird abweichend von den Bestimmungen d
 - h) Zweite Verordnung zur Durchführung der Verordnung über die vorläufige Regelung des Berufsschulwesens in den Reichsgauen Kärnten, Niederdonau, Oberdonau, Salzburg, Steiermark und Tirol-Vorarlberg vom 22. Juli 1942, Deutsches RGBl. I S. 499;
 - i) Verordnung zur vorläufigen Regelung der Errichtung und Unterhaltung der Hauptschulen vom 31. März 1943, Deutsches RGBl. I S. 249;
 - j) § 22 Abs. 3 des Behörden-Überleitungsgesetzes, StGBl. Nr. 94/1945.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12161634","since":"1963-04-26","amended_by":"BGBl. Nr. 325/1975"} -->
+
+**Artikel IV.**
+**(Anm.: zu den §§ 5a und 6, BGBl. Nr. 163/1955)**
+(1) Dieses Bundesgesetz tritt gegenüber den Ländern für die Ausführungsgesetzgebung nach Ablauf des Tages der Kundmachung, im übrigen in jedem Bundesland gleichzeitig mit dem in dem betreffenden Bundesland erlassenen Ausführungsgesetz in Kraft.
+(2) Die Ausführungsgesetze der Bundesländer sind innerhalb eines Jahres, vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet, zu erlassen.
+(3) (Grundsatzbestimmung) Die dem § 4a entsprechenden Bestimmungen der Ausführungsgesetze sind mit 1. September 1966 in Kraft zu setzen.
