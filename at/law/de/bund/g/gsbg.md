@@ -22,10 +22,10 @@ language_status: "official"
 (3) Die Beihilfe für die Träger des öffentlichen Fürsorgewesens ergibt sich aus den im Zusammenhang mit den befreiten Umsätzen stehenden, nach § 12 Abs. 3 UStG 1994 nicht abziehbaren Vorsteuerbeträgen und weiters aus einem Ausgleich für die Kürzung der Beihilfe bei Kranken- oder Kuranstalten auf Grund von Leistungen an den Träger des öffentlichen Fürsorgewesens, sofern der Kürzungsbetrag dem Träger des öffentlichen Füsorgewesens (Anm.: richtig: Fürsorgewesens) in der über diese Leistung gelegten Rechnung bekanntgegeben wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12057925","since":"1999-07-15","amended_by":"BGBl. I Nr. 106/1999"} -->
+<!-- {"label":"§ 2","id":"NOR40014113","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 2. (1) Kranken- und Kuranstalten einschließlich der eigenen Kranken- und Kuranstalten der Sozialversicherungsträger und der Krankenfürsorgeeinrichtungen, die nach § 6 Abs. 1 Z 18 und 25 UStG 1994 befreite Umsätze bewirken, haben einen Anspruch auf eine Beihilfe in Höhe der im Zusammenhang mit den befreiten Umsätzen stehenden, nach § 12 Abs. 3 UStG 1994 nicht abziehbaren Vorsteuern, abzüglich 10% der Entgelte für nach § 6 Abs. 1 Z 18 oder 25 UStG 1994 befreite Umsätze, soweit sie nicht aus öffentlichen Mitteln stammen (Klassegelder, Entgelte für Privatpatienten). Die Beihilfe gilt in Fällen, in denen die Sachleistungskosten mit einem Landesfonds oder mit einem inländischen Sozialversicherungsträger verrechnet werden, als Teil der Mittel des jeweiligen Landesfonds oder inländischen Sozialversicherungsträgers.
-(2) Die Regelung des Abs. 1 gilt bis zum 31. Dezember 2000 auch für Unternehmer, die Lieferungen von menschlichem Blut (§ 6 Abs. 1 Z 21 UStG 1994) oder Umsätze gemäß § 6 Abs. 1 Z 22 UStG 1994 bewirken, wobei Umsätze an Unternehmer, die nach § 6 Abs. 1 Z 18 und 25 UStG befreite Umsätze bewirken, nicht unter die Kürzungsbestimmungen des Abs. 1 fallen.
+(2) Die Regelung des Abs. 1 gilt bis zum 31. Dezember 2004 auch für Unternehmer, die Lieferungen von menschlichem Blut (§ 6 Abs. 1 Z 21 UStG 1994) oder Umsätze gemäß § 6 Abs. 1 Z 22 UStG 1994 bewirken, wobei Umsätze an Unternehmer, die nach § 6 Abs. 1 Z 18 und 25 UStG befreite Umsätze bewirken, nicht unter die Kürzungsbestimmungen des Abs. 1 fallen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12055543","since":"1996-12-31"} -->
@@ -35,9 +35,9 @@ language_status: "official"
 (3) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für Arbeit und Soziales mit Verordnung die Ausgleichssätze auf Grund von Erfahrungen über die wirtschaftlichen Verhältnisse bei der jeweiligen Gruppe von Unternehmern festzusetzen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12057418","since":"1999-01-13","amended_by":"BGBl. I Nr. 28/1999"} -->
+<!-- {"label":"§ 4","id":"NOR40014114","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 4. Für die Beihilfen und Ausgleichszahlungen gemäß §§ 1, 2 und 3 Abs. 2 und die Beträge gemäß § 9 finden die für selbst zu berechnende Abgaben geltenden Bestimmungen der BAO sinngemäß Anwendung. Die Erhebung der Beihilfen, Ausgleichszahlungen und der Beträge gemäß § 9 obliegt, mit Ausnahme der Einhebung und zwangsweisen Einbringung, dem Finanzamt, das für die Erhebung der Umsatzsteuer zuständig ist. Die Einhebung und die zwangsweise Einbringung der Beihilfen, Ausgleichszahlungen und der Beträge gemäß § 9 obliegt dem Bundesministerium für Finanzen. Für die Ausgleichszahlungen des § 3 Abs. 1 gelten sinngemäß die Verfahrensbestimmungen der §§ 352 ff ASVG.
+§ 4. Mit Ausnahme der im letzten Satz geregelten sinngemäßen Anwendung des ASVG finden die Bestimmungen der BAO Anwendung; die Beihilfen und Ausgleichszahlungen gemäß §§ 1 bis 3 und die Beträge gemäß § 9 gelten als selbst zu berechnende Abgaben. Die Erhebung der Beihilfen, Ausgleichszahlungen und der Beträge gemäß § 9 obliegt, mit Ausnahme der Einhebung und zwangsweisen Einbringung, dem Finanzamt, das für die Erhebung der Umsatzsteuer zuständig ist. Die Einhebung und die zwangsweise Einbringung der Beihilfen, Ausgleichszahlungen und der Beträge gemäß § 9 obliegt dem Bundesministerium für Finanzen. Für die Ausgleichszahlungen des § 3 Abs. 1 gelten bezüglich der Beziehungen zwischen anspruchsberechtigten Vertragspartnern (Ärzte, Dentisten und sonstige Vertragspartner) einerseits und Sozialversicherungsträgern, Krankenfürsorgeeinrichtungen und Trägern des öffentlichen Fürsorgewesens andererseits sinngemäß die Verfahrensbestimmungen der §§ 352 ff ASVG.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12055545","since":"1996-12-31"} -->
