@@ -713,44 +713,44 @@ Präsident des Obersten Gerichtshofes Gehalt
 ---------------------------------------------------------------------
 
 ## § 65a
-<!-- {"label":"§ 65a","id":"NOR12108292","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 65a","id":"NOR12110068","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 Gehalt des Richteramtsanwärters
-§ 65a. Das Gehalt des Richteramtsanwärters beträgt 21 221 S.
+§ 65a. Das Gehalt des Richteramtsanwärters beträgt 21 830 S.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12108293","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 66","id":"NOR12110069","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 Gehalt des Richters.
 § 66. (1) Der Richter ist bei seiner Ernennung zum Richter in die Gehaltsgruppe I einzureihen. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann der Richter durch Verfügung des Bundespräsidenten unmittelbar in eine höhere Gehaltsgruppe eingereiht werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Richters Bedacht zu nehmen.
 (2) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 ---------------------------------------------------------------------
 in der Gehaltsgruppe
-in der --------------------------------------------------------
+in der ----------------------------------------------------
 Gehaltsstufe I II III
---------------------------------------------------------
+----------------------------------------------------
 Schilling
 ---------------------------------------------------------------------
-1 23 717 - -
-2 26 324 - -
-3 28 934 - -
-4 31 544 - -
-5 34 153 - -
-6 36 762 - -
-7 39 375 - -
-8 41 086 43 273 -
-9 43 566 45 881 46 493
-10 46 047 48 492 49 102
-11 48 531 51 103 54 323
-12 51 011 53 712 62 152
-13 53 491 56 319 64 761
-14 56 102 61 538 67 371
-15 58 709 66 756 69 979
-16 61 321 69 367 72 590
+1 24 398 - -
+2 27 079 - -
+3 29 764 - -
+4 32 449 - -
+5 35 133 - -
+6 37 817 - -
+7 40 505 - -
+8 42 265 44 515 -
+9 44 816 47 198 47 827
+10 47 369 49 884 50 511
+11 49 924 52 570 55 882
+12 52 475 55 254 63 936
+13 55 026 57 935 66 620
+14 57 712 63 304 69 305
+15 60 394 68 672 71 987
+16 63 081 71 358 74 673
 Ein festes Gehalt gebührt dem
-- 1. Präsidenten des Oberlandesgerichtes im Ausmaß von 79 480 S,
-- 2. Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 79 480 S und
-- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 88 359 S.
+- 1. Präsidenten des Oberlandesgerichtes im Ausmaß von 81 761 S,
+- 2. Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 81 761 S und
+- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 90 895 S.
 (3) Dem Richter ist die Zeit, die für die Festsetzung des Vorrückungsstichtages berücksichtigt worden ist, für die Vorrückung so weit anzurechnen, als sie vier Jahre übersteigt. Die Zeit, die der Richter nach Ablauf einer vierjährigen Rechtspraxis bis zur Ablegung der Richteramtsprüfung zurückgelegt hat, ist für die Vorrückung nicht anrechenbar, sofern den Richter an der verspäteten Ablegung der Richteramtsprüfung ein Verschulden trifft.
 (4) Wenn es besondere dienstliche Rücksichten geboten erscheinen lassen, kann bei der Ernennung zum Richter durch Verfügung des Bundespräsidenten unmittelbar eine höhere Gehaltsstufe zuerkannt werden. Abs. 1 letzter Halbsatz ist auch in diesen Fällen anzuwenden.
 (5) Der Richter der Gehaltsgruppe I erreicht die Gehaltsstufe 8 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
@@ -776,10 +776,10 @@ Ein festes Gehalt gebührt dem
 - 2. er Mitglied eines unabhängigen Verwaltungssenates war und keinen Anspruch auf Ruhebezug hatte.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12108294","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 67","id":"NOR12110070","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 Dienstalterszulage
-§ 67. (1) Dem Richter, der vier Jahre in der Gehaltsstufe 16 verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage von 3 983 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 6 bis 9 sind auf diesen Zeitraum anzuwenden.
+§ 67. (1) Dem Richter, der vier Jahre in der Gehaltsstufe 16 verbracht hat, gebührt eine ruhegenußfähige Dienstalterszulage von 4 097 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 6 bis 9 sind auf diesen Zeitraum anzuwenden.
 (2) Für die im § 66 Abs. 2 letzter Satz angeführten Richter fällt die Dienstalterszulage mit dem Zeitpunkt an, in dem ihre gemäß § 66 Abs. 3, 4 und 6 bis 9 für die Vorrückung anrechenbare Dienstzeit die für den Anfall der Dienstalterszulage gemäß Abs. 1 erforderliche Dauer erreicht.
 
 ## § 68
@@ -853,10 +853,10 @@ Instanz .................................. 15,43
 (2) Im Falle einer Überstellung nach Abs. 1 kann der Richter auch in eine höhere als die Gehaltsgruppe I ernannt werden.
 
 ## § 68d
-<!-- {"label":"§ 68d","id":"NOR12108295","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 68d","id":"NOR12110071","since":"1995-01-01"} -->
 
 § 68d. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
-(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 3 620 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 6 bis 9 und 14 sind auf diesen Zeitraum anzuwenden.
+(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 3 724 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 6 bis 9 und 14 sind auf diesen Zeitraum anzuwenden.
 (3) Abs. 2 ist auf die im § 66 Abs. 2 letzter Satz genannten Richter anzuwenden, wenn deren gemäß § 66 Abs. 3 für die Vorrückung anrechenbare Dienstzeit die für den Anfall der Erhöhung des Gehaltes gemäß Abs. 2 erforderliche Dauer erreicht.
 
 ## § 68e
@@ -1124,11 +1124,11 @@ Außerdienststellung
 (4) Die vorstehenden Bestimmungen finden auf Richter des Verwaltungsgerichtshofes mit der Maßgabe Anwendung, daß das Dienstgericht die Vollversammlung des Verwaltungsgerichtshofes ist.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR12094644","since":"1984-01-01","amended_by":"BGBl. Nr. 612/1983"} -->
+<!-- {"label":"§ 83","id":"NOR12110072","since":"1995-01-01","amended_by":"BGBl. Nr. 43/1995"} -->
 
 Anspruch auf Versetzung in den zeitlichen Ruhestand.
 § 83. (1) Der Richter hat Anspruch auf Versetzung in den zeitlichen Ruhestand, wenn er dienstunfähig ist.
-(2) Der Anspruch besteht auch ohne Nachweis der Dienstunfähigkeit, wenn der Richter eine der in § 17 oder § 19 BDG 1979 angeführten Funktionen innehat.
+(2) Der Anspruch besteht auch ohne Nachweis der Dienstunfähigkeit, wenn der Richter eine der in § 17 oder § 19 Z 1 BDG 1979 angeführten Funktionen inne hat.
 
 ## § 84
 <!-- {"label":"§ 84","id":"NOR12107830","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
