@@ -45,7 +45,7 @@ sofern der Handel nicht für das Privatvermögen erfolgt.
 - 17. der Betrieb von Geldmaklergeschäften im Interbankenmarkt;
 - 18. die Vermittlung von Geschäften nach
   - a) Z 1, ausgenommen durch Unternehmen der Vertragsversicherung;
-  - b) Z 3, ausgenommen die im Rahmen des Gewerbes der Immobilienmakler einschließlich der Personalkreditvermittler vorgenommene Vermittlung von Hypothekardarlehen und Personalkrediten;
+  - b) Z 3 ausgenommen die im Rahmen der Gewerbe der Immobilienmakler und der Vermittlung von Personalkrediten, Hypothekarkrediten und Vermögensberatung vorgenommene Vermittlung von Hypothekar- und Personalkrediten;
   - c) Z 7 lit. b, soweit diese das Devisengeschäft betrifft;
   - d) Z 8.
 - 19. die Erbringung folgender Dienstleistungen in bezug auf Finanzinstrumente, sofern diese Dienstleistungen das Halten von Geld, Wertpapieren oder sonstigen Instrumenten nicht umfassen, sodaß der Erbringer der Dienstleistungen diesbezüglich zu keiner Zeit Schuldner seiner Kunden werden kann (Finanzdienstleistungsgeschäft):
