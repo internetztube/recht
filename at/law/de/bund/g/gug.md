@@ -207,21 +207,6 @@ language_status: "official"
 **ÄNDERUNG DES GERICHTSKOMMISSÄRSGESETZES**
 § 26. (Anm.: Änderung des Gerichtskommissärsgesetzes, BGBl. Nr. 343/1970)
 
-## § 27
-<!-- {"label":"§ 27","id":"NOR12032152","since":"1981-01-01"} -->
-
-**6. Abschnitt**
-**SCHLUSSBESTIMMUNGEN**
-**Haftung des Bundes**
-§ 27. Der Bund haftet für durch den Einsatz der automationsunterstützten Datenverarbeitung verursachte Schäden aus Fehlern bei der Grundbuchsführung. Die Haftung ist ausgeschlossen, wenn der Schaden durch ein unabwendbares Ereignis verursacht wird, das weder auf einem Fehler in der Beschaffenheit noch auf einem Versagen der Mittel der automationsunterstützten Datenverarbeitung beruht. Im übrigen ist das Amtshaftungsgesetz, BGBl. Nr. 20/1949, anzuwenden.
-
-## § 28
-<!-- {"label":"§ 28","id":"NOR12032153","since":"1981-01-01"} -->
-
-**Anwendung des Datenschutzgesetzes**
-§ 28. (1) Die §§ 11, 12, 25, 32 bis 34 und 47 Abs. 4 zweiter und dritter Satz Datenschutzgesetz, BGBl. Nr. 565/1978, sind auf das Grundbuch nicht anzuwenden.
-(2) Hinsichtlich der Grundstücksdatenbank ist die Betriebsordnung gemäß § 10 Datenschutzgesetz vom Bundesminister für Justiz im Rahmen seines Wirkungsbereiches im Einvernehmen mit dem Bundesminister für Bauten und Technik zu erlassen.
-
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40045667","since":"2003-10-29","amended_by":"BGBl. I Nr. 94/2003"} -->
 

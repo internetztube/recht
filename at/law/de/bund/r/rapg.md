@@ -144,16 +144,16 @@ Verwaltungsverfahrensrecht und Verwaltungsstrafrecht;
 § 23. Das gemäß § 1 zu beurteilende Prüfungsergebnis lautet „bestanden“ oder „nicht bestanden“. Zeigt der Prüfungswerber Kenntnisse und Fähigkeiten, die den Zweck der Ausbildung beträchtlich oder außergewöhnlich übersteigen, so ist das Ergebnis mit „sehr gut“ beziehungsweise mit „ausgezeichnet“ zu bewerten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12033877","since":"1986-07-01"} -->
+<!-- {"label":"§ 24","id":"NOR40058259","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
-§ 24. Der Prüfungssenat entscheidet mit Stimmenmehrheit. Die Rechtsanwälte stimmen (der Jüngere vor dem Älteren) vor den Richtern; der Vorsitzende stimmt als letzter ab. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag; gegen die Stimmen beider Rechtsanwälte kann jedoch der Beschluß über das Gesamtergebnis der Prüfung nicht auf „bestanden“ lauten.
+§ 24. Der Prüfungssenat entscheidet mit Stimmenmehrheit. Die Rechtsanwälte stimmen (der Jüngere vor dem Älteren) vor den Richtern; der Vorsitzende stimmt als letzter ab. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12036537","since":"1993-01-01","amended_by":"BGBl. Nr. 21/1993"} -->
+<!-- {"label":"§ 25","id":"NOR40058261","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 § 25. (1) Hat der Prüfungswerber die Prüfung nicht bestanden, so hat der Prüfungssenat einen Zeitraum von wenigstens drei und höchstens zwölf Monaten zu bestimmen, vor dessen Ablauf der Prüfungswerber nicht erneut die Zulassung zur Prüfung beantragen kann.
 (2) Die Rechtsanwaltsprüfung darf zweimal wiederholt werden.
-(3) Der gemäß Abs. 1 bestimmte Zeitraum ist auf die praktische Verwendung gemäß § 2 Abs. 2 der Rechtsanwaltsordnung nicht anzurechnen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 128/2004)
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12033879","since":"1986-07-01"} -->
