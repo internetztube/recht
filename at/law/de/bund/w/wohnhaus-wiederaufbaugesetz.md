@@ -224,6 +224,13 @@ grundbücherlich sichergestellt sind, haben als Beitrag 5 v. H. der nach diesem 
 Das Bundesministerium für Handel und Wiederaufbau hinsichtlich der §§ 1 bis 6, § 15 Abs. 1 bis 5 und 14, §§ 16 bis 19, 23, 24 und 33, hinsichtlich des § 5 Abs. 2 auch die Bundesministerien für Finanzen und für soziale Verwaltung; das Bundesministerium für Justiz hinsichtlich der Bestimmungen des § 22, soweit sie sich auf Gerichtgebühren beziehen, der §§ 9, 14 Abs. 4, § 15 Abs. 6 bis 13, des § 19 Abs. 5, der §§ 20, 25, 26, 29 bis 32, in Ansehung der §§ 9, 14 Abs. 4, § 15 Abs. 6 bis 13 und § 20 im Einvernehmen mit dem Bundesministerium für soziale Verwaltung; das Bundesministerium für soziale Verwaltung im Einvernehmen mit dem Bundesministerium für Justiz hinsichtlich der §§ 27 und 28; das Bundesministerium für Finanzen hinsichtlich der §§ 7, 8, 10, 13, 14 Abs. 1 bis 3 und § 22, soweit er sich nicht auf Gerichtsgebühren bezieht; die Bundesregierung hinsichtlich des § 14 Abs. 5.
 (2) Mit der Wahrnehmung der dem Bunde gemäß Art. 15 Abs. 6 des Bundes-Verfassungsgesetzes in der Fassung von 1929 zustehenden Rechte ist hinsichtlich des § 21 das Bundesministerium für Finanzen betraut.
 
+## § 34a
+<!-- {"label":"§ 34a","id":"NOR12145156","since":"1993-01-01","amended_by":"BGBl. Nr. 830/1992"} -->
+
+§ 34a. § 31 Abs. 1, 2 und 4 tritt mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *) außer Kraft.
+_______________________
+*) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+
 ## Art. 13
 <!-- {"label":"Art. 13","id":"NOR12161727","since":"1973-01-01"} -->
 
