@@ -183,27 +183,27 @@ Besondere Ausübungsvorschriften
 (6) Die im Abs. 1 festgelegten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12092160","since":"1999-07-24","amended_by":"BGBl. I Nr. 135/1999"} -->
+<!-- {"label":"§ 15","id":"NOR40026662","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 ABSCHNITT III
 Schlußbestimmungen
 Strafbestimmungen
-§ 15. (1) Abgesehen von gemäß dem V. Hauptstück der Gewerbeordnung 1994 zu ahndenden Verwaltungsübertretungen begeht eine Verwaltungsübertretung, die mit einer Geldstrafe bis zu 100 000 S zu ahnden ist, wer
+§ 15. (1) Abgesehen von gemäß dem V. Hauptstück der Gewerbeordnung 1994 zu ahndenden Verwaltungsübertretungen begeht eine Verwaltungsübertretung, die mit einer Geldstrafe bis zu 7 267 Euro zu ahnden ist, wer
 - 1. die Zahl der Fahrzeuge ohne Genehmigung gemäß § 4 Abs. 2 vermehrt;
 - 2. § 7 zuwiderhandelt;
 - 3. § 10 zuwiderhandelt;
 - 4. eine Beförderung gemäß § 11 ohne die erforderliche Bewilligung durchführt oder gegen Gebote oder Verbote der Verordnung (EWG) Nr. 684/92 zur Einführung gemeinsamer Regeln für den grenzüberschreitenden Personenverkehr mit Kraftomnibussen, ABl. Nr. L 74 vom 20. März 1992, S 1, in der Fassung der Verordnung (EG) Nr. 11/98, ABl. Nr. L 4 vom 8. Jänner 1998, S 1, oder der Verordnung (EG) Nr. 12/98 über die Bedingungen für die Zulassung von Verkehrsunternehmern zum Personenkraftverkehr innerhalb eines Mitgliedstaats, in dem sie nicht ansässig sind, ABl. Nr. L 4 vom 8. Jänner 1998, S 10, verstößt;
 - 5. die gemäß § 14 festgelegten Tarife nicht einhält;
 - 6. andere als die in Z 1 bis 5 genannten Gebote oder Verbote dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen nicht einhält.
-(2) Bei Verwaltungsübertretungen gemäß Abs. 1 Z 1, 2 und 5 sowie bei Verwaltungsübertretungen gemäß Abs. 1 Z 3, wenn es sich um Zuwiderhandlungen gegen § 10 Abs. 2 handelt, hat die Geldstrafe mindestens 5 000 S zu betragen. Bei Verwaltungsübertretungen gemäß Abs. 1 Z 4 hat die Geldstrafe mindestens 20 000 S zu betragen.
+(2) Bei Verwaltungsübertretungen gemäß Abs. 1 Z 1, 2 und 5 sowie bei Verwaltungsübertretungen gemäß Abs. 1 Z 3, wenn es sich um Zuwiderhandlungen gegen § 10 Abs. 2 handelt, hat die Geldstrafe mindestens 363 Euro zu betragen. Bei Verwaltungsübertretungen gemäß Abs. 1 Z 4 hat die Geldstrafe mindestens 1 453 Euro zu betragen.
 (3) Bei Verwaltungsübertretungen gemäß Abs. 1 Z 5 ist das gewährte unzulässige Entgelt für verfallen zu erklären.
-(4) Bei Verwaltungsübertretungen gemäß § 366 Abs. 1 Z 1 GewO 1994 hat die Geldstrafe mindestens 5 000 S zu betragen.
+(4) Bei Verwaltungsübertretungen gemäß § 366 Abs. 1 Z 1 GewO 1994 hat die Geldstrafe mindestens 363 Euro zu betragen.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR12092161","since":"1999-07-24","amended_by":"BGBl. I Nr. 135/1999"} -->
+<!-- {"label":"§ 15a","id":"NOR40026663","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 Vorläufige Sicherheit
-§ 15a. Beim Verdacht einer Zuwiderhandlung gemäß § 15 Abs. 1 Z 4 kann im Sinne des § 37a VStG 1991 als vorläufige Sicherheit ein Betrag bis zu 20 000 S festgesetzt werden.
+§ 15a. Beim Verdacht einer Zuwiderhandlung gemäß § 15 Abs. 1 Z 4 kann im Sinne des § 37a VStG 1991 als vorläufige Sicherheit ein Betrag bis zu 1 453 Euro festgesetzt werden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12092162","since":"1999-07-24","amended_by":"BGBl. I Nr. 135/1999"} -->

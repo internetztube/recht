@@ -114,7 +114,7 @@ Zulässigkeit der Verwendung von Verpackungen, Containern und Tanks
 - 4. an ihnen die auf Grund der gemäß § 2 in Betracht kommenden Vorschriften vorgeschriebenen Aufschriften, Gefahrzettel und sonstigen Informationen über die gefährlichen Güter, die Verpackung, den Container oder den Tank diesen Vorschriften entsprechend angebracht sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12159121","since":"1998-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40026700","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 **Genehmigung von radioaktiven Stoffen in besonderer Form sowie**
 **Bauartmustern von Verpackungen (Versandstückmustern) für radioaktive Stoffe**
@@ -126,8 +126,8 @@ Zulässigkeit der Verwendung von Verpackungen, Containern und Tanks
 (6) Wenn es im Interesse der Beförderungssicherheit erforderlich oder in den gemäß § 2 in Betracht kommenden Vorschriften vorgeschrieben ist, sind bei der Genehmigung entsprechende Bedingungen, Befristungen und Auflagen festzusetzen.
 (7) Wenn es die gemäß § 2 in Betracht kommenden Vorschriften vorsehen, kann die Genehmigung von Bauartmustern von Verpackungen (Versandstückmustern) für radioaktive Stoffe auch durch Gültigkeitserklärung der von einer ausländischen Genehmigungsbehörde ausgestellten Zeugnisse durch den Bundesminister für Wissenschaft und Verkehr erteilt werden.
 (8) Verwaltungsabgaben in nachstehender Höhe sind zu entrichten:
-1. für die Erteilung der Genehmigung gemäß Abs. 1 ....... 5 000 S,
-2. für die Erteilung der Genehmigung gemäß Abs. 7 ....... 2 500 S.
+1. für die Erteilung der Genehmigung gemäß Abs. 1 ....... 363 Euro,
+2. für die Erteilung der Genehmigung gemäß Abs. 7 ....... 181 Euro.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12159122","since":"1998-09-01"} -->
@@ -182,7 +182,7 @@ Zulässigkeit der Verwendung von Verpackungen, Containern und Tanks
 - 4. hat beim Verladen von Versandstücken die Zusammenladeverbote auch unter Berücksichtigung der bereits im Fahrzeug oder Container befindlichen gefährlichen Güter sowie die Vorschriften über die Trennung von Nahrungs-, Genuß- und Futtermitteln zu beachten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12159124","since":"1998-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR40026701","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 **Beförderungsgenehmigung**
 § 8. (1) Beförderungen gefährlicher Güter bedürfen der Genehmigung der Behörde, wenn in den gemäß § 2 in Betracht kommenden Vorschriften eine solche Genehmigung vorgeschrieben ist.
@@ -199,10 +199,10 @@ Zulässigkeit der Verwendung von Verpackungen, Containern und Tanks
 (7) Für die Gültigkeitserklärung von im Ausland erteilten Beförderungsgenehmigungen auf Grund der gemäß § 2 in Betracht kommenden Vorschriften gelten die Abs. 1 bis 6 sinngemäß.
 (8) Die Beförderungsgenehmigung ist unverzüglich zu entziehen oder, wenn dadurch die weitere Beförderung ohne unmittelbare Gefährdung von Personen, Sachen oder der Umwelt möglich ist, durch Auflagen oder zeitliche, örtliche oder sachliche Beschränkungen der Gültigkeit einzuschränken, wenn und insoweit die Voraussetzungen für die Erteilung der Genehmigung nicht mehr gegeben sind. Die Beförderungsgenehmigung ist auch unverzüglich zu entziehen oder einzuschränken, wenn sich die zur Einschränkung der durch die Beförderung entstehenden Gefahren getroffenen Sicherheitsvorschriften oder Maßnahmen als unzureichend erweisen.
 (9) Ein Rechtsmittel gegen einen Bescheid gemäß Abs. 8 hat keine aufschiebende Wirkung.
-(10) Für die Erteilung der Beförderungsgenehmigung ist eine Verwaltungsabgabe in Höhe von 1 500 S zu entrichten.
+(10) Für die Erteilung der Beförderungsgenehmigung ist eine Verwaltungsabgabe in Höhe von 109 Euro zu entrichten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12159125","since":"1998-09-01"} -->
+<!-- {"label":"§ 9","id":"NOR40026702","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 **Ausnahmebewilligung**
 § 9. (1) Wenn vom Standpunkt der Verkehrs-, Betriebs- und Beförderungssicherheit keine Bedenken bestehen, können Beförderungen gefährlicher Güter, die im Sinne dieses Bundesgesetzes nicht zulässig sind, bewilligt werden:
@@ -214,11 +214,11 @@ Die Bewilligung ist zeitlich zu befristen, unter Bedingungen oder mit Auflagen z
 (4) Verwaltungsabgaben in nachstehender Höhe sind zu entrichten:
 1. für die Erteilung einer Ausnahmebewilligung gemäß Abs. 2
 a) für Beförderungen im örtlichen Wirkungsbereich
-von nicht mehr als zwei Landeshauptmännern ........ 1 200 S,
+von nicht mehr als zwei Landeshauptmännern ........ 87 Euro,
 b) für Beförderungen im örtlichen Wirkungsbereich
-von mehr als zwei Landeshauptmännern .............. 2 400 S;
+von mehr als zwei Landeshauptmännern .............. 174 Euro;
 2. für die Erteilung einer Ausnahmebewilligung
-gemäß Abs. 3 ......................................... 2 400 S.
+gemäß Abs. 3 ......................................... 174 Euro.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12159126","since":"1998-09-01"} -->
@@ -230,7 +230,7 @@ gemäß Abs. 3 ......................................... 2 400 S.
 (4) Befristete Abweichungen auf Grund von Österreich geschlossener Übereinkommen gemäß Abs. 2 gelten für alle auf österreichischem Gebiet durchgeführten Beförderungen einschließlich innerstaatlicher Beförderungen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12159127","since":"1998-09-01"} -->
+<!-- {"label":"§ 11","id":"NOR40026703","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 **Sicherheitsberater (Gefahrgutbeauftragter)**
 § 11. (1) Ab 31. Dezember 1999 haben Unternehmen, deren Tätigkeiten die Beförderung gefährlicher Güter auf der Straße, auf der Schiene oder auf Wasserstraßen oder das mit dieser Beförderung zusammenhängende Be- oder Entladen umfassen, einen oder mehrere qualifizierte Personen mit deren Zustimmung als Sicherheitsberater für die Gefahrgutbeförderung (Gefahrgutbeauftragte) zu benennen. Die Unternehmen haben der Behörde binnen eines Monats nach Benennung die Namen ihrer Gefahrgutbeauftragten mitzuteilen.
@@ -255,7 +255,7 @@ gemäß Abs. 3 ......................................... 2 400 S.
 - 1. vom Leiter des Unternehmens,
 - 2. von einer Person mit anderen Aufgaben im Unternehmen oder
 - 3. von einer dem Unternehmen nicht angehörenden Person, wenn diese tatsächlich in der Lage ist, die Aufgaben des Gefahrgutbeauftragten zu erfüllen.
-(5) Der Gefahrgutbeauftragte muß Inhaber eines für den oder die betreffenden Verkehrsträger gültigen Schulungsnachweises nach dem Muster in Anhang III der Richtlinie 96/35/EG, nachstehend „Nachweis“ genannt, sein, welcher der Behörde auf Verlangen vorzulegen ist. Zur Erlangung des Nachweises muß der Bewerber eine Schulung erhalten, die durch das Bestehen einer kommissionellen Prüfung nachgewiesen wird. Mit der Schulung sollen dem Bewerber in erster Linie eine ausreichende Kenntnis über die Risiken von Gefahrgutbeförderungen, eine ausreichende Kenntnis der Rechts- und Verwaltungsvorschriften für den oder die betreffenden Verkehrsträger sowie eine ausreichende Kenntnis der in den Abs. 2 und 3 festgelegten Aufgaben vermittelt werden. Die Sachgebiete der Prüfung müssen mindestens Kenntnisse über Unfallfolgen im Zusammenhang mit der Beförderung gefährlicher Güter und Kenntnisse der wichtigsten Unfallursachen sowie Bestimmungen in den gemäß § 2 in Betracht kommenden Vorschriften umfassen, die insbesondere folgende Bereiche betreffen:
+(5) Der Gefahrgutbeauftragte muß Inhaber eines für den oder die betreffenden Verkehrsträger gültigen Schulungsnachweises nach dem Muster in Anhang III der Richtlinie 96/35/EG, nachstehend „Nachweis” genannt, sein, welcher der Behörde auf Verlangen vorzulegen ist. Zur Erlangung des Nachweises muß der Bewerber eine Schulung erhalten, die durch das Bestehen einer kommissionellen Prüfung nachgewiesen wird. Mit der Schulung sollen dem Bewerber in erster Linie eine ausreichende Kenntnis über die Risiken von Gefahrgutbeförderungen, eine ausreichende Kenntnis der Rechts- und Verwaltungsvorschriften für den oder die betreffenden Verkehrsträger sowie eine ausreichende Kenntnis der in den Abs. 2 und 3 festgelegten Aufgaben vermittelt werden. Die Sachgebiete der Prüfung müssen mindestens Kenntnisse über Unfallfolgen im Zusammenhang mit der Beförderung gefährlicher Güter und Kenntnisse der wichtigsten Unfallursachen sowie Bestimmungen in den gemäß § 2 in Betracht kommenden Vorschriften umfassen, die insbesondere folgende Bereiche betreffen:
 - 1. Klassifizierung der gefährlichen Güter (Verfahren zur Klassifizierung von Lösungen und Mischungen, Aufbau der Stoffaufzählungen, Gefahrenklassen und Klassifizierungskriterien, Eigenschaften der beförderten gefährlichen Stoffe und Gegenstände, insbesondere physikalische und chemische sowie toxikologische Eigenschaften);
 - 2. Allgemeine Verpackungsvorschriften sowie Anforderungen für Tanks und Tankcontainer (Verpackungsarten sowie Verpackungskodierung und -kennzeichnung, Anforderungen an die Verpackungen und Vorschriften für die Prüfung, Zustand der Verpackungen und regelmäßige Kontrolle);
 - 3. Aufschriften und Gefahrzettel;
@@ -275,7 +275,7 @@ gemäß Abs. 3 ......................................... 2 400 S.
 - 17. Freiwerden umweltbelastender Stoffe auf Grund eines Betriebsvorgangs oder eines Unfalls;
 - 18. Anforderungen an die Beförderungsmittel.
 (6) Der Nachweis hat eine Geltungsdauer von fünf Jahren. Seine Geltungsdauer wird automatisch um jeweils fünf Jahre verlängert, wenn der Inhaber des Nachweises im letzten Jahr vor dessen Ablauf an einer Fortbildungsschulung teilgenommen und eine Prüfung bestanden hat. In Mitgliedstaaten des Europäischen Wirtschaftsraums ausgestellte gültige Nachweise im Sinne von Abs. 5 sind in Österreich ausgestellten Nachweisen gleichzuhalten.
-(7) Schulungskurse für Gefahrgutbeauftragte dürfen in Österreich nur von mittels Bescheid anerkannten Schulungsveranstaltern durchgeführt werden. Über den Antrag auf Anerkennung hat der Landeshauptmann zu entscheiden, in dessen örtlichem Wirkungsbereich die Räumlichkeiten für die Durchführung der Schulungskurse gelegen sind. Befinden sich diese im Wirkungsbereich von zwei oder mehreren Landeshauptmännern, haben die beteiligten Landeshauptmänner einvernehmlich vorzugehen. Für die Durchführung von Schulungskursen können auch mehrere Standorte im Bundesgebiet zugelassen werden. Wenn der Antrag von einer natürlichen Person gestellt wird, muß diese das 24. Lebensjahr vollendet haben und vertrauenswürdig sein. Bei juristischen Personen müssen jene Personen vertrauenswürdig sein, denen ein maßgeblicher Einfluß auf den Betrieb der Geschäfte zusteht. Bei juristischen Personen ist mindestens eine verantwortliche natürliche Person mit Hauptwohnsitz in Österreich zu bestellen. Der Anerkennungsbescheid berechtigt den Veranstalter, die darin bezeichneten Kurse und deren Kombination durchzuführen. Für die Anerkennung ist eine Verwaltungsabgabe in Höhe von 8 000 S zu entrichten.
+(7) Schulungskurse für Gefahrgutbeauftragte dürfen in Österreich nur von mittels Bescheid anerkannten Schulungsveranstaltern durchgeführt werden. Über den Antrag auf Anerkennung hat der Landeshauptmann zu entscheiden, in dessen örtlichem Wirkungsbereich die Räumlichkeiten für die Durchführung der Schulungskurse gelegen sind. Befinden sich diese im Wirkungsbereich von zwei oder mehreren Landeshauptmännern, haben die beteiligten Landeshauptmänner einvernehmlich vorzugehen. Für die Durchführung von Schulungskursen können auch mehrere Standorte im Bundesgebiet zugelassen werden. Wenn der Antrag von einer natürlichen Person gestellt wird, muß diese das 24. Lebensjahr vollendet haben und vertrauenswürdig sein. Bei juristischen Personen müssen jene Personen vertrauenswürdig sein, denen ein maßgeblicher Einfluß auf den Betrieb der Geschäfte zusteht. Bei juristischen Personen ist mindestens eine verantwortliche natürliche Person mit Hauptwohnsitz in Österreich zu bestellen. Der Anerkennungsbescheid berechtigt den Veranstalter, die darin bezeichneten Kurse und deren Kombination durchzuführen. Für die Anerkennung ist eine Verwaltungsabgabe in Höhe von 581 Euro zu entrichten.
 (8) Der Gefahrgutbeauftragte hat dafür zu sorgen, daß nach einem Unfall, Zwischenfall oder schweren Verstoß, der sich während einer von dem jeweiligen Unternehmen durchgeführten Beförderung oder während des von dem Unternehmen vorgenommenen Be- oder Entladens ereignet hat, und bei dem Personen, Sachen oder die Umwelt zu Schaden gekommen sind oder eine konkrete Gefährdung bestanden hat, nach Einholung aller sachdienlichen Auskünfte ein Bericht für die Unternehmensleitung erstellt wird. Dieser Bericht enthebt nicht von Informationspflichten, die wegen anderer Rechtsvorschriften bestehen.
 (9) Die in den vorstehenden Abs. 1 bis 8 enthaltenen Verpflichtungen gelten nicht für Unternehmen, deren Tätigkeiten gemäß Abs. 1 sich auf die Beförderung gefährlicher Güter in begrenzten Mengen erstrecken, die unterhalb der in Artikel 3 lit. b der Richtlinie 96/35/EG angeführten Grenzwerte liegen.
 
@@ -311,7 +311,7 @@ so ist es ihm verboten, die Beförderungseinheit, mit der gefährliche Güter be
 - 2. darf das Lenken einer Beförderungseinheit, mit der gefährliche Güter befördert werden, nur Personen überlassen, die im Sinne des § 14 besonders ausgebildet sind.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12159130","since":"1998-09-01"} -->
+<!-- {"label":"§ 14","id":"NOR40026704","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 **Besondere Ausbildung der Lenker**
 § 14. (1) Lenker von Beförderungseinheiten, mit denen gefährliche Güter befördert werden, müssen, soweit dies auf Grund der gemäß § 2 Z 1 in Betracht kommenden Vorschriften erforderlich ist, besonders ausgebildet sein. Art, Dauer, Umfang und Inhalt der besonderen Ausbildung sowie die über deren erfolgreiche Absolvierung ausgestellte Bescheinigung müssen den gemäß § 2 Z 1 in Betracht kommenden Vorschriften entsprechen. Die näheren Einzelheiten hinsichtlich Kostentragung, Gewährung von Freizeit unter Fortzahlung des Lohnes und sonstiger Unterstützung für die besondere Ausbildung werden durch Verordnung geregelt.
@@ -321,7 +321,7 @@ so ist es ihm verboten, die Beförderungseinheit, mit der gefährliche Güter be
 (5) Die Anerkennung gemäß Abs. 3 ist zu widerrufen, wenn die Voraussetzungen für die Erteilung nicht mehr gegeben sind.
 (6) Bei Schulungsveranstaltern im Bereich des Bundesheers und der Heeresverwaltung, bei denen ausschließlich Angehörige des Aktiv- und Milizstandes entsprechend den Bestimmungen der gemäß § 2 Z 1 in Betracht kommenden Vorschriften über die besondere Ausbildung der Lenker geschult werden, bedarf es keiner Anerkennung gemäß Abs. 3. Von diesen Schulungsveranstaltern ausgestellte Bescheinigungen behalten ihre Gültigkeit bis zum Ablaufdatum auch dann, wenn deren Inhaber im Zeitraum zwischen Ausstellungs- und Ablaufdatum der Bescheinigung aus dem Aktiv- und Milizstand der genannten Institutionen ausscheiden. Eine Verlängerung der Gültigkeit kann diesfalls jedoch nur durch gemäß Abs. 3 Berechtigte erfolgen.
 (7) Bei Schulungsveranstaltungen des Bundesministeriums für Inneres, bei denen Organe des öffentlichen Sicherheitsdienstes oder Zollorgane entsprechend den Bestimmungen der für die Beförderung gefährlicher Güter auf Straßen mit öffentlichem Verkehr in Betracht kommenden Vorschriften geschult werden, bedarf es keiner Anerkennung gemäß Abs. 3. Von diesem Schulungsveranstalter ausgestellte Bescheinigungen behalten ihre Gültigkeit bis zum Ablaufdatum auch dann, wenn deren Inhaber im Zeitraum zwischen Ausstellungs- und Ablaufdatum der Bescheinigung aus dem Aktivstand ausscheiden. Eine Verlängerung der Gültigkeit kann diesfalls jedoch nur durch gemäß Abs. 3 Berechtigte erfolgen.
-(8) Für die Anerkennung gemäß Abs. 3 ist eine Verwaltungsabgabe in Höhe von 4 000 S zu entrichten.
+(8) Für die Anerkennung gemäß Abs. 3 ist eine Verwaltungsabgabe in Höhe von 290 Euro zu entrichten.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12159131","since":"1998-09-01"} -->
@@ -457,7 +457,7 @@ der Eisenbahn
 (2) Der Bundesminister für Wissenschaft und Verkehr hat Prüfstellen und Sachverständigen gemäß Abs. 1 auf deren Antrag die zur Kennzeichnung der von ihnen geprüften, überprüften oder zugelassenen Verpackungen einschließlich Großpackmittel (IBC) oder der von ihnen geprüften, überprüften oder zugelassenen Tanks auf Grund der gemäß § 2 in Betracht kommenden Vorschriften erforderliche Kurzbezeichnung oder Art der Zulassungsnummer zuzuweisen, aus welcher die Prüfstelle oder der Sachverständige feststellbar ist.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12159143","since":"1998-09-01"} -->
+<!-- {"label":"§ 27","id":"NOR40026705","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 **Strafbestimmungen, besondere Vorschriften für das Strafverfahren**
 § 27. (1) Wer
@@ -466,7 +466,7 @@ der Eisenbahn
 - 3. als Auftraggeber gefährliche Güter entgegen § 7 Abs. 4 befördern läßt oder
 - 4. Schulungskurse für Gefahrgutbeauftragte veranstaltet (§ 11), ohne daß diese vom Landeshauptmann anerkannt worden sind, oder
 - 5. Lehrgänge zur besonderen Ausbildung von Lenkern veranstaltet (§ 14), ohne daß diese vom Landeshauptmann anerkannt worden sind,
-begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 10 000 S bis 600 000 S zu bestrafen.
+begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 726 Euro bis 43 603 Euro zu bestrafen.
 (2) Wer
 - 1. als Verpacker entgegen § 7 Abs. 5 gefährliche Güter verpackt oder Versandstücke mit gefährlichen Gütern zur Beförderung vorbereitet oder
 - 2. als Befüller entgegen § 7 Abs. 6 Tanks, Fahrzeuge zur Beförderung von Gütern in loser Schüttung oder Container zur Beförderung von Gütern in loser Schüttung befüllt oder befüllte Fahrzeuge oder Container zur Beförderung vorbereitet oder
@@ -495,9 +495,9 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 - 25. in sonstiger Weise den in § 2 Z 1 bis 3 angeführten Vorschriften oder den Vorschriften dieses Bundesgesetzes zuwiderhandelt oder
 - 26. den auf Grund dieses Bundesgesetzes erlassenen Verordnungen zuwiderhandelt oder
 - 27. den auf Grund der in § 2 Z 1 bis 3 angeführten Vorschriften, dieses Bundesgesetzes oder einer Verordnung erlassenen Bescheiden zuwiderhandelt,
-begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 1 000 bis 50 000 S, im Fall der Z 12 mit einer Geldstrafe von 5 000 bis 50 000 S, zu bestrafen.
+begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 bis 3 633 Euro, im Fall der Z 12 mit einer Geldstrafe von 363 bis 3 633 Euro, zu bestrafen.
 (3) Ist der Lenker auch Verpacker, Befüller oder Verlader (§ 7 Abs. 5, 6 oder 8), so schließt eine Übertretung nach Abs. 2 Z 10 in Verbindung mit § 13 Abs. 2 Z 3 eine solche nach Abs. 2 Z 1 in Verbindung mit § 7 Abs. 5, nach Abs. 2 Z 2 in Verbindung mit § 7 Abs. 6 oder nach Abs. 2 Z 4 in Verbindung mit § 7 Abs. 8 aus.
-(4) Als vorläufige Sicherheit im Sinne des § 37a VStG, BGBl. Nr. 52/1991, kann bei Verdacht einer Übertretung gemäß Abs. 1 ein Betrag bis 100 000 S, bei Verdacht einer Übertretung gemäß Abs. 2 ein Betrag bis 30 000 S festgesetzt werden. Der Lenker der Beförderungseinheit gilt als Vertreter des Beförderers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
+(4) Als vorläufige Sicherheit im Sinne des § 37a VStG, BGBl. Nr. 52/1991, kann bei Verdacht einer Übertretung gemäß Abs. 1 ein Betrag bis 7 267 Euro, bei Verdacht einer Übertretung gemäß Abs. 2 ein Betrag bis 2 180 Euro festgesetzt werden. Der Lenker der Beförderungseinheit gilt als Vertreter des Beförderers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
 (5) Die Behörde hat im Straferkenntnis im Sinne des § 57 VStG auch über die aus einer Übertretung gemäß Abs. 1 oder 2 abgeleiteten privatrechtlichen Ansprüche des Straßenerhalters und der den Aufwand der Katastropheneinsatzorgane tragenden Gebietskörperschaft gegen die Beschuldigten zu entscheiden.
 (6) Bei der Einbringung von Fahrzeugen in das Bundesgebiet sind Übertretungen gemäß Abs. 1 oder 2 auch strafbar, wenn sie auf dem Wege von einer österreichischen Grenzabfertigungsstelle, die auf ausländischem Gebiet liegt, zur Staatsgrenze begangen werden. Auch der Versuch einer solchen Übertretung ist strafbar.
 

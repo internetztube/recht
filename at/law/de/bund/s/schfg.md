@@ -487,12 +487,12 @@ Betraute Personen
 (3) Betraute Personen sind Hilfsorgane der in § 38 Abs. 2 genannten Organe und in Ausübung ihrer schiffahrtspolizeilichen Aufgaben an deren Weisungen gebunden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12158400","since":"1997-07-01"} -->
+<!-- {"label":"§ 42","id":"NOR40026680","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 8. Hauptstück
 Schlußbestimmungen
 Strafbestimmungen
-§ 42. (1) Wer gegen die Vorschriften dieses Teiles oder der auf Grund dieses Teiles erlassenen Verordnungen verstößt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nicht nach anderen Verwaltungsvorschriften mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 1 000 S bis zu 50 000 S zu bestrafen.
+§ 42. (1) Wer gegen die Vorschriften dieses Teiles oder der auf Grund dieses Teiles erlassenen Verordnungen verstößt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nicht nach anderen Verwaltungsvorschriften mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis zu 3 633 Euro zu bestrafen.
 (2) Eine Verwaltungsübertretung gemäß Abs. 1 begeht insbesondere, wer
 - 1. als Verfügungsberechtigter ein Fahrzeug oder einen Schwimmkörper ohne nach Zahl und Befähigung ausreichende Besatzung einsetzt (§ 5 Abs. 1);
 - 2. als Schiffsführer ein Fahrzeug oder einen Schwimmkörper ohne entsprechende geistige und körperliche Eignung oder ohne entsprechende Befähigung führt (§§ 5 Abs. 2 und 6 Abs. 1);
@@ -518,7 +518,7 @@ Strafbestimmungen
 - 22. als Verfügungsberechtigter über im Bereich eines öffentlichen Hafens oder einer öffentlichen Lände an einer Wasserstraße gelegene Umschlageinrichtungen, Gerätschaften, Magazine, Lagerplätze und ähnliche Einrichtungen keine Vereinbarungen über deren Benützung für Fahrzeuge oder Schwimmkörper, die in den Hafen einlaufen, abschließt (§ 34 Abs. 3 und 4);
 - 23. die gemäß § 36 Abs. 2 erlassenen Bestimmungen über die Benützung der Treppelwege nicht einhält;
 - 24. gegen Anordnungen von im § 38 Abs. 2, 6 und 7 genannten Organen, Hafenmeistern (§ 40) oder betrauten Personen (§ 41) verstößt.
-(3) Wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist abweichend von Abs. 1 mit einer Geldstrafe von 10 000 S bis zu 700 000 S zu bestrafen, wer
+(3) Wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist abweichend von Abs. 1 mit einer Geldstrafe von 726 Euro bis zu 50 870 Euro zu bestrafen, wer
 - 1. gegen die Vorschriften der auf Grund des § 12 Abs. 1 Z 2 bis 4 erlassenen Verordnungen verstößt,
 - 2. gegen die Vorschriften der auf Grund des § 12 Abs. 1 Z 5 und 6 erlassenen Verordnungen über die Beförderungsart, das Zusammenladen, die Handhabung und Verstauung und das Reinigen und Entgiften verstößt,
 - 3. Fahrzeuge für die Beförderung gefährlicher Güter verwendet, deren Verwendung gemäß den Vorschriften der auf Grund des § 12 Abs. 1 Z 7 erlassenen Verordnungen nicht zulässig ist,
@@ -874,12 +874,12 @@ die Zuständigkeit des Bundesministers für auswärtige Angelegenheiten wird dad
 (7) Die Überwachung der Einhaltung der Bestimmungen dieses Teiles und der auf Grund dieses Teiles erlassenen Verordnungen obliegt den im § 38 Abs. 2 bestimmten Organen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR12158429","since":"1997-07-01"} -->
+<!-- {"label":"§ 72","id":"NOR40026681","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 8. Hauptstück
 Schlußbestimmungen
 Strafbestimmungen
-§ 72. (1) Wer gegen die Vorschriften dieses Teiles oder der auf Grund dieses Teiles erlassenen Verordnungen verstößt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 1 000 S bis zu 50 000 S zu bestrafen.
+§ 72. (1) Wer gegen die Vorschriften dieses Teiles oder der auf Grund dieses Teiles erlassenen Verordnungen verstößt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis zu 3 633 Euro zu bestrafen.
 (2) Eine Verwaltungsübertretung gemäß Abs. 1 begeht insbesondere, wer
 - 1. ohne Bewilligung bewilligungspflichtige Schiffahrtsanlagen neu errichtet, bestehende Schiffahrtsanlagen wesentlich ändert oder frühere Schiffahrtsanlagen nach Erlöschen oder Widerruf der Bewilligung wiederverwendet (§ 47 Abs. 1);
 - 2. als Bewilligungsinhaber eine von der Behörde im Bewilligungsbescheid festgesetzte Bedingung, Auflage oder Einschränkung nicht einhält (§ 49 Abs. 2);
@@ -1115,12 +1115,12 @@ Aufsicht
 § 87. Die Schiffahrtsunternehmen unterliegen hinsichtlich der Einhaltung der in diesem Bundesgesetz geregelten Angelegenheiten und der sich aus der Konzession ergebenden Verpflichtungen der Aufsicht der nach § 86 zuständigen Behörde; sie haben der Behörde die dafür erforderlichen Auskünfte zu erteilen.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR12158444","since":"1997-07-01"} -->
+<!-- {"label":"§ 88","id":"NOR40026682","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 4. Hauptstück
 Schlußbestimmungen
 Strafbestimmungen
-§ 88. (1) Wer gegen die Vorschriften dieses Teiles verstößt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 1 000 S bis zu 50 000 S zu bestrafen.
+§ 88. (1) Wer gegen die Vorschriften dieses Teiles verstößt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis zu 3 633 Euro zu bestrafen.
 (2) Eine Verwaltungsübertretung gemäß Abs. 1 begeht insbesondere, wer
 - 1. als Schiffahrttreibender die Schiffahrt mittels Fahrzeugen oder Schwimmkörpern auf den in § 74 genannten Gewässern gewerbsmäßig ohne Konzession ausübt (§ 75 Abs. 1) oder anbietet (§ 75 Abs. 3);
 - 2. als Schiffahrttreibender der Behörde die Aufnahme eines Werkverkehrs unter Angabe der vorgeschriebenen Merkmale, die Einstellung des Werkverkehrs oder Änderungen, die die vorgenannten Merkmale berühren, nicht anzeigt (§ 76 Abs. 3);
@@ -1211,12 +1211,12 @@ Behörden und ihre Zuständigkeit
 (5) Die Überwachung der Einhaltung der Bestimmungen dieses Teiles und der auf Grund dieses Teiles erlassenen Verordnungen obliegt den im § 38 Abs. 2 bestimmten Organen.
 
 ## § 97
-<!-- {"label":"§ 97","id":"NOR12158453","since":"1997-07-01"} -->
+<!-- {"label":"§ 97","id":"NOR40026683","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
-4. Hauptstück
-Schlußbestimmungen
-Strafbestimmungen
-§ 97. (1) Wer gegen die Vorschriften dieses Teiles oder der auf Grund dieses Teiles erlassenen Verordnungen verstößt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 1 000 S bis zu 50 000 S zu bestrafen.
+**4. Hauptstück**
+**Schlußbestimmungen**
+**Strafbestimmungen**
+§ 97. (1) Wer gegen die Vorschriften dieses Teiles oder der auf Grund dieses Teiles erlassenen Verordnungen verstößt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis zu 3 633 Euro zu bestrafen.
 (2) Eine Verwaltungsübertretung gemäß Abs. 1 begeht insbesondere, wer ein Fahrzeug, das der Schiffseichpflicht unterliegt, ohne Eichschein einsetzt (§ 91).
 
 ## § 98
@@ -1408,12 +1408,12 @@ Behörden und ihre Zuständigkeit
 (5) Die Überwachung der Einhaltung der Bestimmungen dieses Teiles und der auf Grund dieses Teiles erlassenen Verordnungen obliegt den im § 38 Abs. 2 bestimmten Organen.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR12158470","since":"1997-07-01"} -->
+<!-- {"label":"§ 114","id":"NOR40026684","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 7. Hauptstück
 Schlußbestimmungen
 Strafbestimmungen
-§ 114. (1) Wer gegen die Vorschriften dieses Teiles oder der auf Grund dieses Teiles erlassenen Verordnungen verstößt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 1 000 S bis zu 50 000 S zu bestrafen.
+§ 114. (1) Wer gegen die Vorschriften dieses Teiles oder der auf Grund dieses Teiles erlassenen Verordnungen verstößt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis zu 3 633 Euro zu bestrafen.
 (2) Eine Verwaltungsübertretung gemäß Abs. 1 begeht insbesondere, wer
 - 1. ein zulassungspflichtiges Fahrzeug ohne Zulassung durch die Behörde einsetzt (§ 100);
 - 2. ein Fahrzeug in einem nicht fahrtauglichen Zustand einsetzt (§§ 101 Abs. 7 und 107);
@@ -1704,16 +1704,16 @@ Behörden und ihre Zuständigkeit
 (4) Die Überwachung der Einhaltung der Bestimmungen dieses Teiles und der auf Grund dieses Teiles erlassenen Verordnungen obliegt den im § 38 Abs. 2 bestimmten Organen.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR12158494","since":"1997-07-01"} -->
+<!-- {"label":"§ 138","id":"NOR40026685","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 5. Hauptstück
 Schlußbestimmungen
 Strafbestimmungen
-§ 138. (1) Wer gegen die Vorschriften dieses Teiles oder der auf Grund dieses Teiles erlassenen Verordnungen verstößt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 1 000 S bis zu 50 000 S zu bestrafen.
+§ 138. (1) Wer gegen die Vorschriften dieses Teiles oder der auf Grund dieses Teiles erlassenen Verordnungen verstößt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis zu 3 633 Euro zu bestrafen.
 (2) Eine Verwaltungsübertretung gemäß Abs. 1 begeht insbesondere, wer
 - 1. ein Fahrzeug ohne entsprechenden Befähigungsausweis führt oder eine Tätigkeit nach § 119 Abs. 4 ohne entsprechenden Befähigungsausweis ausübt (§§ 117 und 123, 135);
 - 2. den Befähigungsausweis beim Führen eines Fahrzeuges nicht im Original mitführt (§ 119 Abs. 2);
-- 3. die Bezeichnung „Kapitän'' führt, ohne einen Befähigungsausweis gemäß § 123 Abs. 1 Z 1 oder 2 zu besitzen (§ 119 Abs. 3);
+- 3. die Bezeichnung „Kapitän” führt, ohne einen Befähigungsausweis gemäß § 123 Abs. 1 Z 1 oder 2 zu besitzen (§ 119 Abs. 3);
 - 4. als Inhaber eines Befähigungsausweises die von der Behörde vorgeschriebenen Einschränkungen nicht einhält (§ 124 Abs. 1);
 - 5. als Inhaber eines Befähigungsausweises die von der Behörde anläßlich der Erteilung des Befähigungsausweises oder nachträglich erteilten Auflagen oder Bedingungen, die auf Grund einer Beeinträchtigung der körperlichen Eignung erforderlich sind oder geworden sind, nicht einhält (§ 124 Abs. 2).
 (3) Für die Durchführung eines Verwaltungsstrafverfahrens gelten die Bestimmungen des § 43.
@@ -1804,12 +1804,12 @@ Behörden und ihre Zuständigkeit
 - 2. der unabhängige Verwaltungssenat für Verwaltungsstrafverfahren.
 
 ## § 147
-<!-- {"label":"§ 147","id":"NOR12158503","since":"1997-07-01"} -->
+<!-- {"label":"§ 147","id":"NOR40026686","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 4. Hauptstück
 Schlußbestimmungen
 Strafbestimmungen
-§ 147. (1) Wer gegen die Vorschriften dieses Teiles verstößt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 1 000 S bis zu 50 000 S zu bestrafen.
+§ 147. (1) Wer gegen die Vorschriften dieses Teiles verstößt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis zu 3 633 Euro zu bestrafen.
 (2) Eine Verwaltungsübertretung gemäß Abs. 1 begeht insbesondere, wer
 - 1. die Schulung von Schiffsführern ohne Bewilligung durchführt (§ 141);
 - 2. als Bewilligungsinhaber

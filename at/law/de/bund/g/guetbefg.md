@@ -328,7 +328,7 @@ Die Aufsichtsorgane unterstehen dabei in fachlicher Hinsicht der jeweils zustän
 
 ABSCHNITT VII
 Strafbestimmungen
-§ 23. (1) Abgesehen von gemäß dem V. Hauptstück der Gewerbeordnung 1994 zu ahndenden Verwaltungsübertretungen begeht eine Verwaltungsübertretung, die mit einer Geldstrafe bis zu 100 000 S zu ahnden ist, wer
+§ 23. (1) Abgesehen von gemäß dem V. Hauptstück der Gewerbeordnung 1994 zu ahndenden Verwaltungsübertretungen begeht eine Verwaltungsübertretung, die mit einer Geldstrafe bis zu 7 267 Euro zu ahnden ist, wer
 - 1. die Anzahl der Kraftfahrzeuge ohne Genehmigung gemäß § 3 Abs. 2 vermehrt;
 - 2. als Unternehmer § 6 Abs. 1 oder 2 zuwiderhandelt;
 - 3. als Unternehmer Beförderungen gemäß §§ 7 bis 9 ohne die hierfür erforderliche Bewilligung durchführt oder Gebote oder Verbote von zwischenstaatlichen Vereinbarungen nicht einhält;
@@ -339,16 +339,16 @@ Strafbestimmungen
 - 8. Gebote und Verbote auf Grund von Abkommen mit Staatengemeinschaften über den Güterverkehr mit Kraftfahrzeugen nicht befolgt;
 - 9. unmittelbar anwendbare Vorschriften der Europäischen Union über den Güterverkehr auf der Straße verletzt, sofern dies nicht nach anderen Vorschriften zu bestrafen ist;
 - 10. einen von einer nicht gemäß § 9 Abs. 9 ermächtigten Stelle programmierten Umweltdatenträger benützt.
-(2) Wer als Lenker § 6 Abs. 1, 3 oder 4 oder § 9 Abs. 2 zuwiderhandelt oder unmittelbar anwendbare Vorschriften der Europäischen Union über den Güterverkehr auf der Straße verletzt, ist mit einer Geldstrafe bis zu 10 000 S zu bestrafen.
+(2) Wer als Lenker § 6 Abs. 1, 3 oder 4 oder § 9 Abs. 2 zuwiderhandelt oder unmittelbar anwendbare Vorschriften der Europäischen Union über den Güterverkehr auf der Straße verletzt, ist mit einer Geldstrafe bis zu 726 Euro zu bestrafen.
 (3) Strafbar nach Abs. 1 Z 3 oder Z 6 ist ein Unternehmer auch dann, wenn er die in §§ 7 bis 9 genannten Verpflichtungen im Ausland verletzt. Örtlich zuständig ist diesfalls jene Behörde, in deren Sprengel der Lenker im Zuge einer Straßenkontrolle betreten wird, sonst jene Behörde, in deren Sprengel der Grenzübertritt in das Bundesgebiet erfolgte.
-(4) Bei Verwaltungsübertretungen gemäß Abs. 1 Z 1, 2, 5 und 7 hat die Geldstrafe mindestens 5 000 S zu betragen. Bei Verwaltungsübertretungen gemäß Abs. 1 Z 3, 6 und Z 8 bis 10 sowie bei Verwaltungsübertretungen gemäß § 366 Abs. 1 Z 1 der Gewerbeordnung 1994 hat die Geldstrafe mindestens 20 000 S zu betragen.
+(4) Bei Verwaltungsübertretungen gemäß Abs. 1 Z 1, 2, 5 und 7 hat die Geldstrafe mindestens 363 Euro zu betragen. Bei Verwaltungsübertretungen gemäß Abs. 1 Z 3, 6 und Z 8 bis 10 sowie bei Verwaltungsübertretungen gemäß § 366 Abs. 1 Z 1 der Gewerbeordnung 1994 hat die Geldstrafe mindestens 1 453 Euro zu betragen.
 (5) Der Unternehmer haftet für die über die von ihm beschäftigten Lenker verhängten Geldstrafen, sonstige in Geld bemessene Unrechtsfolgen und die Verfahrenskosten zur ungeteilten Hand.
 (6) Von den eingehobenen Strafgeldern fließen 30 vH der Gebietskörperschaft zu, die den Aufwand jener Behörde zu tragen hat, die das Strafverfahren in erster Instanz durchführt. Weitere 70 vH fließen der Gebietskörperschaft zu, die den Aufwand für die Anschaffung, die Errichtung, den Betrieb und die Erhaltung der Einrichtungen gemäß der Verordnung (EG) Nr. 3298/94 der Kommission, zuletzt geändert durch die Verordnung (EG) Nr. 2012/2000, zu tragen hat, und sind hierfür zu verwenden.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40026660","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
-§ 24. Als vorläufige Sicherheit im Sinne des § 37a VStG kann bei Verdacht einer Übertretung der Vorschriften über den grenzüberschreitenden Güterverkehr mit Kraftfahrzeugen (§§ 7 bis 9) oder einer Zuwiderhandlung gemäß § 23 Abs. 1 Z 3, 6 sowie Z 8 bis 10 ein Betrag von 20 000 S festgesetzt werden. Bei Verdacht einer Übertretung des Unternehmers gilt dabei der Lenker als Vertreter des Unternehmers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
+§ 24. Als vorläufige Sicherheit im Sinne des § 37a VStG kann bei Verdacht einer Übertretung der Vorschriften über den grenzüberschreitenden Güterverkehr mit Kraftfahrzeugen (§§ 7 bis 9) oder einer Zuwiderhandlung gemäß § 23 Abs. 1 Z 3, 6 sowie Z 8 bis 10 ein Betrag von 1 453 Euro festgesetzt werden. Bei Verdacht einer Übertretung des Unternehmers gilt dabei der Lenker als Vertreter des Unternehmers, falls nicht dieser selbst oder ein von ihm bestellter Vertreter bei den Amtshandlungen anwesend ist.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12084990","since":"1995-09-01"} -->
