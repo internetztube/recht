@@ -876,6 +876,12 @@ In bezug auf die Verpflichtung zur Anmeldung finden die Vorschriften der §§ 12
 Der Schiffsbrief ist mit der Anmeldung einzureichen; die Eintragung wird auf demselben durch die Registerbehörde vermerkt.
 Im Falle der Verlegung des Heimatortes aus dem Registerbezirk hat die Registerbehörde nach Vollzug der Eintragung den Schiffsbrief mit einer beglaubigten Abschrift des Registerinhalts der neuen Registerbehörde zur Bewirkung der Eintragung zu übersenden.
 
+## § 127
+<!-- {"label":"§ 127","id":"NOR12144199","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+
+§ 127. Das Gericht hat die Beteiligten zu den Ihnen obliegenden Anmeldungen durch Ordnungsstrafen anzuhalten.
+Das Verfahren bestimmt sich nach den Vorschriften, welche für die Verhängung von Ordnungsstrafen in betreff der Anmeldungen zum Firmenbuch gelten.
+
 ## § 128
 <!-- {"label":"§ 128","id":"NOR12144200","since":"1940-03-31","amended_by":"GBlÖ. Nr. 44/1940"} -->
 
