@@ -4386,7 +4386,8 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 § 284. (1) Es treten in Kraft:
 - 1. mit 1. September 2002 die §§ 20b Abs. 1, 28 Abs. 6, 78 Abs. 4 Z 1, 81 Abs. 2, 110a Abs. 2, 118 Abs. 3, 119 Abs. 2 Z 1, 120 Abs. 7 und 8, 185, 186 Abs. 4, 206 Abs. 1 und 2, 276 Abs. 5 und 5a sowie 280 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2002;
 - 2. mit 1. Jänner 2003 die §§ 20 Abs. 2 Z 2, 23 Abs. 1 Z 3, Abs. 1b, 4, 4a Z 2, Abs. 4b bis 4e und 10a, 33 Abs. 1, 148f Abs. 2 und 217 Abs. 2a sowie Punkt 3.1 der Anlage 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2002;
-- 3. mit 1. Jänner 2004 die §§ 85 Abs. 3, 95 Abs. 5, 165 und 168 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2002;
+- 3. mit 1. Jänner 2004 die §§ 165 und 168 und in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2002;
+- 3a. mit 1. Jänner 2006 die §§ 85 Abs. 3 und 95 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2002;
 - 4. rückwirkend mit 1. Jänner 2002 die §§ 23 Abs. 2 Z 2, Abs. 5 sowie 285 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2002;
 - 5. rückwirkend mit 8. August 2001 § 281 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2002;
 - 6. rückwirkend mit 1. Jänner 1999 Abschnitt VII Überschrift und die §§ 45, 123 Abs. 3 und 4 sowie 124 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2002;
@@ -4699,6 +4700,15 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
   - – 1. Jänner 1957 bis 31. Dezember 1957 57. Lebensjahr;
   - – 1. Jänner 1958 bis 31. Dezember 1958 58. Lebensjahr;
   - – 1. Jänner 1959 bis 31. Dezember 1959 59. Lebensjahr.
+
+## § 296
+<!-- {"label":"§ 296","id":"NOR40061351","since":"2004-12-31","amended_by":"BGBl. I Nr. 171/2004"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 171/2004 (29. Novelle)**
+§ 296. Es treten in Kraft:
+- 1. mit 1. Jänner 2005 die §§ 80 Abs. 2 dritter und vierter Satz, 80a samt Überschrift, 101a, 206a und 208 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2004;
+- 2. mit 1. Jänner 2008 § 80 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2004;
+- 3. rückwirkend mit 31. Dezember 2003 § 284 Abs. 1 Z 3 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2004.
 
 ## § 297
 <!-- {"label":"§ 297","id":"NOR40061342","since":"2004-12-31","amended_by":"BGBl. I Nr. 156/2004"} -->
