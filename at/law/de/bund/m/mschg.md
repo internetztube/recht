@@ -13,7 +13,7 @@ language_status: "official"
 # Mutterschutzgesetz 1979
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12099207","since":"1980-09-20","amended_by":"BGBl. Nr. 409/1980"} -->
+<!-- {"label":"§ 1","id":"NOR12110923","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
 **Abschnitt I**
 **Geltungsbereich**
@@ -21,7 +21,7 @@ language_status: "official"
 - 1. Dienstnehmerinnen,
 - 2. Heimarbeiterinnen.
 (2) Dieses Bundesgesetz ist nicht anzuwenden auf
-- 1. Dienstnehmerinnen, für deren Dienstverhältnis das Landarbeitsgesetz, BGBl. Nr. 140/1948, zuletzt geändert durch BGBl. Nr. 342/1978, gilt,
+- 1. Dienstnehmerinnen, für deren Dienstverhältnis das Landarbeitsgesetz 1984, BGBl. Nr. 287, gilt,
 - 2. Dienstnehmerinnen, die in einem Dienstverhältnis zu einem Land, einer Gemeinde oder einem Gemeindeverband stehen, sofern sie nicht in Betrieben tätig sind.
 (3) Abweichend von Abs. 2 Z 2 ist dieses Bundesgesetz auf Dienstnehmerinnen anzuwenden, deren Dienstrecht gemäß Art. 14 Abs. 2 oder Art. 14a Abs. 3 lit. b B-VG gesetzlich vom Bund zu regeln ist.
 (4) Die in diesem Bundesgesetz für Dienstnehmerinnen getroffenen Regelungen gelten auch für weibliche Lehrlinge, die für Dienstgeber getroffenen Regelungen auch für Auftraggeber im Sinne des Heimarbeitsgesetzes 1960, BGBl. Nr. 105/1961.
@@ -35,11 +35,46 @@ language_status: "official"
 - 3. für Heimarbeiterinnen mit den in Abschnitt V vorgesehenen Abweichungen.
 (BGBl. Nr. 342/1978, Art. I Z 2)
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR12099209","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR12110924","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
-Abschnitt II
-Allgemeine Bestimmungen
+**Abschnitt II**
+**Allgemeine Bestimmungen**
+**Ermittlung, Beurteilung und Verhütung von Gefahren, Pflichten des Dienstgebers**
+§ 2a. (1) Der Dienstgeber hat bei der Beschäftigung von Dienstnehmerinnen über die nach dem ArbeitnehmerInnenschutzgesetz - ASchG, BGBl. Nr. 450/1994, vorgesehenen Pflichten hinaus für Arbeitsplätze, an denen Frauen beschäftigt werden, die Gefahren für die Sicherheit und Gesundheit von werdenden und stillenden Müttern und ihre Auswirkungen auf die Schwangerschaft oder das Stillen zu ermitteln und zu beurteilen.
+(2) Bei dieser Ermittlung und Beurteilung sind insbesondere Art, Ausmaß und Dauer der Einwirkung auf und Belastung für werdende bzw. stillende Mütter durch
+- 1. Stöße, Erschütterungen oder Bewegungen;
+- 2. Bewegen schwerer Lasten von Hand, gefahrenträchtig insbesondere für den Rücken- und Lendenwirbelbereich;
+- 3. Lärm;
+- 4. ionisierende und nicht ionisierende Strahlungen;
+- 5. extreme Kälte und Hitze;
+- 6. Bewegungen und Körperhaltungen, geistige und körperliche Ermüdung und sonstige mit der Tätigkeit der Dienstnehmerin verbundene körperliche Belastung;
+- 7. biologische Stoffe im Sinne des § 40 Abs. 4 7 2 bis 4 ASchG, soweit bekannt ist, daß diese Stoffe oder die im Falle einer durch sie hervorgerufenen Schädigung anzuwendenden therapeutischen Maßnahmen die Gesundheit der werdenden Mutter oder des werdenden Kindes gefährden;
+- 8. gesundheitsgefährdende Arbeitsstoffe und
+- 9. folgende Verfahren:
+  - a) Herstellung von Auramin;
+  - b) Arbeiten, bei denen die Dienstnehmerin polyzyklischen aromatischen Kohlenwasserstoffen ausgesetzt ist, die im Steinkohlenruß, Steinkohlenteer, Steinkohlenpech, Steinkohlenrauch oder Steinkohlenstaub vorhanden sind;
+  - c) Arbeiten, bei denen die Dienstnehmerin Staub, Rauch oder Nebel beim Rösten oder bei der elektrolytischen Raffination von Nickelmatte ausgesetzt ist und
+  - d) Starke-Säure-Verfahren bei der Herstellung von Isopropylalkohol
+zu berücksichtigen.
+(3) Die Ermittlung und Beurteilung der Gefahren ist den sich ändernden Gegebenheiten anzupassen. Eine Überprüfung und erforderlichenfalls eine Anpassung hat insbesondere
+- 1. bei Einführung neuer Arbeitsmittel, Arbeitsstoffe oder Arbeitsverfahren,
+- 2. bei neuen Erkenntnissen über den Stand der Technik und auf dem Gebiet der Arbeitsgestaltung oder
+- 3. auf begründetes Verlangen des Arbeitsinspektorates
+zu erfolgen.
+(4) Bei der Ermittlung und Beurteilung der Gefahren und der Festlegung der Maßnahmen sind erforderlichenfalls Sicherheitsfachkräfte und Arbeitsmediziner heranzuziehen. Diese können auch mit der Ermittlung und Beurteilung der Gefahren beauftragt werden.
+(5) Der Dienstgeber ist verpflichtet, die Ergebnisse der Ermittlung und Beurteilung der Gefahren sowie die zu ergreifenden Maßnahmen nach § 2b schriftlich festzuhalten (Sicherheits- und Gesundheitsschutzdokumente) und alle Dienstnehmerinnen oder den Betriebsrat und die Sicherheitsvertrauenspersonen über die Ergebnisse und Maßnahmen zu unterrichten.
+
+## § 2b
+<!-- {"label":"§ 2b","id":"NOR12110925","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+
+**Maßnahmen bei Gefährdung**
+§ 2b. (1) Ergibt die Beurteilung Gefahren für die Sicherheit oder Gesundheit von werdenden oder stillenden Müttern oder mögliche nachteilige Auswirkungen auf die Schwangerschaft oder das Stillen, so hat der Dienstgeber diese Gefahren und Auswirkungen durch Änderung der Beschäftigung auszuschließen.
+(2) Ist eine Änderung der Arbeitsbedingungen aus objektiven Gründen nicht möglich oder dem Dienstgeber oder der Dienstnehmerin nicht zumutbar, so ist die Dienstnehmerin auf einem anderen Arbeitsplatz zu beschäftigen. Besteht kein geeigneter Arbeitsplatz, so ist die Dienstnehmerin von der Arbeit freizustellen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12110926","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+
 Beschäftigungsverbote für werdende Mütter
 § 3. (1) Werdende Mütter dürfen in den letzten acht Wochen vor der voraussichtlichen Entbindung (Achtwochenfrist) nicht beschäftigt werden.
 (2) Die Achtwochenfrist (Abs. 1) ist auf Grund eines ärztlichen Zeugnisses zu berechnen. Erfolgt die Entbindung früher oder später als im Zeugnis angegeben, so verkürzt oder verlängert sich diese Frist entsprechend.
@@ -47,23 +82,25 @@ Beschäftigungsverbote für werdende Mütter
 (4) Werdende Mütter haben, sobald ihnen ihre Schwangerschaft bekannt ist, dem Dienstgeber hievon unter Bekanntgabe des voraussichtlichen Geburtstermines Mitteilung zu machen. Darüber hinaus sind sie verpflichtet, innerhalb der vierten Woche vor dem Beginn der Achtwochenfrist (Abs. 1) den Dienstgeber auf deren Beginn aufmerksam zu machen. Auf Verlangen des Dienstgebers haben werdende Mütter eine ärztliche Bescheinigung über das Bestehen der Schwangerschaft und den voraussichtlichen Zeitpunkt ihrer Entbindung vorzulegen. Bei einem vorzeitigen Ende der Schwangerschaft ist der Dienstgeber zu verständigen.
 (5) Allfällige Kosten für einen weiteren Nachweis der Schwangerschaft und des voraussichtlichen Zeitpunktes der Entbindung, der vom Dienstgeber verlangt wird, hat der Dienstgeber zu tragen.
 (6) Der Dienstgeber ist verpflichtet, unverzüglich nach Kenntnis von der Schwangerschaft einer Dienstnehmerin (Heimarbeiterin) oder, wenn er eine ärztliche Bescheinigung darüber verlangt hat (Abs. 4), unverzüglich nach Vorlage dieser Bescheinigung dem zuständigen Arbeitsinspektorat schriftlich Mitteilung zu machen. Hiebei sind Name, Alter, Tätigkeit und der Arbeitsplatz der werdenden Mutter sowie der voraussichtliche Geburtstermin anzugeben. Ist der Betrieb vom Wirkungsbereich der Arbeitsinspektion ausgenommen, so hat der Dienstgeber die Mitteilung über die Schwangerschaft einer Dienstnehmerin an die gemäß § 35 Abs. 1 berufene Behörde zu richten. Eine Abschrift der Meldung an die Arbeitsinspektion oder die sonst zuständige Behörde ist der Dienstnehmerin (Heimarbeiterin) vom Dienstgeber zu übergeben. Ist in einem Betrieb eine eigene betriebsärztliche Betreuung eingerichtet, so hat der Dienstgeber auch den Leiter der betriebsärztlichen Betreuung über die Schwangerschaft einer Dienstnehmerin zu informieren.
-(7) Dienstgeber gemäß § 3 Abs. 2 des Arbeitskräfteüberlassungsgesetzes, BGBl. Nr. 196/1988, in der jeweils geltenden Fassung, sind darüber hinaus verpflichtet, dem zuständigen Arbeitsinspektorat den Wechsel des Beschäftigers einer schwangeren Dienstnehmerin oder die Tatsache des häufigen, kurzfristigen Wechsels anzuzeigen.
+(7) Dienstgeber gemäß § 3 Abs. 2 des Arbeitskräfteüberlassungsgesetzes, BGBl. Nr. 196/1988, sind darüber hinaus verpflichtet, dem zuständigen Arbeitsinspektorat den Wechsel des Beschäftigers einer schwangeren Dienstnehmerin oder die Tatsache des häufigen, kurzfristigen Wechsels anzuzeigen.
+(8) Ist die werdende Mutter durch notwendige schwangerschaftsbedingte Vorsorgeuntersuchungen, insbesondere solche nach der Mutter-Kind-Paß-Verordnung, BGBl. Nr. 663/1986, in der Fassung BGBl. Nr. 716/1992, die außerhalb der Arbeitszeit nicht möglich oder nicht zumutbar sind, an der Dienstleistung verhindert, hat sie Anspruch auf Fortzahlung des Entgelts.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12099210","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 4","id":"NOR12110927","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
-§ 4. (1) Werdende Mütter dürfen nicht mit schweren körperlichen Arbeiten und nicht mit Arbeiten beschäftigt werden, die nach der Art des Arbeitsvorganges oder der verwendeten Arbeitsstoffe oder -geräte für ihren Organismus während der Schwangerschaft oder für das werdende Kind schädlich sind.
+§ 4. (1) Werdende Mütter dürfen keinesfalls mit schweren körperlichen Arbeiten oder mit Arbeiten oder in Arbeitsverfahren beschäftigt werden, die nach der Art des Arbeitsvorganges oder der verwendeten Arbeitsstoffe oder -geräte für ihren Organismus oder für das werdende Kind schädlich sind.
 (2) Als Arbeiten im Sinne des Abs. 1 sind insbesondere anzusehen:
 - 1. Arbeiten, bei denen regelmäßig Lasten von mehr als 5 kg Gewicht oder gelegentlich Lasten von mehr als 10 kg Gewicht ohne mechanische Hilfsmittel von Hand gehoben oder regelmäßig Lasten von mehr als 8 kg Gewicht oder gelegentlich Lasten von mehr als 15 kg Gewicht ohne mechanische Hilfsmittel von Hand bewegt oder befördert werden; wenn größere Lasten mit mechanischen Hilfsmitteln gehoben, bewegt oder befördert werden, darf die körperliche Beanspruchung nicht größer sein als bei vorstehend angeführten Arbeiten;
 - 2. Arbeiten, die von werdenden Müttern überwiegend im Stehen verrichtet werden müssen, sowie Arbeiten, die diesen in ihrer statischen Belastung gleichkommen, es sei denn, daß Sitzgelegenheiten zum kurzen Ausruhen benützt werden können; nach Ablauf der 20. Schwangerschaftswoche alle derartigen Arbeiten, sofern sie länger als vier Stunden verrichtet werden, auch dann, wenn Sitzgelegenheiten zum kurzen Ausruhen benützt werden können;
-- 3. Arbeiten, bei denen die Gefahr einer Berufserkrankung im Sinne der einschlägigen Vorschriften des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, zuletzt geändert durch BGBl. Nr. 704/1976, gegeben ist;
+- 3. Arbeiten, bei denen die Gefahr einer Berufserkrankung im Sinne der einschlägigen Vorschriften des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, gegeben ist;
 - 4. Arbeiten, bei denen werdende Mütter Einwirkungen von gesundheitsgefährdenden Stoffen, gleich ob in festem, flüssigem, staub-, gas- oder dampfförmigem Zustand, gesundheitsgefährdenden Strahlen oder schädlichen Einwirkungen von Hitze, Kälte oder Nässe ausgesetzt sind, bei denen eine Schädigung nicht ausgeschlossen werden kann;
 - 5. die Bedienung von Geräten und Maschinen aller Art, sofern damit eine hohe Fußbeanspruchung verbunden ist;
 - 6. die Bedienung von Geräten und Maschinen mit Fußantrieb, sofern damit eine hohe Fußbeanspruchung verbunden ist;
 - 7. die Beschäftigung auf Beförderungsmitteln;
 - 8. das Schälen von Holz mit Handmessern;
 - 9. Akkordarbeiten, akkordähnliche Arbeiten, Fließarbeiten mit vorgeschriebenem Arbeitstempo, leistungsbezogene Prämienarbeiten und sonstige Arbeiten, bei denen durch gesteigertes Arbeitstempo ein höheres Entgelt erzielt werden kann, wie beispielsweise Arbeiten, für die Entgelt gebührt, das auf Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfassungsverfahren, Kleinstzeitverfahren oder ähnlichen Entgeltfindungsmethoden beruht, wenn die damit verbundene durchschnittliche Arbeitsleistung die Kräfte der werdenden Mutter übersteigt. Nach Ablauf der 20. Schwangerschaftswoche sind Akkordarbeiten, akkordähnliche Arbeiten, leistungsbezogene Prämienarbeiten sowie Fließarbeiten mit vorgeschriebenem Arbeitstempo jedenfalls untersagt; Arbeiten, für die Entgelt gebührt, das auf Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfassungsverfahren, Kleinstzeitverfahren oder ähnlichen Entgeltfindungsmethoden beruht, können im Einzelfall vom zuständigen Arbeitsinspektorat untersagt werden;
-- 10. Arbeiten, die von werdenden Müttern ständig im Sitzen verrichtet werden müssen, es sei denn, daß ihnen Gelegenheit zu kurzen Unterbrechungen ihrer Arbeit gegeben wird.
+- 10. Arbeiten, die von werdenden Müttern ständig im Sitzen verrichtet werden müssen, es sei denn, daß ihnen Gelegenheit zu kurzen Unterbrechungen ihrer Arbeit gegeben wird;
+- 11. Arbeiten mit biologischen Stoffen im Sinne des § 40 Abs. 4 Z 2 bis 4 ASchG, soweit bekannt ist, daß diese Stoffe oder die im Falle einer durch sie hervorgerufenen Schädigung anzuwendenden therapeutischen Maßnahmen die Gesundheit der werdenden Mutter oder des werdenden Kindes gefährden.
 (3) Werdende Mütter dürfen nicht mit Arbeiten beschäftigt werden, bei denen sie mit Rücksicht auf ihre Schwangerschaft besonderen Unfallsgefahren ausgesetzt sind.
 (4) Im Zweifelsfall entscheidet das Arbeitsinspektorat, ob eine Arbeit unter ein Verbot gemäß den Abs. 1 bis 3 fällt.
 (5) Werdende Mütter dürfen mit Arbeiten,
@@ -73,15 +110,24 @@ Beschäftigungsverbote für werdende Mütter
 nicht beschäftigt werden, wenn das Arbeitsinspektorat auf Antrag der Dienstnehmerin oder von Amts wegen entscheidet, daß diese Arbeiten für den Organismus der werdenden Mutter oder für das werdende Kind schädlich sind und im Fall der Z 3 dies auch von einem Gutachten eines Arbeitsinspektions- oder Amtsarztes bestätigt wird.
 (6) Werdende Mütter, die selbst nicht rauchen, dürfen, soweit es die Art des Betriebes gestattet, nicht an Arbeitsplätzen beschäftigt werden, bei denen sie der Einwirkung von Tabakrauch ausgesetzt werden. Wenn eine räumliche Trennung nicht möglich ist, hat der Dienstgeber durch geeignete Maßnahmen dafür Sorge zu tragen, daß andere Dienstnehmer, die im selben Raum wie die werdende Mutter beschäftigt sind, diese nicht der Einwirkung von Tabakrauch aussetzen.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR12110928","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+
+Beschäftigungsverbote für stillende Mütter
+§ 4a. (1) Stillende Mütter haben bei Wiederantritt des Dienstes dem Dienstgeber Mitteilung zu machen, daß sie stillen und auf Verlangen des Dienstgebers eine Bestätigung eines Arztes oder einer Mutterberatungsstelle vorzulegen.
+(2) Stillende Mütter dürfen keinesfalls mit Arbeiten oder Arbeitsverfahren gemäß § 4 Abs. 2 Z 1, 3, 4 und 9 beschäftigt werden.
+(3) Im Zweifelsfall entscheidet das Arbeitsinspektorat, ob eine Arbeit unter ein Verbot gemäß Abs. 2 fällt.
+(4) Die Dienstnehmerin hat dem Dienstgeber mitzuteilen, wenn sie nicht mehr stillt.
+
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12099211","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 5","id":"NOR12110929","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
 Beschäftigungsverbote nach der Entbindung
 § 5. (1) Dienstnehmerinnen dürfen bis zum Ablauf von acht Wochen nach ihrer Entbindung nicht beschäftigt werden. Bei Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen beträgt diese Frist mindestens zwölf Wochen. Ist eine Verkürzung der Achtwochenfrist (§ 3 Abs. 1) vor der Entbindung eingetreten, so verlängert sich die Schutzfrist nach der Entbindung im Ausmaß dieser Verkürzung, höchstens jedoch auf 16 Wochen.
 (2) Dienstnehmerinnen dürfen nach ihrer Entbindung über die in Abs. 1 festgelegten Fristen hinaus zu Arbeiten nicht zugelassen werden, solange sie arbeitsunfähig sind. Die Dienstnehmerinnen sind verpflichtet, ihre Arbeitsunfähigkeit ohne Verzug dem Dienstgeber anzuzeigen und auf Verlangen des Dienstgebers eine ärztliche Bestätigung über die voraussichtliche Dauer der Arbeitsunfähigkeit vorzulegen. Kommt eine Dienstnehmerin diesen Verpflichtungen nicht nach, so verliert sie für die Dauer der Säumnis den Anspruch auf das Entgelt.
 (3) Dienstnehmerinnen dürfen bis zum Ablauf von zwölf Wochen nach ihrer Entbindung nicht mit den im § 4 Abs. 2 Z 1, 2, 3, 4, 8 und 9 genannten Arbeiten beschäftigt werden.
-(4) Über die Bestimmungen der Abs. 1 bis 3 hinaus kann das Arbeitsinspektorat für Dienstnehmerinnen, die nach dem Zeugnis eines Arbeitsinspektionsarztes oder eines Amtsarztes in den ersten Monaten nach ihrer Entbindung nicht voll leistungsfähig sind, dem Dienstgeber die Maßnahmen auftragen, die zum Schutz der Gesundheit der Dienstnehmerin notwendig sind.
-(5) Wird dem Auftrag nach Abs. 4 nicht entsprochen, so hat das Arbeitsinspektorat bei der zuständigen Verwaltungsbehörde (§ 36) die Erlassung der erforderlichen Verfügung zu beantragen. § 7 Abs. 3 des Arbeitsinspektionsgesetzes 1974, BGBl. Nr. 143, sowie § 9 Abs. 3 des Bundesgesetzes über die Verkehrs-Arbeitsinspektion, BGBl. Nr. 100/1988, bleiben unberührt.
+(4) Über die Bestimmungen der Abs. 1 bis 3 hinaus kann die gemäß § 36 zuständige Verwaltungsbehörde für eine Dienstnehmerin, die nach dem Zeugnis eines Arbeitsinspektionsarztes oder eines Amtsarztes in den ersten Monaten nach ihrer Entbindung nicht voll leistungsfähig ist, dem Dienstgeber die zum Schutz der Gesundheit der Dienstnehmerin notwendigen Maßnahmen auftragen.
+(5) (Anm.: aufgehoben durch BGBl. Nr. 434/1995)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12099212","since":"1984-07-01","amended_by":"BGBl. Nr. 213/1984"} -->
@@ -111,15 +157,20 @@ Beschäftigungsverbote nach der Entbindung
 **Verbot der Leistung von Überstunden**
 § 8. Werdende und stillende Mütter dürfen über die gesetzlich oder in einem Kollektivvertrag festgesetzte tägliche Normalarbeitszeit hinaus nicht beschäftigt werden. Keinesfalls darf die tägliche Arbeitszeit neun Stunden, die wöchentliche Arbeitszeit 40 Stunden übersteigen.
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR12099215","since":"1979-06-01"} -->
+## § 8a
+<!-- {"label":"§ 8a","id":"NOR12110930","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
-Stillzeit
+**Ruhemöglichkeit**
+§ 8a. Werdenden und stillenden Müttern, die in Arbeitsstätten sowie auf Baustellen beschäftigt sind, ist es zu ermöglichen, sich unter geeigneten Bedingungen hinzulegen und auszuruhen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR12110931","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+
+**Stillzeit**
 § 9. (1) Stillenden Müttern ist auf Verlangen die zum Stillen ihrer Kinder erforderliche Zeit freizugeben. Diese Freizeit hat an Tagen, an denen die Dienstnehmerin mehr als viereinhalb Stunden arbeitet, fünfundvierzig Minuten zu betragen; bei einer Arbeitszeit von acht oder mehr Stunden ist auf Verlangen zweimal eine Stillzeit von je fünfundvierzig Minuten oder, wenn in der Nähe der Arbeitsstätte keine Stillgelegenheit vorhanden ist, einmal eine Stillzeit von neunzig Minuten zu gewähren.
 (2) Durch die Gewährung der Stillzeit darf kein Verdienstausfall eintreten. Die Stillzeit darf von stillenden Müttern nicht vor- oder nachgearbeitet und nicht auf die in anderen gesetzlichen Vorschriften oder kollektivvertraglichen Bestimmungen vorgesehenen Ruhepausen angerechnet werden.
-(3) Das Arbeitsinspektorat kann, wenn es die besonderen Verhältnisse des Einzelfalles erfordern, dem Dienstgeber im Rahmen der Abs. 1 und 2 eine bestimmte Verteilung der Stillzeiten auftragen.
-§ 5 Abs. 5 ist sinngemäß anzuwenden.
-(4) Auf Antrag des Arbeitsinspektorates kann die zuständige Verwaltungsbehörde (§ 36) die Einrichtung von Stillräumen vorschreiben.
+(3) Die gemäß § 36 zuständige Verwaltungsbehörde kann dem Dienstgeber im Rahmen der Abs. 1 und 2 eine bestimmte Verteilung der Stillzeiten auftragen, wenn es die besonderen Verhältnisse des Einzelfalls erfordern.
+(4) Weiters kann die gemäß § 36 zuständige Verwaltungsbehörde die Einrichtung von Stillräumen vorschreiben, wenn es die Verhältnisse des Einzelfalls erfordern.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12099216","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
@@ -142,9 +193,9 @@ Kündigungs- und Entlassungsschutz
 (3) Wird der Ablauf des Arbeitsverhältnisses gemäß Abs. 1 gehemmt, so besteht bei einem Beschäftigungsverbot gemäß den §§ 4 oder 6 Anspruch auf Wochengeld gemäß den Bestimmungen des ASVG.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12099218","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 11","id":"NOR12110932","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
-§ 11. Der Ablauf der Beschäftigungsbewilligung, der Arbeitserlaubnis oder des Befreiungsscheines (§§ 4, 14a und 15 des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975, in der jeweils geltenden Fassung) einer Ausländerin wird im Falle der Schwangerschaft und der Entbindung bis zu dem Zeitpunkt gehemmt, in dem ihr Dienstverhältnis nach den §§ 10 Abs. 1, 3 und 4, 10a Abs. 1, 15 Abs. 4, 15a Abs. 1 Z 4, 15b Abs. 5 und § 15c Abs. 10 und den dafür sonst geltenden gesetzlichen oder vertraglichen Bestimmungen rechtsgültig beendet werden kann.
+§ 11. Der Ablauf der Beschäftigungsbewilligung, der Arbeitserlaubnis oder des Befreiungsscheines (§§ 4, 14a und 15 des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975) einer Ausländerin wird im Falle der Schwangerschaft und der Entbindung bis zu dem Zeitpunkt gehemmt, in dem ihr Dienstverhältnis nach den §§ 10 Abs. 1, 3 und 4, 10a Abs. 1, 15 Abs. 4, 15a Abs. 1 Z 4, 15b Abs. 5 und § 15c Abs. 10 und den dafür sonst geltenden gesetzlichen oder vertraglichen Bestimmungen rechtsgültig beendet werden kann.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12099219","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
@@ -160,21 +211,21 @@ Kündigungs- und Entlassungsschutz
 (4) In den Fällen des Abs.2 Z4 und 5 kann die Entlassung der Dienstnehmerin gegen nachträgliche Einholung der Zustimmung des Gerichts ausgesprochen werden. Weist das Gericht die Klage auf Zustimmung zur Entlassung ab, so ist die Entlassung rechtsunwirksam.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12099220","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 13","id":"NOR12110933","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
-§ 13. Im Verfahren nach § 10 Abs. 3 und 4 ist die Dienstnehmerin Partei.
+§ 13. Im gerichtlichen Verfahren nach den §§ 10 Abs. 3 und 4, 12, 15c Abs. 7 und 22 sowie im Verwaltungsverfahren nach § 4 Abs. 2 Z 9, Abs. 4 und 5, § 4a Abs. 3, § 5 Abs. 4, § 6 Abs. 3, § 7 Abs. 3 und § 9 Abs. 3 ist die Dienstnehmerin Partei.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12099221","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 14","id":"NOR12110934","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
-Weiterzahlung des Arbeitsentgelts
-§ 14. (1) Macht die Anwendung des § 4, des § 5 Abs. 3 bis 5 oder des § 6, soweit § 10a Abs. 3 nicht anderes bestimmt, eine Änderung der Beschäftigung im Betrieb erforderlich, so hat die Dienstnehmerin Anspruch auf das Entgelt, das dem Durchschnittsverdienst gleichkommt, den sie während der letzten 13 Wochen des Dienstverhältnisses vor dieser Änderung bezogen hat. Fallen in diesen Zeitraum Zeiten, während derer die Dienstnehmerin infolge Erkrankung oder Kurzarbeit nicht das volle Entgelt bezogen hat, so verlängert sich der Zeitraum von dreizehn Wochen um diese Zeiten; diese Zeiten bleiben bei der Berechnung des Durchschnittsverdienstes außer Betracht. Die vorstehende Regelung gilt auch, wenn sich durch die Änderung der Beschäftigung der Dienstnehmerin eine Verkürzung der Arbeitszeit ergibt, mit der Maßgabe, daß der Berechnung des Entgelts die Arbeitszeit zugrunde zu legen ist, die für die Dienstnehmerin ohne Änderung der Beschäftigung gelten würde. Bei Saisonarbeit in einer im § 4 Abs. 2 Z 9 bezeichneten Art ist der Durchschnittsverdienst der letzten dreizehn Wochen nur für die Zeit weiterzugewähren, während der solche Arbeiten im Betrieb verrichtet werden; für die übrige Zeit ist das Entgelt weiterzugewähren, das die Dienstnehmerin ohne Vorliegen der Schwangerschaft erhalten hätte.
-(2) Dienstnehmerinnen, die gemäß § 3 Abs. 3 nicht beschäftigt werden dürfen, und Dienstnehmerinnen, für die auf Grund des § 4, des § 5 Abs. 3 bis 5 oder des § 6 keine Beschäftigungsmöglichkeit im Betrieb besteht, haben Anspruch auf ein Entgelt, für dessen Berechnung Abs. 1 sinngemäß anzuwenden ist.
+**Weiterzahlung des Arbeitsentgelts**
+§ 14. (1) Macht die Anwendung des § 2b, des § 4, des § 4a, des § 5 Abs. 3 und 4 oder des § 6, soweit § 10a Abs. 3 nicht anderes bestimmt, eine Änderung der Beschäftigung im Betrieb erforderlich, so hat die Dienstnehmerin Anspruch auf das Entgelt, das dem Durchschnittsverdienst gleichkommt, den sie während der letzten 13 Wochen des Dienstverhältnisses vor dieser Änderung bezogen hat. Fallen in diesen Zeitraum Zeiten, während derer die Dienstnehmerin infolge Erkrankung oder Kurzarbeit nicht das volle Entgelt bezogen hat, so verlängert sich der Zeitraum von dreizehn Wochen um diese Zeiten; diese Zeiten bleiben bei der Berechnung des Durchschnittsverdienstes außer Betracht. Die vorstehende Regelung gilt auch, wenn sich durch die Änderung der Beschäftigung der Dienstnehmerin eine Verkürzung der Arbeitszeit ergibt, mit der Maßgabe, daß der Berechnung des Entgelts die Arbeitszeit zugrunde zu legen ist, die für die Dienstnehmerin ohne Änderung der Beschäftigung gelten würde. Bei Saisonarbeit in einer im § 4 Abs. 2 Z 9 bezeichneten Art ist der Durchschnittsverdienst der letzten dreizehn Wochen nur für die Zeit weiterzugewähren, während der solche Arbeiten im Betrieb verrichtet werden; für die übrige Zeit ist das Entgelt weiterzugewähren, das die Dienstnehmerin ohne Vorliegen der Schwangerschaft erhalten hätte.
+(2) Dienstnehmerinnen, die gemäß § 3 Abs. 3 nicht beschäftigt werden dürfen, und Dienstnehmerinnen, für die auf Grund des § 2b, des § 4, des § 4a, des § 5 Abs. 3 und 4 oder des § 6 keine Beschäftigungsmöglichkeit im Betrieb besteht, haben Anspruch auf ein Entgelt, für dessen Berechnung Abs. 1 sinngemäß anzuwenden ist.
 (3) Der Anspruch nach Abs. 1 und 2 besteht nicht für Zeiten, während derer Wochengeld oder Krankengeld nach dem Allgemeinen Sozialversicherungsgesetz bezogen werden kann; ein Anspruch auf einen Zuschuß des Dienstgebers zum Krankengeld wird hiedurch nicht berührt.
 (4) Die Dienstnehmerin behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, in den Kalenderjahren, in die Zeiten des Bezuges von Wochengeld nach dem Allgemeinen Sozialversicherungsgesetz fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartigen Zeiten fallen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12099222","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 15","id":"NOR12110935","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
 Karenzurlaub
 § 15. (1) Dienstnehmerinnen ist auf ihr Verlangen im Anschluß an die Frist des § 5 Abs. 1 und 2 ein Urlaub gegen Entfall des Arbeitsentgelts (Karenzurlaub) bis zum Ablauf des zweiten Lebensjahres des Kindes zu gewähren. Das gleiche gilt, wenn anschließend an die Frist nach § 5 Abs. 1 und 2 ein Gebührenurlaub verbraucht wurde oder die Dienstnehmerin durch Krankheit oder Unglücksfall an der Dienstleistung verhindert war.
@@ -183,7 +234,7 @@ Karenzurlaub
 (3) Fallen in das jeweilige Dienstjahr Zeiten eines Karenzurlaubes im Sinne des Abs. 1, so gebührt ein Urlaub, soweit dieser noch nicht verbraucht worden ist, in dem Ausmaß, das dem um die Dauer des Karenzurlaubes verkürzten Dienstjahr entspricht. Ergeben sich bei der Berechnung des Urlaubsausmaßes Teile von Werktagen, so sind diese auf ganze Werktage aufzurunden.
 (4) Wird Karenzurlaub nach Abs. 1 gewährt, so erstreckt sich der Kündigungs- und Entlassungsschutz nach den §§ 10 und 12 bis zum Ablauf von vier Wochen nach Beendigung des Karenzurlaubes.
 (5) Nimmt die Dienstnehmerin keinen Karenzurlaub in Anspruch, so ist der Dienstgeber verpflichtet, der Dienstnehmerin auf ihr Verlangen eine Bestätigung darüber auszustellen.
-(6) Die §§ 10, 12 Abs. 1, 13, 16 sowie die Abs. 1 bis 5 sind auf Dienstnehmerinnen, die
+(6) Die §§ 10, 11, 12 Abs. 1, 2 und 4, 13, 16 sowie die Abs. 1 bis 5 sind auf Dienstnehmerinnen, die
 - 1. allein oder mit ihrem Ehegatten ein Kind, welches das zweite Lebensjahr noch nicht vollendet hat, an Kindes Statt angenommen haben (Adoptivmütter);
 - 2. in der Absicht, ein Kind an Kindes Statt anzunehmen, dieses in unentgeltliche Pflege genommen haben, mit dem Kind im selben Haushalt leben und es überwiegend selbst pflegen (Pflegemütter),
 nach Maßgabe der folgenden Bestimmungen sinngemäß anzuwenden, wenn sie einen Karenzurlaub im Sinne des § 15 Abs. 1 in Anspruch nehmen wollen. An Stelle der Bekanntgabe der Schwangerschaft (§ 10 Abs. 2) tritt die Mitteilung von der Annahme an Kindes Statt oder von der behördlichen Verständigung über die Zusage der Übergabe und der Erklärung, ein Kind in Pflege übernehmen zu wollen; in beiden Fällen muß mit der Mitteilung das Verlangen auf Gewährung eines Karenzurlaubes verbunden sein. Anstelle des in § 15 Abs. 1 Satz 1 festgelegten Zeitpunktes ist Adoptivmüttern der Karenzurlaub ab dem Tag der Annahme an Kindes Statt, Pflegemüttern ab dem Tag der Übernahme in Pflege bis zum Ablauf des zweiten Lebensjahres des Kindes zu gewähren.
@@ -216,7 +267,7 @@ Karenzurlaub bei Verhinderung des Vaters
 (6) Im übrigen sind die §§ 11 und 15 Abs. 2, 3 und 6 anzuwenden.
 
 ## § 15c
-<!-- {"label":"§ 15c","id":"NOR12099225","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 15c","id":"NOR12110936","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
 Teilzeitbeschäftigung
 § 15c. (1) Teilzeitbeschäftigung, ihr Beginn, ihre Dauer, ihr Ausmaß und ihre Lage sind zwischen Dienstgeber und Dienstnehmerin zu vereinbaren. In Betrieben, in denen ein für die Dienstnehmerin zuständiger Betriebsrat errichtet ist, ist dieser auf Verlangen der Dienstnehmerin den Verhandlungen beizuziehen.
@@ -239,7 +290,7 @@ in Anspruch nehmen.
 - 2. bei Inanspruchnahme im ersten Lebensjahr des Kindes, bei Teilung der Teilzeitbeschäftigung mit dem Vater und bei gleichzeitiger Inanspruchnahme der Teilzeitbeschäftigung beider Elternteile spätestens vier Wochen nach der Entbindung,
 - 3. bei Annahme an Kindes Statt oder Übernahme in unentgeltliche Pflege (§ 15 Abs. 6) unverzüglich
 bekanntzugeben und dem Dienstgeber nachzuweisen, daß der Vater keinen Karenzurlaub in Anspruch nimmt.
-Lehnt der Dienstgeber die begehrte Teilzeitbeschäftigung innerhalb von zwei Wochen nach der Meldung ab, so hat die Dienstnehmerin bis zum Ende der Schutzfrist, in den Fällen der Z 1 und 3 binnen weiteren zwei Wochen bekanntzugeben, ob sie anstelle der Teilzeitbeschäftigung einen Karenzurlaub während des zweiten Lebensjahres des Kindes in Anspruch nehmen will.
+Lehnt der Dienstgeber die begehrte Teilzeitbeschäftigung innerhalb von zwei Wochen nach der Meldung ab, so hat die Dienstnehmerin bis zum Ende der Schutzfrist, in den Fällen der Z 1 und 3 binnen weiteren zwei Wochen bekanntzugeben, ob sie anstelle der Teilzeitbeschäftigung einen Karenzurlaub in Anspruch nehmen will.
 (7) Kommt keine Einigung zustande, so kann die Dienstnehmerin den Dienstgeber auf Einwilligung in eine Teilzeitbeschäftigung einschließlich deren Beginn, Dauer, Lage und Ausmaß klagen. Das Gericht hat die Klage insoweit abzuweisen, als der Dienstgeber aus sachlichen Gründen die Einwilligung in die begehrte Teilzeitbeschäftigung verweigert hat. In solchen Rechtsstreitigkeiten steht keiner Partei ein Kostenersatzanspruch an die andere zu, ist gegen ein Urteil des Gerichtes erster Instanz eine Berufung nicht zulässig und sind - unabhängig vom Wert des Streitgegenstandes - Beschlüsse des Gerichtes erster Instanz nur aus den Gründen des § 517 ZPO sowie wegen Nichtzulassung einer Klagsänderung anfechtbar.
 (8) Der Dienstgeber ist verpflichtet, seiner Dienstnehmerin auf deren Verlangen eine Bestätigung über Beginn und Dauer der Teilzeitbeschäftigung oder die Nichtinanspruchnahme der Teilzeitbeschäftigung auszustellen. Die Dienstnehmerin hat diese Bestätigung mitzuunterfertigen.
 (9) Fallen in ein Kalenderjahr auch Zeiten einer Teilzeitbeschäftigung, gebühren der Dienstnehmerin sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 EStG 1988 in dem der Vollzeit- und Teilzeitbeschäftigung entsprechenden Ausmaß im Kalenderjahr.
@@ -265,23 +316,29 @@ Auflegen des Gesetzes
 § 17. Jeder Dienstgeber, der Dienstnehmerinnen beschäftigt, hat einen Abdruck dieses Bundesgesetzes im Betrieb an geeigneter, für die Dienstnehmerinnen leicht zugänglicher Stelle aufzulegen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12099229","since":"1979-06-01"} -->
+<!-- {"label":"§ 18","id":"NOR12110937","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
 Abschnitt III
 Sonderbestimmungen für Bedienstete in bestimmten Zweigen des
 öffentlichen Dienstes
-§ 18. Abschnitt II gilt mit den in den §§ 19 bis 23 enthaltenen Abweichungen für Dienstnehmerinnen, die in einem Dienstverhältnis
+§ 18. Abschnitt II gilt mit den in den §§ 18a bis 23 enthaltenen Abweichungen für Dienstnehmerinnen, die in einem Dienstverhältnis
 - 1. zum Bund,
 - 2. zu einem Land, einer Gemeinde oder einem Gemeindeverband, sofern die Dienstnehmerin in einem Betrieb tätig ist,
 - 3. gemäß Art. 14 Abs. 2 B-VG,
 - 4. gemäß Art. 14a Abs. 3 B-VG
 stehen, weiters für Dienstnehmerinnen in einem Dienstverhältnis zu einer Stiftung, einer Anstalt oder einem Fonds, auf das nach dem Vertragsbedienstetengesetz 1948, BGBl. Nr. 86, dessen § 1 Abs. 2 sinngemäß anzuwenden ist. (BGBl. Nr. 342/1978, Art. I Z 9)
 
+## § 18a
+<!-- {"label":"§ 18a","id":"NOR12110938","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+
+§ 18a. (1) § 2a Abs. 5 ist für Dienststellen, die nicht unter den II. Teil des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974, fallen, mit der Maßgabe anzuwenden, daß an die Stelle des Betriebsrates die Personalvertretung tritt.
+(2) § 2b Abs. 1 und Abs. 2 Satz 1 ist für öffentlich-rechtliche Dienstnehmerinnen mit der Maßgabe anzuwenden, daß die Dienstnehmerin an einem ihrer bisherigen dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz zu verwenden ist.
+
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12099230","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 19","id":"NOR12110939","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
 § 19. (1) § 3 Abs. 6 ist mit der Maßgabe anzuwenden, daß die Meldung über die Schwangerschaft einer Dienstnehmerin in Dienststellen des Bundes, auf die das Bundesbediensteten-Schutzgesetz BGBl. Nr. 164/1977, anzuwenden ist, dem Arbeitsinspektorat zu übermitteln ist.
-(2) Das Arbeitsinspektorat hat dem Dienststellenleiter in den Angelegenheiten der §§ 4, 5 Abs. 4 und 9 Abs. 3 Empfehlungen zu erteilen. § 6 des Bundesbediensteten-Schutzgesetzes gilt sinngemäß.
+(2) Das Arbeitsinspektorat hat dem Dienststellenleiter in den Angelegenheiten der §§ 4, 4a, 5 Abs. 4 und 9 Abs. 3 und 4 Empfehlungen zu erteilen. § 6 des Bundesbediensteten-Schutzgesetzes gilt sinngemäß.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12099231","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
@@ -330,12 +387,12 @@ RDG.
 (7) Ansprüche nach § 15c haben nur Eltern, Adoptiv- oder Pflegeeltern, wenn das Kind nach dem 30. Juni 1990 geboren wurde. Für Kinder, die in der Zeit zwischen 30. Juni 1990 und 1. Juli 1991 geboren worden sind, kann der Beamte den Antrag auf Teilzeitbeschäftigung auch nach Ablauf der im § 15c Abs. 6 angeführten Frist stellen. Richter und Richteramtsanwärter können den Antrag auf Teilzeitbeschäftigung für Kinder, die zwischen 30. Juni 1991 und 1. Juli 1992 geboren worden sind, auch nach Ablauf der im § 15c Abs. 6 angeführten Frist stellen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12099235","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 24","id":"NOR12110940","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
 **Abschnitt IV**
 **Sonderbestimmungen für die in privaten Haushalten beschäftigten Dienstnehmerinnen, die in die Hausgemeinschaft aufgenommen sind**
 **Personenkreis**
-§ 24. Abschnitt II gilt mit den in den §§ 25, 27, 29 und 30 enthaltenen Abweichungen für Dienstnehmerinnen, die unter das Hausgehilfen- und Hausangestelltengesetz, BGBl. Nr. 235/1962, fallen, in privaten Haushalten beschäftigt und in die Hausgemeinschaft des Dienstgebers aufgenommen sind.
+§ 24. Abschnitt II gilt mit den in den §§ 25 und 27 enthaltenen Abweichungen für Dienstnehmerinnen, die unter das Hausgehilfen- und Hausangestelltengesetz, BGBl. Nr. 235/1962, fallen, in privaten Haushalten beschäftigt und in die Hausgemeinschaft des Dienstgebers aufgenommen sind.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR12099236","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
@@ -343,34 +400,20 @@ RDG.
 § 25. Die §§ 7 (Verbot der Sonn- und Feiertagsarbeit), 16 (Dienst/Werkswohnung) und 17 (Auflegen des Gesetzes) sind nicht anzuwenden. § 15 (Karenzurlaub) gilt unter der Voraussetzung, daß für die Dauer des Karenzurlaubes die Hausgemeinschaft aufgelöst wird.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12099238","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 27","id":"NOR12110941","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
-Kündigungsschutz
-§ 27. § 10 Abs. 1 und 2 gilt für Hausangestellte und Hausgehilfinnen für die Zeit nach Ablauf des fünften Monats der Schwangerschaft bis zur Entbindung nicht. Während der Dauer des Kündigungsschutzes kann rechtswirksam gekündigt werden, wenn vorher die Zustimmung des Gerichts eingeholt worden ist. Die Zustimmung zur Kündigung ist nur dann zu erteilen, wenn der Dienstgeber wegen Änderung seiner wirtschaftlichen Verhältnisse nicht in der Lage ist, eine Arbeitskraft im Haushalt zu beschäftigen, oder der Grund, der für ihre Beschäftigung maßgebend war, weggefallen ist, oder wenn sich die Dienstnehmerin in der Tagsatzung zur mündlichen Streitverhandlung nach Rechtsbelehrung der Parteien durch den Vorsitzenden über den Kündigungsschutz nach diesem Bundesgesetz mit der Kündigung einverstanden erklärt. Eine entgegen diesen Vorschriften ausgesprochene Kündigung ist rechtsunwirksam.
-
-## § 29
-<!-- {"label":"§ 29","id":"NOR12099240","since":"1993-01-01"} -->
-
-Sonderunterstützung
-§ 29. (1) Hausangestellte und Hausgehilfinnen, deren Dienstverhältnis in der Zeit nach Ablauf des fünften Monats der Schwangerschaft bis zur Entbindung durch Kündigung des Dienstgebers beendet worden ist, haben Anspruch auf eine Sonderunterstützung. Für die Ermittlung der Höhe der Sonderunterstützung sind die Vorschriften des § 162 Abs. 3 und 4 des ASVG sinngemäß anzuwenden. Die Sonderunterstützung gebührt ab dem der Beendigung des Dienstverhältnisses folgenden Tag bis zu dem Zeitpunkt, ab dem Anspruch auf Wochengeld nach den Vorschriften des ASVG besteht. Die Sonderunterstützung gebührt auch, wenn das Dienstverhältnis mit Zustimmung des Gerichts vor dem im § 27 genannten Zeitraum durch den Dienstgeber gekündigt worden ist, durch vorzeitigen Austritt aus einem wichtigen Grund oder durch eine von der Dienstnehmerin nicht verschuldete Entlassung geendet hat, und zwar frühestens ab dem Beginn des sechsten Monats der Schwangerschaft.
-(2) Für Dienstnehmerinnen, die unter § 24 Z 2 fallen, gilt Abs. 1, wenn sie in den letzten fünf Monaten vor dem Zeitpunkt, ab dem frühestens Sonderunterstützung in Anspruch genommen werden kann, in der gesetzlichen Krankenversicherung pflichtversichert waren.
-(3) Die Sonderunterstützung ist monatlich im nachhinein durch die nach dem Wohn- oder Aufenthaltsort zuständige Krankenkasse auszuzahlen. Die für Leistungen aus der gesetzlichen Krankenversicherung geltenden Verfahrensvorschriften sind anzuwenden.
-
-## § 30
-<!-- {"label":"§ 30","id":"NOR12099241","since":"1979-06-01"} -->
-
-§ 30. (1) Dienstnehmerinnen, die gemäß § 29 Sonderunterstützung beziehen, sind während der Dauer dieses Bezuges in der gesetzlichen Krankenversicherung pflichtversichert. Sie haben Anspruch auf alle Leistungen der Krankenversicherung nach Maßgabe der einschlägigen Bestimmungen des Allgemeinen Sozialversicherungsgesetzes, mit Ausnahme des Anspruches auf Kranken-, Familien- und Taggeld. Soweit für die Bemessung von Geldleistungen nach den einschlägigen Bestimmungen des Allgemeinen Sozialversicherungsgesetzes der Arbeitsverdienst heranzuziehen ist, ist für den Zeitraum des Bezuges der Sonderunterstützung so vorzugehen, wie wenn das für den letzten Beitragszeitraum vor Beendigung des Dienstverhältnisses gebührende Arbeitsentgelt auch für die Zeit des Bezuges der Sonderunterstützung gebührt hätte.
-(2) Für die Zeit des Bezuges der Sonderunterstützung sind Beiträge zur gesetzlichen Krankenversicherung nicht zu entrichten.
+**Kündigungsschutz**
+§ 27. Die Zustimmung zur Kündigung ist abweichend von § 10 Abs. 3 nur dann zu erteilen, wenn der Dienstgeber wegen Änderung seiner wirtschaftlichen Verhältnisse nicht in der Lage ist, eine Arbeitskraft im Haushalt zu beschäftigen, oder der Grund, der für ihre Beschäftigung maßgebend war, weggefallen ist, oder wenn sich die Dienstnehmerin in der Tagsatzung zur mündlichen Streitverhandlung nach Rechtsbelehrung der Parteien durch den Vorsitzenden über den Kündigungsschutz nach diesem Bundesgesetz mit der Kündigung einverstanden erklärt. Eine entgegen diesen Vorschriften ausgesprochene Kündigung ist rechtsunwirksam.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12099242","since":"1979-06-01"} -->
+<!-- {"label":"§ 31","id":"NOR12110942","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
 Abschnitt V
 Sonderbestimmungen für Heimarbeiterinnen
 § 31. (1) Abschnitt II gilt für Heimarbeiterinnen mit den in den Abs. 2 und 3 enthaltenen Abweichungen hinsichtlich ihrer Beschäftigung mit Heimarbeit.
 (2) Die §§ 6 bis 8 gelten mit der Maßgabe, daß auf einen Ausgabe- und Abrechnungsnachweis keine größere Arbeitsmenge ausgegeben werden darf, als durch eine vollwertige Arbeitskraft ohne Hilfskräfte bei Einhaltung einer achtstündigen täglichen Arbeitszeit bewältigt werden kann. Die Lieferfristen sind so zu bemessen, daß Aufträge ohne Nachtarbeit, das heißt ohne Arbeit in der Zeit zwischen zwanzig Uhr und sechs Uhr, und ohne Sonn- und Feiertagsarbeit ausgeführt werden können. Ist eine Heimarbeiterin für mehrere Auftraggeber tätig, so darf die gesamte Arbeitsmenge das angeführte Ausmaß nicht überschreiten. Die Heimarbeiterin hat, falls sie für mehrere Auftraggeber tätig ist, dies jedem ihrer Auftraggeber mitzuteilen. Auf Antrag des Auftraggebers, der Mittelsperson oder der Heimarbeiterin hat das Arbeitsinspektorat darüber zu entscheiden, welche Arbeitsmenge ausgegeben werden darf. (BGBl. Nr. 342/1978, Art. I Z 16)
 (3) Die §§ 10 und 12 gelten sinngemäß mit der Maßgabe, daß der Ausschluß von der Ausgabe von Heimarbeit einer Kündigung oder Entlassung gleichzuhalten ist.
-(4) Über den Abs. 3 hinaus dürfen Heimarbeiterinnen während der Schwangerschaft und bis zum Ablauf von vier Monaten nach der Entbindung mit Ausnahme jener Zeiträume, während deren die Ausgabe von Heimarbeit auf Grund der Beschäftigungsverbote nach diesem Bundesgesetz untersagt ist, bei der Ausgabe von Heimarbeit im Vergleich zu den anderen Heimarbeiterinnen des gleichen Auftraggebers nicht benachteiligt werden. § 10 Abs. 6 ist sinngemäß anzuwenden.
+(4) Über den Abs. 3 hinaus dürfen Heimarbeiterinnen während der Schwangerschaft und bis zum Ablauf von vier Monaten nach der Entbindung mit Ausnahme jener Zeiträume, während deren die Ausgabe von Heimarbeit auf Grund der Beschäftigungsverbote nach diesem Bundesgesetz untersagt ist, bei der Ausgabe von Heimarbeit im Vergleich zu den anderen Heimarbeiterinnen des gleichen Auftraggebers nicht benachteiligt werden. § 10 Abs. 7 ist sinngemäß anzuwenden.
 (5) Heimarbeiterinnen, die entgegen Abs. 4 bei der Ausgabe von Heimarbeit benachteiligt worden sind, können auf Leistung des dadurch entgangenen Entgelts klagen. Der Berechnung des entgangenen Entgelts ist das Entgelt zugrunde zu legen, das die Heimarbeiterin in den letzten dreizehn Wochen vor Eintritt der Benachteiligung erzielt hat oder das ihr bei Bestehen eines Heimarbeitsgesamtvertrages oder eines Heimarbeitstarifes gebührt hätte.
 
 ## § 32
@@ -378,41 +421,29 @@ Sonderbestimmungen für Heimarbeiterinnen
 
 § 32. Wer Heimarbeit vergibt, hat in den Ausgabe-, Ablieferungs- oder Auszahlungsräumen einen Abdruck dieses Bundesgesetzes an geeigneter, für die Heimarbeiterin leicht zugänglicher Stelle zur Einsichtnahme aufzulegen.
 
-## § 33
-<!-- {"label":"§ 33","id":"NOR12099244","since":"1992-03-01"} -->
+## § 35
+<!-- {"label":"§ 35","id":"NOR12110943","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
 **Abschnitt VI**
 **Gemeinsame Vorschriften und Schlußbestimmungen**
-**Übertragung, Pfändung und Verpfändung von Leistungen**
-§ 33. Die Exekutionsordnung regelt, inwieweit Leistungen nach § 29 übertragen, verpfändet oder gepfändet werden können.
-
-## § 34
-<!-- {"label":"§ 34","id":"NOR12099245","since":"1979-06-01"} -->
-
-Ersatzleistung des Bundes
-§ 34. Der Bund hat den Krankenkassen den Aufwand an Sonderunterstützung (§ 29) zu ersetzen.
-
-## § 35
-<!-- {"label":"§ 35","id":"NOR12099246","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
-
-Behördenzuständigkeit und Verfahrensvorschriften
-§ 35. (1) Die nach diesem Bundesgesetz den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den Betrieben, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion, BGBl. Nr. 100/1988, unterliegen, vom Verkehrs-Arbeitsinspektorat, in den anderen vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrnehmung des Dienstnehmerschutzes sonst berufenen Behörden wahrzunehmen.
+**Behördenzuständigkeit und Verfahrensvorschriften**
+§ 35. (1) Die nach diesem Bundesgesetz den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den Betrieben, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion, BGBl. Nr. 650/1994, unterliegen, vom Verkehrs-Arbeitsinspektorat, in den anderen vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrnehmung des Dienstnehmerschutzes sonst berufenen Behörden wahrzunehmen.
 (2) Bescheide gemäß § 6 Abs. 3 und § 7 Abs. 3 sind zu befristen. Bescheide gemäß § 6 Abs. 3 und § 7 Abs. 3 sind zu widerrufen oder abzuändern, wenn die Voraussetzungen nicht mehr vorliegen. Über Berufungen gegen Bescheide der Arbeitsinspektion entscheidet der Bundesminister für Arbeit und Soziales, Berufungen gegen Bescheide gemäß § 4 Abs. 2 Z 9, Abs. 4 und 5, § 5 Abs. 4 und § 9 Abs. 3 kommt keine aufschiebende Wirkung zu.
-(3) Zeugnisse gemäß § 3 Abs. 3, Bestätigungen gemäß §§ 15 Abs. 5, 15a Abs. 1 Z 3, 15c Abs. 8 sowie Amtshandlungen gemäß § 3 Abs. 3 und § 31 Abs. 2 letzter Satz sind von den Stempelgebühren und Bundesverwaltungsabgaben befreit.
+(3) Zeugnisse gemäß § 3 Abs. 3, Bestätigungen gemäß den §§ 4a Abs. 1, 15 Abs. 5, 15a Abs. 1 Z 3, 15c Abs. 8 sowie Amtshandlungen gemäß § 3 Abs. 3 und § 31 Abs. 2 letzter Satz sind von Stempelgebühren und Bundesverwaltungsabgaben befreit.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12099247","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
+<!-- {"label":"§ 36","id":"NOR12110944","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
-§ 36. Zuständige Verwaltungsbehörde im Sinne des § 5 Abs. 5 und des § 9 Abs. 4 ist
+§ 36. Zuständige Verwaltungsbehörde im Sinne des § 5 Abs. 4 und § 9 Abs. 3 und 4 ist
 - 1. für die dem Arbeitsinspektionsgesetz 1993 unterliegenden Betriebe und für Privathaushalte die Bezirksverwaltungsbehörde;
 - 2. für Betriebe, die der bergbehördlichen Aufsicht unterstehen, die Berghauptmannschaft und
-- 3. für Betriebe, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion - VAIG 1987, BGBl. Nr. 100/1988, unterliegen, die gemäß § 20 des genannten Bundesgesetzes zuständige Behörde.
+- 3. für Betriebe, die dem Bundesgesetz über die Verkehrs-Arbeitsinspektion unterliegen, die gemäß § 22 des genannten Bundesgesetzes zuständige Behörde.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12099248","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 37","id":"NOR12110945","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
 **Strafbestimmungen**
-§ 37. (1) Dienstgeber oder deren Bevollmächtigte, die dem § 3 Abs. 1, 3, 6 und 7, § 4 Abs. 1 bis 3, 5 und 6, § 5 Abs. 1 bis 3, §§ 6 bis 8, § 9 Abs. 1 und 2, § 17, § 31 Abs. 2, § 32 oder einem Bescheid nach § 4 Abs. 2 Z 9 und Abs. 5, § 5 Abs. 4, § 9 Abs. 3 und 4 zuwiderhandeln, sind, wenn die Tat nicht nach anderen Vorschriften mit strengerer Strafe bedroht ist, von der Bezirksverwaltungsbehörde (Berghauptmannschaft) mit einer Geldstrafe von 1 000 S bis 25 000 S, im Wiederholungsfalle von 3 000 S bis 50 000 S zu bestrafen.
+§ 37. (1) Dienstgeber oder deren Bevollmächtigte, die den § 2a, § 2b, § 3 Abs. 1, 3, 6 und 7, § 4 Abs. 1 bis 3, 5 und 6, § 4a, § 5 Abs. 1 bis 3, §§ 6 bis 8a, § 9 Abs. 1 und 2, § 17, § 31 Abs. 2, § 32 oder einem Bescheid nach § 4 Abs. 2 Z 9 und Abs. 5, § 5 Abs. 4, § 9 Abs. 3 und 4 zuwiderhandeln, sind, wenn die Tat nicht nach anderen Vorschriften mit strengerer Strafe bedroht ist, von der Bezirksverwaltungsbehörde (Berghauptmannschaft) mit einer Geldstrafe von 1 000 S bis 25 000 S, im Wiederholungsfalle von 3 000 S bis 50 000 S zu bestrafen.
 (2) Abs. 1 ist nicht anzuwenden, wenn die Zuwiderhandlung vom Organ einer Gebietskörperschaft begangen worden ist. Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein solches Organ, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtige Organ untersteht (Art. 20 Abs. 1 erster Satz B-VG), zu erstatten, in allen anderen Fällen aber an die Aufsichtsbehörde.
 
 ## § 38
@@ -422,14 +453,25 @@ Behördenzuständigkeit und Verfahrensvorschriften
 § 38. Bestimmungen in Kollektivverträgen, Betriebsvereinbarungen und Arbeitsordnungen, die den Dienstnehmerinnen vor und nach ihrer Entbindung einen weitergehenden Schutz als dieses Bundesgesetz gewähren, werden durch dieses Bundesgesetz nicht berührt. (BGBl. Nr. 342/1978, Art. I Z 19)
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR12099250","since":"1993-01-01","amended_by":"BGBl. Nr. 833/1992"} -->
+<!-- {"label":"§ 38a","id":"NOR12110946","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+
+**Verweisungen**
+§ 38a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 38b
+<!-- {"label":"§ 38b","id":"NOR12110947","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
 **Übergangsbestimmungen**
-§ 38a. (1) Ansprüche, die durch das Bundesgesetz BGBl. Nr. 833/1992 neu geschaffen wurden, haben nur Eltern, Adoptiv- oder Pflegeeltern, wenn das Kind nach dem 31. Dezember 1992 geboren wurde. Die Meldefristen für die Inanspruchnahme von Karenzurlauben oder von zu vereinbarenden Teilzeitbeschäftigungen verlängern sich nach Geburten, die zwischen dem 1. Jänner 1993 und der Kundmachung des Bundesgesetzes BGBl. Nr. 833/1992 erfolgen, um vier Wochen nach der Kundmachung dieses Bundesgesetzes. Ansprüche von Eltern, Adoptiv- oder Pflegeeltern, deren Kind vor dem 1. Jänner 1993 geboren wurde, richten sich nach den gesetzlichen Bestimmungen, die unmittelbar vor ihrer Änderung durch dieses Bundesgesetz gegolten haben.
+§ 38b. (1) Ansprüche, die durch das Bundesgesetz BGBl. Nr. 833/1992 neu geschaffen wurden, haben nur Eltern, Adoptiv- oder Pflegeeltern, wenn das Kind nach dem 31. Dezember 1992 geboren wurde. Die Meldefristen für die Inanspruchnahme von Karenzurlauben oder von zu vereinbarenden Teilzeitbeschäftigungen verlängern sich nach Geburten, die zwischen dem 1. Jänner 1993 und der Kundmachung des Bundesgesetzes BGBl. Nr. 833/1992 erfolgen, um vier Wochen nach der Kundmachung dieses Bundesgesetzes. Ansprüche von Eltern, Adoptiv- oder Pflegeeltern, deren Kind vor dem 1. Jänner 1993 geboren wurde, richten sich nach den gesetzlichen Bestimmungen, die unmittelbar vor ihrer Änderung durch dieses Bundesgesetz gegolten haben.
 (2) Bestehende Regelungen in Normen der kollektiven Rechtsgestaltung oder in Einzelvereinbarungen über die Anrechnung von Zeiten eines Karenzurlaubes für Ansprüche, die sich nach der Dauer der Dienstzeit richten, werden auf den Anspruch nach § 15 Abs. 2 letzter Satz angerechnet.
 
+## § 38c
+<!-- {"label":"§ 38c","id":"NOR12110948","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
+
+§ 38c. In Arbeitsstätten, die vor Inkrafttreten dieses Bundesgesetzes errichtet wurden und die über keine Ruhemöglichkeiten im Sinne des § 8a verfügen, sind solche Ruhemöglichkeiten bis spätestens 1. Jänner 1996 herzustellen.
+
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12099251","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
+<!-- {"label":"§ 39","id":"NOR12110949","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
 **Inkrafttreten und Vollziehung**
 § 39. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
@@ -444,10 +486,14 @@ Behördenzuständigkeit und Verfahrensvorschriften
 (2) Für Dienstverhältnisse der Lehrer für öffentliche Pflichtschulen (Art. 14 Abs. 2 B-VG) sowie der Lehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen und der Erzieher für öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler der öffentlichen land- und forstwirtschaftlichen Berufs- und Fachschulen bestimmt sind (Art. 14a Abs. 3 B-VG), obliegt die Vollziehung dieses Bundesgesetzes, soweit nicht die Erlassung von Durchführungsverordnungen dem Bund vorbehalten ist, den Ländern.
 (3) Verordnungen auf Grund dieses Bundesgesetzes sind für die Dienstverhältnisse der Lehrer für öffentliche Pflichtschulen (Art. 14 Abs. 2 B-VG) vom Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundeskanzler, für die Dienstverhältnisse der Lehrer für öffentliche land- und forstwirtschaftliche Berufs- und Fachschulen und der Erzieher für öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler der öffentlichen land- und forstwirtschaftlichen Berufs- und Fachschulen bestimmt sind (Art. 14a Abs. 3 B-VG), vom Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundeskanzler zu erlassen; soweit finanzielle Angelegenheiten betroffen sind, ist im Einvernehmen mit dem Bundesminister für Finanzen vorzugehen.
 (4) Mit der Wahrnehmung der dem Bund gemäß Art. 14 Abs. 8 B-VG zustehenden Rechte ist der Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundeskanzler betraut. Mit der Wahrnehmung der dem Bund gemäß Art. 14a Abs. 6 B-VG zustehenden Rechte ist für die im Art. 14a Abs. 3 lit. b B-VG genannten Personen der Bundesminister für Land- und Forstwirtschaft betraut.
-(5) Soweit § 35 Abs. 4 eine Befreiung von den Stempelgebühren vorsieht, ist der Bundesminister für Finanzen und soweit diese Bestimmung eine Befreiung von den Bundesverwaltungsabgaben vorsieht, der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen mit der Vollziehung betraut.
+(5) Soweit § 35 Abs. 3 eine Befreiung von den Stempelgebühren vorsieht, ist der Bundesminister für Finanzen und soweit diese Bestimmung eine Befreiung von den Bundesverwaltungsabgaben vorsieht, der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen mit der Vollziehung betraut.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12099252","since":"1993-07-01","amended_by":"BGBl. Nr. 257/1993"} -->
+<!-- {"label":"§ 40","id":"NOR12110950","since":"1995-07-01","amended_by":"BGBl. Nr. 434/1995"} -->
 
 § 40. (1) Die §§ 3 Abs. 4, 6 und 7, 4 Abs. 2 Z 2, 4, 9 und 10, 4 Abs. 5 und 6, 5 Abs. 1 und 5, 8, 10 Abs. 4 und 6, 10a, 11, 12, 14 Abs. 1 und 4, 15 Abs. 2, 15c Abs. 2 bis 6, 15d Abs. 1, 19, 21, 22, 23 Abs. 2, 24, 25, 27, 29 Abs. 1, 35, 36, 37 Abs. 1, 39 Abs. 1 Z 4 lit. c und 38a sowie der Entfall der §§ 26 und 28, in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) § 36 und die Bezeichnung des früheren § 39 Abs. 6 als § 40 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
+(3) Die §§ 1 Abs. 2 Z 1, § 3 Abs. 7 und 8, § 4 Abs. 1, Abs. 2 Z 3, 10 und 11 und Abs. 5 Z 2, § 4a, § 8a, § 9 Abs. 3 und 4, § 11, § 13, § 14 Abs. 1 und 2, § 15 Abs. 6 erster Halbsatz, § 15c Abs. 6 Satz 2, § 18, § 18a, § 19 Abs. 2, § 24, § 27, § 31 Abs. 4, § 35 Abs. 3, § 36, § 37 Abs. 1, § 38a, § 38b, § 38c und § 39 Abs. 5 in der Fassung des Bundesgesetzes, BGBl. Nr. 434/1995, treten mit 1. Juli 1995 in Kraft.
+(4) Die §§ 2a und 2b treten für Arbeitsstätten, in denen regelmäßig mehr als 250 Dienstnehmer beschäftigt werden, mit 1. Juli 1995, im übrigen mit 1. Jänner 1997 in Kraft. § 102 Abs. 2 ASchG ist anzuwenden.
+(5) Abweichend von Abs. 4 treten die §§ 2a und 2b für Dienststellen des Bundes, die dem Bundesbediensteten-Schutzgesetz unterliegen, in Kraft, sobald Regelungen über die Ermittlung und Beurteilung von Gefahren im Bundesbediensteten-Schutzgesetz in Kraft treten.
+(6) Mit Ablauf des 30. Juni 1995 treten die §§ 5 Abs. 5, 29, 30, 33 und 34 außer Kraft.
