@@ -182,7 +182,7 @@ Als Laufzeit des Sommersemesters ist die Zeit vom 1. Jänner bis zum 30. Juni, a
 (10) Wird ein Beamter in eine der im Abs. 2 Z 6 angeführten Verwendungsgruppen oder in die Verwendungsgruppe W 1 überstellt, so ist sein Vorrückungsstichtag mit Wirkung vom Tag der Überstellung insoweit zu verbessern, als sich aus der Anwendung des Abs. 2 Z 6 bis 8 eine Verbesserung für seine neue Verwendungsgruppe ergibt. Soweit sie in Betracht kommen, sind hiebei die Abs. 4, 5, 7 und 8 anzuwenden.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR12105533","since":"1991-01-01","amended_by":"BGBl. Nr. 277/1991"} -->
+<!-- {"label":"§ 12a","id":"NOR12105709","since":"1991-10-01","amended_by":"BGBl. Nr. 466/1991"} -->
 
 Überstellung
 § 12a. (1) Überstellung ist die Ernennung zum Beamten einer anderen Besoldungs- oder Verwendungsgruppe.
@@ -212,7 +212,19 @@ Besoldungs- oder Verwendungsgruppen, ist seine besoldungsrechtliche Stellung mit
 (6) Wird ein Beamter in eine niedrigere Verwendungsgruppe überstellt, so gebührt ihm die besoldungsrechtliche Stellung, die sich auf Grund der Vorrückung oder Zeitvorrückung ergeben hätte, wenn er die in der bisherigen Besoldungs- oder Verwendungsgruppe anrechenbare Gesamtdienstzeit als Beamter der niedrigeren Verwendungsgruppe zurückgelegt hätte.
 (7) Ist ein Beamter in eine höhere Besoldungs- oder Verwendungsgruppe überstellt worden und wird er nachher in eine niedrigere Verwendungsgruppe überstellt, so ist er so zu behandeln, als ob er bis zur Überstellung in die niedrigere Verwendungsgruppe in der Verwendungsgruppe geblieben wäre, aus der er in die höhere Besoldungs- oder Verwendungsgruppe überstellt worden ist.
 (8) Bei Überstellungen nach den Abs. 3, 4, 6 und 7 und bei einer Änderung der besoldungsrechtlichen Stellung nach Abs. 5 ist die in der höchsten Gehaltsstufe einer Besoldungs- oder Verwendungsgruppe oder einer Dienstklasse, aus der eine Zeitvorrückung nicht mehr vorgesehen ist, verbrachte Zeit bis zum Ausmaß von vier Jahren für die Vorrückung und den Anfall der Dienstalterszulage zu berücksichtigen. Die §§ 8 und 10 sind sinngemäß anzuwenden.
-(9) Ist der jeweilige Gehalt in der neuen Verwendungsgruppe niedriger als der Gehalt, der dem Beamten jeweils in seiner bisherigen Verwendungsgruppe zukommen würde, so gebührt dem Beamten eine für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage auf diesen Gehalt. Ist jedoch der Gehalt, den der Beamte bei einer Überstellung in eine andere Besoldungsgruppe oder in eine niedrigere Verwendungsgruppe erhält, niedriger als der bisherige Gehalt, so gebührt dem Beamten abweichend vom ersten Satz eine nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehende, für die Bemessung des Ruhegenusses anrechenbare Ergänzungszulage auf den bisherigen Gehalt. Für die Bemessung des Ruhegenusses anrechenbare Zulagen - ausgenommen die Verwendungszulage und die Dienstzulage nach § 82c - sind bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen. Für die Bemessung des Ruhegenusses anrechenbare Zulagen - ausgenommen die Verwendungszulage und die Dienstzulagen nach §§ 44 und 82c dieses Bundesgesetzes sowie nach §§ 68 und 68a des Richterdienstgesetzes - sind bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen.
+
+## § 12b
+<!-- {"label":"§ 12b","id":"NOR12105710","since":"1991-10-01","amended_by":"BGBl. Nr. 466/1991"} -->
+
+Ergänzungszulage aus Anlaß einer Überstellung
+§ 12b. (1) Ist nach einer Überstellung das jeweilige Gehalt in der neuen Verwendungsgruppe niedriger als das Gehalt, das dem Beamten jeweils in seiner bisherigen Verwendungsgruppe zukommen würde, so gebührt dem Beamten eine ruhegenußfähige Ergänzungszulage auf dieses Gehalt.
+(2) Abweichend vom Abs. 1 ist diese Ergänzungszulage nach Maßgabe des Erreichens eines höheren Gehaltes einzuziehen, wenn der Beamte
+- 1. in eine andere Besoldungsgruppe oder
+- 2. in eine niedrigere Verwendungsgruppe überstellt wird.
+(3) Bei der Ermittlung der Ergänzungszulage sind ruhegenußfähige Zulagen dem Gehalt zuzurechnen. Nicht zuzurechnen sind jedoch
+- 1. die Verwendungszulage,
+- 2. die Dienstzulagen nach den §§ 44, 49a und 82c und
+- 3. die Dienstzulagen nach den §§ 68 und 68a des Richterdienstgesetzes.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12105534","since":"1991-07-01","amended_by":"BGBl. Nr. 277/1991"} -->
@@ -1671,7 +1683,7 @@ Dienstzulagen
 § 67. Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2, die mit der Schulaufsicht für ein ganzes Bundesland betraut sind, ohne einem Landesschulinspektor unterstellt zu sein, gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage, deren Höhe vom Bundesministerium für Unterricht im Einvernehmen mit dem Bundeskanzleramt und dem Bundesministerium für Finanzen nach Maßgabe ihres Aufgabenkreises festgesetzt wird. Diese Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Beamten und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), der dem Beamten gebühren würde, wenn er zum Beamten der Verwendungsgruppe S 1 ernannt worden wäre, nicht übersteigen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12099091","since":"1979-07-01","amended_by":"BGBl. Nr. 561/1979"} -->
+<!-- {"label":"§ 68","id":"NOR12105717","since":"1991-10-01"} -->
 
 Überstellung
 § 68. (1) Wird ein Beamter aus der Verwendungsgruppe S 2 in die Verwendungsgruppe S 1 überstellt, so gebühren ihm die Gehaltsstufe und allfällige Dienstalterszulage, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner Gehaltsstufe als Beamter der bisherigen Verwendungsgruppe notwendig ist, in dem fünf Jahre übersteigenden Ausmaß als Beamter der Verwendungsgruppe S 1 zurückgelegt hätte. An die Stelle des Zeitraumes von fünf Jahren tritt ein solcher von sieben Jahren, wenn der Beamte keine abgeschlossene Hochschulbildung im Sinne der Ernennungserfordernisse für die Verwendungsgruppe L 1 aufweist.
@@ -1697,7 +1709,7 @@ gruppe gemäß I dungs- I Dienstrechtsgesetz 1979 I Jahre
 2 I S 1 I in den übrigen Fällen I 20
 3 I I I 18
 (3) Erreicht bei einer Überstellung gemäß Abs. 2 die Zeit, die für die Vorrückung oder Zeitvorrückung notwendig ist, den in der Tabelle im Abs. 2 für den betreffenden Überstellungsfall vorgesehenen Zeitraum nicht, so verlängert sich der Zeitraum für die Vorrückung in die Gehaltsstufe 2 um das Ausmaß des fehlenden Zeitraumes.
-(4) § 12a Abs. 5 bis 9 ist sinngemäß anzuwenden.
+(4) § 12a Abs. 5 bis 8 und § 12b sind anzuwenden.
 
 ## § 71
 <!-- {"label":"§ 71","id":"NOR12096054","since":"1970-09-01","amended_by":"BGBl. Nr. 245/1970"} -->
@@ -2024,7 +2036,7 @@ Sterbekostenbeitrag
 (2) Sind anspruchsberechtigte gesetzliche Erben nicht vorhanden, so kann der Sterbekostenbeitrag ganz oder zum Teile den Personen gewährt werden, die erwiesenermaßen die Begräbniskosten aus eigenen Mitteln bestritten oder den Verstorbenen in seiner letzten Krankheit vor dem Tode gepflegt haben.
 
 ## § 82a
-<!-- {"label":"§ 82a","id":"NOR12105483","since":"1991-01-01","amended_by":"BGBl. Nr. 22/1991"} -->
+<!-- {"label":"§ 82a","id":"NOR12105723","since":"1991-10-01","amended_by":"BGBl. Nr. 466/1991"} -->
 
 ABSCHNITT IX
 Beamte der Post- und Telegraphenverwaltung
@@ -2086,7 +2098,7 @@ stufe Schilling
 - 1. den Leitern einer Gruppe der Generaldirektion für die Post- und Telegraphenverwaltung und dem Leiter der Post- und Telegraphendirektion für Wien, Niederösterreich und Burgenland ein Gehalt im Ausmaß von 84 032 S und
 - 2. den Leitern der übrigen Post- und Telegraphendirektionen ein Gehalt im Ausmaß von 79 796 S.
 (6) Für die im Abs. 5 Z 1 oder 2 angeführten Beamten gelten durch das Gehalt alle Mehrleistungen in zeitlicher und mengenmäßiger Hinsicht als abgegolten. Für diese Beamten gelten 20 vH des Gehaltes als Abgeltung für zeitliche Mehrleistungen. Die §§ 82 b bis 82 d sind auf diese Beamten nicht anzuwenden.
-(7) Wird ein im Abs. 5 Z 1 oder 2 angeführter Beamter auf eine andere Planstelle ernannt oder übergeleitet, so kommt für ihn eine allfällige Ergänzungszulage nach § 12 a Abs. 9 nicht in Betracht.''
+(7) Wird ein im Abs. 5 Z 1 oder 2 angeführter Beamter auf eine andere Planstelle ernannt oder übergeleitet, so kommt für ihn eine allfällige Ergänzungszulage nach § 12b nicht in Betracht.''
 
 ## § 82b
 <!-- {"label":"§ 82b","id":"NOR12100318","since":"1984-01-01","amended_by":"BGBl. Nr. 656/1983"} -->
@@ -2583,10 +2595,11 @@ Diese weiteren Gehaltsstufen sind bei der Beurteilung des Anspruches auf eine Di
 § 94. (Anm.: Gegenstandslos)
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR12104087","since":"1990-01-01","amended_by":"BGBl. Nr. 344/1989"} -->
+<!-- {"label":"§ 95","id":"NOR12105726","since":"1991-10-01"} -->
 
+Artikel II
 Beamte der Post- und Telegraphenverwaltung
-§ 95. Wird ein Beamter gemäß § 240a BDG 1979 in die Besoldungsgruppe der Beamten der Post- und Telegraphenverwaltung übergeleitet, so gebührt ihm die besoldungsrechtliche Stellung, die sich aus der sinngemäßen Anwendung des § 82e ergibt. § 12a Abs. 9 letzter Satz ist mit der Maßgabe anzuwenden, daß auch eine allfällige Verwendungszulage und eine allfällige Dienstzulage nach § 82c bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
+§ 95. Wird ein Beamter gemäß § 240a BDG 1979 in die Besoldungsgruppe der Beamten der Post- und Telegraphenverwaltung übergeleitet, so gebührt ihm die besoldungsrechtliche Stellung, die sich aus der sinngemäßen Anwendung des § 82e ergibt. § 12b Abs. 3 letzter Satz ist mit der Maßgabe anzuwenden, daß auch eine allfällige Verwendungszulage und eine allfällige Dienstzulage nach § 82c bei der Ermittlung der Ergänzungszulage dem Gehalt zuzurechnen sind.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR12104088","since":"1990-01-01","amended_by":"BGBl. Nr. 344/1989"} -->
