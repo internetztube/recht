@@ -562,8 +562,7 @@ Die nach diesem Gesetz an Eigentümer von Grundstücken oder Baulichkeiten erlas
 - 3. die Beschlußfassung über Art und Umfang der öffentlichen Abfallbehandlungsanlagen (einschließlich der Abfuhr von Abfällen) unter Bedachtnahme auf den Landes-Abfallwirtschaftsplan (§ 7),
 - 4. die Beschlußfassung über die Genehmigung des Voranschlages und der Jahresrechnung (Rechnungsabschluß)
 - 5. die Beschlußfassung über die Tarifverordnung (§ 64),
-- 6. die Beschlußfassung über den Dienstposten- bzw. Personalplan
-und
+- 6. die Beschlußfassung über den Dienstposte- bzw. Personalplan und
 - 7. die Errichtung von und der Beitritt zu wirtschaftlichen Unternehmungen.
 (2) Beschlüsse der Verbandsversammlung gemäß Abs. 1 Z 2 bis 7 bedürfen der Genehmigung der Landesregierung. Diese Genehmigung darf nur versagt werden, wenn durch die Beschlußfassung Rechtsvorschriften verletzt, die Aufrechterhaltung oder Wiederherstellung des Haushaltsgleichgewichtes verhindert oder die ordnungsgemäße Erfüllung der dem Verband übertragenen Aufgaben oder seiner privatrechtlichen Verpflichtungen gefährdet würden, oder wenn die beabsichtigte Maßnahme für den Verband mit einem finanziellen Nachteil oder Risiko verbunden ist.
 
@@ -572,11 +571,11 @@ und
 
 **§ 46**
 **Verbandsvorstand**
-(1) Der Verbandsvorstand besteht aus dem Verbandsobmann, dem Verbandsobmannstellvertreter, ihrer Vertreter und weiteren 10 Mitgliedern.
+(1) Der Verbandsvorstand besteht aus dem Verbandsobmann, dem Verbandsobmannstellvertreter und weiteren zwölf Mitgliedern.
 (2) Die Mitglieder des Verbandsvorstandes hat die Verbandsversammlung in ihrer konstituierenden Sitzung aus ihrer Mitte nach Maßgabe der Abs. 3 bis 5 zu wählen.
-(3) Der Verbandsobmann wird von der stärksten, der Verbandsobmannstellvertreter von der zweitstärksten Parteifraktion der Verbandsversammlung mit einfacher Stimmenmehrheit gewählt. In gleicher Weise ist für jeden ein Vertreter zu wählen.
-(4) Die übrigen Mitglieder des Verbandsvorstandes werden unter Einrechnung des Verbandsobmannes, des Verbandsobmannstellvertreters und ihrer Vertreter von den anspruchsberechtigten Parteifraktionen unter sinngemäßer Anwendung des § 70 der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, mit einfacher Stimmenmehrheit gewählt.
-(5) Wahlvorschläge gemäß Abs. 3 und 4 bedürfen der schriftlichen Unterstützung von mindestens einem Viertel der anwesenden Mitglieder der betreffenden Parteifraktion. Bei Vornahme der Wahl müssen mindestens zwei Drittel der Zahl der Mitglieder der betreffenden Parteifraktion anwesend sein.
+(3) Der Verbandsobmann und der Verbandsobmannstellvertreter werden von der Verbandsversammlung auf Grund von Wahlvorschlägen mit einfacher Mehrheit gewählt. Das Vorschlagsrecht für den Verbandsobmann steht der stärksten, für den Verbandsobmannstellvertreter der zweitstärksten Parteifraktion zu.
+(4) Die übrigen Mitglieder des Verbandsvorstandes werden unter Einrechnung des Verbandsobmannes und des Verbandsobmannstellvertreters von den anspruchsberechtigten Parteifraktionen unter sinngemäßer Anwendung des § 70 der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, mit einfacher Stimmenmehrheit gewählt.
+(5) Wahlvorschläge gemäß Abs. 3 und 4 bedürfen der schriftlichen Unterstützung von mindestens einem Viertel der anwesenden Mitglieder der betreffenden Parteifraktion. Bei Vornahme der Wahl gemäß Abs. 3 müssen mindestens zwei Drittel der Zahl der Mitglieder der Verbandsversammlung anwesend sein; bei Vornahme der Wahl gemäß Abs. 4 müssen mindestens zwei Drittel der Zahl der Mitglieder der betreffenden Parteifraktion anwesend sein.
 (6) Erlischt das Amt als Mitglied der Verbandsversammlung, erlischt auch das Amt als Mitglied des Verbandsvorstandes.
 
 ## § 47
@@ -603,15 +602,15 @@ Der Verbandsvorstand ist in den Angelegenheiten des Verbandes das verwaltende un
 (1) Unbeschadet des § 59 Abs. 2 vertritt der Verbandsobmann den Verband nach außen und führt den Vorsitz in der Verbandsversammlung und im Verbandsvorstand. Im Verhinderungsfall wird er durch den Verbandsobmannstellvertreter vertreten.
 (2) Im übrigen leiten und beaufsichtigen der Verbandsobmann und der Verbandsobmannstellvertreter gemeinsam und einvernehmlich die gesamte Verwaltung des Verbandes. Sie sind Vorgesetzte der Bediensteten des Verbandes; diese sind an die gemeinsamen Weisungen des Verbandsobmannes und Verbandsobmannstellvertreters gebunden.
 (3) Dem Verbandsobmann unterliegt ferner im Einvernehmen mit dem Verbandsobmannstellvertreter die Besorgung behördlicher Aufgaben in erster Instanz. Erledigungen und Ausfertigungen werden, sofern die Fertigung nicht einvernehmlich Bediensteten übertragen wird, vom Verbandsobmann und Verbandsobmannstellvertreter gezeichnet. Urkunden, durch welche zivilrechtliche Verbindlichkeiten gegen Dritte begründet werden, sind von ihnen und zwei weiteren Mitgliedern des Verbandsvorstandes zu unterfertigen.
-(4) Der Verbandsobmann und der Verbandsobmannstellvertreter werden im Verhinderungsfall in den Angelegenheiten der Abs. 2 und 3 durch ihre Vertreter (§ 46 Abs. 3 letzter Satz) vertreten.
 
 ## § 50
 <!-- {"label":"§ 50","id":"LBG40001623","since":"2000-07-01","amended_by":"LGBl. Nr. 43/2001"} -->
 
 **§ 50**
 **Vertrauen zur Amtsführung**
-(1) Der Verbandsobmann, der Verbandsobmannstellvertreter, ihre Vertreter und die übrigen Vorstandsmitglieder bedürfen zur Amtsführung in Angelegenheiten des Verbandes des Vertrauens derjenigen Parteifraktion der Verbandsversammlung, die sie gewählt hat.
-(2) Wird einem von ihnen auf Grund eines schriftlichen Antrages, der von mindestens einem Viertel der Zahl der anwesenden Mitglieder der Parteifraktion unterstützt sein muß, in geheimer Abstimmung mit einfacher Mehrheit das Mißtrauen ausgesprochen, erlischt das Amt. Bei Vornahme dieser Abstimmung müssen mindestens zwei Drittel der Zahl der Mitglieder der betreffenden Parteifraktion anwesend sein. Nach Ausspruch des Mißtrauens gegenüber dem Verbandsobmann oder Verbandsobmannstellvertreter hat der jeweilige Vertreter sogleich die Geschäfte zu übernehmen. Binnen vier Wochen sind die erforderlichen Maßnahmen für die restliche Dauer der Funktionsperiode gemäß § 45 Abs. 1 Z 1 in die Wege zu leiten. Die Mitgliedschaft zur Verbandsversammlung wird durch den Ausspruch des Mißtrauens nicht berührt.
+(1) Der Verbandsobmann und der Verbandsobmannstellvertreter bedürfen zur Amtsführung in Angelegenheiten des Verbandes des Vertrauens der Verbandsversammlung. Die weiteren Vorstandsmitglieder bedürfen zur Amtsführung in Angelegenheiten des Verbandes des Vertrauens derjenigen Parteifraktion der Verbandsversammlung, die sie gewählt hat.
+(2) Wird dem Verbandsobmann oder dem Verbandsobmannstellvertreter auf Grund eines schriftlichen Antrages, der von mindestens einem Viertel der Zahl der anwesenden Mitglieder der Verbandsversammlung unterstützt sein muss, in geheimer Abstimmung mit einfacher Mehrheit das Misstrauen ausgesprochen, erlischt das Amt. Bei Vornahme dieser Abstimmung müssen mindestens zwei Drittel der Mitglieder der Verbandsversammlung anwesend sein. Nach Ausspruch des Misstrauens gegenüber dem Verbandsobmann oder Verbandsobmannstellvertreter sind unverzüglich die erforderlichen Maßnahmen für die restliche Dauer der Funktionsperiode gemäß § 45 Abs. 1 Z 1 in die Wege zu leiten. Die Mitgliedschaft zur Verbandsversammlung wird durch den Ausspruch des Misstrauens nicht berührt.
+(3) Wird einem weiteren Vorstandsmitglied auf Grund eines schriftlichen Antrages, der von mindestens einem Viertel der Zahl der anwesenden Mitglieder der Parteifraktion unterstützt sein muss, in geheimer Abstimmung mit einfacher Mehrheit das Misstrauen ausgesprochen, erlischt das Amt. Bei Vornahme dieser Abstimmung müssen mindestens zwei Drittel der Zahl der Mitglieder der betreffenden Parteifraktion anwesend sein. Nach Ausspruch des Misstrauens gegenüber dem Vorstandsmitglied sind unverzüglich die erforderlichen Maßnahmen für die restliche Dauer der Funktionsperiode gemäß § 45 Abs. 1 Z 1 in die Wege zu leiten. Die Mitgliedschaft zur Verbandsversammlung wird durch den Ausspruch des Misstrauens nicht berührt.
 
 ## § 51
 <!-- {"label":"§ 51","id":"LBG12004990","since":"1994-01-01"} -->
@@ -827,3 +826,9 @@ Die Gemeinden haben dem Verband für die Feststellung der Beitragspflicht nach d
 - 1. (Verfassungsbestimmung) Müllgesetz 1989, LGBl. Nr. 15,
 - 2. Müllgebührengesetz, LGBl. Nr. 4/1975.
 (3) Der Landes-Abfallwirtschaftsplan (§ 7) ist längstens innerhalb von zwei Jahren ab Inkrafttreten dieses Gesetzes zu erstellen und zu veröffentlichen.
+
+## Art. 2
+<!-- {"label":"Art. 2","id":"LBG40007497","since":"2000-07-01","amended_by":"LGBl. Nr. 43/2001"} -->
+
+**Artikel II (Verfassungsbestimmung)**
+Dieses Gesetz tritt rückwirkend am 1.7.2000 in Kraft.
