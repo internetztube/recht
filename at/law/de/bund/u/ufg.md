@@ -13,13 +13,13 @@ language_status: "official"
 # Umweltförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12139540","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 1","id":"NOR40007794","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **1. Abschnitt:**
 **FÖRDERUNGSZIELE**
 § 1. Ziele der Förderung nach diesem Bundesgesetz sind
 - 1. Schutz der Umwelt durch geordnete Abwasserentsorgung einschließlich der betrieblichen Abwässer und Gewährleistung einer ausreichenden Wasserversorgung (Siedlungswasserwirtschaft);
-- 2. Schutz der Umwelt durch Vermeidung oder Verringerung der Belastungen in Form von Luftverunreinigungen, klimarelevanten Schadstoffen, insbesondere Kohlendioxid aus fossilen Brennstoffen, Lärm (ausgenommen Verkehrslärm) und Abfällen (Umweltförderung im Inland);
+- 2. Schutz der Umwelt durch Vermeidung oder Verringerung der Belastungen in Form von Luftverunreinigungen, klimarelevanten Schadstoffen (insbesondere Kohlendioxid aus fossilen Brennstoffen und andere zur Umsetzung gemeinschafts- und staatsvertragsrechtlicher Reduktionsziele relevante Gase), Lärm (ausgenommen Verkehrslärm) und Abfällen;
 - 3. Schutz der Umwelt durch materielle und immaterielle Leistungen bei anlagenbezogenen Maßnahmen in der Tschechischen Republik, der Slowakischen Republik, der Republik Slowenien und der Republik Ungarn, die umweltentlastende Auswirkungen auf Österreich haben (Umweltförderung im Ausland);
 - 4. Schutz der Umwelt durch Sicherung und Sanierung von Altlasten (Altlastensanierung).
 
@@ -51,13 +51,17 @@ language_status: "official"
 § 5. Zur Durchführung von Maßnahmen nach diesem Bundesgesetz können entweder Annuitäten- und Zinsenzuschüsse oder Investitionszuschüsse, für laufende Altlastensanierungs- oder -sicherungsmaßnahmen gemäß § 30 Z 1 und 3 auch sonstige Zuschüsse, gewährt werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12141887","since":"1998-06-19","amended_by":"BGBl. I Nr. 79/1998"} -->
+<!-- {"label":"§ 6","id":"NOR40007795","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Mittelaufbringung**
 § 6. (1) Die Mittel für Förderungen nach diesem Bundesgesetz werden aufgebracht
 - 1. für Zwecke der Siedlungswasserwirtschaft (§ 16 ff) durch Vorwegabzüge und Kostenbeiträge nach Maßgabe des jeweiligen Finanzausgleichsgesetzes;
 - 2. für Zwecke der Umweltförderung im Inland und der Umweltförderung im Ausland (§ 23 ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Förderungsmittel;
 - 3. für Zwecke der Altlastensanierung (§ 29 ff) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989 in der jeweils geltenden Fassung).
+(1a) Die Mittel für die Abwicklung der Förderung werden aufgebracht:
+- 1. für Zwecke der Siedlungswirtschaft (§§ 16 ff) im Jahr 2000 aus dem Reinvermögen des Umwelt- und Wasserwirtschaftsfonds (§ 37 Abs. 5a);
+- 2. für Zwecke der Umweltförderung im Inland und Umweltförderung im Ausland (§§ 23 ff) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mittel;
+- 3. für Zwecke der Altlastensanierung (§§ 29 ff) durch Altlastenbeiträge (§ 12 des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989, in der jeweils geltenden Fassung).
 (2) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1993 bis 2000 jeweils Förderungen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) höchstens in dem Ausmaß zusagen, das insgesamt dem Barwert von jährlich 3 900 Millionen Schilling entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können im jeweiligen Vorjahr als Vorgriff auf das Folgejahr an Förderungen zugesagt werden.
 (2a) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1993 bis 2000 zusätzlich zu den Förderungen nach Abs. 2 im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff.) zusätzliche Förderungen höchstens in einem Ausmaß zusagen, das insgesamt dem Barwert von 2 300 Millionen Schilling entspricht.
 (2b) Der Bundesminister für Umwelt, Jugend und Familie darf in den Jahren 1996 bis 2000 zusätzlich zu den Förderungen nach Abs. 2 und 2a im Rahmen von Sondertranchen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen höchstens in einem Ausmaß zusagen, das insgesamt dem Barwert von 3 000 Millionen Schilling entspricht.
@@ -262,11 +266,11 @@ II. Abschnitt:
 § 22. Die gemäß § 7 Z 1 (Siedlungswasserwirtschaft) eingerichtete Kommission besteht aus 13 Mitgliedern. Elf der Mitglieder werden vom Bundesminister für Umwelt, Jugend und Familie nach dem Stärkeverhältnis der im Nationalrat vertretenen politischen Parteien und nach deren Anhörung bestellt. Auf jede im Hauptausschuß des Nationalrates vertretene politische Partei entfällt zumindest ein Mitglied; für die Ermittlung, wieviele der übrigen Mitglieder auf die im Nationalrat vertretene politische Partei entfallen, sind die Bestimmungen der Nationalrats-Wahlordnung 1992, BGBl. Nr. 471/1992 in der jeweils geltenden Fassung, über die Berechnung der Mandate im dritten Ermittlungsverfahren sinngemäß anzuwenden. Je ein weiterer Vertreter sind auf Vorschlag des Städtebundes und des Gemeindebundes zu bestellen.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR12136492","since":"1993-04-01"} -->
+<!-- {"label":"§ 22a","id":"NOR40007796","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Gemeinsamer Arbeitskreis des Bundes und der Länder**
 § 22a. (1) Der Bundesminister für Umwelt, Jugend und Familie wird ermächtigt, einen gemeinsamen Arbeitskreis des Bundes und der Länder für die Förderungsangelegenheiten der Siedlungswasserwirtschaft einzurichten. Dieser Arbeitskreis hat Vorschläge für die Organisation der Förderungsabwicklung zu behandeln und insbesondere bei der Erarbeitung von Richtlinien (§ 13) mitzuwirken.
-(2) Diesem Arbeitskreis werden zwei Vertreter des Bundesministeriums für Umwelt, Jugend und Familie und je ein Vertreter der gemäß § 11 Abs. 1 mit der Förderungsabwicklung betrauten Abwicklungsstelle, des Bundesministeriums für Finanzen, des Bundesministeriums für Land- und Forstwirtschaft, des Bundesministeriums für wirtschaftliche Angelegenheiten, eines jeden Bundeslandes sowie des österreichischen Städtebundes und des Österreichischen Gemeindebundes anzugehören haben.
+(2) Diesem Arbeitskreis werden zwei Vertreter des Bundesministeriums für Umwelt, Jugend und Familie und je ein Vertreter der gemäß § 11 Abs. 1 mit der Förderungsabwicklung betrauten Abwicklungsstelle, des Bundesministeriums für Finanzen, des Bundesministeriums für wirtschaftliche Angelegenheiten, eines jeden Bundeslandes sowie des österreichischen Städtebundes und des Österreichischen Gemeindebundes anzugehören haben.
 (3) Den Vorsitz dieses Arbeitskreises hat ein Vertreter des Bundesministeriums für Umwelt, Jugend und Familie zu führen.
 (4) Bei der Besorgung seiner Aufgaben hat sich der Arbeitskreis der Verbindungsstelle der Bundesländer zu bedienen.
 
@@ -283,15 +287,15 @@ III. Abschnitt:
 (2) Ziel der Umweltförderung im Ausland ist, die von der Tschechischen Republik, der Slowakischen Republik, der Republik Slowenien oder der Republik Ungarn ausgehenden und Österreichs Umwelt beeinflußenden Emissionen wesentlich zu vermindern oder hintanzuhalten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12139545","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 24","id":"NOR40007797","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Förderungsgegenstand**
 § 24. Es können gefördert werden
-- 1. Herstellungsmaßnahmen zur Vermeidung oder Verringerung der Umweltbelastungen durch
-  - a) klimarelevante Schadstoffe, insbesondere durch Kohlendioxid aus fossilen Brennstoffen;
-  - b) Luftverunreinigungen, soweit Anlagen verbessert oder ersetzt werden;
-  - c) Lärm, soweit Anlagen verbessert oder ersetzt werden.
-- 2. Herstellungsmaßnahmen zur Verringerung von Umweltbelastungen durch Behandlung oder Lagerung von gefährlichen Abfällen;
+- 1. Herstellungsmaßnahmen sowie betriebliche Mobilitäts- und Verkehrsmaßnahmen zur Vermeidung oder Verringerung der Umweltbelastungen durch klimarelevante Schadstoffe, insbesondere durch Kohlendioxid aus fossilen Brennstoffen und andere zur Umsetzung gemeinschafts- und staatsvertragsrechtlicher Reduktionsziele relevante Gase;
+- 2. unbeschadet Z 1 Herstellungsmaßnahmen
+  - a) zur Vermeidung oder Verringerung der Umweltbelastungen durch Luftverunreinigungen, soweit Anlagen verbessert oder ersetzt werden;
+  - b) zur Vermeidung oder Verringerung der Umweltbelastungen durch Lärm, soweit Anlagen verbessert oder ersetzt werden;
+  - c) zur Verringerung der Umweltbelastungen durch Behandlung oder Lagerung von gefährlichen Abfällen;
 - 3. Herstellungsmaßnahmen bei Anlagen, die durch den Einsatz fortschrittlichster Technologien (Stand der Wissenschaft) besonders geeignet erscheinen, die Umweltbelastungen in Form von Luftverunreinigungen, Lärm, ausgenommen Verkehrslärm, oder Abfällen zu verringern (Pilotanlagen);
 - 4. Ablösen, Entschädigungen und Abgeltungen für Beschränkungen bestehender Nutzungen, die unmittelbar oder als Vorsorgemaßnahmen im Zusammenhang mit den in Z 1 bis 3 angeführten Maßnahmen stehen. Diese Aufwendungen zählen zu den Kosten für Maßnahmen gemäß Z 1 bis 3;
 - 5. Sofortmaßnahmen, die dringend erforderlich sind, um durch Luftverunreinigungen oder gefährliche Abfälle verursachte Gefahren für das Leben oder die Gesundheit von Menschen abzuwehren, soweit diese Maßnahmen nicht zeitgerecht dem diese Gefahren Verursachenden aufgetragen oder von diesem unter anderem aus wirtschaftlichen Gründen nicht zeitgerecht durchgeführt werden können;
@@ -324,8 +328,13 @@ III. Abschnitt:
 **Förderungsausmaß**
 § 27. Die Höhe der Förderung kann nach dem Wirkungs- und Innovationsgrad der Anlage festgelegt werden und darf in den Fällen gemäß § 24 Z 1 bis Z 6 50 vH der förderbaren Kosten, im Falle der Z 7 die förderbaren Kosten nicht übersteigen. Bei Pilotanlagen können Förderungen bis zur Höhe der förderbaren Kosten gewährt werden.
 
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR40007798","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
+
+§ 27a. Forschungsvorhaben, die den Zwecken der Umweltförderung im Inland und Umweltförderung im Ausland dienen, können ganz oder teilweise aus den Mitteln nach § 6 Abs. 1 Z 2 finanziert werden. Hierbei sind §§ 10 bis 13 Forschungsorganisationsgesetz, BGBl. Nr. 341/1981, in der jeweils geltenden Fassung anzuwenden.
+
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12139548","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 28","id":"NOR40007799","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Kommission**
 § 28. Die gemäß § 7 Z 2 (Umweltförderung im Inland und Umweltförderung im Ausland) eingerichtete Kommission besteht aus
@@ -333,8 +342,8 @@ III. Abschnitt:
 - 2. zwei Vertretern des Bundesministeriums für wirtschaftliche Angelegenheiten;
 - 3. je einem Vertreter
   - a) des Bundesministeriums für Finanzen;
-  - b) des Bundesministeriums für Land- und Forstwirtschaft;
-  - c) des Bundesministeriums für öffentliche Wirtschaft und Verkehr;
+  - b) (Anm.: aufgehoben durch BGBl. I Nr. 26/2000);
+  - c) des Bundesministeriums für Verkehr, Innovation und Technologie;
   - d) des Bundesministeriums für Wissenschaft und Forschung;
   - e) des Bundeskanzleramtes;
 - 4. je einem Vertreter
@@ -401,16 +410,16 @@ einer Liegenschaft, auf der sich eine Altlast befindet;
 § 33a. Forschungsvorhaben, die den Zwecken der Altlastensanierung oder -sicherung dienen, können ganz oder teilweise aus den Mitteln nach § 6 Abs. 1 Z 3 finanziert werden. Hierbei sind §§ 10 bis 13 FOG anzuwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12139550","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 34","id":"NOR40007800","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 **Kommission**
 § 34. (1) Die gemäß § 7 Z 3 (Altlastensanierung) eingerichtete Kommission besteht aus
-- 1. je einem Mitglied
-  - a) des Bundesministeriums für Umwelt, Jugend und Familie;
+- 1. je einem Vertreter
+  - a) des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft;
   - b) des Bundesministeriums für Finanzen;
-  - c) des Bundesministeriums für Land- und Forstwirtschaft;
+(Anm.: lit. c aufgehoben durch BGBl. I Nr. 26/2000);
   - d) des Bundesministeriums für wirtschaftliche Angelegenheiten;
-  - e) des Bundesministeriums für öffentliche Wirtschaft und Verkehr;
+  - e) des Bundesministeriums für Verkehr, Innovation und Technologie;
   - f) des Bundeskanzleramtes;
 - 2. je einem Vertreter
   - a) der Bundeskammer der gewerblichen Wirtschaft;
@@ -425,14 +434,14 @@ einer Liegenschaft, auf der sich eine Altlast befindet;
 (2) Die Kommission berät den Bundesminister für Umwelt, Jugend und Familie auch in Angelegenheiten der Erstellung der Prioritätenklassifizierung sowie der Errichtung, Erweiterung oder Verbesserung von Abfallbehandlungsanlagen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12139554","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 35","id":"NOR40007801","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
-V. Abschnitt:
+**V. Abschnitt:**
 **VOLLZIEHUNG**
 § 35. Mit der Vollziehung dieses Bundesgesetzes sind
 - 1. der Bundesminister für Umwelt, Jugend und Familie im Einvernehmen
   - a) hinsichtlich § 11 Abs. 1 und der Richtlinien nach § 13 Abs. 2 mit dem Bundesminister für Finanzen;
-  - b) hinsichtlich der Richtlinien nach § 13 Abs. 2 betreffend Siedlungswasserwirtschaft mit dem Bundesminister für wirtschaftliche Angelegenheiten und dem Bundesminister für Land- und Forstwirtschaft;
+  - b) hinsichtlich der Richtlinien nach § 13 Abs. 2 betreffend Siedlungswasserwirtschaft mit dem Bundesminister für wirtschaftliche Angelegenheiten;
   - c) hinsichtlich der Richtlinien nach § 13 Abs. 2 betreffend Umweltförderung im Inland und Umweltförderung im Ausland mit dem Bundesminister für wirtschaftliche Angelegenheiten und
   - d) hinsichtlich der Richtlinien nach § 13 Abs. 3 und 4 mit dem Bundesminister für wirtschaftliche Angelegenheiten;
 - 2. der Bundesminister für Finanzen hinsichtlich § 15;
@@ -447,7 +456,7 @@ VI. Abschnitt:
 § 36. Sofern zur Abwicklung der Aufgaben nach diesem Bundesgesetz Personen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes dem Personalstand des Bundesministers für Umwelt, Jugend und Familie - Zentralleitung (Umwelt- und Wasserwirtschaftsfonds) angehörten, in einer gemäß § 11 betrauten Abwicklungsstelle tätig werden sollen, kann der Bundesminister für Umwelt, Jugend und Familie auf Wunsch der betroffenen Personen diese für die Dauer von maximal drei Jahren karenzieren.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR12141888","since":"1998-06-19","amended_by":"BGBl. I Nr. 79/1998"} -->
+<!-- {"label":"§ 37","id":"NOR40007804","since":"2000-06-01","amended_by":"BGBl. I Nr. 26/2000"} -->
 
 VII. Abschnitt:
 **Übergangsbestimmungen**
@@ -459,11 +468,11 @@ VII. Abschnitt:
 - b) Ansuchen nach § 18 Abs. 1 bis 4 und Art. 11 WBFG erledigen, sofern sie bis 31. Dezember 1992 eingebracht wurden. In diesen Fällen dürfen die Förderungswerber bei wirtschaftlicher Betrachtungsweise nicht besser gestellt werden, als sie bei einer Neuantragstellung nach § 19 dieses Bundesgesetzes zum seinerzeitigen Zeitpunkt der Antragstellung nach § 18 WBFG gestellt gewesen wären;
 - c) Stundungen gewähren, Laufzeiten verlängern, Sicherheiten freigeben und Verzugszinsen nachlassen.
 (5) Die nach § 6 Abs. 1 Z 1 aufgebrachten Mittel sind dem Fonds zur Erfüllung seiner Aufgaben gemäß Abs. 1 und 4 insoweit zur Verfügung zu stellen, als seine eigenen Mittel nicht ausreichen. Soweit der Fonds seine Mittel nicht mehr für die Aufgaben gemäß Abs. 1 und 4 benötigt, sind sie an den Bund zu überweisen und den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen.
-(5a) Der Fonds hat dem Bund aus seinem Reinvermögen jeweils Mittel in jenem Ausmaß zur Verfügung zu stellen, die erforderlich sind, um die Sondertranchen Siedlungswasserwirtschaft (§ 6 Abs. 2a und 2b) mit einem Barwert von 5 300 Millionen Schilling einschließlich der für die Abgeltung der Abwicklungsstelle gemäß § 11 Abs. 1 für die Abwicklung der Sondertranchen entstehenden Kosten zu bedecken.
+(5a) Der Fonds hat dem Bund aus seinem Reinvermögen jeweils Mittel in jenem Ausmaß zur Verfügung zu stellen, das erforderlich ist, um die Sondertranchen Siedlungswasserwirtschaft (§ 6 Abs. 2a und 2b) mit einem Barwert von 5 300 Millionen Schilling einschließlich der für die Abgeltung der Abwicklungsstelle gemäß § 11 Abs. 1 für die Abwicklung der Siedlungswasserwirtschaft (§ 6 Abs. 2) im Jahr 2000 sowie für die Abwicklung der Sondertranchen (§ 6 Abs. 2a und 2b) entstehenden Kosten zu bedecken.
 (5b) Der Fonds ist ermächtigt, vorbereitende wirtschaftliche Analysen für Maßnahmen anzustellen, welche Auswirkungen auf den Finanzstatus zur Folge haben.
 (5c) Nach Abschluß der vorbereitenden wirtschaftlichen Analysen ist der Fonds im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, aushaftende Darlehensforderungen gemäß WBFG zu verkaufen. Durch den Verkauf bleibt die Befreiung von den Rechtsgebühren gemäß § 8 Abs. 2 UWFG unberührt.
 (5d) Soweit die Forderungen gemäß Abs. 5c nicht verkauft werden, kann der Fonds Darlehensschuldnern aushaftender Forderungen, soweit diese die noch nicht fällige Darlehensschuld durch Leistung eines einmaligen Tilgungsbetrages vorzeitig zurückzahlen, einen Nachlaß gewähren. Dabei ist der Barwert nach finanzmathematischen Methoden zu berechnen. Der Fonds hat die Vorgangsweise hinsichtlich der Tilgungen im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Das Ansuchen auf vorzeitige Rückzahlung ist bei der Geschäftsführung des Fonds einzubringen.
-(5e) Die Erlöse aus der Darlehensverwertung gemäß Abs. 5c und 5d sind im Fonds zu belassen.
+(5e) Die Erlöse aus der Darlehensverwertung gemäß Abs. 5c und 5d sind im Fonds zu belassen, sofern die Erlöse nicht zur unmittelbaren Abdeckung von fälligen Verbindlichkeiten des Fonds gegenüber dem Bund erforderlich sind. In den Jahren 2000 bis 2003 dürfen dazu vom Fonds dem Bund nicht mehr als das Kapital sowie die in der Zwischenzeit aufgelaufenen rückgestellten Zinsen bezahlt werden.
 (6) Der Personal- und Sachaufwand des Fonds im Abwicklungszeitraum ist, sofern seine Einnahmen nicht ausreichen, vom Bund zu ersetzen. Bezüglich dieser Mittel ist die Bestimmung gemäß § 3 Abs. 1 UWFG in bezug auf § 2 Abs. 1 Z 6 und 7 UWFG nicht anzuwenden.
 (7) Alle Rechte und Pflichten des Fonds, die auf Grund des Umweltfondsgesetzes, BGBl. Nr. 567/1983 in der Fassung BGBl. Nr. 325/1990, des § 12a WBFG und der §§ 10 bis 12 des Umwelt- und Wasserwirtschaftsfondsgesetzes, BGBl. Nr. 79/1987 in der Fassung BGBl. Nr. 237/1991 (UWFG), entstanden sind, gehen mit Inkrafttreten dieses Bundesgesetzes auf den Bund über. Die Wahrnehmung dieser Aufgaben ist in dem Vertrag gemäß § 11 entsprechend zu regeln.
 (7a) Die vom Fonds rückgestellten Mittel für zugesagte Zuschüsse für den Zweck der betrieblichen Umweltförderung sind dem Bund zu überweisen.
