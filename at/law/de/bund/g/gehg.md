@@ -238,7 +238,7 @@ Ergänzungszulage aus Anlaß einer Überstellung
 (4) Ist jedoch in der neuen Verwendungsgruppe die Summe aus Gehalt und ruhegenußfähigen Zulagen unter Einschluß der Ergänzungszulage nach Abs. 3 und der im Abs. 3 Z 1 bis 4 genannten Zulagen höher als der sich aus den Abs. 1 und 2 ergebende Vergleichsbezug unter Einschluß allfälliger im Abs. 3 Z 1 bis 4 genannten Zulagen, so vermindert sich die Ergänzungszulage um den Differenzbetrag zwischen diesen beiden Vergleichsbezügen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12114549","since":"1998-07-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 13","id":"NOR12114550","since":"1998-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Kürzung und Entfall der Bezüge
 § 13. (1) Ist der Beamte suspendiert und sein Monatsbezug aus diesem Anlaß gekürzt worden, so wird die Kürzung endgültig, wenn
@@ -543,7 +543,7 @@ entstanden sind, deren Ursache zwingend in der früheren Auslandsverwendung lieg
 (13) Die Abs. 1 bis 10 und 12 sind auch auf den Beamten anzuwenden, der seinen Dienstort in einem österreichischen Zollausschlußgebiet hat.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12114558","since":"1998-01-01","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 22","id":"NOR12114559","since":"1998-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Pensionsbeitrag
 § 22. (1) Der Beamte hat, soweit gesetzlich nicht anderes bestimmt ist, für jeden Kalendermonat seiner ruhegenußfähigen Bundesdienstzeit im voraus einen monatlichen Pensionsbeitrag zu entrichten.
@@ -1731,7 +1731,7 @@ L 2a 2 L 1
 Die Dienstzulage nach Abs. 1 ist für den Ruhegenuß auch dann anrechenbar, wenn der Lehrer ununterbrochen durch mindestens zehn Jahre in einer den Anspruch auf diese Dienstzulage begründenden Verwendung gestanden ist und der Anspruch erst in den letzten zwei Jahren vor seiner Versetzung oder seinem Übertritt in den Ruhestand weggefallen ist.
 
 ## § 59b
-<!-- {"label":"§ 59b","id":"NOR12114577","since":"1998-08-15","amended_by":"BGBl. I Nr. 123/1998"} -->
+<!-- {"label":"§ 59b","id":"NOR12114578","since":"1998-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 § 59b. (1) An Hauptschulen, an Sonderschulen, die nach dem Lehrplan einer Hauptschule geführt werden, und in Polytechnischen Schulen gebührt den Lehrern für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrer in den Unterrichtsgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache
@@ -1913,40 +1913,37 @@ L 3 2 962 3 106 3 386 3 692 4 000
 (12) Von der Erzieherzulage und dem der Erzieherzulage entsprechenden Teil der Sonderzahlung ist der Pensionsbeitrag zu entrichten.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR12113100","since":"1997-07-25","amended_by":"BGBl. I Nr. 82/1997"} -->
+<!-- {"label":"§ 61","id":"NOR12114582","since":"1998-09-01","amended_by":"BGBl. I Nr. 123/1998"} -->
 
 Vergütung für Mehrdienstleistung
-§ 61. (1) Wird durch
-- 1. dauernde Unterrichtserteilung,
+§ 61. (1) Überschreitet der Lehrer durch
+- 1. Unterrichtserteilung,
 - 2. Einrechnung von Nebenleistungen nach § 9 BLVG,
-- 3. Einrechnung von Erziehertätigkeiten und Aufsichtsführung nach § 10 BLVG sowie
-- 4. Einrechnung von Tätigkeiten in ganztägigen Schulformen nach § 12
-BLVG
-das Ausmaß der Lehrverpflichtung überschritten, so gebührt hiefür dem Lehrer an Stelle der in den §§ 16 bis 18 angeführten Nebengebühren eine besondere Vergütung.
-(2) Bei Lehrern, auf die das BLVG oder § 194 des BDG 1979 anzuwenden ist, sind der Bemessung der Vergütung die Werteinheiten zugrunde zu legen, um die das Ausmaß der Lehrverpflichtung überschritten wird.
-(3) Bei Lehrern, auf die Abs. 2 nicht anzuwenden ist, sind für die Bemessung der Vergütung Mehrleistungswochenstunden nach dem für sie geltenden Höchstausmaß der Lehrverpflichtung mit den Werteinheiten zu berücksichtigen, die sich aus der Teilung der Zahl 21 durch die um 1 erhöhte Wochenstundenzahl des Höchstausmaßes der betreffenden Lehrverpflichtung ergeben.
-(4) Die Vergütung beträgt für jede volle Werteinheit im Monat 6,43 vH des Gehaltes des Lehrers; für die Berechnung dieser Vergütung sind Ergänzungszulagen, Teuerungszulagen, die Dienstalterszulage und die Dienstzulage nach § 58 Abs. 4 bis 8, § 59 Abs. 3 bis 12, § 59a Abs. 1 bis 5a, § 60 und § 115 dem Gehalt zuzurechnen.
-(5) Die Vergütung nach Abs. 1 gebührt auch den Lehrern, die zur Vertretung eines vorübergehend an der Erfüllung seiner lehramtlichen Pflichten oder seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden, wenn der Grund oder die Gründe der Verhinderung länger als einen Kalendertag besteht oder bestehen. Die Vergütung gebührt in diesem Fall ab dem ersten Tag der Vertretung und beträgt für jede Unterrichtsstunde einer zwanzigstündigen Lehrverpflichtung 1,7 vH des Gehaltes des Lehrers und der diesem Gehalt gemäß Abs. 4 zuzurechnenden Zulagen. Vertretungen durch einen Lehrer, auf den Abs. 2 nicht anzuwenden ist, sind dabei je Unterrichtsstunde mit jener Zahl von Unterrichtsstunden einer zwanzigstündigen Lehrverpflichtung anzusetzen, die sich aus der Teilung der Zahl 21 durch die um eins erhöhte Wochenstundenzahl des Höchstausmaßes der betreffenden Lehrverpflichtung ergibt.
-(6) Abs. 5 gilt für Lehrer, die an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden und die zur Vertretung eines vorübergehend an der Erfüllung seiner Erziehertätigkeit gehinderten Lehrers herangezogen werden, mit der Maßgabe, daß an die Stelle der mehr als eintägigen Dauer des Grundes oder der Gründe der Verhinderung das Erfordernis mindestens einer vollen Vertretung durch den vertretenden Lehrer während der Dauer dieser Verhinderung tritt. Eine volle Vertretung liegt dann vor, wenn der Lehrer die Vertretung zumindest vom Ende des Vormittagsunterrichtes bis zum Beginn des Nachtdienstes übernimmt.
-(7) Wird ein Lehrer im Betreuungsteil an ganztägigen Schulformen (ausgenommen in der gegenstandsbezogenen Lernzeit) zur Vertretung eines vorübergehend an der Erfüllung seiner Betreuungstätigkeit gehinderten Lehrers herangezogen, so gilt hiefür Abs. 5 mit der Maßgabe, daß an die Stelle der mehr als eintägigen Dauer des Grundes oder der Gründe der Verhinderung das Erfordernis von mindestens einer vollen Vertretung durch den vertretenden Lehrer während der Dauer dieser Verhinderung tritt. Eine volle Vertretung liegt dann vor, wenn der Lehrer die Vertretung für einen ganzen Nachmittag (ausgenommen die gegenstandsbezogene Lernzeit), mindestens jedoch im Ausmaß von drei Betreuungsstunden, übernimmt.
-(8) Abs. 7 ist auf Lehrer nicht anzuwenden, denen auf Grund gesetzlicher Bestimmungen solche Vertretungen nur mit Zustimmung des betreffenden Lehrers übertragen werden können.
-(9) Die Vergütung für dauernde Mehrdienstleistungen nach Abs. 1 ist für die Zeit einer nach Abs. 5, 6 oder 7 zu vergütenden Vertretung einzustellen. Dies gilt nicht, soweit die Verhinderung in der von der Dienstbehörde genehmigten Teilnahme an
-- 1. Schulungsveranstaltungen für Personalvertreter oder
-- 2. gewerkschaftlichen Schulungsveranstaltungen
-begründet ist.
-(10) Die Vergütung für dauernde Mehrdienstleistungen nach Abs. 1 ist weiters einzustellen, wenn die Unterrichtserteilung oder die Tätigkeit gemäß Abs. 1 Z 3 oder 4 an anderen Tagen als
-- 1. den im § 2 Abs. 4 des Schulzeitgesetzes 1985, BGBl. Nr. 77, als schulfrei genannten Tagen oder
-- 2. den zur Verwirklichung der Fünftagewoche schulfrei erklärten Samstagen (nicht jedoch an anderen schulfrei erklärten Tagen) oder
-- 3. an einem nach der Diensteinteilung für den Lehrer regelmäßig unterrichtsfreien Wochentag
-unterbleibt und der Grund oder die Gründe für das Unterbleiben länger als einen Kalendertag besteht oder bestehen. Die Vergütung ist in diesem Fall ab dem ersten Tag einzustellen, an dem die Unterrichtserteilung oder die Tätigkeit gemäß Abs. 1 Z 3 oder 4 unterblieben ist.
-(11) Für die Anwendung des Abs. 10 sind die Tage, an denen eine Unterrichtserteilung oder eine Tätigkeit gemäß Abs. 1 Z 3 oder 4 unterblieben ist, zusammenzuzählen. Die im Abs. 10 Z 1 bis 3 angeführten Tage sind dabei nicht mitzuzählen. Eine solche Zusammenzählung wird durch einen dazwischenliegenden Tag (durch dazwischenliegende Tage) nur dann unterbrochen, wenn der Lehrer mindestens an einem dieser dazwischenliegenden Tage
-- 1. tatsächlich Unterricht erteilt oder eine Tätigkeit gemäß Abs. 1 Z 3 oder 4 ausübt oder
-- 2. mit Genehmigung der Dienstbehörde an Schulungsveranstaltungen nach Abs. 9 Z 1 oder 2 teilnimmt.
-(12) Die Vergütung nach Abs. 1 gebührt auch Lehrern, die an Internatsschulen oder Schülerheimen des Bundes oder an gleichartigen Anstalten verwendet werden und die vorübergehend - aber nicht zu Vertretungszwecken - zu Mehrdienstleistungen herangezogen werden. Auf das Ausmaß der Vergütung ist Abs. 5 zweiter Satz anzuwenden.
-(13) Die Abs. 1 bis 12 sind auf Zeiten, mit denen ein Lehrer, dessen Lehrverpflichtung nach den §§ 50a oder 50b BDG 1979 oder nach § 8 BLVG herabgesetzt worden ist oder der eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt, lediglich das Ausmaß der herabgesetzten - und nicht einer vollen - Lehrverpflichtung überschreitet, mit der Abweichung anzuwenden, daß
-- 1. an die Stelle der im Abs. 4 angeführten Vergütung von 6,43 vH eine Vergütung von 5 vH und
-- 2. an die Stelle der im Abs. 5 angeführten Vergütung von 1,7 vH eine Vergütung von 1,15 vH
-tritt.
+- 3. Einrechnung von Erziehertätigkeiten und Aufsichtsführung nach § 10 BLVG und
+- 4. Einrechnung von Tätigkeiten in ganztägigen Schulformen nach § 12 BLVG
+tatsächlich das Ausmaß der wöchentlichen Lehrverpflichtung, so gebührt ihm hiefür an Stelle der in den §§ 16 bis 18 angeführten Nebengebühren eine besondere Vergütung.
+(2) Die Vergütung beträgt für jede Unterrichtsstunde einer zwanzigstündigen Lehrverpflichtung, mit der das Ausmaß der wöchentlichen Lehrverpflichtung in der betreffenden Kalenderwoche (Montag bis Sonntag) tatsächlich überschritten wird, 1,73% des Gehaltes des Lehrers. Für die Berechnung dieser Vergütung sind die Ergänzungszulagen, Teuerungszulagen, Dienstalterszulagen und die Dienstzulagen nach § 58 Abs. 4 bis 8, § 59 Abs. 3 bis 12, § 59a Abs. 1 bis 5a, § 60 und § 115 dem Gehalt zuzurechnen. Fällt die betreffende Kalenderwoche in zwei Kalendermonate und stehen für diese Monate das Gehalt oder gemäß Satz 2 zuzurechnende Zulagen in unterschiedlicher Höhe zu, sind die unterschiedlichen Bemessungsgrundlagen in dem Ausmaß anteilig heranzuziehen, der den Anteilen der auf die beiden Monate entfallenden Teile der Kalenderwoche entspricht.
+(3) Bei Lehrern, für die weder das BLVG noch § 194 des BDG 1979 gilt, ist jede nach Abs. 2 abzugeltende Unterrichtsstunde mit jener Zahl von Unterrichtsstunden einer zwanzigstündigen Lehrverpflichtung anzusetzen, die sich aus der Teilung der Zahl 21 durch die um eins erhöhte Wochenstundenzahl des Höchstausmaßes der betreffenden Lehrverpflichtung ergibt.
+(4) Bei der Anwendung der Abs. 1 bis 3 sind Unterrichtsstunden, die vom Lehrer auf Grund der bestehenden Lehrfächerverteilung zu halten gewesen wären, wie tatsächlich gehaltene Unterrichtsstunden zu behandeln,
+- 1. wenn sie auf einen Feiertag im Sinne des Feiertagsruhegesetzes, BGBl. Nr. 153/1957, oder auf den Allerseelentag oder auf den Festtag des Landespatrons fallen oder
+- 2. wenn sie wegen der Teilnahme des Lehrers an
+  - a) einer eintägigen Schulveranstaltung oder an einer eintägigen schulbezogenen Veranstaltung oder
+  - b) an einer Dienststellenversammlung im Sinne des § 5 des Bundes-Personalvertretungsgesetzes (PVG), BGBl. Nr. 133/1967, entfallen oder
+- 3. wenn sie wegen eines Dienstauftrages entfallen, dessen Erfüllung
+  - a) weder zu den lehramtlichen Pflichten zählt noch der Fort- oder Weiterbildung oder einer sonstigen Ausbildung dient, und
+  - b) nicht zu einem anderen Zeitpunkt möglich ist oder
+- 4. wenn sie wegen einer von der Dienstbehörde genehmigten Teilnahme des Lehrers an
+  - a) Schulungsveranstaltungen für Personalvertreter oder
+  - b) gewerkschaftlichen Schulungsveranstaltungen
+mit den im § 25 Abs. 6 des Bundes-Personalvertretungsgesetzes (PVG), BGBl. Nr. 133/1967, angeführten Inhalten entfallen.
+(5) Bei der Anwendung der Abs. 1 bis 3 sind ferner Zeiten
+- 1. der Aufsichtsführung während der Klausurprüfung im Rahmen einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung und Abschlußprüfung sowie
+- 2. der Vorbereitung von Prüfungskandidaten auf die mündliche Prüfung im Rahmen einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung und Abschlußprüfung nach der Klausurprüfung
+insgesamt bis zum Ausmaß der vor der Klausurprüfung stundenplanmäßig vorgesehenen einschlägigen Unterrichtsstunden wie tatsächlich gehaltene Unterrichtsstunden zu behandeln.
+(6) Eine vom Lehrer auf Grund der Anordnung einer Supplierung tatsächlich erbrachte Unterrichtserteilung, die über das Ausmaß der gemäß der bestehenden Lehrfächerverteilung zu haltenden Unterrichtsstunden hinausgeht, ist auch dann gemäß Abs. 2 zu berücksichtigen, wenn in der betreffenden Woche die wöchentliche Lehrverpflichtung infolge Erkrankung oder Pflegefreistellung nicht erfüllt wird und soweit dadurch die wöchentliche Lehrverpflichtung im Falle der Abhaltung der wegen der Erkrankung oder Pflegefreistellung entfallenen Unterrichtsstunden überschritten worden wäre.
+(7) Auf einen Lehrer, dessen Lehrverpflichtung nach den §§ 50a oder 50b BDG 1979 oder nach § 8 BLVG herabgesetzt worden ist oder der eine Teilzeitbeschäftigung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt, sind die Abs. 1 bis 6 mit folgenden Abweichungen anzuwenden:
+1. Die herabgesetzte Lehrverpflichtung des Lehrers gilt als wöchentliche Lehrverpflichtung im Sinne des Abs. 1. 2. Für Zeiten, mit denen der Lehrer lediglich das Ausmaß der
+herabgesetzten - und nicht einer vollen - Lehrverpflichtung überschreitet, tritt an die Stelle der im Abs. 2 angeführten Vergütung von 1,73% eine Vergütung von 1,15%.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12101773","since":"1985-02-01","amended_by":"BGBl. Nr. 268/1985"} -->
@@ -2075,7 +2072,7 @@ Dienstzulagen
 § 67. Beamten des Schulaufsichtsdienstes der Verwendungsgruppe S 2, die mit der Schulaufsicht für ein ganzes Bundesland betraut sind, ohne einem Landesschulinspektor unterstellt zu sein, gebührt eine für die Bemessung des Ruhegenusses anrechenbare Dienstzulage, deren Höhe vom Bundesministerium für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen nach Maßgabe ihres Aufgabenkreises festgesetzt wird. Diese Dienstzulage darf den Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Beamten und dem Gehalt (einschließlich einer allfälligen Dienstalterszulage), der dem Beamten gebühren würde, wenn er zum Beamten der Verwendungsgruppe S 1 ernannt worden wäre, nicht übersteigen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12105717","since":"1991-10-01"} -->
+<!-- {"label":"§ 68","id":"NOR40212343","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
 
 Überstellung
 § 68. (1) Wird ein Beamter aus der Verwendungsgruppe S 2 in die Verwendungsgruppe S 1 überstellt, so gebühren ihm die Gehaltsstufe und allfällige Dienstalterszulage, die sich ergeben würden, wenn er die Zeit, die für das Erreichen seiner Gehaltsstufe als Beamter der bisherigen Verwendungsgruppe notwendig ist, in dem fünf Jahre übersteigenden Ausmaß als Beamter der Verwendungsgruppe S 1 zurückgelegt hätte. An die Stelle des Zeitraumes von fünf Jahren tritt ein solcher von sieben Jahren, wenn der Beamte keine abgeschlossene Hochschulbildung im Sinne der Ernennungserfordernisse für die Verwendungsgruppe L 1 aufweist.
