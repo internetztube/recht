@@ -763,25 +763,25 @@ Sprengelrichter
 
 Gehalt des Richters
 § 66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
-____________________________________________________________________
-in der Gehaltsgruppe
-in der _____________________________________________
-Gehalts- R 1a R 1b R 2 R 3
-stufe _____________________________________________
+_______________________________________________________________
+in der in der Gehaltsgruppe
+Gehalts- ________________________________________________
+stufe R 1a R 1b R 2 R 3
+________________________________________________
 Euro
-____________________________________________________________________
-1 2 818,4 2 818,4 - -
-2 3 237,6 3 237,6 - -
-3 3 618,6 3 618,6 - -
-4 3 999,7 3 999,7 4 457,0 -
-5 4 380,6 4 495,0 4 914,2 5 981,1
-6 4 723,7 4 838,0 5 371,5 6 514,6
-7 4 990,4 5 104,7 5 828,8 7 048,2
-8 5 219,1 5 333,4 6 247,9 7 907,0
+_______________________________________________________________
+1 2877,6 2877,6 - -
+2 3305,6 3305,6 - -
+3 3694,6 3694,6 - -
+4 4083,7 4083,7 4550,6 -
+5 4472,6 4589,4 5017,4 6106,7
+6 4822,9 4939,6 5484,3 6651,4
+7 5095,2 5211,9 5951,2 7196,2
+8 5328,7 5445,4 6379,1 8073,0
 Ein festes Gehalt gebührt:
-- 1. dem Präsidenten des Oberlandesgerichtes im Ausmaß von 8 741,2 Euro,
-- 2. dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 8 709,7 Euro,
-- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 9 614,8 Euro.
+- 1. dem Präsidenten des Oberlandesgerichtes im Ausmaß von 8 924,8 €,
+- 2. dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 8 892,6 €,
+- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 9 816,7 €.
 (2) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit. Die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 gerundeten Dienstzeit von acht Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (3) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft.
 (4) Der Richter der Gehaltsgruppe R 1a oder R 1b erreicht die Gehaltsstufe 4 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
@@ -808,8 +808,8 @@ Ein festes Gehalt gebührt:
 
 Gehalt des Richteramtsanwärters
 § 67. Das Gehalt beträgt
-- 1. für Richteramtsanwärter ohne Prüfung 1 834,8 Euro und
-- 2. für Richteramtsanwärter mit Prüfung 1 885,0 Euro. § 66 Abs. 3 erster Satz ist anzuwenden.
+- 1. für Richteramtsanwärter ohne Prüfung 1 873,3 € und
+- 2. für Richteramtsanwärter mit Prüfung 1 924,6 €. § 66 Abs. 3 erster Satz ist anzuwenden.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40038978","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
@@ -818,22 +818,22 @@ Dienstzulage
 § 68. Eine ruhegenußfähige Dienstzulage gebührt folgenden Richtern im nachgenannten Ausmaß:
 1. Vorsteher eines Bezirksgerichtes, bei dem zumindest
 eine ganze Richterplanstelle und 0,6
-Richterplanstellenanteile systemisiert sind ........ 114,3 Euro,
+Richterplanstellenanteile systemisiert sind ........ 116,7 €,
 2. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-drei ganze Richterplanstellen systemisiert sind .... 167,7 Euro,
+drei ganze Richterplanstellen systemisiert sind .... 171,2 €,
 3. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-zehn ganze Richterplanstellen systemisiert sind .... 259,1 Euro,
+zehn ganze Richterplanstellen systemisiert sind .... 264,5 €,
 4. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-20 ganze Richterplanstellen systemisiert sind ...... 304,9 Euro,
-5. Vorsteher des Bezirksgerichtes Innere Stadt Wien ... 388,7 Euro,
-6. Vizepräsident eines Gerichtshofes erster Instanz ... 259,1 Euro,
+20 ganze Richterplanstellen systemisiert sind ...... 311,3 €,
+5. Vorsteher des Bezirksgerichtes Innere Stadt Wien ... 396,9 €,
+6. Vizepräsident eines Gerichtshofes erster Instanz ... 264,5 €,
 7. Präsident eines Gerichtshofes erster Instanz,
-soweit er nicht unter Z 8 angeführt ist ............ 716,4 Euro,
+soweit er nicht unter Z 8 angeführt ist ............ 731,4 €,
 8. a) Präsident des Landesgerichtes für
 Zivilrechtssachen Wien,
 b) Präsident des Landesgerichtes für Strafsachen
-Wien ............................................ 891,7 Euro,
-9. Vizepräsident eines Oberlandesgerichtes ............ 655,4 Euro.
+Wien ............................................ 910,4 €,
+9. Vizepräsident eines Oberlandesgerichtes ............ 669,2 €.
 
 ## § 68a
 <!-- {"label":"§ 68a","id":"NOR12116596","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -1935,29 +1935,29 @@ Vizepräsident des Oberlandesgerichtes
 III Hofrat des Obersten Gerichtshofes
 Senatspräsident des Obersten Gerichtshofes
 (2) Das Gehalt der Richter der Gehaltsgruppen I bis III wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
-____________________________________________________________________
+__________________________________________________
 in der Gehaltsgruppe
-in der ___________________________________________
-Gehaltsstufe I II III
-___________________________________________
+in der ______________________________________
+Gehalts- I II III
+stufe ______________________________________
 Euro
-____________________________________________________________________
-1 1 931,6 - -
-2 2 135,9 - -
-3 2 340,6 - -
-4 2 545,1 - -
-5 2 749,6 - -
-6 2 954,3 - -
-7 3 159,1 - -
-8 3 293,2 3 464,8 -
-9 3 487,6 3 669,3 3 717,1
-10 3 682,2 3 873,9 3 921,6
-11 3 877,0 4 078,5 4 331,0
-12 4 071,4 4 283,2 4 944,8
-13 4 265,8 4 487,5 5 149,3
-14 4 470,4 4 896,6 5 354,0
-15 4 675,0 5 305,7 5 558,4
-16 4 879,7 5 510,5 5 763,0
+__________________________________________________
+1 1972,2 - -
+2 2180,8 - -
+3 2389,8 - -
+4 2598,5 - -
+5 2807,3 - -
+6 3016,3 - -
+7 3225,4 - -
+8 3362,4 3537,6 -
+9 3560,8 3746,4 3795,2
+10 3759,5 3955,3 4004,0
+11 3958,4 4164,1 4422,0
+12 4156,9 4373,1 5048,6
+13 4355,4 4581,7 5257,4
+14 4564,3 4999,4 5466,4
+15 4773,2 5417,1 5675,1
+16 4982,2 5626,2 5884,0
 (3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 gerundeten Dienstzeit von sechs Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 anzuwenden.
 (4) Der Richter der Gehaltsgruppe I erreicht die Gehaltsstufe 8 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
 (5) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
@@ -1970,7 +1970,7 @@ ____________________________________________________________________
 
 Begünstigungen für ehemals politisch Verfolgte
 § 168a. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
-(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Richter mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 283,8 Euro.
+(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Richter mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 289,8 €.
 
 ## § 169
 <!-- {"label":"§ 169","id":"NOR40031358","since":"2001-07-01","amended_by":"BGBl. I Nr. 87/2002"} -->
@@ -2004,7 +2004,7 @@ Begünstigungen für ehemals politisch Verfolgte
 <!-- {"label":"§ 169a","id":"NOR40038981","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
 
 Dienstalterszulage der Richter der Gehaltsgruppen I bis III
-§ 169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 312,2 Euro. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 5 bis 8 sind auf diesen Zeitraum anzuwenden.
+§ 169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 318,8 €. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 5 bis 8 sind auf diesen Zeitraum anzuwenden.
 
 ## § 170
 <!-- {"label":"§ 170","id":"NOR40038982","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
@@ -2013,18 +2013,18 @@ Leistungsstrukturzulage für bestimmte Richter der
 Gehaltsgruppen I und II
 § 170. (1) Eine Leistungsstrukturzulage gebührt im nachgenannten Ausmaß:
 1. den Richtern der Gehaltsgruppe I
-in der Gehaltsstufe 10 ........................... 95,2 Euro,
-in der Gehaltsstufe 11 ........................... 87,7 Euro,
-in der Gehaltsstufe 12 ........................... 80,0 Euro,
-in der Gehaltsstufe 13 ........................... 72,5 Euro,
-in der Gehaltsstufe 14 ........................... 64,8 Euro,
-in der Gehaltsstufe 15 ........................... 57,2 Euro,
-in der Gehaltsstufe 16 ........................... 49,5 Euro,
+in der Gehaltsstufe 10 ............................. 97,2 €,
+in der Gehaltsstufe 11 ............................. 89,5 €,
+in der Gehaltsstufe 12 ............................. 81,7 €,
+in der Gehaltsstufe 13 ............................. 74,0 €,
+in der Gehaltsstufe 14 ............................. 66,2 €,
+in der Gehaltsstufe 15 ............................. 58,4 €,
+in der Gehaltsstufe 16 ............................. 50,5 €,
 2. den Richtern der Gehaltsgruppe II
-in der Gehaltsstufe 13 ........................... 68,6 Euro,
-in der Gehaltsstufe 14 ........................... 61,0 Euro,
-in der Gehaltsstufe 15 ........................... 53,4 Euro,
-in der Gehaltsstufe 16 ........................... 45,7 Euro.
+in der Gehaltsstufe 13 ............................. 70,0 €,
+in der Gehaltsstufe 14 ............................. 62,3 €,
+in der Gehaltsstufe 15 ............................. 54,5 €,
+in der Gehaltsstufe 16 ............................. 46,7 €.
 (2) Steht dem Richter die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 170a
