@@ -98,7 +98,7 @@ Dauer und Ablauf des Ausbildungsdienstes
 (5) Der Präsident des Oberlandesgerichtes hat im Einvernehmen mit den in Betracht kommenden Verwaltungsstellen dem Richteramtsanwärter Gelegenheit zu geben, die Einrichtungen und die Arbeitsweisen der Dienststellen des Bundes kennenzulernen, die für die Tätigkeit des Richters oder des Staatsanwaltes von Bedeutung sind. Zu diesem Zweck sind Exkursionen zu den betreffenden Dienststellen, verbunden mit Vorträgen durch Vertreter dieser Dienststellen, zu veranstalten.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR12116584","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 9a","id":"NOR40002028","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 Ausbildung beim Rechtsanwalt.
 § 9a. (1) Der Ausschuß der Rechtsanwaltskammer hat eine Liste der Rechtsanwälte zu führen, die bereit sind, einen Richteramtsanwärter in ihre Kanzlei aufzunehmen, und Gewähr für eine ordnungsgemäße Ausbildung des Richteramtsanwärters bieten. Der Ausschuß der Rechtsanwaltskammer hat dem örtlich zuständigen Präsidenten des Oberlandesgerichtes im Jänner jedes Jahres eine Ausfertigung dieser Liste zu übermitteln. Änderungen in dieser Liste sind vom Ausschuß der Rechtsanwaltskammer unverzüglich dem Präsidenten des Oberlandesgerichtes mitzuteilen.
@@ -108,7 +108,7 @@ Ausbildung beim Rechtsanwalt.
 (5) Während der Zuteilung bleibt das öffentlich-rechtliche Dienstverhältnis des Richteramtsanwärters zum Bund aufrecht; zwischen Richteramtsanwärter und Rechtsanwalt wird kein Dienstverhältnis begründet. Der Rechtsanwalt haftet für den Richteramtsanwärter als seinen Erfüllungsgehilfen nach den Bestimmungen des bürgerlichen Rechts. Das Dienstnehmerhaftpflichtgesetz, BGBl. Nr. 80/1965, findet sinngemäß Anwendung. Das Amtshaftungsgesetz, BGBl. Nr. 20/1949, und das Organhaftpflichtgesetz, BGBl. Nr. 181/1967, sind nicht anzuwenden.
 (6) Während der Zuteilung hat der Richteramtsanwärter die Vertretungsbefugnis eines substitutionsberechtigten Rechtsanwaltsanwärters (§ 15 Abs. 2 der Rechtsanwaltsordnung, RGBl. Nr. 96/1868). Der Ausschuß der Rechtsanwaltskammer hat dem Richteramtsanwärter eine Urkunde auszustellen, wonach dieser für die Dauer der Zuteilung gemäß § 15 Abs. 2 der Rechtsanwaltsordnung vertretungsbefugt ist (große Legitimationsurkunde).
 (7) Der Rechtsanwalt ist verpflichtet, den Richteramtsanwärter im Rahmen seiner Haftpflichtversicherung (§ 21a der Rechtsanwaltsordnung) mitzuversichern.
-(8) Der Rechtsanwalt hat für jeden in seiner Kanzlei oder in seinem Auftrag verbrachten Arbeitstag des Richteramtsanwärters 75 vH eines Zweiundzwanzigstels des Gehaltes (§ 67) eines Richteramtsanwärters an den Präsidenten des Oberlandesgerichtes zu überweisen. Bei Richteramtsanwärtern mit Herabsetzung der Auslastung nach § 76a oder mit Teilauslastung nach § 15c des Mutterschutzgesetzes 1979 - MSchG, BGBl. Nr. 221, oder § 8 des Eltern-Karenzurlaubsgesetzes - EKUG, BGBl. Nr. 651/1989, ist von den gemäß § 76d Abs. 1 halbierten Ansätzen auszugehen. Die Überweisung hat jeweils bis längstens 20. des nächsten Kalendermonates zu erfolgen. Dem Rechtsanwalt ist es untersagt, dem Richteramtsanwärter für dessen Tätigkeit ein Entgelt zu geben; ebenso ist es dem Richteramtsanwärter untersagt, für seine Tätigkeit beim Rechtsanwalt von diesem oder von anderen Personen ein Entgelt anzunehmen.
+(8) Der Rechtsanwalt hat für jeden in seiner Kanzlei oder in seinem Auftrag verbrachten Arbeitstag des Richteramtsanwärters 75 vH eines Zweiundzwanzigstels des Gehaltes (§ 67) eines Richteramtsanwärters an den Präsidenten des Oberlandesgerichtes zu überweisen. Bei Richteramtsanwärtern mit Herabsetzung der Auslastung nach § 76a oder mit Teilauslastung nach den §§ 15g oder 15h des Mutterschutzgesetzes 1979 - MSchG, BGBl. Nr. 221, oder den §§ 8 oder 8a des Eltern-Karenzurlaubsgesetzes - EKUG, BGBl. Nr. 651/1989, ist von den gemäß § 76d Abs. 1 halbierten Ansätzen auszugehen. Die Überweisung hat jeweils bis längstens 20. des nächsten Kalendermonates zu erfolgen. Dem Rechtsanwalt ist es untersagt, dem Richteramtsanwärter für dessen Tätigkeit ein Entgelt zu geben; ebenso ist es dem Richteramtsanwärter untersagt, für seine Tätigkeit beim Rechtsanwalt von diesem oder von anderen Personen ein Entgelt anzunehmen.
 (9) Der Richteramtsanwärter hat die Anordnungen des Rechtsanwaltes, die ihm im Rahmen der Ausbildung erteilt werden, zu befolgen, es sei denn, die Befolgung würde gegen ein gesetzliches Verbot oder gegen die guten Sitten verstoßen. Ein pflichtwidriges Verhalten des Richteramtsanwärters ist vom Rechtsanwalt dem Präsidenten des Oberlandesgerichtes anzuzeigen. Der 2. Teil dieses Bundesgesetzes ist auf den Richteramtsanwärter auch für die Zeit seiner Ausbildung beim Rechtsanwalt anzuwenden.
 (10) Für die Zuteilung zum Rechtsanwalt sind die Bestimmungen der Reisegebührenvorschrift 1955, BGBl. Nr. 133, über die Dienstzuteilung anzuwenden, wobei die Kanzlei des Rechtsanwaltes als Dienststelle des Bundes gilt. Reisen, die der Richteramtsanwärter während der Zuteilung zum Rechtsanwalt zum Zweck der Teilnahme an Kursen, Übungen, Seminaren, Exkursionen und anderen derartigen im Rahmen des Ausbildungsdienstes festgesetzten Veranstaltungen unternimmt, gelten nach Maßgabe der Reisegebührenvorschrift 1955 als Dienstreisen. Für Reisen, die der Richteramtsanwärter im Rahmen seiner Verwendung beim Rechtsanwalt unternimmt, hat er ausschließlich gegenüber dem Rechtsanwalt einen zivilrechtlichen Anspruch auf Ersatz des Mehraufwandes, wobei sich Umfang und Höhe dieses Anspruches nach der Reisegebührenvorschrift 1955 richten. Soweit Fahrausweise vom Rechtsanwalt zur Verfügung gestellt werden, entfällt der Anspruch auf Reisekostenvergütung. Der Richteramtsanwärter hat Fahrpreisermäßigungen für öffentliche Verkehrsmittel in Anspruch zu nehmen, sofern für allfällige Kosten von Berechtigungsausweisen oder für allfällige, von der einzelnen Reise unabhängige Vorauszahlungen der Rechtsanwalt aufkommt.
 (11) Auf Ersuchen des Rechtsanwaltes oder des Richteramtsanwärters ist die Ausbildung des Richteramtsanwärters beim Rechtsanwalt vorzeitig zu beenden. Der Präsident des Oberlandesgerichtes hat in diesem Fall die Zuteilung unverzüglich aufzuheben und hievon den Ausschuß der Rechtsanwaltskammer zu verständigen.
@@ -759,29 +759,29 @@ Sprengelrichter
 (2) Für die Sprengelrichter dürfen keine eigenen Gerichtsabteilungen eröffnet werden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12116665","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 66","id":"NOR40002029","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 Gehalt des Richters
 § 66. (1) Das Gehalt des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
---------------------------------------------------------------------
+____________________________________________________________________
 in der Gehaltsgruppe
-in der ------------------------------------------------------
-Gehaltsstufe R 1a R 1b R 2 R 3
-------------------------------------------------------
+in der ____________________________________________________
+Gehalts- R 1a R 1b R 2 R 3
+stufe ____________________________________________________
 Schilling
---------------------------------------------------------------------
-1 37 413 37 413 - -
-2 43 050 43 050 - -
-3 48 175 48 175 - -
-4 53 300 53 300 59 450 -
-5 58 425 59 963 65 600 79 950
-6 63 038 64 575 71 750 87 125
-7 66 625 68 163 77 900 94 300
-8 69 700 71 238 83 538 105 851
+____________________________________________________________________
+1 37 974 37 974 - -
+2 43 696 43 696 - -
+3 48 898 48 898 - -
+4 54 100 54 100 60 342 -
+5 59 301 60 862 66 584 81 149
+6 63 984 65 544 72 826 88 432
+7 67 624 69 185 79 069 95 715
+8 70 746 72 307 84 791 107 439
 Ein festes Gehalt gebührt:
-- 1. dem Präsidenten des Oberlandesgerichtes im Ausmaß von 117 070 S,
-- 2. dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 116 647 S,
-- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 128 820 S.
+- 1. dem Präsidenten des Oberlandesgerichtes im Ausmaß von 118 826 S,
+- 2. dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 118 397 S,
+- 3. dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 130 752 S.
 (2) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit. Die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 gerundeten Dienstzeit von acht Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (3) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft.
 (4) Der Richter der Gehaltsgruppe R 1a oder R 1b erreicht die Gehaltsstufe 4 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
@@ -796,7 +796,7 @@ Ein festes Gehalt gebührt:
 (8) § 10 Abs. 1 des Gehaltsgesetzes 1956 ist auf Richter mit der Maßgabe anzuwenden, daß an die Stelle des in Z 1 angeführten Hemmungsgrundes folgende Hemmungsgründe treten:
 - 1. Disziplinarerkenntnis, das auf Ausschließung von der Vorrückung oder auf Minderung der Bezüge lautet; die Hemmung gilt für die im Erkenntnis bestimmte Zeit und beginnt mit dem der Einleitung des Disziplinarverfahrens nächstfolgenden 1. Jänner oder 1. Juli,
 - 2. Verhängung einer Disziplinarstrafe, wenn der Richter während des Disziplinarverfahrens vom Dienst suspendiert war; die Hemmung gilt für die Zeit der Suspendierung,
-- 3. eine auf „nicht entsprechend'' lautende Gesamtbeurteilung; die Hemmung beginnt mit dem Zeitpunkt der Rechtskraft der Gesamtbeurteilung; die Dauer der Hemmung richtet sich nach der Anzahl der Kalenderjahre, für die die Gesamtbeurteilung auf „nicht entsprechend'' lautet.
+- 3. eine auf „nicht entsprechend” lautende Gesamtbeurteilung; die Hemmung beginnt mit dem Zeitpunkt der Rechtskraft der Gesamtbeurteilung; die Dauer der Hemmung richtet sich nach der Anzahl der Kalenderjahre, für die die Gesamtbeurteilung auf „nicht entsprechend” lautet.
 § 10 Abs. 2 und 3 des Gehaltsgesetzes 1956 ist auf die in den Z 1 bis 3 angeführten Fälle anzuwenden.
 (9) Die Minderung der Bezüge tritt mit Rechtskraft der gemäß den §§ 104 Abs. 1 lit. c und 106 verhängten Disziplinarstrafe ein.
 (10) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, wenn sich nicht aus Abs. 11 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
@@ -804,37 +804,37 @@ Ein festes Gehalt gebührt:
 (12) Dem Präsidenten eines Gerichtshofes erster Instanz gebührt bis einschließlich der Gehaltsstufe 7 eine ruhegenußfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 7 der Gehaltsgruppe R 2 und in der Gehaltsstufe 8 auf das Gehalt der Gehaltsstufe 8 der Gehaltsgruppe R 2.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12116666","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 67","id":"NOR40002031","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 Gehalt des Richteramtsanwärters
 § 67. Das Gehalt beträgt
-- 1. für Richteramtsanwärter ohne Prüfung 24 184 S und
-- 2. für Richteramtsanwärter mit Prüfung 24 859 S.
+- 1. für Richteramtsanwärter ohne Prüfung 24 547 S und
+- 2. für Richteramtsanwärter mit Prüfung 25 232 S.
 § 66 Abs. 3 erster Satz ist anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12116667","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 68","id":"NOR40002032","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 Dienstzulage
 § 68. Eine ruhegenußfähige Dienstzulage gebührt folgenden Richtern im nachgenannten Ausmaß:
 1. Vorsteher eines Bezirksgerichtes, bei dem zumindest
 eine ganze Richterplanstelle und 0,6
-Richterplanstellenanteile systemisiert sind .......... 1 538 S,
+Richterplanstellenanteile systemisiert sind .......... 1 561 S,
 2. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-drei ganze Richterplanstellen systemisiert sind ...... 2 255 S,
+drei ganze Richterplanstellen systemisiert sind ...... 2 289 S,
 3. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-zehn ganze Richterplanstellen systemisiert sind ...... 3 485 S,
+zehn ganze Richterplanstellen systemisiert sind ...... 3 537 S,
 4. Vorsteher eines Bezirksgerichtes, bei dem zumindest
-20 ganze Richterplanstellen systemisiert sind ........ 4 100 S,
-5. Vorsteher des Bezirksgerichtes Innere Stadt Wien ..... 5 228 S,
-6. Vizepräsident eines Gerichtshofes erster Instanz ..... 3 485 S,
+20 ganze Richterplanstellen systemisiert sind ........ 4 162 S,
+5. Vorsteher des Bezirksgerichtes Innere Stadt Wien ..... 5 306 S,
+6. Vizepräsident eines Gerichtshofes erster Instanz ..... 3 537 S,
 7. Präsident eines Gerichtshofes erster Instanz,
-soweit er nicht unter Z 8 angeführt ist .............. 9 635 S,
+soweit er nicht unter Z 8 angeführt ist .............. 9 780 S,
 8. a) Präsident des Landesgerichtes für
 Zivilrechtssachen Wien,
 b) Präsident des Landesgerichtes für Strafsachen
-Wien ............................................. 11 993 S,
-9. Vizepräsident eines Oberlandesgerichtes .............. 8 815 S.
+Wien ............................................. 12 173 S,
+9. Vizepräsident eines Oberlandesgerichtes .............. 8 947 S.
 
 ## § 68a
 <!-- {"label":"§ 68a","id":"NOR12116596","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
@@ -1021,12 +1021,12 @@ Karenzurlaub zur Pflege eines behinderten Kindes
 (8) Die Dienstbehörde kann auf Antrag des Richters die vorzeitige Beendigung des Karenzurlaubes verfügen, wenn keine wichtigen dienstlichen Interessen entgegenstehen.
 
 ## § 75c
-<!-- {"label":"§ 75c","id":"NOR12114075","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 75c","id":"NOR40002034","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 Pflegefreistellung
 § 75c. (1) Der Richter hat - unbeschadet des § 74 - Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
 - 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder
-- 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15b Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt.
+- 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt.
 (2) Als nahe Angehörige im Sinne des Abs. 1 sind der Ehegatte und Personen anzusehen, die mit dem Richter in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Richter in Lebensgemeinschaft lebt.
 (3) Die Pflegefreistellung nach Abs. 1 darf im Kalenderjahr sechs Werktage nicht übersteigen.
 (4) Darüber hinaus besteht - unbeschadet des § 74 - Anspruch auf Pflegefreistellung bis zum Höchstausmaß von weiteren sechs Werktagen im Kalenderjahr, wenn der Richter
@@ -1069,20 +1069,20 @@ auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 (4) § 76a Abs. 4 ist anzuwenden.
 
 ## § 76c
-<!-- {"label":"§ 76c","id":"NOR12114079","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"§ 76c","id":"NOR40002035","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 § 76c. (1) Der Richter hat den Wegfall einer der Voraussetzungen für die Herabsetzung der Auslastung nach den §§ 76a oder 76b innerhalb von zwei Wochen zu melden.
 (2) Ist der Dienstbehörde der Wegfall einer der für die Herabsetzung der Auslastung maßgebenden Voraussetzungen zur Kenntnis gelangt, hat sie die Beendigung der Herabsetzung der Auslastung mit Ablauf des nächstfolgenden Kalendermonates zu verfügen.
-(3) Die Dienstbehörde kann auf Antrag des Richters die vorzeitige Beendigung der Herabsetzung der Auslastung verfügen, wenn keine wichtigen dienstlichen Interessen entgegenstehen. Die Dienstbehörde hat die vorzeitige Beendigung der Herabsetzung der Auslastung zu verfügen, wenn der Richter eine Teilauslastung nach § 15c MSchG oder § 8 EKUG in Anspruch nimmt.
+(3) Die Dienstbehörde kann auf Antrag des Richters die vorzeitige Beendigung der Herabsetzung der Auslastung verfügen, wenn keine wichtigen dienstlichen Interessen entgegenstehen. Die Dienstbehörde hat die vorzeitige Beendigung der Herabsetzung der Auslastung zu verfügen, wenn der Richter eine Teilauslastung nach den §§ 15g oder 15h MSchG oder den §§ 8 oder 8a EKUG in Anspruch nimmt.
 (4) Zeiten, um die sich dadurch ein ursprünglich vorgesehener Zeitraum der Herabsetzung der Auslastung nach § 76b verkürzt, bleiben für eine neuerliche Herabsetzung der Auslastung gewahrt.
 (5) Soweit für eine neuerliche Herabsetzung der Auslastung nur mehr weniger als ein Jahr zur Verfügung steht, kann abweichend vom § 76a Abs. 2 die Auslastung für diesen kürzeren Zeitraum herabgesetzt werden.
 
 ## § 76d
-<!-- {"label":"§ 76d","id":"NOR12116601","since":"1999-01-01","amended_by":"BGBl. I Nr. 5/1999"} -->
+<!-- {"label":"§ 76d","id":"NOR40002036","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 § 76d. (1) Der Monatsbezug und die Aufwandsentschädigung des Richters nach den §§ 68c oder 170a gebühren im halben Ausmaß, wenn
 - 1. seine Auslastung nach den §§ 76a oder 76b auf die Hälfte herabgesetzt worden ist oder
-- 2. er eine Teilauslastung nach § 15c MSchG oder nach § 8 EKUG in Anspruch nimmt.
+- 2. er eine Teilauslastung nach den §§ 15g oder 15h MSchG oder nach den §§ 8 oder 8a EKUG in Anspruch nimmt.
 Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Zeitraum wirksam, für den die Maßnahme nach der Z 1 oder 2 gilt.
 (2) Für den Zeitraum der Herabsetzung der Auslastung oder der Teilauslastung umfaßt die Bemessungsgrundlage des Pensionsbeitrages nach § 22 des Gehaltsgesetzes 1956 die nach Abs. 1 halbierten Bezüge.
 (3) § 15a des Gehaltsgesetzes 1956 und § 2 Abs. 1a des Nebengebührenzulagengesetzes, BGBl. Nr. 485/1971, sind mit der Maßgabe anzuwenden, daß
@@ -1837,7 +1837,7 @@ Karenzurlaub
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR12116668","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 168","id":"NOR40002037","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 Planstellen und ihre Zuordnung zu den Gehaltsgruppen I bis III
 § 168. (1) Für die in den Gehaltsgruppen I bis III ernannten Richter sind folgende Planstellen vorgesehen:
@@ -1866,29 +1866,29 @@ Vizepräsident des Oberlandesgerichtes
 III Hofrat des Obersten Gerichtshofes
 Senatspräsident des Obersten Gerichtshofes
 (2) Das Gehalt der Richter der Gehaltsgruppen I bis III wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
---------------------------------------------------------------------
+____________________________________________________________________
 in der Gehaltsgruppe
-in der ------------------------------------------------------
+in der ____________________________________________________
 Gehaltsstufe I II III
-------------------------------------------------------
+_______________________________________________________
 Schilling
---------------------------------------------------------------------
-1 25 486 - -
-2 28 234 - -
-3 30 986 - -
-4 33 738 - -
-5 36 489 - -
-6 39 240 - -
-7 41 995 - -
-8 43 799 46 106 -
-9 46 414 48 856 49 500
-10 49 031 51 609 52 251
-11 51 650 54 362 57 757
-12 54 265 57 113 66 012
-13 56 879 59 861 68 763
-14 59 632 65 364 71 515
-15 62 382 70 866 74 264
-16 65 136 73 620 77 017
+____________________________________________________________________
+1 25 868 - -
+2 28 658 - -
+3 31 451 - -
+4 34 244 - -
+5 37 036 - -
+6 39 829 - -
+7 42 625 - -
+8 44 456 46 798 -
+9 47 110 49 589 50 243
+10 49 766 52 383 53 035
+11 52 425 55 177 58 623
+12 55 079 57 970 67 002
+13 57 732 60 759 69 794
+14 60 526 66 344 72 588
+15 63 318 71 929 75 378
+16 66 113 74 724 78 172
 (3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Bezüge maßgebenden Dienstzeit; die Gehaltsstufe 2 fällt nach einer gemäß § 8 Abs. 2 des Gehaltsgesetzes 1956 gerundeten Dienstzeit von sechs Jahren an. Für die weiteren Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 anzuwenden.
 (4) Der Richter der Gehaltsgruppe I erreicht die Gehaltsstufe 8 nur dann, wenn er mindestens eine seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
 (5) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
@@ -1897,11 +1897,11 @@ Schilling
 (8) § 66 Abs. 5 bis 9 ist anzuwenden.
 
 ## § 168a
-<!-- {"label":"§ 168a","id":"NOR12116669","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 168a","id":"NOR40002038","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 Begünstigungen für ehemals politisch Verfolgte
 § 168a. (1) Die Zeit, die ein Richter in den Jahren 1938 bis 1945 wegen seiner politischen Gesinnung oder wegen tatsächlicher oder angeblicher Betätigung gegen die nationalsozialistische Gewaltherrschaft oder in den Jahren 1933 bis 1938 wegen Betätigung für eine aufgelöste Partei, ausgenommen die NSDAP und den Heimatschutz (Richtung Kammerhofer), in gerichtlicher oder polizeilicher Haft zugebracht hat, ist, wenn die Zeit nach den geltenden Vorschriften für die Vorrückung anrechenbar ist und wenn die Haft nicht auf Handlungen zurückgeht, die den Betroffenen der Begünstigung unwürdig erscheinen lassen, in doppeltem Ausmaß anzurechnen.
-(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Richter mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 3 817 S.
+(2) Einem Richter, der dem im Abs. 1 umschriebenen Personenkreis angehört, gebührt nach zwei tatsächlich oder - bei einem Richter mit festem Gehalt - fiktiv in der Gehaltsstufe 16 verbrachten Jahren eine Erhöhung des Gehaltes um 3 874 S.
 
 ## § 169
 <!-- {"label":"§ 169","id":"NOR12117539","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -1946,30 +1946,30 @@ Innere Stadt Wien,
 b) Präsidenten eines Gerichtshofes erster Instanz ...... 14,12.
 
 ## § 169a
-<!-- {"label":"§ 169a","id":"NOR12116670","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 169a","id":"NOR40002039","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 Dienstalterszulage der Richter der Gehaltsgruppen I bis III
-§ 169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 4 199 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 5 bis 8 sind auf diesen Zeitraum anzuwenden.
+§ 169a. Den Richtern der Gehaltsgruppen I bis III, die vier Jahre in der Gehaltsstufe 16 verbracht haben, gebührt eine ruhegenußfähige Dienstalterszulage von 4 262 S. Die §§ 8 und 10 des Gehaltsgesetzes 1956 und § 66 Abs. 5 bis 8 sind auf diesen Zeitraum anzuwenden.
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR12116671","since":"1999-01-01","amended_by":"BGBl. I Nr. 9/1999"} -->
+<!-- {"label":"§ 170","id":"NOR40002040","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 Leistungsstrukturzulage für bestimmte Richter der
 Gehaltsgruppen I und II
 § 170. (1) Eine Leistungsstrukturzulage gebührt im nachgenannten Ausmaß:
 1. den Richtern der Gehaltsgruppe I
-in der Gehaltsstufe 10 ............................ 1 281 S,
-in der Gehaltsstufe 11 ............................ 1 179 S,
-in der Gehaltsstufe 12 ............................ 1 076 S,
-in der Gehaltsstufe 13 ............................ 974 S,
-in der Gehaltsstufe 14 ............................ 871 S,
-in der Gehaltsstufe 15 ............................ 769 S,
-in der Gehaltsstufe 16 ............................ 666 S,
+in der Gehaltsstufe 10 ............................. 1 300 S,
+in der Gehaltsstufe 11 ............................. 1 197 S,
+in der Gehaltsstufe 12 ............................. 1 092 S,
+in der Gehaltsstufe 13 ............................. 989 S,
+in der Gehaltsstufe 14 ............................. 884 S,
+in der Gehaltsstufe 15 ............................. 781 S,
+in der Gehaltsstufe 16 ............................. 676 S,
 2. den Richtern der Gehaltsgruppe II
-in der Gehaltsstufe 13 ............................ 923 S,
-in der Gehaltsstufe 14 ............................ 820 S,
-in der Gehaltsstufe 15 ............................ 718 S,
-In der Gehaltsstufe 16 ............................ 615 S.
+in der Gehaltsstufe 13 ............................. 937 S,
+in der Gehaltsstufe 14 ............................. 832 S,
+in der Gehaltsstufe 15 ............................. 729 S,
+in der Gehaltsstufe 16 ............................. 624 S.
 (2) Steht dem Richter die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 170a
@@ -2114,12 +2114,12 @@ Richteramtsanwärter.
 Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12114070","since":"1997-02-15","amended_by":"BGBl. I Nr. 61/1997"} -->
+<!-- {"label":"Art. 6","id":"NOR40002027","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
 
 Artikel VI
 Automationsunterstützte Datenverarbeitung
 (1) Der Bundesminister für Justiz ist ermächtigt, die dienstrechtlichen, besoldungsrechtlichen, ausbildungsbezogenen und sonstigen mit dem Dienstverhältnis in unmittelbarem Zusammenhang stehenden personenbezogenen Daten der Richter und Richteramtsanwärter automationsunterstützt zu verarbeiten.
-Soweit eine derartige Verarbeitung nicht als Standardverarbeitung im Sinne des § 8 Abs. 3 des Datenschutzgesetzes, BGBl. Nr. 565/1978, zu melden ist, darf sie erst nach ihrer Registrierung im Datenverarbeitungsregister aufgenommen werden.
+Soweit eine derartige Verarbeitung nicht als Standardverarbeitung im Sinne des § 17 Abs. 2 Z 6 des Datenschutzgesetzes 2000 (DSG 2000), BGBl. I Nr. 165/1999, zu melden ist, darf sie erst nach ihrer Registrierung im Datenverarbeitungsregister aufgenommen werden.
 (2) Der Bundesminister für Finanzen ist ermächtigt, soweit dies zur Wahrnehmung der ihm in Vollziehung dieses Bundesgesetzes übertragenen Mitwirkungsbefugnisse eine wesentliche Voraussetzung bildet, in die von Abs. 1 erfaßten Personaldatensysteme direkt Einsicht zu nehmen.
 (3) Der Bundesminister für Finanzen ist weiters ermächtigt, Daten aus den von Abs. 1 erfaßten Personaldatensystemen für statistische Auswertungen zu verwenden, soweit dies zur Wahrnehmung der ihm gesetzlich übertragenen Aufgaben im Bereich der allgemeinen Personalangelegenheiten öffentlich Bediensteter und der finanziellen Angelegenheiten des Dienstverhältnisses öffentlich Bediensteter eine wesentliche Voraussetzung bildet.
 
