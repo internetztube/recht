@@ -32,10 +32,10 @@ language_status: "official"
 (2) Das Österreichische Statistische Zentralamt hat Berichtigungen, Änderungen und Ergänzungen von im Abs. 1 genannten Daten dem Bundesminister für Land- und Forstwirtschaft zu übermitteln.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40255715","since":"1980-10-29"} -->
+<!-- {"label":"§ 4","id":"NOR12132858","since":"1982-01-01","amended_by":"BGBl. Nr. 597/1981"} -->
 
-§ 4. (1) Durch die Aufnahme von Daten, die gemäß den §§ 7 bis 10 des Bundesmineralölsteuergesetzes, BGBl. Nr. 67/1966, ermittelt wurden, in das LFBIS wird § 2 Abs. 1 Z 19 des Bundesrechenamtsgesetzes, BGBl. Nr. 123/1978, nicht berührt.
-(2) Das LFBIS darf auch für Zwecke der Bundesmineralölsteuervergütung benützt werden.
+§ 4. (1) Durch die Aufnahme von Daten, die gemäß den §§ 10 bis 13 des Mineralölsteuergesetzes 1981, ermittelt wurden, in das LFBIS wird § 2 Abs. 1 Z 19 des Bundesrechenamtsgesetzes, BGBl. Nr. 123/1978, nicht berührt.
+(2) Das LFBIS darf auch für Zwecke der Mineralölsteuervergütung benützt werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12132859","since":"1980-10-29"} -->
@@ -67,7 +67,7 @@ language_status: "official"
 (2) § 8 des Landwirtschaftsgesetzes 1976, BGBl. Nr. 299, bleibt unberührt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40255716","since":"1980-10-29"} -->
+<!-- {"label":"§ 9","id":"NOR12132863","since":"1982-01-01","amended_by":"BGBl. Nr. 597/1981"} -->
 
 § 9. (1) Der Bundesminister für Land- und Forstwirtschaft darf Daten des LFBIS – ausgenommen die ihm gemäß § 5 übermittelten Daten – übermitteln
 - 1. an den Bundesminister für Landesverteidigung, an den Landeshauptmann, die Landesregierung, das Österreichische Statistische Zentralamt, den Milchwirtschaftsfonds, den Getreidewirtschaftsfonds, die Vieh- und Fleischkommission, den Weinwirtschaftsfonds, die Landwirtschaftlichen Bundesanstalten, die Forstliche Bundesversuchsanstalt, die Wasserwirtschaftlichen Bundesanstalten, die Dienststellen der Wildbach- und Lawinenverbauung, die Landwirtschaftskammern und die Landarbeiterkammern, sowie dies zur Wahrnehmung von diesen Organen, Einrichtungen und Körperschaften gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bildet;
@@ -79,17 +79,18 @@ language_status: "official"
 zu übermitteln.
 (4) Werden die übermittelten Daten vom Bundesminister für Land- und Forstwirtschaft nachträglich berichtigt, geändert oder ergänzt, so sind dem Empfänger auch diese Daten zu übermitteln.
 (5) Die Empfänger dürfen die im § 3, § 4 und § 6 genannten Daten, soweit die Übermittlung an sie auf Grund dieses Bundesgesetzes erfolgt, nur auf Grund einer ausdrücklichen gesetzlichen Ermächtigung an Dritte übermitteln.
-(6) Auf Grund anderer Rechtsvorschriften bestehende gesetzliche Verpflichtungen zur Übermittlung von Daten werden durch dieses Bundesgesetz nicht berührt. Die im § 3 genannten Daten unterliegen – ausgenommen für Zwecks der Bundesmineralölsteuervergütung – der Verschwiegenheit auch gegenüber Abgabenbehörden.
+(6) Auf Grund anderer Rechtsvorschriften bestehende gesetzliche Verpflichtungen zur Übermittlung von Daten werden durch dieses Bundesgesetz nicht berührt. Die im § 3 genannten Daten unterliegen – ausgenommen für Zwecks der Mineralölsteuervergütung – der Verschwiegenheit auch gegenüber Abgabenbehörden.
 (7) Die gemäß § 5 dem Bundesminister für Land- und Forstwirtschaft übermittelten Daten darf der Bundesminister für Land- und Forstwirtschaft nicht an Dritte übermitteln.
 (8) § 7 Abs. 2 DSG bleibt – unbeschadet der Bestimmungen der Abs. 5, Abs. 6 zweiter Satz und Abs. 7 – unberührt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40255717","since":"1980-10-29"} -->
+<!-- {"label":"§ 10","id":"NOR12132864","since":"1982-01-01","amended_by":"BGBl. Nr. 597/1981"} -->
 
 § 10. (1) In das LFBIS sind erstmals alle Daten aufzunehmen, die im § 2 umschrieben sind und denen im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes aktuelle Bedeutung zukommt.
 (2) Die Bestimmungen des § 3 sind auf Daten, die bei Erhebungen auf Grund des Bundesstatistikgesetzes 1965 vor dem 1. Jänner 1980 ermittelt wurden, nur insoweit anzuwenden, als in der die statistische Erhebung anordnenden Verordnung von der Ermächtigung des § 10 Abs. 1 zweiter Satz des Bundesstatistikgesetzes 1965 Gebrauch gemacht worden ist. Sie dürfen nur für die in der genannten Verordnung bezeichneten Zwecke benützt werden.
-(3) Das Verfahren der Übermittlung der im § 3 genannten Daten an den Bundesminister für Land- und Forstwirtschaft ist nach Maßgabe der technisch-organisatorischen Möglichkeiten und unter Bedachtnahme auf die Erfordernisse des LFBIS durch Verordnung zu bestimmen. Vor Erlassung der Verordnung ist das Österreichische Statistische Zentralamt anzuhören.
-(4) Das Verfahren der Übermittlung an den Bundesminister für Land- und Forstwirtschaft und der Zeitpunkt der erstmaligen Übermittlung von im § 5 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft nach Maßgabe der technisch-organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
+(3) In das LFBIS können bei Zutreffen der im § 2 Abs. 1 genannten Voraussetzungen auch Daten aufgenommen werden, die gemäß den §§ 7 bis 10 des Bundesmineralölsteuergesetzes, BGBl. Nr. 67/1966, ermittelt wurden.
+(4) Das Verfahren der Übermittlung der im § 3 genannten Daten an den Bundesminister für Land- und Forstwirtschaft ist nach Maßgabe der technisch-organisatorischen Möglichkeiten und unter Bedachtnahme auf die Erfordernisse des LFBIS durch Verordnung zu bestimmen. Vor Erlassung der Verordnung ist das Österreichische Statistische Zentralamt anzuhören.
+(5) Das Verfahren der Übermittlung an den Bundesminister für Land- und Forstwirtschaft und der Zeitpunkt der erstmaligen Übermittlung von im § 5 genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft nach Maßgabe der technisch-organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12132865","since":"1980-10-29"} -->
