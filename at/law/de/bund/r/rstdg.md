@@ -200,6 +200,15 @@ Ausfüllung und Wertung des Stimmzettels.
 Zählung und Verzeichnung der Wahlpunkte.
 § 42. Die Wahlkommission hat die Abgabe des Stimmzettels im Verzeichnis der Wahlberechtigten festzuhalten, nach Schluß der Wahl die auf die einzelnen Richter entfallenden Wahlpunkte zu zählen und die Zahl der Wahlpunkte in der über den Wahlvorgang aufzunehmenden Niederschrift ersichtlich zu machen.
 
+## § 43
+<!-- {"label":"§ 43","id":"NOR12094595","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
+
+Wertung der Wahlpunkte. Annahme der Wahl.
+§ 43. (1) Von den Richtern, deren Zahl an Wahlpunkten mehr als die Hälfte der Zahl der abgegebenen gültigen Stimmzettel beträgt, sind entsprechend der Zahl der zu wählenden Mitglieder und Ersatzmänner die Richter mit der höheren Zahl an Wahlpunkten als Mitglieder und die Richter mit der niedrigeren Zahl an Wahlpunkten als Ersatzmänner des Personalsenates gewählt.
+(2) Wenn infolge gleicher Zahl an Wahlpunkten mehr Richter, als zu wählen sind, als Mitglieder oder Ersatzmänner in Betracht kommen, so entscheidet das vom Vorsitzenden der Wahlkommission zu ziehende Los darüber, wer als Mitglied und wer als Ersatzmann gewählt ist.
+(3) Beträgt die Zahl der Wahlpunkte nicht mehr als die Hälfte der Zahl der abgegebenen gültigen Stimmzettel, so ist rücksichtlich der noch zu wählenden Mitglieder oder Ersatzmänner zur engeren Wahl zu schreiten.
+(4) Die Annahme der Wahl ist Amtspflicht.
+
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12094596","since":"1962-05-01"} -->
 
@@ -235,6 +244,17 @@ Einberufung des Personalsenates.
 Beschlußfähigkeit des Personalsenates.
 § 48. Der Personalsenat hat seine Beschlüsse in Vollsitzungen zu fassen.
 
+## § 49
+<!-- {"label":"§ 49","id":"NOR12094601","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
+
+Geschäftsführung und Beschlußfassung des Personalsenates.
+§ 49. (1) Den Vorsitz im Personalsenat hat der Präsident des Gerichtshofes, bei Verhinderung des Präsidenten sein Stellvertreter zu führen.
+(2) Der Personalsenat hat einen oder mehrere Berichterstatter zu bestellen.
+(3) Die Beschlüsse des Personalsenates sind mit absoluter Mehrheit zu fassen. Eine Stimmenthaltung ist unzulässig.
+(4) Von der Beratung und Abstimmung ist ein Mitglied des Personalsenates ausgeschlossen, wenn ein zureichender Grund vorliegt, seine Unbefangenheit in Zweifel zu ziehen. Über das Vorliegen dieses Grundes hat der Personalsenat zu entscheiden.
+(5) Mitteilungen über Beratung, Abstimmung und Begründung des Besetzungsvorschlages des Personalsenates sind untersagt; nicht untersagt ist jedoch die Bekanntgabe der Namen und der Reihung der in den Besetzungsvorschlag aufgenommenen Personen.
+(6) Der Berichterstatter hat seine Stimme zuerst, der Vorsitzende die seine zuletzt abzugeben. Außerdem haben die rangälteren Richter vor den rangjüngeren abzustimmen.
+
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12094602","since":"1962-05-01"} -->
 
@@ -254,6 +274,15 @@ Zuständigkeit für die Dienstbeschreibung.
 - 1. der Personalsenat des Gerichtshofes erster Instanz hinsichtlich der bei diesem Gerichtshof und den unterstellten Bezirksgerichten verwendeten Richter und Richteramtsanwärter mit Ausnahme des Präsidenten, der Vizepräsidenten und der Senatsvorsitzenden;
 - 2. der Personalsenat des Oberlandesgerichtes hinsichtlich der von der Bestimmung des Punktes 1 ausgenommenen Richter und der beim Oberlandesgericht verwendeten Richter und Richteramtsanwärter mit Ausnahme des Präsidenten und des Vizepräsidenten;
 - 3. der Personalsenat des Obersten Gerichtshofes hinsichtlich der von der Bestimmung des Punktes 2 ausgenommenen Richter und der beim Obersten Gerichtshof verwendeten Richter und Richteramtsanwärter mit Ausnahme des Präsidenten und der Vizepräsidenten des Obersten Gerichtshofes.
+
+## § 53
+<!-- {"label":"§ 53","id":"NOR12094605","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
+
+Entwurf und Festsetzung der Dienstbeschreibung.
+§ 53. (1) Der Berichterstatter des Personalsenates hat die Dienstbeschreibung nach den Fragepunkten des § 54 schriftlich zu entwerfen.
+(2) Der Personalsenat hat die Dienstbeschreibung nach Prüfung des schriftlichen Entwurfes festzusetzen. Hält er ergänzende Aufklärungen für geboten, so kann er die ihm erforderlich erscheinenden Ermittlungen durchführen.
+(3) Vor der Beschlußfassung über die Dienstbeschreibung der bei den Bezirksgerichten verwendeten Richter ist eine Äußerung des Gerichtsvorstehers einzuholen und der Vorsitzende des Rechtsmittelsenates, erforderlichenfalls durch Beiziehung zur Beratung, anzuhören.
+(4) Ist gegen den Richter wegen eines in den Beurteilungszeitraum fallenden Verhaltens ein Disziplinarverfahren eingeleitet worden (§ 123 Abs. 6), so ist das Dienstbeschreibungsverfahren vor dem Personalsenat bis zur rechtskräftigen Beendigung des Disziplinarverfahrens zu unterbrechen.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR12094608","since":"1962-05-01"} -->
@@ -299,6 +328,18 @@ Abwesenheit wegen Krankheit oder eines anderen Hindernisses.
 (2) Der wegen Krankheit vom Dienst abwesende Richter hat sich auf Anordnung seiner Dienststelle einer ärztlichen Untersuchung zu unterziehen.
 (3) Eine durch Krankheit oder aus anderen stichhältigen Gründen verursachte Abwesenheit vom Dienst ist nicht als Urlaub anzusehen und hat eine Schmälerung der Bezüge oder eine Beeinträchtigung der Vorrückung nicht zur Folge.
 
+## § 62a
+<!-- {"label":"§ 62a","id":"NOR12094615","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
+
+Dienstbefreiung wegen Kuraufenthaltes und wegen Unterbringung in
+einem Genesungsheim
+§ 62a. (1) Dem Richter ist auf Antrag für die Dauer eines Kuraufenthaltes Dienstbefreiung zu gewähren, wenn
+- a) ein Sozialversicherungsträger oder ein Landesinvalidenamt die Kosten der Kur trägt oder einen Kurkostenbeitrag leistet und
+- b) die Kur in der Benützung einer Mineralquelle oder eines Moorbades oder im Aufenthalt in einem vorgeschriebenen Klima oder in der therapeutischen Anwendung von kaltem Wasser (sogenannte "Kneipp-Kuren") besteht und ärztlich überwacht wird.
+(2) Bei der zeitlichen Einteilung der Dienstbefreiung ist auf zwingende dienstliche Gründe Rücksicht zu nehmen.
+(3) Dem Richter ist auf Antrag auch für die Dauer der Unterbringung in einem Genesungsheim Dienstbefreiung zu gewähren, wenn der Richter zur völligen Herstellung der Gesundheit von einem Sozialversicherungsträger oder einem Landesinvalidenamt nach einem chirurgischen Eingriff oder nach einer schweren Erkrankung in ein Genesungsheim eingewiesen wird und die Kosten des Aufenthaltes im Genesungsheim vom Sozialversicherungsträger oder vom Landesinvalidenamt satzungsgemäß getragen werden.
+(4) Eine Dienstbefreiung nach Abs. 1 und 3 gilt als eine durch Krankheit verursachte Abwesenheit vom Dienst.
+
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12094616","since":"1962-05-01"} -->
 
@@ -332,6 +373,14 @@ Wertung der im zeitlichen Ruhestand zugebrachten Zeit.
 
 Anspruch auf Versetzung in den dauernden Ruhestand.
 § 87. Der Richter hat Anspruch auf Versetzung in den dauernden Ruhestand, wenn er das 60. Lebensjahr vollendet hat oder seit mindestens drei Jahren außer Dienst gestellt oder seit mindestens fünf Jahren gemäß § 84 Abs. 1 in den zeitlichen Ruhestand versetzt ist.
+
+## § 88
+<!-- {"label":"§ 88","id":"NOR12094649","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
+
+Versetzung in den dauernden Ruhestand von Amts wegen.
+§ 88. Der Richter ist in den dauernden Ruhestand zu versetzen, wenn
+- a) er wegen Krankheit oder körperlicher oder geistiger Eigenschaften oder Gebrechen dauernd dienstunfähig ist und das 60. Lebensjahr vollendet hat;
+- b) seine Gesamtbeurteilung durch drei aufeinanderfolgende Jahre auf nicht entsprechend gelautet hat.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12094652","since":"1962-05-01"} -->
@@ -389,6 +438,18 @@ Auflösung des Dienstverhältnisses.
 (4) Auch der Richter des Ruhestandes kann freiwillig aus diesem Verhältnis austreten.
 (5) Durch den Austritt aus dem Dienst(Ruhestands)verhältnis verliert der Richter alle daraus fließenden Befugnisse, Rechte und Ansprüche sowie alle im Hinblick auf das Dienstverhältnis gewährten außerordentlichen Begünstigungen für sich und seine Angehörigen.
 
+## § 101
+<!-- {"label":"§ 101","id":"NOR12094662","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
+
+2. TEIL.
+Disziplinarrecht.
+I. ABSCHNITT.
+Bestrafung von Pflichtverletzungen.
+Verhängung von Disziplinar- und Ordnungsstrafen.
+§ 101. (1) Über den Richter, der seine Standes- oder Amtspflichten verletzt, ist eine Disziplinarstrafe zu verhängen, wenn die Pflichtverletzung mit Rücksicht auf die Art oder Schwere der Verfehlung, auf die Wiederholung oder auf andere erschwerende Umstände ein Dienstvergehen darstellt. Liegt kein Dienstvergehen, aber doch eine als Ordnungswidrigkeit zu ahndende Pflichtverletzung vor, ist eine Ordnungsstrafe zu verhängen.
+(2) Bei Bestimmung der Disziplinar- oder Ordnungsstrafe ist im einzelnen Fall auf die Schwere des Dienstvergehens oder der Ordnungswidrigkeit und die daraus entstandenen Nachteile sowie auf den Grad des Verschuldens und das gesamte bisherige Verhalten des Richters Bedacht zu nehmen.
+(3) Vom Ausspruch über die Verhängung einer Disziplinarstrafe kann abgesehen werden, wenn dies ohne Verletzung dienstlicher Interessen möglich ist und nach den Umständen des Falles und nach der Persönlichkeit des Richters angenommen werden kann, daß ein Schuldspruch allein genügen wird, den Richter von weiteren Verfehlungen abzuhalten. Wird der Richter eines vor Ablauf von drei Jahren ab Rechtskraft dieses Erkenntnisses begangenen weiteren Dienstvergehens für schuldig erkannt, so ist bei der Bemessung der Strafe der früher gefällte Schuldspruch zu berücksichtigen, sofern das Dienstvergehen auf der gleichen schädigenden Neigung beruht.
+
 ## § 103
 <!-- {"label":"§ 103","id":"NOR12094664","since":"1962-05-01"} -->
 
@@ -419,6 +480,13 @@ Disziplinarstrafen.
 
 Dauer der Ausschließung von der Vorrückung.
 § 105. Auf Ausschließung von der Vorrückung kann nicht für mehr als drei Jahre erkannt werden.
+
+## § 106
+<!-- {"label":"§ 106","id":"NOR12094667","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
+
+Dauer der Minderung der Bezüge.
+§ 106. (1) Auf Minderung der Bezüge kann nicht für mehr als drei Jahre erkannt werden. Sie ist mit höchstens 25 v.H. festzusetzen. Von der Minderung der Bezüge ist die Haushaltszulage ausgenommen.
+(2) Tritt der Richter vor Ende der Strafdauer in den Ruhestand, so vermindert sich der Ruhegenuß für den Rest der Strafdauer in dem durch das Erkenntnis festgesetzten Ausmaß.
 
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12094669","since":"1962-05-01"} -->
@@ -625,6 +693,14 @@ Schlußvorträge.
 Erkenntnis des Disziplinargerichtes.
 § 136. Das Disziplinargericht hat bei Fällung seines Erkenntnisses nur auf das Rücksicht zu nehmen, was in der mündlichen Verhandlung vorgekommen ist; es hat nach seiner freien, aus der gewissenhaften Prüfung aller vorgebrachten Beweismittel gewonnenen Überzeugung zu erkennen.
 
+## § 137
+<!-- {"label":"§ 137","id":"NOR12094698","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
+
+Inhalt und Verkündung des Erkenntnisses.
+§ 137. (1) Durch das Erkenntnis des Disziplinargerichtes muß der Beschuldigte entweder von der ihm zur Last gelegten Pflichtverletzung freigesprochen oder dieser für schuldig erklärt werden. Wird ein Schuldspruch gefällt und vom Ausspruch über die Verhängung einer Disziplinarstrafe nicht abgesehen, so hat das Erkenntnis zugleich den Ausspruch über die Disziplinar- oder Ordnungsstrafe zu enthalten.
+(2) Im Fall eines Freispruches oder der Verhängung einer Ordnungsstrafe sind die Kosten des Verfahrens vom Bund zu tragen. Wird über den Beschuldigten eine Disziplinarstrafe verhängt, so ist im Erkenntnis auszusprechen, ob und inwieweit er mit Rücksicht auf die Verfahrensergebnisse und seine Vermögensverhältnisse die Kosten des Verfahrens zu ersetzen hat; dasselbe gilt, wenn im Schuldspruch von der Verhängung einer Disziplinarstrafe abgesehen wird. Die Kosten der Verteidigung hat der Beschuldigte zu tragen.
+(3) Das Erkenntnis ist samt den Entscheidungsgründen sogleich nach Schluß der mündlichen Verhandlung zu verkünden und binnen zwei Wochen dem Beschuldigten und dem Disziplinaranwalt zuzustellen.
+
 ## § 138
 <!-- {"label":"§ 138","id":"NOR12094699","since":"1962-05-01"} -->
 
@@ -672,6 +748,13 @@ Einstellung des Disziplinarverfahrens.
 
 Ruhen des Disziplinarverfahrens.
 § 144. Wird gegen den Richter wegen der ihm zur Last gelegten Pflichtverletzung auch ein strafgerichtliches Verfahren eingeleitet, so ruht das Disziplinarverfahren bis zum Abschluß des strafgerichtlichen Verfahrens.
+
+## § 145
+<!-- {"label":"§ 145","id":"NOR12094706","since":"1968-03-01","amended_by":"BGBl. Nr. 68/1968"} -->
+
+Löschung der Disziplinarstrafe.
+§ 145. (1) Die Löschung der im Standesausweis eingetragenen Disziplinarstrafe ist von dem Disziplinargericht, das in erster Instanz entschieden hat, auf Antrag des Richters zu beschließen, wenn seit Rechtskraft des Erkenntnisses drei Jahre verstrichen sind, die Disziplinarstrafe verbüßt ist und sich der Richter in den letzten drei Jahren vor der Beschlußfassung tadellos verhalten hat.
+(2) Gegen den abweislichen Beschluß des Oberlandesgerichtes kann der Richter Beschwerde an den Obersten Gerichtshof erheben.
 
 ## § 146
 <!-- {"label":"§ 146","id":"NOR12094707","since":"1962-05-01"} -->
