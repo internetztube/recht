@@ -4074,6 +4074,13 @@ der Gesamtbemessungsgrundlage begrenzt mit 60% der Gesamtbemessungsgrundlage geb
 - 2. eine Ausgleichszulage nach § 150 Abs. 1 lit. a sublit. bb oder lit. b oder lit. c,
 gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgleichszulage; diese beträgt 500 S für Personen nach Z 1 und 350 S für Personen nach Z 2. Bei der Ermittlung des Nettoeinkommens (§ 149 Abs. 3) haben die genannten Beträge außer Betracht zu bleiben. § 156 ist für die zusätzliche Ausgleichszulage nicht anzuwenden; der Aufwand ist vom Bund zu tragen.
 
+## § 289a
+<!-- {"label":"§ 289a","id":"NOR40022500","since":"2001-08-08","amended_by":"BGBl. I Nr. 100/2001"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 35/2001**
+§ 289a. (1) § 86 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2001 tritt rückwirkend mit 1. März 2001 in Kraft.
+(2) § 91a tritt rückwirkend mit Ablauf des 28. Februar 2001 außer Kraft.
+
 ## § 290
 <!-- {"label":"§ 290","id":"NOR40022037","since":"2001-07-11","amended_by":"BGBl. I Nr. 67/2001"} -->
 
@@ -4084,6 +4091,28 @@ gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgl
 (4) Die Verordnung des Bundesministers für Arbeit und Soziales über die Durchführung der Sozialversicherung in den Zollausschlussgebieten der Gemeinden Jungholz und Mittelberg, BGBl. Nr. 396/1993, gilt ab 1. Jänner 2002 – mit Ausnahme der §§ 1 bis 3, 4 Abs. 2 und 5 Abs. 1 und 2 sowie des § 6, die mit Ablauf des 31. Dezember 2001 aufgehoben werden – als Bundesgesetz für jene Personen weiter, die vor dem 1. Jänner 2002 auf Grund einer Tätigkeit in den Gemeinden Jungholz und Mittelberg Beitragsmonate erworben haben, die bei der Bemessung der Leistungen aus der gesetzlichen Unfall- oder Pensionsversicherung zu berücksichtigen sind. Dabei tritt
 - 1. an die Stelle der Leistungsfeststellung in Schilling die Leistungsfeststellung in Euro und
 - 2. an die Stelle des am Tag der Antragstellung geltenden Wechselkurses (K) der Wechselkurs von 7,04 S je 1 DM.
+
+## § 291
+<!-- {"label":"§ 291","id":"NOR40022501","since":"2001-08-08","amended_by":"BGBl. I Nr. 100/2001"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 100/2001 (25. Novelle)**
+§ 291. (1) Es treten in Kraft:
+- 1. mit 1. August 2001 die §§ 4 Abs. 1 Z 7, 25 Abs. 4, 25a Abs. 1 Z 1, 27 Abs. 1, 43, 55 Abs. 2 Z 2 lit. b, 72 Abs. 6, 78 Abs. 3, 83 Abs. 4 Z 2 und 3 sowie Abs. 7, 86 Abs. 5 lit. e, 88 Abs. 1, 91 Abs. 1, 94 Abs. 2, 151 Abs. 1 und 3, 193 Einleitung sowie Z 1 und 2, 210 Abs. 1 Z 7 und 8, 218a, 274 Abs. 1a sowie 281 Abs. 1 Z 3 und Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2001;
+- 2. mit 1. Jänner 2002 die §§ 227 und 227a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2001;
+- 3. rückwirkend mit 1. Juli 2001 die §§ 79 Abs. 1 Z 3 und 3a, 82 Abs. 2 und 5, 102 Abs. 5, 102b sowie 102c Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2001;
+- 4. rückwirkend mit 1. Jänner 2001 die §§ 14f Abs. 1 Z 1 und 2 sowie 34 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2001;
+- 5. rückwirkend mit 1. Oktober 2000 § 61a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2001;
+- 6. rückwirkend mit 1. Juli 2000 § 132 Abs. 3 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2001.
+(2) Es treten außer Kraft:
+- 1. mit Ablauf des 31. Juli 2001 § 279 Abs. 3;
+- 2. rückwirkend mit Ablauf des 30. Juni 2000 § 266 Abs. 20;
+- 3. rückwirkend mit Ablauf des 31. Juli 2000 § 273 Abs. 10.
+(3) Freiberuflich tätige bildende Künstler, die am 31. Dezember 2000 nach § 281 Abs. 4a der Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz unterlegen sind, ab dem 1. Jänner 2001 nach § 5 von der Pflichtversicherung in der Pensionsversicherung ausgenommen sind und über eine aufrechte Berufsbefugnis nach dem Ziviltechnikergesetz 1993, BGBl. Nr. 156/1994, verfügen, sind auf Antrag in der Pensionsversicherung nach diesem Bundesgesetz bis zum Erreichen von 180 Beitragsmonaten in einer gesetzlichen Pensionsversicherung pflichtversichert. Ein solcher Antrag ist bis zum 31. Dezember 2003 zu stellen.
+(4) Personen, mit Ausnahme der in Abs. 3 genannten, die am 31. Dezember 2000 in der Pensionsversicherung nach § 281 Abs. 4a dieses Bundesgesetzes oder nach § 581 Abs. 1a ASVG pflichtversichert waren, sind auf Antrag auch dann in der Pensionsversicherung nach diesem Bundesgesetz pflichtversichert, wenn sie ab dem 1. Jänner 2001 nach § 4 Abs. 1 Z 5 oder Z 6 von der Pflichtversicherung in der Pensionsversicherung ausgenommen wären. Ein solcher Antrag ist bis zum 31. Dezember 2003 zu stellen.
+(5) § 273 Abs. 7 ist auf Personen, die nach § 273 Abs. 3a oder nach § 572 Abs. 4a ASVG als Kunstschaffende von der Pflichtversicherung in der Pensionsversicherung ausgenommen waren, mit der Maßgabe anzuwenden, dass jeweils an die Stelle des 1. Jänner 1998 der 1. Jänner 2001 tritt.
+(6) Kunstschaffende, die am 1. Jänner 2001 das 55. Lebensjahr vollendet haben, sind von der Pflichtversicherung in der Pensionsversicherung nach § 2 Abs. 1 Z 4 ausgenommen. Das gilt nicht für Personen, die am 31. Dezember 2000 nach § 3 Abs. 3 Z 4 oder nach § 4 Abs. 3 Z 3 ASVG in der am 31. Dezember 1999 geltenden Fassung pflichtversichert waren.
+(7) § 273 Abs. 11 ist auf Kunstschaffende, die nach § 273 Abs. 3a oder § 572 Abs. 4a ASVG von der Pflichtversicherung ausgenommen waren, mit der Maßgabe anzuwenden, dass an die Stelle des 1. Jänner 1998 der 1. Jänner 2001 tritt. Dies gilt nicht für Personen, die vor dem 1. Jänner 2001 nach § 3 Abs. 3 Z 4 versichert waren, wenn für sie in den Jahren 2001 bis 2003 eine vorläufige Beitragsgrundlage nach § 25a Abs. 1 Z 2 gebildet werden kann.
+(8) § 55 Abs. 2 Z 2 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2001 ist nur auf jene Versicherungsfälle der Erwerbsunfähigkeit anzuwenden, in denen der Stichtag nach dem 31. Juli 2001 liegt.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
