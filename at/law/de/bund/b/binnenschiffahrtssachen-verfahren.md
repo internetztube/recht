@@ -13,14 +13,14 @@ language_status: "official"
 # Binnenschiffahrtssachen – Verfahren
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12144651","since":"1940-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40210049","since":"1943-04-01","amended_by":"dRGBl. I S 147/1943"} -->
 
 § 1
 (1) Die Vorschriften dieses Gesetzes gelten für bürgerliche Rechtsstreitigkeiten, die sich aus der Benutzung von Binnengewässern durch Schiffahrt und Flößerei ergeben und Ansprüche folgender Art zum Gegenstand haben (Binnenschiffahrtssachen):
 - 1. Schadenersatzansprüche aus Zusammenstößen oder anderen Schiffahrtsunfällen sowie aus unerlaubten Handlungen, die sonst mit der Benutzung der Gewässer zusammenhängen;
 - 2. Ansprüche auf Lotsenvergütungen;
 - 3. Ansprüche auf Bergung und Hilfeleistung, namentlich auf Berge- und Hilfslohn.
-(2) Das Gesetz gilt nicht für Binnengewässer, auf denen die Seewasserstraßenordnung vom 31. Oktober 1933 (Reichsgesetzbl. II S. 833) nebst Ergänzungen gilt.
+(2) Das Gesetz gilt nicht für Binnengewässer, auf die die Seewasserstraßenordnung (SWO.) vom 31. Oktober 1933 (Reichsgesetzbl. II S. 833) nebst Ergänzungen anzuwenden ist; für Seehäfen, die Binnengewässer sind, gilt es jedoch ohne Rücksicht darauf, ob auf sie die Seewasserstraßenordnung Anwendung findet.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12144652","since":"1940-01-01"} -->
