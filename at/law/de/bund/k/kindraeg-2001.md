@@ -12,18 +12,6 @@ language_status: "official"
 
 # Kindschaftsrechts-Änderungsgesetz 2001 - Mediation, Verordnungsermächtigung
 
-## Art. 16 § 1
-<!-- {"label":"Art. 16 § 1","id":"NOR40013362","since":"2001-07-01"} -->
-
-Artikel XVI
-Mediation
-§ 1. Ein zwischen, wenngleich bloß möglichen, Parteien eines Pflegschaftsverfahrens oder ihren gesetzlichen Vertretern berufsmäßig und auf der Grundlage einer fachlichen Ausbildung in Mediation vermittelnder Dritter (Mediator) ist zur Verschwiegenheit über die Tatsachen verpflichtet, die ihm bei den auf die gütliche Einigung abzielenden Gesprächen anvertraut oder sonst bekannt wurden. Durch solche Gespräche sind der Anfang und die Fortsetzung der Verjährung oder sonstige Fristen zur Geltendmachung kindschaftsrechtlicher Ansprüche gehemmt.
-
-## Art. 16 § 2
-<!-- {"label":"Art. 16 § 2","id":"NOR40013363","since":"2001-07-01"} -->
-
-§ 2. Eine Verletzung der Verschwiegenheitspflicht nach § 1 ist ebenso zu bestrafen wie eine verbotene Veröffentlichung nach § 301 Abs. 1 StGB, sofern dadurch ein berechtigtes Interesse verletzt wird und der in seinem Interesse Verletzte dies verlangt.
-
 ## Art. 17 § 1
 <!-- {"label":"Art. 17 § 1","id":"NOR40013511","since":"2001-07-01"} -->
 
