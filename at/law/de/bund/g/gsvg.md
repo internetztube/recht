@@ -462,20 +462,8 @@ Die vorläufige Beitragsgrundlage darf die in § 25 Abs. 4 und 5 genannten Betr�
 **Beiträge zur Pflichtversicherung**
 § 27. (1) Die Pflichtversicherten
 - 1. gemäß § 2 Abs. 1 Z 1 bis 4 haben für die Dauer der Pflichtversicherung als Beitrag in der Krankenversicherung 8,6%,
-- 2. gemäß § 2 Abs. 1 Z 1 bis 3 haben für die Dauer der Pflichtversicherung als Beitrag in der Pensionsversicherung 14,5%,
-- 3. gemäß § 2 Abs. 1 Z 4 haben für die Dauer der Pflichtversicherung als Beitrag in der Pensionsversicherung im Jahre
-1998 15%
-1999 15,5%
-2000 16%
-2001 16,5%
-2002 17%
-2003 17,5%
-2004 18%
-2005 18,5%
-2006 19%
-2007 19,5%
-2008 20%
-2009 20,25%
+- 2. gemäß § 2 Abs. 1 haben für die Dauer der Pflichtversicherung als Beitrag in der Pensionsversicherung 14,5%,
+(Anm.: Z 3 aufgehoben durch VfGH, BGBl. I Nr. 65/2000)
 der Beitragsgrundlage zu leisten. Besteht für einen Beitragsmonat eine Pflichtversicherung gemäß § 2 Abs. 1 Z 1 bis 3 und § 2 Abs. 1 Z 4, so ist der Beitragssatz gemäß § 27 Abs. 1 Z 2 anzuwenden. Zahlungen, die von einer Einrichtung zur wirtschaftlichen Selbsthilfe auf Grund einer Vereinbarung mit dem Versicherungsträger geleistet werden, sind auf den Beitrag anzurechnen.
 (2) Für den Kalendermonat, in dem die Pflichtversicherung beginnt, ist der volle Beitrag zu leisten. Ist jedoch in einem Kalendermonat auf Grund einer vorangegangenen Beitragspflicht bereits ein Beitrag in der Kranken- oder Pensionsversicherung nach diesem Bundesgesetz zu entrichten, so beginnt die Beitragspflicht in der Kranken- oder Pensionsversicherung erst mit dem nächsten Monatsersten.
 (3) Beginnt in den Fällen der Fortführung des Betriebes durch die Witwe (den Witwer) die Berechtigung zur Fortführung der Erwerbstätigkeit des verstorbenen Ehegatten (der verstorbenen Ehegattin) oder das Gesellschaftsverhältnis der Witwe (des Witwers) bereits im Monat des Ablebens des Ehegatten (der Ehegattin), so beginnt die Beitragspflicht in der Pensionsversicherung mit dem auf das Ableben des versicherten Ehegatten (der versicherten Ehegattin) folgenden Monatsersten, sofern für den verstorbenen Ehegatten (die verstorbene Ehegattin) im Monat des Ablebens Beitragspflicht bestanden hat. Dies gilt entsprechend für die Fälle des § 115 Abs. 4. Die Beitragspflicht in der Kranken- und Pensionsversicherung endet mit dem Ende der Pflichtversicherung gemäß § 7.
