@@ -2460,7 +2460,7 @@ Bei der Erstattung der Kosten der Krankenbehandlung gemäß § 131 Abs. 1 bis 3 
 (6) In den Fällen der Inanspruchnahme einer Leistung eines Psychotherapeuten (Abs. 1 Z 3) hat der (die) Versicherte an den Vertragspartner für Rechnung des Versicherungsträgers einen Behandlungsbeitrag in der Höhe von 20% des jeweiligen Vertragshonorares zu zahlen, wenn Gesamtverträge nach § 349 Abs. 2 bestehen.
 
 ## § 135a
-<!-- {"label":"§ 135a","id":"NOR40011885","since":"2001-01-01","amended_by":"BGBl. I Nr. 101/2000"} -->
+<!-- {"label":"§ 135a","id":"NOR40016443","since":"2001-01-10"} -->
 
 **Behandlungsbeitrag-Ambulanz**
 § 135a. (1) Für jede Inanspruchnahme einer ambulanten Behandlung nach diesem Abschnitt
@@ -2477,6 +2477,7 @@ ist pro Ambulanzbesuch ein Behandlungsbeitrag zu zahlen. Liegt ein entsprechende
 - 6. wenn Untersuchungs- oder Behandlungsmethoden erforderlich sind, die außerhalb der Krankenanstalt (eigenen Einrichtung) in angemessener Entfernung vom Wohnort des (der) Versicherten nicht in geeigneter Weise oder nur unzureichend zur Verfügung stehen.
 Dies gilt nicht, wenn der Ambulanzbesuch durch schuldhafte Beteiligung an einem Raufhandel bedingt ist oder sich als unmittelbare Folge von Trunkenheit oder Missbrauch von Suchtgiften erweist.
 (3) Ein medizinischer Notfall liegt vor, wenn Lebensgefahr besteht oder wenn die ambulante Behandlung unmittelbar eine stationäre Behandlung nach sich zieht.
+(4) Das Nähere über die Fälle, in denen nach den Abs. 2 und 3 kein Behandlungsbeitrag eingehoben werden darf, wird durch Verordnung des Bundesministers für soziale Sicherheit und Generationen geregelt.
 
 ## § 136
 <!-- {"label":"§ 136","id":"NOR40011886","since":"2000-10-01","amended_by":"BGBl. I Nr. 101/2000"} -->
@@ -2650,7 +2651,7 @@ Ausgenommen davon sind Leistungen im Rahmen der Mutter-Kind-Paß-Untersuchungen,
 (6) § 148 Z 4a ist anzuwenden.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40016451","since":"2001-01-01","amended_by":"BGBl. I Nr. 5/2001"} -->
+<!-- {"label":"§ 150","id":"NOR40016452","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
 
 **Pflegekostenzuschuß des Versicherungsträgers bei Anstaltspflege**
 § 150. (1) War die Anstaltspflege notwendig und unaufschiebbar, so hat der Versicherungsträger dem Versicherten einen Pflegekostenzuschuß zu leisten, wenn
@@ -8299,6 +8300,29 @@ jeweils außer Acht zu lassen. Ferner ist auf die Veränderung des Versichertens
 - 1. dies bis zum Ablauf des 31. Dezember 2001 beantragen und
 - 2. in den letzten 120 Kalendermonaten vor der Antragstellung mindestens 60 Versicherungsmonate erworben haben.
 (6) Die §§ 460b und 460c in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 sind im Falle ihres Inkrafttretens auch auf Bedienstete, die vor dem 1. März 2001 in den Dienst eines Versicherungsträgers (des Hauptverbandes) eingetreten sind, und auf vor dem 1. März 2001 angefallene Leistungen auf Grund des Pensionsrechts nach den Dienstordnungen anzuwenden.
+
+## § 590
+<!-- {"label":"§ 590","id":"NOR40016751","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 5/2001**
+§ 590. (1) Es treten in Kraft:
+- 1. mit 1. Jänner 2001 die §§ 148, 149 Abs. 5 in der Fassung der Z 9 und Abs. 6, 150 Abs. 3 in der Fassung der Z 11, 322a Abs. 1, 2 und 4, 447a Abs. 5 Z 3 und 4 sowie 447f samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001;
+- 1a. mit 1. Jänner 2002 die §§ 149 Abs. 3, 3a, 3b und 5 in der Fassung der Z 9a, 150 Abs. 1 Z 1, Abs. 2 und 3 in der Fassung der Z 11a und 349 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001;
+- 2. rückwirkend mit 1. Oktober 2000 § 567 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001;
+(2) § 447a Abs. 2 Z 2 tritt mit 1. Jänner 2001 außer Kraft.
+(3) Die §§ 63b und 567 Abs. 3 treten mit Ablauf des 31. Dezember 2000 außer Kraft.
+(4) Der Behandlungsbeitrag-Ambulanz ist für das Jahr 2001 erst für Behandlungsfälle ab dem 1. März 2001 einzuheben. Die landesgesetzlichen Ausführungsbestimmungen zu § 148 in der Fassung des Bundesgesetzes BGBl. I Nr. 5/2001 sind innerhalb von sechs Monaten zu erlassen und rückwirkend mit 1. März 2001 in Kraft zu setzen.
+(4a) Am 31. Dezember 2000 geltende, nach § 149 vertraglich festgelegte Verpflegskosten pro Tag für Privatkrankenanstalten, die vom Vertrag zwischen Hauptverband und Wirtschaftskammer Österreich erfasst sind, sind für das Jahr 2001 um 3,3% zu erhöhen.
+(5) Mit Ablauf des 31. Dezember 2004 treten die in § 567 Abs. 2 genannten Bestimmungen in der am 31. Dezember 2004 geltenden Fassung außer Kraft und in der am 31. Dezember 1996 in Geltung gestandenen Fassung – mit Ausnahme der lit. d des § 148 Z 3 sowie der §§ 322a und 447f – wieder in Kraft.
+
+## § 591
+<!-- {"label":"§ 591","id":"NOR40016752","since":"2001-01-10","amended_by":"BGBl. I Nr. 5/2001"} -->
+
+**Zusätzliche Ausgleichszulage 2001**
+§ 591. Personen, die im Februar 2001 Anspruch haben auf
+- 1. eine Ausgleichszulage nach § 293 Abs. 1 lit. a sublit. aa oder
+- 2. eine Ausgleichszulage nach § 293 Abs. 1 lit. a sublit. bb oder lit. b oder lit. c,
+gebührt zu der für Februar 2001 auszuzahlenden Pension eine zusätzliche Ausgleichszulage; diese beträgt 500 S für Personen nach Z 1 und 350 S für Personen nach Z 2. Bei der Ermittlung des Nettoeinkommens (§ 292 Abs. 3) haben die genannten Beträge außer Betracht zu bleiben. § 299 ist für die zusätzliche Ausgleichszulage nicht anzuwenden; der Aufwand ist vom Bund zu tragen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
