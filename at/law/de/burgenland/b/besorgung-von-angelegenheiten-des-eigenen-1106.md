@@ -13,8 +13,9 @@ language_status: "official"
 # Besorgung von Angelegenheiten des eigenen Wirkungsbereiches von Gemeinden aus dem Bereich der örtlichen Baupolizei
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"LBG40018703","since":"1997-08-20","amended_by":"LGBl. Nr. 54/1997"} -->
+<!-- {"label":"Art. 1","id":"LBG40018717","since":"1998-10-24","amended_by":"LGBl. Nr. 68/1998"} -->
 
+Auf Antrag der nachstehenden Gemeinden wird gemäß § 51 Abs. 4 Burgenländische Gemeindeordnung die Besorgung folgender Angelegenheiten des eigenen Wirkungsbereiches dieser Gemeinden aus dem Bereich der örtlichen Baupolizei auf die jeweils angeführte örtlich zuständige Bezirkshauptmannschaft übertragen; diese Übertragung bezieht sich nicht auf bundeseigene Gebäude, die öffentlichen Zwecken dienen (Art. 15 Abs. 5 B-VG):
 - 1. Baubewilligung und Benützungsbewilligung in jenen Fällen, in denen nach der Gewerbeordnung die gewerbebehördliche Genehmigung der Betriebsanlage erforderlich ist. Die Übertragung bezieht sich auf den ganzen Bau, wenn auch nur ein Teil des Baues der gewerbebehördlichen Genehmigungspflicht unterliegt;
 - 2. Baubewilligung und Benützungsbewilligung für Bauten in Grünflächen (§ 16 des Burgenländischen Raumplanungsgesetzes);
 - 3. Bauplatzerklärung den Fällen der Z 1 und 2, soweit eine solche im Zeitpunkt des Antrages auf Erteilung der Baubewilligung noch nicht vorhanden ist;
@@ -23,20 +24,20 @@ language_status: "official"
 Angelegenheiten der Gemeinden Donnerskirchen (bezieht sich nur auf Bauten im Grünland), Großhöflein, Hornstein, Klingenbach, Leithaprodersdorf, Müllendorf, Neufeld an der Leitha, Oslip, Purbach am Neusiedler See, Steinbrunn, Stotzing, Wulkaprodersdorf und Zillingtal
 auf die Bezirkshauptmannschaft Eisenstadt-Umgebung;
 **II. Bezirk Güssing**
-Angelegenheiten der Gemeinden Bocksdorf, Gerersdorf-Sulz, Großbürbisch, Heiligenbrunn, Inzenhof, Kleinmürbisch, Neuberg im Burgenland, Neustift bei Güssing, Stegersbach, Stinatz, Strem, Tschanigraben und Wörterber
+Angelegenheiten der Gemeinden Bocksdorf, Gerersdorf-Sulz, Großmürbisch, Heiligenbrunn, Inzenhof, Kleinmürbisch, Neuberg im Burgenland, Neustift bei Güssing, Stegersbach, Stinatz, Strem, Tschanigraben und Wörterberg
 auf die Bezirkshauptmannschaft Güssing;
 **III. Bezirk Jennersdorf**
-Angelegenheiten der Gemeinden Eltendorf, Heiligenkreuz im Lafnitztal, Minihof-Liebaeu und Neuhaus am Klausenbach
+Angelegenheiten der Gemeinden Eltendorf, Heiligenkreuz im Lafnitztal, Minihof-Liebau und Neuhaus am Klausenbach
 auf die Bezirkshauptmannschaft Jennersdorf;
 **IV. Bezirk Mattersburg**
 Angelegenheiten der Gemeinden Bad Sauerbrunn, Draßburg, Neudörfl, Pöttelsdorf, Pöttsching, Rohrbach bei Mattersburg, Schattendorf, Sieggraben, Wiesen und Zemendorf-Stöttera
 auf die Bezirkshauptmannschaft Mattersburg;
 **V. Bezirk Neusiedl am See**
-Angelegenheiten der Gemeinden Apetlon, Bruckneudorf, Deutsch Jahrndorf, Gattendorf, Halbturn, Möchhof, Neudorf, Potzneusiedl, Weiden am See und Winden am See
+Angelegenheiten der Gemeinden Apetlon, Bruckneudorf, Gattendorf, Mönchhof, Neudorf, Potzneusiedl, Weiden am See und Winden am See
 auf die Bezirkshauptmannschaft Neusiedl am See;
 **VI. Bezirk Oberpullendorf**
-Angelegenheiten der Gemeinden Deutschkreutz, Draßmarkt, Frankenau-Unterpullendorf, Großwarasdorf, Horitschon, Kobersdorf, Lackenbach, Lackendorf, Lockenhaus, Mannersdorf an der Rabnitz, Markt Sankt Martin, Neckenmarkt, Neutal, Nikitsch, Pilgersdorf, Piringsdorf, Ritzung, Steinberg-Dörfl. Unterfrauenhaid, Unterrabnitz-Schwendgraben und Weppersdorf
+Angelegenheiten der Gemeinden Deutschkreutz, Draßmarkt, Frankenau-Unterpullendorf, Großwarasdorf, Horitschon, Kobersdorf, Lackenbach, Lackendorf, Lockenhaus, Mannersdorf an der Rabnitz, Markt Sankt Martin, Neckenmarkt, Neutal, Nikitsch, Pilgersdorf, Piringsdorf, Ritzung, Steinberg-Dörfl, Unterfrauenhaid, Unterrabnitz-Schwendgraben und Weppersdorf
 auf die Bezirkshauptmannschaft Oberpullendorf;
 **VII. Bezirk Oberwart**
-Angelegenheiten der Gemeinden Bad Tatzmannsdorf, Bernstein, Deutsch Schützen-Eisenberg, Hannersdorf , Kemeten, Litzelsdorf, Loipersdorf-Kitzladen, Mariasdorf, Markt allhau, Markt Neuhodis, Obersdorf im Burgenland, Oberwart, Riedlingsdorf, Schachendorf, Stadtschlaining, Unterwart, Weiden bei Rechnitz, Wiesfleck und Wolfau
+Angelegenheiten der Gemeinden Bernstein, Deutsch Schützen-Eisenberg, Hannersdorf , Kemeten (bezieht sich nur auf Bauten im Grünland), Litzelsdorf, Loipersdorf-Kitzladen, Mariasdorf, Markt Allhau, Markt Neuhodis, Obersdorf im Burgenland, Oberwart, Riedlingsdorf (bezieht sich bei Riedlingsdorf nur auf Bauten in Grünflächen), Schachendorf, Stadtschlaining, Unterwart, Weiden bei Rechnitz, Wiesfleck und Wolfau
 auf die Bezirkshauptmannschaft Oberwart.
