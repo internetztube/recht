@@ -109,6 +109,14 @@ language_status: "official"
 § 77. (1) Heilmittel und Heilbehelfe werden in entsprechender Anwendung der §§ 64 und 65 gewährt.
 (2) Als freiwillige Leistungen können von der Versicherungsanstalt auch Behelfe zur Mutter- und Säuglingspflege (Windeln, Einschlagtücher, wasserundurchlässige Einlagen, Hautpuder und dergleichen) beigestellt werden.
 
+## § 79
+<!-- {"label":"§ 79","id":"NOR12095559","since":"1968-07-01","amended_by":"BGBl. Nr. 284/1968"} -->
+
+**Wochengeld**
+§ 79. (1) Das Wochengeld beträgt 70 v. H. der Bemessungsgrundlage nach Abs. 3.
+(2) Im Falle einer Totgeburt gebührt das Wochengeld im Ausmaß von 45 v. H. der Bemessungsgrundlage nach Abs. 3.
+(3) Als Bemessungsgrundlage gilt die Beitragsgrundlage (§ 19) im Monat des Eintrittes des Versicherungsfalles zuzüglich eines Sechstels dieser Beitragsgrundlage, höchstens jedoch eines Sechstels der Höchstbeitragsgrundlage.
+
 ## § 80
 <!-- {"label":"§ 80","id":"NOR12095560","since":"1967-07-01"} -->
 
@@ -278,3 +286,10 @@ language_status: "official"
 - 8. § 18 Abs. 2 des Bundestheaterpensionsgesetzes, BGBl. Nr. 159/1958;
 - 9. § 12 Abs. 1 zweiter Satz des Bundesgesetzes vom 22. März 1961, BGBl. Nr. 98, über Ersatzleistungen an öffentlich Bedienstete während des Karenzurlaubes aus Anlaß der Mutterschaft;
 - 10. § 14 des Bundesgesetzes vom 15. Dezember 1961, BGBl. Nr. 16/1962, mit dem bestimmten obersten Organen der Vollziehung und des Rechnungshofes Ruhebezüge gewährt werden, und das Bundesgesetz vom 29. Feber 1956, BGBl. Nr. 57, über die Bezüge der Mitglieder des Nationalrates und des Bundesrates, bestimmter oberster Organe der Vollziehung und des Präsidenten des Rechnungshofes abgeändert und ergänzt wird.
+
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR12161167","since":"1968-07-01"} -->
+
+**Artikel IV**
+**(Anm.: aus BGBl. Nr. 284/1968, zu BGBl. Nr. 200/1967)**
+Von den im Kalenderjahr 1968 fällig werdenden Sonderzahlungen (§ 21 des Beamten-Kranken- und Unfallversicherungsgesetzes) bis zum Betrag von 9600 S sind Sonderbeiträge zu entrichten.
