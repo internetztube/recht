@@ -2103,6 +2103,19 @@ das Ergebnis der Überprüfung der Krankenräume und der Ausrüstung mit Arznei-
 **Anwendungsbereich**
 § 184. Die Vorschriften dieses Teils gelten für Fahrgastschiffe und Frachtschiffe; für Sonderfahrzeuge nur dann, wenn sie eine ständige Besatzung haben.
 
+## § 185
+<!-- {"label":"§ 185","id":"NOR12149096","since":"1996-01-01","amended_by":"BGBl. Nr. 504/1994"} -->
+
+**Inhalt**
+§ 185. (1) In die Musterrolle nach dem Muster der Anlage 26 ist einzutragen
+- 1. vor Verwendung einer neuen Musterrolle der Name des Schiffes, das Ausstellungsdatum des Seebriefes, das Unterscheidungssignal, der Name des Reeders sowie die allfällige Zahl der zugelassenen Fahrgäste;
+- 2. jedes für den Dienst an Bord angeheuerte Besatzungsmitglied, spätestens vor Antritt seiner ersten Ausfahrt, unter Angabe von Familienname, Vornamen, Geburtsdatum, Geburtsort, Staatsangehörigkeit, Dienststellung, Befähigungsausweis, amtlichem Identitätsausweis oder Seedienstbuch, Hauptwohnsitz und Datum des Dienstantrittes;
+- 3. jede Person, die sich während der Reise an Bord befindet ohne einen Dienst zu versehen und nicht in die Passagierliste aufgenommen ist, unter Angabe von Familienname, Vornamen, Geburtsdatum, Geburtsort, Staatsangehörigkeit, amtlichem Identitätsausweis, Hauptwohnsitz und Datum der Einschiffung.
+(2) Die Eintragungen gemäß Abs. 1 Z 2 bzw. Z 3 sind durch Unterschrift zu bestätigen.
+(3) Beendet ein Besatzungsmitglied den Dienst an Bord, so ist es inder Musterrolle unter Angabe des Datums und der Gründe des Ausscheidens zu streichen.
+(4) Verläßt eine Person gemäß Abs. 1 Z 3 nach Beendigung der Reise das Schiff, so ist sie aus der Musterrolle unter Angabe des Datums zu streichen.
+(5) Die Minderjährigkeit eines Besatzungsmitgliedes ist in der Spalte sonstige Bemerkungen anzuführen.
+
 ## § 186
 <!-- {"label":"§ 186","id":"NOR12149097","since":"1981-04-15"} -->
 
@@ -2147,6 +2160,19 @@ das Ergebnis der Überprüfung der Krankenräume und der Ausrüstung mit Arznei-
 **Nachuntersuchung**
 § 191. (1) Eine neuerliche ärztliche Untersuchung hat stattzufinden, wenn ein Besatzungsmitglied eine schwere Krankheit oder einen schweren Unfall erlitten hat oder wenn er durch sein Verhalten an Bord zur Vermutung Anlaß gibt, daß sein Hör-, Seh- oder Farbenunterscheidungsvermögen abgenommen hat; mindestens jedoch alle fünf Jahre.
 (2) Handelt es sich bei dem Besatzungsmitglied um einen Minderjährigen, so hat eine Nachuntersuchung gemäß Abs. 1 längstens nach einem Jahr stattzufinden.
+
+## § 192
+<!-- {"label":"§ 192","id":"NOR12149103","since":"1996-01-01","amended_by":"BGBl. Nr. 504/1994"} -->
+
+**Inhalt des ärztlichen Zeugnisses**
+§ 192. Über die ärztliche Untersuchung gemäß § 190 ist ein Zeugnis nach dem Muster der Anlage 27 auszustellen, das folgende Angaben zu enthalten hat:
+- 1. Familienname, Vornamen, Geburtsdatum, Geburtsort, Hauptwohnsitz und vorgesehene Verwendung der untersuchten Person;
+- 2. Angaben der untersuchten Person über Unfälle, schwere Erkrankungen, epileptische Anfälle und durchgeführte Impfungen;
+diese Angaben sind von der untersuchten Person durch Unterschrift zu bestätigen;
+- 3. die Ergebnisse der ärztlichen Untersuchung gemäß § 190;
+- 4. Ort und Datum der ärztlichen Untersuchung;
+- 5. Name, Anschrift und Unterschrift des untersuchenden Arztes;
+- 6. die Gültigkeitsdauer des ärztlichen Zeugnisses.
 
 ## § 193
 <!-- {"label":"§ 193","id":"NOR12149104","since":"1981-04-15"} -->
@@ -2239,6 +2265,21 @@ das Ergebnis der Überprüfung der Krankenräume und der Ausrüstung mit Arznei-
 (4) Von der Beibringung eines ärztlichen Zeugnisses kann abgesehen werden, wenn der Bewerber ein im Inland zu Recht bestehendes Befähigungszeugnis für die selbständige Führung von Triebwagen, Kraft- oder Luftfahrzeugen oder ein Kapitäns- oder Schiffsführerpatent für österreichische Binnengewässer vorlegt.
 (5) Bewerbern, die beschränkt körperlich geeignet sind, kann der Befähigungsausweis unter Auflagen erteilt werden. Die Auflagen sind im Befähigungsausweis zu vermerken. Tritt nach dem Erwerb des Befähigungsausweises eine Beschränkung der körperlichen Eignung ein, können nachträglich Auflagen erteilt werden, soweit dadurch die mit dem Mangel der Eignung verbundenen Gefahren ausgeglichen werden können.
 (6) Die seemännische Praxis und die Seefahrterfahrung gemäß Abs. 1 Z 3 sind für den Erwerb des Befähigungsausweises für Küstenfahrt für Motorjachten durch 300 Seemeilen, des Befähigungsausweises für Küstennahe Fahrt für Motorjachten durch 500 Seemeilen, des Befähigungsausweises für Weltweite Fahrt für Motorjachten durch 3 000 Seemeilen, des Befähigungsausweises für Küstenfahrt für Segeljachten durch 800 Seemeilen, des Befähigungsausweises für Küstennahe Fahrt für Segeljachten durch 1 500 Seemeilen und des Befähigungsausweises für Weltweite Fahrt für Segeljachten durch 5 000 Seemeilen, insbesondere durch Verwendung als Schiffsführer oder Wachführer, in Berücksichtigung des Fahrtbereiches, der Größe der Jacht und deren unterschiedlichen Bedienung und Führung bei Tag und Nacht nachzuweisen.
+
+## § 203
+<!-- {"label":"§ 203","id":"NOR12149114","since":"1996-01-01","amended_by":"BGBl. Nr. 504/1994"} -->
+
+**Ansuchen**
+§ 203. (1) Das Ansuchen um Zulassung zur Prüfung ist beim Bundesministerium für Verkehr einzubringen.
+(2) Das Ansuchen gemäß Abs. 1 hat folgende Angaben und Belege zu enthalten:
+- 1. Familienname, Vornamen, Geburtsdatum, Geburtsort, Hauptwohnsitz und Staatsangehörigkeit;
+- 2. Geburts- oder Taufschein;
+- 3. ein Lichtbild (Paßbild) des Bewerbers in der Größe von ca. 3 x 4 cm;
+- 4. ein ärztliches Zeugnis über ausreichendes Hör-, Seh- und Farbenunterscheidungsvermögen;
+- 5. allenfalls ein im Inland zu Recht bestehendes Befähigungszeugnis für die selbständige Führung von Triebwagen, Kraft- oder Luftfahrzeugen oder ein Kapitäns- oder Schiffsführerpatent für österreichische Binnengewässer;
+- 6. bei Bewerbern, die das 19. Lebensjahr noch nicht vollendet haben, die schriftliche Zustimmung des gesetzlichen Vertreters;
+- 7. ein Nachweis über die Ausbildung in Erster-Hilfe-Leistung;
+- 8. eine Bestätigung über die seemännische Praxis und Seefahrterfahrung;
 
 ## § 204
 <!-- {"label":"§ 204","id":"NOR12149115","since":"1981-04-15"} -->
