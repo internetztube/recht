@@ -501,6 +501,16 @@ Allgemeine Pflichten.
 (3) Der Richter hat sich im und außer Dienst vorwurfsfrei zu benehmen und alles zu unterlassen, was das Vertrauen in die richterlichen Amtshandlungen oder die Achtung vor dem Richterstande schmälern könnte. Es ist ihm verboten, einer ausländischen, politische Zwecke verfolgenden Gesellschaft anzugehören.
 (4) Auch im Ruhestand ist der Richter zu einer dem Standesansehen angemessenen Haltung verpflichtet.
 
+## § 58
+<!-- {"label":"§ 58","id":"NOR12094610","since":"1988-01-01","amended_by":"BGBl. Nr. 641/1987"} -->
+
+**Amtsverschwiegenheit**
+§ 58. (1) Der Richter ist über alle ihm ausschließlich aus seiner amtlichen Tätigkeit bekanntgewordenen Tatsachen, deren Geheimhaltung im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, der umfassenden Landesverteidigung, der auswärtigen Beziehungen, im wirtschaftlichen Interesse einer Körperschaft des öffentlichen Rechts, zur Vorbereitung einer Entscheidung oder im überwiegenden Interesse der Parteien geboten ist, gegenüber jedermann, dem er über solche Tatsachen nicht eine dienstliche Mitteilung zu machen hat, zur Verschwiegenheit verpflichtet.
+(2) Hat der Richter vor Gericht oder vor einer Verwaltungsbehörde auszusagen und läßt sich aus der Ladung erkennen, daß der Gegenstand der Aussage der Amtsverschwiegenheit unterliegen könnte, so hat er dies seiner Dienstbehörde zu melden. Die Dienstbehörde hat zu entscheiden, ob der Richter von der Pflicht zur Amtsverschwiegenheit zu entbinden ist. Sie hat dabei das Interesse an der Geheimhaltung gegen das Interesse an der Aussage abzuwägen, wobei der Zweck des Verfahrens sowie der dem Richter allenfalls drohende Schaden zu berücksichtigen sind. Die Dienstbehörde kann die Entbindung unter der Voraussetzung aussprechen, daß die Öffentlichkeit von dem Teil der Aussage, der den Gegenstand der Entbindung bildet, ausgeschlossen wird.
+(3) Läßt sich aus der Ladung nicht erkennen, daß der Gegenstand der Aussage der Amtsverschwiegenheit unterliegen könnte, und stellt sich dies erst bei der Vernehmung des Richters heraus, so hat der Richter die Beantwortung weiterer Fragen zu verweigern. Bei fortdauerndem Interesse an der Aussage hat das Gericht oder die Verwaltungsbehörde die Entbindung des Richters von der Pflicht zur Amtsverschwiegenheit bei der Dienstbehörde zu beantragen. Die Dienstbehörde hat die Entscheidung nach den im Abs. 2 festgelegten Grundsätzen zu treffen.
+(4) Die Pflicht zur Amtsverschwiegenheit besteht im Verhältnis außer Dienst und im Ruhestand sowie nach Auflösung des Dienstverhältnisses unverändert fort.
+(5) Der Richter darf seine Ansicht über die von ihm zu erledigenden Rechtssachen außerdienstlich nicht äußern.
+
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12094611","since":"1962-05-01"} -->
 
@@ -598,7 +608,7 @@ Gehalt des Richteramtsanwärters
 § 65a. Der Gehalt des Richteramtsanwärters beträgt 15 850 S.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR12103659","since":"1987-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
+<!-- {"label":"§ 66","id":"NOR12103661","since":"1988-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 Gehalt des Richters.
 § 66. (1) Der Richter ist bei seiner Ernennung zum Richter in die Gehaltsgruppe I einzureihen. Wenn es jedoch besondere dienstliche Rücksichten geboten erscheinen lassen, kann der Richter durch Verfügung des Bundespräsidenten unmittelbar in eine höhere Gehaltsgruppe eingereiht werden; hiebei ist nach Maßgabe der Bestimmungen über den Vorrückungsstichtag auf die bisherige Berufslaufbahn und auf die künftige Verwendung des Richters Bedacht zu nehmen.
@@ -668,13 +678,13 @@ Dienstalterszulage
 (3) Für die im § 66 Abs. 2 letzter Satz angeführten Richter fällt die Dienstalterszulage mit dem Zeitpunkt an, in dem ihre gemäß § 66 Abs. 3, 4 und 6 bis 9 für die Vorrückung anrechenbare Dienstzeit die für den Anfall der Dienstalterszulage gemäß Abs. 1 erforderliche Dauer erreicht.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12094622","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
+<!-- {"label":"§ 68","id":"NOR12103665","since":"1988-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 Dienstzulage
 § 68. Dem Präsidenten des Landes-, Handels- oder Kreisgerichtes oder des Jugendgerichtshofes gebührt eine ruhegenußfähige Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der Gehaltsstufe 13 der Gehaltsgruppe II. Befindet er sich in einer höheren Gehaltsstufe als der Gehaltsstufe 13, so gebührt ihm diese Dienstzulage im Ausmaß des Unterschiedsbetrages zwischen seinem jeweiligen Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe II.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR12094623","since":"1987-01-01","amended_by":"BGBl. Nr. 237/1987"} -->
+<!-- {"label":"§ 68a","id":"NOR12103666","since":"1988-01-01","amended_by":"BGBl. Nr. 230/1988"} -->
 
 Verwendungszulage
 § 68a. (1) Eine ruhegenußfähige Verwendungszulage gebührt
@@ -1617,7 +1627,7 @@ höchstens die Gehaltsstufe 13. Weiters gebührt abweichend vom Abs. 2 Z 2 dem R
 (8) Die Richter im Evidenzbüro des Obersten Gerichtshofes sind beim Landesgericht für Zivilrechtssachen Wien für die Wahl des Personalsenates wahlberechtigt.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR12161136","since":"1979-03-08"} -->
+<!-- {"label":"Art. 7","id":"NOR12161491","since":"1988-01-01"} -->
 
 **Artikel VII**
 **(Anm.: aus BGBl. Nr. 136/1979, zu BGBl. Nr. 305/1961)**
