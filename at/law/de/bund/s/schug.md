@@ -1227,6 +1227,13 @@ Schulverzeichnisse, Protokolle, Formblätter
 § 78. (1) Im Wege der Durchführung von Schulversuchen darf nur von den Abschnitten 2 bis 9 (ausgenommen die §§ 48 und 49) dieses Bundesgesetzes sowie von den Wahlbestimmungen und der Anzahl der Vertreter durch eine Erhöhung der Zahl der Vertreter (§§ 63a und 64 dieses Bundesgesetzes) sowie von den auf Grund dieser Bestimmungen erlassenen Verordnungen abgewichen werden; im Fall der Erhöhung der Zahl der Vertreter ist die Zahl der Vertreter der einzelnen Gruppen in gleicher Höhe festzusetzen. Auf solche Schulversuche ist § 7 des Schulorganisationsgesetzes sinngemäß anzuwenden; ihre Zahl ist jedoch nicht auf die im § 7 des Schulorganisationsgesetzes genannten Hundertsätze anzurechnen.
 (2) Ferner darf im Rahmen der Schulversuche gemäß Art. II der 4. Schulorganisationsgesetz-Novelle, BGBl. Nr. 234/1971, und gemäß Art. II und III der 5. Schulorganisationsgesetz-Novelle, BGBl. Nr. 323/1975, von den im Abs. 1 genannten Bestimmungen insoweit abgewichen werden, als es die Durchführung dieser Schulversuche erfordert.
 
+## § 78a
+<!-- {"label":"§ 78a","id":"NOR12127425","since":"1998-09-01"} -->
+
+**Schulversuche zur Leistungsbeurteilung**
+§ 78a. (1) An Volksschulen und an Sonderschulen sind alternative Formen der Leistungsbeurteilung zu erproben, wobei die Selbständigkeit der Arbeit, die Erfassung und die Anwendung des Lehrstoffes, die Durchführung der Aufgaben und die Eigenständigkeit der Schüler zu beurteilen sind und unterschiedliche Schülerleistungen zum Ausdruck zu bringen sind. In den Schulversuchen ist vorzusehen, daß auf Verlangen der Erziehungsberechtigten die Beurteilung im Jahreszeugnis jedenfalls durch Noten zu erfolgen hat.
+(2) Auf Schulversuche gemäß Abs. 1 findet § 7 des Schulorganisationsgesetzes mit der Maßgabe Anwendung, daß die Anzahl der Klassen an öffentlichen Schulen, an denen diese Schulversuche durchgeführt werden, 25% der Anzahl der Klassen an öffentlichen Schulen im Bundesgebiet nicht übersteigen.
+
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12121799","since":"1986-09-06"} -->
 
