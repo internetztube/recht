@@ -4007,6 +4007,14 @@ dabei sind auch zu berücksichtigen:
 der Gesamtbemessungsgrundlage begrenzt mit 60% der Gesamtbemessungsgrundlage gebührt. § 139 Abs. 2 dritter und vierter Satz sind anzuwenden.
 (8) § 145 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2000 ist nur auf Versicherungsfälle anzuwenden, in denen der Stichtag nach dem 30. September 2000 liegt. Auf Witwen-(Witwer-)Pensionen mit Stichtag vor dem 1. Oktober 2000 ist § 145 in der vor dem 1. Oktober 2000 geltenden Fassung weiterhin anzuwenden.
 
+## § 287
+<!-- {"label":"§ 287","id":"NOR40015879","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+**Schlussbestimmungen zu Art. 67 des Budgetbegleitgesetzes 2001, BGBl. I Nr. 142/2000**
+§ 287. (1) Die §§ 22 Abs. 3, 27b, 27c samt Überschrift, 29 Abs. 1a und 2, 33 Abs. 9, 36 Abs. 1 sowie 144 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2001 in Kraft.
+(2) Die §§ 198 Abs. 1 und 284 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten rückwirkend mit 1. Juli 2000 in Kraft.
+(3) § 33 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 ist auch auf Personen anzuwenden, die bereits am 31. Dezember 2000 in der Pensionsversicherung weiterversichert sind und einen nahen Angehörigen (eine nahe Angehörige) mit Anspruch auf Pflegegeld in Höhe der Stufe 4 im Sinne der genannten Bestimmung pflegen, wenn sie dies bis zum Ablauf des 31. Dezember 2001 beim zuständigen Pensionsversicherungsträger beantragen. Diesfalls wird der Beitragsteil in der Höhe von 12,55% der Beitragsgrundlage ab 1. Jänner 2001 aus Mitteln des Bundes getragen; die zu viel gezahlten Beiträge sind den Weiterversicherten zu erstatten. Wird der Antrag später gestellt, so erfolgt die Beitragstragung aus Mitteln des Bundes erst ab dem der Antragstellung folgenden Monatsersten.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
