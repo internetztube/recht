@@ -38,6 +38,14 @@ gebührt;
 genannten Organe oder Funktionäre,
 wenn das Erwerbseinkommen die jeweils geltende Geringfügigkeitsgrenze gemäß § 5 Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, übersteigt.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40031424","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+
+**Mitwirkung der Abgabenbehörden des Bundes hinsichtlich der Erwerbseinkommen**
+§ 1a. (1) Die Abgabenbehörden des Bundes haben den dieses Gesetz vollziehenden Einrichtungen auf Verlangen und nach Maßgabe des Abs. 3 Daten über die Höhe der zum Erwerbseinkommen nach § 1 Z 4 zählenden Einkünfte sowie Name (Familienname und Vorname), Sozialversicherungsnummer und Anschrift des Steuerpflichtigen zu übermitteln.
+(2) Die übermittelten Daten dürfen nur zur Feststellung des Anspruches auf Teilpension nach diesem Bundesgesetz verwendet werden und sind, sobald sie nicht mehr benötigt werden, zu löschen oder zu vernichten.
+(3) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung der in Abs. 1 genannten Daten sind vom Bundesminister für Finanzen nach Maßgabe der technisch-organisatorischen Möglichkeiten mit Verordnung zu bestimmen.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40020841","since":"2002-01-01","amended_by":"BGBl. I Nr. 86/2001"} -->
 
@@ -132,10 +140,11 @@ bis einschließlich 1. Oktober 1940 ............... 720.
 § 8. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung, in Angelegenheiten jedoch, die nur den Wirkungsbereich einer Bundesministerin oder eines Bundesministers betreffen, diese Bundesministerin oder dieser Bundesminister betraut.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40020549","since":"2001-08-01","amended_by":"BGBl. I Nr. 86/2001"} -->
+<!-- {"label":"§ 9","id":"NOR40031426","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
 **Inkrafttreten**
 § 9. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
 (2) § 2 Abs. 2 Z 3 lit. a und b in der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 tritt mit 1. Jänner 2001 in Kraft.
 (3) § 2 Abs. 2 Z 3 und § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2001 treten mit 1. Jänner 2001 in Kraft.
-(4) § 2 Abs. 2 Z 3 lit. a und b und § 3 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2002 in Kraft. Die im § 2 Z 3 angeführten Eurobeträge sind mit Wirkung ab 1. Jänner 2002 rückwirkend ab 1. Jänner 2001 gemäß § 5 zu valorisieren.
+(4) § 2 Abs. 2 Z 3 lit. a und b und § 3 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 treten mit 1. Jänner 2002 in Kraft. Die im § 2 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 gemäß § 5 zu vervielfachen.
+(5) § 1 Z 4 lit. b und § 6 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 treten am 1. Jänner 2003 in Kraft.
