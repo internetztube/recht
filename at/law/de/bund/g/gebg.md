@@ -1034,7 +1034,7 @@ Wechsel
 (4) Bescheide, mit denen die Bewilligung zur Selbstberechnung der Hundertsatzgebühren gemäß § 3 Abs. 4 erteilt worden sind und die dem § 33 Tarifpost 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 28/1999 entgegenstehen, verlieren insoweit mit dessen Inkrafttreten ihre Wirkung.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40013789","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 37","id":"NOR40017730","since":"2001-04-28","amended_by":"BGBl. I Nr. 44/2001"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
@@ -1044,6 +1044,7 @@ Wechsel
 (6) § 14 Tarifpost 9 Abs. 1, 2 und 5 sowie Tarifpost 16 Abs. 1 bis 3 und 5, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2000, treten mit 1. Juni 2000 in Kraft und sind auf alle Sachverhalte anzuwenden, bei denen die Eingabe um Ausstellung der betreffenden Schrift oder um Vornahme der betreffenden Amtshandlung nach dem 31. Mai 2000 eingebracht wird. § 14 Tarifpost 9 Abs. 1, 2 und 5 sowie Tarifpost 16 Abs. 1 bis 3 und 5, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 26/2000, sind letztmalig auf Sachverhalte anzuwenden, bei denen die Eingabe um Ausstellung der betreffenden Schrift oder um Vornahme der betreffenden Amtshandlung vor dem 1. Juni 2000 eingebracht wird.
 (7) § 14 Tarifpost 6 Abs. 5 Z 26 und Tarifpost 14 Abs. 2 Z 24 treten mit 1. Juli 2000 in Kraft und sind auf alle Sachverhalte anzuwenden, in denen die Gebührenschuld nach dem 30. Juni 2000 entsteht.
 (8) § 14 Tarifpost 6 Abs. 5 Z 11 und Tarifpost 14 Abs. 2 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 ist auf alle Sachverhalte anzuwenden, in denen die Gebührenschuld nach dem 31. Dezember 2000 entsteht. § 14 Tarifpost 6 Abs. 5 Z 11 und Tarifpost 14 Abs. 2 Z 6 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 142/2000 ist auf alle Sachverhalte anzuwenden, in denen die Gebührenschuld vor dem 1. Jänner 2001 entsteht.
+(7) [Anm.: richtig: (9)] § 14 Tarifpost 9 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2001 tritt mit 1. Mai 2001 in Kraft.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
