@@ -76,9 +76,9 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (7) Der Anspruch auf die Ausgleichszahlung geht auf die Kinder, für die sie zu gewähren ist, über, wenn der Anspruchsberechtigte vor rechtzeitiger Geltendmachung des Anspruches gestorben ist. Sind mehrere anspruchsberechtigte Kinder vorhanden, ist die Ausgleichszahlung durch die Anzahl der anspruchsberechtigten Kinder zu teilen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40013665","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 5","id":"NOR40019302","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
 
-§ 5. (1) Für ein Kalenderjahr, das nach dem Kalenderjahr liegt, in dem das Kind das 18. Lebensjahr vollendet hat und in dem es ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) bezogen hat, das den Betrag von 120 000 S übersteigt, besteht kein Anspruch auf Familienbeihilfe, wobei § 10 Abs. 2 nicht anzuwenden ist. Bei der Ermittlung des zu versteuernden Einkommens des Kindes bleiben außer Betracht:
+§ 5. (1) Für ein Kalenderjahr, das nach dem Kalenderjahr liegt, in dem das Kind das 18. Lebensjahr vollendet hat und in dem es ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) bezogen hat, das den Betrag von 8 725 € übersteigt, besteht kein Anspruch auf Familienbeihilfe, wobei § 10 Abs. 2 nicht anzuwenden ist. Bei der Ermittlung des zu versteuernden Einkommens des Kindes bleiben außer Betracht:
 - a) das zu versteuernde Einkommen, das vor oder nach Zeiträumen erzielt wird, für die Anspruch auf Familienbeihilfe besteht; hiebei bleibt das zu versteuernde Einkommen für Zeiträume nach § 2 Abs. 1 lit. d unberücksichtigt,
 - b) Entschädigungen aus einem anerkannten Lehrverhältnis,
 - c) Waisenpensionen und Waisenversorgungsgenüsse.
@@ -87,7 +87,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (4) Kein Anspruch auf Familienbeihilfe besteht für Kinder, für die Anspruch auf eine gleichartige ausländische Beihilfe besteht. Die Gewährung einer Ausgleichszahlung (§ 4 Abs. 2) wird dadurch nicht ausgeschlossen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40013666","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 6","id":"NOR40019303","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
 
 § 6. (1) Anspruch auf Familienbeihilfe haben auch minderjährige Vollwaisen, wenn
 - a) sie im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben,
@@ -104,7 +104,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 - f) In dem Monat, in dem sie das 26. Lebensjahr vollenden, den Präsenz- oder Ausbildungsdienst oder Zivildienst leisten oder davor geleistet haben, bis längstens zur Vollendung des 27. Lebensjahres, sofern sie nach Ableistung des Präsenz- oder Ausbildungsdienstes oder Zivildienstes für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist; Vollwaisen die eine in § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, jedoch nur im Rahmen der in § 2 Abs. 1 lit. b vorgesehenen Studiendauer,
 - g) erheblich behindert sind (§ 8 Abs. 5), das 27. Lebensjahr noch nicht vollendet haben und für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist; § 2 Abs. 1 lit. b zweiter bis letzter Satz sind nicht anzuwenden,
 - h) sich in dem Monat, in dem sie das 26. Lebensjahr vollenden, in Berufsausbildung befinden und die vor Vollendung des 26. Lebensjahres ein Kind geboren haben oder an dem Tag, an dem sie das 26. Lebensjahr vollenden, schwanger sind, bis längstens zur Vollendung des 27. Lebensjahres; Kinder, die eine in § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, jedoch nur im Rahmen der in § 2 Abs. 1 lit. b vorgesehenen Studiendauer.
-(3) Für ein Kalenderjahr, das nach dem Kalenderjahr liegt, in dem die Vollwaise das 18. Lebensjahr vollendet hat und in dem sie ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) bezogen hat, das den Betrag von 120 000 S übersteigt, besteht kein Anspruch auf Familienbeihilfe, wobei § 10 Abs. 2 nicht anzuwenden ist. Bei der Ermittlung des zu versteuernden Einkommens der Vollwaise bleiben außer Betracht:
+(3) Für ein Kalenderjahr, das nach dem Kalenderjahr liegt, in dem die Vollwaise das 18. Lebensjahr vollendet hat und in dem sie ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) bezogen hat, das den Betrag von 8 725 € übersteigt, besteht kein Anspruch auf Familienbeihilfe, wobei § 10 Abs. 2 nicht anzuwenden ist. Bei der Ermittlung des zu versteuernden Einkommens der Vollwaise bleiben außer Betracht:
 - a) das zu versteuernde Einkommen, das vor oder nach Zeiträumen erzielt wird, für die Anspruch auf Familienbeihilfe besteht; hiebei bleibt das zu versteuernde Einkommen für Zeiträume nach § 2 Abs. 1 lit. d unberücksichtigt,
 - b) Entschädigungen aus einem anerkannten Lehrverhältnis,
 - c) Waisenpensionen und Waisenversorgungsgenüsse.
@@ -117,24 +117,19 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12114289","since":"2000-01-01","amended_by":"BGBl. I Nr. 79/1998"} -->
+<!-- {"label":"§ 8","id":"NOR40019304","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
-(2) Ab 1. Jänner 1999 beträgt die Familienbeihilfe für jedes Kind 1 425 S. Die Familienbeihilfe erhöht sich für jedes Kind ab Beginn des Kalendermonats, in dem das Kind das 10. Lebensjahr vollendet, um monatlich 250 S; sie erhöht sich weiters ab Beginn des Kalendermonats, in dem das Kind das 19. Lebensjahr vollendet, um monatlich 300 S. Diese Beträge gelten für eine Vollwaise (§ 6) entsprechend.
-(3) Ab 1. Jänner 2000 beträgt die Familienbeihilfe monatlich für
-| ab dem Monat der Geburt | ab dem Monat, in dem das Kind das 10. Lebensjahr vollendet | ab dem Monat, in dem das Kind das 19. Lebensjahr vollendet |
-| das 1. Kind | 1 450 S | 1 700 S | 2 000 S |
-| das 2. Kind | 1 625 S | 1 875 S | 2 175 S |
-| das 3. und jedes weitere Kind | 1 800 S | 2 050 S | 2 350 S |
-Die Beträge für das erste Kind gelten für eine Vollwaise (§ 6) entsprechend.
-(4) Ab 1. Jänner 1999 erhöht sich die Familienbeihilfe für jedes Kind, das erheblich behindert ist, monatlich um 1 775 S. Ab 1. Jänner 2000 erhöht sich die Familienbeihilfe für jedes Kind, das erheblich behindert ist, monatlich um 1 800 S.
+(2) Ab 1. Jänner 2002 beträgt die Familienbeihilfe für jedes Kind monatlich 105,4 €; sie erhöht sich für jedes Kind ab Beginn des Kalendermonats, in dem dieses das 10. Lebensjahr vollendet, um monatlich 18,2 €; sie erhöht sich weiters ab Beginn des Kalendermonats, in dem das Kind das 19. Lebensjahr vollendet, um monatlich 21,8 €. Diese Beträge gelten für eine Vollwaise (§ 6) entsprechend.
+(3) Wird ab 1. Jänner 2002 für zwei Kinder die Familienbeihilfe bezogen, erhöht sich der Gesamtbetrag an Familienbeihilfe um monatlich 12,8 € und erhöht sich darüber hinaus ab dem dritten Kind, für das Familienbeihilfe bezogen wird, um monatlich 25,5 € pro Kind.
+(4) Ab 1. Jänner 2002 erhöht sich die Familienbeihilfe für jedes Kind, das erheblich behindert ist, monatlich um 131 €.
 (5) Als erheblich behindert gilt ein Kind, bei dem eine nicht nur vorübergehende Funktionsbeeinträchtigung im körperlichen, geistigen oder psychischen Bereich oder in der Sinneswahrnehmung besteht. Als nicht nur vorübergehend gilt ein Zeitraum von voraussichtlich mehr als drei Jahren. Der Grad der Behinderung muß mindestens 50 vH betragen, soweit es sich nicht um ein Kind handelt, das voraussichtlich dauernd außerstande ist, sich selbst den Unterhalt zu verschaffen. Für die Einschätzung des Grades der Behinderung sind die Vorschriften der §§ 7 und 9 Abs. 1 des Kriegsopferversorgungsgesetzes 1957, BGBl. Nr. 152 in der jeweils geltenden Fassung, und die diesbezügliche Verordnung des Bundesministeriums für soziale Verwaltung vom 9. Juni 1965, BGBl. Nr. 150 in der jeweils geltenden Fassung, anzuwenden. Die erhebliche Behinderung ist spätestens nach fünf Jahren neu festzustellen, soweit nicht Art und Umfang eine Änderung ausschließen.
 (6) Der Grad der Behinderung oder die voraussichtlich dauernde Unfähigkeit, sich selbst den Unterhalt zu verschaffen, ist durch eine Bescheinigung eines inländischen Amtsarztes, einer inländischen Universitätsklinik, einer Fachabteilung einer inländischen Krankenanstalt oder eines Mobilen Beratungsdienstes der Bundesämter für Soziales und Behindertenwesen nachzuweisen. Kann auf Grund dieser Bescheinigung die erhöhte Familienbeihilfe nicht gewährt werden, hat das Finanzamt einen Bescheid zu erlassen. Zur Entscheidung über eine Berufung gegen diesen Bescheid hat die Finanzlandesdirektion ein Gutachten des nach dem Wohnsitz des Berufungswerbers zuständigen Bundesamtes für Soziales und Behindertenwesen einzuholen. Benötigt das Bundesamt für Soziales und Behindertenwesen hiefür ein weiteres Sachverständigengutachten, sind die diesbezüglichen Kosten aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu ersetzen.
 (7) Die Abs. 4 bis 6 gelten sinngemäß für Vollwaisen, die gemäß § 6 Anspruch auf Familienbeihilfe haben.
 (Anm.: Abs. 8 aufgehoben durch BGBl. Nr. 201/1996)
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12114291","since":"2000-01-01","amended_by":"BGBl. I Nr. 79/1998"} -->
+<!-- {"label":"§ 9","id":"NOR40022121","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 § 9. Zusätzlich zur Familienbeihilfe haben Personen unter folgenden Voraussetzungen (§§ 9a bis 9d) Anspruch auf einen Mehrkindzuschlag. Der Mehrkindzuschlag steht für jedes ständig im Bundesgebiet lebende dritte und weitere Kind zu, für das Familienbeihilfe gewährt wird. Ab 1. Jänner 1999 beträgt der Mehrkindzuschlag monatlich 200 S für das dritte und jedes weitere Kind. Ab 1. Jänner 2000 beträgt der Mehrkindzuschlag 400 S monatlich für das dritte und jedes weitere Kind.
 
@@ -212,9 +207,9 @@ Die Beträge für das erste Kind gelten für eine Vollwaise (§ 6) entsprechend.
 § 28. Die zur Durchführung von Verfahren nach den Bestimmungen dieses Abschnittes erforderlichen Eingaben und Amtshandlungen sowie die Entscheidungen in diesen Verfahren sind von den Stempelgebühren sowie von den Gerichts- und Justizverwaltungsgebühren befreit.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12095394","since":"1968-01-01"} -->
+<!-- {"label":"§ 29","id":"NOR40019305","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
 
-§ 29. (1) Eine Verwaltungsübertretung begeht und wird mit einer Geldstrafe bis zu 5000 S oder mit Arrest bis zu zwei Wochen bestraft:
+§ 29. (1) Eine Verwaltungsübertretung begeht und wird mit einer Geldstrafe bis zu 360 € oder mit Arrest bis zu zwei Wochen bestraft:
 - a) wer vorsätzlich oder grob fahrlässig die gemäß § 25 vorgesehene Meldung nicht rechtzeitig erstattet und dadurch einen unrechtmäßigen Bezug von Familienbeihilfe bewirkt,
 - b) wer Familienbeihilfe vorsätzlich oder grob fahrlässig zu Unrecht bezieht,
 - c) wer vorsätzlich oder grob fahrlässig Familienbeihilfe entgegen den Vorschriften dieses Bundesgesetzes auszahlt und hiefür Ersatzansprüche (§ 22) geltend macht,
@@ -249,17 +244,17 @@ und der Schulweg mindestens 2 km lang ist. Behinderte Vollwaisen haben auch dann
 (2) Kein Anspruch auf Schulfahrtbeihilfe besteht für den Besuch von Lehrveranstaltungen, die nur fallweise stattfinden.
 
 ## § 30c
-<!-- {"label":"§ 30c","id":"NOR40013669","since":"2001-08-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 30c","id":"NOR40019306","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
 
 § 30c. (1) Die Schulfahrtbeihilfe beträgt, wenn der Schulweg nicht länger als 10 km ist und
-- a) an einem Schultag oder an zwei Schultagen in der Woche zurückgelegt wird, monatlich 60 S,
-- b) an drei oder vier Schultagen in der Woche zurückgelegt wird, monatlich 120 S,
-- c) an mehr als vier Schultagen in der Woche zurückgelegt wird, monatlich 180 S.
+- a) an einem Schultag oder an zwei Schultagen in der Woche zurückgelegt wird, monatlich 4,4 €,
+- b) an drei oder vier Schultagen in der Woche zurückgelegt wird, monatlich 8,8 €,
+- c) an mehr als vier Schultagen in der Woche zurückgelegt wird, monatlich 13,1 €.
 (2) Die Schulfahrtbeihilfe beträgt, wenn der Schulweg länger als 10 km ist und
-- a) an einem Schultag oder an zwei Schultagen in der Woche zurückgelegt wird, monatlich 90 S,
-- b) an drei oder vier Schultagen in der Woche zurückgelegt wird, monatlich 180 S,
-- c) an mehr als vier Schultagen in der Woche zurückgelegt wird, monatlich 270 S.
-(3) Werden für die Benutzung eines öffentlichen Verkehrsmittels durch den Schüler höhere Kosten als die in den Abs. 1 und 2 vorgesehenen Pauschbeträge nachgewiesen, so richtet sich die monatliche Schulfahrtbeihilfe nach der Höhe der in einem Kalendermonat tarifmäßig, aber höchstens im Ausmaß des für den maßgeblichen Schulweg geltenden Verrechnungstarifes (§ 29 ÖPNRV-G 1999 in der Fassung BGBl. I Nr. 204/1999) notwendig aufgelaufenen Kosten, abzüglich eines Selbstbehaltes von 270 S für jedes Schuljahr. Geleistete Eigenanteile des Schülers für das jeweilige Schuljahr sind auf diesen Selbstbehalt anzurechnen. Steht ein geeignetes öffentliches Verkehrsmittel nicht zur Verfügung, erhöhen sich die in den Abs. 1 und 2 vorgesehenen Pauschbeträge um 100 vH.
+- a) an einem Schultag oder an zwei Schultagen in der Woche zurückgelegt wird, monatlich 6,6 €,
+- b) an drei oder vier Schultagen in der Woche zurückgelegt wird, monatlich 13,1 €,
+- c) an mehr als vier Schultagen in der Woche zurückgelegt wird, monatlich 19,7 €.
+(3) Werden für die Benutzung eines öffentlichen Verkehrsmittels durch den Schüler höhere Kosten als die in den Abs. 1 und 2 vorgesehenen Pauschbeträge nachgewiesen, so richtet sich die monatliche Schulfahrtbeihilfe nach der Höhe der in einem Kalendermonat tarifmäßig, aber höchstens im Ausmaß des für den maßgeblichen Schulweg geltenden Verrechnungstarifes (§ 29 ÖPNRV-G 1999 in der Fassung BGBl. I Nr. 204/1999) notwendig aufgelaufenen Kosten, abzüglich eines Selbstbehaltes von 19,6 € für jedes Schuljahr. Geleistete Eigenanteile des Schülers für das jeweilige Schuljahr sind auf diesen Selbstbehalt anzurechnen. Steht ein geeignetes öffentliches Verkehrsmittel nicht zur Verfügung, erhöhen sich die in den Abs. 1 und 2 vorgesehenen Pauschbeträge um 100 vH.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 297/1995)
 
 ## § 30d
@@ -277,12 +272,12 @@ und der Schulweg mindestens 2 km lang ist. Behinderte Vollwaisen haben auch dann
 (4) Die Schulfahrtbeihilfe wird für ein Schuljahr nur einmal, nach Ablauf des Unterrichtsjahres gewährt.
 
 ## § 30f
-<!-- {"label":"§ 30f","id":"NOR12111652","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 30f","id":"NOR40019307","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
 
-§ 30f. (1) Der Bundesminister für Jugend und Familie ist ermächtigt, mit Verkehrsunternehmen des öffentlichen Verkehrs Verträge abzuschließen, wonach der Bund den Verkehrsunternehmen die im Tarif jeweils vorgesehenen Fahrpreise für die Beförderung der Schüler zur und von der Schule ersetzt, wenn sich die Verkehrsunternehmen verpflichten, einen Fahrausweis zur freien Beförderung der Schüler gegen Nachweis eines geleisteten Eigenanteiles des Schülers am Fahrpreis in Höhe von 270 S für jedes Schuljahr an den Schüler auszugeben, wobei der nach Abs. 3 vom Schüler geleistete Eigenanteil für dieses Schuljahr anzurechnen ist. Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen zu ermitteln; eine Pauschalierung des Fahrpreisersatzes ist zulässig. Soweit der Fahrpreisersatz nicht der Umsatzsteuer nach dem Umsatzsteuergesetz unterliegt, vermindert er sich um den entsprechenden Betrag.
+§ 30f. (1) Der Bundesminister für Jugend und Familie ist ermächtigt, mit Verkehrsunternehmen des öffentlichen Verkehrs Verträge abzuschließen, wonach der Bund den Verkehrsunternehmen die im Tarif jeweils vorgesehenen Fahrpreise für die Beförderung der Schüler zur und von der Schule ersetzt, wenn sich die Verkehrsunternehmen verpflichten, einen Fahrausweis zur freien Beförderung der Schüler gegen Nachweis eines geleisteten Eigenanteiles des Schülers am Fahrpreis in Höhe von 19,6 € für jedes Schuljahr an den Schüler auszugeben, wobei der nach Abs. 3 vom Schüler geleistete Eigenanteil für dieses Schuljahr anzurechnen ist. Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen zu ermitteln; eine Pauschalierung des Fahrpreisersatzes ist zulässig. Soweit der Fahrpreisersatz nicht der Umsatzsteuer nach dem Umsatzsteuergesetz unterliegt, vermindert er sich um den entsprechenden Betrag.
 (2) Der Fahrpreisersatz darf nur für Fahrten zwischen der Wohnung im Inland und der Schule sowie nur für Schüler geleistet werden, für die eine Schulbestätigung im Sinne des § 30e Abs. 3 beigebracht wird, und für die, sofern sie volljährig sind, Familienbeihilfe bezogen wird. Die Leistung des Fahrpreisersatzes ist bei Schülern, die nicht die österreichische Staatsbürgerschaft besitzen, überdies davon abhängig zu machen, daß eine Bestätigung des Finanzamtes beigebracht wird, wonach für den Schüler Familienbeihilfe bezogen wird. Für die Erlangung der Schülerfreifahrt ist überdies ein Antrag des Erziehungsberechtigten erforderlich, wenn der Schüler minderjährig ist.
 (3) Der Bundesminister für Jugend und Familie ist weiters ermächtigt,
-- a) mit Verkehrsunternehmen, die Schüler im Gelegenheitsverkehr zur und von der Schule befördern, Verträge abzuschließen, wonach der Bund die Kosten für die Schülerbeförderung unter Beachtung des Umsatzsteuergesetzes übernimmt, wenn für die Schülerbeförderung kein geeignetes öffentliches Verkehrsmittel zur Verfügung steht und sich der Erziehungsberechtigte des zu befördernden Schülers dazu verpflichtet, für diese Beförderung einen Pauschalbetrag von 270 S als Eigenanteil für jedes Schuljahr an das jeweilige Verkehrsunternehmen zu leisten, wodurch sich die vom Bund zu leistende Gesamtvergütung entsprechend verringert,
+- a) mit Verkehrsunternehmen, die Schüler im Gelegenheitsverkehr zur und von der Schule befördern, Verträge abzuschließen, wonach der Bund die Kosten für die Schülerbeförderung unter Beachtung des Umsatzsteuergesetzes übernimmt, wenn für die Schülerbeförderung kein geeignetes öffentliches Verkehrsmittel zur Verfügung steht und sich der Erziehungsberechtigte des zu befördernden Schülers dazu verpflichtet, für diese Beförderung einen Pauschalbetrag von 19,6 € als Eigenanteil für jedes Schuljahr an das jeweilige Verkehrsunternehmen zu leisten, wodurch sich die vom Bund zu leistende Gesamtvergütung entsprechend verringert,
 - b) den Gemeinden oder Schulerhaltern die Kosten, die ihnen für die Schülerbeförderung entstehen, zu ersetzen. Der Kostenersatz darf die Höhe der Kosten nicht übersteigen, die bei Abschluß eines Vertrages gemäß lit. a nach Abzug des vom Erziehungsberechtigten an das Verkehrsunternehmen zu leistenden Eigenanteiles für den Bund entstehen würden.
 (4) Eine Teilnahme des Schülers an einer Schülerfreifahrt nach Abs. 1 und Abs. 3 ist nur auf jenen Strecken zulässig, auf denen der Schüler keine andere Beförderung unentgeltlich in Anspruch nehmen kann. In Verträgen nach den Abs. 1 und 3 lit. a dürfen nur Schüler begünstigt werden, die Schulen im Sinne des § 30a Abs. 1 lit. a bis c besuchen; desgleichen darf ein Kostenersatz nach Abs. 3 lit. b nur für Schüler geleistet werden, die Schulen im Sinne des § 30a Abs. 1 lit. a bis c besuchen. Eine Kostenübernahme nach Abs. 3 ist nur für Fahrten der Schüler zwischen der Wohnung im Inland und der Schule zulässig; für Schüler, die nicht die österreichische Staatsbürgerschaft besitzen, ist eine Kostenübernahme nach Abs. 3 überdies nur zulässig, wenn für den Schüler Familienbeihilfe bezogen wird.
 (5) In Verträgen nach den Abs. 1 und 3 hat sich der Bundesminister für Familie, Jugend und Konsumentenschutz auszubedingen, daß sich die Verkehrsunternehmen zur Rechnungslegung und Auskunfterteilung verpflichten und den Organen des Bundes die Überprüfung der Unterlagen gestatten, auf die sich der Fahrpreis oder Fahrpreisersatz gründet. Der Abschluß eines Vertrages nach Abs. 3 lit. a kann überdies davon abhängig gemacht werden, daß der Schulerhalter die Notwendigkeit der Schülerbeförderung bestätigt und die Namen, die Staatsbürgerschaft und die Anschriften der zu befördernden Schüler sowie das in Frage kommende Verkehrsunternehmen bekannt gibt.
@@ -296,12 +291,12 @@ und der Schulweg mindestens 2 km lang ist. Behinderte Vollwaisen haben auch dann
 (3) Insoweit dem Bund für die Anschaffung der Erlagscheine für den Selbstbehalt, für Vordrucke, Richtlinien, eine EDV-unterstützte Vollziehung der Fahrpreisersätze und Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen, Sektion B, zu tragen.
 
 ## § 30h
-<!-- {"label":"§ 30h","id":"NOR12111654","since":"1996-09-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 30h","id":"NOR40019308","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
 
 § 30h. (1) Zu Unrecht bezogene Schulfahrtbeihilfe ist zurückzuzahlen.
-(2) Der Schüler hat den von der Republik Österreich für eine Schülerfreifahrt geleisteten Fahrpreis (§ 30f Abs. 1 und 2) zu ersetzen, wenn er die Schülerfreifahrt durch unwahre Angaben erlangt hat oder weiter in Anspruch genommen hat, obwohl die Voraussetzungen weggefallen sind. Für diese Ersatzpflicht des Schülers haftet der Erziehungsberechtigte, wenn der Schüler noch minderjährig ist. Über die Verpflichtung zum Ersatz entscheidet die nach dem Wohnsitz oder gewöhnlichen Aufenthalt des Schülers zuständige Finanzlandesdirektion, wobei von der Festsetzung eines Ersatzes ganz oder teilweise Abstand genommen werden kann, wenn der Ersatz im Einzelfall den Betrag von 1 000 S nicht übersteigt. Gegen die Entscheidung der Finanzlandesdirektion ist die Berufung an das Bundesministerium für Jugend und Familie zulässig. Die Bestimmungen der Bundesabgabenordnung sind sinngemäß anzuwenden.
+(2) Der Schüler hat den von der Republik Österreich für eine Schülerfreifahrt geleisteten Fahrpreis (§ 30f Abs. 1 und 2) zu ersetzen, wenn er die Schülerfreifahrt durch unwahre Angaben erlangt hat oder weiter in Anspruch genommen hat, obwohl die Voraussetzungen weggefallen sind. Für diese Ersatzpflicht des Schülers haftet der Erziehungsberechtigte, wenn der Schüler noch minderjährig ist. Über die Verpflichtung zum Ersatz entscheidet die nach dem Wohnsitz oder gewöhnlichen Aufenthalt des Schülers zuständige Finanzlandesdirektion, wobei von der Festsetzung eines Ersatzes ganz oder teilweise Abstand genommen werden kann, wenn der Ersatz im Einzelfall den Betrag von 73 € nicht übersteigt. Gegen die Entscheidung der Finanzlandesdirektion ist die Berufung an das Bundesministerium für Jugend und Familie zulässig. Die Bestimmungen der Bundesabgabenordnung sind sinngemäß anzuwenden.
 (3) Die Oberbehörden sind ermächtigt, in Ausübung des Aufsichtsrechtes die nachgeordneten Abgabenbehörden anzuweisen, von der Rückforderung der zu Unrecht bezogenen Schulfahrtbeihilfe (Abs. 1) sowie vom Ersatz des für eine Schülerfreifahrt geleisteten Fahrpreises (Abs. 2) abzusehen, wenn die Rückforderung bzw. die Geltendmachung des Ersatzanspruches unbillig wäre.
-(4) Wer vorsätzlich oder grob fahrlässig Schulfahrtbeihilfe zu Unrecht bezieht oder durch unwahre Angaben einen Schülerfreifahrausweis zu Unrecht erlangt, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür mit einer Geldstrafe bis zu 5000 S zu bestrafen. Der Versuch ist strafbar. Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1950) beträgt zwei Jahre.
+(4) Wer vorsätzlich oder grob fahrlässig Schulfahrtbeihilfe zu Unrecht bezieht oder durch unwahre Angaben einen Schülerfreifahrausweis zu Unrecht erlangt, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür mit einer Geldstrafe bis zu 360 € zu bestrafen. Der Versuch ist strafbar. Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1950) beträgt zwei Jahre.
 
 ## § 30i
 <!-- {"label":"§ 30i","id":"NOR12095404","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
@@ -310,15 +305,15 @@ und der Schulweg mindestens 2 km lang ist. Behinderte Vollwaisen haben auch dann
 (2) Die zur Durchführung von Verfahren nach den Bestimmungen dieses Abschnittes erforderlichen Schriften sowie die Schulbestätigungen gemäß § 30e Abs. 3 sind von den Stempelgebühren befreit.
 
 ## § 30j
-<!-- {"label":"§ 30j","id":"NOR12116968","since":"1998-11-15","amended_by":"BGBl. I Nr. 23/1999"} -->
+<!-- {"label":"§ 30j","id":"NOR40019309","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
 
 **Abschnitt Ib**
 **Freifahrten und Fahrtenbeihilfe für Lehrlinge**
 § 30j. (1) Der Bundesminister für Jugend und Familie ist ermächtigt, mit Verkehrsunternehmen des öffentlichen Verkehrs Verträge abzuschließen, wonach der Bund den Verkehrsunternehmen die im Tarif jeweils vorgesehenen Fahrpreise für die Beförderung der Lehrlinge zwischen der Wohnung und der betrieblichen Ausbildungsstätte ersetzt, wenn sich die Verkehrsunternehmen zur freien Beförderung der Lehrlinge unter der Voraussetzung verpflichten, daß
 - a) die am 1. Mai 1992 geltenden Lehrlingstarife prozentuell nur in dem Verhältnis geändert werden, wie der Preis für den Einzelfahrschein geändert wird, höchstens jedoch im Ausmaß der prozentuellen Fahrpreisänderung für die Schülerzeitkarte, und
-- b) ein Fahrausweis zur freien Beförderung des Lehrlings gegen Nachweis eines geleisteten Eigenanteiles des Lehrlings am Fahrpreis in Höhe von 270 S für jedes Lehrjahr an den Lehrling ausgegeben wird.
+- b) ein Fahrausweis zur freien Beförderung des Lehrlings gegen Nachweis eines geleisteten Eigenanteiles des Lehrlings am Fahrpreis in Höhe von 19,6 € für jedes Lehrjahr an den Lehrling ausgegeben wird.
 Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen zu ermitteln; eine Pauschalierung des Fahrpreisersatzes ist zulässig. Soweit der Fahrpreisersatz nicht der Umsatzsteuer nach dem Umsatzsteuergesetz unterliegt, vermindert er sich um den entsprechenden Betrag.
-(2) Der Fahrpreisersatz darf nur für Lehrlinge in einem gesetzlich anerkannten Lehrverhältnis geleistet werden, die eine betriebliche Ausbildungsstätte im Bundesgebiet oder im grenznahen Gebiet im Ausland besuchen und für die Familienbeihilfe bezogen wird. Die Leistung des Fahrpreisersatzes ist bei Lehrlingen, die nicht die österreichische Staatsbürgerschaft besitzen, überdies davon abhängig zu machen, daß eine Bestätigung des Finanzamtes beigebracht wird, wonach für den Lehrling Familienbeihilfe bezogen wird.
+(2) Der Fahrpreisersatz darf nur für Lehrlinge in einem anerkannten Lehrverhältnis geleistet werden, die eine betriebliche Ausbildungsstätte im Bundesgebiet oder im grenznahen Gebiet im Ausland besuchen und für die Familienbeihilfe bezogen wird. Die Leistung des Fahrpreisersatzes ist bei Lehrlingen, die nicht die österreichische Staatsbürgerschaft besitzen, überdies davon abhängig zu machen, daß eine Bestätigung des Finanzamtes beigebracht wird, wonach für den Lehrling Familienbeihilfe bezogen wird.
 (3) Für Teilnehmer an Lehrgängen und Lehrlingsstiftungen nach dem Jugendausbildungs-Sicherungsgesetz, BGBl. I Nr. 91/1998 (JASG), gilt für die Geltungsdauer des JASG deren Weg zwischen der Wohnung im Inland und dem Ort der Ausbildung als Weg zwischen der Wohnung und der betrieblichen Ausbildungsstätte. Für die Erlangung einer Lehrlingsfreifahrt oder einer Fahrtenbeihilfe für Lehrlinge gelten die Teilnehmer nach dem JASG als in einem gesetzlich anerkannten Lehrverhältnis stehend.
 
 ## § 30k
@@ -345,11 +340,11 @@ Der vom Bund zu ersetzende Fahrpreis ist nach den weitestgehenden Ermäßigungen
 (6) Kein Anspruch auf Fahrtenbeihilfe besteht für den fallweisen Besuch von betrieblichen Ausbildungsstätten.
 
 ## § 30n
-<!-- {"label":"§ 30n","id":"NOR12109683","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
+<!-- {"label":"§ 30n","id":"NOR40019311","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
 
 § 30n. Die Fahrtenbeihilfe für Lehrlinge beträgt, wenn der Weg zwischen der Wohnung und der betrieblichen Ausbildungsstätte in jeder Richtung wenigstens dreimal pro Woche zurückgelegt wird, bei einer Wegstrecke in einer Richtung
-- a) bis 10 km oder wenn der Weg innerhalb eines Ortsgebietes zurückgelegt wird monatlich 70 S,
-- b) über 10 km monatlich 100 S.
+- a) bis 10 km oder wenn der Weg innerhalb eines Ortsgebietes zurückgelegt wird monatlich 5,1 €,
+- b) über 10 km monatlich 7,3 €.
 
 ## § 30o
 <!-- {"label":"§ 30o","id":"NOR12109684","since":"1994-01-01","amended_by":"BGBl. Nr. 511/1994"} -->
@@ -440,12 +435,12 @@ wenn diese von der Schule zur Durchführung des Unterrichts erforderlich bestimm
 § 31g. Insoweit dem Bund für die Auflage und Ausgabe der Schulbuchbelege, für Vordrucke, Richtlinien, und Erlagscheine zur Abgabe der Schulbücher, für eine automationsunterstützte Schulbuchdatei und für Geldverkehrsspesen Kosten entstehen, sind diese aus Mitteln des Ausgleichsfonds für Familienbeihilfen, Sektion B, zu tragen.
 
 ## § 31h
-<!-- {"label":"§ 31h","id":"NOR12110428","since":"1995-08-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 31h","id":"NOR40019312","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
 
-§ 31h. Wer Schulbuchbelege gemäß § 31b vorsätzlich oder grob fahrlässig mißbräuchlich verwendet, verfälscht oder nachmacht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 5000 S zu bestrafen. Der Versuch ist strafbar. Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1950) beträgt zwei Jahre.
+§ 31h. Wer Schulbuchbelege gemäß § 31b vorsätzlich oder grob fahrlässig mißbräuchlich verwendet, verfälscht oder nachmacht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 360 € zu bestrafen. Der Versuch ist strafbar. Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1950) beträgt zwei Jahre.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12111658","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 32","id":"NOR40019313","since":"2002-01-01"} -->
 
 **Abschnitt II**
 **Kleinkindbeihilfe**
@@ -492,7 +487,7 @@ bezieht.
 (3) Der Anspruch auf Kleinkindbeihilfe ist gemäß § 290 Abs. 1 Z 10 der Exekutionsordnung nicht pfändbar.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12111664","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 38","id":"NOR40019314","since":"2002-01-01"} -->
 
 § 38. (1) Wer eine Kleinkindbeihilfe vorsätzlich oder grob fahrlässig zu Unrecht bezieht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 5 000 S zu bestrafen. Der Versuch ist strafbar.
 (2) Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1991) beträgt zwei Jahre.
@@ -521,7 +516,7 @@ bezieht.
 § 38c. Der Bundesminister für Umwelt, Jugend und Familie hat Richtlinien zu erlassen, in denen das Nähere bestimmt wird. Die Richtlinien sind im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
 
 ## § 38d
-<!-- {"label":"§ 38d","id":"NOR12113197","since":"1997-01-01","amended_by":"BGBl. I Nr. 14/1997"} -->
+<!-- {"label":"§ 38d","id":"NOR40019315","since":"2002-01-01"} -->
 
 **ABSCHNITT IIb**
 **Mutter-Kind-Paß-Bonus**
@@ -561,13 +556,13 @@ Die österreichische Staatsbürgerschaft des Kindes wird durch die österreichis
 (3) Der Anspruch auf den Mutter-Kind-Paß-Bonus ist gemäß § 290 Abs. 1 Z 10 der Exekutionsordnung nicht pfändbar.
 
 ## § 38i
-<!-- {"label":"§ 38i","id":"NOR12113202","since":"1997-01-01","amended_by":"BGBl. I Nr. 14/1997"} -->
+<!-- {"label":"§ 38i","id":"NOR40019316","since":"2002-01-01"} -->
 
 § 38i. (1) Wer einen Mutter-Kind-Paß-Bonus vorsätzlich oder grob fahrlässig zu Unrecht bezieht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 2 000 S zu bestrafen. Der Versuch ist strafbar.
 (2) Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1991) beträgt zwei Jahre.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40013679","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 39","id":"NOR40022122","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **ABSCHNITT III**
 **Aufbringung der Mittel**
@@ -586,7 +581,7 @@ Die österreichische Staatsbürgerschaft des Kindes wird durch die österreichis
 (8) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind die nach dem Unterhaltsvorschußgesetz 1985, BGBl. Nr. 451/1985, zu leistenden Vorschüsse auf den gesetzlichen Unterhalt zu zahlen. Die Rückzahlungen für die Vorschüsse fließen dem Ausgleichsfonds für Familienbeihilfen, Sektion B, zu.
 
 ## § 39a
-<!-- {"label":"§ 39a","id":"NOR12112142","since":"1996-07-01","amended_by":"BGBl. Nr. 433/1996"} -->
+<!-- {"label":"§ 39a","id":"NOR40022123","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 § 39a. (1) Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist an die Allgemeine Unfallversicherungsanstalt für die gesetzliche Unfallversicherung der Schüler und Studenten (§ 8 Abs. 1 Z 3 lit. h und i des Allgemeinen Sozialversicherungsgesetzes) ab dem Jahr 1991 ein jährlicher Beitrag von 60 Millionen Schilling zu zahlen.
 (2) Der Beitrag ist in dem Jahr zu zahlen, für welches er bestimmt ist.
@@ -619,7 +614,7 @@ gewährleisten, auf Ansuchen fördern.
 § 39d. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen sind für die In-vitro-Fertilisation die Kosten nach Maßgabe des IVF-Fonds-Gesetzes, BGBl. I Nr. 180/1999, zu tragen.
 
 ## § 39e
-<!-- {"label":"§ 39e","id":"NOR12115383","since":"1998-01-01","amended_by":"BGBl. I Nr. 8/1998"} -->
+<!-- {"label":"§ 39e","id":"NOR40022124","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 § 39e. (1) Im Zusammenhang mit der Geburt eines Kindes sowie der Gewährung des Mutter-Kind-Paß-Bonusses hat der Bundesminister für Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie ein Mutter-Kind-Paß-Untersuchungsprogramm für die Schwangere und das Kind mittels Verordnung festzulegen und einen Mutter-Kind-Paß aufzulegen. Die Verordnung hat den Umfang, die Art und den Zeitpunkt der ärztlichen Untersuchungen zu bestimmen, wobei auf den jeweiligen Stand der medizinischen Erkenntnisse zur Sicherung der Gesundheit der Schwangeren und des Kindes Bedacht zu nehmen ist. Für die Gewährung des Mutter-Kind-Paß-Bonusses sind fünf Untersuchungen während der Schwangerschaft und fünf Untersuchungen des Kindes vorzusehen. In der Verordnung sind weitere Untersuchungen der Schwangeren (zB Ultraschalluntersuchungen) und des Kindes bis zur Vollendung des 50. Lebensmonats vorzusehen, deren Durchführung jedoch keine Voraussetzung für die Erlangung des Mutter-Kind-Paß-Bonusses ist. Für den Nachweis der ärztlichen Untersuchungen hat der Mutter-Kind-Paß einen entsprechenden Vordruck zu enthalten.
 (2) Der Bundesminister für Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie oder von diesen beauftragte Experten sind im Sinne des Datenschutzgesetzes, BGBl. Nr. 565/1978, in der jeweils geltenden Fassung, zur Ermittlung und Verarbeitung von persönlichen gesundheitsbezogenen Daten von Müttern und Kindern im Zusammenhang mit dem Mutter-Kind-Paß-Untersuchungsprogramm ermächtigt. Dabei können zum ausschließlichen Zweck der Evaluierung Auskünfte über die Mutter-Kind-Paß-Untersuchungen einschließlich der Vorlage des Mutter-Kind-Passes verlangt werden. Eine Weitergabe personenbezogener Daten ist untersagt.
@@ -643,14 +638,14 @@ gewährleisten, auf Ansuchen fördern.
 (3) Die erstmalig anfallenden notwendigen Kosten der Hard- und Software für die Einbindung der Schüler- und Lehrlingsfreifahrten in die Verkehrsverbünde sind je zur Hälfte aus Mitteln des Ausgleichsfonds für Familienbeihilfen und aus Mitteln des Bundesministeriums für Verkehr, Innovation und Technologie zu ersetzen. Der Ersatz hat gegen Rechnungslegung innerhalb eines halben Jahres im Nachhinein zu erfolgen.
 
 ## § 39g
-<!-- {"label":"§ 39g","id":"NOR40013682","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 39g","id":"NOR40019319","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
 
-§ 39g. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesminister für Finanzen) in den Jahren 2001 und 2002 jeweils bis zum 1. Juli ein Pauschalbetrag von 300 Millionen Schilling zu zahlen, der für den Verwaltungsaufwand bei Vollziehung dieses Bundesgesetzes durch die Finanzverwaltung zu verwenden ist.
+§ 39g. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist dem Bund (Bundesminister für Finanzen) im Jahr 2002 bis zum 1. Juli ein Pauschalbetrag von 21 802 000 € zu zahlen, der für den Verwaltungsaufwand bei Vollziehung dieses Bundesgesetzes durch die Finanzverwaltung zu verwenden ist.
 
 ## § 39h
-<!-- {"label":"§ 39h","id":"NOR40013683","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 39h","id":"NOR40019320","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
 
-§ 39h. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist an den Bund für Zwecke der Gewährung von Förderungsmaßnahmen nach dem Studienförderungsgesetz 1992, BGBl. Nr. 305, in den Jahren 2002 und 2003 je ein Betrag von 200 Millionen Schilling zu zahlen.
+§ 39h. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist an den Bund für Zwecke der Gewährung von Förderungsmaßnahmen nach dem Studienförderungsgesetz 1992, BGBl. Nr. 305, in den Jahren 2002 und 2003 je ein Betrag von 14 535 000 € zu zahlen.
 
 ## § 39i
 <!-- {"label":"§ 39i","id":"NOR40013684","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -658,7 +653,7 @@ gewährleisten, auf Ansuchen fördern.
 § 39i. Die Kosten für Forschungsförderungen und Forschungsaufträge, sowie sonstige wissenschaftliche Untersuchungen und Arbeiten im Interesse der Familien und Generationenbeziehungen sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
 ## § 39j
-<!-- {"label":"§ 39j","id":"NOR40022130","since":"2001-09-01","amended_by":"BGBl. I Nr. 103/2001"} -->
+<!-- {"label":"§ 39j","id":"NOR40027386","since":"2002-01-01","amended_by":"BGBl. I Nr. 20/2002"} -->
 
 § 39j. (Anm.: Abs. 1 bis 6 treten mit 1.1.2002 in Kraft)
 (7) Der Aufwand nach § 49 des Karenzgeldgesetzes, BGBl. I Nr. 47/1997 in der Fassung BGBl. I Nr. 103/2001 ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
@@ -681,24 +676,15 @@ Diese Forderungen sind ausschließlich zur Aufrechnung gegen Abgänge des Ausgle
 (9) Die flüssigen Mittel des Reservefonds für Familienbeihilfen sind von der Österreichischen Bundesfinanzierungsagentur nach dem Bundesgesetz vom 4. Dezember 1992, BGBl. Nr. 763/1992, auf ein Sonderkonto des Bundes unter der Bezeichnung „Reservefonds für Familienbeihilfen“ im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie bestmöglich so anzulegen, dass darüber bei Bedarf verfügt werden kann.
 (10) Der Reservefonds für Familienbeihilfen ist von allen Abgaben befreit.
 
-## § 40a
-<!-- {"label":"§ 40a","id":"NOR40007774","since":"2000-06-01"} -->
-
-§ 40a. Abweichend von § 40 werden
-- 1. die flüssigen Mittel des Reservefonds für Familienbeihilfen aus dem Jahre 1999 in Höhe von 3 848 Millionen Schilling und
-- 2. 4 352 Millionen Schilling zu Lasten der Gebarung des Ausgleichsfonds für Familienbeihilfen des Jahres 2000
-dem beim Hauptverband eingerichteten Ausgleichsfonds der Träger der Pensionsversicherung als Beitrag zur Finanzierung der Ersatzzeiten der Kindererziehung (§ 447g Abs. 3 Z 1 lit. b des Allgemeinen Sozialversicherungsgesetzes) bis 31. Oktober 2000 zugeführt.
-
 ## § 40b
-<!-- {"label":"§ 40b","id":"NOR40013685","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 40b","id":"NOR40019321","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
 
-§ 40b. Abweichend von § 40 werden
-- 1. 6 400 Millionen Schilling zu Lasten der Gebarung des Ausgleichsfonds für Familienbeihilfen des Jahres 2001 bis 31. Oktober 2001 und
-- 2. 460 Millionen Schilling zu Lasten der Gebarung des Ausgleichsfonds für Familienbeihilfen des Jahres 2002 bis 31. Oktober 2002
-dem beim Hauptverband eingerichteten Ausgleichsfonds der Träger der Pensionsversicherung als Beitrag zur Finanzierung der Ersatzzeiten der Kindererziehung (§ 447g Abs. 3 Z 1 lit. b des Allgemeinen Sozialversicherungsgesetzes) zugeführt.
+§ 40b. Abweichend von § 40 werden 33 430 000 € zu Lasten der Gebarung des Ausgleichsfonds für Familienbeihilfen des Jahres 2002 bis 31. Oktober 2002 dem beim Hauptverband (Anm. 1) eingerichteten Ausgleichsfonds der Träger der Pensionsversicherung als Beitrag zur Finanzierung der Ersatzzeiten der Kindererziehung (§ 447g Abs. 3 Z 1 lit. b des Allgemeinen Sozialversicherungsgesetzes) zugeführt.
+(__________________
+Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40013687","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
+<!-- {"label":"§ 41","id":"NOR40019322","since":"2002-01-01","amended_by":"BGBl. I Nr. 68/2001"} -->
 
 § 41. (1) Den Dienstgeberbeitrag haben alle Dienstgeber zu leisten, die im Bundesgebiet Dienstnehmer beschäftigen; als im Bundesgebiet beschäftigt gilt ein Dienstnehmer auch dann, wenn er zur Dienstleistung ins Ausland entsendet ist.
 (2) Dienstnehmer sind Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
@@ -709,7 +695,7 @@ dem beim Hauptverband eingerichteten Ausgleichsfonds der Träger der Pensionsver
 - c) die im § 3 Abs. 1 Z 10, 11 und 13 bis 21 des Einkommensteuergesetzes 1988 genannten Bezüge,
 - d) Gehälter und sonstige Vergütungen jeder Art, die für eine ehemalige Tätigkeit im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988 gewährt werden.
 - e) Arbeitslöhne, die an Dienstnehmer gewährt werden, die als begünstigte Personen gemäß den Vorschriften des Behinderteneinstellungsgesetzes beschäftigt werden.
-Übersteigt die Beitragsgrundlage in einem Kalendermonat nicht den Betrag von 20 000 S, so verringert sie sich um 15 000 S.
+Übersteigt die Beitragsgrundlage in einem Kalendermonat nicht den Betrag von 1 460 €, so verringert sie sich um 1 095 €.
 (5) Der Beitrag beträgt 4,5 vH der Beitragsgrundlage.
 (6) Der Dienstgeberbeitrag wird nach Maßgabe des Bundesgesetzes, mit dem die Neugründung von Betrieben gefördert wird, BGBl. I Nr. 106/1999, nicht erhoben.
 
@@ -742,7 +728,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (2) Für die Erhebung des Beitrages gemäß Abs. 1 ist das Finanzamt zuständig, das für Zwecke der Grundsteuer den Meßbetrag festzusetzen hat; die Bestimmungen des Grundsteuergesetzes 1955 finden sinngemäß Anwendung. Die Beiträge sind von dem Grundstückeigentümer zu entrichten.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR12095445","since":"1984-01-01","amended_by":"BGBl. Nr. 617/1983"} -->
+<!-- {"label":"§ 45","id":"NOR40019323","since":"2002-01-01"} -->
 
 § 45. (1) Der Beitrag der Länder (Länderbeitrag) beträgt 24 S je Kalenderjahr und Landeseinwohner, soweit dieser das 18. Lebensjahr vollendet hat. Der Bundesminister für Finanzen hat den Länderbeitrag mit je einem Zwölftel von den monatlichen Vorschüssen auf die Ertragsanteile der Länder an den gemeinschaftlichen Bundesabgaben einzubehalten und an den Ausgleichsfonds für Familienbeihilfen, Sektion B, abzuführen.
 (2) Die Zahl der im Abs. 1 genannten Einwohner bestimmt sich nach dem vom Österreichischen Statistischen Zentralamt auf Grund der letzten Volkszählung festgestellten Ergebnis.
