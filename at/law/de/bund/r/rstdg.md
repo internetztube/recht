@@ -1091,6 +1091,24 @@ Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Ze
 (4) Ein Zuschlag gemäß § 16 Gehaltsgesetz 1956 für zusätzliche Dienstleistungen (zB auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft) gebührt nur dann, wenn damit das Ausmaß des regelmäßigen Dienstes bei voller Auslastung überschritten wird.
 (5) Die §§ 12 und 13 des Karenzurlaubsgeldgesetzes, BGBl. Nr. 395/1974, sind mit der Maßgabe anzuwenden, daß bei einem Richter an die Stelle des Begriffes der Teilzeitbeschäftigung der Begriff der Teilauslastung und an die Stelle des Begriffes der wöchentlichen Normalarbeitszeit der Begriff des regelmäßigen Dienstes treten.
 
+## § 76e
+<!-- {"label":"§ 76e","id":"NOR12117147","since":"1999-06-01","amended_by":"BGBl. I Nr. 70/1999"} -->
+
+**Verhalten bei Gefahr**
+§ 76e. Der Richter (Richteramtsanwärter), der bei ernster und unmittelbarer Gefahr für Leben und Gesundheit den Gefahrenbereich verläßt, darf deshalb dienstlich nicht benachteiligt werden. Das gleiche gilt, wenn er unter Berücksichtigung seiner Kenntnisse und der zur Verfügung stehenden technischen Mittel selbst Maßnahmen zur Abwehr der Gefahr trifft, weil er die sonst zuständigen Personen nicht erreicht, es sei denn, seine Handlungsweise war grob fahrlässig.
+
+## § 76f
+<!-- {"label":"§ 76f","id":"NOR12117148","since":"1999-06-01","amended_by":"BGBl. I Nr. 70/1999"} -->
+
+**Sicherheitsvertrauenspersonen**
+§ 76f. Sicherheitsvertrauenspersonen dürfen wegen der Ausübung dieser Tätigkeit dienstlich nicht benachteiligt werden.
+
+## § 76g
+<!-- {"label":"§ 76g","id":"NOR12117149","since":"1999-06-01","amended_by":"BGBl. I Nr. 70/1999"} -->
+
+**Kontrollmaßnahmen**
+§ 76g. Die Einführung und Verwendung von Kontrollmaßnahmen und technischen Systemen, welche die Menschenwürde berühren, ist unzulässig.
+
 ## § 77
 <!-- {"label":"§ 77","id":"NOR12117536","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
 
