@@ -28,7 +28,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12141501","since":"1998-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40017688","since":"2001-04-07","amended_by":"BGBl. II Nr. 145/2001"} -->
 
 Anhang
 - 1. Suchtgifte gemäß Anhang I der Suchtgiftverordnung, BGBl. II Nr. 374/1997:
@@ -81,7 +81,7 @@ Etorphin 20,0
 Etoxeridin 3,0
 Fentanyl 0,5
 Furethidin 3,0
-Heroin, Diacetylmorphin 5,0
+Heroin, Diacetylmorphin 3,0
 Hydrocodon 20,0
 Hydromorphinol 20,0
 Hydromorphon 3,0
@@ -198,6 +198,7 @@ Mescalin 120,0
 Methcathinon 4,0
 4-Methylaminorex 10,0
 MMDA 30,0
+4-MTA 10,0
 Parahexyl 20,0
 PMA 30,0
 Psilocin, Psilotin 3,0
