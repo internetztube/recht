@@ -250,24 +250,23 @@ A 1 zugeordnet ist und denen höchstens das Gehalt der Gehaltsstufe 10 der Verwe
 zu führen, wenn auf sie die §§ 9, 10, 14 und 15 nicht anzuwenden sind.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR12111287","since":"1996-07-01"} -->
+<!-- {"label":"§ 27","id":"NOR40056831","since":"2004-10-13","amended_by":"BGBl. II Nr. 389/2004"} -->
 
-3. Unterabschnitt
-VERWENDUNG BEI EINER DELEGATION ODER EINER AUSLANDSVERTRETUNG
-BESONDERER NATUR ODER AUSSERHALB DES RESSORTBEREICHES DES
-BUNDESMINISTERIUMS FÜR AUSWÄRTIGE ANGELEGENHEITEN
-Verwendungsbezeichnung „Botschafter''
-§ 27. (1) Beamte des höheren auswärtigen Dienstes, denen zumindest das Gehalt der Gehaltsstufe 13 der Verwendungsgruppe A 1 gebührt, haben die Verwendungsbezeichnung „Botschafter'' zu führen, während sie als
+**3. Unterabschnitt**
+**VERWENDUNG BEI EINER DELEGATION ODER EINER AUSLANDSVERTRETUNG BESONDERER NATUR ODER AUSSERHALB DES RESSORTBEREICHES DES BUNDESMINISTERIUMS FÜR AUSWÄRTIGE ANGELEGENHEITEN**
+**Verwendungsbezeichnung „Botschafter“**
+§ 27. (1) Beamte des höheren auswärtigen Dienstes, denen zumindest das Gehalt der Gehaltsstufe 13 der Verwendungsgruppe A 1 gebührt, haben die Verwendungsbezeichnung „Botschafter“ zu führen, während sie als
 - 1. Leiter einer Organisationseinheit einer Internationalen Organisation oder zwischenstaatlichen Einrichtung oder einer internationalen Konferenz oder Verhandlung verwendet werden, deren Bedeutung zumindest der des Sekretariats der Donaukommission in Budapest entspricht, oder als
 - 2. Leiter einer österreichischen Delegation im Rahmen einer internationalen oder bilateralen Verhandlung oder Konferenz, deren Bedeutung die Führung dieser Verwendungsbezeichnung auf Grund der internationalen Übung erfordert,
 verwendet werden.
-(2) Der als Direktor der Diplomatischen Akademie in Wien verwendete Beamte des höheren auswärtigen Dienstes hat unbeschadet seiner Funktionsgruppe und Gehaltsstufe die Verwendungsbezeichnung „Botschafter'' zu führen.
+(2) Der als Direktor der Diplomatischen Akademie in Wien verwendete Beamte des höheren auswärtigen Dienstes hat unbeschadet seiner Funktionsgruppe und Gehaltsstufe die Verwendungsbezeichnung „Botschafter“ zu führen.
+(3) Der als Geschäftsführer der Österreichischen Gesellschaft für Entwicklungszusammenarbeit mit beschränkter Haftung gemäß § 11 Entwicklungszusammenarbeitsgesetz, BGBl. I Nr. 49/2002, in der jeweils geltenden Fassung, in Wien verwendete Beamte des höheren auswärtigen Dienstes hat unbeschadet seiner Funktionsgruppe und Gehaltsstufe die Verwendungsbezeichnung „Botschafter“ zu führen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12111288","since":"1996-07-01"} -->
+<!-- {"label":"§ 28","id":"NOR40056832","since":"2004-10-13","amended_by":"BGBl. II Nr. 389/2004"} -->
 
-Verwendungsbezeichnung „Gesandter''
-§ 28. Beamte des höheren auswärtigen Dienstes, denen zumindest das Gehalt der Gehaltsstufe 11 der Verwendungsgruppe A 1 gebührt, haben während ihrer Verwendung als Stellvertreter eines Beamten, auf den § 27 anzuwenden ist, die Verwendungsbezeichnung „Gesandter'' zu führen.
+**Verwendungsbezeichnung „Gesandter“**
+§ 28. Beamte des höheren auswärtigen Dienstes, denen zumindest das Gehalt der Gehaltsstufe 11 der Verwendungsgruppe A 1 gebührt, haben während ihrer Verwendung als Stellvertreter eines Beamten, auf den § 27 Abs. 1 oder 2 anzuwenden ist, die Verwendungsbezeichnung „Gesandter“ zu führen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12111289","since":"1996-07-01"} -->
