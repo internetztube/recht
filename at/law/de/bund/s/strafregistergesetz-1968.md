@@ -19,6 +19,65 @@ language_status: "official"
 § 1. (1) Zum Zwecke der Evidenthaltung strafgerichtlicher Verurteilungen wird für das gesamte Bundesgebiet ein Strafregister geführt.
 (2) Die Führung des Strafregisters obliegt der Bundespolizeidirektion Wien.
 
+## § 2
+<!-- {"label":"§ 2","id":"NOR12027814","since":"1990-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**Gegenstand der Aufnahme in das Strafregister**
+§ 2. (1) In das Strafregister sind aufzunehmen:
+- 1. alle rechtskräftigen Verurteilungen durch inländische Strafgerichte sowie die auf Grund solcher Verurteilungen im Zusammenhang mit einer Übernahme der Überwachung oder der Vollstreckung getroffenen Entscheidungen ausländischer Strafgerichte;
+- 2. alle rechtskräftigen Verurteilungen österreichischer Staatsbürger und solcher Personen, die in Österreich ihren Wohnsitz oder gewöhnlichen Aufenthalt haben, durch ausländische Strafgerichte sowie die auf Grund solcher Verurteilungen im Zusammenhang mit einer Übernahme der Überwachung oder der Vollstreckung getroffenen Entscheidungen inländischer Strafgerichte;
+- 3. alle rechtskräftigen Verurteilungen durch ausländische Strafgerichte, zu deren gegenseitiger Mitteilung sich die vertragschließenden Staaten in dem Internationalen Abkommen vom 4. Mai 1910, RGBl. Nr. 116/1912, betreffend die Bekämpfung der Verbreitung unzüchtiger Veröffentlichungen, dem Internationalen Abkommen zur Bekämpfung der Falschmünzerei vom 20. April 1929, BGBl. Nr. 347/1931, dem Abkommen zur Beschränkung der Herstellung und zur Regelung der Verteilung der Betäubungsmittel vom 13. Juli 1931, BGBl. Nr. 198/1934 II, und dem Internationalen Abkommen zur Unterdrückung des Handels mit volljährigen Frauen vom 11. Oktober 1933, BGBl. Nr. 317/1936, verpflichtet haben;
+- 4. alle sich auf eine der in den Z 1 bis 3 angeführten Verurteilungen beziehenden Entschließungen des Bundespräsidenten und Entscheidungen der inländischen Gerichte über
+  - a) die nachträgliche Festsetzung einer Strafe;
+  - b) die nachträgliche Bestellung eines Bewährungshelfers oder die Aufhebung der Bewährungshilfe;
+  - c) die Begnadigung des Verurteilten, die Milderung, Umwandlung oder Neubemessung einer Strafe;
+  - d) die Verlängerung einer Probezeit;
+  - e) den Widerruf einer bedingten Strafnachsicht oder der bedingten Nachsicht einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme;
+  - f) die endgültige Nachsicht einer Strafe oder einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme;
+  - g) das Absehen von der Vollstreckung einer Freiheitsstrafe;
+  - h) die bedingte Entlassung aus einer Freiheitsstrafe, die bedingte Entlassung aus einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme oder darüber, daß die Gefährlichkeit, gegen die sich die Maßnahme richtet, nicht mehr besteht (§ 24 Abs. 2 StGB, § 157 Abs. 2 StVG);
+  - i) den Widerruf der bedingten Entlassung aus einer Freiheitsstrafe oder der bedingten Entlassung bei einer vorbeugenden Maßnahme;
+  - j) die endgültige Entlassung;
+  - k) die Aufhebung oder Änderung einer Verurteilung oder späteren Entscheidung;
+  - l) das endgültige Absehen von der Verhängung einer Strafe;
+  - m) die Tilgung einer Verurteilung;
+- 5. alle sich auf eine der in den Z 1 bis 3 angeführten Verurteilungen beziehenden Mitteilungen darüber, wann alle in einer Verurteilung ausgesprochenen Freiheitsstrafen, Geldstrafen (Verfallsersatz- und Wertersatzstrafen) und mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen vollzogen sind, als vollzogen gelten, nachgesehen worden sind oder nicht mehr vollzogen werden dürfen;
+- 6. alle sich auf in das Strafregister aufgenommene Verurteilungen durch ausländische Strafgerichte beziehenden Entscheidungen, Verfügungen und Mitteilungen ausländischer Organe, die den in Z 4 und 5 genannten Entschließungen, Entscheidungen und Mitteilungen gleichstehen.
+(2) Mit dem Inkrafttreten dieses Bundesgesetzes gelten folgende Verurteilungen als getilgt und sind in das Strafregister nicht aufzunehmen:
+- a) alle vor dem 27. April 1945 erfolgten Verurteilungen durch inländische oder ausländische Strafgerichte, sofern sie nicht auf Todesstrafe oder lebenslange Freiheitsstrafe lauten;
+- b) alle vor dem 26. Oktober 1955 erfolgten Verurteilungen österreichischer Staatsbürger durch ausländische Strafgerichte zu nicht mehr als fünf Jahren Freiheitsstrafe;
+- c) alle vor dem 26. Oktober 1955 erfolgten Verurteilungen österreichischer Staatsbürger durch ausländische Militärgerichte.
+(3) Als Verurteilung im Sinne dieses Bundesgesetzes ist jedes Erkenntnis anzusehen, mit dem wegen einer nach österreichischem Recht von den Gerichten nach der Strafprozeßordnung 1960 abzuurteilenden Handlung in einem den Grundsätzen des Artikels 6 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren über eine Person eine Strafe oder eine vorbeugende Maßnahme verhängt wird oder doch ein Schuldspruch ergeht.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR12027815","since":"1990-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Strafkarten
+§ 3. (1) Die Verurteilungen durch inländische Strafgerichte sind nach Eintritt der Rechtskraft von den Gerichten, die in erster Instanz erkannt haben, der Bundespolizeidirektion Wien durch Übersendung von Strafkarten mitzuteilen.
+(2) Die Strafkarten haben folgende Angaben zu enthalten:
+- 1. die Bezeichnung und das Aktenzeichen des Strafgerichtes (erster Instanz);
+- 2. Vor- und Familiennamen sowie alle früher geführten Namen des Verurteilten, Tag und Ort seiner Geburt, seine Staatsangehörigkeit, seinen Wohnort und seine Anschrift;
+- 3. Vornamen der Eltern des Verurteilten;
+- 4. den Tag des Erkenntnisses erster Instanz und den Tag des Eintritts der Rechtskraft der Verurteilung;
+- 5. die Bezeichnung der strafbaren Handlung, derentwegen die Verurteilung erfolgt ist;
+- 6. alle vom Strafgericht ausgesprochenen Strafen, ausgenommen einen Verfall, oder die Angabe, daß keine Strafe ausgesprochen worden ist;
+alle vom Strafgericht ausgesprochenen mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen, im Falle des Ausspruches der Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher einschließlich der Angabe, ob die Unterbringung nach § 21 Abs. 1 oder 2 StGB angeordnet worden ist; die Feststellung, daß wegen einer Vorsatztat eine Freiheitsstrafe von mehr als einem Jahr verhängt worden ist; die Angabe, daß die Rechtsfolgen bedingt nachgesehen worden sind; die Angabe, daß ein Bewährungshelfer bestellt worden ist; bei einer in Tagessätzen festgesetzten Geldstrafe sind die Anzahl der Tagessätze und deren Höhe und bei bedingt nachgesehenen Strafen oder vorbeugenden Maßnahmen auch die Dauer der Probezeit, bei befristeten Strafen der Endtag der Frist anzuführen;
+- 7. ob der Täter eine der Taten unter Einwirkung eines berauschenden Mittels oder eines Suchtmittels begangen hat;
+- 8. ob eine der Taten ein Verkehrsdelikt war;
+- 9. ob es sich um die erste Verurteilung handelt, oder die Zahl der früheren Verurteilungen, auf die deshalb Bedacht genommen wurde, weil sie wegen einer auf der gleichen schädlichen Neigung beruhenden strafbaren Handlung ergangen sind (§§ 33 Z. 2 und 39 StGB).
+(3) Wurde bei der Verurteilung nach § 31 StGB auf eine frühere Verurteilung Bedacht genommen, so ist unter Hinweis auf § 31 StGB auch die frühere Verurteilung anzugeben (Abs. 2 Z. 1 und 4).
+(4) Wurde jemand wegen einer Tat verurteilt, derentwegen er bereits im Ausland verurteilt worden ist, so ist unter Hinweis auf diese Tatsache auch die ausländische Verurteilung anzugeben.
+(5) Die näheren Vorschriften über die Form der Strafkarten sind von den mit der Vollziehung dieses Bundesgesetzes betrauten Bundesministerien einvernehmlich durch Dienstanweisungen zu erlassen.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR12027816","since":"1990-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Sonstige Mitteilungen
+§ 4. (1) Die sich auf eine der in den Z. 1 bis 3 des § 2 Abs. 1 angeführten Verurteilungen beziehenden Entschließungen des Bundespräsidenten und rechtskräftigen Entscheidungen inländischer Strafgerichte sind der Bundespolizeidirektion Wien von dem Gerichte mitzuteilen, das den Verurteilten davon zu verständigen hat. In der Mitteilung ist die Verurteilung anzugeben, auf die sich die Entschließung oder Entscheidung bezieht. Die näheren Vorschriften über die äußere Form dieser Mitteilungen sind von den mit der Vollziehung dieses Bundesgesetzes betrauten Bundesministerien einvernehmlich durch Dienstanweisungen zu erlassen.
+(2) Der Umstand, wann alle in einer Verurteilung ausgesprochenen Freiheitsstrafen, Geldstrafen (Verfallsersatz- und Wertersatzstrafen) und mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen vollzogen sind, als vollzogen gelten, nachgesehen werden dürfen (§ 2 Abs. 1 Z. 5), ist der Bundespolizeidirektion Wien durch das Gericht, das in erster Instanz erkannt hat, mitzuteilen. Liegt in den Fällen einer Verurteilung im Sinne des § 6 Abs. 4 des Tilgungsgesetzes 1972, BGBl. Nr. 68, zu einer nicht bedingt nachgesehenen Freiheitsstrafe oder zu einer ganz oder zum Teil bedingt nachgesehenen Freiheitsstrafe, deren Nachsicht widerrufen worden ist, der Zeitpunkt der Entlassung aus der Freiheitsstrafe vor dem im ersten Satz angegebenen Zeitpunkt, so ist auch diese Entlassung mitzuteilen.
+(3) Die Verurteilungen und die sich auf Verurteilungen beziehenden Entscheidungen, Verfügungen und Mitteilungen ausländischer Organe sind der Bundespolizeidirektion Wien von allen inländischen Behörden und Ämtern mitzuteilen, die hievon Kenntnis erlangen, falls ihnen nicht bekannt ist, daß der Bundespolizeidirektion Wien bereits eine entsprechende Mitteilung zugegangen ist.
+(4) Erlangen inländische Behörden oder Ämter Kenntnis vom Ableben einer Person, deren Verurteilung in das Strafregister aufzunehmen war, so haben sie hievon der Bundespolizeidirektion Wien Mitteilung zu machen, falls ihnen nicht bekannt ist, daß dieser Behörde eine entsprechende Mitteilung bereits zugegangen ist.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12027817","since":"1968-10-01"} -->
 
