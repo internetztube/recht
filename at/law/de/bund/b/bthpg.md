@@ -218,13 +218,10 @@ des sich nach § 5 Abs. 6 und 7 ergebenden Betrages für je 5,7 Tage der gemäß
 (5) Pensionsbeiträge, die gemäß § 7 Abs. 3 auf Zeiträume entfallen, in denen der Bundestheaterbedienstete den Bundestheatern zur Dienstleistung nicht zur Verfügung stand, sind spätestens bis zum Ende des folgenden Spieljahres zu entrichten. Wenn die Pensionsbeiträge nicht bis zu diesem Zeitpunkt entrichtet werden, so unterbleibt die Anwendung der Bestimmung des § 7 Abs. 3.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR12107233","since":"1993-07-01","amended_by":"BGBl. Nr. 334/1993"} -->
+<!-- {"label":"§ 10a","id":"NOR12111504","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
-**Pensionssicherungsbeitrag**
-§ 10a. (1) Die Bestimmungen über die Festsetzung, die Höhe und die Entrichtung des Pensionssicherungsbeitrages gemäß den §§ 13a bis 13d des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, sind auf die nach diesem Bundesgesetz gebührenden monatlich wiederkehrenden Geldleistungen mit der Maßgabe nach Abs. 2 anzuwenden.
-(2) An die Stelle des Ausdrucks „Pensionsbeitrag gemäß § 22 des Gehaltsgesetzes 1956, BGBl. Nr. 54, soweit dessen Höhe 10% überschreitet“, tritt,
-- 1. soweit die Ansprüche auf Ballettmitglieder, Bläser und Solosänger zurückgehen, der Ausdruck „Pensionsbeitrag gemäß § 10 Abs. 2 Z 1, soweit dessen Höhe 12,81% überschreitet“, und
-- 2. soweit die Ansprüche auf sonstige Bundestheaterbedienstete zurückgehen, der Ausdruck „Pensionsbeitrag gemäß § 10 Abs. 2 Z 2, soweit dessen Höhe 10,25% überschreitet“.
+**Beitrag**
+§ 10a. Die Bestimmungen über den Beitrag gemäß § 13a des Pensionsgesetzes 1965, BGBl. Nr. 340, sind auf die nach diesem Bundesgesetz gebührenden monatlich wiederkehrenden Leistungen anzuwenden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12104423","since":"1990-09-01","amended_by":"BGBl. Nr. 447/1990"} -->
@@ -388,14 +385,10 @@ erforderlichen Zeitraums verstrichen und scheidet der Bundestheaterbedienstete l
 (4) Für Bundestheaterbedienstete, die bei Inkrafttreten dieses Bundesgesetzes bereits das 60. Lebensjahr vollendet haben und im Falle der Versetzung in den Ruhestand von Amts wegen den Anspruch auf Ruhegenuß im Ausmaß der vollen Ruhegenußbemessungsgrundlage bereits erlangt hätten, beträgt der Pensionsbeitrag weiterhin 5 v. H.
 
 ## Art. 15
-<!-- {"label":"Art. 15","id":"NOR12161567","since":"1993-05-27"} -->
+<!-- {"label":"Art. 15","id":"NOR12161605","since":"1996-06-01","amended_by":"BGBl. Nr. 201/1996"} -->
 
 **Artikel XV**
 **(Verfassungsbestimmung)**
-**Erhöhung von Ruhe- und Versorgungsbezügen und die Bemessung von Versorgungsbezügen**
+**Bemessung von Versorgungsbezügen**
 **(Anm.: aus BGBl. Nr. 334/1993, zu den §§ 6a, 10, 10a, 17a, 17b und 22, BGBl. Nr. 159/1958)**
-- 1. Im Dienstrecht sind die Erhöhungen der Ruhebezüge und der Versorgungsbezüge so zu regeln, daß sie der Aufwertung und der Anpassung der Pensionen in der gesetzlichen Sozialversicherung gleichwertig sind. Zur Herstellung dieser Gleichwertigkeit sind Pensionssicherungsbeiträge festzusetzen.
-- 2. Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist, sofern es sich nicht um eine Erhöhung gemäß Z 1 handelt, dessen sonstiges Einkommen zu berücksichtigen. Soweit es sich bei dieser Bemessung nicht um eine Erhöhung von Versorgungsbezügen auf eine Mindestversorgungsleistung handelt, ist dieses Einkommen nur in dem Ausmaß zu berücksichtigen, als es für Ansprüche oder Anwartschaften aus der Altersversorgung zugrunde zu legen ist.
-- 3. Es treten in Kraft
-  - a) Z 1 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Juli 1993,
-  - b) Z 2 in der Fassung des Bundesgesetzes BGBl. Nr. 334/1993 mit 1. Jänner 1995.
+Bei der Bemessung von Versorgungsbezügen des überlebenden Ehegatten ist dessen sonstiges Einkommen zu berücksichtigen. Soweit es sich bei dieser Bemessung nicht um eine Erhöhung von Versorgungsbezügen auf eine Mindestversorgungsleistung handelt, ist dieses Einkommen nur in dem Ausmaß zu berücksichtigen, als es für Ansprüche oder Anwartschaften aus der Altersversorgung zugrunde zu legen ist.
