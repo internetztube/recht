@@ -195,6 +195,7 @@ Anm. 2: für 2001: 4 076 S)
   - c) Personen, die aufgrund der Bestimmungen des Wehrgesetzes 1990 Präsenz- oder Ausbildungsdienst leisten – ausgenommen die in lit. e und Z 5 genannten Zeitsoldaten –, soweit sie nicht nach diesem oder einem anderen Bundesgesetz in der Krankenversicherung pflichtversichert sind,
 (Anm.: lit. d aufgehoben durch BGBl. I Nr. 139/1997)
   - e) Zeitsoldaten – ausgenommen die in Z 5 genannten Zeitsoldaten – , die sich zu einem Wehrdienst als Zeitsoldat in der Dauer von mindestens einem Jahr verpflichtet haben, für die Dauer dieses Wehrdienstes,
+  - f) BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG ein Krankenversicherungsträger nach diesem Bundesgesetz zuständig ist,
 die unter lit. a, b und d genannten Personen jedoch nur, wenn und solange sie sich ständig im Inland aufhalten;
 - 2. in der Pensionsversicherung die Wissenschaftlichen (Künstlerischen) MitarbeiterInnen (in Ausbildung) nach § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 436/1974;
 - 3. in der Unfallversicherung hinsichtlich der nachstehend bezeichneten Tätigkeiten (Beschäftigungsverhältnisse):
@@ -277,6 +278,7 @@ ferner die Witwen und Deszendenten, für deren Rechnung ein Witwenfortbetrieb bz
 (3) Die Pflichtversicherung der im § 10 Abs. 4 bezeichneten Personen erlischt mit dem Ende der die Pflichtversicherung begründenden Tätigkeit.
 (4) Die Pflichtversicherung der im § 10 Abs. 5 bezeichneten Personen endet mit dem Wegfall des für die Versicherung maßgebenden Tatbestandes. § 10 Abs. 5 letzter Satz gilt entsprechend.
 (5) Die Krankenversicherung der Pensionisten und der Übergangsgeldbezieher (§ 10 Abs. 6) endet mit dem Ablauf des Kalendermonates, für den letztmalig die Pension oder das Übergangsgeld im Inland ausgezahlt wird. Die vorläufige Krankenversicherung (§ 10 Abs. 7) endet spätestens mit der Zustellung des abweisenden Pensionsbescheides bzw. mit der rechtskräftigen Beendigung des Leistungsstreitverfahrens.
+(5a) Die Krankenversicherung der im § 10 Abs. 6a bezeichneten Personen endet mit Ablauf des Kalendermonates, für den letztmalig Kinderbetreuungsgeld ausgezahlt wird.
 (6) Mit dem Antritt des Präsenz- oder Ausbildungsdienstes auf Grund der Bestimmungen des Wehrgesetzes 1990 endet die Pflichtversicherung in der Unfall- und Pensionsversicherung mit Ausnahme der Unfallversicherung der im § 8 Abs. 1 Z 3 lit. a und b bezeichneten Personen.
 
 ## § 13
@@ -2189,7 +2191,7 @@ gewährt werden.
 § 120. (1) Der Versicherungsfall gilt als eingetreten:
 - 1. im Versicherungsfall der Krankheit mit dem Beginn der Krankheit, das ist des regelwidrigen Körper- oder Geisteszustandes, der die Krankenbehandlung notwendig macht;
 - 2. im Versicherungsfall der Arbeitsunfähigkeit infolge Krankheit mit dem Beginn der durch eine Krankheit im Sinne der Z. 1 herbeigeführten Arbeitsunfähigkeit;
-- 3. im Versicherungsfall der Mutterschaft mit dem Beginn der achten Woche vor der voraussichtlichen Entbindung; wenn aber die Entbindung vor diesem Zeitpunkt erfolgt, mit der Entbindung; ist der Tag der voraussichtlichen Entbindung nicht festgestellt worden, mit dem Beginn der achten Woche vor der Entbindung. Darüber hinaus gilt der Versicherungsfall der Mutterschaft bei Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem Arbeitslosenversicherungsgesetz 1977 oder nach dem Karenzgeldgesetz (KGG) sowie bei Versicherten gemäß § 43 Abs. 2 KGG in jenem Zeitpunkt und für jenen Zeitraum als eingetreten, in dem diese auf Grund besonderer Vorschriften des Mutterschutzrechtes im Einzelfall auf Grund des Zeugnisses eines Arbeitsinspektionsarztes oder eines Amtsarztes nicht beschäftigt werden dürfen, weil Leben oder Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre.
+- 3. im Versicherungsfall der Mutterschaft mit dem Beginn der achten Woche vor der voraussichtlichen Entbindung; wenn aber die Entbindung vor diesem Zeitpunkt erfolgt, mit der Entbindung; ist der Tag der voraussichtlichen Entbindung nicht festgestellt worden, mit dem Beginn der achten Woche vor der Entbindung. Darüber hinaus gilt der Versicherungsfall der Mutterschaft bei Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem AlVG, KGG oder KBGG sowie bei Versicherten gemäß § 43 Abs. 2 KGG in jenem Zeitpunkt und für jenen Zeitraum als eingetreten, in dem diese auf Grund besonderer Vorschriften des Mutterschutzrechtes im Einzelfall auf Grund des Zeugnisses eines Arbeitsinspektionsarztes oder eines Amtsarztes nicht beschäftigt werden dürfen, weil Leben oder Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre.
 (Anm.: Z 4 aufgehoben durch BGBl. Nr. 609/1987)
 (2) Einer Krankheit im Sinne des Abs. 1 Z. 1 ist gleichzuhalten, wenn ein Versicherter (Angehöriger) in nicht auf Gewinn gerichteter Absicht einen Teil seines Körpers zur Übertragung in den Körper eines anderen Menschen spendet. Der Versicherungsfall der Krankheit gilt mit dem Zeitpunkt als eingetreten, in dem die erste ärztliche Maßnahme gesetzt wird, die der späteren Entnahme des Körperteiles voranzugehen hat.
 
@@ -2536,7 +2538,8 @@ Anm. 1: gemäß BGBl. II Nr. 421/2000 für 2001: 56 S)
 - c) in der Krankenversicherung der Rentner Bezieher einer Rente aus der Pensionsversicherung gemäß § 8 Abs. 1 Z. 1,
 - d) gemäß § 9 in die Krankenversicherung einbezogene Personen;
 (Anm.: lit. e aufgehoben durch BGBl. I Nr. 139/1997)
-- f) die gemäß § 4 Abs. 4 pflichtversicherten Personen.
+- f) die gemäß § 4 Abs. 4 pflichtversicherten Personen;
+- g) die nach § 8 Abs. 1 Z 1 lit. f Teilversicherten.
 (3) Nach Abs. 1 Anspruchsberechtigte, die Pflichtmitglieder der Tierärztekammern und die Mitglieder der Österreichischen Dentistenkammer haben den Beginn der Arbeitsunfähigkeit infolge Krankheit dem Versicherungsträger innerhalb einer Woche zu melden. Die Meldung der Arbeitsunfähigkeit durch den behandelnden Arzt oder durch eine Krankenanstalt ist der Meldung durch den Anspruchsberechtigten gleichzuhalten.
 
 ## § 139
@@ -3651,13 +3654,13 @@ Die dem eingezahlten Betrag entsprechenden Versicherungszeiten werden mit seinem
 (3) Liegt die Geburt (Annahme an Kindes Statt, Übernahme der unentgeltlichen Pflege des Kindes) eines weiteren Kindes vor dem Ablauf der 48-Kalendermonate-Frist, so erstreckt sich diese nur bis zu dieser neuerlichen Geburt (Annahme an Kindes Statt, Übernahme der unentgeltlichen Pflege des Kindes); endet die Erziehung des weiteren Kindes (Abs. 1) vor Ablauf dieser 48-Kalendermonate-Frist, sind die folgenden Kalendermonate bis zum Ablauf wieder zu zählen. Der Erziehung des Kindes im Inland steht eine solche in einem Mitgliedstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR) gleich, wenn für dieses Kind Anspruch auf eine Geldleistung aus dem Versicherungsfall der Mutterschaft nach diesem oder einem anderen Bundesgesetz bzw. auf Betriebshilfe nach dem Betriebshilfegesetz besteht bzw. bestanden hat und die Zeit der Kindererziehung nach dem Inkrafttreten dieses Abkommens liegt.
 (4) Anspruch für ein und dasselbe Kind besteht in den jeweiligen Zeiträumen nur für die Person, die das Kind tatsächlich und überwiegend erzogen hat. Für die Zuordnung zum jeweiligen Elternteil gelten die Abs. 5, 6 und 7.
 (5) Für den Elternteil,
-- 1. der im maßgeblichen Zeitraum Karenzgeld, Sondernotstandshilfe oder eine Leistung nach dem Betriebshilfegesetz bezogen hat, oder
+- 1. der im maßgeblichen Zeitraum Kinderbetreuungsgeld, Karenzgeld, Sondernotstandshilfe oder eine Leistung nach dem Betriebshilfegesetz bezogen hat, oder
 - 2. der im maßgeblichen Zeitraum nicht der Pflichtversicherung in der Pensionsversicherung unterlag, während der andere Elternteil in der Pensionsversicherung pflichtversichert war,
 besteht die Vermutung, daß er das Kind tatsächlich und überwiegend erzogen hat.
 Hinsichtlich der in Z 2 genannten Personen kann der Elternteil, der im maßgeblichen Zeitraum der Pflichtversicherung in der Pensionsversicherung unterlegen ist, diese Vermutung widerlegen.
-(6) Waren beide Elternteile in der Pensionsversicherung pflichtversichert oder lag bei keinem der Elternteile eine Pflichtversicherung in der Pensionsversicherung bzw. ein Karenzgeldbezug vor oder bezogen beide Elternteile Karenzgeld (Karenzgeld bei Teilzeitbeschäftigung), besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Der männliche Versicherte kann diese Vermutung widerlegen.
+(6) Waren beide Elternteile in der Pensionsversicherung pflichtversichert oder lag bei keinem der Elternteile eine Pflichtversicherung in der Pensionsversicherung bzw. ein Kinderbetreuungsgeldbezug oder Karenzgeldbezug vor oder bezogen beide Elternteile Karenzgeld (Karenzgeld bei Teilzeitbeschäftigung), besteht die Vermutung, daß die weibliche Versicherte das Kind tatsächlich und überwiegend erzogen hat. Der männliche Versicherte kann diese Vermutung widerlegen.
 (7) Im Falle der Abs. 5 und 6 ist die Widerlegung der Vermutung bis spätestens zu dem Zeitpunkt zulässig, zu dem der Pensionsantrag eines der beiden Elternteile bescheidmäßig erledigt ist.
-(8) Für jeden Ersatzmonat auf Grund der Erziehung eines Wahl- oder Pflegekindes (Abs. 2 Z 5 und 6) ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen ein Beitrag in der Höhe von 22,8 vH zu entrichten. Als Beitragsgrundlage für den Kalendertag gilt der Tageswert der Lohnstufe, in die das 1,5fache des für die im § 44 Abs. 6 lit. c genannten Personen als täglicher Arbeitsverdienst in Betracht kommenden Betrages fällt.
+(8) Für jeden Ersatzmonat auf Grund der Erziehung eines Wahl- oder Pflegekindes (Abs. 2 Z 5 und 6) ist aus Mitteln des Ausgleichsfonds für Familienbeihilfen ein Beitrag in der Höhe von 22,8% der Beitragsgrundlage zu entrichten. Beitragsgrundlage für den Kalendertag ist der Betrag nach § 76b Abs. 4.
 
 ## § 228
 <!-- {"label":"§ 228","id":"NOR12093726","since":"1993-07-01","amended_by":"BGBl. Nr. 20/1994"} -->
@@ -3798,13 +3801,20 @@ Haben die bei keinem der beteiligten Träger der Pensionsversicherung der Arbeit
 <!-- {"label":"§ 233","id":"NOR40024478","since":"2002-01-01","amended_by":"BGBl. I Nr. 103/2001"} -->
 
 **Berücksichtigung von Versicherungsmonaten**
-§ 233. (1) Für die Feststellung und Erfüllung der Wartezeit (§§ 235 und 236), die Bildung der Bemessungsgrundlagen (§§ 238 und 239), die Berücksichtigung der Bemessungsgrundlagen bei der Berechnung des Steigerungsbetrages (§ 240), die Berücksichtigung der Beitragsgrundlagen in der Bemessungsgrundlage (§ 242), die Feststellung der Leistungszugehörigkeit (§ 245), für die Erfüllung der Anspruchsvoraussetzung gemäß § 253b Abs. 1 Z 2 und für die Bemessung des Steigerungsbetrages (§ 261) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
+§ 233. (1) Für die Bildung der Bemessungsgrundlagen (§§ 238 und 239), die Berücksichtigung der Bemessungsgrundlagen bei der Berechnung des Steigerungsbetrages (§ 240), die Berücksichtigung der Beitragsgrundlagen in der Bemessungsgrundlage (§ 242), die Feststellung der Leistungszugehörigkeit (§ 245) und für die Bemessung des Steigerungsbetrages (§ 261) sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
 Beitragsmonat der Pflichtversicherung,
-leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten gemäß den §§ 227a und 228a,
+leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten nach den §§ 227a und 228a,
 Beitragsmonat der freiwilligen Versicherung,
-Ersatzmonat gemäß den §§ 227a und 228a,
+Ersatzmonat nach den §§ 227a und 228a,
 leistungsunwirksamer Ersatzmonat.
-(2) Wurden für einen vollen Kalendermonat, der als leistungsunwirksamer Ersatzmonat anzusehen ist, Beiträge einer freiwilligen Versicherung in der Pensionsversicherung ausgenommen die Höherversicherung geleistet, ist dieser Kalendermonat für die Bemessung des Steigerungsbetrages (§ 261) als leistungswirksamer Ersatzmonat zu zählen.
+(2) Für die Feststellung und Erfüllung der Wartezeit (§§ 235 und 236) und für die Erfüllung der Anspruchsvoraussetzungen nach den §§ 253a Abs. 1 Z 2, 253b Abs. 1 Z 2 und 253c Abs. 1 Z 1 sind Versicherungsmonate, die sich zeitlich decken, nur einfach zu zählen, wobei folgende Reihenfolge gilt:
+Beitragsmonat der Pflichtversicherung,
+Beitragsmonat der freiwilligen Versicherung,
+Ersatzmonat nach den §§ 227a und 228a, der als Beitragsmonat (der Pflichtversicherung) zu berücksichtigen ist,
+leistungswirksamer Ersatzmonat mit Ausnahme von Ersatzmonaten nach den §§ 227a und 228a,
+sonstiger Ersatzmonat nach den §§ 227a und 228a,
+leistungsunwirksamer Ersatzmonat.
+(3) Wurden für einen vollen Kalendermonat, der als leistungsunwirksamer Ersatzmonat anzusehen ist, Beiträge einer freiwilligen Versicherung in der Pensionsversicherung ausgenommen die Höherversicherung geleistet, ist dieser Kalendermonat für die Bemessung des Steigerungsbetrages (§ 261) als leistungswirksamer Ersatzmonat zu zählen.
 
 ## § 234
 <!-- {"label":"§ 234","id":"NOR12093735","since":"1996-07-01","amended_by":"BGBl. Nr. 201/1996"} -->
@@ -3865,6 +3875,9 @@ hatte, es sei denn, daß der Anspruch nach lit. a oder b wegen Verbüßung einer
   - b) Beitragsmonate und/oder nach dem 31. Dezember 1955 zurückgelegte sonstige Versicherungsmonate in einem Mindestausmaß von 300 Monaten erworben sind;
 - 2. für die vorzeitige Alterspension (Knappschaftsalterspension) bei Arbeitslosigkeit, die vorzeitige Alterspension (Knappschaftsalterspension) bei langer Versicherungsdauer und die Gleitpension (Knappschaftsgleitpension), wenn bis zum Stichtag mindestens 240 Beitragsmonate der Pflichtversicherung erworben sind;
 - 3. für eine Leistung aus einem Versicherungsfall der geminderten Arbeitsfähigkeit sowie aus dem Versicherungsfall des Todes, wenn der Versicherungsfall vor der Vollendung des 27. Lebensjahres des (der) Versicherten eingetreten ist und bis zu diesem Zeitpunkt mindestens sechs Versicherungsmonate, die nicht auf einer Selbstversicherung gemäß § 16a beruhen, erworben sind.
+(4a) Als Beitragsmonate für die Erfüllung der Wartezeit nach Abs. 4 sind auch Ersatzmonate nach § 227a dieses Bundesgesetzes oder nach § 116a GSVG oder nach § 107a BSVG im Ausmaß von höchstens 18 Kalendermonaten je Kind zu berücksichtigen, gezählt ab der Geburt des Kindes, wenn
+- 1. für diese Zeiten Anspruch auf Kinderbetreuungsgeld besteht oder der Anspruch darauf ausschließlich nach § 6 Abs. 1 Z 1 KBGG ruht und
+- 2. sich diese Ersatzmonate nicht mit Beitragsmonaten decken.
 (5) Für den Knappschaftssold müssen während der für die Erfüllung der Wartezeit erforderlichen Versicherungsmonate wenigstens durch 120 Monate wesentlich bergmännische oder ihnen gleichgestellte Arbeiten (Abs. 6) verrichtet worden sein. Bei Angestellten müssen für die Knappschaftspension während der für die Erfüllung der Wartezeit erforderlichen Versicherungsmonate wenigstens durch 30 Monate solche Arbeiten verrichtet worden sein. Als Angestellte sind Personen anzusehen, die, wenn nicht ihre Zugehörigkeit zur knappschaftlichen Pensionsversicherung begründet wäre, nach § 14 zur Pensionsversicherung der Angestellten gehören würden.
 (6) Als wesentlich bergmännische oder ihnen gleichgestellte Arbeiten gelten die in der Anlage 9 zu diesem Bundesgesetz bezeichneten Arbeiten unter den dort angeführten Voraussetzungen. Eine solche Arbeit gilt für einen nicht dienstunfähigen Versicherten als nicht unterbrochen,
 - a) wenn er aus betrieblichen Gründen eine sonstige Tätigkeit nicht länger als drei Monate im Kalenderjahr ausübt, oder
@@ -8348,8 +8361,9 @@ der Gesamtbemessungsgrundlage begrenzt mit 66% der Gesamtbemessungsgrundlage geb
 (13) § 502 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2000 ist auf Antrag auch auf bereits zuerkannte und bestehende Pensionen anzuwenden. Die neubemessene Pension gebührt ab 1. Jänner 2000, wenn der Antrag bis zum Ablauf des 31. Dezember 2000 gestellt wird, sonst ab dem der Antragstellung folgenden Monatsersten.
 (14) Der auf die Krankenversicherung, Unfallversicherung und Pensionsversicherung jeweils entfallende Verwaltungs- und Verrechnungsaufwand der Versicherungsträger nach diesem Bundesgesetz, dem GSVG, dem BSVG, dem B-KUVG und des Hauptverbandes ist ab dem Geschäftsjahr 2001 bis zum Geschäftsjahr 2003 auf die Höhe des jeweiligen Verwaltungs- und Verrechnungsaufwandes des Geschäftsjahres 1999 in der Krankenversicherung, Unfallversicherung und Pensionsversicherung zurückzuführen. Dabei sind
 - 1. die Entwicklungs- und Implementierungskosten für Standardprodukte sowie die Verwaltungskostenersätze hiefür,
-- 2. die Entwicklungs- und Implementierungskosten für das ELSY nach den §§ 31a ff. und
-- 3. die Vergütung für die Mitwirkung an fremden Aufgaben nach § 82 dieses Bundesgesetzes und nach § 250 Abs. 2 GSVG
+- 2. die Entwicklungs- und Implementierungskosten für das ELSY nach den §§ 31a ff.,
+- 3. die Vergütung für die Mitwirkung an fremden Aufgaben nach § 82 dieses Bundesgesetzes und nach § 250 Abs. 2 GSVG und
+- 4. die Entwicklungs- und Implementierungskosten für die Einrichtung der Niederösterreichischen Gebietskrankenkasse als Kompetenzzentrum nach § 26 Abs. 3 KBGG, soweit diese Kosten nicht nach § 38 Abs. 3 KBGG abgegolten werden,
 jeweils außer Acht zu lassen. Ferner ist auf die Veränderung des Versichertenstandes ab dem Geschäftsjahr 1999 bis zum Geschäftsjahr 2003 Bedacht zu nehmen. Der 6. Unterabschnitt des Abschnittes III des Ersten Teiles ist anzuwenden.
 (15) Auf Versicherte, die nach der am 30. September 2000 geltenden Rechtslage Anspruch auf vorzeitige Alterspension nach § 253b mit Stichtag 1. Oktober 2000 oder 1. November 2000 oder 1. Dezember 2000 oder 1. Jänner 2001 oder 1. Februar 2001 hätten und deren Arbeitsverhältnis nachweislich bis zum 30. Juni 2000 zu einem Termin zwischen dem 31. August 2000 und dem 31. Dezember 2000 nachweislich wegen Inanspruchnahme der Pension gelöst wurde, ist § 253b Abs. 1 in der am 30. September 2000 geltenden Fassung anzuwenden.
 
