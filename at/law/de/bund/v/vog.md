@@ -13,7 +13,7 @@ language_status: "official"
 # Verbrechensopfergesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12106166","since":"1992-09-01","amended_by":"BGBl. Nr. 474/1992"} -->
+<!-- {"label":"§ 1","id":"NOR12107116","since":"1993-02-13","amended_by":"BGBl. Nr. 112/1993"} -->
 
 **Auslobung der Hilfeleistungen; Kreis der Anspruchsberechtigten**
 § 1. (1) Der Bundesminister für soziale Verwaltung hat den Bund durch Auslobung (§ 860 des allgemeinen bürgerlichen Gesetzbuches) zu verpflichten, nach diesem Bundesgesetz Opfern von Verbrechen oder deren Hinterbliebenen Hilfe zu leisten. Diese Auslobung ist durch Kundmachung im Bundesgesetzblatt zu verlautbaren.
@@ -32,6 +32,9 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 (6) Kindern ist Hilfe gemäß Abs. 5 bis zur Vollendung des 18. Lebensjahres zu leisten. Darüber hinaus ist ihnen auch dann Hilfe zu leisten, wenn sie
 - 1. wegen wissenschaftlicher oder sonstiger regelmäßiger Schul- oder Berufsausbildung sich noch nicht selbst erhalten können, bis zur ordnungsmäßigen Beendigung der Ausbildung, längstens jedoch bis zur Vollendung des 27. Lebensjahres. Kindern, die eine im § 3 des Studienförderungsgesetzes 1992, BGBl. Nr. 305, genannte Einrichtung besuchen, gebührt die Hilfe nur dann, wenn sie ein ordentliches Studium ernsthaft und zielstrebig im Sinne des § 2 Abs. 1 lit. b des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, betreiben;
 - 2. infolge körperlicher oder geistiger Gebrechen dauernd außerstande sind, sich selbst den Unterhalt zu verschaffen, sofern das Gebrechen vor Vollendung des 18. Lebensjahres oder während des in Z 1 bezeichneten Zeitraumes eingetreten ist und solange dieser Zustand dauert.
+(7) Hilfe ist Staatsbürgern von Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum in gleicher Weise wie österreichischen Staatsbürgern zu leisten, wenn die Handlung nach Abs. 2
+- 1. im Inland oder auf einem österreichischen Schiff oder Luftfahrzeug, unabhängig davon, wo sich dieses befindet, begangen wurde oder
+- 2. im Ausland begangen wurde und sie auf Grund der Niederlassungsfreiheit und der Freizügigkeit gemäß Art. 28 und 31 des Hauptteiles des Abkommens über den Europäischen Wirtschaftsraum ihren ständigen Aufenthalt in Österreich haben.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12105940","since":"1992-03-01","amended_by":"BGBl. Nr. 687/1991"} -->
@@ -115,7 +118,7 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 § 7. Hatte eine Handlung im Sinne des § 1 Abs. 2 den Tod eines Menschen zur Folge, dann sind die Kosten der Bestattung demjenigen, der sie bestritten hat, bis zur Höhe des Betrages von 23 411 S zu ersetzen. Dieser Betrag ist ab 1. Jänner 1992 und in der Folge mit Wirkung vom 1. Jänner eines jeden Jahres mit dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. Der vervielfachte Betrag ist auf volle Schillinge zu runden. Auf diesen Betrag sind einmalige Leistungen, die aus Anlaß des Todes aus Mitteln der Sozialversicherung oder sonstigen öffentlichen Mitteln gewährt werden, anzurechnen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12105942","since":"1992-01-01","amended_by":"BGBl. Nr. 687/1991"} -->
+<!-- {"label":"§ 8","id":"NOR12107117","since":"1993-02-13","amended_by":"BGBl. Nr. 112/1993"} -->
 
 **Ausschlußbestimmungen**
 § 8. (1) Von den Hilfeleistungen sind Beschädigte ausgeschlossen, wenn sie
@@ -127,7 +130,7 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 - 1. sie oder der Beschädigte an der Tat beteiligt gewesen sind,
 - 2. sie oder der Beschädigte ohne einen von der Rechtsordnung anerkannten Grund den Täter zu dem verbrecherischen Angriff vorsätzlich veranlaßt haben oder
 - 3. sie es schuldhaft unterlassen haben, zur Aufklärung der Tat, zur Ausforschung des Täters oder zur Feststellung des Schadens beizutragen.
-(3) Von Hilfeleistungen sind Personen ausgeschlossen, die auf ihre Schadenersatzansprüche aus dem Verbrechen verzichtet haben.
+(3) Von Hilfeleistungen sind Personen ausgeschlossen, die auf ihre Schadenersatzansprüche aus dem Verbrechen verzichtet haben oder soweit sie auf Grund ausländischer gesetzlicher Vorschriften gleichartige staatliche Leistungen erhalten können.
 (4) Von Hilfeleistungen nach § 2 Z 1, Z 5 lit. c, Z 6 und Z 7 sind Personen ausgeschlossen, die ein ihnen zumutbares Heil- oder Rehabilitationsverfahren ablehnen oder durch ihr Verhalten den Erfolg eines solchen Verfahrens gefährden oder vereiteln.
 (5) Der Ersatz des Verdienst- oder Unterhaltsentganges (§ 2 Z. 1) ist in dem Ausmaß zu mindern, als es der Beschädigte oder Hinterbliebene vorsätzlich oder grob fahrlässig unterlassen hat, zur Minderung des Schadens beizutragen.
 (6) Pflege- und Blindenzulagen (§ 2 Z 7) sind in dem Ausmaß zu mindern, als der Beschädigte auf Grund gesetzlicher Vorschriften Anspruch auf gleichartige Leistungen hat. Dies gilt jedoch nicht für Leistungen, die von einem Träger der Sozial- oder Behindertenhilfe gewährt werden.
@@ -192,11 +195,14 @@ und ihnen dadurch Heilungskosten erwachsen sind oder ihre Erwerbsfähigkeit gemi
 § 14a. Sofern sich aus den Vorschriften dieses Bundesgesetzes besondere Härten ergeben, kann der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen gleichartige Leistungen als Ausgleich gewähren. Ein Anspruch auf einen solchen Ausgleich besteht weder nach dem Gesetz noch auf Grund der Auslobung.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12096413","since":"1972-09-01","amended_by":"BGBl. Nr. 330/1973"} -->
+<!-- {"label":"§ 16","id":"NOR12107118","since":"1993-02-13","amended_by":"BGBl. Nr. 112/1993"} -->
 
 **Inkrafttreten**
 § 16. Dieses Bundesgesetz tritt am 1. September 1972 in Kraft.
-(2) Dieses Bundesgesetz ist auch anzuwenden, wenn die Handlung im Sinne des § 1 Abs. 2 vor dem Inkrafttreten dieses Bundesgesetzes, aber nach dem 25. Oktober 1955 gesetzt worden ist.
+(2) Dieses Bundesgesetz ist mit Ausnahme des § 1 Abs. 7 anzuwenden, wenn die Handlung im Sinne des § 1 Abs. 2 vor dem Inkrafttreten dieses Bundesgesetzes, aber nach dem 25. Oktober 1955 gesetzt worden ist.
+(3) § 1 Abs. 7 ist anzuwenden, wenn die Handlung im Sinne des § 1 Abs. 2 nach dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *) gesetzt worden ist.
+_________________________
+*) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161236","since":"1978-01-01"} -->
