@@ -56,10 +56,10 @@ Geltungsbereich
 (4) Der Bundesminister für Land- und Forstwirtschaft kann den Schülerheimbeitrag bei Bedürftigkeit im Einzelfalle ermäßigen oder nachlassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12118753","since":"1995-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
+<!-- {"label":"§ 5","id":"NOR12126148","since":"1996-12-31","amended_by":"BGBl. Nr. 769/1996"} -->
 
 **Lehrpläne**
-§ 5. (1) Der Bundesminister für Unterricht und Kunst hat für die in diesem Bundesgesetz geregelten Schulen Lehrpläne durch Verordnung festzusetzen. Er hat die einzelnen Schulen zu ermächtigen, in einem vorgegebenen Rahmen Lehrplanbestimmungen nach den örtlichen Erfordernissen auf Grund dieses Bundesgesetzes zu erlassen (schulautonome Lehrplanbestimmungen, welche an den Akademien die Bezeichnung „Studienplan“ führen), soweit dies unter Bedachtnahme auf die Bildungsaufgabe der einzelnen Schularten (Schulformen, Fachrichtungen), auf deren Berechtigungen sowie auf die Erhaltung der Übertrittsmöglichkeiten im Rahmen des Schulwesens vertretbar ist. Sofern Schulen schulautonome Lehrplanbestimmungen erlassen haben, bei denen über die einzelne Schule hinausgehende Interessen der Schüler und Erziehungsberechtigten nicht in ausreichendem Maße berücksichtigt worden sind, hat der Bundesminister für Unterricht und Kunst die schulautonomen Lehrplanbestimmungen in erforderlichem Ausmaß aufzuheben und erforderlichenfalls entsprechende zusätzliche Lehrplanbestimmungen zu erlassen; derartige zusätzliche Lehrplanbestimmungen des Bundesministers sind durch Anschlag an der Schule kundzumachen.
+§ 5. (1) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat für die in diesem Bundesgesetz geregelten Schulen Lehrpläne durch Verordnung festzusetzen. Er hat die einzelnen Schulen zu ermächtigen, in einem vorgegebenen Rahmen Lehrplanbestimmungen nach den örtlichen Erfordernissen auf Grund dieses Bundesgesetzes zu erlassen (schulautonome Lehrplanbestimmungen, welche an den Akademien die Bezeichnung „Studienplan“ führen), soweit dies unter Bedachtnahme auf die Bildungsaufgabe der einzelnen Schularten (Schulformen, Fachrichtungen), auf deren Berechtigungen sowie auf die Erhaltung der Übertrittsmöglichkeiten im Rahmen des Schulwesens vertretbar ist. Sofern Schulen schulautonome Lehrplanbestimmungen erlassen haben, bei denen über die einzelne Schule hinausgehende Interessen der Schüler und Erziehungsberechtigten nicht in ausreichendem Maße berücksichtigt worden sind, hat der Bundesminister für Unterricht und Kunst die schulautonomen Lehrplanbestimmungen in erforderlichem Ausmaß aufzuheben und erforderlichenfalls entsprechende zusätzliche Lehrplanbestimmungen zu erlassen; derartige zusätzliche Lehrplanbestimmungen des Bundesministers sind durch Anschlag an der Schule kundzumachen.
 (2) Die Lehrpläne haben zu enthalten:
 - 1. die allgemeinen Bildungsziele,
 - 2. die Bildungs- und Lehraufgaben der einzelnen Unterrichtsgegenstände und didaktische Grundsätze,
@@ -70,20 +70,20 @@ Geltungsbereich
 (3) Die Erlassung schulautonomer Lehrplanbestimmungen obliegt
 - 1. an den höheren Lehranstalten dem Schulgemeinschaftsausschuß (§ 64 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986),
 - 2. an den Akademien dem Ständigen Ausschuß.
-Die schulautonomen Lehrplanbestimmungen sind durch Anschlag an der betreffenden Schule auf die Dauer eines Monats kundzumachen; nach Ablauf des Monats sind sie bei der Schulleitung zu hinterlegen. Auf Verlangen ist Schülern und Erziehungsberechtigten Einsicht zu gewähren. Schulautonome Lehrplanbestimmungen sind dem Bundesminister für Unterricht und Kunst zur Kenntnis zu bringen. Dieser hat die schulautonomen Lehrplanbestimmungen aufzuheben, wenn sie nicht der Ermächtigung (Abs. 1) entsprechen. Der Bundesminister für Unterricht und Kunst hat in den Lehrplänen gemäß Abs. 1 Lehrplanbestimmungen für die Fälle der Aufhebung von schulautonomen Lehrplanbestimmungen und den Fall der Nichterlassung schulautonomer Lehrplanbestimmungen vorzusehen.
+Die schulautonomen Lehrplanbestimmungen sind durch Anschlag an der betreffenden Schule auf die Dauer eines Monats kundzumachen; nach Ablauf des Monats sind sie bei der Schulleitung zu hinterlegen. Auf Verlangen ist Schülern und Erziehungsberechtigten Einsicht zu gewähren. Schulautonome Lehrplanbestimmungen sind dem Bundesminister für Unterricht und kulturelle Angelegenheiten zur Kenntnis zu bringen. Dieser hat die schulautonomen Lehrplanbestimmungen aufzuheben, wenn sie nicht der Ermächtigung (Abs. 1) entsprechen. Der Bundesminister für Unterricht und Kunst hat in den Lehrplänen gemäß Abs. 1 Lehrplanbestimmungen für die Fälle der Aufhebung von schulautonomen Lehrplanbestimmungen und den Fall der Nichterlassung schulautonomer Lehrplanbestimmungen vorzusehen.
 (4) Welche Unterrichtsgegenstände (Pflichtgegenstände, alternative Pflichtgegenstände, verbindliche Übungen, Freigegenstände, unverbindliche Übungen) jedenfalls in den Lehrplänen vorzusehen sind, wird im II. Hauptstück für die einzelnen Schularten festgesetzt. Im Lehrplan kann bestimmt werden, daß zwei oder mehrere der im II. Hauptstück angeführten Pflichtgegenstände als alternative oder als zusammengefaßte Pflichtgegenstände zu führen sind. Überdies können bei Unterrichtsgegenständen, die eine zusammengesetzte Bezeichnung haben, die Teile gesondert oder in Verbindung mit anderen solchen Teilen geführt werden. Darüber hinaus können in den Lehrplänen auch weitere Unterrichtsgegenstände als Pflichtgegenstände, verbindliche Übungen, Freigegenstände (auch Freigegenstände für besonders begabte und interessierte Schüler mit entsprechenden Anforderungen) und unverbindliche Übungen sowie ein Förderunterricht vorgesehen werden. Ferner kann in den Lehrplänen der Akademien für die Ausbildung und Fortbildung der Lehrer an land- und forstwirtschaftlichen Schulen sowie der Berater im land- und forstwirtschaftlichen Beratungswesen die Einbeziehung von Formen des Fernunterrichtes insoweit vorgesehen werden, als dies zur Erleichterung des Besuches dieser Schulen ohne Einschränkung des Bildungszieles zweckmäßig ist.
 (5) Bei der Erlassung der Lehrpläne für den Religionsunterricht ist auf das Religionsunterrichtsgesetz, BGBl. Nr. 190/1949, Bedacht zu nehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12118754","since":"1994-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
+<!-- {"label":"§ 6","id":"NOR12126155","since":"1996-12-31","amended_by":"BGBl. Nr. 769/1996"} -->
 
 **Schulversuche**
-§ 6. (1) Der Bundesminister für Unterricht und Kunst kann zur Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen abweichend von den Bestimmungen des II. Hauptstückes Schulversuche an öffentlichen Schulen durchführen. Hiezu zählen auch Schulversuche zur Entwicklung neuer Lehrplaninhalte sowie zur Verbesserung didaktischer und methodischer Arbeitsformen (insbesondere sozialer Arbeitsformen) an einzelnen Schularten.
+§ 6. (1) Der Bundesminister für Unterricht und kulturelle Angelegenheiten kann zur Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen abweichend von den Bestimmungen des II. Hauptstückes Schulversuche an öffentlichen Schulen durchführen. Hiezu zählen auch Schulversuche zur Entwicklung neuer Lehrplaninhalte sowie zur Verbesserung didaktischer und methodischer Arbeitsformen (insbesondere sozialer Arbeitsformen) an einzelnen Schularten.
 (2) Als Grundlage für Schulversuche sind Schulversuchspläne aufzustellen, die das Ziel der einzelnen Schulversuche, die Einzelheiten ihrer Durchführung und ihre Dauer festlegen. Die Schulversuchspläne sind in den Schulen, an denen sie durchgeführt werden, durch Anschlag während eines Monats kundzumachen und anschließend bei den betreffenden Schulleitungen zu hinterlegen; auf Verlangen ist Schülern und Erziehungsberechtigten Einsicht zu gewähren.
 (3) Soweit die Durchführung von Schulversuchen an öffentlichen Schulen Angelegenheiten der Schulerhaltung sowie Dienstrechtsangelegenheiten der Lehrer betrifft, ist vor der Durchführung der Schulversuche das Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft herzustellen.
-(4) An Privatschulen mit Öffentlichkeitsrecht bedarf ein vom Schulerhalter beabsichtigter Schulversuch der Bewilligung des Bundesministers für Unterricht, Kunst und Sport. Die Bewilligung ist zu erteilen, wenn die Bestimmungen des Abs. 1 erfüllt werden, ein Schulversuchsplan gemäß Abs. 2 vorliegt und der im Abs. 6 angeführte Hundertsatz nicht überschritten wird. Die Bewilligung umfaßt auch die Genehmigung des Schulversuchsplanes.
+(4) An Privatschulen mit Öffentlichkeitsrecht bedarf ein vom Schulerhalter beabsichtigter Schulversuch der Bewilligung des Bundesministers für Unterricht und kulturelle Angelegenheiten. Die Bewilligung ist zu erteilen, wenn die Bestimmungen des Abs. 1 erfüllt werden, ein Schulversuchsplan gemäß Abs. 2 vorliegt und der im Abs. 6 angeführte Hundertsatz nicht überschritten wird. Die Bewilligung umfaßt auch die Genehmigung des Schulversuchsplanes.
 (4a) Vor der Einführung eines Schulversuches an einer Schule ist der Schulgemeinschaftsausschuß zu hören.
-(5) Die Schulversuche sind vom Bundesministerium für Unterricht und Kunst zu betreuen, zu kontrollieren und auszuwerten, wobei Einrichtungen von Land- und forstwirtschaftlichen berufspädagogischen Akademien und Instituten herangezogen werden können.
+(5) Die Schulversuche sind vom Bundesministerium für Unterricht und kulturelle Angelegenheiten zu betreuen, zu kontrollieren und auszuwerten, wobei Einrichtungen von Land- und forstwirtschaftlichen berufspädagogischen Akademien und Instituten herangezogen werden können.
 (6) Die Anzahl der Klassen, an denen Schulversuche durchgeführt werden, darf 5 vH, bei Schulversuchen betreffend Lehrpläne 10 vH der Anzahl der Klassen im Bundesgebiet nicht übersteigen.
 
 ## § 7
@@ -113,27 +113,27 @@ Die schulautonomen Lehrplanbestimmungen sind durch Anschlag an der betreffenden 
 (6) Den im § 1 genannten öffentlichen Schulen sind bei Bedarf vom gesetzlichen Schulerhalter Schülerheime anzuschließen; diese gelten hinsichtlich der Errichtung und Erhaltung als Bestandteil der Schule. Mit der Aufnahme in die Schule ist in der Regel die internatsmäßige Unterbringung im Schülerheim verbunden.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR12118757","since":"1995-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
+<!-- {"label":"§ 8a","id":"NOR12126149","since":"1996-12-31","amended_by":"BGBl. Nr. 769/1996"} -->
 
 **Führung von alternativen Pflichtgegenständen, Freigegenständen, unverbindlichen Übungen und eines Förderunterrichtes sowie Teilung des Unterrichtes bei einzelnen Unterrichtsgegenständen in Schülergruppen**
-§ 8a. (1) Der Bundesminister für Unterricht und Kunst hat im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft für die öffentlichen Schulen unter Bedachtnahme auf die Erfordernisse der Sicherheit und der Pädagogik sowie auf die personellen und räumlichen Möglichkeiten durch Verordnung zu bestimmen,
+§ 8a. (1) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft für die öffentlichen Schulen unter Bedachtnahme auf die Erfordernisse der Sicherheit und der Pädagogik sowie auf die personellen und räumlichen Möglichkeiten durch Verordnung zu bestimmen,
 - 1. bei welcher Mindestzahl von Anmeldungen ein alternativer Pflichtgegenstand zu führen ist,
 - 2. bei welcher Mindestzahl von Anmeldungen ein Freigegenstand oder eine unverbindliche Übung zu führen und beim Unterschreiten welcher Mindestzahl von teilnehmenden Schülern ein solcher Unterrichtsgegenstand ab dem Ende des laufenden Beurteilungsabschnittes nicht mehr weiterzuführen ist,
 - 3. bei welcher Mindestzahl von Schülern ein Förderunterricht abzuhalten ist und
 - 4. unter welchen Voraussetzungen bestimmte Unterrichtsgegenstände in Schülergruppen zu teilen sind.
 Sofern die Zahl der Schüler die für die Führung von Unterrichtsveranstaltungen erforderliche Mindestzahl an Schülern in einer Klasse zu gering ist, können Schüler mehrerer Klassen einer oder mehrerer Schulen zur Erreichung der Mindestzahl zusammengefaßt werden.
-(2) Wenn den einzelnen Schulen ein Rahmen für die einsetzbaren Lehrerwochenstunden zur Verfügung gestellt wurde, obliegt die Regelung im Sinne des Abs. 1 dem Schulgemeinschaftsausschuß, soweit keine verordnungsmäßige Regelung durch den Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft erfolgt ist (schulautonome Festlegung von Eröffnungs- und Teilungszahlen).
+(2) Wenn den einzelnen Schulen ein Rahmen für die einsetzbaren Lehrerwochenstunden zur Verfügung gestellt wurde, obliegt die Regelung im Sinne des Abs. 1 dem Schulgemeinschaftsausschuß, soweit keine verordnungsmäßige Regelung durch den Bundesminister für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft erfolgt ist (schulautonome Festlegung von Eröffnungs- und Teilungszahlen).
 (3) Für Privatschulen steht die Festlegung der Mindestzahlen nach Abs. 1 dem Schulerhalter zu. Wenn der Bund verpflichtet ist, den Lehrer-Personalaufwand in einem Ausmaß von mindestens der Hälfte zu tragen, und durch Maßnahmen des Schulerhalters ein höherer Lehrer-Personalaufwand entsteht, verkürzt sich diese Verpflichtung im Verhältnis zu dem an vergleichbaren öffentlichen Schulen erforderlichen Lehrer-Personalaufwand.
 
 ## § 8b
-<!-- {"label":"§ 8b","id":"NOR12118758","since":"1994-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
+<!-- {"label":"§ 8b","id":"NOR12126150","since":"1996-12-31","amended_by":"BGBl. Nr. 769/1996"} -->
 
 Führung der Unterrichtsgegenstände Leibesübungen und Leibeserziehung
 § 8b. (1) Der Unterricht in Leibesübungen und Leibeserziehung ist getrennt nach Geschlechtern zu erteilen; hiebei können Schüler mehrerer Klassen zusammengefaßt werden, soweit hiedurch die gemäß § 15 festgelegten Klassenschülerhöchstzahlen nicht überschritten werden.
-(2) Im Freigegenstand und in der unverbindlichen Übung Leibesübungen bzw. Leibeserziehung sowie in den sportlichen Schwerpunkten in Sonderformen darf der Unterricht auch ohne Trennung nach Geschlechtern erteilt werden, sofern diese Unterrichtsveranstaltungen auf Sportarten beschränkt sind, bei denen vom Standpunkt der unterschiedlichen Leistungsfähigkeit und der koedukativen Führung kein Einwand besteht; unter den gleichen Voraussetzungen darf mit Genehmigung des Bundesministers für Unterricht und Kunst, die des Einvernehmens mit dem Bundesminister für Land- und Forstwirtschaft bedarf, der Unterricht in den Pflichtgegenständen Leibesübungen und Leibeserziehung auch ohne Trennung nach Geschlechtern erteilt werden, wenn bei Trennung nach Geschlechtern wegen zu geringer Schülerzahl nicht für alle Schüler der lehrplanmäßige Unterricht in diesem Pflichtgegenstand erteilt werden könnte. Ferner kann der Unterricht in Leibesübungen (Leibeserziehung) ohne Trennung nach Geschlechtern erteilt werden, wenn der Unterricht gleichzeitig durch mehrere Lehrer (im Falle des Unterrichts für mehrere Klassen oder Schülergruppen) erfolgt und wenn dies aus inhaltlichen Gründen (zB Tanz, Schwimmen, Freizeitsportarten) zweckmäßig ist.
+(2) Im Freigegenstand und in der unverbindlichen Übung Leibesübungen bzw. Leibeserziehung sowie in den sportlichen Schwerpunkten in Sonderformen darf der Unterricht auch ohne Trennung nach Geschlechtern erteilt werden, sofern diese Unterrichtsveranstaltungen auf Sportarten beschränkt sind, bei denen vom Standpunkt der unterschiedlichen Leistungsfähigkeit und der koedukativen Führung kein Einwand besteht; unter den gleichen Voraussetzungen darf mit Genehmigung des Bundesministers für Unterricht und kulturelle Angelegenheiten, die des Einvernehmens mit dem Bundesminister für Land- und Forstwirtschaft bedarf, der Unterricht in den Pflichtgegenständen Leibesübungen und Leibeserziehung auch ohne Trennung nach Geschlechtern erteilt werden, wenn bei Trennung nach Geschlechtern wegen zu geringer Schülerzahl nicht für alle Schüler der lehrplanmäßige Unterricht in diesem Pflichtgegenstand erteilt werden könnte. Ferner kann der Unterricht in Leibesübungen (Leibeserziehung) ohne Trennung nach Geschlechtern erteilt werden, wenn der Unterricht gleichzeitig durch mehrere Lehrer (im Falle des Unterrichts für mehrere Klassen oder Schülergruppen) erfolgt und wenn dies aus inhaltlichen Gründen (zB Tanz, Schwimmen, Freizeitsportarten) zweckmäßig ist.
 
 ## § 8c
-<!-- {"label":"§ 8c","id":"NOR12118759","since":"1994-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
+<!-- {"label":"§ 8c","id":"NOR12126151","since":"1996-12-31","amended_by":"BGBl. Nr. 769/1996"} -->
 
 **Ersatz der Reifeprüfung als Aufnahmsvoraussetzung**
 § 8c. (1) Sofern im II. Hauptstück dieses Bundesgesetzes die erfolgreiche Ablegung der Reifeprüfung einer höheren Schule als Aufnahmsvoraussetzung festgelegt wird, wird diese ersetzt durch
@@ -148,7 +148,7 @@ Führung der Unterrichtsgegenstände Leibesübungen und Leibeserziehung
 - 2. höchstens drei weitere Fächer, die im Hinblick auf Vorkenntnisse oder Fertigkeiten für die angestrebte Schulart (Form, Fachrichtung) erforderlich sind (Pflichtfächer) und
 - 3. weitere Prüfungsgebiete nach Wahl des Aufnahmsbewerbers aus dem Bereich der angestrebten Schulart (Fachrichtung, Lehramtsausbildung, Studiengang), seiner fachlichen Voraussetzungen oder der angestrebten Schulart (Fachrichtung) entsprechenden beruflichen Tätigkeitsfelder (Wahlfächer).
 Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu betragen.
-(4) Der Bundesminister für Unterricht und Kunst hat durch Verordnung unter Bedachtnahme auf die Aufgabe der Studienberechtigungsprüfung und die einzelnen Schularten nähere Bestimmungen betreffend den Aufsatz zu erlassen sowie die Pflichtfächer und die Art der Durchführung der Prüfung (schriftlich, mündlich oder praktisch) festzulegen. Hiebei können für die einzelnen Prüfungsfächer Kurse zur Ergänzung des Selbststudiums vorgesehen werden.
+(4) Der Bundesminister für Unterricht und kulturelle Angelegenheiten hat durch Verordnung unter Bedachtnahme auf die Aufgabe der Studienberechtigungsprüfung und die einzelnen Schularten nähere Bestimmungen betreffend den Aufsatz zu erlassen sowie die Pflichtfächer und die Art der Durchführung der Prüfung (schriftlich, mündlich oder praktisch) festzulegen. Hiebei können für die einzelnen Prüfungsfächer Kurse zur Ergänzung des Selbststudiums vorgesehen werden.
 (5) Für die Zulassung und Durchführung der Studienberechtigungsprüfung ist § 42 des Schulunterrichtsgesetzes anzuwenden, soweit in den vorstehenden Absätzen nicht anderes bestimmt wird.
 (6) Die Studienberechtigungsprüfung ist an der Schule abzulegen, die der Aufnahmsbewerber besuchen will. Eine erfolgreich abgelegte Studienberechtigungsprüfung gilt auch für andere Schulen gleicher Art (Fachrichtung).
 (7) Erfolgreich abgelegte Studienberechtigungsprüfungen nach dem Studienberechtigungsgesetz, BGBl. Nr. 292/1985, und Teile von solchen Prüfungen sowie erfolgreich abgelegte Teile einer Reifeprüfung an höheren Schulen für Berufstätige sind als Prüfungen gemäß Abs. 3 anzuerkennen, soweit sie diesen nach Inhalt und Umfang entsprechen.
@@ -211,10 +211,10 @@ Neben den in Z 1 bis 9 genannten Arten können entsprechend dem Bedarf der Land-
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12118766","since":"1994-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
+<!-- {"label":"§ 15","id":"NOR12126152","since":"1996-12-31","amended_by":"BGBl. Nr. 769/1996"} -->
 
 § 15. Klassenschülerzahl
-Die Klassenschülerzahl an höheren land- und forstwirtschaftlichen Lehranstalten darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20 vH überschritten werden; darüber hat der Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft zu entscheiden.
+Die Klassenschülerzahl an höheren land- und forstwirtschaftlichen Lehranstalten darf 30 nicht übersteigen und soll 20 nicht unterschreiten. Um Abweisungen zu vermeiden, kann die Klassenschülerhöchstzahl bis zu 20 vH überschritten werden; darüber hat der Bundesminister für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft zu entscheiden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12118767","since":"1967-09-01"} -->
@@ -240,14 +240,14 @@ Die Klassenschülerzahl an höheren land- und forstwirtschaftlichen Lehranstalte
 (2) Für die Lehrpläne gelten die Bestimmungen des § 17 entsprechend.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12118770","since":"1983-01-01","amended_by":"BGBl. Nr. 231/1982"} -->
+<!-- {"label":"§ 19","id":"NOR12126158","since":"1996-12-31","amended_by":"BGBl. Nr. 769/1996"} -->
 
 Land- und forstwirtschaftliche Versuchsanstalten
 § 19. (1) Zur Gewährleistung von lehrplanmäßig vorgesehenen Übungen und praktischem Unterricht werden organisatorisch verbunden
-- a) die Höhere Bundeslehr- und Versuchsanstalt für Gartenbau in Wien (§ 1 Abs. 1 Z 13 und § 23 des Bundesgesetzes, BGBl. Nr. 230/1982, über die landwirtschaftlichen Bundesanstalten) mit der dort befindlichen höheren land- und forstwirtschaftlichen Lehranstalt (Fachrichtung Gartenbau) und
-- b) die Höhere Bundeslehr- und Versuchsanstalt für Wein- und Obstbau in Klosterneuburg (§ 1 Abs. 1 Z 14 und § 24 des Bundesgesetzes, BGBl. Nr. 230/1982, über die landwirtschaftlichen Bundesanstalten) mit der dort befindlichen höheren land- und forstwirtschaftlichen Lehranstalt (Fachrichtung Wein- und Obstbau).
-(2) Die Bundesanstalt für Landtechnik in Wieselburg (§ 1 Abs. 1 Z 8 und § 18 des Bundesgesetzes, BGBl. Nr. 230/1982, über die landwirtschaftlichen Bundesanstalten) hat der Fachrichtung Landtechnik bei der Höheren landwirtschaftlichen Bundeslehranstalt Francisco Josephinum in Weinzierl zur Durchführung im Lehrplan vorgesehener Übungen und praktischen Unterrichtes ohne organisatorische Verbindung zur Verfügung zu stehen.
-(3) Durch Verordnung ist zu bestimmen, welche sonstigen landwirtschaftlichen Bundesanstalten zur Durchführung lehrplanmäßig vorgesehener Übungen und praktischen Unterrichtes ohne organisatorische Verbindung herangezogen werden können.
+- a) die höhere Bundeslehr- und Versuchsanstalt für Gartenbau in Wien (§ 2 Abs. 1 Z 9 und § 26 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten, BGBl. Nr. 515/1994 in der jeweils geltenden Fassung) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtung Gartenbau) und
+- b) die höhere Bundeslehranstalt und Bundesamt für Wein- und Obstbau in Klosterneuburg (§ 1 Abs. 1 Z 3 und § 15 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten) mit der dort befindlichen höheren landwirtschaftlichen Lehranstalt (Fachrichtung Wein- und Obstbau).
+(2) Die Bundesanstalt für Landtechnik in Wieselburg (§ 2 Abs. 1 Z 6 und § 23 des Bundesgesetzes über die Bundesämter für Landwirtschaft und die landwirtschaftlichen Bundesanstalten) hat der Fachrichtung Landtechnik bei der höheren landwirtschaftlichen Bundeslehranstalt Francisco Josephinum in Weinzierl zur Durchführung im Lehrplan vorgesehener Übungen und praktischen Unterrichtes ohne organisatorische Verbindung zur Verfügung zu stehen.
+(3) Durch Verordnung ist zu bestimmen, welche sonstigen landwirtschaftlichen Bundesanstalten und Bundesversuchswirtschaften zur Durchführung lehrplanmäßig vorgesehener Übungen und praktischen Unterrichtes ohne organisatorische Verbindung herangezogen werden können.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12118771","since":"1966-09-01"} -->
@@ -298,11 +298,11 @@ Aufnahmsvoraussetzungen
 - 2. § 22 Abs. 1 Z 2 die Erwerbung des Diplomgrades gemäß § 35 des Allgemeinen Hochschul-Studiengesetzes an der Universität für Bodenkultur.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12118776","since":"1994-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
+<!-- {"label":"§ 25","id":"NOR12126159","since":"1996-12-31","amended_by":"BGBl. Nr. 769/1996"} -->
 
 Lehramts- und Befähigungsprüfung
 § 25. (1) Die Ausbildung an Land- und forstwirtschaftlichen berufspädagogischen Akademien schließt mit der Lehramts- und Befähigungsprüfung für den land- und forstwirtschaftlichen Lehr-, Beratungs- und Förderungsdienst ab. Die näheren Vorschriften über die Lehramts- und Befähigungsprüfung werden durch ein gesondertes Bundesgesetz geregelt.
-(2) Die erfolgreiche Ablegung einer Lehramtsprüfung berechtigt Personen, die die Land- und forstwirtschaftliche berufspädagogische Akademie nach einer Studienberechtigungsprüfung (§ 8c) besucht haben, zum Besuch einschlägiger Studienrichtungen an einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, sowie zum Besuch einer Pädagogischen. Akademie und einer Berufspädagogischen Akademie, sofern die neben der Reifeprüfung erforderlichen Aufnahmsvoraussetzungen erfüllt werden. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung zu bestimmen.
+(2) Die erfolgreiche Ablegung einer Lehramtsprüfung berechtigt Personen, die die Land- und forstwirtschaftliche berufspädagogische Akademie nach einer Studienberechtigungsprüfung (§ 8c) besucht haben, zum Besuch einschlägiger Studienrichtungen an einer Hochschule, für die die Reifeprüfung Immatrikulationsvoraussetzung ist, sowie zum Besuch einer Pädagogischen. Akademie und einer Berufspädagogischen Akademie, sofern die neben der Reifeprüfung erforderlichen Aufnahmsvoraussetzungen erfüllt werden. Welche Studienrichtungen einschlägig und in welchen Fällen Zusatzprüfungen abzulegen sind, ist durch Verordnung des Bundesministers für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft Verkehr und Kunst zu bestimmen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR12118777","since":"1989-09-01","amended_by":"BGBl. Nr. 328/1988"} -->
@@ -367,10 +367,10 @@ Schulraumüberlassung
 § 31b. Andere als durch Schulraumüberlassung (§ 31a) oder für die Unterbringung und Betreuung in Schülerheimen (§ 4 Abs. 3 lit. a) vereinnahmte Drittmittel sind durch die Leiter von Schulen oder Schülerheimen, die vom Bund erhalten werden, im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, in der geltenden Fassung, zweckgebunden im Sinne einer allfälligen speziellen Widmung, ansonsten für andere Zwecke der Schule oder des Schülerheimes zu verausgaben.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR12118785","since":"1994-09-01","amended_by":"BGBl. Nr. 647/1994"} -->
+<!-- {"label":"§ 32","id":"NOR12126153","since":"1996-12-31","amended_by":"BGBl. Nr. 769/1996"} -->
 
 **Schulbehörde**
-§ 32. (1) Sachlich zuständige Schulbehörde für die Schulen und Schülerheime gemäß § 1 ist der Bundesminister für Unterricht und Kunst.
+§ 32. (1) Sachlich zuständige Schulbehörde für die Schulen und Schülerheime gemäß § 1 ist der Bundesminister für Unterricht und kulturelle Angelegenheiten.
 (2) Für die Angelegenheiten der Schulerrichtung, -erhaltung und -auflassung sowie für das Lehrerdienstrecht ist der Bundesminister für Land- und Forstwirtschaft zuständig.
 
 ## § 33
@@ -387,23 +387,26 @@ Bundeslehranstalten
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR12118788","since":"1996-07-13","amended_by":"BGBl. Nr. 331/1996"} -->
+<!-- {"label":"§ 35","id":"NOR12126160","since":"1996-12-31","amended_by":"BGBl. Nr. 769/1996"} -->
 
 Inkrafttreten
 § 35. (1) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 647/1994 treten in Kraft:
 - 1. § 2 Abs. 3, § 2a, § 6 Abs. 1, 4a und 5, § 8b, § 8c, § 13, § 15, § 22 Abs. 4, § 25, § 32 Abs. 1, § 34 und § 36 mit 1. September 1994,
 - 2. § 5, § 8a, § 11 Abs. 1, § 17 Abs. 1 lit. a, § 18 Abs. 1 und § 23 Abs. 1 Z 2 mit 1. September 1995.
 (2) Das Hauptstück IIa (§§ 31a und 31b) in der Fassung des Bundesgesetzes BGBl. Nr. 331/1996 tritt mit 1. September 1996 in Kraft.
-(3) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie treten frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft.
+(3) Die nachstehenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 769/1996 treten wie folgt in Kraft:
+- 1. § 5 Abs. 1 und 3, § 6 Abs. 1, 4 und 5, § 8a Abs. 1 und 2, § 8b Abs. 2, § 8c Abs. 4, § 15, § 19 samt Überschrift, § 25 Abs. 2, § 32 Abs. 1 sowie § 36 Z 2, 3, 5 und 6 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt und
+- 2. § 12 samt Überschrift und § 13 samt Überschrift mit 1. April 1997.
+(4) Verordnungen auf Grund der Änderungen durch die in den vorstehenden Absätzen genannten Bundesgesetze können bereits von dem ihrer Kundmachung folgenden Tag an erlassen werden. Sie dürfen frühestens mit dem jeweils in den vorstehenden Absätzen genannten Zeitpunkt in Kraft gesetzt werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR12118789","since":"1994-08-01","amended_by":"BGBl. Nr. 647/1994"} -->
+<!-- {"label":"§ 36","id":"NOR12126154","since":"1996-12-31","amended_by":"BGBl. Nr. 769/1996"} -->
 
 Vollziehung
 § 36. Mit der Vollziehung dieses Bundesgesetzes ist betraut:
 - 1. hinsichtlich § 4 Abs. 1, 2 und 4, § 7 Z 8 und 9, § 8, § 11 Abs. 2 letzter Satz, § 14, § 16 Abs. 2, § 26, § 30 und § 32 Abs. 2 der Bundesminister für Land- und Forstwirtschaft;
-- 2. hinsichtlich § 6 Abs. 3, § 8a, § 8b Abs. 2 sowie § 15 zweiter Satz der Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft;
-- 3. hinsichtlich § 13 Abs. 2 und § 25 Abs. 2 der Bundesminister für Unterricht und Kunst im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung;
+- 2. hinsichtlich § 6 Abs. 3, § 8a, § 8b Abs. 2 sowie § 15 zweiter Satz der Bundesminister für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft;
+- 3. hinsichtlich § 13 Abs. 2 und § 25 Abs. 2 der Bundesminister für Unterricht und kulturelle Angelegenheiten im Einvernehmen mit dem Bundesminister für Wissenschaft, Verkehr und Kunst,
 - 4. hinsichtlich § 4 Abs. 3, § 19 Abs. 1 und 2, § 20, § 27 und § 31 der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen;
-- 5. hinsichtlich § 19 Abs. 3 der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Unterricht und Kunst und dem Bundesminister für Finanzen;
-- 6. hinsichtlich der übrigen Bestimmungen der Bundesminister für Unterricht und Kunst.
+- 5. hinsichtlich § 19 Abs. 3 der Bundesminister für Land- und Forstwirtschaft im Einvernehmen mit dem Bundesminister für Unterricht und kulturelle Angelegenheiten und dem Bundesminister für Finanzen;
+- 6. hinsichtlich der übrigen Bestimmungen der Bundesminister für Unterricht und kulturelle Angelegenheiten.
