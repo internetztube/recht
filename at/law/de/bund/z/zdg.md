@@ -649,11 +649,33 @@ Finanzielle Gebarung des Bundes
 (2) Der Bundesminister für Inneres hat, beginnend mit dem Jahr 1981, dem Nationalrat jeweils nach zwei Jahren über den Zivildienst und die mit ihm zusammenhängende finanzielle Gebarung in den abgelaufenen zwei Kalenderjahren Bericht zu erstatten. Dieser Bericht ist bis spätestens 15. April des dem Berichtszeitraum folgenden Jahres zusammen mit dem Bericht nach § 54 Abs. 2 vorzulegen.
 (BGBl. Nr. 496/1980, Art. II Z 60)
 
+## § 58
+<!-- {"label":"§ 58","id":"NOR12061682","since":"1987-09-01","amended_by":"BGBl. Nr. 336/1987"} -->
+
+**Abschnitt X**
+**Strafbestimmungen**
+**Straftaten gegen die Zivildienstpflicht**
+**Gerichtlich strafbare Handlungen**
+§58. (1) Wer der Zuweisung zu einer Einrichtung (§8 Abs.1 und §21 Abs.1 letzter Satz) nicht Folge leistet und durch sein Verhalten eindeutig erkennen läßt, daß er sich dem Zivildienst für immer zu entziehen sucht, ist mit Freiheitsstrafe bis zu einem Jahr zu bestrafen.
+(2) Ebenso ist zu bestrafen, wer den ihm zugewiesenen Dienst verläßt oder ihm fernbleibt und sich dadurch dem Zivildienst für immer oder dem Einsatz bei einem außerordentlichen Notstand zu entziehen sucht.
+(3) Wer sich jedoch ohne Beziehung auf einen Einsatz bei einem außerordentlichen Notstand das erste Mal gemäß Abs.1 und 2 dem Zivildienst für immer zu entziehen gesucht hat, sich binnen sechs Wochen aus freien Stücken stellt und bereit ist, seine Zivildienstpflicht zu erfüllen, wird im Falle des Abs.1 nach §60, im Falle des Abs.2 nach §61 bestraft.
+
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12061683","since":"1986-12-24"} -->
 
 § 59. (1) Wer sich durch Herbeiführung seiner gänzlichen oder teilweisen Dienstuntauglichkeit dem Zivildienst für immer oder dem Einsatz bei einem außerordentlichen Notstand zu entziehen sucht, ist mit Freiheitsstrafe bis zu sechs Monaten zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer sich durch grobe Täuschung über Tatsachen, insbesondere durch Vortäuschen gänzlicher oder teilweiser Dienstuntauglichkeit, dem Zivildienst für immer oder dem Einsatz bei einem außerordentlichen Notstand zu entziehen sucht.
+
+## § 60
+<!-- {"label":"§ 60","id":"NOR12061684","since":"1987-09-01","amended_by":"BGBl. Nr. 336/1987"} -->
+
+Verwaltungsübertretungen
+§ 60. Wer vorsätzlich der Zuweisung zu einer Einrichtung im Rahmen des ordentlichen Zivildienstes länger als dreißig Tage oder der Zuweisung im Rahmen des außerordentlichen Zivildienstes länger als acht Tage nicht Folge leistet, begeht, sofern nicht der Tatbestand des § 58 Abs. 1 vorliegt, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Arrest bis zu drei Monaten zu bestrafen.
+
+## § 61
+<!-- {"label":"§ 61","id":"NOR12061685","since":"1987-09-01","amended_by":"BGBl. Nr. 336/1987"} -->
+
+§ 61. Wer vorsätzlich den ihm zugewiesenen Dienst verläßt oder ihm fernbleibt und sich dadurch wenigstens fahrlässig dem Dienst für länger als dreißig Tage entzieht, begeht, sofern nicht der Tatbestand des § 58 Abs. 2 vorliegt, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit Arrest bis zu drei Monaten zu bestrafen.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12061686","since":"1986-12-24"} -->
@@ -770,3 +792,11 @@ Subsidiaritätsklausel
 betraut.
 (BGBl. Nr. 496/1980, Art. II Z 65)
 (2) Mit der Wahrnehmung der dem Bund nach diesem Bundesgesetz als Träger von Privatrechten obliegenden Aufgaben ist der Bundesminister für Inneres betraut.
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"NOR12160758","since":"1987-09-01"} -->
+
+**Artikel I**
+**(Verfassungsbestimmung)**
+**(Anm.: aus BGBl. Nr. 336/1987, zum BGBl. Nr. 679/1986)**
+Die Erlassung und Aufhebung von Vorschriften, wie sie im Art. II des vorliegenden Bundesgesetzes enthalten sind, sowie die Vollziehung dieser Vorschriften sind auch in den Belangen Bundessache, hinsichtlich derer das Bundes-Verfassungsgesetz in der Fassung von 1929 anderes vorsieht.
