@@ -768,13 +768,13 @@ Lehrverhältnis
 (8) Schülervertretern und Mitgliedern von Schülerbeiräten ist für die Erfüllung ihrer gesetzlichen Obliegenheiten die erforderliche Freizeit unter Fortzahlung des Entgelts zu gewähren, soweit die Wahrnehmung dieser Verpflichtungen in die Arbeitszeit fällt.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR12099481","since":"1980-07-01"} -->
+<!-- {"label":"§ 68","id":"NOR40061723","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
-Betriebliche Lehrlingsausbildung
+**Betriebliche Lehrlingsausbildung**
 § 68. (1) Die Lehrlingsausbildung darf nur in solchen Dienststellen erfolgen, welche die entsprechenden betrieblichen Einrichtungen für eine zweckentsprechende und ausreichende Ausbildung haben.
 (2) Die Lehrlingsausbildung darf weiters nur durch solche Personen erfolgen, deren Lebenswandel in staatsbürgerlicher und sittlicher Hinsicht einwandfrei ist und welche die erforderliche fachliche Eignung (Abs. 3) aufweisen.
 (3) Als für die Lehrlingsausbildung fachlich geeignet sind anzusehen:
-- 1. Personen mit abgeschlossener einschlägiger Hochschulbildung;
+- 1. Personen mit abgeschlossener einschlägiger Universitätsausbildung;
 - 2. Absolventen einschlägiger höherer land- und forstwirtschaftlicher Lehranstalten;
 - 3. Absolventen der Bundesförsterschulen;
 - 4. Personen, die in dem jeweiligen Ausbildungszweig die Meisterprüfung abgelegt haben.
@@ -1006,7 +1006,7 @@ das Dienstverhältnis auflösen. Die Abfertigung nach der Z 2 kann für ein und 
 (6) Die Abs. 1 bis 5 sind nur auf Dienstnehmer anwendbar, deren Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40048645","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 93","id":"NOR40061724","since":"2004-12-31","amended_by":"BGBl. I Nr. 176/2004"} -->
 
 8. ABSCHNITT
 Inkrafttreten
@@ -1021,6 +1021,7 @@ Inkrafttreten
 (7) § 7a Abs. 9, § 28 Abs. 4 Z 2 lit. a, b und c, § 28 Abs. 4a und 4b, § 50 Abs. 5 und § 54 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2002 treten mit 1. Jänner 2002 in Kraft.
 (8) § 28 und § 92b in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2002 treten mit 1. Juli 2002 in Kraft.
 (9) § 49 Abs. 2 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2003 tritt am 1. Jänner 2004 in Kraft.
+(10) § 18 Abs. 1 und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten mit 1. Jänner 2005 in Kraft und sind auf Dienstverhinderungen anzuwenden, die nach dem 31. Dezember 2004 eingetreten sind. § 6 Abs. 4 und 5, § 18 Abs. 2, § 23 Abs. 1a, § 28 Abs. 1 Z 1, § 29 samt Überschrift, § 36a Abs. 2, § 45 Abs. 1, § 48 Abs. 1, 5 und 6 bis 8, § 50 Abs. 3 und 4, § 51 Abs. 1, § 52 Abs. 5 und § 94 in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 treten am 1. Jänner 2005 in Kraft. § 54 samt Überschrift tritt mit Ablauf des 31. Dezember 2004 außer Kraft, ausgenommen für das vor dem 1. Jänner 2005 begonnene Urlaubsjahr. § 55 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 176/2004 tritt mit 1. Jänner 2005 in Kraft und gilt ab dem Urlaubsjahr, das nach dem 31. Dezember 2004 beginnt. Auf das vor dem 1. Jänner 2005 begonnene Urlaubsjahr ist § 55 samt Überschrift in der bis zum Ablauf des 31. Dezember 2004 geltenden Fassung weiterhin anwendbar. Mit Ablauf des 31. Dezember 2004 treten § 58 samt Überschrift und § 59 in der bis dahin geltenden Fassung außer Kraft.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40010363","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
