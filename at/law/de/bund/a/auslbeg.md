@@ -421,6 +421,13 @@ Abschnitt VII
 Abgabenrechtliche Bestimmung
 § 31. Befreiungsscheine, die erstmals für Jugendliche im Sinne des § 15 Abs. 1 Z 3 gemäß § 19 Abs. 7 von Amts wegen ausgestellt werden, sind von den Stempelgebühren befreit.
 
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR12097778","since":"1993-07-01"} -->
+
+Abschnitt VIIa
+Mitwirkung an der Vollziehung des Aufenthaltsgesetzes
+§ 31a. Vor Feststellung, daß keine Bedenken gegen die Aufnahme einer Beschäftigung durch einen Ausländer gemäß § 5 Abs. 2 des Aufenthaltsgesetzes bestehen, ist gemäß § 23 Abs. 2 eingerichtete Unterausschuß anzuhören.
+
 ## § 33
 <!-- {"label":"§ 33","id":"NOR12097780","since":"1976-01-01"} -->
 
