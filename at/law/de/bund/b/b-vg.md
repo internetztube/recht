@@ -412,11 +412,11 @@ Artikel 29. (1) Der Bundespräsident kann den Nationalrat auflösen, er darf die
 (3) Nach einer gemäß Absatz 2 erfolgten Auflösung sowie nach Ablauf der Zeit, für die der Nationalrat gewählt ist, dauert die Gesetzgebungsperiode bis zum Tag, an dem der neugewählte Nationalrat zusammentritt.
 
 ## Art. 30
-<!-- {"label":"Art. 30","id":"NOR12015129","since":"1995-01-01","amended_by":"BGBl. Nr. 1013/1994"} -->
+<!-- {"label":"Art. 30","id":"NOR12017596","since":"1999-08-01","amended_by":"BGBl. I Nr. 148/1999"} -->
 
 Artikel 30. (1) Der Nationalrat wählt aus seiner Mitte den Präsidenten, den zweiten und dritten Präsidenten.
 (2) Die Geschäfte des Nationalrates werden auf Grund eines besonderen Bundesgesetzes geführt. Das Bundesgesetz, betreffend die Geschäftsordnung des Nationalrates, kann nur bei Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen beschlossen werden.
-(3) Zur Besorgung der parlamentarischen Hilfsdienste und der Verwaltungsangelegenheiten im Bereich der Organe der Gesetzgebung des Bundes sowie zur Besorgung gleichartiger Hilfsdienste und Verwaltungsangelegenheiten, die die von der Republik Österreich entsendeten Abgeordneten zum Europäischen Parlament betreffen, ist die Parlamentsdirektion berufen, die dem Präsidenten des Nationalrates untersteht. Für den Bereich des Bundesrates ist die innere Organisation der Parlamentsdirektion im Einvernehmen mit dem Vorsitzenden des Bundesrates zu regeln, dem bei Besorgung der auf Grund dieses Gesetzes dem Bundesrat übertragenen Aufgaben auch das Weisungsrecht zukommt.
+(3) Zur Unterstützung der parlamentarischen Aufgaben und zur Besorgung der Verwaltungsangelegenheiten im Bereich der Organe der Gesetzgebung des Bundes sowie gleichartiger Aufgaben und Verwaltungsangelegenheiten, die die von der Republik Österreich entsendeten Abgeordneten zum Europäischen Parlament betreffen, ist die Parlamentsdirektion berufen, die dem Präsidenten des Nationalrates untersteht. Für den Bereich des Bundesrates ist die innere Organisation der Parlamentsdirektion im Einvernehmen mit dem Vorsitzenden des Bundesrates zu regeln, dem bei Besorgung der auf Grund dieses Gesetzes dem Bundesrat übertragenen Aufgaben auch das Weisungsrecht zukommt.
 (4) Dem Präsidenten des Nationalrates stehen insbesondere auch die Ernennung der Bediensteten der Parlamentsdirektion und alle übrigen Befugnisse in Personalangelegenheiten dieser Bediensteten zu.
 (5) Der Präsident des Nationalrates kann den parlamentarischen Klubs zur Erfüllung parlamentarischer Aufgaben Bedienstete der Parlamentsdirektion zur Dienstleistung zuweisen.
 (6) Bei der Vollziehung der nach diesem Artikel dem Präsidenten des Nationalrates zustehenden Verwaltungsangelegenheiten ist dieser oberstes Verwaltungsorgan und übt diese Befugnisse allein aus. Die Erlassung von Verordnungen steht dem Präsidenten des Nationalrates insoweit zu, als diese ausschließlich in diesem Artikel geregelte Verwaltungsangelegenheiten betreffen.
@@ -1350,6 +1350,12 @@ Artikel 127b. (1) Der Rechnungshof ist befugt, die Gebarung der gesetzlichen ber
 (3) Die Überprüfung des Rechnungshofes hat sich auf die ziffernmäßige Richtigkeit, die Übereinstimmung mit den bestehenden Vorschriften, ferner auf die Sparsamkeit und Wirtschaftlichkeit der Gebarung zu erstrecken; diese Überprüfung umfaßt jedoch nicht die für die Gebarung in Wahrnehmung der Aufgaben als Interessenvertretung maßgeblichen Beschlüsse der zuständigen Organe der gesetzlichen beruflichen Vertretungen.
 (4) Der Rechnungshof hat das Ergebnis seiner Überprüfung dem Vorsitzenden des satzungsgebenden Organs (Vertretungskörpers) der gesetzlichen beruflichen Vertretung bekanntzugeben. Dieser hat das Ergebnis der Überprüfung samt einer allfälligen Stellungnahme dazu dem satzungsgebenden Organ (Vertretungskörper) der gesetzlichen beruflichen Vertretung vorzulegen. Der Rechnungshof hat das Ergebnis der Überprüfung gleichzeitig auch der zur obersten Aufsicht über die gesetzliche berufliche Vertretung zuständigen Behörde mitzuteilen. Die Berichte des Rechungshofes sind nach Vorlage an das satzungsgebende Organ (den Vertretungskörper) zu veröffentlichen.
 
+## Art. 127c
+<!-- {"label":"Art. 127c","id":"NOR12017597","since":"1999-08-01","amended_by":"BGBl. I Nr. 148/1999"} -->
+
+Artikel 127c
+Schaffen die Länder für ihren Bereich dem Rechnungshof gleichartige Einrichtungen, so kann durch Landesverfassungsgesetz eine dem Art. 126a erster Satz entsprechende Regelung getroffen werden. Art. 126a zweiter bis vierter Satz gilt auch in diesem Fall.
+
 ## Art. 128
 <!-- {"label":"Art. 128","id":"NOR12003730","since":"1948-08-14","amended_by":"BGBl. Nr. 143/1948"} -->
 
@@ -1385,18 +1391,13 @@ Artikel 129b. (1) Die unabhängigen Verwaltungssenate bestehen aus einem Vorsitz
 (6) Die Organisation der unabhängigen Verwaltungssenate sowie das Dienstrecht ihrer Mitglieder werden durch Landesgesetze, das Verfahren durch Bundesgesetz geregelt.
 
 ## Art. 129c
-<!-- {"label":"Art. 129c","id":"NOR12016147","since":"1998-01-01","amended_by":"BGBl. I Nr. 87/1997"} -->
+<!-- {"label":"Art. 129c","id":"NOR12017598","since":"1999-08-01","amended_by":"BGBl. I Nr. 148/1999"} -->
 
 B. Unabhängiger Bundesasylsenat
 Artikel 129c. (1) Durch Bundesgesetz kann ein weiterer unabhängiger Verwaltungssenat als oberste Berufungsbehörde in Asylsachen eingerichtet werden (unabhängiger Bundesasylsenat).
 (2) Der unabhängige Bundesasylsenat besteht aus einem Vorsitzenden, einem Stellvertretenden Vorsitzenden und der erforderlichen Zahl von sonstigen Mitgliedern. Die Mitglieder werden vom Bundespräsidenten auf Vorschlag der Bundesregierung ernannt. Die Ernennung ist eine solche auf unbestimmte Dauer.
 (3) Die Mitglieder des Senates sind bei Besorgung der ihnen zukommenden Aufgaben an keine Weisungen gebunden. Die Geschäfte sind vom unabhängigen Bundesasylsenat als Kollegium auf die Mitglieder jährlich im voraus zu verteilen; eine nach dieser Einteilung einem Mitglied zufallende Sache darf ihm nur im Falle der Behinderung durch Verfügung des Vorsitzenden abgenommen werden.
-(4) Ein Mitglied des unabhängigen Bundesasylsenates kann seines Amtes nur durch die Vollversammlung enthoben werden. Ein Mitglied ist zu entheben, wenn es
-- 1. schriftlich darum ansucht,
-- 2. die österreichische Staatsbürgerschaft verliert,
-- 3. infolge seiner körperlichen oder geistigen Verfassung seinen Aufgaben als Mitglied des Senates nicht erfüllen kann (Amtsunfähigkeit) und die Wiedererlangung der Amtsfähigkeit voraussichtlich ausgeschlossen ist,
-- 4. infolge von Krankheit, Unfall oder Gebrechen länger als ein Jahr vom Dienst abwesend war und amtsunfähig ist oder
-- 5. der Bestimmung des Abs. 5 nicht entspricht.
+(4) Durch Gesetz wird eine Altersgrenze bestimmt, nach deren Erreichung die Mitglieder des unabhängigen Bundesasylsenates in den Ruhestand treten. Im übrigen dürfen sie nur in den gesetzlich bestimmten Fällen und nur auf Grund eines Beschlusses des unabhängigen Bundesasylsenates ihres Amtes enthoben werden.
 (5) Die Mitglieder des Senates müssen rechtskundig sein. Sie dürfen während der Ausübung ihres Amtes keine Tätigkeit ausüben, die Zweifel an der unabhängigen Ausübung ihres Amtes hervorrufen könnte.
 (6) Art. 89 gilt sinngemäß auch für den unabhängigen Bundesasylsenat.
 (7) Die näheren Bestimmungen werden durch Bundesgesetz getroffen. Darin wird insbesondere geregelt, in welchen Angelegenheiten der Senat durch mehrere und in welchen Angelegenheiten er durch einzelne Mitglieder entscheidet.
@@ -1572,7 +1573,7 @@ Artikel 146. (1) Die Exekution der Erkenntnisse des Verfassungsgerichtshofes üb
 (2) Die Exekution der übrigen Erkenntnisse des Verfassungsgerichtshofes liegt dem Bundespräsidenten ob. Sie ist nach dessen Weisungen durch die nach seinem Ermessen hiezu beauftragten Organe des Bundes oder der Länder einschließlich des Bundesheeres durchzuführen. Der Antrag auf Exekution solcher Erkenntnisse ist vom Verfassungsgerichtshof beim Bundespräsidenten zu stellen. Die erwähnten Weisungen des Bundespräsidenten bedürfen, wenn es sich um Exekutionen gegen den Bund oder gegen Bundesorgane handelt, keiner Gegenzeichnung nach Artikel 67.
 
 ## Art. 147
-<!-- {"label":"Art. 147","id":"NOR12016229","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"Art. 147","id":"NOR40024405","since":"1999-08-01","amended_by":"BGBl. I Nr. 121/2001"} -->
 
 Artikel 147. (1) Der Verfassungsgerichtshof besteht aus einem Präsidenten, einem Vizepräsidenten, zwölf weiteren Mitgliedern und sechs Ersatzmitgliedern.
 (2) Den Präsidenten, den Vizepräsidenten, sechs weitere Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Vorschlag der Bundesregierung; diese Mitglieder sind aus dem Kreis der Richter, Verwaltungsbeamten und Professoren eines rechtswissenschaftlichen Faches an einer Universität zu entnehmen. Die übrigen sechs Mitglieder und drei Ersatzmitglieder ernennt der Bundespräsident auf Grund von Vorschlägen, die für drei Mitglieder und zwei Ersatzmitglieder der Nationalrat und für drei Mitglieder und ein Ersatzmitglied der Bundesrat erstatten. Drei Mitglieder und zwei Ersatzmitglieder müssen ihren ständigen Wohnsitz außerhalb der Bundeshauptstadt Wien haben. Verwaltungsbeamte, die zu Mitgliedern des Verfassungsgerichtshofes ernannt werden, sind, soweit sie nicht im Ruhestandsverhältnis sind, unter Entfall ihrer Bezüge außer Dienst zu stellen.
