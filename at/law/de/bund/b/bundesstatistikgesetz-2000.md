@@ -55,28 +55,29 @@ Personenbezogen sind Daten, wenn die Identität der Betroffenen für das Organ d
 - 19. Organe der Bundesstatistik: die Bundesanstalt „Statistik Österreich“ und jene Bundesdienststellen, die durch einen Rechtsakt gemäß §4 Abs.1 Z1 oder durch Bundesgesetz berufen sind, für Zwecke der Statistik Daten zu erheben und mit diesen Daten Statistiken zu erstellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12067236","since":"2000-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40042659","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-Angeordnete Statistiken und Erhebungen
-§ 4. (1) Die Organe der Bundesstatistik haben die Statistiken zu erstellen und die statistischen Erhebungen durchzuführen, die
+**Angeordnete Statistiken und Erhebungen**
+§4. (1) Die Organe der Bundesstatistik haben die Statistiken zu erstellen und die statistischen Erhebungen durchzuführen, die
 - 1. durch einen innerstaatlich unmittelbar wirksamen internationalen Rechtsakt,
 - 2. durch Bundesgesetz oder
-- 3. durch eine Verordnung gemäß Abs. 3 angeordnet sind.
+- 3. durch eine Verordnung gemäß Abs.3 angeordnet sind.
 (2) Eine bundesgesetzlich angeordnete statistische Erhebung und Erstellung einer Statistik liegt vor, wenn im Bundesgesetz zumindest der Gegenstand der Erhebung oder Statistik festgelegt ist.
 (3) Durch Verordnung dürfen statistische Erhebungen und die Erstellung von Statistiken nur angeordnet werden, wenn diese für die Wahrnehmung von Bundesaufgaben benötigt werden und der Arbeitsaufwand sowie die Kosten der Erstellung der Statistik in einem angemessenen Verhältnis zur Bedeutung der Bundesaufgabe, für die diese benötigt werden, stehen. Die Anordnung von statistischen Erhebungen ist auf jene Daten zu beschränken, die für die Erreichung des Erhebungszweckes unbedingt erforderlich sind. In dieser Verordnung sind außerdem entsprechend den statistischen Erfordernissen unter Bedachtnahme auf die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit und auf eine möglichst geringe Belastung der Auskunftspflichtigen und der Organe der Bundesstatistik bei gleichzeitiger Wahrung des Datenschutzes festzulegen:
-- 1. Erhebungsmasse (§ 3 Z 2);
-- 2. Statistische Einheit (§ 3 Z 3);
-- 3. Erhebungsmerkmale (§ 3 Z 4);
+- 1. Erhebungsmasse (§3 Z2);
+- 2. Statistische Einheit (§3 Z3);
+- 3. Erhebungsmerkmale (§3 Z4);
 - 4. Stichtag der Erhebung;
-- 5. ob die Erhebung in Form einer Vollerhebung (§ 3 Z 9) oder unter Festlegung der Kriterien für die Bestimmung der Stichprobengröße (§ 7) in Form einer Stichprobenerhebung (§ 3 Z 10) zu erfolgen hat;
-- 6. Kontinuität (§ 3 Z 11);
-- 7. Periodizität (§ 3 Z 12);
+- 5. ob die Erhebung in Form einer Vollerhebung (§3 Z9) oder unter Festlegung der Kriterien für die Bestimmung der Stichprobengröße (§7) in Form einer Stichprobenerhebung (§3 Z10) zu erfolgen hat;
+- 6. Kontinuität (§3 Z11);
+- 7. Periodizität (§3 Z12);
 - 8. welche Daten von welchen Personenkreisen personenbezogen und welche anonymisiert zu erheben sind;
-- 9. Art der Erhebung (§ 6);
-- 10. Mitwirkungspflichten der Auskunftspflichtigen (§ 9);
-- 11. Mitwirkungspflichten der registerführenden Stellen und der Inhaber von Verwaltungs- und Statistikdaten (§ 10);
-- 12. Mitwirkung der Gemeinden (§ 11) und der Bezirkshauptmannschaften (§ 12).
-(4) Sind in einer Anordnung gemäß Abs. 1 Z 1 oder 2 nicht alle Regelungen gemäß Abs. 3 Z 1 bis 12 ausreichend enthalten, so sind die noch erforderlichen durch Verordnung festzulegen.
+- 9. Art der Erhebung (§6);
+- 10. Mitwirkungspflichten der Auskunftspflichtigen (§9);
+- 11. Mitwirkungspflichten der registerführenden Stellen und der Inhaber von Verwaltungs- und Statistikdaten (§10);
+- 12. Mitwirkung der Gemeinden (§11) und der Bezirkshauptmannschaften (§12).
+(4) Sind in einer Anordnung gemäß Abs.1 Z1 oder 2 nicht alle Regelungen gemäß Abs.3 Z1 bis 12 ausreichend enthalten, so sind die noch erforderlichen durch Verordnung festzulegen.
+(5) Soweit das “Güterverzeichnis für den produzierenden Bereich ÖPRODCOM”, die “Systematik der Wirtschaftstätigkeiten ÖNACE”, die “Grundsystematik der Güter ÖCPA” und andere Nomenklaturen zur Klassifizierung von Waren, Dienstleistungen oder Unternehmen oder Teile von diesen Bestandteil von Verordnungen gemäß Abs.3 und 4 sind, kann der nach §8 zuständige Bundesminister dieses Verzeichnis und diese Systematik und deren Änderungen statt im Bundesgesetzblatt bei der Bundesanstalt Statistik Österreich durch Auflage zur Einsicht während der Amtsstunden und durch Veröffentlichung im Internet kundmachen. In der betreffenden Verordnung ist auf diese Art der Kundmachung hinzuweisen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40042660","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -192,16 +193,17 @@ erhoben wurden.
 (2) Bei der Erstellung der Unterlagen für Erhebungen gemäß § 6 Abs. 1 Z 5 ist auf eine möglichst geringe Belastung und auf die Besonderheiten der zu Befragenden (zB Branche, Betriebsgröße) Bedacht zu nehmen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12067247","since":"2000-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40042662","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-Anonymisierung von personenbezogen Daten
-§ 15. (1) Wurden Daten personenbezogen erhoben, ist der Personenbezug unverzüglich zu beseitigen, sobald er nicht mehr aus den in § 5 Abs. 2 genannten Gründen oder für eine weitere angeordnete statistische Erhebung erforderlich ist.
-(2) Ist die Beibehaltung des Personenbezuges nur mehr aus den Gründen des § 5 Abs. 2 Z 5 oder 6 unerläßlich, so ist die Identität der Betroffenen zu verschlüsseln:
-- 1. im Fall des § 5 Abs. 2 Z 5 unmittelbar, nachdem die Daten in die Verlaufsstatistik aufgenommen worden sind;
-- 2. im Fall des § 5 Abs. 2 Z 6 unverzüglich, sobald nur mehr dieser Grund vorliegt.
-(3) Die gemäß Abs. 2 verschlüsselten Daten sind getrennt vom Schlüssel so aufzubewahren, daß die schutzwürdigen Geheimhaltungsinteressen der Betroffenen nicht gefährdet sind. Der Personenbezug dieser Daten darf nur dann hergestellt werden, wenn dies zur Fortsetzung der Verlaufsstatistik oder für eine konkrete Prüftätigkeit gemäß § 5 Abs. 2 Z 6 erforderlich ist.
-(4) Eine Verschlüsselung gemäß Abs. 2 Z 1 kann unterbleiben, wenn nach dem die Verlaufsstatistik anordnenden Bundesgesetz oder Rechtsakt gemäß § 4 Abs. 1 Z 1 die Beibehaltung des Personenbezugs zulässig ist.
-(5) Die im Register gemäß § 25 enthaltenen personenbezogenen Daten sind unverzüglich zu löschen, sobald diese für das Register nicht mehr benötigt werden.
+**Anonymisierung von personenbezogen Daten**
+§15. (1) Wurden Daten personenbezogen erhoben, ist der Personenbezug unverzüglich zu beseitigen, sobald er nicht mehr aus den in §5 Abs.2 genannten Gründen oder für eine weitere angeordnete statistische Erhebung erforderlich ist.
+(2) Ist die Beibehaltung des Personenbezuges nur mehr aus den Gründen des §5 Abs.2 Z5, 6 oder 7 unerläßlich, so ist die Identität der Betroffenen zu verschlüsseln:
+- 1. im Fall des §5 Abs.2 Z5 unmittelbar, nachdem die Daten in die Verlaufsstatistik aufgenommen worden sind;
+- 2. im Fall des §5 Abs.2 Z6 unverzüglich, sobald nur mehr dieser Grund vorliegt;
+- 3. im Fall des §5 Abs.2 Z7 unmittelbar, nachdem die Daten in die Statistik aufgenommen worden sind.
+(3) Die gemäß Abs.2 verschlüsselten Daten sind getrennt vom Schlüssel so aufzubewahren, daß die schutzwürdigen Geheimhaltungsinteressen der Betroffenen nicht gefährdet sind. Der Personenbezug dieser Daten darf nur dann hergestellt werden, wenn dies zur Fortsetzung der Verlaufsstatistik oder für eine konkrete Prüftätigkeit gemäß §5 Abs.2 Z6 oder für eine neuerliche Erhebung gemäß §5 Abs.2 Z7 erforderlich ist.
+(4) Eine Verschlüsselung gemäß Abs.2 Z1 kann unterbleiben, wenn nach dem die Verlaufsstatistik anordnenden Bundesgesetz oder Rechtsakt gemäß §4 Abs.1 Z1 die Beibehaltung des Personenbezugs zulässig ist.
+(5) Die im Register gemäß §25 enthaltenen personenbezogenen Daten sind unverzüglich zu löschen, sobald diese für das Register nicht mehr benötigt werden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12067248","since":"2000-01-01"} -->
@@ -245,20 +247,20 @@ Anonymisierung von personenbezogen Daten
 (2) Die Ergebnisse der Statistiken gemäß Abs. 1 sind der Bundesanstalt „Statistik Österreich“ jeweils zur Verfügung zu stellen, soweit nicht wichtige staatliche Interessen der Weitergabe entgegenstehen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12067253","since":"2000-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40042663","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-Zuordnung und Verwendung von Klassifizierungen
-§ 21. (1) Haben Einrichtungen auf Grund eines Rechtsaktes gemäß § 4 Abs. 1 Z 1 oder auf Grund von bundesgesetzlichen Bestimmungen nach statistischen Systematiken bestimmte statistische Einheiten zu klassifizieren, so sind jene klassifikatorischen Zuordnungen heranzuziehen, die von der Bundesanstalt „Statistik Österreich'' vorgenommen worden sind.
-(2) Die klassifikatorische Zuordnung ist von der Bundesanstalt „Statistik Österreich'' von Amts wegen oder auf Antrag der Einrichtung gemäß Abs. 1 oder des Rechtsträgers der betreffenden statistischen Einheit vorzunehmen und bei Änderung des für die Zuordnung maßgeblichen Sachverhalts zu ändern.
-(3) Die nach Abs. 2 vorgenommene Zuordnung oder Änderung ist der Einrichtung und dem Rechtsträger schriftlich und kostenlos mitzuteilen. Die Mitteilung kann auf elektronischem Wege erfolgen, wenn die Sicherheit der Datenübermittlung sowie der Schutz der Daten vor unberechtigtem Zugriff Dritter gewährleistet ist. Die Mitteilung ist kein Bescheid.
-(4) Ist der betreffende Rechtsträger mit der Zuordnung durch die Bundesanstalt nicht einverstanden, so besteht das Recht, binnen vier Wochen nach Zusendung der Mitteilung bei der Bundesanstalt den schriftlichen Antrag auf bescheidmäßige Feststellung zu stellen. Die Bescheiderlassung obliegt dem Bundesminister, der nach dem Bundesministeriengesetz 1986 auf Grund der Haupttätigkeit der betreffenden Einrichtung zuständig ist.
-(5) Im Antrag gemäß Abs. 4 sind anzugeben:
-- 1. die Gründe, aus welchen die Zuordnung durch die Bundesanstalt „Statistik Österreich'' unrichtig ist;
+**Zuordnung und Verwendung von Klassifizierungen**
+§21. (1) Haben Einrichtungen auf Grund eines Rechtsaktes gemäß §4 Abs.1 Z1 oder auf Grund von bundesgesetzlichen Bestimmungen nach statistischen Systematiken bestimmte statistische Einheiten zu klassifizieren, so sind jene klassifikatorischen Zuordnungen heranzuziehen, die von der Bundesanstalt „Statistik Österreich” vorgenommen worden sind.
+(2) Die klassifikatorische Zuordnung ist von der Bundesanstalt „Statistik Österreich” von Amts wegen oder auf Antrag der Einrichtung gemäß Abs.1 oder des Rechtsträgers der betreffenden statistischen Einheit vorzunehmen und bei Änderung des für die Zuordnung maßgeblichen Sachverhalts zu ändern.
+(3) Die nach Abs.2 vorgenommene Zuordnung oder Änderung ist der Einrichtung und dem Rechtsträger schriftlich und kostenlos mitzuteilen. Die Mitteilung kann auf elektronischem Wege erfolgen, wenn die Sicherheit der Datenübermittlung sowie der Schutz der Daten vor unberechtigtem Zugriff Dritter gewährleistet ist. Die Mitteilung ist kein Bescheid.
+(4) Ist der betreffende Rechtsträger mit der Zuordnung durch die Bundesanstalt nicht einverstanden, so besteht das Recht, binnen vier Wochen nach Zusendung der Mitteilung bei der Bundesanstalt den schriftlichen Antrag auf bescheidmäßige Feststellung zu stellen. Die Bescheiderlassung obliegt dem Bundesminister, der nach dem Bundesministeriengesetz1986 auf Grund der Haupttätigkeit der betreffenden Einrichtung zuständig ist.
+(5) Im Antrag gemäß Abs.4 sind anzugeben:
+- 1. die Gründe, aus welchen die Zuordnung durch die Bundesanstalt „Statistik Österreich” unrichtig ist;
 - 2. die nach Ansicht des Antragstellers richtige Zuordnung und die maßgeblichen Gründe hierfür.
-(6) Die Bundesanstalt kann binnen vier Wochen nach Einbringung des Antrages gemäß Abs. 4 und allfälliger weiterer Ermittlungen die Zuordnung im Sinne dieses Antrages abändern. Anderenfalls hat sie diesen Antrag unverzüglich, spätestens jedoch nach Ablauf dieser Frist, dem zuständigen Bundesminister vorzulegen.
+(6) Die Bundesanstalt kann binnen vier Wochen nach Einbringung des Antrages gemäß Abs.4 und allfälliger weiterer Ermittlungen die Zuordnung im Sinne dieses Antrages abändern. Anderenfalls hat sie diesen Antrag unverzüglich, spätestens jedoch nach Ablauf dieser Frist, dem zuständigen Bundesminister vorzulegen.
 (7) Wird innerhalb offener Frist kein Antrag auf bescheidmäßige Feststellung gestellt oder ein solcher wieder zurückgezogen, so wird die Zuordnung durch die Bundesanstalt rechtswirksam.
-(8) Die Bundesanstalt hat ein Register über die klassifikatorischen Zuordnungen zu führen und jedermann kostenlos Auskunft über die klassifikatorische Zuordnung zu erteilen, wenn ein berechtigtes Interesse an der Auskunft glaubhaft gemacht wird.
-(9) Die betreffenden Rechtsträger gemäß Abs. 2 haben bei der Feststellung des für die Zuordnung maßgebenden Sachverhaltes mitzuwirken und die hierfür erforderlichen Informationen zur Verfügung zu stellen.
+(8) Die Bundesanstalt hat ein Register über die klassifikatorischen Zuordnungen zu führen und jedermann kostenlos Auskunft über die klassifikatorische Zuordnung zu erteilen, wenn ein berechtigtes Interesse an der Auskunft glaubhaft gemacht wird. Die Bundesanstalt hat Einrichtungen, die ein öffentlich zugängliches Register führen, die klassifikatorischen Zuordnungen auf deren Verlangen bekanntzugeben.
+(9) Die betreffenden Rechtsträger gemäß Abs.2 haben bei der Feststellung des für die Zuordnung maßgebenden Sachverhaltes mitzuwirken und die hierfür erforderlichen Informationen zur Verfügung zu stellen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12067254","since":"2000-01-01"} -->
@@ -384,7 +386,7 @@ Zuordnung und Verwendung von Klassifizierungen
 (3) Die Verwendung von personenbezogenen Statistikdaten ist auch für wissenschaftliche Zwecke unzulässig.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40042664","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 32","id":"NOR40042665","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Entgeltlichkeit der Leistungen
 § 32. (1) Die Bundesanstalt erbringt ihre Leistungen gegen Entgelt oder Kostenersatz, sofern in diesem Gesetz nichts anderes bestimmt ist.
@@ -470,18 +472,18 @@ ersetzt.
 (5) Kommt es zu keinem Einvernehmen gemäß Abs. 4, ist die Auffassung des kaufmännischen Geschäftsführers entscheidend (Dirimierungsrecht). Derartige Entscheidungen sind unverzüglich dem Statistik- und dem Wirtschaftsrat mitzuteilen. Im Falle der Wahrnehmung des Dirimierungsrechtes kann der fachliche Leiter innerhalb von drei Tagen den Wirtschaftsrat anrufen. Der Wirtschaftsrat hat innerhalb von drei Wochen zu entscheiden. Der kaufmännische Geschäftsführer hat bis zur Entscheidung des Wirtschaftsrates oder, wenn der Wirtschaftsrat nicht innerhalb der Frist entscheidet, bis zum Ablauf der Frist die Durchführung seiner Entscheidung aufzuschieben.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12067271","since":"2000-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR40042666","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-Arbeitsprogramm, Budget, Vorschaurechnung, erstes
-Geschäftsführungskonzept
-§ 39. (1) Die Leitung der Bundesanstalt hat jährlich bis Ende März für das nächste Kalenderjahr das Jahresarbeitsprogramm und das Jahresbudget sowie für die darauffolgenden vier Kalenderjahre das Vierjahresarbeitsprogramm und Vierjahresbudget dem Statistikrat vorzulegen.
-(2) Das Jahresarbeitsprogramm und das Vierjahresarbeitsprogramm sind unter Beachtung der Grundsätze gemäß § 24 und gemäß Abs. 3 zu erstellen. Sie haben jedenfalls die in § 23 Abs. 1 angeführten Aufgaben und hinsichtlich der Aufgaben gemäß § 23 Abs. 1 Z 1, 3 und 5 auch die vorgesehenen Methoden und Verfahren zu enthalten.
+**Arbeitsprogramm, Budget, Vorschaurechnung, erstes**
+**Geschäftsführungskonzept**
+§39. (1) Die Leitung der Bundesanstalt hat jährlich bis Ende Mai für das nächste Kalenderjahr das Jahresarbeitsprogramm und das Jahresbudget sowie für die darauffolgenden vier Kalenderjahre das Vierjahresarbeitsprogramm und Vierjahresbudget dem Statistikrat vorzulegen.
+(2) Das Jahresarbeitsprogramm und das Vierjahresarbeitsprogramm sind unter Beachtung der Grundsätze gemäß §24 und gemäß Abs.3 zu erstellen. Sie haben jedenfalls die in §23 Abs.1 angeführten Aufgaben und hinsichtlich der Aufgaben gemäß §23 Abs.1 Z1, 3 und 5 auch die vorgesehenen Methoden und Verfahren zu enthalten.
 (3) Das Jahresbudget sowie das Vierjahresbudget sind unter Beachtung der Prinzipien der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit und unter Berücksichtigung aller möglichen Rationalisierungspotentiale zu erstellen. Sie haben insbesondere die der Bundesanstalt zugrundeliegende Organisation einschließlich der Pläne für den Personal- und Sachmitteleinsatz, für die Investitionsvorhaben und für die Finanzierung zu enthalten.
-(4) Der Statistikrat hat sich innerhalb von vier Wochen zu den gemäß Abs. 1 vorgelegten Arbeitsprogrammen und Budgets gegenüber der Leitung der Bundesanstalt zu äußern.
-(5) Nach Befassung des Statistikrates hat die Leitung der Bundesanstalt bis Ende Mai die Arbeitsprogramme gemäß Abs. 2 und Budgets gemäß Abs. 3 dem Wirtschaftsrat zur Beschlußfassung vorzulegen. In diesem Zusammenhang hat die Leitung mitzuteilen, aus welchen wichtigen Gründen sie allfällige Empfehlungen des Statistikrates nicht Rechnung getragen hat.
-(6) Die jährliche Vorschaurechnung gemäß § 40 Abs. 1 hat dem genehmigten Arbeits- und Budgetprogramm zu entsprechen.
-(7) Für das erste Geschäftsjahr hat der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen ein provisorisches Jahresarbeitsprogramm und Jahresbudget zu erstellen. Dieses gilt bis zur Genehmigung der Arbeitsprogramme und Budgets gemäß Abs. 8.
-(8) Die erste Leitung der Bundesanstalt hat innerhalb von sechs Monaten ab Bestellung unter sinngemäßer Anwendung der Bestimmungen gemäß Abs. 1 bis 5 das erste Geschäftsführungskonzept zu erstellen, das insbesondere folgendes zu enthalten hat:
+(4) Der Statistikrat hat sich innerhalb von vier Wochen zu den gemäß Abs.1 vorgelegten Arbeitsprogrammen und Budgets gegenüber der Leitung der Bundesanstalt zu äußern.
+(5) Nach Befassung des Statistikrates hat die Leitung der Bundesanstalt bis Ende September die Arbeitsprogramme gemäß Abs.2 und Budgets gemäß Abs.3 dem Wirtschaftsrat zur Beschlußfassung vorzulegen. In diesem Zusammenhang hat die Leitung mitzuteilen, aus welchen wichtigen Gründen sie allfällige Empfehlungen des Statistikrates nicht Rechnung getragen hat.
+(6) Die jährliche Vorschaurechnung gemäß §40 Abs.1 hat dem genehmigten Arbeits- und Budgetprogramm zu entsprechen.
+(7) Für das erste Geschäftsjahr hat der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen ein provisorisches Jahresarbeitsprogramm und Jahresbudget zu erstellen. Dieses gilt bis zur Genehmigung der Arbeitsprogramme und Budgets gemäß Abs.8.
+(8) Die erste Leitung der Bundesanstalt hat innerhalb von sechs Monaten ab Bestellung unter sinngemäßer Anwendung der Bestimmungen gemäß Abs.1 bis 5 das erste Geschäftsführungskonzept zu erstellen, das insbesondere folgendes zu enthalten hat:
 - 1. für das erste Geschäftsjahr und für das darauffolgende Geschäftsjahr die betreffenden Jahresarbeitsprogramme und Jahresbudgets;
 - 2. das Vierjahresarbeitsprogramm und Vierjahresbudget.
 
@@ -755,12 +757,12 @@ Errichtung des Statistikrates
 (4) Bis 31. Dezember 2000 sind neu eintretende Bedienstete der Anstalt, ausgenommen die leitenden Angestellten, nach dem Vertragsbedienstetengesetz 1948 zu behandeln. § 56 Abs. 2 findet auf diese Bediensteten sinngemäß Anwendung.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR12067295","since":"2000-01-01"} -->
+<!-- {"label":"§ 63","id":"NOR40042667","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
-3. Hauptstück
-Statistische Zentralkommission, Fachbeiräte
-Errichtung
-§ 63. (1) Bei der Bundesanstalt „Statistik Österreich'' sind die Statistische Zentralkommission und Fachbeiräte zu errichten.
+**3. Hauptstück**
+**Statistische Zentralkommission, Fachbeiräte**
+**Errichtung**
+§63. (1) Bei der Bundesanstalt „Statistik Österreich” sind die Statistische Zentralkommission, eine Wirtschaftskurie und Fachbeiräte zu errichten.
 (2) Die Statistische Zentralkommission besteht aus:
 - 1. dem fachlichen Leiter und dem kaufmännischen Geschäftsführer der Bundesanstalt;
 - 2. einem Vertreter des Bundeskanzleramtes;
@@ -768,12 +770,13 @@ Errichtung
 - 4. der erforderlichen Anzahl von im Berufsleben stehenden Fachleuten des wirtschaftlichen, wissenschaftlichen und kulturellen Lebens und
 - 5. den jeweiligen österreichischen Vertretern beim Europäischen Beratenden Ausschuß für Statistische Informationen im Wirtschafts- und Sozialbereich (CEIES).
 (3) Die Fachbeiräte bestehen jeweils:
-- 1. aus den Vertretern der fachlich betroffenen Stellen gemäß Abs. 2 Z 2 und 3;
-- 2. aus der erforderlichen Anzahl von im Berufsleben stehenden einschlägigen Fachleuten.
-(4) Die Mitglieder der Statistischen Zentralkommission gemäß Abs. 2 Z 2 und 4 sowie der Fachbeiräte gemäß Abs. 3 Z 2 sind vom Bundeskanzler zu bestellen. Die Mitglieder der Statistischen Zentralkommission gemäß Abs. 2 Z 3 werden jeweils von der betreffenden Stelle entsandt. Für jedes Mitglied der Statistischen Zentralkommission ist ein Ersatzmitglied zu bestellen bzw. zu entsenden.
-(5) Die Mitgliedschaft zur Statistischen Zentralkommission oder zum Fachbeirat endet durch Abberufung, Tod oder durch freiwilliges Ausscheiden. Die Abberufung der Mitglieder (Ersatzmitglieder) gemäß Abs. 2 Z 2 und 4 sowie gemäß Abs. 3 Z 2 erfolgt durch den Bundeskanzler und der Mitglieder gemäß Abs. 2 Z 3 und Abs. 3 Z 1 durch die entsendende Stelle.
+- 1. aus den Vertretern der fachlich betroffenen Stellen gemäß Abs.2 Z2 und 3;
+- 2. aus der erforderlichen Anzahl von im Berufsleben stehenden einschlägigen Fachleuten;
+- 3. aus den im Einzelfall zu den Sitzungen des Fachbeirates zugezogenen facheinschlägigen Mitgliedern der Wirtschaftskurie.
+(4) Die Mitglieder der Statistischen Zentralkommission gemäß Abs.2 Z2 und 4 sowie der Fachbeiräte gemäß Abs.3 Z2 sind vom Bundeskanzler zu bestellen. Die Mitglieder der Statistischen Zentralkommission gemäß Abs.2 Z3 werden jeweils von der betreffenden Stelle entsandt. Für jedes Mitglied der Statistischen Zentralkommission ist ein Ersatzmitglied zu bestellen bzw. zu entsenden. Die Mitglieder der Wirtschaftskurie werden vom Bundeskanzler in der erforderlichen Anzahl aus dem Kreis von besonders verdienten Fachleuten der Wirtschaft bestellt. Die zuständigen Bundesminister und die Wirtschaftskammer Österreich haben das Recht, Vorschläge hierfür zu erstatten.
+(5) Die Mitgliedschaft zur Statistischen Zentralkommission, zur Wirtschaftskurie oder zum Fachbeirat endet durch Abberufung, Tod oder durch freiwilliges Ausscheiden. Die Abberufung der Mitglieder (Ersatzmitglieder) gemäß Abs.2 Z2 und 4 sowie gemäß Abs.3 Z2 und der Mitglieder der Wirtschaftskurie erfolgt durch den Bundeskanzler und der Mitglieder gemäß Abs.2 Z3 und Abs.3 Z1 durch die entsendende Stelle.
 (6) Den Vorsitz in der Statistischen Zentralkommission führt der fachliche Leiter der Bundesanstalt, im Falle seiner Verhinderung der kaufmännische Geschäftsführer.
-(7) Die Mitgliedschaft in der Statistischen Zentralkommission und in den Fachbeiräten ist ein unbesoldetes Ehrenamt.
+(7) Die Mitgliedschaft in der Statistischen Zentralkommission der Wirtschaftskurie und in den Fachbeiräten ist ein unbesoldetes Ehrenamt ohne Anspruch auf Aufwandsersatz. Die Mitglieder der Wirtschaftskurie haben das Recht, auf die Dauer der Mitgliedschaft die Bezeichnung “Kommerzialrat für die Statistik” zu führen.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR12067296","since":"2000-01-01"} -->
@@ -839,7 +842,7 @@ Errichtung
 § 72. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40042668","since":"2003-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 73","id":"NOR40042669","since":"2003-08-21","amended_by":"BGBl. I Nr. 71/2003"} -->
 
 Inkrafttreten, Übergangsbestimmungen
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
