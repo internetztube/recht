@@ -12,6 +12,17 @@ language_status: "official"
 
 # Tilgungsgesetz 1972
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12029048","since":"1990-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+**Tilgung von Verurteilungen**
+§ 1. (1) Die Tilgung gerichtlicher Verurteilungen tritt, sofern sie nicht ausgeschlossen ist (§ 5), mit Ablauf der Tilgungsfrist kraft Gesetzes ein.
+(2) Mit der Tilgung einer Verurteilung erlöschen alle nachteiligen Folgen, die kraft Gesetzes mit der Verurteilung verbunden sind, soweit sie nicht in dem Verlust besonderer auf Wahl, Verleihung oder Ernennung beruhender Rechte bestehen.
+(3) Rechte dritter Personen, die sich auf die Verurteilung gründen, werden durch die Tilgung nicht berührt.
+(4) Ist eine Verurteilung getilgt, so gilt der Verurteilte fortan als gerichtlich unbescholten, soweit dem nicht eine andere noch ungetilgte Verurteilung entgegensteht. Er ist nicht verpflichtet, die getilgte Verurteilung anzugeben.
+(5) Eine getilgte Verurteilung darf weder in Strafregisterauskünfte und in Strafregisterbescheinigungen aufgenommen, noch darin auf irgendeine Art ersichtlich gemacht werden.
+(6) Unter Verurteilungen sind in diesem Bundesgesetz auch Urteile zu verstehen, mit denen die Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches angeordnet wird.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12029049","since":"1974-01-01"} -->
 
@@ -20,11 +31,38 @@ language_status: "official"
 (2) Ist keine Freiheits- oder Geldstrafe verhängt worden oder sind die verhängten Freiheits- oder Geldstrafen durch Anrechnung einer Vorhaft zur Gänze verbüßt und ist auch keine mit Freiheitsentziehung verbundene vorbeugende Maßnahme angeordnet worden, so beginnt die Frist mit Rechtskraft der Verurteilung.
 (3) Unter Geldstrafen sind in diesem Bundesgesetz jeweils auch Verfallsersatz- und Wertersatzstrafen zu verstehen.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR12029051","since":"1990-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Tilgungsfrist bei mehreren Verurteilungen
+§ 4. (1) Wird jemand rechtskräftig verurteilt, bevor eine oder mehrere frühere Verurteilungen getilgt sind, so tritt die Tilgung aller Verurteilungen nur gemeinsam ein. Die Tilgung der Anordnung der Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches tritt jedoch unabhängig davon ein, ob andere Verurteilungen vorliegen; ebensowenig hindert eine solche Anordnung die Tilgung anderer Verurteilungen.
+(2) Die Tilgungsfrist ist im Falle des Abs. 1 unter Zugrundelegung der Summe der in allen noch nicht getilgten Verurteilungen verhängten Strafen nach § 3 zu bestimmen, sie muß aber mindestens die nach § 3 bestimmte Einzelfrist, die am spätesten enden würde, um so viele Jahre übersteigen, als rechtskräftige und noch nicht getilgte Verurteilungen vorliegen. Die zuletzt rechtskräftig gewordene Verurteilung ist mitzuzählen.
+(3) Verurteilungen, bei denen die verhängte Freiheits- oder Ersatzfreiheitsstrafe oder deren Summe einen Monat nicht übersteigt, bewirken keine Verlängerung der Tilgungsfrist nach Abs. 2; ebensowenig werden ihre Tilgungsfristen durch andere Verurteilungen verlängert. Das Entsprechende gilt für die Anordnung der Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches.
+(4) Verurteilungen, die zueinander im Verhältnis des § 265 der Strafprozeßordnung 1960, BGBl. Nr. 98, stehen, gelten für die Tilgung nicht als gesonderte Verurteilungen. Die Tilgungsfrist ist unter Zugrundelegung der Summe der verhängten Strafen nach § 3 zu bestimmen. Das gleiche gilt für Verurteilungen, die wegen derselben Tat im Inland und im Ausland erfolgt sind.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12029052","since":"1974-01-01"} -->
 
 Untilgbare Verurteilungen
 § 5. Verurteilungen zu lebenslanger Freiheitsstrafe werden nicht getilgt und schließen auch die Tilgung aller anderen Verurteilungen aus.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR12029053","since":"1990-01-01","amended_by":"BGBl. Nr. 605/1987"} -->
+
+Beschränkung der Auskunft
+§ 6. (1) Schon vor der Tilgung darf über Verurteilungen aus dem Strafregister bei Vorliegen der in den Abs. 2 und 3 genannten Voraussetzungen lediglich Auskunft erteilt werden
+- 1. den Gerichten, Staatsanwaltschaften, Sicherheitsbehörden und Sicherheitsdienststellen zum Zwecke eines gerichtlichen Straf- oder Unterbringungsverfahrens gegen den Verurteilten oder gegen jemand, der verdächtig ist, an derselben strafbaren Handlung beteiligt zu sein,
+- 2. in einem Gnadenverfahren des Verurteilten, das ein gerichtliches Strafverfahren oder eine Verurteilung durch die Strafgerichte betrifft, den damit befaßten Behörden und
+- 3. den Behörden nach § 28a Abs. 5 des Waffengesetzes 1986 zum Zwecke der Vollziehung dieser Bestimmung sowie den Sicherheitsbehörden zum Zwecke der Überprüfung der in den waffenrechtlichen und sprengmittelrechtlichen Vorschriften geforderten Verläßlichkeit sowie zum Zwecke der Mitwirkung an der Vollziehung der gewerberechtlichen Bestimmungen über Waffengewerbe.
+(2) Die Beschränkung nach Abs. 1 tritt sofort mit Rechtskraft des Urteils ein, wenn
+- 1. keine strengere Strafe als eine höchstens dreimonatige Freiheitsstrafe verhängt worden ist,
+- 2. die Verurteilung nur wegen Jugendstraftaten erfolgt ist und keine strengere Strafe als eine höchstens sechsmonatige Freiheitsstrafe verhängt worden ist, oder
+- 3. auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches erkannt worden ist.
+Bei Geldstrafen ist die Ersatzfreiheitsstrafe maßgebend, bei Verhängung einer Freiheitsstrafe und einer Geldstrafe sind Freiheitsstrafe und Ersatzfreiheitsstrafe zusammenzuzählen. Dabei ist ein Monat dreißig Tagen gleichzuhalten.
+(3) Übersteigt in den Fällen des Abs. 2 das Ausmaß der Freiheitsstrafe, der Ersatzfreiheitsstrafe oder deren Summe drei Monate (Z. 1), nicht aber sechs Monate, oder sechs Monate (Z. 2), nicht aber ein Jahr, so tritt die Beschränkung nach Abs. 1 erst ein, wenn seit dem Beginn der Tilgungsfrist, im Fall einer Strafe, die ganz oder zum Teil bedingt nachgesehen oder aus der der Verurteilte bedingt entlassen worden ist, aber seit Rechtskraft der bedingten Nachsicht oder dem Zeitpunkt der bedingten Entlassung drei Jahre verstrichen sind.
+(4) Ist über Verurteilungen nur beschränkte Auskunft zu erteilen, so dürfen sie außer für die im Abs. 1 bezeichneten Zwecke in Auskünfte aus dem Strafregister und in Strafregisterbescheinigungen nicht aufgenommen oder darin sonst in irgendeiner Art ersichtlich gemacht werden.
+(5) Der Verurteilte ist außerhalb der in Abs. 1 Z. 1 bis 3 genannten Verfahren nicht verpflichtet, die Verurteilung anzugeben.
+(6) Urteile, in denen auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 des Strafgesetzbuches erkannt worden ist, unterliegen der Beschränkung der Auskunft auch dann, wenn über andere Verurteilungen unbeschränkt Auskunft zu erteilen ist. Ist jemand sonst mehrmals verurteilt worden, so sind die Bestimmungen der Abs. 1 bis 4 nur anzuwenden, wenn für jede der Verurteilungen die Voraussetzungen des Abs. 2 oder 3 erfüllt sind und die Zahl der Verurteilungen vier und die Summe der Freiheitsstrafen und Ersatzfreiheitsstrafen neun Monate, wenn es sich aber um Verurteilungen nur wegen Jugendstraftaten handelt, achtzehn Monate nicht übersteigt.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12029054","since":"1974-01-01"} -->
