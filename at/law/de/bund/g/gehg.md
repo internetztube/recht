@@ -574,15 +574,14 @@ Jubiläumszuwendung
 (2a) Die in einem Dienstverhältnis zu einer anderen inländischen Gebietskörperschaft als dem Bund oder bei einer den angeführten Einrichtungen vergleichbaren Einrichtung nach § 12 Abs. 2f zurückgelegten Zeiten zählen jedoch nicht zur Dienstzeit im Sinne des Abs. 1, wenn sie bei dieser Gebietskörperschaft oder dieser vergleichbaren Einrichtung einen Anspruch auf eine vergleichbare Jubiläumszuwendung bewirkt haben oder für einen künftigen derartigen Anspruch zählen.
 (3) Die Jubiläumszuwendung im Ausmaß von 400 vH des Monatsbezuges kann auch gewährt werden, wenn der Beamte nach einer Dienstzeit von mindestens 35 Jahren
 - 1. durch Tod aus dem Dienststand ausscheidet oder
-- 2. aus einem anderen Grund aus dem Dienststand ausscheidet und spätestens am Tag des Ausscheidens seinen 738. Lebensmonat vollendet oder
-- 3. gemäß § 15 oder § 15a, jeweils in Verbindung mit § 236b oder § 236c Abs. 1 oder 4 BDG 1979, oder gemäß § 87 Abs. 1 in Verbindung mit § 166d oder § 166e des Richterdienstgesetzes, BGBl. Nr. 305/1961, in den Ruhestand versetzt wird.
+- 2. gemäß § 13 BDG 1979 oder gemäß § 99 des Richterdienstgesetzes, BGBl. Nr. 305/1961, in den Ruhestand übertritt oder gemäß § 15 oder § 15a, jeweils in Verbindung mit § 236b oder § 236c, gemäß § 15b oder § 15c BDG 1979 oder gemäß § 87 Abs. 1 (in Verbindung mit § 166d oder § 166e) oder § 87a des Richterdienstgesetzes in den Ruhestand versetzt wird.
 In diesen Fällen ist der Jubiläumszuwendung der Monatsbezug im Zeitpunkt des Ausscheidens aus dem Dienststand zugrunde zu legen.
 (4) Hat der Beamte die Voraussetzung für die Gewährung einer Jubiläumszuwendung erfüllt und ist er gestorben, ehe die Jubiläumszuwendung ausgezahlt worden ist, so kann die Jubiläumszuwendung seinen versorgungsberechtigten Hinterbliebenen zur ungeteilten Hand ausgezahlt werden.
 (5) Die Jubiläumszuwendung ist gemeinsam mit dem Monatsbezug oder Ruhebezug für den Monat Jänner oder Juli auszuzahlen, der dem Monat
 - 1. der Vollendung des betreffenden Dienstjubiläums oder
 - 2. des Ausscheidens aus dem Dienststand gemäß Abs. 3
 als nächster folgt. Scheidet jedoch der Beamte aus dem Dienstverhältnis aus, wird ein allfälliger Anspruch auf Jubiläumszuwendung spätestens mit dem Ausscheiden des Beamten aus dem Dienstverhältnis fällig.
-(6) Für Beamte, die in den in der Tabelle des § 236c Abs. 1 BDG 1979 angeführten Zeiträumen geboren sind, tritt an die Stelle des im Abs. 3 Z 2 festgesetzten 738. Lebensmonats der jeweils in der rechten Spalte der in § 236c Abs. 1 BDG 1979 enthaltenen Tabelle angeführte Lebensmonat.
+(6) (Anm.: aufgehoben durch BGBl. I Nr. 142/2004)
 
 ## § 20d
 <!-- {"label":"§ 20d","id":"NOR40047529","since":"2003-05-01","amended_by":"BGBl. I Nr. 130/2003"} -->
