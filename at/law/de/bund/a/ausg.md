@@ -40,7 +40,7 @@ Auszuschreibende Funktionen und Arbeitsplätze
 (3) Abweichend von Abs. 1 und § 4 Abs. 6 sind in der Präsidentschaftskanzlei nur die Funktionen des Leiters der Präsidentschaftskanzlei und dessen Stellvertreters auszuschreiben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12108285","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 3","id":"NOR12108765","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 § 3. Vor der Betrauung einer Person mit der Leitung einer der folgenden nachgeordneten Dienststellen ist die betreffende Funktion auszuschreiben:
 - 1. im Bereich des Bundeskanzleramtes:
@@ -59,10 +59,9 @@ Auszuschreibende Funktionen und Arbeitsplätze
   - e) Bundesgebäudeverwaltungen II,
   - f) Burghauptmannschaft in Wien,
   - g) Schloßhauptmannschaft Schönbrunn;
-- 4. im Bereich des Bundesministeriums für Arbeit und Soziales:
-  - a) Landesinvalidenämter,
-  - b) Landesarbeitsämter,
-  - c) Arbeitsinspektorate;
+- 4. im Bereich des Bundesministeriums für Arbeit und Soziales
+  - a) Arbeitsinspektorate,
+  - b) Bundesämter für Soziales und Behindertenwesen;
 - 5. im Bereich des Bundesministeriums für Finanzen:
   - a) Bundesrechenamt,
   - b) Finanzlandesdirektionen,
@@ -118,7 +117,7 @@ Generalsekretariat des Österreichischen Bundestheaterverbandes;
 Leitung einer in den Z 1 bis 13 nicht angeführten Dienststelle mit mehr als 50 Beschäftigten, soweit nicht eigene Ausschreibungsverfahren im Sinne des § 82 bestehen. Dies gilt nicht für die Dienststellen im Bereich des Bundesministeriums für Landesverteidigung, durch deren Ausschreibung militärische Geheimnisse verletzt werden könnten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12104158","since":"1990-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR12108766","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 § 4. (1) Vor der Betrauung einer Person mit einem im Abs. 2 oder 3 als Richtverwendung angeführten oder gemäß Abs. 4 gleichzuhaltenden Arbeitsplatz bei einer nachgeordneten Dienststelle, der nicht unter § 3 fällt, ist dieser auszuschreiben, wenn dieser Arbeitsplatz für Beamte
 - 1. der Verwendungsgruppen A, H 1 oder PT 1 oder
@@ -150,9 +149,7 @@ Referatsleiter Lohnsteuer im Österreichischen Statistischen Zentralamt;
   - b) Leiter des Beschußamtes Wien,
   - c) Leiter des Eichamtes Wien, Linz oder Graz,
   - d) Leiter der Abteilungen L 4 oder L 6 des Bundesamtes für Eich- und Vermessungswesen;
-- 3. im Bereich des Bundesministeriums für Arbeit und Soziales:
-  - a) Leiter eines großen Arbeitsamtes, zB des Arbeitsamtes Bau - Holz, des Arbeitsamtes Klagenfurt oder des Arbeitsamtes Wels,
-  - b) Leiter der Abteilung I b des Landesarbeitsamtes Wien, Niederösterreich, Oberösterreich oder Steiermark;
+- 3. (Anm.: aufgehoben durch BGBl. Nr. 314/1994)
 - 4. im Bereich des Bundesministeriums für Finanzen:
   - a) Stellvertreter des Amtsvorstandes des Finanzamtes Radkersburg, Tamsweg oder Waidhofen an der Thaya,
   - b) Gruppenleiter einer Betriebsprüfungsgruppe im Finanzamt Klagenfurt, Graz-Stadt oder Wien-1. Bezirk,
@@ -342,12 +339,12 @@ Inhalt der Ausschreibung
 (5) Betrifft eine Planstelle einen Arbeitsplatz mit behindertengerechter Ausstattung oder kann für diesen Arbeitsplatz eine behindertengerechte Ausstattung vorgesehen werden, kann die Ausschreibung auf Bewerber und Bewerberinnen beschränkt werden, die entsprechende Behinderungen aufweisen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12106607","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
+<!-- {"label":"§ 23","id":"NOR12108767","since":"1994-07-01","amended_by":"BGBl. Nr. 314/1994"} -->
 
 Verlautbarung
 § 23. (1) Die Ausschreibung ist an der Amtstafel der das Aufnahmeverfahren durchführenden Dienststelle anzuschlagen.
 (2) Die Ausschreibung kann daneben auch auf andere geeignete Weise verlautbart werden.
-(3) Jede Ausschreibung ist gleichzeitig dem zuständigen Landesarbeitsamt und dem Bundeskanzleramt mitzuteilen. Nach Möglichkeit ist sicherzustellen, daß den Arbeitsuchenden der gesamte Ausschreibungstext bekanntgegeben werden kann.
+(3) Jede Ausschreibung ist gleichzeitig der zuständigen Landesgeschäftsstelle des Arbeitsmarktservice und dem Bundeskanzleramt mitzuteilen. Nach Möglichkeit ist sicherzustellen, daß den Arbeitsuchenden der gesamte Ausschreibungstext bekanntgegeben werden kann.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12106608","since":"1993-01-01","amended_by":"BGBl. Nr. 873/1992"} -->
