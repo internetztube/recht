@@ -572,13 +572,13 @@ Bei mehrfachem Wohnsitz im Bereich verschiedener Finanzämter ist §55 Abs.2 sin
 (2) Die für die Abgabepflichtigen getroffenen Anordnungen gelten, soweit nicht anderes bestimmt ist, sinngemäß auch für die kraft abgabenrechtlicher Vorschriften persönlich für eine Abgabe Haftenden.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR12043851","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 78","id":"NOR12043721","since":"1988-01-01","amended_by":"BGBl. Nr. 663/1987"} -->
 
 §78. (1) Partei im Abgabenverfahren ist der Abgabepflichtige (§77), im Berufungsverfahren auch jeder, der eine Berufung einbringt (Berufungswerber), einem Berufungsverfahren beigetreten ist (§§257 bis 259) oder, ohne Berufungswerber zu sein, einen Antrag auf Entscheidung der Abgabenbehörde zweiter Instanz gemäß §276 Abs.1 gestellt hat.
 (2) Parteien des Abgabenverfahrens sind ferner,
 - a) wenn die Erlassung von Feststellungsbescheiden vorgesehen ist, diejenigen, an die diese Bescheide ergehen (§191 Abs.1 und 2);
 - b) wenn nach den Abgabenvorschriften Steuermeßbeträge oder Einheitswerte zu zerlegen oder zuzuteilen sind, die Körperschaften, denen ein Zerlegungsanteil zugeteilt worden ist oder die auf eine Zuteilung Anspruch erheben;
-- c) wenn sich ihre Parteistellung nicht aus Abs.1 ergibt, die Verfügungsberechtigten und die Warenempfänger im Zollverfahren;
+- c) wenn sich ihre Parteistellung nicht aus Abs.1 ergibt, die Verfügungsberechtigten und die Empfänger im Zollverfahren;
 - d) im Verfahren über eine Zwangs- oder Ordnungsstrafe die Personen, gegen die eine solche Strafe verhängt wird;
 - e) im Verfahren über einen Kostenersatz die Personen, denen die Verpflichtung zum Kostenersatz auferlegt wird.
 (3) Andere als die genannten Personen haben die Rechtsstellung einer Partei dann und insoweit, als sie auf Grund abgabenrechtlicher Vorschriften die Tätigkeit einer Abgabenbehörde in Anspruch nehmen oder als sich die Tätigkeit einer Abgabenbehörde auf sie bezieht.
