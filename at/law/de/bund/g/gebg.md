@@ -495,3 +495,18 @@ Art. I ist auf alle Sachverhalte anzuwenden, die nach dem 31. Dezember 1985 verw
 **(Anm.: aus BGBl. Nr. 170/1983, zu § 14 TP 2, BGBl. Nr. 267/1957)**
 A. Der Erwerb der Staatsbürgerschaft durch Erklärung nach Artikel II ist von den Stempelgebühren gemäß § 14 TP 2 Gebührengesetz 1957 befreit.
 (Anm.: B. Änderung des Gebührengesetzes, BGBl. Nr. 267/1957.)
+
+## Art. 6 § 1
+<!-- {"label":"Art. 6 § 1","id":"NOR12160464","since":"1986-06-07"} -->
+
+**Artikel VI**
+**Schlußbestimmungen**
+**(Anm.: aus BGBl. Nr. 292/1986, zu § 33 TP 17, BGBl. Nr. 267/1957)**
+§ 1. (Anm.: Abs. 1 Inkrafttreten des Artikels I der Novelle, BGBl. Nr. 292/1986.)
+(2) Art. III ist auf alle Sachverhalte anzuwenden, die nach dem 31. August 1986 verwirklicht werden. (Anm.: Art. III ändert § 33 TP 17 des Gebührengesetzes 1957.)
+(Anm.: Abs. 3 Übergangsrecht zu Artikel IV der Novelle, BGBl. Nr. 292/1986.)
+(Anm.: Abs. 4 Inkrafttreten des Artikels I und II der Novelle, BGBl. Nr. 292/1986.)
+(Anm.: Abs. 5 Übergangsrecht zu Artikel I der Novelle, BGBl. Nr. 292/1986.)
+(6) Folgende Rechtsvorschriften treten am 1. September 1986 außer Kraft:
+- 1. das Sporttoto-Gesetz, BGBl. Nr. 55/1949, in der Fassung der Bundesgesetze BGBl. Nr. 52/1963, BGBl. Nr. 70/1966 und BGBl. Nr. 3/1970, samt der hiezu erlassenen Verordnungen;
+- 2. das Pferdetoto-Gesetz, BGBl. Nr. 129/1952.
