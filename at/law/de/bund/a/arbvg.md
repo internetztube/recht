@@ -476,6 +476,14 @@ in der bis zum Inkrafttreten dieses Bundesgesetzes geltenden Fassung ihre Wirksa
 **Weiterbestehen der Kollektivvertragsfähigkeit**
 § 165. Eine im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bereits zuerkannte Kollektivvertragsfähigkeit von auf freiwilliger Mitgliedschaft beruhenden Berufsvereinigungen der Arbeitgeber und der Arbeitnehmer bleibt so lange aufrecht, als nicht auf Grund der Bestimmungen des I. Teiles dieses Bundesgesetzes eine gegenteilige Entscheidung erfolgt.
 
+## § 166
+<!-- {"label":"§ 166","id":"NOR12097151","since":"1974-07-01"} -->
+
+Anhängige Verfahren
+§ 166. (1) Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängigen Verfahren über die Zu- und Aberkennung der Kollektivvertragsfähigkeit, über die Erklärung von Kollektivverträgen zur Satzung sowie über die Festsetzung von Mindestlohntarifen und Lehrlingsentschädigungen sind nach den Bestimmungen dieses Bundesgesetzes durchzuführen.
+(2) Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bei den Einigungsämtern anhängigen Verfahren über die Erklärung von Kollektivverträgen zur Satzung sind von Amts wegen an das Obereinigungsamt abzutreten.
+(3) Die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes bei den Arbeitsgerichten anhängigen Verfahren auf Unwirksamerklärung einer Entlassung (§ 25 Abs. 8 Betriebsrätegesetz, BGBl. Nr. 97/1947), die bei den Einigungsämtern anhängigen Verfahren auf Anfechtung einer Kündigung (§ 25 Abs. 3 und 4 Betriebsrätegesetz, BGBl. Nr. 97/1947) und die Verfahren auf Erlassung, Abänderung oder Aufhebung einer Betriebsvereinbarung sind nach den bis zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes geltenden Rechtsvorschriften durchzuführen.
+
 ## § 167
 <!-- {"label":"§ 167","id":"NOR12097152","since":"1974-01-16"} -->
 
@@ -485,6 +493,12 @@ Weiterbestehen von Betriebsräten
 (3) Für Betriebe von öffentlichen Verkehrsunternehmungen, die nunmehr dem Geltungsbereich des II. Teiles dieses Bundesgesetzes unterliegen, gilt folgendes:
 - 1. Auf die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes auf Grund von Kollektivverträgen oder Betriebsvereinbarungen ordnungsgemäß bestellten Vertrauensmänner, Betriebsräte, Zentralbetriebsräte und Jugendvertrauensräte sind die Bestimmungen dieses Bundesgesetzes anzuwenden.
 - 2. Die Tätigkeitsdauer der in Z 1 genannten Organe endet in dem Zeitpunkt, in dem für den Betrieb nach den Bestimmungen dieses Bundesgesetzes Organe bestellt sind, spätestens ein Jahr nach Inkrafttreten dieses Bundesgesetzes.
+
+## § 168
+<!-- {"label":"§ 168","id":"NOR12097153","since":"1974-07-01"} -->
+
+Trennung gemeinsamer Betriebsratsfonds
+§ 168. Mit dem Inkrafttreten dieses Bundesgesetzes sind gemeinsame Betriebsratsfonds aufzulösen, wenn im Betrieb getrennte Betriebsräte bestehen oder nach den Bestimmungen dieses Bundesgesetzes zu errichten sind und ein Beschluß auf Bildung eines gemeinsamen Betriebsrates (§ 40 Abs. 3) nicht gefaßt wird. Das Vermögen ist nach dem Verhältnis der Zahl der gruppenangehörigen Arbeitnehmer auf die Betriebsratsfonds der einzelnen Arbeitnehmergruppen aufzuteilen.
 
 ## § 169
 <!-- {"label":"§ 169","id":"NOR12097154","since":"1974-07-01"} -->
