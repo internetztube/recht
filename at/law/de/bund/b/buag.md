@@ -195,20 +195,21 @@ Urlaubsentgelt
 § 13. Die dem Arbeitnehmer durch dieses Bundesgesetz zustehenden Ansprüche können durch Arbeitsvertrag, Arbeits(Dienst)ordnung, Betriebsvereinbarung und - soweit dieses Bundesgesetz nichts anderes bestimmt - durch Kollektivvertrag weder aufgehoben noch beschränkt werden.
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40052749","since":"2004-07-01","amended_by":"BGBl. I Nr. 64/2004"} -->
+<!-- {"label":"§ 13a","id":"NOR40058981","since":"2005-01-01","amended_by":"BGBl. I Nr. 143/2004"} -->
 
-ABSCHNITT III
-ABFERTIGUNGSBESTIMMUNGEN
+**ABSCHNITT III**
+**ABFERTIGUNGSBESTIMMUNGEN**
 § 13a. (1) Arbeitnehmer haben bei Auflösung des Arbeitsverhältnisses und Erfüllung der Voraussetzungen gemäß §§ 13b und 13c Anspruch auf Abfertigung:
 - 1. Männer nach Vollendung des 65. Lebensjahres, Frauen nach Vollendung des 60. Lebensjahres;
 - 2. bei Inanspruchnahme der vorzeitigen Alterspension bei langer Versicherungsdauer aus einer gesetzlichen Pensionsversicherung;
-- 3. bei Inanspruchnahme des Sonderruhegeldes gemäß Art X des Nachtschicht-Schwerarbeitsgesetzes, BGBl. Nr. 354/1981, in der jeweils geltenden Fassung;
+- 3. bei Inanspruchnahme des Sonderruhegeldes gemäß Art. X des Nachtschicht-Schwerarbeitsgesetzes, BGBl. Nr. 354/1981, in der jeweils geltenden Fassung;
 - 4. bei Inanspruchnahme der Sonderunterstützung nach dem Sonderunterstützungsgesetz, BGBl. Nr. 642/1973, in der jeweils geltenden Fassung;
 - 5. bei Inanspruchnahme einer Invaliditätspension (§ 254 ASVG);
-- 5a. (Anm.: aufgehoben durch BGBl. I Nr. 44/2000)
 - 6. wenn der Arbeitnehmer nach Beendigung des letzten Arbeitsverhältnisses mindestens zwölf Monate in keinem Arbeitsverhältnis mehr steht, auf das die Abfertigungsbestimmungen dieses Bundesgesetzes anzuwenden sind;
 - 7. bei Inanspruchnahme einer vorzeitigen Alterspension wegen geminderter Arbeitsfähigkeit aus einer gesetzlichen Pensionsversicherung;
-- 8. bei Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung.
+- 8. bei Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung;
+- 9. bei Inanspruchnahme einer Alterspension aus der gesetzlichen Pensionsversicherung nach § 4 Abs. 2 Allgemeines Pensionsgesetz (APG), BGBl. I Nr. 142/2004;
+- 10. bei Inanspruchnahme einer Alterspension nach § 4 Abs. 3 APG.
 (1a) Dem Arbeitnehmer gebührt bei Erfüllung der Voraussetzungen gemäß §§ 13b und 13c eine Abfertigung auch dann, wenn das Arbeitsverhältnis unter Inanspruchnahme einer Gleitpension aus einer gesetzlichen Pensionsversicherung mit einem im § 253c Abs. 2 ASVG genannten verminderten Arbeitszeitausmaß fortgesetzt wird. In diesem Fall entsteht der Anspruch auf Abfertigung mit dem Zeitpunkt der Herabsetzung der Arbeitszeit.
 (2) Arbeitnehmerinnen haben bei Erfüllung der Voraussetzungen gemäß § 13b und Vorliegen von mindestens 260 Beschäftigungswochen Anspruch auf die Hälfte der zustehenden Abfertigung (§§ 13b Abs. 7, 13d), höchstens jedoch auf drei Monatsentgelte, wenn sie
 - 1. nach der Geburt eines lebenden Kindes innerhalb der Schutzfrist (§ 5 Abs. 1 des Mutterschutzgesetzes 1979 - MSchG, BGBl. Nr. 221, in der jeweils geltenden Fassung) oder
@@ -238,23 +239,23 @@ ihren vorzeitigen Austritt aus dem Arbeitsverhältnis erklären. Bei Inanspruchn
 (9) Beschäftigungszeiten nach diesem Bundesgesetz, die nicht gemäß § 23 Abs. 1 Angestelltengesetz für eine Abfertigung berücksichtigt werden, sind einem Anspruch auf Abfertigung nach diesem Bundesgesetz zugrunde zu legen. Die Übernahme in ein dem Angestelltengesetz unterliegendes Beschäftigungsverhältnis gilt als Beendigung im Sinne des § 13a Abs. 1 Z 6.
 
 ## § 13c
-<!-- {"label":"§ 13c","id":"NOR40040271","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 13c","id":"NOR40058982","since":"2005-01-01","amended_by":"BGBl. I Nr. 143/2004"} -->
 
-§ 13c. (1) Erfüllt ein Arbeitnehmer die Voraussetzungen des § 13b, so sind für den Erwerb eines Abfertigungsanspruches anzurechnen
-- 1. die Beschäftigungszeiten nach § 13b,
-- 2. alle diesen nachfolgenden Beschäftigungszeiten gemäß § 5 sowie
-- 3. die gemäß § 4 Abs. 3 anzurechnenden Zeiten.
-(2) Zeiten des Grundwehr- oder Ausbildungs- oder ordentlichen Zivildienstes sind jedoch sowohl für die Erfüllung der Voraussetzung des § 13b als auch für die Anrechnung gemäß Abs. 1 nur heranzuziehen, wenn der Grundwehr- oder Ausbildungs- oder ordentliche Zivildienst während eines aufrechten Arbeitsverhältnisses geleistet wurde und die Art der Auflösung dieses Arbeitsverhältnisses nicht gemäß Abs. 4 Z 1 bis 4 erfolgte.
-(3) Eine Kalenderwoche ist, ausgenommen in den Fällen der Anrechnung gemäß § 4 Abs. 3, als Beschäftigungswoche zu berücksichtigen, wenn sie die Voraussetzungen des § 6 erfüllt.
-(4) Beschäftigungszeiten aus einem Arbeitsverhältnis bleiben sowohl für die Erfüllung der Voraussetzungen des § 13b als auch bei der Anrechnung gemäß Abs. 1 unberücksichtigt, wenn dieses Arbeitsverhältnis durch
+§13c. (1) Erfüllt ein Arbeitnehmer die Voraussetzungen des §13b, so sind für den Erwerb eines Abfertigungsanspruches anzurechnen
+- 1. die Beschäftigungszeiten nach §13b,
+- 2. alle diesen nachfolgenden Beschäftigungszeiten gemäß §5 sowie
+- 3. die gemäß §4 Abs.3 anzurechnenden Zeiten.
+(2) Zeiten des Grundwehr- oder Ausbildungs- oder ordentlichen Zivildienstes sind jedoch sowohl für die Erfüllung der Voraussetzung des §13b als auch für die Anrechnung gemäß Abs.1 nur heranzuziehen, wenn der Grundwehr- oder Ausbildungs- oder ordentliche Zivildienst während eines aufrechten Arbeitsverhältnisses geleistet wurde und die Art der Auflösung dieses Arbeitsverhältnisses nicht gemäß Abs.4 Z1 bis 4 erfolgte.
+(3) Eine Kalenderwoche ist, ausgenommen in den Fällen der Anrechnung gemäß §4 Abs.3, als Beschäftigungswoche zu berücksichtigen, wenn sie die Voraussetzungen des §6 erfüllt.
+(4) Beschäftigungszeiten aus einem Arbeitsverhältnis bleiben sowohl für die Erfüllung der Voraussetzungen des §13b als auch bei der Anrechnung gemäß Abs.1 unberücksichtigt, wenn dieses Arbeitsverhältnis durch
 - 1. Einvernehmen zwischen Arbeitgeber und Arbeitnehmer,
 - 2. Kündigung seitens des Arbeitnehmers,
 - 3. vorzeitigen Austritt des Arbeitnehmers ohne wichtigen Grund oder
 - 4. Entlassung aus Verschulden des Arbeitnehmers
 aufgelöst wird, soweit im folgenden nicht anderes bestimmt ist.
-(5) Endet ein Arbeitsverhältnis in den Fällen des § 13a Abs. 1 Z 1 bis 5 sowie Z 7 und 8 durch Kündigung seitens des Arbeitnehmers, so sind die Beschäftigungszeiten aus diesem Arbeitsverhältnis sowohl für die Erfüllung der Voraussetzung des § 13b als auch bei der Anrechnung gemäß Abs. 1 zu berücksichtigen.
-(6) Zeiten eines Lehrverhältnisses sind dann zu berücksichtigen, wenn die Zahl der Beschäftigungswochen einschließlich der Lehrzeit 364 Beschäftigungswochen beträgt. Überdies muß der Arbeitnehmer nach Vollendung der Lehrzeit die Voraussetzung des § 13b erfüllen, es sei denn, diese wurde bereits in einem dem Lehrverhältnis vorangegangenen Arbeitsverhältnis erbracht. Zur Erfüllung der Voraussetzung des § 13b in einem Arbeitsverhältnis nach Vollendung der Lehrzeit sind Beschäftigungszeiten aus einem unmittelbar vor dem Lehrverhältnis liegenden Arbeitsverhältnis zum selben Arbeitgeber heranzuziehen. Sofern die Lehrzeit bei Berechnung eines Abfertigungsanspruches gemäß § 13d unberücksichtigt geblieben ist, gilt § 13e Abs. 2 sinngemäß.
-(7) Der Arbeitgeber hat der Urlaubs- und Abfertigungskasse im Rahmen der Meldung gemäß § 22 die zur Beurteilung der Anrechnung nach Abs. 1 erforderlichen Angaben mitzuteilen.
+(5) Endet ein Arbeitsverhältnis in den Fällen des §13a Abs.1 Z1 bis 5 sowie Z7 bis 10 durch Kündigung seitens des Arbeitnehmers, so sind die Beschäftigungszeiten aus diesem Arbeitsverhältnis sowohl für die Erfüllung der Voraussetzung des §13b als auch bei der Anrechnung gemäß Abs.1 zu berücksichtigen.
+(6) Zeiten eines Lehrverhältnisses sind dann zu berücksichtigen, wenn die Zahl der Beschäftigungswochen einschließlich der Lehrzeit 364 Beschäftigungswochen beträgt. Überdies muß der Arbeitnehmer nach Vollendung der Lehrzeit die Voraussetzung des §13b erfüllen, es sei denn, diese wurde bereits in einem dem Lehrverhältnis vorangegangenen Arbeitsverhältnis erbracht. Zur Erfüllung der Voraussetzung des §13b in einem Arbeitsverhältnis nach Vollendung der Lehrzeit sind Beschäftigungszeiten aus einem unmittelbar vor dem Lehrverhältnis liegenden Arbeitsverhältnis zum selben Arbeitgeber heranzuziehen. Sofern die Lehrzeit bei Berechnung eines Abfertigungsanspruches gemäß §13d unberücksichtigt geblieben ist, gilt §13e Abs.2 sinngemäß.
+(7) Der Arbeitgeber hat der Urlaubs- und Abfertigungskasse im Rahmen der Meldung gemäß §22 die zur Beurteilung der Anrechnung nach Abs.1 erforderlichen Angaben mitzuteilen.
 
 ## § 13d
 <!-- {"label":"§ 13d","id":"NOR40040272","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
