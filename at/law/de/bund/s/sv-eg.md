@@ -13,7 +13,7 @@ language_status: "official"
 # Sozialversicherungs-Ergänzungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12108115","since":"1994-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR12111328","since":"1996-12-31","amended_by":"BGBl. Nr. 764/1996"} -->
 
 **Begriffsbestimmungen**
 § 1. (1) In diesem Bundesgesetz bedeuten die Ausdrücke
@@ -28,7 +28,8 @@ das Gewerbliche Sozialversicherungsgesetz, BGBl. Nr. 560/1978, in der jeweils ge
 - 5. „BSVG“
 das Bauern-Sozialversicherungsgesetz, BGBl. Nr. 559/1978, in der jeweils geltenden Fassung;
 - 6. „NVG 1972“
-das Notarversicherungsgesetz 1972, BGBl. Nr. 66/1972, in der jeweils geltenden Fassung.
+das Notarversicherungsgesetz 1972, BGBl. Nr. 66/1972, in der jeweils geltenden Fassung;
+- 7. „Abkommen“ ein von Österreich geschlossenes Abkommen im Bereich der sozialen Sicherheit.
 (2) In diesem Bundesgesetz haben andere Ausdrücke die Bedeutung, die ihnen nach der Verordnung und der Durchführungsverordnung zukommt.
 
 ## § 2
@@ -74,6 +75,19 @@ das Notarversicherungsgesetz 1972, BGBl. Nr. 66/1972, in der jeweils geltenden F
 - a) Bezeichnung des Trägers des Wohnortes als zuständiger Träger;
 - b) Maßnahmen zur Vermeidung einer außergewöhnlichen Belastung, die sich für einen österreichischen Träger oder für die österreichische Verbindungsstelle aus der Erstattung auf der Grundlage eines Pauschbetrages oder aus dem Verzicht auf eine Erstattung ergeben würde.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR12111329","since":"1996-12-31","amended_by":"BGBl. Nr. 764/1996"} -->
+
+Beziehungen der Träger zu den Landesfonds in zwischenstaatlichen
+Fällen
+§ 7a. (1) Die den Landesfonds auf Grund der Vereinbarung gemäß Art. 15a B-VG über die Reform des Gesundheitswesens und der Krankenanstaltenfinanzierung für die Jahre 1997 bis 2000 als Träger des Aufenthalts- oder Wohnortes entstehenden Kosten für eine Behandlung von Personen, die Leistungsansprüche nach der Verordnung oder einem Abkommen haben, werden gegenüber den zuständigen ausländischen Trägern im Wege der örtlich jeweils in Betracht kommenden Gebietskrankenkasse geltend gemacht. Die Gebietskrankenkassen reichen diese Forderungen wie entsprechende eigene zwischenstaatliche Forderungen weiter und überweisen den Landesfonds die von den zuständigen ausländischen Trägern erstatteten Kosten, soweit Abs. 2 nichts anderes bestimmt, sobald diese bei ihnen eingelangt sind.
+(2) In Fällen einer pauschalen Kostenerstattung oder eines Kostenerstattungsverzichtes überweisen die Gebietskrankenkassen den Landesfonds die diesen als Träger des Aufenthalts- oder Wohnortes erwachsenden Kosten mit Ende des Jahres der Geltendmachung, wobei eine generelle Kürzung des Pauschbetrages entsprechend zu berücksichtigen ist.
+(3) Für die Behandlung von aus der österreichischen Sozialversicherung anspruchsberechtigten Personen auf Grund der Verordnung oder eines Abkommens in ausländischen Krankenanstalten gelten die Träger der Sozialversicherung weiterhin als zuständige Träger.
+(4) Die Kosten einer Anstaltspflege im Ausland, die die österreichischen Träger der Sozialversicherung auf Grund des innerstaatlichen Rechts oder auf Grund der Verordnung oder eines Abkommens aufzuwenden oder zu erstatten haben, weil die betreffende Person
+- 1. aus medizinischen Gründen aus einer inländischen in eine ausländische Krankenanstalt verlegt wurde oder
+- 2. die ihrem Zustand angemessene Behandlung im Inland nicht oder nicht in einem Zeitraum erhalten konnte, der für diese Behandlung normalerweise erforderlich ist,
+sind den Trägern der Sozialversicherung aus Mitteln des Bundes gemäß Art. 8 Abs. 1 Z 4 der im Abs. 1 genannten Vereinbarung in dem Ausmaß zu ersetzen, in dem die insgesamt von den Trägern der Sozialversicherung in einem Jahr für diese Fälle aufgewendeten Beträge den Betrag von 60 Millionen Schilling übersteigen. Dieser Betrag ist für die Jahre 1998 bis 2000 entsprechend Art. 9 Abs. 5 und 6 dieser Vereinbarung zu valorisieren. Die Träger der Sozialversicherung haben die Aufwendungen in diesen Fällen jeweils unverzüglich an den Hauptverband der österreichischen Sozialversicherungsträger zu melden. Der Hauptverband der österreichischen Sozialversicherungsträger hat laufend die Entwicklung der Aufwendungen zu überwachen und gegebenenfalls die Erstattung aus den Mitteln des Bundes im Namen der betroffenen Träger geltend zu machen. Die Erstattungen aus den Mitteln des Bundes sind am Ende des Jahres der Geltendmachung an die betroffenen Träger im Verhältnis der insgesamt in diesen Fällen aufgewendeten Beträge zu überweisen.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12108122","since":"1994-01-01"} -->
 
@@ -92,6 +106,11 @@ das Notarversicherungsgesetz 1972, BGBl. Nr. 66/1972, in der jeweils geltenden F
 § 9a. Es treten in Kraft:
 - 1. rückwirkend mit 1. Jänner 1994 § 5 in der Fassung des Bundesgesetzes BGBl. Nr. 602/1996,
 - 2. mit 1. September 1996 § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 602/1996.
+
+## § 9b
+<!-- {"label":"§ 9b","id":"NOR12111330","since":"1996-12-31","amended_by":"BGBl. Nr. 764/1996"} -->
+
+§ 9b. § 1 Abs. 1 Z 7 und § 7a in der Fassung des Bundesgesetzes BGBl. Nr. 764/1996 treten gleichzeitig mit der Vereinbarung gemäß Art. 15a B-VG über die Reform des Gesundheitswesens und der Krankenanstaltenfinanzierung für die Jahre 1997 bis 2000 in Kraft. § 7a tritt gleichzeitig mit der genannten Vereinbarung außer Kraft.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12108124","since":"1994-01-01"} -->
