@@ -491,7 +491,7 @@ Sonderbestimmungen für Heimarbeiterinnen
 (5) Soweit § 35 Abs. 3 eine Befreiung von den Stempelgebühren vorsieht, ist der Bundesminister für Finanzen und soweit diese Bestimmung eine Befreiung von den Bundesverwaltungsabgaben vorsieht, der Bundesminister für soziale Verwaltung im Einvernehmen mit dem Bundesminister für Finanzen mit der Vollziehung betraut.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12117182","since":"1999-06-01","amended_by":"BGBl. I Nr. 70/1999"} -->
+<!-- {"label":"§ 40","id":"NOR12117717","since":"1999-08-18","amended_by":"BGBl. I Nr. 153/1999"} -->
 
 § 40. (1) Die §§ 3 Abs. 4, 6 und 7, 4 Abs. 2 Z 2, 4, 9 und 10, 4 Abs. 5 und 6, 5 Abs. 1 und 5, 8, 10 Abs. 4 und 6, 10a, 11, 12, 14 Abs. 1 und 4, 15 Abs. 2, 15c Abs. 2 bis 6, 15d Abs. 1, 19, 21, 22, 23 Abs. 2, 24, 25, 27, 29 Abs. 1, 35, 36, 37 Abs. 1, 39 Abs. 1 Z 4 lit. c und 38a sowie der Entfall der §§ 26 und 28, in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
 (2) § 36 und die Bezeichnung des früheren § 39 Abs. 6 als § 40 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -510,3 +510,4 @@ Sonderbestimmungen für Heimarbeiterinnen
 (7) § 23 Abs. 3 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit 1. Juli 1997 in Kraft.
 (8) § 23 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/1998 tritt mit 1. Juli 1998 in Kraft.
 (9) § 19 Abs. 1 und 2 zweiter Satz und § 40 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 70/1999 tritt mit 1. Juni 1999 in Kraft.
+(10) § 3 Abs. 8, § 11, §13, §§15 bis 15i, § 16, § 20 Abs. 2 bis 2b, § 23 Abs. 1 bis 2d, 3, 4, 7 bis 9, § 25, § 35 Abs. 3 und § 38b Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/1999 treten mit 1. Jänner 2000 in Kraft.
