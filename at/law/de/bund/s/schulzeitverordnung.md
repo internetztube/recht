@@ -13,7 +13,7 @@ language_status: "official"
 # Schulzeitverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12123443","since":"1991-04-12"} -->
+<!-- {"label":"§ 1","id":"NOR12126414","since":"1996-09-28","amended_by":"BGBl. Nr. 514/1996"} -->
 
 Allgemeine Bestimmungen
 § 1. (1) Diese Verordnung gilt für die
@@ -25,7 +25,8 @@ Allgemeine Bestimmungen
 - 6. Bauhandwerkerschulen, Meisterschulen und Sonderkurse für Elektrotechnik,
 - 7. Schulen für Fremdenverkehrsberufe,
 - 8. Höhere Lehranstalten für wirtschaftliche Berufe,
-- 9. Höhere land- und forstwirtschaftliche Lehranstalten.
+- 9. Höhere land- und forstwirtschaftliche Lehranstalten,
+- 10. Für als Schulen für Berufstätige geführte Kollegs und Lehrgänge an Bildungsanstalten für Kindergartenpädagogik sowie an Bildungsanstalten für Sozialpädagogik.
 (2) Die §§ 2 bis 4 des Schulzeitgesetzes 1985 - mit Ausnahme der darin enthaltenen unmittelbar anwendbaren Verordnungsermächtigungen (§ 2 Abs. 4 Z 2 zweiter Halbsatz, 5 und 7, § 3 Abs. 4, § 4 Abs. 1 zweiter Satz) gelten für die im Abs. 1 genannten Schularten, soweit in den folgenden Paragraphen im Hinblick auf die besonderen Erfordernisse der betreffenden Schulart keine Sonderbestimmungen getroffen werden.
 
 ## § 2
@@ -70,12 +71,12 @@ für Uhrmacher in Karlstein, NÖ
 (3) Eine Unterrichtsstunde hat 45 Minuten zu dauern.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12123449","since":"1991-04-12"} -->
+<!-- {"label":"§ 7","id":"NOR12126415","since":"1996-09-28","amended_by":"BGBl. Nr. 514/1996"} -->
 
 Sonderbestimmungen für die Bauhandwerkerschulen,
 Meisterschulen für das Malerhandwerk und Sonderkurse für
 Elektrotechnik
-§ 7. (1) Die Lehrgänge der Bauhandwerkerschulen beginnen am 15. November; wenn dieser Tag jedoch gemäß § 2 Abs. 4 des Schulzeitgesetzes 1985 schulfrei wäre oder auf einen Samstag fällt, an dem darauffolgenden Werktag. Sie enden am 6. April. Schultage sind die innerhalb der Lehrgangsdauer liegenden Tage, soweit sie nicht nach den Bestimmungen des § 2 Abs. 4 bis 7 des Schulzeitgesetzes schulfrei sind.
+§ 7. (1) Die Lehrgänge der Bauhandwerkerschulen haben mindestens 13 volle Unterrichtswochen zu umfassen. Sie beginnen frühestens am 15. November und enden spätestens am 6. April des jeweiligen Schuljahres. Die Festsetzung des Beginnes und der Dauer des Lehrganges erfolgt durch den Schulleiter. Schultage sind die innerhalb der Lehrgangsdauer liegenden Tage, soweit sie nicht nach § 2 Abs. 4 bis 7 des Schulzeitgesetzes 1985 schulfrei sind.
 (2) Die Lehrgänge der Meisterschulen für das Malerhandwerk beginnen am 3. November; wenn dieser Tag jedoch gemäß § 2 Abs. 4 des Schulzeitgesetzes 1985 schulfrei wäre oder auf einen Samstag fällt, an dem darauffolgenden Werktag. Sie enden am 6. Mai. Schultage sind die innerhalb der Lehrgangsdauer liegenden Tage, soweit sie nicht nach den Bestimmungen des § 2 Abs. 4 bis 7 des Schulzeitgesetzes 1985 schulfrei sind.
 (3) Für die Sonderkurse für Elektrotechnik ist Beginn und Ende der Lehrgänge von der Schulbehörde erster Instanz innerhalb des Unterrichtsjahres unter Bedachtnahme auf die lehrplanmäßige Dauer der einzelnen Kurse nach den örtlichen Bedürfnissen festzusetzen. Schultage sind die innerhalb der Lehrgangsdauer liegenden Tage, soweit sie nicht nach den Bestimmungen des § 2 Abs. 4 bis 7 des Schulzeitgesetzes 1985 schulfrei sind.
 (4) Für die in den Abs. 1 bis 3 genannten Schulen bzw. Kurse gelten die Bestimmungen des § 2 Abs. 2 und 4 Z 4 des Schulzeitgesetzes 1985 hinsichtlich der Semesterferien sinngemäß.
@@ -110,6 +111,14 @@ forstwirtschaftlichen Lehranstalten
 - 4. Für die Schüler der II. Jahrgänge in den 4jährigen Sonderformen endet das Unterrichtsjahr 4 Wochen vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 (2) Folgende Tage des Unterrichtsjahres sind schulfrei: Der 23. Dezember und der 7. Jänner.
 
+## § 10a
+<!-- {"label":"§ 10a","id":"NOR12126416","since":"1996-09-28","amended_by":"BGBl. Nr. 514/1996"} -->
+
+**Sonderbestimmungen für als Schulen für Berufstätige geführte Kollegs und Lehrgänge an Bildungsanstalten für Kindergartenpädagogik sowie an Bildungsanstalten für Sozialpädagogik**
+§ 10a. (1) Für Kollegs und Lehrgänge an Bildungsanstalten für Kindergartenpädagogik sowie an Bildungsanstalten für Sozialpädagogik (Berufstätigenform) ist zusätzlich zu den schulfreien Tagen des § 2 Abs. 4 des Schulzeitgesetzes 1985 der 23. Dezember schulfrei.
+(2) Der Unterrichtsbeginn ist von Montag bis Samstag unter Bedachtnahme auf den ortsüblichen Arbeitsschluß und eine für die Mehrzahl der Schüler allenfalls erforderliche Zufahrtszeit festzulegen. Der Unterricht darf von Montag bis Freitag bis längstens 22.00 Uhr, an Samstagen bis längstens 18.00 Uhr dauern.
+(3) Eine Unterrichtsstunde hat 45 Minuten zu dauern.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12125431","since":"1994-05-11"} -->
 
@@ -117,10 +126,11 @@ forstwirtschaftlichen Lehranstalten
 § 11. Bis zum 31. August 1998 gilt § 8 Z 1 auch für die Aufbaulehrgänge für Fremdenverkehrsberufe und gilt § 8 Z 2 auch für die Kollegs für Fremdenverkehrsberufe.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12125432","since":"1994-05-11","amended_by":"BGBl. Nr. 347/1994"} -->
+<!-- {"label":"§ 12","id":"NOR12126417","since":"1996-09-28","amended_by":"BGBl. Nr. 514/1996"} -->
 
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Schulzeitverordnung, BGBL. Nr. 262/1965, in der Fassung der Verordnungen BGBl. Nr. 155/1970, 57/1975, 566/1975, 638/1976 und 451/1978 außer Kraft.
 (3) § 8 Z 1 und 2 sowie § 11 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 347/1994 treten wie folgt in Kraft:
 - 1. § 8 Z 1 und 2 hinsichtlich der 1. Klasse und des I. Jahrganges mit dem Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt, hinsichtlich der 2. Klasse und des II. Jahrganges mit 1. September 1994, hinsichtlich der 3. Klasse und des III. Jahrganges mit 1. September 1995, hinsichtlich des IV. Jahrganges mit 1. September 1996 und hinsichtlich des V. Jahrganges mit 1. September 1997 sowie
 - 2. § 11 samt Überschrift mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt.
+(4) § 1 Abs. 1 Z 10, § 7 Abs. 1 sowie § 10a dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 514/1996 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
