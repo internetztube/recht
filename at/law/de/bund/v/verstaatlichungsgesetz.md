@@ -25,11 +25,6 @@ language_status: "official"
 § 2. (1) Das Bundesministerium für Vermögenssicherung und Wirtschaftsplanung hat unter dem Gesichtspunkte der zusammenfassenden Wirtschaftsplanung und lenkung die Anteilsrechte auszuüben und die Unternehmungen und Betriebe zu verwalten.
 (2) Die Bundesregierung kann durch Verordnung Ausnahmen bestimmen.
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR12068236","since":"1946-09-17"} -->
-
-§ 3. Das Bundesministerium für Vermögenssicherung und Wirtschaftsplanung kann verstaatlichte Anteilsrechte, Unternehmungen und Betriebe mit Zustimmung des Hauptausschusses des Nationalrates veräußern, soferne es mit dem Staatsinteresse vereinbar ist. Bei Veräußerungen sind Gebietskörperschaften, sonstige öffentlich-rechtliche Körperschaften sowie Erwerbs- und Wirtschaftsgenossenschaften vorzugsweise zu berücksichtigen.
-
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12068238","since":"1946-09-17"} -->
 
