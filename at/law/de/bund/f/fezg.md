@@ -103,11 +103,11 @@ sofern das Haushalts-Nettoeinkommen gemäß § 2 Abs. 2 und § 2 Abs. 3 dieser P
 (8) In Verfahren gemäß Abs. 1 bis 4 sind das AVG und das VVG anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40013762","since":"2001-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40026716","since":"2002-01-01","amended_by":"BGBl. I Nr. 32/2002"} -->
 
 **Einlösen der Zuschussleistung**
 § 10. (1) Durch die Zuerkennung der Zuschussleistung erwirbt der Anspruchsberechtigte bei Vorlage des Bescheides ausschließlich das Recht auf eine monatliche Gutschrift in der Höhe der in der Verordnung gemäß § 6 festgelegten Zuschussleistung auf das ihm vom Konzessionär in Rechnung gestellte Fernsprechentgelt. Die Zuschussleistung ist nach dem im Vertrag gemäß § 11 zu regelnden Verfahren dem Konzessionär auszubezahlen. Eine Auszahlung an den Anspruchsberechtigten ist nicht zulässig.
-(2) Der Bundesminister für Verkehr, Innovation und Technologie hat der Gebühreninkasso Service GmbH (GIS Gebühren Info Service GmbH) für die von ihr ausgezahlten Zuschussleistungen einen Betrag von jährlich bis zu 750 Millionen Schilling zu erstatten.
+(2) Der Bundesminister für Verkehr, Innovation und Technologie hat der Gebühreninkasso Service GmbH (GIS Gebühren Info Service GmbH) für die von ihr ausgezahlten Zuschussleistungen einen Betrag von jährlich bis zu 54 504 625 Euro zu erstatten.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40013763","since":"2001-01-01"} -->
