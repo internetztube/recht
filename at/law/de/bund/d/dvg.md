@@ -163,11 +163,12 @@ Zu den §§ 77 bis 80 AVG
 § 18. Die Zuständigkeit zur Durchführung des Beamten-Überleitungsgesetzes, StGBl. Nr. 134/1945, und der ihm entsprechenden Vorschriften der Länder wird durch dieses Bundesgesetz nicht berührt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR12109537","since":"1994-08-24","amended_by":"BGBl. Nr. 665/1994"} -->
+<!-- {"label":"§ 19","id":"NOR12114001","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
 Inkrafttreten
 § 19. (1) § 15a samt Überschrift in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 tritt mit 1. Jänner 1994 in Kraft.
 (2) § 2 Abs. 6 und 6a und § 13 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 treten mit 1. Juli 1994 in Kraft.
+(3) § 2 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/1997 tritt mit 15. Februar 1997 in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12108288","since":"1994-01-06","amended_by":"BGBl. Nr. 16/1994"} -->
