@@ -1168,7 +1168,7 @@ Mit Rücksicht auf dieses Bundesgesetz dürfen bereits vor seinem In-Kraft-Trete
 (Anm.: Abs. 5 Vollziehungsklausel)
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40053030","since":"2004-06-25","amended_by":"BGBl. I Nr. 67/2004"} -->
+<!-- {"label":"Art. 6","id":"NOR40058250","since":"2004-11-19","amended_by":"BGBl. I Nr. 128/2004"} -->
 
 ARTIKEL VI
 In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen
@@ -1205,6 +1205,7 @@ In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen
 - 19. §§ 15, 16, 28 und 29 sowie die Tarifposten 1, 8, 12, 14 und 15 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2003 treten mit 1. Jänner 2005 in Kraft. In ihrer dadurch geänderten Fassung sind die genannten Bestimmungen auf alle Schriften und Amtshandlungen anzuwenden, hinsichtlich derer der Anspruch auf die Gebühr nach dem 31. Dezember 2004 begründet wird. § 31a GGG ist auf die mit dem Bundesgesetz BGBl. I Nr. 112/2003 zahlenmäßig geänderten Gerichtsgebührenbeträge mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung der geänderten Gebührenbeträge die für März 2001 verlautbarte Indexzahl des von der Bundesanstalt Statistik Österreich veröffentlichten Verbraucherpreisindex 2000 ist.
 - 20. §§ 2, 4, 6a und 16 sowie die Tarifposten 12 und 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2003 treten mit 1. Jänner 2004 in Kraft. § 31a GGG ist auf den mit dem Bundesgesetz BGBl. I Nr. 115/2003 geschaffenen Justizverwaltungsgebührenbetrag von 150 Euro (Tarifpost 14 Z 3a) mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung des geänderten Gebührenbetrags die für März 2001 verlautbarte Indexzahl des von der Bundesanstalt Statistik Österreich veröffentlichen Verbraucherpreisindex 2000 ist.
 - 21. Tarifpost 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2004 tritt mit 8. Oktober 2004 in Kraft.
+- 22. § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2004 tritt mit 1. Dezember 2004 in Kraft. §§ 19 und 23 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2004 treten mit 1. Jänner 2005 in Kraft. § 15 sowie die Anmerkungen zur Tarifpost 12 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2004 treten mit 2. Jänner 2005 in Kraft; die Anmerkung 2 zur Tarifpost 12 in ihrer dadurch geänderten Fassung ist auf Anträge nach § 98 EheG anzuwenden, die nach dem 1. Jänner 2005 überreicht oder protokolliert werden.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40023427","since":"2002-01-01","amended_by":"BGBl. I Nr. 131/2001"} -->
