@@ -140,11 +140,11 @@ Ausbildungsausweis und Beurteilung
 § 16. Den Rechtspraktikanten gebührt für die Dauer der Gerichtspraxis ein Ausbildungsbeitrag.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40019916","since":"2001-07-01","amended_by":"BGBl. I Nr. 87/2001"} -->
+<!-- {"label":"§ 17","id":"NOR40019917","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2001"} -->
 
-Höhe des Ausbildungsbeitrages
-§ 17. (1) Der Ausbildungsbeitrag beträgt für einen Kalendermonat 70 vH des monatlichen Gehalts eines Richteramtsanwärters einschließlich allfälliger Teuerungszulagen.
-(2) Für je drei Monate der Gerichtspraxis gebührt eine Sonderzahlung in Höhe von 50 vH des Ausbildungsbeitrages gemäß Abs. 1 und der Kinderzulage gemäß § 19.
+**Höhe des Ausbildungsbeitrages**
+§17. (1) Der Ausbildungsbeitrag beträgt für einen Kalendermonat 1 274,2 Euro.
+(2) Für je drei Monate der Gerichtspraxis gebührt eine Sonderzahlung in Höhe von 50vH des Ausbildungsbeitrages gemäß Abs.1 und der Kinderzulage gemäß §19.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40019918","since":"2001-07-01","amended_by":"BGBl. I Nr. 87/2001"} -->
