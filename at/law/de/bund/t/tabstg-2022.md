@@ -51,11 +51,11 @@ language_status: "official"
 (6) Als Zigaretten oder Rauchtabak gelten auch Erzeugnisse, die ganz oder teilweise aus anderen Stoffen als Tabak bestehen und die sonstigen Voraussetzungen des Abs. 2 oder 3 erfüllen. Erzeugnisse, die keinen Tabak enthalten, gelten nicht als Tabakwaren, wenn sie ausschließlich medizinischen Zwecken dienen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40047859","since":"2004-01-01","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 4","id":"NOR40060223","since":"2005-01-01","amended_by":"BGBl. I Nr. 156/2004"} -->
 
 **Steuersätze**
 § 4. (1) Die Tabaksteuer beträgt:
-- 1. für Zigaretten 42% des Kleinverkaufspreises (§ 5) und einen auf zwei Kommastellen aufgerundeten Betrag je 1 000 Stück in Höhe von 15% des Kleinverkaufspreises der Zigaretten der meistverkauften Preisklasse nach Abs. 3;
+- 1. für Zigaretten 43% des Kleinverkaufspreises (§ 5) und einen auf zwei Kommastellen aufgerundeten Betrag je 1000 Stück in Höhe von 15,7% des Kleinverkaufspreises der Zigaretten der meistverkauften Preisklasse nach Abs. 3.
 - 2. für Zigarren und Zigarillos 13% des Kleinverkaufspreises, mindestens aber 32,7 Euro je 1 000 Stück;
 - 3. für Feinschnitt 47% des Kleinverkaufspreises;
 - 4. für anderen Rauchtabak 34% des Kleinverkaufspreises.
