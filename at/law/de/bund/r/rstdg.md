@@ -504,6 +504,17 @@ Verhängung von Disziplinar- und Ordnungsstrafen.
 (2) Bei Bestimmung der Disziplinar- oder Ordnungsstrafe ist im einzelnen Fall auf die Schwere des Dienstvergehens oder der Ordnungswidrigkeit und die daraus entstandenen Nachteile sowie auf den Grad des Verschuldens und das gesamte bisherige Verhalten des Richters Bedacht zu nehmen.
 (3) Vom Ausspruch über die Verhängung einer Disziplinarstrafe kann abgesehen werden, wenn dies ohne Verletzung dienstlicher Interessen möglich ist und nach den Umständen des Falles und nach der Persönlichkeit des Richters angenommen werden kann, daß ein Schuldspruch allein genügen wird, den Richter von weiteren Verfehlungen abzuhalten. Wird der Richter eines vor Ablauf von drei Jahren ab Rechtskraft dieses Erkenntnisses begangenen weiteren Dienstvergehens für schuldig erkannt, so ist bei der Bemessung der Strafe der früher gefällte Schuldspruch zu berücksichtigen, sofern das Dienstvergehen auf der gleichen schädigenden Neigung beruht.
 
+## § 102
+<!-- {"label":"§ 102","id":"NOR12094663","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+
+**Verjährung.**
+§ 102. (1) Durch Verjährung wird die Verfolgung des Richters wegen Verletzung der Standes- oder Amtspflichten ausgeschlossen, wenn gegen ihn innerhalb der Verjährungsfristen ein Disziplinarverfahren nicht eingeleitet, über ihn eine Ordnungsstrafe nicht verhängt oder zu seinem Nachteil ein rechtskräftig beendetes Disziplinarverfahren nicht wieder aufgenommen worden ist.
+(2) Pflichtverletzungen, die zugleich auch als gerichtlich strafbare Handlungen, die nur vorsätzlich begangen werden können und mit mehr als einjähriger Freiheitsstrafe bedroht sind nach den Strafgesetzen zu verfolgen sind, verjähren nicht.
+(3) Die Verjährungsfrist beträgt bei Dienstvergehen fünf Jahre, bei Ordnungswidrigkeiten zwei Jahre.
+(4) Der Lauf der Verjährungsfrist beginnt im Zeitpunkt der Beendigung des pflichtwidrigen Verhaltens oder, wenn dieses bereits Gegenstand eines Disziplinarverfahrens gewesen ist, mit dessen rechtskräftiger Erledigung.
+(5) Der Lauf der Verjährungsfrist wird unterbrochen, wenn der Richter innerhalb der Verjährungsfrist eine neue, als Dienstvergehen oder Ordnungswidrigkeit zu ahndende Pflichtverletzung begangen hat. Sie beginnt im Zeitpunkt der Beendigung des neuen pflichtwidrigen Verhaltens von neuem zu laufen.
+(6) Der Lauf der Verjährungsfrist wird für die Dauer des strafgerichtlichen Verfahrens oder des Verwaltungsstrafverfahrens gehemmt, wenn die Pflichtverletzung des Richters Gegenstand eines solchen Verfahrens ist.
+
 ## § 103
 <!-- {"label":"§ 103","id":"NOR12094664","since":"1962-05-01"} -->
 
