@@ -228,6 +228,46 @@ Höchstgrenzen der Arbeitszeit
 (3) Den Arbeitnehmern gebührt wöchentlich eine ununterbrochene Wochenruhe von mindestens sechsunddreißig Stunden. Hievon kann in den Fällen der Schichtarbeit gemäß § 11 Abs. 3 nur insoweit abgewichen werden, als dies zur Ermöglichung des Schichtwechsels erforderlich ist.
 (4) Wenn es aus betrieblichen Gründen notwendig ist, können durch Verordnung für bestimmte Arten oder Gruppen von Betrieben oder im Einzelfall durch Bewilligung des Arbeitsinspektorates Ausnahmen von der Bestimmung des Abs. 3 zugelassen werden.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40034219","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+
+ABSCHNITT 3a
+Nachtarbeit
+Definitionen und Arbeitszeit
+§ 12a. (1) Als Nacht im Sinne dieses Bundesgesetzes gilt die Zeit zwischen 22.00 Uhr und 05.00 Uhr.
+(2) Nachtarbeitnehmer im Sinne dieses Bundesgesetzes sind Arbeitnehmer, die
+- 1. regelmäßig oder
+- 2. sofern der Kollektivvertrag nicht anderes vorsieht, in mindestens 48 Nächten im Kalenderjahr
+während der Nacht mindestens drei Stunden arbeiten.
+(3) Nachtschwerarbeiter im Sinne dieses Bundesgesetzes sind Nachtarbeitnehmer, die Nachtarbeit im Sinne des Abs. 1 unter den in Art. VII Abs. 2, einer Verordnung nach Art. VII Abs. 3 oder eines Kollektivvertrages gemäß Art. VII Abs. 6 NSchG genannten Bedingungen leisten.
+(4) Beträgt in den Fällen der Arbeitsbereitschaft gemäß § 5 die durchschnittliche tägliche Normalarbeitszeit der Nachtarbeitnehmer innerhalb eines Durchrechnungszeitraumes von 26 Wochen mehr als acht Stunden, so gebühren zusätzliche Ruhezeiten. Von der Summe aller Überschreitungen abzüglich der Summe aller Unterschreitungen der täglichen Normalarbeitszeit von acht Stunden im Durchrechnungszeitraum sind insgesamt zwei Drittel als zusätzliche Ruhezeiten zu gewähren.
+(5) Soweit nach diesem Bundesgesetz eine Tagesarbeitszeit von mehr als acht Stunden zulässig ist, darf für Nachtschwerarbeiter die durchschnittliche Arbeitszeit an Nachtarbeitstagen innerhalb eines Durchrechnungszeitraumes von 26 Wochen einschließlich der Überstunden acht Stunden nur dann überschreiten, wenn dies durch Normen der kollektiven Rechtsgestaltung zugelassen wird. In diesen Fällen gebühren zusätzliche Ruhezeiten im Gesamtausmaß der Summe aller Überschreitungen abzüglich der Summe aller Unterschreitungen der Tagesarbeitszeit von acht Stunden an Nachtarbeitstagen im Durchrechnungszeitraum.
+(6) Soweit die zusätzlichen Ruhezeiten nach Abs. 4 und 5 nicht bereits während des Durchrechnungszeitraumes gewährt werden, sind die zusätzlichen Ruhezeiten bis zum Ablauf von vier Kalenderwochen nach Ende des Durchrechnungszeitraumes, bei Schichtarbeit bis zum Ende des nächstfolgenden Schichtturnusses, zu gewähren. Jede zusätzliche Ruhezeit hat mindestens zwölf Stunden zu betragen und kann in Zusammenhang mit einer täglichen Ruhezeit nach § 12 oder einer wöchentlichen Ruhezeit nach dem Arbeitsruhegesetz, BGBl. Nr. 144/1983, gewährt werden.
+(7) § 5 Abs. 3 ist auf Nachtarbeitnehmer nicht anzuwenden.
+
+## § 12b
+<!-- {"label":"§ 12b","id":"NOR40034220","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+
+**Untersuchungen**
+§ 12b. (1) Der Nachtarbeitnehmer hat Anspruch auf unentgeltliche Untersuchungen des Gesundheitszustandes gemäß § 51 ArbeitnehmerInnenschutzgesetz (ASchG), BGBl. Nr. 450/1994, und zwar vor Aufnahme der Tätigkeit und danach in Abständen von zwei Jahren, nach Vollendung des 50. Lebensjahres oder nach zehn Jahren als Nachtarbeitnehmer in jährlichen Abständen.
+(2) Abweichend von § 12a Abs. 1 und 2 gelten für den Anspruch auf Untersuchungen die folgenden Definitionen:
+- 1. als Nacht gilt die Zeit zwischen 22.00 Uhr und 06.00 Uhr;
+- 2. Nachtarbeitnehmer sind Arbeitnehmer, die regelmäßig oder in mindestens 30 Nächten im Kalenderjahr während der Nacht mindestens drei Stunden arbeiten.
+
+## § 12c
+<!-- {"label":"§ 12c","id":"NOR40034221","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+
+**Versetzung**
+§ 12c. Der Nachtarbeitnehmer hat auf Verlangen Anspruch gegenüber dem Arbeitgeber auf Versetzung auf einen geeigneten Tagesarbeitsplatz entsprechend den betrieblichen Möglichkeiten, wenn
+- 1. die weitere Verrichtung von Nachtarbeit die Gesundheit nachweislich gefährdet, oder
+- 2. die Bedachtnahme auf unbedingt notwendige Betreuungspflichten gegenüber Kindern bis zu zwölf Jahren dies erfordert, für die Dauer dieser Betreuungspflichten.
+
+## § 12d
+<!-- {"label":"§ 12d","id":"NOR40034222","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
+
+**Recht auf Information**
+§ 12d. Der Arbeitgeber hat sicherzustellen, dass Nachtarbeitnehmer über wichtige Betriebsgeschehnisse, die die Interessen der Nachtarbeitnehmer berühren, informiert werden.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12095928","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
 
@@ -237,11 +277,12 @@ Höchstgrenzen der Arbeitszeit
 (2) Wiederholt eine Bestimmung dieses Abschnittes Bestimmungen der Verordnung (EWG) Nr. 3820/85 des Rates über die Harmonisierung bestimmter Sozialvorschriften im Straßenverkehr, ABl. EG Nr. L 370 vom 31. Dezember 1985, S. 1, oder ist eine Angleichung durch Kollektivvertrag erfolgt, ist die jeweilige Bestimmung im Geltungsbereich der Verordnung (EWG) Nr. 3820/85 nicht anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR12113702","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 14","id":"NOR40034223","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
 
 Arbeitszeit
 § 14. (1) Die Arbeitszeit für Lenker umfaßt die Lenkzeiten, die Zeiten für sonstige Arbeitsleistungen und die Zeiten der Arbeitsbereitschaft ohne die Ruhepausen. Bei Teilung der täglichen Ruhezeit beginnt eine neue Tagesarbeitszeit nach Ablauf des mindestens achtstündigen Teiles der Ruhezeit, bei Unterbrechung der täglichen Ruhezeit bei kombinierter Beförderung nach Ablauf der gesamten Ruhezeit.
 (2) Der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam ist, die Betriebsvereinbarung, kann zusätzlich zu den nach § 7 Abs. 1 zulässigen Überstunden weitere Überstunden zulassen, wenn die wöchentliche Arbeitszeit innerhalb eines Durchrechnungszeitraumes von bis zu 52 Wochen 55 Stunden nicht überschreitet und in den einzelnen Wochen des Durchrechnungszeitraumes 56 Stunden nur insoweit überschreitet, als in die Arbeitszeit Arbeitsbereitschaft zumindest in dem Ausmaß der Überschreitung fällt. Diese Arbeitszeitverlängerung ist für Lenker unzulässig, bei denen auf Grund der arbeitsvertraglichen Pflichten nicht das Lenken eines Kraftfahrzeuges im Vordergrund steht.
+(3) § 12a Abs. 4 bis 6 ist nicht anzuwenden.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR12113703","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
@@ -359,10 +400,9 @@ Sonderbestimmungen für Arbeitnehmer in Betrieben des
 § 19. Für Arbeitnehmer gemäß § 1 Abs. 2 Z 5 lit. b darf die Arbeitsverpflichtung jenes Ausmaß nicht übersteigen, das von einer vollwertigen Arbeitskraft unter Einhaltung der wöchentlichen Arbeitszeit gemäß § 9 Abs. 1 bewältigt werden kann.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR12117222","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
+<!-- {"label":"§ 19a","id":"NOR40034224","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
 
-Sonderbestimmungen für bestimmte Arbeitnehmer in öffentlichen
-Apotheken
+**Sonderbestimmungen für bestimmte Arbeitnehmer in öffentlichen Apotheken**
 § 19a. (1) Für Arbeitnehmer, die als Apothekenleiter oder als andere vertretungsberechtigte Apotheker in öffentlichen Apotheken beschäftigt sind, gelten die Bestimmungen dieses Bundesgesetzes mit den folgenden Abweichungen.
 (2) Für Arbeitnehmer, in deren Arbeitszeit wegen des Bereitschaftsdienstes der Apotheken gemäß § 8 Abs. 2 des Apothekengesetzes, RGBl. Nr. 5/1907, regelmäßig und in erheblichem Umfang Arbeitsbereitschaft fällt, kann der Kollektivvertrag zulassen:
 - 1. verlängerte Dienste von bis zu 32 Stunden; der Kollektivvertrag kann eine weitere Verlängerung von bis zu zwei Stunden für Arbeitnehmer zulassen, die an beiden Tagen des verlängerten Dienstes einen Bereitschaftsdienst während der Mittagssperre leisten,
@@ -371,11 +411,11 @@ Apotheken
 - 4. in einzelnen Wochen des Durchrechnungszeitraumes eine Wochenarbeitszeit von bis zu 72 Stunden, wobei eine Wochenarbeitszeit von mehr als 60 Stunden höchstens in vier aufeinanderfolgenden Wochen zulässig ist.
 (3) Bei Arbeitszeiten gemäß Abs. 2 kann der Kollektivvertrag Abweichungen von § 6 Abs. 1 zulassen.
 (4) Verlängerte Dienste von bis zu 24 Stunden sind durch zwei, von bis zu 32 Stunden durch drei und von mehr als 32 Stunden durch vier Ruhepausen von jeweils mindestens 30 Minuten zu unterbrechen. Ist die Gewährung einer Ruhepause aus organisatorischen Gründen nicht möglich, ist innerhalb der nächsten zehn Kalendertage eine Ruhezeit entsprechend zu verlängern.
-(5) Bei verlängerten Diensten von mehr als 13 Stunden ist innerhalb der nächsten 13 Kalenderwochen eine Ruhezeit um jenes Ausmaß, um das der verlängerte Dienst 13 Stunden überstiegen hat, mindestens jedoch jeweils um elf Stunden zu verlängern.
+(5) Bei verlängerten Diensten von mehr als 13 Stunden ist innerhalb der nächsten 13 Kalenderwochen eine Ruhezeit um jenes Ausmaß, um das der verlängerte Dienst 13 Stunden überstiegen hat, mindestens jedoch jeweils um elf Stunden zu verlängern. § 12a Abs. 4 bis 6 ist nicht anzuwenden.
 (6) Für Arbeitnehmer, in deren Arbeitszeit nicht in erheblichem Umfang Arbeitsbereitschaft fällt, kann der Kollektivvertrag unbeschadet der nach § 7 Abs. 1 zulässigen Überstunden bis zu zehn weitere Überstunden zulassen.
 (7) Für Arbeitnehmer in Apotheken, die ununterbrochene Bereitschaftsdienste in Ruferreichbarkeit gemäß § 8 Abs. 3 des Apothekengesetzes versehen, darf Ruferreichbarkeit an 15 Tagen pro Monat vereinbart werden. Der Kollektivvertrag kann zulassen, daß Ruferreichbarkeit innerhalb eines Zeitraumes von 13 Kalenderwochen an 45 Tagen, jedoch höchstens an 30 aufeinanderfolgenden Tagen vereinbart werden kann.
 (8) Leistet ein Arbeitnehmer während eines Bereitschaftsdienstes gemäß Abs. 7 Arbeiten, kann
-- 1. die Tagesarbeitszeit bis auf zwölf Stunden ausgedehnt werden. Innerhalb von zwei Wochen muß ein entsprechender Ausgleich erfolgen;
+- 1. die Tagesarbeitszeit bis auf zwölf Stunden ausgedehnt werden. Abweichend von § 12a Abs. 4 bis 6 muss innerhalb von zwei Wochen ein entsprechender Ausgleich erfolgen;
 - 2. die tägliche Ruhezeit unterbrochen werden. Beträgt ein Ruhezeitteil mindestens acht Stunden, so ist innerhalb von zwei Wochen eine andere Ruhezeit um vier Stunden, in allen übrigen Fällen um sechs Stunden zu verlängern.
 (9) Für Arbeitnehmer, die als Vertreter für alleinarbeitende Apothekenleiter beschäftigt werden, sind ununterbrochene Bereitschaftsdienste in Ruferreichbarkeit höchstens in vier aufeinanderfolgenden Wochen zulässig. Nach einer solchen Bereitschaftsperiode ist ein arbeitsfreier Ausgleichszeitraum von zwei Tagen pro Woche der Vertretung zu gewähren. Das Dienstverhältnis endet frühestens nach Ende des Ausgleichszeitraumes. Der Abs. 8 Z 1 zweiter Satz und Z 2 zweiter Satz sind nicht anzuwenden.
 
@@ -454,12 +494,12 @@ Abbau von Zeitguthaben
 § 19g. Die dem Arbeitnehmer auf Grund dieses Abschnittes zustehenden Rechte können durch Arbeitsvertrag weder aufgehoben noch beschränkt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12117223","since":"2000-01-01","amended_by":"BGBl. I Nr. 88/1999"} -->
+<!-- {"label":"§ 20","id":"NOR40034226","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
 
 Abschnitt 7
 Ausnahmen
 Außergewöhnliche Fälle
-§ 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 14 bis 15b, 15e, 16, 18, 19d Abs. 3 Z 1 und 2, 20a und 20b Abs. 3 bis 5 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
+§ 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 12a Abs. 4 bis 6, 14 bis 15b, 15e, 16, 18, 19d Abs. 3 Z 1 und 2, 20a und 20b Abs. 3 bis 5 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
 - a) zur Abwendung einer unmittelbaren Gefahr für die Sicherheit des Lebens oder für die Gesundheit von Menschen oder bei Notstand sofort vorgenommen werden müssen, oder
 - b) zur Behebung einer Betriebsstörung oder zur Verhütung des Verderbens von Gütern oder eines sonstigen unverhältnismäßigen wirtschaftlichen Sachschadens erforderlich sind, wenn unvorhergesehene und nicht zu verhindernde Gründe vorliegen und andere zumutbare Maßnahmen zur Erreichung dieses Zweckes nicht getroffen werden können.
 (2) Der Arbeitgeber hat die Vornahme von Arbeiten auf Grund des Abs. 1 ehestens, längstens jedoch binnen vier Tagen nach Beginn der Arbeiten dem Arbeitsinspektorat schriftlich anzuzeigen. Die Anzeige hat die Gründe der Arbeitszeitverlängerung sowie die Anzahl der zur Mehrarbeit herangezogenen Arbeitnehmer zu enthalten. Die Aufgabe der Mitteilung bei der Post gilt als Erstattung der Anzeige.
@@ -500,29 +540,29 @@ Außergewöhnliche Fälle
 (5) Bei Einführung einer Wochenarbeitszeit von zweiundvierzig Stunden tritt an Stelle des im Abs. 2 genannten Zuschlages von 7,5 vH ein solcher von 5 vH. Eine Arbeitsstunde ist daher dann mit 63 Minuten in Anschlag zu bringen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12113173","since":"1997-01-01","amended_by":"BGBl. I Nr. 8/1997"} -->
+<!-- {"label":"§ 23","id":"NOR40034228","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
 
 Ausnahmen im öffentlichen Interesse
-§ 23. Wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert, können durch Verordnung für einzelne Arten oder Gruppen von Betrieben Ausnahmen von den Bestimmungen der §§ 3, 4, 9, 11, 12, 14 bis 16, und 18 zugelassen oder abweichende Regelungen hinsichtlich der Dauer der Ruhepausen getroffen werden.
+§ 23. Wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert, können durch Verordnung für einzelne Arten oder Gruppen von Betrieben Ausnahmen von den Bestimmungen der §§ 3, 4, 9, 11, 12, 12a Abs. 4 bis 6, 14 bis 16, und 18 zugelassen oder abweichende Regelungen hinsichtlich der Dauer der Ruhepausen getroffen werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12095943","since":"1995-01-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 24","id":"NOR40034230","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
 
 **ABSCHNITT 8**
 **Gemeinsame Vorschriften**
 **Auflagepflicht**
-§ 24. Jeder Arbeitgeber hat in der Betriebsstätte an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle einen Abdruck aufzulegen
-- 1. dieses Bundesgesetzes und,
-  - 2. a) der auf Grund dieses Bundesgesetzes erlassenen Verordnungen oder Regierungsübereinkommen,
-  - b) der Verordnung (EWG) Nr. 3820/85 und
-  - c) der Verordnung (EWG) Nr. 3821/85,
-soweit diese für die Betriebsstätte in Betracht kommen.
+§ 24. Jeder Arbeitgeber hat in der Betriebsstätte an geeigneter, für die Arbeitnehmer leicht zugänglicher Stelle einen Abdruck
+- 1. dieses Bundesgesetzes,
+- 2. der auf Grund dieses Bundesgesetzes erlassenen Verordnungen oder Regierungsübereinkommen,
+- 3. der Verordnung (EWG) Nr. 3820/85 und
+- 4. der Verordnung (EWG) Nr. 3821/85
+aufzulegen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen, soweit diese Vorschriften für die Betriebsstätte in Betracht kommen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12095944","since":"1994-07-01","amended_by":"BGBl. Nr. 446/1994"} -->
+<!-- {"label":"§ 25","id":"NOR40034231","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
 
-Aushangpflicht
-§ 25. (1) Der Arbeitgeber hat an geeigneter, für den Arbeitnehmer leicht zugänglicher Stelle in der Betriebsstätte einen Aushang über den Beginn und das Ende der Normalarbeitszeit sowie Zahl und Dauer der Ruhepausen sowie der wöchentlichen Ruhezeit gut sichtbar anzubringen.
+**Aushangpflicht**
+§ 25. (1) Der Arbeitgeber hat an geeigneter, für den Arbeitnehmer leicht zugänglicher Stelle in der Betriebsstätte einen Aushang über den Beginn und das Ende der Normalarbeitszeit sowie Zahl und Dauer der Ruhepausen sowie der wöchentlichen Ruhezeit gut sichtbar anzubringen oder den Arbeitnehmern mittels eines sonstigen Datenträgers samt Ablesevorrichtung, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel zugänglich zu machen.
 (2) Bei gleitender Arbeitszeit hat der Aushang abweichend von Abs. 1 den Gleitzeitrahmen, allfällige Übertragungsmöglichkeiten sowie Dauer und Lage der wöchentlichen Ruhezeit zu enthalten.
 (3) Ist die Lage der Ruhepausen generell festgesetzt, ist diese in den Aushang aufzunehmen.
 
@@ -555,17 +595,19 @@ Aufzeichnungs- und Auskunftspflicht
 (4) Meldungen nach §§7 Abs.4, 11 Abs.8, 17 Abs.4 und §20 Abs.2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40022275","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 28","id":"NOR40034236","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
 
 § 28. (1) Arbeitgeber und deren Bevollmächtigte, die
-- 1. Arbeitnehmer über die Höchstgrenzen der täglichen oder wöchentlichen Arbeitszeit gemäß § 2 Abs. 2, § 7, § 8 Abs. 1, 2 oder 4, § 9, § 18 Abs. 2 oder 3, § 19a Abs. 2 oder 6 oder § 20a Abs. 2 Z 1 hinaus einsetzen;
+- 1. Arbeitnehmer über die Höchstgrenzen der täglichen oder wöchentlichen Arbeitszeit gemäß § 2 Abs. 2, § 7, § 8 Abs. 1, 2 oder 4, § 9, § 12a Abs. 5, § 18 Abs. 2 oder 3, § 19a Abs. 2 oder 6 oder § 20a Abs. 2 Z 1 hinaus einsetzen;
 - 2. Ruhepausen oder Kurzpausen gemäß § 11 Abs. 1, 3, 4 oder 5 oder § 19a Abs. 4 nicht gewähren;
 - 3. die tägliche Ruhezeit gemäß § 12 Abs. 1 bis 2b, § 19a Abs. 8, § 20a Abs. 2 Z 2 oder § 20b Abs. 4 oder Ruhezeitverlängerungen gemäß § 19a Abs. 4, 5 oder 8 oder § 20a Abs. 2 Z 1 nicht gewähren;
-- 4. die Meldepflichten an das Arbeitsinspektorat gemäß § 7 Abs. 4, § 11 Abs. 8 oder 10 oder § 20 Abs. 2, die Auflagepflichten gemäß § 24, die Aushangpflicht gemäß § 25, die Aufzeichnungspflichten gemäß § 26 Abs. 1 bis 5 oder die Auskunfts- und Einsichtspflichten gemäß § 26 Abs. 6 verletzen;
+- 3a. zusätzliche Ruhezeiten nach § 12a Abs. 4 bis 6 nicht gewähren;
+- 4. die Meldepflichten an das Arbeitsinspektorat gemäß § 7 Abs. 4, § 11 Abs. 8 oder 10 oder § 20 Abs. 2, die Aufzeichnungspflichten gemäß § 26 Abs. 1 bis 5 oder die Auskunfts- und Einsichtspflichten gemäß § 26 Abs. 6 verletzen;
 - 5. Verordnungen gemäß § 12 Abs. 4, § 21 oder § 23 übertreten;
 - 6. Bescheide gemäß § 4 Abs. 1, § 5 Abs. 3, § 11 Abs. 1, 5 und 6 oder § 12 Abs. 4 nicht einhalten;
-- 7. Arbeitnehmer entgegen § 19a Abs. 7 zur Ruferreichbarkeit oder § 20a Abs. 1 zur Rufbereitschaft heranziehen oder
-- 8. Arbeitnehmer entgegen § 19a Abs. 9 beschäftigen,
+- 7. Arbeitnehmer entgegen § 19a Abs. 7 zur Ruferreichbarkeit oder § 20a Abs. 1 zur Rufbereitschaft heranziehen;
+- 8. Arbeitnehmer entgegen § 19a Abs. 9 beschäftigen oder
+- 9. die Verpflichtungen betreffend besondere Untersuchungen gemäß § 12b Abs. 1 verletzen,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 20 Euro bis 436 Euro zu bestrafen.
 (1a) Arbeitgeber und deren Bevollmächtigte, die
 - 1. die tägliche Ruhezeit gemäß § 15a oder § 15b Abs. 2 und 3 nicht gewähren;
@@ -650,7 +692,7 @@ S. 415/1944.
 § 32b. Kollektivverträge, die sich auf die Regelungen einzelner Arbeitsbedingungen beschränken und deren Wirkungsbereich sich fachlich auf die überwiegende Anzahl der Wirtschaftszweige und räumlich auf das ganze Bundesgebiet erstreckt, gelten nicht als Kollektivverträge im Sinne des § 14 Abs. 2, § 14a Abs. 1 und 2, § 15 Abs. 4 sowie § 16 Abs. 3 und 4.
 
 ## § 32c
-<!-- {"label":"§ 32c","id":"NOR12113722","since":"1997-05-01","amended_by":"BGBl. I Nr. 46/1997"} -->
+<!-- {"label":"§ 32c","id":"NOR40034238","since":"2002-08-01","amended_by":"BGBl. I Nr. 122/2002"} -->
 
 Übergangsbestimmungen
 § 32c. (1) Auf Lenker von Kraftfahrzeugen, die auf Grund der Ausnahmebestimmung des Art. II Abs. 1 der 15. Kraftfahrgesetz-Novelle, BGBl. Nr. 456/1993, noch nicht mit einem Kontrollgerät im Sinne der Verordnung (EWG) Nr. 3821/85 ausgerüstet sind, ist § 28 Abs. 1b Z 2 bis zum 31. Dezember 1994 nicht anzuwenden.
@@ -658,6 +700,7 @@ S. 415/1944.
 - 1. Rechtskräftige Bescheide gemäß §§ 5 Abs. 2, 7 Abs. 5, 11 Abs. 5, 12 Abs. 2, 14 Abs. 4 und 16 Abs. 5 in der Fassung vor den Änderungen durch das Bundesgesetz BGBl. I Nr. 46/1997 bleiben unberührt.
 - 2. Anhängige Verwaltungsverfahren gemäß § 7 Abs. 5 sind nach der neuen Rechtslage weiterzuführen. Anhängige Verwaltungsverfahren gemäß §§ 5 Abs. 2, 8 Abs. 4, 11 Abs. 5, 12 Abs. 2, 14 Abs. 4 und 16 Abs. 5 sind einzustellen.
 - 3. Die durch Bescheid des Bundesministers für Arbeit, Gesundheit und Soziales gemäß § 17 Abs. 4 in der Fassung vor den Änderungen durch das Bundesgesetz BGBl. I Nr. 46/1997 zugelassenen Nachweise gelten als geeigneter Nachweis im Sinne des § 17 Abs. 4. Eine Übermittlung an das Arbeitsinspektorat gemäß § 17 Abs. 4 vierter Satz kann entfallen.
+(3) Die Normen der kollektiven Rechtsgestaltung im Sinne des § 12a Abs. 5 sind längstens bis zum Ablauf des 31. Dezember 2002 zu erlassen oder anzupassen.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40026156","since":"2001-12-29","amended_by":"BGBl. I Nr. 162/2001"} -->
