@@ -297,7 +297,7 @@ gilt nicht als Kreditinstitut gemäß § 1 Abs. 1 und unterliegt nicht den Besti
 (7) Die FMA ist berechtigt, im Einzelfall durch Kundmachung im ,Amtsblatt zur Wiener Zeitung` oder in einem anderen bundesweit verbreiteten Bekanntmachungsblatt die Öffentlichkeit zu informieren, dass ein namentlich genanntes Unternehmen zur Vornahme bestimmter Bankgeschäfte nicht berechtigt ist. Die FMA hat auf individuelle Anfrage in angemessener Frist Auskünfte über den Konzessionsumfang von Kreditinstituten zu erteilen. Die FMA hat bis zum 1. Jänner 2004 eine Datenbank aufzubauen, die Informationen über den aktuellen Umfang der bestehenden Konzessionen der Kreditinstitute enthält, und hat über Internet eine Abfrage dieser Daten zu ermöglichen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40041811","since":"2003-06-12","amended_by":"BGBl. I Nr. 33/2003"} -->
+<!-- {"label":"§ 5","id":"NOR40041812","since":"2003-06-14","amended_by":"BGBl. I Nr. 35/2003"} -->
 
 § 5. (1) Die Konzession ist zu erteilen, wenn:
 - 1. Das Unternehmen als Kreditinstitut in der Rechtsform einer Kapitalgesellschaft, einer Genossenschaft oder einer Sparkasse geführt werden soll;
@@ -307,8 +307,8 @@ gilt nicht als Kreditinstitut gemäß § 1 Abs. 1 und unterliegt nicht den Besti
 - 4a. Rechts- und Verwaltungsvorschriften eines Drittlandes, denen eine mit dem Kreditinstitut in enger Verbindung stehende natürliche oder juristische Person unterliegt, oder Schwierigkeiten bei der Anwendung dieser Vorschriften die FMA nicht an der Erfüllung ihrer Überwachungspflicht hindern;
 - 5. das Anfangskapital oder die Anfangsdotation mindestens 5 Millionen Euro beträgt und den Geschäftsleitern unbeschränkt und ohne Belastung im Inland zur freien Verfügung steht;
 - 6. bei keinem der Geschäftsleiter ein Ausschließungsgrund im Sinne des § 13 Abs. 1 bis 3, 5 und 6 GewO 1994, BGBl. Nr. 194/1994, in der jeweils geltenden Fassung vorliegt und über das Vermögen keines der Geschäftsleiter beziehungsweise keines anderes Rechtsträgers als einer natürlichen Person, auf deren Geschäfte einem Geschäftsleiter maßgebender Einfluss zusteht oder zugestanden ist, der Konkurs eröffnet wurde, es sei denn, im Rahmen des Konkursverfahrens ist es zum Abschluss eines Zwangsausgleiches gekommen, der erfüllt wurde; dies gilt auch, wenn ein damit vergleichbarer Tatbestand im Ausland verwirklicht wurde.
-- 7. gegen keinen Geschäftsleiter wegen einer vorsätzlich begangenen, mit mehr als einjähriger Freiheitsstrafe bedrohten Handlung Anklage erhoben ist, ab Rechtskraft der Anklage oder Einbringung des Strafantrags bis zur Rechtskraft der Entscheidung, die das Strafverfahren beendet;
-- 8. die Geschäftsleiter auf Grund ihrer Vorbildung fachlich geeignet sind und die für den Betrieb des Kreditinstitutes erforderlichen Eigenschaften und Erfahrungen haben, über geordnete wirtschaftliche Verhältnisse verfügen und keine Tatsachen vorliegen, aus denen sich Zweifel an der persönlichen Zuverlässigkeit der Geschäftsleiter ergeben; liegen derartige Tatsachen vor, dann darf die Konzession nur erteilt werden, wenn die Unbegründetheit der Zweifel bescheinigt wurde; Die fachliche Eignung eines Geschäftsleiters setzt voraus, daß dieser in ausreichendem Maße theoretische und praktische Kenntnisse in den beantragten Geschäften gemäß § 1 Abs. 1 sowie Leitungserfahrung hat; die fachliche Eignung für die Leitung eines Kreditinstitutes ist anzunehmen, wenn eine zumindest dreijährige leitende Tätigkeit bei einem Unternehmen vergleichbarer Größe und Geschäftsart nachgewiesen wird;
+- 7. die Geschäftsleiter über geordnete wirtschaftliche Verhältnisse verfügen und keine Tatsachen vorliegen, aus denen sich Zweifel an ihrer persönlichen für den Betrieb der Geschäfte gemäß § 1 Abs. 1 erforderlichen Zuverlässigkeit ergeben; liegen derartige Tatsachen vor, dann darf die Konzession nur erteilt werden, wenn die Unbegründetheit der Zweifel bescheinigt wurde;
+- 8. die Geschäftsleiter auf Grund ihrer Vorbildung fachlich geeignet sind und für den Betrieb des Kreditinstitutes erforderlichen Erfahrungen haben. Die fachliche Eignung eines Geschäftsleiters setzt voraus, dass dieser in ausreichendem Maße theoretische und praktische Kenntnisse in den beantragten Geschäften gemäß § 1 Abs. 1 sowie Leitungserfahrung hat; die fachliche Eignung für die Leitung eines Kreditinstitutes ist anzunehmen, wenn eine zumindest dreijährige leitende Tätigkeit bei einem Unternehmen vergleichbarer Größe und Geschäftsart nachgewiesen wird;
 - 9. gegen einen Geschäftsleiter, der nicht österreichischer Staatsbürger ist, in dem Staat, dessen Staatsbürgerschaft er hat, keine Ausschließungsgründe als Geschäftsleiter eines Kreditinstitutes im Sinne der Z 6, 7, 8 oder 13 vorliegen; dies ist durch die Bankenaufsicht des Heimatlandes zu bestätigen; kann jedoch eine solche Bestätigung nicht erlangt werden, so hat der betreffende Geschäftsleiter dies glaubhaft zu machen, das Fehlen der genannten Ausschließungsgründe zu bescheinigen und eine Erklärung abzugeben, ob die genannten Ausschließungsgründe vorliegen;
 - 10. mindestens ein Geschäftsleiter den Mittelpunkt seiner Lebensinteressen in Österreich hat;
 - 11. mindestens ein Geschäftsleiter die deutsche Sprache beherrscht;
@@ -374,14 +374,14 @@ für einen Zeitraum von längstens drei Monaten ab dem Beschluß der Europäisch
 (6) Zulassungen, die die zuständige Behörde eines Mitgliedstaates entgegen einem Beschluß der Europäischen Kommission oder des Rates der Europäischen Union im Sinne der Abs. 2 und 3 erteilt hat, berechtigen nicht zur Ausübung der Dienstleistungs- und Niederlassungsfreiheit gemäß den §§ 9, 11 und 13.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40028726","since":"2002-04-02","amended_by":"BGBl. I Nr. 45/2002"} -->
+<!-- {"label":"§ 9","id":"NOR40041817","since":"2003-06-14","amended_by":"BGBl. I Nr. 35/2003"} -->
 
 **III. Niederlassungs- und Dienstleistungsfreiheit**
 **Kreditinstitute aus Mitgliedstaaten in Österreich**
 § 9. (1) Die in Z 1 bis 14 des Anhangs I der Richtlinie 2000/12/EG angeführten Tätigkeiten dürfen nach Maßgabe der Abs. 2 bis 8 von einem in einem Mitgliedstaat zugelassenen Kreditinstitut im Sinne von Art. 1 Nummer 1 Unterabsatz 1 der Richtlinie 2000/12/EG, das seinen Sitz in dem betreffenden Mitgliedstaat hat, in Österreich über eine Zweigstelle oder im Wege des freien Dienstleistungsverkehrs erbracht werden, soweit seine Zulassung es dazu berechtigt. Für E-Geld-Institute im Sinne des Art. 1 Nummer 1 Unterabsatz 1 lit. b der Richtlinie 2000/12/EG, die gemäß Art. 8 der Richtlinie 2000/46/EG freigestellt sind, gilt der erste Satz nicht. Für E-Geld-Institute, die keine Kreditinstitute im Sinne von Art. 1 Nummer 1 Unterabsatz 1 lit. a der Richtlinie 2000/12/EG sind, gilt der erste Satz mit der Maßgabe, dass ein Tätigwerden in Österreich nicht die in § 1 Abs. 2 E-Geldgesetz beschriebenen Tätigkeiten erfasst.
 (2) Die Errichtung einer Zweigstelle in Österreich ist zulässig, wenn die zuständige Behörde des Herkunftmitgliedstaates der FMA alle Angaben über das Kreditinstitut gemäß § 10 Abs. 2 Z 2 bis 4 und Abs. 4 übermittelt hat.
 (3) Nach Übermittlung der Angaben gemäß Abs. 2 kann die FMA binnen zwei Monaten dem Kreditinstitut gemäß Abs. 1 mitteilen:
-- 1. Diejenigen Meldungen gemäß § 74, die er auf Grund des Interesses an einem funktionsfähigen Bankwesen in Österreich über die in Österreich getätigten Geschäfte benötigt;
+- 1. Diejenigen Meldungen gemäß § 74, die sie auf Grund des Interesses an einem funktionsfähigen Bankwesen in Österreich über die in Österreich getätigten Geschäfte benötigt;
 - 2. die Vorschriften, die das Kreditinstitut gemäß Abs. 7 einzuhalten hat.
 (4) Nach der Mitteilung gemäß Abs. 3, spätestens aber nach Ablauf einer zweimonatigen Frist, darf das Kreditinstitut gemäß Abs. 1 die Zweigstelle errichten und den Geschäftsbetrieb aufnehmen.
 (5) Das Kreditinstitut gemäß Abs. 1 hat der FMA jede Änderung der Angaben nach § 10 Abs. 2 Z 2 bis 4 und Abs. 4 Z 2 mindestens einen Monat vor der Durchführung dieser Änderung schriftlich anzuzeigen. Die FMA kann sich hierzu gemäß Abs. 3 Z 1 oder 2 äußern.
@@ -1062,7 +1062,7 @@ Die aufgelaufenen Zinsen sind dem Marktpreis der verliehenen oder der aufgenomme
 ist nach den Bestimmungen des § 22 zu ermitteln.
 
 ## § 22p
-<!-- {"label":"§ 22p","id":"NOR40008230","since":"2000-07-23","amended_by":"BGBl. I Nr. 33/2000"} -->
+<!-- {"label":"§ 22p","id":"NOR40041818","since":"2003-06-14","amended_by":"BGBl. I Nr. 35/2003"} -->
 
 **Warenpositionsrisiko**
 § 22p. (1) Für die Ermittlung des Warenpositionsrisikos ist gemäß den folgenden Z 1 bis 7 vorzugehen:
@@ -1078,7 +1078,7 @@ ist nach den Bestimmungen des § 22 zu ermitteln.
 (2) Warenterminkontrakte und Terminpositionen bezüglich des Kaufs oder Verkaufs bestimmter Waren sind als fiktive, in einer Standardmaßeinheit ausgedrückte Beträge in das Risikomesssystem aufzunehmen und gemäß ihrem Fälligkeitstermin in das entsprechende Laufzeitband einzustellen.
 (3) Warenswaps, bei denen eine Seite der Transaktion ein fester Preis und die andere der jeweilige Marktpreis ist, sind beim Laufzeitband-Verfahren als eine Reihe von dem Nominalwert des Geschäfts entsprechenden Positionen zu behandeln, wobei eine Position jeweils einer Zahlung aus dem Swap entspricht und in das entsprechende Laufzeitband der Tabelle in Abs. 8 eingestellt wird. Dabei handelt es sich um Kaufpositionen, wenn das Institut einen festen Preis zahlt und einen variablen Preis erhält, und um Verkaufspositionen, wenn das Institut einen festen Preis erhält und einen variablen Preis zahlt. Warenswaps, bei denen die beiden Seiten der Transaktion verschiedene Waren betreffen, sind für beide Waren getrennt in den jeweiligen Laufzeitbandfächer einzustellen.
 (4) Optionen auf Waren oder auf warenunterlegte Derivate sind wie Positionen zu behandeln, deren Wert dem mit dem Delta-Faktor multiplizierten Basiswert entspricht. Die letztgenannten Positionen können gegen entgegengesetzte Positionen in identischen zugrunde liegenden Waren oder warenunterlegten Derivaten aufgerechnet werden.
-(5) Die Kreditinstitute haben zur Absicherung der sonstigen mit Warenoptionen verbundenen Risiken (Gamma- und Vegarisiko) anerkannte Verfahren anzuwenden und diese der Berechnung des Eigenmittelerfordernisses zugrunde zu legen. Der Bundesminister für Finanzen kann durch Verordnung vereinfachende Verfahren zur Erfassung dieser Risiken festlegen.
+(5) Die Kreditinstitute haben zur Absicherung der sonstigen mit Warenoptionen verbundenen Risiken (Gamma- und Vegarisiko) anerkannte Verfahren anzuwenden und diese der Berechnung des Eigenmittelerfordernisses zugrunde zu legen. die FMA kann durch Verordnung vereinfachende Verfahren zur Erfassung dieser Risiken festlegen.
 (6) Für die Ermittlung der Sensitivitäten (Delta-, Gamma- und Vegafaktor) gemäß Abs. 4 und 5 gilt § 22e Abs. 4 und 5.
 (7) Optionsscheine auf Waren sind wie Warenoptionen zu behandeln.
 (8) Das Kreditinstitut hat für jede Ware einen gesonderten Laufzeitbandfächer entsprechend der nachstehenden Tabelle zugrunde zu legen. Alle Positionen in der betreffenden Ware sowie alle Positionen, die gemäß Abs. 1 Z 7 als Positionen in derselben Ware angesehen werden, werden in die entsprechenden Laufzeitbänder eingestellt. Warenbestände sind in das erste Laufzeitband einzuordnen.
@@ -2497,7 +2497,7 @@ sind, sofern der Betrag sich auf mindestens 100 000 Euro oder Euro-Gegenwert bel
 § 89. In Streitfällen, die sich aus den Anordnungen der Aufsichtsperson ergeben, entscheidet das Gericht mit Beschluß. Das Gericht kann die erforderlichen Aufklärungen auch ohne Vermittlung der Beteiligten einholen und zum Zwecke der erforderlichen Feststellungen von Amts wegen alle hiezu geeigneten Erhebungen pflegen.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40020684","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 90","id":"NOR40041847","since":"2003-06-14","amended_by":"BGBl. I Nr. 36/2003"} -->
 
 § 90. (1) Die Geschäftsaufsicht erlischt durch Aufhebungsbeschluß des Gerichtes sowie durch Eröffnung des Konkursverfahrens.
 (2) Das Gericht hat die Geschäftsaufsicht aufzuheben, wenn
@@ -2617,12 +2617,12 @@ haben alle Sicherungseinrichtungen unverzüglich anteilsmäßige Beiträge zu le
 (9) Die Sicherungseinrichtungen haben mit den Einlagensicherungs- und Anlegerentschädigungssystemen der Mitgliedstaaten gemäß Anhang II der Richtlinie 94/19/EG und gemäß Anhang II der Richtlinie 97/9/EG zusammenzuarbeiten. Kreditinstitute gemäß § 9 Abs. 1 und Wertpapierfirmen gemäß § 9a Abs. 1, die in Österreich über eine Zweigstelle Einlagen entgegennehmen oder sicherungspflichtige Wertpapierdienstleistungen erbringen, haben der zuständigen Sicherungseinrichtung des Herkunftmitgliedstaates alle Informationen zu erteilen, die diese benötigt, um sicherzustellen, daß die Einleger (Anleger) unverzüglich und ordnungsgemäß entschädigt werden.
 
 ## § 93b
-<!-- {"label":"§ 93b","id":"NOR40020693","since":"2002-04-01","amended_by":"BGBl. I Nr. 97/2001"} -->
+<!-- {"label":"§ 93b","id":"NOR40041848","since":"2003-06-14","amended_by":"BGBl. I Nr. 35/2003"} -->
 
 § 93b. (1) Für die Feststellung von Forderungen gemäß § 93 Abs. 3b, die gemäß § 93 Abs. 3c angemeldet wurden, die Bemessung der Beitragsleistung der Mitgliedsinstitute und die Auszahlung von Entschädigungsbeträgen sind die folgenden Abs. 2 bis 5 anzuwenden.
 (2) Die Höhe der Forderung ist nach dem Marktwert der Instrumente im Zeitpunkt des Eintritts des Sicherungsfalles gemäß § 93 Abs. 3 und 3a zu bestimmen. Die Forderung umfaßt auch Zinsen und Dividenden, die im Zeitraum zwischen dem Eintritt des Sicherungsfalles (§ 93 Abs. 3 und 3a) und der Auszahlung der Entschädigung angefallen sind.
 (3) Der gemäß § 23 Abs. 7 DepG bestellte Kurator hat der Sicherungseinrichtung alle für die Feststellung der Höhe von Entschädigungsansprüchen erforderlichen Informationen zu erteilen und mit der Sicherungseinrichtung zusammenzuarbeiten. Der Kurator hat insbesondere die Sicherungseinrichtung ehestmöglich über die Zusammensetzung und Höhe der Sondermasse gemäß § 23 Abs. 6 DepG zu informieren.
-(4) Die Sicherungseinrichtung hat unverzüglich nach Ablauf des Anmeldungszeitraums Beiträge der Mitgliedsinstitute zur Deckung der Entschädigungsansprüche einzuheben. Die Beitragsleistung der Mitgliedsinstitute für die Auszahlung der Entschädigungen für Forderungen aus Wertpapierdienstleistungen ist nach dem Anteil der in Anlage 2 zu § 43, Teil 2, Position 4 enthaltenen Provisionserträge aus sicherungspflichtigen Wertpapierdienstleistungen am Gesamtbetrag der genannten Provisionserträge aller Mitgliedsinstitute zum vorhergehenden Bilanzstichtag zu bemessen.
+(4) Die Sicherungseinrichtung hat unverzüglich nach Ablauf des Anmeldungszeitraums Beiträge der Mitgliedsinstitute zur Deckung der Entschädigungsansprüche einzuheben. Die Beitragsleistung der Mitgliedsinstitute für die Auszahlung der Entschädigungen für Forderungen aus Wertpapierdienstleistungen ist nach dem Anteil der in Anlage 2 zu § 43, Teil 2, Position 4 enthaltenen Provisionserträge aus sicherungspflichtigen Wertpapierdienstleistungen am Gesamtbetrag der genannten Provisionserträge aller Mitgliedsinstitute zum vorhergehenden Bilanzstichtag zu bemessen. Bei Kreditinstituten, die das Mitarbeitervorsorgekassengeschäft betreiben, sind hingegen der Bemessung an Stelle der vorgenannten Provisionserträge die gesamten Vergütungen für die Vermögensverwaltung gemäß § 26 Abs. 3 Z 2 BMVG zugrunde zu legen.
 (5) Stehen der Feststellung der Forderungen oder der Aufbringung der Entschädigungswerte außergewöhnliche Hindernisse entgegen, oder teilt der gemäß § 23 Abs. 7 DepG bestellte Kurator mit, daß die Feststellung der Höhe der Sondermasse gemäß § 23 Abs. 6 DepG auf ungewöhnliche Schwierigkeiten stößt, und kann auf Grund dessen die Frist gemäß § 93 Abs. 3a nicht eingehalten werden, so verlängert sich diese Frist um weitere drei Monate. Der Bundesminister für Finanzen ist weiters auf Antrag der betroffenen Sicherungseinrichtung berechtigt, nach Anhörung der FMA und der Oesterreichischen Nationalbank die Verlängerung der Frist um drei Monate zu bewilligen, wenn dies auf Grund besonderer Umstände zur Abwehr eines volkswirtschaftlichen Schadens, insbesondere durch die Gefährdung der Stabilität des Finanzsystems, erforderlich ist.
 
 ## § 93c
@@ -2774,13 +2774,13 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (6) Bereits gefaßte Umwandlungsbeschlüsse der Hauptversammlung behalten auch nach Umstellung auf nennwertlose Stücke ihre Gültigkeit, wenn sich das Umtauschverhältnis nicht ändert.
 
 ## § 102a
-<!-- {"label":"§ 102a","id":"NOR40037109","since":"2002-12-06","amended_by":"BGBl. I Nr. 163/2002"} -->
+<!-- {"label":"§ 102a","id":"NOR40041923","since":"2003-06-14","amended_by":"BGBl. I Nr. 35/2003"} -->
 
 **Einziehung von Partizipationskapital**
 § 102a. (1) Partizipationskapital kann durch das Kreditinstitut nach Maßgabe der folgenden Absätze eingezogen werden. Die Einziehung hat das gesamte Partizipationskapital zu umfassen, wobei Partizipationskapital gemäß § 23 Abs. 1 Z 5 von dem gemäß § 23 Abs. 3 Z 8 getrennt behandelt werden kann.
 (2) Der Beschluß über die Einziehung ist beim Kreditinstitut von den für die Hereinnahme von Partizipationskapital zuständigen Organen mit den Mehrheiten, die für die Hereinnahme von Partizipationskapital erforderlich sind, zu fassen.
 (3) Handelt es sich bei dem Kreditinstitut um eine Aktiengesellschaft mit börsenotierten Aktien und Partizipationsscheinen, so hat der Einziehung ein Angebot auf Umtausch in Aktien (§ 102) innerhalb von sechs Monaten vor der Bekanntmachung der Einziehung voranzugehen. Die Bekanntmachung über das Umtauschangebot hat einen Hinweis auf die beabsichtigte Einziehung zu enthalten. Bei diesem Umtauschangebot darf eine allfällige Zuzahlung nicht höher festgesetzt werden als die Differenz zwischen dem durchschnittlichen Börsekurs der betreffenden Aktie zum durchschnittlichen Börsekurs der Partizipationsscheine an den der Beschlußfassung über das Umtauschangebot vorausgehenden zwanzig Börsetagen.
-(4) Das Kreditinstitut hat bei der Einziehung das Partizipationskapital bar abzufinden. So ist dem Berechtigten aus Partizipationskapital eine angemessene Barabfindung zu gewähren. In diesem Fall ist § 2 Abs. 3 UmwG hinsichtlich der zu erstellenden Berichte, der Prüfungen und der Rechtsbehelfe der Abfindungsberechtigten sinngemäß anzuwenden, wobei anstelle des Umwandlungsplanes der Einziehungsplan tritt.
+(4) Das Kreditinstitut hat bei der Einziehung das Partizipationskapital bar abzufinden. Dem Berechtigten aus Partizipationskapital ist eine angemessene Barabfindung zu gewähren. In diesem Fall ist § 2 Abs. 3 UmwG hinsichtlich der zu erstellenden Berichte, der Prüfungen und der Rechtsbehelfe der Abfindungsberechtigten sinngemäß anzuwenden, wobei anstelle des Umwandlungsplanes der Einziehungsplan tritt.
 (5) Mit der Bekanntmachung des Beschlusses gemäß Abs. 2 ist das Partizipationskapital eingezogen. Damit steht dem Berechtigten aus Partizipationskapital ausschließlich das Recht auf Barabfindung gemäß Abs. 4 zu. In der Bekanntmachung sind die Berechtigten aus Partizipationskapital auf ihre mit der Abfindung verbundenen Rechte hinzuweisen. Über Partizipationskapital ausgestellte Urkunden sind vom Kreditinstitut einzubehalten.
 (6) Kann der Abfindungsbetrag für das Partizipationskapital nicht einem Konto gutgebracht werden oder disponiert der Berechtigte aus Partizipationskapital nicht über den Abfindungsbetrag, ist dieser einem Treuhänder zu überantworten, der im Beschluß über die Einziehung zu bestellen ist. Dem Treuhänder obliegt die weitere Abwicklung. Er kann sich dabei der Unterstützung des Kreditinstitutes bedienen.
 (7) Das Partizipationskapital ist zu Lasten des aus der Jahresbilanz sich ergebenden Bilanzgewinnes oder einer freien Rücklage einzuziehen. Das Partizipationskapital gemäß § 23 Abs. 4 und die gebundene Rücklage aus dem Aufgeld aus der Begebung von Partizipationskapital sind je nach Rechtsform des Kreditinstituts in die gesetzliche Rücklage, die Sicherheitsrücklage beziehungsweise in die satzungsmäßige Rücklage einzustellen.
@@ -3027,7 +3027,7 @@ Die Bestimmungen der §§ 31 Abs. 1 und 3 und 32 Abs. 4 in der Fassung des Bunde
 (2) Die Anlage 1 zu § 43 in der Fassung des Bundesgesetzes BGBl. Nr. 532/1993 Art. I tritt mit 31. Dezember 1996 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40034339","since":"2002-08-14","amended_by":"BGBl. I Nr. 131/2002"} -->
+<!-- {"label":"§ 107","id":"NOR40041854","since":"2003-06-14","amended_by":"BGBl. I Nr. 36/2003"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
