@@ -22,7 +22,7 @@ language_status: "official"
 - 4. das Universitäts-Sportinstitut der Universität Wien der Dienstzulagengruppe I,
 - 5. das Universitäts-Sportinstitut der Universität Graz der Dienstzulagengruppe I,
 - 6. das Universitäts-Sportinstitut der Universität Innsbruck der Dienstzulagengruppe I,
-- 7. das Universitäts-Sportinstitut der Montanuniversität Leoben der Dienstzulagengruppe III,
+- 7. das Institut für Bildungsförderung und Sport der Montanuniversität Leoben der Dienstzulagengruppe III,
 - 8. das Universitäts-Sportinstitut der Universität Salzburg der Dienstzulagengruppe III,
 - 9. das Universitäts-Sportinstitut der Universität Linz der Dienstzulagengruppe IV,
 - 10. das Universitäts-Sportzentrum Schmelz in Wien der Dienstzulagengruppe II.
