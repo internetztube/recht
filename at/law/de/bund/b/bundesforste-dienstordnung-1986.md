@@ -158,7 +158,7 @@ Arbeitszeit
 (BGBl. Nr. 594/1980, Art. I Z 5)
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12104690","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
+<!-- {"label":"§ 17","id":"NOR12105497","since":"1991-07-01"} -->
 
 Nebenbeschäftigung
 § 17. (1) Der Bedienstete darf keine Nebenbeschäftigung ausüben, die ihn an der Erfüllung seiner dienstlichen Aufgaben behindert, die Vermutung einer Befangenheit hervorruft oder sonstige wesentliche dienstliche Interessen gefährdet.
@@ -207,7 +207,7 @@ Bezüge
 (4) Außer den Monatsbezügen gebührt dem Bediensteten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Bediensteter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienstverhältnis jedenfalls der Monat des Ausscheidens.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12105397","since":"1991-01-01","amended_by":"BGBl. Nr. 23/1991"} -->
+<!-- {"label":"§ 21","id":"NOR12102821","since":"1991-07-01","amended_by":"BGBl. Nr. 238/1987"} -->
 
 Gehalt
 § 21. (1) Das Gehalt des Bediensteten wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt.
@@ -240,16 +240,7 @@ stufe Schilling
 19 31 295 24 071 18 014 15 860
 20 32 843 25 255 18 773 16 469
 (3) Das Gehalt beginnt, soweit im folgenden nicht anderes bestimmt ist, mit der Gehaltsstufe 1.
-(4) Dem Bediensteten der Verwendungsgruppe D gebührt bis zur Vollendung des 18. Lebensjahres anstelle des Gehaltes nach den Abs. 1 und 2 ein Gehalt in nachstehender Höhe:
----------------------------
-vom bis zum
---------------------------- Schilling
-vollendeten Lebensjahr
--------------------------------------------------------
--- 16 5 749
-16 17 8 134
-17 18 10 489
-(5) Abweichend von den Abs. 1 bis 4 ist das Gehalt der sonstigen Bediensteten bis zur Vollendung des 18. Lebensjahres nach dem Gehalt der Gehaltsstufe 1 abzüglich des Unterschiedsbetrages zwischen den Gehaltsstufen 1 und 2 zu bemessen.
+(4) Abweichend von den Bestimmungen der Abs. 2 und 3 ist das Gehalt eines Bediensteten bis zur Vollendung des 18. Lebensjahres nach dem Gehalt der Gehaltsstufe 1 abzüglich des Unterschiedsbetrages zwischen den Gehaltsstufen 2 und 1 zu bemessen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12102092","since":"1986-06-12"} -->
@@ -739,7 +730,7 @@ bis längstens zum Beginn der Schulpflicht des betreffenden Kindes gewährt werd
 - 3. keine wichtigen dienstlichen Interessen entgegenstehen.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12102127","since":"1986-06-12"} -->
+<!-- {"label":"§ 57","id":"NOR12105030","since":"1991-07-01","amended_by":"BGBl. Nr. 364/1991"} -->
 
 Pflegeurlaub
 § 57. (1) Der Bedienstete, der wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen nachweislich an der Dienstleistung verhindert ist, hat, unbeschadet des § 55, Anspruch auf Pflegeurlaub. Dieser Pflegeurlaub darf im Kalenderjahr sechs Werktage nicht übersteigen.
@@ -854,7 +845,7 @@ Vorzeitige Auflösung des Dienstverhältnisses
 (5) Ein wichtiger Grund, der den Bediensteten zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Bedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12105400","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
+<!-- {"label":"§ 67","id":"NOR12105031","since":"1991-07-01","amended_by":"BGBl. Nr. 364/1991"} -->
 
 Abfertigung
 § 67. (1) Dem Bediensteten gebührt beim Enden des Dienstverhältnisses nach Maßgabe der folgenden Bestimmungen eine Abfertigung.
