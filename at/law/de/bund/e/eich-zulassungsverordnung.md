@@ -23,26 +23,26 @@ Definitionen
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12153418","since":"1994-01-01"} -->
 
-Abschnitt II
-Arten der Zulassung
+**Abschnitt II**
+**Arten der Zulassung**
 § 2. (1) Meßgeräte, für die in den Eichvorschriften nach § 39 MEG eine Zulassung durch Bescheid nicht gefordert ist, sind allgemein zur Eichung zugelassen (Allgemeine Zulassung).
 (2) Die Zulassung durch Bescheid (Besondere Zulassung) kann ausgesprochen werden
 - 1. für eine Bauart von Meßgeräten oder Meßgeräteteilen oder
 - 2. für einzelne Meßgeräte oder Meßgeräteteile.
-(3) Die Zulassung durch Bescheid wird als „Ausnahmsweise Zulassung'' bezeichnet, wenn die Voraussetzungen des § 18a Abs. 2 oder des § 40 Z 1 bis Z 3 des MEG gegeben sind.
-(4) (Anm.: Tritt gleichzeitig mit dem EWR-Abkommen in Kraft)
+(3) Die Zulassung durch Bescheid wird als „Ausnahmsweise Zulassung“ bezeichnet, wenn die Voraussetzungen des § 18a Abs. 2 oder des § 40 Z 1 bis Z 3 des MEG gegeben sind.
+(4) Die EWG-Bauartzulassung ist die Zulassung von Meßgerätebauarten zur EWG-Ersteichung und zur innerstaatlichen Eichung. Eine EWG-Bauartzulassung kann nur erteilt werden, wenn der Rat der Europäischen Gemeinschaften für die betreffende Meßgeräteart eine Richtlinie erlassen hat, die die Bauartzulassung vorsieht und die Bauart den Anforderungen dieser Richtlinie entspricht.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12153419","since":"1994-01-01"} -->
 
-Abschnitt III
-Antrag auf Zulassung
+**Abschnitt III**
+**Antrag auf Zulassung**
 § 3. (1) Zulassungen mit Ausnahme der Allgemeinen Zulassung erteilt das Bundesamt für Eich- und Vermessungswesen nur auf Antrag.
 (2) Der Antrag auf Zulassung
 - 1. für eine Bauart von Meßgeräten oder Meßgeräteteilen ist vom Hersteller einzubringen, wenn der Hersteller seinen Sitz im Inland hat;
 - 2. für eine Bauart von Meßgeräten oder Meßgeräteteilen ist, wenn der Hersteller seinen Sitz im Ausland hat, von seinem Beauftragten mit Sitz im Inland einzubringen, der damit auch Antragsteller ist;
 - 3. einzelner Meßgeräte oder Meßgeräteteile kann von jedem, der seinen Sitz im Inland hat, eingebracht werden.
-(3) (Anm.: Tritt gleichzeitig mit dem EWR-Abkommen in Kraft)
+(3) Der Antrag auf eine EWG-Bauartzulassung kann nur vom Hersteller oder seinem in den EWR-Staaten ansässigen Beauftragten gestellt werden.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12153420","since":"1994-01-01"} -->
@@ -56,7 +56,7 @@ Antrag auf Zulassung
 - 6. bei der Bauartzulassung im Falle des Bestehens der gegenseitigen Anerkennung von Zulassungen betreffend die zur Zulassung eingereichte Meßgeräteart oder des Meßgerätebauteiles eine Erklärung, daß der Antrag auf Zulassung in keinem anderen Staat, mit dem die gegenseitige Anerkennung besteht, eingereicht wurde;
 - 7. eine Erklärung des Antragstellers, daß er mit Eingriffen in das Gerät im Rahmen des Erprobungsverfahrens sowie zu Meßzwecken bei Eichungen bei Geräten besonderer Bauweise einverstanden ist;
 - 8. eine Erklärung des Antragstellers, daß er dafür sorgt, daß fehlerhaft gewordene Meßgeräte oder Meßgeräteteile zweckentsprechend und in angemessener Frist instandgesetzt werden können oder eine Erklärung, daß es sich um nicht reparierbare Meßgeräte oder Meßgeräteteile handelt;
-- 9. (Anm.: Tritt gleichzeitig mit dem EWR-Abkommen in Kraft);
+- 9. Prüfzeugnisse, Berichte und Ergebnisse über die durchgeführte eingehende physikalisch-technische Untersuchung;
 - 10. eine Erklärung des Antragstellers, ob eine innerstaatliche Zulassung oder eine EWG-Zulassung beantragt wird.
 (2) Hat der Hersteller seinen Sitz im Ausland, so hat der Antrag zusätzlich zu enthalten:
 - 1. eine Vollmacht des ausländischen Herstellers, die dieser einer inländischen physischen Person erteilt (Beauftragter);
