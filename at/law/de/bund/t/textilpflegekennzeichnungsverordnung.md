@@ -12,6 +12,14 @@ language_status: "official"
 
 # Textilpflegekennzeichnungsverordnung
 
+## § 1
+<!-- {"label":"§ 1","id":"NOR12030066","since":"1985-04-01","amended_by":"BGBl. Nr. 242/1984"} -->
+
+§ 1. (1) Zur Abgabe an Letztverbraucher bestimmte Textilerzeugnisse, deren wiederholte Verwendung eine pflegliche Behandlung durch Waschen, Bügeln oder Chemischreinigen voraussetzt, müssen, wenn sie im Inland gewerbsmäßig verkauft, feilgehalten oder sonst in Verkehr gesetzt werden, unabhängig davon, ob sie inländischer oder ausländischer Herkunft sind, mit den Textilpflegekennzeichnungssymbolen gemäß Anlage 1 versehen sein. Wird an diesen Textilerzeugnissen zusätzlich ihre Eignung zur Trocknung im Elektro-Haushaltswäschetrockner ersichtlich gemacht, so sind sie mit dem Pflegekennzeichnungssymbol gemäß Anlage 1a zu versehen.
+(2) Textilerzeugnisse im Sinne des Abs. 1 sind Erzeugnisse mit einem Gewichtsanteil von mindestens 80% an textilen Rohstoffen. Der Gewichtsanteil ist unter Anwendung der in der Anlage 2 vorgesehenen Feuchtigkeitszuschläge auf die Trockenmasse der Fasern zu berechnen.
+(3) Textile Rohstoffe sind Fasern, die sich verspinnen oder zu textilen Flächengebilden verarbeiten lassen.
+(4) Ausgenommen von den Bestimmungen dieser Verordnung sind die in der Anlage 3 angeführten Textilerzeugnisse.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR12030067","since":"1979-04-15","amended_by":"BGBl. Nr. 159/1979"} -->
 
@@ -36,6 +44,64 @@ language_status: "official"
 - a) bei Meterware, die nach dem 31. Dezember 1975 und
 - b) bei den übrigen Textilerzeugnissen, die nach dem 30. Juni 1976 geliefert werden,
 die Anbringung der Textilpflegekennzeichnungssymbole auch in anderer Weise als dauerhaft am oder im Textilerzeugnis erfolgen.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR12030070","since":"1985-04-01","amended_by":"BGBl. Nr. 242/1984"} -->
+
+Anlage 1
+---------
+Textilpflegekennzeichnungssymbole
+-------------------------------------------------------------------
+! Das Waschsymbol hat mindestens !
+(Anm.: ! die Angabe der Waschtemperatur, !
+Symbol ! die nicht überschritten werden !
+nicht ! soll, in Grad C zu enthalten. !
+dar- ! Bei Handwäsche tritt an die !
+stell- ! Stelle der Temperaturangabe !
+bar.) ! eine in den Waschbottich !
+! eingetauchte Hand. (Anm.: Symbol !
+! nicht darstellbar.) !
+-------!----------------------------------!
+(Anm.: ! Im Bleichsymbol ist die !
+Symbol ! Möglichkeit der Chlorbleiche !
+nicht ! durch Anführung des chemischen !
+dar- ! Zeichens für Chlor ("Cl") !
+stell- ! anzugeben ! Die Pflegekennzeichnung
+bar.) ! ! "nicht waschen", "nicht
+-------!----------------------------------! bleichen", "nicht
+(Anm.: ! Im Bügelsymbol ist die ! bügeln" und "keine
+Symbol ! Temperaturstufe, die beim Bügeln ! Chemisch-Reinigung
+nicht ! nicht überschritten werden soll, ! möglich" hat durch
+dar- ! durch Punkte anzugeben. Hiebei ! Durchkreuzen des
+stell- ! bedeuten drei Punkte "heiß", ! betreffenden Symbols
+bar.) ! zwei Punkte "mäßig heiß" und ! mit dem Zeichen X zu
+! ein Punkt "nicht heiß" ! erfolgen
+------------------------------------------!
+(Anm.: ! Im Symbol für die !
+Symbol ! Chemisch-Reinigung sind die !
+nicht ! Reinigungsverfahren wie folgt !
+dar- ! zu bezeichnen: !
+stell- ! A Alle üblichen Verfahren !
+bar.) ! F "Solvent-F"-Verfahren !
+! P Perchloräthylen-Reinigung !
+-------------------------------------------------------------------
+
+## Anl. 1a
+<!-- {"label":"Anl. 1a","id":"NOR12030071","since":"1985-04-01"} -->
+
+Anlage 1a
+-----------
+-------------------------------------------------------------------
+! Im Trocknersymbol ist die ! Die Pflegekennzeichnung
+(Anm.: ! Trocknungsstufe durch Punkte ! "nicht im Elektro-
+Symbol ! anzugeben. Hiebei bedeutet ! Haushaltswäschetrockner
+nicht ! ein Punkt "schonende Trocknung ! trocknen" hat durch
+dar- ! bei niedriger Temperatur" und ! Durchkreuzen des
+stell- ! bedeuten zwei Punkte "normale ! Symbols mit dem
+bar.) ! Trocknung ohne Einschränkung im ! Zeichen X zu
+! Elektro-Haushaltswäschetrockner ! erfolgen.
+! möglich". !
+-------------------------------------------------------------------
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12030072","since":"1975-07-01"} -->
