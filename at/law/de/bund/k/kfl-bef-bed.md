@@ -91,16 +91,17 @@ language_status: "official"
 § 13. Anlagen und Fahrzeuge der Verkehrsunternehmen dürfen für Ankündigungen, insbesondere zum Anbringen und Verteilen von Werbematerial, nur mit ausdrücklicher Genehmigung des Verkehrsunternehmens benützt werden; es ist auch verboten, ohne eine entsprechende Genehmigung darin Waren und Dienstleistungen anzubieten beziehungsweise zu verkaufen sowie Mitgliedschaften oder Spenden zu aquirieren beziehungsweise zu erbetteln.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40016049","since":"2001-01-19"} -->
+<!-- {"label":"§ 14","id":"NOR40056078","since":"2004-10-01","amended_by":"BGBl. II Nr. 374/2004"} -->
 
-Abschnitt III
-Ausschluss von der Beförderung
+**Abschnitt III**
+**Ausschluss von der Beförderung**
 § 14. Ausgeschlossen von der Beförderung sind:
 - 1. Personen ohne gültige Fahrkarte,
-- 2. Personen, die an einer anzeigepflichtigen Krankheit leiden, oder aus Gründen wie Trunkenheit, unangebrachtem Benehmen oder Ähnlichem den anderen Fahrgästen vorhersehbar lästig fallen würden, sowie Personen, die andere Fahrgäste durch ihren äußeren Zustand belästigen oder das Linienfahrzeug verunreinigen könnten,
-- 3. Kinder unter sechs Jahren ohne Begleitperson; als Begleitperson kann ein Kind ab dem vollendeten sechsten Lebensjahr fungieren. Der Lenker ist mit den Pflichten des Obsorgeverpflichteten nicht belastet,
-- 4. Personen, die geladene Schusswaffen mit sich führen, ausgenommen dazu berechtigte Organe der öffentlichen Sicherheit,
-- 5. Personen, welche die vorgeschriebene Ordnung nicht beachten oder den zu ihrer Aufrechterhaltung getroffenen Anordnungen der Bediensteten der Verkehrsunternehmer nicht Folge leisten.
+- 2. Personen, die an einer Krankheit leiden, durch die sie gemäß bundesrechtlichen Bestimmungen von der Beförderung mit Fahrzeugen des Kraftfahrlinienverkehrs ausgeschlossen sind,
+- 3. Personen, die durch unangebrachtes Benehmen oder Ähnliches den anderen Fahrgästen vorhersehbar lästig fallen würden, sowie Personen, die andere Fahrgäste durch ihren äußeren Zustand belästigen oder das Linienfahrzeug verunreinigen könnten,
+- 4. Kinder unter sechs Jahren ohne Begleitperson; als Begleitperson kann ein Kind ab dem vollendeten sechsten Lebensjahr fungieren. Der Lenker ist mit den Pflichten des Obsorgeverpflichteten nicht belastet,
+- 5. Personen, die geladene Schusswaffen mit sich führen, ausgenommen dazu berechtigte Organe der öffentlichen Sicherheit,
+- 6. Personen, welche die vorgeschriebene Ordnung nicht beachten oder den zu ihrer Aufrechterhaltung getroffenen Anordnungen der Bediensteten der Verkehrsunternehmer nicht Folge leisten.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40016050","since":"2001-01-19"} -->
@@ -231,9 +232,9 @@ Ausschluss von der Beförderung
 § 37. Nicht abgeholte Reisegepäckstücke oder Gegenstände des täglichen Bedarfes werden beim Unternehmen hinterlegt. Diese Gegenstände werden gegen den Gepäckschein, die Aufgabebescheinigung oder den Nachweis der Übernahmeberechtigung und gegen Entrichtung einer Gepäckaufbewahrungsgebühr in der im Fahrplan angeführten Dienststelle des Unternehmens ausgefolgt. Wenn sie nicht behoben werden, verfährt das Unternehmen nach den Bestimmungen des ABGB über Fundsachen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40016073","since":"2001-01-19"} -->
+<!-- {"label":"§ 38","id":"NOR40056079","since":"2004-10-01","amended_by":"BGBl. II Nr. 374/2004"} -->
 
-§ 38. Hunde mit einem bisssicheren Maulkorb dürfen mitgeführt werden, wenn sie ohne Belästigung oder Behinderung der anderen Fahrgäste untergebracht werden können. Sie müssen getragen oder an kurzer Leine geführt werden. Der Fahrgast hat die Tiere zu beaufsichtigen. Sie dürfen nicht auf Sitzplätzen befördert werden.
+§ 38. Hunde mit einem bisssicheren Maulkorb dürfen mitgeführt werden, wenn sie ohne Belästigung oder Behinderung der anderen Fahrgäste untergebracht werden können. Sie müssen getragen oder an kurzer Leine geführt werden. Der Fahrgast hat die Tiere zu beaufsichtigen. Sie dürfen nicht auf Sitzplätzen befördert werden. Blindenführhunde sind von der Maulkorbpflicht ausgenommen.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40016074","since":"2001-01-19"} -->
