@@ -1121,7 +1121,7 @@ Strafbestimmungen
 (2) Mit der Vollziehung des § 60 Abs. 2 lit. b ist der Bundesminister für Familie, Jugend und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR12114852","since":"1998-08-21","amended_by":"BGBl. I Nr. 148/1998"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR12115107","since":"1998-11-11","amended_by":"BGBl. I Nr. 167/1998"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1168,6 +1168,7 @@ Strafbestimmungen
 (44) Die §§ 14 Abs. 4 lit. b, 15 Abs. 1 Z 1 lit. e und 16 Abs. 1 lit. h in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 treten mit 1. Jänner 1998 in Kraft.
 (45) § 18 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 tritt mit 1. August 1998 in Kraft.
 (46) § 1 Abs. 1, § 12, § 15, § 16 Abs. 1, § 18 Abs. 7, 8 und 9, § 19 Abs. 1, § 21 Abs. 1 und 10, § 23, § 25 Abs. 1, § 26 Abs. 4, § 33 Abs. 4, § 36a, § 36b und § 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/1998 treten mit 1. Oktober 1998 in Kraft.
+(47) § 34 in der Fassung des Bundesgesetzes BGBl. I Nr. 167/1998 tritt mit 1. April 1998 in Kraft und gilt bei erstmaliger Zuerkennung von Notstandshilfe nach Erschöpfung des Anspruches auf Arbeitslosengeld, Karenz(urlaubs)geld oder Notstandshilfe gemäß § 34 Abs. 4 in der Fassung vor dem 1. April 1998. § 33 Abs. 2 lit. a in der Fassung vor dem 1. April 1998 ist in diesen Fällen nicht anzuwenden. Wurde die Gewährung von Notstandshilfe auf Grund des Abs. 40 versagt, hat auf Antrag eine neuerliche Beurteilung zu erfolgen.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR12115455","since":"1998-01-10","amended_by":"BGBl. I Nr. 6/1998"} -->
