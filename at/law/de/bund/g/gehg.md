@@ -2789,7 +2789,7 @@ gestellt werden.
 nicht auf die dreijährige Verjährungsfrist des § 13b dieses Bundesgesetzes und des § 40 des Pensionsgesetzes 1965 anzurechnen.
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR12109245","since":"1994-07-20","amended_by":"BGBl. Nr. 550/1994"} -->
+<!-- {"label":"§ 161","id":"NOR12109528","since":"1994-08-24","amended_by":"BGBl. Nr. 665/1994"} -->
 
 Inkrafttreten
 § 161. (1) Dieses Bundesgesetz tritt - unbeschadet der Vorschrift des § 91 - am 1. Feber 1956 in Kraft.
@@ -2820,6 +2820,12 @@ Inkrafttreten
 (11) Es treten, jeweils in der Fassung des Bundesgesetzes BGBl. Nr. 507/1994 in Kraft:
 - 1. § 44 Abs. 5 Z 1 mit 1. Juli 1994,
 - 2. § 42 Abs. 2 Z 1 mit 1. Jänner 1995.
+(12) Es treten in Kraft:
+- 1. § 15a Abs. 2 und § 38 Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Jänner 1994,
+- 2. § 12 Abs. 2 Z 7, § 15 Abs. 7 und 8, § 20c Abs. 2a, § 30b Abs. 1, § 82a Abs. 1 und § 82c Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Juli 1994,
+- 3. § 58 Abs. 1 Z 14 bis 17 und § 59b Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. September 1994,
+- 4. § 13 Abs. 2, 7 und 11 und § 22 Abs. 2b in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Oktober 1994,
+- 5. § 13a Abs. 8 in der Fassung des Bundesgesetzes BGBl. Nr. 665/1994 mit 1. Jänner 1995.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161429","since":"1986-04-01"} -->
