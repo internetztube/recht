@@ -226,19 +226,21 @@ Ermittlung der Einwohnerzahlen
 ## § 26
 <!-- {"label":"§ 26","id":"LBG40002202","since":"2002-01-01","amended_by":"LGBl. Nr. 13/2002"} -->
 
-7. Abschnitt
-Pensionsversicherungsbeitrag der Bürgermeister
-Pensionsversicherungsbeitrag
-§ 26. (1) Der Bürgermeister hat für jeden Kalendermonat seiner Funktion im voraus einen monatlichen Pensionsversicherungsbeitrag in der Höhe von 11,75% des Bezuges (einschließlich der Sonderzahlung) an die Gemeinde zu leisten. Auf die Beitragsgrundlage sind die §§ 45 und 54 des Allgemeinen Sozialversicherungsgesetzes (ASVG) anzuwenden.
+**7. Abschnitt**
+**Pensionsversicherungsbeitrag der Bürgermeister**
+**§ 26**
+**Pensionsversicherungsbeitrag**
+(1) Der Bürgermeister hat für jeden Kalendermonat seiner Funktion im voraus einen monatlichen Pensionsversicherungsbeitrag in der Höhe von 12,55 % des Bezuges (einschließlich der Sonderzahlung) an die Gemeinde zu leisten. Auf die Beitragsgrundlage sind die §§ 45 und 54 des Allgemeinen Sozialversicherungsgesetzes (ASVG) anzuwenden.
 (2) Abs. 1 und die §§ 27 und 28 sind nicht auf Organe anzuwenden, die in einem pensionsversicherungsfreien Dienstverhältnis stehen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40002203","since":"2002-01-01","amended_by":"LGBl. Nr. 13/2002"} -->
 
-Anrechnungsbetrag
-§ 27. (1) Endet der Anspruch auf Bezüge nach diesem Gesetz, so hat die Gemeinde an den Pensionsversicherungsträger, der auf Grund der ausgeübten Erwerbstätigkeit zuständig ist oder auf Grund der zuletzt ausgeübten Erwerbstätigkeit zuständig war, einen Anrechnungsbetrag zu leisten.
+**§ 27**
+**Anrechnungsbetrag**
+(1) Endet der Anspruch auf Bezüge nach diesem Gesetz, so hat die Gemeinde an den Pensionsversicherungsträger, der auf Grund der ausgeübten Erwerbstätigkeit zuständig ist oder auf Grund der zuletzt ausgeübten Erwerbstätigkeit zuständig war, einen Anrechnungsbetrag zu leisten.
 (2) War das Organ bis zu dem im Abs. 1 angeführten Zeitpunkt nach keinem anderen Bundesgesetz in der Pensionsversicherung pflichtversichert, so ist der Anrechnungsbetrag an die Pensionsversicherungsanstalt der Angestellten zu leisten.
-(3) Der Anrechnungsbetrag beträgt 22,8% der Beitragsgrundlage gemäß § 26 für jeden Monat des Anspruches auf Bezug. Die Sonderzahlungen sind dabei anteilsmäßig zu berücksichtigen.
+(3) Der Anrechnungsbetrag beträgt 23,6 % der Beitragsgrundlage gemäß § 26 für jeden Monat des Anspruches auf Bezug. Die Sonderzahlungen sind dabei anteilsmäßig zu berücksichtigen. Für jene Kalendermonate, für die von dem Organ ein Pensionsversicherungsbeitrag in der Höhe von 11,75 % des Bezuges oder der Bezugsfortzahlung an die Gemeinde geleistet wurde, beträgt der Anrechnungsbetrag 22,8 % der Beitragsgrundlage gemäß § 26.
 (4) Der Anrechnungsbetrag ist binnen sechs Monaten nach dem im Abs. 1 angeführten Zeitpunkt zu leisten.
 
 ## § 28
