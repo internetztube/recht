@@ -51,11 +51,12 @@ language_status: "official"
 (2) Die Stempelmarken sind von der Behörde als Nachweis der Entrichtung der Verwaltungsabgabe auf den bei der Behörde verbleibenden Geschäftsstücken (amtlichen Aufzeichnungen) über die Verleihung der Berechtigung oder über die sonstige Amtshandlung, die den Anlaß zur Entrichtung der Verwaltungsabgaben gegeben hat, oder falls ein solches Schriftstück nicht in Betracht kommt, in dem über die betreffende Amtshandlung geführten Vormerk aufzukleben und sodann durch amtliche Überstempelung mit dem Amtssiegel oder einer Stampiglie so zu entwerten, daß der Aufdruck zum Teil auf dem farbigen Feld der Stempelmarke und zum Teil auf dem die Marke tragenden Papier ersichtlich wird; die Entrichtung in bar oder durch Erlagschein ist in sonstiger geeigneter Weise zu vermerken.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12060868","since":"1983-03-01"} -->
+<!-- {"label":"§ 7","id":"NOR12066187","since":"1997-11-01","amended_by":"BGBl. II Nr. 319/1997"} -->
 
 **IV. Schlußbestimmungen**
 § 7. (1) Diese Verordnung tritt mit 1. März 1983 in Kraft.
 (2) Die Bundes-Verwaltungsabgabenverordnung 1968, BGBl. Nr. 53, in der Fassung der Verordnungen BGBl. Nr. 3/1972, 200/1973, 575/1975 und 80/1979 tritt außer Kraft.
+(3) Die Tarifposten 324 und 380a bis 380g in der Fassung der Verordnung BGBl. II Nr. 319/1997 treten mit 1. November 1997 in Kraft. Zugleich treten die Tarifposten 320 bis 323 außer Kraft; sie sind jedoch weiter anzuwenden, soweit die entsprechenden Bestimmungen des Kraftfahrgesetzes 1967 noch anzuwenden sind.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12060869","since":"1983-03-01"} -->
@@ -942,7 +943,7 @@ des Wasserrechtes sowie Wechsel
 der Wasserberechtigung ......................... frei
 
 ## Anl. 2/10
-<!-- {"label":"Anl. 2/10","id":"NOR12066117","since":"1997-07-12","amended_by":"BGBl. II Nr. 190/1997"} -->
+<!-- {"label":"Anl. 2/10","id":"NOR12066188","since":"1997-11-01","amended_by":"BGBl. II Nr. 319/1997"} -->
 
 X. Angelegenheiten des Gewerbes und der Industrie
 132. Feststellungsbescheid über das Vorliegen der
@@ -1185,9 +1186,7 @@ oder im Falle der Verlängerung einer
 schon für eine kürzere Verkaufsdauer
 erteilten Bewilligung über den Zeitraum
 von drei Monaten hinaus ........................... 750
-165. Bewilligung der Errichtung einer öffent-
-lichen Wäg- oder Meßanstalt (§ 2 des
-Gesetzes RGBl. Nr. 85/1866) .......................... 400
+165. (aufgehoben durch BGBl. II Nr. 319/1997)
 166. Bewilligung der Ausübung der entgelt-
 lichen Arbeitsvermittlung, soweit diese
 für bestimmte Berufe gesetzlich vorge-
@@ -1825,7 +1824,7 @@ Festsetzung wesentlich im Privat-
 interesse der Partei liegt ........................... 150
 
 ## Anl. 2/17
-<!-- {"label":"Anl. 2/17","id":"NOR12062885","since":"1990-12-08","amended_by":"BGBl. Nr. 740/1990"} -->
+<!-- {"label":"Anl. 2/17","id":"NOR12066189","since":"1997-11-01","amended_by":"BGBl. II Nr. 319/1997"} -->
 
 XVII. Kraftfahrwesen
 287. Erteilung der Bewilligung zum Anbringen
@@ -1869,8 +1868,8 @@ zeuge (§ 30 Abs. 1 KFG 1967) für die zweite und
 jede weitere Ausführung
 a) eines Kraftrades (§ 2 Z 4 KFG 1967) ............... 210
 b) eines Omnibusses (§ 2 Z 7 KFG 1967) oder
-Gelenkkraftfahrzeuges (§ 2 Z 13
-KFG 1967) ......................................... 390
+Gelenkkraftfahrzeuges (§ 2 Z 13 KFG
+1967) ............................................. 390
 c) eines nicht unter lit. b fallenden Kraft-
 wagens (§ 2 Z 3 KFG 1967), eines Sattelzug-
 fahrzeuges (§ 2 Z 11 KFG 1967) oder eines
@@ -2465,75 +2464,12 @@ vorliegen ......................................... 200
 319. Verleihung der Berechtigung zur Her-
 stellung von Begutachtungsplaketten (§ 57a
 Abs. 7 KFG 1967) ..................................... 3 000
-320. A. Erteilung einer Lenkerberechtigung
-(§ 67 Abs. 1 KFG 1967), Ausdehnung oder
-Erweiterung einer Lenkerberechtigung
-auf weitere Gruppen von Kraftfahrzeugen
-(§ 67 Abs. 6 KFG 1967) oder Erteilung
-einer Lenkerberechtigung auf Grund einer
-ausländischen Lenkerberechtigung (§ 64
-Abs. 6 KFG 1967)
-a) ohne Beobachtungsfahrt
-1. für Gruppen A, B, C, E, F oder G ............ 600
-2. für die Gruppe D ............................ 700
-3. für zwei Gruppen, von denen eine
-die andere nicht umfaßt ..................... 800
-4. für drei oder mehr Gruppen, von
-denen eine die andere nicht umfaßt .......... 1 000
-b) Wird die Lenkerberechtigung für eine
-Kraftfahrzeuggruppe auf Grund eines
-ärztlichen Gutachtens mit Beobachtungs-
-fahrt oder auf Grund eines ärztlichen
-Gutachtens, für das ein Gutachten über
-eine technische Frage mit Beobachtungs-
-fahrt Voraussetzung ist, erteilt (§ 67
-Abs. 2 KFG 1967), so erhöhen sich die
-in lit. a Z 1 bis 4 vorgesehenen Ver-
-waltungsabgaben um je 120 S.
-c) Wird die Lenkerberechtigung für eine
-Kraftfahrzeuggruppe auf Grund eines
-ärztlichen Gutachtens, für das ein Gut-
-achten über eine technische Frage ohne
-Beobachtungsfahrt Voraussetzung ist, er-
-teilt (§ 67 Abs. 2 KFG 1967), so erhöhen
-sich die in lit. a Z 1 bis 4 vorgesehenen Ver-
-waltungsabgaben um je 50 S.
-d) Bei der Erteilung einer Lenkerberechtigung
-auf Grund einer Heereslenkerberechtigung
-(§ 64 Abs. 7 KFG 1967) ermäßigen sich die
-in lit. a bis c angeführten Beträge um 50%.
-e) Wird die Lenkerberechtigung auf Grund
-einer wiederholten Ablegung der Lenker-
-prüfung erteilt, so erhöhen sich die in
-lit. a Z 1 bis 4 vorgesehen Verwaltungs-
-abgaben für jede nicht bestandene Lenker-
-prüfung um je 50%.
-B. Aufhebung von sachlichen Beschränkungen der
-Gültigkeit, wenn damit die Einholung eines
-Gutachtens verbunden ist .......................... 180
-C. Für Bewerber um eine Lenkerberechtigung, für
-die Familienbeihilfe bezogen wird oder die als
-Kriegsbeschädigte eine Beschädigtenrente be-
-ziehen oder für Körperbehinderte, deren Er-
-werbsfähigkeit um zumindest 25 vH vermindert
-ist, ermäßigen sich die Gebührensätze nach
-Punkt A und B um ein Drittel. Die zu entrich-
-tenden Gebühren sind auf volle Schillingbeträge
-aufzurunden.
-321. Ausstellung eines neuen Führerscheines oder Vor-
-nahme von Ergänzungen in einem Führerschein (§ 71
-Abs. 3 KFG 1967) ..................................... 120
-322. Wiederausfolgung eines Führerscheines nach Ablauf
-der Zeit, für die die Lenkerberechtigung vorüber-
-gehend entzogen wurde (§ 74 Abs. 2 KFG 1967) ......... 120
-323. Gestatten des Verwendens von Fahrzeugen mit aus-
-ländischem Kennzeichen ohne einen internationalen
-Zulassungsschein oder Führerschein (§ 79 Abs. 2
-KFG 1967) ............................................ 120
-324. Ausstellung eines internationalen Führerscheines
-oder Zulassungsscheines (§ 81 Abs. 1 und 2 KFG
-1967) oder Bestätigung durch die Behörde (§ 81
-Abs. 7 KFG 1967) ..................................... 180
+320. (aufgehoben durch BGBl. II Nr. 319/1997)
+321. (aufgehoben durch BGBl. II Nr. 319/1997)
+322. (aufgehoben durch BGBl. II Nr. 319/1997)
+323. (aufgehoben durch BGBl. II Nr. 319/1997)
+324. Ausstellung eines internationalen Zulassungsscheines
+(§ 81 Abs. 1 KFG 1967) ............................. 180
 325. Erteilung der Bewilligung der Verwendung von
 Fahrzeugen mit ausländischem Kennzeichen, deren
 Abmessungen, Gesamtgewichte oder Achslasten
@@ -2788,14 +2724,14 @@ die Lenkerprüfung (§ 126 Abs. 4
 KFG 1967) ............................................ 120
 359. Erteilung der Bewilligung, ein Kraft-
 fahrzeug oder einen Anhänger, die vor
-dem Inkrafttreten des KFG 1967 zum
-Verkehr zugelassen worden sind
-und die zwar den bisherigen Vorschriften,
+dem Inkrafttreten des KFG 1967 zum Ver-
+kehr zugelassen worden sind und die
+zwar den bisherigen Vorschriften,
 aber nicht den Bestimmungen des KFG 1967
 und den auf Grund dieses Bundesgesetzes
-erlassenen Verordnungen entsprechen, sowie
-Fahrzeuge, die kraftfahrrechtlichen Vor-
-schriften, die nach ihrer erstmaligen
+erlassenen Verordnungen entsprechen,
+sowie Fahrzeuge, die kraftfahrrechtlichen
+Vorschriften, die nach ihrer erstmaligen
 Zulassung in Kraft treten, nicht
 entsprechen, weiterhin in ihrem bis-
 herigen Zustand auf Straßen mit
@@ -2813,7 +2749,7 @@ ordnung festgesetzt ist (§ 63 Abs. 2
 KDV 1967) ............................................ 300
 362. Erteilung der Genehmigung des Bauart-
 musters einer Verpackung (Versandstück-
-muster) (§ 5 Abs. 1 GGSt., BGBl. Nr. 209/1979) ........ 750
+muster) (§ 5 Abs. 1 GGSt., BGBl. Nr. 209/1979) ....... 750
 363. Erteilung der Genehmigung des Bauart-
 musters einer Verpackung (Versandstück-
 muster) durch Gültigkeitserklärung aus-
@@ -2825,8 +2761,8 @@ Verpackung durch Gültigkeitserklärung
 ausländischer Zeugnisse (§ 5 Abs. 9
 GGSt.) ............................................... 250
 366. Erteilung der Ausnahmegenehmigung einer
-Verpackung oder eines
-Versandstückes (§ 6 GGSt.) ........................... 800
+Verpackung oder eines Versandstückes
+(§ 6 GGSt.) .......................................... 800
 367. Erteilung der Genehmigung des Bauart-
 musters eines Containers (§ 9 GGSt.) ................. 750
 368. Erteilung der Genehmigung des Bauart-
@@ -2897,6 +2833,26 @@ b) im örtlichen Wirkungsbereich von
 mehr als zwei Landeshauptmännern .................. 1 600
 380. Erteilung der Ermächtigung zur be-
 sonderen Ausbildung (§ 40 Abs. 6 GGSt.) .............. 800
+380a. Erteilung einer Lenkberechtigung (§ 5 Abs. 4 des
+Führerscheingesetzes - FSG, BGBl. I Nr. 120/1997) .. 200
+380b. Ausdehnung einer Lenkberechtigung auf weitere der im
+§ 2 Abs. 1 FSG angeführten Klassen oder Unterklassen
+oder Aufhebung einer Beschränkung des Umfanges einer
+Lenkberechtigung (§ 5 Abs. 6 FSG) .................. 180
+380c. Durchführung von Ergänzungen in einem Führerschein
+(§ 13 Abs. 2 FSG) oder Ausstellung eines neuen
+Führerscheines (Duplikates) (§ 15 Abs. 2 FSG) ...... 180
+380d. Erteilung einer Lenkberechtigung an den Besitzer
+einer Heereslenkberechtigung (§ 22 Abs. 7 FSG) oder
+an den Besitzer einer in einem Nicht-EWR-Staat
+erteilten Lenkberechtigung (§ 23 Abs. 3 FSG) ....... 180
+380e. Wiederausfolgung eines Führerscheines nach Auflauf
+der Entziehungsdauer (§ 28 Abs. 1 FSG) ............. 180
+380f. Ausstellung eines Mopedausweises durch eine vom
+Landeshauptmann gemäß § 31 Abs. 2 FSG ermächtigte
+Behörde (§ 31 Abs. 3 FSG) .......................... 180
+380g. Ausstellung eines internationalen Führerscheines
+(§ 33 Abs. 1 FSG) .................................. 180
 
 ## Anl. 2/18
 <!-- {"label":"Anl. 2/18","id":"NOR12060886","since":"1983-03-01"} -->
