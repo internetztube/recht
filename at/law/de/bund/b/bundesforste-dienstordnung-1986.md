@@ -207,7 +207,7 @@ Bezüge
 (4) Außer den Monatsbezügen gebührt dem Bediensteten für jedes Kalendervierteljahr eine Sonderzahlung in der Höhe von 50 vH des Monatsbezuges, der ihm für den Monat der Auszahlung zusteht. Steht ein Bediensteter während des Kalendervierteljahres, für das die Sonderzahlung gebührt, nicht ununterbrochen im Genuß des vollen Monatsbezuges, so gebührt ihm als Sonderzahlung nur der entsprechende Teil. Als Monat der Auszahlung gilt bei Ausscheiden aus dem Dienstverhältnis jedenfalls der Monat des Ausscheidens.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12104643","since":"1990-04-01","amended_by":"BGBl. Nr. 180/1990"} -->
+<!-- {"label":"§ 21","id":"NOR12105397","since":"1991-01-01","amended_by":"BGBl. Nr. 23/1991"} -->
 
 Gehalt
 § 21. (1) Das Gehalt des Bediensteten wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt.
@@ -219,36 +219,36 @@ Ge- A B C D
 halts- -------------------------------------------------------------
 stufe Schilling
 --------------------------------------------------------------------
-1 17 647 13 484 11 903 10 645
-2 18 049 13 764 12 104 10 828
-3 18 447 14 042 12 306 11 008
-4 18 848 14 333 12 507 11 191
-5 19 250 14 624 12 707 11 374
-6 19 832 15 236 13 140 11 737
-7 20 416 15 845 13 391 11 949
-8 20 993 16 457 13 639 12 158
-9 21 577 17 065 13 889 12 373
-10 22 157 17 676 14 141 12 582
-11 22 900 18 284 14 402 12 805
-12 23 642 18 762 14 661 13 030
-13 24 382 19 237 14 930 13 259
-14 25 124 19 712 15 207 13 487
-15 25 867 20 186 15 475 13 717
-16 26 609 20 662 15 751 13 944
-17 27 351 21 138 16 022 14 180
-18 28 094 21 614 16 293 14 415
-19 29 551 22 730 17 010 14 976
-20 31 013 23 848 17 727 15 551
+1 18 688 14 280 12 605 11 273
+2 19 114 14 576 12 818 11 467
+3 19 535 14 870 13 032 11 657
+4 19 960 15 179 13 245 11 851
+5 20 386 15 487 13 457 12 045
+6 21 002 16 135 13 915 12 429
+7 21 621 16 780 14 181 12 654
+8 22 232 17 428 14 444 12 875
+9 22 850 18 072 14 708 13 103
+10 23 464 18 719 14 975 13 324
+11 24 251 19 363 15 252 13 560
+12 25 037 19 869 15 526 13 799
+13 25 821 20 372 15 811 14 041
+14 26 606 20 875 16 104 14 283
+15 27 393 21 377 16 388 14 526
+16 28 179 21 881 16 680 14 764
+17 28 965 22 385 16 967 15 017
+18 29 752 22 889 17 254 15 265
+19 31 295 24 071 18 014 15 860
+20 32 843 25 255 18 773 16 469
 (3) Das Gehalt beginnt, soweit im folgenden nicht anderes bestimmt ist, mit der Gehaltsstufe 1.
 (4) Dem Bediensteten der Verwendungsgruppe D gebührt bis zur Vollendung des 18. Lebensjahres anstelle des Gehaltes nach den Abs. 1 und 2 ein Gehalt in nachstehender Höhe:
--------------------------------------------------------
+---------------------------
 vom bis zum
 --------------------------- Schilling
 vollendeten Lebensjahr
 -------------------------------------------------------
--- 16 5 429
-16 17 7 681
-17 18 9 905
+-- 16 5 749
+16 17 8 134
+17 18 10 489
 (5) Abweichend von den Abs. 1 bis 4 ist das Gehalt der sonstigen Bediensteten bis zur Vollendung des 18. Lebensjahres nach dem Gehalt der Gehaltsstufe 1 abzüglich des Unterschiedsbetrages zwischen den Gehaltsstufen 1 und 2 zu bemessen.
 
 ## § 22
@@ -271,14 +271,14 @@ vollendeten Lebensjahr
 (BGBl. Nr. 384/1977, Art. I Z 2)
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12103773","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 24","id":"NOR12105391","since":"1991-01-01","amended_by":"BGBl. Nr. 23/1991"} -->
 
 Dienstalterszulage
 § 24. (1) Den Bediensteten gebührt nach zwei in der höchsten Gehaltsstufe ihrer Verwendungsgruppe verbrachten Jahren eine Dienstalterszulage.
-(2) Die Dienstalterszulage beträgt in der Verwendungsgruppe A 1 598 S, in der Verwendungsgruppe B 1 380 S, in der Verwendungsgruppe C 944 S und in der Verwendungsgruppe D 797 S. Sie erhöht sich nach vier in der höchsten Gehaltsstufe verbrachten Jahren auf das doppelte Ausmaß der vorgenannten Beträge.
+(2) Die Dienstalterszulage beträgt in der Verwendungsgruppe A 1 692 S, in der Verwendungsgruppe B 1 461 S, in der Verwendungsgruppe C 1 000 S und in der Verwendungsgruppe D 844 S. Sie erhöht sich nach vier in der höchsten Gehaltsstufe verbrachten Jahren auf das doppelte Ausmaß der vorgenannten Beträge.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR12103774","since":"1990-01-01","amended_by":"BGBl. Nr. 738/1988"} -->
+<!-- {"label":"§ 25","id":"NOR12105392","since":"1991-01-01","amended_by":"BGBl. Nr. 23/1991"} -->
 
 Verwendungszulagen
 § 25. (1) Bediensteten, die durch schriftliche Verfügung der Generaldirektion mit einem der im Abs. 3 genannten Arbeitsplätze definitiv betraut werden, gebührt für die Dauer der Betrauung mit dem Arbeitsplatz eine Verwendungszulage.
@@ -314,23 +314,23 @@ dungs- I----------I mit Errei- I------------------------------------
 stufe ISchilling I chen der I Schilling
 I IGehaltsstufeI
 --------+----------+------------+------------------------------------
-A 1 11 219 12 14 821 18 710 22 602 26 487 28 431
-A 2 8 015 10, 10 917 14 034 17 152 20 269 23 388
+A 1 11 881 12 15 695 19 814 23 936 28 050 30 108
+A 2 8 488 10, 11 561 14 862 18 164 21 465 24 768
 2. Jahr
-A 3 3 235 10 4 170 5 200 6 239 7 271 8 304
+A 3 3 426 10 4 416 5 507 6 607 7 700 8 794
 ---------------------------------------------------------------------
-B 1 6 585 13 10 695 14 631 18 741 - -
-B 2 4 911 13 5 909 6 819 7 825 8 829 9 331
-B 3 2 739 13 3 497 4 196 4 957 5 710 -
-B 4 1 645 10 1 910 2 170 2 345 - -
-B 5 1 356 10 1 582 1 808 2 031 2 254 -
+B 1 6 974 13 11 326 15 494 19 847 - -
+B 2 5 201 13 6 258 7 221 8 287 9 350 9 882
+B 3 2 901 13 3 703 4 444 5 249 6 047 -
+B 4 1 742 10 2 023 2 298 2 483 - -
+B 5 1 436 10 1 675 1 915 2 151 2 387 -
 ---------------------------------------------------------------------
-C 1 2 115 13 2 488 3 003 3 511 4 022 4 532
-C 2 1 868 15 2 332 2 917 3 497 3 788 -
-C 3 1 122 13 1 575 2 082 2 593 3 103 -
-C 4 435 13 653 872 1 091 1 307 -
+C 1 2 240 13 2 635 3 180 3 718 4 259 4 799
+C 2 1 978 15 2 470 3 089 3 703 4 011 -
+C 3 1 188 13 1 668 2 205 2 746 3 286 -
+C 4 461 13 692 923 1 155 1 384 -
 ---------------------------------------------------------------------
-D 1 554 10 800 1 051 1 298 1 545 -
+D 1 587 10 847 1 113 1 375 1 636 -
 (5) Die Verwendungszulage der Bediensteten der Verwendungsstufe D 1
 - 1. des Dienstzweiges „Forstbetriebs- und Forstschutzdienst'' und
 - 2. des Mittleren Dienstes, die geschäftsplanmäßig mit der Lohnverrechnung betraut sind,
@@ -358,7 +358,7 @@ erhöht sich um 50 vH.
 (7) Die für die Vertragsbediensteten des Bundes geltenden gesetzlichen Bestimmungen über den Zeitpunkt der Vorrückung sind auf die Vorrückung in höhere Zulagenstufen sinngemäß anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12104270","since":"1990-01-01","amended_by":"BGBl. Nr. 500/1989"} -->
+<!-- {"label":"§ 28","id":"NOR12105393","since":"1991-01-01","amended_by":"BGBl. Nr. 23/1991"} -->
 
 **Zuschläge zu den Verwendungszulagen**
 § 28. (1) Den Bediensteten, auf die § 14 Abs. 1 anzuwenden ist, gebührt nach Maßgabe der folgenden Bestimmungen ein Zuschlag zur Verwendungszulage. Die Höhe dieses Zuschlages richtet sich nach dem Grad der Arbeitsbelastung.
@@ -391,36 +391,36 @@ erhöht sich um 50 vH.
 (11) Bediensteten des höheren forsttechnischen Dienstes der Verwendungsstufe A 3 gebührt ein Zuschlag zur Verwendungszulage nur, wenn die Anzahl der für den Bediensteten sich aus den vorstehenden Bestimmungen ergebenden Punkte mindestens 30 beträgt. Bediensteten des gehobenen Forstdienstes der Verwendungsstufe B 5 gebührt ein Zuschlag zur Verwendungszulage nur, wenn die Anzahl der für den Bediensteten sich aus den vorstehenden Bestimmungen ergebenden Punkte mindestens 6 beträgt.
 (12) Der Zuschlag zur Verwendungszulage beträgt
 - 1. für Oberforstmeister
-  - a) bis einschließlich des 950. Punktes 20,40 S,
-  - b) ab dem 951. Punkt 4,10 S
-für jeden vollen Punkt;
+  - a) bis einschließlich des 950. Punktes 21,60 S,
+  - b) ab dem 951. Punkt 4,30 S
+für jeden vollen Punkt,
 - 2. für Bedienstete der Verwendungsstufe A 3
-  - a) bis einschließlich des 50. Punktes 109,10 S,
-  - b) vom 51. bis einschließlich 65. Punkt 159,80 S,
-  - c) vom 66. bis einschließlich 80. Punkt 246,90 S,
-  - d) vom 81. bis einschließlich 95. Punkt 123,50 S und
-  - e) ab dem 96. Punkt 72,60 S
-für jeden vollen Punkt;
+  - a) bis einschließlich des 50. Punktes 115,50 S,
+  - b) vom 51. bis einschließlich 65. Punkt 169,20 S,
+  - c) vom 66. bis einschließlich 80. Punkt 261,50 S,
+  - d) vom 81. bis einschließlich 95. Punkt 130,80 S und
+  - e) ab dem 96. Punkt 76,90 S
+für jeden vollen Punkt,
 - 3. für Bedienstete des gehobenen Forstdienstes und Bedienstete, die mit der Leitung eines Sägewerkes betraut sind,
-  - a) bis einschließlich des 6. Punktes 116,30 S,
-  - b) für den 7. Punkt 232,50 S,
-  - c) vom 8. bis einschließlich 10. Punkt 464,60 S,
-  - d) vom 11. bis einschließlich 13. Punkt 697,30 S,
-  - e) für den 14. und 15. Punkt 522,70 S,
-  - f) vom 16. bis einschließlich 20. Punkt 348,50 S und
-  - g) ab dem 21. Punkt 232,50 S
-für jeden vollen Punkt;
-- 4. für Bedienstete der Verwendungsstufe D 1 134,40 S für jeden vollen Punkt.
+  - a) bis einschließlich des 6. Punktes 123,20 S,
+  - b) für den 7. Punkt 246,20 S,
+  - c) vom 8. bis einschließlich 10. Punkt 492,00 S,
+  - d) vom 11. bis einschließlich 13. Punkt 738,40 S,
+  - e) für den 14. und 15. Punkt 553,50 S,
+  - f) vom 16. bis einschließlich 20. Punkt 369,10 S und
+  - g) ab dem 21. Punkt 246,20 S
+für jeden vollen Punkt,
+- 4. für Bedienstete der Verwendungsstufe D 1 142,30 S für jeden vollen Punkt.
 (13) Bei einer Änderung der Verwendung oder der Grundlagen für die Zuschlagsermittlung, die eine Änderung oder den Wegfall der für die Ermittlung des Zuschlages maßgebenden Punktezahl bewirkt, ist der Zuschlag zur Verwendungszulage ab dem auf die Änderung folgenden Monatsersten neu zu bemessen beziehungsweise einzustellen.
 (14) Wird eine Tätigkeit, für die ein Zuschlag zur Verwendungszulage gebührt, von einem Bediensteten nur vorübergehend oder vertretungsweise, mindestens aber durch einen Zeitraum von zwei Monaten versehen, so gebührt ihm für die Dauer der Ausübung dieser Tätigkeit, sofern der für diese Tätigkeit vorgesehene Zuschlag zur Verwendungszulage höher ist als jener, der dem Bediensteten zusteht, eine Ergänzungszulage in der Höhe des Unterschiedsbetrages zwischen diesen Zuschlägen zu den Verwendungszulagen.
 (15) Übt ein Bediensteter eine Tätigkeit auf einem anderen Arbeitsplatz vorübergehend, jedoch nicht vertretungsweise, aber zur Unterstützung des Bediensteten, der mit der Wahrnehmung der Aufgaben dieses Arbeitsplatzes betraut ist, aus, so tritt aus diesem Anlaß in den Zuschlägen zur Verwendungszulage beider Bediensteter keine Änderung ein.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR12104261","since":"1990-01-01","amended_by":"BGBl. Nr. 500/1989"} -->
+<!-- {"label":"§ 29","id":"NOR12105394","since":"1991-01-01","amended_by":"BGBl. Nr. 23/1991"} -->
 
 Dienstzulage
 § 29. (1) Den Bediensteten des gehobenen Forstdienstes, die mit der hauptverantwortlichen Leitung der Kanzlei einer Dienststelle betraut sind und die hiefür erforderlichen Kenntnisse durch Absolvierung eines Ausbildungslehrganges erworben haben, gebührt eine Dienstzulage.
-(2) Der Grundbetrag der Dienstzulage beträgt 2 179 S; er erhöht sich um den Betrag von 11,60 S für jeden Zuschlagspunkt, auf den der jeweilige Dienststellenleiter gemäß § 28 Anspruch hat beziehungweise hätte, wobei jedoch § 28 Abs. 6 nicht anzuwenden ist.
+(2) Der Grundbetrag der Dienstzulage beträgt 2 308 S; er erhöht sich um den Betrag von 12,30 S für jeden Zuschlagspunkt, auf den der jeweilige Dienststellenleiter gemäß § 28 Anspruch hat beziehungweise hätte, wobei jedoch § 28 Abs. 6 nicht anzuwenden ist.
 (3) Auf die Einstellung der Dienstzulage ist § 28 Abs. 1 anzuwenden.
 (4) Ist das jeweilige Gehalt (einschließlich der in Z 1 angeführten Zulagen) eines im Abs. 1 angeführten Bediensteten, der sich in der Gehaltsstufe 6 oder in einer höheren Gehaltsstufe befindet, niedriger als das Gehalt (einschließlich der in Z 2 angeführten Zulagen und erhöht um die im Abs. 5 angeführten Beträge), das einem Bediensteten mit gleich langer, für die Vorrückung maßgebender Gesamtdienstzeit in der Verwendungsstufe B 3 zukommen würde, so gebührt dem Bediensteten eine Ergänzungszulage auf dieses Gehalt (einschließlich der in Z 2 angeführten Zulagen).
 Für die Ermittlung der Ergänzungszulage sind zu berücksichtigen:
@@ -704,7 +704,7 @@ so ist der Berechnung der Urlaubsentschädigung jenes Beschäftigungsausmaß zug
 (BGBl. Nr. 384/1977, Art. I Z 3)
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR12104694","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
+<!-- {"label":"§ 56","id":"NOR12105398","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Karenzurlaub
 § 56. (1) Dem Bediensteten kann auf sein Ansuchen ein Urlaub unter Entfall der Bezüge (Karenzurlaub) gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
@@ -779,7 +779,7 @@ Pflegeurlaub
 § 61. Fallen die Umstände, durch die die Dienstenthebung des Bediensteten veranlaßt wurde, weg, so hat der zu ihrer Verhängung Befugte die Enthebung vom Dienst aufzuheben.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR12102132","since":"1986-06-12"} -->
+<!-- {"label":"§ 62","id":"NOR12105399","since":"1991-01-01"} -->
 
 **ABSCHNITT V**
 **AUFLÖSUNG DES DIENSTVERHÄLTNISSES**
@@ -848,7 +848,7 @@ Vorzeitige Auflösung des Dienstverhältnisses
 (5) Ein wichtiger Grund, der den Bediensteten zur vorzeitigen Auflösung des Dienstverhältnisses (Austritt) berechtigt, liegt insbesondere vor, wenn der Bedienstete zur Dienstleistung unfähig wird oder die Dienstleistung ohne Schaden für seine Gesundheit nicht mehr fortsetzen kann.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR12104659","since":"1990-07-01","amended_by":"BGBl. Nr. 408/1990"} -->
+<!-- {"label":"§ 67","id":"NOR12105400","since":"1991-01-01","amended_by":"BGBl. Nr. 24/1991"} -->
 
 Abfertigung
 § 67. (1) Dem Bediensteten gebührt beim Enden des Dienstverhältnisses nach Maßgabe der folgenden Bestimmungen eine Abfertigung.
@@ -1245,9 +1245,9 @@ I Schilling
 § 93. Bedienstete, die am 13. März 1938 in einem Vertragsverhältnis bei einem Betrieb gestanden sind, der über den Eigentumsstand der Österreichischen Bundesforste am 13. März 1938 hinaus im Zuge der Liquidierung der Reichsforstverwaltung oder durch besondere Verfügung in das Eigentum oder in die Verwaltung der Österreichischen Bundesforste übernommen werden, sind auf ihr Verlangen so zu behandeln, als ob sie während ihrer gesamten Beschäftigung in diesem Betrieb in einem Dienstverhältnis zu den Österreichischen Bundesforsten gestanden wären. Stellen sie dieses Verlangen nicht, so können mit ihnen unter Berücksichtigung der bisherigen Vertragsbestimmungen von diesem Bundesgesetz abweichende Sondervereinbarungen getroffen werden.
 
 ## § 93a
-<!-- {"label":"§ 93a","id":"NOR12104645","since":"1990-04-01","amended_by":"BGBl. Nr. 180/1990"} -->
+<!-- {"label":"§ 93a","id":"NOR12105396","since":"1991-01-01","amended_by":"BGBl. Nr. 23/1991"} -->
 
-§ 93a. (1) Das monatliche Sonderentgelt (mit Ausnahme allfälliger Zulagen) jener vollbeschäftigten Bediensteten, mit denen vor dem 1. April 1990 gemäß § 70 ein Sondervertrag abgeschlossen worden ist, wird ab 1. April 1990 um 350 S erhöht. Das monatliche Sonderentgelt (mit Ausnahme allfälliger Zulagen) jener teilbeschäftigten Bediensteten, mit denen vor dem 1. April 1990 gemäß § 70 ein Sondervertrag abgeschlossen worden ist, wird ab 1. April 1990 um jenen Hundertsatz des Betrages von 350 S erhöht, der ihrem Beschäftigungsausmaß entspricht.
+§ 93a. (1) Das monatliche Sonderentgelt (mit Ausnahme der Haushaltszulage) jener Bediensteten, mit denen vor dem 1. Jänner 1991 gemäß § 70 ein Sondervertrag abgeschlossen worden ist, wird ab 1. Jänner 1991 um 5,9% erhöht.
 (2) Ergeben sich bei der Anwendung des Abs. 1 im Endergebnis Restbeträge von 50 g und mehr, so sind diese auf volle Schillingbeträge aufzurunden. Ergeben sich jedoch im Endergebnis Restbeträge von weniger als 50 g, so sind diese zu vernachlässigen. Die nach den Abs. 1 erforderlichen Maßnahmen bedürfen nicht der im § 70 vorgesehenen Genehmigung des Bundeskanzlers und des Bundesministers für Finanzen.
 (3) Eine Erhöhung nach Abs. 1 ist jedoch nur dann vorzunehmen, wenn
 - 1. sich diese Erhöhung nicht bereits aus dem Sondervertrag ergibt oder
