@@ -277,7 +277,7 @@ Beginn des Bezuges
 (2) Waren jedoch die Voraussetzungen für den Anspruch auf Arbeitslosengeld bereits ab einem Samstag, Sonntag oder gesetzlichen Feiertag erfüllt und hat der Anspruch während dieses Samstages, Sonntages oder gesetzlichen Feiertages gemäß § 16 nicht geruht, so gebührt das Arbeitslosengeld rückwirkend ab dem betreffenden Samstag, Sonntag bzw. gesetzlichen Feiertag, sofern der Arbeitslose seinen Anspruch am darauffolgenden Werktag geltend gemacht hat.
 
 ## Art. 2 § 18
-<!-- {"label":"Art. 2 § 18","id":"NOR12115446","since":"1998-01-01","amended_by":"BGBl. I Nr. 6/1998"} -->
+<!-- {"label":"Art. 2 § 18","id":"NOR12114841","since":"1998-08-01","amended_by":"BGBl. I Nr. 148/1998"} -->
 
 **Dauer des Bezuges**
 § 18. (1) Das Arbeitslosengeld wird für 20 Wochen gewährt. Es wird für 30 Wochen gewährt, wenn in den letzten fünf Jahren vor Geltendmachung des Anspruches arbeitslosenversicherungspflichtige Beschäftigungen in der Dauer von 156 Wochen nachgewiesen werden.
@@ -309,6 +309,7 @@ Die Maßnahme ist mit Bescheid anzuerkennen, wobei nur das betreffende Unternehm
 - d) der Arbeitslose sich einer Ausbildung im Rahmen der Arbeitsmarktförderung unterzieht oder deshalb nicht unterzieht, weil vom Arbeitsmarktservice keine geeignete Ausbildung angeboten werden kann.
 Ist ein Betrieb während des Karenzurlaubes aus Anlaß der Elternschaft endgültig geschlossen worden oder hat ein Arbeitsloser auf Grund der Insolvenz des Arbeitgebers seinen berechtigten vorzeitigen Austritt erklärt, so ist dies einer Beschäftigungsaufnahme mit anschließender Kündigung durch den Arbeitgeber (lit. a und b) gleichzuhalten.
 (9) An die gemäß Abs. 6 lit. a in Verbindung mit Abs. 7 lit. b zu errichtende Einrichtung für die Nahrungs- und Genußmittelbranche sind von der Wirtschaftskammer Österreich für zuletzt in Betrieben mit höchstens 20 Arbeitnehmern beschäftigte Arbeitslose insgesamt 12,5 Millionen Schilling und für zuletzt in Betrieben mit mehr als 20 Arbeitnehmern beschäftigte Arbeitslose insgesamt 60 Millionen Schilling bis 31. Oktober 1995 einzuzahlen. Der Eintritt in Maßnahmen der Einrichtung für die Nahrungs- und Genußmittelbranche kann bis 31. Dezember 1998 erfolgen.
+(10) Arbeitslosengeld mit Verlängerung der Bezugsdauer gemäß Abs. 5 ist zu gewähren, wenn der Arbeitslose an einer von der Landesgeschäftsstelle anerkannten Maßnahme einer Einrichtung der beruflichen Rehabilitation teilnimmt. Die Maßnahme ist bei Erfüllung der Voraussetzungen des Abs. 6 lit. b und c mit Bescheid anzuerkennen, wobei nur die Einrichtung, die sie durchführt, Parteistellung hat.
 
 ## Art. 2 § 19
 <!-- {"label":"Art. 2 § 19","id":"NOR12113786","since":"1997-07-01","amended_by":"BGBl. I Nr. 47/1997"} -->
