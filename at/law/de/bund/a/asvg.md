@@ -268,6 +268,29 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 1. die Versuchsbetriebe der land- und forstwirtschaftlichen Schulen;
 - 2. die Umschulungs-, Nachschulungs- und sonstigen beruflichen Ausbildungslehrgänge der Sozialversicherungsträger sowie der Standes- und Interessenvertretungen, alle diese, soweit sie für die Dienstnehmer und Dienstgeber in der Land- und Forstwirtschaft in Betracht kommen.
 
+## § 29
+<!-- {"label":"§ 29","id":"NOR12093469","since":"1996-05-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Sachliche Zuständigkeit der Träger der Pensionsversicherung.**
+§ 29. (1) Zur Durchführung der Pensionsversicherung der Arbeiter sind, unbeschadet des § 17 Abs. 3 über die Weiterversicherung und der §§ 245 und 246 über die Leistungszugehörigkeit und Leistungszuständigkeit, sachlich zuständig:
+- 1. die Pensionsversicherungsanstalt der Arbeiter, soweit nicht einer der unter Z 2 oder 3 genannten Versicherungsträger zuständig ist;
+- 2. die Versicherungsanstalt der österreichischen Eisenbahnen für die bei ihr oder der Betriebskrankenkasse der Wiener Verkehrsbetriebe in der Krankenversicherung pflichtversicherten Personen;
+- 3. die Versicherungsanstalt des österreichischen Bergbaues hinsichtlich aller in knappschaftlichen und diesen gleichgestellten Betrieben beschäftigten Arbeiter, wobei auf Beschäftigte, die wesentlich bergmännische oder diesen gleichgestellte Tätigkeiten im Sinne der Anlagen 9 und 10 zu diesem Bundesgesetz ausführen, der Abschnitt IV des Vierten Teiles dieses Bundesgesetzes Anwendung findet.
+(2) Zur Durchführung der Pensionsversicherung der Angestellten sind, unbeschadet des § 17 Abs. 3 über die Weiterversicherung und der §§ 245 und 246 über die Leistungszugehörigkeit und Leistungszuständigkeit, sachlich zuständig:
+- 1. die Pensionsversicherungsanstalt der Angestellten, soweit nicht der unter Z 2 genannte Versicherungsträger zuständig ist;
+- 2. die Versicherungsanstalt des österreichischen Bergbaues hinsichtlich aller in knappschaftlichen und diesen gleichgestellten Betrieben beschäftigten Angestellten, wobei auf Beschäftigte, die wesentlich bergmännische oder diesen gleichgestellte Tätigkeiten im Sinne der Anlagen 9 und 10 zu diesem Bundesgesetz ausführen, der Abschnitt IV des Vierten Teiles dieses Bundesgesetzes Anwendung findet.
+(3) Zur Durchführung der Pensionsversicherung der Arbeiter und der Pensionsversicherung der Angestellten ist, unbeschadet des § 17 Abs. 3 über die Weiterversicherung und des § 245 über die Leistungszugehörigkeit, hinsichtlich der Bezieher einer Sonderunterstützung gemäß § 1 Abs. 1 oder Art. V Abs. 7 des Sonderunterstützungsgesetzes, BGBl. Nr. 642/1973, in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996, die Versicherungsanstalt des österreichischen Bergbaues sachlich zuständig.
+
+## § 30
+<!-- {"label":"§ 30","id":"NOR12093470","since":"1996-05-01","amended_by":"BGBl. Nr. 411/1996"} -->
+
+**Örtliche Zuständigkeit der Gebietskrankenkassen**
+§ 30. (1) Die örtliche Zuständigkeit der Gebietskrankenkassen richtet sich, soweit in den Abs. 3 bis 5, im § 11 Abs. 2 und im § 16 Abs. 5 nichts anderes bestimmt wird, nach dem Beschäftigungsort des Versicherten, bei selbständig Erwerbstätigen nach dem Standort des Betriebes bzw. in Ermangelung eines solchen nach dem Wohnsitz.
+(2) Beschäftigungsort ist der Ort, an dem die Beschäftigung ausgeübt wird. Wird eine Beschäftigung abwechselnd an verschiedenen Orten ausgeübt, aber von einer festen Arbeitsstätte aus, so gilt diese als Beschäftigungsort. Wird eine Beschäftigung ohne feste Arbeitsstätte ausgeübt, so gilt der Wohnsitz des Versicherten als Beschäftigungsort. Der Beschäftigungsort von Hausgehilfen, die beim Dienstgeber wohnen, ist der Wohnsitz des Dienstgebers. Hat der Dienstgeber mehrere Wohnsitze, so ist der Wohnsitz maßgebend, an dem der Dienstgeber den überwiegenden Teil des Jahres verbringt.
+(3) Die örtliche Zuständigkeit der Gebietskrankenkassen richtet sich für die im § 3 Abs. 2 lit. a, c und d genannten Personen nach dem Sitz des Unternehmens, für die im § 3 Abs. 2 lit. e genannten Personen nach dem Sitz der Entwicklungshilfeorganisation bzw. des Rechtsträgers gemäß § 12 Abs. 3 des Zivildienstgesetzes, für die im § 4 Abs. 3 Z. 1 genannten Personen nach dem Ort der Niederlassung, für die im § 4 Abs. 1 Z 12 sowie Abs. 3 Z 2 bis 4, 6 bis 9 und 11 sowie § 8 Abs. 1 Z. 1 und 4 lit. d genannten Personen, mit Ausnahme der Auslandsdienstleistenden gemäß § 12b des Zivildienstgesetzes, nach dem Wohnsitz des Pflichtversicherten, für die im § 8 Abs. 1 Z. 4 lit. a bis c genannten Personen nach dem Standort des Betriebes bzw. in Ermangelung eines solchen nach dem Wohnsitz.
+(4) Für die nach § 8 Abs. 1 Z. 1 lit. c Pflichtversicherten richtet sich die örtliche Zuständigkeit der Gebietskrankenkasse nach dem Wohnsitz des Wehrpflichtigen; ist ein solcher nicht gegeben, ist die Wiener Gebietskrankenkasse örtlich zuständig.
+(5) Die für das Land Wien bestehende Gebietskrankenkasse ist ausschließliche Trägerin der Krankenversicherung aller im § 3 Abs. 2 lit. f genannten Personen.
+
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12093472","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
 
