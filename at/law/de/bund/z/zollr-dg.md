@@ -450,8 +450,7 @@ Zu Art. 12 ZK
 <!-- {"label":"§ 43","id":"NOR12056738","since":"1999-01-01"} -->
 
 Zu Art. 18 ZK
-§ 43. (1) Der Gegenwert des ECU in österreichischen Schillingen ist der im Amtsblatt der Europäischen Gemeinschaften, Reihe C, jeweils kundgemachte Gegenwert.
-(2) Soweit das Zollrecht eine Rundung von Gegenwerten sonstiger in ECU bestimmter Werte zuläßt, kann der Bundesminister für Finanzen mit Verordnung diese Gegenwerte in österreichischen Schillingen festsetzen.
+§ 43. Soweit das Zollrecht eine Rundung bei der Umrechnung eines in Euro ausgedrückten Betrages in Schilling zuläßt, kann der Bundesminister für Finanzen mit Verordnung die gerundeten Gegenwerte festsetzen.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR12053848","since":"1995-01-01"} -->
@@ -978,7 +977,7 @@ ist im Sinne des Artikels 49 der Zollbefreiungsverordnung die Einfuhrabgabenfrei
 <!-- {"label":"§ 97a","id":"NOR12056741","since":"1999-01-01"} -->
 
 Ausnahmeregelung bei Freigrenzen für Reisende
-§ 97a. Der Bundesminister für Finanzen wird ermächtigt, den Reisefreibetrag für Waren, die von Reisenden eingeführt werden, die in das Anwendungsgebiet über eine Landgrenze zu anderen Staaten als den Mitgliedstaaten und den EFTA-Staaten einreisen, mit Verordnung bis auf 75 ECU herabzusetzen.
+§ 97a. Der Bundesminister für Finanzen wird ermächtigt, den Reisefreibetrag für Waren, die von Reisenden eingeführt werden, die in das Anwendungsgebiet über eine Landgrenze zu anderen Staaten als den Mitgliedstaaten und den EFTA-Staaten einreisen, mit Verordnung bis auf 75 Euro herabzusetzen.
 
 ## § 98
 <!-- {"label":"§ 98","id":"NOR12056563","since":"1998-01-01","amended_by":"BGBl. I Nr. 13/1998"} -->
