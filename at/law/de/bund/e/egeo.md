@@ -62,7 +62,7 @@ Die gesetzlichen Vorschriften, nach denen gewisse Sachen dem Verkehr überhaupt 
 Die gesetzlichen Vorschriften sowie die in Staatsverträgen enthaltenen Vereinbarungen, wodurch gewisse Sachen, Rechte und Forderungen der Exekution wegen Geldforderungen oder einem zugunsten von Geldforderungen stattfindenden Sicherungsverfahren ganz entzogen oder derlei Exekutions- und Sicherungsmaßregeln in Ansehung solcher Sachen, Rechte und Forderungen nur in bestimmten Grenzen und unter bestimmten Beschränkungen zugelassen werden, sind in Wirksamkeit geblieben.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12025262","since":"1953-01-18"} -->
+<!-- {"label":"Art. 8","id":"NOR12035828","since":"1992-03-01","amended_by":"BGBl. Nr. 628/1991"} -->
 
 **Artikel VIII.**
 Insbesondere sind unberührt geblieben:
@@ -70,37 +70,12 @@ Insbesondere sind unberührt geblieben:
 - 2. (Entfällt.)
 - 3. (Entfällt.)
 - 4. (Entfällt.)
-- 5. die Vorschriften des Hofdekretes vom 16. Mai 1793, JGS. Nr. 103, über die Beschränkung des gerichtlichen Verbots und der gerichtlichen Exekution auf die während eines Krieges zur Verführung von Staatsgut bestimmten Schiffe und die dazu gehörigen Gerätschaften und auf den Lohn des Schiffsmeisters;
+- 5. (Entfällt.)
 - 6. die Vorschriften der Hofdekrete vom 13. Mai 1814, JGS. Nr. 1086, und vom 15. Februar 1815, JGS. Nr. 1132, über die Beschränkung der gerichtlichen Verbote und Pfändungen während eines vom Bunde mit Privaten abgeschlossenen Lieferungs-, Fracht- oder sonstigen Vertrages;
 - 7. die Vorschriften des Patentes vom 5. November 1837, JGS. Nr. 240, über die Unzulässigkeit eines Verbots oder eines Pfandrechtes auf die für den Postdienst bestimmten Beförderungsmittel, Vorrichtungen und Gerätschaften und auf die den Postanstalten übergebenen, dem Empfänger noch nicht ausgehändigten Sendungen;
 - 8. (Entfällt.)
 - 9. die Vorschriften der kaiserlichen Verordnung vom 19. September 1886, RGBl. Nr. 144, und der Kundmachung des Gesamtministeriums vom 8. November 1886, RGBl. Nr. 151, über die Unzulässigkeit der Pfändung von Fahrbetriebsmitteln fremder Eisenbahnen;
 - 10. (Entfällt.)
-
-## Art. 9
-<!-- {"label":"Art. 9","id":"NOR12025263","since":"1953-01-18"} -->
-
-**Artikel IX.**
-Desgleichen sind unberührt geblieben:
-- 1. (Entfällt.)
-- 2. (Entfällt.)
-- 3. die Vorschriften des Gesetzes vom 23. März 1885, RGBl. Nr. 48, über die Beschränkung der Exekution auf die vom Inhaber eines Pfandleihgewerbes erlegte Kaution;
-- 4. (Entfällt.)
-- 5. die Vorschriften des Hofdekretes vom 21. August 1838, JGS. Nr. 291, über die Unzulässigkeit eines Verbots oder einer gerichtlichen Pfändung auf noch nicht liquide und bei den öffentlichen Kassen noch nicht angewiesene Forderungen mit der aus § 299 der Exekutionsordnung sich ergebenden Änderung;
-- 6. die Vorschriften über die Beschränkung von Verboten und Exekutionen auf Verpflegsbeiträge, Witwengehalte, Versorgungsbeiträge, die von den nachfolgenden Anstalten und Vereinen gewährt werden, und zwar:
-  - a) (Entfällt.)
-  - b) (Entfällt.)
-  - c) von der Witwen- und Waisenpensionsgesellschaft des juridischen Doktorenkollegiums in Wien;
-  - d) von der Witwen- und Waisensozietät des Wiener medizinischen Doktorenkollegiums;
-  - e) (Entfällt.)
-  - f) (Entfällt.)
-- 7. (Entfällt.)
-- 8. (Entfällt.)
-- 9. (Entfällt.)
-- 10. (Entfällt.)
-- 11. (Entfällt.)
-- 12. (Entfällt.)
-- 13. (Entfällt.)
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR12025264","since":"1953-01-18"} -->
@@ -257,10 +232,20 @@ Die Exekution auf Anteile an dem Vermögen einer zum Bergbaubetriebe gegründete
 (Entfällt.)
 
 ## Art. 34
-<!-- {"label":"Art. 34","id":"NOR12025288","since":"1953-01-18"} -->
+<!-- {"label":"Art. 34","id":"NOR12160271","since":"1992-03-01"} -->
 
-**Artikel XXXIV.**
-(Entfällt.)
+**Artikel XXXIV**
+**Schluß- und Übergangsbestimmungen**
+**(Anm.: aus BGBl. Nr. 628/1991 zu Art. VIII und IX, BGBl. Nr. 6/1953)**
+(1) Dieses Bundesgesetz tritt mit 1. März 1992 in Kraft. Es ist auf Exekutionsverfahren anzuwenden, in denen der Exekutionsantrag nach dem 29. Februar 1992 bei Gericht eingelangt ist.
+(2) Für Leistungen, die am Tag des Inkrafttretens dieses Bundesgesetzes oder später fällig werden, gelten die neuen Vorschriften, auch wenn die Exekution bereits vor diesem Zeitpunkt beantragt wurde. Auf Antrag des betreibenden Gläubigers, des Verpflichteten oder des Drittschuldners hat das Exekutionsgericht die Exekutionsbewilligung entsprechend zu ändern.
+(3) Abs. 2 ist auch bei jeder Änderung durch Verordnung nach § 292g EO anzuwenden (Anm.: tritt mit Ablauf des 31. 12. 2003 außer Kraft, vgl. Art. III Z 4, BGBl. I Nr. 31/2003).
+(Anm.: Abs. 4 bis 10 betreffen die Exekutionsordnung)
+(Anm.: Abs. 11 und 12 betreffen die Konkursordnung, die Ausgleichsordnung und die Zivilprozeßordnung)
+(13) Soweit in anderen Bundesgesetzen und Verordnungen auf Bestimmungen verwiesen wird, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+(14) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(15) Verordnungen nach diesem Bundesgesetz können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens mit diesem Bundesgesetz in Kraft treten.
+(Anm.: Abs. 16 Außerkrafttretensbestimmung zur Exekutionsordnung)
 
 ## Art. 35
 <!-- {"label":"Art. 35","id":"NOR12025289","since":"1953-01-18"} -->
