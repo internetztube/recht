@@ -40,6 +40,8 @@ des Gehaltes (einschließlich allfälliger Teuerungszulagen) der Gehaltsstufe 2 
 § 3. Für Bruchteile von Stunden gebührt der verhältnismäßige Teil der Journaldienstzulage.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12103036","since":"1987-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR12109998","since":"1995-07-21","amended_by":"BGBl. Nr. 462/1995"} -->
 
-§ 4. Diese Verordnung tritt mit 1. Juli 1987 in Kraft.
+§ 4. (1) Diese Verordnung tritt mit 1. Juli 1987 in Kraft.
+(2) § 2 Z 9 bis 11 in der Fassung der Verordnung BGBl. Nr. 360/1993 tritt mit 1. März 1993 in Kraft.
+(3) § 2 Z 1 bis 8 in der Fassung der Verordnung BGBl. Nr. 462/1995 tritt mit 1. Jänner 1995 in Kraft.
