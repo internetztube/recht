@@ -94,26 +94,53 @@ Auf ehemalige Mitglieder des Nationalrates und des Bundesrates, die vor dem 1. F
 § 11. Für die Ermittlung der Höhe der Sonderzahlung gilt § 3 Abs. 3 des Gehaltsgesetzes 1956, BGBl. Nr. 54, sinngemäß.
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40014180","since":"2001-01-01","amended_by":"BGBl. I Nr. 128/2000"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40058629","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 § 12. (1) Die obersten Organe haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten, sofern sie nicht gemäß § 23j oder § 49c auf die Pensionsversorgung verzichtet haben.
 (2) Der monatliche Pensionsbeitrag beträgt für
 - 1. die Mitglieder des Nationalrates und des Bundesrates 22,79%,
 - 2. für die übrigen im § 1 Abs. 1 genannten Organe 25,79% des Bezuges und der Sonderzahlungen.
-(3) Werden als Mitglied eines Landtages verbrachte Zeiten gemäß
-§ 25 Abs. 2 lit. b eingerechnet, so ist nachträglich ein Beitrag zu
-leisten. Dieser beträgt
-1. für Zeiten vom 1. Jänner 1955 bis 31. Dezember 1977 .... 5%,
-2. für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 .... 5,5%,
-3. für Zeiten vom 1. Jänner 1979 bis 31. Dezember 1979 .... 6%,
-4. für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 .... 6,5%,
-5. für Zeiten vom 1. Jänner 1981 bis 30. November 1990 .... 7%,
-6. für Zeiten vom 1. Dezember 1990 bis 31. Dezember 1994 .. 13%,
-7. für Zeiten ab dem 1. Jänner 1995 ..................... 18,49%,
-8. für Zeiten ab dem 1. Oktober 2000 .................... 19,29%,
-9. für Zeiten ab dem 1. Jänner 2001 ..................... 22,79%.
+(3) Werden als Mitglied eines Landtages verbrachte Zeiten gemäß § 25 Abs. 2 lit. b eingerechnet, so ist nachträglich ein Beitrag zu leisten. Dieser beträgt
+| 1. für Zeiten vom 1. Jänner 1955 bis 31. Dezember 1977 | 5%, |
+| 2. für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 | 5,5%, |
+| 3. für Zeiten vom 1. Jänner 1979 bis 31. Dezember 1979 | 6%, |
+| 4. für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 | 6,5%, |
+| 5. für Zeiten vom 1. Jänner 1981 bis 30. November 1990 | 7%, |
+| 6. für Zeiten vom 1. Dezember 1990 bis 31. Dezember 1994 | 13%, |
+| 7. für Zeiten ab dem 1. Jänner 1995 | 18,49%, |
+| 8. für Zeiten ab dem 1. Oktober 2000 | 19,29%, |
+| 9. für Zeiten ab dem 1. Jänner 2001 | 22,79%, |
+- 10. für Mitglieder des Nationalrates und des Bundesrates, auf die Artikel VIIIa anzuwenden ist, für Zeiten ab dem 1. Jänner 2005 die sich aus Abs. 4 ergebenden Prozentsätze.
 der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 64/1997)
+(4) Abweichend von Abs. 2 und 3 Z 9 haben die obersten Organe der in der folgenden Tabelle angeführten Geburtsjahrgänge, auf die Artikel VIIIa anzuwenden ist, einen monatlichen Pensionsbeitrag in Höhe des sich aus der folgenden Tabelle ergebenden Prozentsatzes der Bemessungsgrundlage zu entrichten:
+| Der Beitragssatz beträgt für oberste Organe der Geburtsjahrgänge | anstelle des im Jahr 2004 maßgeblichen Beitragssatzes von 22,79% | anstelle des im Jahr 2004 maßgeblichen Beitragssatzes von 25,79% |
+| für Bezugsteile bis zur monatlichen Höchstbeitrags-grundlage nach § 45 ASVG | für Bezugsteile über der monatlichen Höchstbeitrags-grundlage nach § 45 ASVG | für Bezugsteile bis zur monatlichen Höchstbeitrags-grundlage nach § 45 ASVG | für Bezugsteile über der monatlichen Höchstbeitrags-grundlage nach § 45 ASVG |
+| ab 1978 | 12,43% | 3,96% | 12,95% | 4,49% |
+| 1977 | 12,70% | 4,46% | 13,29% | 5,05% |
+| 1976 | 12,98% | 4,95% | 13,63% | 5,61% |
+| 1975 | 13,25% | 5,45% | 13,97% | 6,17% |
+| 1974 | 13,52% | 5,95% | 14,30% | 6,73% |
+| 1973 | 13,79% | 6,44% | 14,64% | 7,29% |
+| 1972 | 14,07% | 6,94% | 14,98% | 7,85% |
+| 1971 | 14,34% | 7,43% | 15,32% | 8,41% |
+| 1970 | 14,61% | 7,93% | 15,66% | 8,97% |
+| 1969 | 14,88% | 8,42% | 15,99% | 9,53% |
+| 1968 | 15,16% | 8,92% | 16,33% | 10,09% |
+| 1967 | 15,43% | 9,41% | 16,67% | 10,65% |
+| 1966 | 15,70% | 9,91% | 17,01% | 11,21% |
+| 1965 | 15,97% | 10,40% | 17,34% | 11,77% |
+| 1964 | 16,25% | 10,90% | 17,68% | 12,33% |
+| 1963 | 16,52% | 11,40% | 18,02% | 12,90% |
+| 1962 | 16,79% | 11,89% | 18,36% | 13,46% |
+| 1961 | 17,07% | 12,39% | 18,70% | 14,02% |
+| 1960 | 17,34% | 12,88% | 19,03% | 14,58% |
+| 1959 | 17,61% | 13,38% | 19,37% | 15,14% |
+| 1958 | 17,88% | 13,87% | 19,71% | 15,70% |
+| 1957 | 18,16% | 14,37% | 20,05% | 16,26% |
+| 1956 | 18,43% | 14,86% | 20,38% | 16,82% |
+| 1955 | 18,70% | 15,36% | 20,72% | 17,38% |
+Als monatliche Höchstbeitragsgrundlage nach § 45 ASVG gilt jeweils das Dreißigfache der täglichen Höchstbeitragsgrundlage nach § 45 Abs. 1 ASVG.
+(5) Den Pensionsbeitrag in der im Abs. 4 angeführten Höhe hat das oberste Organ, auf das Artikel VIIIa anzuwenden ist, auch von der Sonderzahlung zu entrichten. Dabei gilt Folgendes: Beträgt die Sonderzahlung höchstens die Hälfte der jeweiligen monatlichen Höchstbeitragsgrundlage nach § 45 ASVG, so gilt für die gesamte Sonderzahlung der für Bezugsteile bis zur monatlichen Höchstbeitragsgrundlage vorgesehene Beitragssatz. Ist die Sonderzahlung höher als die halbe monatliche Höchstbeitragsgrundlage nach § 45 ASVG, so gilt für den Teil der Sonderzahlung bis zur Hälfte der monatlichen Höchstbeitragsgrundlage der für Bezugsteile bis zur monatlichen Höchstbeitragsgrundlage vorgesehene Beitragssatz, für den Rest der Sonderzahlung der für Bezugsteile über der monatlichen Höchstbeitragsgrundlage vorgesehene Beitragssatz.
 
 ## Art. 2 § 14
 <!-- {"label":"Art. 2 § 14","id":"NOR12015624","since":"1996-02-03","amended_by":"BGBl. Nr. 44/1996"} -->
@@ -296,24 +323,24 @@ angetreten, so gilt je nachdem, von wo die Reise tatsächlich angetreten wurde, 
 § 23f. Auf die Ermittlung der Höhe der Sonderzahlung ist § 3 Abs. 3 des Gehaltsgesetzes 1956 anzuwenden.
 
 ## Art. 3 § 23g
-<!-- {"label":"Art. 3 § 23g","id":"NOR40014181","since":"2001-01-01","amended_by":"BGBl. I Nr. 128/2000"} -->
+<!-- {"label":"Art. 3 § 23g","id":"NOR40058630","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 § 23g. (1) Die Mitglieder des Europäischen Parlaments haben einen monatlichen Pensionsbeitrag sowie einen Pensionsbeitrag von jeder Sonderzahlung zu entrichten, sofern sie nicht gemäß § 23j oder § 49c auf die Pensionsversorgung verzichtet haben.
 (2) Der monatliche Pensionsbeitrag beträgt für die Mitglieder des Europäischen Parlaments 22,79% des Bezuges und der Sonderzahlungen.
-(3) Werden als Mitglied eines Landtages verbrachte Zeiten gemäß
-§ 44b Abs. 2 Z 3 eingerechnet, so ist nachträglich ein Beitrag zu
-leisten. Dieser beträgt
-1. für Zeiten vom 1. Jänner 1955 bis 31. Dezember 1977 ..... 5 %,
-2. für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 ..... 5,5%,
-3. für Zeiten vom 1. Jänner 1979 bis 31. Dezember 1979 ..... 6 %,
-4. für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 ..... 6,5%,
-5. für Zeiten vom 1. Jänner 1981 bis 30. November 1990 ..... 7 %,
-6. für Zeiten vom 1. Dezember 1990 bis 31. Dezember 1995 ... 13 %,
-7. für Zeiten vom 1. Jänner 1996 an ........................ 14,5%,
-8. für Zeiten ab dem 1. Oktober 2000 ...................... 19,29%,
-9. für Zeiten ab dem 1. Jänner 2001 ...................... 22,79%.
+(3) Werden als Mitglied eines Landtages verbrachte Zeiten gemäß § 44b Abs. 2 Z 3 eingerechnet, so ist nachträglich ein Beitrag zu leisten. Dieser beträgt
+| 1. für Zeiten vom 1. Jänner 1955 bis 31. Dezember 1977 | 5%, |
+| 2. für Zeiten vom 1. Jänner 1978 bis 31. Dezember 1978 | 5,5%, |
+| 3. für Zeiten vom 1. Jänner 1979 bis 31. Dezember 1979 | 6%, |
+| 4. für Zeiten vom 1. Jänner 1980 bis 31. Dezember 1980 | 6,5%, |
+| 5. für Zeiten vom 1. Jänner 1981 bis 30. November 1990 | 7%, |
+| 6. für Zeiten vom 1. Dezember 1990 bis 31. Dezember 1995 | 13%, |
+| 7. für Zeiten vom 1. Jänner 1996 an | 14,5%, |
+| 8. für Zeiten ab dem 1. Oktober 2000 | 19,29%, |
+| 9. für Zeiten ab dem 1. Jänner 2001 | 22,79%, |
+- 10. für Mitglieder des Europäischen Parlaments, auf die Artikel VIIIa anzuwenden ist, für Zeiten ab dem 1. Jänner 2005 die sich aus Abs. 5 ergebenden Prozentsätze.
 der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen.
 (4) Für die Einrechnung von Zeiten vom 1. Jänner 1995 bis zum Inkrafttreten der nächsten Novelle des Bezügegesetzes ist abweichend vom Abs. 3 Z 6 und 7 ein Beitrag von 18,49% der während dieser Zeiten als Mitglied des Landtages erhaltenen Entschädigung samt Sonderzahlungen zu leisten.
+(5) Auf Mitglieder des Europäischen Parlaments, auf die Artikel VIIIa anzuwenden ist, ist § 12 Abs. 4 und 5 anzuwenden.
 
 ## Art. 3 § 23h
 <!-- {"label":"Art. 3 § 23h","id":"NOR12015571","since":"1997-04-01","amended_by":"BGBl. Nr. 392/1996"} -->
@@ -359,7 +386,7 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 (6) Die ruhebezugsfähige Gesamtdienstzeit nach Abs. 2 ist in vollen Jahren und Monaten auszudrücken; Bruchteile eines Monates bleiben unberücksichtigt.
 
 ## Art. 4 § 26
-<!-- {"label":"Art. 4 § 26","id":"NOR40042216","since":"2004-01-01","amended_by":"BGBl. I Nr. 38/2003"} -->
+<!-- {"label":"Art. 4 § 26","id":"NOR40058631","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 § 26. (1) 80 vH des Bezuges nach § 25 Abs. 1 bilden die Bemessungsgrundlage des Ruhebezuges. § 5 Abs. 2, 4 und 5 des Pensionsgesetzes 1965 ist mit der Maßgabe anzuwenden, dass
 - 1. anstelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion wegen Unfähigkeit zur weiteren Funktionsausübung tritt und
@@ -370,19 +397,86 @@ Mitglied des Nationalrates, des Bundesrates oder eines Landtages war und bei den
 (3) Der Ruhebezug darf
 - 1. die Bemessungsgrundlage nach Abs. 1 nicht überschreiten und
 - 2. 48% des Bezuges nach § 25 Abs. 1 nicht unterschreiten.
+(4) Bei Inanspruchnahme eines Ruhebezuges nach § 27 Abs. 3 oder § 27a vor dem vollendeten 65. Lebensjahr ist der Ruhebezug für jeden Monat, der zwischen dem Zeitpunkt der Inanspruchnahme und dem auf die Vollendung des 65. Lebensjahres folgenden Monatsersten liegt, um 0,35%, höchstens jedoch insgesamt um 15%, zu kürzen.
 
 ## Art. 4 § 27
-<!-- {"label":"Art. 4 § 27","id":"NOR40042217","since":"2004-01-01","amended_by":"BGBl. I Nr. 38/2003"} -->
+<!-- {"label":"Art. 4 § 27","id":"NOR40058632","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 § 27. (1) Der Ruhebezug gebührt dem Mitglied des Nationalrates oder des Bundesrates von dem dem Ausscheiden aus der Funktion, frühestens jedoch von dem der Vollendung des 65. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
 (2) Wird der Antrag später als drei Monate nach dem sich aus Abs. 1 ergebenden Anfallstag gestellt, so gebührt der Ruhebezug von dem der Einbringung des Antrages folgenden Monatsersten an.
-(3) An die Stelle der im Abs. 1 angeführten Vollendung des 65. Lebensjahres tritt für Mitglieder des Nationalrates oder des Bundesrates, die
-- 1. am 1. Jänner 1996 eine ruhebezugsfähige Gesamtzeit von mindestens zehn Jahren aufweisen, die Vollendung des 65. Lebensjahres,
-- 2. am 1. Jänner 1996 eine ruhebezugsfähige Gesamtzeit von weniger als zehn Jahren aufweisen, bei Ausscheiden aus ihrer Funktion
-  - a) in der Zeit bis zum Ablauf des 31. Dezember 1996 die Vollendung des 65. Lebensjahres,
-  - b) im Jahre 1997 die Vollendung des 65. Lebensjahres,
-  - c) im Jahre 1998 die Vollendung des 65. Lebensjahres,
-  - d) im Jahre 1999 die Vollendung des 65. Lebensjahres.
+(3) Abweichend von Abs. 1 gebührt dem Mitglied des Nationalrates oder des Bundesrates auf Antrag der Ruhebezug von dem der Vollendung des 62. Lebensjahres folgenden Monatsersten an.
+
+## Art. 4 § 27a
+<!-- {"label":"Art. 4 § 27a","id":"NOR40058633","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+§ 27a. An die Stelle des im § 27 Abs. 3 angeführten 62. Lebensjahres tritt für Mitglieder des Nationalrates oder des Bundesrates, die
+- 1. ihren 738. Lebensmonat in den in folgender Tabelle angegebenen Zeiträumen vollenden, der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
+| bis September 2004 | 740. |
+| im Oktober oder November oder Dezember 2004 | 742. |
+| im Jänner oder Februar oder März 2005 | 743. |
+- 2. am 1. Jänner 1996 eine ruhebezugsfähige Gesamtzeit von mindestens zehn Jahren aufweisen und ihren 678. Lebensmonat in den in folgender Tabelle angegebenen Zeiträumen vollenden, der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
+| bis September 2004 | 684. |
+| im Oktober oder November oder Dezember 2004 | 690. |
+| im Jänner oder Februar oder März 2005 | 696. |
+| im April oder Mai oder Juni 2005 | 702. |
+| im Juli oder August oder September 2005 | 708. |
+| im Oktober oder November oder Dezember 2005 | 714. |
+| im Jänner oder Februar oder März 2006 | 720. |
+| im April oder Mai oder Juni 2006 | 726. |
+| im Juli oder August oder September 2006 | 732. |
+| im Oktober oder November oder Dezember 2006 | 738. |
+- 3. am 1. Jänner 1996 eine ruhebezugsfähige Gesamtzeit von weniger als zehn Jahren aufweisen, bei Ausscheiden aus ihrer Funktion
+  - a) in der Zeit bis zum Ablauf des 31. Dezember 1996 und bei Vollendung ihres 690. Lebensmonats in den in folgender Tabelle angegebenen Zeiträumen der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
+| bis September 2004 | 694. |
+| im Oktober oder November oder Dezember 2004 | 698. |
+| im Jänner oder Februar oder März 2005 | 702. |
+| im April oder Mai oder Juni 2005 | 706. |
+| im Juli oder August oder September 2005 | 710. |
+| im Oktober oder November oder Dezember 2005 | 714. |
+| im Jänner oder Februar oder März 2006 | 718. |
+| im April oder Mai oder Juni 2006 | 722. |
+| im Juli oder August oder September 2006 | 726. |
+| im Oktober oder November oder Dezember 2006 | 730. |
+| im Jänner oder Februar oder März 2007 | 734. |
+| im April oder Mai oder Juni 2007 | 738. |
+| im Juli oder August oder September 2007 | 742. |
+  - b) im Jahre 1997 und bei Vollendung ihres 702. Lebensmonats in den in folgender Tabelle angegebenen Zeiträumen der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
+| bis September 2004 | 705. |
+| im Oktober oder November oder Dezember 2004 | 708. |
+| im Jänner oder Februar oder März 2005 | 711. |
+| im April oder Mai oder Juni 2005 | 714. |
+| im Juli oder August oder September 2005 | 717. |
+| im Oktober oder November oder Dezember 2005 | 720. |
+| im Jänner oder Februar oder März 2006 | 723. |
+| im April oder Mai oder Juni 2006 | 726. |
+| im Juli oder August oder September 2006 | 729. |
+| im Oktober oder November oder Dezember 2006 | 732. |
+| im Jänner oder Februar oder März 2007 | 735. |
+| im April oder Mai oder Juni 2007 | 738. |
+| im Juli oder August oder September 2007 | 741. |
+  - c) im Jahre 1998 und bei Vollendung ihres 714. Lebensmonats in den in folgender Tabelle angegebenen Zeiträumen der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
+| bis September 2004 | 717. |
+| im Oktober oder November oder Dezember 2004 | 720. |
+| im Jänner oder Februar oder März 2005 | 722. |
+| im April oder Mai oder Juni 2005 | 724. |
+| im Juli oder August oder September 2005 | 726. |
+| im Oktober oder November oder Dezember 2005 | 728. |
+| im Jänner oder Februar oder März 2006 | 730. |
+| im April oder Mai oder Juni 2006 | 732. |
+| im Juli oder August oder September 2006 | 734. |
+| im Oktober oder November oder Dezember 2006 | 736. |
+| im Jänner oder Februar oder März 2007 | 738. |
+| im April oder Mai oder Juni 2007 | 740. |
+| im Juli oder August oder September 2007 | 742. |
+  - d) im Jahre 1999 und bei Vollendung ihres 726. Lebensmonats in den in folgender Tabelle angegebenen Zeiträumen der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
+| bis September 2004 | 728. |
+| im Oktober oder November oder Dezember 2004 | 730. |
+| im Jänner oder Februar oder März 2005 | 732. |
+| im April oder Mai oder Juni 2005 | 734. |
+| im Juli oder August oder September 2005 | 736. |
+| im Oktober oder November oder Dezember 2005 | 738. |
+| im Jänner oder Februar oder März 2006 | 740. |
+| im April oder Mai oder Juni 2006 | 742. |
 
 ## Art. 4 § 28
 <!-- {"label":"Art. 4 § 28","id":"NOR12015082","since":"1994-07-01","amended_by":"BGBl. Nr. 665/1994"} -->
@@ -468,18 +562,18 @@ Das Bezügegesetz, BGBl. Nr. 273/1972, zuletzt geändert durch das Bundesgesetz 
 (3) (Verfassungsbestimmung) Hinsichtlich des Präsidenten des Rechnungshofes hat im Sinne des Abs. 2 der Präsident des Nationalrates an die Stelle der obersten Dienstbehörde zu treten.
 
 ## Art. 6 § 37
-<!-- {"label":"Art. 6 § 37","id":"NOR40042223","since":"2004-01-01","amended_by":"BGBl. I Nr. 38/2003"} -->
+<!-- {"label":"Art. 6 § 37","id":"NOR40058636","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 § 37. (1) Der Ruhebezug beträgt nach Vollendung des vierten Jahres der Funktionsdauer 50% des Bezuges nach § 35 Abs. 2 und erhöht sich
 - 1. für jedes weitere Jahr der Funktionsdauer um 6% und
 - 2. für jedes restliche Monat der Funktionsdauer um 0,5% dieses Bezuges.
 (2) § 5 Abs. 2 und 4 des Pensionsgesetzes 1965 ist mit den Maßgaben anzuwenden, daß
 - 1. anstelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion wegen Unfähigkeit zur weiteren Funktionsausübung zu treten hat und
-- 2. der Ruhebezug für jeden Monat, der zwischen dem Zeitpunkt des Ausscheidens aus der Funktion und dem Zeitpunkt liegt, ab dem frühestens ein Ruhebezug gebühren würde, wenn das oberste Organ nicht zur weiteren Funktionsausübung unfähig geworden wäre, um 0,35%, höchstens jedoch um
-72 Dreihundertzwanzigstel, zu kürzen ist.
+- 2. der Ruhebezug für jeden Monat, der zwischen dem Zeitpunkt des Ausscheidens aus der Funktion und dem Zeitpunkt liegt, ab dem frühestens ein Ruhebezug gebühren würde, wenn das oberste Organ nicht zur weiteren Funktionsausübung unfähig geworden wäre, um 0,35%, höchstens jedoch um 72 Dreihundertzwanzigstel, zu kürzen ist.
 (3) Der Ruhebezug darf
 - 1. 80% des Bezuges nach § 35 Abs. 2 nicht übersteigen und
 - 2. 50% dieses Bezuges nicht unterschreiten.
+(4) Bei Inanspruchnahme eines Ruhebezuges nach § 39 Abs. 3 vor dem vollendeten 65. Lebensjahr ist der Ruhebezug für jeden Monat, der zwischen dem Zeitpunkt der Inanspruchnahme und dem auf die Vollendung des 65. Lebensjahres folgenden Monatsersten liegt, um 0,35%, höchstens jedoch insgesamt um 15%, zu kürzen.
 
 ## Art. 6 § 38
 <!-- {"label":"Art. 6 § 38","id":"NOR12015328","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
@@ -500,17 +594,11 @@ Das Bezügegesetz, BGBl. Nr. 273/1972, zuletzt geändert durch das Bundesgesetz 
 so ist der Ruhebezug nur in dem Ausmaß auszuzahlen, um das die Summe der in lit. a bis l genannten Beträge hinter dem Bezug zurückbleibt, der der Bemessung des Ruhebezuges zugrunde gelegt wurde. Für die erforderliche Vergleichsberechnung sind die Bruttobeträge heranzuziehen.
 
 ## Art. 6 § 39
-<!-- {"label":"Art. 6 § 39","id":"NOR40042224","since":"2004-01-01","amended_by":"BGBl. I Nr. 38/2003"} -->
+<!-- {"label":"Art. 6 § 39","id":"NOR40058637","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 § 39. (1) Der Ruhebezug gebührt dem obersten Organ im Sinne des § 35 Abs. 1 von dem dem Ausscheiden aus der Funktion, frühestens jedoch von dem der Vollendung des 65. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten an.
 (2) Wird der Antrag später als drei Monate nach dem sich aus Abs. 1 ergebenden Anfallstag gestellt, so gebührt der Ruhebezug von dem der Einbringung des Antrages folgenden Monatsersten an.
-(3) An die Stelle der im Abs. 1 angeführten Vollendung des 65. Lebensjahres tritt für die im § 35 Abs. 1 genannten obersten Organe, die
-- 1. am 1. Jänner 1996 eine Funktionsdauer von mindestens vier Jahren aufweisen, die Vollendung des 65. Lebensjahres,
-- 2. am 1. Jänner 1996 eine Funktionsdauer von weniger als vier Jahren aufweisen, bei Ausscheiden aus ihrer Funktion
-  - a) in der Zeit bis zum Ablauf des 31. Dezember 1996 die Vollendung des 65. Lebensjahres,
-  - b) im Jahre 1997 die Vollendung des 65. Lebensjahres,
-  - c) im Jahre 1998 die Vollendung des 65. Lebensjahres,
-  - d) im Jahre 1999 die Vollendung des 65. Lebensjahres.
+(3) Abweichend von Abs. 1 gebührt dem obersten Organ im Sinne des § 35 Abs. 1 auf Antrag der Ruhebezug von dem der Vollendung des 62. Lebensjahres folgenden Monatsersten an. § 27a ist mit der Maßgabe anzuwenden, dass an die Stelle einer ruhebezugsfähigen Gesamtzeit von mindestens zehn Jahren eine Funktionsdauer von mindestens vier Jahren und an die Stelle einer ruhebezugsfähigen Gesamtzeit von weniger als zehn Jahren eine Funktionsdauer von weniger als vier Jahren tritt.
 
 ## Art. 6 § 40
 <!-- {"label":"Art. 6 § 40","id":"NOR12007588","since":"1972-07-01"} -->
@@ -567,7 +655,7 @@ Eine mehrfache Berücksichtigung ein und desselben Zeitraumes ist unzulässig.
 (5) Die ruhebezugsfähige Gesamtdienstzeit nach Abs. 2 ist in vollen Jahren und Monaten auszudrücken; Bruchteile eines Monates bleiben unberücksichtigt.
 
 ## Art. 6 § 44c
-<!-- {"label":"Art. 6 § 44c","id":"NOR40042227","since":"2004-01-01","amended_by":"BGBl. I Nr. 38/2003"} -->
+<!-- {"label":"Art. 6 § 44c","id":"NOR40058639","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 § 44c. (1) 80% des Bezuges nach § 44b Abs. 1 bilden die Bemessungsgrundlage des Ruhebezuges. § 5 Abs. 2, 4 und 5 des Pensionsgesetzes 1965 ist mit der Maßgabe anzuwenden, dass
 - 1. anstelle der Versetzung in den Ruhestand das Ausscheiden aus der Funktion wegen Unfähigkeit zur weiteren Funktionsausübung tritt und
@@ -579,19 +667,14 @@ der Bemessungsgrundlage.
 (3) Der Ruhebezug darf
 - 1. die Bemessungsgrundlage nach Abs. 1 nicht überschreiten und
 - 2. 48% des Bezuges nach § 44b Abs. 1 nicht unterschreiten.
+(4) Bei Inanspruchnahme eines Ruhebezuges nach § 44d Abs. 3 vor dem vollendeten 65. Lebensjahr ist der Ruhebezug für jeden Monat, der zwischen dem Zeitpunkt der Inanspruchnahme und dem auf die Vollendung des 65. Lebensjahres folgenden Monatsersten liegt, um 0,35%, höchstens jedoch insgesamt um 15%, zu kürzen.
 
 ## Art. 6 § 44d
-<!-- {"label":"Art. 6 § 44d","id":"NOR40042228","since":"2004-01-01","amended_by":"BGBl. I Nr. 38/2003"} -->
+<!-- {"label":"Art. 6 § 44d","id":"NOR40058640","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 § 44d. (1) Der Ruhebezug gebührt dem Mitglied des Europäischen Parlaments ab dem dem Ausscheiden aus der Funktion, frühestens jedoch ab dem der Vollendung des 65. Lebensjahres oder dem Eintritt der Unfähigkeit zur weiteren Funktionsausübung folgenden Monatsersten.
 (2) Wird der Antrag später als drei Monate nach dem sich aus Abs. 1 ergebenden Anfallstag gestellt, so gebührt der Ruhebezug ab dem der Einbringung des Antrages folgenden Monatsersten.
-(3) An die Stelle der im Abs. 1 angeführten Vollendung des 65. Lebensjahres tritt für Mitglieder des Europäischen Parlaments, die
-- 1. am 1. Jänner 1996 eine ruhebezugsfähige Gesamtzeit von mindestens zehn Jahren aufweisen, die Vollendung des 65. Lebensjahres,
-- 2. am 1. Jänner 1996 eine ruhebezugsfähige Gesamtzeit von weniger als zehn Jahren aufweisen, bei Ausscheiden aus ihrer Funktion
-  - a) in der Zeit bis zum Ablauf des 31. Dezember 1996 die Vollendung des 65. Lebensjahres,
-  - b) im Jahre 1997 die Vollendung des 65. Lebensjahres,
-  - c) im Jahre 1998 die Vollendung des 65. Lebensjahres,
-  - d) im Jahre 1999 die Vollendung des 65. Lebensjahres.
+(3) Abweichend von Abs. 1 gebührt dem Mitglied des Europäischen Parlaments auf Antrag der Ruhebezug von dem der Vollendung des 62. Lebensjahres folgenden Monatsersten an. § 27a ist anzuwenden
 
 ## Art. 6 § 44e
 <!-- {"label":"Art. 6 § 44e","id":"NOR12015336","since":"1995-01-01","amended_by":"BGBl. Nr. 19/1995"} -->
@@ -804,9 +887,9 @@ aufweisen.
 (2) Personen, die vor Ablauf des 31. Juli 1997 aus einer in diesem Bundesgesetz angeführten Funktion ohne Anspruch auf Ruhebezug nach diesem Bundesgesetz ausgeschieden sind und am 31. Juli 1997 keine solche Funktion bekleiden, können, wenn sie in der Zeit nach dem 31. Juli 1997 mit einer Funktion nach dem Bundesbezügegesetz betraut werden, innerhalb von drei Monaten nach Übernahme der Funktion schriftlich erklären, daß auf sie weiterhin die Rechtsvorschriften nach § 49e Abs. 4 Z 2 anzuwenden sind.
 
 ## Art. 8 § 49g
-<!-- {"label":"Art. 8 § 49g","id":"NOR12016241","since":"1997-08-01","amended_by":"BGBl. I Nr. 64/1997"} -->
+<!-- {"label":"Art. 8 § 49g","id":"NOR40058645","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
-Rechtsfolgen einer Option
+**Rechtsfolgen einer Option**
 § 49g. (1) Auf Personen, die innerhalb offener Frist eine schriftliche Erklärung im Sinne des § 49f Abs. 1 oder 2 abgeben, sind die im § 49e Abs. 4 angeführten Rechtsvorschriften und § 49e Abs. 5 nach Maßgabe der Abs. 2 bis 9 anzuwenden.
 (2) Für den Erwerb eines Anspruches auf Ruhebezug sind auch in den Fällen des Abs. 1
 - 1. zehn Jahre an ruhebezugsfähiger Gesamtzeit im Sinne der §§ 24 und 25 oder der §§ 44a und 44b oder
@@ -817,8 +900,8 @@ erforderlich. Für die Bemessung des Ruhebezuges zählen diese Zeiten jedoch nur
 (5) Die Abs. 2 bis 4 sind auch bei der Bemessung von Versorgungsbezügen für Hinterbliebene nach den im Abs. 1 angeführten Personen anzuwenden.
 (6) Die im Abs. 1 angeführten Personen haben für Zeiten der ruhebezugsfähigen Gesamtzeit nach Abs. 2 Z 1 oder der ruhebezugsfähigen Funktionsdauer nach Abs. 2 Z 2, die nach dem 31. Juli 1997 liegen, einen Pensionsbeitrag zu leisten. Die Pensionsbeitragspflicht endet mit dem Monat, mit dem eine solche Person die im Abs. 2 Z 1 oder 2 angeführte Gesamtsumme an ruhebezugsfähiger Gesamtzeit oder an ruhebezugsfähiger Funktionsdauer erreicht.
 (7) Für die Bemessung des Pensionsbeitrages nach Abs. 6 ist der für die Höhe des Pensionsbeitrages gesetzlich vorgesehene Prozentsatz
-- 1. im Fall des § 12 Abs. 2 Z 1 lit. b oder Abs. 3 Z 7 oder des § 23g Abs. 2 Z 2 mit der Anzahl der vor dem 1. August 1997 liegenden Monate nach Abs. 2 Z 1 zu vervielfachen und durch die Zahl 120 zu teilen,
-- 2. im Fall des § 12 Abs. 2 Z 2 lit. b mit der Anzahl der vor dem 1. August 1997 liegenden Monate nach Abs. 2 Z 2 zu vervielfachen und durch die Zahl 48 zu teilen.
+- 1. im Fall des § 12 Abs. 2 Z 1 oder Abs. 3 Z 9 oder 10 oder Abs. 4 oder des § 23g Abs. 2 oder Abs. 3 Z 9 oder 10 oder Abs. 5 mit der Anzahl der vor dem 1. August 1997 liegenden Monate nach Abs. 2 Z 1 zu vervielfachen und durch die Zahl 120 zu teilen,
+- 2. im Fall des § 12 Abs. 2 Z 2 oder Abs. 4 mit der Anzahl der vor dem 1. August 1997 liegenden Monate nach Abs. 2 Z 2 zu vervielfachen und durch die Zahl 48 zu teilen.
 (8) Ergibt die Summe der vor dem 1. August 1997 liegenden Monate nach Abs. 2 keine ganze Zahl, sind die übersteigenden Bruchteile eines Monats bei der Berechnung nach Abs. 7 zu vernachlässigen. Das Berechnungsergebnis ist in allen Fällen auf zwei Dezimalstellen zu runden.
 (9) Auf eine im Abs. 1 genannte Person ist § 15 des Bundesbezügegesetzes bei Vorliegen der dort genannten Voraussetzungen mit der Maßgabe anzuwenden, daß der dort genannte Prozentsatz des vom Bund zu leistenden Betrages
 - 1. im Fall des Abs. 3 durch 120 zu teilen und anschließend mit der Zahl der Monate zu vervielfachen ist, um die die Zahl 120 die ganzzahlige Anzahl der vor dem 1. August 1997 liegenden Monate nach Abs. 2 Z 1 übersteigt,
@@ -873,217 +956,52 @@ bestanden hat.
 (6) Der Bund ersetzt ab dem Zeitpunkt, in dem für das betreffende Land § 32 des Übergangsgesetzes vom 1. Oktober 1920, in der Fassung des BGBl. Nr. 368/1925, außer Kraft tritt, dem jeweiligen Land monatlich im vorhinein den Aufwand für den Bezug und allfälligen Ruhebezug des Landeshauptmannes und einen allfälligen Versorgungsbezug nach dem Landeshauptmann sowie den Bezug für einen (den ersten) Stellvertreter des Landeshauptmannes in der vom Land zu leistenden Höhe.
 
 ## Art. 8a § 49l
-<!-- {"label":"Art. 8a § 49l","id":"NOR40042231","since":"2004-01-01","amended_by":"BGBl. I Nr. 38/2003"} -->
+<!-- {"label":"Art. 8a § 49l","id":"NOR40058647","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
 
 Artikel VIIIa
-Übergangsbestimmungen zur Novelle BGBl. I Nr. 38/2003
-§ 49l. (1) An die Stelle des in § 27 Abs. 1, in § 39 Abs. 1 und in § 44d Abs. 1 jeweils angeführten 65. Lebensjahres tritt für Personen, die ihren 738. Lebensmonat in den in folgender Tabelle angegebenen Zeiträumen vollenden, der jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
-bis September 2004 ................................... 740.
-im Oktober oder November oder Dezember 2004 .......... 742.
-im Jänner oder Februar oder März 2005 ................ 743.
-im April oder Mai oder Juni 2005 ..................... 744.
-im Juli oder August oder September 2005 .............. 745.
-im Oktober oder November oder Dezember 2005 .......... 746.
-im Jänner oder Februar oder März 2006 ................ 747.
-im April oder Mai oder Juni 2006 ..................... 748.
-im Juli oder August oder September 2006 .............. 749.
-im Oktober oder November oder Dezember 2006 .......... 750.
-im Jänner oder Februar oder März 2007 ................ 751.
-im April oder Mai oder Juni 2007 ..................... 752.
-im Juli oder August oder September 2007 .............. 753.
-im Oktober oder November oder Dezember 2007 .......... 754.
-im Jänner oder Februar oder März 2008 ................ 755.
-im April oder Mai oder Juni 2008 ..................... 756.
-im Juli oder August oder September 2008 .............. 757.
-im Oktober oder November oder Dezember 2008 .......... 758.
-im Jänner oder Februar oder März 2009 ................ 759.
-im April oder Mai oder Juni 2009 ..................... 760.
-im Juli oder August oder September 2009 .............. 761.
-im Oktober oder November oder Dezember 2009 .......... 762.
-im Jänner oder Februar oder März 2010 ................ 763.
-im April oder Mai oder Juni 2010 ..................... 764.
-im Juli oder August oder September 2010 .............. 765.
-im Oktober oder November oder Dezember 2010 .......... 766.
-im Jänner oder Februar oder März 2011 ................ 767.
-im April oder Mai oder Juni 2011 ..................... 768.
-im Juli oder August oder September 2011 .............. 769.
-im Oktober oder November oder Dezember 2011 .......... 770.
-im Jänner oder Februar oder März 2012 ................ 771.
-im April oder Mai oder Juni 2012 ..................... 772.
-im Juli oder August oder September 2012 .............. 773.
-im Oktober oder November oder Dezember 2012 .......... 774.
-im Jänner oder Februar oder März 2013 ................ 775.
-im April oder Mai oder Juni 2013 ..................... 776.
-im Juli oder August oder September 2013 .............. 777.
-im Oktober oder November oder Dezember 2013 .......... 778.
-im Jänner oder Februar oder März 2014 ................ 779.
-im April oder Mai oder Juni 2014 ..................... 780.
-(2) An die Stelle des in § 27 Abs. 3 Z 1, in § 39 Abs. 3 Z 1 und
-in § 44d Abs. 3 Z 1 jeweils angeführten 65. Lebensjahres tritt für
-Personen, die ihren 678. Lebensmonat in den in folgender Tabelle
-angegebenen Zeiträumen vollenden, der jeweils in der rechten
-Tabellenspalte angeführte Lebensmonat:
-bis September 2004 ................................... 684.
-im Oktober oder November oder Dezember 2004........... 690.
-im Jänner oder Februar oder März 2005 ................ 696.
-im April oder Mai oder Juni 2005 ..................... 702.
-im Juli oder August oder September 2005 .............. 708.
-im Oktober oder November oder Dezember 2005 .......... 714.
-im Jänner oder Februar oder März 2006 ................ 720.
-im April oder Mai oder Juni 2006 ..................... 726.
-im Juli oder August oder September 2006 .............. 732.
-im Oktober oder November oder Dezember 2006 .......... 738.
-im Jänner oder Februar oder März 2007 ................ 744.
-im April oder Mai oder Juni 2007 ..................... 749.
-im Juli oder August oder September 2007 .............. 754.
-im Oktober oder November oder Dezember 2007 .......... 759.
-im Jänner oder Februar oder März 2008 ................ 764.
-im April oder Mai oder Juni 2008 ..................... 769.
-im Juli oder August oder September 2008 .............. 774.
-im Oktober oder November oder Dezember 2008 .......... 776.
-im Jänner oder Februar oder März 2009 ................ 778.
-im April oder Mai oder Juni 2009 ..................... 780.
-(3) An die Stelle des in § 27 Abs. 3 Z 2 lit. a, in § 39 Abs. 3
-Z 2 lit. a und in § 44d Abs. 3 Z 2 lit. a jeweils angeführten
-65. Lebensjahres tritt für Personen, die ihren 690. Lebensmonat in
-den in folgender Tabelle angegebenen Zeiträumen vollenden, der
-jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
-bis September 2004 ................................... 694.
-im Oktober oder November oder Dezember 2004 .......... 698.
-im Jänner oder Februar oder März 2005 ................ 702.
-im April oder Mai oder Juni 2005 ..................... 706.
-im Juli oder August oder September 2005 .............. 710.
-im Oktober oder November oder Dezember 2005 .......... 714.
-im Jänner oder Februar oder März 2006 ................ 718.
-im April oder Mai oder Juni 2006 ..................... 722.
-im Juli oder August oder September 2006 .............. 726.
-im Oktober oder November oder Dezember 2006 .......... 730.
-im Jänner oder Februar oder März 2007 ................ 734.
-im April oder Mai oder Juni 2007 ..................... 738.
-im Juli oder August oder September 2007 .............. 742.
-im Oktober oder November oder Dezember 2007 .......... 746.
-im Jänner oder Februar oder März 2008 ................ 750.
-im April oder Mai oder Juni 2008 ..................... 754.
-im Juli oder August oder September 2008 .............. 758.
-im Oktober oder November oder Dezember 2008 .......... 762.
-im Jänner oder Februar oder März 2009 ................ 765.
-im April oder Mai oder Juni 2009 ..................... 768.
-im Juli oder August oder September 2009 .............. 771.
-im Oktober oder November oder Dezember 2009 .......... 774.
-im Jänner oder Februar oder März 2010 ................ 777.
-im April oder Mai oder Juni 2010 ..................... 780.
-(4) An die Stelle des in § 27 Abs. 3 Z 2 lit. b, in § 39 Abs. 3 Z 2
-lit. b und in § 44d Abs. 3 Z 2 lit. b jeweils angeführten
-65. Lebensjahres tritt für Personen, die ihren 702. Lebensmonat in
-den in folgender Tabelle angegebenen Zeiträumen vollenden, der
-jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
-bis September 2004 ................................... 705.
-im Oktober oder November oder Dezember 2004 .......... 708.
-im Jänner oder Februar oder März 2005 ................ 711.
-im April oder Mai oder Juni 2005 ..................... 714.
-im Juli oder August oder September 2005 .............. 717.
-im Oktober oder November oder Dezember 2005 .......... 720.
-im Jänner oder Februar oder März 2006 ................ 723.
-im April oder Mai oder Juni 2006 ..................... 726.
-im Juli oder August oder September 2006 .............. 729.
-im Oktober oder November oder Dezember 2006 .......... 732.
-im Jänner oder Februar oder März 2007 ................ 735.
-im April oder Mai oder Juni 2007 ..................... 738.
-im Juli oder August oder September 2007 .............. 741.
-im Oktober oder November oder Dezember 2007 .......... 744.
-im Jänner oder Februar oder März 2008 ................ 747.
-im April oder Mai oder Juni 2008 ..................... 750.
-im Juli oder August oder September 2008 .............. 753.
-im Oktober oder November oder Dezember 2008 .......... 756.
-im Jänner oder Februar oder März 2009 ................ 759.
-im April oder Mai oder Juni 2009 ..................... 762.
-im Juli oder August oder September 2009 .............. 765.
-im Oktober oder November oder Dezember 2009 .......... 768.
-im Jänner oder Februar oder März 2010 ................ 770.
-im April oder Mai oder Juni 2010 ..................... 772.
-im Juli oder August oder September 2010 .............. 774.
-im Oktober oder November oder Dezember 2010 .......... 776.
-im Jänner oder Februar oder März 2011 ................ 778.
-im April oder Mai oder Juni 2011 ..................... 780.
-(5) An die Stelle des in § 27 Abs. 3 Z 2 lit. c, in § 39 Abs. 3
-Z 2 lit. c und in § 44d Abs. 3 Z 2 lit. c jeweils angeführten 65.
-Lebensjahres tritt für Personen, die ihren 714. Lebensmonat in den
-in folgender Tabelle angegebenen Zeiträumen vollenden, der jeweils
-in der rechten Tabellenspalte angeführte Lebensmonat:
-bis September 2004 ................................... 717.
-im Oktober oder November oder Dezember 2004 .......... 720.
-im Jänner oder Februar oder März 2005 ................ 722.
-im April oder Mai oder Juni 2005 ..................... 724.
-im Juli oder August oder September 2005 .............. 726.
-im Oktober oder November oder Dezember 2005 .......... 728.
-im Jänner oder Februar oder März 2006 ................ 730.
-im April oder Mai oder Juni 2006 ..................... 732.
-im Juli oder August oder September 2006 .............. 734.
-im Oktober oder November oder Dezember 2006 .......... 736.
-im Jänner oder Februar oder März 2007 ................ 738.
-im April oder Mai oder Juni 2007 ..................... 740.
-im Juli oder August oder September 2007 .............. 742.
-im Oktober oder November oder Dezember 2007 .......... 744.
-im Jänner oder Februar oder März 2008 ................ 746.
-im April oder Mai oder Juni 2008 ..................... 748.
-im Juli oder August oder September 2008 .............. 750.
-im Oktober oder November oder Dezember 2008 .......... 752.
-im Jänner oder Februar oder März 2009 ................ 754.
-im April oder Mai oder Juni 2009 ..................... 756.
-im Juli oder August oder September 2009 .............. 758.
-im Oktober oder November oder Dezember 2009 .......... 760.
-im Jänner oder Februar oder März 2010 ................ 762.
-im April oder Mai oder Juni 2010 ..................... 764.
-im Juli oder August oder September 2010 .............. 766.
-im Oktober oder November oder Dezember 2010 .......... 768.
-im Jänner oder Februar oder März 2011 ................ 770.
-im April oder Mai oder Juni 2011 ..................... 772.
-im Juli oder August oder September 2011 .............. 774.
-im Oktober oder November oder Dezember 2011 .......... 776.
-im Jänner oder Februar oder März 2012 ................ 778.
-im April oder Mai oder Juni 2012 ..................... 780.
-(6) An die Stelle des in § 27 Abs. 3 Z 2 lit. d, in § 39 Abs. 3
-Z 2 lit. d und in § 44d Abs. 3 Z 2 lit. d jeweils angeführten
-65. Lebensjahres tritt für Personen, die ihren 726. Lebensmonat in
-den in folgender Tabelle angegebenen Zeiträumen vollenden, der
-jeweils in der rechten Tabellenspalte angeführte Lebensmonat:
-bis September 2004 ................................... 728.
-im Oktober oder November oder Dezember 2004 .......... 730.
-im Jänner oder Februar oder März 2005 ................ 732.
-im April oder Mai oder Juni 2005 ..................... 734.
-im Juli oder August oder September 2005 .............. 736.
-im Oktober oder November oder Dezember 2005 .......... 738.
-im Jänner oder Februar oder März 2006 ................ 740.
-im April oder Mai oder Juni 2006 ..................... 742.
-im Juli oder August oder September 2006 .............. 744.
-im Oktober oder November oder Dezember 2006 .......... 746.
-im Jänner oder Februar oder März 2007 ................ 748.
-im April oder Mai oder Juni 2007 ..................... 750.
-im Juli oder August oder September 2007 .............. 752.
-im Oktober oder November oder Dezember 2007 .......... 754.
-im Jänner oder Februar oder März 2008 ................ 756.
-im April oder Mai oder Juni 2008 ..................... 758.
-im Juli oder August oder September 2008 .............. 760.
-im Oktober oder November oder Dezember 2008 .......... 762.
-im Jänner oder Februar oder März 2009 ................ 763.
-im April oder Mai oder Juni 2009 ..................... 764.
-im Juli oder August oder September 2009 .............. 765.
-im Oktober oder November oder Dezember 2009 .......... 766.
-im Jänner oder Februar oder März 2010 ................ 767.
-im April oder Mai oder Juni 2010 ..................... 768.
-im Juli oder August oder September 2010 .............. 769.
-im Oktober oder November oder Dezember 2010 .......... 770.
-im Jänner oder Februar oder März 2011 ................ 771.
-im April oder Mai oder Juni 2011 ..................... 772.
-im Juli oder August oder September 2011 .............. 773.
-im Oktober oder November oder Dezember 2011 .......... 774.
-im Jänner oder Februar oder März 2012 ................ 775.
-im April oder Mai oder Juni 2012 ..................... 776.
-im Juli oder August oder September 2012 .............. 777.
-im Oktober oder November oder Dezember 2012 .......... 778.
-im Jänner oder Februar oder März 2013 ................ 779.
-im April oder Mai oder Juni 2013 ..................... 780.
-(7) Bei Inanspruchnahme eines Ruhebezuges nach den Abs. 1 bis 6 vor dem vollendeten 65. Lebensjahr ist der Ruhebezug für jeden Monat, der zwischen dem Zeitpunkt der Inanspruchnahme und dem auf die Vollendung des 65. Lebensjahres folgenden Monatsersten liegt, um 0,35%, höchstens jedoch insgesamt um 10%, zu kürzen.
+Sonderbestimmungen für nach dem 31. Dezember 1954 geborene oberste
+Organe
+Parallelrechnung
+§ 49l. (1) Einem nach dem 31. Dezember 1954 geborenen obersten Organ nach § 1 Abs. 1 gebührt der nach den Bestimmungen dieses Bundesgesetzes bemessene Ruhebezug nur in dem Ausmaß, das dem Anteil der bis 31. Dezember 2004 zurück gelegten ruhebezugsfähigen Gesamtzeit bzw. Funktionsdauer an seiner gesamten ruhebezugsfähigen Gesamtzeit bzw. Funktionsdauer entspricht.
+(2) Für das unter diesen Artikel fallende oberste Organ ist neben dem Ruhebezug auch eine Pension unter Anwendung des Allgemeinen Pensionsgesetzes (APG), BGBl. I Nr. 142/2004, zu bemessen. § 16 Abs. 5 APG ist dabei nicht anzuwenden. Die Pension nach dem APG gebührt nur in dem Ausmaß, das dem Anteil der ab 1. Jänner 2005 erworbenen ruhebezugsfähigen Gesamtzeit bzw. Funktionsdauer an seiner gesamten ruhebezugsfähigen Gesamtzeit bzw. Funktionsdauer entspricht.
+(3) Die Gesamtpension des unter diesen Artikel fallenden obersten Organs setzt sich aus dem anteiligen Ruhebezug nach Abs. 1 und aus der anteiligen Pension nach Abs. 2 zusammen.
+(4) Eine Parallelrechnung ist nicht durchzuführen, wenn
+- 1. der Anteil der ab 1. Jänner 2005 erworbenen ruhebezugsfähigen Gesamtzeit bzw. Funktionsdauer an der ruhebezugsfähigen Gesamtzeit bzw. Funktionsdauer oder
+- 2. der Anteil der bis zum 31. Dezember 2004 zurück gelegten ruhebezugsfähigen Gesamtzeit bzw. Funktionsdauer an der gesamten ruhebezugsfähigen Gesamtzeit bzw. Funktionsdauer
+weniger als 5% oder weniger als 12 Monate beträgt. Der Ruhebezug ist im Fall der Z 1 nach den Bestimmungen dieses Bundesgesetzes mit Ausnahme dieses Artikels, im Fall der Z 2 nach dem APG zu bemessen.
+
+## Art. 8a § 49m
+<!-- {"label":"Art. 8a § 49m","id":"NOR40058648","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+Anwendung des APG
+§ 49m. (1) Zum Zweck der Bemessung der Pension nach dem APG wird für unter diesen Artikel fallende oberste Organe ein Pensionskonto unter Anwendung des Abschnittes 3 APG eingerichtet und geführt.
+(2) Die Einrichtung und Führung des Pensionskontos für die Zeit ab 1. Jänner 2005 obliegt den für die Vollziehung dieses Bundesgesetzes nach § 50 oder § 51 zuständigen Stellen.
+(3) Abschnitt 3 des APG ist mit der Maßgabe anzuwenden, dass an die Stelle der Beitragsgrundlagensumme die Bemessungsgrundlage für den Pensionsbeitrag (§ 12 Abs. 2 bzw. § 23g Abs. 2) bis zur monatlichen Höchstbeitragsgrundlage nach § 45 ASVG tritt.
+
+## Art. 8a § 49n
+<!-- {"label":"Art. 8a § 49n","id":"NOR40058649","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Führung des Pensionskontos; Erhebung der Daten für die Zeit bis zum 31. Dezember 2004**
+§ 49n. (1) Die für die Zeit bis zum 31. Dezember 2004 für die Führung des Pensionskontos maßgebenden Daten sind von der nach § 49m Abs. 2 zuständigen Stelle zu erheben und dem obersten Organ schriftlich mitzuteilen.
+(2) Der vor der Übernahme einer Funktion als oberstes Organ nach diesem Bundesgesetz jeweils zuletzt zuständige Versicherungsträger stellt der nach § 49m Abs. 2 zuständigen Stelle auf Anfrage die für die Führung des Pensionskontos maßgebenden Daten für die Zeit vor der Übernahme einer Funktion als oberstes Organ nach diesem Bundesgesetz zur Verfügung.
+(3) Das oberste Organ kann die Richtigkeit der in der Mitteilung nach Abs. 1 enthaltenen Daten binnen vier Wochen nach der Zustellung der Mitteilung schriftlich unter Angabe von Gründen bestreiten. In diesem Fall hat die nach § 49m Abs. 2 zuständige Stelle den strittigen Teil der Mitteilung mit Bescheid festzustellen.
+(4) Die nach § 49m Abs. 2 zuständige Stelle integriert die nach den Abs. 1 bis 4 erhobenen oder rechtskräftig festgestellten Daten in das von ihr zu führende Pensionskonto.
+
+## Art. 8a § 49o
+<!-- {"label":"Art. 8a § 49o","id":"NOR40058650","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+Kontomitteilung
+§ 49o. (1) Die nach § 49m Abs. 2 zuständige Stelle informiert ab dem Jahr 2007 jedes oberste Organ einmal jährlich über sein Pensionskonto (Kontomitteilung). Die Kontomitteilung enthält die bis zum 31. Dezember des jeweiligen Vorjahres relevanten Daten.
+(2) Die Kontomitteilung soll nach Möglichkeit automationsunterstützt erfolgen. Darüber hinaus ist nach Maßgabe der technischen Voraussetzungen dafür vorzusorgen, dass sie auch elektronisch eingesehen werden kann.
+(3) Ergibt sich nachträglich, dass die in der Kontomitteilung enthaltenen Daten unrichtig sind, so sind diese unverzüglich richtig zu stellen und das oberste Organ darüber zu informieren.
+
+## Art. 8a § 49p
+<!-- {"label":"Art. 8a § 49p","id":"NOR40058651","since":"2005-01-01","amended_by":"BGBl. I Nr. 142/2004"} -->
+
+**Anwendung dieses Bundesgesetzes auf die Gesamtpension**
+§ 49p. (1) Der Beitrag nach § 44n ist nur vom anteiligen Ruhebezug nach § 49l Abs. 1 zu entrichten.
+(2) Im Anwendungsbereich dieses Bundesgesetzes tritt die Gesamtpension nach § 49l Abs. 3 an die Stelle des Ruhebezuges. Dies gilt nicht für Bestimmungen, die für die Bemessung des Ruhebezuges nach § 49l Abs. 1 maßgebend sind.
+(3) Für die Anwendung des vom Verweis in den §§ 31, 44 und 44k erfassten § 28 des Pensionsgesetzes 1965 tritt die Gesamtpension nach § 49l Abs. 3 an die Stelle des Ruhe- oder Versorgungsbezuges.
 
 ## Art. 8b § 49q
 <!-- {"label":"Art. 8b § 49q","id":"NOR40058652","since":"2004-12-01","amended_by":"BGBl. I Nr. 142/2004"} -->
