@@ -97,6 +97,14 @@ sind.
 - 3. Brennstoffe, die in geschlossenen Systemen, insbesondere in Flüssiggasflaschen, in Verkehr gesetzt werden, und für
 - 4. Künstlerfarben.
 
+## § 7
+<!-- {"label":"§ 7","id":"NOR40045983","since":"2004-08-15"} -->
+
+Pentabromdiphenylether, Oktabromdiphenylether
+§ 7. (1) Das Inverkehrsetzen und die Verwendung von Diphenylether-Pentabromderivat (C tief 12 H tief 5 Br tief 5 O CAS-Nr. 32534-81-9) und von Diphenylether-Oktabromderivat
+(C tief 12 H tief 2 Br tief 8 O CAS-Nr. 32536-52-0) als Stoffe sowie als Bestandteile von Stoffen und Zubereitungen in einer jeweiligen Konzentration von = 0,1 Masseprozent sind verboten.
+(2) Fertigwaren dürfen dann nicht in Verkehr gesetzt werden, wenn sie oder ihre mit Flammschutzmittel behandelten Teile Diphenylether-Pentabromderivat (C tief 12 H tief 5 Br tief 5 O CAS-Nr. 32534-81-9) oder Diphenylether-Oktabromderivat (C tief 12 H tief 2 Br tief 8 O CAS-Nr. 32536-52-0) in einer Konzentration von mehr als 0,1 Masseprozent enthalten.
+
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40045984","since":"2003-08-01"} -->
 
