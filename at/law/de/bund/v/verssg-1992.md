@@ -197,17 +197,12 @@ Strafbestimmungen
 § 20. Die auf Grund des Versorgungssicherungsgesetzes, BGBl. Nr. 282/1980, in der Fassung BGBl. Nr. 334/1988 eingerichteten Versorgungssicherungsausschüsse gelten nach Maßgabe der §§ 4 und 16 als Versorgungssicherungsausschüsse im Sinne dieses Bundesgesetzes.
 
 ## Art. 2 § 21
-<!-- {"label":"Art. 2 § 21","id":"NOR12078128","since":"1992-07-01"} -->
+<!-- {"label":"Art. 2 § 21","id":"NOR12087009","since":"1995-12-22","amended_by":"BGBl. Nr. 836/1995"} -->
 
 Geltungsdauer und Vollziehung
-§ 21. (1) Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 1995 außer Kraft.
-(2) Mit der Vollziehung des Art. II dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich des § 14 Abs. 2 Z 1 der Bundeskanzler bzw. nach Maßgabe ihrer Zuständigkeit der Bundesminister für auswärtige Angelegenheiten, der Bundesminister für Arbeit und Soziales, der Bundesminister für Finanzen, der Bundesminister für Inneres, der Bundesminister für Landesverteidigung, der Bundesminister für Land- und Forstwirtschaft, der Bundesminister für Gesundheit, Sport und Konsumentenschutz und der Bundesminister für öffentliche Wirtschaft und Verkehr;
-- 2. hinsichtlich des § 16 Abs. 1 Z 1 nach Maßgabe ihrer Zuständigkeit der Bundesminister für Landesverteidigung und der Bundesminister für Inneres;
-- 3. hinsichtlich der §§ 13 zweiter Satz und 19 der Bundesminister für Inneres;
-- 4. hinsichtlich der §§ 7 Abs. 4 vierter bis siebenter Satz und des § 11 der Bundesminister für Justiz;
-- 5. hinsichtlich des § 12 nach Maßgabe ihrer Zuständigkeit die Bundesregierung bzw. der Bundesminister für Finanzen;
-- 6. im übrigen der Bundesminister für wirtschaftliche Angelegenheiten.
+§ 21. (1) Artikel II tritt mit 1. Juli 1992 in Kraft.
+(2) § 4 Abs. 3 letzter Satz, § 14 Abs. 2 Z 1, § 14 Abs. 2 Z 2, § 18 Abs. 1 lit. b und § 22 in der Fassung des BGBl. Nr. 836/1995 treten mit 1. Jänner 1996 in Kraft.
+(3) Dieses Bundesgesetz tritt mit Ablauf des 31. Dezember 1996 außer Kraft.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12078130","since":"1992-07-01"} -->
