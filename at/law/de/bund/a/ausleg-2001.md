@@ -67,12 +67,12 @@ Besoldung
 (4) Die Auslandseinsatzzulage gebührt unter Anwendung des Auslandszulagen- und -hilfeleistungsesetzes (AZHG), BGBl. I Nr. 66/1999, mit der Maßgabe, dass Anspruchsberechtigte mit dem Dienstgrad Rekrut in die Zulagengruppe 1 nach § 3 Abs. 2 AZHG einzureihen sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40047437","since":"2004-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
+<!-- {"label":"§ 5","id":"NOR40047438","since":"2005-01-01","amended_by":"BGBl. I Nr. 137/2003"} -->
 
 Gemeinsame Bestimmungen über die Besoldung
 § 5. (1) Soldaten, die während des Auslandseinsatzpräsenzdienstes dauernd in erheblichem Ausmaß Dienste leisten, die einer bestimmten Funktion zuzuordnen sind, gebührt für die Dauer dieser Dienstleistung an Stelle der durch ihren Dienstgrad bestimmten Besoldung jene Geldleistung, die einem dieser Funktion zugeordneten Dienstgrad entspricht. Der Bundesminister für Landesverteidigung hat nach den militärischen Erfordernissen durch Verordnung zu bestimmen, welcher Dienst einer bestimmten Funktion und welcher Dienstgrad der jeweiligen Funktion zuzuordnen ist.
-(2) Erstreckt sich ein Anspruch auf die Geldleistung nur auf einen Teil des Kalendermonates oder ändert sich im Laufe des Kalendermonates die Höhe dieser Geldleistung, so gebührt für jeden Kalendertag ein Dreißigstel dieser Geldleistung.
-(3) Ist ein Betrag nach diesem Bundesgesetz nicht durch 10 Cent teilbar, so sind Restbeträge von weniger als 5 Cent zu vernachlässigen und solche von 5 Cent und mehr auf volle 10 Cent aufzurunden.
+(2) Erstreckt sich ein Anspruch auf die Geldleistung nur auf einen Teil des Kalendermonates oder ändert sich im Laufe des Kalendermonates die Höhe dieser Geldleistung, so gebührt für jeden Kalendertag der verhältnismäßige Teil dieser Geldleistung.
+(3) Beträge nach diesem Bundesgesetz sind nötigenfalls auf ganze Cent kaufmännisch zu runden.
 (4) Die Geldleistung ist monatlich im Nachhinein auf ein vom Anspruchsberechtigten angegebenes Konto im Inland zu überweisen. Der Anspruchsberechtigte hat die hiefür erforderlichen Angaben spätestens bei Antritt des Auslandseinsatzpräsenzdienstes seiner militärischen Dienststelle bekannt zu geben. Auf Verlangen ist ein Vorschuss auf die monatlich gebührende Auslandseinsatzzulage bis zu ihrer halben Höhe auszuzahlen. Der jeweilige Vorschuss ist bei der nächsten Auszahlung dieser Zulage entsprechend abzuziehen.
 (5) Die Pfändbarkeit des Grundbetrages richtet sich nach der Exekutionsordnung, RGBl. Nr. 79/1896, jene der Auslandseinsatzzulage nach dem Auslandszulagen- und -hilfeleistungsgesetz.
 
