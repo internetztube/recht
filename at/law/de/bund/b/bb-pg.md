@@ -199,102 +199,63 @@ so besteht der Anspruch nach Abs. 1 ohne Rücksicht auf die Dauer der ruhegenuss
 (6) Der Versorgungsgenuss und die nach diesem Bundesgesetz gebührenden Zulagen bilden zusammen den Versorgungsbezug.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40048629","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
-
-**Berechnungsgrundlagen für die Ermittlung des Witwen- und Witwerversorgungsgenusses**
-§ 14. (1) Als Berechnungsgrundlage des überlebenden Ehegatten, die der Ermittlung des Witwen- und Witwerversorgungsgenusses zugrunde zu legen ist, gilt
-- 1. für den Fall, dass der überlebende Ehegatte in der gesetzlichen Pensionsversicherung versichert ist oder war, die Berechnungsgrundlage gemäß § 264 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, § 145 Abs. 3 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder § 136 Abs. 3 des Bauern Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978,
-- 2. für den Fall, dass der überlebende Ehegatte am Sterbetag des Beamten selbst in einem Dienstverhältnis zu den Österreichischen Bundesbahnen steht und für sich eine Anwartschaft oder einen Anspruch auf Pensionsversorgung erworben hat, die in den Abs. 3 oder 4 angeführte Berechnungsgrundlage.
-(1a) Als Berechnungsgrundlage des Verstorbenen, die der Ermittlung des Witwen- und Witwerversorgungsgenusses zugrunde zu legen ist, gilt
-- 1. für den Fall, dass der Verstorbene in der gesetzlichen Pensionsversicherung versichert war, die Berechnungsgrundlage gemäß § 264 Abs. 4 ASVG, § 145 Abs. 4 GSVG oder § 136 Abs. 4
-BSVG,
-- 2. für den Fall, dass der Verstorbene an seinem Sterbetag selbst in einem Dienstverhältnis zu den Österreichischen Bundesbahnen gestanden ist und für sich eine Anwartschaft oder einen Anspruch auf Pensionsversorgung erworben hatte, die in den Abs. 5 oder 6 angeführte Berechnungsgrundlage.
-(2) Einer Anwartschaft oder einem Anspruch auf Pensionsversorgung nach Abs. 1 Z 2 oder Abs. 1a Z 2 sind Anwartschaften oder Ansprüche
-- 1. auf Grund von landesgesetzlichen Vorschriften, die dem Dienstrecht der Bundesbeamten vergleichbar sind,
-- 2. auf Grund des Landeslehrer-Dienstrechtsgesetzes, BGBl. Nr. 302/1984,
-- 3. auf Grund des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes, BGBl. Nr. 296/1985,
-- 4. auf Grund des Bezügegesetzes, BGBl. Nr. 273/1972, und vergleichbarer landesgesetzlicher Vorschriften,
-- 5. auf Grund des Verfassungsgerichtshofgesetzes, BGBl. Nr. 85/1953,
-- 6. auf Grund des Bundestheaterpensionsgesetzes, BGBl. Nr. 159/1958,
-- 7. auf Grund des Pensionsgesetzes 1965, BGBl. Nr. 340,
-- 8. auf Grund von Dienst(Pensions)ordnungen für Dienstnehmer und ehemalige Dienstnehmer von
-  - a) öffentlich-rechtlichen Körperschaften, Fonds, Stiftungen, Anstalten und Betrieben, die von einer Gebietskörperschaft verwaltet werden, und
-  - b) sonstigen öffentlich-rechtlichen Körperschaften,
-- 9. auf Grund des Abschnittes VII der Bundesforste-Dienstordnung 1986, BGBl. Nr. 298, oder des Kollektivvertrages nach § 13 Abs. 6 des Bundesforstegesetzes 1996, BGBl. Nr. 793,
-- 10. auf Grund sonstiger gemäß § 5 Abs. 1 Z 3 ASVG pensionsversicherungsfreier Dienstverhältnisse,
-- 11. auf Grund vertraglicher Pensionszusagen einer Gebietskörperschaft
-sowie der unbefristete Bezug eines außerordentlichen Versorgungsbezuges gleichzuhalten.
-(3) Die im Abs. 1 Z 2 angeführte Berechnungsgrundlage, wenn der überlebende Ehegatte am Sterbetag des Beamten selbst Beamter des Dienststandes ist, bilden:
-- 1. die Ruhegenussberechnungsgrundlage gemäß den §§ 4 und 53a Abs. 2 und
-- 2. der am Stichtag geltende Nebengebührendurchschnittssatz nach § 25 Abs. 3.
-(4) Die im Abs. 1 Z 2 angeführte Berechnungsgrundlage, wenn der überlebende Ehegatte am Sterbetag des Beamten selbst Beamter des Ruhestandes ist, bilden:
-- 1. der Ruhegenuss des überlebenden Ehegatten, dividiert durch den für das Ausmaß des Ruhegenusses maßgeblichen Prozentsatz,
-- 2. der zum Zeitpunkt der Ruhestandsversetzung des Beamten maßgebende Nebengebührendurchschnittssatz, multipliziert mit dem für das jeweilige Jahr geltenden Aufwertungsfaktor gemäß den §§ 108 Abs. 4 und 108c ASVG.
-(5) Die Berechnungsgrundlage eines verstorbenen Beamten des Dienststandes, die der Ermittlung des Witwen- und Witwerversorgungsgenusses des überlebenden Ehegatten zugrunde zu legen ist, bilden:
-- 1. die Ruhegenussberechnungsgrundlage gemäß den §§ 4 und 53a Abs. 2 und
-- 2. der am Stichtag geltende Nebengebührendurchschnittssatz nach § 25 Abs. 3.
-(6) Die Berechnungsgrundlage eines verstorbenen Beamten des Ruhestandes, die der Ermittlung des Witwen- und Witwerversorgungsgenusses zugrunde zu legen ist, bilden:
-- 1. der Ruhegenuss des verstorbenen Beamten, dividiert durch den für das Ausmaß des Ruhegenusses maßgeblichen Prozentsatz,
-- 2. der zum Zeitpunkt der Ruhestandsversetzung des Beamten maßgebende Nebengebührendurchschnittssatz, multipliziert mit dem für das jeweilige Jahr geltenden Aufwertungsfaktor gemäß den §§ 108 Abs. 4 und 108c ASVG.
-(7) Stichtag im Sinne des Abs. 3 Z 2 ist der letzte Tag des Kalendermonates, der dem Sterbetag des Beamten vorausgeht; ist der Beamte jedoch an einem Monatsletzten verstorben, dann dieser Tag.
-(8) Die dieses Bundesgesetz vollziehenden Stellen gelten für Zwecke der Bemessung einer Witwen-(Witwer)pension oder eines Witwen- und Witwerversorgungsbezuges als Versicherungsträger im Sinne der §§ 321 und 460e ASVG.
-
-## § 14a
-<!-- {"label":"§ 14a","id":"NOR40020576","since":"2000-10-01"} -->
+<!-- {"label":"§ 14","id":"NOR40058611","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
 
 **Ausmaß des Witwen- und Witwerversorgungsgenusses**
-§ 14a. (1) Das Ausmaß des Witwen- und Witwerversorgungsgenusses ergibt sich aus einem Hundertsatz des Ruhegenusses, der dem Beamten gebührte oder im Falle seines Todes im Dienststand gebührt hätte, wenn er an seinem Todestag in den Ruhestand versetzt worden wäre. Ein gänzliches oder teilweises Ruhen des Ruhegenusses ist dabei außer Acht zu lassen.
-(2) Zur Ermittlung des Hundertsatzes wird vorerst der Anteil der Berechnungsgrundlage des überlebenden Ehegatten in Prozent an der Berechnungsgrundlage des verstorbenen Beamten errechnet. Bei einem Anteil von 100% beträgt der Hundertsatz 40. Er erhöht oder vermindert sich für jeden vollen Prozentpunkt des Anteils, der 100 unterschreitet oder übersteigt, um 0,3. Er ist jedoch nach oben hin mit 60 und nach unten hin mit Null begrenzt.
-(3) Kommen mehrere Berechnungsgrundlagen in Betracht, ist die Summe dieser Berechnungsgrundlagen für die Ermittlung nach Abs. 2 heranzuziehen.
-(4) Abweichend von Abs. 3 ist in den Fällen, in denen zusätzlich zur Pension aus der gesetzlichen Sozialversicherung eine um diese Pension gekürzte Versorgungsleistung zur Auszahlung gelangt, nur die höhere Berechnungsgrundlage für die Ermittlung nach Abs. 2 heranzuziehen.
-(5) Lässt sich eine Bemessungsgrundlage für einen Anspruch oder eine Anwartschaft im Sinne des § 14 Abs. 2 oder für einen außerordentlichen Versorgungsgenuss nicht ermitteln, so gelten 120% der gebührenden Leistung als Berechnungsgrundlage.
+§ 14. (1) Das Ausmaß des Witwen- und Witwerversorgungsgenusses ergibt sich aus einem Prozentsatz des Ruhegenusses, der dem Beamten oder der Beamtin gebührte oder im Falle seines oder ihres Todes im Dienststand gebührt hätte, wenn er oder sie an seinem oder ihrem Todestag in den Ruhestand versetzt worden wäre. Ein gänzliches oder teilweises Ruhen des Ruhegenusses ist dabei außer Acht zu lassen.
+(2) Zur Ermittlung des Prozentsatzes wird vorerst der Anteil der Berechnungsgrundlage des überlebenden Ehegatten oder der überlebenden Ehegattin in Prozent an der Berechnungsgrundlage des verstorbenen Beamten oder der verstorbenen Beamtin errechnet. Bei einem Anteil von 100% beträgt der Prozentsatz 40. Er erhöht oder vermindert sich für jeden vollen Prozentpunkt des Anteils, der 100 unterschreitet oder übersteigt, um 0,3. Er ist jedoch nach oben hin mit 60 und nach unten hin mit Null begrenzt.
+(3) Berechnungsgrundlage des überlebenden oder verstorbenen Ehegatten oder der überlebenden oder verstorbenen Ehegattin ist jeweils das Einkommen nach Abs. 4 in den letzten zwei Kalenderjahren vor dem Zeitpunkt des Todes des Beamten oder der Beamtin.
+(4) Als Einkommen nach Abs. 3 gelten:
+- 1. Erwerbseinkommen nach § 55 Abs. 2 Z 4 lit. a bis c,
+- 2. wiederkehrende Geldleistungen
+  - a) aus der gesetzlichen Sozialversicherung (mit Ausnahme eines Kinderzuschusses und eines besonderen Steigerungsbetrages zur Höherversicherung) und aus der Arbeitslosenversicherung sowie nach den Bestimmungen über die Arbeitsmarktförderung und die Sonderunterstützung,
+  - b) auf Grund gleichwertiger landesgesetzlicher oder bundesgesetzlicher Regelungen der Unfallfürsorge,
+- 3. wiederkehrende Geldleistungen auf Grund
+  - a) dieses Bundesgesetzes (mit Ausnahme der Kinderzulage),
+  - b) von landesgesetzlichen Vorschriften, die mit dem Pensionsrecht der Bundesbeamten vergleichbar sind,
+  - c) des Landeslehrer-Dienstrechtsgesetzes, BGBl. Nr. 302/1984,
+  - d) des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes, BGBl. Nr. 296/1985,
+  - e) des Bezügegesetzes, BGBl. Nr. 273/1972, des Bundesbezügegesetzes, BGBl. I Nr. 64/1997, sowie diesen vergleichbarer landesgesetzlicher Vorschriften,
+  - f) des Verfassungsgerichtshofgesetzes, BGBl. Nr. 85/1953,
+  - g) des Bundestheaterpensionsgesetzes, BGBl. Nr. 159/1958,
+  - h) des Pensionsgesetzes 1965, BGBl. Nr. 340,
+  - i) von Dienst(Pensions)ordnungen für Dienstnehmer und ehemalige Dienstnehmer von
+    - aa) öffentlich-rechtlichen Körperschaften und
+    - bb) Fonds, Stiftungen, Anstalten und Betrieben, die von einer Gebietskörperschaft oder von Personen verwaltet werden, die hiezu von Organen einer Gebietskörperschaft bestellt sind,
+  - j) sonstiger gemäß § 5 Abs. 1 Z 3 ASVG pensionsversicherungsfreier Dienstverhältnisse,
+  - k) vertraglicher Pensionszusagen einer Gebietskörperschaft,
+- 4. außerordentliche Versorgungsbezüge und
+- 5. Pensionen auf Grund ausländischer Versicherungs- und Versorgungssysteme (mit Ausnahme einer Kinderzulage oder einer vergleichbaren Leistung), soweit es sich nicht um Hinterbliebenenleistungen nach dem verstorbenen Beamten oder der verstorbenen Beamtin handelt.
+(5) Solange das Einkommen eines Kalenderjahres nicht feststeht, ist vorläufig das letzte feststehende Einkommen heranzuziehen.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40058612","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
+
+§ 14a. Die dieses Bundesgesetz vollziehenden Stellen gelten für Zwecke der Bemessung einer Witwen- oder Witwerpension oder eines Witwen- oder Witwerversorgungsbezuges als Versicherungsträger im Sinne der §§ 321 und 460e ASVG.
 
 ## § 14b
-<!-- {"label":"§ 14b","id":"NOR40031430","since":"2002-01-01","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 14b","id":"NOR40058613","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
 
 **Erhöhung des Witwen- und Witwerversorgungsbezuges**
-§ 14b. (1) Erreicht die Summe aus
-- 1. eigenem Einkommen des überlebenden Ehegatten und
-- 2. dem Versorgungsbezug
-nicht den Betrag von 1 481,2 €, so sind, solange diese Voraussetzung zutrifft, die Bestandteile des Versorgungsbezuges mit Ausnahme der Kinderzulage gleichmäßig soweit zu erhöhen, dass die Summe aus eigenem Einkommen und Versorgungsbezug den genannten Betrag erreicht. Die sich daraus jeweils ergebenden Hundertsätze der Bestandteile des Versorgungsbezuges dürfen jedoch 60 nicht überschreiten.
-(2) An die Stelle des im Abs. 1 genannten Betrages tritt jeweils der sich aus § 264 Abs. 6 vierter Satz ASVG ergebende Betrag.
-(3) Als eigenes Einkommen im Sinne des Abs. 1 gelten
-- 1. jedes Einkommen aus selbständiger oder unselbständiger Erwerbstätigkeit,
-- 2. die Bezüge im Sinne des Bezügegesetzes und sonstige Funktionsgebühren,
-- 3. wiederkehrende Geldleistungen
-  - a) aus der gesetzlichen Sozialversicherung (ausgenommen der besondere Steigerungsbetrag zur Höherversicherung) und aus der Arbeitslosenversicherung sowie nach den Bestimmungen über die Arbeitsmarktförderung und die Sonderunterstützung, oder
-  - b) auf Grund gleichwertiger landesgesetzlicher oder bundesgesetzlicher Regelungen der Unfallfürsorge,
-- 4. wiederkehrende Geldleistungen auf Grund dieses Bundesgesetzes und der im § 14 Abs. 2 genannten Vorschriften,
-- 5. außerordentliche Versorgungsbezüge und
-- 6. Pensionen auf Grund ausländischer Versicherungs- oder Versorgungssysteme.
-(4) Als Einkommen aus selbständiger Erwerbstätigkeit gilt je Kalendermonat ein Zwölftel des im selben Kalenderjahr aus dieser Tätigkeit bezogenen Einkommens. Solange das Jahreseinkommen nicht feststeht, ist das Einkommen des vorletzten Kalenderjahres heranzuziehen, es sei denn,
-- 1. dass die selbständige Erwerbstätigkeit später aufgenommen wurde oder
-- 2. der (die) Hinterbliebene glaubhaft macht, dass die Höhe des Einkommens im laufenden Kalenderjahr entscheidend von der des vorletzten Kalenderjahres abweichen wird.
-(5) Als Einkommen aus unselbständiger Erwerbstätigkeit gilt das aus dieser Tätigkeit gebührende Entgelt. Ausgenommen sind jedoch Bezüge, die für einen größeren Zeitraum als den Kalendermonat gebühren (zB 13. und 14. Monatsbezug, Sonderzahlungen, Belohnungen).
-§ 24 Abs. 3 ist anzuwenden.
-(6) Die Erhöhung des Versorgungsbezuges nach Abs. 1 ist erstmalig im Zuge der Bemessung des Versorgungsbezuges festzustellen. Sie gebührt ab dem Beginn des Monats, in dem die Voraussetzungen für die Erhöhung erfüllt sind.
-(7) Werden die Voraussetzungen für eine (weitere) Erhöhung zu einem späteren Zeitpunkt erfüllt, gebührt diese auf besonderen Antrag. Wird dieser Antrag innerhalb eines Jahres ab Erfüllung der Voraussetzungen gestellt, gebührt die Erhöhung ab dem Beginn des Monats, in dem die Voraussetzungen erfüllt sind, andernfalls ab dem Beginn des Monats, in dem der Antrag gestellt wurde.
+§ 14b. (1) Erreicht die Summe aus Versorgungsbezug und sonstigem Einkommen (§ 14 Abs. 4) des überlebenden Ehegatten oder der überlebenden Ehegattin nicht den Betrag von 1.503,50 €, so ist, solange diese Voraussetzung zutrifft, der Versorgungsbezug soweit zu erhöhen, dass die Summe den genannten Betrag erreicht. Der Prozentsatz des so ermittelten Versorgungsbezuges darf jedoch 60 nicht überschreiten. An die Stelle des Betrages von 1.503,50 €
+tritt ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2005, der unter Bedachtnahme auf § 108 Abs. 9 ASVG mit dem jeweiligen Anpassungsfaktor (§ 108f ASVG) vervielfachte Betrag.
+(2) Die Erhöhung des Versorgungsbezuges nach Abs. 1 ist erstmalig im Zuge der Bemessung des Versorgungsbezuges vorzunehmen. Sie gebührt ab dem Beginn des Monats, in dem die Voraussetzungen für die Erhöhung erfüllt sind.
+(3) Werden die Voraussetzungen für eine (weitere) Erhöhung zu einem späteren Zeitpunkt erfüllt, gebührt diese auf besonderen Antrag. Wird dieser Antrag innerhalb eines Jahres ab Erfüllung der Voraussetzungen gestellt, gebührt die Erhöhung ab dem Beginn des Monats, in dem die Voraussetzungen erfüllt sind, andernfalls ab dem Beginn des Monats, in dem der Antrag gestellt wurde.
 
 ## § 14c
-<!-- {"label":"§ 14c","id":"NOR40020579","since":"2000-10-01"} -->
+<!-- {"label":"§ 14c","id":"NOR40058614","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
 
-**Verminderung des Witwen(Witwer)versorgungsbezuges**
-§ 14c. (1) Überschreitet in einem Kalendermonat die Summe aus
-- 1. dem eigenen Erwerbseinkommen,
-- 2. einer wiederkehrenden Geldleistung aus der gesetzlichen Pensionsversicherung,
-- 3. einer wiederkehrenden Geldleistung auf Grund der in § 14 Abs. 2 genannten Vorschriften und
-- 4. dem Witwen(Witwer)versorgungsbezug
-des überlebenden Ehegatten das 60fache der jeweiligen Höchstbeitragsgrundlage nach § 45 ASVG, so ist - solange diese Voraussetzung zutrifft - der Hundertsatz des Witwen(Witwer) versorgungsgenusses so weit zu vermindern, dass die Summe der in Z 1 bis 4 genannten Einkünfte das 60fache der jeweiligen Höchstbeitragsgrundlage nicht überschreitet. Der so ermittelte Hundertsatz ist nach unten hin mit Null begrenzt.
-(2) Die Verminderung des Witwen(Witwer)versorgungsgenusses nach Abs. 1 erfolgt ab dem Beginn des Monats, in dem die Voraussetzungen für die Verminderung vorliegen. Ändert sich die Höhe der in Abs. 1 Z 1 bis 3 genannten Einkünfte, so ist diese Änderung bereits in dem Monat, in dem die Änderung eingetreten ist, zu berücksichtigen.
-(3) Wären nach den Abs. 1 und 2 zwei oder mehrere Witwen(Witwer) versorgungsbezüge oder solchen Bezügen entsprechende Leistungen zu vermindern, so ist mit der Verminderung immer beim betraglich geringsten Witwen(Witwer)versorgungsbezug zu beginnen.
-(4) Als Erwerbseinkommen im Sinne des Abs. 1 Z 1 gelten die in § 55 Abs. 2 Z 4 angeführten Einkünfte.
+**Verminderung des Witwen- und Witwerversorgungsbezuges**
+§ 14c. (1) Überschreitet in einem Kalendermonat die Summe aus Versorgungsbezug und sonstigem Einkommen (§ 14 Abs. 4) des überlebenden Ehegatten oder der überlebenden Ehegattin das Zweifache der jeweiligen monatlichen Höchstbeitragsgrundlage nach § 45 ASVG, so ist – solange diese Voraussetzung zutrifft – der Versorgungsbezug so weit zu vermindern, dass dieser Betrag nicht überschritten wird. Der Prozentsatz des so ermittelten Versorgungsbezuges ist nach unten hin mit Null begrenzt.
+(2) Die Verminderung des Versorgungsbezuges nach Abs. 1 erfolgt ab dem Beginn des Monats, in dem die Voraussetzungen für die Verminderung vorliegen. Ändert sich die Höhe des Einkommens nach § 14 Abs. 4, so ist diese Änderung bereits in dem Monat, in dem die Änderung eingetreten ist, zu berücksichtigen.
+(3) Wären nach den Abs. 1 und 2 zwei oder mehrere Versorgungsbezüge oder solchen Bezügen entsprechende Leistungen zu vermindern, so ist mit der Verminderung immer beim betraglich geringsten Versorgungsbezug bzw. der entsprechenden Leistung zu beginnen.
 
 ## § 14d
-<!-- {"label":"§ 14d","id":"NOR40020580","since":"2000-10-01"} -->
+<!-- {"label":"§ 14d","id":"NOR40058615","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
 
 **Meldung des Einkommens**
 § 14d. (1) Die pensionsauszahlende Stelle hat jeden Bezieher eines nach § 14b erhöhten oder nach § 14c verminderten Versorgungsbezuges jährlich einmal zu einer Meldung seines Einkommens zu verhalten, sofern dieses der Pensionsbehörde für das laufende Jahr noch nicht bekannt gegeben worden ist.
-(2) Kommt der Anspruchsberechtigte dieser Aufforderung innerhalb von zwei Monaten nicht nach, so hat die Pensionsbehörde den den Hundertsatz nach § 14a Abs. 2 überschreitenden Teil des Versorgungsbezuges ab dem nächstfolgenden Monatsersten zurückzubehalten.
+(2) Kommt der Anspruchsberechtigte dieser Aufforderung innerhalb von zwei Monaten nicht nach, so hat die Pensionsbehörde den den Hundertsatz nach § 14 Abs. 2 überschreitenden Teil des Versorgungsbezuges ab dem nächstfolgenden Monatsersten zurückzubehalten.
 (3) Dieser Teil des Versorgungsbezuges ist höchstens für einen Zeitraum von drei Jahren nachzuzahlen, wenn der Anspruchsberechtigte die Meldung erstattet oder die Pensionsbehörde auf andere Weise von der maßgebenden Sachlage Kenntnis erhalten hat.
 
 ## § 14e
@@ -1091,3 +1052,10 @@ der Vollpension nicht überschreiten.
 Übergangsbestimmungen zur Novelle BGBl. I Nr. 130/2003
 § 65. (1) (Anm.: Tritt mit 1.10.2005 in Kraft.)
 (2) § 38 Abs. 1 lit. c in der am 31. Dezember 2003 geltenden Fassung ist auf vor dem 1. Jänner 2004 eingetretene Todesfälle weiterhin anzuwenden.
+
+## § 66
+<!-- {"label":"§ 66","id":"NOR40058622","since":"2004-07-01","amended_by":"BGBl. I Nr. 134/2004"} -->
+
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 134/2004**
+§ 66. (1) Die §§ 14 bis 14c in der Fassung dieser Novelle sind bei der Bemessung von Witwen- und Witwerversorgungsgenüssen, die ab 1. Juli 2004 gebühren, anzuwenden.
+(2) Bei der Bemessung von Witwen- und Witwerversorgungsgenüssen nach Todesfällen von Beamten und Beamtinnen, die im Zeitraum von 1. Juni 2004 bis 30. November 2004 eintreten, sind die §§ 14 bis 14c in der bis zum 30. Juni 2004 geltenden Fassung weiter anzuwenden, sofern ausschließlich Berechnungsgrundlagen nach § 14 Abs. 1 Z 2, Abs. 1a Z 2 oder Abs. 2, jeweils in der bis zum 30. Juni 2004 geltenden Fassung, heranzuziehen sind.
