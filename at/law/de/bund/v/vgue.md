@@ -76,8 +76,7 @@ language_status: "official"
 
 **Sonstige besondere Untersuchungen gemäß § 51 ASchG**
 § 5. (1) Arbeitgeber/innen müssen dafür sorgen, daß Arbeitnehmer/innen, die eine Tätigkeit ausüben, bei der sie einer der nachstehenden Einwirkungen ausgesetzt sind, sich auf eigenen Wunsch vor Aufnahme dieser Tätigkeit sowie bei Fortdauer der Tätigkeit in regelmäßigen Zeitabständen einer ärztlichen Untersuchung unterziehen können:
-- 1. eindeutig krebserzeugende Arbeitsstoffe im Sinne des Abschnitts III A der gemäß § 16 der Allgemeinen Arbeitnehmerschutzverordnung, BGBl. Nr. 218/1983, in den Amtlichen Nachrichten des Bundesministeriums für Arbeit und Soziales „Arbeit - Gesundheit - Soziales”,
-Sondernummer 2/1993, vom 28. Dezember 1994 kundgemachten Maximalen Arbeitsplatzkonzentrationen und Technischen Richtkonzentrationen, soweit sie nicht unter § 2 Abs. 1 Z 1 bis 20 fallen;
+- 1. eindeutig krebserzeugende Arbeitsstoffe im Sinne der Verordnung über Grenzwerte für Arbeitsstoffe und krebserzeugende Arbeitsstoffe,
 - 2. biologische Arbeitsstoffe der Gruppe 2, 3 oder 4 gemäß § 40 Abs. 4 ASchG.
 (2) Im Falle des Abs. 1 Z 1 und 2 gilt § 2 Abs. 2 sinngemäß.
 (3) Arbeitgeber/innen müssen dafür sorgen, daß Arbeitnehmer/innen
