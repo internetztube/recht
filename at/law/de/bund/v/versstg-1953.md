@@ -69,6 +69,7 @@ language_status: "official"
     - – die Eintragung einer dauernden starken Gehbehinderung, der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel wegen dauernder Gesundheitsschädigung oder der Blindheit im Behindertenpaß (§ 42 Abs. 1 des Bundesbehindertengesetzes 1990);
   - c) vorwiegende Verwendung des Kraftfahrzeuges zur persönlichen Fortbewegung des Körperbehinderten und für Fahrten, die Zwecken des Körperbehinderten und seiner Haushaltsführung dienen;
   - d) die Steuerbefreiung steht – von zeitlichen Überschneidungen bis zu einer Dauer von einem Monat abgesehen – nur für ein Kraftfahrzeug zu. Unter einem Wechselkennzeichen zum Verkehr zugelassene Kraftfahrzeuge werden von der Steuerbefreiung miterfaßt.
+(4) Bei Wegfall der Voraussetzungen für die Ausnahme von der Besteuerung gemäß Abs. 3 tritt Steuerpflicht ein; hievon hat der Versicherungsnehmer den Versicherer unverzüglich in Kenntnis zu setzen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12052328","since":"1993-05-01","amended_by":"BGBl. Nr. 254/1993"} -->
