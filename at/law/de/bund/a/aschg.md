@@ -486,8 +486,17 @@ Arbeitnehmer im Rahmen ihrer Arbeit Zugang haben (Arbeitsstätten im Freien).
 - 3. sie auf den in der Risikoanalyse festgelegten Bereich beschränkt wird und erforderlichenfalls zusätzliche Einschränkungen und Maßnahmen auf Grund der Risikoanalyse getroffen sind.
 (5) Außer Betrieb genommene Arbeitsmittel müssen mit den für sie vorgesehenen Schutz- und Sicherheitsvorrichtungen versehen sein. Andernfalls sind diese Arbeitsmittel zu demontieren, unzugänglich oder durch Abnahme und Entfernung wesentlicher Bauelemente oder durch sonstige geeignete Maßnahmen funktionsunfähig zu machen. Erforderlichenfalls sind zusätzliche Schutzmaßnahmen zu treffen.
 
+## § 36
+<!-- {"label":"§ 36","id":"NOR12108933","since":"2000-07-01"} -->
+
+**Gefährliche Arbeitsmittel**
+§ 36. (1) Gefährliche Arbeitsmittel sind Arbeitsmittel, deren Benutzung mit einer möglichen spezifischen Gefährdung der Arbeitnehmer verbunden ist oder deren Benutzung auf Grund ihres Konzeptes besondere Gefahren mit sich bringt.
+(2) Arbeitgeber haben geeignete Maßnahmen zu treffen, damit
+- 1. die Benutzung gefährlicher Arbeitsmittel nur durch eigens hiezu beauftragte Arbeitnehmer erfolgt und
+- 2. Instandsetzungs-, Umbau-, Instandhaltungs-, Reinigungs- und Wartungsarbeiten nur von eigens hiezu befugten, speziell unterwiesenen Personen durchgeführt werden.
+
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40026868","since":"1995-01-01"} -->
+<!-- {"label":"§ 37","id":"NOR12108934","since":"2000-07-01"} -->
 
 **Prüfung von Arbeitsmitteln**
 § 37. (1) (Anm.: tritt mit Inkrafttreten einer Verordnung über die Prüfung von Arbeitsmitteln in Kraft)
