@@ -141,6 +141,68 @@ Zeitvorrückung (§ 32),
 Beförderung (§ 33),
 Überstellung in eine höhere Verwendungsgruppe (§ 12a Abs. 1 bis 4 und § 34) und Neufestsetzung der besoldungsrechtlichen Stellung (§ 12a Abs. 5).
 
+## § 49
+<!-- {"label":"§ 49","id":"NOR12098081","since":"1977-06-18"} -->
+
+Vorrückung
+§ 49. Ein Universitäts(Hochschul)assistent, der die Lehrbefugnis als Universitätsdozent oder eine gleichzuhaltende künstlerische oder praktische Eignung nicht besitzt, kann nur innerhalb der ersten 12 Jahre seiner Dienstzeit vorrücken. Die Zeit einer nach dieser Bestimmung eingetretenen Hemmung der Vorrückung ist mit Wirkung von dem Tag anzurechnen, an dem der Universitäts(Hochschul)assistent die Lehrbefugnis erwirbt.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR12098082","since":"1977-06-18","amended_by":"BGBl. Nr. 318/1977"} -->
+
+Kollegiengeld an Universitäten
+§ 51. (1) Ordentlichen und außerordentlichen Universitätsprofessoren sowie Universitätsassistenten, die zur verantwortlichen Mitarbeit bei Lehrveranstaltungen herangezogen werden (§ 5 Abs. 2 des Hochschulassistentengesetzes, BGBl. Nr. 215/1962), gebührt für jedes Semester, in dem sie Lehrveranstaltungen abgehalten haben, eine Kollegiengeldabgeltung nach den folgenden Bestimmungen.
+(2) Die Kollegiengeldabgeltung für die im Abs. 1 angeführten Universitätsprofessoren besteht aus einem Grundbetrag und Zuschlägen.
+- a) Der Grundbetrag gebührt in voller Höhe nach einer tatsächlichen Lehrtätigkeit von wenigstens sechs Wochenstunden im Semester und beträgt ab 1. Oktober 1973 12 000 S im Semester. Die Kollegiengeldabgeltung erhöht sich jeweils mit 1. Oktober des folgenden Jahres um den Hundertsatz, um den der Gehalt eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V einschließlich einer allfälligen Teuerungszulage in dem dem jeweiligen 1. Oktober vorangegangenen Jahr ansteigt.
+- b) Zum Grundbetrag kommt ein Zuschlag von 25 vH, sofern der Universitätsprofessor im Rahmen der Lehrtätigkeit von sechs Wochenstunden im Semester wenigstens zwei Wochenstunden für Seminare, Privatissima, Konversatorien oder für Doktoranden bestimmte Spezialvorlesungen aufgewendet hat.
+- c) Zum Grundbetrag kommt ein weiterer Zuschlag von 25 vH, sofern der Universitätsprofessor im Rahmen seiner Lehrbefugnis wenigstens acht Wochenstunden abgehalten hat und davon wenigstens vier Stunden auf Seminare, Privatissima, Konversatorien oder für Doktoranden bestimmte Spezialvorlesungen entfallen sind.
+- d) Zum Grundbetrag kommt ein Zuschlag von 25 vH, sofern der Universitätsprofessor im Rahmen seiner Lehrbefugnis wenigstens 10 Wochenstunden abgehalten hat und davon wenigstens vier Wochenstunden auf Seminare, Übungen, Arbeitsgemeinschaften, Repetitorien, Konversatorien oder für Doktoranden bestimmte Spezialvorlesungen entfallen sind. Liegen auch die Voraussetzungen der lit. b oder c vor, so gebühren die Zuschläge nach lit. b oder c zusätzlich zum Zuschlag nach lit. d.
+(3) Lehrveranstaltungen, die der Universitätsprofessor gemeinsam mit einem anderen Universitätslehrer (§ 23 Abs. 1 des Universitäts-Organisationsgesetzes, BGBl. Nr. 258/1975) abhält, sind auf die im Abs. 2 genannte Zahl der Wochenstunden anteilsmäßig anzurechnen.
+(4) Lehrveranstaltungen, die der Universitätsprofessor gemeinsam mit verantwortlich tätigen Universitätsassistenten (Vertragsassistenten) oder mit anderen verantwortlich tätigen wissenschaftlichen Beamten abhält, sind dem Universitätsprofessor auf die in Abs. 2 genannten Wochenstundenzahlen zur Gänze anzurechnen, falls er persönlich während der ganzen angekündigten Zeit tätig war und er selbst eine Gruppe im Sinne des Abs. 8 lit. c oder e angeleitet und betreut hat; trifft diese Voraussetzung nicht zu, so sind solche Lehrveranstaltungen nur auf die in Abs. 2 lit. a und d genannte Wochenstundenzahl mit einem Viertel der angekündigten Zeit der Lehrveranstaltung anzurechnen, für die in Abs. 2 lit. a genannte Wochenstundenzahl jedoch nur bis zum Höchstausmaß von zwei Stunden.
+(5) Lehrt der Universitätsprofessor weniger als sechs Wochenstunden im Semester, so vermindert sich der Grundbetrag um je 25 vH für jede auf sechs fehlende Wochenstunde im Semester. Zuschläge nach Abs. 2 lit. b, c und d gebühren in diesen Fällen nicht.
+(6) Übt der Universitätsprofessor seine Lehrtätigkeit nur während eines Teiles des Semesters aus, so vermindert sich die Kollegiengeldabgeltung nach dem Verhältnis seiner tatsächlichen Lehrtätigkeit zu seiner auf das ganze Semester bezogenen vollen Lehrverpflichtung.
+(7) Wenn nach den Studienvorschriften Lehrveranstaltungen eines Fachgebietes auf zwei Semester eines Studienjahres ungleich verteilt sind, ist für die Berechnung der Kollegiengeldabgeltung vom Durchschnitt der gemäß Abs. 1 bis 4 anrechenbaren Wochenstundenzahl im Studienjahr auszugehen.
+(8) Einem Universitätsassistenten, der bei Pflichtlehrveranstaltungen ohne remunerierten Lehrauftrag im Sinne des § 5 Abs. 2 des Hochschulassistentengesetzes verantwortlich mitgearbeitet hat, gebührt in den nachstehend angeführten Fällen eine Kollegiengeldabgeltung in der Höhe eines Achtels des Grundbetrages gemäß Abs. 2 lit. a für jede Wochenstunde im Semester, höchstens jedoch in der Höhe des Grundbetrages.
+- a) Die Abgeltung gebührt nur für Lehrveranstaltungen, die von wenigstens 30 Hörern inskribiert wurden.
+- b) Die Abgeltung gebührt für die einzige abgehaltene, zur Erfüllung des Studienplanes notwendige Pflichtveranstaltung ihrer Art. c) Ist eine dieser Pflichtveranstaltungen, soweit es sich um
+Proseminare, Übungen, Arbeitsgemeinschaften oder Repetitorien handelt, in Gruppen für je 30 Hörer abgehalten worden, so gebührt die Abgeltung jedem Assistenten, der die Lehrveranstaltungen für eine Gruppe abgehalten hat. Einem Assistenten, der eine Lehrveranstaltung in mehreren solchen Gruppen zu verschiedenen Zeiten abgehalten hat, gebührt die Abgeltung für jede Gruppe.
+- d) Verlangt eine intensiv geführte Übung aus pädagogischen Gründen nicht die Teilung der Lehrveranstaltung in mehrere Gruppen, wohl aber die Betreuung einer großen Zahl von Studierenden durch mehrere Assistenten, so gebührt die Abgeltung für eine solche Lehrveranstaltung jedem Assistenten, der während der vollen angekündigten Zeit der Lehrveranstaltung wenigstens 30 Hörer angeleitet und betreut hat.
+- e) Die Abgeltung gebührt für Übungen in Laboratorien mit besonders gefährlichen Geräten bei einer Betreuung von wenigstens 10 Hörern, falls aus Gründen der Unfallverhütung eine besonders genaue Überwachung notwendig ist.
+(9) Alle Lehrveranstaltungen eines ordentlichen oder außerordentlichen Universitätsprofessors an der eigenen oder einer anderen Fakultät oder Universität oder Akademie der bildenden Künste oder Kunsthochschule sind bei der Berechnung der Kollegiengeldabgeltung zu berücksichtigen. Remunerierte Lehraufträge nach § 43 des Universitäts-Organisationsgesetzes dürfen nur für eine 10 Wochenstunden im Semester übersteigende Lehrtätigkeit, an der eigenen Fakultät und Universität überdies nur zur Vertretung eines vorübergehend unbesetzten Dienstpostens eines ordentlichen Universitätsprofessors, erteilt werden.
+
+## § 51b
+<!-- {"label":"§ 51b","id":"NOR12098083","since":"1977-06-18","amended_by":"BGBl. Nr. 318/1977"} -->
+
+Amtszulagen
+§ 51b. (1) Den in Abs. 4 bis 6 aufgezählten akademischen Funktionären der Universitäten, der Kunsthochschulen sowie der Akademie der bildenden Künste gebührt für die Dauer der Ausübung der Funktion eine Amtszulage, die durch die Funktion und die Amtszulagengruppe bestimmt wird.
+(2) Die Amtszulagengruppe richtet sich nach der Zahl der ordentlichen inskribierten Hörer des vorangegangenen Studienjahres auf Grund der Österreichischen Hochschulstatistik des Österreichischen Statistischen Zentralamtes.
+(3) Es werden zugewiesen
+------------------------------------------------------------------
+der Amtszu-
+lagengruppe I II III IV
+------------------------------------------------------------------
+Universitäten mehr als mehr als mehr als 2 000 oder
+(Hochschulen) 10 000 5 000 2 000 weniger
+mit Hörern Hörern Hörern Hörern
+------------------------------------------------------------------
+Fakultäten mehr als mehr als mehr als 2 000 oder
+mit 10 000 5 000 2 000 weniger
+Hörern Hörern Hörern Hörern
+(4) Die Amtszulage beträgt im Studienjahr
+------------------------------------------------------------------
+in der Amtszu- I II III IV
+lagengruppe -------------------------------------------------
+Schilling
+------------------------------------------------------------------
+für den Rektor 130 000 105 000 85 000 70 000
+------------------------------------------------------------------
+für den Dekan 70 000 60 000 45 000 30 000
+(5) Dem Prorektor und dem Stellvertreter des Rektors gebührt eine Amtszulage in der Höhe von 50 vH der Amtszulage des Rektors seiner Universität (Hochschule); dem Prodekan gebührt eine Amtszulage von 50 vH der Amtszulage des Dekans seiner Fakultät.
+(6) Für Abteilungsleiter an Kunsthochschulen (§ 23 des Kunsthochschul-Organisationsgesetzes, BGBl. Nr. 54/1970) beträgt die Amtszulage bei mehr als 100 an der Abteilung inskribierten Kunsthochschülern 15 000 S, in den übrigen Fällen 10 000 S im Studienjahr.
+(7) Wird die Funktion nur während eines Teiles des Studienjahres ausgeübt, so gebührt für jeden vollen Monat der Ausübung ein Zwölftel der Amtszulage.
+(8) Die Amtszulage erhöht sich jeweils zum 1. Oktober eines Jahres um den Hundertsatz, um den der Gehalt eines Beamten der Allgemeinen Verwaltung der Gehaltsstufe 2 der Dienstklasse V einschließlich einer allfälligen Teuerungszulage in dem dem jeweiligen 1. Oktober vorangegangen Jahr ansteigt.
+(9) Die Amtszulage ist jeweils zur Hälfte am 31. Jänner und am 30. Juni auszuzahlen.
+
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12098085","since":"1977-06-01","amended_by":"BGBl. Nr. 318/1977"} -->
 
