@@ -290,7 +290,7 @@ vorsehen, bleiben unberührt.
 (9) Artikel V Abs. 5 in der Fassung des Bundesgesetzes BGBl. Nr. 754/1996 tritt mit 1. Jänner 1997 in Kraft.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR12089326","since":"1997-12-30","amended_by":"BGBl. I Nr. 139/1997"} -->
+<!-- {"label":"Art. 6","id":"NOR40028937","since":"2002-03-30","amended_by":"BGBl. I Nr. 51/2002"} -->
 
 **Artikel VI**
 **Inkrafttreten und Vollziehung**
@@ -299,6 +299,7 @@ vorsehen, bleiben unberührt.
 - 3. § 1 Abs. 3, § 3, § 4, § 5, § 6, § 7, § 8 Abs. 2 bis 5, § 9 letzter Halbsatz, § 11, § 12 Abs. 2, § 13 Abs. 3, § 14 Abs. 3 und § 20 in der Fassung des Bundesgesetzes BGBl. Nr. 754/1996 treten mit 1. Jänner 1997 in Kraft.
 - 4. Für Übertragungen gemäß § 48 PKG von Anwartschaften und Leistungsverpflichtungen aus direkten Leistungszusagen in Kollektivverträgen tritt § 3 in der Fassung des Bundesgesetzes BGBl. Nr. 754/1996 rückwirkend mit 1. Juli 1996 in Kraft, wobei für bis zum 31. Dezember 1996 begonnene Übertragungen anstelle des Stichtages 1. Jänner 1997 im § 3 Abs. 1a der 1. Jänner 1996 zu treten hat.
 - 5. § 3 Abs. 4 vorletzter und letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 139/1997 treten mit 1. Jänner 1998 in Kraft.
+- 6. § 3 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2002 tritt mit 1. Jänner 2002 in Kraft.
 (2) Mit der Vollziehung sind betraut:
 - 1. hinsichtlich Artikel I § 4, § 11 Abs. 1 Satz 1 und 2 sowie Abs. 2 und § 12 Abs. 2 der Bundesminister für Justiz;
 - 2. hinsichtlich Artikel I § 11 Abs. 3 der Bundesminister für Finanzen;
