@@ -65,7 +65,7 @@ besitzen und
 (4) Der zuständige Bundesminister kann den Teilnehmer jederzeit ohne Begründung von der weiteren Teilnahme an der Eignungsausbildung ausschließen.
 
 ## § 2c
-<!-- {"label":"§ 2c","id":"NOR40001974","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 2c","id":"NOR40013526","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 2c. (1) Durch die Teilnahme an der Eignungsausbildung wird kein Dienstverhältnis begründet.
 (2) Dem Teilnehmer an der Eignungsausbildung gebührt für die Dauer der ordnungsgemäßen Teilnahme ein Ausbildungsbeitrag. Dieser Ausbildungsbeitrag beträgt monatlich in der Ausbildung
@@ -106,7 +106,7 @@ Wahrnehmung der Dienstgeberzuständigkeit
 (5) Die Zuständigkeit der Universitäten und der Universitäten für Künste zur weisungsfreien (autonomen) Besorgung der Dienstrechtsangelegenheiten ihrer Vertragsbediensteten bleibt durch die Abs. 1 bis 4 unberührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12117462","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 3","id":"NOR40010489","since":"2001-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Aufnahme
 § 3. (1) Als Vertragsbedienstete dürfen nur Personen aufgenommen werden, bei denen nachstehende Voraussetzungen zutreffen:
@@ -121,7 +121,7 @@ Aufnahme
 - 2. der Dienstgeber vom Erfordernis des Mindestalters von 18 Jahren,
 - 3. die Bundesregierung von den Voraussetzungen des Abs. 1 Z 3
 in begründeten Ausnahmefällen absehen.
-(3) Eine vor Vollendung des 18. Lebensjahres im Dienstverhältnis zurückgelegte Zeit ist für Rechte, die von der Dauer des Dienstverhältnisses oder von der Dauer einer bestimmten Dienstzeit abhängen, nur in den Fällen der §§ 24, 27a, 28a und 28b zu berücksichtigen.
+(3) Eine vor Vollendung des 18. Lebensjahres im Dienstverhältnis zurückgelegte Zeit ist für Rechte, die von der Dauer des Dienstverhältnisses oder von der Dauer einer bestimmten Dienstzeit abhängen, nur in den Fällen der §§ 24, 27a und 28b zu berücksichtigen.
 (4) Abweichend vom Abs. 1 Z 4 gilt für Vertragsbedienstete der Entlohnungsgruppen v5, v4, h5, h4, e, d, p 5 und p 4 ein Lebensalter von mindestens 15 Jahren oder die Erfüllung der Schulpflicht. Eine Nachsicht von diesem Erfordernis ist nicht zulässig.
 
 ## § 3a
@@ -276,7 +276,7 @@ Entlohnungsgruppe d = mittlerer Dienst,
 Entlohnungsgruppe e = Hilfsdienst.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40001976","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 11","id":"NOR40013527","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Monatsentgelt des Entlohnungsschemas I
 § 11. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I beträgt:
@@ -330,7 +330,7 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 § 4 Abs. 4 des Beamten-Dienstrechtsgesetzes 1979 gilt sinngemäß.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40001977","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 14","id":"NOR40013528","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Monatsentgelt des Entlohnungsschemas II
 § 14. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II beträgt:
@@ -722,39 +722,13 @@ Verfall des Erholungsurlaubes
 § 28. (1) Die Vereinbarung über den Verbrauch des Erholungsurlaubes schließt eine aus besonderen dienstlichen Rücksichten gebotene abändernde Anordnung nicht aus. Der Antritt oder die Fortsetzung des Erholungsurlaubes ist, sobald es der Dienst zuläßt, zu ermöglichen.
 (2) Konnte ein Vertragsbediensteter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Vertragsbedienstete aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschriften 1955 zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 29f Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Vertragsbediensteten nicht zumutbar ist.
 
-## § 28a
-<!-- {"label":"§ 28a","id":"NOR40001983","since":"2000-01-01"} -->
-
-Entschädigung für den Erholungsurlaub
-§ 28a. (1) Der Vertragsbedienstete hat Anspruch auf eine Entschädigung, wenn das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Erholungsurlaubes endet (Urlaubsentschädigung).
-(2) Die Urlaubsentschädigung gebührt in der Höhe jenes Teiles des Monatsentgeltes und der Kinderzulage, der dem Vertragsbediensteten während des Erholungsurlaubes zugekommen wäre, wenn er diesen in dem Kalenderjahr verbraucht hätte, in dem der Urlaubsanspruch entstanden ist.
-(3) Endet das Dienstverhältnis nach dem Entstehen des Urlaubsanspruches, jedoch vor Verbrauch des Erholungsurlaubes während einer Teilzeitbeschäftigung gemäß den §§ 15g oder 15h MSchG oder den §§ 8 oder 8a EKUG durch
-- 1. begründeten vorzeitigen Austritt des Vertragsbediensteten,
-- 2. Kündigung durch den Dienstgeber oder
-- 3. einvernehmliche Auflösung,
-so ist der Berechnung der Urlaubsentschädigung jenes Beschäftigungsausmaß zugrunde zu legen, das in dem Urlaubsjahr, in dem der zu entschädigende Urlaubsanspruch entstanden ist, für den Vertragsbediensteten überwiegend maßgebend war.
-(4) Ein Anspruch auf Urlaubsentschädigung besteht nicht, wenn
-- 1. der Vertragsbedienstete in ein öffentlich-rechtliches Dienstverhältnis zum Bund übernommen wird,
-- 2. der Vertragsbedienstete ohne wichtigen Grund vorzeitig austritt,
-- 3. der Vertragsbedienstete aus seinem Verschulden entlassen wird,
-- 4. das Dienstverhältnis in den ersten sechs Monaten seiner Dauer durch einverständliche Lösung oder Zeitablauf endet oder
-- 5. das Dienstverhältnis im ersten Jahr seiner Dauer durch Kündigung seitens des Vertragsbediensteten endet.
-(5) Ein Anspruch auf Urlaubsentschädigung aus einem im laufenden Kalenderjahr entstandenen Erholungsurlaub besteht nicht, wenn das Dienstverhältnis in den ersten sechs Monaten des Kalenderjahres durch einverständliche Lösung, Zeitablauf oder Kündigung seitens des Vertragsbediensteten endet.
-
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR12110532","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 28b","id":"NOR40010601","since":"2001-01-01","amended_by":"BGBl. I Nr. 102/2000"} -->
 
 Abfindung für den Erholungsurlaub
 § 28b. (1) Der Vertragsbedienstete hat Anspruch auf eine Abfindung, wenn das Dienstverhältnis vor Verbrauch des Erholungsurlaubes endet und kein Anspruch auf Urlaubsentschädigung besteht (Urlaubsabfindung).
 (2) Die Urlaubsabfindung beträgt für jede Woche des Dienstverhältnisses seit Beginn des Kalenderjahres, in dem ein Erholungsurlaub nicht verbraucht wurde, ein Zweiundfünfzigstel des Teiles des Monatsentgeltes und der Kinderzulage, der dem Vertragsbediensteten während des Erholungsurlaubes zugekommen wäre.
 (3) Wird der Vertragsbedienstete in ein öffentlich-rechtliches Dienstverhältnis zum Bund übernommen, so besteht kein Anspruch auf Urlaubsabfindung.
-
-## § 28c
-<!-- {"label":"§ 28c","id":"NOR12098095","since":"1977-01-01"} -->
-
-Verlust des Anspruches auf Erholungsurlaub
-und auf Urlaubsabfindung
-§ 28c. Der Vertragsbedienstete verliert den Anspruch auf Erholungsurlaub und auf Urlaubsabfindung, wenn er ohne wichtigen Grund vorzeitig austritt. Er verliert den Anspruch auf Erholungsurlaub, wenn er aus seinem Verschulden entlassen wird; der Anspruch auf Urlaubsabfindung bleibt ihm in diesem Fall gewahrt.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR12110533","since":"1995-05-01","amended_by":"BGBl. Nr. 297/1995"} -->
@@ -1000,14 +974,14 @@ betraut ist oder betraut war.
 Sie hat, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie nach Monaten bemessen ist, mit dem Ablauf eines Kalendermonates zu enden. Bei der Berechnung der Kündigungsfrist ist § 24 Abs. 10 sinngemäß anzuwenden.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR12108373","since":"1994-01-01","amended_by":"BGBl. Nr. 16/1994"} -->
+<!-- {"label":"§ 33a","id":"NOR40010514","since":"2001-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
-Sonderurlaub während der Kündigungsfrist
-§ 33a. (1) Während der Kündigungsfrist ist dem Vertragsbediensteten auf sein Ansuchen ein Sonderurlaub im Ausmaß von wöchentlich mindestens acht Dienststunden zu gewähren. Bei Kündigung durch den Vertragsbediensteten beträgt dieses Ausmaß mindestens vier Dienststunden.
-(2) Ansprüche nach Abs. 1 bestehen nicht
-- 1. bei Kündigung durch den Vertragsbediensteten wegen Inanspruchnahme einer Pension aus der gesetzlichen Pensionsversicherung oder
-- 2. bei Kündigung durch den Dienstgeber, wenn der Vertragsbedienstete einen Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung hat, sofern eine Bescheinigung über die vorläufige Krankenversicherung vom Pensionsversicherungsträger ausgestellt worden ist (§ 10 Abs. 7 ASVG).
-(3) Abs. 2 gilt nicht bei Kündigung wegen Inanspruchnahme einer Gleitpension gemäß § 253c ASVG.
+**Sonderurlaub während der Kündigungsfrist**
+§33a. (1) Bei Kündigung durch den Dienstgeber ist dem Vertragsbediensteten auf sein Ansuchen während der Kündigungsfrist ein Sonderurlaub im Ausmaß von wöchentlich mindestens einem Fünftel der regelmäßigen Wochendienstzeit zu gewähren.
+(2) Ansprüche nach Abs.1 bestehen nicht, wenn
+- 1. der Vertragsbedienstete einen Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung hat und
+- 2. eine Bescheinigung über die vorläufige Krankenversicherung vom Pensionsversicherungsträger ausgestellt wurde.
+(3) Abs.2 gilt nicht bei Kündigung wegen Inanspruchnahme einer Gleitpension gemäß §253c ASVG.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12117472","since":"1999-08-01","amended_by":"BGBl. I Nr. 127/1999"} -->
@@ -1174,7 +1148,7 @@ aufweisen.
 (5) § 4 Abs. 4 und 5 BDG 1979 ist auf die Nachsicht von Erfordernissen für Vertragslehrer des Entlohnungsschemas I L anzuwenden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40001992","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 41","id":"NOR40013529","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Monatsentgelt, Dienstzulagen, Erzieherzulage und Vergütungen für
 Schul- und Unterrichtspraktika im Entlohnungsschema I L
@@ -1337,7 +1311,7 @@ Entlohnungsgruppen des Entlohnungsschemas II L
 - 2. § 4 Abs. 4 und 5 BDG 1979 auf die Nachsicht von Erfordernissen für Vertragslehrer des Entlohnungsschemas II L.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40001995","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 44","id":"NOR40013531","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Jahresentlohnung des Entlohnungsschemas II L
 § 44. Die Jahresentlohnung der Vertragslehrer des Entlohnungsschemas II L beträgt:
@@ -1664,7 +1638,7 @@ beträgt; eine darüber hinausgehende Beauftragung bis zu insgesamt acht Semeste
 - 4. § 186 Abs. 2 mit der Erweiterung, daß auch Planstellen für Universitätsassistenten und für Bundeslehrer an Universitäten und an Universitäten der Künste in Betracht kommen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40002001","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 54","id":"NOR40013534","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Monatsentgelt
 § 54. Das Monatsentgelt des vollbeschäftigten Vertragsassistenten beträgt:
@@ -1762,7 +1736,7 @@ Dienstvertrag und Funktionsbezeichnung
 (2) Der Vertragsdozent führt die Funktionsbezeichnung „Außerordentlicher Universitätsprofessor''.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40010565","since":"2000-08-12","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 56","id":"NOR40013535","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Monatsentgelt
 § 56. Das Monatsentgelt des vollbeschäftigten Vertragsdozenten beträgt:
@@ -1827,7 +1801,7 @@ Krankenanstalt
 (2) § 54e Abs. 2 bis 4 ist anzuwenden.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40010569","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 57","id":"NOR40010571","since":"2001-01-01","amended_by":"BGBl. I Nr. 94/2000"} -->
 
 Vertragsprofessoren
 Aufnahme
@@ -1922,7 +1896,7 @@ der Verwendungsgruppe K 6 die Entlohnungsgruppe k 6.
 (2) § 4 Abs. 4 BDG 1979 ist anzuwenden.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40002004","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 61","id":"NOR40013536","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Monatsentgelt des Entlohnungsschemas K
 § 61. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas K beträgt:
@@ -2129,7 +2103,7 @@ Ist jedoch in diesen Fällen der Arbeitsplatz, mit dem der Vertragsbedienstete b
 (3) Steht ein Arbeitsplatz nach Abs. 1 nicht zur Verfügung, ist die Kündigung sofort zulässig. Steht ein Arbeitsplatz nach Abs. 1 zur Verfügung, ist der Vertragsbedienstete von diesem und den mit diesem Arbeitsplatz verbundenen Anforderungen in der künftigen Dienststelle mit dem Beifügen zu verständigen, daß bei Nichtannahme dieses Arbeitsplatzes innerhalb einer Frist von zwei Wochen ab Zustellung dieser Verständigung seine Kündigung in Aussicht genommen ist. Auf die nachweisliche Zustellung dieser Verständigung ist § 24 Abs. 9 anzuwenden. Nimmt der Vertragsbedienstete dieses Angebot nachweislich innerhalb einer Frist von zwei Wochen nach dessen nachweislicher Zustellung an, ist seine Kündigung unzulässig. Eine Ausschreibung des vom Vertragsbediensteten innerhalb dieser Frist angenommenen Arbeitsplatzes hat zu unterbleiben.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40002005","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 71","id":"NOR40013537","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Monatsentgelt der Entlohnungsschemata v und h
 § 71. (1) Das Monatsentgelt des vollbeschäftigten
@@ -2199,7 +2173,7 @@ ____________________________________________________________________
 (4) Abweichend von den Abs. 1 bis 3 ist das Monatsentgelt des vollbeschäftigten Vertragsbediensteten der Entlohnungsschemata v und h bis zur Vollendung des 18. Lebensjahres nach dem Monatsentgelt der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 2 und 1 zu bemessen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40002006","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 72","id":"NOR40013538","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Höhe des Monatsentgelts während der Ausbildungsphase
 § 72. (1) Während der Ausbildungsphase gebührt das Monatsentgelt des vollbeschäftigten Vertragsbediensteten der Entlohnungsgruppen v1, v2, v3 und v4 abweichend vom § 71 Abs. 1 in folgender Höhe:
@@ -2293,7 +2267,7 @@ v4/3, h2/3 989
 (6) Während der Ausbildungsphase am Beginn des Dienstverhältnisses nach § 66 besteht kein Anspruch auf Funktionszulage.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40002008","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 74","id":"NOR40013539","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Fixes Monatsentgelt
 § 74. (1) Dem Vertragsbediensteten der Bewertungsgruppen v1/5, v1/6 und v1/7 gebührt anstelle des Monatsentgelts nach den §§ 71 oder 72 und einer Funktionszulage ein fixes Monatsentgelt nach Abs. 2.
@@ -2380,7 +2354,7 @@ Exekutivdienstzulage und Vergütungen
 § 78. § 40a Abs. 1 und 3 bis 5, § 40b Abs. 1, 2, 4, 4a und 5 und § 40c Abs. 1 bis 4 und 6 des Gehaltsgesetzes 1956 sind auf entsprechend verwendete Vertragsbedienstete der Entlohnungsschemata v und h mit der Maßgabe anzuwenden, dass an die Stelle der im § 40b Abs. 5 und im § 40c Abs. 4 des Gehaltsgesetzes 1956 angeführten Arten von Teilbeschäftigungen eine Teilbeschäftigung oder Teilzeitbeschäftigung des Vertragsbediensteten tritt. § 40c Abs. 6 des Gehaltsgesetzes 1956 ist auf entsprechend verwendete Vertragsbedienstete des Entlohnungsschemas v mit der Maßgabe anzuwenden, dass an die Stelle der Zugehörigkeit zum Dienststand das Bestehen des Dienstverhältnisses des Vertragsbediensteten tritt.
 
 ## § 78a
-<!-- {"label":"§ 78a","id":"NOR40010595","since":"2000-04-01","amended_by":"BGBl. I Nr. 94/2000"} -->
+<!-- {"label":"§ 78a","id":"NOR40013540","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Pensionskassenvorsorge
 § 78a. (1) Der Bund hat allen
@@ -2398,7 +2372,7 @@ ab 1. Jänner 2000 eine Pensionskassenzusage im Sinne des § 2 Z 1 des Betriebsp
 § 79. Für Organe, die mit Aufgaben der Bundesverwaltung betraut sind und für die keine dienstrechtliche Regelung über die Amtsverschwiegenheit besteht, gilt § 46 Abs. 1 bis 4 BDG 1979.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR12116845","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 80","id":"NOR40013541","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Abschnitt VIII
 Übergangsbestimmungen
@@ -2611,7 +2585,7 @@ gilt nicht als Verlängerung des Dienstverhältnisses nach § 4 Abs. 4.
 (4) Bei erfolglosem Ablauf dieser Frist ist der Vertragsbedienstete wieder jener Verwendung zuzuweisen, die er vor der Betrauung innehatte. Ist er im Zusammenhang mit der Betrauung in eine höhere Entlohnungsgruppe überstellt worden, so ist er bei erfolglosem Ablauf der Frist in jene Entlohnungsgruppe zu überstellen, der er vor der seinerzeitigen Überstellung angehört hat. Die angeführten Maßnahmen bedürfen nicht der Zustimmung des Vertragsbediensteten. Der Vertragsbedienstete ist danach so zu behandeln, als wäre die seinerzeitige Betrauung (Überstellung) unterblieben.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40002009","since":"2000-01-01","amended_by":"BGBl. I Nr. 6/2000"} -->
+<!-- {"label":"§ 95","id":"NOR40013542","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 Abschnitt IX
 Schlußbestimmungen
