@@ -82,7 +82,7 @@ Die Partieführer sind durch den Bundesminister für Land- und Forstwirtschaft, 
 - 4. ein Lebensalter von mindestens 15 Jahren.
 (1a) Die Voraussetzung der fachlichen Eignung gemäß Abs.1 Z3 umfaßt auch die Beherrschung der deutschen Sprache in Wort und Schrift. Bei Verwendungen, für deren Ausübung die Beherrschung der deutschen Sprache in geringerem Umfang genügt, ist ihre Beherrschung in dem für diese Verwendung erforderlichen Ausmaß nachzuweisen.
 (2) Wenn geeignete Bewerber, die das betreffende Erfordernis erfüllen, nicht zur Verfügung stehen, kann der Dienstgeber vom Erfordernis der österreichischen Staatsbürgerschaft in begründeten Ausnahmefällen absehen.
-(3) Eine vor Vollendung des 18. Lebensjahres im Dienstverhältnis zurückgelegte Zeit ist für Rechte, die von der Dauer des Dienstverhältnisses oder von der Dauer einer bestimmten Dienstzeit abhängen, nur in den Fällen der §§24, 27a und 28b zu berücksichtigen.
+(3) Eine vor Vollendung des 18. Lebensjahres im Dienstverhältnis zurückgelegte Zeit ist für Rechte, die von der Dauer des Dienstverhältnisses oder von der Dauer einer bestimmten Dienstzeit abhängen, nur in den Fällen der §§19, 24, 26, 27a und 28b zu berücksichtigen.
 (4) (Anm.: aufgehoben durch BGBl.I Nr.119/2002)
 
 ## § 3a
@@ -237,38 +237,38 @@ Entlohnungsgruppe e = Hilfsdienst.
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40121120","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
-Monatsentgelt des Entlohnungsschemas I
-§ 11. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I beträgt:
-______________________________________________________
-in der in der Entlohnungsgruppe
-Entloh- ____________________________________________
-nungs- a b c d e
-stufe ____________________________________________
+**Monatsentgelt des Entlohnungsschemas I**
+§11. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I beträgt:
+__________________________________________________________
+in der Entlohnungsgruppe
+in der Ent- __________________________________________
+lohnungs- a b c d e
+stufe __________________________________________
 Euro
-______________________________________________________
-1 1650,5 1303,8 1154,8 1107,0 1059,3
-2 1691,1 1335,5 1182,2 1128,3 1071,3
-3 1732,0 1367,2 1209,6 1149,5 1083,2
-4 1773,1 1399,3 1236,7 1170,8 1095,1
-5 1814,1 1433,2 1264,0 1191,9 1107,0
-6 1855,1 1467,7 1291,3 1213,1 1119,2
-7 1924,4 1504,6 1318,7 1234,3 1131,1
-8 1994,0 1541,4 1346,0 1255,3 1143,1
-9 2063,2 1593,4 1373,2 1276,7 1154,9
-10 2132,1 1646,5 1400,8 1298,0 1167,2
-11 2201,2 1716,1 1429,9 1319,1 1179,0
-12 2269,9 1786,1 1459,7 1340,1 1191,1
-13 2339,2 1855,8 1490,7 1361,3 1202,9
-14 2408,4 1925,0 1522,2 1382,7 1214,8
-15 2477,4 1994,2 1554,0 1404,3 1226,8
-16 2567,6 2063,4 1586,0 1426,7 1238,9
-17 2657,7 2132,8 1618,3 1449,7 1250,9
-18 2747,9 2201,5 1650,5 1473,0 1262,9
-19 2838,2 2271,0 1682,7 1497,8 1274,8
-20 2928,6 2339,8 1714,8 1522,2 1286,8
-21 - - 1747,0 1547,1 1298,8
+__________________________________________________________
+1 1681,0 1327,9 1176,2 1127,5 1078,9
+2 1722,4 1360,2 1204,1 1149,2 1091,1
+3 1764,0 1392,5 1232,0 1170,8 1103,2
+4 1805,9 1425,2 1259,6 1192,5 1115,4
+5 1847,7 1459,7 1287,4 1214,0 1127,5
+6 1889,4 1494,9 1315,2 1235,5 1139,9
+7 1960,0 1532,4 1343,1 1257,1 1152,0
+8 2030,9 1569,9 1370,9 1278,5 1164,2
+9 2101,4 1622,9 1398,6 1300,3 1176,3
+10 2171,5 1677,0 1426,7 1322,0 1188,8
+11 2241,9 1747,8 1456,4 1343,5 1200,8
+12 2311,9 1819,1 1486,7 1364,9 1213,1
+13 2382,5 1890,1 1518,3 1386,5 1225,2
+14 2453,0 1960,6 1550,4 1408,3 1237,3
+15 2523,2 2031,1 1582,7 1430,3 1249,5
+16 2615,1 2101,6 1615,3 1453,1 1261,8
+17 2706,9 2172,3 1648,2 1476,5 1274,0
+18 2798,7 2242,2 1681,0 1500,3 1286,3
+19 2890,7 2313,0 1713,8 1525,5 1298,4
+20 2982,8 2383,1 1746,5 1550,4 1310,6
+21 - - 1779,3 1575,7 1322,8
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
-(3) Abweichend von den Bestimmungen des Abs. 1 und 2 ist das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas I bis zur Vollendung des 18. Lebensjahres nach dem Monatsentgelt der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 2 und 1 zu bemessen.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 82/2010)
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12104871","since":"1990-07-01","amended_by":"BGBl. Nr. 447/1990"} -->
@@ -290,38 +290,38 @@ der Verwendungsgruppe P 5 die Entlohnungsgruppe p 5.
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40121127","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
-Monatsentgelt des Entlohnungsschemas II
-§ 14. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II beträgt:
-______________________________________________________
-in der in der Entlohnungsgruppe
-Entloh- ____________________________________________
-nungs- p 1 p 2 p 3 p 4 p 5
-stufe ____________________________________________
+**Monatsentgelt des Entlohnungsschemas II**
+§14. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II beträgt:
+__________________________________________________________
+in der Entlohnungsgruppe
+in der Ent- __________________________________________
+lohnungs- p 1 p 2 p 3 p 4 p 5
+stufe __________________________________________
 Euro
-______________________________________________________
-1 1160,8 1136,8 1112,7 1088,6 1064,4
-2 1188,4 1160,5 1134,0 1105,3 1076,7
-3 1215,9 1184,2 1155,2 1122,0 1088,7
-4 1243,4 1207,7 1176,7 1138,7 1101,0
-5 1271,1 1231,3 1198,1 1155,2 1112,9
-6 1298,5 1254,9 1219,5 1171,9 1124,9
-7 1326,2 1278,6 1240,5 1188,7 1137,1
-8 1353,7 1301,9 1261,8 1205,4 1149,3
-9 1381,2 1325,6 1283,2 1222,0 1161,1
-10 1409,2 1349,5 1304,6 1238,9 1173,3
-11 1438,7 1373,0 1325,9 1255,5 1185,4
-12 1468,7 1396,7 1347,2 1272,3 1197,8
-13 1500,7 1421,5 1368,3 1288,9 1209,7
-14 1532,8 1447,4 1389,8 1305,5 1221,7
-15 1564,7 1473,0 1411,7 1322,5 1234,0
-16 1597,2 1500,5 1434,4 1339,2 1245,7
-17 1629,5 1528,0 1457,7 1355,8 1258,1
-18 1662,0 1555,3 1481,7 1372,6 1270,0
-19 1694,5 1583,0 1506,7 1389,3 1282,2
-20 1727,0 1610,7 1531,3 1406,2 1294,2
-21 1759,3 1638,7 1556,2 1424,2 1306,5
+__________________________________________________________
+1 1182,3 1157,8 1133,3 1108,7 1084,1
+2 1210,4 1182,0 1155,0 1125,7 1096,6
+3 1238,4 1206,1 1176,6 1142,8 1108,8
+4 1266,4 1230,0 1198,5 1159,8 1121,4
+5 1294,6 1254,1 1220,3 1176,6 1133,5
+6 1322,5 1278,1 1242,1 1193,6 1145,7
+7 1350,7 1302,3 1263,4 1210,7 1158,1
+8 1378,7 1326,0 1285,1 1227,7 1170,6
+9 1406,8 1350,1 1306,9 1244,6 1182,6
+10 1435,3 1374,5 1328,7 1261,8 1195,0
+11 1465,3 1398,4 1350,4 1278,7 1207,3
+12 1495,9 1422,5 1372,1 1295,8 1220,0
+13 1528,5 1447,8 1393,6 1312,7 1232,1
+14 1561,2 1474,2 1415,5 1329,7 1244,3
+15 1593,6 1500,3 1437,8 1347,0 1256,8
+16 1626,7 1528,3 1460,9 1364,0 1268,7
+17 1659,6 1556,3 1484,7 1380,9 1281,4
+18 1692,7 1584,1 1509,1 1398,0 1293,5
+19 1725,8 1612,3 1534,6 1415,0 1305,9
+20 1758,9 1640,5 1559,6 1432,2 1318,1
+21 1791,8 1669,0 1585,0 1450,5 1330,7
 (2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
-(3) Abweichend von den Bestimmungen der Abs. 1 und 2 ist das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas II bis zur Vollendung des 18. Lebensjahres nach dem Monatsentgelt der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 2 und 1 zu bemessen.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 82/2010)
 (4) Ergibt sich die Notwendigkeit, einen Vertragsbediensteten des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Vertragsbediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihm für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das er in der höheren Entlohnungsgruppe Anspruch hätte, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 15
@@ -412,8 +412,8 @@ keine Klage ein, so gilt die Unterbrechung als nicht eingetreten.
 <!-- {"label":"§ 19","id":"NOR40121128","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 **Vorrückung in höhere Entlohnungsstufen**
-§ 19. (1) Der Vertragsbedienstete rückt nach jeweils zwei Jahren in die nächsthöhere für ihn vorgesehene Entlohnungsstufe vor. Für die Vorrückung ist, soweit im folgenden nichts anderes bestimmt ist, der Vorrückungsstichtag maßgebend.
-(2) Die Vorrückung findet an dem auf die Vollendung des zweijährigen Zeitraumes folgenden 1. Jänner oder 1. Juli statt (Vorrückungstermin). Die zweijährige Frist gilt auch dann als am Vorrückungstermin vollstreckt, wenn sie vor dem Ablauf des dem Vorrückungstermin folgenden 31. März bzw. 30. September endet.
+§ 19. (1) Für die Vorrückung ist der Vorrückungsstichtag maßgebend. Soweit im Folgenden nichts anderes bestimmt ist, beträgt der für die Vorrückung in die zweite in jeder Entlohnungsgruppe in Betracht kommende Entlohnungsstufe erforderliche Zeitraum fünf Jahre, ansonsten zwei Jahre.
+(2) Die Vorrückung findet an dem auf die Vollendung des zwei- oder fünfjährigen Zeitraumes folgenden 1. Jänner oder 1. Juli statt (Vorrückungstermin). Die zwei- oder fünfjährige Frist gilt auch dann als am Vorrückungstermin vollstreckt, wenn sie vor dem Ablauf des dem Vorrückungstermin folgenden 31. März bzw. 30. September endet.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40047665","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -519,11 +519,16 @@ worden ist.
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40121134","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
-§ 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, daß - unter Ausschluß der vor der Vollendung des 18. Lebensjahres liegenden Zeiten und unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 - dem Tag der Anstellung vorangesetzt werden:
+§ 26. (1) Der Vorrückungsstichtag ist dadurch zu ermitteln, dass Zeiten nach dem 30. Juni des Jahres, in dem nach der Aufnahme in die erste Schulstufe neun Schuljahre absolviert worden sind oder worden wären, unter Beachtung der einschränkenden Bestimmungen der Abs. 4 bis 8 dem Tag der Anstellung vorangesetzt werden:
 - 1. die im Abs. 2 angeführten Zeiten zur Gänze,
-- 2. sonstige Zeiten,
-  - a) die die Erfordernisse der Abs. 3 oder 3a erfüllen, zur Gänze,
-  - b) die die Erfordernisse der Abs. 3 oder 3a nicht erfüllen, soweit sie insgesamt drei Jahre nicht übersteigen, zur Hälfte.
+- 2. sonstige Zeiten, die
+  - a) die Erfordernisse der Abs. 3 oder 3a erfüllen, zur Gänze,
+  - b) die die Erfordernisse der Abs. 3 oder 3a nicht erfüllen,
+    - aa) bis zu 3 Jahren zur Gänze und
+    - bb) bis zu weiteren 3 Jahren zur Hälfte.
+(1a) Das Ausmaß der gemäß Abs. 1 Z 2 lit. b sublit. aa und Abs. 2 Z 6 voran gesetzten Zeiten und der gemäß Abs. 2 Z 4 lit. d voran gesetzten Lehrzeiten darf insgesamt drei Jahre nicht übersteigen. Wurde jedoch
+- 1. eine Ausbildung gemäß Abs. 2 Z 6 abgeschlossen, die auf Grund der jeweiligen schulrechtlichen Vorschriften mehr als zwölf Schulstufen erforderte, so verlängert sich dieser Zeitraum um ein Jahr für jede über zwölf hinaus gehende Schulstufe;
+- 2. eine Lehre gemäß Abs. 2 Z 4 lit. d abgeschlossen, die auf Grund der jeweiligen Vorschriften eine Lehrzeit von mehr als 36 Monaten erforderte, so verlängert sich dieser Zeitraum um einen Monat für jeden über 36 Monate hinaus gehenden Monat der Lehrzeit.
 (2) Gemäß Abs. 1 Z 1 sind voranzusetzen:
 - 1. die Zeit, die
   - a) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft oder zu einem inländischen Gemeindeverband oder
@@ -538,7 +543,7 @@ zurückgelegt worden ist;
   - a) des Unterrichtspraktikums im Sinne des Unterrichtspraktikumsgesetzes, BGBl. Nr. 145/1988, oder der Einführung in das praktische Lehramt,
   - b) der Gerichtspraxis (Rechtspraktikantenzeit),
   - c) der nach dem Ärztegesetz 1998 zur ärztlichen Berufsausübung vorgeschriebenen praktischen Tätigkeit an einer zugelassenen Ausbildungsstätte,
-  - d) der Eignungsausbildung nach den §§ 2b bis 2d oder in einem Ausbildungsverhältnis zu einer inländischen Gebietskörperschaft als Lehrling,
+  - d) der Eignungsausbildung nach den §§ 2b bis 2d in der bis zum Ablauf des 31. Dezember 2003 geltenden Fassung, des Verwaltungspraktikums gemäß Abschnitt Ia oder in einem Ausbildungsverhältnis zu einer inländischen Gebietskörperschaft als Lehrling,
   - e) einer Tätigkeit oder Ausbildung bei einer inländischen Gebietskörperschaft, soweit auf sie die arbeitsmarktpolitischen Förderungsmaßnahmen des Arbeitsmarktförderungsgesetzes, BGBl. Nr. 31/1969, anzuwenden waren,
   - f) einer Tätigkeit als Wissenschaftlicher (Künstlerischer) Mitarbeiter (in Ausbildung) gemäß § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974,
   - g) in einem Dienstverhältnis, das im Rahmen der Rechtsfähigkeit einer inländischen öffentlichen Universität oder inländischen öffentlichen Universität der Künste, der Akademie der Wissenschaften, der Österreichischen Nationalbibliothek oder einer sonstigen wissenschaftlichen Einrichtung gemäß Forschungsorganisationsgesetz, BGBl. Nr. 341/1981, oder eines Bundesmuseums oder des Österreichischen Patentamtes eingegangen worden ist;
@@ -554,22 +559,26 @@ bis zu dem Zeitpunkt, an dem der Vertragsbedienstete den Abschluß dieser Ausbil
   - a) eines abgeschlossenen Studiums an einer Akademie oder an einer den Akademien verwandten Lehranstalt, das für den Vertragsbediensteten Aufnahmeerfordernis gewesen ist, sowie die zurückgelegte Berufspraxis, wenn sie nach den jeweils geltenden Prüfungsvorschriften für die Erlangung der Lehrbefähigung für eine Verwendung in der Entlohnungsgruppe l 2a 2 vorgeschrieben war, in beiden Fällen bis zum Höchstausmaß von insgesamt zwei Jahren, sofern jedoch das Studium lehrplanmäßig länger dauert, bis zum Höchstausmaß des lehrplanmäßig vorgesehenen Studiums,
   - b) eines abgeschlossenen Studiums an einer Universität oder Hochschule bis zum Ausmaß der in lit. a vorgesehenen Zeit, wenn der Vertragsbedienstete der Entlohnungsgruppe l 2a 2 oder l 2a 1 angehört und das Hochschulstudium gemäß Anlage 1 zum BDG 1979 für entsprechend eingestufte Beamte als alternatives Ernennungserfordernis zum Studium an einer Akademie vorgesehen ist;
 - 8. die Zeit eines abgeschlossenen Studiums an einer Universität (wissenschaftlichen Hochschule), Universität der Künste, Kunsthochschule oder einer staatlichen Kunstakademie, das für den Vertragsbediensteten in der Entlohnungsgruppe v1 oder in einer der im § 15 Abs. 2 Z 3 angeführten Entlohnungsgruppen Aufnahmeerfordernis gewesen ist.
-(2a) Die Anrechnung eines Studiums gemäß Abs. 2 Z 8 umfaßt
-- 1. bei Studien, auf die ausschließlich das Universitäts-Studiengesetz (UniStG), BGBl. I Nr. 48/1997, und die auf Grund des UniStG zu beschließenden Studienpläne anzuwenden sind, höchstens die in der Anlage 1 UniStG für die betreffende Studienrichtung vorgesehene Studiendauer,
-- 2. bei Studien, auf die das Allgemeine Hochschul-Studiengesetz, BGBl. Nr. 177/1966, und die nach ihm erlassenen besonderen Studiengesetze anzuwenden sind, und bei Studien, auf die die nach dem Allgemeinen Hochschul-Studiengesetz erlassenen besonderen Studiengesetze auf Grund des § 77 Abs. 2 UniStG anzuwenden sind, höchstens die in den besonderen Studiengesetzen und Studienordnungen für die betreffende Studienrichtung oder den betreffenden Studienzweig vorgesehene Studiendauer,
-- 3. bei Studien, auf die weder Z 1 noch Z 2 zutrifft, höchstens das in der Anlage festgesetzte Ausmaß.
-(2b) Hat der Vertragsbedienstete nach einem Diplomstudium, auf das das UniStG oder das Allgemeine Hochschul-Studiengesetz anzuwenden war, das zugehörige Doktoratsstudium erfolgreich abgeschlossen und
-  - 1. a) war auf dieses Doktoratsstudium weder das UniStG noch das Allgemeine Hochschul-Studiengesetz anzuwenden oder
+(2a) Die Anrechnung eines Studiums gemäß Abs. 2 Z 8 umfasst
+- 1. bei Bakkalaureats- und Magisterstudien, auf die ausschließlich das Universitätsgesetz 2002, BGBl. I Nr. 120/2002, anzuwenden ist, höchstens die Studiendauer, die sich bei Teilung der in den für die betreffenden Bakkalaureats- und Magisterstudien erlassenen Curricula insgesamt vorgesehenen ECTS-Anrechnungspunkte durch 60 ergibt. Sollten Curricula einer inländischen Universität für die Bakkalaureats- und Magisterstudien der entsprechenden Studienrichtung insgesamt eine geringere Anzahl an ECTS-Anrechnungspunkten vorsehen, so sind diese durch 60 zu teilen;
+- 2. bei Diplomstudien gemäß § 54 Abs. 2 des Universitätsgesetzes 2002, die in der Anlage 1 des Universitäts-Studiengesetzes (UniStG), BGBl. I Nr. 48/1997, für die betreffende Studienrichtung vorgesehene Studiendauer;
+- 3. bei Studien, auf die ausschließlich das Universitäts-Studiengesetz (UniStG) und die auf Grund des UniStG zu beschließenden Studienpläne anzuwenden sind, höchstens die in der Anlage 1 UniStG für die betreffende Studienrichtung vorgesehene Studiendauer;
+- 4. bei Studien, auf die das Allgemeine Hochschul-Studiengesetz, BGBl. Nr. 177/1966, und die nach ihm erlassenen besonderen Studiengesetze anzuwenden sind, und bei Studien, auf die die nach dem Allgemeinen Hochschul-Studiengesetz erlassenen besonderen Studiengesetze auf Grund des § 77 Abs. 2 UniStG anzuwenden sind, höchstens die in den besonderen Studiengesetzen und Studienordnungen für die betreffende Studienrichtung oder den betreffenden Studienzweig vorgesehene Studiendauer;
+- 5. bei Doktoratsstudien, für die die Zulassung aufgrund eines fachlich in Frage kommenden Fachhochschul-Diplomstudienganges oder Fachhochschul-Magisterstudienganges oder eines anderen gleichwertigen Studiums an einer anerkannten inländischen oder ausländischen postsekundären Bildungseinrichtung erfolgte, höchstens die Studiendauer, die sich aufgrund der Z 1 bis Z 4 ergeben würde;
+- 6. bei Studien, auf die keine der Z 1 bis Z 5 zutrifft, höchstens das in der Anlage 1 festgesetzte Ausmaß.
+(2b) Hat der Vertragsbedienstete nach einem Diplomstudium, auf das das Universitätsgesetz 2002, das UniStG, oder das Allgemeine Hochschul-Studiengesetz anzuwenden war, das zugehörige Doktoratsstudium erfolgreich abgeschlossen und
+  - 1. a) war auf dieses Doktoratsstudium weder das Universitätsgesetz 2002, das UniStG, noch das Allgemeine Hochschul-Studiengesetz anzuwenden oder
   - b) wird die Dauer des Doktoratsstudiums in den Studienvorschriften nicht genau festgelegt,
 ist gemäß Abs. 2 Z 8 die tatsächliche Dauer des Doktoratsstudiums bis zum Höchstausmaß von einem Jahr,
 - 2. wird die Dauer des Doktoratsstudiums in den Studienvorschriften genau festgelegt, ist gemäß Abs. 2 Z 8 die tatsächliche Dauer des Doktoratsstudiums bis zu der in den Studienvorschriften festgelegten Dauer
 für die Ermittlung des Vorrückungsstichtages zu berücksichtigen.
-(2c) Hat der Vertragsbedienstete nach einem Diplomstudium, auf das weder das UniStG noch das Allgemeine Hochschul-Studiengesetz anzuwenden war, das zugehörige Doktoratsstudium erfolgreich abgeschlossen, zählen beide Studien gemeinsam auf das in der Anlage zu Abs. 2a Z 3 vorgesehene Höchstausmaß.
-(2d) Das Doktoratsstudium ist gemäß Abs. 2 Z 8 in der nach den Abs. 2b oder 2c maßgebenden Dauer auch dann zu berücksichtigen, wenn die Ernennungserfordernisse für gleichartig eingestufte Beamte lediglich den Abschluß des entsprechenden Diplomstudiums vorschreiben.
+(2c) Hat der Vertragsbedienstete nach einem Diplomstudium, auf das weder das Universitätsgesetz 2002, das UniStG, noch das Allgemeine Hochschul-Studiengesetz anzuwenden war, das zugehörige Doktoratsstudium erfolgreich abgeschlossen, zählen beide Studien gemeinsam auf das in der Anlage zu Abs. 2a Z 3 vorgesehene Höchstausmaß.
+(2d) Das Doktoratsstudium ist gemäß Abs. 2 Z 8 in der nach den Abs. 2b oder 2c maßgebenden Dauer auch dann zu berücksichtigen, wenn die Ernennungserfordernisse für gleichartig eingestufte Beamte lediglich den Abschluß des entsprechenden Diplom- oder Magisterstudiums vorschreiben.
 (2e) Bei der Berücksichtigung von Studienzeiten nach Abs. 2 Z 8 gilt als Laufzeit des Sommersemesters die Zeit vom 1. Jänner bis zum 30. Juni, als Laufzeit des Wintersemesters die Zeit vom 1. Juli bis zum 31. Dezember. Hat das Studium mit einem Trimester begonnen, so ist als Beginn des Studiums, wenn das erste Trimester ein Sommer- oder Herbsttrimester war, der 1. Juli, wenn das erste Trimester ein Wintertrimester war, der 1. Jänner des betreffenden Jahres anzusehen.
 (2f) Soweit Abs. 2 die Berücksichtigung von Dienstzeiten oder Zeiten im Lehrberuf von der Zurücklegung bei einer inländischen Gebietskörperschaft, einer inländischen Schule oder sonst genannten inländischen Einrichtung abhängig macht, sind diese Zeiten auch dann zur Gänze für den Vorrückungsstichtag zu berücksichtigen, wenn sie
 - 1. nach dem 7. November 1968 bei einer vergleichbaren Einrichtung eines Staates zurückgelegt worden sind, der oder dessen Rechtsnachfolger nunmehr Mitgliedstaat des Europäischen Wirtschaftsraumes ist, oder
-- 2. nach dem 31. Dezember 1979 bei einer vergleichbaren Einrichtung des Staates zurückgelegt worden sind, mit dem das Assoziierungsabkommen vom 29. 12. 1964, 1229/1964, geschlossen worden ist.
+- 2. nach dem 31. Dezember 1979 bei einer vergleichbaren Einrichtung des Staates zurückgelegt worden sind, mit dem das Assoziierungsabkommen vom 29. 12. 1964, 1229/1964, geschlossen worden ist, oder
+- 3. nach dem 1. Juni 2002 bei einer vergleichbaren Einrichtung der Schweiz (Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, BGBl. III Nr. 133/2002) zurückgelegt worden sind.
 (3) Zeiten gemäß Abs. 1 Z 2, in denen der Vertragsbedienstete eine Tätigkeit ausgeübt oder ein Studium betrieben hat, können im öffentlichen Interesse insoweit zur Gänze berücksichtigt werden, als die Tätigkeit oder das Studium für die erfolgreiche Verwendung des Vertragsbediensteten von besonderer Bedeutung ist. Solche Zeiten können jedoch höchstens in folgendem Ausmaß zur Gänze berücksichtigt werden:
 - 1. in den Entlohnungsgruppen v1, v2 oder in gleichwertigen Entlohnungsgruppen fünf Jahre,
 - 2. in den Entlohnungsgruppen v3, h1 oder in gleichwertigen Entlohnungsgruppen drei Jahre und
@@ -1859,34 +1868,34 @@ Arbeitsplatz besteht und
 ## § 49v
 <!-- {"label":"§ 49v","id":"NOR40121143","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
-Entgelt
-§ 49v. (1) Das Monatsentgelt in der Entlohnungsgruppe u1 beträgt:
-__________________________________
-in der
-Entlohnungsstufe Euro
-__________________________________
-1 1940,0
-2 2203,0
-3 2277,9
-4 2472,3
-5 2666,7
-6 2861,2
-7 3033,2
-8 3205,2
-9 3317,4
-10 3429,7
-11 3504,4
-(2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1. Die Entlohnungsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Entlohnungsstufen maßgebenden Dienstzeit. § 19 ist mit der Maßgabe anzuwenden, dass anstelle des zweijährigen Zeitraums ein vierjähriger Zeitraum erforderlich ist.
-(3) Mit dem Entgelt sind auch alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind ärztliche, zahnärztliche und tierärztliche Journal- und Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. Ausgenommen sind weiters Tätigkeiten im Rahmen der Teilrechtsfähigkeit der Universität (Universität der Künste), soweit hiefür eine gesonderte Abgeltung (§ 49c Abs. 4) erfolgt. Für außergewöhnliche Leistungen können jederzeit widerrufbare Leistungsprämien zuerkannt werden.
-(4) Auf Staff Scientists, die als Oberärzte im Klinischen Bereich einer Medizinischen Fakultät verwendet werden, ist § 40c des Gehaltsgesetzes 1956 in Verbindung mit § 78 dieses Bundesgesetzes anzuwenden.
-(5) Wird ein Staff Scientist vom Studiendekan mit der selbständigen Abhaltung von Lehrveranstaltungen beauftragt, gebührt ihm für die Abhaltung dieser Lehrveranstaltungen eine Abgeltung im Ausmaß von 9 500 S (ab 1. Jänner 2002 von 690,4 Euro) je Semesterstunde.
-(6) Auf eine Semesterstunde gemäß Abs. 5 sind
+**Entgelt**
+§49v. (1) Das Monatsentgelt in der Entlohnungsgruppe u1 beträgt:
+_________________________________
+in der Euro
+Entlohnungsstufe
+_________________________________
+1 1975,9
+2 2243,8
+3 2320,0
+4 2518,0
+5 2716,0
+6 2914,1
+7 3089,3
+8 3264,5
+9 3378,8
+10 3493,1
+11 3569,2
+(2) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1. Die Entlohnungsstufe und der Vorrückungstermin bestimmen sich nach der für die Vorrückung in höhere Entlohnungsstufen maßgebenden Dienstzeit. §19 ist mit der Maßgabe anzuwenden, dass Vertragsbedienstete nach einer Dienstzeit von sieben Jahren in die Entlohnungsstufe2 und sodann nach jeweils vier Jahren in die Entlohnungsstufen3 bis 11 vorrücken.
+(3) Mit dem Entgelt sind auch alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind ärztliche, zahnärztliche und tierärztliche Journal- und Bereitschaftsdienste sowie Dienstleistungen in deren Rahmen. Ausgenommen sind weiters Tätigkeiten gemäß §27 des Universitätsgesetzes2002, soweit hiefür eine gesonderte Abgeltung (§49c Abs.4) erfolgt. Für außergewöhnliche Leistungen können jederzeit widerrufbare Leistungsprämien zuerkannt werden.
+(4) Auf Staff Scientists, die als Oberärzte im Klinischen Bereich einer Medizinischen Universität verwendet werden, ist §40c des Gehaltsgesetzes1956 in Verbindung mit §78 dieses Bundesgesetzes anzuwenden.
+(5) Wird ein Staff Scientist vom Rektorat mit der selbständigen Abhaltung von Lehrveranstaltungen beauftragt, gebührt ihm für die Abhaltung dieser Lehrveranstaltungen eine Abgeltung im Ausmaß von 690,4€ je Semesterstunde. Dieser Betrag erhöht sich mit 1.Oktober 2004 und jeweils mit 1.Oktober der folgenden Jahre um den Prozentsatz, um den das Gehalt der Gehaltsstufe 2 der Dienstklasse V eines Beamten der Allgemeinen Verwaltung, einschließlich einer allfälligen Teuerungszulage, in dem dem jeweiligen 1.Oktober vorangegangenen Jahr angestiegen ist.
+(6) Auf eine Semesterstunde gemäß Abs.5 sind
 - 1. Lehrveranstaltungen aus einem wissenschaftlichen Fach mit 100%,
 - 2. Lehrveranstaltungen aus einem künstlerischen, Zentralen Künstlerischen oder praktischen Fach mit 75%,
-- 3. Lehrveranstaltungen in einem Zentralen Künstlerischen Fach oder im gleichzuhaltenden künstlerischen Fach der Lehramtsstudien, jeweils im Rahmen des künstlerischen Gesamtkonzepts eines Universitätslehrers mit der Lehrbefugnis für das gesamte Fach ("Künstlerische Assistenz") mit 65%,
+- 3. Lehrveranstaltungen in einem Zentralen Künstlerischen Fach oder im gleichzuhaltenden künstlerischen Fach der Lehramtsstudien, jeweils im Rahmen des künstlerischen Gesamtkonzepts eines Universitätslehrers mit der Lehrbefugnis für das gesamte Fach (“Künstlerische Assistenz”) mit 65%,
 - 4. Lehrveranstaltungen, bei denen der Lehrveranstaltungsleiter eine überwiegend anleitende oder kontrollierende Tätigkeit ausübt, mit 50%
 der Semesterstunde anzurechnen.
-(7) Im Falle der Überstellung in die Entlohnungsgruppe u1 richten sich die Entlohnungsstufe und der nächste Vorrückungstermin nach dem Vorrückungsstichtag und der Zeit, die für die Vorrückung gemäß Abs. 2 dritter Satz maßgebend gewesen wäre. Zeiten, in denen die Vorrückung in der früheren Entlohnungsgruppe gehemmt gewesen ist, sind nicht zu berücksichtigen. Im Falle der Überstellung aus einer in § 15 Abs. 2 Z 3 angeführten Entlohnungsgruppe ist von einer um vier Jahre verbesserten besoldungsrechtlichen Stellung auszugehen.
+(7) Im Falle der Überstellung in die Entlohnungsgruppe u1 richten sich die Entlohnungsstufe und der nächste Vorrückungstermin nach dem Vorrückungsstichtag und der Zeit, die für die Vorrückung gemäß Abs.2 dritter Satz maßgebend gewesen wäre. Zeiten, in denen die Vorrückung in der früheren Entlohnungsgruppe gehemmt gewesen ist, sind nicht zu berücksichtigen. Im Falle der Überstellung aus einer in §15 Abs.2 Z3 angeführten Entlohnungsgruppe ist von einer um vier Jahre verbesserten besoldungsrechtlichen Stellung auszugehen.
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR40047724","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -2230,39 +2239,39 @@ der Verwendungsgruppe K 6 die Entlohnungsgruppe k 6.
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40121150","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
-Monatsentgelt des Entlohnungsschemas K
-§ 61. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas K beträgt:
-____________________________________________________________
-in der in der Entlohnungsgruppe
-Entloh- __________________________________________________
-nungs- k 6 k 5 k 4 k 3 k 2 k 1
-__________________________________________________
+**Monatsentgelt des Entlohnungsschemas K**
+§61. (1) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas K beträgt:
+_____________________________________________________________
+in der Ent- in der Verwendungsgruppe
+lohnungs- ________________________________________________
+stufe k 6 k 5 k 4 k 3 k 2 k 1
+_____________________________________________________________
 Euro
-____________________________________________________________
-1 1323,4 1435,1 1474,3 1711,6 1561,8 1736,1
-2 1346,1 1470,6 1512,0 1756,6 1605,3 1784,9
-3 1368,9 1507,1 1549,8 1801,5 1649,0 1833,8
-4 1391,7 1543,6 1587,6 1846,4 1692,7 1882,6
-5 1415,2 1580,3 1625,8 1891,2 1736,4 1931,3
-6 1438,8 1617,3 1664,0 1935,9 1826,3 2031,3
-7 1462,6 1654,4 1702,4 1980,3 1916,4 2131,1
-8 1493,2 1702,2 1751,3 2037,5 2005,5 2231,1
-9 1524,1 1749,6 1800,5 2094,8 2094,8 2330,8
-10 1555,2 1797,4 1849,5 2151,8 2183,8 2430,7
-11 1586,3 1845,0 1898,7 2209,0 2273,0 2530,6
-12 1617,5 1892,5 1947,5 2266,0 2362,3 2630,4
-13 1649,0 1939,8 1995,9 2323,2 2451,4 2730,2
-14 1680,3 1998,8 2056,8 2394,6 2540,5 2819,8
-15 1711,6 2058,0 2117,5 2466,1 2629,7 2904,8
-16 1743,1 2116,9 2178,4 2537,5 2718,8 2989,6
-17 1774,7 2175,8 2239,2 2609,0 2801,0 3074,4
-18 1806,0 2234,8 2300,0 2680,4 2876,7 3159,5
-19 1837,2 2293,8 2360,7 2751,7 2952,5 3252,8
-20 1868,7 2352,7 2421,4 2813,9 3028,3 3350,2
-21 1900,1 2411,4 2482,2 2876,0 3104,2 3447,7
-22 1947,0 2499,9 2573,5 2969,3 3218,0 3593,9
+_____________________________________________________________
+1 1347,9 1461,6 1501,6 1743,3 1590,7 1768,2
+2 1371,0 1497,8 1540,0 1789,1 1635,0 1817,9
+3 1394,2 1535,0 1578,5 1834,8 1679,5 1867,7
+4 1417,4 1572,2 1617,0 1880,6 1724,0 1917,4
+5 1441,4 1609,5 1655,9 1926,2 1768,5 1967,0
+6 1465,4 1647,2 1694,8 1971,7 1860,1 2068,9
+7 1489,7 1685,0 1733,9 2016,9 1951,9 2170,5
+8 1520,8 1733,7 1783,7 2075,2 2042,6 2272,4
+9 1552,3 1782,0 1833,8 2133,6 2133,6 2373,9
+10 1584,0 1830,7 1883,7 2191,6 2224,2 2475,7
+11 1615,6 1879,1 1933,8 2249,9 2315,1 2577,4
+12 1647,4 1927,5 1983,5 2307,9 2406,0 2679,1
+13 1679,5 1975,7 2032,8 2366,2 2496,8 2780,7
+14 1711,4 2035,8 2094,9 2438,9 2587,5 2872,0
+15 1743,3 2096,1 2156,7 2511,7 2678,3 2958,5
+16 1775,3 2156,1 2218,7 2584,4 2769,1 3044,9
+17 1807,5 2216,1 2280,6 2657,3 2852,8 3131,3
+18 1839,4 2276,1 2342,6 2730,0 2929,9 3218,0
+19 1871,2 2336,2 2404,4 2802,6 3007,1 3313,0
+20 1903,3 2396,2 2466,2 2866,0 3084,3 3412,2
+21 1935,3 2456,0 2528,1 2929,2 3161,6 3511,5
+22 1983,0 2546,1 2621,1 3024,2 3277,5 3660,4
 (2) Das Monatsengelt beginnt mit der Entlohnungsstufe 1.
-(3) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten des Entlohnungsschemas K beträgt bis zur Vollendung des 18. Lebensjahres 95% des Monatsentgelts der Entlohnungsstufe 1 der betreffenden Entlohnungsgruppe.
+(3) (Anm.: aufgehoben durch BGBl. I Nr. 82/2010)
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR12109160","since":"1995-01-01","amended_by":"BGBl. Nr. 550/1994"} -->
@@ -2422,71 +2431,71 @@ Ist jedoch in diesen Fällen der Arbeitsplatz, mit dem der Vertragsbedienstete b
 <!-- {"label":"§ 71","id":"NOR40121157","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
 Monatsentgelt der Entlohnungsschemata v und h
-§ 71. (1) Das Monatsentgelt des vollbeschäftigten
+§71. (1) Das Monatsentgelt des vollbeschäftigten
 Vertragsbediensteten des Entlohnungsschemas v wird durch die
 Entlohnungsgruppe und in ihr durch die Entlohnungsstufe bestimmt und
 beträgt
-______________________________________________________
-in der in der Entlohnungsgruppe
-Entloh- ____________________________________________
-nungs- v1 v2 v3 v4 v5
-stufe ____________________________________________
+__________________________________________________________
+in der Entlohnungsgruppe
+in der Ent- __________________________________________
+lohnungs- v1 v2 v3 v4 v5
+stufe __________________________________________
 Euro
-______________________________________________________
-1 1940,0 1498,2 1340,9 1245,9 1185,5
-2 1940,0 1532,3 1355,9 1268,1 1199,1
-3 1940,0 1570,3 1393,8 1289,6 1212,5
-4 2046,5 1648,9 1420,5 1311,1 1226,0
-5 2157,3 1727,6 1447,0 1332,7 1239,6
-6 2305,1 1806,1 1473,5 1354,3 1253,1
-7 2421,7 1883,0 1500,7 1375,8 1266,5
-8 2546,3 1964,9 1527,7 1397,4 1280,0
-9 2676,2 2006,8 1554,9 1418,9 1291,0
-10 2756,5 2048,5 1582,1 1440,6 1302,1
-11 2830,3 2090,4 1609,6 1462,2 1313,0
-12 2872,3 2132,1 1637,0 1483,9 1324,0
-13 2914,4 2173,8 1664,6 1506,0 1335,0
-14 2956,3 2215,8 1692,2 1527,9 1346,0
-15 2998,4 2257,4 1719,6 1550,0 1357,0
-16 3040,4 2299,3 1747,1 1572,0 1368,0
-17 3082,4 2341,1 1774,7 1594,5 1379,1
-18 3124,4 2382,9 1802,1 1616,7 1390,1
-19 3166,5 2424,7 1829,7 1641,0 1401,0
-20 3208,5 2466,5 1857,2 1664,6 1412,0
-21 3250,5 2468,5 1884,7 1711,7 1423,1
+__________________________________________________________
+1 1975,9 1525,9 1365,7 1268,9 1207,4
+2 1975,9 1560,6 1381,0 1291,6 1221,3
+3 1975,9 1599,4 1419,6 1313,5 1234,9
+4 2084,4 1679,4 1446,8 1335,4 1248,7
+5 2197,2 1759,6 1473,8 1357,4 1262,5
+6 2347,7 1839,5 1500,8 1379,4 1276,3
+7 2466,5 1917,8 1528,5 1401,3 1289,9
+8 2593,4 2001,3 1556,0 1423,3 1303,7
+9 2725,7 2043,9 1583,7 1445,1 1314,9
+10 2807,5 2086,4 1611,4 1467,3 1326,2
+11 2882,7 2129,1 1639,4 1489,3 1337,3
+12 2925,4 2171,5 1667,3 1511,4 1348,5
+13 2968,3 2214,0 1695,4 1533,9 1359,7
+14 3011,0 2256,8 1723,5 1556,2 1370,9
+15 3053,9 2299,2 1751,4 1578,7 1382,1
+16 3096,6 2341,8 1779,4 1601,1 1393,3
+17 3139,4 2384,4 1807,5 1624,0 1404,6
+18 3182,2 2427,0 1835,4 1646,6 1415,8
+19 3225,1 2469,6 1863,5 1671,4 1426,9
+20 3267,9 2512,1 1891,6 1695,4 1438,1
+21 3310,6 2514,2 1919,6 1743,4 1449,4
 (2) Das Monatsentgelt des vollbeschäftigten Vertragsbediensteten
 des Entlohnungsschemas h wird durch die Entlohnungsgruppe und in ihr
 durch die Entlohnungsstufe bestimmt und beträgt
-______________________________________________________
-in der in der Entlohnungsgruppe
-Entloh- ____________________________________________
-nungs- h1 h2 h3 h4 h5
-stufe ____________________________________________
+__________________________________________________________
+in der Entlohnungsgruppe
+in der Ent- __________________________________________
+lohnungs- h1 h2 h3 h4 h5
+stufe __________________________________________
 Euro
-______________________________________________________
-1 1349,6 1284,7 1254,1 1223,6 1193,2
-2 1364,8 1306,8 1276,2 1241,5 1206,7
-3 1403,0 1328,5 1298,0 1259,3 1220,5
-4 1429,8 1350,3 1319,7 1276,8 1234,0
-5 1456,4 1372,0 1341,5 1294,5 1247,7
-6 1483,4 1393,6 1363,2 1312,2 1261,2
-7 1510,7 1415,4 1384,8 1329,9 1274,8
-8 1538,0 1437,0 1406,5 1347,4 1288,4
-9 1565,3 1458,8 1428,2 1363,8 1299,5
-10 1592,9 1480,8 1450,1 1380,4 1310,6
-11 1620,6 1503,0 1471,8 1396,7 1321,6
-12 1648,3 1525,2 1493,9 1413,1 1332,7
-13 1675,9 1547,2 1516,1 1429,5 1343,7
-14 1703,7 1572,9 1538,2 1445,8 1354,8
-15 1731,4 1599,4 1560,3 1462,3 1365,9
-16 1759,0 1627,1 1582,8 1478,8 1376,9
-17 1786,8 1655,2 1605,3 1495,5 1388,0
-18 1814,6 1682,9 1627,7 1512,3 1399,2
-19 1842,1 1710,7 1652,3 1529,9 1410,2
-20 1869,9 1738,6 1675,9 1547,3 1421,3
-21 1897,6 1766,6 1723,5 1576,4 1432,4
+__________________________________________________________
+1 1374,6 1308,5 1277,3 1246,2 1215,3
+2 1390,0 1331,0 1299,8 1264,5 1229,0
+3 1429,0 1353,1 1322,0 1282,6 1243,1
+4 1456,3 1375,3 1344,1 1300,4 1256,8
+5 1483,3 1397,4 1366,3 1318,4 1270,8
+6 1510,8 1419,4 1388,4 1336,5 1284,5
+7 1538,6 1441,6 1410,4 1354,5 1298,4
+8 1566,5 1463,6 1432,5 1372,3 1312,2
+9 1594,3 1485,8 1454,6 1389,0 1323,5
+10 1622,4 1508,2 1476,9 1405,9 1334,8
+11 1650,6 1530,8 1499,0 1422,5 1346,0
+12 1678,8 1553,4 1521,5 1439,2 1357,4
+13 1706,9 1575,8 1544,1 1455,9 1368,6
+14 1735,2 1602,0 1566,7 1472,5 1379,9
+15 1763,4 1629,0 1589,2 1489,4 1391,2
+16 1791,5 1657,2 1612,1 1506,2 1402,4
+17 1819,9 1685,8 1635,0 1523,2 1413,7
+18 1848,2 1714,0 1657,8 1540,3 1425,1
+19 1876,2 1742,3 1682,9 1558,2 1436,3
+20 1904,5 1770,8 1706,9 1575,9 1447,6
+21 1932,7 1799,3 1755,4 1605,6 1458,9
 (3) Das Monatsentgelt beginnt mit der Entlohnungsstufe 1.
-(4) Abweichend von den Abs. 1 bis 3 ist das Monatsentgelt des vollbeschäftigten Vertragsbediensteten der Entlohnungsschemata v und h bis zur Vollendung des 18. Lebensjahres nach dem Monatsentgelt der Entlohnungsstufe 1 abzüglich des Unterschiedsbetrages zwischen dem Monatsentgelt der Entlohnungsstufen 2 und 1 zu bemessen.
+(4) (Anm.: aufgehoben durch BGBl. I Nr. 82/2010)
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40047759","since":"2004-01-01","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -2731,46 +2740,54 @@ gilt § 4a Abs. 4 mit der Maßgabe, daß Zeiten, die vor dem Beginn des Jahres 1
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40121819","since":"2004-01-01","amended_by":"BGBl. I Nr. 82/2010"} -->
 
-Übergangsbestimmungen zu § 26
-§ 82. (1) Sofern in diesem Bundesgesetz von höheren Lehranstalten gesprochen wird, sind darunter für die Zeit vor dem Wirksamwerden des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, mittlere Lehranstalten bzw. Mittelschulen, wie Gymnasien, Realgymnasien, Realschulen, Frauenoberschulen, Arbeitermittelschulen, Aufbaumittelschulen, Bundeserziehungsanstalten, Lehrer- und Lehrerinnenbildungsanstalten, Bildungsanstalten für Lehrer für den hauswirtschaftlichen oder für den gewerblichen Fachunterricht, Handelsakademien, höhere Abteilungen an den technischen und gewerblichen Lehranstalten, Lehranstalten für Frauenberufe und höhere land- und forstwirtschaftliche Lehranstalten zu verstehen.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 119/2002)
+**Übergangsbestimmungen zu §26**
+§82. (1) Sofern in diesem Bundesgesetz von höheren Lehranstalten gesprochen wird, sind darunter für die Zeit vor dem Wirksamwerden des Schulorganisationsgesetzes, BGBl. Nr.242/1962, mittlere Lehranstalten bzw. Mittelschulen, wie Gymnasien, Realgymnasien, Realschulen, Frauenoberschulen, Arbeitermittelschulen, Aufbaumittelschulen, Bundeserziehungsanstalten, Lehrer- und Lehrerinnenbildungsanstalten, Bildungsanstalten für Lehrer für den hauswirtschaftlichen oder für den gewerblichen Fachunterricht, Handelsakademien, höhere Abteilungen an den technischen und gewerblichen Lehranstalten, Lehranstalten für Frauenberufe und höhere land- und forstwirtschaftliche Lehranstalten zu verstehen.
+(2) (Anm.: aufgehoben durch BGBl.I Nr.119/2002)
 (3) Wurde ein früheres Bundesdienstverhältnis des Vertragsbediensteten wegen Ausgliederung der Einrichtung, an der er tätig war, aus dem Bund beendet und hat der Vertragsbedienstete im Rahmen eines Dienstverhältnisses weiterhin an derselben Einrichtung Dienst versehen, so ist die Zeit dieses späteren Dienstverhältnisses bei der Festsetzung des Vorrückungsstichtages bis zum Höchstausmaß von drei Jahren wie eine Dienstzeit zu einer inländischen Gebietskörperschaft zu behandeln.
-(4) Eine Berücksichtigung nach Abs. 3 ist ausgeschlossen, wenn
+(4) Eine Berücksichtigung nach Abs.3 ist ausgeschlossen, wenn
 - 1. dem Vertragsbediensteten aus Anlaß der Ausgliederung die Möglichkeit eingeräumt worden ist, seinen Dienst an der ausgegliederten Einrichtung weiterhin im Rahmen eines Bundesdienstverhältnisses auszuüben, und er sich für die Beendigung des Bundesdienstverhältnisses entschieden hat oder
 - 2. der Vertragsbedienstete beim Ausscheiden aus dem Bundesdienst eine Abfertigung erhalten und diese dem Bund nicht zurückgezahlt hat.
 (5) Auf Vertragsbedienstete, die
-- 1. vor dem 1. Mai 1995 in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft eingetreten und
+- 1. vor dem 1.Mai 1995 in ein Dienstverhältnis zu einer inländischen Gebietskörperschaft eingetreten und
 - 2. seither ohne Unterbrechung in einem Dienstverhältnis oder in mehreren Dienstverhältnissen zu einer inländischen Gebietskörperschaft oder zu einer ausgegliederten Einrichtung des Bundes gestanden
-sind, sind die Regelungen des § 26 über die Berücksichtigung sonstiger Zeiten in der bis zum Ablauf des 30. April 1995 geltenden Fassung weiterhin anzuwenden. Ausschließlich durch arbeitsfreie Tage bewirkte Unterbrechungen gelten nicht als Unterbrechung im Sinne der Z 2.
-(6) Für die Anwendung des Abs. 5 sind folgende Beschäftigungs- und Ausbildungsverhältnisse zum Bund einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gleichgestellt:
-- 1. Wehrdienst als Zeitsoldat nach § 23 WG 2001,
-- 2. Teilnahme an der Eignungsausbildung nach § 2b des Vertragsbedienstetengesetzes 1948,
+sind, sind die Regelungen des §26 über die Berücksichtigung sonstiger Zeiten in der bis zum Ablauf des 30.April 1995 geltenden Fassung weiterhin anzuwenden. Ausschließlich durch arbeitsfreie Tage bewirkte Unterbrechungen gelten nicht als Unterbrechung im Sinne der Z2.
+(6) Für die Anwendung des Abs.5 sind folgende Beschäftigungs- und Ausbildungsverhältnisse zum Bund einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gleichgestellt:
+- 1. Wehrdienst als Zeitsoldat nach §23 WG2001,
+- 2. Teilnahme an der Eignungsausbildung nach §2b in der bis zum Ablauf des 31.Dezember 2003 geltenden Fassung,
 - 3. Verwendung im Unterrichtspraktikum im Sinne des Unterrichtspraktikumsgesetzes,
-- 4. Tätigkeit als Lehrbeauftragter im Sinne des § 2a Abs. 1 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen, wenn
-  - a) diesen Lektoren und Lehrbeauftragten bereits seit dem 1. Jänner 1991 ununterbrochen remunerierte Lehraufträge erteilt worden sind, die das im § 2a Abs. 1 und 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen genannte Stundenausmaß in den darauffolgenden Semestern im Durchschnitt jeweils insgesamt überschritten haben und
+- 4. Tätigkeit als Lehrbeauftragter im Sinne des §2a Abs.1 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen, wenn
+  - a) diesen Lektoren und Lehrbeauftragten bereits seit dem 1.Jänner 1991 ununterbrochen remunerierte Lehraufträge erteilt worden sind, die das im §2a Abs.1 und 2 des Bundesgesetzes über die Abgeltung von Lehr- und Prüfungstätigkeiten an Hochschulen genannte Stundenausmaß in den darauffolgenden Semestern im Durchschnitt jeweils insgesamt überschritten haben und
   - b) diese Lektoren und Lehrbeauftragten während dieses Zeitraumes in keinem anderen sozialversicherungspflichtigen Dienstverhältnis gestanden sind.
-(7) Für Zeiten einer Verwendung als Vertragslehrer des Entlohnungsschemas II L gilt bei der Anwendung des Abs. 5 das Erfordernis des Abs. 5 Z 2 auch dann als erfüllt, wenn der Vertragslehrer
-- 1. sowohl am 1. Mai 1995
-- 2. als auch danach bis zum allfälligen Beginn einer anderen Verwendung nach den Abs. 5 oder 6 in jedem Schuljahr als Vertragslehrer des Entlohnungsschemas II L
+(7) Für Zeiten einer Verwendung als Vertragslehrer des Entlohnungsschemas II L gilt bei der Anwendung des Abs.5 das Erfordernis des Abs.5 Z2 auch dann als erfüllt, wenn der Vertragslehrer
+- 1. sowohl am 1.Mai 1995
+- 2. als auch danach bis zum allfälligen Beginn einer anderen Verwendung nach den Abs.5 oder 6 in jedem Schuljahr als Vertragslehrer des Entlohnungsschemas II L
 in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gestanden ist.
-(8) Für die Anwendung des Abs. 5 ist die Tätigkeit als kirchlich bestellter Religionslehrer einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gleichgestellt.
-(9) Weist ein Vertragsbediensteter Vordienstzeiten gemäß § 26 Abs. 2 Z 1 oder Z 4 lit. d, e oder f in der Fassung des Bundesgesetzes BGBl. I Nr. 127/1999 auf, die er in einem Beschäftigungsausmaß von weniger als der Hälfte des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes zurückgelegt hat und die noch nicht zur Gänze für die Ermittlung des Vorrückungsstichtages berücksichtigt worden sind, ist auf seinen Antrag der Vorrückungsstichtag unter Zugrundelegung des § 26 in der geltenden Fassung entsprechend zu verbessern. Antragsberechtigt sind bei Zutreffen der Voraussetzungen auch ehemalige Vertragsbedienstete; zuständig ist in diesem Fall jene Personalstelle, die zuletzt für sie zuständig war. Antragsberechtigt sind auch Personen, denen als Hinterbliebene ein Pensionsanspruch aus der allgemeinen Sozialversicherung nach einem vom ersten oder zweiten Satz erfassten ehemaligen Vertragsbediensteten zusteht.
-(9a) Eine Verbesserung des Vorrückungsstichtages nach Abs. 9 wird rückwirkend mit Beginn des Dienstverhältnisses, frühestens jedoch mit 1. Jänner 1994 wirksam.
-(10) Weist ein Vertragsbediensteter Vordienstzeiten gemäß § 26 Abs. 2 Z 1 lit. a oder Abs. 2f in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2001 auf, die noch nicht nach einer anderen Bestimmung zur Gänze für die Ermittlung des Vorrückungsstichtages berücksichtigt worden sind und die nun auf Grund des angeführten Bundesgesetzes zur Gänze zu berücksichtigen sind, ist auf seinen Antrag der Vorrückungsstichtag entsprechend zu verbessern. Antragsberechtigt sind bei Zutreffen der Voraussetzungen auch ehemalige Vertragsbedienstete; zuständig ist in diesem Fall jene Personalstelle, die zuletzt für sie zuständig war. Antragsberechtigt sind auch Personen, denen als Hinterbliebene ein Pensionsanspruch aus der allgemeinen Sozialversicherung nach einem vom ersten oder zweiten Satz erfassten ehemaligen Vertragsbediensteten zusteht.
+(8) Für die Anwendung des Abs.5 ist die Tätigkeit als kirchlich bestellter Religionslehrer einem Dienstverhältnis zu einer inländischen Gebietskörperschaft gleichgestellt.
+(9) Weist ein Vertragsbediensteter Vordienstzeiten gemäß §26 Abs.2 Z1 oder Z4 lit.d, e oder f in der Fassung des Bundesgesetzes BGBl.I Nr.127/1999 auf, die er in einem Beschäftigungsausmaß von weniger als der Hälfte des für Vollbeschäftigung vorgeschriebenen Beschäftigungsausmaßes zurückgelegt hat und die noch nicht zur Gänze für die Ermittlung des Vorrückungsstichtages berücksichtigt worden sind, ist auf seinen Antrag der Vorrückungsstichtag unter Zugrundelegung des §26 in der geltenden Fassung entsprechend zu verbessern. Antragsberechtigt sind bei Zutreffen der Voraussetzungen auch ehemalige Vertragsbedienstete; zuständig ist in diesem Fall jene Personalstelle, die zuletzt für sie zuständig war. Antragsberechtigt sind auch Personen, denen als Hinterbliebene ein Pensionsanspruch aus der allgemeinen Sozialversicherung nach einem vom ersten oder zweiten Satz erfassten ehemaligen Vertragsbediensteten zusteht.
+(9a) Eine Verbesserung des Vorrückungsstichtages nach Abs.9 wird rückwirkend mit Beginn des Dienstverhältnisses, frühestens jedoch mit 1.Jänner 1994 wirksam.
+(10) Weist ein Vertragsbediensteter Vordienstzeiten gemäß §26 Abs.2 Z1 lit.a oder Abs.2f in der Fassung des Bundesgesetzes BGBl.I Nr.87/2001 auf, die noch nicht nach einer anderen Bestimmung zur Gänze für die Ermittlung des Vorrückungsstichtages berücksichtigt worden sind und die nun auf Grund des angeführten Bundesgesetzes zur Gänze zu berücksichtigen sind, ist auf seinen Antrag der Vorrückungsstichtag entsprechend zu verbessern. Antragsberechtigt sind bei Zutreffen der Voraussetzungen auch ehemalige Vertragsbedienstete; zuständig ist in diesem Fall jene Personalstelle, die zuletzt für sie zuständig war. Antragsberechtigt sind auch Personen, denen als Hinterbliebene ein Pensionsanspruch aus der allgemeinen Sozialversicherung nach einem vom ersten oder zweiten Satz erfassten ehemaligen Vertragsbediensteten zusteht.
 (11) Rechtswirksam sind Anträge
-- 1. gemäß Abs. 9, wenn sie vor Ablauf des 31. Juli 2003,
-- 2. gemäß Abs. 10, wenn sie vor Ablauf des 31. Juli 2002
+- 1. gemäß Abs.9, wenn sie vor Ablauf des 31.Juli 2003,
+- 2. gemäß Abs.10, wenn sie vor Ablauf des 31.Juli 2002
 gestellt werden.
-(12) Eine Verbesserung des Vorrückungsstichtages nach Abs. 10 wird rückwirkend mit Beginn des Dienstverhältnisses, frühestens jedoch mit nachstehendem Datum wirksam:
-- 1. soweit die Verbesserung auf einer Anrechnung von Zeiten eines Dienstverhältnisses zu einem inländischen Gemeindeverband oder einer nach § 26 Abs. 2f vergleichbaren Einrichtung beruht, mit 1. Jänner 1999,
-- 2. soweit die Verbesserung auf einer Anrechnung anderer von § 26 Abs. 2f erfasster Zeiten beruht, mit 1. Jänner 1994.
-(13) Führt eine rückwirkende Verbesserung des Vorrückungsstichtages nach den Abs. 9 bis 12 zu einer Verbesserung der besoldungsrechtlichen Stellung, ist diese an Stelle der nach dem bisherigen Recht maßgebenden besoldungsrechtlichen Stellung für allfällige Überleitungsmaßnahmen und Bemessungen von Abfertigungen maßgebend. Bereits durchgeführte derartige Maßnahmen sind von Amts wegen unter Berücksichtigung der geänderten besoldungsrechtlichen Stellung mit Rückwirkung auf den Tag ihrer seinerzeitigen Wirksamkeit entsprechend zu verbessern.
-(14) Führen die Maßnahmen nach den Abs. 9 bis 13 zu einer Änderung des Anfallsdatums und/oder der Höhe einer Jubiläumszuwendung, ist sie, wenn die Auszahlung bereits fällig ist, von Amts wegen auszuzahlen. Hat der Vertragsbedienstete aus Anlass des betreffenden 25- oder 40-jährigen Dienstjubiläums bereits eine Jubiläumszuwendung erhalten, ist sie in diesem Fall auf den Auszahlungsbetrag anzurechnen.
+(12) Eine Verbesserung des Vorrückungsstichtages nach Abs.10 wird rückwirkend mit Beginn des Dienstverhältnisses, frühestens jedoch mit nachstehendem Datum wirksam:
+- 1. soweit die Verbesserung auf einer Anrechnung von Zeiten eines Dienstverhältnisses zu einem inländischen Gemeindeverband oder einer nach §26 Abs.2f vergleichbaren Einrichtung beruht, mit 1.Jänner 1999,
+- 2. soweit die Verbesserung auf einer Anrechnung anderer von §26 Abs.2f erfasster Zeiten beruht, mit 1.Jänner 1994.
+(12a) Weist ein Vertragsbediensteter Vordienstzeiten gemäß §26 Abs.2f Z3 in der Fassung des Bundesgesetzes BGBl.I Nr.130/2003 auf, die noch nicht nach einer anderen Bestimmung zur Gänze für die Ermittlung des Vorrückungsstichtages berücksichtigt worden sind und die nun auf Grund des angeführten Bundesgesetzes zur Gänze zu berücksichtigen sind, ist auf seinen Antrag der Vorrückungsstichtag entsprechend zu verbessern. Antragsberechtigt sind weiters bei Zutreffen der Voraussetzungen auch ehemalige Vertragsbedienstete; zuständig ist in diesem Fall jene Personalstelle, die zuletzt für sie zuständig war. Antragsberechtigt sind auch Personen, denen als Hinterbliebene ein Pensionsanspruch aus der Allgemeinen Sozialversicherung nach einem vom ersten oder zweiten Satz erfassten ehemaligen Vertragsbediensteten zusteht. Rechtswirksam sind Anträge, wenn sie vor Ablauf des 31.Dezember 2004 gestellt werden. Eine Verbesserung des Vorrückungsstichtages wird rückwirkend mit Beginn des Dienstverhältnisses, frühestens jedoch mit 1.Juni 2002 wirksam.
+(13) Führt eine rückwirkende Verbesserung des Vorrückungsstichtages nach den Abs.9 bis 12a zu einer Verbesserung der besoldungsrechtlichen Stellung, ist diese an Stelle der nach dem bisherigen Recht maßgebenden besoldungsrechtlichen Stellung für allfällige Überleitungsmaßnahmen und Bemessungen von Abfertigungen maßgebend. Bereits durchgeführte derartige Maßnahmen sind von Amts wegen unter Berücksichtigung der geänderten besoldungsrechtlichen Stellung mit Rückwirkung auf den Tag ihrer seinerzeitigen Wirksamkeit entsprechend zu verbessern.
+(14) Führen die Maßnahmen nach den Abs.9 bis 13 zu einer Änderung des Anfallsdatums und/oder der Höhe einer Jubiläumszuwendung, ist sie, wenn die Auszahlung bereits fällig ist, von Amts wegen auszuzahlen. Hat der Vertragsbedienstete aus Anlass des betreffenden 25- oder 40-jährigen Dienstjubiläums bereits eine Jubiläumszuwendung erhalten, ist sie in diesem Fall auf den Auszahlungsbetrag anzurechnen.
 (15) Für besoldungsrechtliche Ansprüche, die aus der Anwendung
-- 1. der Abs. 9 und 9a für Zeiten entstehen, die vor dem 1. August 2003 liegen, ist der Zeitraum vom 17. Juni 1998 bis zum 31. Juli 2003
-- 2. des Abs. 10 für Zeiten entstehen, die vor dem 1. August 2002 liegen, ist der Zeitraum vom 14. Juli 1997 bis zum 31. Juli 2002
-nicht auf die dreijährige Verjährungsfrist des § 18a anzurechnen.
-(16) Auf Aufnahmen in das Dienstverhältnis, die vor dem 1. September 2002 erfolgen, ist anstelle des § 26 Abs. 3 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2002 § 26 Abs. 3 in der bis zum 31. August 2002 geltenden Fassung weiterhin anzuwenden.
+- 1. der Abs.9 und 9a für Zeiten entstehen, die vor dem 1.August 2003 liegen, ist der Zeitraum vom 17.Juni 1998 bis zum 31.Juli 2003
+- 2. des Abs.10 für Zeiten entstehen, die vor dem 1.August 2002 liegen, ist der Zeitraum vom 14.Juli 1997 bis zum 31.Juli 2002
+- 3. des Abs.12a für Zeiten entstehen, die vor dem 1.Jänner 2004 liegen, ist der Zeitraum vom 1.Juni 2002 bis 31.Dezember 2003
+nicht auf die dreijährige Verjährungsfrist des §18a anzurechnen.
+(16) Auf Aufnahmen in das Dienstverhältnis, die vor dem 1.September 2002 erfolgen, ist anstelle des §26 Abs.3 und 3a in der Fassung des Bundesgesetzes BGBl.I Nr.119/2002 §26 Abs.3 in der bis zum 31.August 2002 geltenden Fassung weiterhin anzuwenden.
+(10) Eine Neufestsetzung des Vorrückungsstichtages und der daraus resultierenden entgeltrechtlichen Stellung aufgrund der §§19 und 26 in der Fassung des Bundesgesetzes BGBl.I Nr.82/2010 erfolgt nur auf Antrag.
+(12) Anträge gemäß Abs.10 sind unter Verwendung eines vom Bundeskanzler mit Verordnung fest zu legenden Formulars zu stellen. Vertragsbediensteten, die einen Antrag gemäß Abs.10 ohne Verwendung des Formulars stellen oder vor dem Tag der Kundmachung des Bundesgesetzes BGBl.INr.82/2010 die Neufestsetzung ihres Vorrückungsstichtages oder ihrer entgeltrechtlichen Stellung aufgrund von Vordienstzeiten vor dem Tag der Vollendung des 18.Lebensjahrs oder die Nachzahlung von Bezügen aus diesem Anlass beantragt haben, ist aufzutragen, den Antrag unter Verwendung des Formulars binnen angemessener Frist erneut einzubringen. Wird der Antrag unter Verwendung des Formulars innerhalb der gesetzten Frist neu eingebracht, gilt er als zum ursprünglichen Zeitpunkt richtig eingebracht, ansonsten als zurück gezogen. Der Antrag kann binnen sechs Wochen nach Erhalt der Mitteilung über die Neufestsetzung der entgeltrechtlichen Stellung widerrufen werden.
+(13) Für entgeltrechtliche Ansprüche, die sich aus einer Neufestsetzung des Vorrückungsstichtages ergeben, ist der Zeitraum vom 18.Juni2009 bis zum Tag der Kundmachung des Bundesgesetzes BGBl.I Nr.82/2010 nicht auf die dreijährige Verjährungsfrist gemäß §18a dieses Bundesgesetzes anzurechnen.
+(14) Auf Vertragsbedienstete, deren Vorrückungsstichtag gemäß Abs.5 weiterhin nach §26 in der am 30.April 1995 geltenden Fassung festgesetzt ist, ist im Fall korrekter Antragstellung nach Abs.10 und 12
+- 1. §26 Abs.1 in der Fassung des Bundesgesetzes BGBl.I Nr.82/2010 mit der Maßgabe anzuwenden, dass bei der Anwendung der lit.b sublit.bb die Obergrenze von drei Jahren entfällt, und
+- 2. ist §26 Abs.1a anzuwenden.
 
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40034717","since":"2003-01-01","amended_by":"BGBl. I Nr. 119/2002"} -->
