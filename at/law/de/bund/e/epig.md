@@ -39,12 +39,6 @@ language_status: "official"
 - 10. der Totenbeschauer.
 (2) Die Verpflichtung zur Anzeige obliegt den unter Z 2 bis 8 bezeichneten Personen nur dann, wenn ein in der obigen Aufzählung unter Z 1 bis 7 früher genannter Verpflichteter nicht vorhanden ist.
 
-## § 4
-<!-- {"label":"§ 4","id":"NOR12129988","since":"1947-08-22"} -->
-
-**Weitere Anzeige an die Sanitätsbehörden.**
-§ 4. Aufgehoben. (BGBl. Nr. 151/1947, Artikel II Z 5 lit. j.)
-
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12129989","since":"1947-08-22"} -->
 
@@ -273,12 +267,6 @@ language_status: "official"
 **Kostenersatz durch die Parteien.**
 § 37. Wird als nicht mehr geltend festgestellt. (Übergangsnovelle BGBl. Nr. 269/1925.)
 
-## § 38
-<!-- {"label":"§ 38","id":"NOR12130023","since":"1947-08-22"} -->
-
-**Prämien und Vergütungen für besondere Leistungen.**
-§ 38. Aufgehoben. (BGBl. Nr. 151/1947, Artikel II Z 5 lit. j.)
-
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12130026","since":"1947-08-22"} -->
 
@@ -319,12 +307,6 @@ Allgemeine Bestimmungen.
 **Vorkehrungen im Bereiche der Militärverwaltung.**
 § 45. Die Durchführung der nach Maßgabe dieses Gesetzes im Bereiche der Militärverwaltung zu treffenden Vorkehrungen obliegt den Militärbehörden. Zu den gedachten Zwecken ist zwischen den Militärbehörden und den Sanitätsbehörden das Einvernehmen zu pflegen.
 
-## § 46
-<!-- {"label":"§ 46","id":"NOR12130031","since":"1947-08-22"} -->
-
-**Wirkung von Berufungen.**
-§ 46. Aufgehoben. (BGBl. Nr. 151/1947, Artikel II Z 5 lit. j.)
-
 ## § 47
 <!-- {"label":"§ 47","id":"NOR12130032","since":"1947-08-22"} -->
 
@@ -341,11 +323,6 @@ Allgemeine Bestimmungen.
 (2) Das Hofkanzleidekret vom 11. Jänner 1816, PGS. Bd. 44 Nr. 3, betreffend die Bestreitung der Heilungskosten bei armen, von wütenden Hunden beschädigten Personen, wurde mit 1. September 1925 als dem Wirksamkeitsbeginn des Artikel 35 des Verwaltungsentlastungsgesetzes, BGBl. Nr. 277/1925, aufgehoben.
 (3) Das Patent vom 21. Mai 1805, JGS. Nr. 731, ist mit dem Inkrafttreten dieses Gesetzes in seiner ursprünglichen Fassung außer Wirksamkeit getreten (die Worte „Die §§ 393 bis einschließlich 397 des Strafgesetzes vom 27. Mai 1852, RGBl. Nr. 117 und“ entfallen im Hinblick auf das österreichische Strafgesetz 1945, ASlg. Nr. 2).
 (4) Die Verordnungen vom 17. Dezember 1917, RGBl. Nr. 490, betreffend die Bekämpfung der Malaria (Wechselfieber), vom 16. Juni 1923, BGBl. Nr. 329, betreffend die Anzeigepflicht bei Varicellen (Windpocken) und vom 11. Jänner 1927, BGBl. Nr. 38, betreffend die Anzeigepflicht bei Poliomyelitis anterior acuta und Encephalitis lethargica epidemica, sind mit Wirksamkeitsbeginn des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, aufgehoben worden. (BGBl. Nr. 151/1947, Artikel IV Abs. 4.)
-
-## § 49
-<!-- {"label":"§ 49","id":"NOR12130034","since":"1947-08-22"} -->
-
-§ 49. Entfällt. (Im Hinblick auf das österreichische Strafgesetz 1945, ASlg. Nr. 2.)
 
 ## § 50
 <!-- {"label":"§ 50","id":"NOR12130035","since":"1947-08-22"} -->
