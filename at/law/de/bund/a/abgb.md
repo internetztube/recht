@@ -390,11 +390,6 @@ Bestreitung der Ehelichkeit
 § 159. (1) Die Bestreitung der Ehelichkeit erfolgt bei Lebzeiten des Kindes durch Erhebung der Klage. Die Klage ist gegen das Kind zu richten. Wird sie zurückgenommen, so ist die Bestreitung als nicht erfolgt anzusehen.
 (2) Nach dem Tode des Kindes kann nur der Staatsanwalt die Ehelichkeit bestreiten. Die Bestreitung erfolgt durch Antrag auf Feststellung der Unehelichkeit. Über den Antrag entscheidet das Vormundschaftsgericht.
 
-## § 160
-<!-- {"label":"§ 160","id":"NOR12017858","since":"1984-01-01"} -->
-
-§ 160. (Anm.: Aufgehoben durch Art. I Z 1, BGBl. Nr. 566/1983.)
-
 ## § 161
 <!-- {"label":"§ 161","id":"NOR12017859","since":"1984-01-01","amended_by":"BGBl. Nr. 566/1983"} -->
 
