@@ -204,11 +204,11 @@ Rechte aus der Veröffentlichung der internationalen Anmeldung
 § 21. Durch Verordnung des Präsidenten des Österreichischen Patentamtes sind die formalen Erfordernisse einer vom Anmelder nach diesem Bundesgesetz einzureichenden Übersetzung oder ihrer Berichtigung näher zu regeln. Bei Erlassung dieser Verordnung ist auf möglichste Zweckmäßigkeit und Einfachheit sowie auf die Erfordernisse der vorgesehenen Art der Veröffentlichung der Übersetzung Bedacht zu nehmen. Eine Beglaubigung kann nicht gefordert werden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR12036142","since":"1992-11-01","amended_by":"BGBl. Nr. 418/1992"} -->
+<!-- {"label":"§ 22","id":"NOR40025009","since":"2002-01-01"} -->
 
 Gebühren für die Veröffentlichung von Übersetzungen
 § 22. (1) Für jede in diesem Bundesgesetz vorgesehene Veröffentlichung einer Übersetzung oder ihrer Berichtigung ist eine Veröffentlichungsgebühr zu zahlen.
-(2) Die Veröffentlichungsgebühr beträgt 1 600 S zuzüglich 350 S für die sechste und für jede folgende Seite der eingereichten Übersetzung oder ihrer Berichtigung sowie 350 S für das dritte und für jedes folgende Blatt der angeschlossenen Zeichnungen. § 166 Abs. 10 PatG ist anzuwenden.
+(2) Die Veröffentlichungsgebühr beträgt 116 € zuzüglich 25 € für die sechste und für jede folgende Seite der eingereichten Übersetzung oder ihrer Berichtigung sowie 25 € für das dritte und für jedes folgende Blatt der angeschlossenen Zeichnungen. § 166 Abs. 10 PatG ist anzuwenden.
 (3) Die Zahlung der Veröffentlichungsgebühr gilt erst als erfolgt, wenn sie ordnungsgemäß nachgewiesen wurde (§ 169 PatG).
 
 ## § 23

@@ -67,12 +67,12 @@ Besoldung
 (4) Die Auslandseinsatzzulage gebührt nach dem Auslandszulagengesetz (AuslZG), BGBl. I Nr. 66/1999, mit der Maßgabe, dass Anspruchsberechtigte mit dem Dienstgrad Rekrut oder Gefreiter in die Zulagengruppe 1 nach § 3 Abs. 2 AuslZG einzureihen sind.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40018667","since":"2001-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40018668","since":"2002-01-01"} -->
 
 Gemeinsame Bestimmungen über die Besoldung
 § 5. (1) Soldaten, die während des Auslandseinsatzpräsenzdienstes dauernd in erheblichem Ausmaß Dienste leisten, die einer bestimmten Funktion zuzuordnen sind, gebührt für die Dauer dieser Dienstleistung an Stelle der durch ihren Dienstgrad bestimmten Besoldung jene Geldleistung, die einem dieser Funktion zugeordneten Dienstgrad entspricht. Der Bundesminister für Landesverteidigung hat nach den militärischen Erfordernissen durch Verordnung zu bestimmen, welcher Dienst einer bestimmten Funktion und welcher Dienstgrad der jeweiligen Funktion zuzuordnen ist.
 (2) Erstreckt sich ein Anspruch auf die Geldleistung nur auf einen Teil des Kalendermonates oder ändert sich im Laufe des Kalendermonates die Höhe dieser Geldleistung, so gebührt für jeden Kalendertag ein Dreißigstel dieser Geldleistung.
-(3) (Anm.: Tritt mit 1. 1. 2002 in Kraft)
+(3) Ist ein Betrag nach diesem Bundesgesetz nicht durch 10 Cent teilbar, so sind Restbeträge von weniger als 5 Cent zu vernachlässigen und solche von 5 Cent und mehr auf volle 10 Cent aufzurunden.
 (4) Die Geldleistung ist monatlich im Nachhinein auf ein vom Anspruchsberechtigten angegebenes Konto im Inland zu überweisen. Der Anspruchsberechtigte hat die hiefür erforderlichen Angaben spätestens bei Antritt des Auslandseinsatzpräsenzdienstes seiner militärischen Dienststelle bekannt zu geben. Auf Verlangen ist ein Vorschuss auf die monatlich gebührende Auslandseinsatzzulage bis zu ihrer halben Höhe auszuzahlen. Der jeweilige Vorschuss ist bei der nächsten Auszahlung dieser Zulage entsprechend abzuziehen.
 (5) Die Pfändbarkeit des Grundbetrages richtet sich nach der Exekutionsordnung, RGBl. Nr. 79/1896, jene der Auslandseinsatzzulage nach dem Auslandszulagengesetz.
 
@@ -130,7 +130,7 @@ In- und Außerkrafttreten
 (5) Vollziehungsmaßnahmen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an gesetzt werden, der der Kundmachung der durchzuführenden Gesetzesbestimmung folgt. Außenwirksame Vollziehungsmaßnahmen dürfen jedoch frühestens mit dem In-Kraft-Treten der durchzuführenden Gesetzesbestimmung in Kraft gesetzt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40018676","since":"2001-07-01"} -->
+<!-- {"label":"§ 12","id":"NOR40018677","since":"2002-01-01"} -->
 
 Übergangsbestimmungen
 § 12. (1) Wird ein Wehrdienst als Zeitsoldat durch einen Auslandseinsatzpräsenzdienst unterbrochen, so hat die Zeit des Auslandseinsatzpräsenzdienstes außer Betracht zu bleiben bei der Bemessung des maßgeblichen Zeitraumes für den Anspruch auf
@@ -139,7 +139,7 @@ In- und Außerkrafttreten
 Der Auslandseinsatzpräsenzdienst gilt jedoch hinsichtlich des Anspruches auf berufliche Bildung nicht als Unterbrechung des Wehrdienstes als Zeitsoldat.
 (2) Wurden Soldaten auf Grund der besonderen Dringlichkeit der Lage unverzüglich in das Ausland entsendet, so ist jenen Soldaten, die nach § 3 Abs. 2 aus dem Wehrdienst als Zeitsoldat als vorzeitig entlassen gelten, die Zeit des Auslandseinsatzpräsenzdienstes auf Bemessungszeiträume nach Abs. 1 anzurechnen. Weiters kann eine solche Anrechnung verfügt werden, wenn für einen Auslandseinsatz die Heranziehung von Spezialkräften erforderlich ist und dieser Bedarf rechtzeitig und vollständig nur durch die Entsendung von Zeitsoldaten gedeckt werden kann.
 (3) Gilt ein Soldat aus dem Wehrdienst als Zeitsoldat als nach § 3 Abs. 2 vorzeitig entlassen, so entfällt die Verpflichtung zur Leistung eines Erstattungsbetrages nach § 45 Abs. 5 HGG 2001. Außerdem gebührt ihm zum Zeitpunkt dieser Entlassung keine Treueprämie. Läuft ein Verpflichtungszeitraum zum Wehrdienst als Zeitsoldat während des Auslandseinsatzpräsenzdienstes ab, so gebührt dem Soldaten zu diesem Zeitpunkt eine allfällige Treueprämie nach § 46 HGG 2001. Zur Ermittlung der Höhe der Treueprämie sind die zu diesem Zeitpunkt für Zeitsoldaten normierten Geldleistungen heranzuziehen.
-(4) Sofern ein Betrag nach diesem Bundesgesetz nicht auf einen vollen Schillingbetrag lautet, sind Bruchteile des jeweiligen Schillingbetrages auf den nächsten vollen Schillingbetrag aufzurunden.
+(4) (Anm.: Tritt mit Ablauf des 31. 12. 2001 außer Kraft)
 (5) Auf Soldaten, die einen vor dem 1. Juli 2001 angetretenen Auslandseinsatzpräsenzdienst über diesen Zeitpunkt hinaus leisten, ist an Stelle des § 4 auch nach Ablauf des 30. Juni 2001 bis zur Entlassung aus diesem Präsenzdienst § 3 Abs. 3 AuslEG betreffend den Grundbetrag anzuwenden.
 (6) Auf Pflichtverletzungen, die vor dem 1. Juli 2001 begangen worden sind, ist an Stelle des § 6 auch nach Ablauf des 30. Juni 2001 § 4 AuslEG betreffend disziplinarrechtliche Sonderbestimmungen anzuwenden.
 
