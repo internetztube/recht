@@ -76,20 +76,18 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (7) Der Anspruch auf die Ausgleichszahlung geht auf die Kinder, für die sie zu gewähren ist, über, wenn der Anspruchsberechtigte vor rechtzeitiger Geltendmachung des Anspruches gestorben ist. Sind mehrere anspruchsberechtigte Kinder vorhanden, ist die Ausgleichszahlung durch die Anzahl der anspruchsberechtigten Kinder zu teilen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12111639","since":"1996-10-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 5","id":"NOR40013665","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
-§ 5. (1) Kein Anspruch auf Familienbeihilfe besteht für Kinder, die das 18. Lebensjahr vollendet haben und selbst Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988, BGBl. Nr. 400, beziehen, die den Betrag nach § 5 Abs. 2 lit. c des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, monatlich übersteigen. Bei einem erheblich behinderten Kind (§ 8 Abs. 5 und 6) erhöht sich dieser Betrag auf die Höhe des Richtsatzes gemäß § 293 Abs. 1 lit. a, bb im Zusammenhang mit Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955. Bei der Ermittlung der Einkünfte des Kindes bleiben außer Betracht:
-- a) die durch Gesetz als einkommensteuerfrei erklärten Bezüge,
+§ 5. (1) Für ein Kalenderjahr, das nach dem Kalenderjahr liegt, in dem das Kind das 18. Lebensjahr vollendet hat und in dem es ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) bezogen hat, das den Betrag von 120 000 S übersteigt, besteht kein Anspruch auf Familienbeihilfe, wobei § 10 Abs. 2 nicht anzuwenden ist. Bei der Ermittlung des zu versteuernden Einkommens des Kindes bleiben außer Betracht:
+- a) das zu versteuernde Einkommen, das vor oder nach Zeiträumen erzielt wird, für die Anspruch auf Familienbeihilfe besteht; hiebei bleibt das zu versteuernde Einkommen für Zeiträume nach § 2 Abs. 1 lit. d unberücksichtigt,
 - b) Entschädigungen aus einem anerkannten Lehrverhältnis,
-- c) Waisenpensionen und Waisenversorgungsgenüsse,
-- d) Bezüge, die ein in Schulausbildung befindliches Kind aus einer ausschließlich während der Schulferien ausgeübten Beschäftigung bezieht.
-(2) Keinen Anspruch auf Familienbeihilfe haben Personen für Kinder, die das 18. Lebensjahr vollendet haben und im Betrieb dieser Person oder deren Ehegatten hauptberuflich tätig sind, sofern nicht ein gesetzlich anerkanntes Lehrverhältnis vorliegt, welches unmittelbar nach Beendigung der Schulausbildung des Kindes begonnen wurde. Eine hauptberufliche Tätigkeit des Kindes liegt nicht vor, wenn ein Kind, das sich in Schulausbildung befindet, ausschließlich während der Schulferien im Betrieb des Anspruchsberechtigten oder dessen Ehegatten beschäftigt ist.
-(3) Kein Anspruch auf Familienbeihilfe besteht für Kinder, denen Unterhalt von ihrem Ehegatten oder ihrem früheren Ehegatten zu leisten ist.
-(4) Kein Anspruch auf Familienbeihilfe besteht für Kinder, die sich ständig im Ausland aufhalten.
-(5) Kein Anspruch auf Familienbeihilfe besteht für Kinder, für die Anspruch auf eine gleichartige ausländische Beihilfe besteht. Die Gewährung einer Ausgleichszahlung (§ 4 Abs. 2) wird dadurch nicht ausgeschlossen.
+- c) Waisenpensionen und Waisenversorgungsgenüsse.
+(2) Kein Anspruch auf Familienbeihilfe besteht für Kinder, denen Unterhalt von ihrem Ehegatten oder ihrem früheren Ehegatten zu leisten ist.
+(3) Kein Anspruch auf Familienbeihilfe besteht für Kinder, die sich ständig im Ausland aufhalten.
+(4) Kein Anspruch auf Familienbeihilfe besteht für Kinder, für die Anspruch auf eine gleichartige ausländische Beihilfe besteht. Die Gewährung einer Ausgleichszahlung (§ 4 Abs. 2) wird dadurch nicht ausgeschlossen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12116967","since":"1998-01-01","amended_by":"BGBl. I Nr. 23/1999"} -->
+<!-- {"label":"§ 6","id":"NOR40013666","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 6. (1) Anspruch auf Familienbeihilfe haben auch minderjährige Vollwaisen, wenn
 - a) sie im Inland einen Wohnsitz oder ihren gewöhnlichen Aufenthalt haben,
@@ -106,11 +104,10 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 - f) In dem Monat, in dem sie das 26. Lebensjahr vollenden, den Präsenz- oder Ausbildungsdienst oder Zivildienst leisten oder davor geleistet haben, bis längstens zur Vollendung des 27. Lebensjahres, sofern sie nach Ableistung des Präsenz- oder Ausbildungsdienstes oder Zivildienstes für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist; Vollwaisen die eine in § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, jedoch nur im Rahmen der in § 2 Abs. 1 lit. b vorgesehenen Studiendauer,
 - g) erheblich behindert sind (§ 8 Abs. 5), das 27. Lebensjahr noch nicht vollendet haben und für einen Beruf ausgebildet oder in einem erlernten Beruf in einer Fachschule fortgebildet werden, wenn ihnen durch den Schulbesuch die Ausübung ihres Berufes nicht möglich ist; § 2 Abs. 1 lit. b zweiter bis letzter Satz sind nicht anzuwenden,
 - h) sich in dem Monat, in dem sie das 26. Lebensjahr vollenden, in Berufsausbildung befinden und die vor Vollendung des 26. Lebensjahres ein Kind geboren haben oder an dem Tag, an dem sie das 26. Lebensjahr vollenden, schwanger sind, bis längstens zur Vollendung des 27. Lebensjahres; Kinder, die eine in § 3 des Studienförderungsgesetzes 1992 genannte Einrichtung besuchen, jedoch nur im Rahmen der in § 2 Abs. 1 lit. b vorgesehenen Studiendauer.
-(3) Keinen Anspruch auf Familienbeihilfe nach Abs. 1 oder 2 haben Vollwaisen, die das 18. Lebensjahr vollendet haben und Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988 beziehen, die den Betrag nach § 5 Abs. 2 lit. c des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, monatlich übersteigen. Bei erheblich behinderten Vollwaisen (§ 8 Abs. 5 bis 7) erhöht sich dieser Betrag auf die Höhe des Richtsatzes gemäß § 293 Abs. 1 lit. a, bb im Zusammenhang mit Abs. 2 des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955. Bei der Ermittlung der Einkünfte der Vollwaise bleiben außer Betracht:
-- a) die durch Gesetz als einkommensteuerfrei erklärten Bezüge,
-- b) Entschädigungen aus einem gesetzlich anerkannten Lehrverhältnis,
-- c) Waisenpensionen und Waisenversorgungsgenüsse,
-- d) Bezüge, die eine in Schulausbildung befindliche Vollwaise aus einer ausschließlich während der Schulferien ausgeübten Beschäftigung bezieht.
+(3) Für ein Kalenderjahr, das nach dem Kalenderjahr liegt, in dem die Vollwaise das 18. Lebensjahr vollendet hat und in dem sie ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) bezogen hat, das den Betrag von 120 000 S übersteigt, besteht kein Anspruch auf Familienbeihilfe, wobei § 10 Abs. 2 nicht anzuwenden ist. Bei der Ermittlung des zu versteuernden Einkommens der Vollwaise bleiben außer Betracht:
+- a) das zu versteuernde Einkommen, das vor oder nach Zeiträumen erzielt wird, für die Anspruch auf Familienbeihilfe besteht; hiebei bleibt das zu versteuernde Einkommen für Zeiträume nach § 2 Abs. 1 lit. d unberücksichtigt,
+- b) Entschädigungen aus einem anerkannten Lehrverhältnis,
+- c) Waisenpensionen und Waisenversorgungsgenüsse.
 (4) Als Vollwaisen gelten Personen, deren Vater verstorben, verschollen oder nicht festgestellt und deren Mutter verstorben, verschollen oder unbekannt ist.
 (5) Kinder, deren Eltern ihnen nicht überwiegend Unterhalt leisten und die sich nicht auf Kosten der Jugendwohlfahrtspflege oder der Sozialhilfe in Heimerziehung befinden, haben unter denselben Voraussetzungen Anspruch auf Familienbeihilfe, unter denen eine Vollwaise Anspruch auf Familienbeihilfe hat (Abs. 1 bis 3).
 
@@ -654,6 +651,11 @@ gewährleisten, auf Ansuchen fördern.
 <!-- {"label":"§ 39h","id":"NOR40013683","since":"2000-12-30","amended_by":"BGBl. I Nr. 142/2000"} -->
 
 § 39h. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen ist an den Bund für Zwecke der Gewährung von Förderungsmaßnahmen nach dem Studienförderungsgesetz 1992, BGBl. Nr. 305, in den Jahren 2002 und 2003 je ein Betrag von 200 Millionen Schilling zu zahlen.
+
+## § 39i
+<!-- {"label":"§ 39i","id":"NOR40013684","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
+
+§ 39i. Die Kosten für Forschungsförderungen und Forschungsaufträge, sowie sonstige wissenschaftliche Untersuchungen und Arbeiten im Interesse der Familien und Generationenbeziehungen sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu tragen.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12117660","since":"2000-01-01","amended_by":"BGBl. I Nr. 136/1999"} -->
