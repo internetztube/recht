@@ -6038,6 +6038,7 @@ Für den Vorsitzenden und die Vorsitzenden-Stellvertreter sind gleichzeitig mit 
 - 3. hinsichtlich der Vertreter von Dienstgebern der beim Versicherungsträger pflichtversicherten Dienstnehmer jenen Vereinen, zu deren Vereinszwecken die Wahrnehmung oder Förderung der Interessen auch solcher Dienstgeber gehört,
 - 4. hinsichtlich der Vertreter der im § 440a Abs. 1 Z 4 genannten Leistungsbezieher jenen Vereinen, die von ihrer Tätigkeit her dazu geeignet erscheinen, die Interessen dieses Personenkreises wahrzunehmen oder zumindest wirksam zu fördern.
 (3) Die Bestellungsvorschläge sind spätestens am Tag vor Beginn einer neuen Amtsdauer zugleich mit dem Nachweis der Voraussetzungen nach Abs. 2 beim Versicherungsträger einzubringen.
+(4) Scheidet ein Beiratsmitglied vor Ablauf der Amtsdauer der Verwaltungskörper aus seinem Amt, so hat der Vorstand des Versicherungsträgers den vorschlagsberechtigten Verein davon unverzüglich zu verständigen und aufzufordern, binnen vier Wochen ein neues Mitglied vorzuschlagen, das abweichend von Abs. 1 vom Vorstand ehestmöglich zu bestellen ist.
 
 ## § 440d
 <!-- {"label":"§ 440d","id":"NOR12093994","since":"1994-01-01"} -->
