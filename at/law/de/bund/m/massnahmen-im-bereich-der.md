@@ -19,11 +19,11 @@ language_status: "official"
 (2) Verschmelzungsbeschlüsse der Hauptversammlungen der sich vereinigenden Gesellschaften sind nicht erforderlich; ebenso entfällt ein Verschmelzungsvertrag. Ein Treuhänder gemäß § 226 Abs. 2 das Aktiengesetzes 1965 ist nicht zu bestellen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12153343","since":"1992-12-30"} -->
+<!-- {"label":"§ 2","id":"NOR12157537","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
 
 § 2. (1) Die neue Gesellschaft führt den Namen „Österreichische Autobahnen- und Schnellstraßen-Aktiengesellschaft'' und hat ihren Sitz in Salzburg. Ihr Grundkapital beträgt 1 444 Millionen Schilling.
 (2) Aktien an der Österreichischen Autobahnen- und Schnellstraßen-Aktiengesellschaft sind den Aktionären der sich vereinigenden Gesellschaften, nämlich dem Bund und den Ländern Kärnten, Oberösterreich, Salzburg, Steiermark und Wien, in einem Verhältnis vorbehalten, der ihrem Anteil am zusammengelegten Grundkapital der in § 1 Abs. 1 genannten Gesellschaften entspricht.
-(3) Den Ländern können weiters Aktien des Bundes zum Nominalwert veräußert werden, wobei dem Bund mindestens 51% und den Ländern zusammen höchstens 49% des Grundkapitals vorbehalten bleiben; hiebei können auch die in Abs. 2 nicht umfaßten Länder Burgenland und Niederösterreich einbezogen werden.
+(3) Den Ländern können weiters Aktien des Bundes zum Nominalwert veräußert werden, wobei dem Bund mindestens 51% und den Ländern zusammen höchstens 49% des Grundkapitals vorbehalten bleiben; hiebei können auch die in Abs. 2 nicht umfaßten Länder Burgenland und Niederösterreich einbezogen werden. Der Bund kann Aktien der Länder erwerben.
 (4) Mit der Eintragung der neuen Gesellschaft gehen die Dienstverhältnisse der Arbeitnehmer der verschmolzenen Gesellschaften mit allen Rechten und Pflichten auf die neue Gesellschaft über.
 
 ## § 3
@@ -40,11 +40,11 @@ language_status: "official"
 (3) Mit der Eintragung der neuen Gesellschaft gehen die Dienstverhältnisse der Arbeitnehmer der verschmolzenen Gesellschaften mit allen Rechten und Pflichten auf die neue Gesellschaft über.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12153346","since":"1992-12-30"} -->
+<!-- {"label":"§ 5","id":"NOR12157538","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
 
 § 5. (1) Die Hauptversammlung der Österreichischen Autobahnen- und Schnellstraßen-Aktiengesellschaft und die Hauptversammlung der Alpen Straßen Aktiengesellschaft haben jeweils die Satzung der Gesellschaft festzulegen, ohne daß es einer Zustimmung der Hauptversammlungen der sich vereinigenden Gesellschaften bedarf.
 (2) Der Vorstand der Österreichischen Autobahnen- und Schnellstraßen-Aktiengesellschaft beziehungsweise der Vorstand der Alpen Straßen Aktiengesellschaft haben die Gesellschaft bei dem Gericht, in dessen Sprengel sie ihren Sitz hat, zur Eintragung in das Firmenbuch anzumelden.
-(3) Die Wählbarkeit als Vorsitzender des Aufsichtsrates ist den vom Bund nominierten Vertretern vorbehalten. Die Zuständigkeit der Hauptversammlung zur Entscheidung über Fragen der Geschäftsführung gemäß § 103 Abs. 2 Aktiengesetz 1963 tritt bereits über Verlangen der Mehrheit der vom Bund nominierten Aufsichtsratsmitglieder ein.
+(3) Die Wählbarkeit als Vorsitzender des Aufsichtsrates ist den von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft nominierten Vertretern vorbehalten. Die Zuständigkeit der Hauptversammlung zur Entscheidung über Fragen der Geschäftsführung gemäß § 103 Abs. 2 Aktiengesetz 1963 tritt bereits über Verlangen der Mehrheit der von der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft nominierten Aufsichtsratsmitglieder ein.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12153347","since":"1992-12-30"} -->
@@ -82,12 +82,12 @@ zukommen.
 § 9. Den Gesellschaften (§§ 1 und 3) kann die Errichtung, Erhaltung und Verwaltung von Bundesautobahnen und Bundesschnellstraßen (Verzeichnisse 1 und 2 des Bundesstraßengesetzes 1971, BGBl. Nr. 286, zuletzt geändert durch BGBl. Nr. 420/1992) einschließlich der für deren Betrieb erforderlichen Anlagen durch Verordnung übertragen werden. In der Verordnung ist ein unmittelbarer Kostenersatz durch den Bund vorzusehen, soweit nicht eine Deckung aus laufenden Mauteinnahmen aus der übertragenen Strecke gegeben ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12153351","since":"1992-12-30"} -->
+<!-- {"label":"§ 10","id":"NOR12157539","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
 
 § 10. (1) Die Gesellschaften (§§ 1 und 3) sind nach betriebswirtschaftlichen Grundsätzen unter Wahrung des öffentlichen Interesses zu führen.
-(2) Die Gesellschaften (§§ 1 und 3) haben ein Erhaltungskonzept auszuarbeiten; eine Kostenrechnung für den Bereich der Erhaltung und Verwaltung ist vorzusehen. Ferner haben die Gesellschaften dem Bundesminister für wirtschaftliche Angelegenheiten jährlich zeitgerecht Kostenpläne für die Planung, den Bau, die Erhaltung und die Verwaltung zur Genehmigung vorzulegen.
+(2) Die Gesellschaften (§§ 1 und 3) haben ein Erhaltungskonzept auszuarbeiten; eine Kostenrechnung für den Bereich der Erhaltung und Verwaltung ist vorzusehen. Ferner haben die Gesellschaften der Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft jährlich zeitgerecht Kostenpläne für die Planung, den Bau, die Erhaltung und die Verwaltung zur Genehmigung vorzulegen.
 (3) Der Bundesminister für wirtschaftliche Angelegenheiten hat gegenüber den Gesellschaften (§§ 1 und 3) die für die technische Durchführung sowie die bei der Vergabe von öffentlichen Bauaufträgen (insbesondere die Vergabeordnung für öffentliche Bauaufträge einschließlich der Bestimmungen über die Vergabekontrollkommission) geltenden Grundsätze entsprechend den im Bereich der Wirtschaftsverwaltung des Bundes anzuwendenden Vorschriften festzulegen.
-(4) Der Bundesminister für wirtschaftliche Angelegenheiten hat den Gesellschaften (§§ 1 und 3) gegenüber die erforderlichen Zielvorgaben zu setzen, eine begleitende Kontrolle hinsichtlich der Maßnahmen der Gesellschaften einschließlich der Planungsmaßnahmen durchzuführen sowie eine Koordinierung der Tätigkeit der Gesellschaften (§§ 1 und 3) vorzunehmen.
+(4) Der (Anm.: richtig: Die) Autobahnen- und Schnellstraßen-Finanzierungs-Aktiengesellschaft hat den Gesellschaften (§§ 1 und 3) gegenüber die erforderlichen Zielvorgaben zu setzen, eine begleitende Kontrolle hinsichtlich der Maßnahmen der Gesellschaften einschließlich der Planungsmaßnahmen durchzuführen sowie eine Koordinierung der Tätigkeit der Gesellschaften (§§ 1 und 3) vorzunehmen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12153352","since":"1992-12-30"} -->
@@ -103,11 +103,10 @@ zukommen.
 (2) Die Gesellschaften (§§ 1 und 3) sind berechtigt, nicht rückzahlbare Zuschüsse, die für die Zwecke des Baues und der Erhaltung der durch dieses Bundesgesetz betroffenen Bundesstraßen von wem immer gewährt werden, entgegenzunehmen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR12156072","since":"1995-05-05","amended_by":"BGBl. Nr. 297/1995"} -->
+<!-- {"label":"§ 13","id":"NOR12157540","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
 
 § 13. (1) Die auf Grund der Verschmelzung nach den §§ 1 und 3 verwirklichten Erwerbsvorgänge sind von der Grunderwerbsteuer befreit. Die Verschmelzung nach den §§ 1 und 3 gilt nicht als steuerbarer Umsatz im Sinne des Umsatzsteuergesetzes 1972.
-(2) Die Gesellschaften (§§ 1 und 3) sind von den bundesgesetzlich geregelten Abgaben vom Einkommen, vom Vermögen und von der Gewerbesteuer nach dem Gewerbeertrag befreit, soweit sich ihre Tätigkeit auf die Durchführung der ihnen gesetzlich zugewiesenen Aufgaben beschränkt. Die Umsätze der Gesellschaften sind, soweit sie mit der Errichtung, Verwaltung und Erhaltung von Bundesstraßen im Zusammenhang stehen, für deren Benützung kein Entgelt (Maut) zu entrichten ist, von der Umsatzsteuer befreit.
-(3) (Grundsatzbestimmung) Auf Grund von bundesgesetzlichen Bestimmungen eingehobene Entgelte oder Abgaben für die Benützung von Bundesstraßen dürfen nicht mit landesgesetzlich geregelten Abgaben belastet werden. Die Ausführungsgesetze der Länder sind binnen sechs Monaten vom Tag des Inkrafttretens des Bundesfinanzgesetzes 1995, BGBl. Nr. 283, zu erlassen.
+(2) (Grundsatzbestimmung) Auf Grund von bundesgesetzlichen Bestimmungen eingehobene Entgelte oder Abgaben für die Benützung von Bundesstraßen dürfen nicht mit landesgesetzlich geregelten Abgaben belastet werden. Die Ausführungsgesetze der Länder sind binnen sechs Monaten vom Tag des Inkrafttretens des Bundesfinanzgesetzes 1995, BGBl. Nr. 283, zu erlassen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12153355","since":"1992-12-30"} -->
@@ -132,3 +131,8 @@ abgeändert.
 <!-- {"label":"§ 16","id":"NOR12153357","since":"1992-12-30"} -->
 
 § 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich des § 9 der Bundesminister für wirtschaftliche Angelegenheiten im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich des § 2 Abs. 3, des § 4 Abs. 2 letzter Satz und des § 12 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für wirtschaftliche Angelegenheiten und hinsichtlich des § 13 der Bundesminister für Finanzen betraut.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR12157541","since":"1997-01-01","amended_by":"BGBl. I Nr. 113/1997"} -->
+
+§ 17. Die mit dem Infrastrukturfinanzierungsgesetz 1997 bewirkten Änderungen dieses Bundesgesetzes treten mit 1. Jänner 1997 in Kraft.
