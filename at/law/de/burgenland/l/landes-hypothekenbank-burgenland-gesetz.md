@@ -62,13 +62,6 @@ language_status: "official"
 **Abgabenbefreiung**
 In den Angelegenheiten dieses Gesetzes sind keine landesgesetzlich geregelten Verwaltungsabgaben zu entrichten.
 
-## § 6
-<!-- {"label":"§ 6","id":"LBG40017706","since":"1998-09-26"} -->
-
-**II. Abschnitt**
-**§ 6**
-(Anm.: Aufgehoben mit LGBl. Nr. 63/1998)
-
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40008825","since":"1998-09-26","amended_by":"LGBl. Nr. 63/1998"} -->
 
