@@ -3059,56 +3059,6 @@ Im Fristenvormerk, der für mehrere Jahre anzulegen ist, sind alle einzuhaltende
 (1) Der Leiter der Verwahrungsabteilung oder der von ihm damit betraute Beamte hat die Tätigkeit der Verwahrungsbeamten ständig zu überwachen und sich von der richtigen Verwahrung der erlegten Wertstücke und der Vollständigkeit der Massen von Zeit zu Zeit zu überzeugen. Er hat auch die Vollständigkeit des Hinterlegungsmassebuches an Hand des Namenverzeichnisses zu überprüfen.
 (2) Der Präsident des Oberlandesgerichtes oder ein von ihm damit betrauter Richter prüft mindestens einmal im Jahr die Geschäftsführung der Verwaltungsabteilung und die bei ihr erliegenden Massen; ebenso hat der Revisor beim Oberlandesgericht (§ 280) eine solche Prüfung mindestens zweimal im Jahr vorzunehmen.
 
-## § 344
-<!-- {"label":"§ 344","id":"NOR12004189","since":"1953-01-01"} -->
-
-**7. Kapitel.**
-Heimfall unbehobener gerichtlicher Verwahrnisse.
-**Allgemeine Bestimmungen.**
-§ 344. (1) Verwahrnisse werden zugunsten des Bundesschatzes als heimfällig erklärt, wenn sie innerhalb von 30 Jahren nicht ausgefolgt werden. Die Frist beginnt für Verwahrnisse, die nach den bestehenden Vorschriften aus einem bestimmten Rechtsgrund, wie Sicherheitsleistungen, pflegschaftsbehördliche Obsorge, verwahrt bleiben müssen, mit dem Wegfall des Verwahrungsgrundes, sonst mit dem Tage des Erlages.
-(2) Die Bestimmungen über die Behandlung der Gegenstände, die mit strafbaren Handlungen zusammenhängen (§ 609), und über den Verfall der Haftkautionen (§§ 193, 401, 401a, 419 StPO.), bleiben unberührt. Wenn aber die nach der Strafprozeßordnung hinsichtlich dieser Beträge oder Gegenstände vorgesehenen Verfügungen unterbleiben und die Gegenstände oder ihr Erlös in gerichtlicher Verwahrung belassen werden, finden auch auf solche Erläge beim Zutreffen der sonstigen Voraussetzungen die Vorschriften über den Heimfall Anwendung.
-
-## § 345
-<!-- {"label":"§ 345","id":"NOR12004190","since":"1953-01-01"} -->
-
-§ 345. (1) Die Verwahrungsabteilungen und das Postsparkassenamt haben von fünf zu fünf Jahren Verzeichnisse sämtlicher seit 30 Jahren - vom Erlagstag an gerechnet - bei ihnen erliegenden Verwahrnisse den zuständigen Gerichten behufs allfälliger Einleitung des Heimfallsverfahrens zu übersenden oder eine Fehlanzeige zu erstatten. Kommt dieses Verzeichnis oder die Fehlanzeige dem Gericht nicht bis längstens Ende September des betreffenden Jahres zu, so hat es die säumigen Stellen zur Berichterstattung aufzufordern. Die Fristen sind in Vormerkung zu halten.
-(2) In den Verzeichnissen, die nach den zur Verfügung über die Verwahrnisse berechtigten Gerichten getrennt anzulegen sind, sind die Bezeichnung der Masse, das Aktenzeichen der Verwahrungsabteilung und des Verwahrschaftsgerichtes, der Erlagstag, der Erleger und der Gegenstand des Erlages sowie nach Tunlichkeit dessen Wert anzugeben.
-
-## § 346
-<!-- {"label":"§ 346","id":"NOR12004191","since":"1953-01-01"} -->
-
-**Heimfallsverfahren.**
-§ 346. (1) Der Heimfall wird vom Verwahrschaftsgericht im Verfahren außer Streitsachen ausgesprochen. Das Verfahren ist von Amts wegen einzuleiten, wenn das Gericht zur Kenntnis von heimfallsreifen Verwahrnissen gelangt. Bei Gerichtshöfen entscheidet ein damit betrautes Mitglied des Gerichtes als Einzelrichter.
-(2) Das Verwahrschaftsgericht hat die Berechtigten durch ein an der Gerichts- und Gemeindetafel anzuschlagendes, bei Verwahrnissen im Werte über 400 S auch durch ein in die für amtliche Verlautbarungen dieses Gerichtes bestimmte Zeitung aufzunehmendes Edikt, aufzufordern, ihre Ansprüche auf Ausfolgung binnen sechs Monaten bei Gericht geltend zu machen. In einem Edikt können mehrere Massen zusammengefaßt werden. Sind Personen, von denen oder für die der Erlag gemacht wurde, bekannt, so ist ihnen die Ediktaufforderung zuzustellen. Die Kosten der Einschaltung sind von den Parteien und dem Bundesschatz nach Verhältnis der ihnen zukommenden Anteile an den Verwahrnissen zu tragen. Die von den Parteien zu ersetzenden Einschaltungskosten werden vom Bund vorschußweise entrichtet und sind durch Abzug von dem den Parteien zukommenden Anteil der Verwahrnisse oder nach den Bestimmungen des GEG. 1948 und der §§ 209 ff. einzubringen.
-(3) Sollen Verwahrnisse der Partei ausgefolgt werden, so ist vor der Entscheidung des Gerichtes der Finanzprokuratur Gelegenheit zur Äußerung zu geben.
-
-## § 347
-<!-- {"label":"§ 347","id":"NOR12004192","since":"1953-01-01"} -->
-
-§ 347. (1) Der Beschluß, womit der Heimfall ausgesprochen wird, ist der Verwahrungsabteilung (dem Postsparkassenamt), der örtlich zuständigen Finanzlandesdirektion, den Personen, die einen Anspruch auf das Verwahrnis erhoben haben und, wo die Verwahrnisse zum Teil dem Bund, zum Teil einer Partei zugesprochen wurden, auch der Finanzprokuratur zuzustellen, sofern sie nicht darauf verzichtet hat. Eine weitere Ausfertigung ist zu den Akten des Verwahrschaftsgerichtes zu nehmen.
-(2) Gegen diesen Beschluß stehen den Beteiligten die nach dem Verfahren außer Streitsachen zulässigen Rechtsmittel zu.
-(3) Die heimfällig erklärten Verwahrnisse sind nach Rechtskraft des Beschlusses von der Verwahrungsabteilung (dem Postsparkassenamt) der zuständigen Finanzlandesdirektion zu übersenden (überweisen).
-
-## § 348
-<!-- {"label":"§ 348","id":"NOR12004193","since":"1953-01-01"} -->
-
-**8. Kapitel.**
-Geringwertige gerichtliche Verwahrnisse.
-§ 348. Allgemeine Bestimmungen.
-(1) Bei den Verwahrungsabteilungen erliegende Geldbeträge, die während des letzten Jahres 20 S nicht überstiegen haben, sind am Schlusse des Jahres vom Verwahrschaftsgericht zum Bundesschatz einzuziehen. Bei Sicherstellungen sowie Erlägen nach § 1425 ABGB. beginnt diese Frist erst mit Wegfall des Verwahrungsgrundes. § 344 Abs. 2 ist anzuwenden.
-(2) Die Verwahrungsabteilungen haben alljährlich Verzeichnisse dieser geringwertigen Gelderläge anzulegen und dem Verwahrschaftsgericht zu übersenden. In diesen Verzeichnissen sind die Bezeichnung der Masse, das Aktenzeichen der Verwahrungsabteilung und des Verwahrschaftsgerichtes, der Erlagstag und die Höhe des Betrages anzugeben.
-(3) Gehört der Betrag zu einer Masse, in der noch andere Verwahrnisse erliegen, so finden die Bestimmungen der Abs. 1 und 2 keine Anwendung.
-
-## § 349
-<!-- {"label":"§ 349","id":"NOR12004194","since":"1953-01-01"} -->
-
-§ 349. Verfahren.
-(1) Über die Einziehung entscheidet das Verwahrschaftsgericht im Verfahren außer Streitsachen, und zwar auch beim Gerichtshof durch Einzelrichter. Über alle in das Verzeichnis aufgenommenen Erläge ist vom Gericht tunlichst gemeinsam Beschluß zu fassen. Er hat ohne Beteiligung der Parteien auf Grund der Aktenlage zu ergeben. Der Zustellung einer schriftlichen Ausfertigung an die Berechtigten bedarf es nicht. Eine Aufforderung der Parteien zur Behebung findet vor der Einziehung nicht statt, doch sollen die Beteiligten nach Möglichkeit bei sich ergebender Gelegenheit auf die bevorstehende Einziehung aufmerksam gemacht werden. Ist eine größere Anzahl geringwertiger Erläge einzuziehen, so kann hievon auch durch einen Anschlag an der Gerichtstafel und an der Gemeindetafel aufmerksam gemacht werden.
-(2) Einem begründet erkannten Antrag auf Ausfolgung ist bis zum Ausspruch über die Einziehung stattzugeben.
-(3) Der Einziehungsbeschluß ist der Verwahrungsabteilung und der örtlich zuständigen Finanzlandesdirektion zuzustellen.
-(4) Die eingezogenen Beträge sind von der Verwahrungsabteilung der zuständigen Finanzlandesdirektion zu überweisen.
-(5) Dem Berechtigten steht binnen zehn Jahren nach der Einziehung ein Anspruch auf Auszahlung des Geldbetrages gegen den Bundesschatz zu. Der Anspruchswerber hat den Bund im Wege der Finanzlandesdirektion zunächst zur freiwilligen Anerkennung des erhobenen Anspruches aufzufordern. Kommt dem Anspruchswerber die Erklärung über sein Begehren nicht binnen drei Monaten zu oder wird der Ersatz ganz oder teilweise verweigert, so kann er den Anspruch durch Klage gegen den Bund geltend machen.
-
 ## § 350
 <!-- {"label":"§ 350","id":"NOR12004195","since":"1953-01-01"} -->
 
