@@ -13,7 +13,7 @@ language_status: "official"
 # Ausländerbeschäftigungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40017493","since":"2001-03-14","amended_by":"BGBl. II Nr. 124/2001"} -->
+<!-- {"label":"§ 1","id":"NOR40017494","since":"2001-04-01","amended_by":"BGBl. II Nr. 124/2001"} -->
 
 § 1. Vom Geltungsbereich des Ausländerbeschäftigungsgesetzes sind ausgenommen:
 - 1. das ausländische Personal des auf Grund eines Übereinkommens zwischen den Vereinten Nationen und der Österreichischen Bundesregierung errichteten Europäischen Zentrums für Ausbildung und Forschung auf dem Gebiet der sozialen Wohlfahrt (BGBl. Nr. 31/1982) hinsichtlich seiner wissenschaftlichen, pädagogischen, kulturellen und sozialen Tätigkeiten im Rahmen dieses Zentrums;
@@ -46,7 +46,8 @@ Institut für den Donauraum,
 Wissenschaftliche Landesakademie für Niederösterreich in Krems, Forschungsinstitut für molekulare Pathologie GmbH., Fonds zur Förderung der wissenschaftlichen Forschung, International Helsinki Federation for Human Rights, Polnische Akademie der Wissenschaften - Wissenschaftliches Zentrum in Wien;
 - 9. Ausländer hinsichtlich ihrer Lehr- oder Forschungstätigkeit an Einrichtungen zur Durchführung von Fachhochschul-Studiengängen gemäß dem Bundesgesetz über Fachhochschul-Studiengänge, BGBl. Nr. 340/1993;
 - 10. Ausländer hinsichtlich ihrer militärfachlichen Tätigkeit an einer Dienststelle des Bundesministeriums für Landesverteidigung;
-- 11. Ausländer hinsichtlich ihrer wissenschaftlichen oder pädagogischen Tätigkeit oder im Rahmen ihrer Ausbildung an der Diplomatischen Akademie.
+- 11. Ausländer hinsichtlich ihrer wissenschaftlichen oder pädagogischen Tätigkeit oder im Rahmen ihrer Ausbildung an der Diplomatischen Akademie;
+- 12. Ausländer zwischen 18 und 28 Jahren für eine sechs Monate dauernde Tätigkeit als Au-Pair-Kraft, sofern diese Tätigkeit von der Gastfamilie der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice zwei Wochen vor Beginn der Tätigkeit angezeigt wurde und die Geschäftsstelle eine Anzeigebestätigung ausgestellt hat. Die Anzeigebestätigung ist binnen zweier Wochen auszustellen, wenn die Au-Pair-Kraft erlaubt vermittelt wurde, sie in den letzten fünf Jahren insgesamt nicht länger als ein Jahr als Au-Pair-Kraft in Österreich beschäftigt war und die Gewähr gegeben ist, dass der wahre wirtschaftliche Gehalt der beabsichtigten Tätigkeit dem einer Au-Pair-Tätigkeit entspricht. Nach Ablauf dieser Frist darf die Beschäftigung auch vor Ausstellung der Anzeigebestätigung aufgenommen werden. Wird die Ausstellung der Anzeigebestätigung nach Ablauf dieser Frist abgelehnt, ist die bereits begonnene Beschäftigung umgehend, spätestens jedoch binnen einer Woche nach Zustellung der Ablehnung, zu beenden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40017497","since":"2001-03-14","amended_by":"BGBl. II Nr. 124/2001"} -->
