@@ -687,7 +687,7 @@ auf den zweitnächsten Werktag zu vertagen.
 (2) Unbeschadet der Bestimmungen des Abs. 1 ist es keinem in der Sitzung anwesenden Abgeordneten gestattet, sich der Stimme zu enthalten. Dies gilt auch für Abgeordnete, die Mitglieder der Bundesregierung oder Staatssekretäre sind.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR12012471","since":"1989-01-01","amended_by":"BGBl. Nr. 720/1988"} -->
+<!-- {"label":"§ 69","id":"NOR12012591","since":"1989-07-01","amended_by":"BGBl. Nr. 720/1988"} -->
 
 **X. Besondere Bestimmungen über die Behandlung von Gesetzesvorschlägen**
 **§ 69**
@@ -1013,15 +1013,52 @@ Der Nationalrat ist befugt, die Geschäftsführung der Bundesregierung zu überp
 (6) Der Rechnungshof hat dem Nationalrat über die Durchführung der Gebarungsüberprüfung gemäß Abs. 1 oder Abs. 2 zu berichten.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR12008375","since":"1975-10-01"} -->
+<!-- {"label":"§ 100","id":"NOR12012515","since":"1989-07-01","amended_by":"BGBl. Nr. 720/1988"} -->
 
-**XVI. Eingaben an den Nationalrat**
-**§ 100**
-(1) Eingaben an den Nationalrat bilden nur dann einen Gegenstand der Verhandlung (§ 21), wenn sie von einem Abgeordneten überreicht werden (Petitionen). Der Präsident weist Petitionen mit Rücksicht auf ihren Inhalt denjenigen Ausschüssen zu, die zur Vorberatung verwandter Gegenstände eingesetzt sind.
-(2) Eingaben, die nicht von einem Abgeordneten überreicht wurden, sind vom Präsidenten als zur Verhandlung durch den Nationalrat ungeeignet zurückzustellen.
-(3) Abweichend von der Bestimmung des § 23 Abs. 3 kann der Präsident bei Vorliegen triftiger Gründe verfügen, daß eine Petition vervielfältigt und an die Abgeordneten verteilt wird.
-(4) Der Vorberatung durch den Ausschuß folgen die Debatte und Abstimmung gemäß den Allgemeinen Bestimmungen über die Geschäftsbehandlung in den Sitzungen des Nationalrates.
-(5) Petitionen, über welche innerhalb von sechs Monaten nach der Zuweisung vom Ausschuß kein Bericht erstattet wurde, sind vom Präsidenten an das jeweils zuständige Mitglied der Bundesregierung zur geeigneten Verfügung weiterzuleiten.
+**XVI. Parlamentarische Petitionen und parlamentarische Bürgerinitiativen**
+§ 100. (1) Dem Nationalrat unterbreitete Anliegen sind nur zu verhandeln, wenn sie schriftlich vorgelegt werden, sich auf eine Angelegenheit beziehen, die in Gesetzgebung oder Vollziehung Bundessache ist, und
+- 1. als Petitionen von einem Mitglied des Nationalrates überreicht oder
+- 2. als Bürgerinitiativen von mindestens 500 österreichischen Staatsbürgern, die im Zeitpunkt der Unterstützung das 19. Lebensjahr vollendet haben, unterstützt worden sind.
+(2) Die Unterstützung einer Bürgerinitiative erfolgt durch eigenhändige Angabe von Namen, Adresse, Geburtsdatum und Datum der Unterstützung sowie durch die Unterschrift des Unterstützenden. Der Erstunterzeichner einer Bürgerinitiative muß in der Wählerevidenz eingetragen sein.
+(3) Eine Bürgerinitiative ist der Parlamentsdirektion durch den Erstunterzeichner vorzulegen, wobei dieser seinen ordentlichen Wohnsitz nachzuweisen hat. Die Parlamentsdirektion hat zu überprüfen, ob die Eintragung des Erstunterzeichners in der Wählerevidenz gegeben ist; eine Überprüfung der für die Unterstützer geforderten Voraussetzungen kann auf Anordnung des Präsidenten stattfinden, der die Art und Weise derselben bestimmt.
+(4) Der Präsident weist Petitionen und Bürgerinitiativen, die die Voraussetzungen der Abs. 1 bis 3 erfüllen, dem Ausschuß für Petitionen und Bürgerinitiativen zu. Anläßlich der Überreichung von Petitionen kann jedoch das betreffende Mitglied des Nationalrates dem Ausschuß für Petitionen und Bürgerinitiativen vorschlagen, die Zuweisung derselben an einen anderen Ausschuß zu veranlassen.
+(5) Petitionen und Bürgerinitiativen liegen in der Parlamentsdirektion zur Einsichtnahme auf und werden an die Mitglieder und Ersatzmitglieder des Ausschusses, dem sie zugewiesen wurden, verteilt. Der Präsident kann von der Vervielfältigung zur Gänze oder hinsichtlich bestimmter Teile nach Rücksprache mit den Mitgliedern der Präsidialkonferenz absehen, wenn dies die gebotene Rücksicht auf eine sparsame und zweckmäßige Verwaltung notwendig erscheinen läßt. Der Präsident kann, wenn er dies aus triftigen Gründen für erforderlich hält, jedoch auch die Verteilung an alle Abgeordneten verfügen.
+
+## § 100a
+<!-- {"label":"§ 100a","id":"NOR12012517","since":"1989-07-01","amended_by":"BGBl. Nr. 720/1988"} -->
+
+§ 100a. Für das Verfahren im Ausschuß für Petitionen und Bürgerinitiativen sind die Vorschriften über die Bildung der Ausschüsse und die Geschäftsbehandlung in deren Sitzungen sowie über die Berichterstattung derselben mit Maßgabe der folgenden Bestimmungen anzuwenden.
+
+## § 100b
+<!-- {"label":"§ 100b","id":"NOR12012519","since":"1989-07-01","amended_by":"BGBl. Nr. 720/1988"} -->
+
+§ 100b. (1) Der Ausschuß für Petitionen und Bürgerinitiativen hält in jeder Sitzung eine Besprechung des Einlaufes ab; zu diesem Zweck kann der Obmann auch eine eigene Sitzung anberaumen. In diesem Verfahrensabschnitt kann der Ausschuß
+- 1. beschließen,
+  - a) von der Verhandlung sogleich Abstand zu nehmen, wenn er die Auffassung vertritt, daß der Gegenstand zur weiteren Behandlung offenkundig ungeeignet ist, oder
+  - b) den Gegenstand der Volksanwaltschaft zur weiteren Behandlung zu übermitteln oder
+  - c) den Präsidenten zu ersuchen, den Gegenstand einem anderen Ausschuß zuzuweisen,
+und
+- 2. auch bereits Beschlüsse gemäß Abs. 2 beziehungsweise § 40 Abs. 1 fassen.
+In den Fällen der Z 1 lit. a und b hat der Ausschuß dem Nationalrat im Sinne des § 100c Abs. 3 Z 3 zu berichten.
+(2) Im Zuge seiner Vorberatung kann der Ausschuß für Petitionen und Bürgerinitiativen
+- 1. die Einholung von Stellungnahmen der Bundesregierung beziehungsweise einzelner ihrer Mitglieder sowie der Volksanwaltschaft durch den Präsidenten beschließen und allenfalls eine diesbezügliche Frist setzen,
+- 2. beschließen, ob und an welchen Teilen der Verhandlungen der Erstunterzeichner, die Mitglieder der Volksanwaltschaft beziehungsweise informierte Vertreter von Mitgliedern der Bundesregierung oder der Volksanwaltschaft teilnehmen und in der Debatte das Wort ergreifen können.
+
+## § 100c
+<!-- {"label":"§ 100c","id":"NOR12012521","since":"1989-07-01","amended_by":"BGBl. Nr. 720/1988"} -->
+
+§ 100c. (1) Am Schluß der Verhandlungen kann der Ausschuß für Petitionen und Bürgerinitiativen beschließen, den Präsidenten zu ersuchen, den Gegenstand — allenfalls unter Anschluß einer Empfehlung des Ausschusses über Art beziehungsweise Inhalt der Erledigung — einem anderen Ausschuß zuzuweisen.
+(2) Hinsichtlich der Berichterstattung an den Nationalrat kann der Ausschuß für Petitionen und Bürgerinitiativen entweder beschließen, über eine Petition beziehungsweise Bürgerinitiative gesondert zu berichten oder mehrere gemeinsam in einem Sammelbericht zusammenzufassen. Die Stellung Selbständiger Anträge gemäß § 27 ist nicht zulässig.
+(3) Der Bericht gemäß Abs. 2 hat in jedem Fall einen Antrag an den Nationalrat zu enthalten, und zwar den Gegenstand
+- 1. an die Bundesregierung oder einzelne ihrer Mitglieder zur geeigneten Verfügung weiterzuleiten oder
+- 2. der Volksanwaltschaft zur weiteren Behandlung zu übermitteln oder
+- 3. durch Kenntnisnahme des Ausschußberichtes zu erledigen.
+(4) Für die Verhandlung im Plenum gelten die allgemeinen Bestimmungen über die Geschäftsbehandlung in den Sitzungen des Nationalrates mit der Maßgabe, daß Abänderungs- und Zusatzanträge über Abs. 3 Z 1 bis 3 nicht hinausgehen dürfen und die Abstimmung über die in einem Sammelbericht gemäß Abs. 2 gestellten Anträge, soweit nicht Abänderungs- oder Zusatzanträge vorliegen, unter einem erfolgt. Zu Berichten im Sinne des § 100b Abs. 1 Z 1 lit. a und b ist die Stellung von Abänderungs- und Zusatzanträgen nicht zulässig.
+
+## § 100d
+<!-- {"label":"§ 100d","id":"NOR12012523","since":"1989-07-01","amended_by":"BGBl. Nr. 720/1988"} -->
+
+§ 100d. Der Parlamentsdirektion obliegt die Erteilung von Auskünften über die formalen Voraussetzungen für die Einbringung von Bürgerinitiativen; sie hat den Erstunterzeichner (§ 100 Abs. 2 und 3) auf dessen Anfrage über den Stand des parlamentarischen Verfahrens zu informieren und ihn von der Art der Erledigung in Kenntnis zu setzen.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR12008376","since":"1975-10-01"} -->
