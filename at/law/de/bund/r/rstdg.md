@@ -409,6 +409,44 @@ Nebenbeschäftigung.
 Anzeige der Verehelichung.
 § 64. Verehelicht sich der Richter, so hat er dies binnen zwei Wochen seiner Dienststelle anzuzeigen.
 
+## § 71
+<!-- {"label":"§ 71","id":"NOR12094629","since":"1977-01-01","amended_by":"BGBl. Nr. 381/1977"} -->
+
+Urlaubsanspruch.
+§ 71. (1) Der Richter hat in jedem Kalenderjahr Anspruch auf einen Erholungsurlaub.
+(2) Dem Richter kann bei Vorliegen besonders berücksichtigungswürdiger Umstände auf seinen Antrag der Verbrauch des ganzen oder eines Teiles des im nächsten Kalenderjahr gebührenden Urlaubes gewährt werden.
+(3) Die kalendermäßige Festlegung des Erholungsurlaubes ist unter Berücksichtigung der dienstlichen Interessen und der persönlichen Interessen des Richters so vorzunehmen, daß der Erholungsurlaub nach Möglichkeit ungeteilt verbraucht werden kann.
+
+## § 72b
+<!-- {"label":"§ 72b","id":"NOR12094632","since":"1977-01-01","amended_by":"BGBl. Nr. 381/1977"} -->
+
+Erkrankung während des Erholungsurlaubes
+§ 72b. (1) Erkrankt der Richter während des Erholungsurlaubes, ohne dies vorsätzlich oder grob fahrlässig herbeigeführt zu haben, so sind auf Werktage fallende Tage der Erkrankung, an denen der Richter durch die Erkrankung dienstunfähig war, auf das Urlaubsausmaß nicht anzurechnen, wenn die Erkrankung länger als drei Kalendertage gedauert hat.
+(2) Der Richter hat der Dienststelle, die den Erholungsurlaub festlegt, nach dreitägiger Krankheitsdauer die Erkrankung unverzüglich mitzuteilen. Ist dies aus Gründen, die nicht vom Richter zu vertreten sind, nicht möglich, so gilt die Mitteilung als rechtzeitig, wenn sie unmittelbar nach Wegfall des Hindernisgrundes nachgeholt wird. Beim Wiederantritt des Dienstes hat der Richter ohne schuldhafte Verzögerung ein ärztliches Zeugnis oder eine Bestätigung des zuständigen Krankenversicherungsträgers über Beginn und Dauer der Dienstunfähigkeit vorzulegen. Erkrankt der Richter während eines Erholungsurlaubes im Ausland, so ist dem ärztlichen Zeugnis eine behördliche Bestätigung darüber beizufügen, daß es von einem zur Ausübung des Arztberufes zugelassenen Arzt ausgestellt wurde. Eine solche behördliche Bestätigung ist nicht erforderlich, wenn die ärztliche Behandlung (stationär oder ambulant) in einer Krankenanstalt erfolgte und hiefür eine Bestätigung dieser Anstalt vorgelegt wird. Kommt der Richter diesen Verpflichtungen in zumutbarer Zeit und Weise nicht nach, so ist Abs. 1 nicht anzuwenden.
+(3) Erkrankt ein Richter, der während eines Erholungsurlaubes eine dem Erholungszwecke des Urlaubes widersprechende Erwerbstätigkeit ausübt, so ist Abs. 1 nicht anzuwenden, wenn die Erkrankung mit dieser Erwerbstätigkeit in ursächlichem Zusammenhang steht.
+(4) Die Bestimmungen der Abs. 1 bis 3 gelten auch für den Richter, der infolge eines Unfalles dienstunfähig war.
+
+## § 73
+<!-- {"label":"§ 73","id":"NOR12094633","since":"1977-01-01","amended_by":"BGBl. Nr. 381/1977"} -->
+
+Verfall des Erholungsurlaubes
+§ 73. Der Anspruch auf Erholungsurlaub verfällt, wenn der Erholungsurlaub nicht bis zum 31. Dezember des dem Urlaubsjahr folgenden Kalenderjahres verbraucht wird. Ist der Verbrauch bis zu diesem Zeitpunkt aus dienstlichen Gründen nicht möglich, so tritt der Verfall erst mit Ablauf des nächstfolgenden Kalenderjahres ein.
+
+## § 75a
+<!-- {"label":"§ 75a","id":"NOR12094636","since":"1977-01-01","amended_by":"BGBl. Nr. 381/1977"} -->
+
+Pflegeurlaub
+§ 75a. (1) Der Richter, der wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen nachweislich an der Dienstleistung verhindert ist, hat, unbeschadet der Bestimmung des § 74, Anspruch auf Pflegeurlaub. Dieser Pflegeurlaub darf im Kalenderjahr sechs Werktage nicht übersteigen.
+(2) Als nahe Angehörige im Sinne des Abs. 1 sind der Ehegatte und Personen anzusehen, die mit dem Richter in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Richter in Lebensgemeinschaft lebt.
+
+## § 76
+<!-- {"label":"§ 76","id":"NOR12094637","since":"1977-01-01","amended_by":"BGBl. Nr. 381/1977"} -->
+
+Unterbrechung des Erholungsurlaubes und Verhinderung des
+Urlaubsantrittes
+§ 76. (1) Die kalendermäßige Festlegung des Erholungsurlaubes schließt eine aus besonderen dienstlichen Rücksichten gebotene abändernde Verfügung nicht aus. Der Antritt oder die Fortsetzung des Erholungsurlaubes ist zu ermöglichen, sobald es der Dienst zuläßt.
+(2) Durch eine unvorhergesehene Rückberufung vom Erholungsurlaub verursachte Reisen gelten als Dienstreisen.
+
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12094639","since":"1962-05-01"} -->
 
