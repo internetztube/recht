@@ -2385,13 +2385,12 @@ vom 5. Mai 1942, DRGBl. I S. 261;
 § 273. Mit der Vollziehung dieses Bundesgesetzes ist, soweit in ihm nichts anderes bestimmt ist, das Bundesminsterium für Justiz betraut.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR12160207","since":"1983-01-01"} -->
+<!-- {"label":"Art. 5","id":"NOR12160368","since":"1998-01-10"} -->
 
 **Artikel V**
-**(Anm.: aus BGBl. Nr. 371/1982, zu § 95, BGBl. Nr. 98/1965)**
-(1) Dieses Bundesgesetz tritt mit dem 1. Jänner 1983 in Kraft.
-(2) Diesen Vorschriften widersprechende Bestimmungen der Satzung einer Aktiengesellschaft oder des Gesellschaftsvertrages einer Gesellschaft mit beschränkter Haftung treten gleichzeitig außer Kraft.
-(3) Sind bis 31. Dezember 1983 in den Fällen des § 95 Abs. 5 Z 1, 2 und 4 bis 6 des Aktiengesetzes 1965 und § 30 j Abs. 5 Z 1, 2 und 4 bis 6 des Gesetzes über Gesellschaften mit beschränkter Haftung keine Betragsgrenzen festgestellt worden, so sind ab diesem Zeitpunkt alle in den vorerwähnten Bestimmungen genannten Geschäfte der Zustimmung des Aufsichtsrats zu unterwerfen.
+**(Anm.: aus BGBl. I Nr. 11/1998, zu § 225g, BGBl. Nr. 98/1965)**
+(Anm.: Z 1 Änderung des § 225g)
+- 2. § 225g Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/1998 tritt am Tage nach der Auflösung der Wiener Börsekammer in Kraft.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR12160298","since":"1994-03-05"} -->
