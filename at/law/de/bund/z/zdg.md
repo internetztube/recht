@@ -889,9 +889,10 @@ Nichtbefolgen einer Weisung
 § 75. Die Handlungsfähigkeit des Zivildienstpflichtigen in allen nach diesem Bundesgesetz vorgesehenen Verfahren ist durch seine Minderjährigkeit nicht beschränkt. Gleiches gilt für die Abgabe der Erklärung gemäß § 2 Abs. 1 und im Verfahren nach § 5 Abs. 4.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR12063526","since":"1992-01-01","amended_by":"BGBl. Nr. 675/1991"} -->
+<!-- {"label":"§ 75a","id":"NOR40017161","since":"2001-04-01","amended_by":"BGBl. I Nr. 31/2001"} -->
 
-§ 75a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+§ 75a. (1) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+(2) Soweit in diesem Bundesgesetz auf das HGG 1992 verwiesen wird, gilt dies nach dessen Aufhebung als Verweis auf die entsprechenden Bestimmungen der Regelung der Bezüge und sonstigen Ansprüche im Präsenz- und Ausbildungsdienst.
 
 ## § 75b
 <!-- {"label":"§ 75b","id":"NOR12064634","since":"1994-01-01","amended_by":"BGBl. Nr. 187/1994"} -->
