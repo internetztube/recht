@@ -569,13 +569,17 @@ Die Prüfung hat in Anlehnung an DIN 53289 zu erfolgen. Anschließend an den Sch
   - b) es muß im abgeschälten Bereich das Schutzzeichen deutlich erkennbar beschädigt sein; dies ist nach Z 2 lit. b zu prüfen, dh. das Schutzzeichen muß bei visueller Prüfung nach Z 2 lit. c eindeutig sichtbar sein, oder es müssen durch Augenschein deutlich erkennbare Veränderungen des Folienkörpers (Risse, Schuppen an der Oberfläche der Folie, deutliche Verwerfungen, Stauchungen des Folienkörpers) aufgetreten sein.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40017978","since":"2001-04-25","amended_by":"BGBl. II Nr. 165/2001"} -->
+<!-- {"label":"Anl. 6","id":"NOR40050686","since":"2004-03-01","amended_by":"BGBl. II Nr. 101/2004"} -->
 
-**Anlage 6**
-**(§ 10)**
-**Katalog der Prüfpositionen**
-Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der Mängelgruppen. Die Entscheidung über die Zuordnung in die entsprechende Mängelgruppe liegt in der pflichtgemäßen Entscheidung des für die Prüfung oder Begutachtung verantwortlichen Organs.
-Prüfnummern für Formblatt
+Anlage 6
+(§ 10)
+Katalog der Prüfpositionen
+Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in
+eine der Mängelgruppen. Die Entscheidung über die Zuordnung in die
+entsprechende Mängelgruppe liegt in der pflichtgemäßen Entscheidung
+des für die Prüfung oder Begutachtung verantwortlichen Organs.
+Prüfnummern
+für Formblatt
 Anlage 1 Anlage 2 Position Zuordnung Anmerkung
 1 Mängelgruppe Bremsanlage
 1.1 Mechanischer Zustand und
@@ -716,10 +720,16 @@ arbeitet fehlerhaft SM
 Bremsflüssigkeit
 offensichtlich
 verschmutzt SM
-- Bremsflüssigkeit
-Siedepunkt (unter
-150 ºC bzw.
-Wasseranteil 2%) SM
+- Siedepunkt niedriger als
+180° C/Wassergehalt größer
+als 1,5% LM
+Siedepunkt niedriger als
+150° C/Wassergehalt größer
+als 2% SM
+Bremsflüssigkeit
+unbrauchbar (zB Verwendung
+nicht geeigneter
+Flüssigkeiten) GV
 1.1.11 621 Bremsleitungen
 Ausfall- oder
 Bruchgefahr GV
@@ -832,6 +842,7 @@ Vorwärtsfahrt nicht
 selbstlösend SM,GV
 Abreißseil schadhaft oder
 fehlt SM
+Betätigungsweg zu groß SM
 1.2 Betriebsbremse
 Wirkung und Wirksamkeit
 1.2.1 602 Wirkung (schrittweise
@@ -1112,7 +1123,7 @@ lenkbar GV
 Lagerung schadhaft oder
 zu großes Spiel SM
 Lenksäule gelockert oder
-Ausfallgefahr SM, GV
+Ausfallgefahr SM,GV
 Höhenverstellung nicht
 fixierbar SM
 Lenkkopflager-Gabelkopf-
@@ -1177,8 +1188,13 @@ GV
 Mängel an der
 Sonnenblende LM
 stark behindernde
-Aufkleber an Front- und
-Heckscheibe SM,VM
+Aufkleber an der Front- und
+den vorderen Seitenscheiben
+(bei mehr als 10% der
+Scheibenfläche oder bei
+weniger als 10% wenn im
+Hauptsichtbereich des
+Lenkers befindlich SM,VM
 Beeinträchtigung des
 Sichtfeldes durch
 Aufbauten SM,GV,
@@ -1198,15 +1214,23 @@ durch Folien oder Lacke
 (außer bei vorliegender
 Genehmigung) SM,VM
 Windschutzscheibe
-geringfügig gesprungen
-oder zerkratzt, außerhalb
-des Sichtfeldes des
-Fahrers LM
+außerhalb des
+Hauptsichtbereiches des
+Lenkers zerkratzt oder
+gesprungen LM,SM
 Heckscheibe u./o. hintere
 Seitenscheiben Sicht
 beeinträchtigt und
 zweiter Außenspiegel
 nicht vorhanden LM,VM
+Windschutzscheibe mit
+Folien oder Folienstreifen SM,GV,VM gilt auch
+beklebt für getönte
+Sonnenschutz-
+folien am
+oberen Bereich
+der Windschutz-
+scheibe
 3.3 241 Rückspiegel (Innen- oder
 Außenspiegel)
 fehlt oder nicht
@@ -1218,7 +1242,7 @@ Seite
 beobachtbar
 Risse oder Sprünge LM
 Spiegel beschädigt oder
-blind LM weniger als
+blind LM,SM mehr als
 10% der Fläche
 blind
 Spiegel durchgehend
@@ -1228,6 +1252,7 @@ großwinkeliger für Fahrzeuge
 Außenspiegel/ der Klassen N2
 Anfahrspiegel fehlt SM,VM 7,5 t, N3 und
 M3
+Genehmigungszeichen fehlt VM
 3.4 221 Scheibenwischer
 Wischer arbeitet zu
 schnell oder zu langsam SM
@@ -1237,7 +1262,8 @@ schadhaft SM
 Gestänge/Wischerachsen
 stark ausgeschlagen SM
 Heckscheibenwischer
-defekt oder unwirksam LM
+defekt, fehlt oder
+unwirksam LM
 3.5 221 Scheibenwascher
 (Windschutzscheibe)
 fehlt oder unwirksam SM
@@ -1271,6 +1297,10 @@ Scheinwerfer zu hoch oder
 zu niedrig SM
 Leuchtweitenregulierung
 defekt LM,SM
+Leuchtweitenregulierung
+fehlt/defekt bei
+Fahrzeugen mit
+Gasentladungsscheinwerfern SM
 4.1.3 102 Schalter
 beschädigt, LM
 Lichthupe defekt SM
@@ -1305,6 +1335,10 @@ Scheinwerfer desselben
 Paares mit Licht
 verschiedener Farbe SM,VM
 Abdeckung durch Anbauten SM,VM
+Scheinwerferreinigungsanlage
+fehlt/defekt bei
+Fahrzeugen mit
+Gasentladungsscheinwerfern SM
 4.2 Begrenzungs-, Umriß-,
 Seitenmarkierungs- und
 Schlußleuchten
@@ -1325,6 +1359,14 @@ Anbaugeräte oder
 Fahrzeugteile ragen um
 mehr als 40 cm seitlich
 über die Leuchten hinaus SM,VM
+bei Leuchten mit
+mehreren Lichtquellen:
+50% oder mehr der
+Lichtquellen ausgefallen SM
+bei Leuchten mit
+mehreren Lichtquellen:
+weniger als 50% der
+Lichtquellen ausgefallen LM
 4.2.2 103) Lichtfarbe und optischer
 Wirkungsgrad
 104) alle Begrenzungs- oder
@@ -1360,6 +1402,14 @@ ohne Funktion SM
 Sichtbereich
 beeinträchtigt durch
 Anbauten SM,VM
+bei Leuchten mit
+mehreren Lichtquellen:
+50% oder mehr der
+Lichtquellen ausgefallen SM
+bei Leuchten mit
+mehreren Lichtquellen:
+weniger als 50% der
+Lichtquellen ausgefallen LM
 4.3.2 107 Lichtfarbe und optischer
 Wirkungsgrad
 Farbe oder Glühlampen
@@ -1391,6 +1441,14 @@ Abdeckung durch Anbauten SM,VM
 Schaltfehler SM
 Warnblinklicht
 (Warnblinkanlage) LM,SM
+bei Leuchten mit
+mehreren Lichtquellen:
+50% oder mehr der
+Lichtquellen ausgefallen SM
+bei Leuchten mit
+mehreren Lichtquellen:
+weniger als 50% der
+Lichtquellen ausgefallen LM
 4.4.2 106 Lichtfarbe und optischer
 Wirkungsgrad
 Farbe nicht
@@ -1428,6 +1486,14 @@ Schaltfehler SM
 109 Nebelschlußleuchte
 keine Kontrolleuchte SM,VM
 109 Schaltfehler SM
+bei Leuchten mit
+mehreren Lichtquellen:
+50% oder mehr der
+Lichtquellen ausgefallen SM
+bei Leuchten mit
+mehreren Lichtquellen:
+weniger als 50% der
+Lichtquellen ausgefallen LM
 4.5.3 Lichtfarbe und optischer
 Wirkungsgrad
 109 Farbe nicht
@@ -1465,6 +1531,14 @@ Schaltung SM
 sonstige Mängel zB nicht
 vorschriftsmäßig LM,SM,
 VM
+bei Leuchten mit
+mehreren Lichtquellen:
+50% oder mehr der
+Lichtquellen ausgefallen SM
+bei Leuchten mit
+mehreren Lichtquellen:
+weniger als 50% der
+Lichtquellen ausgefallen LM
 4.6.2 110 Lichtfarbe und optischer
 Wirkungsgrad
 Farbe nicht
@@ -1783,11 +1857,11 @@ fehlt oder unbrauchbar SM
 6.1.7 Abschleppeinrichtung
 vo/hi
 fehlt oder unbrauchbar
-(falls erforderlich) VM
+(falls erforderlich) LM
 6.2 Führerhaus und Karosserie
 6.2.1 Allgemeiner Zustand
 351 gefährdende Fahrzeugteile
-innen oder außen LM,SM
+innen oder außen LM,SM,GV
 nicht genehmigte
 Veränderungen (Zu- oder
 Anbauten) VM
@@ -1887,7 +1961,7 @@ lose SM
 7.1.2 271 Zustand der Gurte
 fehlen oder unbrauchbar SM,VM
 beschädigt LM,SM
-unzul. Anbringung VM
+unzul. Anbringung VM,SM
 7.1.3 271 Betrieb
 Retraktor nicht
 funktionsfähig SM
@@ -1925,6 +1999,8 @@ falsche Lage der
 Betätigungsvorrichtung SM
 Rückfahrwarner ohne für Fahrzeuge der
 Funktion, fehlt SM Klassen N2, N3, M3
+Rückfahrwarner nicht
+rückschaltbar VM
 7.8 261 Geschwindigkeitsmesser
 funktionslos SM
 bei Krafträdern: Glas des
@@ -2022,6 +2098,7 @@ fehlt, gebrochen LM,SM
 Ladevorrichtung
 Prüfnachweis fehlt SM,VM
 offensichtliche Mängel LM,SM
+Tragfähigkeitsschild fehlt VM
 7.17 111 Anlaßvorrichtung
 ohne Funktion SM,GV
 7.18 342 Haltegriffe
@@ -2047,132 +2124,123 @@ nicht nachgewiesen VM
 Stand- und/oder
 Fahrgeräusch
 offensichtlich erheblich
-über dem zulässigen Wert SM
+über dem zulässigen Wert SM Nahfeldpegel
+(gemessen) um
+mehr als 6 dB(A)
+über dem
+genehmigten Wert
+GV Nahfeldpegel
+(gemessen) um
+mehr als 12 dB(A)
+über dem
+genehmigten Wert
 Sonstige lärmrelevante
 Bauteile schadhaft,
 fehlen SM
 Lärmarmnachweis fehlt
 oder abgelaufen VM
 8.2 Auspuffabgase
-8.2.1 562) Kraftfahrzeuge mit
-561 Motoren mit Fremdzündung
-(Ottomotoren)
-a) ohne moderne
-Abgasreinigungsanlage
-wie zB
-Dreiwege-Katalysator
-mit
-Lambdasondenregelung
-Auspuffanlage undicht SM
-CO-Gehalt über vom
-Hersteller angegebenen
-Wert bzw. über
-3,5 Vol.% SM
-564 Verdichtung/HC-Gehalt
-über vom Hersteller
-angegebenen Wert bzw.
-über 600 ppm SM
-563) b) mit moderner
-561) Abgasreinigungsanlage
-562) wie zB
-Dreiwege-Katalysator
-mit
-Lambdasondenregelung
-Auspuffanlage undicht
-oder unvollständig SM
-erforderliche
-Ausrüstung zur
-Abgasreinigung fehlt
-zur Gänze oder
-teilweise SM
-CO-Gehalt im Leerlauf
-höher als 0,5 Vol.% SM
-bei erhöhter
-Leerlaufdrehzahl ohne
-Last von mind.
-2 000 min hoch -1:
-CO-Gehalt von mehr als
-0,3 Vol.% SM
-Lambda kleiner
-als 0,97 oder größer
-als 1,03 SM
-564 Verdichtung/HC-Gehalt
-über 60 ppm SM
-562 c) Krafträder außer
-Motorfahrräder
-CO-Gehalt im Leerlauf
-höher als 4,5 Vol.% SM
-Ausgenommen Motoren
-mit
-Kurbelgehäusespülung
-565 d) übermäßige
-Rauchentwicklung SM
-531 e) Zündanlage
-Fliehkraftverstellung/
-Unterdruckverstellung
-Kondensator/Zündspule/
-Verteiler/Zündkabel
-Kerzenstecker/
-Zündkerze defekt SM
-Zündkerze offensichtl.
-falscher Wärmewert SM
-Unterbrecher stark
-verschlissen SM
-Unterdruckschläuche
-porös/undicht LM,SM
-Zündzeitpunkt mehr als
-3 Grad abweichend SM von Sollwert
-bei Herstel-
-lerangabe
-Schließwinkel mehr als
-5 Grad abweichend SM von Sollwert
-bei Herstel-
-lerangabe
-542 f) Luftfilter Anmerkung
-siehe Pos. 542
-unsachgemäß
-befestigt/lose LM,SM
-Filtereinsatz fehlt
-oder nicht
+8.2.1 501 Kraftfahrzeuge mit Motoren mit Fremdzündung:
+erforderliche Bauteile zur Emissionsminderung
+schadhaft, fehlen zur Gänze oder
+unvollständig SM,GV
+Auspuffanlage undicht, schadhaft SM
+565 übermäßige Rauchentwicklung SM
+531 Zündanlage
+Fliehkraftverstellung/Unterdruckverstellung/
+Kondensator/Zündspule/Verteiler/Zündkabel/
+Kerzenstecker/Kerze defekt SM
+Zündkerze offensichtlich falscher Wärmewert SM
+Unterbrecher stark verschlissen SM
+Unterdruckschläuche porös/undicht LM,SM
+Zündzeitpunkt mehr als 3 °abweichend
+(Anmerkung: vom Sollwert bei
+Herstellerangabe) SM
+Schließwinkel mehr als 5 ° abweichend
+(Anmerkung: vom Sollwert bei Herstellerangabe) SM
+542 Luftfilter
+unsachgemäßbefestigt/lose LM,SM
+Filtereinsatz fehlt oder nicht
 funktionstüchtig SM
-Filtereinsatz
-verschmutzt LM,SM
-g) Fahrzeuge mit
-OBD-Diagnosesystem
-- bei Einschalten der
-Zündung leuchtet
-OBD-Kontrollleuchte
-nicht SM
-- bei laufendem Motor
-blinkt diese bzw.
-leuchtet ständig SM
-8.2.2 502 Kraftfahrzeuge mit
-Motoren mit Selbstzündung
-(Dieselmotoren)
-Absorptionsbeiwert
-bei Saugmotoren über
-2,5 m hoch -1 SM
-bei Turbomotoren über
-3,0 m hoch -1 SM
-bei Fahrzeugen mit
-erstmaliger Zulassung vor
-dem 1. Jänner 1980:
-mehr als
-1 Bacharacheinheit über
-dem Genehmigungswert,
-ohne Genehmigungswert
-mehr als
+Filtereinsatz verschmutzt LM,SM
+a.) Bei Kraftfahrzeugen mit Motoren mit Fremdzündung, ausgenommen Fahrzeuge der Klasse L:
+a.1) ohne moderne Abgasreinigungsanlage wie z. B.
+Dreiwege-Katalysator mit Lambdasondenregelung *1)
+561,562 a.1.1.) CO-Gehalt über dem vom Hersteller
+angegebenen Wert bzw. wenn keine entsprechenden
+Werte vorliegen über 3,5 Vol-% SM
+564 a.1.2.) HC-Gehalt über dem vom Hersteller
+angegebenen Wert bzw. wenn keine entsprechenden
+Werte vorliegen über 600 ppm, sofern auf mangelnde
+Verdichtung zurückzuführen SM
+a.2.) mit moderner Abgasreinigungsanlage wie z. B.
+Dreiwege-Katalysator mit Lambdasondenregelung *1)
+561,562 a.2.1.) CO-Gehalt über dem vom Hersteller
+angegebenen Wert SM
+Liegen hierzu keine Werte vor, gilt für
+a.2.2.) CO-Gehalt im Leerlauf:
+- - Für Kraftfahrzeuge mit erstmaliger Zulassung
+nach dem 1. Juli 2002 oder solchen, welche gemäß den Grenzwerten der Richtlinie 70/220/EWG
+idF. 98/69/EG oder später geänderten Fassungen (d.h. ab EURO III) genehmigt wurden, bei einem Wert höher als 0,3 Vol.-% SM
+- In allen anderen Fällen Wert höher als 0,5 Vol.-% SM
+a.2.3.) CO-Gehalt bei erhöhter Leerlaufdrehzahl (ohne Last) von mindestens 2000 1/min:
+- Für Kraftfahrzeuge mit erstmaliger Zulassung nach
+dem 1. Juli 2002 oder solchen, welche gemäß den
+Grenzwerten der Richtlinie 70/220/EWG idF. 98/69/EG
+oder später geänderten Fassungen ( d.h. ab
+EURO III) genehmigt wurden, bei einem Wert höher
+als 0,2 Vol.-% SM
+- In allen anderen Fällen Wert höher als 0,3 Vol.-% SM
+563 a.2.4.) Lambda kleiner als 0,97 oder größer als
+1,03 SM
+564 a.2.5.) HC-Wert über 60 ppm, sofern auf mangelnde
+Verdichtung zurückzuführen SM
+a.3.) mit On-Board-Diagnosesystemen (OBD)*1):
+a.3.1.) - bei Einschalten der Zündung leuchtet
+OBD-Kontrollleuchte nicht SM
+- bei laufendem Motor blinkt diese bzw. leuchtet
+ständig SM
+a.3.2.) Bei Kraftfahrzeugen, welche mit On-Board-Diagnosesystemen ausgerüstet sind, kann alternativ zu den Prüfungen nach a.2.2. ein angemessenes Auslesen des OBD-Gerätes bei gleichzeitiger Prüfung des ordnungsgemäßen Funktionierens des OBD-Systems erfolgen:
+Abgassystem bzw. OBD-System funktioniert nicht ordnungsgemäß SM
+*1) Anmerkung: ausgenommen Fahrzeuge mit Motoren mit Kurbelgehäusespülung
+b.) Bei Kraftfahrzeugen der Klasse L mit Motoren mit Fremdzündung, ausgenommen solche mit Kurbelgehäusespülung:
+CO-Gehalt im Leerlauf höher als 4,5 Vol.-% SM
+8.2.2. 502 Kraftfahrzeuge mit Motoren mit Selbstzündung:
+erforderliche Bauteile zur Emissionsminderung
+schadhaft, fehlen zur Gänze oder unvollständig SM
+Auspuffanlage undicht, schadhaft SM
+565 übermäßige Rauchentwicklung SM
+542 Luftfilter
+unsachgemäß befestigt/lose LM,SM
+Filtereinsatz fehlt oder nicht
+funktionstüchtig SM
+Filtereinsatz verschmutzt LM,SM
+c.) Messung der Abgastrübung:
+c.1.) Gemessener Wert der Abgastrübung liegt um
+0,5 m hoch -1 über dem vom Fahrzeughersteller
+angegebenen Wert (Anmerkung: gemäß der
+Richtlinie 72/306/EWG oder 77/537/EWG) SM
+Überschreitet der um 0,5 m-1 erhöhte gemessene Wert
+die Grenzen nach c.2., c.3. oder c.4. (wo zutreffend) SM
+Liegen vom Fahrzeughersteller keine Werte vor, gilt:
+c.2.) für Kraftfahrzeuge mit Saugmotoren Absorptionsbeiwert
+über 2,5 m hoch -1 SM
+c.3.) für Kraftfahrzeuge mit Turbomotoren
+Absorptionsbeiwert über 3,0 m hoch -1 SM
+c.4.) für Kraftfahrzeuge
+- welche gem. den Grenzwerten Zeile B, Anh. I,
+Abschnitt 5.3.1.4. der Richtlinie 70/220/EWG
+idF. 98/69/EG oder später geänderten Fassungen (d.h.
+ab EURO IV) genehmigt wurden oder
+- - welche zumindest gemäß den Grenzwerten Zeile B1,
+Anh. I, Abschnitt 6.2.1. der Richtlinie 88/77/EWG idF. 1999/96/EG oder später geänderten Fassungen (d.h. ab EURO IV) genehmigt wurden oder
+- - mit erstmaliger Zulassung nach dem 1. Juli 2008:
+Absorptionsbeiwert über 1,5 m hoch -1 SM
+c.5.) für Kraftfahrzeuge mit erstmaliger Zulassung vor dem
+1. Jänner 1980: mehr als 1 Bacharacheinheit über dem
+Genehmigungswert SM
+Liegen hierzu keine Werte vor, gilt: mehr als
 6 Bacharacheinheiten SM
-565 b) Übermäßige
-Rauchentwicklung SM
-542 c) Luftfilter
-unsachgemäß
-befestigt/lose LM,SM
-Filtereinsatz fehlt
-oder nicht
-funktionstüchtig SM
-Filtereinsatz
-verschmutzt LM,SM
 8.3 531 Funkentstörung
 offensichtlich mangelhaft SM
 8.4 571 Flüssigkeitsverlust
@@ -2204,20 +2272,18 @@ Sitze mangelhaft
 befestigt, beschädigt SM
 Sitzbezüge beschädigt LM
 Sitzplatzanzahl über der
-genehmigten GV
+genehmigten GV,VM
 9.5 - Innenbeleuchtung
 fehlt, ausgefallen SM
 einzelne Lampen
 ausgefallen LM
 10 001 Identifizierung des
 Fahrzeuges
-10.1 - Kennzeichentafeln
-nicht fest angebracht
-oder schlecht lesbar LM,SM
-nicht annähernd senkrecht
-angebracht SM
-Kennzeichen bildet Teil
-der Radabdeckung (Krad) LM,SM
+10.1 Kennzeichentafeln
+schlecht lesbar, umgebogen,
+beschädigt LM,SM
+nicht fest oder nicht
+ordnungsgemäß angebracht LM,SM
 10.2 001 Fahrgestellnummer
 fehlt, unvollständig,
 nicht lesbar, nicht
@@ -2228,7 +2294,7 @@ nicht lesbar, nicht der
 Fahrzeuggenehmigung
 entsprechend SM,VM
 Anmerkung:
-Eintragung von „-” unter Spalte „Anlage 2” wenn Position nicht vorgesehen
+Eintragung von “-” unter Spalte “Anlage 2” wenn Position nicht vorgesehen
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR12158746","since":"1998-03-13"} -->
