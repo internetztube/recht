@@ -3495,6 +3495,11 @@ gebührt zu der im Jänner 1997 bzw. Juli 1997 auszuzahlenden Pension eine zusä
 § 270. (1) Die §§ 4 Abs. 2 Z 7, 116a Abs. 5 Z 1 und Abs. 6 und 122 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 treten mit 1. Juli 1997 in Kraft. Für Ansprüche auf Grund von Geburten vor dem 1. Juli 1997 sind die genannten Bestimmungen weiterhin in der am 30. Juni 1997 geltenden Fassung anzuwenden.
 (2) § 131c Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 47/1997 tritt rückwirkend mit 1. November 1996 in Kraft.
 
+## § 271
+<!-- {"label":"§ 271","id":"NOR12113110","since":"1997-07-04","amended_by":"BGBl. I Nr. 64/1997"} -->
+
+§ 271. Die §§ 115 Abs. 1 Z 4 und 5, 118 Abs. 2 lit. d, 127 Abs. 2 lit. d und e, 127b Abs. 4 sowie 197 Abs. 5 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 64/1997 treten mit 1. August 1997 in Kraft.
+
 ## § 272
 <!-- {"label":"§ 272","id":"NOR12113104","since":"1997-07-01","amended_by":"BGBl. I Nr. 61/1997"} -->
 
