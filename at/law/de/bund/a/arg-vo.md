@@ -31,7 +31,7 @@ language_status: "official"
 § 3. Diese Verordnung tritt am 1. Juli 1984 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12109670","since":"1994-11-05","amended_by":"BGBl. Nr. 851/1994"} -->
+<!-- {"label":"Anl. 1","id":"NOR12109733","since":"1994-11-30","amended_by":"BGBl. Nr. 942/1994"} -->
 
 Anlage
 Ausnahmen von der Wochenend- und Feiertagsruhe (Ausnahmekatalog)
@@ -352,6 +352,8 @@ Tätigkeiten, die zur Aufrechterhaltung des Betriebes und zur Betreuung der Gäs
 Bedienung der Stoffaufbereitungsanlagen, der Bandtabakformer und der Trocknungs- und Zerkleinerungsanlagen, soweit alle diese Tätigkeiten im kontinuierlichen Stofffluß erforderlich sind.
 - 29. Industrielle Gewinnung von Pflanzenrohölen.
 Die im Zusammenhang mit der Produktion stehenden Überwachungs-, Kontroll- und Einstellarbeiten, ausgenommen die Rohstoffeinlagerung und die Produktverladung.
+- 30. Vollkontinuierliche industrielle Herstellung von Flach- und Rollwaffeln
+Entnahme der Rohstoffe aus den Lagern, Zubereitung der Teig-, Creme- und Schokolademassen, Bedienung und Überwachung des Back- und Verarbeitungsprozesses, Kontrolle, Verpackung und Lagerung der anfallenden Erzeugnisse.
 IX. Chemie
 - 1. Schwefelsäure, schwefelige Säure, deren Anhydride und Salze
   - a) Schwefeldioxyd (schwefelige Säure), Schwefelsäure Aufbereitung der Rohstoffe durch Brechen, Mahlen, Sichten, Mischen, Homogenisieren und Granulieren; Bedienen der Anlagen zur Erzeugung von Schwefeldioxyd durch Rösten von Kiesen, Blenden und gebranchten Gasreinigungsmassen, durch Verbrennen von Elementarschwefel und durch Reduktion von Kalziumsulfat; Entstauben und Reinigen der schwefeldioxydhältigen Gase, Trocknen und Verflüssigen des Schwefeldioxyds, Oxydation nach dem Turmverfahren oder in Kontaktanlagen; kontinuierliche Umsetzung von Schwefeltrioxyd mit organischen Substanzen zu organischen Sulfonaten und Sulfaten; Absorption des Schwefeltrioxyds und Einstellen der Säure auf den erforderlichen Gehalt (einschließlich Oleum); Speichern und Abfüllen in Transport- und Betriebsbehälter;
