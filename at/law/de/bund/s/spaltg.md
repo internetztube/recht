@@ -25,7 +25,7 @@ gegen Gewährung von Anteilen (Aktien oder Geschäftsanteilen) der neuen oder ü
 (3) Die gleichzeitige Übertragung auf neue und übernehmende Kapitalgesellschaften ist zulässig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12038571","since":"1996-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR12040554","since":"1999-01-01","amended_by":"BGBl. I Nr. 125/1998"} -->
 
 2. Teil:
 **Spaltung zur Neugründung**
@@ -34,8 +34,8 @@ gegen Gewährung von Anteilen (Aktien oder Geschäftsanteilen) der neuen oder ü
 Dieser muß jedenfalls enthalten:
 - 1. die Firma und den Sitz der übertragenden Gesellschaft und die vorgesehenen Satzungen (Gesellschaftsverträge) der an der Spaltung beteiligten Gesellschaften;
 - 2. die Erklärung über die Übertragung der Vermögensteile der übertragenden Gesellschaft jeweils im Wege der Gesamtrechtsnachfolge gegen Gewährung von Anteilen an den neuen Gesellschaften;
-- 3. das Umtauschverhältnis der Anteile und deren Aufteilung auf die Anteilsinhaber sowie gegebenenfalls die Höhe einer baren Zuzahlung der beteiligten Gesellschaften, die zehn von Hundert des Gesamtnennbetrages der gewährten Anteile nicht übersteigen darf, sowie von Zuzahlungen Dritter, die unbeschränkt zulässig sind;
-- 4. die Einzelheiten der Herabsetzung des Nennbetrages oder der Zusammenlegung von Anteilen an der übertragenden Gesellschaft, wenn diese ihr Nennkapital gemäß § 3 herabsetzt;
+- 3. das Umtauschverhältnis der Anteile und deren Aufteilung auf die Anteilsinhaber sowie gegebenenfalls die Höhe einer baren Zuzahlung der beteiligten Gesellschaften, die zehn von Hundert des auf die gewährten Anteile entfallenden anteiligen Betrages des Grundkapitals nicht übersteigen darf, sowie von Zuzahlungen Dritter, die unbeschränkt zulässig sind;
+- 4. die Einzelheiten der Herabsetzung des Nennbetrages bei Nennbetragsaktien oder der Zusammenlegung von Anteilen an der übertragenden Gesellschaft, wenn diese ihr Nennkapital gemäß § 3 herabsetzt;
 - 5. die Einzelheiten für die Gewährung von Anteilen an den neuen Gesellschaften;
 - 6. den Zeitpunkt, von dem an die Anteile einen Anspruch auf einen Anteil am Bilanzgewinn gewähren, sowie alle Besonderheiten in bezug auf diesen Anspruch;
 - 7. den Stichtag, von dem an die Handlungen der übertragenden Gesellschaft als für Rechnung der neuen Gesellschaften vorgenommen gelten (Spaltungsstichtag);
