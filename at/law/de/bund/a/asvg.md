@@ -2685,8 +2685,8 @@ Ausgenommen davon sind Leistungen im Rahmen der Mutter-Kind-Pass-Untersuchungen,
 **Beziehungen zu anderen als in § 148 genannten Krankenanstalten**
 § 149. (1) Der Erkrankte kann auch in eine eigene Krankenanstalt des Versicherungsträgers oder in eine andere als in § 148 genannte Krankenanstalt eingewiesen werden, mit der der leistungszuständige Versicherungsträger in einem Vertragsverhältnis steht, wenn im Sprengel des Versicherungsträgers keine Krankenanstalt im Sinne des § 148 besteht oder der Erkrankte zustimmt. In diesem Fall ist die Pflege in einer solchen Krankenanstalt der Pflege in einer Krankenanstalt im Sinne des § 148 bei der Anwendung der Bestimmungen des § 145 Abs. 2 gleichzuhalten. § 144 Abs. 3 gilt entsprechend.
 (2) (Grundsatzbestimmung) Die Verträge mit den in Abs. 1 genannten Krankenanstalten bedürfen zu ihrer Rechtsgültigkeit der schriftlichen Form und haben insbesondere nähere Bestimmungen über die Einweisung, die Einsichtnahme in alle Unterlagen für die Beurteilung des Krankheitsfalles, wie zB in die Krankengeschichte, Röntgenaufnahmen, Laboratoriumsbefunde, ferner über die ärztliche Untersuchung durch einen vom Versicherungsträger beauftragten Facharzt in der Anstalt im Einvernehmen mit dieser zu enthalten.
-(3) Alle Leistungen von bettenführenden Krankenanstalten, die von dem am 31. Dezember 2000 geltenden Vertrag zwischen Hauptverband und Wirtschaftskammer Österreich erfasst sind, im stationären und tagesklinischen Bereich einschließlich der aus dem medizinischen Fortschritt resultierenden Leistungen sind mit einer Zahlung in der Höhe von 72 672 834,17 € abgegolten. Dieser Betrag ist an einen vom Bundesminister für soziale Sicherheit und Generationen im Einvernehmen mit dem Bundesminister für Finanzen zu bestimmenden Fonds zu überweisen. Der Fonds hat die von den Krankenanstalten erbrachten Leistungen nach den Grundsätzen des § 27b KAG abzurechnen. Auf den Fonds ist § 148 Z 8 sinngemäß anzuwenden.
-(3a) Veränderungen des im Abs. 3 erster Satz genannten Betrages sind ab dem Jahr 2003 zwischen dem Hauptverband und der gesetzlichen beruflichen Interessenvertretung der in Betracht kommenden privaten Krankenanstalten zu vereinbaren.
+(3) Alle Leistungen von bettenführenden Krankenanstalten, die von dem am 31. Dezember 2000 geltenden Vertrag zwischen Hauptverband und Wirtschaftskammer Österreich erfasst sind, im stationären und tagesklinischen Bereich einschließlich der aus dem medizinischen Fortschritt resultierenden Leistungen sind mit einer Zahlung in der Höhe von 76 306 475,88 € abgegolten. Dieser Betrag ist an den nach dem Privatkrankenanstalten-Finanzierungsfondsgesetz eingerichteten Fonds zu überweisen. Der Fonds hat die von den Krankenanstalten erbrachten Leistungen nach den Grundsätzen des § 27b KAKuG abzurechnen. Auf den Fonds ist § 148 Z 8 sinngemäß anzuwenden.
+(3a) Der Betrag nach Abs. 3 erster Satz erhöht sich im Jahr 2005 um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung im Jahr 2005 gegenüber dem Jahr 2004 gestiegen sind. Ab dem Jahr 2006 errechnet sich dieser Betrag aus dem jeweiligen Betrag des Vorjahres, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr gestiegen sind. § 447f Abs. 1 letzter Satz ist anzuwenden. Für das Jahr 2005 ist ein vorläufiger Betrag auf Basis des Betrages nach Abs. 3 erster Satz zuzüglich des vorläufigen Hundertsatzes (§ 447f Abs. 2 vierter Satz) für 2005 zu berechnen. Für das Jahr 2006 ist bis zum 31. Dezember 2005 ein vorläufiger Betrag auf Basis des Betrages nach Abs. 3 erster Satz zuzüglich der vorläufigen Hundertsätze für 2005 und 2006 zu berechnen. Für die Jahre 2007 und 2008 ist § 447f Abs. 2 dritter Satz anzuwenden. Die endgültige Abrechnung hat jeweils bis zum 31. Oktober des Folgejahres, erstmals bis zum 31. Oktober 2006 zu erfolgen.
 (3b) Die Höhe der Verpflegskosten (stationäre Pflege) und die Zahlungsbedingungen für die nicht im Abs. 3 genannten Krankenanstalten sind durch Verträge festzulegen, die für die Träger der Sozialversicherung durch den Hauptverband abzuschließen sind. Nicht umfasst hievon sind die von einem Träger der Sozialversicherung eingerichteten Krankenanstalten.
 (4) Für die von der Allgemeinen Unfallversicherungsanstalt eingerichteten Krankenanstalten sind die Höhe der Verpflegskosten und die Zahlungsbedingungen hiefür durch einen Vertrag festzulegen. Dieser ist für die Träger der Krankenversicherung durch den Hauptverband mit der Allgemeinen Unfallversicherungsanstalt abzuschließen.
 (5) § 447f Abs. 7 ist mit der Maßgabe anzuwenden, daß der 10%ige Kostenbeitrag von dem nach § 150 Abs. 2 zweiter Satz in der Satzung festgesetzten Betrag zu berechnen und an den Träger der Sozialversicherung zu leisten ist, soweit jedoch Abs. 3 erster Satz anzuwenden ist, vom Träger der Krankenanstalt an den Fonds nach Abs. 3 zweiter Satz zu überweisen ist; die an den Fonds überwiesenen, tatsächlich eingehobenen Kostenbeiträge sind dem Pauschalbeitrag nach Abs. 3 gegenzuverrechnen.
@@ -6399,14 +6399,20 @@ zu überweisen.
 <!-- {"label":"§ 447f","id":"NOR40066297","since":"2005-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
 
 **Beiträge der Träger der Sozialversicherung für die Krankenanstaltenfinanzierung; Ausgleichsfonds**
-§ 447f. (1) Die Träger der Sozialversicherung leisten an die Länder (Landesfonds) für die Jahre 2001 bis 2004 einen Pauschalbeitrag für Leistungen der Krankenanstalten nach § 148 Z 3. Der Pauschalbeitrag für das Jahr 2001 errechnet sich aus dem endgültigen Pauschalbeitrag des Jahres 2000 auf Grund des § 447f Abs. 1 in der am 31. Dezember 2000 geltenden Fassung, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung im Jahr 2001 gegenüber dem Jahr 2000 gestiegen sind. Die Pauschalbeiträge für die Jahre 2002, 2003 und 2004 errechnen sich aus dem jeweiligen Jahresbeitrag des Vorjahres, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr gestiegen sind. Beitragseinnahmen aus dem Zusatzbeitrag für Angehörige und aus den Krankenversicherungsbeiträgen von Zusatzpensionsleistungen sowie Einnahmen aus dem Behandlungsbeitrag-Ambulanz sind bei der Berechnung der Steigerungssätze für die Jahre 2001 bis 2004 nicht zu berücksichtigen.
-(2) Für das Jahr 2001 ist der Pauschalbeitrag nach Abs. 1 vorläufig in der Höhe von 41 200 Millionen Schilling zu überweisen. Der vorläufige Pauschalbeitrag für das Jahr 2002 ist bis zum 31. Dezember 2001 aus dem Jahresbetrag des Pauschalbeitrages nach endgültiger Abrechnung für das Jahr 2000 auf Grund des § 447f Abs. 1 in der am 31. Dezember 2000 geltenden Fassung, vervielfacht mit den vorläufigen Prozentsätzen der Jahre 2001 und 2002, zu errechnen. Die vorläufigen Pauschalbeiträge für die Jahre 2003 und 2004 sind bis zum 31. Dezember des jeweiligen Vorjahres aus dem Jahresbetrag des Pauschalbeitrages nach endgültiger Abrechnung für das jeweils zweitvorangegangene Jahr, vervielfacht mit den vorläufigen Prozentsätzen der Folgejahre, zu errechnen. Die vorläufigen Prozentsätze sind die geschätzten prozentuellen Steigerungen der Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr.
-(3) Der beim Hauptverband errichtete Ausgleichsfonds für die Krankenanstaltenfinanzierung überweist an die Länder (Landesfonds)
-- 1. 70% des Pauschalbeitrages nach Abs. 1 in zwölf gleich hohen Monatsraten jeweils am Monatszwanzigsten, beginnend mit dem Monat April bis zum Monat März des Folgejahres, und
-- 2. 30% des Pauschalbeitrages nach Abs. 1 in vier gleich hohen Quartalsbeträgen jeweils am 20. April, 20. Juli, 20. Oktober und 20. Jänner des Folgejahres.
-Die endgültige Abrechnung des Pauschalbeitrages hat bis zum 31. Oktober des Folgejahres zu erfolgen, wobei Abrechnungsreste unverzüglich zu überweisen sind.
-(4) Bei der endgültigen Abrechnung des Pauschalbeitrages sind die tatsächlich eingehobenen Beiträge des zusätzlich zum Spitalskostenbeitrag nach § 27a KAG einzuhebenden Betrages im Ausmaß von jeweils 1,45 € gegenzuverrechnen.
-(5) Die Mittel für die Überweisungen nach Abs. 3 sind unter Berücksichtigung des Abs. 4 auf die Länder (Landesfonds) gemäß folgendem Schlüssel zu verteilen:
+§ 447f. (1) Die Träger der Sozialversicherung leisten an die Landesgesundheitsfonds für die Jahre 2005 bis 2008 einen Pauschalbeitrag für Leistungen der Krankenanstalten nach § 148 Z 3. Der Pauschalbeitrag für das Jahr 2005 errechnet sich aus dem endgültigen Pauschalbeitrag des Jahres 2004 auf Grund des § 447f Abs. 1 in der am 31. Dezember 2004 geltenden Fassung, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung im Jahr 2005 gegenüber dem Jahr 2004 gestiegen sind. Die Pauschalbeiträge für die Jahre 2006, 2007 und 2008 errechnen sich aus dem jeweiligen Jahresbeitrag des Vorjahres, erhöht um jenen Prozentsatz, um den die Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr gestiegen sind. Beitragseinnahmen aus
+- – der Erhöhung der Höchstbeitragsgrundlagen auf Grund des Pensionsharmonisierungsgesetzes, BGBl. I Nr. 142/2004 und
+- – der Erhöhung der Beitragssätze in der Krankenversicherung um 0,1 Prozentpunkte zum 1. Jänner 2005 auf Grund des Bundesgesetzes BGBl. I Nr. 156/2004
+sind bei der Berechnung der Steigerungssätze für die Jahre 2005 bis 2008 nicht zu berücksichtigen.
+(2) Für das Jahr 2005 ist der Pauschalbeitrag nach Abs. 1 vorläufig auf Basis des endgültigen Pauschalbeitrages 2003 zuzüglich der Erhöhungen gemäß den vorläufigen Hundertsätzen der Jahre 2004 und 2005 zu berechnen (wobei die Mehreinnahmen aus dem Budgetbegleitgesetz 2003 in die Hundertsätze einzurechnen sind) und zu überweisen. Der vorläufige Pauschalbeitrag für das Jahr 2006 ist bis zum 31. Dezember 2005 aus dem Jahresbetrag des Pauschalbeitrages nach endgültiger Abrechnung für das Jahr 2004 auf Grund des § 447f Abs. 1 in der am 31. Dezember 2004 geltenden Fassung, vervielfacht mit den vorläufigen Prozentsätzen der Jahre 2005 und 2006, zu errechnen. Die vorläufigen Pauschalbeiträge für die Jahre 2007 und 2008 sind bis zum 31. Dezember des jeweiligen Vorjahres aus dem Jahresbetrag des Pauschalbeitrages nach endgültiger Abrechnung für das jeweils zweitvorangegangene Jahr, vervielfacht mit den vorläufigen Prozentsätzen der Folgejahre, zu errechnen. Die vorläufigen Prozentsätze sind die geschätzten prozentuellen Steigerungen der Beitragseinnahmen der Träger der Krankenversicherung gegenüber dem jeweils vorangegangenen Jahr. Die endgültige Abrechnung des Pauschalbeitrages nach Abs. 3 Z 1 und 2 hat bis zum 31. Oktober des Folgejahres zu erfolgen, wobei Abrechnungsreste unverzüglich zu überweisen sind.
+(3) Der beim Hauptverband errichtete Ausgleichsfonds für die Krankenanstaltenfinanzierung überweist an die Landesgesundheitsfonds der Länder
+- 1. 70% des Pauschalbeitrages nach Abs. 1 in zwölf gleich hohen Monatsraten jeweils am Monatszwanzigsten, beginnend mit dem Monat April bis zum Monat März des Folgejahres;
+- 2. 30% des Pauschalbeitrages nach Abs. 1 in vier gleich hohen Quartalsbeträgen jeweils am 20. April, 20. Juli, 20. Oktober und 20. Jänner des Folgejahres;
+- 3. den Betrag von
+  - a) 15 Mio. Euro aus der Erhöhung der Höchstbeitragsgrundlagen auf Grund des Pensionsharmonisierungsgesetzes und
+  - b) 60 Mio. Euro aus den Beitragseinnahmen auf Grund der Erhöhung der Krankenversicherungsbeitragssätze um 0,1 Prozentpunkte zum 1. Jänner 2005
+in zwölf gleich hohen Monatsraten jeweils am Monatszwanzigsten, beginnend mit dem Monat April bis zum Monat März des Folgejahres nach Maßgabe der Abs. 4, 4a, 16 und 17;
+- 4. die Mittel nach § 447a Abs. 8 Z 1 nach Maßgabe des Einlangens und nach Maßgabe der Abs. 5, 16 und 17.
+(4) Die Mittel für die Überweisungen nach Abs. 3 Z 1 und 2 sind auf die Landesgesundheitsfonds nach folgendem Schlüssel zu verteilen:
 Burgenland 2,426210014%
 Kärnten 7,425630646%
 Niederösterreich 14,377317701%
@@ -6416,14 +6422,19 @@ Steiermark 14,549590044%
 Tirol 7,696467182%
 Vorarlberg 4,114811946%
 Wien 25,520232629%.
-(6) Die Träger der Krankenversicherung leisten an den Bund (Strukturfonds) für die Jahre 2001 bis 2004 einen Pauschalbeitrag in der Höhe von 83 573 759,29 €. Dieser Pauschalbeitrag ist in vier gleich hohen Quartalsbeträgen jeweils am 25. März, 25. Juni, 25. September und 25. Dezember zu überweisen.
-(7) Ausgenommen im ambulanten Bereich hat der (die) Versicherte bei Anstaltspflege eines Angehörigen nach diesem Bundesgesetz und nach dem BSVG und bei Anstaltspflege eines Versicherten nach dem BSVG an das Land (Landesfonds) einen Kostenbeitrag zu leisten. Dieser beträgt für jeden Verpflegstag 10% der am 31. Dezember 1996 in Geltung gestandenen Pflegegebührenersätze, vervielfacht mit dem Prozentsatz für das Jahr 1997 nach § 28 KAG in der Fassung des Bundesgesetzes BGBl. Nr. 853/1995. Diese Beträge sind jährlich anzupassen, wobei die Prozentsätze nach Abs. 1 zweiter und dritter Satz anzuwenden sind. Solange keine endgültigen Prozentsätze vorliegen, sind die vorläufigen Prozentsätze heranzuziehen. Die angepassten Beträge sind auf volle 10 Cent zu runden. Vom Kostenbeitrag ist abzusehen:
+(4a) Die nach den Vorwegabzügen nach Abs. 16 verbleibenden Beträge nach Abs. 3 Z 3 sind rechnerisch um die Hälfte der bundesweiten Einnahmen an Beiträgen nach § 27a Abs. 3 KAKuG zu erhöhen und auf die Landesgesundheitsfonds nach dem im Abs. 4 genannten Schlüssel zu verteilen. Die so errechneten Ansprüche der Landesgesundheitsfonds sind um die Hälfte ihrer jeweiligen Einnahmen an Beiträgen nach § 27a Abs. 3 KAKuG zu verringern.
+(5) Die nach den Vorwegabzügen nach Abs. 16 verbleibenden Beträge für die Überweisungen nach Abs. 3 Z 4 sind rechnerisch um die Hälfte der bundesweiten Einnahmen an Beiträgen nach § 27a Abs. 3 KAKuG zu erhöhen und auf die Landesgesundheitsfonds je zur Hälfte wie folgt zu verteilen:
+- 1. nach der Volkszahl entsprechend der aufgrund der Volkszählung 2001 errechneten und auf drei Dezimalstellen kaufmännisch gerundeten Prozentsätze und
+- 2. entsprechend dem Verhältnis der vom Bundesministerium für Gesundheit und Frauen dem Hauptverband und den Landesgesundheitsfonds bekannt zu gebenden endgültigen LKF relevanten Kernpunkte des Jahres 2003.
+Abs. 4a letzter Satz ist anzuwenden.
+(6) Die Träger der Krankenversicherung leisten an die Bundesgesundheitsagentur für die Jahre 2005 bis 2008 einen Pauschalbeitrag in der Höhe von 83 573 759,29 Euro. Dieser Pauschalbeitrag ist in vier gleich hohen Quartalsbeträgen jeweils am 25. März, 25. Juni, 25. September und 25. Dezember zu überweisen.
+(7) Ausgenommen im ambulanten Bereich hat der (die) Versicherte bei Anstaltspflege eines Angehörigen nach diesem Bundesgesetz und nach dem BSVG und bei Anstaltspflege eines Versicherten nach dem BSVG an den Landesgesundheitsfonds einen Kostenbeitrag zu leisten. Dieser beträgt für jeden Verpflegstag 10% der am 31. Dezember 1996 in Geltung gestandenen Pflegegebührenersätze, vervielfacht mit dem Prozentsatz für das Jahr 1997 nach § 28 KAG in der Fassung des Bundesgesetzes BGBl. Nr. 853/1995. Diese Beträge sind jährlich anzupassen, wobei die Prozentsätze nach Abs. 1 zweiter und dritter Satz anzuwenden sind. Solange keine endgültigen Prozentsätze vorliegen, sind die vorläufigen Prozentsätze heranzuziehen. Die angepassten Beträge sind auf volle 10 Cent zu runden. Vom Kostenbeitrag ist abzusehen:
 - 1. sobald die Zeiten der Anstaltspflege in einem Kalenderjahr die Dauer von vier Wochen übersteigen,
 - 2. für Anstaltspflege, die aus dem Versicherungsfall der Mutterschaft geleistet wird,
 - 3. für Leistungen nach § 120 Abs. 2 dieses Bundesgesetzes und nach § 76 Abs. 2 BSVG (Organspenden) sowie nach § 80 Abs. 3 lit. b, d und g BSVG.
-(8) Mit den Pauschalbeiträgen der Träger der Sozialversicherung nach Abs. 1 und den Beiträgen der Versicherten nach Abs. 7 an die Länder (Landesfonds) sind alle Leistungen der im § 148 genannten Krankenanstalten insbesondere im stationären, halbstationären, tagesklinischen und spitalsambulanten Bereich einschließlich der aus dem medizinischen Fortschritt resultierenden Leistungen für Versicherte und anspruchsberechtigte Angehörige der Träger der Sozialversicherung nach Maßgabe des § 148 Z 3 zur Gänze abgegolten.
-(9) Der beim Hauptverband errichtete Ausgleichfonds für die Krankenanstaltenfinanzierung hat die Überweisungen der Träger der Sozialversicherung nach Maßgabe der Abs. 1 bis 6 und die Aufbringung der dazu benötigten Mittel zu gewährleisten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Allfällige Vermögenserträgnisse eines Geschäftsjahres sind an den Ausgleichsfonds der Krankenversicherungsträger nach § 447a zu überweisen. Für jedes Jahr ist ein Rechnungsabschluss zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss. Weiters ist zum Abschluss eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluss dem Bundesministerium für soziale Sicherheit und Generationen vorzulegen.
-(10) Die Mittel für die Überweisungen des Ausgleichsfonds nach Abs. 3 Z 1 unter Berücksichtigung des Abs. 4 werden durch Überweisungen der Sozialversicherungsträger nach folgendem Schlüssel aufgebracht:
+(8) Mit den Pauschalbeiträgen der Träger der Sozialversicherung nach Abs. 1, den Überweisungen nach Abs. 3 Z 3 und 4 und den Beiträgen der Versicherten nach Abs. 7 an die Landesgesundheitsfonds sind alle Leistungen der im § 148 genannten Krankenanstalten insbesondere im stationären, halbstationären, tagesklinischen und spitalsambulanten Bereich einschließlich der aus dem medizinischen Fortschritt resultierenden Leistungen für Versicherte und anspruchsberechtigte Angehörige der Träger der Sozialversicherung nach Maßgabe des § 148 Z 3 zur Gänze abgegolten.
+(9) Der beim Hauptverband errichtete Ausgleichsfonds für die Krankenanstaltenfinanzierung hat die Überweisungen der Träger der Sozialversicherung nach Maßgabe der Abs. 1 bis 6 und die Aufbringung der dazu benötigten Mittel zu gewährleisten. Das Vermögen dieses Fonds ist getrennt vom sonstigen Vermögen des Hauptverbandes zu verwalten. Allfällige Vermögenserträgnisse eines Geschäftsjahres sind an den Ausgleichsfonds der Krankenversicherungsträger nach § 447a zu überweisen. Für jedes Jahr ist ein Rechnungsabschluss zu erstellen, der jedenfalls aus einer Erfolgsrechnung und einer Schlussbilanz zum Ende des Jahres bestehen muss. Weiters ist zum Abschluss eines jeden Jahres ein Geschäftsbericht zu verfassen und mit dem Rechnungsabschluss dem Bundesministerium für Gesundheit und Frauen vorzulegen.
+(10) Die Mittel für die Überweisungen des Ausgleichsfonds nach Abs. 3 Z 1 werden durch Überweisungen der Sozialversicherungsträger nach folgendem Schlüssel aufgebracht:
 Wiener Gebietskrankenkasse 17,44201%,
 Niederösterreichische Gebietskrankenkasse 11,65468%,
 Burgenländische Gebietskrankenkasse 1,94019%,
@@ -6436,16 +6447,13 @@ Vorarlberger Gebietskrankenkasse 3,66966%,
 Betriebskrankenkasse Austria Tabak 0,09170%,
 Betriebskrankenkasse der Wiener Verkehrsbetriebe 0,31496%,
 Betriebskrankenkasse Semperit 0,17647%,
-Betriebskrankenkasse Neusiedler 0,03778%,
+Betriebskrankenkasse Mondi Business Paper 0,03778%,
 Betriebskrankenkasse Alpine Donawitz 0,23028%,
 Betriebskrankenkasse Zeltweg 0,06885%,
 Betriebskrankenkasse Kindberg 0,05414%,
 Betriebskrankenkasse Kapfenberg 0,20124%,
-Betriebskrankenkasse Pengg 0,03432%,
-Versicherungsanstalt des österreichischen Bergbaues
-(als Träger der Krankenversicherung) 1,06642%,
-Versicherungsanstalt der österreichischen Eisenbahnen
-(als Träger der Krankenversicherung) 4,10008%,
+Versicherungsanstalt für Eisenbahnen und Bergbau
+(als Träger der Krankenversicherung) 5,20082%
 Versicherungsanstalt öffentlich Bediensteter
 (als Träger der Krankenversicherung) 7,70689%,
 Sozialversicherungsanstalt der gewerblichen Wirtschaft
@@ -6460,53 +6468,54 @@ Allgemeine Unfallversicherungsanstalt 0,00275%,
 Sozialversicherungsanstalt der Bauern
 (als Träger der Unfallversicherung) 0,16929%,
 Pensionsversicherungsanstalt 0,09091%,
-Versicherungsanstalt des österreichischen Bergbaues
+Versicherungsanstalt für Eisenbahnen und Bergbau
 (als Träger der Pensionsversicherung) 0,00481%,
 Sozialversicherungsanstalt der Bauern
 (als Träger der Pensionsversicherung) 0,00279%.
-Die Höhe der vorschussweisen Zahlungen sowie deren Fälligkeitstermine sind durch Beschluss des Verwaltungsrates festzulegen.
+Die Höhe der vorschussweisen Zahlungen sind durch Beschluss der Trägerkonferenz festzulegen.
 (11) Die Mittel für die Überweisungen des Ausgleichsfonds nach Abs. 3 Z 2 werden aufgebracht
 - 1. durch den Zusatzbeitrag in der Krankenversicherung (§ 51b dieses Bundesgesetzes, § 27a GSVG, § 24a BSVG, § 20a B-KUVG);
 - 2. soweit die Zusatzbeiträge nach Z 1 nicht ausreichen, durch Überweisungen der Krankenversicherungsträger (§ 31 Abs. 1) nach folgendem Schlüssel:
-Wiener Gebietskrankenkasse 24,08672%,
-Niederösterreichische Gebietskrankenkasse 11,31833%,
-Burgenländische Gebietskrankenkasse 1,23684%,
-Oberösterreichische Gebietskrankenkasse 13,28656%,
-Steiermärkische Gebietskrankenkasse 8,18268%,
-Kärntner Gebietskrankenkasse 3,65138%,
-Salzburger Gebietskrankenkasse 5,02605%,
-Tiroler Gebietskrankenkasse 5,24579%,
-Vorarlberger Gebietskrankenkasse 3,44986%,
-Betriebskrankenkasse der Österreichischen Staatsdruckerei 0,02426%,
-Betriebskrankenkasse Austria Tabak 0,08358%,
-Betriebskrankenkasse der Wiener Verkehrsbetriebe 0,37166%,
-Betriebskrankenkasse Semperit 0,14598%,
-Betriebskrankenkasse Neusiedler 0,05913%,
-Betriebskrankenkasse Alpine Donawitz 0,17237%,
-Betriebskrankenkasse Zeltweg 0,08233%,
-Betriebskrankenkasse Kindberg 0,03685%,
-Betriebskrankenkasse Kapfenberg 0,17054%,
-Betriebskrankenkasse Pengg 0,01918%,
-Versicherungsanstalt des österreichischen Bergbaues
-(als Träger der Krankenversicherung) 0,74147%,
-Versicherungsanstalt der österreichischen Eisenbahnen, Abteilung A
-(als Träger der Krankenversicherung) 0,41862%,
-Versicherungsanstalt der österreichischen Eisenbahnen, Abteilung B
-(als Träger der Krankenversicherung) 2,29409%,
+Wiener Gebietskrankenkasse 23,14400%
+Niederösterreichische Gebietskrankenkasse 11,07548%
+Burgenländische Gebietskrankenkasse 1,27077%
+Oberösterreichische Gebietskrankenkasse 13,49732%
+Steiermärkische Gebietskrankenkasse 8,13567%
+Kärntner Gebietskrankenkasse 3,58838%
+Salzburger Gebietskrankenkasse 4,98860%
+Tiroler Gebietskrankenkasse 5,27556%
+Vorarlberger Gebietskrankenkasse 3,39621%
+Betriebskrankenkasse Austria Tabak 0,09185%
+Betriebskrankenkasse der Wiener Verkehrsbetriebe 0,34935%
+Betriebskrankenkasse Semperit 0,07031%
+Betriebskrankenkasse Mondi Business Paper 0,06630%
+Betriebskrankenkasse Alpine Donawitz 0,17180%
+Betriebskrankenkasse Zeltweg 0,08442%
+Betriebskrankenkasse Kindberg 0,04649%
+Betriebskrankenkasse Kapfenberg 0,16313%
+Versicherungsanstalt für Eisenbahnen und Bergbau, Abteilung A
+(als Träger der Krankenversicherung) 1,12820%
+Versicherungsanstalt für Eisenbahnen und Bergbau, Abteilung B
+(als Träger der Krankenversicherung) 2,11171%
 Versicherungsanstalt öffentlich Bediensteter
-(als Träger der Krankenversicherung) 10,57257%,
+(als Träger der Krankenversicherung) 11,25569%
 Sozialversicherungsanstalt der gewerblichen Wirtschaft
-(als Träger der Krankenversicherung) 7,44147%,
+(als Träger der Krankenversicherung) 8,06567%
 Sozialversicherungsanstalt der Bauern
-(als Träger der Krankenversicherung) 1,88169%.
-Dieser Schlüssel ist jährlich, erstmals für das Geschäftsjahr 2001, unter Berücksichtigung der Entwicklung der Beitragseinnahmen der einzelnen Krankenversicherungsträger von diesem Geschäftsjahr zum Geschäftsjahr 1999, in weiterer Folge vom laufenden Geschäftsjahr zum vorangegangenen Geschäftsjahr vom Hauptverband neu festzusetzen. Hiebei sind als Beitragseinnahmen die Beiträge für pflichtversicherte Erwerbstätige, für freiwillig Versicherte und für Arbeitslose heranzuziehen. Die Zusatzbeiträge nach Z 1 sind außer Betracht zu lassen. Abs. 10 letzter Satz ist anzuwenden.
-(12) Die Mittel für die Überweisungen des Ausgleichsfonds nach Abs. 6 werden aufgebracht
-- 1. durch die Beitragseinnahmen aus dem Zusatzbeitrag für Angehörige und aus den Krankenversicherungsbeiträgen von Zusatzpensionsleistungen;
-- 2. soweit die Beitragseinnahmen nach Z 1 nicht ausreichen, durch Überweisungen der Krankenversicherungsträger nach einem Schlüssel, der sich aus den Gesamtüberweisungen nach Abs. 3 Z 1 und 2 anteilsmäßig für jeden einzelnen Krankenversicherungsträger errechnet. Die Prozentsätze des Schlüssels sind auf fünf Dezimalstellen zu runden. Die Höhe der vorschussweisen Zahlungen sowie deren Fälligkeitstermine sind durch Beschluss des Verwaltungsrates festzulegen, wobei für die Jahre 2001 und 2002 die endgültigen Gesamtbeiträge zur Krankenanstaltenfinanzierung für die Jahre 1999 bzw. 2000 zu Grunde zu legen sind.
-Übersteigen die Beitragseinnahmen nach Z 1 die für die Überweisungen des Ausgleichsfonds nach Abs. 6 aufzubringenden Mittel, so ist der Differenzbetrag an die Krankenversicherungsträger unter Anwendung des Schlüssels nach Z 2 rückzuerstatten.
+(als Träger der Krankenversicherung) 2,02309%
+Dieser Schlüssel ist jährlich, erstmals für das Geschäftsjahr 2005, unter Berücksichtigung der Entwicklung der Beitragseinnahmen der einzelnen Krankenversicherungsträger von diesem Geschäftsjahr zum Geschäftsjahr 2003, in weiterer Folge vom laufenden Geschäftsjahr zum vorangegangenen Geschäftsjahr vom Hauptverband neu festzusetzen. Hiebei sind als Beitragseinnahmen die Beiträge für pflichtversicherte Erwerbstätige, für freiwillig Versicherte und für Arbeitslose heranzuziehen. Die Zusatzbeiträge nach Z 1 sind außer Betracht zu lassen. Abs. 10 letzter Satz ist anzuwenden.
+(12) Die Mittel für die Überweisungen des Ausgleichsfonds nach Abs. 3 Z 3 und Abs. 6 werden aufgebracht durch Überweisungen der Krankenversicherungsträger nach einem Schlüssel, der sich aus den Gesamtüberweisungen nach Abs. 3 Z 1 und 2 anteilsmäßig für jeden einzelnen Krankenversicherungsträger errechnet. Die Prozentsätze des Schlüssels sind auf fünf Dezimalstellen zu runden. Die Höhe der vorschussweisen Zahlungen sind durch Beschluss der Trägerkonferenz festzulegen, wobei für die Jahre 2005 und 2006 die endgültigen Gesamtbeiträge zur Krankenanstaltenfinanzierung für die Jahre 2003 bzw. 2004 zu Grunde zu legen sind.
 (13) Alle von den Krankenversicherungsträgern an den Ausgleichsfonds für die Krankenanstaltenfinanzierung zu überweisenden Beträge sind so zu überweisen, dass die betreffenden Beträge beim Hauptverband am jeweils letzten Bankarbeitstag vor den Überweisungsterminen nach den Abs. 3 und 6 bereits eingetroffen sind.
-(14) Die Sozialversicherungsträger leisten an den Fonds nach § 149 Abs. 3 zweiter Satz für die Jahre 2002 bis 2004 jährlich einen Pauschalbeitrag für Leistungen der Krankenanstalten nach § 149 Abs. 3. Die Höhe des Pauschalbeitrages richtet sich nach § 149 Abs. 3 und 3a. Die Höhe der vorschussweisen Zahlungen durch die Sozialversicherungsträger sowie deren Fälligkeitstermine sind zwischen dem Hauptverband und dem Fonds vertraglich zu vereinbaren.
-(15) Der Verwaltungsrat hat mit verbindlicher Wirkung im Sinne des § 31 Abs. 6 zu beschließen, zu welchen Teilen die Überweisungen nach § 149 Abs. 3 im Jahr 1999 von den einzelnen Sozialversicherungsträgern vorläufig aufzubringen sind. Ferner sind mit diesem Beschluss des Verwaltungsrates die Höhe der vorschussweisen Zahlungen sowie deren Fälligkeitstermine festzulegen. Die endgültige Berechnung der auf die einzelnen Sozialversicherungsträger entfallenden Überweisungsbeträge hat unter Berücksichtigung der Inanspruchnahme der Leistungen nach § 149 Abs. 3 im jeweiligen Jahr, erstmals für das Jahr 2002, bis zum 31. Juli des Folgejahres zu erfolgen. Die sich daraus ergebenden Differenzbeträge sind zwischen den Sozialversicherungsträgern unverzüglich auszugleichen.
+(14) Die Sozialversicherungsträger leisten an den Fonds nach § 149 Abs. 3 zweiter Satz für die Jahre 2005 bis 2008 jährlich einen Pauschalbeitrag für Leistungen der Krankenanstalten nach § 149 Abs. 3. Die Höhe des Pauschalbeitrages richtet sich nach § 149 Abs. 3 und 3a. Die Höhe und Fälligkeitstermine der monatlichen Teilzahlungen für die vorläufigen Beträge nach § 149 Abs. 3a sind zwischen dem Hauptverband und dem nach dem Privatkrankenanstalten-Finanzierungsfondsgesetz eingerichteten Fonds zu vereinbaren.
+(15) Die Trägerkonferenz hat mit verbindlicher Wirkung im Sinne des § 31 Abs. 6 zu beschließen, zu welchen Teilen die Überweisungen nach § 149 Abs. 3 und 3a von den einzelnen Sozialversicherungsträgern vorläufig aufzubringen sind. Ferner sind mit diesem Beschluss der Trägerkonferenz die Höhe der vorschussweisen Zahlungen sowie deren Fälligkeitstermine festzulegen. Die endgültige Berechnung der auf die einzelnen Sozialversicherungsträger entfallenden Überweisungsbeträge hat unter Berücksichtigung der Inanspruchnahme der Leistungen nach § 149 Abs. 3 im jeweiligen Jahr bis zum 30. November des Folgejahres zu erfolgen. Die sich daraus ergebenden Differenzbeträge sind zwischen den Sozialversicherungsträgern unverzüglich auszugleichen.
+(16) Aus den Mitteln gemäß Abs. 3 Z 3 und 4 erhalten die Landesgesundheitsfonds der Länder Niederösterreich, Oberösterreich, Salzburg und Tirol Vorweganteile jährlich in folgender Höhe in Millionen Euro:
+| im Jahr | 2005 | 2006 | 2007 | 2008 |
+| Niederösterreich | 0,00 | 1,00 | 1,50 | 1,50 |
+| Oberösterreich | 2,00 | 2,50 | 3,25 | 3,25 |
+| Salzburg | 2,00 | 2,50 | 3,25 | 3,25 |
+| Tirol | 10,00 | 12,00 | 14,00 | 14,00 |
+Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und zur Hälfte von den Mitteln nach Abs. 3 Z 4 zu überweisen, und zwar hinsichtlich der Mittel nach Abs. 3 Z 3 im Jahr 2005 in neun und in den Jahren 2006 bis 2008 jeweils in zwölf gleichen Monatsbeträgen, bei den Mitteln nach Abs. 3 Z 4 jeweils zur Gänze bei der Überweisung des Jahresbetrages.
+(17) Der Höhe der gemäß Abs. 4a und 5 zu berücksichtigenden Einnahmen an Beiträgen nach § 27a Abs. 3 KAKuG sind zunächst auf Basis der Daten früherer Jahre vom Hauptverband geschätzte Beträge zugrunde zu legen. Die Landesgesundheitsfonds haben dem Hauptverband bis spätestens 31. März, erstmals bis 31. März 2006, die Höhe der Einnahmen des Vorjahres an diesen Beiträgen bekannt zu geben. Der Ausgleichsfonds für die Krankenanstaltenfinanzierung hat die endgültige Abrechnung der Mittel vorbehaltlich des fristgerechten Vorliegens der Mitteilungen aller Landesgesundheitsfonds bis spätestens 30. Juni eines jeden Jahres durchzuführen und die Differenzen bei den jeweils nächsten Fälligkeiten auszuzahlen bzw. einzubehalten.
 
 ## § 447h
 <!-- {"label":"§ 447h","id":"NOR40061161","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
