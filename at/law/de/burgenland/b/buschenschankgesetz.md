@@ -13,11 +13,11 @@ language_status: "official"
 # Buschenschankgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12004577","since":"1979-09-27"} -->
+<!-- {"label":"§ 1","id":"LBG40009471","since":"1993-01-01","amended_by":"LGBl. Nr. 17/1993"} -->
 
 **§ 1**
 **Ausschankberechtigte**
-Besitzer von Weingärten und Obstgärten sind, wenn sie im Bundesgebiet ihren ordentlichen Wohnsicht haben, berechtigt, nach Maßgabe der Bestimmungen dieses Gesetzes Wein und Obstwein, Trauben- und Obstmost sowie Trauben- und Obstsaft aus eigener Fechsung entgeltlich auszuschenken (Buschenschank).
+Besitzer von Weingärten und Obstgärten sind berechtigt, nach Maßgabe der Bestimmungen dieses Gesetzes Wein und Obstwein, Trauben- und Obstmost sowie Trauben- und Obstsaft aus eigener Fechsung entgeltlich auszuschenken (Buschenschank).
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG12002289","since":"1979-09-27"} -->
